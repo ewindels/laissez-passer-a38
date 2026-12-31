@@ -32,7 +32,6 @@ errata: []
 ## 2014
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 # Immigration, asile et intégration
 
@@ -53,7 +52,6 @@ errata: []
 <!-- /tableau -->
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 3 -->
 
 ## Synthèse
 
@@ -70,7 +68,6 @@ Le niveau de ces dépenses est directement lié à la rapidité de gestion des d
 [^1]: 1 Cette allocation, créée par la loi de finances initiale pour 2006, est versée aux demandeurs d’asile pendant toute la durée d’instruction de leur demande par l’OFPRA, puis éventuellement en cas de recours de la décision de l’OFPRA devant la Cour nationale du droit d’asile (CNDA). Cette prestation est servie aux demandeurs d’asile ne pouvant être hébergés en centres d’accueil pour demandeurs d’asile (CADA). 2 Pour la première année depuis 2008, le coût de l’HU a baissé en 2014 par rapport à l’année antérieure : il ressortait à 149,9 M€ en 2013 contre 141,8 M€ en 2014.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 L’évolution de la demande d’asile constitue une donnée exogène par définition difficile à prévoir, car elle est fonction du contexte international. En outre, celle-ci n’a pas un effet direct ni immédiat sur le niveau constaté de la dépense. Ainsi, alors qu’entre 2008 et 2013, la France a fait face à une augmentation constante de la demande d’asile3, pour l’exercice 2014, la demande d’asile (nouveaux dossiers) a pour la première fois baissé de 2,6%, toutes demandes confondues. Or cela n’a pas eu pour effet de diminuer pour autant les montants de crédits nécessaires au financement du droit d’asile, étant donné le nombre important des dossiers toujours en cours d’instruction.
 
@@ -85,7 +82,6 @@ Ces deux postes de dépenses ont été sous-budgétés dans la LFI pour 2014, d�
 [^3]: 3 L’augmentation a été de + 19,9 % en 2008 par rapport à 2007 soit 42 599 demandes ; + 11,9 % en 2009 par rapport à 2008 soit 47 686 demandes ; + 10,6 % en 2010 par rapport à 2009 soit 52 762 demandes ; + 8,7 % en 2011 par rapport à 2010 soit 57 337 demandes ; + 7,2% en 2012 par rapport à 2011 soit 61 468 demandes ; + 8% en 2013 par rapport à 2012, soit 66 385 demandes.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 5 -->
 
 Des abondements complémentaires en gestion ont ainsi été nécessaires pour faire face aux dépenses (une loi de finances rectificative a ouvert 59 M€ de crédits supplémentaires en AE et en CP fléchés sur l’ATA). Par ailleurs, l’ensemble du dégel de la réserve portant sur le programme est venu abonder le dispositif ATA4. Au total, en dépit de ces abondements, les sommes dues à Pôle emploi pour le paiement de la prestation ATA versée aux demandeurs d’asile n’ont pu être remboursées à cet opérateur pendant tout le dernier trimestre 2014. Le montant des impayés à Pôle emploi est ainsi encore plus important au 31 décembre 2014 qu’il ne l’était au 31 décembre 2013. Non seulement l’apurement des sommes dues n’a pas été opéré, contrairement à ce que recommandait la Cour, mais les dettes vis-à-vis de cet opérateur, au moment de l’arrêt des comptes au 31 décembre, croissent année après année.
 
@@ -96,7 +92,6 @@ Dans son courrier du 24 février 2014, le CBCM a fait opportunément remarquer �
 [^4]: 4 La levée de la mise en réserve en 2014 a également bénéficié, pour une faible part, aux dépenses d’hébergement d’urgence. 5 Le montant des impayés auprès de Pôle emploi s’était élevé à 41,6 millions d’euros au 31 décembre 2013.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ### Les recommandations de la Cour
 
@@ -125,12 +120,10 @@ La Cour réitère ses recommandations, en les précisant, et insiste sur la néc
 -Recommandation n° 3 : Renforcer les procédures de contrôle préalable et de gestion du versement de ces prestations ;
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 7 -->
 
 -Recommandation n° 4 : Poursuivre les actions visant à réduire les délais de traitement des dossiers à l’OFPRA et à la CNDA afin de maîtriser les dépenses d’intervention.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ## Sommaire
 
@@ -158,7 +151,6 @@ La Cour réitère ses recommandations, en les précisant, et insiste sur la néc
 <!-- /sommaire -->
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 9 -->
 
 ## Introduction
 
@@ -173,7 +165,6 @@ L’inscription dans la LFI pour 2014 de crédits initiaux inférieurs aux monta
 [^6]: 6 La DAAEN est, avec la direction de l’immigration et le service de l’asile, l’une des trois directions/services métiers de la DGEF.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ### I - Les dépenses de l’exercice et la gestion des crédits
 
@@ -192,7 +183,6 @@ Pour le programme 104, l’écart entre prévision et exécution (12 M€ de cr�
 [^7]: 7 La sous-consommation relevée sur le programme 104 provient essentiellement d’une sous-consommation au titre des fonds européens, pour lesquels les rattachements de crédits par voie de fonds de concours interviennent trop tardivement dans l’année pour pouvoir être consommés et font l’objet de reports importants.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 11 -->
 
 <!-- tableau id=p011-t188 pages=11 -->
 - **Titre** : APERÇU GENERAL DE L'EXECUTION DE 2014
@@ -237,7 +227,6 @@ PROGRAMMATION ET EXECUTION DES CREDITS EN 2014 – AUTORISATIONS D'ENGAGEMENTS
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 <!-- tableau id=p012-t209 pages=12 -->
 - **Titre** : PROGRAMMATION ET EXECUTION DES CREDITS EN 2014 – CREDITS DE PAIEMENT
@@ -274,7 +263,6 @@ L’élaboration du budget de 2014 a fait l’objet de quatre conférences tenue
 La procédure budgétaire d’élaboration de la loi de finances pour 2014 a débuté par la tenue d’une réunion technique qui réunissait la direction du budget, la sous-direction des affaires financières du ministère de l’intérieur ainsi que les responsables de programme. S’agissant de la seconde année du budget triennal 2013-2015, l’objectif de la conférence technique était de faire un bilan de l’exécution de l’année N-1, d’actualiser la prévision de l’année N et d’examiner les dépenses tendancielles de 2014 à 2015.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 13 -->
 
 - Conférence de sécurisation du 9 avril 2013 :
 
@@ -311,7 +299,6 @@ L’effort de rebasage a manifestement été interrompu dans la LFI pour 2014, c
 En dépit des rebasages effectués en 2012 et 2013, des ouvertures complémentaires en cours de gestion avaient été nécessaires, soit par la voie de décrets d’avance, soit par la voie de lois de finances rectificatives. Pour l’exercice 2014, marqué par un « débasage » de ces crédits, les ouvertures complémentaires rendues nécessaires en cours de gestion ont été, logiquement, plus importantes.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 #### C - La gestion des crédits en cours d’exercice
 
@@ -336,7 +323,6 @@ c) La mise en réserve
 Le montant de la réserve initiale correspondait à 39,32 M€ en AE et 40,07 M€ en CP. 8 Le taux de mise en réserve appliqué au programme 303 était de 6 %. Le montant de la réserve initiale s’élève à 34 381 383 € en AE et 34 849 383 € en CP.  Le tamponné n°3 du 20 février 2013 applique un surgel de 21 000 000 €.  Les tamponné n°4 et 5 du 02 avril 2013 complètent ce surgel d’un montant de 870 000 € au titre du Fonds Etat Exemplaire et Fonds pour l’insertion des Personnes handicapées (au titre du reports de crédits 2012 sur 2013). Le tamponné n°44 du 18 novembre 2013 a autorisé le dégel de l’intégralité de la réserve du programme 303, soit 56 251 383 € en AE et 56 719 383 € en CP, au titre du financement des dispositifs de prise en charge des demandeurs d’asile (centres d’accueil pour demandeurs d’asile, hébergement d’urgence et allocation temporaire d’attente). 9 Les reports de crédits, hors fonds de concours se sont élevés à 6 482 621 € en AE et 9 006 916 € en CP (arrêté du 27 mars 2014). Les reports de crédits de fonds de concours se sont élevés à 1 832 821 € en AE et 6 541 639 € en CP (arrêté du 27 mars 2014).
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 15 -->
 
 d) L’ouverture en LFR et les divers dégels
 
@@ -363,7 +349,6 @@ La loi de finances initiale pour 2014 a doté le programme 104 d’un montant de
 [^10]: 10 Les reports de crédits, hors fonds de concours se sont élevés à 179 507 € en AE et 131 409 € en CP (arrêté du 27 mars 2014). Les reports de crédits de fonds de concours se sont élevés à 1 416 945 € en AE et 1 524 139 € en CP (arrêté du 27/03/2014).
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 - des rattachements de fonds de concours à hauteur de 2,3 M€.
 
@@ -392,7 +377,6 @@ Il est intéressant de comparer les montants consacrés aux deux programmes dans
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 17 -->
 
 <!-- tableau id=p017-t198 pages=17 -->
 - **Titre** : 2 -  S’agissant du programme 104
@@ -429,7 +413,6 @@ Comme le montre le tableau joint relatif aux dépenses de fonctionnement (catég
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Les montants des subventions pour charges de service public (SCSP) versées en 2014 aux opérateurs
 
@@ -456,7 +439,6 @@ Aucun versement de la subvention pour charges de service public à l’OFII n’
 [^11]: 11 S’agissant de la subvention à l’OFII, la LFI avait ouvert 10,99 M€. Toutefois, après application de la mise en réserve, le montant de la subvention à cet opérateur s’est établi à 10,50 M€ dans la programmation 2014 présentée au CBCM en février 2014. Le conseil d’administration de l’OFII avait ainsi voté ce même montant en budget initial. Au final, aucune subvention n’aura été versée suite à la LFR de l’été 2014.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 19 -->
 
 #### C - Les dépenses d’intervention
 
@@ -498,7 +480,6 @@ Comme l’indique le tableau supra, il est possible de ventiler les dépenses d�
 Alors que les dépenses de guichet, ainsi que les dépenses réglementées, ont augmenté entre 2013 et 2014, les dépenses discrétionnaires ont faiblement diminué, en exécution, au cours de cet exercice. Les bénéficiaires de dépenses d’intervention sont principalement des associations, établissements publics, collectivités locales, et particuliers. Le nombre de bénéficiaires, hors particuliers, est assez stable depuis 2011 (entre 1 000 et  1 300 pour le  programme 104, entre 250 et 300 pour le programme 303).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 #### D - Les dépenses d’investissement
 
@@ -529,7 +510,6 @@ Bien que stables à moyen terme, on observe une hausse importante des dépenses 
 Une part des investissements est financée par des crédits extérieurs au budget de l’Etat. Une partie de ces projets peut être cofinancée par des crédits du Fonds européen pour le retour (FR) et du Fonds européen pour les frontières extérieures (FFE) du programme européen « SOLID » (Solidarité dans la gestion des flux migratoires) mis en place par la Commission européenne.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 21 -->
 
 Ces crédits versées par la Commission à la France sont rattachés par voie de fonds de concours au programme 303. Ils viennent en remboursement de dépenses déjà réalisées. À partir de 2014, a démarré une nouvelle programmation pour la période 2014-2020 qui a fait suite aux fonds « SOLID », avec la création de deux nouveaux fonds européens : Fonds asile migration intégration (FAMI) et Fonds sécurité intérieure (FSI).
 
@@ -548,7 +528,6 @@ Compte tenu de la baisse de ses effectifs depuis 2012 et de l’évolution proch
 Au 31 décembre 2013, l’OFII avait un effectif de 797 ETP, soit moins que le plafond d’emplois fixé en LFI 2013, lequel correspondait à une baisse de 15 ETPT (le plafond 2013 était de 805, à comparer avec le plafond 2012, fixé à 820).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 En 2014, l’OFII a disposé d’un plafond de 801 ETPT qui a été exactement atteint.
 
@@ -584,7 +563,6 @@ Au cours de l’exercice 2014, les délais d’instruction des demandes se sont 
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 23 -->
 
 S’agissant des taxes affectées à l’OFII, le conseil d’administration avait voté dans le budget initial une prévision de 140,80 M€ et 140,68 M€ au budget rectifié de décembre 2014. Le compte financier pour 2014 fait état d’un niveau de recettes de 143,30 M€ qui correspond au niveau des titres émis en 2014.
 
@@ -605,7 +583,6 @@ Par ailleurs, le projet de loi relatif au droit des étrangers envisage d’autr
 [^12]: 12 Les deux projets de loi ont été présentés au conseil des ministres en juillet 2014 et celui portant réforme de l’asile voté en première lecture par l’Assemblée nationale en décembre 2014.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ##### 4 - La performance et les COP
 
@@ -632,7 +609,6 @@ c) Concernant l’OFII
 Le contrat d’objectifs et de performance de l’OFII étant arrivé à son terme mi-2013, une réflexion a été engagée dès le début de l’année 2013 entre l’opérateur et sa tutelle afin de définir les évolutions stratégiques et les calendriers à prévoir pour l’évolution des missions de l'établissement.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 25 -->
 
 Un projet de COP a été présenté lors du conseil d’administration de décembre 2013 et devait être signé en 2014. Cependant, la réforme de l’asile en cours de discussion au Parlement comporte un certain nombre de mesures qui modifieront les contours des missions de l’OFII. Certaines de ces mesures nécessitent encore des arbitrages gouvernementaux qui ne sont pas encore intervenus. C’est pourquoi le COP de l’OFII n’a pas pu être signé à ce jour. La Cour recommande que le nouveau COP puisse entrer en vigueur dès l’entrée en application du texte législatif actuellement en cours de discussion.
 
@@ -651,7 +627,6 @@ Les montants ouverts initialement ne suffisant pas, le décret d’avance du 29 
 Au cours de l’exercice 2013, Pôle emploi a versé 177,46 M€ aux bénéficiaires de l’ATA. La facture du mois de décembre 2012 n’avait pu être réglée, ce que la Cour avait relevé. Seuls 149,24 M€ ont été versés par l’Etat à Pôle emploi en 2013, laissant subsister un report de charges de (190,9 – 149,24) = 41,66 M€. Cette somme est venue s’imputer sur l’exercice 2014.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ##### 2 - L’avis défavorable du CBCM sur les deux programmes de l’exercice 2014
 
@@ -670,7 +645,6 @@ Un phénomène « boule de neige » s’est déclenché depuis 2012 : chaque ann
 Le montant du report de charges au titre de l’ATA est ainsi passé de 41,66 M€ au 31 décembre 2013 à 58,69 M€ au 31 décembre 2014. Issu des données de Pôle emploi, le tableau ci-dessous présente, au titre de ces impayés, les mois concernés, les montants, et le volume des bénéficiaires.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 27 -->
 
 <!-- tableau id=p027-t221 pages=27 -->
 | Mois | Nb d’allocataires mandatés | Montant avance à payer | Monté payé | Solde |
@@ -694,7 +668,6 @@ Dans le cadre du projet de loi relatif à l’asile, il est prévu de transfére
 La mise en œuvre des politiques publiques dans le domaine de l'immigration, de l'asile et de l'intégration est en grande partie assurée par des services opérationnels extérieurs à la DGEF. Les indicateurs inscrits aux PAP et RAP des deux programmes ont donc été arrêtés de manière à structurer l’action des différents intervenants autour d’objectifs adaptés et déclinables dans chaque service. De ce fait, la DGEF s’appuie sur les indicateurs du PAP et du RAP dans la gestion et l'appréciation des résultats des deux programmes.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 La maquette « objectifs/indicateurs » de la mission a connu peu de modifications entre 2013 et 2014. En ce qui concerne les méthodes de calcul, aucun changement n'est intervenu en 2014.
 
@@ -713,7 +686,6 @@ Lors de l’exercice 2014, 8 738 décisions d’accord ont été prises contre 5
 [^13]: 13 L’Office a pris un total de 52 004 décisions hors mineurs accompagnants, soit une augmentation de 10,7 % du nombre de décisions par rapport à 2013.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 29 -->
 
 #### C - La soutenabilité budgétaire
 
@@ -740,7 +712,6 @@ La LFI 2013 n’ouvrait que 140 M€ pour le financement du dispositif ATA ; les
 Source : Dépafi et DGEF, février 2015
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Dans le cadre de la loi de finances initiales pour 2013,  les dotations dédiées à l’ATA et à  l’HU  avaient été revalorisées respectivement à hauteur de 50,3 M€ et 34,1 M€. Toutefois, les hypothèses d’évolution de la demande d’asile qui avaient sous-tendu ces réévaluations de dotation étaient apparues plus faibles que ce qui a été constaté en gestion, ce qui avait donc conduit à des ajustements complémentaires en cours et en fin d’exercice.
 
@@ -763,7 +734,6 @@ La Cour avait formulé quatre recommandations principales au titre de l’exerci
 -Recommandation n° 3 : Améliorer les procédures de contrôle préalable et de gestion du versement de ces prestations ;
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 31 -->
 
 -Recommandation n°4 : Accentuer les actions visant à réduire les délais de traitement des dossiers à l’OFPRA et à la CNDA afin de maîtriser les dépenses d’intervention.
 
@@ -782,7 +752,6 @@ Le transfert à l’OFII de la gestion de l’allocation en 2015 après la promu
 Les dysfonctionnements constatés par le rapport des inspections générales sur la prise en charge financière des demandeurs d’asile (avril 2013) ont justifié un réexamen des modalités de gestion. Une fois confiée à l’OFII, cette gestion pourrait, d’après le ministère, permettre de réduire le risque d’indus. Il a été constaté, en effet, que la majorité des cas d’indus était liée à des problèmes de prise en compte des différents fichiers transmis par les différents acteurs de la chaîne (ministère de l’intérieur, OFPRA, OFII et préfectures) et compilés par Pôle emploi. La diminution du nombre de ces acteurs, couplée au renforcement et à la fiabilisation des données, devrait logiquement se traduire par la baisse significative du nombre de cas d’indus.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 D’après les résultats obtenus lors de la première opération de recoupement menée par la « task force », le montant de l’économie engendrée par la suppression des indus a été estimé à 7 M€ en 2013. Des mesures de contrôle a posteriori ont également été menées14. En juin 2014, une seconde opération a débuté. 2 % de cas d’indus ont été décelés parmi les 42 400 bénéficiaires de l’ATA au 31 décembre 2013, soit 850 cas d’indus. Le total des sommes versées à récupérer est estimé à 2,39 M€. La prochaine opération de contrôle est prévue d’ici la fin du premier semestre 2015.
 
@@ -797,7 +766,6 @@ La réduction des délais de traitement représente assurément le levier des é
 Les effectifs de l’OFPRA atteignaient 462 ETPT au 31 décembre 2014 (à comparer avec 458 en 2013). 10 emplois supplémentaires d’officiers de protection ont été créés à l’OFPRA en 2013 et 2014, le recrutement d’un effectif maximal de 55 agents supplémentaires est prévu en 2015, pour améliorer les délais de traitement des demandes. L’OFPRA, parallèlement à ces créations de postes, met en œuvre depuis l’automne 2013 un important plan d’action pour améliorer la productivité globale de l’établissement. 14 Afin de mieux prendre en compte la totalité des données à traiter, il a été décidé de doubler la communication de ces données. En effet, l’OFII, qui gère les admissions en CADA, transmet les informations nécessaires à Pôle emploi aussi bien au niveau central qu’au niveau local (les directions territoriales de l’OFII communiquent les données consolidées à leur échelle aux directions régionales de Pôle emploi). Cette mesure a permis de réduire significativement le nombre de cas d’indus relatifs aux personnes accédant à un CADA, qui constituait la principale catégorie d’indus.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 33 -->
 
 La réduction des délais de traitement de la demande d’asile doit se poursuivre aussi bien en première instance (OFPRA) qu’en cas de recours (CNDA). Ainsi, pour éviter tout engorgement, les renforts de l’OFPRA s’accompagnent de renforts à la CNDA (9 ETPT supplémentaires).
 

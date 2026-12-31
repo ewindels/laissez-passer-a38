@@ -74,7 +74,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
 - II - UN PROGRAMME 204 MARQUÉ PAR DES ALÉAS EN GESTION — p. 39
@@ -109,7 +108,6 @@ Cette situation masque la réalité des dépenses effectives d’AME. Les prévi
 La supériorité des dépenses réelles d’AME par rapport aux crédits budgétaires disponibles, qui est observée pour la deuxième année consécutive, aggrave la dette de l’État vis-à-vis de la branche maladie. Le montant de cette dette devrait s’établir à 399 M€ au 31 décembre 2025, dont 53 % au titre du seul exercice 2025. Compte tenu de la programmation pluriannuelle, stable pour 2026 et 2027, et en l’absence de réformes structurelles, cette dette est appelée à s’accroître.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 En ce qui concerne le programme 204, les crédits de paiement votés en LFI 2025 diminuent dans une proportion significative (-21 %) pour atteindre 211,7 M€1.
 
@@ -214,7 +212,6 @@ Les crédits de paiement (CP)7 de la mission Santé ouverts en LFI 2025 s’él�
 [^7]: 7 En l’absence de précision, tous les montants de crédits cités sont des CP.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 <!-- tableau id=p014-t136 pages=14 -->
 - **Titre** : Tableau n° 1 : crédits budgétaires votés en LFI (en M€) – Mission Santé
@@ -261,7 +258,6 @@ Sur le programme 204, les crédits ont été programmés à hauteur de 211,7 M�
 [^8]: 8 La forte hausse en 2024 s’expliquait par le fonds de concours se rapportant aux stocks stratégiques du projet RescUE 1 et 2. En effet, les achats sont financés par l’Union européenne, mais la taxe sur la valeur ajoutée ainsi que la part du budget non financée par l’Union européenne restent à la charge du programme 204. Si l’on neutralise cette dépense, le programme 204 passe de 216 M€ en 2023 à 223 M€ en 2024, soit une hausse de seulement 3 %.
 
 <!-- p. 15 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 15 -->
 
 ###### Graphique n° 2 : hypothèses de programmation du programme 204, de la LFI 2024 à la LFI 2025 (en €)
 
@@ -272,7 +268,6 @@ Source : DSS, DGS
 Le programme 379 a vu son périmètre remanié en 2025, avec la suppression d’une action ajoutée en 2024, dans le but de neutraliser les conséquences de la hausse du taux de cotisation employeur à la Caisse nationale de retraite des agents des collectivités locales (CNRACL). Cette dotation avait représenté 342 M€ en 20249.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 La seule action du programme est relative au volet Ségur investissement du plan national de relance et de résilience (PNRR). En 2025, les crédits disponibles se sont élevés à 54 M€, contre 907 M€ en 2024.
 
@@ -283,7 +278,6 @@ Dans le cadre de la Facilité pour la relance et la résilience (FRR) européenn
 [^9]: 9 La Caisse nationale de retraite des agents des collectivités locales (CNRACL) couvre le risque invalidité et vieillesse des agents des fonctions publiques territoriale et hospitalière. Cette caisse connaissant une situation financière dégradée, il a été décidé, dans le cadre de la réforme des retraites, d’augmenter le taux de cotisation employeur d’un point à partir de 2024. Pour neutraliser l’impact de cette hausse pour les employeurs en 2024, leur taux de cotisation maladie a été diminué à due proportion. Une dotation, imputée sur le programme 379, a été versée à la branche maladie pour compenser la perte de recettes liée à la baisse d’un point du taux de cotisation maladie due par les employeurs territoriaux. Le coût de cette compensation a été estimé à 342 M€ pour 2024 par la Caisse des dépôts et consignations (qui gère la CNRACL), sur la base des prévisions de masse salariale 2024. La compensation à la CNRACL ne valant que pour l’année 2024, l’action ajoutée au programme 379 en 2024 a été supprimée en 2025.
 
 <!-- p. 17 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 17 -->
 
 #### B - Les visas et avis du contrôleur budgétaire et comptable du ministère (CBCM)
 
@@ -302,7 +296,6 @@ Pour le programme 204, la programmation présentée par la Direction générale 
 [^10]: 10 Article 8 de l’arrêté du 30 décembre 2024, pris en application du décret : « A compter du 2 janvier 2025, des crédits sont mis à disposition pour chacun des programmes […] Ils représentent 25 % des crédits figurant au décret du 30 décembre 2024 portant répartition des crédits relatifs aux services votés pour 2025 susvisé.[…] A la suite de l'avis rendu par l'autorité qui exerce le contrôle budgétaire ministériel sur les prévisions de ressources et de dépenses mentionnées aux articles 3, 4 et 5, ce taux est porté à 50 % ». 11 Courriel du 17 avril 2025 sollicitant un avis complémentaire sur la programmation du P183.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Après l’adoption de la loi de finances initiale pour 2025, le CBCM a souligné des risques importants sur le plan budgétaire, tenant principalement au déficit structurel de l’agence de santé de Wallis-et-Futuna, à l’indemnisation des victimes du valproate de sodium par l’ONIAM ainsi qu’à une dépense non inscrite en LFI, dite de sur-amortisseur d’électricité. Un avis défavorable a en conséquence été rendu par CBCM pour ces motifs.
 
@@ -321,7 +314,6 @@ Selon le CBCM, les éléments présentés par la DGS en compte-rendu de gestion 
 Pour le programme 379, le CBCM a émis un avis favorable sur la prévision de dépenses mais a exprimé des réserves sur les perspectives 2025, qui supposaient des versements à l’ACOSS dépassant très largement les ressources attendues sur le programme 379. En effet, alors que le versement à la Sécurité sociale était prévu à hauteur de 434 M€, le programme 379 ne disposait que d’une dotation de 94 M€ en PLF, ramenée en LFI à 54 M€ (cf. infra).
 
 <!-- p. 19 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 19 -->
 
 #### C - Une sous-budgétisation des crédits de l’aide médicale d’État (AME)
 
@@ -348,7 +340,6 @@ La prévision de la dépense pour 2025 a été marquée par une indisponibilité
 Cette insuffisante de crédits programmés par rapport à la dépense réelle est toutefois sans conséquence pour les bénéficiaires de l’AME. Leurs dépenses de santé sont en effet prises en charge par l’assurance maladie, qui est ensuite remboursée par le budget de l’Etat. Tout différentiel de remboursement crée donc une dette de de l’Etat vis-à-vis de la sécurité sociale.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 #### D - Des crédits toujours insuffisants de l’agence de santé de Wallis-et-Futuna, malgré des hausses successives
 
@@ -373,7 +364,6 @@ Le montant des crédits de paiement autorisés en LFI 2024 pour la mission Sant�
 [^12]: 12 Le budget rectificatif n°1 2025 de l’Agence précise que « […] le paiement des fournisseurs locaux et des prestataires liés aux investissements est priorisé depuis septembre, au détriment des prestataires hors territoire […] ».
 
 <!-- p. 21 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 21 -->
 
 La situation apparaît cependant contrastée selon les programmes. Ainsi, le programme 183 est consommé à 100 % des crédits disponibles, tout comme le programme 379. Les crédits autorisés en LFI 2025 sont équivalents aux crédits in fine disponibles et consommés.
 
@@ -404,7 +394,6 @@ S’agissant du programme 183, la réserve de précaution applicable aux crédit
 Selon le CBCM, les éléments présentés par la DGS en compte-rendu de gestion 1 et compte-rendu de gestion 2 n’ont pas permis de lever les incertitudes budgétaires ni de dégager de solution de financement des impasses identifiées, ce qui a conduit au maintien de l’avis défavorable du CBCM, avec en conséquence la restriction des crédits disponibles pour la gestion. À l’automne, un nouveau schéma de gestion postérieur à la réunion de CRG2 a été présenté par la DGS, qui a permis de lever les objections du CBCM et de débloquer les crédits de la réserve de précaution13.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 <!-- tableau id=p022-t176 pages=22 -->
 - **Titre** : Tableau n° 4 : gestion de la réserve du programme 204 en 2025 (en CP, en M€)
@@ -437,7 +426,6 @@ Sur ce total, la quasi-totalité des crédits correspondaient à des reports (3,
 [^13]: 13 La levée de la réserve de précaution est intervenue avec l’instruction n°45 du 19 novembre 2025. 14 Arrêté du 5 février 2025 faisant droit à la demande de la DGS en accordant des reports d’un montant de 3,2 M€ en AE et 49,8 M€ en CP.
 
 <!-- p. 23 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 23 -->
 
 <!-- tableau id=p023-t136 pages=23 -->
 - **Titre** : Tableau n° 5 :  report de crédits de fonds de concours sur l’exercice 2025
@@ -481,7 +469,6 @@ Le programme 183 a été exécuté à hauteur de 100 % des crédits ouverts en L
 Les crédits budgétaires consommés en fin d’exercice (1 208,74 M€) sur l’action AME sont légèrement supérieurs aux crédits autorisés en LFI 2025 (1 208,3 M€), par redéploiement de crédits du FIVA.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ###### Graphique n° 3 : dépenses d’AME 2020-2025 (en M€)
 
@@ -492,7 +479,6 @@ Cette représentation ne reflète toutefois pas fidèlement les dépenses d’AM
 Selon les dernières données provisoires communiquées par la DSS à la Cour des comptes, en date du 12 février 2026, les dépenses effectives en 2025 au titre de l’aide médicale d’État (droit commun, soins urgents et autres AME) seront supérieures aux crédits autorisés. Elles pourraient s’élever à 1 491 M€ contre 1 319 M€ prévus en PLF 2025 et 1 208 M€ finalement votés (soit un écart de respectivement 13 % et 23 % par rapport à la dépense réelle). La disponibilité de données de prévision relativement fiables, dès avril, aurait dû conduire à un abondement de crédits en loi de fin de gestion, ce qui n’a pas été le cas.
 
 <!-- p. 25 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 25 -->
 
 ###### Graphique n° 4 : comparaison de la consommation des crédits budgétaires en regard des dépenses effectives d’AME en 2025 (M€)
 
@@ -525,7 +511,6 @@ Le programme 204 a été exécuté à hauteur de 89 % des crédits disponibles e
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Source DGS/DGOS
 
@@ -555,7 +540,6 @@ Le programme 379, exempté d’annulation de crédits et de mouvements de crédi
 À la fin de l’exercice 2025, 99 % des crédits en AE et 98 % des crédits en CP disponibles pour la mission Santé en 2024 avaient été consommés, dont 100 % des crédits en AE et CP disponibles pour les programmes 183 comme pour le programme 379, tandis que c’était le cas pour 93 % des crédits en AE et 89 % des crédits en CP disponibles pour le programme 204.
 
 <!-- p. 27 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 27 -->
 
 #### A - Des prévisions de dépenses de l’AME qui s’améliorent, sans prise en compte dans l’ouverture de crédits
 
@@ -574,7 +558,6 @@ La prévision de l’AME de droit commun se décompose selon trois postes de dé
 La progression de la dépense d’AME de droit commun de 2021 à 2024 s’explique essentiellement par la hausse du nombre de bénéficiaires, et dans une moindre mesure par la hausse de la dépense moyenne par personne. En 2025, le ralentissement de la croissance des dépenses, amorcé fin 2024, se constate en particulier sur les dépenses de prestations hospitalières et celles de soins de ville.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 <!-- tableau id=p028-t136 pages=28 -->
 - **Titre** : Tableau n° 9 :  évolution des dépenses d’AME de droit commun facturées (en M€)
@@ -602,7 +585,6 @@ Les dépenses liées à ces dossiers couvrent à la fois l’indemnisation des v
 La budgétisation repose principalement sur une analyse des recours contentieux au regard de la jurisprudence. Toutefois, le pilotage de ces frais comporte par définition une part d’aléa puisque le ministère ne maîtrise ni les flux ni les montants des demandes indemnitaires, et encore moins les sommes qui seront définitivement mises à sa charge. Certaines dépenses peuvent ainsi apparaître sans avoir été anticipées, notamment lorsqu’il n’existe pas de jurisprudence permettant d’anticiper l’issue finale du litige.
 
 <!-- p. 29 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 29 -->
 
 En 2025, une dotation globale de 39,71 M€ avait été versée à l’ONIAM au titre de sa gestion des divers dispositifs15. Celle-ci s’élevait à 30, 98 M€ pour l’année 2024. Les prévisions transmises par l’ONIAM, ajustées en cours d’année 2025, ont cependant été arrêtées à 52,34 M€ tous dispositifs confondus. Pour le seul poste du valproate de sodium, la dotation s’élevait à 31,6 M€ alors que la prévision d’atterrissage au 31 décembre 2025 atteignait 41,5 M€ en août 2025. La dépense finalement exécutée pour ce poste a été de 30,9 M€16.
 
@@ -619,7 +601,6 @@ Hors crédits affectés dans le cadre d’un report d’exercice précédent, le
 [^15]: 15 Initialement centré sur les accidents médicaux, l’ONIAM gère désormais une pluralité de dispositifs d’indemnisation, couvrant notamment les dommages liés aux mesures sanitaires d’urgence, aux vaccinations ou aux contaminations transfusionnelles. Des dispositifs spécifiques ont par ailleurs été créés pour certains accidents sanitaires, tels que ceux liés au benfluorex ou au valproate de sodium. Les missions de l’ONIAM sont financées par deux canaux. Le premier est celui de l’assurance maladie, à titre très majoritaire (79,2 % des recettes en 2024 soit 161,3 M€), qui finance les risques liés au fonctionnement du système de santé (établissements et professionnels de santé, exploitants et fournisseurs de produits de santé). En pratique, cette dotation vise à financer le dispositif général d’indemnisation des accidents médicaux et celui relatif aux contaminations transfusionnelles. Le second canal, à titre subsidiaire, est celui de l’État (15,2 % des recettes en 2024 soit 31 M€), qui finance les risques associés aux décisions de l’État en matière de sécurité sanitaire, qu’il s’agisse de mesures sanitaires d’urgence (campagnes de vaccination A-H1N1, COVID-19), de vaccinations obligatoires ou de veille sanitaire (benfluorex et valproate de sodium). Les dotations versées à l’ONIAM sont complétées par des recettes propres correspondant au recouvrement des créances de l’établissement. 16 Compte financier 2025, d’après la direction du budget. 17 Il existe aussi des « attributions de produits » résultant d’opérations commerciales accessoires à l’activité de certains services qui suivent des règles semblables à celles des fonds de concours.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ### IV - Des points de vigilance pour les exercices futurs
 
@@ -644,7 +625,6 @@ Les dépenses de l’agence de santé de Wallis-et-Futuna, celles liées à l’
 [^18]: 18 Deux projets interministériels pilotés par la DGS ont été lancés en 2023 puis en 2024 suite à deux appels à proposition successifs de la Commission européenne (RESCEU 1 et 2). Il s’agit de constituer, stocker, entretenir et assurer un déploiement urgent H24 en cas de crise de stocks de contre-mesures face aux risques nucléaires, radiologiques, biologiques et chimiques (NRBC) et aux pandémies. Ce sont des stocks de deuxième niveau complétant, sans s’y substituer, les stocks nationaux. Le CBCM a cependant regretté, à plusieurs reprises au cours de l’exercice 2025, une insuffisante documentation par la DGS des dépenses liées aux stocks NRBC issus des projets RESCEU, ce qui a en partie motivé l’avis défavorable rendu par le CBCM en comptes-rendus de gestion 1 et 2. 19 Arrêté du 2 février 2026 portant report de crédits de fonds de concours.
 
 <!-- p. 31 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 31 -->
 
 ###### 1 - Des facteurs de risques importants s’agissant des dépenses d’AME
 
@@ -667,7 +647,6 @@ Ces limites portaient en particulier sur les opérations de vérification mises 
 [^20]: 20 Ce qui correspond à une dépense projetée d’environ 1 440 M€ en 2026 pour l’AME de droit commun, contre 1 137 M€ de crédits programmés. 21 Cour des comptes, Certification des comptes du régime général de sécurité sociale : exercice 2024, mai 2025. Dernier rapport disponible à date de finalisation de la rédaction de la présente note d’exécution budgétaire. 22 Décret n° 2026-66 du 6 février 2026 relatif à la consultation du traitement de données portant sur les demandeurs et bénéficiaires de l'aide médicale de l'État et décret n° 2026-67 du 6 février 2026 modifiant le décret n° 2005-860 du 28 juillet 2005 relatif aux modalités d'admission des demandes d'aide médicale de l'État.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ###### 2 - La situation de l’agence de Wallis-et-Futuna
 
@@ -694,7 +673,6 @@ La situation financière de l’agence suscite donc l’inquiétude pour les exe
 [^23]: 23 Le budget rectificatif n°1 2025 de l’Agence précise que « […] le paiement des fournisseurs locaux et des prestataires liés aux investissements est priorisé depuis septembre, au détriment des prestataires hors territoire […] ». 24 Le budget rectificatif n°1 de l’Agence établissait un prévisionnel de charges de personnel à hauteur de 28,5 M€ en 2025, soit une hausse de 1 M€ par rapport à l’exercice 2024 (27,5 M€), dans un contexte où les exercices précédents avaient déjà fait apparaitre une tendance haussière des dépenses en la matière (24,8 M€ en 2023 et 22,5 M€ au titre de l’exercice 2022). 25 Les dépenses principales de fonctionnement de l’agence sont portées par les évacuations sanitaires dont les coûts sont en augmentation (à fin septembre 2025, ils étaient en augmentation de 9 % par rapport à 2024).
 
 <!-- p. 33 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 33 -->
 
 LFI 2026, ceux-ci ont été rehaussés de 6 M€. Elle observe de manière générale que le budget de l’agence a très fortement augmenté au cours des dernières décennies (« triplement en vingt ans, doublement en dix ans »)26.
 
@@ -717,7 +695,6 @@ Les dépenses liées à la prévention des risques liés à l’environnement à
 [^26]: 26 Source : réponse de la direction du budget au relevé d’observations provisoires de la présente note d’exécution budgétaire. 27 IGAS, Situation de l’agence de santé de Wallis et Futuna, septembre 2025.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 L’action finance également des mesures concourant à la préservation de la qualité de l’eau, à usage domestique ou public.
 
@@ -726,7 +703,6 @@ Les dépenses fiscales, pour leur part, sont toutes classées comme neutres sur 
 [^28]: 28 Par exemple, plan national santé environnement 4, deuxième stratégie nationale contre les perturbateurs endocriniens, plan chlordécone, plan d’action interministériel amiante, plan radon, plan eau dans les DOM ou encore la future Stratégie nationale pour l'alimentation, la nutrition et le climat (SNANC).
 
 <!-- p. 35 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 35 -->
 
 <!-- tableau id=p035-t069 pages=35 -->
 |  |
@@ -766,7 +742,6 @@ Les dépenses exécutées au titre de l’AME sont en progression de 4,7 % en 20
 En 2025, même en l’absence de gel de crédit, et ainsi que présenté supra, les dépenses effectives d’AME seront supérieures aux crédits autorisés en LFI 2025 dans des proportions importantes, pour la deuxième année consécutive.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Selon les données provisoires disponibles communiquées à la Cour des comptes, la facturation établie par l’assurance maladie au titre de 2025 au titre de l’AME de droit commun s’établirait à 1 351 M€, soit un montant de dépenses nettement supérieur à la prévision en LFI 2025 (1 137 M€). Ce montant est également très supérieur à la prévision de la DSS, initialement inscrit en projet de loi de finances, à hauteur de 1 248,6 M€.
 
@@ -819,7 +794,6 @@ La LFI 2024 avait inscrit une action supplémentaire au programme 379 de la miss
 [^30]: 30 Article L254-1 du code de l’action sociale et des familles
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Les recettes de la Facilité pour la relance et la résilience européenne correspondent à une partie des mesures annoncées dans le cadre du Ségur de la santé (volet investissement) et intégrées au volet Cohésion du plan France Relance présenté en septembre 2020. Dans son précédent rapport, la Cour avait relevé que la mission budgétaire Plan de relance, qui comprenait notamment le programme 364 – Cohésion, avait été créée en 2021 afin d’assurer le suivi des crédits financés par l’État au titre du plan France Relance. Il était donc pour le moins étonnant de ne pas y avoir intégré l’action du programme 379 portant sur la compensation par l’État à la sécurité sociale des investissements qu’elle finance au titre de ce même plan. La Cour avait en conséquence appelé à rattacher au programme 364 l’action Reversement à la sécurité sociale des recettes de la Facilité pour la Relance et la Résilience (FRR) européenne au titre du volet « Ségur investissement » du plan national de relance et de résilience (PNRR).
 
@@ -864,7 +838,6 @@ De surcroît, le choix de présenter en loi de finances ces crédits comme relev
 Les résultats des indicateurs de performance, publiés dans le PAP 2026, traduisent une tendance conforme à l’exercice précédent, qui témoignait d’un retour à la situation antérieure à la crise sanitaire.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 <!-- tableau id=p042-t136 pages=42 -->
 - **Titre** : Tableau n° 14 : indicateurs de la mission Santé
@@ -910,7 +883,6 @@ La mission Santé n’a fait l’objet d’aucune revue des dépenses en 2025.
 [^34]: 34 Dont 1 400 M€ au titre du volet « numérique en santé » en tant que tel, et 600 M€ au titre du volet médico-social.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ###### ___________________________ RECOMMANDATIONS ___________________________
 
@@ -969,7 +941,6 @@ Dépenses budgétaires Dépenses fiscales
 Source : Chorus, PAP, RAP
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 #### B - Des dépenses fiscales dont la pertinence n’a pas été assez évaluée dans la période récente
 
@@ -1047,7 +1018,6 @@ En définitive, la recommandation formulée par la Cour et visant à procéder �
 L’article 5 du projet de loi de finances pour 2026, qui portait « Diverses suppressions et rationalisations de dépenses fiscales », proposait la suppression de la plus importante dépense fiscale de la mission, i.e. celle relative aux indemnités journalières allouées aux personnes atteintes d’une affection comportement un traitement prolongé et une thérapeutique particulièrement coûteuse prévue à l’article 80 quinquies du code général des impôts. Sa proposition de suppression était justifiée au titre des dépenses fiscales dont le gouvernement évoquait une « justification ou [une] efficacité contestables »37. Cette disposition n’a finalement pas été adoptée au terme du débat parlementaire.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 <!-- tableau id=p048-t175 pages=48 -->
 - **Titre** : Tableau n° 16 : dépenses fiscales du programme 183 depuis 2015 (en M€)
@@ -1120,7 +1090,6 @@ L’INCa a connu historiquement un taux de rotation élevé de ses personnels, q
 [^39]: 39 Pour des développements relatifs aux missions de l’INCa, voir Cour des comptes, L’Institut national du cancer, octobre 2025. 40 Prévision communiquée en décembre 2025 à la Cour des comptes. 41 Prévisions.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 S’agissant des emplois hors plafond, si leur réalisation n’a pas non plus été complète, leur nombre s’est stabilisé. De plus, l’opérateur reste confronté à des difficultés de recrutement, en raison du manque d’attractivité des contrats à durée déterminée qu’il offre à des experts en situation de trouver aisément des contrats à durée indéterminée. La réalisation est ainsi de 23 ETPT sur les 30 prévus en 2024, contre 24 ETPT sur 30 prévus en 2023. Comme pour les emplois sous plafond, les données concernant l’exécution 2025 n’ont pu être communiquées à la Cour des comptes en temps utile par le ministère chargé de la santé.
 
@@ -1156,7 +1125,6 @@ Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien a
 entre 2015 et 2025 ................................................................................................ 57
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -1199,7 +1167,6 @@ La situation financière de la sécurité sociale : une amélioration temporaire
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 <!-- p. 57 -->
 

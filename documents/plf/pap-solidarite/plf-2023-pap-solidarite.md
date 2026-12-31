@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2023
 
@@ -174,7 +173,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Solidarité, insertion et égalité des chances
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Solidarité, insertion et égalité des chances Mission Présentation stratégique de la mission PLF 2023 -->
 
 ## Présentation stratégique de la mission
 
@@ -195,7 +193,6 @@ Le programme 137 « Égalité entre les femmes et les hommes » vise à impuls
 Le programme 124 « Conduite et soutien des politiques sanitaires et sociales » apporte aux services mettant en œuvre ces politiques publiques l’appui et les ressources humaines et matérielles nécessaires, qu’il s’agisse d’emplois, de moyens de fonctionnement courant, de systèmes d’information, de moyens immobiliers, de conseil juridique, de logistique, de documentation, ou encore d’études, de recherche et de statistiques, de communication, d’affaires internationales et européennes. Il centralise notamment l’ensemble des emplois et la masse salariale du ministère des solidarités, de l’autonomie et des personnes handicapées ainsi que du ministère de la santé et de la prévention. Il porte aussi l’ensemble des moyens de fonctionnement et de soutien des administrations centrales et des cabinets ministériels du champ des affaires sociales et de la santé mais aussi, pour une part importante, du champ du travail de l’emploi et de l’insertion. Il porte également la subvention pour charges de service public versée aux 18 Agences régionales de santé, qui permet de financer (avec l’assurance maladie) les emplois, la masse salariale et le fonctionnement courant de ces opérateurs.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Solidarité, insertion et égalité des chances Mission 9 -->
 
 ##### PRINCIPALES RÉFORMES
 
@@ -216,7 +213,6 @@ Plusieurs chantiers prioritaires seront mis en œuvre en matière de protection 
 Pour accroître l’efficacité des politiques menées, ces priorités se déclineront en actions opérationnelles à travers la contractualisation en protection de l’enfance avec les conseils départementaux qui sera poursuivie à l’échelle nationale.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Solidarité, insertion et égalité des chances Mission Présentation stratégique de la mission PLF 2023 -->
 
 Par ailleurs, seront délégués chaque année 70 M€ aux départements pour les accompagner financièrement dans la mise en œuvre de l’obligation de prise en charge des jeunes majeurs à l’aide sociale à l’enfance (50  M€) ainsi que pour la prise en charge par l’État à hauteur de 30 % du coût pour les départements de la revalorisation des personnels soignants exerçant dans les structures sociales et médico-sociales financées par les collectivités territoriales qui n’avaient pas encore bénéficié de la mesure-socle du Ségur (20 M€, en particulier pour les services de protection maternelle et infantile).
 
@@ -239,7 +235,6 @@ En 2023 les actions suivantes seront poursuivies :
 - l’annualisation de l’aide au poste permettant le dépassement temporaire de l’arrêté d’autorisation de fonctionnement pour pallier les longs arrêts maladies, et facilitant l’exercice du droit au retour ;
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Solidarité, insertion et égalité des chances Mission 11 -->
 
 - les travaux liés à la refonte du système d’information des ESAT en appliquant le principe du « Dites-le nous une fois » qui passe par une dématérialisation des bordereaux déclaratifs mensuels, la collecte automatique et dématérialisée de données de la Déclaration Sociale Nominative (DSN) et l’utilisation de l’identité numérique vérifiée pour supprimer l’envoi papier des bordereaux pour les données restant à saisir (indemnités journalières et contributions).
 
@@ -264,7 +259,6 @@ L’accès aux droits et la diffusion de la culture de l’égalité constituent
 De 2023 à 2025, ce soutien sera accru grâce au lancement d’appels à projets, de financements de permanences d’information itinérantes et de dispositifs d’accompagnement des femmes les plus fragiles. De même, l’accès à l’exercice des droits des femmes en matière de contraception et d’avortement sera renforcé grâce à des crédits supplémentaires alloués aux Espaces de vie affective, relationnelle et sexuelle (EVARS, ex EICCF), ainsi que pour la conduite d’une mission visant à rendre plus efficient et plus visible ces structures sur l’ensemble du territoire.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Solidarité, insertion et égalité des chances Mission Présentation stratégique de la mission PLF 2023 -->
 
 S’agissant du programme 124 et des moyens humains portés par ce programme en soutien aux politiques publiques du ministère, le plafond d’emplois de l’État hors ARS s’élèvera à 4 930 ETPT, soit une nouvelle hausse par rapport à 2022 (+58 ETPT), résultant d’un schéma d’emplois positif pour la 3éme année consécutive (+54 ETP dont +45 ETP pour les missions pérennes du ministère, 5 ETP correspondant aux moyens accordés aux délégués ministériels à l’encadrement supérieur de l’État et 4 ETP pour la préparation des Jeux Olympiques de 2024 en France) et de l’intégration de 50 ETPT auparavant dédiés temporairement à la gestion de la crise sanitaire.
 
@@ -292,7 +286,6 @@ A la différence des deux années précédentes, aucun renfort temporaire en emp
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Solidarité, insertion et égalité des chances Mission 13 -->
 
 ##### OBJECTIF 2 : Garantir aux adultes vulnérables une protection juridique adaptée à leurs besoins (P304)
 
@@ -320,7 +313,6 @@ A la différence des deux années précédentes, aucun renfort temporaire en emp
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Solidarité, insertion et égalité des chances Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -396,10 +388,8 @@ A la différence des deux années précédentes, aucun renfort temporaire en emp
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits et des emplois Solidarité, insertion et égalité des chances Mission 15 -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Solidarité, insertion et égalité des chances Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2022, 2023, 2024 ET 2025
 
@@ -472,10 +462,8 @@ A la différence des deux années précédentes, aucun renfort temporaire en emp
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits et des emplois Solidarité, insertion et égalité des chances Mission 17 -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Solidarité, insertion et égalité des chances Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2022
 
@@ -525,7 +513,6 @@ A la différence des deux années précédentes, aucun renfort temporaire en emp
 ##### MINISTRE CONCERNÉ : JEAN-CHRISTOPHE COMBES, MINISTRE DES SOLIDARITÉS, DE L'AUTONOMIE ET DES PERSONNES HANDICAPÉES
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Inclusion sociale et protection des personnes Programme n° 304 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -566,7 +553,6 @@ Le programme 304 finance plusieurs mesures de la Stratégie nationale de préven
 - L’ambition d’une nouvelle gouvernance territoriale des politiques de solidarité a été concrétisée par l’installation de 18 commissaires à la lutte contre la pauvreté dans chaque région et une contractualisation exigeante entre l’État et les conseils départementaux, dans les domaines de l’insertion des bénéficiaires du RSA, de la mobilité géographique des demandeurs d’emploi, de l’accès aux droits sociaux, de la formation des travailleurs sociaux, du soutien à la jeunesse en difficulté. Les actions relatives à l’insertion et la mobilité ont vocation à s’articuler à partir de 2023 avec la préfiguration de « France Travail ». La contractualisation avec les métropoles, lancée en 2020, se prolonge également en 2023.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2023 Inclusion sociale et protection des personnes Présentation stratégique Programme n° 304 21 -->
 
 - Sous le pilotage des commissaires à la lutte contre la pauvreté, des crédits d’animation et de soutien aux initiatives de solidarité locale permettent le renforcement de dynamiques partenariales et un soutien aux initiatives associatives innovantes et à fort impact. Ces crédits font l’objet de démarches d’évaluation par la Délégation interministérielle à la prévention et à la lutte contre la pauvreté (DIPLP) afin de faire essaimer les projets les plus pertinents dans tous les domaines d’action de la Stratégie.
 
@@ -589,7 +575,6 @@ La lutte contre la précarité alimentaire est menée selon une approche intermi
 La crise sanitaire a démontré la nécessité de renforcer l’accès à l’aide alimentaire pour éviter que les personnes en situation de fragilité ne se trouvent sans solution brutalement en cas de dégradation de leur situation économique et sociale. Elle a également mis en évidence la nécessité de renforcer la coordination des acteurs publics et privés, à toutes les échelles territoriales, pour assurer une réponse adaptée, cohérente, rapide et solide à toutes les personnes qui en ont besoin. Le ministre des solidarités et de la santé, avec les ministres chargés respectivement de l’agriculture, de l’alimentation et du logement, a ainsi lancé le comité national de coordination de la lutte contre la précarité alimentaire (Cocolupa) à l’automne 2020.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Inclusion sociale et protection des personnes Programme n° 304 Présentation stratégique PLF 2023 -->
 
 En 2023, 60 millions d’euros supplémentaires financeront un fonds pour les nouvelles solidarités alimentaires. Ce fonds aura pour objectifs d’améliorer la qualité de l’offre d’aide alimentaire, de réduire l’impact environnemental du système d’aide alimentaire en cohérence avec les attentes de la convention citoyenne et de permettre l’évolution des dispositifs locaux de lutte contre la précarité alimentaire afin de répondre aux objectifs de la loi Égalim (ancrage territorial en circuit de proximité, émancipation et autonomisation des personnes, dignité, insertion sociale).
 
@@ -620,7 +605,6 @@ Dans ce contexte, les crédits déployés localement visent à soutenir priorita
 - Le financement de la gestion du processus de certification professionnelle du travail social et l’accompagnement du changement de ses modalités.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2023 Inclusion sociale et protection des personnes Présentation stratégique Programme n° 304 23 -->
 
 ##### PROTECTION JURIDIQUE DES MAJEURS
 
@@ -641,7 +625,6 @@ Actuellement, un peu moins de la moitié des mesures sont exercées par les fami
 La politique de prévention et de protection de l’enfance vise à garantir la prise en compte des besoins fondamentaux de l’enfant, à soutenir son développement physique, affectif, intellectuel et social et à préserver sa santé, sa sécurité, sa moralité et son éducation, dans le respect de ses droits. Cette mission relève de la responsabilité partagée des départements et de l’État : le département est le chef de file à l’échelon local des politiques de prévention et de protection de l’enfance, mais il revient à l’État d’assurer au niveau national le respect des droits des enfants et de garantir l’égalité des chances aux enfants protégés pour qu’ils puissent se considérer et être considérés comme des enfants comme les autres. Par ailleurs, le respect des droits à la santé, à l’éducation et à l’insertion professionnelle de ces enfants et de ces jeunes relève de la compétence de l’État. Il existe à l’heure actuelle de grandes disparités entre les territoires dans la protection de l’enfance et les réponses aux besoins fondamentaux des enfants sont encore trop inscrits dans une dimension curative plutôt que préventive. Par conséquent, il est indispensable de renforcer la mobilisation et la coordination des services de l’État autour de la protection de l’enfance pour garantir l’accès effectif des enfants protégés aux dispositifs de droit commun dont ils ont la charge.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Inclusion sociale et protection des personnes Programme n° 304 Présentation stratégique PLF 2023 -->
 
 La Secrétaire d’État auprès de la Première ministre, chargée de l’Enfance a donc lancé plusieurs chantiers prioritaires :
 
@@ -664,7 +647,6 @@ Le programme 304 porte également deux contributions de l’État visant à sout
 Enfin, dans le prolongement des actions menées en 2022, des crédits seront mobilisés en 2023 pour soutenir des actions visant un accompagnement global de l’enfant dans ses 1 000 premiers jours de vie qui sont essentiels pour son développement (mesures issues du rapport rendu en septembre 2020 par la commission d’experts présidée par le neuropsychiatre Boris Cyrulnik).
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2023 Inclusion sociale et protection des personnes Présentation stratégique Programme n° 304 25 -->
 
 ##### AIDE À LA VIE FAMILIALE ET SOCIALE DES ANCIENS MIGRANTS DANS LEUR PAYS D’ORIGINE
 
@@ -695,7 +677,6 @@ Le faible recours constaté a motivé la simplification des conditions d’attr
 ##### INDICATEUR 4.1 : Coût moyen des mesures de protection exercées par les services tutélaires
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Inclusion sociale et protection des personnes Programme n° 304 Objectifs et indicateurs de performance PLF 2023 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -732,7 +713,6 @@ Précisions méthodologiques
 Le nombre d’élèves bénéficiaires de ces repas à 1 € ou moins est recensé par l’Agence de Services et de Paiement sur la base des demandes de remboursement quadrimestrielles qui lui sont transmises par les communes et intercommunalités bénéficiaires de l’aide l’État. Un même élève figurant généralement sur plusieurs demandes au cours d’une même année, il n’est pas possible de sommer les données par quadrimestre pour obtenir un total annuel d’élèves bénéficiaires. L’indicateur porte donc sur le nombre d’élèves par quadrimestre le plus élevé de l’année.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Inclusion sociale et protection des personnes Programme n° 304 27 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -782,7 +762,6 @@ Au numérateur : nombre de foyers bénéficiaires de la prime d’activité au 
 Au dénominateur : nombre de foyers bénéficiaires du RSA en T-1 sans revenu d’activité dans la déclaration trimestrielle de ressources (DTR)
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Inclusion sociale et protection des personnes Programme n° 304 Objectifs et indicateurs de performance PLF 2023 -->
 
 Pour l’indicateur 2.1.2 :
 
@@ -831,7 +810,6 @@ Le sous-indicateur 2.1.4 vise à mesurer le maintien dans l’emploi : plus l�
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Inclusion sociale et protection des personnes Programme n° 304 29 -->
 
 Précisions méthodologiques
 
@@ -882,7 +860,6 @@ Le sous-indicateur 2.2.3, se veut également ambitieux puisqu’il cible 78,5 %
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Inclusion sociale et protection des personnes Programme n° 304 Objectifs et indicateurs de performance PLF 2023 -->
 
 Précisions méthodologiques
 
@@ -928,7 +905,6 @@ Premier sous-indicateur : nombre d’appels traités par un écoutant du SNATED
 Second sous-indicateur : nombre d’appels transmis aux conseils départementaux / nombre d’appels traités par un écoutant.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Inclusion sociale et protection des personnes Programme n° 304 31 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -968,7 +944,6 @@ Cet indicateur vise à mesurer la politique de convergence tarifaire mise en œu
 Les évolutions des prévisions et des cibles traduisent la poursuite des efforts de rationalisation et de réduction des écarts entre les services les mieux dotés et les moins bien dotés.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Inclusion sociale et protection des personnes Programme n° 304 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1029,7 +1004,6 @@ Les évolutions des prévisions et des cibles traduisent la poursuite des effort
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Inclusion sociale et protection des personnes Programme n° 304 33 -->
 
 <!-- tableau id=p033-t206 pages=33 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -1082,7 +1056,6 @@ Les évolutions des prévisions et des cibles traduisent la poursuite des effort
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Inclusion sociale et protection des personnes Programme n° 304 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1118,7 +1091,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Inclusion sociale et protection des personnes Programme n° 304 35 -->
 
 <!-- tableau id=p035-t560 pages=35-36 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (5)
@@ -1135,10 +1107,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Inclusion sociale et protection des personnes Programme n° 304 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2023 Inclusion sociale et protection des personnes Justification au premier euro Programme n° 304 37 -->
 
 ## Justification au premier euro
 
@@ -1177,7 +1147,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 Le transfert du programme 177 « Hébergement, parcours vers le logement et insertion des personnes vulnérables » à la DIHAL à compter de 2022 a conduit à un travail de clarification des champs d’intervention respectifs de la DGCS et de la DIHAL quant au financement des têtes de réseau associatif sur le champ des politiques d’insertion et d’accès aux droits.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Inclusion sociale et protection des personnes Programme n° 304 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p038-t136 pages=38 -->
 - **Titre** : MESURES DE PÉRIMÈTRE
@@ -1196,7 +1165,6 @@ Cette mesure résulte de l’expérimentation de la recentralisation mise en œu
 Au total, la différence entre la future dépense de RSA pour l’État (+144 M€), qui serait portée sur le programme 304 « Inclusion sociale et protection des personnes » de la mission « Solidarité, insertion et égalité des chances », et le montant total des recettes reprises en 2022 (138 M€) constituerait une mesure nouvelle d’un montant de 6 M€ au profit du département des Pyrénées orientales, marges de manœuvre financière qui permettront notamment au département d’intensifier ses politiques d’insertions.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2023 Inclusion sociale et protection des personnes Justification au premier euro Programme n° 304 39 -->
 
 ### Dépenses pluriannuelles
 
@@ -1232,7 +1200,6 @@ Totaux 14 468 045 702 0 0 0
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Inclusion sociale et protection des personnes Programme n° 304 Justification au premier euro PLF 2023 -->
 
 ### Justification par action
 
@@ -1268,7 +1235,6 @@ L’action 11 finance également :
 L’emploi généralisé des données sur les rémunérations transmises par les entreprises à l’administration pour le calcul des droits permettra d’augmenter le taux de recours aux prestations, de réduire les indus et de lutter contre la fraude, tout en préparant la solidarité à la source. Au total, les trajectoires de dépenses de la prime d’activité et du RSA recentralisé évolueraient d’envrion +0,2 % par an sur la période.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2023 Inclusion sociale et protection des personnes Justification au premier euro Programme n° 304 41 -->
 
 <!-- tableau id=p041-t156 pages=41 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1309,7 +1275,6 @@ Le financement de cette aide est financé sur les crédits du programme 304 et, 
 Les sous-jacents de l’estimation du coût budgétaire de la prime de Noël 2023 tiennent compte des  prévisions du nombre de bénéficiaires réalisées par la CNAF et par Pôle emploi.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Inclusion sociale et protection des personnes Programme n° 304 Justification au premier euro PLF 2023 -->
 
 ##### RSA JEUNES
 
@@ -1341,7 +1306,6 @@ L’article 132 de loi du 21 février 2022 relative à la différenciation, la d
 Les crédits de l’action 13 visent à soutenir les pratiques innovantes portées soit par le secteur social, et notamment les acteurs associatifs, soit par des services déconcentrés œuvrant dans le champ de la lutte contre la pauvreté et de la cohésion sociale. Ils financent également certaines évolutions des systèmes d’information permettant la mise en œuvre des dispositifs financés par le programme 304.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2023 Inclusion sociale et protection des personnes Justification au premier euro Programme n° 304 43 -->
 
 <!-- tableau id=p043-t156 pages=43 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1386,7 +1350,6 @@ L’enveloppe de 4,7 M€ dédiée à la lutte contre la précarité menstruell
 - Amplifier les actions des opérateurs favorisant la collecte et la redistribution de protections périodiques : collecte solidaire, installation de distributeurs dans les centres d’hébergement…
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Inclusion sociale et protection des personnes Programme n° 304 Justification au premier euro PLF 2023 -->
 
 - Sensibiliser sur les menstruations et le bon usage de protections périodiques pour les femmes précaires et les intervenants sociaux.
 
@@ -1424,7 +1387,6 @@ La politique de lutte contre la précarité alimentaire menée par l’État a p
 L’aide alimentaire consiste en la mise à disposition de produits aux personnes les plus démunies gratuitement ou contre une participation symbolique.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2023 Inclusion sociale et protection des personnes Justification au premier euro Programme n° 304 45 -->
 
 Outre les crédits inscrits sur l’action 14 du programme 304, le financement de l’aide alimentaire bénéficie de l’apport des crédits européens. Le FSE+, depuis 2022 (précédemment FEAD), cofinance les marchés d’achat de denrées passés par FranceAgrimer (total de 647 M€ sur 2022-2027 dont 582 M€ de crédits FSE+ et 65 M€ de crédits correspondant, sur la période, aux 10 % de cofinancement national obligatoire imputés sur le P304).
 
@@ -1459,7 +1421,6 @@ Le montant consacré à l’aide alimentaire en 2023 est de 117,2 M€ en AE et
 Au titre du programme « soutien européen à l’aide alimentaire » dont la DGCS est l’autorité de gestion, le taux de cofinancement du FSE+ est fixé à 90 % (alors que le FEAD bénéficiait d’un taux de cofinancement européen de 85 % sur 2014-2020) ; les 10 % restant sont financés par le programme 304.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Inclusion sociale et protection des personnes Programme n° 304 Justification au premier euro PLF 2023 -->
 
 Le financement porte sur les marchés d’achat et de logistique de distribution des denrées conclus par FranceAgrimer ainsi que sur les forfaits « logistique » et « mesures d’accompagnement » dont bénéficient les quatre associations partenaires.
 
@@ -1492,7 +1453,6 @@ La mise en place d’un fonds pour les nouvelles solidarités alimentaires répo
 Ainsi, ce fonds, doté de 60 M€, aura pour objectifs d’améliorer la qualité de l’offre d’aide alimentaire, réduire l’impact environnemental du système d’aide alimentaire en cohérence avec les attentes de la convention citoyenne, et permettre l’évolution des dispositifs locaux de lutte contre la précarité alimentaire afin de répondre aux objectifs de la loi Égalim (ancrage territorial en circuit de proximité, émancipation et autonomisation des personnes, dignité, insertion sociale).
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2023 Inclusion sociale et protection des personnes Justification au premier euro Programme n° 304 47 -->
 
 #### ACTION (0,0 %)
 
@@ -1530,7 +1490,6 @@ Enfin, depuis 2015, l’action intègre également les dépenses liées au proce
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Inclusion sociale et protection des personnes Programme n° 304 Justification au premier euro PLF 2023 -->
 
 ##### QUALIFICATION EN TRAVAIL SOCIAL : 1,4 M€
 
@@ -1567,7 +1526,6 @@ Le ministère a, en effet, en charge l’indemnisation des membres de jurys dans
 En 2023, les crédits couvrant les dépenses d’indemnisation des membres de jurys relevant du titre 2 s’élèvent à 1,7 M€. Ceux relevant du titre 3 s’élèvent à 2,4 M€.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2023 Inclusion sociale et protection des personnes Justification au premier euro Programme n° 304 49 -->
 
 #### ACTION (5,5 %)
 
@@ -1607,7 +1565,6 @@ Le montant total des crédits s’élève 801,9 M€ en AE et en CP (exercice d
 La dotation destinée au financement des services mandataires s’élève à 641,2 M€, hors revalorisations et mesures spécifiques. La détermination de cette dotation tient compte de l’évolution retenue, au niveau national, de la valeur du point service. Le point service est calculé en divisant le total des budgets des services mandataires par le total de points, qui correspond à la charge de travail des services mandataires. Celle-ci est mesurée à partir d’une cotation en points des mesures évaluée selon trois critères : la nature de la mesure, le lieu de vie de la personne (domicile ou établissement) et la période d’exercice de la mesure (ouverture, fermeture et gestion courante). Plus la charge de travail correspondant à une situation est importante, plus le nombre de points alloués est élevé.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Inclusion sociale et protection des personnes Programme n° 304 Justification au premier euro PLF 2023 -->
 
 La maîtrise, au niveau national, de l’évolution de la valeur du point service permet de répondre à l’objectif de réduction des écarts entre les services les plus dotés et les moins dotés.
 
@@ -1637,7 +1594,6 @@ La dotation de cette action intègre également le financement de l’informatio
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2023 Inclusion sociale et protection des personnes Justification au premier euro Programme n° 304 51 -->
 
 Les crédits de l’action 17 du programme 304 financent principalement :
 
@@ -1682,7 +1638,6 @@ Le montant total des crédits s’élève à 315,7 M€ en AE et en CP contre 2
 Ces dépenses de fonctionnement recouvrent essentiellement les honoraires d’avocats des pupilles de l’État mises en cause dans une procédure juridictionnelle ou victimes d’infraction et parties civiles à une action pénale.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Inclusion sociale et protection des personnes Programme n° 304 Justification au premier euro PLF 2023 -->
 
 ##### GIP FRANCE ENFANCE PROTEGEE (GIP FEP) : 4,8 M€
 
@@ -1729,7 +1684,6 @@ Cette réforme fait suite au rapport de la mission conjointe entre l’État et 
 La loi n° 2022-140 du 7 février 2022 relative à la protection des enfants a rendu obligatoire l’utilisation de la base de données d’appui à l’évaluation de la minorité (AEM).
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2023 Inclusion sociale et protection des personnes Justification au premier euro Programme n° 304 53 -->
 
 Par ailleurs, la contribution exceptionnelle de l’État aux dépenses d’aide sociale à l’enfance au titre des MNA mise en œuvre depuis 2018 est reconduite en 2023.
 
@@ -1768,7 +1722,6 @@ En 2022, 6,1 M€ sont mobilisés pour accompagner le déploiement de 101 unit
 Afin de renforcer le maillage existant, il est proposé de passer d’une UAPED par département à une UAPED par juridiction, dans un contexte où on assiste à une prise de conscience des violences notamment sexuelles faites aux enfants, s’accompagnant d’un renforcement des outils à destination des professionnels pour mieux repérer ces violences au travers des différentes actions gouvernementales (plan de lutte contre la prostitution, plan de lutte contre les violences sexuelles intrafamiliales, travaux de la CIIVISE, etc.).
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Inclusion sociale et protection des personnes Programme n° 304 Justification au premier euro PLF 2023 -->
 
 Ainsi la création de 63 unités supplémentaires dont le déploiement sera lissé sur 3 ans (2023-2025) est prévu à raison de 21 nouvelles unités par an. Les moyens nouveaux accompagnant cette proposition sont de 1,26  M€ supplémentaires par an.
 
@@ -1812,7 +1765,6 @@ L’État participera à hauteur de 30 % des dépenses exposées par les dépar
 L’aide à la réinsertion familiale et sociale (ARFS) a été instituée, concomitamment à la mise en place de l’allocation de solidarité pour les personnes âgées (ASPA), par l’article 58 de la loi n° 2007-290 du 5 mars 2007 instituant le droit au logement opposable et portant diverses mesures en faveur de la cohésion sociale. Elle a par la suite été modifiée par l’article 16 de la loi n° 2014-173 du 21 février 2014 de programmation pour la ville et la cohésion urbaine et est entrée en vigueur le 1er janvier 2016 avec la publication du décret n° 2015-1239 du 6 octobre 2015.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2023 Inclusion sociale et protection des personnes Justification au premier euro Programme n° 304 55 -->
 
 Cette aide financière est destinée à accompagner le rapprochement familial des travailleurs migrants âgés et, plus spécifiquement, de la population des « chibanis », qui partagent leur vie entre leur pays d’origine et des foyers de travailleurs migrants ou résidences sociales en France. Elle répond au besoin de sécuriser leurs droits sociaux lorsqu’ils effectuent des séjours de longue durée dans leur pays d’origine (plus de 6 mois par an), c’est-à-dire de continuer à percevoir une prestation comparable au minimum vieillesse, ce qui est impossible avec l’ASPA qui suppose de résider en France.
 
@@ -1846,7 +1798,6 @@ Compte tenu de l’amorçage du nouveau dispositif plus lent que prévu, la mont
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Inclusion sociale et protection des personnes Programme n° 304 Justification au premier euro PLF 2023 -->
 
 Les crédits de cette action soutiennent la stratégie nationale de prévention et de lutte contre la pauvreté portée par le Gouvernement. Cette stratégie, pilotée par la délégation interministérielle à la prévention et à la lutte contre la pauvreté des enfants et des jeunes, vise à réduire les inégalités en s’attaquant aux racines de la pauvreté. D’abord prévue pour les enfants et jeunes, elle concerne désormais l’ensemble de la population en situation de pauvreté.
 
@@ -1883,7 +1834,6 @@ Le budget 2023 de l’action 19 permettra par ailleurs de conforter plusieurs pr
 - L’accès à l’alimentation de qualité pour tous, avec une montée en puissance des crédits consacrés à la mesure « cantines à 1 € » (+7 M€), en parallèle de la mise en place d’un fonds dédié aux nouvelles solidarités alimentaires également porté sur le programme 304. Concernant la mesure « petits déjeuners », une meilleure complémentarité entre les crédits de l’État, issus du programme 304, et les crédits européens du programme « Lait et fruits » sera recherchée, avec une priorité donnée aux territoires d’Outre-Mer pour ce qui concerne les crédits de l’État.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2023 Inclusion sociale et protection des personnes Justification au premier euro Programme n° 304 57 -->
 
 - La lutte contre le non recours et l’accès aux droits avec le lancement d’une expérimentation « territoires 100 % accès aux droits » qui permettra d’approfondir les démarches initiées depuis 2019 dans le cadre des CALPAE, qui sera dotée de 2 M€ et viendra enrichir le chantier de la solidarité à la source.
 
@@ -1917,7 +1867,6 @@ L’action 21 finance des prestations d’aide sociale à destination des person
 L’État assure également la gestion et le financement d’autres allocations individuelles relevant de l’aide sociale dont l’allocation différentielle pour personne handicapée (en extinction depuis la mise en place de l’allocation aux adultes handicapés) et l’allocation simple d’aide à domicile pour les personnes âgées ne remplissant pas les conditions d’accès à l’allocation de solidarité aux personnes âgées (ASPA).
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Inclusion sociale et protection des personnes Programme n° 304 Justification au premier euro PLF 2023 -->
 
 L’enveloppe de cette action est revalorisée de 2 M€ par rapport à la loi de finances initiale 2022 afin de tenir compte de l’augmentation des frais de séjour en établissement (personnes âgées et handicapées), qui représentent plus de 88  % des dépenses.
 
@@ -1933,7 +1882,6 @@ L’enveloppe de cette action est revalorisée de 2 M€ par rapport à la loi 
 Pas de crédits de mobilisés pour 2023 sur cette action.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2023 Inclusion sociale et protection des personnes Justification au premier euro Programme n° 304 59 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1970,7 +1918,6 @@ En application de la loi du 7 février 2022 relative à la protection des enfant
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Inclusion sociale et protection des personnes Programme n° 304 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p060-t140 pages=60 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -1989,7 +1936,6 @@ En application de la loi du 7 février 2022 relative à la protection des enfant
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2023 Inclusion sociale et protection des personnes Opérateurs Programme n° 304 61 -->
 
 ## Opérateurs
 
@@ -2016,7 +1962,6 @@ En application de la loi du 7 février 2022 relative à la protection des enfant
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Inclusion sociale et protection des personnes Programme n° 304 Opérateurs PLF 2023 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -2046,7 +1991,6 @@ Dans la mesure où l’agence française de l’adoption (AFA) devrait être fus
 ##### MINISTRE CONCERNÉE : ÉLISABETH BORNE, PREMIÈRE MINISTRE
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Handicap et dépendance Programme n° 157 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -2073,7 +2017,6 @@ De nombreuses mesures issues des engagements de la CNH et du CIH ont été mises
 Le PLF 2023 confirme cette trajectoire et prend acte des conséquences de la hausse des prix à la consommation sur les ménages les plus fragiles. La revalorisation anticipée des prestations sociales (dont les pensions d’invalidité et l’AAH), la déconjugalisation de l’AAH et la reprise en base des crédits du plan de relance au profit de l’accompagnement dans l’emploi des personnes en situation de handicap sont autant de mesures qui s’inscrivent dans cette démarche.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2023 Présentation stratégique Handicap et dépendance Programme n° 157 65 -->
 
 ##### La politique en faveur des personnes en situation de handicap
 
@@ -2098,7 +2041,6 @@ La déconjugalisation de l’AAH bénéficiera à 160 000 allocataires (dont 80
 Au total, l’enveloppe dédiée à l’AAH aura progressé de 38 % entre la loi de finances pour 2017 et le projet de loi de finances pour 2023, représentant 3,5 Md€ supplémentaires par an pour les personnes en situation de handicap.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Handicap et dépendance Programme n° 157 Présentation stratégique PLF 2023 -->
 
 ##### Le programme finance également l’ « aide au poste » versée par l’État aux ESAT, au titre de la garantie de rémunération des travailleurs handicapés (GRTH). Cette aide bénéficie à quelque 120 000 personnes employées en ESAT.
 
@@ -2131,7 +2073,6 @@ En 2023, il s’agira de poursuivre les travaux engagés en 2022 et en particuli
 - De garantir les coopérations territoriales compte tenu de la pluralité des intervenants en utilisant le levier qu’est le Plan régional pour l’insertion des travailleurs handicapés (PRITH).
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2023 Présentation stratégique Handicap et dépendance Programme n° 157 67 -->
 
 En appui au déploiement des plateformes, ont été missionnés :
 
@@ -2156,7 +2097,6 @@ La politique de prévention et de lutte contre la maltraitance, compte tenu du c
 Au titre des actions de pilotage national de la DGCS, le programme «  Handicap et dépendance » finance notamment une participation aux instituts nationaux de jeunes sourds et aveugles, au fonctionnement des centres régionaux d’étude, d’actions et d’informations en faveur des personnes en situation de vulnérabilité (CREAI) et au centre national d’information sur la surdité (CNIS).
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Handicap et dépendance Programme n° 157 Présentation stratégique PLF 2023 -->
 
 Le programme 157 attribue également des subventions aux associations et fédérations nationales œuvrant en faveur des personnes handicapées ou âgées dépendantes.
 
@@ -2179,7 +2119,6 @@ Enfin, le programme 157 soutiendra en 2023 la création d’un portail national 
 ##### INDICATEUR 3.1 : Part des allocataires de l'AAH percevant une rémunération d'activité
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Handicap et dépendance Programme n° 157 69 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2196,7 +2135,6 @@ Pour un meilleur service aux usagers, un télé-service complète le SI afin de 
 L’ajout en 2022 de deux sous-indicateurs permettant de distinguer les taux départementaux des accords sur décision de renouvellement de l’AAH-1 et de l’AAH-2 est un levier pour objectiver plus précisément les constats et s’assurer de l’égalité de traitement des usagers sur l’ensemble du territoire national.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Handicap et dépendance Programme n° 157 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -2245,7 +2183,6 @@ L’objectif poursuivi a toujours été d’orienter cet indicateur à la baiss
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Handicap et dépendance Programme n° 157 71 -->
 
 Précisions méthodologiques
 
@@ -2292,7 +2229,6 @@ L’insertion professionnelle des personnes en situation de handicap est un él�
 - La mobilisation et la modernisation des structures de travail en milieu protégé pour favoriser les sorties vers le milieu ordinaire et offrir une souplesse d’insertion liée à un accompagnement adapté ;
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Handicap et dépendance Programme n° 157 Objectifs et indicateurs de performance PLF 2023 -->
 
 - La contribution du service public de l’emploi par le développement d’actions d’insertion au profit des travailleurs handicapés. Cette contribution peut être appréciée par le nombre relatif de travailleurs handicapés dans les mesures et dispositifs de la politique de l’emploi en milieu ordinaire et de la formation professionnelle ;
 
@@ -2319,7 +2255,6 @@ Un décret en Conseil d’État contresigné par le ministre des solidarités, d
 La mise en œuvre de ce plan qui va se poursuivre dans les années à venir conduit à redéfinir et à accroître le nombre d’indicateurs concernant les ESAT pour mettre en capacité les décideurs publics d’évaluer sur la durée l’impact de cette réforme dont les différents volets et mesures ont été coconstruits avec les représentants du secteur.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Handicap et dépendance Programme n° 157 73 -->
 
 Les 5 indicateurs sont les suivants :
 
@@ -2380,7 +2315,6 @@ Mode de calcul : Nombre de travailleurs handicapés en double activité (en ESA
 [^2]: [2] AGEFIPH : Association de Gestion du Fonds pour l’Insertion Professionnelle des personnes Handicapées
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Handicap et dépendance Programme n° 157 Objectifs et indicateurs de performance PLF 2023 -->
 
 Sous-indicateur 2.1.5
 
@@ -2433,7 +2367,6 @@ Source des données  : CNAF, fichier BENETRIM, CCMSA (Siperf-AAH).
 Mode de calcul  : allocataires de l’AAH percevant des ressources d’activité professionnelle propres en milieu ordinaire / allocataires de l’AAH de moins de 62 ans.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Handicap et dépendance Programme n° 157 75 -->
 
 Sous-indicateur 3.1.3
 
@@ -2452,7 +2385,6 @@ Mode de calcul : bénéficiaires de l’AAH percevant des ressources d’activ
 Ces cibles s’inscrivent dans une politique volontariste portée par le gouvernement s’agissant de l’emploi et de la rémunération y compris des BAAH. Une tendance à la hausse est ainsi souhaitée.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Handicap et dépendance Programme n° 157 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -2485,7 +2417,6 @@ Ces cibles s’inscrivent dans une politique volontariste portée par le gouvern
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Handicap et dépendance Programme n° 157 77 -->
 
 <!-- tableau id=p077-t226 pages=77 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -2526,7 +2457,6 @@ Ces cibles s’inscrivent dans une politique volontariste portée par le gouvern
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Handicap et dépendance Programme n° 157 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -2568,7 +2498,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Handicap et dépendance Programme n° 157 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p080-t305 pages=80 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (3)
@@ -2598,7 +2527,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Handicap et dépendance Programme n° 157 81 -->
 
 <!-- tableau id=p081-t514 pages=81 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (3)
@@ -2613,7 +2541,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Handicap et dépendance Programme n° 157 Justification au premier euro PLF 2023 -->
 
 ## Justification au premier euro
 
@@ -2630,7 +2557,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Handicap et dépendance Programme n° 157 83 -->
 
 ### Dépenses pluriannuelles
 
@@ -2666,7 +2592,6 @@ Totaux 14 083 462 101 0 0 0
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Handicap et dépendance Programme n° 157 Justification au premier euro PLF 2023 -->
 
 ### Justification par action
 
@@ -2708,7 +2633,6 @@ Une personne dont le taux d’incapacité est égal ou supérieur à 80 % est 
 Les conditions administratives appréciées par les organismes payeurs pour la liquidation de la prestation sont de plusieurs ordres (nationalité ou régularité du séjour, résidence, âge et ressources du bénéficiaire). Le cas échéant - et jusqu’à la déconjugalisation de l’AAH, qui interviendra au plus tard au 1 er octobre 2022 -, les ressources du conjoint, concubin ou partenaire de PACS, affectées d’un abattement spécifique, peuvent faire varier le montant d’AAH perçu par le bénéficiaire (AAH-1 et AAH-2).
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Handicap et dépendance Programme n° 157 85 -->
 
 Les dépenses d’AAH ici retracées comprennent le financement de l’allocation dans son ensemble ainsi que de ses compléments : la majoration pour la vie autonome (permettant de faire face aux dépenses liées au handicap comme l’adaptation du logement et le complément de ressources. Pour la percevoir, il faut remplir des conditions liées notamment au logement, à la perception de l’AAH à taux plein et au taux d’incapacité  : 80 % au minimum). Depuis le 1er décembre 2019, le complément de ressources a été supprimé pour les nouveaux bénéficiaires au profit de la majoration pour la vie autonome. Les anciens bénéficiaires du complément peuvent toutefois continuer d’en disposer pendant une durée de dix ans à compter de cette date, y compris à l’occasion d’une demande de renouvellement du droit à l’AAH.
 
@@ -2738,7 +2662,6 @@ La loi de finances rectificative du 16 août 2022 a ouvert les crédits nécessa
 Plusieurs mesures de simplification ont par ailleurs été mises en œuvre Depuis le 1er janvier 2019 et l’entrée en vigueur du décret n° 2018-1222 du 24 décembre 2018 portant diverses mesures de simplification dans le champ du handicap, l’AAH peut désormais être attribuée sans limitation de durée aux personnes qui présentent un taux d’incapacité permanente égal ou supérieur à 80 % et des limitations d’activité non susceptibles d’évolution favorable. La durée maximale d’attribution de l’AAH accordée aux personnes dont le taux d’incapacité est compris entre 50  % et 80 % a pour sa part été portée de cinq à dix ans avant renouvellement éventuel (article R.821-5 du CASF en vigueur depuis le 1er janvier 2020).
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Handicap et dépendance Programme n° 157 Justification au premier euro PLF 2023 -->
 
 De plus, en application de l’article 82 de la loi n° 2019-1446 du 24 décembre 2019 de financement de la sécurité sociale, les bénéficiaires de l’allocation aux adultes handicapés qui atteignent l’âge légal de départ à la retraite n’ont plus l’obligation, à compter du 1er juillet 2020, de déposer une demande de pension de retraite auprès des organismes de retraite afin d’obtenir liquidation de leurs droits. En effet, la liquidation des droits est désormais automatisée sans démarche à accomplir. Cette mesure ne s’applique toutefois pas aux bénéficiaires qui continuent d’exercer une activité professionnelle après l’âge légal de départ à la retraite et à ceux qui s’opposeraient à cette automaticité.
 
@@ -2764,7 +2687,6 @@ La convention d’objectifs et de gestion de la Caisse nationale de solidarité 
 Les crédits de l’action 12 portent le financement par l’État de l’aide au poste dans le cadre de la garantie de rémunération des travailleurs handicapés (GRTH).
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Handicap et dépendance Programme n° 157 87 -->
 
 En complément de la part directement financée par l’ESAT qui doit être au moins égale à 5 % du SMIC, l’aide au poste permet la compensation par l’État des charges supportées par les ESAT au titre de la rémunération, des cotisations sociales afférentes, de la contribution au titre du compte personnel de formation (CPF), du financement partiel de la formation professionnelle continue et de la prévoyance des travailleurs handicapés admis dans ces établissements et services médico-sociaux, dans les conditions définies par les articles L. 243-4 et suivants du code de l’action sociale et des familles (articles R243-5 à R243-10 de la partie réglementaire).
 
@@ -2787,7 +2709,6 @@ Un décret en Conseil d’État contresigné par le ministre des solidarités, d
 Ce plan ne modifie pas les paramètres de la GRTH mais invite les ESAT à financer la mise en place d’une complémentaire santé pour les travailleurs qu’ils accompagnent et à renforcer leur politique d’intéressement aux excédents d’exploitation de l’ESAT, en particulier en versant à leurs travailleurs la prime de partage de la valeur (PPV) dont le régime est fixé par la loi du 16 août 2022 portant mesures d’urgence pour la protection du pouvoir d’achat. La PPV des travailleurs d’ESAT est exonérée de toutes charges sociales et fiscales dans la limite de 6000  € par bénéficiaire et par année civile pour les ESAT qui la mettent en œuvre.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Handicap et dépendance Programme n° 157 Justification au premier euro PLF 2023 -->
 
 En 2023, le projet de dématérialisation des bordereaux déclaratifs mensuels envoyés actuellement sous format papier par les ESAT (établissement et service d’aide par le travail) à l’ASP (agence service paiement) se poursuivra également.
 
@@ -2817,7 +2738,6 @@ En parallèle, la mesure-socle du Ségur qui prévoit la compensation intégrale
 L’action 13 « Pilotage du programme et animation des politiques inclusives » porte les crédits dédiés à l’emploi accompagné, qui constitue un enjeu majeur pour l’insertion durable des personnes handicapées dans le milieu de travail ordinaire. Compte tenu de l’évolution des profils accueillis et des progrès accomplis en vue de l’inclusion scolaire du plan grand nombre en milieu ordinaire depuis la loi du 11 février 2005, les besoins des personnes handicapées évoluent. Ce dispositif a pour objet d’apporter une réponse, sur décision d’orientation de la CDAPH, aux personnes ayant un projet d’insertion en milieu ordinaire de travail, nécessitant néanmoins un accompagnement médico-social et professionnel du binôme « employeur – employé ».
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Handicap et dépendance Programme n° 157 89 -->
 
 L’action 13 finance par ailleurs le développement de la politique de bientraitance envers les personnes âgées et les personnes handicapées dont les grands axes sont constitués par :
 
@@ -2856,7 +2776,6 @@ Le pilotage et l’animation de ce réseau d’acteurs reposent ainsi sur trois 
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Handicap et dépendance Programme n° 157 Justification au premier euro PLF 2023 -->
 
 ##### Les instituts nationaux pour jeunes aveugles et pour jeunes sourds (INJA/S) (15,0 M€)
 
@@ -2889,7 +2808,6 @@ Le développement de l’emploi accompagné constitue un enjeu majeur pour l’i
 Le dispositif d’emploi accompagné a été créé par la loi du 8 août 2016 relative au travail, à la modernisation du dialogue social et à la sécurisation des parcours professionnels. Il permet l’accompagnement vers et dans l’emploi ordinaire des travailleurs reconnus handicapés au moyen d’un dispositif qui combine un accompagnement médico- social et un accompagnement à visée d’insertion professionnelle des travailleurs handicapés. L’objectif est d’offrir, tant aux personnes handicapées qu’à leurs employeurs, un soutien souple et adapté à leurs besoins. Ce soutien existe tout au long du parcours professionnel et les travailleurs handicapés y sont orientés sur prescription de la commission des droits et de l’autonomie des personnes handicapées (CDAPH) en complément de la décision d’orientation en milieu ordinaire de travail.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Handicap et dépendance Programme n° 157 91 -->
 
 En 2020, dans le cadre de la gestion de la crise sanitaire liée à la Covid -19, plusieurs mesures ont été mises en œuvre pour soutenir le dispositif. La prescription de l’emploi accompagné a été, dans un premier temps étendue au service public de l’emploi (Article 74 de la LFR de juillet 2020). Afin d’accompagner davantage de travailleurs en situation de handicap, 5 M€ supplémentaires ont ensuite été déployés en 2020 au profit de ce dispositif, qui bénéficie également de cofinancements croissants de la part du FIPHFP et de l’AGEFIPH. Cet effort a été repris en base en 2021 avec l’inscription en LFI d’une enveloppe de 14,9 M€ au titre de l’emploi accompagné.
 
@@ -2914,7 +2832,6 @@ En 2021, le dispositif a évolué afin de fonctionner sous la forme de plateform
 La circulaire N° DGCS/SD3B/SD5A/DGEFP/METH/2021/237 du 31 décembre 2021 relative au fonctionnement et au déploiement des dispositifs emploi accompagné en mode plateforme a pour objet d’accompagner les agences régionales de santé (ARS) et les directions régionales de l’économie, de l’emploi, du travail et des solidarités (DREETS) dans l’évolution et le déploiement des dispositifs d’emploi accompagné en mode plateforme, de cadrer la phase transitoire et de présenter la première version d’un nouvel outil de remontée des données et de pilotage.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Handicap et dépendance Programme n° 157 Justification au premier euro PLF 2023 -->
 
 En LFI 2022, le montant de l’enveloppe dédiée à l’emploi accompagné s’élevait à 14,9 M€. En parallèle du financement du programme 157, l’emploi accompagné a bénéficié également, dans le cadre du plan de relance, de crédits exceptionnels au sein du programme 364 « cohésion » à hauteur de 15 M€ (7,5 M€ en 2021 et 7,5 M€ en 2022).
 
@@ -2947,7 +2864,6 @@ Les CREAI, institués en 1964 pour apporter un appui à l’État et à tous les
 Les CREAI interviennent aujourd’hui dans chacune des régions, dans le domaine du handicap, qui reste le cœur de leur activité, mais aussi dans le champ de l’accompagnement des personnes âgées, de la protection de l’enfance et des majeurs, et de l’exclusion. Ils exercent des fonctions de conseil et d’appui aux acteurs, d’observation, d’étude, d’évaluation et de formation.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Handicap et dépendance Programme n° 157 93 -->
 
 La loi n° 2015-1776 du 28 décembre 2015 relative à l’adaptation de la société au vieillissement par son article 78 modifiant l’article L.312-4 du CASF reconnaît le rôle et la contribution des CREAI à l’élaboration et à la mise en œuvre des politiques sociales, en indiquant qu’ils « contribuent, en réponse à la demande des autorités compétentes pour l’élaboration des schémas d’organisation sociale et médico-sociale, à l’analyse des besoins et de l’offre, ainsi qu’à toute action liée à la mise en œuvre des schémas ».
 
@@ -2982,7 +2898,6 @@ Un montant de 60 000 € en AE=CP est destiné à des actions ponctuelles de p
 - 25 partenaires institutionnels (majoritairement des conseils départementaux) conventionnés avec la Fédération
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Handicap et dépendance Programme n° 157 Justification au premier euro PLF 2023 -->
 
 Ces différents volets s’inscrivent dans la nouvelle stratégie de prévention et de lutte contre la maltraitance déclinée en un plan d’actions pluriannuel 2021-2023.
 
@@ -3017,7 +2932,6 @@ Les crédits au titre de l’action 13, qui s’élèvent à 0,9 M€ pour 2023
 En 2023, l’enveloppe de crédits permettra principalement de soutenir l’action d’associations identifiées comme « têtes de réseau » mais également le financement de dispositifs à portée nationale ou expérimentale.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Handicap et dépendance Programme n° 157 95 -->
 
 ##### Les subventions nationales à des associations – secteur personnes handicapées (0,28 M€)
 
@@ -3028,7 +2942,6 @@ En 2023, l’enveloppe de crédits permettra principalement de soutenir l’acti
 [^2]: [2] Le marché public prévu dans le cadre du PLF 2021 et intégrant les AE et CP nécessaires pour le financement de la fédération et de son réseau (niveau central et déconcentré) risquait de fragiliser le fonctionnement et l’activité du 3977 et n’a pas été retenu. Une nouvelle convention pluriannuelle d’objectifs (CPO) 2021-2023 conclue avec la Fédération au niveau national est apparue plus adaptée. Cette convention ne permet pas, néanmoins, d’intégrer le financement du réseau territorial. Des crédits ont par conséquent, comme les années précédentes, été déployés en AE = CP (en plus de l’annuité 2022 de la CPO) pour ces centres.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Handicap et dépendance Programme n° 157 Justification au premier euro PLF 2023 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -3073,7 +2986,6 @@ En 2023, l’enveloppe de crédits permettra principalement de soutenir l’acti
 ##### MINISTRE CONCERNÉE : ÉLISABETH BORNE, PREMIÈRE MINISTRE
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Égalité entre les femmes et les hommes Programme n° 137 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -3108,7 +3020,6 @@ L’ensemble des actions portées par le programme est conduit dans le cadre de 
 La prévention et la lutte contre les violences faites aux femmes constitue une priorité du Président de la République et de son gouvernement, s’inscrivant dans le cadre de la grande cause du quinquennat en faveur de l’égalité entre les femmes et les hommes.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2023 Égalité entre les femmes et les hommes Présentation stratégique Programme n° 137 99 -->
 
 Cette priorité s’est notamment concrétisée au cours de ces dernières années par l a loi n° 2018-703 du 3 août 2018 relative à la lutte contre les violences sexistes et sexuelles, par les mesures adoptées lors du Grenelle des violences conjugales dont découle l’adoption des lois du 29 décembre 2019 et du 31 juillet 2020 renforçant la prévention mais également la répression à l’encontre des actes de violences au sein du couple.
 
@@ -3137,7 +3048,6 @@ La crise sanitaire connue par le pays en 2020 a mis en lumière la répartition 
 De 2023 à 2025, le ministère en charge de l’Égalité renforcera son action sur le volet mixité des métiers, par exemple dans les métiers du numérique, et le soutien à des projets en faveur de l’autonomie et de l’insertion professionnelles des femmes, ainsi que pour l’entrepreneuriat des femmes.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Égalité entre les femmes et les hommes Programme n° 137 Présentation stratégique PLF 2023 -->
 
 L’accès au marché du travail des femmes éloignées de l’emploi, dont les femmes cheffes de familles monoparentales, constitue également une des priorités majeures pour le ministère en charge de l’Égalité.
 
@@ -3160,7 +3070,6 @@ Les thématiques relatives aux enjeux de l’égalité femmes-hommes sont désor
 La Commission européenne a présenté, le 5 mars 2020, sa nouvelle « Stratégie en faveur de l’égalité entre les hommes et les femmes en Europe 2020-2025 ». Celle-ci définit des mesures clés pour les cinq prochaines années et s’engage à veiller à ce que la Commission intègre une perspective d’égalité dans tous les domaines d’action de l’Union européenne (UE). Favorable à cette stratégie, en décembre 2019, la France a rejoint l’« Initiative de Stockholm » en signant avec neuf de ses homologues européens une déclaration à l’intention de la nouvelle Commission européenne l’invitant à discuter des moyens de garantir l’intégration d’une perspective d’égalité entre les femmes et les hommes dans l’élaboration des politiques de l’UE et de renforcer durablement l’intégration de la dimension de genre dans l’UE lors des prochaines présidences. La présidence française du Conseil de l’Union européenne en 2022 a été l’occasion de porter au niveau européen avec les autres États membres les sujets d’égalité, avec notamment la réunion des ministres de l’Égalité le 31 janvier 2022 et les travaux engagés avec le trio des Présidences. Sous l’impulsion de la présidence française, la directive « Women on boards », bloquée depuis dix ans au Conseil, a pu enfin être adoptée et le premier trilogue sur le projet de directive sur la transparence salariale a pu se tenir.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2023 Égalité entre les femmes et les hommes Présentation stratégique Programme n° 137 101 -->
 
 En termes de pilotage, le ministère en charge de l’Égalité s’appuie au principal sur la Direction générale de la cohésion sociale, dont le directeur général est le délégué interministériel des droits des femmes, et en son sein plus particulièrement sur le Service des droits des femmes et de l’égalité ainsi que sur le réseau territorial des droits des femmes, placé sous l’autorité des préfets. Ces services coordonnent et animent la déclinaison locale des politiques nationales et mettent en place des mesures adaptées aux besoins locaux. Pour ce faire, ils mobilisent différents leviers, budgétaires (près de 75 % des crédits du programme 137 sont déconcentrés), partenariaux, avec les collectivités locales et les réseaux associatifs. Le réseau des hauts fonctionnaires à l’égalité des droits (HFE), constitue également un relais efficace dans tous les ministères pour la mise en œuvre des politiques d’égalité.
 
@@ -3181,7 +3090,6 @@ En termes de pilotage, le ministère en charge de l’Égalité s’appuie au pr
 ##### INDICATEUR 3.1 : Déploiement des parcours de sortie de prostitution (PSP)
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Égalité entre les femmes et les hommes Programme n° 137 Objectifs et indicateurs de performance PLF 2023 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3204,7 +3112,6 @@ S’agissant des CIDFF, leur action s’inscrit dans l’objectif de favoriser n
 Il s’agit de veiller à la qualité du service rendu par les CIDFF via la délivrance d’une information juridique spécifique adaptée aux besoins du public reçu sur l’ensemble du territoire avec notamment l’organisation efficiente de permanences.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Égalité entre les femmes et les hommes Programme n° 137 103 -->
 
 Il est à relever un impact de la crise sanitaire de la COVID-19 sur le service d’écoute et d’information aux femmes victimes de violences proposé par les CIDFF, sachant que la très grande majorité des appels téléphoniques reçus par les CIDFF lors du confinement a concerné les violences au sein du couple (ou entre ex-conjoints).
 
@@ -3245,7 +3152,6 @@ Au regard de l’activité sur 2021 et le 1er semestre 2022, il ressort toutefoi
 Un temps de calage plus long est aussi à prévoir, en lien avec l’extension des horaires, pour une prise en charge plus efficiente des appels reçus. Pour ces motifs, l’objectif de qualité de service pour 2023 est revu à la baisse (75  %), avec toutefois une progression attendue sur la période 2023-2025.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Égalité entre les femmes et les hommes Programme n° 137 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -3294,7 +3200,6 @@ L’égalité professionnelle est une politique publique interministérielle ani
 Sur les territoires, cette politique est mise en œuvre opérationnellement sous l’égide des préfets de région par les délégations régionales aux droits des femmes (DRDFE) et les Directions régionales de l’économie, de l’emploi, du travail et des solidarités (DREETS) Compte tenu des compétences en matière de développement économique confiées aux présidents de région, les actions en faveur de l’égalité professionnelle et de l’autonomie économique des femmes s’inscrivent logiquement et systématiquement dans des partenariats avec les régions avec par exemple la conclusion de plan d’actions régionaux en faveur de l’entrepreneuriat des femmes (PAREF).
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Égalité entre les femmes et les hommes Programme n° 137 105 -->
 
 Les crédits du programme 137 permettent d’impulser des projets, en partenariats avec des collectivités et des acteurs sociaux locaux, notamment en matière de développement de l’entrepreneuriat des femmes, d’insertion professionnelle notamment des femmes les plus éloignées de l’emploi ou encore d’accroissement de la mixité des filières, particulièrement, dans les secteurs professionnels qui peinent à recruter dans les domaines en croissance comme notamment le secteur du numérique. Ainsi les plans d’actions régionaux en faveur de l’entrepreneuriat des femmes prévoient des mesures visant à développer le mentorat, l’accompagnement et les réseaux de femmes entrepreneures  ; à organiser des rencontres entre professionnels et femmes entrepreneures au niveau territorial ; à sensibiliser les acteurs bancaires aux outils financiers spécifiques à l’entrepreneuriat des femmes ; à faciliter le passage à l’entrepreneuriat des femmes dans les territoires fragiles ; à développer la sensibilisation des jeunes sur la création et la reprise d’entreprise par les femmes ; à sensibiliser les prescripteurs en contact avec le public.
 
@@ -3332,7 +3237,6 @@ L’indicateur relatif au pourcentage des crédits du programme 137 engagés dan
 Le second sous-indicateur, qui porte sur la part des crédits du programme 137 dans les projets locaux non financés par du FSE, correspond à l’objectif d’un engagement à hauteur de 40  %. L’objectif est de concentrer les financements du programme 137 sur des projets robustes. Ils feront l’objet d’évaluation. Le soutien à un nombre trop important d’initiatives pour de faibles montants sera évité.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Égalité entre les femmes et les hommes Programme n° 137 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### OBJECTIF 3 – Aider à la sortie de la prostitution et lutter contre son développement
 
@@ -3371,7 +3275,6 @@ La progression du nombre de parcours de sortie de prostitution se justifie à la
 - La diffusion en mai 2022 d’une instruction interministérielle du ministères de l’Intérieur et du ministère en charge de l’égalité entre les femmes et les hommes rappelant aux préfets la nécessité d’installer une commission départementale dans les départements qui n’en ont pas, et pour les autres, de favoriser le dispositif d’entrée en PSP. Ceci devrait être suivie d’effets positifs dans la prise en charge des victimes.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Égalité entre les femmes et les hommes Programme n° 137 107 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -3408,7 +3311,6 @@ La progression du nombre de parcours de sortie de prostitution se justifie à la
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Égalité entre les femmes et les hommes Programme n° 137 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p108-t226 pages=108 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -3449,7 +3351,6 @@ La progression du nombre de parcours de sortie de prostitution se justifie à la
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Égalité entre les femmes et les hommes Programme n° 137 109 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -3479,7 +3380,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Égalité entre les femmes et les hommes Programme n° 137 Justification au premier euro PLF 2023 -->
 
 ## Justification au premier euro
 
@@ -3514,7 +3414,6 @@ Cette nouvelle nomenclature permet une meilleure lisibilité des crédits affect
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Égalité entre les femmes et les hommes Programme n° 137 111 -->
 
 ### Dépenses pluriannuelles
 
@@ -3550,7 +3449,6 @@ Totaux 57 693 653 0 0 0
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Égalité entre les femmes et les hommes Programme n° 137 Justification au premier euro PLF 2023 -->
 
 ### Justification par action
 
@@ -3597,7 +3495,6 @@ Les financements inscrits au titre de cette nouvelle action 24 visent prioritair
 Sont notamment concernées les initiatives contribuant à développer la culture de l’égalité qui bénéficieront d’un soutien particulier et l’égal accès des femmes à la vie économique et sociale sous toutes ses formes, ainsi que des actions opérationnelles d’amélioration des trajectoires professionnelles des femmes.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Égalité entre les femmes et les hommes Programme n° 137 113 -->
 
 Dans le champ de l’emploi et de l’insertion sociale et professionnelle des femmes, la recherche de partenariats et l’inscription de ces actions dans des programmations stratégiques à l’échelle régionale ont été systématisées pour amplifier l’effet de levier des crédits du programme 137.
 
@@ -3630,7 +3527,6 @@ Des crédits en augmentation conséquente (+1,6 M€), soit 6,3 M€ au total 
 Dans le domaine de l’accès aux droits principalement mais aussi de la lutte contre les violences sexistes, du soutien à la parentalité, de l’emploi et de la formation professionnelle, le ministère en charge de l’égalité entre les femmes et les hommes a développé un partenariat étroit avec la Fédération nationale des CIDFF, association tête de réseau de 98 CIDFF agréés dont 4 en Outre-Mer, avec un ressort principalement départemental. En 2021, le maillage territorial a été renforcé via 2300 permanences implantées dont 556 dans des quartiers prioritaires de la politique de la ville. En 2021, tous domaines confondus, 720 892 demandes d’informations individuelles ont été formulées (une même personne pouvant formuler plusieurs demandes d’information de natures différentes) ; 389 605 personnes ont été reçues dont : 201 247 personnes pour des informations individuelles ayant fait l’objet de 301 052 entretiens ; 188 178 personnes dans le cadre d’informations collectives (dont 61,4 % de femmes). Cette année est particulière car les entretiens en face-à-face ont très nettement reculé au profit des entretiens par téléphone.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Égalité entre les femmes et les hommes Programme n° 137 Justification au premier euro PLF 2023 -->
 
 ##### Les établissements d’information, de consultation et de conseil familial (EICCF), désormais connus du public sous le nom d’Espaces de vie affective, relationnelle et sexuelle (EVARS)
 
@@ -3653,7 +3549,6 @@ Concernant la santé, dans les quartiers prioritaires de la ville (QPV), les dis
 Le soutien financier apporté aux deux grandes associations nationales œuvrant en matière d’accès aux droits, la Fédération nationale des CIDFF et la Confédération nationale du Mouvement français pour le planning familial (MFPF) sera consolidé. Il se fonde sur des relations pérennes avec ces têtes de réseau permettant de fixer les objectifs en fonction des priorités ministérielles, de construire des dispositifs performants de suivi et d’évaluation, au travers d’indicateurs quantitatifs et qualitatifs partagés et de points d’étape réguliers. Des conventions pluriannuelles d’objectifs (CPO) ont été signées avec chacune de ces associations pour la période 2020-2022.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Égalité entre les femmes et les hommes Programme n° 137 115 -->
 
 L’accès aux droits concerne également la participation des femmes à la vie sociale, sportive et culturelle. Une partie des crédits alloués aux subventions nationales, évoqués infra, permet d’accompagner des actions ponctuelles et partenariales en ces domaines.
 
@@ -3676,7 +3571,6 @@ En 2007, une première dynamique nationale de soutien à l’entrepreneuriat fé
 L’action 24 soutient par ailleurs des structures généralistes d’aide à la création d’entreprises, comme par exemple l’ADIE ou France Active afin qu’elles accompagnent les femmes créatrices demandeurs d’emploi, dans les quartiers prioritaires de la politique de la ville, en outre-mer et en zone rurale. Les jeunes filles en établissement scolaire (ex  : 100 000 entrepreneurs ainsi que les femmes seniors (ex : Force Femmes) bénéficient également d’actions cofinancées par le programme 137.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Égalité entre les femmes et les hommes Programme n° 137 Justification au premier euro PLF 2023 -->
 
 Comme en 2022, un appel à projets en faveur de l’autonomie économique des femmes permettra d’ancrer des actions structurantes en matière d’égalité économique et d’identifier/ financer des actions innovantes afin de lever les freins spécifiques qui empêchent les femmes d’accéder à l’emploi. Il s’agira également de financer des actions favorisant la mixité des métiers et d’ouvrir le champ des possibles pour les femmes et notamment vers des secteurs d’avenir comme les STEM (science, technology, engineering, and mathematics) ou identifiés comme non mixtes.
 
@@ -3707,7 +3601,6 @@ Partenariats territoriaux : 0,8 M€ en AE et en CP seront reconduits en 2023 
 Enfin, cette action a vocation à encourager des projets en partenariat avec les collectivités territoriales, des entreprises, des organismes professionnels, ainsi qu’avec des services statistiques ou des organismes de recherche (environ 0,7 M€).
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Égalité entre les femmes et les hommes Programme n° 137 117 -->
 
 S’agissant de la promotion de la culture de l’égalité, des plans d’actions territorialisés (1,4 M€) seront mis en œuvre notamment en zones rurales, QPV et dans les DOM pour l’éducation à l’égalité entre les femmes et les hommes afin de déconstruire les stéréotypes sexistes, promouvoir la participation des jeunes filles dans des domaines où elles sont peu représentées ou « invisibilisée« s, y compris les valoriser dans leurs pratiques artistique et sportive.
 
@@ -3733,7 +3626,6 @@ Les actions de prévention et de lutte contre la prostitution seront consolidée
 En outre, la lutte contre les mutilations sexuelles féminines bénéficiera d’un renforcement du soutien au tissu associatif national et local.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Égalité entre les femmes et les hommes Programme n° 137 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p118-t156 pages=118 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3767,7 +3659,6 @@ En 2022, 30 centres de prise en charge des auteurs de violences conjugales (CPCA
 Enfin, le financement apporté aux associations chargées d’accompagner les personnes en situation de prostitution, via des actions de rencontres (maraudes), d’accueil et de prise en charge, sera pérennisé. De même, le soutien financier stable sera reconduit pour mieux répondre à la montée en charge des parcours de sortie de la prostitution (PSP) par les associations agréées, d’autant que de nouvelles commissions départementales se sont déployées.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Égalité entre les femmes et les hommes Programme n° 137 119 -->
 
 ##### Au niveau national
 
@@ -3790,7 +3681,6 @@ En matière de lutte contre la prostitution et de soutien aux parcours de sortie
 ##### MINISTRE CONCERNÉ : JEAN-CHRISTOPHE COMBES, MINISTRE DES SOLIDARITÉS, DE L'AUTONOMIE ET DES PERSONNES HANDICAPÉES
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -3817,7 +3707,6 @@ Cette progression s’explique par plusieurs raisons. En premier lieu, de nouvea
 En outre, le plafond d’emploi intègre de manière pérenne 50 ETPT auparavant dédiés à la crise COVID en renforts temporaires. Le ministère va donc capitaliser dans la durée sur ses compétences en matière de pilotage et de gestion des crises acquises durant la crise sanitaire.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2023 Conduite et soutien des politiques sanitaires et sociales Présentation stratégique Programme n° 124 123 -->
 
 En revanche, une baisse du plafond de 39 ETPT est appliquée puisque seuls 77 ETPT ont été maintenus sur les 116 ETPT de correction technique accordés en 2022 au titre des conséquences de la réforme de l’organisation territoriale de l’État. En effet, il s’agit de permettre temporairement aux services déconcentrés des ministères sociaux de continuer à faire face aux quelques difficultés d’inadéquation budgétaire nées de cette réforme, dans la mesure où des agents n’ont pas suivi le transfert de certaines de leurs missions au ministère de l’Intérieur et continuent donc à être rémunérés sur le programme 124.
 
@@ -3852,7 +3741,6 @@ Enfin, certaines ARS bénéficieront transitoirement d’emplois supplémentaire
 ##### INDICATEUR 3.1 : Écart moyen entre les dates de mise à disposition ayant fait l'objet d'un engagement et les dates effectives de mise à disposition de statistiques
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Objectifs et indicateurs de performance PLF 2023 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3890,7 +3778,6 @@ Il est piloté par la Direction des ressources humaines du Secrétariat généra
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2023 Conduite et soutien des politiques sanitaires et sociales Objectifs et indicateurs de performance Programme n° 124 125 -->
 
 Précisions méthodologiques
 
@@ -3945,7 +3832,6 @@ La cible actualisée pour 2023 assignée à ce ratio reste fixée au niveau lég
 Les ministères sociaux poursuivent leur politique volontariste en matière d’insertion et de maintien dans l’emploi des personnes en situation de handicap énoncée dans les différents plans pluriannuels depuis 2005. Cette stratégie s’inscrit pleinement dans le cadre du label Diversité obtenu en 2012 et du label Égalité obtenu en 2018, tous deux renouvelés en 2020.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Objectifs et indicateurs de performance PLF 2023 -->
 
 La DRH fonde cette politique sur l’action des référents handicap, nommés dans chaque direction d’administration centrale ou de chaque D(R)EETS. Ils sont notamment en charge du suivi personnalisé des personnes en situation de handicap déclarées. Ils ont également la mission de renseigner et guider tout agent identifié par le service de médecine de prévention qui acceptera cet accompagnement.
 
@@ -3972,7 +3858,6 @@ Dans ce cadre, en accord avec le ministère de l’économie, des finances et de
 Outre les économies de loyer et d’entretien courant qui seront générées par la relocalisation des services, l’objectif des ministères sociaux est de rationaliser et de maîtriser les coûts d’exploitation et plus précisément de réduire de manière significative la consommation énergétique en occupant des bâtiments labellisés aux dernières normes énergétiques et environnementales, grâce notamment aux outils déployés par la DIE sur la gestion des fluides.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2023 Conduite et soutien des politiques sanitaires et sociales Objectifs et indicateurs de performance Programme n° 124 127 -->
 
 ##### 2.2 : Efficience de la fonction achat
 
@@ -4021,7 +3906,6 @@ Les coûts d’entretien courant recouvrent les interventions régulières mené
 Les données relatives aux surfaces sont établies conformément aux règles fixées dans le cadre de l’élaboration des schémas pluriannuels de stratégie immobilière.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Objectifs et indicateurs de performance PLF 2023 -->
 
 \2. Ratio SUN / Poste de travail en administration centrale
 
@@ -4064,7 +3948,6 @@ La cible du ratio SUN/poste de travail (PDT) pour les ARS est maintenue à 13,4�
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2023 Conduite et soutien des politiques sanitaires et sociales Objectifs et indicateurs de performance Programme n° 124 129 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -4110,7 +3993,6 @@ Mode de calcul  :
 Selon la méthodologie interministérielle retenue, il n’est pas prévu que le programme porte en 2023 un grand projet.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### OBJECTIF 3 – Améliorer la qualité du service rendu dans les autres fonctions transversales
 
@@ -4149,7 +4031,6 @@ Les prévisions sont établies par les bureaux métiers de la DREES, chargés d�
 En prévision, la cible vise à respecter ce calendrier annuel des publications, soit une cible de 0.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Conduite et soutien des politiques sanitaires et sociales Programme n° 124 131 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -4191,7 +4072,6 @@ En prévision, la cible vise à respecter ce calendrier annuel des publications,
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p132-t136 pages=132 lignes="LFI 2022|PLF 2023" -->
 - **Titre** : CRÉDITS DE PAIEMENTS
@@ -4229,7 +4109,6 @@ En prévision, la cible vise à respecter ce calendrier annuel des publications,
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Conduite et soutien des politiques sanitaires et sociales Programme n° 124 133 -->
 
 <!-- tableau id=p133-t225 pages=133 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -4290,10 +4169,8 @@ En prévision, la cible vise à respecter ce calendrier annuel des publications,
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2023 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 135 -->
 
 ## Justification au premier euro
 
@@ -4327,7 +4204,6 @@ En prévision, la cible vise à respecter ce calendrier annuel des publications,
 Les crédits hors titre 2 du programme 124 intègrent une mesure de périmètre positive de +1 531 521 € en AE et CP, dans le cadre de la redéfinition de l’imputation des dépenses de fonctionnement liées à la lutte antivectorielle (LAV) dans les Agences régionales de santé (ARS) de Guadeloupe, Mayotte et la Réunion ; jusqu’alors financées sur le Fonds d’intervention régional (FIR), elles seront désormais couvertes par la subvention pour charge de service publique des agences régionales de santé (ARS).
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p136-t136 pages=136 -->
 - **Titre** : TRANSFERTS EN CRÉDITS
@@ -4366,7 +4242,6 @@ En 2023, les transferts impactant les crédits hors titre 2 du programme 124 po
 - un transfert sortant de -500 000 € en AE et CP vers le programme 177 « Hébergement, parcours vers le logement et insertion des personnes vulnérables » au titre de la reprise par la Délégation interministérielle à l’hébergement et à l’accès au logement (DIHAL) du SI-SIAO, le système d’information utilisé par les services intégrés d’accueil et d’orientation (SIAO) pour l’hébergement des personnes sans domicile.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2023 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 137 -->
 
 Concernant le titre 2 et les effectifs du programme 124, un seul transfert sortant est prévu : il s’agit du transfert d’un ETPT, sans masse salariale associée, au profit de la Mission interministérielle de lutte contre les drogues et les conduites addictives (MILDECA, opérateur du programme 129) qui anime et coordonne l’action du Gouvernement dans ce domaine.
 
@@ -4405,7 +4280,6 @@ Cette progression (par rapport au plafond 2022 de 4 872 ETPT) s’explique par
 En premier lieu, le schéma d’emplois est positif pour la troisième année consécutive  : +54 ETP. Il se décline en +45 ETP pour le réarmement des services des ministères sociaux au titre des missions permanentes, +4 ETP destinés à la préparation des Jeux olympiques et paralympiques de Paris 2024 et +5 ETP correspondant aux moyens accordés aux délégués ministériels à l’encadrement supérieur de l’État, permettant la mise en œuvre des lignes directrices de gestion interministérielle et en particulier le renforcement de l’évaluation professionnelle des membres de la haute fonction publique
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLF 2023 -->
 
 L’impact de ce schéma d’emploi sur l’année 2023 doit être combiné à l’extension en année pleine du schéma d’emplois de 2022, soit 48 ETPT qui viennent s’ajouter au plafond 2022, répartis comme suit :
 
@@ -4452,7 +4326,6 @@ Les entrées prévues en 2023 (hors promotions vers la catégorie d’emplois s
 Parmi les entrées sont comptabilisés 4 ETP au titre de la préparation des Jeux olympiques et paralympiques de Paris 2024 et 5 ETP au titre des délégués ministériels à l’encadrement supérieur de l’État.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2023 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 139 -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -4500,7 +4373,6 @@ La catégorie Services à l’étranger correspond aux agents en poste à l’é
 La catégorie « Autres » correspond aux élèves des métiers sanitaires et sociaux en formation initiale à l’école des hautes études en sante publique (EHESP).
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p140-t136 pages=140 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -4544,7 +4416,6 @@ La valorisation en masse salariale de cette répartition du plafond par action e
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2023 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 141 -->
 
 <!-- tableau id=p141-t136 pages=141 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -4602,7 +4473,6 @@ La valorisation en masse salariale de cette répartition du plafond par action e
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLF 2023 -->
 
 ##### Socle Exécution 2022 retraitée
 
@@ -4643,7 +4513,6 @@ La ligne « autres » dans « autres variations des dépenses de personnel �
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2023 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 143 -->
 
 <!-- tableau id=p143-t136 pages=143 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -4690,7 +4559,6 @@ Les mesures catégorielles prévues en 2023 s’élèvent à 2,56 M€ hors CAS
 - Le poste « autres » correspond majoritairement aux prestations d’action sociale liées à l’insertion professionnelle des agents en situation de handicap.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -4721,7 +4589,6 @@ Les mesures catégorielles prévues en 2023 s’élèvent à 2,56 M€ hors CAS
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2023 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 145 -->
 
 ### Justification par action
 
@@ -4773,7 +4640,6 @@ Les crédits issus de fonds de concours attendus concernent le financement par l
 En administration centrale, ces crédits financent l’ensemble des frais de fonctionnement courant des directions et cabinets (secteur travail et emploi compris). Ils couvrent des dépenses logistiques et administratives variées : achat de matériel et de fournitures de bureau hors numérique, frais de déplacement, de correspondance, de représentation et de réception, abonnements et documentation, reprographie, audiovisuel, achat de carburants, réparation et entretien des mobiliers et des véhicules.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLF 2023 -->
 
 En 2023, ces crédits augmentent de 2 604 167 € en AE et 3 104 167 € en CP par rapport à la LFI 2022, afin de couvrir les frais d’installation (achat de mobiliers et frais de déménagement) induit par la prise à bail de deux nouveaux sites locatifs pour une partie des services d’administration centrale, dans l’attente de la livraison du site de Malakoff (cf infra, action 12) :
 
@@ -4820,7 +4686,6 @@ Les frais de contentieux, et de manière générale les réparations civiles, co
 - les préjudices subis par les agents des services de l’administration sanitaire et sociale (contentieux de personnels).
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2023 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 147 -->
 
 ##### Pilotage de la sécurité sociale : 0,6 M€ en AE et CP
 
@@ -4864,7 +4729,6 @@ Cette action regroupe l’ensemble des crédits destinés aux systèmes d’info
 Ces crédits sont pilotés par la Direction du numérique (DNUM) qui accompagne les directions d’administration centrale et les Agences Régionales de Santé (ARS) dans la mise en œuvre du plan de transformation numérique des ministères sociaux.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLF 2023 -->
 
 Ils permettent de financer les dépenses suivantes :
 
@@ -4912,7 +4776,6 @@ Ces crédits évoluent en 2023 également sous l’effet des transferts suivants
 - un transfert sortant vers le programme 177 « Hébergement, parcours vers le logement et insertion des personnes vulnérables » de la Délégation interministérielle pour l’hébergement et l’accès au logement (DIHAL) au titre du transfert de la maîtrise d’œuvre du SI-SIAO (500 000 € en AE et CP), l’outil informatique mis à disposition des services intégrés d’accueil et d’orientation (SIAO) pour permettre la mise à l’abri des personnes sans domicile et faciliter leur accès au logement.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2023 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 149 -->
 
 <!-- tableau id=p149-t166 pages=149 -->
 - **Titre** : Ainsi, les crédits de l’action 11 s’élèvent pour 2023 à 64 647 701 € en AE et 64 618 379 € en CP, et se répartissent comme suit :
@@ -4964,7 +4827,6 @@ Ces crédits auront pour objectifs :
 Ces crédits regroupent principalement les activités de gouvernance et stratégie, de qualification des opportunités technologiques, d’évolution des compétences au profit des nouveaux métiers du numérique, et d’animation des réseaux territoriaux.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLF 2023 -->
 
 Ces crédits seront utilisés pour accompagner la transformation numérique des ministères sociaux. Ils financeront également en 2023 les demandes sur la dématérialisation (par exemple le programme «  démarches simplifiées ») et la gestion des données, la qualification de nouvelles technologies (notamment le RPA, l’automatisation robotisée des processus) en appui opérationnel des politiques publiques, ainsi que des actions de mise en conformité avec le règlement général sur la protection des données (RGPD).
 
@@ -5012,7 +4874,6 @@ Les crédits de cette action financent l’ensemble des dépenses immobilières 
 Pour mémoire, depuis la LFI 2018, les crédits et dépenses immobiliers d’administration centrale concernent l’ensemble des secteurs des ministères sociaux (travail/emploi et santé/solidarité).
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2023 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 151 -->
 
 ###### Les dépenses locatives
 
@@ -5051,7 +4912,6 @@ A l’issue d’une procédure de dialogue compétitif avec les soumissionnaires
 Les besoins sont estimés à 13 364 583 € en AE et 34 510 417 € en CP pour 2023.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLF 2023 -->
 
 ##### Les crédits destinés aux services déconcentrés
 
@@ -5093,7 +4953,6 @@ D’une manière générale, les crédits de l’action permettent de couvrir de
 1) des dépenses transversales et des dépenses destinées à l’organisation de colloques ou à la participation à des salons (1,2 M€) qui correspondent à des prestations de communication venant en appui de l’activité des services tout au long de l’année. Elles sont récurrentes et recouvrent la production et la diffusion de documents imprimés ou en ligne (tels le projet annuel de loi de financement de la sécurité sociale, les dossiers de presse thématiques), la fourniture de services audiovisuels et photographiques, les abonnements à des services d’agence de presse ou de veille média, les dépenses de communication interne des ministères sociaux, la gestion des sites internet et des comptes des ministères sur les réseaux sociaux (maintenance, évolutions techniques, production de contenus). A noter : dans la continuité du chantier lancé en 2022, les sites internet des ministères sociaux feront l’objet d’une refonte. Cette refonte motivée à la fois par des raisons techniques (accessibilité, obsolescence de l’outil de gestion de contenus) et éditoriale (optimisation du parcours utilisateur, du traitement éditorial et du référencement) prendra également en compte la redéfinition des périmètres ministériels.
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2023 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 153 -->
 
 2) des dépenses de communication destinées à accompagner les réformes et faire connaître les politiques publiques des domaines sanitaire et social (8,6 M€)  : il s’agit d’informer les citoyens sur les réformes en cours ou plus largement sur les politiques publiques conduites par les ministères.
 
@@ -5128,7 +4987,6 @@ D’une manière générale, les crédits de l’action permettent de couvrir de
 Les actions porteront en 2023 sur le soutien au dispositif de financement à l’équipement, pour un montant de 2,4 M€ de crédits de fonds de concours. Il aura pour objectif de cibler en particulier les professionnels de santé et les établissements de santé qui pourront bénéficier du dispositif d’« achat pour compte » mis en œuvre par l’État.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLF 2023 -->
 
 #### ACTION (0,3 %)
 
@@ -5174,7 +5032,6 @@ Les crédits de fonctionnement de l’action 15 s’élèvent en 2023 à 290 7
 - des dépenses récurrentes liées aux gratifications des stagiaires placés auprès des conseillers aux affaires sociales (CAS), basés au sein des ambassades dans le monde (10 implantations en 2023) et aux changements de résidence des CAS, ainsi que de manière résiduelle des dépenses non prises en charge dans le cadre du transfert en base en LFI 2019 des frais de fonctionnement des CAS (missions, déplacements et charges communes) au programme 105 « Action de la France en Europe et dans le Monde ».
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2023 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 155 -->
 
 Les crédits d’intervention de l’action 15 couvrent le financement d’actions de coopération internationale pour un montant en 2023 de 3 600 000 € en AE/CP comprenant :
 
@@ -5214,7 +5071,6 @@ Les crédits inscrits sur l’action 16 augmentent en 2023 de +0,5 M€ en AE e
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLF 2023 -->
 
 ##### 1- Les dépenses de fonctionnement concernent les études et statistiques (A) et les dépenses informatiques liées à la production de statistiques (B).
 
@@ -5255,7 +5111,6 @@ Outre les activités récurrentes annuelles, les travaux suivants sont prévus e
 Les services déconcentrés établissent également leur programme annuel d’études et de statistiques sur les thématiques médico-sociales ou sociales locales. Ces travaux peuvent être financés au titre de l’action 16, notamment dans le cadre des plateformes régionales d’observation sociale.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2023 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 157 -->
 
 B) Informatique liée à la production statistique
 
@@ -5289,7 +5144,6 @@ En 2023, la DREES financera un ensemble de recherches sur les conséquences soci
 Cette action recouvre la subvention pour charges de service public versée aux agences régionales de santé (ARS).
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p158-t156 pages=158 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5316,7 +5170,6 @@ Le montant estimatif de la subvention pour charges d’investissement (SCI) du p
 Le projet de loi de finances pour 2023 inclut par ailleurs un transfert entrant de 1,5 M€ du fonds d’investissement régional (FIR) vers le budget principal de certaines ARS ultramarines au titre de la clarification des lignes de partage des dépenses de fonctionnement relatives à la lutte anti-vectorielle, ainsi qu’une mesure de transfert sortant de 82 k€ vers le programme 148 « Fonction Publique » suite à l’adhésion des ARS à de nouvelles prestations relevant de l’aide sociale interministérielle.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2023 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 159 -->
 
 #### ACTION (21,3 %)
 
@@ -5363,7 +5216,6 @@ En 2023, 2,6 M€ de crédits du fonds de concours sont prévus pour financer l
 Les effectifs de l’action n° 20 mettent en œuvre, en administration centrale et en services déconcentrés, les politiques pour les droits des femmes. Leur nombre est estimé de façon indicative à 3,3 % du plafond d’emplois autorisé pour 2023, soit 161 ETPT annuels.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p160-t156 pages=160 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5416,7 +5268,6 @@ Les effectifs de l’action n° 21 mettent en œuvre, en administration central
 Les effectifs de l’action n° 22 concourent, en administration centrale et en services déconcentrés, aux fonctions transversales et de soutien. Leur nombre est estimé de façon indicative à 19,9 % du plafond d’emplois autorisé pour 2023, soit 979 ETPT annuels.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2023 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 161 -->
 
 <!-- tableau id=p161-t190 pages=161 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5464,7 +5315,6 @@ Les crédits inscrits sur l’action 23 augmentent de 0,38 M€ en AE et en CP 
 A ces mesures s’ajoute un montant de 0,12 M€ en AE et CP au titre de l’appui au renforcement des équipes des délégués à l’encadrement supérieur.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p162-t156 pages=162 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5507,7 +5357,6 @@ L’essentiel de cette dépense porte sur le remboursement à leur employeur d�
 De façon résiduelle ce poste intègre également les dépenses relatives au versement à l’Agence de services et de paiement (ASP) de la subvention au titre de la prise en charge de la prestation de subsistance des volontaires du service civique recrutés dans les services déconcentrés des ministères sociaux.
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2023 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 163 -->
 
 Enfin, la part consacrée aux gratifications des étudiants accueillis en stage est en progression (+0,2  M€ pour atteindre le niveau de 0,6 M€ en 2023) suite à la poursuite du plan d’action en faveur du recrutement des jeunes dans la fonction publique.
 
@@ -5535,7 +5384,6 @@ Ainsi en LFI 2022 un total de 100 M€ d’AE a été ouvert sur le programme 1
 Ces crédits sont placés sous la responsabilité de la DFAS du secrétariat général des ministères sociaux qui les exécute dans le cadre d’un pilotage renforcé avec la Direction générale de l’offre de soins (DGOS).
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p164-t156 pages=164 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5554,7 +5402,6 @@ Les dépenses d’intervention s’élèvent en 2023 à 61 537 000 € en CP.
 La durée de formation dans les instituts de formation sanitaire et sociale étant de trois ans, ces crédits permettent aux régions de continuer à financer les places ouvertes en IFSI, au titre du plan de relance, des rentrées 2021 et 2022.
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2023 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 165 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -5587,7 +5434,6 @@ La durée de formation dans les instituts de formation sanitaire et sociale éta
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p166-t140 pages=166 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -5623,7 +5469,6 @@ Le plafond d’emplois des ARS augmente de 50 ETPT entre la LFI 2022 et la LFI 
 Le schéma d’emploi 2023 intègre une hausse de l’emploi pérenne : les -105 ETP intègrent en effet la fin des renforts exceptionnels accordés en 2022 pour assurer le suivi de la pandémie (-167 ETP), +45 ETP de renforcement pérenne des ARS, ainsi que +17 ETP temporaires au titre des renforts dédiés à l’organisation des jeux olympiques de 2024..
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2023 Conduite et soutien des politiques sanitaires et sociales Opérateurs Programme n° 124 167 -->
 
 ## Opérateurs
 
@@ -5650,7 +5495,6 @@ Depuis le printemps 2020, du fait de la nature de leurs missions et en lien avec
 Par ailleurs, les ARS mettent en œuvre les mesures régionales du Ségur de la santé lancé en 2020. L’ambition du Ségur de la santé se veut à la hauteur du rôle essentiel des soignants et des difficultés qu’ils rencontrent, que la crise sanitaire a une nouvelle fois mises en lumière. Le Ségur de la Santé définit ainsi des objectifs ambitieux qui trouvent leur application dans tous les territoires : valorisation des soignants et des carrières en santé, politique d’investissement et de financement au service de la qualité de l’offre de soins, simplification des organisations et du quotidien des équipes de santé pour qu’elles se consacrent en priorité aux patients, fédération et coordination des acteurs de la santé dans les territoires, au service des usagers.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Opérateurs PLF 2023 -->
 
 Les ARS ont en outre déployé au premier semestre 2022 un plan de contrôle exceptionnel des EHPAD qui se poursuivra sur les deux années à venir afin de contrôler l’ensemble des EHPAD sur cette période.
 
@@ -5681,7 +5525,6 @@ Cependant, le contexte de crise depuis 3 ans a impacté fortement le suivi des C
 Le secrétariat général des ministères sociaux réunit mensuellement l’ensemble des acteurs du réseau des ARS dans le cadre d’un séminaire des directrices et des directeurs généraux d’ARS. Par ailleurs, un dialogue budgétaire semestriel avec les ARS a été mis en place ainsi qu’un contrôle de gestion visant à optimiser la répartition et l’utilisation des crédits budgétaires.
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2023 Conduite et soutien des politiques sanitaires et sociales Opérateurs Programme n° 124 169 -->
 
 Le renforcement du niveau départemental des agences, afin de permettre un meilleur maillage de leur action et une plus grande proximité avec les citoyens, a été traduit en objectif stratégique dans le cadre de la nouvelle génération de contrats pluriannuels d’objectifs et de moyens et par des mesures visant à valoriser fonctionnellement le positionnement des directeurs des délégations départementales des ARS.
 
@@ -5719,7 +5562,6 @@ L’anticipation de la signature des CPOM de 4e génération, initialement prév
 Le montant de la subvention pour charges de service public (SCSP) du programme 124 inscrit en projet de loi de finances pour 2023 s’établit à 615 375 779 € et intègre notamment une autorisation de recrutements hors renforts exceptionnels de crise à hauteur de 45 ETP, ainsi que les crédits permettant de financer les renforts d’emplois pour l’inspection contrôle des EHPAD et les renforts alloués aux ARS en vue de la préparation des Jeux Olympiques 2024.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Opérateurs PLF 2023 -->
 
 Les mesures fortes de renforcement des effectifs des agences (+118 ETP) initiées en 2022 se prolongent par l’extension en année pleine des recrutements, soit +59 ETPT en 2023, afin de leur permettre d’accompagner au mieux les acteurs sanitaires et médico-sociaux dans la politique très ambitieuse portée par le Ségur de la santé sur les investissements, qu’ils soient immobiliers ou numériques, dans les hôpitaux et les établissements médico-sociaux notamment. Ces renforts en personnel sont financés intégralement par l’Assurance maladie.
 

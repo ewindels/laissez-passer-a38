@@ -78,7 +78,6 @@ errata:
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
   - IV - PROGRAMME 380, UN DISPOSITIF DE FINANCEMENT TRÈS SOUPLE, DES ATTEINTES AU PRINCIPE DE SPÉCIALITÉ — p. 70
@@ -123,7 +122,6 @@ L’exécution 2023 présente un taux de consommation des crédits légèrement 
 Le programme 345 a financé les mesures exceptionnelles de protection aux consommateurs pour un total de 15,1 Md€, soit 37,5 % des CP exécutés sur la mission. Le coût brut des mesures exceptionnelles s’est établi à 26,6 Md€ en 2023. Diminué du montant des charges négatives en provenance du secteur des énergies renouvelables (11,5 Md€), il s’établit à un montant net de 15,1 Md€. Ce coût net des mesures exceptionnelles de soutien aux consommateurs est, en raison du mode de comptabilisation des charges positives et négatives, peu lisible pour le Parlement. Cette complexité et la faible lisibilité du dispositif d’évaluation et de paiement des charges de service public de l’énergie doivent conduire le ministère à le réformer en profondeur. Les mesures de protection sont complétées par des dispositifs ciblés au travers des chèques énergie, chèque bois, mesures fioul et par la mise en place d’une nouvelle « indemnité carburant » pour un montant total de 0,9 Md€.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 En application de la méthodologie de cotation de l’impact environnemental du budget de l’État, les crédits de la mission reçoivent en grande partie la cotation « défavorable à l’environnement ». Même si les crédits alloués au bouclier tarifaire électricité étaient cotés « neutres », les crédits de la LFI, jugés défavorables à l’environnement représenteraient encore 14,85 Md€, contre 15,93 Md€ de crédits jugés favorables à l’environnement. Cette situation s’explique notamment par les dispositifs mis en place de manière conjoncturelle pour faire face à la crise énergétique, tels que les boucliers tarifaires, les chèques énergie (standards, exceptionnels, fioul et bois) et l’indemnité carburant. Ces mesures ne poursuivent pas d’objectifs environnementaux, mais renvoient aux objectifs notamment de « maîtrise des dépenses en énergie des consommateurs » et « de droit d’accès de tous les ménages à l’énergie sans coût excessif au regard de leurs ressources » fixées à la politique énergétique par l’article L. 100-1 du code de l’énergie.
 
@@ -166,7 +164,6 @@ Le taux de consommation des crédits ouverts (99,1 %) et le montant des crédits
 [^1]: 1 Cour des comptes, Rapport sur le budget de l’État 2021, juin 2022.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ###### Des dépenses fiscales en forte augmentation, dont le pilotage ne progresse pas significativement
 
@@ -229,7 +226,6 @@ Programme  217 – Conduite et pilotage des politiques de l’écologie, du dév
 Programme  345 – Service public de l’énergie
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Programme  355 – Charge de la dette de SNCF Réseau reprise par l’État (crédits évaluatifs)
 
@@ -354,7 +350,6 @@ D’autres mesures de périmètre affectent les programmes de la mission :
 [^2]: 2 Loi n° 2022-1726 du 30 décembre 2022 de finances pour 2023
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 2023 une enveloppe de 300 M€ pour aider exceptionnellement les autorités organisatrices des mobilités (AOM).
 
@@ -421,7 +416,6 @@ Enfin, l’écart entre programmation et exécution relève pour le CAS trains d
 [^4]: 4 Dans le cadre de l’arrêté du 22 décembre 2021 portant expérimentation relative à l'organisation, au fonctionnement et aux missions des acteurs en charge de la gestion et du contrôle budgétaires, cette expérimentation prend fin au 31 décembre 2023.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ###### Graphique n° 4 : de la LFI 2023 à l’exécution (en CP, en M€)
 
@@ -473,7 +467,6 @@ Une part importante de la réserve a été annulée par la loi de fin de gestion
 [^8]: 8 Notamment pour le P.217, exonération des dépenses immobilières, pour le P. 113, exonération des SCSP versées aux opérateurs ou pour le P. 205 exonération des crédits « flotte de commerce ».
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 En fin de gestion, la réserve non utilisée s’élève à 0,83 Md€ en AE et CP sur le seul programme 345 (voir les développements sur le P. 345 infra). Ce même programme a bénéficié d’un dégel à hauteur de 0,43 Md€ en AE et CP.
 
@@ -536,7 +529,6 @@ Six des dix programmes de la mission sont concernés par des annulations de cré
 [^9]: 9 Amendement N°II-3254 au PLF 2023. Assemblée nationale.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 CP. Ce dernier porte la majeure partie des annulations de crédits annulés justifiés, dans le projet de loi de finances de fin de gestion, par des « sous-exécutions constatées sur plusieurs dépenses de guichet par rapport aux anticipations sous-jacentes à la LFI ».
 
@@ -587,7 +579,6 @@ Rapportée aux crédits ouverts en gestion, la gestion 2023 se traduit par un ta
 Cette consommation incomplète des crédits ouverts, concerne plus particulièrement les programme 345, marqué par de fortes incertitudes liées à la volatilité des prix de l’énergie, et 203, du fait de faibles taux d’exécution des crédits de fonds de concours.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ###### Graphique n° 6 : LFI et exécution 2018-2023 en AE et CP (périmètre courant, en Md€)
 
@@ -766,7 +757,6 @@ Source : Cour des comptes, d’après Chorus
 [^6]: 6 773
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Les dépenses en CP destinées aux entreprises représentent, en 2023, 26,65 Md€ soit 82 % des dépenses d’intervention de la mission, comme en 2021 et 2022. Ces dépenses sont portées en majorité par les programmes 345 (pour 20,17 Md€), et 203 (5,98 Md€).
 
@@ -858,7 +848,6 @@ Source : Cour des comptes et données ministère pour 2023. Pour 2017, le plafon
 [^30]: 30 0 000
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Le plafond d’emplois du pôle ministériel poursuit sa trajectoire à la baisse, au périmètre de gestion, soit – 224 ETPT par rapport à 2022. Cette baisse est cependant moindre que sur la période 2017-2022, qui enregistrait une baisse moyenne de 1 275 ETPT/an. En exécution, les effectifs se sont toujours situés en-dessous du plafond.
 
@@ -932,7 +921,6 @@ Le schéma d’emploi exécuté s’approche de ces plafonds, donnant lieu à un
 Sur moyenne période (2017-2023), et malgré la très forte inflexion enregistrée en 2023, le pôle ministériel a sur-exécuté les schémas d’emploi des catégories A et B, au profit du recrutement d’agents de catégorie C. Le repyramidage mis en œuvre en 2023 a cependant permis de compenser le dépyramidage en A enregistré entre 2020 et 2022 par rapport aux schémas d’emplois initiaux.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 <!-- tableau id=p030-t206 pages=30 -->
 - **Titre** : Tableau n° 9 :  écart entre schéma d’emploi initial et exécuté par catégorie d’emplois en ETP (2017-2023)
@@ -983,7 +971,6 @@ Les crédits d’investissement exécutés s’établissent en 2023 à 1 038,87 
 Les autres dépenses d’investissement sont principalement portées par les programmes 217, au titre des investissements immobiliers à hauteur de 38,67 M€ en CP) et 181 – Prévention des risques pour 14,60 M€ en CP.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ###### 2 - Des dépenses d’opérations financières exceptionnelles (titre 7) portées principalement par les programmes 113, 181 et 205
 
@@ -1052,7 +1039,6 @@ Fin 2023, les restes à payer (RAP) sont estimés à 11,72 Md€, contre 11,19 M
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Le programme 174 connaît, comme en 2022, des restes à payer élevés, de 2,5 Md€ à fin 2023. Ce montant est en grande partie constitué des restes à payer de la prime de transition énergétique MaPrimeRénov’ pour 1,2 Md€ et des différents dispositifs du chèque énergie (standard, exceptionnel, fioul, bois) qui s’élèvent à 0,5 Md€.
 
@@ -1097,7 +1083,6 @@ L’évaluation comptable des provisions pour litiges fait l’objet de règles 
 [^15]: 15 Ces données concatènent les provisions individuelles et les provisions statistiques, et incluent les contentieux émanant du programme 135, dans le champs ministériel mais hors mission EDMD. 16 Communiqué de presse EDF daté du 5 février 2023. 17 L’analyse se limite ici aux litiges non provisionnés en administration centrale. La Cour ne dispose pas du détail des litiges non provisionnés en service déconcentrés.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Les documents budgétaires (PAP et RAP) comportent peu d’informations relatives aux contentieux provisionnés, hétérogènes suivant les programmes, et ne mentionnent pas le niveau de provisions atteint globalement. L’inscription des provisions relève d’une opération comptable et non budgétaire. Pour autant, le budget doit permettre de faire face aux risques avérés et le parlement doit être clairement informé.
 
@@ -1141,7 +1126,6 @@ Les crédits budgétaires portent la majeure partie de ces évolutions. Les mesu
 [^20]: 20 Sous forme d’un tableur. La justification de cotations neutres n’est cependant pas intégrée au tableur. 21 Ces données consolident les clés de calcul déjà retenues sur l’exercice précédent. Sur 3,78 Md€ de dépenses d’investissement, 34 % se voient cotés favorables (notamment de l’entretien des réseaux ferroviaire et fluvial et le déploiement de transports collectifs en site propre), 29 % mixte, 15 % défavorable et 22 % neutre. 22 Extrait du tableur annexé au rapport sur l’impact environnemental du budget de l’État – PLF 2024. 23 Voir notamment, Cour des comptes, NEB EDMD 2022, avril 2023 et Le chèque énergie. Communication à la commission des finances, de l’économie générale et du contrôle budgétaire de l’Assemblée nationale, février 2022. 24 Cf. Chap. III, partie I s’agissant en particulier des dépenses fiscales. 25 Par construction du dispositif des charges de service public de l’énergie, ce montant correspond au solde entre les coûts bruts des mesures exceptionnelles de protection des consommateurs et les charges négatives en provenance des EnR, tel que présenté au chapitre 2 s’agissant du programme 345.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Les dépenses défavorables à l’environnement représentent 56,3 % des dépenses de la mission ayant un impact sur l’environnement (hors dépenses neutres et non cotées), selon la méthodologie du « budget vert », en hausse de 68,8 % par rapport aux données exécutées sur 2022, du fait de ces mesures sociales et de protection des consommateurs. Ces observations méritent d’être interrogées au regard du caractère particulier des mesures relatives à l’électricité (bouclier tarifaire, amortisseur et aide à l’habitat collectif) qui, d’une part concernent une énergie majoritairement décarbonée tel qu’évoqué supra, et d’autre part cherchent à pallier la hausse des prix de l’électricité27. Si l’on neutralisait les crédits alloués à ces mesures, les dépenses défavorables à l’environnement représenteraient 14,85 Md€ en LFI 2023, soit 44,7 % des dépenses de la mission ayant un impact sur l’environnement (hors dépenses neutres et non cotées).
 
@@ -1166,7 +1150,6 @@ En 2023, 4,86 Md€ ont été consommés en AE et 4,99 Md€ en CP, soit une dim
 [^29]: 29 En intégrant la réserve de 5 %, les crédits ouverts en LFI 2023 au titre de MPR s'élèvent à 2,45 Md€ en AE et 2,30 Md€ en CP. 30 Répartis entre le chèque énergie exceptionnel, chèque « bois » inclus (700 M€), MaPrimeRénov’ (150 M€), le bonus automobile (100 M€) et la mesure « fioul » (175 M€). 31 Ces montants correspondent à l’annulation de la réserve de précaution (290 M€ en AE et 277 M€ en CP) et du surgel de 1 % (57 M€ en AE et CP) ; à l’annulation de 182 M€ de reports de 2022 sur 2023 en AE et CP ; à l’annulation de 477 M€ d’AE et de 803 M€ de CP sur MPR et l’aide carburant ; à l’ouverture de 225 M€ en AE et CP pour les aides à l’acquisition de véhicules propres.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 En termes de soutenabilité, le programme 174 fait l’objet d’un déplafonnement dans la LFI 2023 lui permettant d’aller au-delà de sa capacité de reports de 95 M€ en CP32. Les crédits non utilisés en 2022 (439,0 M€ en AE et 1196,0 M€ en CP) contribuent à grossir les reports de 2022 sur 2023 qui s’élèvent à 332,7 M€ en AE et à 556,9 M€ en CP (contre 98,4 M€ en AE et 219,5 M€ en CP de reports de 2021 à 2022). Une partie d’entre eux a été utilisée pour soutenir la consommation très dynamique des dispositifs d’aides aux véhicules propres33 ; la réserve spécifique pour aléas de gestion de 182 M€ en AE et en CP a été annulée.
 
@@ -1215,7 +1198,6 @@ En 2023, les crédits consommés au titre des aides Ma Prime Rénov’ sur le pr
 [^35]: 35 Décret n° 2020-26 et arrêté du 14 janvier 2020. 36 Les crédits ouverts en LFI 2023 s’élèvent à 2,33 Md€ en AE et 2,19 Md€ en CP hors réserve de 5 %.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ###### Tableau n° 14 : consommation des crédits du budget général de l’État au titre des aides MaPrimeRénov’ instruites par l’ANAH (2021-2023)
 
@@ -1248,7 +1230,6 @@ Pour le chèque « standard », les crédits prévus en LFI 2023 s’élevaient 
 [^40]: 40 Articles L.124-1 et suivants du code de l’énergie. 41 Il s’agit des crédits d’intervention, hors résidences sociales et frais de gestion. Les crédits ouverts en LFI 2023 s’élèvent à 13 M€ en AE et en CP pour le dispositif spécifique aux résidences sociales ; 23 M€ en AE et en CP pour les frais de gestion. 42 Les chèques énergie 2023 peuvent être utilisés jusqu’au 31 mars 2024, leur taux d’usage ne pourra être évalué qu’à l’issue de cette échéance. 43 Les deux principaux motifs de non-recours identifiés sont la perte du chèque énergie (environ 30% des cas de non-recours) ou le simple oubli d’utiliser son chèque (environ 10% des cas de non-recours). Pour augmenter le taux d’usage du chèque énergie, l’une des principales mesures prises pour les bénéficiaires du chèque énergie en 2021 a consisté à développer et à étendre la possibilité de demander sa « pré-affectation », c’est-à-dire la déduction
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 « standard » de 863 M€ en AE et 759 M€ en CP, 792 M€ ont été consommés en AE et 642 M€ en CP. Le chèque 2023 étant valable jusqu’au 31 mars 2024, les engagements restant à payer sur la gestion 2024 s’élèvent donc à 150 M€.
 
@@ -1313,7 +1294,6 @@ L’exécution 2023 du programme 174 a été marquée par un impact marginal de 
 [^45]: 45 Décret n° 2022-423 du 25 mars 2022 relatif à l'aide exceptionnelle à l'acquisition de carburants ; Décret n° 2022- 1168 du 22 août 2022. 46 Décret du 7 mars 2023. 47 433 M€ en AE et en CP si l’on tient compte d’un rétablissement de crédits de 156 M€ récupérés de l’ASP. Cf. avis du CBCM sur l’analyse du second compte-rendu de gestion 2023 du programme 174 du 25 septembre 2023.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Dès lors, la Cour invite à calibrer ces aides à partir de prévisions plus serrées de leur consommation.
 
@@ -1344,7 +1324,6 @@ Ainsi, par leur flexibilité, leur popularité et leur effet sur le prix d’ach
 [^50]: 50 Transfert de crédits hors titre 2 d'un montant de 15 000 000 € en AE et CP destiné au financement de l'appel à projet poids lourds. Cf. Décret n° 2023-1061 du 20 novembre 2023 portant transfert de crédits.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 #### B - Programme 345 – Service public de l’énergie : l’empilement de dispositifs gérés à flux tendus
 
@@ -1413,7 +1392,6 @@ La LFI 2023 a été établie sur la base d’une évaluation des coûts bruts de
 [^55]: 55 Electricité : boucliers électricité au titre de 2022 et de 2023 et amortisseur électricité sont gérés par la CDC ; Gaz : bouclier gaz 2023 géré par la CDC 56 Electricité : compensation copropriété et chauffage collectif électricité, bornes de recharges et complément TPE sont gérés par l’ASP ; Gaz : compensation copropriété et chauffage gaz géré par l’ASP
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 ###### 3 - Les charges de service public de l’énergie négatives ont permis d’atténuer le coût des mesures exceptionnelles sans le couvrir intégralement
 
@@ -1460,7 +1438,6 @@ Pour l’électricité comme pour le gaz, le code de l’énergie prévoit que l
 [^59]: 59 La délibération dont il a été tenu compte pour le remboursement des charges négatives par les opérateurs ayant choisi cette option est celle du 3 novembre 2022 au premier semestre et celle du 13 juillet 2023 au second semestre.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 - l’évaluation effectuée avant le 15 juillet de l’année N détermine le montant des charges pour l’année N+1 qui correspond : a) Au montant prévisionnel des charges au titre de l'année suivante; b) Augmenté ou diminué de la différence entre le montant des charges effectivement constatées au titre des années antérieures et le montant des compensations recouvrées au titre des mêmes années ; c) Augmenté ou diminué de la différence entre les dernières estimations du montant des charges qui devraient être constatées et du montant des compensations qui devraient être recouvrées au titre de l'année en cours (article R. 121-31 du code de l’énergie) ;
 
@@ -1497,7 +1474,6 @@ Le Parlement a relevé ces lacunes dans l’information qui lui a été fournie 
 [^61]: 61 Article L. 121-9 (charges de SPE électricité) et article L. 121-37 (charges de SP du gaz).
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ###### 5 - La récupération des charges négatives des opérateurs en situation de charges négatives nettes : un rétablissement de crédits régulier mais des modalités de recouvrement sans base juridique
 
@@ -1544,7 +1520,6 @@ En raison de l’évolution des prix de l’énergie, le montant des mesures exc
 [^63]: 63 Ceux-ci devaient estimer le montant des charges en intégrant notamment les charges au titre de l’année 2023 ainsi que les régularisations des charges au titre des années 2021 et 2022 par rapport aux prévisions intégrées lors de la délibération annuelle de la CRE de juillet 2021, et en tenant compte, le cas échéant, des acomptes évalués par la CRE dans le cadre de ses délibérations n° 2023-32 du 25 janvier et n° 2023-61 du 16 février 2023 relatives aux boucliers tarifaires et à l’amortisseur électricité.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 La couverture des mesures exceptionnelles par les charges négatives à hauteur de 43% de leur montant mais surtout la baisse du coût de ces dispositifs en raison de la baisse du prix de l’énergie fin 2022 a permis d’assurer la soutenabilité du programme en fin d’année. La baisse des prix de marché s’est traduite par une baisse du montant des charges négatives exécutées à 11,5 Md€ en fin d’exécution budgétaire 2023 (cf.  Annexe n° 7 :). Cette baisse de recettes a été compensée par une baisse conséquente des montants des mesures exceptionnelles estimées, hors charges négatives, à 49,9 Md€ en LFI 202364 et à 36,1 Md€ en début d’exécution budgétaire (février 2023) pour finalement s’établir à un montant brut de 26,6 Md€.
 
@@ -1592,7 +1567,6 @@ Ce mécanisme a été utilisé en 2023, comme en 2022, comme outil de gestion du
 [^66]: 66 Article R. 121-33 du code de l’énergie
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 Cette façon de procéder, si elle a permis d’assurer la flexibilité du suivi de l’exécution du programme dans une logique de suivi de trésorerie, n’est pas compatible avec les dispositions du code de l’énergie qui n’écartent pas EDF des opérateurs à compenser par acompte mensuel.
 
@@ -1627,7 +1601,6 @@ Le ministère considère que le dispositif de calcul des charges de service publ
 Par ailleurs, il devra également être pris en compte le retour d’expérience du dispositif dérogatoire mis en œuvre en 2022 et 2023 permettant à la CRE de délibérer en cours d’année avec effet immédiat pour déterminer un montant actualisé des charges de service public de l’énergie. En effet, durant l’année 2023, la CRE a mis en œuvre le dispositif dérogatoire inscrit en LFI qui lui donnait la possibilité de procéder en même temps que l’évaluation annuelle des charges pour 2024, à la réévaluation des charges à compenser en 2023 et ainsi d’ajuster dès le second semestre et le paiement du mois d’août les montants versés aux opérateurs. La faculté donnée à titre dérogatoire à la CRE en 2023 par la LFI a permis au programme de bénéficier d’une évaluation des charges de service public actualisée et intégrer ainsi la baisse des prix de l’énergie (cf. Annexe n° 8 :). La dérogation a également permis aux opérateurs d’être compensés à partir de montants actualisés et non au regard de montants de charges reposant sur des hypothèses de prix dépassés. Ce dispositif dérogatoire, reconduit en 2024, a en effet permis de soulager financièrement les débiteurs de charges négatives en leur évitant de reverser en 2023 des sommes particulièrement lourdes (plus de 30 Md€ dans l’évaluation de novembre 2022) susceptibles de les mettre en difficulté économique. Ce système dérogatoire a également permis d’assurer la soutenabilité budgétaire du programme, en raison de la baisse des coûts des boucliers ajustés en cours d’année répercutée dans le montant des charges ainsi réévalué.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 Le ministère considère que cette disposition confère plus de souplesse et de réactivité au mécanisme de compensation et permet d’éviter que les compensations à payer ou à recevoir par l’État ne soient fondées sur des hypothèses de prix de marché trop éloignées de la dynamique constatée d’évolution des marchés.
 
@@ -1666,7 +1639,6 @@ Pour faire approuver par le Parlement le volume global des engagements, la direc
 [^70]: 70 Évaluation prospective des engagements pour l’année suivante et pour une période de cinq ans, meilleure diffusion des publications auprès des parlementaires, poursuite des progrès réalisés s’agissant de l’information, notamment dans les documents budgétaires (PAP et RAP), actualisation annuelle des trajectoires prévisionnelles de développement des EnR et mise en place d’un suivi infra-annuel des dépenses de soutien aux énergies renouvelables. 71 Article 37, III. de la LOLF.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 La direction du budget indique qu’en réponse aux recommandations formulées par la Cour dans ses notes d’analyse de l'exécution budgétaire relatives aux exercices précédents, elle conduit depuis 2020, avec les autres ministères concernés, des travaux de réflexion sur l’opportunité et la faisabilité de mettre en place une comptabilité budgétaire des engagements pris annuellement au titre des contrats de soutien à la production d’énergie renouvelable. Elle précise souscrire à l’objectif d’une bonne association du Parlement sur les engagements budgétaires pris chaque année au titre des contrats de soutien aux énergies renouvelables mais considère qu’à ce stade, et au regard des difficultés juridiques et techniques soulevées par une telle évolution, ainsi qu’en raison du contexte de crise des prix de l’énergie, les conditions ne sont pas réunies pour mettre en œuvre une réforme de la comptabilité budgétaire des engagements de soutien aux énergies renouvelables.
 
@@ -1703,7 +1675,6 @@ Le ministère considère que l’inscription des nouveaux objectifs en 2024 (con
 Le périmètre du programme 203 – Infrastructures et services de transports a été élargi en 2023 avec l’intégration du financement du congé de fin d'activité (CFA) des conducteurs routiers72, accompagné du transfert de 152 M€ en PLF (163,80 M€ exécutés)73. En 2023, 8 624,02 M€ de crédits de paiement ont été consommés sur le programme, soit 21,6 % des CP de la mission. Malgré cette intégration du financement du CFA, une hausse significative des investissements dans les transports collectifs (+ 248,62 M€) et une dotation exceptionnelle aux AOM (de 300 M€), les CP exécutés en 2023 diminuent de 1,5 % par rapport à 2022 (soit - 131,13 M€). Cette baisse s’explique par celle du soutien au transport routier (- 441,31 M€), du fait de la fin de l’aide exceptionnelle de 400 M€ accordée en 2022 dans un contexte de crise, et par la décélération de la régénération ferroviaire (-310,30 M€) après un effort particulier consenti en 2022.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 En AE, les crédits consommés s’élèvent à 8 113,48 M€, soit une baisse de 25,5 % (2 774,33 M€). En plus des facteurs de hausse identifiés pour les CP, cette baisse significative est due pour plus de la moitié (1 706,34 M€) au financement TET (train d’équilibre du territoire), du fait d’un engagement massif en 2022 suite à la signature de la convention décennale. Le taux de non consommation des crédits disponibles, une fois neutralisées les opérations pluriannuelles, s’élèvent à 4,2 % en CP74 et 5 % en AE. L’annexe n° 12 fournit davantage de détails concernant la gestion des crédits du programme.
 
@@ -1755,7 +1726,6 @@ Les rapporteurs de la Cour des comptes ont bien noté que les RAP79 donnent le d
 [^77]: 77 Soit 5,47 Md€, dont la moitié a été rattachée en 2022, et la moitié provient de reports entrants. 78 La direction du budget précise que le fonds de concours SNCF versé à SNCF Réseau recouvre plusieurs opérations qui ne correspondent pas dans leur intégralité à des opérations de régénération. 79 Dans la partie « Origine et emploi des fonds de concours et attributions de produits » et ce détail est repris dans chaque action.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 Or cette information est importante, car sur 3,673 Md€ de crédit de paiement exécutés en 2023 par l’AFIT France (cf. budget rectificatif n°3), 63,3 % transitent par le P203. Pour une meilleure lisibilité les tableaux ajoutés dans la partie « opérateur AFIT France » pourraient être complétés par une colonne (pour AE et pour CP) mentionnant le montant des crédits transitant par le P20380. La DGITM a indiqué qu’elle allait procéder à cet ajout.
 
@@ -1788,7 +1758,6 @@ Les CP exécutés au profit des infrastructures de transports collectifs (sous a
 [^83]: 83 Trois actions ont été prévues au titre de la recapitalisation de SNCF Réseau : le rétablissement des investissements de régénération du réseau pour compenser les effets de la crise sanitaire (2,3 Md€) ; l’engagement d’investissements visant à faciliter la gestion des ouvrages d’art et de prévenir leur détérioration et l’interdiction d’utilisation du glyphosate (1,5 Md€) ; la participation à la régénération de petites lignes de dessertes fines du territoire – LDFT (250 M€). 84 Cf. Arrêté du 26 octobre 2023. 85 Cf. arrêté du 18 avril 2023. 86 Cf. Arrêté du 29 juin 2023.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 ### III - Programme 217 : une stagnation apparente des dépenses
 
@@ -1843,7 +1812,6 @@ Parmi les mesures catégorielles, de l’ordre de la moitié était programmée 
 [^88]: 88 Ces chiffrages incluent la revalorisation similaire des marins du commerce employés par le pôle ministériel.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 La masse salariale des ouvriers des parcs et ateliers (OPA) mis à disposition des collectivités territoriales représente à 8,17 M€ en 2023, remboursée à l’État par les collectivités bénéficiaires du transfert89 sous forme de concours. Le ministère a mis en place un suivi de chaque étape et auprès des nombreux acteurs impliqués dans ce processus ayant permis d’obtenir un rattachement en gestion de la majorité des montants appelés.
 
@@ -1896,7 +1864,6 @@ Une circulaire du 14 décembre 2022 vient préciser les 14 mesures constituant l
 [^90]: 90 ex. opérations de protection et de défense contre les incendies, travaux relatifs à des ouvrages de protection contre les inondations, gérés par des collectivités pour lesquelles le PAPI n’est pas l’outil adapté et qui peuvent ne pas être couvertes par un PPRN
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 Le fonds vert vise aussi à répondre aux annonces relatives à la renaturation et à la mise en œuvre de la stratégie nationale de la biodiversité 2030 (enveloppe non fongible de 150 M€).
 
@@ -1947,7 +1914,6 @@ LES POLITIQUES PUBLIQUES
 Si les crédits relèvent majoritairement de dépenses d’intervention (titre 6, cf. Tableau n° 23 :), et notamment du compte 63 (transferts aux collectivités territoriales), une part non négligeable a été exécutée sur d’autre titres, et notamment du titre 32 (subvention pour charges de service public). Le ministère indique qu’il s’agit d’erreurs d’imputation de crédits transférés aux opérateurs chargés d’assister les services de l’État pour l’instruction des dossiers. La DGALN indique avoir précisé les consignes et prévoit d’en contrôler la bonne application.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 <!-- tableau id=p074-t138 pages=74 -->
 - **Titre** : Tableau n° 23 :  exécution du fonds vert par compte budgétaire (en M€)
@@ -1998,7 +1964,6 @@ En 2023, 356,6 M€ de crédits de paiement ont été consommés sur le programm
 [^94]: 94 Le cahier d’accompagnement relatif aux travaux de rénovation énergétique précise par exemple que « Le cumul avec les subventions DSIL, DSID, DETR, DPV est possible pour les projets qui le justifient » 95 Si certains cahiers d’accompagnement précisent que les services instructeurs doivent prendre en compte la capacité de contribution financière des collectivités territoriales, aucun document afférent n’est demandé dans les dossiers de candidature.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 Rapportée aux crédits ouverts, l’exécution est de 98,1 %. Il s’agit essentiellement de dépenses d’intervention (71,4 %) concentrées à 38,2 % (97,2 M€, CP) sur l’action 3, mais surtout à 52,3 % (133,2 M€, CP) sur la nouvelle action 7.
 
@@ -2025,7 +1990,6 @@ Le « plan cétacé » vise à lutter contre les dégâts causés par les bateau
 [^100]: 100 Dans sa note du 29 mars 2023, le CBCM émet sur les documents prévisionnels de gestion du programme un « avis favorable avec de très fortes réserves ». Dans le compte rendu de gestion n°2 de septembre, il estime que « la situation du programme 205 fait apparaître un risque caractérisé d’insoutenabilité ». 101 29,8 M€ pour l’aide carburant, 6 M€ pour le plan cétacé, 6,6 M€ pour le refus d’apurement du FEAMP, 1,5 M€ autres. 102 Permis par des sous consommations des actions 2 (retards de travaux à l’ENSM), 4 (retard dans les investissements « Polmar – Terre » : lutte contre les pollutions marines par hydrocarbures sur le littoral) et 8. 103 Ce dispositif vient en sus d’une exonération de cotisations patronales existant de longue date et étendue par la loi n° 2016-816 du 20 juin 2016 pour l’économie bleue aux entreprises exploitant des navires de transports de fret et de service. En 2023, le coût des exonérations de cotisation atteignait 66,9 M€ (reversés aux caisses à partir du P205) sur les 3 volets suivants : prévoyance vieillesse, allocations familiales et chômage. 104 À ce jour, 4 phases se sont enchaînées sur les exercices budgétaires 2022 et 2023 pour un montant de 53,04 M€ se déclinant ainsi par phase : phase 1 = 9,42 M€ ; phase 2 = 15,17 M€ ; phase 3 = 9,38 M€ ; phase 4 = 19,07 M€.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 #### B - Programme 159 – Expertise, information géographique et météorologique : une exécution centrée sur les opérateurs
 
@@ -2076,7 +2040,6 @@ Le programme avait disposé en LFR 2 2022 d’importantes ouvertures de crédits
 [^107]: 107 S’agissant des sites exclusivement terrestres à compter du 1er janvier 2023 en application de la loi du 21 février 2022 relative à la différenciation, la décentralisation, la déconcentration […], dit loi « 3DS »
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 L’exécution 2023 a ainsi été marquée par les difficultés à couvrir les coûts 2023 du plan triennal109 soit 25 M€ en AE=CP, ramené à 24,85 M€, représentant près de 10 % des crédits LFI du programme. Le besoin de financement non couvert par des ressources sures est estimé en début de gestion à 13,72 M€ en AE et 9,86 M€ en CP, et retenant l’attention du contrôleur budgétaire. Le recours au dégel partiel de la réserve de précaution était escompté par le responsable de programme dès le début de l’exercice, modalité effectivement mise en œuvre à hauteur de 8,6 M€ en AE et 5,7 M€ en CP, en complément de redéploiements internes. Cette décision a été réalisée en décalage avec les principes budgétaires qui prévoient la couverture des dépenses inéluctables du programme par les crédits disponibles,
 
@@ -2113,7 +2076,6 @@ Parmi les autres opérateurs du programme, l’INERIS voit sa SCSP amputée à h
 [^110]: 110 Retraits d’engagement juridiquement basculé (REJB) non éligibles à un recyclage.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 Fonds de prévention des risques naturels majeurs : l’enjeu du transfert des digues
 
@@ -2144,7 +2106,6 @@ LES POLITIQUES PUBLIQUES
 En CP, la consommation des crédits du FPRNM reste faible, (83 % des ressources disponibles, contre 78 % en 2022), du fait de retards de demandes de paiement de subventions dans le cadre du plan séisme Antilles ainsi que de difficultés liées aux expropriations à la suite de la tempête Alex. Sur les opérations « classiques », l’exécution est en légère hausse par rapport à 2022 (164,4 M€ en 2023, contre 158,8 M€), mais bien en deçà des prévisions ajustées au cours de l’exercice. Ces sous exécutions alimentent d’importants restes à payer, quand l’exercice 2024 porte déjà des enjeux budgétaires marqués. Avant prise en compte des paiements reportés, la DGPR escomptait des besoins à hauteur de 224,8 M€ en AE et 257,9 M€ en CP pour 2024, dépassant les crédits ouverts en LFI 2024.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 ###### ___________________________ RECOMMANDATIONS ___________________________
 
@@ -2203,7 +2164,6 @@ Dépenses budgétaires Dépenses fiscales
 Source : Cour des Comptes d’après données Chorus (pour les dépenses budgétaires) et données Voies et Moyens du PLF 2024 (pour les dépenses fiscales)
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 Les dépenses fiscales de la mission pour 2023 sont en augmentation de 24 % (1,91 Md€) par rapport au chiffrage prévisionnel présenté dans le PLF 2023. Cette augmentation repose, comme en 2022, sur une sous-estimation de la DF 320119 « Détermination du résultat imposable des entreprises de transport maritime en fonction du tonnage de leurs navires »111, chiffrée à 3,81 Md€ pour 2022 et 2023 dans le PLF 2023, et actualisée à 3,82 Md€ pour 2022, et 5,62 Md€ pour 2023, soit +1,81 Md€ au titre de l’exercice 2023, prenant le 3ème rang des dépenses fiscales les plus élevées. Le nombre d’entreprises ayant effectivement bénéficié de ce dispositif est en hausse, passant de 40 à 57 entre le PLF 2023 et le PLF 2024. Au regard des informations dont elle a pu disposer, la Cour estime que cette forte hausse conjoncturelle doit inviter à réévaluer le bien-fondé de cette dépense fiscale pour l’intérêt public et les modalités de sa mise en œuvre.
 
@@ -2263,7 +2223,6 @@ DES MOYENS TOUJOURS EN CROISSANCE, MAIS DES MISSIONS DISPARATES
 Source/note : Voies et Moyens tome 2, annexé aux PLF 2022 et 2023 Annexes au PLF pour 2021, 2022 et 2023, Évaluation des voies et moyens (tome 2), traitement Cour des comptes . P. : prévision. R. : réalisation. A. : actualisation de la prévision.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 L’ensemble des dépenses fiscales de la mission fait l’objet d’une cotation environnementale. 25 ont un impact défavorable, pour un montant total de 2,90 Md€ ; 28 ont un impact favorable pour un montant total de 0,50 Md€ ; la principale dépense fiscale de la mission, la DF 320119 (cf. supra), chiffrée à 5,62 Md€ est classée neutre. Les dépenses fiscales les plus élevées ayant un impact sur l’environnement, sont ainsi majoritairement défavorables à l’environnement, pour un montant qui reste stable par rapport à 2022, et qui devrait augmenter en 2024 (+ 13,6%). Cette hausse résulterait principalement de propositions d’augmentations de dépenses défavorables dans le PLF 2024 à hauteur de 531 M€ pour 2024 (DF 830201, 830202).
 
@@ -2312,7 +2271,6 @@ Enfin, deux nouvelles taxes affectées sont mentionnées dans le Voies et moyens
 [^115]: 115 5,30 Md€ en exécution 2022, 6,10 Md€ en prévision 2023, 7,03 Md€ en prévision 2024, Voies et moyens Tome 1, 2024. 116 Projet de loi de finances pour 2023, Évaluations préalables des articles du projet de loi, p158. 117 En application des articles 1519 B et 1519 C du CGI ; l’OFB perçoit 10 % du produit de la taxe
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 - la « Taxe sur les exploitants d'infrastructures de transports », au bénéfice de l’AFIT France, devrait produire à compter de 2023.
 
@@ -2380,7 +2338,6 @@ Trois opérateurs sont plus particulièrement concernés par la hausse des plafo
 [^120]: 120 Données d’exécution fournies par le ministère, qui restent cependant provisoire dans l’attente de la finalisation des opérations de clôture de l’exercice 2023.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 - Météo France qui bénéficie d’une hausse de 33 ETPT, portant son plafond d’autorisation d’emploi à 2 614 ETPT, exécuté à hauteur de 2524 (-90 ETPT), soit une exécution inférieure à celle de 2022, qui doit constituer un point d’attention important de la part de la tutelle.
 
@@ -2429,7 +2386,6 @@ S’agissant du compte « Service public de l’énergie », la Caisse des dép�
 [^121]: 121 Décret n° 2022-1546 du 8 décembre 2022 relatif à l'indemnisation des commissaires enquêteurs. 122 L’exigibilité du fonds est prolongée au plus tard jusqu’au 31 décembre 2025. 123 Centre industriel de stockage géologique, prévoyant le stockage des déchets nucléaires français de haute activité et moyenne activité à longue vie. 124 La clôture de ce compte est justifiée par celle du compte d’affectation Transition énergétique intervenue le 1er janvier 2021.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 Le montant versé à la CDC pour gérer ce fonds (52 008 € en 2022125) et l’internalisation de la gestion d’une partie des charges de service public (les charges négatives), la clôture du fonds d’indemnisation des commissaires enquêteurs et le caractère provisoire du maintien du fonds ANDRA ne justifient plus le maintien de la recommandation appelant à évaluer les coûts et économies de la reprise au sein de l’administration centrale de la gestion des fonds sans personnalité juridique.
 
@@ -2456,7 +2412,6 @@ Le graphique ci-dessus et les considérants exposés dans l’Annexe n° 16 : pr
 [^127]: 127 Crédits budgétaires, dépenses fiscales, dépenses des opérateurs, CAS FACE, dépenses estimées des fonds sans personnalité juridique (FSPJ) connexes, au moins pour partie, aux politiques de développement durable portées par la mission, ainsi que depuis 2021 dépenses portées par la mission Plan de relance sur le périmètre de la mission EDMD.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 La croissance de ces moyens est à mettre en regard de l’importance, notamment avec la crise énergétique, des dépenses budgétaires et fiscales dites défavorables à l’environnement (cf. supra). Cohabitent ainsi au sein de la mission, au sens large, des moyens visant l’établissement de politiques de transition énergétique et écologique durable, et des dispositifs variés notamment de protection des consommateurs et à vocation sociale qui visent des objectifs assignés aux politiques publiques, à l’image du « droit d’accès de tous les ménages à l'énergie sans coût excessif au regard de leurs ressources » fixées à la politique énergétique par l’article L. 100-1 du code de l’énergie.
 
@@ -2479,19 +2434,16 @@ La Cour formule la recommandation suivante :
 ## Annexes
 
 <!-- p. 100 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
 -Cour des comptes, L’Agence de financement des infrastructures de transport de France, mars 2024. - Cour des comptes, Les mesures exceptionnelles de lutte contre la hausse des prix de l’énergie. Rapport public thématique, mars 2024. - Cour des comptes, La gestion des risques liés aux installations classées pour la protection de l’environnement dans le domaine industriel, février 2024. - Cour des comptes, Les soutiens publics aux zones non interconnectées (ZNI), novembre 2023. - Cour des comptes, Les soutiens à l’éolien terrestre et maritime, octobre 2023. - Cour des comptes, Le soutien aux logements face aux évolutions climatiques et au vieillissement de la population, Communication au comité d’évaluation et de contrôle des politiques publiques de l’Assemblée nationale, octobre 2023. - Cour des comptes, La prise en compte de l’environnement dans le budget et les comptes de l’État, juillet 2023 - Cour des comptes, La gestion quantitative de l’eau en période de réchauffement climatique, rapport public thématique, juillet 2023. - Cour des comptes, Les soutien publics aux fédérations de chasseurs, rapport public thématique, juillet 2023. - Cour des comptes, Rapport sur le budget de l’État en 2022, Note d’analyse de l’exécution budgétaire, « Écologie, développement et mobilité durables », avril 2023 - Cour des comptes, La prévention insuffisante du risque d’inondation en Île-de-France, novembre 2022. - Cour des comptes, La rénovation énergétique des bâtiments, octobre 2022. - Cour des comptes, L’organisation des marchés de l’électricité, juillet 2022. - Cour des comptes, Les installations classées pour la protection de l'environnement dans le domaine agricole, mai 2022. - Cour des comptes, La sécurité de la navigation, mai 2022. - Cour des comptes, L’entretien des routes nationales et départementales, mars 2022. - Cour des comptes, La préparation et la mise en œuvre du plan de relance, mars 2022. - Cour des comptes, Sols argileux et catastrophes naturelles, février 2022. - Cour des comptes, Le chèque énergie. Communication à la commission des finances, de l’économie générale et du contrôle budgétaire de l’Assemblée nationale, février 2022. - Cour des comptes, La politique de développement des biocarburants, décembre 2021. - Cour des comptes, L’analyse des coûts du système de production électrique en France, décembre 2021. - Cour des comptes, Le réseau ferroviaire français : des évolutions significatives mais des choix nécessaires à venir, Les enjeux structurels pour la France, novembre 2021. - Cour des comptes, Les choix de production électrique : anticiper et maîtriser les risques technologiques, techniques et financiers, Les enjeux structurels pour la France, novembre 2021. - Cour des comptes, Le déploiement par l’ANAH du dispositif « MaPrimeRénov’ » : premiers enseignements, audit flash, septembre 2021.
 
 <!-- p. 101 -->
-<!-- entete-page: ANNEXES 101 -->
 
 -Cour des comptes, Évaluation de la politique publique de lutte contre la prolifération des algues vertes en Bretagne (2010-2019), rapport public thématique, juillet 2021. - Cour des comptes, Contrôle des comptes et de la gestion de la Commission de régulation de l’énergie (CRE) pour les exercices 2013 à 2019, janvier 2021. - Cour des comptes, Les relations entre l’État et ses opérateurs, rapport demandé par le comité d’évaluation et de contrôle des politiques publiques de l’Assemblée nationale, janvier 2021. - Cour des comptes, Les politiques de lutte contre la pollution de l'air, communication à la commission des finances du Sénat, juillet 2020. - Cour des comptes, La filière EPR, juillet 2020. - Cour des comptes, La structuration de la filière forêt bois, ses performances économiques et environnementales, communication à la commission des finances de l’Assemblée nationale, avril 2020. - Cour des comptes, « Le contrôle de la sécurité des navires et de leurs équipages : une mutation à approfondir et à mettre en œuvre », in Rapport public annuel 2020, février 2020. - Cour des comptes, L’arrêt et le démantèlement des installations nucléaires, communication à la commission des finances du Sénat, février 2020
 
 <!-- p. 102 -->
-<!-- entete-page: 102 COUR DES COMPTES -->
 
 <!-- tableau id=p102-t118 pages=102 -->
 - **Titre** : Annexe n° 2 :  suivi des recommandations formulées au titre de l’exécution budgétaire 2022
@@ -2503,7 +2455,6 @@ La Cour formule la recommandation suivante :
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: ANNEXES 103 -->
 
 <!-- tableau id=p103-t071 pages=103-105 -->
 |  |  | code de l’énergie suite à la suppression du CAS TE. Le ministère rejoint la Cour des comptes sur le fait que ces propositions de modifications iraient dans le sens d’une amélioration de la lisibilité et du suivi de ces charges mais il considère que l’adoption de telles mesures ne résoudrait pas, voire risquerait d’amplifier, la problématique des fluctuations interannuelles des charges de service public de l’énergie en fonction de paramètres exogènes comme les prix de l’énergie. Le ministère ajoute que les circonstances rencontrées depuis 2021, avec des évolutions totalement inédites des prix à des niveaux et avec une amplitude jamais rencontrée, montrent qu’il faut aborder les modalités de gestion des CSPE avec une extrême prudence. Il faudra sans doute bien tenir compte du retour d’expérience de ces dernières années pour envisager une nouvelle approche plus résiliente. | rigidité du dispositif actuel confronté à un contexte de forte volatilité des prix de marché plaident pour une possible évolution des modalités de budgétisation concernées. |  |
@@ -2514,10 +2465,8 @@ La Cour formule la recommandation suivante :
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: ANNEXES 105 -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 COUR DES COMPTES -->
 
 (MTE et MACP)
 
@@ -2538,7 +2487,6 @@ Si la réponse fournie l’an passé se voulait très encourageante, la réponse
 -enfin une représentation d’ensemble de la fiscalité énergétique permet de visualiser la tarification
 
 <!-- p. 107 -->
-<!-- entete-page: ANNEXES 107 -->
 
 <!-- tableau id=p107-t071 pages=107 -->
 |  |  | moyenne de l’énergie et du carbone à laquelle sont soumis les agents économiques, estimée à partir du modèle Elfe du CGDD. Les principales dépenses fiscales défavorables à l’environnement ont trait aux tarifs réduits d’accise en faveur du transport routier de marchandises (1,4 Md€), au tarif réduit des gazoles non routiers autres que celui utilisé pour les usages agricoles (0,8 Md€, soit 139 M€ de moins qu’en 2023), et aux tarifs réduits pour les gaz naturels utilisés dans les installations grands consommatrices d’énergie (0,9 Md€, contre 0,4 Md€ en 2023). Le gouvernement s’est par ailleurs engagé à la suppression progressive échelonnée de l’exonération sur le gazole non routier GNR à partir de 2024. La dépense fiscale associée devrait donc progressivement diminuer dans les années à venir. |  |  |
@@ -2547,7 +2495,6 @@ Si la réponse fournie l’an passé se voulait très encourageante, la réponse
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 COUR DES COMPTES -->
 
 <!-- tableau id=p108-t074 pages=108 -->
 |  |  |
@@ -2557,19 +2504,16 @@ Si la réponse fournie l’an passé se voulait très encourageante, la réponse
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: ANNEXES 109 -->
 
 S’agissant du « fonds de conception » géré par l’Agence nationale pour la gestion des déchets radioactifs (ANDRA), l’hypothèse d’une réintégration de ce fonds dans le budget général n’est pas envisagée. En effet, antérieurement à la mise en place du financement du fonds par une contribution, son financement était assuré par contrat avec les producteurs de déchets. Une fois l'installation Cigeo autorisée, le financement sera à nouveau contractuel, comme le prévoit la loi. Il s'agit donc d'une phase intermédiaire qui a été mise en place par la loi n° 2006-739 du 28 juin 2006 de programme relative à la gestion durable des matières et déchets radioactifs, pour garantir l'indépendance de l'Andra.
 
 * Mise en œuvre totalement, mise en œuvre partielle, non mise en œuvre, devenue sans objet
 
 <!-- p. 110 -->
-<!-- entete-page: 110 COUR DES COMPTES -->
 
 ##### Annexe n° 3 : présentation graphique globale de l’exécution budgétaire de la mission
 
 <!-- p. 111 -->
-<!-- entete-page: ANNEXES 111 -->
 
 ##### Annexe n° 4 : évolution des critères d’attribution de l’aide MPR observés entre 2022 et 2023
 
@@ -2588,7 +2532,6 @@ En 2023, plusieurs évolutions réglementaires relatives aux critères d’attri
 - l’harmonisation du contenu de l’audit énergétique utilisé pour bénéficier de MPR avec le contenu de l'audit énergétique « réglementaire » utilisé pour justifier du respect de l'obligation prévue par l'article L. 126-28-1 du Code de la Construction et de l’Habitation. En 2022, les critères d’attribution de l’aide n’ont évolué qu’à la marge : dorénavant, seules les habitations principales achevées depuis au moins 15 ans y sont éligibles, contre plus de deux ans précédemment. En revanche, dans le contexte de crise des prix de l’énergie, un renforcement des forfaits relatifs au remplacement de certains équipements de chauffage fonctionnant à partir d’énergie renouvelable est intervenu pour les ménages très modestes, modestes et intermédiaires, pour les dossiers déposés entre le 15 avril 2022 et le 31 mars 2023.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 COUR DES COMPTES -->
 
 ##### Annexe n° 5 : les chèques énergie exceptionnels mis en place en 2021 et 2022 qui impactent l’exercice 2023
 
@@ -2603,7 +2546,6 @@ Trois types de chèques ont été mis en place en 2022 à partir de crédits ouv
 Le chèque « fioul » et le chèque « bois » ne sont pas cumulables entre eux mais sont cumulables avec le chèque énergie exceptionnel de 2022.
 
 <!-- p. 113 -->
-<!-- entete-page: ANNEXES 113 -->
 
 ##### Annexe n° 6 : les mesures exceptionnelles de protection des consommateurs des boucliers tarifaires financés par le programme 345
 
@@ -2620,7 +2562,6 @@ Le montant brut (hors atténuation prise en compte des recettes en provenance du
 De ce montant, il convient d’enlever le montant des recettes (charges négatives) en provenance du secteur des EnR, soit 11,5 Md€ qui ont permis de couvrir à 43% le montant total du coût brut des mesures exceptionnelles. Le montant net des mesures exceptionnelles financées par le programme 345 s’est établi à 15,1 Md€ en 2023.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 COUR DES COMPTES -->
 
 <!-- tableau id=p114-t123 pages=114 -->
 - **Titre** : Tableau n° 26 :  évolution du montant brut des mesures exceptionnelles de protection des consommateurs financées par le programme 345 en 2023 (hors prise en compte des recettes EnR)
@@ -2655,7 +2596,6 @@ Le bouclier mis en place par la loi de finances pour 2022 (article 181) a visé 
 Dispositif opéré par la CDC
 
 <!-- p. 115 -->
-<!-- entete-page: ANNEXES 115 -->
 
 <!-- tableau id=p115-t071 pages=115-117 -->
 |  | Le bouclier 2022 prévoit une compensation financière des fournisseurs, pour les pertes de recettes qu’ils supportent sur le périmètre de tous leurs contrats en offre de marché à destination des clients résidentiels (périmètre étendue a posteriori aux clients non résidentiels éligibles aux TRV par la LFI 2023). Selon les termes de la LFI 2022, cette compensation est forfaitaire, calculée sur la base d’un montant unitaire fixé comme l’écart entre le TRV théorique et le TRV applicable (montant déterminé par la CRE) appliqué aux volumes de consommation des clients éligibles. Les fournisseurs étaient redevables en 2023 à l’État d’un montant de 121,7 M€ en contrepartie du rattrapage intégré du bouclier tarifaire 2022 dans les TRVE 2023. |
@@ -2670,10 +2610,8 @@ Dispositif opéré par la CDC
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: ANNEXES 117 -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 COUR DES COMPTES -->
 
 Les fournisseurs souhaitant bénéficier d’acomptes en 2022 ont dû déclarer leurs pertes constatées (2021) ou prévisionnelles (S1 puis S2 2022) en janvier puis juillet 2022.
 
@@ -2700,7 +2638,6 @@ Au S2 2023, le bouclier aurait pris la forme d’une obligation de réduire les 
 Dans son rapport public thématique de 2024 portant sur les mesures exceptionnelles de lutte contre la hausse des prix de l’énergie, la Cour relève que les ménages bénéficiaires du bouclier tarifaire gaz ont été protégés des hausses de prix de gros à hauteur de l’écart constaté chaque mois par la CRE entre le niveau des tarifs réglementés de vente gaz (TRVg) issu de la formule tarifaire normalement applicable et le niveau du TRVg gelé par les pouvoirs publics. En moyenne sur l’année 2022, étant donné les profils de consommation infra-annuels, cette protection a représenté une baisse de prix de 76 €/MWh hors taxes en 2022 (et même 126 €/MWh sur le seul second semestre), après 29 €/MWh sur novembre-décembre 2021. Sur le 1er semestre 2023, l’effet moyen du bouclier qui a cessé à compter du
 
 <!-- p. 119 -->
-<!-- entete-page: ANNEXES 119 -->
 
 <!-- tableau id=p119-t071 pages=119 -->
 |  | 1er juillet 2023, a été de l’ordre de 39 €/MWh. Le bouclier a ainsi évité une hausse de 110 % des niveaux moyens hors TVA du TRVg en 2022, ramenée à 26 %. Sur les prix hors TVA payés par l’ensemble des ménages en contrat individuel, compte tenu de l’effet déjà modérateur des contrats à prix fixes signés avant septembre 2022, il a ramené la hausse 2022 de 60 % à 25 %. |
@@ -2710,7 +2647,6 @@ Dans son rapport public thématique de 2024 portant sur les mesures exceptionnel
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 COUR DES COMPTES -->
 
 ##### Annexe n° 7 : les charges de service public de l’énergie négatives en 2023
 
@@ -2733,7 +2669,6 @@ La répartition globale par action et sous-action est la suivante :
 [^129]: 129 Rapport n°779-2022-2023 déposé au Sénat le 27 juin 2023, « Contrôle budgétaire sur les dispositifs de soutien aux consommateurs d’énergie : l’usine à gaz des aides énergie ». 130 Source : réponse du ministère aux questionnaires de la Cour.
 
 <!-- p. 121 -->
-<!-- entete-page: ANNEXES 121 -->
 
 <!-- tableau id=p121-t109 pages=121 -->
 - **Titre** : Tableau n° 27 :  montant des charges de service public calculé par la CRE (délibération du 21 septembre 2023)
@@ -2770,7 +2705,6 @@ Le montant des charges négatives par le ministère en 2023
 Quant aux charges négatives recouvrées ou déduites qui s’élèvent à 11,5 Md€ en 2023 (11,9 Md€ si on ajoute le versement de janvier 2024), elles sont le résultat d’un traitement individualisé de la situation de chaque opérateur et ne correspondent pas exactement au même périmètre que les CSPE globales « historiques » évaluées par la CRE. Elles intègrent notamment en plus les reversements des trop-perçus des opérateurs au titre des mesures exceptionnelles de protection des consommateurs (y.c le reversement d’Engie de 700 M€).
 
 <!-- p. 122 -->
-<!-- entete-page: 122 COUR DES COMPTES -->
 
 <!-- tableau id=p122-t095 pages=122 -->
 - **Titre** : Tableau n° 28 :  les charges négatives versées ou déduites en 2023
@@ -2787,7 +2721,6 @@ Quant aux charges négatives recouvrées ou déduites qui s’élèvent à 11,5 
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: ANNEXES 123 -->
 
 ##### Annexe n° 8 : le dispositif dérogatoire autorisant la Commission de régulation de l’énergie à prendre des délibérations en cours d’année pour évaluer le montant des charges de service public de l’énergie131
 
@@ -2806,7 +2739,6 @@ De manière dérogatoire, le XII de l’article 181 de la loi de finances pour 2
 [^131]: 131 Source : réponse du Ministère au questionnaire de la Cour 132 « XII.-Par dérogation aux articles L. 121-9 et L. 121-37 du code de l'énergie, la Commission de régulation de l'énergie peut, tout au long de l'année 2023, délibérer pour ajuster les montants des charges de service public de l'énergie pour l'année 2023, pour tenir compte notamment de l'évolution des prix de marché. À ce titre, la Commission de régulation de l'énergie peut demander aux fournisseurs de réactualiser leurs déclarations ».
 
 <!-- p. 124 -->
-<!-- entete-page: 124 COUR DES COMPTES -->
 
 La CRE a usé de cette faculté à l’occasion de sa délibération annuelle du 13 juillet 2023, qui a procédé à la fois à l’évaluation des charges de services public pour 2024 et à une nouvelle réévaluation des charges de service public pour 2023.
 
@@ -2829,7 +2761,6 @@ Au final, en 2023, la CRE a pris les délibérations suivantes qui ont impacté 
 - Délibération n° 2023-332 en date du 9 novembre 2023 portant modification de la délibération n° 2023-200 du 13 juillet 2023 relative à l’évaluation des charges de service public de l’énergie pour 2024 et à la réévaluation des charges de service public de l’énergie pour 2023.
 
 <!-- p. 125 -->
-<!-- entete-page: ANNEXES 125 -->
 
 ##### Annexe n° 9 : charges de service public de l’énergie : un système peu lisible à réformer
 
@@ -2858,7 +2789,6 @@ Ce calendrier qui entraîne le paiement sur la gestion suivante d’un volume de
 Désormais, le CAS TE et donc le fonds de gestion de la Caisse des Dépôts et consignations ne sont plus alimentés par la CSPE et pour l’État, l’enjeu de trésorerie du délai d’encaissement du produit de la charge de SPE n’a plus la même portée.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 COUR DES COMPTES -->
 
 L’alignement du calendrier de paiement sur l’année budgétaire simplifierait significativement le dispositif et accroîtrait sa lisibilité. Certes, il y aurait toujours des ajustements de paiements en N+ 1 liés à la prise en compte des dépenses effectives mais le calendrier des dépenses prévisionnelles serait quant à lui concentré sur l’année N.
 
@@ -2881,7 +2811,6 @@ En réalité, à l’exception de l’exercice 2023, les crédits initiaux n’o
 [^133]: 133 « Lorsque la compensation annuelle due à un opérateur est inférieure à 10 % du montant total des charges déterminé conformément à l'article R. 121-31, le montant des sommes à lui reverser mensuellement est égal au douzième de la compensation due au titre de la période considérée. Dans le cas contraire, le montant reversé mensuellement compense prioritairement la différence mentionnée au b du I de l'article R. 121-31 faisant l'objet d'un échéancier prévisionnel de compensation, et les intérêts correspondant prévus à l'article L. 121-19-1 ».
 
 <!-- p. 127 -->
-<!-- entete-page: ANNEXES 127 -->
 
 ##### Annexe n° 10 : comptabilisation en engagements hors bilan des compensations de charges de service public
 
@@ -2900,7 +2829,6 @@ Le Comité reprend les deux scénarios utilisés dans ses précédents rapports 
 [^134]: 134 Notamment tous les contrats d’installations désignées lauréates d’appels d’offres qui ne sont pas encore mises en service au moment de la clôture de l’exercice annuel mais qui induiront des charges de service public sur les années à venir 135 Depuis sa mise en place, le Comité a rendu quatre rapports, en juin 2019, en juillet 2020, en septembre 2021 et en février 2023. Le 5ème rapport a été transmis à la Cour en janvier 2024, dans sa version provisoire, non publiée.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 COUR DES COMPTES -->
 
 À la différence des précédents rapports, le Comité prend toutefois pour hypothèse que ces
 
@@ -2931,7 +2859,6 @@ Les principales conclusions du chiffrage des engagements du soutien aux énergie
 [^136]: 136 Source : synthèse du projet de 5ème rapport du CGCSPE transmis à la Cour des comptes en janvier 2024.
 
 <!-- p. 129 -->
-<!-- entete-page: ANNEXES 129 -->
 
 ###### Impact financier des engagements pris par l’État à fin 2022
 
@@ -2944,7 +2871,6 @@ Sur ces montants, l’essentiel concerne le soutien aux filières électriques (
 Le soutien à la filière biométhane injecté représente 13 à 17 Mds€ d’engagements à fin 2022, soit entre 10 % et 14 % du coût total des engagements.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 COUR DES COMPTES -->
 
 ###### Tableau n° 29 : évaluation de l’impact financier des engagements existants à fin 2022
 
@@ -2955,7 +2881,6 @@ Source : projet de 5ème rapport du CGCSPE
 ###### Graphique n° 14 : reste à payer pour les engagements pris jusqu’à fin 2022 pour les scénarios PPE 42 indexé et PPE 56 indexé
 
 <!-- p. 131 -->
-<!-- entete-page: ANNEXES 131 -->
 
 Source : projet de 5ème rapport du CGCSPE
 
@@ -2966,7 +2891,6 @@ Le reste à payer des engagements pris avant fin 2022 dans le scénario PPE 56 i
 Source : projet de 5ème rapport du CGCSPE
 
 <!-- p. 132 -->
-<!-- entete-page: 132 COUR DES COMPTES -->
 
 Le reste à payer total des engagements pris avant fin 2022 dans le scénario PPE 56_haut indexé est significativement plus faible que dans le scénario 56 indexé, bien que ces scénarios diffèrent uniquement sur la période 2023‐2026. En effet celui‐ci passe de 104 Mds€ dans le scénario PPE 56 indexé à 84 Mds€ dans le scénario PPE 56_haut indexé (baisse de 19%). Sur l’ensemble de la période 2023‐2026, les charges totales sont de l’ordre de 15,4 Mds€ dans le scénario PPE 56_haut indexé alors qu’elles sont de 35,7 Mds€ dans le scénario 56 indexé.
 
@@ -2977,7 +2901,6 @@ Source : projet de 5ème rapport du CGCSPE
 Le reste à payer total des engagements pris avant fin 2022 dans le scénario haut indexé se distingue de celui du scénario PPE 56 haut indexé par une baisse des charges sur la période 2027-2048. Sur la période 2027-2029, le montant annuel des charges s’établit entre 5,2 Md€ et 5,7 Md€, alors qu’il s’établit entre 7,9 Md€ et 9 Md€ dans le scénario PPE 56_haut indexé. Sur la période 2033-2037, le montant des charges annuelles s’établit entre 1,3 Md€ et 2,4 Md€ alors qu’il s’établit entre 2,9 Md€ et 4,2 Md€ dans le scénario PPE 56_haut indexé. Sur l’ensemble de la période 2027-2048, le reste à payer total dans le scénario haut indexé diminue de 34,3 Md€ par rapport au scénario PPE 56_haut indexé. Cette somme correspond à la différence de reste à payer entre les deux scénarios et représente une baisse de 41%.
 
 <!-- p. 133 -->
-<!-- entete-page: ANNEXES 133 -->
 
 ##### Annexe n° 11 : le volet performance de la maquette budgétaire du programme 345 redéfini
 
@@ -3004,7 +2927,6 @@ La maquette budgétaire du programme 345 a été profondément remaniée dans so
 Les objectifs, indicateurs et cibles du volet performance du programme 345, qui proviennent du CAS Transition énergétique sont au nombre de deux: un objectif n° 1 « contribuer à porter à 40 % la part des énergies renouvelables (EnR) dans la production d'électricité en 2030 », avec pour indicateur la part des énergies renouvelables dans la production d’électricité; et un objectif n° 2 « contribuer à l'injection annuelle de 6 TWh de biométhane à l'horizon 2023 », avec pour indicateur le volume de biométhane injecté, complété par deux indicateurs supplémentaires en 2023 : la part des énergies renouvelables dans la consommation de gaz en 2030 ; la rémunération de référence moyenne des nouveaux contrats de soutien pour l’injection de gaz.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 COUR DES COMPTES -->
 
 À ces deux objectifs hérités du CAS Transition énergétique, le ministère a ajouté deux nouveaux objectifs en 2023 : l’un est relatif à la contribution à la solidarité avec les zones non interconnectées et à l’atteinte à l’autonomie énergétique dans les départements d’outre-mer à l’horizon 2030 (objectif n° 3) ; et l’autre à la contribution à porter à au moins 6,5 GW les capacités installées d’effacements en 2028 (objectif n° 4).
 
@@ -3015,7 +2937,6 @@ Le volet performance du programme 345 ayant été revu de façon substantielle e
 La Cour relevait lors des NEB précédentes que les objectifs n° 1 et 2 du programme, dans leur version à l’œuvre en 2023, constituaient des objectifs généraux de politique énergétique et qu’ils gagneraient à être complétés par des indicateurs de performance prenant en compte l’efficience des actions entreprises pour réaliser ces objectifs. Le souhait était formulé qu’ils soient assortis d’éléments de chiffrage des besoins de soutien public associés à l’atteinte des objectifs de développement des EnR. L’objectif n° 2 a été supprimé mais l’objectif n°1 est désormais assorti d’indicateurs prenant en compte les observations formulées dans les NEB précédentes.
 
 <!-- p. 135 -->
-<!-- entete-page: ANNEXES 135 -->
 
 ##### Annexe n° 12 : compléments sur la gestion des crédits du programme 203 – Infrastructures et services de transports
 
@@ -3034,7 +2955,6 @@ L’apport des fonds de concours et ADP pour 2022 augmente par rapport à 2022, 
 [^137]: 137 Il s’agit donc ici d’une substitution entre taxe affectée (TICPE) et crédits budgétaires qui n’est pas comptée dans les changements de périmètre entre programmes budgétaires. 138 Sont à identifier des opérations pluriannuelles telles que : -812 M€ d’AE/CP concernait les FDC sur la régénération ferroviaire (41-06), c’est à dire les FDC versés par SNCF au bénéfice de SNCF Réseau. Il s’agissait du solde du FDC relance SNCF partie Etat (644 M€) et d’un autre FDC SNCF de 168 M€ (contrat de performance SNCF R) versé fin décembre 2022 et reversé en 2023 ; -101 M€ d’AE concernait le reliquat du FDC Luxembourg pour le fer et les transports collectifs dont les AE ont été encaissées en une fois (convention dédiée) pour des dépenses s’étalant sur plusieurs années. En dehors de ces deux opérations, la plus grande partie des crédits FDC reportés en fin de gestion concernait le mode ferroviaire au sens large (fer au sens strict, transports collectifs urbains, transports combinés, sécurité ferroviaire). 139 En AE, ces reports concernaient pour l’essentiel, l’indemnité de l’arrêt de Notre Dame des Landes (DGAC), l’exploitation Perpignan-Rungis et les autoroutes ferroviaires. Les reports de CP étaient prévus pour couvrir ces mesures ci-dessus en AE, les charges à payer à fin 2023 ainsi que d’autres opérations d’infrastructures aéroportuaires.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 COUR DES COMPTES -->
 
 Les fonds de concours sont essentiellement ceux correspondant aux investissements apportés par l’Agence de financement des infrastructures de transport de France (AFIT France) qui prévoyait en budget initial 3 777 M€ de dépense (CP) hors programmation principale du plan de relance en 2023. Plus de 477 M€ (CP) étaient également prévus en 2023 au titre des financements du plan de relance par l’AFIT France.
 
@@ -3047,7 +2967,6 @@ Concernant les AE, la non consommation s’élève à 2 426,9 M€ (3 041 M€ e
 [^140]: 140 -96,2 M€ d’AE concernent le reliquat du FDC Luxembourg pour le fer et les transports collectifs dont les AE ont été encaissées en une fois (convention dédiée). Le reste des engagements non réalisés sont prévus pour les années à venir ; -24,6 M€ d’AE pour les infrastructures de transport combiné correspondant à une ancienne opération abandonnée qui devait être soldée en 2023 mais n’a pu être traitée à temps. Ce solde est maintenant prévu pour 2024. 141 365 M€ de fonds de concours soit 4,7% du total disponible et 69 M€ de crédits budgétaires soit 1,2 % des crédits disponibles.
 
 <!-- p. 137 -->
-<!-- entete-page: ANNEXES 137 -->
 
 ##### Annexe n° 13 : compléments sur les opérateurs
 
@@ -3091,7 +3010,6 @@ A – Les effectifs sous plafond des opérateurs
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 COUR DES COMPTES -->
 
 Source : documents budgétaires. L’AFIT France et GEODERIS (GIP) ne sont pas mentionnés dans le tableau, ne bénéficiant pas d’autorisation d’emploi sous plafond.
 
@@ -3110,7 +3028,6 @@ Source : MTECT
 Les paiements sont en hausse à 3 586 M€ (+ 298 M€ par rapport à 2022). Cette hausse se concentre sur le transport collectif d’agglomération et mobilités actives (+ 210 M€) et le transport routier (+ 170 M€). Sur la période 2018-2022, l’AFIT France avait payé 14,20 Md€, ce qui dépassait le montant de 13,4 Md€ prévu par la programmation annexée à la LOM.
 
 <!-- p. 139 -->
-<!-- entete-page: ANNEXES 139 -->
 
 ###### Graphique n° 18 : évolution des paiements de l’AFIT France (2005-2022)
 
@@ -3127,7 +3044,6 @@ Source des données : MTECT. NB : la courbe « Cumul » ne donne pas l’évalua
 L’AFIT France a connu des à-coups très importants avant 2015 dans ses engagements. De 2016 à 2020, engagements et dépenses se sont équilibrées, assurant une stabilité relative du stock d’engagement sur le moyen terme. L’année 2021 correspondait à une accélération des engagements. Les années 2022 et 2023 ont connu un rééquilibrage.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 COUR DES COMPTES -->
 
 ###### Les ressources
 
@@ -3148,7 +3064,6 @@ En déclinaison des dispositions de la LOM, la DGITM indique qu’une réactuali
 Une indexation est prévue dans la trajectoire pour certains types de dépense de « programmes d’opérations » (régénération routière, mises aux normes des réseaux etc.) ou dans les conventions prévues pour des opérations spécifiques.
 
 <!-- p. 141 -->
-<!-- entete-page: ANNEXES 141 -->
 
 ###### Un opérateur toujours transparent
 
@@ -3171,7 +3086,6 @@ Sur un plan moins formel, il peut être relevé que la séparation entretenue en
 La faiblesse des moyens de fonctionnement mobilisés (3-4 ETP) pour l’AFIT France malgré la hausse des crédits et la croissance du nombre de conventions à gérer est aussi à signaler. L’appui sur l’expertise et sur les agents de la DGITM pour le suivi des opérations est indispensable, mais souligne d’une autre façon la transparence de l’activité de l’agence.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 COUR DES COMPTES -->
 
 <!-- tableau id=p142-t119 pages=142-143 -->
 - **Titre** : Annexe n° 14 :  état des lieux des contrats d’objectifs et de performance des opérateurs
@@ -3202,7 +3116,6 @@ La faiblesse des moyens de fonctionnement mobilisés (3-4 ETP) pour l’AFIT Fra
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: ANNEXES 143 -->
 
 <!-- p. 145 -->
 
@@ -3225,7 +3138,6 @@ Les Fonds « SPE » et « Transition énergétique » sont issus de la réforme 
 [^142]: 142 Le fonds de prévention des risques naturels majeurs (FPRNM, dit « Fonds Barnier ») a été intégré au programme 181. Les fonds « Transition énergétique », « Contribution au service public de l’électricité » (CSPE dite « historique »), « Tarif spécial de solidarité du gaz » (TSSG) et « Biométhane » sont censés avoir été fermés au cours de la gestion 2021. Le fonds « ESTE » et le FICE devraient être clôturés en 2022. 143 Ce cadre a été modernisé par l’ordonnance n° 2016-1060 du 3 août 2016 portant réforme des procédures destinées à assurer l'information et la participation du public à l'élaboration de certaines décisions susceptibles d'avoir une incidence sur l'environnement.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 COUR DES COMPTES -->
 
 ###### Des cadres de gestion et des modes de financement différents et complexe
 

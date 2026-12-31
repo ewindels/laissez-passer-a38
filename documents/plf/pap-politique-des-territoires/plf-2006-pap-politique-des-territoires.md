@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: DBGNORMALMSNPA.doc 30/09/05 09:01 -->
 
 # Projet de loi de finances
 
@@ -121,12 +120,10 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: PLF 2006 Mission : Politique des territoires -->
 
 # Récapitulations des crédits et des emplois de la mission
 
 <!-- p. 6 -->
-<!-- entete-page: PLF 2006 Mission : Politique des territoires -->
 
 <!-- tableau id=p006-t163 pages=6 -->
 - **Titre** : Récapitulation des crédits et des emplois par programme
@@ -143,7 +140,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2006 Mission : Politique des territoires -->
 
 <!-- tableau id=p007-t129 pages=7 -->
 - **Titre** : Récapitulation des crédits par programme et action
@@ -192,7 +188,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: PLF 2006 Mission : Politique des territoires -->
 
 <!-- tableau id=p008-t154 pages=8 -->
 - **Titre** : Présentation des crédits par programme et titre
@@ -241,14 +236,12 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2006 Programme 222 : Stratégie en matière d’équipement -->
 
 # Programme 222 :
 
 # Stratégie en matière d’équipement
 
 <!-- p. 10 -->
-<!-- entete-page: PLF 2006 Programme 222 : Stratégie en matière d’équipement -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
@@ -285,7 +278,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2006 Programme 222 : Stratégie en matière d’équipement -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -320,7 +312,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: PLF 2006 Programme 222 : Stratégie en matière d’équipement -->
 
 <!-- tableau id=p012-t131 pages=12 -->
 - **Titre** : Présentation des crédits par titre et catégorie
@@ -348,7 +339,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2006 Programme 222 : Stratégie en matière d’équipement -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
@@ -384,7 +374,6 @@ Action n°06 (0,27%)
 Action n°07 (1,98%)
 
 <!-- p. 14 -->
-<!-- entete-page: PLF 2006 Programme 222 : Stratégie en matière d’équipement -->
 
 ### Présentation du programme
 
@@ -445,7 +434,6 @@ Le responsable du programme est le chef du Service du personnel et de l’Admini
 En 2007, il sera proposé de fusionner ce programme avec le programme « Conduite et pilotage des politiques de l’équipement ».
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2006 Programme 222 : Stratégie en matière d’équipement -->
 
 ### Présentation des actions
 
@@ -486,7 +474,6 @@ Il n’y a pas d’opérateurs au sens de la LOLF participant à la mise en œuv
 Le pilotage des services et des personnels d’encadrement du ministère chargé de l’équipement constitue un volet important de la stratégie du ministère. Il permet en effet non seulement d’assurer une cohérence inter-programmes mais aussi d’assurer la meilleure adéquation de la ressource humaine aux objectifs fixés.
 
 <!-- p. 16 -->
-<!-- entete-page: PLF 2006 Programme 222 : Stratégie en matière d’équipement -->
 
 ###### Finalités de l’action
 
@@ -545,7 +532,6 @@ Au sein du programme, l’action «Action européenne et internationale» recouv
 - Organiser des actions de veille, de formation et d’infor-mation ;
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2006 Programme 222 : Stratégie en matière d’équipement -->
 
 - Assurer les relations publiques du ministère vis-à-vis des étrangers ;
 
@@ -590,7 +576,6 @@ Cette activité de conseil s’exerce au travers des instances collégiales du C
 De nombreuses missions interministérielles sont réalisées conjointement avec d’autres inspections générales et con-seils généraux.
 
 <!-- p. 18 -->
-<!-- entete-page: PLF 2006 Programme 222 : Stratégie en matière d’équipement -->
 
 ##### Action n° 06 : Sûreté, sécurité et défense
 
@@ -647,7 +632,6 @@ Cette action a pour finalités :
 - d’assurer la lisibilité et de renforcer la transparence de l’action du ministère dans ses différentes composantes au moyen notamment du rapport d’activité ministériel, de relayer et d’appuyer la communication interministérielle, de fournir aux services déconcentrés soutien et assistance pour la mise en œuvre d’actions de communication ;
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2006 Programme 222 : Stratégie en matière d’équipement -->
 
 - de s'assurer de la qualité des actions d'information conduites et de leur accessibilité en définissant les axes stratégiques de la communication ministérielle, une politique éditoriale et graphique, en apportant expertises et professionnalisation et en s’assurant du suivi de ces politiques par les différents programmes.
 
@@ -682,7 +666,6 @@ Choix de l’objectif : L’objectif est de mesurer et d’accroître les suites
 Une mission essentielle du CGPC est de formuler des recommandations pour améliorer la régularité, la qualité et l’efficacité des services, la bonne utilisation des ressources publiques et l’application des politiques publiques. Les suites données à ces recom-mandations permettent d’apprécier les progrès réalisés par les services dans ce sens. Il réalise à cet effet des inspections de suivi régulières, des retours d’expériences et des avis sur la mise en œuvre de certaines politiques publiques.
 
 <!-- p. 20 -->
-<!-- entete-page: PLF 2006 Programme 222 : Stratégie en matière d’équipement -->
 
 Choix de l’indicateur : Il mesure le pourcentage des principales recommandations des inspections et expertises du Conseil général des ponts et chaussées (CGPC) ayant donné lieu à des suites effectives dans un délai de 24 mois, ainsi que les conditions dans lesquelles s’effectuent ces suites. Cet indicateur et la démarche qu’il implique permettent de rendre compte de l’efficacité et de l’efficience des interventions du CGPC. Il reflète aussi la pertinence des améliorations proposées par le CGPC aux services inspectés.
 
@@ -734,7 +717,6 @@ Il s’agit des consultations des observations économiques et des données stat
 Cet indicateur sera mesuré à partir d’enquêtes en ligne.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2006 Programme 222 : Stratégie en matière d’équipement -->
 
 <!-- tableau id=p021-t097 pages=21 -->
 - **Titre** : Indicateur n° 1 : Taux de croissance du nombre de consultations des informations publiées.
@@ -785,7 +767,6 @@ L’objectif est d’assurer la présence à l’international et de développer
 Indicateur n° 1 : nombre d’échanges internationaux (accueil de délégations étrangères, dont entretiens du ministre, actions de coopération ou d’expertise du ministère à l’étranger non financées par le budget de l’équipement).
 
 <!-- p. 22 -->
-<!-- entete-page: PLF 2006 Programme 222 : Stratégie en matière d’équipement -->
 
 ###### Indicateur n° 2 : égal à :
 
@@ -843,7 +824,6 @@ Choix des indicateurs : Compte tenu de l’importance des prévisions de trafic 
 ###### Services responsables de la collecte des données : CETE
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2006 Programme 222 : Stratégie en matière d’équipement -->
 
 ###### Synthèse des données : SETRA
 
@@ -898,7 +878,6 @@ Sources des données : Secrétariat général / Missions des cadres dirigeants e
 L’indicateur est en cours de construction; les premières données, relatives à l’année 2005, seront disponibles dans le PAP annexé au PLF 2007.
 
 <!-- p. 24 -->
-<!-- entete-page: PLF 2006 Programme 222 : Stratégie en matière d’équipement -->
 
 ## Projet annuel de performances :
 
@@ -937,7 +916,6 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2006 Programme 222 : Stratégie en matière d’équipement -->
 
 ##### Éléments sur les effets de structure
 
@@ -972,7 +950,6 @@ Une enveloppe pour les mesures catégorielles de 0,6 M€ a été prévue pour l
 Elle correspond aux mesures portées par la direction générale du personnel et de l’administration pour le compte de l’ensemble des programmes du ministère de l’équipement et appliquées uniformément à l’ensemble des agents des corps et catégories concernés. Les principales mesures statutaires et indemnitaires envisagées sont décrites au programme 217.
 
 <!-- p. 26 -->
-<!-- entete-page: PLF 2006 Programme 222 : Stratégie en matière d’équipement -->
 
 <!-- tableau id=p026-t122 pages=26 -->
 - **Titre** : Effectifs et activité des services
@@ -1023,7 +1000,6 @@ Le SESP bénéficie, comme ses homologues d’autres ministères, du renfort d�
 - La sous-direction du bâtiment, des travaux publics et des secteurs professionnels relevant de la Direction des affaires économiques et internationales (DAEI)
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2006 Programme 222 : Stratégie en matière d’équipement -->
 
 - La mission synthèse et communication de la DAEI est chargée de coordonner les contributions des différentes unités sur les affaires transversales, d’animer la politique de communication de la direction et de favoriser la promotion de ses travaux et publications.
 
@@ -1060,7 +1036,6 @@ Les travaux d'inspection sont assurés par les 11 missions d'inspection généra
 Ces personnels sont affectés au Service de sécurité et de défense œuvrant sous l’autorité du Haut Fonctionnaire de Défense, commissaire général aux transports et commissaire aux entreprises de travaux publics et de bâtiment.
 
 <!-- p. 28 -->
-<!-- entete-page: PLF 2006 Programme 222 : Stratégie en matière d’équipement -->
 
 - action 7 « Information et Communication » : 47 ETPT
 
@@ -1113,7 +1088,6 @@ Interventions en faveur  des entreprises du secteur du bâtiment et des travaux 
 Ces crédits sont destinés à mener des actions de politique industrielle en faveur des petites et moyennes entreprises (PME) du bâtiment et des travaux publics (BTP), dans le cadre des Contrats de Plan État-Région qui ont été généralisés depuis le Xème Plan (1989-1993) aux 22 régions. Ce dispositif, cofinancé à parité par l’État et les régions, s’appuie sur un système d’aide au conseil spécifique au secteur du BTP : les Fonds Régionaux d’Aide au Conseil (FRAC-BTP).
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2006 Programme 222 : Stratégie en matière d’équipement -->
 
 ###### Transfert aux autres collectivités :
 
@@ -1163,7 +1137,6 @@ La dotation demandée en PLF 2006 au titre de cette action comprend :
 - des crédits de pilotage et de modernisation des services pour un montant de 3,297 M€.
 
 <!-- p. 30 -->
-<!-- entete-page: PLF 2006 Programme 222 : Stratégie en matière d’équipement -->
 
 ##### Action n° 03 : Action européenne et internationale
 
@@ -1219,7 +1192,6 @@ Cette dotation comprend en outre :
 - la prise en charge des frais de séjour des missions assurées par les experts du ministère agréées par le SGCI à Bruxelles et à Luxembourg (30 000 €).
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2006 Programme 222 : Stratégie en matière d’équipement -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -1269,7 +1241,6 @@ Des crédits informatiques sont destinés à rénover le système de gestion de 
 Par ailleurs, le programme Stratégie participera au financement de l’Application Nationale de Gestion (ANGE) qui permettra un accès automatique pour rassembler les données nécessaires au pilotage des CETE (équilibres comptables et financiers, renseignements des différents indicateurs…)
 
 <!-- p. 32 -->
-<!-- entete-page: PLF 2006 Programme 222 : Stratégie en matière d’équipement -->
 
 Sont concernés 3600 agents des CETE qui effectuent un chiffre d’affaire de 220 M€ par an dont près de 55M€ pour le compte de clients tiers.
 
@@ -1320,7 +1291,6 @@ Le budget de fonctionnement spécifique par agent (ensemble du CGPC: Sections + 
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2006 Programme 222 : Stratégie en matière d’équipement -->
 
 ##### Ventilation des effectifs
 
@@ -1374,7 +1344,6 @@ Ces actions sont pour une grande part récurrentes ou conduites le plus souvent 
 - l’animation et la professionnalisation des réseaux des communicants de l’administration centrale et des services déconcentrés.
 
 <!-- p. 34 -->
-<!-- entete-page: PLF 2006 Programme 222 : Stratégie en matière d’équipement -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -1397,7 +1366,6 @@ Il s’agit de subventions à des projets et non pas de subventions de fonctionn
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2006 Programme 222 : Stratégie en matière d’équipement -->
 
 ## Projet annuel de performances :
 
@@ -1440,7 +1408,6 @@ L’ENPC est un établissement public à caractère scientifique, culturel et pr
 En 1999, une réflexion stratégique a débouché sur une réforme complète des cursus.
 
 <!-- p. 36 -->
-<!-- entete-page: PLF 2006 Programme 222 : Stratégie en matière d’équipement -->
 
 Quatre perspectives essentielles sous-tendent la réforme : la nécessité d’accentuer l’intégration internationale de l’ENPC, la volonté de promouvoir la double compétence – scientifique et managériale – des ingénieurs que l’ENPC forme, la volonté de mieux valoriser les formations post-grade, enfin, le besoin de préciser l’identité de l’ENPC et de réaffirmer son ancrage dans sa tradition historique tout en prenant en compte les élargissements survenus depuis une vingtaine d’années.
 
@@ -1475,7 +1442,6 @@ Un contrat d’objectifs (2006–2009) est en cours de contractualisation avec l
 L’ENPC participe à l’objectif n°5 du programme : « S’assurer de l’adaptation de la formation aux demandes des employeurs », ce que le contrat d’objectif permet de formaliser, par l’attention portée à la qualité de la formation des ingénieurs en fonction du besoin des employeurs.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2006 Programme 222 : Stratégie en matière d’équipement -->
 
 #### Financements de l’État
 
@@ -1538,7 +1504,6 @@ La subvention prend en compte la masse salariale du personnel du ministère de l
 - du fonctionnement et de l’investissement
 
 <!-- p. 38 -->
-<!-- entete-page: PLF 2006 Programme 222 : Stratégie en matière d’équipement -->
 
 Un montant de 5 558 290€ est consacré au fonctionnement de l’école dans ses actions supports (système d’information et télécommunications, documentation, communication, organisation pédagogique, gestion des ressources humaines, soutien logistique, gestion administrative et sociale des élèves et l’entretien des bâtiments de Paris et de Marne-la-Vallée).
 
@@ -1549,7 +1514,6 @@ La subvention pour charge de service public versée à l’ENPC s’élève donc
 En outre, l’ENPC emploie 70 personnes sur ces ressources propres pour un montant de 7 228 200€ en 2005.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2006 Programme 222 : Stratégie en matière d’équipement -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -1618,7 +1582,6 @@ Information et communication
 ###### L’HABITAT
 
 <!-- p. 40 -->
-<!-- entete-page: PLF 2006 Programme 222 : Stratégie en matière d’équipement -->
 
 <!-- tableau id=p040-t130 pages=40 -->
 - **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
@@ -1672,7 +1635,6 @@ Le programme « Conduite et pilotage des politiques d’équipement » (CPPE) es
 Le programme CPPE  mène des actions mutualisées pour le compte de tous les programmes du ministère à travers ses actions thématiques et contribue, à ce titre, à l’action du programme « Stratégie en matière d’équipement ».
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2006 Programme 222 : Stratégie en matière d’équipement -->
 
 ###### Modalités de ventilation des crédits :
 
@@ -1699,14 +1661,12 @@ Enfin, dans le programme « Conduite et pilotage des politiques d’équipement 
 Les ETPT inscrits dans l’action « Pilotage du réseau scientifique et technique » correspondent strictement aux agents oeuvrant pour le programme « Recherche dans le domaine des transports, de l’équipement et de l’habitat » au sein de l’administration centrale du ministère des transports, de l’équipement, du tourisme et de la mer. La masse salariale associée est déversée sur le programme correspondant.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2006 Programme 113 : Aménagement, urbanisme et ingénierie publique -->
 
 # Programme 113 :
 
 # Aménagement, urbanisme et ingénierie publique
 
 <!-- p. 44 -->
-<!-- entete-page: PLF 2006 Programme 113 : Aménagement, urbanisme et ingénierie publique -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
@@ -1743,7 +1703,6 @@ Les ETPT inscrits dans l’action « Pilotage du réseau scientifique et techniq
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2006 Programme 113 : Aménagement, urbanisme et ingénierie publique -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -1776,7 +1735,6 @@ Les ETPT inscrits dans l’action « Pilotage du réseau scientifique et techniq
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: PLF 2006 Programme 113 : Aménagement, urbanisme et ingénierie publique -->
 
 <!-- tableau id=p046-t131 pages=46 -->
 - **Titre** : Présentation des crédits par titre et catégorie
@@ -1803,7 +1761,6 @@ Les ETPT inscrits dans l’action « Pilotage du réseau scientifique et techniq
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2006 Programme 113 : Aménagement, urbanisme et ingénierie publique -->
 
 #### Évaluation des dépenses fiscales1
 
@@ -1819,7 +1776,6 @@ Les ETPT inscrits dans l’action « Pilotage du réseau scientifique et techniq
 [^1]: 1 Les dépenses fiscales sont décrites dans le tome II de l’annexe au projet de loi de finances intitulée « Évaluation des voies et moyens ». Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier et précisées dans le projet annuel de performances. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure, la lettre « ε »signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de cette annexe, mais figure en revanche dans le tome II de l’annexe « Évaluation des voies et moyens ».
 
 <!-- p. 48 -->
-<!-- entete-page: PLF 2006 Programme 113 : Aménagement, urbanisme et ingénierie publique -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
@@ -1852,7 +1808,6 @@ Action n°05 (0,00%)
 Action n°06 (49,95%)
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2006 Programme 113 : Aménagement, urbanisme et ingénierie publique -->
 
 ### Présentation du programme
 
@@ -1903,7 +1858,6 @@ Le programme est structuré en six actions :
 Ce programme est principalement mis en œuvre par les services déconcentrés du ministère de l’équipement. L’imbrication des programmes dans ces services confrontés par ailleurs aux contraintes de réorganisation liées à la décentralisation, a conduit à titre transitoire, à regrouper les dépenses de personnel de ces services dans le programme « conduite et pilotage des politiques d’équipement » de la Mission « Transports » qui comprend ainsi un ensemble d’actions miroirs permettant de laisser à chaque programme la pleine responsabilité du pilotage de son activité. De ce fait les actions 2 à 5 du présent programme, qui constituent une activité importante répondant à des enjeux majeurs de l’État et qui n’auraient du contenir que des dépenses de prestations, n’afficheront au titre de l’exercice 2006 aucune dotation budgétaire. Leur maintien est néanmoins justifié par les enjeux qu’ils représentent et par le caractère transitoire du rattachement des personnels à un autre programme.
 
 <!-- p. 50 -->
-<!-- entete-page: PLF 2006 Programme 113 : Aménagement, urbanisme et ingénierie publique -->
 
 ### Présentation des actions
 
@@ -1954,7 +1908,6 @@ Cette mise à disposition gratuite des services de l’État pour l’instructio
 Cette mise à disposition régie par l’article L 121-7 du code de l’urbanisme s’exerce suivant un principe de gratuité. Elle peut comprendre des tâches de confection « en régie » du document ou de façon préférentielle des missions de conduite d’étude et de procédure.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2006 Programme 113 : Aménagement, urbanisme et ingénierie publique -->
 
 - les missions s’exerçant dans le champ concurrentiel :
 
@@ -2023,7 +1976,6 @@ L’action concerne également l’activité exercée en appui au ministère de 
 L’action est pilotée par la direction générale de l’urbanisme, de l’habitat et de la construction. Les prestations sont effectuées par les DDE et les services spéciaux des bases aériennes (SSBA) avec le soutien du réseau scientifique et technique.
 
 <!-- p. 52 -->
-<!-- entete-page: PLF 2006 Programme 113 : Aménagement, urbanisme et ingénierie publique -->
 
 L’action prend en compte les priorités des autres ministères concernés, notamment du ministère de la justice, du ministère de l’intérieur, du ministère de la défense, du secrétariat général du Gouvernement, etc. Des protocoles interministériels précisent les modalités de la mise à disposition des services locaux et définissent les orientations à suivre. Le décret n° 51-196 du 21 février 1951 régit, en particulier, les relations avec le ministère de la défense.
 
@@ -2066,7 +2018,6 @@ Le programme aménagement, urbanisme et ingénierie publique a pour finalité es
 - porter quelques grandes opérations d’urbanisme d’intérêt national ;
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2006 Programme 113 : Aménagement, urbanisme et ingénierie publique -->
 
 - impulser et aider à l’émergence de projets locaux d’aménagement, notamment en fédérant les acteurs ou en aidant à la constitution d’une maîtrise d’ouvrage.
 
@@ -2120,7 +2071,6 @@ Pour illustrer les évolutions dans ce domaine, le pourcentage de la population 
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: PLF 2006 Programme 113 : Aménagement, urbanisme et ingénierie publique -->
 
 ###### Précisions méthodologiques :
 
@@ -2165,7 +2115,6 @@ Pour les villes nouvelles et l’établissement public pour l’aménagement de 
 Compte tenu de la nature des territoires concernés et des opérations conduites dans la durée, l’anticipation nécessaire des aménagements publics (réseaux, voiries…) sur la réalisation des opérations d’investissement privé implique un décalage de plusieurs années entre l’investissement public et l’arrivée des investissements privés. L’effet de levier sera donc évalué sur des périodes pluriannuelles. L’objectif est de lisser sur une période pertinente le rapport entre les investissements privés et publics pour éviter une lecture faussée par les soubresauts soit de l’investissement public, soit des investissements privés d’une année à l’autre. Les opérations ont également des résultats variables en fonction de leur nature ; c’est pour garantir une certaine homogénéité des paramètres de calcul que les indicateurs portent séparément sur les villes nouvelles et La Défense d’une part et les opérations de redynamisation urbaine d’autre part. L’indicateur sera renseigné à compter du PLF 2007.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2006 Programme 113 : Aménagement, urbanisme et ingénierie publique -->
 
 <!-- tableau id=p055-t107 pages=55 -->
 - **Titre** : Indicateur n° 2 : Taux de création brute d’emplois au sein de ces pôles comparé au taux de création brute d’emplois dans les zones de référence associées à ces pôles.
@@ -2214,7 +2163,6 @@ Dans les communes dotées d’un PLU ou le cas échéant d’une carte communale
 L’objectif de respect des délais sera ainsi de 80% en 2006 puis de 85% en 2007. L’indicateur montrera la progression globale du nombre de départements où les valeurs ainsi fixées sont atteintes.
 
 <!-- p. 56 -->
-<!-- entete-page: PLF 2006 Programme 113 : Aménagement, urbanisme et ingénierie publique -->
 
 <!-- tableau id=p056-t118 pages=56 -->
 - **Titre** : Indicateur n° 2 : Indicateur de sécurité juridique : pourcentage d’annulation des actes instruits par les directions départementales de l’équipement (DDE) dans l’année, pour les permis de construire et les déclarations de travaux.
@@ -2265,7 +2213,6 @@ L’ingénierie publique intervient pour le compte des collectivités locales so
 Cet indicateur, actuellement en cours de construction, nécessite la réalisation d’une enquête annuelle auprès d’élus locaux, maîtres d’ouvrage concernés par des interventions en ingénierie publique. Les données de l’enquête seront disponibles en 2006.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2006 Programme 113 : Aménagement, urbanisme et ingénierie publique -->
 
 <!-- tableau id=p057-t117 pages=57 -->
 - **Titre** : Indicateur n° 2 : Pourcentage d’ETP consacrés aux interventions dans les communes répondant aux critères de l’assistance technique de l’Etat au titre de la solidarité et de l’aménagement du territoire (ATESAT) par rapport au total d’ETP de l’ingénierie publique.
@@ -2310,7 +2257,6 @@ Précisions méthodologiques :
 Cet indicateur représente le rapport entre d’une part le coût calculé à partir du temps passé et du coût fixé par un barème national de chaque catégorie d’agents et d’autre part le montant constaté dans l’année des travaux faisant l’objet de prestations.
 
 <!-- p. 58 -->
-<!-- entete-page: PLF 2006 Programme 113 : Aménagement, urbanisme et ingénierie publique -->
 
 ## Projet annuel de performances :
 
@@ -2352,7 +2298,6 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 Remarque méthodologique : la ventilation des crédits par catégorie d’emploi, telle que figurant au tableau ci-dessus, inclut les dépenses correspondant aux prestations sociales et allocations diverses.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2006 Programme 113 : Aménagement, urbanisme et ingénierie publique -->
 
 Les emplois et crédits de personnel inscrits sur ce programme, à l’action 06 Soutien au programme, concernent en 2006 les effectifs des services centraux, les effectifs des services déconcentrés étant rattachés au programme 217.
 
@@ -2393,7 +2338,6 @@ Une enveloppe pour les mesures catégorielles de 0,21 M€ a été prévue pour 
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: PLF 2006 Programme 113 : Aménagement, urbanisme et ingénierie publique -->
 
 ### Justification par action
 
@@ -2444,7 +2388,6 @@ En 2006, il est prévu de procéder à des investissements d'un total de 22,935 
 Cette somme devrait permettre la couverture des engagements en cours ainsi que, pour environ 15 % d'entre eux, des engagements 2006.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2006 Programme 113 : Aménagement, urbanisme et ingénierie publique -->
 
 <!-- tableau id=p061-t078 pages=61 -->
 |  | Aménagement des voiries primaires des villes nouvelles | Titre 5 |
@@ -2489,7 +2432,6 @@ L'État apporte son soutien à la réalisation des opérations d'intérêt natio
 En 2006, l'État contribuera, en outre, à l'opération de redynamisation urbaine de Saint-Etienne. Une première dotation de 200.000 € sera versée à l’établissement qui sera créé afin de financer la préfiguration du projet. Il s’agit principalement de dépense d’études préliminaires. L'État apportera également son soutien à une première tranche d'investissements, estimée à 2 M€.
 
 <!-- p. 62 -->
-<!-- entete-page: PLF 2006 Programme 113 : Aménagement, urbanisme et ingénierie publique -->
 
 <!-- tableau id=p062-t104 pages=62 -->
 - **Titre** : Le tableau ci-dessous présente, pour chacune des trois opérations concernées, les dotations qu'il est prévu de verser aux EPA en 2006 (en M€) :
@@ -2543,7 +2485,6 @@ En 2006, les dotations inscrites au PLF s'élèvent à 6 M€ en AE et à 11,4 M
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2006 Programme 113 : Aménagement, urbanisme et ingénierie publique -->
 
 ###### Soutien aux politiques locales foncières, de planification et d’aménagement (transferts aux collectivités territoriales – catégorie 63)
 
@@ -2600,7 +2541,6 @@ La dotation en CP devrait s'élever en 2006 à près de 32,3 M€, incluant la d
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: PLF 2006 Programme 113 : Aménagement, urbanisme et ingénierie publique -->
 
 <!-- tableau id=p064-t092 pages=64 -->
 |  |
@@ -2636,7 +2576,6 @@ La quasi-totalité d’entre eux sont concentrés sur les champs couverts par l�
 - enfin, les interventions dans les grandes opérations d’urbanisme et d’aménagement d’intérêt national (villes nouvelles, Euroméditerranée, Plaine de France…).
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2006 Programme 113 : Aménagement, urbanisme et ingénierie publique -->
 
 Une petite fraction des personnels de la DGUHC sont consacrés au pilotage des services déconcentrés du ministère de l’équipement pour leurs activités d’appui technique aux collectivités locales (application du droit des sols et ingénierie publique) et aux autres ministères.
 
@@ -2683,7 +2622,6 @@ Les formations organisées chaque année au bénéfice des agents des services d
 Le coût moyen d'une journée de formation étant en moyenne pour un agent de 160 €, la dotation 2006, d'un total de 600.000 € en AE=CP, permettra de dispenser 3.750 jours de formation.
 
 <!-- p. 66 -->
-<!-- entete-page: PLF 2006 Programme 113 : Aménagement, urbanisme et ingénierie publique -->
 
 ###### Frais de déplacement
 
@@ -2736,7 +2674,6 @@ Cette opération, qui suppose le développement de produits informatiques permet
 La dotation en CP est de 1,15 M€ dans la mesure où une partie des engagements prévus en 2006 donneront lieu à paiement sur deux exercices.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2006 Programme 113 : Aménagement, urbanisme et ingénierie publique -->
 
 <!-- tableau id=p067-t125 pages=67 -->
 - **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
@@ -2757,7 +2694,6 @@ Les CP inscrits au programme en 2006 s’élèvent à 92,357 M€. Sur ce total,
 Des indications plus précises sont fournies dans le volet justification des crédits par action du présent document.
 
 <!-- p. 68 -->
-<!-- entete-page: PLF 2006 Programme 113 : Aménagement, urbanisme et ingénierie publique -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -2816,7 +2752,6 @@ Soutien au programme
 Soutien au programme
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2006 Programme 113 : Aménagement, urbanisme et ingénierie publique -->
 
 <!-- tableau id=p069-t136 pages=69 -->
 - **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
@@ -2860,7 +2795,6 @@ Le programme « Conduite et pilotage des politiques d’équipement » (CPPE) m�
 Ainsi, le programme CPPE déverse selon des modalités détaillées ci-après, dans toutes les actions du programme « Aménagement, urbanisme et ingénierie publique » les crédits correspondant à des actions mutualisées menées par ce programme en appui des programmes sectoriels. Il s’agit notamment des effectifs des services déconcentrés mettant en œuvre les actions du programme sectoriel et de la masse salariale correspondante, mais également des dépenses indivises (fluides, loyers…), des dépenses liées à la gestion opérationnelle des ressources humaines, des dépenses de politique et de gestion de l’immobilier (cf la présentation du programme « Conduite et pilotage des politiques d’équipement »). Le montant total des crédits déversés s’élève à la somme de 1 124, 8 M€.
 
 <!-- p. 70 -->
-<!-- entete-page: PLF 2006 Programme 113 : Aménagement, urbanisme et ingénierie publique -->
 
 ###### Modalités de rapprochement et de ventilation des crédits:
 
@@ -2903,14 +2837,12 @@ Sont en outre réparties, avec la masse salariale qui s’y rapporte (la répart
 Enfin, dans le programme « Conduite et pilotage des politiques d’équipement », une action miroir du programme « Aménagement, urbanisme et ingénierie publique » porte les crédits de personnel de tous les agents du programme «Aménagement, urbanisme et ingénierie publique » travaillant en services déconcentrés. Cette action miroir déverse la masse salariale correspondante au pro rata des ETP affectés à chacune des actions du programme AUIP sur la base d’une enquête menée auprès des services.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2006 Programme 159 : Information géographique et cartographique -->
 
 # Programme 159 :
 
 # Information géographique et cartographique
 
 <!-- p. 72 -->
-<!-- entete-page: PLF 2006 Programme 159 : Information géographique et cartographique -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
@@ -2937,7 +2869,6 @@ Enfin, dans le programme « Conduite et pilotage des politiques d’équipement 
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2006 Programme 159 : Information géographique et cartographique -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -2962,7 +2893,6 @@ Enfin, dans le programme « Conduite et pilotage des politiques d’équipement 
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: PLF 2006 Programme 159 : Information géographique et cartographique -->
 
 <!-- tableau id=p074-t131 pages=74 -->
 - **Titre** : Présentation des crédits par titre et catégorie
@@ -2975,7 +2905,6 @@ Enfin, dans le programme « Conduite et pilotage des politiques d’équipement 
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2006 Programme 159 : Information géographique et cartographique -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
@@ -2996,7 +2925,6 @@ Action n°01 (84,00%)
 Action n°02 (16,00%)
 
 <!-- p. 76 -->
-<!-- entete-page: PLF 2006 Programme 159 : Information géographique et cartographique -->
 
 ### Présentation du programme
 
@@ -3047,7 +2975,6 @@ Ce programme est constitué de deux actions :
 - Recherche dans le domaine de l’information géographique.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2006 Programme 159 : Information géographique et cartographique -->
 
 ### Présentation des actions
 
@@ -3100,7 +3027,6 @@ L’activité correspondante est orientée par un Comité Scientifique et Techni
 2006 verra la mise en œuvre d’un nouveau schéma directeur de la recherche et des développements, pour une période de 5 ans.
 
 <!-- p. 78 -->
-<!-- entete-page: PLF 2006 Programme 159 : Information géographique et cartographique -->
 
 ##### Objectifs et indicateurs
 
@@ -3151,7 +3077,6 @@ Qualité :
 Plus largement, l’effort porte sur la qualité des données géographiques, par la maîtrise générale des processus. C’est la performance (efficacité et efficience) de l’ensemble des processus (y compris des processus support) qui concourt à la performance des processus de production, et à la qualité des données géographiques produites. L’objectif est de s’approcher de la norme de qualité ISO9004 en utilisant le cadre d’auto-évaluation de la Fonction Publique (CAF). Le CAF est un instrument spécialement conçu pour favoriser l’introduction de l’auto-évaluation et le management de la qualité dans le secteur public de l’Union européenne. C’est un outil permettant d’évaluer une situation donnée et d’initier des processus d’amélioration continue. La méthode retenue est une méthode éprouvée, parfaitement définie, gardant une traçabilité du calcul effectué, limitant les biais d’une autoévaluation.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2006 Programme 159 : Information géographique et cartographique -->
 
 Ce cadre permet d’attribuer une note au dispositif qualité mis en place par l’organisme évalué. C’est cette note qui servira d’indicateur. L’IGN, acteur unique du programme, prévoit une évaluation annuelle, portant progressivement sur l’ensemble de ses processus. La valeur-cible se situe au-delà du niveau requis pour la certification d’un organisme.
 
@@ -3203,7 +3128,6 @@ Source des données : IGN. L’indicateur n’a pas été évalué pour 2003. Il
 - et que l’opérateur public qu’est l’IGN développe les partenariats avec les autres acteurs du secteur que sont les collectivités territoriales (comme les conseils généraux, les villes et établissements publics de coopération intercommunale …), les partenaires publics nationaux (comme la direction générale des impôts, le réseau de transport d’électricité, l’office national interprofessionnel des céréales, l’office national des forêts, l’assemblée des départements de France, …), les autres partenaires publics (comme les parcs naturels, les chambres d’agriculture, les services départementaux d’incendie et de secours …) et les partenaires privés (comme les prestataires de services apportant une valeur ajoutée, ou les associations).
 
 <!-- p. 80 -->
-<!-- entete-page: PLF 2006 Programme 159 : Information géographique et cartographique -->
 
 Disponibilité :
 
@@ -3260,7 +3184,6 @@ Cette organisation est concrétisée par la prévision, telle qu’elle figure a
 L’indicateur est le respect de l’équilibre prévu, mesuré par le taux annuel, lissé sur 3 ans, de ressources propres, c’est-à-dire des ressources autres que la subvention pour charge de service public, et le budget annuel, lissé sur 3 ans, de l’IGN. Ce dernier chiffre est à mettre en regard des emplois publics de l’établissement.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2006 Programme 159 : Information géographique et cartographique -->
 
 L’enjeu est également d’améliorer l’efficience de la gestion. Un indicateur d’amélioration de la productivité, issu du Contrat d’Objectifs et de Moyens, complète cet objectif.
 
@@ -3314,7 +3237,6 @@ Le but aujourd’hui est d’augmenter les publications faisant l’objet d’un
 L’indicateur est le nombre annuel de publications par chercheur.
 
 <!-- p. 82 -->
-<!-- entete-page: PLF 2006 Programme 159 : Information géographique et cartographique -->
 
 <!-- tableau id=p082-t097 pages=82 -->
 - **Titre** : Indicateur n° 1 : Taux de placement à 6 mois des étudiants civils.
@@ -3346,7 +3268,6 @@ La classification en 2 niveaux des publications (selon la notoriété de l’éd
 ###### Sources des données : IGN.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2006 Programme 159 : Information géographique et cartographique -->
 
 ## Projet annuel de performances :
 
@@ -3390,7 +3311,6 @@ La classification en 2 niveaux des publications (selon la notoriété de l’éd
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: PLF 2006 Programme 159 : Information géographique et cartographique -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -3413,7 +3333,6 @@ Des éléments de justification complémentaires figurent dans la partie « Opé
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2006 Programme 159 : Information géographique et cartographique -->
 
 ## Projet annuel de performances :
 
@@ -3454,7 +3373,6 @@ financière. Il est placé sous la tutelle du ministre chargé de l’équipemen
 L’IGN est un établissement public national à caractère administratif doté de la personnalité civile et de l’autonomie
 
 <!-- p. 86 -->
-<!-- entete-page: PLF 2006 Programme 159 : Information géographique et cartographique -->
 
 Il est dirigé par un directeur général et administré par un conseil d’administration.
 
@@ -3515,7 +3433,6 @@ Les besoins d’investissement sont évalués à 6,8 M€, ils sont assurés san
 Les CEPP (comptes d’exploitation par produit) assurent la traçabilité de l’utilisation de la subvention de l’État pour l’ensemble des productions de l’établissement.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2006 Programme 159 : Information géographique et cartographique -->
 
 <!-- tableau id=p087-t103 pages=87 -->
 - **Titre** : Financements de l’État
@@ -3571,7 +3488,6 @@ publique constant et hors mesures exceptionnelles exogènes ;
 respectivement 28.0%, 48.3%, 23.7% pour un objectif de 30%, 50%, 20% fin 2006.
 
 <!-- p. 88 -->
-<!-- entete-page: PLF 2006 Programme 159 : Information géographique et cartographique -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -3610,7 +3526,6 @@ Recherche dans le domaine de l’information géographique
 Recherche dans le domaine de l’information géographique
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2006 Programme 159 : Information géographique et cartographique -->
 
 <!-- tableau id=p089-t130 pages=89 -->
 - **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
@@ -3648,14 +3563,12 @@ En effet, les liens sont étroits entre l’établissement public gestionnaire d
 Le déversement provenant du programme CPPE s’effectue selon le volume budgétaire des actions « production de l’information géographique » et « recherche dans le domaine de l’information géographique » au sein du programme « Information géographique et cartographique ».
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2006 Programme 223 : Tourisme -->
 
 # Programme 223 :
 
 # Tourisme
 
 <!-- p. 92 -->
-<!-- entete-page: PLF 2006 Programme 223 : Tourisme -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
@@ -3688,7 +3601,6 @@ Le déversement provenant du programme CPPE s’effectue selon le volume budgét
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2006 Programme 223 : Tourisme -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -3717,7 +3629,6 @@ Le déversement provenant du programme CPPE s’effectue selon le volume budgét
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: PLF 2006 Programme 223 : Tourisme -->
 
 <!-- tableau id=p094-t131 pages=94 -->
 - **Titre** : Présentation des crédits par titre et catégorie
@@ -3745,7 +3656,6 @@ Le déversement provenant du programme CPPE s’effectue selon le volume budgét
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2006 Programme 223 : Tourisme -->
 
 #### Évaluation des dépenses fiscales2
 
@@ -3776,7 +3686,6 @@ Le déversement provenant du programme CPPE s’effectue selon le volume budgét
 [^2]: 2 Les dépenses fiscales sont décrites dans le tome II de l’annexe au projet de loi de finances intitulée « Évaluation des voies et moyens ». Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier et précisées dans le projet annuel de performances. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure, la lettre « ε »signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de cette annexe, mais figure en revanche dans le tome II de l’annexe « Évaluation des voies et moyens ».
 
 <!-- p. 96 -->
-<!-- entete-page: PLF 2006 Programme 223 : Tourisme -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
@@ -3803,7 +3712,6 @@ Action n°03 (4,82%)
 Action n°04 (11,35%)
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2006 Programme 223 : Tourisme -->
 
 ### Présentation du programme
 
@@ -3854,7 +3762,6 @@ Les modalités de gestion des BOP locaux vont faire l’objet d’une mise en œ
 Afin de mettre en œuvre la politique définie, le ministère délégué au tourisme s’appuie, d’une part, sur ses services centraux et déconcentrés et, d’autre part, sur ses opérateurs. Ces derniers interviennent de manière transversale au bénéfice des actions du programme « Tourisme », en mobilisant, à partir de fonds publics, différents partenariats. C’est pourquoi l’objectif n° 1 « Augmenter la capacité des opérateurs du ministère chargé du tourisme à mobiliser des partenariats financiers » a été retenu afin de rationaliser et démultiplier les moyens consacrés à la politique du tourisme.
 
 <!-- p. 98 -->
-<!-- entete-page: PLF 2006 Programme 223 : Tourisme -->
 
 Les trois autres objectifs du programme « Tourisme » reflètent plus particulièrement les orientations stratégiques de la politique touristique française, à savoir, d’une part, une nouvelle dynamique pour l’emploi par l’accroissement de la fréquentation et le développement durable de l’économie touristique et, d’autre part, un meilleur accès de tous aux vacances.
 
@@ -3890,7 +3797,6 @@ Sources des données : Le calcul est basé sur le budget consolidé de Maison de
 Explications sur la construction de l’indicateur : Les parts relatives dans le financement du groupement d’intérêt économique sont appréciées à partir de l’analyse de la facturation des clients et des apports divers.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2006 Programme 223 : Tourisme -->
 
 <!-- tableau id=p099-t107 pages=99 -->
 - **Titre** : Indicateur n° 2 : Effet de levier induit par la subvention de l’État au G.I.P. ODIT-France sur d’autres sources de financement.
@@ -3943,7 +3849,6 @@ L’augmentation de cet indicateur provient de deux facteurs :
 Pour 2005 et 2006, la prévision a été établie à partir d’une subvention établie respectivement à 400.000 € et 500.000 €. Il n’a pas été fixé de cible au delà de 2006 du fait des réflexions actuellement en cours sur l’évolution du pôle social du ministère chargé du tourisme.
 
 <!-- p. 100 -->
-<!-- entete-page: PLF 2006 Programme 223 : Tourisme -->
 
 ### Présentation des actions
 
@@ -3984,7 +3889,6 @@ La mission de la communication organise aussi des manifestations particulières,
 Le maintien de la place de la France en tant que première destination touristique mondiale exige d’attirer et de fidéliser les touristes étrangers par l’intermédiaire d’un ensemble d’actions d’information et de promotion de la destination France et de ses savoir-faire.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2006 Programme 223 : Tourisme -->
 
 Le groupement d’intérêt économique Maison de la France, créé en 1987, fédère des moyens publics et privés qu’il consacre à la valorisation sur les différents marchés de l’image de la destination France, afin d’attirer et de fidéliser un nombre croissant de touristes étrangers et d’accroître quantitativement et qualitativement les recettes du tourisme français.
 
@@ -4028,7 +3932,6 @@ En effet, le secteur du tourisme représente en France environ 188.868 entrepris
 Cinq activités sont déclinées dans ce cadre :
 
 <!-- p. 102 -->
-<!-- entete-page: PLF 2006 Programme 223 : Tourisme -->
 
 \1. Connaître et maîtriser la réalité et l’évolution économiques du secteur.
 
@@ -4071,7 +3974,6 @@ Le développement harmonieux de l’offre touristique française nécessite éga
 Afin de favoriser le développement du secteur du tourisme et de ses emplois, il est essentiel de faire en sorte que les professionnels du tourisme adaptent leur offre à l’exigence de qualité exprimée par la clientèle. C’est pourquoi le ministère chargé du tourisme et ses organismes associés ont décidé d’accompagner les démarches qualité entreprises par les professionnels du secteur, d’une part, en les sensibilisant à la nécessité d’établir des référentiels qualitatifs communs dans le cadre du plan qualité France et, d’autre part, en les conseillant sur les modalités concrètes d’adaptation de l’offre à la demande.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2006 Programme 223 : Tourisme -->
 
 Initialement, l’indicateur retenu portait uniquement sur la démarche qualité mise en œuvre par les professionnels des campings et l’évolution de leur activité. Le champ de l’indicateur est apparu réducteur au regard de l’étendue de l’activité du tourisme qui comporte beaucoup d’autres secteurs professionnels et de multiples activités et lieux de visites.
 
@@ -4123,7 +4025,6 @@ Les engagements nationaux sont répartis selon les 9 catégories suivantes :
 - attitude du personnel ;
 
 <!-- p. 104 -->
-<!-- entete-page: PLF 2006 Programme 223 : Tourisme -->
 
 - compétence du personnel ;
 
@@ -4178,7 +4079,6 @@ L’ANCV, établissement public à caractère industriel et commercial créé en
 L’ANCV, qui ne perçoit ni subvention ni apport en nature du ministère chargé du tourisme, bénéficie néanmoins de deux mesures fiscales incluses dans le programme tourisme au titre du financement des chèques-vacances : les exonérations au titre, d’une part, de la taxe sur les salaires,
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2006 Programme 223 : Tourisme -->
 
 et, d’autre part, de l’impôt le revenu, de la part patronale au financement des chèques-vacances.
 
@@ -4219,7 +4119,6 @@ organismes de ce secteur. Le nombre de personnes accueillies est en conséquence
 passées hors du domicile (inférieur ou égal à 4 nuitées). Ces critères sont déterminés par l'Organisme mondial du tourisme (OMT).
 
 <!-- p. 106 -->
-<!-- entete-page: PLF 2006 Programme 223 : Tourisme -->
 
 <!-- tableau id=p106-t107 pages=106 -->
 - **Titre** : 2 - Actions pour l’accès aux vacances des publics cibles :
@@ -4280,7 +4179,6 @@ Les financements de l’État correspondent, d’une part, aux moyens apportés 
 Les autres financements correspondent, d’une part, aux moyens apportés par les régions, les départements, les communes et l’Union européenne et, d’autre part, aux financements privés apportés par l’ANCV et les maîtres d’ouvrages privés.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2006 Programme 223 : Tourisme -->
 
 ##### Action n° 04 : Soutien au programme
 
@@ -4295,7 +4193,6 @@ Cette nouvelle action, permettant d’apporter les moyens nécessaires à la mis
 - les dépenses liées aux frais de mise en jeu de la responsabilité de l’État.
 
 <!-- p. 108 -->
-<!-- entete-page: PLF 2006 Programme 223 : Tourisme -->
 
 ## Projet annuel de performances :
 
@@ -4339,7 +4236,6 @@ Les emplois et crédits de personnel inscrits sur ce programme regroupent les pe
 Le schéma d’emploi prévu en 2006 s’inscrit dans le schéma de recrutement appliqué à l’ensemble du ministère de l’équipement en conformité avec les objectifs fixés par la lettre plafond. Les caractéristiques des mouvements prévisionnels d’entrées et sorties au sein du ministère sont décrits dans le programme 217. Les effectifs resteront globalement stables. Le GVT positif est estimé à 1,88%, ce qui représente une progression de la masse salariale de 0,165 M€.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2006 Programme 223 : Tourisme -->
 
 ##### Éléments salariaux
 
@@ -4384,7 +4280,6 @@ Action 3 : Elle comprend les agents qui exercent au bureau des politiques social
 Action 4 : Elle comprend les personnels de la direction, de l’inspection générale du tourisme et de la sous direction de l’administration générale et de l’évaluation interne (à l’exception du bureau des affaires juridiques, du contentieux et des affaires communautaires).
 
 <!-- p. 110 -->
-<!-- entete-page: PLF 2006 Programme 223 : Tourisme -->
 
 ##### Grands projets transversaux et crédits contractualisés
 
@@ -4444,7 +4339,6 @@ La dotation 2006 intègre le transfert de 0,1M€ en AE et de 0,07 M€ en CP po
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2006 Programme 223 : Tourisme -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -4482,7 +4376,6 @@ Environ 70 subventions d’un montant moyen de 14.400 € pourront être alloué
 Ces crédits seront répartis  pour 1% des AE et des CP aux transferts aux entreprises (catégorie 62), pour 66% des AE et des CP aux transferts aux collectivités territoriales (catégorie 63), et pour 33% des AE et des CP aux transferts aux autres collectivités (catégorie 64).
 
 <!-- p. 112 -->
-<!-- entete-page: PLF 2006 Programme 223 : Tourisme -->
 
 <!-- tableau id=p112-t091 pages=112 -->
 | Dépenses d’intervention (en M€) | Titre 6 – catégorie 62 | Titre 6 – catégorie 63 | Titre 6 – catégorie 64 | Total (environ) |
@@ -4529,7 +4422,6 @@ Du fait de la participation nouvelle de la SNCF déjà citée, le budget relatif
 Le ministère chargé du tourisme, dans la conception et la réalisation des travaux d’études et de recherche, s’efforce ainsi de promouvoir des démarches novatrices, des démarches pré-opérationnelles, ainsi que des travaux à caractère prospectif afin de fournir des éléments d’anticipation pour les professionnels et les administrations.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2006 Programme 223 : Tourisme -->
 
 Avec 300.000 euros, environ 15 études et recherches pourraient être entreprises. Deux d’entre elles seraient d’un montant d’environ 60.000 euros chacune, les autres seraient d’un montant moyen de 11.500 euros.
 
@@ -4580,7 +4472,6 @@ Ces crédits (CP) seront répartis  pour 1% des AE et des CP aux transferts aux 
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: PLF 2006 Programme 223 : Tourisme -->
 
 <!-- tableau id=p114-t078 pages=114 -->
 | Action « Economie du tourisme » - Dépenses d’intervention » (en M€) | TOTAL |
@@ -4631,7 +4522,6 @@ Ils se décomposent en moyens consacrés aux :
 - la réinsertion et la non-exclusion des personnes fragilisées en permettant l’accès aux vacances par le soutien aux associations développant une offre et un accompagnement aux départs et par la diffusion d’une méthode pratique permettant de multiplier les initiatives ;
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2006 Programme 223 : Tourisme -->
 
 - l’accueil des familles et des enfants par le développement de partenariats pour améliorer et structurer l’accueil des familles avec enfants dans les équipements touristiques et dans les stations et par le soutien à la création d’un label spécifique ;
 
@@ -4680,7 +4570,6 @@ Les crédits de fonctionnement se décomposent en moyens consacrés :
 - aux examens de guide-interprète organisés aux niveaux national et local et aux indemnités d’enseignement perçues par les agents pour 1,8 % (108.000 €) ;
 
 <!-- p. 116 -->
-<!-- entete-page: PLF 2006 Programme 223 : Tourisme -->
 
 - aux dépenses d’action sociale pour 3 % (180.000 €) relatives à la subvention de l’État pour les restaurants administratifs, aux secours alloués aux agents dans des situations difficiles, à la participation de l’État aux colonies de vacances et aux sociétés de secours mutuel ;
 
@@ -4720,7 +4609,6 @@ Les crédits d’équipement de cette action sont destinés à des immobilisatio
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2006 Programme 223 : Tourisme -->
 
 <!-- tableau id=p117-t125 pages=117 -->
 - **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
@@ -4737,7 +4625,6 @@ Les crédits d’équipement de cette action sont destinés à des immobilisatio
 Les CP inscrits au programme en 2006 s’élèvent à 78,298 M€. Sur ce total, 73,99 M€ (soit environ 94%) seront consacrés au paiement des AE engagées en 2006, et 4,3 M€ (soit environ 6%) viendront en couverture des engagements antérieurs. Il convient de noter à cet égard que la plus grande part des dépenses du programme (masse salariale, moyens de fonctionnement, subvention aux opérateurs notamment) font l’objet d’une inscription en AE=CP. Concernant les actions pour lesquelles le montant des AE diffère de celui des CP (ex : les CPER), le versement des CP est fonction de leur rythme d’avancement.
 
 <!-- p. 118 -->
-<!-- entete-page: PLF 2006 Programme 223 : Tourisme -->
 
 ## Projet annuel de performances :
 
@@ -4770,7 +4657,6 @@ Ce tableau montre le total des subventions pour charges de service public affect
 Dans tout ce dossier, il s’agira d’effectifs employés et non d’ETP. La présentation en ETP sera réalisée dans le fascicule budgétaire associé au PLF 2007. Ce tableau regroupe les emplois mis à disposition par le ministère chargé du tourisme auprès de l’ensemble de ses trois opérateurs. Il permet aussi de présenter les emplois rémunérés par les opérateurs. Toutefois, ce tableau ne retrace pas la totalité des agents en activité chez les opérateurs. En effet, en dehors du plafond d’emplois du ministère chargé du tourisme, l’opérateur ODIT- France bénéficie d’agents mis à disposition par d’autres ministères (Cf. présentation opérateur n°2).
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2006 Programme 223 : Tourisme -->
 
 <!-- tableau id=p119-t099 pages=119 -->
 - **Titre** : Tableau des emplois des opérateurs – année 2004
@@ -4814,7 +4700,6 @@ Partie « performance » : Maison de la France participe :
 Ses objectifs et indicateurs sont présentés dans la partie objectifs et indicateurs.
 
 <!-- p. 120 -->
-<!-- entete-page: PLF 2006 Programme 223 : Tourisme -->
 
 <!-- tableau id=p120-t131 pages=120 -->
 - **Titre** : Financements de l’État
@@ -4868,7 +4753,6 @@ Objet : ODIT-France est né de la fusion de l’Agence française de l’ingéni
 Les périmètres et missions des trois organismes fusionnés sont conservés mais aussi élargis : les activités d’observation constituent un complément indispensable aux missions d’études et de conseils. ODIT-France devient une plate-forme unique d’expertise, d’études, d’analyses et de conseils auprès des acteurs publics et privés du tourisme en France et à l’international.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2006 Programme 223 : Tourisme -->
 
 En effet, ODIT-France aide, par le biais du conseil et de l’ingénierie, les partenaires publics et privés du tourisme à concevoir, entretenir ou améliorer le contenu de leur offre touristique afin que celle-ci reste compétitive et en adéquation avec la demande.
 
@@ -4929,7 +4813,6 @@ Budget prévisionnel de l’opérateur (2005)
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: PLF 2006 Programme 223 : Tourisme -->
 
 <!-- tableau id=p122-t089 pages=122 -->
 - **Titre** : Dépenses de l’opérateur
@@ -4991,7 +4874,6 @@ Le conseil d’administration nomme, sur proposition du ministre chargé du tour
 Partie « performance » : Le GIP Bourse solidarité vacances participe à l’objectif transversal « Augmenter la capacité des opérateurs du ministère chargé du tourisme à mobiliser des partenariats financiers » du programme tourisme et à l’indicateur n° 3 « Valorisation de l’offre collectée par Bourse Solidarité Vacances effectivement utilisée / subvention du ministère chargé du tourisme ».
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2006 Programme 223 : Tourisme -->
 
 Ils sont présentés dans la partie objectifs et indicateurs.
 
@@ -5036,7 +4918,6 @@ Ils sont présentés dans la partie objectifs et indicateurs.
 Le GIP Bourse solidarité vacances compte uniquement des agents de droit privé qu’il rémunère. Aucune variation d’effectifs n’est constatée entre 2004 et 2005.
 
 <!-- p. 124 -->
-<!-- entete-page: PLF 2006 Programme 223 : Tourisme -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -5087,7 +4968,6 @@ Soutien du programme
 Soutien du programme
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2006 Programme 223 : Tourisme -->
 
 <!-- tableau id=p125-t130 pages=125 -->
 - **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
@@ -5147,7 +5027,6 @@ L’action « Soutien au programme » mène des actions mutualisées pour le com
 -l’action « Accès aux vacances » vise à faciliter le départ en vacances de tous les publics, notamment des handicapés, des seniors et des personnes démunies, en fédérant les énergies des différents acteurs et associations du secteur.
 
 <!-- p. 126 -->
-<!-- entete-page: PLF 2006 Programme 223 : Tourisme -->
 
 L’approche consistant à regrouper ces crédits dans une seule action vise à simplifier leur exécution budgétaire.
 
@@ -5170,14 +5049,12 @@ La ventilation des crédits des politiques mutualisées du programme «Conduite 
 -s’agissant des crédits des actions « Fonction juridique » et «Gestion opérationnelle des ressources humaines », une ventilation a été réalisée selon les ETPT des programmes sectoriels de destination en ne prenant en compte dans les ETPT que les agents de statut Equipement  (une partie des ETPT du programme « Tourisme » est donc exclue de la clef de répartition). Les agents mis à disposition entrants font partie des ETPT considérés.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2006 Programme 112 : Aménagement du territoire -->
 
 # Programme 112 :
 
 # Aménagement du territoire
 
 <!-- p. 128 -->
-<!-- entete-page: PLF 2006 Programme 112 : Aménagement du territoire -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
@@ -5208,7 +5085,6 @@ La ventilation des crédits des politiques mutualisées du programme «Conduite 
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2006 Programme 112 : Aménagement du territoire -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -5237,7 +5113,6 @@ La ventilation des crédits des politiques mutualisées du programme «Conduite 
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: PLF 2006 Programme 112 : Aménagement du territoire -->
 
 <!-- tableau id=p130-t131 pages=130 -->
 - **Titre** : Présentation des crédits par titre et catégorie
@@ -5266,7 +5141,6 @@ La ventilation des crédits des politiques mutualisées du programme «Conduite 
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2006 Programme 112 : Aménagement du territoire -->
 
 #### Évaluation des dépenses fiscales3
 
@@ -5304,7 +5178,6 @@ La ventilation des crédits des politiques mutualisées du programme «Conduite 
 [^3]: 3 Les dépenses fiscales sont décrites dans le tome II de l’annexe au projet de loi de finances intitulée « Évaluation des voies et moyens ». Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier et précisées dans le projet annuel de performances. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure, la lettre « ε »signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de cette annexe, mais figure en revanche dans le tome II de l’annexe « Évaluation des voies et moyens ».
 
 <!-- p. 132 -->
-<!-- entete-page: PLF 2006 Programme 112 : Aménagement du territoire -->
 
 <!-- tableau id=p132-t115 pages=132 -->
 - **Titre** : Dépenses fiscales contribuant au programme sans que ce soit leur objet principal
@@ -5320,7 +5193,6 @@ La ventilation des crédits des politiques mutualisées du programme «Conduite 
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2006 Programme 112 : Aménagement du territoire -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
@@ -5347,7 +5219,6 @@ Action n°03 (14,42%)
 Action n°04 (3,36%)
 
 <!-- p. 134 -->
-<!-- entete-page: PLF 2006 Programme 112 : Aménagement du territoire -->
 
 ### Présentation du programme
 
@@ -5398,7 +5269,6 @@ Action 4 : Soutien
 Les objectifs de performance retenus pour le programme aménagement du territoire ont été définis par action, hormis pour l’action 4 qui a vocation à regrouper les moyens de fonctionnement et les crédits de personnel de la DATAR.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2006 Programme 112 : Aménagement du territoire -->
 
 Au sein de chaque action, les objectifs ont été choisis en fonction :
 
@@ -5439,7 +5309,6 @@ La politique des pôles de compétitivité est destinée à renforcer l’attrac
 Le positionnement de l’AFII au sein de l’action « attractivité et développement économique » est un enjeu important. En effet, l’AFII, en tant qu’opérateur de l’État, participe pleinement, avec la DATAR, à la définition et à la mise en œuvre de la politique d’attractivité de la France et de ses territoires. Or, la nécessaire cohérence entre cette politique et les exigences des grandes politiques d’aménagement du territoire justifie un lien étroit entre la DATAR et l’AFII dont l’action de prospection et de détection d’investissements étrangers est relayée sur le territoire national par les agences régionales de développement, pour la plupart, cofinancées par la DATAR. En outre, la PAT intervient souvent pour accompagner les projets d’investissements d’entreprises étrangères, notamment dans les pôles de conversion et dans les secteurs d’activité stratégiques.
 
 <!-- p. 136 -->
-<!-- entete-page: PLF 2006 Programme 112 : Aménagement du territoire -->
 
 La PAT est un outil majeur de soutien à la création d’emplois durables dans les zones les plus fragiles du territoire national. Elle contribue également à l’accueil en France de projets internationalement mobiles dont l’intérêt dépasse la seule dimension locale. Depuis 1994, près de 698 M€ de PAT ont été attribués permettant d’accompagner 1.400 projets représentant 128.960 créations d’emplois prévisionnelles et près de 20 milliards € d’investissement.
 
@@ -5484,7 +5353,6 @@ Rapport entre la moyenne géométrique des taux d’évolution des offres d’em
 Il s’agit d’apprécier la valeur ajoutée apportée par la PAT, aide à la création d’emplois, sur l’ensemble de l’économie d’une zone d’emploi en mesurant, l’effet amplificateur, de l’attribution de la PAT sur la création d’emplois dans la zone considérée.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2006 Programme 112 : Aménagement du territoire -->
 
 <!-- tableau id=p137-t097 pages=137 -->
 - **Titre** : Indicateur n° 2 : Taux de réalisation des emplois effectivement créés par les entreprises bénéficiaires de la PAT
@@ -5553,7 +5421,6 @@ La PAT est le principal outil de la DATAR pour aider au développement économiq
 La politique des pôles de compétitivité  a été suscitée par la DATAR en vue de favoriser l’émergence dans les régions de spécialisations de niveau  international susceptibles de créer un effet d’entraînement pour les économies régionales.
 
 <!-- p. 138 -->
-<!-- entete-page: PLF 2006 Programme 112 : Aménagement du territoire -->
 
 Le rythme de réorientation effective de la PAT en faveur des pôles de compétitivité attestera de la priorisation de l’aide de l’État au développement des pôles et de la pertinence de cette politique pour le développement régional.
 
@@ -5612,7 +5479,6 @@ Ainsi, depuis  2003, les CIADT ont arrêté plusieurs axes ou programmes d’act
 Les moyens consacrés à l’animation et à l’assistance pour la mise en œuvre des politiques européennes de développement régional et la conduite des contrats de plan État-régions sont regroupés dans cette action.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2006 Programme 112 : Aménagement du territoire -->
 
 <!-- tableau id=p139-t108 pages=139 -->
 |  |
@@ -5674,7 +5540,6 @@ Population de référence = dernier recensement sans double compte.
 L’indicateur n°2 permet de mesurer le développement des connexions haut débit sur le territoire national.
 
 <!-- p. 140 -->
-<!-- entete-page: PLF 2006 Programme 112 : Aménagement du territoire -->
 
 <!-- tableau id=p140-t143 pages=140 -->
 - **Titre** : Indicateur n° 3 : Nombre de communes en zone de revitalisation rurale (ZRR) mettant en oeuvre des technologies alternatives en matière de TIC / nombre total de communes mettant en oeuvre des technologies alternatives
@@ -5729,7 +5594,6 @@ L’indicateur 1 vise à souligner la priorité donnée à la DATAR aux conditio
 L’indicateur 2 est destiné à mesurer l’appui des fonds structurels à la réalisation de projets  intercommunaux.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2006 Programme 112 : Aménagement du territoire -->
 
 <!-- tableau id=p141-t107 pages=141 -->
 - **Titre** : Indicateur n° 1 : Montant des actions programmées d’ingénierie territoriale décidées chaque année au titre des contrats de territoire/montant total des actions programmées chaque année dans le cadre de ces contrats.
@@ -5790,7 +5654,6 @@ Cette action illustre l’action de la DATAR en faveur :
 Cette action traduit la nécessaire cohérence attendue des différents ministères qui concourent à l’aménagement du territoire et offre une lisibilité renforcée sur l’exécution des actions de l’État en application des orientations transversales adoptées par le Gouvernement, notamment lors des CIADT.
 
 <!-- p. 142 -->
-<!-- entete-page: PLF 2006 Programme 112 : Aménagement du territoire -->
 
 ##### Objectifs et indicateurs de l’action
 
@@ -5845,7 +5708,6 @@ Presse quotidienne et hebdomadaire, nationale ;
 Presse quotidienne régionale ;
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2006 Programme 112 : Aménagement du territoire -->
 
 Presse spécialisée.
 
@@ -5908,7 +5770,6 @@ Montant des crédits programmés chaque année au titre des conventions interré
 L’indicateur permettra de mesurer la priorité donnée à l’organisation de l’offre touristique dans les actions menées au titre des conventions de massif. Le tourisme est un des principaux vecteurs de développement de l’économie en montagne, et l’organisation des acteurs est un des leviers de ce développement. L’indicateur permet aussi de mesurer l’effet de levier du FNADT sur l’ensemble des partenaires financiers des conventions de massifs. L’indicateur est ciblé sur la programmation et non sur le suivi physico-financier des opérations
 
 <!-- p. 144 -->
-<!-- entete-page: PLF 2006 Programme 112 : Aménagement du territoire -->
 
 ##### Action n° 04 : Soutien
 
@@ -5917,7 +5778,6 @@ L’action « Soutien » est destinée à supporter l’ensemble des dépenses d
 dans le cadre de l’analyse des coûts. Pour ces raisons, aucun objectif de performance n’est associé à l’action « Soutien »
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2006 Programme 112 : Aménagement du territoire -->
 
 ## Projet annuel de performances :
 
@@ -5959,7 +5819,6 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 Dans le cadre du rattachement du programme « aménagement du territoire » au ministère de l’intérieur, la répartition des emplois a dû être réalisée conformément au schéma de catégorie d’emploi de ce ministère. Cependant, ce schéma ne correspond pas à celui sur lequel la DATAR s’est appuyée pour la préparation du PLF 2006 en relation avec le programme « coordination de l’action gouvernementale » dont les catégories d’emploi sont  A+, A, B, C, contractuels.
 
 <!-- p. 146 -->
-<!-- entete-page: PLF 2006 Programme 112 : Aménagement du territoire -->
 
 Pour le PLF 2006, le schéma d’emploi se décompose comme suit, par catégorie :
 
@@ -6008,7 +5867,6 @@ La prime d’aménagement du territoire : ce dispositif d’aide aux entreprises
 Les engagements CPER : la couverture des engagements pris au titre des contrats de plan Etat-régions 2000-2006 représente 45% des AE et 47% des CP du programme « aménagement de territoire ». Cet effort significatif doit permettre d’honorer près d’1/7ème de l’engagement global et de répondre à la montée en puissance des CPER, la plupart des dossiers étant désormais en phase opérationnelle.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2006 Programme 112 : Aménagement du territoire -->
 
 Les engagements du Gouvernement : sont regroupés sous cette rubrique tous les engagements pris par le Gouvernement au titre du fonds national d’aménagement et de développement du territoire (FNADT) soit en comité interministériel d’aménagement et de développement du territoire (CIADT), soit en réunion interministérielle. Pour 2006, les crédits prévus à ce titre correspondent à 30% des AE et 29% des CP. Les AE doivent permettre de couvrir les engagements déjà pris les années précédentes et offrir une marge de manœuvre au Gouvernement pour de nouveaux engagements destinés à répondre aux priorités de l’année ou à des situations nécessitant des réponses urgentes comme, par exemple, dans le cas de difficultés économiques importantes dans des territoires fragilisés.
 
@@ -6054,7 +5912,6 @@ Les crédits d’intervention de cette action couvrent :
 Ces crédits correspondent au total à 79,8 M€ d’autorisations d’engagement et à 63,8 M€ de crédits de paiement.
 
 <!-- p. 148 -->
-<!-- entete-page: PLF 2006 Programme 112 : Aménagement du territoire -->
 
 Prime d’aménagement du territoire : les crédits nécessaires pour cet outil d’aide à la localisation d’activités et d’emplois dans les zones prioritaires correspondent à 38 M€ en AE et 32 M€ en CP. Pour les AE la demande a été calculée en tenant compte de la programmation moyenne des deux dernières années. Cette enveloppe sera particulièrement ciblée, conformément à la décision du CIADT du 14/09/2004, sur les pôles de compétitivité. En ce qui concerne les CP, la dotation doit permettre de couvrir les engagements de l’année à hauteur de 15  % de la programmation et les engagements des années antérieures. La durée de vie moyenne d’un projet est actuellement d’environ 6 à 7 ans ce qui explique l’étalement de la couverture des engagements antérieurs.
 
@@ -6097,7 +5954,6 @@ En revanche, pour l’aide à l’investissement, qui couvre 90% des AE, la part
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2006 Programme 112 : Aménagement du territoire -->
 
 ##### Action n° 02 : Développement territorial et solidarité
 
@@ -6148,7 +6004,6 @@ Pour les actions d’animation et d’ingénierie, qui représentent 16% des AE,
 Les décisions prises par le Gouvernement à l’occasion des 4 derniers CIADT représentent environ 80% des engagements prévus dans l’année.
 
 <!-- p. 150 -->
-<!-- entete-page: PLF 2006 Programme 112 : Aménagement du territoire -->
 
 <!-- tableau id=p150-t078 pages=150 -->
 | Engagements du Gouvernement | Titre 6 – catégorie 3 | Titre 6 – catégorie 4 | Total |
@@ -6193,7 +6048,6 @@ Engagements CPER : ces crédits ont été prévus pour limiter à 2 ans le retar
 La part des actions d’animation et d’ingénierie est estimée à 53%. Elle concerne principalement les actions menées dans le cadre des conventions interrégionales de massif. En ce qui concerne les crédits d’aide à l’investissement, ils permettront notamment de financer le programme relatif au rétablissement du caractère maritime du Mont Saint-Michel.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2006 Programme 112 : Aménagement du territoire -->
 
 <!-- tableau id=p151-t078 pages=151 -->
 | Engagements CPER | Titre 6 – catégorie 3 | Titre 6 – catégorie 4 | Total |
@@ -6239,7 +6093,6 @@ Les crédits de fonctionnement courant de cette action couvrent la totalité des
 Ces crédits de fonctionnement correspondent aux dépenses suivantes : frais de déplacement, dépenses informatiques, affranchissement et communication, achat de documentation, petit équipement et fournitures de bureau, entretien et surveillance du bâtiment, parc automobile,…
 
 <!-- p. 152 -->
-<!-- entete-page: PLF 2006 Programme 112 : Aménagement du territoire -->
 
 Rapportées à l’effectif employé à la DATAR : ces dépenses représentent moins de 25.000 € par personne et par an. En effet, outre les 117 ETPT qui figurent au programme aménagement du territoire, 40 personnes sont mises à disposition de la DATAR par d’autres ministères. Les frais liés à leur activité sont, pris en charge par le programme Aménagement du territoire.
 
@@ -6270,7 +6123,6 @@ Le coût par agent travaillant à la DATAR, y compris les agents mis à disposit
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2006 Programme 112 : Aménagement du territoire -->
 
 ## Projet annuel de performances :
 
@@ -6316,7 +6168,6 @@ du 15 mai 2001 relative aux nouvelles régulations économiques et le décret n�
 Forme : L’AFII (Agence française pour les investissements internationaux) est un établissement public national à caractère industriel et commercial créé par la loi n°2001-420
 
 <!-- p. 154 -->
-<!-- entete-page: PLF 2006 Programme 112 : Aménagement du territoire -->
 
 Objet : L’agence a pour mission la promotion du territoire national auprès des investisseurs et des relais d’opinion, la prospection des investisseurs et des projets internationalement mobiles, la coordination entre les entreprises, les collectivités territoriales, les agences de développement, les administrations de l’État et les prestataires de services. Elle facilite l’accueil des investissements internationaux et assure la cohérence des propositions d’accueil des territoires. Elle veille également sur les investissements internationaux et les facteurs de leur localisation.
 
@@ -6373,7 +6224,6 @@ Budget prévisionnel 2005
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2006 Programme 112 : Aménagement du territoire -->
 
 <!-- tableau id=p155-t102 pages=155 -->
 - **Titre** : Consolidation des emplois de l’opérateur
@@ -6386,7 +6236,6 @@ Budget prévisionnel 2005
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: PLF 2006 Programme 112 : Aménagement du territoire -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -6425,7 +6274,6 @@ COORDINATION DU TRAVAIL
 GOUVERNEMENTAL
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2006 Programme 112 : Aménagement du territoire -->
 
 <!-- tableau id=p157-t136 pages=157 -->
 - **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
@@ -6480,7 +6328,6 @@ En ce qui concerne le personnel, les crédits ont été répartis en fonction du
 Pour les crédits de fonctionnement, il a été tenu compte des agents mis à disposition de la DATAR. Les crédits ont donc été reventilés au prorata des 117 ETPT et des 48,9 agents mis à disposition.
 
 <!-- p. 158 -->
-<!-- entete-page: PLF 2006 Programme 112 : Aménagement du territoire -->
 
 Les crédits du programme sont augmentés de 4 213 957 € reventilés dans les différentes actions au prorata des 117 ETPT.
 
@@ -6489,14 +6336,12 @@ Les crédits du programme sont augmentés de 4 213 957 € reventilés dans les 
 Après application du schéma et des règles de déversement analytique, l’action soutien du programme est intégralement déversée dans les trois autres actions.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2006 Programme 162 : Interventions territoriales de l’État -->
 
 # Programme 162 :
 
 # Interventions territoriales de l’État
 
 <!-- p. 160 -->
-<!-- entete-page: PLF 2006 Programme 162 : Interventions territoriales de l’État -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
@@ -6543,7 +6388,6 @@ Après application du schéma et des règles de déversement analytique, l’act
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2006 Programme 162 : Interventions territoriales de l’État -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -6590,7 +6434,6 @@ Totaux 38.460.000
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: PLF 2006 Programme 162 : Interventions territoriales de l’État -->
 
 <!-- tableau id=p162-t131 pages=162 -->
 - **Titre** : Présentation des crédits par titre et catégorie
@@ -6614,7 +6457,6 @@ Totaux 38.460.000
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2006 Programme 162 : Interventions territoriales de l’État -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
@@ -6653,7 +6495,6 @@ Action n°07 (2,53%)
 Action n°08 (25,22%)
 
 <!-- p. 164 -->
-<!-- entete-page: PLF 2006 Programme 162 : Interventions territoriales de l’État -->
 
 ### Présentation du programme
 
@@ -6694,7 +6535,6 @@ L'action 7, présentée par le préfet de région Provence-Alpes-Côte-d'Azur, �
 L'action 8, présentée par le préfet de région Rhône-Alpes, “ Accueil et hébergement des demandeurs d'asile ” entend assurer une meilleure maîtrise des flux migratoires, mettre en œuvre une politique d'accueil plus dynamique et aider l’intégration des étrangers en situation régulière.
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2006 Programme 162 : Interventions territoriales de l’État -->
 
 ### Présentation des actions
 
@@ -6731,7 +6571,6 @@ Le plan « Loire grandeur nature » a été adopté par le gouvernement le 4 jan
 L’action 3, qui constitue la deuxième phase du “ plan Loire grandeur nature ”, se fonde sur trois priorités élaborées à partir du partenariat avec les collectivités territoriales et le milieu associatif :
 
 <!-- p. 166 -->
-<!-- entete-page: PLF 2006 Programme 162 : Interventions territoriales de l’État -->
 
 augmenter la sécurité face au risque d'inondation; améliorer la gestion de la ressource en eau ainsi que des espaces naturels et ruraux des vallées;
 
@@ -6780,7 +6619,6 @@ La forêt-filière bois est marquée par une forte action publique compte tenu d
 Elle constitue une politique interministérielle et interrégionale dont le champ géographique et thématique étendu met en oeuvre d'importants crédits de l'Etat. L'action proposée s'appuie sur la participation de plus d'une dizaine de ministères et met en oeuvre des crédits issus de dix-neuf programmes LOLF.
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2006 Programme 162 : Interventions territoriales de l’État -->
 
 L’action « filière-bois » revêt un caractère prioritaire pour le Limousin et l'Auvergne, comme en témoigne son inscription au sein des PASER (projets d’actions stratégiques de l’Etat en région) des deux régions. De plus, elle a été constituée en cohérence avec les réflexions menées à l’échelle du Massif Central et permettra de faciliter et compléter la mise en place des actions ciblées découlant de ces réflexions.
 
@@ -6833,7 +6671,6 @@ La rivière Durance, couloir majeur de circulation et de civilisation au cœur d
 - organiser l'action des différents acteurs et des différentes procédures (contrat de rivière). Ces six objectifs sont précisés dans le cadre d’un plan d’action couvrant les dix prochaines années.
 
 <!-- p. 168 -->
-<!-- entete-page: PLF 2006 Programme 162 : Interventions territoriales de l’État -->
 
 ##### Action n° 08 : Accueil des demandeurs d’asile en Rhône-Alpes
 
@@ -6880,7 +6717,6 @@ Toutefois, cette approche n’est pas exclusive d’une réflexion commune à pl
 L'action “ le Rhin et la bande rhénane ” est organisée autour de trois axes stratégiques:
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2006 Programme 162 : Interventions territoriales de l’État -->
 
 améliorer l’efficacité du transport fluvial ;
 
@@ -6937,7 +6773,6 @@ L’action “ Plan Loire grandeur nature ” poursuit une stratégie pluriannue
 augmenter la sécurité des populations et des activités humaines face au risque d'inondation par les crues fortes ;
 
 <!-- p. 170 -->
-<!-- entete-page: PLF 2006 Programme 162 : Interventions territoriales de l’État -->
 
 améliorer la gestion de l’eau ainsi que des espaces naturels et ruraux des vallées ;
 
@@ -6984,7 +6819,6 @@ L'indicateur retenu vise donc à rendre compte de la mobilisation des acteurs, p
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2006 Programme 162 : Interventions territoriales de l’État -->
 
 ###### Précisions méthodologiques :
 
@@ -7042,7 +6876,6 @@ recherche de cohérence dans l'aménagement de ce territoire par l’élaboratio
 L'indicateur retenu se rapporte au premier axe : surface des prairies dans la zone du marais poitevin.
 
 <!-- p. 172 -->
-<!-- entete-page: PLF 2006 Programme 162 : Interventions territoriales de l’État -->
 
 Il s’agit en fait de mettre en place les mesures prévues par le DOCOB du site “Natura 2000” permettant de préserver le caractère de zone humide, la biodiversité et les habitats du marais poitevin, et en particulier, de préserver les prairies existantes et de parvenir à un accroissement de leur surface de 700 ha en deux ans.
 
@@ -7092,7 +6925,6 @@ C’est pourquoi l’indicateur finalement retenu pour 2006 se rapporte au premi
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2006 Programme 162 : Interventions territoriales de l’État -->
 
 ###### Précisions méthodologiques :
 
@@ -7130,7 +6962,6 @@ L'indicateur est exprimé en pourcentage, et la comparaison annuelle permet de m
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: PLF 2006 Programme 162 : Interventions territoriales de l’État -->
 
 ## Projet annuel de performances :
 
@@ -7166,7 +6997,6 @@ L'indicateur est exprimé en pourcentage, et la comparaison annuelle permet de m
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2006 Programme 162 : Interventions territoriales de l’État -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -7211,7 +7041,6 @@ Il est également nécessaire d’évaluer les politiques mises en œuvre en mat
 Les crédits d’intervention de catégorie 3, correspondant à 150 000 € en autorisations d’engagement et à 110 000 € en crédits de paiement, couvrent des opérations visant à renforcer la concertation déjà existante entre les partenaires français et allemands ainsi qu’à promouvoir les initiatives proposées par les différents acteurs locaux (collectivités territoriales, associations). Cet élément est une des clefs de la réussite de l’action “ Rhin et bande rhénane ” .
 
 <!-- p. 176 -->
-<!-- entete-page: PLF 2006 Programme 162 : Interventions territoriales de l’État -->
 
 Dès 2006, il est proposé notamment d’accompagner le projet initié par les collectivités locales concernées (communes, région, land) de valorisation touristique du site de la chute hydroélectrique de Gambsheim sur le Rhin (amélioration des cheminements transfrontaliers pour les piétons et les cyclistes ; accès public à la passe aux poissons).
 
@@ -7256,7 +7085,6 @@ Les crédits de fonctionnement courant de cette action visent à donner aux serv
 Ces crédits correspondent à 781 760 € d’autorisations d’engagement et de crédits de paiement.
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2006 Programme 162 : Interventions territoriales de l’État -->
 
 1 – s’agissant tout d’abord de la connaissance des milieux et de leur évolution, les moyens alloués tant en matière de suivi de la biodiversité que d’analyses des contaminants indésirables (suivi exhaustif ne se limitant pas aux seuls nitrates) permettront de mieux évaluer les priorités, d’adapter les réponses apportées et de réorienter les interventions des services de l’Etat.
 
@@ -7307,7 +7135,6 @@ Les crédits d’équipement de cette action couvrent l’acquisition de matéri
 Les crédits d’intervention de catégorie 2, correspondant à 16 084 050 € d’autorisations d’engagement et à 7 120 570 € de crédits de paiement, couvrent des dépenses articulées autour de trois orientations :
 
 <!-- p. 178 -->
-<!-- entete-page: PLF 2006 Programme 162 : Interventions territoriales de l’État -->
 
 ###### 1 – accompagner le changement en agriculture
 
@@ -7350,7 +7177,6 @@ Dans certaines zones de Bretagne (104 cantons sur 201), la production d’azote 
 S’agissant des crédits d’investissements, leur montant s’élève à 7 468 000 € en autorisations d’engagement et à 2 115 000 € en crédits de paiement. A cela, il convient d’ajouter les recettes de fonds de concours à hauteur de 14 200 000 € en autorisations d’engagement et 4 100 000 € en crédits de paiement. L’ensemble de ces moyens financiers a vocation à intervenir pour l’accomplissement de deux des trois orientations stratégiques.
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2006 Programme 162 : Interventions territoriales de l’État -->
 
 ###### 1 – augmenter la sécurité des populations et des activités humaines face aux risques d’inondation par les crues fortes
 
@@ -7404,7 +7230,6 @@ Parallèlement à l’effort accompli par l’Etat, propriétaire des levées, e
 En complément des crédits d’investissements, des crédits d’intervention s’élevant à 1 936 000 € en AE et à 1 410 000 € en CP contribueront à la réalisation de cette orientation. Il s’agit de gérer la Loire et ses affluents ainsi que leurs espaces riverains.
 
 <!-- p. 180 -->
-<!-- entete-page: PLF 2006 Programme 162 : Interventions territoriales de l’État -->
 
 L’objectif poursuivi est d’assurer une “ zone de liberté ” qui permette la mobilisation de sédiments et la préservation des habitats naturels ligériens.
 
@@ -7465,7 +7290,6 @@ Enfin, des crédits seront destinés à préparer la poursuite du plan Loire au 
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2006 Programme 162 : Interventions territoriales de l’État -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -7500,7 +7324,6 @@ Les crédits d’intervention consacrés à la mise en valeur de l’espace rég
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: PLF 2006 Programme 162 : Interventions territoriales de l’État -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -7546,7 +7369,6 @@ Cette mesure regroupe également toutes les actions de recherche appliquée et d
 Pour cet axe, 679 350 € en AE et 372 425 € en CP sont prévus.
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2006 Programme 162 : Interventions territoriales de l’État -->
 
 Les forêts d’Auvergne et du Limousin, privées pour l’essentiel, offrent de réelles possibilités de valorisation sociale et touristique. En Limousin, les collectivités locales soutiennent avec l’Etat une extension de la forêt publique, en particulier en zone péri-urbaine. En outre, de nombreux propriétaires privés sont volontaires pour participer à une valorisation touristique de leur parcelle forestière. Enfin, la prise en compte d’intérêts écologiques et sociaux doit être analysée et intégrée par l’ensemble des acteurs afin d’élaborer une vision partagée de ces enjeux.
 
@@ -7595,7 +7417,6 @@ Il est également nécessaire de définir la gestion de l’eau sur l’ensemble
 Pour cet axe, sont prévus des crédits d’intervention dont le montant s’élève à 3 611 250 € en AE et à 3 574 770 € en CP.
 
 <!-- p. 184 -->
-<!-- entete-page: PLF 2006 Programme 162 : Interventions territoriales de l’État -->
 
 La préoccupation essentielle est de parvenir à préserver et à reconquérir des surfaces en prairies permanentes. L’objectif pour 2006 est de mettre en œuvre des mesures agri-environnementales sur 32 600 ha de praires existantes et d’en reconquérir 400 ha (+ 700 ha en deux ans). Pour ce faire, seront mobilisés les dispositifs d’aides aux agriculteurs (contrats d’agriculture durable ; indemnités compensatrices pour handicaps naturels qui privilégient les productions herbagères extensives ; primes et mesures agri-environnementales). En outre, un dispositif d’animation pour la diversification des activités agricoles sera renforcé de sorte de promouvoir des pratiques compatibles avec l’avenir des zones humides et la préservation des milieux (notamment les habitats).
 
@@ -7638,7 +7459,6 @@ Les crédits de fonctionnement, dont le montant en autorisations d’engagement 
 Il s’agit en particulier des territoires de la région encore fortement exposés aux pénuries. Dans cette optique, il est essentiel de disposer d’un état des lieux le plus précis possible des droits d’eau existants (ou des concessions) qui régissent encore le mode de partage de l’eau entre les différents usages. Cette dotation complémentaire en crédits de fonctionnement (consommables, frais de téléphone et déplacement, hors dépenses de rémunération qui n’ont pas vocation à intégrer le PITE) permettra à la direction régionale de l’agriculture et de la forêt de financer cet important travail d’inventaire.
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2006 Programme 162 : Interventions territoriales de l’État -->
 
 <!-- tableau id=p185-t121 pages=185 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -7682,7 +7502,6 @@ A ce titre, les crédits d’intervention s’élèvent à hauteur de 33 000 €
 Une fois précisée l’évaluation des marges de manœuvre existantes sur les usages “ établis ” (hydroélectricité ; irrigation ; alimentation en eau potable), il conviendra de définir les nouvelles modalités de gestion de la ressource susceptibles de mieux prendre en compte les usages apparus après les textes réglementaires relatifs aux grands aménagements (restauration des milieux ; préservation de la biodiversité ; activités touristiques). Cela implique une concertation étroite avec des opérateurs comme EDF ou la société du canal de Provence, les élus et les représentants des associations d’usagers.
 
 <!-- p. 186 -->
-<!-- entete-page: PLF 2006 Programme 162 : Interventions territoriales de l’État -->
 
 ###### 6 – organiser l’action des différents acteurs et des différentes procédures ; développer la concertation
 
@@ -7729,7 +7548,6 @@ La notion-clef qui sous-tend cette action est celle du délai de traitement des 
 Les crédits d’intervention consacrés à cette action s’élève à 34 000 000 € en autorisations d’engagement et en crédits de paiement. Ils financent les priorités suivantes :
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2006 Programme 162 : Interventions territoriales de l’État -->
 
 ###### 1 – améliorer les conditions d’hébergement des demandeurs d’asile
 
@@ -7770,7 +7588,6 @@ Pour ce faire, il convient de généraliser le contrat d’accueil et d’intég
 La nature même du PITE, programme interministériel expérimental qui tire ses ressources budgétaires de différents programmes ministériels et les rend fongibles au sein de chacune des actions qu’il porte, emporte une difficulté à synthétiser l’exercice d’évaluation des incidences des AP engagées avant sa mise en œuvre sur les besoins en CP avant 2006. En effet, les actions qui le composent ont été choisies en fonction de la nécessité d’améliorer leur gouvernance territoriale par la mobilisation d’un outil budgétaire adéquat. Mais elles présentent par ailleurs de très grandes différences. Certaines actions sont nouvelles (accueil et hébergement des demandeurs d’asile en Rhône-Alpes par exemple), d’autres viennent en continuité d’actions déjà engagées (PEI pour la Corse, Plan Loire grandeur nature…). Pour ces dernières, les crédits de paiement nécessaires en 2006 et au-delà pour honorer des AP engagées avant 2006 sont, selon le cas, et sans que le Ministère de l’Intérieur, gestionnaire du programme pour le compte du Premier ministre, n’ait pu obtenir à ce jour une vision complète de la réalité, soit intégrés dans le calcul des CP demandés pour 2006 (PEI pour la Corse par exemple), soit affectés aux programmes ministériels correspondants (Eau – Agriculture en Bretagne par exemple). Sur la base des informations fournies par les préfectures de régions concernées, et sous toutes réserves, le tableau estimatif et indicatif suivant a pu être dressé. Il n’est pas possible à ce stade de déterminer la part des 38.9 M€ de CP recensés qui doit venir s’imputer sur la demande globale de CP pour 2006 et celle qui revient aux programmes ministériels correspondants. C’est pourquoi il a été porté le chiffre zéro sur la ligne estimative des incidences des autorisations de programme engagées avant 2006.
 
 <!-- p. 188 -->
-<!-- entete-page: PLF 2006 Programme 162 : Interventions territoriales de l’État -->
 
 <!-- tableau id=p188-t238 pages=188 -->
 | Régions | N° Action | Actions | Montant AE 2006 M€ | Montant CP 2006 M€ | Montant CP après 2006 M€ |

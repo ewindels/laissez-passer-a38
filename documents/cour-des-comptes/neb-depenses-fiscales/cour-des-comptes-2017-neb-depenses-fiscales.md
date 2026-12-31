@@ -30,7 +30,6 @@ errata: []
 # 2017
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Infographie
 
@@ -47,7 +46,6 @@ errata: []
 Source : annexes Voies et moyens (tome II) des PLF pour 2017 et 2018, retraitement Cour des comptes
 
 <!-- p. 3 -->
-<!-- entete-page: LES DÉPENSES FISCALES 3 -->
 
 ## Synthèse
 
@@ -68,7 +66,6 @@ Outre la fixation de plafonds, les pouvoirs publics ont cherché, depuis 2013, �
 Bien que cette démarche soit positive, ses résultats sont particulièrement décevants dans les faits.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 L’implication de l’administration est réduite et les propositions de modifications ou de suppressions de dépenses fiscales sont pratiquement inexistantes, faute notamment d’une évaluation suffisante.
 
@@ -93,7 +90,6 @@ Cette recommandation, introduite en 2014 et reformulée depuis, invitait l’adm
 L’administration indique que l’article 20 de la LPFP 2018 – 2022 privilégie le principe d’une limitation dans le temps, de quatre ans, pour toute nouvelle dépense fiscale. Elle note qu’une telle disposition permet de fixer une échéance d’évaluation, à l’approche de la date d’extinction du dispositif, afin de justifier sa pertinence avant d’en proposer la reconduction éventuelle au Parlement.
 
 <!-- p. 5 -->
-<!-- entete-page: LES DÉPENSES FISCALES 5 -->
 
 La Cour reconduit, en l’actualisant, sa recommandation eu égard aux carences des dispositifs d’évaluation et à la méconnaissance de l’impact de nombreuses dépenses fiscales, qui invalident toute ambition de pilotage.
 
@@ -114,14 +110,12 @@ La Cour formule trois recommandations au titre de l’année 2016 :
 Recommandation n°1 : réaliser, sur la période couverte par la LPFP 2018 – 2022, une évaluation exhaustive des dépenses fiscales (recommandation reconduite).
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Recommandation n° 2 : compléter les documents budgétaires (PAP et RAP) en précisant les objectifs auxquels concourent les dépenses fiscales rattachées au programme et en justifiant la prévision du coût des plus significatives (recommandation reconduite).
 
 Recommandation n° 3 : à l’image de la charte de budgétisation qui s’applique aux dépenses budgétaires sous norme, formaliser des règles précises de définition et de modification du périmètre des dépenses fiscales et des crédits d’impôt soumis aux plafonds de la LPFP (recommandation reconduite).
 
 <!-- p. 7 -->
-<!-- entete-page: LES DÉPENSES FISCALES 7 -->
 
 ## Sommaire
 
@@ -152,14 +146,12 @@ Le comité de suivi du CICE s’efforce d’en évaluer l’impact ..... 29
 ###### 2.4 L’articulation entre dépenses fiscales et politiques publiques est mal assurée ...................................................................... 37
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 \3. Les recommandations de la Cour............................................. 42
 
 3.1 Le suivi des recommandations formulées par la Cour au titre de 2016 ................................................................................. 42 3.2 Récapitulatif des recommandations formulées au titre de la gestion 2017 ......................................................................... 42
 
 <!-- p. 9 -->
-<!-- entete-page: LES DÉPENSES FISCALES 9 -->
 
 ## Introduction
 
@@ -174,7 +166,6 @@ Les 457 allègements de charges fiscales pour les contribuables recensés dans l
 [^1]: 1 À l’exception de celles jugées non chiffrables ou dont le coût est inférieur à 0,5 M€. 2 Elles le seront pour la troisième et dernière fois dans le PLF pour 2019.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 # 1. Les dépenses fiscales sont chiffrées à 93 Md€ en 2017, en progression constante depuis 2011
 
@@ -213,7 +204,6 @@ S’agissant du chiffrage en n + 2, les données pour 2017 ne sont pas encore co
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: LES DÉPENSES FISCALES 11 -->
 
 La révision à la hausse du coût des dépenses fiscales pour 2016 dans le PLF pour 2017 provenait principalement de mesures nouvelles, introduites après le dépôt du PLF pour 2016, à hauteur de 1,71 Md€.
 
@@ -228,7 +218,6 @@ Hors dynamisme des dépenses fiscales, la progression de 0,91 Md€ du chiffrage
 Source : PLF pour 2017 et 2018, retraitement Cour des comptes
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ##### 1.1.1 La révision du coût des dépenses fiscales pour 2017 s’explique par le dynamisme de nombreux dispositifs
 
@@ -257,7 +246,6 @@ En 2017, le coût estimé du CICE représente 17,7 % de l’ensemble des dépens
 -La réduction d'impôt au titre des dons faits par les entreprises à des œuvres ou organismes d'intérêt général (n° 210309), dont le coût estimé dans le PFL pour 2017 (680 M€) a été revu à la hausse de 310 M€ dans le PLF pour 2018 (990 M€)3.
 
 <!-- p. 13 -->
-<!-- entete-page: LES DÉPENSES FISCALES 13 -->
 
 -Le coût lié aux taux réduits de contribution au service public de l'électricité pour l'électricité consommée par des personnes exploitant des installations industrielles électro-intensives (n° 820203) a également été revu à la hausse4. L’estimation de la dépense en PLF pour 2018 (561 M€) est révisée de 241 M€ comparé à celle effectuée en PLF pour 2017 (320 M€).
 
@@ -276,7 +264,6 @@ En 2017, le coût estimé du CICE représente 17,7 % de l’ensemble des dépens
 [^3]: 3 Seuls les coûts 2015 et 2016 avaient été chiffrés en PLF pour 2017. Le coût pour 2017 avait alors été déduit en PLF pour 2017 du dernier coût chiffré, soit 300 M€ en 2016. 4 Le coût final de ces dépenses est notamment majoré par de nombreuses demandes de remboursement déposées a posteriori.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ##### 1.1.2 Les changements de méthode de chiffrage participent pour 0,9 Md€ à hausse du coût des dépenses fiscales
 
@@ -299,7 +286,6 @@ Quatre dépenses fiscales ont été créées en loi de finances rectificative po
 [^5]: 5 La révision à la hausse a trait à la déduction de TVA opérée par les organismes du service public de la communication audiovisuelle. La dépenses fiscale n° 740106 est désormais chiffrée en appliquant le taux de 2,1 % à la CAP (au lieu de 20 %). Ce changement de cadre d’évaluation conduit à la majoration de 400 M€ du coût de la dépense fiscale. 6 Les modalités de calcul de ces deux dépenses fiscales n’ont pas été modifiées. Leur périmètre, en revanche, a évolué : il comprend, depuis le PLF pour 2018, le coût induit par le bénéfice qu’en tirent les sociétés d’économie mixte.
 
 <!-- p. 15 -->
-<!-- entete-page: LES DÉPENSES FISCALES 15 -->
 
 \2017. Leur coût est estimé à 56 M€ pour 2017 dans le PLF pour 2018. Il s’agit pour l’essentiel de mesures d’exonérations d’IR des certaines indemnités perçues par les forces de sécurité (n° 120144 et n° 120145), pour un coût estimé à 34 M€, et d’exonérations de CET en faveur des entreprises dont les établissements vendent au public des écrits périodiques en qualité de mandataires inscrits au Conseil supérieur des messageries de presse et revêtent la qualité de diffuseurs de presse spécialistes (n° 040110 et n° 090110), pour un montant de 22 M€.
 
@@ -325,7 +311,6 @@ Le coût des dépenses fiscales est particulièrement concentré : les 15 premie
 [^7]: 7 Pour connaître le nombre précis de dépenses fiscales ayant un impact en année n, il convient de se référer au tome II de l’annexe Voies et moyens du PLF pour l’année n+2.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 <!-- tableau id=p016-t194 pages=16 -->
 - **Titre** : Tableau n° 4 : Les 15 principales dépenses fiscales en 2017 (M€)
@@ -355,7 +340,6 @@ Le coût des dépenses fiscales est particulièrement concentré : les 15 premie
 En 2017, 22 dépenses fiscales sur les 451 recensées étaient d’un montant supérieur à 1 Md€. Le coût global de ces mesures est chiffré à 59,56 Md€ dans le PLF pour 2018.
 
 <!-- p. 17 -->
-<!-- entete-page: LES DÉPENSES FISCALES 17 -->
 
 ###### Graphique n° 2 : Répartition des dépenses fiscales par coût et nombre
 
@@ -404,7 +388,6 @@ Trois missions comportent des dépenses fiscales dont le coût total excède 10 
 La missions Travail et emploi compte 23 dépenses fiscales, pour un coût d’ensemble estimé à 7,11 Md€. La mission Recherche et enseignement supérieur ne compte que 16 dispositifs, mais dont le coût estimé atteint 7,06 Md€ pour 2017 du fait de l’importance du CIR (chiffré à 5,71 Md€).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ###### Tableau n° 5 : Missions pour lesquelles le coût des dépenses fiscales
 
@@ -433,7 +416,6 @@ La missions Travail et emploi compte 23 dépenses fiscales, pour un coût d’en
 L’IR et l’IS concentrent 66,5 % du montant de l’ensemble des dépenses fiscales. Les dispositifs associés à la TVA y participent à hauteur de 21,5 %. Les dépenses associées à tous les autres impôts représentent, pour leur part, 12 % du coût total des dépenses fiscales pour 2017 chiffrées dans le PLF pour 2018.
 
 <!-- p. 19 -->
-<!-- entete-page: LES DÉPENSES FISCALES 19 -->
 
 ###### Graphique n° 3 : Dépenses par impôt (Md€ - PLF 2018 pour 2017)
 
@@ -473,7 +455,6 @@ Le coût des dépenses fiscales a ainsi augmenté de 0,57 point de PIB depuis 20
 [^8]: 8 Déflaté par l’indice des prix à la consommation.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ##### 1.3.1 Le montant des dépenses fiscales a essentiellement augmenté sous l’effet du CICE
 
@@ -515,7 +496,6 @@ Source : PLF 2009 à 2018, retraitement Cour des comptes, en Md€ courants * do
 [^9]: 9 Cette augmentation s’explique par la restitution des reliquats de crédit d’impôt des millésimes 2013 à 2014, exigibles automatiquement s’ils n’ont pas pu être imputés pendant trois ans, et par l’application du taux de 9 % pour les départements d’outre-mer à partir du 1er janvier 2016.
 
 <!-- p. 21 -->
-<!-- entete-page: LES DÉPENSES FISCALES 21 -->
 
 ##### 1.3.2 Les dépenses fiscales hors CICE reprennent également leur progression
 
@@ -547,7 +527,6 @@ Quatre dispositifs ont un impact particulièrement significatif (supérieur à 2
 -Le dispositif de déduction exceptionnelle de 40 % du prix de revient de certains biens (n° 210204, dit « suramortissement
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Macron »), qui s'applique aux investissements réalisés du 15 avril 2015 au 14 avril 2017, a progressé de 370 M€.
 
@@ -566,7 +545,6 @@ La variation du coût de certains dispositifs peut aussi être conjoncturel, et 
 [^10]: 10 Déduction dégressive sur les revenus des logements loués à usage d'habitation principale pour les investissements réalisés entre le 3 avril 2003 et le 31 décembre 2009.
 
 <!-- p. 23 -->
-<!-- entete-page: LES DÉPENSES FISCALES 23 -->
 
 ### 1.4 Les dépenses fiscales d’un faible coût budgétaire sont nombreuses et hétérogènes
 
@@ -583,7 +561,6 @@ La concentration du coût des dépenses fiscales ne doit donc pas occulter la mu
 [^11]: 11 L’absence d’information relative aux bénéficiaires ne concerne pas seulement les dépenses les plus faibles. Ainsi, 49,1 % des mesures dont l’estimation de coût est comprise entre 10 M€ et 50 M€ n’en comporte pas. 12 L’estimation du nombre de bénéficiaires effectuée dans le PLF de l’année n porte sur l’année n - 2.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 # 2. Les outils de pilotage existants n’ont pas été utilisés pour maîtriser les dépenses fiscales
 
@@ -606,7 +583,6 @@ Après neutralisation des mesures de périmètre et des changements de méthode 
 [^13]: 13 L’objectif des dépenses fiscales était auparavant publié dans l’exposé des motifs de l’article 1 du PLF relatif à l’autorisation de perception des impôts. Il est publié dans le tome II relatif aux dépenses fiscales de l’annexe au PLF pour 2017 Voies et moyens, ce qui améliore la lisibilité et la qualité de l’information fournie. S’il y est fait mention du coût des dépenses fiscales au titre de 2018 sur le périmètre arrêté en PLF pour 2013, il est cependant regrettable que celui pour 2017 ne soit pas publié.
 
 <!-- p. 25 -->
-<!-- entete-page: LES DÉPENSES FISCALES 25 -->
 
 ###### Tableau n° 8 : Évolution des dépenses fiscales au regard des plafonds
 
@@ -633,7 +609,6 @@ Comme pour les dépenses fiscales, ce coût doit cependant être corrigé de l�
 [^14]: 14 Cf. la note d’exécution budgétaire relative aux dépenses fiscales de 2016.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ###### Tableau n° 9 : Évolution des crédits d’impôt au regard des plafonds
 
@@ -662,7 +637,6 @@ Les prévisions de recettes fiscales nettes pour 2018 s’établissent à 288,8 
 Les règles imposées par la nouvelle LPFP sont donc sensiblement moins contraignantes que celles établies par les deux lois précédentes. Le plafond de dépenses fiscales ainsi calculé serait, en 2018, supérieur de 26,3 Md€ à celui fixé pour 2017 par la précédente LPFP et de 19,3 Md€ comparé au montant des dépenses fiscales évalué pour 2017.
 
 <!-- p. 27 -->
-<!-- entete-page: LES DÉPENSES FISCALES 27 -->
 
 ### 2.2 Les conférences fiscales, un processus largement inopérant pour maîtriser les dépenses fiscales
 
@@ -687,7 +661,6 @@ Dans le cadre de la préparation des conférences fiscales, la DLF adresse à ch
 La conférence fiscale clôt l’exercice en réunissant les représentants du ministère concerné, de la DLF et de la direction du budget.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Elles ont conduit à supprimer ou à ne pas reconduire quatre dépenses fiscales, dont le coût est estimé à 25 M€ en 2017, soit moins de 0,03 % de l’estimation totale du coût des dépenses fiscales :
 
@@ -712,7 +685,6 @@ Au total, la prorogation et le réexamen des dispositifs effectués lors des con
 Le pilotage des dépenses fiscales souffre d’un défaut d’appropriation, entre des ministères responsables de programmes qui affirment ne pas détenir la compétence technique suffisante pour en évaluer l’impact et le ministère de l’économie, des finances, de l’action et des comptes publics cantonné à un rôle d’observateur et de conseil.
 
 <!-- p. 29 -->
-<!-- entete-page: LES DÉPENSES FISCALES 29 -->
 
 ### 2.3 Les évaluations ne permettent pas un pilotage efficace des dépenses fiscales
 
@@ -739,7 +711,6 @@ Le comité souligne enfin que l’ensemble des travaux quantitatifs et qualitati
 [^15]: 15 À cet égard, 47 dépenses fiscales ne sont pas chiffrées dans le PLF pour 2018.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ##### 2.3.1 L’objectif d’évaluation a été revu à la baisse dans les LPFP successives
 
@@ -762,7 +733,6 @@ Seules trois des 28 dépenses fiscales entrant dans le champ de l’article 23 d
 [^16]: 16 Le Gouvernement est alors tenu de présenter au Parlement, au plus tard six mois avant l’expiration du délai pour lequel la mesure a été adoptée, une évaluation de celle-ci et, le cas échéant, de justifier son maintien pour une durée supplémentaire de trois années. 17 L’article 17-2 dispose que « les créations ou extensions de dépenses fiscales instaurées par un texte promulgué à compter du 1er janvier 2018 ne sont applicables que pour une durée maximale de quatre ans, précisée par le texte qui les institue ».
 
 <!-- p. 31 -->
-<!-- entete-page: LES DÉPENSES FISCALES 31 -->
 
 -la dépense fiscale relative au prêt à taux zéro (n° 210313), également prorogée de quatre ans.
 
@@ -777,7 +747,6 @@ Ainsi, en 2017, seules deux des treize revues de dépenses programmées ont auss
 [^18]: 18 Quatre dépenses sont en effet non chiffrées ou estimées à moins de 1 M€. 19 Cf. la note d’analyse de l’exécution budgétaire 2017 de la mission Outre-mer.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ###### La revue de dépenses « aides à la rénovation énergétique » juge les
 
@@ -800,7 +769,6 @@ En conclusion, la revue de dépense recommande de faire évoluer les dispositifs
 Pour cela, la revue de dépenses préconise notamment de :
 
 <!-- p. 33 -->
-<!-- entete-page: LES DÉPENSES FISCALES 33 -->
 
 -réformer le CITE (porter le taux à 20 %, relever éventuellement le plafond afin de mieux prendre en compte le coût des travaux de rénovation global, conditionner son obtention à la réalisation d’au moins deux travaux de rénovation sauf à ce qu’il existe un audit énergétique du logement, réduire la dépense fiscale associée au remplacement des fenêtres) ;
 
@@ -823,7 +791,6 @@ En outre, 182 dépenses fiscales recensées dans l’annexe Voies et moyens du P
 [^20]: 20 La Cour s’est fondée sur l’estimation de l’Insee, à savoir 3,4 millions d’entreprises et 28,5 millions de ménages.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Le statut de ces dépenses fiscales anciennes mérite un réexamen. Dans certains cas, ces régimes dérogatoires sont devenus, avec le temps, la norme de calcul de l'impôt, ce qui justifierait leur déclassement.
 
@@ -834,7 +801,6 @@ Les analyses conduites par ailleurs par la Cour confirment la faiblesse, voire l
 [^21]: 21 Les études d’impact les plus abouties ont été reprises dans un rapport de synthèse d’avril 2014 de la direction générale de la recherche et de l'innovation portant sur la période 1983- 2011, tandis qu’une étude de 2015 a plus particulièrement analysé le doublement d’assiette en faveur de l’emploi de jeunes docteurs. 22 Cf. la note d’exécution budgétaire Recherche et Enseignement supérieur pour 2017. 23 Cf. la communication à la commission des finances de l’Assemblée nationale de juillet 2013 relative à l’évolution et les conditions de maîtrise du crédit d’impôt en faveur de la recherche.
 
 <!-- p. 35 -->
-<!-- entete-page: LES DÉPENSES FISCALES 35 -->
 
 S’agissant de la mission Outre-mer, qui n’a pas fait l’objet d’une conférence fiscale en 2017, trois évaluations24 ont été conduites pour répondre aux obligations communautaires découlant des dispositions du règlement général d’exemption par catégorie (RGEC)25.
 
@@ -845,7 +811,6 @@ S’agissant de la mission Outre-mer, qui n’a pas fait l’objet d’une conf�
 [^24]: 24 Une évaluation du régime d’aide fiscale à l’investissement productif outre-mer (décision C(2015)1342 de la Commission du 2 mars 2015). Le rapport d’évaluation effectué par le cabinet Louis Legrand et associés a été rendu en décembre 2017. Une évaluation du régime d’aide fiscale à l’investissement dans le logement social outre-mer (décision C(2014) 9316 de la Commission du 10 décembre 2014). Le rapport effectué par le consortium regroupant trois cabinets, Quadrant conseil, le Lab’urba et VEV consulting, a été rendu en décembre 2017. Une évaluation du régime d'aide fiscale au rhum « traditionnel » produit en Guadeloupe, en Guyane française, en Martinique et à la Réunion, (décision n° 189/2014/UE du Conseil du 20 février 2014). Le rapport d’évaluation effectué par le cabinet Oxera a été finalisé en juillet 2017. 25 Ce règlement impose aux États membres de l’Union de transmettre à la Commission une évaluation des régimes d'aides dont le budget excède 150 M€ en moyenne par an.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 -La réduction du taux d’accises du rhum a également fait l’objet d’une évaluation par un cabinet privé. Elle confirme la pertinence et l’efficacité de la mesure, en constatant en particulier l’absence d’effet d’aubaine au profit de la grande distribution ou d’effets de distorsions sur le marché des spiritueux dans son ensemble. Les conclusions soulignent que la disparition de l’aide entraînerait une perte de parts de marché, qui passeraient de 81 % à 54 %, et ferait baisser le chiffre d’affaires des distilleries de 17 M€. Cependant, les résultats concluent également à une surcompensation des surcoûts supportés par la filière.
 
@@ -864,7 +829,6 @@ L’objectif affiché des dépenses fiscales relevant du programme 103 - Accompa
 [^26]: 26 Cf. la note d’exécution budgétaire de la mission Politique des territoires. 27 Une étude de la DARES de 2013 indique que les embauches exonérées auraient diminué de plus de 60 % comparé à 2007.
 
 <!-- p. 37 -->
-<!-- entete-page: LES DÉPENSES FISCALES 37 -->
 
 De même, l’annexe au PLF pour 2018 « Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements » dresse un examen succinct des dix principales dépenses fiscales (au montant cumulé de plus de 10 Md€) portées par le programme 135 - Urbanisme, territoires et amélioration de l'habitat28. Cette présentation n’analyse jamais l’efficacité ou l’efficience des dispositifs, mais se contente d’en faire la description (coût, nombre de bénéficiaires, etc.) sans réaliser ni l’évaluation, ni l’étude de l’impact des dispositifs et des propositions de modifications.
 
@@ -877,7 +841,6 @@ Dans son analyse de la mission Solidarité, insertion et égalité des chances29
 [^28]: 28 Mission Égalité des territoires et logement. 29 Cf. la note d’exécution budgétaire de la mission Solidarité, insertion et égalité des chances.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 La cohérence entre les objectifs des dépenses fiscales et ceux des programmes auxquels elles sont rattachées est souvent ténue.
 
@@ -898,7 +861,6 @@ Les exonérations d’IS et de TFPB s’avèrent peu efficaces au regard de l’
 [^30]: 30 Cf. le référé du Premier président de la Cour des comptes du 1er juin 2017 relatif aux dépenses fiscales en faveur du logement.
 
 <!-- p. 39 -->
-<!-- entete-page: LES DÉPENSES FISCALES 39 -->
 
 Par ailleurs, les travaux de la Cour l’ont conduite à estimer l’application du taux réduit de TVA très complexe, notamment en ce qui concerne les opérations autres que les acquisitions de terrains à bâtir. L’extension progressive de cette mesure s’est traduite par une multiplication des dispositions législatives applicables. Cette instabilité conduit à faire coexister pas moins de 70 cas possibles d’application de ce régime de taux réduit, dont 48 pour les opérations dites de « livraison à soi-même de travaux ». S’agissant de ce dernier dispositif, afin de pouvoir en bénéficier, le redevable doit créer, pour chaque opération, un secteur d’activité fiscal distinct et calculer le prix de revient et le droit à déduction, en tenant compte de variables nombreuses et complexes.
 
@@ -911,7 +873,6 @@ Parmi les dépenses fiscales rattachées du programme 111 - Amélioration de la 
 [^31]: 31 Il est estimé dans le PLF pour 2018 à 4,14 Md€ pour l’année 2017, ce qui correspond à 25 % de l’ensemble des crédits budgétaires pour l’Outre-mer inscrits dans le document de politique transversale pour 2017. Les crédits budgétaires ouverts pour la mission Outre-mer s’élevaient à 2,1 Md€ en 2017. 32 L’objectif associé aux deux autres dispositifs correspond « au développement et à l’amélioration de l’offre logement ». Il s’agit des mesures dites « Scellier outre-mer ».
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 La mission Écologie, développement et mobilité durables recense 40 dépenses fiscales en 2017, soit cinq de plus qu’en 2016, relatives essentiellement à l’énergie, au climat, aux transports mais également au logement ou à la préservation des ressources naturelles. Faute de vision d’ensemble quant à leur impact, il en résulte une incohérence avec les objectifs de politiques publiques sous-jacents. Ainsi, les dépenses fiscales liées aux remboursements ou aux taux réduits de TICPE pour certains utilisateurs de carburants sont en contradiction avec l’objectif de « développer la part des modes alternatifs à la route dans les déplacements des personnes et le transport de marchandises » du programme 203 - Infrastructures et services de transport auxquelles elles sont pourtant rattachées.
 
@@ -920,7 +881,6 @@ De même, la communication de la Cour à la commission des finances du Sénat de
 [^33]: 33 Taux réduit de TVA sur la fourniture de repas par les cantines d’entreprises ou d’administration et les cantines scolaires (n° 730207), chiffré à 905 M€ en 2017. 34 Exonération d’IR au titre de la participation des employeurs au financement des titres-restaurant (n° 120111), évaluée à 375 M€ en 2017 dans le PLF pour 2018. 35 L’exonération pour le biogaz, l’application du taux réduit pour le gaz naturel utilisé comme carburant et pour le carburant constitué d’un mélange d’au minimum 90 % d’alcool éthylique d’origine agricole, d’eau et d’additifs favorisant l’auto-inflammation et la lubrification, destiné à l’alimentation des moteurs thermiques à allumage par compression.
 
 <!-- p. 41 -->
-<!-- entete-page: LES DÉPENSES FISCALES 41 -->
 
 * *    *
 
@@ -931,7 +891,6 @@ Depuis leur création, les outils de pilotage n’ont pas permis de réduire, ni
 Aucun progrès n’a été constaté en 2017 par rapport aux exercices antérieurs. Au contraire, l’ambition précédemment affichée de réduire, d’ordonner et d’orienter les dépenses fiscales semble s’estomper.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 # 3. Les recommandations de la Cour
 
@@ -958,12 +917,10 @@ Recommandation n° 1 : réaliser, sur la période couverte par la LPFP 2018 – 
 Recommandation n° 2 : compléter les documents budgétaires (PAP et RAP) en précisant les objectifs auxquels concourent les dépenses fiscales rattachées au programme et en justifiant la prévision du coût des plus significatives (recommandation reconduite).
 
 <!-- p. 43 -->
-<!-- entete-page: LES DÉPENSES FISCALES 43 -->
 
 Recommandation n° 3 : à l’image de la charte de budgétisation qui s’applique aux dépenses budgétaires sous norme, formaliser des règles précises de définition et de modification du périmètre des dépenses fiscales et des crédits d’impôt soumis aux plafonds de la LPFP (recommandation reconduite).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : La fiabilité limitée des chiffrages
 

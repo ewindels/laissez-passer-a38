@@ -30,7 +30,6 @@ errata: []
 # 2019
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Relations avec les collectivités territoriales
 
@@ -41,7 +40,6 @@ errata: []
 ##### Graphique n° 1 : Exécution 2019 (CP, en M€)
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 3 -->
 
 ## Synthèse
 
@@ -60,12 +58,10 @@ La consommation des crédits – en particulier de ceux destinés au soutien à 
 En matière de gestion, la Cour renouvelle sa recommandation de ne pas faire porter la réserve de précaution sur les dotations constitutionnellement dues et de les exclure du périmètre de l’application du gel opéré en LFI dès lors que ces dotations ne peuvent qu’être dégelées avant la clôture de l’exercice, souvent tardivement.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 Enfin, les indicateurs de performance de la mission ne concernent que la DETR alors que les dotations d’investissement se sont diversifiées. Ce constat avait justifié une recommandation dans la NEB concernant la gestion de 2018 afin d’élargir le périmètre de l’analyse à l’ensemble des dotations d’investissement. Il est nécessaire de préciser les indicateurs adaptés à chaque type de dotation (DSIL, DSID) en vérifiant que les financements accordés évitent une concentration exagérée ou un saupoudrage.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 5 -->
 
 # LES RECOMMANDATIONS AU TITRE DE L’ANNÉE 2019
 
@@ -80,7 +76,6 @@ Recommandation n°4 : (réitérée) Supprimer la dépense fiscale n°730220 « T
 Recommandation n°5 : (précisée) Préciser les indicateurs de performance adaptés à chaque type de dotation (DSIL, DSID) en vérifiant que les financements accordés évitent une concentration exagérée ou un saupoudrage qui feraient perdre leur caractère déterminant dans la décision d'investir des collectivités bénéficiaires. (DGCL)
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ## Sommaire
 
@@ -103,7 +98,6 @@ Introduction ...................................................................
 ###### 4.1 Recommandations effectuées au titre de 2018 ..................... 44 4.2 Récapitulatif des projets de recommandations effectués au titre de la gestion 2019 ......................................................... 45
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 7 -->
 
 ## Introduction
 
@@ -118,7 +112,6 @@ La mission comprend deux programmes d’inégale importance sur le plan budgéta
 - le programme 122 - Concours spécifiques et administration - regroupe les crédits transversaux destinés à l’ensemble des collectivités territoriales, aux organismes publics locaux et à l’outre-mer. Il a notamment pour objectif de répondre aux demandes d’indemnisation des collectivités territoriales touchées par un événement climatique ou géologique de grande ampleur. Il est composé de trois BOP : les aides exceptionnelles aux collectivités territoriales, les subventions pour travaux divers d’intérêt local et l’administration de la DGCL.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ##### Graphique n° 2 : Répartition par programme et par BOP de l’exécution des crédits de la mission RCT en 2019 (CP) 1
 
@@ -135,7 +128,6 @@ L’année 2019 a été marquée par :
 [^1]: 1 Les crédits inscrits en LFI 2019 et exécutés sur l’exercice 2019 sont présenté par programme et par BOP en annexes 3 et 4.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 9 -->
 
 Irma, tout ou partie de cette dotation pourra être versée, sous conditions, à la collectivité de Saint-Martin ; - la majoration des CP de la dotation générale de décentralisation (DGD) « Concours particuliers » pour financer l’extension des horaires d’ouverture des bibliothèques (8 M€) ; - la majoration des crédits de la dotation « calamités publiques » pour faire face aux événements climatiques survenus à la fin de l’année 2017 et au début de l’année 2018 (2 M€) ;
 
@@ -144,7 +136,6 @@ Irma, tout ou partie de cette dotation pourra être versée, sous conditions, à
 Ce rapport analyse l’exécution budgétaire, les grandes composantes de la dépense et la démarche de performance.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 # 1 L’exécution budgétaire
 
@@ -175,7 +166,6 @@ Une part importante du programme 119 se compose de crédits faisant l’objet d�
 Trois dotations du programme 119, la dotation d’équipement des territoires ruraux (DETR), la dotation de soutien à l’investissement des communes et de leurs groupements (DSIL), la dotation de soutien à l’investissement des départements (DSID) et la dotation de la politique de la ville (DPV), font l’objet d’une consommation différenciée en AE et en CP ; les AE sont notifiées lors de l’octroi de la subvention tandis que les CP sont mandatés au fur et à mesure de l’achèvement des travaux.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 11 -->
 
 Contrairement à l’année 2018 qui avait été marquée par d’importants transferts de crédits entre actions et sous-actions suite aux évolutions de périmètre de la DSIL, la structure interne de la mission RCT n’a pas connu de modification importante en 2019.
 
@@ -213,7 +203,6 @@ La compensation financière résultant, pour la région Grand Est, de la mise en
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Source : DGCL
 
@@ -228,7 +217,6 @@ Comme en 2018, ce gel a été réparti entre les deux BOP2 au prorata de leur po
 [^2]: 2 La répartition des crédits par programme et par BOP est présentée en annexe 3 et 4.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 13 -->
 
 L’ensemble des crédits du BOP n° 2 « Dotation générale de décentralisation » (DGD) correspondent à des compensations de transferts de compétences et font partie de la base sur laquelle est calculé le montant de la réserve de précaution de début d’exercice, au même titre que les crédits du BOP n° 1. Or, l’article 72-2 de la Constitution impose une compensation intégrale de tout transfert de compétences aux collectivités locales. Ainsi, afin de respecter ces dispositions constitutionnelles, tout gel imputé sur ces crédits doit faire l’objet d’un dégel en fin d’année.
 
@@ -243,7 +231,6 @@ La ventilation de la mise en réserve résulte également de contraintes légale
 [^3]: 3 Cette augmentation était liée, d’une part, à l’augmentation des AE d’investissement en 2015-2017 et, d’autre part, au taux de réserve initiale qui était alors de 5 %. 4 Voir annexe n°2.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 En premier lieu, des contraintes légales s’imposent en matière de dotations d’investissement et de compensation. Les articles L. 2334-36 et L. 2334-40 du code général des collectivités territoriales (CGCT) imposent que les crédits de la DETR (1 Md€ d’AE), mais aussi de la DPV (150 M€) depuis 2017, soient notifiés en totalité au cours du premier trimestre de l’année n, en prévoyant les montants accordés après un éventuel dégel. L’octroi annuel des dotations communales de compensation placées sur l’action n° 1 est également prévu par la loi : dotation titres sécurisés, indemnités des régisseurs de police municipale, dotation communale d’insularité et dotation « Natura 2000 », pour 49,3 M€ en « AE = CP » au total. Le montant qui est dû aux collectivités, sur la base d’un calcul forfaitaire ou de la répartition du montant ouvert en LFI, doit être payé au cours de l’année. Il en est de même pour la fraction « péréquation » de la DSID et du fonds de stabilisation des départements.
 
@@ -254,7 +241,6 @@ Sur la base d’un périmètre de calcul et d’application du gel diminué des 
 -en AE, une répartition entre les deux BOP proportionnelle au poids de chacun dans le programme hors crédits GPI : 57,3 M€ pour le BOP n°1 et 46,4 M€ pour le BOP n° 2. Les quatre dotations d’investissement du BOP n°1 portant chacune une fraction du gel en fonction de leur volume respectif (hors crédits GPI pour la DSIL) : 32,2 M€ sur la DETR, 4,6 M€ sur la DPV, 11,4 M€ sur la DSIL et 9,1 M€ sur la DSID. Dans le BOP n° 2, c’est la DGD la plus volumineuse, déjà habituellement versée après dégel annuel en fin d’exercice, qui porte le gel : la DGD communale « SCHS » (90,6 M€ ouverts en LFI) ; - en CP, une répartition entre les deux BOP également proportionnelle à leurs poids respectifs dans le programme hors crédits GPI : 46,6 M€ pour le BOP n° 1 et 46,4 M€ pour le BOP n° 2. La répartition entre dotations obéissant aux mêmes règles que pour les AE : 25 M€ sur la DETR, 3,4 M€ sur la DPV, 13,5 M€ sur la DSIL, 4,6 M€ sur la DGE et 46,4 M€ sur le concours « SCHS ».
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 15 -->
 
 ###### 1.2.1.2 Le programme 122
 
@@ -275,7 +261,6 @@ Les reports de crédits ont augmenté significativement entre 2018 et 2019 et re
 Pour le programme 119, les reports obtenus s’élèvent au total à 122 777 702,86 € en AE et 123 780 973,86 € en CP. Ces reports concernent les crédits ouverts en loi de finances rectificative pour 2018 (loi n° 2018-1104 du 10 décembre 2018) et les crédits 2018 restés sans emploi à la fin de l’exercice.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Les reports des crédits ouverts par la LFR pour 2018 mais non consommés sont de droit5. Ils concernaient le fonds de stabilisation des départements délégué en « AE = CP » (nouvelle sous-action n° 4 de l’action n° 3 de soutien aux conseils départementaux) et s’élèvent à 115 000 000 € en AE et 112 618 024 € en CP. Il s’agit des montants inscrits en « ressources certaines » dans le DRICE pour 2019.
 
@@ -290,7 +275,6 @@ Les autres crédits demandés en reports en 2019 s’élèvent à 7 777 702,86 �
 [^5]: 5 Seuls sont reportés de droit les crédits rattachés par voie de fonds de concours et non consommés, conformément au III de l’article 15 de la loi organique relative aux lois de finances (LOLF), ainsi que les AE affectées sur tranches fonctionnelles dans les limites prévues par l’article 158 du décret dit GBCP.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 17 -->
 
 2018 sont dus au titre de la loi (article L. 3334-10 du code général des collectivités territoriales (CGCT) avant modification en LFI pour 2019). En effet, la fraction principale de la DGE est une dotation versée aux départements sur présentation aux préfectures des factures éligibles aux termes de l’article R. 3334-5 du CGCT ; pour les deux départements concernés, les factures ont bien été présentées et jugées éligibles par la préfecture, qui s’est donc vu déléguer les crédits correspondants, mais celle-ci n’a pas procédé ensuite à l’exécution des crédits. Quant aux fractions de majoration de la DGE, elles ont été notifiées aux collectivités à l’issue d’un calcul défini aux articles L.  3334-10, R. 3334-6 et R. 3334-7 ; - à 7 203 444 € en « AE = CP »  correspondant au solde des crédits restés sans emploi sur la sous-action « DGE des départements », afin de payer les restes à charge de la fraction principale dus au titre du 4ème trimestre 2018 (le montant demandé se limite au montant restant en CP sur la ligne, inférieur au montant restant en AE en raison d’une réserve de précaution plus importante, car la DGE fait l’objet de délégations et d’une consommation en « AE = CP ») ; - à 142 656 € en AE et 164 100 € en CP au titre de crédits restés sans emploi à la fin de l’année 2018 pour trois composantes de la dotation générale de décentralisation (DGD) qui composent le BOP n° 2 du programme 119 :
 
@@ -305,7 +289,6 @@ Les crédits demandés en report de 2018 sur 2019 ont été entièrement accord�
 Les crédits reportés sur le programme 122 « Concours spécifiques et administration » (hors AENE) s’élèvent au total à 89 405 883 € en AE et 30 201 189 € en CP.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Les reports de droit portaient sur 50 M€ en AE ouverts en LFR pour 2018 au titre de la sous-action « Réparation des dégâts causés par les calamités publiques » sur l’action n°1 du BOP n° 1.
 
@@ -333,7 +316,6 @@ Ce montant en AE et en CP a été obtenu en report au titre de la sous-action «
 Ces crédits sont destinés à contribuer au financement des travaux de reconstruction de la collectivité de Saint-Martin à la suite de l’ouragan Irma en septembre 2017. Les modalités de versement de ces crédits sont détaillées dans le volet n° 1 du protocole signé entre l’État et la collectivité de Saint-Martin pour la reconstruction. Ces crédits ont déjà été reportés en 2018 suite à leur mise à disposition tardive au cours de la gestion 2017.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 19 -->
 
 L’intégralité de ces reports a été demandée afin de pouvoir procéder à la délégation de ces crédits dans les conditions fixées par le protocole d’accord.
 
@@ -357,7 +339,6 @@ Cette demande de report de 321 374 € en AE et de 563 590 € en CP correspond 
 [^6]: 6 Il s’agit du Conseil national d’évaluation des normes (CNEN) et de la Commission consultative sur l’évaluation des charges (CCEC).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Le report de l’ensemble des crédits restés sans emploi à la fin 2018 du fait du retard dans l’avancement des projets permettrait à la DGCL de financer en partie les projets FCTVA et la refonte de COLBERT, tout en lui permettant d’assurer le maintien en condition opérationnelle des applications structurantes qu’elle développe, telles qu’ACTES (réglementaire et budgétaire) et COLBERT CENTRAL ET DEPARTEMENTAL, destinées à l’optimisation et à la simplification des relations avec les collectivités locales ainsi qu’à la sécurisation des informations.
 
@@ -382,7 +363,6 @@ Le décret n°2019-1299 du 5 décembre 2019 porte transfert de crédits d’un m
 Il est constitué des mouvements suivants :
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 21 -->
 
 -109 522 € destinés aux ports maritimes pour la compensation, au prorata temporis, des postes devenus vacants en 2019 ;
 
@@ -409,7 +389,6 @@ Plusieurs mouvements de fongibilité interne ont permis de financer les besoins 
 -la ligne calamités publiques a été utilisée pour alimenter le BOP administration de la DGCL pour 2 067 495 € en « AE=CP » dans le cadre du financement du contentieux Lacq-Orthez ;
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 -4 236 474 € en AE de la ligne calamités publiques et le même montant en CP depuis le fond exceptionnel des départements ont été transférés vers la ligne relative aux dotations outre-mer afin d’abonder la dotation globale de fonctionnement des provinces de Nouvelle-Calédonie ;
 
@@ -443,7 +422,6 @@ Sur le programme 119, en AE, la consommation 2018 était de 3 567,9 M€7. En 20
 [^7]: 7 Hors minorations d’AE, notamment pour 56 M€ sur la DETR et les ex-DGE des communes et DDR.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 23 -->
 
 Cette hausse s’explique par l’augmentation des montants consommés pour les dotations de soutien communal de l’action n° 1 : + 15 M€ pour la DETR, + 3,98 M€ pour la DTS.
 
@@ -462,7 +440,6 @@ L’exécution du BOP n° 2 enregistre une légère baisse de la consommation de
 La prévision budgétaire en LFI s’est améliorée au cours des quatre dernières années. L’écart entre la prévision et l’exécution est désormais inférieur à 2 % en AE et quasiment nul en CP.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ##### Graphique n° 3 : Évolution du taux d’exécution en AE et en CP 2016- 2019
 
@@ -481,7 +458,6 @@ Ces évolutions s’expliquent notamment par :
 - le rythme de décaissement des crédits destinés à Saint-Martin (25 M€ en « AE=CP » en 2018 contre 16,1 M€ en « AE=CP » en 2019).
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 25 -->
 
 ### 1.3 L’évolution de la dépense
 
@@ -507,14 +483,12 @@ Ces évolutions s’expliquent notamment par :
 Source : DGCL
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ##### Graphique n° 5 : LFI et exécution 2019 (en M€)
 
 Source : DGCL
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 27 -->
 
 ##### Graphique n° 6 : Les dépenses de la mission par titre en 2019 (% des CP)
 
@@ -529,7 +503,6 @@ Le montant des « restes à payer » constaté au terme de l’exercice 2019 s�
 Le PAP 2020 évalue ainsi au 31 décembre 2019 le total des restes à payer au titre de tous les exercices précédents à 4,2 Md€ pour le programme 119 et à 153 M€ pour le programme 122. Ce montant important et en forte augmentation sur le programme 119 (3,7 Md€ au 31 décembre 2018 et 3,5 Md€ au 31 décembre 2017) est la conséquence de la croissance du montant d’AE en soutien à l’investissement local jusqu’en 2018 alors que la consommation des CP afférents a pris du retard. Cette évolution constitue un légitime sujet d’inquiétude et le rythme de consommation des
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 CP doit être considéré comme un point majeur de vigilance pour les administrations gestionnaires.
 
@@ -558,7 +531,6 @@ La couverture de ces engagements fait l’objet d’un échéancier jusqu’à 2
 L’augmentation des engagements non couverts nécessite une attention toute particulière pour assurer la soutenabilité budgétaire de la mission. Les efforts engagés par la DGCL, en lien avec ladirection du budget, pour mieux évaluer les rythmes de décaissement en fonction des différentes dotations et connaître les projets retenus sont à conforter.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 29 -->
 
 #### 1.4.2 Les reports de crédits de 2019 sur 2020
 
@@ -583,7 +555,6 @@ Ces crédits sont destinés à contribuer au financement des travaux de reconstr
 [^8]: 8 Les montants présentés infra correspondent aux demandes initiales de la DGCL. Ils ont été modifiés à la marge par la suite.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 2019, cette ligne a été complétée par un report de 25 M€ depuis l’exercice 2018.
 
@@ -611,7 +582,6 @@ Ces montants correspondent, pour 405 608,96 € en CP et 161 938,7 8€ en AE à
 En complément de cette demande, il est demandé de reporter 10 367 608,91 € en CP. Ces reports correspondent à un besoin certain sur des crédits de la dotation « catastrophes naturelles » attribuée à la suite des inondations d’octobre 2018 dans l’Aude. Au total 41,1 M€ ont été attribuées en autorisations d’engagement dans le département. Le décaissement des crédits de paiement sur ces engagements ayant été moins rapide que prévu, la préfecture a reversé au niveau central 12 576 850,24 € en cours d’exercice, Elle aura cependant besoin de cette somme pour le prochain exercice. Les échéanciers de cette dotation, largement mis à jour en 2019, montrent que les événements exceptionnels comme celui survenu dans l’Aude ont tendance à générer des décaissements rapides sur les deux premières années qui suivent les attributions de subventions.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 31 -->
 
 En AE, le reste des reports représente 13 654 491 € et correspond au reliquat encore disponible sur le BOP. Bien que 40 M€ soient ouverts en LFI sur cette ligne, le montant qui sera mobilisé au cours de l’année est très difficile à évaluer et pourrait être largement affecté par des événements récents de grande ampleur, notamment :
 
@@ -628,7 +598,6 @@ Le montant demandé en report au titre de ces instances s’élève à 68 881,26
 Il est demandé un report de 56 886,43 € en CP et 51 063,53 € en AE au titre du budget de fonctionnement 2018 en crédits HT2 de cette formation spécialisée du CFL. Les travaux de développement de la plateforme des données locales par l'observatoire des finances et de la gestion publique locale ont débuté plus tardivement que prévu et seront donc finalisé en 2020. Un report des crédits liés est donc nécessaire.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 - Montant demandé en report au titre de la sous-action « Systèmes d’information et de communication » (SIC) du BOP « Administration de la DGCL » :
 
@@ -637,7 +606,6 @@ Un montant de 150 000 € en AE et CP est demandé en report sur l’action « s
 Un montant de 50 000 € en AE et CP est également demandé sur le regroupement « organismes nationaux » : la prise en charge des frais de missions des experts du conseil supérieur de la fonction publique territoriale implique une augmentation des dépenses de fonctionnement de cette instance. Un report de 50 000 € en AE et CP permettrait de couvrir ce besoin.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 33 -->
 
 # 2 Les grandes composantes de la dépense : des dépenses d’intervention pour la plupart inéluctables
 
@@ -648,7 +616,6 @@ Recommandation n°2 : Regrouper les crédits de fonctionnement et d’investisse
 [^9]: 9 Les dépenses de fonctionnement (titre 3) et d’investissement (titre 5) de la mission sont d’un montant très limité et ne font pas l’objet d’un développement spécifique. En 2019, elles représentent respectivement 0,07 % et 0,05 % des AE consommées et 0,08 % et 0,05 % des CP consommés.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ### 2.1 Des dépenses de guichet en grande majorité
 
@@ -675,7 +642,6 @@ La mission RCT regroupe majoritairement (54 %) des dépenses de guichet pour les
 Les dépenses discrétionnaires du programme 119 se limitent aux dotations d'investissement communales (DETR, DPV et DSIL). La DGE des départements et les dotations de compensation communales (DTS, IRPM et DI) sont des dépenses de guichet encadrées par la loi dans leurs montants dus et/ou dans la définition des collectivités bénéficiaires. Pour le programme 122, les dépenses discrétionnaires regroupent les dotations d'intervention communales (communes en difficulté, regroupement communal, CATNAT, FSCT, TDIL et FIPD).
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 35 -->
 
 Pour d’autres dépenses, la marge de manœuvre est souvent limitée, les dispositifs étant spécifiquement prévus par le code général des collectivités territoriales (DETR, DPV, DGE et la DSIL).
 
@@ -703,7 +669,6 @@ Globalement, au sein de la mission, la diminution des dépenses de guichet10 et 
 [^10]: 10 Elles représentaient 61,25 % en exécution 2018. 11 Elles représentaient 38,75 % en exécution 2018.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ### 2.2 Un accroissement des crédits consacrés à l’investissement local (action 1 du programme 119)
 
@@ -735,7 +700,6 @@ En revanche, les crédits exécutés ont poursuivi leur croissance en 2019 (1,4 
 On observe que le montant ouvert en LFI pour 2019 pour la DSIL est inférieur à 2018. Le besoin de CP a été estimé à partir d’un échéancier fondé sur les taux de consommation de la DSIL sur les années 2016-2017 mais également en référence au rythme de consommation de la DETR, le rythme de consommation de ces deux dotations devant converger. Si le taux de réalisation de ces crédits montre une certaine amélioration de la prévision en CP, l’importance des restes à payer au titre de tous les exercices précédents nécessite la poursuite de ces efforts de prévision.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 37 -->
 
 #### Recommandation n°3 : Veiller à la fiabilité des prévisions de besoins de crédits de paiement relatifs aux dotations d’investissement (DETR, DPV, DSIL et DSID).
 
@@ -750,7 +714,6 @@ En LFI pour 2019, 295,9 M€ ont été ouverts en AE et 149,2 M€ en CP au titr
 [^12]: 12 L’article 259 de la LFI pour 2019 prévoit une évolution de la DGE des départements (sous-action n° 1 de l'action n° 3) en DSID (dotation de soutien à l'investissement des départements), qui est composée de deux parts (respectivement sous-action 1 et 3 de l’action 3) : une fraction « projets » (77 % du montant ouvert en LFI) dont les modalités de gestion seront celles d’une dotation pluriannuelle sur appel à projets de la part des préfectures de région, à l’instar de la DSIL ; une fraction « péréquation » (23 % du
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Cette séparation permet un meilleur suivi de gestion de chacune des composantes, fonctionnant selon des logiques différentes, ainsi qu'une imputation du gel plus pertinente.
 
@@ -773,7 +736,6 @@ En 2019, l’augmentation des crédits de la DGD de droit commun, à hauteur de 
 montant ouvert en LFI) qui sera calculée et attribuée sur la base du potentiel fiscal des départements et déléguée en « AE = CP ».
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 39 -->
 
 en vigueur de la 4ème année universitaire de formation du nouveau diplôme).
 
@@ -796,7 +758,6 @@ Les crédits ouverts en 2019 s’élèvent à 238,08 M€ en AE et 272,83 M€ e
 Une seule dépense fiscale est rattachée à un des programmes de la mission, le programme 119 - Concours financiers aux communes et groupements de communes. Il s’agit de la dépense n°730220 « Taux de 10 % pour les prestations de déneigement des voies publiques rattachées à un service public de voirie communale ou départementale ». D’un montant modeste, cette dépense fiscale est évaluée à 8 M€. Le chiffrage s’appuie d’une part, sur le coût des achats du sel nécessaire aux opérations de déneigement et, d’autre part, sur la part de ces achats dans le total des coûts des opérations de déneigement.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Le responsable du programme ne suit pas cette dépense fiscale et ne dispose d’aucun élément spécifique quant à son fonctionnement et son utilité.
 
@@ -809,7 +770,6 @@ Aucune étude ni analyse n’ayant été faite depuis lors, la Cour renouvelle l
 #### Recommandation n°4 : Supprimer la dépense fiscale n° 730220 « Taux de 10 % pour les prestations de déneigement des voies publiques rattachée à un service public de voirie communale ».
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 41 -->
 
 # 3 La démarche de performance
 
@@ -832,7 +792,6 @@ Cependant, les indicateurs utilisés pour mesurer l’effet de levier ne permett
 La recommandation formulée dans la NEB de 2018 est donc réitérée et précisée.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Recommandation n°5 : Préciser les indicateurs de performance adaptés à chaque type de dotation (DSIL, DSID) en vérifiant que les financements accordés évitent une concentration exagérée ou un saupoudrage qui feraient perdre leur caractère déterminant dans la décision d'investir des collectivités bénéficiaires.
 
@@ -853,12 +812,10 @@ Après une amélioration en 2016 (7,03 mois contre 10,26 mois en 2015), les rés
 En 2019, le délai s’est allongé (10 mois) en raison d’un nombre important de dossiers dont les dégâts éligibles sont supérieurs à 1 M€. En effet, dans ce cadre, l’intervention d’une mission d’évaluation menée par le conseil général de l’environnement et du développement durable est obligatoire et cette dernière dispose de deux mois pour rendre son rapport.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 43 -->
 
 Cependant, l’examen exhaustif permet de réduire l’assiette des dégâts éligibles et donc de calibrer au plus juste les subventions attribuées aux collectivités touchées. Par ailleurs, plusieurs préfectures ont fait part de leurs difficultés à mettre en place une inspection de premier niveau. Par conséquent, le délai de traitement des dossiers se trouve être allongé, le temps que les services de l’État puissent procéder à une évaluation conforme à la réglementation.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 # 4 Recommandations
 
@@ -881,7 +838,6 @@ Recommandation n°3 : (réitérée) Regrouper les crédits de fonctionnement et 
 Alors que la DGCL indiquait les années antérieures ne pas être favorable à ce regroupement, au motif que ces crédits sont essentiellement liés à des projets informatiques très spécifiques à l'activité de la direction auprès des préfectures, la création de la direction du numérique du ministère de l’intérieur (DNUM) a conduit au regroupement d’une partie des crédits informatiques. La DGCL maintient cependant son opposition au motif que ces crédits sont liés au financement des comités de représentation des élus locaux.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 45 -->
 
 La recommandation n’a donc pas été mise en œuvre.
 
@@ -902,7 +858,6 @@ Recommandation n°2 : (précisée) Regrouper les crédits de fonctionnement et d
 Recommandation n°3 : (réitérée) Veiller à la fiabilité des prévisions de besoins de crédits de paiement relatifs aux dotations d’investissement (DETR, DPV, DSIL et DSID). (DGCL-DB)
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Recommandation n°4 : (réitérée) Supprimer la dépense fiscale n°730220 « Taux de 10 % pour les prestations de déneigement des voies publiques rattachée à un service public de voirie communale ». [2014] (DGCL-DB)
 
@@ -950,7 +905,8 @@ Source : CBCM
 #### Annexe n° 3 : Crédits votés en LFI 2019 et exécution 2019 par programme et par BOP (CP)
 
 <!-- p. 51 -->
-<!-- entete-page: BOP 119 -001 SPCT : Soutien à l'investissement des collectivités territoriales et de leurs groupements PROGRAMME N° 119 : CONCOURS FINANCIERS AUX COLLECTIVITES TERRITORIALES ET A LEURS GROUPEMENTS -->
+
+### BOP 119-001 SPCT : Soutien à l'investissement des collectivités territoriales et de leurs groupements
 
 <!-- tableau id=p051-t043 pages=51 -->
 | 119-01 : Soutien aux projets des communes et groupements de communes | LFI 2019 | Crédits consommés au 31/12/2019 |

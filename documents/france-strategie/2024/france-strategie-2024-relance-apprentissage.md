@@ -28,7 +28,6 @@ errata: []
 ## JANVIER 2024
 
 <!-- p. 2 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 # SOMMAIRE
 
@@ -57,7 +56,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 3 -->
-<!-- entete-page: Le plan 1 jeune 1 solution Chapitre 11 -->
 
 # Messages clés1
 
@@ -76,7 +74,6 @@ L’effet causal de l’apprentissage demeure néanmoins difficile à établir �
 [^1]: 1 Ce chapitre a été rédigé par Sophie Maillard et Agathe Rosenzweig, respectivement responsable et data scientist au pôle Science des données de l’Inspection générale des Finances.
 
 <!-- p. 4 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 # Synthèse
 
@@ -99,7 +96,6 @@ La conjoncture économique semble favorable sur le marché du travail, puisque l
 ##### La tendance d’un recours massif aux contrats d’alternance, et surtout d’apprentissage, se confirme. Ainsi, 837 000 nouveaux contrats d’alternance ont été signés au cours de l’année 2022 (soit une augmentation de 14 % par rapport à l’année 2021). Les élèves préparant un
 
 <!-- p. 5 -->
-<!-- entete-page: Le plan 1 jeune 1 solution Chapitre 11 -->
 
 diplôme de niveau équivalent au baccalauréat contribuent pour 6 points de pourcentage à cette hausse (soit 40 % de l’augmentation du nombre d’entrées observées), comme l’indique le tableau suivant. Les apprentis de niveau supérieur au baccalauréat et de niveau inférieur au CAP-BEP contribuent quant à eux pour 4 points de pourcentage chacun. La part de la hausse de l’apprentissage expliquée par les élèves de niveau supérieur au baccalauréat diminue de façon continue sur la période étudiée (56 % en 2020, 45 % en 2021 et 29 % en 2022), mais demeure importante. La hausse de l’apprentissage en 2022 ne se limite donc pas à une hausse des entrées pour les élèves de niveau supérieur au baccalauréat, mais traduit une augmentation homogène des contrats signés par catégorie de diplôme.
 
@@ -123,7 +119,6 @@ Les entrées diminuent dans tous les autres dispositifs du plan « 1 jeune 1 sol
 [^1]: 1 Le concept budgétaire retenu ici est différent de celui présenté dans le Deuxième rapport (2022), qui était une prévision.
 
 <!-- p. 6 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 de recherche de l’Institut des politiques publiques (IPP) missionnée par le secrétariat du comité a utilisé cette discontinuité comme stratégie d’identification en comparant les évolutions des embauches en apprentissage de 2019 à 2020, entre les entreprises de 50 à 245 salariés et celles de 255 à 1 000 salariés1. Il s’avère que sur cet échantillon l’aide exceptionnelle à l’apprentissage a contribué de façon significative à la hausse des embauches en apprentissage. Sous l’hypothèse que les résultats obtenus peuvent être extrapolés à l’ensemble des entreprises, ils suggèrent qu’environ 80 000 contrats d’apprentissage auraient été créés par cette mesure (voir graphique ci-dessous).
 
@@ -164,7 +159,6 @@ Sur ces créations, 55 000 concerneraient des contrats d’apprentissage pour la
 [^1]: 1 IPP (2024), Évaluation du plan « 1 jeune 1 solution », par Chouc P.-H Chouc, Filippucci F., Garrouste M., Messi E., Rain A. et Uhlendorff A., rapport IPP, n° 51, janvier.
 
 <!-- p. 7 -->
-<!-- entete-page: Le plan 1 jeune 1 solution Chapitre 11 -->
 
 En supposant que la part des entrées en apprentissage expliquée par l’aide exceptionnelle (estimée à 50 % en 2020) demeure stable au cours du temps1, la mesure aurait permis la création d’environ 200 000 contrats d’apprentissage (soit la moitié de la hausse observée entre 2019 et 2022). Ces chiffres peuvent être mis en regard des éléments d’exécution budgétaire à disposition, qui indiquent un coût d’environ 4 milliards pour l’année 2022. En guise d’ordre de grandeur, le coût de l’emploi en apprentissage s’établirait ainsi à environ 20 000 euros2 pour l’ensemble des emplois induit par l’aide exceptionnelle depuis le lancement du plan « 1 jeune 1 solution ».
 
@@ -177,7 +171,6 @@ Le fait d’avoir effectué une formation en apprentissage est associé à une m
 [^2]: 2 Le chiffre de 20 000 euros est obtenu en rapportant les 4 milliards d’euros de dépenses consenties en 2022 aux 200 000 emplois créés. Ces résultats sont présentés à titre indicatif. En effet, la stratégie d’identification repose sur les données ASP, à disposition pour la seule année 2020. Or, les données ASP diffèrent des éléments budgétaires transmis pour l’année 2020. La comparaison entre des estimations obtenues à partir des données ASP et les éléments budgétaires des années 2021 et 2022 présente donc des limites.
 
 <!-- p. 8 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 Ces résultats sont néanmoins descriptifs et ne peuvent conclure quant à l’impact causal de l’apprentissage. En effet, des différences inobservables entre les élèves de deux voies de formation comparées peuvent participer de la différence d’insertion professionnelle sans qu’on puisse attribuer cette différence au mode de formation par l’apprentissage.
 
@@ -215,7 +208,6 @@ Lecture : le graphique présente les taux d’emploi à un horizon de six, douze
 Source : DEPP SIFA-SYSCA, Dares SISMMO
 
 <!-- p. 9 -->
-<!-- entete-page: Le plan 1 jeune 1 solution Chapitre 11 -->
 
 ## Introduction
 
@@ -232,7 +224,6 @@ Au troisième semestre 2023, le taux de chômage des 15-24 ans est de 17,6 %, so
 Les variations du taux de chômage des jeunes suivent celles du taux de chômage de l’ensemble de la population. Ainsi, le taux de chômage s’établit à 7,4 % au troisième semestre 2023, soit une très légère hausse par rapport à son niveau au deuxième trimestre 2023 (7,2 %). Si la baisse du taux de chômage était plus marquée pour les 15-24 ans en 2022, ce n’est plus le cas en 2023 et les variations observées pour les jeunes et celles pour l’ensemble des actifs semblent très fortement corrélées (voir Graphique 1).
 
 <!-- p. 10 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 Graphique 1 – Taux de chômage en France (hors Mayotte) depuis 2003
 
@@ -287,7 +278,6 @@ Le succès de l’apprentissage auprès des entreprises et des étudiants ne se 
 [^1]: 1 Le chiffre de 837 000 correspond à la somme des entrées en contrats publics et privés, sans prise en compte de l’âge des apprentis.
 
 <!-- p. 11 -->
-<!-- entete-page: Le plan 1 jeune 1 solution Chapitre 11 -->
 
 En parallèle, la baisse du nombre d’entrées en contrat de professionnalisation pour les moins de 26 ans se poursuit également : elle est de 12 % entre 2021 et 2022, passant de 66 900 à 59 100, comme observé à la lecture du Graphique 2.
 
@@ -326,7 +316,6 @@ Après une stagnation au cours des années 2017-2019 et une légère baisse en 2
 Le taux d’emploi est calculé comme le ratio entre le nombre d’actifs occupés au sens du BIT, dont les alternants font partie, et l’ensemble de la population. La population totale des 15-24 ans présente une légère tendance à la hausse (+0,2 % en 2021, +1,2 % en 2022). L’alternance (apprentissage et contrat de professionnalisation) contribue à hauteur de 1,7 point à cette hausse en 2021 (contre 0,7 point pour les contrats en CDI et 0,3 point pour les contrats en CDD) et pour 1,3 point en 2022 (contre 1,2 point pour les contrats en CDI et 0,2 point pour les contrats en CDD), soit environ la moitié de la progression du taux d’emploi total des 15-24 ans sur ces deux années (voir Graphique 3). L’alternance constitue donc un des moteurs du dynamisme de l’emploi des jeunes, mais d’autres facteurs y contribuent aussi par ailleurs1.
 
 <!-- p. 12 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 Graphique 3 – Contribution des différentes formes d’emploi
 
@@ -373,7 +362,6 @@ Les évolutions de la part de NEET en France et dans l’Union européenne à 27
 [^1]: 1 Cette contribution « comptable » ne renseigne pas sur les éventuels effets de substitution entre formes d’emploi.
 
 <!-- p. 13 -->
-<!-- entete-page: Le plan 1 jeune 1 solution Chapitre 11 -->
 
 Graphique 4 – Évolution de la part des 15-29 ans ni en emploi, ni en études, ni en formation
 
@@ -414,7 +402,6 @@ Le nombre d’entrées dans les dispositifs visant à accompagner les jeunes él
 Les entrées dans les dispositifs du volet « Formation » s’établissent à 456 000 et enregistrent une baisse de 5 % par rapport à leur niveau de 2021.
 
 <!-- p. 14 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 <!-- tableau id=p014-t127 pages=14 -->
 - **Titre** : Tableau 1 – Entrants dans les dispositifs du plan « 1 jeune 1 solution » entre 2019 et 2022
@@ -450,7 +437,6 @@ Les entrées dans les dispositifs du volet « Formation » s’établissent à 4
 Les entrées en parcours emploi compétences (PEC) ont diminué de 37 % en 2022, après une hausse de 80 % en 2021 (voir Tableau 1). Le PEC permet l’accès à la formation et à l’acquisition des compétences en parallèle d’un contrat de travail. Les employeurs bénéficient d’une aide d’un montant d’une partie du Smic horaire brut selon la région, proratisé en fonction du nombre d’heures et de la durée du contrat pris en charge. Il s’agit du volet du plan dont la part de bénéficiaires masculins est la plus faible, à 36 % (voir Tableau 2). Au cours de la période, la part des bénéficiaires dont le diplôme à l’entrée de la formation était strictement inférieur au baccalauréat est passé de 47 % à 42 %.
 
 <!-- p. 15 -->
-<!-- entete-page: Le plan 1 jeune 1 solution Chapitre 11 -->
 
 Tableau 2 – Caractéristiques sociodémographiques des entrants dans les dispositifs
 
@@ -494,7 +480,6 @@ Tableau 2 – Caractéristiques sociodémographiques des entrants dans les dispo
 Le Contrat unique d’insertion - Contrat initiative-emploi (CIE) est un contrat aidé destiné au secteur marchand, qui donne lieu à une aide financière. Il peut prendre la forme d’un CDI ou d’un CDD de six à vingt-quatre mois. De 2018 au premier semestre 2020, il était limité aux départements d’outre-mer (DOM) et aux contrats en France métropolitaine financés intégralement par les conseils départementaux. Dans le cadre du plan « 1 jeune 1 solution », le CUI-CIE est élargi à l’ensemble du territoire pour les jeunes de moins de 26 ans, ou ceux de moins de 30 ans en situation de handicap. Le nombre d’entrants est donc passé de 2 700 en 2020 à 76 700 en 2021. En 2022, il s’est établi à 46 600, soit une baisse de 39 %. Depuis l’extension du dispositif, l’âge moyen des bénéficiaires a largement baissé (la part de moins de 20 ans est passée de 8 % en 2019 à 21 % en 2022, voir Tableau 2).
 
 <!-- p. 16 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 #### Les entrants en apprentissage sont de plus en plus diplômés
 
@@ -517,7 +502,6 @@ Parmi les entrées en apprentissage entre 2019 et 2022, la part d’hommes est p
 [^3]: 3 Le décret n° 2022-1714 du 29 décembre 2022 définit l’aide de 6 000 euros aux alternants comme une aide unique, qui se substitue à l’aide unique à l’embauche des apprentis (AEUA) prévue par la loi de 2018 pour la liberté de choisir son avenir professionnel.
 
 <!-- p. 17 -->
-<!-- entete-page: Le plan 1 jeune 1 solution Chapitre 11 -->
 
 Encadré 1 – La part des diplômés du supérieur parmi les actifs occupés
 
@@ -548,7 +532,6 @@ Source : enquête Emploi en continu ; calcul des auteurs
 L’insertion par l’activité économique (IAE) consiste à aider les personnes sans emploi rencontrant des difficultés sociales et professionnelles particulières à se réinsérer progressivement sur le marché du travail. Au cours de l’année 2022, les entrées dans ce dispositif ont baissé de 3,6 %, pour s’établir à 96 000 (voir Tableau 2). Les caractéristiques socio-démographiques des bénéficiaires de cette mesure varient peu au cours du temps : la part de personnes dont le diplôme le plus élevé est inférieur au baccalauréat est de 75 % en 2022 (ce qui représente la proportion maximale parmi toutes les mesures du plan « 1 jeune 1 solution »), la part de travailleurs handicapés est de 5 % en 2022, et la proportion de personnes résidant en quartier prioritaire de la politique de la ville (QPV) est elle aussi importante (23 % en 2022). L’IAE permet donc de s’adresser aux jeunes les plus défavorisés et les plus vulnérables aux variations du cycle économique.
 
 <!-- p. 18 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 ### 2.2. Les entrées des parcours d’accompagnement des jeunes éloignés du marché du travail sont en baisse en 2022, avec une modification variable de la structure des bénéficiaires
 
@@ -591,7 +574,6 @@ Tableau 3 – Caractéristiques socio-démographiques des bénéficiaires des di
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: Le plan 1 jeune 1 solution Chapitre 11 -->
 
 Note : pour les CEJ PE, on dispose du niveau de diplôme à l’entrée, et pas du niveau de formation à l’entrée.
 
@@ -608,7 +590,6 @@ Le contrat de professionnalisation est un contrat de travail permettant d’une 
 L’accompagnement intensif des jeunes (AIJ) est un dispositif piloté par Pôle emploi depuis septembre 2014, destiné aux jeunes de moins de 30 ans. Il s’agit d’un accompagnement collectif ou individuel, visant à enseigner des techniques de recherche d’emploi, et préparer les entretiens d’embauche. En 2022, le nombre d’entrants en AIJ a chuté de 60 %, après une hausse de 47 % au cours de l’année 2021. Au cours de la période, la part de bénéficiaires vivant en QPV est passée de 14 % à 12 %, alors que l’âge moyen a augmenté (voir Tableau 3).
 
 <!-- p. 20 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 #### Les bénéficiaires du CEJ n’ont pas les mêmes caractéristiques selon qu’ils sont accompagnés en mission locale ou par Pôle emploi
 
@@ -623,7 +604,6 @@ Les éléments consolidés par la Direction du budget en matière d’exécution
 [^1]: 1 Les caractéristiques socio-démographiques des entrants en Garantie jeunes en 2022 sont présentées à titre illustratif, et ne peuvent être comparées à celles des entrants des années ultérieures, car la taille de l’échantillon est beaucoup plus faible en 2022.
 
 <!-- p. 21 -->
-<!-- entete-page: Le plan 1 jeune 1 solution Chapitre 11 -->
 
 Le suivi des mesures du plan « 1 jeune 1 solution » n’est pas complètement exhaustif ici, mais laisse toutefois apparaître un poids très important des aides exceptionnelles à l’alternance : elles représentent 8,9 milliards d’euros sur la période 2020-2022, sur les 12,1 milliards d’euros consacrés aux dispositifs du plan, soit 81 % du total.
 
@@ -663,7 +643,6 @@ Lecture : tout programme budgétaire confondu, l’exécution en 2020 pour l’a
 Source : Direction du budget
 
 <!-- p. 22 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 ## 3. Impact de la prime à l’apprentissage sur le marché du travail
 
@@ -688,7 +667,6 @@ Dans le cadre du plan « 1 jeune 1 solution », la loi du 30 juillet 2020 de fin
 [^4]: 4 Ces montants peuvent être proratisés du temps de travail effectué par l’apprenti au cours de l’année.
 
 <!-- p. 23 -->
-<!-- entete-page: Le plan 1 jeune 1 solution Chapitre 11 -->
 
 - 3 % des effectifs embauchés en contrat d’insertion, si la progression du taux d’emploi en alternance ou en contrat de professionnalisation est supérieure à 10 %.
 
@@ -709,7 +687,6 @@ Lorsqu’elles établissent un contrat avec un apprenti, les entreprises renseig
 [^2]: 2 Pour une description détaillée de la méthode utilisée, voir Grembi V., Nannicini T. et Troiano U. (2016), « Do Fiscal Rules Matter? », American Economic Journal: Applied Economics, vol. 8(3), juillet, p. 1-30.
 
 <!-- p. 24 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 Le montant effectif des aides perçues par les entreprises en contrepartie de l’embauche d’un jeune en contrat d’apprentissage provient de données transmises par l’Agence des services et de paiement (ASP), extraites en juillet 2021. Pour quantifier ces montants, on utilise les paiements attendus par les entreprises, tels que calculés par l’ASP, en faisant l’hypothèse que les contrats non rompus au moment de l’extraction des données iront à leur terme1. En effet, les montants effectivement payés par l’ASP ne permettent pas de prendre en compte tous les paiements à venir pour chacun des contrats, et sous-estiment ainsi l’ampleur de l’aide aux contrats d’apprentissage.
 
@@ -732,7 +709,6 @@ Par souci de comparabilité, on exclut les entreprises de moins de 50 et de plus
 [^2]: 2 Ainsi, les contrats de professionnalisation, qui sont encouragés par une prime pour les employeurs selon les mêmes conditions que les contrats d’apprentissage, sont étudiés de façon indépendante à partir des données DECA et BTS-Postes.
 
 <!-- p. 25 -->
-<!-- entete-page: Le plan 1 jeune 1 solution Chapitre 11 -->
 
 Enfin, les entreprises situées immédiatement autour du seuil (entre 245 et 255 salariés) sont exclues d Base tous salariés e l’analyse. Cette restriction est faite afin de limiter les erreurs de mesure ou incohérences qui peuvent exister entre l’effectif tel que mesuré dans les données de la Base tous salariés et l’effectif déclaré par l’entreprise dans le document Cerfa transmis au moment de l’embauche d’un apprenti, qui est celui qui fait foi pour l’attribution des aides. Exclure de l’échantillon les entreprises entre 245 et 255 salariés permet donc de limiter l’analyse aux entreprises dont le statut de traitement est le plus sûrement déterminé à partir des données disponibles. Ce champ permet de constituer un ensemble de 147 700 unités légales sur la période 2016-2020.
 
@@ -747,7 +723,6 @@ Le Graphique 6 permet d’observer les montants des primes à verser aux entrepr
 [^2]: 2 Une des pistes avancées pour expliquer ces erreurs est une confusion entre effectifs de l’établissement (identifiant SIRET) et effectifs de l’entreprise (identifiant SIREN).
 
 <!-- p. 26 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 Graphique 6 – Montants moyens d’aide par embauche d’apprentis
 
@@ -796,7 +771,6 @@ Pour recevoir les aides à l’alternance, les plus grandes entreprises doivent 
 Pour les entreprises de moins de 250 salariés, qui ne sont pas soumises à un objectif d’insertion pour toucher l’aide exceptionnelle, la distance à la cible n’a aucune influence sur le montant des aides reçues (voir Graphique 7). En revanche, pour les entreprises de plus de 250 salariés, pour lesquelles le critère s’applique, plus la distance à la cible augmente, plus le montant des aides reçues par les entreprises diminue.
 
 <!-- p. 27 -->
-<!-- entete-page: Le plan 1 jeune 1 solution Chapitre 11 -->
 
 Graphique 7 – Distance à la cible en 2020, en fonction de la taille des entreprises
 
@@ -835,7 +809,6 @@ La différence de montants moyens reçus entre les entreprises qui vérifient le
 On présente ici l’évolution du nombre d’entrées en apprentissage au sein des entreprises de 50 à 250 salariés et de 250 à 1 000 salariés, les deux groupes comparés dans l’analyse.
 
 <!-- p. 28 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 Si la hausse du nombre d’apprentis embauchés était la même entre 2018 et 2019 dans les deux groupes (les deux courbes du Graphique 8 sont parallèles), la hausse est supérieure dans le groupe des plus petites entreprises entre 2019 et 2020, qui ont massivement recours à l’apprentissage.
 
@@ -882,7 +855,6 @@ Source : données Base tous salariés ; calculs IPP
 L’estimation de l’effet de la réforme par une différence de discontinuités (voir Encadré 4) suggère que pour 1 000 euros d’aides exceptionnelles versées à une entreprise, le nombre de recrutements en apprentissage augmenterait de 7,2 %. En utilisant cette mesure de l’effet, et en la rapportant aux montants de primes versées aux entreprises dans le cadre de l’aide exceptionnelle à l’apprentissage, on peut estimer l’effet causal de l’aide, et le distinguer de la hausse de l’apprentissage imputable à d’autres mutations du marché du travail.
 
 <!-- p. 29 -->
-<!-- entete-page: Le plan 1 jeune 1 solution Chapitre 11 -->
 
 Encadré 4 – La méthode de la différence de discontinuités
 
@@ -903,7 +875,6 @@ Pour estimer la différence de montants reçus par les entreprises de plus ou mo
 [^2]: 2 Il s’agit à nouveau des montants à verser au sens de l’ASP, c’est-à-dire qui seront versés par l’ASP si le contrat transmis par l’Opco parvient à son terme dans les conditions qu’il définit.
 
 <!-- p. 30 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 Graphique 9 – Coefficient des différences de discontinuité sur les embauches
 
@@ -946,7 +917,6 @@ Les séries des entrées en apprentissage Dares et DECA proviennent de sources d
 [^2]: 2 Cette estimation repose sur l’étude des séries d’apprentissage telles que reportées par les données DECA, qui ne coïncident pas exactement avec les séries des données Dares présentées dans la section 1.2.
 
 <!-- p. 31 -->
-<!-- entete-page: Le plan 1 jeune 1 solution Chapitre 11 -->
 
 Graphique 10 – Nombre d’embauches d’apprentis de 2016 à 2020, dont celles qui auraient été entraînées par l’aide exceptionnelle
 
@@ -989,7 +959,6 @@ Les caractéristiques des données et de l’entrée en vigueur des mesures succ
 [^1]: 1 En effet, si on cherche à limiter l’analyse aux apprentis de niveau inférieur ou égal au bac, la différence de la variation des montants versés entre 2019 et 2020 entre les grandes et les petites entreprises n’est pas significativement différente de zéro, et ne permet donc pas de conclure. De plus, on ne peut pas exploiter la différence de montants versés entre 2018 et 2019 occasionnée par la mise en place de l’aide unique, car celle-ci-ne concernait que les apprentis de niveau inférieur ou égal au bac, et ne permet donc pas de prendre en compte la possibilité de substitution entre les apprentis de niveau supérieur et inférieur au bac, qui est permise par l’aide exceptionnelle.
 
 <!-- p. 32 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 Graphique 11 – Différence de montants moyens reçus par les entreprises,
 
@@ -1021,7 +990,6 @@ Secteur des entreprises
 Pour étudier l’hétérogénéité de l’effet en fonction du secteur des entreprises, on fait à nouveau l’hypothèse que la semi-élasticité est constante, et on lui applique les montants reçus par les entreprises, par secteur. La hausse des aides versées aux entreprises est la plus importante dans le secteur de l’information et de la communication (voir Graphique 12).
 
 <!-- p. 33 -->
-<!-- entete-page: Le plan 1 jeune 1 solution Chapitre 11 -->
 
 Graphique 12 – Différence de montants moyens reçus par les entreprises,
 
@@ -1054,7 +1022,6 @@ Au regard de la part des embauches imputables à l’aide exceptionnelle par sec
 Pour étudier l’éventuelle substitution entre les contrats d’apprentissage et d’autres types de contrats, l’analyse menée avec le modèle de différences de discontinuités est répliquée sur l’ensemble des contrats temporaires, de stage et les contrats de professionnalisation. On observe que l’entrée en vigueur des mesures du plan « 1 jeune 1 solution » n’a pas eu d’effet significatif sur le nombre de contrats temporaires conclus par les entreprises de l’échantillon d’analyse. Ainsi, la différence de contrats temporaires entre les entreprises de plus ou moins 250 salariés est demeurée la même entre 2019 et 2020.
 
 <!-- p. 34 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 L’embauche de stagiaires semble complémentaire à celle des alternants. En effet, les entre-prises de moins de 250 salariés ont davantage eu recours que les entreprises de plus de 250 salariés aux stagiaires en 2020 qu’en 2019, et le coefficient estimé est du même ordre de grandeur que celui obtenu pour les contrats d’apprentissage. La signature de nouveaux contrats d’apprentissage ne conduit donc pas à la destruction de contrats de stage.
 
@@ -1073,7 +1040,6 @@ Entre 2019 et 2020, l’écart d’embauche des apprentis de niveau inférieur a
 [^1]: 1 A partir des séries de la Base tous salariés, on ne peut pas distinguer précisément les contrats de professionnalisation des contrats aidés. Cette analyse est donc menée en s’appuyant sur les données DECA.
 
 <!-- p. 35 -->
-<!-- entete-page: Le plan 1 jeune 1 solution Chapitre 11 -->
 
 #### L’extension de l’aide exceptionnelle à l’apprentissage a permis un rattrapage des embauches des apprentis les plus diplômés par les plus petites entreprises
 
@@ -1094,7 +1060,6 @@ Une note récente de la Dares3, qui s’intéresse aux trajectoires d’intégra
 [^3]: 3 Fauchon A. et Antoine R. (2023), « Insertion professionnelle des apprentis de niveau CAP à BTS. Deux ans après leur sortie d’études en 2020, 73 % sont en emploi salarié dans le secteur privé en juillet 2022 », Dares Résultats, n° 39, juin.
 
 <!-- p. 36 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 La suite de cette partie apporte de nouveaux éléments, tirés d’un appariement inédit entre les données portant sur les élèves de formations comparables, suivant celles-ci en apprentissage ou par la voie scolaire, et les données issues de la déclaration sociale nominative (DSN) permettant de suivre le parcours en emploi salarié de ces populations. La dernière section de cette partie présente la stratégie d’identification envisagée afin de mesurer un effet causal de l’apprentissage, net des effets de sélection importants qui différencient les élèves des lycées professionnels et des CFA. Des travaux complémentaires seraient cependant nécessaires afin d’obtenir des résultats causaux robustes. Par ailleurs, les résultats obtenus dans cette section ne concernent que les jeunes préparant un diplôme du CAP au BTS, et ne disent rien sur l’impact de l’apprentissage dans le supérieur sur l’insertion ultérieure dans l’emploi.
 
@@ -1113,7 +1078,6 @@ Les données sont fournies par la Direction de l’évaluation, de la prospectiv
 Les données produites par la Dares à partir de la DSN permettent de suivre le parcours en emploi salarié (y compris public en fin de période) des sortis de formation, pour 2017-2022. Sont renseignées les dates des contrats, leur type, l’identifiant de l’employeur, le secteur d’activité de celui-ci ainsi que des éléments sur le type de fonction (approché par la PCS du contrat) et le salaire de base brut.
 
 <!-- p. 37 -->
-<!-- entete-page: Le plan 1 jeune 1 solution Chapitre 11 -->
 
 La qualification comme « apprenti » d’un individu n’est pas évidente à partir des seules données des systèmes d’information de l’Éducation nationale : environ 10 % des entrants en formation sont enregistrés comme apprentis (SIFA) et comme lycéens professionnels (SYSCA) pour une même année. Dans la présente analyse, sont définis comme apprentis les élèves enregistrés dans la base SIFA et pour lesquels on peut observer un contrat d’apprentissage en DSN au cours de l’année d’entrée dans la formation, même si celui-ci ne court pas sur toute l’année ou sur toute la durée théorique de la formation.
 
@@ -1130,7 +1094,6 @@ Enfin, les élèves des deux échantillons ne préparent pas les mêmes diplôme
 Il existe donc un processus de sélection différent entre les deux groupes d’élèves, qui se tournent vers l’un ou l’autre des types de formation en fonction de leurs caractéristiques. Par conséquent, la comparaison des trajectoires scolaires et des trajectoires d’emploi entre les apprentis et les élèves de lycées professionnels ne suffit pas à identifier l’effet de l’apprentissage sur les chances d’obtenir son diplôme, de poursuivre ses études ou de trouver un emploi.
 
 <!-- p. 38 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 <!-- tableau id=p038-t128 pages=38 -->
 - **Titre** : Tableau 5 – Caractéristiques des entrants en lycées professionnels et en apprentissage
@@ -1172,7 +1135,6 @@ Il existe donc un processus de sélection différent entre les deux groupes d’
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: Le plan 1 jeune 1 solution Chapitre 11 -->
 
 ### 4.2. Des trajectoires scolaires et professionnelles différentes entre les deux groupes étudiés, et en leur sein
 
@@ -1189,7 +1151,6 @@ Seuls 5,9 % des apprentis préparent un baccalauréat professionnel (agricole ou
 La proportion d’admis au diplôme de CAP est légèrement plus importante parmi ceux qui préparent leur diplôme en lycées professionnels sur l’échantillon apparié des données SIFA, SYSCA et Océan : 88,4 % contre 87,7 % pour les élèves formés en CFA (voir Tableau 6 page suivante). Cette différence est peu marquée, mais elle est statistiquement significative.
 
 <!-- p. 40 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 Tableau 6 – Proportion d’élèves admis au diplôme parmi les sortants d’une formation
 
@@ -1226,7 +1187,6 @@ Les apprentis sortant de formation en CAP, CAPA et mentions complémentaires sem
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: Le plan 1 jeune 1 solution Chapitre 11 -->
 
 #### Les apprentis s’intègrent davantage au marché du travail à la suite de leur formation
 
@@ -1239,7 +1199,6 @@ En comparant les indicateurs d’insertion à niveau de formation préparé donn
 [^1]: 1 À un horizon de six mois après la date de sortie théorique, 47,4 % des sortants de formation en CFA sont rattachés à un contrat couvert par un dispositif de politique publique au sens de la DSN, soit principalement un contrat d’alternance. Cette part décroît mais reste élevée (34,7 %) à dix-huit mois. Des erreurs de déclaration en DSN des dates de fin des contrats d’apprentissage pourraient aussi être en cause.
 
 <!-- p. 42 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 Graphique 13 – Taux d’emploi salarié à six, douze et dix-huit mois parmi les sortants
 
@@ -1298,7 +1257,6 @@ Lecture : le taux d’emploi salarié à six mois des élèves ayant préparé u
 Source : DEPP SIFA-SYSCA, Dares SISMMO
 
 <!-- p. 43 -->
-<!-- entete-page: Le plan 1 jeune 1 solution Chapitre 11 -->
 
 La meilleure intégration au marché du travail des sortants des formations en apprentissage se traduit également par une rémunération moyenne plus élevée. On considère ici les salaires mensuels bruts de base1, en excluant de l’analyse les contrats de temps partiel. Ainsi, l’écart de rémunération moyenne entre les apprentis et les sortants de lycées professionnels en emploi à temps plein est de 370 euros à six mois, et s’établit à 250 euros dix-huit mois après la sortie théorique de formation (voir Graphique 15).
 
@@ -1321,7 +1279,6 @@ Ces différences de salaires mensuels moyens sont mesurables pour tout type de d
 [^1]: 1 En DSN, le salaire de base correspond à « la rémunération brute habituelle du salarié, à l'exclusion des compléments de salaire qu'ils soient légaux, conventionnels ou attribués à l’initiative de l’employeur, et notamment la prime d'ancienneté, la prime de vacance, le 13e mois, les primes allouées à raison de la situation familiale, les avantages en espèces et en nature, les gratifications, les pourboires, les rémunérations des heures complémentaires ou supplémentaires. Il correspond généralement à la première ligne du bulletin de salaire ».
 
 <!-- p. 44 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 Graphique 16 – Salaire moyen parmi les sortants de formation suivant le type de celle-ci
 
@@ -1376,7 +1333,6 @@ Ainsi, pour les élèves de lycées professionnels, les contrats autres que le C
 Les sortants de formation en apprentissage s’intègrent à part égales entre CDI et autres contrats six mois après leur sortie de formation (12 % dans les deux cas). Un an après la sortie de formation, les anciens élèves embauchés en CDI sont déjà majoritaires par rapport à ceux qui sont employés par un autre type de contrat.
 
 <!-- p. 45 -->
-<!-- entete-page: Le plan 1 jeune 1 solution Chapitre 11 -->
 
 Tableau 8 – Structure de l’emploi des apprentis et des lycéens professionnels,
 
@@ -1428,7 +1384,6 @@ Tableau 9 – Secteur d’activité de l’employeur des sortants de lycées pro
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 Lecture : dix-huit mois après leur sortie de formation, 24,3 % des anciens élèves des lycées professionnels en emploi travaillent dans des entreprises du commerce (G).
 
@@ -1441,7 +1396,6 @@ Encadré 5 – Parmi les apprentis, certaines caractéristiques sont associées
 Les anciens apprentis qui présentent les taux d’emploi les plus élevés à leur sortie de formation sont ceux qui ont effectué leur apprentissage dans les secteurs de la production et distribution d’électricité (le taux d’emploi après dix-huit mois est de 49 %, voir Graphique 17), la production et distribution d’eau (42 %), et les industries extractives (41 %). A contrario, le secteur où l’on observe le plus faible taux d’insertion est celui des services (S), où l’insertion en emploi est de 13 %, ce qui peut signifier qu’une part importante des anciens apprentis a poursuivi ses études à la suite de sa formation en apprentissage.
 
 <!-- p. 47 -->
-<!-- entete-page: Le plan 1 jeune 1 solution Chapitre 11 -->
 
 Graphique 17 – Taux d’emploi à dix-huit mois parmi les sortants de CFA en fonction du secteur d’activité de l’entreprise où l’apprentissage a été réalisé
 
@@ -1552,7 +1506,6 @@ Source : DEPP SIFA-SYSCA, Dares SISMMO
 [^250]: 250 salariés et plus
 
 <!-- p. 48 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 ### 4.3. Les effets de sélection jouent un rôle important dans les écarts de taux d’emploi observés entre sortants de lycées professionnels et sortants de CFA
 
@@ -1592,7 +1545,6 @@ Lecture : le graphique présente les taux d’emploi à un horizon de six, douze
 Source : DEPP SIFA-SYSCA, Dares SISMMO
 
 <!-- p. 49 -->
-<!-- entete-page: Le plan 1 jeune 1 solution Chapitre 11 -->
 
 Encadré 6 – Décomposition de Fairlie
 
@@ -1611,7 +1563,6 @@ Cette approche ne permet pas de mesurer un effet causal de l’apprentissage : d
 [^1]: 1 Fairlie R. W. « An extension of the Blinder-Oaxaca decomposition technique to logit and probit models », Journal of economic and social measurement, 30(4) :305–316, 2005).
 
 <!-- p. 50 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 #### Une piste d’analyse causale explorée : utiliser la variation de la distance au CFA le plus proche comme « instrument » pour mesurer un effet de l’apprentissage « net »
 
@@ -1628,7 +1579,6 @@ Cette approche par « variable instrumentale » permet d’exploiter le choc exo
 [^1]: 1 Garrouste M. et Zaiem M. (2020), « School supply constraints in track choices: A French study using high school openings », Economics of Education Review, vol. 78, 102041.
 
 <!-- p. 51 -->
-<!-- entete-page: Le plan 1 jeune 1 solution Chapitre 11 -->
 
 Les résultats des estimations de première et deuxième étape sont présentés dans les Tableaux 10 et 11, tout niveau de diplôme préparé confondu ou bien niveau par niveau. La première étape de la méthode instrumentale renvoie des résultats non significatifs, tous diplômes préparés confondus, de la distance au plus proche CFA sur la probabilité de suivre une formation en CFA. Autrement dit, le facteur de proximité géographique joue trop faiblement (ou son effet est mesuré de façon trop imprécise) pour servir d’instrument robuste pour la régression de deuxième étape. Diplôme par diplôme, un effet significatif au seuil de 5 % ou 10 % suivant l’instrument considéré n’est mesurable que pour les baccalauréats professionnels, lorsqu’on considère la distance au lieu d’inscription du CFA le plus proche.
 
@@ -1699,7 +1649,6 @@ Lecture : entre 2017 et 2021, la distance en kilomètre entre les collèges et l
 Source : DEPP SIFA-SYSCA
 
 <!-- p. 52 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 <!-- tableau id=p052-t142 pages=52 -->
 - **Titre** : Tableau 10 – Effet de la distance au CFA le plus proche sur la probabilité de suivre une formation en apprentissage (régression de première étape)
@@ -1738,12 +1687,10 @@ Lecture : en contrôlant par des effets fixes collèges et années et par le sex
 Source : DEPP SIFA-SYSCA, Dares SISMMO
 
 <!-- p. 53 -->
-<!-- entete-page: Le plan 1 jeune 1 solution Chapitre 11 -->
 
 La stratégie d’identification explorée est donc fragile et ne permet que d’obtenir des conclusions très partielles sur les sortants ayant préparé un baccalauréat professionnel, soit un petit effectif (environ 60 000 personnes en tout dont 5 000 ayant préparé ce diplôme par l’apprentissage). Le fait que la distance au CFA n’ait que légèrement diminué entre les deux cohortes comparées (2018-2019 et 2019-2020) pourrait être en cause dans la faiblesse de l’instrument. Des travaux d’approfondissement seraient utiles, à la fois pour élargir les analyses au-delà du seul champ couvert par les données de l’Éducation nationale (enseignement secondaire et BTS) et pour consolider la méthode instrumentale testée.
 
 <!-- p. 54 -->
-<!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
 
 ## Conclusion
 

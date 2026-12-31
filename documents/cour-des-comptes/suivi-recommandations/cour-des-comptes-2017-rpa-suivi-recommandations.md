@@ -59,7 +59,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
 - 4 Les autoroutes ferroviaires : une ambition qui peine à se réaliser — p. 315
@@ -109,7 +108,6 @@ La Cour s’organise en sept chambres placées chacune sous l’autorité d’un
 Chaque chambre, organisée en sections, exerce son contrôle sur un domaine de compétences défini (cf. organigramme n° 1). Les compétences sont réparties entre les sept chambres globalement en fonction de celles des ministères. Cette répartition présente toutefois une plus grande stabilité que les structures ministérielles : chaque évolution de l’organisation gouvernementale ne donne pas lieu à une modification des attributions des chambres. Chaque année, un arrêté du Premier président fixe leurs attributions et permet de réaliser les ajustements nécessaires.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Chaque chambre exerce :
 
@@ -140,7 +138,6 @@ L’ORGANISATION ET LES MOYENS
 Source : Cour des comptes
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Avec rang de président de chambre, le rapporteur général du comité du rapport public et des programmes de la Cour2 joue un rôle de coordination à la fois dans l’élaboration et le suivi des programmes auprès du Premier président, et dans la préparation des rapports publics.
 
@@ -195,7 +192,6 @@ Gouvernement associées aux textes financiers (projets de lois de programmation 
 - il examine ex ante la cohérence des projets de lois de finances avec les orientations pluriannuelles de solde structurel contenues dans les lois de programmation des finances publiques ;
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 - il examine ex post le solde structurel constaté pour l’année précédente et identifie le cas échéant les écarts importants avec les orientations pluriannuelles de solde structurel. Dans l’hypothèse où des écarts importants sont constatés par rapport à la trajectoire, le mécanisme de correction est déclenché, le Gouvernement étant tenu de présenter les mesures envisagées dans le rapport accompagnant le projet de loi de finances suivant.
 
@@ -238,7 +234,6 @@ La carte n° 1 présente ce nouveau découpage.
 [^4]: 4 Ces quatre implantations sont, compte tenu des collectivités concernées, le siège de dix chambres régionales (cinq) et territoriales (cinq) distinctes, puisque certaines de ces chambres partagent le même siège et ont le même président et les mêmes magistrats.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ###### Carte n° 1 : chambres régionales et territoriales des comptes à compter du 1er janvier 2016
 
@@ -261,7 +256,6 @@ En ce qui concerne les transferts de compétences entre les départements et les
 S’agissant du périmètre des compétences à transférer des départements vers les régions, la loi NOTRé a notamment prévu le transfert aux régions du transport routier interurbain, du transport scolaire, ainsi que des transports publics maritimes réguliers, de la création, l’aménagement et l’exploitation des ports maritimes ou fluviaux, des gares publiques routières de voyageurs et des infrastructures de transports ferrés non urbains.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Le nombre total de CLERCT sur ces transferts a largement dépassé
 
@@ -302,7 +296,6 @@ En 2016, les juridictions financières ont confirmé et amplifié leur démarche
 La France a adopté en 2015 un « plan d’action national pour une action publique transparente et collaborative » pour la période 2015-2017, qui s’inscrivait dans la continuité de l’adhésion au Partenariat pour un Gouvernement ouvert. Créée en 2011, cette initiative multilatérale a pour but de promouvoir la transparence et l’intégrité de l’action publique, notamment grâce aux outils numériques, et compte aujourd’hui 70 pays membres.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 La Cour des comptes, que ses missions de contrôle de l’emploi des deniers publics et d’information des citoyens placent au cœur de ces préoccupations, contribue à cette démarche. Elle s’est ainsi engagée à impliquer davantage les citoyens dans ses travaux, notamment grâce à la mise à disposition d’un nombre croissant de jeux de données quantitatives utilisées ou produites dans le cadre des contrôles, enquêtes et évaluations conduites, ainsi que de données relatives à leur propre activité.
 
@@ -327,7 +320,6 @@ Les juridictions financières comptent au total un peu plus de 1 700 magistrats 
 Au côté des personnels de contrôle et d’appui au contrôle, les personnels de soutien, 345 en 2016, exercent dans les différents services supports (ressources humaines, moyens généraux, affaires financières, systèmes d’information, etc.). À la Cour, ces services sont dirigés par le secrétaire général, secondé par deux secrétaires généraux adjoints, sous l’autorité du Premier président.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 <!-- tableau id=p020-t210 pages=20 -->
 - **Titre** : Tableau n° 1 : évolution de l’effectif de la Cour et des chambres régionales et territoriales des comptes
@@ -391,7 +383,6 @@ La Cour et les CRTC sont financées par un programme budgétaire spécifique (pr
 Hors contribution au compte d’affectation spéciale Pensions, le budget des juridictions financières s’établit à près de 159,78 M€. Il se répartit entre la Cour (à hauteur de 78 M€) et les CRTC (81,78 M€).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Les dépenses des juridictions financières sont financées par dotation budgétaire, à laquelle s’ajoute le produit des recettes liées à l’exercice de la fonction de commissariat aux comptes de certains organismes internationaux (cf. deuxième partie chapitre VI).
 
@@ -443,7 +434,6 @@ Les principales recommandations de ces revues par les pairs ont été mises en �
 Une mission du Tribunal de Contas réalisera en 2017 un suivi des recommandations de la « revue par les pairs » que cette institution supérieure de contrôle avait conduite en 2012.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Les moyens des juridictions financières, humains et matériels, font l’objet de mesures de maîtrise, alors même que le métier de la Cour s’est enrichi et que ses missions ne cessent de s’élargir.
 
@@ -476,7 +466,6 @@ Quoiqu’elle soit moins connue que le contrôle de la gestion et qu’elle ne r
 La compétence historique de jugement des comptes a vu ses conditions de mise en œuvre profondément renouvelées par la loi du 28 octobre 2008 relative à la Cour des comptes et aux chambres régionales des comptes, qui a simplifié les règles de procédure et les a adaptées aux exigences du procès équitable, puis par la loi du 28 décembre 2011 de finances rectificative pour 2011, qui a modifié les conditions de mise en jeu de la responsabilité personnelle et pécuniaire des comptables.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ###### A - Le champ de compétence
 
@@ -525,7 +514,6 @@ LES MISSIONS
 [^5]: 5 Les comptes des communes et établissements publics locaux de taille moindre ne font pas l’objet d’un jugement par les chambres régionales et territoriales, mais ils sont apurés par le réseau de la direction générale des finances publiques.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Le juge financier est un juge administratif spécialisé, compétent pour statuer sur les comptes des comptables publics dits « patents », c’est-à-dire régulièrement habilités à manier des deniers publics.
 
@@ -560,7 +548,6 @@ Après la baisse observée à la suite des deux lois de 2008 et 2011, l’activi
 [^7]: 7 Si les arrêts d’appel prononcés en 2016 ont été rendus dans un délai moyen de huit mois, leur nombre a baissé fortement, entraînant une progression de plus de 30 % du stock des affaires en instance.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 <!-- tableau id=p032-t206 pages=32 -->
 - **Titre** : Tableau n° 5 : décisions juridictionnelles de la Cour des comptes et des CRTC
@@ -611,7 +598,6 @@ Dans ce cadre, les juridictions financières sont amenées à juger de la régul
 [^9]: 9 Cour des comptes, 1ère chambre, 6 juillet 2011, Trésorier-payeur général des Alpes-Maritimes, rec. p. 54. 10 Dans la seule limite de la prescription de cinq ans instituée par la loi du 28 octobre 2008 précitée.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ###### Une responsabilité effective
 
@@ -646,7 +632,6 @@ En matière juridictionnelle, le ministère public, exercé auprès de la Cour d
 [^11]: 11 CE, Ass., 23 février 2000, Labor Métal ; Ass., 6 avril 2001, Razel Frères et Le Leuch. 12 CEDH, 12 avril 2006, Martinie c/ France.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Le ministère public ne peut décider des contrôles, dont l’initiative
 
@@ -667,7 +652,6 @@ LES MISSIONS
 Source : Cour des comptes
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 #### II - L’actualité de la jurisprudence en 2016
 
@@ -704,7 +688,6 @@ La Cour a jugé dans le même sens en exonérant de responsabilité le comptable
 [^14]: 14 CE, Association Noisy-Communication, 23 juillet 2010, n° 318826 et n° 318978. 15 C. comptes, 23 juillet 2012 (Lycée Thomas-Jean-Main de Niort et GRETA des Deux-Sèvres), n° 64613 ; 22 janvier 2016, Direction régionale des finances publiques d’Île-de-France, DSF de Paris sud-ouest, SIE Porte-Dauphine Paris 16ème. 16 C. comptes, 4 mars 2015, DRFiP de la Guyane, n° 71818. 17 CE, 30 décembre 2015, Centre culturel de Lagos, n° 385176. 18 CC, 26 mai 2016, commune de Mallemort. 19 CC, 22 janvier 2016, théâtre national de la Colline.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ###### 3 - Les règles applicables en matière de production des pièces justificatives
 
@@ -741,7 +724,6 @@ Comme tout juge, la Cour des comptes reste attentive à la motivation des jugeme
 [^22]: 22 CC, 26 mars 1908, commune de Bellac, Recueil, page 19 ; CC, 28 juin 1927, Régie d’électricité de la Garde-Freinet et du Plan-de-la -Tour, Recueil, page 6 ; CC, 27 juin 1911, établissement thermal de Digne, Recueil, page 30 ; CC, 2 juillet 1914, commune de Lerm-et-Musset, recueil, page 61. 23 CC, 29 novembre 2007, collectivité d'outre-mer de Polynésie française, Recueil, page 76 ; CC, 30 avril 2009, gestion de fait des deniers du département de l'Isère, Recueil, page 32. 24 CC, 18 février 2016, arrêté conservatoire de débet de l'institut français de Ljubljana (Slovénie). 25 CC, 7 juillet 2016, commune du Lamentin (Guadeloupe).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 En 2016, le juge a appliqué cette jurisprudence protectrice du comptable à plusieurs reprises, en particulier à propos du règlement répétitif de dépenses d’achat public en l’absence de pièces justificatives suffisantes27.
 
@@ -774,7 +756,6 @@ Il en va de même si la société débitrice a cessé toute activité antérieur
 [^31]: 31 C. comptes, 4ème chambre, 16 octobre 2014, Office Français de protection des réfugiés et apatrides (OFPRA), Rec. p. 127. 32 CE, Sect., 27 juillet 2015, Ministre délégué, chargé du budget, publié au recueil Lebon. 33 C. comptes, 1ère chambre, 27 octobre 2014, Direction des services fiscaux de Haute-Savoie. Service des impôts des entreprises (SIE) d'Annemasse, Rec. p. 132. 34 C. comptes, 1ère chambre, 13 avril 2015, Direction des grandes entreprises (DGE), Rec. p. 44.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 De même, si un comptable voit sa responsabilité engagée pour absence de déclaration de créances au passif de la liquidation judiciaire d'une société, et si le juge constate que seules les créances super privilégiées ont été payées à la clôture de la procédure collective, il considère que le manquement du comptable n'a pas engendré de préjudice financier36.
 
@@ -809,7 +790,6 @@ La gestion de fait consiste en l’encaissement de recettes publiques par des pe
 [^37]: 37 CE, Sect., 8 février 2012, Ministre du budget, des comptes publics et de l’État [CCAS de Polaincourt], Rec. p. 203. 38 CC, 19 juillet 2016, TPG de la Guadeloupe.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Cette construction juridique permet la répression d’irrégularités qui
 
@@ -852,7 +832,6 @@ Si ces entités sont pour l’essentiel des organismes publics, nationaux ou loc
 [^41]: 41 Le terme d’examen de la gestion est spécifiquement utilisé pour les CRTC. Au sein du présent chapitre, les termes « contrôle de la gestion » renvoient à la fois à l’activité de la Cour et à celle des CRTC.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Le contrôle de la gestion peut aussi être exercé de manière transversale sur une activité ou une politique conduite par une ou plusieurs entités.
 
@@ -903,7 +882,6 @@ Relève aussi de la compétence de la Cour des comptes le contrôle de la gestio
 [^42]: 42 Cour de comptes, Référé, Le centre national des sports de la défense (CNSD) à Fontainebleau. 15 novembre 2016, 3 p., disponible sur www.ccomptes.fr
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ###### Un exemple d’établissement contrôlé par la Cour des comptes :
 
@@ -942,7 +920,6 @@ Créé en 1964, le FONJEP est une association qui verse des subventions à des a
 [^44]: 44 Cour des comptes, Rapport public annuel 2015, Tome I-2. Les attributions gratuites de CDC Entreprises, filiale de la Caisse des dépôts et consignations : les dérives d’un dispositif d’actionnariat salarié public, p. 419-440. La Documentation française, février 2015, 456 p., disponible sur www.ccomptes.fr 45 Cour des comptes, Rapport particulier : Les comptes et la gestion d’Icade. Exercices 2006 à 2013, mars 2015, 87 p., disponible sur www.ccomptes.fr 46 Cour des comptes, Rapport particulier : Les comptes et la gestion de la SCET (Services, Conseils, Expertises, Territoires). Exercices 2005 à 2015, mai 2016, 101 p., disponible sur www.ccomptes.fr
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Dans un référé rendu public le 23 novembre 201647, la Cour a estimé
 
@@ -975,7 +952,6 @@ Conformément aux dispositions de 4e alinéa de l’article L. 111-8 du code des
 Chacune des CRTC contrôle, dans son ressort géographique, la gestion des collectivités territoriales (régions, départements et communes), de leurs groupements (métropoles, communautés urbaines, communautés d'agglomération, communautés de communes, syndicats intercommunaux etc.) et des établissements publics locaux qui leur sont rattachés (lycées, collèges, centres communaux d’action sociale, offices publics de l’habitat, etc.), ainsi que, par délégation de la Cour, des établissements publics nationaux dont ceux en charge de la santé.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 ###### Un exemple de contrôle des CRTC dans le domaine hospitalier : le contrôle du centre hospitalier Gabriel Martin (CHGM) par la chambre régionale des comptes de La Réunion
 
@@ -1004,7 +980,6 @@ L’ensemble de ces constats, rendus publics en 2016, a été partagé avec les 
 En plus des entités soumises obligatoirement au contrôle des CRTC, ces dernières peuvent également procéder au contrôle de la gestion de certains organismes ayant un lien direct ou indirect avec les collectivités territoriales et leurs établissements publics. Il s’agit, notamment, des sociétés publiques locales, des associations subventionnées par les collectivités, et des groupements d'intérêt économique ou public locaux.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 ###### Un exemple de contrôle d’une entreprise publique locale par les CRTC : la société d’économie mixte de Paul Armagnac (SEMPA)
 
@@ -1041,7 +1016,6 @@ Au cours de ses récents contrôles sur des organismes de droit privé, la chamb
 - le caractère lacunaire du rapport de gestion présenté à l’assemblée générale des actionnaires (société d’économie mixte des pompes funèbres intercommunales de la région grenobloise).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 Par ailleurs, elle a estimé que le déclenchement d’une procédure
 
@@ -1080,7 +1054,6 @@ Le contrôle de la gestion d’une entité ou d’une activité consiste à appr
 Une gestion est considérée comme régulière si elle est conforme aux règles de droit la concernant, avec notamment une absence d’atteinte à la probité. La maîtrise des risques liés à la régularité et à la probité dans l’emploi des fonds publics constitue un axe prioritaire dans la conduite des contrôles de la Cour et des CRTC. Cette priorité répond à une attente légitime des citoyens attentifs à la bonne utilisation des deniers publics dans une période de ressources publiques plus contraintes.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 ###### Un exemple de contrôle d’une chambre régionale des comptes mettant en évidence une gestion irrégulière d’un office de tourisme
 
@@ -1115,7 +1088,6 @@ Ces procédures, rendues nécessaires par le principe de libre administration de
 [^50]: 50 La chambre peut également être saisie par le préfet, le comptable ou un créancier en cas de non-inscription au budget d’une dépense obligatoire.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 Le nombre d’avis rendus par les CRTC dans le cadre du contrôle budgétaire en 2016 s’est élevé à 648 soit une légère diminution par rapport à 2015 (709 avis).
 
@@ -1156,7 +1128,6 @@ Plusieurs contrôles de la Cour et des CRTC ayant donné lieu à des rapports re
 [^51]: 51 Cour des comptes, Rapport public thématique : BPIFRANCE, une mise en place réussie, un développement à stabiliser, des perspectives à consolider. La Documentation française, novembre 2016, 203 p., disponible sur www.ccomptes.fr
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 ###### Un exemple d’examen de la performance : la modernisation des systèmes d’informations hospitaliers
 
@@ -1183,7 +1154,6 @@ En effet, malgré la très forte augmentation des dépenses par rapport au budge
 La chambre a également rappelé aux élus locaux que cet événement avait aussi pour objectif d’entraîner des effets accélérateurs sur les projets structurants de la filière équine locale, moteur de l’économie régionale générant un milliard d’euros de chiffre d’affaires, et leur responsabilité de faire fructifier cet investissement, afin que l’opportunité de développement local, que les Jeux équestres mondiaux représentent, soit une perspective de long terme.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 #### III - La programmation, la réalisation et les suites des contrôles
 
@@ -1230,7 +1200,6 @@ Des organismes ne répondant pas à tous les critères ci-dessus peuvent égalem
 À l’instar de la Cour des comptes, les CRTC peuvent être amenées à contrôler très régulièrement certaines des collectivités territoriales qui relèvent de leur compétence. La chambre régionale d’Île-de-France procède ainsi, en ce qui concerne le département et la Ville de Paris, sous forme de contrôles thématiques ou d’examen d’opérations particulières.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 ###### Un des contrôles de la chambre régionale des comptes d’Île-de- France en 2016 sur une opération initiée par la Ville de Paris
 
@@ -1269,7 +1238,6 @@ Il est examiné par une formation collégiale préconstituée, dénommée format
 [^54]: 54 À la Cour des comptes, cette formation délibérante est composée, dans chaque chambre, des conseillers maîtres et conseillers maîtres en service extraordinaire de la chambre. Dans les CRTC, l’ensemble des magistrats font partie de la formation délibérante.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 Les dirigeants des entités ou les responsables des activités contrôlées et les tiers mis en cause font connaître leurs remarques sur les observations et recommandations provisoires qui leur ont été adressées. Les personnes concernées par cette procédure contradictoire répondent à la Cour ou à la CRTC dans les délais qui leur sont fixés et qui ne peuvent être inférieurs à un mois. Elles ont, par ailleurs, le droit d’être entendues par la formation délibérante avant que celle-ci ne statue définitivement, au vu d’un rapport d’analyse de leurs réponses.
 
@@ -1309,7 +1277,6 @@ Pour les CRTC, les observations définitives prennent la forme de rapports d’o
 [^55]: 55 Par exemple, les rapports d’observations définitives émis par les chambres régionales et territoriales des comptes sont systématiquement publiés.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 <!-- tableau id=p074-t210 pages=74 -->
 - **Titre** : Tableau n° 8 : nombre et forme des observations définitives des chambres régionales et territoriales des comptes
@@ -1377,7 +1344,6 @@ LES MISSIONS 75
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 Source : Cour des comptes
 
@@ -1415,7 +1381,6 @@ Les rapports publics de la Cour des comptes, qui contribuent à l’information 
 La publication de la Cour des comptes la plus connue des citoyens est le rapport annuel, qui fut d’abord remis au seul chef de l’État avant d’être transmis au Parlement en 1832 et enfin rendu public en 1938. Dans sa forme actuelle, le rapport annuel présente les résultats de 15 à 20 contrôles de la gestion achevés l’année précédente par la Cour ou les CRTC. Ils sont sélectionnés en fonction de critères tels que l’enjeu financier, l’exemplarité, la gravité des irrégularités ou des manquements à la performance, et la sensibilité du sujet pour l’opinion et les pouvoirs publics. Depuis 2006, une partie du rapport annuel est consacrée aux suites données par les responsables publics concernés aux observations et recommandations formulées antérieurement par la Cour et les CRTC (cf. troisième partie).
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 La Cour rend publics également des rapports sur les finances publiques et sur la sécurité sociale.
 
@@ -1482,7 +1447,6 @@ En effet, si le Parlement s’est toujours saisi des rapports publiés par la Co
 Le Parlement, et en particulier les commissions des finances et des affaires sociales, ont également la faculté de demander à la Cour de réaliser des enquêtes sur des thèmes relevant de leurs compétences. Ces travaux peuvent par la suite servir de base à des propositions de loi et à des amendements parlementaires. Enfin, l’article L. 132-5-1 du code des juridictions financières dispose que le Premier ministre peut demander à la Cour la réalisation de toute enquête relative à l’exécution des lois de finances et à l’application des lois de financement de la sécurité sociale, ainsi que toute enquête sur la gestion des services ou organismes relevant de sa compétence ou de celle des CRTC. La Cour a ainsi réalisé quatre enquêtes au titre de cet article, la dernière consacrée au dispositif des certificats d’économies d’énergie remise le 16 octobre 2013 – qui a fait en 2015 l’objet d’un contrôle de suivi (en 2016 comme en 2015, le Gouvernement n’a en revanche pas demandé d’enquête à la Cour).
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 #### I - Les rapports sur les finances publiques
 
@@ -1511,7 +1475,6 @@ La Cour apporte donc son concours au Parlement tout au long de la procédure d�
 De son côté, en application de la loi organique du 17 décembre 2012 relative à la programmation et à la gouvernance des finances publiques, le Haut Conseil des finances publiques, organisme indépendant placé auprès de la Cour des comptes, rend des avis sur les prévisions économiques et sur les soldes structurels, c’est-à-dire corrigés de l’effet des fluctuations de la conjoncture, de l’ensemble des administrations publiques qui sont associés aux projets de loi de règlement, de programmation des finances publiques, de finances et de financement de la sécurité sociale.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 <!-- tableau id=p084-t266 pages=84 -->
 - **Titre** : Tableau n° 14 : calendrier des rapports sur les finances publiques
@@ -1564,7 +1527,6 @@ En 2016, 17 rapports réalisés à la demande du Parlement ont été publiés.
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 <!-- tableau id=p086-t210 pages=86 -->
 - **Titre** : Tableau n° 16 : enquêtes réalisées à la demande des commissions des affaires sociales publiées en 2016
@@ -1617,7 +1579,6 @@ Les rapports issus de demandes du Parlement sont systématiquement présentés d
 À titre d’exemple, le Premier président de la Cour a été auditionné par la commission des lois de l’Assemblée nationale le 1er juin 2016 sur l’exécution des crédits du budget 2015 des missions Justice et Sécurités. Le président de la 4ème chambre a été entendu par le Sénat le 20 octobre 2016 au sujet du rapport relatif à l’enseignement français à l’étranger. Le 28 septembre 2016, le président de la 6ème chambre a présenté à la commission des affaires sociales de l’Assemblée nationale le rapport annuel sur l’application des lois de financement de la sécurité sociale, et notamment les éléments de comparaison entre les systèmes allemand et français de protection sociale. Enfin, la commission des affaires sociales du Sénat a entendu le président de la 5ème chambre sur les politiques publiques d’hébergement d’urgence. De manière générale, les commissions parlementaires permanentes, les commissions d’enquête et les rapporteurs des différents projets et propositions de loi auditionnent très régulièrement des magistrats de la Cour, dans le cadre des travaux qu’ils ont pu mener.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 La collaboration entre la Cour et le Parlement s’est fortement intensifiée ces dernières années, notamment en application des dispositions de la LOLF et dans le prolongement de la révision constitutionnelle de 2008.
 
@@ -1640,7 +1601,6 @@ Pour exprimer son opinion, la Cour se fonde sur son jugement professionnel et se
 [^59]: 59 Recueil des normes professionnelles, § V.3. « La Cour des comptes applique les dispositions des normes ISA et de la norme ISQC 1 dans la mesure de leur compatibilité avec la nature particulière de ses missions de certification ainsi qu’avec les dispositions du code des juridictions financières. ». Cf. également encadré, première partie, chapitre II.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 Au-delà, la Cour s’attache par ses observations et recommandations à accompagner l’amélioration permanente de la fiabilité et de la sincérité des comptes qu’elle a pour mission de certifier.
 
@@ -1679,7 +1639,6 @@ Ainsi, l’État publie désormais chaque année un bilan, un compte de résulta
 Ces états financiers retracent les opérations des services, établissements ou institutions de l’État non dotés de la personnalité juridique. Ce périmètre comprend les pouvoirs publics au sens de la Constitution (principalement les assemblées parlementaires, la présidence de la République et le Conseil constitutionnel), les administrations centrales et déconcentrées de l’État, mais aussi les budgets annexes, les comptes de commerce et tous les fonds qui n’ont pas la personnalité juridique mais sur lesquels l’État détient des droits.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 Fin 2015, cet ensemble représentait :
 
@@ -1736,7 +1695,6 @@ Pour accroître l’utilisation de la comptabilité générale, il convient de d
 Surtout, la Cour invite l’administration à définir rapidement une stratégie pluriannuelle de développement de la comptabilité générale de l’État et à présenter chaque année au Parlement les résultats de sa mise en œuvre.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 ###### B - Les résultats depuis 2006
 
@@ -1769,7 +1727,6 @@ En application des dispositions de l’article LO. 132-2-1 du code des juridicti
 - les comptes combinés de chacune des quatre branches du régime général (maladie, accidents du travail et maladies professionnelles (AT-MP), famille et vieillesse) et de l’activité de recouvrement ;
 
 <!-- p. 96 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 - les comptes annuels des quatre établissements publics nationaux têtes de réseaux des branches et de l’activité de recouvrement précitées.
 
@@ -1804,7 +1761,6 @@ Comme en 2014, la Cour a certifié avec réserves les états financiers de la to
 Source : Cour des comptes
 
 <!-- p. 98 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 Malgré les progrès relevés en 2015, la Cour a maintenu le même nombre de réserves qu’en 2014 (soit 33 réserves) sur les comptes des quatre branches et de l’activité de recouvrement. En effet, l’approfondissement des travaux d’audit a conduit à renforcer certains constats et à en formuler de nouveaux pouvant avoir des incidences significatives, sans que cela soit le signe d’une détérioration générale de la qualité des comptes.
 
@@ -1835,7 +1791,6 @@ Deux documents ont conclu l’audit des comptes de 2015 :
 [^62]: 62 Sur la base de l’article 47-2 de la Constitution, de l’ordonnance du 17 novembre 1958 relative au fonctionnement des assemblées parlementaires, de l’article 58-5° de la LOLF et du règlement de l’Assemblée nationale et de celui du Sénat.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 - le président de la quatrième chambre de la Cour a par ailleurs transmis au secrétaire général de la Questure de chacune des assemblées une synthèse, de nature plus technique, formulant un certain nombre de recommandations (18 pour l’Assemblée nationale, 34 pour le Sénat) relatives aux comptes ou au contrôle interne. La Cour a notamment confirmé la nécessité de poursuivre le travail engagé de formalisation des procédures de contrôle interne. Pour l’une et l’autre assemblées, un nombre significatif de recommandations ont été levées en 2016, compte tenu des progrès réalisés et d’autres, nouvelles, ont été formulées concernant des domaines où la Cour n’avait pas encore effectué de diligences.
 
@@ -1878,7 +1833,6 @@ Après une période d’expérimentation avec des évaluations demandées par l�
 [^63]: 63 Les normes professionnelles des juridictions financières sont présentées en première partie, chapitre I.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 COUR DES COMPTES -->
 
 #### I - La Cour, acteur institutionnel de l’évaluation
 
@@ -1915,7 +1869,6 @@ L’évaluation des politiques publiques permet de comparer l’impact des instr
 [^65]: 65 Efficacité (efficience) : rapport entre les résultats obtenus et les objectifs affichés (les moyens mobilisés).
 
 <!-- p. 106 -->
-<!-- entete-page: 106 COUR DES COMPTES -->
 
 L’évaluation d’une politique publique par la Cour des comptes a pour objet d’en apprécier les résultats et les impacts ainsi que les liens de causalité les expliquant. L’appréciation porte sur la cohérence, l’efficience, la pertinence et l’utilité66 de la politique publique. L’évaluation est conduite de manière indépendante, objective et documentée ; elle associe les principales parties prenantes67.
 
@@ -1938,7 +1891,6 @@ L’approche précédente exige, quand elle est praticable, l’accès à de gra
 Comme nombre de praticiens de l’évaluation, la Cour utilise principalement l’approche qualitative pour estimer et comprendre les relations de causalité entre les actions d’une politique et les effets pour ses bénéficiaires. Cette approche, héritée des sciences sociales, ne repose pas autant sur les méthodes statistiques que la précédente mais fait appel à une forte implication des parties prenantes. De ce seul point de vue, les évaluations se différencient nettement de la méthodologie des contrôles et enquêtes habituelles de la Cour.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 COUR DES COMPTES -->
 
 Les besoins sur les bases de données et les outils statistiques ou de
 
@@ -1969,7 +1921,6 @@ La présence du comité d’accompagnement ne dispense pas de la procédure cont
 Les rapports réalisés à l’initiative de la Cour des comptes sont ensuite examinés par le comité du rapport public et des programmes avant d’être arrêtés par la chambre du conseil en formation ordinaire ou plénière, puis publiés.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 COUR DES COMPTES -->
 
 Les rapports d’évaluation réalisés à la demande du Parlement sont examinés par le comité du rapport public et des programmes avant d’être communiqués à l’assemblée à l’origine de la demande.
 
@@ -2017,14 +1968,12 @@ Le tableau suivant indique les différentes demandes du CEC de l’Assemblée na
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 COUR DES COMPTES -->
 
 <!-- p. 111 -->
 
 [^70]: 70 En application de la décision du Conseil constitutionnel n° 2001-448 DC du 25 juillet 2001. 71 Celles engagées à partir de 2015 sont les premières à suivre intégralement les normes professionnelles propres aux évaluations des politiques publiques.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 COUR DES COMPTES -->
 
 Source : Cour des comptes
 
@@ -2059,7 +2008,6 @@ C’est pourquoi la Cour estime qu’il est nécessaire de mobiliser les acteurs
 [^72]: 72 Cour des comptes, Rapport public thématique : Rapport d’évaluation sur les politiques de lutte contre les consommations nocives d’alcool. La Documentation française, juin 2016, 262 p., disponible sur www.ccomptes.fr
 
 <!-- p. 114 -->
-<!-- entete-page: 114 COUR DES COMPTES -->
 
 La liste des évaluations achevées ou en cours est indiquée ci-dessous.
 
@@ -2119,7 +2067,6 @@ Le Premier président de la Cour des comptes est le commissaire aux comptes de c
 Les missions confiées à la Cour des comptes consistent à effectuer des audits financiers et des audits de gestion. Les audits financiers ont pour objet de permettre au Premier président de formuler une opinion sur la conformité des comptes annuels de chaque organisation au référentiel comptable applicable (l’équivalent de la certification des comptes de l’État ou du régime général de la sécurité sociale). Cette opinion est accompagnée, si nécessaire, d’observations sur le contrôle interne de l’organisation. Parallèlement, les équipes de contrôle se livrent à l’examen de la gestion de ces organisations et réalisent à ce titre des audits de performance et de régularité sur tout sujet concernant leur administration. Les résultats des vérifications sont présentés chaque année par le Premier président devant les organes délibérants des institutions contrôlées.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 COUR DES COMPTES -->
 
 Pour l’exercice de ces missions, la Cour applique les normes internationales d’audit (ISSAI) établies par l’Organisation internationale des institutions supérieures de contrôle des finances publiques (INTOSAI).
 
@@ -2162,7 +2109,6 @@ Consciente des nouveaux enjeux liés à la normalisation professionnelle, la Cou
 - participé activement à l’organisation du séminaire de formation de l’association des institutions supérieures de contrôle ayant en commun l’usage du français (AISCCUF) qui s’est tenu du 31 mai au 3 juin à Rabat. Ce séminaire, réalisé en partenariat avec la Cour des comptes du Maroc et le Programme des Nations unis pour le Développement, portait sur la transposition des directives relatives aux finances publiques des zones de l’Union économique et monétaire de l’Ouest Africain et la Communauté économique et monétaire de l’Afrique centrale.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 COUR DES COMPTES -->
 
 En 2017, la Cour continuera de s’impliquer dans ces initiatives et poursuivra son investissement dans de nombreux autres domaines qu’elle suit depuis plusieurs années, comme les travaux normatifs comptables européennes (EPSAS) ou le dispositif mondial de normalisation en cours de refonte au sein du Comité des normes professionnelles de l’INTOSAI.
 
@@ -2211,7 +2157,6 @@ L’examen par la Cour des suites données à ses interventions repose sur l’o
 Cour, en fixant dans l’article L. 143-10-1, introduit dans le code des juridictions financières par la loi de finances rectificative du 29 juillet 2011, des obligations à la charge des destinataires des observations et de la Cour elle-même :
 
 <!-- p. 124 -->
-<!-- entete-page: 124 COUR DES COMPTES -->
 
 - les destinataires des observations définitives de la Cour rendues publiques sont tenus de lui fournir des comptes rendus des suites qu’ils leur ont données ;
 
@@ -2248,7 +2193,6 @@ Ainsi, le suivi 2016 des recommandations a porté sur 1 623 recommandations74.
 [^74]: 74 Suivi des recommandations formulées par les 7 chambres de la Cour et de la formation inter-juridictions relative aux finances publiques locales.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 COUR DES COMPTES -->
 
 #### I - L’évolution de l’indicateur de suivi
 
@@ -2301,7 +2245,6 @@ Six cotations permettent de refléter le plus étroitement possible la réalité
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 COUR DES COMPTES -->
 
 Parmi les 1 168 recommandations totalement mises en œuvre ou dont la mise en œuvre est en cours ou incomplète et les 118 recommandations que les ministères ou les établissements ont refusé de mettre en œuvre, quelques exemples ayant une portée symbolique forte ou ayant donné lieu à des débats dans l’opinion publique sont cités ci-après.
 
@@ -2340,7 +2283,6 @@ a) Les achats de maintenance et le maintien en condition opérationnelle (MCO) d
 [^75]: 75 Cour des comptes, Rapport public thématique : Le maintien en condition opérationnelle des matériels militaires : des efforts à poursuivre. La Documentation française, septembre 2014, 110 p., disponible sur www.ccomptes.fr
 
 <!-- p. 130 -->
-<!-- entete-page: 130 COUR DES COMPTES -->
 
 Ainsi, sur un sujet sensible, le ministère de la défense a réagi dans un délai assez bref et engagé des réformes significatives.
 
@@ -2377,7 +2319,6 @@ Ainsi, la recommandation appelant à définir rapidement par décret les modalit
 [^78]: 78 Les autres recommandations formulées dans ce rapport ont toutes reçu un début de mise en œuvre. 79 Cour des comptes, Rapport public annuel 2014, Tome II. La gestion des déchets ménagers : des progrès inégaux au regard des enjeux environnementaux, p. 103-149. La documentation française, février 2014, 428 p., disponible sur www.ccomptes.fr
 
 <!-- p. 132 -->
-<!-- entete-page: 132 COUR DES COMPTES -->
 
 La Cour recommandait également d’encourager les collectivités à mettre en place une part incitative dans le financement du service public de gestion des déchets ménagers. La loi de finances rectificative de 2015 a introduit cette possibilité sur une partie du territoire avant généralisation. Cette mise en œuvre devra toutefois être confortée par l’action coordonnée des collectivités territoriales concernées.
 
@@ -2408,7 +2349,6 @@ Dans son rapport public thématique de 201481 La santé dans les outre-mer : une
 [^81]: 81 Cour des comptes, Rapport public thématique : la santé dans les outre-mer, une responsabilité de la République. La Documentation française, juin 2014, 287 p., disponible sur www.ccomptes.fr
 
 <!-- p. 134 -->
-<!-- entete-page: 134 COUR DES COMPTES -->
 
 Les recommandations de ce rapport, puis les propositions formulées par la délégation aux outre-mer de l'Assemblée nationale dans le cadre du débat autour de la loi de modernisation de notre système de santé du 26 janvier 2016, ont suscité l’élaboration d’une stratégie de santé pour les outre-mer, présentée par les ministres de la santé et des outre-mer en mai 2016, dont la conception traduit des progrès par rapport au plan de 2009.
 
@@ -2443,7 +2383,6 @@ Ceci constitue un degré très satisfaisant de mise en œuvre84.
 [^83]: 83 Cour des comptes, Rapport particulier sur l’activité, la gestion et les comptes de la Cité de l’architecture et du patrimoine, avril 2015, 142 p., disponible sur www.ccomptes.fr 84 Sans être totalement mises en œuvre, dix recommandations ont par ailleurs fait l’objet d’avancées. Parmi les plus importantes figurent : l’adoption d’un plan de retour à l'équilibre financier comprenant un ensemble de mesures d'économies (515 000 € d’économies estimées en 2016 dont il conviendra de vérifier l’effectivité) ainsi que le renforcement du rôle d'orientation et de contrôle du conseil d'administration
 
 <!-- p. 136 -->
-<!-- entete-page: 136 COUR DES COMPTES -->
 
 c) Les délégations régionales de l’Office national d’information sur
 
@@ -2486,7 +2425,6 @@ L’ensemble des recommandations formulées en 2015 sur le groupe « Électricit
 [^87]: 87 Cour des comptes, Référé, Le financement des établissements d’hébergement des personnes âgées dépendantes (Éhpad) et des adultes handicapés, novembre 2014, 7 p., disponible sur www.ccomptes.fr 88 Cour des comptes, Rapport particulier, La gestion du groupe Électricité de Strasbourg, exercices 2007 à 2012, octobre 2014, 52 p., disponible sur www.ccomptes.fr
 
 <!-- p. 138 -->
-<!-- entete-page: 138 COUR DES COMPTES -->
 
 ###### B - Des exemples de recommandations partiellement mises en œuvre
 
@@ -2527,7 +2465,6 @@ Ces efforts (nouvelle logique d’organisation, régie rationalisée optimisée,
 [^90]: 90 Le logiciel « Source Solde » devrait remplacer l’application « Louvois » à partir de la fin de l’année 2017. 91 Cour des comptes, Référé, La fonction restauration dans les armées, septembre 2015, 4 p., disponible sur www.ccomptes.fr
 
 <!-- p. 140 -->
-<!-- entete-page: 140 COUR DES COMPTES -->
 
 c) Les restructurations militaires
 
@@ -2560,7 +2497,6 @@ LE SUIVI DES RECOMMANDATIONS 141
 16 décembre 2015 rapprochant les législations des États membres sur les marques et le règlement (UE) 2015/2424 du Parlement européen et du Conseil du 16 décembre 2015 modifiant le règlement (CE) 207/2009 du Conseil sur la marque communautaire ont été publiés au Journal officiel de l’Union européenne en décembre 2015. Afin de compléter le dispositif, la directive, applicable aux marchandises suspectées de porter atteinte à une marque nationale, doit être transposée avant le 15 janvier 2019 en droit interne afin d’être mise en œuvre.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 COUR DES COMPTES -->
 
 e) La gestion des amendes
 
@@ -2595,7 +2531,6 @@ La Cour observe une réelle volonté de l’Imprimerie nationale et des services
 [^97]: 97 Cour des comptes, Rapport particulier sur rapport sur les comptes et la gestion de l’Imprimerie nationale pour les exercices 2009 à 2014, juillet 2015, 84 p., disponible sur www.ccomptes.fr
 
 <!-- p. 144 -->
-<!-- entete-page: 144 COUR DES COMPTES -->
 
 Ces recommandations en cours de mise en œuvre sont relatives au comité des offres, au renforcement du contrôle interne, au suivi de la rentabilité de chaque activité concurrentielle, au chantier de la réduction des coûts et de celle des prix des produits sous monopole et enfin à l’examen approfondi des tâches d’impression encore assurées par les administrations publiques. L’ensemble de ces chantiers de réformes attendues est lancé et une application progressive dans le temps est programmée.
 
@@ -2632,7 +2567,6 @@ Dans l’insertion au rapport public annuel de 2015 consacrée aux agences de l�
 [^100]: 100 Cour des comptes, Rapport public annuel 2016, Tome I. La lutte contre la fraude dans les transports urbains en Île-de-France : un échec collectif, p. 537-577. La Documentation française, disponible sur www.ccomptes.fr 101 Cour des comptes, Rapport public annuel 2015, Tome I. Les agences de l’eau et la politique de l’eau : une cohérence à retrouver, p. 69-164. La documentation française, février 2015, 571 p., disponible sur www.ccomptes.fr
 
 <!-- p. 146 -->
-<!-- entete-page: 146 COUR DES COMPTES -->
 
 ###### 3 - Des recommandations dont la mise en œuvre est incomplète
 
@@ -2667,7 +2601,6 @@ Constatant que ses recommandations avaient été incomplètement mises en œuvre
 [^103]: 103 Cour des comptes, Communication à la commission des affaires sociales de l’Assemblée nationale sur les évolutions récentes de l’hospitalisation à domicile, janvier 2016, 73 p., disponible sur www.ccomptes.fr 104 Regrouper les structures de petite taille, simplifier le régime d’autorisation, faciliter les coopérations avec les structures médico-sociales et expérimenter de nouveaux modes de financement afin d’inciter à l’HAD à la sortie d’une hospitalisation conventionnelle ou pour l’éviter.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 COUR DES COMPTES -->
 
 c) L’enseignement supérieur agricole public
 
@@ -2710,7 +2643,6 @@ Le rapport public thématique sur le coût du lycée107 comportait dix recommand
 [^107]: 107 Cour des comptes, Rapport public thématique : Le coût du Lycée. La Documentation française, septembre 2015, 133 p., disponible sur www.ccomptes.fr
 
 <!-- p. 150 -->
-<!-- entete-page: 150 COUR DES COMPTES -->
 
 Aucune de ces recommandations n’a fait l’objet d’un début de mise en œuvre. Certaines d’entre elles sont très structurelles, et leur mise en œuvre est sans doute difficile du fait de leurs impacts très forts : la réduction du temps d’instruction pour les élèves, de la dispersion de l’offre de formation et de la complexité du baccalauréat, la révision de la densité du réseau des établissements en particulier entrent dans cette catégorie. Mais la mise en œuvre effective de ces recommandations pourrait autoriser à terme des redéploiements très significatifs de crédits à l’intérieur du système éducatif, par exemple au bénéfice du premier degré ou de la gestion des enseignants.
 
@@ -2741,7 +2673,6 @@ Ces considérations demeurent toutefois très générales et le ministère ne d�
 [^109]: 109 Cour des comptes, Communication aux commissions des finances et des affaires sociales du Sénat sur l’Association nationale pour la formation professionnelle des adultes (AFPA), décembre 2013, 155 p., disponible sur www.ccomptes.fr
 
 <!-- p. 152 -->
-<!-- entete-page: 152 COUR DES COMPTES -->
 
 d) Les soutiens à la filière forêt-bois
 
@@ -2778,7 +2709,6 @@ Limité à l’origine à la « famille nucléaire », le système a été éten
 [^112]: 112 Cour des comptes, Rapport public thématique : Simplifier la collecte des prélèvements versés par les entreprises. La Documentation française, juillet 2016, 273 p., disponible sur www.ccomptes.fr 113 Cour des comptes, Rapport public annuel 2014, Tome II. Les facilités de circulation de la SNCF : une rationalisation à peine entamée, p. 325-345. La Documentation française, février 2014, 428 p., disponible sur www.ccomptes.fr
 
 <!-- p. 154 -->
-<!-- entete-page: 154 COUR DES COMPTES -->
 
 Pour remédier à cette situation coûteuse, la Cour formulait quatre recommandations relatives aux modalités d’attribution, à l’application des dispositions relatives aux contributions sociales et au régime fiscal des avantages en nature et à l’élaboration d’une annexe comptable portant estimation du coût et du manque à gagner liés à ces facilités de circulation.
 
@@ -2819,7 +2749,6 @@ Or, la Douane apparaît réticente à mener à bon rythme le resserrement des br
 [^115]: 115 Cour des comptes, Rapport public annuel 2014, Tome I-2. Les missions fiscales de la Douane : un rôle et une organisation à repenser, p. 11 à 46. La Documentation française, février 2014, 417 p., disponible sur www.ccomptes.fr 116 Cour des comptes, Communication au comité d’évaluation et de contrôle des politiques publiques de l’Assemblée nationale sur l’action de la douane dans la lutte contre les fraudes et trafics, février 2015, 141 p., disponible sur www.ccomptes.fr
 
 <!-- p. 156 -->
-<!-- entete-page: 156 COUR DES COMPTES -->
 
 Dans les domaines de la fraude fiscale internationale et de l’action de la Douane contre les trafics, les dispositifs de concertation entre la direction générale des finances publiques (DGFiP) et la direction générale des douanes et droits indirects (DGDDI) se sont effectivement développés, mais la création d’une structure nouvelle est exclue.
 
@@ -2852,7 +2781,6 @@ La durée effective du temps de travail des BIATSS s’établit au mieux à 1 55
 Alors que tous les contrôles récents de la Cour identifient cette anomalie, le ministère se contente de faire référence à la circulaire en ignorant le problème de la comptabilisation des jours fériés.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 COUR DES COMPTES -->
 
 c) Les compléments de rémunérations des fonctionnaires d’État outre-mer
 
@@ -2889,7 +2817,6 @@ Enfin, le directeur général rappelle les stipulations figurant dans la convent
 [^120]: 120 Cour des comptes, Rapport public thématique : Pôle emploi à l’épreuve du chômage de masse. La Documentation française, juillet 2015, 176 p., disponible sur www.ccomptes.fr 121 Certaines sont en cours de mise en œuvre (comme par exemple le développement de la complémentarité des canaux d’accès à Pôle emploi) ou mises en œuvre de manière incomplète notamment pour les recommandations tenant à la meilleure connaissance du marché du travail et des entreprises dans le recrutement et la formation des conseillers.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 COUR DES COMPTES -->
 
 f) La rémunération sur objectifs de santé publique
 
@@ -2926,7 +2853,6 @@ Dans son rapport consacré aux finances publiques locales de 2014124, la Cour a 
 [^123]: 123 Cour des comptes, Rapport public annuel 2016, Tome I. L’Institut français du cheval et de l’équitation : une réforme mal conduite, une extinction à programmer, p. 581-634. La Documentation française, février 2016, 696 p., disponible sur www.ccomptes.fr 124 Cour des comptes, Rapport public thématique : les finances publiques locales. La Documentation française, octobre 2014, 402 p., disponible sur www.ccomptes.fr
 
 <!-- p. 162 -->
-<!-- entete-page: 162 COUR DES COMPTES -->
 
 Cette recommandation fait l’objet d’un refus de mise en œuvre au motif que la contribution des collectivités est le résultat d’un consensus au sein du Comité des finances locales et que le Gouvernement ne souhaite pas « ouvrir à nouveau le débat ».
 
@@ -2963,7 +2889,6 @@ La structure et la tarification des séances de dialyse des patients atteints d�
 [^125]: 125 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2013, chapitre VIII, La chirurgie ambulatoire, p. 229-252, La Documentation française, septembre 2013, disponible sur www.ccomptes.fr 126 Hospitalisation d’une durée de 12 heures, sans hébergement de nuit, qui se distingue ainsi de la chirurgie conventionnelle comportant une ou plusieurs nuitées.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 COUR DES COMPTES -->
 
 Dans le cadre du plan ONDAM 2015-2017, ont été programmées 75 M€ d’économies sur les tarifs des séances de dialyse, réparties à parts égales sur trois ans. Les baisses de tarifs sont mises en œuvre par la voie des arrêtés annuels fixant les tarifs des actes effectués par les différentes catégories d’établissements de santé. Elles sont plus fortes pour les dialyses en centre lourd que pour les autres modes de dialyse, moins onéreux.
 
@@ -2990,7 +2915,6 @@ En matière de dépenses d’analyses biologiques (3,4 Md€ de dépenses d’as
 [^129]: 129 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2014, chapitre X, Les dispositifs médicaux : une dépense non maîtrisée, des coûts élevés, p. 291-318. La Documentation française, septembre 2014, disponible sur www.ccomptes.fr 130 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2013, chapitre XIII, Les dépenses de biologie médicale, p. 365-392. La Documentation française, septembre 2013, disponible sur www.ccomptes.fr
 
 <!-- p. 166 -->
-<!-- entete-page: 166 COUR DES COMPTES -->
 
 c) Les dépenses en établissement et en ville
 
@@ -3029,7 +2953,6 @@ Le ministère, s’agissant de l’insertion au RPA de 2016 relative aux trésor
 [^132]: 132 Cour des comptes, Référé, Les services économiques à l'étranger des ministères économiques et financiers, septembre 2014, 6 p., disponible sur www.ccomptes.fr 133 Cour des comptes, Rapport public annuel 2015, Tome I. Les trésoreries auprès des ambassades de France : une survivance injustifiée, p. 9-34. La Documentation française, février 2015, 455 p., disponible sur www.ccomptes.fr
 
 <!-- p. 168 -->
-<!-- entete-page: 168 COUR DES COMPTES -->
 
 Par ailleurs, la Cour avait recommandé au ministère de la défense de mettre en œuvre des diligences en vue de la récupération des sommes indument versées du fait des dysfonctionnements du calculateur de la solde des militaires « Louvois » (cf. B-1-a). Le ministère a accentué ses efforts dans ce domaine et a indiqué, fin 2016, avoir constaté un progrès sensible avec une augmentation de 8 % du montant des indus recouvrés, qui s’élèvent à environ 254 M€ mi-2016 : une telle amélioration du recouvrement, accompagnant la clarification des règles de prescription des créances d’indus évoquée supra, est porteuse d’économies en ce qu’elle contribue à améliorer la trésorerie de l’État et à éviter des pertes futures sur créances devenues irrécouvrables.
 
@@ -3058,7 +2981,6 @@ Pour répondre à la demande de rationalisation que la Cour formulait dans un ra
 [^135]: 135 Cour des comptes, Rapport particulier, le Bureau de recherches géologiques et minières (BRGM), exercices 2009 à 2012, octobre 2014, 121 p., disponible sur www.ccomptes.fr 136 Cour des comptes, Communication à la Commission des Finances de l’Assemblée nationale sur Le défenseur de droit : missions et gestion, octobre 2014, 74 p., disponible sur www.ccomptes.fr 137 Cour des comptes, Rapport particulier sur les comptes et la gestion d’Ubifrance devenu Business France, novembre 2015, 71 p., disponible sur www.ccomptes.fr
 
 <!-- p. 170 -->
-<!-- entete-page: 170 COUR DES COMPTES -->
 
 1er septembre 2015 au 30 juin 2016, cet instrument de couverture a permis de générer une économie de près de 271 000 €. Même si le gain est limité et le risque peu significatif, l’application de cette recommandation a permis d’assurer une couverture au moins à un horizon d’un an, pour éviter des à-coups dans l’exécution du budget.
 
@@ -3081,7 +3003,6 @@ Si ces niveaux d’économies paraissent difficiles à atteindre d’ici à 2017
 [^140]: 140 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2011, chapitre XIII, La productivité dans les organismes de sécurité sociale du régime général, p. 375-404. La Documentation française, septembre 2011, disponible sur www.ccomptes.fr 141 Incluant par conséquent, outre ceux de sécurité sociale, les organismes gestionnaires des retraites complémentaires des salariés (AGIRC-ARRCO) et Pôle Emploi. 142 Cour des comptes, Rapport public annuel 2016, tome II, 3ème partie, chapitre I, Le suivi des recommandations, Les frais de gestion des retraites complémentaires des salariés, p. 155. La Documentation française, février 2016, 639 p., disponible sur www.ccomptes.fr
 
 <!-- p. 172 -->
-<!-- entete-page: 172 COUR DES COMPTES -->
 
 Dans son rapport sur la sécurité sociale de 2015143, la Cour a, à cet égard, souligné le facteur clé que constitue l’évolution de l’organisation des activités pour permettre la réalisation d’économies sans dégrader la qualité du service rendu aux usagers, ni la maîtrise des risques financiers, elle-même perfectible, propres aux activités d’attribution de prestations et de collecte des prélèvements sociaux. À ce titre, elle a recommandé d’approfondir la réorganisation des réseaux d’organismes du régime général, en continuant à réduire le nombre d’organismes, en regroupant les activités de production sur un nombre plus réduit de sites et en remédiant aux disparités de coûts de gestion entre les caisses d’une même branche.
 
@@ -3132,7 +3053,6 @@ La décision de l’État d’associer, par la voie de l’externalisation, un a
 - être en mesure de faire face à l’augmentation du volume global des demandes et d’absorber les pics saisonniers, tout en garantissant un niveau de qualité dans leur traitement ;
 
 <!-- p. 178 -->
-<!-- entete-page: 178 COUR DES COMPTES -->
 
 - assurer une meilleure présence géographique, afin d’améliorer l’offre dans des pays étendus (Chine, Inde, Nigéria) ou de couvrir des zones comportant des risques au plan de la sécurité ;
 
@@ -3175,7 +3095,6 @@ Entre 2010 et 2015, le nombre de demandes de visa traitées par les services dip
 [^152]: 152 Règlement (CE) n° 810/2009 du Parlement européen et du Conseil du 13 juillet 2009, établissant un code communautaire des visas. 153 Allemagne, Autriche, Belgique, Danemark, Espagne, Estonie, Finlande, France, Grèce, Hongrie, Islande, Italie, Lettonie, Liechtenstein, Lituanie, Luxembourg, Malte, Norvège, Pays-Bas, Pologne, Portugal, République tchèque, Slovaquie, Slovénie, Suède, Suisse.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 COUR DES COMPTES -->
 
 ###### Carte n° 1 : évolution du nombre de visas accordés
 
@@ -3208,7 +3127,6 @@ Si les critères de recours à l’externalisation n’ont pas été définis de
 [^155]: 155 Pratique dite du « visa shopping ».
 
 <!-- p. 182 -->
-<!-- entete-page: 182 COUR DES COMPTES -->
 
 ###### B - Une solution économe pour les finances publiques
 
@@ -3251,7 +3169,6 @@ Le code communautaire des visas autorise la collecte de ces données par « le p
 Début 2015, 35 centres externalisés étaient équipés des systèmes de recueil « BIONET » et 161 stations étaient déployées. Avec l’introduction de la biométrie en Chine, en Inde et en Russie, environ 300 stations sont désormais en place.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 COUR DES COMPTES -->
 
 En complément des coûts de développement, les frais de maintenance se sont élevés à un montant total de 8,1 M€ jusqu’en 2014. Depuis, la charge de la maintenance a été transférée aux prestataires. En contrepartie, les opérateurs ont obtenu d’allonger la durée de leur agrément et de revaloriser leurs frais de service. Tout en restant en deçà du plafond fixé par le droit communautaire, ces frais sont supérieurs pour la France à ceux pratiqués pour les autres pays Schengen : à Alger, ils sont de 27,50 €, contre 24 € pour les autres États membres. En Chine, ils s’élèvent à 29 €, contre 26 €.
 
@@ -3290,7 +3207,6 @@ Toutefois, alors que l’externalisation aurait dû conduire à une réorganisat
 [^157]: 157 Dont 520 agents de droit local.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 COUR DES COMPTES -->
 
 ###### 2 - Près de 1 200 agents locaux mobilisés par les prestataires privés
 
@@ -3331,7 +3247,6 @@ L’externalisation a ainsi permis, dans une certaine mesure, de compléter la c
 [^159]: 159 L’application RMV2 devrait être remplacée par un « back-office » rénové, déployé en 2017 et en 2018.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 COUR DES COMPTES -->
 
 ###### B - Une exigence de vigilance qui demeure
 
@@ -3366,7 +3281,6 @@ Si la convention-type de mandat, en cours de préparation, est de nature à comb
 [^160]: 160 CE, 29 juin 2012, Société PRO 2C-consulat général de Tunisie. 161 Loi du 20 décembre 2014 relative à la simplification de la vie des entreprises et portant diverses dispositions de simplification et de clarification du droit et des procédures administratives. 162 Article 40 III de la loi du 20 décembre 2014 relative à la simplification de la vie des entreprises : « Les conditions d’application du présent III sont définies par décret ».
 
 <!-- p. 190 -->
-<!-- entete-page: 190 COUR DES COMPTES -->
 
 ###### 3 - Des risques divers en matière de sécurité
 
@@ -3403,7 +3317,6 @@ L’administration centrale effectue des missions d’audit mais celles-ci sont 
 [^163]: 163 Cf. décrets du 31 mai 2007 et du 13 novembre 2008, qui précisent les attributions en matière de visas des deux administrations.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 COUR DES COMPTES -->
 
 Le contrôle quotidien des centres externalisés est exercé par principe par les consulats. Une fiche de procédure détaillée offre un cadre de référence précis, connu des consulats, pour la conduite des contrôles auprès des prestataires, à la fois sur la biométrie et le parcours général du demandeur. Pour autant, ces contrôles ne sont pas systématiquement menés : le binôme de contrôle, associant le chef du service des visas et le chef de chancellerie du consulat, est rarement constitué ; les contrôles et les visites inopinées sur place ont une fréquence très variable selon les consulats, et le procès-verbal correspondant n’est en réalité jamais rédigé. Les consulats vérifient rarement que la distinction entre les services de base et les services additionnels rémunérés spécifiquement est bien affichée et bien comprise des demandeurs et que ces prestations supplémentaires n’affectent en aucun cas la prise de rendez-vous ou la constitution des dossiers.
 
@@ -3436,7 +3349,6 @@ L’externalisation de la procédure de traitement des demandes de visa adressé
 [^164]: 164 Sur la problématique générale en la matière, voir Cour des comptes, Communication au comité d’évaluation et de contrôle des politiques publiques de l’Assemblée nationale : Relations aux usagers et modernisation de l’État, Vers une généralisation des services publics numériques, janvier 2016, 129 p., disponible sur www.ccomptes.fr.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 COUR DES COMPTES -->
 
 Dix ans après les premières initiatives, l’externalisation s’est généralisée et a su répondre aux principales attentes qui avaient motivé sa mise en œuvre. Elle s’est professionnalisée, sur la base d’un nouveau mode de relation entre le service public consulaire et des sociétés privées et dans le cadre d’un modèle économique à moindre coût pour l’État.
 
@@ -3465,7 +3377,6 @@ En conséquence, la Cour formule les recommandations suivantes :
 <!-- /tableau -->
 
 <!-- p. 196 -->
-<!-- entete-page: 196 COUR DES COMPTES -->
 
 ###### RÉPONSE DU MINISTRE DES AFFAIRES ÉTRANGÈRES ET DU DÉVELOPPEMENT INTERNATIONAL
 
@@ -3498,7 +3409,6 @@ Parallèlement à la signature des nouveaux contrats, il sera donc procédé ava
 La Cour évoque la base juridique fragile de ces conventions de mandat élaborées en l’absence du décret d’application pourtant prévu par l’article 40 de la loi du 20 décembre 2014. Dans l’attente de ce cadre réglementaire dont l’élaboration incombe aux services du ministère en charge du budget et des comptes publics, les services du MAEDI ont rédigé ces conventions de mandat afin de supprimer le risque de gestion de fait, conformément aux recommandations de la Cour qui a souligné l’urgence de cette régularisation. Le MAEDI souhaiterait être associé en temps et en heure à l’élaboration de ce cadre réglementaire.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 COUR DES COMPTES -->
 
 ###### 2. Le renforcement des contrôles effectifs des services de l’État sur les prestataires
 
@@ -3535,7 +3445,6 @@ Les prochaines évolutions technologiques en terme de dématérialisation notamm
 L’externalisation de la collecte des demandes de visas a permis aux services de l’État de se recentrer sur les tâches régaliennes permettant une professionnalisation accrue de l’ensemble des agents.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 COUR DES COMPTES -->
 
 ###### RÉPONSE COMMUNE DU MINISTRE DE L’ÉCONOMIE ET DES FINANCES ET DU SECRÉTAIRE D’ÉTAT CHARGÉ DU BUDGET
 
@@ -3572,7 +3481,6 @@ Mais il importe de préciser que :
 - l'externalisation a clairement permis d'améliorer l'accueil des demandeurs de visa et de faire face à l'importante augmentation des demandes de visas ; la forte hausse de la charge de travail (le volume des demandes a quasiment doublé entre 2010 et 2015) a pu être amortie par la légère augmentation des effectifs dans les services des visas, laquelle a été partiellement financée par les économies inhérentes à l'opération. Comme l'admet la Cour, l'externalisation représente un volume de 1 200 emplois d'agents, dispositif que, faute d'externalisation, l'Etat n'aurait pas été en capacité de déployer. De surcroît, les agents consulaires, libérés des tâches d'accueil du public, consacrent ainsi plus de temps à l'instruction des dossiers de demandes, assurant en contrepartie un meilleur contrôle aux fins de lutter contre les fraudes et l'immigration irrégulière ;
 
 <!-- p. 202 -->
-<!-- entete-page: 202 COUR DES COMPTES -->
 
 - contrairement à ce qu'écrit la Cour, l'État donne des instructions afin d'organiser les services consulaires comme les centres externalisés ; à l'aide de fonds européens, il contribue en outre régulièrement à leur modernisation.
 
@@ -3605,7 +3513,6 @@ Il convient en effet de rappeler que le contrat-type de prestations de services 
 Par ailleurs, il importe de préciser que les postes consulaires en leur qualité d'administration publique de l'État et au regard de la nature des contrats administratifs passés avec les prestataires, disposent de la possibilité légale de se faire délivrer les bulletins n° 2 du casier judiciaire des agents locaux recrutés par ces prestataires. Ils peuvent en conséquence s'opposer à toute erreur de recrutement, ou même après tout recrutement demander de faire remplacer un agent, ceci après avoir recueilli toute information sur la nature et le nombre de condamnations pénales éventuelles (de juridictions françaises ou étrangères) subies par tout candidat à un emploi offert par un prestataire.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 COUR DES COMPTES -->
 
 La protection des données des demandeurs est une priorité constante des services de l'État qui contrôlent en permanence le respect des cahiers des charges dont les clauses garantissent la sécurité des données. La Commission européenne, qui partage cette préoccupation, évalue d'ailleurs régulièrement les États membres de l'Union européenne sur les conditions d'application des mesures préconisées par le Code communautaire des visas. La France vient d'ailleurs, entre le 24 et le 28 octobre 2016, de faire l'objet d'une évaluation portant sur la " protection des données ", évaluation impliquant, outre la Commission Nationale de l'Informatique et des Libertés, deux directions du Ministère de l'intérieur : la Direction des libertés publiques et des affaires juridiques et la Direction générale des étrangers en France.
 
@@ -3636,7 +3543,6 @@ La Cour regrette aussi le caractère lacunaire du dispositif de contrôle des pr
 En réalité, l'examen attentif du nouveau dispositif contractuel mis en œuvre en 2016 s'avère plutôt rassurant quant au caractère effectif des moyens de l'État déployés dans les consulats au titre des modalités de contrôle des prestataires extérieurs. Quant au défaut d'exercice par certains postes consulaires de leurs prérogatives face à ces prestataires, nous pouvons à ce jour faire valoir que le cadre juridique contractuel adapté et nécessaire a été élaboré et que sa mise en place, initiée en 2016, se poursuivra courant 2017. Ce cadre juridique est constitué des contrats de prestation de service intermédiaires ou définitifs, des cahiers des charges et de leurs annexes, ainsi que des offres techniques et financières des titulaires ; il est au demeurant systématiquement visé dans l'un des premiers articles des contrats de prestations de service, conformément aux stipulations de l'article 1.3 du contrat-type de prestation de service.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 COUR DES COMPTES -->
 
 S'interrogeant sur les conséquences possibles des évolutions technologiques inhérentes à la dématérialisation, la Cour évoque l'impact du dispositif de dématérialisation du dispositif « France-Visas » sur le nombre et, à terme, sur le rôle des centres externalisés.
 
@@ -3679,7 +3585,6 @@ En octobre 2012, la Cour a publié un rapport public thématique sur « l’accu
 [^165]: 165 L’expression « gens du voyage » est une catégorie juridique du droit français, introduite par la circulaire du 20 octobre 1972 d’application de la loi du 3 janvier 1969 « sur l’exercice des activités économiques ambulantes et le régime applicable aux personnes circulant en France sans domicile ni résidence fixe », qui distinguait parmi celles-ci celles qui logeaient de façon permanente dans un « véhicule, une remorque ou tout autre abri mobile ». Cette notion a été reprise dans la loi du 31 mai 1990, puis a été précisée par la loi du 5 juillet 2000 qui désigne « les personnes dites gens du voyage et dont l'habitat traditionnel est constitué de résidences mobiles », afin de caractériser une catégorie de la population de nationalité en très grande majorité française, et déterminée, non par son origine ethnique, mais par son mode de vie spécifique. 166 Cour des comptes, Rapport public thématique : l’accueil et l’accompagnement des gens du voyage. La Documentation française, octobre 2012, 347 p., disponible sur www.ccomptes.fr
 
 <!-- p. 210 -->
-<!-- entete-page: 210 COUR DES COMPTES -->
 
 Une enquête de suivi de ce rapport a été réalisée par la Cour : elle prend acte de la prise en compte totale ou partielle de 22 de ces recommandations. Toutefois, elle observe également que l’amélioration des conditions de vie des gens du voyage est lente et inégale (I).
 
@@ -3718,7 +3623,6 @@ L’aide au logement temporaire – dite ALT 2 –, apportée par l’État et l
 [^167]: 167 Selon la direction de l’habitat, de l’urbanisme et des paysages (DHUP), « depuis cette date, le soutien financier de l’État a été maintenu à titre tout à fait exceptionnel pour l’aménagement d’aires d’accueil situées sur le territoire des communes ayant franchi le seuil des 5 000 habitants lors du dernier recensement de la population, à condition que leur établissement public de coopération intercommunale (EPCI) d’appartenance ait respecté toutes les obligations inscrites au schéma initial ». 168 Même si l’obligation « juridique » demeure néanmoins communale.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 COUR DES COMPTES -->
 
 Cette réforme mise en place à compter du 1er janvier 2015 subordonne en effet l’octroi de cette aide à la signature d’une convention annuelle entre le préfet du département et le « gestionnaire opérationnel » de l’aire, qui est soit la collectivité en cas de régie, soit l’opérateur choisi en cas de gestion déléguée. L’aide est calculée sur la base d’une part fixe fondée sur le nombre de places de l’aire et d’une part variable calculée en fonction de son occupation réelle. Un mécanisme d’avance sur prévision d’occupation et de régularisation en fin d’année a été institué. Une plateforme dématérialisée a été mise en place par la direction générale de la cohésion sociale (DGCS) pour contrôler ce dispositif et permettre la tenue de statistiques nationales.
 
@@ -3757,7 +3661,6 @@ Le premier texte (circulaire n° 2012-141) définit le rôle des « centres acad
 [^171]: 171 Conseil général, préfecture des Bouches du Rhône, Cadres en mission, Agence de Rouen-Saint-Etienne du Rouvray-76, Étude sur la sédentarisation des gens du voyage dans le département des Bouches-du-Rhône, avril 2015, 108 p.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 COUR DES COMPTES -->
 
 Le second texte (circulaire n° 2012-142) définit au niveau national « les orientations et principes généraux de scolarisation des enfants itinérants (EFIV) ou sédentarisés depuis peu ayant besoin d’une attention particulière du fait d’un mode de relation discontinu à l’école ». La scolarisation des enfants du voyage est présentée comme relevant du droit commun, quelles que soient la durée et les modalités du stationnement et de l’habitat familial. Cependant, pour tenir compte de la « variété des situations territoriales et des types de mobilité des familles », des dispositifs particuliers peuvent être mis en œuvre à titre transitoire. L’enseignement à distance est ainsi décrit « comme pouvant être ponctuellement envisagé, partiellement ou totalement, pour permettre la scolarité de ceux dont la fréquentation scolaire assidue est rendue difficile par la très grande mobilité de leur famille. » La circulaire souligne que « cette solution ne saurait être le mode habituel de scolarité, mais peut être activée dans des cas avérés de déplacements fréquents ».
 
@@ -3790,7 +3693,6 @@ En définitive, le constat s’impose que les conséquences de la sédentarisati
 Cet ancrage peut se manifester par la fixation sur des aires d’accueil ou par l’accès à des terrains privatifs non constructibles, dépourvus de tout assainissement, et où les alimentations en fluides (eau, électricité) sont difficiles ou inexistantes. Il existe une très forte perméabilité entre ces différents modes d’habitat : les propriétaires de terrains privatifs séjournent fréquemment sur les aires afin de bénéficier de l’accès aux fluides et de rencontrer les autres membres de leur famille ; les personnes résidant sur les aires d’accueil, à l’inverse, peuvent séjourner une partie de la journée ou sur des durées plus longues sur les terrains privatifs de leurs parents.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 COUR DES COMPTES -->
 
 Ces situations peuvent se traduire par un isolement social des familles, lorsqu’elles ne sont pas insérées sur leur territoire de vie et ne peuvent notamment bénéficier des actions socio-éducatives mises en place sur les aires d’accueil.
 
@@ -3819,7 +3721,6 @@ Source : Cour des comptes
 [^173]: 173 « Action Grand Passage » (AGP) : association intervenant auprès des maires des communes dans lesquelles sont envisagés des déplacements de grands groupes de caravanes de gens du voyage.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 COUR DES COMPTES -->
 
 Une circulaire annuelle du ministère de l’intérieur, publiée début avril, détermine les modalités de l’organisation des grands passages. Elle vise à promouvoir une discipline collective entre voyageurs et municipalités, pour tous les déplacements de groupes pouvant associer jusqu’à deux cents caravanes. Cette organisation repose sur des demandes d’accueil – émanant d’associations, comme Action Grand Passage, et de leurs référents départementaux –, adressées aux maires et aux présidents de communautés de communes ou d’agglomération, à charge pour eux de trouver les terrains nécessaires, à défaut de disposer d’aires homologuées. La programmation des occupations successives des terrains vise à éviter des demandes d’occupation simultanées et à prévenir des occupations illicites. Le recours à une médiation extérieure peut faciliter tout à la fois le choix des terrains adaptés, la signature des conventions d’occupation, le bon déroulement du séjour et les relations avec le voisinage : cette possibilité, recommandée par la circulaire annuelle du ministère de l’intérieur, n’est toutefois pas encore généralisée.
 
@@ -3850,7 +3751,6 @@ La notion d’« habitat adapté » traduit le souhait croissant, parmi les gens
 [^175]: 175 La loi relative à l’égalité et à la citoyenneté contient une disposition qui permet de traiter les situations de réitération d’installation illicite d’un groupe de gens du voyage sur le territoire couvert par un même arrêté d’interdiction de stationnement des caravanes (commune ou EPCI). Ainsi une mise en demeure constatant une infraction reste valide pendant désormais sept jours, prévenant tout déplacement d’un groupe sur un autre terrain de ce territoire dans les mêmes conditions de trouble à l’ordre public. Par ailleurs, le délai accordé au tribunal administratif pour statuer est réduit de 72 heures à 48 heures.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 COUR DES COMPTES -->
 
 Selon l’ensemble des acteurs concernés, la réponse à cette attente doit reposer sur une palette de solutions ayant pour caractéristique commune de conserver « la caravane comme mode d’habiter », car elle « constitue la caractéristique centrale des gens du voyage » (FNASAT177). Ces solutions, adaptées à chaque situation familiale, vont de l’implantation de la caravane sur un terrain familial locatif178, associé ou non à une construction à usage d’habitation, jusqu’à l’intégration de la caravane dans un logement de type social : dans ce dernier cas, l’habitation est dépourvue des habituelles chambres à coucher, qui sont situées dans la caravane attenante.
 
@@ -3887,7 +3787,6 @@ La loi relative à l’égalité et à la citoyenneté précise sur ce point que
 [^179]: 179 87 logements en 2014, 181 en 2015. Le prêt locatif aidé d’intégration (PLAI) a pour objet de financer les organismes HLM (habitation à loyer modéré) pour fournir un logement à des personnes en difficulté financière et sociale avec un accompagnement social destiné à favoriser leur intégration.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 COUR DES COMPTES -->
 
 (PDALHPD), ainsi que le nombre et la capacité des terrains ». Toutefois, cette loi n’intègre pas explicitement la possibilité d’élaborer dans ces mêmes schémas des montages reposant sur des prêts locatifs aidés d’intégration (PLAI).
 
@@ -3920,7 +3819,6 @@ La loi relative à l’égalité et à la citoyenneté a défini sur ce point de
 La Cour avait clairement indiqué en 2012 les limites du pouvoir de substitution préfectoral en soulignant l’urgence d’un choix permettant, soit de le modifier pour le rendre opératoire, soit de le supprimer. Cette nouvelle modalité apparaît juridiquement mieux fondée, mais demeure une arme délicate à mettre en œuvre. Elle présuppose une situation de blocage très sérieuse et une volonté affirmée d’y mettre fin.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 COUR DES COMPTES -->
 
 ###### C - L’affirmation du droit commun ne doit pas exclure des mesures d’accompagnement spécifiques
 
@@ -3953,7 +3851,6 @@ Désormais, celle-ci est uniquement liée au constat du séjour dans la commune,
 Le schéma de domiciliation, dont l’élaboration échoit aux préfets, constitue désormais une annexe du plan départemental d’action pour le logement et l’hébergement des personnes défavorisées. Il vise prioritairement l’adéquation entre l’offre et le besoin de services de domiciliation et sa répartition territoriale. Il doit également contribuer à améliorer les pratiques des différents acteurs. Il fait l’objet d’une animation et d’un suivi sur le plan départemental184.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 COUR DES COMPTES -->
 
 Dans la mesure où leur domiciliation sera ainsi facilitée, les gens du voyage seront renvoyés comme tous les autres administrés aux guichets des services publics dans les conditions de droit commun. Or les enquêtes montrent une vulnérabilité particulière de ces populations, dont le lieu d’habitat est ordinairement éloigné des centres-villes et qui sont souvent caractérisées par leur réticence à entrer en contact avec les institutions administratives, de même que par un illettrisme fréquent. Il paraît dès lors nécessaire, au moins à titre transitoire, de maintenir certains dispositifs spécifiques.
 
@@ -3984,7 +3881,6 @@ Cette politique publique est par nature interministérielle. Elle suppose la dé
 Le DIHAL devrait se voir confier ce rôle d’orientation et de coordination, vis-à-vis des ministères concernés et des préfets de région. Il devrait également être chargé de la mission d’organiser une meilleure documentation statistique à l’appui de cette politique187 et d’animer le dialogue avec la CNCGDV et les autres partenaires.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 COUR DES COMPTES -->
 
 Sur le plan local, le préfet de département est le maître d’œuvre opérationnel du schéma départemental. Toutefois, peu d’orientations lui sont transmises par les administrations centrales, à l’exception de la circulaire annuelle du ministère de l’intérieur sur les grands passages. En outre, la coordination régionale sur les travaux d’élaboration des schémas départementaux, prévue par la loi du 5 juillet 2000, est faible, voire inexistante : il serait donc utile d’investir le préfet de région d’une mission de coordination plus active.
 
@@ -4028,7 +3924,6 @@ Compte tenu des constats qu’elle a dressés, la Cour est amenée à émettre l
 <!-- /tableau -->
 
 <!-- p. 232 -->
-<!-- entete-page: 232 COUR DES COMPTES -->
 
 ###### RÉPONSE DU PREMIER MINISTRE
 
@@ -4067,7 +3962,6 @@ Cette recommandation est partagée et constitue un axe de travail de la CNCGV.
 La DIHAL serait la plus à même de réaliser cette mission de coordination entre les associations représentatives, le ministère de l’Intérieur et les Préfectures.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 COUR DES COMPTES -->
 
 ###### RÉPONSE DU PRÉSIDENT DE LA COMMISSION NATIONALE CONSULTATIVE DES GENS DU VOYAGE
 
@@ -4096,7 +3990,6 @@ La Cour soulignait une dérive des coûts et de nombreux compromis par rapport a
 [^188]: 188 Cour des comptes, Rapport public thématique : La politique portuaire française. La Documentation française, octobre 1999, 394 p., disponible sur www.ccomptes.fr, et Rapport public thématique : Les ports français face aux mutations du transport maritime : l’urgence de l’action. La Documentation française, juillet 2006, 187 p., disponible sur www.ccomptes.fr 189 Cour des comptes, Rapport public annuel 2012, Tome II. La réforme portuaire : une mise en œuvre marquée par des compromis, p. 119-157. La Documentation française, février 2012, 442 p., disponible sur www.ccomptes.fr
 
 <!-- p. 236 -->
-<!-- entete-page: 236 COUR DES COMPTES -->
 
 Huit ans plus tard, les difficultés évoquées lors de ce bilan (crise économique et tensions sociales) s’étant estompées, la Cour a examiné avec plus de recul les mesures prévues par la réforme et ses effets sur la compétitivité, dont c’était l’objectif premier. Il en ressort que la mise en œuvre des mesures est inégale, pour un coût potentiellement élevé (I), que les effets sur la compétitivité se font attendre (II) et que de nouvelles évolutions sont nécessaires (III).
 
@@ -4119,7 +4012,6 @@ LE BILAN DE LA RÉFORME DES GRANDS PORTS MARITIMES : UNE MISE EN ŒUVRE INÉGALE
 Source : Cour des comptes d’après des données fournies par la direction générale des infrastructures, des transports et de la mer (DGITM), Chorus (Système d’information financier de l’État), des rapports de l’Organisation de coopération et de développement économiques (OCDE) de 2010, du Conseil général de l’environnement et du développement durable (CGEDD) de 2014 et de la Cour des comptes sur les GPM (les données 2015 sont les dernières disponibles).
 
 <!-- p. 238 -->
-<!-- entete-page: 238 COUR DES COMPTES -->
 
 ###### Graphique n° 1 : positionnement des grands ports maritimes français par rapport à leurs principaux concurrents européens
 
@@ -4152,7 +4044,6 @@ Huit ans après le début de sa mise en œuvre, il est permis de dresser un éta
 La réforme de la gouvernance et l’établissement de projets stratégiques ont fait l’objet d’une mise en œuvre assez complète. Il convient d’en conserver les acquis : instance de décision resserrée bénéficiant d’une expertise financière indépendante, limitation des conflits d’intérêts, élaboration concertée des projets stratégiques. Cependant, les avancées auraient pu être plus importantes, notamment pour ce qui concerne l’application des règles de déontologie.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 COUR DES COMPTES -->
 
 ###### 1 - Une gouvernance améliorée mais à parfaire
 
@@ -4191,7 +4082,6 @@ En outre, les consultations obligatoires ont été conduites mais leurs apports 
 [^192]: 192 Les transferts de personnel et d’outillage plus réduits que prévus, les prévisions de trafics devenues irréalistes avec la crise économique, les reports ou modifications de projets d’investissements majeurs et l’adoption intervenue entretemps des documents de coordination interportuaire.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 COUR DES COMPTES -->
 
 Enfin, des ambiguïtés restent également à lever, les projets stratégiques hésitant parfois entre réalisme financier, stratégie de développement et outil de communication. Ils ne définissent pas toujours une stratégie. De fait, certains GPM ont éprouvé le besoin d’élaborer en parallèle des réflexions à long terme (HAROPA 2030, La Rochelle 2040).
 
@@ -4226,7 +4116,6 @@ Ensuite, les prix de cession se sont révélés inférieurs aux premières estim
 Enfin, les GPM ont offert des conditions de financement avantageuses aux opérateurs qui ont bénéficié de taux de crédit relativement bas par rapport à l’offre bancaire.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 COUR DES COMPTES -->
 
 ###### 2 - Des négociations et une mise en œuvre difficiles des conventions de terminal
 
@@ -4269,7 +4158,6 @@ De plus, la CCNU ne devait initialement être appliquée qu’aux salariés dét
 En outre, la CCNU est porteuse de surcoûts élevés. Elle repose en effet essentiellement sur des critères d’augmentation salariale fondés sur l’ancienneté (évolution des carrières organisée sur 27 ans et par tranche d’ancienneté de trois ans, salaires minimaux fixés dans une grille), comporte des clauses de garantie des accords antérieurs ne permettant pas de réduire les avantages sociaux acquis précédemment et ajoute des primes et des indemnités supplémentaires au dispositif existant. Une augmentation de la masse salariale en résulte, peu maîtrisable. La marge de manœuvre des ports est donc limitée et peu d’entre eux parviennent à respecter le cadrage prévu par la commission interministérielle d’audit des salaires du secteur public (CIASSP). Au surplus, la négociation des accords locaux a entraîné des surcoûts supplémentaires (mécanismes de départs anticipés, aides à la mobilité pour faciliter les départs et les reclassements, etc.). Des effets d’aubaine sont également apparus.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 COUR DES COMPTES -->
 
 Ces surcoûts sont délicats à évaluer. Certains ports ont fait des estimations mais les méthodologies et les intervalles de temps considérés diffèrent (cf encadré infra).
 
@@ -4300,7 +4188,6 @@ D’importants projets d’investissements avaient été entrepris par les ports
 [^194]: 194 Par exemple, 9 M€ au Havre en 2011 ; 560 000 € par an pendant cinq ans puis 200 000 € pendant deux ans à Nantes-Saint-Nazaire. 195 Le transfert des voies ferrées portuaires a été long et difficile et l’état du réseau a donné lieu à des travaux longs et coûteux pour remise en état. Le transfert des biens de l’État est par ailleurs toujours en suspens, ce qui ne facilite pas la gestion du domaine.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 COUR DES COMPTES -->
 
 ###### 2 - Des outils de coopération interportuaire inégalement mis en œuvre
 
@@ -4343,7 +4230,6 @@ Les éléments extérieurs à la réforme tels que la chute du trafic d’hydroc
 [^196]: 196 L’essentiel des tonnages perdus par les GPM entre 2007 et 2014 relève de la catégorie du vrac liquide (43 Mt sur une perte totale de 46 Mt) et plus précisément de la chute des importations de pétrole brut.
 
 <!-- p. 250 -->
-<!-- entete-page: 250 COUR DES COMPTES -->
 
 ###### Graphique n° 2 : évolution des trafics des GPM par rapport aux grands ports européens (en base 100)
 
@@ -4368,7 +4254,6 @@ Par comparaison, les autres types de trafic des GPM sont presque stables. La bai
 Source : Cour des comptes d’après données DGITM et European Sea Port organisation (ESPO) (les dernières données disponibles pour l’ensemble des ports cités sont celles de 2014)
 
 <!-- p. 252 -->
-<!-- entete-page: 252 COUR DES COMPTES -->
 
 ###### 2 - Des efforts de renforcement de l’attractivité des ports qui n’ont pas encore porté leurs fruits
 
@@ -4407,7 +4292,6 @@ Pour certains GPM, les potentialités d’extension des hinterland sont limitée
 À l’inverse, pour d’autres GPM, Le Havre notamment, la mise en place d’une desserte reposant sur plusieurs modes de transport concurrentiels est essentielle afin de rendre effectives les potentialités d’extension de leurs hinterland. Cette problématique avait été identifiée en 2008 mais aucune mesure d’envergure n’avait été prévue dans la loi portant réforme portuaire. Elle n’a pas non plus été traitée dans la définition interministérielle de la politique des transports. Les longs délais qui ont été nécessaires au transfert des voies ferrées dans le patrimoine portuaire, première étape de l’amélioration de la desserte portuaire, en témoignent.
 
 <!-- p. 254 -->
-<!-- entete-page: 254 COUR DES COMPTES -->
 
 Une priorité au développement des transports massifiés, notamment de fret ferroviaire et fluvial, a pourtant été donnée dans la loi du 3 août 2009 de programmation relative à la mise en œuvre du Grenelle de l'environnement. L’objectif affiché était de doubler la part de marché du fret non routier pour les acheminements à destination et en provenance des ports d’ici à 2015, par rapport au niveau atteint en 2006. Le rôle de l’État y était souligné, notamment en ce qui concerne le développement de lignes ferroviaires prenant en compte le fret.
 
@@ -4446,7 +4330,6 @@ Malgré cet atout, les ressources domaniales ont peu évolué ces dernières ann
 [^198]: 198 Ces recettes résultent de la cession de terrains d’une part et de la location de terrains, hangars ou terre-pleins d’autre part, dont les modalités et les prix sont définis dans des conventions d’occupation temporaire. 199 Les droits de port sont directement issus du trafic. 200 Le domaine public portuaire comprend des parties de mer et de terre. Le domaine public artificiel en est une subdivision. Il comprend les voies destinées à assurer la sécurité et la facilité de la navigation ainsi que des biens immobiliers.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 COUR DES COMPTES -->
 
 Plusieurs pistes pourraient être avantageusement explorées.
 
@@ -4485,7 +4368,6 @@ Les GPM ne forment pas un ensemble homogène (cf. carte n° 1).
 [^201]: 201 Calais est le quatrième port français en termes de trafic devant Nantes, Rouen, La Rochelle et Bordeaux et le septième port au niveau européen mais il ne comprend pas de trafic conteneurs à la différence des autres GPM.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 COUR DES COMPTES -->
 
 En premier lieu, deux types de GPM peuvent être distingués en termes d’hinterland et de potentialités de développement
 
@@ -4522,7 +4404,6 @@ Cette dispersion traduit une politique de saupoudrage. Le cas de la répartition
 Les ressources financières de l’État se raréfiant, la répartition des crédits de l’État devrait cibler les investissements dans les grands ports maritimes soumis à un réel enjeu de compétitivité à l’égard des ports voisins de la mer du Nord et qui constituent un enjeu national.
 
 <!-- p. 260 -->
-<!-- entete-page: 260 COUR DES COMPTES -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -4566,7 +4447,6 @@ La Cour recommande ainsi de :
 <!-- /tableau -->
 
 <!-- p. 262 -->
-<!-- entete-page: 262 COUR DES COMPTES -->
 
 ###### RÉPONSE DE LA MINISTRE DE L’ENVIRONNEMENT, DE
 
@@ -4601,7 +4481,6 @@ Ainsi, des réunions associant le directeur des services de transports et les di
 La Cour souligne la problématique du terminal multimodal du Havre en précisant que l'intervention du GPM du Havre, qui est devenu propriétaire du terminal suite aux difficultés rencontrées par les opérateurs économiques porteurs du projet, contrevient aux objectifs de la réforme portuaire. La réalité me semble être plus nuancée. En effet, le développement des modes ferroviaire et fluvial est au cœur des missions des GPM. Les difficultés des acteurs initiaux du terminal multimodal du Havre, qui constitue un outil majeur du développement des modes massifiés, ont conduit le GPM à s'impliquer fortement pour permettre le bon fonctionnement de cet outil, mais également pour préserver ses intérêts.
 
 <!-- p. 264 -->
-<!-- entete-page: 264 COUR DES COMPTES -->
 
 S'agissant enfin du transfert des personnels de conduite d'engins et de maintenance vers les entreprises de manutention, l'article 11 de la loi de 2008 renvoie à un accord- cadre le soin de préciser les modalités selon lesquelles les contrats de travail des salariés se poursuive nt avec les entreprises de manutention. À défaut d’accord­cadre, l'article 12 de la loi du 14 juillet de 2008 portant réforme portuaire, qui prévoit le transfert à l'opérateur des contrats de travail des salariés du GPM, s'applique. Un accord-cadre a été signé le 30 octobre 2008 par les organisations patronales et les syndicats de salariés. Il prévoit qu'il est remis à chaque salarié dont le contrat de travail se poursuit chez un opérateur ou dans une filiale du GPM une convention tripartite individuelle de détachement liant le GPM, l'opérateur ou la filiale et le salarié, et transposant l'accord-cadre national à sa situation particulière. L'accord-cadre précise les conditions de ce détachement.
 
@@ -4634,7 +4513,6 @@ En premier lieu, je souscris à l'analyse de la Cour quant à la nécessité de 
 S'agissant du développement des infrastructures du réseau ferré national, la Cour insiste, à juste titre, sur les enjeux attachés à la desserte des ports de Rouen et du Havre. La Cour précise que le calendrier des travaux envisagés pour la ligne nouvelle Paris-Normandie, ainsi que pour le contournement par Serqueux-Gisors, apparaissent tardifs. Elle indique que le ministère de l'environnement, de l'énergie et de la mer n'effectue pas d'arbitrages clairs en matière d'investissements. Je souhaite préciser que la desserte ferroviaire est un enjeu considérable pour les ports mais qu'elle s'inscrit dans une politique de développement du mode ferroviaire à l'échelle nationale. Le financement des investissements effectués sur le réseau ferré national s'inscrit dans ce cadre global. Concernant spécifiquement nt le projet de modernisation de la ligne entre Serqueux et Gisors, le Premier ministre a rappelé l'attachement de l'État à ce projet au cours du Comité interministériel de la mer du 4 novembre 2016. En effet, ce projet, qui bénéficie de financements communautaires importants (71 M€), est nécessaire pour développer et garantir des circulations de fret ferroviaire de qualité sur l'axe Seine, notamment dans le contexte des travaux à venir dans l'Ouest parisien. Dans ce contexte, la déclaration d'utilité publique a été prise le 25 novembre 2016 et permet d'envisager une mise en service avant la montée en puissance des travaux de l'Ouest parisien.
 
 <!-- p. 266 -->
-<!-- entete-page: 266 COUR DES COMPTES -->
 
 En matière de valorisation du foncier des GPM, je souscris à l'objectif mise en avant par la Cour d'augmentation des recettes domaniales. Je souhaite toutefois apporter les précisions suivantes.
 
@@ -4667,7 +4545,6 @@ Nous partageons largement les constats établis par la Cour et les recommandatio
 En premier lieu, nous avons bien noté le diagnostic effectué par la Cour d'une réforme portuaire de 2008 très coûteuse pour les GPM. À ce titre, les chiffrages prévisionnels établis par plusieurs ports laissent espérer une neutralisation progressive à l'horizon 2017-2018 de l'impact des compensations accordées dans le cadre de la réforme portuaire, mais ceci devra être confirmé dans l'examen des comptes de ces entités portuaires. La Cour fait par ailleurs le diagnostic d'un retard persistant de la compétitivité des GPM français par rapport à leurs homologues européens, qui est un point d'attention majeur du Gouvernement, au regard de l'importance des ports dans notre économie.
 
 <!-- p. 268 -->
-<!-- entete-page: 268 COUR DES COMPTES -->
 
 Pour autant, et comme le souligne la Cour, la réforme portuaire a permis une modernisation de la gouvernance des GPM. Ainsi, l'efficacité de leur gestion s'est améliorée de façon sensible au cours des dernières années, en s'appuyant notamment sur le comité d'audit du conseil de surveillance, chargé d'instruire les dossiers à forts enjeux financiers.
 
@@ -4696,7 +4573,6 @@ Nous faisons le choix d’un courrier conjoint compte-tenu de l’important trav
 Nous tenons en premier lieu à souligner les éléments positifs relevés par la Cour quant à la modification de la gouvernance des ports de Rouen et du Havre qui constituait l’un des objectifs de la réforme : mise en place de conseils de surveillances « plus resserrés », de comités d’audit fortement impliqués permettant une expertise financière indépendante et de conseils de développement aux échanges « nombreux et riches ». Nous partageons également l’avis de la Cour sur la nécessaire collégialité des décisions prises par les directoires, qui est scrupuleusement respectée. En particulier, pendant la période où la composition du directoire de Rouen a été incomplète, son président a renoncé à la prépondérance de sa voix et toutes les décisions ont ainsi été prises à l’unanimité.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 COUR DES COMPTES -->
 
 Nous saluons également l’appréciation positive de la Cour sur la mise en place d’une coordination portuaire à l’échelle de la vallée de la Seine. Cette coordination a été initiée par l’installation et le fonctionnement du Conseil de coordination interportuaire de la Seine dont le principe était inscrit dans la réforme. Comme le souligne la Cour, les ports du Havre, de Rouen et de Paris ont choisi d’aller au-delà dès 2012 en matérialisant ensemble un système portuaire de premier plan au niveau européen sous la bannière HAROPA.
 
@@ -4723,7 +4599,6 @@ Ainsi, sur l’axe Seine, la baisse des trafics maritimes sur la période 2007-2
 La nette progression des trafics maritimes de céréales du port de Rouen de 2012 à 2015 (+43%) est le reflet d’une conjoncture favorable (quantité et qualité des récoltes sur l’hinterland de collecte, forte demande mondiale, faiblesse des taux de fret) mais aussi le résultat de l’important travail conduit par les acteurs portuaires et les acteurs de la filière pour développer l’activité. Inversement, la faiblesse de la récolte 2016 (environ -30% par rapport à 2015) devrait fortement faire chuter les trafics montrant ainsi le poids parfois déterminant de la conjoncture.
 
 <!-- p. 272 -->
-<!-- entete-page: 272 COUR DES COMPTES -->
 
 Les trafics de conteneurs peuvent rapidement et facilement passer d’un port à l’autre en fonction de la compétitivité des ports. Mais, l’évaluation des effets de la réforme portuaire sur ces trafics très concurrentiels ne nous semble pas pouvoir être faite valablement sur la période 2007-2014 compte-tenu des effets négatifs des mouvements sociaux de 2008 à 2011. Ainsi, postérieurement aux mouvements sociaux et après que les principaux éléments de la réforme ont été mis en place, ces trafics ont à nouveau progressé. Cette progression a été plus forte que celle cumulée des ports concurrents, la part de marché de HAROPA sur le trafic maritime des conteneurs au sein du range nord ayant augmenté de 9,2% de 2012 à 2015 (pour s’établir à 6,4% en 2015). Il peut s’agir d’un effet de rattrapage ou d’un mouvement plus profond de retour à la confiance chez les chargeurs et les commissionnaires de transport, porteur d’une croissance plus durable, voire encore d’un cumul des deux. Dans tous les cas cette progression mérite d’être soulignée comme un signal positif postérieur à la réforme.
 
@@ -4766,7 +4641,6 @@ Personne ne conteste que l’objectif final était bien d’accroître la compé
 Une logique qui a été clairement voulue, mais qui pourtant a été souvent très mal comprise. Or, c’est avant tout par rapport à cet objectif politique essentiel qu’il convient d’analyser la réforme de 2008, pour mieux identifier ses effets ou ses lacunes en termes d’attractivité et non pas en comptant le nombre de grutiers transférés ou le prix auquel les outillages publics ont été cédés.
 
 <!-- p. 274 -->
-<!-- entete-page: 274 COUR DES COMPTES -->
 
 L’objet de la réforme de 2008 dans les GPM n’a pas été d’abord de privatiser l’outillage et de transférer au privé ce qu’il restait de public dans les outillages de bord à quai. De même l’objectif de fond n’a pas été le transfert des grutiers aux entreprises de manutention pour qu’ils deviennent dockers afin de mettre en œuvre le commandement unique.
 
@@ -4803,7 +4677,6 @@ Le transfert des outillages et des personnels vers les entreprises de manutentio
 Ces principes sont exposés en détails par le Ministre aux représentants de l’UNIM dès le 15 Janvier 2008. L’idée est de faire participer et d’impliquer l’ensemble des acteurs pour faire en sorte d’éviter les très nombreux blocages des ports comme ceux survenus au cours de la réforme précédente en 1992 (grèves un jour ouvrable sur 3 durant un an…). Cette approche astucieuse se retrouve dans le texte de loi qui suivra, avec la possibilité de substituer par le dialogue social avec les syndicats des dispositions plus favorables aux salariés que ce que la loi avait posé comme un minimum incontournable. Sur l’aspect social uniquement, car il n’a jamais été question de « refaire » la loi par le dialogue social, comme certains ont pu le prétendre.
 
 <!-- p. 276 -->
-<!-- entete-page: 276 COUR DES COMPTES -->
 
 Mais la négociation d’accords conventionnels est bien souvent beaucoup plus chronophage que la stricte adoption de dispositions normatives par la loi…
 
@@ -4844,7 +4717,6 @@ Sanctionner un manque d’activité qui peut n’être lié qu’à la conjonctu
 - Sur le volet social et la CCNU (voir aussi plus haut le point « délais de mise en œuvre »).
 
 <!-- p. 278 -->
-<!-- entete-page: 278 COUR DES COMPTES -->
 
 L’UNIM n’entend aucunement contester le coût exorbitant de cette réforme qui a effectivement été alourdi par la négociation de la nouvelle convention collective unifiée (CCNU) et la mise en place d’un dispositif de préretraite au titre de la pénibilité.
 
@@ -4883,7 +4755,6 @@ Dans une situation de très forte concurrence entre ports européens, les autori
 Dans son rapport sur le développement de l’axe Seine, c’est à juste titre que la mission Revet – Fourneyron souligne : « La règle de remise en concurrence, si elle peut être adaptée à des réalisations temporaires ou de faible importance capitalistique est totalement inadaptée à la plupart des autorisations d’occupation du domaine public délivrées dans les ports… en particulier dans les situations de renouvellement, en raison de l’ampleur des investissements menés par les clients. »
 
 <!-- p. 280 -->
-<!-- entete-page: 280 COUR DES COMPTES -->
 
 Ces constats constituent autant d’axes de travail pertinents pour procéder utilement à la refonte et à la mise à jour de la domanialité publique portuaire. Cette réforme est à l’ordre du jour de la loi Sapin 2 qui autorise l’Etat à procéder par voie d’ordonnance pour réformer la domanialité publique. C’est une voie privilégiée pour rendre nos ports plus attractifs en sécurisant les investissements privés.
 
@@ -4902,7 +4773,6 @@ La Cour avait également accompagné ses constats de 25 recommandations. Depuis 
 [^202]: 202 Insee, Les sans-domicile, Économie et statistique, n° 488-489, septembre 2016, disponible sur www.insee.fr. 203 Cour des comptes, Communication au Président de l’Assemblée nationale pour le comité d’évaluation et de contrôle des politiques publiques : La politique publique de l'hébergement des personnes sans domicile, novembre 2011, 507 p., disponible sur www.ccomptes.fr
 
 <!-- p. 282 -->
-<!-- entete-page: 282 COUR DES COMPTES -->
 
 Néanmoins le contexte économique, social et international pèse lourdement sur les actions entreprises et nécessite plus que jamais une clarification des objectifs publics. La crise économique prolongée, d’une part, l’accroissement récent des flux migratoires en Europe, d’autre part, ont en effet des impacts forts sur les dispositifs de prise en charge des personnes sans domicile.
 
@@ -4941,7 +4811,6 @@ Face à l’augmentation des besoins d’hébergement d’urgence et de logement
 Cet accroissement des moyens budgétaires s’est traduit en particulier par une augmentation des capacités d’accueil dans les dispositifs généralistes, tant dans le logement accompagné que dans les structures d’hébergement d’urgence.
 
 <!-- p. 284 -->
-<!-- entete-page: 284 COUR DES COMPTES -->
 
 <!-- tableau id=p284-t198 pages=284 -->
 - **Titre** : Tableau n° 1 : évolution du nombre de places ouvertes et financées
@@ -4978,7 +4847,6 @@ Dans le cadre de l’intermédiation locative, les propriétaires louent leur lo
 [^204]: 204 On constate une forte hausse des crédits consommés au titre de ce dispositif, qui passent de 14,5 M€ en 2010 à 54 M€ en 2015 (67,6 M€ prévus pour 2016). Néanmoins, l’écart entre les crédits consommés et les crédits inscrits en loi de finances tend à se réduire.
 
 <!-- p. 286 -->
-<!-- entete-page: 286 COUR DES COMPTES -->
 
 ###### Une expérimentation d’intermédiation locative
 
@@ -5011,7 +4879,6 @@ Le ministère de l’intérieur a également accompli, sur le programme 303, des
 [^206]: 206 Cour des comptes, Référé, l’accueil et l’hébergement des demandeurs d’asile. Juillet 2015, 10 p., disponible sur www.ccomptes.fr
 
 <!-- p. 288 -->
-<!-- entete-page: 288 COUR DES COMPTES -->
 
 ###### B - Une amélioration des conditions de prise en charge des personnes sans domicile
 
@@ -5044,7 +4911,6 @@ Source : DIHAL et ANAH
 Le plan pluriannuel de lutte contre la pauvreté de 2013 a retenu le principe de la participation des personnes en situation de pauvreté à l’élaboration et au suivi des politiques publiques qui les concernent. Il se situe dans la continuité de la loi du 2 janvier 2002 rénovant l’action sociale et médico-sociale, qui a permis l’association des personnes prises en charge aux projets des établissements, grâce à la création de conseils de la vie sociale (CVS). Cette participation se met en place plus aisément au niveau national qu’à l’intérieur des différentes structures d’hébergement, les publics accueillis ayant peu l’habitude d’une expression organisée au sein d’une collectivité.
 
 <!-- p. 290 -->
-<!-- entete-page: 290 COUR DES COMPTES -->
 
 ###### 3 - L’amélioration de la continuité de la prise en charge des personnes
 
@@ -5081,7 +4947,6 @@ En Île-de-France, quatre départements ont mis en place à l’été 2016 un SI
 [^209]: 209 Cour des comptes, Rapport public annuel 2013, Tome I – volume 2. De la SONACOTRA à Adoma : des dérives corrigées tardivement, p. 433-479. La Documentation française, février 2013, 547 p., disponible sur www.ccomptes.fr
 
 <!-- p. 292 -->
-<!-- entete-page: 292 COUR DES COMPTES -->
 
 Il convient de noter que l’application de gestion commune (le SI SIAO), qui doit être mise à leur disposition par l’État et permettrait de mieux connaître et suivre les publics, a subi un retard important depuis 2010.
 
@@ -5126,7 +4991,6 @@ dépassé le nombre de personnes isolées –. On observe également une augment
 Qu’ils recherchent une insertion durable – avec des solutions de logement adapté ou d’accès direct au logement – ou bien un hébergement d’urgence – en s’occupant des personnes qui appellent le 115 ou qui sont signalées par un travailleur social –, tous les SIAO sont confrontés à la même difficulté : l’insuffisance de places par rapport à la demande exprimée. En 2015, le SIAO Insertion 75 n’a pu ainsi répondre favorablement qu’à moins d’une demande sur cinq, alors qu’en 2013 le taux des réponses positives était de 30 %.
 
 <!-- p. 294 -->
-<!-- entete-page: 294 COUR DES COMPTES -->
 
 En outre, le taux des appels au 115 de Paris obtenant un interlocuteur s’est élevé à seulement 30 % en 2015. Parmi eux, le quart n’a pas obtenu d’hébergement. En particulier, 24 % des personnes isolées qui ont formulé une demande sont restées sans proposition de solution en fin de journée. Ce taux est très variable selon les profils (43 % pour les femmes, 46 % pour les couples, et 20 % pour les hommes), ce qui met en évidence une pénurie plus importante de places pour les femmes seules et les couples212.
 
@@ -5155,7 +5019,6 @@ Pour faire face aux variations souvent fortes de la demande d’hébergement d�
 Source : Cour des comptes d’après DIHAL
 
 <!-- p. 296 -->
-<!-- entete-page: 296 COUR DES COMPTES -->
 
 Au 31 décembre 2014, on recensait au plan national 32 300 nuitées d’hôtel affectées à des personnes sans domicile, ce qui représentait une hausse de 131 % par rapport à 2010.
 
@@ -5188,7 +5051,6 @@ De même, la jurisprudence administrative216 souligne de façon constante que le
 [^216]: 216 CE, 4 juillet 2013 ; CE, 8 juillet 2016, Ministre des affaires sociales et de la santé contre M. et Mme Rumija.
 
 <!-- p. 298 -->
-<!-- entete-page: 298 COUR DES COMPTES -->
 
 ###### 3 - La prise en charge des personnes arrivant sur le territoire
 
@@ -5231,7 +5093,6 @@ Le plan départemental d’accueil, d’hébergement et d’insertion (PDAHI) a 
 [^219]: 219 Selon les informations produites par la préfecture de la région Île-de-France, sur 6 000 personnes présentes dans les CAO au début septembre 2016 et rencontrées par l’opérateur chargé de l’évaluation de leur situation (le GIP HIS), environ 3 000 étaient orientables vers une demande d’asile et près de 680 étaient déjà bénéficiaires d’une protection internationale. Il s’agit de personnes ayant le statut de réfugié ou bénéficiant de la protection subsidiaire (articles L. 712-1 et suivants du code de l’entrée et du séjour des étrangers et du droit d’asile).
 
 <!-- p. 300 -->
-<!-- entete-page: 300 COUR DES COMPTES -->
 
 Toutefois, d’importantes difficultés continuent d’affecter le pilotage des actions. Le public des personnes sans domicile reste mal connu : on dispose de peu de données statistiques et qualitatives, ce qui empêche une adaptation convenable des différents dispositifs. En outre, la réflexion engagée en 2013 sur une réforme des statuts des différentes structures d’accueil et d’hébergement n’a pas encore abouti.
 
@@ -5276,7 +5137,6 @@ Après plus d’un an de fonctionnement des CAO et près d’une trentaine d’�
 Si les coûts réels des structures d’hébergement sont désormais mieux connus, ils ne sont pas pour autant utilisés pour déterminer l’allocation par l’État des moyens financiers qui leur sont destinés.
 
 <!-- p. 302 -->
-<!-- entete-page: 302 COUR DES COMPTES -->
 
 En outre, le dialogue entre l’État et les associations gérant les différents dispositifs a du mal à s’intégrer dans le cadre d’une contractualisation pluriannuelle : seulement 19 % des crédits de l’action 12 du programme 177 sont couverts par un contrat pluriannuel d’objectifs et de moyens.
 
@@ -5313,7 +5173,6 @@ Les résultats de la politique menée en matière de droit d’asile influent é
 [^220]: 220 « Économie et statistique » n° 488-489, septembre 2016. 221 Conseil d’État, 27 juillet 2016, Département du Nord c/M.B. 222 Cour des comptes, Référé, l’accueil et l’hébergement des demandeurs d’asile. Juillet 2015, 10 p., disponible sur www.ccomptes.fr
 
 <!-- p. 304 -->
-<!-- entete-page: 304 COUR DES COMPTES -->
 
 Enfin, malgré les efforts accomplis dans le cadre de la politique du logement social, la construction de logements très sociaux pour des personnes à très faible revenu reste insuffisante. Entre 2000 et 2010, le nombre de logements PLAI (prêt locatif aidé d’intégration) construits annuellement a été multiplié par cinq : malgré le lancement de projets récents comme les « PLAI adaptés », ils ne représentent qu’une fraction très minoritaire du nombre de logements sociaux construits (4 % du parc). Les leviers facilitant l’accès au parc privé restent donc des outils privilégiés, à défaut de pouvoir davantage mobiliser le parc social.
 
@@ -5364,7 +5223,6 @@ L’ensemble des constats effectués amène dès lors la Cour à émettre les re
 <!-- /tableau -->
 
 <!-- p. 308 -->
-<!-- entete-page: 308 COUR DES COMPTES -->
 
 ###### RÉPONSE DU PREMIER MINISTRE
 
@@ -5389,7 +5247,6 @@ Par ailleurs, le Gouvernement poursuit le double objectif d’infléchir la cour
 Malgré les efforts entrepris tant en ce qui concerne l’hébergement d’urgence généraliste que l’hébergement spécifique des demandeurs d’asile, le nombre de personnes en demande d’hébergement reste important en raison notamment du contexte de crise économique. Le contexte est également très fortement marqué par l’accroissement des flux migratoires, essentiellement en provenance des zones de conflit du Moyen-Orient. En privilégiant la mise en place de dispositifs spécifiques pour prendre en charge les migrants (dont les publics arrivés dans le cadre des dispositifs « relocalisés » ou « réinstallés ») et assurer une mise à l’abri des personnes issues de campements, le Gouvernement, grâce au pilotage concerté entre les services du ministère de l’intérieur et du ministère chargé du logement, a évité une concurrence entre ces publics. L’augmentation du parc d’hébergement généraliste et l’ouverture de places dédiées aux migrants (centres d’accueil et d’orientation) se sont faits parallèlement et ont permis d’éviter que les publics traditionnels pris en charge au titre de la politique d’hébergement généraliste n’aient à pâtir de l’accueil des migrants.
 
 <!-- p. 310 -->
-<!-- entete-page: 310 COUR DES COMPTES -->
 
 L’évolution du parc s’adapte aux besoins des personnes en demande d’hébergement grâce à un travail de diagnostic entrepris au niveau local et partagé entre tous les acteurs de l’hébergement et du logement. Ces diagnostics dits « à 360° » ont ainsi été réalisés dans 85 départements et sont agrégés au niveau régional. Des évolutions en termes de besoins sont également envisagées dans le dispositif d’asile. Il convient ainsi de souligner que si le nombre de familles en demande d’hébergement dans le dispositif généraliste augmente fortement, une évolution inverse est constatée pour ce qui concerne le public des demandeurs d’asile, pour laquelle une très forte augmentation de la part du public isolé (plus de 90 % des arrivées en Île-de-France par exemple) est constatée sur la période récente. L'information n° INTV1626579J du 19 septembre 2016 relative à la fluidité du parc d'hébergement des demandeurs d'asile demande ainsi aux préfets de réunir les opérateurs en vue d'assurer une transformation du parc d'hébergement vers des places pour personnes isolées.
 
@@ -5420,7 +5277,6 @@ Le contingent de l’État est maintenant reconquis. Après une phase d’identi
 Par ailleurs, le projet de loi « Égalité et Citoyenneté » prévoit la suppression de la délégation du contingent préfectoral aux communes, après avis des comités régionaux de l’habitat et de l’hébergement (CRHH), ce qui devrait contribuer à l’atteinte de cet objectif. Le projet de loi prévoit également que 25 % des contingents des autres réservataires et des bailleurs soient consacrés au logement de ces mêmes publics.
 
 <!-- p. 312 -->
-<!-- entete-page: 312 COUR DES COMPTES -->
 
 ###### La Cour recommande de développer un outil de suivi statistique et anonyme des profils des publics accueillis (recommandation n° 4).
 
@@ -5455,7 +5311,6 @@ Au-delà des subventions directes accordées par l’État à la production de L
 S’agissant plus particulièrement des PLAI adaptés, le ministère du logement et de l’habitat durable a mis en place, depuis 2014, un programme de développement de l’offre de logements très sociaux à bas niveau de quittance, financé par les majorations des prélèvements prévus par la loi du 13 décembre 2000 relative à la solidarité et au renouvellement urbains (SRU) versés anciennement au fonds national de développement d’une offre de logement locatif très social (FNDOLLTS) et maintenant au fonds national des aides à la pierre (FNAP).
 
 <!-- p. 314 -->
-<!-- entete-page: 314 COUR DES COMPTES -->
 
 Ce programme permet, par l'octroi de subventions exceptionnelles, en complément des subventions apportées par l’État aux PLAI, de financer des opérations destinées à des ménages fragiles rencontrant des difficultés non seulement économiques, mais aussi sociales et dont la situation nécessite la proposition d’un habitat à loyer et charges maîtrisés, ainsi qu’une gestion locative adaptée et, le cas échéant, un accompagnement, ou encore des configurations de logement spécifiques. Ces opérations ont donné lieu depuis 2013 à trois appels à projets ayant conduit au financement d’environ 1 600 logements. Ce résultat ne reflète que partiellement la forte mobilisation et le grand intérêt qu’ont montrés les partenaires locaux pour ce programme qui répond à un réel besoin des territoires. Aussi, le dispositif évolue-t-il pour une meilleure efficacité, notamment par sa déconcentration afin d’insérer cette offre, sur la base d’un cahier des charges national, dans la programmation classique.
 
@@ -5474,7 +5329,6 @@ Le développement des autoroutes ferroviaires en France est une entreprise ambit
 [^223]: 223 Cour des comptes, Rapport public annuel 2012, Tome I. Les autoroutes ferroviaires en France : premiers enseignements et enjeux pour l’avenir, p. 359-404. La Documentation française, février 2012, 1 033 p., disponible sur www.ccomptes.fr
 
 <!-- p. 316 -->
-<!-- entete-page: 316 COUR DES COMPTES -->
 
 #### I - Les autoroutes ferroviaires françaises :
 
@@ -5501,7 +5355,6 @@ LES AUTOROUTES FERROVIAIRES : UNE AMBITION QUI PEINE À SE RÉALISER
 Source : direction générale des infrastructures, des transports et de la mer (DGITM)
 
 <!-- p. 318 -->
-<!-- entete-page: 318 COUR DES COMPTES -->
 
 La France met en œuvre les deux types d’autoroutes ferroviaires. Elle dispose depuis 2003 d’une autoroute de franchissement de montagne avec « l’autoroute ferroviaire alpine », assurant sur 175 km le transport de camions entre les terminaux d’Aiton, en France, et d’Orbassano, en Italie, liaison gérée conjointement par les deux pays.
 
@@ -5536,7 +5389,6 @@ Le Grenelle de l’environnement et l’Engagement national pour le fret ferrovi
 226Loi du 3 août 2009 de programmation relative à la mise en œuvre du Grenelle de l’environnement et Engagement national pour le fret ferroviaire du 16 septembre 2009.
 
 <!-- p. 320 -->
-<!-- entete-page: 320 COUR DES COMPTES -->
 
 Ce réseau devait être capable de fournir une alternative performante aux transports routiers de longue distance, notamment pour des trajets de transit, en transportant dès 2020 500 000 camions, soit une économie annuelle de 450 000 tonnes de CO2.
 
@@ -5590,7 +5442,6 @@ Ce trafic ne représente en moyenne qu’entre 50 et 60 camions dans chaque sens
 <!-- /tableau -->
 
 <!-- p. 322 -->
-<!-- entete-page: 322 COUR DES COMPTES -->
 
 La ligne souffre encore d’un problème de qualité de service, en termes de ponctualité et du fait d’un trop fort taux de suppressions de trains liées, notamment, aux travaux d’infrastructure. Elle ne draine qu’une clientèle essentiellement régionale, et les difficultés à identifier un site en mesure d’accueillir un terminal en région lyonnaise limitent les perspectives d’élargissement de sa zone de chalandise.
 
@@ -5635,7 +5486,6 @@ Cependant, les performances de la ligne pâtissent encore de nombreux retards, p
 [^229]: 229 Appelée aussi « autoroute ferroviaire Côte d’Opale – Le Boulou ».
 
 <!-- p. 324 -->
-<!-- entete-page: 324 COUR DES COMPTES -->
 
 Globalement, le trafic de l’AFPL représente encore une contribution modeste en termes de report modal : les 40 000 semi-remorques transportées annuellement sur cette ligne doivent être comparées au nombre de camions transitant par la route sur le même axe, estimé à 630 000 unités par an230. Le trafic de l’AFPL ne représente donc que 6 % de l’ensemble du trafic de poids lourds sur cet axe.
 
@@ -5670,7 +5520,6 @@ Il s’est néanmoins heurté à de nombreuses vicissitudes, notamment un avis t
 Les difficultés se sont par la suite amplifiées : l’Autorité de régulation des activités ferroviaires (désormais Autorité de régulation des activités ferroviaires et routières) a rendu un avis défavorable au projet d’accord-cadre entre Réseau ferré de France (désormais SNCF Réseau), VIIA Atlantique et l’État en s’inquiétant de ses conséquences en termes de concurrence et de libre accès au réseau. Surtout, le projet rencontrait de fortes oppositions au sein de la commune de Tarnos en raison des nuisances provoquées par la traversée régulière de la ville par des convois ferroviaires de 850 m.
 
 <!-- p. 326 -->
-<!-- entete-page: 326 COUR DES COMPTES -->
 
 Cette dernière raison semble avoir été déterminante pour amener, le 30 avril 2015, le Gouvernement à annoncer que la concession ne serait finalement pas affermie, ce qui revenait à un abandon du projet sous cette forme. Un nouveau tracé est maintenant évoqué, susceptible de relier un terminal situé à Vitoria, en Espagne, à celui de Dourges, mais ce projet, qui commence à être discuté avec le partenaire espagnol, n’est pas envisageable avant 2020 au plus tôt.
 
@@ -5707,7 +5556,6 @@ Cette dernière est fragilisée par les caractéristiques du réseau ferroviaire
 [^232]: 232 La connexion vers Orbassano nécessitera néanmoins de vérifier que certaines parties anciennes du réseau respectent elles-mêmes ce gabarit.
 
 <!-- p. 328 -->
-<!-- entete-page: 328 COUR DES COMPTES -->
 
 Les perspectives de connexions vers les réseaux européens, jusque-là limitées par le gabarit du wagon Modalohr, paraissent meilleures avec la dernière génération de ce matériel. Il reste à déterminer si le modèle français d’autoroute ferroviaire sur longue distance pourra susciter l’intérêt d’autres acteurs au niveau européen. Beaucoup ont fait jusqu’à présent le choix du transport combiné par chargement vertical pour ce type d’acheminements.
 
@@ -5764,7 +5612,6 @@ La Cour formule deux recommandations :
 <!-- /tableau -->
 
 <!-- p. 332 -->
-<!-- entete-page: 332 COUR DES COMPTES -->
 
 ###### RÉPONSE COMMUNE DE LA MINISTRE DE L’ENVIRONNEMENT, DE L’ÉNERGIE ET DE LA MER, CHARGÉE DES RELATIONS INTERNATIONALES SUR LE CLIMAT ET DU SECRÉTAIRE D’ÉTAT CHARGÉ DES TRANSPORTS, DE LA MER ET DE LA PÊCHE
 
@@ -5799,7 +5646,6 @@ En outre, ce service constitue aujourd'hui un élément incontournable du transp
 Concernant plus spécifiquement les services sur l'axe Perpignan- Luxembourg, la Cour souligne les progrès réalisés (itinéraires de secours, amélioration du terminal du Boulou, trains longs ...) tout en indiquant les voies potentielles d'amélioration qui nécessiteront des efforts complémentaires. Nous tenons à rappeler, à cet égard, que l'opérateur du service Perpignan-Luxembourg a d'ores et déjà remboursé l'avance consentie par l'Agence française de financement des infrastructures de transport en France (AFITF) relative à l'acquisition de wagons et rembourse comme prévu l'aide au démarrage allouée.
 
 <!-- p. 334 -->
-<!-- entete-page: 334 COUR DES COMPTES -->
 
 De plus, afin de lever toute ambiguïté concernant les coûts, nous précisons que les financements affectés à l'itinéraire Perpignan-Luxembourg seront d'environ 54,5 M€ sur la période 2007-2018235. Quant à l'itinéraire complémentaire vers Calais, il représente un coût d'environ 18 M€236 financé par l'État.
 
@@ -5832,7 +5678,6 @@ Il s'agit ainsi pour l'État, notamment en suscitant et en appuyant les initiati
 C'est ainsi que l'initiative du chargeur EKOL, en partenariat avec SNCF VIIA et avec l'appui de notre Ministère, a permis la circulation depuis 2016 d'un aller-retour quotidien de semi-remorques sur wagons entre le Port de Sète et le terminal de Noisy-le-Sec, dans la continuité d'une liaison maritime entre ce même port et la Turquie. Cette première circulation fait partie d'un projet plus ambitieux du même chargeur de développer de tels services en France et en Europe. D'autres initiatives sont attendues par ailleurs.
 
 <!-- p. 336 -->
-<!-- entete-page: 336 COUR DES COMPTES -->
 
 Poursuivant cet objectif et dans la continuité des suites données au rapport public annuel 2012 de la Cour, l'État s'attachera à mettre en œuvre les nouvelles préconisations de ce rapport concernant, d'une part, l'autoroute ferroviaire alpine avec sa mise en concession d'ici 2018 et la réduction de son subventionnement et, d'autre part, l'autoroute ferroviaire Perpignan-Luxembourg par la réalisation d'un bilan socio-économique et environnemental.
 
@@ -5877,7 +5722,6 @@ Quant aux causes de ce retard, l’ampleur des travaux de rénovation du réseau
 A cet égard, le non-aboutissement du projet d’autoroute ferroviaire atlantique, même si la décision finale de non-affermissement a été prise par l’État, a résulté aussi de ce contexte de travaux : ainsi il aurait fallu dérouter l’itinéraire par un tronçon non électrifié entre Niort-Saintes et
 
 <!-- p. 338 -->
-<!-- entete-page: 338 COUR DES COMPTES -->
 
 Bordeaux, au lieu de l’itinéraire normal Poitiers-Bordeaux par Angoulême qui va subir de lourds travaux pendant plusieurs années.
 
@@ -5908,7 +5752,6 @@ En comparaison du transport combiné, il est exact que l’autoroute ferroviaire
 Le fonctionnement même de l’autoroute ferroviaire, qui repose sur le principe de navettes régulières cadencées sur de longues distances, met en tension le réseau ferré national, dont la topologie « en étoile » offre peu d’alternatives à l’évitement des centres urbains denses et des plages travaux. Il n’existe en effet souvent pas d’itinéraire alternatif possible au regard des contraintes d’armement de la voie et de gabarit, alors même que l’importance des travaux de maintenance et de régénération requis par le réseau peut réduire de façon importante la capacité sur tout ou partie du trafic.
 
 <!-- p. 340 -->
-<!-- entete-page: 340 COUR DES COMPTES -->
 
 Dans cette configuration, le cadencement régulier des trains au départ des terminaux nécessite une attention particulière portée à la qualité de service offerte, pour limiter les conflits d’usage entre les autoroutes ferroviaires et les bassins successifs de circulation des trains de la vie quotidienne. Les trains du combiné, circulant généralement en « saut de nuit », ne présentent pas les mêmes contraintes.
 
@@ -5943,7 +5786,6 @@ Nell’arco dei quindici anni di esercizio complessivo del servizio di Autostrad
 Il grafico 1 consente di apprezzare sia la costante e significativa crescita del servizio in termini di unità trasportate, che la progressiva riduzione delle contribuzioni unitarie, che sono scese dai 1.921 euro del 2004 ai 297 euro del 2013. Nel triennio successivo le contribuzioni si sono comunque mantenute intorno ai 300 euro, senza peggiorare pur in presenza di un calo di volumi, mentre per i prossimi anni, è prevista la ripresa del trend di riduzione.
 
 <!-- p. 342 -->
-<!-- entete-page: 342 COUR DES COMPTES -->
 
 Grafico 1: unità trasportate da AFA per anno nel periodo 2004 – 2018 e contributo unitario
 
@@ -5976,7 +5818,6 @@ Accanto ai miglioramenti tecnico-operativi, AFA vuole agire verso il mercato al 
 A tal fine si ritiene necessario lo spostamento del terminale francese nell’area di Lione ed il parallelo potenziamento della capacità ricettiva del Terminale di Orbassano, abbinando efficientemente aree attrezzate per il carico e lo scarico di carri Modalhor con aree intermodali a movimentazione verticale. I due terminali, in questo modello, assumono così la funzione non solo di raccolta e distribuzione di traffico regionale, ma anche di hub per la concentrazione e rilancio di trasporti a lunga percorrenza, ottimizzando i collegamenti come una sorta di “pipeline” ferroviaria.
 
 <!-- p. 344 -->
-<!-- entete-page: 344 COUR DES COMPTES -->
 
 Questo nuovo modello di esercizio avrà l’obiettivo di intercettare e trasferire su rotaia una quota crescente dei flussi di merce tra l’Europa sud-orientale (Italia, Europa dell’Est e Balcani) e l’Europa occidentale (Francia, UK ma anche Spagna e Portogallo), preparando di fatto la strada al futuro collegamento tra Torino e Lione, con una base di traffico già ottimizzato. Il nuovo tunnel di base, grazie alle superiori caratteristiche prestazionali, potrà fornire un ulteriore impulso al processo e consolidare i risultati di trasferimento modale, consentendo una capitalizzazione degli investimenti operati sulle Autostrade ferroviarie e sull’intermodalità dai due Paesi in questi anni.
 
@@ -6007,7 +5848,6 @@ Si nous considérons également les prévisions de trafic pour la période 01.01
 [^239]: 239 La 300 000e semi-remorque a été transportée au mois d’octobre 2016. 240 Source : Trenitalia, Compte-rendu des bénéfices environnementaux du Projet Autoroute Ferroviaire Alpine pour les Ministères du Transport et de l’Environnement, octobre 2016.
 
 <!-- p. 346 -->
-<!-- entete-page: 346 COUR DES COMPTES -->
 
 ###### Une tendance de développement avec une forte réduction des subventions publiques
 
@@ -6036,7 +5876,6 @@ En 2016, le service a connu une augmentation de la longueur des trains, passant 
 Malgré les gros problèmes soulignés ci-dessus, l’Autoroute Ferroviaire Alpine a, au cours de ces dernières années, repensé ses propres stratégies aussi bien envers le marché qu’envers les entreprises ferroviaires, obtenant ainsi d’excellents résultats si on les compare avec les objectifs, lesquels ont été par la force des choses réduits par des causes extérieures. La programmation des circulations a été adaptée au programme des travaux, afin de maintenir le plus haut taux de réalisation desdits travaux et d’offrir une meilleure continuité à la clientèle. Au cours de la période 2007-2015, 17 696 trains ont circulé, correspondant à un total de plus de 1,8 millions de train-km effectués, avec un résultat à hauteur de 98% par rapport au nombre de trains programmés (18 054) sur la même période241. La quantité de marchandises transportée globalement sur cette période peut être estimée à 6,3 millions de tonnes environ, sur un total transportable de 7,7 millions environ et un taux de saturation moyen égal à 82%, dépassant même les 90% pour la période 2013-2015.
 
 <!-- p. 348 -->
-<!-- entete-page: 348 COUR DES COMPTES -->
 
 ###### L’avenir de l’AFA
 
@@ -6099,7 +5938,6 @@ Parmi les établissements fusionnés, l’ONEMA a une place particulière compte
 [^242]: 242 Cette fusion laisse subsister l’Office national de la chasse et de la faune sauvage (ONCFS).
 
 <!-- p. 354 -->
-<!-- entete-page: 354 COUR DES COMPTES -->
 
 Or la Cour, à la suite de son contrôle de l’ONEMA en 2012243, avait mis en évidence de nombreuses défaillances, tant du point de vue de la gestion que de l’exercice de ses missions. Compte tenu de ces évolutions institutionnelles, il a paru utile de vérifier la manière dont, à la veille de la fusion, l’établissement avait suivi les recommandations de la Cour.
 
@@ -6134,7 +5972,6 @@ D’autres anomalies ont perduré. C’est notamment le cas de l’indemnité de
 [^245]: 245 Décret du 16 septembre 2015 modifiant l’annexe du décret n° 84-38 du 18 janvier 1984 fixant la liste des établissements publics de l’État à caractère administratif prévue au 2° de l'article 3 de la loi n° 84-16 du 11 janvier 1984. 246 L’arrêt Comptes de l’agence de l’eau Rhin-Meuse de la 7ème chambre de la Cour des comptes du 23 juin 2015 a confirmé cette analyse en considérant dans ses attendus que les paiements effectués étaient infondés en droit. 247 Le décret du 29 décembre 2015 a permis de régulariser cette situation en introduisant un complément à l’article 6 du décret de 2001. Il est entré en vigueur de manière rétroactive à sa parution pour une application au 1er août 2015.
 
 <!-- p. 356 -->
-<!-- entete-page: 356 COUR DES COMPTES -->
 
 La révision de la politique indemnitaire dans le cadre de l’AFB doit être l’occasion de corriger ces anomalies. À cet égard, le travail sur les conditions d’attribution du nouveau régime indemnitaire tenant compte des fonctions, des sujétions, de l’expertise et de l’engagement professionnel, aux agents des corps du ministère de l’environnement devra conduire à la suppression des différentes primes préexistantes au sein des établissements fusionnés.
 
@@ -6173,7 +6010,6 @@ L’organisation du temps de travail au sein de l’ONEMA était surtout rendue 
 [^248]: 248 Une révision a été amorcée en 2013 (mise en place d’un groupe de travail interservices) et adoptée en juillet 2014. Ce nouveau règlement intérieur, complété par une instruction générale sur le temps de travail (IGTT) est entré en vigueur le 1er janvier 2015.
 
 <!-- p. 358 -->
-<!-- entete-page: 358 COUR DES COMPTES -->
 
 La possibilité d’opter pour la semaine de quatre jours n’apparaît donc plus compatible avec la nécessité d’assurer une continuité du service sur le terrain. Elle devrait être supprimée dans le cadre de l’AFB.
 
@@ -6206,7 +6042,6 @@ La détermination du siège de l’Agence constitue un élément important de sa
 [^250]: 250 Cette mutualisation n’a pas été prévue par la loi relative à la reconquête de la biodiversité, des paysages et de la nature mais a été annoncée dans une lettre de la ministre en juin 2016.
 
 <!-- p. 360 -->
-<!-- entete-page: 360 COUR DES COMPTES -->
 
 ###### B - Une allocation des moyens qui devra correspondre aux enjeux locaux
 
@@ -6239,7 +6074,6 @@ La police de l’eau est l’un des instruments visant à assurer le bon état d
 En dépit d’évolutions réglementaires intervenues dans le domaine de la police de l’eau depuis 2012 (cf. infra), l’exercice de cette mission par les services départementaux de l’ONEMA a continué de connaître des difficultés de mise en œuvre.
 
 <!-- p. 362 -->
-<!-- entete-page: 362 COUR DES COMPTES -->
 
 ###### Les évolutions de la police de l’eau depuis 2012
 
@@ -6274,7 +6108,6 @@ Source : Cour des comptes d’après ONEMA
 [^255]: 255 Ce travail a mobilisé environ 0,5 ETP par service en 2015.
 
 <!-- p. 364 -->
-<!-- entete-page: 364 COUR DES COMPTES -->
 
 Le maintien de la pression de contrôle est donc un enjeu important pour l’AFB, qui a hérité de la mission de police de l’environnement. Cette mission est d’autant plus stratégique qu’elle contribue très largement à alimenter la connaissance des milieux et donc le dispositif de rapportage européen sur l’état des eaux, le système d’information sur l’eau.
 
@@ -6309,7 +6142,6 @@ La Cour formule trois recommandations :
 <!-- /tableau -->
 
 <!-- p. 366 -->
-<!-- entete-page: 366 COUR DES COMPTES -->
 
 ###### RÉPONSE DE LA MINISTRE DE L’ENVIRONNEMENT, DE
 
@@ -6358,7 +6190,6 @@ Cela étant, certaines formulations justifient de notre part des remarques ou co
 La « Présentation » de l’insertion resitue bien le contexte très particulier qui est celui de l’Office depuis 2014-2015, avec son intégration désormais imminente dans l’Agence française pour la biodiversité, contexte qui n’était pas celui qui prévalait au moment du précédent contrôle, en 2012. Cela explique pour beaucoup d’aspects la mise en œuvre qualifiée de « partielle » des précédentes recommandations de la Cour, ce qui n’est cependant pas exclusif de progrès substantiels. On peut donc regretter que cette insertion s’attache de façon quasi exclusive à « ce qui reste à faire », des précisions pouvant être apportées sur les raisons qui justifient cela dans un certain nombre de cas, en omettant largement « ce qui a été fait ». Les observations détaillées qui suivent visent donc, notamment, à apporter ces éléments complémentaires d’appréciation.
 
 <!-- p. 368 -->
-<!-- entete-page: 368 COUR DES COMPTES -->
 
 ###### En ce qui concerne l’amélioration de la gestion des ressources humaines (I)
 
@@ -6391,7 +6222,6 @@ L’application d’un taux uniforme de l’indemnité de sujétion pour les age
 Enfin, la Cour estime que « la politique de rémunération de l’ONEMA n’a pas connu de modération significative. Dans la mesure où l’effectif actuel de l’AFB est constitué à 72 % d’anciens agents de l’ONEMA […], la nouvelle Agence risque de faire face à une masse salariale en augmentation régulière ». Dans la réalité, toutefois, l’augmentation du traitement brut et du régime indemnitaire/ETP des ATE et TE, soulignée par la Cour, est corrélée à celle du régime indiciaire, due à l’avancement, dans un contexte de réduction des effectifs et de non-remplacement, donc d’accroissement de l’âge moyen et de l’ancienneté moyenne des agents. Réglementairement, la mise en place du régime indemnitaire tenant compte des fonctions, des sujétions, de l'expertise et de l'engagement professionnel (RIFSEEP) s’accompagnera du maintien de la rémunération et prendra en compte cette augmentation.
 
 <!-- p. 370 -->
-<!-- entete-page: 370 COUR DES COMPTES -->
 
 ###### C – Une organisation du temps de travail à revoir
 
@@ -6426,7 +6256,6 @@ Cela étant, et cela fait également référence à la recommandation n° 2, s�
 Globalement, ce chapitre pose la question de l’adéquation entre les effectifs « locaux » (surtout départementaux) de l’Onema et les « enjeux » environnementaux des territoires concernés. Cette préoccupation est bien évidemment totalement légitime, et c’est la raison pour laquelle, d’ailleurs, l’Office s’est engagé en 2014 dans le travail de cartographie des effectifs évoqué.
 
 <!-- p. 372 -->
-<!-- entete-page: 372 COUR DES COMPTES -->
 
 Néanmoins, il est nécessaire de souligner que l’insuffisance d’évolution découle de difficultés liées à la convergence de plusieurs causes :
 
@@ -6471,7 +6300,6 @@ Depuis 2004, considérant que sa politique de lutte contre le tabagisme aurait u
 [^257]: 257 Cour des comptes, Rapport public annuel 2013, Tome 1. Le soutien de l’État aux débitants de tabac : des aides injustifiées, p. 583-620. La Documentation française, février 2013, 657 p., disponible sur www.ccomptes.fr
 
 <!-- p. 376 -->
-<!-- entete-page: 376 COUR DES COMPTES -->
 
 Le troisième contrat d’avenir est arrivé à son terme fin 2016. La Cour a constaté que la plupart des recommandations qu’elle avait émises en 2013 n’a pas été mise en œuvre258 et souligne que ce troisième contrat n’a pas corrigé les défauts relevés en 2013 : les dispositifs sont toujours nombreux, peu ciblés et insuffisamment contrôlés (I), alors que les revenus des débitants continuent d’augmenter et que le nombre d’établissements en difficulté apparaît limité (II) ; le nouveau protocole d’accord signé par l’État le 15 novembre 2016 avec la Confédération des buralistes pour la période 2017-2021 tout en comportant quelques améliorations ne pose pas les bases de l’indispensable refondation de la politique de soutien à la profession (III).
 
@@ -6502,7 +6330,6 @@ Le directeur régional des Douanes peut également attribuer par appel à candid
 [^259]: 259 L’article 70 de la loi du 12 mai 2009 de simplification et de clarification du droit et d’allègement des procédures a transféré aux maires la compétence d’autoriser le déplacement d’un débit au sein d’une même commune. 222 demandes ont été examinées en 2015 et 140 autorisées.
 
 <!-- p. 378 -->
-<!-- entete-page: 378 COUR DES COMPTES -->
 
 - des débits de tabac spéciaux peuvent être attribués au titulaire d’un contrat de concession d’occupation du domaine public, au responsable du domaine public géré en régie ou au titulaire exclusif d’un droit d’exercer une activité commerciale dans une enceinte non librement accessible au public. Un exemple est la vente de cigarettes par les magasins Relay H ou les supérettes Monop dans les gares, qui vendent essentiellement par ailleurs de la presse et du « snacking ».
 
@@ -6545,7 +6372,6 @@ Le déséquilibre démographique de ce régime va s’accroître, pesant de ce f
 [^261]: 261 La remise nette est égale à la remise brute (part du produit de la vente du tabac qui revient aux débitants) moins le droit de licence et la cotisation au régime d’allocation viagère des débitants de tabac.
 
 <!-- p. 380 -->
-<!-- entete-page: 380 COUR DES COMPTES -->
 
 ###### Graphique n° 1 : évolution démographique du RAVGDT
 
@@ -6584,7 +6410,6 @@ Les trois contrats d’avenir successifs insistent sur la nécessité pour les b
 La poursuite de cet objectif emprunte plusieurs voies : des démarches volontaristes de l’administration visant à articuler diversification de l’activité des débits et services publics ; des initiatives privées émanant des débitants ou portées par la Confédération des buralistes ; la création, dans le cadre du 3ème contrat d’avenir, d’une prime de service public de proximité (PSPP). Son coût s’est élevé à 6,7 M€ en 2015.
 
 <!-- p. 382 -->
-<!-- entete-page: 382 COUR DES COMPTES -->
 
 Cette prime263 est accordée aux débitants offrant au moins quatre des neuf services listés par l’arrêté du 22 octobre 2012264 et dont le chiffre d’affaires annuel réalisé sur la vente de tabac est inférieur à 300 000 €. Elle s’élève à 1 500 € par an pour les débits implantés dans les communes de moins de 1 500 habitants et à 1 000 € pour les autres communes.
 
@@ -6623,7 +6448,6 @@ La remise compensatoire a également été réformée dans le cadre du 3ème con
 [^265]: 265 Les départements dits en difficulté sont ceux dont le montant annuel des livraisons de tabac manufacturé est inférieur d’au moins 5 % à celui de 2002.
 
 <!-- p. 384 -->
-<!-- entete-page: 384 COUR DES COMPTES -->
 
 <!-- tableau id=p384-t207 pages=384 -->
 - **Titre** : Tableau n° 1 : les aides budgétaires de l’État pendant les trois contrats d’avenir (en M€)
@@ -6678,7 +6502,6 @@ Cette politique de hausse du taux de la remise a favorisé les débits qui ont l
 L’augmentation des revenus qui en a résulté, + 726 M€ au cours des quatre premières années du 3ème contrat d’avenir, a plus que compensé la baisse des crédits budgétaires sur la période (- 256,5 M€). Ce mouvement, avec la hausse du taux de la remise nette et la réduction de la part de la remise compensatoire dans les aides budgétaires au revenu, s’est opéré au détriment d’un ciblage sur les débits en difficulté.
 
 <!-- p. 386 -->
-<!-- entete-page: 386 COUR DES COMPTES -->
 
 ###### 3 - Un contrôle insuffisant
 
@@ -6719,7 +6542,6 @@ Malgré la baisse des ventes de tabac, les revenus tirés de celles-ci par les d
 Le chiffre d’affaires moyen lié à l’activité de vente au détail du tabac a augmenté de 15,5 % pendant le premier contrat d’avenir. Il a cru de 20,5 % au cours du 2ème contrat d’avenir. Au cours des quatre premières années du 3ème contrat, de 2012 à 2015, la hausse s’est poursuivie, quoiqu’à un rythme plus modéré de 7,8 %.
 
 <!-- p. 388 -->
-<!-- entete-page: 388 COUR DES COMPTES -->
 
 <!-- tableau id=p388-t212 pages=388 -->
 - **Titre** : Tableau n° 3 : évolution du chiffre d’affaires moyen et du nombre de débits
@@ -6763,7 +6585,6 @@ Un seul des départements considéré comme en difficulté en 2012 et en 2015, l
 [^269]: 269 Travaux de l’Observatoire des territoires (Commissariat général à l'égalité des territoires - CGET) pour la DGDDI.
 
 <!-- p. 390 -->
-<!-- entete-page: 390 COUR DES COMPTES -->
 
 La situation individuelle des buralistes peut s’apprécier à partir de l’évolution des bénéficiaires de la remise compensatoire. En 2015, moins de 1 500 débitants ont été éligibles à cette aide dans les 24 départements (frontaliers ou en difficulté) concernés et parmi eux, seuls 895 avaient un chiffre d’affaires inférieur à 300 000 €.
 
@@ -6790,7 +6611,6 @@ Pour mieux documenter les évolutions du réseau des débitants, des travaux plu
 [^270]: 270 FCGA, Chiffres et commentaires. Cahier n° 21, octobre 2015.
 
 <!-- p. 392 -->
-<!-- entete-page: 392 COUR DES COMPTES -->
 
 Au final, l’évolution des revenus des commerçants continue d’être dynamique. Elle est notamment favorisée par la hausse du prix de vente du tabac qui se répercute sur le chiffre d’affaires des débitants et par l’augmentation du taux de remise. Le soutien budgétaire et le niveau atteint de la remise interrogent d’autant plus qu’ils peuvent désinciter à la recherche d’autres sources de revenus, commerciaux en particulier.
 
@@ -6831,7 +6651,6 @@ Les autres dispositifs sont marginalement réformés :
 Au total, ces diverses réformes devraient aboutir à une baisse des dépenses budgétaires.
 
 <!-- p. 394 -->
-<!-- entete-page: 394 COUR DES COMPTES -->
 
 ###### 2 - Une hausse sans précédent de la remise nette qui pourrait peser à terme sur les finances publiques
 
@@ -6872,7 +6691,6 @@ Les différents contrats d’avenir, comme le nouveau protocole d’accord, ont 
 Il n’existe ainsi pas d’outil de connaissance de l’ensemble des revenus des commerçants qui tiennent un débit de tabac – alors que cela est possible comme le montrent les travaux conduits par la direction générale des finances publiques (DGFiP) mi-2016 –, si bien que la politique de soutien au revenu est conduite en aveugle.
 
 <!-- p. 396 -->
-<!-- entete-page: 396 COUR DES COMPTES -->
 
 Il n’existe pas non plus d’outil permettant de réfléchir à l’implantation géographique des débits et à l’évolution souhaitable du réseau. Cela est d’autant plus regrettable que le 3ème contrat d’avenir a abrogé le principe du gel de créations de nouveaux débits et que « des débits de tabac sont implantés sur décision du directeur régional des douanes territorialement compétent après avis des organisations représentant dans le département concerné la profession des débitants de tabac ». La DGDDI a demandé en 2016 au CGET de produire des cartes sur l’implantation des débits mais ce travail demeure trop exceptionnel.
 
@@ -6909,7 +6727,6 @@ La lutte contre les trafics passe essentiellement par les contrôles effectués 
 [^272]: 272 Interdiction de la publicité pour le tabac y compris dans le débit ; interdiction de la vente aux mineurs ; obligation de suivre des formations lors de la signature et du renouvellement du contrat de gérance. 273 Commission européenne, Attitudes of Europeans towards tobacco and electronic cigarettes. Special eurobarometer 429, 2015.
 
 <!-- p. 398 -->
-<!-- entete-page: 398 COUR DES COMPTES -->
 
 2015) et maintient sa recommandation d’affiner la mesure des incidences des mouvements de prix sur les ventes hors réseau274.
 
@@ -6951,7 +6768,6 @@ En conséquence, la Cour invite les pouvoirs publics à réfléchir aux modalit�
 <!-- /tableau -->
 
 <!-- p. 402 -->
-<!-- entete-page: 402 COUR DES COMPTES -->
 
 ###### RÉPONSE COMMUNE DU MINISTRE DE L’ÉCONOMIE ET DES FINANCES ET DU SECRÉTAIRE CHARGÉ DU BUDGET
 
@@ -6992,7 +6808,6 @@ Le protocole permet en effet un renforcement du ciblage des aides sur les débit
 - Le dispositif d’indemnité de fin d’activité est également réformé. Il sera réservé, dans la limite d’un contingent de 100 dossiers par an (160 actuellement), aux seuls débitants ayant pris leur fonction avant le 1er janvier 2018. Si les conditions actuelles d’attribution sont maintenues pour les débitants entrés en fonction avant le 1er janvier
 
 <!-- p. 404 -->
-<!-- entete-page: 404 COUR DES COMPTES -->
 
 2002, elles sont révisées pour ceux ayant pris leur fonction à partir du 1er janvier 2002 : le montant de l’aide est plafonné à 80 000 €, et l’évolution du chiffre d’affaires est appréciée par rapport à une année de référence complète suivant celle d’entrée en fonction du débitant.
 
@@ -7033,7 +6848,6 @@ Il permet également d’assurer une mise en œuvre efficace des règles de publ
 Enfin, le monopole des débitants contribue à contenir les trafics illégaux de tabacs écoulés en dehors du réseau des buralistes et à faciliter leur détection dès que les tabacs sont vendus en dehors de ce réseau. Nous considérons donc que ce principe doit être maintenu
 
 <!-- p. 406 -->
-<!-- entete-page: 406 COUR DES COMPTES -->
 
 ###### RÉPONSE DU PRÉSIDENT DE LA CONFÉDÉRATION DES BURALISTES
 
@@ -7084,7 +6898,6 @@ Il ne s’agit pas du « revenu » en tant que tel, il conviendrait de parler de
 Même remarque qu’au paragraphe précédent (A.)
 
 <!-- p. 408 -->
-<!-- entete-page: 408 COUR DES COMPTES -->
 
 \2. La contribution au régime d’allocation viagère des gérants de débits de tabac
 
@@ -7157,7 +6970,6 @@ Il ne s’agit pas du « revenu » en tant que tel, il conviendrait de parler de
 Dans ce paragraphe, il est indiqué que les tentatives de diversification dans le champ des services publics se traduisent par des
 
 <!-- p. 410 -->
-<!-- entete-page: 410 COUR DES COMPTES -->
 
 « résultats mitigés ». Effectivement, comme évoqué plus haut, l’Etat n’a pas proposé d’autres pistes en ce sens.
 
@@ -7204,7 +7016,6 @@ Indiquer que les dispositifs sont marginalement réformés n’est pas cohérent
 Au total, ces diverses réformes vont aboutir de manière certaine (et non au conditionnel) à une diminution des dépenses budgétaires significative par rapport au dernier contrat d’avenir.
 
 <!-- p. 412 -->
-<!-- entete-page: 412 COUR DES COMPTES -->
 
 \2. Une hausse sans précédent de la remise nette qui pourrait peser à terme sur les finances publiques
 
@@ -7259,7 +7070,6 @@ Caractéristique spécifique, la CIPAV avait formé depuis 1959 avec deux autres
 [^276]: 276 Dénommés depuis le 1er janvier 2016 micro-entrepreneurs. 277 La CAVOM, caisse d’assurance-vieillesse des officiers ministériels, et la CAVEC, caisse d’assurance-vieillesse des experts comptables.
 
 <!-- p. 416 -->
-<!-- entete-page: 416 COUR DES COMPTES -->
 
 Lors d’un contrôle mené en 2012-2013, Cour avait constaté les graves dysfonctionnements de la CIPAV dont elle avait rendu compte au rapport public annuel 2014279. Elle soulignait que le « groupe Berri », paralysé par une gouvernance floue, avait été lourdement défaillant dans de nombreux domaines : la gestion des placements, médiocre et peu transparente, la mise en œuvre des règles de la commande publique, systématiquement non respectées, et le pilotage de la mise à niveau des systèmes d’information, marqué à la fois par une extrême dérive des coûts (dépassant plus de dix fois les prévisions) et par la persistance de difficultés majeures. Dans ce contexte, la Cour avait mis en évidence la qualité déplorable du service rendu aux assurés à toutes les étapes du processus de gestion de leur retraite : erreurs dans les affiliations et le calcul des cotisations dues, sécurité insuffisante dans le recouvrement, retards importants dans la liquidation des pensions, suivi lacunaire des dossiers contentieux, communication avec les assurés particulièrement insatisfaisante.
 
@@ -7290,7 +7100,6 @@ L’administration a cependant choisi de ne pas prendre de mesures immédiates m
 L’attentisme de la CIPAV et de sa tutelle après le contrôle de la Cour n’a pas seulement fait prendre du retard au redressement de la caisse. Il en a aggravé la situation. Ainsi, les évolutions du système informatique ont été brutalement stoppées. Des agents en place à des postes-clés ont quitté la caisse dans ce climat d’incertitude sur son évolution.
 
 <!-- p. 418 -->
-<!-- entete-page: 418 COUR DES COMPTES -->
 
 ###### 2 - Les dissensions internes au « groupe Berri »
 
@@ -7329,7 +7138,6 @@ Pour autant, l’action engagée a comporté différentes lacunes. D’une part,
 [^282]: 282 Renouvelé par moitié en janvier 2015, le conseil d’administration a nommé son précédent président « président honoraire », en mars 2015. Cette nomination a été invalidée par le TGI de Paris, saisi par des affiliés, dans un jugement du 19 juillet 2016, car non prévue par les statuts.
 
 <!-- p. 420 -->
-<!-- entete-page: 420 COUR DES COMPTES -->
 
 L’action de redressement engagée s’est accompagnée d’une augmentation substantielle des effectifs entre 2012 et 2015 (de 268,9 à 290,4 ETP, soit + 8 %), qui a principalement bénéficié aux fonctions administratives plutôt qu’aux services de gestion technique. Un climat social tendu n’a pas permis de fait d’ouvrir une véritable réflexion sur la productivité des agents (sauf à l’accueil téléphonique). Celle-ci demeure affectée par un absentéisme élevé, en particulier au service des prestations où il atteint en moyenne 8 % de l’effectif.
 
@@ -7364,7 +7172,6 @@ La situation de la CIPAV souligne la difficulté des caisses de retraite de prof
 Afin de rétablir un accueil téléphonique très dégradé, la direction a pris, dans un premier temps, une série de dispositions en interne : un suivi de la productivité individuelle a été instauré et un outil de pilotage permettant de mieux dimensionner les effectifs en fonction des pics d’activité a été mis en place. Par ailleurs, à partir de décembre 2015, une partie des appels portant sur les cotisations a été externalisée auprès de la Mutualité sociale agricole (MSA), suivie début 2016 par une partie de ceux relatifs aux prestations.
 
 <!-- p. 422 -->
-<!-- entete-page: 422 COUR DES COMPTES -->
 
 Ces différentes mesures, en particulier l’externalisation, ont permis une amélioration du taux de décrochés, d’abord dans le domaine des cotisations, puis dans celui des prestations. Ainsi pour les cotisations, le taux de décrochés global (y compris par serveur vocal) pour les trois premiers trimestres 2016 atteint 74 %, au lieu de 27 % en 2014 et 41 % en 2015. Toutefois, le taux de décrochés par téléconseiller demeure inférieur, se situant à 47 % pour 2016. Pour les prestations284, le taux de décrochés global était de 9 % en 2014 et de 7 % en 2015, mais a atteint 51 % pour 2016. Le nombre d’appels traités quotidiennement par agent, entre 26 et 39 en moyenne selon les mois, est cependant faible, dans un contexte de diminution du nombre d’appels entrants et d’augmentation des effectifs (les 14 ETP consacrés par la MSA à cette mission s’ajoutant aux 18 déjà présents à la CIPAV).
 
@@ -7406,7 +7213,6 @@ Alors que le nombre de pensions liquidées augmente depuis 2013, les délais de 
 Selon la caisse, ses performances modestes tiennent au profil de ses assurés, aux carrières souvent heurtées et complexes, mais ces résultats sont également à relier à la faiblesse de ses outils et processus. En outre, le nombre de dossiers traités par agent est faible285 par rapport aux autres sections.
 
 <!-- p. 424 -->
-<!-- entete-page: 424 COUR DES COMPTES -->
 
 ###### Une action sociale tardivement encadrée
 
@@ -7445,7 +7251,6 @@ Comme le montre l’exemple de la taxation d’office parfois appliquée à tort
 [^286]: 286 La CIPAV calcule des taux de recouvrement hors taxation d’office, qui s’élèvent encore à 12,1 % dans le régime de base et 18,5 % dans le régime complémentaire. Le RSI, confronté à une problématique voisine, effectue un calcul analogue et affiche des taux inférieurs (8,8 %, tous régimes).
 
 <!-- p. 426 -->
-<!-- entete-page: 426 COUR DES COMPTES -->
 
 Pour l’affiliation des professions libérales, elle reçoit, via la CNAVPL, les données nécessaires du Centre national d’immatriculation commune (CNIC) d’Auray. Or, dans 17 % des cas, celles-ci doivent être retraitées pour partie manuellement. Pour l’affiliation des auto-entrepreneurs, la caisse utilise un flux de données en provenance de l’ACOSS, lui aussi porteur d’anomalies telles que l’utilisation d’un code inconnu pour décrire la profession de l’affilié. Il présente de nombreuses discordances avec celui émanant du CNIC. Par ailleurs, la caisse reçoit des différentes URSSAF, via la CNAVPL, des flux de données portant sur les radiations d’affiliés peu homogènes et lacunaires. Un très grand nombre de données injectées dans le système d’information sont considérées comme non valides ou inutilisables sans que la CIPAV ne réagisse.
 
@@ -7476,7 +7281,6 @@ La CIPAV doit toujours composer avec un outil informatique incomplet et défaill
 [^290]: 290 Elle considère désormais que la notion de « plus faible cotisation non nulle » peut juridiquement être comprise en référence à tous les cas de figure possibles, y compris celui d’une cotisation volontairement réduite. 291 À titre d’exemple, sur les 3 850 signalements d’erreurs demeurant non résolues fin 2014, 1 158 restaient encore en instance de traitement au début de l’année 2016.
 
 <!-- p. 428 -->
-<!-- entete-page: 428 COUR DES COMPTES -->
 
 Un schéma directeur recense cependant désormais les évolutions nécessaires pour disposer d’un système d’information à hauteur des besoins. Elles s’avèrent coûteuses et repoussent à un horizon loin d’être immédiat le règlement de toutes les difficultés rencontrées.
 
@@ -7515,7 +7319,6 @@ Les assurés ainsi affiliés dorénavant au régime de base du RSI, désormais u
 [^293]: 293 Ce dispositif permettra à compter du 1er juillet 2017 à un assuré ayant cotisé dans plusieurs régimes ayant les mêmes règles (régime général des salariés, régime social des indépendants, mutualité sociale agricole pour les salariés agricoles) de demander la liquidation de l’ensemble de sa retraite au dernier régime auquel il aura été affilié.
 
 <!-- p. 430 -->
-<!-- entete-page: 430 COUR DES COMPTES -->
 
 ###### B - Une absence d’études préalables
 
@@ -7552,7 +7355,6 @@ En tout état de cause, définir les professions concernées en fonction de la c
 Cette réforme revient à transférer d’une caisse à la gestion défaillante – la CIPAV – à un régime lui-même très fragile – le RSI – la gestion des droits des membres des professions libérales concernées.
 
 <!-- p. 432 -->
-<!-- entete-page: 432 COUR DES COMPTES -->
 
 Elle ne peut que déstabiliser davantage la CIPAV en cours de redressement. Certes, à moyen terme, la caisse pourrait voir sa gestion facilitée par la réduction du nombre de ses affiliés et sa gouvernance facilitée par la plus grande cohérence de son périmètre. Mais certains choix lourds, récemment faits, seront nécessairement à remettre en cause, qu’il s’agisse de l’évolution des systèmes d’information, de l’équilibre du régime complémentaire, ou du dimensionnement des effectifs de la caisse qui seront à adapter à une perspective d’attrition. Dans une phase transitoire, la caisse pourrait avoir à gérer un flux de sollicitations lié au transfert d’un grand nombre d’affiliés, alors même qu’elle peine à traiter le flux actuel des demandes.
 
@@ -7581,7 +7383,6 @@ La redéfinition soudaine et sans aucune concertation préalable du périmètre 
 [^296]: 296 Cour des comptes, Rapport annuel sur l’application des lois de financement de la sécurité sociale pour 2012, chapitre VII, p. 197-230, Le régime social des indépendants et l’interlocuteur social unique. La Documentation française, septembre 2012, 608 p., disponible sur www.ccomptes.fr
 
 <!-- p. 434 -->
-<!-- entete-page: 434 COUR DES COMPTES -->
 
 Le RSI de son côté apparaît comme une institution guère moins fragile et guère plus performante que la CIPAV, confrontée comme elle à des insuffisances multiples dans la qualité du service rendu aux assurés.
 
@@ -7613,7 +7414,6 @@ La Cour formule ainsi les recommandations suivantes :
 Destinataire n’ayant pas répondu Président de la Caisse d’assurance vieillesse des experts-comptables et des commissaires aux comptes (CAVEC)
 
 <!-- p. 436 -->
-<!-- entete-page: 436 COUR DES COMPTES -->
 
 ###### RÉPONSE COMMUNE DU MINISTRE DE L’ÉCONOMIE ET DES FINANCES, DE LA MINISTRE DES AFFAIRES SOCIALES ET DE LA SANTÉ ET DU SECRÉTAIRE D’ÉTAT CHARGÉ DU BUDGET
 
@@ -7638,7 +7438,6 @@ S’agissant des missions de service public assurées par la CIPAV, des amélior
 Tout en saluant ces premiers résultats indéniables, nous ne pouvons que partager les recommandations de la Cour visant au renforcement du pilotage des ressources humaines, à la remise à niveau du système informatique et à la mise en œuvre d’une politique de suivi et de maîtrise des coûts. Plus généralement, les défis restent nombreux pour la CIPAV et, si la nouvelle équipe dirigeante a dans un premier temps dû se concentrer sur la nécessaire reprise en main de la caisse tout en garantissant la continuité de l’activité, l’approfondissement indispensable de sa démarche de redressement nécessite impérativement l’élaboration d’un plan stratégique portant sur plusieurs années, pour résorber définitivement l’ensemble des dysfonctionnements relevés par la Cour. Cet effort est bien évidemment soutenu activement par la tutelle, qui ne saurait cependant se substituer à l’équipe dirigeante de la caisse dans l’accomplissement de ses missions de service public. Nos services s’attachent dans ce cadre à suivre régulièrement et au plus haut niveau les actions de redressement entreprises par les équipes de la CIPAV.
 
 <!-- p. 438 -->
-<!-- entete-page: 438 COUR DES COMPTES -->
 
 S’agissant de la réforme prévue par l’article 50 du projet de loi de financement de la sécurité sociale (LFSS) pour 2017, celle-ci participe d’un objectif plus général d’amélioration et de simplification de la couverture vieillesse des travailleurs non-salariés. En effet, le maintien d’une segmentation juridique en matière de sécurité sociale entre les professions artisanales, industrielles et commerciales d’une part et certaines professions de services qui relèvent aujourd’hui du régime des professions libérales d’autre part apparait complexe et inadapté aux évolutions de ces métiers, au regard du large continuum qui existe aujourd’hui entre l’ensemble de ces activités. En particulier, cette situation conduit à des différences de cotisations et de droits à retraite marquées pour des activités pourtant très proches. Il convient de souligner que, lors des débats devant le parlement, cet article a fait l’objet d’un large consensus, les deux assemblées ayant adopté cet article sans modification autre que rédactionnelle.
 
@@ -7667,7 +7466,6 @@ L’annonce d’une nouvelle mission en 2016 a par conséquent été jugée par 
 L’objectif de la mission menée en 2016 était en effet d’« apprécier comment avait évolué la gestion de l’organisme » depuis le précédent contrôle de la Cour et d’« évaluer dans quelle mesure il avait été remédié aux graves défaillances constatées ».
 
 <!-- p. 440 -->
-<!-- entete-page: 440 COUR DES COMPTES -->
 
 Dans ce contexte, et sans même connaître la teneur du rapport définitif de la mission menée en 2016297, le choix de la Cour de consacrer une nouvelle fois une partie de son rapport public annuel à la situation de la CIPAV ne pouvait qu’être accueilli favorablement.
 
@@ -7726,7 +7524,6 @@ Tant sur le plan de la méthodologie, de l’organisation et de la gouvernance q
 - « Un accueil téléphonique en voie d’amélioration » avec des taux de décroché qui sont passés de 27 % en 2014 à 74 % en 2016 pour la partie cotisations et de 9 % en 2014 à 51 % en 2016 pour la partie prestations ;
 
 <!-- p. 442 -->
-<!-- entete-page: 442 COUR DES COMPTES -->
 
 - « des efforts dans la gestion du courrier » avec un stock de courrier en attente de numérisation stabilisé à 5 000 unités, soit en moyenne une semaine de traitement, contre 35 000 en janvier 2015 ;
 
@@ -7785,7 +7582,6 @@ La définition d’une nouvelle politique d’action sociale encadrée à traver
 [^300]: 300 La moitié des mandats des 26 administrateurs titulaires de la CIPAV arrivaient à échéance fin 2015.
 
 <!-- p. 444 -->
-<!-- entete-page: 444 COUR DES COMPTES -->
 
 La cour affirme par ailleurs que certaines décisions rendues dans le cadre de l’action sociale « paraissent insuffisamment fondées », affirmation basée exclusivement sur l’analyse d’une opération menée en 2015.
 
@@ -7830,7 +7626,6 @@ La fiabilisation des données est en effet essentielle à la poursuite de l’am
 [^302]: 302 La Cour confirme cette information en indiquant que la DSS « soutient désormais l’interprétation de la CIPAV ».
 
 <!-- p. 446 -->
-<!-- entete-page: 446 COUR DES COMPTES -->
 
 ###### 2.2 Une réforme gouvernementale qui apparaît aussi précipitée que risquée
 
@@ -7875,7 +7670,6 @@ La CIPAV est l'une des 10 sections de l’OAAVPL (Organisation Autonome d’Assu
 [^303]: 303 Article L. 641-2 du CSS : « I.- La Caisse nationale d’assurance vieillesse des professions libérales a pour rôle : 1° D’assurer la gestion du régime d’assurance vieillesse de base des professionnels libéraux et la gestion des réserves du régime, dans les conditions prévues au présent titre. Elle établit à cette fin le règlement du régime de base, qui est approuvé par arrêté du ministre chargé de la sécurité sociale ; 2° D’animer et de coordonner l’action des sections professionnelles ; 3° D’exercer une action sociale et d’assurer la cohérence de l’action sociale des sections professionnelles ; 4° De coordonner et d’assurer la cohésion de l’organisation autonome d’assurance vieillesse des professions libérales, de donner son avis aux administrations intéressées au nom de l’organisation autonome d’assurance vieillesse des professions libérales et de la représenter auprès des pouvoirs publics et des autres organisations de protection sociale ainsi qu’auprès des chambres et des ordres professionnels, associations, syndicats professionnels et de leurs unions et fédérations ou des autres organismes représentatifs ;
 
 <!-- p. 448 -->
-<!-- entete-page: 448 COUR DES COMPTES -->
 
 Il est fait mention, au II. B. 1. de l’insertion, du rôle de la CNAVPL dans la réception de données du CNIC, de l'ACOSS et des URSSAF qu'elle adresse ensuite aux différentes sections.
 
@@ -7916,7 +7710,6 @@ La CNAVPL réaffirme sa solidarité naturelle pour l'une de ses sections, son é
 Je souhaite tout d’abord souligner les efforts et progrès importants accomplis ces dernières années par le RSI dans la qualité de service fourni à l’assuré et au cotisant. Ils sont caractérisés par une amélioration des indicateurs de résultat portant tant sur le champ des cotisations et recouvrement que de prestations notamment dans le domaine retraite, comme le montrent les différentes données transmises à la Cour, ainsi que par la mise en œuvre réussie telles que le dispositif dit du « 3 en 1 » en matière d’appel et de calcul de cotisations.
 
 <!-- p. 450 -->
-<!-- entete-page: 450 COUR DES COMPTES -->
 
 La poursuite de cette dynamique d’amélioration de la qualité de service est au cœur des enjeux du RSI pour lui permettre de reconstruire une relation de confiance vis-à-vis de ses assurés et une image détériorée par les difficultés inhérentes à la mise en œuvre de l’ISU. Elle est formalisée à travers les 20 mesures définies par les Ministres en juin 2015 et une démarche d’engagements de services concrets du régime qui sous-tend l’ensemble COG 2016-2019.
 
@@ -7969,7 +7762,6 @@ La Cour regrette que sa recommandation portant sur une fusion des caisses du Gro
 Elle se demande par contre en quoi il aurait pu être dans l’intérêt de ses affiliés qu’elle fusionne avec les autres caisses du Groupe Berri, et en particulier avec la CIPAV, sachant que le principe de neutralité financière de la fusion pour le régime d’accueil pénalise très fortement les affiliés des régimes entrants, notamment en cas de démographies divergentes et de maturités décalées.
 
 <!-- p. 452 -->
-<!-- entete-page: 452 COUR DES COMPTES -->
 
 Ainsi, pour la CAVOM, sur la base d’études actuarielles effectuées en 2014, le coût d’une intégration à la CIPAV est apparu quatre fois plus élevé pour ses affiliés que celui d’un retour à l’équilibre de son régime de retraite complémentaire du fait d’écarts démographiques très importants et de degrés de maturité très éloignés.
 
@@ -8016,7 +7808,6 @@ Au sujet du progiciel utilisé par d’autres sections professionnelles de l’O
 Dans la mesure où les coûts d’exploitation et de maintenance du progiciel auquel la Cour se réfère sont également relativement onéreux, avec des perspectives de mutualisation limitées aux seuls développements futurs, le conseil d’administration de la CAVOM a pris la décision de continuer à utiliser l’applicatif RAM, conjointement avec la CIPAV.
 
 <!-- p. 454 -->
-<!-- entete-page: 454 COUR DES COMPTES -->
 
 RAM remplit, d’ores et déjà, les fonctions que la CAVOM attend de lui et, de surcroît, comporte davantage de fonctionnalités que le progiciel visé par la Cour.
 
@@ -8071,7 +7862,6 @@ Les prestations individuelles (famille, logement, handicap, accompagnement socia
 [^304]: 304 Le protocole 2010-2012 du 22 septembre 2010 et le protocole 2013-2015 du 23 octobre 2013 accordent des revalorisations statutaires et indemnitaires aux agents de la DGAC en contrepartie de suppressions d’emplois et de mesures de modernisation et de performance. Sur ce sujet, se reporter à l’insertion au rapport public annuel de février 2010 : Cour des comptes, Rapport public annuel 2010, Tome I. La gestion du personnel de la navigation aérienne : une organisation du travail opaque, des négociations sociales déséquilibrées, p. 75-102. La Documentation française, février 2010, 666 p., disponible sur www.ccomptes.fr
 
 <!-- p. 458 -->
-<!-- entete-page: 458 COUR DES COMPTES -->
 
 L’action sociale de la DGAC a fait l’objet d’une insertion au rapport public annuel de février 2013305. La Cour y relevait que ses structures étaient foisonnantes, que le montant alloué par le Parlement était inférieur aux dépenses effectives d’action sociale, que le ciblage de celle-ci ne permettait pas de satisfaire l’objectif de solidarité qu’elle était réputée poursuivre et que son organisation était trop complexe pour permettre un pilotage efficace par l’administration. Au vu de ces constats, la Cour formulait sept recommandations.
 
@@ -8117,7 +7907,6 @@ Ainsi, en 2015, la dépense moyenne d’action sociale représente 1 208 € par
 du montant de tout investissement immobilier soit consacrée à un équipement socio-culturel et sportif. 307 À titre de comparaison, le rapport du Contrôle général économique et financier et de l’Inspection générale des affaires sociales de 2011 consacré à l’action sociale dans la fonction publique de l’État chiffrait les dépenses d’action sociale du ministère de la justice à 274 €/agent, celles du ministère de l’éducation nationale à 41 €/agent, celles des services du Premier ministre à 297 €/agent. Les dépenses d’action sociale du ministère de l’économie et des finances étaient chiffrées à 954 €/agent, celles du ministère de l’intérieur à 308 €/agent. Le présent rapport public chiffre les dépenses d’action sociale du ministère de l’intérieur à 400 € par agent (cf. tome I). Inspection générale des affaires sociales et Contrôle général économique et financier, l’action sociale dans la fonction publique de l’État, octobre 2011, 215 p., disponible sur www.ladocumentationfrancaise.fr
 
 <!-- p. 460 -->
-<!-- entete-page: 460 COUR DES COMPTES -->
 
 Par ailleurs, la Cour constate que la gestion de l’action sociale est elle-même onéreuse au regard des prestations versées, avec 4,7 M€ de frais de gestion pour 8,13 M€ de prestations, soit un taux de 57,8 %, ce qui est démesuré.
 
@@ -8152,7 +7941,6 @@ Un plafond annuel de jours d’absence est autorisé, qui représente environ 16
 Par ailleurs, ce dispositif ne repose sur aucune base légale. Si les autorisations accordées aux représentants du personnel siégeant dans les instances de concertation (CCAS et CLAS) peuvent se rattacher aux dispositions réglementant l’exercice du droit syndical dans la fonction publique, il n’existe en revanche aucune disposition concernant les bénévoles, hormis le congé pour siéger comme représentant d’une association, prévu par la loi du 11 janvier 1984 portant dispositions statutaires relatives à la fonction publique de l’État qui autorise neuf jours seulement par an. Il conviendrait donc de mettre un terme aux ATAS ou, à défaut, de leur donner un cadre légal.
 
 <!-- p. 462 -->
-<!-- entete-page: 462 COUR DES COMPTES -->
 
 #### II - Une réforme qui manque son but
 
@@ -8193,7 +7981,6 @@ En conséquence, et contrairement à la priorité donnée à la solidarité par 
 Ces évolutions ne traduisent pas un recentrage de l’action sociale sur la solidarité. La tendance à développer le consumérisme et la billetterie s’est même encore renforcée, en réponse toutefois à des besoins exprimés par les agents. L’exploitation des données afin de mieux connaître les bénéficiaires et leurs attentes reste insuffisante.
 
 <!-- p. 464 -->
-<!-- entete-page: 464 COUR DES COMPTES -->
 
 #### III - Un réseau associatif à rationaliser et à mieux contrôler
 
@@ -8230,7 +8017,6 @@ Une convention entre la DGAC et le comité d’entreprise Aéroports de Paris (C
 [^309]: 309 Le nombre d’associations subventionnées est ainsi passé de 122 en 2008 (chiffre établi par un audit externe réalisé la même année) à 101 en 2012. 310 Réponse commune de la ministre de l’écologie, du développement durable et de l’énergie et du ministre délégué chargé des transports, de la mer et de la pêche, page 94 dans Cour des comptes, Rapport public annuel 2013, Tome I-2. La direction générale de l’aviation civile : une action sociale généreuse et coûteuse, p. 79-101. La Documentation française, janvier 2013, 547 p., disponible sur www.ccomptes.fr
 
 <!-- p. 466 -->
-<!-- entete-page: 466 COUR DES COMPTES -->
 
 En pratique, la Cour a constaté que la convention ne bénéficiait qu’à
 
@@ -8275,7 +8061,6 @@ Ni les prestations, ni l’organisation n’ont fait l’objet de rationalisatio
 En définitive, au regard du précédent contrôle, seule la recommandation de fermeture du centre de vacances « Le Bataillet » a été mise en œuvre.
 
 <!-- p. 468 -->
-<!-- entete-page: 468 COUR DES COMPTES -->
 
 La Cour déplore que les nombreux engagements pris par l’État lors du précédent contrôle n’aient pas été pleinement suivis d’effet, puisque quatre recommandations perdurent et trois nouvelles sont formulées :
 
@@ -8309,7 +8094,6 @@ La Cour déplore que les nombreux engagements pris par l’État lors du précé
 <!-- /tableau -->
 
 <!-- p. 470 -->
-<!-- entete-page: 470 COUR DES COMPTES -->
 
 ###### RÉPONSE COMMUNE DE LA MINISTRE DE L’ENVIRONNEMENT, DE L’ÉNERGIE ET DE LA MER, CHARGÉE DES RELATIONS INTERNATIONALES SUR LE CLIMAT ET DU SECRÉTAIRE D’ÉTAT CHARGÉ DES TRANSPORTS, DE LA MER ET DE LA PÊCHE
 
@@ -8342,7 +8126,6 @@ Nous confirmons que la DGAC entend rattacher le dispositif des ATAS « instituti
 Pour les représentants associatifs (présidents d’association ou de section, membres de bureau), il ressort de l’analyse juridique menée par la DGAC que la seule base légale existante serait le congé de représentation du bénévole d’une association, prévu par l’article 34 de la loi n° 84-16 du 11 janvier 1984, limité à neuf jours par an. La DGAC a saisi la direction générale de l’administration et de la fonction publique (DGAFP) de cette question afin de vérifier si, en dehors de ces dispositions législatives, il n’existait pas un autre fondement juridique autorisant des décharges spécifiques pour les représentants d'associations du secteur de l’action sociale. En fonction de la réponse apportée, la DGAC adaptera le dispositif en vigueur. Si aucun fondement juridique existant ne peut être utilisé, la DGAC procédera par voie de contractualisation en insérant une disposition dans les conventions établies entre l’administration et les associations concernées.
 
 <!-- p. 472 -->
-<!-- entete-page: 472 COUR DES COMPTES -->
 
 En second lieu, la Cour s’interroge sur la portée de l’évolution de l’action sociale entreprise par la DGAC.
 
@@ -8373,7 +8156,6 @@ La Cour pointe la stabilité de l’accompagnement social et des secours (qui ne
 Une réservation en droit de suite s’élève en effet en région parisienne à 90 000 € et en désignation unique à 25 000 €. La DGAC a néanmoins décidé de reprendre cette politique de réservation et trois nouvelles réservations de logement ont été décidées au cours du dernier trimestre 2016.
 
 <!-- p. 474 -->
-<!-- entete-page: 474 COUR DES COMPTES -->
 
 Enfin, la Cour s’interroge sur la rationalisation et le contrôle du réseau associatif.
 
@@ -8402,7 +8184,6 @@ La rationalisation nécessaire du tissu associatif sur lequel s’appuie la DGAC
 Concernant le contrôle et l’évaluation des associations, la DGAC souhaite renforcer le mouvement déjà amorcé au travers des nouvelles fonctions données aux correspondants sociaux régionaux et des formations à destination des acteurs locaux de l’action sociale. A ce titre, le protocole social qui vient d’être signé précise que « la mise en conformité du fonctionnement des associations avec les dispositions réglementaires en vigueur sera poursuivie ».
 
 <!-- p. 476 -->
-<!-- entete-page: 476 COUR DES COMPTES -->
 
 La DGAC veillera à définir des indicateurs simples afin de mesurer l’efficacité des actions menées par les associations nationales. Ces indicateurs pourront également s’appliquer aux associations locales de taille significative. La mise en œuvre du dispositif de suivi de l’action sociale collective tel qu’évoqué supra permettra la constitution de ces indicateurs et leur exploitation pour améliorer encore le pilotage de l’action sociale.
 
@@ -8443,7 +8224,6 @@ Cette aide complémentaire liée au quotient familial est importante (30 à 50 %
 Cette démarche se matérialise également dans la sélection de séjours présentant le meilleur rapport qualité/prix.
 
 <!-- p. 478 -->
-<!-- entete-page: 478 COUR DES COMPTES -->
 
 Au titre de l’année 2015, la part de subvention liée au QF s’est montée à 191 564 euros soit 21,5 % de l’utilisation de la subvention et la part liée à la subvention « familles nombreuses » à 10 881 euros (une subvention complémentaire est également appliquée pour les séjours d’enfants lorsque plusieurs enfants d’une même famille sont inscrits), soit un total de 202 445 euros soit 22,7 % de l’utilisation de la subvention.
 
@@ -8474,7 +8254,6 @@ Face à cette situation qui se dégrade, la Cour appelle à des mesures de redre
 [^315]: 315 Cf. rapport d’activité 2015 de l’agence régionale de santé (ARS) de Corse, disponible sur www.ars.corse.sante.fr.
 
 <!-- p. 480 -->
-<!-- entete-page: 480 COUR DES COMPTES -->
 
 #### I - Des situations financières dégradées en dépit de plusieurs plans de redressement
 
@@ -8513,7 +8292,6 @@ Source : Cour des comptes
 La situation financière de l’hôpital de Bastia connaît une évolution similaire à celle du centre hospitalier d’Ajaccio.
 
 <!-- p. 482 -->
-<!-- entete-page: 482 COUR DES COMPTES -->
 
 La chambre relevait dans son rapport d’observations définitives de 2010, portant sur les exercices 2001 à 2008318, un montant de déficit pour l’hôpital de Bastia de 4,9 M€ en 2006, 3,1 M€ en 2007 et 6,7 M€ en 2008. Depuis lors, cette situation s’est aggravée avec un déficit comptable qui est passé de 2,8 M€ en 2010 à 7,6 M€ au 31 décembre 2015 (graphique n° 2). À cette date, le déficit cumulé s’élevait à 34,6 M€ et les dettes fournisseurs à 23,4 M€, soit respectivement 25 % et 17 % des produits (136,5 M€).
 
@@ -8558,7 +8336,6 @@ Enfin, un plan de modernisation et de progrès portant sur la période 2013-2017
 <!-- /tableau -->
 
 <!-- p. 484 -->
-<!-- entete-page: 484 COUR DES COMPTES -->
 
 Enfin, l’État participe à hauteur de 130 M€ au financement de la construction du nouvel hôpital d’Ajaccio pour un coût estimé en 2013 de 138,7 M€, dont 15 M€ d’équipements.
 
@@ -8599,7 +8376,6 @@ Ainsi, non seulement l’État continue à attribuer des aides exceptionnelles d
 Nonobstant des mesures, jamais mises en œuvre, destinées à améliorer la facturation et le recouvrement des actes médicaux, chacun des contrats de retour à l’équilibre financier et des plans de modernisation et de progrès prévoyait, en contrepartie d’aides en fonctionnement et en investissement, un volet lié à la maîtrise des dépenses, en particulier les charges de personnel. Or, au cours de la période 2010 à 2015, ces dernières ont augmenté de 23,2 M€ pour l’hôpital d’Ajaccio et de 17,8 M€ pour celui de Bastia (cf. graphique n° 3), sans corrélation avec l’augmentation de leur activité.
 
 <!-- p. 486 -->
-<!-- entete-page: 486 COUR DES COMPTES -->
 
 ###### Graphique n° 3 : évolution des charges de personnel des hôpitaux de Bastia et d’Ajaccio (en M€)
 
@@ -8650,7 +8426,6 @@ Source : Cour des comptes
 De même, pour l’hôpital de Bastia, l’augmentation des effectifs de personnel non médical a été de 15,2 % (1 512 ETP en 2015 contre 1 313 en 2010) alors même qu’en 2013, la transformation de l’antenne médicale d’urgence de Calvi en centre hospitalier aurait dû entraîner une baisse de
 
 <!-- p. 488 -->
-<!-- entete-page: 488 COUR DES COMPTES -->
 
 75 ETP du personnel non médical. Sans aucune justification, l’hôpital a compensé partiellement ces départs à hauteur de 40 ETP en 2013. Ainsi, au cours de la période 2010 à 2015, les effectifs de l’hôpital de Bastia ont crû de 199 ETP (cf. tableau n° 3). Entre 2010 et 2014, 88 % de l’augmentation des effectifs concerne des personnels soignants (cf. tableau n° 5).
 
@@ -8699,7 +8474,6 @@ D’une façon générale, le contrôle du temps de travail est inexistant. La p
 [^320]: 320 Sur la base d’un coût moyen annuel par agent, hors charges patronales, de 38 000 €, ce qui représente une hypothèse très basse.
 
 <!-- p. 490 -->
-<!-- entete-page: 490 COUR DES COMPTES -->
 
 ###### C - La gouvernance chaotique de l’hôpital d’Ajaccio
 
@@ -8754,7 +8528,6 @@ Aux hôpitaux d’Ajaccio et de Bastia :
 <!-- /tableau -->
 
 <!-- p. 494 -->
-<!-- entete-page: 494 COUR DES COMPTES -->
 
 ###### RÉPONSE COMMUNE DU MINISTRE DE L’ÉCONOMIE ET DES FINANCES ET DU SECRÉTAIRE D’ÉTAT CHARGÉ DU BUDGET
 
@@ -8811,7 +8584,6 @@ De nombreuses actions ont été conduites pour faire face à ces difficultés, e
 J’ai conduit plusieurs mesures pour redresser la situation :
 
 <!-- p. 496 -->
-<!-- entete-page: 496 COUR DES COMPTES -->
 
 - le Centre hospitalier d’Ajaccio a été placé sous administration provisoire ;
 
@@ -8852,7 +8624,6 @@ Depuis cinq ans, le CH d’Ajaccio est contraint de ne plus honorer dans leur gl
 Le CH de Bastia est également régulièrement confronté à des situations de rupture d’approvisionnement de la part de fournisseurs en attente de règlements. En 2015, malgré un délai de paiement très dégradé, le CH a réussi à ne différer aucune charge institutionnelle et à payer de façon courante les charges sociales et fiscales. En 2016, malgré les efforts engagés pour ralentir la croissance de la masse salariale et maîtriser le déficit, la situation budgétaire et financière de l’établissement conduit à une situation critique de la trésorerie qui génère des tensions importantes dans les services, avec des relances permanentes des fournisseurs médicaux, pharmaceutiques, logistiques et hôteliers et des menaces récurrentes de blocage des livraisons. Cette situation obère aussi de manière très sensible la poursuite des travaux de modernisation qui conditionnent le déploiement du plan d’action performance.
 
 <!-- p. 498 -->
-<!-- entete-page: 498 COUR DES COMPTES -->
 
 En sus des aides en trésorerie, ces deux établissements bénéficient d’un accompagnement financier au titre de leur projet d’investissement. Ces aides, validées par le COPERMO, doivent permettre la restructuration de ces structures et contribuer ainsi à leur rétablissement financier.
 
@@ -8897,7 +8668,6 @@ En conclusion, l’Etat a fortement soutenu ces deux établissements de santé d
 Ces catégories de personnel ne disposent pas de ces temps-là. En ce qui concerne le temps des repas, les textes réglementaires prévoient qu’une pause de vingt minutes est accordée pour les agents dont le temps de travail est supérieur à 6 heures consécutives, ce qui est le cas. Pour les temps d’habillage et de déshabillage, seuls les agents en 12 heures sont concernés.
 
 <!-- p. 500 -->
-<!-- entete-page: 500 COUR DES COMPTES -->
 
 2 – Les heures supplémentaires :
 
@@ -8932,7 +8702,6 @@ l’avait indiqué dans son rapport de février 2016 à l’adresse du comité i
 - la non-rentabilité de plusieurs activités de soins autorisées pour lesquelles la tarification à l’activité ne peut seule compenser les frais de fonctionnement vu les volumes d’activité limités du fait de la taille du bassin de population de la zone d’attractivité du CHB. En effet, la T2A ne garantit pas la pérennité économique de certaines activités et présente à terme un risque pour la continuité territoriale des soins, en raison de la faible densité des bassins de population corses et de volumes de séjours insuffisants pour assurer l’équilibre médico- économique entre les charges d’exploitation et les produits T2A de ces activités. Les travaux conduits ont mis en évidence un déficit structurel de 3,3 M€ sur 5 activités étudiées par le CHB : l’obstétrique et la néonatalogie (impact de la baisse de la natalité), la réanimation et la cardiologie interventionnelle (services recours au niveau départemental pour un bassin de population de 142 000 habitants), la neurochirurgie (service de recours régional pour un bassin de population de 327 000 habitants). Ces activités ne peuvent être arrêtées.
 
 <!-- p. 502 -->
-<!-- entete-page: 502 COUR DES COMPTES -->
 
 Si l’on estime que le coefficient géographique serait au moins à revaloriser de 2 à 3 % – ce qui représente 1,2 à 1,8 M€ – les trois éléments susvisés représentent jusqu’à 67 % du déficit structurel 2015 (8,4 M€ sur 12,5 M€ au compte financier). Sans traitement de ces sujets structurels, le plan de redressement élaboré pour 2015-2020 ne saurait seul permettre de restaurer la marge brute d’exploitation, et des efforts durables ne pourraient être tenus par les équipes hospitalières.
 
@@ -8969,7 +8738,6 @@ La CRC pointe la progression des effectifs non médicaux entre 2009 et 2014 qu�
 L’évolution de l’effectif de personnel non médical a été de :
 
 <!-- p. 504 -->
-<!-- entete-page: 504 COUR DES COMPTES -->
 
 - + 13 entre 2009 et 2010, + 79 entre 2010 et 2011, + 68,44 entre 2011 et 2012 ;
 
@@ -9028,7 +8796,6 @@ On observe qu’en termes de nombre de jours travaillés, le CHB se situe, hors 
 - avec 204 jours et 1 550 heures travaillés, dans la fourchette basse pour les personnels en repos fixe ;
 
 <!-- p. 506 -->
-<!-- entete-page: 506 COUR DES COMPTES -->
 
 - avec 202 jours et 1 535 heures travaillés, dans la fourchette moyenne pour les personnels en repos variable avec 20 dimanches et fériés au plus ;
 
@@ -9093,7 +8860,6 @@ ANNEXES 513
 # II - Données 2016 d'activité des chambres régionales et territoriales des comptes
 
 <!-- p. 518 -->
-<!-- entete-page: 518 COUR DES COMPTES -->
 
 ##### 1. Contrôle budgétaire – saisines et avis
 
@@ -9108,7 +8874,6 @@ ANNEXES 519
 ANNEXES 521
 
 <!-- p. 522 -->
-<!-- entete-page: 522 COUR DES COMPTES -->
 
 ##### 3. Examen de la gestion
 

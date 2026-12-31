@@ -39,7 +39,6 @@ Les réductions et crédits d’impôt accordés ont aussi progressé fortement 
 <!-- /tableau -->
 
 <!-- p. 2 -->
-<!-- entete-page: DGFiP Statistiques L’impôt sur le revenu 2024 N° 41 — NOVEMBRE 2025 -->
 
 imposés augmenterait de 5,1 % (+ 900 000 foyers), atteignant 47,2 % de l’ensemble des foyers fiscaux. À l’inverse, les foyers non imposés diminueraient de 2,7 %.
 
@@ -82,7 +81,6 @@ Les traitements et salaires et les pensions et rentes contribuent chacun à haut
 Les revenus de capitaux mobiliers (RCM) enregistrent la plus forte progression, passant de 53 Md€ à 70 Md€ en un an (+ 32,1 %). L’augmentation importante des RCM en comparaison avec les deux dernières années (+ 9,7 % en 2023 et + 6,8  % en 2022) pourrait être liée, au moins en partie, à l’anticipation de la mise en place de la contribution différentielle sur les hauts revenus (CDHR). Celle-ci étant assise sur les revenus 2025, les contribuables concernés par la contribution et en capacité de décider de la date de versement de certains de leurs revenus auraient pu faire en sorte de les toucher en 2024 plutôt qu’en 2025.
 
 <!-- p. 3 -->
-<!-- entete-page: DGFiP Statistiques L’impôt sur le revenu 2024 N° 41 — NOVEMBRE 2025 -->
 
 Les revenus des bénéfices non commerciaux (BNC) affichent également une forte croissance (+ 23,5 %), portée principalement par l’augmentation des bénéfices du régime réel d’imposition qui passent de 32 Md€ à 41 Md€, les déficits étant stables (0,3 Md€). Les RCM et les BNC, qui ne représentaient que 6,5 % des revenus en 2023, contribuent à plus d’un tiers de la progression annuelle totale. Les revenus divers progressent de 16,4 %, principalement sous l’effet de la hausse des plus-values de cession de valeurs mobilières, qui passent de 15 Md€ à 19 Md€ après deux années consécutives de baisse.
 
@@ -97,7 +95,6 @@ Note : (*) Il s’agit des revenus issus d'activités qui ne sont pas exercées
 L’évolution du revenu fiscal de référence (RFR) par part fiscale est relativement homogène entre le 2 et le 9 décile, avec des hausses comprises entre 3,4 ᵉ ᵉ % et 4,9 % [tableau 2]. En revanche, la progression est nettement plus soutenue pour les foyers les plus aisés : 6,9 % pour le dernier dixième, 12,9 % pour le dernier centième et jusqu’à 21,8 % pour le dernier millième de RFR. Au total, le montant total de RFR augmente de 6 %, dont 2,5 points sont imputables au dernier décile et 1,4 point au dernier millième.
 
 <!-- p. 4 -->
-<!-- entete-page: DGFiP Statistiques L’impôt sur le revenu 2024 N° 41 — NOVEMBRE 2025 -->
 
 ### Tableau 2 : Impôt au barème et hors barème par décile de RFR par part, revenus 2024
 
@@ -131,7 +128,6 @@ Parmi les différents dixièmes de RFR, la plus forte évolution du produit de l
 L’impôt hors barème croît de manière plus homogène entre les différents dixièmes de revenus, avec des hausses comprises entre 27,7 % et 40,2 % (du 5 dixième au dernier millième). ᵉ Néanmoins, le montant d’impôt payé demeure concentré sur les foyers à plus hauts revenus, avec 92 % du montant total acquitté par le dernier décile de revenu (qui contribue également pour 93 % à la forte hausse globale de + 35,8 %). Le dernier millième de revenu représente à lui seul 61 % de l’augmentation de l’impôt hors barème (soit 21,8 % sur les 35,8 % de hausse), son poids dans cette imposition est désormais de 54,7 %.
 
 <!-- p. 5 -->
-<!-- entete-page: DGFiP Statistiques L’impôt sur le revenu 2024 N° 41 — NOVEMBRE 2025 -->
 
 La CEHR, qui concerne exclusivement les foyers du dernier décile, atteint 2 Md€ en 2024, en progression de 40,1 %. Cette hausse de la CEHR est relativement similaire entre les foyers du dernier décile, du dernier centile et du dernier millième (autour de 38,5 %). Toutefois, le montant moyen acquitté par un foyer du dernier millième s’élève à 45 k€, soit près de 95 fois le montant moyen versé par l’ensemble des foyers du dernier dixième.
 
@@ -148,7 +144,6 @@ Cependant, 45 % des crédits d’impôt (4 Md€ en hausse de 0,5 Md€) prof
 [^1]: 1 Les réductions d’impôt et crédits d’impôt (RICI) sont des dispositifs fiscaux permettant d’abaisser le montant d’impôt sur le revenu dont peuvent bénéficier les contribuables pour certaines dépenses engagées. A la différence des RI, si le montant des CI est supérieur au montant de l'impôt dû cela donne lieu à un remboursement par la DGFiP.
 
 <!-- p. 6 -->
-<!-- entete-page: DGFiP Statistiques L’impôt sur le revenu 2024 N° 41 — NOVEMBRE 2025 -->
 
 ### Tableau 3 : Principaux crédits et réductions d’impôt pour l'impôt sur revenu 2024
 
@@ -161,7 +156,6 @@ En 2024, les foyers fiscaux appartenant au dernier décile de RFR se sont acquit
 En valeur absolue, la hausse de l’IR versé par le dernier dixième de revenus s’élève à 5 Md€ contre 3 Md€ pour l’ensemble des dixièmes 6 à 9 réunis. Au-delà du dernier décile, les foyers appartenant au dernier millième voient leur impôt progresser plus fortement (+ 17,1 %) que le reste du dixième, en cohérence avec la hausse notable de leur RFR (+ 21,8 %). Leur taux d’imposition moyen, avant et après RICI, demeure toutefois inférieur à celui du dernier centile, en raison notamment des RICI (+ 24,8 %), dont un tiers provient de la RI liée à l’imposition des revenus de source étrangère (+ 1 Md€). Si le taux d’imposition (avant et après RICI) du dernier dixième de RFR demeure stable, il a baissé de près d‘un point pour les foyers du dernier millième de RFR (0,5 point pour le dernier centième).
 
 <!-- p. 7 -->
-<!-- entete-page: DGFiP Statistiques L’impôt sur le revenu 2024 N° 41 — NOVEMBRE 2025 -->
 
 ### Tableau 4 : Impôt moyen après RICI, RICI moyens et part de l’impôt avant et après RICI dans le RFR, par décile de RFR par part, revenus 2024
 
@@ -174,7 +168,6 @@ En bas de l’échelle des revenus, les foyers fiscaux du premier dixième de RF
 Le montant moyen des RICI varie fortement selon le niveau de revenu : il atteint 2 538 € pour le dernier décile de revenu, contre seulement 49 € pour le premier décile. Cette grande variation a pour conséquence de diminuer l’écart entre le taux d’imposition des premiers et des derniers dixièmes de RFR contribuant à l’IR (l’écart entre le taux d’imposition du 6e et du dernier dixième passe de 16,3 points à 14,6 points après prise en compte des RICI). Ce mécanisme des RICI permet aussi aux foyers des premiers dixièmes de passer d’un taux d’imposition faiblement positif a un taux d’imposition négatif (de 4,4 % à - 7,8 % pour le premier décile).
 
 <!-- p. 8 -->
-<!-- entete-page: DGFiP Statistiques L’impôt sur le revenu 2024 N° 41 — NOVEMBRE 2025 -->
 
 ## Encadré 1 : Les mécanismes de calcul de l’IR
 
@@ -191,7 +184,6 @@ Le calcul de l'impôt sur le revenu (IR) recouvre plusieurs modalités selon la 
 Ces modalités représentent plus de 99 % du montant final de l'impôt sur le revenu, le reste étant composé d'une variété de petites impositions avec chacune des petits montants (par exemple : taxe des agents généraux d’assurance, impôt sur les revenus perçus avant ou après expatriation, plafonnement des avantages fiscaux).
 
 <!-- p. 9 -->
-<!-- entete-page: DGFiP Statistiques L’impôt sur le revenu 2024 N° 41 — NOVEMBRE 2025 -->
 
 ## Encadré 2 : Principaux changements législatifs pour les revenus perçus en 2024 et en 2025
 
@@ -210,7 +202,6 @@ La loi de finances 2025 met en place une contribution différentielle sur les ha
 Pour les autres changements législatifs voir la rubrique « Pour en savoir plus ».
 
 <!-- p. 10 -->
-<!-- entete-page: DGFiP Statistiques L’impôt sur le revenu 2024 N° 41 — NOVEMBRE 2025 -->
 
 ## Encadré 3 : Nouveau calendrier de publication
 

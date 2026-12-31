@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2011
 
@@ -104,7 +103,6 @@ Intègre le Rapport annuel de performances (RAP), qui comporte les éléments su
 # PRÉSENTATION DU COMPTE
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2011 PRÉSENTATION DU COMPTE Mission Prêts à des États étrangers 7 -->
 
 ### PRÉSENTATION DU COMPTE
 
@@ -129,7 +127,6 @@ La première section est :
 - créditée des remboursements en capital effectués par les gouvernements étrangers.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Prêts à des États étrangers Mission PRÉSENTATION DU COMPTE PLR 2011 -->
 
 ### La troisième section est :
 
@@ -146,7 +143,6 @@ La première section est :
 Nature des crédits inscrits : Les programmes inscrits à ce compte sont dotés de crédits évaluatifs (article 24 de la LOLF).
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2011 PRÉSENTATION DU COMPTE Mission Prêts à des États étrangers 9 -->
 
 ### ÉQUILIBRE DU COMPTE PRÉVU EN LFI
 
@@ -170,7 +166,6 @@ Nature des crédits inscrits : Les programmes inscrits à ce compte sont dotés 
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Prêts à des États étrangers Mission PRÉSENTATION DU COMPTE PLR 2011 -->
 
 ### ÉQUILIBRE DU COMPTE CONSTATÉ EN EXÉCUTION
 
@@ -194,7 +189,6 @@ Nature des crédits inscrits : Les programmes inscrits à ce compte sont dotés 
 (+ : excédent ;   - : charge)
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2011 PRÉSENTATION DU COMPTE Mission Prêts à des États étrangers 11 -->
 
 ### RECETTES CONSTATÉES PAR SECTION ET LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -229,7 +223,6 @@ Les recettes sur la section « Prêts à des États étrangers pour la consolida
 En LFI, il avait été prévu 69 M€ de recettes, dont 59 M€ de recettes directes et 10 M€ de recettes par refinancement.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Prêts à des États étrangers Mission PRÉSENTATION DU COMPTE PLR 2011 -->
 
 Les recettes directes enregistrées sur la gestion 2011 s’élèvent à 46 M€ et les recettes par refinancement à 176 M€, soit un montant total de 222 M€.
 
@@ -244,7 +237,6 @@ Les prêts du Trésor à l’AFD mis en œuvre sur les crédits du programme 853
 L’absence de recettes sur la section s’explique par le fait que la Grèce ne remboursera son prêt qu’ultérieurement. Les intérêts et commissions versés par la Grèce sont comptabilisés en recettes non fiscales du budget général.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2011 PRÉSENTATION DU COMPTE Mission Prêts à des États étrangers 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME
 
@@ -274,7 +266,6 @@ L’absence de recettes sur la section s’explique par le fait que la Grèce ne
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Prêts à des États étrangers Mission PRÉSENTATION DU COMPTE PLR 2011 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
 
@@ -296,7 +287,6 @@ L’absence de recettes sur la section s’explique par le fait que la Grèce ne
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2011 PRÉSENTATION DU COMPTE Mission Prêts à des États étrangers 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
@@ -322,7 +312,6 @@ L’absence de recettes sur la section s’explique par le fait que la Grèce ne
 # PROGRAMME 851
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2011 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure Programme n° 851 17 -->
 
 ### PROGRAMME 851
 
@@ -339,7 +328,6 @@ L’absence de recettes sur la section s’explique par le fait que la Grèce ne
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure Programme n° 851 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -368,7 +356,6 @@ La sous-consommation d’AE s’explique notamment par le Printemps arabe, qui a
 INDICATEUR 1.1 Pourcentage de protocoles de prêt signés au cours de l’année n-2 ayant donné lieu à l’imputation d’un contrat dans les deux ans après la signature.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2011 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure CRÉDITS DU PROGRAMME Programme n° 851 19 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -401,7 +388,6 @@ INDICATEUR 1.1 Pourcentage de protocoles de prêt signés au cours de l’année
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure Programme n° 851 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -428,7 +414,6 @@ INDICATEUR 1.1 Pourcentage de protocoles de prêt signés au cours de l’année
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2011 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure CRÉDITS DU PROGRAMME Programme n° 851 21 -->
 
 <!-- tableau id=p021-t236 pages=21 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -446,7 +431,6 @@ INDICATEUR 1.1 Pourcentage de protocoles de prêt signés au cours de l’année
 (*) y.c. FDC et ADP
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure Programme n° 851 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -461,7 +445,6 @@ INDICATEUR 1.1 Pourcentage de protocoles de prêt signés au cours de l’année
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2011 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 851 23 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -475,7 +458,6 @@ INDICATEUR 1.1 Pourcentage de protocoles de prêt signés au cours de l’année
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure Programme n° 851 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -488,7 +470,6 @@ Ces financements sont comptabilisés dans l’aide publique au développement fr
 ACTION n° 01 : Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2011 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 851 25 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -522,7 +503,6 @@ En 2011, l’indicateur se situe à 77 % alors que la cible était de 80 %. Trei
 Différents facteurs exogènes, indépendants de l’activité du programme (évolution de la conjoncture économique et politique dans les pays concernés, forte concurrence internationale, déroulement des procédures d’approbation locales, délais de passation des marchés, etc.) conditionnent pour une large part la concrétisation de ces décisions, notamment en termes de délais. Ces circonstances expliquent également la variabilité annuelle du nombre de projets concernés.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure Programme n° 851 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -543,7 +523,6 @@ Différents facteurs exogènes, indépendants de l’activité du programme (év
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2011 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure JUSTIFICATION AU PREMIER EURO Programme n° 851 27 -->
 
 <!-- tableau id=p027-t170 pages=27 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -579,7 +558,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2011 + reports 2010 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure Programme n° 851 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -588,7 +566,6 @@ Le chiffre des autorisations d’engagement sur années antérieures non couvert
 Par ailleurs, il faut noter que la plupart de ces opérations s’exécutent sur plusieurs années ce qui explique l’importance du volant d’autorisations d’engagement non couvertes par des crédits de paiement.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2011 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure JUSTIFICATION AU PREMIER EURO Programme n° 851 29 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -624,7 +601,6 @@ La sous-consommation d’AE s’explique notamment par le Printemps arabe, qui a
 En 2011 les crédits de paiement s’élevaient en LFI à 350 M€. Le chiffre des CP réalisés en 2011 (288 M€ soit 82 % des crédits programmés) correspond aux paiements effectués par l’organisme gestionnaire au titre des protocoles en cours d’exécution pour la période du 1er décembre 2010 au 7 décembre 2011. Les paiements effectués entre le 8 et le 31 décembre 2011 seront imputés sur l’exercice 2012. Les consommations de CP les plus importantes ont concerné les projets suivants : les phases 1 et 3 du métro du Caire (97 M€) ; les projets ferroviaires du Maroc avec le tramway à Rabat (42 M€), le TGV et le tramway à Casablanca (68,5 M€) ; la fourniture de matériel roulant sur différents projets ferroviaires ainsi que des mesures d’accompagnement des PME-PMI en Tunisie (respectivement 13,2 M€ et 4,7 M€) au Vietnam, un microsatellite d’observation (20,5 M€), des projets d’assainissement et des projets ferroviaires (20 M€); au Sri Lanka, des équipements d’hôpitaux publics (8 M€).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure Programme n° 851 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 Les écarts constatés entre la prévision et l’exécution s’expliquent par le fait que la concrétisation des intentions de financement liées à des opérations dans les États étrangers dépend de multiples facteurs exogènes (calendrier et priorités politiques du pays bénéficiaire, durée de la négociation, procédures de désignation des prestataires conformément aux règles locales, déroulement du projet lui-même) qui se répercutent sur les calendriers d’engagement et/ou de tirages. Ainsi, le projet d’assainissement de 5 villes en République Dominicaine n’a pas fait l’objet de tirages et les tirages effectués sur certains projets (Sri Lanka, Tunisie, Vietnam) ont été inférieurs aux prévisions.
 
@@ -633,7 +609,6 @@ Les écarts constatés entre la prévision et l’exécution s’expliquent par 
 # PROGRAMME 852
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2011 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 33 -->
 
 ### PROGRAMME 852
 
@@ -650,7 +625,6 @@ Les écarts constatés entre la prévision et l’exécution s’expliquent par 
 <!-- /sommaire -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -677,7 +651,6 @@ Pour ces raisons, en collaboration avec les institutions financières internatio
 INDICATEUR 1.1 Pourcentage des pays qui ont bénéficié, avec succès, de l’initiative en faveur des pays pauvres très endettés, et pour lesquels la France faisait partie des cinq plus importants créanciers
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2011 Prêts à des États étrangers pour consolidation de dettes envers la France CRÉDITS DU PROGRAMME Programme n° 852 35 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -712,7 +685,6 @@ INDICATEUR 1.1 Pourcentage des pays qui ont bénéficié, avec succès, de l’i
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -739,7 +711,6 @@ INDICATEUR 1.1 Pourcentage des pays qui ont bénéficié, avec succès, de l’i
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2011 Prêts à des États étrangers pour consolidation de dettes envers la France CRÉDITS DU PROGRAMME Programme n° 852 37 -->
 
 <!-- tableau id=p037-t236 pages=37 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -757,7 +728,6 @@ INDICATEUR 1.1 Pourcentage des pays qui ont bénéficié, avec succès, de l’i
 (*) y.c. FDC et ADP
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -780,7 +750,6 @@ INDICATEUR 1.1 Pourcentage des pays qui ont bénéficié, avec succès, de l’i
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2011 Prêts à des États étrangers pour consolidation de dettes envers la France RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 852 39 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -794,7 +763,6 @@ INDICATEUR 1.1 Pourcentage des pays qui ont bénéficié, avec succès, de l’i
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -815,7 +783,6 @@ S'agissant des opérations d'annulation de créances, des crédits budgétaires 
 ACTION n° 01 : Prêts résultant de l’exécution d’accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2011 Prêts à des États étrangers pour consolidation de dettes envers la France OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 852 41 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -848,12 +815,10 @@ L’indicateur de performance pour 2011 s’établit à 75 %, contre 75 % en 201
 Fin 2011, 24 pays, pour lesquels la France était l’un des 5 créanciers principaux, ont atteint le point d’achèvement, mais seuls 18 pays (75 %) ont réussi à ramener leur dette à un niveau soutenable grâce à l’initiative PPTE : le Bénin, le Cameroun, le Congo, le Ghana, le Libéria, Madagascar, le Malawi, le Mali, la Mauritanie, le Mozambique, le Niger, l’Ouganda, la République Centrafricaine, le Rwanda, le Sénégal, la Sierra Leone, le Togo et la Zambie. Ainsi 6 pays, sur les 24 ayant atteint le point d’achèvement de l’initiative PPTE et dont la France était l’un des cinq premiers créanciers, sont encore considérés comme à fort risque de surendettement : il s’agit du Burkina Faso, du Burundi, de la Gambie, d’Haïti, de la République Démocratique du Congo et de Sao Tome.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 Plus globalement, alors que l’objectif de tous les pays ayant passé le point d’achèvement est d’atteindre un niveau soutenable de dette, seuls 75 % de ces derniers (pour lesquels la France est parmi les 5 créanciers principaux) atteignent cet objectif. Cela traduit le fait que l’initiative PPTE arrivant à son terme, les nouveaux pays qui franchissent le point d’achèvement sont désormais parmi les plus fragiles sur le plan économique, et donc susceptibles de voir leur niveau d’endettement augmenter de nouveau jusqu’à des niveaux non soutenables.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2011 Prêts à des États étrangers pour consolidation de dettes envers la France JUSTIFICATION AU PREMIER EURO Programme n° 852 43 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -874,7 +839,6 @@ Plus globalement, alors que l’objectif de tous les pays ayant passé le point 
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -995,7 +959,6 @@ maximal des CP nécessaires après 2012 pour couvrir les engagements non couvert
 [^102]: 102 658
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2011 Prêts à des États étrangers pour consolidation de dettes envers la France JUSTIFICATION AU PREMIER EURO Programme n° 852 45 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1004,7 +967,6 @@ Les engagements non couverts par des paiements au 31/12/2011 (P5) correspondent 
 Une écriture de régularisation sera faite en loi de règlement 2011 à hauteur de 174 562 € en AE et 73 750 € en CP, pour tenir compte d’un écart entre l’estimation et la réalisation.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1038,7 +1000,6 @@ La différence entre AE consommées (211,9 M€) et CP consommés (216,8 M€) e
 # PROGRAMME 853
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2011 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États Programme n° 853 étrangers 49 -->
 
 ### PROGRAMME 853
 
@@ -1054,7 +1015,6 @@ La différence entre AE consommées (211,9 M€) et CP consommés (216,8 M€) e
 <!-- /sommaire -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1073,7 +1033,6 @@ Les dépenses de ce programme contribuent, à travers le financement de l'Agence
 Le présent programme de la mission « Prêts à des États étrangers » participe au financement d’instruments d’intervention similaires à ceux mis en place par l’AFD à partir du programme « Aide économique et financière au développement » (programme 110) de la mission interministérielle « Aide publique au développement » du budget général, voire dans certains cas sont cofinancés par ce même programme. Les performances du présent programme ne peuvent donc être isolées ; en conséquence, les objectifs structurants définis dans le cadre du programme 110, ainsi que les indicateurs de performance correspondants, sont communs aux deux programmes et intégrés en totalité dans les projets et rapports annuels de performances relatifs au programme 110.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2011 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États CRÉDITS DU PROGRAMME Programme n° 853 étrangers 51 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1106,7 +1065,6 @@ Le présent programme de la mission « Prêts à des États étrangers » partic
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1133,7 +1091,6 @@ Le présent programme de la mission « Prêts à des États étrangers » partic
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2011 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États CRÉDITS DU PROGRAMME Programme n° 853 étrangers 53 -->
 
 <!-- tableau id=p053-t236 pages=53 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1151,7 +1108,6 @@ Le présent programme de la mission « Prêts à des États étrangers » partic
 (*) y.c. FDC et ADP
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1166,7 +1122,6 @@ Le présent programme de la mission « Prêts à des États étrangers » partic
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2011 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 853 étrangers 55 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1180,7 +1135,6 @@ Le présent programme de la mission « Prêts à des États étrangers » partic
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1213,7 +1167,6 @@ Dans la mesure où le programme 853 participe au financement d’instruments d�
 ACTION n° 01 : Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2011 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États JUSTIFICATION AU PREMIER EURO Programme n° 853 étrangers 57 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1234,7 +1187,6 @@ ACTION n° 01 : Prêts à l’Agence française de développement en vue de favo
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1355,7 +1307,6 @@ maximal des CP nécessaires après 2012 pour couvrir les engagements non couvert
 [^987]: 987 972 375
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2011 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États JUSTIFICATION AU PREMIER EURO Programme n° 853 étrangers 59 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1368,7 +1319,6 @@ maximal des CP nécessaires après 2012 pour couvrir les engagements non couvert
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1408,7 +1358,6 @@ La relative sous-consommation des CP au titre de l’année 2011 s’explique pa
 # PROGRAMME 854
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2011 Prêts aux États membres de l’Union européenne dont la monnaie est l’euro Programme n° 854 63 -->
 
 ### PROGRAMME 854
 
@@ -1425,7 +1374,6 @@ La relative sous-consommation des CP au titre de l’année 2011 s’explique pa
 <!-- /sommaire -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Prêts aux États membres de l’Union européenne dont la monnaie est l’euro Programme n° 854 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1450,7 +1398,6 @@ Ces versements ont été réalisés concomitamment à ceux de nos partenaires de
 ### INDICATEUR 1.1 Taux de participation de la France, dans le cadre d’une action coordonnée, au versement des tranches acceptées par les États membres de la zone euro
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2011 Prêts aux États membres de l’Union européenne dont la monnaie est l’euro CRÉDITS DU PROGRAMME Programme n° 854 65 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1486,7 +1433,6 @@ Ces versements ont été réalisés concomitamment à ceux de nos partenaires de
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Prêts aux États membres de l’Union européenne dont la monnaie est l’euro Programme n° 854 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1519,7 +1465,6 @@ Ces versements ont été réalisés concomitamment à ceux de nos partenaires de
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2011 Prêts aux États membres de l’Union européenne dont la monnaie est l’euro CRÉDITS DU PROGRAMME Programme n° 854 67 -->
 
 <!-- tableau id=p067-t236 pages=67 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1537,7 +1482,6 @@ Ces versements ont été réalisés concomitamment à ceux de nos partenaires de
 (*) y.c. FDC et ADP
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Prêts aux États membres de l’Union européenne dont la monnaie est l’euro Programme n° 854 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1559,7 +1503,6 @@ Ces versements ont été réalisés concomitamment à ceux de nos partenaires de
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2011 Prêts aux États membres de l’Union européenne dont la monnaie est l’euro RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 854 69 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1573,7 +1516,6 @@ Ces versements ont été réalisés concomitamment à ceux de nos partenaires de
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Prêts aux États membres de l’Union européenne dont la monnaie est l’euro Programme n° 854 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1588,7 +1530,6 @@ Les tranches du prêt sont débloquées par décision du Ministre de l’économ
 ACTION n° 01 : Soutien financier aux États membres de l’Union européenne dont la monnaie est l’euro
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2011 Prêts aux États membres de l’Union européenne dont la monnaie est l’euro OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 854 71 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1629,7 +1570,6 @@ Le caractère collectif de l’activation du mécanisme de soutien se définit d
 Le taux de participation de la France, dans le cadre d’une action coordonnée, au versement des tranches acceptées par les États membres de la zone euro s’établit à 100 % en 2011 dès lors que la France a participé à l’ensemble des tranches mises en œuvre en 2011 et que le « caractère collectif » de l’activation du mécanisme a été respecté en 2011.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Prêts aux États membres de l’Union européenne dont la monnaie est l’euro Programme n° 854 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1651,7 +1591,6 @@ Le taux de participation de la France, dans le cadre d’une action coordonnée,
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2011 Prêts aux États membres de l’Union européenne dont la monnaie est l’euro JUSTIFICATION AU PREMIER EURO Programme n° 854 73 -->
 
 <!-- tableau id=p073-t170 pages=73 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1687,14 +1626,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2011 + reports 2010 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Prêts aux États membres de l’Union européenne dont la monnaie est l’euro Programme n° 854 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Remarque méthodologique : les difficultés techniques rencontrées dans l’outil informatique Chorus ayant empêché la bascule des autorisations d’engagement de 2010 dans 2011 dès le début d’année, il a été nécessaire de procéder à de nouveaux engagements afin de permettre des paiements en janvier, puis au retrait des AE enfin basculées pour un montant de 1,4 Md€.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2011 Prêts aux États membres de l’Union européenne dont la monnaie est l’euro JUSTIFICATION AU PREMIER EURO Programme n° 854 75 -->
 
 ### JUSTIFICATION PAR ACTION
 

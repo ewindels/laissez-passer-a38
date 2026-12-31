@@ -121,7 +121,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Contrôle de la circulation et du stationnement routiers
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique de la mission
 
@@ -152,7 +151,6 @@ Sur la période 2023-2025, une « vitesse excessive ou inadaptée aux circonstan
 Au sein du compte d’affectation spéciale (CAS) « Contrôle de la circulation et du stationnement routiers », le programme 751 « Structures et dispositifs de sécurité routière » participe directement à la lutte contre l’insécurité routière en contribuant à réduire le nombre de personnes tuées ou blessées sur les routes. Ce programme finance notamment le système de contrôle automatisé (radars) et l’Agence nationale de traitement automatisé des infractions (ANTAI). Les radars automatiques luttent contre la vitesse excessive ou inadaptée, premier vecteur de mortalité et de gravité des accidents. Le parc de radars automatiques est stabilisé autour de 4 700 équipements depuis fin 2024.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 9 -->
 
 À fin juin 2026, 668 collectivités avaient renouvelé la convention passée avec l’ANTAI et près de 99 % de ces collectivités ont choisi de recourir à la prestation de l’ANTAI pour l’édition et l’envoi des avis de paiement de FPS, dont 37 collectivités qui ont mis en place le FPS minoré avec l’ANTAI. À ce titre, l’Agence a envoyé 15,9 millions d’avis de paiement en 2025, en légère baisse de 2,6 % par rapport à 2024. Les 1 % de collectivités restant ont décidé d’assurer par elles-mêmes ou par l’intermédiaire d’un prestataire privé la notification des avis de paiement de FPS. L’ANTAI intervient alors pour émettre les titres exécutoires et traiter les FPS majorés.
 
@@ -163,7 +161,6 @@ Enfin, le programme 754 contribue à l’équipement des collectivités territor
 En conséquence, plus de 60 % des recettes affectées au CAS « Contrôle de la circulation et du stationnement routiers » ont vocation à contribuer directement à des dépenses de sécurité routière (751, 753, 754).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Équilibre du compte et évaluation des recettes
 
@@ -198,7 +195,6 @@ En conséquence, plus de 60 % des recettes affectées au CAS « Contrôle de la 
 (+ : excédent ; - : charge)
 
 <!-- p. 11 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 11 -->
 
 ##### ÉVALUATION ET JUSTIFICATION DES RECETTES
 
@@ -218,7 +214,6 @@ En conséquence, plus de 60 % des recettes affectées au CAS « Contrôle de la 
 Comme observé depuis plusieurs années, la prévision de recettes affectées au CAS « Radars » en 2027 est dynamique, en raison d’un taux de disponibilité des radars plus élevé. En outre, le CAS « Radars » bénéficiera des recettes issues des radars dits « 3DS », qui seront installées par les collectivités à partir de 2027, conformément à la possibilité ouverte par la loi du 21 février 2022 relative à la différenciation, la décentralisation et la déconcentration et portant diverses mesures de simplification de l’action publique locale.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -254,7 +249,6 @@ Comme observé depuis plusieurs années, la prévision de recettes affectées au
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 13 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2026, 2027, 2028 ET 2029
 
@@ -308,7 +302,6 @@ Comme observé depuis plusieurs années, la prévision de recettes affectées au
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2026
 
@@ -351,7 +344,6 @@ Comme observé depuis plusieurs années, la prévision de recettes affectées au
 # PROGRAMME 751 : Structures et dispositifs de sécurité routière
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -392,7 +384,6 @@ Le programme 751 est financé par une partie des recettes des amendes perçues p
 Au niveau national, concourent à la mise en œuvre du programme :
 
 <!-- p. 17 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 17 -->
 
 - la délégation à la sécurité routière (DSR) ;
 
@@ -415,7 +406,6 @@ Pour 2027, il est prévu :
 - le développement de nouveaux téléservices, tels que la refonte des téléprocédures de demande de permis, en priorisant le renouvellement des permis de conduire ancien format qui ne seront plus valables au 18 janvier 2033 conformément à la directive européenne 2006/126/CE du permis de conduire ou la généralisation du portail de télétransmission des avis médicaux d’inaptitude à la conduite ;
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 - la poursuite des travaux d’alimentation du permis numérique porté par France Identité en conformité avec la 4e directive du permis de conduire ;
 
@@ -432,7 +422,6 @@ Pour 2027, il est prévu :
 ##### INDICATEUR 1.3 : Disponibilité des radars
 
 <!-- p. 19 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 19 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -480,7 +469,6 @@ Source des données : Agence nationale de traitement automatisé des infractions
 Mode de calcul :
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Indicateur 1.2.1. « Pourcentage relatif aux seules immatriculations françaises » :
 
@@ -527,14 +515,12 @@ Il s’agit du ratio moyen annuel entre le nombre d’équipements de terrain en
 Au cours de l’année 2025 et au début de l’année 2026, les radars ont subi plusieurs vagues de vandalisme de grande ampleur (plusieurs centaines de matériels détruits). Les épisodes de détérioration ont fait chuter le taux déjà faible qui avait difficilement remonté. Depuis le printemps 2026, ce taux remonte continuellement. Il dépasse actuellement 85 %.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 21 -->
 
 Des matériels vieillissants dégradent également le taux. Leur remplacement a démarré et s’étalera sur plusieurs années.
 
 Pour 2026 et les années suivantes, la cible de disponibilité des radars demeure fixée à 93 %.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -575,7 +561,6 @@ Pour 2026 et les années suivantes, la cible de disponibilité des radars demeur
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 23 -->
 
 <!-- tableau id=p023-t236 pages=23 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -618,7 +603,6 @@ Pour 2026 et les années suivantes, la cible de disponibilité des radars demeur
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 25 -->
 
 ## Justification au premier euro
 
@@ -637,7 +621,6 @@ Pour 2026 et les années suivantes, la cible de disponibilité des radars demeur
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -675,7 +658,6 @@ Pour 2026 et les années suivantes, la cible de disponibilité des radars demeur
 L’évaluation des engagements non couverts par des paiements au 31/12/2026 prend en compte les nettoyages d’autorisations d’engagement antérieures en cours de mise en œuvre.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 27 -->
 
 ### Justification par action
 
@@ -719,7 +701,6 @@ La cible des équipements visibles à l’horizon fin 2027 est évaluée à 4 29
 - 500 radars mobiles « embarqués/débarqués » (dispositifs de contrôle embarqués dans des véhicules mis à disposition des forces de l’ordre, et permettant des contrôles en mode embarqué ou débarqué, véhicule à l’arrêt). Ces matériels contribuent à une présence constante d’environ 100 équipements visibles. Leur renouvellement est à l’étude ;
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 - 300 voitures radars sont déployées dont la grande majorité ont une conduite externalisée (86 départements - hormis l’Île-de-France et la Corse). Le parc de voitures radars continue à suivre une logique de volume constant. Ces matériels contribuent à une présence constante d’environ 100 équipements visibles.
 
@@ -774,7 +755,6 @@ Ce poste permet d’assurer :
 S’agissant du radar urbain, les déploiements ont démarré depuis 2024 et se poursuivent en 2027, à la fois pour remplacer les matériels obsolètes et pour déployer de nouveaux sites. La cible à atteindre en milieu urbain est articulée avec les demandes des collectivités, qui auront également la possibilité de gérer leurs propres radars, possibilité offerte par la loi 3DS. Pour ceci, un marché spécifique est en cours de passation, suite à l’accord cadre qui a abouti en 2026 pour une mise en œuvre par les collectivités prévue en 2027.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 29 -->
 
 Le parc de radars autonomes est stabilisé à 700 équipements techniques, ce qui permettra d’avoir entre 500 et 600 équipements actifs sur le terrain. Il n’y a pas d’évolution de ce parc prévu, mais ces matériels subissent de fortes dégradations, les quantités produites peuvent servir à remplacer des radars détruits (jusqu’à une centaine par an).
 
@@ -822,7 +802,6 @@ Le pilotage du déploiement et du maintien en condition opérationnelle se décl
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 #### ACTION (18,9 %)
 
@@ -858,7 +837,6 @@ La subvention pour charges de service public s’élève à 42,5 M€, elle perm
 - à des dépenses partagées avec le procès-verbal électronique : gestion du bâtiment du centre national de traitement (CNT) de Rennes, pilotage et support (assistance à maîtrise d’ouvrage, fonctionnement courant, immobilier hors CNT…), masse salariale. La subvention pour charges d’investissement de 15 M€ permettra à l’ANTAI d’assurer la maintenance évolutive de ses applications informatiques afin d’y intégrer de nouvelles fonctions ou d’en améliorer le fonctionnement.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 31 -->
 
 #### ACTION (1,3 %)
 
@@ -911,7 +889,6 @@ Ces dépenses concernent :
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 La modernisation et le fonctionnement de l’écosystème de l’éducation routière et du permis de conduire visent à regrouper à la fois le système RdvPermis dédié à la gestion des examens, complété des applications satellites (recensement des agréments des autos écoles, centre de sensibilisation à la sécurité routière, animateurs…) ainsi que le système national des permis de conduire, qui gère les droits à conduire (mode d’obtention du permis de conduire, mesures restrictives du droit de conduire consécutives à la commission d’une infraction ou d’un contrôle médical d’aptitude à la conduite) et le dispositif du permis à points.
 
@@ -938,7 +915,6 @@ Cette volumétrie a été affectée par la mise en œuvre du décret n° 2023-11
 Il est par ailleurs prévu de consacrer 0,1 M€ en AE et CP aux dépenses de fonctionnement du bureau national des droits à conduire. Ces dépenses, destinées notamment à la numérisation des preuves de notification des courriers d’invalidation du permis de conduire pour solde nul de points, ou des injonctions de suivre un stage de sensibilisation à la sécurité routière, ainsi que la destruction des courriers non distribués, seront exécutées sur le titre 3. 2) Système d’information de l’éducation routière et du permis de conduire (SI-ERPC) (25,7 M€ en AE et en CP)
 
 <!-- p. 33 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 33 -->
 
 La modernisation du système d’information de l’éducation routière et du permis de conduire (SI-ERPC) est engagée depuis 2020. Ce projet, approuvé par la direction interministérielle du numérique en 2019, repose sur un marché public dédié et vise à répondre au développement rapide des usages numériques, au risque d’obsolescence des différentes applications (SNPC, PGA, SPD, RESPER, AURIGE, APEP, RAFAEL, ICER, etc.) et à la raréfaction des compétences disponibles pour le maintien en conditions opérationnelles de technologies vieillissantes. La première phase de cette transformation a été achevée avec succès avec le remplacement du SNPC et de Télépoints par des systèmes à l’état de l’art et celui d’Aurige par RdvPermis également développé aux standards actuels. Les travaux conduits en 2026 et qui seront poursuivis en 2027 visent à :
 
@@ -955,7 +931,6 @@ La modernisation du système d’information de l’éducation routière et du p
 - mettre à disposition les décisions du permis à points sur « Mes Point Permis ».
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -997,7 +972,6 @@ En 2027, le niveau des subventions versées à l’ANTAI par le P751 évolue à 
 # PROGRAMME 753 : Contrôle et modernisation de la politique de la circulation et du stationnement routiers
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1022,7 +996,6 @@ Au total, 12,9 millions d’avis de contravention (ACO) initiaux PVe ont été e
 Depuis novembre 2018, l’application PVe permet la verbalisation non plus seulement de contraventions mais également de trois délits routiers (conduite sans assurance, conduite sans permis, conduite avec permis non adapté). Cette application permet également la verbalisation de vingt-sept autres délits non routiers, généralisés sur le territoire ou à titre expérimental, et notamment, du délit forfaitisé d’usage de stupéfiants généralisé depuis le 1er septembre 2020, ainsi que les délits forfaitisés issus de la LOPMI. En 2025, l’ANTAI a ainsi procédé à l’envoi de près de 560 000 amendes forfaitaires délictuelles (AFD) soit +20,3 % par rapport à 2024 en raison de la hausse importante des délits relatifs à la conduite sans assurance et à l’usage des stupéfiants.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 37 -->
 
 Le programme compte une unique action destinée à porter la subvention pour charges de service public versée à l’ANTAI au titre de sa mission de déploiement et de gestion du PVe pour le compte de l’État et des collectivités territoriales.
 
@@ -1035,7 +1008,6 @@ La délégation interministérielle à la sécurité routière, responsable de p
 ##### INDICATEUR 1.1 : Taux de transformation des infractions relevées par les dispositifs de verbalisation électronique de l’État en avis de contravention
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1072,7 +1044,6 @@ En 2025, les services de l’État ont relevé près de 5 millions d’infractio
 Le ratio ACO/DIF du PVe pour les services de l’État (98,5 % en 2025) est supérieur à la cible de 96 % et relativement stable par rapport au ratio de 2024 de 98,2 %. Depuis fin 2017, les outils de verbalisation ont été remplacés progressivement par des équipements plus performants dans le cadre du projet de mobilité NEO (nouvel équipement opérationnel) visant à mettre à disposition des policiers et des gendarmes des terminaux connectés (smartphones et tablettes) pour accéder aux applications métiers et aux fichiers de la sécurité intérieure. Ces nouveaux dispositifs multi-applicatifs intègrent le logiciel PVe en lieu et place des anciens PDA et favorisent l’exécution du service en tout temps et en tout lieu, en offrant plus de mobilité aux agents et davantage de proximité avec les citoyens. Fin décembre 2025, l’Agence comptait, pour les forces de l’ordre nationales (police et gendarmerie) près de 118 000 terminaux NEO opérationnels et utilisant l’application PVe (ayant adressé au moins un message d’infraction en 2025).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -1101,7 +1072,6 @@ Le ratio ACO/DIF du PVe pour les services de l’État (98,5 % en 2025) est sup�
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 41 -->
 
 <!-- tableau id=p041-t236 pages=41 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -1140,7 +1110,6 @@ Le ratio ACO/DIF du PVe pour les services de l’État (98,5 % en 2025) est sup�
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Justification au premier euro
 
@@ -1156,7 +1125,6 @@ Le ratio ACO/DIF du PVe pour les services de l’État (98,5 % en 2025) est sup�
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 43 -->
 
 ### Dépenses pluriannuelles
 
@@ -1192,7 +1160,6 @@ Totaux 26 180 665 0 0 0
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Justification par action
 
@@ -1228,7 +1195,6 @@ Les crédits du programme 753 sont versés dans leur intégralité à l’Agence
 En 2027, l’ANTAI bénéficiera de 83,7 millions d’euros versés depuis les programmes de la délégation à la sécurité routière.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 45 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1263,7 +1229,6 @@ Cette dotation est versée pour partie sous la forme d’une subvention pour cha
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p046-t151 pages=46 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -1287,7 +1252,6 @@ Le PLF 2027 prévoit de porter le plafond d’emploi de l’ANTAI de 61 à 62 ET
 S’agissant des autres emplois en fonction à l’ANTAI, un emploi est mis à disposition par le programme 176 Police nationale et un emploi est mis à disposition par le programme 152 Gendarmerie nationale.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 47 -->
 
 ## Opérateurs
 
@@ -1324,7 +1288,6 @@ L’ANTAI assure également le déploiement du procès-verbal électronique (PVe
 En outre et dans le cadre de la loi n° 2014-58 du 27 janvier 2014 de modernisation de l’action publique territoriale et d’affirmation des métropoles, l’ANTAI met en œuvre la décentralisation du stationnement payant qui est effective depuis le 1er janvier 2018 avec le traitement des forfaits de post stationnement (FPS).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Par ailleurs, dans le cadre de la loi n° 2016-1547 du 18 novembre 2016 de modernisation de la justice du XXIe siècle, l’ANTAI a désormais pour mission de traiter les contraventions pour non-désignation des conducteurs par les personnes morales ainsi que les nouveaux délits forfaitisés. Ainsi, depuis novembre 2018, l’ANTAI met en œuvre la procédure de forfaitisation des délits pour trois infractions routières : conduite sans assurance, conduite sans permis ou avec un permis ne correspondant pas à la catégorie du véhicule.
 
@@ -1343,7 +1306,6 @@ Le rapport annuel d’activité portant sur l’exercice 2025 a été adopté pa
 ##### Perspectives 2027
 
 <!-- p. 49 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 49 -->
 
 L’ANTAI poursuivra en 2027 la refonte de ses chaînes de traitement d’infractions afin que celles-ci soient à l’état de l’art technologique et mieux protégées des risques cyber. Cette modernisation vise également à se donner la capacité d’absorber l’accroissement de volumétrie qui découlera de l’introduction des futurs radars des collectivités territoriales prévus par la loi du 21 février 2022 relative à la différenciation, la décentralisation, la déconcentration et portant diverses mesures de simplification de l’action publique locale (loi dite « 3DS ») et de nouvelles formes de contrôle automatisé, et d’intégrer de nouvelles catégories d’infraction ou de nouveaux équipements afin de répondre de manière plus efficace et réactive aux nouveaux besoins de l’État et des collectivités territoriales. Pour les usagers, l’objectif principal sera de terminer les travaux engagés en 2025 pour permettre l’introduction par voie dématérialisée des réclamations à l’encontre des amendes forfaitaires majorées issues du PVe, et de continuer à améliorer les interfaces, dans un souci à la fois de meilleure ergonomie (approche « UX-Design ») et de prise en compte des différentes formes de handicap en application du Référentiel Général d’Amélioration de l’Accessibilité (RGAA).
 
@@ -1377,7 +1339,6 @@ Dans le cadre fixé par la loi n° 2019-1428 du 24 décembre 2019 d’Orientatio
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Le PLF 2027 prend en compte les subventions apportées par les programmes 751 (57,5 M€) et 753 (26,2 M€) pour financer les développements informatiques ainsi qu’une assistance à maîtrise d’ouvrage renforcée nécessaires à la généralisation des AFD.
 
@@ -1407,7 +1368,6 @@ Les emplois hors plafond financés sur recettes propres sont également stabilis
 # PROGRAMME 754 : Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1428,7 +1388,6 @@ Le comité des finances locales répartit le produit des amendes entre les colle
 La mise en place d’une politique efficiente en matière de sécurité routière est ainsi obtenue grâce aux projets liés aux infrastructures routières et aux modes de transport financés par un grand nombre de collectivités territoriales. Les communes, EPCI et départements sont libres de choisir les opérations d’amélioration des transports en commun et de la circulation routière finançables par le produit des amendes de police en fonction des besoins prioritaires qu’ils identifient au plan local.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 53 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -1457,7 +1416,6 @@ La mise en place d’une politique efficiente en matière de sécurité routièr
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p054-t236 pages=54 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -1488,7 +1446,6 @@ La mise en place d’une politique efficiente en matière de sécurité routièr
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 55 -->
 
 ## Justification au premier euro
 
@@ -1504,7 +1461,6 @@ La mise en place d’une politique efficiente en matière de sécurité routièr
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -1540,7 +1496,6 @@ La mise en place d’une politique efficiente en matière de sécurité routièr
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 57 -->
 
 ### Justification par action
 
@@ -1572,7 +1527,6 @@ Le montant de ces dépenses correspond au niveau estimé des recettes encaissée
 # PROGRAMME 755 : Désendettement de l'État
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1589,7 +1543,6 @@ Le programme 755 « Désendettement de l’État » retrace la part du produit d
 - il perçoit également une part forfaitaire du produit des amendes forfaitaires issues des systèmes de contrôle automatisé, fixée à 99 M€ par la loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021 (LFI).
 
 <!-- p. 61 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 61 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -1618,7 +1571,6 @@ Le programme 755 « Désendettement de l’État » retrace la part du produit d
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p062-t236 pages=62 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -1649,7 +1601,6 @@ Le programme 755 « Désendettement de l’État » retrace la part du produit d
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 63 -->
 
 ## Justification au premier euro
 
@@ -1665,7 +1616,6 @@ Le programme 755 « Désendettement de l’État » retrace la part du produit d
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -1701,7 +1651,6 @@ Le programme 755 « Désendettement de l’État » retrace la part du produit d
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 65 -->
 
 ### Justification par action
 

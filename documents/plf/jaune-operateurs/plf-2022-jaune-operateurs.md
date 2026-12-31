@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # ANNEXE AU PROJET DE LOI DE FINANCES POUR 2022
 
@@ -100,7 +99,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 # PRÉSENTATION GÉNÉRALE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Opérateurs de l’État PLF 2022 -->
 
 ### NOTION D'OPÉRATEURS DE L’ÉTAT
 
@@ -137,7 +135,6 @@ Il est également possible de qualifier d’opérateur de l’État un organisme
 C’est sur la base de l’ensemble de ces critères permettant de caractériser la proximité de l’établissement par rapport au budget et aux missions de l’État qu’un organisme est qualifié d’opérateur de l’État.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 9 -->
 
 ### EFFETS DE LA QUALIFICATION EN OPÉRATEUR
 
@@ -166,12 +163,10 @@ Les APU ont pour fonction principale de produire des services non marchands et l
 Si les notions d’opérateur de l’État et d’ODAC sont proches, tous les opérateurs de l’État ne relèvent cependant pas de la liste des ODAC, dans la mesure où il est possible de qualifier d’opérateur de l’État des entités ne répondant pas à tous les critères de qualification, notamment celui relatif au financement majoritairement assuré par l’État. A titre d’exemple, l’office national des forêts (ONF) ne relève pas de la liste des ODAC mais a néanmoins la qualité d’opérateur de l’État.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Opérateurs de l’État PLF 2022 -->
 
 Le décret n°2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique («  décret GBCP ») a créé la notion d’ « organismes ». Entités relevant du champ d’application des titres I et III de ce décret, les « organismes » ont été l’objet d’une refonte de leur régime budgétaire et comptable, avec pour objectif de garantir une meilleure maîtrise de leurs dépenses et la modernisation de leur gestion. Le champ du décret GBCP est adossé à la notion d’APU, mettant ainsi en œuvre les principes de régularité et de sincérité des comptes des APU posé à l’article 47-2 de la Constitution et permettant la mise en œuvre de la stratégie pluriannuelle des finances publiques portant sur ce même périmètre.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 11 -->
 
 ### PAYSAGE DES OPÉRATEURS DE L’ÉTAT
 
@@ -200,7 +195,6 @@ Le périmètre des opérateurs de l’État est marqué en PLF 2022 par l’entr
 Le champ des opérateurs se caractérise par une diversité de statuts juridiques. Le statut d’une entité ne constitue pas un critère de qualification pour intégrer le périmètre des opérateurs de l’État et le périmètre actuel comporte neuf statuts juridiques différents qui se répartissent de la manière suivante :
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Opérateurs de l’État PLF 2022 -->
 
 Sources : PAP 2022. EPA : établissement public administratif ; EPIC : établissement public industriel et commercial ; EPSCP : établissement public à caractère scientifique, culturel et professionnel ; EPST : établissement public à caractère scientifique et technologique ; GIP : groupement d’intérêt public ; GIE : groupement d’intérêt économique.
 
@@ -231,7 +225,6 @@ Le champ des opérateurs se caractérise par une grande hétérogénéité quant
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 13 -->
 
 <!-- tableau id=p013-t114 pages=13 -->
 |  |  |  |
@@ -265,7 +258,6 @@ Le champ des opérateurs se caractérise par une grande hétérogénéité quant
 Le champ des opérateurs de l’État se caractérise également par une grande variété de politiques publiques mises en œuvre, couvrant la quasi-totalité du périmètre d’intervention de l’État. Les 437 opérateurs de l’État du PLF 2022 sont rattachés à 56 programmes relevant de 25 missions différentes du budget général.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Opérateurs de l’État PLF 2022 -->
 
 ### Certaines politiques publiques sont exclusivement mises en œuvre par des opérateurs
 
@@ -313,7 +305,6 @@ Source : PAP 2022 (somme des CP issus du tableau « Récapitulation des crédit
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Opérateurs de l’État PLF 2022 -->
 
 ### DES FINANCEMENTS RÉVÉLATEURS DE LA DIVERSITÉ DES MISSIONS DES OPÉRATEURS
 
@@ -343,7 +334,6 @@ La diversité des missions confiées aux opérateurs est illustrée par la multi
 ** Cinémathèque française (CNC), ENSMIS - Ecole nationale supérieure des métiers de l'image et du son (CNC), EPRNDP - Établissement public chargé de la conservation et de la restauration de la cathédrale Notre-Dame de Paris, FNAP - Fonds national des aides à la pierre (CGLLS).
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 19 -->
 
 ### DÉMARCHES DE RATIONALISATION DU PAYSAGE DES OPÉRATEURS DE L’ÉTAT
 
@@ -364,7 +354,6 @@ Par ailleurs, le nombre des opérateurs peut varier en fonction de la nouvelle o
 Enfin, la création de l’établissement public chargé de la conservation et de la restauration de la cathédrale Notre-Dame de Paris, ne prévoit pas une clause spécifique de limitation dans le temps, cependant le champ de ses missions ayant une fin prévisible, il peut s’entendre que l’Établissement sera  dissout passé la livraison des différents chantiers.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 21 -->
 
 ### FINANCEMENTS DE L’ÉTAT ET EMPLOIS DES OPÉRATEURS DE L’ÉTAT
 
@@ -410,7 +399,6 @@ A l'occasion de la version PLF 2022 du jaune opérateurs de l'État, les modalit
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Opérateurs de l’État PLF 2022 -->
 
 Par rapport à la prévision pour 2021, les prévisions de versement des taxes affectées aux opérateurs augmentent de 610 M€ (+4 %) et représentent, en PLF 2022, 26 % de l’effort financier de l’État en faveur des opérateurs, soit 16 556 M€.
 
@@ -466,7 +454,6 @@ Par rapport à la LFI 2021, les dotations en fonds propres augmentent de 10 M€
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 23 -->
 
 Sources : PAP 2022 et annexe du PLF 2022 « Evaluations des voies et moyens » - Tome 1 – Les évaluations de recettes
 
@@ -487,7 +474,6 @@ Sources : PAP 2022 et annexe du PLF 2022 « Evaluations des voies et moyens �
 A champ constant, les financements de l’État à ses opérateurs augmentent de 4 % en PLF 2022 par rapport à à la LFI 2021 mise au format 2022.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Opérateurs de l’État PLF 2022 -->
 
 ### EMPLOIS DES OPÉRATEURS DE L’ÉTAT
 
@@ -546,7 +532,6 @@ Dans le cadre du plan de relance, les opérateurs de l'État sont mobilisés. Le
 # ANNEXES
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Opérateurs de l’État PLF 2022 -->
 
 ### LISTE DES OPÉRATEURS OU CATÉGORIES D'OPÉRATEURS DE L’ÉTAT AU TITRE DU PLF 2022
 
@@ -754,7 +739,6 @@ Pour faciliter la lecture de cette liste, les 437 opérateurs figurant au PLF 20
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Opérateurs de l’État PLF 2022 -->
 
 ### DÉTAIL DES CATÉGORIES D'OPÉRATEURS PAR ORDRE ALPHABÉTIQUE
 
@@ -797,7 +781,6 @@ Pour faciliter la lecture de cette liste, les 437 opérateurs figurant au PLF 20
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 35 -->
 
 <!-- tableau id=p035-t270 pages=35 -->
 - **Titre** : CATÉGORIE : Associations de coordination technique agricole et des industries agroalimentaires (rattachée au programme 142 "Enseignement supérieur et recherche agricoles" de la mission "Recherche et enseignement supérieur")
@@ -853,7 +836,6 @@ Pour faciliter la lecture de cette liste, les 437 opérateurs figurant au PLF 20
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Opérateurs de l’État PLF 2022 -->
 
 <!-- tableau id=p036-t359 pages=36 -->
 - **Titre** : CATÉGORIE : Communautés d'universités et d'établissements (rattachée au programme 150 "Formations supérieures et recherche universitaire" de la mission "Recherche et enseignement supérieur")
@@ -899,7 +881,6 @@ Pour faciliter la lecture de cette liste, les 437 opérateurs figurant au PLF 20
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 37 -->
 
 <!-- tableau id=p037-t312 pages=37 -->
 - **Titre** : CATÉGORIE : Ecoles d'art en Région (rattachée au programme 361 "Transmission des savoirs et démocratisation de la culture" de la mission "Culture")
@@ -933,7 +914,6 @@ Pour faciliter la lecture de cette liste, les 437 opérateurs figurant au PLF 20
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Opérateurs de l’État PLF 2022 -->
 
 <!-- tableau id=p038-t160 pages=38 -->
 - **Titre** : CATÉGORIE : Ecoles et formations d'ingénieurs (rattachée au programme 150 "Formations supérieures et recherche universitaire" de la mission "Recherche et enseignement supérieur")
@@ -985,7 +965,6 @@ Pour faciliter la lecture de cette liste, les 437 opérateurs figurant au PLF 20
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 39 -->
 
 <!-- tableau id=p039-t160 pages=39 -->
 - **Titre** : CATÉGORIE : Groupe Mines Télécom (rattachée au programme 192 "Recherche et enseignement supérieur en matière économique et industrielle" de la mission "Recherche et enseignement supérieur")
@@ -1046,7 +1025,6 @@ Pour faciliter la lecture de cette liste, les 437 opérateurs figurant au PLF 20
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Opérateurs de l’État PLF 2022 -->
 
 <!-- tableau id=p040-t298 pages=40 -->
 - **Titre** : CATÉGORIE : Réseau des œuvres universitaires et scolaires (rattachée au programme 231 "Vie étudiante" de la mission "Recherche et enseignement supérieur")
@@ -1083,7 +1061,6 @@ Pour faciliter la lecture de cette liste, les 437 opérateurs figurant au PLF 20
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 41 -->
 
 <!-- tableau id=p041-t185 pages=41-42 -->
 - **Titre** : CATÉGORIE : Universités et assimilés (rattachée au programme 150 "Formations supérieures et recherche universitaire" de la mission "Recherche et enseignement supérieur")
@@ -1163,14 +1140,12 @@ Pour faciliter la lecture de cette liste, les 437 opérateurs figurant au PLF 20
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Opérateurs de l’État PLF 2022 -->
 
 ### FINANCEMENT LFI 2021 ET PLF 2022 DES OPÉRATEURS DE L'ÉTAT PAR LE BUDGET DE L'ÉTAT
 
 Les financements prévisionnels apportés par le budget de l'État aux opérateurs de l'État au titre de la LFI 2021 et du PLF 2022 figurent dans les tableaux ci-dessous. Ces derniers sont classés dans l'ordre alphabétique des opérateurs. Le ou les programmes budgétaires financeurs sont précisés sur la ligne grise au dessus des montants. Pour mémoire, un opérateur de l'État peut être financé par d'autres programmes budgétaires que son programme de rattachement. Il peut bénéficier d'une subvention pour charges de service public (SCSP) destinée à financer son personnel et son fonctionnement, de crédits d'intervention (transferts) et de dotation en fonds propres destinée à financer ses investissements.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 43 -->
 
 <!-- tableau id=p043-t180 pages=43-60 -->
 - **Titre** : FINANCEMENT DE L'ÉTAT PAR LE BUDGET DE L' ÉTAT
@@ -1819,10 +1794,8 @@ Les financements prévisionnels apportés par le budget de l'État aux opérateu
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Opérateurs de l’État PLF 2022 -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 61 -->
 
 ### FINANCEMENT LFI 2021 ET PLF 2022 DES OPÉRATEURS DE L'ÉTAT PAR LES TAXES AFFECTÉES
 
@@ -1861,7 +1834,6 @@ A l'occasion de la version PLF 2022 du jaune opérateurs de l'État, les modalit
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Opérateurs de l’État PLF 2022 -->
 
 ### LES EMPLOIS DES OPÉRATEURS DE L'ÉTAT EN EN LFI 2021 ET EN PLF 2022
 
@@ -2056,7 +2028,6 @@ A l'occasion de la version PLF 2022 du jaune opérateurs de l'État, les modalit
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 69 -->
 
 « (1) Emplois pris en compte dans le T2 du ministère de rattachement (ce programme) ou sur la T2 d’un autre ministère (d’autres programmes). Concrètement, il s’agit du personnel mis à disposition (avec ou sans remboursement) de l’opérateur par un ministère »
 
@@ -2086,7 +2057,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Opérateurs de l’État PLF 2022 -->
 
 ### ENGAGEMENTS HORS BILAN
 
@@ -2105,7 +2075,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 71 -->
 
 ### ANDRA - AGENCE NATIONALE POUR LA GESTION DES DÉCHETS RADIOACTIFS
 
@@ -2125,7 +2094,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Opérateurs de l’État PLF 2022 -->
 
 ### ENGAGEMENTS HORS BILAN
 
@@ -2160,7 +2128,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 73 -->
 
 ### ANR - AGENCE NATIONALE DE LA RECHERCHE
 
@@ -2179,7 +2146,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Opérateurs de l’État PLF 2022 -->
 
 ### ENGAGEMENTS HORS BILAN
 
@@ -2207,7 +2173,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 ### Opérateur rattaché au programme P206 - Sécurité et qualité sanitaires de l'alimentation de la mission :Agriculture, alimentation, forêt et affaires rurales.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 75 -->
 
 ### DETTES INSCRITES AU BILAN
 
@@ -2240,7 +2205,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Opérateurs de l’État PLF 2022 -->
 
 ### ENGAGEMENTS HORS BILAN
 
@@ -2271,7 +2235,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 77 -->
 
 ### ENGAGEMENTS HORS BILAN
 
@@ -2295,7 +2258,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Opérateurs de l’État PLF 2022 -->
 
 ### ENGAGEMENTS HORS BILAN
 
@@ -2330,7 +2292,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 79 -->
 
 ### BUSINESS FRANCE
 
@@ -2349,7 +2310,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Opérateurs de l’État PLF 2022 -->
 
 ### CEA - COMMISSARIAT À L'ÉNERGIE ATOMIQUE ET AUX ÉNERGIES ALTERNATIVES
 
@@ -2387,7 +2347,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 81 -->
 
 ### CGLLS - CAISSE DE GARANTIE DU LOGEMENT LOCATIF SOCIAL
 
@@ -2408,7 +2367,6 @@ Précisions méthodologiques : les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Opérateurs de l’État PLF 2022 -->
 
 Engagements hors bilan de l'opérateur
 
@@ -2453,7 +2411,6 @@ bilan
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 83 -->
 
 ### CNES - CENTRE NATIONAL D'ÉTUDES SPATIALES
 
@@ -2476,7 +2433,6 @@ bilan
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Opérateurs de l’État PLF 2022 -->
 
 ### ENGAGEMENTS HORS BILAN
 
@@ -2495,7 +2451,6 @@ bilan
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 85 -->
 
 ### CNRS - CENTRE NATIONAL DE LA RECHERCHE SCIENTIFIQUE
 
@@ -2534,7 +2489,6 @@ bilan
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Opérateurs de l’État PLF 2022 -->
 
 ### ENGAGEMENTS HORS BILAN
 
@@ -2557,7 +2511,6 @@ bilan
 ### ENGAGEMENTS HORS BILAN
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 87 -->
 
 ### ENM - ECOLE NATIONALE DE LA MAGISTRATURE
 
@@ -2598,7 +2551,6 @@ bilan
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Opérateurs de l’État PLF 2022 -->
 
 ### GIP - BIO - AGENCE FRANÇAISE POUR LE DÉVELOPPEMENT ET LA PROMOTION DE L'AGRICULTURE BIOLOGIQUE
 
@@ -2618,7 +2570,6 @@ bilan
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 89 -->
 
 ### ENGAGEMENTS HORS BILAN
 
@@ -2633,7 +2584,6 @@ bilan
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Opérateurs de l’État PLF 2022 -->
 
 ### GROUPE MINES TÉLÉCOM
 
@@ -2660,7 +2610,6 @@ bilan
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 91 -->
 
 ### ENGAGEMENTS HORS BILAN
 
@@ -2692,7 +2641,6 @@ bilan
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Opérateurs de l’État PLF 2022 -->
 
 ### ENGAGEMENTS HORS BILAN
 
@@ -2710,7 +2658,6 @@ bilan
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 93 -->
 
 ### IFREMER - INSTITUT FRANÇAIS DE RECHERCHE POUR L'EXPLOITATION DE LA MER
 
@@ -2749,7 +2696,6 @@ bilan
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Opérateurs de l’État PLF 2022 -->
 
 ### ENGAGEMENTS HORS BILAN
 
@@ -2772,7 +2718,6 @@ bilan
 ### ENGAGEMENTS HORS BILAN
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 95 -->
 
 ### INERIS - INSTITUT NATIONAL DE L'ENVIRONNEMENT INDUSTRIEL ET DES RISQUES
 
@@ -2812,7 +2757,6 @@ bilan
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Opérateurs de l’État PLF 2022 -->
 
 ### ENGAGEMENTS HORS BILAN
 
@@ -2830,7 +2774,6 @@ bilan
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 97 -->
 
 ### INSERM - INSTITUT NATIONAL DE LA SANTÉ ET DE LA RECHERCHE MÉDICALE
 
@@ -2869,7 +2812,6 @@ bilan
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Opérateurs de l’État PLF 2022 -->
 
 ### ENGAGEMENTS HORS BILAN
 
@@ -2893,7 +2835,6 @@ bilan
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 99 -->
 
 ### ENGAGEMENTS HORS BILAN
 
@@ -2937,10 +2878,8 @@ bilan
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Opérateurs de l’État PLF 2022 -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 101 -->
 
 ### ENGAGEMENTS HORS BILAN
 
@@ -2959,7 +2898,6 @@ bilan
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Opérateurs de l’État PLF 2022 -->
 
 ### OPÉRATEURS DE SOUTIEN À L'ENSEIGNEMENT SUPÉRIEUR ET À LA RECHERCHE
 
@@ -2983,7 +2921,6 @@ bilan
 ### ENGAGEMENTS HORS BILAN
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 103 -->
 
 ### SGP - SOCIÉTÉ DU GRAND PARIS
 
@@ -3007,7 +2944,6 @@ bilan
 ### ENGAGEMENTS HORS BILAN
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Opérateurs de l’État PLF 2022 -->
 
 ### UNIVERSITÉS ET ASSIMILÉS
 
@@ -3036,7 +2972,6 @@ bilan
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 105 -->
 
 ### ENGAGEMENTS HORS BILAN
 
@@ -3135,7 +3070,6 @@ Les financements apportés par le budget de l'État aux opérateurs de l'État e
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Opérateurs de l’État PLF 2022 -->
 
 ASP - Agence de services et de paiement
 
@@ -3197,7 +3131,6 @@ P147 - Politique de la ville | P175 - Patrimoines | P214 - Soutien de la politiq
 [^5]: 5 780 5 368 11 645 11 313 9 876 8 992
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 109 -->
 
 <!-- tableau id=p109-t128 pages=109-119 -->
 - **Unité** : (en milliers d'euros)
@@ -3550,10 +3483,8 @@ P147 - Politique de la ville | P175 - Patrimoines | P214 - Soutien de la politiq
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 119 -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Opérateurs de l’État PLF 2022 -->
 
 <!-- tableau id=p120-t119 pages=120 -->
 | Opérateurs ou catégorie d'opérateurs / Programmes budgétaires financeurs / Titres et catégories de financement | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | (en milliers d'euros) Exécution 2020 › Autorisations d'engagement | (en milliers d'euros) Exécution 2020 › Crédits de paiement |
@@ -3623,7 +3554,6 @@ prospective de la politique de défense | P149 - Compétitivité et durabilité 
 [^2]: 2 263 2 995 8 515 8 131 12 920 11 320
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 121 -->
 
 <!-- tableau id=p121-t128 pages=121 -->
 - **Unité** : (en milliers d'euros)
@@ -3667,7 +3597,6 @@ prospective de la politique de défense | P149 - Compétitivité et durabilité 
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Opérateurs de l’État PLF 2022 -->
 
 <!-- tableau id=p122-t119 pages=122 -->
 | Opérateurs ou catégorie d'opérateurs / Programmes budgétaires financeurs / Titres et catégories de financement | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | (en milliers d'euros) Exécution 2020 › Autorisations d'engagement | (en milliers d'euros) Exécution 2020 › Crédits de paiement |
@@ -3747,7 +3676,6 @@ travail gouvernemental | P144 - Environnement et prospective de la politique de 
 [^29]: 29 635 29 632 22 750 22 750 25 802 25 802
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 123 -->
 
 <!-- tableau id=p123-t128 pages=123-127 -->
 - **Unité** : (en milliers d'euros)
@@ -3919,10 +3847,8 @@ travail gouvernemental | P144 - Environnement et prospective de la politique de 
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 127 -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Opérateurs de l’État PLF 2022 -->
 
 <!-- tableau id=p128-t119 pages=128 -->
 | Opérateurs ou catégorie d'opérateurs / Programmes budgétaires financeurs / Titres et catégories de financement | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | (en milliers d'euros) Exécution 2020 › Autorisations d'engagement | (en milliers d'euros) Exécution 2020 › Crédits de paiement |
@@ -3998,7 +3924,6 @@ Subventions pour charges de service public
 [^20]: 20 824 20 824 21 300 21 300 24 170 24 170
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 129 -->
 
 <!-- tableau id=p129-t128 pages=129-130 -->
 - **Unité** : (en milliers d'euros)
@@ -4041,7 +3966,6 @@ Subventions pour charges de service public
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Opérateurs de l’État PLF 2022 -->
 
 Enseignement scolaire public du premier degré | P141 - Enseignement scolaire public du second degré | P144 - Environnement et prospective de la politique de défense | P147 - Politique de la ville | P148 - Fonction publique | P149 - Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture | P150 - Formations supérieures et recherche universitaire | P155 - Conception, gestion et évaluation des politiques de l'emploi et du travail | P157 - Handicap et dépendance | P159 - Expertise, information géographique et météorologie | P162 - Interventions territoriales de l'État | P163 - Jeunesse et vie associative | P172 - Recherches scientifiques et technologiques pluridisciplinaires | P174 - Énergie, climat et après-mines | P175 - Patrimoines | P181 - Prévention des risques | P185 - Diplomatie culturelle et d'influence | P190 - Recherche dans les domaines de l'énergie, du développement et de la mobilité durables | P192 - Recherche et enseignement supérieur en matière économique et industrielle | P200 - Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) | P203 - Infrastructures et services de transports | P204 - Prévention, sécurité sanitaire et offre de soins | P205 - Affaires maritimes | P206 - Sécurité et qualité sanitaires de l'alimentation | P207 - Sécurité et éducation routières | P209 - Solidarité à l'égard des pays en développement | P212 - Soutien de la politique de la défense | P214 - Soutien de la politique de l'éducation nationale | P216 - Conduite et pilotage des politiques de l'intérieur | P219 - Sport | P224 - Soutien aux politiques du ministère de la culture | P230 - Vie de l'élève | P231 - Vie étudiante | P232 - Vie politique | P304 - Inclusion sociale et protection des personnes | P334 - Livre et industries culturelles | P349 - Transformation publique | P354 - Administration territoriale de l'État | P723 - Opérations immobilières et entretien des bâtiments de l'État | P751 - Structures et dispositifs de sécurité routière
 
@@ -4108,14 +4032,12 @@ A l'occasion de la version PLF 2022 du jaune opérateurs de l'État, les modalit
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 131 -->
 
 ### LES RESSOURCES PROPRES (2018 - 2020) DES OPÉRATEURS DE L'ÉTAT
 
 Les tableaux qui figurent ci-dessous sont extraits des comptes financiers en comptabilité générale (compte de résultat et évolution de la situation patrimoniale) saisis par les responsables des programmes budgétaires rattachés à un ou plusieurs opérateurs à l’occasion de la rédaction des rapports annuels de performance (RAP). Le montant de ressources propres retenu correspond à la somme : des "Autres produits" auxquels sont soustraits les produits calculés (produits de cession d’éléments d’actif, reprises sur amortissements et provision, quote-part des subventions d’investissement virée au résultat de l’exercice) et des "Autres ressources".
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Opérateurs de l’État PLF 2022 -->
 
 <!-- tableau id=p132-t114 pages=132-137 -->
 | Opérateurs | 2018 Ressources propres en K€ CF | 2019 Ressources propres en K€ CF | 2020 Ressources propres en K€ CF |
@@ -4286,7 +4208,6 @@ Les tableaux qui figurent ci-dessous sont extraits des comptes financiers en com
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 137 -->
 
 ### LES EMPLOIS (2018 - 2020) DES OPÉRATEURS DE L'ÉTAT
 
@@ -4474,7 +4395,6 @@ Les tableaux qui figurent ci-dessous sont extraits des comptes financiers en com
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Opérateurs de l’État PLF 2022 -->
 
 ### LA MASSE SALARIALE (2018 - 2020) DES OPÉRATEURS DE L'ÉTAT
 
@@ -4647,10 +4567,8 @@ Les tableaux qui figurent ci-dessous sont extraits des comptes financiers en com
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Opérateurs de l’État PLF 2022 -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 151 -->
 
 ### LA TRÉSORERIE (2018 - 2020) DES OPÉRATEURS DE L'ÉTAT
 
@@ -4790,10 +4708,8 @@ Les données qui figurent ci-dessous sont présentées telle qu’elles ont ét�
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Opérateurs de l’État PLF 2022 -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 155 -->
 
 <!-- tableau id=p155-t114 pages=155 -->
 | Opérateurs | 2018 Trésorerie en K€ | 2019 Trésorerie en K€ | 2020 Trésorerie en K€ 15 066 |
@@ -4838,7 +4754,6 @@ Les données qui figurent ci-dessous sont présentées telle qu’elles ont ét�
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Opérateurs de l’État PLF 2022 -->
 
 <!-- tableau id=p156-t114 pages=156 -->
 | Opérateurs Palais | 2018 Trésorerie en K€ | 2019 Trésorerie en K€ | 2020 Trésorerie en K€ |
@@ -4945,10 +4860,8 @@ En 2020, 59% des surfaces occupées par les opérateurs de l’État sont la pro
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 157 -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Opérateurs de l’État PLF 2022 -->
 
 ### SOMME DES DIX PLUS IMPORTANTES RÉMUNÉRATIONS BRUTES TOTALES
 
@@ -6588,7 +6501,6 @@ Le Parlement a rappelé à l'article 179 - 25 (e) de la loi n°2019-1479 du 28 d
 <!-- /tableau -->
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 193 -->
 
 <!-- tableau id=p193-t512 pages=193-202 -->
 - **Titre** : LISTE DES OPÉRATEURS DE L'ÉTAT CONSIDÉRÉS OU NON COMME ODAC
@@ -7035,10 +6947,8 @@ Le Parlement a rappelé à l'article 179 - 25 (e) de la loi n°2019-1479 du 28 d
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Opérateurs de l’État PLF 2022 -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 203 -->
 
 ### BUDGET INITIAUX 2021 DES OPÉRATEURS DE L'ÉTAT
 
@@ -7073,7 +6983,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Opérateurs de l’État PLF 2022 -->
 
 <!-- tableau id=p204-t150 pages=204 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -7123,7 +7032,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 205 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -7168,7 +7076,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Opérateurs de l’État PLF 2022 -->
 
 <!-- tableau id=p206-t150 pages=206 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -7219,7 +7126,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 207 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -7272,7 +7178,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Opérateurs de l’État PLF 2022 -->
 
 <!-- tableau id=p208-t150 pages=208 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -7323,7 +7228,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 209 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -7368,7 +7272,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Opérateurs de l’État PLF 2022 -->
 
 <!-- tableau id=p210-t150 pages=210 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -7418,7 +7321,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 211 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -7461,7 +7363,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Opérateurs de l’État PLF 2022 -->
 
 <!-- tableau id=p212-t150 pages=212 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -7511,7 +7412,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 213 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -7554,7 +7454,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Opérateurs de l’État PLF 2022 -->
 
 <!-- tableau id=p214-t150 pages=214 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -7600,7 +7499,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 215 -->
 
 <!-- tableau id=p215-t150 pages=215 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -7641,7 +7539,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Opérateurs de l’État PLF 2022 -->
 
 ### AGENCES DE L'EAU
 
@@ -7687,7 +7584,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 217 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 217 -->
 
 <!-- tableau id=p217-t150 pages=217 -->
 - **Unité** : en milliers d'euros
@@ -7741,7 +7637,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Opérateurs de l’État PLF 2022 -->
 
 ### AGRASC - AGENCE DE GESTION ET DE RECOUVREMENT DES AVOIRS SAISIS ET CONFISQUÉS
 
@@ -7772,7 +7667,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 219 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 219 -->
 
 <!-- tableau id=p219-t150 pages=219 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -7822,7 +7716,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Opérateurs de l’État PLF 2022 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -7870,7 +7763,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 221 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 221 -->
 
 <!-- tableau id=p221-t150 pages=221 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -7920,7 +7812,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Opérateurs de l’État PLF 2022 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -7967,7 +7858,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 223 -->
 
 <!-- tableau id=p223-t150 pages=223 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -8018,7 +7908,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Opérateurs de l’État PLF 2022 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -8061,7 +7950,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 225 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 225 -->
 
 <!-- tableau id=p225-t150 pages=225 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -8112,7 +8000,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Opérateurs de l’État PLF 2022 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -8155,7 +8042,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 227 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 227 -->
 
 <!-- tableau id=p227-t150 pages=227 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -8206,7 +8092,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Opérateurs de l’État PLF 2022 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -8255,7 +8140,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 229 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 229 -->
 
 <!-- tableau id=p229-t150 pages=229 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -8289,7 +8173,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Opérateurs de l’État PLF 2022 -->
 
 ### ANFR - AGENCE NATIONALE DES FRÉQUENCES
 
@@ -8335,7 +8218,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 231 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 231 -->
 
 <!-- tableau id=p231-t150 pages=231 -->
 - **Unité** : en milliers d'euros
@@ -8387,7 +8269,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Opérateurs de l’État PLF 2022 -->
 
 ### ANGDM - AGENCE NATIONALE POUR LA GARANTIE DES DROITS DES MINEURS
 
@@ -8433,7 +8314,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 233 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 233 -->
 
 <!-- tableau id=p233-t150 pages=233 -->
 - **Unité** : en milliers d'euros
@@ -8486,7 +8366,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Opérateurs de l’État PLF 2022 -->
 
 ### ANR - AGENCE NATIONALE DE LA RECHERCHE
 
@@ -8532,7 +8411,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 235 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 235 -->
 
 <!-- tableau id=p235-t150 pages=235 -->
 - **Unité** : en milliers d'euros
@@ -8587,7 +8465,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Opérateurs de l’État PLF 2022 -->
 
 ### ANS - AGENCE NATIONALE DU SPORT
 
@@ -8633,7 +8510,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 237 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 237 -->
 
 <!-- tableau id=p237-t150 pages=237 -->
 - **Unité** : en milliers d'euros
@@ -8682,7 +8558,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Opérateurs de l’État PLF 2022 -->
 
 ### ANSC - AGENCE NATIONALE DU NUMÉRIQUE DE LA SÉCURITÉ CIVILE
 
@@ -8728,7 +8603,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 239 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 239 -->
 
 <!-- tableau id=p239-t150 pages=239 -->
 - **Unité** : en milliers d'euros
@@ -8776,7 +8650,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Opérateurs de l’État PLF 2022 -->
 
 ### ANSÉS - AGENCE NATIONALE DE SÉCURITÉ SANITAIRE, DE L'ALIMENTATION, DE L'ENVIRONNEMENT ET DU TRAVAIL
 
@@ -8822,7 +8695,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 241 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 241 -->
 
 <!-- tableau id=p241-t150 pages=241 -->
 - **Unité** : en milliers d'euros
@@ -8872,7 +8744,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Opérateurs de l’État PLF 2022 -->
 
 ### ANTAI - AGENCE NATIONALE DE TRAITEMENT AUTOMATISÉ DES INFRACTIONS
 
@@ -8918,7 +8789,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 243 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 243 -->
 
 <!-- tableau id=p243-t150 pages=243 -->
 - **Unité** : en milliers d'euros
@@ -8970,7 +8840,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Opérateurs de l’État PLF 2022 -->
 
 ### ANTS - AGENCE NATIONALE DES TITRES SÉCURISÉS
 
@@ -9016,7 +8885,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 245 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 245 -->
 
 <!-- tableau id=p245-t150 pages=245 -->
 - **Unité** : en milliers d'euros
@@ -9076,7 +8944,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Opérateurs de l’État PLF 2022 -->
 
 ### APIJ - AGENCE PUBLIQUE POUR L'IMMOBILIER DE LA JUSTICE
 
@@ -9107,7 +8974,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 247 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 247 -->
 
 <!-- tableau id=p247-t150 pages=247 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -9157,7 +9023,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Opérateurs de l’État PLF 2022 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -9202,7 +9067,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 249 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 249 -->
 
 <!-- tableau id=p249-t150 pages=249 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -9254,7 +9118,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Opérateurs de l’État PLF 2022 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -9297,7 +9160,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 251 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 251 -->
 
 <!-- tableau id=p251-t150 pages=251 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -9349,7 +9211,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Opérateurs de l’État PLF 2022 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -9402,7 +9263,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 253 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 253 -->
 
 <!-- tableau id=p253-t176 pages=253 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -9457,7 +9317,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Opérateurs de l’État PLF 2022 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -9507,7 +9366,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 255 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 255 -->
 
 <!-- tableau id=p255-t150 pages=255 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -9564,7 +9422,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Opérateurs de l’État PLF 2022 -->
 
 <!-- tableau id=p256-t176 pages=256 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -9599,7 +9456,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 257 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 257 -->
 
 ### AUTRES OPÉRATEURS D'ENSEIGNEMENT SUPÉRIEUR ET DE RECHERCHE
 
@@ -9645,7 +9501,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 258 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 258 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p258-t150 pages=258 -->
 - **Unité** : en milliers d'euros
@@ -9711,10 +9566,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 259 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 259 -->
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Opérateurs de l’État PLF 2022 -->
 
 ### BNF - BIBLIOTHÈQUE NATIONALE DE FRANCE
 
@@ -9760,7 +9613,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 261 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 261 -->
 
 <!-- tableau id=p261-t150 pages=261 -->
 - **Unité** : en milliers d'euros
@@ -9810,7 +9662,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Opérateurs de l’État PLF 2022 -->
 
 ### BPI - BIBLIOTHÈQUE PUBLIQUE D'INFORMATION
 
@@ -9856,7 +9707,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 263 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 263 -->
 
 <!-- tableau id=p263-t150 pages=263 -->
 - **Unité** : en milliers d'euros
@@ -9907,7 +9757,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Opérateurs de l’État PLF 2022 -->
 
 ### BRGM - BUREAU DE RECHERCHES GÉOLOGIQUES ET MINIÈRES
 
@@ -9953,7 +9802,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 265 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 265 -->
 
 ### BUSINESS FRANCE
 
@@ -9999,7 +9847,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 266 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 266 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p266-t150 pages=266 -->
 - **Unité** : en milliers d'euros
@@ -10051,7 +9898,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 267 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 267 -->
 
 ### CAMPUS FRANCE
 
@@ -10097,7 +9943,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 268 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 268 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p268-t150 pages=268 -->
 - **Unité** : en milliers d'euros
@@ -10148,7 +9993,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 269 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 269 -->
 
 ### CAPA - CITÉ DE L'ARCHITECTURE ET DU PATRIMOINE
 
@@ -10194,7 +10038,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 270 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 270 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p270-t150 pages=270 -->
 - **Unité** : en milliers d'euros
@@ -10246,7 +10089,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 271 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 271 -->
 
 ### CEA - COMMISSARIAT À L'ÉNERGIE ATOMIQUE ET AUX ÉNERGIES ALTERNATIVES
 
@@ -10296,7 +10138,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 Avertissement : les dépenses 2021 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Opérateurs de l’État PLF 2022 -->
 
 <!-- tableau id=p272-t128 pages=272 -->
 - **Unité** : (en milliers d'euros)
@@ -10348,7 +10189,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 273 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 273 -->
 
 <!-- tableau id=p273-t150 pages=273 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -10402,7 +10242,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Opérateurs de l’État PLF 2022 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -10448,7 +10287,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 275 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 275 -->
 
 <!-- tableau id=p275-t150 pages=275 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -10477,7 +10315,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Opérateurs de l’État PLF 2022 -->
 
 ### CEREMA - CENTRE D'ÉTUDES ET D'EXPERTISE SUR LES RISQUES, L'ENVIRONNEMENT, LA MOBILITÉ ET L'AMÉNAGEMENT
 
@@ -10523,7 +10360,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 277 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 277 -->
 
 <!-- tableau id=p277-t150 pages=277 -->
 - **Unité** : en milliers d'euros
@@ -10582,7 +10418,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Opérateurs de l’État PLF 2022 -->
 
 ### CEREQ - CENTRE D'ETUDES ET DE RECHERCHES SUR LES QUALIFICATIONS
 
@@ -10613,7 +10448,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 279 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 279 -->
 
 <!-- tableau id=p279-t150 pages=279 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -10665,7 +10499,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Opérateurs de l’État PLF 2022 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -10710,7 +10543,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 281 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 281 -->
 
 <!-- tableau id=p281-t150 pages=281 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -10761,7 +10593,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Opérateurs de l’État PLF 2022 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -10804,7 +10635,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 283 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 283 -->
 
 <!-- tableau id=p283-t150 pages=283 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -10845,7 +10675,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Opérateurs de l’État PLF 2022 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -10887,7 +10716,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 285 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 285 -->
 
 <!-- tableau id=p285-t150 pages=285 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -10932,7 +10760,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Opérateurs de l’État PLF 2022 -->
 
 <!-- tableau id=p286-t150 pages=286 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -10978,7 +10805,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 287 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 287 -->
 
 <!-- tableau id=p287-t150 pages=287 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -11011,7 +10837,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Opérateurs de l’État PLF 2022 -->
 
 ### CMN - CENTRE DES MONUMENTS NATIONAUX
 
@@ -11057,7 +10882,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 289 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 289 -->
 
 <!-- tableau id=p289-t150 pages=289 -->
 - **Unité** : en milliers d'euros
@@ -11111,7 +10935,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Opérateurs de l’État PLF 2022 -->
 
 ### CNAC - CENTRE NATIONAL DES ARTS DU CIRQUE
 
@@ -11156,7 +10979,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 291 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 291 -->
 
 ### CNAC-GP - CENTRE NATIONAL D'ART ET DE CULTURE - GEORGES POMPIDOU
 
@@ -11202,7 +11024,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 292 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 292 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p292-t150 pages=292 -->
 - **Unité** : en milliers d'euros
@@ -11257,7 +11078,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 293 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 293 -->
 
 ### CNAP - CENTRE NATIONAL DES ARTS PLASTIQUES
 
@@ -11302,7 +11122,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 294 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 294 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p294-t150 pages=294 -->
 - **Unité** : en milliers d'euros
@@ -11328,7 +11147,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 295 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 295 -->
 
 ### CNAPS - CONSEIL NATIONAL DES ACTIVITÉS PRIVÉES DE SÉCURITÉ
 
@@ -11374,7 +11192,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 296 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 296 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p296-t150 pages=296 -->
 - **Unité** : en milliers d'euros
@@ -11424,7 +11241,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 297 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 297 -->
 
 ### CNC - CENTRE NATIONAL DU CINÉMA ET DE L'IMAGE ANIMÉE
 
@@ -11470,7 +11286,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 298 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 298 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p298-t150 pages=298 -->
 - **Unité** : en milliers d'euros
@@ -11524,7 +11339,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 299 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 299 -->
 
 ### CND - CENTRE NATIONAL DE LA DANSE
 
@@ -11569,7 +11383,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 300 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 300 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p300-t150 pages=300 -->
 - **Unité** : en milliers d'euros
@@ -11595,7 +11408,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 301 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 301 -->
 
 ### CNED - CENTRE NATIONAL D'ENSEIGNEMENT À DISTANCE
 
@@ -11641,7 +11453,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 302 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 302 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p302-t150 pages=302 -->
 - **Unité** : en milliers d'euros
@@ -11696,7 +11507,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 303 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 303 -->
 
 ### CNES - CENTRE NATIONAL D'ÉTUDES SPATIALES
 
@@ -11742,7 +11552,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 304 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 304 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p304-t150 pages=304 -->
 - **Unité** : en milliers d'euros
@@ -11798,7 +11607,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 305 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 305 -->
 
 ### CNL - CENTRE NATIONAL DU LIVRE
 
@@ -11844,7 +11652,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Opérateurs de l’État PLF 2022 -->
 
 <!-- tableau id=p306-t176 pages=306 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -11896,7 +11703,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 307 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 307 -->
 
 ### CNM - CENTRE NATIONAL DE LA MUSIQUE
 
@@ -11942,7 +11748,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 308 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 308 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p308-t150 pages=308 -->
 - **Unité** : en milliers d'euros
@@ -11993,7 +11798,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 309 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 309 -->
 
 ### CNPF - CENTRE NATIONAL DE LA PROPRIÉTÉ FORESTIÈRE
 
@@ -12039,7 +11843,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 310 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 310 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p310-t150 pages=310 -->
 - **Unité** : en milliers d'euros
@@ -12089,7 +11892,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 311 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 311 -->
 
 ### CNRS - CENTRE NATIONAL DE LA RECHERCHE SCIENTIFIQUE
 
@@ -12135,7 +11937,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Opérateurs de l’État PLF 2022 -->
 
 <!-- tableau id=p312-t150 pages=312 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -12189,7 +11990,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 313 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 313 -->
 
 ### CNSAD - CONSERVATOIRE NATIONAL SUPÉRIEUR D'ART DRAMATIQUE
 
@@ -12234,7 +12034,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 314 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 314 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p314-t150 pages=314 -->
 - **Unité** : en milliers d'euros
@@ -12271,7 +12070,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 315 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 315 -->
 
 ### CNSMD LYON - CONSERVATOIRE NATIONAL SUPÉRIEUR DE MUSIQUE ET DE DANSE DE LYON
 
@@ -12317,7 +12115,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 316 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 316 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p316-t150 pages=316 -->
 - **Unité** : en milliers d'euros
@@ -12367,7 +12164,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 317 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 317 -->
 
 ### CNSMD PARIS - CONSERVATOIRE NATIONAL SUPÉRIEUR DE MUSIQUE ET DE DANSE DE PARIS
 
@@ -12413,7 +12209,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 318 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 318 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p318-t150 pages=318 -->
 - **Unité** : en milliers d'euros
@@ -12467,7 +12262,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 319 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 319 -->
 
 ### COMÉDIE FRANÇAISE
 
@@ -12513,7 +12307,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 320 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 320 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p320-t150 pages=320 -->
 - **Unité** : en milliers d'euros
@@ -12563,7 +12356,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 321 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 321 -->
 
 ### COMMUNAUTÉS D'UNIVERSITÉS ET D'ÉTABLISSEMENTS
 
@@ -12609,7 +12401,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 322 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 322 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p322-t150 pages=322 -->
 - **Unité** : en milliers d'euros
@@ -12675,10 +12466,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 323 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 323 -->
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Opérateurs de l’État PLF 2022 -->
 
 ### CONSEIL NATIONAL DES COMMUNES « COMPAGNON DE LA LIBÉRATION »
 
@@ -12723,7 +12512,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 325 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 325 -->
 
 <!-- tableau id=p325-t150 pages=325 -->
 - **Unité** : en milliers d'euros
@@ -12767,7 +12555,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Opérateurs de l’État PLF 2022 -->
 
 ### ECOLE DE L'AIR ET DE L'ESPACE
 
@@ -12813,7 +12600,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 327 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 327 -->
 
 <!-- tableau id=p327-t150 pages=327 -->
 - **Unité** : en milliers d'euros
@@ -12867,7 +12653,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 328 -->
-<!-- entete-page: 328 Opérateurs de l’État PLF 2022 -->
 
 ### ECOLE DU LOUVRE
 
@@ -12912,7 +12697,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 329 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 329 -->
 
 <!-- tableau id=p329-t150 pages=329 -->
 - **Unité** : en milliers d'euros
@@ -12949,7 +12733,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 330 -->
-<!-- entete-page: 330 Opérateurs de l’État PLF 2022 -->
 
 ### ECOLE NAVALE
 
@@ -12995,7 +12778,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 331 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 331 -->
 
 <!-- tableau id=p331-t150 pages=331 -->
 - **Unité** : en milliers d'euros
@@ -13050,7 +12832,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 332 -->
-<!-- entete-page: 332 Opérateurs de l’État PLF 2022 -->
 
 ### ECOLES D'ARCHITECTURE - ECOLES NATIONALES SUPÉRIEURES D'ARCHITECTURE
 
@@ -13095,7 +12876,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 333 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 333 -->
 
 <!-- tableau id=p333-t150 pages=333 -->
 - **Unité** : en milliers d'euros
@@ -13121,7 +12901,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 334 -->
-<!-- entete-page: 334 Opérateurs de l’État PLF 2022 -->
 
 ### ECOLES D'ART EN RÉGION
 
@@ -13166,7 +12945,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 335 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 335 -->
 
 <!-- tableau id=p335-t150 pages=335 -->
 - **Unité** : en milliers d'euros
@@ -13192,7 +12970,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 336 -->
-<!-- entete-page: 336 Opérateurs de l’État PLF 2022 -->
 
 ### ECOLES D'ENSEIGNEMENT SUPÉRIEUR AGRICOLE ET VÉTÉRINAIRE
 
@@ -13238,7 +13015,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 337 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 337 -->
 
 <!-- tableau id=p337-t150 pages=337 -->
 - **Unité** : en milliers d'euros
@@ -13288,7 +13064,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 338 -->
-<!-- entete-page: 338 Opérateurs de l’État PLF 2022 -->
 
 ### ECOLES ET FORMATIONS D'INGÉNIEURS
 
@@ -13334,7 +13109,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 339 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 339 -->
 
 <!-- tableau id=p339-t150 pages=339 -->
 - **Unité** : en milliers d'euros
@@ -13401,10 +13175,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 340 -->
-<!-- entete-page: 340 Opérateurs de l’État PLF 2022 -->
 
 <!-- p. 341 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 341 -->
 
 ### ECOLES NATIONALES DES SPORTS
 
@@ -13450,7 +13222,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 342 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 342 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p342-t150 pages=342 -->
 - **Unité** : en milliers d'euros
@@ -13497,7 +13268,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 343 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 343 -->
 
 ### ECPAD - ÉTABLISSEMENT DE COMMUNICATION ET DE PRODUCTION AUDIOVISUELLE DE LA DÉFENSE
 
@@ -13543,7 +13313,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 344 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 344 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p344-t150 pages=344 -->
 - **Unité** : en milliers d'euros
@@ -13594,7 +13363,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 345 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 345 -->
 
 ### ENA - ECOLE NATIONALE D'ADMINISTRATION
 
@@ -13639,7 +13407,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 346 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 346 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p346-t150 pages=346 -->
 - **Unité** : en milliers d'euros
@@ -13693,7 +13460,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 347 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 347 -->
 
 ### ENAC - ECOLE NATIONALE DE L'AVIATION CIVILE
 
@@ -13739,7 +13505,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 348 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 348 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p348-t150 pages=348 -->
 - **Unité** : en milliers d'euros
@@ -13788,7 +13553,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 349 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 349 -->
 
 ### ENAP - ECOLE NATIONALE DE L'ADMINISTRATION PÉNITENTIAIRE
 
@@ -13833,7 +13597,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 350 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 350 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p350-t150 pages=350 -->
 - **Unité** : en milliers d'euros
@@ -13881,7 +13644,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 351 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 351 -->
 
 ### ENIM - ÉTABLISSEMENT NATIONAL DES INVALIDES DE LA MARINE
 
@@ -13927,7 +13689,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 352 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 352 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p352-t150 pages=352 -->
 - **Unité** : en milliers d'euros
@@ -13979,7 +13740,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 353 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 353 -->
 
 ### ENM - ECOLE NATIONALE DE LA MAGISTRATURE
 
@@ -14025,7 +13785,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 354 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 354 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p354-t150 pages=354 -->
 - **Unité** : en milliers d'euros
@@ -14078,7 +13837,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 355 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 355 -->
 
 ### ENPC - ECOLE NATIONALE DES PONTS ET CHAUSSÉES
 
@@ -14124,7 +13882,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 356 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 356 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p356-t150 pages=356 -->
 - **Unité** : en milliers d'euros
@@ -14177,7 +13934,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 357 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 357 -->
 
 ### ENSAD - ECOLE NATIONALE SUPÉRIEURE DES ARTS DÉCORATIFS
 
@@ -14222,7 +13978,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 358 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 358 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p358-t150 pages=358 -->
 - **Unité** : en milliers d'euros
@@ -14259,7 +14014,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 359 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 359 -->
 
 ### ENSBA - ECOLE NATIONALE SUPÉRIEURE DES BEAUX-ARTS
 
@@ -14305,7 +14059,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 360 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 360 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p360-t150 pages=360 -->
 - **Unité** : en milliers d'euros
@@ -14356,7 +14109,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 361 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 361 -->
 
 ### ENSCI - ECOLE NATIONALE SUPÉRIEURE DE CRÉATION INDUSTRIELLE
 
@@ -14401,7 +14153,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 362 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 362 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p362-t150 pages=362 -->
 - **Unité** : en milliers d'euros
@@ -14438,7 +14189,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 363 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 363 -->
 
 ### ENSEMBLE INTERCONTEMPORAIN
 
@@ -14483,7 +14233,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 364 -->
-<!-- entete-page: 364 Opérateurs de l’État PLF 2022 -->
 
 ### ENSM - ECOLE NATIONALE SUPÉRIEURE MARITIME
 
@@ -14529,7 +14278,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 365 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 365 -->
 
 <!-- tableau id=p365-t150 pages=365 -->
 - **Unité** : en milliers d'euros
@@ -14579,7 +14327,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 366 -->
-<!-- entete-page: 366 Opérateurs de l’État PLF 2022 -->
 
 ### ENSMIS - ECOLE NATIONALE SUPÉRIEURE DES MÉTIERS DE L'IMAGE ET DU SON
 
@@ -14624,7 +14371,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 367 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 367 -->
 
 <!-- tableau id=p367-t150 pages=367 -->
 - **Unité** : en milliers d'euros
@@ -14661,7 +14407,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 368 -->
-<!-- entete-page: 368 Opérateurs de l’État PLF 2022 -->
 
 ### ENSPOLICE - ECOLE NATIONALE SUPÉRIEURE DE LA POLICE
 
@@ -14707,7 +14452,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 369 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 369 -->
 
 <!-- tableau id=p369-t150 pages=369 -->
 - **Unité** : en milliers d'euros
@@ -14758,7 +14502,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 370 -->
-<!-- entete-page: 370 Opérateurs de l’État PLF 2022 -->
 
 ### ENSTA BRETAGNE - ECOLE NATIONALE SUPÉRIEURE DE TECHNIQUES AVANCÉES BRETAGNE
 
@@ -14804,7 +14547,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 371 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 371 -->
 
 <!-- tableau id=p371-t150 pages=371 -->
 - **Unité** : en milliers d'euros
@@ -14857,7 +14599,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 372 -->
-<!-- entete-page: 372 Opérateurs de l’État PLF 2022 -->
 
 ### ENSTA PARIS - ECOLE NATIONALE SUPÉRIEURE DE TECHNIQUES AVANCÉES
 
@@ -14903,7 +14644,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 373 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 373 -->
 
 <!-- tableau id=p373-t150 pages=373 -->
 - **Unité** : en milliers d'euros
@@ -14953,7 +14693,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 374 -->
-<!-- entete-page: 374 Opérateurs de l’État PLF 2022 -->
 
 ### ENTPE - ECOLE NATIONALE DES TRAVAUX PUBLICS DE L'ÉTAT
 
@@ -14999,7 +14738,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 375 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 375 -->
 
 <!-- tableau id=p375-t150 pages=375 -->
 - **Unité** : en milliers d'euros
@@ -15052,7 +14790,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 376 -->
-<!-- entete-page: 376 Opérateurs de l’État PLF 2022 -->
 
 ### EPAURIF - ÉTABLISSEMENT PUBLIC D'AMÉNAGEMENT UNIVERSITAIRE DE LA RÉGION ILE-DE-FRANCE
 
@@ -15097,7 +14834,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 377 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 377 -->
 
 <!-- tableau id=p377-t150 pages=377 -->
 - **Unité** : en milliers d'euros
@@ -15147,7 +14883,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 378 -->
-<!-- entete-page: 378 Opérateurs de l’État PLF 2022 -->
 
 ### EPCCSL - ÉTABLISSEMENT PUBLIC CITÉ DE LA CÉRAMIQUE - SÈVRES ET LIMOGES
 
@@ -15193,7 +14928,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 379 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 379 -->
 
 <!-- tableau id=p379-t150 pages=379 -->
 - **Unité** : en milliers d'euros
@@ -15249,7 +14983,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 380 -->
-<!-- entete-page: 380 Opérateurs de l’État PLF 2022 -->
 
 ### EPCMPP - ÉTABLISSEMENT PUBLIC DE LA CITÉ DE LA MUSIQUE - PHILHARMONIE DE PARIS
 
@@ -15295,7 +15028,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 381 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 381 -->
 
 <!-- tableau id=p381-t150 pages=381 -->
 - **Unité** : en milliers d'euros
@@ -15350,7 +15082,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 382 -->
-<!-- entete-page: 382 Opérateurs de l’État PLF 2022 -->
 
 ### EPIDE - ÉTABLISSEMENT POUR L'INSERTION DANS L'EMPLOI
 
@@ -15396,7 +15127,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 383 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 383 -->
 
 <!-- tableau id=p383-t150 pages=383 -->
 - **Unité** : en milliers d'euros
@@ -15447,7 +15177,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 384 -->
-<!-- entete-page: 384 Opérateurs de l’État PLF 2022 -->
 
 ### EPMQB - ÉTABLISSEMENT PUBLIC DU MUSÉE DU QUAI BRANLY
 
@@ -15493,7 +15222,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 385 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 385 -->
 
 <!-- tableau id=p385-t150 pages=385 -->
 - **Unité** : en milliers d'euros
@@ -15547,7 +15275,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 386 -->
-<!-- entete-page: 386 Opérateurs de l’État PLF 2022 -->
 
 ### EPMSM - ÉTABLISSEMENT PUBLIC DU MONT-SAINT-MICHEL
 
@@ -15592,7 +15319,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 387 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 387 -->
 
 <!-- tableau id=p387-t150 pages=387 -->
 - **Unité** : en milliers d'euros
@@ -15639,7 +15365,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 388 -->
-<!-- entete-page: 388 Opérateurs de l’État PLF 2022 -->
 
 ### EPPD - ÉTABLISSEMENT PUBLIC DU PALAIS DE LA PORTE DORÉE
 
@@ -15685,7 +15410,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 389 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 389 -->
 
 <!-- tableau id=p389-t150 pages=389 -->
 - **Unité** : en milliers d'euros
@@ -15737,7 +15461,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 390 -->
-<!-- entete-page: 390 Opérateurs de l’État PLF 2022 -->
 
 ### EPPGHV - ÉTABLISSEMENT PUBLIC DU PARC ET DE LA GRANDE HALLE DE LA VILLETTE
 
@@ -15783,7 +15506,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 391 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 391 -->
 
 <!-- tableau id=p391-t150 pages=391 -->
 - **Unité** : en milliers d'euros
@@ -15834,7 +15556,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 392 -->
-<!-- entete-page: 392 Opérateurs de l’État PLF 2022 -->
 
 ### EPRNDP - ÉTABLISSEMENT PUBLIC CHARGÉ DE LA CONSERVATION ET DE LA RESTAURATION DE LA CATHÉDRALE NOTRE-DAME DE PARIS
 
@@ -15880,7 +15601,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 393 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 393 -->
 
 <!-- tableau id=p393-t150 pages=393 -->
 - **Unité** : en milliers d'euros
@@ -15919,7 +15639,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 394 -->
-<!-- entete-page: 394 Opérateurs de l’État PLF 2022 -->
 
 ### EPSF - ÉTABLISSEMENT PUBLIC DE SÉCURITÉ FERROVIAIRE
 
@@ -15964,7 +15683,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 395 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 395 -->
 
 <!-- tableau id=p395-t150 pages=395 -->
 - **Unité** : en milliers d'euros
@@ -16015,7 +15733,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 396 -->
-<!-- entete-page: 396 Opérateurs de l’État PLF 2022 -->
 
 ### EPV - ÉTABLISSEMENT PUBLIC DU MUSÉE ET DU DOMAINE NATIONAL DE VERSAILLES
 
@@ -16061,7 +15778,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 397 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 397 -->
 
 <!-- tableau id=p397-t150 pages=397 -->
 - **Unité** : en milliers d'euros
@@ -16114,7 +15830,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 398 -->
-<!-- entete-page: 398 Opérateurs de l’État PLF 2022 -->
 
 ### ÉTABLISSEMENT PUBLIC DU CHÂTEAU DE FONTAINEBLEAU
 
@@ -16160,7 +15875,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 399 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 399 -->
 
 <!-- tableau id=p399-t150 pages=399 -->
 - **Unité** : en milliers d'euros
@@ -16215,7 +15929,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 400 -->
-<!-- entete-page: 400 Opérateurs de l’État PLF 2022 -->
 
 ### ÉTABLISSEMENT PUBLIC DU MARAIS POITEVIN
 
@@ -16260,7 +15973,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 401 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 401 -->
 
 <!-- tableau id=p401-t150 pages=401 -->
 - **Unité** : en milliers d'euros
@@ -16310,7 +16022,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 402 -->
-<!-- entete-page: 402 Opérateurs de l’État PLF 2022 -->
 
 ### FEI – FRANCE ÉDUCATION INTERNATIONAL
 
@@ -16355,7 +16066,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 403 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 403 -->
 
 <!-- tableau id=p403-t150 pages=403 -->
 - **Unité** : en milliers d'euros
@@ -16407,7 +16117,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 404 -->
-<!-- entete-page: 404 Opérateurs de l’État PLF 2022 -->
 
 ### FNAP - FONDS NATIONAL DES AIDES À LA PIERRE
 
@@ -16452,7 +16161,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 405 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 405 -->
 
 <!-- tableau id=p405-t150 pages=405 -->
 - **Unité** : en milliers d'euros
@@ -16499,7 +16207,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 406 -->
-<!-- entete-page: 406 Opérateurs de l’État PLF 2022 -->
 
 ### FRANCE COMPÉTENCES
 
@@ -16548,7 +16255,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 Avertissement : les dépenses 2021 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
 
 <!-- p. 407 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 407 -->
 
 <!-- tableau id=p407-t128 pages=407 -->
 - **Unité** : (en milliers d'euros)
@@ -16603,7 +16309,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 408 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 408 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p408-t150 pages=408 -->
 - **Unité** : en milliers d'euros
@@ -16662,7 +16367,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 409 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 409 -->
 
 ### GENES - GROUPE DES ÉCOLES NATIONALES D'ÉCONOMIE ET STATISTIQUE
 
@@ -16693,7 +16397,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 410 -->
-<!-- entete-page: 410 Opérateurs de l’État PLF 2022 -->
 
 <!-- tableau id=p410-t150 pages=410 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -16744,7 +16447,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 411 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 411 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -16791,7 +16493,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 412 -->
-<!-- entete-page: 412 Opérateurs de l’État PLF 2022 -->
 
 <!-- tableau id=p412-t150 pages=412 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -16837,7 +16538,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 413 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 413 -->
 
 <!-- tableau id=p413-t150 pages=413 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -16867,7 +16567,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 414 -->
-<!-- entete-page: 414 Opérateurs de l’État PLF 2022 -->
 
 ### GIP - BIO - AGENCE FRANÇAISE POUR LE DÉVELOPPEMENT ET LA PROMOTION DE L'AGRICULTURE BIOLOGIQUE
 
@@ -16912,7 +16611,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 415 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 415 -->
 
 <!-- tableau id=p415-t150 pages=415 -->
 - **Unité** : en milliers d'euros
@@ -16962,7 +16660,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 416 -->
-<!-- entete-page: 416 Opérateurs de l’État PLF 2022 -->
 
 ### GRANDE CHANCELLERIE DE LA LÉGION D'HONNEUR
 
@@ -17006,7 +16703,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 417 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 417 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -17052,7 +16748,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 418 -->
-<!-- entete-page: 418 Opérateurs de l’État PLF 2022 -->
 
 <!-- tableau id=p418-t150 pages=418 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -17106,7 +16801,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 419 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 419 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -17152,7 +16846,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 420 -->
-<!-- entete-page: 420 Opérateurs de l’État PLF 2022 -->
 
 <!-- tableau id=p420-t150 pages=420 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -17204,7 +16897,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 421 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 421 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -17231,7 +16923,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 422 -->
-<!-- entete-page: 422 Opérateurs de l’État PLF 2022 -->
 
 ### IFPEN - IFP ENERGIES NOUVELLES
 
@@ -17277,7 +16968,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 423 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 423 -->
 
 ### IFREMER - INSTITUT FRANÇAIS DE RECHERCHE POUR L'EXPLOITATION DE LA MER
 
@@ -17323,7 +17013,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 424 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 424 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p424-t150 pages=424 -->
 - **Unité** : en milliers d'euros
@@ -17374,7 +17063,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 425 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 425 -->
 
 ### IGN - INSTITUT NATIONAL DE L'INFORMATION GÉOGRAPHIQUE ET FORESTIÈRE
 
@@ -17420,7 +17108,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 426 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 426 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p426-t150 pages=426 -->
 - **Unité** : en milliers d'euros
@@ -17472,7 +17159,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 427 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 427 -->
 
 ### IHEDN - INSTITUT DES HAUTES ÉTUDES DE DÉFENSE NATIONALE
 
@@ -17518,7 +17204,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 428 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 428 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p428-t150 pages=428 -->
 - **Unité** : en milliers d'euros
@@ -17568,7 +17253,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 429 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 429 -->
 
 ### IHEST - INSTITUT DES HAUTES ETUDES POUR LA SCIENCE ET LA TECHNOLOGIE
 
@@ -17613,7 +17297,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 430 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 430 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p430-t150 pages=430 -->
 - **Unité** : en milliers d'euros
@@ -17662,7 +17345,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 431 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 431 -->
 
 ### INAO - INSTITUT NATIONAL DE L'ORIGINE ET DE LA QUALITÉ
 
@@ -17708,7 +17390,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 432 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 432 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p432-t150 pages=432 -->
 - **Unité** : en milliers d'euros
@@ -17765,7 +17446,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 433 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 433 -->
 
 ### INCA - INSTITUT NATIONAL DU CANCER
 
@@ -17811,7 +17491,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 434 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 434 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p434-t150 pages=434 -->
 - **Unité** : en milliers d'euros
@@ -17867,7 +17546,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 435 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 435 -->
 
 ### INED - INSTITUT NATIONAL D'ÉTUDES DÉMOGRAPHIQUES
 
@@ -17898,7 +17576,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 436 -->
-<!-- entete-page: 436 Opérateurs de l’État PLF 2022 -->
 
 <!-- tableau id=p436-t150 pages=436 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -17954,7 +17631,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 437 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 437 -->
 
 <!-- tableau id=p437-t150 pages=437 -->
 - **Titre** : RECETTES DE L'EPST
@@ -17998,7 +17674,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 438 -->
-<!-- entete-page: 438 Opérateurs de l’État PLF 2022 -->
 
 <!-- tableau id=p438-t150 pages=438 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -18049,7 +17724,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 439 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 439 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -18097,7 +17771,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 440 -->
-<!-- entete-page: 440 Opérateurs de l’État PLF 2022 -->
 
 <!-- tableau id=p440-t150 pages=440 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -18148,7 +17821,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 441 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 441 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -18194,7 +17866,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 442 -->
-<!-- entete-page: 442 Opérateurs de l’État PLF 2022 -->
 
 <!-- tableau id=p442-t150 pages=442 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -18246,7 +17917,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 443 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 443 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -18292,7 +17962,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 444 -->
-<!-- entete-page: 444 Opérateurs de l’État PLF 2022 -->
 
 <!-- tableau id=p444-t150 pages=444 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -18333,7 +18002,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 445 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 445 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -18375,7 +18043,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 446 -->
-<!-- entete-page: 446 Opérateurs de l’État PLF 2022 -->
 
 <!-- tableau id=p446-t150 pages=446 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -18425,7 +18092,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 447 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 447 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -18471,7 +18137,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 448 -->
-<!-- entete-page: 448 Opérateurs de l’État PLF 2022 -->
 
 <!-- tableau id=p448-t150 pages=448 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -18527,7 +18192,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 449 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 449 -->
 
 <!-- tableau id=p449-t150 pages=449 -->
 - **Titre** : RECETTES DE L'EPST
@@ -18571,7 +18235,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 450 -->
-<!-- entete-page: 450 Opérateurs de l’État PLF 2022 -->
 
 <!-- tableau id=p450-t150 pages=450 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -18622,7 +18285,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 451 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 451 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -18668,7 +18330,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 452 -->
-<!-- entete-page: 452 Opérateurs de l’État PLF 2022 -->
 
 <!-- tableau id=p452-t150 pages=452 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -18727,7 +18388,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 453 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 453 -->
 
 <!-- tableau id=p453-t150 pages=453 -->
 - **Titre** : RECETTES DE L'EPST
@@ -18771,7 +18431,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 454 -->
-<!-- entete-page: 454 Opérateurs de l’État PLF 2022 -->
 
 <!-- tableau id=p454-t150 pages=454 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -18822,7 +18481,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 455 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 455 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -18849,7 +18507,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 456 -->
-<!-- entete-page: 456 Opérateurs de l’État PLF 2022 -->
 
 ### INSERM - INSTITUT NATIONAL DE LA SANTÉ ET DE LA RECHERCHE MÉDICALE
 
@@ -18895,7 +18552,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 457 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 457 -->
 
 <!-- tableau id=p457-t150 pages=457 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -18950,7 +18606,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 458 -->
-<!-- entete-page: 458 Opérateurs de l’État PLF 2022 -->
 
 ### INSTITUT FRANÇAIS
 
@@ -18996,7 +18651,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 459 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 459 -->
 
 <!-- tableau id=p459-t150 pages=459 -->
 - **Unité** : en milliers d'euros
@@ -19048,7 +18702,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 460 -->
-<!-- entete-page: 460 Opérateurs de l’État PLF 2022 -->
 
 ### INTEFP - INSTITUT NATIONAL DU TRAVAIL, DE L'EMPLOI ET DE LA FORMATION PROFESSIONNELLE
 
@@ -19093,7 +18746,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 461 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 461 -->
 
 <!-- tableau id=p461-t150 pages=461 -->
 - **Unité** : en milliers d'euros
@@ -19141,7 +18793,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 462 -->
-<!-- entete-page: 462 Opérateurs de l’État PLF 2022 -->
 
 ### IPEV - INSTITUT POLAIRE FRANÇAIS PAUL-EMILE VICTOR
 
@@ -19187,7 +18838,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 463 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 463 -->
 
 <!-- tableau id=p463-t150 pages=463 -->
 - **Unité** : en milliers d'euros
@@ -19237,7 +18887,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 464 -->
-<!-- entete-page: 464 Opérateurs de l’État PLF 2022 -->
 
 ### IPP - INSTITUT POLYTECHNIQUE DE PARIS
 
@@ -19283,7 +18932,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 465 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 465 -->
 
 <!-- tableau id=p465-t150 pages=465 -->
 - **Unité** : en milliers d'euros
@@ -19339,7 +18987,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 466 -->
-<!-- entete-page: 466 Opérateurs de l’État PLF 2022 -->
 
 ### IRA - INSTITUTS RÉGIONAUX D'ADMINISTRATION
 
@@ -19385,7 +19032,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 467 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 467 -->
 
 <!-- tableau id=p467-t150 pages=467 -->
 - **Unité** : en milliers d'euros
@@ -19434,7 +19080,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 468 -->
-<!-- entete-page: 468 Opérateurs de l’État PLF 2022 -->
 
 ### IRD - INSTITUT DE RECHERCHE POUR LE DÉVELOPPEMENT
 
@@ -19480,7 +19125,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 469 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 469 -->
 
 <!-- tableau id=p469-t150 pages=469 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -19536,7 +19180,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 470 -->
-<!-- entete-page: 470 Opérateurs de l’État PLF 2022 -->
 
 ### IRSN - INSTITUT DE RADIOPROTECTION ET DE SÛRETÉ NUCLÉAIRE
 
@@ -19582,7 +19225,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 471 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 471 -->
 
 <!-- tableau id=p471-t150 pages=471 -->
 - **Unité** : en milliers d'euros
@@ -19640,7 +19282,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 472 -->
-<!-- entete-page: 472 Opérateurs de l’État PLF 2022 -->
 
 ### ISAE - INSTITUT SUPÉRIEUR DE L'AÉRONAUTIQUE ET DE L'ESPACE
 
@@ -19671,7 +19312,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 473 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 473 -->
 
 <!-- tableau id=p473-t150 pages=473 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -19726,7 +19366,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 474 -->
-<!-- entete-page: 474 Opérateurs de l’État PLF 2022 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -19772,7 +19411,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 475 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 475 -->
 
 <!-- tableau id=p475-t150 pages=475 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -19823,7 +19461,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 476 -->
-<!-- entete-page: 476 Opérateurs de l’État PLF 2022 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -19868,7 +19505,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 477 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 477 -->
 
 <!-- tableau id=p477-t150 pages=477 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -19914,7 +19550,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 478 -->
-<!-- entete-page: 478 Opérateurs de l’État PLF 2022 -->
 
 <!-- tableau id=p478-t150 pages=478 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -19965,7 +19600,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 479 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 479 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -20016,7 +19650,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 480 -->
-<!-- entete-page: 480 Opérateurs de l’État PLF 2022 -->
 
 <!-- tableau id=p480-t150 pages=480 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -20050,7 +19683,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 481 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 481 -->
 
 ### MNS - MUSÉE NATIONAL DU SPORT
 
@@ -20096,7 +19728,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 482 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 482 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p482-t150 pages=482 -->
 - **Unité** : en milliers d'euros
@@ -20146,7 +19777,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 483 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 483 -->
 
 ### MUCEM - MUSÉE DES CIVILISATIONS DE L'EUROPE ET DE LA MÉDITERRANÉE
 
@@ -20192,7 +19822,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 484 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 484 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p484-t150 pages=484 -->
 - **Unité** : en milliers d'euros
@@ -20246,7 +19875,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 485 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 485 -->
 
 ### MUSÉE D'ORSAY ET MUSÉE DE L'ORANGERIE
 
@@ -20292,7 +19920,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 486 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 486 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p486-t150 pages=486 -->
 - **Unité** : en milliers d'euros
@@ -20344,7 +19971,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 487 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 487 -->
 
 ### MUSÉE DE L'AIR ET DE L'ESPACE
 
@@ -20390,7 +20016,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 488 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 488 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p488-t150 pages=488 -->
 - **Unité** : en milliers d'euros
@@ -20441,7 +20066,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 489 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 489 -->
 
 ### MUSÉE DE L'ARMÉE
 
@@ -20487,7 +20111,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 490 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 490 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p490-t150 pages=490 -->
 - **Unité** : en milliers d'euros
@@ -20559,7 +20182,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 491 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 491 -->
 
 ### MUSÉE DES ARTS DÉCORATIFS
 
@@ -20590,7 +20212,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 492 -->
-<!-- entete-page: 492 Opérateurs de l’État PLF 2022 -->
 
 <!-- tableau id=p492-t150 pages=492 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -20608,7 +20229,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 493 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 493 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -20651,7 +20271,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 494 -->
-<!-- entete-page: 494 Opérateurs de l’État PLF 2022 -->
 
 <!-- tableau id=p494-t150 pages=494 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -20705,7 +20324,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 495 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 495 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -20752,7 +20370,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 496 -->
-<!-- entete-page: 496 Opérateurs de l’État PLF 2022 -->
 
 <!-- tableau id=p496-t150 pages=496 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -20803,7 +20420,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 497 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 497 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -20846,7 +20462,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 498 -->
-<!-- entete-page: 498 Opérateurs de l’État PLF 2022 -->
 
 <!-- tableau id=p498-t150 pages=498 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -20896,7 +20511,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 499 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 499 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -20939,7 +20553,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 500 -->
-<!-- entete-page: 500 Opérateurs de l’État PLF 2022 -->
 
 <!-- tableau id=p500-t150 pages=500 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -20991,7 +20604,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 501 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 501 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -21047,7 +20659,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 502 -->
-<!-- entete-page: 502 Opérateurs de l’État PLF 2022 -->
 
 <!-- tableau id=p502-t176 pages=502 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -21098,7 +20709,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 503 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 503 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -21141,7 +20751,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 504 -->
-<!-- entete-page: 504 Opérateurs de l’État PLF 2022 -->
 
 <!-- tableau id=p504-t150 pages=504 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -21192,7 +20801,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 505 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 505 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -21239,7 +20847,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 506 -->
-<!-- entete-page: 506 Opérateurs de l’État PLF 2022 -->
 
 <!-- tableau id=p506-t150 pages=506 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -21293,7 +20900,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 507 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 507 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -21341,7 +20947,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 508 -->
-<!-- entete-page: 508 Opérateurs de l’État PLF 2022 -->
 
 <!-- tableau id=p508-t150 pages=508 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -21392,7 +20997,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 509 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 509 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -21437,7 +21041,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 510 -->
-<!-- entete-page: 510 Opérateurs de l’État PLF 2022 -->
 
 <!-- tableau id=p510-t150 pages=510 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -21489,7 +21092,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 511 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 511 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -21536,7 +21138,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 512 -->
-<!-- entete-page: 512 Opérateurs de l’État PLF 2022 -->
 
 <!-- tableau id=p512-t150 pages=512 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -21578,7 +21179,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 513 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 513 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -21623,7 +21223,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 514 -->
-<!-- entete-page: 514 Opérateurs de l’État PLF 2022 -->
 
 <!-- tableau id=p514-t150 pages=514 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -21678,7 +21277,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 515 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 515 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -21726,7 +21324,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 516 -->
-<!-- entete-page: 516 Opérateurs de l’État PLF 2022 -->
 
 <!-- tableau id=p516-t150 pages=516 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -21778,7 +21375,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 517 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 517 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -21823,7 +21419,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 518 -->
-<!-- entete-page: 518 Opérateurs de l’État PLF 2022 -->
 
 <!-- tableau id=p518-t150 pages=518 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -21869,7 +21464,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 519 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 519 -->
 
 <!-- tableau id=p519-t150 pages=519 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -21921,7 +21515,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 520 -->
-<!-- entete-page: 520 Opérateurs de l’État PLF 2022 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -21968,7 +21561,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 521 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 521 -->
 
 <!-- tableau id=p521-t150 pages=521 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -22018,7 +21610,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 522 -->
-<!-- entete-page: 522 Opérateurs de l’État PLF 2022 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -22065,7 +21656,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 523 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 523 -->
 
 <!-- tableau id=p523-t150 pages=523 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -22116,7 +21706,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 524 -->
-<!-- entete-page: 524 Opérateurs de l’État PLF 2022 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -22163,7 +21752,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 525 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 525 -->
 
 <!-- tableau id=p525-t150 pages=525 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -22218,7 +21806,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 526 -->
-<!-- entete-page: 526 Opérateurs de l’État PLF 2022 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -22266,7 +21853,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 527 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 527 -->
 
 <!-- tableau id=p527-t150 pages=527 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -22316,7 +21902,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 528 -->
-<!-- entete-page: 528 Opérateurs de l’État PLF 2022 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -22362,7 +21947,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 529 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 529 -->
 
 <!-- tableau id=p529-t150 pages=529 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -22416,7 +22000,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 530 -->
-<!-- entete-page: 530 Opérateurs de l’État PLF 2022 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -22464,7 +22047,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 531 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 531 -->
 
 <!-- tableau id=p531-t150 pages=531 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -22510,7 +22092,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 532 -->
-<!-- entete-page: 532 Opérateurs de l’État PLF 2022 -->
 
 <!-- tableau id=p532-t150 pages=532 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -22564,7 +22145,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 533 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 533 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -22610,7 +22190,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 534 -->
-<!-- entete-page: 534 Opérateurs de l’État PLF 2022 -->
 
 <!-- tableau id=p534-t150 pages=534 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -22665,7 +22244,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 535 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 535 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -22711,7 +22289,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 536 -->
-<!-- entete-page: 536 Opérateurs de l’État PLF 2022 -->
 
 <!-- tableau id=p536-t150 pages=536 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -22757,7 +22334,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 537 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 537 -->
 
 <!-- tableau id=p537-t150 pages=537 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -22808,7 +22384,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 538 -->
-<!-- entete-page: 538 Opérateurs de l’État PLF 2022 -->
 
 ### DÉPENSES PAR DESTINATION
 
@@ -22833,7 +22408,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 539 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 539 -->
 
 ### SHOM - SERVICE HYDROGRAPHIQUE ET OCÉANOGRAPHIQUE DE LA MARINE
 
@@ -22879,7 +22453,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 540 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 540 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p540-t150 pages=540 -->
 - **Unité** : en milliers d'euros
@@ -22932,7 +22505,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 541 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 541 -->
 
 ### SOLIDEO - SOCIÉTÉ DE LIVRAISON DES ÉQUIPEMENTS OLYMPIQUES ET PARALYMPIQUES
 
@@ -22963,7 +22535,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 542 -->
-<!-- entete-page: 542 Opérateurs de l’État PLF 2022 -->
 
 <!-- tableau id=p542-t150 pages=542 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -22996,7 +22567,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 543 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 543 -->
 
 ### TNC - THÉÂTRE NATIONAL DE LA COLLINE
 
@@ -23041,7 +22611,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 544 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 544 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p544-t150 pages=544 -->
 - **Unité** : en milliers d'euros
@@ -23067,7 +22636,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 545 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 545 -->
 
 ### TNO - THÉÂTRE NATIONAL DE L'ODÉON
 
@@ -23112,7 +22680,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 546 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 546 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p546-t150 pages=546 -->
 - **Unité** : en milliers d'euros
@@ -23138,7 +22705,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 547 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 547 -->
 
 ### TNS - THÉÂTRE NATIONAL DE STRASBOURG
 
@@ -23183,7 +22749,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 548 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 548 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p548-t150 pages=548 -->
 - **Unité** : en milliers d'euros
@@ -23209,7 +22774,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 549 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 549 -->
 
 ### UNIVERSCIENCE
 
@@ -23255,7 +22819,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 550 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 550 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p550-t150 pages=550 -->
 - **Unité** : en milliers d'euros
@@ -23307,7 +22870,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 551 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 551 -->
 
 ### UNIVERSITÉS ET ASSIMILÉS
 
@@ -23353,7 +22915,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 552 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 552 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p552-t150 pages=552 -->
 - **Unité** : en milliers d'euros
@@ -23420,10 +22981,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 553 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 553 -->
 
 <!-- p. 554 -->
-<!-- entete-page: 554 Opérateurs de l’État PLF 2022 -->
 
 ### VNF - VOIES NAVIGABLES DE FRANCE
 
@@ -23469,7 +23028,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 555 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 555 -->
 
 <!-- tableau id=p555-t150 pages=555 -->
 - **Unité** : en milliers d'euros
@@ -23522,7 +23080,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 556 -->
-<!-- entete-page: 556 Opérateurs de l’État PLF 2022 -->
 
 ### X - ECOLE POLYTECHNIQUE
 
@@ -23568,7 +23125,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 557 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 557 -->
 
 <!-- tableau id=p557-t150 pages=557 -->
 - **Unité** : en milliers d'euros
@@ -23622,7 +23178,6 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 558 -->
-<!-- entete-page: 558 Opérateurs de l’État PLF 2022 -->
 
 <!-- tableau id=p558-t184 pages=558-577 -->
 - **Titre** : GOUVERNANCE
@@ -24069,4 +23624,3 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- /tableau -->
 
 <!-- p. 577 -->
-<!-- entete-page: PLF 2022 Opérateurs de l’État 577 -->

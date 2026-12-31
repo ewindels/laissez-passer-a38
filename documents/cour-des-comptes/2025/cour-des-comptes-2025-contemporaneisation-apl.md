@@ -36,7 +36,6 @@ Le présent document, qui a fait l’objet d’une contradiction avec les destin
 a été délibéré par la Cour des comptes, le 9 octobre 2024.
 
 <!-- p. 3 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 # TABLE DES MATIÈRES
 
@@ -70,7 +69,6 @@ a été délibéré par la Cour des comptes, le 9 octobre 2024.
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 <!-- sommaire -->
     - 2.2.1 L’ajustement du cadre juridique : un foisonnement réglementaire et des limites posées par la Cnil — p. 35
@@ -113,7 +111,6 @@ a été délibéré par la Cour des comptes, le 9 octobre 2024.
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 <!-- sommaire -->
     - 4.1.1 Une baisse instantanée du nombre des prestataires et du volume des aides — p. 61
@@ -139,7 +136,6 @@ a été délibéré par la Cour des comptes, le 9 octobre 2024.
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 # SYNTHÈSE
 
@@ -162,7 +158,6 @@ La contemporanéisation des aides au logement a été permise par une innovation
 Cette approche a tracé les limites de la réforme, dans la mesure où les sous-jacents les plus rigides du système des aides au logement n’ont pas été modifiés, ni le tissu de contraintes et d’exceptions à caractère juridique et financier qui font sa lourdeur. En ne remettant en cause ni le barème, ni le mode de calcul, et en procédant par agrégation incrémentielle des sources de données existantes, le projet de réforme n’a pas remédié aux failles structurelles du dispositif, ni mis fin aux dysfonctionnements du parcours-usager. Il s’est agi ainsi d’une modernisation de la délivrance des allocations, plutôt que d’une réforme des aides au logement à proprement parler, comme en témoigne l’appellation retenue dès l’origine par les initiateurs de la réforme (« APL en temps réel »).
 
 <!-- p. 7 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 La caisse nationale d’allocations familiales (Cnaf) a fait le choix d’intégrer cette innovation dans une refonte globale de son système d’information (SI), surdimensionnée par rapport au seul besoin de la contemporanéisation des APL, dont les difficultés de mise en œuvre ont finalement été collectivement surmontées par les protagonistes.
 
@@ -181,7 +176,6 @@ Supportés par l’État, la Cnaf et la CCMSA, ainsi que par les bailleurs socia
 Cependant, en accélérant le rythme de l’actualisation des droits des bénéficiaires, la contemporanéisation a fait apparaître de nouvelles zones de fragilités, liées à la qualité du déclaratif et au coût généré par les réponses apportées aux sollicitations du public. Des questions importantes sont restées pendantes et non sans conséquences sociales ou financières (non-recours, indus, fraude) :
 
 <!-- p. 8 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 -l’intermédiation par les déclarations des employeurs nécessite une plus grande vigilance de la part des organismes, en termes de qualité du déclaratif ; - le rythme mensuel de contemporanéité fragilise le déclaratif et la variabilité/imprévisibilité du montant de l’aide qui peut en résulter constitue un facteur d’insécurité pour les allocataires à l’activité irrégulière ; - la complexité du traitement des dossiers des allocataires est plus grande, avec une augmentation des signalements, ainsi que des demandes d’information et de conseil de la part du public, cette complexité pouvant accroitre le risque de non-recours ; - le calcul en temps réel des allocations rend moins certaines la précision des prévisions budgétaires, et les conséquences des fluctuations conjoncturelles, partiellement lissées par l’actualisation en glissement annuel, restent difficiles à anticiper.
 
@@ -192,7 +186,6 @@ Au regard de ses objectifs initiaux, la réforme présente un bilan balancé : s
 Cependant, cette modernisation du mécanisme de délivrance des aides au logement a constitué plus qu’un aménagement technique et peut figurer comme un processus de transformation administrative relativement inédit, servant d’exemple, sinon de modèle, à d’autres évolutions de la gestion en masse des données administratives. À cet égard, le dispositif de ressources mensuelles (DRM), même imparfait, est désormais incontournable et les perspectives d’utilisation qu’il a suscitées sont nombreuses, sous réserve de certaines améliorations dans son pilotage et son contrôle, comme l’a relevé la Cour dans son rapport de 2022 sur les comptes de la sécurité sociale.
 
 <!-- p. 9 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 # INTRODUCTION
 
@@ -218,7 +211,6 @@ Depuis 2017, cette inertie de la dépense a été freinée par plusieurs mesures
 [^1]: 1 L’expression « aides personnelles au logement » est utilisée dans ce rapport par convention comme qualificatif générique recouvrant l’ensemble des allocations (APL, ALF, ALS). 2 Par convention, le sigle APL ne concerne que les aides personnalisées au logement attribuées aux locataires du parc social, même si en communication médiatique il est souvent retenu pour désigner l’ensemble du système des aides aux logement.
 
 <!-- p. 10 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 Techniquement, la contemporanéisation a consisté non seulement à retenir un nouvel agrégat pour la connaissance des ressources des allocataires3, mais aussi à combiner les périodes de référence, pour la prise en compte des ressources et pour leur actualisation, en les rapprochant autant que possible de la date du calcul de l’aide4.
 
@@ -231,7 +223,6 @@ Dans cette perspective, ce rapport présente d’abord une contextualisation de 
 [^3]: 3 Création d’une nouvelle « base-ressource », le dispositif de ressources mensuelles (DRM), à partir de la déclaration sociale nominative (DSN) utilisée pour le prélèvement à la source, pour remplacer l’utilisation à titre principal de la déclaration fiscale en N-2. 4 Passage d’une période N-2 à trois périodes : la principale [M-2 ; M-13, soit douze mois], complétée de deux périodes [N-1 et N-2], dont le maintien a été nécessité pour les revenus ne figurant pas dans la DSN établie par les entreprises.
 
 <!-- p. 11 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 ## 1 UNE REFORME ORIGINALE, LONGUEMENT INCUBEE, POUR UNE MODERNISATION RELATIVE
 
@@ -252,7 +243,6 @@ Les études réalisées en 2015 se sont largement accordées sur la complexité 
 [^5]: 5 La Cour, dans un rapport rendu en application du 2° de l’article 58 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances (LOLF) ; l’inspection générale des affaires sociales et le conseil général de l’environnement et du développement durable dans un rapport de mai 2015 (2014-149R/N° 010026-01) intitulé « Faisabilité d’une trimestrialisation des ressources prises en compte dans le calcul des aides personnalisées au logement (APL) » ; le Cepremap dans une note (Les allocations logement : comment les réformer ?) ; l’IPP dans un rapport initialement commandé par la Cour des comptes (n°10 : Réformer les aides personnelles au logement, A. Bozio, G. Fack, J. Grenet, M. Guillot, M. Monnet et L. Romanello). 6 Elles comprennent alors l’ensemble des revenus nets catégoriels retenus pour le calcul de l’impôt sur le revenu, après prise en compte des divers abattements, déductions et majorations applicables. Les revenus catégoriels
 
 <!-- p. 12 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 1.1.1.1.2 L’effet inflationniste des aides au logement et la capture des augmentations de loyer par les bailleurs.
 
@@ -269,7 +259,6 @@ Des économistes ont souligné le changement de nature des aides au logement11, 
 comprennent les salaires, les pensions et rentes viagères, les revenus non-salariés, les revenus fonciers, les revenus mobiliers et les plus-values. 7 Essentiellement du fait de l’extension de l’aide, à cette période, à l’ensemble des étudiants. 8 L’effet inflationniste des APL sur les loyers : Le risque d’une fausse piste 9 Rapport au congrès 2022 : Les aides personnelles au logement, pilier du logement HLM 10 Rapport de la commission des finances, de l’économie générale et du contrôle budgétaire de l’Assemblée nationale sur les dépenses fiscales et budgétaires en faveur du logement et de l’accession à la propriété, présenté par MM. Daniel Labaronne et Charles de Courson, juillet 2023, p.79. 11 Cf. Cepremap, op. cit. P.14 12 Plus de 90 % des loyers du parc privé étant supérieurs aux loyers plafonds selon une étude de l’IGAS en 2012 (Évaluation des aides personnelles au logement)
 
 <!-- p. 13 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 aides au logement ont été conçues comme une prestation versée sous forme monétaire aux foyers concernés et visant à atténuer la part du coût du logement dans le budget des ménages.
 
@@ -288,7 +277,6 @@ Pour le ménage locataire du parc privé, devoir payer un loyer de base plus che
 [^13]: 13 « Sur les 6,5 millions de bénéficiaires des aides au logement, 2,7 millions perçoivent, soit le revenu de solidarité active, soit la prime d’activité », en 2020 selon le Conseil d’État, Les conditions de ressources dans les politiques sociales : plus de simplicité, plus de cohérence », juillet 2021, p. 79. 14 Source DHUP 2023 15 Dans leur rapport de 2023 les députés notent que, « en 2013, le taux d’effort des ménages du premier quartile (les 25 % des ménages les moins aisés) était de 41 % pour les locataires du parc privé contre 27 % pour les locataires du parc social, soit un écart sensiblement supérieur à celui constaté dans les autres quartiles ». (rapport Daniel Labaronne et Charles de Courson op.cit.).
 
 <!-- p. 14 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 <!-- tableau id=p014-t107 pages=14 -->
 - **Titre** : Tableau n° 1 :  taux d’effort public/privé 202216
@@ -322,7 +310,6 @@ Des réformes systémiques ont été étudiées avec intérêt par les économis
 [^16]: 16 Le taux d’effort est le rapport entre le reste à charge du ménage et les ressources totales du ménage : le reste à charge (et donc le taux d’effort) brut devient net quand il est diminué du montant de l'aide au logement. 17 Rapport au congrès 2022 : Les aides personnelles au logement, pilier du logement HLM, p. 33.
 
 <!-- p. 15 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 En 2015, la Cour des comptes avait pour sa part écarté un certain nombre de pistes de réforme, « ambitieuses et complexes ». Au nombre de ces propositions on trouvait notamment : le pilotage des aides par le taux d’effort, destiné à réduire les inégalités liées à « l’avantage HLM » ; la fusion des barèmes des trois allocations (ALS, APL, ALF) ; le plafonnement des dépenses globales d’aides au logement, afin de ne plus utiliser la sous-indexation des paramètres du barème locatif « comme mode principal de régulation »19.
 
@@ -343,7 +330,6 @@ Finalement, le rapport avait conclu que la faisabilité d’une trimestrialisati
 [^18]: 18 Revenu de solidarité active ; Prime pour l’emploi (PPE), devenue depuis prime d’activité (PPA). 19 La Cour relève à cet égard que : « Cette approche peut cependant nuire à l’efficacité sociale des aides si elle réduit le pouvoir d’achat de l’ensemble de leurs bénéficiaires, y compris ceux des premiers déciles de revenu » op. cit. p. 87. 20 Déclaration sociale nominative, créée par la loi du 22 mars 2012 permettant aux employeurs de droit privé de déclarer le 15 du mois les salaires du mois précédent (cf. infra). Décrets n° 2016-611 du 18 mai 2016 fixant les dates limites pour la transmission obligatoire de la déclaration sociale nominative et n°2 016-1567 du 21 novembre 2016 relatif à la généralisation de la déclaration sociale nominative.
 
 <!-- p. 16 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 La Cour des comptes avait elle aussi entrevu le parti à tirer de la déclaration sociale nominative des salaires, effectuée par les entreprises à destination de la DGFIP, pour simplifier la délivrance des prestations sociales.
 
@@ -364,7 +350,6 @@ Les mesures budgétaires n’ont pas eu non plus pour vocation de transformer en
 [^21]: 21 Projet de loi de finances pour 2017, présenté le 28 septembre 2016, indiquant que « La dynamique des aides personnelles au logement est maîtrisée depuis 2014 grâce à des réformes qui visent une meilleure adéquation de l’aide aux besoins » ; « les moyens du ministère permettent également de stabiliser les dépenses d’aides personnelles au logement » (p.31) et « l’effort de maîtrise de la dynamique de dépenses des aides personnelles au logement initié depuis 2014 produira ses effets en 2017 ». 22 Décret n° 2017-1413 du 28 septembre 2017 23 Cour des comptes, Note d’analyse de l’exécution budgétaire de la mission « cohésion des territoires » pour 2018 24 Cour des comptes, « La conception et la mise en œuvre du dispositif de réduction de loyer de solidarité (RLS) », référé, décembre 2020
 
 <!-- p. 17 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 Dans son rapport public annuel de 202026, la Cour a de nouveau insisté sur le manque de lisibilité et la complexité du mode de financement et de versement des prestations, relevant la persistance d’inégalités de traitement entre bénéficiaires de prestations sociales, la gestion coûteuse du dispositif et les carences en matière de lutte contre la fraude.
 
@@ -383,7 +368,6 @@ Pendant presque vingt ans, les administrations fiscales et sociales ont cherché
 [^25]: 25 « Les mesures introduites ont permis une maîtrise, puis une baisse importante de la dépense pour l'État, sans toutefois toucher aux fondements des dispositifs.». (Cour, rapport public annuel 2020, op. cit.) 26 Issu de d’une enquête, réalisée en 2019 et destinée à contrôler le suivi des recommandations du rapport adressé au mois de juillet 2015 à la Commission des finances du Sénat, en application de l'article 58°2 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances. 27 Cour des comptes, juillet 2015, op.cit. p. 82.
 
 <!-- p. 18 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 L’accumulation des bases de données sociales et fiscales s’est accompagnée de la mise en place d’outils de traitement transversaux dans les organismes et les administrations. C’est dans ce contexte qu’ont été développés notamment la déclaration sociale nominative (DSN) et le dispositif de ressources mensuelles (DRM), la première comme innovation dans la gestion des intrants (salaires versés par les entreprises), le second comme moyen d’intégrer les ressources hors DSN ou non imposables.
 
@@ -402,7 +386,6 @@ Destinée à alléger les obligations déclaratives des entreprises, la DSN a eu
 [^28]: 28 Organismes de protection sociale, représentants de la prévoyance collective, de la mutualité et des assurances ; comme membres associés : les fédérations patronales, l'Union nationale des professions libérales, les confédérations de salariés, les représentants des éditeurs de logiciels (Syntec numérique) et les experts-comptables (Conseil supérieur de l’Ordre).
 
 <!-- p. 19 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 ###### Derrière le prélèvement à la source, les prestations sociales
 
@@ -417,7 +400,6 @@ L’instauration du PAS a ainsi permis aux pouvoirs publics et aux organismes de
 [^29]: 29 Cf. Projet de rapport au Parlement relatif à l’échéancier de déploiement d’une déclaration sociale nominative permettant de simplifier la gestion du revenu de solidarité active (RSA), octobre 2010, cit.in : « La modernisation de la délivrance des prestations sociales » IGF-IGAS, juin 2017. p. 19. 30 La déclaration mensuelle des employeurs dans le cadre de la DSN est devenue obligatoire pour tous les employeurs de droit privé à compter du 15 mai 2017. 31 Lettre à IGF-IGAS pour une « mission d’évaluation des perspectives d’utilisation des informations issues du prélèvement à la source pour moderniser la délivrance des prestations sociales », secrétaire d’État, chargé du budget et des comptes publics et ministre des affaires sociales et de la santé, 13 février 2017. 32 Soit tous les revenus imposables mensuels déclarés par des tiers qui ne figurent pas dans la DSN : Indemnités journalières, allocations chômage, retraites, pensions d’invalidité, rentes d’accidents du travail, allocations du régime de solidarité chômage, allocation veuvage, prestations sociales imposables (intéressant la DGFIP, dites « tiers collecteurs », au titre de la santé, de la retraite, du chômage, des congés payés) ou certains revenus salariaux (services à la personne ou garde d’enfants), ainsi que, temporairement et dégressivement, mais quand même jusqu’en 2020, les salaires versés par les employeurs publics. 33Car il peut différer entre conjoints.
 
 <!-- p. 20 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 La lettre de mission des ministres aux inspections en 2017, évoquait toutefois lucidement une modernisation de la délivrance, plutôt qu’une réforme du système des prestations sociales.
 
@@ -432,7 +414,6 @@ Malgré l’ajout de PASRAU, le DRM n’automatise pas non plus la collecte de t
 [^34]: 34 La Cnav est alors l’opérateur pour le compte de l’ensemble de la protection sociale, à l’instar de ce qu’elle réalise avec le système national de gestion des identifiants (SNGI) ou la base DSN. 35 Pour sa part, la DSS estime que le DRM ne constitue pas à proprement parler « un outil d’intégration des bases ressources », mais « un dispositif technique permettant de restituer, à la maille individuelle (NIR), un ensemble de données, essentiellement des ressources à des opérateurs en fonction de leurs besoins, et selon un système d’abonnements ou d’interrogations ponctuelles assurant la restitution de données à une fréquence régulière ou en temps réel [et qui] permet de mettre à disposition de manière à la fois automatique et plus contemporaine qu’auparavant une partie des données de revenus entrant dans les bases ressources de certaines prestations » (réponse à la Cour 26 septembre 2024).
 
 <!-- p. 21 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 Schéma n° 1 :  les sources d’acquisition des ressources
 
@@ -453,7 +434,6 @@ Au plan technique, la contemporanéisation a combiné deux niveaux du traitement
 - d’une part, une modification de la période de référence prise en compte pour l’application de la formule de calcul de l’aide. Le nouveau mécanisme ne repose plus sur la dernière déclaration fiscale connue en N- 2, mais agrège désormais plusieurs niveaux de connaissance des ressources des allocataires, avec des temporalités différentes : mensuelle (M-13/M-2) pour les salaires imposables issus de la déclaration sociale nominative (DSN) remplie par les employeurs, ainsi que pour les revenus de remplacement fournis par les organismes sociaux ; annuelle (N-1) pour les pensions et frais professionnels et bisannuelle (N-2) pour les revenus du capital et ceux des travailleurs non-salariés.
 
 <!-- p. 22 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 - d’autre part, une accélération de la fréquence du renouvellement des droits, qui est passée du 1er janvier de chaque année à une périodicité trimestrielle.
 
@@ -474,7 +454,6 @@ Le raccourcissement de la durée de prise en compte des ressources et l’augmen
 -améliorer le synchronisme entre la situation de revenu réel des bénéficiaires et le montant de l’aide allouée ;
 
 <!-- p. 23 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 -lisser l’asymétrie entre les bénéficiaires se trouvant conjoncturellement en situation défavorable et bénéficiant d’une révision des bases de référence de l’aide (neutralisation ou abattement) et ceux qui, grâce aux actualisations espacées, continuaient de percevoir une allocation légale mais injustifiée compte tenu de non actualisation de leur augmentation de ressources.
 
@@ -503,7 +482,6 @@ Cette dimension du projet, touchant à l’amélioration du service public et au
 [^36]: 36 Cf infra : 2.3.2 « La minimisation des risques d’impacts sociaux au basculement »
 
 <!-- p. 24 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 ###### 1.2.2.2 Un effet budgétaire inédit, une communication discrète
 
@@ -524,7 +502,6 @@ Le projet de loi de finances pour 2020 a assigné aux actions de réduction du b
 [^37]: 37 Op. cit. Pj n° 1. 38 Copil du 10 juillet 2019
 
 <!-- p. 25 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 Pourtant l’essentiel de l’économie attendue pour 2020 sur le programme 109 (1,4 M€) devait provenir de la RLS (1,3 M€)39.
 
@@ -541,7 +518,6 @@ Il reste que, si l’économie a fortuitement correspondu à la prévision41, au
 [^39]: 39 Le niveau des dépenses relatif aux APL inscrit dans le PLF 2020 tient également compte de la « mesure transversale de revalorisation maîtrisée des prestations sociales fixée à 0,3 % en 2020 » et du niveau des crédits rehaussé de 166 M€, afin de compenser les moindres cotisations versées par les employeurs au FNAL à la suite du relèvement du seuil d’assujettissement des employeurs à cette cotisation dans le cadre de la loi PACTE (Plan d’action pour la croissance et la transformation des entreprises). 40 Hors coût des « mesures d’amortissement », valorisé à 60 M€, correspondant aux cas spécifiques à traiter pour contrer la perte simultanée de revenu et d’allocation. 41 Cf. 2.2 Une économie budgétaire substantielle conforme aux prévisions.
 
 <!-- p. 26 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 <!-- tableau id=p026-t107 pages=26 -->
 - **Titre** : Tableau n° 2 : évaluation par la Cnaf de l’économie budgétaire induite par la réforme
@@ -569,7 +545,6 @@ L’existence d’une difficulté de communication, liée à la logique même de
 [^42]: 42 Bien que dans certains documents internes, émanant de la DHUP, la confusion ait pu advenir avec les « doubles ajustés » qui, finalement, seront gagnants puisque leur allocation sera ajustée en leur faveur : « Un mécanisme correctif en faveur des « doubles perdants » est-il maintenu en janvier 2020, sachant qu’il obligerait à compenser les foyers qui auraient été dans cette situation en cas de réexamen annuel ? », in réunion ministre du 10 juillet 2019, p. 11. Cela confirme bien l’emploi délicat du terme.
 
 <!-- p. 27 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 ## 2 UNE MISE EN ŒUVRE SOUS TENSION MAIS GLOBALEMENT MAITRISEE
 
@@ -584,7 +559,6 @@ La lettre de mission avait prévu l’installation d’un comité de pilotage, r
 Le comité de suivi présidé par le ministre chargé de la ville et du logement, avec l’appui de son cabinet, associait les ministres concernés (budget ; santé et solidarités) et les services (DHUP, DSS, DB). La coordination permanente de l’ensemble des acteurs a été assurée par le comité de pilotage sur un rythme mensuel. Des groupes de travail ont été organisés : atelier-recette, composantes de la base ressources, évolution des systèmes d’information, flux de données de déclarations préremplies, déploiement, parcours-usager.
 
 <!-- p. 28 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 Organigramme n° 1 :  la gouvernance du projet de contemporanéisation
 
@@ -603,7 +577,6 @@ Relativement impréparée, la DHUP a recouru aux prestataires externes, ne dispo
 S’il est indéniable que le suivi d’une réforme de cette ampleur peut nécessiter le recours à des prestations d’assistance et de conseil indisponibles au sein des équipes administratives, celle-ci a été, dans la première phase, plus sollicitée pour assimiler les chantiers lancés par la Cnaf, que pour assumer la fonction de pilotage du programme.
 
 <!-- p. 29 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 ##### 2.1.2 Le projet informatique de la Cnaf : un chantier multiple, à l’ampleur sous-estimée
 
@@ -628,7 +601,6 @@ Le choix de la technologie Oracle/OPA et des services cloud associés a été ju
 [^43]: 43 En 2022, la liquidation des prestations continuait d’être effectuée par l’ancien système (Cristal), en attendant la finalisation des développements engagés sur le nouveau système d’information. Il est toujours inachevé en 2024. 44 Ou « scalabilité ». 45 MOA (maîtrise d’ouvrage) ; MOE (maîtrise d’œuvre) ; L’Acoss (agence centrale des organismes de sécurité sociale) gère la trésorerie de chacune des quatre branches de la sécurité sociale ; Cnav (caisse nationale d’assurance vieillesse). 46 Centre national des transports des données fiscales.
 
 <!-- p. 30 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 Le chantier informatique a été lancé dans la première semaine de juin de 2019, mais ce n’est qu’à l’occasion du Copil du 22 juillet, soit huit semaines plus tard, qu’a été officialisée la décision de la Cnaf de procéder à une refonte de son SI.
 
@@ -653,7 +625,6 @@ Si, pour sa part et comme attendu, la CCMSA a affiché dès le mois d’août 20
 [^47]: 47 Voir annexe n° 3 : « Architecture et répartition par projet » du chantier informatique de la Cnaf. 48 172 662 en juin 2020 et 156 210 en juin 2021 ; Source : CCMSA-SISPREFAL et TCDC. 49 Le copil du 22 juillet 2019 annonce que « Les anomalies bloquantes constatées sur la recette devront être débloquées d’ici mi-août » : certaines persisteront encore près d’un an.
 
 <!-- p. 31 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 Pour l’organisme, outre la migration du SI, les prérequis « politiques » du cahier des charges fixé aux maîtres d’œuvre pour autoriser la bascule, ont consisté à garantir le maintien des droits dans de nombreuses situations particulière, par exemple :
 
@@ -678,7 +649,6 @@ Ce cadre de gestion couramment utilisé à la Cnaf par les gestionnaires conseil
 [^50]: 50 Décret n° 2019-1574 du 30 décembre 2019 relatif aux ressources prises en compte pour le calcul des aides personnelles au logement 51 Cnaf, instruction technique n° 2020-03 : gestion des forçages de droits.
 
 <!-- p. 32 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 Dans le cadre de cette réforme des aides au logement la Cnaf a créé un nouveau code-motif « maintien AL/APL », pour les forçages liés au maintien du droit, selon sa nature (ouvert, réel ou théorique) ou son destinataire (allocataire ou tiers). Il s’est agi d’un forçage automatique, dont la saisie a été interdite aux gestionnaires conseils et qui a été spécifiquement réalisée par des programmes ad hoc.
 
@@ -697,7 +667,6 @@ La Cnaf, appuyée par la DSS, a mis en place un cadre de conditionnalité destin
 [^52]: 52 Décret n° 2019-1574 du 30 décembre 2019 relatif aux ressources prises en compte pour le calcul des aides personnelles au logement (NOR : LOGL1920187D-JORF n° 0303 du 31 décembre 2019). 53 87 % pour la CMSA
 
 <!-- p. 33 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 Cette insistance de la part de la Cnaf l’a ainsi conduite à évoquer deux sujets très sensibles à quelques jours du basculement54 :
 
@@ -726,7 +695,6 @@ L’analyse des motifs du report décidé en toute fin d’année 2019 fait éta
 [^54]: 54 Copil du 2 décembre 2019 55 Copil du13 décembre 2019 56 Ibid. 57 Ibid. 58 Copil du 10 janvier 2020 : « Le projet était soumis à une forte contrainte de délais et reposait sur des efforts importants des équipes techniques. Les difficultés d'organisation et de charge se sont répercutées sur le séquencement des opérations et des liaisons imparfaites entre les équipes ».
 
 <!-- p. 34 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 -un manque de robustesse du dispositif59.
 
@@ -747,7 +715,6 @@ Au copil du 3 juillet 2020, après trois mois de confinement et de suspension de
 [^59]: 59 Ibid. : « La construction est ambitieuse, nouvelle et complexe. Les échanges entre nouveau et ancien système présentent aujourd’hui une fragilité » 60 Ibid. 61 Un audit flash du SI a été effectué, afin de « s’assurer que la solution technique de la Cnaf pouvait être mise en place en avril 2020, dans de bonnes conditions pour les allocataires, mais également les agents Cnaf ».
 
 <!-- p. 35 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 Le dispositif était prêt pour un basculement au 1er janvier 2021, date retenue pour éviter une bascule au quatrième trimestre 2020, avec une actualisation intervenant en janvier 2021.
 
@@ -772,7 +739,6 @@ La Cnil, avait émis certaines réserves nécessitant un premier report de la r�
 [^62]: 62 Le détail du processus législatif et réglementaire figure en annexe n° 2. 63 Passage d’une période N-2 à trois périodes : la principale [M-2 ; M-13], complétée de deux périodes [N-1 et N-2]. 64 Délibération n° 2019-072 du 23 mai 2019
 
 <!-- p. 36 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 ##### 2.2.2 Une information tardive du public et des parties prenantes
 
@@ -791,7 +757,6 @@ Afin de capter le public d’allocataires ne bénéficiant pas de la transmissio
 Le message était que la plupart des allocataires n'auraient aucune démarche à effectuer, mais que les ménages étaient invités à préciser, le cas échéant, d'autres sources de revenus : pensions alimentaires versées et reçues, frais exposés dans le cadre de l'exercice d'une activité professionnelle ou d'une tutelle, revenus de sources étrangères, ainsi que le chiffre d'affaires pour les allocataires ayant récemment débuté une activité de travailleur indépendant. A travers ces réserves, s’est exprimée dès le lancement de la réforme toute la complexité générée par la contemporanéisation : un dispositif plus automatisé et dispensant l’allocataire d’un déclaratif « de base », mais aussi un dispositif enserré dans le cadre technique et juridique nécessitant des sources déclaratives hétérogènes pour permettre le calcul de la prestation.
 
 <!-- p. 37 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 Illustration n°1 : insertion sur les sites des Caf
 
@@ -810,7 +775,6 @@ Opérationnellement, la bascule des Caf vers le nouveau SI n’était toujours p
 Les bailleurs sociaux ont bénéficié d’une communication portée par la DHUP. Le planning de communication, organisé globalement selon les mêmes étapes et le même calendrier, a comporté également des jalons techniques, à valider selon des échéances précises.
 
 <!-- p. 38 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 La campagne d’information a été précédée d’une phase de tests, destinés à vérifier le bon interfaçage avec les SI des bailleurs. Cinq bailleurs volontaires65 ont débuté dès août 2020 les tests de compatibilité avec la Cnaf et en octobre avec la CCMSA. Selon la DHUP, dans leur globalité, ces tests ont montré une fluidité des systèmes et une bonne qualité des fonctionnalités.
 
@@ -831,7 +795,6 @@ Enfin, la principale difficulté pour les bailleurs a résidé dans la prise en 
 [^65]: 65 Pour la Caf, il s’agit de Promologis, Nexity et Alteal. Pour la CCMSA, ont été retenus Promologis et ESH La cité jardin 66 Organismes de logement social.
 
 <!-- p. 39 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 ###### Pour les bailleurs sociaux, l’intégration de la RLS demeure une préoccupation majeure
 
@@ -846,7 +809,6 @@ Entre 2021 et 2023, la Cnaf est parvenue à maîtriser l’important flux d’an
 [^67]: 67 Fédération des entreprises publiques locales (ie économie mixte).
 
 <!-- p. 40 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 ##### 2.3.1 La minimisation des risques d’impacts sociaux du basculement
 
@@ -877,7 +839,6 @@ En cas d’erreurs, la Caf a pu avoir recours à une procédure d’urgence afin
 [^68]: 68 Maintien de l’aide versée avant réforme pour certains ménages (article 26 I 1° du décret) : par exemple si le ménage était au chômage ou en départ en retraite de l’un de ses membres au moment de la réforme, le montant de l’APL pouvait être revu à la baisse (cas d’une prise en compte des revenus contemporains moins favorable que les mesures d’abattement sur des revenus moins récents). Le dispositif s’éteignait naturellement au bout de 12 mois ou si le ménage concerné changeait de situation familiale ou professionnelle.
 
 <!-- p. 41 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 La procédure de rectification d’urgence pouvait être déclenchée en cas de contrôle ou de constat d’une erreur par un gestionnaire conseil ou un vérificateur. La Cnaf reconnaît avoir utilisé principalement la procédure d’urgence à contre-emploi, alors même que la situation de fragilité sociale n’était pas avérée, afin d’éviter des situations d’indus ou de rappels, ce qui interroge sur l’intérêt de cette procédure, compte tenu des autres critères particulièrement peu inclusifs (se faire connaître et démontrer l’erreur). L’utilisation de cette procédure est restée d’ailleurs modérée en proportion du nombre d’allocataires : quelque 7 800 en 2021, 21 000 en 2022 et environ 17 000 en 2023.
 
@@ -908,7 +869,6 @@ Les rapports de médiation de la Cnaf montrent la part importante que les aides 
 [^69]: 69 Correction des indemnités journalières en cas d’accidents du travail ou de maladies professionnelles. 70 D’autant plus que le système d’information de la Cnaf ne permet pas de regrouper sous une même anomalie des erreurs de même type. Ainsi, le système effectue autant de signalements qu’il existe de salaires en erreur. Leur correction entraine pour l’agent métier chargé du contrôle et de la correction une multiplication des actions.
 
 <!-- p. 42 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 2022 précise que 40 % des demandes ont concerné une aide au logement, soit entre 6 500 et 8 600 prestations d’allocation logement traitées, qu’il s’agisse de la gestion des Caf ou d’une incompréhension du dispositif par les allocataires.
 
@@ -936,7 +896,6 @@ En 2022, la Cnaf a reçu 21 636 demandes de médiation (pour 19 483 en 2021 et 1
 Au total en 2022, la médiation a généré un montant total de régularisations positives en faveur de l’allocataire de 15,66 M€ contre 9,7 M€ en 2020. En considérant que 40 % de ce montant concerne les allocations logement, les données issues des rapports de médiation permettent à la Cour d’évaluer les rappels d’APL à environ 6,24 M€ en 2022, contre 3,88 M€ en 2020. Rapporté au montant total des allocations logement attribuées en 2022 (15,4 Md€) le volume estimé des anomalies à l’issue de la réforme représenterait 0,04% de ce montant.
 
 <!-- p. 43 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 ###### 2.3.2.2 La résolution des anomalies à la charge de l’allocataire : une entorse à l’esprit de la réforme
 
@@ -955,7 +914,6 @@ Le coût de mise en œuvre de la réforme a été majoré par la refonte du syst
 La mise en œuvre de la réforme, qui s’est avérée plus complexe que prévu, a nécessité le recours à des prestations de conseil et de service informatique, et à une campagne de communication renforcée. Elle a également entraîné des besoins en personnel, au moins temporaire, liés au surcroît de sollicitations de la part des allocataires, tant au niveau de l’administration, que du côté des organismes payeurs (Cnaf, CCMSA) et des bailleurs sociaux.
 
 <!-- p. 44 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 ##### 3.1.1 Le coût budgétaire pour l’État
 
@@ -999,7 +957,6 @@ projet dès le second trimestre de 2019.
 [^72]: 72 Avec la société CGI à travers l’UGAP pour un montant de 215 333,44 € TTC.
 
 <!-- p. 45 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 . Les reports successifs ont conduit à renforcer le suivi du projet au plus haut niveau du ministère.
 
@@ -1032,7 +989,6 @@ La réforme a occasionné pour la Cnaf des coûts d’étude et d’investisseme
 [^73]: 73 Le rapport de la Cour sur « Le recours par l’État aux prestations intellectuelles de cabinets de conseil » (juillet 2023), citait les prestations Mc Kinsey sur la réforme des APL en exemple de contournements de l’administration, ainsi que de l’usage extensif du droit de suite pour « complément de mission ».
 
 <!-- p. 46 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 ###### 3.1.2.1 Le coût de l’investissement informatique : une mutualisation opportune
 
@@ -1062,7 +1018,6 @@ Le coût global des prestations liées au projet s’établissait à 40,8 M€ �
 [^74]: 74 La Cnaf indique que « les prestations spécifiques d’expertise appui à la DOIT sont toujours en cours au travers du même marché ORACLE/UGAP. Suite à la montée en charge des équipes sur le suivi technique de la solution, une analyse est en cours pour voir si ces besoins perdurent sur 2024. ». Par ailleurs « pour prendre la suite des prestations d’Accenture dans le cadre du marché Oracle de l’Ugap, un appel d’offre a été lancé en 2023 pour couvrir l’entretien du socle technique Oracle mis en œuvre au titre de la réforme et pérennisé depuis. Le marché a été notifié début novembre 2023. ».
 
 <!-- p. 47 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 <!-- tableau id=p047-t107 pages=47 -->
 - **Titre** : Tableau n° 8 :  coûts de prestations informatiques de la Cnaf, actualisé en 2024
@@ -1096,7 +1051,6 @@ La réforme a induit une charge supplémentaire de personnel, du fait de la gest
 [^75]: 75 De 3 à 5 ans pour les matériels et de 5 ans pour les développements.
 
 <!-- p. 48 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 Les moyens humains supplémentaires mobilisés pour la mise en œuvre de la réforme
 
@@ -1115,7 +1069,6 @@ Sous certaines réserves77, la Cnaf a ainsi mesuré que les ETPMA affectés à l
 [^76]: 76 Équivalent temps plein moyen annuel. 77 Notamment liées aux modalités de comptage, aux règles d’affectation des ETP, à la prise en compte imparfaite de la complexité accrue des dossiers, aux effets de déstockage, ou encore à l’absence de prise en compte dossiers n’ayant pas aboutis à la délivrance d’une prestation.
 
 <!-- p. 49 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 <!-- tableau id=p049-t108 pages=49 -->
 - **Titre** : Tableau n° 9 :  évolution des ETPMA affectés à la production des AL
@@ -1153,7 +1106,6 @@ La baisse de la productivité a été provoquée par deux augmentations simultan
 Le nombre moyen de pièces traitées par allocataire a augmenté, passant de 8,9 à 9,1 : cette baisse de la productivité des agents évaluée à 4,5 % entre 2019 et 2022, confirme le phénomène de complexification des dossiers d’aides au logement directement lié à la mise en œuvre de la réforme des aides au logement à partir de janvier 2021.
 
 <!-- p. 50 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 La baisse de productivité est aussi révélatrice des limites des instruments de mesure d’activité, ni conçus ni adaptés aux volumes à traiter dans le cadre de la contemporanéisation qui, avec un nouvel agrégat de ressources, a été accompagnée de la survenue prévisible mais insuffisamment anticipée, d’une quantité très importante d’erreurs, d’anomalies, ainsi que de signalements et de sollicitations multiples du public.
 
@@ -1176,7 +1128,6 @@ La CCMSA souligne néanmoins que la priorité donnée à la réalisation de ce p
 [^78]: 78 Op. cit. p. 9.
 
 <!-- p. 51 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 La perspective d’extension prochaine du recours au DRM (PPA, RSA), pourrait trouver une limite du fait de la progression induite des volumes d’information traités.
 
@@ -1207,7 +1158,6 @@ La Cnaf indique avoir procédé à une communication spécifique en amont de la 
 Pour l’USH, la réforme a induit un coût certain pour les bailleurs, qui ont été en première ligne pour répondre aux interrogations des allocataires de leur parc, sans pouvoir vérifier ni résoudre les anomalies invoquées ni, souvent, joindre la Cnaf pour transmettre les réclamations. Cette situation a perduré, selon l’USH, pendant au moins les six premiers mois de la réforme, et jusqu’à la mise en place par la Cnaf d’un suivi propre aux bailleurs sociaux. La situation d’engorgement des services de la Cnaf a induit un report de la charge sur les bailleurs, notamment sur leur support téléphonique.
 
 <!-- p. 52 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 Il est difficile d’évaluer la charge alléguée par les bailleurs, diffuse et non quantifiable. Il reste qu’une telle modification du mode de liquidation des aides personnelles au logement impliquait nécessairement un surcroît de travail pour l’ensemble des acteurs mais aussi les travailleurs sociaux ou les intervenants associatifs, qui jouent un rôle de médiation important.
 
@@ -1236,7 +1186,6 @@ A ces coûts directs de mise en œuvre, s’ajoutent toutefois l’impact en ter
 En fonction du régime de rattachement des allocataires, les aides personnelles au logement sont versées par la Cnaf ou par la CCMSA. Le financement de ces aides est centralisé au sein du fonds national d’aide au logement (Fnal), lui-même alimenté par une cotisation employeur, versée par l’ACOSS, et par le budget de l’État (programme 109). Selon les exercices, ont également été allouées au Fnal des fractions de recettes fiscales (taxe sur les plus-value immobilières, taxe sur les bureaux) ou des contributions d’Action logement au titre de la PEEC79.
 
 <!-- p. 53 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 Depuis 2022, le financement du Fnal est assuré par la dotation budgétaire du programme 109, la cotisation employeur, et une part de la taxe sur les bureaux (66 M€). Avec ces recettes, le Fnal finance exclusivement des aides personnelles au logement : l’APL, l’ALS et, depuis le 1er janvier 2016, l’ALF.
 
@@ -1245,7 +1194,6 @@ Le Fnal peut être chaque année en léger excédent ou déficit : les recettes 
 [^79]: 79 Participation des employeurs à l’effort de construction.
 
 <!-- p. 54 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 <!-- tableau id=p054-t108 pages=54 -->
 - **Titre** : Tableau n° 13 :  comptes du Fnal 2018 - 2022
@@ -1274,7 +1222,6 @@ Le Fnal peut être chaque année en léger excédent ou déficit : les recettes 
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 Entre 2018 et 2022, les dépenses et les recettes des aides au logement dans les comptes du Fnal ont baissé de 8,54 %, passant de 17,3 Md€ à 15,8 Md€, avec un effet de césure marqué à compter de la réforme de contemporanéisation en 2021.
 
@@ -1301,7 +1248,6 @@ En revanche, selon les données d’exécution du programme 109, la contribution
 [^80]: 80 Soit le montant imputable à la réforme après redressement des autres paramètres ayant affecté les allocations logement. source : Cour des comptes, note d’analyse de l’exécution budgétaire de la mission Cohésion des territoires pour 2021.
 
 <!-- p. 56 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 Graphique n° 1 :  évolution de la dépense d’aides au logement et de la contribution budgétaire
 
@@ -1363,7 +1309,6 @@ Source : comptes du Fnal
 Il est à noter que la fraction de la taxe sur les bureaux (TSB) affectée au Fnal a été réduite par amendement gouvernemental à 24,2 M€ en 2024, contre 66 M€ en 2023. En outre, à compter de 2025, les ressources non budgétaires attribuées au FNAL ne pourront plus lui être affectées, en application de la révision de la LOLF promulguée en décembre 2021 : sont concernées la taxe sur les logements vacants (66 M€) et la cotisation des employeurs pour le financement de l’allocation personnelle de logement (2,7 Md€). Ces ressources devront être, soit affectées à un autre bénéficiaire (par exemple la Cnaf), soit substituées par des crédits budgétaires.
 
 <!-- p. 57 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 ###### 3.2.2.3 Une diminution des frais de gestion
 
@@ -1384,7 +1329,6 @@ La réforme de contemporanéisation des APL a eu un effet induit sur la liquidat
 [^81]: 81 Article R. 813-8 du CCH et article 1 de l’arrêté du 27 septembre 2019, relatif au calcul des aides personnelles au logement et de la prime de déménagement. 82 Cf. Tableau n° 14 : 83 Cf. § 1.1.2.2 Des ajustements conséquents de la prime d’activité et de l’AAH qui restent inférieurs aux prévisions actualisées de la Cnaf. Les modifications apportées au projet de loi de finances ont augmenté les crédits initialement prévus de + 789,8 M€ (soit + 3,1 %). Les hausses les plus significatives portent sur la prime d’activité et l’allocation adulte handicapé, après la prise en compte partielle des dernières prévisions de la Cnaf : - S’agissant du programme 304 - Inclusion sociale et protection des personnes, les crédits sont réévalués de + 476,8 M€ soit + 4 % par rapport à la programmation initiale dont : + 450 M€ pour la prime d’activité afin de tenir compte de l’impact de la contemporanéisation des ressources pour le calcul des aides au logement sur les montants de prime d’activité. Toutefois, cette hausse reste insuffisante (– 243 M€) pour couvrir l’estimation de la dépense prévue par la Cnaf dans sa note provisoire du 12 octobre 2019.
 
 <!-- p. 58 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 ###### 3.2.2.4.2 Des effets plus limités sur les autres prestations
 
@@ -1407,7 +1351,6 @@ La direction du budget souligne que la sensibilité de la dépense à la conjonc
 [^84]: 84 Note Danse 2019-46 85 L’absence d’impact est confirmée « en creux » par l’absence de réaction des départements, qui auraient subi comme un transfert de charges un éventuel impact de la réforme des APL sur le RSA… 86 Soit un peu plus de 1 % des bénéficiaires de la MVA.
 
 <!-- p. 59 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 Par ailleurs, les hypothèses d’évolutions de la masse salariale (privée et publique) influent sur le rendement de la cotisation employeur dans les recettes du Fnal, et donc sur les besoins budgétaires.
 
@@ -1418,7 +1361,6 @@ Les dernières projections présentées dans cette note anticipent, sur la base 
 [^87]: 87 Note Danse n° 2023-094 du 7 novembre 2023 88 Soient une décélération de l’inflation à 1,75 % à l’horizon 2026, et une stabilisation puis une baisse du nombre de demandeurs d’emploi en fin de mois (DEFM) en 2025.
 
 <!-- p. 60 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 <!-- tableau id=p060-t107 pages=60 -->
 - **Titre** : Tableau n° 15 :  masses financières et taux de croissance en moyenne annuelle
@@ -1446,7 +1388,6 @@ Si l’impact de la réforme est devenu difficilement mesurable au-delà de 2021
 Pour les bailleurs sociaux, tiers payeurs des allocations, la réforme a minoré le poids des aides au logement dans leurs recettes locatives, sans conséquences particulières.
 
 <!-- p. 61 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 Tableau n° 16 :  variation moyenne des droits aux aides personnelles au logement au 1er janvier
 
@@ -1463,7 +1404,6 @@ La modification de la période de référence a par ailleurs conduit à un ajust
 Le bilan de la réforme présenté par la Cnaf en 2021 détaille l’impact mesuré par grandes catégories d’allocataires.
 
 <!-- p. 62 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 Tableau n° 17 :  variation des droits liées à la réforme selon les caractéristiques socio-
 
@@ -1474,7 +1414,6 @@ Selon ces données, 19 % des allocataires ont vu leur prestation augmenter et 33
 La baisse des aides au logement versées résulte mécaniquement de la prise en compte de niveaux de revenus plus récents, globalement supérieurs, dans une formule de calcul inchangée.
 
 <!-- p. 63 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 Graphique n° 2 :  évolution du nombre de foyers allocataires bénéficiaires des aides au logement
 
@@ -1502,7 +1441,6 @@ Tableau n° 18 :  statistiques sur les gagnants et les perdants de la réforme e
 Ces données permettent de constater que, dans le secteur agricole, les perdants sont concentrés dans les tranches de revenus inférieures au Smic, soient 71 768 allocataires (chiffres en gras du tableau n° 18), qui constituent 75,3 % des perdants. Cependant, c’est aussi dans la tranche de revenu inférieure à 50 % du Smic que le montant moyen de la perte est le plus faible et celui du gain le plus fort.
 
 <!-- p. 64 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 ###### 4.1.1.2 L’évolution des indicateurs de performance du programme 109
 
@@ -1525,7 +1463,6 @@ Cette modification méthodologique a entrainé une rupture dans la série. Toute
 Par ailleurs, le calcul a produit un effet d’attrition marginal sur le barème par l’effacement d’une année d’inflation avec l’actualisation en N-1 au lieu de N-2, sans impact notable sur le montant moyen de l’aide.
 
 <!-- p. 65 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 <!-- tableau id=p065-t107 pages=65 -->
 - **Titre** : Tableau n° 19 :  évolution de l’indicateur de taux d’effort, après reconstitution de la série
@@ -1567,7 +1504,6 @@ Depuis 2021, un forfait de revenus est appliqué à l'ensemble des étudiants (d
 [^89]: 89 À fin 2022
 
 <!-- p. 66 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 S'agissant des alternants, qui ne sont pas considérés comme des étudiants pour le calcul des APL :
 
@@ -1593,7 +1529,6 @@ Le coût de ces mesures d’atténuation pour les étudiants et apprentis entre 
 La situation des jeunes actifs en parcours d’insertion, peinant à intégrer le monde du travail et nécessitant un accompagnement social, a constitué l’une des principales failles du volet social de la réforme. Cette critique a été portée par l’Union nationale pour l’habitat des jeunes (Unhaj)90 et récemment reprise par le Conseil d’orientation des politiques de jeunesse, dans le cadre du suivi et de l’évaluation du contrat d’engagement jeune91.
 
 <!-- p. 67 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 Les mesures mises en œuvre pour tempérer l’effet de la réforme sur les étudiants (système forfaitaire) et les apprentis (abattement fiscal) n’ont pas concerné les jeunes actifs, qui représentent potentiellement la moitié de la tranche d’âge 18-24 ans92.
 
@@ -1612,7 +1547,6 @@ Cet état de fait est corroboré par la Cnaf qui, dans un bilan de l’applicati
 [^90]: 90 En octobre 2021, l’union nationale pour l’habitat des jeunes (UNHAJ) a procédé à une mesure de l’impact de la réforme, sur la base de l’examen d’une cohorte entre décembre 2020 et juin 2021. Elle conclut à une baisse moyenne du montant d’APL perçue de 38,70 €, entre une perte maximale de 120,50 € et un gain max de 50,80 €. L’étude examine aussi plus finement l’effet de la trimestrialisation sur la période. 91 Le contrat d’engagement jeune, Suivi et évaluation de sa mise en œuvre dans les territoires, 2ème rapport d’étape. 92 Selon les résultats de l’enquête nationale sur les ressources des jeunes, réalisée par la Drees et l’Insee avec des chiffres de 2014, 49% de cette tranche d’âge n’étaient plus en études et se trouvaient en phase d’insertion sur le marché du travail. Parmi ceux-ci, 58% étaient en situation d’emploi. (Drees, « Devenir adulte : comment évoluent les ressources », septembre 2020). 93 Foyers de jeunes travailleurs pour l’essentiel 94 La rotation des résidents ne rendait pas pertinente, selon l’Unhaj, le suivi des cohortes jusqu’au troisième trimestre. 95 Toutes les catégories recensées ne figurent pas sur les graphiques. Les catégories mentionnées représentent environ 76 % de l’ensemble en 2020 et 82 % en 2021 et 2022. Les catégories CDI temps plein et salariés précaires représentaient environ 22 % des résidents en 2020 et 18 % en 2021 et 2022. 96 La principale limite résulte du fait que seul le reste à charge des résidents, calculé partir de données issues du système d’information, est fiable. En revanche, les données relatives aux revenus, déclaratives, sont plus fragiles, de même par voie de conséquence que le reste à vivre.
 
 <!-- p. 68 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 Graphique n° 3 :  variation  des droits individuels suivant la situation professionnelle et l’âge
 
@@ -1627,7 +1561,6 @@ Dans certains cas, les anomalies sont durables et leur correction n’est pas ef
 La Cnaf indique que la problématique des anomalies résiduelles sera traitée par la Mission interministérielle des données sociales, née du décret n° 2023-1385 du 29 décembre 2023. A ce titre, celle-ci est chargée du pilotage stratégique du système de collecte et d’utilisation des données sociales, notamment des projets relatifs à la déclaration sociale nominative (DSN), à la déclaration pour le prélèvement à la source pour les autres revenus (PASRAU) et au dispositif de ressources mensuelles (DRM), ainsi qu’à la supervision de leurs évolutions techniques.
 
 <!-- p. 69 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 ##### 4.1.4 Une variabilité accrue
 
@@ -1654,7 +1587,6 @@ Pour les entreprises sociales de l’habitat (ESH), les données communiquées n
 La numérisation de la relation à l’usager a constitué dès l’origine un axe central de la modernisation attendue par une plus grande automatisation de la collecte des ressources. Ce recours quasi-exclusif aux services numériques, tel qu’il a été voulu par la Cnaf, s’accompagne d’une stratégie destinée aux publics en situation d’illectronisme ou dans l'incapacité d'avoir un accès à internet. La Cnaf indique qu’elle s’oriente vers une démarche « d’aller vers » en lieu et place d’une logique de guichet, afin de toucher directement le public cible.
 
 <!-- p. 70 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 Un programme inclusion numérique destiné à favoriser l’accessibilité aux services et aux droits des publics les plus éloignés du numérique a été mis en œuvre, dont les principaux axes d’intervention sont la détection de la fragilité numérique l’accompagnement des publics éloignés du numérique, l’orientation vers les partenaires de la médiation numérique et la mutualisation des ressources pour fluidifier le parcours des usagers.
 
@@ -1673,7 +1605,6 @@ La DHUP estime à 5 % le taux de non-recours aux prestations d’aides au logeme
 [^97]: 97 Source enquête inclusion mai 2023. 98 Ces Caf sont celles du Var, du Jura, des Alpes-Maritimes, de la Vienne, de la Moselle, de la Seine-et-Marne, des Hautes-Alpes, du Puy-de-Dôme, de la Loire-Atlantique, des Côtes-d’Armor, du Rhône, de l’Essonne, du Pas-de-Calais, du Gers, de la Nièvre, de l’Aisne, du Haut-Rhin, de l’Orne, de la Gironde, des Pyrénées-Atlantiques, de la Sarthe, des Alpes-de-Haute-Provence, de la Drôme, de la Côte-d’Or, de Paris, de la Seine-Maritime, de l’Allier, de l’Aveyron, du Doubs, des Bouches-du-Rhône, de la Guadeloupe, de la Réunion et de la Guyane. 99 Le Jura, la Loire-Atlantique, l’Essonne, et le Pas-de-Calais 100 Selon la DREES le taux de non-recours concerne une personne seule sur deux pour le minimum vieillesse (Aspa). Parmi les foyers éligibles au revenu de solidarité active (RSA), 34 % sont non recouvrant en moyenne chaque trimestre et 20 % le sont de façon pérenne trois trimestres consécutifs.
 
 <!-- p. 71 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 Afin de lutter contre le non-recours, depuis 2014, les Caf et les MSA proposent à leurs allocataires les plus vulnérables un entretien personnalisé, pour faire le point sur leur éligibilité aux prestations sociales101. La méthode de datamining102, en complément permet d’établir un score de « risque de non-recours » afin de pouvoir cibler au mieux les démarches proactives vis-à-vis des allocataires, pour vérifier avec eux qu’ils bénéficient bien de tous leurs droits. Elle a permis d’estimer qu’à partir d’une étude menée en 2018 sur 18 000 dossiers d’allocataires, entre 7,5 % et 8,2 % des allocataires de la branche Famille ne recourraient pas à tous leurs droits soit environ 1 000 000 de personnes103.
 
@@ -1694,7 +1625,6 @@ D’après la Cnaf, le taux d’indus est passé de 5,8 % en 2020 à 8,3 % en 20
 [^104]: 104 La CCMSA reconnait un doublement des indus au début de l’année 2021.
 
 <!-- p. 72 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 Graphique n° 4 : évolution du volume des indus d’allocation logement
 
@@ -1745,7 +1675,6 @@ Enfin, il apparaît qu’en application de la lettre-réseau n°2024-197 du 3 oc
 [^105]: 105 Qui remplace la lettre-réseau n°2021-052 du 22 décembre 2021
 
 <!-- p. 73 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 Ces lourdeurs se cumulent avec celles qui sont engendrées par le nouveau socle de gestion créé pour la contemporanéisation et contribuent à diffuser les anomalies dans tout le processus de délivrance des aides.
 
@@ -1764,7 +1693,6 @@ La Cnaf appuie sa politique de lutte contre la fraude sur l’utilisation du dat
 [^106]: 106 Soit 0,68% du plafond mensuel de sécurité sociale en vigueur (article D.133-2 du code de la sécurité sociale. 107 Les estimations évoluent entre une borne inférieure et une borne supérieure ; les évaluations mentionnées sont des évaluations relevant d’une borne centrale. 108 Datamining ou exploration de données
 
 <!-- p. 74 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 La Cnaf indique que le modèle de datamining qui prévaut actuellement date de 2018 et que l’algorithme intégrant la réforme de la contemporanéisation n’a pas été mis à jour depuis. Ce modèle qui souffre d’une certaine vétusté doit être prochainement entrainé sur la base de l’intégration des échantillons 2021 et 2022, qui l’actualiseront au regard de la réforme. Des évolutions déontologiques ont également été ajoutées à la suite des controverses mettant en avant son caractère pontentiellement discriminatoire.
 
@@ -1783,7 +1711,6 @@ La dégradation des indicateurs de qualité, continue depuis 2019, a principalem
 Après avoir refusé de certifier les comptes de la branche famille de 2022, au regard du niveau des indicateurs et du dispositif de contrôle interne, la Cour des comptes a constaté en 2024, qu’il ne lui était pas possible d’exprimer une position sur les comptes de l’exercice 2023, malgré quelques progrès en matière de performance financière des contrôles, au motif que la capacité de détection des erreurs par le réseau demeure très inférieure au risque induit par l’insuffisante fiabilité des données déclarées par les allocataires109.
 
 <!-- p. 75 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 Ce dernier rapport relève que l’indicateur de risque résiduel relatif aux données déclarées à 24 mois demeure à un niveau élevé (7,4 %, contre 7,6 % au titre des prestations de 2021), représentant 5,5 Md€ d’indus et de rappels qui ne seront jamais détectés. La fiabilisation des données et des contrôles de cohérence du système déclaratif est pointée par la Cour, aussi bien avec les organismes tiers qu’avec les allocataires.
 
@@ -1792,7 +1719,6 @@ Ces carences ne sont certes pas à mettre au compte de la seule réforme des all
 [^109]: 109 Certification des comptes du régime général de sécurité sociale (ccomptes.fr) exercice 2023
 
 <!-- p. 76 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 # CONCLUSION
 
@@ -1813,7 +1739,6 @@ Outre l’absence de contestation de la contemporanéisation dans son principe, 
 Dans ce contexte, la conduite du projet a permis de parvenir aux résultats qui étaient attendus de l’introduction d’une plus grande contemporanéité dans le calcul du montant de l’aide, malgré des choix techniques discutables. Ainsi en matière informatique où des phases de pilotage opérationnel ont été bousculées par un manque de coordination entre les acteurs.
 
 <!-- p. 77 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 Cependant, en dépit d’événements fortuits, telle la survenue de la crise sanitaire, la détermination des parties prenantes à faire réussir la réforme n’a pas été entamée.
 
@@ -1832,19 +1757,16 @@ Enfin, avec la mise à jour trimestrielle des droits, la contemporanéisation a 
 Il demeure que, au-delà d’un contexte et de péripéties qui l’ont parfois portée à un stade critique, l’ambitieuse réforme dite de contemporanéisation des aides au logement a confirmé la validité d’un certain nombre de prérequis et de constantes méthodologiques pour la conduite d’un projet de délivrance de prestations sociales :
 
 <!-- p. 78 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 -la nécessité d’un argumentaire charpenté, qui légitime une économie budgétaire pérenne par une amélioration du service rendu ou un renforcement de l’équité ; - un appui politique constant et de bout en bout, tant dans la phase de conception que dans la mise en œuvre, une coordination efficace des services concernés et une véritable concertation avec les parties prenantes ; - la garantie préalable de la robustesse de l’infrastructure informatique nécessaire à la mise en œuvre du projet ; - un diagnostic affichant clairement les nécessités et les contingences du projet, permettant une évaluation des risques et posant le séquençage de l’action.
 
 <!-- p. 79 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 # ANNEXES
 
 Annexe n° 1. Glossaire ............................................................................................ 80 Annexe n° 2. Les textes réglementaires nécessaires à la mise en œuvre de la réforme (source DHUP) ............................................................................. 82 Annexe n° 3. « Architecture et répartition par projet »  du chantier informatique de la Cnaf. ............................................................................. 87
 
 <!-- p. 80 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 #### Annexe n° 1. Glossaire
 
@@ -1911,7 +1833,6 @@ FEPL : Fédération des entreprises publiques locales
 FNAL : fonds national d’aide au logement
 
 <!-- p. 81 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 FOPH : Fédération nationale des offices publics de l’habitat
 
@@ -1958,7 +1879,6 @@ UNHAJ : Union nationale pour l’habitat des jeunes
 USH : Union sociale pour l’habitat
 
 <!-- p. 82 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 #### Annexe n° 2. Les textes réglementaires nécessaires à la mise en œuvre de la réforme (source DHUP)
 
@@ -1981,7 +1901,6 @@ En effet, le décret initial prévoyait une mise en œuvre au 1er avril 2020 au 
 [^110]: 110 L’ensemble des aides personnelles au logement avait fait l’objet d’une recodification globale dans le livre VIII du CCH à l’été 2019.
 
 <!-- p. 83 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 Le décret initial consolidé prévoit plusieurs mesures pérennes codifiées, ainsi que des mesures transitoires non codifiées (article 26 du décret n° 2019-1574).
 
@@ -2001,7 +1920,6 @@ Des mesures d’accompagnement, pérennes ou transitoires, ont également été 
 - le maintien de l’aide versée avant réforme pour certains ménages (article 26 I 1°) du décret) : dans certaines situations, notamment si le ménage était concerné par une situation de chômage ou de départ en retraite de l’un de ses membres au moment de la réforme, le montant de l’APL dont bénéficiait le ménage aurait pu être revu à la baisse (cas d’une prise en compte des revenus contemporains moins favorable que les mesures d’abattement sur des revenus moins récents). Une mesure de maintien de l’APL versée avant la mise en œuvre de la réforme a été appliquée au ménage. Le dispositif s’éteint naturellement au bout de 12 mois ou si le ménage concerné change de situation familiale ou professionnelle.
 
 <!-- p. 84 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 Plusieurs de ces mesures ont bénéficié directement aux populations « jeunes », étudiantes ou en contrat de professionnalisation :
 
@@ -2014,7 +1932,6 @@ Plusieurs de ces mesures ont bénéficié directement aux populations « jeunes 
 - s’agissant du sujet spécifique à l’aide personnalisée à l’accession à la propriété (90 000 dossiers à l’époque), la bascule de mai 2021 a nécessité la mise en place d’une « prime exceptionnelle », créée pour les allocataires concernés afin de prendre en compte l’impact de la transition vers le nouveau processus de notification et de versement. En effet, l’adaptation du dispositif avait pour conséquence de supprimer tout versement d’APL accession aux banques pendant le mois de mise en place de l’évolution. Pour rappel, l’APL accession est versée le 5, le 10 ou le 25 du mois en cours. Celle-ci prend en compte le montant de prêt et la situation du ménage pour ce même mois.
 
 <!-- p. 85 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 Les modalités, avant bascule, de notification et de versement de l'aide aux organismes bancaires en tiers payant n’ont pu être maintenues dans le cadre de la réforme. En effet, les délais contraints de prise en compte des revenus contemporains avaient pour conséquence d’aboutir à un versement d’aide trop tardif au regard de la date de prélèvement réelle du prêt. Dans ce cas, la banque aurait été amenée à prélever le montant total du prêt en l’absence d’un versement d’APL constaté. Cette situation n’était pas satisfaisante pour les ménages les plus modestes. Afin de contourner ce problème sans impacter ni les allocataires, ni les dates d'échéances bancaires, l’APL calculée au regard de la situation du ménage et du montant de prêt du mois en cours est, depuis la réforme, versée avec un mois de décalage. Le reste des principes de gestion en vigueur est inchangé. Ainsi, pour une mise en œuvre au 1er mai 2021, le droit du mois d'avril est venu en déduction de l'échéance prélevée en avril, tandis que le droit du mois de mai a été déduit de l'échéance prélevée en juin. Afin de ne pas mettre en difficulté les ménages allocataires, l'échéance bancaire prélevée le mois de bascule (mai) a été couverte par le versement d'une "prime exceptionnelle", dont le montant correspond à celui calculé pour le dernier droit avant bascule (avril). Cette prime est récupérée par le non versement, dans le cas d'une fin de prêt, du dernier droit, ne venant combler de fait aucune mensualité bancaire. À noter que la nouvelle cinématique est restée totalement transparente pour les ménages allocataires.
 
@@ -2025,12 +1942,10 @@ Enfin, des mesures transitoires, détaillées ci-dessous, ont été nécessaires
 - une mesure transitoire concernant la période de référence prise en compte pour vérifier l’éventuel assujettissement des parents du demandeur ou de l’allocataire à l’impôt sur la fortune immobilière (article 26 IV du décret) : la période de référence cible, correspondant à l’année N-1, devait être portée à N-2 pour l’année 2020 de façon à prendre en compte les délais d’évolution technique nécessaires à cette adaptation. Du fait du report de la réforme, cette mesure n’a pas eu à s’appliquer ;
 
 <!-- p. 86 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 - la reconstitution de données ressources manquantes à la mise en œuvre de la réforme (article 26 II du décret) : le DRM ne récupérant que les données de revenus perçus à partir du mois de janvier 2019, il aurait manqué un mois de revenus, à la mise en œuvre de la réforme, pour le calcul du droit de janvier 2020 (se basant sur la période [M-2 ; M-13], soient les mois de décembre 2018 à novembre 2019). L’absence de ressources contemporaines avant le 1er janvier 2019 dans le champ des salaires et des revenus de remplacement nécessitait de reconstituer temporairement les ressources de décembre 2018 à partir des données de salaires constatées sur la période janvier 2019 à novembre 2019. La réforme ayant par la suite fait l’objet de report, cette disposition n’a pas eu à s’appliquer. A noter qu’au début des travaux, alors que la réforme était initialement prévue pour entrer en vigueur courant 2019, il avait été prévu de récupérer les données manquantes en appliquant un prorata sur les déclarations fiscales sur les revenus 2018, nécessitant un échange avec la DGFiP. Cette évolution, devenue sans objet, a été abandonnée, mais avait engendré de nombreux travaux et développements.
 
 <!-- p. 87 -->
-<!-- entete-page: LA CONTEMPORANÉISATION DU VERSEMENT DES AIDES PERSONNELLES AU LOGEMENT -->
 
 #### Annexe n° 3. « Architecture et répartition par projet »
 

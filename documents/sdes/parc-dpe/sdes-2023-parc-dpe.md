@@ -37,7 +37,6 @@ Sur les 30 millions de résidences principales que compte la France au 1er janvi
 Au total, sur les 37 millions de logements de l’ensemble du parc (résidences principales, résidences secondaires, logements vacants), le nombre de passoires énergétiques au 1er janvier 2023 est estimé à 6,6 millions (17,8 % du parc) contre 7,1 millions (19,5 %) en 2022, soit une baisse de 7 %.
 
 <!-- p. 2 -->
-<!-- entete-page: ONRE – Le parc de logements par classe de performance énergétique au 1er janvier 2023 -->
 
 # 4,8 MILLIONS DE RÉSIDENCES PRINCIPALES SONT DES PASSOIRES ÉNERGÉTIQUES
 
@@ -110,7 +109,6 @@ Résidences secondaires Logements vacants
 Note : passoires = logements classés F ou G ; Statut d’occupation au 1er janvier 2021. Champ : ensemble des logements au 1er janvier 2023, France métropolitaine. Sources : Fidéli 2021 ; base des DPE octobre 2022-mars 2023 de l’Ademe. Calculs SDES
 
 <!-- p. 3 -->
-<!-- entete-page: ONRE – Le parc de logements par classe de performance énergétique au 1er janvier 2023 -->
 
 # UNE MEILLEURE PERFORMANCE ÉNERGÉTIQUE DANS LE PARC LOCATIF SOCIAL
 

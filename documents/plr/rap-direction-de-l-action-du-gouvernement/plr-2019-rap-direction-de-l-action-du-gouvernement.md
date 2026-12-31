@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2019
 
@@ -107,7 +106,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Direction de l'action du Gouvernement
 
@@ -121,7 +119,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Direction de l'action du Gouvernement Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2019 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -152,7 +149,6 @@ Enfin, le programme 333 « Moyens mutualisés des administrations déconcentré
 Comme les années précédentes, la stratégie de la mission s'est articulée, en 2019, autour de quatre axes.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2019 BILAN DE LA PROGRAMMATION PLURIANNUELLE Direction de l'action du Gouvernement Mission 9 -->
 
 ### Garantir la qualité du travail des services du Premier ministre en matière de coordination du travail gouvernemental et de suivi de l'application des lois et des textes européens.
 
@@ -171,7 +167,6 @@ Poursuivre la rationalisation et la mutualisation des moyens des services territ
 Le pilotage et la gestion budgétaires du programme 333 veillent ainsi à poursuivre les efforts de mutualisation immobilière, à accompagner la mise en œuvre des stratégies d'acquisition pilotées par la direction des achats de l’État et à poursuivre les efforts de convergence des modalités de gestion des ressources humaines au sein des directions départementales interministérielles. Le rapprochement progressif du programme 333 et du programme 307 « Administration territoriale », sous le pilotage du ministère de l’intérieur (d’abord par voie d’une délégation de la gestion du programme 333 en 2019, avant la fusion des deux programmes en loi de finances 2020 au sein d’un nouveau programme 354 « Administration territoriale de l’Etat »), permet de donner plus de marges de manœuvre aux responsables locaux, tant en termes d’emplois que de crédits, et de simplifier et rationaliser la chaîne administrative par fusion des équipes au niveau RPROG et RBOP. Cette nouvelle architecture budgétaire offre en outre le cadre adéquat à la mise en place des secrétariats généraux communs aux DDI et aux préfectures. Cette fusion des deux programmes a été menée à bien dans les délais fixés et avec une forte association des acteurs locaux et des différents ministères concernés.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Direction de l'action du Gouvernement Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2019 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -214,7 +209,6 @@ Le pilotage et la gestion budgétaires du programme 333 veillent ainsi à poursu
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2019 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Direction de l'action du Gouvernement Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -255,7 +249,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Direction de l'action du Gouvernement Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2019 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -311,7 +304,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2019 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Direction de l'action du Gouvernement Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -375,10 +367,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Direction de l'action du Gouvernement Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2019 -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 129 -->
 
 # Coordination du travail gouvernemental
 
@@ -395,7 +385,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Coordination du travail gouvernemental Programme n° 129 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -430,7 +419,6 @@ Du point de vue du contribuable, les efforts de rationalisation se sont poursuiv
 Enfin, du point de vue de l’usager, France Stratégie, dont la mission est d’éclairer la décision politique en offrant une expertise reconnue, a vu ses études et rapports toujours largement consultés, plus de 1,3 million de visiteurs ayant visité son site ou ceux des organismes de son réseau.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2019 Coordination du travail gouvernemental BILAN STRATÉGIQUE Programme n° 129 17 -->
 
 <!-- tableau id=p017-t154 pages=17 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
@@ -462,7 +450,6 @@ Enfin, du point de vue de l’usager, France Stratégie, dont la mission est d�
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -512,7 +499,6 @@ Pour 2018 et 2019 :
 - dénominateur : nombre total de mesures nécessaires à l’application des lois promulguées entre le début de la XVe législature et le 30 juin de l’année N.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Coordination du travail gouvernemental Programme n° 129 19 -->
 
 Décomposition par ministère
 
@@ -572,7 +558,6 @@ Source des données :
 Les données relatives au numérateur sont fournies par le secteur juridique du Secrétariat général des affaires européennes (SGAE) qui anime le réseau des correspondants ministériels de la transposition. Il exploite la base de données « transposition des directives », actualisée à partir des résultats des réunions interministérielles trimestrielles organisées au SGAE et des réunions des groupes à haut  niveau de la transposition, coprésidées par le Secrétaire général du Gouvernement et la Secrétaire générale des affaires européennes.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 Les données relatives au dénominateur sont transmises par la Commission européenne qui recense le nombre total de directives en vigueur assurant le fonctionnement du marché intérieur*.
 
@@ -622,7 +607,6 @@ La méthodologie retenue s’appuie sur les circulaires du Premier ministre du 2
 Le tableau de programmation des décrets ainsi arrêté est transmis par le Premier ministre au Conseil d’État et aux assemblées parlementaires et mis en ligne sur le site Légifrance. C’est à partir de ce tableau consolidé et du recensement des décrets d’application publiés au Journal officiel que le secrétariat général du Gouvernement dresse, en lien avec les ministères, des bilans semestriels qui sont rendus publics sur le site Légifrance.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Coordination du travail gouvernemental Programme n° 129 21 -->
 
 Ainsi, le dispositif de suivi de l’application des lois prouve une nouvelle fois sa cohérence en permettant d’atteindre, au 31 décembre 2019, un taux d’application de 95 %, soit 941 mesures d’application des lois promulguées avant le 30 juin 2019 prises sur les 990 mesures attendues.
 
@@ -680,7 +664,6 @@ La méthode de calcul, qui se base sur la technologie de mesure d’audience fou
 Suite à la mise en ligne de nouveaux sites gouvernementaux, la toile gouvernementale comprend à ce jour 672 sites, répartis comme suit :
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 - 40 sites de ministères (sites portail de chaque ministère et des services du Premier ministre concernés) ;
 
@@ -743,7 +726,6 @@ Cet indicateur « niveau de connaissance des citoyens sur le danger des drogues 
 Les résultats 2019 témoignent d’une légère progression de bonnes réponses sur quatre questions et une baisse qui se concentre majoritairement sur le thème du cannabis.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Coordination du travail gouvernemental Programme n° 129 23 -->
 
 Cette méconnaissance partielle des dangers du cannabis par la population française est sans doute induite, d’une part, par la multitude d’informations qui circulent autour des enjeux de légalisation aux niveaux européens et internationaux, qui peuvent ainsi susciter une confusion, et, d’autre part, par le manque de diffusions de connaissances et de repères clairs sur les dangers concernant cette substance.
 
@@ -788,7 +770,6 @@ Les résultats constatés, dans le présent rapport de performance, attestent de
 Les feuilles de route régionales conclues en 2019 favorisent cette mobilisation partenariale autour de la construction d’un plan local d’actions partagé par les différents acteurs. Les chefs de projets départementaux sont invités par ailleurs à développer les partenariats avec les collectivités locales. Des outils, comme le Guide du Maire face aux conduites addictives, rédigé avec l’association des maires de France, ont été diffusés en 2019.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### OBJECTIF 4
 
@@ -842,7 +823,6 @@ La cible n’est pas tout à fait atteinte pour deux raisons principales :
 - à la suite de la recomposition du COE en 2019, son activité a été momentanément réduite ce qui a engendré un trafic moindre sur la page COE, désormais intégrée sur le site France Stratégie.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Coordination du travail gouvernemental Programme n° 129 25 -->
 
 Sous-indicateur : "visibilité médiatique des travaux du CGSP et des organismes associés à son réseau"
 
@@ -904,7 +884,6 @@ La valeur de ce sous-indicateur de politique transversale SSI est obtenue par mo
 - le pourcentage de produits labellisés par l’ANSSI par rapport à des objectifs pour chaque catégorie de produits. De nouvelles catégories peuvent être ajoutées chaque année, pour suivre l’évolution des technologies et de la menace, comme ce fut le cas en 2013 avec l’ajout des sondes permettant la surveillance d’incidents de sécurité.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### INDICATEUR 5.2 Niveau de maturité des systèmes d'information ministériels
 
@@ -977,7 +956,6 @@ Certains ministères choisissent en effet d’assurer de manière autonome la pr
 En raison de l’hétérogénéité des situations décrites, un indicateur unique de maturité ne rend que difficilement compte de l’évolution des situations et progresse en conséquence faiblement, atteignant 2,8 en 2019, soit la cible fixée, contre 2,7 en 2017 et 2018.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Coordination du travail gouvernemental Programme n° 129 27 -->
 
 Sous-indicateur : « Niveau d'avancement des grands projets interministériels en matière de sécurité des systèmes d'information »
 
@@ -1040,7 +1018,6 @@ Modalités de calcul :
 L’équipe data.gouv.fr réalise de nouveaux développements sur les métriques d’utilisation. Les métriques du dashboard en ligne peuvent présenter un écart avec les métriques présentées ici. Ces dernières ont été remontées par les équipes techniques, qui ont directement interrogé l’infrastructure.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 Sous-indicateur « Nombre de contributeurs actifs (site « data.gouv.fr ») » :
 
@@ -1100,7 +1077,6 @@ Sources des données  :
 Les données sont fournies par la division des systèmes d’information (DSI) de la direction des services administratifs et financiers (DSAF), ainsi que par la sous-direction finances et le bureau des ressources humaines du Secrétariat général de la défense et de la sécurité nationale (SGDSN).
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Coordination du travail gouvernemental Programme n° 129 29 -->
 
 Modalités de calcu l :
 
@@ -1169,7 +1145,6 @@ Sous-indicateur : « Ratio entretien lourd / SUB »
 Le périmètre correspond aux bâtiments relevant de l’attribution directe de la DSAF en matière de gestion immobilière. Le type de surface ainsi que la nature des dépenses immobilières se déclinent, selon la typologie donnée par le guide méthodologique du SPSI.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### INDICATEUR 7.3 Ratio d'efficience de la gestion des ressources humaines
 
@@ -1228,7 +1203,6 @@ A noter : les effectifs « gérés » du programme 333 ont été retirés du 
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Coordination du travail gouvernemental Programme n° 129 31 -->
 
 Commentaires techniques
 
@@ -1298,7 +1272,6 @@ Les résultats sont obtenus par le quotient suivant exprimé en pourcentage :
 - dénominateur : l’effectif total en équivalent temps plein (ETP), fondé sur la définition de l'Institut national de la statistique et des études économiques (INSEE), quel que soit le statut de l'agent (titulaire ou non titulaire).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1353,7 +1326,6 @@ Cette année encore, les dépenses en entretien lourd sur le titre 5 ont été r
 L’indicateur obtenu est de 90,42 €/m², supérieure à la réalisation 2018 qui était de 57,62 €/m². Il se situe en deçà de la prévision initiale (153,93 €/m²) du PAP 2019 et se rapproche de la prévision actualisée à 112,46 €/m² dans le PAP 2020, en raison du report de certaines opérations comme :
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Coordination du travail gouvernemental Programme n° 129 33 -->
 
 Des opérations significatives pouvant générer une masse importante de CP ont été différées à 2020 pour raison budgétaire ou décision d’opportunité :
 
@@ -1410,7 +1382,6 @@ L’atteinte de cet objectif s’est effectivement avéré bien en deçà de l�
 En l’absence de fixation des objectifs des économies achat gains par la Direction des achats de l’Etat (DAE) pour 2020 et les années suivantes, la cible 2020 ne peut être déterminée à ce jour qu’au regard de l’objectif fixé pour 2019, sachant que le plan d’actions achat de la DAE est en cours d’élaboration. Compte tenu des gains enregistrés au cours des précédentes années, la réalisation devrait être comparable aux gains enregistrés cette année.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 Par ailleurs, la planification des marchés qui seront passés par les services en 2020, 2021 et 2022 est liée en partie aux stratégies interministérielles mises en place par le DAE.
 
@@ -1423,7 +1394,6 @@ La prévision actualisée 2019 faisait apparaître un taux de bénéficiaires de
 Si ce taux reste inférieur au taux légal de 6 %, il a fortement augmenté par rapport aux années précédentes (+0,73 par rapport à 2018) et il est en ligne avec les engagements pris conventionnellement auprès du FIPHFP qui prévoyaient d’atteindre un taux d’emploi de 4,5 % au 30 avril 2021.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Coordination du travail gouvernemental Programme n° 129 35 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1486,7 +1456,6 @@ Si ce taux reste inférieur au taux légal de 6 %, il a fortement augmenté par 
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Coordination du travail gouvernemental Programme n° 129 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1516,7 +1485,6 @@ Si ce taux reste inférieur au taux légal de 6 %, il a fortement augmenté par 
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Coordination du travail gouvernemental Programme n° 129 37 -->
 
 <!-- tableau id=p037-t136 pages=37 lignes="Prévision LFI 2018|Consommation 2018" -->
 - **Titre** : 2018 / CRÉDITS DE PAIEMENT
@@ -1575,7 +1543,6 @@ Si ce taux reste inférieur au taux légal de 6 %, il a fortement augmenté par 
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Coordination du travail gouvernemental Programme n° 129 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 <!-- tableau id=p038-t379 pages=38 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -1607,7 +1574,6 @@ Si ce taux reste inférieur au taux légal de 6 %, il a fortement augmenté par 
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Coordination du travail gouvernemental Programme n° 129 39 -->
 
 <!-- tableau id=p039-t164 pages=39 -->
 - **Titre** : ARRÊTÉS DE RATTACHEMENT DE FONDS DE CONCOURS
@@ -1657,7 +1623,6 @@ Si ce taux reste inférieur au taux légal de 6 %, il a fortement augmenté par 
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Coordination du travail gouvernemental Programme n° 129 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 <!-- tableau id=p040-t136 pages=40 -->
 - **Titre** : ARRÊTÉS DE REPORT HORS TRANCHES FONCTIONNELLES ET HORS FONDS DE CONCOURS
@@ -1704,7 +1669,6 @@ Si ce taux reste inférieur au taux légal de 6 %, il a fortement augmenté par 
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Coordination du travail gouvernemental Programme n° 129 41 -->
 
 <!-- tableau id=p041-t136 pages=41 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -1724,7 +1688,6 @@ Si ce taux reste inférieur au taux légal de 6 %, il a fortement augmenté par 
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Coordination du travail gouvernemental Programme n° 129 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1751,7 +1714,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 43 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1790,7 +1752,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 Total des autorisations de fongibilité asymétrique délivrées au programme : 180 000
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 45 -->
 
 <!-- tableau id=p045-t136 pages=45 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -1827,7 +1788,6 @@ Le programme 129 présente des modifications de maquette au PLF 2019 :
 - l'action 14 intitulée « Ordre de la Libération », ainsi que la sous-action 14.1 dénommée « conseil national des communes compagnons de la Libération » ont été supprimées, suite au rattachement de cet opérateur au programme 169 « Reconnaissance et réparation en faveur du monde combattant », relevant du ministère des armées.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -1870,7 +1830,6 @@ Les crédits hors titre 2 votés en LFI 2019 sur le programme 129 s’élèvent 
 Les crédits disponibles à la fin de l’exercice 2019 s’élèvent à 432,1 M€ en AE et 447,1 M€ en CP (hors fongibilité asymétrique).
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 47 -->
 
 ### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -1916,7 +1875,6 @@ Le montant total des rattachements de crédits par voie d’attribution de produ
 La réserve de précaution, prévue par l'alinéa 4 bis de l'article 51 de la loi organique n°  2001-692 du 1er août 2001 relative aux lois de finances, s'est élevée à 1 155 625 € en AE et CP en crédits de titre 2, soit le taux de mise en réserve usuel de 0,5 % sur les dépenses de personnel, et 11 677 824 € en AE et 11 909 428 € en CP de crédits hors titre 2. En cours de gestion, la réserve de précaution a évolué comme suit :
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 #### Crédits de titre 2 :
 
@@ -1966,7 +1924,6 @@ Un mouvement de fongibilité asymétrique a été réalisé à hauteur de 180 00
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 49 -->
 
 Pour 2019, le plafond d’emplois du programme 129 s’élevait à 2 944 ETPT, en baisse de 47 ETPT par rapport au plafond de la LFI pour 2018.
 
@@ -2007,7 +1964,6 @@ Le schéma d’emplois, prévu en PLF pour 2019 à + 31 ETP, a été réarbitré
 Le schéma d’emplois réalisé au 31 décembre 2019, en excluant les transferts entre ministères, s’élève à + 25,3  ETP, soit une sous-exécution de 14,7 ETP. Celle-ci s’explique principalement par des départs en fin d'année qui n'ont pu être comblés à la DINUM et au SGAE.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -2043,7 +1999,6 @@ L'effectif comporte une légère majorité d'agents titulaires (53 %).
 Cependant, certains services, comme le Commissariat général à la stratégie et à la prospective (CGSP) et la direction interministérielle du numérique (DINUM), comportent une majorité de personnels contractuels. Ces derniers exercent leurs fonctions en majorité dans les métiers pour lesquels il n'existe pas de filière organisée de formations spécifiques au sein de la fonction publique, notamment pour les métiers de la communication, de la publication et de l'informatique de haut niveau.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 51 -->
 
 Le dépassement par rapport à la prévision sur l'action 10 résulte d'une erreur de codification et se traduit, à due concurrence, par une sous-consommation de l'action 01.
 
@@ -2072,7 +2027,6 @@ Nombre d’apprentis pour l’année scolaire 2018-2019 :  82
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Le montant de la contribution de l’employeur au compte d’affectation spéciale des pensions a été de 25 895 630 € au titre des personnels civils, calculé sur la base d’un taux de 74,6 % et de 11 194 368 € au titre des personnels militaires, calculé sur la base d’un taux de 126,07 %.
 
@@ -2116,7 +2070,6 @@ La consommation des crédits de titre 2 en 2019 est répartie comme suit :
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 53 -->
 
 Les précisions suivantes peuvent être apportées :
 
@@ -2153,7 +2106,6 @@ Les coûts moyens globaux par catégories ventilés ci-dessus ne comprennent pas
 Pour les agents de catégorie A et B, le coût moyen d'entrée supérieur au coût moyen de sortie s'explique par le recrutement de profils expérimentés.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p054-t136 pages=54 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -2194,7 +2146,6 @@ Le montant exécuté en 2019 pour l'action sociale hors titre 2 s'élève à 1 
 La rubrique « Autres » correspond notamment aux dépenses consacrées à l'arbre de Noël, aux dépenses de crèche, ainsi qu'aux dépenses de prêts sociaux et conseils juridiques. Ces différentes dépenses ont concerné un nombre d’agents hétérogènes.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 55 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -2239,7 +2190,6 @@ FranceConnect est un mécanisme d’identification et d’authentification des u
 FranceConnect s’inscrit dans une démarche globale baptisée « État Plate-forme ». L’ensemble du projet a fait l’objet d’une communication en conseil des ministres le 17 septembre 2014. Les objectifs ont été confirmés par le Premier ministre le 18 juin 2015 à l’occasion de la remise du rapport du Conseil national du numérique. Ce projet fait également l’objet de l’engagement n° 17 du « Plan d’action pour une action publique transparente et collaborative » du Gouvernement signé et remis par le Président de la République le 16 juillet 2015 au Partenariat pour un gouvernement ouvert (PGO).
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Un premier projet lancé en 2014 a permis la mise en place de FranceConnect Particulier à l’été 2016, qui offre la possibilité aux usagers français de se connecter aux services en ligne de plusieurs administrations en utilisant les mêmes identifiants. Il a également permis de réaliser des prototypes de l’extension de FranceConnect sur de nouveaux périmètres pour les entreprises (FranceConnect Entreprises) et pour les agents publics (FranceConnect Agent).
 
@@ -2296,7 +2246,6 @@ L’exécution 2019 est à la hausse par rapport à 2018 en raison :
 FranceConnect phase II doit permettre d’atteindre d’ici 2022 la cible de 25 millions d’utilisateurs.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 57 -->
 
 La consommation 2019 pour FranceConnect intègre également des dépenses hors titre 2 sur le programme 352 « Fonds d’accélération du financement des start-ups d’État » (0,9 M€ en AE et CP) et s’élève ainsi au total à 4 M€ en AE et 4,2 M€ de CP.
 
@@ -2328,7 +2277,6 @@ Le programme Vitam a été retenu dans le cadre de l’action « Transition num
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### COÛT ET DURÉE DU PROJET
 
@@ -2360,7 +2308,6 @@ L’objectif du programme Vitam est de créer un système d’archivage numériq
 Le programme Vitam ne met pas en place une nouvelle application qui en remplace une ancienne mais un logiciel de type « back-office » dont la mise en œuvre est imposée par la dématérialisation des procédures. Cette dématérialisation nécessite un composant de type Vitam pour conserver la valeur probante, juridique voire historique des fichiers numériques essentiels.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 59 -->
 
 <!-- tableau id=p059-t157 pages=59 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2396,7 +2343,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 Le suivi des crédits de paiement associés à la consommation des autorisations d'engagement est détaillé ci-dessous :
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### 1. Consommation sur engagements antérieurs
 
@@ -2429,7 +2375,6 @@ Secrétariat général de la défense et de la sécurité nationale, 60,3 M€ d
 - d'autres engagements pluriannuels de type convention de recherche, maintenance programmée et corrective d’équipements, principalement dans le domaine des installations techniques, des réseaux et des systèmes d’information et de communication sécurisés interministériels ou gouvernementaux, dont la couverture se poursuivra en 2020.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 61 -->
 
 Direction des services administratifs et financiers, 322,6 M€ résultant notamment :
 
@@ -2450,7 +2395,6 @@ Direction interministérielle du numérique, 13 M€ dont :
 - les engagements de la DINUM dans sa fonction de pilotage du système d’information de l’État.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2498,7 +2442,6 @@ Les missions du service d’information du Gouvernement sont les suivantes :
 - apporter une assistance technique aux administrations publiques et coordonner la politique de communication de celles-ci, en particulier en matière de campagnes d’information et d’études d’opinion.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 63 -->
 
 ### 4. Commissions et autres structures rattachées aux services centraux
 
@@ -2544,7 +2487,6 @@ Les crédits de fonctionnement de l'intendance du Premier ministre sont destiné
 Les crédits consommés par l'intendance du Premier ministre s'élèvent à 2,3 M€ en AE et 2,1 M€ en CP, en augmentation de 2 % en AE et en diminution de 7 % en CP par rapport à la prévision du projet annuel de performance 2019.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 SIG (14,5 M€ en AE et 11,4 M€ en CP)
 
@@ -2581,7 +2523,6 @@ Du fait du déménagement du site d’Arcueil, relevant du ministère des armée
 Les dépenses d'intervention rattachées à l'action 01 (sous-action 2) se sont élevées à 7,2 M€ en AE et en CP.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 65 -->
 
 Elles sont essentiellement destinées aux subventions accordées par le Premier ministre aux fondations et associations œuvrant en faveur des droits de l’Homme ou au développement de la citoyenneté pour lesquelles la consommation s'est élevée à 7,2 M€.
 
@@ -2619,7 +2560,6 @@ Le SGDSN assiste le Premier ministre dans l’exercice de ses responsabilités e
 Les fonds spéciaux sont consacrés au financement de diverses actions confidentielles liées à la sécurité extérieure et intérieure de l’État.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### 3. Groupement interministériel de contrôle
 
@@ -2653,7 +2593,6 @@ Le groupement interministériel de contrôle (GIC), rattaché au Premier ministr
 Les dépenses de fonctionnement de l'action 2 s'élèvent à 18,7 M€ en AE et 157,4 M€ en CP et se répartissent de la façon suivante :
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 67 -->
 
 ### Secrétariat général de la défense et de la sécurité nationale
 
@@ -2698,7 +2637,6 @@ Les dépenses de fonctionnement courant du GIC ont représenté 10,2 M€ d’A
 - 0,6 M€ en AE et CP ont été destinés au support informatique et aux télécommunications (postes de travail, solutions d’impression et télécommunications individuelles).
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Fonds spéciaux
 
@@ -2741,7 +2679,6 @@ L’écart entre les prévisions de la LFI et la réalisation s’explique, comm
 ### Groupement interministériel de contrôle
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 69 -->
 
 Les dépenses d’investissement du GIC se sont élevées à 6,4 M€ en AE et 6,3 M€ en CP.
 
@@ -2768,7 +2705,6 @@ DÉPENSES D’OPÉRATION FINANCIERES
 Cette dépense correspond à un partenariat conclu dans le cadre de l’OTAN en vue de développer des standards internationaux de cybersécurité et l’interopérabilité entre systèmes d’information nationaux. La dépense a été engagée en 2017 à hauteur de 0,1 M€ en AE et CP en catégorie 73 puis basculée en catégorie 64 suite à des corrections d’écriture. Une correction a dû être apportée en 2018 en AE pour - 47 000 €. Une nouvelle correction a été apportée en 2019 en CP pour - 96 000 €.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Action 03
 
@@ -2806,7 +2742,6 @@ Le SGAE est également compétent pour connaître des questions traitées dans l
 La consommation hors titre 2 du SGAE est de 13,9 M€ en AE et de 14,1 M€ en CP.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 71 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -2864,7 +2799,6 @@ Les services soutenus dans leur fonctionnement, totalement ou partiellement, par
 - le haut conseil à l’égalité entre les femmes et les hommes ;
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 - plusieurs entités des programmes 129 et 308 « Protection des droits et des libertés » pour lesquelles des remboursements interviennent, en cours de gestion, au profit de l’action 10 « Soutien », dans le cadre de conventions de prestations (secrétariat général des affaires européennes, commissariat général à la stratégie et à la prospective, mission interministérielle de lutte contre les drogues et les conduites addictives, commission pour l’indemnisation des victimes de spoliation intervenues du fait des législations antisémites pendant l’Occupation, autorités administratives indépendantes).
 
@@ -2911,7 +2845,6 @@ Elles sont principalement constituées comme suit :
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 73 -->
 
 Les dépenses de fonctionnement courant se sont élevées à 3,6 M€ en AE et 3,4 M€ en CP, soit un dépassement de 0,8 M€ en AE et de 0,6 M€ en CP par rapport au PAP 2019. Trois postes de dépenses présentent un écart important par rapport aux prévisions :
 
@@ -2963,7 +2896,6 @@ Ce poste a enregistré un écart de -0,7 M€ en AE et +2,6 M€ en CP par rappo
 En AE, la diminution est due à l’engagement du marché d'électricité financé en gestion anticipée 2020, compte tenu de la date d’effet des marchés fixée au 1er janvier 2020.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Loyers privés  : 0,7 M€ en CP
 
@@ -3005,7 +2937,6 @@ Ces dépenses s’articulent autour des postes suivants :
 - l’achat et la maintenance de matériels informatiques et logiciels bureautiques (0,8 M€ en AE et 1,2 M€ en CP). Ce poste de dépenses regroupe essentiellement les dépenses liées aux achats de PC fixes et portables, écrans, logiciels bureautiques ainsi que la maintenance associée aux différentes applications métiers ;
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 75 -->
 
 - les coûts d’hébergement externes (sites internet et messageries pour 1,8 M€ en AE et 1,6 M€ en CP). Cette catégorie de dépenses concerne les coûts d’hébergement des sites web gérés par la division des systèmes d’information de la DSAF, ainsi que l’accès aux boîtes de messageries externes et à l’achat des différents noms de domaine ;
 
@@ -3046,7 +2977,6 @@ Dépenses financées dans le cadre du FIPHFP  : 0,1 M€ en AE et en CP
 Il s’agit de dépenses d’aménagement de postes et d’amélioration des conditions des personnels en situation de handicap.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Activités juridiques et expertises : 0,5 M€ en AE et en CP
 
@@ -3096,7 +3026,6 @@ En AE, le montant négatif correspond au remboursement par la DILA de sa quote-p
 Les dépenses de fonctionnement courant du site Ségur-Fontenoy s’élèvent à 3,4 M€ en AE et 5,7 M€ en CP. Elles présentent une baisse de - 0,7 M€ en AE et une hausse de + 0,6 M€ en CP par rapport à la prévision.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 77 -->
 
 Trois postes présentent notamment des écarts importants par rapport au PAP :
 
@@ -3147,7 +3076,6 @@ En effet la dépense a été atténuée par :
 - des retraits d’engagements d’année antérieure (0,2 M€ en AE).
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 La principale opération a concerné le remplacement du sas vitré d’accès de l’hôtel de Matignon dont les panneaux se fissuraient régulièrement suite à des désordres techniques. La consommation relative à cette opération s’est élevée à 0,4 M€ en AE et 0,3 M€ en CP. En outre, l’opération de confortation du porche de la cour d’honneur et de restauration des façades sur rue, de la cour d’honneur et de la cour des cuisines de l’hôtel de Matignon a été partiellement réceptionnée. En effet, l’entreprise chargée du ravalement des façades a été mise en liquidation alors que l’exécution présentait d’importantes réserves.
 
@@ -3191,7 +3119,6 @@ Les dépenses d'intervention s'élèvent à 7,9 M€ en AE et CP et se réparti
 France Stratégie, nom d’usage du Commissariat général à la stratégie et à la prospective (CGSP), est un organisme de réflexion, d’expertise et de concertation placé auprès du Premier ministre. Créé par le décret du 22 avril 2013 modifié, France Stratégie se veut à la fois un outil de concertation au service du débat social et citoyen et un outil de pilotage stratégique au service de l’exécutif. France Stratégie est également chargé de coordonner un réseau de sept organismes : le Conseil d’analyse économique (CAE), le Conseil d’orientation des retraites (COR), le Conseil d’orientation pour l’emploi (COE), le Haut Conseil de la famille, de l'enfance et de l'âge (HCFEA), le Haut Conseil pour l’avenir de l’assurance maladie (HCAAM), le Haut Conseil du financement de la protection sociale (HCFiPS) et le Centre d’études prospectives et d’informations internationales (CEPII).
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 79 -->
 
 Quatre missions complémentaires dirigent l’action de France Stratégie :
 
@@ -3234,7 +3161,6 @@ Il peut rendre des avis sur des politiques déjà adoptées, et indiquer ce qui,
 Il peut également fournir des propositions pour informer l’ensemble des acteurs du débat politique, le gouvernement, mais aussi les parlementaires et les citoyens.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p080-t155 pages=80 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3289,7 +3215,6 @@ Ces dépenses (0,9 M€ en AE et 1,1 M€ en CP) couvrent :
 L’écart entre prévision et réalisation (-0,2 M€ en AE -0,3 M€ en CP) est dû au non-renouvellement de deux conventions de mise à disposition de personnel.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 81 -->
 
 ### Contributions financières
 
@@ -3328,7 +3253,6 @@ Ces dépenses correspondent pour 2019 :
 - au financement des recherches scientifiques menées par des organismes de recherche retenus dans le cadre d’appels à projets de recherche pour un montant de 0,7 M€ en AE et de 0,3 M€ en CP.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Action 13
 
@@ -3371,7 +3295,6 @@ Cette action regroupe les crédits de la mission interministérielle de lutte co
 Placée sous l’autorité du Premier ministre, la MILDECA est chargée de coordonner l’action publique au niveau central et territorial en matière de lutte contre les drogues et les conduites addictives en veillant à la cohérence des différentes approches. Ses crédits interministériels permettent d’impulser et de coordonner l’action des ministères et de leurs services déconcentrés et d’accompagner les projets innovants sur l’ensemble du champ de la lutte contre les drogues et les conduites addictives.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 83 -->
 
 Pour la mise en œuvre de cette action, la MILDECA s’appuie sur deux groupements d’intérêt public (GIP), à qui elle verse les subventions pour charge de service public qui les financent en quasi-totalité, et qui sont administrés par un conseil d’administration interministériel :
 
@@ -3411,7 +3334,6 @@ Les dépenses de fonctionnement de la MILDECA ont représenté 10,5 M€ en AE e
 Les dépenses de fonctionnement comprennent les crédits de fonctionnement propre (0,4 M€), les subventions que la MILDECA verse à ses deux opérateurs (3,1 M€ en AE et CP) ainsi que les engagements et liquidations effectués par les ministères régaliens sur leurs parts du fonds de concours.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Les dépenses de fonctionnement autres que celles de personnels effectués par les ministères régaliens à partir de leurs parts régaliennes du fonds de concours s'élèvent à 7 M€ en AE et 7,6 M€ en CP. Ces projets proposés par les ministères au mois de février 2019 ont été validés par le président de la MILDECA en mars 2019.
 
@@ -3440,7 +3362,6 @@ Le montant indiqué dans la catégorie « transferts aux entreprises » est li�
 Le montant indiqué dans la catégorie « transferts aux collectivités territoriales » a trait aux subventions allouées aux mairies et communautés d’agglomération lauréates du second appel à projets prévention MILDECA lancé en 2019 sur la thématique « Prévenir ensemble à l’échelle d’un territoire les comportements à risque des jeunes liés aux substances psychoactives ». Ces conventions sont financées sur la part prévention du fonds de concours .
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 85 -->
 
 ### Action 16
 
@@ -3489,7 +3410,6 @@ L’État a lancé le programme TECH.GOUV pour accélérer la transformation des
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### DEPENSES DE FONCTIONNEMENT
 
@@ -3518,7 +3438,6 @@ La consommation pour le réseau interministériel de l’État (9,8 M€ en AE 
 - les avances de crédits donnant lieu à remboursement par voie de transferts en gestion ou de refacturations, pour des prestations réalisées au bénéfice de différentes administrations (accès au RIE mutualisé ou non, usage des services de transport de cœur de réseau et des services associés au réseau, matériels ou prestations spécifiques nécessaires à l’utilisation du RIE), à hauteur de 1,1 M€ en AE et 1,3 M€ en CP ;
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 87 -->
 
 - le fonctionnement et les évolutions nécessaires du socle d’infrastructure interministériel (cœur de réseau et plateformes internet), dans le cadre de la poursuite du déploiement à un rythme soutenu, à hauteur de 3,7 M€ en AE et 3,3 M€ en CP ;
 
@@ -3563,7 +3482,6 @@ Le fonds de concours « Participation du fonds pour l’insertion des personnes
 - la plateforme d’autoévaluation du niveau d’accessibilité numérique de sites.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### DEPENSES D’INVESTISSEMENT
 
@@ -3578,7 +3496,6 @@ Les dépenses d’investissement correspondent intégralement à des dépenses p
 Les dépenses d’intervention s’élèvent à 0,3 M€ en AE et CP et correspondent à diverses subventions ou cotisations versées par la mission ETALAB (Open government partnership, Open data France et Fondation internet nouvelle génération).
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 89 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -3626,7 +3543,6 @@ Les dépenses d’intervention s’élèvent à 0,3 M€ en AE et CP et correspo
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### CONSOLIDATION DES EMPLOIS
 
@@ -3684,7 +3600,6 @@ Les dépenses d’intervention s’élèvent à 0,3 M€ en AE et CP et correspo
 Malgré un schéma d’emploi nul arbitré en LFI 2019, le plafond d’emplois est sous exécuté pour la seconde année consécutive : 531 ETPT en 2017 au lieu de 597, 524 ETPT en 2018 au lieu de 597 et 514 ETPT en 2019 au lieu de 597. Cette vacance d’emplois se retrouve principalement à la Grande Chancellerie de la Légion d’Honneur et s’explique par des difficultés de recrutement.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 91 -->
 
 <!-- tableau id=p091-t145 pages=91 -->
 - **Titre** : FISCALITÉ AFFECTÉE AUX OPÉRATEURS
@@ -3700,7 +3615,6 @@ Malgré un schéma d’emploi nul arbitré en LFI 2019, le plafond d’emplois e
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLR 2019 -->
 
 ## OPÉRATEURS
 
@@ -3732,7 +3646,6 @@ Le CIFAD, dans le contexte de sa dissolution en 2020, n'a pas transmis les élé
 Le CIFAD et l’OFDT sont des GIP sous la tutelle de la MILDECA et ils bénéficient d’une SCSP du BOP MILDECA action 15 du programme 129.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2019 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 93 -->
 
 ### COMPTE FINANCIER 2019
 
@@ -3789,7 +3702,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLR 2019 -->
 
 ### GRANDE CHANCELLERIE DE LA LÉGION D'HONNEUR
 
@@ -3826,7 +3738,6 @@ L’acquisition et le déploiement d’un système d’information des ressource
 La subvention pour charges de service public versée à la grande chancellerie de la Légion d’honneur s’est élevée au total à la somme de 24 489 142 € pour 2019. Quant à la dotation en fonds propres, elle s’est élevée à la somme de 2 397 647 €.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2019 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 95 -->
 
 Cette dotation en fonds propres a permis de financer des opérations d’entretien et de maintien aux normes du patrimoine immobilier de l’Ordre de la Légion d’honneur (notamment des travaux de réfection des réseaux de chauffage à la maison d’éducation de Saint-Denis, la mise en sécurité du mur d’enceinte de la maison d’éducation des Loges, la construction d’un nouvel auvent scolaire à la maison d’éducation des Loges, la restauration du salon blanc au Palais de la Légion d’honneur, diverses études pour la mise en place d’un nouveau schéma directeur du Patrimoine de la Légion d’honneur).
 
@@ -3874,7 +3785,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLR 2019 -->
 
 Au titre de l’année 2019, on note que le compte de résultat affiche un déficit prévisionnel de 1,5 M€ (compte financier non établi à la date du RAP pour 2019 pour cause de changement d’agent comptable au 01/02/2020), déficit en diminution de 15,47 % par rapport à l’exercice 2018.
 
@@ -3893,7 +3803,6 @@ Pour rappel, la grande chancellerie participe au financement des travaux de rest
 Le fonds de roulement est satisfaisant. Il s’élève à la somme de 11,7 M€ soit 154 jours de fonctionnement.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2019 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 97 -->
 
 En 2019, la GCLH enregistre ainsi une variation positive de son fonds de roulement de 1,8 M€, ce qui traduit une amélioration de la situation financière de l’Institution.
 
@@ -3943,7 +3852,6 @@ Emplois non rémunérés par l’établissement :
 - 1 personnel mis à disposition en permanence, non remboursé au ministère des Armées, soit 1 officier (armée de terre), aide de camp du Grand chancelier.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLR 2019 -->
 
 ### IHEDN - INSTITUT DES HAUTES ÉTUDES DE DÉFENSE NATIONALE
 
@@ -3973,7 +3881,6 @@ Chaque année, l’ensemble des actions de formation et d’information de l’i
 Les transferts correspondent à des recettes fléchées au titre des activités internationales et actions réalisées en partenariat avec le MEAE et le MINARM.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2019 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 99 -->
 
 ### COMPTE FINANCIER 2019
 
@@ -4028,7 +3935,6 @@ L’enveloppe d’interventions se compose de l’ensemble des subventions vers�
 - du soutien à la recherche (aides aux doctorants et prix scientifiques), à hauteur de 58% du budget de l’enveloppe.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLR 2019 -->
 
 <!-- tableau id=p100-t144 pages=100 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -4089,7 +3995,6 @@ L’enveloppe d’interventions se compose de l’ensemble des subventions vers�
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2019 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 101 -->
 
 <!-- tableau id=p101-t141 pages=101 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -4139,7 +4044,6 @@ La sous-consommation budgétaire concerne principalement :
 - l’enveloppe d’investissement lié à un report de charges sur 2020 d’une dépense engagée en fin d’année 2019.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLR 2019 -->
 
 <!-- tableau id=p102-t136 pages=102 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS
@@ -4188,7 +4092,6 @@ L'Institut national des hautes études de la sécurité et de la justice (INHESJ
 L’opérateur a bénéficié du financement provenant de programmes de l’Etat au titre de partenariats dans le cadre de programmes de recherche.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2019 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 103 -->
 
 ### COMPTE FINANCIER 2019
 
@@ -4234,7 +4137,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLR 2019 -->
 
 <!-- tableau id=p104-t144 pages=104 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -4297,7 +4199,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2019 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 105 -->
 
 <!-- tableau id=p105-t141 pages=105 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -4356,7 +4257,6 @@ Les financements du budget général autre que la SCSP sont dans « autres prod
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLR 2019 -->
 
 (1) La réalisation reprend la présentation du RAP 2018.
 
@@ -4396,7 +4296,6 @@ Un contrat d’objectifs et de performance a enfin été signé entre l’OFDT e
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2019 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 107 -->
 
 Les financements de différents programmes du budget de l’Etat dont a bénéficié l’OFDT correspondent principalement au versement de la contribution financière à laquelle les membres ministériels du GIP OFDT se sont engagés dans le cadre de la convention constitutive du GIP du 14 juin 2018 approuvé par arrêté du 16 septembre 2018 (Cf. annexe financière). Cela vaut pour les P123 (DGOM), P172 (DGRI), P204 (DGS), et P111 (DGT). Pour le P207, il s’agit du financement par la délégation à la sécurité routière d’une étude pluriannuelle intitulée «  PERLA » confiée à l’OFDT concernant la prévention des risques routiers auprès des étudiants.
 
@@ -4444,7 +4343,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLR 2019 -->
 
 Les autres subventions et les autres produits correspondent à des produits d’études et des recettes fléchées.
 
@@ -4491,7 +4389,6 @@ L’OFDT a subi une diminution de la SCSP en raison de la baisse des charges imm
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2019 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 109 -->
 
 <!-- tableau id=p109-t141 pages=109 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -4551,7 +4448,6 @@ L’OFDT a subi une diminution de la SCSP en raison de la baisse des charges imm
 Les recettes propres correspondent aux subventions versées par les agences régionales de santé pour le financement du dispositif d’observation régional TREND.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLR 2019 -->
 
 Les autres financements publics sont les contributions des membres du GIP explicitées supra.
 
@@ -4583,7 +4479,6 @@ L'OFDT bénéficie de deux MAD à titre gracieux :
 - celle d’un interne en santé publique mis à disposition par l’ARS Ile-de-France. Poste vacant en 2019.
 
 <!-- p. 111 -->
-<!-- entete-page: PROGRAMME 308 -->
 
 # Protection des droits et libertés
 
@@ -4599,7 +4494,6 @@ L'OFDT bénéficie de deux MAD à titre gracieux :
 <!-- /sommaire -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Protection des droits et libertés Programme n° 308 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -4628,7 +4522,6 @@ Du point de vue du contribuable, le nombre de saisines ou de dossiers traités p
 L'optimisation des fonctions support demeure également une préoccupation constante, afin notamment de continuer à améliorer l'efficience bureautique, la gestion immobilière, ou encore la gestion des ressources humaines.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2019 BILAN STRATÉGIQUE Protection des droits et libertés Programme n° 308 113 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -4657,7 +4550,6 @@ L'optimisation des fonctions support demeure également une préoccupation const
 ### INDICATEUR 3.4 Part des bénéficiaires de l'obligation d'emploi prévue par la loi n°87-517 du 10 juillet 1987
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4705,7 +4597,6 @@ Sources de données :
 Les données sont fournies par les directions concernées et consolidées par la direction administrative, financière et des systèmes d’information.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 115 -->
 
 Modalités de calcul :
 
@@ -4772,7 +4663,6 @@ Modalités de calcu l :
 Les quatre autorités administratives indépendantes intégrées au Défenseur des droits avaient chacune une approche différente de cet indicateur. Depuis 2012, celui-ci est calculé de manière uniforme par différence entre la date de fin d’instruction du dossier et celle de réception par l’institution. Par ailleurs, tous les dossiers sont pris en compte dans le calcul de cet indicateur, ce qui inclut les dossiers irrecevables pour lesquels l’institution apporte dans le cadre de sa mission d’accès aux droits une information/réorientation aux réclamants ainsi que les dossiers traités par les délégués présents sur l’ensemble du territoire.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 Commission nationale de l'informatique et des libertés (CNIL)
 
@@ -4837,7 +4727,6 @@ Modalités de calcu l :
 Les données s’appuient sur l’utilisation d’un système automatisé de gestion et d’information dans lequel est saisi chaque événement de la procédure de traitement pour chaque demande (date d’enregistrement de la demande, date de départ de la lettre de notification). Le délai affiché correspond à la moyenne du nombre de jours entre la date d’enregistrement et la date de notification pour l’ensemble des demandes inscrites aux séances de l’année.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 117 -->
 
 ### INDICATEUR 1.3 Nombre de contrôles réalisés
 
@@ -4896,7 +4785,6 @@ La somme des vérifications conduites sur l’année considérée.
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 Commentaires techniques
 
@@ -4949,7 +4837,6 @@ Cette évolution s’explique, une nouvelle fois, par la hausse continue du nomb
 À cet égard, le déficit notable entre le nombre de dossiers entrants et sortants (près de 6500 en 2019 contre environ 4500 en 2018 et environ 2000 en 2017) montre, en dépit des changements organisationnels opérés en parallèle, un plafonnement du nombre de dossiers susceptibles d’être traités à effectifs presque constants.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 119 -->
 
 ### Conseil supérieur de l’audiovisuel (CSA)
 
@@ -4982,7 +4869,6 @@ Le délai moyen d’instruction des dossiers d’instruction s’établit, pour 
 Toutefois, la réalisation 2019 est en progression par rapport aux réalisations 2017 et 2018 malgré la hausse des réclamations adressées à l’Institution (+ 7,5 % sur la dernière année / + 14 % sur les deux dernières années).
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 Il convient de souligner l’amélioration notable du délai de traitement des dossiers au niveau des délégués, laquelle est à rapprocher de la réforme de déconcentration de l’Institution visant à renforcer le réseau territorial, ce qui est de nature à appuyer sa mission de proximité et de règlement amiable des litiges.
 
@@ -5003,7 +4889,6 @@ Cette année encore, trois éléments conjugués expliquent le niveau de délai 
 - enfin, les volumes entrants de plaintes en nette augmentation en 2019 ; cette inflexion liée au RGPD amplifie la hausse tendancielle du nombre de plaintes constatée depuis plusieurs années, essentiellement liée à la digitalisation de notre société.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 121 -->
 
 Deux observations peuvent toutefois être formulées :
 
@@ -5044,7 +4929,6 @@ Les délais de traitement des dossiers ont augmenté au sein de la direction jur
 - des dossiers très techniques ont été traités par la direction juridique, avec notamment l’intervention de rapporteurs externes ce qui a engendré de fait des délais de traitement plus long ;
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 - la préparation de la fusion entre la commission de déontologie de la fonction publique et la HATVP a considérablement mobilisé les effectifs de la direction juridique en fin d’année 2019.
 
@@ -5069,7 +4953,6 @@ La bonne performance sur le nombre de lieux de privation de liberté visités en
 Par ailleurs, en 2019, le nombre de contrôles en établissement pénitentiaire est resté stable par rapport à l’année précédente. Deux contrevisites ont été réalisées à la maison d’arrêt des hommes du centre pénitentiaire de Fresnes et au centre pénitentiaire de Nouméa, qui avaient fait l’objet de recommandations en urgence respectivement en 2016 et 2011.
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 123 -->
 
 ### Commission nationale de contrôle des techniques de renseignement (CNCTR)
 
@@ -5102,7 +4985,6 @@ Lorsqu’un organisme ne respecte pas les obligations prévues par le règlemen
 Dans le cadre des procédures de mise en demeure closes durant l’année 2019, plus de 93% de ces procédures (30 sur 32) ont abouti à la mise en conformité de l’organisme concerné, l’objectif fixé étant ainsi largement atteint. Cela traduit l’efficacité et la pertinence de telles procédures précontentieuses pour assurer le respect des dispositions légales dans les cas les plus graves.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 Cette effectivité doit être considérée au regard, d’une part, de la qualité de l’analyse juridique conduite par le service des sanctions de la CNIL, et, d’autre part, du niveau accru de sanction encourue depuis l’entrée en application du règlement général sur la protection des données, l’absence de mise en conformité à la mise en demeure pouvant conduire à l’engagement d’une procédure de sanction, notamment financière pouvant aller jusqu’à 4% du chiffre d’affaires mondial annuel de l’exercice précédent.
 
@@ -5163,7 +5045,6 @@ Les données sont fournies par le secrétariat général de la CNCDH. Sur le pla
 - la publication d’une étude de fond assortie de recommandations sur un thème général.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 125 -->
 
 Modalités de calcul  :
 
@@ -5216,7 +5097,6 @@ Alors que la loi accorde un délai de deux mois, le délai moyen réel de transm
 ### Commission nationale de l'informatique et des libertés (CNIL)
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 La direction de la conformité de la CNIL, qui est en charge de la gestion des demandes d’avis ou d’autorisation concernées par l’indicateur 2.1, procède à un suivi particulier des dossiers (traçabilité dans l’outil métier, tableau de bord dédié). Elle conduit également une réflexion continue sur ses processus métier, en y associant les agents chargés du traitement de ces dossiers.
 
@@ -5247,7 +5127,6 @@ Les efforts se poursuivent et portent sur les marges de progrès identifiées :
 - l’adaptation des téléservices de saisine et de formalités préalables (nouveaux scénarios, amélioration de l’information des usagers sur les éléments ayant une incidence sur la recevabilité des dossiers) et l’adaptation de l’application métier interne (« back office ») dans le cadre du Schéma directeur des systèmes d’information de la CNIL 2019-2021.
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 127 -->
 
 ### Commission nationale consultative des droits de l'homme (CNCDH)
 
@@ -5278,7 +5157,6 @@ Pour l’année 2020, une totale refonte du site est en cours, ce qui vraisembla
 La réalisation 2019 (68) est supérieure de la prévision actualisée 2019 (64). L’actualité législative (proposition de loi visant à lutter contre la haine sur internet et projet de loi audiovisuel) ainsi que la nomination d’un nouveau président du CSA intervenue en février 2019 ont conduit à des auditions parlementaires supplémentaires ainsi que des interventions publiques plus fréquentes.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### OBJECTIF 3
 
@@ -5347,7 +5225,6 @@ Les données sont fournies par la direction administrative et financière de la 
 Modalités de calcul :
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 129 -->
 
 Les résultats sont obtenus à partir du quotient suivant :
 
@@ -5415,7 +5292,6 @@ Les données sont fournies par le département de l’administration générale 
 Modalités de calcul  :
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 Les résultats sont obtenus à partir du quotient suivant :
 
@@ -5496,7 +5372,6 @@ Les résultats sont obtenus à partir du quotient suivant :
 - dénominateur : ETPT totaux.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 131 -->
 
 Commission nationale de l'informatique et des libertés (CNIL)
 
@@ -5533,7 +5408,6 @@ Cette politique d’investissement ambitieuse a pour corollaire une augmentation
 Le ratio reste relativement stable (+2 % par rapport à 2018 et – 6 % par rapport au prévisionnel 2019 du PAP2020). Cette légère hausse (+2 %) est liée essentiellement à l’augmentation de la masse salariale du pôle support informatique, qui s’est vu doter d’un agent supplémentaire depuis le 1er mai 2019, suite à un reclassement réussi dans le cadre de la politique de ressources humaines du Conseil.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### Commission nationale de l'informatique et des libertés (CNIL)
 
@@ -5566,7 +5440,6 @@ Les effectifs gérants du Conseil correspondent aux ETPT affectés au départeme
 La cible que s’était fixée le Conseil en termes d’effectifs gérants est atteinte en 2019. Le ratio effectifs gérants/effectifs gérés est cependant légèrement en baisse en raison d’une diminution de l’effectif total du Conseil due, d’une part, à plusieurs suppressions de postes non anticipables (notamment au sein du cabinet du président), et, d’autre part, au fait que certains des recrutements planifiés en 2019 ont été repoussés à 2020.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 133 -->
 
 En 2020, les effectifs du Conseil ont vocation à augmenter pour arriver à saturation du plafond d’emplois, désormais fixé à 290 ETPT sous réserve d’une évolution des ressources publiques du CSA prenant en compte ce nouveau plafond ; les effectifs gérants, eux, ont vocation à rester stables.
 
@@ -5597,14 +5470,12 @@ Le Conseil s’est engagé, dans le cadre de son plan d’action en faveur de la
 Malgré le départ récent de deux agents en situation de handicap (un départ à la retraite et une mobilité externe dans la fonction publique), l’objectif du Conseil est de compter 16 agents en situation de handicap en 2021, pour un effectif prévisionnel de 290 ETPT.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### Commission nationale de l'informatique et des libertés (CNIL)
 
 Le ratio consacré à la part des bénéficiaires de l’obligation d’emploi prévue par la loi n° 87-517 du 10 juillet 1978 est en hausse en raison de l’effet des mesures engagées antérieurement et d’un travail en lien avec la médecine de prévention pour l’identification des agents en situation de handicap. Ainsi, un agent a été reconnu en situation de handicap en 2019, ce qui porte le nombre de personnes bénéficiant d’une reconnaissance de la qualité de travailleur handicapé (RQTH) à 6 à la CNIL. En complément, l’institution poursuit l’accompagnement de ces agents et leur maintien dans l’emploi en mettant en place les aménagements de poste adéquats.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Protection des droits et libertés Programme n° 308 135 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -5671,7 +5542,6 @@ Le ratio consacré à la part des bénéficiaires de l’obligation d’emploi p
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Protection des droits et libertés Programme n° 308 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -5703,7 +5573,6 @@ Le ratio consacré à la part des bénéficiaires de l’obligation d’emploi p
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Protection des droits et libertés Programme n° 308 137 -->
 
 <!-- tableau id=p137-t136 pages=137 lignes="Prévision LFI 2018|Consommation 2018" -->
 - **Titre** : 2018 / CRÉDITS DE PAIEMENT
@@ -5758,7 +5627,6 @@ Le ratio consacré à la part des bénéficiaires de l’obligation d’emploi p
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Protection des droits et libertés Programme n° 308 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 <!-- tableau id=p138-t288 pages=138 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -5791,7 +5659,6 @@ Le ratio consacré à la part des bénéficiaires de l’obligation d’emploi p
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Protection des droits et libertés Programme n° 308 139 -->
 
 <!-- tableau id=p139-t136 pages=139 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -5802,7 +5669,6 @@ Le ratio consacré à la part des bénéficiaires de l’obligation d’emploi p
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5841,7 +5707,6 @@ Le ratio consacré à la part des bénéficiaires de l’obligation d’emploi p
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p142-t136 pages=142 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -5883,7 +5748,6 @@ Les crédits disponibles sur le programme 308 s'élevaient donc à 45 327 230 �
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 143 -->
 
 Conformément à la circulaire 1BE-18-3758 du 20 décembre 2018, une réserve de précaution de 0,5% sur le titre 2 et de 3% sur le hors titre 2 a été appliquée en 2019. Elle a été modulée pour le Conseil supérieur de l'audiovisuel afin de tenir compte de la part de crédits de rémunération dans sa subvention.
 
@@ -5923,7 +5787,6 @@ La réserve disponible avant mise en place du schéma de fin de gestion a été 
 L’écart entre le plafond d’emplois autorisé s’explique par des vacances frictionnelles et des difficultés à recruter des profils spécialisés.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p144-t149 pages=144 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -5985,7 +5848,6 @@ Le schéma d'emplois arbitré en 2019 était de + 20 ETP. Il a été réalisé �
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 145 -->
 
 L’effectif comporte une majorité de contractuels (76%).
 
@@ -5998,7 +5860,6 @@ La répartition des catégories de titulaires fait ressortir un taux de catégor
 À l’inverse, l'action 06 « Autres autorités indépendantes » présente un taux plus important de catégories B et C, la majorité des effectifs titulaires étant composée de personnel de soutien, les autres membres étant rémunérés au titre de collaborations.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 La consommation des emplois telle qu'issue du progiciel de gestion Chorus est retraitée pour certaines AAI afin de prendre en compte la situation des fonctionnaires titulaires détachés sur contrat. En effet, ceux-ci sont décomptés dans le progiciel dans la catégorie « Contractuels ».
 
@@ -6041,7 +5902,6 @@ Le montant de la contribution de l’employeur au compte d’affectation spécia
 Le montant de l'allocation de retour à l'emploi versé en 2019 s'élève à 115 699 €. Elle a été versée à 14 bénéficiaires.
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 147 -->
 
 La consommation des crédits de titre 2 en 2019 est répartie selon les catégories de dépenses comme suit :
 
@@ -6081,7 +5941,6 @@ La consommation des crédits de titre 2 en 2019 est répartie selon les catégor
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 S'agissant des principaux facteurs d'évolution de la masse salariale, le détail de certains montants est le suivant :
 
@@ -6124,7 +5983,6 @@ Le recrutement de profils spécialisés et plus expérimentés explique notammen
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 149 -->
 
 Le montant exécuté en 2019 des mesures catégorielles s'élève à 52 252 € et se compose de la revalorisation des grilles indiciaires dans le cadre du décalage de la mise en œuvre du protocole "Parcours professionnels, carrières et rémunérations" (PPCR) à hauteur de 41 747 € ainsi que du régime indemnitaire tenant compte des fonctions, des sujétions, de l'expertise et de l'engagement professionnel (RIFSEEP) pour un montant de 10 505 €.
 
@@ -6144,7 +6002,6 @@ Le montant exécuté en 2019 des mesures catégorielles s'élève à 52 252 € 
 Le montant exécuté en 2019 pour l’action sociale hors titre 2 s’élève à 368 245 €. La rubrique prévention / secours concerne notamment des actions de prévention liées à la qualité de vie au travail prises à l’initiative de la CNIL.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p150-t157 pages=150 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -6178,7 +6035,6 @@ Le montant exécuté en 2019 pour l’action sociale hors titre 2 s’élève à
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 151 -->
 
 ### 1. Consommation sur engagements antérieurs
 
@@ -6193,7 +6049,6 @@ En 2019, la consommation totale des crédits de paiement hors titre 2 du program
 Les engagements non couverts par des paiements au 31 décembre 2019 s'élèvent à 3 M€.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -6221,7 +6076,6 @@ La régulation des données personnelles portée par la CNIL se veut donc équil
 Les moyens de la Commission sont constitués de crédits de personnel, de fonctionnement, d'investissement et d’intervention.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 153 -->
 
 <!-- tableau id=p153-t168 pages=153 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6267,7 +6121,6 @@ Les dépenses d’actions sociales intègrent, outre la formation, la restaurati
 Les dépenses de fonctionnement courant sur l’exercice 2019 intègrent la refacturation des prestations mutualisées par la DSAF des SPM dans le cadre du programme Ségur-Fontenoy, à hauteur de 0,2 M€ en AE et en CP.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### DÉPENSES D’INVESTISSEMENT
 
@@ -6317,7 +6170,6 @@ Avec la loi n° 2013-1028 du 15 novembre 2013, le CSA est devenu une autorité 
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 155 -->
 
 ### DÉPENSES D’INTERVENTION
 
@@ -6355,7 +6207,6 @@ Enfin, la condamnation du CSA prononcée par le Conseil d’État le 13 novembre
 Le Contrôleur général des lieux de privation de liberté (CGLPL) est une autorité administrative indépendante créée par la loi n° 2007-1545 du 30 octobre 2007 modifiée par la loi n° 2014-528 du 26 mai 2014. La Contrôleuse générale a été nommée en juillet 2014, après avis des commissions des lois de l’Assemblée nationale et du Sénat.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Le CGLPL a pour mission de s’assurer du respect des droits fondamentaux des personnes privées de liberté. Sa compétence s’étend à tous les établissements pénitentiaires (maisons d’arrêt, centres de détention, centres pénitentiaires, maisons centrales, centres de semi-liberté, établissements pour mineurs, etc.), aux centres éducatifs fermés de la protection judiciaire de la jeunesse, aux zones d’attente, aux centres ou locaux de rétention administrative, aux locaux de garde à vue et de rétention douanière, aux geôles et « dépôts » des tribunaux, aux établissements de santé habilités à recevoir des personnes hospitalisées sans leur consentement pour des soins psychiatriques, ainsi que depuis la promulgation de la loi du 26 mai 2014, aux exécutions des mesures d’éloignement prononcées à l’encontre d’étrangers jusqu’à leur remise aux autorités de l’Etat de destination, à l’accès aux dossiers médicaux des personnes privées de liberté dans certaines situations, et aux conduites sur place de vérifications de situations portées à sa connaissance. Le Contrôleur général peut visiter ces lieux à tout moment, y compris de manière inopinée. À l’issue de chaque visite, le Contrôleur général établit un rapport de visite, assorti de recommandations, qu’il adresse aux ministres compétents invités à lui faire connaître leurs observations. Il peut décider de rendre publiques ses recommandations au Journal officiel.
 
@@ -6388,7 +6239,6 @@ Les dépenses de fonctionnement du Contrôleur général des lieux de privation 
 - 0,2 M€ en AE et CP de dépenses informatiques, parmi lesquelles une opération exceptionnelle de fiabilisation de l’hébergement et de sécurisation des données informatiques du CGLPL pour un coût de 95 000 €.
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 157 -->
 
 ### Action 06
 
@@ -6428,7 +6278,6 @@ L’action de la CNCDH s’inscrit dans une quadruple mission :
 - sensibiliser et éduquer aux droits de l’Homme.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p158-t145 pages=158 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6461,7 +6310,6 @@ Par ailleurs, les moyens de la CNCDH avaient été augmentés en LFI pour permet
 La consommation constatée pour la CADA s'élève à 101 279 € en AE et 109 450 € en CP, pour 249 659 € en AE et en CP prévus en LFI.
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 159 -->
 
 La sous-consommation trouve plusieurs explications :
 
@@ -6495,7 +6343,6 @@ Les dépenses d'intervention prévues en LFI ont été employées pour la remise
 L’article 71-1 de la Constitution, issu de la loi constitutionnelle n° 2008-724 du 23 juillet 2008, a institué un Défenseur des droits en vue d’apporter un fondement constitutionnel à la mission de protection des droits et des libertés. L’institution regroupe les missions de quatre anciennes autorités, à savoir le Médiateur de la République, la Haute autorité de lutte contre les discriminations et pour l’égalité, le Défenseur des enfants et la Commission nationale de déontologie de la sécurité. Le transfert de compétences a officiellement eu lieu le 1er mai 2011.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Le Défenseur des droits a pour mission la défense des droits des usagers des services publics, la lutte contre toute forme de discrimination prohibée par la loi ou par un engagement international. Il est, par ailleurs, chargé d’assurer la défense et la promotion des droits de l’enfant. Il doit également veiller au respect de la déontologie par les personnes exerçant des activités de sécurité sur le territoire de la République. Enfin, il a l’obligation d’orienter et de protéger les lanceurs d’alerte, cinquième compétence conférée par la loi organique n° 2016-1690 du 9 décembre 2016.
 
@@ -6530,7 +6377,6 @@ En 2019, les dépenses de fonctionnement du Défenseur des droits s'élèvent à
 - les remboursements des mises à disposition d’agents de droit privé par des caisses d’assurance et de retraite, le financement du programme « Jeunes ambassadeurs des droits de l’enfant – JADE » assuré par une centaine de jeunes en service civique, et le versement des gratifications des stagiaires, plus d’une trentaine par semestre en provenance de grandes écoles ou d’écoles d’avocats (0,9 M€ en AE et 0,6 M€ en CP) ;
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 161 -->
 
 - les dépenses résiduelles de fonctionnement courant non mutualisées avec les services du Premier ministre, notamment la gestion de la plateforme téléphonique et du service courrier, ainsi que celle des locaux mis à disposition des agents de l’institution affectés en région, pour un montant de 0,7 M€ en AE et en CP ;
 
@@ -6566,7 +6412,6 @@ Depuis le 1er juillet 2017, elle a également pour mission la gestion du répert
 Ce répertoire est de nature à renforcer la transparence du processus d’élaboration des normes, indispensable à la restauration de la confiance des citoyens dans leurs responsables publics. Il apporte également davantage de sécurité pour les responsables publics dans leurs relations avec les représentants d’intérêts. Ces derniers verront quant à eux leur rôle reconnu, afin de garantir l’expression de la pluralité des intérêts présents dans la société.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 La loi n° 2019-828 du 6 août 2019 de transformation de la fonction publique a confié de nouvelles missions à la HATVP. En particulier, l’article 34 de cette loi prévoit le contrôle obligatoire, à compter du 1 er février 2020 et pour certains types d’emplois, des allers-retours des agents publics entre le secteur public et le secteur privé. Cette disposition implique une reprise d'une partie des missions de la Commission de déontologie de la fonction publique par la HATVP à la même date.
 
@@ -6611,7 +6456,6 @@ Les principaux postes de dépenses de fonctionnement constatés en 2019 sont :
 La dépense d'intervention de 3 000 € en AE et CP correspond à la délivrance par la HATVP d'un prix de recherche distinguant une publication scientifique apportant une meilleure compréhension, un enrichissement de l’approche théorique ou un développement de propositions innovantes et opérationnelles en matière de transparence, de déontologie, d'éthique publique, de lobbying, ou de lutte contre la corruption.
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 163 -->
 
 ### Action 11
 
@@ -6648,7 +6492,6 @@ Les dépenses de fonctionnement correspondent principalement aux honoraires des 
 La sous-consommation s'explique par la suppression de l'ARDP suite à la création de l'Autorité de régulation des communications électroniques, des postes et de la distribution de la presse (ARCEPDP).
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Action 12
 
@@ -6690,7 +6533,6 @@ Créée par la loi n° 2015-912 du 24 juillet 2015 relative au renseignement, la
 La CNCTR a complété et entretenu les matériels informatiques nécessaires à la constitution d'un réseau interne dédié à ses activités de contrôle. Elle a en outre financé les déplacements de ses agents au sein des services de renseignement, de tels déplacements participant directement de la mission de contrôle. Elle a enfin continué le remboursement aux services du Premier ministre des dépenses pour les travaux réalisés au sein de ses nouveaux locaux lors de son emménagement en 2018. Ces travaux avaient notamment pour but de transformer les locaux pour qu’ils présentent toutes les garanties de sécurité requises pour abriter et protéger les activités de la commission couvertes par le secret de la défense nationale.
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 165 -->
 
 ### Action 13
 
@@ -6724,7 +6566,6 @@ La Commission du secret de la défense nationale (CSDN), créée par la loi n° 
 L’essentiel des dépenses de fonctionnement correspond au remboursement aux services du Premier ministre des dépenses exposées par ceux-ci pour assurer l’hébergement et le fonctionnement courant de la commission, dans le cadre d’une convention liant les deux parties.
 
 <!-- p. 167 -->
-<!-- entete-page: PROGRAMME 333 -->
 
 # Moyens mutualisés des administrations déconcentrées
 
@@ -6740,7 +6581,6 @@ L’essentiel des dépenses de fonctionnement correspond au remboursement aux se
 <!-- /sommaire -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Moyens mutualisés des administrations déconcentrées Programme n° 333 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -6771,7 +6611,6 @@ La stratégie du programme 333 comprend quatre priorités principales :
 - les mesures d’accompagnement des ressources humaines, en particulier pour les emplois des équipes des secrétaires généraux pour les affaires régionales (SGAR) et les emplois de directeurs d’administration territoriale de l’État (DATE), à travers un plan d'actions managériales, des formations spécifiques et un suivi individuel des emplois, en particulier ceux concernés par la réforme de 2015 qui s'est achevée en 2018.
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2019 Moyens mutualisés des administrations déconcentrées BILAN STRATÉGIQUE Programme n° 333 169 -->
 
 L’année 2019 du programme 333 a été marquée par la décision prise par le Gouvernement en octobre 2018 de regrouper dès 2020 les moyens de fonctionnement des préfectures et ceux des services déconcentrés relevant du programme 333. Ce nouvel ensemble budgétaire sera placé sous l’autorité du ministre de l’intérieur, cela inclut la gestion des services déconcentrés qui relevaient des services du premier ministre. Afin de préparer la mise en œuvre de cette décision, la gestion pour 2019 du programme 333 a été déléguée au secrétaire général du ministère de l’intérieur dès le 1er janvier 2019. Les services du ministère de l’intérieur renforcés par la sous-direction des services du Premier ministre (SPM) en charge du périmètre déconcentré ont poursuivis les actions initiées par les SPM et notamment :
 
@@ -6816,7 +6655,6 @@ Dans le contexte de transformation que connaissent les services de l'Etat, la st
 ### INDICATEUR 3.1 Taux de féminisation des postes de direction
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Moyens mutualisés des administrations déconcentrées Programme n° 333 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6869,7 +6707,6 @@ Ces dépenses correspondent à l’axe « service bureautique » du référentie
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2019 Moyens mutualisés des administrations déconcentrées OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 333 171 -->
 
 Commentaires techniques techniques Sources des données :
 
@@ -6923,7 +6760,6 @@ Modalités de calcul :
 - Dénominateur : Surface utile nette (SUN) en m² des services déconcentrés de l’État dont les crédits relatifs à l’immobilier occupant sont gérés par le programme, y compris la région Martinique, intégrée au périmètre du P333 depuis 2019. Il s'agit des surfaces de bureau exclusivement.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Moyens mutualisés des administrations déconcentrées Programme n° 333 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -6964,7 +6800,6 @@ Parallèlement, le ratio d'entretien courant/m² diminue en-deçà de la prévis
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2019 Moyens mutualisés des administrations déconcentrées OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 333 173 -->
 
 Commentaires techniques
 
@@ -7011,7 +6846,6 @@ Pour sa seconde année de mise en place, ce nouvel indicateur de performance rel
 Le taux de véhicules mutualisés, constaté au niveau national sur l'exercice 2019, est de 12,5%. Ce taux dépasse de 4,2% la cible affichée au PLF 2019 (12%). La moitié des BOP déconcentrés présentent un taux supérieur à 11,6%.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Moyens mutualisés des administrations déconcentrées Programme n° 333 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### OBJECTIF 3
 
@@ -7050,7 +6884,6 @@ Le maintien d'un taux à la cible relève essentiellement du processus de nomina
 Le pilotage de cet indicateur reste cependant tributaire des actes de candidatures individuels et ne porte que sur les primo-nominations dont le nombre peut sensiblement varier d'une année à l'autre en fonction des mouvements internes.
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Moyens mutualisés des administrations déconcentrées Programme n° 333 175 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -7093,7 +6926,6 @@ Le pilotage de cet indicateur reste cependant tributaire des actes de candidatur
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Moyens mutualisés des administrations déconcentrées Programme n° 333 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -7128,7 +6960,6 @@ Le pilotage de cet indicateur reste cependant tributaire des actes de candidatur
 <!-- /tableau -->
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Moyens mutualisés des administrations déconcentrées Programme n° 333 177 -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
@@ -7171,7 +7002,6 @@ Le pilotage de cet indicateur reste cependant tributaire des actes de candidatur
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Moyens mutualisés des administrations déconcentrées Programme n° 333 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -7218,7 +7048,6 @@ Le pilotage de cet indicateur reste cependant tributaire des actes de candidatur
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Moyens mutualisés des administrations déconcentrées Programme n° 333 179 -->
 
 <!-- tableau id=p179-t136 pages=179 -->
 - **Titre** : ARRÊTÉS DE REPORT DE TRANCHES FONCTIONNELLES
@@ -7271,7 +7100,6 @@ Le pilotage de cet indicateur reste cependant tributaire des actes de candidatur
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Moyens mutualisés des administrations déconcentrées Programme n° 333 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 <!-- tableau id=p180-t136 pages=180 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -7282,7 +7110,6 @@ Le pilotage de cet indicateur reste cependant tributaire des actes de candidatur
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2019 Moyens mutualisés des administrations déconcentrées JUSTIFICATION AU PREMIER EURO Programme n° 333 181 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -7333,7 +7160,6 @@ Les crédits inscrits au projet de loi de finances s'élèvent à 471,1 M€ en 
 L'amendement n° II-2 adopté par l'Assemblée nationale a entraîné une diminution des crédits hors titre 2 du programme 333, pour un montant de -1,9 M€ en AE et en CP, afin de gager les votes intervenus dans le cadre de l’examen du projet de loi de finances par des économies complémentaires. Les crédits ouverts en loi de finances initiale 2019 ont, par conséquent, été diminués à hauteur de 469,2 M€ en AE et 354,7 M€ en CP.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Moyens mutualisés des administrations déconcentrées Programme n° 333 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -7384,7 +7210,6 @@ Les crédits ouverts en LFI ont été abondés par le report de crédits de fond
 - 0,14 M€ en AE et en CP au titre du fonds de concours n°1-1-00231 «Participation de l’Union européenne aux dépenses d’assistance technique des programmes financés par le FEADER ou le FEP ».
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2019 Moyens mutualisés des administrations déconcentrées JUSTIFICATION AU PREMIER EURO Programme n° 333 183 -->
 
 Ces deux fonds étaient destinés au remboursement des dépenses de fonctionnement des cellules Europe des secrétariats généraux pour les affaires régionales au titre de l’assistance technique du FEDER et du FEADER et portent encore les dépenses de fin d’opérations ;
 
@@ -7418,7 +7243,6 @@ Une réserve de précaution initiale de 0,5 % des crédits ouverts en loi de fi
 En application de l’article 51 de la LOLF, le programme a fait l'objet d'une réserve de précaution établie en début de gestion à hauteur de 3 % des crédits ouverts en LFI, soit un montant de 14,1 M€ en AE et 10,6 M€ en CP. Ces crédits ont été, par décret en date du 3 décembre 2019, intégralement annulés.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Moyens mutualisés des administrations déconcentrées Programme n° 333 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -7456,7 +7280,6 @@ Les transferts en gestion prévoyaient le recrutement de 13 hauts commissaires d
 De même, sur les 26 postes créés dans le cadre de la mise en place, à titre expérimental, des plateformes régionales d'achat étendues en Bourgogne-Franche-Comté et en Provence-Alpes-Côte d'Azur, seuls trois agents ont été recrutés en fin d'année 2019.
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2019 Moyens mutualisés des administrations déconcentrées JUSTIFICATION AU PREMIER EURO Programme n° 333 185 -->
 
 <!-- tableau id=p185-t149 pages=185 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -7499,7 +7322,6 @@ Les emplois sont répartis de la manière suivante :
 - au niveau régional, les emplois relèvent des SGAR. Il s'agit des secrétaires généraux des SGAR et de leurs adjoints, des chargés de mission auprès des SGAR, conformément au décret n°2009-587 du 25 mai 2009, ainsi que des autres personnels n’ayant pas la qualité de chargé de mission (gestionnaires, agents des plateformes achats, agents des plateformes ressources humaines). Sur ce périmètre, deux transferts en gestion ont été réalisés au cours du deuxième semestre de l’année 2019 : la création de 13 postes de hauts commissaires dédiés à la lutte contre la pauvreté placés auprès des préfets de régions en métropole et de 5 postes d'assistants aux hauts commissaires dédiés à la lutte contre la pauvreté dans les départements d’outre-mer et la création, à titre expérimental, pour une durée de 2 ans, de 26 emplois au titre des plateformes régionales d’achat étendues en Bourgogne-Franche-Comté et en Provence-Alpes-Côte d’Azur.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Moyens mutualisés des administrations déconcentrées Programme n° 333 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 - au niveau départemental, les emplois regroupent les directeurs des directions départementales interministérielles (DDI) et leurs adjoints, ainsi que les agents des services interministériels départementaux des systèmes d'information et de communication (SIDSIC). Les emplois de DDI et de DDI adjoints sont exclusivement pourvus par des fonctionnaires détachés sur emplois fonctionnels de direction de l'administration territoriale de l'État (DATE). Les SIDSIC sont constitués principalement d'agents de la filière technique SIC de tous niveaux, A , B et C avec une forte proportion d’agents de catégorie B.
 
@@ -7553,7 +7375,6 @@ Nombre d’apprentis pour l’année scolaire 2018-2019 :  11
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2019 Moyens mutualisés des administrations déconcentrées JUSTIFICATION AU PREMIER EURO Programme n° 333 187 -->
 
 Le montant de la contribution de l’employeur au compte d'affectation spéciale des pensions s’élève à 49 441 804 € au titre des personnels civils, calculé sur la base d'un taux de 74,6 % et de 447 751 € au titre des personnels militaires, calculé sur la base d'un taux de 126,07 %.
 
@@ -7607,7 +7428,6 @@ Il est constaté une erreur d'imputation sur l'action 01 pour un montant de 462 
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Moyens mutualisés des administrations déconcentrées Programme n° 333 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Les précisions suivantes peuvent être apportées :
 
@@ -7642,7 +7462,6 @@ En 2019, la mesure statutaire portant sur la mise en œuvre des parcours profess
 La mesure indemnitaire portant sur la revalorisation de l’IFSE des agents affectés dans les SGAR (hors emplois DATE), prévue en LFI pour un montant de 240 000 €, n’a pas pu être finalisée et est reportée à 2020.
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2019 Moyens mutualisés des administrations déconcentrées JUSTIFICATION AU PREMIER EURO Programme n° 333 189 -->
 
 <!-- tableau id=p189-t136 pages=189 -->
 - **Titre** : ACTION SOCIALE - HORS TITRE 2
@@ -7660,7 +7479,6 @@ Cette activité concerne l'action sociale des directeurs et directeurs-adjoints 
 Le montant exécuté en 2019 pour l'action sociale hors titre 2 s'élève à 2 844 295 € en CP, et porte également les dépenses d’harmonisation des subventions de restauration collective et les dépenses liées au dispositif expérimental concernant la médecine de prévention sur les territoires qui en sont dépourvus.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Moyens mutualisés des administrations déconcentrées Programme n° 333 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p190-t157 pages=190 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -7694,12 +7512,10 @@ Le montant exécuté en 2019 pour l'action sociale hors titre 2 s'élève à 2�
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2019 Moyens mutualisés des administrations déconcentrées JUSTIFICATION AU PREMIER EURO Programme n° 333 191 -->
 
 Le niveau des engagements pluriannuels restant à couvrir par le programme 333 augmente, entre le 31/12/2018 et le 31/12/2019, de 46,5 M€. Cette évolution s'explique principalement par un nombre plus importants, en 2019, d'engagements pluriannuels liés aux marchés, notamment de fluides (+48 M€ en AE).
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Moyens mutualisés des administrations déconcentrées Programme n° 333 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -7743,7 +7559,6 @@ S’inscrivant dans la continuité de l’élargissement du périmètre du progr
 - - 4,8 M€ en AE et CP ont été annulés, sur l‘action 01, suite au décret n°2019-1277 du 3 décembre 2019 portant répartition des crédits ouverts et annulés par la loi n°2019-1270 du 2 décembre 2019 de finances rectificatives pour 2019.
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2019 Moyens mutualisés des administrations déconcentrées JUSTIFICATION AU PREMIER EURO Programme n° 333 193 -->
 
 L'exécution de l'action 01, tous titres confondus, s'élève à 188,6 M€ en AE et à 173,1 M€ en CP. Toutefois, celle-ci comporte certaines erreurs d'imputations budgétaires à hauteur de 0,46 M€ en AE et en CP, et doivent être retraitées. Ce retraitement correspond à des dépenses de l’action 02 imputées, par erreur sur l’action 01.
 
@@ -7771,7 +7586,6 @@ Entre 2018 et 2019, le coût moyen de fonctionnement des services par agent est 
 <!-- /tableau -->
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Moyens mutualisés des administrations déconcentrées Programme n° 333 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### DEPENSES DE FONCTIONNEMENT
 
@@ -7788,7 +7602,6 @@ Les frais liés aux véhicules (20,27 M€) et les dépenses d'assurance automo
 Le poste de dépenses liées aux fournitures de bureaux, équipements et fonctionnement courant est en baisse (-2,34 M€) par rapport à la prévision et correspond à une priorisation faite par les responsables de budget locaux notamment au profit de la bureautique.
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2019 Moyens mutualisés des administrations déconcentrées JUSTIFICATION AU PREMIER EURO Programme n° 333 195 -->
 
 Les dépenses liées à la restauration collective et à la médecine de prévention sont en sous-exécution par rapport aux crédits programmés. Mesure mise en place en 2018 au profit des DDI et DRJSCS, l’harmonisation de la restauration collective en 2019, après une année pleine d’exécution, reste en sous-exécution suite aux retards de facturation et le positionnement géographique des espaces de restauration qui ne facilitent pas la fréquentation régulière des agents.
 
@@ -7811,7 +7624,6 @@ Les crédits d'investissement ouverts en 2019 s'élèvent à 11,56 M€ en AE e
 Certaines dépenses (0,23M€) ont été exécutées en titre 5 pour des raisons comptables  : frais liés aux véhicules, équipements, prestations intellectuelles (licences d'utilisation de logiciels).
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Moyens mutualisés des administrations déconcentrées Programme n° 333 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Les dépenses d'acquisition de véhicules s'élèvent à 8,4 M€ en CP, soit une sous-exécution de 2,58 M€ par rapport à la programmation 2019. Cet écart s’explique par les ajustements opérés par les responsables budgétaires locaux qui privilégient les dépenses obligatoires ou inéluctables. Par ailleurs, l’instruction Premier ministre n°5928/SG du 20 avril 2017 a renforcé les objectifs de rationalisation du parc automobile. La réduction de la taille du parc doit s’appuyer sur de nouvelles mutualisations entre services. Toutefois, les économies de mutualisation générées sont atténuées par l’obligation de verdissement du parc automobile (achats de véhicules électriques ou hybrides au coût plus élevé).
 
@@ -7834,7 +7646,6 @@ Les caractéristiques de la flotte automobile sont les suivantes :
 En 2019, 88 % des véhicules répondent au critère de kilométrage maximum fixé à 120 000 km par la circulaire du Premier ministre du 20 avril 2017. Ce chiffré intègre cependant les 7 % de véhicules pour lesquels le kilométrage n’est pas précisé.
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2019 Moyens mutualisés des administrations déconcentrées JUSTIFICATION AU PREMIER EURO Programme n° 333 197 -->
 
 En outre, courant 2019, les DDI et directions régionales ont passé commande de 655 véhicules.
 
@@ -7879,7 +7690,6 @@ Les dépenses imputées sur le titre 6 dans les différentes catégories corresp
 Ces dépenses doivent s'imputer en titre 6 pour des raisons comptables, exception faites des erreurs d'imputations.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Moyens mutualisés des administrations déconcentrées Programme n° 333 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Action 02
 
@@ -7919,7 +7729,6 @@ En CP, la sur-consommation de 1,0 M€ est principalement issue des postes "char
 NB : Pour une meilleure lecture des informations, les termes génériques « sites » ou « sites immobiliers » sont utilisés dans l'ensemble des données suivantes afin de désigner l'ensemble des baux, conventions d'utilisation, d'occupation et mises à disposition des services.
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2019 Moyens mutualisés des administrations déconcentrées JUSTIFICATION AU PREMIER EURO Programme n° 333 199 -->
 
 <!-- tableau id=p199-t114 pages=199 -->
 |  | Au 31 décembre 2018 › Nombre de sites | Au 31 décembre 2018 › Montant annuel exécuté des loyers (en M€) | Au 31 décembre 2018 › Effectifs (PEA 2018 en ETPT) | Au 31 décembre 2018 › Surfaces SUN (en milliers de m²) | Au 31 décembre 2019 › Nombre de sites | Au 31 décembre 2019 › Montant annuel exécuté des loyers (en M€) | Au 31 décembre 2019 › Effectifs (PEA 2019 en ETPT) | Au 31 décembre 2019 › Surfaces SUN (en milliers de m²) |
@@ -7954,7 +7763,6 @@ Centre-Val-de-Loire : Opération de regroupement de services dans le bâtiment 
 Corse : Relocalisation de la DREAL d'Ajaccio (2A) sur le site dit Paglia Orba. Les services du siège de la DREAL étaient jusqu’à présent logés dans une vingtaine d'appartements vétustes et non-conformes. Un regroupement a été acté sur un immeuble pris à bail en état futur d’achèvement. L’emménagement se fera début 2020, après prise à bail prise à bail en 2019 pour 2,4 M€ d’AE pluriannuels, et financement ultérieurs de frais d’aménagement du bâtiment, et frais accessoires nécessaires;
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Moyens mutualisés des administrations déconcentrées Programme n° 333 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Hauts-de-France : Opération de relocalisation de la DDTM de la Somme dans l'immeuble Equinoxe à Amiens (80). Le service a quitté un site domanial amianté afin d’être relocalisé dans un nouvel immeuble pris à bail en état futur d’achèvement. Avant intégration des lieux, il a été payé en 2019 1,7 M€ d’aménagements à la charge de l’occupant, ainsi que de frais de désamiantage d'archives (relevant de l'action 01), pour un coût pluriannuel de 2,1 M€.
 
@@ -8001,7 +7809,6 @@ Les données communiquées par les services des SGAR sont également utilisées
 <!-- /tableau -->
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2019 Moyens mutualisés des administrations déconcentrées JUSTIFICATION AU PREMIER EURO Programme n° 333 201 -->
 
 Par rapport à 2018, les ratios moyens sont en augmentation de 0,8% en €/agent, et de 12,5  % en €/m². A périmètre constant, hors Martinique, les ratios moyens sont en diminution de - 3,3 % en €/agent, et en augmentation de 8,3 % en €/m².
 
@@ -8037,7 +7844,6 @@ Par grands postes de dépenses, les mouvements de crédits suivants sont interve
 - transferts de crédits de 1,5 M€ en AE et en CP ;
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Moyens mutualisés des administrations déconcentrées Programme n° 333 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 L'exécution par poste de dépenses est retracée dans le tableau suivant.
 
@@ -8066,7 +7872,6 @@ Le programme 354 porte également en 2019 de nouvelles prises à bail, dont les 
 - Bourgogne-Franche-Comté : le bail en état futur d’achèvement (BEFA) du futur site interministériel de Besançon Viotte (25) a été engagé en février 2017 pour 37,9 M€ (part soutenue par le P333). En 2019, une délégation complémentaire de 2,0 M€ en AE a été rendue nécessaire par les avenants ultérieurs au bail (aménagements supplémentaires souhaités par l’Etat), ainsi que l’application de la clause d’actualisation initialement convenue avec le bailleur.
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2019 Moyens mutualisés des administrations déconcentrées JUSTIFICATION AU PREMIER EURO Programme n° 333 203 -->
 
 En crédits de paiement, la sous-exécution des crédits programmés pour 0,86 M€ (soit 1% de la ressource programmée) s’explique par l’optimisation des locaux occupés par les différents services de l’État portés par le programme 333. Cette dynamique résulte du déploiement des schémas directeurs immobiliers régionaux et de la mise en place de la nouvelle gouvernance immobilière portée par la Direction immobilière de l’État. Elle résulte également des actions de renégociation de baux menées localement par la DGFIP.
 
@@ -8101,7 +7906,6 @@ Les dépenses d'investissement s'élèvent à 3,0 M€ en AE et 3,8 M€ en C
 - études et expertises et charges immobilières : 0,1 M€ en AE et 0,2 M€ en CP.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Moyens mutualisés des administrations déconcentrées Programme n° 333 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Certaines dépenses ont fait l'objet d'un retraitement suite à des erreurs des d'imputation de dépenses relevant de l'action 01 sur l'action 02 (0,01 M€ en AE et en CP).
 
@@ -8143,7 +7947,6 @@ Les éléments relatifs à l’action 03 sont traités dans la partie « élém
 Aucune dépense de fonctionnement n'était prévue sur cette action, réservée aux dépenses de titre 2. Ces imputations de dépenses relèvent d'erreurs d'imputation et correspondent à des exécutions de dépenses relevant des actions 01 et 02.
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2019 Moyens mutualisés des administrations déconcentrées JUSTIFICATION AU PREMIER EURO Programme n° 333 205 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 

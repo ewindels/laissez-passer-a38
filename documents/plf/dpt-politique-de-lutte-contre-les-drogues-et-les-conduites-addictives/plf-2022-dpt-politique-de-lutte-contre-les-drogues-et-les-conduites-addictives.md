@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -79,7 +78,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: LA POLITIQUE TRANSVERSALE -->
 
 # Politique de lutte contre les drogues et les conduites addictives
 
@@ -88,7 +86,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## POLITIQUE DE LUTTE CONTRE LES DROGUES ET LES CONDUITES ADDICTIVES
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Politique de lutte contre les drogues et les conduites addictives DPT LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 ## LISTE DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -124,10 +121,8 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2022 Politique de lutte contre les drogues et les conduites addictives LA POLITIQUE TRANSVERSALE DPT 9 -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Politique de lutte contre les drogues et les conduites addictives DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 # PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE
 
@@ -148,7 +143,6 @@ A un an de l’échéance du plan national de mobilisation contre les addictions
 La population a été mieux informée sur les risques liés aux substances psychoactives par le déploiement au cours des cinq dernières années d’opérations de marketing social de grande ampleur sur le tabac (opération Moi(s) sans Tabac, campagne « Bonnes résolutions 2021 », dispositif multicanal Tabac Info Service, campagne Journée Mondiale de lutte contre le tabagisme du 31 mai) et sur l’alcool notamment. Les nouveaux repères de consommation à moindre risque d’alcool, établis par un comité d’experts réunis par Santé publique France et l’Institut national du cancer, ont ainsi été portés à la connaissance des professionnels de santé et du grand public. Le service d’information du Gouvernement
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2022 Politique de lutte contre les drogues et les conduites addictives PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE DPT 11 -->
 
 ## orchestre à compter de 2021 une campagne relative aux risques liés à l’usage de cannabis, composée de plusieurs volets. Des campagnes digitales ont par ailleurs été diffusées sur la MDMA ou sur le protoxyde d’azote.
 
@@ -167,7 +161,6 @@ La réduction des risques, telle que reconnue et encadrée par la loi de 2016, s
 En ce qui concerne les rassemblements festifs, les préfectures mobilisent les acteurs locaux, afin de réduire les consommations à risque de substances psychoactives et les dommages tant sanitaires que sociaux (violences, troubles à l’ordre et à la tranquillité publics) associés. La reprise de la vie festive à l’été 2021 a exigé une vigilance particulière. Le Gouvernement a à cette occasion actualisé et diffusé le guide des rassemblements festifs et favorisé la coordination des acteurs de l’enseignement supérieur à la veille de la rentrée universitaire 2021. Les forces de sécurité intérieure participent à la lutte contre les conduites addictives au quotidien sur les routes et en lien avec les
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Politique de lutte contre les drogues et les conduites addictives DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 ## évènements festifs ponctuels en renforçant et adaptant les dispositifs de contrôle aux flux et festivités spécifiques à chaque territoire.
 
@@ -184,7 +177,6 @@ La stimulation de la recherche et la diffusion des productions scientifiques ont
 L’action internationale s’inscrit dans un contexte mondial en forte mutation - hausse générale de la production, du trafic et de la consommation de drogues à l’échelle mondiale, complexification des marchés et disponibilité croissante de ces substances sur internet - qui pose un défi majeur tant pour la santé que pour les services de contrôle. Dans ce contexte, les autorités françaises continuent à porter l’approche globale et équilibrée de lutte contre les drogues, articulée autour de la défense des droits de l’Homme, dans les instances internationales (notamment la Commission des Stupéfiants des Nations unies, INTERPOL, l’OMS et l’ONUDC) et européennes (notamment EUROPOL,
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2022 Politique de lutte contre les drogues et les conduites addictives PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE DPT 13 -->
 
 FRONTEX et l’OSCE), et à accroître les actions de coopération, à travers notamment le déploiement de missions d’expertise destinées à former les forces de sécurité intérieure de pays partenaires sur tous les aspects de la lutte contre les narcotrafics. La préparation des chantiers sur lesquels des avancées concrètes sont escomptées pendant la Présidence française de l’Union européenne au premier semestre 2022, a également été engagée, particulièrement dans le cadre du Groupe horizontal « Drogue » du Conseil de l’UE.
 
@@ -219,7 +211,6 @@ OBJECTIF DPT-2029 : lutter contre la grande fraude douanière et la criminalité
 OBJECTIF DPT-2037 : Relever les défis de la mondialisation et du développement
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Politique de lutte contre les drogues et les conduites addictives DPT FONDER L’ACTION PUBLIQUE SUR L’OBSERVATION LA RECHERCHE L'ÉVALUATION ET LA FORMATION PLF 2022 -->
 
 # AXE 1 : FONDER L’ACTION PUBLIQUE SUR L’OBSERVATION, LA RECHERCHE, L'ÉVALUATION ET LA FORMATION
 
@@ -260,7 +251,6 @@ Limites et biais connus :
 - Concernant les sous-indicateurs de publications, le WoS est une base de données constituée à partir d’une large sélection de revues scientifiques (environ 21 000 dans le monde). Les revues sont incorporées dans la base à partir de critères tels que l’existence d’un processus de sélection des articles sur la base de rapport par des pairs et le nombre de citations reçues par la revue. Le WoS ne reflète donc pas la totalité de la production des opérateurs de recherche, notamment pour les publications de diffusion locale.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2022 FONDER L’ACTION PUBLIQUE SUR L’OBSERVATION LA RECHERCHE L'ÉVALUATION ET Politique de lutte contre les drogues et les conduites addictives LA FORMATION DPT 15 -->
 
 - Concernant le troisième sous-indicateur, deux ans est un laps de temps très court pour mesurer l’impact scientifique d'une publication. Ce délai permet d’avoir un indicateur pour une année relativement récente, mais ne permet pas de rendre compte de l’impact complet des publications, notamment dans certaines disciplines. Une fenêtre de citation de 3 à 5 ans permettrait de mesurer plus précisément les impacts.
 
@@ -291,7 +281,6 @@ L'enseignement supérieur et la recherche sont enfin également intégrés dans 
 Les modifications induites par le nouveau programme cadre pour la recherche et l’innovation, Horizon Europe (2021-2027), auront des incidences sur la recherche française. Avec une planification stratégique de la recherche et de l’innovation organisée en trois piliers et six clusters thématiques (pilier  2), Horizon Europe a vocation à consolider l’espace européen de la recherche qui est de très loin l’alliance internationale la plus importante de collaboration intergouvernementale pour la recherche et l’innovation.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Politique de lutte contre les drogues et les conduites addictives DPT PRÉVENIR PRENDRE EN CHARGE LES POPULATIONS LES PLUS EXPOSÉES ET RÉDUIRE LES RISQUES PLF 2022 -->
 
 # AXE 2 : PRÉVENIR, PRENDRE EN CHARGE LES POPULATIONS LES PLUS EXPOSÉES ET RÉDUIRE LES RISQUES
 
@@ -336,7 +325,6 @@ LP : lycées professionnels.
 L’évolution des réalisations entre 2018 et 2019, sur l’ensemble de l’année scolaire, et les réalisations calculées pour 2020 sur les six premiers mois de l’année, du fait de la crise sanitaire (RAP 2020), conduisent à maintenir la prévision de 2021 au collège (12,5 ‰), à l’ajuster à la hausse au lycée d’enseignement général et technologique (4,5 ‰) et au lycée professionnel (22 ‰). Les prévisions de 2022, fixées au regard des cibles de 2023, tiennent compte des leviers mobilisables sur la période.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2022 PRÉVENIR PRENDRE EN CHARGE LES POPULATIONS LES PLUS EXPOSÉES ET Politique de lutte contre les drogues et les conduites addictives RÉDUIRE LES RISQUES DPT 17 -->
 
 Le règlement intérieur est présenté et expliqué aux élèves et à leurs parents, qui le signent pour manifester leur engagement à le respecter. La « charte des règles de civilité du collégien » reprend les principaux éléments du règlement intérieur sous une forme simplifiée. Aucun incident résultant de la mise en cause des "valeurs de la République" ou de l’autorité du maître ne doit être laissé sans suite. Un recours accru aux mesures de responsabilisation est préconisé pour renforcer l’apprentissage des droits et des devoirs. Afin d’assurer un traitement rapide, juste et efficace des manquements graves au règlement, deux décrets, entrés en vigueur à la rentrée 2019, permettent de simplifier les procédures et de renforcer les réponses disciplinaires. Le délai de convocation du conseil de discipline est réduit, de 8 à 5 jours, et le délai au cours duquel un sursis peut être révoqué est allongé. Après une exclusion temporaire de l’établissement pour des faits de violence, un élève fait l’objet de mesures d’accompagnement lors de sa réintégration.
 
@@ -370,7 +358,6 @@ Mode de calcul :
 Cet indicateur est établi en rapportant le nombre d’élèves ayant bénéficié d’une visite médicale dans leur 6 eme année, à l’effectif total des élèves dont l’âge se situe entre 5 et 6 ans, d’une part dans les écoles appartenant à un réseau d’éducation prioritaire renforcé (REP+) – premier sous-indicateur -, d’autre part, dans les écoles appartenant à un réseau d’éducation prioritaire (REP) – second sous-indicateur -.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Politique de lutte contre les drogues et les conduites addictives DPT PRÉVENIR PRENDRE EN CHARGE LES POPULATIONS LES PLUS EXPOSÉES ET RÉDUIRE LES RISQUES PLF 2022 -->
 
 L’indicateur est issu d’une enquête spécifique auprès des académies. L’année 2020 correspond à l’année scolaire 2019-2020.
 
@@ -423,7 +410,6 @@ Les 35 services de santé universitaires qui ont répondu à l’enquête ont un
 [^35]: 35 SSU sur les 60 ont répondu à l’enquête.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2022 PRÉVENIR PRENDRE EN CHARGE LES POPULATIONS LES PLUS EXPOSÉES ET Politique de lutte contre les drogues et les conduites addictives RÉDUIRE LES RISQUES DPT 19 -->
 
 Le calcul du nombre total de consultations assurées par les services de santé universitaires prend en compte la globalité de l’activité du service, en réponse aux besoins des étudiants sur différents champs  : la prévention, le soin et l’accompagnement social. Cet indicateur prend ainsi en compte la réalisation de la mission obligatoire du SSU : l’examen de santé prévu par le code de l’éducation, ainsi que les actions de prévention (la conférence de prévention a fixé quatre priorités : la santé mentale, la santé sexuelle, la lutte contre les addictions et la lutte contre l’alcoolisation massive). Il prend en compte le soin et les consultations spécialisées proposées aux étudiants (médecine générale, psychiatrie, gynécologie, nutrition…).
 
@@ -453,7 +439,6 @@ Les SSU ont donc été des acteurs majeurs de la gestion de la crise sanitaire a
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Politique de lutte contre les drogues et les conduites addictives DPT PRÉVENIR PRENDRE EN CHARGE LES POPULATIONS LES PLUS EXPOSÉES ET RÉDUIRE LES RISQUES PLF 2022 -->
 
 Précisions méthodologiques
 
@@ -492,7 +477,6 @@ Les prévisions initiales pour 2021 sont maintenues, en l'absence de valeurs de 
 Les autorités académiques doivent prendre en compte la dimension de la qualité de vie scolaire et du bien-être de l’élève, dans leur pilotage pédagogique et éducatif, et leur dialogue avec les établissements à partir d’indicateurs partagés permettant d’analyser les problématiques propres à chacun d’eux. Le déploiement de la démarche « École promotrice de santé » y contribue. Les professionnels de santé de l'éducation nationale accompagnent et soutiennent les élèves dont la santé psychique a été fragilisée par la crise sanitaire et ses conséquences. L’accompagnement des élèves en situation de handicap, particulièrement suivi par les enseignants référents et les inspecteurs de l’éducation nationale en charge des enseignements adaptés et des élèves en situation de handicap (IEN-ASH), est organisé pour répondre au plus près des besoins de chaque enfant, dans le cadre des pôles inclusifs d'accompagnement localisé (PIAL), en lien avec le service de l’école inclusive mis en place dans chaque direction des services départementaux de l'éducation nationale (DSDEN).
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2022 PRÉVENIR PRENDRE EN CHARGE LES POPULATIONS LES PLUS EXPOSÉES ET Politique de lutte contre les drogues et les conduites addictives RÉDUIRE LES RISQUES DPT 21 -->
 
 Le ministère promeut la démarche globale d’amélioration du climat scolaire dans les écoles et les établissements, et la professionnalisation des personnels qui peuvent agir sur l'environnement des élèves, par des formations inscrites au plan national de formation, par des ressources mises à disposition sur le site Eduscol et celui du réseau  CANOPE. Le guide « Une école bienveillante face aux situations de mal-être des élèves », destiné aux équipes éducatives des collèges et des lycées, vise à faire mieux connaître et repérer les signes de mal-être des élèves, pour savoir réagir et prévenir ces situations.
 
@@ -522,7 +506,6 @@ L’indicateur ne porte que sur les prélèvements recueillis dans le cadre du p
 Les données pour les exercices 2017 et 2018 ont été reconstituées de manière estimative à partir des catégories de sportifs de haut niveau et professionnels, la définition des sportifs de niveau national et internationa l n’ayant été établie qu’en 2019, en application de l’article L. 230-3 dans sa rédaction issue de l’ordonnance n° 2018-1178 du 19 décembre 2018.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Politique de lutte contre les drogues et les conduites addictives DPT PRÉVENIR PRENDRE EN CHARGE LES POPULATIONS LES PLUS EXPOSÉES ET RÉDUIRE LES RISQUES PLF 2022 -->
 
 ## JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -569,7 +552,6 @@ Plus précisément, les établissements ou les unités locales d’enseignement 
 Fréquence : annuelle
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2022 PRÉVENIR PRENDRE EN CHARGE LES POPULATIONS LES PLUS EXPOSÉES ET Politique de lutte contre les drogues et les conduites addictives RÉDUIRE LES RISQUES DPT 23 -->
 
 ## JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -604,7 +586,6 @@ Pour 2020, la réalisation de l’enquête a été faite en 2 étapes en raison 
 Les données sont anonymisées et conservées par Santé publique France.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Politique de lutte contre les drogues et les conduites addictives DPT PRÉVENIR PRENDRE EN CHARGE LES POPULATIONS LES PLUS EXPOSÉES ET RÉDUIRE LES RISQUES PLF 2022 -->
 
 ## JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -629,7 +610,6 @@ Concernant les prévalences du tabagisme quotidien selon le sexe, une baisse de 
 Dans la continuité du PNLT actuel, se finissant en 2022, un travail de réflexions sera effectué de façon à mettre en place un nouveau plan assorti des mesures propres à atteindre les objectifs fixés de passer sous la barre des 20  % 10 ans après le premier plan de réduction du tabagisme et d’atteindre la première génération sans tabac en 2032 (5 % de fumeurs quotidiens chez les 17/18 ans).
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2022 RENFORCER LA SÉCURITÉ LA TRANQUILLITÉ PUBLIQUE ET L’APPLICATION DE LA LOI Politique de lutte contre les drogues et les conduites addictives DPT 25 -->
 
 # AXE 3 : RENFORCER LA SÉCURITÉ, LA TRANQUILLITÉ PUBLIQUE ET L’APPLICATION DE LA LOI
 
@@ -676,7 +656,6 @@ Taux de rappels à la loi par un délégué ou le procureur de la République : 
 La mesure de l’indicateur est annuelle : une mesure provisoire en février n+1 et une mesure définitive en juin n+1.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Politique de lutte contre les drogues et les conduites addictives DPT RENFORCER LA SÉCURITÉ LA TRANQUILLITÉ PUBLIQUE ET L’APPLICATION DE LA LOI PLF 2022 -->
 
 ## JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -711,7 +690,6 @@ Les cibles 2023 affichées prennent donc en compte cette action spécifique et l
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2022 RENFORCER LA SÉCURITÉ LA TRANQUILLITÉ PUBLIQUE ET L’APPLICATION DE LA LOI Politique de lutte contre les drogues et les conduites addictives DPT 27 -->
 
 Précisions méthodologiques
 
@@ -762,7 +740,6 @@ En ce qui concerne le nombre de tués parmi les jeunes conducteurs (moins de 2 a
 Les résultats de l’année 2020 sont très inférieurs à la tendance de ces dernières années compte-tenu des restrictions de déplacements imposées par la crise sanitaire. L’année 2021 comporte également des restrictions de déplacements et n'est donc pas représentative d’une année « normale ». Dès lors, les prévisions pour les résultats 2021 et 2022 sont à comparer à la dernière année précédant la pandémie, l’année 2019.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Politique de lutte contre les drogues et les conduites addictives DPT RENFORCER LA SÉCURITÉ LA TRANQUILLITÉ PUBLIQUE ET L’APPLICATION DE LA LOI PLF 2022 -->
 
 Une vitesse excessive ou inadaptée aux circonstances est présente en 2020 dans 29 % des accidents dont les causes sont multiples. Cette proportion est plus élevée que la moyenne chez les conducteurs de deux-roues motorisés (43 %).
 
@@ -801,7 +778,6 @@ Afin d'améliorer cet indice, la police nationale mène ou soutient des actions 
 La pandémie a eu des conséquences en matière de dépistage de l’alcoolémie, les règles sanitaires empêchant l’utilisation des éthylotests électroniques.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2022 RENFORCER LA SÉCURITÉ LA TRANQUILLITÉ PUBLIQUE ET L’APPLICATION DE LA LOI Politique de lutte contre les drogues et les conduites addictives DPT 29 -->
 
 ## INDICATEUR P176-2197-2197
 
@@ -852,7 +828,6 @@ Sources des données
 Direction générale de la gendarmerie nationale (DGGN)
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Politique de lutte contre les drogues et les conduites addictives DPT RENFORCER LA SÉCURITÉ LA TRANQUILLITÉ PUBLIQUE ET L’APPLICATION DE LA LOI PLF 2022 -->
 
 ## JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -913,7 +888,6 @@ Afin d’améliorer la lutte contre les filières, la gendarmerie nationale :
 - concentre ses efforts dans les secteurs les plus exposés, notamment dans les quartiers de reconquête républicaine (QRR) et les zones de sécurité prioritaires (ZSP) s’agissant des trafics et reventes de produits stupéfiants et en outre-mer s’agissant de l’aide à l’entrée, à la circulation et au séjour irréguliers ;
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2022 RENFORCER LA SÉCURITÉ LA TRANQUILLITÉ PUBLIQUE ET L’APPLICATION DE LA LOI Politique de lutte contre les drogues et les conduites addictives DPT 31 -->
 
 - détecte et démantèle, par le biais de l’office central de lutte contre le travail illégal (OCLTI), les filières des êtres humains aux fins d’exploitation par le travail ;
 
@@ -962,7 +936,6 @@ Les données DROM et COM sont prises en compte.
 Les consolidations effectuées par le SSMSI après la remontée de données, ainsi que la requalification de procédures peuvent entraîner a posteriori des modifications de données des RAP et des PAP.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Politique de lutte contre les drogues et les conduites addictives DPT RENFORCER LA SÉCURITÉ LA TRANQUILLITÉ PUBLIQUE ET L’APPLICATION DE LA LOI PLF 2022 -->
 
 Source des données : SSMSI — Plateforme d’identification des avoirs criminels (PIAC)
 
@@ -995,7 +968,6 @@ Enfin, pour accroître la valeur des avoirs criminels saisis et pour lutter plus
 - poursuivi le développement de partenariats avec des forces de sécurité de pays étrangers.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2022 EXERCER UNE COORDINATION DES ACTIONS NATIONALES ET INTERNATIONALES Politique de lutte contre les drogues et les conduites addictives DPT 33 -->
 
 # AXE 4 : EXERCER UNE COORDINATION DES ACTIONS NATIONALES ET INTERNATIONALES
 
@@ -1032,7 +1004,6 @@ Les prévisions actualisées 2021 correspondent aux estimations de la Commission
 De nombreuses incertitudes pèsent sur les prévisions de décaissement du FED, au regard de la fin des engagements du 11ème FED au 31 décembre 2020 et des modifications d’enveloppes (réorientation de crédits) dans le cadre de la réponse à la crise sanitaire et socio-économique de la covid-19 en 2020 et 2021. Le volume global des versements du FED va progressivement diminuer. Dans ce contexte, il est difficile de déterminer une prévision pour cet indicateur en 2022. Nous proposons ainsi de maintenir les prévisions à un niveau stable, représentant la moyenne des trois dernières années (2019-2020-2021).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Politique de lutte contre les drogues et les conduites addictives DPT EXERCER UNE COORDINATION DES ACTIONS NATIONALES ET INTERNATIONALES PLF 2022 -->
 
 En outre, il convient de rappeler que la programmation du FED fonctionne de manière pluriannuelle : les stratégies pays définies pour la période 2014-2020 se déclinent par des programmes d'actions annuels (PAA), déclinaison opérationnelle des programmes indicatifs nationaux. Les PAA sont un recueil de projets dans un ou plusieurs secteurs de concentration, chaque projet ayant une durée distincte (36-48 mois en moyenne) et son propre calendrier de décaissement. Les versements peuvent de ce fait être irréguliers d’une année sur l’autre sans que des conséquences politiques puissent en être tirées.
 
@@ -1065,7 +1036,6 @@ Parmi les versements réalisés en 2021 à ce stade1, on peut noter la mise en �
 En 2021, la part des versements du FED pour le sujet égalité femmes-hommes devrait s’élever à 19%, en diminution par rapport à la réalisation 2020 et les prévisions 2021. Ces sujets restent majoritairement abordés de manière transversale dans des programmes dédiés à d’autres secteurs.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2022 EXERCER UNE COORDINATION DES ACTIONS NATIONALES ET INTERNATIONALES Politique de lutte contre les drogues et les conduites addictives DPT 35 -->
 
 Parmi les versements réalisés en 20211, on peut noter le soutien à la santé sexuelle et reproductive, le soutien aux organisations des droits des femmes ou encore le planning familial. Les premiers pays bénéficiaires sont le Soudan du Sud, le Burkina Faso, le Cameroun et le Bénin.
 
@@ -1078,7 +1048,6 @@ Parmi les versements réalisés en 2021 à ce stade1, on peut noter le soutien a
 1Source : EU Aid Explorer, 29 juillet 2021.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Politique de lutte contre les drogues et les conduites addictives DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 # PRÉSENTATION DES CRÉDITS PAR PROGRAMME
 
@@ -1113,7 +1082,6 @@ Parmi les versements réalisés en 2021 à ce stade1, on peut noter le soutien a
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2022 Politique de lutte contre les drogues et les conduites addictives PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 37 -->
 
 ## AUTRES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -1126,7 +1094,6 @@ P163 Jeunesse et vie associative
 P172 Recherches scientifiques et technologiques pluridisciplinaires
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Politique de lutte contre les drogues et les conduites addictives DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ## PRÉSENTATION DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -1155,7 +1122,6 @@ Plusieurs services de la direction générale des Affaires politiques et de séc
 La sous-direction a été particulièrement active au cours des derniers mois sur le sujet de la préparation du vote sur les recommandations de l’OMS concernant la classification du cannabis et des substances liées, qui a abouti le 02 décembre 2020 à l’adoption par la Commission des stupéfiants (CDS) des Nations Unies d’une recommandation facilitant la recherche thérapeutique et scientifique sur le cannabis : suivi des intersessions, coordination de la définition de la position nationale, préparation d’un argumentaire pour rallier nos partenaires à cette position. Elle a également assuré la préparation et le suivi de la 64e Commission des Stupéfiants qui s’est tenue du 16 au 21 avril à
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2022 Politique de lutte contre les drogues et les conduites addictives PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 39 -->
 
 Vienne, en lien avec la Représentation permanente française auprès de l’Office des Nations Unies à Vienne. Cette échéance a été centrée sur l’adoption de résolutions concernant les drogues, dans un contexte rendu difficile par le caractère intégralement virtuel des négociations et par l’offensive toujours plus affirmée des pays positionnés uniquement sur une action répressive de lutte contre les trafics, à l’exclusion de toute action de prévention de la consommation et de soin aux usagers, souvent au détriment  du respect des droits de l’Homme. La sous-direction s’est parallèlement attachée à suivre la mise en œuvre du plan national anti-stupéfiants de 2019, dont elle pilote deux actions  : la mesure 34, consistant à renforcer les interactions entre les postes et les services compétents dans les zones géographiques prioritaires en termes de production et de trafic, et la mesure 42, visant le renforcement de l’influence française dans les organisations internationales prioritaires en matière de drogues, telles que l’Agence de l’Union Européenne pour la coopération des services répressifs (EUROPOL), l’Organisation internationale de police criminelle (INTERPOL), l’agence européenne de garde-frontières et de garde-côtes (FRONTEX) et l’Office des Nations Unies contre la Drogue et le Crime (ONUDC). Le deuxième semestre de l’année 2021 sera consacré très largement à la préparation de la Présidence française de l’Union Européenne et à la définition des priorités qui seront portées au sein du Groupe horizontal « Drogue » du Conseil de l’Union Européenne et des différents dialogues entre l’UE et les pays-tiers appelés à être organisés sur cette période.
 
@@ -1170,7 +1136,6 @@ L’action diplomatique française en matière de lutte contre la drogue et les 
 - L’action 1 « Coordination de l’action diplomatique » sur laquelle les dépenses de personnel liées aux diplomates en administration centrale (à l’exclusion des diplomates relevant de la direction de l’Union européenne) œuvrant, à l’initiative directe des autorités politiques, pour la politique de lutte contre les drogues et les toxicomanies sont comptabilisées : il s’agit notamment de deux agents au sein des services précités de la sous-direction de la lutte contre le terrorisme et la criminalité organisée de la direction des Affaires stratégiques, de Sécurité et du Désarmement (ASD/TCO), de la sous-direction des affaires politiques de la direction des Nations Unies, des organisations internationales, des droits de l’homme et de la francophonie (NUOI/P) ainsi que deux agents au sein des représentations permanentes de la France auprès des organisations internationales, et plus particulièrement les représentations permanentes auprès de l’ONU à New York, de l’Office des Nations Unies à Vienne ;
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Politique de lutte contre les drogues et les conduites addictives DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 - l’action 4 « Contributions internationales » sur laquelle sont inscrits les crédits d’intervention des contributions internationales volontaires ciblées sur la politique de lutte contre la drogue ;
 
@@ -1205,7 +1170,6 @@ Deux types d’actions du programme 209 relevant de l’action 2 (Coopération b
 1/ Les projets mis en œuvre par la direction de la coopération de sécurité et de défense (DCSD) dans le cadre de la coopération bilatérale en matière de sécurité intérieure et de sécurité civile, qui s'inscrivent dans le cadre plus général de la lutte contre les grands trafics et la criminalité organisée. Deux de ces projets sont spécifiquement consacrés à la lutte contre les drogues et la toxicomanie : tout d'abord, le projet ALCORCA 2 (appui à la lutte contre la criminalité organisée en région Caraïbes), d'un montant de 600 000€ sur trois ans. L’objectif principal de ce programme est d’améliorer la coopération régionale dans cette zone, dans un but de retour en sécurité intérieure, en particulier pour nos collectivités françaises des Amériques. Sur un mode d’action privilégiant les ateliers régionaux, il vise la République dominicaine, Haïti, la Jamaïque, Cuba, Saint Vincent et les Grenadines, Sainte Lucie, La Dominique et Trinidad et Tobago. En 2019, 135 000 € ont été dépensés sur ce projet, en 2020 seulement 80 000 € en raison de la crise sanitaire qui a mis un coup d’arrêt à nombre d’actions. 160 000€ sont programmés en 2021. En 2022, il n’est pas prévu de suite à ce projet sur le programme 209.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2022 Politique de lutte contre les drogues et les conduites addictives PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 41 -->
 
 Un second projet d'appui à la lutte contre le trafic de stupéfiants est mis en œuvre en Afrique de l'Ouest et bénéficie à 9 pays (Mauritanie, Sénégal, Mali, Guinée, Côte d'Ivoire, Burkina Faso, Niger, Togo, Nigeria). Il est doté de 490 000  € (réserve nationale déduite) sur 3 ans (190 000 € en 2019, 150 000€ en 2020 et 2021). A partir de 2022, une réorientation vers l’arc du Golfe de Guinée devrait intervenir.
 
@@ -1216,7 +1180,6 @@ Un second projet d'appui à la lutte contre le trafic de stupéfiants est mis en
 - Programme CZZ2232 01 W porté par SIDACTION : PERSPECTIVES - Le programme propose une méthodologie d’appuis individualisés « à la carte » à ses associations partenaires sur le continent africain pour développer leurs expertises en matière de structuration associative et de prise en charge des patients. Il est mis en œuvre auprès de 27 associations partenaires dans 15 pays (Bénin, Burkina Faso, Burundi, Cameroun, Côte d’Ivoire, Djibouti, Guinée, Mali, Maroc, Maurice, Niger, République du Congo, République Démocratique du Congo, Tchad, Togo). Il s’agit de développer et capitaliser sur le modèle partenarial de Sidaction, développer l’autonomie des associations pour une plus grande structuration et renforcer l’intégration des associations dans le système de santé national. Le programme envisage aussi de renforcer l’intégration de toutes les personnes dans le système de prise en charge (dont les usagers de drogues, LGBTQI, travailleurs du sexe, prisonniers et partenaires de PVVIH), de diversifier les services communautaires de prise en charge, et de renforcer l’organisation de cette prise en charge dans les associations partenaires. Ce programme a été financé à hauteur de 4 000 000 € sur le programme 209 (soit 49,9% du montant total du programme de 9,5 M€). Sidaction a reçu un 1er versement de 2 024 753 € intervenu le 08/11/2017 ; le 2e versement (solde) de 1 975 247 € est intervenu le 2/02/2019.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Politique de lutte contre les drogues et les conduites addictives DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Dès la clôture de la Convention-Programme Perspectives, Sidaction a bénéficié d’une CPP du même nom. Le montant total accordé par l’AFD à la CPP Sidaction et de 7 245 628 € soit 49,53% du montant total du programme de 14 629 106 €. Sidaction a obtenu un 1er versement de 3 450 000 € en 2020.
 
@@ -1227,7 +1190,6 @@ Dès la clôture de la Convention-Programme Perspectives, Sidaction a bénéfici
 - Programme CZZ2826 01 F C porté par SOLTHIS - Remettre les usagers au centre de la lutte contre le VIH (projet Ruche) - Guinée et Côte d’Ivoire - En Côte d’Ivoire, afin de compléter les dispositifs de dépistage existants, le projet propose la diffusion de l’autotest VIH pour atteindre les populations à risque (Usagers de Drogue, LGBTQI, travailleurs du sexe, prisonniers, migrants et partenaires de PVVIH). A cet effet, le projet renforcera l’environnement pour qu’il soit favorable à l'introduction de l’autotest (capacités des acteurs nationaux), créera la demande nécessaire d'autotests parmi les populations cibles en travaillant en lien avec les acteurs de la société civile et en investissant les canaux d’information adaptés aux pratiques des populations cibles (réseaux sociaux, internet, médias communautaires), et mettra en œuvre des programmes de distribution adaptés aux objectifs d’atteinte des populations clés actuellement exclues des stratégies classiques de dépistage et d’action associatives. Un plan de transition sera élaboré avec le gouvernement et les bailleurs de fonds internationaux afin de permettre la mise à l’échelle de l’autotest VIH. En Guinée, le projet contribuera à favoriser le respect des droits des personnes vivant avec le VIH à une prise en charge de qualité à travers le déploiement d’une méthodologie d’empowerment individuel et collectif des usagers de soin, avec le renforcement des capacités des soignants, incluant les médiateurs psychosociaux, en matière de dynamique de travail collective et de relation soignant-soigné, avec la mise en place de cadres d’échanges participatifs.150 000 personnes issues des populations clefs vont être dépistées, près de 330 personnels soignants ou éducateurs pairs vont être accompagnés, 13 OSC vont voir leurs compétences renforcées, les représentants des autorités sanitaires vont être formés, 100 personnes vivant avec le VIH directement seront impliquées dans l’animation de la démocratie sanitaire et, plus largement, les 580 000 patients vivant avec le VIH en Guinée et en Côte d’Ivoire verront leur accès aux soins amélioré. Ce programme a été financé à hauteur de 900 000 € sur le programme 209 soit 50% du montant total du programme de 1,8 M€. SOLTHIS a obtenu un 1er versement de 429 243 € en 2020. La convention de financement est en cours de signature.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2022 Politique de lutte contre les drogues et les conduites addictives PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 43 -->
 
 L’initiative en faveur des organisations de la société civile (AFD/DPA/OSC) n’a, à ce stade, pas encore arrêté sa programmation sur les projets relatifs aux conduites addictives pouvant être octroyés sur 2021.
 
@@ -1252,7 +1214,6 @@ Ainsi, la part de la contribution française au Fonds mondial sur le cycle 2020-
 Il est à noter qu’en 2020, le Fonds mondial a investi près d’un milliard de dollars contre les effets néfastes de la pandémie de Covid-19 dans la lutte contre le VIH, la tuberculose et le paludisme dans plus de 100 pays.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Politique de lutte contre les drogues et les conduites addictives DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Ces financements se réfèrent à la fois à des projets par pays, mais également à des projets sous régionaux. Des focus spécifiques sont donnés sur i) les thématiques « genre et usage de drogues », ainsi que « prisons et usage de drogues », et ii) le soutien  à ces populations et le développement de la réduction des risques en Afrique et dans les pays en cours de transition hors du Fonds mondial.
 
@@ -1273,7 +1234,6 @@ La situation est encore plus difficile pour les jeunes usagers de drogues et les
 L’Initiative soutient des projets qui visent à réduire au minimum les effets néfastes, sur les plans sanitaire, social et juridique, associés à la consommation de drogues, aux politiques et à la législation en matière de drogues tout en offrant des services complets d’accès aux soins, aux traitements y compris de substitution aux opiacés, à la prévention et aux droits.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2022 Politique de lutte contre les drogues et les conduites addictives PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 45 -->
 
 Dans ce contexte et selon l’approche de réduction des risques, L’Initiative finance des projets de long terme et des structures qui s’attachent à prendre en charge ces populations dans toute leur diversité et spécificité, à favoriser leur reconnaissance et empowerment et à répondre aux défis des nouveaux modes de consommations, telles que les drogues inhalées (crack, héroïne), notamment en Afrique de l’Ouest, ou encore les drogues de synthèse, très utilisées chez les jeunes en Asie du Sud-Est.
 
@@ -1308,7 +1268,6 @@ La MILDECA bénéficie également du produit de la vente après jugement des bie
 [^2]: [2] Contribution indirecte de la France au FM
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Politique de lutte contre les drogues et les conduites addictives DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Les principales activités de la MILDECA sont les suivantes :
 
@@ -1337,7 +1296,6 @@ L’accent est mis sur un renforcement de la prévention des conduites addictive
 Dans la mesure où la protection des jeunes implique aussi la constitution d’un environnement protecteur, limitant l’accès aux produits psychoactifs, le respect de l’interdit de vente de tabac, d’alcool et de jeux d’argent aux mineurs est un point de vigilance particulier. La MILDECA mobilise les forces de l’ordre et les préfectures ainsi que les professionnels de la vente. La charte d’engagement signée en avril 2019 par les représentants de l’ensemble de la grande distribution pour améliorer l’encadrement de la vente d’alcool est en cours de mise en œuvre et un dialogue régulier a été engagé avec la confédération des buralistes. Par ailleurs, la MILDECA lance à l’automne 2021 une expérimentation dans quatre régions, en lien étroit avec les préfectures concernées, pour changer la donne localement en matière de respect de l’interdiction de vente aux mineurs d’alcool, de tabac, de jeux d’argent et de hasard et de protoxyde d’azote.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2022 Politique de lutte contre les drogues et les conduites addictives PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 47 -->
 
 S’agissant du repérage, de l’accompagnement et des prises en charge des consommations ou des addictions, le plan gouvernemental, en lien avec le ministère chargé de la santé, prévoit d’améliorer l’organisation territoriale, la coordination des interventions et la qualité des pratiques, en particulier s’agissant des professionnels de santé de premier recours, du secteur médico-social et des services hospitaliers, ainsi qu’en adaptant ces pratiques aux situations des personnes les plus vulnérables socialement ou du fait de leur handicap.
 
@@ -1362,7 +1320,6 @@ Les priorités définies au niveau national sont relayées au niveau territorial
 Les orientations du plan national de mobilisation contre les addictions 2018-2022 sont déclinées dans le cadre de feuilles de route régionales, définies au printemps 2019, en lien avec les partenaires institutionnels territoriaux (agences régionales de santé, rectorats, procureurs, collectivités locales) et en fonction des spécificités locales. Il s’agit en particulier de prévenir les conduites addictives dès le plus jeune âge, par un renforcement des compétences psycho-sociales des enfants et l’aide à la parentalité ; de favoriser le repérage précoce, l’accompagnement et, le cas échéant, l’orientation des personnes ayant des consommations à risque de substances psychoactives ; de mieux accompagner la vie nocturne festive ; de faire respecter les interdits protecteurs tels que l’interdiction de vente aux mineurs de l’alcool, du tabac et des jeux d’argent ; d’assurer la sécurité au quotidien dans tous les quartiers.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Politique de lutte contre les drogues et les conduites addictives DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Pour faciliter la mise en œuvre de ces politiques locales, sont mis à disposition des préfectures des outils opérationnels, des référentiels, des exemples d’actions efficientes, ainsi que tout type de ressources utiles à une mise en œuvre harmonisée sur l’ensemble du territoire.
 
@@ -1405,7 +1362,6 @@ En 2020, la marine nationale a maintenu son engagement dans le cadre d’opérat
 En 2021, la marine nationale poursuit ses engagements dans les différents théâtres en réalisant en ce début d’année un volume sans précédent de saisies en mer avec en particulier 12 400 kg de cocaïne saisis.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2022 Politique de lutte contre les drogues et les conduites addictives PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 49 -->
 
 Au 1er juin 2021, le bilan est le suivant :
 
@@ -1450,7 +1406,6 @@ Enquête CoBEDef[1] : une enquête sur l’impact du confinement sur le bien-êt
 Enquête DéCAMil-Terre : l’étude Déca Mil-Terre (Déterminants des conduites addictives chez les militaires) a été réalisée par le CESPA. Cofinancée par le ministère des armées, le SSA et la MILDECA, elle avait pour objectif d’étudier les relations entre facteurs psychosociaux et environnementaux (santé mentale, traits de personnalité, environnement social, familial et professionnel) et conduites à risques (usages de substances psychoactives, comportements sexuels à risque, non adhésion aux mesures de prévention chimioprophylaxie antipalustre, lutte antivectorielle). Cette enquête a obtenu l’avis favorable du comité de protection des personnes « Île-de-France 1 » le 16 mai 2017. Le recueil des données s’est terminé en janvier 2019. Cette étude mixte associe des données quantitatives recueillies par questionnaire auprès d’environ 1 000 militaires et des données qualitatives issues d’une trentaine d’entretiens semi-dirigés. Les militaires ont été interrogés en métropole, en Guyane et sur l’opération Barkhane. Le rapport DéCAMil a été finalisé et a été soumis fin 2020 à l’état-major de l’armée de terre en vue de sa transmission au cabinet de la ministre des armées.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Politique de lutte contre les drogues et les conduites addictives DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Enquête DéCAMil-BSPP : un protocole d’étude DéCAMil-BSPP (Déterminants des conduites addictives chez les militaires de la brigade des sapeurs-pompiers de Paris), fruit d’une collaboration entre le CESPA et le bureau santé prévention de la BSPP, a été finalisé mais retardé par la crise Covid-19. Il devrait être prochainement soumis en comité de protection des personnes (CPP).
 
@@ -1485,7 +1440,6 @@ Le dépistage urinaire de la consommation de cannabis, de cocaïne ou d’ecstas
 - pour les décisions d’aptitude tout dépistage positif conduit à la mise en œuvre d’une technique de confirmation par chromatographie en phase gazeuse couplée à la spectrométrie de masse réalisée à l’hôpital d’instruction des armées (HIA) Percy.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2022 Politique de lutte contre les drogues et les conduites addictives PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 51 -->
 
 Des tests de dépistage de stupéfiants ont été fournis par la direction des approvisionnements en produits de santé des armées (DAPSA) : pour 2020, 3 685 boîtes de 25 tests, soit 92 125 tests pour un total de 146 810 € (chiffres 2019 : 104 500 tests pour un total de 166 531 €). La baisse s’explique par la perturbation des recrutements liés à la crise COVID notamment pendant les périodes de confinement.
 
@@ -1529,7 +1483,6 @@ La lutte contre les drogues se caractérise pour la direction des ressources hum
 L’armée de l’air et de l’espace contribue à la lutte contre la drogue par des opérations des forces contre le trafic et par les actions de contrôle, de suivi et de prévention menées par la gendarmerie de l’air (50 K€).
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Politique de lutte contre les drogues et les conduites addictives DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ## Action 05 « Logistique et soutien interarmées »
 
@@ -1564,7 +1517,6 @@ Cette préoccupation, qui pèse sur la cohésion sociale dans les quartiers, a f
 [^2]: [2] Enquête sur la santé et les besoins en prévention des militaires, de leurs familles et des retraités.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2022 Politique de lutte contre les drogues et les conduites addictives PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 53 -->
 
 Il s’agit notamment de réduire les phénomènes de délinquance spécifiques en intensifiant la lutte contre les trafics de stupéfiants, et en s’attaquant résolument à l’économie souterraine dans les quartiers.
 
@@ -1593,7 +1545,6 @@ Il concourt également à la prévention de la délinquance et participe de ce f
 En 2020, en réponse à la situation sanitaire, les Ministres de la ville et de l’Intérieur ont lancé un dispositif spécifique dédié aux QPV, « Quartiers d’été » / « Quartiers d’automne », pour offrir des activités estivales, des animations et permettre une meilleure occupation de l’espace public pendant les vacances d’été et la toussaint. Ce dispositif est mis en œuvre par les préfectures afin de l’adapter au contexte local en collaboration avec les collectivités territoriales et les partenaires locaux. « Quartiers d’été » vise à abonder certains dispositifs, dont le programme VVV, et ainsi renforcer le lien social dans les QPV. Au total, les crédits consacrés au titre de l’année 2020, qui ont bénéficié d’une hausse en LFR, représentent 11,3M€. Le dispositif « Quartiers d’été » a été reconduit pour l’année 2021, suite aux engagements du Premier ministre lors du Comité interministériel des villes (CIV) du 29 janvier 2021 à Grigny.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Politique de lutte contre les drogues et les conduites addictives DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ### La gestion urbaine de proximité (GUP)
 
@@ -1630,7 +1581,6 @@ Le temps consacré par les intervenants (professeurs d'histoire-géographie et d
 À l’école élémentaire, les actions mises en œuvre dans le domaine de la prévention s’inscrivent dans le cadre du socle commun de connaissances, de compétences et de culture. Elles sont intégrées dans les enseignements qui permettent d’aborder, tout au long de la scolarité, et de façon adéquate avec l’âge des élèves : le fonctionnement du corps humain et la santé, les actions bénéfiques ou nocives des comportements sur la santé, le respect des principales règles d’hygiène de vie, l’apprentissage des conséquences individuelles et collectives des choix de chaque individu. C’est notamment dans le cadre de l’enseignement des sciences ou de l’éducation physique et sportive que la prévention des conduites addictives trouve le plus facilement sa place.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2022 Politique de lutte contre les drogues et les conduites addictives PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 55 -->
 
 La prévention s’appuie également sur les enseignements interdisciplinaires et projets pédagogiques et éducatifs qui ont vocation à mobiliser d’autres domaines, tels que la littérature, les arts visuels, l’enseignement moral et civique. Il existe ainsi une grande latitude d’action pour les enseignants quant aux choix des supports pédagogiques (littérature de jeunesse par exemple). Les enseignants sont invités à mettre en œuvre la prévention des conduites addictives, soit de manière transversale, en prenant appui sur des situations quotidiennes de la vie de la classe ou dans le cadre de séquences spécifiquement consacrées à ces questions. Les assistants du service social, les infirmiers, les médecins et les psychologues de l’Éducation nationale sont des interlocuteurs privilégiés des élèves et de leurs familles. Par ailleurs, des programmes particuliers permettant de promouvoir la lutte contre les conduites addictives sont mis en œuvre. À titre d’exemple, Good Behavior Game  – GBG - expérimenté dans l’académie de Nice depuis 2016 ou PRIMAVERA qui est déployé sur les académies de Paris et d’Amiens.
 
@@ -1655,7 +1605,6 @@ Ce programme s’inscrit dans la continuité d’interventions effectuées sur q
 Le temps consacré par les intervenants (professeurs d'histoire-géographie et d'éducation civique, de sciences et vie de la terre et d'éducation physique) aux élèves pour les sensibiliser aux dangers de la drogue et de la toxicomanie est défini par niveau d'études depuis la 6e jusqu'à la 1re. Le temps de formation des enseignants à la prévention des conduites à risques, dans le premier et le second degré, est valorisé également à partir du DPT 2019. Le montant des rémunérations est calculé selon un coût moyen pour chaque catégorie d'emplois (Titre 2). Les crédits du HT2 (P230) correspondent à la prise en compte, d'une part, d'une partie des crédits consacrés aux associations sportives et au comité d'éducation à la santé et à la citoyenneté, et d'autre part, à la rémunération des assistants d'éducation.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Politique de lutte contre les drogues et les conduites addictives DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 À la fin de la scolarité obligatoire, l’élève doit « connaître l’importance d’un comportement responsable vis-à-vis de l’environnement et de la santé et comprendre ses responsabilités individuelle et collective » (décret n° 2015-372 du 31 mars 2015).
 
@@ -1674,7 +1623,6 @@ L’association « l’Arbre des connaissances », avec le soutien scientifiqu
 Enfin, le programme Unplugged déployé à titre expérimental depuis juin 2018 dans les académies des régions Île-de-France, Bourgogne-Franche-Comté et Auvergne-Rhône-Alpes. Implanté dans trois nouvelles académies (Occitanie, Martinique et Nouvelle-Aquitaine) depuis la rentrée scolaire 2019, il concerne les académies des régions de Normandie, Provence-Alpes-Côte-d’Azur, Hauts-de-France, Bretagne et Grand-Est depuis septembre 2020. Fruit d’un partenariat avec la Fédération addictions et l’Institut national du cancer (INCa), ce programme de développement des compétences psychosociales est destiné aux adolescents de 12 à 14 ans, et favorise les aptitudes intra-personnelles des collégiens (confiance en soi, expression de soi, respect des autres). Il invite également à décrypter les attitudes positives et négatives à l’égard des produits, les influences et attentes du groupe, les croyances sur les produits et leurs effets. Il encourage enfin le développement des habiletés interpersonnelles de communication, d’affirmation et de conciliation. Il comprend 12 séances interactives d’une heure (plus deux séances avec les parents), menées en co-animation par un enseignant et un professionnel de la prévention, ayant chacun reçu une formation adaptée. Les enseignants qui co-animeront Unplugged doivent au préalable avoir suivi une formation de deux jours, sur site.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2022 Politique de lutte contre les drogues et les conduites addictives PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 57 -->
 
 <!-- tableau id=p057-t257 pages=57 -->
 - **Titre** : P230 VIE DE L'ÉLÈVE
@@ -1695,7 +1643,6 @@ Le renforcement du lien entre les familles et l’École est un axe prioritaire 
 Dans le programme 230 « Vie de l’élève », l’action 1 « Vie scolaire et éducation à la responsabilité » concerne, au sein des établissements du second degré, des missions éducatives prises en charge par les conseillers principaux d’éducation secondés par les assistants d’éducation. Ils contribuent à la mise en place de l’éducation citoyenne et animent les instances qui permettent aux élèves de prendre une part active à la vie de l’établissement et d’enrichir leur formation de futur citoyen : assemblée générale des délégués d’élèves, conseil de la vie collégienne, conseil des délégués de la vie lycéenne, etc.  Ils participent à l’organisation de la prévention des conduites à risques dans le cadre du projet d’établissement, notamment en repérant les signes de souffrances psychiques ou de mal-être des élèves. Leur action accompagne celle des enseignants avec lesquels ils travaillent. Des acteurs externes au système éducatif concourent aussi à la réalisation des actions de ce programme dans le cadre de partenariats. La complémentarité et la cohérence des actions pédagogiques et éducatives contribuent au bien-être des élèves.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Politique de lutte contre les drogues et les conduites addictives DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Dans le cadre de la stratégie nationale de santé (SNS) 2018-2022, et de son volet opérationnel le plan national de santé publique (PNSP) 2018-2022, les EPLE peuvent signer une convention de partenariat avec la consultation jeunes consommateurs (CJC), référente de proximité. L’objectif est de faciliter l’intervention de la CJC en lien avec les équipes éducatives pour des actions de prévention collective et l’orientation des jeunes en difficulté avec une consommation de substance (tabac, alcool, cannabis, etc.) ou une pratique (jeux vidéo et d’argent).
 
@@ -1726,7 +1673,6 @@ L’action relative à la santé des élèves porte particulièrement sur les po
 L’enseignement technique agricole, piloté par la Direction générale de l’enseignement et de la recherche (DGER) au sein du Ministère de l’agriculture, a accueilli, sur l’année scolaire 2020/2021, un peu plus de 155 000 élèves au titre de la formation initiale scolaire et 42 600 apprentis. Il a aussi dispensé plus de 11,5 millions d'heures-stagiaires de formation continue. Ces enseignements sont assurés par 217 lycées agricoles publics et 589 établissements privés et instituts socio-éducatifs qui couvrent l’ensemble du territoire métropolitain ainsi que les territoires ultramarins.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2022 Politique de lutte contre les drogues et les conduites addictives PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 59 -->
 
 L’enseignement et la formation agricoles font partie intégrante du service public national d’éducation et de formation. Ils constituent également une composante active du service de proximité. L’originalité de l’enseignement technique agricole réside, outre la mission de formation initiale et continue, dans la mise en œuvre de quatre missions supplémentaires, inscrites dans la loi : la contribution à l’insertion scolaire, sociale et professionnelle, la contribution à l’innovation et à l’expérimentation agricole et agroalimentaire, la participation à l’animation et au développement des territoires, la participation aux actions de coopération internationale.
 
@@ -1761,7 +1707,6 @@ La mise en œuvre de la prévention des conduites addictives est facilité :
 - d'outiller ces acteurs en vue de la mise en place de projets en santé dans les établissements agricoles, reposant sur une approche systémique, sur le développement des CPS et en intégrant une dimension évaluative.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Politique de lutte contre les drogues et les conduites addictives DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 <!-- tableau id=p060-t152 pages=60 -->
 - **Titre** : P302 FACILITATION ET SÉCURISATION DES ÉCHANGES
@@ -1813,7 +1758,6 @@ Mode de calcul :
 - le nombre d’organisations criminelles identifiées et entravées par la Direction Nationale du Renseignement et des Enquêtes Douanières (DNRED) sur la base des dossiers répondant aux 4 critères suivants : dossier ayant donné lieu à la notification d'une infraction réprimée par un ou des articles du CDN /CGI prévoyant une peine d'emprisonnement d’au moins quatre ans (articles 414 alinéa 2, 414 alinéa 3, 415, 451 bis, 459 du CDN et article 1810 alinéa 10 du CGI sous couvert du 1811), dossier donnant lieu à des suites judiciaires, pour lequel existe une association structurée, établie dans le temps et comptant plus de deux personnes (cf.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2022 Politique de lutte contre les drogues et les conduites addictives PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 61 -->
 
 décision-cadre 2008/841 du Conseil du 24 octobre 2008) et dossier dont les investigations doivent être formalisées et exploitables en procédure judiciaire.
 
@@ -1849,7 +1793,6 @@ Cet indicateur d’impact a été introduit en 2018 pour la douane judiciaire un
 Le programme 302 concourt à la politique transversale au travers de deux de ses actions, à savoir la « Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude » (action n°1) et la « Préservation de la sécurité et de la sûreté de l’espace national et européen » (action n°3).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Politique de lutte contre les drogues et les conduites addictives DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ## PRESENTATION DU PROGRAMME
 
@@ -1874,7 +1817,6 @@ Dans le cadre de ses missions de surveillance des flux de personnes et de marcha
 - La lutte contre les passeurs de cocaïne en provenance de Guyane est pérennisée dans le cadre de la mesure 20 du plan national : face au phénomène de saturation des services de contrôles des aéroports de Cayenne et d’Orly, une stratégie associant l’ensemble des acteurs est mise en place sous l’égide de la DACG, identifiée comme cheffe de file de cette action. La DGDDI joue un rôle central en matière de ciblage et d’interception des passeurs, dont les techniques connaissent des évolutions, avec une diminution des acheminements in corpore au profit des transports à corps et par bagages, qui permettent d’accroître les quantités introduites à chaque passage (hausse des saisies de plusieurs kilogrammes, voire dizaine de kilogrammes). En 2020, la DGDDI a saisi 1,14 tonne de cocaïne et interpellés 354 personnes (contre 2,2 tonnes et 736 interpellations en 2019) dans les aéroports de Cayenne et d’Orly, une évolution liée à la limitation du trafic aérien entre la Guyane et la métropole en période de COVID 19. Une voie de contournement via le fret express et postal est observée depuis.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2022 Politique de lutte contre les drogues et les conduites addictives PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 63 -->
 
 - Les services douaniers poursuivent leur action de lutte contre le trafic de cannabis, qui demeure la drogue la plus saisie sur le vecteur terrestre. La résine de cannabis consommée en France est essentiellement produite au Maroc, puis acheminée en Espagne par voie maritime. Elle remonte ensuite vers la France par voie routière, prioritairement dans des convois de véhicules (dits « go-fast ») ou dissimulée dans des poids-lourds. La douane intercepte ainsi régulièrement des véhicules routiers transportant du cannabis en provenance d'Espagne.
 
@@ -1895,7 +1837,6 @@ La lutte contre les trafics de tabac transfrontaliers a également été renforc
 Enfin, de nombreuses opérations sont réalisées dans les grands centres urbains à l'encontre des revendeurs illégaux de tout niveau (vente à la sauvette, commerces de type supérettes, bar à chicha, etc.).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Politique de lutte contre les drogues et les conduites addictives DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Dans le cadre de son action de lutte contre les trafics illicites de tabac, la DGDDI fait appel au Service Commun des Laboratoires (SCL), qui a constitué un pôle à compétence nationale sur son site de Marseille, en charge de l’analyse des produits du tabac. Par ailleurs, c’est le SCL qui est en charge de la vérification des éléments authentifiants sur les vignettes de sécurité apposées sur les unités de conditionnement des produits du tabac commercialisés en France (tests de validation des projets de vignette de sécurité proposés par les opérateurs et vérifications demandées par les services de contrôle douaniers).
 
@@ -1910,7 +1851,6 @@ Dans le cadre de sa mission de préservation de la sécurité et de la sûreté 
 La création en 2019 de la Direction nationale garde-côtes des douanes, service à compétence nationale regroupant sous une même autorité l'ensemble des moyens maritimes et aériens de l'administration des douanes, a permis à ce titre de dynamiser l’action et la gestion du dispositif garde-côtes douanier.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2022 Politique de lutte contre les drogues et les conduites addictives PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 65 -->
 
 <!-- tableau id=p065-t172 pages=65 -->
 - **Titre** : P166 JUSTICE JUDICIAIRE
@@ -1969,7 +1909,6 @@ Les chefs de juridiction, dans leurs contributions aux dialogues de gestion annu
 Ce double constat explique la difficulté à faire diminuer de façon significative le nombre et la part des rappels à la loi dans les mesures alternatives et, ce-faisant, dans les affaires poursuivables.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Politique de lutte contre les drogues et les conduites addictives DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Hormis les années particulières, comme en 2016 où la hausse conjoncturelle des affaires poursuivables a été absorbée par un recours accru aux mesures alternatives et aux classements pour inopportunité, la consolidation nationale de la réponse pénale fait apparaître une répartition désormais assez régulière de cette dernière.
 
@@ -1998,7 +1937,6 @@ L’action 2 « conduite de la politique pénale et jugement des affaires pénal
 S’agissant de la lutte contre les consommations à risque d’alcool, la dépêche DACG du 1er  février 2012 relative aux mesures de lutte contre la consommation d’alcool chez les mineurs pointe une triple interdiction : interdiction de vente d’alcool aux mineurs, interdiction de recevoir des mineurs sur les lieux de vente d’alcool et interdiction de la pratique des « open bars ». Elle rappelle que la réponse pénale doit être systématique, rapide et adaptée dans une logique aussi bien pédagogique que répressive. Les parquets sont ainsi invités à requérir les peines complémentaires d'interdiction à titre temporaire d'exercer les droits attachés à une licence de débit de boissons à consommer sur place ou à emporter pour une durée d'un an au plus. Par ailleurs, la loi n° 2019-222 de programmation 2018-2022 et de réforme pour la justice du 23 mars 2019 étend la procédure de l’amende forfaitaire délictuelle (AFD) notamment aux délits de vente d’alcool dans un débit de boissons temporaire et de vente d’alcool à des mineurs. L’objectif est de renforcer les taux de poursuites dans ces domaines et de créer les conditions du respect effectif de la législation en vigueur. Cette procédure vise en outre à permettre une application plus rapide et systématique des pénalités financières aux vendeurs.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2022 Politique de lutte contre les drogues et les conduites addictives PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 67 -->
 
 A l’entrée en vigueur effective de l’AFD en ce domaine, sera envisagée la diffusion d’une circulaire de politique pénale plus générale sur les principaux délits applicables en matière de vente d’alcool (interdiction de vente et d’offre d’alcool aux mineurs, ou de tout objet incitant directement les mineurs à la consommation d’alcool ; provocation d’un mineur à la consommation excessive ; réglementation de la vente en certains lieux (foires, distributeurs automatiques, point de vente de carburant) ; réglementation sur les débits de boissons ; réglementation sur la publicité sur l’alcool).
 
@@ -2021,7 +1959,6 @@ La DACG a réuni, le 28 janvier 2020, les procureurs de la République des sites
 En matière de tabagisme, la DACG participe à la mise en œuvre du plan national de lutte contre le tabac 2018-2022, dont le dernier comité de coordination a eu lieu le 22 juin 2021. Il comporte une mesure visant, en co-pilotage avec la MILDECA, à sensibiliser les parquets généraux pour favoriser une politique pénale adaptée concernant la vente de tabac aux mineurs. La DACG est également associée aux travaux du groupe opérationnel anti-fraude sur le trafic de tabac, créé en 2020 et co-piloté par la direction générale des douanes (DGDDI) et la mission interministérielle de coordination anti-fraude (MICAF).
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Politique de lutte contre les drogues et les conduites addictives DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Enfin il convient de noter en la matière la transposition, par l’ordonnance n° 2016-623 du 19 mai 2016 de la directive n° 2014/40/UE sur la fabrication, la présentation et la vente des produits du tabac et des produits connexes qui s’inscrit dans le cadre du programme national de réduction du tabagisme 2014-2019. Elle prévoit que les fabricants et les importateurs de ces produits ont des obligations de déclaration et des interdictions de mise sur le marché lorsque certains ingrédients sont présents dans leurs produits. Elle précise les avertissements sanitaires apposés sur les unités de conditionnement et les emballages extérieurs des différents produits du tabac. La présentation du produit est ainsi strictement réglementée, interdisant par exemple tout élément promouvant le produit. Le non-respect de ces dispositions est sanctionné de peines d’amende délictuelles.
 
@@ -2040,7 +1977,6 @@ Par ailleurs, afin de favoriser les échanges d’expériences et l’actualisat
 L’émergence sur le marché français de « coffee-shops » commercialisant des produits dérivés du cannabis comprenant du cannabidiol a, en outre, justifié la diffusion par la DACG d’une dépêche en date du 23 juillet 2018 ayant pour objet de rappeler l’interdiction de tout commerce de dérivés de cannabis et d’inviter les parquets à assurer la poursuite et la répression des infractions susceptibles d’être retenues avec une particulière fermeté en ce qu’elles sont de nature à porter atteinte à la santé et à causer un trouble important à l’ordre public.  Par décision en date du 19 novembre 2020, dit « Kanavape », la CJUE a estimé que notre règlementation n’était pas conforme au principe de libre circulation des marchandises, et a imposé de réécrire l’arrêté du 22 août 1990. La DACG a alors diffusé une dépêche, le 27 novembre 2020, en informant les parquets, et prescrivant de ne plus envisager de poursuites pour infraction à la législation sur les stupéfiants en cas de violation constatée de l’arrêté du 22 aout 1990 dans le cadre de la commercialisation de CBD. Une réflexion interministérielle s’est engagée depuis, sous le pilotage de la MILDECA, et a abouti à l’élaboration d’un projet interministériel de réécriture de l’arrêté de 1990, notifié à la Commission européenne le 20 juillet 2021. La notification enclenche un délai de statu quo de trois mois, qui est étendu jusqu’à six mois en cas d’avis circonstancié de la Commission ou d’un autre État membre. L’arrêté définitif devrait donc être publié prochainement. La DACG a participé activement, en lien avec la MILDECA, à l’élaboration du plan national de mobilisation contre les addictions, qui définit les orientations stratégiques de l’action gouvernementale jusqu’en 2022. Ce plan ambitieux qui consacre nombre de ses mesures et actions au traitement de l’usage et du trafic de stupéfiants a été adopté par le Gouvernement en décembre 2018.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2022 Politique de lutte contre les drogues et les conduites addictives PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 69 -->
 
 Une circulaire de politique pénale, relative à l’ouverture des premières salles de consommation à moindre risque (SCMR), espace de réduction des risques par usage supervisé, a été diffusée le 13 juillet 2016. La DACG a participé activement au suivi du déploiement de ces dispositifs innovants, mis en place à ce stade à Paris et Strasbourg, afin de sécuriser les propositions d’évolution de ces structures. Une structure d’hébergement a d’ailleurs été récemment adossée à la SCMR de Strasbourg, aux fins d’accueil et d’accompagnement à la réinsertion de certains usagers de la salle. L’expérimentation des SCMR s’étant avérée positive, leur pérennisation est actée et plusieurs projets d’ouverture de structure sont en cours sur tout le territoire national.
 
@@ -2070,7 +2006,6 @@ L’organisation judiciaire
 L’ensemble des juridictions répressives participe à la lutte contre les trafics de stupéfiants, notamment les juridictions inter-régionales spécialisées (JIRS) créées par la loi n°2004-204 du 9 mars 2004 d’adaptation de la justice aux évolutions de la criminalité. Cette loi, qui a renforcé en profondeur le dispositif français de lutte contre les organisations criminelles, a institué à leur profit tant une compétence territoriale étendue qu’une compétence matérielle spécifique, leur permettant de répondre efficacement aux évolutions de la délinquance de grande complexité notamment en matière de trafic de produits stupéfiants. Composées de magistrats spécialisés et habilités, les JIRS ont pour mission de connaître des affaires relevant de la criminalité organisée et de la grande délinquance économique et financière, nécessitant des pouvoirs d’investigation renforcés. La pertinence du modèle des JIRS n’est plus à démontrer, ces dernières ayant été saisies depuis le 1er octobre 2004 de 5333 dossiers en matière de criminalité organisée, tout en orientant résolument leurs actions vers la coopération internationale.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Politique de lutte contre les drogues et les conduites addictives DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Dix ans après la création des JIRS, la circulaire du 30 septembre 2014 relative à la consolidation de l’action des JIRS a apporté des réponses concrètes à la lutte contre la criminalité organisée. En matière de trafic de stupéfiants, une meilleure complémentarité entre les JIRS et les juridictions locales est ainsi favorisée dans le cadre notamment de l’articulation des réponses judiciaires du parquet local et de la JIRS concernée.
 
@@ -2091,7 +2026,6 @@ La DACG participe activement au plan national de lutte contre les trafics de stu
 Les 20 et 21 novembre 2017, la délégation aux affaires européennes et internationales (DAEI) et la DACG ont co-organisé, avec le soutien financier de la MILDECA, un séminaire de coopération consacré à la lutte contre les trafics de stupéfiants réunissant à Cayenne les autorités judiciaires de la France, du Brésil, du Guyana et du Suriname. L’objectif prioritaire poursuivi par ce séminaire résidait dans le renforcement et le développement des contacts opérationnels existants entre la France et les autorités judiciaires des trois pays participants, frontaliers pour deux d’entre eux et majoritairement concernés par le trafic de cocaïne par « mules ».
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2022 Politique de lutte contre les drogues et les conduites addictives PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 71 -->
 
 A ce titre, la DACG a participé à un groupe de travail interministériel, mis en place par la MILDECA, consacré au phénomène des « mules » en provenance de Guyane. Cette problématique du trafic de cocaïne par transport in corpore ou par valise fait l’objet de plusieurs mesures dans le plan national de mobilisation contre les addictions 2018-2022. L’objectif de ce groupe de travail était de promouvoir une lutte efficace contre le trafic de cocaïne en Guyane et de proposer des pistes d’action innovante à mettre en œuvre. Ces travaux ont abouti à la mise en œuvre depuis 2019 d’un plan d’action renforcée destiné à accentuer les contrôles des passeurs de drogue en Guyane ainsi qu’à l’aéroport d’Orly. La DACG assure, en lien avec les parquets de Cayenne et Créteil ainsi que la DGPN, la DGGN et la DGDDI, le suivi de la mise en œuvre de ce plan afin d’envisager la mise en place de nouveaux outils de lutte contre ce phénomène. Il est possible de citer les travaux de réflexion pour recourir à une procédure judiciaire simplifiée permettant de faire face à l’afflux de passeurs de cocaïne à l’aéroport de Cayenne Salué par l’ensemble des professionnels impliqués, ce plan a été reconduit sans interruption depuis lors et constitue la mesure 20 du plan national.
 
@@ -2112,7 +2046,6 @@ Concernant le volet patrimonial de l’action contre les trafics de stupéfiants
 - créé l’Agence de Gestion et de Recouvrement des Avoirs Saisis et Confisqués (AGRASC) dont les missions sont de faciliter la gestion et la valorisation des biens saisis, de fournir une assistance juridique et technique aux juridictions, et de veiller à l’abondement du fonds de concours MILDECA avec les recettes provenant de la confiscation des biens des personnes reconnues coupables d’infractions à la législation sur les stupéfiants.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Politique de lutte contre les drogues et les conduites addictives DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Il ressort du rapport annuel d’activité de l’AGRASC pour l’année 2020 que, s’agissant des versements effectués à la suite de confiscations définitives, 17,8 millions d’euros ont été versés à la MILDECA, contre 22.9 millions au titre de l’année 2019 et 12.6 millions en 2018.
 
@@ -2142,7 +2075,6 @@ En 2020, moins de 30 000 personnes ont été condamnées pour trafic de stupéf
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2022 Politique de lutte contre les drogues et les conduites addictives PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 73 -->
 
 <!-- tableau id=p073-t172 pages=73 -->
 - **Titre** : P107 ADMINISTRATION PÉNITENTIAIRE
@@ -2173,7 +2105,6 @@ La prise en charge et la continuité des soins délivrés aux usagers de drogues
 Toutefois, la prévalence des addictions, particulièrement importante dans la population carcérale, conduit l’administration pénitentiaire à mettre en œuvre depuis de nombreuses années, en lien avec la mission interministérielle contre les drogues et les conduites addictives (MILDECA) et le ministère des Solidarités et de la Santé, des actions de prévention et de lutte contre les drogues et les toxicomanies. À ce titre, l’administration pénitentiaire a participé à la rédaction du plan gouvernemental de lutte contre les addictions 2018-2022 qui contient 13 mesures visant à diminuer les risques pour les personnes placées sous-main de justice.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Politique de lutte contre les drogues et les conduites addictives DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 De plus, certaines actions de la feuille de route santé des PPSMJ 2019-2022 participent à la politique de lutte contre les drogues et la toxicomanie :
 
@@ -2206,7 +2137,6 @@ Enfin, l’administration pénitentiaire met l'accent sur la thématique de la l
 Ainsi, à l’occasion de la formation initiale, l’École nationale d'administration pénitentiaire (ENAP) intègre des formations ayant pour objectif la prise en charge des usagers de drogues et la lutte contre les conduites addictives (connaissance des produits et législation).
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2022 Politique de lutte contre les drogues et les conduites addictives PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 75 -->
 
 Les séances de formation initiale relatives à la thématique de produits stupéfiants et conduites addictives sont les suivantes :
 
@@ -2263,7 +2193,6 @@ Les crédits provenant du fonds de concours de la MILDECA inscrits sur le P129 e
 A titre d’information, dans le cadre de l’appel à projets lancé dans le cadre du fonds de concours « drogues » de la MILDECA en 2021, la DAP a obtenu 889 640€ pour la mise en œuvre de 33 projets.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Politique de lutte contre les drogues et les conduites addictives DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Par ailleurs, les dépenses de fonctionnement et de personnel liées aux actions d’éducation à la santé, à l’action des services pénitentiaires d’insertion et de probation et aux formations à destination des personnels pénitentiaires qui sont strictement dédiées à la thématique de la lutte contre les addictions ne peuvent être isolées de manière fiable au sein de l’ensemble des dépenses liées aux actions de réinsertion d’une part et de formation des personnels d’autre part. Les dépenses d’intervention sont pour leur part résiduelle, l’administration pénitentiaire ayant quasi exclusivement recours à des intervenants internes ou bénévoles sur ces thématiques.
 
@@ -2296,7 +2225,6 @@ La DPJJ dispose, au 1er juin 2021, de 1215 établissements et services[3]:
 - 989 habilités et contrôlés par le ministère de la justice (dont 238 financés exclusivement par l’État), relevant du secteur associatif (SAH).
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2022 Politique de lutte contre les drogues et les conduites addictives PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 77 -->
 
 La DPJJ pilote la politique publique transversale « justice des mineurs » et, dans un cadre interministériel, veille à ce que les politiques publiques à destination des jeunes prennent en compte les besoins du public qui lui est confié.
 
@@ -2335,7 +2263,6 @@ Par ailleurs, la DPJJ bénéficie de soutiens forts:
 - la direction générale de la santé (DGS), avec laquelle la DPJJ a signé le 25 avril 2017 une convention cadre de partenariat en santé publique, qualifiant la démarche PJJ promotrice de santé de « mobilisation exemplaire à soutenir » et inscrivant l’engagement des agences régionales de santé (ARS) dans la promotion de la santé des adolescents et des jeunes pris en charge par la PJJ. L’accès aux soins et la prévention des conduites addictives en constituent des objectifs prioritaires.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Politique de lutte contre les drogues et les conduites addictives DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ## Les actions inscrites dans le plan de mobilisation contre les addictions 2018-2022 :
 
@@ -2356,7 +2283,6 @@ Le plan de mobilisation contre les addictions 2018-2022 : 6 axes, 19 priorités 
 Le bilan de santé systématiquement proposé au mineur dès son accueil, permet un repérage plus approfondi de ses besoins en santé et suscite une démarche d’accompagnement du jeune consommateur en lien avec les partenaires du soin et de la prévention.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2022 Politique de lutte contre les drogues et les conduites addictives PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 79 -->
 
 En matière de partenariat et afin d’accompagner les services déconcentrés, dans la suite de l’évaluation de l’ensemble des collaborations impliquant les services de la PJJ et les consultations jeunes consommateurs (CJC), la DPJJ poursuit le rapprochement avec les acteurs nationaux de la prévention et du soin en matière d’addictions.
 
@@ -2389,7 +2315,6 @@ Enfin, dans le cadre d’une action de prévention du suicide des jeunes sous pr
 [^7]: [7] Les études portant sur les interventions les plus pertinentes pour prévenir les addictions chez les jeunes de 10 à 18 ans, s’accordent à dire qu’il faut viser le développement des compétences psychosociales des jeunes, par des interventions actives, impliquant l’environnement (parents, pairs, milieu scolaire…). [Revue Santé Publique 2013/N°1 suppl. S1].
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Politique de lutte contre les drogues et les conduites addictives DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 <!-- tableau id=p080-t152 pages=80 -->
 - **Titre** : P123 CONDITIONS DE VIE OUTRE-MER
@@ -2432,7 +2357,6 @@ Dans un souci d'apporter de la cohérence aux multiples plans stratégiques en r
 Les assises des outre-mer auxquelles ont participé plus de 26 000 citoyens de Guadeloupe, de Guyane, de Martinique, de la Réunion, de Mayotte, de Nouvelle-Calédonie, de Polynésie française, de Saint-Barthélemy, de Saint-Martin, de Saint-Pierre-et-Miquelon, des Terres australes et antarctiques Françaises et des îles de Wallis-et-Futuna se sont conclues par la remise au Président de la République, le 28 juin 2018, du livre bleu des outre-mer. Y sont fixées les priorités du quinquennat pour les outre-mer regroupées en plusieurs dizaines de mesures et outils autour de quatre thèmes :
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2022 Politique de lutte contre les drogues et les conduites addictives PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 81 -->
 
 - l'amélioration du cadre de vie (sécurité, niveau de vie, accès aux services publics) ;
 
@@ -2469,7 +2393,6 @@ Dans le cadre de la loi de financement de la sécurité sociale 2019, l’articl
 Le fonds de lutte contre les addictions a permis de financer en 2019 des actions à la fois nationales et régionales pour un budget total de 120 millions d’euros. Le bilan des actions mises en œuvre montre qu’une attention particulière a été portée au développement d’actions concernant et impliquant les départements d’outre-mer. Les objectifs prioritaires tels que l’élargissement du champ d’actions aux autres substances psychoactives, notamment l’alcool et le cannabis ou le fait de marquer une attention particulière envers le public jeune correspondent aux priorités définies par le ministère des outre-mer.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Politique de lutte contre les drogues et les conduites addictives DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ## P150 FORMATIONS SUPÉRIEURES ET RECHERCHE UNIVERSITAIRE
 
@@ -2506,7 +2429,6 @@ Le diplôme de formation approfondie en sciences odontologiques dédie un module
 L’addictologie est également abordée au cours du deuxième et dernier cycle des études de maïeutique (diplôme d’État de sage-femme) à travers l’acquisition de compétences et de connaissances pour s’engager dans la promotion et la prévention de la santé des femmes, des nouveau-nés et des familles.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2022 Politique de lutte contre les drogues et les conduites addictives PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 83 -->
 
 Enfin la formation à l’addictologie est présente dans la formation de base des pharmaciens, dont l’un des objectifs est de connaître les différents mécanismes d’actions des médicaments et des autres produits de santé ainsi que leurs risques de toxicité.
 
@@ -2531,7 +2453,6 @@ Ainsi, l’étudiant en hépato-gastro-entérologie, à l’issue de la phase so
 La formation en psychiatrie doit aussi fournir à l’étudiant des repères pratiques et thérapeutiques en addictologie lors de la phase socle. En phase d’approfondissement, un stage peut être effectué dans un service en addictologie et si ce dernier n’a pas été accompli lors de cette phase, il doit être effectué en phase de consolidation. Dans les deux options proposées pour ce DES (psychiatrie de l’enfant et de l’adolescent et psychiatrie de la personne âgée), un semestre de stage peut être effectué dans un service en addictologie.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Politique de lutte contre les drogues et les conduites addictives DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Dans la spécialité médecine interne et immunologie clinique, une compétence spécifique en phase d’approfondissement s’attache au diagnostic et à la prise en charge d’une conduite addictive.
 
@@ -2562,7 +2483,6 @@ Cet enseignement remplace les diplômes d’université d’alcoologie et étude
 L’objectif de cet enseignement, d’une durée d’un an, est d’apporter aux participants un ensemble de connaissances, de méthodes et de savoir-faire leur permettant de contribuer efficacement aux actions de santé vis-à-vis des différentes addictions (alcool, tabac, produits illicites, médicaments, addictions comportementales), tant sur le plan collectif (prévention, éducation pour la santé, dépistage) que sur le plan individuel (accompagnement social, prise en charge des patients, mise en œuvre de moyens thérapeutiques).
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2022 Politique de lutte contre les drogues et les conduites addictives PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 85 -->
 
 ## V – Les formations en addictologie enregistrées à l’Agence nationale du Développement professionnel continu (ANDPC)
 
@@ -2611,7 +2531,6 @@ Le décret n° 2020-1667 du 22 décembre 2020 élargit le périmètre du service
 Un MOOC « conduites addictives » est accessible depuis ce printemps 2021, développé par l’Université Paris-Saclay. Il s’agit d’un module de e-learning, composé de 14 capsules vidéos, et destiné en priorité aux étudiants en santé dans le cadre du service sanitaire.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Politique de lutte contre les drogues et les conduites addictives DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ## P231 VIE ÉTUDIANTE
 
@@ -2638,7 +2557,6 @@ Le suivi de la protection de la santé des étudiants est assuré par les servic
 La santé est un enjeu clé de l'amélioration des conditions de vie des étudiants. La conférence de prévention étudiante, issue de la loi 2018-166 du 8 mars 2018 concernant l’orientation et la réussite des étudiants, contribue à la définition de la stratégie de protection de la santé des étudiants. Les services de santé universitaires mènent des actions de prévention en lien avec les axes prioritaires définis en conférence de prévention étudiante, à savoir la lutte contre les addictions, la prévention de l'alcoolisation massive et des risques festifs, la santé sexuelle et la santé mentale. Pour mener à bien ces missions, les services ont élargi leurs compétences grâce à des agréments ou des conventions qui leur ont permis de constituer des partenariats avec des consultations spécialisées sur le champ des addictions.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2022 Politique de lutte contre les drogues et les conduites addictives PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 87 -->
 
 Le rôle et les missions des services de santé universitaires ont été élargis par les dispositions du décret n°2019-112 du 18 février 2019 relatif aux services universitaires et interuniversitaires de médecine préventive et de promotion de la santé. Répondant aux priorités en matière de préservation de la santé, les services de santé universitaires effectuent des prescriptions en matière de maîtrise de la fécondité (contraception), de dépistage et de traitement des maladies sexuellement transmissibles. La prescription de traitements de substitution nicotinique, de radiographies du thorax, la prescription et la réalisation des vaccinations, contribuent à l’accès à la santé et à l’inclusion sociale. Afin de faciliter l’accès aux soins et le remboursement des actes, les services de santé universitaires peuvent être choisis comme médecin traitant.
 
@@ -2659,7 +2577,6 @@ En matière de prévention, la collaboration entre la Mission Interministériell
 Des actions liées à la lutte contre les conduites addictives sont financées par les subventions annuelles versées aux deux mutuelles étudiantes, l’Union Nationale des Mutuelles Étudiantes Régionales (emeVia) et la mutuelle des étudiants (LMDE), dans le cadre de convention pluriannuelle d’objectifs (CPO) et à l’association « Avenir santé ». Celle-ci mène des actions en milieu festif en s’appuyant notamment sur la formation des associations étudiantes et la médiation de pair à pair.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Politique de lutte contre les drogues et les conduites addictives DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Ainsi, un programme d’action de sensibilisation des jeunes sur les risques liés aux conduites addictives (alcool, tabac drogues) est mené par emeVia. A ce titre, emeVia a prévu des interventions auprès des jeunes (stands d’information, interventions dans les établissements), des sensibilisations individuelles par le biais d’étudiants relais préalablement formés ou la distribution de supports de sensibilisation. La LMDE développe des actions de prévention et d’éducation à la santé des jeunes. Elle intervient auprès des lycéens et des étudiants par l’organisation de forums, ateliers et conférences et la diffusion de supports de sensibilisation.
 
@@ -2682,7 +2599,6 @@ Le programme 142 "Enseignement supérieur et recherche agricoles", piloté par l
 L’enseignement supérieur long agronomique, vétérinaire et de paysage est constitué d’un réseau de 17 établissements composé de 11 établissements publics et 6 établissements privés sous contrat avec l’État. Ils assurent la formation de plus de 17 000 étudiants dont 16 000 en cursus de référence (ingénieurs, vétérinaires, paysagistes) appelés à exercer dans les domaines agronomique, forestier, agro-industriel, agroalimentaire, de l’environnement, de l’aménagement rural, de la santé animale et du paysage. Les écoles forment également des cadres supérieurs techniques du ministère de l’agriculture et de l'alimentation ainsi que les professeurs de l’enseignement technique agricole public.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2022 Politique de lutte contre les drogues et les conduites addictives PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 89 -->
 
 CONTRIBUTION DU PROGRAMME A LA POLITIQUE TRANSVERSALE ET JUSTIFICATION DES CRÉDITS
 
@@ -2713,7 +2629,6 @@ Action 11 : L’action 11 du programme 204 permet notamment de suivre les crédi
 Action 14 : Cette action regroupe les crédits alloués par la direction générale de la santé à la prévention des maladies chroniques et à la qualité de vie des malades.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Politique de lutte contre les drogues et les conduites addictives DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 PRÉSENTATION DU PROGRAMME
 
@@ -2738,7 +2653,6 @@ En 2018, l’alcool demeure la substance psychoactive la plus largement expérim
 Des actions de prévention et d’information sont menées avec Santé Publique France, les associations nationales et locales de prévention à destination des personnes les plus vulnérables et en particulier des jeunes, afin de limiter les risques liés à la consommation d’alcool et d’accompagner les personnes ayant des troubles de leur consommation d’alcool et leur entourage. Des repères de consommation à moindre risque ont été publiés en 2017 et on fait l’objet d’une campagne de communication grand public et auprès des professionnels de santé en 2019 et en 2020 : « pour votre santé, c’est maximum 2 verres par jour et pas tous les jours ». En outre, des échanges de bonnes pratiques sont menés au niveau de l’Union Européenne, à la fois au sein du Committee on National Alcohol Policy and Action et de l’action conjointe Reducing Alcohol Related Harm.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2022 Politique de lutte contre les drogues et les conduites addictives PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 91 -->
 
 Le plan national de santé publique « Priorité Prévention », adopté en mars 2018, prévoit de proposer systématiquement un accompagnement spécialisé aux jeunes lors de leurs passages aux urgences pour cause d’alcoolisation excessive. S’agissant de l’interdiction de vente d’alcool aux mineurs, les acteurs de la société civile pourront mettre en place des dispositifs d’observation et d’évaluation visant à identifier le niveau de respect de l’interdiction.
 
@@ -2757,7 +2671,6 @@ En complémentarité des crédits d’État, le FLCA a notamment financé l'ampl
 Le tabac, avec plus de 200 morts par jour, est la première cause de la mortalité évitable et la première cause de cancer. Pour faire face à ce fléau, une politique ambitieuse et cohérente a été mise en place depuis de nombreuses années, notamment avec le Plan national de réduction du Tabac (PNRT) 2014-2018, suivi du Plan national de lutte contre le tabac (PNLT) 2018-2022. Cette politique a porté ses fruits avec des chiffres sur l’usage de tabac par la population française, publiés chaque année par Santé publique France, qui mettaient en exergue la continuité remarquée depuis plusieurs années de la baisse du nombre de fumeurs en France. En 2019, un peu moins d’un quart (24%) des 18-75 ans fumaient quotidiennement. Il s’agit d’une diminution nette de 4.5 points depuis 2014.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Politique de lutte contre les drogues et les conduites addictives DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 En 2020, selon le dernier baromètre de Santé publique France, le pourcentage de la prévalence quotidienne a certes augmenté (25.5% Vs 24% en 2019) mais cette augmentation est numérique et non statistiquement significative. Il apparaît que ce chiffre montre actuellement une stabilisation de la prévalence entre 2019 et 2020, notamment dans un contexte d’enquête perturbée compte tenu de la crise sanitaire. Ce résultat est cohérent avec la moins forte baisse des livraisons de tabac aux buralistes qui a diminué de 1.3% en 2020 alors qu’elle avait baissé de 6.6% en 2019 et de 9.9 % en 2018. Il faudra toutefois attendre les résultats de l’année 2021 afin de percevoir réellement l’impact de la crise sanitaire sur les habitudes de consommation tabagiques.
 
@@ -2780,7 +2693,6 @@ A la suite d’un appel à candidature en 2020 visant à mettre en place au sein
 Il est aussi prévu d’intensifier, grâce au FLCA, les actions pour mieux prévenir et repérer la consommation du tabac pendant la grossesse et pour protéger les jeunes enfants, en soutenant et renforçant par exemple l’engagement des conseils départementaux dans le champ de la prévention des conduites addictives par le financement de projets portés par les services départementaux de Protection Maternelle et Infantile (PMI) et les services de l’Aide Sociale à l’Enfance (ASE).
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2022 Politique de lutte contre les drogues et les conduites addictives PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 93 -->
 
 La lutte contre l’entrée dans le tabagisme doit passer par des concepts innovants et adaptés aux jeunes et à leur communication.
 
@@ -2807,7 +2719,6 @@ Avec l’appui du fonds de lutte contre les addictions, environ 500 établisseme
 Grâce au FLCA et en lien avec un axe prioritaire du PNLT 2018-2022, la mise en place d’une stratégie intégrée de soutien à la recherche prenant en compte l’ensemble des champs de recherche (fondamentale, clinique, populationnelle, sciences humaines et sociales, etc.) se poursuit depuis 2018 avec des appels à projets de recherche, un programme de recherche pour jeunes chercheurs, un appel à candidatures pour des subventions doctorales (9 subventions doctorales ont d’ores et déjà été attribuées) et la mise en place de dispositifs d’animation de la recherche.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Politique de lutte contre les drogues et les conduites addictives DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Toujours dans l’objectif d’une « génération sans tabac » d’ici 2032, le PNLT poursuit l’engagement de débanaliser le tabac et de le rendre moins attractif. Ce processus s’accompagne notamment d’une stratégie d’implication de tous les acteurs de la société et de la mobilisation des collectivités territoriales visant à :
 
@@ -2838,7 +2749,6 @@ Environ 180 000 personnes bénéficient d’un traitement de substitution aux o
 Les données sur l’impact de la crise sanitaire sur les usages de substances illicites sont encore parcellaires et à prendre avec précaution mais elles ont montré une rapide adaptation de l’offre. L’enquête Cannabis Online menée par l’OFDT en 2020 a ainsi renseigné sur l’impact du premier confinement sur les usages de cannabis, dans le sens d’une intensification des consommations pour les usagers déjà ancrés dans des consommations hebdomadaires ou quotidiennes, alors que les usagers occasionnels ont plutôt diminué voire suspendu leur consommation.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2022 Politique de lutte contre les drogues et les conduites addictives PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 95 -->
 
 La Global Drug Survey est une enquête menée en ligne en population générale chaque année dans une quinzaine de pays dont la France. Un volet spécial Covid-19 a été mené pour explorer de manière rétrospective l’impact du confinement et des premières semaines de déconfinement sur les consommations de substances psychoactives. 6 000 répondants français (29 ans âge moyen, 69% avec emploi) évoquent pour le cannabis une hausse modérée à importante de consommation pour 35%, une diminution marquée des usages de cocaïne (pour 40% environ) et d’ecstasy (baisse modérée à forte : plus de 40%) en lien avec l’absence d’occasions sociales festives, et à l’inverse une augmentation des usages de psychotropes.
 
@@ -2861,7 +2771,6 @@ En janvier 2020, un recueil des outils validés de RDRD, élaboré en collaborat
 La palette des outils de RDRD proposés aux usagers s’est enrichie avec la mise à disposition de formes de naloxone prête à l’emploi, médicament antidote destiné au traitement des intoxications aiguës par surdose d’opiacés. L’intérêt de ces nouvelles formes est de pouvoir être utilisées par toute personne témoin d’une surdose et de gagner du temps dans l’attente des secours. Les ARS ont été destinataires d’instructions afin de favoriser la formation des professionnels et la mise à disposition de kits de naloxone par les professionnels intervenant auprès d’usagers à risque, sortant d’une hospitalisation, des urgences, suivis en structures d’addictologie (CSAPA, CAARUD), ou en unités sanitaires (prévention des surdoses à la sortie de prison). Entre 2016 et 2020 près de 25  000 kits de naloxone ont été délivrés à des personnes à risque, essentiellement par les CSAPA, CAARUD et le secteur hospitalier (88%) et plus rarement les pharmacies d’officine (12%). L’amélioration de l’accès à cette antidote doit se poursuivre. Une feuille de route 2019-2022 pour prévenir et agir face aux surdoses d’opioïdes a été développée par le ministère de la santé avec l’enjeu de garantir l’accessibilité des médicaments opioïdes à toute personne qui en a besoin, tout en sécurisant au mieux leur utilisation. Elle repose sur un ensemble d’actions mobilisant et coordonnant notamment les acteurs de l’addictologie et de la prise en charge de la douleur. La diffusion de la naloxone aux usagers à risque est aussi un des objectifs majeurs de la feuille de route. Fin avril 2020, dans le contexte de crise sanitaire Covid susceptible d’augmenter les pratiques à risques, le ministère des solidarités et de la santé a lancé une campagne en faveur de la diffusion des kits de naloxone avec des recommandations accompagnées d’une fiche mémo à destination des professionnels et d’une autre à l’intention des usagers.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Politique de lutte contre les drogues et les conduites addictives DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Par ailleurs, prenant en compte les résultats d’études et expérimentations soutenues par les pouvoirs publics, la DGS mène plusieurs chantiers en lien avec les acteurs du secteur pour structurer et déployer des modalités nouvelles d’intervention dans le champ de la RDRD  : déploiement au niveau national de l’analyse de drogues comme outil de RdRD, soutien aux programmes d’envoi à distance de matériels de RdRD, interventions adaptées pour les usagers de drogues en contexte sexuel (« Chemsex »).
 
@@ -2882,7 +2791,6 @@ De même, l’appel à projets « mobilisation de la société civile 2020 » 
 Par ailleurs en 2020, la Fédération Nationale d’Éducation et de promotion de la Santé (FNES) en partenariat avec la Direction de la Protection judiciaire de la jeunesse a été retenue pour réaliser un état des lieux des programmes et actions développés par les directions interrégionales (DIR) et les directions territoriales (DT) de la PJJ afin de capitaliser sur les expériences probantes ou prometteuses, puis construire une stratégie et un cadre opérationnel d’intervention prenant en compte les spécificités de la PJJ.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2022 Politique de lutte contre les drogues et les conduites addictives PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 97 -->
 
 Le réseau de 540 consultations spécialisées, dites consultations « jeunes consommateurs » (CJC), principalement adossées aux CSAPA et financées par l’assurance maladie, permet d’informer et d’orienter les jeunes consommateurs de drogues licites et illicites ainsi que leurs parents ou leurs proches. Des crédits sont délégués depuis 2016 pour renforcer les CJC et en juin 2019 des orientations communes DGS-DGESCO ont été diffusées aux agences régionales de santé et aux établissements secondaires afin d’organiser le renforcement systématique de partenariats entre les Consultations jeunes consommateurs et les collèges et lycées. Les CJC accueillent environ 35 000 jeunes chaque année. Plusieurs projets d’études concernant les CJC sont en cours, dont trois financés par le FCLA, dont les résultats devraient permettre d’identifier des leviers et modèles d’organisation à même de favoriser un fonctionnement optimisé du dispositif.
 
@@ -2911,7 +2819,6 @@ L’harmonisation du dispositif s’est accompagnée d’une diversification des
 L’ex-GIP gère également un répertoire d’addictologie recensant 2 966 structures (soins ambulatoires, soins hospitaliers, prévention, RDR, soins résidentiels après sevrage).
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Politique de lutte contre les drogues et les conduites addictives DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ## Crédits de l’assurance maladie consacrés à la lutte contre la drogue et les conduites addictives
 
@@ -2952,7 +2859,6 @@ Les différents dispositifs de soins résidentiels sont destinés à des publics
 On dénombre actuellement 385 CSAPA et 11 communautés thérapeutiques.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2022 Politique de lutte contre les drogues et les conduites addictives PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 99 -->
 
 ### 2. Les CJC
 
@@ -3005,7 +2911,6 @@ Enfin d’autres crédits ont été provisionnés pour :
 - L’amélioration de l'accès et du parcours de soins en addictologie des publics atteints d'addictions, dans le cadre du Ségur de la santé.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Politique de lutte contre les drogues et les conduites addictives DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ### 5. Gestion de la crise Covid
 
@@ -3034,7 +2939,6 @@ La circulaire N°DHOS/02/2008/299 du 26 septembre 2008 relative à la filière h
 - Le niveau 3 correspondant au niveau d’expertise régionale assurant la recherche en plus du niveau 2.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2022 Politique de lutte contre les drogues et les conduites addictives PRÉSENTATION DES CRÉDITS PAR PROGRAMME 101 DPT -->
 
 Les 333 ELSA recensées en 2018 sont constitutives de ces 3 niveaux. Les données issues de PIRAMIG font état de la répartition suivante :
 
@@ -3081,7 +2985,6 @@ Le plan d’actions du FLCA en 2019 a permis de traduire en actions les priorit�
 Dans cette perspective, l’ensemble des acteurs concernés (associations, professionnels de santé, établissements sociaux ou médico-sociaux, établissements sanitaires, établissements scolaires, collectivités, organismes d’assurance maladie, etc.) a pu être mobilisé sur des typologies d’actions et d’interventions variées dans l’objectif de les porter au plus près des populations et de leurs besoins.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Politique de lutte contre les drogues et les conduites addictives DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 <!-- tableau id=p102-t246 pages=102 -->
 - **Titre** : P304 INCLUSION SOCIALE ET PROTECTION DES PERSONNES
@@ -3120,7 +3023,6 @@ Le projet de l’association Convergence a ainsi été retenu en tant dispositif
 [^5]: [5] Enquête Fédération Addiction 5 mai 2020.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2022 Politique de lutte contre les drogues et les conduites addictives PRÉSENTATION DES CRÉDITS PAR PROGRAMME 103 DPT -->
 
 ## Crédits contribuant à la politique transversale (mode de calcul et d’évaluation adoptés pour rendre compte de la contribution du programme à la politique transversale)
 
@@ -3151,7 +3053,6 @@ La politique de prévention du dopage, dont le pilotage et la coordination relè
 Ces actions sont notamment conduites en mobilisant des compétences médicales, à travers l’implication des médecins conseillers régionaux des directions régionales académiques à la jeunesse à l’engagement et au sport ainsi que le réseau des antennes médicales de prévention du dopage (AMPD), dont le dispositif a été rénové en 2017. Le dispositif de consultation médicale pour les sportifs ayant fait l'objet d'une sanction (amélioration du suivi) est renforcé. Les AMPD mettent en place un dispositif de consultations spécialisées, proposent un suivi médical aux sportifs, mettent en œuvre des actions de prévention du dopage et contribuent à la construction d'actions de prévention. Des activités spécifiques relatives à la prévention du dopage au bénéfice de l'ensemble des antennes peuvent leur être confiées comme la veille scientifique. Les antennes sont implantées au sein d'un établissement de santé, et sont positionnées pour certaines dans un service d’addictologie, compte tenu des approches similaires possibles entre conduites dopantes et conduites addictives mais également des produits en cause. Des études ont été réalisées, pour comprendre, par exemple, les liens, les risques et les actions possibles entre dopage et consommation de produits psychoactifs.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Politique de lutte contre les drogues et les conduites addictives DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ## P163 JEUNESSE ET VIE ASSOCIATIVE
 
@@ -3184,7 +3085,6 @@ Des actions spécifiques sont en outre organisées dans le cadre notamment d’e
 Un guide de la médiation « rassemblements festifs organisés par les jeunes » a été réalisé en lien avec le ministère de l’intérieur, le ministère de la justice, la mission interministérielle de lutte contre les drogues et les conduites addictives, le ministère des solidarités et de la santé, le ministère de la Culture, l’association des maires de France et l’association « Freeform » association de ressource et de soutien aux organisateurs de rassemblements festifs. Ce guide a pour objet de rappeler les éléments de base en termes de réglementation et de prévention des risques à tous les acteurs qui interviennent dans la gestion de ce type de rassemblement organisé par les jeunes. Cela participe d’une démarche visant à substituer à une logique d’interdiction, une logique plus pertinente de réduction des risques par la responsabilisation de l’ensemble des acteurs. Enfin, la DJEPVA finance des actions en faveur de la réduction des risques en milieu festif : convention pluriannuelle d’objectif avec l’association « Freeform ».
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2022 Politique de lutte contre les drogues et les conduites addictives PRÉSENTATION DES CRÉDITS PAR PROGRAMME 105 DPT -->
 
 Le Service national universel (SNU) est par ailleurs l’occasion de sensibiliser les jeunes appelés à leur propre santé et d’échanger sur les comportements à risque qui peuvent la compromettre (consommation d’alcool, de tabac ou de drogue, manque d’exercice physique ou mauvaise alimentation, rapports sexuels non protégés).
 
@@ -3227,7 +3127,6 @@ La police nationale a pour mission d’assurer la sécurité des personnes et de
 Son action s’inscrit dans le cadre du plan national de mobilisation contre les addictions 2018-2022, dont la mise en œuvre est confiée à la mission interministérielle de lutte contre les drogues et les conduites addictives (MILDECA).
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Politique de lutte contre les drogues et les conduites addictives DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Trois actions participent directement à cette politique transversale :
 
@@ -3274,7 +3173,6 @@ Le maintien du commerce par voie maritime, malgré certaines perturbations, a b�
 Le trafic de drogues par le biais du vecteur aérien commercial (mules), qui ne concerne généralement pas les mêmes filières et les mêmes volumes que ceux relevant de la voie maritime, a quant à lui fortement régressé, malgré quelques exceptions et une reprise progressive observée au cours du second semestre.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2022 Politique de lutte contre les drogues et les conduites addictives PRÉSENTATION DES CRÉDITS PAR PROGRAMME 107 DPT -->
 
 16 513 faits d’usage/revente ont été constatés par les services de police (soit 73,7 % des faits constatés).
 
@@ -3319,7 +3217,6 @@ Le montant des avoirs criminels s'élève pour la police nationale à 14 837 256
 La loi n°2019-222 du 23 mars 2019 a étendu la possibilité de recourir à la procédure de l’amende forfaitaire en matière d’usage de stupéfiants. Après un déploiement progressif, à compter du 16 juin 2020 sur les ressorts des tribunaux judiciaires de Rennes, Reims, Créteil, Lille et Marseille, la forfaitisation de la sanction pour usage de stupéfiant a été généralisée, au 1er septembre 2020, à l’ensemble du territoire national. Ce dispositif sanctionne l’usage de stupéfiants d’une amende forfaitaire de 200€ - minorée à 150 € et majorée à 450 €.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Politique de lutte contre les drogues et les conduites addictives DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Dans le cadre de la mesure n°5 du plan national, une action renforcée est menée contre les points de deal emblématiques identifiés qui font l’objet d’une cartographie régulièrement mise à jour par les CROSS. Des opérations spécifiques appelées « point break » sont mises en œuvre pour les démanteler. Entre le 1er septembre 2020 et le 18 juin 2021, 57 390 AFD ont été dressées par les services de police (soit 75 % des verbalisations). La DCSP recense 486 points de deal dans 37 quartiers de reconquête républicaine et un total de 2 761 points de deal.
 
@@ -3334,7 +3231,6 @@ La structure centrale de l’OFAST est aujourd’hui forte de 158 effectifs int�
 Les 2 150 notes rédigées sont à l’origine de l’ouverture de 85 procédures douanières et 440 procédures judiciaires à l’occasion desquelles 892 personnes ont été placées en garde à vue dont 415 ont été écrouées, 169 réseaux et 160 points de deal ont été démantelés. Le résultat des saisies est le suivant (source : DCPJ) :
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2022 Politique de lutte contre les drogues et les conduites addictives PRÉSENTATION DES CRÉDITS PAR PROGRAMME 109 DPT -->
 
 Au cours du 1er trimestre 2021, 3 456 informations ont été reçues par l’ensemble des CROSS et 1 527 ont fait l’objet d’une note de renseignement (34 procédures douanières, dont 12 issues du portail de signalement et 380 procédures judiciaires dont 50 issues du portail de signalement), 557 personnes ont été placées en garde à vue dont 232 ont été écrouées, 83 réseaux et 47 points de deal ont été démantelés. Le résultat des saisies est le suivant :
 
@@ -3357,7 +3253,6 @@ Pour mener à bien ses actions, la sécurité publique peut s’appuyer :
 - sur les unités de voie publique, dont certaines sont particulièrement orientées vers la répression de cette catégorie d’infractions : des unités spécialisées qui effectuent des missions de sécurisation, des patrouilles anti-criminalité ou des contrôles inopinés sur réquisition de l’autorité judiciaire (brigades anti-criminalité, brigades spécialisées de terrain, compagnies de sécurisation et d’intervention, unités cynotechniques et 95 « chiens-stupéfiants ».
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Politique de lutte contre les drogues et les conduites addictives DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 En 2020, la DCSP a constaté 90 250 infractions à la législation sur les stupéfiants (-14,75 % par rapport à l’année précédente) et 67 615 faits sur les six premiers mois 2021 (soit + 71,78 par rapport à la même période de l’année 2020).
 
@@ -3380,7 +3275,6 @@ Cette stratégie s’inscrit dans le cadre du nouveau plan national lancé en ju
 Les mesures spécifiques de restriction mises en œuvre dans le cadre de l’état d’urgence sanitaire ont perturbé les modes opératoires des trafiquants de produits stupéfiants, sans toutefois mettre un terme à leurs activités. En effet, même s’ils ont été confrontés à des difficultés logistiques, les trafiquants ont fait évoluer leurs modes opératoires face à une demande qui, après avoir fléchi dans un premier temps, s’est rapidement rétablie à un niveau quasi normal. La disponibilité de l’offre a connu des tensions visibles, bien que variables selon le type de stupéfiant et le mode de vente. La désorganisation des réseaux a engendré des évolutions du « marché » des stupéfiants : prix en hausse, accélération du développement des livraisons et du deal par téléphone portable, diminution de la demande liée aux établissements festifs.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2022 Politique de lutte contre les drogues et les conduites addictives PRÉSENTATION DES CRÉDITS PAR PROGRAMME 111 DPT -->
 
 Les tendances observées sont les suivantes :
 
@@ -3409,7 +3303,6 @@ En 2021, 145 actions de formation sont prévues en matière de lutte antidrogue,
 A Mayotte, les saisies de drogue sont effectuées lors de l’interception des embarcations dites « kwassas-kwassas » en provenance des Comores et Madagascar, dans le cadre de la lutte contre l’immigration clandestine. Des fouilles minutieuses sont effectuées sur les personnes interpellées ainsi que sur les bagages pour empêcher tout trafic de drogue.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Politique de lutte contre les drogues et les conduites addictives DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 S’agissant du phénomène des passeurs de produits stupéfiants en provenance de Guyane, un plan spécifique a été mis en œuvre par la direction départementale de la police aux frontières, en concertation avec le préfet de Guyane. En amont du passage des aubettes et des portiques, les agents de la police aux frontières en poste à l’aéroport Félix Eboué procèdent à un repérage des passeurs potentiels, qu’ils soumettent à un contrôle d’identité. Ils bénéficient à cette fin du ciblage effectué par les services de la douane. Dans un second temps, l’office central pour la répression de l’immigration irrégulière et de l’emploi d’étrangers sans titre (OCRIEST) et les brigades mobiles de recherche (BMR) participent à l’identification des organisations polycriminelles qui recourent à des immigrés clandestins en qualité de « mules » pour transporter les produits stupéfiants, à fond de bagage ou in corpore, ou, encore, pour travailler dans des entrepôts de culture de cannabis à échelle industrielle. Enfin, la DPAF Orly a mis en place un dispositif spécifique de surveillance des sorties des zones de livraisons bagages à l'arrivée des vols en provenance de Cayenne. Ces dispositifs visent notamment à prévenir les enlèvements de passagers identifiés par les trafiquants de stupéfiants comme étant susceptibles d’être des "mules". Les contrôles d'identité opérés dans le cadre de ces dispositifs donnent lieu à des découvertes de produits stupéfiants et à des interpellations. La DPAF Orly apporte également une attention particulière aux personnes non admises à l'arrivée des vols de Guyane et  susceptibles de transporter des produits stupéfiants in corpore. Ces personnes font l'objet d'examens médicaux visant à s'assurer de la compatibilité du maintien en zone d'attente. Les examens pratiqués amènent régulièrement à la découverte d'ovules de cocaïne.
 
@@ -3426,7 +3319,6 @@ En 2021, un financement de 450 000 € issu du fonds de concours drogues de la M
 Le SNPS est direction d'application du fichier STUPS©, alimenté par les cinq LPS (Lille, Lyon, Marseille, Paris et Toulouse) et par l'IRCGN. Ce fichier est un outil du quotidien pour les laboratoires et permet d'alimenter en données et tendances divers acteurs, principalement l’OFAST et l’OFDT. Son objectif est de bénéficier d’une base de données des produits saisis, de leur composition, de leur aspect et de leur emballage, afin d’établir des rapprochements entre lots de fabrication et entre affaires judiciaires. Le fichier STUPS© comptabilise un total de 50 546 fiches, dont 5 474 ont été enregistrées en 2020 (- 13 % / par rapport à 2019). Une refonte complète de l’application en 2020 a permis de lui apporter des fonctionnalités nouvelles, telle que le suivi des nouvelles substances psychoactives (NSP). Le développement se poursuit en 2021 avec la fusion de STUPS © et d’OTARIES, outil automatisé qui permet d’effectuer les rapprochements entre échantillons grâce aux résultats du profilage.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2022 Politique de lutte contre les drogues et les conduites addictives PRÉSENTATION DES CRÉDITS PAR PROGRAMME 113 DPT -->
 
 Enfin, la collaboration avec l’OFAST en matière de lutte contre les stupéfiants va s’intensifier au cours des prochaines années, comme en témoigne plusieurs décisions prises le 3 juin 2021:
 
@@ -3463,7 +3355,6 @@ En 2020, seul un stage PFAD a été réalisé avec 14 stagiaires (les stages PFA
 Au premier semestre 2021, deux stages PFAD ont été animés pour 25 stagiaires dont 6 gendarmes. Pour le deuxième semestre 2021, deux autres stages PFAD sont programmés.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Politique de lutte contre les drogues et les conduites addictives DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Les PFAD assurent les formations initiales des gardiens de la paix (GPX), des policiers adjoints (PA) et des cadets de la République. Ainsi 2 836 élèves GPX, 2 237 élèves PA et 320 cadets (hors PP), ayant terminé leur scolarité en 2020, ont bénéficié de formations en écoles de police sur les thématiques de dépistage en sécurité routière et de l’intervention en matière de stupéfiants.
 
@@ -3510,7 +3401,6 @@ Elle y contribue à travers l’axe stratégique « appliquer la loi et lutter 
 204 formateurs relais anti-drogue (FRAD), à jour de leur recyclage, répartis sur l’ensemble du territoire, ont assuré des interventions sur les risques et les dangers de la consommation de produits stupéfiants, au profit d’un large public. En 2020, 85 994 élèves du primaire et du secondaire ou étudiants ont été sensibilisés, ainsi que 4 235 membres du corps enseignant. Si les interventions des FRAD touchent majoritairement le périmètre de l’Éducation Nationale (3 614 interventions), elles concernent également d'autres secteurs très variés : entreprises, fonction publique, élus, forces armées, administration pénitentiaire (1 046 interventions). Près de 12 000 personnes ont ainsi été sensibilisées en dehors de la sphère scolaire par l’action des FRAD. Au-delà de l’engagement spécifique des spécialistes, les actions menées par des gendarmes en milieu scolaire en 2020 ont permis également de sensibiliser localement 37 829 élèves et étudiants et près de 3 618 parents et enseignants aux risques liés aux conduites addictives. Ces chiffres connaissent un fléchissement notable par rapport à ceux de l’année précédente et témoignent de l’impact de la crise sanitaire. Ces actions témoignent de l’engagement de l’ensemble de la chaîne de prévention de la Gendarmerie Nationale qui, au-delà des spécialistes que sont les FRAD, a su mobiliser les 2300 Correspondants Territoriaux de Prévention (CTP) et les personnels des 79 Maisons de Protection des Familles (MPF) qui ont pris le relais des anciennes Brigades de Prévention de la Délinquance Juvénile (BPDJ). Ces nouvelles « Maisons » ciblent, de plus, un public dépassant largement le cadre des mineurs et s’appuie sur une démarche partenariale permettant de croiser les expertises et démultiplier les actions de sensibilisation.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2022 Politique de lutte contre les drogues et les conduites addictives PRÉSENTATION DES CRÉDITS PAR PROGRAMME 115 DPT -->
 
 360 enquêteurs «atteintes à l’environnement et à la santé publique» ont assuré un rôle similaire pour prévenir les addictions aux médicaments ou produits dopants dans différents milieux, professionnels (transporteurs, industries,...) et étudiants. 190 équipes cynophiles spécialisées dans la recherche de produits stupéfiants participent, outre les contrôles et opérations judiciaires spécifiques, à des actions de prévention.
 
@@ -3531,7 +3421,6 @@ La systématisation de l’approche patrimoniale dans l’enquête judiciaire pe
 En matière de santé publique, les dossiers judiciaires traités par les forces de police ont confirmé la concentration des investigations sur des modes opératoires, des connexions transnationales, des flux financiers et des structures propres à la délinquance organisée. Outre des profits substantiels (le trafic de médicaments rapporterait de 10 à 20 fois plus que le trafic d'héroïne, selon Interpol), ces trafics génèrent une hausse significative des addictologies, d’importantes fraudes aux prestations sociales, un fort impact sur les finances publiques et une atteinte à l’image de la France devenue pays source des produits trafiqués. De surcroît, l’impact sur la santé de produits tels que les stéroïdes anabolisants demeure sous-estimé. En outre, il se révèle également préjudiciable pour notre système de sécurité sociale en augmentant les besoins de prise en charge.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Politique de lutte contre les drogues et les conduites addictives DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Pour répondre au développement rapide de ce type de criminalité, la gendarmerie nationale, et plus particulièrement l’office central de lutte contre les atteintes à l’environnement et à la santé publique (OCLAESP), s'est engagé dans la lutte contre le dopage sportif de masse et d'élite, mais également contre les trafics de médicaments détournés de leur usage à des fins psychotropes ou festives.
 
@@ -3554,7 +3443,6 @@ Plusieurs enquêtes d’ampleur conduites au cours de l’année 2020-2021 illus
 S'appuyant sur les conclusions des investigations réalisées en matière de trafic de médicaments détournés de leur usage et des menaces sur la santé publique, EUROPOL a intégré une action opérationnelle baptisée SHIELD. Voulue, conçue et dirigée par l'OCLAESP à l’origine, appuyé par les douanes finlandaises l’opération a désormais une dimension véritablement européenne. En 2019, neuf autres pays, dont trois États-Tiers d’Europe de l’Est, la DEA américaine, ainsi qu’Eurojust et l’OLAF ont rejoint le consortium. Pour l’ensemble des pays participants, cette coopération a permis l’interpellation de 166 individus, le démantèlement de 12 groupes criminels, la conduite de 32 enquêtes. Le montant cumulé des saisis s’élève à 1 425 743 € pour l’année 2019, et 35 629 292 unités de médicament. L’opération est toujours en cours pour l’année 2020 mais elle a pris une dimension particulière avec la crise sanitaire.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2022 Politique de lutte contre les drogues et les conduites addictives PRÉSENTATION DES CRÉDITS PAR PROGRAMME 117 DPT -->
 
 En effet les pays leaders de l’opération (France, Finlande, Grèce et Italie) ont choisi de cibler les infractions en lien avec la Covid-19, permettant de lutter plus efficacement contre la multiplication des escroqueries en ligne et la vente de médicaments hors des circuits légaux.
 
@@ -3593,7 +3481,6 @@ Mode de calcul des ETPT : préciser l'évaluation des effectifs et des dépenses
 Mode de calcul des dépenses Hors Titre 2 : indiquer le périmètre des dépenses (fonctionnement, investissement, et intervention) concourant à la politique transversale
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Politique de lutte contre les drogues et les conduites addictives DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Le programme 207 « Sécurité et éducation routières » retrace l'action et les moyens mis en œuvre par le ministère de l’intérieur en matière de sécurité routière (communication nationale, éducation routière, actions locales et observation de l’insécurité routière) en complément des actions menées principalement par les programmes 152 « gendarmerie nationale », 176 « police nationale » et 751 « structures et dispositifs de sécurité routière ». La finalité de ce programme est de lutter contre l’insécurité routière et de réduire ainsi le nombre de personnes tuées ou blessées sur les routes de France.
 
@@ -3628,7 +3515,6 @@ Il en ressort que :
 - la part des conducteurs positifs aux stupéfiants est la plus forte chez les conducteurs de 2RM (cyclomoteurs et motocyclettes) et de voitures de tourisme.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2022 Politique de lutte contre les drogues et les conduites addictives PRÉSENTATION DES CRÉDITS PAR PROGRAMME 119 DPT -->
 
 Actuellement conduite par l’Université de Strasbourg et la Cour d’appel de Colmar, l’étude STAGEVAL s’intéresse aux stages de sensibilisation à la sécurité routière et aux stages de sensibilisation aux dangers de l’usage de produits stupéfiants.
 
@@ -3669,7 +3555,6 @@ En 2020, 642 personnes ont été tuées dans un accident avec alcool. Elles repr
 En 2020, 4 723 accidents impliquent un conducteur alcoolisé, soit 13 % des accidents dont l’alcoolémie est connue. Les accidents avec un conducteur alcoolisé sont nettement plus graves que les autres : 13 % sont mortels contre 4 % pour ceux sans alcool. Dans les accidents mortels pour lesquels l’alcoolémie est connue, 20 % des conducteurs sont alcoolisés. L’alcool au volant concerne toutes les générations et particulièrement les personnes âgées de 18 à 44 ans.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Politique de lutte contre les drogues et les conduites addictives DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Selon le mode de déplacement, la proportion de conducteurs alcoolisés varie : 37 % des conducteurs de cyclomoteur impliqués dans un accident mortel sont alcoolisés, mais seulement 1 % des conducteurs de poids lourd impliqués dans un accident mortel est alcoolisé.
 
@@ -3714,7 +3599,6 @@ La nuit, 28 % des accidents mortels impliquent un conducteur positif aux stupéf
 Parmi les 362 conducteurs positifs aux stupéfiants impliqués dans un accident mortel en 2020, la moitié (190) présente également un taux d’alcool supérieur à 0,5 g/l. Une proportion similaire est également constatée dans les accidents corporels.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2022 Politique de lutte contre les drogues et les conduites addictives PRÉSENTATION DES CRÉDITS PAR PROGRAMME 121 DPT -->
 
 Dans les accidents mortels, la proportion de conducteurs alcoolisés parmi ceux positifs aux stupéfiants atteint :
 
@@ -3751,7 +3635,6 @@ Parmi les 26 mesures annoncées par le ministre de l’intérieur en janvier 201
 Lors du Comité interministériel de la sécurité routière (CISR) réuni le 9 janvier 2018, le Gouvernement a confirmé son engagement pour lutter contre les conduites addictives en prônant une plus grande sévérité.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Politique de lutte contre les drogues et les conduites addictives DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Auparavant, la loi n°2016-41 de modernisation de notre système de santé (article 45) avait déjà simplifié la procédure de dépistage des stupéfiants pour les forces de police. Celui-ci pouvait être réalisé aussi bien en cas d’infraction qu'en l’absence de « cause préalable », ce qui a élargi considérablement les possibilités de faire pratiquer un test de dépistage à un conducteur.
 
@@ -3782,7 +3665,6 @@ Sont également concernés par ce dispositif de mise immédiate à la fourrière
 - délit de refus de se soumettre aux vérifications permettant d’établir l’imprégnation alcoolique ou l’usage de stupéfiants (L. 234-8 et L. 235-3 du code de la route).
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2022 Politique de lutte contre les drogues et les conduites addictives PRÉSENTATION DES CRÉDITS PAR PROGRAMME 123 DPT -->
 
 Ces dispositions doivent être mises en perspective avec une modification opérée par le même article  98. Désormais, un juge peut prononcer une peine complémentaire de confiscation du véhicule ayant servi à commettre les délits de conduite susvisés.
 
@@ -3807,7 +3689,6 @@ Actuellement, seuls les débits de boissons à consommer sur place (bars-cafés,
 A compter du 1er juillet 2021, l’arrêté du 30 mars 2021 pris en application de l’article L.3341-4 du code de la santé publique impose aux établissements vendant des boissons alcoolisées à emporter (supermarché, épicerie, caviste, etc.) de proposer à la vente, des éthylotests à proximité des étalages de boissons alcoolisées.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Politique de lutte contre les drogues et les conduites addictives DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 <!-- tableau id=p124-t172 pages=124 -->
 - **Titre** : P354 ADMINISTRATION TERRITORIALE DE L'ÉTAT
@@ -3838,7 +3719,6 @@ La contribution financière du programme 354 repose sur la prise en compte d'une
 Pour relayer l’action nationale sur le terrain, la mission interministérielle de lutte contre les drogues et les conduites addictives (MILDECA) s’appuie sur un réseau de chefs de projets dont la fonction est confiée aux directeurs de cabinet de préfecture.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2022 Politique de lutte contre les drogues et les conduites addictives PRÉSENTATION DES CRÉDITS PAR PROGRAMME 125 DPT -->
 
 A ce titre, au plan régional, ils déterminent des feuilles de route à cette échelle élaborées en fonction des orientations du plan gouvernemental et du contexte local et coordonnent la mise en œuvre de celles-ci au niveau départemental.
 
@@ -3861,7 +3741,6 @@ La recherche dans le domaine de la lutte contre les drogues et les toxicomanies 
 - Les équipes contribuant à la recherche sur les addictions sont financées dans le cadre du programme 172 (Inserm, CNRS, Universités) et sont soutenues via des appels à projets de l’ANR, l’ANRS, l’INCA ou la MILDECA. Les projets ANR sur ce sujet sont donnés dans le fichier Excel en annexe. Les projets de recherches financés concernent aussi bien l’étude des mécanismes fondamentaux de l’addiction (interaction de molécules avec les récepteurs cellulaires responsables des phénomènes d’addiction, étude du mécanisme d’action des hallucinogènes, développement de modèles animaux, imagerie cérébrale, addiction et composantes génétiques, neurobiologie…), que les aspects sociétaux et psychologiques des addictions (accidentologie liée à la prise de substances psychoactives, les pratiques individuelles addictives, les processus de polyconsommation, incidences de cancer ou de SIDA…). A noter en 2016 une forte augmentation des budgets recherche de l’INCA liée au plan de lutte contre le tabac et aux projets de recherche portant sur la cigarette électronique.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Politique de lutte contre les drogues et les conduites addictives DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 - Dans le cadre du programme des Investissements d’avenir, plusieurs projets de cohortes (i-SHARE, Psy-Coh), le Labex BiopPsy, de l’action « Santé biotechnologies » et l’Equipex OptoPath comportent un volet consacré aux addictions. Ces projets financés pour une période de 10 ans constituent un investissement capital pour explorer la relation entre certains comportements à risque, dont l’exposition à l’alcool et aux drogues, et la survenue de certaines pathologies.
 

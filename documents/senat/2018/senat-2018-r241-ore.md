@@ -46,7 +46,6 @@ Assemblée nationale (15ème législ.) : 391, 436, 446 et T.A. 61
 Sénat : 193, 233 et 242 (2017-2018)
 
 <!-- p. 3 -->
-<!-- entete-page: - 3 - -->
 
 # SOMMAIRE
 
@@ -86,7 +85,6 @@ Sénat : 193, 233 et 242 (2017-2018)
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: - 4 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 <!-- sommaire -->
   - EXAMEN DES ARTICLES — p. 31
@@ -110,7 +108,6 @@ Sénat : 193, 233 et 242 (2017-2018)
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: SYNTHÈSE DES TRAVAUX DE LA COMMISSION - 5 - -->
 
 # SYNTHÈSE DES TRAVAUX DE LA COMMISSION
 
@@ -127,7 +124,6 @@ Enfin, dans un souci de lisibilité et d’efficacité, la commission a avancé 
 À l’article 4, qui instaure une contribution destinée à financer la vie étudiante, la commission a adopté deux amendements de son rapporteur tendant à exonérer les étudiants boursiers des formations sanitaires et sociales et à rendre plus équitables les modalités de répartition du produit de la contribution.
 
 <!-- p. 7 -->
-<!-- entete-page: AVANT-PROPOS - 7 - -->
 
 # AVANT-PROPOS
 
@@ -148,7 +144,6 @@ Le présent projet de loi et les modifications apportées par votre commission d
 [^1]: 1 Loi n° 2016-1828 du 23 décembre 2016 portant adaptation du deuxième cycle de l’enseignement supérieur français au système Licence-Master-Doctorat. 2 Projet de loi sur l’enseignement supérieur, texte n° 452 (1985-1986) déposé au Sénat le 11 juillet 1986.
 
 <!-- p. 9 -->
-<!-- entete-page: EXPOSÉ GÉNÉRAL - 9 - -->
 
 # EXPOSÉ GÉNÉRAL
 
@@ -179,7 +174,6 @@ d’après données MESRI-SIES
 [^1]: 1 MESRI-SIES, Projections des effectifs dans l’enseignement supérieur pour les rentrées de 2016 à 2025, note d’information n° 5, avril 2017.
 
 <!-- p. 10 -->
-<!-- entete-page: - 10 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 Plusieurs facteurs expliquent cette évolution remarquable :
 
@@ -196,7 +190,6 @@ Source : MESRI-SIES
 [^1]: 1 Cela est particulièrement vrai pour les bacheliers professionnels, dont le nombre a fortement augmenté depuis la réforme du baccalauréat professionnel de 2009 et dont les perspectives d’insertion professionnelle restent limitées à ce niveau de diplôme, notamment dans certaines filières du secteur tertiaire (comptabilité, secrétariat). Le rajeunissement de la population bachelière, du fait de l’obtention en trois ans de leur diplôme et d’une moindre pratique du redoublement, explique également une préférence pour la poursuite d’études.
 
 <!-- p. 11 -->
-<!-- entete-page: EXPOSÉ GÉNÉRAL - 11 - -->
 
 Pourcentage d’une classe d’âge obtenant un diplôme
 
@@ -235,7 +228,6 @@ Cette augmentation du nombre de candidats à l’entrée dans l’enseignement s
 [^1]: 1 Loi n° 2013-660 du 22 juillet 2013 relative à l’enseignement supérieur et à la recherche. 2 « Pour une société apprenante », rapport du comité de la StraNES, septembre 2015. 3 MEN-DEPP, Repères et références statistiques 2016.
 
 <!-- p. 12 -->
-<!-- entete-page: - 12 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 #### 1. Une sélection par l’échec
 
@@ -256,7 +248,6 @@ La faiblesse des taux de réussite en licence tient essentiellement au nombre é
 [^1]: 1 Mission Recherche et enseignement supérieur, PAP 2018.
 
 <!-- p. 13 -->
-<!-- entete-page: EXPOSÉ GÉNÉRAL - 13 - -->
 
 Ces abandons ne sont pas obligatoirement synonymes d’échec. Une partie des étudiants concernés se réoriente vers d’autres filières de l’enseignement supérieur : DUT1, STS2, écoles d’ingénieur, de management, de santé ou d’arts. »
 
@@ -281,7 +272,6 @@ Cet échec massif en premier cycle, dont le coût social et individuel est très
 [^1]: 1 Diplôme universitaire de technologie. 2 Sections de techniciens supérieurs. 3 Une orientation réussie pour tous les élèves, rapport d’information n° 737 (2015-2016) de Guy-Dominique Kennel, fait au nom de la commission de la culture, de l’éducation et de la communication du Sénat, déposé le 29 juin 2016. 4 Mission Recherche et enseignement supérieur, PAP 2018.
 
 <!-- p. 14 -->
-<!-- entete-page: - 14 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 #### 2. Un continuum bac-3/bac+3 qui reste à construire
 
@@ -302,7 +292,6 @@ Afin de mieux préparer les élèves à l’enseignement supérieur, notre coll�
 [^1]: 1 Loi n° 2013-660 du 22 juillet 2013 relative à l’enseignement supérieur et à la recherche. 2 Cour des comptes, Le coût du lycée, rapport publique thématique, septembre 2015. 3 Rapport n° 2951 (XIVe législature) de M. Emeric Bréhier, déposé au nom de la commission des affaires culturelles et de l’éducation de l’Assemblée nationale, déposé le 8 juillet 2015 4 Refonder l’université, dynamiser la recherche. Mieux coopérer pour réussir, rapport des Assises de l’enseignement supérieur et de la recherche, décembre 2012.
 
 <!-- p. 15 -->
-<!-- entete-page: EXPOSÉ GÉNÉRAL - 15 - -->
 
 Il convient aussi d’évoquer l’écart croissant entre les attentes de l’enseignement supérieur et le niveau réel des étudiants qui y entrent. Cela est dû en grande partie à la baisse des exigences dans l’enseignement scolaire, qui explique que, pour un nombre croissant de lycéens, le recours à des dispositifs de remédiation ou à des remises à niveau, en particulier en français, s’avère nécessaire dès la première année de licence (L1).
 
@@ -329,7 +318,6 @@ Votre rapporteur souligne également la nécessité d’une information de quali
 [^1]: 1 Une orientation réussie pour tous les élèves, op. cit. 2 Idem. 3 Daniel Filâtre, Réformer le premier cycle de l’enseignement supérieur et améliorer la réussite des étudiants, rapport général de la consultation sur la réforme du premier cycle de l’enseignement supérieur, octobre 2017. 4 Idem.
 
 <!-- p. 16 -->
-<!-- entete-page: - 16 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 C. APB : UN SYSTÈME INTENABLE, REFLET DE RÈGLES INADAPTÉES
 
@@ -352,7 +340,6 @@ Puis s’ouvre la période de sélection des candidats par les établissements (
 [^1]: 1 Cour des comptes, Admission post bac et l’accès à l’enseignement supérieur, un dispositif contesté à réformer, octobre 2017. 2 Idem.
 
 <!-- p. 17 -->
-<!-- entete-page: EXPOSÉ GÉNÉRAL - 17 - -->
 
 Grâce à un algorithme d’appariement – ou algorithme d’affectation – qui croise les préférences exprimées par les établissements et par les candidats, APB propose à ces derniers, le 8 juin de chaque année, une admission dans un établissement d’enseignement supérieur correspondant au meilleur choix possible pour eux compte tenu des préférences indiquées et des possibilités existantes.
 
@@ -373,7 +360,6 @@ Mais la procédure APB a fait progressivement l’objet d’une profonde remise 
 [^1]: 1 Idem. 2 Le 30 août 2017, la CNIL a ainsi mis en demeure le Gouvernement de se conformer à la législation, relevant trois manquements : « s’agissant des formations non sélectives, seul l’algorithme détermine automatiquement, sans intervention humaine, les propositions d’affectation faites aux candidats » ; « l’information des candidats sur le portail APB est insuffisant (…) s’agissant notamment de l’identité du responsable de traitement, de la finalité du traitement et des droits des personnes » ; « la procédure de droit d’accès ne permet pas aux personnes d’obtenir des informations précises relatives à l’algorithme et à son fonctionnement, notamment la logique qui sous-tend le traitement APB ou le score obtenu par le candidat ». 3 À l’issue de la procédure complémentaire, 3 729 bacheliers n’avaient pas obtenu d’affectation en 2017 (ils étaient 2 517 en 2016) Ce chiffre peut être sous-estimé, en ce qu’il ne comprend pas les étudiants en réorientation qui n’auraient pas obtenu d’affectation, ni les candidats qui auraient abandonné à l’issue de la procédure normale.
 
 <!-- p. 18 -->
-<!-- entete-page: - 18 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 #### 2. Les défaillances d’APB procèdent essentiellement d’une législation inadaptée à la réalité de l’enseignement supérieur
 
@@ -396,7 +382,6 @@ In fine, c’est une clarification de la législation applicable à l’admissio
 [^1]: 1 Idem. 2 Voir à cet effet la décision Conseil d’État, 22 décembre 2017, Associations SOS Éducation, Promotion et défense des étudiants et Droits des Lycéens, n°s 410561, 410641, 411913.
 
 <!-- p. 19 -->
-<!-- entete-page: EXPOSÉ GÉNÉRAL - 19 - -->
 
 C’est pourquoi la mission d’information de votre commission, dans son rapport consacré à l’orientation scolaire1, proposait de permettre une sélection pour l’accès aux licences à capacité limitée, par l’édiction de « prérequis ».
 
@@ -425,7 +410,6 @@ C’est sur la base de ce rapport que, le 30 octobre dernier, le Premier ministr
 [^1]: 1 Une orientation réussie pour tous les élèves, op. cit. 2 Daniel Filâtre, op. cit.
 
 <!-- p. 20 -->
-<!-- entete-page: - 20 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 Les principales mesures du Plan Étudiants
 
@@ -452,7 +436,6 @@ L’introduction en classe de terminale d’un deuxième professeur principal po
 [^1]: 1 Les professeurs principaux reçoivent une indemnité de l’ordre de 1 200 € par an à ce titre. 33,9 millions d’euros sont prévus par le ministère de l’Éducation nationale en 2018. 2 Classes préparatoires aux grandes écoles.
 
 <!-- p. 21 -->
-<!-- entete-page: EXPOSÉ GÉNÉRAL - 21 - -->
 
 Sur le choix de ce professeur principal comme interlocuteur privilégié des lycéens sur l’orientation, votre rapporteur ne peut que se réjouir. Ce sont ces professeurs, bien plus que les psychologues de l’Éducation nationale, qui sont les plus à même de conseiller les étudiants dont ils sont plus proches, dont ils connaissent mieux le profil et qui les accompagnent au quotidien1.
 
@@ -473,7 +456,6 @@ Le Plan Étudiants consacre également deux semaines à l’orientation en class
 [^1]: 1 Pour une orientation réussie de tous les élèves, op. cit. 2 Communication de la commission de la culture, de l’éducation et du Sénat sur « l’an II des ESPE », par Mme Colette Mélot et M. Jacques-Bernard Magner. http://www.senat.fr/presse/cp20150722.html 3 Allemagne, Argentine, Autriche, Belgique, Espagne, Italie, Pays-Bas, Royaume-Uni, Suède et Suisse. Voir annexe au présent rapport.
 
 <!-- p. 22 -->
-<!-- entete-page: - 22 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 Quant à l’avis que le chef d’établissement devra porter sur chacun des vœux de chacun des élèves de terminale, en concertation avec ses collègues enseignants, votre rapporteur y est également favorable considérant que le rôle de conseil et d’orientation fait partie intégrante de la mission de l’enseignant. Il ne faut cependant pas sous-estimer le caractère difficile de l’exercice ni la charge de travail que cela représentera pour les chefs d’établissement, amenés à formuler quelques 350 avis par conseil de classe1 ainsi que pour les professeurs principaux qui devront préparer ces avis.
 
@@ -484,7 +466,6 @@ Des dispositifs de remédiation proches de la procédure de « oui si » prévue
 [^1]: 1 Dans l’hypothèse d’une classe de 35 élèves qui auraient formulé une moyenne de 10 vœux chacun. 2 Ces modules pourront prendre plusieurs formes : des unités d’enseignement soit supplémentaires soit en substitution (soutien disciplinaire, méthodologie, orientation) ; des semestres supplémentaires ; voire une année préalable dite « propédeutique » ou « année 0 » (comme il en a existé dans le système d’enseignement supérieur français jusqu’en 1966). 3 Cf. Étude de droit comparé annexée au présent rapport.
 
 <!-- p. 23 -->
-<!-- entete-page: EXPOSÉ GÉNÉRAL - 23 - -->
 
 Le plan « Réussite en licence » de décembre 2007
 
@@ -507,7 +488,6 @@ Votre rapporteur considère cependant qu’il faut aller plus loin que les piste
 Votre rapporteur se félicite que le Gouvernement ait clairement mis fin au tirage au sort qui constitue un véritable scandale et génère incompréhensions et injustices. Il se réjouit également de l’introduction de la sélection à l’entrée du premier cycle.
 
 <!-- p. 24 -->
-<!-- entete-page: - 24 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 a) Une sélection …
 
@@ -534,7 +514,6 @@ Mais toutes ces avancées ne sont pas suffisantes et devront être complétées 
 [^1]: 1 Première phrase du troisième alinéa de l’article L. 612-3.
 
 <!-- p. 25 -->
-<!-- entete-page: EXPOSÉ GÉNÉRAL - 25 - -->
 
 -la prochaine réforme de la formation professionnelle et de l’apprentissage qui ne saurait être déconnectée des enjeux de l’enseignement supérieur.
 
@@ -551,7 +530,6 @@ Ce que certains pourraient qualifier de « précipitation » peut légitimement 
 [^1]: 1 Seule la procédure « meilleurs bacheliers » permet encore deconserver ce lien (cf. article 2). 2 APB 2017 a compté 800 000 utilisateurs (650 000 primo-bacheliers et 150 000 étudiants réorientés). Devraient s’y ajouter en 2018 environ 30 000 primo-bacheliers supplémentaires. 3 Le médiateur de l’Éducation nationale et de l’enseignement supérieur avait préconisé des tests « grandeur nature » sur des comités d’usagers qui n’ont malheureusement pas été réalisés.
 
 <!-- p. 26 -->
-<!-- entete-page: - 26 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 Le calendrier de Parcoursup
 
@@ -578,7 +556,6 @@ Les propositions tardives risquent également d’être problématiques car les 
 [^1]: 1 Ils auront, au maximum, sept jours en début de procédure, puis trois jours, puis un seul jour en toute fin de procédure. 2 Audition par la commission de la culture, de l’éducation et de la communication du Sénat de Mme Frédérique Vidal du 17 janvier 2018.
 
 <!-- p. 27 -->
-<!-- entete-page: EXPOSÉ GÉNÉRAL - 27 - -->
 
 Le risque d’affectations très tardives (en juillet, en août, voire fin septembre alors que la plupart des rentrées universitaires se font autour du 10 septembre) est très élevé, avec toutes les contraintes que cela implique pour les futurs étudiants, notamment dans la recherche d’un logement.
 
@@ -595,7 +572,6 @@ Il ne fait aucun doute que, pour classer quelques milliers de dossiers, les univ
 [^1]: 1 Par exemple les IUT reçoivent chaque année en moyenne 880 000 dossiers de candidature pour 58 000 places. 2 Sur APB, les candidats émettaient en moyenne 7 vœux alors qu’ils en avaient au maximum 24. 3 Avec toutefois la question du traitement à égalité des étudiants réorientés, qui ne disposeront pas de fiche Avenir. 4 Avec pour conséquences bénéfiques la limitation du nombre de vœux irréalistes et donc la réduction du risque d’embolie du système.
 
 <!-- p. 28 -->
-<!-- entete-page: - 28 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 c) Pour les rectorats
 
@@ -618,7 +594,6 @@ a) Pour les nouveaux dispositifs d’accompagnement pédagogique
 [^1]: 1 Ces commissions existent déjà mais dans des configurations très diverses selon les académies. Aujourd’hui elles étudient notamment la carte des formations et le bilan annuel d’APB. 2 Cité par M. Patrick Hetzel, compte rendu de la 2ème séance du mardi 12 décembre 2017 à l’Assemblée nationale. 3 Ainsi que la ministre a eu l’occasion de le répéter plusieurs fois devant votre commission, les universités ne sont pas aujourd’hui contraintes par leurs plafonds d’emplois. Ceux-ci ont en effet été relevés par les 1 000 créations d’emplois annuelles du quinquennat précédent mais sans pour autant que tous les recrutements aient été effectivement réalisés.
 
 <!-- p. 29 -->
-<!-- entete-page: EXPOSÉ GÉNÉRAL - 29 - -->
 
 b) Pour des créations de places supplémentaires
 
@@ -639,7 +614,6 @@ Ces voies qui insèrent bien professionnellement doivent être développées pou
 Une réflexion d’ensemble sur la vocation des IUT doit également être conduite : à quels publics s’adressent-ils ? avec un objectif d’insertion professionnelle ou de poursuite d’études ? quelle articulation avec la licence professionnelle si le DUT passe à trois ans ?
 
 <!-- p. 30 -->
-<!-- entete-page: - 30 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 (2) Créer des places dans les formations qui conduisent à une insertion professionnelle
 
@@ -656,7 +630,6 @@ Un travail avec les universités, les branches et les conseils régionaux doit �
 En conclusion, votre rapporteur tient à rappeler que la formation dans l’enseignement supérieur doit s’envisager comme une formation tout au long de la vie. La modularisation et la capitalisation de l’enseignement, la personnalisation des parcours, la césure qui sont développées dans le présent projet de loi doivent aussi permettre aux futurs étudiants de se projeter dans un parcours qui s’étend sur l’ensemble de leur vie professionnelle, avec une alternance de phases d’acquisition des connaissances et de phases de mise en pratique.
 
 <!-- p. 31 -->
-<!-- entete-page: EXAMEN DES ARTICLES - 31 - -->
 
 # EXAMEN DES ARTICLES
 
@@ -685,7 +658,6 @@ Dans l’état actuel du droit, la sélection est donc l’exception et n’est 
 [^1]: 1 Ainsi qu’« à ceux qui ont obtenu l’équivalence ou la dispense de ce grade en justifiant d’une qualification ou d’une expérience jugées suffisantes conformément à l’article L. 613-5 » (cet article est relatif à la validation des acquis de l’expérience).
 
 <!-- p. 32 -->
-<!-- entete-page: - 32 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 Ce principe de liberté d’inscription, qui s’applique notamment à la quasi-totalité des licences des universités publiques, se heurte toutefois à la réalité des capacités d’accueil des établissements.
 
@@ -710,7 +682,6 @@ Saisi sur la légalité de la circulaire précitée autorisant le tirage au sort
 [^1]: 1 C’est-à-dire celles où le nombre de candidatures excède les capacités d’accueil. 2 Ordonnances de référé du 21 septembre 2017 du tribunal administratif de Bordeaux. 3 Première année commune aux études de santé.
 
 <!-- p. 33 -->
-<!-- entete-page: EXAMEN DES ARTICLES - 33 - -->
 
 La Commission nationale Informatique et Libertés (CNIL) a achevé de condamner le fonctionnement actuel de la plateforme d’affectation des étudiants dans les formations de premier cycle. Dans sa décision n° 2017-053 du 3 août 2017, elle a mis en demeure le ministère de l’enseignement supérieur, de la recherche et de l’innovation de « cesser de prendre des décisions produisant des effets juridiques à l’égard des personnes sur le seul fondement d’un traitement automatisé destiné à définir le profil de l’intéressé ; en particulier, prévoir une intervention humaine permettant de tenir compte des observations des personnes ».
 
@@ -739,7 +710,6 @@ Il propose tout d’abord une nouvelle structure de ce volumineux article, par p
 [^1]: 1 Ordonnances de référé du 21 septembre 2017. 2 Le II du présent article propose des mesures de coordination textuelle afin de prendre en compte la réécriture complète de l’article L. 612-3. 3 Trois modifications mineures apparaissent : une précision, une modification rédactionnelle et le remplacement de la mention de « recteur d’académie, chancelier des universités » par celle, plus générique, d’« autorité académique ».
 
 <!-- p. 34 -->
-<!-- entete-page: - 34 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 - les classes préparatoires aux formations sélectives et aux concours de la fonction publique (sans aucune modification du droit existant) (VIII1).
 
@@ -762,7 +732,6 @@ En revanche, le deuxième alinéa du II de l’article L. 612-3 refond en profon
 [^2]: 2 Ainsi, comme dans le droit existant, qu’ « à ceux qui ont obtenu l’équivalence ou la dispense de ce grade en justifiant d’une qualification ou d’une expérience jugées suffisantes conformément à l’article L. 613-5 ». 3 Supprimées par le 3° du I du présent article. 4 Ajout effectué à la demande du Conseil d’État (avis n° 393743 adopté en séance du jeudi 16 novembre 2017).
 
 <!-- p. 35 -->
-<!-- entete-page: EXAMEN DES ARTICLES - 35 - -->
 
 ##### 2. Règles d’inscription dans les formations « en tension » (II, III et IV)
 
@@ -781,7 +750,6 @@ Le III de l’article L. 612-3 prévoit que dans les formations dites « en tens
 [^1]: 1 On peut rapprocher cette disposition de celle retenue l’an dernier pour la rédaction de l’article L. 612-6 relatif au deuxième cycle de l’enseignement supérieur (« Les capacités d’accueil fixées par les établissements font l’objet d’un dialogue avec l’État »).
 
 <!-- p. 36 -->
-<!-- entete-page: - 36 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 Extrait de l’avis du Conseil d’État sur le projet de loi
 
@@ -800,7 +768,6 @@ Le IV du nouvel article L. 612-3 prévoit que l’autorité académique peut fix
 [^1]: 1 Notre gras. 2 Ce qui inclut donc les filières « en tension ».
 
 <!-- p. 37 -->
-<!-- entete-page: EXAMEN DES ARTICLES - 37 - -->
 
 ##### 3. Procédure de « dernier mot » à l’étudiant (VII)
 
@@ -825,7 +792,6 @@ Le premier amendement établit, dans le I de l’article L. 612-3 du code de l�
 [^1]: 1 Article R. 612-36-3 du code de l’éducation, issu du décret n°2017-83 du 25 janvier 2017.
 
 <!-- p. 38 -->
-<!-- entete-page: - 38 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 12 décembre dernier par le ministère de l’enseignement supérieur, de la recherche et de l’innovation sous la forme d’« éléments de cadrage national des attendus pour les mentions de licence ».
 
@@ -852,7 +818,6 @@ Source : www.parcoursup.fr
 [^1]: 1 Pour une vision complète des formations qui étaient encore absentes d’APB en 2017, voir annexe n°2 du rapport public thématique de la Cour des comptes, « Admission post-bac et accès à l’enseignement supérieur : un dispositif contesté à réformer », octobre 2017.
 
 <!-- p. 39 -->
-<!-- entete-page: EXAMEN DES ARTICLES - 39 - -->
 
 ##### 2. Les modifications apportées en séance publique
 
@@ -883,7 +848,6 @@ Les codes sources des logiciels utilisés par l’administration sont d’ores e
 [^1]: 1 Code source du logiciel de calcul de l’impôt sur le revenu des personnes physiques par exemple.
 
 <!-- p. 40 -->
-<!-- entete-page: - 40 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 Par ailleurs, l’article L. 312-1-1 prévoit la mise en ligne des documents administratifs (et donc des codes sources) communiqués à un tiers en application des dispositions du code. Il devrait donc y avoir une publication progressive des codes sources utilisés par l’administration dans ses prises de décision.
 
@@ -912,7 +876,6 @@ Cet amendement aurait été tout à fait intéressant dans le cadre d’APB.
 Mais Parcoursup n’est pas APB, il s’agira désormais d’une plateforme de mise en relation des établissements et des candidats. Le code source et les algorithmes de Parcoursup devraient donc présenter un intérêt tout à fait limité.
 
 <!-- p. 41 -->
-<!-- entete-page: EXAMEN DES ARTICLES - 41 - -->
 
 En revanche, la question de la publication des algorithmes « locaux » éventuellement utilisés par les établissements pour sélectionner les candidats se pose afin d’assurer la transparence des décisions prises à l’égard des candidats, dans le respect cependant du principe de souveraineté des jurys.
 
@@ -935,7 +898,6 @@ Un amendement adopté à l’initiative de députés du groupe Nouvelle Gauche c
 Un amendement adopté à l’initiative de députés du groupe LREM prévoit que, dans l’application des quotas de bacheliers professionnels et technologiques pour l’accès, respectivement, aux STS et aux IUT, la cohérence entre le parcours du bachelier et les caractéristiques de la formation demandée est prise en considération.
 
 <!-- p. 42 -->
-<!-- entete-page: - 42 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 #### f. Association des établissements privés à la réforme
 
@@ -952,7 +914,6 @@ S’agissant des nouveautés, votre commission se réjouit tout particulièremen
 Afin de conforter cette démarche, votre commission a adopté un amendement (COM-40) qui actualise la liste des formations de l’enseignement supérieur autorisées à opérer une sélection, qui n’avait jamais été mise à jour depuis l’entrée en vigueur de la loi du 26 janvier 1984. Cet amendement y ajoute les formations préparant au diplôme de comptabilité et de gestion et aux diplômes d’études universitaires scientifiques et techniques (DEUST) ainsi que les formations de l’enseignement supérieur conduisant à la délivrance d’un double diplôme. Il précise aussi que font partie de ses formations autorisées à opérer une sélection, l’ensemble des formations de l’enseignement supérieur dispensées dans les lycées, afin de lever une ambiguïté de la rédaction actuelle de l’article L. 612-3.
 
 <!-- p. 43 -->
-<!-- entete-page: EXAMEN DES ARTICLES - 43 - -->
 
 Afin de sécuriser la prise de décision par Parcoursup, votre commission a adopté un amendement (COM-35) qui prévoit que le silence gardé par un établissement sur une candidature ne fait naître aucune décision implicite avant le terme de la procédure de Parcoursup. L’article L. 231-1 du code des relations entre le public et l’administration stipule en effet que « le silence gardé pendant deux mois par l’administration sur une demande vaut décision d’acceptation ». Dans le cas de la procédure Parcoursup, qui s’étend sur plus de deux mois, l’article L. 231-1 ne trouvera donc à s’appliquer qu’au terme de la procédure, soit le 21 septembre pour ce qui concerne l’année 2018.
 
@@ -969,7 +930,6 @@ Votre commission est totalement favorable à l’instauration de modules spécif
 [^1]: 1 L’étude d’impact annexée au présent projet de loi estimait qu’avec en moyenne cinq vœux par candidat, les formations de licence seraient saisies d’une moyenne de 1 000 dossiers à examiner. La ministre a annoncé une aide financière aux universités pour procéder à ce traitement. 2 Audition devant la commission de la culture, de l’éducation et de la communication du Sénat du mercredi 6 décembre 2017.
 
 <!-- p. 44 -->
-<!-- entete-page: - 44 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 Afin d’orienter les candidats à l’enseignement supérieur vers des formations dont les chances de réussite et les débouchés professionnels sont réels, votre commission a adopté un amendement (COM-37) qui prévoit que les modifications des capacités d’accueil par l’autorité académique devront prendre en compte les taux de réussite et d’insertion professionnelle observés pour chacune des formations. Il s’agit de conditionner toute augmentation du nombre de places dans une filière par de bons taux de réussite et d’insertion professionnelle. A contrario, une formation dont les taux de réussite et d’insertion professionnelle sont faibles ou en diminution devra connaître une réduction de ses capacités d’accueil.
 
@@ -984,7 +944,6 @@ Estimant que les deux dispositifs d’évaluation prévus dans le présent proje
 [^1]: 1 Loi n° 2007-1199 du 10 août 2007 relative aux libertés et responsabilités des universités. 2 Loi n° 2013-660 du 22 juillet 2013 relative à l’enseignement supérieur et à la recherche. 3 L’un à l’article 3 prévoit un bilan spécifique à cet article au plus tard le 1er septembre 2021 au plus tard ; l’autre à l’article 7 prévoit un bilan global de la loi mais au plus tard le 31 octobre 2020, 4 Par conséquent, elle a adopté un amendement de suppression de l’article 7 (COM-53). Voir infra commentaire de l’article 7.
 
 <!-- p. 45 -->
-<!-- entete-page: EXAMEN DES ARTICLES - 45 - -->
 
 Votre commission a par ailleurs adopté plusieurs amendements rédactionnels, de précision ou d’allègement du texte législatif (COM-32, COM-33, COM-34, COM-36, COM-38, COM-39, COM-30 rect. et COM-41).
 
@@ -1007,7 +966,6 @@ La priorité accordée aux meilleurs bacheliers de chaque filière (séries L, E
 [^1]: 1 Inspiré des « percentage plans » aux États-Unis ainsi que des travaux de l’historien Patrick Weil. 2 Pour 2017, voir décret n° 2017-788 du 5 mai 2017 relatif au pourcentage des meilleurs élèves par filière de chaque lycée bénéficiant d’un droit d’accès dans les formations de l’enseignement supérieur public où une sélection peut être opérée.
 
 <!-- p. 46 -->
-<!-- entete-page: - 46 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 A contrario, les filières universitaires, même celles dont les capacités d’accueil sont limitées, ne sont pas concernées par le dispositif. Les meilleurs bacheliers n’ont donc pas eu, en 2017, d’accès prioritaire aux filières dans lesquelles un tirage au sort avait eu lieu1.
 
@@ -1030,7 +988,6 @@ Le présent article vise à étendre le dispositif « meilleurs bacheliers » «
 [^1]: 1 Pour mémoire, 169 licences publiques ont été concernées par le tirage au sort en 2017. 2 Le code de l’éducation stipule « un contingent minimal ».
 
 <!-- p. 47 -->
-<!-- entete-page: EXAMEN DES ARTICLES - 47 - -->
 
 Il a été adopté sans modification par l’Assemblée nationale.
 
@@ -1055,7 +1012,6 @@ Il lui faut toutefois reconnaître qu’il a un effet quantitatif assez limité.
 [^1]: 1 Ne sont plus visées les « filières » mais les « séries et spécialités ». En outre, comme partout dans le projet de loi, la référence plus générique au « recteur, chancelier des universités » est remplacée par la référence à l’« autorité académique ».
 
 <!-- p. 48 -->
-<!-- entete-page: - 48 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 Parmi ces 1 060 élèves, 395 avaient obtenu une mention très bien au baccalauréat, 516 une mention bien, 147 une mention assez bien et 2 seulement leur baccalauréat sans mention. 245 étaient boursiers de l’enseignement secondaire.
 
@@ -1087,7 +1043,6 @@ Ce dispositif est en outre légèrement perturbateur du fonctionnement d’APB (
 Mais même si le nombre de bacheliers concernés par cette procédure de rattrapage est limité, il n’en demeure pas moins motivant et important pour les étudiants concernés.
 
 <!-- p. 49 -->
-<!-- entete-page: EXAMEN DES ARTICLES - 49 - -->
 
 Outre qu’il valorise le mérite, ce dispositif conserve aussi un intérêt aux résultats obtenus au baccalauréat alors que toute la procédure de préinscription dans l’enseignement supérieur est désormais largement indépendante des résultats obtenus au baccalauréat (seule compte l’obtention effective du diplôme). La pertinence de ce dispositif devra donc être réexaminée dans le cadre de la réforme du baccalauréat annoncée par le Gouvernement.
 
@@ -1108,7 +1063,6 @@ L’article L. 611-5 du code de l’éducation prévoit que chaque université e
 Il est chargé de remplir la mission d’appui et d’accompagnement des étudiants dans leur recherche de stages ou de formations en milieu professionnel dévolue à tout établissement d’enseignement, et donc aux universités, par l’article L. 124-2 du code de l’éducation.
 
 <!-- p. 50 -->
-<!-- entete-page: - 50 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 Extrait de l’article L. 124-2 du code de l’éducation
 
@@ -1135,7 +1089,6 @@ Cet article additionnel modifie la rédaction de l’article L. 611-5 sur trois 
 [^1]: 1 Article 160 de la loi n° 2017-86 du 27 janvier 2017.
 
 <!-- p. 51 -->
-<!-- entete-page: EXAMEN DES ARTICLES - 51 - -->
 
 et qui définit les orientations stratégiques et les projets de l’université pour cinq ans. En outre, le contrat prévoit, « pour chacune des années du contrat et sous réserve des crédits inscrits en loi de finances, le montant global de la dotation de l’État en distinguant les montants affectés à la masse salariale, les autres crédits de fonctionnement et les crédits d’investissement » 1.
 
@@ -1164,7 +1117,6 @@ L’article L. 612-2 du code de l’éducation définit actuellement quatre fina
 [^1]: 1 Article L. 712-9 du code de l’éducation.
 
 <!-- p. 52 -->
-<!-- entete-page: - 52 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 Article L. 612-2 du code de l’éducation
 
@@ -1191,7 +1143,6 @@ La contribution à la construction de la citoyenneté n’est pas une mission sp
 - l’article L. 111-1 prévoit qu’ « (…) outre la transmission des connaissances, la nation fixe comme mission première à l’école de faire partager aux élèves les valeurs de la République. Le service public de l’éducation fait acquérir à tous les élèves le respect de l’égale dignité des êtres humains, de la liberté de conscience et de la laïcité » et que « le droit à l’éducation est garanti à chacun afin de lui permettre (…) d’exercer sa citoyenneté (…) » ;
 
 <!-- p. 53 -->
-<!-- entete-page: EXAMEN DES ARTICLES - 53 - -->
 
 - l’article L. 111-2 prévoit que « (…) la formation scolaire favorise l’épanouissement de l’enfant, lui permet d’acquérir une culture, le prépare à la vie professionnelle et à l’exercice de ses responsabilités d’homme et de citoyen. (…). Elle développe les connaissances, les compétences et la culture nécessaires à l’exercice de la citoyenneté dans la société contemporaine de l’information et de la communication (…) » ;
 
@@ -1218,7 +1169,6 @@ Article L. 613-5 du code de l’éducation
 « Les études, les expériences professionnelles, les acquis personnels peuvent être validés, dans des conditions définies par décret, en vue de l’accès aux différents niveaux de l’enseignement supérieur. »
 
 <!-- p. 54 -->
-<!-- entete-page: - 54 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 II. Le texte adopté par l’Assemblée nationale
 
@@ -1243,7 +1193,6 @@ Il aura pour conséquence de revoir totalement les modalités d’application du
 [^1]: 1 Qui devrait faire l’objet d’une large réécriture une fois le présent projet de loi adopté.
 
 <!-- p. 55 -->
-<!-- entete-page: EXAMEN DES ARTICLES - 55 - -->
 
 L’obtention du diplôme national de licence en sera donc en partie modifiée : il s’agira désormais d’avoir validé un nombre de modules correspondant aux 180 ECTS (European Credits Transfer System) exigés, et non plus d’avoir validé trois années d’études (L1, L2, L3 à raison de 30 ECTS par semestre) pour ce même total de 180 ECTS.
 
@@ -1270,7 +1219,6 @@ L’examen de cet article a été délégué au fond à la commission des affair
 [^1]: 1 Pour mémoire, votre commission a adopté, à l’article 1er du présent projet de loi, un amendement qui opère une coordination pour tenir compte de la création d’un second alinéa au sein de cet article L. 613-5 qui était jusqu’alors exclusivement dédié à la VAE (COM-32).
 
 <!-- p. 56 -->
-<!-- entete-page: - 56 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 En conséquence, votre commission a adopté ces amendements et l’article 3 ainsi modifié.
 
@@ -1287,7 +1235,6 @@ Lors de sa réunion, la commission des affaires sociales a adopté l’amendemen
 En conséquence, votre commission a adopté cet amendement et a supprimé cet article.
 
 <!-- p. 57 -->
-<!-- entete-page: EXAMEN DES ARTICLES - 57 - -->
 
 Article 4 (articles L. 831-3 et L. 841-5 [nouveau] du code de l’éducation)
 
@@ -1308,7 +1255,6 @@ Par ailleurs, afin de développer la vie étudiante, l’article L. 714-1 permet
 Depuis 2001, les établissements d’enseignement peuvent affecter une part des droits d’inscription acquittés par les étudiants au financement des actions des fonds de solidarité et de développement des initiatives étudiantes (FSDIE).
 
 <!-- p. 58 -->
-<!-- entete-page: - 58 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 Fixée par le conseil d’administration, cette part ne peut être inférieure à 16 euros1. Elle représente une ressource annuelle de 15,3 millions d’euros.
 
@@ -1337,7 +1283,6 @@ Il est précisé que les associations représentatives d’étudiants et « les 
 [^1]: 1 Arrêté du 1er août 2017 fixant les droits de scolarité d’établissements publics d’enseignement supérieur relevant du ministre chargé de l’enseignement supérieur. 2 Étude d’impact du présent projet de loi. 3 Idem. 4 Idem. 5 Sections de techniciens supérieurs. 6 Classes préparatoires aux grandes écoles.
 
 <!-- p. 59 -->
-<!-- entete-page: EXAMEN DES ARTICLES - 59 - -->
 
 ##### 2. Assiette, taux et modalités de recouvrement
 
@@ -1366,7 +1311,6 @@ En conséquence, le I du présent article procède à la suppression du second a
 [^1]: 1 Conseil d’État, Avis sur un projet de loi relatif à l’orientation et à la réussite des étudiants, n° 393743, 16 novembre 2017. 2 Certaines catégories d’étudiants en sont toutefois exemptées : ceux de moins de 20 ans ou bénéficiant de certains régimes spéciaux ainsi que les salariés et ceux bénéficiant d’une bourse. 3 Tel que constaté par l’Institut national de la statistique et des études économiques pour la France et pour l’année civile précédente. 4 Arrêté du 1er août 2017 précité.
 
 <!-- p. 60 -->
-<!-- entete-page: - 60 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 Il corrige également une erreur de coordination au sein du code de l’éducation, en rendant désormais applicable aux étudiants et élèves de l’enseignement supérieur le dernier alinéa de l’article L. 541-1. Ce dernier prévoit que « des examens médicaux périodiques sont également effectués pendant tout le cours de la scolarité et le suivi sanitaire des élèves est exercé avec le concours de l’infirmier et, dans les établissements du second degré, d’un assistant de service social ».
 
@@ -1391,7 +1335,6 @@ Un amendement du rapporteur, évoqué ci-dessus, modifie la rédaction du II du 
 À l’initiative du rapporteur, les députés ont fixé à un taux unique de 90 euros le montant de la contribution pour tous les étudiants redevables, quel que soit leur niveau d’études. Ils ont également étendu son exonération aux étudiants demandeurs d’asile ou bénéficiant du statut de réfugié ou de la protection subsidiaire.
 
 <!-- p. 61 -->
-<!-- entete-page: EXAMEN DES ARTICLES - 61 - -->
 
 IV. La position de votre commission
 
@@ -1414,7 +1357,6 @@ I. Le droit en vigueur
 La césure est une période pendant laquelle un étudiant suspend ses études de manière volontaire et temporaire. Elle peut avoir pour objet d’effectuer un stage en entreprise, de suivre une autre formation, de partir vivre à l’étranger, de mener un projet associatif, etc.
 
 <!-- p. 62 -->
-<!-- entete-page: - 62 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 Cette pratique est actuellement encadrée par la circulaire du 22 juillet 20151. Si la césure est un droit de l’étudiant, elle est soumise à l’accord du chef d’établissement. Il revient aux établissements d’en encadrer la mise en œuvre. Ce dispositif est mis en place dans la grande majorité des universités et dans les grandes écoles, où de nombreux étudiants y ont recours.
 
@@ -1439,7 +1381,6 @@ Pendant la période de césure, l’étudiant demeurera inscrit dans son établi
 [^1]: 1 Circulaire n° 2015-122 du 22 juillet 2015 relative à la mise en œuvre d’une période de césure.
 
 <!-- p. 63 -->
-<!-- entete-page: EXAMEN DES ARTICLES - 63 - -->
 
 Par conséquent, il aura droit aux bourses d’enseignement supérieur sur critères sociaux1 dans les conditions de droit commun2, au regard notamment d’une éventuelle dispense d’obligation d’assiduité à laquelle est subordonné le droit à la bourse. La circulaire actuellement en vigueur prévoit que « le droit à bourse peut être maintenu sur décision de l’établissement, qui se prononce sur la dispense ou non de l’étudiant de son obligation à assiduité durant sa période de césure. La décision sera prise en fonction de la relation entre la thématique de la césure et la formation dispensée au sein de l’établissement »3.
 
@@ -1460,7 +1401,6 @@ En outre, le présent article donnera corps à la recommandation de la mission d
 [^1]: 1 La version du projet de loi présentée par le Gouvernement au Conseil d’État comportait une disposition excluant du bénéfice des bourses sur critères sociaux les étudiants bénéficiant du droit de césure inscrits pour la première fois en première année du premier cycle. Le Conseil d’État a écarté ces dispositions au motif qu’elles méconnaissaient le principe constitutionnel d’égalité. 2 Ces conditions de droit commun résultent des dispositions des articles L. 821-1 et D. 821-1 du code de l’éducation ainsi que des textes pris pour leur mise en œuvre. 3 Circulaire n° 2015-122, op. cit.
 
 <!-- p. 64 -->
-<!-- entete-page: - 64 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 Compte tenu de la nature essentiellement réglementaire des dispositions du présent article et dans un souci de mieux légiférer, votre commission a adopté deux amendements identiques de votre rapporteur (COM-51) et de notre collègue Jean-Pierre Grand (COM-22), qui conservent l’unique disposition de nature législative du présent article, à savoir le droit de tout étudiant d’avoir recours à une césure, même si son établissement ne le propose pas, sous réserve de l’accord du chef d’établissement. Les autres dispositions du présent article, toutes de nature manifestement réglementaire, sont supprimées au profit d’un renvoi à un décret pour la détermination des modalités d’application.
 
@@ -1483,7 +1423,6 @@ Les modalités d’application en sont précisées par les articles D. 611-7 et 
 [^1]: 1 Une orientation réussie pour tous les élèves, rapport d’information du Sénat n° 737 (2015-2016) de M. Guy-Dominique Kennel, fait au nom de la commission de la culture, de l’éducation et de la communication, déposé le 29 juin 2016.
 
 <!-- p. 65 -->
-<!-- entete-page: EXAMEN DES ARTICLES - 65 - -->
 
 II. Le texte adopté par l’Assemblée nationale
 
@@ -1514,7 +1453,6 @@ I. Le droit en vigueur
 En application du principe de spécialité législative, les collectivités d’outre-mer régies par l’article 74 de la Constitution - la Polynésie française, Saint-Barthélemy, Saint-Martin, Saint-Pierre-et-Miquelon, les îles Wallis et
 
 <!-- p. 66 -->
-<!-- entete-page: - 66 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 Futuna, ainsi que la Nouvelle-Calédonie – ne se voient appliquer les lois et règlements que sur mention expresse du texte en cause ou s’ils y ont été rendus applicables par un texte spécial.
 
@@ -1539,7 +1477,6 @@ En séance publique, l’Assemblée nationale a adopté trois amendements tendan
 Votre commission a adopté cet article sans modification.
 
 <!-- p. 67 -->
-<!-- entete-page: EXAMEN DES ARTICLES - 67 - -->
 
 Article 7
 
@@ -1564,7 +1501,6 @@ Votre commission a adopté l’ensemble du projet de loi dans la rédaction issu
 [^1]: 1 Avis n° 393743 délibéré en séance du jeudi 16 novembre 2017.
 
 <!-- p. 69 -->
-<!-- entete-page: EXAMEN EN COMMISSION - 69 - -->
 
 # EXAMEN EN COMMISSION
 
@@ -1587,7 +1523,6 @@ Mais dans le texte de 1986, il y avait aussi l’embryon d’une sélection à l
 Cette réforme Devaquet a fait long feu dans les circonstances dramatiques que nous connaissons, et le mot de « sélection » est devenu tabou pour plus de trente ans. Avec quel résultat aujourd’hui ? Les fameux 60 % d’étudiants qui n’obtiennent pas leur licence en trois ans ! Une sélection par l’échec, autrement plus cruelle, qui frappe de plein fouet les classes populaires et moyennes, les bacheliers technologiques et professionnels, et qui engendre déception, désillusion et amertume.
 
 <!-- p. 70 -->
-<!-- entete-page: - 70 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 Il y a deux ans, nous avions adopté la proposition de loi de Jean-Léonce Dupont instaurant la sélection à l’entrée du master. Aujourd’hui, il s’agit d’instaurer la sélection à l’entrée en licence. Car, ne nous cachons pas derrière notre petit doigt, c’est la quasi-totalité des mentions de licence qui vont devenir sélectives ! J’y suis favorable, même si je regrette les pudeurs du Gouvernement à prononcer le mot fatidique de « sélection ».
 
@@ -1602,7 +1537,6 @@ L’article 1er donne une base législative à Parcoursup. Je vous avouerai que 
 J’ai néanmoins trois inquiétudes. La première tient à la vitesse avec laquelle cette réforme a été menée. Certes, le Gouvernement n’avait pas le choix, la Commission nationale de l’informatique et des libertés (CNIL) et le Conseil d’État l’ayant mis en demeure de changer le système d’entrée à l’université dès la prochaine rentrée. Mais quelque 830 000 candidats vont essuyer les plâtres d’un dispositif, qui, manifestement, ne fait pas l’unanimité : le nombre de vœux est jugé trop limitant, et a déjà dû être corrigé à la hausse avec l’apparition des « vœux multiples » et des « sous-vœux » ; la non-hiérarchisation des vœux multipliera les examens de dossiers dans les établissements, plus de 1 000 dossiers à étudier en moyenne par licence si chaque candidat formule seulement cinq vœux ; le mécanisme du « ruissellement » des places disponibles risque d’être terriblement anxiogène pour les 90 % des candidats sans réponse positive dans les premières semaines et qui seront « en attente ». Il faut d’ailleurs espérer que les meilleurs candidats répondront suffisamment vite pour libérer les places afin que tous soient inscrits avant la fin juillet, et à tout le moins avant la rentrée universitaire. Que d’embouteillages, de files d’attente et d’anxiété !
 
 <!-- p. 71 -->
-<!-- entete-page: EXAMEN EN COMMISSION - 71 - -->
 
 Ma seconde inquiétude tient aux places qui devront être ouvertes à la prochaine rentrée. Pour 30 000 candidats supplémentaires attendus l’an prochain, le Gouvernement prévoit l’ouverture de 22 000 places. Certes, 135 000 places étaient restées vacantes à la fin d’APB 2017, mais je demande au Gouvernement d’être particulièrement vigilant sur les ouvertures de places.
 
@@ -1615,7 +1549,6 @@ Ma troisième inquiétude concerne la procédure dite « du dernier mot au candi
 L’article 4 crée une contribution, acquittée par les étudiants et reversée aux établissements d’enseignement supérieur par les centres régionaux des œuvres universitaires et scolaires (CROUS). Cette contribution vise à financer l’accompagnement social, sanitaire, culturel et sportif des étudiants. Elle sera due chaque année, préalablement à leur inscription, par l’ensemble des étudiants, à l’exception des boursiers. Si le projet de loi initial prévoyait trois montants différents selon le niveau d’études, les députés ont fixé un montant unique de 90 euros. La contribution est assise sur le gain de pouvoir d’achat des étudiants entraîné par la suppression de la cotisation au régime de sécurité sociale étudiante, qui s’élève à 217 euros. De plus, elle remplacera des cotisations existantes, qui représentent aujourd’hui entre 7 et 21 euros par étudiant et par an.
 
 <!-- p. 72 -->
-<!-- entete-page: - 72 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 Parce qu’elle donnera des moyens supplémentaires aux CROUS et aux établissements pour améliorer la qualité de vie des étudiants, leur accès aux soins et aux activités culturelles et sportives, j’y suis favorable. Le point sensible est la répartition de la recette entre établissements, que je vous proposerai d’assoir sur le nombre d’étudiants inscrits, non sur le nombre de cotisations effectivement versées. La rédaction actuelle pénalise fortement les établissements accueillant un grand nombre de boursiers.
 
@@ -1630,7 +1563,6 @@ Le cadre a déjà sensiblement évolué en octobre 2015, avec l’adossement au 
 La fin du régime étudiant interviendra à la rentrée 2018 pour les nouveaux étudiants, qui resteront attachés au régime de leurs parents ; et à la rentrée 2019 pour les étudiants actuellement affiliés à la LMDE ou à l’une des dix mutuelles régionales, qui basculeront vers le régime général. Environ 600 salariés des mutuelles étudiantes seront transférés de plein droit au régime général. Parallèlement, la cotisation annuelle de 217 euros est supprimée pour tous les étudiants dès la rentrée 2018.
 
 <!-- p. 73 -->
-<!-- entete-page: EXAMEN EN COMMISSION - 73 - -->
 
 Tout en approuvant le principe de cette réforme, la commission des affaires sociales a adopté plusieurs ajustements. Le premier vise à consolider la représentation des étudiants au sein du nouveau dispositif. L’Assemblée nationale a introduit la participation au conseil de la Caisse nationale d’assurance maladie (CNAM), avec voix délibérative, d’un représentant des associations étudiantes. J’ai proposé de porter ce nombre à deux, afin de garantir un nécessaire pluralisme.
 
@@ -1645,7 +1577,6 @@ M. Pierre Ouzoulias. – Comme j’ai eu l’occasion de l’indiquer hier, à l
 Mme Sylvie Robert. – Nous partageons un certain nombre d’éléments contenus dans ce rapport : les craintes et doutes exprimés sur Parcoursup ; l’idée selon laquelle le dispositif des dix vœux élargira la sélection à l’ensemble des filières de formation ; la nécessité d’être vigilants sur la volonté du Gouvernement d’ouvrir des places supplémentaires, en particulier dans les sections de technicien supérieur (STS).
 
 <!-- p. 74 -->
-<!-- entete-page: - 74 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 Mais il est un préalable que nous ne partageons pas : le soutien au principe de sélection. Nous devons créer les meilleures conditions pour que les jeunes souhaitant entrer dans l’enseignement supérieur trouvent leur voie et réussissent. Je ne suis pas certaine que ce texte permettra d’atteindre un tel but !
 
@@ -1666,7 +1597,6 @@ Notre vote sur le texte est pour l’instant réservé.
 M. Laurent Lafon. – Ce projet de loi était une nécessité : un nouveau cadre s’imposait ! Cela a été fait dans un délai extrêmement court et, logiquement, suscite des inquiétudes quant à la mise en place... À nos yeux, ce texte a pourtant le mérite d’introduire une forme de sélection à l’entrée de l’université, ce qui constitue aussi une aide à l’orientation des jeunes bacheliers.
 
 <!-- p. 75 -->
-<!-- entete-page: EXAMEN EN COMMISSION - 75 - -->
 
 Comme pour tout texte, il ne faut pas attendre qu’il apporte la solution miracle à tous les maux de l’université. Mais il permet d’engager la réflexion dans deux grandes directions. Sur l’orientation, il faudra s’intéresser à l’orientation dès le lycée et durant le cycle universitaire. Sur l’organisation du cycle de la licence, il importe de bien orienter les jeunes et les préparer à l’entrée sur le marché du travail.
 
@@ -1689,7 +1619,6 @@ M. Jean-Claude Carle. – Le projet de loi réforme opportunément un système q
 Premièrement, il faut mieux prendre en compte l’insertion professionnelle, même si l’exercice est rendu plus complexe en raison des évolutions rapides de l’économie. N’oublions pas qu’un jeune Français sur quatre, au terme de ses études, commence par pousser la porte de Pôle emploi.
 
 <!-- p. 76 -->
-<!-- entete-page: - 76 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 Deuxièmement, on ne veut pas parler de sélection, mais celle-ci existe, qu’on le veuille ou non. Le système ne profite qu’à ceux qui savent ou à ceux qui ont. Ainsi un fils d’ouvrier a dix-sept fois moins de chances de préparer une grande école qu’un fils d’enseignant ou de cadre supérieur !
 
@@ -1706,7 +1635,6 @@ M. Jean-Pierre Leleux. – Après avoir remercié nos rapporteurs, je voudrais s
 Mme Annick Billon. – Pour moi, la sélection a toujours existé et je préfère une sélection sur dossier à une sélection par l’échec ! La plateforme Parcoursup va connaître des tensions, qui seront accentuées par l’absence de hiérarchisation. Que se passera-t-il, par exemple, si un étudiant brillant ayant déjà reçu neuf réponses positives est en attente d’une dixième réponse, qui l’intéresse au plus haut point ? Il bloquera les autres !
 
 <!-- p. 77 -->
-<!-- entete-page: EXAMEN EN COMMISSION - 77 - -->
 
 Tous les parents ayant eu à utiliser APB ont vécu un véritable parcours du combattant. Pour avoir une enfant qui commence la procédure par Parcoursup, j’ai également une impression de très grande complexité. Or les futurs bacheliers ne seront pas accompagnés de la même manière dans tous les lycées et tous les professeurs n’accepteront pas de faire le service après-vente de la plateforme.
 
@@ -1723,7 +1651,6 @@ Enfin, s’agissant des filières à développer, il nous faut certes plus d’i
 M. Max Brisson. – Ce projet de loi laisse un sentiment d’inachevé. Certes, il améliore sur le plan technique un système à bout de souffle, mais la réflexion de fond fait cruellement défaut, notamment sur la rénovation de la place du lycée, conçu comme un aboutissement – l’achèvement du second cycle – plus que comme la préparation d’un cycle à venir. C’est bien l’articulation lycée-licence qui pose problème ! Le texte ne s’attaque pas non plus à la question de la place des bacs technologiques et professionnels. C’est quand elle est déguisée que la sélection sociale est la plus forte. Clarté et transparence sont donc souhaitables.
 
 <!-- p. 78 -->
-<!-- entete-page: - 78 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 Enfin, j’attire votre attention sur l’existence, dans notre pays, d’une orientation très sexuée : peu de filles dans les filières scientifiques, un très faible contingent de garçons dans les filières littéraires. Encore une question qui n’est pas traitée dans ce projet de loi.
 
@@ -1742,7 +1669,6 @@ En outre, il faut plus de précisions sur l’accès des bacheliers technologiqu
 Autre question, les passerelles. Le fonctionnement tubulaire de la formation universitaire ne concède aucun droit à l’erreur. Je ne comprends pas pourquoi il est par exemple si difficile de passer d’un cursus de médecine à un cursus de pharmacie.
 
 <!-- p. 79 -->
-<!-- entete-page: EXAMEN EN COMMISSION - 79 - -->
 
 Le baccalauréat est effectivement, non pas un acte conclusif du cycle secondaire, mais une passerelle vers l’enseignement supérieur. Le sujet de la réforme du baccalauréat n’est pas assez marqué dans le texte. L’année de césure, qui peut apporter de l’oxygène, est aussi un thème important. Quid enfin de la mobilité internationale ou de l’accompagnement des étudiants en situation de handicap ?
 
@@ -1763,7 +1689,6 @@ Nous devons être attentifs sur le lien avec la réforme du baccalauréat car il
 Laurent Lafon s’est interrogé sur la sélection en première année. Nous devrons remettre l’étudiant au centre du dispositif. Les bacs technologiques et professionnels risquent d’être les grands perdants de cette réforme. Guy-Dominique Kennel en a beaucoup parlé depuis plusieurs années.
 
 <!-- p. 80 -->
-<!-- entete-page: - 80 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 Nous devons donner des places à ces étudiants et permettre aux bacheliers professionnels de s’orienter vers les STS et aux bacheliers technologiques d’aller vers les IUT.
 
@@ -1782,7 +1707,6 @@ Nous avons reçu le président de la conférence des doyens de sciences et techn
 Max Brisson a raison de parler d’une sélection déguisée : mieux vaudrait qu’elle soit affichée. N’oublions pas non plus l’autocensure d’élèves qui n’osent s’orienter vers certaines formations, car les enseignants ou leur famille le leur décommandent.
 
 <!-- p. 81 -->
-<!-- entete-page: EXAMEN EN COMMISSION - 81 - -->
 
 Le Gouvernement prévoit 950 millions d’euros supplémentaires en cinq ans pour l’université, monsieur Assouline. À nous d’être vigilants pour faire en sorte que cet argent soit bien utilisé. C’est ce que nous avions d’ailleurs fait lorsque nous avons refusé de voter le projet de loi de finances pour 2017.
 
@@ -1807,7 +1731,6 @@ Pour ce qui concerne le pouvoir d’achat des étudiants de moins de 20 ans, ils
 Mme Catherine Morin-Desailly, présidente. – Sur la question du handicap, vous savez que nous sommes extrêmement vigilants.
 
 <!-- p. 82 -->
-<!-- entete-page: - 82 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 M. Jacques Grosperrin, rapporteur. – Le texte prévoit que les étudiants en situation de handicap pourront être inscrits dans un établissement proche de chez eux.
 
@@ -1830,7 +1753,6 @@ L’amendement COM-54 est adopté.
 Mme Frédérique Gerbaud, rapporteure pour avis. – L’Assemblée nationale a complété le texte du projet de loi afin de souligner la nécessité d’associer l’ensemble des acteurs à la mise en œuvre des actions de prévention en direction des jeunes. Si le texte adopté répond à un objectif louable, il reste imprécis sur le cadre général de cette concertation.
 
 <!-- p. 83 -->
-<!-- entete-page: EXAMEN EN COMMISSION - 83 - -->
 
 L’amendement COM-55 précise ce cadre de pilotage, qui a notamment vocation à conjuguer les orientations de la stratégie nationale de santé et la prise en compte des spécificités de la vie étudiante dans la conduite des actions à destination des étudiants.
 
@@ -1867,7 +1789,6 @@ M. Jacques Grosperrin, rapporteur. – L’amendement COM-32 est rédactionnel :
 L’amendement COM-32 est adopté.
 
 <!-- p. 84 -->
-<!-- entete-page: - 84 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 M. Jacques Grosperrin, rapporteur. – L’amendement COM-33 supprime des précisions qui n’ont pas leur place dans un texte législatif. En vertu du principe législatif d’autonomie, il convient de laisser aux établissements d’enseignement supérieur, dans la mise en place du dispositif d’orientation et d’information imposé par la loi, la liberté d’impliquer les catégories de personnels qu’ils souhaitent.
 
@@ -1886,7 +1807,6 @@ L’alinéa 5 de l’article prévoit que les « caractéristiques » de chaque 
 Le terme générique de caractéristiques des formations a été choisi à dessein, pour pouvoir englober de très nombreuses informations sans avoir ni à les lister toutes, ni à compléter trop souvent cette liste. Je pense que c’est de bonne légistique et je ne suis donc pas favorable à ce que l’on détaille la liste des caractéristiques au niveau de la loi.
 
 <!-- p. 85 -->
-<!-- entete-page: EXAMEN EN COMMISSION - 85 - -->
 
 Mon avis est donc défavorable à cet amendement ainsi qu’aux deux autres, car ils sont satisfaits.
 
@@ -1913,7 +1833,6 @@ M. Jacques Grosperrin, rapporteur. – L’amendement COM-3 propose d’inscrire
 Il ne semble pas nécessaire de le prévoir, la loi semble suffisamment claire à cet égard : « l’inscription peut (...) être subordonnée à l’acceptation (...) » ce qui signifie bien que sans acceptation, il n’y aura pas d’inscription :
 
 <!-- p. 86 -->
-<!-- entete-page: - 86 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 ces dispositifs de remédiation sont bien obligatoires dès lors qu’ils sont prescrits. Je vous renvoie également au point 9 de l’avis du Conseil d’État sur ce projet de loi qui considérait que le texte était suffisamment clair sur ce point. Je suis donc défavorable à cet amendement car il est satisfait.
 
@@ -1940,7 +1859,6 @@ M. Jacques Grosperrin, rapporteur. – L’amendement de Cédric Villani adopté
 L’amendement COM-31 supprime les mots « présenté de manière synthétique » pour que le cahier des charges soit communiqué tel quel, sans résumé ni synthèse, de façon à assurer une transparence totale.
 
 <!-- p. 87 -->
-<!-- entete-page: EXAMEN EN COMMISSION - 87 - -->
 
 En matière de codes sources et d’algorithmes utilisés dans les prises de décisions administratives, il y a un équilibre à trouver entre transparence et intelligibilité pour le grand public. Je pense que l’amendement de M. Villani permettait un tel équilibre, d’où mon avis défavorable.
 
@@ -1973,7 +1891,6 @@ Mme Dominique Vérien. – Qui décide d’ouvrir plus de places dans les filiè
 Mme Annick Billon. – Les métiers de demain ne sont pas connus. Comment anticiper ces formations ?
 
 <!-- p. 88 -->
-<!-- entete-page: - 88 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 M. Pierre Ouzoulias. – Ce dispositif existe en médecine : c’est le numerus clausus, et on en connait le résultat.
 
@@ -2002,7 +1919,6 @@ L’amendement COM-5 n’est pas adopté.
 M. Jacques Grosperrin, rapporteur. – L’amendement COM-6 prévoit que le pourcentage maximal de candidats hors académie accueillis dans l’académie de Paris soit fixé, non pas par l’autorité académique compétente, mais par le ministre chargé de l’enseignement supérieur. Il s’agit vraisemblablement de permettre de fixer un quota supérieur permettant aux non-parisiens d’Ile de France mais aussi de toutes les autres régions de France de candidater plus facilement dans les formations parisiennes.
 
 <!-- p. 89 -->
-<!-- entete-page: EXAMEN EN COMMISSION - 89 - -->
 
 Il ne semble pas justifié de dessaisir l’autorité académique de Paris au profit du ministre pour la fixation du quota de candidats hors académie. En outre, il est prévu à l’alinéa 13 que « pour les formations dont le bassin de recrutement diffère de l’académie, le ministre (...) détermine la zone géographique de résidence des candidats prise en compte en lieu et place de l’académie ». Cette disposition permettra, formation par formation, et en Ile-de-France tout particulièrement, que le ministre définisse les zones géographiques sur lesquelles s’appliqueront les quotas résidents/non-résidents. Avis défavorable à cet amendement largement satisfait.
 
@@ -2023,7 +1939,6 @@ M. Jacques Grosperrin, rapporteur. – L’amendement COM-40 actualise la liste 
 Il précise aussi que font également partie de ces formations autorisées à opérer une sélection l’ensemble des formations de l’enseignement supérieur dispensées dans les lycées, afin de lever une ambiguïté de rédaction dans la première partie de la phrase qui mentionne explicitement les sections de techniciens supérieurs, mais ne mentionne qu’en creux les classes préparatoires aux grandes écoles (CPGE) par la mention « écoles et préparations à celles-ci ».
 
 <!-- p. 90 -->
-<!-- entete-page: - 90 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 M. Pierre Ouzoulias. – Cet amendement explicite très bien le projet politique de la ministre, qu’hypocritement elle ne veut pas annoncer. Aujourd’hui, 52 % des filières sont sélectives, demain ce sera 100 %. Je voterai bien sûr contre cet amendement.
 
@@ -2048,7 +1963,6 @@ M. Jacques Grosperrin, rapporteur. – Je partage l’inquiétude de mes collèg
 C’est pourquoi je propose deux amendements qui visent l’un à réinsérer l’établissement dans le dialogue entre le recteur et l’étudiant et l’autre à prévoir que l’inscription dans la formation nécessite l’accord de l’établissement. J’invite donc les auteurs de cet amendement à le retirer au profit de mes deux amendements COM-42 et COM-43, dont l’un est identique à l’un des leurs, car nous partageons la même volonté.
 
 <!-- p. 91 -->
-<!-- entete-page: EXAMEN EN COMMISSION - 91 - -->
 
 #### M. Stéphane Piednoir. – Je le retire.
 
@@ -2081,7 +1995,6 @@ M. Antoine Karam. – Avec cet amendement, je crains que les recteurs perdent de
 M. Jacques Grosperrin, rapporteur. – Adressez-vous au Gouvernement si vous craignez une usine à gaz, madame Laborde. En outre, il faut redonner le pouvoir aux universités avec ce droit de véto :
 
 <!-- p. 92 -->
-<!-- entete-page: - 92 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 c’est à elles de dire si les capacités de l’élève sont en adéquation avec la formation qu’il souhaite suivre.
 
@@ -2118,7 +2031,6 @@ L’amendement COM-46 prévoit donc un rapport de bilan de Parcoursup.
 Il sera proposé en conséquence, dans un autre amendement, de supprimer l’article 7 qui prévoyait un bilan global de la loi.
 
 <!-- p. 93 -->
-<!-- entete-page: EXAMEN EN COMMISSION - 93 - -->
 
 Mme Sylvie Robert. – Il est dommage de ne pas prévoir un rapport global sur cette loi.
 
@@ -2149,7 +2061,6 @@ L’amendement COM-10 n’est pas adopté.
 M. Jacques Grosperrin, rapporteur. – L’amendement COM-11 demande un rapport du Gouvernement au Parlement sur l’orientation avec des focus particuliers. Sur le fond, comment ne pas y être favorable, d’autant que ces propositions sont directement issues de la mission d’information de notre commission, dont notre collègue Guy-Dominique Kennel était le rapporteur ? Ces propositions n’ont pas pu être reprises sous forme d’amendement parlementaire dans ce texte en raison des rigueurs de l’article 40 mais la prochaine réforme de la formation professionnelle et de l’apprentissage sera certainement l’occasion de faire avancer ces sujets qui nous tiennent à cœur.
 
 <!-- p. 94 -->
-<!-- entete-page: - 94 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 Malheureusement sur la forme, nous sommes régulièrement défavorables aux demandes de rapport du Gouvernement au Parlement sur des sujets sur lesquels le Parlement peut s’autosaisir.
 
@@ -2182,7 +2093,6 @@ L’article 2 ter (nouveau) est adopté dans la rédaction issue des travaux de 
 M. Jacques Grosperrin, rapporteur. – L’amendement COM-12 demande un rapport du Gouvernement au Parlement sur l’opportunité de rendre obligatoire la réalisation d’un semestre dans un pays étranger au cours du deuxième cycle. Sur le fond, nous sommes tous d’accord pour dire que les expériences internationales sont extrêmement enrichissantes mais je m’interroge sur l’opportunité de rendre obligatoire cette mobilité.
 
 <!-- p. 95 -->
-<!-- entete-page: EXAMEN EN COMMISSION - 95 - -->
 
 Sur la forme, nous sommes régulièrement défavorables aux demandes de rapports adressées au Gouvernement sur des sujets sur lesquels le Parlement pourrait s’autosaisir.
 
@@ -2209,7 +2119,6 @@ M. Jacques Grosperrin, rapporteur. – L’amendement COM-49 intègre les étudi
 L’amendement COM-49 est adopté.
 
 <!-- p. 96 -->
-<!-- entete-page: - 96 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 M. Jacques Grosperrin, rapporteur. – Les amendements COM-17 et COM-18 confient aux CROUS la charge de déterminer le taux et l’assiette de la contribution, qui pourra varier dans chaque région. La contribution étant une imposition de toute nature au sens de l’article 34 de la Constitution, il appartient au législateur d’en fixer le taux et l’assiette. De plus, ces amendements complexifieraient un dispositif qui gagnerait à être le plus simple possible.
 
@@ -2242,7 +2151,6 @@ L’amendement COM-21 devient sans objet.
 L’article 5 est adopté dans la rédaction issue des travaux de la commission.
 
 <!-- p. 97 -->
-<!-- entete-page: EXAMEN EN COMMISSION - 97 - -->
 
 #### Article 5 bis (nouveau)
 
@@ -2349,12 +2257,10 @@ Le projet de loi est adopté dans la rédaction issue des travaux de la commissi
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: - 100 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 La réunion est close à midi quinze.
 
 <!-- p. 101 -->
-<!-- entete-page: EXAMEN EN COMMISSION - 101 - -->
 
 ### Audition de Mme Frédérique Vidal, Ministre de l’enseignement supérieur, de la recherche et de l’innovation
 
@@ -2375,7 +2281,6 @@ Mme Frédérique Vidal, ministre de l’enseignement supérieur, de la recherche
 Vous savez tous à quelles difficultés nous avons été confrontés lors de la campagne 2017 d’Admission post-bac (APB). Le système en vigueur, très injuste, a été déclaré illégal, la Commission nationale de l’informatique et des libertés (CNIL) ayant mis en demeure le Gouvernement, en septembre dernier, de renoncer à toute forme de traitement automatisé pour décider de l’affectation des étudiants et le Conseil d’État ayant annulé, en décembre dernier, la circulaire permettant le recours au tirage au sort.
 
 <!-- p. 102 -->
-<!-- entete-page: - 102 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 Nous faisons donc face à une situation juridique unique : le droit en vigueur n’est plus applicable en l’état et nous devons définir un nouveau cadre légal de toute urgence. Toutefois, cela ne doit pas nous priver des apports d’une discussion au Sénat et il importe que nous travaillions ensemble.
 
@@ -2394,7 +2299,6 @@ Notre ambition est donc de permettre à un maximum de jeunes d’obtenir un dipl
 Le dispositif proposé est le fruit d’une vaste concertation, ayant réuni, pendant trois mois, acteurs de la communauté de l’enseignement supérieur, parents, étudiants, syndicats, etc. Plus de 55 réunions bilatérales et 11 groupes de travail ont été organisés, représentant plusieurs centaines d’heures de discussion. Nous nous sommes ainsi assurés que les mesures proposées seraient applicables.
 
 <!-- p. 103 -->
-<!-- entete-page: EXAMEN EN COMMISSION - 103 - -->
 
 Je me suis également beaucoup inspirée des différents travaux et rapports traitant de la question. Je pense notamment aux travaux conduits au Sénat durant les trois dernières années : M. le rapporteur évoquait déjà la notion de prérequis dans un rapport budgétaire ; M. Guy-Dominique Kennel a beaucoup travaillé sur la question de l’orientation ; Mme Catherine Procaccia a fait adopter au Sénat, en 2014, une proposition de loi tendant à réformer le système de sécurité sociale des étudiants ; M. Jean-Léonce Dupont avait abordé ces différents sujets au sein de votre commission.
 
@@ -2417,7 +2321,6 @@ Le principal dispositif permettant d’informer et d’orienter les étudiants e
 Les caractéristiques, comme les attendus, sont des outils d’information, non de sélection. Il s’agit de permettre aux étudiants de faire un choix parfaitement éclairé.
 
 <!-- p. 104 -->
-<!-- entete-page: - 104 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 Les attendus nationaux, publiés dès décembre dernier, sont désormais accessibles sur Parcoursup. La plateforme, qui présente actuellement 13 000 formations, devra référencer l’ensemble des formations à l’horizon de 2020.
 
@@ -2440,7 +2343,6 @@ Nous avons également prévu un nombre de places limité pour les étudiants sou
 Plusieurs amendements adoptés à l’Assemblée nationale ont permis de régler les situations spécifiques des étudiants ultramarins, des Français de l’étranger, des ressortissants étrangers ainsi que des étudiants ne disposant pas de la formation souhaitée dans leur académie ou à proximité.
 
 <!-- p. 105 -->
-<!-- entete-page: EXAMEN EN COMMISSION - 105 - -->
 
 Tous seront réputés être issus de l’académie au sein de laquelle la formation demandée est située.
 
@@ -2459,7 +2361,6 @@ Il nous semble, par ailleurs, qu’on ne peut aborder la question de la réussit
 Nous supprimons la délégation de gestion au titre du régime de sécurité sociale étudiant et prévoyons une bascule de l’ensemble des étudiants vers le régime général à la rentrée de 2019, reprenant ainsi une position constante du Sénat depuis 2012. La cotisation de 217 euros sera supprimée dès la rentrée de 2018 et les professionnels des mutuelles étudiantes pourront être transférés vers les caisses primaires d’assurance maladie (CPAM).
 
 <!-- p. 106 -->
-<!-- entete-page: - 106 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 Nous instituons une contribution destinée à favoriser l’accompagnement social, sanitaire, culturel et sportif des étudiants. Il s’agit, non pas d’un droit d’inscription supplémentaire, mais d’une contribution au service de la vie étudiante demandée à tout étudiant, collectée via le centre régional des œuvres universitaires et scolaires (CROUS) et reversée aux établissements porteurs des projets. Parmi les actions financées, celles qui concernent la santé et la prévention chez les étudiants seront mises en avant.
 
@@ -2482,7 +2383,6 @@ Je suis également inquiet des modalités de fonctionnement retenues pour Parcou
 Vous avez prévu une accélération progressive du calendrier. Mais quel sort sera réservé à un étudiant n’ayant pas répondu dans les 24 heures, parce qu’à la fin du mois de juillet, il séjourne dans une zone blanche ?
 
 <!-- p. 107 -->
-<!-- entete-page: EXAMEN EN COMMISSION - 107 - -->
 
 Il aurait été plus efficace de revenir, pour les derniers tours d’affectation, à un algorithme avec des choix hiérarchisés.
 
@@ -2501,7 +2401,6 @@ Les algorithmes développés par les établissements sont un sujet qui nous pré
 Vous évoquiez la possibilité pour les recteurs de « rattraper » un élève et le droit à poursuivre ses études. L’année dernière, chaque élève devait choisir au moins une filière de licence non sélective – une « pastille verte ». Ces filières se sont retrouvées saturées. Un maximum de bacheliers professionnels ou technologiques souhaite faire un IUT ou un BTS des filières sélectives ; ils peuvent donc n’obtenir aucune réponse positive. Or il y avait plus de 9 000 places libres dans les BTS en France en septembre dernier car il y a de très nombreux BTS. La plateforme gère 13 500 formations. Ce sujet doit être traité. Les recteurs savent en temps réel où sont les places. Nous avons prévu une enveloppe financière pour qu’ils proposent le suivi d’une formation loin du domicile couplée avec un logement dans une résidence du CROUS.
 
 <!-- p. 108 -->
-<!-- entete-page: - 108 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 Hiérarchiser en fin de procédure était une possibilité que nous aurions pu suivre, mais il nous est interdit de prendre une décision ne relevant que d’un algorithme. Nous n’avons pas voulu prendre ce risque. Nous sommes observés et devons être clairs par rapport à la loi Informatique et Libertés. Nous avons nommé un comité scientifique et éthique, afin d’améliorer la plateforme. Ce sujet ne relève pas du législatif.
 
@@ -2520,7 +2419,6 @@ Je regrette que vous n’encouragiez pas à la mobilité. Certes, des bourses on
 Mme Catherine Morin-Desailly, présidente. – L’excellent rapport de M. Guy-Dominique Kennel est le fruit des travaux du groupe de travail de notre commission, qui était présidé par Jacques-Bernard Magner.
 
 <!-- p. 109 -->
-<!-- entete-page: EXAMEN EN COMMISSION - 109 - -->
 
 Mme Sylvie Robert. – Lorsqu’on change un article du code de l’éducation, le débat sur la sélection ou l’absence de sélection ne se pose même pas. En responsabilité, le groupe socialiste et républicain se doit de participer au mieux à la construction de ce texte…
 
@@ -2541,7 +2439,6 @@ Quels moyens financiers le Gouvernement prévoit-il pour les universités afin d
 La possibilité pour des étudiants de réaliser une première année de césure mécontentera ceux qui n’ont pu accéder à cette filière. Comment se passera leur retour et à quel niveau ? Je crains que le nombre de demandes soit limité si aucune bourse n’est prévue pour cette année de césure ou si les boursiers ne peuvent garder la leur…
 
 <!-- p. 110 -->
-<!-- entete-page: - 110 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 M. Laurent Lafon. – Je partage l’inquiétude sur les bacs technologiques et professionnels, notamment à long terme. Une sélection se développe dans les filières sous tension. Une inscription des bacheliers professionnels à l’université n’est pas satisfaisante s’ils n’ont aucune chance de réussite. Où vont-ils s’inscrire ultérieurement ? Les places ne vont pas s’ouvrir miraculeusement.
 
@@ -2556,7 +2453,6 @@ Mme Colette Mélot. – Le groupe Les Indépendants – République et Territoir
 Tant que l’orientation ne sera pas réalisée très en amont, il n’y aura pas de résultat parfait. Améliorons l’existant. Je m’inquiète pour les bacs professionnels et technologiques. Faisons preuve de pédagogie. Il ne faut pas que certains se précipitent sur des filières plus adaptées aux titulaires d’un bac professionnel.
 
 <!-- p. 111 -->
-<!-- entete-page: EXAMEN EN COMMISSION - 111 - -->
 
 J’ai été surprise à la lecture de l’article 28 du projet de loi relatif au droit à l’erreur, qui prévoit l’habilitation du Gouvernement à prendre par ordonnances des dispositions expérimentales pour dix ans de regroupement d’établissements d’enseignement supérieur et de recherche.
 
@@ -2569,7 +2465,6 @@ Mme Frédérique Vidal, ministre. – Sur les attendus, je vous confirme qu’il
 Que les conseils d’administration des universités votent les attendus relève du fonctionnement normal d’une université. Avant la transmission de documents au ministère, les instances les valident. Cela n’implique pas que ces attendus s’appliquent réellement. À partir du 31 mars, si la loi est votée, ce sont les attendus nationaux qui s’appliqueront ; ils pourront éventuellement être précisés localement. Les recteurs, garants de l’État par rapport aux présidents des universités, sont aussi chanceliers des universités. Levons toute confusion : le BAFA et les certifications payantes ne feront pas partie des attendus, ce sera refusé. Les attendus seront nationaux car les diplômes sont nationaux. Ils ont un rôle purement informatif et ne constituent en aucun cas une liste de critères de sélection, comme vous vous acharnez parfois à le faire croire. Parcoursup est une plateforme d’orientation, où sont inscrits les vœux. Elle ne dépend ni de la précédente loi, ni du code de l’éducation, ni de la future loi, car les textes actuels prévoient une « procédure d’inscription nationale » et c’est bien ce que nous avons mis en place avec Parcoursup.
 
 <!-- p. 112 -->
-<!-- entete-page: - 112 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 Des précisions locales sont possibles : certaines universités sont plus exigeantes. Le territoire académique n’est qu’un territoire de référence ; il n’interdit pas que les recteurs se parlent au sein d’une région académique, afin de proposer ailleurs une affectation.
 
@@ -2582,7 +2477,6 @@ Par amendement, 20 millions d’euros ont été ajoutés au budget, soit 34 mill
 Malheureusement, les universités ont négocié leur masse salariale au moment de leur autonomie. Leur budget leur est affecté par le ministère, transite par lui, et donc la masse salariale des personnels fonctionnaires de l’État n’est pas considérée comme relevant du titre 2. Les établissements d’enseignement supérieur ont supporté les décisions concernant la masse salariale des fonctionnaires sans que cela soit compensé. Aujourd’hui tous les établissements sont en-deçà du plafond d’emplois, mais sont contraints par leur masse salariale. Nous avons besoin d’investissements de masse salariale. La majorité des 500 millions d’euros budgétés est sécurisée sur la masse salariale, car une fongibilité est ensuite permise vers les investissements et le fonctionnement, et non l’inverse. Les universités pourront donc recruter.
 
 <!-- p. 113 -->
-<!-- entete-page: EXAMEN EN COMMISSION - 113 - -->
 
 L’orientation, sujet important, fait l’objet d’une concertation avec le ministère de l’éducation nationale. Il faudrait inscrire l’orientation dès la classe de seconde comme un objectif du lycée, pour construire une véritable orientation, avec du temps et de la méthode. Les Fiches Avenir existaient déjà, mais n’étaient pas utilisées : les équipes évaluaient les notes et non les compétences. Nous espérons que la loi aura un effet rétroactif, et que les enseignants du secondaire examineront ces compétences. Cela prendra effet avec la réforme du lycée et du baccalauréat. Nous avons choisi de partir du supérieur pour voir comment les lycéens y parviennent plutôt que de fonder notre réflexion à partir du lycée… Oui, une orientation ne se décide pas en quinze jours. Il faut former les professeurs. Par ailleurs, la nouvelle loi fixera l’existence de commissions mixtes entre le scolaire et le supérieur.
 
@@ -2595,7 +2489,6 @@ Mme Maryvonne Blondin. – Sur les articles 3 et 4 du projet de loi sur la vie �
 J’ai rencontré des représentants du service interuniversitaire de médecine préventive et de promotion de la santé (SIUMPPS). Une cotisation de 5,1 euros est prévue pour la médecine préventive. Auparavant, les étudiants se rendaient à l’université pour des actions de prévention. Aujourd’hui, ils sont dans l’expectative. Dans certaines régions, une convention entre l’agence régionale de santé (ARS) et le rectorat existe, mais fonctionne plus ou moins bien. Le personnel médical du SIUMPPS est souvent en nombre insuffisant. Les étudiants étrangers de l’université de Bretagne occidentale proviennent de cent onze pays différents, c’est beaucoup. Auparavant, la visite médicale était réalisée par l’Office français de l’immigration et de l’intégration (OFII). Désormais, elle est réalisée par des médecins universitaires, qui n’ont pas les moyens de la faire correctement.
 
 <!-- p. 114 -->
-<!-- entete-page: - 114 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 Les cordées de la réussite et le continuum lycée-université perdurent-ils ?
 
@@ -2616,7 +2509,6 @@ M. Jean-Claude Carle. – Je vous remercie d’avoir eu le courage de mettre fin
 Je m’interroge quand vous affirmez que le diplôme protège. Ce discours, que l’on entend depuis plusieurs années, est dangereux. Effectivement, un jeune diplômé trouve plus facilement un emploi qu’un jeune sans diplôme, mais ces emplois sont souvent sous-qualifiés et auraient pu être occupés par des jeunes moins diplômés. Ne vaudrait-il pas mieux s’orienter vers des parcours plus itératifs ?
 
 <!-- p. 115 -->
-<!-- entete-page: EXAMEN EN COMMISSION - 115 - -->
 
 Mme Claudine Lepage. – La question des Français de l’étranger a, semble-t-il, été réglée à l’Assemblée nationale. Dans le paragraphe consacrant une relative liberté des candidats Français de l’étranger en matière de choix de leur lieu d’études, il est fait allusion à leur académie de résidence. Cela me semble engendrer une contradiction. Si le jeune Français de l’étranger ne reçoit aucune réponse positive, où sera-t-il affecté puisqu’il n’est domicilié dans aucune académie ? Qu’en sera-t-il s’il refuse la proposition du recteur ? Pouvez-vous me confirmer que tous les étudiants, y compris les Français de l’étranger et les étrangers venant étudier en France, seront affiliés à la sécurité sociale ?
 
@@ -2635,7 +2527,6 @@ La CNIL a demandé qu’aucune décision juridique ne soit prise sur la base d�
 Le système est robuste et a été testé. Nous avons procédé à des simulations, notamment de crise.
 
 <!-- p. 116 -->
-<!-- entete-page: - 116 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 S’agissant du goulet d’étranglement, celui-ci existe déjà. À la fin de chaque année universitaire, environ 150 000 étudiants de première année se réorientent et recommencent entièrement leur cursus. C’est pourquoi, l’an dernier, la plateforme a dû gérer 650 000 bacheliers et 150 000 réorientations, soit 800 000 dossiers.
 
@@ -2648,7 +2539,6 @@ Les évolutions concernant les Français de l’étranger ont été apportées p
 Dans le cadre de la préparation à la mutation des métiers, je travaille avec les établissements à la multiplication des conseils de perfectionnement, mais cela ne relève pas de la loi. Pour pouvoir proposer des modules plus professionnalisants en licence, par exemple, il faut disposer de prescripteurs capables d’identifier les bonnes formations, notamment celles qui permettront d’anticiper les mutations. De la même manière que nous fluidifions le lien entre les enseignements secondaire et supérieur, nous devons fluidifier le lien entre l’enseignement supérieur et l’emploi, l’insertion professionnelle figurant parmi les quatre missions des universités.
 
 <!-- p. 117 -->
-<!-- entete-page: LISTE DES PERSONNES ENTENDUES - 117 - -->
 
 # LISTE DES PERSONNES ENTENDUES
 
@@ -2687,7 +2577,6 @@ Dans le cadre de la préparation à la mutation des métiers, je travaille avec 
 -CGT-FERC Sup : Mme Marie BUISSON, Secrétaire générale et M. Vincent MARTIN - SUPAUTONOMIE-FO : M. Michel GAY, Secrétaire général - SNESUP FSU : M. Hervé CHRISTOFOL, Secrétaire général
 
 <!-- p. 118 -->
-<!-- entete-page: - 118 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 -Sup-Recherche UNSA : M. Stéphane LEYMARIE, Secrétaire général - QSF : M. Claudio GALDERISI, Président - SGEN/CFDT : MM. Franck LOUREIRO, Secrétaire général adjoint et Alexis TORCHET - Fédération Sud-Éducation : Mme Julie Le MAZIER et M. Joël POTHIER
 
@@ -2714,7 +2603,6 @@ Dans le cadre de la préparation à la mutation des métiers, je travaille avec 
 - Ministère de l’éducation nationale : M. Philippe LEBRETON, Adjoint à la cheffe du bureau de l’orientation et de l’insertion professionnelle et Mme Catherine VIEILLARD, Sous-directrice des lycées et de la formation professionnelle tout au long de la vie
 
 <!-- p. 119 -->
-<!-- entete-page: LISTE DES PERSONNES ENTENDUES - 119 - -->
 
 - Organisations professionnelles :
 
@@ -2733,12 +2621,10 @@ Dans le cadre de la préparation à la mutation des métiers, je travaille avec 
 - M. Bernard KOEHRET, Professeur émérite, concepteur du portail Admission Post-Bac
 
 <!-- p. 121 -->
-<!-- entete-page: ANNEXE - 121 - -->
 
 # ANNEXE
 
 <!-- p. 123 -->
-<!-- entete-page: ANNEXE - 123 - -->
 
 Paris, le 16 novembre 2017
 
@@ -2757,7 +2643,6 @@ Cette preuve vaut qualification générale mais elle n’emporte pas nécessaire
 Rares sont les pays dans lesquels une qualification générale suffit pour s’inscrire dans l’université et la filière de son choix dans la limite des places disponibles. Avant même de pouvoir candidater et sans même entrer dans un processus sélectif, l’étudiant doit souvent faire preuve d’autres prérequis ou aptitudes spécifiques propres à attester de sa capacité à réussir dans un parcours donné à l’université. Le plus souvent il faut que le choix de la formation supérieure soit cohérent avec le profil des études secondaires (filière, options).
 
 <!-- p. 124 -->
-<!-- entete-page: - 124 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 Les Pays-Bas poussent particulièrement loin l’articulation entre l’enseignement secondaire et l’enseignement supérieur, ce qui a pour conséquence de lier nettement l’admission dans les formations universitaires au parcours scolaire préalable. Il existe une distinction fondamentale entre les universités à vocation de recherche (wetenschappelijk onderwijs)1 et les écoles appliquées à vocation plus professionnelle (hoger beroepsonderwijs - HBO).2 Cette différence de vocation redouble une différence de statut et de prestige : les universités, qui n’ignorent pas les formations technologiques de pointe, sont plus cotées que les écoles supérieures professionnelles.
 
@@ -2770,7 +2655,6 @@ En outre, en-dehors de cette qualification générale, afin d’assurer l’adé
 [^1]: 1 9 universités générales, 3 universités de haut niveau spécialisées en technologie (Delft, Eindhoven, Twente) et une en agronomie à Wageningen. 2 Plus de 50 différentes écoles supérieures dans 7 domaines pour l’économie, les professions de santé, le professorat, les beaux-arts, l’agriculture, l’ingénierie et le secteur social. 3 Wet op hoger onderwijs en wetenschappelijk onderzoek (WHW) 2002 http://wetten.overheid.nl/BWBR0005682/2017-09-01 4 Regeling aanmelding en toelating hoger ondewijs 2014 http://wetten.overheid.nl/BWBR0035059/2017-09-29
 
 <!-- p. 125 -->
-<!-- entete-page: ANNEXE - 125 - -->
 
 En Autriche, conformément à la loi sur les universités du 9 août 20021,  l’accès à l’université nécessite une qualification générale pour les études universitaires (allgemeine Universitätsreife), des qualifications spéciales pour le cursus choisi, la maîtrise de la langue allemande autant qu’elle est nécessaire à la réussite du parcours de l’étudiant, l’aptitude (Eignung) artistique pour les études d’arts et l’aptitude sportive pour les études de sciences du sport, ainsi que l’aptitude au métier d’enseignant pour les parcours préparant au professorat (§63 Universitätsgesetz 2002).
 
@@ -2781,7 +2665,6 @@ Les qualifications spécifiques sont précisées dans un arrêté du ministre de
 1https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002128 2 UBVO 1998, version du 27 octobre 2017.
 
 <!-- p. 126 -->
-<!-- entete-page: - 126 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 pharmacie, de médecine humaine et vétérinaire, d’odontologie, de biomédecine et de biotechnologie (§65).1
 
@@ -2804,7 +2687,6 @@ Certaines formations requièrent des connaissances préalables supplémentaires,
 [^1]: 1 Pour certaines matières, la preuve n’a pas à être nécessairement apportée avant l’entrée à l’université mais elle peut être reportée jusqu’aux premiers examens (ex : géométrie descriptive pour dessin industriel) ou jusqu’à l’obtention du diplôme, qui en dépend (ex : géométrie descriptive pour les filières d’ingénieur, d’architecte, de métallurgie, de procédés industriels, etc.). 2 https://www.riksdagen.se/sv/dokument-lagar/dokument/svensk-forfattningssamling/hogskolelag-19921434_sfs-1992-1434 3 L’autorité de l’enseignement supérieur (Universitetskanslersämbetet – UKÄ) distingue l’admission (antagning), la qualification (behörighet) et la sélection (urval) des étudiants.
 
 <!-- p. 127 -->
-<!-- entete-page: ANNEXE - 127 - -->
 
 Dans les pays latins, l’articulation entre la qualification générale pour le supérieur, des prérequis spécifiques selon les filières et éventuellement une sélection par l’université, assez nettement marquée dans le modèle germanique-scandinave, est plus atténuée, sans qu’émerge un contre-modèle stable.
 
@@ -2817,7 +2699,6 @@ L’EBAU, qui remplace depuis 2017 l’ancienne épreuve de selectividad pour fi
 1 Ley orgánica 8/2013 para la mejora de la calidad educativa https://www.boe.es/diario_boe/txt.php?id=BOE-A-2013-12886 2 Il faut relever la force de l’enseignement supérieur privé en Espagne : il y existe 50 universités publiques et 26 universités privées.
 
 <!-- p. 128 -->
-<!-- entete-page: - 128 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 À l’issue de l’examen final, est calculée pour chaque candidat une note (calificación) composée à 60% de la moyenne des matières validées en contrôle continu et à 40% de l’examen final, sans les options. Cette note est indépendante de la formation universitaire demandée et de l’université souhaitée. Pour pouvoir accéder à l’enseignement supérieur, il faut au moins une note de 4/10 à l’EBAU et de 5/10 à la calificación. Ensuite, sont prises en compte les notes des options facultatives pour calculer la note d’admission, qui peut aller de 5/10 jusqu’à 14/10 grâce aux options libres. La pondération des notes d’option dépend à la fois des universités et, au sein d’une université, des cursus de licence visés.1 Autrement dit, en fonction de la pondération, pour un même étudiant, la note d’admission varie d’une université à l’autre et d’une licence à l’autre. Cette note d’admission permet un classement des étudiants qui entrent dans les formations en fonction de leur rang.
 
@@ -2830,7 +2711,6 @@ Pour la communauté française (Wallonie et universités francophones de Bruxell
 [^1]: 1 La formule est la suivante : note d’admission = calificación + a*M1 + b*M2, avec (M1, M2) les deux meilleures notes obtenues en option et (a,b) les coefficients de pondération retenus pour l’entrée dans telle licence de telle université Les valeurs de a et b ne pouvant être que 0,1 ou 0,2.
 
 <!-- p. 129 -->
-<!-- entete-page: ANNEXE - 129 - -->
 
 Il n’existe ni modèle latin, puisque la France, l’Italie et l’Espagne fonctionnent sur des principes entièrement différents, ni de modèle de pays francophone malgré les proximités avec la Belgique, comme l’illustre les particularités du modèle suisse. Les universités helvétiques dépendent de la loi du canton dans lequel elles se trouvent tandis que les écoles polytechniques fédérales sont soumises la législation fédérale. La loi fédérale sur l’encouragement des hautes écoles2 et la coordination dans le domaine suisse des hautes écoles du 30 septembre 20113  incite toutefois à la coordination entre hautes écoles en Suisse. À l’automne 2012, les hautes écoles de Suisse se sont regroupées pour fonder l’association swissuniversities, qui regroupe désormais trois anciennes associations de recteurs en une seule entité.
 
@@ -2841,7 +2721,6 @@ Le droit de postuler ouvert par l’un des diplômes d’études secondaires app
 [^1]: 1 De type général (aso), technique (tso), artistique (kso) ou professionnel (bso). 2 Ce terme inclut les universités cantonales et les écoles polytechniques fédérales (EPF), les hautes écoles spécialisées et les hautes écoles pédagogiques (article 2). 3 Entrée en vigueur le 1er janvier 2015.
 
 <!-- p. 130 -->
-<!-- entete-page: - 130 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 #### 2. Deux exemples de procédures d’affectation avec plateforme centralisée et dialogue avec les universités : le Royaume-Uni et l’Allemagne
 
@@ -2860,7 +2739,6 @@ L’attribution des places a lieu selon trois procédures différentes :
 - 60 % des places sont attribuées selon des critères de sélection propres à chaque université. L’étudiant voit sa candidature examinée via cette procédure seulement si les deux premières procédures n’ont pu lui accorder une place. En pratique, par exemple dans le Land le plus peuplé, de Rhénanie du Nord– Westphalie, les universités fixant des conditions supplémentaires sont peu nombreuses, ce qui aboutit dans les faits à ne tenir compte ici aussi que de la moyenne obtenue à l’Abitur.
 
 <!-- p. 131 -->
-<!-- entete-page: ANNEXE - 131 - -->
 
 Le candidat choisit celles des trois procédures selon lesquelles il souhaite voir sa candidature examinée. Il émet au plus 6 vœux d’affectation par ordre de préférence pour chaque procédure. Une fois établie la liste des candidats éligibles via une procédure, les places sont attribuées d’après l’ordre de vœux des candidats. S’il y a plus de candidats que de places, les postulants sont départagés d’après des critères sociaux (handicap, situation familiale, raisons spéciales impératives). Les candidats restants sont départagés en dernier recours par tirage au sort. Si le premier vœu ne peut être satisfait, le processus de sélection est réitéré pour l’université figurant en deuxième place dans la liste de vœux, et ainsi de suite.
 
@@ -2875,7 +2753,6 @@ Lorsque l’université délègue la procédure de sélection, elle fait appel a
 [^1]: 1 https://dosv.hochschulstart.de
 
 <!-- p. 132 -->
-<!-- entete-page: - 132 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 Au Royaume-Uni, une plateforme en ligne, UCAS (Universities and Colleges Admissions Service), centralise les demandes des futurs étudiants, qui postulent via la plateforme à 5 choix maximum. Il s’agit d’une procédure payante, dont le montant est de 13 £ pour un seul choix et de 24 £ pour des choix multiples. Si les postulants n’avaient formulé qu’un seul choix, ils sont redevables des 11 £ de différence pour pouvoir en faire d’autres ensuite.
 
@@ -2894,7 +2771,6 @@ Entre juillet et septembre, avant chaque rentrée universitaire, les université
 [^1]: 1 https://www.ucas.com/file/71476/download?token=TrvWAEBN
 
 <!-- p. 133 -->
-<!-- entete-page: ANNEXE - 133 - -->
 
 \3. Une gamme large de mécanismes sélectifs : des tests d’adéquation au numerus clausus
 
@@ -2919,7 +2795,6 @@ En plus des exigences académiques, l’aptitude personnelle du candidat joue un
 [^1]: 1 https://www.ucas.com/ucas/undergraduate/getting-started/ucas-undergraduate-entry-requirements
 
 <!-- p. 134 -->
-<!-- entete-page: - 134 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 Comme ces formations sont parmi celles qui attirent le plus de candidats par place disponibles, les candidats atteignant les exigences académiques et personnelles sont reçus en entretien, mais d’autres moyens de sélection peuvent être utilisés, comme le fait de devoir passer le test d’aptitude clinique (UK Clinical Aptitude Test - UKCAT) ou le test d’admission dans le biomédical (BioMedical Admissions Test - BMAT)1.
 
@@ -2930,7 +2805,6 @@ La Communauté flamande est encore plus libérale, et ne prévoit d’examen d�
 [^1]: 1 https://www.ucas.com/ucas/subject-guide-list/medicine-and-allied-subjects 2 Un décret de la Communauté française de Belgique du 16 juin 2006 prévoit également une limitation des non-résidents en médecine vétérinaire, en kinésithérapie et réadaptation et en orthophonie.
 
 <!-- p. 135 -->
-<!-- entete-page: ANNEXE - 135 - -->
 
 Entre ces deux pôles anglais et belge se situent les autres pays qui connaissent des filières à accès libre et des filières à accès restreint, ces dernières pouvant être soumises à une sélection nationale ou locale selon divers instruments, comme on l’a déjà évoqué sur le cas de l’Allemagne qu’il convient encore de préciser.
 
@@ -2947,7 +2821,6 @@ En Rhénanie-du-Nord-Westphalie, l’université de Bonn indique que lorsqu’il
 1 Verordnung des Wissenschaftsministeriums über die Vergabe von Studienplätzen in zulassungsbeschränkten Studiengängen durch die Hochschulen du 13 janvier 2003.
 
 <!-- p. 136 -->
-<!-- entete-page: - 136 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 Dans le Bade-Wurtemberg, l’université d’Heidelberg par exemple, sélectionne les candidats en faculté d’ethnologie en établissant un classement en fonction de leur note moyenne à l’Abitur et des formations, stages et activités pertinents qu’ils auraient pu réaliser. Elle constitue à cet effet une commission de sélection composée de deux personnalités qualifiées dont l’une au moins appartenant au corps professoral1.
 
@@ -2960,7 +2833,6 @@ Dans les filières à accès libre, les inscriptions se font directement auprès
 [^1]: 1 http://www.uni-heidelberg.de/md/studium/download/auswahlsatzung_ba_ethnologie.pdf
 
 <!-- p. 137 -->
-<!-- entete-page: ANNEXE - 137 - -->
 
 Aux termes de la loi du 2 août 1999 relative à l’accès aux formations universitaires1,  parmi les filières à accès programmé en Italie, il faut distinguer, comme pour le numerus clausus en Allemagne, la programmation des places au niveau national ou au niveau local, c’est-à-dire de l’université.
 
@@ -2973,7 +2845,6 @@ En Autriche, dans le but d’assurer les besoins de formation dans certains cham
 1 Legge 1999 n. 294 – Norme in materia di accessi ai corsi universitari - http://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1999;264
 
 <!-- p. 138 -->
-<!-- entete-page: - 138 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 (1 529). La répartition des places entre les universités est précisée dans leurs contrats de performance (Leistungsvereinbarungen). Il appartient à chaque université proposant une de ces formations de prévoir par arrêté interne le processus d’accès à ces études, qui peut prendre la forme soit d’une procédure d’admission avant l’accès (Aufnahmeverfahren vor der Zulassung) ou d’une sélection (Auswahl) au plus tard un semestre après l’entrée. Au préalable, il est demandé un enregistrement des candidatures d’étudiants (Registrierung) : si le nombre des candidats est supérieur au quota attribué à l’université, la procédure de sélection est enclenchée ; sinon, la procédure n’est pas utilisée et tous les candidats sont admis dans la filière. De plus, l’université est tenue d’accepter tous les candidats qui se sont inscrits dans une autre université pour la même filière jusqu’à remplir le quota de places inscrit dans son contrat de performance (§71c Universitätsgesetz 2002).
 
@@ -2990,7 +2861,6 @@ En Suède, le règlement sur les écoles supérieures (Högskoleförordning)1 du
 [^1]: 1 http://www.riksdagen.se/sv/dokument-lagar/dokument/svensk-forfattningssamling/hogskoleforordning-1993100_sfs-1993-100
 
 <!-- p. 139 -->
-<!-- entete-page: ANNEXE - 139 - -->
 
 - les critères de sélection peuvent consister en des épreuves spécifiques, des expériences professionnelles ou d’autres expériences « spécifiquement précieuses » pour la formation demandée ou en d’autres circonstances factuelles (chap. 7 § 23).
 
@@ -3005,7 +2875,6 @@ Pour d’autres programmes, l’université décide de son propre chef de mettre
 [^1]: 1 La procédure administrative est suivie à partir des indications de l’université de Maastricht. 2 L’inscription est aussi envoyée directement au service public de mise en œuvre de le politique éducative, le Dienst Uitvoering Onderwijs (DUO) qui finance les études de tous les jeunes Néerlandais.
 
 <!-- p. 140 -->
-<!-- entete-page: - 140 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 Le dernier type de programmes correspond à un degré de sélection encore plus fort avec un numerus clausus (numerus fixus dans la terminologie néerlandaise).  Cette catégorie recouvre des disciplines très recherchées comme les études de médecine, de dentiste, de kinésithérapie mais aussi de journalisme, etc. Aux Pays-Bas, aucun objectif national n’est fixé mais ce sont les universités qui décident chaque année de limiter les places dans tel cursus à telle hauteur en fonction de leurs capacités d’accueil. La procédure de sélection des étudiants est entièrement décentralisée au niveau de l’université. C’est le résultat d’une réforme très importante du numerus fixus intervenue en 2014 et qui trouve en 2017 sa première application. Auparavant, il était prévu une entrée directe pour les « meilleurs bacheliers », c’est-à-dire pour les titulaires d’un vwo avec une moyenne supérieure à 8/10 et un tirage au sort des places restantes pondéré par les notes obtenues au vwo et organisé nationalement1 Des places étaient réservées pour les Antilles néerlandaises. Tout a été aboli au profit d’une procédure définie par l’université qui doit prendre en compte deux critères au moins pour classer les étudiants. Typiquement sont évalués la motivation, les activités extrascolaires et les résultats scolaires ; il peut y avoir des tests et des entretiens.
 
@@ -3018,7 +2887,6 @@ En Autriche, quelle que soit la filière, à quelques exceptions près, il est p
 [^1]: 1 L’organisation du tirage au sort dépendait de DUO, qui se concentre donc désormais uniquement sur le financement des études des jeunes Néerlandais.
 
 <!-- p. 141 -->
-<!-- entete-page: ANNEXE - 141 - -->
 
 Aux Pays-Bas, à la fin de la première année d’étude (propedeuse), chaque étudiant reçoit un avis contraignant sur ses études (bindend studieadvies -  BSA). Un avis négatif entraîne la fin du parcours ; il peut toutefois être contesté.  À titre expérimental, jusqu’en 2018-2019, les universités peuvent mettre en place une procédure d’avis à la fin de la deuxième année avec les mêmes conséquences.
 
@@ -3039,7 +2907,6 @@ Le CBC de l’université de Buenos Aires est composé de 6 matières obligatoir
 [^1]: 1 http://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/804/norma.htm 2 Art. 2 bis Ley de Educación Superior n°24.521 http://servicios.infoleg.gob.ar/infolegInternet/anexos/25000-29999/25394/texact.htm 3 Art. 29 Ley de Educación Superior n°24.521 http://servicios.infoleg.gob.ar/infolegInternet/anexos/25000-29999/25394/texact.htm 4 En Argentine, 55 des universités sont publiques et 50 privées.
 
 <!-- p. 142 -->
-<!-- entete-page: - 142 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 - deux matières spécifiques selon trois grandes orientations « sciences sociales et humanités », « biologie et santé » ou « sciences exactes, technologie et design » ;
 
@@ -3048,7 +2915,6 @@ Le CBC de l’université de Buenos Aires est composé de 6 matières obligatoir
 L’étudiant doit valider toutes les matières du CBC et peut passer deux fois chaque matière. Seulement 35 % des étudiants inscrits obtiennent le CBC du premier coup à la UBA, ce qui soulève la question d’une réforme vers plus de souplesse.
 
 <!-- p. 143 -->
-<!-- entete-page: - 143 - -->
 
 ## TABLEAU COMPARATIF
 
@@ -3091,7 +2957,6 @@ L’étudiant doit valider toutes les matières du CBC et peut passer deux fois 
 Amdt COM-32
 
 <!-- p. 144 -->
-<!-- entete-page: Dispositions en vigueur Texte initial - 144 - l’Assemblée nationale en première lecture Texte adopté par commission du Sénat en Texte adopté par la première lecture -->
 
 Tout candidat est libre de s’inscrire dans l’établissement de son choix, sous réserve d’avoir, au préalable, sollicité une préinscription lui permettant de bénéficier du dispositif d’information et d’orientation dudit établissement, qui doit être établi en concertation avec les lycées. Il doit pouvoir, s’il le désire, être inscrit en fonction des formations existantes lors de cette inscription dans un établissement ayant son siège dans le ressort de l’académie où il a obtenu le baccalauréat ou son équivalent ou dans l’académie où est située sa résidence. Lorsque l’effectif des candidatures excède les capacités d’accueil d’un établissement, constatées par l’autorité administrative, les inscriptions sont prononcées, après avis du président de cet établissement, par le recteur chancelier, selon la réglementation établie par le ministre chargé de l’enseignement supérieur, en fonction du domicile, de la situation de famille du candidat et des préférences exprimées par celui-ci.
 
@@ -3114,7 +2979,6 @@ Les dispositions relatives à la répartition entre les établissements et les f
 # 6
 
 <!-- p. 145 -->
-<!-- entete-page: Dispositions en vigueur Texte initial - 145 - l’Assemblée nationale en première lecture Texte adopté par commission du Sénat en Texte adopté par la première lecture -->
 
 et tous établissements où l’admission est subordonnée à un concours national ou à un concours de recrutement de la fonction publique. En tenant compte de la spécialité du diplôme préparé et des demandes enregistrées dans le cadre de la procédure de préinscription mentionnée au deuxième alinéa, le recteur d’académie, chancelier des universités, prévoit, pour l’accès aux sections de techniciens supérieurs et aux instituts universitaires de technologie, respectivement un pourcentage minimal de bacheliers professionnels et un pourcentage minimal de bacheliers technologiques ainsi que des critères appropriés de vérification de leurs aptitudes. Les pourcentages sont fixés en concertation avec les présidents d’université, les directeurs des instituts universitaires de technologie, les directeurs des centres de formation d’apprentis et les proviseurs des lycées ayant des sections de techniciens supérieurs.
 
@@ -3140,7 +3004,6 @@ Amdt COM-34
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: Dispositions en vigueur Texte initial - 146 - l’Assemblée nationale en première lecture Texte adopté par commission du Sénat en Texte adopté par la première lecture -->
 
 fonctionnement de la plateforme mise en place dans le cadre de la procédure nationale de préinscription prévue au I s’accompagne de la communication du cahier des charges présenté de manière synthétique et de l’algorithme du traitement.
 
@@ -3173,7 +3036,6 @@ Amdt COM-38
 # 10
 
 <!-- p. 147 -->
-<!-- entete-page: Dispositions en vigueur Texte initial - 147 - l’Assemblée nationale en première lecture Texte adopté par commission du Sénat en Texte adopté par la première lecture -->
 
 capacités d’accueil d’une formation donnée, l’autorité académique peut fixer un pourcentage minimal de bacheliers bénéficiaires d’une bourse nationale de lycée en fonction du rapport entre le nombre de ces bacheliers boursiers candidats à l’accès à cette formation et le nombre total de demandes d’inscription dans cette formation enregistrées dans le cadre de la procédure de préinscription mentionnée au deuxième alinéa du I. Pour l’accès à ces mêmes formations et selon les mêmes modalités, l’autorité académique peut également, afin de faciliter l’accès, par les bacheliers qui le souhaitent, aux formations d’enseignement supérieur situées dans l’académie où ils résident, fixer des pourcentages maximaux de bacheliers résidant dans une académie autre que celle dans laquelle est situé l’établissement. Les pourcentages prévus au présent alinéa sont fixés en concertation avec les présidents d’université concernés.
 
@@ -3190,7 +3052,6 @@ Amdt COM-38
 # 12
 
 <!-- p. 148 -->
-<!-- entete-page: Dispositions en vigueur Texte initial - 148 - l’Assemblée nationale en première lecture Texte adopté par commission du Sénat en Texte adopté par la première lecture -->
 
 ressortissants d’un État membre de l’Union européenne qui sont établis hors de France, les candidats préparant ou ayant obtenu le baccalauréat français dans un centre d’examen à l’étranger et les candidats qui souhaitent accéder à une formation ou à une première année commune aux études de santé qui n’est pas dispensée dans leur académie de résidence sont assimilés à des candidats résidant dans l’académie où se situe la formation à laquelle ils présentent leur candidature.
 
@@ -3219,7 +3080,6 @@ Amdt COM-39
 # 15
 
 <!-- p. 149 -->
-<!-- entete-page: Dispositions en vigueur Texte initial - 149 - l’Assemblée nationale en première lecture Texte adopté par commission du Sénat en Texte adopté par la première lecture -->
 
 préparations à celles-ci, grands établissements au sens du titre Ier du livre VII, et tous établissements où l’admission est subordonnée à un concours national ou à un concours de recrutement de la fonction publique.
 
@@ -3244,7 +3104,6 @@ Amdt COM-40
 # 17
 
 <!-- p. 150 -->
-<!-- entete-page: Dispositions en vigueur Texte initial - 150 - l’Assemblée nationale en première lecture Texte adopté par commission du Sénat en Texte adopté par la première lecture -->
 
 des centres de formation d’apprentis et les proviseurs des lycées ayant des sections de techniciens supérieurs, chacun pour ce qui les concerne.
 
@@ -3277,7 +3136,6 @@ COM-42, COM-43
 - Lorsque la situation d’un candidat justifie, eu égard à des circonstances exceptionnelles tenant à son état de santé, à son handicap ou à ses charges de famille, son inscription dans un établissement situé dans une zone géographique déterminée, l’autorité académique, saisie par ce candidat, peut procéder au réexamen de sa candidature. En tenant compte de la situation particulière que l’intéressé fait valoir, des acquis de sa formation antérieure et de ses compétences ainsi que des caractéristiques des formations, l’autorité académique prononce, avec son accord, son inscription dans une formation du premier cycle.
 
 <!-- p. 151 -->
-<!-- entete-page: Dispositions en vigueur Texte initial - 151 - l’Assemblée nationale en première lecture Texte adopté par commission du Sénat en Texte adopté par la première lecture -->
 
 saisie par ce candidat, peut procéder au réexamen de sa candidature. En tenant compte de la situation particulière que l’intéressé fait valoir, des acquis de sa formation antérieure et de ses compétences ainsi que des caractéristiques des formations, l’autorité académique prononce, avec son accord et celui du président ou du directeur de l’établissement concerné, son inscription dans une formation du premier cycle.
 
@@ -3310,7 +3168,6 @@ Conformément à l’objectif de réussite de tous les étudiants, les établiss
 3° Le dernier alinéa est supprimé. 22 des conditions fixées par leur arrêté d’accréditation.
 
 <!-- p. 152 -->
-<!-- entete-page: Dispositions en vigueur Texte initial - 152 - l’Assemblée nationale en première lecture Texte adopté par commission du Sénat en Texte adopté par la première lecture -->
 
 I bis A (nouveau). – Le I bis de l’article L. 612-3 du code de l’éducation entre en vigueur au plus tard six mois après la promulgation de la présente loi.
 
@@ -3337,7 +3194,6 @@ I bis. – (Non modifié) Après l’article L. 612-3-1 du code de l’éducatio
 # 26
 
 <!-- p. 153 -->
-<!-- entete-page: Dispositions en vigueur Texte initial - 153 - l’Assemblée nationale en première lecture Texte adopté par commission du Sénat en Texte adopté par la première lecture -->
 
 supérieur prévoit l’application, à ces formations, de certaines des dispositions du même article L. 612-3, le chef d’établissement est associé, le cas échéant, aux dispositifs de concertation que ces dispositions prévoient. »
 
@@ -3391,7 +3247,6 @@ Art. L. 650-1. – Pour les formations sélectives mentionnées au troisième al
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: Dispositions en vigueur Texte initial - 155 - l’Assemblée nationale en première lecture Texte adopté par commission du Sénat en Texte adopté par la première lecture -->
 
 de l’enseignement supérieur public où une sélection peut être opérée. Le pourcentage des élèves bénéficiant de ce droit d’accès est fixé chaque année par décret. Le recteur d’académie, chancelier des universités, réserve dans ces formations un contingent minimal de places au bénéfice de ces bacheliers.
 
@@ -3418,7 +3273,6 @@ L’article L. 611-5 du code de l’éducation est ainsi modifié :
 . . . . . . . . . . . . . . . . . . . . . .
 
 <!-- p. 156 -->
-<!-- entete-page: Dispositions en vigueur Texte initial - 156 - l’Assemblée nationale en première lecture Texte adopté par commission du Sénat en Texte adopté par la première lecture -->
 
 1° La première phrase du dernier alinéa est ainsi modifiée :
 
@@ -3463,7 +3317,6 @@ Art. L. 612-2. – Dans la continuité des enseignements dispensés dans le seco
 Après le premier alinéa de l’article L. 612-2 du code de l’éducation, il est inséré un 1° A ainsi l’enseignement du second degré, qui préparent à la poursuite d’études dans l’enseignement supérieur, le premier cycle a pour finalités :
 
 <!-- p. 157 -->
-<!-- entete-page: Dispositions en vigueur Texte initial - 157 - l’Assemblée nationale en première lecture Texte adopté par commission du Sénat en Texte adopté par la première lecture -->
 
 rédigé :
 
@@ -3494,7 +3347,6 @@ L’article L. 613-5 du code de l’éducation est complété par un alinéa ain
 Amdt COM-48
 
 <!-- p. 158 -->
-<!-- entete-page: Dispositions en vigueur Texte initial - 158 - l’Assemblée nationale en première lecture Texte adopté par commission du Sénat en Texte adopté par la première lecture -->
 
 Article 3
 
@@ -3551,7 +3403,6 @@ c) L’avant-dernier alinéa est supprimé ;
 c) L’avant-dernier alinéa est supprimé ; 6 de la prise en charge de ses frais de santé à titre personnel.
 
 <!-- p. 159 -->
-<!-- entete-page: Dispositions en vigueur Texte initial - 159 - l’Assemblée nationale en première lecture Texte adopté par commission du Sénat en Texte adopté par la première lecture -->
 
 Les enfants mineurs pris en charge par les services de l’aide sociale à l’enfance peuvent, sur demande des personnes ou des établissements qui en assurent l’accueil ou la garde, être identifiés de façon autonome au sein du régime de l’assuré social. Ces personnes ou établissements bénéficient, pour le compte de l’assuré, de la prise en charge des frais de santé de ce dernier en cas de maladie ou de maternité.
 
@@ -3567,7 +3418,6 @@ Les mutuelles ou groupements de mutuelles régis par le code de la mutualité so
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: Dispositions en vigueur Texte initial - 160 - l’Assemblée nationale en première lecture Texte adopté par commission du Sénat en Texte adopté par la première lecture -->
 
 de la gestion des régimes obligatoires et les assureurs ou groupements d’assureurs régis par le code des assurances reçoivent délégation pour l’exécution, en tout ou partie, d’opérations de gestion.
 
@@ -3611,7 +3461,6 @@ Le changement d’organisme de rattachement est effectué à l’initiative du b
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: Dispositions en vigueur Texte initial - 162 - l’Assemblée nationale en première lecture Texte adopté par commission du Sénat en Texte adopté par la première lecture -->
 
 organismes d’assurance maladie et désignées par l’autorité compétente de l’État.
 
@@ -3664,7 +3513,6 @@ a) À la première phrase, après le mot : « couverture », sont insérés les 
 # 16
 
 <!-- p. 163 -->
-<!-- entete-page: Dispositions en vigueur Texte initial - 163 - l’Assemblée nationale en première lecture Texte adopté par commission du Sénat en Texte adopté par la première lecture -->
 
 l’assurance maladie puis à l’âge de vingt-trois ans, bénéficie d’une information individualisée, délivrée par les organismes gestionnaires des régimes obligatoires d’assurance maladie, sur ses droits en matière de couverture du risque maladie, sur les dispositifs et programmes de prévention, sur les consultations accessibles aux jeunes consommateurs proposées par les centres de soins, d’accompagnement et de prévention en addictologie mentionnés au 9° de l’article L. 312-1 du code de l’action sociale et des familles ainsi que sur les examens de santé gratuits, notamment celui prévu à l’article L. 321-3 du code de la sécurité sociale, dont elle peut bénéficier. Cette information comporte un volet relatif à l’éducation à la sexualité, à la contraception et à l’interruption volontaire de grossesse.
 
@@ -3680,7 +3528,6 @@ complémentaire » ;
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: - 164 - -->
 
 Dispositions en vigueur
 
@@ -3707,7 +3554,6 @@ Amdt COM-55
 # 21
 
 <!-- p. 165 -->
-<!-- entete-page: Dispositions en vigueur Texte initial - 165 - l’Assemblée nationale en première lecture Texte adopté par commission du Sénat en Texte adopté par la première lecture -->
 
 services universitaires de médecine préventive les organismes gestionnaires des régimes obligatoires, les mutuelles mentionnées à l’article L. 111-1 du code de la mutualité, les associations d’étudiants mentionnées à l’article L. 811-3 du code de l’éducation et les associations d’éducation à la santé. Le fonctionnement et la composition de cette instance sont précisés par un arrêté conjoint du ministre en charge de la santé et du ministre en charge de l’enseignement supérieur. » ;
 
@@ -3754,7 +3600,6 @@ Art. L. 351-14-1. – I.-Sont également prises en compte par le régime génér
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: Dispositions en vigueur Texte initial - 167 - l’Assemblée nationale en première lecture Texte adopté par commission du Sénat en Texte adopté par la première lecture -->
 
 d’assurance :
 
@@ -3777,7 +3622,6 @@ Art. L. 722-1. – Le régime d’assurance obligatoire institué par le présen
 2°) aux médecins exerçant leur activité professionnelle, non salariée, dans le cadre de la convention mentionnée au 1° et de la convention prévue à l’article L. 162-14 ou, en l’absence de la convention mentionnée au 1°, dans le cadre du règlement prévu à l’article L. 162-14-2 ;
 
 <!-- p. 168 -->
-<!-- entete-page: Dispositions en vigueur Texte initial - 168 - l’Assemblée nationale en première lecture Texte adopté par commission du Sénat en Texte adopté par la première lecture -->
 
 3°) aux chirurgiens-dentistes, sages-femmes et auxiliaires médicaux qui exercent leur activité professionnelle, non salariée, dans le cadre de la convention conclue en application des articles L. 162-9, L. 162-12-2 ou L. 162-12-9 ou, en l’absence d’une telle convention, dans le cadre du régime de l’adhésion personnelle prévue au dernier alinéa de l’article L. 162-11.
 
@@ -3847,7 +3691,6 @@ II. – (Non modifié) Au 4° du I de l’article L. 111-1 du code de la mutuali
 . . . . . . . . . . . . . . . . . . . . . .
 
 <!-- p. 170 -->
-<!-- entete-page: Dispositions en vigueur Texte initial - 170 - l’Assemblée nationale en première lecture Texte adopté par commission du Sénat en Texte adopté par la première lecture -->
 
 Code rural et de la pêche
 
@@ -3892,7 +3735,6 @@ IV. – (Non modifié) L’article L. 832-1 du code de l’éducation est ainsi 
 # 34
 
 <!-- p. 171 -->
-<!-- entete-page: Dispositions en vigueur Texte initial - 171 - l’Assemblée nationale en première lecture Texte adopté par commission du Sénat en Texte adopté par la première lecture -->
 
 suivantes :
 
@@ -3915,7 +3757,6 @@ Art. L. 832-1. – Les étudiants bénéficient de la sécurité sociale, confor
 « Art. L. 381-6.-Les bénéficiaires énumérés à l’article L. 381-4 sont affiliés aux caisses primaires d’assurance maladie à la diligence des établissements où ils sont inscrits.
 
 <!-- p. 172 -->
-<!-- entete-page: Dispositions en vigueur Texte initial - 172 - l’Assemblée nationale en première lecture Texte adopté par commission du Sénat en Texte adopté par la première lecture -->
 
 Les cotisations sont recouvrées en même temps que les sommes dues pour frais d’études. Elles sont versées à l’union de recouvrement des cotisations de sécurité sociale dont dépend l’établissement. "
 
@@ -3934,7 +3775,6 @@ L’exonération de cette cotisation, de droit pour les boursiers, pourra, dans 
 Une part du produit de cette cotisation est affectée, sous la forme de remise de gestion, au financement des dépenses de gestion des organismes assurant le service des prestations. Le montant de la remise de gestion accordée à ces organismes par étudiant affilié ainsi que pour les personnes mentionnées au deuxième alinéa de l’article L. 381-9 est, à l’issue d’une période transitoire ne pouvant aller au-delà du 31 décembre 1995, identique quel que soit l’organisme gestionnaire. Les conditions d’application du présent alinéa sont fixées par un arrêté du ministre chargé de la sécurité sociale et du ministre chargé du budget ;
 
 <!-- p. 173 -->
-<!-- entete-page: Dispositions en vigueur Texte initial - 173 - l’Assemblée nationale en première lecture Texte adopté par commission du Sénat en Texte adopté par la première lecture -->
 
 2°) pour le surplus, par des contributions du régime général et des régimes spéciaux de sécurité sociale, du régime des assurances sociales des salariés agricoles, du régime d’assurance maladie, invalidité, maternité des exploitants agricoles et du régime d’assurance maladie et maternité des travailleurs non salariés des professions non agricoles."
 
@@ -3943,7 +3783,6 @@ Une part du produit de cette cotisation est affectée, sous la forme de remise d
 Les sections ou correspondants locaux visés au premier alinéa sont également compétents pour le service des prestations aux personnes mentionnées à l’article L. 161-14-1 qui sont élèves ou étudiants dans les établissements, écoles ou classes énumérés à l’article L. 381-4, à l’exclusion des enfants ayants droit des ressortissants du régime des travailleurs non salariés des professions non agricoles et des régimes spéciaux de sécurité sociale autres que ceux dont relèvent les fonctionnaires civils de l’État, les magistrats, les ouvriers de l’État et les fonctionnaires territoriaux et hospitaliers.
 
 <!-- p. 174 -->
-<!-- entete-page: Dispositions en vigueur Texte initial - 174 - l’Assemblée nationale en première lecture Texte adopté par commission du Sénat en Texte adopté par la première lecture -->
 
 La création d’une section locale universitaire est obligatoire dans les établissements ou villes universitaires remplissant les conditions d’effectifs fixées par décret en Conseil d’État.
 
@@ -3991,7 +3830,6 @@ Les sections universitaires peuvent se grouper en unions ou fédérations. »
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: Dispositions en vigueur Texte initial - 176 - l’Assemblée nationale en première lecture Texte adopté par commission du Sénat en Texte adopté par la première lecture -->
 
 délégataires mentionnés aux troisième et quatrième alinéas de l’article L. 160-17 du code de la sécurité sociale, dans sa rédaction antérieure à la présente loi, le demeurent au plus tard jusqu’aux dates mentionnées au 2°. À compter de ces dates, la prise en charge de leurs frais de santé en cas de maladie ou de maternité est assurée par les organismes du régime général ;
 
@@ -4055,7 +3893,6 @@ Le préjudice susceptible de résulter, pour les organismes délégataires, de l
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: - 178 - -->
 
 <!-- tableau id=p178-t050 pages=178 -->
 | Dispositions en vigueur | Texte initial | Texte adopté par l’Assemblée nationale en première lecture | Texte adopté par la commission du Sénat en première lecture |  |
@@ -4073,7 +3910,6 @@ Le préjudice susceptible de résulter, pour les organismes délégataires, de l
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: Dispositions en vigueur Texte initial - 179 - l’Assemblée nationale en première lecture Texte adopté par commission du Sénat en Texte adopté par la première lecture -->
 
 cet accompagnement. cet accompagnement.
 
@@ -4110,7 +3946,6 @@ Amdt COM-49
 # 10
 
 <!-- p. 180 -->
-<!-- entete-page: - 180 - -->
 
 <!-- tableau id=p180-t050 pages=180 -->
 | Dispositions en vigueur | Texte initial | Texte adopté par l’Assemblée nationale en première lecture | Texte adopté par la commission du Sénat en première lecture |  |
@@ -4132,7 +3967,6 @@ Amdt COM-49
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- entete-page: Dispositions en vigueur Texte initial - 181 - l’Assemblée nationale en première lecture Texte adopté par commission du Sénat en Texte adopté par la première lecture -->
 
 « VI. – Le produit de la contribution est affecté au centre régional des œuvres universitaires et scolaires auprès duquel elle est acquittée.
 
@@ -4217,7 +4051,6 @@ COM-51
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: Dispositions en vigueur Texte initial - 183 - l’Assemblée nationale en première lecture Texte adopté par commission du Sénat en Texte adopté par la première lecture -->
 
 deux modes de contrôle combinés. Les modalités de ce contrôle tiennent compte des contraintes spécifiques des étudiants accueillis au titre de la formation continue. Elles sont adaptées aux contraintes spécifiques des étudiants ou personnes bénéficiant de la formation continue présentant un handicap ou un trouble invalidant de la santé. Elles doivent être arrêtées dans chaque établissement au plus tard à la fin du premier mois de l’année d’enseignement et elles ne peuvent être modifiées en cours d’année.
 
@@ -4246,7 +4079,6 @@ I. – Au premier alinéa de l’article L. 681-1 et aux articles L. 683-1 et L.
 # 2
 
 <!-- p. 184 -->
-<!-- entete-page: Dispositions en vigueur Texte initial - 184 - l’Assemblée nationale en première lecture Texte adopté par commission du Sénat en Texte adopté par la première lecture -->
 
 Pour l’application des deuxième et troisième alinéas de l’article L. 612-3 et de l’article L. 612-3-1, le vice-recteur exerce les compétences dévolues au recteur d’académie, chancelier des universités.
 
@@ -4307,7 +4139,6 @@ Art. L. 684-1. – Sont applicables en Nouvelle-Calédonie, dans leur rédaction
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- entete-page: AMENDEMENTS NON ADOPTÉS PAR LA COMMISSION - 187 - -->
 
 # AMENDEMENTS NON ADOPTÉS PAR LA COMMISSION
 
@@ -4340,7 +4171,6 @@ Alinéa 5, deuxième phrase
 Après le mot : « caractéristiques », insérer les mots : « et les prérequis ».
 
 <!-- p. 188 -->
-<!-- entete-page: - 188 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 #### OBJET
 
@@ -4373,7 +4203,6 @@ Alinéa 5, deuxième phrase
 Après le mot : « formation », insérer les mots : « et les statistiques prévues au troisième alinéa de l’article L612-1 ».
 
 <!-- p. 189 -->
-<!-- entete-page: AMENDEMENTS NON ADOPTÉS PAR LA COMMISSION - 189 - -->
 
 #### OBJET
 
@@ -4406,7 +4235,6 @@ La filière a connu une croissance de 4,2% d’inscrits entre l’automne 2016 e
 L’exposé des motifs précise que le présent projet de loi prévoit « de faire profondément évoluer les pratiques et les mentalités en diffusant la culture de l’orientation au lycée », c’est là l’objet de cet amendement.
 
 <!-- p. 190 -->
-<!-- entete-page: - 190 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 #### Amendement n° COM-3 présenté par M. GRAND
 
@@ -4435,7 +4263,6 @@ en cas de réorientation dans un établissement d’enseignement supérieur, l�
 Cet amendement vise à préciser dans la loi que les étudiants ayant déjà commencé des études universitaires mais qui se réorientent disposent du même accès aux informations sur l’orientation que les bacheliers primo-inscrits dans un souci d’égalité.
 
 <!-- p. 191 -->
-<!-- entete-page: AMENDEMENTS NON ADOPTÉS PAR LA COMMISSION - 191 - -->
 
 #### Amendement n° COM-31 présenté par M. RAYNAL
 
@@ -4468,7 +4295,6 @@ Or, il est complexe de demander à un jeune de 17-18 ans d’avoir une cohérenc
 D’autant plus que l’article L612-2 du code de l’éducation précise que le premier cycle de l’enseignement supérieur a pour finalités notamment d’accompagner tout étudiant dans l’identification et dans la constitution d’un projet personnel et professionnel, sur la base d’un enseignement pluridisciplinaire et ainsi d’une spécialisation progressive des études.
 
 <!-- p. 192 -->
-<!-- entete-page: - 192 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 Il est donc proposé de supprimer la notion de cohérence de la rédaction de cet alinéa en la remplaçant par celle d’examen conjoint, utilisée par le Conseil d’État dans son avis du 16 novembre 2017.
 
@@ -4497,7 +4323,6 @@ Pour l’accès aux formations dont le nombre de candidatures excède les capaci
 Par dérogation dans l’académie de Paris, il est proposé de fixer ce pourcentage maximal au niveau ministériel afin de garantir un égal accès à l’ensemble des bacheliers aux prestigieuses universités parisiennes qui ne peuvent être réservées en trop grand partie aux élèves parisiens ou résidant fictivement sur Paris par le biais d’une fausse adresse.
 
 <!-- p. 193 -->
-<!-- entete-page: AMENDEMENTS NON ADOPTÉS PAR LA COMMISSION - 193 - -->
 
 #### Amendement n° COM-7 présenté par M. GRAND
 
@@ -4528,7 +4353,6 @@ Le chapitre IV du titre Ier du livre VI de la troisième partie du code de l’�
 « Art. L. 614-4. – Dans chaque académie, les établissements d’enseignement supérieur proposent des formations généralistes de premier cycle d’une durée d’un an basées sur chacun des quatre grands secteurs de formation enseignés dans l’université à savoir les disciplines juridiques, économiques et de gestion, les lettres et sciences humaines et sociales, les sciences et technologies et les disciplines de santé. ».
 
 <!-- p. 194 -->
-<!-- entete-page: - 194 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 #### OBJET
 
@@ -4561,7 +4385,6 @@ L’article L612-1 précise que chaque étudiant dispose de statistiques concern
 Il est donc proposé de préciser que ces statistiques soient mises à la disposition des candidats notamment au cours de la procédure nationale de préinscription, afin de les informer au mieux.
 
 <!-- p. 195 -->
-<!-- entete-page: AMENDEMENTS NON ADOPTÉS PAR LA COMMISSION - 195 - -->
 
 #### Amendement n° COM-10 présenté par M. GRAND
 
@@ -4592,7 +4415,6 @@ Il s’agit là d’une demande de rapport concernant une recommandation du rapp
 La responsabilité de la politique d’orientation est aujourd’hui partagée entre l’État et les régions.
 
 <!-- p. 196 -->
-<!-- entete-page: - 196 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 Après la loi du 24 novembre 2009 qui avait créé le « service public de l’orientation », la loi du 5 mars 2014 a créé le « service public régional de l’orientation tout au long de la vie » (SPRO) assuré conjointement par l’État et la région.
 
@@ -4625,7 +4447,6 @@ Remplacer les mots : « et dans les autres conseils, lorsque les établissements
 Issu d’un amendement adopté en séance à l’Assemblée nationale, cette disposition prévoit la participation à la programmation des actions financées de l’ensemble des représentants des étudiants siégeant au sein de tous les conseils et non plus uniquement ceux siégeant au conseil d’administration.
 
 <!-- p. 197 -->
-<!-- entete-page: AMENDEMENTS NON ADOPTÉS PAR LA COMMISSION - 197 - -->
 
 Or, il existe de très nombreux conseils au sein desquels siègent des représentants des étudiants.
 
@@ -4658,7 +4479,6 @@ Alinéa 6
 Remplacer les mots : « participent à » par les mots : « sont consultés sur ».
 
 <!-- p. 198 -->
-<!-- entete-page: - 198 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 #### OBJET
 
@@ -4695,7 +4515,6 @@ Rédiger ainsi cet alinéa :
 « III - Le montant annuel de cette contribution et de son exonération partielle sont fixées chaque année par le centre régional des œuvres universitaires et scolaires territorialement compétent.
 
 <!-- p. 199 -->
-<!-- entete-page: AMENDEMENTS NON ADOPTÉS PAR LA COMMISSION - 199 - -->
 
 #### OBJET
 
@@ -4726,7 +4545,6 @@ Dans son avis du 16 novembre 2017, le Conseil d’Etat a estimé que cette contr
 Il est proposé de laisser libre les CROUS de fixer chaque année le montant de cette contribution en fonction des besoins spécifiques de leur territoire.
 
 <!-- p. 200 -->
-<!-- entete-page: - 200 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 #### Amendement n° COM-19 présenté par M. GRAND
 
@@ -4761,7 +4579,6 @@ I. - Le titre IV du livre VIII de la troisième partie du code de l’éducation
 « Les associations culturelles universitaires bénéficient de l’aide de l’Etat. Les collectivités territoriales peuvent concourir au développement de ces associations, en particulier en favorisant l’accès à leurs équipements culturels.
 
 <!-- p. 201 -->
-<!-- entete-page: AMENDEMENTS NON ADOPTÉS PAR LA COMMISSION - 201 - -->
 
 « Les associations culturelles universitaires adoptent des dispositions statutaires obligatoires définies par décret en Conseil d’Etat. ».
 
@@ -4796,7 +4613,6 @@ Cet article vise à donner un cadre législatif à l’année de césure qui tro
 Hélas, il ne reprend que quelques principes énoncés dans la circulaire.
 
 <!-- p. 202 -->
-<!-- entete-page: - 202 - ORIENTATION ET RÉUSSITE DES ÉTUDIANTS -->
 
 Il est donc proposé de renvoyer les modalités d’application de cette césure au pouvoir réglementaire.
 
@@ -4829,7 +4645,6 @@ Il est donc proposé de le compléter par les précisions importantes suivantes 
 - Durée de la suspension d’un semestre ou d’une année universitaire
 
 <!-- p. 203 -->
-<!-- entete-page: AMENDEMENTS NON ADOPTÉS PAR LA COMMISSION - 203 - -->
 
 - Déroulement sur une période indivisible
 

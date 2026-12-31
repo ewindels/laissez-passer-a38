@@ -69,7 +69,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
   - A - La rémunération de la Banque de France poursuit sa baisse — p. 38
@@ -119,7 +118,6 @@ Un montant de 3 Md€ a également été prévu en cours d’année sur le progr
 Enfin, 0,8 Md€ ont été inscrits en LFR sur le programme 134 pour assurer les derniers versements du Fonds de solidarité, qui étaient pourtant prévisibles dès la loi de finances initiale. Avant l’inscription de ces crédits en août 2022, ce sont les crédits ouverts par le décret du 7 avril 2022 pour financer les aides aux entreprises énergo-intensives qui ont rendu possible la continuité du versement des aides du Fonds de solidarité.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ##### Un tiers de ces crédits n’a pas été utilisé, révélant une budgétisation qui a manqué de rigueur et de précision
 
@@ -190,7 +188,6 @@ S’y ajoutent des crédits s’inscrivant dans une logique de projet au sein du
 [^4]: 4 Cour des comptes, note d’analyse de l’exécution budgétaire 2021, Mission Économie, p 41. 5 Projet de loi de finance rectificatif 2021 n°1.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ###### Programme 343 – Plan France très haut débit
 
@@ -245,7 +242,6 @@ Pour autant, le volume des crédits non consommés s’élève à 7 392 M€, so
 Source/note : Cour des comptes *  Transferts, virements, annulations, Fonds de Concours et attributions de produits
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ### I - La programmation initiale et les LFR
 
@@ -280,7 +276,6 @@ La première, l’évolution tendancielle des dépenses récurrentes, concourait
 La deuxième composante marquait à l’inverse une rupture à la hausse par rapport aux exercices précédents, avec 695,9 M€ de dépenses considérées comme nouvelles par l’administration : compensation annuelle désormais versée au groupe La Poste au titre de sa mission de service universel postal (520 M€ en AE=CP), financement de l’appel à projets « capitales et communautés d’outre-mer » financé jusqu’en 2021 par le PIA et porté par la mission French Tech (2,3 M€). Ces dépenses ont été complétées par 163,9 M€ inscrits par voie d’amendement au programme 134 présentés par le gouvernement, afin de verser aux entreprises électro-intensives une avance de 25 % en 2022 sur l’aide au titre de la compensation carbone de 2023 (150 M€), d’une part, et de relever la compensation versée au groupe La Poste au titre de sa mission de transport de la presse (13,9 M€, la portant ainsi à 30 M€ en LFI sur la mission Économie7).
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 La troisième composante, d’un montant de 752,4 M€ et désignée comme « exceptionnelle » et limitée dans le temps par le PLF 2022, correspondait pour l’essentiel (748 M€ de CP) à l’alimentation des recettes du compte d’affectation spéciale Participations financières de l’État (CAS PFE, programme 367) au titre d’opérations « susceptibles d’intervenir au cours de l’exercice 2022 »8 et concernant des secteurs économiques variés.
 
@@ -321,7 +316,6 @@ Comme l’indique le PLFR n°1 pour 2022, les crédits du programme 367 sont en 
 [^9]: 9 Article 65 de la LFI pour 2022. 10 Amendement II-3543 du gouvernement et compte-rendu de la troisième séance du vendredi 12 novembre 2021. 11 Projet de loi de finances rectificative n°1 pour 2022, p 98.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 En application de l’article 15 de la LOLF, les crédits non exécutés en 2021 ne donnent aucun droit sur l’année suivante. Le Gouvernement aurait donc dû abandonner ces crédits et proposer en LFI 2022 l’ouverture de nouveaux crédits pour financer les opérations du CAS PFE en 2022. Ayant choisi de procéder par reports, le Gouvernement a qualifié de « seconde tranche » le montant des crédits non exécutés en 2021. Cette qualification a postériori, qui ne correspond à aucun calendrier de décaissement, ne constitue pas une justification des reports demandés.
 
@@ -364,7 +358,6 @@ Pour les dépenses de titre 2, le taux de réserve prévu de 0,5 % a été appli
 [^14]: 14 Source : note Avis CBCM sur le DPU HT2, 29 /03/22 15 31,87 M€ pour le P 134, 22,34 M€ pour le P 343
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 <!-- tableau id=p020-t213 pages=20 -->
 - **Titre** : Tableau n° 1 : utilisation de la réserve de la mission Économie
@@ -425,7 +418,6 @@ Les dépenses liées à la réalisation du Plan France très haut débit s’él
 Les autres dépenses d’intervention connaissent par ailleurs une augmentation rapide, passant de 120 M€ en 2021 à 157 M€ en 2022 (+ 37 M€ soit 32 %). Cette hausse est portée par le programme 134, les dépenses des programmes 220 et 305 étant globalement en baisse (- 5,4 M€ soit - 11% concernant ces deux programmes).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ###### Graphique n° 5 : dépenses d’intervention de la mission Économie de 2017 à 2022 (CP, en M€)
 
@@ -516,7 +508,6 @@ L’année 2021 avait été marquée par une dépense limitée à 97,8 % des cr�
 [^21]: 21 Outre les opérations concernant EDF, les autres opérations financées ont concerné notamment le rachat de titres Orano à Areva à hauteur de 638 M€ (contre 92 M€ évalués initialement) et la libération à hauteur de 100 M€ du solde de l’augmentation de capital du LFB, souscrite par l’Etat en décembre 2021.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 La hausse des dépenses est principalement liée, d’une part, à l’augmentation de la valeur du point d’indice de la fonction publique en 2022. Son coût est estimé à 6,9 M€ par les responsables des programmes 134 (3,4 M€), 220 (3,3 M€) et 305 (0,2 M€), et d’autre part, au solde du glissement vieillesse-technicité (GVT) qui a représenté une augmentation de 5,6 M€22.
 
@@ -553,7 +544,6 @@ La forte croissance des dépenses de la mission constatée depuis 2020 s’expli
 Ces mesures en principe non pérennes ne doivent cependant pas masquer le dynamisme des dépenses d’intervention récurrentes, qui contribuent à la hausse de ses dépenses totales, avec une augmentation de plus de 50 % pour la deuxième année consécutive.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ###### Graphique n° 7 : évolution des dépenses la mission Économie de 2017 à 2022 (CP, en Md€)
 
@@ -647,7 +637,6 @@ Par ailleurs, les restes à payer augmentent de 144 % (311 M€ en 2022 contre u
 [^25]: 25 Hors dépenses exceptionnelles liées au CAS PFE en 2022.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 #### B - Une mission dont les crédits pour 2023 dépassent le plafond figurant dans le projet de loi de programmation pour 2023-2027
 
@@ -721,7 +710,6 @@ D’une part, « la flambée des prix ne se répercute ni immédiatement ni int�
 [^28]: 28 Aides annoncées par le Premier ministre dans le cadre du Plan de résilience le 16 mars 2022. 29 Insee, note de conjoncture du 15 décembre 2022, p. 8. Enquête disponible en ligne : Les entreprises face à la hausse des prix de l’énergie : des situations et des réactions contrastées. 30 A l’inverse, 42 % des entreprises industrielles avaient un contrat exposé à la hausse des prix de l’électricité en 2022 : 21 % avaient un contrat indexé sur les prix de marché, et 21 % avaient un contrat à prix fixe sur durée contractuelle arrivant à échéance avant la fin de 2022. Les autres entreprises disposent de contrats au tarif réglementé de vente, ou indexé sur celui-ci, ou de contrats à prix fixe sur une période excédant l’année 2022. 31 Accès régulé à l’électricité nucléaire historique.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Alors que le dispositif d’aides défini en juillet 2022 ciblait précisément les entreprises ayant subi une perte d’exploitation ou une baisse d’excédent brut d’exploitation34 due à la hausse des prix de l’énergie, un nombre limité d’entreprises se sont trouvées dans cette situation dès 2022.
 
@@ -760,7 +748,6 @@ Ainsi, la DGE a indiqué que l’estimation du coût du dispositif et de la cons
 [^37]: 37 Décret n° 2023-189 du 20 mars 2023 modifiant le décret n° 2022-967 du 1er juillet 2022 instituant une aide visant à compenser la hausse des coûts d'approvisionnement de gaz naturel et d'électricité des entreprises particulièrement affectées par les conséquences économiques et financières de la guerre en Ukraine. 38 Insee, note de conjoncture du 15 décembre 2022 précitée. 39 Question n° 16 de l’enquête. Plusieurs réponses étaient possibles. cf. Insee, note de conjoncture du 15 décembre 2022 précitée. 40 Décret n°2023-61 du 3 février 2023. Aide à destination des TPE disposant d’un compteur d'une puissance supérieure à 36 kVA.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ### II - Une prolongation des aides du Fonds de solidarité qui n’avait pas été budgétée en loi de finances initiale pour 2022
 
@@ -791,7 +778,6 @@ Le rapport de la Cour notait que le contrat d’objectif et de moyens était res
 [^50]: 50 Cour des comptes, « Institut national de la statistique et des études économiques, exercices 2016-2021 », observations définitives. 51 L’ensemble de ces crédits sont retracés par le programme 220 « Statistiques et études économiques », dont le périmètre comprend essentiellement l’Insee, ainsi que la rémunération des élèves fonctionnaires qui suivent leur scolarité initiale au sein d’une des deux écoles du groupe des écoles nationales d’économie et statistique (GENES), l’École nationale de la statistique et de l’administration économique (l’ENSAE) et l’École nationale de la statistique et de l’analyse de l’information (l’ENSAI). Son directeur général est le responsable de ce programme.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 <!-- tableau id=p036-t152 pages=36 -->
 - **Titre** : Tableau n° 5 : la trajectoire budgétaire prévue par le COM et la consommation par l’Insee (en M€)52
@@ -850,7 +836,6 @@ Hors titre 2, les dépenses sont en baisse sensible par rapport à 2021 (-29,5 M
 [^53]: 53 En raison d’une mise à disposition tardive des crédits en 2020, des reports importants avaient été réalisés sur l’exercice 2021. L’exécution 2021 n’est donc pas représentative en termes de décaissement, puisqu’un rattrapage s’était opéré sur les dépenses au titre de 2020
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 #### A - La rémunération de la Banque de France poursuit sa baisse
 
@@ -889,7 +874,6 @@ Le programme compte ainsi trois objectifs associés à six indicateurs relatifs 
 [^55]: 55 Monnaies métalliques neuves : + 1,1 M€, adjudications + 1,1 M€, droit au compte + 1,9 M€, pour les plus significatives. 56 Sur un total de 19 M€ au titre de l’action 04.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 L’efficacité du réseau international de la DG Trésor est mesurée par deux indicateurs instauré en 2021. Le premier mesure l’expertise du réseau et son implication dans les travaux auprès de l’Organisation de coopération et de développement économiques (OCDE) et du Fonds monétaire international (FMI) et évalue le taux de réponse aux demandes d’avis qui lui sont adressées. La prévision fixée à 93 % a été dépassée (97 %) pour la deuxième année consécutive, conduisant à maintenir l’interrogation formulée l’an dernier sur le maintien de l’indicateur et son éventuelle reformulation. Le second indicateur mesure la qualité de l’animation des communautés d’affaires françaises à l’étranger au moyen d’un questionnaire de satisfaction. La cible, fixée à 75 %, a également été dépassée (82 %) pour la deuxième fois, malgré une baisse de 6 points qui pourrait refléter une appréciation différente dans un contexte de forte instabilité économique.
 
@@ -941,7 +925,6 @@ Au titre du programme 343, le FSN a bénéficié des versements de 2,48 Md€ en
 [^58]: 58 Les chiffres de ce paragraphe sont repris de l’avenant n°1 du 9 janvier 2023 à la convention à la convention du 10 décembre 2021 entre l’État et la CDC relative à la gestion des fonds du plan « France très haut débit ». 59 Total des consommations d’AE au 31/12/22.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 106 M€ ont été engagés, dont 88,7 M€ au titre de l’action I (RIP), à partir d’AE qui ont fait l’objet de reports successifs depuis l’exercice 202060 et destinés à financer les raccordements dits complexes61. 17,3 M€ engagés au titre de l’action 2, ont permis de couvrir les restes à payer des appels à projets « Cohésion numérique des territoires » et « Continuité territoriale numérique ».
 
@@ -984,7 +967,6 @@ La CDC a reversé au budget général le solde du FSN qui s’est finalement él
 [^66]: 66 Note d’analyse de l’exécution budgétaire 2020 de la mission Économie, p 40, Note d’analyse de l’exécution budgétaire 2021 de la mission Économie, p 38. 67 Les crédits non consommés s’élèvent à 3,6 M€ en AE=CP et sont demandés en reports afin de couvrir les prochains décaissements des appels à projet CTN et CNT en 2023.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Le transfert de la gestion administrative et financière du plan France très haut débit à l’ANCT68 est effectif au 1er janvier 202369. Une convention de mandat de gestion pour compte de tiers est en cours de finalisation et se substituera à la convention entre l’État et la CDC. La simplification des circuits financiers qui en découle met en œuvre une recommandation de la Cour70 sur l’amélioration de la gestion des crédits du plan. Le FSN cesse donc d’être le véhicule financier du plan, mais subsiste néanmoins pour la gestion extinctive et résiduelle de divers projets.
 
@@ -1039,7 +1021,6 @@ Cet alignement des tarifs neutralise le coût de ces mesures, qui résultait de 
 [^75]: 75 Cf. annexe 3 concernant le chiffrage de dépenses fiscales pour 2022. 76 Soit le tarif minimum permis par les directives européennes concernant les entreprises. Art. 29 de la loi n° 2021-1900 du 30 décembre 2021 de finances pour 2022. 77 Soit une baisse de 6,4 Md€ concernant la TCFE, et une baisse de 0,8 Md€ de recettes de TVA compensée par une hausse de 0,8 Md€ de recettes d’impôts sur les sociétés et sur le revenu. 78 Art. 64 de la loi 2022-1726 du 30 décembre 2022 de finances pour 2023.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Hors mesures liées aux entreprises grandes consommatrices d’énergie, les dépenses fiscales de la mission augmentent de 0,1 Md€ (+ 0,8 %).
 
@@ -1107,7 +1088,6 @@ Par ailleurs, quelques incohérences affectent la présentation des montants fig
 [^81]: 81 PAP de la mission Économie annexé au PLF pour 2023, tableau pp 38 à 46.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Si elle évolue dans un sens favorable, la présentation des dépenses fiscales au sein du PAP de la mission Économie peut encore être améliorée. La section présentant les mesures du programme 134 par politiques publiques pourrait inclure les dépenses fiscales des programmes 305 et 343, et donner le détail des mesures en voie d’extinction. Ainsi, le tableau qui liste longuement les mesures au sein d’une présentation confuse pourrait être supprimé.
 
@@ -1138,7 +1118,6 @@ Ainsi, le taux de TVA95 réduit concernant la restauration sur place « n’a pa
 [^90]: 90 Mesure n° 300204 - Exonération d’impôt sur les sociétés de la valeur nette de l’avantage en nature consenti par les personnes morales pour transférer gratuitement à leurs membres la jouissance d’un bien meuble ou immeuble. 91 Mesure n°110228 - Crédit d’impôt au titre de la souscription de parts de fonds d’investissement de proximité. 92 Mesure n°110245 - Crédit d’impôt au titre de la souscription de parts de fonds d’investissement de proximité investis dans les entreprises corses. 93 Mesure n° 110216 - Crédit d’impôt au titre des souscriptions en numéraire au capital initial ou aux augmentations de capital de PME européennes, dit « IR Madelin ». 94 Inspection générale des finances, rapport précité, p. 20. 95 Mesure n°730221- Taux de 10 % applicable aux ventes à consommer sur place, à l’exception des ventes de boissons alcooliques. 96 Inspection générale des finances, rapport précité, p. 19. Voir notamment les travaux suivants : Institut des politiques publiques, Qui a bénéficié de la baisse de la TVA dans la restauration en 2009 ? mai 2018 ; Conseil des prélèvements obligatoires, La TVA comme instrument de politique économique, rapport particulier, juin 2012 ; Insee, La réponse des prix à la baisse de la TVA dans le restauration en France, juin 2014 ; Comité de suivi du contrat d’avenir dans la restauration, Bilan du contrat d’avenir dans la restauration, novembre 2012 ; Assemblée nationale, Rapport d’information relatif aux conséquences de la baisse de la TVA dans la restauration, octobre 2010 ; Sénat, La TVA à taux réduit dans la restauration, rapport d’information, octobre 2010 97 Inspection générale des finances, rapport précité, annexe IV, p 12. 98 Mesure n° 730205 - Taux de 10 % pour la fourniture de logements dans les hôtels. 99 Mesure n° 730206 - Taux de 10 % applicable à la fourniture de logements dans les terrains de camping classés. 100 Inspection générale des finances, rapport précité annexe IV, p 29.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 L’évaluation des dépenses fiscales, recommandée par la Cour, a ainsi été initié en 2022 et des améliorations ont été apportées concernant leur présentation dans le PAP de la mission Économie annexé au PLF pour 2023. Ces évolutions doivent être poursuivie afin de réformer les mesures jugées inefficaces et d’évaluer les dépenses les plus coûteuses dont les effets ne sont toujours pas connus.
 
@@ -1181,7 +1160,6 @@ L’exécution fait apparaître un différentiel de 25 ETPT par rapport au plafo
 [^104]: 104 Auxquels s’ajouteront +17 ETP au PLF 2023, soit +69 entre 2020 et 2023.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ### IV - Points d’attention concernant l’INPI et Business France
 
@@ -1229,7 +1207,6 @@ Un nouveau contrat d’objectif et de moyen doit être élaboré pour couvrir le
 [^108]: 108 Objectif 5 : améliorer l’efficience de la dépense publique et contribuer aux efforts de rationalisation de l’État et de ses opérateurs à l’étranger. 109 Les dispositifs de soutien à l’exportation. Une efficacité à renforcer, un modèle à repenser. Cour des comptes, rapport public thématique, octobre 2022.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 #### C - La fiscalité affectée à certains organismes
 
@@ -1276,7 +1253,6 @@ Dans son rapport public 2021 précité, la Cour s’interrogeait sur la viabilit
 116Mme Anne-Laure Cattelot (députée), M. Bruno Grandjean (président Alliance pour l’industrie du futur), M. Tolo, (président groupe SIS) – personnalités qualifiées-, CGE, IGF, rapport « Plateformes d’accélération vers l’industrie du futur : organisation, missions et financements des centres techniques industriels (CTI) et comités professionnels de développement économique (CPDE) », mai 2019. 117 Les contrats d’objectifs et de performance n’ont pas été signés avec le centre technique du papier (CTP) et l’ITERG. 118 Article 154 de la LFI 2021 119 Les chambres de commerce et d’industrie et les chambres de métier et de l’artisanat : des réseaux en mutation, in avenir à mieux définir. Cour des comptes, rapport public annuel 2021. 120 Communiqué de presse du 13 octobre 2020 121 La TFC se compose de la taxe additionnelle à la cotisation sur la valeur ajoutée des entreprises (TA-CVAE) et de la taxe additionnelle à la cotisation foncière des entreprises (TA-CFE). Le taux de TA-CVAE est fixé 3,46 % pour les impositions au titre de 2021 ; il a été relevé à 6,92 % par la LFI 2023 pour tenir compte de la suppression de la CVAE. Le taux de TA-CFE est demeure régionalisé, l’application d’un taux national, fixé à 0,89 %, a été repoussée à 2024. 122 Au I de l'article 46 de la loi n° 2011-1977 du 28 décembre 2011 de finances pour 2012 révisée.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 attribuées au réseau des CCI en fonction des missions de service public qui leur sont confiées et de la capacité des CCI à initier de nouvelles activités génératrices de recettes. La suppression programmée de la CVAE conduira nécessairement à revoir les modalités de financement des CCI. Quoi qu’il en soit, la Cour maintient son observation suivant laquelle « les décisions à venir devront s’appuyer sur une évaluation de la mise en œuvre des dispositions de la loi PACTE relatives aux réseaux consulaires, trois ans après sa promulgation, mais aussi sur une analyse précise du rôle et de l’utilité des CCI et des CMA pour les entreprises et notamment les plus petites d’entre elles, qui connaissent de profonds bouleversements de leur environnement et de leur modèle économique ».
 
@@ -1319,7 +1295,6 @@ La Cour recommande de poursuivre en 2023 l’évaluation des dépenses fiscales 
 ## Annexes
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 <!-- tableau id=p062-t170 pages=62 -->
 - **Titre** : Annexe n° 1. suivi des recommandations formulées au titre de l’exécution budgétaire 2021
@@ -1343,7 +1318,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 ##### Annexe n° 2. évolution de la rémunération de la Banque de France au regard des prestations effectuées
 
@@ -1393,7 +1367,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 <!-- tableau id=p066-t156 pages=66 -->
 - **Titre** : Annexe n° 4. dépenses fiscales non chiffrées entre 2020 et 2022

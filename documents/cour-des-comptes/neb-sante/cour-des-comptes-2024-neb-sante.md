@@ -110,7 +110,6 @@ errata:
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
 - CHAPITRE III LES MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE SANTÉ — p. 47
@@ -141,7 +140,6 @@ Si les crédits budgétaires consommés sont restés inférieurs de 4 % au monta
 Des dépenses d’AME supérieures aux crédits budgétaires disponibles constituent in fine une dette de l’État vis-à-vis de la branche maladie. Son montant devrait s’établir à 185,1 M€ au 31 décembre 2024, au titre des dépenses effectives d’AME supérieures aux crédits lors des exercices 2023 et 2024, avec une forte augmentation de la dette de l’État à l’occasion de l’exercice 2024. La question de l’apurement de cette dette, ainsi que de ses modalités, se pose ainsi à l’avenir.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Sur le programme 204, le fonds de concours Participations diverses aux politiques de prévention, de sécurité sanitaire et d’offre de soins a été mis en extinction en 2024, conformément à ce que la Cour avait recommandé au titre des trois exercices précédents en raison de la confusion des rôles qui en résultait entre Santé publique France et le ministère chargé de la santé.
 
@@ -192,7 +190,6 @@ De manière marginale, la mission présente, en plus des crédits relevant des t
 [^2]: 2 AME dite « humanitaire », aide médicale pour les personnes gardées à vue et pour les personnes placées en centre de rétention administrative.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Les crédits de la mission Santé ne retracent toutefois pas l’effort financier national consacré à la santé publique, puisque cette politique relève de nombreux autres acteurs (organismes de sécurité sociale, agences régionales de santé, agences sanitaires) et d’autres programmes du budget de l’État, notamment le programme 124 - Conduite et soutien des politiques sanitaires et sociales3. La mission Santé comporte aussi des dépenses fiscales, considérées comme des outils de la politique de santé.
 
@@ -247,7 +244,6 @@ Les crédits destinés au financement du partenariat associatif (12 M€) sont r
 [^4]: 4 En l’absence de précision, tous les montants de crédits cités sont des CP.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Les crédits programmés au titre des frais de justice s’établissent à 42,6 M€, contre 41,6 M€ en 2023, évolution qui s’explique par le vote, durant l’examen de la loi de finances, d’une mesure d’1 M€ visant à renforcer l’information des personnes susceptibles d’avoir été victimes de la Dépakine de la possibilité de recourir à l’Office national d’indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM).
 
@@ -264,7 +260,6 @@ Trois transferts ministériels entrants ont été enregistrés : le premier, de 
 [^6]: 6 Les crédits consacrés au remboursement de cette dette ont été engagés en totalité en 2015 à hauteur de 26,6 M€ Un premier versement a été réalisé en 2016 pour 1,4 M€, les annuités versées à compter de 2017 s’établissant à 1,3 M€. 7 Décret n° 2024-687 du 5 juillet 2024 portant transfert de crédits.
 
 <!-- p. 13 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 13 -->
 
 Solidarité à l’égard des pays en développement, pour financer les frais de l’Académie de santé de l’Organisation mondiale de la santé.
 
@@ -273,7 +268,6 @@ Solidarité à l’égard des pays en développement, pour financer les frais de
 Source : DSS, DGS Note : l’évolution entre la LFI 2023 et la LFI 2024 s’explique principalement par la baisse des crédits du programme 379, dont le montant est passé de 1 930 Md€ en 2023 à 1 249 Md€ en 2024.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 <!-- tableau id=p014-t138 pages=14 -->
 - **Titre** : budgétisation initiale 2024 de la mission Santé (CP, en M€)
@@ -319,7 +313,6 @@ La deuxième action du programme est relative au volet Ségur investissement du 
 [^8]: 8 Dans le cadre de la Facilité pour la relance et la résilience (FRR) européenne, la France doit recevoir un montant global de 6 Md€ destinés à soutenir l’investissement dans le secteur hospitalier, à travers trois volets : le soutien aux projets d’investissement dans les établissements de santé (2,5 Md€) ; le soutien aux projets dans les
 
 <!-- p. 15 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 15 -->
 
 Comme en 2023, aucun crédit n’a été ouvert au titre de la première action (compensation des dons de vaccins).
 
@@ -334,7 +327,6 @@ Cependant, l’actualisation de la prévision d’exécution des dépenses d’A
 établissements médico-sociaux (1,5 Md€) ; le soutien aux projets d’amélioration des outils numériques en santé (2 Md€). Les trois volets consacrés au soutien de l’investissement dans le système de santé français font partie de la stratégie d’investissements et de réformes dénommée « plan national pour la relance et la résilience » (PNRR). Les recettes européennes étant versées aux États membres, la part de ces recettes au titre du « Ségur investissement » (déterminée en fonction de la part des dépenses du Ségur au sein du PNRR) fait l’objet d’un reversement à la Sécurité sociale via ce programme, sous réserve de la bonne atteinte des cibles et jalons. À ce titre, chaque année, la sécurité sociale reçoit une dotation qui correspond à 15,2 % de l’enveloppe prévisionnelle annuelle. Un premier versement européen de 778 M€ est intervenu en 2021. Il a été transféré à l’Assurance maladie sous la forme de l’affectation d’une fraction de TVA en application de l’article 1er de la seconde loi de finances rectificative pour 2021. Depuis la loi de finances rectificative du 1er décembre 2022, ces versements transitent par le programme 379, avant d’être reversés à l’Assurance maladie sous forme de crédits budgétaires. Ainsi, en 2022, un versement de 1 125 M€ a été effectué via ce programme. En 2023, 1 930,4 M€ ont été ouverts en LFI, puis 190 M€ en loi de finances de fin de gestion, soit un montant ouvert en fin d’année de 2 020,4 M€. En 2024, le programme a reçu des crédits européens à hauteur de 906,9 M€. 4 830,3 M€ ont ainsi été versés à la France dans ce cadre entre 2021 et 2024. Les montants sont délégués au fonds pour la modernisation et l’investissement en santé (FMIS) – dont l’opérateur est la Caisse des dépôts et consignations – qui rembourse les établissements de santé bénéficiaires pour leurs investissements préalablement autorisés par les ARS. 9 L’avis sur la programmation, non contraignant, porte sur le caractère soutenable de la programmation déclinée au sein de chaque programme et chaque budget opérationnel de programme. Il peut être assorti d’observations.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Pour le programme 204, le CBCM a initialement rendu un avis favorable avec réserves. Deux risques concernant la soutenabilité budgétaire de ce programme avaient en effet été identifiés : l’enveloppe du BOP DGOS ne permettait de couvrir ni le paiement des frais de justice10 (crédits disponibles de 4 M€ en AE et CP), ni le financement en investissement du projet de construction de l’hôpital de Futuna. Les deux comptes rendus de gestion n’ont pas permis de lever ces réserves.
 
@@ -353,7 +345,6 @@ Selon la prévision initiale de la LFI 2024, cet exercice marquerait un retour v
 [^10]: 10 Les crédits disponibles à ce titre s’élevaient à 4M€ alors que par un arrêt du 19 décembre 2023, la Cour d’appel de Versailles avait condamné l’État à verser 8M€ à la société Laboratoire Pierre-Fabre avant fin février 2024.
 
 <!-- p. 17 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 17 -->
 
 - le poste « produits de santé » connaîtrait une baisse de la dépense moyenne : -3 %. Le taux de consommants retrouverait son niveau de long terme et progresserait de +0,5 % en 2024, résultant à -1,1 % de taux d’évolution globale du poste « produits de santé » (après prise en compte de l’évolution du nombre de bénéficiaires de +1,2 %) par rapport à la prévision 2023 sous-jacente à la LFI 2024.
 
@@ -372,7 +363,6 @@ Enfin, le montant des crédits ouverts pour l’AME de droit commun intègre 20 
 [^11]: 11 Condition de séjour irrégulier de trois mois, dépôt physique des demandes d’AME en CPAM, accès à la base de données Visabio (base de traitement informatisé des données personnelles biométriques des demandeurs de visa) par les CPAM et accès aux services consulaires à la liste des bénéficiaires AME lors de l’instruction des demandes de visa.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 #### D - Une hausse insuffisante des moyens initialement alloués à l’agence de santé de Wallis-et-Futuna
 
@@ -391,7 +381,6 @@ Le montant des crédits de paiement autorisés en LFI 2024 pour la mission Sant�
 [^12]: 12 L’agence de santé avait accumulé une dette estimée fin 2014 à environ 21,57 M€ à l’égard principalement du Centre Hospitalier Territorial (CHT) de Nouméa et de la CAFAT (Caisse de sécurité sociale pour la Nouvelle-Calédonie) en raison de la progression importante de ses dépenses d’évacuations sanitaires liées aux insuffisances de son plateau technique. Il a alors été décidé (conformément à la réunion interministérielle du 7 novembre 2014 puis au courrier du 2 avril 2015 des ministres des finances et des comptes publics, des outre-mer et du secrétaire d’État chargé du budget adressé à l’AFD) d’avoir recours à un prêt sur 20 ans à taux bonifié auprès de l’Agence Française de Développement (AFD) au profit de l’agence de santé de Wallis-et-Futuna. Pour permettre la couverture de ce prêt, des autorisations d’engagement pour un montant de 26,7 M€ ont été consommées en 2015 sur le programme 204. Une mesure nouvelle de 1,3 M€ en CP a été obtenue en LFI 2016 sur le programme 204 afin de procéder chaque année au remboursement à l’AFD (à hauteur de 1 328 448 €) des annuités de l’emprunt qui court sur 20 ans.
 
 <!-- p. 19 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 19 -->
 
 ###### Graphique n° 3 : de la LFI 2024 à l’exécution (CP, en M€)
 
@@ -400,7 +389,6 @@ Le montant des crédits de paiement autorisés en LFI 2024 pour la mission Sant�
 La situation apparaît cependant contrastée selon les programmes. Ainsi, si le programme 183 est consommé à 100 % des crédits disponibles, ceux-ci sont inférieurs de 4 % aux crédits votés en LFI 2024. La situation est inverse s’agissant du programme 204, dont les crédits consommés sont nettement supérieurs aux crédits autorisés en LFI 2024 (+44 % en CP), mais sont inférieurs aux crédits disponibles en cours d’exercice (-21 %), et ce du fait des fonds de concours. Retraitée de ceux-ci, la consommation du programme 2024 est inférieure aux crédits de la LFI de 11 %. Le programme 379 est quant à lui consommé à 100 % des crédits autorisés en LFI 2024 comme des crédits disponibles, ceux-ci étant équivalents.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 <!-- tableau id=p020-t151 pages=20 -->
 - **Titre** : crédits budgétaires autorisés en LFI, disponibles et consommés en cours d’exercice 2024 (M€)
@@ -429,7 +417,6 @@ S’agissant du programme 183, la réserve de précaution applicable aux crédit
 Conformément à la décision du 19 février 2024, il a été opéré un surgel de crédits d’un montant de 33,1 M€ faisant passer le montant de la réserve de précaution du programme 183 de 66,9 M€ à 100 M€. Après l’annulation de 50 M€ de crédits sur le programme 183 résultant du décret du 21 février 2024, un dégel est intervenu par décision en date du 26 février 2024 à hauteur de -50 M€. Par une décision de dégel du 20 novembre 2024, réduisant la réserve à nouveau de -50 M€, la réserve de précaution est en fin d’exercice équivalente à 0. Les crédits disponibles s’élèvent à 1 166,74 M€, inférieurs de 49,56 M€ aux crédits autorisés par la LFI 2024 (1 216,3 M€), résultant des 50 M€ d’annulations de crédits du 21 février 2024 et du bénéfice du report de l’exercice précédent de 440 000 €.
 
 <!-- p. 21 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 21 -->
 
 <!-- tableau id=p021-t199 pages=21 -->
 - **Titre** : gestion de la réserve et mouvements externes du programme 183 (en M€)
@@ -461,7 +448,6 @@ L’annulation de 20 M€ en AE et en CP sur les crédits hors titre 2 du progra
 Au regard de la prévision d’exécution présentée par la direction générale de la santé (DGS) au second compte rendu de gestion et de l’absence de réserve de précaution, une ouverture de crédits a été portée en loi de finances de fin de gestion. Concernant le hors titre 2, l’abondement d’un montant de 16,3 M€ en AE et 16,2 M€ en CP vise à couvrir les frais de justice de la DGS et à éviter une cessation des paiements de l’agence de santé de Wallis-et-
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Futuna dans un contexte de forte tension sociale locale. S’agissant du titre 2, le dégel partiel de la réserve de précaution a permis à la direction générale de l’offre de soins d’allouer des moyens complémentaires pour de régler les états de frais de jurys au titre de l’exercice 2024.
 
@@ -494,7 +480,6 @@ Or, dans une note du 5 février 2024 au contrôleur budgétaire et comptable min
 [^13]: 13 Sur le fondement de l'article 14 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, dans le but de prévenir une détérioration de l'équilibre défini dans la loi de finances pour 2024, ce décret porte des annulations de crédits à hauteur de 10 Md€ en autorisations d'engagement (AE) et de 10,2 Md€ en crédits de paiement (CP) sur le budget de l'État. L'essentiel de cet effort est porté sur les crédits mis en réserve en début d'année, à hauteur de 10 Md€ en AE et de 8,9 M€ en CP.
 
 <!-- p. 23 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 23 -->
 
 2024, à hauteur de 1 M€14. En raison du caractère faiblement pilotable des dépenses d’AME de droit commun, ces annulations se traduisent en dernier ressort par une charge financière supplémentaire pour les caisses d’assurance maladie, qui acquittent le coût des soins dispensés et facturés par les établissements dispensaires.
 
@@ -513,7 +498,6 @@ Hors fonds de concours, les crédits consommés sur le programme 204 s’établi
 [^14]: 14 Ainsi que l’indiquait la DSS : « La prévision retenue pour l’ensemble des dépenses de l’AME de droit commun s’établirait donc à 1 138 M€ en 2024 (1 158 M€, avant mesures d’économies). Cette prévision représente une révision à la hausse de 1 M€ par rapport à la prévision de la LFI 2024 (1 137 M€, et 1 157 M€ hors mesures d’économies). »
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 <!-- tableau id=p024-t138 pages=24 -->
 - **Titre** : programme 204 : des crédits initiaux 2024 aux crédits consommés (en €)
@@ -551,7 +535,6 @@ Source DGS/DGOS
 Le programme 183 témoigne d’un taux de consommation de 96 % des crédits ouverts en LFI 2024. Le taux de consommation des crédits disponibles, en raison des mouvements de gestion et notamment l’annulation de 50 M€ intervenue en cours d’exercice, s’élève à 100 %.
 
 <!-- p. 25 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 25 -->
 
 <!-- tableau id=p025-t138 pages=25 -->
 - **Titre** : consommation des crédits d’AME en 2024
@@ -608,7 +591,6 @@ Source : Cour des comptes. Note : Le terme « budgétisé » s’entend au sens 
 Cette représentation ne reflète toutefois pas les dépenses d’AME effectivement intervenues au cours de l’exercice 2024. En effet, malgré l’encadrement budgétaire des dépenses du budget de l’État, les dépenses d’AME de droit commun correspondent à des dépenses de guichet qui sont, par nature, faiblement pilotables.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Selon les données communiquées à la Cour des comptes, les dépenses effectives au titre de l’aide médicale d’État (droit commun, soins urgents et autres AME confondus) sont supérieures aux crédits autorisés. Elles s’élèvent ainsi à 1 326 M€ contre 1 208 M€ prévus en LFI 2024 (soit un écart de 9,8 %, ou 118 M€).
 
@@ -654,7 +636,6 @@ S’agissant du programme 204, à la budgétisation initiale se sont ajoutés 12
 Le programme 204 a fait l’objet de trois annulations : deux concernant le fonds de concours n°1-2-00640 « Participations diverses aux politiques de prévention, de sécurité sanitaire et d’offre de soins », à hauteur de 23,85 M€ et 25 416,98 € (deuxième et troisième restitutions à SPF dans le cadre de l’extinction de ce fonds de concours) et une de 20 M€ sur les crédits budgétaires hors fonds de concours, en application des dispositions du décret 2024-124 portant annulation de crédits.
 
 <!-- p. 27 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 27 -->
 
 <!-- tableau id=p027-t185 pages=27 -->
 - **Titre** : mouvements en cours de gestion du P. 204 (en M€)
@@ -702,7 +683,6 @@ Le programme 379, exempté d’annulation de crédits et de mouvements de crédi
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ### III - L’évolution de la dépense et de ses composantes
 
@@ -719,7 +699,6 @@ Dans une note du 14 mai 202419, la DSS actualise ses prévisions et envisage un 
 15 Déduction faite de l’annulation de 50 M€ de crédits en application du décret n° 2024-124 du 21 février 2024 portant annulation de crédits. 16 Déduction faite de l’annulation de 20 M€ de crédits en application du décret n° 2024-124 du 21 février 2024 portant annulation de crédits, la consommation passe à 96 % des crédits en CP. 17 La note de la DSS au contrôleur budgétaire et comptable ministériel relative à l’avis au programme 183 « protection maladie » pour 2024 du 5 février 2024 indique ainsi que « […] cette prévision s’appuie sur l’hypothèse principale, comme en LFI 2024, d’une décélération de l’évolution des effectifs de bénéficiaires en 2024 par rapport à celle de 2023 […] et d’un retour de cette évolution sur une tendance de long terme dès le début de l’année 2025. Si cette hypothèse venait à ne pas se réaliser (c’est-à-dire si le nombre de bénéficiaires continuait à accélérer à la fin de l’année 2023 et en 2024) alors la prévision des dépenses de l’AME en 2024 de cet avis au programme pourrait être sous-estimée. » 18 Ainsi que l’indiquait la DSS : « La prévision retenue pour l’ensemble des dépenses de l’AME de droit commun s’établirait donc à 1 138 M€ en 2024 (1 158 M€, avant mesures d’économies). Cette prévision représente une révision à la hausse de 1 M€ par rapport à la prévision de la LFI 2024 (1 137 M€, et 1 157 M€ hors mesures d’économies). » 19 Note de la DSS pour le contrôleur budgétaire et comptable ministériel relative au compte rendu de gestion du programme 183 « Protection maladie » du 14 mai 2024. 20 Ainsi que le précise la DSS : « La prévision actualisée pour l’ensemble des dépenses de l’AME de droit commun s’établirait à 1 221 M€ en 2024, avant mesures d’économies (cf. annexe). La prise en compte des mesures d’économie réduit ce montant à 1 151 M€. Cette prévision représente une hausse de 63 M€ par rapport à la prévision de la LFI 2024 (1 158 M€ avant mesures d’économies) établie en mai 2023 et une hausse de 56,6 M€ par rapport au montant des dépenses en 2023 (1 094,4 M€). La prévision de la LFI 2024, tout comme la prévision actualisée, intègre des économies estimées conventionnellement à 20 M€ au titre de mesures de lutte contre la fraude, instaurées depuis 2020 (cf. supra et annexe). »
 
 <!-- p. 29 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 29 -->
 
 dépenses d’AME de l’exercice 2024. Elle souligne que cette prévision demeure fondée sur l’hypothèse d’une décélération de l’évolution de l’effectif de bénéficiaires et d’un retour à la tendance de long terme, et que si cette hypothèse ne venait pas à se réaliser, la prévision des dépenses de l’AME « pourrait être sous-estimée ».
 
@@ -751,7 +730,6 @@ Selon les données définitives de facturation, les dépenses d’AME de droit c
 [^21]: 21 Note de M. le contrôleur budgétaire et comptable ministériel à M. le directeur de la sécurité sociale relative au compte rendu de gestion au 30 avril 2024 du programme 183 « Protection maladie », du 21 mai 2024. 22 Note de la DSS à M. le contrôleur budgétaire et comptable ministériel relative au compte rendu de gestion du programme 183 « Protection maladie » au 31 août 2024 du 16 septembre 2024. 23 Note de M. le contrôleur budgétaire et comptable ministériel à M. le directeur de la sécurité sociale relative au compte rendu de gestion au 31 août 2024 du programme 183 « Protection maladie » du 20 septembre 2024.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Ces évolutions successives de la prévision des dépenses exécutées d’AME témoignent d’un manque de fiabilité de la prévision initiale et conduisent à s’interroger sur les hypothèses retenues ainsi que sur les modalités de suivi intervenues en cours d’exercice.
 
@@ -774,7 +752,6 @@ Afin de réaliser des achats massifs avec réactivité et dans un contexte inter
 [^24]: 24 Rapport relatif au décret n° 2024-124 du 21 février 2024 portant annulation de crédits. 25 Il s’agit d’un acte de gestion budgétaire, avalisé par l’arrêté du 27 mars 2020 qui constate le premier versement. 26 Convention relative à certaines modalités de gestion et règles applicables au fonds de concours signée le 14 septembre 2020 entre la DGS et Santé publique France.
 
 <!-- p. 31 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 31 -->
 
 En 2024, les dépenses sur le fonds de concours s’élèvent à 22,84 M€ en CP, dont 18,89 M€ pour le matériel médical. Cette dépense concerne le règlement de sept protocoles transactionnels pour l’indemnisation des grossistes répartiteurs pour les stocks invendus d’autotests covid, acquis en vue de fluidifier l’approvisionnement des officines, à la demande du directeur de cabinet du ministre des Solidarités et de la Santé a demandé. L’État s’était engagé à prévoir un mécanisme d’indemnisation des stocks d’autotests invendus à l’issue de l’état d’urgence sanitaire.
 
@@ -793,7 +770,6 @@ La direction générale de la Santé (DGS) a ainsi procédé à deux opérations
 [^27]: 27 Cour des comptes, Les dépenses publiques pendant la crise et le bilan opérationnel de leur utilisation, juillet 2021, La Documentation française, disponible sur www.ccomptes.fr. 28 L’avenant n° 7 du 26 octobre 2023 à la convention initiale conclue en septembre 2020 entre Santé publique France et le ministère des solidarités et de la santé prévoit une fin de convention au 31 mai 2024, les paiements pouvant s’étaler jusqu’au 31 mars 2023. 29 Décret n° 2024-685 du 5 juillet 2024 portant annulation de crédits 30 Décret n° 2024-1164 du 4 décembre 2024 portant annulation de crédits
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ###### 2 - Le déploiement de nouveaux fonds de concours
 
@@ -816,7 +792,6 @@ Au 31 décembre 2024, le montant des charges à payer sur le programme 204, hors
 [^31]: 31 La France ayant été retenue à la suite d’un second appel à projet publié sur le même périmètre (rescUE 2), 150 M€ supplémentaires abonderont ce fonds de concours en 2024. 32 224 700 € à l’Assistance publique-hôpitaux de Paris ; 57 513 € aux Hospices Civils de Lyon ; 35 140 € aux Hôpitaux Universitaires de Strasbourg ; et 360 494 € à l’Institut national de la santé et de la recherche médicale.
 
 <!-- p. 33 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 33 -->
 
 Les programmes 183 et 379 ne présentaient quant à eux aucune charge à payer à l’issue de l’exercice 2024.
 
@@ -839,7 +814,6 @@ Les dépenses de l’agence de santé de Wallis-et-Futuna, celles liées à l’
 [^33]: 33 Arrêté du 5 février 2025 portant report de crédits de fonds de concours.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 19 ainsi que celles d’AME apparaissent comme des facteurs de hausse possible des dépenses pour les prochains exercices.
 
@@ -868,7 +842,6 @@ Les projets d’investissement de l’agence constituent aussi un facteur de ris
 [^34]: 34 Le budget rectificatif n°2 de l’Agence établissait un prévisionnel de charges de personnel à hauteur de 27,2 M€ contre 24,8 M€ en 2023 et 22,5 M€ au titre de l’exercice 2022, soit + 10 % par rapport à 2023 et + 21 % par rapport à 2022.
 
 <!-- p. 35 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 35 -->
 
 La situation financière de l’agence suscite donc l’inquiétude pour les exercices futurs. Elle appelle des mesures vigoureuses de redressement. Un pilotage financier plus soutenu constitue un enjeu essentiel pour l’agence de santé afin de lui permettre à terme d’optimiser ses ressources compte tenu des investissements à venir et de développer sa capacité d’autofinancement35. Il convient plus largement de susciter une réflexion sur l’ensemble des financements, y compris les modalités de remboursement du prêt consenti par l’AFD, ainsi que sur la pertinence et le financement des projets d’investissements.
 
@@ -881,7 +854,6 @@ Par ailleurs, l’Oniam s’est vu confier une nouvelle mission d’indemnisatio
 [^35]: 35 La direction de l'agence de santé s’est dotée fin 2023 de nouveaux progiciels de gestion des ressources humaines et financière et s'est engagée à établir un plan de maîtrise de la masse salariale et des évacuations sanitaires. En ce qui concerne ces dernières, il est prévu la mise en place d'une comptabilité d'engagement par patient, un suivi hebdomadaire de l'activité et de la facturation, une négociation des tarifs appliqués par les prestataires extérieurs au territoire, une veille de l'application intégrale des règles de prise en charge par l'assurance maladie sur le territoire hexagonal et un suivi et une négociation concernant les coûts de transport et de transfert. Parallèlement, un travail d'analyse de l'évolution de la masse salariale est engagé et des organisations cibles vont être revues pour chaque service. De son côté, l’Agence s’est dotée d’un système d’information budgétaire et comptable lui permettant d’assurer un meilleur suivi de ses engagements. 36 En application, d’une part, du décret n°2020-1691 du 25 décembre 2020 pris au visa des articles L. 3131-15 et L. 3131-16 du code de la santé publique, puis de l’arrêté du 1er juin 2021, pris au visa de l’article L 3131-1 du code de la santé publique et d’autre part, en application des articles 12 à 19 de la loi n° 2021-689 du 5 août 2021 relative à la gestion de la crise sanitaire.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ###### 3 - Des facteurs de risques importants s’agissant des dépenses d’AME
 
@@ -908,7 +880,6 @@ Selon le même rapport, la fréquence des erreurs de remboursement des frais de 
 [^37]: 37 Cour des comptes, Certification des comptes du régime général de sécurité sociale : exercice 2023, mai 2024. Dernier rapport disponible à date de finalisation de la rédaction de la présente note d’exécution budgétaire.
 
 <!-- p. 37 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 37 -->
 
 ### V - Une évaluation de l’incidence environnementale des dépenses qui oriente insuffisamment la gestion budgétaire
 
@@ -960,7 +931,6 @@ L’accroissement de plus de 130 M€ des crédits du programme 183 tient exclus
 Cependant, en 2024, et ainsi que présenté supra, les dépenses effectives d’AME devraient être supérieures aux crédits autorisés en LFI 2024.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Selon les données communiquées à la Cour des comptes par la DSS, et d’après la facturation établie par l’assurance maladie au titre de 2024, la dépense totale réalisée au titre de l’AME de droit commun s’établit à 1 255 M€, soit un montant de dépenses nettement supérieur à la prévision en LFI 2024 (1 137M€).
 
@@ -1018,7 +988,6 @@ Les subventions pour charges de service public à destination des opérateurs co
 Les dépenses réalisées au profit de l’agence de santé de Wallis-et-Futuna sont en hausse de 8 % (56,6 M€ contre 53,6 M€ en 2023). La progression atteint même 35,7 % par rapport à 2019. Un pilotage financier plus resserré constitue un enjeu essentiel pour l’Agence de santé de
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Wallis-et-Futuna afin de permettre à terme d’optimiser ses ressources compte tenu des investissements à venir et de développer sa capacité d’autofinancement.
 
@@ -1084,7 +1053,6 @@ De surcroît, le choix de présenter en loi de finances ces crédits comme relev
 [^39]: 39 Compte tenu de la situation financière dégradée de la caisse nationale de retraite des agents des collectivités locales (CNRACL), les pouvoirs publics ont décidé d’augmenter le taux de cotisation employeur d’un point dès 2024. Pour neutraliser l’incidence de cette évolution sur les employeurs concernés, le taux de cotisation maladie qui leur est applicable a été baissé à due proportion de la hausse du taux de cotisation vieillesse. Ces mesures, précisées dans le décret n° 2024-49 du 30 janvier 2024 relatif aux taux de cotisations maladie et vieillesse des employeurs des agents affiliés à la Caisse nationale de retraites des agents des collectivités, ont pris effet au 1er janvier 2024.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ### IV - Des indicateurs de performance qui restent centrés sur la gestion et les moyens
 
@@ -1142,7 +1110,6 @@ En revanche, au sein du programme 204, des dépenses liées aux Jeux olympiques 
 [^42]: 42 Dont 1 400 M€ au titre du volet « numérique en santé » en tant que tel, et 600 M€ au titre du volet médico-social.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 <!-- tableau id=p046-t175 pages=46 -->
 - **Titre** : dépenses liées aux Jeux olympiques et paralympiques
@@ -1230,7 +1197,6 @@ dépenses budgétaires dépenses fiscales
 Source : Chorus, PAP, RAP
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 #### B - Des dépenses fiscales dont la pertinence n’a pas été assez évaluée dans la période récente
 
@@ -1308,7 +1274,6 @@ En définitive, la recommandation formulée par la Cour et visant à procéder �
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 <!-- tableau id=p050-t138 pages=50 -->
 - **Titre** : dépenses fiscales du programme 183 depuis 2014 (en M€)
@@ -1368,7 +1333,6 @@ Le fonds de roulement de l’Inca est en forte diminution par rapport à 2023 et
 [^45]: 45 Prévisions.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 #### C - Un effectif en voie de stabilisation
 
@@ -1398,7 +1362,6 @@ La Cour formule la recommandation suivante :
 # Annexes
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -1443,7 +1406,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 <!-- p. 57 -->
 

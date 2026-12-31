@@ -30,7 +30,6 @@ errata: []
 # 2019
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 3 -->
 
 # Sport, Jeunesse et Vie Associative
 
@@ -41,14 +40,12 @@ errata: []
 #### Programme 350 – Jeux olympiques et paralympiques 2024
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ##### Graphique n° 1 : Exécution 2019 des crédits budgétaires (CP, en M€)
 
 ##### Graphique n° 2 : Dépenses fiscales et budgétaires de la mission (Md€)
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 5 -->
 
 # Synthèse
 
@@ -69,7 +66,6 @@ Le poids budgétaire de la mission continue de croitre tant en programmation, av
 La gestion 2019 du programme 163 – Jeunesse et vie associative a été marquée par la poursuite de la montée en charge du nombre de jeunes accueillis en service civique (plus de 140 000 fin 2019) qui a nécessité une hausse de crédits de 50 M€ entre LFI. En gestion, un abondement de crédits par dégel de la réserve (15 M€) et ouverture de crédits en LFR (16,5 M€) a été necessaire pour financer le dispositif qui a finalement coûté 513 M€. Compte tenu de ce nouvel écart entre les crédits prévisionnels et executés,  constat récurrent ces dernières années, la Cour renouvele sa recommandation pour mieux assoir la détermination du niveau des crédits initiaux. Pour mémoire, l’accueil de 150 000 jeunes, objectif politique réaffirmé, nécessiterait l’inscription budgétaire de 534 M€. Le coût du service civique pour le programme a donc vocation à continuer d’augmenter si la durée moyenne des missions n’est pas réduite.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 L’année 2019 a également été marquée par la préfiguration du Service national universel (SNU), préfiguration non budgétée en LFI 2019, qui aura nécessité 4 M€ pour l’accueil de 1 978 jeunes volontaires. Si le faible coût global n’a pas posé de difficultés en gestion, le SNU a vocation à croître très vite, l’objectif étant d’accueillir 100 000 jeunes en 2021. Au coût unitaire de 2 500 € par jeune pour 15 jours de séjour (pour une budgétisation théorique actuelle de 1 500 € par jeune), le risque d’une impasse budgétaire existe dès 2020 pour couvrir l’objectif d’acceuil de 20 000 à 30 000 jeunes. Il faudra sans doute doubler en exécution le budget inscrit en LFI 2020 (30 M€), L’absence de visibilité budgétaire conduit la Cour à formuler une recommandation.
 
@@ -82,7 +78,6 @@ Le programme 219 – Sport poursuit en 2019 sa recomposition liée à la réform
 En 2019, la Cour réitère sa recommandation relative à la concession du Stade de France préconisant une décision sur le prochain mode de gestion du Stade dans des délais rapprochés. Alors que les conclusions de l’étude visant à définir une solution pérenne pour préparer la fin de la concession en 2025 ont été présentées en septembre 2019, l’État a finalement annoncé qu’aucune décision ne serait prise avant 2022, renvoyant à une échéance trop proche de la fin de la concession des choix urgents.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 7 -->
 
 Deux recommandations formulées l’an passé relatives au PPP de l’INSEP et aux restes à payer de l’ex-CNDS ne sont pas réitérées compte tenu des efforts engagés par l’État avec ses partenaires. Des projets d’avenants au PPP sont en cours, leur impact à la hausse sur le loyer sera gagé par une baisse à due proportion de la subvention pour charge de service public ; ce mécanisme ayant été mis en œuvre dès 2019, l’INSEP a enregistré une baisse de sa subvention. Concernant les restes à payer de l’ex-CNDS, des améliorations apportées au mode de gestion des aides versées aux collectivités devraient permettre d’apurer à moyen terme un stock d’engagements important, soit 237 M€. Sur ces deux sujets, la Cour restera vigilante quant à la poursuite des mesures engagées.
 
@@ -93,7 +88,6 @@ Par ailleurs la Cour réitère deux recommandations communes aux programmes 163-
 Le programme 350-Jeux olympiques et paralympiques 2024- a été mis en place en 2018 afin de financer les besoins de la société de livraison des ouvrages olympiques (SOLIDEO). Cette dernière a procédé en 2019 à des recrutements et différentes opérations ont été réalisées (acquisitions foncières, passation de marchés d’ingénierie, élaboration de conventions avec les maîtres d’ouvrage, etc). Le calendrier de travail de l’établissement, malgré des retards ponctuels, semble respecté à ce stade.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 # RECOMMANDATIONS
 
@@ -110,7 +104,6 @@ Le programme 350-Jeux olympiques et paralympiques 2024- a été mis en place en 
 Recommandation N°6 (réitérée) : (DS, DJEPVA et DLF) Procéder à l’évaluation des dépenses fiscales rattachées à la mission par un suivi régulier entre les responsables de programme et la direction de la législation fiscale afin d’améliorer la connaissance des déterminants de la dépense.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 9 -->
 
 <!-- tableau id=p009-t210 pages=9 -->
 | n° Reco 2018 | Libellé recommandation | Appréciation par la Cour du degré de mise en œuvre | Suite donnée par la Cour dans la NEB 2019 |
@@ -125,7 +118,6 @@ Recommandation N°6 (réitérée) : (DS, DJEPVA et DLF) Procéder à l’évalua
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 # Sommaire
 
@@ -144,7 +136,6 @@ Introduction ...................................................................
 3.1 Les dépenses fiscales ............................................................ 56 3.2 Les opérateurs et les taxes affectées ..................................... 63 3.3 Les fonds sans personnalité juridique : le fonds d’expérimentation pour la jeunesse (FEJ) ............................ 68
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 11 -->
 
 # Introduction
 
@@ -155,7 +146,6 @@ Les crédits de personnels et de fonctionnement concourant à la mise en œuvre 
 Les crédits de la mission sont majoritairement constitués de dépenses d’intervention qui représentent 40,1 % des crédits consommés en 2018 (contre 37,6 % en 2018) et de subventions pour charges de service public (SCSP) qui en représentent 56,6 % (contre 52,3 % en 2018) compte tenu de la qualification en 2019 de la SOLIDEO en opérateur et de la poursuite de la montée en charge de l’agence du service civique.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 # 1 ANALYSE DE L’EXECUTION BUDGETAIRE
 
@@ -187,7 +177,6 @@ Les programmes 219 – Sport et 350 – Jeux olympiques et paralympiques 2024 n�
 L’évolution des crédits du programme 163 – Jeunesse et vie associative (+ 52,4 M€) est principalement déterminée par le montant de la subvention devant être versée à l’Agence du service civique (+ 50,3 M€). Elle est fonction du nombre de « mois-jeunes » en service civique à considérer pour l’année examinée. L’identification du nombre de mois-jeunes nécessaires dépend notamment :
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 13 -->
 
 -De l’estimation d’un « stock » de jeunes présents dans le dispositif au 1er janvier 2019 (56 270) ; - De l’estimation d’un « flux » de jeunes entrants dans le dispositif et du calendrier de ces entrées. Le niveau de ce flux est déterminé selon le niveau de l’objectif à atteindre – 140 800 jeunes en service civique en 2019, contre un objectif de 150 000 en 2018 – cela supposait la réalisation de 84 530 nouveaux contrats sachant que le calendrier des entrées prévoit 70 % de celles-ci en fin d’exercice ; - De la durée moyenne des contrats signés (7,7 mois avant rupture) sur l’année avec des contrats plus courts en début de gestion (7,2 mois sur janvier-août) qu’en fin de gestion (8 mois) ; - De l’incidence des ruptures de contrats en cours, évaluée à 10,5 % contre 8 % en 2018.
 
@@ -198,7 +187,6 @@ Le programme 219-Sport a connu une baisse de 36 M€.  En 2018, le programme ava
 [^1]: 1 Gestion des dotations aux organismes nationaux (CNOSF et CPSF), organisation des grands événements sportifs internationaux (GESI), équipements structurants, fédérations en charge du sport pour tous, associations nationales et emplois sportifs qualifiés nationaux.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Pour le programme 350 – Jeux olympiques et paralympiques 2024, la hausse correspond à la montée en charge de l’action de la SOLIDEO, aujourd’hui seule destinataire des crédits de ce programme.
 
@@ -219,7 +207,6 @@ Ces économies ponctuelles ne sauraient toutefois être considérées comme stru
 Conformément à l’article 67 du décret du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique, le document de répartition initiale des crédits et des emplois (DRICE) et le document retraçant la programmation des crédits hors titre 2, sont préparés par les responsables de programme, puis transmis au contrôleur budgétaire et comptable ministériel (CBCM), sous couvert des directions financières des deux ministères, pour visa s’agissant du DRICE et pour avis s’agissant du second document. En revanche, il n’est pas établi de document prévisionnel de gestion des emplois et des crédits de personnel (DGECP), les personnels étant rattachés à la mission Solidarité, insertion et égalité des chances. Cette procédure a été rappelée aux responsables de programmes dans une note du 9 décembre 2015 par la DFAS.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 15 -->
 
 ##### Une gouvernance complexifiée pour
 
@@ -240,14 +227,12 @@ Le programme 163 - Jeunesse et vie associative a une structuration dans laquelle
 Le programme 219 – Sport est budgétisé en AE=CP pour les dispositifs d’intervention et la majeure partie des dépenses de fonctionnement, les engagements étant consommés dans l’année. Ainsi, même lorsqu’elles sont conclues pour des durées pluriannuelles, les conventions avec les fédérations sportives font l’objet d’engagement en AE (avec le même montant en CP) annuelles. Seuls certains dispositifs sont budgétisés et dépensés en AE ≠ CP :
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 -Essentiellement les dépenses d’investissement (titre 5) et des dépenses d’opérations financières (titre 7) : compte tenu de la durée des travaux d’investissement dans le CREPS de Pointe-à-Pitre (en application du CPER), dans les Écoles et dans la partie Sud de l’INSEP, les décaissements interviennent au fur et à mesure de la livraison de ceux-ci ; - Le cas particulier du PPP, dans la zone Nord de l’INSEP, pour lequel les AE ont d’ores et déjà été mises en place en application du contrat conclu en 2006 pour 30 ans, le décaissement des CP intervient au fur et à mesure de l’exécution de ce contrat ; - Enfin les marchés de prestations qui s’exécutent sur plusieurs années font également l’objet d’une budgétisation et d’une exécution en AE ≠ CP.
 
 Le programme 350 – Jeux olympiques et paralympiques 2024 a une structuration en AE=CP pour les dépenses de fonctionnement de la SOLIDEO (8 M€ en 2019) et en AE ≠ CP pour les dépenses d’intervention rattachables aux ouvrages olympiques (230 M€ en AE et 57,25 M€ en CP en 2019).
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 17 -->
 
 ## 1.2 La gestion des crédits et sa régularité
 
@@ -279,7 +264,6 @@ Le programme 350 – Jeux olympiques et paralympiques 2024 a une structuration e
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ##### Graphique n° 3 : De la LFI à l’exécution (CP, en M€)
 
@@ -294,7 +278,6 @@ Le programme 163 - Jeunesse et vie associative a bénéficié de reports de fond
 -Fonds de concours « Transition numérique de l’État et modernisation de l’Action publique » : 0,37 M€ en AE et 0,44 M€ en CP. Les crédits perçus sur ce fonds de concours sont destinés au financement du projet « Dites-le nous une fois Associations » ; - Fonds de concours « Contributions aux missions d’observation et d’études de l’INJEP » : 9 532 € en AE et 36 554 € en CP ;
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 19 -->
 
 Des reports hors fonds de concours pour 1,2 M€ en AE et 2,6 M€ en CP ont également été autorisés, notamment :
 
@@ -315,7 +298,6 @@ Enfin, conformément au décret du 11 juin 2016 relatif à la rémunération des
 Le programme 219 – Sport a bénéficié d’un fonds de concours pour 7 500 € en AE et en CP dans le cadre de la contribution de l’Union européenne à la performance environnementale des équipements sportifs.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Le programme 350 – Jeux olympiques et paralympiques 2024 n’a bénéficié d’aucun fonds de concours ou d’attribution de produit.
 
@@ -344,7 +326,6 @@ La loi de finances rectificative n° 2019-1270 du 2 décembre 2019 n’a que mar
 Une ouverture de crédits de 16,5 M€ en AE-CP en faveur du programme 163 – Jeunesse et vie associative a été opérée afin de financer une demande supplémentaire de crédits en faveur de l’Agence du service civique. Inversement, le programme 219 – Sport a enregistré une annulation de crédits de 15,66 M€ en AE et de 15,30 M€ en CP. Le programme 350 – Jeux olympiques et paralympiques 2024 a connu une annulation de crédits de 0,96 M€ en AE-CP.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 21 -->
 
 La LFR a été financée par la réserve de précaution (voir infra) ainsi que par l’annulation de crédits pour les dispositifs Sauvadet et les exonérations de charges sociales pour les arbitres et juges sportifs.
 
@@ -361,7 +342,6 @@ S’agissant du programme 163 – Jeunesse et vie associative, la réserve de pr
 L’intégralité de la réserve initiale a été dégelée en fin de gestion au bénéfice de l’Agence du service civique. En cours d’exercice, le responsable de programme a été conduit à opérer des mouvements internes en gestion visant à compenser la mise en réserve initiale sur les activités « Office franco-allemand de la jeunesse », « Office franco-québécois de la jeunesse » et « FDVA Fonctionnement et innovation » pour un montant total de 1,2 M€.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Pour le programme 219 – Sport, le montant de la réserve initiale était de 9,02 M€ en AE et 8,67 M€ en CP, soit 2,8 % de la LFI en AE et en CP. Un certain nombre de dispositifs ont été exonérés ou ont supporté des taux de réserve atténués ou augmentés. Par ailleurs, conformément à la lettre plafond, 0,59 M€ ont été mis en réserve pour le financement du dispositif « Sauvadet ». L’intégralité de la réserve initiale a été annulée en fin de gestion dans le cadre de la LFR.
 
@@ -376,7 +356,6 @@ Sur le programme 163 – Jeunesse et vie associative, plusieurs mouvements de fo
 Pour le programme 219 – Sport, les principaux redéploiements intervenus ont été destinés au versement d’un surplus (10,4 M€) de subvention à la nouvelle Agence nationale du sport, principalement par redéploiement de plusieurs lignes du dispositif « Autres interventions » (équipements nationaux structurants, haute performance sportive, développement des pratiques sportives, reliquat des aides personnalisées aux sportifs de haut niveau, etc). La fin de gestion a également permis de procéder au versement d’un complément exceptionnel de subvention en faveur de l’Agence française de lutte contre le dopage (AFLD), pour 0,14 M€ en AE- CP.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 23 -->
 
 ### 1.2.5 L’analyse de l’évolution de la dépense et de son exécution
 
@@ -406,7 +385,6 @@ Les credits votés en LFI 2019, 989,74 M€, respectent le plafond fixé par la 
 En 2018, les crédits consommés au niveau de la mission étaient de 936 M€, soit un taux de consommation de près de 98 % par rapport aux crédits votés en LFI 2018 (959,1 M€) et de près de 99 % par rapport aux crédits disponibles (949 M€).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 En 2019, les crédits consommés au niveau de la mission s’élèvent à 998,25 M€, soit un taux de consommation de près de 101 % par rapport aux crédits votés en LFI 2019 (989,74 M€) et de près de 100 % par rapport aux crédits disponibles (1 Md€).
 
@@ -421,7 +399,6 @@ Cette forte évolution est principalement liée à la montée en puissance de l�
 ##### Graphique n° 5 : LFI et exécution 2015-2019 (AE, Mds €)
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 25 -->
 
 ##### Graphique n° 6 : LFI et exécution 2015-2019 (CP, Mds €)
 
@@ -430,7 +407,6 @@ Cette forte évolution est principalement liée à la montée en puissance de l�
 On relèvera également le décrochage en 2019 entre AE et CP car la mission gérée structurellement en AE=CP connaît une différence croissante sur le programme 350 – Jeux olympiques et paralympiques 2024 qui par nature est géré en AE≠CP compte tenu des opérations d’investissement.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ##### Graphique n° 7 : Exécution 2015-2019 (Mds €)
 
@@ -453,7 +429,6 @@ Cette progression s’explique essentiellement par :
 National Universel (SNU) dans 13 départements sans que cette charge ait été intégrée lors de la construction de la Loi de Finances Initiale (LFI) pour une dépense de 4 M€.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 27 -->
 
 Les crédits non consommés en fin d’exercice, pour 0,55 M€ d’AE et 0,86 M€ de CP, correspondent principalement à des sous-consommations des fonds de concours « Transition numérique de l’État et modernisation de l’Action publique » et « Contributions aux missions d’observation et d’étude de l’INJEP ».
 
@@ -470,7 +445,6 @@ Les AE non consommées en 2019, à un niveau de 6,2 M€ après intégration des
 Les crédits du programme ont progressé de 36 % de LFI à LFI (+ 17,25 M€), passant de 48 M€ à 65,25 M€. Les crédits consommés ont progressé dans les mêmes proportions, tous les crédits ouverts ayant été consommés, à la différence de l’année 2018 où il a fallu des reports de CP.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ## 1.3 Les grandes composantes de la dépense
 
@@ -485,7 +459,6 @@ Concernant les opérateurs, le plafond d’emplois a été respecté2.
 [^2]: 2 Dans le graphique ci-après les emplois occupés au titre de l’agence nationale du sport sont pris en compte dans le calcul même si celle-ci n’était pas encore considérée comme un opérateur en 2019. C’est le cas depuis 2020.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 29 -->
 
 ##### Graphique n° 9 : Plafond d’emplois et exécution (en ETPT pour les opérateurs)
 
@@ -496,7 +469,6 @@ Les dépenses de fonctionnement représentent plus de 58 % des crédits exécut�
 Ces dépenses représentent 19,4 M€ en CP en 2019, soit 1,9 % des crédits consommés de la mission. Elles étaient orientées à la hausse depuis plusieurs années avec une progression de 28 % entre 2014 et 2018. En 2019, elles diminuent de près de 13 %.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 <!-- tableau id=p030-t194 pages=30 -->
 - **Titre** : Tableau n° 4 : Évolution des dépenses de fonctionnement (en M€)
@@ -528,7 +500,6 @@ Le programme 350 – Jeux olympiques et paralympiques 2024 n’est pas concerné
 Les dépenses d’intervention représentent 398 M€ en 2018 dont 113,3 M€ pour le programme 163 (109,2 M€ en 2018), 229,9 M€ pour le programme 219 (194,9 M€ en 2018) et 54,9 M€ pour le programme 350
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 31 -->
 
 (48 M€ en 2018). Il s’agit d’une progression de près de 13 %, par rapport à 2018.
 
@@ -561,7 +532,6 @@ Les dépenses d’intervention du programme 163 – Jeunesse et vie associative 
 Les dépenses dites discrétionnaires représentent l’essentiel des dépenses du programme 219 – Sport soit 225 M€ mais à l’instar du programme précédent leur rigidité est importante compte tenu du fait qu’elles étaient en 2019 constituées des subventions aux fédérations sportives, difficiles à remettre en cause, et de subventions allouées aux CREPS composées essentiellement de masse salariale des agents. En 2019, les dépenses discrétionnaires ont couvert les besoins des subventions aux fédérations sportives (76 fédérations unisport, dont 31 olympiques et 45 non olympiques, et 25 fédérations multisports dont 2 paralympiques pour 90,15 M€), des dispositifs d’insertion sociale et professionnelles des sportifs de haut niveau, des dispositifs d’accompagnement de l’emploi, de formation et de professionnalisation de l’encadrement, d’autres dépenses comme les aides personnalisées aux sportifs de haut niveau et les subventions à l’AFLD et à l’AMA. En 2019, l’Agence nationale du sport nouvellement créée a bénéficié de 40 M€ comptabilisés en dépenses d’intervention car elle n’était pas encore reconnue comme opérateur du fait de sa création en cours d’année. En 2020, les crédits qui lui sont attribués relèveront d’une subvention pour charge de service public.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Au titre des dépenses « de guichet », on compte :
 
@@ -580,7 +550,6 @@ Les dépenses d’investissement (titre 5) et d’opérations financières repr�
 Les programme 163 – Jeunesse et vie associative et 350 – Jeux olympiques et paralympiques 2024 ne comprennent pas de dépenses d’investissement.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 33 -->
 
 ##### Tableau n° 6 : Dépenses d’investissement et d’opérations financières
 
@@ -608,7 +577,6 @@ Le programme 350 – Jeux olympiques et paralympiques 2024 a enregistré 2,5 M�
 Concernant le programme 163 – Jeunesse et vie associative, le montant des charges à payer est de 0,12 M€ (0,77 M€ en 2018). Le report de ces charges, essentiellement dues au Compte engagement citoyen (0,03 M€) et aux BOP déconcentrés (0,07 M€), sera demandé par le responsable de programme.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Concernant le programme 219 – Sport, la demande de report de crédits non consommés est évaluée à 0,93 M€ (7,87 M€ en 2018). Ces charges à payer correspondent pour 0,74 M€ aux dépenses obligatoires dont la validation du service fait a été réalisée en 2019 mais qui n’ont pu être payées en raison de problèmes techniques ou parce que les factures correspondantes n’ont pas été transmises : PPP INSEP (0,12 M€), BOP régionaux (0,14 M€), BOP de centrale (0,23 M€) pour diverses subventions versées dans le cadre des Grands évènements sportifs internationaux (GESI) ou au titre des aides apportées aux groupements d’employeurs du secteur « sport » ainsi que pour différents marchés pour lesquels les prestataires n’ont pas fait parvenir leurs factures dans des délais permettant leur paiement en 2019
 
@@ -645,12 +613,10 @@ S’agissant du programme 163 – Jeunesse et vie associative, le montant des re
 Concernant le programme 219 – Sport, les restes à payer à fin 2019 sont de 55,82 M€ ; ils correspondent pour 41 M€ au PPP de l’INSEP (loyer investissement), pour 9,2 M€ au soutien aux grands événements sportifs internationaux et pour 2,1 M€ la convention pour l’exécution des travaux d’accessibilité du Stade de France conclue avec le consortium sur la période 2017-2022.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 35 -->
 
 Enfin le programme 350 – Jeux olympiques et paralympiques 2024 enregistre près de 182 M€ de restes à payer. Il s’agit du différentiel entre les AE et les CP consommés en 2019 pour le financement des ouvrages olympiques.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 # 2 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -671,7 +637,6 @@ Or si l’ASC avait tenu son enveloppe budgétaire en 2018, c’était en partic
 En 2019, la dotation budgétée en LFI était de 495,2 M€ (478,7 M€ après application de la réserve initiale) et 1,8 M€ au titre des dépenses de communication, d’animation et de développement. Ces ressources devaient permettent d’assurer la couverture financière de 140 800 volontaires en service civique en 2019. Il est rapidement apparu que différents facteurs étaient venus dégrader les hypothèses sous-jacentes du budget initial avec :
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 37 -->
 
 - Une sous-évaluation du stock de contrats au 1er janvier 2019 (+2 741 contrats) - Un flux d’entrées plus important que prévu sur les six premiers mois (+2 439 contrats, soit + 10 %) ;
 
@@ -690,7 +655,6 @@ La Cour déplore ce retour en arrière, après le respect en 2018 de l’envelop
 L’année 2019 a été celle de la préfiguration du Service national universel (SNU) qui est porté par le ministère de l’éducation nationale et de la jeunesse, mis en œuvre par la DJEPVA (centres d’hébergement, recrutements, etc), avec le concours d’autres ministères. 1 978 jeunes ont participé à la phase 1 du SNU, sur la base du volontariat dans treize département pilotes, c’est-à-dire le « séjour de cohésion » de quinze jours3.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 La dépense 2019 n’avait pas été budgétée. Elle a été financée par la DJEPVA par le biais de redéploiements internes à hauteur de 4 M€ soit un coût de plus de 2 000 € par jeune contre une prévision initiale théorique de 1 500 € ; alors même qu’en 2019 les frais de transport ont été pris en charge par la SNCF.
 
@@ -709,7 +673,6 @@ Créé par l’article 39 de la loi n° 2016-1088 du 8 août 2016 relative au tr
 [^3]: 3 La phase 2 est une mission d’intérêt général de plusieurs semaines et la phase 3, facultative, est un contrat de service civique.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 39 -->
 
 Le périmètre des activités éligibles a été complété, par la loi du 27 décembre 2016 relative aux sapeurs-pompiers professionnels et volontaires, puis par la loi du 27 janvier 2017 relative à l’égalité et à la citoyenneté et enfin par la loi pour la liberté de choisir son avenir professionnel du 5 septembre 2018.
 
@@ -724,7 +687,6 @@ Désormais le système d’information fonctionne et les bénévoles ont pu déc
 Au cours de l’instruction deux difficultés ont été relevées. La première concerne les discussions entre la DJEPVA et la CDC sur l’avance de trésorerie à réaliser. La CDC souhaite que la DJEPVA paye a priori l’ensemble des crédits de formation disponibles sur les CEC. La DJEPVA conteste cette proposition préférant verser au fur et à mesure de l’utilisation réelle du dispositif lorsqu’il fonctionnera.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 La seconde regarde le coût futur du dispositif, budgété à hauteur de 11,4 M€ en LFI 2020. À ce stade, la DJEPVA n’a pas été en mesure d’indiquer le coût en année pleine du dispositif. Elle ne connaît ni les montants prochainement crédités sur les CEC, ni le taux de recours des ayant-droits. Près de 360 000 déclarations ont été ou seront faites sur la période 207-2019 (estimation pour 2019). Chaque année créditant 240 € à chaque bénévole, le coût du dispositif pourrait donc très prochainement peser pour plusieurs dizaines de millions sur le programme 163 sans que la DJEPVA ne se soit à ce stade dotée des moyens de suivi et de pilotage de cette dépense.
 
@@ -737,7 +699,6 @@ Depuis la loi de finances pour 2018, le fonds pour le développement de la vie a
 En 2018, première année du FDVA 2, les modalités d’attribution de ces subventions aux associations n’avaient été arrêtées qu’à la fin du premier semestre par un décret n° 2018-460 du 8 juin 2018, et une instruction ministérielle du 15 mai 2018. Les services déconcentrés n’avaient publié les appels à projets qu’à compter du mois de juin, puis instruit fin octobre les demandes, en vue des réunions des commissions administratives chargées de donner leur avis sur le résultat de cette instruction.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 41 -->
 
 Près de 23 000 demandes avaient été reçues et instruites, soit près de deux fois le nombre de dossiers reçus au titre de l’ancienne réserve parlementaire (12 300) ; environ 9 500 associations ont bénéficié d’une subvention au titre de 2018, soit près de 41,5 % des associations ayant présenté une demande. Compte tenu de ces délais extrêmement contraints, une partie des crédits de paiement (4 %) n’avait pas pu être consommée.
 
@@ -756,7 +717,6 @@ Malgré les demandes récurrentes du responsable de programme, ces crédits n’
 Cette observation fait donc l’objet d’une recommandation réitérée et commune avec le programme 219 – Sport (cf. 2.2.5.).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ### 2.1.6 Une utilité limitée du dispositif de performance
 
@@ -771,7 +731,6 @@ L’objectif 3 « Renforcer le contrôle et le suivi des risques au sein des acc
 [^4]: 4 « Part des jeunes en mission de service civique au cours d’une année n étant sortis du système scolaire sans aucun diplôme » ; « Part des volontaires percevant l’indemnité complémentaire en mission de service civique au cours d’une année n » ; « Part des jeunes résidant dans les quartiers prioritaires de la ville en mission de service civique au cours d’une année n »
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 43 -->
 
 ## 2.2 Programme n°219 – Sport
 
@@ -794,7 +753,6 @@ La Cour avait critiqué les modalités de fonctionnement de ce dispositif. En ef
 [^5]: 5 L’agence nationale du sport est devenue en 2020 un opérateur du programme, ce qui n’était pas le cas en 2019 compte tenu de sa création en cours d’année. 6 Le décaissement de la subvention est contraint par le rythme d’avancement du projet et de la présentation des demandes de paiement par le bénéficiaire, sachant que certains sollicitent le versement des acomptes au fur et à mesure du paiement de leurs factures, tandis que d’autres attendent la fin du projet.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 La difficulté était compliquée par le fait que certains projets ne sont finalement pas menés à terme ; de plus, certaines dépenses sont finalement inférieures aux prévisions. Il en a résulté la constitution pour l’établissement d’un « stock » d’engagements pris au fil des années auprès des collectivités territoriales pour financer des équipements sportifs.
 
@@ -811,7 +769,6 @@ Par ailleurs, le règlement a évolué avec un meilleur encadrement des procédu
 [^7]: 7 Source direction du budget : BR2 du CNDS approuvé le 22 novembre 2018.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 45 -->
 
 À partir de 2020, dans le cadre de la réforme de l’organisation territoriale de l’État, au niveau territorial, la conférence des financeurs sélectionnera les projets d’équipements qui lui seront soumis et élaborera les plans de financement de ces projets. Le délégué territorial de l’agence attribuera les subventions dans la limite des crédits qui lui seront alloués. Les travaux des conférences de financeurs devraient permettre de présenter au financement de l’agence des projets d’équipements plus aboutis notamment sur les décisions de financement des différents partenaires. Ces mesures devraient contribuer à réduire la durée d’engagement et de réalisation des équipements.
 
@@ -824,7 +781,6 @@ Les investissements réalisés sur le site de l’Institut national du sport, de
 La Cour a eu l’occasion à de nombreuses reprises de relever le nombre important d’avenants successifs signés depuis la conclusion du marché. À fin 2018, 21 avenants ont en effet été signés depuis 2006. Ces avenants n’ont toutefois pas systématiquement d’incidence financière lourde. Les sept premiers avenants au contrat initial ont été signés avant la phase d’exploitation et ont conduit à des évolutions substantielles du projet initial. Les avenants ultérieurs ont apporté dans la plupart des cas des modifications significatives aux différentes prestations. Certains résultent néanmoins de causes « exogènes » qui ne pouvaient pas être anticipées, telles que les mesures « Vigipirate renforcé » qui impliquent un coût supplémentaire de 0,39 M€ par an depuis 2015.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Au total, le coût global du PPP était de 327 M€ au moment de sa signature, il est aujourd’hui de 412 M€. Cette évolution est liée en premier lieu, aux règles contractuelles d’actualisation des loyers qui impliquent une augmentation de 66,8 M€ jusqu’à aujourd’hui ; en second lieu, aux diverses modifications intervenues depuis la conclusion du contrat qui ont entraîné un coût complémentaire à hauteur de 18 M€.
 
@@ -845,7 +801,6 @@ Le montant total des dépenses supplémentaires liées aux projets actuellement 
 En 2019, le montant des crédits alloués au contrat de partenariat de l’INSEP qui s’élevait à 11,74 M€ en LFI, a été majoré de 1,51 M€ au cours de l’exercice afin de financer notamment le projet d’avenant n°23. Afin de financer ce projet, la SCSP de l’INSEP a été minorée dans les mêmes proportions, soit un débasage -1,5 M€ (cf. 3.2.4.).
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 47 -->
 
 La Cour estime que sa recommandation 2018 a fait l’objet d’une mise en œuvre en cours et ne nécessite pas d’être reconduite. Elle sera toutefois attentive à l’avenir à l’évolution du coût du PPP et à la compensation de ses éventuelles hausses par une réduction à due proportion de la SCSP comme en 2019.
 
@@ -866,7 +821,6 @@ Suite à la désignation de Paris pour accueillir les Jeux olympiques et paralym
 [^8]: 8 Mission d’appui relative à l’analyse du projet de grand stade de la Fédération française de rugby, janvier 2014.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Dans un référé au Premier ministre de septembre 2018 relatif au contrat de concession et au devenir du Stade de France, la Cour, tout en alertant sur la nécessité de ne pas différer les cadrages juridiques et économiques de l’accueil de la coupe du monde de Rugby en 2023 et des Jeux olympiques et paralympiques en 2024, a appelé à assurer l’avenir du stade avant même la tenue de ces deux manifestations sportives.
 
@@ -881,7 +835,6 @@ Dans sa réponse, l’État avait indiqué avoir défini des orientations strat�
 Si la Cour salue le travail engagé pour analyser toutes les hypothèses d’évolution juridiques et techniques avec l’objectif de permettre un désengagement des finances publiques, elle constate qu’aucune solution pérenne n’a été pour le moment trouvée et que la mise en concurrence annoncée entre 2022 et 2023 paraît tardive et trop proche de la fin de la concession pour permettre de définir un nouveau scénario de gestion dans les meilleures conditions.
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 49 -->
 
 ### Recommandation N°4 (réitérée) : (DS) Parvenir dès que possible à une solution pérenne sur l’avenir du stade de France après 2025, favorisant un désengagement des finances publiques.
 
@@ -896,7 +849,6 @@ Dans la NEB 2018, la Cour avait relevé que le coût de cette mesure n’était 
 En 2019, un groupe de travail visant à mettre en place un dispositif de déclaration a été constitué avec la direction de la sécurité sociale (DSS) d’une part et les principales fédérations utilisatrices d’arbitres (football/rugby/handball/basket-ball/volley-ball/tennis) et l’association française du corps arbitral multisport (AFCAM) qui suit ces dossiers d’autre part. Les difficultés auxquelles la direction des sports est confrontée sont doubles.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 D’un point de vue technique avec la nécessité de proposer un dispositif fiable et simple d’utilisation permettant aux bénéficiaires, qui demeurent des bénévoles et ne sont pas sous un lien de subordination avec les clubs, ligues ou fédérations qui les emploient, d’effectuer leurs déclarations de façon quasi-immédiate après chaque matchs et/ou compétition. Le recours à une plate-forme déclarative via une application téléphonique est proposé. La direction des sports considère que le coût de développement de cet outil relève de l’ACOSS en charge du calcul du coût de la compensation inhérente à cette exonération.
 
@@ -915,7 +867,6 @@ Pour ces raisons, la Cour considére que la mise en œuvre de cette recommandati
 Depuis la mise en œuvre de la LOLF, le nombre d’objectifs du programme sport a été le suivant : 8 en 2006, 6 en 2007, 7 en 2008, 8 en
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 51 -->
 
 2009, 6 de 2010 à 2013, 5 de 2014 à 2017. Les cinq objectifs du programme sport sont maintenus à l’identique par rapport au PAP 2018.
 
@@ -932,7 +883,6 @@ Les indicateurs sont parfois utilisés lors des auditions devant le Parlement et
 Le dispositif de performance est également un vecteur de communication. Certaines données issues des indicateurs peuvent ainsi être utilisées dans les « chiffres clés du sport ». Dans ce document on trouve des focus sur la pratique physique et sportive, la pratique licenciée, les sports de nature, le poids du sport dans l’économie, l’emploi salarié dans le secteur sportif privé, les équipements sportifs mais aussi la place des femmes dans le sport. La dernière partie traite de l’emploi et du sport avec les diplômes, l’insertion professionnelle des diplômés et les caractéristiques des premiers emplois. Les indicateurs de pratique sportive et ceux relatifs au rang sportif de la France sont également utilisés dans la presse ou des publications mais le plus souvent dans des modes de présentation adaptés qui se veulent plus accessibles au grand public.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ## 2.3 Programme n°350 – Jeux Olympiques et Paralympiques 2024
 
@@ -951,7 +901,6 @@ La LPFP 2018-2022 du 22 janvier 2018 avait fixé initialement un montant de subv
 La LFI 2020 a fixé le montant de subvention de la SOLIDEO à 129,25 M€. Le montant de la contribution découlant du vote de la LPFP de 2018 a été majoré de 9,25 M€ pour tenir compte de l’effet de l’actualisation des prévisions initiales des besoins de l’établissement, celles-ci ayant été établis en euros en valeur 2016.
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 53 -->
 
 <!-- tableau id=p053-t194 pages=53 -->
 - **Titre** : Tableau n° 9 : Évolution des dépenses de fonctionnement (en M€)
@@ -978,7 +927,6 @@ L’enjeu souligné par le rapport de l’IGF et l’IGJS en mars 2018 de budgé
 Celle-ci est affectée par trois types de dépenses : 1/ l’exécution des dépenses pour lesquelles la SOLIDEO est maître d’ouvrage (village olympique et paralympique, village des médias) 2/ l’exécution des conventions d’objectifs avec les maitres d’ouvrage telles la Ville de Paris (Aréna 2) ou la Région Ile France (Stade Nautique de Vaires-sur-Marne) et 3/ les acquisitions foncières.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Compte tenu du décalage de calendrier d’un certain nombre d’opérations et de la mobilisation précoce de la subvention de l’État et de celle des collectivités, l’établissement a accumulé des ressources et une trésorerie importantes à la fin des exercices 2018 (75,7 M€) et 2019 (111 M€). En 2020, l’accélération des décaissements et le report à cette année de ceux qui étaient prévus fin 2019 devraient ramener la trésorerie, à la fin décembre, à un niveau proche de 2 M€ selon le plan de trésorerie présenté au CA du 28 novembre 2019.
 
@@ -995,12 +943,10 @@ Pour 2019, ont ainsi été proposés deux indicateurs de performance mesurant le
 Pour parvenir à l’atteinte de l’objectif fixé, la SOLIDEO a mis en place un dispositif de pilotage de 3 niveaux : 1/ l’organisation d’un reporting opérationnel mensuel pour chacun des projets supervisés qui permet de vérifier entre la SOLIDEO et le maître d’ouvrage le respect des objectifs définis dans les conventions d’objectifs 2/ une échelle territoriale et trimestrielle de consolidation du reporting opérationnel au travers des comités de site et la mise en place d’une instance auprès du directeur général de la SOLIDEO pour gérer dans les meilleurs délais les évolutions issues de la conduite opérationnelle des projets 3/ le Conseil d’Administration de la SOLIDEO qui valide les projets à chaque étape clé et les éventuelles évolutions et modifications par rapport aux conventions d’objectifs initialement approuvées.
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 55 -->
 
 Il est toutefois regrettable que ce dispositif de performance se concentre uniquement sur l’objectif de respect des délais, essentiel à la mission de la SOLIDEO, et ne mesure pas le respect de l’enveloppe financière de construction et de livraison des équipements qui constitue un autre enjeu majeur de mesure de la réussite de l’établissement.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 3 MOYENS CONSACRES PAR L’ÉTAT A LA POLITIQUE DU SPORT, DE LA JEUNESSE ET DE LA VIE ASSOCIATIVE
 
@@ -1013,7 +959,6 @@ L’importance des dépenses fiscales de la mission Sport, jeunesse et vie assoc
 Malgré les recommandations formulées et réitérées de la Cour cet enjeu majeur du point de vue des finances publiques demeure un angle mort de la gestion de cette mission tant du point de vue des responsables de programme que de la direction de la législation fiscale.
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 57 -->
 
 ### 3.1.1 Un niveau relativement stable après une forte progression sur la décennie
 
@@ -1044,7 +989,6 @@ Ces quatre dernières années, le coût total des dépenses fiscales s’est sta
 Si la dynamique du programme 219 – Sport a été plus marquée que celle du programme 163 – Jeunesse et vie associative avec une multiplication de la dépense par six pour le premier et par 70 % pour le second, le programme 163 concentre l’essentiel des dépenses fiscales de la mission, soit 96 %.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 ##### Graphique n° 11 : Dépenses budgétaires et fiscales par programme (M€)
 
@@ -1063,7 +1007,6 @@ Les plus importantes d’entre elles sont les suivantes :
 - Réduction d’impôt au titre des dons faits par les entreprises à des œuvres ou organismes d’intérêt général, qui a coûté817 M€ en 2018, très dynamique sur ces dernières années (77 086 entreprises bénéficiaires en 2018 selon la DGFIP) ;
 
 <!-- p. 59 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 59 -->
 
 - Franchise en base pour les activités lucratives accessoires des associations sans but lucratif lorsque les recettes correspondantes n’excèdent pas un seuil de chiffres d’affaires estimée à 175 M€ pour un nombre de bénéficiaires indéterminé ;
 
@@ -1086,7 +1029,6 @@ Le programme 219 – Sport comportait six dépenses fiscales en 2019 :
 Le programme 350 – Jeux olympiques et paralympiques 2024 ne comporte pas de dépense fiscale.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 ### 3.1.2 Un suivi insuffisant des dépenses fiscales par les responsables budgétaires
 
@@ -1103,7 +1045,6 @@ Pour la plupart des dépenses fiscales du programme 163 – Jeunesse et vie asso
 Ainsi, s’agissant des dépenses fiscales relatives à l’IR, les données sont collectées par la DLF auprès de la DGFiP pour la préparation du tome II des voies et moyens et la partie « dépenses fiscales » du PAP.
 
 <!-- p. 61 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 61 -->
 
 Du point de vue du responsable de programme, ces dépenses fiscales sont donc constatées sans être ni maîtrisées ni connues suffisamment pour donner lieu à un suivi et une évaluation pertinents.
 
@@ -1124,7 +1065,6 @@ La DLF indique que l’évaluation de l’efficience des dépenses fiscales deva
 Seule l’« Exonération des retenues à la source prévues aux c et b du I de l’article 182 B du CGI et à l’article 119 bis du CGI à raison des bénéfices réalisés en France et des revenus de source française versés ou perçus par des organismes chargés de l’organisation en France d’une compétition sportive internationale et de leurs filiales, directement liés à l’organisation de la compétition sportive internationale », avait fait l’objet d’une évaluation en 2017, selon le responsable du programme 219, en grande partie grâce à une contribution de la Cour.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 Hormis ces différents travaux d’ordre général et cette étude particulière, il n'y a pas eu de travaux spécifiques d’évaluation9. De plus, en dépit des éventuelles propositions ou conclusions qui ont pu être émises, ces travaux n’ont pas conduit à modifier ou à faire évoluer en 2019 les dépenses fiscales rattachées à la mission. On observe en outre que pour la grande majorité de ces dépenses fiscales, le nombre de bénéficiaires n’est pas connu faute d’obligation déclarative et de données fiables et disponibles. Cette recommandation de la Cour été reprise dans le référé que le Premier président a adressé le 19 juillet 2017 au ministre de l’action et des comptes publics.
 
@@ -1137,7 +1077,6 @@ En tout état de cause, la Cour regrette que cette absence de coordination et de
 [^9]: 9 Suite à la publication du rapport de la Cour sur le mécénat, des réunions ont eu lieu entre la DJEPVA et la DLF pour mieux accompagner les TPE-PME pour leurs actions de mécénat en faveur des associations locales ; ce travail sera poursuivi en 2019 concernant notamment la valorisation des contreparties délivrées par les organismes bénéficiaires de ce mécénat.
 
 <!-- p. 63 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 63 -->
 
 ### Recommanation N°6 (réitérée) : (DS, DJEPVA et DLF) Procéder à l’évaluation des dépenses fiscales rattachées à la mission par un suivi régulier entre les responsables de programme et la direction de la législation fiscale afin d’améliorer la connaissance des déterminants de la dépense.
 
@@ -1154,7 +1093,6 @@ Concernant le programme 350 – Jeux olympiques et paralympiques 2024, il compte
 10 En vertu du décret n° 2015-1771 du 24 décembre 2015 portant transformation de l’INJEP en service à compétence national (SCN), ce dernier a été dissous en tant qu’établissement public administratif à compter du 31 décembre 2015. Les biens, droits et obligations de cet établissement, y compris à l’égard de son personnel, pour ce qui relève des missions d’observation et d’évaluation, de valorisation et de diffusion ainsi que des missions de documentation et de centre de ressources de cet établissement, ont été transférés à l’État. Les biens, droits et obligations résultant de ses autres activités (Agence Erasmus+ Jeunesse et Sport) ont été transférés au GIP Agence du service civique (ASC). 11 Le centre national de développement du sport (CNDS, transféré en avril 2019 vers l’agence nationale du sport, cette dernière n’étant pas considérée en 2019 comme un opérateur), l’Institut national du sport, de l’expertise et de la performance (INSEP), l’École nationale des sports de montagne (ENSM), l’École nationale de voile et des sports nautiques (ENVSN), le Musée national du sport (MNS). Il convient d’ajouter l’Institut français du cheval et de l’équitation (IFCE), établissement du programme 154 de la mission Agriculture, pêche, alimentation, forêt et affaires rurales sous double tutelle avec le ministère chargé de l’agriculture, qui bénéficie d’une subvention du programme. Pour rappel, depuis la loi du 7 août 2015 portant nouvelle organisation territoriale de la République, les 17 centres de ressources, d’expertise et de performance sportives (CREPS) ont été transférés aux régions à compter du 1er janvier 2016.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 de l’action et des comptes publics et des sports. Sa création par amendement gouvernemental en cours d’examen parlementaire du PLF 2018 n’avait pas permis de le faire figurer l’an passé dans la liste des opérateurs de l’annexe budgétaire jaune « Opérateurs ».
 
@@ -1186,7 +1124,6 @@ Les subventions aux opérateurs de l’État doivent être notifiées nettes de 
 Pour le programme 163 – Jeunesse et vie associative, la mise en réserve de la subvention pour charge de service public de l’Agence du service civique a été faite conformément aux dispositions de la circulaire « opérateurs » de la direction du budget pour 2019 (taux de mise en réserve de 0,5% pour les dépenses de personnel et 3% pour les autres dépenses). Le montant de la mise en réserve était de 17 718 537 €. Ce montant a été intégralement rétabli.
 
 <!-- p. 65 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 65 -->
 
 Pour le programme 219 – Sport, les mises en réserve sur les SCSP ont été calculées conformément au mode dérogatoire prévu par la circulaire annuelle de la direction du budget relative au cadre budgétaire et comptable des opérateurs : un taux de 0,5 % est appliqué à la subvention au prorata de la part de masse salariale dans le budget prévisionnel de l'établissement et un taux de 3% à la subvention proratisée en fonction de la part des dépenses de fonctionnement, hors masse salariale, dans le budget prévisionnel de l'établissement. Elles se sont élevées à 0,7 M€ répartis comme suit : 0,36 M€ pour l’INSEP, 0,25 M€ pour les écoles (IFCE, ENSM, ENVSN) et 0,06 M€ pour le MNS.
 
@@ -1209,7 +1146,6 @@ Les subventions versées au titre du programme 219 – Sport sont en baisse de p
 Sur une période de 6 ans, entre 2014 et 2019, la subvention pour charges de service public des opérateurs sport, hors agence nationale du sport, a augmenté de 0,1 %.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 L’augmentation de 4,25 % au titre de la masse salariale résulte d’une part, de l’impact des schémas d’emplois et d’autre part, des facteurs d’évolution classique de la masse salariale (GVT, PPCR).
 
@@ -1246,7 +1182,6 @@ Le CNDS ne percevait pas de SCSP mais bénéficiait de ressources affectées tou
 [^12]: 12 Cf. art. 1 609 novovicies et tricies du CGI.
 
 <!-- p. 67 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 67 -->
 
 Conformément à l’article 46 de la loi n° 2011-1977 du 28 décembre 2011 de finances pour 2012, le produit des ressources au-dessus du plafond est intégralement reversé au budget général de l’État.
 
@@ -1272,7 +1207,6 @@ Pour le programme 163 – Jeunesse et vie associative, les effectifs sous plafon
 Pour le programme 219 – Sport, l’exécution du plafond d’emplois des opérateurs n’est pas encore connue pour 2019, elle le sera lors de l’élaboration du compte financier 2019. Le périmètre des opérateurs comprend le CNDS mais ne comprend pas l’ANS en 2019. Toutefois, le périmètre présentée intègre l’ANS pour assurer la cohérence de comparaison. Le plafond d’emplois 2019 est en augmentation de 5 ETPT : les baisses opérées pour l’ENVSN (-5 ETP) et pour le CNDS (-2 ETP) sont minorées par l’augmentation de +10 ETP pour l’ENSM, dans l’obligation d’assurer les formations de recyclage des métiers de la montagne, et de +1 ETP pour le MNS et +1 ETP pour l’INSEP. Les opérateurs n’ont pas consommé la totalité de leur plafond d’emplois en 2018 à 625,6 ETP consommés.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 Pour le programme 350 – Jeux olympiques et paralympiques 2024, les ETP de la SOLIDEO s’élevaient en 2019 à 65,3 dont 56,8 ETP sous plafond d’emplois et 8,5 hors plafond.
 
@@ -1289,12 +1223,10 @@ En 2019, les recettes du FEJ proviennent uniquement des entreprises ultramarines
 Le FEJ est actuellement déposé à la Caisse des dépôts et consignations qui en est le gestionnaire financier et agit sur ordre de l’administration. Le caractère particulier du FEJ et notamment son abondement majoritaire par des crédits d’origine privée ne permet pas de privilégier un retour dans le droit commun budgétaire. La gestion pluriannuelle des crédits serait également mise à mal par une gestion classique en AE et CP.
 
 <!-- p. 69 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 69 -->
 
 Dans le contrôle de la DJEPVA qu’elle a conduit en 2019, la Cour a relevé que l’abondance de projets a provoqué une dispersion des crédits et des actions qui ont largement perdu leur exemplarité. Considérant que le FEJ ne dispose plus que de moyens résiduels issus du PIA, la Cour a appelé la DJEPVA à réexaminer la poursuite et les conditions de son activité.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 ### Annexe n° 1 : Liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -1321,7 +1253,6 @@ https://www.ccomptes.fr/fr/publications/lavenir-de-lecole-nationale-de-voile-et-
 https://www.ccomptes.fr/fr/publications/le-fonds-de-cooperation-de-la-jeunesse-et-de-leducation-populaire
 
 <!-- p. 71 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 71 -->
 
 29 février 2016 : Référé – L’impact pour l’État du projet de construction d’un stade fédéral de rugby
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2017
 
@@ -89,7 +88,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Gestion du patrimoine immobilier de l'État
 
@@ -98,7 +96,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### GESTION DU PATRIMOINE IMMOBILIER DE L'ÉTAT
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Gestion du patrimoine immobilier de l'État Mission PRÉSENTATION DU COMPTE PLF 2017 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -129,7 +126,6 @@ La création du compte d’affectation spéciale (CAS) « Gestion du patrimoine 
 Le périmètre des dépenses imputables sur le CAS concerne les biens immobiliers propriétés de l’État, des opérations réalisées par l’État sur des bâtiments figurant à l’actif de son bilan, dont l’État a le contrôle mais dont il n’est pas propriétaire, ainsi que des opérations réalisées par des établissements publics et opérateurs de l’État sur des immeubles propriétés de l’État. Depuis 2012, le CAS étend progressivement son champ d'intervention au-delà de l’immobilier de bureaux. C’est ainsi que les opérations de rénovation des casernes de la Gendarmerie nationale sont financées sur le CAS dès lors que les recettes correspondantes, liées au resserrement du maillage territorial de la Gendarmerie, sont encaissées sur ce compte spécial. Le CAS est également intervenu sur le financement d’acquisitions foncières ou de structures de l’administration pénitentiaire (hors prisons) ou de la protection judiciaire de la jeunesse relevant du ministère de la Justice.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2017 Gestion du patrimoine immobilier de l'État PRÉSENTATION DU COMPTE Mission 9 -->
 
 À partir de 2017, le compte retrace :
 
@@ -162,7 +158,6 @@ Cet indicateur, précédemment mis en œuvre pour le programme n° 723 qui porta
 Les données concernant l’évolution des surfaces de bureaux utilisées par les services de l’État sont compilées dans le cadre de la constitution du document de politique transversale (DPT) consacré à la politique immobilière de l’État.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Gestion du patrimoine immobilier de l'État Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2017 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -193,12 +188,10 @@ Source des données : Direction de l’immobilier de l’État Mode de calcul : 
 Créé en 2012, le résultat de l’indicateur 1.1 « Rendement d’occupation des surfaces : nombre de m² de SUN par poste de travail » doit se rapprocher de la norme fixée par l’État propriétaire qui est de 12 m². L'amélioration du ratio m² de SUN / poste de travail est obtenue notamment par la réduction des surfaces occupées et leur réagencement qui est l'un des enjeux stratégiques de la politique immobilière de l’État. Le dernier résultat connu est celui de l’année 2015, avec un ratio de 13,96 m² (données actualisées par rapport au RAP 2015 : 18 790 surfaces tertiaires de type bureau inventoriées pour l’État, dont 6 101 ne présentent ni SUN ni nombre de postes de travail, 622 présentent une SUN nulle mais indiquent un nombre de postes de travail, 6 331 présentent une SUN mais sans indication d'un nombre de postes de travail).
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Gestion du patrimoine immobilier de l'État Mission 11 -->
 
 Ce résultat confirme la tendance baissière constatée depuis 2012 (15,98 m²). La prévision et la cible 2017 confirment la volonté de dynamiser le ratio d'occupation. Différents travaux concourent à l'amélioration et à la précision du ratio de performance immobilière. Dans le cadre de l'expérimentation des schémas directeurs immobiliers en région (SDIR), plusieurs leviers d'action ont été définis pour réduire les coûts d'occupation dont l'optimisation des m² (suppression des m² vides/non occupés ou des m² sous-densifiés), la gestion des emprises (regroupement géographique des implantations) et la gestion des sites (multi-occupations). Par ailleurs, les données immobilières relatives au parc de bâtiments à majorité relative de bureaux ont fait l'objet d'une campagne générale de fiabilisation dans le logiciel « Chorus Re-Fx ». La direction de l’immobilier de l’État continue d'apporter son support aux ministères et aux opérateurs en matière de fiabilisation et de maintien en qualité des données de base de l'inventaire physique.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Gestion du patrimoine immobilier de l'État Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2017 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -220,7 +213,6 @@ Ce résultat confirme la tendance baissière constatée depuis 2012 (15,98 m²).
 (+ : excédent ;   - : charge)
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2017 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Gestion du patrimoine immobilier de l'État Mission 13 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
@@ -233,7 +225,6 @@ Ce résultat confirme la tendance baissière constatée depuis 2012 (15,98 m²).
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Gestion du patrimoine immobilier de l'État Mission RÉCAPITULATION DES CRÉDITS PLF 2017 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -258,7 +249,6 @@ Ce résultat confirme la tendance baissière constatée depuis 2012 (15,98 m²).
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2017 Gestion du patrimoine immobilier de l'État RÉCAPITULATION DES CRÉDITS Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -280,7 +270,6 @@ Ce résultat confirme la tendance baissière constatée depuis 2012 (15,98 m²).
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PROGRAMME 721 -->
 
 # Contributions des cessions immobilières à l'étranger au désendettement de l'État
 
@@ -297,7 +286,6 @@ Ce résultat confirme la tendance baissière constatée depuis 2012 (15,98 m²).
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Contributions des cessions immobilières à l'étranger au désendettement de l'État Programme n° 721 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -318,7 +306,6 @@ La contribution au désendettement 2017 est forfaitaire : elle est versée inté
 La contribution au désendettement pour 2017 étant forfaitaire, la performance du programme n° 721 n'est plus corrélée au produit des ventes immobilières réalisées pendant l'année. L'indicateur de durée de vente d'un bien immobilier en France n'est donc plus pertinent, et ne sera pas remplacé. Il n'y a donc pas d'indicateur de performance pour ce programme.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2017 Contributions des cessions immobilières à l'étranger au désendettement de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 721 l'État 19 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -345,7 +332,6 @@ La contribution au désendettement pour 2017 étant forfaitaire, la performance 
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Contributions des cessions immobilières à l'étranger au désendettement de l'État Programme n° 721 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -370,7 +356,6 @@ La contribution au désendettement pour 2017 étant forfaitaire, la performance 
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2017 Contributions des cessions immobilières à l'étranger au désendettement de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 721 l'État 21 -->
 
 <!-- tableau id=p021-t237 pages=21 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -383,7 +368,6 @@ La contribution au désendettement pour 2017 étant forfaitaire, la performance 
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Contributions des cessions immobilières à l'étranger au désendettement de l'État Programme n° 721 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -397,7 +381,6 @@ La contribution au désendettement pour 2017 étant forfaitaire, la performance 
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2017 Contributions des cessions immobilières à l'étranger au désendettement de JUSTIFICATION AU PREMIER EURO Programme n° 721 l'État 23 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -439,7 +422,6 @@ Le montant des engagements non couverts par des paiements au 31/12/2016 est éga
 Pour les motifs indiqués ci-dessus, il n'y a pas d’engagements non couverts par des paiements au 31/12/2016 pour les années 2017 à 2019 et au-delà de 2019. Il n'y a pas de CP demandés sur les années 2018 et suivantes au titre des AE nouvelles de 2017.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Contributions des cessions immobilières à l'étranger au désendettement de l'État Programme n° 721 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -463,7 +445,6 @@ ACTION N° 01 100,0 %
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PROGRAMME 723 -->
 
 # Opérations immobilières nationales et des administrations centrales
 
@@ -481,7 +462,6 @@ ACTION N° 01 100,0 %
 <!-- /sommaire -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Opérations immobilières nationales et des administrations centrales Programme n° 723 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -512,7 +492,6 @@ S'agissant en particulier de l'entretien à la charge du propriétaire, la strat
 Qu'il s'agisse d'opérations structurantes ou d'entretien du propriétaire, le responsable de programme recherche une sélectivité accrue dans ses choix, notamment s'agissant des travaux lourds et de remise en état. Sur ce type de projets en particulier, en dehors des ressources qui doivent rester allouées aux opérations d'entretien préventif, une plus grande concentration des dépenses sur un nombre restreint de projets exemplaires et structurants sera recherchée à terme.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2017 Opérations immobilières nationales et des administrations centrales PROJET ANNUEL DE PERFORMANCES Programme n° 723 27 -->
 
 Ainsi, les projets immobiliers correspondants sont examinés dans le cadre :
 
@@ -531,7 +510,6 @@ Les objectifs du programme n°723 visent à rendre compte de la performance de l
 ### INDICATEUR 1.1 Durée moyenne de vente d'un bien immobilier en central
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Opérations immobilières nationales et des administrations centrales Programme n° 723 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -568,7 +546,6 @@ Le périmètre de l’indicateur porte sur l’ensemble des biens vendus dans l�
 Cet indicateur identifie donc la durée moyenne des cessions réalisées par la direction de l’immobilier de l’ État, qui est le gage d’une correcte valorisation des actifs.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2017 Opérations immobilières nationales et des administrations centrales PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 723 29 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -599,7 +576,6 @@ Cet indicateur identifie donc la durée moyenne des cessions réalisées par la 
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Opérations immobilières nationales et des administrations centrales Programme n° 723 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -622,7 +598,6 @@ Cet indicateur identifie donc la durée moyenne des cessions réalisées par la 
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2017 Opérations immobilières nationales et des administrations centrales PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 723 31 -->
 
 <!-- tableau id=p031-t237 pages=31 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -641,7 +616,6 @@ Cet indicateur identifie donc la durée moyenne des cessions réalisées par la 
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Opérations immobilières nationales et des administrations centrales Programme n° 723 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -666,7 +640,6 @@ Cette décomposition permet de suivre les opérations structurantes ainsi que, a
 Toutefois, cela n’exclut pas la réalisation de dépenses de maintenance corrective et de travaux lourds d'entretien liées à la sécurité des biens et des personnes, et des opérations de remise aux normes réalisées au regard des objectifs de performance énergétique ou des impératifs de mise en accessibilité des bâtiments publics.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2017 Opérations immobilières nationales et des administrations centrales JUSTIFICATION AU PREMIER EURO Programme n° 723 33 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -709,7 +682,6 @@ Cette prévision est constituée par la somme :
 - de la prévision de dépenses 2017 pour les BOP centraux de l'ex programme n° 723 (305,2 M€ en CP). Cette prévision résulte du rapprochement entre, d’une part, la consolidation des données figurant dans les fichiers de programmation échangés avec les ministères à l'occasion des conférences immobilières et du dialogue de gestion et, d’autre part, de l’analyse des consommations moyennes réalisées par les ministères sur les exercices 2014 à 2015. Elle intègre également les données portant sur la prévision d’exécution 2016 (cf. ci-dessous).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Opérations immobilières nationales et des administrations centrales Programme n° 723 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 - de la prévision 2017 pour les BOP centraux de l’ex programme n° 309 (69,6 M€ en CP).
 
@@ -730,7 +702,6 @@ Cette évaluation est la somme :
 - De la prévision de consommation en 2017 de CP se rapportant à des AE antérieures à 2017 sur les BOP centraux de l’ex programme n° 309 (40,9 M€). Ainsi, les restes à payer au 31 décembre 2016 seraient en grande majorité payés par des CP 2017 (environ 90%).
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2017 Opérations immobilières nationales et des administrations centrales JUSTIFICATION AU PREMIER EURO Programme n° 723 35 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -779,7 +750,6 @@ ACTION N° 12 3,6 %
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Opérations immobilières nationales et des administrations centrales Programme n° 723 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 Les contrôles réglementaires ont pour objectif d’effectuer le diagnostic des composants et des équipements d’un immeuble en vérifiant leur bon fonctionnement et en anticipant les risques qui leur sont inhérents : ces contrôles ont donc vocation à assurer la sécurité des biens et des personnes. Tout immeuble est soumis à des contrôles réglementaires, tant lors de sa construction, de sa mise en service et/ou dans le cadre de vérifications périodiques du bâti ou de ses équipements. Ceux-ci sont obligatoires et concernent l’intégralité des immeubles. Les audits, expertises et diagnostics pourront être affectés sur le programme n° 723 dans la mesure où ils seront jugés économiquement indissociables de l’action qu’ils servent. Il peut s'agir :
 
@@ -821,7 +791,6 @@ L'action n°13 identifie les dépenses portant sur la maintenance préventive et
 - conditionnelle, lorsqu'elle résulte du constat de la dégradation d’un composant ou d’un équipement à l'issue d’un diagnostic et/ou d’un audit.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2017 Opérations immobilières nationales et des administrations centrales JUSTIFICATION AU PREMIER EURO Programme n° 723 37 -->
 
 La maintenance corrective correspond à l’ensemble des activités réalisées après la défaillance ou la dégradation d’un bien pour lui permettre d’accomplir une fonction requise, au moins provisoirement. Elle a pour objectif la remise en état de fonctionner ou d’assurer une fonction. On distingue :
 
@@ -861,7 +830,6 @@ L'action n°14 identifie les dépenses de gros entretien et de réhabilitation p
 - des travaux de remise en état du bâti ou de ses équipements suite à une dégradation continue d’un bien, qui doivent être considérés comme de l’entretien lorsqu’ils n’apportent pas de valeur au bien en comparaison avec sa valeur initiale. À la différence de la maintenance corrective, ces travaux n’interviennent pas suite à une défaillance ou à la constatation d’un dégât mais compte tenu de la nécessité de remettre le bien à niveau, c’est-à-dire dans un état satisfaisant de fonctionnement et d’utilisation. Pour l’année 2017, 8,6 % de l'enveloppe totale du programme n° 723 sera consacrée aux dépenses de maintenance. Le taux s'élève à 50 % de l’enveloppe dédiée à l'entretien lourd du propriétaire (c'est-à-dire hors action n°11).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Opérations immobilières nationales et des administrations centrales Programme n° 723 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 <!-- tableau id=p038-t156 pages=38 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -878,7 +846,6 @@ L'action n°14 identifie les dépenses de gros entretien et de réhabilitation p
 Les crédits de cette action sont majoritairement inscrits en investissement (66 %), même si en gestion, certaines dépenses effectuées peuvent relever du fonctionnement. Les dépenses peuvent concerner des travaux de mise en sécurité incendie, des travaux d’isolation du clos et couvert, de ravalement de façades, des opérations de mise en accessibilité, de mise en sécurité électrique, etc.
 
 <!-- p. 39 -->
-<!-- entete-page: PROGRAMME 724 -->
 
 # Opérations immobilières déconcentrées
 
@@ -896,7 +863,6 @@ Les crédits de cette action sont majoritairement inscrits en investissement (66
 <!-- /sommaire -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Opérations immobilières déconcentrées Programme n° 724 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -919,7 +885,6 @@ Qu'il s'agisse d'opérations structurantes ou d'entretien du propriétaire, le r
 Ainsi, les projets immobiliers correspondants sont examinés dans le cadre d’une instance à caractère interministériel : les réunions en formation opérationnelle de la Conférence nationale de l’immobilier public (CNIP) qui examinent les dossiers présentés par les préfectures de région, et leur conformité avec les normes de la politique immobilière de l'État et les schémas directeurs immobiliers régionaux (SDIR).
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2017 PROJET ANNUEL DE PERFORMANCES Opérations immobilières déconcentrées Programme n° 724 41 -->
 
 Une charte de gestion du CAS « Gestion du patrimoine immobilier de l’État » et une instruction comptable en cours de refonte recensent les règles de gestion et le rôle de chaque intervenant dans un souci de clarté et de lisibilité. Une équipe dédiée de la direction de l’immobilier de l’État est en contact régulier avec les responsables de BOP dans une logique interministérielle de dialogue de gestion.
 
@@ -934,7 +899,6 @@ Les objectifs du programme n°724 visent à rendre compte de la performance de l
 ### INDICATEUR 1.1 Durée moyenne de vente d'un bien immobilier en déconcentré
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Opérations immobilières déconcentrées Programme n° 724 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -961,7 +925,6 @@ Les cibles annuelles ont été ajustées pour tenir compte de plusieurs facteurs
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Opérations immobilières déconcentrées Programme n° 724 43 -->
 
 Précisions méthodologiques
 
@@ -974,7 +937,6 @@ Le périmètre de l’indicateur porte sur l’ensemble des biens vendus dans l�
 Cet indicateur identifie donc la durée moyenne des cessions réalisées par la direction de l’immobilier de l’ État, qui est le gage d’une correcte valorisation des actifs.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Opérations immobilières déconcentrées Programme n° 724 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1005,7 +967,6 @@ Cet indicateur identifie donc la durée moyenne des cessions réalisées par la 
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Opérations immobilières déconcentrées Programme n° 724 45 -->
 
 <!-- tableau id=p045-t237 pages=45 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1024,7 +985,6 @@ Cet indicateur identifie donc la durée moyenne des cessions réalisées par la 
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Opérations immobilières déconcentrées Programme n° 724 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1049,7 +1009,6 @@ Cette décomposition permet de suivre les opérations structurantes ainsi que, a
 Toutefois, cela n’exclut pas la réalisation de dépenses de maintenance corrective et de travaux lourds. Ces opérations sont d'ailleurs rendues indispensables par les politiques d’entretien lourd des immeubles de l’État car elles privilégient les opérations liées à la sécurité des biens et des personnes, et comprennent également les opérations de remise aux normes réalisées au regard des objectifs de performance énergétique ou des impératifs de mise en accessibilité des bâtiments publics.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Opérations immobilières déconcentrées Programme n° 724 47 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1117,7 +1076,6 @@ Totaux 150 207 000 82 224 908 23 711 548 6 149 040
 L'analyse de l'échéancier du programme n° 724 s'effectue donc sur la base des deux ex-programmes n° 723 et n° 309.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Opérations immobilières déconcentrées Programme n° 724 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 La prévision de dépenses 2017 du programme n° 724 en CP s’élève à 150,2 M€.
 
@@ -1146,7 +1104,6 @@ Cette évaluation est la somme :
 Ainsi, les restes à payer au 31 décembre 2016 seraient en grande majorité payés par des CP 2017 (environ 96%).
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Opérations immobilières déconcentrées Programme n° 724 49 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1182,7 +1139,6 @@ Les dépenses liées à l'action n°11 concernent les opérations immobilières 
 Les dépenses liées à l'action n°11 relèvent majoritairement des crédits d'investissement (75%) notamment en raison de la part prépondérante des opérations structurantes qui sont par nature des charges d'investissement. Ces dépenses (restructurations, acquisitions, dépenses préalables à cession), concernent l'ensemble des opérations immobilières au profit des services déconcentrés de l’État et pilotées par les préfets de région.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Opérations immobilières déconcentrées Programme n° 724 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ACTION N° 12 6,3 %
 
@@ -1224,7 +1180,6 @@ Pour l’année 2017, 6,3 % de l'enveloppe du programme n° 724 sera consacrée 
 Les dépenses liées à l'action n°12 relèvent très majoritairement des crédits de fonctionnement (87%) notamment en raison de la part prépondérante des contrôles réglementaires qui sont par nature des charges de fonctionnement. Ces contrôles peuvent porter sur l’électricité, la protection incendie, les installations de froid, les appareils de levage et élévateurs, les portes et portails, la qualité de l’air, de l’eau et le bruit, etc. Par contre les dépenses d'audits, expertises et diagnostics peuvent relever du titre 5 si elles sont rattachées à des opérations immobilières.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Opérations immobilières déconcentrées Programme n° 724 51 -->
 
 ACTION N° 13 28,0 %
 
@@ -1270,7 +1225,6 @@ Les crédits de l'action n°13 sont dans leur grande majorité du titre 3 (84%).
 En effet, la maintenance préventive à la charge du propriétaire relève par nature des charges de fonctionnement : contrats de maintenance des appareils de levage, des installations de chauffage ou de climatisation, etc. Quant à la maintenance corrective, elle peut aussi bien relever du titre 3 (travaux de peinture, de réparation ou de sécurisation par exemple) que du titre 5 (remplacement à l'identique ou à fonction identique des équipements et matériels déficients de plomberie, chaufferie par exemple), mais en pratique 75 % de ces dépenses sont imputés sur le titre 3.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Opérations immobilières déconcentrées Programme n° 724 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ACTION N° 14 29,1 %
 

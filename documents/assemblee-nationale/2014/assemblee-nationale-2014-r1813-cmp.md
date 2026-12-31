@@ -68,7 +68,6 @@ Assemblée nationale : 1ère lecture : 1721, 1733, 1754 et T.A. 288. Commission 
 Sénat : 1ère lecture : 349, 350, 359, 360 et T.A. 85 (2013-2014). Commission mixte paritaire : 395 (2013-2014).
 
 <!-- p. 3 -->
-<!-- entete-page: — 3 — -->
 
 Mesdames, Messieurs,
 
@@ -95,7 +94,6 @@ Mme Catherine Lemorton, députée, présidente. Comme chacun le sait, ce texte, 
 Comme toutes les commissions mixtes paritaires (CMP), celle-ci a pour but d’essayer de dégager un texte commun entre nos deux assemblées. Je sais que les rapporteurs se sont rencontrés ce matin et j’ai cru comprendre que cet objectif était à notre portée.
 
 <!-- p. 4 -->
-<!-- entete-page: — 4 — -->
 
 Mme Catherine Génisson, sénatrice, vice-présidente. Comme l’Assemblée nationale, le Sénat a été confronté aux contraintes d’un calendrier extrêmement serré pour un projet de loi d’une telle ampleur.
 
@@ -118,7 +116,6 @@ Mais il m’apparaît d’ores et déjà que nous nous trouvons face à une situ
 M. Claude Jeannerot, sénateur, rapporteur pour le Sénat. Au terme de trois jours de débat qui ont permis de mettre en lumière les véritables enjeux de ce projet de loi, aussi bien pour les salariés que pour les entreprises, le Sénat a adopté un texte fidèle aux travaux des partenaires sociaux, à la transcription qui en a été faite par le Gouvernement et aux avancées dues à l’Assemblée nationale. Il l’a néanmoins enrichi sur plusieurs points essentiels.
 
 <!-- p. 5 -->
-<!-- entete-page: — 5 — -->
 
 Le premier est l’accent qui a été mis sur la qualité de la formation, à l’initiative du Gouvernement, de la commission mais également de nos collègues du groupe UDI, même si les changements adoptés n’allaient pas toujours aussi loin que d’aucuns le souhaitaient. Désormais, les financeurs (organismes paritaires collecteurs agréés (OPCA), Etat, régions, Pôle emploi, etc.) devront s’assurer que le prestataire de formation qu’ils retiennent est capable de réaliser une formation de qualité (article 3 bis A). Le Comité national de l’emploi, de la formation et de l’orientation professionnelles (CNEFOP) devra contribuer à l’évaluation des formations dispensées (article 14). Enfin, les exigences attendues des organismes dispensant des formations inscrites au répertoire national des certifications professionnelles (RNCP) sont renforcées (article 21).
 
@@ -133,7 +130,6 @@ Par ailleurs, à l’article 11, nous avons adopté un amendement ouvrant la voi
 À l’article 16, le Sénat a précisé le périmètre de la mesure de la représentativité des organisations patronales agricoles, qui devra prendre en compte les chefs d’exploitations ou d’entreprises employant une main d’œuvre salariée à titre permanent.
 
 <!-- p. 6 -->
-<!-- entete-page: — 6 — -->
 
 À l’article 17, nous avons prévu que, dans le cas d'un renouvellement des délégués du personnel ou du comité d’entreprise, l’invitation à négocier le protocole d’accord préélectoral devait être effectuée deux mois avant l'expiration du mandat des élus du personnel.
 
@@ -152,7 +148,6 @@ Je pense avec lui qu’il est plus sage, à ce stade de nos débats, de continue
 M. Jean-Patrick Gille, député, rapporteur pour l’Assemblée nationale. Le projet de loi initial comportait 22 articles. L’Assemblée lui a ajouté 10 articles additionnels. Sur ces 32 articles, le Sénat en a adopté 9 conformes, en a modifié 22, en a supprimé un, et non des moindres, et a introduit 4 articles additionnels. Il reste donc 26 articles en discussion. Mais il ne semble pas impossible d’aboutir à un accord, les rapporteurs des deux assemblées étant parvenus à des amendements communs sur la plupart des sujets en discussion.
 
 <!-- p. 7 -->
-<!-- entete-page: — 7 — -->
 
 L’article 20, relatif à l’inspection du travail, constituait la principale pierre d’achoppement. Pour éviter un rejet du texte, qui se serait révélé préjudiciable pour la mise en œuvre des mesures phares portées par ce projet, notamment en termes de formation professionnelle, le Sénat a choisi d’amputer le texte de ces dispositions, compte tenu de la conjonction d’oppositions fortes mais dissemblables, les partis de droite se faisant les porte-paroles d’une forme d’inquiétude dans certains milieux patronaux, et certains parlementaires de gauche traduisant celle d’une partie des syndicats d’inspecteurs du travail. Je regrette, croyez-le bien, qu’aucun consensus ni accord n’aient pu être dégagés pour adopter ces dispositions. J’ai donc fait le choix de ne pas déposer d’amendement visant à réintroduire cet article afin de ne pas « passer en force ».
 
@@ -165,7 +160,6 @@ Je ne vais pas revenir sur chacune des dispositions du texte. Aussi, vais-je me 
 Je me dois également de souligner que la question du maintien, à l’article 3, de l’expérimentation relative aux contrats de professionnalisation conclus par les particuliers employeurs ne me semble pas opportune et nous renvoie à une CMP célèbre que nous avions eue au moment de l’examen de la loi Cherpion, ne serait-ce qu’en raison de l’absence d’éléments de justifications. La prolongation de l’expérimentation, qui avait été supprimée par l’Assemblée nationale à mon initiative, a été rétablie par le Sénat. Bien que défavorable à son maintien, et dans un esprit d’ouverture, je ferai des propositions que nous aurons l’occasion de discuter en temps utile. Nous aurons une discussion et pouvons imaginer de maintenir un système d’expérimentation à terme.
 
 <!-- p. 8 -->
-<!-- entete-page: — 8 — -->
 
 Je me félicite des différentes modifications apportées aux articles 4 et 5 dans le but de faciliter la répartition des sommes versées au titre du CIF ou de sécuriser le versement au FPSPP des excédents des OPCA au titre du CPF, une disposition réintroduite à l’Assemblée nationale. Des précisions supplémentaires pourront cependant être apportées afin de sécuriser le dispositif.
 
@@ -182,7 +176,6 @@ Ensuite, nous souhaitons, avec mon collègue Jeannerot, proposer de clarifier le
 Enfin, sur le sujet de l’AFPA, nous avons bien avancé, en particulier le Sénat, qui a permis de sécuriser les choses s’agissant du transfert des biens mis à disposition de cet organisme aux régions. Il faut encore aller plus loin en la matière, et faire en sorte que cette sécurisation soit également suffisamment incitative pour les régions : nous aurons donc l’occasion de vous proposer une rédaction commune sur ce point.
 
 <!-- p. 9 -->
-<!-- entete-page: — 9 — -->
 
 À la faveur de l’adoption, par le Sénat, d’un amendement déposé par le groupe CRC, l’intitulé des contrats de plan régionaux relatifs à la formation et l’orientation professionnelles a été modifié dans l’ensemble du texte (articles 11 à 14). Ce changement alourdissant inutilement l’intitulé et rendant imprononçable l’acronyme, il semble plus raisonnable de s’en tenir à la rédaction issue du texte initialement déposé.
 
@@ -199,7 +192,6 @@ Mme Isabelle Debré, sénateur. Je souhaite atténuer les propos de notre vice-p
 Lors du débat en séance publique mercredi dans la nuit, j’ai regretté que nous ayons découvert sur nos pupitres 21 amendements du Gouvernement déposés tardivement, sans avoir été examinés en commission. Il s’agit d’un manque de respect vis-à-vis des parlementaires. Je me réjouis de la fermeté de notre présidente qui a demandé une suspension de séance afin que nous ayons le temps de les étudier.
 
 <!-- p. 10 -->
-<!-- entete-page: — 10 — -->
 
 Je ne partage pas l’idée que ce texte serait « fidèle aux partenaires sociaux », deux d’entre eux n’ayant pas signé cet accord.
 
@@ -224,7 +216,6 @@ La suppression de l’article 20 représente un point positif. Il n’avait pas 
 Je salue également sur le plan de la démocratie sociale la reconnaissance des organisations multi-professionnelles, ce qui permettra d’intégrer 4 millions de salariés dans le système de négociation collective. La reconnaissance du centre national de formation d’apprentis des compagnons du devoir est également très positive.  Le CPF représente un progrès par rapport au droit individuel à la formation (DIF), même s’il peut subsister des insuffisances. L’avenir nous le dira.
 
 <!-- p. 11 -->
-<!-- entete-page: — 11 — -->
 
 Parmi les points négatifs, je relève l’impact de ce texte sur le nombre d’apprentis qu’il devrait faire baisser de façon importante. Les dispositions relatives aux contrats de génération s’appliqueront de façon coercitive aux entreprises de plus de 50 salariés, ce qui est contraire à l’esprit de l’ANI du 19 octobre 2012. En cela, le projet de loi ne reflète pas le texte adopté par les partenaires sociaux.
 
@@ -243,7 +234,6 @@ Même si certains peuvent se réjouir de la suppression de l’article 20, je ra
 Mme Catherine Lemorton, députée, présidente. Je vous propose que nous examinions le texte dans l’ordre des articles. Nos rapporteurs nous proposent un certain nombre de propositions de rédaction, nous avons également reçu des propositions du groupe UMP de l’Assemblée nationale. Au total nous avons soixante propositions à examiner. Nous avons, en outre, reçu trop tardivement des amendements du groupe UMP du Sénat. Cependant, la plupart sont déjà satisfaits, car ils ont été adoptés en séance publique au Sénat et se trouvent donc  intégrés au texte.
 
 <!-- p. 13 -->
-<!-- entete-page: — 13 — -->
 
 # EXAMEN DES ARTICLES
 
@@ -266,7 +256,6 @@ Il me semble par ailleurs que l’objectif de qualité est satisfait par d’aut
 Mme Isabelle Le Callennec, députée.  La mise en place d’un agrément préalable était une bonne idée. Le verbe « s’assurer » de la qualité des formations financées retenu dans le texte de l’Assemblée nationale n’a pas la même force qu’un agrément d’un centre de formation et n’est pas de nature à nous rassurer.
 
 <!-- p. 14 -->
-<!-- entete-page: — 14 — -->
 
 Mme Chantal Jouanno, sénatrice. Nous avons eu un long débat sur ce sujet au Sénat. La question de la qualité des formations a été mise en avant par de nombreux rapports, dont ceux de l’Inspection générale des affaires sociales (IGAS), de la mission présidée par notre collègue Jean-Claude Carle, de Gérard Larcher ou encore de la mission d’information de l’Assemblée nationale. Ils préconisaient la mise en place d’un système d’agrément préalable.
 
@@ -287,7 +276,6 @@ M. Gérard Cherpion, député. – Les propos du rapporteur m’inquiètent. De 
 Mme Isabelle Debré, sénateur. – La question de la qualité des formateurs est importante mais il est vrai que ce ne sont pas toujours les formateurs prévus qui assurent les formations. L’agrément constitue un outil incitatif, car il peut être retiré. Or, aujourd’hui, il y a très peu de contrôle, comme l’ont montré les travaux de la mission d’information sénatoriale sur le fonctionnement des dispositifs de formation professionnelle présidée par Jean-Claude Carle, à laquelle j’ai participé.
 
 <!-- p. 15 -->
-<!-- entete-page: — 15 — -->
 
 M. Claude Jeannerot, rapporteur pour le Sénat. – Sur le contrôle, la situation a évolué depuis 2007 et il me paraît d’autant moins nécessaire de réengager le débat sur le fond que l’exigence de qualité et de contrôle figure déjà très clairement dans le texte, grâce aux amendements proposés par l’opposition, grâce à l’amendement du Gouvernement à l’article 3 bis A et grâce aux modifications que j’ai moi-même souhaité introduire à l’article 21.
 
@@ -306,7 +294,6 @@ La proposition de rédaction n° 22 est adoptée.
 La commission mixte paritaire est saisie de la proposition de rédaction n° 1 présentée par M. Cherpion.
 
 <!-- p. 16 -->
-<!-- entete-page: — 16 — -->
 
 M. Gérard Cherpion, député. – Cet amendement propose de revenir aux dispositions de l’ANI du 14 décembre 2013 qui prévoit que les règles relatives à la portabilité du droit individuel à la formation ne sont pas applicables en cas de faute lourde.
 
@@ -323,7 +310,6 @@ La commission mixte paritaire est saisie de la proposition de rédaction n° 23 
 M. Claude Jeannerot, rapporteur pour le Sénat. – Comme nous l’avons indiqué, l’objectif de qualité nous semble satisfait par les dispositions de l’article 3 bis A. Il ne nous paraît en outre pas utile de définir par décret des normes de qualité pour les formations qui ne sont pas enregistrées au répertoire national des certifications professionnelles, dans la mesure où un inventaire des certifications et habilitations correspondant à des compétences transversales exercées en situation professionnelle doit être réalisé par la commission nationale de la certification professionnelle. Il doit recenser des formations qui ont un sens sur le marché du travail. Les certifications doivent être de notoriété établie. Les modalités d’évaluation et les procédures qualité pour l’obtention de ces certifications doivent être clairement décrites. C’est pourquoi nous proposons de supprimer l’alinéa 41.
 
 <!-- p. 17 -->
-<!-- entete-page: — 17 — -->
 
 Mme Isabelle Le Callennec, députée. – Il est dommage, une fois de plus, de passer à côté de l’occasion d’avoir des formations de qualité. En outre, j’ai des doutes sur les explications que vous nous fournissez : la notion de « formation ayant un sens sur le marché du travail » me paraît floue.
 
@@ -346,7 +332,6 @@ La commission mixte paritaire est saisie de la proposition de rédaction n° 25 
 M. Claude Jeannerot, rapporteur pour le Sénat. – Cet amendement vise à préciser les dispositions introduites au Sénat à l’alinéa 45 sur proposition du groupe CRC, afin d’éviter toute erreur d’interprétation. Il paraît en effet excessif de prévoir que le passeport d’orientation, de formation et de compétences n’est consultable que par son titulaire, alors que le conseil en évolution professionnelle pourrait avoir besoin d’y accéder afin d’aider l’intéressé. C’est pourquoi nous préférons indiquer que sa consultation doit être autorisée par son titulaire.
 
 <!-- p. 18 -->
-<!-- entete-page: — 18 — -->
 
 M. Gérard Cherpion, député. – Je suis favorable sur le fond, mais ne craignez-vous pas que votre amendement ait pour effet indirect d’exclure le titulaire lui-même de sa consultation ?
 
@@ -371,7 +356,6 @@ M. Jean-Patrick Gille, rapporteur pour l’Assemblée nationale. L’alinéa 58 
 Cette majoration, appliquée après mise en demeure et versée au Trésor public, vise seulement à sanctionner la méconnaissance par l’employeur d’une obligation de nature fiscale. Elle ne bénéficie pas au salarié. Le taux de la majoration n’a donc pas vocation à être différent selon le statut du salarié bénéficiaire de l’abondement correctif. Cette sanction doit être la même pour tous les employeurs indépendamment des situations qui ont, à l’origine, donné lieu à abondement correctif. Fixer des taux différents constituerait une rupture d’égalité non justifiée par l’objectif de la sanction.
 
 <!-- p. 19 -->
-<!-- entete-page: — 19 — -->
 
 On peut cependant prendre en compte la situation des salariés à temps partiel en s’appuyant sur l’amélioration de l’abondement correctif lui-même : il est donc proposé de le fixer à 130 heures dans ce cas, dans des conditions définies par décret. Dès lors, l’employeur sera bien amené à verser à l’OPCA un montant forfaitaire représentatif de l’abondement plus élevé lorsqu’il a méconnu les droits d’un salarié à temps partiel.
 
@@ -390,7 +374,6 @@ Il convient donc d’établir sans ambigüité que les heures de formation effec
 Mme Isabelle Le Callennec, députée. Malgré la référence que vous faites régulièrement à l’accord national interprofessionnel sur la formation pour justifier nombre d’articles du texte, je ne pense pas que la question que soulève cet amendement soit une préoccupation des partenaires sociaux signataires de l’accord. La rémunération est maintenue pour une formation professionnelle visant à l’adaptation au poste de travail, il s’agit donc ici d’un élargissement du dispositif.
 
 <!-- p. 20 -->
-<!-- entete-page: — 20 — -->
 
 M. Jean-Patrick Gille, rapporteur pour l’Assemblée nationale. L’accord prévoit un tel dispositif, il s’agit de lever toute ambigüité : le temps de formation est du temps de travail effectif.
 
@@ -413,7 +396,6 @@ Article 1er quater Application du compte personnel aux artistes et auteurs
 La commission mixte paritaire adopte l’article 1er quater dans la rédaction du Sénat.
 
 <!-- p. 21 -->
-<!-- entete-page: — 21 — -->
 
 Article 2 Obligation de l’employeur, entretien professionnel, développement des
 
@@ -436,7 +418,6 @@ M. Jean-Noël Cardoux, sénateur. Cet amendement fait partie des quelques amende
 M. Claude Jeannerot, rapporteur pour le Sénat. Nous partageons les objectifs poursuivis. Il convient cependant de lever un malentendu. Chacun connaît ce qu’est le socle de connaissances et de compétences en matière de formation professionnelle et qui est distinct du socle défini par l’éducation nationale. Celui dont il est question ici pourrait être élaboré au niveau d’une branche professionnelle. Ainsi, dans le secteur de la propreté, un socle de connaissances et de compétences spécifique à la branche a été mis en place. Mais il s’agit là davantage de quelque chose qui relève de l’adaptation au poste de travail et donc du plan de formation .
 
 <!-- p. 22 -->
-<!-- entete-page: — 22 — -->
 
 M. Jean-Patrick Gille, rapporteur pour l’Assemblée nationale. Si le débat n’a pas eu lieu sous cette forme à l’Assemblée, nous savons qu’il existe déjà deux socles de connaissances et de compétences, l’un en formation initiale, l’autre en formation continue. Vous proposez par votre amendement que soit identifié un socle de connaissances et de compétences minimum dans une branche donnée, chaque branche ayant dès lors le sien, ce qui sera compliqué. Or il me semble que les certifications intermédiaires prévues dans le texte répondent à votre préoccupation. La branche de la propreté, citée par notre collègue M. Jeannerot, et dont le travail en matière de formation est remarquable n’aurait, par exemple, qu’à faire valoir une certification intermédiaire de premier niveau. Il convient en effet de distinguer, comme pour un CAP, ce qui relève du domaine général et du domaine professionnel, il incombera aux branches, pour ce dernier, de définir un premier niveau de certification, déjà rendu possible par le projet de loi.
 
@@ -451,7 +432,6 @@ Elle est saisie de la proposition de rédaction n° 35, présentée par M. Jean-
 M. Jean-Patrick Gille, rapporteur pour l’Assemblée nationale. Lors de l’examen de la proposition de loi pour le développement de l’alternance et la sécurisation des parcours professionnels de M. Gérard Cherpion, le Sénat avait souhaité ouvrir le contrat de professionnalisation au bénéfice des particuliers employeurs. M. Pierre Méhaignerie, qui présidait alors la commission mixte paritaire, avait trouvé une réponse habile et intelligente à ce souhait en proposant de conduire cette extension du contrat sous forme d’expérimentation. L’alinéa 17 de l’article 3 du projet de loi qui nous est soumis, supprimé par l’Assemblée puis rétabli par le Sénat, prolonge de trois ans la durée de cette expérimentation. Je suis opposé à la prolongation d’une disposition qui consiste à envoyer une personne en contrat de professionnalisation se former au domicile d’un particulier. Comment ce dernier formerait-il ce salarié ? Il a ensuite été allégué que la formation des bénéficiaires de ces contrats de professionnalisation pourrait s’appuyer sur les groupements d’employeurs pour l’insertion et la qualification (GEIQ). Cette perspective me laisse dubitatif. Je reste opposé à la prolongation de cette expérimentation mais je veux bien admettre que la formation en cours de la trentaine de jeunes qui en bénéficient actuellement aille à son terme. Je propose ainsi une proposition de repli n° 62 portant la durée de la prolongation jusqu’au 31 décembre 2015.
 
 <!-- p. 23 -->
-<!-- entete-page: — 23 — -->
 
 M. Claude Jeannerot, rapporteur pour le Sénat. Mon collègue Jean-Patrick Gille m’a précédé sur la voie d’un compromis. Lors des débats au Sénat, Mme Muguette Dini a souhaité éviter l’effet couperet produit par un arrêt brutal de l’expérimentation. Une prolongation de dix-huit mois me semble répondre à cette demande.
 
@@ -472,7 +452,6 @@ Article 4 Simplification des obligations de financement par les employeurs de la
 La commission mixte paritaire est saisie et adopte deux propositions de rédaction, n° s 37 et 38, présentées, pour coordination, par MM. Claude
 
 <!-- p. 24 -->
-<!-- entete-page: — 24 — -->
 
 Jeannerot, rapporteur pour le Sénat et Jean-Patrick Gille, rapporteur pour l’Assemblée nationale puis l’article 4 ainsi modifié.
 
@@ -497,7 +476,6 @@ M. Gérard Cherpion, député. Le texte du projet de loi prévoit un mécanisme 
 M. Jean-Patrick Gille, rapporteur pour l’Assemblée nationale. Le mécanisme de mutualisation descendant doit tenir compte du fait que cette mutualisation n’est plus obligatoire pour les entreprises de plus de 300 salariés. Le choix de ces seuils appartient aux partenaires sociaux. Est-il ne notre responsabilité de modifier les termes de leur accord ? J’entends que la compensation maintenue au profit des plus petites entreprises ignore le sort de celles, de taille intermédiaire, dont les représentants n’ont pas signé l’accord interprofessionnel mais je rappelle qu’il n’y pas de monopole de représentation des PME. Je doute enfin que la disposition proposée soit efficace en l’absence d’obligation pour les plus grandes entreprises.
 
 <!-- p. 25 -->
-<!-- entete-page: — 25 — -->
 
 Mme Isabelle Le Callennec, députée. Cette disposition serait de nature à rassurer les organisations représentatives qui n’ont pas signé l’accord. C’est le rôle du législateur. La CGPME craint que la mutualisation des financements de la formation professionnelle n’échoue et que des salariés ne soient désormais plus formés.
 
@@ -514,7 +492,6 @@ La commission mixte paritaire est ensuite saisie d’une proposition de rédacti
 M. Gérard Cherpion, député. La rédaction proposée complète l’alinéa 98 de l’article 5 afin d’y rétablir les dispositions de l’article 42 de l’accord des partenaires sociaux du 14 décembre 2013 qui prévoient d’augmenter les ressources de formation des très petites entreprises en leur affectant 20 % des ressources du FPSPP et de répartir cette somme entre les OPCA, en fonction de la proportion des entreprises de moins de 10 salariés parmi leurs cotisants, pondérée selon la part que ces très petites entreprises représente parmi l’ensemble des entreprises.
 
 <!-- p. 26 -->
-<!-- entete-page: — 26 — -->
 
 M. Jean-Patrick Gille, rapporteur pour l’Assemblée nationale. Les partenaires sociaux ont convenu d’allouer 170 millions d’euros tirés du FPSPP au financement des formations des très petites entreprises. Ce montant sera fixé chaque année par les partenaires sociaux qui gèrent le FPSPP. Inscrire dans la loi un équivalent de cette somme exprimé en pourcentage des recettes du fonds paritaire constituerait une contrainte inutile : lorsque le fonds paritaire bénéficiera de nouvelles ressources, 20% de celles-ci devraient alors financer cette nouvelle mission, bien au-delà des termes de l’accord des partenaires sociaux. Cela entrerait par exemple en contradiction avec la logique des appels à projets financés par des ressources provenant du fonds social européen (FSE) ou avec la ressource nouvelle que nous créons, provenant des sommes non dépensées par les OPCA au titre du compte personnel de formation.
 
@@ -529,7 +506,6 @@ M. Jean-Patrick Gille, rapporteur pour l’Assemblée nationale. Exprimer la som
 La commission mixte paritaire rejette la proposition de rédaction n° 3.
 
 <!-- p. 27 -->
-<!-- entete-page: — 27 — -->
 
 La commission mixte paritaire est saisie d’une proposition de rédaction n° 41 des rapporteurs.
 
@@ -556,7 +532,6 @@ La commission mixte paritaire adopte une proposition de rédaction n° 44 prése
 M. Jean-Patrick Gille, rapporteur pour l’Assemblée nationale. Cet amendement précise que la mobilité internationale des apprentis doit être favorisée dans le cadre des programmes de l’Union européenne. Cette modification permet d’établir un parallèle avec le monde étudiant.
 
 <!-- p. 28 -->
-<!-- entete-page: — 28 — -->
 
 La commission mixte paritaire adopte cette proposition de rédaction, puis l’article 8 ainsi modifié.
 
@@ -581,7 +556,6 @@ La commission mixte paritaire rejette cette proposition et est ensuite saisie d�
 M. Gérard Cherpion, député. La réforme de la taxe d’apprentissage a notamment pour objet de développer l’apprentissage et de lui affecter davantage de moyens. Les concours financiers obligatoires, versés par l’entreprise qui accueille des apprentis, visent à garantir aux centres de formation d’apprentis (CFA) qui forment ces apprentis le paiement des coûts de formation. Actuellement, au-delà de ces concours obligatoires, les entreprises ont la possibilité d’affecter des fonds libres aux CFA de leur choix à travers la part « quota » de la taxe d’apprentissage. Le présent amendement vise à rétablir cette faculté. L’objet est de renforcer le lien entre le financement de l’apprentissage et les besoins en compétences des entreprises, afin de garantir l’insertion des jeunes à l’issue de leur apprentissage. C’est pourquoi, le présent amendement propose de maintenir, au deuxième alinéa de l’article L. 6241-4 du code du travail, les mots « au moins ».
 
 <!-- p. 29 -->
-<!-- entete-page: — 29 — -->
 
 M. Claude Jeannerot, rapporteur pour le Sénat. Les entreprises pourront toujours affecter des fonds supplémentaires aux CFA. La disposition visée s’inscrit dans le cadre de la réforme de la taxe d’apprentissage, menée par le gouvernement, qui préserve le quota et modifie son pilotage, en donnant un rôle accru à la région. La suppression de l’alinéa 12 ne s’impose pas.
 
@@ -598,7 +572,6 @@ M. Gérard Cherpion, député. Cette proposition semble donner raison à celles 
 La commission mixte paritaire adopte cette proposition, ainsi qu’une proposition de coordination n° 48 présentée par les rapporteurs, puis adopte l’article 9 ter ainsi modifié.
 
 <!-- p. 30 -->
-<!-- entete-page: — 30 — -->
 
 Article 10 Mesures visant à favoriser l’insertion dans l’emploi
 
@@ -613,7 +586,6 @@ Mme Isabelle Le Callennec, députée. Je crains que même en reculant les délai
 Mme Ségolène Neuville, députée. La délégation aux droits des femmes de l’Assemblée nationale s’est battue pour cette mesure concernant les temps partiels. Les emplois de 10 ou 15 heures ne constituent pas de véritables emplois, il s’agit de précarité extrême. Il est très difficile de cumuler plusieurs emplois à temps partiels. Par ailleurs, les horaires des ménages dans les entreprises sont ineptes. Le ménage pourrait être fait lorsque les gens travaillent, comme cela est déjà le cas à l’hôpital. Cette situation est invivable pour les femmes de ménage qui élèvent des enfants. Nous pouvons accepter six mois de report de la date d’effet de la mesure, mais pas plus.
 
 <!-- p. 31 -->
-<!-- entete-page: — 31 — -->
 
 Mme Catherine Génisson, sénatrice, vice-présidente. L’argumentation de notre collègue Ségolène Neuville est très convaincante. Il existe des difficultés d’application de cette mesure, notamment dans le secteur de la restauration rapide. Je suis néanmoins très attachée à ce plancher de 24 heures, qui permet de lutter contre le temps partiel subi. Nous attendons un rapport d’évaluation du Gouvernement concernant l’application des dérogations à ce plancher. Ces dérogations s’appliquent à certains secteurs en particulier, notamment les services à la personne, les structures sanitaires, sociales et médico-sociales. Dans ce cas, les personnes concernées doivent bénéficier de formations professionnelles complémentaires pour pouvoir enrichir leur parcours professionnel. Je suis opposée à l’amendement qui nous est présenté, non pas seulement en raison du report de six mois mais à cause de son second alinéa, qui remet en cause le principe même du plancher des 24 heures.
 
@@ -628,7 +600,6 @@ Mme Laurence Cohen, sénatrice. Nous devons nous accorder sur la terminologie. L
 Il s’agit finalement de toujours donner du temps aux mêmes, et pas à ceux qui subissent la précarité. Notre groupe s’opposera donc au report du délai proposé par le Gouvernement dans le projet de loi. Nous nous opposons aussi à cette demande de report supplémentaire. Je crois par ailleurs que, dans six mois, nous trouverons toujours des bonnes âmes pour demander un nouveau délai. Les contraintes deviennent nécessaires.
 
 <!-- p. 32 -->
-<!-- entete-page: — 32 — -->
 
 Mme Catherine Lemorton, députée, présidente. Je rappelle que le temps partiel est un sujet de préoccupation pour le Gouvernement. Il a abaissé de 200 à 150 heures le mode de calcul des indemnités journalières, afin qu’il soit plus adapté à la réalité de ces travailleurs à temps partiel. Je considère, pour ma part, que le temps partiel réellement choisi ne concerne qu’une infime partie de la population des salariés.
 
@@ -655,7 +626,6 @@ Puis elle examine la proposition de rédaction n° 6 de M. Gérard Cherpion, dé
 M. Gérard Cherpion, député. Cet amendement propose la publication annuelle des montants, ressources, subventions et des modalités d’utilisation et de répartition par les régions des crédits dévolus à l’apprentissage. Il s’agit de promouvoir une comptabilité transparente et une utilisation optimale de ces ressources, et de s’assurer que leur niveau est suffisant.
 
 <!-- p. 33 -->
-<!-- entete-page: — 33 — -->
 
 En ce qui concerne le changement de mode de financement de l’apprentissage, le ministre a indiqué que la fiscalisation des ressources permettra un abondement « dynamique ». Nous ne savons pas si ce dynamisme sera à la hausse ou à la baisse. Nous devons donc disposer d’informations précises.
 
@@ -676,7 +646,6 @@ Mme Christiane Demontès, sénatrice. C’est à l’initiative des sénateurs s
 Des formations de niveau III au moins sont effectivement nécessaires pour l’accès à certaines professions. Pour autant, je comprends les arguments du rapporteur et soutiens son amendement. Je souhaite néanmoins que nous demeurions très attentifs à cette question. Il faut inciter les régions à y travailler.
 
 <!-- p. 34 -->
-<!-- entete-page: — 34 — -->
 
 La proposition n° 13 de M. Jean-Patrick Gille, rapporteur pour l’Assemblée nationale est adoptée.
 
@@ -701,7 +670,6 @@ La commission mixte paritaire examine ensuite la proposition de rédaction n° 1
 M. Claude Jeannerot, rapporteur pour le Sénat. – Cet amendement vise à préciser les conditions de transfert du patrimoine de l’État mis à la disposition de l’AFPA aux régions. Ces dispositions ont été adoptées à l’unanimité au Sénat, après qu’il a été indiqué que ce transfert aurait lieu à titre gratuit sous certaines conditions. Ces conditions sont ici complétées pour le cas où la région mettrait fin à l’affectation du bien transféré aux missions de service public de l’AFPA. Cet amendement permet donc de sécuriser le dispositif de transfert afin d’inciter les régions à s’inscrire dans cette démarche en toute sécurité.
 
 <!-- p. 35 -->
-<!-- entete-page: — 35 — -->
 
 La proposition de rédaction n° 15 est adoptée.
 
@@ -720,7 +688,6 @@ M. Jean-Patrick Gille, rapporteur pour l’Assemblée nationale. – Le texte es
 Mme Isabelle Le Callennec. – Dans certaines régions, où il y a un travail en commun entre l’État et la région et où les centres d’information et d’orientation (CIO) reçoivent aujourd’hui des adultes, ces dispositions vont signifier un retour en arrière.
 
 <!-- p. 36 -->
-<!-- entete-page: — 36 — -->
 
 Mme Christiane Demontès, sénatrice. – Ce n’est pas parce que l’État est responsable de l’orientation scolaire que les CIO ne pourront pas faire partie du service public régional de l’orientation ou du conseil en évolution professionnelle.
 
@@ -745,7 +712,6 @@ La commission mixte paritaire est saisie d’une proposition de rédaction n° 5
 M. Jean-Patrick Gille, rapporteur pour l’Assemblée nationale. Cet amendement porte sur l’épineuse question des organismes consulaires dont la représentation au sein des instances de la formation professionnelle fait débat. Le Sénat a souhaité qu’ils soient associés à différentes instances de concertation et de gouvernance, à quatre niveaux : par leur association à la concertation nationale organisée par le CNEFOP, et par leur représentation dans le CNEFOP, les CREFOP et leurs bureaux. La discussion en séance au Sénat a été peu explicite. Mais il convient de remarquer que leur représentation au sein du CNEFOP et des CREFOP est prévue par le texte qui mentionne la présence d’organisations intéressées, et que les citer plus précisément impliquerait de le faire également pour les autres organisations. S’agissant de leur association à la concertation nationale et de leur présence dans le bureau des CREFOP, il me semble que ce serait une erreur d’associer les chambres consulaires à des lieux de gouvernance et de discussion entre l’État, les régions et les partenaires sociaux. Un équilibre a été trouvé permettant de croiser les approches par branche et par territoire, il convient de se tenir à cet accord. La composition retenue pour le bureau des CREFOP est une grande avancée du projet de loi. Il convient également de remarquer que les chambres consulaires sont à la fois représentatives des métiers et des entreprises, mais sont aussi des opérateurs de la formation, de l’apprentissage, de l’orientation et de l’accompagnement. Elles risquent de sortir de l’ambiguïté actuelle de leur rôle à leurs dépens… Qui représentera une chambre consulaire au bureau du CREFOP ? Il m’a donc semblé préférable qu’elles ne figurent pas nominativement dans ces instances.
 
 <!-- p. 37 -->
-<!-- entete-page: — 37 — -->
 
 M. Jean-Noël Cardoux, sénateur. Je souscris aux arguments du rapporteur de l’Assemblée nationale s’agissant de la présence des chambres consulaires dans le bureau des CREFOP avec voix délibérative. L’adoption groupée des amendements au Sénat n’a pas permis de distinguer les différentes instances concernées. Le groupe UMP du Sénat est d’accord avec la suppression de la participation des chambres consulaires au bureau des CREFOP. En revanche, leur présence aux CREFOP et au CNEFOP doit être spécifiée expressément.
 
@@ -758,7 +724,6 @@ M. Gérard Cherpion, député. La solution proposée par le rapporteur du Sénat
 M. Jean-Patrick Gille, rapporteur pour l’Assemblée nationale. Comme je le laissais entendre lors de mon intervention précédente, je me rallie à la proposition du rapporteur du Sénat. Les chambres consulaires figurant dans la composition du CNEFOP et des CREFOP seront présentes en tant que chambres et non en tant qu’opérateurs. Il leur appartiendra de respecter cette distinction.
 
 <!-- p. 38 -->
-<!-- entete-page: — 38 — -->
 
 Mme Catherine Lemorton, députée, présidente. Qu’en est-il de la dénomination d’organismes consulaires là où ils sont maintenus ?
 
@@ -787,7 +752,6 @@ Article 15 Compensation financière des transferts de compétences opérés en d
 La commission mixte paritaire adopte une proposition de précision n° 16 des deux rapporteurs puis l’article 15 ainsi modifié.
 
 <!-- p. 39 -->
-<!-- entete-page: — 39 — -->
 
 Article 15 bis Institut national de formation
 
@@ -814,7 +778,6 @@ Mme Sophie Dion, députée. Je comprends l’objection faite par les rapporteurs
 La commission mixte paritaire rejette la proposition de rédaction n° 7 puis est saisie d’une proposition de rédaction n° 8, présentée par M. Gérard Cherpion, député.
 
 <!-- p. 40 -->
-<!-- entete-page: — 40 — -->
 
 M. Gérard Cherpion, député. Il n’est pas légitime qu’une entreprise qui emploie plusieurs milliers de salariés soit comptabilisée pour une unité, au même titre qu’une entreprise qui emploie un seul salarié. Une organisation regroupant seulement quatre ou cinq très grosses entreprises employant la majorité des salariés d’une branche pourrait, selon les critères retenus dans le projet de loi, ne pas être jugée représentative.
 
@@ -833,7 +796,6 @@ La commission mixte paritaire rejette la proposition de rédaction n° 8 puis es
 M. Gérard Cherpion, député. Dans certaines branches, les organisations d’employeurs ne représentent que certaines catégories d’entreprises, par exemple en raison de leur taille, de leur activité ou de leur forme juridique. Je pense en particulier au cas des sociétés coopératives de production (SCOP) qui sont le plus souvent minoritaires dans leurs branches. J’entends bien que les branches doivent être fortes et structurées et qu’il ne faut pas favoriser le morcellement conventionnel. Cela ne doit pas conduire à ignorer le cas particulier des SCOP et il serait dommageable pour le dialogue social que des organisations patronales ne puissent demeurer représentatives dans ces branches en raison du caractère minoritaire de leurs adhérents.
 
 <!-- p. 41 -->
-<!-- entete-page: — 41 — -->
 
 M. Claude Jeannerot, rapporteur pour le Sénat. Il faut faire confiance aux acteurs, aux organisations patronales pour tenir compte des différentes situations. La rédaction proposée aboutirait bel et bien à fractionner le paysage conventionnel, alors que le projet de loi a l’ambition de le restructurer.
 
@@ -856,7 +818,6 @@ Mme Isabelle Debré, sénateur. Nous avons compris les arguments qui s’opposen
 La commission mixte paritaire rejette la proposition de rédaction n° 9 ainsi que la proposition suivante, n° 10, défendue par M. Gérard Cherpion, député, qui poursuivait un objectif similaire à la proposition n°8.
 
 <!-- p. 42 -->
-<!-- entete-page: — 42 — -->
 
 La commission mixte paritaire est saisie d’une proposition de rédaction de M. Jean-Noël Cardoux, sénateur.
 
@@ -879,7 +840,6 @@ M. Claude Jeannerot, rapporteur pour le Sénat. Il s’agit de rectifier une err
 La commission mixte paritaire adopte la proposition de rédaction n° 18 ainsi que l’article 17, dans la rédaction du Sénat, ainsi modifiée.
 
 <!-- p. 43 -->
-<!-- entete-page: — 43 — -->
 
 CHAPITRE III Financement des organisations syndicales et patronales
 
@@ -900,7 +860,6 @@ M. Claude Jeannerot, rapporteur pour le Sénat. Je me rallie à cette analyse.
 La commission mixte paritaire adopte la proposition de rédaction n° 20 puis la proposition de rédaction n° 21, de coordination juridique, présentée par MM. Jean-Patrick Gille, rapporteur pour l’Assemblée nationale et Claude Jeannerot, rapporteur pour le Sénat, avant d’adopter l’article 19 dans la rédaction du Sénat, ainsi modifiée.
 
 <!-- p. 44 -->
-<!-- entete-page: — 44 — -->
 
 Article 19 bis Expérimentation de la négociation unique de qualité de vie au travail
 
@@ -931,7 +890,6 @@ La commission mixte paritaire adopte, ainsi rédigé, l’ensemble des dispositi
 En conséquence, la commission mixte paritaire vous demande d’adopter le projet de loi relatif à la formation professionnelle, à l'emploi et à la démocratie sociale dans le texte figurant dans le document annexé au présent rapport.
 
 <!-- p. 45 -->
-<!-- entete-page: — 45 — -->
 
 TABLEAU  COMPARATIF
 
@@ -968,7 +926,6 @@ b) Les quatre dernières phrases sont supprimées ; b bis (nouveau) Le deuxième
 « 3° Soit ouvrant droit à un certificat de qualification professionnelle de branche ou interbranche. » ;
 
 <!-- p. 46 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 46 — Texte du Sénat ___ -->
 
 2° Le chapitre III du titre II du livre III de la sixième partie est ainsi rédigé :
 
@@ -993,7 +950,6 @@ b) Les quatre dernières phrases sont supprimées ; b bis (nouveau) Le deuxième
 « 2° Son titulaire lui-même ; « 3° Un organisme collecteur paritaire agréé ;
 
 <!-- p. 47 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 47 — Texte du Sénat ___ -->
 
 « 4° Un organisme paritaire agréé au titre du congé individuel de formation ;
 
@@ -1014,7 +970,6 @@ b) Les quatre dernières phrases sont supprimées ; b bis (nouveau) Le deuxième
 « 4° Les formations concourant à l’accès à la qualification des personnes à la recherche d’un emploi et financées par les régions et les institutions mentionnées aux articles L. 5312-1 et L. 5214-1 du présent code.
 
 <!-- p. 48 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 48 — Texte du Sénat ___ -->
 
 « III (nouveau). – L’accompagnement à la validation des acquis de l’expérience mentionnée à l’article L. 6313-11 est également éligible au compte personnel de formation, dans des conditions définies par décret.
 
@@ -1035,7 +990,6 @@ b) Les quatre dernières phrases sont supprimées ; b bis (nouveau) Le deuxième
 « Art. L. 6323-8-1. – Tous les ans, à compter du 1er juin 2015, le Conseil national de l’emploi, de la formation et de l’orientation professionnelles remet au Parlement un rapport évaluant la mise en œuvre et l’utilisation du compte personnel de formation. « Section 2
 
 <!-- p. 49 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 49 — Texte du Sénat ___ -->
 
 « Mise en œuvre du compte personnel de formation pour les
 
@@ -1062,7 +1016,6 @@ salariés
 « À … … 100 %, ou de 130 % dans le cas où l’insuffisance est liée au non versement d’une contribution pour un salarié à temps partiel. Les deux derniers alinéas de l’article L. 6331-30 s’appliquent à ce versement. « Art. L. 6323-13. – Le compte personnel de formation peut être abondé par un accord d’entreprise ou de groupe, un accord de branche ou un accord conclu par les organisations syndicales de salariés et d’employeurs signataires de l’accord constitutif d’un organisme collecteur paritaire agréé interprofessionnel, portant notamment sur la définition des formations éligibles et les salariés prioritaires, en particulier les salariés exposés à des facteurs de pénibilité, les salariés occupant des emplois menacés par les évolutions économiques ou technologiques et les salariés à temps partiel.
 
 <!-- p. 50 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 50 — Texte du Sénat ___ -->
 
 « Art. L. 6323-13. – … … abondé en application d’un accord … … salariés les moins qualifiés, les salariés exposés à facteurs de risques professionnels mentionnés à l’article L. 4121-3-1, les salariés occupant des emplois menacés par les évolutions économiques ou technologiques et les salariés à temps partiel. « Art. L. 6323-14. – Les abondements supplé-mentaires mentionnés aux articles L. 6323-12 et L. 6323-13 n’entrent pas en compte dans les modes de calcul des heures qui sont créditées sur le compte du salarié chaque année et du plafond mentionnés à l’article L. 6323-10.
 
@@ -1077,7 +1030,6 @@ salariés
 « Les listes mentionnées aux 1° et 2° recensent les « Les …
 
 <!-- p. 51 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 51 — Texte du Sénat ___ -->
 
 qualifications utiles à l’évolution professionnelle des salariés au regard des métiers et des compétences recherchées ; elles recensent notamment les formations facilitant l’évolution professionnelle des salariés exposés à des facteurs de pénibilité et susceptibles de mobiliser leur compte personnel de prévention de la pénibilité mentionné à l’article L. 4162-1.
 
@@ -1098,7 +1050,6 @@ qualifications utiles à l’évolution professionnelle des salariés au regard 
 « Sous-section 4 « Prise en charge des frais de formation « Art. L. 6323-19. – I. – Les frais pédagogiques et les frais annexes afférents à la formation du salarié qui mobilise son compte personnel de formation, pendant son temps de travail ou hors temps de travail, sont pris en charge par l’employeur lorsque celui-ci, en vertu d’un accord d’entreprise conclu sur le fondement de l’article L. 6331-10, consacre au moins 0,2 % du montant des rémunérations versées pendant l’année de référence au financement du compte personnel de formation de ses salariés et à son abondement.
 
 <!-- p. 52 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 52 — Texte du Sénat ___ -->
 
 « En l’absence d’accord mentionné au premier alinéa du présent article, les frais de formation du salarié qui mobilise son compte sont pris en charge, selon des modalités déterminées par décret, par l’organisme collecteur paritaire agréé pour collecter la contribution mentionnée aux articles L. 6331-2 et L. 6331-9.
 
@@ -1117,7 +1068,6 @@ pour les demandeurs d’emploi
 « 2° Une liste élaborée par le comité paritaire interprofessionnel régional de l’emploi et de la formation de la région dans laquelle le demandeur d’emploi est domicilié après diagnostic et concertation au sein du bureau du comité régional de l’emploi, de la formation et de l’orientation professionnelles et consultation des commissions paritaires régionales de branches, lorsqu’elles existent. Cette liste est élaborée à partir du programme régional de formation professionnelle pour les personnes à la recherche d’un emploi financé par la région et les institutions mentionnées aux articles L. 5312-1 et L. 5214-1. Le comité paritaire interprofessionnel régional peut, eu égard à la situation de l’emploi dans la région, ajouter ou, par décision motivée, retrancher des formations par rapport à ce programme régional. À défaut d’adoption de cette liste, les formations figurant sur le programme régional de formation professionnelle pour les personnes à la recherche d’un emploi financé par la région et les institutions mentionnées aux mêmes articles L. 5312-1 et L. 5214-1 sont éligibles. Cette liste est actualisée de façon régulière.
 
 <!-- p. 53 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 53 — Texte du Sénat ___ -->
 
 « II. – Le Conseil national de l’emploi, de la formation et de l’orientation professionnelles et l’organisme gestionnaire mentionné à l’article L. 6323-8 sont destinataires des listes mentionnées aux 1° et 2° du I du présent article.
 
@@ -1140,7 +1090,6 @@ pour les demandeurs d’emploi
 a (nouveau)) Les mots : « recevoir les contributions des entreprises au financement des contrats ou des périodes de professionnalisation et du droit individuel à la formation » sont remplacés par les mots : « collecter les contributions mentionnées au chapitre Ier du titre III du livre III de la sixième partie du présent code » ;
 
 <!-- p. 54 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 54 — Texte du Sénat ___ -->
 
 b (nouveau)) Les mots : « des ressources collectées à ce titre » sont remplacés par les mots : « des ressources destinées aux actions de professionnalisation et au compte personnel de formation » ; 5° Au deuxième alinéa de l’article L. 2241-6, les mots : « la portabilité du droit individuel à la formation, » sont remplacés par les mots : « les abondements supplémentaires du compte personnel de formation, » ;
 
@@ -1161,7 +1110,6 @@ b) Le 3° est abrogé ; c) Les 4° et 5° deviennent les 3° et 4° ; 7° bis (n
 II. – Le présent article entre en vigueur au 1er janvier 2015. II. – Les I et I bis du présent article entrent en vigueur au 1er janvier 2015.
 
 <!-- p. 55 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 55 — Texte du Sénat ___ -->
 
 III. – Les droits à des heures de formation acquis jusqu’au 31 décembre 2014 au titre du droit individuel à la formation obéissent au régime applicable aux heures inscrites sur le compte personnel de formation par le chapitre III du titre II du livre III de la sixième partie du code du travail à compter du 1er janvier 2015. Ces heures peuvent être mobilisées jusqu’au 1er janvier 2021, le cas échéant complétées par les heures inscrites sur le compte personnel de formation, dans la limite d’un plafond total de cent cinquante heures et dans des conditions définies par décret en Conseil d’État. Leur utilisation est mentionnée dans le compte personnel de formation.
 
@@ -1190,7 +1138,6 @@ Article 1er quater (nouveau)
 L’article L. 6331-65 du code du travail est complété par un alinéa ainsi rédigé :
 
 <!-- p. 56 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 56 — Texte du Sénat ___ -->
 
 « Pour permettre la gestion des droits inscrits ou mentionnés dans le compte personnel de formation des artistes auteurs et leur compatibilité avec les droits mis en place au titre du présent article, le décret prévu à l’article L. 6323-8 peut prévoir des aménagements spécifiques. »
 
@@ -1215,7 +1162,6 @@ c) Il est ajouté un alinéa ainsi rédigé : « À l’issue de la négociation
 3° (Supprimé) 4° L’article L. 2323-34 est ainsi modifié : a) Après les mots : « de l’entreprise », il est inséré le mot : « lors » ;
 
 <!-- p. 57 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 57 — Texte du Sénat ___ -->
 
 b) Après le mot : « précédente », sont insérés les mots : « et de l’année en cours » ;
 
@@ -1240,7 +1186,6 @@ d) Il est ajouté un alinéa ainsi rédigé : « Un accord d’entreprise ou, à
 « Art. L. 6313-14. – … … sont considérées comme … … formation. » ; 8° Le chapitre V du même titre Ier est ainsi rédigé : « Chapitre V « Entretien professionnel « Art. L. 6315-1. – I. – À l’occasion de son embauche, le salarié est informé qu’il bénéficie tous les deux ans d’un entretien professionnel avec son employeur consacré à ses perspectives d’évolution professionnelle, notamment en termes de qualifications et d’emploi. Cet entretien ne porte pas sur l’évaluation du travail du salarié.
 
 <!-- p. 58 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 58 — Texte du Sénat ___ -->
 
 « Cet entretien professionnel, qui fait l’objet d’un document écrit, est proposé systématiquement au salarié qui reprend son activité à l’issue d’un congé de maternité, d’un congé parental d’éducation, d’un congé de soutien familial, d’un congé d’adoption, d’un congé sabbatique, d’une période de mobilité volontaire sécurisée mentionnée à l’article L. 1222-12, d’une période d’activité à temps partiel au sens de l’article L. 1225-47 du présent code, d’un arrêt longue maladie prévu par l’article L. 324-1 du code de la sécurité sociale ou à l’issue d’un mandat syndical.
 
@@ -1269,7 +1214,6 @@ d) Il est ajouté un alinéa ainsi rédigé : « Un accord d’entreprise ou, à
 « Art. 1225-46-1. – Le salarié qui reprend son activité initiale à l’issue des congés d’adoption mentionnés à la présente section a droit à l’entretien professionnel mentionné au I de l’article L. 6315-1. » ;
 
 <!-- p. 59 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 59 — Texte du Sénat ___ -->
 
 12° L’article L. 1225-57 est ainsi modifié : a) Après le mot : « éducation », sont insérés les mots : « ou d’une période d’activité à temps partiel pour élever un enfant » ;
 
@@ -1296,7 +1240,6 @@ b) Après le premier alinéa, sont insérés cinq alinéas ainsi rédigés :
 « 3° Les moyens d’organisation, d’accompagnement ou d’assistance, pédagogique et technique, mis à disposition du stagiaire. » ;
 
 <!-- p. 60 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 60 — Texte du Sénat ___ -->
 
 c) Il est ajouté un alinéa ainsi rédigé : « Un décret précise les modalités d’application du présent article. »
 
@@ -1323,7 +1266,6 @@ d) Au début du dernier alinéa, la mention : « II. – » est remplacée par l
 2° L’article L. 613-3 est ainsi modifié :
 
 <!-- p. 61 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 61 — Texte du Sénat ___ -->
 
 a) Après le mot : « personne », la fin du premier alinéa est ainsi rédigée : « justifiant d’une activité professionnelle salariée, non salariée, bénévole ou de volontariat ou ayant exercé des responsabilités syndicales ou occupé une fonction de conseiller municipal, de conseiller général ou de conseiller régional en rapport direct avec le contenu du diplôme ou du titre visé peut demander la validation des acquis de son expérience prévue à l’article L. 6411-1 du code du travail pour justifier de tout ou partie des connaissances et des aptitudes exigées pour l’obtention d’un diplôme ou titre délivré, au nom de l’État, par un établissement d’enseignement supérieur. » ;
 
@@ -1344,7 +1286,6 @@ II. – Le livre IV de la sixième partie du code du travail est ainsi modifié 
 « Art. L. 6412-2. – L’autorité ou l’organisme qui délivre la certification professionnelle se prononce sur la recevabilité de la demande du candidat à la validation des acquis de l’expérience au regard des conditions fixées aux articles L. 335-5 et L. 613-3 du code de l’éducation. » ;
 
 <!-- p. 62 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 62 — Texte du Sénat ___ -->
 
 3° L’article L. 6422-2 est ainsi modifié : a) Le second alinéa est ainsi rédigé : « L’ouverture de ce droit est subordonnée à des conditions minimales d’ancienneté déterminées par décret en Conseil d’État. Une convention ou un accord collectif étendu peut fixer une durée d’ancienneté inférieure. » ;
 
@@ -1365,7 +1306,6 @@ I. – Le titre II du livre III de la sixième partie du code du travail est ain
 b) Sont ajoutés cinq alinéas ainsi rédigés : « Les actions de formation mentionnées au premier alinéa sont :
 
 <!-- p. 63 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 63 — Texte du Sénat ___ -->
 
 « 1° Des formations qualifiantes mentionnées à l’article L. 6314-1 ;
 
@@ -1394,7 +1334,6 @@ II. – (Supprimé) II. – Au premier alinéa de l’article 21 de la loi n° 2
 1° À la première phrase de l’article L. 6326-1, après les mots : « d’emploi », sont insérés les mots : « ou à un salarié recruté en contrat à durée déterminée ou indéterminée conclu en application de l’article L. 5134-19-1, ou en contrat à durée déterminée conclu en application de l’article L. 1242-3 avec un employeur relevant de l’article L. 5132-4 » ;
 
 <!-- p. 64 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 64 — Texte du Sénat ___ -->
 
 2° Au premier alinéa de l’article L. 6326-3, après les mots : « d’emploi », sont insérés les mots : « et salariés recrutés en contrat à durée déterminée ou indéterminée conclu en application de l’article L. 5134-19-1, ou en contrat à durée déterminée conclu en application de l’article L. 1242-3 avec un employeur relevant de l’article L. 5132-4 » ;
 
@@ -1419,7 +1358,6 @@ Article 4 Article 4
 I. – Le livre III de la sixième partie du code du travail est ainsi modifié :
 
 <!-- p. 65 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 65 — Texte du Sénat ___ -->
 
 1° L’article L. 6322-37 est ainsi modifié : a) Le premier alinéa est ainsi modifié :
 
@@ -1444,7 +1382,6 @@ b) Il est ajouté un alinéa ainsi rédigé : « Les sommes collectées sur le f
 « Sous réserve de l’article L. 6331-10, l’employeur d’au moins dix salariés verse à l’organisme collecteur paritaire agréé désigné par l’accord de la branche dont il relève ou, à défaut, à l’organisme collecteur paritaire agréé au niveau interprofessionnel un pourcentage minimal du montant des rémunérations versées pendant l’année en cours s’élevant à 1 %. » ;
 
 <!-- p. 66 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 66 — Texte du Sénat ___ -->
 
 6° L’article L. 6331-10 est ainsi rédigé : « Art. L. 6331-10. – Un accord d’entreprise, conclu pour une durée de trois ans, peut prévoir que l’employeur consacre au moins 0,2 % du montant des rémunérations versées pendant chacune des années couvertes par l’accord au financement du compte personnel de formation de ses salariés et à son abondement.
 
@@ -1461,7 +1398,6 @@ b) Au second alinéa, les mots : « ou, le cas échéant, à l’article L. 6331
 9° L’article L. 6331-28 est ainsi rédigé : « Art. L. 6331-28. – Lorsque l’employeur n’a pas effectué les reversements prévus à l’article L. 6331-11, il verse au Trésor public une somme égale à la différence entre le montant prévu au premier alinéa de l’article L. 6331-10 et le montant des dépenses effectivement consacrées au compte personnel de formation et à son abondement.
 
 <!-- p. 67 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 67 — Texte du Sénat ___ -->
 
 « Les deux derniers alinéas de l’article L. 6331-30 s’appliquent à ce versement. » ;
 
@@ -1503,7 +1439,6 @@ III (nouveau). – Les organisations syndicales de salariés et les organisation
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 69 — Texte du Sénat ___ -->
 
 « I. – » ;
 
@@ -1536,7 +1471,6 @@ c) Avant le dernier alinéa, sont insérés dix alinéas ainsi rédigés :
 « III. – …
 
 <!-- p. 70 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 70 — Texte du Sénat ___ -->
 
 frais de déplacement, de séjour et de restauration engagés par les personnes qui siègent au sein des organes de direction de cet organisme. Elles s’entendent également sous réserve des dispositions des accords professionnels conclus avant la
 
@@ -1569,7 +1503,6 @@ d) À la fin de la troisième phrase du dernier alinéa, les mots : « Conseil n
 « Elles font l’objet d’un suivi comptable distinct. » ; 5° L’article L. 6332-3 est ainsi rédigé :
 
 <!-- p. 71 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 71 — Texte du Sénat ___ -->
 
 « Art. L. 6332-3. – L’organisme collecteur paritaire agréé gère la contribution mentionnée aux articles L. 6331-2 et L. 6331-9 paritairement au sein de sections consacrées au financement, respectivement :
 
@@ -1596,7 +1529,6 @@ d) À la fin de la troisième phrase du dernier alinéa, les mots : « Conseil n
 « Art. L. 6332-3-3. – … … employeurs d’au moins cinquante salariés est opérée … … suivante : « 1° 0,2 % du montant des rémunérations mentionné au même premier alinéa est affecté au fonds paritaire de sécurisation des parcours professionnels mentionné à l’article L. 6332-18 ;
 
 <!-- p. 72 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 72 — Texte du Sénat ___ -->
 
 « 2° 0,2 % de ce même montant est affecté aux organismes agréés pour prendre en charge le congé individuel de formation ;
 
@@ -1643,7 +1575,6 @@ d) À la fin de la troisième phrase du dernier alinéa, les mots : « Conseil n
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 74 — Texte du Sénat ___ -->
 
 12° Au premier alinéa de l’article L. 6332-14, les mots : « au titre des contrats ou des périodes de professionnalisation et du droit individuel à la formation » sont supprimés ;
 
@@ -1670,7 +1601,6 @@ d) Les cinquième et sixième alinéas sont supprimés ; e) À la première phra
 c) Le 3° est abrogé ;
 
 <!-- p. 75 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 75 — Texte du Sénat ___ -->
 
 « des sommes mentionnées aux 1° et 2° » sont remplacés par les mots : « de la somme mentionnée au 1° » ;
 
@@ -1691,7 +1621,6 @@ c) Après le 3°, sont insérés des 4° à 6° ainsi rédigés : c) Après le 3
 « 7° (nouveau) De procéder à la répartition des fonds destinés au financement du congé individuel de formation en application de l’article L. 6332-3-6. » ; d) (nouveau) Il est ajouté un alinéa ainsi rédigé : « Tous les deux ans, le fonds paritaire de sécurisation des parcours professionnels remet un rapport d’activité au Parlement sur sa contribution au financement de la formation professionnelle des demandeurs d’emploi en décrivant notamment les actions financées. » ;
 
 <!-- p. 76 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 76 — Texte du Sénat ___ -->
 
 18° L’article L. 6332-22 est ainsi modifié : aa) (nouveau) À la fin du premier alinéa, les mots : « aux organismes collecteurs paritaires agréés dans les conditions suivantes » sont remplacés par les mots : « à l’organisme collecteur paritaire agréé lorsque » ;
 
@@ -1710,7 +1639,6 @@ c (nouveau)) Il est ajouté un 9° ainsi rédigé : « 9° Les modalités de la 
 congé individuel de formation
 
 <!-- p. 77 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 77 — Texte du Sénat ___ -->
 
 « Art. L. 6333-1. – Des organismes paritaires interprofessionnels à compétence régionale peuvent être agréés par l’autorité administrative pour prendre en charge le congé individuel de formation. L’agrément est accordé au regard des critères fixés au I de l’article L. 6332-1.
 
@@ -1731,7 +1659,6 @@ congé individuel de formation
 « 1° Dans les limites fixées par l’autorité administrative, les dépenses d’information des salariés sur le congé individuel de formation, les dépenses relatives au conseil en évolution professionnelle et les autres dépenses d’accompagnement des salariés et des personnes à la recherche d’un emploi dans le choix de leur orientation professionnelle et dans l’élaboration de leur projet ;
 
 <!-- p. 78 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 78 — Texte du Sénat ___ -->
 
 « 2° La rémunération des salariés en congé, les cotisations de sécurité sociale afférentes, à la charge de l’employeur, les charges légales et contractuelles assises sur ces rémunérations, les frais de formation, de bilan de compétences et de validation des acquis de l’expérience exposés dans le cadre de ces congés et, le cas échéant, tout ou partie des frais de transport, de garde d’enfant et d’hébergement ;
 
@@ -1754,7 +1681,6 @@ congé individuel de formation
 22° Le second alinéa de l’article L. 6331-8 est ainsi modifié :
 
 <!-- p. 79 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 79 — Texte du Sénat ___ -->
 
 a) Les mots : « au titre de la participation des » sont remplacés par les mots : « par les » ;
 
@@ -1781,7 +1707,6 @@ II. – Le présent article entre en vigueur au 1er janvier 2015. À compter de 
 1° Les organismes collecteurs paritaires agréés en application des 1° à 4° de l’article L. 6332-7 du code du travail, dans leur rédaction antérieure à la présente loi, sont agréés pour collecter la contribution mentionnée aux articles
 
 <!-- p. 80 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 80 — Texte du Sénat ___ -->
 
 L. 6331-2 et L. 6331-9 du même code, dans leur rédaction résultant de la présente loi. Le neuvième alinéa de l’article L. 6332-1 du même code ne leur est pas applicable jusqu’au 31 décembre 2015 ; 2° Les organismes collecteurs paritaires agréés en application du 5° de l’article L. 6332-7 du même code, dans sa rédaction antérieure à la présente loi, sont agréés pour prendre en charge le congé individuel de formation.
 
@@ -1812,7 +1737,6 @@ I bis (nouveau). –  L’article L. 2323-41 du code du travail est complété p
 1° Le chapitre Ier du titre II est complété par un article L. 6221-2 ainsi rédigé :
 
 <!-- p. 81 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 81 — Texte du Sénat ___ -->
 
 « Art. L. 6221-2. – Aucune contrepartie financière ne peut être demandée ni à l’apprenti à l’occasion de la conclusion, de l’enregistrement ou de la rupture du contrat d’apprentissage, ni à l’employeur à l’occasion de l’enregistrement du contrat d’apprentissage. » ;
 
@@ -1837,7 +1761,6 @@ I bis (nouveau). –  L’article L. 2323-41 du code du travail est complété p
 6° Au premier alinéa de l’article L. 6222-9, la référence : « L. 6222-7 » est remplacée par la référence : « L. 6222-7-1 » ;
 
 <!-- p. 82 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 82 — Texte du Sénat ___ -->
 
 7° Au premier alinéa de l’article L. 6222-8, à l’article L. 6222-10 et au deuxième alinéa de l’article L. 6222-22-1, les mots : « d’apprentissage » sont remplacés par les mots : « ou de la période d’apprentissage » ;
 
@@ -1866,7 +1789,6 @@ b) Le second alinéa est complété par les mots : « ou jusqu’au terme de la 
 13° La seconde phrase du second alinéa de l’article L. 6225-5 est complétée par les mots : « ou jusqu’au terme de la période d’apprentissage » ;
 
 <!-- p. 83 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 83 — Texte du Sénat ___ -->
 
 14° L’article L. 6222-18 est ainsi modifié : a) Le deuxième alinéa est ainsi modifié :
 
@@ -1905,7 +1827,6 @@ I. – L’article L. 6231-1 du code du travail est ainsi rédigé :
 « 4° Assistent les postulants à l’apprentissage dans leur recherche d’un employeur, et les apprentis en rupture de contrat dans la recherche d’un nouvel employeur, en lien avec le service public de l’emploi ;
 
 <!-- p. 84 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 84 — Texte du Sénat ___ -->
 
 « 5° Apportent, en lien avec le service public de l’emploi, en particulier avec les missions locales, un accompagnement aux apprentis pour prévenir ou résoudre les difficultés d’ordre social et matériel susceptibles de mettre en péril le déroulement du contrat d’apprentissage ;
 
@@ -1938,7 +1859,6 @@ b) Est ajoutée une phrase ainsi rédigée : « Dans le cadre de la convention m
 « Art. L. 6241-3. – …
 
 <!-- p. 85 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 85 — Texte du Sénat ___ -->
 
 solde du quota non affectés par les entreprises. Après concertation au sein du bureau mentionné à l’article L. 6123-3, le président du conseil régional, du conseil exécutif de Corse ou du conseil général du Département de Mayotte informe les organismes collecteurs de la taxe d’apprentissage de ses observations et propositions de répartition des fonds non affectés par les entreprises. À l’issue de cette procédure, dont les délais sont précisés par décret, les organismes collecteurs de la taxe d’apprentissage procèdent au versement des sommes aux centres de formation d’apprentis et aux sections d’apprentissage. » ;
 
@@ -1963,7 +1883,6 @@ b) La deuxième phrase de second alinéa est ainsi modifiée :
 « Ils répartissent les fonds collectés non affectés par les entreprises en application de l’article L. 6241-2 et selon des modalités fixées par décret.
 
 <!-- p. 86 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 86 — Texte du Sénat ___ -->
 
 « II. – Les organismes mentionnés au I, le cas échéant conjointement avec les organisations couvrant une branche ou un secteur d’activité, peuvent conclure avec l’autorité administrative une convention-cadre de coopération définissant les conditions de leur participation à l’amélioration et à la promotion des formations technologiques et professionnelles initiales, notamment l’apprentissage. Les fonds de la taxe d’apprentissage non affectés par les entreprises, à l’exclusion de la fraction mentionnée à l’article L. 6241-2, concourent au financement de ces conventions, dans des conditions fixées par décret. » ;
 
@@ -1982,7 +1901,6 @@ b) La deuxième phrase de second alinéa est ainsi modifiée :
 « Art. L. 6242-6. – Une convention triennale « Art. L. 6242-6. – …
 
 <!-- p. 87 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 87 — Texte du Sénat ___ -->
 
 d’objectifs et de moyens est conclue entre chacun des organismes collecteurs habilités mentionnés aux articles L. 6242-1 et L. 6242-2 et l’État. Elle définit les modalités de financement et de mise en œuvre des missions de l’organisme collecteur habilité. Les parties signataires assurent son suivi et réalisent une évaluation à l’échéance de la convention.
 
@@ -2005,7 +1923,6 @@ III. – Le chapitre Ier du titre IV du livre II de la sixième partie du code d
 « Section 5
 
 <!-- p. 88 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 88 — Texte du Sénat ___ -->
 
 « Dispositions applicables aux employeurs occupant des
 
@@ -2038,7 +1955,6 @@ I. – Le chapitre Ier du titre II de la sixième partie du code du travail est 
 « 2° Les établissements privés d’enseignement du second degré sous contrat d’association avec l’État, mentionnés à l’article L. 442-5 du code de l’éducation et à l’article L. 813-1 du code rural et de la pêche maritime ;
 
 <!-- p. 89 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 89 — Texte du Sénat ___ -->
 
 « 3° Les établissements publics d’enseignement supérieur ;
 
@@ -2063,7 +1979,6 @@ I. – Le chapitre Ier du titre II de la sixième partie du code du travail est 
 « 6° Les organismes figurant sur une liste établie par arrêté des ministres chargés de l’éducation nationale et de la formation professionnelle, agissant au plan national pour la promotion de la formation technologique et professionnelle initiale et des métiers.
 
 <!-- p. 90 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 90 — Texte du Sénat ___ -->
 
 « La liste des formations dispensées par les établissements et organismes mentionnés à l’article L. 6241-8 et au présent article est fixée chaque année par arrêté du représentant de l’État dans la région, après concertation au sein du bureau mentionné à l’article L. 6123-3. Cette liste comprend les organismes mentionnés au 6° du présent article. » ;
 
@@ -2082,7 +1997,6 @@ II. – La loi n° 71-578 du 16 juillet 1971 sur la participation des employeurs
 1° L’article 1er est abrogé ; 2° À l’article 2, la référence : « à l’article 1er » est remplacée par les références : « aux articles L. 6241-8 à L. 6241-10 du code du travail » et les références : « 226 bis, 227 et 228 à 230 B » sont remplacées par les références : « 1599 ter E, 1599 ter F et 1599 ter H à 1599 ter J » ;
 
 <!-- p. 91 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 91 — Texte du Sénat ___ -->
 
 3° L’article 3 est abrogé ; 4° Au premier alinéa de l’article 9, la référence : « 224 » est remplacée par la référence : « 1599 ter A ».
 
@@ -2111,7 +2025,6 @@ b) Les 1° à 3° sont remplacés par un alinéa ainsi rédigé :
 « Elles sont soumises à une pénalité, dans les conditions prévues à l’article L. 5121-14, lorsqu’elles ne sont pas couvertes par un accord collectif d’entreprise ou de groupe conclu dans les conditions prévues aux articles L. 5121-10 et L. 5121-11 ou lorsque, à défaut d’accord collectif, attesté par un procès-verbal de désaccord dans les entreprises pourvues de délégués syndicaux, l’employeur n’a pas élaboré un plan d’action dans les conditions prévues à l’article L. 5121-12 ou lorsqu’elles ne sont pas couvertes par un accord de branche étendu conclu dans les conditions prévues aux articles L. 5121-10 et L. 5121-11. » ;
 
 <!-- p. 92 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 92 — Texte du Sénat ___ -->
 
 1° C (nouveau) L’article L. 5121-14 est ainsi modifié : a) Après le premier alinéa, il est inséré un alinéa ainsi rédigé :
 
@@ -2134,7 +2047,6 @@ b) À la première phrase du deuxième alinéa, les mots : « à l’article » 
 « 2° Soit de confirmer un projet professionnel ; « 3° (Supprimé) « 4° Soit d’initier une démarche de recrutement. « Art. L. 5135-2. – Les périodes de mise en situation en milieu professionnel sont ouvertes à toute personne faisant l’objet d’un accompagnement social ou professionnel personnalisé, sous réserve d’être prescrites par l’un des organismes suivants :
 
 <!-- p. 93 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 93 — Texte du Sénat ___ -->
 
 « 1° L’institution mentionnée à l’article L. 5312-1 ; « 2° Les organismes mentionnés à l’article L. 5314-1 ; « 3° Les organismes mentionnés au 1° bis de l’article L. 5311-4 ;
 
@@ -2155,7 +2067,6 @@ b) À la première phrase du deuxième alinéa, les mots : « à l’article » 
 « 2° À la présence de nuit ; « 3° Au repos quotidien, au repos hebdomadaire et aux jours fériés ;
 
 <!-- p. 94 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 94 — Texte du Sénat ___ -->
 
 « 4° À la santé et à la sécurité au travail. « Art. L. 5135-7. – Aucune convention de mise en situation en milieu professionnel ne peut être conclue pour exécuter une tâche régulière correspondant à un poste de travail permanent, pour faire face à un accroissement temporaire de l’activité de la structure d’accueil, pour occuper un emploi saisonnier ou pour remplacer un salarié en cas d’absence ou de suspension de son contrat de travail.
 
@@ -2180,7 +2091,6 @@ c) Au … … professionnel, d’une action concourant à son insertion professi
 - la seconde phrase est supprimée ; Alinéa supprimé b) Au 1°, les mots : « évaluation en milieu de travail prescrite par l’institution mentionnée à l’article L. 5312-1 du présent code » sont remplacés par les mots : « période de mise en situation en milieu professionnel dans les conditions prévues au chapitre V du présent titre » ;
 
 <!-- p. 95 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 95 — Texte du Sénat ___ -->
 
 c) Au dernier alinéa, les mots : « évaluation en milieu de travail » sont remplacés par les mots : « période de mise en situation en milieu professionnel » ;
 
@@ -2203,7 +2113,6 @@ b) À l’avant-dernier alinéa, les mots : « évaluation en milieu de travail 
 b) À … … professionnel, d’une  action concourant à son insertion professionnelle, c) Le dernier alinéa est supprimé ; 9° L’article L. 5134-71 est ainsi modifié :
 
 <!-- p. 96 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 96 — Texte du Sénat ___ -->
 
 a) Au 1°, les mots : « évaluation en milieu de travail prescrite par l’institution mentionnée à l’article L. 5312-1 » sont remplacés par les mots : « période de mise en situation en milieu professionnel dans les conditions prévues au chapitre V du présent titre » ;
 
@@ -2232,7 +2141,6 @@ b) Au début du dernier alinéa, les mots : « L’institution nationale » sont
 12° À compter du 1er juillet 2014, le second alinéa de l’article L. 5134-23-1 et le dernier alinéa de l’article L. 5134-25-1 sont supprimés.
 
 <!-- p. 97 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 97 — Texte du Sénat ___ -->
 
 I bis (nouveau). – Au dernier alinéa de l’article L. 8211-1 du code du travail, la référence : « , L. 5135-1 » est supprimée.
 
@@ -2255,7 +2163,6 @@ IV. – Un … … travail dans sa rédaction résultant de la présente loi, ai
 «  11° Les bénéficiaires d’actions d’aide à la création d’entreprise ou d’actions d’orientation, d’évaluation ou d’accompagnement dans  la recherche d’emploi dispensées ou prescrites par Pôle emploi ou par les organismes mentionnés aux 2°, 3° et 5° de l'article L. 5135-2 du code du travail, au titre des accidents survenus par le fait ou à l’occasion de leur participation à ces actions ; »
 
 <!-- p. 98 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 98 — Texte du Sénat ___ -->
 
 CHAPITRE III CHAPITRE III Gouvernance et décentralisation Gouvernance et décentralisation
 
@@ -2282,7 +2189,6 @@ c) Sont ajoutés deux alinéas ainsi rédigés : « Il est soumis pour avis au c
 « Les établissements et services sociaux et médico- sociaux de réadaptation, de préorientation et de rééducation professionnelle mentionnés au b du 5° du I de l’article L. 312-1 du code de l’action sociale et des familles participent au service public régional de la formation professionnelle dans le cadre du programme régional. » ;
 
 <!-- p. 99 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 99 — Texte du Sénat ___ -->
 
 3° L’article L. 5211-5 est ainsi modifié : a) À la seconde phrase du premier alinéa, les mots : « les politiques d’accès à la formation et à la qualification professionnelles des personnes b) Il est ajouté un alinéa ainsi rédigé : « Les conventions prévues à l’article L. 6123-4 contribuent à mettre en œuvre ce plan. » ;
 
@@ -2307,7 +2213,6 @@ b) À la première phrase du dernier alinéa, les mots : « et les » sont rempl
 II. – Le chapitre Ier du titre II du livre Ier de la sixième partie du code du travail est ainsi modifié :
 
 <!-- p. 100 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 100 — Texte du Sénat ___ -->
 
 1° A Au début, est insérée une section 1 intitulée : « Compétences des régions » et comprenant les articles L. 6121-1, L. 6121-2 et L. 6121-2-1 ;
 
@@ -2330,7 +2235,6 @@ II. – Le chapitre Ier du titre II du livre Ier de la sixième partie du code d
 « 5° Elle pilote la concertation … … L. 6123-3.
 
 <!-- p. 101 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 101 — Texte du Sénat ___ -->
 
 «  6° (nouveau) Elle contribue à l'évaluation de la politique d'apprentissage et de formation professionnelle prévue au 6° de l'article L. 6123-1. « Art. L. 6121-2. – I. – La région organise et finance le service public régional de la formation professionnelle selon les principes ci-après.
 
@@ -2353,7 +2257,6 @@ II. – Le chapitre Ier du titre II du livre Ier de la sixième partie du code d
 « 5° Elle finance et organise la formation professionnelle des Français établis hors de France et l’hébergement des bénéficiaires. Une convention conclue avec l’État précise les modalités de leur accès au service public régional de la formation professionnelle ;
 
 <!-- p. 102 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 102 — Texte du Sénat ___ -->
 
 « 6° Elle peut conduire des actions de sensibilisation et de promotion de la validation des acquis de l’expérience et contribuer au financement des projets collectifs mis en œuvre sur le territoire afin de favoriser l’accès à cette validation. » ;
 
@@ -2376,7 +2279,6 @@ II. – Le chapitre Ier du titre II du livre Ier de la sixième partie du code d
 « Art. L. 6121-5. – La région et les autres structures contribuant au financement de formations au bénéfice de demandeurs d’emploi s’assurent que les organismes de formation qu’ils retiennent informent, préalablement aux sessions de formation qu’ils organisent, les opérateurs du service public de l’emploi et du conseil en évolution professionnelle mentionnés au titre Ier du livre III de la cinquième partie et à l’article L. 6111-6 des sessions d’information et des modalités d’inscription en formation.
 
 <!-- p. 103 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 103 — Texte du Sénat ___ -->
 
 « Ces organismes informent, dans des conditions précisées par décret, l’institution mentionnée à l’article L. 5312-1 de l’entrée effective en stage de formation d’une personne inscrite sur la liste des demandeurs d’emploi.
 
@@ -2405,7 +2307,6 @@ b) Le 1° est abrogé ; c) (Supprimé) d) (nouveau) Il est rétabli un 3° ainsi
 « Elle peut se cumuler avec une rémunération perçue par le demandeur d’emploi au titre d’une activité salariée exercée à temps partiel,  sous réserve du respect des obligations de la formation, dans des conditions déterminées par l’autorité agréant ces formations sur le fondement de l’article L. 6341-4. » ; 4° Après le premier alinéa de l’article L. 6342-3, il est inséré un alinéa ainsi rédigé :
 
 <!-- p. 104 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 104 — Texte du Sénat ___ -->
 
 « Pour les formations financées par le fonds de développement pour l’insertion professionnelle des handicapés mentionné à l’article L. 5214-1 ou cofinancées avec le fonds d’insertion des personnes handicapées dans la fonction publique mentionné à l’article L. 5214-1 A, les cotisations de sécurité sociale d’un stagiaire, qu’il soit rémunéré ou non par le ou les fonds, sont prises en charge par ce ou ces fonds. »
 
@@ -2420,7 +2321,6 @@ V. – L'État peut, au vu d'un projet de site élaboré par la collectivité b�
 Les immeubles transférés demeurent affectés aux missions de service public assurées par l'Association nationale pour la formation professionnelle des adultes. La liste des immeubles éligibles à ces transferts est fixée par arrêté conjoint du ministre chargé de la formation professionnelle et du ministre chargé du domaine. L'arrêté indique la valeur domaniale des immeubles estimée par l'administration chargée des domaines. Le transfert de propriété se réalise au jour de la signature de l'acte authentique constatant le transfert. La collectivité bénéficiaire du transfert est substituée à l'État pour les droits et obligations liés aux biens qu'elle reçoit en l'état. Le transfert ne donne lieu à paiement d'aucune indemnité ou perception de droits ou taxes, ni à aucun versement de la contribution prévue à l'article 879 du code général des impôts ou d'honoraires au profit d'agents de l'État. V bis (nouveau). – Les biens mis par l’État à la disposition de l’Association nationale pour la formation professionnelle des adultes au 31 décembre 2013 relèvent du domaine privé de l’État. Ils demeurent affectés aux missions de service public assurées par l’Association nationale pour la formation professionnelle des adultes.
 
 <!-- p. 105 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 105 — Texte du Sénat ___ -->
 
 V ter (nouveau). – Le 4° du II de l’article L. 6121-2 du code du travail, dans sa rédaction résultant de la présente loi, s’applique à compter du 1er janvier 2015 et, concernant les établissements dans lesquels la gestion de la formation professionnelle fait l’objet d’un contrat en cours de délégation à une personne morale tierce, à compter de la date d’expiration de ce contrat.
 
@@ -2443,7 +2343,6 @@ b) Le quatrième alinéa est ainsi modifié :
 - sont ajoutées deux phrases ainsi rédigées :
 
 <!-- p. 106 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 106 — Texte du Sénat ___ -->
 
 « Ce contrôle pédagogique est effectué, pour chaque niveau de diplôme, en tenant compte notamment du rôle des partenaires en matière d’alternance, d’enseignements et de recherche ainsi que des démarches d’évaluation interne et d’actualisation des compétences pédagogiques. Il est formalisé dans un avis qui est transmis à la région. » ;
 
@@ -2468,7 +2367,6 @@ VIII. – Le chapitre III du titre VIII du livre III de la quatrième partie du 
 « 1° Pour les formations sanctionnées par un diplôme de l’enseignement supérieur, par arrêté des ministres chargés de la santé et de l’enseignement supérieur, qui recueillent préalablement une proposition de la région ;
 
 <!-- p. 107 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 107 — Texte du Sénat ___ -->
 
 « 2° Pour les autres formations, par arrêté du ministre de la santé, qui fixe ce nombre sur la base du schéma régional des formations sanitaires mentionné au I de l’article L. 214-13 du code de l’éducation et en tenant compte des besoins en termes d’emplois et de compétences.
 
@@ -2491,7 +2389,6 @@ La présente habilitation peut être prorogée par l’Assemblée de Martinique 
 La …
 
 <!-- p. 108 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 108 — Texte du Sénat ___ -->
 
 collectivités territoriales, dans sa rédaction résultant de l’article 4 de la loi organique n° 2011-883 du 27 juillet 2011 relative aux collectivités régies par l’article 73 de la Constitution.
 
@@ -2520,7 +2417,6 @@ b) Sont ajoutés cinq alinéas ainsi rédigés : « L’État et les régions as
 « L’État … … nécessaire sur toutes les voies de formation aux élèves et aux étudiants. « La région coordonne les actions des autres organismes participant au service public régional de l’orientation ainsi que la mise en place du conseil en évolution professionnelle, assure un rôle d’information et met en place un réseau de centres de conseil sur la validation des acquis de l’expérience.
 
 <!-- p. 109 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 109 — Texte du Sénat ___ -->
 
 « Les organismes consulaires participent au service public régional de l’orientation.
 
@@ -2543,7 +2439,6 @@ b) Sont ajoutés cinq alinéas ainsi rédigés : « L’État et les régions as
 « L’offre … … filières et de nouveaux métiers … … énergétique.
 
 <!-- p. 110 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 110 — Texte du Sénat ___ -->
 
 « Le conseil en évolution professionnelle est assuré par les institutions et organismes mentionnés au 1° bis de l’article L. 5311-4 et aux articles L. 5312-1, L. 5314-1 et L. 6333-3, par l’institution en charge de l’amélioration du fonctionnement du marché de l’emploi des cadres créée par l’accord national interprofessionnel du 12 juillet 2011 relatif à l’association pour l’emploi des cadres, ainsi que par les opérateurs régionaux désignés par la région, après concertation au sein du bureau du comité régional de l’emploi, de l’orientation et de la formation professionnelles mentionné à l’article L. 6123-3.
 
@@ -2566,7 +2461,6 @@ c) Sont ajoutés des articles L. 214-16-1 et L. 214-16-2 ainsi rédigés :
 « Art. L. 214-16-1. – La région organise le service public régional de l’orientation tout au long de la vie. Elle
 
 <!-- p. 111 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 111 — Texte du Sénat ___ -->
 
 <!-- tableau id=p111-t097 pages=111 -->
 | ___ | + |  |  |  |
@@ -2593,7 +2487,6 @@ c) Sont ajoutés des articles L. 214-16-1 et L. 214-16-2 ainsi rédigés :
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 112 — Texte du Sénat ___ -->
 
 rédigé :
 
@@ -2626,7 +2519,6 @@ IV. – L’article L. 214-13 du même code est ainsi modifié :
 « 2° Les … … filières et de nouveaux métiers …
 
 <!-- p. 113 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 113 — Texte du Sénat ___ -->
 
 domaine de la transition écologique et énergétique ; … énergétique ; « 3° Dans sa partie consacrée aux jeunes, un schéma de développement de la formation professionnelle initiale, favorisant une représentation équilibrée des femmes et des hommes dans chacune des filières, incluant le cycle d’enseignement professionnel initial dispensé par les établissements d’enseignement artistique et valant schéma régional des formations sociales et schéma régional des formations sanitaires. Ce schéma comprend des dispositions relatives à l’hébergement et à la mobilité de ces jeunes, destinées à faciliter leur parcours de formation ;
 
@@ -2647,7 +2539,6 @@ domaine de la transition écologique et énergétique ; … énergétique ; « 3
 « Le contrat de plan régional adopté par le comité régional de l’emploi, de la formation et de l’orientation professionnelles est signé par le président du conseil régional après consultation des départements et approbation par le conseil régional, ainsi que par le représentant de l’État dans la région et par les autorités académiques. Il est proposé à la signature des organisations syndicales de salariés et des organisations professionnelles d’employeurs représentées au sein du comité régional de l’emploi, de la formation et de l’orientation professionnelles.
 
 <!-- p. 114 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 114 — Texte du Sénat ___ -->
 
 « Un décret en Conseil d’État, pris après avis du Conseil national de l’emploi, de la formation et de l’orientation professionnelles mentionné à l’article L. 6123-1 dudit code, fixe les modalités du suivi et de l’évaluation des contrats de plan régionaux. » ;
 
@@ -2670,7 +2561,6 @@ VIII. – L'article L. 4424-34 du code général des collectivités territoriale
 1° À la deuxième phrase du premier alinéa du II de l’article L. 811-8 et du cinquième alinéa de l’article L. 813-2, après la dernière occurrence du mot : « formations », sont insérés les mots : « et de l’orientation » ;
 
 <!-- p. 115 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 115 — Texte du Sénat ___ -->
 
 2° Au deuxième alinéa de l’article L. 814-5, après le mot : « formations », sont insérés les mots : « et de l’orientation ».
 
@@ -2705,7 +2595,6 @@ l’orientation professionnelles
 « 2° D’assurer … … régions, les départements, les organisations … … interprofessionnel, ainsi que les organismes consulaires, pour la …
 
 <!-- p. 116 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 116 — Texte du Sénat ___ -->
 
 veiller au respect de l’objectif d’égalité entre les femmes et les hommes en matière d’emploi, de formation et d’orientation professionnelles ;
 
@@ -2730,7 +2619,6 @@ veiller au respect de l’objectif d’égalité entre les femmes et les hommes 
 « Art. L. 6123-2. – …
 
 <!-- p. 117 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 117 — Texte du Sénat ___ -->
 
 dévolues aux conseils régionaux en matière de formation professionnelle, des représentants de l’État et du Parlement, des représentants des organisations syndicales de salariés et des organisations professionnelles d’employeurs représentatives au niveau national et interprofessionnel ou multi-professionnel, ou intéressées ainsi que, avec voix consultative, des représentants des principaux opérateurs de l’emploi, de l’orientation et de la formation professionnelles. Pour chaque institution ou organisation pour laquelle le nombre de représentants est supérieur à un, le principe de parité entre les femmes et les hommes doit être respecté.
 
@@ -2757,7 +2645,6 @@ l’orientation professionnelles
 « Le … … mentionnées au 3° du I de l’article L. 6323-15 et au 2° du I de l’article L. 6323-20. « Un décret en Conseil d’État précise la composition, le rôle et le fonctionnement du bureau.
 
 <!-- p. 118 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 118 — Texte du Sénat ___ -->
 
 « Art. L. 6123-4. – Le président du conseil régional et le représentant de l’État dans la région signent chaque année avec l’institution mentionnée à l’article L. 5312-1, les représentants régionaux des missions locales mentionnées à l’article L. 5314-1 et des organismes spécialisés dans l’insertion professionnelle des personnes handicapées une convention régionale de coordination de l’emploi, de l’orientation et de la formation.
 
@@ -2784,7 +2671,6 @@ la formation
 « Art. L. 6123-6. – Le comité paritaire interpro- fessionnel régional pour l’emploi et la formation est constitué des représentants régionaux des organisations syndicales et des organisations professionnelles d’employeurs représentatives au niveau national et interprofessionnel. Pour chaque institution ou organisation pour laquelle le nombre de représentants est supérieur à un, le principe de parité entre les femmes et les hommes doit être respecté.
 
 <!-- p. 119 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 119 — Texte du Sénat ___ -->
 
 « Il assure le déploiement des politiques paritaires définies par les accords nationaux interprofessionnels en matière de formation et d’emploi, en coordination avec les autres acteurs régionaux. Il est consulté, notamment, sur la carte régionale des formations professionnelles initiales mentionnée au troisième alinéa de l’article L. 214-13-1 du code de l’éducation. Il établit, après concertation avec les représentants régionaux des organisations professionnelles d’employeurs représentatives au niveau national et multi-professionnel, les listes régionales des formations éligibles au compte personnel de formation, dans les conditions prévues aux articles L. 6323-15 et L. 6323-20 du présent code.
 
@@ -2801,7 +2687,6 @@ b) L’article L. 5112-1 est abrogé ; c) À l’article L. 5112-2, la référen
 3° À la seconde phrase du troisième alinéa de l’article L. 5312-12-1, les mots : « Conseil national de l’emploi mentionné à l’article L. 5112-1 » sont remplacés par les mots : « Conseil national de l’emploi, de la formation et de l’orientation professionnelles mentionné à l’article
 
 <!-- p. 120 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 120 — Texte du Sénat ___ -->
 
 L. 6123-1 » ;
 
@@ -2834,7 +2719,6 @@ l’orientation professionnelles
 … d’employeurs les plus représentatives au niveau régional et interprofessionnel ou
 
 <!-- p. 121 -->
-<!-- entete-page: — 121 — -->
 
 <!-- tableau id=p121-t076 pages=121 -->
 | Texte de l’Assemblée nationale | Texte du Sénat |  |
@@ -2858,7 +2742,6 @@ l’orientation professionnelles
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 122 — Texte du Sénat ___ -->
 
 transférées par la présente loi est égal à la moyenne des dépenses actualisées constatées, hors taxes et hors fonds de concours, sur une période d’au moins cinq ans précédant le transfert de compétences.
 
@@ -2883,12 +2766,10 @@ Article 15 bis (nouveau)
 I. – Après le chapitre VII du titre II du livre II du code de la sécurité sociale, il est inséré un chapitre VIII ainsi rédigé : « Chapitre VIII « Institut national de formation
 
 <!-- p. 123 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 123 — Texte du Sénat ___ -->
 
 « Art. L. 228-1. – I. – L’Institut national de formation, union nationale au sens de l’article L. 216-3, régie par les dispositions du présent livre, sauf dérogation prévue au présent chapitre, a pour mission d’intérêt général de concevoir et mettre en œuvre des actions de formation et de perfectionnement des personnels, autres que ceux visés à l’article L. 123-3, des organismes de sécurité sociale mentionnés au présent livre, dans le cadre de la politique définie par l’Union des caisses nationales de sécurité sociale, et de dispenser, sans préjudice des dispositions de l’article L. 123-3, des formations au personnel d’encadrement desdits organismes. « II. – Les organismes du régime général sont tenus de recourir à l’Institut pour la réalisation des formations institutionnelles spécifiques au service public de la sécurité sociale. « L’Institut peut en outre concevoir et délivrer aux organismes du régime général ainsi qu’à tout autre organisme de protection sociale ou toute institution ayant des sujets d’intérêt public commun avec la sécurité sociale, toute autre offre de formation. « III. – Il peut assurer la fonction de centrale d’achat au sens du code des marchés publics, pour le compte des organismes de sécurité sociale et de tout organisme employant des agents régis par les conventions collectives applicables au personnel des organismes de sécurité sociale. « IV. – Il peut également passer des accords-cadres selon les règles prévues à l’article L. 24-12 du présent code. « V. – Le financement de l’Institut national de formation est assuré : « 1° Par des fonds ou dotations en provenance de l’Union des caisses nationales de sécurité sociale ou de toute autre caisse nationale du régime général ; « 2° Par la rémunération des services rendus ; « 3° Par toute autre source de financement. « VI. – Un décret prévoit les modalités d’application du présent chapitre, notamment les modalités de contrôle et de tutelle exercées par l’État et l’Union nationale des caisses de sécurité sociale sur cet organisme, la composition et le fonctionnement de son conseil d’administration, ainsi que les modalités de nomination de son directeur et agent comptable. » II. – Le présent article entre en vigueur le 1er janvier 2016.
 
 <!-- p. 124 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 124 — Texte du Sénat ___ -->
 
 À cette date, les centres régionaux pour la formation et le perfectionnement professionnels sont dissous. L’Institut national de formation leur est substitué dans l’ensemble de leurs droits et obligations. Le transfert des droits et obligations ainsi que des biens de toute nature en application du présent article s’effectue à titre gratuit et ne donne pas lieu à la perception des droits de mutation, conformément à l’article L. 124-3 du code de la sécurité sociale.
 
@@ -2917,7 +2798,6 @@ I. – Le livre Ier de la deuxième partie du code du travail est complété par
 professionnelle
 
 <!-- p. 125 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 125 — Texte du Sénat ___ -->
 
 « Art. L. 2152-1. – Dans les branches professionnelles, sont représentatives les organisations professionnelles d’employeurs :
 
@@ -2938,7 +2818,6 @@ professionnelle
 « 3° Auxquelles adhèrent au moins quinze organisations relevant de l’un des trois champs d’activités mentionnés au 2° ;
 
 <!-- p. 126 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 126 — Texte du Sénat ___ -->
 
 « 4° Qui justifient d’une implantation territoriale couvrant au moins un tiers du territoire national soit au niveau départemental, soit au niveau régional.
 
@@ -2961,7 +2840,6 @@ interprofessionnel
 « Section 3 « Établissement de la représentativité patronale « Déclaration de candidature
 
 <!-- p. 127 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 127 — Texte du Sénat ___ -->
 
 « Art. L. 2152-3. – Pour l’établissement de leur représentativité en application du présent chapitre, les organisations professionnelles d’employeurs se déclarent candidates, dans des conditions déterminées par voie réglementaire.
 
@@ -2982,7 +2860,6 @@ III. – L’article L. 2261-19 du même code est complété par quatre alinéas
 « Pour pouvoir être étendus, la convention de branche ou l’accord professionnel ou interprofessionnel, leurs avenants ou annexes, ne doivent pas avoir fait l’objet de l’opposition, dans les conditions prévues à l’article L. 2231-8, d’une ou de plusieurs organisations professionnelles d’employeurs reconnues représentatives au niveau considéré dont les entreprises adhérentes emploient plus de 50 % de l’ensemble des salariés des entreprises adhérant aux organisations professionnelles d’employeurs reconnues représentatives à ce niveau.
 
 <!-- p. 128 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 128 — Texte du Sénat ___ -->
 
 « Afin de permettre le calcul du taux prévu au troisième alinéa du présent article, lorsqu’une organisation professionnelle d’employeurs adhère à plusieurs organisations professionnelles d’employeurs ayant statutairement vocation à être présentes au niveau national et interprofessionnel, les salariés employés par ses entreprises adhérentes sont répartis entre ces organisations selon le même taux que celui retenu pour effectuer la répartition prévue au dernier alinéa de l’article L. 2152-2.
 
@@ -2995,7 +2872,6 @@ IV. – Le chapitre Ier du titre VI du livre II de la deuxième partie du même 
 « Section 8 « Restructuration des branches professionnelles « Art. L. 2261-32. – I. – Dans une branche où moins de 5 % des entreprises adhérent à une organisation professionnelle représentative des employeurs et dont l’activité conventionnelle présente, sur les cinq années précédentes, une situation caractérisée par la faiblesse du nombre des accords ou avenants signés et du nombre des thèmes de négociation couverts par ces accords au regard des obligations et de la faculté de négocier de celle-ci, le ministre chargé du travail peut pour ce motif, après consultation de la Commission nationale de la négociation collective et sauf avis contraire de sa part adopté à la majorité des membres de cette commission, élargir à cette branche la convention collective déjà étendue d’une autre branche présentant des conditions sociales et économiques analogues. Lorsque l’élargissement d’une convention a ainsi été prononcé, le ministre chargé du travail peut rendre obligatoires ses avenants ou annexes ultérieurs, eux-mêmes déjà étendus.
 
 <!-- p. 129 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 129 — Texte du Sénat ___ -->
 
 « Dans la situation mentionnée au premier alinéa et pour le même motif, le ministre chargé du travail peut, après avis de la Commission nationale de la négociation collective, notifier aux organisations professionnelles d’employeurs représentatives et aux organisations de salariés représentatives le constat de cette situation et les informer de son intention de fusionner le champ de la convention collective concernée avec celui d’une autre branche présentant des conditions économiques et sociales analogues dans l’hypothèse où cette situation subsisterait à l’expiration d’un délai qu’il fixe et qui ne saurait être inférieur à un an. Si tel est le cas à l’expiration de ce délai, le ministre peut prononcer la fusion des champs, après avis de la Commission nationale de la négociation collective et sauf opposition écrite et motivée de la majorité des membres de cette commission. Dans ce cas, il invite les partenaires sociaux de la branche concernée à négocier.
 
@@ -3010,7 +2886,6 @@ V. – L’article L. 2135-6 du code du travail, dans sa rédaction résultant d
 VI. – La première mesure de l’audience des organisations professionnelles d’employeurs au niveau des branches professionnelles et au niveau national et interprofessionnel, en application des articles L. 2152-1 à L. 2152-4 du même code, dans leur rédaction issue du I du présent article, est réalisée à compter de l’année 2017.
 
 <!-- p. 130 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 130 — Texte du Sénat ___ -->
 
 CHAPITRE II CHAPITRE II Représentativité syndicale Représentativité syndicale
 
@@ -3045,7 +2920,6 @@ IV. – L’article L. 2314-11 du même code est ainsi modifié :
 1° Au début du second alinéa, les mots : « Lorsque cet accord » sont remplacés par les mots : « Lorsqu’au moins une organisation syndicale a répondu à l’invitation à négocier de l’employeur et que l’accord mentionné au premier alinéa du présent article » ;
 
 <!-- p. 131 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 131 — Texte du Sénat ___ -->
 
 2° Il est ajouté un alinéa ainsi rédigé : « La saisine de l’autorité administrative mentionnée au deuxième alinéa suspend le processus électoral jusqu’à la décision administrative et entraîne la prorogation des mandats des élus en cours jusqu’à la proclamation des résultats du scrutin. »
 
@@ -3074,7 +2948,6 @@ VII. – L’article L. 2324-13 du même code est ainsi modifié :
 1° Au début de la première phrase du second alinéa, les mots : « Lorsque cet accord » sont remplacés par les mots : « Lorsqu’au moins une organisation syndicale a répondu à l’invitation à négocier de l’employeur et que l’accord mentionné au premier alinéa du présent article » ;
 
 <!-- p. 132 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 132 — Texte du Sénat ___ -->
 
 2° Il est ajouté un alinéa ainsi rédigé : « La saisine de l’autorité administrative mentionnée au deuxième alinéa suspend le processus électoral jusqu’à la décision administrative et entraîne la prorogation des mandats des élus en cours jusqu’à la proclamation des résultats du scrutin. »
 
@@ -3097,7 +2970,6 @@ XI. – 1. À l’article L. 2324-7 du même code, après le mot : « intéress�
 \2. La première phrase du premier alinéa de l’article L. 2324-2 du même code est complétée par les mots : « , conclu selon les conditions de l’article L. 2324-4-1 ».
 
 <!-- p. 133 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 133 — Texte du Sénat ___ -->
 
 XII. – Après le premier alinéa de l’article L. 2314-1 du même code, il est inséré un alinéa ainsi rédigé :
 
@@ -3126,7 +2998,6 @@ XIX. – L’article L. 2143-3 du même code est ainsi modifié :
 3° Il est ajouté un alinéa ainsi rédigé : « Elle peut intervenir au sein de l’établissement regroupant des salariés placés sous la direction d’un représentant de l’employeur et constituant une communauté de travail ayant des intérêts propres, susceptibles de générer des revendications communes et spécifiques. »
 
 <!-- p. 134 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 134 — Texte du Sénat ___ -->
 
 XX. – Après le mot : « syndicale », la fin de la première phrase de l’article L. 2324-2 du même code est ainsi rédigée : « représentative dans l’entreprise ou l’établissement peut désigner un représentant syndical au comité. »
 
@@ -3151,7 +3022,6 @@ I. – Le chapitre V du titre III du livre Ier de la deuxième partie du code du
 « 1° Une contribution des employeurs mentionnés à l’article L. 2111-1 du présent code, assise sur les rémunérations versées aux salariés mentionnés au même article et comprises dans l’assiette des cotisations de sécurité sociale définie à l’article L. 242-1 du code de la sécurité sociale et à l’article L. 741-10 du code rural et de la pêche maritime, dont le taux est fixé par un accord conclu entre les organisations représentatives des salariés et des employeurs au niveau national et interprofessionnel et agréé par le ministre chargé du travail ou, à défaut d’un tel accord ou de son agrément, par décret. Ce taux ne peut être ni supérieur à 0,02 %, ni inférieur à 0,014 % ;
 
 <!-- p. 135 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 135 — Texte du Sénat ___ -->
 
 « 2° Le cas échéant, une participation volontaire d’organismes à vocation nationale dont le champ d’intervention dépasse le cadre d’une ou de plusieurs branches professionnelles, gérés majoritairement par les organisations syndicales de salariés et les organisations professionnelles d’employeurs. La liste des organismes pouvant verser une participation au fonds est fixée par l’accord mentionné au 1° ou, à défaut d’accord ou de son agrément, par décret ;
 
@@ -3166,7 +3036,6 @@ I. – Le chapitre V du titre III du livre Ier de la deuxième partie du code du
 « 2° La participation des organisations syndicales de salariés et des organisations professionnelles d’employeurs à la conception, à la mise en œuvre et au suivi des politiques publiques relevant de la compétence de l’État, notamment par la négociation, la consultation et la concertation, au moyen de la subvention mentionnée au 3° dudit I ;
 
 <!-- p. 136 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 136 — Texte du Sénat ___ -->
 
 « 3° La formation économique, sociale et syndicale des salariés appelés à exercer des fonctions syndicales ou des adhérents à une organisation syndicale de salariés amenés à intervenir en faveur des salariés, définie aux articles L. 2145-1 et L. 2145-2, notamment l’indemnisation des salariés bénéficiant de congés de formation, l’animation des activités des salariés exerçant des fonctions syndicales ainsi que leur information au titre des politiques mentionnées aux 1° et 2° du présent article, au moyen de la contribution prévue au 1° du I de l’article L. 2135-10 et de la subvention prévue au 3° du même I ;
 
@@ -3185,7 +3054,6 @@ I. – Le chapitre V du titre III du livre Ier de la deuxième partie du code du
 « 1° À parité entre les organisations syndicales de salariés, d’une part, et les organisations professionnelles d’employeurs, d’autre part, au titre de la mission mentionnée au 1° de l’article L. 2135-11, au niveau national et au niveau de la branche. Les modalités de répartition des crédits entre organisations syndicales de salariés, d’une part, et entre organisations professionnelles d’employeurs, d’autre part, sont déterminées, par voie réglementaire, de façon uniforme pour les organisations syndicales de salariés et en fonction de l’audience ou du nombre des mandats paritaires exercés pour les organisations professionnelles d’employeurs ;
 
 <!-- p. 137 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 137 — Texte du Sénat ___ -->
 
 « 2° Sur une base forfaitaire identique, fixée par décret, pour chacune des organisations syndicales de salariés et des organisations professionnelles d’employeurs représentatives au niveau national et interprofessionnel, et sur une base forfaitaire identique d’un montant inférieur, fixée par décret, pour chacune des organisations syndicales de salariés dont la vocation statutaire revêt un caractère national et interprofessionnel et qui ont recueilli plus de 3 % des suffrages exprimés lors des élections prévues au 3° de l’article L. 2122-9 et pour chacune des organisations professionnelles d’employeurs représentatives au niveau national et multi-professionnel mentionnées à l’article L. 2152-1-1, au titre de la mission mentionnée au 2° de l’article L. 2135-11 ;
 
@@ -3198,7 +3066,6 @@ I. – Le chapitre V du titre III du livre Ier de la deuxième partie du code du
 « La présidence de l’association est assurée alternativement par un représentant des organisations syndicales de salariés et un représentant des organisations professionnelles d’employeurs représentatives au niveau national et interprofessionnel.
 
 <!-- p. 138 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 138 — Texte du Sénat ___ -->
 
 « Les organisations syndicales de salariés, dont la vocation statutaire revêt un caractère national et interprofessionnel et qui ont recueilli plus de 3 % des suffrages exprimés lors des élections prévues au 3° de l’article L. 2122-9, et les organisations professionnelles d’employeurs représentatives au niveau national et multi-professionnel sont destinataires des projets de délibération et de décision du conseil d’administration relatifs à la répartition des crédits mentionnée à l’article L. 2135-13 et elles peuvent faire connaître leurs observations. « L’association adopte un règlement intérieur, agréé par le ministre chargé du travail.
 
@@ -3221,7 +3088,6 @@ I. – Le chapitre V du titre III du livre Ier de la deuxième partie du code du
 « Lorsque … … motivée, à sa mise en œuvre.
 
 <!-- p. 139 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 139 — Texte du Sénat ___ -->
 
 des dépenses engagées sont insuffisantes, le fonds peut, après mise en demeure de l’organisation concernée de se conformer à ses obligations, non suivie d’effet dans le délai que la mise en demeure impartit et qui ne peut être inférieur à quinze jours, suspendre l’attribution du financement à l’organisation en cause ou en réduire le montant.
 
@@ -3244,7 +3110,6 @@ III. – L’article L. 2145-3 du même code est ainsi rédigé :
 IV. – L’article L. 3142-8 du même code est abrogé. V. – À la fin du second alinéa de l’article L. 3142-9 du même code, les mots : « deux jours » sont remplacés par les mots : « une demi-journée ».
 
 <!-- p. 140 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 140 — Texte du Sénat ___ -->
 
 VI. – Les III et IV entrent en vigueur à compter du 1er janvier 2015.
 
@@ -3267,7 +3132,6 @@ I. – Le chapitre V du titre II du livre III de la deuxième partie du code du 
 « Art. L. 2325-47. – Le comité d’entreprise fournit des informations sur les transactions significatives qu’il a effectuées. Ces informations sont fournies dans l’annexe à ses comptes, s’il s’agit d’un comité d’entreprise relevant de l’article L. 2325-45, ou dans le rapport mentionné à l’article L. 2325-50, s’il s’agit d’un comité d’entreprise relevant de l’article L. 2325-46.
 
 <!-- p. 141 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 141 — Texte du Sénat ___ -->
 
 « Art. L. 2325-48. – Lorsque l’ensemble constitué par le comité d’entreprise et les entités qu’il contrôle, au sens de l’article L. 233-16 du code de commerce, dépasse, pour au moins deux des trois critères mentionnés au II de l’article L. 2325-45 du présent code, des seuils fixés par décret, le comité d’entreprise établit des comptes consolidés, dans les conditions prévues à l’article L. 233-18 du code de commerce.
 
@@ -3290,7 +3154,6 @@ I. – Le chapitre V du titre II du livre III de la deuxième partie du code du 
 « Ce rapport est présenté aux membres élus du comité d’entreprise lors de la réunion en séance plénière mentionnée à l’article L. 2325-49.
 
 <!-- p. 142 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 142 — Texte du Sénat ___ -->
 
 « Art. L. 2325-50-1 (nouveau). – Le trésorier du comité d’entreprise ou, le cas échéant, le commissaire aux comptes présente un rapport sur les conventions passées, directement ou indirectement ou par personne interposée, entre le comité d’entreprise et l’un de ses membres.
 
@@ -3311,7 +3174,6 @@ I. – Le chapitre V du titre II du livre III de la deuxième partie du code du 
 « À défaut de réponse du secrétaire du comité d’entreprise dans un délai fixé par décret en Conseil d’État ou si cette réponse ne lui permet pas d’être assuré de la continuité de l’exploitation du comité d’entreprise, le commissaire aux comptes établit un rapport spécial et invite l’employeur, par un document écrit dont la copie est transmise au président du tribunal de grande instance compétent et aux membres du comité d’entreprise, à réunir le comité d’entreprise afin que ce dernier délibère sur les faits relevés. Le commissaire aux comptes est convoqué à cette réunion, qui se tient dans des conditions et délais fixés par décret en Conseil d’État.
 
 <!-- p. 143 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 143 — Texte du Sénat ___ -->
 
 « En l’absence de réunion du comité d’entreprise dans le délai prévu au deuxième alinéa du présent article, en l’absence de convocation du commissaire aux comptes ou si, à l’issue de la réunion du comité d’entreprise, le commissaire aux comptes constate que les décisions prises ne permettent pas d’assurer la continuité de l’exploitation, il informe de ses démarches le président du tribunal de grande instance et lui en communique les résultats. Le I de l’article L. 611-2 du code de commerce est applicable, dans les mêmes conditions, au comité d’entreprise. Pour l’application du présent article, le président du tribunal de grande instance est compétent et il exerce les mêmes pouvoirs que ceux qui sont attribués au président du tribunal de commerce.
 
@@ -3332,7 +3194,6 @@ II. – La section 6 du même chapitre V est complétée par une sous-section 6 
 « Sous-section 6 « Commission des marchés « Art. L. 2325-34-1. – Une commission des marchés est créée au sein du comité d’entreprise qui dépasse, pour au moins deux des trois critères mentionnés au II de l’article L. 2325-45, des seuils fixés par décret.
 
 <!-- p. 144 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 144 — Texte du Sénat ___ -->
 
 « Art. L. 2325-34-2. – Pour les marchés dont le montant est supérieur à un seuil fixé par décret, le comité d’entreprise détermine, sur proposition de la commission des marchés, les critères retenus pour le choix des fournisseurs et des prestataires du comité d’entreprise et la procédure des achats de fournitures, de services et de travaux.
 
@@ -3357,7 +3218,6 @@ b) Il est ajouté un article L. 2327-14-1 ainsi rédigé : « Art. L. 2327-14-1.
 2° L’article L. 2327-16 est complété par un alinéa ainsi rédigé :
 
 <!-- p. 145 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 145 — Texte du Sénat ___ -->
 
 « En cas de transfert au comité central d’entreprise de la gestion d’activités sociales et culturelles en application du présent article, ce transfert fait l’objet d’une convention entre les comités d’établissement et le comité central d’entreprise. Cette convention comporte des clauses conformes à des clauses types déterminées par décret. »
 
@@ -3370,7 +3230,6 @@ Article 19 bis (nouveau)
 À titre expérimental, un accord conclu entre l’employeur et les organisations syndicales de salariés peut prévoir le regroupement dans une négociation unique dite de « qualité de vie au travail » de tout ou partie des négociations obligatoires prévues aux articles L. 2242-5, L. 2242-8 à l’exception du 1°, L. 2242-11, L. 2242-13, L. 2242-21 et L. 4163-2 du code du travail, tel qu'il résulte de la loi n° 2014-40 du 20 janvier 2014 garantissant l'avenir et la justice du système des retraites. Cet accord est conclu pour une durée de trois ans. Pendant la durée de son application, l’obligation de négocier annuellement est suspendue pour les négociations qui font l’objet du regroupement prévu au premier alinéa. La validité de l’accord mentionné au premier alinéa est subordonnée à sa signature par une ou plusieurs organisations syndicales représentatives ayant recueilli au moins 50 % des suffrages exprimés au premier tour des dernières élections des titulaires au comité d’entreprise ou de la délégation unique du personnel ou, à défaut, des délégués du personnel, quel que soit le nombre de votants. Lorsqu’aucun accord n’a été conclu dans l’entreprise au titre du présent article, la négociation sur les modalités d’exercice du droit d’expression prévue à l’article L. 2281-5 du code du travail porte également sur la qualité de vie au travail. Le présent article est applicable jusqu’au 31 décembre 2015 et, pour les accords conclus avant cette date, jusqu’à expiration de leur durée de validité.
 
 <!-- p. 146 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 146 — Texte du Sénat ___ -->
 
 TITRE III TITRE III INSPECTION ET CONTRÔLE INSPECTION ET CONTRÔLE
 
@@ -3397,7 +3256,6 @@ I. – Le livre VII de la quatrième partie du code du travail est ainsi modifi�
 « 2° Le défaut ou l’insuffisance de mesures et de moyens de prévention prévus au chapitre II du titre Ier du livre IV de la quatrième partie en ce qui concerne les agents chimiques cancérogènes, mutagènes ou toxiques pour la reproduction. » ;
 
 <!-- p. 147 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 147 — Texte du Sénat ___ -->
 
 b) Le dernier alinéa est supprimé ; 2° L’article L. 4722-1 est ainsi modifié : aa) (nouveau) Le début du premier alinéa est ainsi rédigé : « L’agent de contrôle de l’inspection du travail mentionné à l’article L. 8112-1 peut… (le reste sans changement). » ;
 
@@ -3414,7 +3272,6 @@ b) Après les mots : « liés aux », la fin du 3° est ainsi rédigée : « tra
 c) Après le 3°, sont insérés des 4° à 6° ainsi rédigés : « 4° Soit de l’utilisation d’équipements de travail dépourvus de protecteurs, de dispositifs de protection ou de composants de sécurité appropriés ou sur lesquels ces protecteurs, dispositifs de protection ou composants de sécurité sont inopérants ;
 
 <!-- p. 148 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 148 — Texte du Sénat ___ -->
 
 « 5° Soit du risque résultant de travaux ou d’une activité dans l’environnement des lignes électriques aériennes ou souterraines ;
 
@@ -3437,7 +3294,6 @@ c) Le dernier alinéa est supprimé ; 9° À la fin de l’article L. 4731-4, le
 12° L’article L. 4741-3 est ainsi rédigé : « Art. L. 4741-3. – Le fait pour l’employeur de ne pas s’être conformé aux mesures prises par le directeur régional des entreprises, de la concurrence, de la consommation, du travail et de l’emploi en application de l’article L. 4721-1 est puni d’une amende de 3 750 €. » ;
 
 <!-- p. 149 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 149 — Texte du Sénat ___ -->
 
 12° bis (nouveau) Au premier alinéa de l’article L. 4741-9, après la référence : « L. 4411-6 », est insérée la référence : « , L. 4416-1 » ;
 
@@ -3458,7 +3314,6 @@ c) Le dernier alinéa est supprimé ; 9° À la fin de l’article L. 4731-4, le
 « Art. L. 4751-3 (nouveau). – L’autorité administrative informe le comité d’hygiène, de sécurité et des conditions de travail ou, à défaut, les délégués du personnel, des décisions qu’elle prononce à l’encontre de l’employeur sur le fondement du présent titre. »
 
 <!-- p. 150 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 150 — Texte du Sénat ___ -->
 
 II. – Le livre Ier de la huitième partie du même code est ainsi modifié :
 
@@ -3485,7 +3340,6 @@ b) Sont ajoutés deux alinéas ainsi rédigés : « Ils sont libres d’organise
 « Ils sont associés à la définition des orientations collectives et des priorités d’intérêt général pour le système d’inspection du travail arrêtées, chaque année, par le ministre chargé du travail après concertation avec les organisations syndicales de salariés et les organisations professionnelles d’employeurs représentatives. » ;
 
 <!-- p. 151 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 151 — Texte du Sénat ___ -->
 
 5° Au premier alinéa des articles L. 8112-2 et L. 8112-3, dans leur rédaction résultant du 4° du présent I, les mots : « inspecteurs du travail » sont remplacés par les mots : « agents de contrôle de l’inspection du travail mentionnés à l’article L. 8112-1 » ;
 
@@ -3506,7 +3360,6 @@ b) Sont ajoutés deux alinéas ainsi rédigés : « Ils sont libres d’organise
 7° bis L’article L. 8113-5 est abrogé ; 8° L’intitulé de la section 4 du chapitre III du titre Ier est ainsi rédigé : « Recherche et constatation des infractions ou des manquements » ;
 
 <!-- p. 152 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 152 — Texte du Sénat ___ -->
 
 9° L’article L. 8113-7 est ainsi modifié : a) Au premier alinéa, les mots : « inspecteurs du travail, les contrôleurs du travail » sont remplacés par les mots : « agents de contrôle de l’inspection du travail » ;
 
@@ -3525,7 +3378,6 @@ c) Est ajoutée une section 2 ainsi rédigée : « Section 2 « Transaction pén
 « 4° Quatrième partie, à l’exception des dispositions mentionnées au 5° de l’article L. 8115-1 ;
 
 <!-- p. 153 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 153 — Texte du Sénat ___ -->
 
 « 5° Titre II du livre II de la sixième partie ; « 6° Septième partie. « Art. L. 8114-5. – La proposition de transaction est déterminée en fonction des circonstances et de la gravité de l’infraction, de la personnalité de son auteur ainsi que de ses ressources et de ses charges.
 
@@ -3550,7 +3402,6 @@ c) Est ajoutée une section 2 ainsi rédigée : « Section 2 « Transaction pén
 « 1° Aux dispositions relatives aux durées maximales du travail fixées aux articles L. 3121-34 à L. 3121-36 et aux mesures réglementaires prises pour leur application ;
 
 <!-- p. 154 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 154 — Texte du Sénat ___ -->
 
 « 2° Aux dispositions relatives aux repos fixées aux articles L. 3131-1, L. 3131-2, L. 3132-2 et aux mesures réglementaires prises pour leur application ;
 
@@ -3573,7 +3424,6 @@ c) Est ajoutée une section 2 ainsi rédigée : « Section 2 « Transaction pén
 « Passé ce délai, l’autorité administrative peut, par décision motivée, prononcer l’amende et émettre le titre de perception correspondant. Elle informe de cette décision le comité d’hygiène, de sécurité et des conditions de travail, lorsque le manquement a trait à des questions d’hygiène ou de sécurité, le comité d’entreprise, dans les autres cas, et, à défaut, les délégués du personnel.
 
 <!-- p. 155 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 155 — Texte du Sénat ___ -->
 
 « Le délai de prescription de l’action de l’autorité administrative pour la sanction du manquement par une amende administrative est de deux années révolues à compter du jour où le manquement a été commis.
 
@@ -3604,7 +3454,6 @@ II bis (nouveau). – Au deuxième alinéa de l’article L. 511-1 du code minie
 II ter (nouveau). – Au deuxième alinéa des articles L. 616-1 et L. 623-1, au 7° de l’article L. 642-1, au 10° des articles L. 645-1 et L. 647-1 et au 11° de l’article L. 646-1 du code de la sécurité intérieure, les références : « L. 8113-4 et L. 8113-5 » sont remplacées par la référence : « et L. 8113-4 ».
 
 <!-- p. 156 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 156 — Texte du Sénat ___ -->
 
 III. – Le 1° de l’article 524 du code de procédure pénale est abrogé.
 
@@ -3631,7 +3480,6 @@ V. – Dans les mêmes conditions, le Gouvernement est habilité à modifier par
 Le projet de loi de ratification de l’ordonnance est déposé devant le Parlement au plus tard le dernier jour du troisième mois suivant celui de sa publication.
 
 <!-- p. 157 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 157 — Texte du Sénat ___ -->
 
 VI. – Le I et les 7° à 10°, 13° et 14° du II entrent en vigueur à compter du 1er janvier 2015.
 
@@ -3654,7 +3502,6 @@ b) Il est ajouté un 4° ainsi rédigé : « 4° Les entreprises et les établis
 4° À l’article L. 6252-8, les mots : « et dans les organismes gestionnaires de centres de formation d’apprentis mentionnés respectivement aux 2° et 3° de l’article L. 6252-4 » sont remplacés par les mots : « , dans les organismes gestionnaires de centres de formation d’apprentis ainsi que dans les entreprises et les établissements mentionnés, respectivement, aux 2°, 3° et 4° de l’article L. 6252-4 » ;
 
 <!-- p. 158 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 158 — Texte du Sénat ___ -->
 
 5° L’article L. 6252-9 est complété par un alinéa ainsi rédigé :
 
@@ -3675,7 +3522,6 @@ II. – Le titre VI du livre III de la sixième partie du même code est ainsi m
 3° L’article L. 6362-3 est ainsi rédigé : « Art. L. 6362-3. – En cas de contrôle d’un organisme de formation, d’un organisme qui intervient dans les actions destinées à la validation des acquis de l’expérience ou d’un organisme chargé de réaliser les bilans de compétences, lorsqu’il est constaté que des actions financées par des fonds de la formation professionnelle continue ont poursuivi d’autres buts que la réalisation d’actions relevant du champ d’application défini à l’article L. 6313-1, ces actions sont réputées inexécutées et donnent lieu à remboursement des fonds auprès de l’organisme ou de la personne qui les a financées.
 
 <!-- p. 159 -->
-<!-- entete-page: Texte de l’Assemblée nationale ___ — 159 — Texte du Sénat ___ -->
 
 « À défaut de remboursement dans le délai fixé à l’intéressé pour faire valoir ses observations, l’organisme de formation est tenu de verser au Trésor public, par décision de l’autorité administrative, un montant équivalent aux sommes non remboursées. »
 

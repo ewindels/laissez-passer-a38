@@ -30,7 +30,6 @@ errata: []
 # 2021
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 # Mission agriculture, alimentation, forêt et affaires rurales]
 
@@ -43,7 +42,6 @@ errata: []
 ###### Graphique n° 1 : mission Agriculture, alimentation, forêt et affaires rurales - exécution 2021 (CP, en M€)
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 3 -->
 
 # Synthèse
 
@@ -58,7 +56,6 @@ Ainsi, en cours de gestion, principalement du fait d’ouvertures en lois de fin
 L’exécution du programme 149 s’est établie à 2,4 Md€ en CP, en hausse de 0,7 Md€ par rapport à l’exercice précédent, soit une augmentation de 40 %. Outre des reports significatifs de crédits, comme en 2020, la réserve de précaution du programme a été dégelée et, pour la deuxième fois depuis 2017, le programme a bénéficié d’un abondement complémentaire en lois de finances rectificatives à hauteur de 814 M€ principalement pour faire face à un épisode de gel. Cette évolution correspond à une augmentation de 30 % des mesures d’intervention portées par le programme qui ont atteint 1,3 Md€ et ont couvert à la fois une progression à 140 M€ en CP des mesures de soutien face à la crise de la Covid 19, étendues à de nouveaux secteurs, et l’indemnisation des agriculteurs face aux épisodes de gel. Les mesures d’urgence face à la crise sanitaire ont concerné la filière viti-vinicole pour la distillation (81 M€ dont 42 M€ en 2021), le stockage (45 M€ dont 39 M€ en 2021), les filières horticulture (23 M€), cidriculture (4 M€), pommes de terre (4 M€), brassiculture (2 M€) et volailles (3 M€) ainsi que les nouvelles annonces faites en 2021 pour les filières bovine (20 M€), gibiers (1,4 M€) et chevreaux (1,2 M€).
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 Plusieurs mesures du programme « Écologie » de la mission « Plan de relance » (1,5 Md€ en AE) ont renforcé les dispositifs de la mission AAFAR, notamment avec le renouvellement des agro-équipements (425 M€ en AE), les investissements forestiers (288 M€ en AE), le soutien à l’alimentation durable (150 M€ en AE) ou les mesures d’accélération de la transition agro-écologique (134 M€ en AE dont 10 M€ d’AE pour le fonds « Avenir Bio »)1. Le pacte « bio sécurité et bien-être animal » (66 M€ en AE et 13 M€ en CP) a fait l’objet d’un transfert vers le programme 149.
 
@@ -73,7 +70,6 @@ La forte augmentation des moyens en cours de gestion, de l’ordre de 1 Md€, a
 [^1]: 1 Crédits ouverts, y compris en lois de finances rectificatives.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 5 -->
 
 ###### Cette gestion budgétaire montre une anticipation insuffisante des risques agricoles, pouvant remettre en cause la soutenabilité de la mission budgétaire.
 
@@ -92,12 +88,10 @@ Un tel constat appelle une réflexion plus large portant à la fois sur la pére
 Les deux recommandations de l’année passée, portant, d’une part, sur l’apurement de la dette historique du MAA envers la CCMSA au titre de divers dispositifs sociaux (non mise en œuvre), et, d’autre part, sur l’évaluation des dépenses fiscales de la mission et le chiffrage de celles dont seul un ordre de grandeur est disponible (non mise en œuvre) sont reconduites sous la même forme.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Une troisième recommandation est ajoutée concernant la maquette de performance du programme 149 qui sera modifiée pour le PLF 2023 afin de prendre en compte la nouvelle PAC. Cette modification serait l’opportunité de remédier à l’insuffisante mesure de la performance de la gestion des aides agricoles.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 7 -->
 
 # Recommandations
 
@@ -108,7 +102,6 @@ Une troisième recommandation est ajoutée concernant la maquette de performance
 \3. Réintroduire un indicateur mesurant la performance de la gestion des aides agricoles inscrites au programme 149 (recommandation nouvelle), (MAA et MCP ; 2022).
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 9 -->
 
 # Sommaire
 
@@ -141,7 +134,6 @@ Une troisième recommandation est ajoutée concernant la maquette de performance
 <!-- /sommaire -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 <!-- sommaire -->
   - C - Des restes à payer d’un niveau conséquent — p. 38
@@ -168,7 +160,6 @@ Une troisième recommandation est ajoutée concernant la maquette de performance
 <!-- /sommaire -->
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 11 -->
 
 # Introduction
 
@@ -183,14 +174,12 @@ La mission comprend trois programmes :
 - Le programme 215 « conduite et pilotage des politiques de l’agriculture » (609 M€ exécutés en CP), programme support du ministère qui porte à ce titre les moyens humains ainsi que les dépenses de fonctionnement et d’investissement des services centraux et déconcentrés du ministère. L’institut national de formation des personnels du ministère de l'agriculture (INFOMA) lui est rattaché.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 La mission AAFAR relève du plafond d’emplois global du MAA, qu’elle partage avec les programmes 142 (enseignement supérieur et recherche agricoles) et 143 (enseignement technique agricole).
 
 L’exécution 2021 a été perturbée par les effets cumulés de la crise sanitaire de la COVID 19 et de crises spécifiquement agricoles, tant sanitaires que climatiques.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 13 -->
 
 # Chapitre I
 
@@ -213,7 +202,6 @@ Le budget de la mission ouvert en loi de finances pour 2021 a été stable (+1 %
 Les crédits ouverts pour chaque programme de la mission ont évolué comme suit :
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 <!-- tableau id=p014-t187 pages=14 -->
 - **Titre** : Tableau n° 1 : évolution des crédits par programme (en M€)
@@ -240,7 +228,6 @@ Les économies (67 M€) résultent de l’effet tendanciel notamment du fait du
 [^2]: 2 Les autres évolutions ont concerné les exonérations de charges sociales, le soutien à la filière forestière, la protection des animaux et la suppression de la taxe Expadon, finançant la plate-forme de gestion dématérialisée de la certification sanitaire et phytosanitaire, qui a fait l’objet d’un abondement à due concurrence de 2 M€ du programme 206.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 15 -->
 
 ###### Graphique n° 2 : passage de la LFI pour 2020 à la LFI pour 2021 (en M€)
 
@@ -257,7 +244,6 @@ Les budgets dédiés aux actions prévues dans le cadre du programme 149 ont ét
 La programmation initiale a été marquée par une baisse de 87 M€ en AE et de 11 M€ en CP du fait des deux mesures suivantes :
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 -les mesures agroenvironnementales et climatiques (MAEC) et de soutien à l’agriculture biologique (123 M€ en AE et 116 M€ en CP) sont concernées par une réduction de 108 M€ en AE et de 12 M€ en CP car elles ont été rétablies au niveau antérieur à 2020. La gestion 2020 avait été marquée par une forte revalorisation, découlant du renouvellement des contrats de la précédente génération. De plus, 2021 étant une année de transition avant la nouvelle PAC, les contrats n’y ont été prolongés que d’un an ; - les mesures de compétitivité et de modernisation des exploitations agricoles ont baissé de 11 M€ en AE et 23 M€ en CP pour atteindre 57 M€ en AE et 67 M€ en CP, du fait des abondements importants et exceptionnels sur la gestion précédente.
 
@@ -272,7 +258,6 @@ Comme pour les exercices précédents, compte tenu des incertitudes pesant sur l
 Insuffisamment doté sur les exercices précédents, le programme 206 a fait l’objet d’une revalorisation de 5,5 % en AE et de 5,3 % en CP soit de respectivement 31 M€ en AE et 30 M€ en CP en LFI 2021, au profit des charges de personnel et d’intervention.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 17 -->
 
 Cette revalorisation est portée pour l’essentiel par :
 
@@ -289,7 +274,6 @@ Les moyens communs, hors dépenses de personnel, ont bénéficié d’une hausse
 En revanche, les crédits des autres actions ont été globalement stables. Les moyens alloués à l’évaluation de l'impact des politiques publiques et informations économiques ont été similaires à 2020 du fait du report partiel du recensement agricole sur 2021.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 #### C - Un niveau d’emploi maîtrisé mais des crédits du titre 2 en progression d’environ 2,7 % (programmes 206 et 215)
 
@@ -312,7 +296,6 @@ Pour autant, les crédits du titre 2 de la mission ont augmenté de 2,7 % par ra
 [^3]: 3 4 806 ETPT pour le programme 206 et 6 686 ETPT pour le programme 215. 4 4 792 ETPT pour le programme 206 et 6 872 ETPT pour le programme 215.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 19 -->
 
 Le plafond d’emplois des opérateurs a été fixé à 13 720 ETPT, avec un schéma d’emploi de -190 ETPT, porté par l’ONF (-95 ETPT), l’IFCE (- 35 ETPT), FAM (-23 ETPT) et l’ASP (-20 ETPT).
 
@@ -327,7 +310,6 @@ Source : Cour des comptes
 Les autorisations d’engagement et les crédits de paiement sont passés de 3 Md€ à 4 Md€, principalement du fait d’ouvertures en lois de finances rectificatives (0,8 Md€) et de mouvements d’engagements infra-annuels. En 2021, les engagements ont atteint 3,6 Md€. Les évolutions sont similaires pour les crédits de paiement.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ###### Graphique n° 4 : comparaison des crédits initiaux et consommés (en Md€)
 
@@ -342,7 +324,6 @@ Comme en 2019 et en 2020, le MAA a opté pour un calcul de mise en réserve repo
 La réserve de précaution a été réduite pour tenir compte de la part des dépenses de personnel financée par les subventions pour charges de service public aux opérateurs et pour la dotation budgétaire relative aux missions d’intérêt général de l’office national des forêts (ONF). En revanche, du fait de la substitution du plan de relance au Grand plan d’investissement (GPI), les crédits de l’ancien GPI ne sont plus exonérés, ce qui entraîne une augmentation du gel (13 M€ en AE et 10 M€ en CP).
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 21 -->
 
 Comme chaque année, plusieurs dispositifs considérés comme sensibles ont été exonérés : sucre DOM, fonds avenir bio, ICHN, moyens accordés aux organisations syndicales et à l’action sociale, filière agroalimentaire, interventions, formation continue, gestion immobilière, etc.
 
@@ -359,7 +340,6 @@ La mission AAFAR a connu des mouvements de crédits en 2021 d’une ampleur sign
 L’exécution en 2021 est supérieure de 18 % à la programmation en AE comme en CP. Quatre mouvements budgétaires expliquent cette forte progression.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ###### Graphique n° 5 : de la LFI à l’exécution en 2021 (en CP, en M€)
 
@@ -374,7 +354,6 @@ Les reports de l’année 2020 sur l’année 2021 ont été multipliés par qua
 Les ouvertures de fonds de concours et d’attributions de produits se sont établies à 26 M€ en AE et en CP, réparties entre (i) le programme 215 (10 M€) pour l’'assistance technique des 5 En 2020, les reports étaient de 22 M€ en AE et de 29,5 M€ en CP. En 2019, ils étaient de 80 M€ en AE et de 81 M€ en CP.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 23 -->
 
 programmes financés par l’Union européenne, (ii) le programme 149 (5 M€) pour l'appui technique dans la mise en œuvre des fonds structurels de la pêche et (iii) le programme 206 (11 M€) au titre de la lutte contre les maladies des animaux et des organismes nuisibles aux végétaux.
 
@@ -391,7 +370,6 @@ Les crédits consommés (3,6 Md€) ont progressé de 24 % par rapport à 2020 t
 [^6]: 6 Transferts de 5 M€ en AE et en CP depuis le programme 149 vers le programme 162 (Premier Ministre) pour le financement du plan algues vertes et transfert de 3,2 M€ en AE et en CP depuis le programme 113 (MTE) vers le programme 149 pour le financement des actions de protection des troupeaux contre les attaques de loup.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ###### Graphique n° 6 : évolution des crédits de paiement et des engagements entre 2017 et 2021 (en Md€)
 
@@ -400,7 +378,6 @@ Source : Cour des comptes
 Les principales évolutions infra-annuelles ont concerné le programme 149, dont les crédits et les engagements ont été abondés d’environ 52 %, soit 957 M€.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 25 -->
 
 <!-- tableau id=p025-t207 pages=25 -->
 - **Titre** : Tableau n° 2 : de la LFI à l’exécution par programme en 2021 (en M€)
@@ -420,7 +397,6 @@ Le programme 149 regroupe les crédits relatifs à la structuration des filière
 L’exécution du programme 149 s’est établie à 2,4 Md€ en CP, en hausse de 0,7 Md€ par rapport à l’exercice précédent, soit une hausse de 40 %.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Outre des reports significatifs de crédits, comme en 2020, la réserve de précaution du programme a été dégelée (58 M€ en AE et 60 M€ en CP) et, pour la deuxième fois depuis 2017, le programme a bénéficié d’un abondement complémentaire en lois de finances rectificatives à hauteur de 814 M€ principalement pour faire face principalement aux épisodes de gel et à la crise de la Covid-19. Cinq évolutions sur l’exercice ont été relevées :
 
@@ -437,7 +413,6 @@ Le refus d’apurement communautaire (121 M€) a été financé par des ouvertu
 Le pacte « bio sécurité et bien-être animal » a été transféré de la mission programme 362 « Écologie » de la mission « Plan de relance » au programme 149, et a été consommé à hauteur de 66 M€ en AE et 13 M€ en CP. Plusieurs mesures du programme « Écologie » (1,5 Md€ en AE) renforcent les dispositifs du programme 149, notamment avec le renouvellement des agro-équipements (425 M€ en AE), les investissements forestiers (288 M€ en AE), le soutien à l’alimentation durable (150 M€ en AE) ou le plan de structuration des filières (134 M€ en AE dont 10 M€ d’AE pour le fonds « Avenir Bio »).
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 27 -->
 
 À la suite d’importantes ouvertures de crédits sur l’exercice (progression d’environ 50 % soit +957 M€ en AE et +949 M€ de CP par rapport à la loi de finances initiale) ont entraîné une sous-consommation de 14 % soit 384 M€ en AE et 377 M€ en CP. Les moyens mobilisés pour le déploiement rapide du plan de relance justifieraient, selon le MAA, une sous-consommation d’environ 12 M€ pour l’appui au renouvellement générationnel et à la modernisation des exploitations agricoles.
 
@@ -454,7 +429,6 @@ Les ressources supplémentaires ont été apportées pour lutter contre l’Infl
 Les fonds de concours de l’Union européenne se sont élevés à 18 M€ en AE et CP, dont les deux cinquièmes ont résulté de reports de 2020 sur 2021. Ce cofinancement a été effectué au titre des mesures de surveillance et de lutte contre les organismes nuisibles aux végétaux ou contre les maladies animales (Influenza aviaire) ainsi que contre les dangers sanitaires liés aux denrées alimentaires (salmonelles).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Cependant, les crédits disponibles augmentés en gestion n’ont pas été consommés en totalité. La sous-consommation a été de respectivement 8 % en AE et 7 % en CP, soit 26 M€ et 22 M€, principalement du fait des fonds de concours précités.
 
@@ -477,7 +451,6 @@ Les crédits du programme ont été annulés en lois de finances rectificatives 
 Hors titre 2, les crédits consommés ont été de 75 M€ en AE et 79 M€ en CP. La sous-consommation au regard des crédits disponibles a été de respectivement 19 % en AE et 12 % en CP, soit 18 M€ et 10 M€7.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 29 -->
 
 #### D - Une exécution des emplois et de la masse salariale impactées par les crises et le Brexit (programmes 206 et 215)
 
@@ -492,7 +465,6 @@ Les emplois du programme 206 au titre des moyens d’ajustement étaient plafonn
 [^7]: 7 Y compris les retraits d’engagements juridiques basculés (2 M€). 8 214 ETPT du programme 206 et 154 ETPT du programme 215 9 En trois étapes : 1er janvier et 1er juillet 10 69 ETPT sur le programme 206 et 63 ETPT sur le programme 215
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Pour faire face aux crises agricoles de 2021 (volet économique de la gestion de l’Influenza aviaire, épisode de gel du printemps, indemnisations des producteurs de betterave et des éleveurs de bovins), 110 ETPT supplémentaires ont été accordés au programme 215 en moyens d’ajustement.
 
@@ -503,7 +475,6 @@ Les dépenses d’intervention, de personnel et de soutien aux opérateurs sont 
 Les dépenses de fonctionnement hors subventions pour charges de service public et les dépenses d’investissement ont été minoritaires.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 31 -->
 
 ###### Graphique n° 7 : exécution des crédits par titre entre 2017 et 2021 (en M€)
 
@@ -520,7 +491,6 @@ Les principaux dispositifs sont les suivants.
 La compensation d’exonération des charges sociales, notamment pour les travailleurs occasionnels, s’est élevée à 126 M€ et a été prolongée jusqu’au 31 décembre 2022. Cependant, la compensation de l’exonération de cotisations sociales au profit des employeurs de la filière viticole, initialement évaluée à 80 M€, n’a été consommée qu’à hauteur de 4 M€. Elle ne devrait atteindre que 10 M€ à 15 M€. Les entreprises bénéficiaires auraient en effet préféré recourir au soutien spécifique mis en place à la suite des épisodes de gel, plus intéressant que cette exonération.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 L’exécution des crédits destinés aux mesures agroenvironnementales et climatiques (MAEC) ainsi qu’aux aides à l’agriculture biologique s’est établie à 106 M€ en CP, soit une progression de 23 M€. Les dispositifs ont en effet été sous-mobilisés en 2020. Le règlement de transition sur le FEADER avait permis à l’époque des souscriptions de contrats pour les MAEC pour un an au lieu de cinq ans. L’exécution reste inférieure de 10 M€ aux crédits disponibles.
 
@@ -539,7 +509,6 @@ L’exécution des crédits du titre 2 de la mission s’est établie à 850 M�
 [^11]: 11 4 842 ETPT sur le programme 206 et 6 788 ETPT sur le programme 215.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 33 -->
 
 Comparativement, la sous-exécution des dépenses du CAS pension a été plus importante que celle des dépenses hors CAS : 11,6 % contre 2,9 % pour le programme 206 et 7,5 % contre 1,4 % pour le programme 215. Ce phénomène s’explique par un nombre d’entrées d’agents titulaires moins important que prévu et des recrutements plus nombreux que prévus en personnels contractuels
 
@@ -560,7 +529,6 @@ Sur le programme 149, les subventions pour charges de service public versées au
 Les autres dépenses de fonctionnement de la mission (325 M€) sont portées pour l’essentiel (i) par le programme 206, au titre des mesures de surveillance et de gestion des maladies animales ou végétales ainsi que du contrôle dans le secteur alimentaire, et (ii) par le programme 215 pour les dépenses de fonctionnement courantes, le fonctionnement informatique et l’information économique.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 <!-- tableau id=p034-t257 pages=34 -->
 - **Titre** : Tableau n° 3 : dépenses de fonctionnement (en M€)
@@ -586,7 +554,6 @@ Si les dépenses d’investissement sont restées marginales (7 M€) à l’éc
 [^12]: 12 À l’exception de l’année 2019 marquée par une surconsommation des enveloppes d’investissement en AE et CP sur le programme 206 induite par la construction en urgence d’une clôture dans le Nord-Est de la France visant à empêcher l’entrée de sangliers porteurs de la peste porcine africaine depuis la Belgique.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 35 -->
 
 La programmation budgétaire apparaît donc perfectible. L’année 2021 a confirmé cette tendance13 malgré des relèvements significatifs des autorisations d’engagement en loi de finances initiale (+ 31% par an depuis 2019). En dépit d’une baisse de 7 % des crédits ouverts par rapport à 2020, les crédits ont été supérieurs de 15 % au niveau 2019.
 
@@ -605,7 +572,6 @@ Les montants des charges à payer et des restes à payer sont restés similaires
 [^13]: 13 En 2021, 10 M€ en AE et 7 M€ en CP exécutés, contre 31 M€ en AE et 23 M€ en CP programmés.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Pour autant, la pérennisation de la dette de l’État envers la caisse centrale de mutualité sociale agricole ainsi que le niveau historique des reports de crédits sur l’exercice 2022 contribuent à obérer les marges de manœuvre pour les prochaines années.
 
@@ -644,7 +610,6 @@ En 2021, alors que le coût des dispositifs s’est élevé à environ 500 M€,
 En conséquence, la dette de l’État qui s’établissait à 104 M€ au 31 décembre 2020 a régressé au cours de l’année 2021, mais se maintient à un niveau significatif de l’ordre de 100 M€, si on se réfère à l’estimation de la réduction de la dette de 5,8 M€ selon la direction du budget14. La Cour des comptes réitère donc sa recommandation invitant à solder cette dette.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 37 -->
 
 ##### Recommandation n° 1 (MAA et MCP ; 2022) : Solder l’apurement de la dette contractée par le MAA envers la CCMSA (recommandation réitérée).
 
@@ -659,7 +624,6 @@ Les reports massifs ont concerné le programme 149, pour 369 M€ en AE et 377 M
 [^14]: 14 La facturation de la CCMSA n’est à ce stade pas définitive.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ###### Graphique n° 9 : reports de crédits de l’exercice n sur l’exercice n+1 (en M€)
 
@@ -674,7 +638,6 @@ Pour s’assurer de la consommation des crédits en fin d’exercice, un suivi q
 Les restes à payer de la mission ont atteint 1,2 Md€ au 31 décembre 2021, soit 42 % des engagements réalisés sur l’exercice 2021, hors dépenses de personnel.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 39 -->
 
 Après une hausse en 2020 de 6 %, du fait du solde d’un montant significatif d’aides relevant de la crise Covid-19, le montant des restes à payer a baissé de 1,5 %, soit 18 M€. Le plan de relance sur le pacte biosécurité et bien-être animal (53 M€) a atténué cette réduction.
 
@@ -689,7 +652,6 @@ Les restes à payer de la mission ont ainsi connu depuis 2017 une contraction si
 Selon le rapport sur « l’impact environnemental du budget de l’État » annexé au projet de loi de finances, 30 % des crédits et des dépenses fiscales de la mission » agriculture, alimentation, forêts et affaires rurales » ont un impact favorable sur l’environnement, soit environ 1,5 Md€.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Les principaux dispositifs concernés ont porté sur les mesures agro-environnementales et climatiques et le soutien à l’agriculture biologique (0,4 Md€), sur la gestion durable de la forêt (0,3 Md€), sur une partie du contrôle sanitaire de l’alimentation (0,2 Md€), sur la protection des animaux et des végétaux (0,2 Md€), sur le développement rural (0,1 Md€) ainsi que sur certaines dépenses fiscales, dont celles sur l’exonération de taxe foncière en faveur des entreprises agricoles (0,2 Md€).
 
@@ -704,7 +666,6 @@ Alors que, par nature, les secteurs agricoles, forestiers et de la pêche intera
 [^15]: 15 La part de SAU en agriculture biologique a doublé depuis 2010 mais elle n’atteindrait que 10,5 % en 2021, loin encore des objectifs fixés à l’horizon 2022 (15 %) et 2027 (18 %). En matière d’utilisation de produits phytosanitaires, les objectifs définis dans les plans Ecophyto, dont la Cour des comptes a souligné les résultats décevants malgré les 400 M€ engagés, ne seront pas atteints. 16 2,3 Md€ sur 5,8 Md€ de crédits budgétaires, taxes affectées et dépenses fiscales.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 41 -->
 
 Pourtant, nombre d’activités soutenues par la mission produisent des externalités positives ou négatives sur l’environnement, comme souligné par la Cour des comptes17 et la Cour des comptes européenne18.
 
@@ -713,7 +674,6 @@ La méthode de cotation pourrait donc être davantage affinée et documentée po
 [^17]: 17 Accompagner la transition agroécologique, note sur les enjeux structurels, octobre 2021 ; La politique publique de lutte contre la prolifération des algues vertes en Bretagne, rapport thématique, juillet 2021 18 Le verdissement : complexité accrue du régime d’aide au revenu et encore aucun bénéfice pour l’environnement, 2017 ; Biodiversité des terres agricoles : la contribution de la PAC n’a pas permis d’enrayer le déclin, 2020
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 # Chapitre II
 
@@ -726,7 +686,6 @@ Les programmes 149 et 206 ont été soumis à des aléas pouvant entraîner de f
 En sus des aides relevant de la mission « plan d’urgence », et de certaines filières spécifiques, les mesures d’accompagnement des agriculteurs pour faire face à la crise sanitaire se sont élevées à 185 M€ en AE, sur les années 2020 et 2021. Ces crédits, imputés sur le programme 149, ont été gérés principalement par FranceAgriMer.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 43 -->
 
 <!-- tableau id=p043-t217 pages=43 -->
 - **Titre** : Tableau n° 4 : crise COVID - Aides apportées aux filières agricoles en 2020 et 2021 (en M€)
@@ -758,7 +717,6 @@ Outre les paiements en 2020, les aides ont été financées par trois vecteurs p
 -des reports de crédits pour le stockage et la distillation de la filière viti-vinicole (75 M€) et les autres filières dont principalement l’horticulture, la brassiculture, la production de pommes de terre et la volaille (24 M€) ; - une mobilisation de la trésorerie de FranceAgriMer (20 M€) ;
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 -un abondement en loi de finances rectificative du 19 juillet 2021 pour le soutien à l’élevage bovin (19 M€ en AE et 17 M€ en CP) ; - un transfert de 1,4 M€ depuis le programme 357 « fonds de solidarité pour les entreprises à la suite de la crise sanitaire » pour le soutien au secteur gibier et par des redéploiements de crédits (1,1 M€).
 
@@ -787,7 +745,6 @@ Il y consacre depuis 2014 à la fois des moyens d’investissements importants p
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 45 -->
 
 Entre 2014 et 2019, les moyens ainsi déployés par le MAA ont permis de réduire significativement le montant des refus d’apurement communautaire. Depuis 2020, ceux-ci ont été fortement réduits (73 ETPT pour une moyenne de 377 ETPT entre 2014 et 2019), grâce notamment à la mise en place du registre parcellaire graphique. Dans la perspective de la future PAC de 2021 à 2027 qui rentrera pleinement en vigueur à compter de 2023, l’ASP a poursuivi le développement de moyens informatiques adaptés.
 
@@ -800,7 +757,6 @@ Source : Cour des comptes
 Trois décisions ad hoc ont été publiées par l’Union européenne et notifiées à la France en 2020, pour 13 M€, et en 2021 pour 108 M€. Elles concernent en partie les aides de la politique agricole commune entre 2016 et 2018 dont les aides à la surface, les mesures de soutien couplées aux légumineuses fourragères de la campagne et les droits à paiement de base.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 ## III - Une anticipation insuffisante des risques agricoles
 
@@ -821,7 +777,6 @@ Face aux dégâts provoqués par les épisodes de gel en avril 2021, les mesures
 [^19]: 19 Définies par l’article L. 361-2 du code rural et de la pêche maritime
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 47 -->
 
 <!-- tableau id=p047-t208 pages=47 -->
 - **Titre** : Tableau n° 6 : mesures prévisionnelles face au gel d’avril 2021, sur les exercices 2021 et 2022
@@ -846,7 +801,6 @@ Source : Cour des comptes d’après MAA
 [^20]: 20 Hors rétablissement de crédits de 25 M€ du fait d’un trop perçu au titre des avances à la filière fruits à noyaux.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Portée par le programme 149, cette dépense est destinée pour 70 M€ aux calamités agricoles « classiques », pour 410 M€ aux calamités exceptionnelles relevant des épisodes de gel et pour 5 M€ à la filière fruits à noyaux.
 
@@ -867,7 +821,6 @@ Conditionnant les exportations d’animaux vivants, de produits carnés et de pr
 [^21]: 21 Montant non définitif.
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 49 -->
 
 L’année 2021 a également été marquée par un développement important de foyers de salmonelle en élevages avicoles (458 foyers détectés), mobilisant 10 M€.
 
@@ -876,7 +829,6 @@ Dans le domaine végétal, quelques foyers de capricorne asiatique sont demeuré
 Deux autres risques sanitaires ont été identifiés, sans pour autant avoir entraîné des besoins budgétaires sur l’exercice 2021. Bien que le territoire national ne soit pas concerné par la peste porcine africaine, la menace reste élevée selon le MAA, compte tenu de sa circulation active dans les pays voisins, notamment en Italie. Par ailleurs, de nombreuses mesures de précaution ont été mises en œuvre pour circonscrire le foyer de Xyllela fastidiosa découvert dans l’Aude en 2020.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 # Chapitre III
 
@@ -895,7 +847,6 @@ Source : Cour des comptes
 32 dépenses fiscales ayant une incidence en 2021 sont rattachées à la mission AAFAR, exclusivement sur le programme 149, pour un montant total de 2,4 Md€. Cela représente une diminution de 31 % par rapport à l’exercice 2020 (3,5 Md€), expliquée par le transfert de la dépense fiscale sur le gazole non routier non-agricole22 (1,13 Md€) vers le programme 174, Énergie, climat et après-mines. À périmètre constant, les dépenses fiscales ont en revanche légèrement augmenté, de 2 %.
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 51 -->
 
 Les seules dépenses relevant d’impositions d’État représentent 2,1 Md€ (88 %), les 12 % restants relevant d’impositions locales. La part des impositions d’État a diminué également en raison du transfert précité.
 
@@ -912,7 +863,6 @@ Ces dispositifs ont été introduits sans étude d’impact préalable, alors m�
 [^22]: 22 Dépense fiscale n°800201 23 Taxe intérieure de consommation sur les produits énergétiques 24 Dépense fiscale n° 800405 pour le gazole non routier, le fioul lourd, le gaz naturel et le gaz de pétrole liquéfié utilisés par les exploitants agricoles 25 Chiffrage 2021 dans PLF pour 2022. 26 Dépense n°170106 27 Six relevant d’impositions d’Etat et deux relevant d’impositions locales.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 Si la précision du chiffrage de la dépense fiscale relative à la déduction de précaution a été améliorée, passant de « ordre de grandeur » à « bonne », le chiffrage de six dépenses fiscales demeure néanmoins imprécis. Parmi celles-ci, trois ont des montants estimés significatifs : TVA réduite pour les livraisons de bois de chauffage et produits bois assimilés (ordre de grandeur de 135 M€ en 2021)30, TVA réduite pour divers produits agricoles (ordre de grandeur de 27 M€ en 2021), exonération partielle de droits de mutation des bois et forêts, (ordre de grandeur de 50 M€ en 2021).
 
@@ -925,7 +875,6 @@ Ces constats amènent la Cour à réitérer la recommandation émise dans le cad
 [^28]: 28 Accompagner la transition agroécologique, note sur les enjeux structurels, octobre 2021 ; La politique publique de lutte contre la prolifération des algues vertes en Bretagne, rapport thématique, juillet 2021 29 Compte rendu de conférence fiscale – Ministère de l’Agriculture et de l’alimentation 30 Dépenses fiscales n°730232, 730212 et 520109
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 53 -->
 
 ## II - Les opérateurs et les taxes affectées
 
@@ -944,7 +893,6 @@ Le montant des subventions pour charges de service public des opérateurs releva
 -la SCSP attribuée à l’ASP (programme 149) a diminué de 1,2 M€ (-1,1 %) et sa dotation en fonds propres de 1,8 M€ (-7 %) par rapport à 2020. Ce retrait s’explique par l’arrêt du financement du système d’information Synergie Etat-régions pour la gestion interfonds européens ; - en application de la trajectoire pluriannuelle définie pour l’établissement et de la mise en œuvre du schéma d’emploi, la
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 SCSP attribuée à FAM a été réduite de 1,7 M€ (-1,8 %) et sa dotation en fonds propres de 0,5 M€ (-7 %) ; - à l’inverse, la SCSP attribuée à l’ANSES a légèrement augmenté de 0,1 M€ (+0,2 %), en compensation de la rebudgétisation de la taxe relative à la notification des produits du tabac, et l’opérateur a bénéficié d’une dotation en fonds propres de 0,1 M€ pour la modernisation des équipements de la station de quarantaine de Clermont-Ferrand ; - enfin, la SCSP versée à l’ONF a progressé de 9 M€ (5,3 %) pour s’établir à 182 M€, en conformité avec le nouveau Contrat d’Objectifs et de Performance (COP) signé avec l’État en juillet 2021. La hausse de la contribution financière globale, versement compensateur, missions d’intérêt général et contribution d’équilibre, explique le décalage entre exécution et LFI pour l’ensemble des SCSP de la mission.
 
@@ -969,7 +917,6 @@ Les taxes affectées à l’ANSES se sont maintenues au niveau de 2020, en retra
 [^31]: 31 Baisse du nombre de matières actives autorisées, hausse des restrictions d’usage et barème fiscal incitatif en vigueur pour l’examen des dossiers d’AMM de produits de biocontrôle.
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 55 -->
 
 Au niveau de la mission, ces diminutions par rapport à 2019 ont été plus que compensées par des recettes dynamiques de la taxe sur la cession à titre onéreux des terrains nus rendus constructibles au profit de l’ASP : 23 M€ en 2020 et 2021, en progression de 8 M€ par rapport à 2019.
 
@@ -984,7 +931,6 @@ Les dépenses de personnel des opérateurs s’élèvent en exécution à 894 M�
 Le poids relatif des soutiens apportées par la mission AAFAR aux budgets des différents opérateurs demeure très variable compte tenu de la diversité de leurs statuts, des missions qu’ils mettent en œuvre et in fine de l’importance de leurs ressources propres.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 ###### Graphique n° 14 : part des crédits issus de la mission AAFAR dans les budgets 202132 de ses principaux opérateurs
 
@@ -1029,7 +975,6 @@ Le nouveau COP entre l’État et l’ONF pour la période 2021-2025 a été app
 [^32]: 32 Le budget de l’ONF pris en compte par le graphique est le budget rectificatif de mars 2021 qui prend en compte l’évolution significative de la SCSP découlant du nouveau COP. 33 Évaluation du contrat d'objectifs et de performance (COP) 2016-2020 de l'ONF, propositions de pistes d’évolution juillet 2019, rapport commun de l’IGA, CGEDD, CGAER et IGF
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 57 -->
 
 ## III - Les fonds sans personnalité juridique
 
@@ -1048,7 +993,6 @@ Ces dépenses ne sont plus exemptées de mise en réserve depuis 2021.
 L’exécution 2021 des actions contributives au GPI s’établit à 205 M€ en AE et 179 M€ en CP (cf. annexe 4), en léger retrait de la prévision (216 M€ en AE). Le dispositif fonds aval a été supprimé en 2021.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 Plusieurs mesures du plan de relance présenté en septembre 2020 prolongent ou renforcent les dispositifs du GPI. La mesure du plan de relance relative à la structuration des filières pour accélérer  la transition agro-écologique  poursuit et renforce le dispositif « appels à projet filières » du GPI. L’objectif du dispositif du GPI, repris par le plan de relance, est d’accompagner des projets impliquant des acteurs complémentaires d’une même filière agroalimentaire (production, transformation, commercialisation, distribution, logistique). En 2019, dernière année d’application du dispositif du GPI, la réalisation était de 4 M€ en AE et CP. Ces moyens ont été portés à 45 M€ en prévisionnel pour 2021, et ont été exécutés à hauteur de 35 M€ en AE et 8 M€ en CP. Outre le montant, la principale différence entre les deux dispositifs est que la mesure du plan de relance permet de financer également des investissements matériels.
 
@@ -1057,7 +1001,6 @@ Le Fonds Avenir Bio, dispositif du GPI (exécution 2021 de 8 M€ en AE et 2,5 M
 Enfin, le plan de compétitivité et d'adaptation des exploitations agricoles (PCAE) inclus dans le GPI (28 M€ en AE et 50 M€ en CP en 2021) est renforcé, sur les volets bien-être animal et biosécurité par le plan de relance (87 M€ sur 2021 et 2022, engagement de 52 M€ en 2021). Les crédits du « Pacte biosécurité – bien-être animal » (BBEA) sont transférés du programme 362 au programme 149 et gérés selon les mêmes modalités que les crédits destinés au PCAE.
 
 <!-- p. 59 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 59 -->
 
 ## V - L’évolution de la dépense totale sur moyenne période
 
@@ -1086,7 +1029,6 @@ La maquette de performance du programme 149 n’évolue pas en 2021. Elle compor
 Aucun des trois programmes ne comporte d’indicateur de genre, contrairement aux programmes 142, enseignement supérieur et recherche agricoles, et 143, enseignement technique agricole. Au sein du programme 149, la possibilité d’introduire un indicateur de genre sur la politique d’installation a été envisagée dans le cadre de 34 Graphique élaboré à partir de données provisoires l’expérimentation du budget sensible au genre à laquelle le MAA participe, mais non mise en œuvre pour des raisons techniques.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 Les taux de couverture des programmes 149, 206 et 215 par des indicateurs de performance n’évoluent pas significativement.
 
@@ -1103,7 +1045,6 @@ L’essentiel des indicateurs du programme 149 couvrant les activités agricoles
 [^35]: 35 DF n°210316 Crédit d'impôt en faveur des entreprises agricoles utilisant le mode de production biologique et DF n°730212 Taux de 10 % applicable aux éléments constitutifs des aliments pour le bétail, aux engrais, aux amendements calcaires et produits phytopharmaceutiques utilisables en agriculture biologique et aux matières fertilisantes ou supports de culture d'origine organique agricole.
 
 <!-- p. 61 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 61 -->
 
 Enfin, l’autre conséquence du retrait de l’indicateur 3.1 est que la performance de l’activité des organismes payeurs (ASP, FranceAgriMer, ODEADOM, ODARC) n’est plus couverte par le PAP, contrairement à celle de l’ANSES et, dans une moindre mesure, de l’ONF.
 
@@ -1120,7 +1061,6 @@ Enfin, le sous indicateur « Part des surfaces des forêts de collectivité amé
 L’indicateur relatif au nombre de doses unités de pesticides vendues (NODU) s’est établi en 2021 à 96,9 millions36, en décalage par rapport à la cible de 78 millions fixée en 2019. L’indicateur est en hausse de 23 % par rapport à l’année 2020 (78,6 millions), après une diminution du nombre de dose de 38% entre 2019 et 2020. Cette tendance erratique de l’indicateur s’explique par un phénomène de stockage avant la hausse de la redevance pour pollutions au 1er janvier 2019 (hausse des ventes), et de déstockage en 2020 (baisse des ventes). 36 Pour mémoire, l’indicateur chiffré en année n correspond aux ventes de l’année n-1.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 En 2021, l’indicateur a retrouvé des niveaux légèrement inférieurs à ceux des années précédant le phénomène (101,5 millions en 2018 et 108 millions en 2019). Ce niveau de l’indicateur, encore provisoire, est en hausse de 1,9 million par rapport à la précédente prévision (PAP 2021) en raison d’un changement de méthode de calcul. La nouvelle méthode s’appuie sur une corrélation entre le nombre de doses unités et les quantités de substances actives, données pour lesquelles des chiffres de vente étaient disponibles au moment de l’établissement du PAP 2022, abandonnant la prise en compte de la cible dans le calcul, ce qui crédibilise l’estimation.
 
@@ -1133,12 +1073,10 @@ Enfin, le taux de couverture des projets alimentaires territoriaux (PAT) a de no
 [^37]: 37 Notamment, impossibilité de substituer les travaux mécaniques au glyphosate dans les terrains en forte pente ou caillouteux ; indisponibilité à court terme des machines agricoles permettant le désherbage sous le rang en arboriculture et viticulture. 38 Niveau fixé à 4,7 % pour 2023.
 
 <!-- p. 63 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 63 -->
 
 [^39]: 39 Déconcentration aux DRAAF/DAAF et création de deux niveaux de reconnaissance : niveau 1 pour labelliser les PAT en émergence, et niveau 2 pour les PAT arrivés à un stade plus avancé
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 ### Annexe n° 1 : : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -1161,7 +1099,6 @@ Enfin, le taux de couverture des projets alimentaires territoriaux (PAT) a de no
 -L'évolution de la répartition des aides directes du fonds européen agricole de garantie (FEAGA) et leurs effets (2008-2015), référé, janvier 2019, disponible sur ccomptes.fr
 
 <!-- p. 65 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 65 -->
 
 -La chaîne de paiement des aides agricoles (2014-2017) : Une gestion défaillante, une réforme à mener, communication à la commission des finances du Sénat, juin 2018, disponible sur ccomptes.fr
 
@@ -1181,7 +1118,6 @@ Enfin, le taux de couverture des projets alimentaires territoriaux (PAT) a de no
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 67 -->
 
 <!-- tableau id=p067-t228 pages=67 -->
 - **Titre** : Annexe n° 3 :  : taxes affectées relevant des politiques publiques financées par la mission – 2020 et 2021 (en M€)
@@ -1202,7 +1138,6 @@ Enfin, le taux de couverture des projets alimentaires territoriaux (PAT) a de no
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 ### Annexe n° 4 : : actions financées entre 2018 et
 
@@ -1231,7 +1166,6 @@ Enfin, le taux de couverture des projets alimentaires territoriaux (PAT) a de no
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 69 -->
 
 <!-- tableau id=p069-t221 pages=69 -->
 - **Titre** : Annexe n° 5 : Plan de relance portant sur la politique agricole (en LFI)

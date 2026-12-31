@@ -105,7 +105,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Participations financières de l'État
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Équilibre du compte et recettes
 
@@ -141,7 +140,6 @@ La loi de finances initiale pour 2025 présentait un montant de crédits ouverts
 En effet, l’APE se voit régulièrement confier l’expertise d’éventuelles nouvelles opérations qu’elle doit par sécurité intégrer dans la prévision de dépenses du CAS PFE et anticiper le financement de ces opérations si celles-ci venaient à être confirmées : l’APE doit ainsi s’assurer de la disponibilité des ressources du CAS, dont le report de solde fait partie intégrante, et adapte en conséquence le niveau de crédits nécessaires à prévoir en Loi de finances initiale. Ainsi au titre du financement des opérations relevant du Programme 731 évaluées à 6 841,50 M€ en gestion 2025 (exactement 6 841,495 M€), 4 415,50 M€ de crédits ont été ouverts d’une part, et 4 415,50 M€ de recettes ont été annoncées d’autre part en loi de finances pour 2025, auxquels devaient s’ajouter en complément les reports de soldes comptable et budgétaire prévisionnels initialement attendus en PLF 2025 à hauteur de 2 426 M€. Le CAS PFE était ainsi présenté à l’équilibre avec un solde comptable nul en fin de gestion 2025.
 
 <!-- p. 9 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 9 -->
 
 Or, à l’issue de la gestion 2025, le solde comptable s’établit à 692 982 179,39 €.
 
@@ -174,7 +172,6 @@ b) en recettes, celles-ci se sont élevées, au titre de 2025 stricto sensu, à 
 b) via le Programme 144 « Environnement et prospective de la politique de défense », au titre du financement des appels de fonds des Fonds Défense et Fonds Innovation Défense, soit -20 M€ (10 M€ d’abondement sur le CAS PFE versus 30 M€ initialement prévus), c) via le Programme 363 « Compétitivité » de la mission « Plan de relance » pour le financement des appels de fonds du Fonds France Relance État-Régions à due concurrence, soit -4 M€ (28 M€ d’abondement sur le CAS PFE versus 32 M€ initialement prévus),
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 4) d’encaissements de recettes diverses à l’inverse plus élevées qu’attendus (Lignes 02, 03, 04, et 05), à hauteur de 317,76 M€ versus 185,50 M€ prévus initialement soit +132,26 M€ (retours sur investissements au titre de fonds d’investissements, de PIA, remboursement d’un solde d’avance en compte courant d’actionnaire...).
 
@@ -183,7 +180,6 @@ b) via le Programme 144 « Environnement et prospective de la politique de défe
 Le report de solde de 2024 sur 2025 a donc permis de financer l’insuffisance en ressources à hauteur de 2 220,44 M€ ramenant ainsi le solde comptable à fin 2025 à hauteur de près de 693 M€ (exactement 692,98 M€).
 
 <!-- p. 11 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 11 -->
 
 ##### RECETTES CONSTATEES ET JUSTIFICATION DES ECARTS
 
@@ -220,7 +216,6 @@ Retours sur investissement au titre des programmes d’investissement d’avenir
 - Action « Grands défis » volet « French Tech Souveraineté » : cession d’actions Unity SC (second versement) : 134 832,34 €
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Le calendrier exact et les montants de ces opérations ne sont pas connus lors de l’élaboration des projets de loi de finances.
 
@@ -257,7 +252,6 @@ A) Au titre du périmètre APE  : 0 €
 - Retours sur investissement de plusieurs fonds de fonds de capital-risque (Fonds France Nucléaire, Fonds national d’amorçage (FNA), Fonds de fonds technologique (FFT3), Boni de liquidation de Fonds revenant à l’État) à hauteur de 40,06 M€, soit exactement 40 060 921,47 € (opérateurs : Bpifrance Investissement, SIPAREX, CNRS Innovation), dont :
 
 <!-- p. 13 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 13 -->
 
 - au titre des 59ème aux 62ème distributions du FNA : 35,86 M€
 
@@ -288,7 +282,6 @@ Certains abondements ont été revus à la baisse dès lors que les opérations 
 Par ailleurs, aucun versement n’est intervenu sur le CAS PFE en provenance du programme 367 aux fins de financement d’opérations relevant du périmètre APE.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -322,7 +315,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 15 -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION
 
@@ -346,7 +338,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE
 
@@ -376,7 +367,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 731 : Opérations en capital intéressant les participations financières de l'État
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -411,7 +401,6 @@ Ainsi :
 - enfin, l’Agence des participations de l’État veille à ce que les entreprises soient des acteurs économiques responsables, notamment en matière sociale et environnementale, et ce dans le cadre des orientations fixées par le Gouvernement.
 
 <!-- p. 19 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 19 -->
 
 ##### Le bilan de l’année 2025 :
 
@@ -438,7 +427,6 @@ Au-delà des opérations patrimoniales retracées dans le CAS « Participations 
 Ceci s’explique par la très bonne performance de la plupart des grandes lignes cotées du portefeuille, qui ont été portées par des dynamiques sectorielles favorables en 2025 : Thales a réalisé une hausse de 65,7 %, Orange 47,5 %, Engie 46,4 %, Safran 40,2 % et Airbus 28,2 %. Malgré la bonne performance des télécommunications et de l’énergie, la prédominance du secteur de la défense et de l’aéronautique (Airbus, Safran et Thales) reste marquée, représentant 61,8 % de la capitalisation boursière du portefeuille au 31 décembre 2025 (44,2 Md€ au total).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Sur les dix dernières années (de fin 2015 à fin 2025), le TSR moyen annualisé du portefeuille coté de l’État (hors EDF et Eutelsat, dividendes non réinvestis) s’élève à +6,8 %, contre 9,1 % pour le CAC 40 – indice GR, qui prend en compte un réinvestissement des dividendes. Si les dividendes perçus sur le portefeuille coté APE avaient été réinvestis à la fin de chaque année, le TSR moyen annualisé se serait élevé à +7,4 %.
 
@@ -473,7 +461,6 @@ Cependant, avec un niveau de solde particulièrement bas, soit 693 M€ à fin 2
 ##### INDICATEUR 3.2 : Entreprises ayant au moins 25% de femmes dans les instances dirigeantes
 
 <!-- p. 21 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 21 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -490,7 +477,6 @@ Au 31 décembre 2025, la valorisation boursière du portefeuille coté de l’É
 Sur le périmètre des participations cotées, la prédominance des secteurs de la défense et de l’aéronautique (Airbus, Safran et Thales) est particulièrement marquée. Ils représentent 61,8 % de la capitalisation boursière du portefeuille au 31 décembre 2025 (44,2 Md€). Le secteur de l’énergie et des métaux (Engie, Éramet) représente 18,5 %. Le solde du portefeuille se répartit entre le secteur du transport aérien (8,9 %, avec ADP et Air France-KLM), des télécommunications (7,8 % avec Orange), de l’automobile (2,2 % avec Renault) et des services (1,3 % avec FDJ United).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Trois indicateurs permettent de mesurer la performance globale des participations :
 
@@ -525,7 +511,6 @@ A données comparables, la rentabilité des capitaux investis (Return on Capital
 Cette évolution est principalement la résultante de l’amélioration du résultat opérationnel due aux pertes de valeur constatées sur l’exercice dont l’impact a été limité par rapport à 2023. Ces pertes de valeur concernent principalement EDF pour 1,8 Md€ et en particulier la dépréciation de la valeur du projet Hinkley Point C, en lien notamment avec la révision du taux d’inflation. Pour rappel en 2023, les pertes de valeur enregistrées pour 12,9 Md€ concernaient aussi principalement le groupe EDF avec 11,2 Md€ de perte de valeur sur les actifs nucléaires en construction et plus précisément en lien avec la mise à jour du calendrier et des coûts du projet Hinkley Point (HPC) au Royaume-Uni et 1,8 Md€ de pertes de valeur sur goodwill sur le secteur opérationnel Royaume-Uni (EDF Énergy). Par ailleurs, les capitaux employés sont en hausse, résultat de la hausse des capitaux propres (+12,9 Md€), partiellement compensée par la baisse de la dette nette (1,5 Md€). Les capitaux propres augmentent en lien avec le résultat net de l’exercice (+18,3 Md€) et les éléments du résultat global (+2,1 Md€), partiellement compensé par la distribution de dividendes (4,5 Md€) et les émissions/rachats et rémunérations de titres subordonnés (2,5 Md€ essentiellement chez EDF).
 
 <!-- p. 23 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 23 -->
 
 #### INDICATEUR
 
@@ -554,7 +539,6 @@ Les comptes combinés 2025 des entités relevant de l’APE étant arrêtés à 
 La dette nette a diminué du fait d’une capacité d’autofinancement positive (impact sur la dette nette de 48,9 Md€) qui permet de financer les investissements nets des subventions de la période (+37,2 Md€), les impôts (+4,1 Md€) ainsi que les dividendes versés (+3,5 Md€).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 #### INDICATEUR
 
@@ -600,7 +584,6 @@ Dans le détail, cette très bonne performance boursière provient principalemen
 - De l’attractivité du secteur de l’énergie, Engie terminant en hausse de 46,4 % sur l’année 2025.
 
 <!-- p. 25 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 25 -->
 
 Le solde entre l’accroissement de valeur nette du portefeuille sur 2025 (31,5 %) et le TSR 2025 (35,2 %) s’explique par le rendement des dividendes perçus dans l’année 2025 (3,7 %).
 
@@ -621,7 +604,6 @@ Sur les dix dernières années (de fin 2015 à fin 2025), le TSR moyen annualis�
 La réalisation de ce second objectif rend compte des conditions dans lesquelles les cessions des participations de l’État ont été réalisées et si elles l’ont été de façon optimale. Cela passe par la recherche de conditions patrimoniales optimales d’une part, et des meilleures conditions de coût pour l’État d’autre part.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 #### INDICATEUR
 
@@ -683,7 +665,6 @@ Trois types de placements, qui présentent des degrés de complexité et de mobi
 - commissions versées lors des opérations de placement auprès des particuliers.
 
 <!-- p. 27 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 27 -->
 
 Les commissions versées dans le cadre des opérations de marché réalisées par les holdings de détention détenues à 100 % par l’État sont par principe incluses dans l’indicateur.
 
@@ -710,7 +691,6 @@ Pour ce faire, l’État actionnaire mobilise les entreprises du portefeuille à
 Par ailleurs, les entreprises relevant du portefeuille de l’APE sont particulièrement incitées à œuvrer en faveur d’une plus grande féminisation des conseils d’administration et de surveillance, en ligne avec la réglementation. L’évolution du taux de féminisation des administrateurs des organes de gouvernance est désormais présentée dans le PAP à titre d’information.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p028-t153 pages=28 -->
 - **Titre** : Parité dans les conseils d’administration et de surveillance des entreprises du périmètre de l’APE (hors administrateurs salariés) :
@@ -742,7 +722,6 @@ Source des données : Les données sont collectées par l’APE annuellement à 
 Construction de l’indicateur : L’indicateur calcule le nombre d’entreprises réalisant un bilan GES complet par rapport au nombre d’entreprises suivies par le pôle RSE de l’APE. Ce critère est assis sur un échantillon d’entreprises du portefeuille de l’APE, dont ont été exclues, entre autres, les sociétés dans lesquelles l’APE n’exerce pas de droit en gouvernance, les véhicules d’investissement intermédiaires, ainsi que les sociétés en extinction. En 2024, le périmètre a évolué avec deux nouvelles entreprises désormais intégrées au suivi de la performance extra-financière du portefeuille, et en 2025, le périmètre évolue à nouveau avec l’intégration d’Eutelsat. Le détail des 54 entités suivies au titre de ce critère sont les suivantes :
 
 <!-- p. 29 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 29 -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -765,7 +744,6 @@ En 2023, 65 % des entreprises du périmètre ont réalisé un bilan carbone comp
 En 2024, les résultats sont en nette progression avec 77 % des entreprises du périmètre de l’APE qui réalisent désormais un bilan carbone complet, et plus de 80 % à périmètre équivalent. En 2024, deux nouvelles entreprises ont rejoint le périmètre : Alcatel Submarine Networks, ayant un bilan carbone complet et John Cockrill Defense, pour lesquels ces travaux sont en cours. Sur le portefeuille non-côté, plus de 72 % des entreprises se sont dotées d’un bilan carbone complet, représentant une progression de 16,1 % par rapport à 2023.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 #### INDICATEUR
 
@@ -808,7 +786,6 @@ En 2022, l’adoption de la loi Rixain[2], dix ans après la loi Copé Zimmerman
 La loi Rixain vise, d’ici 2030, un objectif de 30 % sur ces deux indicateurs d’ici 2026, puis 40 % d’ici 2029.
 
 <!-- p. 31 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 31 -->
 
 En 2022, 57 % des entreprises du périmètre avaient au moins 25 % de femmes ou d’hommes dans leurs instances dirigeantes. Sur le portefeuille côté, 70 % d’entre elles répondaient à cette exigence, et un peu plus de 50 % sur le portefeuille non coté.
 
@@ -821,7 +798,6 @@ En 2024, les résultats sont en bonne progression, passant à 70 % d’entrepris
 [^2]: [2] Loi n° 2021-1774 du 24 décembre 2021 visant à accélérer l’égalité économique et professionnelle
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation des crédits
 
@@ -872,7 +848,6 @@ En 2024, les résultats sont en bonne progression, passant à 70 % d’entrepris
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 33 -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -933,7 +908,6 @@ En 2024, les résultats sont en bonne progression, passant à 70 % d’entrepris
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### RECAPITULATION DES MOUVEMENTS DE CREDITS (HORS DECRET DE SERVICES VOTES)
 
@@ -964,7 +938,6 @@ En 2024, les résultats sont en bonne progression, passant à 70 % d’entrepris
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 35 -->
 
 ## Justification au premier euro
 
@@ -1005,7 +978,6 @@ En 2024, les résultats sont en bonne progression, passant à 70 % d’entrepris
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -1041,7 +1013,6 @@ En 2024, les résultats sont en bonne progression, passant à 70 % d’entrepris
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 37 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 37 -->
 
 ### Justification par action
 
@@ -1077,7 +1048,6 @@ Les opérations retracées sur cette action sont mises en œuvre par l’État s
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p038-t157 pages=38 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -1108,7 +1078,6 @@ L’opération s’est structurée en deux augmentations de capital complémenta
 A l’issue de ces opérations (avec également la prise en compte de l’acquisition de 64 586 426 actions Eutelsat Communications auprès de Bpifrance Investissement le 3 juillet 2025 telle que décrite à l’action 03 ci-dessous) l’État détient désormais, en direct, 349 378 597 actions ordinaires de la société Eutelsat Communications, soit 29,65 % du capital social, ce qui en fait le premier actionnaire.
 
 <!-- p. 39 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 39 -->
 
 ##### - EUTELSAT SA : augmentation de capital avec action de préférence : 2 €
 
@@ -1125,7 +1094,6 @@ IN Groupe (la société anonyme Imprimerie Nationale) a finalisé l’acquisitio
 Par ailleurs, conformément à l’arrêté 31 mars 2025 décidant la souscription par l’État à l’augmentation de capital de la société anonyme, l’État a souscrit, le 15 avril 2025, à 23 446 245 actions ordinaires nouvelles d’une valeur nominale de 50,00 € chacune, soit pour un montant total de 1, 172 M€. La souscription a été libérée intégralement le jour de la souscription dont :
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 a) 892 312 269,75 € par conversion en titres de capital de la Société du montant dû par la Société anonyme LFB, le 15 avril 2025, au titre des avances 2023-2025 accordées par l’État à la Société dans le cadre de la convention d’avance en compte courant d’actionnaire conclue entre l’État et la Société en date du 17 mai 2019 et modifiée par avenants, à savoir la somme (i) du montant en principal des avances 2023-2025 (en ce inclus les intérêts capitalisés effectivement capitalisés) (ii) des intérêts en numéraire non encore payés au titre des avances 2023-2025 et (iii) des intérêts capitalisés courus et non encore capitalisés au titre des avances 2023-2025 ; b) 279 999 980,25 € par versement d’espèces.
 
@@ -1146,7 +1114,6 @@ Dans la continuité des engagements pris par l’État depuis 2019, et comme dé
 - Financement des Banques multilatérales de développement (BAFD, SFI, Banque de développement du Conseil de l’Europe, BOAD, BDEAC, BERD) : 204,37 M€ (exactement 204 370 865,39 €) La France a pris l’engagement en 2011 de contribuer aux recapitalisations de plusieurs banques multilatérales de développement, engagement qui porte à la fois sur le montant des actions à souscrire et sur un calendrier de versement impératif. Ces recapitalisations sont réalisées à partir du CAS PFE.
 
 <!-- p. 41 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 41 -->
 
 Depuis, la France a décidé de participer :
 
@@ -1177,7 +1144,6 @@ d) à la seconde augmentation de capital de la Banque Ouest Africaine de Dévelo
 En application de la décision du Conseil d’administration n° 019/2022/CA/BOAD du 20 septembre 2022, la France s’est engagée à participer à une nouvelle augmentation de capital de la Banque ouest africaine de développement (BOAD). En vertu de la loi n° 2021-1900 du 30 décembre 2021 de finances pour 2022 (Article 173) d’une part, de la loi n° 2022-1726 du 30 décembre 2022 de finances pour 2023 (Article 153) d’autre part, la France a été autorisée à souscrire effectivement au capital de la BOAD dans la limite d’un montant total de 70 M€ de nouvelles parts, dont 28 M€ de parts appelées et 42 M€ de parts appelables.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 La France a souscrit à la nouvelle augmentation de capital le 2 mai 2023. A ce titre, 13,99 M€ ont été appelés entre 2023 et 2024. Le 22 mai 2025, 6 997 409,89 € ont été de nouveau libérés au titre de la troisième libération.
 
@@ -1202,7 +1168,6 @@ Conformément à la résolution précitée établissant les termes et conditions
 - Agence française de développement : 145 M€ A partir du CAS « Participations financières de l’État » préalablement abondé en recettes via le Programme 365 « Renforcement des fonds propres de l’Agence Française de Développement », l’État a réalisé, le 11 juillet 2025, comme en 2021, 2022, 2023 et 2024, un nouveau renforcement des fonds propres de l’AFD par voie de dotation en capital à hauteur de 145 M€. Parallèlement à ce versement, l’AFD a procédé, sur le Programme 853, à un remboursement partiel anticipé à due concurrence de prêts de ressource à condition spéciale (RCS) octroyés via ledit programme. Cette conversion est essentielle au déploiement de l’activité de l’AFD, dans le respect du cadre prudentiel auquel elle est soumise en tant que société de financement (CRR2). En effet, du fait d’un changement réglementaire, les RCS ne sont plus prises en compte dans le calcul du ratio grands risques auquel l’agence est soumise depuis juin 2021.
 
 <!-- p. 43 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 43 -->
 
 <!-- tableau id=p043-t244 pages=43 -->
 - **Titre** : ACTION 03 – Achats ou souscriptions de titres, parts ou droits de société
@@ -1226,7 +1191,6 @@ Les instruments qui sont ici visés sont des valeurs mobilières au sens de l’
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p044-t157 pages=44 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -1257,7 +1221,6 @@ La tranche 2, d’un montant maximum de 125 M€, pourrait être souscrite et ve
 ##### - ALCATEL LUCENT : ajustement et complément de prix : 39,85 M€ (exactement 39 852 836,47 €)
 
 <!-- p. 45 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 45 -->
 
 Le 31 décembre 2024, l’État a acquis, auprès de la société Alcatel Lucent, 24 451 900 actions de la société par actions simplifiée Nokia Submarine Networks Holding, dénommée désormais ASN Holding, à un prix de 98,15 M€.
 
@@ -1291,7 +1254,6 @@ Seules les opérations qui impliquent, en contrepartie au bilan de l’État, la
 L’État doit se comporter comme un investisseur avisé et espérer un retour futur sur son investissement, qu’il s’agisse d’une augmentation de la valeur de son actif, des dividendes ou des intérêts rémunérant la mise à disposition de ressources et/ou la prise de risques.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Les dotations aux fonds publics de capital risque sont une illustration de ce type d’investissement de nature patrimoniale.
 
@@ -1329,7 +1291,6 @@ a) 200 M€ au titre du PIA 4 et Plan France 2030 - Action " Accélération de l
 En raison de la diminution de la ressource programmable pour la mission « Investir pour la France de 2030 », le niveau de dépenses globales au titre des PIA initialement prévu à hauteur de 1 295 M€ a été revu à la baisse par les
 
 <!-- p. 47 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 47 -->
 
 Services du Premier Ministre (SGPI) à hauteur de 640 M€, soit une diminution de la dépense effective au regard de la prévision initiale en LFI 2025 de 655 M€.
 
@@ -1350,7 +1311,6 @@ L’intégralité du Fonds a été libérée à hauteur du montant de la souscri
 En conséquence, en application de l’arrêté du 22 avril 2022 autorisant l’augmentation de la valeur de 1 000,00 € à 2 000,00 € de chacune des cinquante mille parts A du Fonds, l’État a souscrit au Fonds le 13 juillet 2022 à hauteur d’un montant additionnel de 50 M€, répartis également à hauteur de 10 M€ par an sur cinq ans et portant ainsi son engagement total au Fonds à hauteur de 100 M€. À la suite de cette nouvelle souscription, les huitième et neuvième libérations de 10 M€ chacune sont intervenues le 31 mars 2023 et le 17 avril 2024. Une dixième libération est intervenue le 15 septembre 2025 à hauteur de 10 M€.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Aucune dépense n’est intervenue au titre du Fonds Innovation Défense, initialement attendue à hauteur de 20 M€.
 
@@ -1380,7 +1340,6 @@ Cette action intéresse essentiellement les commissions versées aux banques (co
 Par ailleurs, cette action retrace le versement par l’État de la taxe sur les transactions financières, qui s’élève à 0,4 % du prix d’acquisition, conformément à l’article 235 ter ZD du code général des impôts (pour toute acquisition à titre onéreux d’un titre de capital émis par une société dont le siège social est situé en France et dont la capitalisation boursière dépasse 1 Md€ selon la liste publiée annuellement au Bulletin officiel des Finances publiques).
 
 <!-- p. 49 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 49 -->
 
 <!-- tableau id=p049-t157 pages=49 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -1414,7 +1373,6 @@ Le montant total des dépenses relevant de l’action 5 s’élève à 1, 03 M�
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p050-t157 pages=50 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -1427,7 +1385,6 @@ Le montant total des dépenses relevant de l’action 5 s’élève à 1, 03 M�
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 51 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1449,7 +1406,6 @@ Le montant total des dépenses relevant de l’action 5 s’élève à 1, 03 M�
 # PROGRAMME 732 : Désendettement de l'État et d'établissements publics de l'État
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1470,7 +1426,6 @@ Or, dès 2022, l’État a souhaité néanmoins afficher une trajectoire d’apu
 Or la suppression des crédits du Programme 369 actée en loi de finances initiale pour 2025 a mis un terme à l’isolement de la dette COVID et à son financement spécifique à partir d’un Programme dédié du Budget général. En conséquence les crédits du Programme 732 dédiés à cette dépense spécifique ont également été supprimés à due concurrence. Parallèlement au dispositif d’isolement de la dette COVID, le CAS PFE a bénéficié en 2023 et en 2024, en recette, de deux retours PIA à hauteur respectivement de 1,84 M€ et 3,004 M€ au titre de l’action « Fonds de fonds de retournement » destinés à être reversés à la Caisse de la dette publique à des fins de désendettement « Hors Dette COVID » conformément à l’article 3.6 de la convention du 29 décembre 2015 entre l’État et la Caisse des dépôts et Consignations. Si la dotation de 1,84 M€ a bien été versée à la CDP le 14 décembre 2023, la dotation de 3,004 M€ initialement prévue en 2024 a été reportée sur la gestion 2025.
 
 <!-- p. 55 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 55 -->
 
 ##### RECAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -1481,7 +1436,6 @@ Or la suppression des crédits du Programme 369 actée en loi de finances initia
 ##### INDICATEUR 1.2 : Part des ressources consacrées au désendettement de l'État et d'administrations publiques
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1512,7 +1466,6 @@ La dette est établie en données nettes, afin d’éliminer l’impact du déca
 Compte tenu de la suppression des crédits du Programme 369 et du Programme 732 en loi de finances initiale pour 2025, la cible initialement fixée pour 2025 n’a pas été atteinte, l’exécution ayant été revue à la baisse et réévaluée à -3,004 M€. Celle-ci correspond à un retour sur investissement au titre des Programmes d’Investissements d’avenir (action « Fonds de fonds de retournement ») destiné à être reversé à l’État (via un encaissement sur le CAS PFE) à des fins de désendettement conformément à l’article 3.6 de la convention du 29 décembre 2015 entre l’État et la Caisse des Dépôts et Consignations.
 
 <!-- p. 57 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 57 -->
 
 #### INDICATEUR
 
@@ -1541,7 +1494,6 @@ Lors de l’établissement de la cible à hauteur de 116,71 %, le niveau de réi
 Au titre de l’exécution 2025, les niveaux d’investissement et de désendettement ont été moindres que ceux attendus, (s’agissant notamment du niveau de désendettement en raison de la fin du dispositif d’isolement de la « Dette Covid ») .
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation des crédits
 
@@ -1589,7 +1541,6 @@ Au titre de l’exécution 2025, les niveaux d’investissement et de désendett
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 59 -->
 
 <!-- tableau id=p059-t164 pages=59 lignes="Prévision LFI 2024|Consommation 2024" -->
 - **Titre** : 2024 / CREDITS DE PAIEMENT
@@ -1628,7 +1579,6 @@ Au titre de l’exécution 2025, les niveaux d’investissement et de désendett
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p060-t136 pages=60 -->
 - **Titre** : LOI DE FINANCES DE FIN DE GESTION
@@ -1648,7 +1598,6 @@ Au titre de l’exécution 2025, les niveaux d’investissement et de désendett
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 61 -->
 
 ## Justification au premier euro
 
@@ -1681,7 +1630,6 @@ Au titre de l’exécution 2025, les niveaux d’investissement et de désendett
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -1717,7 +1665,6 @@ Au titre de l’exécution 2025, les niveaux d’investissement et de désendett
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 63 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 63 -->
 
 ### Justification par action
 
@@ -1743,7 +1690,6 @@ Par la suite, la suppression des crédits du Programme 369 actée en loi de fina
 Cependant, le CAS PFE peut être amené à bénéficier de retours sur investissements au titre des Programmes d’investissement d’Avenir, destinés à être reversés à l’État à des fins de désendettement (Hors dette COVID). Ainsi le 16 mai 2024, le CAS PFE a bénéficié, en recettes, d’un retour sur investissement de 3 004 185 € au titre de Programmes d’Investissement d’Avenir (action « fonds de fonds de retournement ») destiné à être reversé à l’État à des fins de désendettement conformément à l’article 3.6 de la convention du 29 décembre 2015 entre l’État et la Caisse des dépôts et Consignations. Afin de permettre au plus tard le 31 décembre 2024 le versement de cette somme auprès de la CDP, le décret 2024-1055 du 22 novembre 2024 portant virement de crédits a permis de doter en crédits le Programme 732 à hauteur de 3 004 185 € à partir des disponibilités budgétaires du Programme 731.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Or la décision d’attribution d’une nouvelle dotation de la Caisse de la dette publique aux fins de désendettement n’ayant pu être approuvée et signée en raison du changement de gouvernement intervenu en décembre 2024, l’opération a été reportée sur la gestion 2025.
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2016
 
@@ -100,7 +99,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Prêts et avances à des particuliers ou à des organismes privés
 
@@ -109,7 +107,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### PRÊTS ET AVANCES À DES PARTICULIERS OU À DES ORGANISMES PRIVÉS
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Prêts et avances à des particuliers ou à des organismes privés Mission PRÉSENTATION DU COMPTE PLR 2016 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -128,7 +125,6 @@ La première section ne comporte plus, depuis 2014, que les « Avances aux agent
 - aux « Prêts à la filière automobile » (ligne de recette n° 07 et programme n° 863 qui retracent le versement et le remboursement des prêts aux constructeurs automobiles ainsi que des prêts pour le soutien à l’innovation du secteur automobile).
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2016 Prêts et avances à des particuliers ou à des organismes privés ÉQUILIBRE DU COMPTE ET RECETTES Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -159,7 +155,6 @@ La première section ne comporte plus, depuis 2014, que les « Avances aux agent
 Concernant les prêts pour le développement économique et social, l’écart entre la prévision et l’exécution s’explique par le fait que les recettes en LFI ont été estimées sur la base des prêts accordés en 2015 et antérieurement, sans prise en compte des remboursements correspondant aux prêts consentis en 2016. Le montant de l’écart observé en 2016 est par ailleurs principalement lié à des remboursements anticipés, en particulier sur deux dossiers, par rapport aux échéanciers contractuels initialement fixés.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Prêts et avances à des particuliers ou à des organismes privés Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2016 -->
 
 ### RECETTES CONSTATÉES PAR SECTION ET LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -177,7 +172,6 @@ Concernant les prêts pour le développement économique et social, l’écart e
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2016 Prêts et avances à des particuliers ou à des organismes privés RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -210,7 +204,6 @@ Concernant les prêts pour le développement économique et social, l’écart e
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Prêts et avances à des particuliers ou à des organismes privés Mission RÉCAPITULATION DES CRÉDITS PLR 2016 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
 
@@ -231,7 +224,6 @@ Concernant les prêts pour le développement économique et social, l’écart e
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2016 Prêts et avances à des particuliers ou à des organismes privés RÉCAPITULATION DES CRÉDITS Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
@@ -251,7 +243,6 @@ Concernant les prêts pour le développement économique et social, l’écart e
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 861 -->
 
 # Prêts et avances pour le logement des agents de l'État
 
@@ -266,7 +257,6 @@ Concernant les prêts pour le développement économique et social, l’écart e
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Prêts et avances pour le logement des agents de l'État Programme n° 861 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -277,7 +267,6 @@ Le programme « Prêts et avances pour le logement des agents de l’État » pe
 Il est composé d’un dispositif : les avances aux agents de l’État à l’étranger pour la prise en location d’un logement (action n°04). Ce dispositif vise à faciliter et accélérer la prise de fonction des agents servant à l’étranger par l’octroi d’une aide financière.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prêts et avances pour le logement des agents de l'État Programme n° 861 17 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -312,7 +301,6 @@ Il est composé d’un dispositif : les avances aux agents de l’État à l’�
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prêts et avances pour le logement des agents de l'État Programme n° 861 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -339,7 +327,6 @@ Il est composé d’un dispositif : les avances aux agents de l’État à l’�
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prêts et avances pour le logement des agents de l'État Programme n° 861 19 -->
 
 <!-- tableau id=p019-t237 pages=19 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -357,7 +344,6 @@ Il est composé d’un dispositif : les avances aux agents de l’État à l’�
 (*) y.c. FDC et ADP
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prêts et avances pour le logement des agents de l'État Programme n° 861 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -378,7 +364,6 @@ Il est composé d’un dispositif : les avances aux agents de l’État à l’�
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2016 Prêts et avances pour le logement des agents de l'État JUSTIFICATION AU PREMIER EURO Programme n° 861 21 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -413,7 +398,6 @@ Il est composé d’un dispositif : les avances aux agents de l’État à l’�
 Les crédits disponibles ont fait l’objet d’une annulation de 385 K€ en AE et en CP en LFR.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prêts et avances pour le logement des agents de l'État Programme n° 861 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p022-t161 pages=22 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -449,7 +433,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 +reports 2015 +mouvements réglementaires +FDC +ADP +fongibilité asymétrique +LFR
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2016 Prêts et avances pour le logement des agents de l'État JUSTIFICATION AU PREMIER EURO Programme n° 861 23 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -493,14 +476,12 @@ Les crédits ouverts pour 2016 (485 000 €) permettaient de couvrir 17 dossiers
 La consommation réalisée en 2016 qui s’élève à 34 416 € correspond au versement de 2 prêts pour un montant moyen de 17 208 €.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prêts et avances pour le logement des agents de l'État Programme n° 861 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 En 2016, la fourchette des avances versées était comprise entre 12 816 € et 21 600 €.
 
 L’écart entre la budgétisation et l’exécution, s’explique par le caractère difficilement prévisible de ces dépenses, le montant de ces dernières dépendant de la volumétrie des dossiers présentés par les administrations gestionnaires des agents en poste à l’étranger.
 
 <!-- p. 25 -->
-<!-- entete-page: PROGRAMME 862 -->
 
 # Prêts pour le développement économique et social
 
@@ -516,7 +497,6 @@ L’écart entre la budgétisation et l’exécution, s’explique par le caract
 <!-- /sommaire -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Prêts pour le développement économique et social Programme n° 862 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -537,7 +517,6 @@ Les prêts FDES permettent d’assurer un effet de levier sur la mobilisation de
 ### INDICATEUR 1.2 Pérennité des entreprises soutenues, à n+3, mesurée par le taux de remboursement des prêts pour le développement économique et social accordés en n-3
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Prêts pour le développement économique et social Programme n° 862 27 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -580,7 +559,6 @@ Mode de calcul : nombre de prêts consentis en année n-3 n’ayant pas enregist
 Les prêts FDES sont octroyés par le Comité interministériel de restructuration industrielle (CIRI) et les comités départementaux d’examen des problèmes de financement des entreprises (CODEFI). Ils sont suivis grâce à deux indicateurs : (1.1) l’effet de levier sur les capitaux privés d'un prêt pour le développement économique et social et (1.2) le taux de pérennité des entreprises soutenues par un prêt.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Prêts pour le développement économique et social Programme n° 862 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### Indicateur 1.1
 
@@ -591,7 +569,6 @@ L’indicateur est construit sur la base de la moyenne pondérée des effets de 
 S’agissant de la construction de l’indicateur relatif à la pérennité des entreprises, il convient d’observer qu’une décision d'attribution d'un prêt pour le développement économique et social implique une analyse du plan de restructuration de l'entreprise et de son plan d'affaires à moyen terme, c’est-à-dire sur une période comprenant le plus souvent les trois exercices suivant le lancement de la restructuration. Le taux de remboursement des prêts pour le développement économique et social accordés en n-3 permet ainsi d’apprécier la pertinence des analyses des comités. L’indicateur est construit sur la base du rapport entre le nombre de prêts consentis en année n-3 n’ayant pas enregistré d’incident de paiement sur la période couverte par les années n-3 à n, rapporté au nombre total de prêts consentis en année n-3. L'indicateur est élaboré sur la base du suivi des remboursements sur trois exercices. Le non-respect du calendrier initial du prêt est pris en compte comme incident de paiement. La sinistralité des prêts accordés en 2013 est conforme à la dernière prévision réalisée, avec une part des prêts n’ayant rencontré aucun incident de paiement qui s’élève à 67 %, contre 100 % en 2014 et 50 % 2015. Il est toutefois difficile d’en tirer une tendance, compte tenu du faible nombre de prêts FDES concernés (trois prêts en 2013, dont un ayant fait l’objet d’un rééchelonnement de calendrier de remboursement).
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prêts pour le développement économique et social Programme n° 862 29 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -626,7 +603,6 @@ S’agissant de la construction de l’indicateur relatif à la pérennité des 
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Prêts pour le développement économique et social Programme n° 862 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -653,7 +629,6 @@ S’agissant de la construction de l’indicateur relatif à la pérennité des 
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prêts pour le développement économique et social Programme n° 862 31 -->
 
 <!-- tableau id=p031-t237 pages=31 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -671,7 +646,6 @@ S’agissant de la construction de l’indicateur relatif à la pérennité des 
 (*) y.c. FDC et ADP
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Prêts pour le développement économique et social Programme n° 862 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -692,7 +666,6 @@ S’agissant de la construction de l’indicateur relatif à la pérennité des 
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2016 Prêts pour le développement économique et social JUSTIFICATION AU PREMIER EURO Programme n° 862 33 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -725,7 +698,6 @@ S’agissant de la construction de l’indicateur relatif à la pérennité des 
 Sur les crédits ouverts en Loi de finances initiale, l’annulation de 76 M€ en AE et en CP résulte de la révision à la baisse des prévisions de dépense en 2016.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Prêts pour le développement économique et social Programme n° 862 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p034-t161 pages=34 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -761,14 +733,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 +reports 2015 +mouvements réglementaires +FDC +ADP +fongibilité asymétrique +LFR
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2016 Prêts pour le développement économique et social JUSTIFICATION AU PREMIER EURO Programme n° 862 35 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Les 3,3 M€ d’engagements non couverts par les paiements au 31/12/2015 correspondent à un prêt FDES accordé en 2009 dont le tirage reste possible jusqu’à son échéance en 2019.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Prêts pour le développement économique et social Programme n° 862 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -796,7 +766,6 @@ Dans une situation où la confiance des tiers a été altérée par la crise, le
 En LFI 2016, le montant des autorisations d’engagement (AE) et des crédits de paiement (CP) ouverts était de 150 M€ en AE et en CP. Le montant des prêts engagés en 2016 était de 70,998 M€ en AE, dont la totalité a été décaissée au cours de l’année. L’écart à la prévision de la LFI s’explique par la nature difficilement prévisible des dépenses du programme. En effet, les prêts octroyés sont peu nombreux chaque année, et de montants très variables (le montant unitaire des prêts octroyés en 2016 était ainsi compris entre 100 000 € et 70 M€). En 2016, cinq prêts ont été accordés à des entreprises de secteurs d’activité variés (agroalimentaire, industrie lourde, équipement de construction, production de biens de consommation). Afin de gérer au mieux la sortie de la crise économique, l’État a souhaité maintenir une capacité d’accompagnement de la restructuration financière et commerciale des entreprises en difficultés, avec une dotation budgétaire de 100 M€ en 2017, sans reports des crédits non consommés en 2016. Ce niveau marque un retour progressif à des capacités d’intervention plus conformes au niveau des années précédentes. Dans un contexte économique encore très perturbé et volatile, il convient de garder des marges de manœuvre pour face à des demandes d’apports parfois très importants.
 
 <!-- p. 37 -->
-<!-- entete-page: PROGRAMME 863 -->
 
 # Prêts à la filière automobile
 
@@ -811,7 +780,6 @@ En LFI 2016, le montant des autorisations d’engagement (AE) et des crédits de
 <!-- /sommaire -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Prêts à la filière automobile Programme n° 863 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -824,7 +792,6 @@ Après le remboursement de l’intégralité des prêts aux constructeurs automo
 Le programme est désormais entièrement centré sur le fonds automobile, qui permet d’accompagner l’investissement de certaines entreprises du secteur souhaitant investir pour améliorer leur compétitivité. Certaines lignes de compte restent néanmoins ouvertes afin de comptabiliser les remboursements.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prêts à la filière automobile Programme n° 863 39 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -859,7 +826,6 @@ Le programme est désormais entièrement centré sur le fonds automobile, qui pe
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Prêts à la filière automobile Programme n° 863 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -888,7 +854,6 @@ Le programme est désormais entièrement centré sur le fonds automobile, qui pe
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prêts à la filière automobile Programme n° 863 41 -->
 
 <!-- tableau id=p041-t237 pages=41 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -906,7 +871,6 @@ Le programme est désormais entièrement centré sur le fonds automobile, qui pe
 (*) y.c. FDC et ADP
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Prêts à la filière automobile Programme n° 863 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -927,7 +891,6 @@ Le programme est désormais entièrement centré sur le fonds automobile, qui pe
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Prêts à la filière automobile Programme n° 863 43 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -964,7 +927,6 @@ Les PME et les Entreprises de taille intermédiaire (ETI) constituent la cible p
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Prêts à la filière automobile Programme n° 863 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p044-t161 pages=44 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1000,7 +962,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 +reports 2015 +mouvements réglementaires +FDC +ADP +fongibilité asymétrique +LFR
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Prêts à la filière automobile Programme n° 863 45 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1028,7 +989,6 @@ Les prêts du fonds de soutien à la filière automobile visent à accompagner, 
 Aucune dépense n’a été constatée sur l’exercice 2016.
 
 <!-- p. 47 -->
-<!-- entete-page: PROGRAMME 867 -->
 
 # Soutien à la filière nickel en Nouvelle-Calédonie
 
@@ -1043,7 +1003,6 @@ Aucune dépense n’a été constatée sur l’exercice 2016.
 <!-- /sommaire -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Soutien à la filière nickel en Nouvelle-Calédonie Programme n° 867 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1056,7 +1015,6 @@ Dans un contexte où les conditions d’activité des opérateurs industriels en
 - une contre-garantie de l’État à hauteur de 220 M€ pour accompagner le financement du projet de remplacement du barrage actuel par la construction du site de stockage à sec des résidus miniers associés aux activités d’extraction minière et de transformation de VNC, visant à fournir une solution sûre et protectrice de l’environnement pour le stockage de longue durée des résidus. Cette contre-garantie, rémunérée à des conditions de marché, ne s’exercera qu’en cas de défaut de Vale S.A. qui fournit une garantie de premier rang sur l’intégralité du financement accordé à ce projet. Afin de ne pas générer d’aléa moral pour VNC et Vale S.A., cette garantie de dernier ressort ne couvrira qu’une partie des emprunts contractés par la société portant le projet du site de stockage à sec (au maximum 80 %). Sa mise en œuvre effective sera conditionnée à la réalisation d’une étude d’ingénierie indépendante, diligentée par VNC, pour confirmer la faisabilité du projet. Les mesures de soutien financier de l’État, qui respectent les règles européennes, ont été adoptées par le Parlement dans le cadre de la loi n° 2016-1918 du 29 décembre 2016 de finances rectificative pour 2016. Elles témoignent de l’importance accordée par l’État à la pérennisation de l’activité de ce site industriel, indispensable à l’activité locale d’extraction minière et de transformation du nickel, et son intérêt dans la préservation des retombées associées à cette activité pour l’économie de Nouvelle-Calédonie.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien à la filière nickel en Nouvelle-Calédonie Programme n° 867 49 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1089,7 +1047,6 @@ Dans un contexte où les conditions d’activité des opérateurs industriels en
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Soutien à la filière nickel en Nouvelle-Calédonie Programme n° 867 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p050-t237 pages=50 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1107,7 +1064,6 @@ Dans un contexte où les conditions d’activité des opérateurs industriels en
 (*) y.c. FDC et ADP
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien à la filière nickel en Nouvelle-Calédonie Programme n° 867 51 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1128,7 +1084,6 @@ Dans un contexte où les conditions d’activité des opérateurs industriels en
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Soutien à la filière nickel en Nouvelle-Calédonie Programme n° 867 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1159,7 +1114,6 @@ Dans un contexte où les conditions d’activité des opérateurs industriels en
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2016 Soutien à la filière nickel en Nouvelle-Calédonie JUSTIFICATION AU PREMIER EURO Programme n° 867 53 -->
 
 <!-- tableau id=p053-t161 pages=53 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1194,7 +1148,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 +reports 2015 +mouvements réglementaires +FDC +ADP +fongibilité asymétrique +LFR
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Soutien à la filière nickel en Nouvelle-Calédonie Programme n° 867 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 

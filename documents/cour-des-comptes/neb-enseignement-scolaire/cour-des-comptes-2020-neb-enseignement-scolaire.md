@@ -30,7 +30,6 @@ errata: []
 # 2020
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 3 -->
 
 ## Avant-propos
 
@@ -39,7 +38,6 @@ En application des dispositions des articles L. 143-1 et L. 143-4 du code des ju
 La divulgation prématurée, par quelque personne que ce soit, des présentes observations provisoires, qui conservent un caractère confidentiel jusqu’à l’achèvement de la procédure contradictoire, porterait atteinte à la bonne information des citoyens par la Cour. Elle exposerait en outre à des suites judiciaires l’auteur de toute divulgation dont la teneur mettrait en cause des personnes morales ou physiques ou porterait atteinte à un secret protégé par la loi.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ## Mission interministérielle enseignement scolaire
 
@@ -58,7 +56,6 @@ La divulgation prématurée, par quelque personne que ce soit, des présentes ob
 ###### Graphique n° 1 : mission Enseignement scolaire - exécution 2020 (CP, en M€)
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 5 -->
 
 ## Synthèse
 
@@ -73,7 +70,6 @@ Comme l’année précédente, les documents prévisionnels de gestion font éta
 Cette année encore, les crédits exécutés de la mission dépassent le plafond fixé par la loi de programmation des finances publiques, référence devenue certes discutable du fait des conséquences de la crise sanitaire. Dans ce contexte, le dépassement est cependant moins élevé que l’année précédente (1,14 Md€), le déploiement d’instruments adaptés, qui doivent être maintenus et renforcés, ayant contribué à un meilleur pilotage.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Il est indispensable de poursuivre cet effort.
 
@@ -90,7 +86,6 @@ Néanmoins, un grand nombre d’emplois permanents contribuant à la mission Ens
 Conformément à la démarche d’amélioration de l’accueil des élèves en situation de handicap à l’école, inscrite dans la loi du 26 juillet 2019 pour une école de la confiance, les crédits de cette action présentent la seconde plus forte hausse du programme 230, à hauteur de 22,4 % : 1 845,7 M€ ont été consacrés à cette action en 2020 contre 1 508 M€ en 2019. Il s’agit pour une large part de dépenses de personnel, constituées essentiellement de la rémunération des AESH pris en charge sur le titre 2 (35 647 ETPT en 2020 contre 34 687 en 2019) et sur les crédits d’intervention du titre 6 (32 346 ETPT), c’est-à-dire via les subventions versées aux établissements qui les emploient. Le nombre total d’AESH s’élève à 67 993 ETPT, il a augmenté de 35 % depuis 2019.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 7 -->
 
 **
 
@@ -109,7 +104,6 @@ Cependant, l’articulation entre l’architecture de la mission et les grands o
 Enfin les caractéristiques du financement et de la gestion des actions des programmes investissement d’avenir (PIA) ont déjà été critiquées par la Cour. Elles s’apparentent à un processus de débudgétisation, qui permet de soustraire les crédits dédiés au financement des opérations des PIA au principe d’annualité et aux risques de régulation budgétaire. Des efforts de lisibilité et de transparence sont toujours nécessaires.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 # RECOMMANDATIONS
 
@@ -132,7 +126,6 @@ Recommandation n° 6 reconduite (MENJS et MAA) : Introduire par programme budgé
 Recommandation n° 7 reconduite (MENJS) : renseigner annuellement les indicateurs LOLF, en particulier ceux relatifs à l’objectif prioritaire d’atteinte par les élèves des connaissances et compétences du socle commun ; les décliner à tous les niveaux opérationnels pour les dialogues de gestion.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 9 -->
 
 ## Sommaire
 
@@ -151,7 +144,6 @@ Introduction ...................................................................
 3.1 Les dépenses fiscales ............................................................ 57 3.2 Les opérateurs ...................................................................... 60 3.3 Les fonds de concours .......................................................... 66 3.4 Les fonds sans personnalité juridique .................................. 66 3.5 Les programmes d’investissements d’avenir ........................ 68 3.6 L’analyse de la performance ................................................ 74 3.7 Une approche de la dépense totale ....................................... 82
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 11 -->
 
 ## Introduction
 
@@ -170,12 +162,10 @@ Avec 74 014,47 M€ de crédits de paiement, la mission interministérielle ense
 [^1]: 1 Hors mission Remboursements et dégrèvements.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Les six programmes de la mission, dont la maquette est demeurée stable, financent essentiellement des dépenses de rémunération du personnel puisque les dépenses de titre 2 représentent 93 % des crédits de la mission, inscrits en LFI (respectivement 99,8 % et 99,7 % pour les programmes d’enseignement 140 et 141). Par ailleurs, les 1 034 419 ETPT de la mission représentent 53,2 % (50 % en 2012) du total du plafond d’emplois autorisés par la LFI pour le budget général et les budgets annexes de l’État. Le principal enjeu de gestion de la mission est donc le pilotage de la masse salariale et la gestion des ressources humaines du ministère dont la crise sanitaire a significativement affecté l’expertise des facteurs d’évolution tout au long de l’exercice.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 13 -->
 
 # 1 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
@@ -204,7 +194,6 @@ Le décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et
 Le document de répartition initiale des crédits et des emplois a été visé par le CBCM le 3 janvier 2020 qui a noté le respect global de la procédure (respect des crédits et des emplois votés en LFI, calcul de la réserve de précaution conforme aux instructions budgétaires et le cas échéant, aux arbitrages interministériels).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Le CBCM a rendu le 11 mars 2020 un avis favorable sur les documents prévisionnels de gestion des crédits hors titre 2 pour quatre programmes (139, 140, 141 et 214) et le 17 mars 2020 pour le programme 230. Toutefois, ces avis favorables étaient assortis de réserves. Le CBCM invitait le ministère de l’éducation nationale « à prendre toute mesure d’économie pour limiter l’exécution de la dépense aux seuls crédits disponibles ». La programmation affichait un dépassement des crédits disponibles pour trois programmes nécessitant un dégel total ou partiel de la réserve de précaution : 8,4 M€ en AE et CP pour le programme 139 ; 12,7 M€ en AE et 18,6 M€ en CP pour le programme 2142. Le déficit prévisionnel du programme 230 de 52,7 M€ en AE et CP - en forte hausse par rapport au celui de 2019 estimé à 9,3 M€ et imputable à hauteur de 31,8 M€ aux bourses - nécessitait à la fois le dégel total de la réserve de précaution, mais aussi un abondement de crédits de 3,2 M€ en AE et CP. De même, le CBCM soulignait l’incertitude de la dépense sur les AESH. La programmation des programmes 140 et 141 était présentée à l’équilibre et n’anticipait pas de dégel. Toutefois, le CBCM notait qu’elle reposait sur des ressources non acquises au moment de la programmation (reports, fonds de concours, fongibilité asymétrique).
 
@@ -215,7 +204,6 @@ Le CBCM a visé le DPGECP (note du 10 mars 2020)3. Les dépenses de personnel ho
 [^2]: 2 Sur le programme 214, le déficit de 12,7 M€ en AE aurait été couvert par un dégel partiel de la réserve tandis que le déficit de 18,6 M€ en CP aurait nécessité un dégel total. 3 En application de l’article n° 92 du décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique, le contrôleur budgétaire et comptable ministériel vise le document prévisionnel de gestion des emplois et des crédits de personnel (DPGECP). Le visa porte sur le respect du plafond d'autorisation d'emplois exprimé en équivalent temps plein travaillé et du plafond des crédits de personnel ouverts en loi de finances.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 15 -->
 
 Toutefois, le CBCM estimait que la prévision budgétaire reposait sur des hypothèses non confirmées4. De plus, il existait selon lui des marges de gestion sur la contribution du programme 139 au régime temporaire de retraite des enseignants du privé (RETREP). Sous ces réserves, le CBCM a validé le DPGECP en invitant le ministère à prendre toutes les mesures pour éviter une ouverture nette de crédits en fin d’exercice.
 
@@ -226,7 +214,6 @@ Les aléas liés à la crise sanitaire ont rendu la programmation budgétaire pa
 [^4]: 4 La prévision budgétaire du ministère incluait 137 M€ hors CAS de mesures nouvelles interministérielles, en particulier la prime de fidélité pour les personnels exerçant en Seine-Saint-Denis depuis plus de cinq ans (125 M€). 5 L’impact de la crise sanitaire sur le T2 hors CAS était estimé par le ministère en CRG 1, à 42,8 M€, estimation abaissée à 18,2 M€ en CRG 2. Sur le HT2, le montant prévisionnel des dépenses engendrées par la Covid était initialement de 323 M€. Le coût net a également été revu à la baisse en CRG 2 et estimé à 79,2 M€, ce qui conduisait le ministère à solliciter un dégel de 69 M€ en AE et 40 M€ en CP, ainsi qu’une ouverture nette de crédits de 32 M€ et 27 M€ en CP. 6 Soit un dépassement sur le T2 de 43,2 M€ par rapport aux crédits ouverts en LFI.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ###### Le programme 143 – Enseignement technique agricole
 
@@ -241,7 +228,6 @@ La prévision d’exécution budgétaire des crédits hors titre 2 était quant 
 [^7]: 7 Avis rendu le 31 décembre 2019 sur le DRICE transmis le 19 décembre 2019. 8 Avis rendu le 10 mars 2020 sur le document prévisionnel de gestion transmis le 18 février 2020. 9 Dans le contexte de la crise sanitaire, la transmission du CRG 1 relatif à l’exécution du titre 2 a été, d’un mois d’un commun accord entre le CBCM et le secrétariat général, reportée d’un mois au 26 juin 2020. Cependant, le secrétariat général a transmis dès le 12 mai au CBCM une note d’analyse sur les conséquences prévisionnelles de la crise sur la masse salariale sur la base de l’exécution à fin avril, cette note ayant fait l’objet d’une analyse du CBCM le 29 mai. Le CRG 1 relatif au HT2 a été transmis le 19 mai. 10 Le CRG 2 relatif au T2 a été transmis le 11 septembre 2020 au CBCM.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 17 -->
 
 ##### 1.1.2 Les reports d’AE
 
@@ -259,7 +245,6 @@ Après avoir diminué en 2019 (- 14 %), le montant des AENE au 31 décembre 2020
 [^11]: 11 Art. 158 du décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique qui dispose que « si pendant une période de deux ans, aucune consommation d’autorisation d’engagement n’intervient au titre d’une opération d’investissement pour laquelle une décision d’affectation est intervenue, les autorisations d’engagement correspondantes ne sont pas reportées […] ». 12 Dont immobilier des services administratifs (103,34 M€) ; immobilier des constructions scolaires outre-mer (108,17 M€) et immobilier des établissements à la charge de l’État (1,03 M€).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ### 1.2 La gestion des crédits et sa régularité
 
@@ -280,7 +265,6 @@ Au titre de l’année 2020, la mise en réserve initiale des crédits (426,4 M�
 [^13]: 13 Ces dépenses sont constituées de : - pour le programme 139 : de la part « personnel » du forfait d’externat ; - pour le programme 230 : de la rémunération des personnels d’assistance éducative (AED), des AESH, des contrats aidés, des MI-SE de la Polynésie française, des personnels techniques territoriaux de Mayotte ; - pour le programme 214 : de la part des subventions pour charges de service public versées aux opérateurs de l’État consacrée à la rémunération des personnels.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 19 -->
 
 Les crédits ouverts au titre du Grand Plan d’Investissement (GPI) du programme 214 ont été exclus de la mise en réserve14.
 
@@ -293,7 +277,6 @@ Au final, les crédits mis en réserve sur le hors titre 2 ont fait l’objet d�
 [^14]: 14 Les crédits du GPI (initiative 21) du programme 214 exonérés de la réserve de précaution s’élèvent à 21,76 M€ en AE sur le titre 2 et à 56,05 M€ en AE et 57,7 M€ en CP sur le hors titre 2. Ces crédits correspondent au financement des projets informatiques CYCLADES, OPER@, OP@LE, portail Parents et SIRHEN. 15 2,3 M€ sur le P 139 et 21,7 M€ sur le P 230. 16 Soit un montant de 28 M€ en AE et de 29,2 M€ en CP.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ###### 1.2.1.2 La réserve de précaution sur le programme 143 Enseignement technique agricole
 
@@ -304,7 +287,6 @@ En gestion, les mesures prises au regard de la crise sanitaire pour assurer la c
 [^17]: 17 Le taux pondéré appliqué aux établissements du temps plein s’établit ainsi à 2,1 %.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 21 -->
 
 ###### 1.2.1.3 Une levée de la réserve anticipée très tôt dans l’année
 
@@ -321,7 +303,6 @@ La LOLF prévoit une mise en réserve des crédits limitatifs pour assurer « le
 Le montant total des reports de crédits s’est élevé à 197,72 M€ en AE (dont 52,57 M€ de reports sur fonds de concours) et 80,66 M€ en CP (dont 69,30 M€ de reports sur fonds de concours). Ce montant est en recul par rapport à 201918.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 <!-- tableau id=p022-t231 pages=22 -->
 - **Titre** : Tableau n° 4 : les reports de crédits pour 2020 (en M€)
@@ -352,7 +333,6 @@ La LFR 4 a procédé à :
 [^18]: 18 En 2019, le montant total des reports s’élevait à 237,87 M€ en AE (dont 73,67 M€ de reports sur fonds de concours) et 123,24 M€ en CP (dont 86,76 M€ de reports sur fonds de concours. 19 Loi n° 2020-935 du 30 juillet 2020 de finances rectificative pour 2020 et loi n° 2020-1473 du 30 novembre 2020 de finances rectificative pour 2020.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 23 -->
 
 - une annulation nette de CP de 55,03 M€ (ouverture de 198,21 M€ et annulation de 253,24 M€).
 
@@ -367,7 +347,6 @@ Deux décrets de transfert ont été pris en cours de gestion pour un solde posi
 [^20]: 20 À l’inverse, des annulations ont affecté les crédits T2 des programmes 141 – Enseignement public scolaire du second degré (-68,8 M€), 214 – Soutien de la politique de l’éducation nationale (-71,6 M€) et 143 - Enseignement technique agricole (-13,4 M€). L’annulation de crédits du programme 143 est liée notamment au recrutement de contractuels à la place de statutaires. 21 Ils s’élevaient à 467,3 M€ en 2017, à 205,4 M€ en 2018 et à 145,1 M€ en 2019. 22 Décret no 2020-1015 du 7 août 2020 portant transfert de crédits et décret no 2020-1448 du 24 novembre 2020 portant transfert de crédits.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Soutien de la politique de l’éducation nationale et destiné au financement des développements informatiques nécessaires pour la mise en œuvre de l’obligation de formation.
 
@@ -384,7 +363,6 @@ Enfin, plusieurs arrêtés portant ouverture de crédits d’attributions de pro
 [^23]: 23 Article 11 de la LOLF.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 25 -->
 
 ##### 1.2.3 Globalisation et fongibilité asymétrique
 
@@ -397,7 +375,6 @@ En ce qui concerne les crédits du ministère de l’éducation nationale, de la
 La principale de ces mesures concerne le programme 140 – Enseignement scolaire public du premier degré. 12,67 M€ ont été transférés vers le hors titre 2 afin de compenser la dépense engagée par les collectivités territoriales pour l’accueil des élèves mis en place les jours de grève. Ce mouvement est financé par des crédits correspondant aux retenues sur salaires des enseignants grévistes. Il est en forte hausse par rapport à 2019 (+ 33 %) et représente le niveau le plus élevé constaté depuis 2012.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Au niveau central, quatre demandes de fongibilité asymétrique ont été formulées. La plus importante concernait le programme 214 – Soutien de la politique de l’éducation nationale. Ce mouvement conjoncturel de 11,33 M€ a été rendu possible par une sous-exécution des crédits de titre 2 dû à la crise sanitaire. Il a permis d’abonder les crédits du hors titre 2 pour financer des dépenses supplémentaires liées à la crise : achat d’un million de tests antigéniques (5,8 M€) et d’équipements de protection individuels (5 M€) et couverture des frais d’acheminement vers les services (0,5 M€).
 
@@ -410,7 +387,6 @@ Le mouvement de fongibilité asymétrique, qui affecte chaque année les crédit
 [^24]: 24 Cf. rapport de la Cour de 2015 sur l’Institut de France et les cinq académies mentionnant la contradiction entre l’exonération du remboursement de la rémunération principale des fonctionnaires mis à disposition et la réglementation issue de la loi du 2 février 2007 sur la modernisation de la fonction publique et du décret du 26 octobre 2007 sur la mise à disposition. 25 Ce mouvement récurrent, équivalent à 466 ETPT, est opéré au profit des établissements privés du temps plein pour leur permettre de recruter des personnels enseignants et documentalistes à temps incomplet et remplacer des enseignants contractuels absents.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 27 -->
 
 Une seconde opération de fongibilité asymétrique de 427 276 € hors CAS pensions est intervenue en gestion en raison de la baisse du nombre d’AESH ayant finalement pu bénéficier d’un CDI. Au final, la fongibilité asymétrique opérée sur le programme 143 s’élève à 19,03 M€.
 
@@ -423,7 +399,6 @@ Une seconde opération de fongibilité asymétrique de 427 276 € hors CAS pens
 [^26]: 26 L’amendement prévoyait un abondement de 2,130 M€ des crédits HT2, la correction prend en compte la mise en réserve de 0,5 %. La minoration, qui ramenait le montant de la fongibilité asymétrique au titre de la subvention « article 44 » à 18 880 650 €, a permis de rétablir ces crédits sur le titre 2.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Au cours de la gestion 2020, les AE ont été abondées de 302,7 M€ (soit une hausse de 0,41 % des crédits disponibles) et les CP de 179,4 M€ (hausse 0,24 % des crédits disponibles27). La consommation des crédits ouverts est en léger recul par rapport à l’exercice précédent, mais se maintient à un niveau élevé : 99,42 % des AE et 99,70 % des CP (contre respectivement 99,57 % et 99,74 % en 2019).
 
@@ -434,7 +409,6 @@ Au cours de la gestion 2020, les AE ont été abondées de 302,7 M€ (soit une 
 [^27]: 27 Soit une augmentation en CP à peine plus élevée que celle constatée en 2019 (0,20 %).
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 29 -->
 
 ###### Graphique n° 4 : LFI et exécution 2016-2020 (CP, Mds €)
 
@@ -445,7 +419,6 @@ Sources : LFI, RAP 2019, Infocentre Chorus
 En 2020, les crédits de paiement de la mission ont progressé à périmètre constant de 1,7 % par rapport à ceux votés en LFI 2019 (la hausse est de 1,9 % pour les AE). Les crédits exécutés en 2020 sont en hausse de 1,7 % en AE et CP par rapport à 2019.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Les crédits de la mission sont caractérisés par la prépondérance très marquée des dépenses de personnel (93 % des CP consommés en 2020).
 
@@ -460,7 +433,6 @@ Le plafond d’emplois de la mission Enseignement scolaire pour 2020 adopté en 
 [^28]: 28 2019 : + 0,6 % ; 2018 : + 1,39 % ; 2017 : + 2,04 % ; 2016 : + 1,3 % ; 2015 : + 1 %.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 31 -->
 
 ###### Tableau n° 8 : plafond d’emplois 2020 par programme, en ETPT
 
@@ -473,7 +445,6 @@ En 2020, l’exécution est de nouveau marquée par une sous-réalisation du pla
 [^29]: 29 13 867 en 2018, 16 814 ETPT en 2017 et 12 702 ETPT en 2016.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ###### Tableau n° 9 : consommation du plafond d’emplois 2019 et 2020
 
@@ -496,7 +467,6 @@ Pour l’année 2020, le schéma d’emplois prévisionnel ne prévoyait pas de 
 [^30]: 30 + 13 736 ETPT en 2018, + 16 320 ETPT en 2017, + 12 634 ETPT en 2016, + 10 153 ETPT en 2015.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 33 -->
 
 L’année 2020 se caractérise par la poursuite de l’infléchissement engagé l’an passé avec un solde des entrées et des sorties qui entraîne une diminution des équivalents temps plein au MENJ dans un contexte général caractérisé par un solde global des créations et suppressions d'emplois de 1 571 ETP dans l’ensemble de la fonction publique de l’État.
 
@@ -513,7 +483,6 @@ Concernant le programme 141, la sur-exécution trouve partiellement sa source da
 [^31]: 31 Les autorisations de recrutement correspondantes ont également concerné l’enseignement privé, de même que les mesures destinées aux néo bacheliers mentionnées infra.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 2019/202032 a également apporté des souplesses aux chefs d’établissement dans le second degré permettant de limiter le recours aux contractuels.
 
@@ -539,7 +508,6 @@ Une baisse sévère des effectifs d'élèves découle des évolutions démograph
 [^32]: 32 Décret n° 2019-309 du 11 avril 2019 portant création d’une seconde heure supplémentaire hebdomadaire non refusable par les enseignants du second degré. 33 Les perspectives démographiques du lycée ne devraient évoluer à la baisse qu'après 2024.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 35 -->
 
 ###### Tableau n° 11 : schémas d’emplois pour la MIES, exécution 2020, en ETP
 
@@ -552,7 +520,6 @@ En 2020, si les crédits votés en loi de finances initiale sur le titre 2 ont �
 [^34]: 34 Annulation nette de CP de 13,9 M€ ; ouverture nette d’AE de 19,2 M€. 35 L’ouverture de crédits T2 sur les programmes 139, 140 et 230 de 165,83 M€ a été en grande partie compensée par l’annulation de crédits de T2 sur les programmes 141, 143 et 214 pour un montant total de 153,80 M€.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ###### Tableau n° 12 : prévision LFI et consommation des crédits T2, CAS et hors CAS Pensions (en M€)
 
@@ -571,7 +538,6 @@ En 2020, la masse salariale exécutée a augmenté de 0,91 Md€, soit + 1,35 % 
 [^36]: 36 La progression avait été de 1,36 Md€ (+ 2,1 %) en 2018 et de 2,67 Md€ (+ 4,3 % en 2017).
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 37 -->
 
 ###### Tableau n° 14 : évolution des emplois et de la masse salariale entre 2019 et 2020
 
@@ -599,7 +565,6 @@ Au sein du MENJS, la masse salariale a continué à croître alors que les emplo
 Le glissement vieillesse technicité (GVT) est l’une des composantes essentielles de l’effet valeur qui est observé ci-dessus sur la masse salariale et qui s’ajoute à l’effet volume, résultant de l’évolution du volume d’emplois à rémunérer et des heures supplémentaires. En 2020, le GVT solde est évalué à 324,8 M€, supérieur de 22,4 M€ à la LFI (soit + 30,9 M€ en incluant le paiement de la GIPA non inclus en LFI et la variation de l’IC-CSG entre 2019 et 2020).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ###### Un potentiel effet de report de 30 M€ sur 2021
 
@@ -620,7 +585,6 @@ Ainsi, depuis 2017 le coût de ce dispositif aura dépassé le milliard d'euros 
 [^37]: 37 Décalage des concours, retenues sur rémunération pour faits de grève, attribution de la prime Covid, etc.,
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 39 -->
 
 Cour, la nécessité de contrepartie peut et doit être mieux prise en compte dans la politique salariale du MENJS. A ce titre, les mesures sur le métier d’enseignant projetées à la suite du Grenelle de l’éducation doivent être une occasion à saisir par le ministère.
 
@@ -646,7 +610,6 @@ Plus de 82 % des dépenses de fonctionnement (détails annexe 4) sont exécutée
 [^38]: 38 Ces deux programmes affichent un taux d’exécution inférieur respectivement à 50 % : 45,3 % et 36,9 %. La sous exécution du programme 143 s’explique par l’exécution sur le titre 6 (crédits d’intervention) de dépenses qui avaient été budgétées à tort en LFI sur le titre 3. Il s’agit notamment des actions mises en œuvre, dans le cadre du dispositif national d’appui à l’enseignement agricole technique, par les établissements nationaux d’appui. En ce qui concerne le programme 139, les frais de gestion du RETREP et du REGREPT, prévus en 2020, seront réglés début 2021.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 L’écart observé entre la prévision et l’exécution 2020 s’explique principalement par une budgétisation en titre 3 de dépenses parfois exécutées sur d’autres titres, comme les dépenses liées aux grands projets informatiques (cf. infra). Ces écarts avec les prévisions de la LFI sont récurrents. Il serait nécessaire de procéder à une répartition budgétaire sincère et cohérente avec les objectifs des programmes. Par ailleurs, les frais de déplacement du programme 214 ont sensiblement diminué en raison de la crise sanitaire (-3 M€ par rapport à 2019, soit une diminution de 36 %). Ils sont également en recul sur les programmes 140, 141 et 230 (- 10,5 M€) pour la même raison.
 
@@ -661,7 +624,6 @@ Par ailleurs, des surcoûts résultent de l’accompagnement accru des enseignan
 Le constat de recul du taux d’exécution des crédits de formation est identique pour le programme 141 - Enseignement scolaire public du second degré (59,1 % en 2020 contre 69,8 % en 2019). Selon l’enquête menée par la DGESCO auprès des académies, cette économie provient principalement de la contraction des moindres dépenses dues au report ou à l’annulation de certaines formations pendant la période de confinement liés au report d’une partie de ces formations sur le dernier trimestre 2020 d’une part, et à la mise en place de formations répondant à de nouveaux besoins des enseignants liés à la situation sanitaire d’autre part.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 41 -->
 
 ###### 1.3.3.2 Les dépenses d’intervention
 
@@ -678,7 +640,6 @@ Les dépenses de guichet relevant du MAA se sont élevées à 449,7 M€ (princi
 Les dépenses discrétionnaires du MENJ se sont élevées à 2 569 M€ en 2019, pour une inscription de 2 468 M€ en LFI 2019, soit une sous consommation de 100,5 M€. Par rapport à l’exécution 2019, les dépenses sont en hausse 493 M€, soit + 9,3 %. Cette forte croissance résulte de l’augmentation de la subvention versée aux EPLE au titre de l’assistance éducative qui augmente de 502,8 M€, soit + 28,6 par rapport à 2019 sous l’effet de l’augmentation du nombre d’agents dédiés à l’inclusion scolaire. La subvention versée au EPLE a permis de rémunérer 81 260 ETPT dont 49 004 assistants d’éducation et 32 256 contrats d’accompagnants des élèves en situation de handicap. Après trois années de hausse, le nombre d’AED a diminué de 296 ETP en 2020. Cependant, il a progressé de 0,9 % depuis 2018. Le nombre d’AESH rémunérés sur le HT2 a doublé en un an passant de 15 704 en 2019 à 32 346 en 2020. Cette croissance s’explique par la hausse des prescriptions d’aides humaines mutualisées et surtout par l’accélération de la transformation des contrats aidés en emplois d’AESH39.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ###### L’inclusion scolaire des élèves en situation de handicap
 
@@ -687,7 +648,6 @@ Les crédits de l’action 3 « inclusion scolaire des élèves en situation de 
 [^39]: 39 Lors de la conférence nationale du handicap du 19 mai 2016, il a été annoncé la transformation sur 5 ans des 56 000 contrats aidés occupant des fonctions d’accompagnement d’élèves en situation de handicap à cette date en 32 000 emplois d’AESH, soit 6 400 ETP par an. Afin d’accélérer la dé-précarisation des personnels, la dernière vague d’insertion, initialement prévue à la rentrée 2020, a été avancée. Il a ainsi été décidé de transformer, dès la rentrée 2019 et jusqu’en juin 2020, les 29 000 contrats aidés restants en 16 571 ETP d’AESH. 40 L’action 6 consacrée aux actions éducatives progresse de 33,4 %. 41 Les crédits exécutés de l’action 3 s’élevaient à 795 M€ en 2016 et à 1 145,20 M€ en 2018. 42 6 815 contrats ETPT d’AESH sur titre 2 ont été créés en 2020, soit 2 815 de plus que prévu en LFI 2020. 43 La circulaire du 18 avril 2019 dispose que, dans le cadre du plan de transformation, l’autorité chargée du recrutement des AESH en CDD est exclusivement l’EPLE et ceci, quel que soit le type de mission exercée et quel que soit le lieu d’affectation (école, EPLE, établissement d’enseignement privé sous contrat). En conséquence, un contrat
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 43 -->
 
 12 479 ETPT en CDI et 23 168 ETPT en CDD, il a augmenté de 35 % depuis 2019, principalement en raison de la transformation des contrats aidés en AESH44.
 
@@ -716,7 +676,6 @@ Le dépenses d’investissement relèvent presque exclusivement du programme 214
 aidé recruté en CDD en tant qu’AESH est financé sur le HT2 et placé hors plafond d’emplois, y compris s’il exerce des fonctions d’aide individuelle. 44 En 2020, 3 989 contrats aidés (CAE-CUI) ont été transformés en AESH, uniquement sur le hors titre 2. 45 Les dépenses de titre 5 sur les autres programmes sont marginales : 30 000 € en AE et CP sur le programme 140 ; 0,12 M€ en AE sur le programme 143.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 2020 a inscrit des crédits de titre 5 à hauteur de 177,5 M€ en AE et de 62,9 M€ en CP. En LFI, les inscriptions en AE ont fortement augmenté par rapport à 2019 (+ 68,5 M€, soit + 62,8 %) alors que les CP ont diminué (- 15,5 M€, soit - 19,7 %).
 
@@ -735,7 +694,6 @@ Ce sujet est traité dans la partie consacrée aux opérateurs (point 3.2.2.).
 [^46]: 46 Dont 21,95 M€ pour le seul projet SIRH (ex-SIRHEN), les autres projets sont OCEAN-CYCLADES (gestion des examens et concours), OP@LE (refonte du logiciel comptable des EPLE) et OPER@ (remplacement de l’application GOSPEL et autres applications de paie utilisées par les EPLE). 47 Sur 53,3 M€ inscrits en titre 3 au titre des grands projets informatiques, 29,1 M€ ont été exécutés en titre 5.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 45 -->
 
 ### 1.4 Perspectives associées à la trajectoire budgétaire
 
@@ -765,12 +723,10 @@ Le dépassement systématique du plafond observé depuis l’entrée en vigueur 
 La loi de finances pour 2021 intègre d’ores et déjà une enveloppe de 460 M€ liée à des mesures catégorielles pour la mission enseignement scolaire, dont 400 M€ pour la revalorisation des enseignants (500 M€ y compris l’extension en année pleine sur 2022). Par ailleurs, le versement de la prime informatique, puis de la prime d’attractivité, en 2021 accompagneront le démarrage d’un chantier de revalorisation des rémunérations et des carrières des enseignants, tirant profit des conclusions du Grenelle de l’éducation.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Le financement de telles réformes devrait être mieux documenté et s’inscrire dans une prévision de croissance des dépenses cohérente avec une nouvelle loi de programmation des finances publiques. Des mesures d’ajustement doivent être rapidement adoptées pour atteindre cet objectif.
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 47 -->
 
 # 2 L’IMPACT DE LA CRISE SANITAIRE
 
@@ -799,7 +755,6 @@ Près de 130 M€ de dépenses supplémentaires de masse salariale sont directem
 [^48]: 48 Le détail de la ventilation figue en annexe n° 5.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 - un supplément pour les vacations en santé scolaire.
 
@@ -820,7 +775,6 @@ Si la crise sanitaire a eu pour effet d’augmenter le taux de réussite au bacc
 [^49]: 49 Ce plan prévoit une augmentation des capacités d’accueil en STS et en classes passerelles ainsi que le développement des formations courtes (1 an) 50 Les autorisations de recrutement correspondantes ont également concerné l’enseignement privé.
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 49 -->
 
 Ces dépenses supplémentaires ont été atténuées par 60 M€ de moindres dépenses.
 
@@ -839,7 +793,6 @@ La consommation totale d’heures supplémentaires effectives (HSE) durant l’a
 [^51]: 51 À raison d'une heure par semaine, pour 36 semaines d'enseignement.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 La moindre consommation d’HSE sur cette période a toutefois été en partie compensée par un recours accru aux HSE pour les stages de vacances scolaires52 ou l’accompagnement à la rentrée afin d’aider les élèves les plus en difficulté.
 
@@ -862,7 +815,6 @@ En termes de crédits, l’incidence de la crise sanitaire est davantage percept
 [^52]: 52 Extrait de la réponse du ministère de l'éducation nationale, de la jeunesse et des sports à la question écrite n° 17313 publiée dans le JO Sénat du 24/09/2020 - page 4356 : « Les données communiquées par les académies ont permis d'établir un programme prévisionnel national qui recense la participation d'environ 188 500 élèves au dispositif École ouverte ».
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 51 -->
 
 <!-- tableau id=p051-t204 pages=51 -->
 - **Titre** : Tableau n° 21 : les crédits de formation des personnels enseignants (programmes 139,140 et 141, HT2, en CP, consommés en 2019 et 2020)
@@ -897,7 +849,6 @@ Globalement, les crédits consommés en 2020 au titre de la formation des person
 Au cours de la période mars-juillet 2020, 3,20 M€ ont été consommés contre 5,68 M€ sur la même période 2019, soit une baisse de
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 2,48 M€ (- 44 %). Cette situation est justifiée par l’annulation de nombreuses formations, le report de certains stages sur le dernier trimestre 2020 ou sur l’année 2021 et par la mise en place de formations à distance ne nécessitant pas de frais de déplacement.
 
@@ -918,7 +869,6 @@ Une part des économies constatées suite à l’annulation des épreuves d’ex
 Le solde des économies de la brique « examens et concours » a été redéployé vers les briques impactées par la crise sanitaire afin de couvrir partiellement les besoins de financement identifiés sur les briques « Autres dépenses de fonctionnement courant » ou « Systèmes d’information ».
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 53 -->
 
 ###### Estimations de l’impact de la crise sanitaire sur le baccalauréat
 
@@ -945,7 +895,6 @@ Plusieurs mesures liées aux impacts de la crise sanitaire COVID-19 ont été en
 Ces mesures sont estimées à 45,43 M€ en CP et se répartissent comme suit :
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ###### Les dépenses de fonctionnement courant
 
@@ -978,7 +927,6 @@ L’augmentation des dépenses d’intervention du programme 139 s’explique pr
 L’augmentation des dépenses de guichet tient principalement au forfait d’externat (+ 19 M€) qui tient compte, outre d’un accroissement des effectifs d’élèves et des revalorisations successives des taux en 2017 et 2019, d’une dépense exceptionnelle de 3 M€ en 2020 consacrée aux recrutements par les établissements privés sous contrat du 2nd degré de personnels faisant fonction d’assistant d’éducation (AED) pour améliorer le remplacement dans le contexte de la crise sanitaire. Cette dépense a été financée en partie par redéploiement entre briques mais également par des crédits supplémentaires (+ 1 M€) alloués au programme dans le cadre la LFR n° 2020-1473 du 30 novembre 2020.
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 55 -->
 
 Cette augmentation de la dépense tient également aux dispositifs mis en œuvre, au sein du programme 230, dans le cadre de la crise sanitaire, votés en LFR3, à savoir : « Vacances apprenantes » avec 23,7 M€ en CP et « 2S2C » avec 10,3 M€ en CP.
 
@@ -997,7 +945,6 @@ Si la crise sanitaire n’a pas eu de conséquences sur le rythme d’exécution
 Pour les opérateurs, les effets de la crise sanitaire sur leur situation financière se sont principalement traduits par des reports et/ou des annulations de recettes et de dépenses mais également par des surcoûts ou des recettes supplémentaires, impactant ainsi leur solde budgétaire et conduisant certains d’entre eux à adopter des budgets rectificatifs (Cf. § 3.2.4).
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 L’impact de la crise sur le programme 143 Les dépenses supplémentaires occasionnées par la crise sanitaire sont estimées par le ministère de l’agriculture à 14,6 M€ en AE et CP sur le hors T2.
 
@@ -1012,7 +959,6 @@ La mesure gouvernementale octroyant une bourse exceptionnelle de 150 € aux ét
 Les autres dépenses conjoncturelles concernent l’achat de masques (0,48 M€), le dispositif de classe virtuelle permettant d’assurer la continuité pédagogique (0,20 M€) et le dispositif Docaposte pour l’acheminement des devoirs (0,21 M€). À l’inverse, les dépenses afférentes à l'organisation et à la gestion des examens ont diminué de 3,34 M€ par rapport à 2019.
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 57 -->
 
 # 3 MOYENS CONSACRÉS PAR L’ÉTAT A LA POLITIQUE DE L’ENSEIGNEMENT SCOLAIRE
 
@@ -1027,7 +973,6 @@ Seule la réduction d’impôt pour frais de scolarité dans l’enseignement se
 [^53]: 53 Exonération d’impôt sur le revenu des salaires perçus par les jeunes au titre d’une activité exercée pendant leurs études secondaires ou supérieure ou leurs congés scolaires ou universitaires.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 ###### Graphique n° 8 : dépenses budgétaires et fiscales par programme (Mds €)
 
@@ -1038,7 +983,6 @@ Sur une période plus resserrée (2018-2020), la tendance est également à la b
 [^54]: 54 Article 38 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020.
 
 <!-- p. 59 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 59 -->
 
 <!-- tableau id=p059-t192 pages=59 -->
 - **Titre** : Tableau n° 23 : dépenses fiscales depuis 2018, en M€
@@ -1060,7 +1004,6 @@ Sur une période plus resserrée (2018-2020), la tendance est également à la b
 Ces dépenses restent cependant peu ciblées envers les familles en difficulté financière et sont insuffisamment évaluées. Par exemple, l’exonération des salaires des apprentis ne concerne que ceux dont le foyer fiscal est imposable. Il en est de même pour la réduction d’impôts pour frais de scolarité dans le secondaire. Pour l’exonération concernant les salaires des étudiants, si le comité d’évaluation des dépenses fiscales et des niches sociales l’a jugé pertinente au regard de l’objectif poursuivi, il a jugé que l’absence de données sur les bénéficiaires ne permet pas d’en apprécier l’impact. De même, l’évaluation de l’impact du taux réduit de TVA sur la restauration collective est délicate.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 Enfin, les crédits d’impôts relatifs aux cours à domicile55 ne font pas l’objet d’une évaluation. Le MENJS indique que la Direction de la législation fiscale ne peut le faire, étant donné que la déclaration d'impôt sur le revenu ne prévoit qu'une seule case pour l'ensemble des dépenses ouvrant droit au crédit d'impôt en faveur de l'emploi d'un salarié à domicile.
 
@@ -1081,7 +1024,6 @@ Le COP de FEi été signé le 17 décembre 2018 pour une période de quatre ans 
 [^55]: 55 Mesure fiscale 110246 « Crédit d'impôt au titre de l'emploi d'un salarié à domicile (jusqu'en 2017: pour les contribuables exerçant une activité professionnelle ou demandeurs d'emploi depuis au moins trois mois) » du programme 103 – « Accompagnement des mutations économiques et développement de l’emploi ». 56 France Éducation international, ex Centre international d’études pédagogiques (CIEP).
 
 <!-- p. 61 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 61 -->
 
 Chaque COP est adossé à une trajectoire financière pluriannuelle, sans pour autant en faire des contrats d’objectifs et de moyens. La trajectoire financière est actualisée de façon infra-annuelle dans le cadre des échanges entre tutelles et opérateurs.
 
@@ -1114,7 +1056,6 @@ Le montant des subventions versées aux opérateurs en gestion a cependant été
 [^57]: 57 Notamment, près de - 3,1 M€ résultent de la diminution de sa SCSP (diminution de son plafond d’emplois et mesure d’économies) et - 0,9 M€ de diverses diminutions (fin du financement de l’évènement « in Fine », du livre pour l’été notamment).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 Ainsi, FEi a bénéficié de versements de la DREIC (0,29 M€) au titre d’actions spécifiques (dont l’organisation du baccalauréat international).
 
@@ -1142,7 +1083,6 @@ Le nombre d’emplois sou plafond des opérateurs inscrits au programme 214 atte
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 63 -->
 
 L’évolution a été contrastée au sein des opérateurs. Ainsi, Fei a bénéficié de 4 ETPT supplémentaires en raison de la forte d’activité de l’établissement prévisible en 2020 compte tenu de la forte activité constatée en 2019 alors que Réseau Canopé a vu son plafond d’emplois diminuer de 47 ETPT correspondant à un abattement technique au vu du nombre de postes demeurés structurellement vacants lors des exercices précédents. Enfin, l’ONISEP s’est vu appliquer un schéma d’emploi négatif (- 50 ETPT), conséquence du transfert de certaines compétences de l’opérateur vers les régions.
 
@@ -1157,7 +1097,6 @@ Enfin, les variations observées depuis 2015 traduisent le schéma d’emplois r
 [^58]: 58 Elles concernent 7 emplois à l’ONISEP, 3 emplois au CEREQ et 1 au FEi.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 ###### Graphique n° 9 : plafond d’emplois des opérateurs et exécution depuis 2015 (en ETPT)
 
@@ -1172,7 +1111,6 @@ Le CEREQ a vu son calendrier de réalisation des enquêtes modifié, du fait de 
 Le CNED a connu des coûts supplémentaires, principalement pour assurer la continuité pédagogique lors du premier confinement via le dispositif « Ma classe à la maison » et également pour équiper le personnel d’ordinateurs portables pour le télétravail durant les confinements. Ces dépenses ont été compensées par des aides du fonds social européen (FSE) et des subventions exceptionnelles du ministère de l’éducation nationale de la jeunesse et des sports.
 
 <!-- p. 65 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 65 -->
 
 Il a également enregistré des diminutions de dépenses, notamment de personnel59. Les recettes commerciales ont, quant à elles, connu des évolutions très significatives, même s’il est encore difficile, à ce stade, de distinguer les effets liés à la campagne d’inscriptions plus favorable que les précédentes et l’effet découlant directement de la situation sanitaire. Cependant, l’ampleur même de l’augmentation (de l’ordre de 4 M€) laisse supposer que cet effet a été important, avec un recours accru à l’enseignement à distance à partir de la rentrée de septembre 2020.
 
@@ -1191,7 +1129,6 @@ Réseau Canopé a connu une forte réduction de ses dépenses (majoritairement r
 [^59]: 59 Décalage de recrutements pendant le confinement et réduction des vacations pédagogiques.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 ### 3.3 Les fonds de concours
 
@@ -1211,7 +1148,6 @@ L’enjeu de la remise en ordre des fonds sans personnalité juridique (FSPJ) es
 [^60]: 60 Cour des comptes : Rapport sur le budget de l’état en 2017, disponible sur www.ccomptes.fr
 
 <!-- p. 67 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 67 -->
 
 Le fonds de soutien au développement des activités périscolaires (FSDAP)61 organisées par les communes dans le cadre d’une semaine de quatre jours et demi. Exclusivement financé par les crédits de l’action 6 du programme 230 - Vie de l’élève, plus de 1,55 Md€ d’aides ont été versés depuis sa création.
 
@@ -1228,7 +1164,6 @@ Pour se conformer aux principes budgétaires et améliorer la visibilité du Par
 [^61]: 61 Fonds instauré par l’article 67 de la loi n° 2013-595 du 8 juillet 2013 d’orientation et de programmation pour la refondation de l’Ecole de la République. 62 35 % de ces communes ont bénéficié de la part majorée. 63 35 % de ces écoles ont bénéficié de la part majorée.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 ### 3.5 Les programmes d’investissements d’avenir
 
@@ -1251,7 +1186,6 @@ L’action du PIA 2 « Internats de la réussite » est aujourd’hui dotée de 
 Selon les données du ministère, identiques en 2020 et 2019, la première action concerne 94 projets, faisant l’objet d’une convention, dont une trentaine ainsi financés. Plus de 8 200 places sont ouvertes, avec une priorité pour les lycéens et 17 régions sont bénéficiaires. En 2019, le comité de pilotage a donné un avis favorable pour le financement de 122 places d’internat au lycée agricole de Matiti en Guyane (4,7 M€).
 
 <!-- p. 69 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 69 -->
 
 La seconde action se caractérise en termes opérationnels, par la sélection de neuf projets. Sur les 674 places programmées, 300 concernent les collèges afin de répondre aux besoins exprimés.
 
@@ -1268,7 +1202,6 @@ L'action INEE comprenait initialement cinq volets et une action transversale. El
 [^64]: 64 La construction des bâtiments scolaires ne relève pas de l’État mais des collectivités territoriales, à l’exception de Mayotte et de certains établissements de Nouvelle Calédonie. 65 Rapport public annuel 2014, Tome I, « Des internats d’excellence à ceux de la réussite :la conduite chaotique d’une politique éducative et sociale » disponible sur www.ccomptes.fr
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 ###### Tableau n° 26 : volets de l’action INEE, en M€
 
@@ -1301,7 +1234,6 @@ Les chiffres d’exécution 2020 (17,3 M€ en AE et 26 M€ en CP) figurent dan
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 71 -->
 
 La mise en œuvre des projets financés par le PIA 2 est répartie sur les trois volets suivants.
 
@@ -1318,7 +1250,6 @@ Par la suite, le passage au BYOD67 est expérimenté via un AAP à destination d
 [^66]: 66 43 % des collèges et 51 % des collèges publics. 67 « Bring your own device » : les élèves apportent leur équipement numérique en classe. 68 Hors éventuels retraitements qui pourraient être effectués en RAP.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 La première phase (ENIR 1) a permis d’équiper 80 écoles dans 751 communes et la seconde phase (ENIR 2) 2 990 écoles dans 2 819 communes, soit au total 3 791 écoles dans 3 570 communes. L’exécution au 31 mai 202069 s’élève à 14 541 009 € en AE et 9 469 269 € en CP.
 
@@ -1339,7 +1270,6 @@ Le ministère rappelle à cet effet que la convention du 29 décembre 2015 entre
 [^69]: 69 Dernière date disponible à ce jour.
 
 <!-- p. 73 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 73 -->
 
 On constate cependant la complexité de ces procédures. Aussi, bien que la mobilisation des crédits des PIA créés en 2010 et 2014 soit conforme aux règles de gestion des crédits PIA, dont les orientations générales sont définies par l’article 8 de la loi n° 2010-237 du 9 mars 2010 de finance rectificative pour 2010, leur gestion et leur utilisation contreviennent encore à plusieurs titres aux principes budgétaires, comme la Cour l’a déploré à plusieurs reprises.
 
@@ -1355,7 +1285,6 @@ S’agissant en particulier du développement du numérique pour l’éducation7
 [^70]: 70 Les montants indiqués concernent les projets sur la durée totale de leur réalisation et vont donc au-delà de 2020. 71 Institut national supérieur du professorat et de l’éducation numérique, porté par Réseau Canopé. 72 Dans la cadre du projet « Territoires numériques éducatifs », ce dispositif assurera un socle minimal pour les écoles élémentaires et équipera 1 000 enseignants néo-titulaires et les élèves des classes élémentaires en situation de fracture numérique, ainsi que la moitié des classes d’un kit d’enseignement hybride. Dans le cadre du plan de relance, plus particulièrement de la stratégie d’accélération Enseignement et numérique, il devrait être étendu à une dizaine d’autres départements.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 "investissements dans la formation en alternance", du PIA 1, pour abonder accompagner la transformation du CNED en académie numérique.
 
@@ -1372,7 +1301,6 @@ Depuis 2010, le dispositif de performance de la mission a fortement évolué : l
 Deux objectifs étaient présentés dans la présentation stratégique de la mission du PAP 2010 : « conduire tous les élèves à la maîtrise des compétences de base exigibles au terme de la scolarité primaire » et « conduire le maximum d’élèves aux niveaux de compétence attendus en fin de scolarité et à l’obtention des diplômes correspondants ». En cohérence avec les objectifs européens, l’importance donnée à la scolarité obligatoire dans son ensemble, par l’acquisition du « socle commun de connaissances, de compétences et de culture » en fin de 3e, la nécessité de réduire les sorties sans diplôme et le développement des poursuites d’études après le baccalauréat ont conduit à progressivement modifier les objectifs stratégiques du PAP. Ceux-ci sont devenus, depuis le PAP 2019, les trois objectifs suivants : « conduire tous les élèves à la maîtrise des connaissances et compétences du socle commun jusqu'en fin de 3ème », « conduire le maximum de jeunes aux niveaux de compétences attendues en fin de formation initiale et à l’obtention des diplômes correspondants » et « favoriser la poursuite d'études des jeunes à l'issue de la scolarité secondaire ».
 
 <!-- p. 75 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 75 -->
 
 Ces objectifs sont, depuis le PAP 2019, illustrés dans la présentation stratégique de la mission par des indicateurs phares reflétant les différentes étapes de la scolarité des élèves, en CE2, 6e et 3e, venant s’ajouter à certains indicateurs stables comme le taux d’accès au baccalauréat. La cible de 80 % d’une génération au niveau baccalauréat, objectif central de la mission, avait été réitérée depuis la loi d’orientation de 1989. Le PAP 2021 indique un résultat de 80 % d’une génération atteignant le baccalauréat en 2019. C’est essentiellement le développement du Bac pro, en trois ans depuis 2009, qui a permis ce résultat. L’indicateur « Taux d’accès au baccalauréat » présente en toutefois un écart de 10,6 pt entre le taux d’accès au bac des filles (85,4 en 2019) et celui des garçons (74,8). Pour améliorer l’information du citoyen, il convient désormais de présenter plus finement les résultats des filles et des garçons sur l’ensemble de leur scolarité. On observe par ailleurs que les meilleurs résultats au baccalauréat 2020, dus à la crise sanitaire et à la suppression des examens en juin, ont pour conséquence une hausse du taux d’accès au baccalauréat pour cette année, estimé à 86,6 % dans le PAP 2021.
 
@@ -1383,7 +1311,6 @@ La question de l’architecture de la mission et des programmes déjà soulevée
 Par ailleurs, les psychologues de l’éducation nationale (PsyEN) relèvent paradoxalement des programmes 140 pour le premier degré et 141 pour le second degré au lieu du programme 230 comme c’est le cas des médecins, infirmiers et assistants de service social. La création du corps des PsyEN en 2017, regroupant les psychologues scolaires du premier degré issus des professeurs des écoles et les conseillers d’orientation psychologues du second degré, priorisant la fonction de psychologue, ne s’est pas accompagnée d’une évolution de la maquette budgétaire unifiant leur gestion. Il est nécessaire de clarifier la situation de ces personnels dont les missions auprès des élèves sont cruciales et dont la gestion est pour le moment encore noyée au sein de celle des enseignants, ce qui n’empêchera en rien la collaboration avec ces derniers.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 #### Recommandation n° 4 Reconduite (MENJ) Transférer la charge budgétaire des psychologues de l'éducation nationale, inscrite aux programmes 140 et 141, vers le programme 230, Vie de l'élève.
 
@@ -1396,7 +1323,6 @@ Pour le programme 143, il serait souhaitable de façon à mieux en apprécier l�
 [^73]: 73 Circulaire 2PERF-20-3099 du 10 avril 2020
 
 <!-- p. 77 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 77 -->
 
 Pour compléter l’information du citoyen, les effectifs et les résultats des élèves ainsi que des études sur le personnel sont par ailleurs publiés en ligne par la direction de l’évaluation, de la prospective et de la performance (DEPP) pour le MENJS. Le MAA assure la publication annuelle du « portrait de l'enseignement agricole ».
 
@@ -1413,7 +1339,6 @@ Pour le programme 230, la Cour avait formulé dans la NEB 2018 la recommandation
 [^74]: 74 « Les médecins et les personnels de santé scolaire », communication à la commission des finances, de l’économie générale et du contrôle budgétaire de l’Assemblée nationale, avril 2020. Disponible sur www.ccomptes.fr
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 Le MENJS précise que dans l’attente du cadre réglementaire prévu par la loi, les indicateurs du PAP 2021 n’ont pu être adaptés et continuent de s’appuyer sur l’arrêté du 3 novembre 2015 relatif à la périodicité et au contenu des visites médicales et de dépistage obligatoires prévues à l'article L. 541-1 du code de l'éducation, et que le nouveau cadre réglementaire reste, à ce jour, retardé par le contexte sanitaire actuel inédit.
 
@@ -1424,7 +1349,6 @@ Recommandation n° 5 Nouvelle (MENJ) Modifier l’indicateur 2.1 du programme 23
 Les indicateurs sur le remplacement sont par ailleurs également incomplètement renseignés. L’indicateur 4.2 « taux de remplacement (des congés maladie ou maternité) » du programme 139 n’est plus renseigné depuis le PAP 2018, du fait de la refonte de la méthodologie de calcul de cet indicateur. Par ailleurs, les systèmes d’information étant insuffisamment développés, certains indicateurs, comme par exemple l’indicateur 3.3 « pourcentage d'heures d'enseignement non assurées (pour indisponibilité des locaux, absence d'enseignants non remplacés) » du programme 141 restent renseignés par une enquête sur échantillon, ce qui ne permet pas de décliner ces résultats dans le cadre du pilotage des académies et des établissements.
 
 <!-- p. 79 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 79 -->
 
 La Cour a déjà constaté les difficultés relatives à l’évaluation du système scolaire75. Les systèmes d’information et les évaluations doivent être développés en vue d’une complète information et d’une meilleure appréciation de l’efficience des programmes.
 
@@ -1439,7 +1363,6 @@ La comparabilité du mode de calcul de ces dépenses par élève avec l’indica
 [^75]: 75 L’Éducation nationale : organiser son évaluation pour améliorer sa performance , décembre 2017, Cour des comptes - www.ccomptes.fr 76 LOI n° 2013-595 du 8 juillet 2013 d'orientation et de programmation pour la refondation de l'école de la République. 77 Hors apprentissage et formation continue
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 Pour le MENJ tout comme pour le MAA, les situations respectives de l’enseignement public et privé ne sont pas distinguées dans ces calculs de coûts, par manque de données précises disponibles sur la part du coût de formation supportée par les familles et par crainte d’une analyse biaisée des résultats. Les dépenses de l’État engagées sur les secteurs public et privé peuvent être publiées et assorties de commentaires sur les écarts constatés (poids inférieur des agrégés dans le privé, participation financière des familles, cotisations retraites, proportion d’élèves issus de familles défavorisées, …) de façon à éclairer le Parlement et les citoyens, en particulier sur l’évolution dans le temps de l’efficience des différents secteurs scolaires.
 
@@ -1460,7 +1383,6 @@ Pour les autres programmes, la budgétisation des crédits dédiés aux académi
 [^78]: 78 DEPP RERS 2020 : « 9.5 Les dépenses par élève et par étudiant ».
 
 <!-- p. 81 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 81 -->
 
 ###### 3.6.3.2 Un dialogue de gestion annuel avec les académies
 
@@ -1479,7 +1401,6 @@ Ce dialogue, comme cela a déjà été dit par la Cour, gagnerait à s’appuyer
 Des éléments permettant d’évaluer la performance sont fournis aux personnels du MENJS, comme par exemple les indicateurs de valeur ajoutée des lycées (IVAL). De nombreux indicateurs, qui permettraient un parangonnage, sont encore indisponibles au niveau des académies, des écoles ou des établissements, comme par exemple l’atteinte des compétences du socle commun par les élèves ou leurs parcours après la sortie de l’école, du collège ou du lycée. Les systèmes d’information restent insuffisamment développés.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 Pour le MAA, une réflexion sur la maquette de performance est en cours pour renforcer sa pertinence au regard des enjeux actuels de l’enseignement technique agricole et permettre l’automatisation de ses résultats pour en assurer leur disponibilité.
 
@@ -1496,7 +1417,6 @@ Ce schéma représente une estimation de l’effort de l’État en faveur de l�
 [^79]: 79 Article 40 de la loi n° 2019-791 du 26 juillet 2019 pour une école de la confiance.
 
 <!-- p. 83 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 83 -->
 
 ###### Schéma n° 1 : dépense totale estimée de l’État en faveur de l’enseignement scolaire
 
@@ -1511,7 +1431,6 @@ Sur le PIA 2, lequel abonde certains des fonds de concours précités, l’actio
 Enfin, le chiffrage précis des dépenses du PIA 3, pour l’exercice 2020, au profit de l’enseignement scolaire n’est pas disponible.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 <!-- tableau id=p084-t245 pages=84 -->
 - **Titre** : Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
@@ -1568,7 +1487,6 @@ MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 85
 * Totalement mise en œuvre, mise en œuvre incomplète, mise en œuvre en cours, non mise en œuvre, refus, devenue sans objet
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 <!-- tableau id=p088-t217 pages=88 -->
 - **Titre** : Annexe n° 3 : les décrets de transfert et de virement
@@ -1606,7 +1524,6 @@ MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 85
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 89 -->
 
 <!-- tableau id=p089-t175 pages=89 -->
 | Référence du décret › Décret n° 2020- | Nature | Motif › Transfert en provenance du programme 172 - Recherches scientifiques et technologiques pluridisciplinaires de la mission « | Programme | T2 | HT2 | ETPT |
@@ -1645,14 +1562,12 @@ MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 85
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 ##### Annexe n° 4 : les dépenses de fonctionnement
 
 Source : RAP 2019 et réponse des ministères
 
 <!-- p. 91 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 91 -->
 
 ##### Annexe n° 5 : bilan de la crise sanitaire
 
@@ -1661,14 +1576,12 @@ Source : RAP 2019 et réponse des ministères
 Source : MENJS
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 ###### Tableau n° 2 : moindres dépenses
 
 Source : MENJS
 
 <!-- p. 93 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 93 -->
 
 ##### Annexe n° 6 : les opérateurs
 
@@ -1717,7 +1630,6 @@ Pour les exercices 2018 et 2019, les données sont issues des RAP, et pour l’e
 Source : MENJS
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 ##### Annexe n° 7 : les fonds sans personnalité juridique (FSPJ)
 

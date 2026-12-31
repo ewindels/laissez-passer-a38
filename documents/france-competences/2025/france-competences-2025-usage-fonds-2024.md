@@ -62,7 +62,6 @@ errata: []
 ##### Annexes 110
 
 <!-- p. 4 -->
-<!-- entete-page: 6 RAPPORT SUR L’USAGE DES FONDS DE LA FORMATION PROFESSIONNELLE ET DU CONSEIL EN ÉVOLUTION PROFESSIONNELLE ÉDITO • FRANCE COMPÉTENCES ÉDITO 7 -->
 
 # ÉDITO
 
@@ -95,7 +94,6 @@ Pour sa troisième édition, le RUF 2024 renforce sa double fonction d’éclair
 ###### Bonne lecture à tous.
 
 <!-- p. 5 -->
-<!-- entete-page: 8 RAPPORT SUR L’USAGE DES FONDS DE LA FORMATION PROFESSIONNELLE ET DU CONSEIL EN ÉVOLUTION PROFESSIONNELLE PANORAMA • FRANCE COMPÉTENCES PANORAMA 9 -->
 
 # PANORAMA
 
@@ -130,7 +128,6 @@ Pour sa troisième édition, le RUF 2024 renforce sa double fonction d’éclair
 ##### Poussée par la dynamique de l’apprentissage, l’alternance confirme sa montée en puissance dans les politiques de formation en France.
 
 <!-- p. 6 -->
-<!-- entete-page: 10 RAPPORT SUR L’USAGE DES FONDS DE LA FORMATION PROFESSIONNELLE ET DU CONSEIL EN ÉVOLUTION PROFESSIONNELLE PANORAMA • FRANCE COMPÉTENCES PANORAMA 11 -->
 
 ### LES DEUX VOIES D’ACCÈS HISTORIQUES À LA FORMATION DES SALARIÉS
 
@@ -171,7 +168,6 @@ Ces caractéristiques font que le coût unitaire de cette catégorie d’action 
 ###### 3. Béraud D., « Dis-moi quel poste tu occupes, je te dirai quelle formation tu suis », Centre d’études et de recherches sur les qualifications (Céreq), Bref n° 384, 2019.
 
 <!-- p. 7 -->
-<!-- entete-page: 12 RAPPORT SUR L’USAGE DES FONDS DE LA FORMATION PROFESSIONNELLE ET DU CONSEIL EN ÉVOLUTION PROFESSIONNELLE PANORAMA • FRANCE COMPÉTENCES PANORAMA 13 -->
 
 ### LE CPF A TROUVÉ SA PLACE COMME OUTIL IMPORTANT DE LA MOBILITÉ SUR LE MARCHÉ DU TRAVAIL
 
@@ -234,7 +230,6 @@ Le contrat de professionnalisation se recentre sur sa fonction historique.
 \11.  La présence des périodes en entreprise dans la durée globale de ces formations en alternance empêche toute comparaison avec les autres catégories d’action (ce qui nécessiterait de pouvoir isoler la durée de formation réalisée en dehors de l’entreprise).
 
 <!-- p. 8 -->
-<!-- entete-page: 14 RAPPORT SUR L’USAGE DES FONDS DE LA FORMATION PROFESSIONNELLE ET DU CONSEIL EN ÉVOLUTION PROFESSIONNELLE PANORAMA • FRANCE COMPÉTENCES PANORAMA 15 -->
 
 ###### 1. SYNOPSIS DE L’USAGE DES FONDS DE LA FORMATION PROFESSIONNELLE ET DU CEP EN 2023
 
@@ -323,7 +318,6 @@ Pour plus de lisibilité, les nombres d’entrées ont été arrondis à la cent
 ###### Source : France compétences, rapport sur l’usage des fonds de la formation professionnelle et du CEP, édition 2024. Données provisoires.
 
 <!-- p. 9 -->
-<!-- entete-page: 16 RAPPORT SUR L’USAGE DES FONDS DE LA FORMATION PROFESSIONNELLE ET DU CONSEIL EN ÉVOLUTION PROFESSIONNELLE PANORAMA • FRANCE COMPÉTENCES PANORAMA 17 -->
 
 ###### CHAMP ET APPROCHE COMPTABLE DU RAPPORT
 
@@ -388,7 +382,6 @@ Au niveau agrégé, le suivi financier et le suivi des entrées en formation ou 
 \12.  À date, les FAF de non-salariés ne sont pas couverts par le présent rapport en raison d’une trop faible documentation disponible.
 
 <!-- p. 10 -->
-<!-- entete-page: 18 RAPPORT SUR L’USAGE DES FONDS DE LA FORMATION PROFESSIONNELLE ET DU CONSEIL EN ÉVOLUTION PROFESSIONNELLE APPRENTISSAGE • FRANCE COMPÉTENCES APPRENTISSAGE 19 -->
 
 # L’APPRENTISSAGE
 
@@ -423,7 +416,6 @@ Au niveau agrégé, le suivi financier et le suivi des entrées en formation ou 
 ##### homologues préparant un diplôme par la voie scolaire. Cet écart est encore plus marqué à court qu’à moyen terme, et plus net pour les diplômes de niveau CAP, BEP (niv. 3).
 
 <!-- p. 11 -->
-<!-- entete-page: 20 RAPPORT SUR L’USAGE DES FONDS DE LA FORMATION PROFESSIONNELLE ET DU CONSEIL EN ÉVOLUTION PROFESSIONNELLE APPRENTISSAGE • FRANCE COMPÉTENCES APPRENTISSAGE 21 -->
 
 ### 2023, UNE ANNÉE MARQUÉE PAR DES MESURES DE RÉGULATION
 
@@ -468,7 +460,6 @@ Par ailleurs, à compter du 1er janvier 2023, le régime d’aide aux employeurs
 \7.  Voir Jaune budgétaire de la formation professionnelle, 2024, p.7.
 
 <!-- p. 12 -->
-<!-- entete-page: 22 RAPPORT SUR L’USAGE DES FONDS DE LA FORMATION PROFESSIONNELLE ET DU CONSEIL EN ÉVOLUTION PROFESSIONNELLE APPRENTISSAGE • FRANCE COMPÉTENCES APPRENTISSAGE 23 -->
 
 ### LE COÛT UNITAIRE D’UN APPRENTI S’ÉLÈVE À 19 263 EUROS EN 2023
 
@@ -584,7 +575,6 @@ Les OPCO et l’État restent les principaux financeurs finaux en volume. Néanm
 \10.  Les Régions allouent aux OFA des subventions de fonctionnement et d’investissement à hauteur de 346 millions d’euros en engagements nets en 2023. Données provisoires. Ces derniers représentent les réalisations de crédits votés par les Régions dans le cadre d’une autorisation d’engagement ou de programme (source : suivi sub. apprentissage – France compétences).
 
 <!-- p. 13 -->
-<!-- entete-page: 24 RAPPORT SUR L’USAGE DES FONDS DE LA FORMATION PROFESSIONNELLE ET DU CONSEIL EN ÉVOLUTION PROFESSIONNELLE APPRENTISSAGE • FRANCE COMPÉTENCES APPRENTISSAGE 25 -->
 
 ### LE PROFIL DES NOUVEAUX APPRENTIS ÉVOLUE PEU EN 2023
 
@@ -649,7 +639,6 @@ Les femmes représentent 45 % des contrats d’apprentissage privés commencés 
 ###### 15. Fauchon A., « Ruptures des contrats d’apprentissage : quelles évolutions depuis la réforme de 2018 ? », Dares Analyses N° 43, juillet 2024 ; Fauchon A., « Quelles causes aux ruptures des contrats d’apprentissage ? », Dares Analyses N° 63, octobre 2024.
 
 <!-- p. 14 -->
-<!-- entete-page: 26 RAPPORT SUR L’USAGE DES FONDS DE LA FORMATION PROFESSIONNELLE ET DU CONSEIL EN ÉVOLUTION PROFESSIONNELLE APPRENTISSAGE • FRANCE COMPÉTENCES APPRENTISSAGE 27 -->
 
 ###### LA POURSUITE D’ÉTUDES SE FAIT SOUVENT EN APPRENTISSAGE Selon les dernières données disponibles, issues du dispositif InserJeunes (voir encadré page ci-contre), parmi l’ensemble des apprentis inscrits en dernière année d’une formation par apprentissage
 
@@ -706,7 +695,6 @@ Pour les apprentis, InserJeunes couvre les formations de niveau 3 à 5, y compri
 ###### 16. Voir les publications Antoine R., Fauchon A. 2023, « Insertion professionnelle des apprentis de niveau CAP à BTS – Un an après leur sortie d’études en 2021, 70 % sont en emploi salarié dans le secteur privé en juillet 2022 », Note d’information, n° 23.13, DEPP-Dares.
 
 <!-- p. 15 -->
-<!-- entete-page: 28 RAPPORT SUR L’USAGE DES FONDS DE LA FORMATION PROFESSIONNELLE ET DU CONSEIL EN ÉVOLUTION PROFESSIONNELLE APPRENTISSAGE • FRANCE COMPÉTENCES APPRENTISSAGE 29 -->
 
 ###### 4. L’ACCÈS À L’EMPLOI DES APPRENTIS S’AMÉLIORE NETTEMENT
 
@@ -901,7 +889,6 @@ Enfin, l’apprentissage limite les effets des inégalités sociales sur le dér
 ###### 21. Voir Dabet G., Épiphane D., Personnaz E., « Parcours scolaires et insertion professionnelle : l’implacable effet de l’origine sociale », Céreq Études, n° 51, octobre 2023, pp.38-44.
 
 <!-- p. 16 -->
-<!-- entete-page: 30 RAPPORT SUR L’USAGE DES FONDS DE LA FORMATION PROFESSIONNELLE ET DU CONSEIL EN ÉVOLUTION PROFESSIONNELLE APPRENTISSAGE : COÛT DE REVIENT • FRANCE COMPÉTENCES APPRENTISSAGE : COÛT DE REVIENT 31 -->
 
 # LE COÛT DE REVIENT DE L’APPRENTISSAGE
 
@@ -932,7 +919,6 @@ Enfin, l’apprentissage limite les effets des inégalités sociales sur le dér
 ##### des contrats d’apprentissage de 2022 et de 2023. Les taux de marge des OFA sont variables selon leur statut juridique, leur taille, la part de l’apprentissage dans l’ensemble de leur activité et les formations offertes (niveaux et spécialités).
 
 <!-- p. 17 -->
-<!-- entete-page: 32 RAPPORT SUR L’USAGE DES FONDS DE LA FORMATION PROFESSIONNELLE ET DU CONSEIL EN ÉVOLUTION PROFESSIONNELLE APPRENTISSAGE : COÛT DE REVIENT • FRANCE COMPÉTENCES APPRENTISSAGE : COÛT DE REVIENT 33 -->
 
 L’analyse du coût de revient d’un apprenti se base sur la comptabilité analytique des OFA mise en place par France compétences depuis 20211. Il s’agit ici d’une photographie des charges engagées au titre de l’exercice 2023 et des produits rattachés à cette même année.
 
@@ -1011,7 +997,6 @@ En 2023, les OFA ont comptabilisé un total de charges d’environ 8,3 milliards
 \6. Frais annexes à la formation : charges de transport, hébergement, restauration (THR), premiers équipements, etc.
 
 <!-- p. 18 -->
-<!-- entete-page: 34 RAPPORT SUR L’USAGE DES FONDS DE LA FORMATION PROFESSIONNELLE ET DU CONSEIL EN ÉVOLUTION PROFESSIONNELLE APPRENTISSAGE : COÛT DE REVIENT • FRANCE COMPÉTENCES 35 -->
 
 ###### 3. UNE COMPOSITION STABLE DU COÛT DE REVIENT D’UN APPRENTI ENTRE 2022 ET 2023
 
@@ -1118,7 +1103,6 @@ Cette distinction est essentielle lorsque les actions financées se déroulent s
 ###### charges exceptionnelles et provisions en lien avec les formations).
 
 <!-- p. 19 -->
-<!-- entete-page: 36 RAPPORT SUR L’USAGE DES FONDS DE LA FORMATION PROFESSIONNELLE ET DU CONSEIL EN ÉVOLUTION PROFESSIONNELLE APPRENTISSAGE : COÛT DE REVIENT • FRANCE COMPÉTENCES APPRENTISSAGE : COÛT DE REVIENT 37 -->
 
 ### LE COÛT DE REVIENT D’UN APPRENTI DÉPEND DU NIVEAU ET DE LA SPÉCIALITÉ DE FORMATION
 
@@ -1242,7 +1226,6 @@ Le coût de revient d’un apprenti présenté dans ce rapport ne peut donc pas 
 \13.  Cette progression du coût de revient selon le niveau est valide quelle que soit la définition retenue.
 
 <!-- p. 20 -->
-<!-- entete-page: 38 RAPPORT SUR L’USAGE DES FONDS DE LA FORMATION PROFESSIONNELLE ET DU CONSEIL EN ÉVOLUTION PROFESSIONNELLE APPRENTISSAGE : COÛT DE REVIENT • FRANCE COMPÉTENCES APPRENTISSAGE : COÛT DE REVIENT 39 -->
 
 ### LE TAUX DE MARGE MOYEN BAISSE EN 2023 ET VARIE SELON LES CARACTÉRISTIQUES DES OFA
 
@@ -1345,7 +1328,6 @@ Taux de marge des autres activités d’enseignement 13,7 % 6,1 % 7,8 %
 \16.  L’Insee élabore des statistiques annuelles d’entreprises (Esane). Ce dispositif est destiné à produire des statistiques structurelles d’entreprises. Le taux de marge des OFA est ici comparé avec les taux de marge constatés dans les secteurs comparables : enseignement secondaire, enseignement supérieur et post-secondaire non supérieur, autres activités d’enseignement (principalement les activités de formation continue). Les statistiques Esane couvrent le champ des entreprises marchandes, soit toute organisation dont le chiffre d’affaires est composé à plus de 50 % de produits d’exploitation. Elles intègrent donc la plupart des OFA, sauf ceux relevant du secteur public. Données non disponibles pour 2023.
 
 <!-- p. 21 -->
-<!-- entete-page: 40 RAPPORT SUR L’USAGE DES FONDS DE LA FORMATION PROFESSIONNELLE ET DU CONSEIL EN ÉVOLUTION PROFESSIONNELLE APPRENTISSAGE : COÛT DE REVIENT • FRANCE COMPÉTENCES 41 -->
 
 Les OFA déclarent vouloir utiliser près de 90 % de cette marge pour leur activité d’apprentissage 17, dont la moitié pour des investissements et l’autre moitié pour constituer un fonds de réserve. De premières explorations ont été menées pour saisir les comportements d’investissement des OFA (fiche « Apprentissage : investissement des OFA »).
 
@@ -1434,7 +1416,6 @@ OFA de grande taille 8,7 %
 \22. France compétences, « Les stratégies économiques des OFA face à la libéralisation régulée de l’apprentissage », Analyser pour réguler, n° 11, décembre 2024.
 
 <!-- p. 22 -->
-<!-- entete-page: 42 RAPPORT SUR L’USAGE DES FONDS DE LA FORMATION PROFESSIONNELLE ET DU CONSEIL EN ÉVOLUTION PROFESSIONNELLE APPRENTISSAGE : MISES À DISPOSITION GRATUITES • FRANCE COMPÉTENCES APPRENTISSAGE : MISES À DISPOSITION GRATUITES 43 -->
 
 # LES MISES À
 
@@ -1461,7 +1442,6 @@ Chaque année depuis 2020, 12 à 13 % des OFA déclarent en bénéficier, princi
 ##### Aller plus loin en matière de valorisation financière de ces mises à disposition, laquelle pourrait être ajoutée aux charges pour mieux saisir la réalité des coûts des formations, est aujourd’hui prématuré au regard de l’exhaustivité et de la fiabilité des données disponibles.
 
 <!-- p. 23 -->
-<!-- entete-page: 44 RAPPORT SUR L’USAGE DES FONDS DE LA FORMATION PROFESSIONNELLE ET DU CONSEIL EN ÉVOLUTION PROFESSIONNELLE APPRENTISSAGE : MISES À DISPOSITION GRATUITES • FRANCE COMPÉTENCES APPRENTISSAGE : MISES À DISPOSITION GRATUITES 45 -->
 
 ### LA PROPORTION D’ORGANISMES
 
@@ -1508,7 +1488,6 @@ Les contributions en nature sont traditionnellement recensées en trois catégor
 \3.  Comptabiliser les contributions en nature pour les OFA consiste à mentionner les informations sur l’origine et la nature des mises à disposition gratuites ou quasi gratuites, les modalités de recensement et de quantification, ainsi que les méthodes de valorisation.
 
 <!-- p. 24 -->
-<!-- entete-page: 46 RAPPORT SUR L’USAGE DES FONDS DE LA FORMATION PROFESSIONNELLE ET DU CONSEIL EN ÉVOLUTION PROFESSIONNELLE APPRENTISSAGE : MISES À DISPOSITION GRATUITES • FRANCE COMPÉTENCES APPRENTISSAGE : MISES À DISPOSITION GRATUITES 47 -->
 
 ### SI TOUTES LES STRUCTURES JURIDIQUES D’OFA BÉNÉFICIENT DE MISES
 
@@ -1561,7 +1540,6 @@ Les OFA publics ou associatifs, plutôt de petite taille ou de taille moyenne, s
 \4.  Structure juridique, taille de l’OFA, ancienneté dans l’activité apprentissage, part d’apprentissage dans l’activité, niveaux et domaines de formation.
 
 <!-- p. 25 -->
-<!-- entete-page: 48 RAPPORT SUR L’USAGE DES FONDS DE LA FORMATION PROFESSIONNELLE ET DU CONSEIL EN ÉVOLUTION PROFESSIONNELLE APPRENTISSAGE : INVESTISSEMENT DES OFA • FRANCE COMPÉTENCES APPRENTISSAGE : INVESTISSEMENT DES OFA 49 -->
 
 # L’INVESTISSEMENT DES ORGANISMES
 
@@ -1592,7 +1570,6 @@ Les OFA publics ou associatifs, plutôt de petite taille ou de taille moyenne, s
 ##### Ces investissements reposent principalement sur les fonds propres et sur les subventions des opérateurs de compétences (OPCO) ou des Régions. Depuis 2021, le financement sur fonds propres est de plus en plus courant et ce, d’autant plus qu’il joue un rôle de levier souvent indispensable pour obtenir des subventions.
 
 <!-- p. 26 -->
-<!-- entete-page: 50 RAPPORT SUR L’USAGE DES FONDS DE LA FORMATION PROFESSIONNELLE ET DU CONSEIL EN ÉVOLUTION PROFESSIONNELLE APPRENTISSAGE : INVESTISSEMENT DES OFA • FRANCE COMPÉTENCES APPRENTISSAGE : INVESTISSEMENT DES OFA 51 -->
 
 La loi du 5 septembre 2018 sur « la liberté de choisir son avenir professionnel » a renouvelé le cadre des politiques publiques en matière d’apprentissage. D’un système piloté par les Régions et sous contrainte budgétaire, l’apprentissage a fait l’objet d’une libéralisation d’un point de vue à la fois réglementaire et financier. Cette réforme s’est accompagnée d’une forte augmentation du nombre d’OFA et d’une très forte hausse des entrées en apprentissage (voir fiche « Apprentissage »). Ces évolutions impliquent pour les OFA de faire face à des enjeux en matière d’investissement1 à court et long terme.
 
@@ -1635,7 +1612,6 @@ des écarts permet de conclure à cette hausse importante. En effet, pour la pé
 ###### 8. France compétences, Note d’analyse, « Apprentissage entre coûts-contrat et Covid-19, de nouveaux modèles économiques émergent », juillet 2021.
 
 <!-- p. 27 -->
-<!-- entete-page: 52 RAPPORT SUR L’USAGE DES FONDS DE LA FORMATION PROFESSIONNELLE ET DU CONSEIL EN ÉVOLUTION PROFESSIONNELLE APPRENTISSAGE : INVESTISSEMENT DES OFA • FRANCE COMPÉTENCES APPRENTISSAGE : INVESTISSEMENT DES OFA 53 -->
 
 ###### 1. UNE FORTE HAUSSE DES INVESTISSEMENTS MOYENS DES OFA À LA SUITE
 
@@ -1748,7 +1724,6 @@ nt moins d’investissements que les OFA délivrant uniquement des certification
 \11. Ces calculs sont effectués en rapportant les volumes investis par les OFA au nombre d’apprentis accueillis. Il s’agit de corriger les effets de structure.
 
 <!-- p. 28 -->
-<!-- entete-page: 54 RAPPORT SUR L’USAGE DES FONDS DE LA FORMATION PROFESSIONNELLE ET DU CONSEIL EN ÉVOLUTION PROFESSIONNELLE APPRENTISSAGE : INVESTISSEMENT DES OFA • FRANCE COMPÉTENCES APPRENTISSAGE : INVESTISSEMENT DES OFA 55 -->
 
 ### ON DISTINGUE TROIS CATÉGORIES D’INVESTISSEMENTS RÉALISÉS PAR LES OFA
 
@@ -1831,7 +1806,6 @@ La constitution du panel cherchait à rassembler des situations les plus diverse
 \15.  Dans certains cas, les OFA peuvent bénéficier de subventions en dehors du système traditionnel de formation et d’apprentissage en ayant recours aux aides publiques de droit commun [programme d’investissement d’avenir (PIA), fonds de développement et d’investissement (FDI) ou « Fonds vert »].
 
 <!-- p. 29 -->
-<!-- entete-page: 56 RAPPORT SUR L’USAGE DES FONDS DE LA FORMATION PROFESSIONNELLE ET DU CONSEIL EN ÉVOLUTION PROFESSIONNELLE CONTRAT DE PROFESSIONNALISATION • FRANCE COMPÉTENCES CONTRAT DE PROFESSIONNALISATION 57 -->
 
 # LE CONTRAT DE PROFESSION-NALISATION
 
@@ -1860,7 +1834,6 @@ La constitution du panel cherchait à rassembler des situations les plus diverse
 ##### Ce sont de plus en plus des demandeurs d’emploi (au moment de leur entrée en contrat), plus âgés et souvent moins diplômés ; leur formation est plus courte et de plus en plus souvent réalisée dans une grande entreprise.
 
 <!-- p. 30 -->
-<!-- entete-page: 58 RAPPORT SUR L’USAGE DES FONDS DE LA FORMATION PROFESSIONNELLE ET DU CONSEIL EN ÉVOLUTION PROFESSIONNELLE CONTRAT DE PROFESSIONNALISATION • FRANCE COMPÉTENCES 59 -->
 
 Créé par les partenaires sociaux et intégré dans la loi en 20041, le contrat de professionnalisation s’appuie sur un principe d’alternance entre séquences formatives en centre et mises en situation chez un employeur. Il existe, néanmoins, des différences notables entre contrat d’apprentissage et contrat de professionnalisation. En premier lieu, le contrat de professionnalisation relève de la formation continue avec un temps de présence plus long en entreprise. Ensuite, il ouvre l’accès à une gamme plus large de formations, notamment des certifications non-inscrites au Répertoire national des certifications professionnelles (RNCP) comme certains certificats de qualification professionnelle 2 (CQP), voire à des formations non-certifiantes 3 si elles sont reconnues dans une convention collective de branche.
 
@@ -1951,7 +1924,6 @@ Le financement du coût pédagogique des contrats de professionnalisation est pr
 \5.  Pour financer les contrats de professionnalisation, les OPCO ont mobilisé leurs dotations primaires alternance, versées par France compétences. Sous réserve de dépasser leurs capacités d’engagement, ils ont aussi pu mobiliser des fonds issus de la péréquation. La prise en charge par France compétences est alors plafonnée en moyenne à 6 000 euros.
 
 <!-- p. 31 -->
-<!-- entete-page: 60 RAPPORT SUR L’USAGE DES FONDS DE LA FORMATION PROFESSIONNELLE ET DU CONSEIL EN ÉVOLUTION PROFESSIONNELLE CONTRAT DE PROFESSIONNALISATION • FRANCE COMPÉTENCES CONTRAT DE PROFESSIONNALISATION 61 -->
 
 ### DES PUBLICS DORÉNAVANT PLUS ÂGÉS, MOINS DIPLÔMÉS ET PLUS SOUVENT EN RECHERCHE D’EMPLOI
 
@@ -2036,7 +2008,6 @@ Le secteur des services aux entreprises est le premier utilisateur du contrat de
 \8.  Entreprises de moins de 10 salariés.
 
 <!-- p. 32 -->
-<!-- entete-page: 62 RAPPORT SUR L’USAGE DES FONDS DE LA FORMATION PROFESSIONNELLE ET DU CONSEIL EN ÉVOLUTION PROFESSIONNELLE CONTRAT DE PROFESSIONNALISATION • FRANCE COMPÉTENCES CONTRAT DE PROFESSIONNALISATION 63 -->
 
 ### DEUX BÉNÉFICIAIRES SUR TROIS S’INSÈRENT RAPIDEMENT DANS L’EMPLOI
 
@@ -2093,7 +2064,6 @@ Par ailleurs, 58 % des bénéficiaires en emploi après un contrat de profession
 \13.  Des travaux complémentaires ont été engagés par la Dares sur la construction de cet indicateur, notamment pour assurer sa comparabilité avec ceux mobilisés pour l’apprentissage.
 
 <!-- p. 33 -->
-<!-- entete-page: 64 RAPPORT SUR L’USAGE DES FONDS DE LA FORMATION PROFESSIONNELLE ET DU CONSEIL EN ÉVOLUTION PROFESSIONNELLE COMPTE PERSONNEL DE FORMATION • FRANCE COMPÉTENCES COMPTE PERSONNEL DE FORMATION 65 -->
 
 # LE COMPTE PERSONNEL DE FORMATION
 
@@ -2134,7 +2104,6 @@ Par ailleurs, 58 % des bénéficiaires en emploi après un contrat de profession
 ##### 2022 et 2023, à l’exception de la part des titulaires peu diplômés.
 
 <!-- p. 34 -->
-<!-- entete-page: 66 RAPPORT SUR L’USAGE DES FONDS DE LA FORMATION PROFESSIONNELLE ET DU CONSEIL EN ÉVOLUTION PROFESSIONNELLE COMPTE PERSONNEL DE FORMATION • FRANCE COMPÉTENCES COMPTE PERSONNEL DE FORMATION 67 -->
 
 Avec le CPF, toute personne active, dès son entrée sur le marché du travail et jusqu’à la date à laquelle elle demande sa retraite, acquiert des droits à la formation mobilisables tout au long de sa vie professionnelle. Chaque actif occupé (salarié du privé ou travailleur non-sala r ié) accumule des droits en euros par année trava illée, généralement 500 euros par an jusqu’à un plafond de 5 000 euros1.
 
@@ -2203,7 +2172,6 @@ Comme le note la Caisse des dépôts et consignations (CDC), « entre septembre 
 ###### 4. Caisse des dépôts et consignations, Mon compte formation, rapport annuel 2023, p.9 et p.31.
 
 <!-- p. 35 -->
-<!-- entete-page: 68 RAPPORT SUR L’USAGE DES FONDS DE LA FORMATION PROFESSIONNELLE ET DU CONSEIL EN ÉVOLUTION PROFESSIONNELLE COMPTE PERSONNEL DE FORMATION • FRANCE COMPÉTENCES 69 -->
 
 ### LE COÛT UNITAIRE DES ACTIONS FINANCÉES POURSUIT SA HAUSSE POUR S’ÉTABLIR À 1 610 EUROS EN 2023
 
@@ -2296,7 +2264,6 @@ réalisées dans le cadre du CPF sur le temps de travail. Les enquêtes sur les 
 \6.  Ces informations, qui devraient pouvoir être plus systématiquement retracées dans Agora, font l’objet de travaux méthodologiques en cours.
 
 <!-- p. 36 -->
-<!-- entete-page: 70 RAPPORT SUR L’USAGE DES FONDS DE LA FORMATION PROFESSIONNELLE ET DU CONSEIL EN ÉVOLUTION PROFESSIONNELLE COMPTE PERSONNEL DE FORMATION • FRANCE COMPÉTENCES COMPTE PERSONNEL DE FORMATION 71 -->
 
 ### UNE HAUSSE DES PRISES EN CHARGE POUR LE PERMIS DE CONDUIRE
 
@@ -2408,7 +2375,6 @@ Plus précisément, sur la période, plus de 7 formations sur 10 ont une durée 
 \12.  Source : Open Data CDC – les formations engagées en 2023. Durées calculées sur les seuls dossiers à durée connue (99,88 % de l’ensemble des dossiers du champ).
 
 <!-- p. 37 -->
-<!-- entete-page: 72 RAPPORT SUR L’USAGE DES FONDS DE LA FORMATION PROFESSIONNELLE ET DU CONSEIL EN ÉVOLUTION PROFESSIONNELLE COMPTE PERSONNEL DE FORMATION • FRANCE COMPÉTENCES COMPTE PERSONNEL DE FORMATION 73 -->
 
 ### UNE BAISSE DU RECOURS AU CPF PLUS FORTE POUR LES MOINS DIPLÔMÉS
 
@@ -2498,7 +2464,6 @@ etc.), mais également d’indices plus subjectifs quant à la réalisation d’
 \17.  L’étude se composait de deux enquêtes. Pour en savoir plus, dossier Dares-France compétences : « Quels sont les usages du compte personnel de formation ? », février 2023.
 
 <!-- p. 38 -->
-<!-- entete-page: 74 RAPPORT SUR L’USAGE DES FONDS DE LA FORMATION PROFESSIONNELLE ET DU CONSEIL EN ÉVOLUTION PROFESSIONNELLE COMPTE PERSONNEL DE FORMATION • FRANCE COMPÉTENCES COMPTE PERSONNEL DE FORMATION 75 -->
 
 ###### Ainsi, l’enquête auprès de sortants de formation
 
@@ -2599,7 +2564,6 @@ en recherche d’emploi à l’inscription en formation et qui occupent 8 à 9 m
 ###### 19. Pour plus de précisions, France compétences, « Formations, métiers et trajectoires professionnelles dans la mobilisation du CPF », Analyser pour réguler, n° 10, juin 2024.
 
 <!-- p. 39 -->
-<!-- entete-page: 76 RAPPORT SUR L’USAGE DES FONDS DE LA FORMATION PROFESSIONNELLE ET DU CONSEIL EN ÉVOLUTION PROFESSIONNELLE PERSONNES EN RECHERCHE D’EMPLOI • FRANCE COMPÉTENCES PERSONNES EN RECHERCHE D’EMPLOI 77 -->
 
 LES FORMATIONS À DESTINATION DES PERSONNES EN RECHERCHE D’EMPLOI
 
@@ -2622,7 +2586,6 @@ LES FORMATIONS À DESTINATION DES PERSONNES EN RECHERCHE D’EMPLOI
 ##### La multiplicité des financements croisés entre acteurs et la variabi l ité des normes comptables utilisées rendent encore complexe la détermination d’un coût unitaire.
 
 <!-- p. 40 -->
-<!-- entete-page: 78 RAPPORT SUR L’USAGE DES FONDS DE LA FORMATION PROFESSIONNELLE ET DU CONSEIL EN ÉVOLUTION PROFESSIONNELLE PERSONNES EN RECHERCHE D’EMPLOI • FRANCE COMPÉTENCES PERSONNES EN RECHERCHE D’EMPLOI 79 -->
 
 ###### Les formations professionnelles à destination
 
@@ -2709,7 +2672,6 @@ sont suivies dans l’annexe du projet de loi de finances, dite « Jaune budgét
 \3.  Le total diffère de celui déterminé par la Dares dans l’édition 2025 du Jaune budgétaire de la formation professionnelle (9,63 milliards d’euros), car cette dernière agrège les contrats de professionnalisation et les projets de transition professionnelle, traités dans d’autres catégories d’action dans le RUF. Par ailleurs, pour respecter la notion de financeur final, les co-financements du CPF réalisés par France Travail sont comptabilisés ici au profit de la CDC.
 
 <!-- p. 41 -->
-<!-- entete-page: 80 RAPPORT SUR L’USAGE DES FONDS DE LA FORMATION PROFESSIONNELLE ET DU CONSEIL EN ÉVOLUTION PROFESSIONNELLE PERSONNES EN RECHERCHE D’EMPLOI • FRANCE COMPÉTENCES PERSONNES EN RECHERCHE D’EMPLOI 81 -->
 
 ### LE CPF RESTE LE PREMIER MOYEN D’ACCÈS À LA FORMATION POUR LES PERSONNES EN RECHERCHE D’EMPLOI
 
@@ -2856,7 +2818,6 @@ de demandeurs d’emploi de niveau infra-bac diminue plus rapidement que dans l�
 \5.  Annexe au projet de loi de finances 2025, Jaune budgétaire de la formation professionnelle, p.183.
 
 <!-- p. 42 -->
-<!-- entete-page: 82 RAPPORT SUR L’USAGE DES FONDS DE LA FORMATION PROFESSIONNELLE ET DU CONSEIL EN ÉVOLUTION PROFESSIONNELLE PERSONNES EN RECHERCHE D’EMPLOI • FRANCE COMPÉTENCES PERSONNES EN RECHERCHE D’EMPLOI 83 -->
 
 ### LES TRAJECTOIRES POST-FORMATION LARGEMENT DOCUMENTÉES, LEUR VALEUR AJOUTÉE POUR
 
@@ -2929,7 +2890,6 @@ Toutefois, des travaux de la Dares ont établi que les Conseils régionaux avaie
 \16.  Des travaux ont été engagés par l’État pour tester la possibilité de mobiliser les données d’Agora pour suivre les engagements des régions dans les pactes régionaux d’investissement dans les compétences.
 
 <!-- p. 43 -->
-<!-- entete-page: 84 RAPPORT SUR L’USAGE DES FONDS DE LA FORMATION PROFESSIONNELLE ET DU CONSEIL EN ÉVOLUTION PROFESSIONNELLE PROJET DE TRANSITION PROFESSIONNELLE • FRANCE COMPÉTENCES PROJET DE TRANSITION PROFESSIONNELLE 85 -->
 
 # LE PROJET DE TRANSITION PROFESSIONNELLE
 
@@ -2954,7 +2914,6 @@ Toutefois, des travaux de la Dares ont établi que les Conseils régionaux avaie
 ##### À l’issue du PTP, une majorité de parcours de transition aboutissent 90
 
 <!-- p. 44 -->
-<!-- entete-page: 86 RAPPORT SUR L’USAGE DES FONDS DE LA FORMATION PROFESSIONNELLE ET DU CONSEIL EN ÉVOLUTION PROFESSIONNELLE PROJET DE TRANSITION PROFESSIONNELLE • FRANCE COMPÉTENCES PROJET DE TRANSITION PROFESSIONNELLE 87 -->
 
 Depuis le 1er janvier 2019, le PTP a pris la suite du congé individuel de formation (CIF)1. Des évolutions réglementaires notables ont été apportées mais, comme le CIF, le PTP donne la possibilité aux salariés de s’absenter de leur poste de travail en bénéficiant d’un congé spéci fique  et de suivre une formation certifiante pour changer de métier ou de profession2.
 
@@ -3057,7 +3016,6 @@ d’un PTP est directement impacté par des caractéristiques non-financières. 
 \8. Source : France compétences, enquête quantitative Transitions Pro 2023. Champ : France, hors Guyane et Guadeloupe.
 
 <!-- p. 45 -->
-<!-- entete-page: 88 RAPPORT SUR L’USAGE DES FONDS DE LA FORMATION PROFESSIONNELLE ET DU CONSEIL EN ÉVOLUTION PROFESSIONNELLE PROJET DE TRANSITION PROFESSIONNELLE • FRANCE COMPÉTENCES 89 -->
 
 ### LE PTP FINANCE DES FORMATIONS LONGUES ET CERTIFIANTES
 
@@ -3176,7 +3134,6 @@ Source : Enquête quantitative Transitions Pro 2023 – France compétences, enq
 \9.  À titre de comparaison, au 31/12/2021, les salariés des entreprises de moins de 50 salariés représentent 50 % de l’emploi salarié français [sources : Centre d’études et de recherches sur les qualifications (Céreq), Direction de l’animation de la recherche, des études et des statistiques (Dares), France compétences, enquête formation-employeur annuelle 2021]. La prise en charge de projets de salariés issus d’entreprises de moins de 50 salariés constitue une des priorités recommandées par France compétences (priorité 3).
 
 <!-- p. 46 -->
-<!-- entete-page: 90 RAPPORT SUR L’USAGE DES FONDS DE LA FORMATION PROFESSIONNELLE ET DU CONSEIL EN ÉVOLUTION PROFESSIONNELLE PROJET DE TRANSITION PROFESSIONNELLE • FRANCE COMPÉTENCES PROJET DE TRANSITION PROFESSIONNELLE 91 -->
 
 ### À L’ISSUE DU PTP, UNE MAJORITÉ DE PARCOURS DE TRANSITION ABOUTISSENT
 
@@ -3235,7 +3192,6 @@ Intérêt du travail, amélioration des conditions de travail et de la rémunér
 ###### 12. Synthèse nationale – OTP (observatoire-transitions-professionnelles.fr).
 
 <!-- p. 47 -->
-<!-- entete-page: 92 RAPPORT SUR L’USAGE DES FONDS DE LA FORMATION PROFESSIONNELLE ET DU CONSEIL EN ÉVOLUTION PROFESSIONNELLE FORMATION DES SALARIÉS (PDC) • FRANCE COMPÉTENCES FORMATION DES SALARIÉS (PDC) 93 -->
 
 LA FORMATION DES SALARIÉS DANS LE CADRE DU PLAN DE DÉVELOPPEMENT DES COMPÉTENCES
 
@@ -3272,7 +3228,6 @@ LA FORMATION DES SALARIÉS DANS LE CADRE DU PLAN DE DÉVELOPPEMENT DES COMPÉTEN
 ###### majeur dans l’accès à la formation des salariés des petites entreprises.
 
 <!-- p. 48 -->
-<!-- entete-page: 94 RAPPORT SUR L’USAGE DES FONDS DE LA FORMATION PROFESSIONNELLE ET DU CONSEIL EN ÉVOLUTION PROFESSIONNELLE FORMATION DES SALARIÉS (PDC) • FRANCE COMPÉTENCES FORMATION DES SALARIÉS (PDC) 95 -->
 
 La responsabilité de la formation des salariés dans le cadre de leur activité professionnelle relève à titre principal de leur employeur. Dans le cadre du plan de développement des compétences (PDC) de l’entreprise, l’empl oyeur  doit définir les moyens qu’il souhaite mettre en œuvre pour remplir son obligation de maintien de la capacité des salariés à occupe r un emploi. Néanmoins, si l’accès des salariés  à la formation relève de la responsabilité de l’employeur, son financement peut, sous certaines conditions, être pris en charge sur fonds publics et mutualisés.
 
@@ -3343,7 +3298,6 @@ Avec la crise sanitaire commencée en mars 2020, l’État a élargi l’usage d
 ###### 3. Jaune budgétaire de la formation professionnelle, projet de loi de finances 2025, p.10
 
 <!-- p. 49 -->
-<!-- entete-page: 96 RAPPORT SUR L’USAGE DES FONDS DE LA FORMATION PROFESSIONNELLE ET DU CONSEIL EN ÉVOLUTION PROFESSIONNELLE FORMATION DES SALARIÉS (PDC) • FRANCE COMPÉTENCES FORMATION DES SALARIÉS (PDC) 97 -->
 
 ### UN COÛT UNITAIRE DE 609 EUROS POUR L’ANNÉE 2023
 
@@ -3472,7 +3426,6 @@ Volontaires 73 %
 \7.  Voir la note Céreq-Dares-France compétences, « Comment les entreprises ont formé en 2020 ? » (mai 2023). L’écart dans les durées moyennes selon la taille est encore vérifié en 2021, même s’il est moins notable : annexe du projet de loi de finances 2024, dit « Jaune budgétaire » de la formation professionnelle, p.126.
 
 <!-- p. 50 -->
-<!-- entete-page: 98 RAPPORT SUR L’USAGE DES FONDS DE LA FORMATION PROFESSIONNELLE ET DU CONSEIL EN ÉVOLUTION PROFESSIONNELLE FORMATION DES SALARIÉS (PDC) • FRANCE COMPÉTENCES FORMATION DES SALARIÉS (PDC) 99 -->
 
 ### UN ACCÈS RENFORCÉ POUR LES SALARIÉS DES PETITES ENTREPRISES
 
@@ -3633,7 +3586,6 @@ Le reste à charge pour les entreprises représente un tiers du coût unitaire d
 \11. Voir, par exemple, le rapport d’évaluation du deuxième plan de relance, volet FNE (p.369), qui ne porte toutefois que sur l’usage d’un dispositif de formation en temps de crise.
 
 <!-- p. 51 -->
-<!-- entete-page: 100 RAPPORT SUR L’USAGE DES FONDS DE LA FORMATION PROFESSIONNELLE ET DU CONSEIL EN ÉVOLUTION PROFESSIONNELLE CONSEIL EN ÉVOLUTION PROFESSIONNELLE • FRANCE COMPÉTENCES CONSEIL EN ÉVOLUTION PROFESSIONNELLE 101 -->
 
 # LE CONSEIL EN ÉVOLUTION PROFESSIONNELLE
 
@@ -3658,7 +3610,6 @@ Le reste à charge pour les entreprises représente un tiers du coût unitaire d
 ##### au volume d’entrées en CEP. Les évaluations menées auprès de l’ensemble des bénéficiaires mettent en exergue l’influence du passage par le CEP sur l’accroissement de leur autonomie dans la conduite de leur parcours professionnel. En l’absence de sources financières rendant compte de son coût unitaire, cette fiche s’attache à faire état de l’ampleur du recours au CEP en 2023 et à restituer les résultats de travaux récents sur la valeur ajoutée de ce service pour les bénéficiaires.
 
 <!-- p. 52 -->
-<!-- entete-page: 102 RAPPORT SUR L’USAGE DES FONDS DE LA FORMATION PROFESSIONNELLE ET DU CONSEIL EN ÉVOLUTION PROFESSIONNELLE CONSEIL EN ÉVOLUTION PROFESSIONNELLE • FRANCE COMPÉTENCES CONSEIL EN ÉVOLUTION PROFESSIONNELLE 103 -->
 
 ### UN OBJECTIF D’HARMONISATION DES PRATIQUES EN 2014 ET UN FINANCEMENT DÉDIÉ AUX ACTIFS OCCUPÉS DEPUIS 2020
 
@@ -3695,7 +3646,6 @@ du réseau Avenir Actifs par l’affectation d’une fraction du produit des con
 \3.  Arrêté du 16 juillet 2014 fixant le cahier des charges relatif au CEP prévu à l’article L.6111-6 du code du travail.
 
 <!-- p. 53 -->
-<!-- entete-page: 104 RAPPORT SUR L’USAGE DES FONDS DE LA FORMATION PROFESSIONNELLE ET DU CONSEIL EN ÉVOLUTION PROFESSIONNELLE CONSEIL EN ÉVOLUTION PROFESSIONNELLE • FRANCE COMPÉTENCES CONSEIL EN ÉVOLUTION PROFESSIONNELLE 105 -->
 
 ###### 1. FRANCE COMPÉTENCES ORGANISE ET FINANCE LE CEP À DESTINATION DES ACTIFS OCCUPÉS
 
@@ -3813,7 +3763,6 @@ En France métropolitaine, les volumes régiona ux  d’entrées en CEP suivent 
 \5.  Le taux de recours est calculé comme le rapport entre la population entrée en CEP et la population active correspondante sur la période.
 
 <!-- p. 54 -->
-<!-- entete-page: 106 RAPPORT SUR L’USAGE DES FONDS DE LA FORMATION PROFESSIONNELLE ET DU CONSEIL EN ÉVOLUTION PROFESSIONNELLE CONSEIL EN ÉVOLUTION PROFESSIONNELLE • FRANCE COMPÉTENCES CONSEIL EN ÉVOLUTION PROFESSIONNELLE 107 -->
 
 ###### 3. UN RECOURS AU CEP LARGEMENT DÉTERMINÉ PAR LE NIVEAU DE CHÔMAGE DES TERRITOIRES
 
@@ -3953,7 +3902,6 @@ Ainsi, le statut des publics au regard de l’empl oi  détermine largement l’
 #### De fortes disparités de recours au CEP selon les régions et la situation initiale des bénéficiaires.
 
 <!-- p. 55 -->
-<!-- entete-page: 108 RAPPORT SUR L’USAGE DES FONDS DE LA FORMATION PROFESSIONNELLE ET DU CONSEIL EN ÉVOLUTION PROFESSIONNELLE CONSEIL EN ÉVOLUTION PROFESSIONNELLE • FRANCE COMPÉTENCES CONSEIL EN ÉVOLUTION PROFESSIONNELLE 109 -->
 
 ### UN APPUI DANS LA CONDUITE DE SON PARCOURS PROFESSIONNEL
 
@@ -4046,7 +3994,6 @@ Sources : Agora, traitements Veltys pour France compétences. Champ : France ent
 \6.  Au sens de la déclaration sociale nominative telle qu’alimentée dans Agora. La DSN couvre actuellement le seul champ des salariés du secteur privé.
 
 <!-- p. 56 -->
-<!-- entete-page: 110 RAPPORT SUR L’USAGE DES FONDS DE LA FORMATION PROFESSIONNELLE ET DU CONSEIL EN ÉVOLUTION PROFESSIONNELLE ANNEXES • FRANCE COMPÉTENCES ANNEXES 111 -->
 
 # ANNEXES
 
@@ -4081,7 +4028,6 @@ Sources : Agora, traitements Veltys pour France compétences. Champ : France ent
 ##### des actions de formation ; d’éclairer de manière factuelle les débats essentiels autour de l’efficience du système ; de répondre à la demande des administrateurs de France compétences de disposer de données pour arbitrer entre les différents leviers des politiques de formation professionnelle et du CEP. Pour satisfaire cette ambition, il convient de confronter les fonds publics et mutualisés engagés pour financer les formations et l’efficacité de ces dernières, autrement dit leur valeur d’usage pour les entreprises et les actifs.
 
 <!-- p. 57 -->
-<!-- entete-page: 112 RAPPORT SUR L’USAGE DES FONDS DE LA FORMATION PROFESSIONNELLE ET DU CONSEIL EN ÉVOLUTION PROFESSIONNELLE ANNEXES • FRANCE COMPÉTENCES 113 -->
 
 ### MESURER LE COÛT UNITAIRE D’UNE FORMATION : CHOIX CONCEPTUELS ET MÉTHODOLOGIQUES
 
@@ -4134,7 +4080,6 @@ de son employeur, de son opérateur de compétences ou s’il décide de mobilis
 \3.  Apprentissage, contrat de professionnalisation, CPF, Pro-A, projet de transition professionnelle (PTP), etc.
 
 <!-- p. 58 -->
-<!-- entete-page: 114 RAPPORT SUR L’USAGE DES FONDS DE LA FORMATION PROFESSIONNELLE ET DU CONSEIL EN ÉVOLUTION PROFESSIONNELLE ANNEXES • FRANCE COMPÉTENCES 115 -->
 
 ###### 1. LES 7 CATÉGORIES D’ACTION
 
@@ -4220,7 +4165,6 @@ Le coût unitaire est alors déterminé en rapportant ces engagements financiers
 \6.  Voir l’encadré « Coût unitaire engagé – coût unitaire en dépense », France compétences, RUF 2022, « Les concepts du rapport annuel sur l’usage des fonds », p.67.
 
 <!-- p. 59 -->
-<!-- entete-page: 116 RAPPORT SUR L’USAGE DES FONDS DE LA FORMATION PROFESSIONNELLE ET DU CONSEIL EN ÉVOLUTION PROFESSIONNELLE ANNEXES • FRANCE COMPÉTENCES 117 -->
 
 ÉVALUER L’EFFICACITÉ ET LA VALEUR AJOUTÉE D’UNE FORMATION : UN ENJEU CENTRAL DONT CERTAINES DIMENSIONS RESTENT À COUVRIR
 
@@ -4273,7 +4217,6 @@ du point de vue, cette fois, des employeurs, que ce soient les employeurs d’ap
 \13.  De nombreuses enquêtes auprès des apprentis sont menées par les observatoires prospectifs de métiers et des qualifications (OPMQ) et par les OPCO pour recueillir des informations de cette nature. Néanmoins, celles-ci recouvrent le seul périmètre du producteur (une ou plusieurs branches) et pas l’ensemble des apprentis et n’adoptent pas des méthodologies et questionnements homogènes.
 
 <!-- p. 60 -->
-<!-- entete-page: 118 RAPPORT SUR L’USAGE DES FONDS DE LA FORMATION PROFESSIONNELLE ET DU CONSEIL EN ÉVOLUTION PROFESSIONNELLE ANNEXES • FRANCE COMPÉTENCES 119 -->
 
 ### L’effet propre et la valeur ajoutée d’une formation
 
@@ -4336,7 +4279,6 @@ La Dares s’est engagée, de manière explorato ire, dans une démarche similai
 \23. Rosenbaum P., Rubin D., « The Central Role of the Propensity Score in Observational Studies for Causal Effects », Biometrika, 1983, Volume 70.
 
 <!-- p. 61 -->
-<!-- entete-page: 120 RAPPORT SUR L’USAGE DES FONDS DE LA FORMATION PROFESSIONNELLE ET DU CONSEIL EN ÉVOLUTION PROFESSIONNELLE ANNEXES • FRANCE COMPÉTENCES ANNEXES 121 -->
 
 ### SOURCES
 
@@ -4391,7 +4333,6 @@ Producteur : DGCL Fréquence : Annuelle La comptabilité publique des Conseils r
 \28. Voir RUF 2022, pp.74-81.
 
 <!-- p. 62 -->
-<!-- entete-page: 122 RAPPORT SUR L’USAGE DES FONDS DE LA FORMATION PROFESSIONNELLE ET DU CONSEIL EN ÉVOLUTION PROFESSIONNELLE ANNEXES • FRANCE COMPÉTENCES ANNEXES 123 -->
 
 ### SOURCES
 
@@ -4466,7 +4407,6 @@ sortants d’un établissement de formation situé en France pour une année sco
 ###### du suivi financier de l’activité de gestion des OPCO.
 
 <!-- p. 63 -->
-<!-- entete-page: 124 RAPPORT SUR L’USAGE DES FONDS DE LA FORMATION PROFESSIONNELLE ET DU CONSEIL EN ÉVOLUTION PROFESSIONNELLE ANNEXES • FRANCE COMPÉTENCES ANNEXES 125 -->
 
 ### SOURCES
 
@@ -4537,7 +4477,6 @@ Producteur : Insee Fréquence : Trimestrielle Résultat d’une synthèse de dif
 Producteur : Insee Fréquence : Annuelle Le recensement de la population sert à déterminer les populations légales de la France et des circonscriptions administratives. Il fournit également des statistiques sur les caractéristiques des habitants (sexe, âge, professi on, nationalité, emploi, etc.), des ménages (composition ,  taille, liens familiaux, etc.) et de leur logement (type, nombre de pièces, année d’emménagement, etc.). insee.fr/fr/metadonnees/source/serie/s1321
 
 <!-- p. 64 -->
-<!-- entete-page: 126 127 -->
 
 ### GLOSSAIRE
 

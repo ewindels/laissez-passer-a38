@@ -30,7 +30,6 @@ errata: []
 # 2016
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Les dépenses fiscales
 
@@ -50,7 +49,6 @@ errata: []
 Source : annexes Voies et moyens (tome II) des PLF pour 2016 et 2017, retraitement Cour des comptes
 
 <!-- p. 3 -->
-<!-- entete-page: LES DÉPENSES FISCALES 3 -->
 
 ## Synthèse
 
@@ -75,7 +73,6 @@ Les dispositifs de maîtrise des dépenses fiscales prévus par la loi de progra
 En 2016, le dépassement constaté du plafond des dépenses fiscales s’est élevé à 1,4 Md€. En prenant en compte la suppression de la prime pour l’emploi, qui n’a pas donné lieu, comme la Cour l’a recommandé, à une mesure de périmètre, le plafond des dépenses fiscales est même dépassé de 3,5 Md€.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 Outre la fixation d’un plafond en LPFP, les pouvoirs publics ont cherché à contenir les dépenses fiscales par l’organisation, depuis 2013, de conférences fiscales. La discussion conjointe des crédits budgétaires et des dépenses fiscales devrait permettre d’assurer une cohérence entre ces deux leviers des politiques publiques et, dans un souci de rationalisation, de conduire à la suppression d’un certain nombre de dispositifs.
 
@@ -98,7 +95,6 @@ Cette recommandation, introduite en 2014 et reformulée en 2015, invitait l’ad
 Eu égard aux carences des dispositifs d’évaluation, la Cour reconduit néanmoins sa recommandation, en la reformulant, afin de prévoir une évaluation des dépenses fiscales sur la période de la prochaine LPFP.
 
 <!-- p. 5 -->
-<!-- entete-page: LES DÉPENSES FISCALES 5 -->
 
 Recommandation n°2 : sauf exception dûment justifiée, compléter les documents budgétaires (PAP et RAP) en classant les dépenses fiscales en fonction des objectifs du programme auquel elles se rattachent.
 
@@ -115,7 +111,6 @@ Cette troisième recommandation, introduite en 2015, invitait l’administration
 La Cour formule trois recommandations au titre de l’année 2016.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Recommandation n°1 : réaliser, sur la période couverte par la prochaine LPFP, une évaluation exhaustive des dépenses fiscales. (recommandation reformulée)
 
@@ -124,7 +119,6 @@ Recommandation n°2 : compléter les documents budgétaires (PAP et RAP) en pré
 Recommandation n°3 : à l’image de la charte de budgétisation qui s’applique aux dépenses budgétaires sous norme, formaliser des règles précises de définition et de modification du périmètre des dépenses fiscales et des crédits d’impôt soumis aux plafonds de la LPFP. (recommandation reconduite)
 
 <!-- p. 7 -->
-<!-- entete-page: LES DÉPENSES FISCALES 7 -->
 
 ## Sommaire
 
@@ -143,7 +137,6 @@ Introduction ...................................................................
 ###### 3.1 Le suivi des recommandations formulées au titre de 2015... 36 3.2 Récapitulatif des recommandations formulées au titre de la gestion 2016 ................................................................. 38
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ## Introduction
 
@@ -166,7 +159,6 @@ Cette réévaluation est cependant sous-estimée, faute d’avoir été opérée
 [^1]: 1 À l’exception de celles jugées non chiffrables ou dont le coût est inférieur à 0,5 M€. 2 Elles le seront pour la troisième et dernière fois dans le PLF pour 2018.
 
 <!-- p. 9 -->
-<!-- entete-page: LES DÉPENSES FISCALES 9 -->
 
 2016 ne sont plus chiffrées dans le PLF pour 2017, ni comptabilisées dans le coût total des dépenses fiscales3.
 
@@ -195,7 +187,6 @@ Les principales évolutions sont détaillées en annexe 1.
 [^3]: 3 Il s’agit notamment des dépenses fiscales relatives aux exonérations de la taxe sur les transactions financières (TTF) qui, si elles ne sont plus chiffrées dans le PLF pour 2017 du fait du manque de fiabilité du sous-jacent et de leur nature même, n’ont pas fait l’objet d’un retraitement de périmètre et ne sont plus comptabilisées dans le coût total des dépenses fiscales alors qu’elles étaient évaluées à 535 M€ dans le PLF pour 2016 (mesures n° 980101 à 980105). Il en va de même pour les exonérations des allocations, indemnités et prestations d'assistance et d'assurance de l’impôt sur le revenu, estimées à 45 M€ dans le PLF pour 2016, mais plus comptabilisées en PLF pour 2017 car jugées non chiffrables. 4 Évalué à 12,5 Md€ dans le PLF pour 2016 au lieu de 10 Md€ dans le PLF pour 2015. 5 Le tome II de l’annexe Voies et moyens du PLF pour 2017 détaille 20 changements de méthode de chiffrage et 224 évolutions spontanées de certaines dépenses fiscales.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ###### Graphique n° 1 : Décomposition de la hausse du coût des dépenses fiscales en 2016 (Md€)
 
@@ -210,7 +201,6 @@ La principale a concerné la taxe intérieure sur la consommation finale d’él
 [^6]: 6 Voir également la note d’analyse de l’exécution budgétaire des recettes fiscales de 2016.
 
 <!-- p. 11 -->
-<!-- entete-page: LES DÉPENSES FISCALES 11 -->
 
 0,74 Md€ pour 2016, hausse retracée dans le PLF pour 2017 et identifiée comme une mesure de périmètre dans le tome II de l’annexe Voies et moyens.
 
@@ -231,7 +221,6 @@ La plus importante est relative au renforcement du dispositif en faveur de l’i
 [^7]: 7 Dépenses fiscales n°820201 à 820204. Parmi celles-ci, le taux réduit de CSPE pour les installations industrielles électro intensives génère la majeure partie des coûts, 320 M€. 8 Mesure n°230302 puis n°210204 relative à la déduction exceptionnelle de 40 % de l’impôt sur les sociétés du prix de revient de certaines immobilisations productives.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Les autres mesures nouvelles à l’origine de la hausse du chiffrage des coûts des dépenses fiscales ont été adoptées par la loi de finances rectificative pour 2015 ou par voie d’amendement au PLF pour 2016. Il s’agit notamment :
 
@@ -250,7 +239,6 @@ Le principal changement de méthode de chiffrage a trait à la déduction de l�
 [^9]: 9 Mesures n°070101, n°050101 et n° 950101. Leur impact final est de + 222 M€, les mesures nouvelles étant compensées pour partie par des évolutions spontanées. 10 Mesures n° 800212, n°800403 et n°800404. 11 La LFR pour 2015 a ainsi supprimé l’exonération des bénéfices forfaitaires issus de la culture d'arbres truffiers pendant 15 ans (article 33) et l’exonération des plus-values réalisées à l'occasion de la reconversion des débits de boisson (article 85).
 
 <!-- p. 13 -->
-<!-- entete-page: LES DÉPENSES FISCALES 13 -->
 
 S’agissant de l’impôt sur les sociétés, la principale évolution concerne les exonérations s’appliquant aux sociétés de placement à prépondérance immobilière à capital variable (SPPICAV), dont le coût croît de 0,05 Md€ à 0,37 Md€ et dont l’essentiel est imputable à un changement de méthode de chiffrage13.
 
@@ -269,7 +257,6 @@ En gestion 2016, l’évolution spontanée a, au contraire, été revue à la ha
 [^12]: 12 Le coût de la dépense fiscale n° 130201 était chiffré, jusqu’en PLF pour 2016, sur le seul périmètre des immeubles détenus directement par les foyers fiscaux. Il intègre désormais les immeubles détenus indirectement (via des SCPI par exemple). 13 La dépense fiscale n°300210 a été chiffrée en PLF pour 2016 sur la base de la dernière liste de sociétés agréées en 2010, transmises par l'AMF en 2012. L’actualisation de cette liste en PLF pour 2017 a permis de fiabiliser le chiffrage. La réévaluation de 321 M€ de son coût se décompose ainsi en 65 M€ dus à l'actualisation de la liste des sociétés agréées et 256 M€ auparavant comptabilisés sur la dépense n°300206 relative aux société d'investissement immobilier cotée (SIIC) alors qu’elles sont agréées SPPICAV. L’impact global est donc nul, s’agissant d’un transfert entre deux dépenses fiscales. 14 Le chiffrage définitif des dépenses fiscales en 2015 est de 85,1 Md€ (PLF pour 2017). 15 L’augmentation continue du coût de la dépense fiscale n°110222 depuis 2014 fait suite à la transformation du CIDD en CITE (LFI pour 2015). La révision à la hausse pour 2016 s’explique par une sous-estimation initiale de la dynamique du CITE.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 -l’exonération des sommes versées au titre de la participation, de l'intéressement et de l'abondement aux plans d'épargne salariale passe d’une estimation de 1,26 Md€ dans le PLF pour 2016 à une estimation de 1,47 Md€ dans le PLF pour 2017, soit + 0,21 Md€16.
 
@@ -294,7 +281,6 @@ Les écarts à la baisse les plus conséquents résultent également de l’évo
 [^16]: 16 L’augmentation du coût de la dépense fiscale n°120108 s’explique notamment par la forte augmentation de l'assiette liée à l'intéressement et à l'abondement des entreprises entre les revenus 2013 et les revenus 2014, qui n’avait pas été anticipée dans le PLF pour 2016, ainsi que par l’augmentation du taux marginal moyen d’imposition des foyers imposés entre les revenus 2013 et les revenus 2014. 17 La DLF explique l’augmentation du coût de la dépense fiscale n°800401 par l’effet de la composante carbone de la TICPE. 18 Dépense fiscale n° 730210. 19 L’évolution des salaires en 2015 a été revue à la baisse, principalement pour ceux inférieurs à 2,5 SMIC et éligibles au CICE, ainsi que l’estimation du nombre de recours. 20 L’évolution de la dépense fiscale n°140119 est essentiellement due à la baisse de l’estimation de l’assiette des contrats conclus avant 1983 pour tenir compte de l’extinction progressive du régime (estimation forfaitairement faute de données fiables).
 
 <!-- p. 15 -->
-<!-- entete-page: LES DÉPENSES FISCALES 15 -->
 
 De même, le crédit d’impôt en faveur de l’apprentissage voit son coût réévalué de 0,41 Md€ dans le PLF pour 2016 à 0,28 Md€ dans le PLF pour 2017 (soit une réduction de 0,13 Md€)21.
 
@@ -315,7 +301,6 @@ Les dépenses fiscales ayant le plus augmenté concernent l’impôt sur le reve
 [^21]: 21 Selon la DLF, la baisse de la dépense fiscale n°210311 est due au recentrage, adopté en loi de finances pour 2014, du crédit sur la première année du cycle de formation des apprentis et pour les seuls apprentis préparant un diplôme d'un niveau inférieur ou égal à Bac + 2. Cette baisse n’avait pas été suffisamment anticipée en PLF pour 2016. 22 Le chiffrage initial réalisé en PLF pour 2016 de la dépense fiscale n°800211 a pu être affiné en PLF pour 2017 par une prise en compte plus complète des déclarations déposées. Par ailleurs, l’augmentation du coût de la dépense fiscale entre 2015 et 2016, qui passe de 70 M€ à 140 M€ dans l’estimation du PLF pour 2017, résulte de l’augmentation des tarifs de taxes intérieures de consommation de référence. 23 Les coûts 2015 et 2016 mentionnés dans le tome II de l’annexe Voies et moyens du PLF 2017 sont calculés en fonction du périmètre des dépenses fiscales 2017. 24 L’augmentation du coût de la dépense fiscale entre 2015 et 2016 résulte de la montée en charge du dispositif (l’impact budgétaire des investissements réalisés d’avril 2015 à avril 2016 est constaté en année pleine à compter de l’année 2016, ce qui explique l’augmentation initialement prévue en PLF pour 2016 de 350 M€ en 2015 à 500 M€ en
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 -le CIR évolue de 5,09 Md€ en 2015 à 5,42 Md€ en 2016, soit une augmentation de 0,33 Md€ ;
 
@@ -348,7 +333,6 @@ Cette hausse est liée au déploiement du CICE. Hors CICE, les dépenses fiscale
 2016). L’adoption en lois de finances fin 2016 d’élargissements d’assiette relatifs au suramortissement et sa prorogation d’un an en septembre 2016 (soit après la publication du tome II annexé au PLF pour 2016) expliquent pour leur part la révision du chiffrage du coût de la dépense fiscale à 860 M€ à compter de 2016.
 
 <!-- p. 17 -->
-<!-- entete-page: LES DÉPENSES FISCALES 17 -->
 
 <!-- tableau id=p017-t145 pages=17 -->
 |  |
@@ -379,7 +363,6 @@ En outre, 179 dépenses fiscales recensées dans le tome II de l’annexe Voies 
 [^25]: 25 Déflaté par l’indice des prix à la consommation. 26 Pour connaître le nombre précis de dépenses fiscales ayant un impact en année n, il convient de se référer au tome II de l’annexe Voies et moyens du PLF n+2.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Parmi elles, 37 n’ont pas connu de modification depuis plus de 20 ans27. Elles représentent un coût de 1,97 Md€ en 2016. De même, 39 mesures ont été instaurées avant 1958, voire précédemment28. Le statut de ces dépenses fiscales anciennes mérite un réexamen par la direction de la législation fiscale. Dans certains cas, ces régimes dérogatoires sont devenus, avec le temps, la norme de calcul de l'impôt, ce qui justifierait leur déclassement.
 
@@ -392,7 +375,6 @@ En 2016, 22 dépenses fiscales sur les 451 recensées étaient d’un montant su
 [^27]: 27 C’est le cas, par exemple, de l’exonération totale ou partielle d’impôt sur le revenu, instaurée en 1946, pour les sommes versées aux salariés détachés à l’étranger (mesure n°120124) dont le coût est estimé à 110 M€ en 2016. 28 La mesure n°060201 de dégrèvement de taxe foncière sur les propriétés non bâties en cas de perte de récoltes ou de bétail a été instaurée sous l’Empire.
 
 <!-- p. 19 -->
-<!-- entete-page: LES DÉPENSES FISCALES 19 -->
 
 <!-- tableau id=p019-t194 pages=19 -->
 - **Titre** : Tableau n° 5 : Les 15 principales dépenses fiscales en 2016 (M€)
@@ -422,7 +404,6 @@ En 2016, 22 dépenses fiscales sur les 451 recensées étaient d’un montant su
 À l’inverse, plus de 50 dépenses fiscales ont un coût inférieur à 1 M€ : la concentration du coût des dépenses fiscales ne doit pas occulter la multitude de petits dispositifs, dont l’efficacité, la pertinence ou l’impact ne sont pas établis.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 <!-- tableau id=p020-t145 pages=20 -->
 |  |
@@ -440,7 +421,6 @@ Le calcul du coût des dépenses fiscales publié dans les annexes des projets d
 L’essentiel des dépenses fiscales se concentre sur quelques missions à forts enjeux financiers. Ainsi, le coût des mesures de la mission Économie, qui compte 76 dispositifs en plus du CICE, est chiffré au total à 23,93 Md€. Il en est de même s’agissant des missions Solidarité, insertion et égalité des chances (29 dispositifs, 13,93 Md€), Égalité des territoires et logement (53 dispositifs, 12,78 Md€), Travail et emploi (25 dispositifs, 7,02 Md€) ou Recherche et enseignement supérieur, qui ne compte que 15 dispositifs, mais dont le coût estimé atteint 6,43 Md€ pour 2016 du fait du CIR (chiffré à 5,42 Md€ dans le PLF pour 2017).
 
 <!-- p. 21 -->
-<!-- entete-page: LES DÉPENSES FISCALES 21 -->
 
 <!-- tableau id=p021-t206 pages=21 -->
 - **Titre** : Tableau n° 6 :  Missions pour lesquelles le coût des dépenses fiscales est supérieur à 1 Md€ (PLF 2017)
@@ -467,7 +447,6 @@ Certaines missions comportent un nombre élevé de dépenses fiscales, mais pour
 L’impôt sur le revenu et l’impôt sur les sociétés concentrent 64 % du montant des dépenses fiscales. Les dispositifs associés à la TVA participent à hauteur de 21 % des coûts. Les dépenses associées à tous les autres impôts représentent, pour leur part, 15 % du coût total des dépenses fiscales pour 2016 chiffrées dans le PLF pour 2017.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ###### Graphique n° 4 : Dépenses par impôt (Md€ - PLF 2017 pour 2016)
 
@@ -498,7 +477,6 @@ La LPFP pour 2014 - 2019 prévoit un double plafonnement des dépenses fiscales 
 Le I de l’article 19 dispose que « le montant annuel des dépenses fiscales ne peut excéder 80,6 milliards d’euros en 2015, 81,8 milliards d’euros en 2016 et 86 milliards d’euros en 2017 ». Le II du même article institue, pour la première fois, un plafond pour les crédits d’impôt : « le montant annuel des crédits d’impôt ne peut excéder 24,7 milliards d’euros en 2015, 25,9 milliards d’euros en 2016 et 30,1 milliards d’euros en 2017 ».
 
 <!-- p. 23 -->
-<!-- entete-page: LES DÉPENSES FISCALES 23 -->
 
 Sur les trois derniers exercices, le coût des dépenses fiscales évalué par la DLF est pourtant supérieur au plafond établi en LPFP29.
 
@@ -515,7 +493,6 @@ Par ailleurs, le Voies et moyens du PLF pour 2017 identifie la prime pour l'empl
 [^29]: 29 L’objectif des dépenses fiscales était auparavant publié dans l’exposé des motifs de l’article 1 du PLF relatif à l’autorisation de perception des impôts. Il est publié dans le tome II relatif aux dépenses fiscales de l’annexe au PLF pour 2017 Voies et moyens, ce qui améliore la lisibilité et la qualité de l’information fournie. S’il y est fait mention du coût des dépenses fiscales au titre de 2017 sur le périmètre arrêté en PLF pour 2013, il est cependant regrettable que celui pour 2016 ne soit pas publié. 30 L’exposé des motifs de l’article 15 de la loi n°2014-1655 du 29 décembre 2014 précise : « Le présent article propose de supprimer la prime pour l’emploi (PPE), afin de
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Cette dépense fiscale a donc été transformée en dépense budgétaire31. Une mesure de périmètre a bien été enregistrée en dépenses au moment de la création de la prime d’activité pour 2,1 Md€ (PLF pour 2016). Le tome I de l’annexe Voies et moyens signale par ailleurs : « l’effet positif des mesures déjà votées (+ 0,3 Md€) intègre notamment l’impact de la transformation de la prime pour l’emploi en dépense dans le cadre de l’instauration de la prime d’activité (+ 2 Md€) ».
 
@@ -528,7 +505,6 @@ Si, comme le recommande la Cour, la suppression de la PPE était traitée comme 
 permettre son remplacement, à compter du 1er janvier 2016, par un nouveau dispositif plus efficace d’incitation à l’activité et de soutien au pouvoir d’achat des salariés modestes. Le présent article permettra de créer un nouvel instrument de soutien au pouvoir d’achat des travailleurs modestes et d’incitation à l’activité, plus lisible et plus efficace. Ce dispositif sera opérationnel au premier janvier 2016. Pour contribuer à son financement, il est proposé de supprimer la prime pour l’emploi au titre des revenus perçus en 2015 ce qui dégagera un gain budgétaire de 1 940 M€ à compter de 2016 ». 31 Voir la note d’exécution budgétaire sur les recettes fiscales pour 2016.
 
 <!-- p. 25 -->
-<!-- entete-page: LES DÉPENSES FISCALES 25 -->
 
 <!-- tableau id=p025-t206 pages=25 -->
 - **Titre** : Tableau n° 7 : Évolution des dépenses fiscales au regard des plafonds établis dans la LPFP 2014 - 2019
@@ -563,7 +539,6 @@ Comme pour les dépenses fiscales, ce coût doit cependant être corrigé de l�
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Retraité de la PPE, le plafond des crédits d’impôt voté en LPFP n’est pas non plus respecté en 2016.
 
@@ -582,7 +557,6 @@ Le bilan des conférences fiscales (voir encadré ci-après) organisées en 2016
 Par ailleurs, la conférence fiscale du ministère du travail, de l’emploi, de la formation professionnelle et du dialogue social a permis de parvenir à un consensus sur la non-réactivation de deux dépenses fiscales en cours d’extinction (réduction d’impôt pour les tuteurs de chômeurs qui créent ou reprennent une entreprise et crédit d’impôt en faveur de l’intéressement, dont les faits générateurs ont pris fin respectivement en 2014 et 2011). Leur coût estimé pour 2016 était d’environ 20 M€.
 
 <!-- p. 27 -->
-<!-- entete-page: LES DÉPENSES FISCALES 27 -->
 
 La conférence fiscale du ministère de l’agriculture, de l’agroalimentaire et de la forêt a proposé de plafonner, à compter de 2018, les remboursements de TICPE dont bénéficient les exploitants agricoles. Cette décision n’a cependant pas eu de suite en loi de finances.
 
@@ -605,7 +579,6 @@ Les ministères complètent le dossier et proposent une liste des mesures, class
 La conférence fiscale clôt l’exercice en réunissant les représentants du ministère concerné, de la direction de la législation fiscale et de la direction du budget.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 À l’inverse, les conférences fiscales ont pu aboutir dans certains cas à la prorogation de dépenses fiscales bornées dans le temps, voire à l’extension de certaines dépenses fiscales.
 
@@ -620,7 +593,6 @@ Les constats que la Cour dresse dans ses analyses de l’exécution budgétaire 
 Ainsi, pour la mission Économie, les augmentations significatives des dépenses fiscales35, chiffrés à plus 0,93 Md€ pour 2016, n’ont été compensées ni par la modification d’une mesure en faveur de 32 Ces deux mesures, dépenses fiscales n°320113 et n°110302 ont été actées suite à la conférence fiscale du 25 mai 2016. 33 Il représente le montant total de réductions fiscales accordées, pendant 6, 9 ou 12 ans, aux revenus issus des investissements réalisés en 2017. 34 Dépense fiscale n°110261 relative aux réductions d'impôt sur le revenu en faveur de l'investissement locatif intermédiaire (dispositifs Duflot et Pinel) et n°110250 (dispositif Censi-Bouvard). 35 cf. supra : création de cinq mesures nouvelle par la LFR pour 2015, qui représentent en 2016 une dépense de 555 M€ concentrée sur trois dépenses relatives à la contribution au service public de l’électricité ; augmentation de l’assiette d’une mesure en faveur de l’investissement dans les entreprises, créée en cours d’année 2015 par la loi du 6 août 2015 Pour la croissance, l’activité et l’égalité des chances économiques dite « Macron » puis reconduite et étendue en 2016 par la loi n°2016-1321 du 7 octobre 2016 pour une République numérique, ce qui porte son coût pour l’année 2016 de 500 M€ (PLF 2016) à 860 M€ (PLF 2017).
 
 <!-- p. 29 -->
-<!-- entete-page: LES DÉPENSES FISCALES 29 -->
 
 l’investissement au capital des PME36, qui ne représente qu’une économie limitée de 25 M€, ni par la suppression de trois autres mesures, qui étaient sans incidence budgétaire.
 
@@ -639,7 +611,6 @@ Au-delà des seuls chiffrages qui demeurent imparfaits, les dépenses fiscales d
 [^36]: 36 Dépense fiscale n°400202. 37 Mesure fiscale n°210321 relative au crédit d'impôt « Eco prêt à taux zéro ».
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ###### Le comité de suivi du CICE
 
@@ -666,7 +637,6 @@ En pratique, en 2016, une seule des douze revues de dépenses programmées a por
 [^38]: 38 Notamment sur la création et la sauvegarde l’emplois. L’équipe de la fédération de recherche TEPP conclut à la création ou la sauvegarde de 45 000 à 115 000 emplois alors que les chercheurs du LIEPP ne mettent pas en évidence d’effet positif sur l’emploi ni sur les salaires par tête. 39 Voir la note d’analyse de l’exécution budgétaire de la mission Outre-mer.
 
 <!-- p. 31 -->
-<!-- entete-page: LES DÉPENSES FISCALES 31 -->
 
 ###### Les résultats mitigés des dispositifs ZFA Outre-mer
 
@@ -681,7 +651,6 @@ L’article 23 de la LPFP pour 2014 - 2019 prévoit en outre que, pour toute mes
 [^40]: 40 Sur ce point, la LPFP 2014 - 2020 est par ailleurs en retrait comparé à aux ambitions de la FPFP 2012 - 2017, dont l’article 18 disposait que : « Les dépenses fiscales […] font l'objet d'une évaluation annuelle de leur efficience et de leur efficacité. Ces évaluations sont réalisées chaque année par cinquième des dépenses fiscales, réductions, exonérations ou abattements d'assiette et sur l'ensemble de ceux qui, aux
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 En 2016, sept dépenses fiscales ont été identifiées comme entrant dans le champ de cet article. Quatre ont fait l’objet d’une évaluation préalable en loi de finances pour 2017 ou en loi de finances rectificative pour 2016 : les dépenses fiscales relative au CITE, à l’éco-PTZ, au crédit d’impôt pour l’investissement en Corse et à la réduction d’impôt dite « Malraux »41.
 
@@ -694,7 +663,6 @@ Les analyses conduites par ailleurs par la Cour confirment la faiblesse, voire l
 Le CIR, rattaché à la mission Recherche et Enseignement supérieur, n’a jamais fait l’objet d’une évaluation au titre de l’article 18 de la LPFP pour 2012 - 2017 ou de l’article 22 de la LPFP pour 2014 - 2019. L’étude de son efficacité au regard de son objectif principal, à savoir l’augmentation de la dépense intérieure en recherche et développement des entreprises, reste difficile à établir43. La Cour avait conclu en 201344 à termes du texte qui les a institués, cesseront de s'appliquer dans les douze mois. Ces évaluations sont transmises au Parlement. » 41 Mesures n° 110222, n° 110222, n° 210305 et n° 110249. 42 Mesures n° 150118 et n°150119 relatives aux exonération des plus-values immobilières au titre des cessions d'immeubles au profit d'organismes chargés du logement social ou, sous conditions, à tout cessionnaire prenant l'engagement de construire des logements sociaux ainsi que n° 210204, relative à la déduction de 40 % de certains biens productifs, dite « suramortissement Macron ». 43 cf. la note d’exécution budgétaire Recherche et Enseignement supérieur pour 2016. 44 cf. la communication à la commission des finances de l’Assemblée nationale de juillet 2013 relative à l’évolution et les conditions de maîtrise du crédit d’impôt en faveur de la recherche.
 
 <!-- p. 33 -->
-<!-- entete-page: LES DÉPENSES FISCALES 33 -->
 
 l’absence de corrélation entre l’évolution de la dépense en recherche et développement des entreprises et l’avantage fiscal accordé. En l’absence de données pertinentes, l’administration n’est pas plus en mesure de déterminer l’impact de cette dépense fiscale sur la création d’emploi.
 
@@ -713,7 +681,6 @@ De même, dans son analyse de la mission Solidarité, insertion et égalité des
 [^45]: 45 Plus de 4 Md€ estimés pour 2016 en PLF pour 2017, soit plus du double des crédits budgétaires de la mission Outre-mer (1,95 Md€ en 2016) et près de 28 % de l’ensemble des crédits budgétaires pour l’outre-mer inscrits dans le document de politique transversale pour 2016. 46 L’objectif associé aux deux autres dispositifs correspond « au développement et à l’amélioration de l’offre logement ». Il s’agit des mesures dites « Scellier outre-mer ». 47 Les deux principales sont relatives à l’impôt sur le revenu et concernent l’abattement de 10 % sur le montant des pensions et des retraites (mesure n°120401), dont le coût est chiffré à 4,09 Md€, ainsi que l’exonération des prestations familiales, de l’allocation
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ###### Les dépenses fiscales relatives au développement durable
 
@@ -724,7 +691,6 @@ Leur nombre a doublé au cours des 15 dernières années. Les dépenses défavor
 aux adultes handicapés ou des pensions d’orphelin, de l’aide à la famille pour l’emploi d’une assistante maternelle agréée/garde d’enfant à domicile (mesure n°120202), dont le coût est chiffré à 2,06 Md€. Le comité recensait également la réduction d’impôts au titre des frais de dépendance et d’hébergement pour les personnes dépendantes accueillies en établissement spécialisé (mesure n°110213, 300 M€) ; l’exonération de l’allocation personnalisée d’autonomie (mesure n°120205, 140 M€) ; l’exonération de la prestation de compensation servie aux personnes handicapées (mesure n°120206, 63 M€) ; l’exonération des plus-values de cession réalisées par les titulaires de pensions de vieillesse ou de la carte d’invalidité (mesure n°150117, 10 M€) et l’exonération de l’aide spéciale compensatrice allouée aux commerçants et artisans âgés, de condition modeste, au moment de la cessation de leur activité (n°180101, 2 M€). 48 Programme 157 : accroître l’effectivité et la qualité des décisions prises au sein des MDPH ; développer l'insertion professionnelle des travailleurs handicapés usagers des établissements et services d'aide par le travail ; accompagner le retour vers l'emploi pour développer la part du revenu du travail dans les ressources des allocataires de l'allocation adultes handicapés ; lutter contre les situations de maltraitance des personnes vulnérables. Programme 304 : améliorer l’accès à l’emploi et l’autonomie financière des bénéficiaires du RSA et de la prime d'activité ; améliorer le repérage des enfants en danger ou en risque de danger ; garantir aux adultes vulnérables une protection juridique adaptée à leurs besoins.
 
 <!-- p. 35 -->
-<!-- entete-page: LES DÉPENSES FISCALES 35 -->
 
 favorables à l’environnement (4,97 Md€ en 2015). Leurs impacts respectifs risquent donc de s’annuler en dépit de l’effort collectif consenti en faveur du développement durable.
 
@@ -739,7 +705,6 @@ L’empilement de dispositifs fiscaux en faveur du développement durable, mal s
 La mission Écologie, développement et mobilité durables, recense 38 dépenses fiscales relatives essentiellement à l’énergie, au climat, aux transports mais également au logement ou à la préservation des ressources naturelles. Faute de vision d’ensemble quant à leur impact, il en résulte une incohérence avec les objectifs de politiques publiques sous-jacents. Ainsi, les dépenses fiscales liées aux remboursements ou aux taux réduits de TICPE pour certains utilisateurs de carburants, et notamment les dispositifs créés par la loi de finances rectificative pour 2015 (article 14), sont en contradiction avec l’objectif de « développer la part des modes alternatifs à la route dans les déplacements des personnes et le transport de marchandises » du programme 203 - Infrastructures et services de transport auxquelles elles sont pourtant rattachées.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 En réponse à la recommandation formulée par la Cour au titre de 2015, l’administration estime que le rattachement des dépenses fiscales aux objectifs des programmes n’est pas toujours possible. La Cour reste néanmoins favorable à cette démarche, qui doit contribuer à assurer une bonne articulation entre les crédits budgétaires et les dépenses fiscales concourant à une même politique publique.
 
@@ -760,7 +725,6 @@ Recommandation n°1 : procéder à l’évaluation exhaustive des dépenses fisc
 Cette recommandation n’a pas été mise en œuvre. La direction de la législation fiscale (DLF) explique que l’objectif d’évaluation de toutes les dépenses fiscales en cinq ans, qui figurait dans la loi de programmation des finances publiques 2012 - 2017, a été remplacé dans la nouvelle loi de programmation par l’inclusion des dépenses fiscales dans le champ des revues de dépenses. Comme la Cour l’a fait observer, l’objectif de la nouvelle loi de programmation est nettement moins ambitieux. De surcroît, une seule dépense fiscale a fait l’objet d’une revue de dépenses spécifique en 2016. La Cour estime que les évaluations de dépenses fiscales sont très insuffisantes. Elle reconduit sa recommandation en la reformulant afin de prévoir une évaluation exhaustive des dépenses fiscales sur la période de la prochaine LPFP.
 
 <!-- p. 37 -->
-<!-- entete-page: LES DÉPENSES FISCALES 37 -->
 
 Recommandation n°2 : sauf exception dûment justifiée, compléter les documents budgétaires (PAP et RAP) en classant les dépenses fiscales en fonction des objectifs du programme auquel elles se rattachent.
 
@@ -775,7 +739,6 @@ Recommandation n°3 : à l’image de la charte de budgétisation qui s’appliq
 La DLF indique partager la recommandation de la Cour sur la nécessité de documenter davantage le champ des dépenses fiscales soumis au plafond de la LPFP et son évolution. Cette recommandation n’a cependant pas été mise en œuvre, elle est donc reconduite. La DLF s’est engagée lors de l’instruction à entamer une réflexion en ce sens dans le cadre des travaux d’actualisation du périmètre des dépenses fiscales du PLF pour 2018.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ### 3.2 Récapitulatif des recommandations formulées au titre de la gestion 2016
 
@@ -788,7 +751,6 @@ Recommandation n°2 : compléter les documents budgétaires (PAP et RAP) en pré
 Recommandation n°3 : à l’image de la charte de budgétisation qui s’applique aux dépenses budgétaires sous norme, formaliser des règles précises de définition et de modification du périmètre des dépenses fiscales et des crédits d’impôts soumis aux plafonds de la LPFP (recommandation reconduite).
 
 <!-- p. 39 -->
-<!-- entete-page: LES DÉPENSES FISCALES 39 -->
 
 ##### Annexe n° 1 : Principales évolutions du coût des dépenses fiscales du PLF pour 2016 au PLF pour 2017 (en M€)
 
@@ -825,7 +787,6 @@ Recommandation n°3 : à l’image de la charte de budgétisation qui s’appliq
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 <!-- tableau id=p040-t176 pages=40 -->
 | n° 800401 | TICPE | Exonération outre-mer carburants | 175 (184*) |
@@ -841,7 +802,6 @@ Recommandation n°3 : à l’image de la charte de budgétisation qui s’appliq
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: LES DÉPENSES FISCALES 41 -->
 
 ##### Annexe n° 2 : La fiabilité limitée des chiffrages
 
@@ -864,7 +824,6 @@ Les dépenses fiscales dont la méthode de chiffrage est considérée comme bonn
 [^49]: 49 À savoir celles dont le coût estimé est supérieur à 500 M€.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 <!-- tableau id=p042-t194 pages=42 -->
 - **Titre** : Tableau n° 9 : Nombre de dépenses fiscales par niveau de fiabilité

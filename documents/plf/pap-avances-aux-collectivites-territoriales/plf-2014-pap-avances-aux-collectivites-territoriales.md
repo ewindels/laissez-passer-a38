@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2014
 
@@ -80,7 +79,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Avances aux collectivités territoriales
 
@@ -99,7 +97,6 @@ Avances sur le montant des impositions revenant aux départements, communes, ét
 * * *
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Avances aux collectivités territoriales Mission PLF 2014 -->
 
 #### Textes pris dans le cadre de la LOLF :
 
@@ -116,7 +113,6 @@ Ce compte de concours financiers est composé de deux sections :
 - la seconde section retrace les avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes ; l’ordonnateur principal en est le ministre chargé du budget.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2014 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission Avances aux collectivités territoriales 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -139,7 +135,6 @@ Ce compte de concours financiers est composé de deux sections :
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Avances aux collectivités territoriales Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2014 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR SECTION ET LIGNE
 
@@ -157,7 +152,6 @@ Ce compte de concours financiers est composé de deux sections :
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2014 RÉCAPITULATION DES CRÉDITS Mission Avances aux collectivités territoriales 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -181,7 +175,6 @@ Ce compte de concours financiers est composé de deux sections :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Avances aux collectivités territoriales Mission RÉCAPITULATION DES CRÉDITS PLF 2014 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
@@ -197,7 +190,6 @@ Ce compte de concours financiers est composé de deux sections :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 832 -->
 
 # Avances aux collectivités et établissements publics, et à la Nouvelle- Calédonie
 
@@ -214,7 +206,6 @@ Ce compte de concours financiers est composé de deux sections :
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -237,7 +228,6 @@ Ce programme permet à l'État d'aider diverses collectivités qui, soit connais
 République en Polynésie française et en Nouvelle-Calédonie.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2014 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 832 15 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -278,7 +268,6 @@ République en Polynésie française et en Nouvelle-Calédonie.
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -317,7 +306,6 @@ République en Polynésie française et en Nouvelle-Calédonie.
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2014 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 832 17 -->
 
 <!-- tableau id=p017-t237 pages=17 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -330,7 +318,6 @@ République en Polynésie française et en Nouvelle-Calédonie.
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -347,7 +334,6 @@ République en Polynésie française et en Nouvelle-Calédonie.
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2014 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie JUSTIFICATION AU PREMIER EURO Programme n° 832 19 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -432,7 +418,6 @@ Totaux 6 000 000
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -474,7 +459,6 @@ Les deux procédures d’octroi de ces avances expliquent les modalités de calc
 Les crédits sont mis à disposition des préfets de départements de la métropole et d'outre-mer, de la collectivité territoriale de Saint-Pierre-et-Miquelon, ainsi que des hauts-commissaires de la République en Polynésie française et en Nouvelle-Calédonie.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2014 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie JUSTIFICATION AU PREMIER EURO Programme n° 832 21 -->
 
 Ces crédits permettent aux délégataires d'accorder des avances aux communes et à leurs établissements publics dans la double limite :
 
@@ -509,7 +493,6 @@ En application de l’article L. 2337-2 du CGCT, le ministre de l’économie et
 Aucun crédit n’est ouvert en 2014 au titre de cette action.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### ACTION n° 03 Avances de l’article 34 de la loi n° 53-1336 du 31 décembre 1953 (avances spéciales sur recettes budgétaires)
 
@@ -540,7 +523,6 @@ Le nouveau dispositif mis en place pour dix ans a introduit un coefficient de d�
 Depuis 1990, la Nouvelle-Calédonie était redevable à l’État de 289,42 M€ d’avances cumulées. Or, en vertu de la loi n°2008-561 du 17 juin 2008 portant réforme de la prescription en matière civile, la créance de l’État sur la Nouvelle-Calédonie se prescrivait le 18 juin 2013. Compte tenu de l'engagement constant de l'État aux côtés de la Nouvelle-Calédonie, le Premier ministre a décidé de ne pas rouvrir le délai de prescription en demandant l’émission d’un titre de perception et sa notification à la Nouvelle-Calédonie.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2014 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie JUSTIFICATION AU PREMIER EURO Programme n° 832 23 -->
 
 <!-- tableau id=p023-t149 pages=23 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -555,7 +537,6 @@ Depuis 1990, la Nouvelle-Calédonie était redevable à l’État de 289,42 M€
 Aucun crédit n’est ouvert en 2014 au titre de cette action.
 
 <!-- p. 25 -->
-<!-- entete-page: PROGRAMME 833 -->
 
 # Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes
 
@@ -573,7 +554,6 @@ Aucun crédit n’est ouvert en 2014 au titre de cette action.
 <!-- /sommaire -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -594,7 +574,6 @@ Ce programme a pour finalité de garantir aux collectivités territoriales et à
 ### INDICATEUR 2.1 Taux de versement des avances aux collectivités sur la TICPE (ex Taxe Intérieure des Produits Pétroliers)
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2014 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 833 organismes 27 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -629,7 +608,6 @@ Source des données : DGFiP / Enquête déclarative. OBJECTIF n° 2 : Mettre les
 Dans le cadre d’une démarche de qualité vis-à-vis des départements, au regard des avances sur TICPE relatives à la compensation du transfert du RMI puis du RSA, l’objectif consiste à mettre à disposition les fonds de manière régulière. Par analogie avec la procédure des avances sur imposition, la mise à disposition des fonds est faite le 20 de chaque mois, sauf dans le cas où le 20 est un jour non ouvré, le versement étant alors effectué le premier jour ouvré suivant. L’article 46 de la loi de finances pour 2006 précise que cette part est versée mensuellement, à raison d’un douzième du droit à compensation du département. La régularisation annuelle fait l’objet d’un versement complémentaire, dès que le montant en est connu. Au titre d’un mois donné, les versements d’avances sont effectués généralement en une seule fois par le comptable. Il n’est donc pas nécessaire de suivre les dates de versement par département.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ### INDICATEUR 2.1 : Taux de versement des avances aux collectivités sur la TICPE (ex Taxe Intérieure des Produits Pétroliers)
 
@@ -656,7 +634,6 @@ Les chiffres indiqués ci-dessus appellent les remarques suivantes :
 Source des données : DGFiP / Enquête déclarative.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2014 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 833 organismes 29 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -687,7 +664,6 @@ Source des données : DGFiP / Enquête déclarative.
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -712,7 +688,6 @@ Source des données : DGFiP / Enquête déclarative.
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2014 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 833 organismes 31 -->
 
 <!-- tableau id=p031-t237 pages=31 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -725,7 +700,6 @@ Source des données : DGFiP / Enquête déclarative.
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -742,7 +716,6 @@ Source des données : DGFiP / Enquête déclarative.
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2014 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers JUSTIFICATION AU PREMIER EURO Programme n° 833 organismes 33 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -805,7 +778,6 @@ Totaux 97 701 339 743
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -852,7 +824,6 @@ Les crédits inscrits pour 2013 sur cette action constituent le support budgéta
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2014 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers JUSTIFICATION AU PREMIER EURO Programme n° 833 organismes 35 -->
 
 Cette action finance la compensation au profit des départements du transfert de la gestion et du paiement du revenu minimum d’insertion (RMI) prévue par l’article 59 de la loi de finances pour 2004, et à compter du 1er juin 2009, du revenu de solidarité active (RSA). Elle finance en outre la compensation au profit du Département de Mayotte des charges nouvelles résultant pour cette collectivité du processus de départementalisation la concernant. 1. Le droit à compensation pérenne des départements au titre du RSA, hors le Département de Mayotte, s’établit en 2014 à 5 861 M€ , dont 4 942 M€ au titre du RSA socle (ancien RMI) ; cette année est fixé de manière pérenne le droit à compensation des départements d’outre-mer au titre au titre du RSA socle majoré (ancien API)ce qui porte la compensation de tous les départements à hauteurs de 919 M€ Outre la fixation du droit à compensation pérenne des départements d’outre-mer, sont effectués à partir de cette action des versements non pérennes correspondant aux ajustements des compensations au titre du RSA socle majoré au titre des années 2009 à 2013, à hauteur de 32 M€, selon les dispositions prévues dans le projet de loi de finances pour 2014. 2. Par ailleurs, une compensation est versée au Département de Mayotte en compensation des charges nouvelles résultant pour cette collectivité du processus de départementalisation la concernant (RSA, financement des formations sociales initiales, des aides aux étudiants inscrits dans ces formations, des aides aux personnes âgées et handicapées ainsi qu’à la gestion et financement du fonds de solidarité pour le logement). La compensation des charges au titre du financement des formations sociales initiales et des aides aux étudiants inscrits dans ces formations, d’une part, et de la gestion et du financement du fonds de solidarité pour le logement, d’autre part, est précisément déterminée, à hauteur, respectivement, de 0,2 et 0,1 M€. En revanche, la compensation des charges résultant de la mise en place du RSA à Mayotte demeure, à ce stade, évaluative : entre 11 et 30 M€. C’est la raison pour laquelle le législateur autorise le Gouvernement à fixer les fractions de tarif de la TICPE attribuées à Mayotte à l’intérieur d’une « fourchette » représentant une attribution de recettes de TICPE allant de 12 à 30 M€ pour 2014, le Gouvernement se chargeant, au cours de l’exécution de la loi de finances, d’adapter les fractions attribuées au Département au montant des charges réelles lui incombant. Aussi, compte tenu de ces incertitudes, le montant de TICPE attribué à Mayotte qui est ici retenu s’élève à 20M€. Au total le montant de TICPE transféré aux départements à partir de l’action n° 02 du programme 833 s’élève à 5 912 M€. ACTION n° 03 Avances aux départements sur les frais de gestion de la taxe foncière sur les propriétés bâties
 
@@ -878,7 +849,6 @@ Cette action finance la compensation au profit des départements du transfert de
 Dans le cadre du pacte de confiance et de responsabilité conclu le 16 juillet 2013 entre l’État et les collectivités territoriales, les départements bénéficient à compter de 2014 de la totalité de la ressource fiscale nette perçue par l’État au titre des frais de gestion de la taxe foncière sur les propriétés bâties. Ce montant est, en 2013, égal à 827 175 388 €. Ce transfert contribue à assurer aux départements les ressources pérennes et suffisantes nécessaires au financement par les départements des allocations individuelles de solidarité, notamment le RSA qui a fait l’objet d’une revalorisation exceptionnelle dans le cadre du plan de lutte contre la pauvreté et pour l’inclusion sociale.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 Ces nouvelles ressources sont réparties entre départements en fonction de critères de péréquation qui sont fonction d’un indicateur de ressources fiscales et financières, du revenu moyen par habitant, du taux de taxe foncière sur les propriétés bâties, ainsi que de la charge liée à la gestion du revenu de solidarité active, de l’allocation personnalisée d’autonomie et de la prestation de compensation du handicap.
 

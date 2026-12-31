@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2008
 
@@ -78,7 +77,6 @@ Le rapport annuel de performances qui regroupe - Le bilan stratégique du progra
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2008 RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS Mission Direction de l’action du Gouvernement 7 -->
 
 ### RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS DE LA MISSION
 
@@ -110,7 +108,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Direction de l’action du Gouvernement Mission RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS PLR 2008 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -156,7 +153,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2008 RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS Mission Direction de l’action du Gouvernement 9 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -203,7 +199,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 # PROGRAMME 129
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2008 Coordination du travail gouvernemental Programme n° 129 11 -->
 
 ### PROGRAMME 129
 
@@ -222,7 +217,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Coordination du travail gouvernemental Programme n° 129 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -235,7 +229,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 Consacré au soutien du Premier ministre dans l’exercice de sa fonction de direction de l’action du Gouvernement, le programme « coordination du travail gouvernemental » constitue un ensemble budgétaire diversifié, placé sous la responsabilité du secrétaire général du Gouvernement, auquel le législateur a de plus rattaché de nombreuses autorités administratives indépendantes. Compte tenu de la spécificité et de la diversité des entités qui le composent, il n’était pas aisé de définir une stratégie de performance globale. Pour autant, des priorités ont bien été fixées au travers d’un choix d’objectifs forcément limité, au regard de l’étendue des activités liées à la coordination du travail gouvernemental, mais emblématique de la double volonté de renforcer les missions principales des services du Premier ministre et de rendre leur organisation plus cohérente. Parallèlement, les autorités administratives indépendantes se sont résolument engagées dans la démarche de performance. L’année 2008 a ainsi été marquée par une véritable appropriation de la culture de performance. S’agissant des résultats du programme dans chacun de ses objectifs, leur analyse se décline en adoptant tour à tour les points de vue du citoyen, du contribuable et de l’usager. Du point de vue du citoyen, l’objectif assigné au secrétariat général du Gouvernement correspond à une priorité affirmée avec force par le Gouvernement. Supérieur à 75%, le taux d’exécution des lois atteste bien l’accélération constatée dans l’application des lois et l’efficacité des dispositions prises, tant au niveau politique qu’administratif, depuis le début de la XIIIème législature. Simultanément l’information du citoyen sur les actions du Gouvernement s’est améliorée, comme le montre l’accroissement du nombre de visiteurs des sites Internet gouvernementaux relevé par le service d’information du Gouvernement. Du point de vue du contribuable, la direction des services administratifs et financiers du Premier ministre a poursuivi les efforts de maîtrise des coûts dans le domaine du soutien. En cohérence avec les travaux menés sur le plan interministériel, elle s’est résolument inscrite dans la perspective d’une mutualisation des moyens transversaux de gestion, adaptée aux spécificités du périmètre des services du Premier ministre. Également envisagée sous l’angle de l’efficience de gestion, la performance de la HALDE justifie quant à elle la progression des moyens en faveur de la lutte contre les discriminations et pour l’égalité. Enfin, du point de vue de l’usager, il convient de souligner, d’une part, les efforts réalisés dans le sens d’une amélioration de la sécurité des systèmes d’information de l’État, domaine sensible sur lequel s’est engagé le secrétariat général de la défense nationale, et d’autre part, le renforcement effectif des fonctions de stratégie et de prospective plaçant le centre d’analyse stratégique à la tête d’un réseau d’excellence. En ce qui concerne l’accessibilité de tous au droit, le Médiateur de la République a atteint en 2008 la cible fixée pour 2010, réduisant ainsi le délai moyen d’instruction des dossiers à 150 jours. S’agissant du développement de la télévision numérique terrestre, si la réalisation de l’objectif se montre légèrement inférieure à la prévision pour 2008, avec 87% du territoire métropolitain désormais couverts par la TNT, il n’en demeure pas moins que le conseil supérieur de l’audiovisuel continue de déployer beaucoup d’énergie afin d’atteindre, en 2011, le taux de 95% assigné par la loi relative à la modernisation de la diffusion audiovisuelle et à la télévision du futur. Plus globalement, il convient de témoigner des efforts consentis par chacun des acteurs du programme pour mieux caractériser sa performance et l’inscrire dans un mouvement d’ensemble. Conduits tout au long de l’année 2008, ces travaux ont trouvé un premier aboutissement lors de l’élaboration du projet de loi de finances pour 2009 et sont poursuivis aujourd’hui, avec le souci constant d’améliorer le pilotage par la performance. L’articulation des volets stratégique et opérationnel demeure un point d’attention. C’est également vrai pour le programme 308 « protection des droits et libertés », créé par la loi de finances initiale pour 2009 en rassemblant les autorités administratives indépendantes jusqu’alors regroupées au sein du programme 129, auxquelles s’est jointe la Commission nationale de l’informatique et des libertés, et qui bénéficieront toujours d’un appui dans leur démarche de performance. Ainsi, dans le prolongement des progrès réalisés en 2008 et poursuivis en 2009, le projet annuel de performances pour 2010 consolidera le dispositif de mesure de la performance, tout en continuant de viser une plus grande transversalité des objectifs et une meilleure convergence des indicateurs. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2008 RAPPORT ANNUEL DE PERFORMANCES Programme n° 129 Coordination du travail gouvernemental 13 -->
 
 ### OBJECTIF 1 Publier, dans les meilleurs délais, les décrets d’application des lois
 
@@ -278,7 +271,6 @@ Consacré au soutien du Premier ministre dans l’exercice de sa fonction de dir
 ### INDICATEUR 8.1 Nombre de réclamations traitées par an et par un ETP d’agent traitant
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Coordination du travail gouvernemental Programme n° 129 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -323,7 +315,6 @@ Consacré au soutien du Premier ministre dans l’exercice de sa fonction de dir
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 129 Coordination du travail gouvernemental 15 -->
 
 <!-- tableau id=p015-t254 pages=15 lignes="Prévision LFI 2008|Consommation 2008" -->
 - **Titre** : 2008 / CRÉDITS DE PAIEMENT
@@ -363,7 +354,6 @@ Consacré au soutien du Premier ministre dans l’exercice de sa fonction de dir
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Coordination du travail gouvernemental Programme n° 129 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -403,7 +393,6 @@ Consacré au soutien du Premier ministre dans l’exercice de sa fonction de dir
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 129 Coordination du travail gouvernemental 17 -->
 
 <!-- tableau id=p017-t254 pages=17 lignes="Prévision LFI 2007|Consommation 2007" -->
 - **Titre** : 2007 / CRÉDITS DE PAIEMENT
@@ -441,7 +430,6 @@ Consacré au soutien du Premier ministre dans l’exercice de sa fonction de dir
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Coordination du travail gouvernemental Programme n° 129 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -469,7 +457,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 129 Coordination du travail gouvernemental 19 -->
 
 <!-- tableau id=p019-t236 pages=19 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -511,7 +498,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Coordination du travail gouvernemental Programme n° 129 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -564,7 +550,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 129 Coordination du travail gouvernemental 21 -->
 
 <!-- tableau id=p021-t242 pages=21 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
@@ -594,7 +579,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Coordination du travail gouvernemental Programme n° 129 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -618,7 +602,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2008 ou 2007) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2008 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 129 Coordination du travail gouvernemental 23 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -672,7 +655,6 @@ Action n°13 (5,69%)
 Action n°14 (0,23%)
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Coordination du travail gouvernemental Programme n° 129 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2008 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -689,7 +671,6 @@ Présentation générale du programme : Le programme « coordination du travail 
 - d’autre part, sous la responsabilité du directeur des services administratifs et financiers du Premier ministre, un BOP « soutien » regroupe les dépenses de personnel, de fonctionnement et d’investissement des autres organismes.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2008 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 129 Coordination du travail gouvernemental 25 -->
 
 ### RÉCAPITULATION DES ACTIONS
 
@@ -720,7 +701,6 @@ ACTION n° 13 : Ordre de la Légion d’honneur
 ACTION n° 14 : Ordre de la Libération
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -755,7 +735,6 @@ Cet indicateur vise à mesurer le taux d’exécution des lois promulguées depu
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 129 Coordination du travail gouvernemental 27 -->
 
 Commentaires techniques
 
@@ -764,7 +743,6 @@ Cet indicateur vise à mesurer le taux d’exécution des lois promulguées au c
 Par rapport à la situation observable sous la précédente législature, les résultats obtenus à la date du 31 décembre 2008 attestent une accélération certaine de l’application des lois, qui a été relevée tant dans le rapport annuel du Sénat sur l’application des lois rendu public en novembre 2008 que par le président de la commission des lois de l’Assemblée nationale dans un rapport sur la qualité de la norme juridique et la simplification du droit remis en janvier 2009 au Premier ministre. A titre indicatif, et tout en sachant que ces données sont à manier avec précaution dans la mesure où la méthode de calcul du taux d’exécution des lois n’avait pas sous la présente législature la rigueur atteinte aujourd’hui, il est possible de mesurer cette accélération en indiquant qu’en novembre 2003, le taux d’exécution des lois de la XIIème législature n’avait été estimé par le Gouvernement qu’à 22%. Dans les décomptes assis sur les lois de l’ensemble de la XIIème législature, le taux d’exécution atteint en mai 2007 était demeuré en deçà de 65%. L’accélération constatée de l’application des lois n’étant pas imputable à un ralentissement du rythme des réformes législatives, on doit considérer que les dispositions prises tant au niveau politique qu’administratif depuis le début de la XIIIème législature pour poursuivre l’objectif d’une rapide et complète application des lois ont bien produit effet. Deux des leviers d’action résultant de la circulaire du 29 février 2008 du Premier ministre paraissent devoir être plus particulièrement mentionnés de ce point de vue. D’une part, l’adoption d’un tableau de programmation des décrets d’application nécessaires à l’application de chaque loi nouvelle, qui est établi lors d’une réunion interministérielle se tenant peu après la promulgation de la loi, prévient tout risque de retard dans l’identification des opérations à conduire et la répartition des responsabilités entre ministères dans leur mise en œuvre. D’autre part, la communication de ce tableau de programmation au Parlement et sa mise en ligne sur Légifrance confèrent une valeur particulière aux engagements souscrits par les administrations concernées quant au respect des échéances de publication des mesures attendues. En outre, le respect des échéanciers fait l’objet d’un suivi régulier de la part du secrétariat général du Gouvernement, lui permettant de mettre en œuvre des mesures adaptées pour hâter la publication des décrets ou lever des obstacles de nature interministérielle. L’incidence positive de ces nouvelles disciplines est certaine en termes de sécurité juridique pour l’ensemble des destinataires de la norme et, plus largement, l’efficacité globale des réformes engagées par le Gouvernement et adoptées par le Parlement. Il demeure des marges de progression. Si la part des lenteurs administratives dans les retards d’application des lois a été réduite dans le dispositif nouveau, des délais trop longs demeurent observés au stade du recueil des contreseings sur certains projets de décret dont la teneur ne semble pas le justifier. La « mise sous tension » instituée dans le dispositif mis en place sous la présente législature doit aider à surmonter ce type de difficultés. Un objectif de moyen terme serait donc de faire progresser l’un et l’autre des deux indicateurs qui précèdent, alors même que la charge globale de l’application des lois de la présente législature ne cessera de croître à mesure que celle-ci s’écoulera. OBJECTIF n° 2 : Améliorer l’information du citoyen sur les actions du Gouvernement
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 ### INDICATEUR 2.1 : Taux de pénétration des sites gouvernementaux au sein de la population internaute française
 
@@ -783,7 +761,6 @@ Les données sont communiquées par le département production multimédia du se
 Au cours des deux dernières années, la population d’internautes visitant les sites gouvernementaux s’est développée plus rapidement que la population française d’internautes. Cette progression trouve principalement son origine dans deux faits marquants. Tout d’abord, en 2007, l’actualité liée aux élections nationales a favorisé la fidélisation de nombreux internautes à l’égard des sites référencés en « .gouv.fr ». Ensuite, en 2008, le développement de la population d’internautes visitant les sites gouvernementaux a pu se poursuivre grâce à l’accroissement du nombre de services en lignes (phénomène dit de « long trail »).
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 129 Coordination du travail gouvernemental 29 -->
 
 ### OBJECTIF n° 3 : Maîtriser le coût de la fonction de soutien assurée par la direction des services administratifs et financiers (DSAF)
 
@@ -802,7 +779,6 @@ Commentaires techniques
 Numérateur : nombre de marchés renouvelés à moindre coût. Dénominateur : ensemble des marchés soumis à concurrence, renouvelés. Source : bureau de la commande publique de la DSAF. Périmètre des marchés couverts en 2008 par l'indicateur sur le plan interministériel : les services de télécommunications et la fourniture de matériels informatiques et de bureautiques. Périmètre des marchés couverts en 2008 par l'indicateur en interne : la reprographie. Perspectives d’amélioration : L'indicateur pourrait se focaliser en 2009 sur un nombre de marchés plus important (15). Ils correspondent à des procédures de renouvellement de marchés significatifs existants ou à des dispositifs contractuels nouveaux destinés à couvrir des besoins récurrents. Certains de ces marchés feront l'objet d'une procédure de passation mutualisée en liaison notamment avec le service des achats de l'État. Ces projets de marchés sont les suivants : – la fourniture de services pour des cérémonies et réceptions officielles organisées par le service d'intendance du Premier ministre ; – la fourniture d'un service d'approvisionnement de produits alimentaires de toute nature et de produits non alimentaires afin de pourvoir aux besoins usuels de l'intendant du Premier ministre ; – la fourniture et la livraison de différents produits de la pêche et fruits de mer, de produits de l'élevage, viande et produits à base de viande, volailles et gibiers, de fruits et légumes pour l'intendance de l'Hôtel de Matignon et les intendances qui lui sont rattachées ; – la location de matériel de sonorisation et d'éclairage, de matériel vidéo et de mobilier, lors des prises de parole du Premier ministre, principalement en Île-de-France, occasionnellement sur l'ensemble du territoire métropolitain et exceptionnellement dans les départements d'Outre-mer ; – les prestations de services pour des opérations ponctuelles de transfert de mobilier, de matériel divers et d'archives entre tous les sites de l'administration centrale des services du Premier ministre et/ou d'autres administrations localisées en région Île-de-France et des prestations de garde-meubles ; – le nettoyage des locaux des services du Premier ministre ; – les fournitures de bureaux ; – la réalisation de travaux d'entretien sur les arbres dans les parcs et jardins des services du Premier ministre à Paris et à Versailles ; – les fournitures de prestations de transport par taxi pour le compte des services du Premier ministre ; – la rénovation et l’entretien tous corps d'état des bâtiments des services du Premier ministre ; – l’entretien et la veille technique des parcs et jardins ; – la location de gros copieurs au 57, rue de Varenne ; – le tri interministériel ; – la composition, l’impression, le façonnage, l’assemblage, la livraison de divers travaux pour le compte de la DSAF ainsi que la fourniture de papier nécessaire ; – l’hébergement de sites internet. Dans ces conditions, le calcul de l'indicateur pour le RAP 2009 portera sur un panel de marchés très étendu et susceptible de permettre des constats plus pertinents sur la politique d'achats mise en œuvre sur le périmètre de la DSAF.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 ### INDICATEUR 3.2 : Dépenses immobilières d’investissement et d’exploitation par m²
 
@@ -834,14 +810,12 @@ Commentaires techniques
 Numérateur : effectif gérant (ETPE). Dénominateur : effectif géré (personnes physiques). Source : sous-direction des ressources humaines de la DSAF (les données sont issues du système d'information Virtualia). Périmètre de mesure des effectifs gérants : les effectifs gérants sont les agents du budget opérationnel de programme « soutien » qui assurent une fonction de gestion des personnels pour tout ou partie de leur activité. Ils occupent des fonctions d'administration, de paye, d'organisation de la formation, d'action sociale et de pilotage. Sont exclues les tâches RH annexes de fonctions soit managériales, soit de secrétariat. Par ailleurs, pour des raisons de cohérence interministérielle, il est considéré que le personnel médical ne gère pas de personnel. Périmètre de mesure des effectifs gérés : les effectifs gérés correspondent aux agents totalement ou partiellement gérés par la DSAF (SGG, cabinet du Premier ministre, DGAFP, SIG, CIRA, DDF, DIACT, IRA, ENA, CAS, CAE, COE, CSA, SGDN, Médiateur de la République, CIVS) qu'ils soient contractuels ou titulaires, agents des corps des services du Premier ministre ou détachés dans les services du Premier ministre, les agents mis à disposition des services du Premier ministre ainsi que les collaborateurs à l'acte ou à la tâche rémunérés sur les crédits de personnels du budget opérationnel de programme « soutien ». Perspectives d’amélioration : Cet indicateur ainsi que ses modalités de calcul (qui ont fait l'objet de travaux interministériels) sont maintenus en 2009.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 129 Coordination du travail gouvernemental 31 -->
 
 ### ANALYSE DES RÉSULTATS
 
 L'objectif relatif à la maîtrise du coût de la fonction soutien est globalement satisfaisant. Les résultats positifs, au regard des cibles fixées en 2008, des trois indicateurs d'efficience permettent en effet d'apprécier la performance de la direction des services administratifs et financiers du Premier ministre dans certaines fonctions transversales. De façon détaillée, il est possible d'apporter les éléments d'éclairage suivants : Concernant le soutien en matière d'achats : S'agissant de la cible retenue pour 2008 et à l'issue de l'exercice, les trois marchés sélectionnés ont fait l'objet d'un renouvellement, en particulier pour les services de télécommunications et la fourniture de matériels informatiques et de bureautiques, dans des conditions économiques jugées plus favorables. Cependant, cette cible se limite à trois marchés représentatifs mais ne reflète que partiellement la performance économique globale réalisée (168 marchés notifiés en 2008). En 2009, la cible retenue portera sur un périmètre plus large et permettra ainsi d'obtenir un indicateur de performance plus significatif. Sur un plan méthodologique, il convient de noter que le périmètre de l'indicateur n'est pas constant. Il est tributaire d'un programme de renouvellement des marchés, ce qui ne permet pas une comparaison aisée de la performance d'une année à l'autre et en l'occurrence entre 2007 et 2008 dans le présent document. Enfin, la création du service des achats de l'État et la mise en œuvre de procédures mutualisées sur certains segments d'achats (fournitures de bureaux, nettoyage et entretien des locaux...) devraient permettre d'avoir un taux de renouvellement des marchés à moindre coût de nouveau satisfaisant en 2009. Concernant le soutien immobilier : Les cibles ont été définies dans le PAP 2008 à partir de données de benchmarking sur les dépenses en immobilier de bureau haut de gamme à Paris (source : note France Domaine / IPD du 12 octobre 2006). Ces données faisaient en effet ressortir un niveau de dépenses global moyen de plus de 160 € TTC par m² de surface utile brute, hors loyers et charges, et il a été fixé comme cible à terme un coût volontairement inférieur, dans un souci d'économie et de rationalisation. Ce ratio a été séparé pour le PAP 2008 en deux sous-indicateurs (investissement et fonctionnement) afin de prendre en compte un usage à la fois comptable et opérationnel en matière de gestion technique immobilière : l'investissement correspond à des opérations importantes et souvent longues, dont l'évolution d'une seule peut faire considérablement varier un indicateur annuel sur le périmètre restreint en surface ; en revanche, le fonctionnement correspond majoritairement à des dépenses récurrentes sur un rythme qui permet mieux l'analyse comparative d'une année à l'autre. Le ratio de dépenses en investissement est inférieur d'environ 30% à la cible définie initialement : des opérations importantes de rénovation ont en effet été décalées dans leur lancement ou dans leur avancement du fait de l'activité des hôtels ministériels. Par ailleurs, des paiements de soldes d'opérations réceptionnées ont été reportés début 2009 du fait de réserves non levées ou de retards d'entreprises dans la remise de leurs décomptes généraux. Le ratio de dépenses en fonctionnement a en conséquence augmenté de 5% environ par rapport à la cible initiale : les opérations d'investissement décalées ont en effet permis de lancer des menues réparations qui n'étaient pas envisagées initialement. La somme des deux ratios reste inférieure d'environ 10% à la référence de 160 € / m². Il est important de souligner que les deux sous-indicateurs immobiliers définis ici ne feront plus sens en 2009. En effet, les dépenses immobilières seront alors en partie supportées par le programme 309 « entretien des immeubles de l'État » dont la vocation est de prendre à sa charge les dépenses dites « du propriétaire », en investissement comme en fonctionnement. Il conviendrait donc que les nouveaux ratios soient définis en association avec France Domaine suivant une logique propriétaire / locataire, et que des valeurs de benchmarking correspondantes permettent d'établir de nouvelles cibles. En outre, des dépenses immobilières pourraient être effectuées en 2009 dans le cadre du plan de relance, mais ni les projets retenus, ni le programme d'affectation ne sont connus à ce jour. Concernant le soutien en matière de ressources humaines : Le ratio de 2% (66,3 ETPE gérants et 3 316 agents gérés) est parmi les plus bas affichés par les ministères. Du fait de leur petite taille, les services du Premier ministre devraient se trouver dans des fourchettes plus élevées, de l'ordre de 2,5% à 3% (effet de structure ou de masse critique). Par comparaison avec l'exercice 2007, il apparaît que les effectifs gérés en 2008 sont moins nombreux (-209 agents, soit une baisse d'environ 6%) tout comme les effectifs gérants (-1,5 ETPE, soit une baisse de 2%). De fait, la tension constatée en 2008 est moindre que celle portant sur l'année 2007. En 2009, il est en revanche prévu une augmentation des effectifs gérés notamment en raison de la prise en compte de nouvelles structures (Union pour la Méditerranée, cabinet du ministre auprès du Premier ministre, chargé de la mise en œuvre du plan de la relance, conseil de la création artistique) et l'extension des attributions du Haut commissaire aux solidarités actives. Par ailleurs, la direction des services administratifs et financiers soutiendra, durant toute l'année, la direction du développement des médias, et prendra en compte, uniquement durant le premier semestre, la direction générale de l'administration et de la fonction publique. OBJECTIF n° 4 : Favoriser l’accessibilité au droit
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 ### INDICATEUR 4.1 : Délai moyen d’instruction des dossiers
 
@@ -860,7 +834,6 @@ Le nombre de jours est calculé par la différence entre la date du premier acte
 Les résultats de l’indicateur proposé marquent une amélioration du délai moyen de traitement des dossiers par rapport au résultat de 2007 et au regard de la prévision pour 2008. Cela tient au fait que le Médiateur de la République a perfectionné et optimisé la gestion du suivi des dossiers qui parviennent à l’Institution, dans les services centraux et sur le terrain. Il en résulte une plus grande fluidité et des délais de traitement plus courts. Par ailleurs, la mise en œuvre d’outils dédiés à l’amélioration du dialogue interne (intranet) et externe (Médiateur virtuel et mutualisation avec les services de la Documentation française, qui assure la direction des plateformes des CIRA et des « pôles » d’information administrative avec le numéro d’appel 39.39 et le site Internet service-public.fr) a permis d’améliorer la qualité de l’information et de la réorientation à destination des requérants. Elle a également amélioré la productivité de la phase d’instruction. Cela démontre que les leviers d’action identifiés étaient pertinents.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 129 Coordination du travail gouvernemental 33 -->
 
 Au regard de ce constat deux remarques s’imposent :
 
@@ -894,7 +867,6 @@ Perspectives d’amélioration : A partir de 2009, la mesure s’étendra aux si
 Deux ans après sa création, l’activité du Centre d’analyse stratégique s’adapte en permanence pour répondre aux saisines du Premier ministre et plus largement, aux besoins d’étude et d’expertise liés à la décision publique. C’est ainsi qu’à l’automne 2007, il a engagé à la demande du Secrétaire d’État auprès du Premier ministre chargé de la prospective, de l’évaluation des politiques publiques et du développement de l’économie numérique, des travaux de prospective de grande envergure : « France 2025 ». Évaluer le passé, déchiffrer les tendances et les facteurs d’évolutions et anticiper les menaces, les opportunités ou les ruptures possibles pour éclairer l’avenir sont en effet des éléments fondateurs du politique : ils légitiment la représentation d’un gouvernement qui peut agir en lien avec d’autres acteurs, et qui dispose de marges de manœuvre pour influencer la vie collective. Le Centre d’analyse stratégique a été en charge du pilotage du projet tout au long de l’année 2008 et ses travaux se sont structurés essentiellement autour de cet exercice de prospective de grande envergure. Néanmoins, le Centre a répondu, dans les délais, à de nombreuses autres saisines ministérielles. Les travaux ont porté principalement sur les cinq thèmes suivants :
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 -la compétitivité ; - le développement durable ; - l’amélioration du taux d’emploi en Europe ; - les politiques sociales innovantes ; - l’efficacité de l’action publique. L’enquête de satisfaction réalisée auprès des lecteurs de la Note de veille, publication hebdomadaire, montre quant à elle un taux de satisfaction très élevé de 98,62%, soit 60,61% de satisfaits et 37,01% de très satisfaits. Les résultats ont été obtenus auprès d’un quart des lecteurs fidèles qui représente une population d’environ 1 600 personnes. Les sujets traités par la Note de veille sont, de fait, extrêmement divers, et tout est mis en œuvre pour en assurer une large publicité. OBJECTIF n° 6 : Améliorer la sécurité des systèmes d’information de l’Etat
 
@@ -915,7 +887,6 @@ Cet indicateur se présente sous la forme d’une note de 0 à 5, où 5 est l’
 La valeur obtenue en 2008 pour cet indicateur (2,83 / 5) est en retrait par rapport aux prévisions (2,95 / 5), mettant en évidence un tassement de la progression constatée les années passées en matière de sécurité sur les systèmes d’information des départements ministériels.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 129 Coordination du travail gouvernemental 35 -->
 
 L’indicateur avait en effet connu depuis sa création une bonne progression, notamment grâce à la mise en œuvre du plan de renforcement de la sécurité des systèmes d’information (PRSSI) 2004 – 2007 qui avait été décidé par le Premier ministre en mars 2004. Les progrès avaient permis de corriger certaines lacunes importantes dans les ministères en matière d’organisation, de compétence des ressources humaines et d’équipement. La progression constatée en 2008 montre que ce premier effort a atteint ses limites, et qu’il est nécessaire de relancer une démarche significative de renforcement de la politique et des moyens de l'Etat en matière de sécurité des systèmes d’information. Ce constat confirme la pertinence des deux rapports parlementaires publiés récemment, celui du député Pierre Lasbordes début 2006, et celui du sénateur Roger Romani le 8 juillet 2008. Ce renforcement est inscrit dans le Livre blanc sur la défense et la sécurité nationale approuvé par le Président de la République. Parmi les nombreuses mesures qu’il annonce pour améliorer la sécurité des systèmes d’information de l’Etat, figure la création d’une agence nationale de la sécurité des systèmes d’information, qui reprendra, tout en les renforçant sensiblement, les effectifs et les moyens de l’actuelle DCSSI. Cette agence, dont la création est prévue courant 2009, mettra en œuvre une capacité centralisée de détection et de défense face aux attaques informatiques, sera dotée des moyens de faire développer et d’acquérir les produits de sécurité essentiels à la protection des réseaux les plus sensibles de l’État, encouragera le développement d’une offre de produits et de services de confiance labellisés à laquelle pourront recourir les administrations, et mettra à la disposition des ministères un réservoir de compétences pour les assister dans la sécurisation de leurs projets de systèmes d’information. Enfin, les ministères eux-mêmes sont invités à améliorer leur expertise en renforçant leurs moyens humains spécialisés. Cet effort important devrait permettre, à terme, de faire face à une menace croissante sur les réseaux, en améliorant très sensiblement la maturité en sécurité des systèmes d’information de l’Etat. A moyen terme, la progression de l’indicateur devrait rester sur une pente voisine de celle constatée ces deux dernières années. En conséquence, les objectifs pour les années prochaines doivent être revus à la baisse : 3,0 / 5 pour 2009, au lieu des 3,2 prévus dans le projet annuel de performances annexé au projet de loi de finances pour 2009, et 3,2 / 5 pour 2010. OBJECTIF n° 7 : Accélérer le déploiement de la TNT
 
@@ -935,12 +906,10 @@ Commentaires techniques
 Le premier sous-indicateur porte sur le pourcentage de la population métropolitaine situé dans des zones desservies par la TNT. Il est obtenu en divisant le nombre d’habitants susceptibles de recevoir la TNT en mode hertzien par le nombre d’habitants recensés par l’INSEE (recensement 1999). Le nombre d’habitants susceptibles de recevoir la TNT en mode hertzien est déterminé par le biais de prédictions de couverture radioélectrique, à l’aide de l’outil de planification Chirplus de la société LS Telcom. Le nombre d’habitants en France métropolitaine est donné par les statistiques de l’INSEE 1999. Le second sous-indicateur n’est plus renseigné depuis le RAP 2007. Il n’apparaît plus dans le PAP 2009 du programme 308 « Protection des droits et libertés » au sein duquel les crédits du CSA sont désormais inscrits. Perspectives d’amélioration : Afin de rendre compte plus précisément de l’atteinte de l’objectif du CSA à l’égard du déploiement de la TNT, les améliorations suivantes sont envisagées pour le PAP 2010. L’indicateur 7.1 pourrait être complété avec un deuxième sous-indicateur, relatif au nombre de sites allumés. Ce sous-indicateur expliquerait la plus faible progression, en 2010 et en 2011, du pourcentage de population ayant accès à la TNT, celle-ci étant simultanément compensée par une forte croissance du nombre de sites allumés. En effet, si le réseau principal est désormais quasiment déployé, 112 sites suffisant à couvrir 85% de la population métropolitaine, plus de 1 500 émetteurs s’avèrent en revanche nécessaires pour gagner les 10% restants pour respecter l’objectif. De plus, il semble important de mentionner que l’atteinte de cet objectif est désormais intimement liée au projet plus global que constitue pour le Conseil, l’arrêt de la télévision analogique. Des éléments d’information pourront ainsi être donnés pour mieux caractériser l’atteinte de l’échéance fixée par la loi, conformément au schéma national d’arrêt de la diffusion analogique, approuvé par le Premier ministre et publié au Journal officiel du 23 décembre 2008. ANALYSE DES RÉSULTATS
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 L’année 2008 a été marquée par un changement de rythme de production. En effet, cette année était consacrée au déploiement de la plus grande partie de la « phase 7 » de la TNT, phase de transition dédiée aux derniers émetteurs du réseau dit principal, donc très couvrant chacun, ainsi qu’à de nombreux émetteurs du réseau secondaire. Cette phase présentait ainsi une volumétrie sans précédent, avec neuf fois plus de sites à équiper par rapport à la moyenne trimestrielle constatée entre 2005 et 2007. Des délais ont toutefois rapidement été sollicités par les chaînes finançant l’extension de la couverture, essentiellement pour des raisons de respect de la concurrence sur le « marché 18 » des services de radiodiffusion, d’ampleur des changements de fréquences du réseau analogique nécessaires pour permettre l’arrivée des fréquences de la TNT et de concomitance des élections municipales, interdisant toute perturbation de la diffusion de France 3 pendant la période de campagne officielle. De fait, un délai de 9 mois doit être respecté entre la publication des plans de fréquences du CSA et l’allumage des sites correspondants. Ce délai est imposé par la régulation du marché de la radiodiffusion (dit « marché 18 »), où différents acteurs comme TDF, Towercast ou Emettel sont en concurrence pour l’obtention des contrats de diffusion. Dès lors, il a fallu organiser un rééchelonnement d’urgence de la livraison des sites, induisant un décalage d’environ quatre mois par rapport aux délais initialement annoncés en juillet 2007. Enfin, le CSA a dû modifier la méthode d’évaluation de la couverture TNT nationale, notamment pour tenir compte des résultats obtenus théoriquement par les opérateurs techniques chargés de la diffusion comme TDF ou Towercast. Ce changement de méthode d’évaluation a conduit, à nombre de sites constants, à réduire l’estimation de couverture de 2% sur un bilan national. C’est essentiellement pour ces raisons que la réalisation de l’indicateur de performance du CSA est légèrement inférieure à la prévision de résultat. Il convient toutefois de noter que ces retards dans le déploiement du réseau secondaire sont, d’une part, maîtrisés par le CSA, et d’autre part, sans incidence sur le respect de l’échéance fixée pour 2011. De plus, au-delà du pourcentage global de la population métropolitaine ayant accès à la TNT, il est utile de souligner que la plupart des départements ont déjà atteint, ou vont prochainement atteindre, le seuil du taux de couverture départementale de 75%. En 2009, dernière année avant la mise en œuvre d’un mécanisme d’extinction/extension, le déploiement de la TNT devra impérativement être lié au passage au tout numérique, à savoir l’Alsace et la Basse-Normandie.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 129 Coordination du travail gouvernemental 37 -->
 
 ### OBJECTIF n° 8 : Assurer la prise en charge efficace des réclamations par la HALDE
 
@@ -962,7 +931,6 @@ Il convient de souligner que la notion "d'ETPT d'agents traitants" s'est substit
 La fiabilisation de la méthode de comptabilisation des dossiers par la mise en place d’un bureau d’ordre et l’informatisation lors du dernier trimestre 2008 a permis d’ajuster les données des indicateurs et de corriger les données publiées l’année précédente. Le passage d’une gestion principalement manuelle des données à une informatisation complète a permis de constater un double comptage de certains dossiers clos en 2007. Ces chiffres ont été redressés dans le tableau ci-dessus.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1007,7 +975,6 @@ La fiabilisation de la méthode de comptabilisation des dossiers par la mise en 
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 39 -->
 
 <!-- tableau id=p039-t143 pages=39 -->
 - **Titre** : DÉPENSES DE PERSONNEL
@@ -1050,7 +1017,6 @@ La fiabilisation de la méthode de comptabilisation des dossiers par la mise en 
 Les crédits de titre 2 ont été consommés à hauteur de 168, 216 M€ alors que le montant de la LFI s'élevait à 165, 785 M€. La situation d’exécution du programme 129 « Coordination du travail gouvernemental » fait donc apparaître une insuffisance sur les crédits de titre 2. Cette insuffisance des crédits de titre 2 s'est portée essentiellement sur les actions 01 et 06. Un décret d'avance en date du 28 novembre 2008 a permis d'ouvrir 4,1 M€ en titre 2 sur le programme 129. Sur ces 4,1 M€, 3,35 M€ ont été destinés aux actions relevant du BOP Soutien (actions 01 et 06) et 0,75 M€ pour l'action 02 au titre du remboursement d’arriérés de CAS Pensions.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p040-t113 pages=40 -->
 | Intitulé | Titre 2 | Cat 21 | Cat 22 | Cat 23 |
@@ -1082,7 +1048,6 @@ L'ensemble des actions a consommé 2 507 ETPT pour un plafond de 2 592 ETPT, ce 
 L'ancienneté moyenne est assez disparate entre les services. Par exemple, l'ancienneté moyenne au Centre d'analyse stratégique est de 25 ans pour la catégorie C, tandis qu'elle est de 7 ans pour les catégories A+ au Conseil supérieur de l'audiovisuel et de 8,75 ans et 7,5 ans pour les catégories A et B à la DSAF et dans l'ensemble des petits services soutenus par elle. Par ailleurs au sein des cabinets ministériels, le turn-over est assez élevé (notamment pour les agents contractuels), ce qui diminue l'ancienneté moyenne des agents.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 41 -->
 
 ### Pour les actions 01, 04, 06 et 10 (BOP Soutien)
 
@@ -1112,7 +1077,6 @@ L'exécution des dépenses de titre 2 fait apparaître une insuffisance des cré
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p042-t135 pages=42 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -1155,7 +1119,6 @@ L'exécution des dépenses de titre 2 fait apparaître une insuffisance des cré
 L’effectif comporte une forte majorité de titulaires (environ 70 %). S’écartent de ce schéma les actions 08 « défense et protection des libertés » et 11 « stratégie et prospective ». En effet, la forte proportion de contractuels tient au fait  que l’ensemble de ces services recherche des compétences extrêmement ciblées, liées à l’objet des missions qui leur sont confiées. Par ailleurs, les contractuels exercent des fonctions en majorité dans des métiers pour lesquels n’existe pas de filière organisée au sein de la fonction publique, notamment pour les métiers de la communication, de la publication et de l’informatique de haut niveau. La répartition par catégorie de titulaires fait ressortir un taux de catégories A+ et A très élevé (près de 29 % en moyenne). Cette proportion s’explique par les activités de conception dans le domaine réglementaire des services du Premier ministre. Seule l’action 10 « Soutien » comporte un fort taux de personnels de catégorie C (48 %) compte tenu de la logique de mutualisation des fonctions support.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 43 -->
 
 <!-- tableau id=p043-t136 pages=43 -->
 - **Titre** : Ventilation des emplois - Réalisation 2008
@@ -1205,7 +1168,6 @@ L’effectif comporte une forte majorité de titulaires (environ 70 %). S’éca
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ### Pour les actions 01, 04, 06 et 10 (BOP Soutien)
 
@@ -1236,7 +1198,6 @@ En LFI pour 2008, le périmètre des services généraux du Premier ministre (bu
 Les emplois de catégories A représentent environ 15 % de l’effectif total, ce sont des emplois dévolus à des missions de conception et de coordination du travail gouvernemental qui constituent l’essentiel des fonctions des services et directions du BOP soutien. La catégorie C représente 41 % des effectifs, les tâches de cette catégorie d’emplois sont principalement dédiées aux fonctions de soutien de l’ensemble des services et des cabinets ministériels (secrétariats, accueil, pool automobile et intendance). Environ un quart des agents sont des non titulaires. Ils exercent majoritairement leurs fonctions dans des métiers pour lesquels il n’existe pas de filière organisée dans la fonction publique (notamment, dans les métiers de la communication), ou, plus à la marge, du fait de la rareté des fonctionnaires formés à ces métiers (informaticiens notamment).
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 45 -->
 
 Intitulé des sous-actions concernées LFI 2008
 
@@ -1299,7 +1260,6 @@ Réalisation 2008
 La valeur du point fonction publique a augmenté de 0,5% au 1er mars 2008 et de 0,3% au 1er octobre 2008. Coût moyen par catégorie d’emplois : En 2008, les coûts moyens indiciaires et indemnitaires par catégorie d’emplois, pour l’ensemble du programme, sont les suivants :
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p046-t113 pages=46 -->
 | Coûts moyens | A+ | A | B | C | Contractuels |
@@ -1322,7 +1282,6 @@ En euros, y compris charges sociales, hors CAS Pensions et hors prestations soci
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 47 -->
 
 <!-- tableau id=p047-t135 pages=47 -->
 - **Titre** : PRINCIPALES MESURES CATÉGORIELLES
@@ -1358,14 +1317,12 @@ Les crédits ouverts hors titre 2 en loi de finances initiale se sont vu appliqu
 -le transfert des crédits de la Mission Interministérielle de Lutte contre la Drogue et la Toxicomanie (MILDT), précédemment inscrits sur le programme « Drogue et toxicomanie » de la mission « Santé » : 1 726 195 € en titre 2 et 3 038 518 € en hors titre 2 ;
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 -la création du Contrôleur général des lieux de privation de liberté, par la loi n°2007-1545 du 30 octobre 2007 : les crédits ouverts, soit 2 050 000 € en titre 2 et 450 000 € en hors titre 2, ont été inscrits sur le programme 129 « Coordination du travail gouvernemental » ;
 
 -l’ouverture de crédits au titre de la réserve parlementaire (2 000 000 €) destinée aux fondations et associations œuvrant en faveur des droits de l’Homme ou du développement de la citoyenneté, agissant dans le domaine des relations internationales (IFRI), de la recherche stratégique (IRIS) ou de la recherche économique et sociale (IRES) subventionnées par le Premier ministre, ainsi qu’à l’abondement des crédits du Médiateur de la République. Ces crédits ont été mis à disposition de leurs bénéficiaires sans application de la réserve de précaution. Enfin, compte tenu de la surconsommation des crédits de titre 2, la fongibilité asymétrique n’a pas été mise en œuvre sur le programme en 2008. Les insuffisances de crédits hors titre 2 constatées ont été résolues par une redistribution entre actions de ces crédits. Cette fongibilité des crédits hors titre 2 entre actions a été mise en œuvre ponctuellement en fin de gestion à partir des actions 02 « Coordination de la sécurité et de la défense », 11 « Stratégie et prospective » et 12 « Haute autorité de lutte contre la discrimination et pour l’égalité », au profit des actions 04 « Coordination sectorielle », 09 « Conseil supérieur de l’audiovisuel » et 10 « Soutien » à hauteur de 2 000 000 € en AE et 2 050 000 € en CP, pour faire face à des besoins non prévus lors de l’élaboration du PLF.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 49 -->
 
 <!-- tableau id=p049-t174 pages=49 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1394,7 +1351,6 @@ En 2008, les consommations de CP, en administration centrale, du programme 129 �
 - 13 726 076 € pour couvrir des engagements juridiques antérieurs à 2008, - 22 913 683 € pour couvrir des engagements juridiques 2008.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 Ces crédits de paiements couvrant des engagements juridiques 2008 se décomposent en :
 
@@ -1407,7 +1363,6 @@ Ces crédits de paiements couvrant des engagements juridiques 2008 se décompose
 - 1 778 692 € pour la MILDT ; - 49 683 € pour la CNCIS (Commission nationale de contrôle des interceptions de sécurité) ; - 527 524 € pour le CCNE (Comité consultatif national d’éthique) ; - 46 927 € pour la CCSDN (Commission consultative du secret de la défense nationale) ; - 272 580 € pour la CNDS (Commission nationale de déontologie de la sécurité).
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 51 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1441,7 +1396,6 @@ Les commentaires relatifs aux effectifs figurent dans les éléments transversau
 - 9,117 M€ de CP faisant apparaître une sous-consommation de CP résultant du débordement sur le calendrier de l’exercice suivant de plusieurs actions (2,792 M€ de bascule d’AE), étant observé qu’une partie des CP non consommés a été demandée en reports de crédits (0,248 M€) correspondant aux crédits européens versés sur fonds de concours dont les services faits ont été déportés sur l’exercice 2009.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 L’exécution des dépenses s’est répartie entre les trois grands postes de dépenses suivants :
 
@@ -1483,7 +1437,6 @@ Les crédits d’intervention de l’action 01 « Coordination du travail gouver
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 53 -->
 
 ### EFFECTIFS
 
@@ -1523,7 +1476,6 @@ En 2008, le montant de crédits consommés s’élève à 26 639 610 €. On not
 - 8 505 752 € en AE et 6 899 957 € en CP sont destinés au financement d’études dans le domaine de la sécurité des systèmes d’information et dans des domaines spécifiques de la défense et de la sécurité.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 - Les crédits d’action sociale s’élèvent à 103 163 € en AE et 102 520 € en CP. Ce montant est principalement destiné à la participation aux frais du restaurant inter-administratif auquel a accès le personnel du SGDN et au versement de 1 € par repas pour les agents ayant un indice inférieur à 465.
 
@@ -1555,7 +1507,6 @@ La dotation des fonds spéciaux s’élevait à 44 918 516 € en AE et CP en LF
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 55 -->
 
 ### DEPENSES D’EQUIPEMENT
 
@@ -1583,7 +1534,6 @@ Le budget d’investissement du SGDN est consacré à des projets de défense et
 Secrétariat général de la défense nationale (SGDN) 500 000 € en AE et 250 000 € en CP ont été affectés à la conclusion d’une convention entre le SGDN et l’Oséo-anvar dont l’objet est de favoriser le soutien au profit des PME/PMI développant des projets innovants dans le domaine de la sécurité des systèmes d’information. 30 000 € en AE et 30 000 € en CP ont été affectés à la conclusion d’une convention entre le SGDN et le Haut Comité Français pour la Défense Civile (HCFDC), ayant pour objet de  développer l’organisation et des techniques de notre pays en matière de défense non militaire. 10 000 € en AE et 10 000 € en CP ont été affectés à la conclusion d’une convention entre le SGDN et l’École de Guerre Économique (EGE), ayant pour objet de développer des supports pédagogiques en matière d’intelligence économique. ACTION n° 03 : Coordination de la politique européenne
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p056-t224 pages=56 -->
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
@@ -1610,7 +1560,6 @@ La dotation de l’action « Coordination de la politique européenne » est com
 -le loyer budgétaire (AE=CP 1 069 305 €) - les frais d’interprétation du Conseil de l’Union européenne (participation financière des Etats membres mise en place par la décision 56/2004 du 7 avril 2004), soit 1 086 948 € (AE=CP) - des dépenses informatiques (marchés de sous-traitance informatique et achats non stockés), soit AE 181 190 € / CP 148 037 € - les déplacements professionnels des agents dont une partie (55 238 €) est remboursée par une quote-part du fonds de concours
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 57 -->
 
 <!-- tableau id=p057-t150 pages=57 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -1648,7 +1597,6 @@ Les commentaires relatifs aux effectifs figurent dans les éléments transversau
 - Mission interministérielle de lutte contre la drogue et la toxicomanie (MILDT) L’amendement gouvernemental a également transféré, lors du vote de la loi de finances initiale 2008, 3 038 518 € de crédits hors titre 2 du programme 124 de la mission « Conduite et soutien des politiques sanitaires et sociales », sur l’action 04
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 « Coordination sectorielle ». Ce transfert concernait uniquement  les moyens de fonctionnement de la MILDT. En effet, les crédits d’intervention figuraient toujours en 2008 dans le programme « Drogue et toxicomanie » de la mission « Santé ». Les crédits de fonctionnement de la MILDT transférés en 2008 concernaient le fonctionnement courant, l’intégralité du loyer et charges du bâtiment accueillant également d’autres services, et le montant des deux emplois mis à disposition par deux établissements publics (CPAM de Paris et Caisse des Dépôts) et remboursés sur le titre 3. La part de loyer correspondant aux surfaces occupées par d’autres services que la MILDT dans l’immeuble du 7 rue saint Georges, soit 911 259 €, a été transférée en cours de gestion sur l’action 10 « Soutien ». Les crédits ouverts sur la sous-action « MILDT » de l’action 04 se sont donc élevés en AE et CP, après réserve de précaution, à 2 009 787 €. A ces crédits, se sont ajoutés par décret de transfert 4 M€ d’AE destinés à permettre à la MILDT de réaliser la campagne de communication sur le statut légal des produits prévue dans le plan gouvernemental de lutte contre la drogue ; les CP correspondant seront ouverts en 2009. Le taux de consommation des crédits de fonctionnement est de 97% en AE et de 89% en CP. Compte tenu de la part importante des dépenses obligatoires liées au loyer et charges locatives ainsi qu’au remboursement des deux emplois mis à disposition qui figurent sur le titre 3 de la sous action « MILDT » de l’action 04, l’exécution 2008 s’est faite dans un contexte contraint.
 
@@ -1674,7 +1622,6 @@ Les commentaires relatifs aux effectifs figurent dans les éléments transversau
 ### - Commission nationale consultative des droits de l’homme (CNCDH) et Commission d’accès aux documents administratifs (CADA)
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 59 -->
 
 Les crédits de titre 2 en LFI de la CNCDH sont de 281 000 €  et les dépenses s’élèvent à 353 915 €. 5,575 ETPT ont été consommés pour un plafond d’emploi 2008 de 5 ETPT. Les crédits de titre 2 en LFI de la CADA sont de 599 000 €  et les dépenses s’élèvent à 718 597 €. 11,4750 ETPT ont été consommés pour un plafond de 13 ETPT. Compte tenu de cette exécution, les crédits de ces deux commissions ont été ajustés au PLF 2009.
 
@@ -1702,7 +1649,6 @@ Les crédits de titre 2 en LFI de la CNCDH sont de 281 000 €  et les dépenses
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ### EFFECTIFS
 
@@ -1747,7 +1693,6 @@ Les dépenses de fonctionnement des services du Médiateur de la République se 
 La consommation de crédits de titre 5 correspond à l’achat de matériel informatique. Les dépenses prévues ont, pour l’essentiel, été reportées dans la perspective des travaux immobiliers prévus en 2009. ACTION n° 08 : Défense et protection des libertés
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 61 -->
 
 <!-- tableau id=p061-t186 pages=61 -->
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
@@ -1775,7 +1720,6 @@ La consommation de crédits de titre 5 correspond à l’achat de matériel info
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 - Commission nationale de contrôle des interceptions de sécurité (CNCIS) La CNCIS a consommé pour l’année 2008 58,7 % des AE mises à sa disposition (soit 45 262 € de consommation pour une dotation après réserve de précaution de 77 132 €) et 64 % de ses CP (soit 49 683 € de consommation pour une dotation après réserve de précaution de 77 132 €).
 
@@ -1803,7 +1747,6 @@ La consommation de crédits de titre 5 correspond à l’achat de matériel info
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 63 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1838,7 +1781,6 @@ Parmi ces dépenses, le Conseil supérieur de l'audiovisuel a consommé un total
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ### EFFECTIFS
 
@@ -1864,7 +1806,6 @@ La dotation de l’action 10 « Soutien » a évolué en cours de gestion 2008 p
 - les loyers La dotation des loyers prévue en LFI, d’un montant de 4 095 798 € en AE et CP, a été abondée en cours d’année de 800 000 € pour permettre la prise en charge par l’action 10 « Soutien » des loyers du Comité de réflexion sur le préambule de la Constitution, d’une partie du Cabinet du Secrétaire d’État chargé de la Prospective, de l’Évaluation des politiques publiques et du Développement de l’économie numérique, du remboursement au ministère de la santé du loyer du Haut commissaire aux solidarités actives contre la pauvreté, et de 911 259 € en AE et CP destinés au paiement du loyer de la MILDT. Le montant total de la dotation s’élève donc à 5 807 057 € en AE et CP. Elle a été consommée à hauteur de 5 714 022 € en AE et 5 646 090 € en CP. La totalité des crédits relatifs aux loyers budgétaires a été consommée, soit 11 794 732 €. Par ailleurs, une réserve de 495 444 € avait été conservée sur l’action 10 au moment du PAP, en prévision d’éventuels ajustements en gestion. Cette réserve ne s’avérant pas nécessaire, elle a été gelée au programme dès le début de gestion.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 65 -->
 
 - les dépenses informatiques et de télécommunications La dotation initiale consacrée aux dépenses informatiques et de télécommunications de titre 3 s’élevait à 4 000 000 € en AE et CP, dans le PAP 2008. Celle-ci a été consommée à hauteur de 4 198 484 € en AE et 3 955 396 € en CP. Seul un reliquat très faible de CP est donc demeuré en fin d’année. L’ensemble de la dotation de fonctionnement destiné aux dépenses informatiques et de télécommunications a été consommé en AE.
 
@@ -1879,7 +1820,6 @@ La dotation de l’action 10 « Soutien » a évolué en cours de gestion 2008 p
 - l’action sociale La dotation initiale de l’action sociale, d’un montant de 812 000 € en AE et CP au PAP, a été diminuée en cours de gestion d’un montant de 162 000 € en AE et CP pour l’ajuster aux besoins réels constatés. Elle a par ailleurs été abondée en cours d’année de crédits complémentaires destinés au paiement de la contribution au fonds pour l’insertion des personnes handicapées dans la fonction publique (soit 226 790 €). Ces mouvements ont porté la dotation de l’action sociale à un montant de 876 790 € en AE et CP. La consommation de ces crédits s’est élevée à 860 963 € en AE et 863 324 € en CP.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 - les réparations civiles et frais de justice La consommation 2008 des réparations civiles et frais de justice s’élève à 202 437 € en AE et CP pour une provision initiale de 300 000 € en AE et CP. Cette consommation correspond aux honoraires d'experts ou d'huissiers, au paiement des honoraires des défenseurs commis à la défense des agents publics, au règlement des indemnités, dommages intérêts ou astreintes auxquels l’État est condamné, ainsi qu’au versement des frais de justice et des intérêts légaux, pour l’ensemble des services du Premier ministre.
 
@@ -1907,7 +1847,6 @@ Pour l’année 2008, 5 848 426 € d’AE ont été affectées à des opératio
 - le schéma directeur immobilier Au 31 décembre 2008, 3 192 030 € d’AE ont été affectées au schéma directeur immobilier. 881 096 € d’engagements juridiques ont été réalisés et les crédits de paiements ont été consommés à hauteur de 1 575 614 €. Le programme d’investissement envisagé dans le PAP 2008 a connu des modifications importantes en raison des priorités nouvelles données au schéma directeur immobilier dans le courant de l’année. Parmi les opérations prévues au PAP 2008 :
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 67 -->
 
 - la rénovation des salons du RDC et des espaces techniques de l’hôtel Matignon a été lancée en 2008 : 173 062 € d’AE ont été affectées pour permettre les études et travaux de restauration des soubassements et des portes des salons du RDC ; cette opération sera poursuivie en 2009 ; la création d’une salle de conférence sous le perron a en revanche été abandonnée ;
 
@@ -1938,7 +1877,6 @@ Pour l’année 2008, 5 848 426 € d’AE ont été affectées à des opératio
 - les travaux de câblages pour un montant de 271 000 € en AE et 262 145 € en CP,
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 - l’équipement en vidéosurveillance sur « Internet Protocol » du site de Matignon pour un montant de 200 000 € en AE. ACTION n° 11 : Stratégie et prospective
 
@@ -1963,7 +1901,6 @@ L’exécution de l’action 11 « Stratégie et prospective » en 2008 s’est 
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 69 -->
 
 Le titre 3 de l’action « Stratégie et prospective » a été marqué par la dotation en LFI 2008 de crédits complémentaires (3 M€) au profit du Secrétaire d’État chargé de la prospective, de l’évaluation des politiques publiques et de l’économie numérique, à compter du 1er janvier 2008.
 
@@ -1978,7 +1915,6 @@ La loi de finances initiale 2008 a fixé pour l’action « Stratégie et prospe
 Du point de vue des liquidations, 5 938 K€ de CP ont été consommés : 5 189,7 K€ sur des engagements 2008 et 748,9 K€ sur des engagements antérieurs. Sur 8 465 M€ d’engagés 2008, 5,938 M€ ont consommé les CP 2008, le reste à payer sur l’exercice 2009 est évalué à 2,516 M€, dont 550 K€ de charges 2008 à payer en 2009.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p070-t150 pages=70 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -2013,7 +1949,6 @@ Ces crédits ont été destinés à la subvention de l’Institut de recherches 
 En 2008, la dotation de la HALDE en titre 2 s’élevait à 5 200 000 € en AE et CP en LFI. Contrairement à ce qui est indiqué dans le tableau ci-dessus, la consommation de titre 2 de la HALDE en 2008 s'élève à 5 065 029 €. En effet, en raison d'une erreur d'imputation - jusqu'au mois d'août 2008 les payes de la HALDE ont été imputées sur l'action du SIG (action 01 sous action 03 article d'exécution 12 - SIG) - la consommation de la HALDE n'apparaît pas en totalité sur l'action 12. C'est ce qui justifie l'écart constaté dans les tableaux entre la consommation et la dotation de l'action 12. Après application de la réserve de précaution, les crédits disponibles étaient de 5 174 000 € en AE et CP. Pour tenir compte des difficultés de gestion en titre 2, constatées sur les actions 01 et 06, un retrait de 90 000 € a été effectué sur l'action 12 au profit des actions déficitaires. Ce retrait a porté le montant des crédits disponibles sur l'action 12 à 5 084 000 €.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 71 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2043,7 +1978,6 @@ Pour l’année 2008, les crédits consommés s’élèvent à : 5 586 598 € e
 Les dépenses d’investissement correspondent à l’achat de matériel informatique destiné aux correspondants locaux de la HALDE, à hauteur de 44 279 € en AE et CP. Ces dépenses n’avaient pas été prévues lors de l’élaboration de la LFI 2008.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p072-t150 pages=72 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -2085,7 +2019,6 @@ Les dépenses inscrites ci-dessus (250 € en AE et CP) correspondent à un trop
 En LFI, les crédits ouverts au titre des ordres s’élevaient à 22 628 037 € en AE et 22 428 037 € en CP. Après application de la réserve de précaution, le montant des crédits disponibles, et versés à l’Ordre, s’élève à 22 197 150 € en AE et CP. Des éléments complémentaires figurent dans la partie « Opérateurs » du rapport annuel de performance.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 73 -->
 
 <!-- tableau id=p073-t147 pages=73 -->
 - **Titre** : ACTION n° 14 : Ordre de la Libération
@@ -2109,7 +2042,6 @@ En LFI, les crédits ouverts au titre des ordres s’élevaient à 22 628 037 �
 En LFI, les crédits ouverts au titre des ordres s’élevaient à 909 277 € en AE et en CP. Après application de la réserve de précaution, le montant des crédits disponibles, et versés à l’Ordre, s’élève à 903 739 € en AE et CP. Des éléments complémentaires figurent dans la partie « Opérateurs » du rapport annuel de performance.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLR 2008 -->
 
 ## OPÉRATEURS
 
@@ -2159,12 +2091,10 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2008 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 75 -->
 
 (1) Emplois des opérateurs inclus dans le plafond d’emplois du ministère. (2) Emplois rémunérés par les opérateurs ou catégories d’opérateurs présentés à titre indicatif pour 2008 selon les modalités prévues pour le PAP 2009.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLR 2008 -->
 
 ### PRÉSENTATION DES OPÉRATEURS PRINCIPAUX (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -2214,7 +2144,6 @@ Précisions méthodologiques
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2008 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 77 -->
 
 ### DÉPENSES 2008 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -2255,7 +2184,6 @@ L'Ordre de la Libération, deuxième Ordre National après celui de la Légion d
 - Mettre en œuvre toutes les initiatives jugées utiles dans les domaines pédagogique, muséologique ou culturel en vue de conserver la mémoire de l'Ordre de la Libération, des membres et des médaillés de la Résistance Française. La création du site Internet en 2001 permet de porter à la connaissance du plus grand nombre l'action des Compagnons de la Libération dans le cadre du devoir de mémoire national.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLR 2008 -->
 
 - Organiser, en liaison avec les autorités officielles, les cérémonies commémoratives de l'Appel du 18 juin 1940 et de la mort du Général de Gaulle.
 
@@ -2270,7 +2198,6 @@ L'ordre de la Libération a créé en 2001 un site Internet. De 2004 à 2007, le
 - 36 réalisées par le service pédagogique du Musée de l’Armée en faveur de groupes scolaires. En 2008, le Musée a participé à la Nuit des Musées (17 mai), au Festival des Musées du 7e arrondissement (5 octobre) et à plusieurs expositions temporaires extérieures (Mémorial de Caen, Musée de la Résistance nationale, Mémorial Charles de Gaulle). La numérisation et l’indexation du fonds photographique du Musée commencées en 2006 se poursuivent (9 000 photographies traitées dont 2 800 en 2008). Le Musée a signé une convention avec la Fondation de la Résistance visant à préparer, par des visites thématiques et des rencontres avec des résistants, les élèves au Concours national de la Résistance et de la Déportation (CNRD). Les lauréats nationaux du CNRD ont été reçus par le Chancelier de l’Ordre de la Libération en décembre 2008. Les lauréats de chaque Commune Compagnon sont conviés à la cérémonie du 18 juin au Mont-Valérien afin d’y représenter leur ville. A cette occasion, les écoles de la région parisienne sont invitées. L'Ordre de la Libération a attribué au cours de l'année 2008 25 secours aux Compagnons, familles de Compagnons de la Libération et Médaillés de la Résistance Française. Le montant moyen d'un secours annuel s'élève à 2 344,30 €.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2008 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 79 -->
 
 ### GRANDE CHANCELLERIE DE LA LÉGION D’HONNEUR
 
@@ -2326,7 +2253,6 @@ Au titre de l'année 2008, l'écart entre les produits constatés et le montant 
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLR 2008 -->
 
 ### DÉPENSES 2008 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -2371,7 +2297,6 @@ L'Ordre de la Légion d'honneur, personne morale de droit public sui generis, b�
 - les recettes de l'ordre comprennent notamment : la subvention de l'Etat et les recettes propres (droits de chancellerie, pensions et trousseaux des élèves des maisons d'éducation, dons et legs) ;
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2008 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 81 -->
 
 - les opérations inscrites au budget sont faites sous la responsabilité d'un agent comptable justiciable de la Cour des comptes. OBJECTIFS ET INDICATEURS (antérieurs au PAP 2009)
 
@@ -2406,7 +2331,6 @@ L'objectif de l'ordre de la Légion d'honneur repose sur sa contribution au devo
 Modalités de calcul : Les résultats correspondent au nombre de dossiers traités au cours de l'année N / nombre d'ETPT d'agent traitant. Les dossiers considérés correspondent aux activités principales de la grande chancellerie dans sa mission des décorations :
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLR 2008 -->
 
 - les dossiers de propositions des ministères ;
 
@@ -2464,7 +2388,6 @@ Modalités de calcul : Les résultats correspondent au nombre de dossiers trait�
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2008 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 83 -->
 
 ### DÉPENSES 2008 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -2492,7 +2415,6 @@ S’agissant des emplois rémunérés par l’Opérateur, il s’agit de 75 effe
 Une subvention a été versée à l’Institut des hautes études de défense nationale (IHEDN) à hauteur de 6 283 597 € (AE = CP) en 2008. L’Institut, établissement public administratif, se consacre au développement de l’esprit de défense et à donner une information approfondie sur les grands problèmes qui intéressent la défense. En 2008, le nombre de journées-auditeurs a été de 22 597 ce qui ramène la subvention à 278 € par journée auditeur.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Coordination du travail gouvernemental Programme n° 129 ANALYSE DES COÛTS PLR 2008 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2729,7 +2651,6 @@ POLITIQUE DE DÉFENSE
 POLITIQUE DE DÉFENSE
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2008 Coordination du travail gouvernemental ANALYSE DES COÛTS Programme n° 129 85 -->
 
 <!-- tableau id=p085-t185 pages=85 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -2778,7 +2699,6 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Coordination du travail gouvernemental Programme n° 129 ANALYSE DES COÛTS PLR 2008 -->
 
 Modalités de déversement
 
@@ -2793,7 +2713,6 @@ En préalable, il est à noter un écart de près de 5,8 M€ entre le PLF 2008 
 -S'agissant de l'action 01 « Coordination du travail gouvernemental », l’écart (+11,3 M€) est principalement imputable, d'une part, à l’augmentation des dépenses de rémunération (+6,1 M€) du Cabinet du Premier ministre (et des cabinets rattachés) ainsi que du Secrétariat général du Gouvernement, et, d'autre part, au financement d’une campagne d’information sur le pouvoir d’achat  mise en œuvre par le Service d'information du Gouvernement (+4,5 M€). - S'agissant de l'action 02 « Coordination de la sécurité et de la défense », qui ne bénéficie pas de déversement interne, l’écart (-16,4 M€) s’explique par un transfert de crédits en gestion du Secrétariat général de la défense nationale (SGDN) vers les programmes 144 « Environnement et prospective de la politique de la défense » et 146 « Equipement des forces ». - S'agissant de l'action 03 « Coordination de la politique européenne », non bénéficiaire de déversement interne, l'écart (-2 M€) est dû, d’une part, à la sortie temporaire du plafond d'emplois de 5 agents en congé de longue durée (-1,4 M€), d'autre part, au transfert de crédits vers d'autres programmes (-0,6 M€). Il s’agit des fonds de concours émanant du Conseil de l'Union européenne destinés au remboursement forfaitaire des frais de transports des experts français participant aux réunions ou groupes du Conseil de l'Union européenne. - S'agissant de l'action 04 « Coordination sectorielle », l’écart (-2,9 M€) s'explique principalement par la prise en compte au titre de l’action 10 « Soutien » des loyers de la Mission interministérielle de lutte contre la drogue et la toxicomanie (MILDT) initialement prévus à l’action 04 (-1,3 M€). Les dépenses de personnels de la MILDT, de la Direction générale de l'administration de la fonction publique et de la Direction du développement des médias se sont avérées inférieures aux prévisions (-0,8 M€). Enfin, le soutien de l’action 10 ayant été surévalué en prévision, l’impact pour cette action est évalué à -0,7 M€. - S'agissant de l'action 08 « Défense et protection des libertés », l’écart (-2,8 M€) s'explique par une sous-consommation des dépenses de personnels (-1,6 M€) pour le Contrôleur général des lieux de privation de liberté (CGLPL), la nomination de celui-ci étant intervenue par décret du 13 juin 2008 : 30% du plafond d'emplois a été consommé au second semestre, soit 5,48 ETPT sur les 18 ETPT prévus annuellement. De plus, les loyers du CGLPL ont été pris en compte dans la prévision budgétaire alors que la signature du bail n’est intervenue, qu’à la fin de l’année 2008 (-0,6 M€). En conséquence, le montant du soutien est minoré de -0,6 M€. - S'agissant de l'action 11 « Stratégie et prospective », l'écart (-5,2 M€) est dû à des dépenses de personnels inférieurs aux prévisions (-0,5 M€), en raison de départs importants du Centre d'analyse stratégique, mais également à des économies réalisées sur les frais de mission, les dépenses d'études et de recherches, les dépenses informatiques et de télécommunications (-4,6 M€). - S'agissant de l'action 12 « Haute autorité de lutte contre les discriminations et pour l'égalité », non bénéficiaire de déversement interne, l’écart de -3,1 M€ est dû à une erreur d’imputation. En effet, jusqu’au mois d’août 2008, les payes de la Halde ont été imputées sur l’action 01 « Coordination du travail gouvernemental » (SIG) au lieu de l’action 12. Le problème d’imputation budgétaire a été corrigé à partir du mois de septembre. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2008 Coordination du travail gouvernemental ANALYSE DES COÛTS Programme n° 129 87 -->
 
 <!-- tableau id=p087-t389 pages=87 -->
 | Intitulé de l’action | Exécution 2008 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2008 après ventilation externe › Dépenses complètes | Écart à la prévision 2008 | Écart à l’exécution › 2007 |
@@ -2815,7 +2734,6 @@ En préalable, il est à noter un écart de près de 5,8 M€ entre le PLF 2008 
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Coordination du travail gouvernemental Programme n° 129 ANALYSE DES COÛTS PLR 2008 -->
 
 <!-- tableau id=p088-t113 pages=88 -->
 |  |  |
@@ -2841,7 +2759,6 @@ L’écart par rapport à la prévision, constaté après déversements internes
 -d’abord, dans la prise en compte des dépenses de soutien du programme « Environnement et prospective de la politique de la défense » à destination de l’action 02 « Coordination de la sécurité et de la défense » du présent programme, pour un montant de +10 M€ ; - ensuite, dans la surévaluation des prévisions de dépenses en matière de soutien de la MILDT inscrit à l’action 04 « Coordination sectorielle » du programme (+1,8 M€) ; - enfin, dans la sous-évaluation au PAP 2008 de la rémunération des secrétaires généraux pour les affaires régionales par rapport aux dépenses de soutien constatées (-0,4 M€). COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2008 Coordination du travail gouvernemental ANALYSE DES COÛTS Programme n° 129 89 -->
 
 Avertissement
 
@@ -2880,7 +2797,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Coordination du travail gouvernemental Programme n° 129 ANALYSE DES COÛTS PLR 2008 -->
 
 ### ANALYSE DES COÛTS COMPLETS
 
@@ -2897,7 +2813,6 @@ L’écart avant déversement entre les dépenses constatées en 2008 et les cha
 # PROGRAMME 306
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2008 Présidence française de l’Union européenne Programme n° 306 93 -->
 
 ### PROGRAMME 306
 
@@ -2914,7 +2829,6 @@ L’écart avant déversement entre les dépenses constatées en 2008 et les cha
 <!-- /sommaire -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Présidence française de l’Union européenne Programme n° 306 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2941,7 +2855,6 @@ Outre les Conseils Européens, ce programme finance toutes les réunions et tous
 Le dispositif déconcentré de gestion déléguée qui a été retenu a permis un dialogue suivi avec toutes les administrations organisatrices d’événements, dans le cadre de réunions régulières des Comités de gestion, ce qui permettait au SGPFUE d’assurer une coordination d’ensemble. Ce dispositif a permis d’exercer, tant sur le plan de l’organisation que sur le plan budgétaire, un contrôle précis dans le cadre d’une réelle transparence des dépenses, l’enregistrement comptable des opérations s’effectuant dans chaque ministère.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2008 RAPPORT ANNUEL DE PERFORMANCES Programme n° 306 Présidence française de l’Union européenne 95 -->
 
 Les comptes-rendus de gestion établis par les ministères sont à cet égard très représentatifs de la qualité du dialogue établi avec le SGPFUE, dans un contexte général de pragmatisme et de recherche de l’efficacité.
 
@@ -2954,7 +2867,6 @@ En résumé, la création du programme 306, dont l’existence se limitera aux l
 ### INDICATEUR 1.1 Perception de l’organisation de la présidence par les autres Etats membres de l’Union européenne
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Présidence française de l’Union européenne Programme n° 306 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2997,7 +2909,6 @@ En résumé, la création du programme 306, dont l’existence se limitera aux l
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2008 Présidence française de l’Union européenne CRÉDITS DU PROGRAMME Programme n° 306 97 -->
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3019,7 +2930,6 @@ FDC et ADP
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Présidence française de l’Union européenne Programme n° 306 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 <!-- tableau id=p098-t236 pages=98 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3044,7 +2954,6 @@ FDC et ADP
 (*) y.c. FDC et ADP
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2008 Présidence française de l’Union européenne CRÉDITS DU PROGRAMME Programme n° 306 99 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3065,7 +2974,6 @@ FDC et ADP
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Présidence française de l’Union européenne Programme n° 306 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2008 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -3089,7 +2997,6 @@ Action n°02 (69,87%)
 Action n°03 (13,53%)
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2008 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 306 Présidence française de l’Union européenne 101 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -3106,7 +3013,6 @@ ACTION n° 02 : Manifestations correspondant à l’initiative propre de la Pré
 ACTION n° 03 : Activités interministérielles ("Biens collectifs")
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Présidence française de l’Union européenne Programme n° 306 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3129,7 +3035,6 @@ Précisions méthodologiques : des questionnaires anonymes, disponibles dans tou
 Le programme 306, en tant que programme de soutien créé pour la coordination des manifestations et des dépenses liées à la PFUE, comportait un seul objectif : réussir l’organisation de la Présidence Française de l’Union Européenne. L’indicateur devait mesurer la satisfaction des participants aux manifestations organisées en France à l’occasion de la PFUE : ministres, experts, hauts fonctionnaires, journalistes et autres publics ciblés. A cet effet, le SGPFUE a lancé un appel d’offres, remporté par un organisme indépendant, la SOFRES, afin d’exploiter les questionnaires distribués lors des manifestations. L’enquête de satisfaction a permis de valider l’objectif de 4/5 fixé par le PAP pour l’organisation des événements. Cet indicateur de perception de l’organisation de la Présidence par les autres Etats-membres de l’UE est de 4,3/5. Cette note, supérieure à l’objectif fixé par le PAP, démontre une perception très positive de l’organisation générale des manifestations. Globalement, les participants ont été satisfaits de l’organisation, avec près d’un participant sur deux se déclarant « tout à fait satisfait » (5/5). Seuls 3% des participants ont marqué une relative insatisfaction en se déclarant « peu satisfait ». Sur tous les aspects de l’organisation, les ministres ont eu tendance à être plus satisfaits que les autres catégories de participants (4,4/5). Une analyse plus fine permet de souligner certains critères recevant un niveau de satisfaction global supérieur, tels que l’accueil réservé aux participants (4,9/5) ou la restauration (4,4/5). Les aspects de planification/respect des horaires annoncés, partage entre temps de travail et pause, ou bien l’hébergement ont été légèrement moins bien notés (4,1/5, 4,2/5 et 4,1/5).
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 306 Présidence française de l’Union européenne 103 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3156,7 +3061,6 @@ Le programme 306, en tant que programme de soutien créé pour la coordination d
 Le programme 306 a été doté, par la Loi de Finances pour 2008, d’un budget de 188,6 M€ en autorisations d’engagement, dont 186 827 535 € ont été ouverts. Le Secrétaire Général de la PFUE, en tant que responsable du programme, a réparti, fin janvier 2008, la totalité des crédits disponibles (à l’exception d’une réserve pour imprévus de 10 M€), entre les 23 UO ministérielles sur la base des travaux conjoints d’évaluation des coûts des évènements PFUE avec les Ministères organisateurs, ainsi qu’entre les 3 UO relevant directement du Premier Ministre. Fin 2008, un total de 153 957 742 € a été engagé. Une moindre dépense de 34,6 M€, soit 18,4%, a donc été constatée par rapport à la dotation initiale votée par le Parlement, alors que l’ensemble des manifestations obligatoires a bien été organisé et que la Présidence a réagi efficacement à toutes les circonstances imprévues. Il convient de rappeler que le PAP a été élaboré avant que la programmation financière des évènements de la PFUE ait fait l’objet de discussions, puis soit validée par le Premier Ministre début janvier 2008. De plus, dépourvu de toute antériorité, ce PAP et, a fortiori, le coût de chacune des activités ne pouvait être qu’évaluatif, puisqu’il ne pouvait s’appuyer sur aucun PAP précédent. Le budget du programme a été construit en s’inspirant largement de l’expérience de la Présidence allemande du Conseil de l’Union Européenne (premier semestre 2007) qui constituait notre référence principale. Au cours de l’année 2008, la programmation et la consommation des crédits ont connu des adaptations liées aux circonstances de l’actualité internationale. D’autres modifications sont intervenues parallèlement en fonction de l’affinement de l’évaluation des coûts de chaque évènement. Dans le cadre du principe de la gestion déléguée aux 23 unités opérationnelles ministérielles du programme, l’imputation de chaque dépense induite par les manifestations de la PFUE sur les actions 1, 2 ou 3 a été naturellement opérée par chaque ministère.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 306 Présidence française de l’Union européenne 105 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
@@ -3221,7 +3125,6 @@ sur 2009
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Présidence française de l’Union européenne Programme n° 306 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3257,7 +3160,6 @@ La spécificité de l’action 1 « activités obligatoires et traditionnelles d
 La France s’est inscrite dans la tradition qui veut que chaque Présidence aménage le bâtiment du Conseil à Bruxelles. Les dépenses d’un montant de 104 317 € correspondent à l’achat, par notre Représentation Permanente auprès de l’Union européenne, du mobilier des bureaux « Présidence » de l’étage du Conseil européen (canapés, tables, bancs et lampes).
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 306 Présidence française de l’Union européenne 107 -->
 
 <!-- tableau id=p107-t163 pages=107 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -3290,7 +3192,6 @@ Cette mention de 88 446 € résulte d’une erreur d’imputation et la somme a
 La consommation des crédits de l’action 2 s’élève à 107 569 255 € soit un montant supérieur à la LFI de 26 180 271 €. Au regard du surcroît d’activités liées aux crises internationales (notamment Géorgie et crise financière), mais également au programme de travail très chargé des institutions européennes, lié à la fin de la législature du Parlement européen et de la mandature de la Commission européenne, de nombreuses réunions supplémentaires ont dû être organisées, contribuant à expliquer l’écart de prévisions entre le PAP et le RAP.  La consommation des crédits de l’action 2 aurait ainsi pu être bien inférieure si les circonstances politiques et les crises internationales n’avaient pas conduit la Présidence de l’Union à organiser des évènements non programmés initialement. Par ailleurs, une partie des dépenses imputées sur l’action 2 aurait dû l’être sur l’action 1 (cf. commentaire de l’action 1), ce qui explique le dépassement de la dotation initiale en LFI. Le nombre d’évènements de l’action 2 s’est élevé à environ 350. Ont été financées notamment les manifestations suivantes : les deux conseils européens informels à Bruxelles, le Sommet de Paris pour la Méditerranée, la conférence sur les services sociaux européens, la conférence ministérielle sur l’égalité professionnelle, la conférence Alzheimer, le forum des villes « après Leipzig, la ville durable et solidaire au quotidien », l’exposition sur l’Europe et l’Outre-mer, la conférence euro-africaine sur la migration et le développement, la conférence sur les grandes infrastructures de recherche, le 40ème anniversaire de l’Union Douanière, le séminaire sur l’agenda méditerranéen de la formation professionnelle, le colloque EUROFI « priorités européennes et propositions de l’industrie des services financiers », la conférence sur la cohésion territoriale et sur l’avenir de la politique communautaire de cohésion, le séminaire sur la sécurité d’approvisionnement énergétique de l’Europe, le séminaire Culture, médias économie en Europe, les Assises de l’innovation, les journées européennes du développement, les Etats généraux du multilinguisme et la fête des langues, et beaucoup d’autres.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Présidence française de l’Union européenne Programme n° 306 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p108-t163 pages=108 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -3322,7 +3223,6 @@ La PFUE avait, parmi ses objectifs, de mobiliser les différents types d’acteu
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 306 Présidence française de l’Union européenne 109 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2014
 
@@ -111,7 +110,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Économie
 
@@ -127,7 +125,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Économie Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2014 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -148,7 +145,6 @@ En 2014, pour améliorer la qualité de ses travaux et accroître leurs impacts 
 En outre, la direction de la méthodologie, créée en 2012, est devenue un interlocuteur et un partenaire des autres directions pour la mise en œuvre de nombreux projets : la collecte par Internet du recensement, le dispositif mutualisé de réponse par Internet pour toutes les enquêtes auprès des entreprises, la création d’un répertoire statistique des entreprises, l’utilisation croissante de données numériques. Enfin, la France a été le premier pays à publier au sein de l’Union européenne des comptes nationaux en nouvelle base 2010 à l’occasion de la mise en œuvre du nouveau système européen des comptes (SEC). Dans le même temps, de nouvelles avancées ont été réalisées en matière de mise à disposition de données et d'analyses (création d'une nouvelle collection nationale, nouveaux indicateurs relatifs au plan pluriannuel de lutte contre la pauvreté et pour l’inclusion sociale,...).
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2014 BILAN DE LA PROGRAMMATION PLURIANNUELLE Économie Mission 9 -->
 
 De son côté, la DG Trésor a été très fortement mobilisée par l’actualité économique et sociale en 2014. La direction a piloté ou participé à la mise en place d’un certain nombre de réformes notamment celle du droit des entreprises en difficulté ou du dispositif de financement des exportations (avec la proposition d’un mécanisme de prêt direct public à destination de pays étrangers). Elle est également intervenue sur la création d’un cadre légal et réglementaire pour le financement participatif et sur la révision de la fiscalité des ménages. Cette année aura vu par ailleurs l’installation complète du Haut Conseil de Stabilité Financière et la refonte de la supervision bancaire. Dans le même temps, elle a continué de fournir, avec une forte réactivité, des analyses, des prévisions et des préconisations aux ministres dans le cadre des différents sommets internationaux, afin de contribuer à la mise en place de réponses internationales coordonnées aux déséquilibres économiques et budgétaires, permettant à la France d’être une véritable force de proposition à l’international.
 
@@ -165,7 +161,6 @@ Dans le cadre des télécommunications, la mise en place du plan « France Très
 La direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF), a porté une attention accrue dans le domaine de la surveillance des marchés et du contrôle des pratiques économiques (respect des délais de paiement notamment), en vue de garantir le respect des règles de concurrence (commerce automobile, construction, transports,..). Dans les domaines de la consommation et de la sécurité des consommateurs, la DGCCRF a continué de surveiller le développement du commerce électronique en contrôlant plus de 10 000 sites. L’adoption de la loi relative à la consommation,le 17 mars 2014, a permis d’instaurer un meilleur équilibre entre consommateurs et professionnels, notamment par l’introduction de l’action de groupe et le renforcement des pouvoirs d‘enquête et de sanction de la DGCCRF.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Économie Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2014 -->
 
 L’Autorité de la concurrence s’est, de son côté, fortement investie dans les secteurs de la santé, des transports, des télécommunications, de l’énergie et de la distribution. Elle a rendu 200 décisions de contrôle des concentrations, 35 décisions contentieuses et 21 avis.
 
@@ -204,7 +199,6 @@ L’amélioration de l’organisation et du fonctionnement de l’administration
 -L’entrée en vigueur du principe « silence vaut acceptation » Le nouveau principe selon lequel le silence gardé par l’administration sur la demande d’un usager vaut acceptation, s’impose aux services et établissements publics de l’État depuis le 12 novembre 2014. Des dérogations sont cependant prévues : outre les exceptions résultant directement de la loi, des décrets publiés au Journal officiel du 1er novembre 2014 excluent, ministère par ministère, certaines procédures du champ de l’accord tacite. Au sein des ministères économiques et financiers, ce sont environ, et compte tenu de ces dérogations, cent-cinquante procédures qui relèvent du principe « silence vaut acceptation » (avec application, selon les cas, du délai de droit commun de deux mois ou d’un délai dérogatoire).
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2014 BILAN DE LA PROGRAMMATION PLURIANNUELLE Économie Mission 11 -->
 
 -La réorganisation de l’Agence des participations de l’État (APE) L’APE, qui s’est engagée, depuis le conseil des ministres du 2 août 2013, dans une démarche de modernisation et de simplification de l’actionnariat public, s’est réorganisée afin d’assurer une mise en œuvre performante des lignes directrices de l’État actionnaire, communiquées lors du conseil des ministres du 15 janvier 2014. Afin de fluidifier les relations entre ses unités de travail, l’APE a créé quatre « directions de participations » selon quatre grands secteurs : industrie, services, énergie et transports. Les bureaux, au sein des directions de participations, disparaissent afin de réduire les étages hiérarchiques actuels.
 
@@ -229,7 +223,6 @@ Par ailleurs, les travaux sur la mutualisation des fonctions support au sein des
 Enfin, la réforme territoriale constituera la seconde étape des réflexions à conduire après la revue des missions, suite à l’adoption de la loi du 16 janvier 2015 relative à la délimitation des régions, aux élections régionales et départementales et modifiant le calendrier électoral.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Économie Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2014 -->
 
 ### INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -264,7 +257,6 @@ La réalisation de la collecte, puis du traitement des données dans les délais
 Le résultat à 100 % indique que la totalité des communes concernées a pu être traitée dans les délais permettant la publication des populations légales des communes et circonscriptions administratives avant le 31 décembre de l’année.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2014 BILAN DE LA PROGRAMMATION PLURIANNUELLE Économie Mission 13 -->
 
 ### SYNTHÈSE DES PROGRÈS RÉALISÉS EN MATIÈRE DE COMPTABILITÉ ANALYTIQUE DES SERVICES
 
@@ -285,7 +277,6 @@ Après une première expérimentation insatisfaisante, une deuxième expériment
 L’objectif est, à terme, de déployer un outil d’analyse solide et performant qui pourrait être mis à la disposition des différentes directions ayant exprimé des besoins dans ce domaine et faciliter par ailleurs l’harmonisation des pratiques en matière de comptabilité analytique.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Économie Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2014 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -338,7 +329,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2014 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Économie Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -421,10 +411,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Économie Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2014 -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2014 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Économie Mission 17 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -511,10 +499,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Économie Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2014 -->
 
 <!-- p. 19 -->
-<!-- entete-page: PROGRAMME 134 -->
 
 # Développement des entreprises et du tourisme
 
@@ -536,7 +522,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /sommaire -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Développement des entreprises et du tourisme Programme n° 134 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -545,7 +530,6 @@ Laurent DE JEKHOWSKY Secrétaire général Responsable du programme n° 134 : D�
 Dans un contexte économique marqué par une faible croissance et par la réduction des déficits publics, les actions conduites grâce au programme « Développement des entreprises et du tourisme » ont permis l’accompagnement des entreprises des secteurs de l’industrie, du commerce, de l’artisanat et des services, dans la voie de la compétitivité et de la mobilisation contre le chômage. L’administration a parallèlement poursuivi son effort de régulation concurrentielle des marchés et de protection des consommateurs. L’accompagnement des entreprises en faveur de la compétitivité et de la croissance. Afin d’améliorer la compétitivité des acteurs du monde économique, la direction générale des entreprises (DGE) a participé, en 2014, à l’instauration d’une nouvelle gouvernance des politiques de simplification, ainsi qu’à plusieurs chantiers interministériels liés notamment à l’amélioration de la qualité du droit ou encore à la modernisation des services rendus aux entreprises par l’administration. Une politique en faveur de l’artisanat, du commerce et du développement du tourisme La DGE a piloté les travaux qui ont conduit à l’adoption de la loi du 18 juin 2014 relative à l’artisanat, au commerce et aux très petites entreprises visant à dynamiser les commerces de proximité, renforcer la diversité commerciale dans les territoires, valoriser les savoir-faire des artisans et enfin simplifier les régimes de l’entreprise individuelle. Y figure en particulier la réforme des modalités d’intervention du fonds d’intervention pour les services, l’artisanat et le commerce (FISAC) : le dispositif fonctionnant selon une logique de guichet est remplacé en 2015 par une procédure d’appel à projets national permettant une sélection des projets selon les priorités d’aménagement du territoire. En 2014, le FISAC a permis d’accompagner l’adaptation et la valorisation du commerce de proximité : 730 opérations territoriales, dont 240 en milieu urbain et 490 en milieu rural, ont été financées en 2014. En 2014, dans la continuité des dix priorités définies par le comité de filière dédié à la restauration, la DGE a poursuivi et achevé les travaux qui ont conduit à l’adoption du décret du 11 juillet 2014 relatif à la mention « fait maison » dans les établissements de restauration commerciale ou de vente à emporter de plats préparés. Par ailleurs, les réflexions relatives à la modernisation du titre de « maître-restaurateur » et à la simplification de son cahier des charges se sont poursuivies. Enfin, la politique du tourisme s’est centrée en priorité sur l’amélioration de l’offre et la structuration du secteur, la promotion de la France à l’étranger et sur l’accès aux vacances pour tous. Le soutien au financement des entreprises renforcé par la création de la Banque publique d’investissement La création de la Banque publique d’investissement (Bpifrance) prévue par la loi du 31 décembre 2012 a permis de constituer un groupe public intégré, détenu à parité par la Caisse des dépôts et consignations et l’État, au service du financement et du développement des TPE, PME et ETI. Tout en préservant l’autonomie des pôles de financement et d’investissement, Bpifrance a maintenu ses efforts en matière de financement en déployant de nouvelles offres de prêts (prêt export, mobilisation de créance née à l’étranger, prêt vert 2, prêt croissance industrie, prêt robotique) dans la filière innovation mais surtout dans l’activité de garantie qui a maintenu son niveau de production de 2013 à 3,7 milliards d’euros. Bpifrance s’est impliqué en 2014 dans la mise en œuvre des mesures du Pacte national pour la croissance, la compétitivité et l’emploi, du plan pour l’innovation, des politiques publiques de soutien aux secteurs d’avenir, la transition énergétique et environnementale ou le développement à l’export des entreprises.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2014 RAPPORT ANNUEL DE PERFORMANCES Développement des entreprises et du tourisme Programme n° 134 21 -->
 
 L’appui et l’accompagnement de la vie des entreprises pour développer la compétitivité et favoriser le développement économique. Les actions de développement économique mises en œuvre et financées en région par les DI(R)ECCTE en 2014 ont permis de décliner sur le terrain les priorités de la politique nationale en faveur de la compétitivité des entreprises et du développement économique. Elles ont été orientées vers l’accompagnement des structures de gouvernance des 71 pôles de compétitivité et de leur écosystème, la structuration et la performance des filières industrielles, la déclinaison des plans de la Nouvelle France Industrielle et l’appui aux PME en vue de développer une offre compétitive française de produits, de procédés ou de services. Environ 250 actions collectives ont été conduites pour un montant moyen de subvention de l’État de 80 000 €, permettant un effet levier d’un facteur 5,5 avec les autres financeurs. Quelques 13 000 entreprises ont bénéficié d’un accompagnement.
 
@@ -556,12 +540,10 @@ Pour les entreprises en difficulté, les équipes des DI(R)ECCTE ont continué �
 S’agissant du soutien aux entreprises à l’exportation, Ubifrance a accompagné sur les marchés extérieurs près de 6 800 PME et ETI différentes. L’agence a stabilisé son réseau à l’étranger, elle est présente dans 85 bureaux et 62 pays. En France, elle a déployé 38 chargés d’affaires internationaux au sein des antennes régionales de Bpifrance. Ce soutien aux entreprises s’est poursuivi en parallèle avec les travaux de la fusion d’Ubifrance avec l’AFII, qui a été annoncée par le Président de la République le 17 février 2014. La fusion juridique est intervenue au 1 er janvier 2015, donnant naissance à Business France. Une politique de développement des télécommunications, des postes et de la société de l’information Dans le secteur postal, l’année 2014 a été notamment marquée par la finalisation et la signature, le 16 janvier 2014, du contrat de présence postale territoriale 2014-2016 entre l’État, l’association des maires de France et la Poste. Ce contrat traduit l’engagement de l’État, en particulier par le maintien de la ressource du fonds de péréquation territoriale. Par ailleurs, conformément au contrat d’entreprise 2013-2017, qui définit le cadre d’exercice des quatre missions de service public confiées au groupe la Poste (service universel postal, service public du transport et de la distribution de la presse, accessibilité bancaire et aménagement du territoire), le ministre a réuni, le 31 octobre 2014, le premier Comité de suivi de haut niveau. Les contrats d’entreprise et de présence postale territoriale sont, par ailleurs, marqués par les engagements de l’État et de la Poste à répondre aux nouvelles attentes des usagers et clients, liées notamment à la révolution numérique, au développement du e-commerce et au maintien d’une présence postale territoriale adaptée. Dans la droite ligne de la feuille de route pour le développement de la société de l’information adoptée par le gouvernement, la mise en œuvre du plan « France Très Haut Débit » a été poursuivie. L’objectif du plan est que 100 % de la population française et des entreprises soient éligibles au très haut débit en 2022. La stratégie gouvernementale permettra également à près de la moitié de la population et des entreprises de bénéficier du très haut débit dès 2017. S’agissant des réseaux mobiles de quatrième génération (4G), le Premier ministre a arrêté, le 10 décembre 2014, les principales échéances du calendrier de transfert de la bande de fréquences dite « 700 MHz ». Ce transfert permettra d’intensifier le déploiement de l'internet mobile à très haut débit sur le territoire métropolitain et de conforter et moderniser la plateforme de TNT. L’année 2014 a également été marquée par une augmentation substantielle de la couverture des réseaux 4G. Par ailleurs, en septembre 2014, le gouvernement a annoncé le lancement des procédures d’attribution d’autorisations mobiles outre-mer pour la 3G et la 4G au cours de l’année 2015.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Développement des entreprises et du tourisme Programme n° 134 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 Dans ce cadre, l’Autorité de régulation des communications électroniques et des postes (ARCEP), après l’attribution de fréquences des réseaux à très haut débit mobile (4G), a poursuivi son action en renforçant ses actions de vérification de la couverture 4G des opérateurs mobiles et d’information du public sur la couverture et la qualité de service des opérateurs mobiles. Elle s’est également attachée à faciliter et à accélérer le déploiement des réseaux à très haut débit fixe (FTTH), en liaison notamment avec le plan très haut débit du Gouvernement. Elle a en particulier pris une décision et une recommandation renforçant la mutualisation des réseaux FTTH, élaboré et mis en consultation publique un modèle générique de tarification de l’accès aux boucles locales optiques, et engagé une concertation sur les processus opérationnels. Dans le secteur postal, où la baisse structurelle des volumes est avérée, l’ARCEP a fixé un cadre tarifaire pluriannuel pour les prestations de service universel de La Poste sur la période 2015-2018, donnant à cette dernière la capacité de répondre à ses obligations de service universel et la visibilité nécessaire pour conduire les transformations de son modèle économique. Approfondissement de la régulation concurrentielle des marchés et de la protection des consommateurs. En matière de régulation de la concurrence sur les marchés, en 2014, l'Autorité de la concurrence a rendu 256 décisions et avis, dont 200 décisions de contrôle des concentrations, 35 décisions contentieuses et 21 avis. Le montant des sanctions pécuniaires s’élève à plus d’un milliard d’euros, montant historiquement le plus élevé depuis la création du Conseil et de l'Autorité de la concurrence. Les sanctions les plus importantes s’élèvent à plus de 951 millions d’euros et concernent la décision n°14-D-19 relative à  des ententes entre  fabricants de produits d’entretien et d’hygiène. Le stock de dossiers (hors concentrations) est  stable et reste au plus bas niveau depuis 2000 (139 dossiers). La direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF) contribue à la conception et à la mise en œuvre de la politique économique, en veillant au bon fonctionnement des marchés sous tous leurs aspects, au bénéfice des consommateurs et des entreprises. Ses agents exercent leurs missions tant au niveau régional, avec les chargés des relations avec les entreprises, qu’au niveau départemental, échelon de proximité pour traiter les relations entre les entreprises et les consommateurs. Outre ses actions permanentes permettant de répondre aux obligations communautaires de la France en matière de surveillance des marchés, la DGCCRF a mené de nombreuses actions destinées à faire respecter l’ordre public économique, assurer la protection des consommateurs et plus généralement à maintenir, par le biais d’enquêtes prospectives, une pression de contrôle de nature à entretenir un climat de confiance entre les entreprises, le consommateur et les pouvoirs publics. Les actions menées en matière d’ordre public économique, notamment celles destinées à préserver l’équilibre des relations commerciales, ont abouti à plus de 10 000 vérifications auprès de 3 800 établissements. Le respect des délais de paiement a fait l’objet d’une surveillance renforcée. Sur 2 500 établissements contrôlés, environ 1 000 présentaient des anomalies qui ont conduit à 900 avertissements, mais aussi à des mesures plus sévères : 21 injonctions, 52 procès-verbaux à caractère pénal et 51 à caractère administratif. Les pratiques anticoncurrentielles, qui pèsent lourdement sur la collectivité, constituent l’autre volet des actions menées par la direction en matière d’ordre public économique. En 2014, 99 indices de pratiques anticoncurrentielles (commerce automobile, construction, industries non alimentaires, transports, services aux entreprises et autres services, etc.) ont été transmis à l’Autorité de la concurrence. Pour 21 affaires (20 ententes et un abus de position dominante), les faits étaient avérés ; les autres dossiers ont donné lieu à des avertissements, des injonctions ou des transactions financières selon les cas. S’agissant de la protection des consommateurs, plus de 10 000 sites de commerce électronique ont ainsi été contrôlés. Les agents de la DGCCRF ont fait cesser des pratiques commerciales frauduleuses commises par des sites comparateurs de prix de billets d’avion : des différences notables entre le prix affiché et le prix final payé par le consommateur avaient été constatées. Des enquêtes menées dans le secteur alimentaire (vitiviniculture, fruits et légumes frais) ont permis le retrait de 30 000 bouteilles de vin rosé contenant des traces d’un pesticide interdit dans l’Union européenne. Ces marchandises présentées comme « produits de France » provenaient en réalité de Chine. Des contrôles de la production agro-alimentaire dans les secteurs oléagineux, de la viande, du poisson, des filières biologiques et de certains secteurs de produits manufacturés ont fait émerger de nombreuses non-conformités. Dans le secteur des jouets, plus de 3 400 établissements ont été visités. Les analyses effectuées sur les 826 jouets prélevés ont révélé des non conformités pour 291 d’entre eux. Une autre action essentielle des agents de la DGCCRF en matière de sécurité et de prévention a été le retrait de près de 110 000 détecteurs de fumée du marché en 2013-2014. La DGCCRF s’est également intéressée aux dépenses contraintes des ménages, aux services bancaires et au crédit aux particuliers. Elle a accompagné la vie quotidienne des consommateurs lors des temps forts de la consommation (vacances, périodes promotionnelles, etc.) et a veillé à la qualité alimentaire et à la nutrition. Les contrôles métrologiques et les consommateurs en situation de vulnérabilité ont également été au cœur des préoccupations de l’administration. Les domaines de la santé et des services à la personne ont fait l’objet d’une surveillance renforcée. Par ailleurs, l’entrée en vigueur, le 13 décembre 2014, du règlement européen d’information du consommateur (INCO) renforçant et clarifiant l’étiquetage des denrées alimentaires commercialisées dans l’Union, et dont la DGCCRF est chargée de veiller à l’application, constitue une réponse forte aux préoccupations des consommateurs. Enfin, 2014 aura vu la première mise en œuvre de la loi Hamon relative à la consommation. Adoptée le 17 mars 2014, cette loi vise à instaurer un meilleur équilibre entre consommateurs et professionnels. L’action de groupe, qui offre une voie de recours collectif efficace pour traiter les litiges de consommation de masse, a déjà été mise en œuvre plusieurs fois en 2014. Les nouvelles dispositions introduites par le texte ont permis de renforcer les pouvoirs d’enquête et de sanction de la DGCCRF, notamment dans la lutte contre les fraudes sur internet ou contre les clauses abusives dans les contrats de consommation. Les principaux décrets d’application de la loi ont été publiés à l’automne 2014. Quelques dispositions nécessitant la consultation approfondie du Conseil national de la consommation seront applicables début 2015. La Commission de régulation de l’énergie (CRE), au-delà de ses missions habituelles de fixation des prix de l’énergie et d’utilisation des réseaux ou d’accompagnement de l’État dans la mise en œuvre des appels d’offre pour les énergies renouvelables, a mené notamment des actions concernant les réseaux intelligents (smart grids, compteurs intelligents) ou concernant les zones  insulaires et non interconnectées ; elle a accompagné l’ouverture du marché de détail de l’énergie par un certain nombre d’actions cibles.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2014 RAPPORT ANNUEL DE PERFORMANCES Développement des entreprises et du tourisme Programme n° 134 23 -->
 
 <!-- tableau id=p023-t474 pages=23 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -588,7 +570,6 @@ Dans ce cadre, l’Autorité de régulation des communications électroniques et
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Développement des entreprises et du tourisme Programme n° 134 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -651,7 +632,6 @@ Où :
 - P i,j,k est le poids en valeur ajoutée de la classe de secteur i, de taille j, et d’âge k, calculé sur la population accompagnée en N.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Développement des entreprises et du tourisme Programme n° 134 25 -->
 
 ### INDICATEUR 1.2 mission Taux de pérennité à 3 ans des entreprises aidées
 
@@ -686,7 +666,6 @@ La performance des entreprises industrielles qui représentent 30 % des enjeux s
 En ce qui concerne l’indicateur 1.2 qui mesure le taux de pérennité à 3 ans des entreprises aidées, le résultat 2014 indique que le taux de survie à trois ans des entreprises créées et soutenues par Bpifrance en 2009 est de 10 points supérieur à celui des entreprises similaires. Ainsi 81,3 % des entreprises aidées par Bpifrance sont encore actives à leur 3e anniversaire, alors que ce n’est le cas que de 71,3 % des entreprises françaises similaires. Le taux de survie des entreprises similaires est estimé sur la base de la dernière enquête INSEE disponible sur la survie des entreprises en création.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Développement des entreprises et du tourisme Programme n° 134 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ### OBJECTIF N° 2 Améliorer la qualité et l'efficacité du soutien aux entreprises à l'exportation
 
@@ -728,7 +707,6 @@ S’agissant du nombre d’accompagnements réalisés en propre, mesuré par le 
 Avec 5 612 départs de volontaires internationaux en entreprises (VIE) en poste en 2014, l’objectif annuel fixé à 5 200 départs en 2014 a également été dépassé.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Développement des entreprises et du tourisme Programme n° 134 27 -->
 
 ### OBJECTIF N° 3 Répondre aux besoins des entrepreneurs en simplifiant l'environnement administratif des entreprises
 
@@ -757,7 +735,6 @@ Parmi toutes ces données, l’indicateur concernant la création d’entreprise
 Il convient cependant d’observer qu’un certain nombre d’autres pays ont d’ores et déjà engagé des mesures qui pourraient impacter en leur faveur le classement réalisé par la Banque mondiale dans les prochaines années. Et ce, d’autant plus que ce classement ne rend compte que de façon imparfaite de la réalité des efforts entrepris par la France. En effet, en restreignant le champ de son étude sur divers points (capital initial de 10 fois le PIB par habitant, effectif de 10 à 50 employés…) l’étude ne permet pas de prendre en compte les mesures françaises développées en faveur des auto-entrepreneurs.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Développement des entreprises et du tourisme Programme n° 134 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ### OBJECTIF N° 4 Assurer le fonctionnement loyal et sécurisé des marchés
 
@@ -812,7 +789,6 @@ Source des données : système d’information de la DGCCRF
 Mode de calcul : on rapporte le temps consacré à la régulation concurrentielle des marchés, la protection économique du consommateur, la sécurité du consommateur, le contentieux, les relations avec les publics et les formations reçues au total du temps travaillé pour les agents exerçant les missions de la DGCCRF en services territoriaux.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Développement des entreprises et du tourisme Programme n° 134 29 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -848,7 +824,6 @@ Précisions méthodologiques : Certains avis sont soumis à délais tandis que l
 - Projets de texte : il n’existe pas de délai légal pour les avis relatifs aux projets de textes législatifs et réglementaires, qui entrent dans la mission consultative de l’Autorité. Commission de régulation de l’énergie (CRE) : pour la plupart des demandes, le délai légal est d’un mois, mais les demandes d’avis tarifaires sont traitées en moins de deux jours en moyenne. Les prévisions de réalisation de l'indicateur doivent tenir compte du respect du délai réglementaire de huit jours pour la transmission des dossiers aux membres de la Commission, auquel s'ajoute l'adoption d'un calendrier fixe de réunions pour tenir compte du fait que la Commission est composée pour partie de membres à temps partiel exerçant une autre activité professionnelle. Autorité de la concurrence : l’indicateur prend en compte tous les avis rendus, à l’exception des avis de clémence, des avis juridictionnels et des avis rendus sur auto-saisine. Source des données : Autorités administratives indépendantes
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Développement des entreprises et du tourisme Programme n° 134 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ### INDICATEUR 5.2 Délai de traitement des différends et plaintes
 
@@ -885,7 +860,6 @@ S’agissant de la CRE, le nombre moyen de jours de traitement en 2014 est de 42
 Pour l’Autorité de la concurrence, la réalisation n’est pas conforme à la prévision du PAP 2014. Ce dépassement s’explique par plusieurs facteurs : l’enrichissement du contradictoire pour les décisions de sanction dû à la mise en œuvre du communiqué de procédure sur les sanctions, la multiplication des contentieux sur les opérations de visites et saisies et l’ampleur des moyens engagés par les entreprises pour assurer leur défense (études économiques plus nombreuses et mémoires de plus en plus longs).
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Développement des entreprises et du tourisme Programme n° 134 31 -->
 
 ### OBJECTIF N° 6 Promouvoir l'offre touristique de qualité et le tourisme social en favorisant les partenariats financiers
 
@@ -924,7 +898,6 @@ S’agissant de l’indicateur 6.1, les objectifs relatifs au nombre de bénéfi
 Pour ce qui concerne l’indicateur 6.2, en 2014, l’objectif a été atteint puisque pour la première fois et conformément aux prévisions du PAP 2014, la part du partenariat dans le financement du GIE dépasse les 50 %. Cependant, la baisse de la subvention pour charge de service public (SCSP) depuis la constitution du GIE (groupement d’intérêt économique), survalorise les résultats de l’indicateur.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Développement des entreprises et du tourisme Programme n° 134 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -972,7 +945,6 @@ Pour ce qui concerne l’indicateur 6.2, en 2014, l’objectif a été atteint p
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Développement des entreprises et du tourisme Programme n° 134 33 -->
 
 <!-- tableau id=p033-t256 pages=33 lignes="Prévision LFI 2014|Consommation 2014" -->
 - **Titre** : 2014 / CRÉDITS DE PAIEMENT
@@ -1016,7 +988,6 @@ Pour ce qui concerne l’indicateur 6.2, en 2014, l’objectif a été atteint p
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Développement des entreprises et du tourisme Programme n° 134 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1057,7 +1028,6 @@ Pour ce qui concerne l’indicateur 6.2, en 2014, l’objectif a été atteint p
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Développement des entreprises et du tourisme Programme n° 134 35 -->
 
 <!-- tableau id=p035-t256 pages=35 lignes="Prévision LFI 2013|Consommation 2013" -->
 - **Titre** : 2013 / CRÉDITS DE PAIEMENT
@@ -1096,7 +1066,6 @@ Pour ce qui concerne l’indicateur 6.2, en 2014, l’objectif a été atteint p
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Développement des entreprises et du tourisme Programme n° 134 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p036-t237 pages=36 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1139,7 +1108,6 @@ Pour ce qui concerne l’indicateur 6.2, en 2014, l’objectif a été atteint p
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Développement des entreprises et du tourisme Programme n° 134 37 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1181,7 +1149,6 @@ Pour ce qui concerne l’indicateur 6.2, en 2014, l’objectif a été atteint p
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Développement des entreprises et du tourisme Programme n° 134 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p038-t138 pages=38 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
@@ -1230,7 +1197,6 @@ Pour ce qui concerne l’indicateur 6.2, en 2014, l’objectif a été atteint p
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Développement des entreprises et du tourisme Programme n° 134 39 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -1318,15 +1284,12 @@ Le chiffrage initial pour 2014 a été réalisé sur la base des seules mesures 
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Développement des entreprises et du tourisme Programme n° 134 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Développement des entreprises et du tourisme Programme n° 134 39 -->
 
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Développement des entreprises et du tourisme Programme n° 134 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p048-t363 pages=48-49 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (5)
@@ -1343,15 +1306,12 @@ Le chiffrage initial pour 2014 a été réalisé sur la base des seules mesures 
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Développement des entreprises et du tourisme Programme n° 134 49 -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Développement des entreprises et du tourisme Programme n° 134 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 [^2]: 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2014 ou 2013) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1407,7 +1367,6 @@ Le chiffrage initial pour 2014 a été réalisé sur la base des seules mesures 
 [^4]: 4 113 278
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2014 Développement des entreprises et du tourisme JUSTIFICATION AU PREMIER EURO Programme n° 134 51 -->
 
 <!-- tableau id=p051-t138 pages=51 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -1472,7 +1431,6 @@ Les crédits de titre 2 votés en loi de finances initiale, soit 414 153 775 €
 - annulation de 6 701 799 € par le décret n°2015-39 du 19 janvier 2015.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -1512,7 +1470,6 @@ S’agissant des crédits de titre 2, la totalité des crédits mis en réserve 
 Enfin, deux mouvements de fongibilité à caractère technique d’un montant de 4 113 278 € ont porté d’une part sur le remboursement par l’opérateur Atout France des rémunérations des personnels mis à disposition de ses services par l’État (4 060 319 €), et d’autre part sur le paiement de la contribution du CGEIET (52 959 €) au fonds pour l’insertion pour les personnes handicapées dans la fonction publique (FIPHFP).
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2014 Développement des entreprises et du tourisme JUSTIFICATION AU PREMIER EURO Programme n° 134 53 -->
 
 <!-- tableau id=p053-t148 pages=53 -->
 - **Titre** : DÉPENSES DE PERSONNEL
@@ -1572,7 +1529,6 @@ Entre 2013 et 2014, l’évolution de la consommation à périmètre constant es
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p054-t162 pages=54 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -1621,7 +1577,6 @@ Toutes catégories confondues, 739 départs sont intervenus en 2014 (hors transf
 Par recrutement, il est entendu les recrutements par concours ou par examen de personnels n’étant pas auparavant rémunérés par ce programme.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2014 Développement des entreprises et du tourisme JUSTIFICATION AU PREMIER EURO Programme n° 134 55 -->
 
 Les différences entre la prévision et la réalisation s’expliquent notamment par :
 
@@ -1672,7 +1627,6 @@ La ligne « Autres » recouvre les effectifs des trois autorités administrative
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 La consommation des emplois du programme pour 2014, soit 5094 ETPT, se ventile comme suit entre ses actions.
 
@@ -1697,7 +1651,6 @@ L’action n°15 « Mise en œuvre du droit de la concurrence » comporte 177 ET
 Les actions n°16, 17 et 18 (« Régulation concurrentielle des marchés », « Protection économique du consommateur » et « Sécurité du consommateur ») correspondent aux activités d’enquête sur les opérateurs économiques menées par la DGCCRF. Elles comportent au total 2 946 ETPT, soit 58 % de l’ensemble des ETPT du programme.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2014 Développement des entreprises et du tourisme JUSTIFICATION AU PREMIER EURO Programme n° 134 57 -->
 
 <!-- tableau id=p057-t150 pages=57 -->
 - **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
@@ -1747,7 +1700,6 @@ Les ratios des effectifs intégralement gérés (90,8 %) et gérants/gérés (2,
 L’exécution des crédits de titre 2 hors CAS en 2014 est inférieure de 11,7 M€ à la LFI en raison notamment du schéma d’emplois réalisé à hauteur de -18 ETPT au lieu de +74 ETPT dans le PAP 2014, ce qui s’est traduit par des économies plus importantes. En effet, l’exécution du schéma d’emplois a généré une économie supplémentaire de 2,7 M€ (-0,3 M€ réalisé au lieu de +2,4 M€ prévus). Par ailleurs, la prévision 2014 a été construite sur la base d’une prévision d’exécution 2013 qui s’est avérée finalement supérieure à la consommation réelle.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Concernant l’impact des mesures de périmètre et de transferts entre 2013 et 2014, celui-ci a été minoré de 0,24 M€ hors CAS suite à un amendement voté en projet de loi de finances pour 2014.
 
@@ -1803,7 +1755,6 @@ Les éléments figurant dans la rubrique « Autres variations des dépenses de p
 Pour les différentes catégories d’emplois, la différence des coûts moyens entre la prévision et la réalisation est inférieure à 10 % À l’issue de la gestion, les coûts moyens des agents sont de 101 923 € pour un agent de catégorie A+, 60 348 € pour un agent de catégorie A, 42 811 € pour un agent de catégorie B, et 36 550 € pour un agent de catégorie C. Ces coûts s’entendent rémunérations indiciaires, indemnitaires et cotisations comprises, mais hors contribution employeur au compte d’affectation spéciale « pensions » et hors prestations sociales.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2014 Développement des entreprises et du tourisme JUSTIFICATION AU PREMIER EURO Programme n° 134 59 -->
 
 ### MESURES GÉNÉRALES
 
@@ -1844,7 +1795,6 @@ Au regard de l’enveloppe prévue en LFI 2014 (1,7 M€), les principales mesur
 Un glissement vieillesse technicité (GVT) négatif de 6 034 370 € représente l’économie naturelle due à l’écart des rémunérations entre les agents sortants et entrants. Depuis le PLF 2013, cette économie est calculée sur l’ensemble des personnels sortants. Le solde de l’économie liée aux flux d’entrées et de sorties du programme figure dans la valorisation du schéma d’emplois.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Par ailleurs, les personnels du programme ont connu une évolution de leur rémunération liée au GVT positif (effet de carrière). Cette évolution du GVT positif des agents présents s’est élevée à 5 446 376 € en 2014 et correspond à un taux de 1,8 %. Le GVT positif constaté est proche de la prévision qui était de 5,2 M€ dans le PAP 2014.
 
@@ -1890,7 +1840,6 @@ En 2014, les crédits consommés au titre des prestations sociales ont représen
 L’action sociale (aide aux familles, logement, restauration, secours…) est portée par le secrétariat général ; les principaux dispositifs, montants et bénéficiaires sont présentés dans le RAP du programme 218 « conduite et pilotage des politiques économiques et financières ».
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2014 Développement des entreprises et du tourisme JUSTIFICATION AU PREMIER EURO Programme n° 134 61 -->
 
 ### GRANDS PROJETS TRANSVERSAUX ET CRÉDITS CONTRACTUALISÉS
 
@@ -1919,7 +1868,6 @@ L’action régionale des services déconcentrés (DI(R)ECCTE) – en charge du 
 Les crédits de paiement CPER utilisés en 2014 par 7 DIRECCTE à hauteur de 124 085 € ont donc permis de solder des engagements antérieurs correspondant à des actions diversifiées de soutien à l’économie du tourisme et au développement de l’activité et de l’emploi touristiques régionaux (observation économique régionale du tourisme, structuration de l’offre touristique, diffusion de l’innovation, qualité, accueil, accessibilité, accompagnement des professionnels, etc.).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p062-t152 pages=62 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -1949,7 +1897,6 @@ Les crédits de paiement CPER utilisés en 2014 par 7 DIRECCTE à hauteur de 124
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2014 Développement des entreprises et du tourisme JUSTIFICATION AU PREMIER EURO Programme n° 134 63 -->
 
 <!-- tableau id=p063-t161 pages=63 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1985,7 +1932,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -2004,7 +1950,6 @@ Au 31 décembre 2014, les restes à payer du programme qui sont couverts par des
 La diminution des restes à payer entre le 31/12/2013 (223,3 M€) et le 31/12/2014 (72,8 M€) s’explique en particulier par l’apurement en 2014 des restes à payer sur le programme d’investissements d’avenir à hauteur de 133 M€.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2014 Développement des entreprises et du tourisme JUSTIFICATION AU PREMIER EURO Programme n° 134 65 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2054,7 +1999,6 @@ Concernant le secteur des services à la personne, les crédits de fonctionnemen
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Les crédits d’intervention de l’action « commerce, artisanat et services » étaient fixés à 50,54 M€ en AE/CP dans la loi de finances initiale pour 2014.
 
@@ -2109,7 +2053,6 @@ L’indemnité de départ (IDD) est une aide à caractère social versée sous c
 La LFI 2014 avait prévu une dotation de 8,93 M€ en AE/CP. L’écart avec l’exécution s’explique par la mise en réserve (0,62 M€ en AE/CP) et l’annulation de 2,1 M€ en AE/CP par la LFR n°2014-891 du 8/8/2014.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2014 Développement des entreprises et du tourisme JUSTIFICATION AU PREMIER EURO Programme n° 134 67 -->
 
 Le montant des aides versées par le RSI s’est élevé à 10,71 M€. La dotation 2014 n’a pu couvrir l’ensemble des paiements, qui ont donc été financés en complément par le solde de trésorerie disponible au RSI au 1er janvier 2014.
 
@@ -2152,7 +2095,6 @@ L’Institut national des métiers d’art (INMA) a bénéficié d’une subvent
 Elles sont essentiellement versées à des organismes professionnels de commerçants et d’artisans ayant compétence nationale, qui s’engagent à participer à des actions territoriales dans le domaine de l’emploi, de la transmission d’entreprise et du développement durable.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### 6 – Les services à la personne (1,8 M€ en AE et 1,5 M€ en CP)
 
@@ -2202,7 +2144,6 @@ L’ensemble de ces actions a permis au gouvernement de réaffirmer l’importan
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2014 Développement des entreprises et du tourisme JUSTIFICATION AU PREMIER EURO Programme n° 134 69 -->
 
 Dépenses de fonctionnement autres que celles de personnel (6 474 901 € en AE et 7 350 805 € en CP) Elles recouvrent les dotations suivantes :
 
@@ -2239,7 +2180,6 @@ Il s’agit de dépenses de manifestations (colloques, rencontres nationales, et
 L’écart constaté entre les montants prévus en LFI (721 040 € en AE/CP) et l’exécution s’explique par l’application de la mise en réserve légale (50 473 € en AE/CP), les reports de crédits (50 115 € en CP), une erreur d’imputation de 133 897 € en AE et 128 897 € en CP (imputés en titre 6 alors qu’ils étaient prévus en titre 3), un redéploiement interne de crédits (-51 398 € en AE et -98 002 € en CP) et un reliquat de crédits non consommés de 23 464 € en AE et 55 629 € en CP.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### Actions en faveur des entreprises réalisées par des prestataires externes (292 653 € en AE et 359 608 € en CP)
 
@@ -2298,7 +2238,6 @@ L’écart constaté entre la LFI (2 741 902 € en AE/CP) et l’exécution cor
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2014 Développement des entreprises et du tourisme JUSTIFICATION AU PREMIER EURO Programme n° 134 71 -->
 
 ### Comité français d’accréditation (188 216 € en AE/CP)
 
@@ -2338,7 +2277,6 @@ La différence entre la LFI (20 M€ en AE/CP) et l’exécution résulte, d’u
 L’écart constaté entre la LFI (765 490 € en AE/CP) et l’exécution correspond à l’application de la mise en réserve (53 584 €), aux reports de crédits (13 000 € en AE/CP), à l’annulation de crédits en LFR du 8/8/2014 (75 000 € en AE/CP), aux mouvements de fongibilité interne au sein du BOP (- 326 906 € en AE/CP) et à un reste à payer à hauteur de 6 000 €.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p072-t138 pages=72 -->
 - **Titre** : Les dotations ont été versées en catégorie 64 aux organismes suivants :
@@ -2388,7 +2326,6 @@ Des dépenses à hauteur de 20 100 € en AE/CP concernent également des crédi
 Des dépenses à hauteur de 133 897 € en AE et 128 897 € en CP concernent également des actions de communication (salon des maires, événement Paris Games Week, forum Teratec 2014, etc.).
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2014 Développement des entreprises et du tourisme JUSTIFICATION AU PREMIER EURO Programme n° 134 73 -->
 
 #### Actions pilotées par le réseau déconcentré des DIRECCTE ( 14 646 551 € en AE et 26 501 692 € en CP)
 
@@ -2432,7 +2369,6 @@ Par décisions du Premier ministre, des subventions en provenance du programme d
 - programme « soutien aux usages, services et contenus numériques innovants » (629 350 320 € en AE/CP). Cette consommation correspond à deux conventions engagées et versées à BPI-groupe Ces dépenses sont intervenues à partir de deux rétablissements de crédits en provenance de la Caisse des dépôts et consignations.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p074-t150 pages=74 -->
 - **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
@@ -2478,7 +2414,6 @@ La consommation négative s’explique par le fait que le rétablissement de cr�
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2014 Développement des entreprises et du tourisme JUSTIFICATION AU PREMIER EURO Programme n° 134 75 -->
 
 ### Les subventions pour charges de service public (31 875 794 € en AE/CP)
 
@@ -2533,7 +2468,6 @@ La différence entre les montants de la LFI (9 400 000 € en AE/CP) et l’exé
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 - une subvention annuelle (10 000 € en AE/CP) a été versée à l’Association française des utilisateurs des télécommunications (AFUTT), qui joue un rôle actif dans ce secteur, notamment de représentation dans les instances internationales.
 
@@ -2571,7 +2505,6 @@ Les délais nécessaires à l’organisation du service de pilotage du dispositi
 En conséquence, aucun crédit n’a été consommé en 2014 la totalité des crédits non consommés en 2014 est reportée sur 2015.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2014 Développement des entreprises et du tourisme JUSTIFICATION AU PREMIER EURO Programme n° 134 77 -->
 
 <!-- tableau id=p077-t162 pages=77 -->
 - **Titre** : ACTION N° 07 Développement international des entreprises
@@ -2607,7 +2540,6 @@ Après mise en réserve et annulation de crédits par la LFR de juillet 2014, le
 Les dépenses d’intervention au titre des transferts aux autres collectivités s’élèvent à 1,39 M€, répartis entre la participation à l’exposition universelle de Milan (1,375 M€ en CP) et à une subvention du Parlement pour la section suisse des conseillers du commerce extérieur (17 000 €).
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p078-t162 pages=78 -->
 - **Titre** : ACTION N° 08 Expertise, conseil et inspection
@@ -2652,7 +2584,6 @@ Le montant de 52 959 € correspond au paiement de la contribution au Fonds pour
 La dotation LFI 2014 en AE et CP au titre du fonctionnement courant s’élevait à 6,56 M€. Compte tenu de la mise en réserve de 7 % soit 0,46 M€ et d’une taxation supplémentaire à hauteur de 0,43 M€ en cours d’exercice, et d’un abondement obtenu en fin de gestion, la dotation de l’ARCEP a été ramenée à 6,02 M€. Le montant total des dépenses de l’ARCEP s’est élevé à 6,01 M€ en AE (dépenses de fonctionnement et d’investissement), soit un taux de consommation de 99,83% sur les crédits disponibles et 6,32 M€ en CP soit 95,90 %. Les charges à payer s’élèvent à 0,13 M€ fin 2014 et les charges engagées restant à payer en 2015 s’élèvent à 0,37 M€.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2014 Développement des entreprises et du tourisme JUSTIFICATION AU PREMIER EURO Programme n° 134 79 -->
 
 Par grandes rubriques de dépenses, l’écart entre la prévision inscrite dans le PAP 2014 (6,61 M€) et la consommation effective dans le cadre d’un budget restreint en cours d’exercice (6,01 M€) s’élève à -0,6 M€ et se décompose comme suit :
 
@@ -2699,7 +2630,6 @@ Les dépenses de logistique au sens large ont fait également l’objet d’une 
 Les 0,03 M€ en dépenses d’investissement correspondent à l’achat de matériel de stockage informatique.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p080-t162 pages=80 -->
 - **Titre** : ACTION N° 14 Régulation et contrôle des marchés de l'énergie (CRE)
@@ -2745,7 +2675,6 @@ Dépenses d’activités (y compris interventions) Des dépenses en baisse en ra
 -l’arrêt des remboursements des services partagés (estimée à 750 K€) ; - une diminution des frais d’honoraires d’avocats (-150 K€) suite à la passation d’un accord cadre ; - une année avec peu d’études (-125 K€).
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2014 Développement des entreprises et du tourisme JUSTIFICATION AU PREMIER EURO Programme n° 134 81 -->
 
 <!-- tableau id=p081-t140 pages=81 -->
 - **Titre** : Par comparaison avec l’année 2013, les engagements de l’année 2014 sont globalement en baisse :
@@ -2793,7 +2722,6 @@ Après mise en réserve et divers mouvements de crédits intervenus en gestion, 
 Les dépenses immobilières représentent près de la moitié des dépenses de fonctionnement (48,19 %). Les loyers constituent le 1er poste de dépense. Ils contribuent pour plus de ¾ aux dépenses immobilières de fonctionnement (77,9 %). Les loyers des sites Echelle et Valois, qui sont indexés sur l’ICC, se sont élevés à 1 571 940 € TTC. Pour l’immeuble domanial du 6, avenue de l’Opéra, aucun loyer budgétaire n’est versé.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### Dépenses d’expertise, de communication, de documentation et de formation : 820 345 € en AE et 854 906 € en CP
 
@@ -2825,7 +2753,6 @@ Les dépenses d’investissement réalisées sont relatives :
 -à l’acquisition de logiciels pour le service des investigations de l’Autorité (19 507 €) ; - à l’acquisition des logiciels office 2013 ; Windows  serveur 2012 et exchange 2013 (180 203 €) ; - à l’achat d’une baie de stockage (85 121 €) ; - au remplacement des fenêtres de l’immeuble domanial du 6 avenue de l’Opéra.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2014 Développement des entreprises et du tourisme JUSTIFICATION AU PREMIER EURO Programme n° 134 83 -->
 
 <!-- tableau id=p083-t162 pages=83 -->
 - **Titre** : ACTION N° 16 Régulation concurrentielle des marchés
@@ -2869,7 +2796,6 @@ Sur les 3 actions conduites par la DGCCRF, pour les principaux postes de dépens
 - Enfin, le budget de fonctionnement de la DGCCRF a supporté la contribution de la direction au Fonds pour l’insertion des personnes handicapées dans la fonction publique (FIPHFP) pour 0,1 M€ en AE/CP.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 L’écart entre prévision et exécution provient du fait que les crédits sont répartis en PAP, de manière prévisionnelle, sur la base des effectifs portés respectivement par chaque action. L'exécution des dépenses qui est retracée en RAP n'étant pas totalement proportionnelle aux effectifs, il peut en résulter des écarts.
 
@@ -2912,7 +2838,6 @@ En outre, pour l’action 17, le niveau de l'exécution des dépenses de fonctio
 Les dépenses d’investissement sur cette action correspondent à des achats de véhicules, ainsi que d’équipements et de licences informatiques.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2014 Développement des entreprises et du tourisme JUSTIFICATION AU PREMIER EURO Programme n° 134 85 -->
 
 <!-- tableau id=p085-t150 pages=85 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -2950,7 +2875,6 @@ Ce montant comprend également 4 000 € versés à des associations au titre de
 Le CREDOC, association loi 1901, est un organisme de recherche au service des acteurs de la vie économique et sociale qui analyse et anticipe le comportement des individus dans leurs multiples dimensions (consommateurs, agents de l'entreprise, acteurs de la vie sociale).
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 La convention, initialement prévue pour trois ans, a été conclue avec le CREDOC sur une base annuelle pour un montant de 743 191 €. Par conséquent, 1 308 304 € n’ont pas été utilisés sur les 2 051 495 € prévus initialement pour trois ans. S’ajoute au montant de la convention annuelle un versement de 95 000 € pour le financement d’une enquête relative à la fraude fiscale dans le domaine des services à la personne qui a donné lieu à un transfert de crédits en provenance de la DGE.
 
@@ -2991,7 +2915,6 @@ L’écart entre prévision et exécution provient du fait que les crédits sont
 Il s’agit de dépenses de fonctionnement qui ont été imputées par erreur sur du titre 6.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2014 Développement des entreprises et du tourisme JUSTIFICATION AU PREMIER EURO Programme n° 134 87 -->
 
 <!-- tableau id=p087-t162 pages=87 -->
 - **Titre** : ACTION N° 20 Financement des entreprises et attractivité du territoire
@@ -3031,7 +2954,6 @@ Une dotation de 40,33 M€ (AE/CP) a été versée à Bpifrance en 2014, supéri
 -le montant inscrit en LFI était de 24,67 M€ au titre de l’activité « garantie » de la Banque publique d’investissement (Bpifrance) ; suite à une mise en réserve de 1,73 M€, une annulation de crédits par la loi de finances rectificative n°2014-891 du 8 août 2014 pour un montant de 1,61 M€ et une ouverture de 15 M€ en AE=CP en loi de finances rectificative n°2014-1655 du 29 décembre 2014, le montant versé finalement a été de 36,33 M€ ;
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 -au titre du fonds DOM, 4,60 M€ étaient prévus en LFI ; suite à une mise en réserve de 0,32 M€ et d’une annulation de crédits par loi de finances rectificative du n°2014-891 du 8 août 2014 pour un montant de 0,3 M€ ; 3,98 M€ ont été perçus par Bpifrance au titre des fonds de garantie en outre-mer ; suite au déploiement de l’ensemble de la gamme des produits de garanties de Bpifrance dans les départements d’outre-mer, le fond DOM a été mis en gestion extinctive à compter du 1er janvier 2014 et sa gestion transférée de l’AFD à Bpifrance ;
 
@@ -3068,7 +2990,6 @@ Les dépenses de fonctionnement autres que celles de personnel correspondent ess
 -pour les enquêtes statistiques d’observation de l’activité touristique et de fréquentation en France à hauteur de 418,9 k€ en AE et 1 693,5 k€ en CP. L’ « enquête sur les visiteurs venant de l’étranger » et l’enquête « Suivi de la demande touristique » donnent lieu à des marchés triennaux qui ont été renouvelés fin 2013 ; - pour les études relatives à des thématiques touristiques particulières pour un montant total de 146 k€ en AE et 158,3 k€ en CP.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2014 Développement des entreprises et du tourisme JUSTIFICATION AU PREMIER EURO Programme n° 134 89 -->
 
 55,2 k€ en AE et 68 k€ en CP ont été consacrés à des dépenses d’administration centrale pour le développement de l’activité touristique et ont concerné essentiellement le soutien au plan qualité tourisme.
 
@@ -3101,7 +3022,6 @@ Les écarts entre la prévision LFI et l’exécution 2014 pour les dépenses de
 La contribution de la France à l’Organisation Mondiale du Tourisme s’est élevée à 333,4 k€ en AE/CP. Des dossiers de réserve parlementaire ont été engagés et payés à hauteur de 172,4 k€. Les dépenses d’administration centrale pour la promotion de l’image de la France et le développement de l’activité touristique se sont élevées à 915,6 k€ en AE et  1 091,6 k€ en CP. Elles ont permis de financer la participation de la France aux travaux du Comité tourisme de l’OCDE et au concours EDEN (destinations européennes d’excellence), organisé en 2014 autour de la thématique « tourisme et gastronomie locale », les contrats de destination destinés à renforcer la promotion et l’offre française autour de marques de destinations, le partenariat avec les grandes fédérations touristiques (Offices de Tourisme de France, Rn2D, FNCRT, Réseau des grands sites de France, etc.), le plan qualité tourisme. Fin 2014, un travail de rénovation et de modernisation complète du label « Qualité tourisme »et les actions menées par le Conseil National des Villes et Villages Fleuris (CNVVF) ayant trait au volet tourisme. 342,5 k€ en AE et CP ont été consacrés à des programmes d’actions mis en œuvre par des acteurs institutionnels du tourisme œuvrant dans le domaine du tourisme social (fédération « Vacances et Familles », association « Tourisme et Handicap », Union Nationale des Associations de Tourisme et de plein air, organisation internationale du tourisme social, Association nationale des Maires des Stations de Montagnes, etc.). Les opérations contractualisées des DIRECCTE ont représenté un montant de 124,4 k€ en AE et 1 070 k€ en CP. Les engagements réalisés concernent des actions ponctuelles, notamment dans le cadre des contrats de destination qui sont une priorité de la Ministre chargée du tourisme. Les crédits de paiement utilisés ont permis de poursuivre l’apurement des restes à payer résultant d’engagements antérieurs à 2012. Des retraits d’engagements sur années antérieures ont été réalisés concernant les opérations contractualisées des DIRECCTE à hauteur de 116 k€.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Le montant de la LFI 2014 pour l’ensemble des dépenses d’intervention s’est élevé à 3033 K€ en AE et 3 758 K€ en CP (au lieu des 3 393 K€ en AE et 4 118 K€ en CP indiqués dans le tableau ci-dessus, suite à une erreur matérielle). Les écarts entre la prévision LFI et l’exécution 2014 s’expliquent de la façon suivante :
 
@@ -3120,7 +3040,6 @@ Le montant de la LFI 2014 pour l’ensemble des dépenses d’intervention s’e
 - 166,2 k€ en AE et 68 k€ en CP n’ont pas été consommés (crédits de paiement correspondant à des charges et restes à payer).
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2014 Développement des entreprises et du tourisme OPÉRATEURS Programme n° 134 91 -->
 
 ## OPÉRATEURS
 
@@ -3174,7 +3093,6 @@ Le montant de la LFI 2014 pour l’ensemble des dépenses d’intervention s’e
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Développement des entreprises et du tourisme Programme n° 134 OPÉRATEURS PLR 2014 -->
 
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2014 fait référence aux plafonds votés en Loi de finances initiale 2014 ou, le cas échéant, en Loi de finances rectificative 2014.
 
@@ -3202,7 +3120,6 @@ Le montant de la LFI 2014 pour l’ensemble des dépenses d’intervention s’e
 (*) Source : plafond voté en LFI 2013 ou le cas échéant en LFR pour la prévision et RAP 2013 pour la réalisation
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2014 Développement des entreprises et du tourisme OPÉRATEURS Programme n° 134 93 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -3227,7 +3144,6 @@ L’objectif central du COP 2012-2014, à savoir faire aboutir 300 projets d’i
 La mise à jour du schéma pluriannuel de stratégie immobilière (SPSI) a été approuvée par le conseil d’administration (CA) du 18 décembre 2014 ; une cartographie des risques financiers et comptables a été réalisée, le plan d’action associé du contrôle interne comptable et financier, approuvé par le CA du 2 décembre 2011, a fait l’objet d’un examen sur son état d’avancement par les CA du 30 novembre 2012, du 29 novembre 2013 et du 18 décembre 2014.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Développement des entreprises et du tourisme Programme n° 134 OPÉRATEURS PLR 2014 -->
 
 <!-- tableau id=p094-t144 pages=94 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -3279,7 +3195,6 @@ La mise à jour du schéma pluriannuel de stratégie immobilière (SPSI) a été
 Autres : va être soumis à l’approbation du prochain CA
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2014 Développement des entreprises et du tourisme OPÉRATEURS Programme n° 134 95 -->
 
 ### DÉPENSES 2014 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -3327,7 +3242,6 @@ Subvention de l’État : - 1 089 k€ La subvention nette exécutée est de 31 
 Autres subventions : + 1 927 k€ Des frais de gestion (personnel et outil informatique) du dispositif Mesures ont été prélevés pour 400 k€ en cours d’année sur le Fonds de surveillance et de mesure des ondes. Les recettes en ressources affectées (autres subventions d’exploitation) ne font pas l’objet d’une prévision en BI, un montant égal étant exécuté en dépenses de fonctionnement (charges diverses de gestion courante). Elles se sont élevées à 1 524 064 €. Enfin, une subvention pour participation à un projet européen, non prévue initialement a été reçue (3 k€).
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Développement des entreprises et du tourisme Programme n° 134 OPÉRATEURS PLR 2014 -->
 
 Ressources propres et autres : + 240 k€ Les prestations de service au profit de tiers ont été inférieures aux prévisions : les efforts de l’Agence pour faire payer ses expertises techniques aux organisateurs de grands événements sportifs (Tour de France, 24 Heures du Mans, Internationaux de Roland-Garros, Jeux équestres mondiaux) n’ont pas suffi pour compenser la diminution des recettes sur les conventions avec les affectataires (CSA, Intérieur). Les refacturations aux opérateurs mobiles (pour l’ouverture commerciale des réseaux LTE/4G) et aux éditeurs TNT (pour la mise en service des multiplex R7/R8), d’une partie des frais de traitement des appels de téléspectateurs (centre d’appels, études techniques), ont été supérieures de 478 k€ aux prévisions initiales.
 
@@ -3346,7 +3260,6 @@ Investissement: + 23 k€ L’écart au budget initial se décompose ainsi : +27
 +28 k€ pour les autres investissements.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2014 Développement des entreprises et du tourisme OPÉRATEURS Programme n° 134 97 -->
 
 ### BILAN EN MATIÈRE DE GOUVERNANCE ET DE PILOTAGE STRATÉGIQUE
 
@@ -3397,7 +3310,6 @@ L’écart constaté entre la LFI (33 357 772 € en AE/CP) et l’exécution co
 (1) soumis à l'approbation du conseil d'administration
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Développement des entreprises et du tourisme Programme n° 134 OPÉRATEURS PLR 2014 -->
 
 <!-- tableau id=p098-t130 pages=98 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -3450,7 +3362,6 @@ Avertissement
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) La prévision 2014 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2014 ou, le cas échéant, en Loi de finances rectificatives 2014.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2014 Développement des entreprises et du tourisme OPÉRATEURS Programme n° 134 99 -->
 
 La prévision du plafond d’emplois 2014 comprenait 4 ETPT pour assurer la mission Très haut débit (THD). Il a été décidé, au second semestre 2014, de ne pas affecter ces agents à l’ANFr, tout en maintenant le plafond d’emploi à 315 ETP et à 314 ETPT, en reportant le traitement de ces emplois sur le plafond 2015.
 
@@ -3483,7 +3394,6 @@ Pour stimuler l’offre touristique et accroître sa qualité, Atout France a ac
 Enfin, Atout France a poursuivi son travail sur le classement des hébergements de tourisme avec désormais 14 000 hôtels classés selon les nouveaux critères, l’immatriculation des opérateurs de voyages mais également sur la promotion de labels comme « Vignobles & Découvertes » pour l’œnotourisme porté désormais par 50 vignobles, ou encore la distinction Palace attribuée à 16 établissements en France.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Développement des entreprises et du tourisme Programme n° 134 OPÉRATEURS PLR 2014 -->
 
 <!-- tableau id=p100-t144 pages=100 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -3537,7 +3447,6 @@ Selon le compte de résultat prévisionnel, Atout France enregistrera à nouveau
 Il faut également noter que le montant des cotisations fléchit de 3 % (à 2,3 M€), bien que le nombre d’adhérents continue d’augmenter (les adhérents choisissant des niveaux de cotisation plus faibles au regard de leurs propres restrictions budgétaires).
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2014 Développement des entreprises et du tourisme OPÉRATEURS Programme n° 134 101 -->
 
 Face à la baisse de ses ressources, Atout France a réalisé des efforts de rationalisation de ses dépenses de personnel. Le GIE a dû également réduire son activité, en matière de promotion et d’ingénierie.
 
@@ -3590,7 +3499,6 @@ Son contrat d’objectif et de performance 2013/2015 renouvelle la mobilisation 
 - conforter son action dans ses quatre grands métiers (établissement public national expert, promoteur, exploitant, gestionnaire d’actifs).
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Développement des entreprises et du tourisme Programme n° 134 OPÉRATEURS PLR 2014 -->
 
 32 actions, assorties de délais, livrables, indicateurs et cibles, mettent en œuvre ces orientations, dont une porte sur l’engagement sur la période de 75 M€ d’investissements nouveaux, correspondant environ à une quinzaine d’opérations, (5 ont été lancées sur la période 2013-2014).
 
@@ -3648,7 +3556,6 @@ Une économie de 8,5 % sur le fonctionnement courant a été réalisée entre le
 Les dépenses de personnel ont été exécutées à hauteur de 99,6 %.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2014 Développement des entreprises et du tourisme OPÉRATEURS Programme n° 134 103 -->
 
 Les « autres subventions » sont inférieures de 40 % par rapport à la prévision en raison du décalage temporel dans la remise de certaines études cofinancées par les collectivités locales.
 
@@ -3704,7 +3611,6 @@ Avertissement
 L’établissement a procédé en 2014 à des recrutements complémentaires dans le cadre des arbitrages rendus par le Gouvernement lors de l’élaboration du COP 2013-2015 et conformément à la notification faite par le directeur général des entreprises.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Développement des entreprises et du tourisme Programme n° 134 OPÉRATEURS PLR 2014 -->
 
 Ces recrutements complémentaires ont été au nombre de 2 en 2014 sur les 5 prévus au COP. Les 3 derniers recrutements seront effectués courant 2015.
 
@@ -3759,7 +3665,6 @@ Le Fonds national de promotion du commerce et de l’artisanat (FNPCA) est un é
 Charges de personnel : la consommation des crédits s’élève à 281 k€.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2014 Développement des entreprises et du tourisme OPÉRATEURS Programme n° 134 105 -->
 
 Il convient de noter que depuis l’exercice 2012, la taxe affectée au FNPCA est plafonnée à 9 910 k€. Si la taxe affectée perçue est supérieure à ce plafond, l’excédent est reversé au budget général de l’État. En 2014. Les recettes présentent une plus-value de 35 380 €.
 
@@ -3805,7 +3710,6 @@ L’INPI a pour objectif de devenir, dans un contexte d’économie mondialisée
 Le contrat d’objectifs et de performance de l’INPI a été signé le 3 juillet 2013 par les Ministres de Tutelles, le Président du Conseil d’Administration et le Directeur Général.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Développement des entreprises et du tourisme Programme n° 134 OPÉRATEURS PLR 2014 -->
 
 Après une exécution 2013 qui portait les premiers effets des ambitions de l’établissement, l’exécution 2014 consacre pleinement ces ambitions que sont la conception de nouveaux services créateurs de valeur pour les entreprises avec des procédures simplifiées, le développement des relations avec les entreprises et les partenaires institutionnels, l’accompagnement de la montée en compétence des collaborateurs et la garantie de services fiables et de qualité dans le cadre d’une démarche de responsabilité sociétale et environnementale.
 
@@ -3860,7 +3764,6 @@ Les recettes de subvention correspondent d’une part, aux conventions signées 
 Les dépenses d’investissement s’élèvent à 10,24 M€ contre 4,76 M€ en 2013 et concernent:
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2014 Développement des entreprises et du tourisme OPÉRATEURS Programme n° 134 107 -->
 
 - Les dépenses en informatique ressortent à 7,4 M€ en hausse de 4,65 M€ (2,75 M€ / +269 %) par rapport à 2013. Les projets visent à répondre aux objectifs du contrat d’objectifs et de performance en offrant un meilleur service aux déposants et en simplifiant les processus internes par la dématérialisation ;
 
@@ -3896,7 +3799,6 @@ Avertissement
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) La prévision 2014 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2014 ou, le cas échéant, en Loi de finances rectificatives 2014.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Développement des entreprises et du tourisme Programme n° 134 OPÉRATEURS PLR 2014 -->
 
 ### LNE - Laboratoire national de métrologie et d'essais
 
@@ -3954,7 +3856,6 @@ L’écart de 380 k€ entre les crédits votés en LFI et les crédits versés 
 (1) soumis à l'approbation du conseil d'administration
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2014 Développement des entreprises et du tourisme OPÉRATEURS Programme n° 134 109 -->
 
 ### Compte de résultat
 
@@ -3995,7 +3896,6 @@ Les dépenses de fonctionnement n’incluent pas les amortissements et provision
 Les effectifs réalisés fin 2014 enregistrent un écart de -10 ETP par rapport aux prévisions, malgré une reprise des recrutements au second semestre. L’arrivée à échéance de plusieurs programmes de recherche européens a en effet conduit à une diminution du nombre de chercheurs, que le recrutement de personnes présentant d’autres profils n’a pas permis de compenser.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Développement des entreprises et du tourisme Programme n° 134 OPÉRATEURS PLR 2014 -->
 
 ### UBIFRANCE - Agence française pour le développement international des entreprises
 
@@ -4022,7 +3922,6 @@ Les dépenses d’interventions hors flux VIE s’élèvent à 39,7 M€ en bais
 Par rapport à 2013, les dépenses de personnel en France et à l’étranger 2014 ont diminué de 5,6 M€ (soit -6 %). Plusieurs éléments exceptionnels constatés en 2013 et liés à la prise en compte des recommandations des commissaires aux comptes sont à l’origine de cette baisse. En effet 2013 a été le premier exercice comptable soumis à l’exercice de certification des comptes. C’est dans ce cadre qu’ont été constatés des ajustements concernant le rattachement des charges liées à la prime variable sur objectifs et à la prime de performance (rattachement selon la date de service fait et non de paiement) ainsi que la mise à niveau des dettes provisionnées notamment pour congés payés des SDL à l’étranger.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2014 Développement des entreprises et du tourisme OPÉRATEURS Programme n° 134 111 -->
 
 L’impact de ces ajustements sur les comptes 2013 est de 2,86 M€. Hors éléments exceptionnels, les dépenses de personnel ont diminué de 3 % (-2,73 M€) par rapport à 2013 :
 
@@ -4070,7 +3969,6 @@ A l’étranger, l’enveloppe fonctionnement est en baisse. Deux points expliqu
 (1) soumis à certification du commissaire aux comptes
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Développement des entreprises et du tourisme Programme n° 134 OPÉRATEURS PLR 2014 -->
 
 <!-- tableau id=p112-t144 pages=112 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -4115,7 +4013,6 @@ Avertissement
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) La prévision 2014 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2014 ou, le cas échéant, en Loi de finances rectificatives 2014.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2014 Développement des entreprises et du tourisme ANALYSE DES COÛTS Programme n° 134 113 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -4130,7 +4027,6 @@ La comptabilité d’analyse des coûts est destinée à analyser les coûts des
 ### SCHÉMA DE DÉVERSEMENT ANALYTIQUE DU PROGRAMME
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Développement des entreprises et du tourisme Programme n° 134 ANALYSE DES COÛTS PLR 2014 -->
 
 <!-- tableau id=p114-t199 pages=114 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
@@ -4186,7 +4082,6 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2014 Développement des entreprises et du tourisme ANALYSE DES COÛTS Programme n° 134 115 -->
 
 <!-- tableau id=p115-t352 pages=115 -->
 - **Unité** : (en milliers d’euros)
@@ -4232,7 +4127,6 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Développement des entreprises et du tourisme Programme n° 134 ANALYSE DES COÛTS PLR 2014 -->
 
 ### ANALYSE DES DÉPENSES COMPLÈTES DES ACTIONS DE POLITIQUE PUBLIQUE
 
@@ -4257,7 +4151,6 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 - Les règles de déversement des dépenses en provenance des programmes 218 « Conduite et pilotage des politiques économique et financière », 309 « Entretien des bâtiments de l’État », 333 « Moyens mutualisés des administrations déconcentrées » et 305 « Stratégie économique et fiscale » ont été reconduites.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2014 Développement des entreprises et du tourisme ANALYSE DES COÛTS Programme n° 134 117 -->
 
 ### ANALYSE DES ÉCARTS
 
@@ -4293,7 +4186,6 @@ En 2014, les dépenses directes sont minorées d’un montant cumulé de 630 M�
 Par ailleurs, les charges calculées entrant dans la composition des coûts directs comprennent une reprise de dépréciation de 117 M€ au titre du spectre hertzien. Ce dernier correspond à l’ensemble des fréquences sur lesquelles peuvent opérer les systèmes de radiocommunication. Ces fréquences sont affectées à différentes entités, dont l’Autorité de régulation des communications électroniques et des Postes (ARCEP), qui attribue les fréquences à des opérateurs de télécommunications en contrepartie du versement de redevances. Le spectre hertzien fait partie du domaine public contrôlé par l’État. Une immobilisation incorporelle est reconnue à ce titre et valorisée sur la base des redevances futures actualisées, à percevoir par l’ARCEP. Le spectre hertzien est non amortissable mais peut faire l’objet d’une dépréciation : une dotation est effectivement intervenue en 2013 pour 117 M€, intégralement reprise en 2014, compte tenu de la baisse du taux d’actualisation.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Développement des entreprises et du tourisme Programme n° 134 ANALYSE DES COÛTS PLR 2014 -->
 
 Le spectre hertzien représente 7 343 M€ en valeur brute au 31 décembre 2014.
 
@@ -4302,7 +4194,6 @@ Les charges à payer comprenaient enfin une opération non récurrente de 133 M�
 Il est à noter que, compte tenu des critères retenus pour la CAC, une  écriture comptable de reprise de provision liée à l’intégration du Fonds d'Intervention pour les Services, l’Artisanat et le Commerce (FISAC) dans les comptes de l’État, en tant que fonds sans personnalité morale, n’est pas prise en compte dans les coûts directs pour un montant de 21,4 M€.
 
 <!-- p. 119 -->
-<!-- entete-page: PROGRAMME 220 -->
 
 # Statistiques et études économiques
 
@@ -4321,7 +4212,6 @@ Il est à noter que, compte tenu des critères retenus pour la CAC, une  écritu
 <!-- /sommaire -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Statistiques et études économiques Programme n° 220 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -4348,7 +4238,6 @@ Par ailleurs, l’Insee a engagé une démarche stratégique à l’horizon 2025
 - la déclinaison (de juillet à décembre 2015).
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2014 RAPPORT ANNUEL DE PERFORMANCES Statistiques et études économiques Programme n° 220 121 -->
 
 Son caractère participatif est une des caractéristiques de la démarche, avec notamment une consultation de l’ensemble des agents à l’été 2014 (plus de la moitié ont répondu), le fonctionnement de groupes de travail sur des thèmes variés (statistique européenne, nouvelles données et sources statistiques, usages des statistiques, production et qualité, transmission des savoirs et des compétences, adaptation des applications informatiques,…) et la mise en place d’un site extranet dédié permettant à tous les agents de s’informer et de s’exprimer sur le sujet. Le lancement de cette démarche a été l’occasion de faire le bilan du moyen terme précédent et des principales opérations relevant des quatre objectifs d’Ambition 2015 menées à terme ou en cours de finalisation :
 
@@ -4369,7 +4258,6 @@ L’Insee travaille au quotidien avec Eurostat et ses homologues de l’Union eu
 Les efforts pour réduire et mieux répartir la charge de réponse aux enquêtes entreprises se sont encore accentués. L’Insee participe au programme « Dites-le-nous une fois » lancé fin 2012. Le principe général est de faire que l’administration ne demande qu’une fois chaque renseignement. L’Insee conçoit un projet Coltrane (Collecte Transversale d’Enquêtes) qui rassemblera à terme toutes les enquêtes auprès des entreprises du système statistique public. La réponse en ligne sera facilitée pour les entreprises qui, à partir d’un mot de passe unique, pourront accéder à un système d’assistance en cas de difficulté. Des contrôles dynamiques permettront de vérifier la cohérence de la saisie avec les données antérieures. La qualité des données en sera améliorée. Une version plus avancée de Coltrane sera utilisée dès 2015 pour l’enquête trimestrielle sur l’activité et les conditions d’emploi de la main-d’œuvre réalisée par la direction statistique du ministère chargé du Travail.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Statistiques et études économiques Programme n° 220 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 En 2014, l’Institut s’est attaché à mieux coordonner les échantillons des différentes enquêtes afin qu’une même entreprise ne soit pas sollicitée trop fréquemment. En particulier, de nouvelles dispositions d’allègement ont été prises en direction des entreprises de moins de 10 salariés : celles-ci ne seront pas sollicitées plus d’une fois dans la même année pour des enquêtes obligatoires non liées à un règlement européen.
 
@@ -4403,7 +4291,6 @@ Des progrès ont été réalisés en matière de diffusion : création d’une n
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Statistiques et études économiques Programme n° 220 123 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4437,7 +4324,6 @@ Sources des données :
 L’indicateur traduit les engagements de qualité et de rapidité dans la diffusion de données économiques à Eurostat. Il s’agit de résultats de comptabilité nationale et d’indices économiques conjoncturels. Les échéances pour la diffusion des résultats des comptes nationaux ont été tenues en 2014. Les transmissions de chaque trimestre ont été faites dans les délais, raccourcis cette année, exigés par nos engagements européens : à compter du 1er septembre 2014, les envois des comptes d’exploitation et des tableaux Population et emploi sont anticipés de 70 à 60 jours et ceux des comptes d’agents, de 90 à 85 jours. Les indices économiques conjoncturels ont été envoyés cette année à Eurostat aux dates prévues par les engagements européens. Le processus de production de ces indices est très tendu et reste en particulier soumis aux aléas de la transmission informatique des sources externes. C’est ainsi qu’un retard de livraison des données fiscales a entraîné un retard de 2 jours pour la publication des Informations Rapides présentant les indices de chiffres d’affaires du mois de référence janvier. Un communiqué de presse expliquait les raisons de ce retard. Néanmoins les données ont été transmises dans les temps à Eurostat.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Statistiques et études économiques Programme n° 220 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ### OBJECTIF N° 2 Traiter l'enquête de recensement dans les délais qui assurent la qualité
 
@@ -4462,7 +4348,6 @@ L’indicateur mesure le taux d’achèvement des trois phases du processus de r
 En 2014, les trois phases se sont déroulées conformément au calendrier prévisionnel. La saisie des 21 lots constitués était achevée par le prestataire et validée par l’Insee dans les délais attendus. Depuis 2012, l’Insee étend l’expérimentation de la collecte par Internet : après deux années de test sur un nombre limité de communes (14 en 2012, 46 en 2013), la réponse par Internet a été proposée pour la campagne 2014 à une zone complète de supervision dans chaque Direction régionale, soit 412 communes en tout. La généralisation à tout le territoire est prévue dès la campagne 2015. Les outils de traitement et de contrôle rénovés seront mis en production seulement pour la campagne 2016. Pour la campagne 2014, les processus et les outils de collecte intégrant ce nouveau mode de réponse étaient déjà bien rodés et les chaînes de traitement post-collecte avaient été adaptées ; il était particulièrement important que les délais du processus soient respectés dans cette phase transitoire pour que l’Institut continue à être en mesure de respecter ses engagements en termes de diffusion des populations légales.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Statistiques et études économiques Programme n° 220 125 -->
 
 ### OBJECTIF N° 3 Alléger la charge de réponse des entreprises aux enquêtes statistiques
 
@@ -4507,7 +4392,6 @@ Commentaires techniques
 La construction de l’indicateur s’appuie sur les données collectées depuis 2006 dans le cadre de la LOLF. L’année 2006 sert ainsi d’année de référence, l’indicateur étant calculé en euros constants pour les années suivantes.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Statistiques et études économiques Programme n° 220 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Le numérateur reflète les coûts totaux pour la collecte. Ces coûts observés comprennent les rémunérations – y compris charges sociales - des personnels Insee (concepteurs, informaticiens, enquêteurs, autres agents des directions régionales). Ils incluent également les coûts de fonctionnement (frais d’affranchissement, de téléphone, de transmission des données et de déplacements).
 
@@ -4524,7 +4408,6 @@ Les enquêteurs rencontrent des difficultés croissantes pour réaliser les enqu
 Il n’y aura pas de module ad-hoc en 2015, ce qui pourrait mécaniquement faire baisser le niveau d’efficience de l’enquête. Le seul levier d’action possible est donc l’amélioration des taux de réponse. Une mission sur la qualité des enquêtes auprès des ménages a été menée en 2014 ; des recommandations ont été exprimées pour dégager des gains d’efficience, dans certains cas à court terme. Les établissements régionaux cherchent eux aussi par de nouvelles organisations, par un dialogue plus performant avec les enquêteurs à faire remonter les taux de réussite et notamment ceux de l’enquête emploi dont les résultats sont particulièrement attendus et commentés.
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Statistiques et études économiques Programme n° 220 127 -->
 
 ### OBJECTIF N° 5 Améliorer la mesure des performances économiques et du progrès social
 
@@ -4577,7 +4460,6 @@ Source des données : Insee – site internet.
 Dans un souci de simplification du suivi de la performance, l’indicateur n’a pas été repris dans le projet annuel de performance 2015 du programme. L’Insee poursuivra cependant ses investissements dans ce domaine. Il devrait publier des indicateurs d’inégalité de revenu et de pauvreté au niveau local, ainsi qu’une nouvelle décontraction du compte des ménages par catégorie. Des publications généralistes sur le logement seront également réalisées à partir de l'exploitation de l'enquête Logement de 2013.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Statistiques et études économiques Programme n° 220 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4628,7 +4510,6 @@ Dans un souci de simplification du suivi de la performance, l’indicateur n’a
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Statistiques et études économiques Programme n° 220 129 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4671,7 +4552,6 @@ Dans un souci de simplification du suivi de la performance, l’indicateur n’a
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Statistiques et études économiques Programme n° 220 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p130-t237 pages=130 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4700,7 +4580,6 @@ Dans un souci de simplification du suivi de la performance, l’indicateur n’a
 (*) y.c. FDC et ADP
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Statistiques et études économiques Programme n° 220 131 -->
 
 <!-- tableau id=p131-t237 pages=131 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -4713,7 +4592,6 @@ Dans un souci de simplification du suivi de la performance, l’indicateur n’a
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Statistiques et études économiques Programme n° 220 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4765,7 +4643,6 @@ Dans un souci de simplification du suivi de la performance, l’indicateur n’a
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Statistiques et études économiques Programme n° 220 133 -->
 
 <!-- tableau id=p133-t256 pages=133 -->
 - **Titre** : OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
@@ -4806,7 +4683,6 @@ Dans un souci de simplification du suivi de la performance, l’indicateur n’a
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4849,7 +4725,6 @@ Les actions n°01 « Infrastructure Statistique », n°02 « Information sur les
 Le PLF 2014 prévoyait 461,9 M€ en AE et 457,5 M€ en CP (hors fonds de concours et attribution de produits). Des amendements parlementaires à hauteur de -0,4 M€ sur les crédits hors titre 2 en AE et en CP et de -0,2 M€ en AE et en CP sur les crédits du titre 2 ont ramené les crédits ouverts par la LFI à 461,3 M€ en AE et 456,9 M€ en CP.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 135 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -4892,7 +4767,6 @@ Elles ont été annulées à hauteur de 1,8 M€ en AE et en CP pour les crédit
 Aucun mouvement de fongibilité asymétrique n’est intervenu.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p136-t148 pages=136 -->
 - **Titre** : DÉPENSES DE PERSONNEL
@@ -4942,7 +4816,6 @@ Entre 2013 et 2014, l’évolution de la consommation à périmètre constant es
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 137 -->
 
 <!-- tableau id=p137-t150 pages=137 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -4984,7 +4857,6 @@ Le nombre de départs constatés en 2014 est supérieur aux prévisions de dépa
 Le PAP 2014 prévoyait pour mémoire 246 entrées. In fine, les mouvements réellement intervenus en 2014 s’élèvent, hors transferts, à 371 ETP, récapitulés ci-dessous. Cet écart est principalement dû au fort taux de remplacement des enquêteurs dont l'importance avait été sous-estimée.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p138-t114 pages=138 -->
 | (en ETP) | Catégorie A+ | Catégorie A | Catégorie B | Catégorie C | Total |
@@ -5028,7 +4900,6 @@ Le solde entrées/sorties s’établit donc à -79 ETP en 2014 dont +17 ETP pour
 Les emplois en administration centrale comprennent les agents en poste sur les sites de Malakoff ainsi que ceux en poste au centre de formation de l'Insee à Libourne et ceux du centre statistique de Metz. La montée en charge du centre statistique de Metz explique que les effectifs en ETP des emplois classés en administration centrale (-0,9 % sur l'année) décroît plus lentement que celle des emplois en services régionaux (-7,7 % sur l'année).
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 139 -->
 
 <!-- tableau id=p139-t136 pages=139 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -5069,7 +4940,6 @@ Le ratio gestionnaire/effectifs gérés, pour l'année 2014 est relativement sta
 (1) MAD : mise à disposition (2) CLD : congés de longue durée
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p140-t138 pages=140 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -5121,7 +4991,6 @@ La ligne « Autres variations des dépenses de personnel » résulte de la mise 
 En 2014, les coûts moyens indiciaires et indemnitaires d’entrées/sorties par catégorie d’emplois (hors contribution employeur au compte d’affectation spéciale « pensions » et hors prestations sociales) sont présentés dans le tableau supra.
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 141 -->
 
 Pour la catégorie A+, les coûts d'entrée et de sortie caractérisent principalement la politique d'essaimage entre l'Institut et les services statistiques ministériels et autres organismes qui se traduit par des mouvements similaires par rapport aux années précédentes. Pour les catégories A et B, les coûts d'entrée et de sortie sont légèrement plus élevés que ceux inscrits dans le PAP 2014, la différence entre la prévision et l'exécution concernant les coûts d'entrée et de sortie est liée essentiellement à l'impact des mouvements au profit du centre statistique de Metz.
 
@@ -5151,7 +5020,6 @@ Au regard de l’enveloppe prévue en LFI 2014, les principales mesures catégor
 Un glissement vieillesse technicité (GVT) négatif de -2 840 582 € représente l’économie naturelle due à l’écart des rémunérations entre les agents sortants et entrants. Depuis le PLF 2013, l’économie est réalisée sur l’ensemble des sortants. Le solde de l’économie liée aux flux d’entrées et de sorties du programme figure dans la valorisation du schéma d’emplois. Par ailleurs, les personnels du programme ont connu une évolution de leur rémunération liée au GVT positif (effet de carrière). Cette évolution du GVT positif des agents présents s’est élevée à 2 995 131 € en 2014 et correspond à un taux de 1,1 % (de la masse salariale hors CAS). L’écart avec le montant provisionné, soit -487 564 €, s’explique d'une part par un GVT positif inférieur à la prévision et d'autre part par un impact moins important que prévu de l'effet de noria.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p142-t138 pages=142 -->
 - **Titre** : CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
@@ -5193,7 +5061,6 @@ En 2014, les crédits consommés au titre des prestations sociales ont représen
 L’action sociale (aide aux familles, logement, restauration, secours…) est portée par le Secrétariat général ; les principaux dispositifs, montants et bénéficiaires sont présentés dans le RAP du programme 218 « Conduite et pilotage des politiques économiques et financières » de la mission « Gestion des finances publiques et des ressources humaines ».
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 143 -->
 
 <!-- tableau id=p143-t161 pages=143 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -5229,7 +5096,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -5240,7 +5106,6 @@ Les restes à payer actifs concernent principalement des baux privés pour 7,5 M
 Par ailleurs, le montant des charges à payer s’élève à 3,9 M€, quasiment stable par rapport à 2013.
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 145 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5286,7 +5151,6 @@ Les dépenses relatives au recensement de la population, qui intègrent dans Cho
 - 0,4 M€ en AE et en CP pour des dépenses diverses (mobilier, fournitures, formation, téléphonie, communication).
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### DÉPENSES DE FONCTIONNEMENT ET D’INFORMATIQUE HORS RECENSEMENT (2,1 M€ EN AE ET 5,1 M€ EN CP)
 
@@ -5331,7 +5195,6 @@ Les dépenses d’investissement de cette action sont des dépenses informatique
 Ce poste comprend la dotation forfaitaire versée aux communes pour le recensement de la population. Cette dotation tient compte du volume de collecte de chaque commune ; ainsi, le calcul de la dotation forfaitaire est fondé sur la population de la commune et le nombre de ses logements. En 2014, a également été réalisé le recensement quinquennal de Nouvelle-Calédonie. Les dépenses se décomposent en 22,1 M€ pour la dotation versée aux communes de métropole et des DOM et 2,1 M€ de financement du recensement de Nouvelle-Calédonie.
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 147 -->
 
 <!-- tableau id=p147-t175 pages=147 -->
 - **Titre** : ACTION N° 02 Information sur les entreprises et synthèses économiques
@@ -5372,7 +5235,6 @@ Les statistiques structurelles représentent la part la plus importante des dép
 Il faut noter que certaines dépenses sont susceptibles d’être rattachées par défaut à l’action « Soutien », lorsqu’il s’agit de facturation globale, notamment pour l’affranchissement, la téléphonie mobile ou encore des frais de déplacement.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p148-t150 pages=148 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -5417,7 +5279,6 @@ L’acquisition des données issues de sources administratives constitue le post
 - dépenses informatiques : 0,3 M€ en AE et en CP ;
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 149 -->
 
 - autres frais de fonctionnement courant comme l’impression de documents et les abonnements, l’achat de mobilier et de fournitures, les frais de réception et de formation : 0,5 M€ en AE et 0,6 M€ en CP.
 
@@ -5457,7 +5318,6 @@ Cette action regroupe l’ensemble des fonctions  de nature transverse, à savoi
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Les dépenses de fonctionnement au titre de cette action s’élèvent à 37 M€ en AE et 36,5 M€ en CP. La consommation d'AE est à corriger du montant des retraits d'engagements juridiques basculés en fin de gestion de 1,4 M€. La dépense réelle en AE s'élève donc à 38,4 M€ inférieure à la prévision inscrite au PAP en raison du report en 2015 de la signature du bail du bâtiment intercalaire du centre statistique de Metz. Les dépenses se répartissent en cinq grandes catégories :
 
@@ -5507,7 +5367,6 @@ Les dépenses d’investissement se montent à 3,6 M€ en AE et 3,7 M€ en CP 
 Les immobilisations corporelles et incorporelles informatiques se montent à 3,3 M€ en CP dont 1,7 M€ pour la mise en place du centre d’exploitation informatique au centre statistique de Metz. Les autres immobilisations, non informatiques pour un montant de 0,4 M€ en CP concernent des travaux immobiliers sur différents sites du parc immobilier de l’Insee.
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 151 -->
 
 <!-- tableau id=p151-t150 pages=151 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -5548,7 +5407,6 @@ Les dépenses de fonctionnement de cette action s’élèvent à 0,5 M€ en AE 
 Les dépenses sont pour l’essentiel, des dépenses d’impression, d’affranchissement, de documentation et d’études pour 0,27 M€ en AE et 0,23 M€ en CP, ainsi que des frais de déplacement pour 0,2 M€ en AE et CP.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Statistiques et études économiques Programme n° 220 ANALYSE DES COÛTS PLR 2014 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -5577,7 +5435,6 @@ La comptabilité d’analyse des coûts est destinée à analyser les coûts des
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2014 Statistiques et études économiques ANALYSE DES COÛTS Programme n° 220 153 -->
 
 ### PRÉSENTATION DES DÉPENSES COMPLÈTES
 
@@ -5630,7 +5487,6 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 La méthodologie employée pour la LFI 2014 et le RAP 2013 a été reconduite.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Statistiques et études économiques Programme n° 220 ANALYSE DES COÛTS PLR 2014 -->
 
 ### ANALYSE DES ÉCARTS
 
@@ -5658,7 +5514,6 @@ La comptabilité patrimoniale est une comptabilité en droits constatés qui ref
 L’écart entre coûts directs et dépenses directes apparaît peu significatif sur ce programme.
 
 <!-- p. 155 -->
-<!-- entete-page: PROGRAMME 305 -->
 
 # Stratégie économique et fiscale
 
@@ -5677,7 +5532,6 @@ L’écart entre coûts directs et dépenses directes apparaît peu significatif
 <!-- /sommaire -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Stratégie économique et fiscale Programme n° 305 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -5706,7 +5560,6 @@ Enfin, le réseau international de la DG Trésor, qui fait l’objet d’une ada
 L’actualité fiscale a été riche en 2014 et a fortement mobilisé la direction de la législation fiscale.
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2014 RAPPORT ANNUEL DE PERFORMANCES Stratégie économique et fiscale Programme n° 305 157 -->
 
 Les dispositifs élaborés ont largement contribué à la politique du logement avec la prolongation et l’extension du prêt à taux zéro ou l'aménagement de la réduction d'impôt sur le revenu en faveur de l’investissement locatif intermédiaire pour des acquisitions, constructions et souscriptions réalisées à compter du 1er septembre 2014. La réforme du régime d'imposition des plus-values immobilières de cession de terrains à bâtir à compter de la même date ainsi que l'exonération des plus-values immobilières lors de la cession de biens immobiliers à tout acquéreur s'engageant à réaliser des logements sociaux visent en outre à fluidifier le marché.
 
@@ -5742,10 +5595,8 @@ En parallèle, elle a poursuivi l'amélioration de son réseau de conventions fi
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Stratégie économique et fiscale Programme n° 305 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Stratégie économique et fiscale Programme n° 305 159 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5781,7 +5632,6 @@ L’indicateur repose sur les prévisions de croissance et d’inflation du Gouv
 Les instituts de conjonctures dont le consensus des prévisions est retenu, en tant que membres de la Commission économique de la Nation, pour la comparaison avec les chiffres du Gouvernement, étaient les suivants en 2013 pour le RESF 2014 : Bank of America Merrill-Lynch, La Banque Postale, Barclays, BIPE, BNP-Paribas, Caisse des Dépôts, Citi, COE-Rexecode, Deutsche Bank, Euler Hermes, Exane, GAMA, Goldman Sachs, HSBC, Morgan Stanley, Natixis, OFCE, Société Générale et UBS.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Stratégie économique et fiscale Programme n° 305 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ### INDICATEUR 1.2 Fiabilité des prévisions de recettes fiscales
 
@@ -5824,7 +5674,6 @@ En 2012, la croissance a été affectée par la dégradation des conditions fina
 Très rapidement, le Gouvernement a tenu compte du caractère plus durable que prévu de cette dégradation des comportements qui frappait des économies encore convalescentes après la crise de 2008-2009, révisant sa prévision de croissance à +1,0 % durant la discussion budgétaire, puis ultérieurement à +0,5 % (au mois de février 2012). Enfin, en juillet 2012, prenant acte de l’atonie de la demande mondiale, le Gouvernement a revu la prévision de croissance pour 2012 à +0,3 %, chiffre proche de la moyenne des instituts de conjoncture à l’automne 2012 et proche du résultat annoncé par l’Insee en février 2013. A l’instar de la situation en 2009, l’amplitude de la dégradation a surpris l’ensemble des économistes de banques et d’instituts, dont les estimations de croissance pour 2012 ont été régulièrement revues en baisse, passant d’un niveau de l’ordre de +2,0 % en mai 2012 à un niveau quasi nul en fin d’année. L’Insee estime finalement la croissance du PIB à +0,3 % en 2012.
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Stratégie économique et fiscale Programme n° 305 161 -->
 
 En 2013, la récession observée dans la zone euro à l’hiver 2013-2014 et le ralentissement concomitant de l’activité en France n’ont pas permis d’atteindre la croissance envisagée dans la prévision en date de septembre 2012, bien que l’activité ait de nouveau bien mieux résisté en France que dans la zone euro. S’y est ajouté l’effet de l’appréciation de l’euro à partir de la mi-2012. Constatant la faiblesse de l’activité à l’hiver, le Gouvernement a donc ajusté sa prévision dès le Programme de stabilité en avril 2013, prévoyant alors une croissance de +0,1 % en 2013.
 
@@ -5845,7 +5694,6 @@ La prévision 2013 effectuée en PLF 2014 est confirmée, l’écart étant de 0
 Le montant porté dans la colonne « réalisation 2014 » est un résultat provisoire.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Stratégie économique et fiscale Programme n° 305 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ### OBJECTIF N° 2 Contribuer à l'accessibilité et à la clarté de la norme fiscale et accélérer la production des textes d'application de la législation fiscale
 
@@ -5891,7 +5739,6 @@ Le nombre important de textes et de commentaires à publier ainsi que leur compl
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Stratégie économique et fiscale Programme n° 305 163 -->
 
 Commentaires techniques
 
@@ -5944,7 +5791,6 @@ Source des données : DG Trésor
 Le taux de retour (nombre de questionnaires retournés sur nombre d’études comparatives évaluées) est un élément essentiel d’appréciation des résultats de cet indicateur. Son amélioration constanterésulte d’une implication forte du service concerné sur la relance des commanditaires d’études afin de les inciter à répondre au questionnaire (79 % en 2014, contre 78 % en 2013 et 65 % en 2012).
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Stratégie économique et fiscale Programme n° 305 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 L’objectif d’un taux de satisfaction de 95 % intègre l’éventualité d’un retour négatif. La cible ne serait pas atteinte dès lors que deux commanditaires d’étude comparative internationale indiqueraient leur insatisfaction.
 
@@ -5989,7 +5835,6 @@ Le délai moyen de traitement sur l’ensemble de la procédure mesure le temps 
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Stratégie économique et fiscale Programme n° 305 165 -->
 
 Commentaires techniques
 
@@ -6030,7 +5875,6 @@ Pour l’indicateur 5.2 La loi du 26 juillet 2013 de séparation et de régulati
 Pour l’indicateur 5.3 Le résultat obtenu pour 2014 est en amélioration par rapport à la prévision révisée. Le coût de traitement d’un dossier est en baisse sensible par rapport à 2013 (-1,4 %) confirmant ainsi la tendance observée depuis 2011. Cette baisse substantielle s’explique par les gains de productivité des services de la Banque de France cumulés à un fort effet volume (augmentation importante du nombre de dossiers traités en 2014), conséquence des circuits de traitement courts résultant de la mise en œuvre de la nouvelle loi bancaire et de la suppression de la phase de réexamen qui implique qu’un même dossier soit susceptible de faire l’objet d’un second dépôt.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Stratégie économique et fiscale Programme n° 305 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -6073,7 +5917,6 @@ Pour l’indicateur 5.3 Le résultat obtenu pour 2014 est en amélioration par r
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Stratégie économique et fiscale Programme n° 305 167 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -6112,7 +5955,6 @@ Consommations sur le titre 4 : 9
 Consommations sur le titre 4 : 9
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Stratégie économique et fiscale Programme n° 305 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p168-t237 pages=168 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -6153,7 +5995,6 @@ Consommations sur le titre 4 : 9
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Stratégie économique et fiscale Programme n° 305 169 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -6208,7 +6049,6 @@ Consommations sur le titre 4 : 9
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Stratégie économique et fiscale Programme n° 305 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p170-t292 pages=170 -->
 - **Titre** : OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
@@ -6245,7 +6085,6 @@ Consommations sur le titre 4 : 9
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Stratégie économique et fiscale Programme n° 305 171 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES3
 
@@ -6272,20 +6111,16 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Stratégie économique et fiscale Programme n° 305 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Stratégie économique et fiscale Programme n° 305 171 -->
 
 [^3]: 3 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Stratégie économique et fiscale Programme n° 305 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 [^4]: 4 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2014 ou 2013) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Stratégie économique et fiscale Programme n° 305 173 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6328,7 +6163,6 @@ Les crédits ouverts par la loi de finances initiale, soit 491 589 322 € en AE
 -reports de 2 581 967 € en AE et de 3 359 091 € en CP de l’exercice 2013 à 2014 par arrêtés du 27 mars 2014 ; - transfert entrant de 275 545 € de crédits de titre 2 depuis le programme 144 « Environnement et prospective de la politique de la Défense » porté par le Ministère de la Défense destiné à assurer une activité mutualisée auprès de la DG Trésor (décret n° 2014-1198 du 17 octobre 2014) ; - annulation de 6 495 890 € en AE et CP par la loi de finances rectificative n° 2014-891 du 8 août 2014 ; - annulation de 4 679 806 € en AE et CP de crédits de titre 2 et de 9 333 089 € en AE et de 11 110 213 € en CP de crédits hors-titre 2 par la loi de finances rectificative n° 2014-1655 du 29 décembre 2014.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -6372,7 +6206,6 @@ Les crédits ouverts par la loi de finances initiale sur le programme 305 pour 2
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Stratégie économique et fiscale Programme n° 305 175 -->
 
 Précisions méthodologiques
 
@@ -6430,7 +6263,6 @@ La structure des emplois du programme se caractérise en gestion par une prédom
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 dont contractuels (par rapport au total des sorties) 12 12 111 135
 
@@ -6487,7 +6319,6 @@ La consommation des emplois du programme pour 2014, soit 1 635 ETPT, se ventile 
 - L’action n° 02 (« Développement international de l'économie française») comporte 777 ETPT, soit 48 % des ETPT du programme ;
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Stratégie économique et fiscale Programme n° 305 177 -->
 
 - L’action n° 03 (« Élaboration de la législation fiscale ») comporte 181 ETPT, soit 11 % des ETPT du programme.
 
@@ -6544,7 +6375,6 @@ Pour mémoire, le ratio gérants-gérés du programme 305 ne recouvre que les ef
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 La consommation de masse salariale - hors cotisation au CAS Pensions - du programme s’est élevée à 119,57 M€ en 2014.
 
@@ -6586,7 +6416,6 @@ Le poste « Autres variations de dépenses de personnels » se ventilent de la f
 Pour la catégorie A+, la différence observée s’explique notamment par des mouvements dans les postes de directions qui n’avaient pas été prévus initialement. Pour la catégorie A, la baisse observée chez les agents entrants s’explique par la baisse de l’indemnité de résidence à l’étranger (IRE). Cette baisse n’est pas visible chez les agents sortants car elle est compensée par la très grande expérience des agents sortants en 2014. Sur l’année, les coûts moyens des agents sont de 138 936 € pour un agent de catégorie A+, 85 260 € pour un agent de catégorie A, 51 741 € pour un agent de catégorie B et 25 692 € pour un agent de catégorie C.
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Stratégie économique et fiscale Programme n° 305 179 -->
 
 Ces coûts s’entendent rémunérations indiciaires, indemnitaires et cotisations comprises, mais hors contribution employeur au CAS « Pensions » et hors prestations sociales.
 
@@ -6628,7 +6457,6 @@ Le GVT négatif, économie réalisée du fait de l’écart des rémunérations 
 L’évolution de la consommation entre 2013 et 2014, de +5 %, est liée aux cotisations portant sur les facteurs d’évolution de la masse salariale récapitulés dans le tableau détaillant l’exécution 2014 ainsi qu’à l’opération concernant le taux du CAS Pensions civils intervenue au mois de décembre 2013. Par ailleurs, l’écart avec le montant prévu en LFI 2014 au titre du CAS, soit -550 690 €, s’explique par une moindre consommation de la masse salariale globale due notamment à des décalages calendaires dans les recrutements. Le montant de la cotisation employeur à la Caisse nationale d’allocations familiales pour les personnels titulaires et non-titulaires du ministère (taux de 5,25 %) a été de 1,82 M€. Le montant de la cotisation employeur au Fonds national d’aide au logement (FNAL) a été de 0,23 M€.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p180-t138 pages=180 -->
 - **Titre** : PRESTATIONS SOCIALES
@@ -6661,7 +6489,6 @@ En 2014, 770 285 € ont été consommés au titre des prestations sociales. Il 
 Les dépenses d’action sociale (aide aux familles, logement, restauration, secours) sont portées par le Secrétariat général des ministères économiques et financiers ; les principaux dispositifs, montants et bénéficiaires sont présentés dans le RAP du programme 218 « Conduite et pilotage des politiques économiques et financières. » de la mission « Gestion des finances publiques et des ressources humaines ».
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Stratégie économique et fiscale Programme n° 305 181 -->
 
 <!-- tableau id=p181-t161 pages=181 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -6697,7 +6524,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -6710,7 +6536,6 @@ Les restes à payer s’élèvent à 4,7M€. Les restes à payer qui se traduir
 - 100 628 € pour les dépenses de l’AFT ; – 66 935 € sur les dépenses relatives au fonctionnement de la DG Trésor. – Aucun paiement n’interviendra au-delà du 31 décembre 2015. Le solde de 1 404 460 € qui apparaît dans le tableau ne donnera pas lieu à un paiement et fera l’objet d’une régularisation.
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Stratégie économique et fiscale Programme n° 305 183 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -6755,7 +6580,6 @@ Au titre de cette action, 677 ETPT ont été consommés répartis en 257 ETPT d�
 Aux termes de l’article L.141-7 du code monétaire et financier, l’État rémunère à la Banque de France les prestations qu’elle effectue pour son compte, sur la base de la couverture des coûts qu’elle engage dans l’exercice des missions d’intérêt général qui lui sont confiées. Les sept conventions techniques signées dans ce cadre concernent le secrétariat des commissions pour le traitement du surendettement, la tenue du compte du Trésor, la mise en circulation des monnaies métalliques, l’appui à la gouvernance de la zone franc, la gestion des accords de consolidation des dettes des États étrangers, les adjudications de valeurs du Trésor et enfin, la gestion du fichier central des chèques, étant précisé que cette dernière mission est financée par une contribution des établissements de crédits.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Le contrat de performance signé le 21 décembre 2011 entre l’État et la Banque de France prévoit la fixation d’un objectif de rémunération convenu entre les parties. La rémunération versée à la Banque en 2014 s’est établie à 290 M€. Les coûts afférents s’inscrivent dans une tendance baissière favorisée par la mise en place de réformes. En effet, la modernisation de la gestion du surendettement a été poursuivie en 2014 avec notamment une diminution des effectifs affectés à la gestion du surendettement et la mise en œuvre de la loi n°2013-672 du 26 juillet 2013 de séparation et de régulation des activités bancaires qui a introduit de nouvelles dispositions visant à simplifier et à accélérer la procédure. En outre, des économies ont pu être réalisées en 2014 sur la tenue du compte du Trésor grâce à la mise en place de nouveaux outils informatiques.
 
@@ -6798,7 +6622,6 @@ Les autres dépenses de la DG Trésor recouvrent principalement des remboursemen
 Les dépenses de l’Autorité des normes comptables (ANC) se sont élevées à 1,40 M€ en AE et 1,38 M€ en CP. Elles recouvrent principalement les contributions à l’International Accounting Standards Board (1 M€) et à l’European Financial Reporting Advisory Group (0,35 M€). Le solde correspond à des financements d’études.
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Stratégie économique et fiscale Programme n° 305 185 -->
 
 Ces dépenses sont financées par voie de fonds de concours. En 2014, le montant des crédits rattachés sur ce fonds de concours s’est élevé à 1,40 M€.
 
@@ -6844,7 +6667,6 @@ Les dépenses d’intervention du programme recouvrent les participations de l�
 Au titre de cette action, 777 ETPT ont été consommés répartis en 124 ETPT d’agent de catégorie A+, 214 ETPT d’agent de catégorie A, 52 ETPT d’agent de catégorie B et 387 ETPT d’agent de catégorie C dont 263 ETPT d’agent de droit local (ADL) et 98 ETPT de volontaire international en administration (VIA).
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -6880,7 +6702,6 @@ Les dépenses de fonctionnement de l’action se sont élevées en 2014 à 13,28
 Les dépenses d’investissement pour le réseau de la DG Trésor à l’étranger, effectuées uniquement à l’étranger en 2014, se sont élevées à 0,49 M€ en AE et 0,46 M€ en CP. Ces dépenses recouvrent les achats de véhicules de service dans les services économiques (0,31 M€ en AE et CP), les investissements liés à l’immobilier du réseau (0,14 M€ en AE et CP) et les investissements informatiques (0,05 M€ en AE et 0,01 M€ en CP pour acquisition d’un lot de stations de travail pour développeurs et de logiciels). En 2014, ont été réalisés des travaux immobiliers dans les bureaux à Beyrouth, Jakarta, Luanda et Zagreb et dans le logement de Dublin. La consommation de crédits est inférieure aux prévisions de la LFI, un certain nombre de travaux immobiliers étant finalement imputés, en exécution, sur les dépenses de fonctionnement.
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Stratégie économique et fiscale Programme n° 305 187 -->
 
 <!-- tableau id=p187-t150 pages=187 -->
 - **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
@@ -6918,7 +6739,6 @@ S’agissant de la direction de la législation fiscale, seules les dépenses de
 Au titre de cette action, 181 ETPT ont été consommés répartis en 15 ETPT d’agent de catégorie A+, 129 ETPT d’agent de catégorie A, 16 ETPT d’agent de catégorie B et 21 ETPT d’agent de catégorie C.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Stratégie économique et fiscale Programme n° 305 ANALYSE DES COÛTS PLR 2014 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -6933,7 +6753,6 @@ La comptabilité d’analyse des coûts est destinée à analyser les coûts des
 ### SCHÉMA DE DÉVERSEMENT ANALYTIQUE DU PROGRAMME
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2014 ANALYSE DES COÛTS Stratégie économique et fiscale Programme n° 305 189 -->
 
 <!-- tableau id=p189-t186 pages=189 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
@@ -6985,7 +6804,6 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 <!-- /tableau -->
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Stratégie économique et fiscale Programme n° 305 ANALYSE DES COÛTS PLR 2014 -->
 
 <!-- tableau id=p190-t181 pages=190 -->
 - **Titre** : TABLEAU DE SYNTHÈSE DES RÉSULTATS
@@ -7022,7 +6840,6 @@ Les dépenses salariales ventilées vers les programmes 110, 114, 117, 145 et 13
 Les explications des écarts de déversements entre crédits indirects et dépenses indirectes, liés principalement au déversement du P218 vers les programmes de politique publique, comme le P305, peuvent être consultées dans l’analyse des écarts de la Comptabilité d’Analyse des Coûts du P218.
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2014 ANALYSE DES COÛTS Stratégie économique et fiscale Programme n° 305 191 -->
 
 ### PRÉSENTATION DES COÛTS DIRECTS COMPARÉS AUX DÉPENSES DIRECTES
 
@@ -7050,7 +6867,6 @@ Les charges calculées prises en compte pour la détermination des coûts direct
 Les charges calculées entrant dans la composition des coûts directs contribuent à minorer les dépenses directes de 88 M€ en 2014. En 2014, le montant de 92 M€ comprend essentiellement une opération non récurrente d’un montant de 87 M€. Elle concerne une provision, qui en raison de l’évolution favorable de la jurisprudence, a été reprise sur l’exercice.
 
 <!-- p. 193 -->
-<!-- entete-page: PROGRAMME 405 -->
 
 # Projets industriels
 
@@ -7068,7 +6884,6 @@ Les charges calculées entrant dans la composition des coûts directs contribuen
 <!-- /sommaire -->
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Projets industriels Programme n° 405 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -7091,7 +6906,6 @@ Ce programme vise à accompagner l’investissement des filières industrielles 
 <!-- /tableau -->
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Projets industriels Programme n° 405 195 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -7136,7 +6950,6 @@ Commentaires techniques
 Source des données : EPIC BPI-Groupe Mode de calcul : à l'issue de chaque projet soutenu par un prêt dans le cadre de l'action « Prêts pour l'industrialisation », il est demandé par l’EPIC BPI-Groupe un bilan sur la mise en œuvre du projet soutenu par le prêt, qui intègre une évaluation par l'entreprise du montant de chiffre d'affaires directement lié au projet soutenu. L'indicateur est calculé comme la somme de l'ensemble des chiffres d'affaires associés aux projets soutenus, entre le lancement de l'action et la fin de l'année d'exercice.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Projets industriels Programme n° 405 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -7183,7 +6996,6 @@ Mode de calcul : les valeurs cibles sont calculées sur la base des données his
 Le nombre de robots installés par les entreprises bénéficiaires du programme ne pourra être estimé qu’à partir de 2015. Le chiffre d’affaires développé grâce au déploiement des robots fera l’objet d’une évaluation ex post prévue par la convention passée avec l’opérateur.
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Projets industriels Programme n° 405 197 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -7224,7 +7036,6 @@ Le nombre de robots installés par les entreprises bénéficiaires du programme 
 <!-- /tableau -->
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Projets industriels Programme n° 405 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p198-t237 pages=198 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -7247,7 +7058,6 @@ Le nombre de robots installés par les entreprises bénéficiaires du programme 
 (*) y.c. FDC et ADP
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Projets industriels Programme n° 405 199 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -7282,7 +7092,6 @@ Le nombre de robots installés par les entreprises bénéficiaires du programme 
 <!-- /tableau -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Projets industriels Programme n° 405 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p200-t161 pages=200 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -7317,14 +7126,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Projets industriels Programme n° 405 201 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Le programme 405, créé par la loi n°2013-1278 du 29 décembre 2013 de finances pour 2014 afin d’accompagner l’investissement des filières industrielles dans les projets qui permettront le développement de la base productive nationale, a été mis en extinction fin 2014, comme tous les programmes de la deuxième vague des investissements d’avenir. L’intégralité des engagements de l’État à hauteur de 420 M€ ont été couverts par des crédits de paiement. Il n’existe aucun reste à payer.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Projets industriels Programme n° 405 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -7368,7 +7175,6 @@ La convention a été conclue avec l’opérateur le 27 novembre 2014, ce qui a 
 80 M€ correspondent à des subventions.
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Projets industriels Programme n° 405 203 -->
 
 <!-- tableau id=p203-t150 pages=203 -->
 - **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
@@ -7408,7 +7214,6 @@ La convention a été passée avec l’opérateur le 8 décembre 2014, donnant l
 Cette dotation en subvention vise à garantir Bpifrance Financement contre les risques de défaillance des contreparties de ces prêts et à financer l’évaluation du dispositif.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Projets industriels Programme n° 405 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p204-t162 pages=204 -->
 - **Titre** : ACTION N° 03 Usine du futur : robotisation
@@ -7452,7 +7257,6 @@ L’écart constaté entre la prévision LFI (60 M€) et la consommation (25,7 
 Cf. explication supra/Dépenses d’intervention.
 
 <!-- p. 205 -->
-<!-- entete-page: PROGRAMME 406 -->
 
 # Innovation
 
@@ -7470,7 +7274,6 @@ Cf. explication supra/Dépenses d’intervention.
 <!-- /sommaire -->
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Innovation Programme n° 406 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -7485,7 +7288,6 @@ Alors que les dépenses publiques de R&D y sont parmi les plus élevées de l’
 Surtout, au-delà de la seule R&D industrielle, la France parvient mal à transformer sa R&D en résultat économique : la France n’est qu’au 16e rang mondial dans le classement composite d’innovation de l’Union européenne « Innovation Union Scoreboard », ce qui traduit notamment un faible soutien à l’innovation non technologique dans toutes ses composantes. Les actions conduites dans le cadre de ce programme, mis en place dans le cadre de la deuxième vague des investissements d’avenir, visent à renforcer la compétitivité de notre économie, en favorisant la croissance des entreprises innovantes, jusqu’à l’émergence de nouveaux leaders industriels mondiaux, selon trois axes portés par les trois actions du programme. Les indicateurs de performance du programme sont déclinés, le cas échéant ajustés et complétés par d’autres indicateurs dans les conventions qui lient l’État et les opérateurs. L’année 2014 est celle de la mise en place du programme, en particulier de la signature des conventions avec les opérateurs et du versement à ceux-ci de l’ensemble des fonds. Les actions du programme n’ont donc pas donné lieu à un démarrage effectif en 2014 et ne permettent pas de tirer de conclusion à ce stade sur le niveau d’atteinte des indicateurs de performance au titre de l’année 2014, conformément aux prévisions du projet annuel de performance.
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2014 RAPPORT ANNUEL DE PERFORMANCES Programme n° 406 Innovation 207 -->
 
 <!-- tableau id=p207-t156 pages=207 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -7506,7 +7308,6 @@ Surtout, au-delà de la seule R&D industrielle, la France parvient mal à transf
 <!-- /tableau -->
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Innovation Programme n° 406 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -7551,7 +7352,6 @@ Commentaires techniques
 Source des données : EPIC BPI-Groupe Mode de calcul : à l'issue de chaque projet soutenu dans le cadre de la sous-action « Innovation de modèle et de procédé », il est demandé par l’EPIC BPI-Groupe un bilan sur la mise en œuvre du projet soutenu, qui intègre une évaluation par l'entreprise du montant de chiffre d'affaires directement lié au projet soutenu. L'indicateur est calculé comme la somme de l'ensemble des chiffres d'affaires associés aux projets soutenus, entre le lancement de l'action et la fin de l'année d'exercice.
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 406 Innovation 209 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -7596,7 +7396,6 @@ Commentaires techniques
 (*) Compte tenu de la mise en place du programme, l’année 2014 est hors champ de l’indicateur.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Innovation Programme n° 406 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Source des données : France Brevets Mode de calcul : ce chiffre additionnera la part de chiffre d’affaires de chaque PME ou ETI ayant un contrat de licence avec le fonds souverain des brevets liée à l’exploitation du ou des brevets licenciés.
 
@@ -7643,7 +7442,6 @@ Source des données : EPIC BPI-Groupe (opérateur) Mode de calcul : l'indicateur
 Les premiers flux significatifs de remboursements d’avances remboursables peuvent être attendus à partir de 2018, voire 2019, compte tenu, d’une part, de l’engagement des premiers projets en 2015, d’autre part, de la durée des projets et du délai des projets et, enfin, du fait que les remboursements interviennent en général après la fin des projets. Le ratio des investissements privés par rapport aux investissements publics ne pourra être estimé qu’à partir de 2015.
 
 <!-- p. 211 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 406 Innovation 211 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -7698,7 +7496,6 @@ Les premiers flux significatifs de remboursements d’avances remboursables peuv
 <!-- /tableau -->
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Innovation Programme n° 406 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p212-t237 pages=212 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -7721,7 +7518,6 @@ Les premiers flux significatifs de remboursements d’avances remboursables peuv
 (*) y.c. FDC et ADP
 
 <!-- p. 213 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 406 Innovation 213 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -7744,7 +7540,6 @@ Les premiers flux significatifs de remboursements d’avances remboursables peuv
 <!-- /tableau -->
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Innovation Programme n° 406 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -7793,7 +7588,6 @@ Les crédits du programme 406 ont été modifiés par les LFR détaillées ci-de
 - 192 M€ ont été ouverts par la loi n° 2014-1655 du 29 décembre 2014 de finances rectificative pour 2014. Ce montant résulte d’une ouverture de crédits de 200 M€ afin de permettre l’exécution de la convention signée entre l’État et la CDC relative à l’action « Nano 2017 » du programme d’investissements d’avenir, nouvellement créée, en date du 22 décembre 2014. Cette ouverture a été minorée par l’annulation de 8 M€ au profit du programme 154 « Économie et développement durable de l'agriculture et des territoires » (France Agrimer).
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 406 Innovation 215 -->
 
 <!-- tableau id=p215-t161 pages=215 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -7828,14 +7622,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Innovation Programme n° 406 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Le programme 406, créé par la loi n°2013-1278 du 29 décembre 2013 de finances pour 2014 afin de renforcer la compétitivité de notre économie en favorisant la croissance des entreprises innovantes jusqu’à l’émergence de nouveaux leaders industriels mondiaux, a été mis en extinction fin 2014, comme pour tous les programmes de la deuxième vague des investissements d’avenir. L’intégralité des engagements de l’État à hauteur de 852 M€ ont été couverts par des crédits de paiement. Il n’existe aucun reste à payer.
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 406 Innovation 217 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -7867,7 +7659,6 @@ La convention a été passée avec l’opérateur le 29 novembre 2014, ce qui a 
 Au terme de la première phase (phase d’amorçage) de l’action « Programme de soutien à l’innovation majeure » PSIM du programme d’investissements d’avenir, devenue « Concours mondial d’innovations », 110 projets d’entreprises à fort potentiel ont été sélectionnés. La maturation de ces projets dans le cadre de la deuxième phase de l’action (phase de levée de risques) permet de faire émerger des candidats à la troisième phase de l’action, dite de développement, pour laquelle un soutien en capital a été proposé aux entreprises les plus prometteuses, afin de financer leur croissance et garantir, à terme, l’activité et l’emploi qu’elles créeront sur le territoire.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Innovation Programme n° 406 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p218-t162 pages=218 -->
 - **Titre** : ACTION N° 02 Fonds national d'innovation
@@ -7893,7 +7684,6 @@ Cette action comporte trois sous-actions :
 - 44 M€ redéployés à partir de l’action 2 « Fonds national d’innovation », sous-action 2 « soutien à l’innovation de modèle et de procédé » renommé « Partenariats régionaux d’innovation » vers l’action 3 « Projets structurants des pôles de compétitivité » pour abonder l’action « Nano 2017 » du programme d’investissement d’avenir.
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 406 Innovation 219 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -7937,7 +7727,6 @@ L’écart de -85 M€ constaté entre la LFI et l’exécution s’explique par
 - 25 M€ imputés en exécution en titre 6/dépenses d’intervention (cf. supra).
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Innovation Programme n° 406 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p220-t162 pages=220 -->
 - **Titre** : ACTION N° 03 Projets structurants des pôles de compétitivité
@@ -7978,7 +7767,6 @@ L’écart de +266,9 M€ entre la LFI et l’exécution s’explique par :
 Anciennement porté par le programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » de la mission « Recherche et enseignement supérieur », le volet national du programme « Nano 2017 » est financé, à compter de 2015, sur les crédits d’investissements d’avenir à hauteur de 273,816 M€.
 
 <!-- p. 221 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 406 Innovation 221 -->
 
 Le financement de cette action se fera sous la forme d’un fonds de concours rattaché au programme 192. Ce fonds sera abondé par le versement, effectué par la Caisse des dépôts et consignations (CDC), de tranches annuelles successives conformément à la convention signée entre l’État et la CDC le 22 décembre 2014.
 
@@ -8001,7 +7789,6 @@ En conséquence, afin de mettre à disposition de la CDC 273,816 M€ pour lui p
 L’écart de -44,9 M€ constaté entre la LFI et l’exécution s’explique principalement par le redéploiement rendu nécessaire au profit de l’action Nano 2017 (cf. supra).
 
 <!-- p. 223 -->
-<!-- entete-page: PROGRAMME 407 -->
 
 # Économie numérique
 
@@ -8019,7 +7806,6 @@ L’écart de -44,9 M€ constaté entre la LFI et l’exécution s’explique p
 <!-- /sommaire -->
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Économie numérique Programme n° 407 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -8046,7 +7832,6 @@ Pour ce qui concerne l’exercice 2014, l’évaluation des projets adossés au 
 ### INDICATEUR 2.2 Nombre de talents étrangers attirés par un programme d'accélération lié à l'initiative "Quartiers numériques"
 
 <!-- p. 225 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Économie numérique Programme n° 407 225 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -8085,7 +7870,6 @@ Commentaires techniques
 Par construction le ratio des investissements privés par rapport aux investissements publics ne pourra être estimé qu’à partir de 2015.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Économie numérique Programme n° 407 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ### OBJECTIF N° 2 Créer un environnement stimulant le développement des écosystèmes d’entreprises du secteur numérique et la croissance de champions français du numérique
 
@@ -8123,7 +7907,6 @@ Commentaires techniques
 Les premières retombées de la mise en place des « quartiers numériques » ne sont pas attendues avant 2015.
 
 <!-- p. 227 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Économie numérique Programme n° 407 227 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -8160,7 +7943,6 @@ Les premières retombées de la mise en place des « quartiers numériques » ne
 <!-- /tableau -->
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Économie numérique Programme n° 407 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p228-t237 pages=228 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -8183,7 +7965,6 @@ Les premières retombées de la mise en place des « quartiers numériques » ne
 (*) y.c. FDC et ADP
 
 <!-- p. 229 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Économie numérique Programme n° 407 229 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -8216,7 +7997,6 @@ Les premières retombées de la mise en place des « quartiers numériques » ne
 <!-- /tableau -->
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Économie numérique Programme n° 407 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p230-t161 pages=230 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -8251,14 +8031,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 231 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Économie numérique Programme n° 407 231 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Le programme 407, créé par la loi n°2013-1278 du 29 décembre 2013 de finances pour 2014 afin de renforcer l’économie numérique et son impact en soutenant l’innovation dans le secteur numérique et le développement des usages, a été mis en extinction fin 2014 comme pour tous les programmes de la deuxième vague des investissements d’avenir. L’intégralité des engagements de l’État à hauteur de 565 M€ ont été couverts par des crédits de paiement. Il n’existe aucun reste à payer.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Économie numérique Programme n° 407 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -8284,7 +8062,6 @@ L’État, s’appuyant sur l’action des collectivités, souhaite stimuler la 
 <!-- /tableau -->
 
 <!-- p. 233 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Économie numérique Programme n° 407 233 -->
 
 Prises de participations à hauteur de 200 M€.
 
@@ -8325,7 +8102,6 @@ Cette action poursuit trois objectifs:
 - favoriser une coopération accrue entre les acteurs, en particulier fournisseurs de technologies et utilisateurs.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Économie numérique Programme n° 407 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 S’agissant des subventions et avances remboursables, pourront notamment être soutenus :
 

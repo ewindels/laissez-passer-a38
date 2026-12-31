@@ -51,7 +51,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: Les prévisions pour l’exercice 2023 -->
 
 # INTRODUCTION
 
@@ -68,7 +67,6 @@ En l’absence de modification des plafonds de trésorerie des régimes et organ
 La présente annexe se focalisera donc sur la présentation de la trajectoire globale des comptes sociaux une fois prises en compte les mesures prévues en PLFRSS 2023 (1) et l’actualisation des prévisions de recettes et des dépenses des régimes obligatoires de base de la sécurité sociale pour 2023 (2).
 
 <!-- p. 5 -->
-<!-- entete-page: Les prévisions pour l’exercice 2023 -->
 
 ## PARTIE 1 - Les prévisions pour l’exercice 2023
 
@@ -109,7 +107,6 @@ La durée d’assurance cible pour bénéficier du taux plein est maintenue à 4
 [^1]: 1 Loi n° 2014-40 du 20 janvier 2014 garantissant l'avenir et la justice du système de retraites.
 
 <!-- p. 6 -->
-<!-- entete-page: Les prévisions pour l’exercice 2023 -->
 
 ##### 2.1.2. Mesures d’accompagnement
 
@@ -148,7 +145,6 @@ Les seuils des principaux facteurs d’exposition aux risques professionnels ser
 [^1]: 1 La réforme de 2014 montait en charge au rythme de 1 trimestre toutes les trois générations. La montée en charge devait s’achever en 2035.
 
 <!-- p. 7 -->
-<!-- entete-page: Les prévisions pour l’exercice 2023 -->
 
 Les branches professionnelles recenseront, avec la sécurité sociale, les métiers les plus exposés aux facteurs de risques ergonomiques : les postures pénibles, le port de charges lourdes et les vibrations mécaniques. Un Fonds d’investissement dans la prévention de l’usure professionnelle sera créé à destination de salariés exerçant ces métiers. Doté de 1 Md€ sur la durée du quinquennat, il financera des actions de sensibilisation, de prévention et de reconversion. L’impact financier de ces mesures est estimé à 0,05 Md€ en 2023 pour la branche AT-MP.
 
@@ -159,7 +155,6 @@ La prise en compte de l’usure professionnelle sera également renforcée dans 
 Parmi les aidants familiaux, nombreux sont ceux qui sont contraints de réduire ou d’interrompre leur activité professionnelle, avec des conséquences négatives sur leurs droits à la retraite. Une assurance vieillesse des aidants sera créée et permettra une validation de trimestres élargie à davantage d’aidants, afin de prendre en compte les différentes situations de vie. Les aidants de personnes extérieures au cercle familial, ceux ne résidant plus au domicile de la personne aidée et les aidants d’enfants ayant un taux d’incapacité inférieur à 80 % et éligibles à un complément d’allocation d’éducation de l’enfant handicapé (AEEH) seront désormais couverts.
 
 <!-- p. 8 -->
-<!-- entete-page: Les prévisions pour l’exercice 2023 -->
 
 <!-- tableau id=p008-t111 pages=8 -->
 - **Titre** : Tableau 2 ● Tableau d’équilibre financier pour 2023 (en Md€)
@@ -184,7 +179,6 @@ Parmi les aidants familiaux, nombreux sont ceux qui sont contraints de réduire 
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: Les prévisions pour l’exercice 2023 -->
 
 #### 2.2. Prévisions de recettes et de dépenses de l’ensemble des régimes de base et du FSV pour 2023
 
@@ -211,7 +205,6 @@ Après deux années d’amélioration, le déficit de la branche vieillesse des 
 [^1]: 1 0,8% correspondant à l’inflation en moyenne annuelle à fin octobre 2022, égale à 4,8%, corrigée des 4,0% anticipés au 1er juillet 2022. 21,7% correspondant à l’inflation en moyenne annuelle à fin janvier 2023, estimée à 5,7% dans ces projections, corrigée des 4,0% anticipés au 1er juillet 2022.
 
 <!-- p. 10 -->
-<!-- entete-page: Les prévisions pour l’exercice 2023 -->
 
 Les dépenses des régimes de base d’assurance-vieillesse et du FSV progresseraient ainsi de 4,5 %, chiffre qui serait supérieur à la progression des recettes de 4,0 %. En effet, les recettes continueraient d’être portées par l’évolution contemporaine des prix et des salaires, mais dans un contexte de ralentissement de l’activité, des créations d’emplois et des prix et des salaires. Le solde de la branche serait au demeurant directement affecté par les effets démographiques du vieillissement (augmentation de la taille des générations qui partent à la retraite, cf. partie dépenses) et notamment par la dégradation marquée du solde de la CNRACL.
 
@@ -222,7 +215,6 @@ Le déficit de la branche autonomie se creuserait en 2023 pour s’établir à -
 Enfin, la branche AT-MP verrait son excédent s’établir à 2,2 Md€, soit une amélioration de 0,2 Md€ par rapport à 2022 en dépit de la hausse de 0,1 Md€ du transfert au titre de la sous-déclaration des accidents du travail. Ses recettes resteraient dynamiques (+5,3 %), alors que la progression de ses charges (+4,4 %), tirées par le dynamisme des indemnités journalières (+5,5 %), demeurerait contenue par la baisse tendancielle du nombre de bénéficiaires des dispositifs liés à l’amiante. Dans le cadre du présent projet de loi rectificative, la branche prendra à sa charge dès 2023 le renforcement de la prise en compte de l’usure professionnelle, à travers la création d’un fonds dédié, qui aura un coût estimé à 0,05 Md€ dès 2023.
 
 <!-- p. 11 -->
-<!-- entete-page: Les prévisions pour l’exercice 2023 -->
 
 <!-- tableau id=p011-t070 pages=11 -->
 | Tableau 3 ● Charges et produits nets des régimes de base, par branche, du FSV et de l’ensemble consolidé régimes de base et FSV en 2023 (en milliards d’euros) et évolution par rapport à 2022 | - Tableau 3<br>- Charges et produits nets des régimes de base, par branche, du FSV et de l’ensemble consolidé régimes de base et FSV en 2023 (en milliards d’euros) et évolution par rapport à 2022 › Maladie | - Tableau 3<br>- Charges et produits nets des régimes de base, par branche, du FSV et de l’ensemble consolidé régimes de base et FSV en 2023 (en milliards d’euros) et évolution par rapport à 2022 › Vieillesse | - Tableau 3<br>- Charges et produits nets des régimes de base, par branche, du FSV et de l’ensemble consolidé régimes de base et FSV en 2023 (en milliards d’euros) et évolution par rapport à 2022 › Famille | - Tableau 3<br>- Charges et produits nets des régimes de base, par branche, du FSV et de l’ensemble consolidé régimes de base et FSV en 2023 (en milliards d’euros) et évolution par rapport à 2022 › AT-MP | - Tableau 3<br>- Charges et produits nets des régimes de base, par branche, du FSV et de l’ensemble consolidé régimes de base et FSV en 2023 (en milliards d’euros) et évolution par rapport à 2022 › Autonomie | - Tableau 3<br>- Charges et produits nets des régimes de base, par branche, du FSV et de l’ensemble consolidé régimes de base et FSV en 2023 (en milliards d’euros) et évolution par rapport à 2022 › Régimes de base (Md€) | - Tableau 3<br>- Charges et produits nets des régimes de base, par branche, du FSV et de l’ensemble consolidé régimes de base et FSV en 2023 (en milliards d’euros) et évolution par rapport à 2022 › % | - Tableau 3<br>- Charges et produits nets des régimes de base, par branche, du FSV et de l’ensemble consolidé régimes de base et FSV en 2023 (en milliards d’euros) et évolution par rapport à 2022 › FSV | - Tableau 3<br>- Charges et produits nets des régimes de base, par branche, du FSV et de l’ensemble consolidé régimes de base et FSV en 2023 (en milliards d’euros) et évolution par rapport à 2022 › ROBSS+FS V (Md€) | - Tableau 3<br>- Charges et produits nets des régimes de base, par branche, du FSV et de l’ensemble consolidé régimes de base et FSV en 2023 (en milliards d’euros) et évolution par rapport à 2022 › % |
@@ -263,7 +255,6 @@ Enfin, la branche AT-MP verrait son excédent s’établir à 2,2 Md€, soit un
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: La dynamique des recettes et des dépenses -->
 
 ## PARTIE 2 - La dynamique des recettes et des dépenses
 
@@ -298,7 +289,6 @@ La baisse de la contribution des cotisations sociales et de la CSG (notamment de
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: La dynamique des recettes et des dépenses -->
 
 ##### 1.1.1. Les cotisations sociales
 
@@ -353,7 +343,6 @@ De plus, le changement de clé de TVA affectée à la branche maladie - d’une 
 La taxe sur les salaires, la contribution sociale de solidarité des sociétés (C3S) et le forfait social contribueraient également à cette croissance pour respectivement 0,9, 0,2 et 0,2 point.
 
 <!-- p. 14 -->
-<!-- entete-page: La dynamique des recettes et des dépenses -->
 
 ###### Tableau 7 ● Les rendements de contributions sociales, impôts et taxes, hors CSG (champ ROBSS + FSV)
 
@@ -370,7 +359,8 @@ La taxe sur les salaires, la contribution sociale de solidarité des sociétés 
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: 1.2. Schéma de la répartition des impositions affectées à la sécurité sociale en 2023 La dynamique des recettes et des dépenses -->
+
+## 1.2. Schéma de la répartition des impositions affectées à la sécurité sociale en 2023
 
 En millions d'euros
 
@@ -589,7 +579,6 @@ Contribution tarifaire d'acheminement 1 643
 [^2]: 2 198 M€
 
 <!-- p. 16 -->
-<!-- entete-page: La dynamique des recettes et des dépenses -->
 
 ### 2. Dépenses
 
@@ -628,7 +617,6 @@ En 2023, l’impact de la crise sanitaire diminuerait encore fortement (1,0 Md�
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: La dynamique des recettes et des dépenses -->
 
 ##### 2.1.1. Les prestations vieillesse
 
@@ -657,7 +645,6 @@ Ce montant n’est pas modifié par le présent projet de loi de financement rec
 [^1]: 1 Il convient toutefois de noter que l’ONDAM n’est pas uniquement composé de prestations : il inclut aussi des transferts aux fonds ou opérateurs (6ème sous-objectif), notamment à santé publique France dont les dotations ont dépassé les 5 Md€ durant la crise sanitaire), mais aussi des recettes dites « atténuatives » (taxe sur le organismes complémentaires, remises conventionnelles et clause de sauvegarde). Aussi, l’évolution des prestations du champ de l’ONDAM peut s’éloigner du taux d’évolution globale. Pour plus de détails sur la construction de l’ONDAM, se référer à l’annexe 5 du PLFSS pour 2023.
 
 <!-- p. 18 -->
-<!-- entete-page: La dynamique des recettes et des dépenses -->
 
 ##### 2.1.3. Les prestations familiales
 
@@ -696,12 +683,10 @@ Par ailleurs, la création de l’assurance-vieillesse des aidants (cf. le 2.1.2
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: Annexe -->
 
 ## Annexe
 
 <!-- p. 20 -->
-<!-- entete-page: Evolution de la répartition des impositions affectées à la sécurité sociale -->
 
 <!-- tableau id=p020-t090 pages=20-23 -->
 - **Titre** : Tableau 10 ● Répartition des impositions affectées à la sécurité sociale entre 2010 et 2023

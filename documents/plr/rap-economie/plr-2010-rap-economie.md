@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2010
 
@@ -114,7 +113,6 @@ Le rapport annuel de performances de chaque programme qui regroupe - Le bilan st
 # MISSION
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2010 Mission Économie 9 -->
 
 ### MISSION
 
@@ -125,7 +123,6 @@ Bilan de la deuxième année de la programmation pluriannuelle 10
 Récapitulation des crédits et des emplois 15
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Économie Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2010 -->
 
 ## BILAN DE LA DEUXIÈME ANNÉE DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -144,7 +141,6 @@ Les moyens financiers accordés à OSEO ont été renforcés pour permettre de m
 Ainsi face aux difficultés des PME d’accès au crédit bancaire et aux fonds propres, notamment dans le contexte de la crise économique, OSEO a joué un rôle décisif dans le déploiement des mesures de relance qui ont été prorogées jusqu’à fin 2010 en vue d’un retour progressif à l’activité normale, comme dans la distribution de contrats de développement participatifs (CDP) annoncés par le Président de la République le 5 octobre 2009.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2010 BILAN DE LA PROGRAMMATION PLURIANNUELLE Mission Économie 11 -->
 
 ### 2 - les actions de politique industrielles dans une logique de relance de l’activité industrielle
 
@@ -163,7 +159,6 @@ Les trois premières vagues de la dévolution à UBIFRANCE des équipes commerci
 - La Commission de régulation de l’énergie (CRE) a articulé ses priorités en 2010 autour de la création des conditions d’une concurrence effective et de la garantie de l’accès régulé des tiers aux réseaux.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Économie Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2010 -->
 
 Dans le domaine de la politique touristique, la réforme des offices de tourisme s’est concrétisée par la création d’un nouveau dispositif de classement. De plus, les actions engagées en 2010, au titre du développement économique et social, ont porté principalement sur :
 
@@ -180,7 +175,6 @@ Dans le domaine de la politique touristique, la réforme des offices de tourisme
 Dans le cadre de la révision générale des politiques publiques (RGPP), le ministère de l’économie, des finances et de l’industrie a donné un nouvel élan à ses actions de modernisation tout en les inscrivant dans la continuité des axes stratégiques précédemment poursuivis en termes de qualité de service, de performance et de management. C’est ainsi que le rapport de présentation du cinquième comité de modernisation des politiques publiques du 9 mars 2011 a caractérisé la bonne avancée des mesures de modernisation du ministère en associant un feu vert à 89 %de ses mesures et en prenant acte de 16 mesures finies. Tout d’abord, l’année 2010 aura été structurante pour les services déconcentrés de l’État puisque les vingt-deux DIRECCTE (directions régionales des entreprises, de la concurrence, de la consommation, du travail et de l’emploi) constituent désormais des services communs au ministère de l'économie, des finances et de l'industrie et au ministère du travail, de l’emploi et de la santé. Elles ont en charge tous les aspects de la vie des entreprises, en dehors de la fiscalité, avec pour objectif de favoriser la compétitivité des entreprises et de développer l’emploi, tout en assurant le respect des réglementations du travail et la loyauté des marchés. Il est important de signaler que les DIRECCTE sont opérationnelles en métropole depuis la mi-année 2010 avec la nomination des directeurs et de leurs adjoints chefs de pôles et chefs d’unités territoriales. Au niveau départemental, les directions départementales interministérielles (DDI) fusionnent divers services existants dans le but de répondre, de façon adaptée, aux caractéristiques des territoires et aux besoins de leur population. Les ex-unités départementales de la direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF) sont ainsi intégrées, hors départements d’outre-mer (DOM), au sein de 50 directions départementales de la protection des populations ou, dans les départements comptant moins d’habitants, au sein de 46 directions départementales de la cohésion sociale et de la protection des populations. Au titre des évolutions structurelles, l’année 2010 aura également été marquée par la préparation de l’implantation d’un centre statistique à Metz. Par ailleurs, l'intégration des activités de l'ex-service des études et des statistiques industrielles (Sessi) au sein des différents établissements concernés de l'Insee initialisée le 1er janvier 2009, conformément aux conclusions de la RGPP, a été finalisée en 2010.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2010 BILAN DE LA PROGRAMMATION PLURIANNUELLE Mission Économie 13 -->
 
 En 2010, plusieurs mesures importantes ont marqué l'actualité législative en matière fiscale, principalement en vue de maîtriser les comptes publics et de financer notre système de solidarité. Au titre du financement des retraites, il a notamment été institué un relèvement du taux marginal supérieur d'imposition, ainsi que de l'imposition des revenus du capital. Ensuite, dans le cadre de la politique de simplification administrative menée par le Gouvernement au titre de la RGPP, est programmée la mise en place d’un portail internet unique de création d’entreprise investi de la double mission d’information et de guichet d’accomplissement des formalités. Le guichet unique du créateur d’entreprise «guichet-entreprises.fr» permet, depuis janvier 2010, de créer son entreprise en ligne dans toute activité non réglementée. Afin de poursuivre la simplification des procédures de création d’entreprise, les autorisations administratives des activités réglementées continueront d’être simplifiées puis dématérialisées pour être accessibles depuis le guichet unique pour la création d’entreprise. Ce guichet unique permettra également de déployer des mesures visant à simplifier la vie de l’entrepreneur. Par ailleurs, dans le but d’améliorer l’efficacité des structures publiques en charge du développement économique, la loi du 23 juillet 2010 relative aux réseaux consulaires, au commerce, à l’artisanat et aux services, renforce l’échelon régional des réseaux consulaires afin d’accroître les synergies entre les chambres sans réduire l’offre de service aux entreprises tout en réduisant les ressources fiscales affectées au réseau. Il est également à signaler que des travaux ont été conduits en vue d’aboutir à une tarification des études régionales réalisées par l’INSEE reflétant mieux leur coût. Une nouvelle tarification a ainsi été mise en place à partir de mars 2010 et les tarifs seront à nouveau revalorisés en 2011. Enfin, les opérateurs Ubifrance et Atout France ont connu une année de réforme en droite ligne des orientations de la RGPP :
 
@@ -202,7 +196,6 @@ En 2010, plusieurs mesures importantes ont marqué l'actualité législative en 
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Économie Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2010 -->
 
 ### OBJECTIF : Traiter l’enquête de recensement dans les délais qui assurent la qualité
 
@@ -215,7 +208,6 @@ En 2010, plusieurs mesures importantes ont marqué l'actualité législative en 
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2010 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Économie 15 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -265,12 +257,10 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Économie Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2010 -->
 
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2010 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Économie 17 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -342,10 +332,8 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Économie Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2010 -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2010 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Économie 19 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -421,14 +409,12 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Économie Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2010 -->
 
 <!-- p. 22 -->
 
 # PROGRAMME 134
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2010 Développement des entreprises et de l’emploi Programme n° 134 23 -->
 
 ### PROGRAMME 134
 
@@ -447,7 +433,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Développement des entreprises et de l’emploi Programme n° 134 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -464,7 +449,6 @@ Dans le contexte de relance de l’économie de l’année 2010, les actions con
 Les moyens financiers accordés à OSEO ont été renforcés pour permettre de maintenir à un niveau élevé les activités de financement et de garantie. Les financements et garanties accordés par OSEO permettent de répondre aux défaillances des marchés financiers, à chacune des étapes de la vie des entreprises, (création, développement, transmission). Ils incluent  le renforcement des quasi-fonds propres et des financements de court terme. La fusion effective d’OSEO en une seule entité (OSEO SA) contribue au renforcement de l'efficacité des outils de financement de l'innovation et de la croissance des PME. Ainsi face aux difficultés des PME d’accès au crédit bancaire et aux fonds propres, notamment dans le contexte de la crise économique, OSEO a joué un rôle décisif dans le déploiement des mesures de relance, comme la distribution de contrats de développement participatifs (CDP). Pour cela, il s’est appuyé sur un réseau de partenaires financiers et d’institutions publiques et sur les acteurs du développement économique local (collectivités territoriales, chambres consulaires et réseaux associatifs de proximité). La politique du Gouvernement a de même cherché à encourager l’activité, et le développement de l’emploi. Le dispositif de l'auto-entrepreneur, créé par la loi de modernisation de l'économie, a ainsi largement participé à la relance de la croissance en France. En 2010, ce régime simplifié représente plus de la moitié des créations d’entreprises (596 000 auto-entrepreneurs), générant un chiffre d’affaires supérieur à 1 milliard d’euros pour le seul premier semestre (chiffre 2010 en cours de finalisation). Dans la même perspective de développement de la création d’entreprise, le statut de l’entreprise individuelle à responsabilités limitées (EIRL) est entré en vigueur le 1er janvier 2011 et permet à tout entrepreneur individuel d’affecter une partie de son patrimoine pour garantir ses créances professionnelles. Par ailleurs, le guichet unique de la création d’entreprise permet aux futurs entrepreneurs de réaliser l'ensemble des démarches administratives nécessaires à la création d'entreprise par voie électronique. Le FISAC (Fonds d'intervention pour les services, l'artisanat et le commerce) a permis d’accompagner la dynamisation et la valorisation du commerce de proximité. Conformément aux objectifs du projet annuel de performances 2010, le volet « opérations territoriales » du FISAC a été renforcé puisque 817 décisions d’octroi de subvention ont été prises pour un montant de 47,6 millions d’euros. Le FISAC a également indemnisé les entreprises sinistrées à la suite de la tempête Xynthia (3,8 M€) et des intempéries dans le Var (5 M€). L’ensemble des financements du FISAC s’élève à environ 85 M€ pour cette année.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2010 RAPPORT ANNUEL DE PERFORMANCES Programme n° 134 Développement des entreprises et de l’emploi 25 -->
 
 S’agissant de la baisse de la TVA dans le secteur hôtels-cafés-restaurants (HCR), les effets semblent conformes au contrat d’avenir conclu entre l’État et les organisations professionnelles représentatives du secteur. En effet, ce dernier a créé 29 500 emplois nets, hors intérim, en un an (juillet 2009/juillet 2010), alors que l’emploi stagnait dans les autres secteurs économiques. En matière de prix, le comité de suivi du Contrat d’avenir du 30 juin 2010 a rappelé que l’objectif avait été partiellement atteint, puisqu’un établissement sur deux a respecté les engagements du contrat d’avenir (-1,4 % de baisse des prix sur les six premiers mois d’application). Le Gouvernement a demandé aux professionnels de la restauration de maintenir cette modération tarifaire jusqu’à la fin de l’application du contrat d’avenir en 2012.
 
@@ -479,7 +463,6 @@ L’effort a été concentré sur l’information des chefs d’entreprise. Les 
 Les principaux textes d’application de la loi postale du 9 février 2010 modifiant le statut de La Poste, devenue une société anonyme dont le capital est détenu à 100 % par des personnes publiques ont été publiés en 2010. Par ailleurs, une étude a été conduite en partenariat avec l’ARCEP sur l’attente des consommateurs en matière de distribution du courrier. Enfin, le contrat tripartite de la présence postale territoriale a été élaboré. Le 12 janvier 2010, la 4ème licence mobile a été attribuée à Free Mobile, qui devra couvrir au moins 25 % de la population d’ici au 12 janvier 2012, afin de bénéficier d’une prestation d’itinérance sur le réseau 2G d’un opérateur existant et proposer ainsi des services sur l’ensemble du territoire. Free Mobile a, en outre, signé, le 23 juillet 2010, un accord de partage d'installations de réseau mobile 3G avec les trois autres opérateurs de réseaux. Cet accord étend à Free Mobile le dispositif qui avait été conclu le 11 février entre les trois opérateurs Orange France, SFR et Bouygues Télécom et qui prévoit le déploiement d’un réseau partagé, notamment sur les communes couvertes par le programme national d’extension de la couverture mobile. 4 - le renforcement de la présence des entreprises françaises, notamment des petites et moyennes, à l’étranger La réforme du dispositif de soutien à l’internationalisation des entreprises et notamment le soutien des PME dans leurs efforts de commercialisation à l’étranger, préparée dans le cadre de la révision générale des politiques publiques et actée par la loi de modernisation de l’économie, est entrée en application le 1er janvier 2009. Les trois premières vagues de la dévolution progressive à UBIFRANCE des équipes commerciales des Missions économiques se sont déroulées avec succès en 2009 et 2010. Elles ont concerné le transfert de 64 bureaux situés dans 44 pays. Les moyens humains d’UBIFRANCE seront encore renforcés en 2011 et 2012, à l’occasion de la quatrième vague de dévolution qui couvrira deux pays supplémentaires au 1er janvier 2011 et dix-sept autres nouveaux pays (avec implantations de bureaux UBIFRANCE pour sept d'entre eux et de mise en place de correspondants locaux pour les dix autres) au 1er janvier 2012.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Développement des entreprises et de l’emploi Programme n° 134 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 La mise en place du réseau de bureaux d’UBIFRANCE à l’étranger s’est accompagnée du transfert des budgets de fonctionnement correspondants ainsi que des budgets d’intervention afin que l’opérateur puisse prendre en charge une part plus importante des dépenses opérationnelles engagées par les PME dans leur effort de prospection.
 
@@ -494,7 +477,6 @@ Par ailleurs, dans le cadre du nouveau dispositif issu de la loi de modernisatio
 - La Commission de régulation de l’énergie (CRE) a articulé ses priorités en 2010 autour de la création des conditions d’une concurrence effective et de la garantie de l’accès régulé des tiers aux réseaux. Concernant ce dernier point, la CRE a garanti le droit d’accès aux réseaux publics d’électricité et aux réseaux et installations de gaz naturel. Elle a veillé notamment à l’amélioration de la qualité et de l’efficacité des réseaux d’électricité et de gaz, et a accompagné en particulier le développement des compteurs communicants et des réseaux électriques intelligents par le biais d’un site Internet www.smartgrids-cre.fr qui met en relation les acteurs de ce changement.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2010 RAPPORT ANNUEL DE PERFORMANCES Programme n° 134 Développement des entreprises et de l’emploi 27 -->
 
 Dans le champ de la régulation des marchés d’électricité et de gaz, la CRE a surveillé les transactions effectuées sur les marchés de gros, organisés ou non, d’électricité et de gaz naturel, ainsi que les échanges aux frontières. Elle collabore avec l’autorité des marchés financiers (AMF) pour mettre en place les outils d’une nouvelle surveillance sur le marché des quotas d’émission de CO2. Par ailleurs, elle veille au bon fonctionnement des marchés de détail et concourt à la mise en œuvre des dispositifs de soutien à la production d’électricité ainsi qu’à la fourniture d’électricité et de gaz. Enfin s’agissant du développement de l’emploi, la Délégation générale à l'emploi et à la formation professionnelle (DGEFP) chargée de la conception et de la mise en œuvre des politiques de l’emploi et de la formation professionnelle, a mobilisé en 2010 ses ressources humaines et ses moyens autour des objectifs :
 
@@ -531,7 +513,6 @@ Les résultats des politiques menées en ce domaine sont retracés sur les progr
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Développement des entreprises et de l’emploi Programme n° 134 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -574,7 +555,6 @@ Les résultats des politiques menées en ce domaine sont retracés sur les progr
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2010 Développement des entreprises et de l’emploi CRÉDITS DU PROGRAMME Programme n° 134 29 -->
 
 <!-- tableau id=p029-t254 pages=29 lignes="Prévision LFI 2010|Consommation 2010" -->
 - **Titre** : 2010 / CRÉDITS DE PAIEMENT
@@ -613,7 +593,6 @@ Les résultats des politiques menées en ce domaine sont retracés sur les progr
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Développement des entreprises et de l’emploi Programme n° 134 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -651,7 +630,6 @@ Les résultats des politiques menées en ce domaine sont retracés sur les progr
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2010 Développement des entreprises et de l’emploi CRÉDITS DU PROGRAMME Programme n° 134 31 -->
 
 <!-- tableau id=p031-t254 pages=31 lignes="Prévision LFI 2009|Consommation 2009" -->
 - **Titre** : 2009 / CRÉDITS DE PAIEMENT
@@ -687,7 +665,6 @@ Les résultats des politiques menées en ce domaine sont retracés sur les progr
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Développement des entreprises et de l’emploi Programme n° 134 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -714,7 +691,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2010 Développement des entreprises et de l’emploi CRÉDITS DU PROGRAMME Programme n° 134 33 -->
 
 <!-- tableau id=p033-t236 pages=33 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -754,7 +730,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Développement des entreprises et de l’emploi Programme n° 134 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -806,7 +781,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2010 Développement des entreprises et de l’emploi CRÉDITS DU PROGRAMME Programme n° 134 35 -->
 
 <!-- tableau id=p035-t230 pages=35 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
@@ -855,7 +829,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Développement des entreprises et de l’emploi Programme n° 134 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -1236,15 +1209,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2010 Développement des entreprises et de l’emploi CRÉDITS DU PROGRAMME Programme n° 134 45 -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Développement des entreprises et de l’emploi Programme n° 134 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2010 Développement des entreprises et de l’emploi CRÉDITS DU PROGRAMME Programme n° 134 45 -->
 
 <!-- tableau id=p045-t435 pages=45-46 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (4)
@@ -1277,15 +1247,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Développement des entreprises et de l’emploi Programme n° 134 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2010 Développement des entreprises et de l’emploi CRÉDITS DU PROGRAMME Programme n° 134 45 -->
 
 [^2]: 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2010 ou 2009) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Développement des entreprises et de l’emploi Programme n° 134 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 <!-- tableau id=p046-t290 pages=46 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (1)
@@ -1302,7 +1269,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2010 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 134 Développement des entreprises et de l’emploi 47 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1353,7 +1319,6 @@ Action n°18 (3,80%)
 Action n°19 (2,18%)
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Développement des entreprises et de l’emploi Programme n° 134 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1384,7 +1349,6 @@ Les principaux opérateurs du programme sont :
 - à titre secondaire : l’Agence pour la création d’entreprises (APCE), l’Établissement public national pour l’aménagement et la restructuration des espaces commerciaux et artisanaux (EPARECA), le Fonds national de promotion du commerce et de l’artisanat (FNPCA).
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2010 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 134 Développement des entreprises et de l’emploi 49 -->
 
 ### RÉCAPITULATION DES ACTIONS
 
@@ -1413,7 +1377,6 @@ ACTION n° 18 : Sécurité du consommateur
 ACTION n° 19 : Moyens de la politique de l’emploi et de la formation professionnelle
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Développement des entreprises et de l’emploi Programme n° 134 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1483,7 +1446,6 @@ des entreprises aidées par le FISAC et celui des autres entreprises c) Taux de 
 entreprises aidées dans le cadre des mutations industrielles
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 134 Développement des entreprises et de l’emploi 51 -->
 
 Commentaires techniques
 
@@ -1529,14 +1491,12 @@ Commentaires techniques
 * Sur les trois premiers trimestres de 2010 ** Services aux ménages - Services divers à la personne, hors activités des organisations associatives Sous-indicateur 1 : Ces sous-indicateurs fournissent une mesure de la situation de l’emploi dans le secteur HCR (hôtels, cafés, restaurants) en le comparant à l’évolution de l’emploi dans le secteur des services aux particuliers. Les effectifs sont chiffrés en fin d’année. Les taux de croissance de l’emploi sont calculés en glissement annuel en fin d’année. Le secteur HCR est isolé à partir de la nomenclature économique de synthèse au niveau 36 (Secteur P1 de la NES 36). Avertissement : les données relatives à l’année 2008 ont été recalculées sur la base des dernières données disponibles de l’INSEE. Elles sont donc corrigées par rapport à celles qui figuraient dans le PAP 2010. Source : Tableau de bord trimestriel de l'emploi salarié, DGCIS-SDP3E, d'après estimations Insee-Dares Sous-indicateur 2 : Montant des investissements du secteur de la restauration. Données structurelles d’investissement corporel hors apports, dernières données disponibles : 2007. Source : INSEE,  Rapport pour la commission des comptes des services, décembre 2010. Sous-indicateurs 3 et 4 : L’application de la baisse de la TVA de 19,6% à 5,5% au secteur de la restauration traditionnelle (répercussion intégrale de la baisse sur au moins 7 produits d’une famille de 10), aux bars (répercussion intégrale sur le café, thé et boisson fraiche) et au secteur de la restauration rapide (baisse d’au moins 5% sur les menus de référence) correspond à une baisse de 2,9% des prix à la restauration mesurée par l’indice INSEE (évolution de juin 2009 à juin 2010). Source : indices INSEE ANALYSE DES RÉSULTATS
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Développement des entreprises et de l’emploi Programme n° 134 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 ### Indicateur 1.1 : Écart entre le taux de croissance des entreprises aidées par OSEO et celui des entreprises comparables
 
 L’indicateur a vocation à mesurer l’impact des interventions en garantie sur la croissance des entreprises soutenues. Pour cela, il mesure, deux ans après la mise en place du financement, la différence du taux de croissance de la valeur ajoutée des entreprises aidées avec celui d’un panel d’entreprises de référence. Le ratio 2010 affiche un écart de 8,1 points en faveur des entreprises aidées. De 2007 à 2009, la valeur ajoutée des entreprises aidées en 2007 a progressé de 10,2 points contre 2,1 points pour les entreprises similaires. Le ratio 2009 affiche un écart de performance de 17,7 points en faveur des entreprises aidées. De 2006 à 2008, la valeur ajoutée des entreprises aidées en 2006 a progressé de 32,3 points contre 14,6 points pour les entreprises similaires. En raison de la crise économique, la croissance de valeur ajoutée des entreprises aidées et similaires est sensiblement plus faible de 2007 à 2009 que de 2006 à 2008. L’indicateur analysé par secteur et âge des entreprises fait apparaître des performances d’ampleur différentes selon les catégories, mais systématiquement supérieures pour les entreprises soutenues par OSEO. Indicateur 1.2 : Taux de pérennité à 3 ans des entreprises aidées Sous-indicateur a) : Écart entre le taux de pérennité à 3 ans des entreprises nouvelles aidées par OSEO-GARANTIE l’année de leur création et le taux de pérennité à 3 ans des entreprises créées en France L’objectif de l’indicateur est de mesurer l’impact de l’aide d’OSEO sur la survie des entreprises créées. Le résultat 2010 indique que le taux de survie à trois ans des entreprises créées en 2005 et aidées par OSEO est de 14 points supérieur à celui des entreprises ayant les mêmes caractéristiques. Ainsi 85 % des entreprises aidées par OSEO sont encore actives à leur 3ème anniversaire,  alors que ce chiffre n’est que de 71 % pour l’ensemble des entreprises comparables. Le résultat de 2010 n’est pas marqué par la hausse des défaillances d’entreprises constatée en 2009 car il porte sur la génération d’entreprises créées en 2005 vivantes fin 2008. Sous-indicateur b) : Taux de pérennité à 3 ans des entreprises aidées par le FISAC. A compter du PAP 2011 et dans un souci d’accroître la lisibilité du sous-indicateur, son mode de calcul est modifié par rapport aux années précédentes. Le sous-indicateur, qui jusqu’alors devait s’interpréter comme l’écart existant entre le taux de pérennité à trois ans des entreprises aidées par le FISAC et le taux de survie des entreprises calculé par l’INSEE est simplifié. Seul est conservé le taux de pérennité à trois ans des entreprises aidées par le Fonds. Le résultat est exprimé sous la forme d’un pourcentage. Il faut relever que, nonobstant l’impact de la crise économique sur le tissu économique, les résultats fournis montrent une réelle stabilité. Cette situation démontre que, dans le cadre des opérations individuelles menées, le taux de pérennité des entreprises aidées par le FISAC demeure élevé (95,5 %). Sous-indicateur c) : Taux de pérennité à 3 ans des entreprises aidées dans le cadre des mutations industrielles. Ce sous-indicateur porte sur les entreprises concernées par le dispositif d’anticipation et d’accompagnement des mutations industrielles. Il concerne plus particulièrement les entreprises accompagnées par des délégataires de service public de la délégation de service public de revitalisation territoriale. Cette procédure s'est progressivement achevée au cours de l'année et les chiffres n'apparaissant plus significatifs, il a été décidé de supprimer ce sous-indicateur dans le PAP 2011. Indicateur 1.3 : Suivi des engagements du « contrat d’avenir pour la restauration » dans le cadre de la baisse de la TVA Sous-indicateurs a) et d) : Taux de croissance de l’emploi dans le secteur HCR et dans le secteur des services aux particuliers La baisse de la TVA dans la restauration (juillet 2009) a eu un effet positif sur l'emploi du secteur. Comparé au secteur tertiaire marchand, l'emploi s'accroît en effet davantage dans l’hébergement-restauration. Il s’agit d’emplois directs, l’emploi intérimaire, pourtant très dynamique actuellement, n’y occupe en effet qu’une place très modeste (moins de 1 % de l’emploi total).
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 134 Développement des entreprises et de l’emploi 53 -->
 
 ### Sous-indicateurs b) : Montant des investissements dans le secteur de la restauration
 
@@ -1574,7 +1534,6 @@ Mode de calcul : il s’agit de l’indicateur d’efficience tel qu’il a ét�
 - au dénominateur : nombre d’agents prévus dans le périmètre d’UBIFRANCE à l’issue de la dévolution. Le nombre d’agents prévus dans le périmètre d’UBIFRANCE à l’issue de la dévolution est de 1 388 en 2011.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Développement des entreprises et de l’emploi Programme n° 134 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1597,7 +1556,6 @@ Source des données : enquête annuelle « Doing business » réalisée par la B
 L’ancien sous-indicateur « Taux de réponses « d’accord ou tout à fait d’accord » exprimées sur l’opinion suivante « Il est difficile de créer sa propre affaire à cause de la complexité des procédures administratives » n’étant pas régulièrement renseigné, il a été remplacé par un nouvel indicateur (« Rang de classement international de la France en matière de réglementation favorisant la création et le développement des entreprises ») à compter du Projet annuel de performances 2011.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 134 Développement des entreprises et de l’emploi 55 -->
 
 ### OBJECTIF n° 4 : Assurer le fonctionnement loyal et sécurisé des marchés
 
@@ -1650,7 +1608,6 @@ Mode de calcul : Les établissements présentant un risque identifié, tenant à
 On rapporte le nombre d’établissements concernés effectivement contrôlés selon la fréquence adaptée à leur niveau de risque (de 1 à 5 ans) au nombre total d’établissements éligibles au CPMM.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Développement des entreprises et de l’emploi Programme n° 134 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 ### INDICATEUR 4.4 : Pourcentage d’enquêtes suite à plainte traitées dans le délai de 2 mois
 
@@ -1687,7 +1644,6 @@ Mode de calcul : On rapporte le temps consacré à la régulation concurrentiell
 Les données globales de l’indicateur 4.1 « Part des pompes à essence trouvées conformes lors de leur vérification périodique » ne sont pas encore consolidées. Néanmoins, l'opération de surveillance inopinée menée au second semestre 2010 par les DIRECCTE sur un quart des stations-service de l'ensemble du territoire a montré un bon état général du parc, en ligne avec les premiers chiffres consolidés. S’agissant de l’indicateur 4.2 « Taux de suites opérationnelles des indices de pratiques anticoncurrentielles transmis aux services spécialisés », le nombre d’indices transmis par les services territoriaux aux brigades régionales d’enquêtes de concurrence pour déclencher d’éventuelles enquêtes sur des pratiques anticoncurrentielles (plus de 400) est en légère baisse par rapport à 2009. Néanmoins la qualité de ces indices en 2010 a permis d’obtenir une progression du résultat de l’indicateur. C’est le signe que les services territoriaux maintiennent de manière fructueuse, dans le cadre de la nouvelle organisation territoriale de l’État, une veille concurrentielle efficace. Le contrôle des entreprises responsables de la première mise sur le marché (CPMM) s’est déroulé conformément aux prévisions (indicateur 4.3). En 2010, 7 265 établissements étaient concernés par cette procédure. La périodicité des contrôles CPMM est fondée sur une cotation du risque des établissements établie au niveau local. Afin de réduire les marges de subjectivité de l'appréciation du risque, une nouvelle grille a été élaborée et expérimentée. Elle entre en application au 1er janvier 2011.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 134 Développement des entreprises et de l’emploi 57 -->
 
 L’indicateur 4.4 « pourcentage d’enquêtes suite à plainte traitées dans le délai de 2 mois » illustre la volonté de la DGCCRF d’améliorer le service rendu au public, en réponse à l’attente soutenue des consommateurs et des professionnels. La mise en place de la réforme territoriale de l’État a modifié les structures régionales et départementales. Les réclamations des consommateurs sont principalement recueillies dans les directions départementales chargées de la protection de la population (DPP). Lorsque ces directions reçoivent une plainte qui nécessite une enquête, le demandeur est informé des résultats de l’intervention menée et des éventuelles étapes ultérieures de la procédure. En 2010, les services ont traité une part croissante des réclamations dans le délai de 2 mois. Une forte présence des agents sur le terrain contribue à assurer un fonctionnement loyal et sécurisé des marchés. En 2010, la prévision de l’indicateur 4.5 (« temps consacré aux enquêtes ») avait été ponctuellement actualisée pour tenir compte du temps consacré par ailleurs à la mise en place et à l’appropriation par les agents de la réforme territoriale de l’État. Mais en s’appuyant sur le programme d’enquêtes de la directive nationale d’orientation (DNO), les équipes de contrôle ont su pleinement s’adapter à la nouvelle organisation. Ceci a permis de dépasser la cible révisée et de tendre plus rapidement vers l’objectif de long-terme (75%). OBJECTIF n° 5 : Rendre des décisions de qualité dans les délais
 
@@ -1731,7 +1687,6 @@ Certains avis sont soumis à délais tandis que les autres ne sont pas encadrés
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Développement des entreprises et de l’emploi Programme n° 134 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 Commentaires techniques
 
@@ -1758,7 +1713,6 @@ Indicateur 5-1 : Délai moyen de réponse aux demandes d’avis - Autorité de r
 - Autorité de la concurrence : l’objectif 2010 a été atteint et même dépassé. En effet, alors que le délai moyen d’attente (ou délai prévisionnel d’écoulement du stock) prévu dans le PAP 2010 était de 18 mois, il s’est établi en 2010 à 16,3 mois. Il s’agit du délai le plus court depuis la création du Conseil de la concurrence, le 1er janvier 1987.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et de l’emploi 59 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1803,7 +1757,6 @@ Indicateur 5-1 : Délai moyen de réponse aux demandes d’avis - Autorité de r
 Total des autorisations de fongibilité asymétrique délivrées au programme : 253 044
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Développement des entreprises et de l’emploi Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p060-t143 pages=60 -->
 - **Titre** : DÉPENSES DE PERSONNEL
@@ -1850,7 +1803,6 @@ En LFI 2010, la prévision de consommation d’emplois du programme 134 s’éle
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et de l’emploi 61 -->
 
 ### RÉPARTITION DES EFFECTIFS
 
@@ -1908,7 +1860,6 @@ Les différences entre la prévision et la réalisation s’expliquent de maniè
 - le contexte de crise économique a conduit la DGEFP à renforcer ses effectifs pour répondre à la demande sur les dispositifs de l’emploi ;
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Développement des entreprises et de l’emploi Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 - un accroissement des recrutements et une diversification vers des profils nouveaux suite à l’évolution des missions de la CRE consécutive à l’ouverture complète des marchés du gaz et de l’électricité.
 
@@ -1956,12 +1907,10 @@ La ligne « Autres » recouvre les effectifs des 3 autorités administratives in
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et de l’emploi 63 -->
 
 La consommation des emplois du programme, soit 5 123 ETPT, se ventile comme suit  par action. Les effectifs des actions n°02 et 03 constituent les emplois de la direction générale de la compétitivité, de l’industrie et des services (DGCIS). L’action n°02 « moyens des politiques du tourisme et actions en faveur des PME, du commerce, de l’artisanat et des services et des professions libérales » comporte 453 ETPT et correspond à 9 % de l’ensemble des ETPT du programme. L’écart de -6 ETPT par rapport à la prévision s’explique par les transferts en gestion au profit d’autres directions ainsi que par les effets de réduction des fonctions support notamment pour les agents de catégorie B et C. L’action n°03 « actions en faveur des entreprises industrielles » comporte 498 ETPT qui correspondent à 10 % de l’ensemble des ETPT du programme. La diminution de 787 ETPT par rapport à la prévision s’explique principalement par le transfert en gestion vers le MEDDTL des 782 ETPT des anciennes DRIRE (directions régionales de l’industrie, de la recherche et de l’environnement) inscrits en LFI sur le programme 134. L’action n°08 « expertise, conseil et inspection » est mise en œuvre par le Conseil général de l’industrie, de l’énergie et des technologies (CGIET) et comporte 154 ETPT, soit 3 % des ETPT du programme. L’écart de -13 ETPT par rapport à la prévision s’explique, d’une part, par le délai nécessaire entre la décision de recrutement et l’arrivée effective des ingénieurs généraux des mines et d’autre part, par l’arrivée dans le dernier trimestre de l’année des ingénieurs élèves des mines qui constituent l’essentiel des recrutements dans la catégorie A+. L’action n°13 « régulation des communications électroniques et des postes (ARCEP) » comprend 167 ETPT correspondant à 3 % de l’ensemble des ETPT du programme. L’écart de -7 ETPT par rapport à la prévision est consécutif au respect du schéma d’emplois qui a été fixé dans le PAP 2010. L’action n°14 « régulation et contrôle des marchés de l’énergie (CRE) » comporte 130 ETPT correspondant à 3 % de la consommation des ETPT du programme et connaît une stabilité de sa consommation par rapport à la prévision établie au moment du PAP. L’action n°15 « mise en œuvre du droit de la concurrence (Autorité de la concurrence) » comporte 175 ETPT, soit 3 % des ETPT du programme. L’écart en emplois entre la réalisation et le PAP 2010 à hauteur de -12 ETPT s’explique par des départs non prévus au deuxième semestre qui n’ont pas pu être remplacés en fin de gestion. Les effectifs des actions n°16, 17 et 18 constituent les emplois de la direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF). L’action n°16 « régulation concurrentielle des marchés » comporte 1 049 ETPT qui correspondent à 20 % de l’ensemble des ETPT du programme. La réalisation de la consommation d’emplois de cette action est relativement conforme à ce qui avait été prévu en LFI 2010 à savoir 1 058 ETPT. L’action n°17 « protection économique du consommateur » comporte 1 623 ETPT qui correspondent à 32 % de l’ensemble des ETPT du programme. La diminution de la consommation des emplois de -136 ETPT par rapport à la prévision s’explique principalement par les transferts en gestion et les suppressions d’emplois en 2010 imputés sur cette action. L’action n°18 « sécurité du consommateur » comporte 591 ETPT qui correspondent à 11 % de l’ensemble des ETPT du programme, soit une consommation de +50 ETPT par rapport à la prévision. Cette hausse est liée au renforcement de l’activité de la DGCCRF sur les enquêtes et les contrôles relatifs la sécurité du consommateur tout au long de l’année 2010. L’action n°19 « moyens de la politique de l’emploi et de la formation professionnelle » comporte 283 ETPT qui correspondent à 6 % de l’ensemble des ETPT du programme. L’augmentation de 19 ETPT par rapport à la prévision des emplois s’explique par le contexte de crise économique qui a conduit la direction générale de l’emploi et de la formation professionnelle (DGEFP) à renforcer ses effectifs afin de mettre en œuvre les politiques de l’emploi.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Développement des entreprises et de l’emploi Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p064-t150 pages=64 -->
 - **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
@@ -2024,7 +1973,6 @@ Les autres éléments salariaux ont notamment concerné :
 - l’impact des transferts non effectifs pour un montant de 2 M€.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et de l’emploi 65 -->
 
 ### COÛTS MOYENS PAR CATÉGORIE D’EMPLOIS
 
@@ -2078,7 +2026,6 @@ Les principales mesures catégorielles mises en œuvre en gestion 2010 représen
 - le plan de qualification ministériel.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Développement des entreprises et de l’emploi Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ### MESURES INDIVIDUELLES
 
@@ -2131,7 +2078,6 @@ En 2010, les crédits consommés au titre des prestations sociales ont représen
 - les allocations pour perte d’emploi pour un montant de 0,4 M€.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et de l’emploi 67 -->
 
 ### ACTION SOCIALE
 
@@ -2174,7 +2120,6 @@ Les montants engagés en 2010, à hauteur de 33,14 M€, sont supérieurs à la 
 - d’une part, des actions, cofinancées avec les conseils régionaux, ont permis d’accompagner les gouvernances des pôles de compétitivité et des actions collectives impliquant les entreprises de ces pôles ont favorisé l’innovation et amélioré leur compétitivité, - d’autre part, dans le contexte de crise internationale, des opérations spécifiques dans le domaine de l’anticipation et de l’accompagnement des mutations ont été poursuivies en faveur des filières et des secteurs industriels et de services ayant fortement ressenti les effets de la crise.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Développement des entreprises et de l’emploi Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p068-t184 pages=68 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -2220,7 +2165,6 @@ Les restes à payer concernent essentiellement des actions de soutien aux entrep
 - Action 3 (« Actions en faveur des entreprises industrielles ») : 153 M€ qui se décomposent comme suit : Actions collectives pilotées en centrale : 48 M€. Ces engagements correspondent à des aides attribuées à des projets de politiques industrielles (actions collectives ou autres) dont les délais d’exécution sont d’une durée moyenne de 24 à 36 mois. Le versement de ces aides s’effectue en moyenne sur trois, voire exceptionnellement quatre exercices budgétaires : une avance forfaitaire est versée à la notification de l’aide, des versements intermédiaires sont effectués au fur et à mesure de l’avancement du projet, le solde (20 %) est versé lorsque les travaux sont terminés et justifiés. Le calcul des CP est effectué sur ces bases de versements ; Études et expertises : 3,5 M€. Il s’agit d’engagements d’études et expertises dont les délais d’exécution sont d’une durée moyenne de 24 mois et le financement s’effectue en moyenne sur trois exercices budgétaires ; Construction navale : 2,9 M€ correspondent à l’engagement en 2008 de 3 projets en faveur de l’innovation navale ; Mutations industrielles : 3,4 M€ correspondent à des opérations de revitalisation territoriale lancées en 2006 et 2007 sur le bassin de Mulhouse Sud Alsace et des Vosges et du soutien à la réalisation par Solvay de la conversion des électrolyses à mercure pour la production de chlore sur le site de Tavaux ; Actions collectives pilotées par le réseau déconcentré : 94,98 M€. Il s’agit d’aides individuelles et actions collectives régionales dont soutien aux pôles de compétitivité et anticipation des mutations économiques.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Développement des entreprises et de l’emploi Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2263,7 +2207,6 @@ Les crédits de fonctionnement de l’action « Soutien au développement des PM
 - une action ayant pour objet la maîtrise d’œuvre et l’assistance pour le développement de projets informatiques à destination des auto-entrepreneurs pour 0,22 M€ en AE et en CP et un projet d’application informatique dit « serious game » en faveur de ces derniers pour 0,27 M€ en AE et 0,25 M€ en CP ;
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et de l’emploi 71 -->
 
 - des prestations concernant l’assistance à la maîtrise d’ouvrage informatique pour la mise en place du projet
 
@@ -2307,7 +2250,6 @@ En outre, 3,7 M€ ont été ciblés sur les opérations dans les DOM.
 - la contribution à la prise en charge de la tempête Xynthia (3,8 M€) et des intempéries dans le Var (5 M€).
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Développement des entreprises et de l’emploi Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ### 2) L’aide au départ des commerçants et artisans
 
@@ -2340,7 +2282,6 @@ Le solde de ces crédits de formation a été versé aux organismes suivants :
 - 0,23 M€, en CP uniquement, à l’assemblée permanente des chambres de métiers et de l’artisanat (APCMA) pour solder des actions de la convention « formation » pour 2009 qui se sont poursuivies en 2010.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et de l’emploi 73 -->
 
 c) La politique de création et de reprise d’entreprise
 
@@ -2363,7 +2304,6 @@ Ces aides, d’un montant de 0,05 M€ en AE et en CP en 2010, ont permis d’ap
 Les dépenses complémentaires sur l’action 2 (36 794 euros) correspondent aux échéances de bonifications d’intérêts dues à la Caisse Française de Développement Industriel (CFDI) dans le cadre de l’apurement des comptes du dernier semestre de l’année 2009 et du premier semestre 2010.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Développement des entreprises et de l’emploi Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p074-t147 pages=74 -->
 - **Titre** : ACTION n° 03 : Actions en faveur des entreprises industrielles
@@ -2412,7 +2352,6 @@ Les audits d’entreprises représentent 1,7 M€ en 2010. Les études réalisé
 La différence entre les montants prévus en LFI et l’exécution 2010 s’explique par l’application de la mise en réserve légale (199 740 €), l’annulation intervenue dans la LFR du 9 mars 2010 à hauteur de 85 389 € en AE et en CP, et des redéploiements à partir des crédits d’intervention de l’action.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et de l’emploi 75 -->
 
 ### Études menées par les services déconcentrés des DIRECCTE : 61 494 € en AE et 747 580 € en CP
 
@@ -2445,7 +2384,6 @@ Les CP correspondent  aux versements intermédiaires ou soldes sur des engagemen
 Les subventions correspondent aux dotations de fonctionnement et d’investissement versées au Laboratoire national de métrologie et d’essais (LNE) pour un montant de 31 123 747 € et à l’Association française de normalisation (AFNOR) pour un montant de 16 488 493 €, en contrepartie de leurs missions de service public de promotion de la qualité dans les entreprises en général, et en faveur du développement de la normalisation, de la certification et de la métrologie en particulier.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Développement des entreprises et de l’emploi Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 Pour le LNE et l’AFNOR, la différence entre les montants prévus en LFI et l’exécution 2010 s’explique par l’application de la mise en réserve légale, respectivement 831 253 € et 549 590 €.
 
@@ -2492,7 +2430,6 @@ Afin de mettre en œuvre la décision du conseil de modernisation des politiques
 Une subvention de 332 500 € en AE=CP (catégorie 64) a été versée au Comité français d’accréditation (COFRAC), afin de couvrir une part des coûts engendrés par l’accréditation obligatoire des laboratoires d’essais ou d’étalonnages, les activités internationales permettant aux entreprises françaises de bénéficier d’accords de reconnaissance mutuelle et les actions de communication pour faire connaître la notion d’accréditation. L’écart constaté entre la LFI et l’exécution correspond à l’application de la mise en réserve légale (17 500 €).
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et de l’emploi 77 -->
 
 ### 3- Les Centres techniques industriels et organismes assimilés : 30 362 587 € en AE et en CP
 
@@ -2530,7 +2467,6 @@ A titre d’illustration, on peut citer les actions suivantes en 2010 :
 - AAP « Pôles de l’entrepreneuriat étudiant » (20 pôles soutenus pour un montant de 1,2 M€) L’objectif de cet appel à projet lancé le 16 novembre 2009 par la ministre de l’enseignement supérieur et de la recherche et le secrétaire d’État chargé du commerce, de l’artisanat, des petites et moyennes entreprises, du tourisme, des services et de la consommation était de développer et faciliter l’accès des étudiants et jeunes diplômés aux outils de sensibilisation, de formation et d’accompagnement afin de promouvoir l’envie d’entreprendre, l’esprit d’innovation et le sens du risque.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Développement des entreprises et de l’emploi Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 - AAP « Centres multiservices partagés » (6 projets soutenus pour un montant de 1,1 M€) Cet appel à projets a été lancé afin d’aider les sociétés de services aux entreprises à améliorer leur compétitivité en termes de coût ainsi que la qualité et l’accessibilité de leurs prestations.
 
@@ -2565,7 +2501,6 @@ L’exécution en 2010 des crédits de titre 6 s’établit comme suit :
 Les actions de développement économique ont été mises en œuvre en région par les DIRECCTE nouvellement créées, suivant les orientations stratégiques gouvernementales visant à favoriser le développement de l’innovation et de la compétitivité des entreprises.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et de l’emploi 79 -->
 
 En 2010, les crédits d’intervention de l’action 3 du programme 134 ont été plus particulièrement orientés vers :
 
@@ -2603,7 +2538,6 @@ Le tableau ci dessous présente le bilan des interventions en faveur des entrepr
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Développement des entreprises et de l’emploi Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 4-2- Mutations industrielles : 20 443 817 € en AE et 22 312 935 € en CP
 
@@ -2645,7 +2579,6 @@ Solvay de la conversion des électrolyses à mercure pour la production de chlor
 La dotation versée par l’État à l’ANFR (Agence nationale des fréquences) s’élève à 36 364 242 € en AE/CP. Ce montant correspond à la LFI, déduction faite de la mise en réserve légale (772 330 €) et à la compensation à l’Agence des exonérations de cotisations sociales sur les heures supplémentaires prévues par la loi TEPA du 21 août 2007, à hauteur de 108 €. Des éléments de justification complémentaires figurent dans la partie « opérateurs » du rapport annuel de performance.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et de l’emploi 81 -->
 
 <!-- tableau id=p081-t150 pages=81 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -2687,7 +2620,6 @@ Le montant des crédits justifiés par les services gestionnaires s’élève à
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Développement des entreprises et de l’emploi Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 - des subventions annuelles à des organismes qui accompagnent le développement des télécommunications et de la société de l’information, aussi bien en tant que relais ou complément de l’action des pouvoirs publics qu’au titre de la défense des intérêts des « consommateurs » ou des utilisateurs. Les crédits mobilisés en 2010 s’élèvent à 1 161 050 € en AE et CP, répartis de la façon suivante :
 
@@ -2734,7 +2666,6 @@ Les dépenses font l’objet d’un descriptif détaillé en emplois et crédits
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et de l’emploi 83 -->
 
 Après mise en réserve légale, les dépenses d’intervention s’élèvent à 19,97 M€. Ces crédits ont permis d’augmenter fortement les moyens d’intervention d’Ubifrance. Ils ont été alloués à Ubifrance par redéploiement au sein du programme au titre du soutien au développement international des entreprises.
 
@@ -2779,7 +2710,6 @@ Le montant des dépenses correspond au paiement de la contribution au Fonds pour
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Développement des entreprises et de l’emploi Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p084-t160 pages=84 -->
 - **Titre** : EFFECTIFS
@@ -2810,7 +2740,6 @@ Les crédits de la LFI 2010 représentent 8,04 M€ en autorisations d’engagem
 - les dépenses immobilières (loyers et charges, entretien et fluide) sont en baisse et s’élèvent à 2,59 M€ (3,12 M€ en 2009), notamment grâce à une renégociation du loyer dont la réduction a pris effet de manière anticipée dès le 1er janvier 2010. Les dépenses informatique et bureautique ont représenté 1,19 M€. L’Autorité est engagée dans une démarche d’audit qualitatif et quantitatif de manière à élaborer un schéma directeur informatique dans un souci de rationalisation des coûts par rapport à des besoins en pleine évolution.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et de l’emploi 85 -->
 
 <!-- tableau id=p085-t147 pages=85 -->
 - **Titre** : ACTION n° 14 : Régulation et contrôle des marchés de l’énergie (CRE)
@@ -2860,7 +2789,6 @@ Les dépenses relatives au déménagement se sont élevées à 0,41 M€ en AE e
 Les autres dépenses courantes de fonctionnement courant se sont élevées à 8,06 M€ en AE et à 7,85 M€ en CP.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Développement des entreprises et de l’emploi Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 Les engagements juridiques en 2010 (hors opération immobilière) sont en hausse de 5,7 % par rapport à 2009 (7,6 M€ en 2009, 8 M€ en 2010). Cette hausse s’explique par la prise en charge de projets repoussés de l’année 2009 sur l’année 2010 afin de permettre le financement de l’opération immobilière. Les crédits de paiements sont en baisse de 6,15 % en 2010 par rapport à 2009 (8,4 M€ en 2009, 7,9 M€ en 2010). Les charges à payer s’élèvent à 0,846 M€ fin 2010. La comparaison avec la prévision initiale présentée dans le PAP 2010 (hors opération de transfert immobilier) traduit une réduction globale des dépenses, hors dépenses immobilières. Cette évolution s’explique par une politique interne forte de rationalisation des postes de dépenses. En 2010, l’accent a été prioritairement porté sur les dépenses de logistique, de formations et de déplacements qui ont été réduites jusqu’à 50%. Pour 2011, les dépenses de logistique feront également l’objet d’analyse dans le cadre de la politique d’achats.
 
@@ -2899,7 +2827,6 @@ Les engagements juridiques en 2010 (hors opération immobilière) sont en hausse
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et de l’emploi 87 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2947,7 +2874,6 @@ L’exécution de ce poste de dépenses est conforme à la prévision.
 Le dépassement des prévisions s’explique par une anticipation de certains projets informatiques importants pour l’architecture du réseau et pour des applications métier spécifiques qui ont été modernisées et sécurisées.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Développement des entreprises et de l’emploi Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ### Les frais de déplacement et de représentation : 287 000 € (AE=CP)
 
@@ -2997,7 +2923,6 @@ Les dépenses d’investissement s’élèvent à 423 396 € en AE et 456 692 �
 Les dépenses de fonctionnement autres que celles de personnel de la DGCCRF sont réparties entre les trois actions "Régulation concurrentielle des marchés", "Protection économique du consommateur" et "Sécurité du consommateur".
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et de l’emploi 89 -->
 
 Cette répartition a été effectuée sur la base des effectifs initialement affectés dans le PAP 2010 à chacune des missions, corrigée des transferts de crédits spécifiques intervenus. Ainsi, l'action 16, qui a reçu dans le PAP 32 % des effectifs de la direction, a porté la réalisation de 38% des crédits de fonctionnement 2010 de la DGCCRF. Pour les trois actions, les crédits de fonctionnement correspondent aux locaux, aux véhicules de services des enquêteurs, à la formation, à la communication, à l’informatique et au pilotage. L’exécution des dépenses de fonctionnement s’est effectuée de la façon suivante pour les 3 actions conduites par la DGCCRF :
 
@@ -3019,7 +2944,6 @@ Cette répartition a été effectuée sur la base des effectifs initialement aff
 Les crédits d'investissement de la DGCCRF sont répartis entre les trois actions "Régulation concurrentielle des marchés", "Protection économique du consommateur" et "Sécurité du consommateur". Cette répartition a été effectuée sur la base des effectifs affectés à chacune des missions dans le PAP 2010, corrigée des transferts de crédits spécifiques intervenus.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Développement des entreprises et de l’emploi Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 L’exécution des dépenses d’investissement s’est effectuée de la façon suivante pour les 3 actions conduites par la DGCCRF :
 
@@ -3060,7 +2984,6 @@ L’exécution des dépenses d’investissement s’est effectuée de la façon 
 Les dépenses de fonctionnement autres que celles de personnel de la DGCCRF sont désormais réparties entre les trois actions "Régulation concurrentielle des marchés", "Protection économique du consommateur" et "Sécurité du consommateur". Cette répartition a été effectuée sur la base des effectifs initialement affectés dans le PAP 2010 à chacune des missions, corrigée des transferts de crédits spécifiques intervenus. Ainsi, l'action 17, qui a reçu dans le PAP 52 % des effectifs de la direction, a porté la réalisation de 48% des crédits de fonctionnement 2010 de la DGCCRF. L’action 17 a porté en 2010 une dépense exceptionnelle de 57,6 M€ en AE et CP. Dans le cadre de l’exercice des pouvoirs d’administration des prix et suite aux différents mouvements sociaux qu’ont connus les départements français d’Amérique fin 2008 et début 2009, les préfets ont été amenés à fixer les prix du carburant à des niveaux contestés par les opérateurs pétroliers au motif qu’ils ne reflètent pas la réalité de leurs coûts, telle que prévue par les décrets en vigueur. Une négociation fin 2010 a permis la signature de transactions définitives indemnisant les compagnies pétrolières concernées. Cette dépense exceptionnelle a été réalisée grâce à l’ouverture de crédits via un décret d’avances pour un montant de 81 M€.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et de l’emploi 91 -->
 
 <!-- tableau id=p091-t150 pages=91 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -3086,7 +3009,6 @@ Les crédits d'investissement de la DGCCRF sont répartis entre les trois action
 L’action n° 17 comporte des dépenses d’intervention en faveur de l’Institut national de consommation (INC), des associations de consommateurs et du Centre de recherche pour l’étude et l’observation des conditions de vie (CREDOC). 1) La subvention de l’INC, intégrant les crédits des centres techniques régionaux de la consommation, s’est élevée à 6 088 661 € en CP. 2) Les subventions au mouvement consommateur ont été de 5 091 027 € en CP. Les associations nationales sont rendues seules destinataires des subventions des associations locales qui leur sont affiliées, afin de leur donner la maîtrise de la répartition de l'enveloppe et de simplifier la gestion administrative. Les subventions versées aux associations nationales représentent près de 94 % de l’enveloppe totale des subventions au mouvement consommateur, le solde (6%) étant attribué aux associations locales, au centre européen de la consommation et à d’autres actions menées au plan local. Les subventions accordées sont fondées sur les trois principales activités d’intérêt général assurées par ces associations : l’accueil des consommateurs (information et documentation), l’assistance juridique au consommateur et la représentation des intérêts des consommateurs auprès d’instances consultatives locales ou nationales. 3) Le Centre de recherche pour l’étude et l’observation des conditions de vie (CREDOC) a reçu une subvention de 844 552 € en CP. Le CREDOC, association loi 1901, est un organisme de recherche au service des acteurs de la vie économique et sociale qui analyse et anticipe le comportement des individus dans leurs multiples dimensions (consommateurs, agents de l'entreprise, acteurs de la vie sociale).
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Développement des entreprises et de l’emploi Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p092-t147 pages=92 -->
 - **Titre** : ACTION n° 18 : Sécurité du consommateur
@@ -3132,7 +3054,6 @@ Les dépenses de fonctionnement autres que celles de personnel de la DGCCRF sont
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et de l’emploi 93 -->
 
 Les crédits d'investissement de la DGCCRF sont répartis entre les trois actions "régulation concurrentielle des marchés", "protection économique du consommateur" et "sécurité du consommateur". Cette répartition a été effectuée sur la base des effectifs affectés à chacune des missions dans le PAP 2010, corrigée des transferts de crédits spécifiques intervenus. (cf. présentation des dépenses dans l'action 16). ACTION n° 19 : Moyens de la politique de l’emploi et de la formation professionnelle
 
@@ -3166,7 +3087,6 @@ Les crédits d'investissement de la DGCCRF sont répartis entre les trois action
 Le montant des crédits disponibles (LFI abondée des reports) s’est élevé à 2 825 643 € en AE et 2 825 471 € en CP. Ces crédits sont destinés au remboursement des rémunérations des agents mis à disposition de la DGEFP par l’Association nationale pour la formation professionnelle des adultes (AFPA), l’ASP et la Caisse des dépôts. La dépense, exécutée sur la base des conventions de remboursement, s’est élevée à 2 825 257 € en AE et 2 206 115 € en CP.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Développement des entreprises et de l’emploi Programme n° 134 OPÉRATEURS PLR 2010 -->
 
 ## OPÉRATEURS
 
@@ -3205,12 +3125,10 @@ Les dotations de titre 6 aux opérateurs du programme correspondent principaleme
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2010 Développement des entreprises et de l’emploi OPÉRATEURS Programme n° 134 95 -->
 
 (1) La réalisation 2009 reprend la présentation du RAP 2009. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2010 fait référence aux plafonds votés en Loi de finances initiale 2010 ou, le cas échéant, en Loi de finances rectificative 2010.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Développement des entreprises et de l’emploi Programme n° 134 OPÉRATEURS PLR 2010 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -3265,7 +3183,6 @@ Les dotations de titre 6 aux opérateurs du programme correspondent principaleme
 (1) soumis à l’approbation du conseil d’administration
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2010 Développement des entreprises et de l’emploi OPÉRATEURS Programme n° 134 97 -->
 
 ### DÉPENSES 2010 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -3307,7 +3224,6 @@ L’AFII est un EPIC, créé par la loi sur les nouvelles régulations économiq
 Dans un contexte économique qui est resté difficile, l’AFII a rempli en 2010 les objectifs fixés par le contrat d’objectifs et de moyens avec près de 7 600 entretiens conduits avec des entreprises étrangères et 1 115 projets nouveaux identifiés pour un objectif de 1 000, suivis et accompagnés par l’AFII et ses partenaires territoriaux. Dans le cadre de l’accompagnement, 550 dirigeants d’entreprises étrangères ont été reçus par l’Agence et 40 grands projets structurants ont été plus particulièrement suivis, en étroite collaboration avec les partenaires territoriaux. L’intervention de l’AFII se concentre sur les projets volatils, c'est-à-dire ceux pour lesquels la France n’est qu’une option d’investissement parmi d’autres en Europe. En 2010, la part des projets volatils qui ont abouti en France sur l’ensemble des projets détectés et accompagnés par l’AFII n’atteint pas les objectifs, comme en 2009 : elle s’élève à 28,97 % pour un objectif de 63 % (en 2009, 33,5 % pour un objectif de 59 %). La méthodologie retenue pour évaluer la volatilité des projets a perdu de sa pertinence avec la crise qui a modifié le comportement des opérateurs. En effet, des projets évalués et comptabilisés comme captifs à leur détection deviennent volatils en cours d’instruction, phénomène rarement observé avant la crise, du fait notamment de l’allongement des délais entre détection et décision effective d’implantation. En 2008, l’aboutissement favorable des projets détectés la même année se situait à 31 %, celui de 2009 à 19 % et celui provisoire de 2010 à 15 %. Les indicateurs du prochain contrat de performance avec l’État pour la période 2012-2014 prendront en compte l’évolution du comportement des investisseurs dans la méthodologie d’évaluation de la volatilité des projets détectés.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Développement des entreprises et de l’emploi Programme n° 134 OPÉRATEURS PLR 2010 -->
 
 ### Mutations économiques
 
@@ -3326,7 +3242,6 @@ Pour tirer profit de la reprise économique mondiale, notamment dans les pays é
 Le budget primitif 2010 a été construit sur la base d’une prévision globale de 30,3 M€ en dépenses et de 25,8 M€ en recettes, soit un déficit conjoncturel de 4,5 M€ financé par prélèvement sur le fonds de roulement. Il s’explique notamment par le coût d’un plan de communication à destination des BRIC (Brésil-Russie-Inde-Chine) d’un budget total de 9,4 M€ en 2010. Le compte de résultat de l’exercice s’établit au final  à 26,1 M€ en recettes et 30,6 M€ en dépenses, soit un déficit de l’exercice de 4,5 M€, conforme à la prévision initiale. La subvention pour charge de service public versée à l’AFII au titre du programme 134 s’est élevée à 16,2 M€. L’AFII a par ailleurs perçu une subvention d’un montant de 7,6 M€ au titre du programme 112. Les autres ressources de l’AFII s’établissent à 2,9 M€, dont 1,55 M€ de report de subvention sur exercices antérieurs et 1,35 M€ de ressources propres, en baisse de 0,33 M€ par rapport à 2009, essentiellement du fait de la diminution des ressources liées au mécénat de manifestations (-0,15 M€) et à la baisse des produits de placement (-0,2 M€), pertes compensées pour partie par des évolutions positives d’autres postes de produits. L’AFII a consacré en 2010 près de 90 % de ses dépenses à ses missions principales : prospection et accompagnement des investisseurs étrangers (47 %) et valorisation de l’image économique de la France à l’étranger (42 %). Les dépenses de personnels sont inférieures aux prévisions (- 0,3 M€, soit -2,3 %). Les dépenses de structure (loyers et charges locatives, assurances, travaux d’entretien, impôts et taxes, charges calculées…), d’envois postaux, de télécommunications et de déplacements  sont  en diminution globalement de près de 11 % par rapport au budget primitif 2010 (5,58 M€ contre 6,24 M€) du fait d’une baisse des frais de déplacements, postaux et de télécommunication de 25 %. Par rapport aux résultats 2009, les dépenses globales de cette nature sont en baisse de 9 %, (5,58 M€ en 2010, contre 6,16 M€ en 2009). Les dépenses de personnel, hors provisions et y compris les impôts assis sur les salaires, sont en augmentation de 4 % (13 M€ contre 12,5 M€). L’effectif est resté stable sous le plafond autorisé, soit 157 ETP. AFNOR - ASSOCIATION FRANÇAISE DE NORMALISATION
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2010 Développement des entreprises et de l’emploi OPÉRATEURS Programme n° 134 99 -->
 
 <!-- tableau id=p099-t411 pages=99 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -3359,7 +3274,6 @@ Le budget primitif 2010 a été construit sur la base d’une prévision globale
 (1) soumis à certification du commissaire aux comptes
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Développement des entreprises et de l’emploi Programme n° 134 OPÉRATEURS PLR 2010 -->
 
 <!-- tableau id=p100-t131 pages=100 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -3398,7 +3312,6 @@ La ligne « investissements » comprend les investissements corporels et incorpo
 En ce qui concerne les ressources propres, les ventes, les contrats de normalisation et les contrats de coopération technique internationale ont dépassé l’objectif budgétaire. Les frais de personnel intègrent l’intéressement dont le montant n’est pas connu au moment de l’élaboration du budget. L’exécution budgétaire traduit l’objectif global de maîtrise des dépenses.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2010 Développement des entreprises et de l’emploi OPÉRATEURS Programme n° 134 101 -->
 
 ### ANFR - AGENCE NATIONALE DES FRÉQUENCES
 
@@ -3448,7 +3361,6 @@ En ce qui concerne les ressources propres, les ventes, les contrats de normalisa
 (1) votés La subvention pour charges de service public (36,36 M€) a permis de financer l’essentiel des charges de fonctionnement courant  (31,66 M€) et des dépenses d’investissement (4,70 M€). Les autres subventions (1,30 M€) correspondent aux produits des ressources affectées (1,27 M€) pour le traitement des demandes d’assignation de fréquences des réseaux à satellite (art. R. 52-3-1 du Code des postes et des communications électroniques), de subventions d’opérateurs de réseaux à satellite ou de télécommunications à l’organisation de la réception France lors de la Conférence mondiale de développement des télécommunications (CMDT) de l’Union internationale des télécommunications (7 502 €) et d’une subvention du fonds européen PO FEDER
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Développement des entreprises et de l’emploi Programme n° 134 OPÉRATEURS PLR 2010 -->
 
 2007-2012 pour le séminaire Gestion des fréquences et contrôle technique du spectre radioélectrique pour la zone Caraïbes (26 387 €). Les autres ressources (5 160 k€) proviennent notamment des prestations sous conventions (521 k€), des produits financiers (278 k€) et de produits exceptionnels (4 361 k€) dont 36 k€ de ventes par les Domaines (véhicules). L’enveloppe de fonctionnement (12 880 k€) comprend les dotations aux amortissements à hauteur de 4 419 k€ (dont 156 k€ d’amortissements exceptionnels) ainsi que les dépenses sur ressources affectées (1 266 k€).
 
@@ -3487,7 +3399,6 @@ L’écart sur les autres subventions (+34 k€ hors ressources affectées de 1,
 La variation des ressources propres (+48 k€) est limitée. L’écart sur produits financiers (- 272 k€), justifié par la faiblesse des taux d’intérêt, est compensé par la réalisation de produits des prestations et des activités annexes, supérieure à la prévision (+221 k€) en raison notamment de travaux complémentaires commandés par le Conseil supérieur de l’audiovisuel (CSA) à l’Agence en vue du passage au tout numérique, ainsi que par des produits exceptionnels (+99 k€).
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2010 Développement des entreprises et de l’emploi OPÉRATEURS Programme n° 134 103 -->
 
 #### Dépenses
 
@@ -3527,7 +3438,6 @@ En matière de gouvernance, l’effort de réduction des dépenses de fonctionne
 Le financement de l'État présenté ici s'entend hors mesures liées au plan de relance. En 2009, l’ANSP a été dotée pour gérer une aide exceptionnelle décidée dans le cadre du plan de relance, versée à certaines catégories de ménages sous forme de chèques emploi-service universels (CESU) préfinancés. La totalité de l’enveloppe de 300 M€ ouverte en loi de finances rectificative a été engagée en 2009 et 276 M€ ont été versés progressivement à l’ANSP pour faire face aux appels de fonds des émetteurs.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Développement des entreprises et de l’emploi Programme n° 134 OPÉRATEURS PLR 2010 -->
 
 Du fait d'un coût de la mesure inférieur aux prévisions, un rétablissement de crédit de 61 M€ en AE et 37 M€ en CP a été effectué en 2010, abondant d'autant les ressources du programme 316 en 2010.
 
@@ -3578,7 +3488,6 @@ Du fait d'un coût de la mesure inférieur aux prévisions, un rétablissement d
 (1) La réalisation 2009 reprend la présentation du RAP 2009. (2) La prévision 2010 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2010 ou, le cas échéant, en Loi de finances rectificatives 2010. Le plafond d’emplois annuel de l’ANSP est arrêté dans un tableau d’emploi présenté lors de l’adoption du budget prévisionnel de l’année n+1 et approuvé par les services du contrôle budgétaire et comptable ministériel. Ce tableau d’emploi précise la répartition entre emplois sous et hors plafond.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2010 Développement des entreprises et de l’emploi OPÉRATEURS Programme n° 134 105 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -3627,7 +3536,6 @@ Les actions mises en œuvre, conformément au contrat d’objectifs et de moyens
 (1) soumis à l’approbation du conseil d’administration Les dépenses de personnel et de fonctionnement restent maîtrisées sur 2010. Les recettes connaissent une reprise par rapport à 2009 avec notamment une augmentation des premiers dépôts de marques.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Développement des entreprises et de l’emploi Programme n° 134 OPÉRATEURS PLR 2010 -->
 
 Les autres subventions proviennent des conseils régionaux pour 147 k€, des partenariats de coopération pour 305 k€ et du partenariat avec le réseau Curie pour la vente de cahiers de laboratoire pour 8 k€. Les ressources propres sont constituées des redevances de procédures, des prestations de services et des produits financiers de l'établissement.
 
@@ -3667,7 +3575,6 @@ Le résultat 2010 s'explique par :
 La mise en œuvre du contrat d’objectifs 2009-2012 a d’ores et déjà permis de renforcer l’action de l’Institut en faveur de la propriété industrielle et d’améliorer le service rendu aux utilisateurs. Un suivi régulier permet de mesurer le taux de réalisation des objectifs sur la base d’indicateurs. Un avenant au contrat d’objectifs 2009-2012 sera adopté pour intégrer les conclusions de l’audit conduit dans le cadre de la révision générale des politiques publiques visant à recentrer l’INPI sur son cœur de métier. La modernisation du système d’information de l’Institut permettra une meilleure accessibilité et la sécurisation renforcée des données, la dématérialisation accrue des procédures, une fiabilité et une rationalisation de l’archivage. Le schéma pluriannuel de stratégie immobilière (SPSI) validé par France Domaine a été définitivement adopté en mars 2011. Il prévoit notamment la rationalisation des implantations franciliennes de l’INPI sur un site unique à Courbevoie.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2010 Développement des entreprises et de l’emploi OPÉRATEURS Programme n° 134 107 -->
 
 ### LNE - LABORATOIRE NATIONAL DE MÉTROLOGIE ET D’ESSAIS
 
@@ -3723,7 +3630,6 @@ Le financement de l’État intègre une mise en réserve de 876 k€.
 - des subventions d’investissements (4,36 M€).
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Développement des entreprises et de l’emploi Programme n° 134 OPÉRATEURS PLR 2010 -->
 
 ### Compte de résultat
 
@@ -3762,7 +3668,6 @@ Les dépenses d’intervention recouvrent les montants des subventions destinée
 L’année 2010 a permis à la métrologie française de participer activement au programme européen de recherche EMRP (European metrology research program) lancé en 2009 ; les deux appels à projets environnement et métrologie pour l’industrie ont permis à la France d’obtenir un taux de succès supérieur à la moyenne des autres laboratoires nationaux. En matière marchande, le LNE a pu accroître son chiffre d’affaires de 8 %, confirmant un début de redressement, et les nouvelles filiales dans le secteur de l’efficacité énergétique ont commencé leurs activités. Un contrat d’objectifs et de performance a été signé pour la période 2009-2012. Il comporte 6 priorités, dont l'optimisation du pilotage de la métrologie française, l'orientation des travaux scientifiques vers les sujets prioritaires, l'expertise technique dans le domaine de la santé, de l'environnement et de l'efficacité énergétique, et l'appui des pouvoirs publics en matière de surveillance du marché. Parallèlement le LNE doit mener des actions vers les PME (transfert de technologie, mise à disposition d'informations...) pour améliorer la compétitivité de l'industrie française. Ce dernier axe a été particulièrement développé en 2010. Un suivi régulier des missions de service public du LNE est réalisé au regard des objectifs de ce contrat. L’analyse d’indicateurs de réalisation du contrat d'objectifs permet un pilotage régulier de son avancement. Bilan de l’application de la circulaire Premier ministre du 26 mars 2010
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2010 Développement des entreprises et de l’emploi OPÉRATEURS Programme n° 134 109 -->
 
 Compte tenu de la situation financière de l'établissement, la politique d'embauche a été gelée en 2010 et le recours à l’intérim a été maîtrisé. Plusieurs contrats ont été renégociés fin 2010 : transport de biens, entretien, achat de gaz spéciaux. La mise en œuvre d’un plan d’actions en 2011 permettra de rendre effective la réduction des dépenses de fonctionnement. L’effort sera principalement concentré sur les achats de services extérieurs. La fonction achats sera désormais centralisée au niveau de la direction générale pour rationaliser les dépenses. Un pilotage en amont des engagements sera mis en œuvre et les objectifs de dépenses seront mensualisés. La préparation du schéma pluriannuel de stratégie immobilière (SPSI) a été initiée en 2010. Il s’articule autour d’une optimisation de la stratégie de localisation des activités prenant en compte la maîtrise des surfaces, l’impact environnemental des implantations et la capacité à satisfaire les besoins variés et spécifiques du Laboratoire et de ses clients.
 
@@ -3788,7 +3693,6 @@ Compte tenu de la situation financière de l'établissement, la politique d'emba
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Développement des entreprises et de l’emploi Programme n° 134 OPÉRATEURS PLR 2010 -->
 
 ### COMPTES FINANCIERS 2010 DE L’OPÉRATEUR
 
@@ -3852,7 +3756,6 @@ Compte tenu de la situation financière de l'établissement, la politique d'emba
 (1) La réalisation 2009 reprend la présentation du RAP 2009. (2) La prévision 2010 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2010 ou, le cas échéant, en Loi de finances rectificatives 2010.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2010 Développement des entreprises et de l’emploi OPÉRATEURS Programme n° 134 111 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -3877,7 +3780,6 @@ Le périmètre de l’Agence a été modifié au cours de l’année 2010 par la
 Pour tenir compte de la contrainte budgétaire et de l’accroissement des subventions, l’Agence a pris au printemps des mesures visant à rationnaliser les dépenses de fonctionnement. Ces mesures se sont traduites par des économies et un écart positif par rapport au budget primitif de 0,5 M€.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Développement des entreprises et de l’emploi Programme n° 134 ANALYSE DES COÛTS PLR 2010 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -4126,7 +4028,6 @@ GOUVERNEMENTAL
 GOUVERNEMENTAL
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2010 Développement des entreprises et de l’emploi ANALYSE DES COÛTS Programme n° 134 113 -->
 
 <!-- tableau id=p113-t168 pages=113 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -4149,7 +4050,6 @@ GOUVERNEMENTAL
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Développement des entreprises et de l’emploi Programme n° 134 ANALYSE DES COÛTS PLR 2010 -->
 
 ### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -4180,7 +4080,6 @@ Modalités de déversement
 Le programme ne donne pas lieu à ventilation interne des crédits.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2010 Développement des entreprises et de l’emploi ANALYSE DES COÛTS Programme n° 134 115 -->
 
 <!-- tableau id=p115-t143 pages=115 -->
 - **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
@@ -4221,7 +4120,6 @@ Le programme ne donne pas lieu à ventilation interne des crédits.
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Développement des entreprises et de l’emploi Programme n° 134 ANALYSE DES COÛTS PLR 2010 -->
 
 Modalités de déversement
 
@@ -4244,7 +4142,6 @@ LES MOYENS DE GESTION DE POLITIQUE - Ventilation des crédits de l’action « A
 - Présentation des coûts en provenance du programme 309 « Entretien des bâtiments de l’État » : Les coûts d’entretien des bâtiments abritant la DGCCRF, qui participe au programme 134 « Développement des entreprises et de l’Emploi », sont ventilés sur les actions de celui-ci au prorata des ETPT de la direction contribuant à la réalisation de ce programme. FONCTIONS DE SOUTIEN ET MODALITES DE VENTILATION DES CREDITS Le programme 218 « Conduite et pilotage des politiques économique et financière » a porté en 2010 les fonctions de soutien mutualisées des ministères économique et financier. Pour ce faire, il est structuré en cinq actions : 1. « état-major, médiation et politiques transversales » : cabinets ministériels, secrétariat général, service des achats de l’État, médiateur et haut fonctionnaire de défense et de sécurité, TRACFIN et l’agence pour la valorisation de l’État (APIE). Figure aussi au sein de cette action la mise en œuvre de la politique d’action sociale, d’hygiène et sécurité et de prévention médicale au bénéfice des agents en activité ou retraités des ministères économique et financier. 2. « expertise, audit, évaluation et contrôle » : activités des corps de contrôle et d’inspection. 3. « promotion des politiques économique, financière et de l’emploi » : activités menées par le service de la communication (SIRCOM) ; communication interne et externe pour favoriser l’adhésion des publics aux politiques ministérielles. 4. « contribution au respect du droit et à la sécurité juridique » : activités prises en charge par la direction des affaires juridiques.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2010 Développement des entreprises et de l’emploi ANALYSE DES COÛTS Programme n° 134 117 -->
 
 \5. « prestations d’appui et de support » : prestations en matière de systèmes d’information et d’administration électronique, de logistique, d’immobilier, de ressources humaines et de formation. Les dépenses du programme ont été ventilées en gestion 2010 en tenant compte des enseignements des exercices précédents. Le périmètre des déversements se concentre sur les fonctions soutien clairement identifiables. C’est ainsi que si les actions n° 1, 3 et 5 sont ventilées dans les différents programmes de politique, ne sont pas répartis les dépenses et coûts des fonctions d’état-major et de pilotage (cabinets ministériels, secrétariat général, service des achats de l’État, médiateur et haut fonctionnaire de défense et de sécurité, TRACFIN et l’agence pour la valorisation de l’État [APIE]). Ne sont pas ventilés également les dépenses et les coûts des personnels mis à disposition d’autres administrations et les subventions versées dans le cadre de conventions à des organismes extérieurs qui ne participent pas au soutien des programmes de politique des  ministères économique et financier. De même, les dépenses et les coûts des actions n° 2 et 4 ne sont pas déversés car leurs activités vers une multitude de bénéficiaires couvrent des montants unitaires peu significatifs. Une fois la ventilation des dépenses et des coûts internes au programme réalisée, les dépenses et coûts de soutien des actions n° 1, 3 et 5 font l’objet d’un déversement vers les programmes de politique selon un dispositif décomposé en deux temps : 1) Répartition entre les directions et services participant aux actions des programmes de politique selon les principes retenus pour la répartition interne. 2) Répartition dans les actions des programmes de politique selon les clés fournies par les directions ou services en fonction de leur périmètre respectif. Les clés retenues dans un second temps sont, selon les modalités de répartition les plus significatives au regard de la nature de la dépense :
 
@@ -4259,7 +4156,6 @@ LES MOYENS DE GESTION DE POLITIQUE - Ventilation des crédits de l’action « A
 S’agissant des résultats de l’analyse des coûts il peut être observé que les ventilations croisées des dépenses de soutien ou polyvalentes entre les programmes politique ou de soutien au prorata des ressources affectées à la réalisation de chaque action parait pertinente et que les écarts constatés en analyse des coûts s’expliquent en gestion mais ne sont pas imputables à des évolutions des modalités de déversements. Néanmoins, le caractère particulièrement évolutif des interactions entre le programme 134 et son environnement (évolution de la politique de l’emploi, impacts de la création des DDI ou du 318) rend l’analyse de ces résultats particulièrement délicate.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Développement des entreprises et de l’emploi Programme n° 134 ANALYSE DES COÛTS PLR 2010 -->
 
 ### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -4290,7 +4186,6 @@ L'appropriation progressive de la comptabilité générale conditionne égalemen
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2010 Développement des entreprises et de l’emploi ANALYSE DES COÛTS Programme n° 134 119 -->
 
 <!-- tableau id=p119-t113 pages=119 -->
 |  |  |
@@ -4325,7 +4220,6 @@ Les charges comptabilisées en coûts complets, issues des restitutions de la Fo
 # PROGRAMME 223
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2010 Programme n° 223 Tourisme 121 -->
 
 ### PROGRAMME 223
 
@@ -4344,7 +4238,6 @@ Les charges comptabilisées en coûts complets, issues des restitutions de la Fo
 <!-- /sommaire -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Tourisme Programme n° 223 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -4365,7 +4258,6 @@ Les relations entre l’État et l’opérateur national Atout France chargé de
 Conformément au programme « France destination 2020 », sept axes prioritaires ont été définis : les destinations patrimoine et culture, le tourisme d’itinéraire, le tourisme urbain hors Paris, le tourisme de croisière maritime, le tourisme de plaisance, la communication et la promotion de la destination France et le tourisme d’affaires. Ces orientations visent à répondre à la demande touristique tout en recherchant les formes nouvelles et originales de tourisme pour le « premier pays visité au monde ».
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2010 RAPPORT ANNUEL DE PERFORMANCES Programme n° 223 Tourisme 123 -->
 
 A ce titre, plusieurs actions ont été menées à leur terme, avec succès. La réforme des offices de tourisme s’est concrétisée par la création d’un nouveau dispositif de classement. Par ailleurs, la gastronomie et le label « œnotourisme » ont été à l’honneur concomitamment avec le classement au patrimoine de l’UNESCO du « repas gastronomique ». L’objectif est de capitaliser sur la notoriété de certaines destinations viticoles pour offrir un produit complet et attrayant. Au plan local, les contractualisations ont profité de l’impulsion des directions régionales des entreprises, de la concurrence, de la consommation, du travail et de l’emploi (DIRECCTE). Les actions engagées en 2010, au titre du développement économique et social, ont porté principalement sur :
 
@@ -4393,7 +4285,6 @@ Les Rencontres nationales du tourisme 2010, présidées par le ministre en charg
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Tourisme Programme n° 223 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4440,7 +4331,6 @@ Les Rencontres nationales du tourisme 2010, présidées par le ministre en charg
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 223 Tourisme 125 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4479,7 +4369,6 @@ Les Rencontres nationales du tourisme 2010, présidées par le ministre en charg
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Tourisme Programme n° 223 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -4498,7 +4387,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 223 Tourisme 127 -->
 
 <!-- tableau id=p127-t236 pages=127 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4533,7 +4421,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Tourisme Programme n° 223 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4576,7 +4463,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 223 Tourisme 129 -->
 
 <!-- tableau id=p129-t137 pages=129 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
@@ -4606,7 +4492,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Tourisme Programme n° 223 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES3
 
@@ -4654,15 +4539,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 223 Tourisme 131 -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Tourisme Programme n° 223 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 [^3]: 3 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 223 Tourisme 131 -->
 
 <!-- tableau id=p131-t298 pages=131 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (2)
@@ -4684,7 +4566,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^4]: 4 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2010 ou 2009) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Tourisme Programme n° 223 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -4711,7 +4592,6 @@ Action n°03 (6,73%)
 Action n°04 (0,18%)
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2010 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 223 Tourisme 133 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -4734,7 +4614,6 @@ ACTION n° 03 : Politiques favorisant l’accès aux vacances
 ACTION n° 04 : Soutien du programme tourisme
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Tourisme Programme n° 223 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4764,7 +4643,6 @@ Source des données : calculs basés sur le budget consolidé d’Atout France.
 La baisse de la part des partenariats dans le financement d’Atout France constatée entre 2009 et 2010 s’explique notamment par l’évolution de la politique partenariale d’Atout France dans un contexte de mise en œuvre de la nouvelle stratégie de l’opérateur. Ainsi, la stratégie « Destination France » d’Atout France pour la période 2010-2020 intègre l’essor économique des BRIC (Brésil, Russie, Inde et Chine) et son impact sur la demande touristique (ces pays représentent 42 % de la population mondiale et 15 % du PIB global). A ce titre, un montant de 4,1 M€ a été consacré à ces pays en 2010 dans le budget de l’opérateur avec un effet de levier qui a suscité des partenariats à hauteur de 45 % de ce montant total. L’évolution constatée du niveau de partenariat s’explique par le délai d’appropriation de ces nouvelles orientations par les partenaires habituels d’Atout France, et en particulier les  acteurs territoriaux du tourisme.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 223 Tourisme 135 -->
 
 ### OBJECTIF n° 2 : Favoriser l’amélioration de l’offre touristique pour répondre aux attentes du marché et orienter la demande en accompagnant les démarches qualité
 
@@ -4792,7 +4670,6 @@ Mode de calcul : Rapprochement de bases de données et exploitations des fichier
 La relance du plan et de la marque « Qualité Tourisme » décidée en cours d’année a permis de remobiliser les différents partenaires, au premier rang desquels se situent les réseaux des professionnels. L’évolution du nombre d’établissements détenteurs de la marque atteste d’une augmentation conforme aux prévisions définies antérieurement. Les premières informations, non consolidées, reçues des réseaux montrent que l’intérêt de la marque « Qualité Tourisme » est effectif et se traduit par un taux d’occupation supérieur à celui d’établissements n’en bénéficiant pas. Cependant, le taux global d’occupation n’est pas encore renseigné car il nécessite un complément d’information concernant essentiellement des entreprises détentrices de la marque et qui n’appartiennent pas à un réseau.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Tourisme Programme n° 223 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 ### OBJECTIF n° 3 : Evaluer l’impact des mesures fiscales en faveur de l’Agence nationale pour les chèques-vacances
 
@@ -4813,7 +4690,6 @@ Source des données (2008) : extrait d’une enquête BVA pour le compte de l’
 Le rapport d'audit du dispositif de performance du programme par le comité interministériel d'audit des programmes (CIAP) en janvier 2010 considère que l'indicateur actuel "ne mesure que très imparfaitement la performance du programme, c'est-à-dire un résultat obtenu rapporté à des moyens mis en œuvre, car l'évolution de ce ratio n'est liée que de manière très indirecte et partielle à l'action du responsable de programme, ou même de l'ANCV". Il a été décidé de suivre les préconisations des auditeurs et de remplacer cet indicateur dès le PLF 2011 par la mesure de l'impact des politiques sociales de l'ANCV grâce au nombre cumulé de bénéficiaires.
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 223 Tourisme 137 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4860,7 +4736,6 @@ Le rapport d'audit du dispositif de performance du programme par le comité inte
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Tourisme Programme n° 223 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 Le programme Tourisme définit des politiques nationales qui donnent lieu, dans dix-sept régions, à des contrats de projet pour la période 2007-2013. Huit régions bénéficient parallèlement d’un dispositif de contractualisation comparable « hors CPER ».
 
@@ -4879,7 +4754,6 @@ Pour 2010, la consommation des crédits dans le cadre des CPER s’est élevée 
 - le développement du label « tourisme et handicap », permettant le développement de l’accessibilité des équipements de tourisme aux personnes handicapées, conformément à la loi du 11 février 2005 relative à l’égalité des chances, la participation et la citoyenneté des personnes handicapées. Parallèlement, le montant des contractualisations hors CPER s’élève à 4,50 M€ en AE et 4,03 M€ en CP, sur des thématiques identiques aux contractualisations CPER (qualité, observation, développement durable et accessibilité). Comme pour les CPER, les montants prévisionnels de ces dépenses, ont pu être inférieurs à l’exécution du fait de révision à mi-parcours, de la modification de certaines opérations ou de redéploiement en fonction de l’état d’avancement des opérations.
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 223 Tourisme 139 -->
 
 <!-- tableau id=p139-t184 pages=139 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -4925,7 +4799,6 @@ Au plan central, les restes à payer concernent principalement l'exécution des 
 Aux retraits d'engagement qui n'ont pu être rattachés aux actions (« Écart entre AE RAP et AE LR » pour un montant de 515 K€), il faut ajouter les retraits d'engagement par action (774 k€) qui sont détaillés dans le volet JPE.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Tourisme Programme n° 223 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4970,7 +4843,6 @@ L’abondement exceptionnel (1,4 M€) a été réalisé à partir d’un redép
 Le programme « Tourisme » comprend, depuis 2008, la contribution de l’État aux Expositions internationales. L'Exposition universelle de Shanghai s’est déroulée du 1er mai au 31 octobre 2010 et elle a accueilli près de 73 millions de visiteurs (dont 95 % de chinois).
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 223 Tourisme 141 -->
 
 La contribution de l’État s’est élevée à 9,03 M€ en AE et en CP dont  6,65 M€ en AE et CP au titre des crédits inscrits en loi de finances après minoration de la régulation budgétaire. Le complément est issu d’un transfert sur le programme « Tourisme » de la contribution du ministère de la culture (2,37 M€). La participation de la France au concours européen EDEN (« European Destinations of Excellence ») pour l’année 2010, qui vise à récompenser les destinations touristiques se distinguant par la poursuite d'un objectif alliant croissance économique et développement durable, s’est élevée à 68,3 K€ en AE et CP. De plus, 614 k€ ont été versés à Atout France pour financer :
 
@@ -4998,7 +4870,6 @@ La contribution de l’État s’est élevée à 9,03 M€ en AE et en CP dont  
 Les crédits de fonctionnement courant de l’action « Économie du tourisme » ont permis la poursuite d’enquêtes statistiques. Il s’agit de l’enquête « suivi de la demande touristique des Français » (SDT) pour un montant de 27 k€ en AE et 945 k€ en CP et de l’«enquête auprès des visiteurs venant de l’étranger » (EVE) pour un montant de 1 478 k€ en AE et 590 k€ en CP. L’enquête SDT est un outil d’analyse conjoncturelle de la demande touristique, qui permet de suivre l’évolution des comportements touristiques de la clientèle française. L’enquête EVE permet de mesurer le volume trimestriel des flux touristiques des non-résidents à la sortie du territoire et d'observer leurs comportements en France métropolitaine. La réalisation de ces enquêtes, qui donnent lieu à des marchés triennaux, a été marquée par le renouvellement du marché EVE en juillet 2010.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Tourisme Programme n° 223 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 En outre, certaines études relatives à des thématiques touristiques particulières ont été menées pour un montant de 289 k€ en AE et 218,6 k€ en CP, notamment sur les sujets suivants : analyse comparative des économies touristiques française et espagnole, situation de l’économie touristique littorale, analyse de l’impact des mesures de la « loi tourisme » sur les produits déployés par les opérateurs, étude sur l'état des lieux du parc français des résidences mobiles de loisirs, situation économique des stations thermales françaises et enquête sur les vacances d'hiver des français. L’amélioration de l’observation touristique locale a bénéficié d’une dotation de 61,7 k€ en AE et 15,3 k€ en CP qui a notamment permis le financement d’une étude sur la fréquentation et les comportements touristiques dans certaines régions. L’écart entre la prévision et l’exécution s’explique essentiellement par le non règlement de l’enquête de fréquentation (350 k€ en AE=CP) conduite avec l’INSEE, en raison de retards dans la définition des modalités techniques de cette étude. Cette prestation sera régularisée en 2011. Par ailleurs, 43,6 k€ en AE et CP ont permis au Comité français d’accréditation (COFRAC) de définir le référentiel d'accréditation des organismes chargés du contrôle du nouveau classement hôtelier.
 
@@ -5028,7 +4899,6 @@ Les crédits d’intervention (titre 6) de cette action se décomposent de la ma
 Pour ces actions, les écarts entre la prévision et l’exécution s’expliquent essentiellement par le redéploiement de crédits vers Atout-France (270 k€ sur un total de 1,4 M€). 2. Dans le cadre de l’action 2, les opérations contractualisées des CPER et hors CPER ont représenté des dépenses d’un montant de 6,54 M€ en AE et 6,09 M€ en CP  (cf. développement des grands projets transversaux). Par ailleurs, 376 k€ en AE et 370 k€ en CP ont été consacrés aux dossiers de réserve parlementaire. Dans le cadre de la procédure de fiabilisation des engagements, des retraits d’engagement ont été réalisés à hauteur de 8,6 k€ pour les services centraux et 129,8 k€ pour les services déconcentrés.
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 223 Tourisme 143 -->
 
 <!-- tableau id=p143-t160 pages=143 -->
 - **Titre** : ACTION n° 03 : Politiques favorisant l’accès aux vacances
@@ -5073,7 +4943,6 @@ En outre, une subvention d’un montant de 10,1 k€ en AE et CP a été versée
 Enfin, le soutien à l’ANMSM (« Association Nationale des Maires des Stations de Montagnes ») s’est élevé à 20 k€ en AE et CP.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Tourisme Programme n° 223 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 #### 2. Dans le cadre de l’action 3, les opérations contractualisées des CPER et hors CPER ont représenté des dépenses d’un montant de 3,24 M€ en AE et 1,98 M€ en CP.
 
@@ -5121,7 +4990,6 @@ La consommation en AE pour l’action 4 est de 695,4 k€ (sans prise en compte 
 S’agissant des dépenses pour immobilisations corporelles de l’État, les crédits consommés correspondent à l’acquisition de matériel dans deux régions (Guyane et Midi-Pyrénées).
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2010 OPÉRATEURS Programme n° 223 Tourisme 145 -->
 
 ## OPÉRATEURS
 
@@ -5152,7 +5020,6 @@ S’agissant des dépenses pour immobilisations corporelles de l’État, les cr
 (1) La réalisation 2009 reprend la présentation du RAP 2009. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2010 fait référence aux plafonds votés en Loi de finances initiale 2010 ou, le cas échéant, en Loi de finances rectificative 2010. Les emplois mis à disposition auprès de l’opérateur Atout-France sont rémunérés sur le programme 134 « Développement des entreprises et de l’emploi » de la mission « Économie ».
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Tourisme Programme n° 223 OPÉRATEURS PLR 2010 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -5205,7 +5072,6 @@ S’agissant des dépenses pour immobilisations corporelles de l’État, les cr
 (1) soumis à l’approbation du conseil d’administration
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2010 OPÉRATEURS Programme n° 223 Tourisme 147 -->
 
 ### DÉPENSES 2010 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -5236,7 +5102,6 @@ S’agissant des dépenses pour immobilisations corporelles de l’État, les cr
 Atout France, opérateur unique de l’État dans le secteur du tourisme, est issu de la fusion en 2009 des deux opérateurs « ODIT-France » et « Maison de la France ». Ce rapprochement a permis une synergie entre les compétences des deux entités (ingénierie d’opérations touristiques en France, promotion de la France à l’étranger) et a offert une gamme intégrée de services à l’ensemble des professionnels du tourisme français. Une convention d’objectifs et de moyens a été signée entre le ministre chargé du tourisme et le directeur général d’Atout France le 25 octobre 2010 pour la période 2010-2012. Elle a notamment pour objet de décrire les missions et les objectifs confiés par l’État au GIE Atout France et de détailler les actions mises en œuvre par l’opérateur pour atteindre les objectifs et les missions qui lui ont été fixés. Les missions confiées à cette nouvelle agence ont permis de mieux suivre et anticiper les évolutions du marché en développant une véritable plateforme d’intelligence économique du tourisme, de mettre en œuvre une politique plus coordonnée entre les différents acteurs et de mieux accompagner les partenaires publics et privés dans leur démarche marketing en direction du grand public ou des professionnels, en France comme à l’étranger. La subvention pour charges de service public versée par l’État à Atout France en 2010 s’est élevée à 33,57 M€ en AE et en CP, à comparer à 34,54 M€ en CP en loi de finances.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Tourisme Programme n° 223 OPÉRATEURS PLR 2010 -->
 
 Par rapport à la LFI, cette subvention est minorée de la régulation budgétaire et intègre l’abondement exceptionnel versé à Atout France (1,4M€), à partir d’un redéploiement des crédits du programme 223, pour financer l’exercice des nouvelles missions régaliennes prévues par la loi de développement et de modernisation des services touristiques. Les dépenses d’intervention du GIE (hors personnel et fonctionnement) dont le montant total s’élève à plus de 43 M€ sont composés à près de 90 % par des actions de promotion. Elles ont concerné pour près de 66 % l’organisation de campagnes de promotion à destination du grand public (26 M€), pour 30 % des actions en direction des professionnels du tourisme (12 M€), et, pour 4 % des actions de relations publiques. En 2010, Atout France a poursuivi ses missions relatives à la promotion de la France, à l’observation et à la réflexion sur l’attractivité touristique. Il s’agit notamment de développer la nouvelle stratégie marketing découlant du plan gouvernemental « Destination France 2020 » destiné à faire de la France le leader européen du tourisme en termes de recettes et de finaliser les actions de la stratégie marketing 2005-2010 vers le grand public (conquête de nouvelles clientèles, anticipation de l’émergence de nouveaux marchés, etc.). La gestion 2010 de l’opérateur a également été marquée par l’exercice de nouvelles missions :
 
@@ -5249,7 +5114,6 @@ La loi du 22 juillet 2009 a simplifié le régime de la vente de voyages en remp
 Atout France a mis en place une commission de l’hébergement touristique marchand, chargée notamment de donner un avis sur les projets de référentiels de classement. Les dispositions de la nouvelle procédure de classement des hôtels, qui confient à des organismes privés accrédités par le comité français d’accréditation (COFRAC) la visite des établissements, sont entrées en vigueur depuis le 1er janvier 2010. Au 31 décembre 2010, environ 650 établissements hôteliers ont été classés selon les nouvelles normes. Atout France a également élaboré, en concertation avec les professionnels, les référentiels de classement des campings, des parcs résidentiels de loisirs, des résidences de tourisme, des villages résidentiels de tourisme, des meublés de tourisme, des villages de vacances et des offices de tourisme.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2010 ANALYSE DES COÛTS Programme n° 223 Tourisme 149 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -5346,7 +5210,6 @@ CONDUITE ET PILOTAGE DES POLITIQUES
 TRANSMISSION DES SAVOiRS ET DEMOCRATISATION DE LA CULTURE
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Tourisme Programme n° 223 ANALYSE DES COÛTS PLR 2010 -->
 
 <!-- tableau id=p150-t158 pages=150 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -5383,7 +5246,6 @@ Modalités de déversement L’action « Soutien au programme » du programme «
 L’application d’une clé de ventilation de l’action soutien au prorata des effectifs de chaque action n’influe pas sur la part relative de chaque action. De ce fait, les résultats après ventilation interne de l’action soutien sont conformes à la répartition des crédits initiaux par action.
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2010 ANALYSE DES COÛTS Programme n° 223 Tourisme 151 -->
 
 <!-- tableau id=p151-t143 pages=151 -->
 - **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
@@ -5418,7 +5280,6 @@ Modalités de déversement Afin de favoriser l’optimisation des moyens de gest
 - du programme 309 « Entretien des bâtiments de l’Etat » pour des dépenses d’entretien. MOYENS DE GESTION POLITIQUES ET MODALITES DE VENTILATION DES CREDITS Les moyens humains participant à la mise en œuvre du programme sont désormais inscrits sur le programme 134 « Développement des entreprises et de l’emploi ». Ceux-ci sont déversés en analyse des coûts sur les actions du programme au prorata du poids respectif de chacune. Le programme « Tourisme » déverse des crédits sur le programme 224 « Transmission des savoirs et démocratisation de la culture » au titre de sa contribution à la mise en œuvre de ce programme. FONCTIONS DE SOUTIEN MINISTERIELLES ET MODALITES DE VENTILATION DES CREDITS Le programme 218 « Conduite et pilotage des politiques économique et financière » a porté en 2010 les fonctions de soutien mutualisées des ministères économique et financier. Pour ce faire, il est structuré en cinq actions : 1. « état-major, médiation et politiques transversales » : cabinets ministériels, secrétariat général, service des achats de l’État, médiateur et haut fonctionnaire de défense et de sécurité, TRACFIN et l’agence pour la valorisation de l’État (APIE). Figure aussi au sein de cette action la mise en œuvre de la politique d’action sociale, d’hygiène et sécurité et de prévention médicale au bénéfice des agents en activité ou retraités des ministères économique et financier. 2. « expertise, audit, évaluation et contrôle » : activités des corps de contrôle et d’inspection. 3. « promotion des politiques économique, financière et de l’emploi» : activités menées par le service de la communication (SIRCOM) ; communication interne et externe pour favoriser l’adhésion des publics aux politiques ministérielles. 4. « contribution au respect du droit et à la sécurité juridique » : activités prises en charge par la direction des affaires juridiques. 5. « prestations d’appui et de support » : prestations en matière de systèmes d’information et d’administration électronique, de logistique, d’immobilier, de ressources humaines et de formation. Les dépenses du programme ont été ventilées en gestion 2010 en tenant compte des enseignements des exercices précédents. Le périmètre des déversements se concentre sur les fonctions soutien clairement identifiables. C’est ainsi que si les actions n° 1, 3 et 5 sont ventilées dans les différents programmes de politique, ne sont pas répartis les dépenses et coûts des fonctions d’état-major et de pilotage (cabinets ministériels, secrétariat général, service des achats de l’État, médiateur et haut fonctionnaire de défense et de sécurité, TRACFIN et l’agence pour la valorisation de l’État [APIE]). Ne sont pas ventilés également les dépenses et les coûts des personnels mis à disposition d’autres administrations et les subventions versées dans le cadre de conventions à des organismes extérieurs qui ne participent pas au soutien des programmes de politique des ministères économique et financier De même, les dépenses et les coûts des actions n° 2 et 4 ne sont pas déversés car leurs activités vers une multitude de bénéficiaires couvrent des montants unitaires peu significatifs. Une fois la ventilation des dépenses et des coûts internes au programme réalisée, les dépenses et coûts de soutien des actions n° 1, 3 et 5 font l’objet d’un déversement vers les programmes de politique selon un dispositif décomposé en deux temps : 1) Répartition entre les directions et services participant aux actions des programmes de politique selon les principes retenus pour la répartition interne. 2) Répartition dans les actions des programmes de politique selon les clés fournies par les directions ou services en fonction de leur périmètre respectif. Les clés retenues dans un second temps sont, selon les modalités de répartition les plus significatives au regard de la nature de la dépense :
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Tourisme Programme n° 223 ANALYSE DES COÛTS PLR 2010 -->
 
 - au prorata des équivalents temps plein travaillé (ETPT) par action (majoritairement) ;
 
@@ -5449,7 +5310,6 @@ L'appropriation progressive de la comptabilité générale conditionne égalemen
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2010 ANALYSE DES COÛTS Programme n° 223 Tourisme 153 -->
 
 <!-- tableau id=p153-t113 pages=153 -->
 |  |  |
@@ -5472,7 +5332,6 @@ Les charges comptabilisées en coûts complets, issues des restitutions de la Fo
 # PROGRAMME 220
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2010 Statistiques et études économiques Programme n° 220 155 -->
 
 ### PROGRAMME 220
 
@@ -5490,7 +5349,6 @@ Les charges comptabilisées en coûts complets, issues des restitutions de la Fo
 <!-- /sommaire -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Statistiques et études économiques Programme n° 220 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -5519,7 +5377,6 @@ L’Insee anime avec Eurostat un groupe de « parrainage » sur la mise en œuvr
 L’Insee contribue également à plusieurs des réseaux collaboratifs entre instituts nationaux de statistique, baptisés ESSnets, qui préparent la mise en œuvre de la vision à 10 ans du Système statistique européen. L’objectif est de gagner en efficience pour répondre à une demande croissante de statistiques européennes avec des ressources qui tendent à diminuer. L’Insee, membre de cinq ESSnets, en coordonne actuellement un sur le profilage des groupes d’entreprises et un autre sur la préparation de la standardisation de certains éléments du processus de production statistique.
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2010 RAPPORT ANNUEL DE PERFORMANCES Programme n° 220 Statistiques et études économiques 157 -->
 
 ### RÉPONSE AUX DEMANDES D’INFORMATION ÉCONOMIQUE ET SOCIALE
 
@@ -5548,7 +5405,6 @@ Un autre progrès majeur a été réalisé concernant la mesure des prix à la c
 L’amélioration de l’organisation et des processus est systématiquement recherchée par l’Insee, à travers la mise en œuvre de nouvelles méthodologies statistiques, le recours accru aux nouvelles technologies de l’information, la réingénierie des processus, la mutualisation des moyens et la rationalisation de l’organisation interne de l’Institut. À ce titre, l’Insee a prévu, dans le cadre de son plan Ambitions 2015, de créer une direction de la méthodologie au sein de sa direction générale.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Statistiques et études économiques Programme n° 220 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 En matière de production statistique, le recours à l’internet dans la collecte des enquêtes auprès des personnes a fait l'objet d'avancées méthodologiques majeures. Des expérimentations ont été réalisées sur deux enquêtes, l’une sur les technologies de l'information et de la communication, l’autre sur le logement. Ces expériences feront l'objet d'évaluations et de documents méthodologiques. Une enquête Internet-papier devrait avoir lieu au premier semestre de 2011 sur la mesure de la qualité de la vie, toujours pour la mise en œuvre des recommandations du rapport Stiglitz.
 
@@ -5570,7 +5426,6 @@ Par ailleurs, l’Insee a poursuivi la mutualisation des fonctions support. Le 1
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 220 Statistiques et études économiques 159 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5621,7 +5476,6 @@ Par ailleurs, l’Insee a poursuivi la mutualisation des fonctions support. Le 1
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Statistiques et études économiques Programme n° 220 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -5664,7 +5518,6 @@ Par ailleurs, l’Insee a poursuivi la mutualisation des fonctions support. Le 1
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 220 Statistiques et études économiques 161 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -5684,7 +5537,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Statistiques et études économiques Programme n° 220 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 <!-- tableau id=p162-t236 pages=162 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -5714,7 +5566,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 (*) y.c. FDC et ADP
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 220 Statistiques et études économiques 163 -->
 
 <!-- tableau id=p163-t237 pages=163 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -5727,7 +5578,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Statistiques et études économiques Programme n° 220 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -5771,7 +5621,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 220 Statistiques et études économiques 165 -->
 
 <!-- tableau id=p165-t137 pages=165 -->
 - **Titre** : ARRÊTÉ DE REPORT
@@ -5827,7 +5676,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Statistiques et études économiques Programme n° 220 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 <!-- tableau id=p166-t137 pages=166 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -5838,7 +5686,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2010 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 220 Statistiques et études économiques 167 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -5868,7 +5715,6 @@ Action n°05 (30,23%)
 Action n°06 (12,31%)
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Statistiques et études économiques Programme n° 220 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -5885,7 +5731,6 @@ ACTION n° 05 : Soutien
 ACTION n° 06 : Action régionale
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 220 Statistiques et études économiques 169 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5933,7 +5778,6 @@ L’indicateur concernant la diffusion des indices économiques conjoncturels es
 L’indicateur cherche à rendre compte des objectifs de qualité et de rapidité dans la production tant des informations de comptabilité nationale que des indices économiques conjoncturels au regard des engagements européens. En 2010, les engagements pris pour la diffusion, dans les délais prévus, des résultats des comptes nationaux trimestriels (« estimation précoce », « premiers résultats » et « résultats détaillés ») ont été tenus : les 12 transmissions ont été réalisées dans les délais exigés par nos engagements européens. La cible annuelle, qui fixe à 5 jours au plus le retard cumulé de diffusion des indices économiques conjoncturels au regard des engagements européens, a été respectée en 2010. 72 transmissions à Eurostat ont été effectuées en 2010, dont 64 obligatoires sont prises en compte dans la construction de l’indicateur. Le retard cumulé de 2 jours a été enregistré lors de la livraison des indices de prix de vente industriels de février, pour laquelle Eurostat a constaté le 7 avril qu’une série envoyée le 30 mars était incomplète. Un nouvel envoi a été fait ce même jour avec cette fois-ci toutes les séries complètes ; l'indicateur prend donc en compte la date de ce dernier envoi en retard pour l’échéance fixée au 5 avril.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Statistiques et études économiques Programme n° 220 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 ### OBJECTIF n° 2 : Traiter l’enquête de recensement dans les délais qui assurent la qualité
 
@@ -5970,7 +5814,6 @@ Pour la troisième année consécutive, l’Insee a traité et publié dans les 
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 220 Statistiques et études économiques 171 -->
 
 Commentaires techniques
 
@@ -6009,14 +5852,12 @@ Le principe est de compter le nombre d’informations collectées, chaque répon
 C’est dans un contexte bien réel de difficultés croissantes pour obtenir les réponses des ménages aux enquêtes (limitation des accès aux logements des personnes à enquêter, manque de disponibilité des ménages ou refus de réponse…) que la cible fixée est de ne pas éroder le niveau d’efficience atteint en 2006. Tenant compte d’un comportement assez volatile de l’indicateur, cette stabilité est considérée comme atteinte si le résultat observé est compris dans une fourchette de plus ou moins 10 % autour du résultat de 2006.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Statistiques et études économiques Programme n° 220 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 ### ANALYSE DES RÉSULTATS
 
 L’objectif fixé pour 2010 de ne pas éroder de plus de 10% le niveau d’efficience atteint en 2006 a été respecté, l’indicateur s’améliorant même par rapport à l’exercice 2009 (85,6 contre 90,8 – cette dernière valeur ayant été corrigée par rapport à celle indiquée dans le PAP 2011). Ce résultat s'explique par une augmentation de près de 50 % de l’échantillon de l’enquête Emploi en continu, débutée en 2009 et poursuivie en 2010, qui s'est faite sans augmentation notable des effectifs pour la gérer. De même, l’enquête associée cette année à l’enquête emploi en continu sur le thème de la santé au travail concernait une part plus importante de répondants, sans que cela n’implique un temps de conception plus important. Le léger fléchissement des taux de réussite à l'enquête (82,7 % en 2010 au lieu de 83,4 % en 2009) n'a pas contrebalancé cette évolution.
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 220 Statistiques et études économiques 173 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6061,7 +5902,6 @@ Précisions méthodologiques
 L’écart important entre la réalisation 2010 des dépenses de personnel (342 390 121 euros) et le total des crédits dépensés en titre 2 (363 926 525 euros) s’explique notamment par la masse salariale des enquêteurs (18 M€) : en effet, l’Insee emploie structurellement de 1 200 à 1 400 enquêteurs, vacataires, qui ne sont pas comptabilisés dans son plafond d’emplois. En LFI 2010, la prévision de consommation d’emplois du programme s’élevait à 5 487 ETPT. Au terme de la gestion, la consommation moyenne annuelle s’établit à 5 328 ETPT dont 7 % de catégorie A+, 22 % de catégorie A, 40 % de catégorie B et 31 % de catégorie C. (Source : restitution tirée de l’outil de décompte des emplois (ODE) ajustée des correctifs techniques). Le taux de consommation se situe donc à 97 %. L’écart en emplois est de -154 ETPT entre la réalisation et la LFI 2010 (après transferts en gestion de -5 ETPT).
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 Entre 2009 et 2010, l’évolution de la consommation est de -138 ETPT et traduit l’extension en année pleine des suppressions d’emplois (-12 ETPT), la mise en œuvre du schéma d’emplois 2010 (-65 ETPT) ainsi que l’effet des transferts d’emplois intervenus en LFI 2010.
 
@@ -6106,7 +5946,6 @@ La structure des emplois du programme conforte celle constatée en gestion 2009.
 Toutes catégories confondues, 349 départs sont intervenus en 2010 (hors transferts) dont 273 au titre des départs en retraite, soit 159 ETPT au total.
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 220 Statistiques et études économiques 175 -->
 
 Les dates moyennes de sortie sont estimées au mois de septembre pour les agents de catégorie A+, au mois de juillet pour les agents de catégorie A, au mois de septembre pour les agents de catégorie B et au mois de juin pour les agents de catégorie C. Ces derniers en particulier, sont en moyenne sortis trois mois plus tôt que ce qui avait été prévu. Le nombre de sorties autres que les départs en retraite est de 76 ETP pour 24 prévus dans le PAP 2010.
 
@@ -6142,7 +5981,6 @@ La différence entre la prévision et la réalisation 2010 s’explique par la n
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p176-t135 pages=176 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -6188,7 +6026,6 @@ Les effectifs gérants sont exprimés en ETP. Les effectifs gérés sont en effe
 (1) mise à disposition (MAD) (2) congé de longue durée (CLD), congé de fin d’activité (CFA)
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 220 Statistiques et études économiques 177 -->
 
 <!-- tableau id=p177-t137 pages=177 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -6243,7 +6080,6 @@ En 2010, les coûts moyens indiciaires et indemnitaires d’entrées/sorties par
 La hausse de la valeur du point fonction publique au 1er juillet 2010 (+0,5 %) a représenté une dépense de 0,6 M€. L’extension en année pleine des augmentations du point fonction publique de 2009 (0,5 % au 1er juillet 2009 et 0,3 % au 1er octobre) s’est élevée à 1,1 M€. L’indemnité dite de garantie individuelle de pouvoir d’achat, prévue par le décret n°2008-539 du 6 juin 2008, a été versée à 397 agents de l’INSEE pour un coût de 297 595 €.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p178-t135 pages=178 -->
 - **Titre** : PRINCIPALES MESURES CATÉGORIELLES
@@ -6284,7 +6120,6 @@ Un glissement vieillesse technicité (GVT) négatif de -3,8 M€ représente l�
 Les dépenses 2010 au titre du CAS Pensions sont en cohérence avec le montant provisionné en LFI 2010. Le montant de la cotisation employeur à la Caisse nationale d’allocations familiales pour les personnels titulaires du ministère a été de 7,6 M€. Le montant de la cotisation employeur au Fonds national d’aide au logement a été de 0,8 M€.
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 220 Statistiques et études économiques 179 -->
 
 <!-- tableau id=p179-t150 pages=179 -->
 - **Titre** : PRESTATIONS SOCIALES
@@ -6316,7 +6151,6 @@ L’action sociale ministérielle et interministérielle (aide aux familles, log
 L’année 2010 a été marquée en matière budgétaire et comptable par la mise en place d’une organisation budgétaire basée sur un BOP unique (au lieu de 26 en 2009), la centralisation des actes de gestion au sein d’une seule structure (division des prestations financières), le passage à l’outil CHORUS et la montée en puissance du service facturier. Ces changements importants ont directement affecté la gestion et rendent aujourd’hui délicate, sur certains postes, l’analyse de l’exécution de la dépense et sa comparaison avec les prévisions. Globalement, les dépenses de l’action n°5 « Soutien » issues de CHORUS sont ainsi supérieures aux prévisions alors que les dépenses des autres actions apparaissent en retrait par rapport à la LFI. Dans la justification au premier euro par action sont reprises les données effectives de gestion telles que transcrites dans CHORUS, mais le tableau ci-dessous fait apparaître des données retraitées en fonction de la connaissance acquise de l’exécution du budget de l’Insee et du coût des opérations, afin d’affecter les montants en dépense les plus importants aux actions qui les supportent effectivement.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 Ce retraitement a été réalisé en s’appuyant sur deux sources d’information complémentaires :
 
@@ -6338,7 +6172,6 @@ L’analyse combinée de la consommation de crédits selon ces deux axes, dans l
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 220 Statistiques et études économiques 181 -->
 
 <!-- tableau id=p181-t184 pages=181 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -6380,7 +6213,6 @@ L’analyse combinée de la consommation de crédits selon ces deux axes, dans l
 Le solde des engagements non couverts par des paiements au 31/12/2010 correspond essentiellement aux marchés de travaux de la rénovation de la direction régionale de Midi-Pyrénées, pour un montant de 3 M€, à des dépenses informatiques (notamment pour des licences) à hauteur de 2,9 M€ et à 4,6 M€ de diverses charges à payer à l’issue de la gestion 2010 qui ont donné lieu à engagements juridiques. Le reliquat des engagements non couverts soit 11,9 M€ correspond à des marchés immobiliers ou informatiques qui donneront lieu à des retraits d’AE ou qui ne seront pas basculés en gestion 2011.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -6426,7 +6258,6 @@ L’action n°1 « Infrastructure statistique »  regroupe les activités à car
 - -0,6 M€ en AE et 0,8 M€ en CP pour les frais de communication (presse, radio, affiches et marché de prestation d’une agence de communication) ;
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 220 Statistiques et études économiques 183 -->
 
 - -1,4 M€ en AE=CP pour les frais de déplacement des superviseurs, répartis en 0,6 M€ de dépenses de carburant et de locations de véhicules et 0,8 M€ d’indemnités de déplacement (le recensement mobilise chaque année plus de 500 superviseurs qui accompagnent le travail des 8 000 coordonnateurs communaux concernés par l’enquête de recensement). Sur les 1,7 M€ consommés en AE=CP par les activités autres que le recensement, tels l’indice des prix à la consommation, la tenue du répertoire SIRENE, la diffusion de l’information statistique, la répartition par grand poste de dépenses est la suivante :
 
@@ -6450,7 +6281,6 @@ L’action n°1 « Infrastructure statistique »  regroupe les activités à car
 Ce poste comprend la dotation forfaitaire versée aux communes au titre du recensement de la population. Budgétée à hauteur de 22,9 M€, la dépense réelle de crédits d’intervention s’élève à 21,6 M€ en AE=CP. Cet écart s’explique par une actualisation du nombre de logements par rapport aux hypothèses retenues qui entrent dans la formule de calcul de la dotation de recensement. Celle-ci est en effet basée sur le nombre de logements et d’habitants de la commune, valorisé par un taux. En 2010, les taux sont de 1,13 € par logement pour les communes de métropole (1,35 € pour les communes des DOM) et de 1,17 € par habitant pour les communes de métropole (2,04 € pour les communes des DOM). Le montant minimum de la dotation est de 131 €. En 2010, le recensement annuel de la population a été réalisé auprès de 8 093 communes de métropole et des DOM. En effet, chaque année, une commune de moins de 10 000 habitants sur cinq est recensée, ainsi que toutes les communes de 10 000 habitants et plus (par sondage auprès de 8 % environ des habitants pour ces dernières). L’enquête de recensement a ainsi concerné 9,2 millions de personnes correspondant à 4,7 millions de logements. 530 superviseurs, agents titulaires de l’Insee principalement, ont été mobilisés en janvier-février 2010 et ont accompagné les enquêtes de recensement réalisées sous la responsabilité des communes concernées et auxquelles contribuent plus de 20 000 agents recenseurs. 30 K€ prévus ont par ailleurs été versés au titre de la réserve parlementaire mais imputés par erreur sur la catégorie « subventions pour charges de service public ». L’exécution retraitée (cf. supra) est majorée de 3 M€ par rapport à celle présentée sous cette action. Elle réintègre notamment la dépense pour immobilisations incorporelles (correspondant à des projets relatifs à l’infrastructure statistique) à hauteur de 1,1 M€ en CP et des dépenses de fonctionnement (notamment achat et saisie de fichiers) pour 1,9 M€, réimputées sur l’action n°5 « Soutien ».
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p184-t147 pages=184 -->
 - **Titre** : ACTION n° 02 : Information sur les entreprises et synthèses économiques
@@ -6495,7 +6325,6 @@ L’action n°2 « Information sur les entreprises et synthèses économiques  �
 - -0,3 M€ d’impression, de documentation, de frais d’affranchissement et de téléphonie. La nature des dépenses conduit à une consommation des AE (2,4 M€) très proche des CP. Ces données reflètent imparfaitement la réalité des coûts au regard du volume d’enquêtes géré. Le retraitement des données, intégrant, d’une part, l’exhaustivité des coûts relatifs à l’enquête mensuelle sur la fréquentation des hôtels, et, d’autre part, d’autres enquêtes (enquête de fréquentation de l’hôtellerie de plein air, enquêtes sur les liaisons financières (LIFI), enquêtes auprès des branches industrielles, enquêtes thématiques ponctuelles), conduit à réévaluer la dépense totale sur cette action à 5,1 M€ environ au lieu de 2,6 M€. Le solde de 2,5 M€ a été imputé sur l’action n°5 « Soutien » (cf. supra).
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 220 Statistiques et études économiques 185 -->
 
 <!-- tableau id=p185-t147 pages=185 -->
 - **Titre** : ACTION n° 03 : Information démographique et sociale
@@ -6540,7 +6369,6 @@ Cette action regroupe essentiellement les crédits nécessaires à la réalisati
 - d’achat de fichiers pour 0,9 M€. La nature des dépenses conduit à une consommation des AE (1,4 M€) très proche des CP.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 Sur les deux derniers postes listés ci-dessus, les données d’exécution ont été retraitées (cf. supra) pour se rapprocher des coûts analytiques de gestion. A titre d’illustration, les seuls achats de fichiers des DADS (déclarations annuelles de données sociales) auprès de la CNAV (fichiers qui permettent à l’Insee de produire l’essentiel de ses statistiques d’emploi et de revenus) ont atteint en 2010 plus de 3 M€. L’enquête sur l’emploi représente à elle seule un montant de dépenses de 0,5 M€. Comme pour l’action n°2 « Information sur les entreprises et synthèses économiques », l’analyse des coûts par enquête et des comptes du plan comptable de l’Etat conduit à retraiter en CP ces dépenses pour les porter à 3,6 M€ au lieu de 1,6 M€ par une minoration de l’exécution imputée sur l’action n° 5 « Soutien ». ACTION n° 05 : Soutien
 
@@ -6578,7 +6406,6 @@ Sur les deux derniers postes listés ci-dessus, les données d’exécution ont 
 Les dépenses de fonctionnement au titre de cette action s’élèvent à 38,9 M€ en AE et 42,5 M€ en CP. L’exécution, supérieure à la loi de finances, tient compte de l’ouverture sur cette action de 15 M€ en loi de finances rectificative de fin d’année. La consommation de CP supérieure à celle des AE (+3,6 M€) s’explique principalement par les dépenses informatiques (redevance de licences par exemple), qui ont fait l’objet d’engagements en fin d’année appelant des paiements en 2011.
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 220 Statistiques et études économiques 187 -->
 
 Ces dépenses se répartissent, en crédits de paiement, en cinq grandes catégories :
 
@@ -6644,7 +6471,6 @@ Les dépenses pour immobilisations corporelles s’élèvent à 3,1 M€ en CP e
 - 0,7 M€ pour divers autres travaux de maintien en état du parc immobilier de l’Insee tels le changement de chaudières, des travaux de désamiantage, de climatisation dans les établissements des DOM et dans les salles informatiques.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 La dépense en AE s’élève à 1,4 M€, montant inférieur aux années précédentes tenant compte des nouvelles modalités de financement des travaux de rénovation des bâtiments relevant des programmes 309 « Entretien des bâtiments de l’État » et 723 « Contribution aux dépenses immobilières ». Les dépenses pour immobilisations incorporelles s’élèvent à 0,1 M€ en AE et à 1,1 M€ en CP et se ventilent sur trois projets principaux, développés majoritairement en interne, à savoir :
 
@@ -6695,12 +6521,10 @@ La dépense en AE s’élève à 1,4 M€, montant inférieur aux années préc�
 <!-- /tableau -->
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 220 Statistiques et études économiques 189 -->
 
 L’action n°6 « Action régionale » a été créée en 2009. Les dépenses de fonctionnement de cette action s’élèvent à 0,2 M€ en AE et 0,3 M€ en CP et correspondent à la réalisation d’études de partenariat avec les acteurs publics en région, à la réalisation d’extensions d’enquêtes nationales répondant aux besoins d’information locale, à la production des publications régionales (ouvrage papier, versions électroniques, sites internet) et à l’acquisition de fonds documentaires.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Statistiques et études économiques Programme n° 220 ANALYSE DES COÛTS PLR 2010 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -6786,7 +6610,6 @@ ENTRETIEN DES BATIMENTS DE L’ETAT
 <!-- /tableau -->
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2010 ANALYSE DES COÛTS Programme n° 220 Statistiques et études économiques 191 -->
 
 ### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -6839,7 +6662,6 @@ S’agissant des résultats de l’analyse des coûts il peut être observé que
 <!-- /tableau -->
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Statistiques et études économiques Programme n° 220 ANALYSE DES COÛTS PLR 2010 -->
 
 <!-- tableau id=p192-t138 pages=192 -->
 |  |  |
@@ -6880,7 +6702,6 @@ Ces crédits sont ensuite répartis sur les différents programmes avec lesquels
 Il peut être observé que les ventilations des dépenses de support depuis les programmes soutien paraissent pertinentes et que les écarts constatés en analyse des coûts s’expliquent en gestion mais ne sont pas imputables à des évolutions des modalités de déversement.
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2010 ANALYSE DES COÛTS Programme n° 220 Statistiques et études économiques 193 -->
 
 ### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -6930,7 +6751,6 @@ Les charges comptabilisées en coûts complets, issues des restitutions de la Fo
 # PROGRAMME 305
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2010 Stratégie économique et fiscale Programme n° 305 195 -->
 
 ### PROGRAMME 305
 
@@ -6948,7 +6768,6 @@ Les charges comptabilisées en coûts complets, issues des restitutions de la Fo
 <!-- /sommaire -->
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Stratégie économique et fiscale Programme n° 305 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -6961,7 +6780,6 @@ Les charges comptabilisées en coûts complets, issues des restitutions de la Fo
 La finalité du programme 305 « Stratégie économique et fiscale » est d’éclairer le mieux possible les choix de l’exécutif en lui apportant une aide à la conception et à la mise en œuvre des politiques économiques et financières, afin d’assurer une croissance durable et équilibrée de l’économie française. Le programme marque ainsi la volonté de mettre en synergie les interventions des différents acteurs qui concourent à l’action du Gouvernement en matière de compétitivité des entreprises et de politique fiscale. La définition et la mise en œuvre de ces politiques nécessitent, entre autres, de pouvoir s’appuyer sur des prévisions et des analyses économiques de qualité pour lesquelles la dimension internationale prend une importance croissante, de disposer d’un corpus juridique clair et accessible encadrant l’activité économique, et d’opérer une transposition rapide des directives européennes. L’actualité économique et sociale en 2010 a fortement mobilisé la direction générale du Trésor (DG Trésor). La direction a apporté des analyses, des prévisions et des propositions de solutions aux ministres confrontés aux questions aussi variées que l’appréhension de la fin de la crise économique, tant sur le territoire qu’au niveau international, et que la préparation de la Présidence française des G8 et G20. En outre, la DG Trésor a contribué à ce que la France soit une véritable force de proposition à l’international. Cette année, outre la mise en œuvre de la réforme de la taxe professionnelle, qui a fait l'objet d'ajustements législatifs en loi de finances pour 2011, plusieurs mesures importantes ont marqué l'actualité législative en matière fiscale, principalement en vue de maîtriser les comptes publics et de financer notre système de solidarité. Au titre du financement des retraites, il a notamment été institué un relèvement du taux marginal supérieur d'imposition, ainsi que de l'imposition des revenus du capital. Parmi les mesures destinées à la maîtrise des comptes publics, de nouvelles dispositions ont été adoptées relatives à l'imposition des couples qui se constituent ou se séparent, ainsi qu'une réduction homothétique – ou "rabot" – de 10 % sur un ensemble de niches fiscales concernant l'impôt sur le revenu. La politique d'accession au logement a été renforcée et réformée par les nouvelles dispositions concernant le prêt à taux zéro et le PEL. Enfin, le collectif de fin d'année a été l'occasion de réformer et de simplifier la fiscalité de l'urbanisme, d'adopter d'importantes mesures de financement du Grand Paris et de lancer le chantier de la révision des valeurs locatives foncières des locaux professionnels. L’année 2010 a aussi été marquée par la poursuite de la dévolution à Ubifrance des équipes commerciales des services économiques et de leurs moyens de fonctionnement. Cette nouvelle phase de dévolution s’est concrétisée par des transferts de crédits et d’agents prévus dans le cadre de la loi de finances 2010 entre les programmes 305 et 134 « Développement des entreprises et de l’emploi » auquel est rattaché l’opérateur Ubifrance. Enfin, le réseau régalien des services économiques a continué son redimensionnement, conformément aux orientations de la RGPP.
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2010 RAPPORT ANNUEL DE PERFORMANCES Programme n° 305 Stratégie économique et fiscale 197 -->
 
 <!-- tableau id=p197-t150 pages=197 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -6980,7 +6798,6 @@ La finalité du programme 305 « Stratégie économique et fiscale » est d’é
 <!-- /tableau -->
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Stratégie économique et fiscale Programme n° 305 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -7023,7 +6840,6 @@ La finalité du programme 305 « Stratégie économique et fiscale » est d’é
 <!-- /tableau -->
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 305 Stratégie économique et fiscale 199 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -7058,7 +6874,6 @@ La finalité du programme 305 « Stratégie économique et fiscale » est d’é
 <!-- /tableau -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Stratégie économique et fiscale Programme n° 305 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -7076,7 +6891,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 305 Stratégie économique et fiscale 201 -->
 
 <!-- tableau id=p201-t236 pages=201 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -7115,7 +6929,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Stratégie économique et fiscale Programme n° 305 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -7158,7 +6971,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 305 Stratégie économique et fiscale 203 -->
 
 <!-- tableau id=p203-t137 pages=203 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
@@ -7221,7 +7033,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Stratégie économique et fiscale Programme n° 305 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 <!-- tableau id=p204-t230 pages=204 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -7232,7 +7043,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 305 Stratégie économique et fiscale 205 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES5
 
@@ -7269,7 +7079,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^5]: 5 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable 6 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2010 ou 2009) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Stratégie économique et fiscale Programme n° 305 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -7293,7 +7102,6 @@ Action n°02 (31,02%)
 Action n°03 (3,83%)
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2010 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 305 Stratégie économique et fiscale 207 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -7310,7 +7118,6 @@ ACTION n° 02 : Développement international de l’économie française
 ACTION n° 03 : Elaboration de la législation fiscale
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Stratégie économique et fiscale Programme n° 305 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -7344,7 +7151,6 @@ L’indicateur repose sur les prévisions de croissance et d’inflation du Gouv
 Les instituts de conjonctures dont le consensus des prévisions est retenu, en tant que membres de la Commission économique de la Nation, pour la comparaison avec les chiffres du Gouvernement, étaient les suivants en 2010 : AFEDE, Bank of America-Merrill Lynch, Barclays, BIPE, BNP Paribas, Caisse des Dépôts, COE-Rexecode, Crédit Agricole, Deutsche Bank, Euler-Hermes, Exane, Expansion, GAMA, Goldman Sachs, HSBC, Morgan Stanley, Natixis, OFCE, Société Générale et UBS.
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 305 Stratégie économique et fiscale 209 -->
 
 ### INDICATEUR 1.2 : Fiabilité des prévisions de recettes fiscales
 
@@ -7366,7 +7172,6 @@ Source des données : il s’agit des recettes fiscales nettes (des remboursemen
 Après plusieurs années où les prévisions du Gouvernement ont été très proches de l’évolution constatée du PIB, les écarts ont été plus conséquents en 2008 et 2009. Ces écarts de prévision du Gouvernement ont toutefois été similaires à ceux des instituts de conjoncture qui font partie du Groupe technique de la Commission économique de la Nation. Elles reflètent la difficulté à anticiper les retournements soudains de la conjoncture. La très forte hausse des matières premières en 2008, puis leur baisse en 2009, et l’intensification de la crise financière mondiale viennent en grande partie justifier les décalages entre les prévisions du Gouvernement et les résultats définitifs du PIB tant en 2008 qu’en 2009. Le Gouvernement a pris en compte ces éléments afin de réévaluer, en cours de gestion, les hypothèses de croissance. Pour ce qui concerne l’année 2010, le PIB a augmenté de 1,5 %, selon la première estimation publiée par l’Insee en février 2011. Cette croissance est supérieure à la prévision du Gouvernement réalisée à l’été 2009 (+0,75 %). Le choix avait été fait de retenir une prévision qui s’est avérée ex post prudente, dans un contexte où le niveau d’incertitude sur le rythme de la reprise restait très élevé, ce qui explique l’écart de 0,45 point avec la moyenne des prévisions du Groupe technique. La confirmation de l’amélioration de la conjoncture à l’automne 2009 a conduit le Gouvernement à revoir à la hausse sa prévision de croissance (+1,4 %) dès janvier 2010, dans le Programme de stabilité envoyé à la Commission européenne et dans le premier projet de loi de finances rectificative pour 2010. La prévision d’inflation du projet de loi de finances pour 2010 (+1,2 %), qui était similaire à la moyenne des prévisions du Groupe technique, a finalement été proche de l’inflation constatée en moyenne sur l’année (+1,5 %). Le léger écart s’explique surtout par une hausse des prix de l’énergie et des produits frais plus importante que celle prévue à l’été 2009. Le prix du pétrole en euro a ainsi été plus élevé que prévu, principalement en raison d’un taux de change de l’euro par rapport au dollar plus faible qu’anticipé (1,45$ pour un euro dans le PLF 2010 contre 1,33$ en moyenne en 2010). En ce qui concerne l’indicateur 1.2, l’exécution budgétaire revoit à la baisse de 1,7 Md€ les recettes fiscales nettes (RFN) par rapport à la prévision de recettes pour 2010 annoncée dans le PAP 2011. Cette moins-value s’explique par plusieurs phénomènes de fin d’année : l’impôt sur les sociétés a été moins dynamique qu’attendu (-2,1 Md€), en particulier le 5ème acompte, de même que l’impôt sur le revenu (-1,5 Md€) ; à l’inverse, certaines dépenses fiscales ont connu des plus-values : ISF (+0,6 Md€), droits de mutation (+0,7 Md€) et taxes relatives à la taxe professionnelle (+0,6 Md€).
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Stratégie économique et fiscale Programme n° 305 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 ### OBJECTIF n° 2 : Contribuer à l’accessibilité et à la clarté de la norme fiscale et accélérer la production des textes d’application de la législation fiscale
 
@@ -7403,7 +7208,6 @@ En 2010, les décrets et arrêtés de codification ont été publiés au Journal
 En 2010, la cible du second sous-indicateur a été atteinte, malgré la part importante de textes d'application liés à la réforme de la taxe professionnelle adoptée en loi de finances pour 2010 et une activité législative toujours soutenue. En effet, cette année, plusieurs mesures ont marqué l'actualité législative en matière fiscale, principalement en vue de maîtriser les déficits publics et de financer notre système de solidarité.
 
 <!-- p. 211 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 305 Stratégie économique et fiscale 211 -->
 
 ### OBJECTIF n° 3 : Assurer la transposition des directives européennes dans les délais
 
@@ -7445,7 +7249,6 @@ Source des données : DG Trésor et DAJ
 Le travail de transposition des sept directives suivies par la DG Trésor en 2010 a été entièrement accompli. Toutefois, il reste encore à adopter les derniers textes nécessaires à la complète transposition de deux de ces directives, à savoir l’entrée en vigueur (prévue en juin 2011) de l’ordonnance visée par la loi de régulation bancaire et financière 2012-1249 du 22 octobre 2010 (transposition de la directive 2009/44) et la publication du décret d’application de la directive 2010/76 concernant les « exigences de fonds propres pour le portefeuille de négociation et pour les retitrisations, et la surveillance prudentielle des politiques de rémunérations ».
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Stratégie économique et fiscale Programme n° 305 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 ### OBJECTIF n° 4 : Assurer l’efficience du réseau international de la Direction générale du Trésor
 
@@ -7468,7 +7271,6 @@ Source des données : DG TRESOR – bureau Etudes
 L’indicateur de satisfaction mesure la qualité des études comparatives internationales (ECI) que produit le réseau international de la direction générale du Trésor. Ses services centraux effectuent une enquête de satisfaction auprès de toutes les administrations  qui ont été ses clientes (Présidence de la République, Premier Ministre, ministres et conseillers, directions d’état-major, Inspection générale des finances, etc.) pour les études et veilles internationales réalisées : un questionnaire d’évaluation est ainsi adressé au(x) commanditaire(s) lors de la remise finale de l’étude afin d’évaluer la qualité de la prestation livrée. Pour l’année 2010, le taux de satisfaction est de 98 % (contre 97 % en 2009) avec 33 % des études des commanditaires très satisfaits. 84 études lourdes ont été réalisées en 2010 (contre 114 et 92 respectivement en 2009 et 2008) représentant une charge de travail de 3 850 jours/agents. A cela s’ajoute une dizaine d’études comparatives légères réalisées en 2010 qui compte tenu de la faible sollicitation du réseau international ne sont pas évaluées. Il convient également de souligner que la livraison d’études déjà existantes a permis de répondre à 11 demandes d’études lourdes faites dans le cadre de la programmation.
 
 <!-- p. 213 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 305 Stratégie économique et fiscale 213 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -7511,7 +7313,6 @@ Précisions méthodologiques
 En LFI 2010, la prévision de consommation d’emplois du programme s’élevait à 2 275 équivalents temps plein travaillé (ETPT). Au terme de la gestion, la consommation moyenne annuelle s’établit  à 2 221 ETPT, dont 16 % de catégorie A+, 25 % de catégorie A, 13 % de catégorie B et 46 % de catégorie C. (Source : restitution tirée de l’outil de décompte des emplois ajustée des correctifs techniques) Le taux de consommation se situe donc à 97,6 %. L’écart en emplois entre la réalisation et la LFI 2010 est de -54 ETPT ; il tient compte d’un retraitement, à hauteur de 51 ETPT, au titre de l’accélération d’un transfert inscrit en LFI 2010 entre le programme et l’opérateur Ubifrance. Entre 2009 et 2010, l’évolution de la consommation à périmètre constant est de -315 ETPT et traduit l’extension en année pleine des suppressions d’emplois intervenues en 2009 (-22 ETPT), la mise en œuvre du schéma d’emploi 2010 (-26 ETPT) ainsi que l’effet des transferts d’emplois prévus en LFI 2010, principalement au titre de la dévolution des activités commerciales du réseau à Ubifrance.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p214-t113 pages=214 -->
 | Catégorie | Prévision LFI (AE = CP) | Consommation (AE = CP) |
@@ -7554,7 +7355,6 @@ La structure des emplois du programme se caractérise en gestion par une prédom
 Toutes catégories confondues, 366 départs sont intervenus en 2010 (hors transferts) dont 43 au titre des départs en retraite, soit 192 ETPT. Les dates moyennes de sorties sont estimées au mois de juillet pour les agents de catégorie A+, au mois de juin pour les agents de catégorie A et B et au mois de juillet  pour les agents de catégorie C.
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 305 Stratégie économique et fiscale 215 -->
 
 Le nombre de départs constatés en 2010 est supérieur aux prévisions de départ indiquées dans le PAP 2010 (+19 ETP), d’une part du fait d’un nombre effectif de départs en retraite plus important que celui prévu en PAP 2010, et d’autre part, en raison d’une rotation plus importante des accueils en détachement et de départs définitifs d’agents commerciaux qui n’ont pas rejoint Ubifrance, très largement compensée par la forte réduction du volume des sorties de VIA et d’ADL (recensés dans la catégorie C) du fait de la baisse d’effectifs liée aux transferts à Ubifrance.
 
@@ -7594,7 +7394,6 @@ Pour mémoire, le PAP 2010 prévoyait pour mémoire 297 entrées. In fine, les m
 La ligne « Autres » rassemble les effectifs en fonction au sein des deux services à compétence nationale rattachés à la DG Trésor (Agence de gestion du réseau international des finances, Agence France Trésor) et les effectifs de l’Agence des participations de l’État, service à compétence nationale directement rattaché au ministre depuis septembre 2010.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p216-t135 pages=216 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -7643,7 +7442,6 @@ Les effectifs gérants sont exprimés en ETP. Les effectifs gérés sont en effe
 (1) mise à disposition (MAD) (2) congé de longue durée (CLD), congé de fin d’activité (CFA) Les effectifs intégralement gérés par le département des ressources humaines des réseaux de la DG Trésor comprennent les agents des corps des conseillers économiques et des attachés économiques, les agents de ces corps détachés sur le statut d’emploi de ministre conseiller pour les affaires économiques, les agents contractuels, les volontaires internationaux en administration et les agents de droit local affectés dans les réseaux international et régional de la DG Trésor. Dans le plafond d’emplois figurent également des effectifs partiellement gérés. Ils comprennent 117 agents d’autres directions du ministère de l’Economie ou d’autres ministères accueillis en détachement dans les corps ou le statut d’emploi précité et 3 mises à disposition (MAD) sortantes.
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 305 Stratégie économique et fiscale 217 -->
 
 Les effectifs hors plafond d’emplois recouvrent 34 MAD entrantes et l’appui à la gestion de 661 agents du réseau à l’étranger de l’EPIC Ubifrance (138 volontaires internationaux en administration et 523 agents de droit local). En effet, dans le cadre d’une convention entre l’EPIC et le service à compétence nationale RESINTER, une gestion des ressources humaines en commun est assurée. Pour mémoire, le ratio gérants-gérés du programme 305 ne recouvre que les effectifs de la partie « réseau » de la DG Trésor, dans la mesure où ceux de la partie « centrale » sont inclus dans le ratio du programme 218 « Conduite et pilotage des politiques économique et financière ».
 
@@ -7689,7 +7487,6 @@ En 2010, les coûts moyens indiciaires et indemnitaires d’entrées/sorties par
 « indemnité de résidence » de ce coût. En effet, ces indemnités sont très variables selon que les personnels sont affectés dans un pays ou dans un autre. Il n’est pas possible d’anticiper plusieurs mois à l’avance dans quel pays seront affectés des agents. S’agissant des coûts de sorties, la réalisation inférieure à la prévision tient essentiellement au fait que les sorties ont concerné des agents du réseau de la DG Trésor exerçant en France, dont le coût de sortie est moindre que pour un agent à l’étranger.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p218-t113 pages=218 -->
 | Catégorie d’emplois | Coûts d’entrée (1) Prévision | Réalisation | Coûts de sortie (1) Prévision | Réalisation |
@@ -7729,7 +7526,6 @@ Les principales mesures catégorielles mises en œuvre en gestion 2010 représen
 Un glissement vieillesse technicité (GVT) négatif de +946 514 €, dû à l’écart des rémunérations entre les agents sortants et entrants, est observé en 2010. Ce chiffre correspond à la valorisation, au sein des personnels sortants, des seuls agents remplacés. Pour ce programme, le GVT négatif se traduit de manière atypique par une variation positive de la masse salariale (+0,9 M€) qui s’explique par le fait que les agents du réseau de la DG Trésor sont remplacés par des personnels dont le coût est supérieur à celui des sortants. Cela tient, d’une part, aux variations des indemnités de résidence, et, d’autre part, à des entrées dans le réseau à l’étranger dans des pays où le taux de l’indemnité de résidence est élevé. Par ailleurs, les personnels du programme ont connu une évolution de leur rémunération liée au GVT positif (effet de carrière). Cette évolution du GVT positif des agents présents s’est élevée à 1 738 275 € en 2010 et correspond à un taux de 1,30 %.
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 305 Stratégie économique et fiscale 219 -->
 
 <!-- tableau id=p219-t137 pages=219 -->
 - **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
@@ -7774,7 +7570,6 @@ En 2010, les crédits consommés au titre des prestations sociales ont représen
 L’action sociale ministérielle et interministérielle (aides aux familles, logement, restaurations, secours…) est portée par le secrétariat général du ministère ; les principaux dispositifs, montants et bénéficiaires sont présentés dans la JPE du programme 218 « Conduite et pilotage des politiques économique et financière ».
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p220-t184 pages=220 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -7816,7 +7611,6 @@ L’action sociale ministérielle et interministérielle (aides aux familles, lo
 Le solde des engagements non couverts par des paiements au 31/12/2010 correspond essentiellement à des marchés passés par l’APE (5 M€), l’AFT (0,4 M€) et la DG Trésor (1,6 M€) ainsi qu’à des marchés liés à la mission d’appui aux partenariats public-privé (MAPPP) (0,1 M€) et à des dépenses d’informatique (0,3 M€).
 
 <!-- p. 221 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 305 Stratégie économique et fiscale 221 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -7870,7 +7664,6 @@ Présentation Aux termes de l'article L.141-7 du code monétaire et financier, l
 - le secrétariat des commissions pour le traitement du surendettement.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 Une commission État-Banque de France a été instituée par une convention financière du 29 mars 1994 préalablement à la mise en place des conventions techniques pour effectuer l’évaluation, le suivi et la correction éventuelle des rémunérations. Le secrétariat de cette commission est assuré par la direction générale du Trésor.
 
@@ -7905,7 +7698,6 @@ Les autres dépenses réalisées sur cette action se sont élevées à 4,6 M€ 
 - des dépenses non budgétées initialement en LFI, imputées sur le programme 305 en tant que programme support de la DG Trésor : marchés de prestation de conseils juridiques ou financiers, notamment de la Mission d’Appui aux partenariats public-privé (MaPPP) pour environ 0,85 M€, honoraires d’avocats pour certains dossiers, paiement de pénalités et de condamnations, marchés de prestation intellectuelle de la DG Trésor pour 0,9 M€.
 
 <!-- p. 223 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 305 Stratégie économique et fiscale 223 -->
 
 <!-- tableau id=p223-t150 pages=223 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -7961,7 +7753,6 @@ Accounting Standards Board (IASB) pour 1 M€ et à l’European Financial Repor
 Les dépenses de fonctionnement de l’action se sont élevées en 2010 à 21,4 M€ en AE et 21 M€ en CP, pour un montant de crédits disponibles en LFI de 25,7 M€ en AE=CP. Elles correspondent aux dépenses effectuées par le réseau des services économiques à l’étranger (119 UO en 2010) et le réseau des directions régionales du commerce extérieur, intégrées au sein des DIRECCTE (22 DRCE ont intégré les DIRECCTE en 2010, 2 DRCE (outre-mer) le seront en 2011) ainsi qu’à des dépenses effectuées en centrale pour le compte du réseau international.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 L’année 2010 a été marquée par la troisième étape de la dévolution à UBIFRANCE des équipes commerciales des missions économiques et de leurs moyens de fonctionnement. Au global fin 2010, sont concernés plus de 60 services économiques situés dans 44 pays. Des transferts de crédits et d’agents ont eu lieu dans le cadre du projet de loi de finances 2010. Les ministres ont annoncé une quatrième vague de dévolution prenant effet le 1er janvier 2011 pour les représentations en Argentine et au Chili, suivie au 1er janvier 2012 de 10 nouvelles implantations d’UBIFRANCE et de la mise en place de correspondants locaux dans 7 pays.
 
@@ -8001,7 +7792,6 @@ Les dépenses d’investissement du réseau se sont élevées globalement à 1,4
 La dépense de 9 041 euros correspond aux versements de caution pour le bail des services économiques de Copenhague et de Taipei.
 
 <!-- p. 225 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 305 Stratégie économique et fiscale 225 -->
 
 <!-- tableau id=p225-t147 pages=225 -->
 - **Titre** : ACTION n° 03 : Elaboration de la législation fiscale
@@ -8027,7 +7817,6 @@ La dépense de 9 041 euros correspond aux versements de caution pour le bail des
 La direction de la législation fiscale n’a que des dépenses de personnel au titre du programme 305. Les dépenses autres que celles de personnel sont prises en charge sur les dépenses du programme 218 étant précisé que les principaux postes de dépenses à ce titre sont les déplacements et l’informatique.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Stratégie économique et fiscale Programme n° 305 ANALYSE DES COÛTS PLR 2010 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -8148,7 +7937,6 @@ ENTRETIEN DES BATIMENTS DE L’ETAT
 ( EXPÉRIMENTATION CHORUS )
 
 <!-- p. 227 -->
-<!-- entete-page: PLR 2010 ANALYSE DES COÛTS Programme n° 305 Stratégie économique et fiscale 227 -->
 
 <!-- tableau id=p227-t168 pages=227 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -8190,7 +7978,6 @@ Modalités de déversement
 <!-- /tableau -->
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Stratégie économique et fiscale Programme n° 305 ANALYSE DES COÛTS PLR 2010 -->
 
 <!-- tableau id=p228-t113 pages=228 -->
 |  |  |
@@ -8216,7 +8003,6 @@ LES MOYENS DE GESTION DE POLITIQUE (POLYVALENCE) Présentation des interactions 
 - mettre en œuvre les décisions du gouvernement qui intéressent la politique économique et financière de l’État et la préservation de ses intérêts patrimoniaux (gestion des participations financières, de la dette et de la trésorerie de l’État) ; ainsi que les moyens budgétaires qui y sont associés. L’action est par ailleurs le support des crédits rémunérant les prestations d’intérêt général fournies par la Banque de France. Cette action regroupe également les activités et les moyens de la DG Trésor consacrés, d’une part, à la production d’informations et d’analyses destinées à fournir une expertise sur les sujets internationaux et la comparaison internationale, tant au profit des directions du MEIE, que des autres départements ministériels ou de l’ensemble du secteur économique national et, d’autre part, à la préparation et la mise en œuvre de la politique commerciale extérieure de la France. Elle supporte enfin des moyens de fonctionnement de l’agence France Trésor (AFT), qui correspondent principalement au coût des abonnements de l’agence aux réseaux d’information financière et à des frais de publicité des valeurs du Trésor. Ce montant est réparti au prorata des coûts salariaux. Modalités de rapprochement et de ventilation des crédits du programme 305 « Stratégie économique et fiscale » dans les actions des cinq autres programmes du budget général auxquels participe la DG Trésor. La répartition des coûts salariaux des effectifs de la DG Trésor inscrits dans le programme 305 et contribuant à la mise en œuvre des programmes « Aide économique et financière au développement », « Charge de la dette et trésorerie de l’État », « Appels en garantie de l’État », « Épargne » ou « Développement de entreprises et de l’emploi » est effectuée au prorata des effectifs ETP inscrits sur les actions concernées.
 
 <!-- p. 229 -->
-<!-- entete-page: PLR 2010 ANALYSE DES COÛTS Programme n° 305 Stratégie économique et fiscale 229 -->
 
 Présentation des coûts en provenance du programme 156 « Gestion fiscale et financière de l’État et du secteur public local » Le fonctionnement de la direction de la législation fiscale, qui participe au programme 305, est pris en charge par la DGFIP (gestion des ressources, logistique, etc.). Les crédits correspondants sont ventilés au sein de l’action « Élaboration de la législation fiscale » au prorata des ETPT de la direction contribuant à la réalisation de ce programme. Dans les mêmes conditions, la part du programme 311 « Gestion fiscale et financière de l’État et du secteur public local (expérimentation Chorus)» sont déversés au sein de l’action « Élaboration de la législation fiscale » selon des clés identiques. FONCTIONS DE SOUTIEN MINISTÉRIELLES ET MODALITÉS DE VENTILATION DES CRÉDITS Le programme 218 « Conduite et pilotage des politiques économique et financière » de la mission « Gestion des finances publiques et des ressources humaines » a porté en 2010 les fonctions de soutien mutualisées des ministères économique et financier. Pour ce faire il est structuré en cinq actions : 1. « état-major, médiation et politiques transversales » : cabinets ministériels, secrétariat général, service des achats de l’État, médiateur et haut fonctionnaire de défense et de sécurité, TRACFIN et l’agence pour la valorisation de l’État (APIE). Figure aussi au sein de cette action la mise en œuvre de la politique d’action sociale, d’hygiène et sécurité et de prévention médicale au bénéfice des agents en activité ou retraités des ministères économique et financier. 2. « expertise, audit, évaluation et contrôle » : activités des corps de contrôle et d’inspection. 3. « promotion des politiques économique, financière et de l’emploi » : activités menées par le service de la communication (SIRCOM) ; communication interne et externe pour favoriser l’adhésion des publics aux politiques ministérielles. 4. « contribution au respect du droit et à la sécurité juridique » : activités prises en charge par la direction des affaires juridiques. 5. « prestations d’appui et de support » : prestations en matière de systèmes d’information et d’administration électronique, de logistique, d’immobilier, de ressources humaines et de formation. Les dépenses du programme ont été ventilées en gestion 2010 en tenant compte des enseignements des exercices précédents. Le périmètre des déversements se concentre sur les fonctions soutien clairement identifiables. C’est ainsi que si les actions n°1, 3 et 5 sont ventilées dans les différents programmes de politique, ne sont pas répartis les dépenses et coûts des fonctions d’état-major et de pilotage (cabinets ministériels, secrétariat général, service des achats de l’État, médiateur et haut fonctionnaire de défense et de sécurité, TRACFIN et l’agence pour la valorisation de l’État [APIE]). Ne sont pas ventilés également les dépenses et les coûts des personnels mis à disposition d’autres administrations et les subventions versées dans le cadre de conventions à des organismes extérieurs qui ne participent pas au soutien des programmes de politique des  ministères économique et financier. De même, les dépenses et les coûts des actions n°2 et 4 ne sont pas déversés car leurs activités vers une multitude de bénéficiaires couvrent des montants unitaires peu significatifs. Une fois la ventilation des dépenses et des coûts internes au programme réalisée, les dépenses et coûts de soutien des actions n°1, 3 et 5 font l’objet d’un déversement vers les programmes de politique selon un dispositif décomposé en deux temps : 1) Répartition entre les directions et services participant aux actions des programmes de politique selon les principes retenus pour la répartition interne. 2) Répartition dans les actions des programmes de politique selon les clés fournies par les directions ou services en fonction de leur périmètre respectif. Les clés retenues dans un second temps sont, selon les modalités de répartition les plus significatives au regard de la nature de la dépense :
 
@@ -8231,7 +8017,6 @@ Présentation des coûts en provenance du programme 156 « Gestion fiscale et fi
 S’agissant des résultats de l’analyse des coûts, il peut être observé que les ventilations croisées des dépenses de soutien ou polyvalentes entre les programmes politique ou de soutien au prorata des ressources affectées à la réalisation de chaque action paraît pertinente et que les écarts constatés en analyse des coûts s’expliquent en gestion mais ne sont pas imputables à des évolutions des modalités de déversements.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Stratégie économique et fiscale Programme n° 305 ANALYSE DES COÛTS PLR 2010 -->
 
 ### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -8268,7 +8053,6 @@ L'appropriation progressive de la comptabilité générale conditionne égalemen
 <!-- /tableau -->
 
 <!-- p. 231 -->
-<!-- entete-page: PLR 2010 ANALYSE DES COÛTS Programme n° 305 Stratégie économique et fiscale 231 -->
 
 ### ANALYSE DES COÛTS COMPLETS
 
@@ -8291,7 +8075,6 @@ Les charges comptabilisées en coûts complets, issues des restitutions de la Fo
 # PROGRAMME 322
 
 <!-- p. 233 -->
-<!-- entete-page: PLR 2010 Croissance des petites et moyennes entreprises Programme n° 322 233 -->
 
 ### PROGRAMME 322
 
@@ -8308,7 +8091,6 @@ Les charges comptabilisées en coûts complets, issues des restitutions de la Fo
 <!-- /sommaire -->
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Croissance des petites et moyennes entreprises Programme n° 322 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -8348,7 +8130,6 @@ De manière complémentaire, la DGCIS participe activement à tous les comités 
 <!-- /tableau -->
 
 <!-- p. 235 -->
-<!-- entete-page: PLR 2010 Croissance des petites et moyennes entreprises CRÉDITS DU PROGRAMME Programme n° 322 235 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -8383,7 +8164,6 @@ De manière complémentaire, la DGCIS participe activement à tous les comités 
 <!-- /tableau -->
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Croissance des petites et moyennes entreprises Programme n° 322 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 <!-- tableau id=p236-t236 pages=236 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -8408,7 +8188,6 @@ De manière complémentaire, la DGCIS participe activement à tous les comités 
 (*) y.c. FDC et ADP
 
 <!-- p. 237 -->
-<!-- entete-page: PLR 2010 Croissance des petites et moyennes entreprises CRÉDITS DU PROGRAMME Programme n° 322 237 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -8443,7 +8222,6 @@ De manière complémentaire, la DGCIS participe activement à tous les comités 
 <!-- /tableau -->
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Croissance des petites et moyennes entreprises Programme n° 322 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -8464,7 +8242,6 @@ Action n°01 (95,33%)
 Action n°02 (4,67%)
 
 <!-- p. 239 -->
-<!-- entete-page: PLR 2010 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 322 Croissance des petites et moyennes entreprises 239 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -8475,7 +8252,6 @@ ACTION n° 01 : Financement des entreprises innovantes
 ACTION n° 02 : Financement de l’économie sociale et solidaire
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Croissance des petites et moyennes entreprises Programme n° 322 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -8516,7 +8292,6 @@ Source des données : OSEO - CGI
 Mode de calcul : le taux de cofinancement est calculé avec pour numérateur le montant des cofinancements privés accordés par les banques commerciales privées, et  pour dénominateur le volume total de financements octroyés auxquels OSEO est partie.
 
 <!-- p. 241 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 322 Croissance des petites et moyennes entreprises 241 -->
 
 ### OBJECTIF n° 3 : Renforcer le financement de l’amorçage des sociétés de l’économie sociale et solidaire
 
@@ -8545,7 +8320,6 @@ Mode de calcul : le taux de cofinancement est calculé avec pour numérateur le 
 Le Fonds pour l’économie sociale et solidaire a été effectivement mis en place en 2010 et a procédé fin 2010 à sa première opération auprès de l’Institut de développement de l'économie sociale (IDES). Cette opération n’a cependant pas donné lieu, avant le 31 décembre 2010, à un investissement direct dans l’économie sociale et solidaire, ce qui explique l’absence de résultat.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Croissance des petites et moyennes entreprises Programme n° 322 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -8566,7 +8340,6 @@ Le Fonds pour l’économie sociale et solidaire a été effectivement mis en pl
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 243 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 322 Croissance des petites et moyennes entreprises 243 -->
 
 <!-- tableau id=p243-t184 pages=243 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -8604,7 +8377,6 @@ Le Fonds pour l’économie sociale et solidaire a été effectivement mis en pl
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Croissance des petites et moyennes entreprises Programme n° 322 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -8634,7 +8406,6 @@ La présente justification au premier euro est effectuée au niveau global de l�
 - la seconde, avec OSEO, pour 300 M€, afin de permettre le cofinancement de projets structurants de R&D. Les États généraux de l’industrie ont décidé d’actions permettant aux entreprises de faire face aux difficultés rencontrées, en renforçant leur trésorerie, et de les accompagner lors de la reprise économique. En effet, les conditions de financement des PME et des entreprises de taille intermédiaire constituent un enjeu essentiel pour la croissance et l’emploi.
 
 <!-- p. 245 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 322 Croissance des petites et moyennes entreprises 245 -->
 
 Les actions décidées en ce sens bénéficient d’un financement de 1 000 M€ réparti entre :
 
@@ -8685,7 +8456,6 @@ Les actions décidées en ce sens bénéficient d’un financement de 1 000 M€
 La présente justification au premier euro est effectuée au niveau global de l’action 2 et en AE=CP.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Croissance des petites et moyennes entreprises Programme n° 322 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 Les structures de l’économie sociale présentent des spécificités juridiques, fiscales et organisationnelles qui rendent leur accès à des fonds propres particulièrement difficile. Leur développement est donc freiné alors même qu’elles permettent d’offrir un nombre croissant d’emplois, à des personnes qui en sont structurellement exclues ou en ont été éloignées pendant une longue période. C’est pourquoi, il a été décidé de leur consacrer 100 M€ et d’en confier la gestion à la Caisse des dépôts et consignations (CDC), engagée depuis longtemps dans le soutien à ce secteur. Les actions mises en place, auront pour but un apport principalement en quasi fonds propres et, de façon subsidiaire, en fonds propres. La convention correspondante a été signée le 14 juillet 2010. Les crédits ont été apportés à la CDC via le compte d’affectation spéciale « Participations financières de l’État ».
 
@@ -8702,7 +8472,6 @@ Les structures de l’économie sociale présentent des spécificités juridique
 # PROGRAMME 323
 
 <!-- p. 249 -->
-<!-- entete-page: PLR 2010 Développement de l’économie numérique Programme n° 323 249 -->
 
 ### PROGRAMME 323
 
@@ -8719,7 +8488,6 @@ Les structures de l’économie sociale présentent des spécificités juridique
 <!-- /sommaire -->
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Développement de l’économie numérique Programme n° 323 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -8750,7 +8518,6 @@ Afin de générer un fort effet de levier sur l’investissement privé, le FSN 
 Par ailleurs, un dernier volet de cette action vise au développement des réseaux électriques intelligents (« smart grids ») dont la mise en œuvre a été confiée à l’ADEME.
 
 <!-- p. 251 -->
-<!-- entete-page: PLR 2010 RAPPORT ANNUEL DE PERFORMANCES Programme n° 323 Développement de l’économie numérique 251 -->
 
 Cette action est mise en œuvre sous forme de soutiens (subventions et avances remboursables) à des projets de R&D d’une part et d'investissements (fonds propres, quasi fonds propres et prêts) dans des projets rentables d’autre part.
 
@@ -8768,7 +8535,6 @@ Un premier appel à projets de R&D, dédié à la nanoélectronique, a été lan
 <!-- /tableau -->
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Développement de l’économie numérique Programme n° 323 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -8803,7 +8569,6 @@ Un premier appel à projets de R&D, dédié à la nanoélectronique, a été lan
 <!-- /tableau -->
 
 <!-- p. 253 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 323 Développement de l’économie numérique 253 -->
 
 <!-- tableau id=p253-t236 pages=253 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -8827,7 +8592,6 @@ Un premier appel à projets de R&D, dédié à la nanoélectronique, a été lan
 (*) y.c. FDC et ADP
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Développement de l’économie numérique Programme n° 323 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -8862,7 +8626,6 @@ Un premier appel à projets de R&D, dédié à la nanoélectronique, a été lan
 <!-- /tableau -->
 
 <!-- p. 255 -->
-<!-- entete-page: PLR 2010 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 323 Développement de l’économie numérique 255 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -8883,7 +8646,6 @@ Action n°01 (30,30%)
 Action n°02 (69,70%)
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Développement de l’économie numérique Programme n° 323 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -8910,7 +8672,6 @@ ACTION n° 01 : Développement des réseaux à très haut débit
 ACTION n° 02 : Soutien aux usages, services et contenus numériques innovants
 
 <!-- p. 257 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 323 Développement de l’économie numérique 257 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -8953,7 +8714,6 @@ Source des données : Commissariat Général à l’Investissement (CGI) et Dire
 Mode de calcul : L’indicateur prend en compte toutes les technologies offrant un débit supérieur à 100 Mbits/s, à l’exclusion des technologies satellitaires. Les technologies existantes ou futures (à horizon 2020) permettant de fournir un service à très haut débit (>100 Mbits/s) sont les technologies fixes terrestres (fibre optique et réseaux câblés) et enfin les technologies satellitaires. Ces dernières sont exclues du calcul de l’indicateur car elles couvriront de facto l’ensemble du territoire national lorsqu’elles fourniront des débits suffisants.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Développement de l’économie numérique Programme n° 323 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -8979,7 +8739,6 @@ Source des données : Commissariat Général à l’Investissement et Direction 
 En 2010, le fonds national pour la société numérique (FSN) a été mis en place auprès de la caisse des dépôts et consignations (CDC) qui en assure la gestion administrative et financière. Les moyens du FSN n’ont pas été engagés à fin 2010. La mesure de l’indicateur est donc non pertinente en 2010. Conformément à la convention entre l’Etat et la CDC, cet indicateur de performance sera mesuré par la CDC annuellement durant l’ensemble de la période d’application de la convention.
 
 <!-- p. 259 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 323 Développement de l’économie numérique 259 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -9002,7 +8761,6 @@ En 2010, le fonds national pour la société numérique (FSN) a été mis en pla
 Le programme 323 « Développement de l’économie numérique » a été créé et doté de 4,5 Md€ par la loi de finances rectificative du 9 mars 2010 pour financer, d’une part, les interventions du fonds national pour la société numérique (4,25 Md€) dont la gestion a été confiée à la Caisse des dépôts et consignations (CDC) et, d’autre part, le dispositif « réseaux électriques intelligents » (0,25 Md€) gérée par l’Agence de l'environnement et de la maîtrise de l'énergie (ADEME). Une convention entre l’État et la Caisse des dépôts et consignations a été signée et publiée au Journal officiel le 4 septembre 2010 pour un montant de 4,25 Md€. Une seconde convention entre l’État et l’ADEME a été conclue et publiée au Journal Officiel le 8 octobre 2010 pour un montant de 0,25 Md€. Conformément à l’article 8 de la loi de finances rectificative du 9 mars 2010, ces conventions ont permis de transférer ces crédits respectivement à la CDC et à l’ADEME en vue de commencer la mise en œuvre du programme. Au sein des 4,25 Md€ confiés à la CDC, 1,2 Md€ sont destinés à des interventions financières sous forme de prêts. Les moyens budgétaires correspondants initialement ouverts sur le programme 323 « Développement de l’économie numérique » ont été simultanément annulés sur ce programme et ouverts sur le programme 823 « Avances à des organismes distincts de l’État et gérant des services publics » du compte de concours financier « Avances à divers services de l'État ou organismes gérant des services publics » par la loi de finances rectificative du 29 décembre 2010 en vue d’être mis à disposition de la CDC. Ces fonds serviront notamment à financer le déploiement de réseaux à très haut débit sous forme de prêts dans le cadre du programme national « très haut débit » et à soutenir des acteurs économiques développant de nouveaux usages, services et contenus numériques innovants. Après avoir transité par ce compte de concours financier, l’intégralité de ces crédits a fait l’objet d’un décaissement unique en faveur de la CDC.
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Développement de l’économie numérique Programme n° 323 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 Le solde du programme 323, soit 3,3 Md€, se décompose comme suit :
 
@@ -9013,7 +8771,6 @@ Le solde du programme 323, soit 3,3 Md€, se décompose comme suit :
 - 1,2 Md€ d’intervention en fonds propres ou quasi fonds propres (action 02 « Soutien aux usages, services et contenus numériques innovants » uniquement), qui ont fait l’objet d’un transfert en gestion vers le compte d’affectation spéciale « Participation financière de l’État » (CAS PFE), suivi d’un décaissement unique au bénéfice de la CDC. L’intégralité des crédits disponibles sur le programme 323 « Développement de l’économie numérique » a donc été consommée en 2010.
 
 <!-- p. 261 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 323 Développement de l’économie numérique 261 -->
 
 <!-- tableau id=p261-t184 pages=261 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -9051,7 +8808,6 @@ Le solde du programme 323, soit 3,3 Md€, se décompose comme suit :
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP.
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Développement de l’économie numérique Programme n° 323 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -9098,7 +8854,6 @@ Le milliard d’euros répertorié ci-dessus correspond aux cofinancements sous 
 <!-- /tableau -->
 
 <!-- p. 263 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 323 Développement de l’économie numérique 263 -->
 
 Ces crédits ont été versés à hauteur de 1,2 Md€ à la Caisse des dépôts et consignations (CDC) via le compte d’affectation spéciale « Participations financières de l’État » afin de financer des prises de participations (fonds propres ou quasi fonds propres) chez les acteurs de l’économie numérique développant de nouveaux usages, services ou contenus numériques innovants. Ces crédits ont été mis en place auprès de la CDC mais n’ont pas encore été engagés à fin 2010.
 

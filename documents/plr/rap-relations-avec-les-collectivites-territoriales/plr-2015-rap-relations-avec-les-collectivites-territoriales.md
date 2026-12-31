@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2015
 
@@ -93,7 +92,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Relations avec les collectivités territoriales
 
@@ -108,7 +106,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Relations avec les collectivités territoriales Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2015 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -139,7 +136,6 @@ Le premier objectif de la mission « relation avec les collectivités territoria
 Le second objectif de la mission porte sur la péréquation des ressources des collectivités territoriales et traduit l’effort spécifique fourni en faveur de la redistribution pour chaque niveau de collectivités.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2015 BILAN DE LA PROGRAMMATION PLURIANNUELLE Relations avec les collectivités territoriales Mission 9 -->
 
 ### OBJECTIF MRC.1 (P119.1) : Promouvoir les projets de développement local
 
@@ -189,7 +185,6 @@ Précisions méthodologiques
 Source des données: Cet indicateur est renseigné annuellement par la DGCL. Mode calcul : Le sous-indicateur relatif à la péréquation horizontale communale correspond au rapport entre la somme des montants versés au titre du FSRIF et du Fonds national de péréquation des ressources intercommunales et communales (FPIC) et la somme des potentiels financiers agrégés de l’ensemble des communes et établissements publics de coopération intercommunale.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Relations avec les collectivités territoriales Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2015 -->
 
 Le sous-indicateur relatif à la péréquation horizontale départementale correspond au rapport entre le montant versé au titre du Fonds de péréquation des droits de mutation à titre onéreux (DMTO) et, depuis 2013, du Fonds de péréquation de la cotisation de la valeur ajoutée (CVAE) perçue par les départements, et la somme des potentiels financiers des départements. Ce sous-indicateur prend en compte les reversements au titre de ces fonds, et non les prélèvements. L’introduction d’un sous-indicateur relatif à la péréquation horizontale régionale s’explique par la création en LFI 2013 d’un Fonds national de péréquation des ressources des régions et de la collectivité territoriale de Corse. Dans la mesure où il n’est pas calculé de potentiel financier pour les régions, ce sous-indicateur est calculé par rapport aux ressources post taxe professionnelle des régions (CVAE, IFER, FNGIR), qui constituent l’assiette du fonds.
 
@@ -198,7 +193,6 @@ ANALYSE DES RÉSULTATS :
 En 2015, la majorité des dispositifs de péréquation ont atteint leur cible ou sont en nette amélioration traduisant ainsi la montée en puissance en faveur de la redistribution pour chaque niveau de collectivités.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2015 Relations avec les collectivités territoriales RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -222,7 +216,6 @@ En 2015, la majorité des dispositifs de péréquation ont atteint leur cible ou
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Relations avec les collectivités territoriales Mission RÉCAPITULATION DES CRÉDITS PLR 2015 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -260,7 +253,6 @@ En 2015, la majorité des dispositifs de péréquation ont atteint leur cible ou
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2015 Relations avec les collectivités territoriales RÉCAPITULATION DES CRÉDITS Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -293,7 +285,6 @@ En 2015, la majorité des dispositifs de péréquation ont atteint leur cible ou
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Relations avec les collectivités territoriales Mission ANALYSE DES COÛTS PLR 2015 -->
 
 ## ANALYSE DES COÛTS
 
@@ -314,7 +305,6 @@ En 2015, les dépenses complètes de la mission « Relations avec les collectivi
 L’action 02 « Administration des relations avec les collectivités territoriales » du programme 122 « Concours spécifiques et administration » bénéficie en effet d’un déversement en provenance de l’action 01 « État-major et services centraux » du programme 216 « Conduite et pilotage des politiques de l’intérieur » relevant de la mission « Administration générale et territoriale de l’État ». Il s’agit des crédits de titre 2 consacrés aux personnels de la direction générale des collectivités locales.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2015 Relations avec les collectivités territoriales ANALYSE DES COÛTS Mission 15 -->
 
 Le programme 122 n’est à l’origine d’aucun déversement de crédits.
 
@@ -329,7 +319,6 @@ D’un point de vue méthodologique, les règles et conventions adoptées lors d
 De manière générale sur l’ensemble de la mission, les écarts observés entre les crédits complets prévus en LFI et les dépenses complètes reflètent l’évolution des ressources budgétaires disponibles (mises en réserve effectuées, mouvements de crédits – décret d’avance, lois de finances rectificatives) ayant affecté les dotations des programmes en cours d’année.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Relations avec les collectivités territoriales Mission ANALYSE DES COÛTS PLR 2015 -->
 
 <!-- tableau id=p016-t211 pages=16 -->
 - **Titre** : DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
@@ -363,7 +352,6 @@ De manière générale sur l’ensemble de la mission, les écarts observés ent
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2015 Relations avec les collectivités territoriales ANALYSE DES COÛTS Mission 17 -->
 
 ### COÛTS DIRECTS COMPARÉS AUX DÉPENSES DIRECTES
 
@@ -388,7 +376,6 @@ Une variation à la baisse significative des coûts directs est constatée entre
 L’écart de 5,4 M€ entre les coûts directs et les dépenses directes du programme 122 en 2015 s’explique essentiellement par des charges à payer à hauteur de 1,4 M€, en nette diminution par rapport à l’exercice précédent (-6,7 M€), et des dotations sur immobilisations incorporelles (1,1 M€).
 
 <!-- p. 19 -->
-<!-- entete-page: PROGRAMME 119 -->
 
 # Concours financiers aux collectivités territoriales et à leurs groupements
 
@@ -406,7 +393,6 @@ L’écart de 5,4 M€ entre les coûts directs et les dépenses directes du pro
 <!-- /sommaire -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -429,7 +415,6 @@ Le présent programme ne comprend donc pas d’indicateurs afférents à cet obj
 L’année 2015 a constitué le premier exercice du programme 119 dans sa nouvelle architecture. Le programme 119 « Concours financiers aux collectivités territoriales et à leurs groupements » regroupe désormais les anciens programmes 119 « Concours financiers aux communes et groupements de communes », 120 « Concours financiers aux départements », 121 « Concours financiers aux régions », ainsi que l’ancienne action 3 « Dotation générale de décentralisation » du programme 122 « Concours spécifiques et administration ».
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2015 Concours financiers aux collectivités territoriales et à leurs groupements RAPPORT ANNUEL DE PERFORMANCES Programme n° 119 21 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -440,7 +425,6 @@ L’année 2015 a constitué le premier exercice du programme 119 dans sa nouvel
 ### INDICATEUR 1.2 Délai séparant la décision de subvention de la fin de réalisation du projet
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -480,7 +464,6 @@ Sources des données : Préfectures.
 Explications sur la construction de l’indicateur : L’indicateur représente le délai moyen écoulé entre l’année d’attribution de la subvention et l’année de clôture correspondant au versement du solde du paiement. Les articles R.2334-28 et R.2334-29 du code général des collectivités territoriales prévoient que le bénéficiaire d’une subvention dispose d’un délai de deux ans pour commencer l’opération à compter de la notification de la subvention pour des opérations pouvant être réalisées à brève échéance (le préfet peut cependant fixer un délai inférieur) et d’un délai de quatre ans à compter de la déclaration de commencement des travaux pour réaliser l’opération. L’objectif de limiter la durée des opérations à trois ans nécessite un effort important des services préfectoraux pour contenir la réalisation des opérations dans ce délai.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2015 Concours financiers aux collectivités territoriales et à leurs groupements OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 119 23 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -495,7 +478,6 @@ En 2015, la proportion de projets DETR ayant bénéficié d’un taux subvention
 Le délai séparant la décision de subvention de la fin de réalisation des projets subventionnés au titre de la DETR continue de baisser, passant de 19,6 mois en 2013 à 18,5 en 2014 et 18,4 en 2015. Ce délai se rapproche de celui observé en 2012 (18 mois). Il est en effet à noter qu’un nombre important d’anciens dossiers relatifs à la dotation globale d’équipement des communes et à la dotation de développement rural ont été clôturés en 2013, ce qui avait eu pour effet d’augmenter légèrement le délai.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -550,7 +532,6 @@ Le délai séparant la décision de subvention de la fin de réalisation des pro
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2015 Concours financiers aux collectivités territoriales et à leurs groupements PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 119 25 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -595,7 +576,6 @@ Le délai séparant la décision de subvention de la fin de réalisation des pro
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 <!-- tableau id=p026-t237 pages=26 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -617,7 +597,6 @@ Le délai séparant la décision de subvention de la fin de réalisation des pro
 (*) y.c. FDC et ADP
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2015 Concours financiers aux collectivités territoriales et à leurs groupements PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 119 27 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -663,7 +642,6 @@ Le délai séparant la décision de subvention de la fin de réalisation des pro
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 <!-- tableau id=p028-t138 pages=28 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -674,7 +652,6 @@ Le délai séparant la décision de subvention de la fin de réalisation des pro
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2015 Concours financiers aux collectivités territoriales et à leurs groupements PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 119 29 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -697,7 +674,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^2]: 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2015 ou 2014) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -742,7 +718,6 @@ Au cours de la discussion parlementaire, les crédits inscrits en PLF 2015 au se
 Ainsi, la dotation d’équipement des territoires ruraux (DETR) a été majorée de 200 M€ en AE, afin de soutenir des projets d’investissement de communes et d’intercommunalités. En vue de tenir compte de cette augmentation d’AE, 29,4 M€ de CP ont également été ouverts, auxquels s’ajoutent 6 M€ de CP destinés à prendre en compte l’accélération des montants versés au titre du fonctionnement des espaces mutualisés de services publics .
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2015 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 31 -->
 
 Comme chaque année, les montants inscrits au PLF au titre de la dotation générale de décentralisation (DGD) ont été ajustés par voie d’amendement, afin de prendre en compte des éléments nouveaux dont le Gouvernement ne disposait pas au moment du dépôt du projet de loi de finances. Ces ajustements au niveau des montants de DGD se déclinent comme suit :
 
@@ -787,7 +762,6 @@ Ces crédits ont été complétés, à la suite de l’arrêté du 26 mars 2015,
 - 45 766 € en AE et en CP au titre de la sous-action la DGD « domaine public fluvial ».
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Deux annulations sont intervenues au cours de l’exercice 2015 concernant le programme 119. Tout d’abord, le décret n° 2015-402 du 9 avril 2015 portant ouverture et annulation de crédits à titre d’avance est venu annuler 12 M€ en AE et en CP sur le programme 119. Cette annulation a été portée sur les sous-actions suivantes :
 
@@ -838,7 +812,6 @@ La justification par action effectuée ci-après retrace précisément la réali
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2015 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 33 -->
 
 La réserve initiale s’est élevée en 2015 à 221,4 M€ en AE et à 202,6 M€ en CP, correspondant comme en 2014 à 8 % des crédits inscrits en loi de finances initiale. En cours de gestion, la mise en réserve initiale a été majorée de 12 M€ en AE et en CP dans le cadre d’un gel supplémentaire opéré par tamponné du 16 avril 2015.
 
@@ -847,7 +820,6 @@ La réserve initiale s’est élevée en 2015 à 221,4 M€ en AE et à 202,6 M�
 Les AE restant mises en réserve (228,4 M€) ont fait l’objet d’un dégel intégral dans le cadre du schéma de fin de gestion. Toutefois le surgel de 12 M€ en CP et le gel pesant sur la DGE des départements à hauteur de 3,7 M€ n’ont été levés qu’au 31 décembre 2015 pour des raisons techniques liées à la fin de gestion. Ces crédits n’ont donc pu être consommés.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p034-t161 pages=34 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -883,7 +855,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2015 + reports 2014 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2015 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 35 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -894,7 +865,6 @@ L’ensemble des autres sous-actions du programme 119 fait l’objet d’une dé
 La DPV (créée par la LFI pour 2009 et renommée en LFI 2015) est également exécutée en AE différents des CP selon la nature des projets subventionnés. La ventilation de la consommation des CP 2014 selon le millésime d’AE ainsi que la détermination des besoins de CP en 2014 destinés à solder les AE engagées en 2014 ou antérieurement ont été actualisées à partir des bilans transmis par les préfectures via Orip2 (Outil de Remontée d’Information des Préfectures) et ont été contrôlés par le responsable de BOP.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -938,7 +908,6 @@ Au cours de l’exercice 2015, ces crédits ont été minorés à hauteur de 14,
 Ainsi, le montant des crédits ouverts en 2015 au titre de l’action 1 a été porté à 934,7 M€ en AE et 672,4 M€ en CP. Il convient de souligner le fait que l’année 2015 a constitué la première année de mise en œuvre de la nouvelle architecture du programme 119, issue de la fusion avec les programmes 120, 121 et de l’action 3 du programme 122. La mise en place de BOP distincts (un BOP pour les crédits d’investissement et un BOP pour ceux de la dotation générale de décentralisation)  a entraîné un nombre plus important que les années précédentes d’erreurs d’imputations comptables et de domaines fonctionnels commises au niveau des plate-formes Chorus et des préfectures. Ces erreurs ont nécessité plusieurs mouvements de fongibilité au sein du programme, et en particulier entre l’action 1 et l’action 2 (actions de l’ancien programme 119, ne présentant alors qu’un seul BOP).
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2015 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 37 -->
 
 Ces crédits se sont répartis entre les différentes sous-actions de la manière suivante :
 
@@ -971,7 +940,6 @@ Sur ces 610 M€ de CP ouverts en loi de finances initiale pour 2015, 4,5 M€ o
 572,24 M€ de CP ont été mandatés en 2015 (dont 12,9 M€ de CP au titre de l’ex DGE des communes et 8,1 M€ autre titre de l’ex DDR), soit 97 % des CP disponibles avant la fin de gestion 2015. Le rythme de consommation des CP de la DETR a été régulier de juin à décembre, pour atteindre en fin d’exercice 572 M€, soit 14,5 M€ de plus qu’en 2014.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Les crédits ouverts en 2015 au titre de la DETR se sont élevés à 816 M€ en AE et 591 M€ en CP. 777,98 M€ d’AE ont été engagées au titre de la DETR (hors 11,4 M€ de minorations d’engagements au titre des ex-DDR et DGE des communes), auxquelles il convient d’ajouter 35,7 M€ d’AE minorées au titre engagements antérieurs au titre de la DETR. Ainsi, les AE de la DETR restées sans emploi s’élèvent au 31 décembre 2015 à 2,5 M€.
 
@@ -1005,7 +973,6 @@ Les 70 M€ de CP inscrits en LFI pour 2015 ont été portés à 63,4 M€ à la
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2015 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 39 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1042,7 +1009,6 @@ Afin de couvrir les besoins en AE et en CP des sous-actions Calamités publiques
 Dans la mesure où la délégation et la consommation des crédits du concours SCHS se font en AE = CP, à la suite du transfert de 16,8 M€ de CP, seuls 73,8 M€ d’AE et 74,4 M€ de CP (dont 0,6 M€ de reports de CP 2014 sur 2015, à la suite d’une erreur de la part d’une plate-forme Chorus en 2014) ont pu être délégués et consommés en totalité au 31 décembre 2015, sur les 90,6 M€ ouverts en loi de finances pour 2015.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Ainsi, ont été demandés en report sur 2016, 11,8 M€ d’AE restées sans emploi au niveau central, de même que les 5 M€ d’AE et 16,8 M€ de CP ouverts par la loi de finances rectificative du 29 décembre 2015 en vue rembourser les crédits transférés, ces crédits étant constitutionnellement dus aux collectivités.
 
@@ -1084,7 +1050,6 @@ En 2015, 219,36 M€ d’AE et de CP ont été ouverts au titre de la LFI 2015 p
 La DGE a dû supporter la totalité de l’annulation prévue sur le programme 119 en AE (12 M€) par le décret d’avance n° 2015-402 du 9 avril 2015, ainsi que 3,4 M€ de CP sur les 12 M€ de CP annulés à cette occasion. En outre, près de la moitié des CP annulés par le décret d’annulation n° 2015-639 du 9 juin 2015 a été portée par la DGE des départements, pour un montant de 5,9 M€ (sur une annulation en CP de 12 M€).
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2015 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 41 -->
 
 En fin d’exercice, si la totalité des 17,5 M€ d’AE mises en réserve a été dégelée, seuls 13,9 M€ de CP ont bénéficié d’un dégel.
 
@@ -1122,7 +1087,6 @@ Le montant des crédits disponibles au 31 décembre 2015 s’élève à 2,7 M€
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1157,7 +1121,6 @@ Au 31 décembre 2015, 265,6 M€ ont été consommés en AE et en CP. Il convien
 Le montant du droit à compensation s’est élevé en 2015 à 1,5 M€ en AE et CP. La totalité des crédits a été consommée en AE comme en CP.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2015 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 43 -->
 
 <!-- tableau id=p043-t162 pages=43 -->
 - **Titre** : ACTION N° 05 Dotation générale de décentralisation des régions
@@ -1197,7 +1160,6 @@ Le montant des crédits inscrits au titre de la DGD des régions en loi de finan
 Au total, le montant des crédits ouverts en 2015 s’est élevé à 589,87 M€ en AE et en CP. Au 31 décembre 2015, le montant des crédits disponibles s’élève à 1,05 M€ en AE et en CP, ce qui correspond aux crédits ouverts par la  loi de finances rectificative pour 2015 et qui ont fait l’objet d’une demande de report sur 2015.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### LA DGD CORSE
 
@@ -1241,7 +1203,6 @@ Les crédits ouverts au titre de l’action ont également été majorés en fin
 Au total, les crédits ouverts en 2015 sur l’action 6 du programme 119 se sont élevés à 225,95 M€ en AE et en CP.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2015 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 45 -->
 
 ### DGD ORGANISATION DES TRANSPORTS URBAINS (ACOTU)
 
@@ -1280,7 +1241,6 @@ Le montant total des crédits ouverts en loi de finances initiale pour 2015 au t
 La quasi totalité des crédits disponibles en 2015 a été consommée. Seuls 0,03 M€ de CP restent sans emploi en 2015 à la suite d’une erreur au niveau local et ont été reportés sur 2016, au regard de leur caractère constitutionnellement dû.
 
 <!-- p. 47 -->
-<!-- entete-page: PROGRAMME 122 -->
 
 # Concours spécifiques et administration
 
@@ -1298,7 +1258,6 @@ La quasi totalité des crédits disponibles en 2015 a été consommée. Seuls 0,
 <!-- /sommaire -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Concours spécifiques et administration Programme n° 122 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1321,7 +1280,6 @@ Les résultats de ce bilan stratégique témoignent de la capacité de la DGCL �
 ### INDICATEUR 1.1 Délais réels de parution des textes réglementaires relevant de la responsabilité de la DGCL
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Concours spécifiques et administration Programme n° 122 49 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1348,7 +1306,6 @@ Cet indicateur est renseigné annuellement par les données fournies par le Secr
 Une meilleure coordination entre ministères a permis à la direction d’atteindre en 2015 l’objectif cible, malgré la complexité de production et le nombre conséquent des décrets d’application des différentes lois adoptées par le Parlement en 2015 et la multiplicité des contresignataires. Les délais de parution des décrets d’application sont désormais suivis par le secrétaire général du Gouvernement et évoqués régulièrement par les ministres de tutelle en conseil des ministres.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Concours spécifiques et administration Programme n° 122 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1391,7 +1348,6 @@ Une meilleure coordination entre ministères a permis à la direction d’attein
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Concours spécifiques et administration Programme n° 122 51 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1428,7 +1384,6 @@ Une meilleure coordination entre ministères a permis à la direction d’attein
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Concours spécifiques et administration Programme n° 122 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 <!-- tableau id=p052-t237 pages=52 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1463,7 +1418,6 @@ Une meilleure coordination entre ministères a permis à la direction d’attein
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Concours spécifiques et administration Programme n° 122 53 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1504,7 +1458,6 @@ Une meilleure coordination entre ministères a permis à la direction d’attein
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Concours spécifiques et administration Programme n° 122 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 <!-- tableau id=p054-t138 pages=54 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -1523,7 +1476,6 @@ Une meilleure coordination entre ministères a permis à la direction d’attein
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Concours spécifiques et administration Programme n° 122 55 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1568,7 +1520,6 @@ Ces amendements parlementaires ont principalement abondé les crédits de la sub
 Dans le cadre de la LFI 2015, du fait de la fusion des programmes 119,120 et 121, la mission « Relations avec les collectivités territoriales » ne comporte plus que deux programmes, le programme 119 « Concours financiers aux collectivités territoriales et à leurs groupements » relevant du ministère de la décentralisation et de la fonction publique » et le programme 122 « Concours spécifiques et administration » relevant du ministère de l’intérieur. L’action 3 du programme 122 « dotation générale de décentralisation » a été transférée sur le programme 119.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -1607,7 +1558,6 @@ En 2015, la réserve de précaution s’est élevée à 12 396 530 € en AE et 
 Les principaux mouvements de fongibilité concernent la réparation des dégâts causés par les calamités publiques pour 56,3 M€ en AE qui proviennent en majeure partie de la sous-action « travaux divers d’intérêt local »pour 52 M€ et de la sous-action « dotation globale de fonctionnement des provinces de Nouvelle-Calédonie » pour 4,3 M€. Cette sous-action a bénéficié en AE d’un mouvement de fongibilité de 0,4 M€ en provenance du BOP ADC et de 7,23 M€ de la sous-action « FSCT » afin de déléguer la totalité des crédits ouverts en LFI 2015 sur cette ligne. Des ajustements pour délégation ont pu être réalisés avec des mouvements de fongibilité de moindre importance. En CP, 570 758 € en provenance de la sous-action « calamités publiques » et du BOP ADC ont été employés pour permettre le paiement des opérations de sécurisation des bâtiments de la communauté juive.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Concours spécifiques et administration Programme n° 122 57 -->
 
 <!-- tableau id=p057-t161 pages=57 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1643,14 +1593,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2015 + reports 2014 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Les consommations se rapportant à des engagements antérieurs à 2015 sont celles au titre des subventions d’équipement aux collectivités locales, correspondant essentiellement aux subventions pour la réparation des dégâts causés par les calamités publiques et aux subventions pour travaux d’intérêt local.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Concours spécifiques et administration Programme n° 122 59 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1689,7 +1637,6 @@ La LFI 2015 a ouvert 2 M€ en AE et CP sur cette ligne. 160 000 € en AE et CP
 Les montants délégués et consommés en 2015 ont été de 1,8 M€ en AE et en CP, pour dix communes connaissant des difficultés financières : Egletons (0,1 M€) en Corrèze, Longwy (0,2 M€) et Onville (0,035 Me) en Meurthe-et-Moselle, Saint-Valérien (0,03 M€) en Vendée, Coutarnoux (0,04 M€) dans l’Yonne, Grigny (0,4 M€) dans l’Essonne, Hitiaa O Te Ra (0,3 M€) et Papara (0,3 M€) en Polynésie Française, Bailif (0,2 M€) en Guadeloupe, Apatou (0,1 M€) en Guyane, Ouangani (0,025 M€), Acoua (0,025 M€), Chiconi (0,025 M€), Pamandzi (0,025 M€) et Dzaouzi-Labattoir (0,020 M€) à Mayotte.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### AUTRES SUBVENTIONS AUX COLLECTIVITÉS TERRITORIALES ET ORGANISMES PUBLICS LOCAUX
 
@@ -1736,7 +1683,6 @@ Enfin, la sensibilisation entreprise auprès des gestionnaires locaux depuis 200
 Le montant des crédits disponibles en 2015 au titre du fonds de soutien aux communes touchées par le redéploiement territorial des armées s’est établi à 3,2 M€ en AE et à 2,37 en CP. Pour les AE, il s’agit du solde entre les 10,47 M€ obtenus en report de 2014 sur 2015 dont 10,37 M€ non dégelés sur la réserve de précaution 2014 et 7,27 M€ qui ont fait l’objet de fongibilité principalement en direction de la sous-action « dotation globale de fonctionnement des provinces de Nouvelle-Calédonie ». Pour les CP, il s’agit des reports 2014 sur 2015 pour un montant de 0,57 M€ et d’un mouvement de 1,8 M€ par décret de transfert.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Concours spécifiques et administration Programme n° 122 61 -->
 
 La consommation de crédits au titre de cette sous-action s’est élevée à 2,33 M€ en AE et CP sur l’année 2015 délégués à 18 communes: Vireux-Wallerand (0,1 M€) dans les Ardennes, Guéret (0,065 M€) dans la Creuse, Vernon dans l’Eure (0,225 M€), Langres (0,5 M€) dans la Haute-Marne, Laval (0,25 M€) dans la Mayenne, Dieuze (0,04 M€) dans la Moselle, Cambrai (0,2 M€), Haynecourt (0,0125 M€), Neuville-Saint-Rémy (0,015 M€) et Sancourt (0,0125 M€) dans le Nord, Genvry (0,05 M€) et Senlis (0,37 M€) dans l’Oise, Epinoy (0,075 M€) et Sauché-Laustré (0,075 M€) dans le Pas-de-Calais, Bourg-Saint-Maurice (0,1 M€) en Savoie, Jaulges (0,025 M€) dans l’Yonne, le Plessis-Pâté (0,0125 M€) dans l’Essonne et Fort-de-France (0,2 M€) en Martinique.
 
@@ -1772,7 +1718,6 @@ Les montants des dépenses d’investissement inscrits en AE (0,66 M€) et en C
 Pour les dépenses d’intervention de l’action 2, celles-ci ne correspondent à aucune dépense réelle, l’action 2 étant intégralement composée de dépenses de fonctionnement et d’investissement. Il s’agit d’erreurs d’imputation dans l’outil Chorus.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1824,7 +1769,6 @@ Elles comprennent notamment :
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Concours spécifiques et administration Programme n° 122 63 -->
 
 <!-- tableau id=p063-t206 pages=63 -->
 - **Titre** : ACTION N° 04 Dotations Outre-Mer
@@ -1852,7 +1796,6 @@ En 2015, la quasi-totalité des crédits délégués, soit 150,343 M€ en AE et
 Cette action comprend la DGF Nouvelle-Calédonie (consommation de 82,748 M€ en AE et CP), la DGC Nouvelle-Calédonie (consommation de 49,806 M€ en AE et CP), la DGEC Nouvelle-Calédonie (consommation de 12,353 M€ en AE et CP), la DGC Polynésie Française (consommation de 1,002 M€ en AE et CP) et la DGC de Saint-Martin (consommation de 4,434 M€ en AE et CP).
 
 <!-- p. 65 -->
-<!-- entete-page: ANNEXE 1 -->
 
 # Objectifs et indicateurs de résultats des prélèvements sur recettes
 
@@ -1861,7 +1804,6 @@ Cette action comprend la DGF Nouvelle-Calédonie (consommation de 82,748 M€ en
 ### OBJECTIFS ET INDICATEURS DE RÉSULTATS DES PRÉLÈVEMENTS SUR RECETTES
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 PLR 2015 -->
 
 ## BILAN STRATÉGIQUE
 
@@ -1874,7 +1816,6 @@ La loi organique relative aux lois de finances ne prévoit pas l’obligation de
 Pour autant, au vu des montants en jeu, sont joints aux projets et aux rapports annuels de performances de la mission « Relations avec les collectivités territoriales » (RCT) les objectifs et indicateurs associés aux prélèvements sur recettes.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2015 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 67 -->
 
 ## CONCOURS FINANCIERS AUX COMMUNES ET GROUPEMENTS DE COMMUNES, AUX DÉPARTEMENTS ET AUX RÉGIONS
 
@@ -1920,7 +1861,6 @@ Source des données : Cet indicateur est renseigné annuellement par la DGCL.
 Mode de calcul : Les dates indiquées correspondent à la date de mise en ligne du montant des dotations sur le site collectivites-locales.gouv.fr
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 PLR 2015 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1951,7 +1891,6 @@ Les concours financiers dans leur ensemble (hors compensations fiscales) ont pou
 L’objectif de péréquation est illustré par un indicateur qui traduit l’effort spécifique fourni en faveur de la redistribution : les volumes financiers relatifs consacrés explicitement à la péréquation pour les trois catégories de collectivités.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2015 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 69 -->
 
 ### INDICATEUR 2.1 mission Volumes financiers relatifs consacrés à la péréquation verticale
 
@@ -1992,7 +1931,6 @@ Précisions méthodologiques
 Source des données : Cet indicateur est renseigné annuellement par la DGCL. Mode calcul : le sous-indicateur relatif à la péréquation horizontale communale correspond au rapport entre la somme des montants versés au titre du fonds de solidarité des communes de la région Île-de-France (FSRIF) et du fonds national de péréquation des ressources intercommunales et communales (FPIC) et la somme des potentiels financiers agrégés de l’ensemble des communes et établissements publics de coopération intercommunale. Le sous-indicateur relatif à la péréquation horizontale départementale correspond au rapport entre le montant versé au titre du fonds de péréquation des droits de mutation à titre onéreux (DMTO) et, depuis 2013, du fonds de péréquation de la cotisation de la valeur ajoutée (CVAE) perçue par les départements, et la somme des potentiels financiers des départements. Ce sous-indicateur prend en compte les reversements au titre de ces fonds, et non les prélèvements. L’introduction d’un sous-indicateur relatif à la péréquation horizontale régionale s’explique par la création en LFI 2013 d’un fonds national de péréquation des ressources des régions et de la collectivité territoriale de Corse. Dans la mesure où il n’est pas calculé de potentiel financier pour les régions, ce sous-indicateur est calculé par rapport aux ressources post taxe professionnelle des régions (CVAE, IFER, FNGIR), qui constituent l’assiette du fonds.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 PLR 2015 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -2015,7 +1953,6 @@ Pour illustrer cet objectif, deux indicateurs ont été retenus :
 - le rapport entre la population regroupée dans des EPCI à fiscalité professionnelle unique (FPU) et la population totale regroupée en EPCI. Les groupements à FPU constituent la forme la plus intégrée de groupements. En effet, à la mutualisation des dépenses s’ajoute une mutualisation de la fiscalité professionnelle, qui constitue la principale ressource des communes. Cette mutualisation est le signe d’une solidarité renforcée et se traduit par la disparition de la concurrence fiscale entre communes au titre de la fiscalité professionnelle. L’indicateur proposé vise à mesurer le rôle incitatif des mécanismes et règles de répartition de la dotation globale de fonctionnement des EPCI sur l’intégration des groupements.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2015 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 71 -->
 
 ### INDICATEUR 3.1 Proportion de la population et des communes couvertes par l’intercommunalité
 
@@ -2063,7 +2000,6 @@ Mode de calcul :Le coefficient d’intégration fiscale (CIF) permet de mesurer 
 Précisions méthodologiques Source des données : Cet indicateur est renseigné annuellement par la DGCL. Mode de calcul : Sont comptabilisées au numérateur la population totale des groupements à FPU et au dénominateur la population totale vivant en intercommunalité.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 PLR 2015 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -2074,7 +2010,6 @@ Le niveau de CIF (indicateur 3.2) observé en 2015 est conforme aux objectifs fi
 L’indicateur 3.3 traduit la progression régulière de la fiscalité professionnelle unique, modalité d’intégration la plus avancée au sein des groupements intercommunaux. L’objectif fixé par le PAP a été dépassé ce qui permet de constater la poursuite de l’intégration fiscale des EPCI. Avec près de 85,1 % de la population des EPCI regroupée dans des établissements intercommunaux à fiscalité propre.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2015 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 73 -->
 
 ## CONCOURS SPÉCIFIQUES : LE FONDS DE SOLIDARITÉ EN FAVEUR DES COLLECTIVITÉS TERRITORIALES TOUCHÉES PAR DES CATASTROPHES NATURELLES
 
@@ -2103,7 +2038,6 @@ Sources des données : Cet indicateur est renseigné annuellement par la DGCL. M
 La cible fixée, atteinte en 2013, n’a pas pu être atteinte en 2014 et en 2015, du fait de l’indemnisation de nombreux événements climatiques de grande envergure. En 2013, le fort nombre de dossiers de faible ampleur (montants des dégâts éligibles inférieur à 600 000 €), dont l’indemnisation ne nécessite pas l’intervention d’une mission d’inspection, a permis de parvenir à un délai moyen inférieur à la cible. Sans mission d’inspection, la procédure est en effet accélérée et permet généralement le traitement du dossier localement en moins de six mois.
 
 <!-- p. 75 -->
-<!-- entete-page: ANNEXE 2 -->
 
 # Concours financiers de l'État aux collectivités territoriales
 
@@ -2112,7 +2046,6 @@ La cible fixée, atteinte en 2013, n’a pas pu être atteinte en 2014 et en 201
 ### CONCOURS FINANCIERS DE L'ÉTAT AUX COLLECTIVITÉS TERRITORIALES
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Concours financiers de l'État aux collectivités territoriales Annexe 2 PLR 2015 -->
 
 ### CONCOURS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS TERRITORIALES
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2012
 
@@ -93,7 +92,6 @@ Sauf indication contraire, les montants de crédits figurant dans les tableaux d
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2012 Médias, livre et industries culturelles Mission 7 -->
 
 ### MISSION
 
@@ -104,7 +102,6 @@ Présentation de la programmation pluriannuelle 8
 Récapitulation des crédits 15
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Médias, livre et industries culturelles Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2012 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -123,7 +120,6 @@ Concernant plus largement l'ensemble des industries culturelles, le nouveau cont
 Dans le domaine de l'audiovisuel, les sociétés de l’audiovisuel extérieur de la France (AEF), France 24, RFI et TV5 Monde devront dans les prochaines années, grâce à la mise en œuvre de la réforme de l’audiovisuel extérieur, pouvoir rivaliser avec les grands médias internationaux et affirmer la place de la France comme grande puissance médiatique à l’étranger. Pour sa part, le groupe France Télévisions mettra en œuvre la stratégie ambitieuse qui doit lui permettre tout à la fois d’aller à la rencontre de tous les publics, de placer la création au cœur de la stratégie de l’entreprise, d’être exemplaire dans les relations avec le secteur de la production cinématographique et audiovisuelle, les publics et les équipes et, enfin, d’achever la mise en place de l’entreprise commune. Les radios associatives devront assurer, tant en métropole qu’outre-mer, la mission de communication sociale de proximité que le législateur leur a confiée. Enfin, 2012 sera l’année de clôture de l’accompagnement  du passage à la télévision tout numérique. En effet, alors que le processus technique de passage à la télévision tout numérique s’achève le 30 novembre 2011, la gestion des aides devrait être poursuivie en 2012, afin de tenir compte des régions de métropole passées à la télévision tout numérique au second semestre 2011 ainsi que des départements et collectivités d’outre-mer.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Médias, livre et industries culturelles 9 -->
 
 ### ÉVOLUTION DES CRÉDITS POUR 2012
 
@@ -165,7 +161,6 @@ Dans le détail :
 ### - les crédits alloués au programme 313 « Contribution à l’audiovisuel et à la diversité radiophonique », 473 M€ en CP, diminuent fortement en PLF 2012 compte tenu de la fin du financement du passage à la télévision tout numérique. L’action
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Médias, livre et industries culturelles Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2012 -->
 
 correspondante continue néanmoins à être inscrite au programme pour des raisons de gestion. L’effort de l’État en faveur de France Télévisions, porté à 2,6 milliards d’euros en 2012 va permettre au groupe de mettre en œuvre la stratégie et les objectifs fixés dans le contrat d’objectifs et de moyens. Le soutien de l’État à l’expression radiophonique locale est consolidé, accompagnant les radios associatives dans leur mission de communication sociale de proximité.
 
@@ -188,7 +183,6 @@ Le budget de la Bibliothèque nationale de France sera recentré sur ses mission
 La rénovation du quadrilatère Richelieu, site historique et second volet de la modernisation de la Bibliothèque nationale de France (départements spécialisés : manuscrits, estampes et photographie, cartes et plans, musique, monnaies, arts du spectacle), constitue une des priorités des grands projets immobiliers du ministère de la culture et de la communication. Ce chantier d'envergure, dont la phase des travaux est actuellement prévu de 2011 à 2017, représente pour l'État une charge globale de l'ordre de 210 M€, dont 163,8 M€ à la charge du ministère de la culture (soit 80 % du budget de l’opération), le reliquat de 40,2 M€ étant pris en charge par le ministère de l’enseignement supérieur et de la recherche.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Médias, livre et industries culturelles 11 -->
 
 Enfin, l'action du ministère de la culture et de la communication en faveur des différents acteurs de la chaîne du livre est fondée sur des interventions directes, sur des mesures de régulation et sur des études intéressant le secteur du livre. Cette action s'exerce depuis les trois niveaux complémentaires que sont l'administration centrale, le Centre national du livre et l'administration déconcentrée. L'objectif constant de la politique menée par le ministère de la culture et de la communication est de soutenir la diversité et la qualité de la création éditoriale.
 
@@ -215,7 +209,6 @@ Par ailleurs, la loi n° 2009-258 du 5 mars 2009 relative à la communication au
 La suppression de la publicité en soirée a modifié le modèle économique de France Télévisions, qui repose désormais principalement sur la ressource publique, représentant en moyenne 85 % du financement de l'entreprise. Ainsi, depuis 2009, l’État verse, en sus de la dotation du programme 841 du compte de concours financiers « Avances à l’audiovisuel public », une dotation du budget général (programme 313) destinée à compléter le financement des missions de service public de France Télévisions du fait des pertes de recettes commerciales occasionnées par la disparation partielle de la publicité sur les chaînes de France Télévisions.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Médias, livre et industries culturelles Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2012 -->
 
 Conformément à l’article 53 de la loi du 30 septembre 1986 relative à la liberté de communication, la nomination de M. Pflimlin à la présidence de France Télévisions (FTV) le 22 juillet 2010 a amené l’État et la société à engager des négociations en vue d'élaborer un nouveau contrat d’objectifs et de moyens (COM) pour la période 2011-2015, destiné à succéder à l'avenant au COM pour la période 2009-2012 signé le 28 juin 2010. Le projet de texte a été présenté pour information au conseil d’administration de la société le 20 juillet 2011.
 
@@ -238,7 +231,6 @@ Conformément à l’article 53 de la loi du 30 septembre 1986 relative à la li
 S’agissant du secteur de la presse, la stratégie de l’État poursuit deux objectifs fondamentaux : le développement de la diffusion de la presse et la préservation de son pluralisme et de sa diversité. L’indicateur retraçant la diffusion des titres les plus aidés mesure concrètement l’impact des aides à la presse sur sa diffusion et permet ainsi de s’assurer de l’efficacité des crédits alloués au secteur de la presse au regard de ces deux objectifs fondamentaux. Par ailleurs, compte tenu du soutien massif apporté par l’État en faveur du portage dans le cadre des États généraux de la presse écrite, l’indicateur « Développement du portage de la presse » permet de rendre compte de l’évolution de ce nouveau mode de diffusion et de mesurer l’efficacité de l’effort financier entrepris à ce titre par l’État. La réforme de l’audiovisuel extérieur décidée en 2007 constitue une évolution déterminante dans le paysage audiovisuel public français. L’indicateur retraçant l’audience réelle des chaînes de l’audiovisuel extérieur permet d’évaluer les impacts de cette réforme. En mesurant la présence française et francophone dans le paysage audiovisuel mondial, cet indicateur rend compte de l’amélioration des audiences devant résulter des investissements consentis par l’État en faveur du développement et de la modernisation des entreprises de l’audiovisuel extérieur.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Médias, livre et industries culturelles 13 -->
 
 ### OBJECTIF : Contribuer au développement de la diffusion de la presse
 
@@ -302,10 +294,8 @@ S’agissant du secteur de la presse, la stratégie de l’État poursuit deux o
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Médias, livre et industries culturelles Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2012 -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2012 RÉCAPITULATION DES CRÉDITS Mission Médias, livre et industries culturelles 15 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -329,7 +319,6 @@ S’agissant du secteur de la presse, la stratégie de l’État poursuit deux o
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Médias, livre et industries culturelles Mission RÉCAPITULATION DES CRÉDITS PLF 2012 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -361,7 +350,6 @@ S’agissant du secteur de la presse, la stratégie de l’État poursuit deux o
 # PROGRAMME 180
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2012 Programme n° 180 Presse 19 -->
 
 ### PROGRAMME 180
 
@@ -379,7 +367,6 @@ S’agissant du secteur de la presse, la stratégie de l’État poursuit deux o
 <!-- /sommaire -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Presse Programme n° 180 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -400,7 +387,6 @@ Il est ainsi proposé de créer un fonds stratégique pour le développement de 
 Le fonds d'aide à la distribution et à la promotion de la presse française à l'étranger serait abrogé, les crédits favorisant la diffusion de la presse française à l'international étant répartis pour une part vers le fonds stratégique pour le développement de la presse, et pour une autre part vers une deuxième section, nouvellement créée, de l'aide à la distribution de la presse quotidienne d’information politique et générale.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2012 PROJET ANNUEL DE PERFORMANCES Programme n° 180 Presse 21 -->
 
 Enfin, une troisième section serait créée au sein du fonds d'aide aux quotidiens à faibles ressources publicitaires, afin d'accompagner temporairement les titres bénéficiaires de ce fonds dans leur politique d'accroissement de la diffusion et des recettes publicitaires. Figurent également au sein du programme « Presse » les crédits consacrés par l’État au financement des abonnements qu’il souscrit auprès de l’Agence France-Presse (AFP). S’agissant de l’Agence France-Presse, un contrat d’objectifs et de moyens (COM), liant l’agence à l’État pour la période 2009-2013, a été signé le 18 décembre 2008. Il a pour objectif principal de l’aider à opérer un tournant stratégique et technologique important afin de conforter son statut d’agence d’information à vocation mondiale. Pour ce faire, le COM doit lui permettre d’améliorer sa rentabilité en accroissant notamment ses recettes commerciales, et de se doter des moyens technologiques et financiers nécessaires pour affronter le nouvel environnement numérique et économique mondial. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -427,7 +413,6 @@ Enfin, une troisième section serait créée au sein du fonds d'aide aux quotidi
 ### INDICATEUR 4.2 Part de l’aide publique globale accordée à la presse d’information politique et générale
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Presse Programme n° 180 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -454,7 +439,6 @@ Enfin, une troisième section serait créée au sein du fonds d'aide aux quotidi
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 180 Presse 23 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -479,7 +463,6 @@ Enfin, une troisième section serait créée au sein du fonds d'aide aux quotidi
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Presse Programme n° 180 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 <!-- tableau id=p024-t237 pages=24 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -497,7 +480,6 @@ Enfin, une troisième section serait créée au sein du fonds d'aide aux quotidi
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 180 Presse 25 -->
 
 ### DÉPENSES FISCALES1
 
@@ -531,7 +513,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable. 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2011 ou 2010) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Presse Programme n° 180 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 <!-- tableau id=p026-t137 pages=26 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
@@ -548,7 +529,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 180 Presse 27 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -569,7 +549,6 @@ Action n° 01 (30,46 %)
 Action n° 02 (69,54 %)
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Presse Programme n° 180 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -580,7 +559,6 @@ ACTION n° 01 : Abonnement de l’État à l’AFP
 ACTION n° 02 : Aides à la presse
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 180 Presse 29 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -609,14 +587,12 @@ Les aides à la modernisation comprennent des dispositifs destinés à favoriser
 - l’aide à la modernisation de la distribution de la presse quotidienne nationale accompagne l’effort de restructuration engagé par Presstalis (ex NMPP), seule société de messageries assurant la distribution au numéro de la presse quotidienne, et contribue ainsi à la préservation des équilibres du système coopératif de distribution de la presse ; elle devrait compter à partir de 2012 une deuxième section destinée à soutenir les actions de distribution de la presse française à l'étranger menées par Presstalis ;
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Presse Programme n° 180 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 - l'aide à la modernisation du réseau des diffuseurs de presse a pour objectif de contrer l’érosion des ventes au numéro en favorisant les investissements nécessaires pour améliorer les conditions d’exposition de la presse, l’attractivité des points de vente et l’informatisation des flux.
 
 Un nouveau dispositif destiné à soutenir les investissements de la presse dans les domaines industriels (rotatives, salles d'expédition, impression numérique) et dans le numérique devrait être mis en place à compter de 2012. Le fonds stratégique de développement de la presse se substituerait ainsi au fonds d'aide à la modernisation de la presse quotidienne et assimilée d'information politique et générale et au fonds d'aide au développement des services de presse en ligne, qui avait été créé par le décret n° 2009-1379 du 11 novembre 2009. Il compterait également une troisième section destinée à soutenir la conquête de nouveaux lectorats pour la presse.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 180 Presse 31 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -663,7 +639,6 @@ Les marchés à fort potentiel de croissance sont l’Amérique du Nord, le Moye
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Presse Programme n° 180 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 Précisions méthodologiques
 
@@ -688,7 +663,6 @@ Il est à noter que c'est en 2010 que les premiers effets réels de l'aide au po
 La cible 2013 et les prévisions 2012 laissent présager la poursuite du développement du portage, sous l’effet notamment de l’aide apportée par l’État.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 180 Presse 33 -->
 
 ### INDICATEUR 2.1 : Diffusion des titres aidés
 
@@ -730,7 +704,6 @@ Sources des données : Tableaux de suivi des éditeurs pour les données relativ
 Ce deuxième objectif assigné à la politique publique des aides directes à la presse est décliné à travers un indicateur et trois sous-indicateurs qui visent à faire apparaître la diversité des titres de presse contribuant le plus significativement à l’information du citoyen et au débat démocratique. Sont ainsi observés : d’une part, le nombre total de titres nationaux et locaux d’information politique et générale (IPG), toutes périodicités confondues (dits titres ciblés) ; d’autre part, le nombre de quotidiens nationaux et locaux d’information politique et générale et enfin, le nombre de services de presse en ligne d'IPG. Le rôle de l’État en la matière ne saurait être d’agir sur la création de titres nouveaux, et se limite par conséquent à préserver les conditions actuelles d’expression du pluralisme en luttant contre les disparitions de titres. En 2010, le nombre de titres d’information politique et générale a augmenté de 1,25 % et celui des quotidiens d’information politique et générale a augmenté de 3,3 %. Cette progression plus forte de la presse quotidienne s'explique essentiellement par l’homologation de trois quotidiens d'outre-mer désormais permise par le décret n° 2010-1088 du 15 septembre 2010 relatif au développement et à la modernisation de la presse en Nouvelle-Calédonie, en Polynésie française et dans les îles Wallis-et-Futuna. Concernant le troisième sous-indicateur, le décret n° 2009-1340 du 29 octobre 2009 pris pour application de l’article 1er de la loi n° 86-897 du 1er août 1986 portant réforme du régime juridique de la presse permet désormais à la CPPAP d'homologuer les services de presse en ligne (SPEL). En 2010, 107 sites internet ont été reconnus comme services de presse en ligne d'IPG, dont 21 « pure player ». La progression importante des services en ligne s'explique par la création récente de ce dispositif fin 2009 et par le développement à la fois des déclinaisons numériques des titres papiers, et des sites « pure player ».
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Presse Programme n° 180 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 L'augmentation du nombre de titres d'IPG et du nombre de quotidiens d'IPG prévu en 2012 et 2013 tient compte du fait que les titres gratuits pourraient bénéficier des aides à la presse à compter de l'année prochaine et donc être homologués par la CPPAP, ce qui n'est pas le cas aujourd'hui.
 
@@ -757,7 +730,6 @@ On constate ainsi qu’en 2010, un euro d’argent public a permis de financer d
 S’agissant plus particulièrement de l’aide à la modernisation des diffuseurs, la réforme de ce dispositif intervenue en 2009 permet d’anticiper une stabilisation de cet indicateur à partir de 2011. Le second indicateur mesure la part des aides attribuées chaque année aux titres d’information politique et générale sur l’ensemble des aides. Faisant l’objet d’une adaptation constante afin de donner une vue plus complète de la politique de soutien à la presse, l’indicateur distingue aujourd’hui les aides directes et les aides indirectes. S’agissant des aides directes, 96 % des aides sont attribuées en 2010 aux quotidiens d’information politique et générale. Ce taux est en augmentation par rapport à l’an passé du fait du resserrement progressif des dispositifs d’aide sur cette catégorie de titres. Cette évolution s'explique également par l'intégration dans l'indicateur des services de presse en ligne d'information politique et générale, reconnus par la commission paritaire, et qui sont assimilés aux quotidiens d'information politique et générale.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 180 Presse 35 -->
 
 En 2012 et 2013, la part des aides directes attribuées aux quotidiens d'IPG devrait augmenter du fait de la création du fonds stratégique. En effet, seulement 20 % des crédits de la deuxième section du fonds stratégique seront attribués à des titres de presse spécialisée (contre 33 % aujourd'hui). Avec un taux de 38 %, le bénéfice des aides indirectes demeure en revanche moins concentré sur la presse quotidienne d’information politique et générale, même si depuis 2010 une légère augmentation est à constater.
 
@@ -793,7 +765,6 @@ Précisions méthodologiques
 L’indicateur relatif aux aides indirectes retrace les données concernant le taux « super-réduit » de TVA. L’indicateur est mesuré par le rapport entre le montant des aides accordées à la presse quotidienne d’information politique et générale et le montant total des aides. A partir de 2010, sont assimilés aux quotidiens d'information politique et générale les services de presse en ligne d'information politique et générale homologués par la Commission Paritaire des Publications et Agences de Presse (CPPAP). Sources des données : DGMIC
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -808,7 +779,6 @@ L’indicateur relatif aux aides indirectes retrace les données concernant le t
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 37 -->
 
 <!-- tableau id=p037-t173 pages=37 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -852,7 +822,6 @@ L’indicateur relatif aux aides indirectes retrace les données concernant le t
 - des engagements non consommés au titre de l'aide exceptionnelle aux diffuseurs de presse pour 1,5 M€.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 S’agissant des aides à la presse, l’écart entre la consommation d’AE et celle de CP est principalement lié à la gestion du fonds d’aide à la modernisation de la presse (FDM) et du fonds d'aide au développement des services de presse en ligne (SPEL). En effet, les subventions accordées et engagées au titre de cette aide ne sont effectivement payées, par tranches, qu’à réception des factures correspondantes. Les opérations de paiement s’étendent donc sur plusieurs mois, voire sur plusieurs années, en fonction du rythme d’investissement des entreprises. Le montant de 30,9 M€ de CP demandés sur AE antérieures à 2012 (case (5) de l’échéancier) correspond aux crédits nécessaires pour couvrir des engagements antérieurs relatifs :
 
@@ -879,7 +848,6 @@ Les échéanciers de paiement du FDM, du SPEL et du fonds stratégique pour le d
 - certains projets sont abandonnés et ne donneront lieu à aucun paiement. Ces AE devront faire l’objet d’un retrait d’engagement une fois que le montant définitif des CP consommés sera connu.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 39 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -943,7 +911,6 @@ Le contrat d’objectif et de moyens (COM) qui lie l’État et l’Agence Franc
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ### SOUS-ACTION 01 : AIDES À LA DIFFUSION
 
@@ -958,7 +925,6 @@ Par ailleurs, en raison du changement radical du contexte économique depuis la 
 En application de l’article 41 du cahier des charges de la SNCF, approuvé par le décret n° 83-817 du 13 septembre 1983, l’État peut demander à la SNCF la fourniture de prestations de transport spécifiques, prévues par des conventions. Une convention déterminant les conditions de prise en charge par l’État d’une partie du coût du transport de la presse par la SNCF lie, chaque année, l’État à la SNCF. Le soutien de l’État est, depuis 2005, concentré sur l’acheminement des quotidiens d’information politique et générale dans le cadre d’un plan de transport annuel. Le système de tarification est construit sur les espaces mis à disposition pour le transport de la presse et réservés sur une base annuelle. Le coût annuel du transport des quotidiens pour 2012 est calculé avec l’hypothèse d’une reconduction du nombre d’espaces dédiés au transport de presse mis à disposition par la SNCF et du nombre de bénéficiaires entre 2010 et 2011. Plus d’une trentaine de quotidiens bénéficient des remises tarifaires accordées par la SNCF.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 41 -->
 
 En 2012, la participation de l’État au financement du plan de transport des quotidiens d’information politique et générale s’élèvera à 5,5 M€ (TTC).
 
@@ -986,7 +952,6 @@ La formule de calcul de l’aide pour l’année 2012 (N) prend en compte le nom
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p042-t139 pages=42 -->
 - **Titre** : La prévision de répartition des crédits par famille de presse pour l'année 2012 se décompose comme suit :
@@ -1023,7 +988,6 @@ Les règles régissant le fonds d’aide aux quotidiens nationaux d’informatio
 L’aide attribuée au titre de la 1ère section du fonds bénéficie aux quotidiens répondant à certaines conditions relatives au prix de vente, à la diffusion et au tirage moyens et au pourcentage de recettes de publicité dans leurs recettes totales. L’aide accordée dans le cadre de cette section ne peut, depuis 2008, dépasser 25 % des recettes totales du titre, hors subventions publiques. Les crédits de la 1ère section de l’aide ont bénéficié en 2010 à cinq publications et ont représenté la quasi-totalité de la dotation globale.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 43 -->
 
 L’aide attribuée au titre de la 2nde section bénéficie à des quotidiens qui ne sont pas éligibles à la 1ère section et qui répondent tout de même à un certain nombre de conditions relatives au prix de vente, à la diffusion et au tirage moyens et au pourcentage de recettes de publicité dans leurs recettes totales. En 2010, l’aide allouée au titre de la 2nde section a bénéficié à trois publications. En 2012, trois publications devraient également bénéficier de l’aide octroyée au titre de cette section. Une 3ème section de l'aide devrait être créée en 2012. L’aide attribuée au titre de cette section bénéficierait à des quotidiens qui étaient éligibles à la 1ère section lors des trois années précédant l'année d'attribution de l'aide, mais dont les recettes publicitaires dépassent 25 % de leurs recettes totales en cours d'année d'attribution.
 
@@ -1057,7 +1021,6 @@ L’aide attribuée au titre de la 2nde section bénéficie à des quotidiens lo
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ### Sous-action n° 2-3 : Aide à la presse hebdomadaire régionale
 
@@ -1082,7 +1045,6 @@ L’aide à la modernisation sociale de la presse quotidienne d’information po
 S’agissant de la presse quotidienne en régions, le décret n° 2006-657 du 2 juin 2006 a déterminé les caractéristiques du dispositif spécifique de cessation d’activité mis en place pour les salariés de la presse quotidienne régionale et départementale. Les conventions cadre précisant les conditions d’âge des personnels éligibles, formalisant l’engagement de non-embauche des entreprises et déterminant la clé de répartition du dispositif entre l’État et les branches ont été signées le 1er août 2006. Les crédits ouverts en 2012 au titre de la participation de l’État au coût des départs anticipés pour la presse quotidienne nationale et la presse quotidienne en régions ont été évalués à 24,5 M€ et se répartissent entre la PQN à hauteur de 7,9 M€ et la PQR/PQD pour 16,6 M€.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 45 -->
 
 Depuis 2006, 434 salariés de la presse quotidienne nationale (PQN) ont adhéré au dispositif et 1 334 salariés pour la presse quotidienne en régions (PQR) et en départements (PQD). A la fin de l'année 2011, dernière année d'adhésion au plan de modernisation sociale, le nombre d’allocataires s’élèvera à 419 pour la PQN et 914 pour la PQR et la PQD. Compte tenu des départs à la retraite, le nombre de bénéficiaires devrait décroître massivement à partir de l'année 2017 même si les conditions d'âge ont été modifiées en application de la loi n°2010-1330 du 9 novembre 2010 portant réforme des retraites. Le nombre d'allocataires prévus en 2012 s'élève à 294 pour la presse quotidienne nationale et à 1050 pour la presse quotidienne en régions.
 
@@ -1099,7 +1061,6 @@ Une 2nde section de l'aide à la modernisation de la distribution de la presse e
 Au total, les crédits de la 1ère section du fonds couvrent une partie des surcoûts supportés par Presstalis dans son activité de distribution de la presse quotidienne nationale sur le territoire national, tandis que les crédits de la 2nde section nouvellement créée contribuent à la réduction du coût du transport de la presse d'information politique et générale à l'étranger par Presstalis.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 - Sous-action n° 3-3 : Aide à la modernisation des diffuseurs de presse
 
@@ -1132,7 +1093,6 @@ Il est prévu que le fonds stratégique soit constitué de trois sections distin
 - la 3ème section permettrait le soutien aux projets de conquête de nouveaux lectorats (jeunes) et à une meilleure prise en compte des publics « empêchés » (en particulier dans les prisons, les hôpitaux, etc.) pour les différentes familles de presse éligibles au fonds. Ce troisième compartiment intègrerait également un volet au titre de l’aide à l’exportation. En 2012, le fonds stratégique est doté de 33,8 M€ en AE et 38,3 M€ en CP. La dotation budgétaire du fonds stratégique pour le développement de la presse proviendra, pour la 1ère section, des crédits précédemment alloués au fonds de modernisation de la presse quotidienne et assimilée d’information politique et générale, et pour la 2nde section des crédits précédemment alloués au fonds d’aide au développement des services de presse en ligne. Enfin, la dotation budgétaire de la 3ème section proviendra pour partie des crédits de l'aide à la distribution et à la promotion de la presse française à l'étranger.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 47 -->
 
 A titre indicatif, les crédits annuels entre les trois sections du fonds pourraient être répartis à hauteur de 40 % pour la 1ère section, de 45 % pour la 2nde et de 15% pour la 3ème. Cette répartition pourra évoluer en cours d'année, en fonction des besoins.
 
@@ -1171,7 +1131,6 @@ De même, le tableau ci-après correspond à la dernière estimation réalisée 
 Le montant prévisionnel des besoins en CP sur des engagements réalisés avant 2012 s’appuie sur l’hypothèse d’un taux de couverture des AE par des CP de 76 %.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 Enfin, le tableau ci-après correspond aux estimations de décaissements de CP sur les engagements qui seront pris en 2012 au titre du nouveau fonds stratégique pour le développement de la presse :
 
@@ -1192,7 +1151,6 @@ CP sur engagements 2012 –Fonds stratégique pour le développement de la
 Il est anticipé une couverture intégrale dès la première année des engagements passés au titre de la 3ème section. En revanche, pour 2012, il est retenu l’hypothèse d’une faible couverture (environ 10 %) par des CP des AE engagées au titre des deux premières sections compte tenu du temps qui sera nécessaire pour mettre en place le nouveau dispositif.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2012 ANALYSE DES COÛTS Programme n° 180 Presse 49 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1265,7 +1223,6 @@ TRANSMISSION DES SAVOIRS ET DÉMOCRATISATION DE LA CULTURE
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Presse Programme n° 180 ANALYSE DES COÛTS PLF 2012 -->
 
 ### OBSERVATIONS
 
@@ -1300,7 +1257,6 @@ Le ministère de la culture a déterminé  trois clés de répartition principal
 Les rémunérations des agents comptabilisés en crédits directs sur l’action « Fonctions de soutien du ministère » sont reventilées au prorata des effectifs totaux et complets par action. Ces effectifs, prévisionnels de l’année 2011, sont utilisés en ETPT. Un travail de consolidation est accompli annuellement par le ministère de la culture et de la communication, afin de décompter les effectifs des DRAC pour chaque action. S'appuyant sur des données fiabilisées, les ventilations a posteriori prennent en compte, pour le programme 224 « Transmission des savoirs et démocratisation de la culture », à la fois les effectifs directs en ETPT par action, mais aussi les effectifs déconcentrés. La base de calcul ainsi constituée prend en compte l'effectif total et complet du ministère, ventilé par action de chaque programme.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2012 ANALYSE DES COÛTS Programme n° 180 Presse 51 -->
 
 ### Crédits de fonctionnement
 
@@ -1341,7 +1297,6 @@ Les proportions entres les actions en coûts directs et en coûts complets sont 
 # PROGRAMME 334
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2012 Livre et industries culturelles Programme n° 334 53 -->
 
 ### PROGRAMME 334
 
@@ -1360,7 +1315,6 @@ Les proportions entres les actions en coûts directs et en coûts complets sont 
 <!-- /sommaire -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Livre et industries culturelles Programme n° 334 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1373,7 +1327,6 @@ Les proportions entres les actions en coûts directs et en coûts complets sont 
 Créé en loi de finances initiale pour 2011, le programme 334 « Livre et industries culturelles » regroupe désormais, au sein de la mission « Médias, livre et industries culturelles », les crédits spécifiquement alloués par l’État à sa politique en faveur du livre et des industries culturelles, qui étaient précédemment dispersés sur plusieurs programmes de la mission « Culture ». S'agissant du livre et de la lecture, la politique de l'État consiste à favoriser le développement et la diffusion de la création littéraire à travers l'action des différents acteurs de la chaîne du livre (auteurs, éditeurs, libraires, bibliothèques). Cette politique passe notamment par la conservation et la valorisation les plus adaptées des collections dont l’État est propriétaire, qu'elles soient conservées au sein de la Bibliothèque nationale de France ou dans des bibliothèques relevant de collectivités territoriales. Cette politique passe ensuite par le développement de la lecture à travers un soutien aux acteurs associatifs, qui multiplient les actions en direction de tous les publics, quels que soient leur âge ou leur situation sociale. De la même manière, l’État participe à l'aménagement et au maillage du territoire par les bibliothèques municipales et départementales de prêt, en soutenant les collectivités territoriales dans leur mission de développement de la lecture publique. Il veille aussi à la diversité des offres de services et de collections de ces établissements, en particulier en matière de lutte contre l'illettrisme et l'illectronisme. L’État joue également un rôle moteur en matière d'expérimentation et d'innovation dans le secteur de la lecture. Si la lecture publique est une compétence décentralisée, le rôle de l’État reste capital dans l'impulsion de politiques nationales destinées à favoriser le développement de la lecture sur l'ensemble du territoire. C'est précisément l'objet des 14 propositions pour le développement de la lecture annoncées par le ministre de la culture et de la communication en mars 2010, dont l'objectif est notamment de promouvoir le rôle des bibliothèques en tant que médiateurs culturels, dans l'univers digital aussi bien que matériel. Parmi ces 14 propositions figurent notamment le programme national d'extension des horaires d'ouverture des bibliothèques ou l'opération « Premières pages », conduite en collaboration avec la Caisse nationale des allocations familiales. S'agissant des pratiques de lecture, le relais principal de l'action publique est la Bibliothèque publique d'information, établissement public de référence pour l'ensemble des bibliothèques territoriales, dont le nouveau projet d'établissement permettra de lui rendre son rôle de laboratoire au service de toutes les bibliothèques, d'une part au niveau local en élargissant considérablement les publics qui la fréquentent, d'autre part en refondant la politique de coopération de l'établissement en région. La politique publique en direction de l'économie du livre a pour finalité la promotion et le maintien de la diversité éditoriale. Elle s'appuie sur une approche dynamique de la propriété littéraire et artistique, sur une régulation économique spécifique au secteur et sur un ensemble d'interventions ciblées visant à encourager la diversité des acteurs de la « chaîne du livre », notamment la librairie indépendante qui demeure le principal lieu de diffusion des titres publiés dans le secteur de la littérature et des sciences humaines (vente lente). En matière de livre et, plus largement, d'industries culturelles (cet ensemble, outre le livre et la presse, englobant notamment les secteurs de la musique, du cinéma, de l'audiovisuel, du jeu vidéo, etc.), l’intervention publique vise à assurer la diversité et le renouvellement de la création, ainsi que sa diffusion auprès des publics les plus larges. Il s’agit là d’un enjeu de démocratie, car la richesse de la création et la capacité du public à y participer et à y accéder constituent l’une des clés de la cohésion de la société et, en son sein, de l’épanouissement de chacun.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2012 PROJET ANNUEL DE PERFORMANCES Programme n° 334 Livre et industries culturelles 55 -->
 
 Dans le secteur des industries culturelles, l’intervention publique n'a pas pour objectif de se substituer aux acteurs privés, vecteurs naturels de la création et garants de son originalité, mais d'assurer certains équilibres, notamment en termes de diversité et d’accès à l’offre, que les règles économiques du marché n’assurent pas à elles seules. La loi du 10 août 1981 sur le prix du livre - dont les principes ont été étendus à l'univers numérique par la loi n° 2011-590 du 26 mai 2011 relative au prix du livre numérique - est en ce sens emblématique de la politique du ministère de la culture et de la communication en faveur de la diversité de la création. Enfin, le nouveau contexte numérique conduit à la fois à repenser fondamentalement les modalités de l'intervention publique, que cela soit en matière normative ou en termes de maintien d'un équilibre économique propice à la diversité de la création. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1394,7 +1347,6 @@ Dans le secteur des industries culturelles, l’intervention publique n'a pas po
 ### INDICATEUR 3.1 Evolution du nombre de nouvelles productions soutenues par rapport au nombre global de nouvelles productions commercialisées
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Livre et industries culturelles Programme n° 334 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1421,7 +1373,6 @@ Dans le secteur des industries culturelles, l’intervention publique n'a pas po
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 334 Livre et industries culturelles 57 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1446,7 +1397,6 @@ Dans le secteur des industries culturelles, l’intervention publique n'a pas po
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Livre et industries culturelles Programme n° 334 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 <!-- tableau id=p058-t237 pages=58 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1468,7 +1418,6 @@ Dans le secteur des industries culturelles, l’intervention publique n'a pas po
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 334 Livre et industries culturelles 59 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -1489,7 +1438,6 @@ Action n° 01 (95,50 %)
 Action n° 02 (4,50 %)
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Livre et industries culturelles Programme n° 334 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1510,7 +1458,6 @@ Dans le domaine des industries culturelles, l'action de l’État consiste à pr
 Ces secteurs sont tous confrontés à la nécessité d'adapter leurs modèles économiques notamment en raison du développement des technologies numériques et des nouveaux usages. Dans ce contexte, en complément de l'action menée en matière de lutte contre le piratage avec la mise en place de la Haute autorité pour la diffusion des œuvres et la protection des droits sur Internet (HADOPI), et suite à la mission « Création et Internet » confiée par le Ministre de la culture et de la communication, MM. Patrick ZELNIK, Guillaume CERUTTI et Jacques TOUBON ont formulé en 2010 plusieurs propositions de pistes de développement de l’offre légale de contenus culturels sur Internet et d’amélioration de la rémunération des créateurs et du financement des industries culturelles. Plusieurs de ces propositions ont été suivies d'effet depuis lors, notamment la mise en œuvre de la « Carte musique » (correspondant à la prise en charge par le ministère de 50 % de son coût dans la limite de 25 euros par bénéficiaire) en faveur des jeunes âgés de 12 à 25 ans, ou encore, à l'issue d'une médiation sur la gestion des droits musicaux, la signature par les acteurs de la filière musicale d'une charte intitulée « 13 engagements pour la musique en ligne » ayant vocation à encourager et faciliter le développement de l'offre légale en ligne de musique avec un partage de la valeur équilibré entre les différents acteurs. En 2012, il s'agira notamment de poursuivre la mise en œuvre et le développement de l'opération « Carte musique ». En parallèle, de nouvelles modalités de soutien à la structuration économique des entreprises des industries culturelles (avances remboursables, aides automatiques, …) seront expertisées et mises en œuvre au travers notamment de l'Institut pour le financement du cinéma et des industries culturelles (IFCIC).
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 334 Livre et industries culturelles 61 -->
 
 En 2012, le financement de la Cinémathèque française, des cinémathèques en région et des soutiens aux manifestations (rencontres et festivals) contribuant, en régions, à la découverte de nouveaux talents ou d’œuvres cinématographiques peu diffusées, est assuré par le Centre national du cinéma et de l’image animée (CNC). RÉCAPITULATION DES ACTIONS
 
@@ -1519,7 +1466,6 @@ ACTION n° 01 : Livre et lecture
 ACTION n° 02 : Industries culturelles
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Livre et industries culturelles Programme n° 334 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -1540,7 +1486,6 @@ La politique de l'État en matière de livre et de lecture vise à soutenir l'en
 reproduction, accueil, catalogage des ouvrages étrangers. Le contrat de performance 2009-2011 de la BnF traduit et précise ces différentes priorités. Il s’appuie sur les recommandations de l’Inspection générale des Finances. Un avenant portant en particulier sur une extension du contrat à la période 2011-2013 a été approuvé par le conseil d’administration de l'établissement en juin 2011. Par ailleurs, la BnF a proposé, dès juillet 2011, à des entreprises privées, des projets de partenariats de numérisation susceptibles de bénéficier de financements dans le cadre des investissements d'avenir. En ce qui concerne les collections d'État conservées dans les bibliothèques territoriales (plus de 30 millions de documents), l’action du ministère de la culture et de la communication est conçue depuis 2004 autour du plan d’action pour le patrimoine écrit, qui propose un cadre stratégique et opérationnel aux collectivités et mobilise environ 5 M€ par an (crédits de coopération BnF compris), ainsi que le réseau des conservateurs d'État mis à disposition des collectivités. En matière de lecture publique, le ministère soutient également l’action des collectivités territoriales à travers les bibliothèques municipales (environ 4 000 établissements) et les bibliothèques départementales de prêt (97 établissements), mais aussi l'action d'organismes associatifs œuvrant dans le domaine de la lecture, en intervenant de façon directe ou bien à travers ses établissements publics, comme la Bibliothèque publique d’information (Bpi).
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 334 Livre et industries culturelles 63 -->
 
 La Bpi est une bibliothèque de référence insérée au sein du Centre national d'art et de culture Georges Pompidou ; ses missions statutaires sont :
 
@@ -1551,7 +1496,6 @@ La Bpi est une bibliothèque de référence insérée au sein du Centre national
 A cela s'ajoute un volet plus opérationnel, qui concerne toutes les initiatives en direction des publics particuliers : jeunes et très âgés ; en situation d'exclusion ; publics hospitalisés ; handicapés ; placés sous main de justice. Dans ces secteurs, l'action des associations œuvrant dans le domaine de la lecture est principalement soutenue par des subventions d’intervention, déconcentrées ou sur crédits centraux. L’action spécifique en faveur de l'économie du livre vise, quant à elle, à promouvoir et à préserver la diversité de la création éditoriale. Elle s'attache, pour cela, à la défense des grands équilibres économiques du secteur et à l'amélioration de la situation de l'édition et de la distribution indépendantes. L’État intervient avant tout par l’adaptation du cadre normatif national, lui-même inscrit dans une hiérarchie de normes internationales (réglementation communautaire, organisation mondiale de la propriété intellectuelle, etc.) : loi sur le prix du livre, règles de la propriété littéraire et artistique (droit de reprographie, droit de prêt en bibliothèque), transposition de la directive européenne sur le droit de suite, de celle sur l’harmonisation de certains aspects du droit d’auteur et des droits voisins dans la société de l’information (exceptions en faveur des personnes atteintes d’un handicap, au profit de l’enseignement et de la recherche et au bénéfice des bibliothèques et des services d’archives), ordonnance de 1945 modifiée sur le spectacle, etc. Le nouveau contexte numérique occasionne un besoin renouvelé de production normative, que ce soit pour étendre les principes vertueux de la régulation du secteur (loi sur le prix du livre numérique) ou pour éventuellement actualiser des cadres plus anciens (propriété littéraire et artistique). L’État intervient également par des actions de financement direct. Lorsqu'elles sont portées par l'administration centrale, ces interventions sont étroitement liées aux missions stratégiques et normatives de l’État (compensation des coûts du transport vers les DOM en articulation avec les dispositions de la loi du 10 août 1981, versement aux sociétés d'auteurs de la rémunération au titre du prêt en bibliothèques). L'administration centrale étaie par ailleurs son action stratégique et prospective par la prise en charge d'études qui servent également à l'évaluation des politiques publiques menées dans le secteur. Les interventions des échelons déconcentrés visent, quant à elles, les acteurs économiques locaux dans une optique d'aménagement culturel du territoire. L'essentiel des interventions économiques en direction du secteur du livre sont cependant portées par le Centre national du livre, qui, à partir de ses ressources assises sur deux taxes affectées, redistribue chaque année aux acteurs près de 30 M€ sous forme de prêts ou de subventions dans le cadre de ses missions statutaires (encourager la création et la diffusion dans une perspective de diversité et de qualité).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Livre et industries culturelles Programme n° 334 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ### ACTION n° 02 Industries culturelles
 
@@ -1566,7 +1510,6 @@ La Haute autorité, dont les crédits sont inscrits au titre de la présente act
 La lutte contre le piratage des œuvres sur Internet constitue une condition nécessaire mais non suffisante pour permettre aux industries culturelles de trouver de nouveaux équilibres économiques dans l'environnement numérique. A cette fin, un ensemble de pistes de développement de l'offre légale culturelle en ligne et d'amélioration de la rémunération des créateurs et du financement des industries culturelles ont été formulées par la mission « Création et Internet », conduite par MM. Patrick ZELNIK, Jacques TOUBON et Guillaume CERUTTI puis approfondies, pour ce qui concerne la musique, dans le cadre de la mission menée par MM. SELLES, RIESTER, THONON, COLLING et CHAMFORT. Au-delà, des mesures de soutien spécifiques et ciblées sur certains secteurs demeurent nécessaires. En complément notamment des mesures en faveur du livre, retracées dans l'action 1 du présent programme, cette action retrace les crédits de telles mesures intéressant le secteur de la musique. S'agissant des industries musicales, il s'agit en particulier du Fonds pour la création musicale, qui favorise la création, la diffusion et la formation des artistes dans les répertoires variés des musiques actuelles et classiques. Des soutiens sont également apportés à des événements ou prix favorisant l'émergence de jeunes talents dans différents genres (jazz, classique, variétés).
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 334 Livre et industries culturelles 65 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1601,7 +1544,6 @@ Le sous-indicateur relatif à la BnF comptabilise le nombre total de lecteurs su
 1ère ligne : système d'information de la BnF. 2ème ligne : compteur d'entrées et de sorties du Centre national d'art et de culture Georges Pompidou. 3ème ligne : Rapports annuels des bibliothèques municipales traités dans la base de données du Service du livre et de la lecture.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Livre et industries culturelles Programme n° 334 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 ### INDICATEUR 1.2 : Amélioration de l’accès au document écrit
 
@@ -1628,7 +1570,6 @@ La diversité, la vitalité, l'exigence et la plus large diffusion possible de l
 - d'autre part, compte tenu du rôle largement reconnu de la librairie indépendante dans la viabilité économique des projets éditoriaux les plus novateurs, une surveillance étroite de sa part de marché est nécessaire au pilotage des politiques publiques du secteur, même si un effritement de cette part de marché est inéluctable, compte tenu à la fois des pratiques d'achat des Français et du développement du numérique.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 334 Livre et industries culturelles 67 -->
 
 ### INDICATEUR 2.1 : Renouvellement de la création éditoriale
 
@@ -1670,7 +1611,6 @@ Ainsi, il est essentiel de maintenir les mécanismes de soutien à la création,
 On remarque que l'effet crise s'est nettement accéléré en 2010 puisque le nombre de nouvelles productions commercialisées a chuté, tandis que le nombre de productions soutenues a nettement augmenté.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Livre et industries culturelles Programme n° 334 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 L'indicateur retenu en matière de soutien à la création est l'évolution du rapport entre le nombre de productions aidées et le nombre total de productions nouvelles commercialisées. La valeur cible pour 2013 maintenue à un taux constant par rapport à 2010 témoigne à la fois de l'augmentation du nombre de productions aidées, en réponse au besoin d'un soutien au renouvellement des talents, mais aussi de la hausse du nombre total de productions nouvelles grâce à l'efficacité des mesures.
 
@@ -1691,7 +1631,6 @@ Mode de calcul de l'indicateur : N1 / N2 avec : N1 = Nombre de nouvelles product
 FCM et Syndicat National de l’Edition Phonographique (SNEP)
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 334 Livre et industries culturelles 69 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1706,7 +1645,6 @@ FCM et Syndicat National de l’Edition Phonographique (SNEP)
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p070-t173 pages=70 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1748,7 +1686,6 @@ FCM et Syndicat National de l’Edition Phonographique (SNEP)
 2010.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 334 Livre et industries culturelles 71 -->
 
 Par ailleurs, le montant de 15,6 M€ de CP demandés sur AE antérieures à 2012 (case (5) de l’échéancier) correspond aux crédits nécessaires en 2012 pour couvrir les engagements antérieurs relatifs aux travaux de réaménagement du quadrilatère Richelieu. Les estimations de CP pour 2013, 2014 et après 2014 sur les engagements non couverts au 31 décembre 2012 s’expliquent comme suit :
 
@@ -1764,7 +1701,6 @@ Par ailleurs, le montant de 15,6 M€ de CP demandés sur AE antérieures à 201
 L’estimation du montant maximal des CP nécessaires après 2014 pour couvrir des engagements non couverts au 31/12/2012, soit 12 M€, est conventionnelle. En effet, ces AE seront intégralement couverts fin 2012 par les CP apportés dans le cadre du fonds de concours ouvert en 2011 pour recevoir la contribution de 12 M€ de la BnF au financement des travaux de réaménagements du quadrilatère Richelieu, soit 2 M€ en 2011 et 10 M€ en 2012.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1815,7 +1751,6 @@ L’estimation du montant maximal des CP nécessaires après 2014 pour couvrir d
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 334 Livre et industries culturelles 73 -->
 
 ### Les dépenses de fonctionnement courant (crédits centraux) s’élèvent en 2012 à 245 100 € (AE = CP)
 
@@ -1857,7 +1792,6 @@ Ces crédits sont intégrés au sein de la sous-action 2 « Quadrilatère Richel
 La rénovation du site historique du quadrilatère Richelieu, dont les espaces seront partagés entre la Bibliothèque nationale de France (BnF), l’Institut national d’histoire de l’art (INHA) et l’École des Chartes (ENC), permettra de renforcer le rayonnement de ce pôle scientifique et culturel en matière d’histoire de l’art.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 Le quadrilatère nécessite une rénovation totale, son état actuel ne garantissant plus de façon satisfaisante la sécurité des personnes et des collections patrimoniales qui y sont conservées. Le programme des travaux, dont la maîtrise d’ouvrage a été confiée à l’opérateur du patrimoine et des projets immobiliers de la culture (OPPIC), permettra le renforcement de la sécurité ainsi que la restructuration interne du bâtiment. Le projet de rénovation, dont le coût total est estimé à 211 M€ en euros courants (hors coût des travaux supplémentaires demandés par la commission nationale des monuments historiques sur certaines parties classées du site), fait l’objet d’un financement interministériel. La participation totale du ministère de la culture et de la communication (MCC) s’élève à 171 M€, dont 33,4 M€ financés sur le programme175 « Patrimoines » pour la partie monuments historiques et 137,5 M€ sur le programme 334 « Livre et industries culturelles ». La participation du ministère de l'enseignement supérieur et de la recherche s’élève quant à elle à 40,16 M€, au titre de la tutelle qu'il exerce sur l'ENC et de celle qu'il partage avec le MCC sur l'INHA. Le tableau ci-dessous retrace l’échéancier de paiements pour les crédits financés par le MCC depuis le programme 334 « Livre et industries culturelles » :
 
@@ -1894,7 +1828,6 @@ Les crédits d’intervention, prévus à hauteur de 31,8 M€ en AE = CP en 201
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 334 Livre et industries culturelles 75 -->
 
 ### SOUS-ACTION 03 : DÉVELOPPEMENT DE LA LECTURE ET DES COLLECTIONS
 
@@ -1939,7 +1872,6 @@ Jeunesse ;
 - aides à l’École nationale supérieure des sciences de l’information et des bibliothèques (ENSSIB), sous tutelle du ministère de l’enseignement supérieur et de la recherche.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p076-t163 pages=76 -->
 - **Titre** : Crédits déconcentrés – intervention : 10,23 M€ - Conservation et mise en valeur du patrimoine écrit : 2 309 924 M€ (AE = CP)
@@ -1986,7 +1918,6 @@ L'évolution accélérée du monde du livre et l'apparition de la « génératio
 Le Centre national du livre soutient des manifestations littéraires de qualité à rayonnement national. Les DRAC ont, quant à elles, pour mission d'aider des rencontres ou manifestations littéraires de qualité dont le rayonnement territorial régional, voire local, est avéré et qui, de préférence, sont organisées en synergie avec d’autres disciplines. Parmi ces manifestations très diverses, on citera par exemple les salons littéraires d'envergure régionale ou l'accueil d'écrivains en résidence dès lors que ce séjour s'accompagne d'actions de rencontres avec la population du bassin d'accueil (lecture, atelier d'écriture, interventions dans les établissements scolaires, etc.).
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 334 Livre et industries culturelles 77 -->
 
 ### Centres et agences régionales pour le livre
 
@@ -2017,7 +1948,6 @@ Ces crédits comprennent le soutien à divers organismes, dont principalement :
 - le Syndicat de la librairie française : il regroupe aujourd'hui près de 600 librairies de toutes tailles, généralistes ou spécialisées, dont la vente de livres au détail constitue l'activité principale. Au cœur de ses missions figure la défense de la loi du 10 août 1981 relative au prix du livre qui a permis au marché du livre de se développer grâce à des réseaux de diffusion à la fois denses et variés. La multiplicité des canaux de diffusion permet de garantir la diversité de la création éditoriale en favorisant son accès auprès d'un large public sur l'ensemble du territoire.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p078-t137 pages=78 -->
 - **Titre** : Crédits déconcentrés : 3 M€ (AE = CP)
@@ -2062,7 +1992,6 @@ Ces crédits correspondent au soutien apporté aux Allumés du jazz, aux Victoir
 Après sa mise en place effective en 2010, la Haute autorité pour la diffusion des œuvres et la protection des droits sur Internet (HADOPI) doit bénéficier en 2011 d'une subvention de 11,4 M€ en AE=CP et, en 2012, d'une subvention de 11 M€ en AE=CP. Celle-ci constitue la totalité du budget de la HADOPI. Elle permet de financer les missions d'appui au développement de l'offre légale et de protection des œuvres contre le téléchargement illégal confiées par le législateur à la Haute Autorité : dispositif de réponse graduée par l'envoi de messages progressifs d'avertissement aux internautes, mise en place de procédures de labellisation des offres légales et des moyens de sécurisation, observation des usages licites et illicites, ainsi que les frais de fonctionnement de l'autorité publique indépendante (masse salariale, dépenses courantes).
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2012 OPÉRATEURS Programme n° 334 Livre et industries culturelles 79 -->
 
 ## OPÉRATEURS
 
@@ -2109,7 +2038,6 @@ Outre les emplois rémunérés par les opérateurs, des emplois sont directement
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLF 2012 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -2140,7 +2068,6 @@ Ces différents objectifs ont également été repris dans la lettre de mission 
 Le budget 2011 de la BnF s’établit à 226 M€ dont 135 M€ pour l'enveloppe de personnel et environ 91 M€ pour celle de fonctionnement. Le budget est excédentaire de 4,26 M€, de manière à dégager une capacité d’autofinancement suffisante pour prendre en charge ses investissements, et notamment ses acquisitions. Les charges de personnel représentent 71 % des dépenses du compte de résultat, hors charges calculées. Les recettes de fonctionnement de l’établissement sont essentiellement composées de la subvention de l’État, qui représente 95 % des recettes, hors recettes calculées. Le reste du budget de fonctionnement est financé grâce à des ressources propres, essentiellement constituées de recettes de billetterie, de produits des activités commerciales, de mécénats reçus et de produits financiers. Le budget d’investissement de la BnF est de 39,2 M€ et est couvert à hauteur de 14,8 M€ par la subvention d’investissement de l’État. Les crédits en provenance du Centre national du livre financeront des opérations de numérisation et des investissements numériques à hauteur de 6 M€.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2012 OPÉRATEURS Programme n° 334 Livre et industries culturelles 81 -->
 
 <!-- tableau id=p081-t113 pages=81 -->
 |  | Indicateurs | BP 2011 |
@@ -2184,7 +2111,6 @@ Par ailleurs, la BnF mettra en œuvre le schéma pluriannuel de stratégie immob
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLF 2012 -->
 
 ### BUDGET PRÉVISIONNEL 2011 DE L’OPÉRATEUR
 
@@ -2236,7 +2162,6 @@ Par ailleurs, la BnF mettra en œuvre le schéma pluriannuel de stratégie immob
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2012 OPÉRATEURS Programme n° 334 Livre et industries culturelles 83 -->
 
 <!-- tableau id=p083-t137 pages=83 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2273,7 +2198,6 @@ Le nouveau projet d'établissement de la Bpi développe deux axes majeurs :
 - définir une stratégie cohérente de partenariats pour que la Bpi puisse aider les bibliothèques publiques françaises dans leur développement et leur coopération mutuelle. Cette stratégie, basée sur l’expérimentation conjointe de nouveaux services, la diffusion des bonnes pratiques ou la mise en place de réseaux thématiques, devra porter sur des enjeux aussi divers, par exemple, que l’accès le plus large possible aux ressources électroniques payantes, la mise en œuvre de nouveaux dispositifs de médiation autour du livre, le développement de la lecture chez les adolescents, la lutte contre les diverses fractures culturelles (socio-économiques, numériques, multiculturelles, liées au handicap, etc.) et la mobilisation concertée des savoir-faire bibliothécaires pour un usage maîtrisé du web.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLF 2012 -->
 
 ### Présentation du budget / justification au premier euro
 
@@ -2319,7 +2243,6 @@ L'année 2012 devrait voir la mise en œuvre concrète de la nouvelle politique 
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2012 OPÉRATEURS Programme n° 334 Livre et industries culturelles 85 -->
 
 ### BUDGET PRÉVISIONNEL 2011 DE L’OPÉRATEUR
 
@@ -2373,7 +2296,6 @@ L'année 2012 devrait voir la mise en œuvre concrète de la nouvelle politique 
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLF 2012 -->
 
 <!-- tableau id=p086-t137 pages=86 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2411,7 +2333,6 @@ Le schéma pluriannuel de stratégie immobilière de la Cinémathèque français
 Le budget de la Cinémathèque s'élève, pour 2011, à 24,1 M€ en augmentation de 1 M€, soit + 4,5% par rapport au BP de l'année précédente. Ce budget se répartit entre une enveloppe de personnel pour 14,3 M€, soit près de 59 % du budget total, et une enveloppe de fonctionnement pour 9,8 M€. L'augmentation du budget s'explique notamment par l'augmentation « mécanique » de la masse salariale, des travaux dans les espaces publics, des besoins en financement pour des projets culturels et des éditions. En 2011, le Centre national de l’image animée et de la cinématographie prend en charge le financement de la moitié de la subvention allouée à la Cinémathèque (cf. “autres subventions”). S'agissant des ressources propres, les recettes de billetteries, de mécénat de partenariat et/ou de co-production sont en légère croissance. Pour autant, leur part dans le budget diminue compte tenu de l'augmentation de ce dernier.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2012 OPÉRATEURS Programme n° 334 Livre et industries culturelles 87 -->
 
 <!-- tableau id=p087-t113 pages=87 -->
 |  | Indicateurs | BP 2011 |
@@ -2466,7 +2387,6 @@ A compter de 2012, le financement de la Cinémathèque est intégralement assur�
 (1) voté
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLF 2012 -->
 
 <!-- tableau id=p088-t131 pages=88 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -2511,7 +2431,6 @@ Un contrat de performance pour la période 2011-2013 a été signé le 19 mai 20
 - la modernisation de l'organisation et du fonctionnement interne de l'établissement ;
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2012 OPÉRATEURS Programme n° 334 Livre et industries culturelles 89 -->
 
 - la consolidation des ressources du CNL.
 
@@ -2563,7 +2482,6 @@ Le CNL entend poursuivre en 2012 les réformes engagées, autour de trois princi
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLF 2012 -->
 
 ### BUDGET PRÉVISIONNEL 2011 DE L’OPÉRATEUR
 
@@ -2624,7 +2542,6 @@ Le CNL entend poursuivre en 2012 les réformes engagées, autour de trois princi
 (1) La réalisation 2010 reprend la présentation du RAP 2010.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2012 ANALYSE DES COÛTS Programme n° 334 Livre et industries culturelles 91 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2697,7 +2614,6 @@ TRANSMISSION DES SAVOIRS ET DÉMOCRATISATION DE LA CULTURE
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Livre et industries culturelles Programme n° 334 ANALYSE DES COÛTS PLF 2012 -->
 
 ### OBSERVATIONS
 
@@ -2728,7 +2644,6 @@ Le ministère de la culture et de la communication a déterminé trois clés de 
 Les rémunérations des agents comptabilisés en crédits directs sur l’action 07 du programme 224 ont été reventilées sur l’ensemble des autres actions des programmes de la mission « Culture » au prorata des effectifs totaux et complets par action. Ces effectifs, prévisionnels de l’année 2011, sont dénombrés en ETPT. Un travail de consolidation est accompli annuellement par le ministère de la culture et de la communication, afin de répartir les effectifs centraux et déconcentrés sur chaque action des trois programmes de la mission « Culture ». La base de calcul ainsi constituée prend en compte l'effectif total et complet du ministère, ventilé par action de chaque programme.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2012 ANALYSE DES COÛTS Programme n° 334 Livre et industries culturelles 93 -->
 
 ### Crédits de fonctionnement
 
@@ -2770,7 +2685,6 @@ Après déversements en provenance de l’action 07 « Fonctions de soutien du m
 # PROGRAMME 313
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2012 Contribution à l’audiovisuel et à la diversité radiophonique Programme n° 313 95 -->
 
 ### PROGRAMME 313
 
@@ -2788,7 +2702,6 @@ Après déversements en provenance de l’action 07 « Fonctions de soutien du m
 <!-- /sommaire -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Contribution à l’audiovisuel et à la diversité radiophonique Programme n° 313 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2817,7 +2730,6 @@ même loi ;
 - le groupement d’intérêt public (GIP) « France Télé Numérique » : ce groupement réunissant l’État et les chaînes nationales diffusées par voie hertzienne terrestre en mode analogique (France Télévisions, ARTE France, TF1, Canal+ et M6) est chargé d'accompagner le passage à la télévision tout numérique. Les dépenses du GIP sont réparties entre ses membres de la façon suivante : État (50%), France Télévisions (15%), ARTE France (5%), TF1 (10%), Canal+ (10%) et M6 (10%) ;
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2012 Contribution à l’audiovisuel et à la diversité radiophonique PROJET ANNUEL DE PERFORMANCES Programme n° 313 97 -->
 
 - de soutenir l'action des radios associatives locales par le biais du fonds de soutien à l’expression radiophonique locale (FSER). Créé en 1982, comme un élément essentiel de la politique de libéralisation des ondes radiophoniques, ce fonds correspond à la gestion de l'aide publique aux radios locales associatives accomplissant une mission de communication sociale de proximité. Au regard des différentes subventions distribuées par le FSER, l’objectif poursuivi dans le cadre de l'action « Soutien à l’expression radiophonique locale » est de contribuer à la pérennité d’un secteur radiophonique de proximité non concurrentiel qui participe au pluralisme, à l’équilibre du paysage radiophonique français et au maintien du lien social. Les objectifs et indicateurs de performance relatifs à France Télévisions sont décrits au sein du programme 841 « France Télévisions » de la mission « Avances à l’audiovisuel public ». Les objectifs et indicateurs de performance relatifs au passage à la télévision tout numérique n’ont pas lieu d’être maintenus en 2012. En effet, cette action ne sera pas dotée et les aides demandées et versées en 2012 se feront, le cas échéant, par report de crédits. Les objectifs et indicateurs de performance qui suivent ne concernent donc que la troisième et dernière action « Soutien à l’expression radiophonique locale » du programme 313. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2830,7 +2742,6 @@ même loi ;
 ### INDICATEUR 2.1 Part moyenne des ressources propres des radios locales associatives au sein de leur chiffre d’affaires
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Contribution à l’audiovisuel et à la diversité radiophonique Programme n° 313 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2859,7 +2770,6 @@ même loi ;
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 313 Contribution à l’audiovisuel et à la diversité radiophonique 99 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2886,7 +2796,6 @@ même loi ;
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Contribution à l’audiovisuel et à la diversité radiophonique Programme n° 313 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 <!-- tableau id=p100-t237 pages=100 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2901,7 +2810,6 @@ même loi ;
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 313 Contribution à l’audiovisuel et à la diversité radiophonique 101 -->
 
 ### DÉPENSES FISCALES3
 
@@ -2930,7 +2838,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^3]: 3 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable. 4 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2011 ou 2010) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Contribution à l’audiovisuel et à la diversité radiophonique Programme n° 313 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -2954,7 +2861,6 @@ Action n° 02 (0,00 %)
 Action n° 03 (6,13 %)
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 313 Contribution à l’audiovisuel et à la diversité radiophonique 103 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -2967,7 +2873,6 @@ ACTION n° 02 : Passage à la télévision tout numérique
 ACTION n° 03 : Soutien à l’expression radiophonique locale
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Contribution à l’audiovisuel et à la diversité radiophonique Programme n° 313 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -2994,7 +2899,6 @@ L’action « Passage à la télévision tout numérique » couvre le financemen
 Il s’agit d’assurer l'information des téléspectateurs sur les conséquences de l'extinction de la diffusion analogique terrestre des services télévisés et de la modernisation de la diffusion audiovisuelle (article 39 de la loi n° 2007-309 du 5 mars 2007 relative à la modernisation audiovisuelle et à la télévision du futur). La première vague de cette campagne d’information a démarré en septembre 2009. D’autres vagues de cette campagne seront régulièrement diffusées à l’écran jusqu’au 30 novembre 2011, date de l’extinction définitive de la diffusion analogique. Elle est complétée par des campagnes locales plus détaillées visant à informer les téléspectateurs sur les conditions précises du passage au tout numérique pour ce qui les concerne (date, modalités, etc.).
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 313 Contribution à l’audiovisuel et à la diversité radiophonique 105 -->
 
 ### 2) Dispositifs d’aide aux foyers
 
@@ -3025,7 +2929,6 @@ Il revient également à « France Télé Numérique » de préparer et d’acco
 L’article 8 de la loi n° 2009-1572 du 17 décembre 2009 institue une compensation financière destinée aux collectivités territoriales et à leurs groupements qui mettent en œuvre toute solution permettant d’assurer la réception des services de télévision diffusés par voie hertzienne terrestre en mode numérique dans les zones dans lesquelles la continuité de la réception des services de télévision en clair ne peut être assurée par voie hertzienne terrestre en mode numérique après l’extinction de leur diffusion par voie hertzienne terrestre en mode analogique. L’action « Passage à la télévision tout numérique » couvrira le financement de cette compensation, dont le montant, déterminé par le décret n° 2010-706 du 29 juin 2010 relatif à la compensation financière versée par l'État aux collectivités territoriales et à leurs groupements ayant mis en œuvre toute solution permettant d’assurer la continuité de la réception des services de télévision en clair après l’extinction de leur diffusion par voie hertzienne terrestre en mode analogique, a été calculé afin de reverser globalement aux collectivités locales concernées l'économie attendue sur le dispositif d'aide aux foyers résultant des solutions mises en œuvre par ces collectivités.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Contribution à l’audiovisuel et à la diversité radiophonique Programme n° 313 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 Pour les régions de métropole passées à la télévision tout numérique au deuxième semestre 2011 ainsi que pour tous les départements et collectivités d'outre-mer, une partie des aides devrait être demandée et versée en 2012. Le report des versements effectués en 2011 permettra au GIP de continuer à assurer en 2012 son fonctionnement et les missions qui lui ont été confiées.
 
@@ -3036,7 +2939,6 @@ Pour les régions de métropole passées à la télévision tout numérique au d
 L'action « Soutien à l'expression radiophonique locale » couvre le financement de l’aide aux radios associatives, prévue à l’article 80 de la loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication. Cette aide publique est attribuée aux radios locales associatives accomplissant une mission de communication sociale de proximité, lorsque leurs ressources publicitaires sont inférieures à 20 % de leur chiffre d'affaires total. Chaque année, plus de 600 radios associatives (631 en 2010) bénéficient de l’aide du FSER qui représente en moyenne 40 % de leurs ressources. Ces radios ont une place particulière dans le paysage médiatique français : présentes sur tout le territoire national, métropolitain et ultramarin, elles s’adressent en priorité à des populations isolées et remplissent un rôle social primordial. Elles interviennent en effet comme un élément unificateur, animant la vie locale et réservant une large part de leur programmation à des cultures minoritaires, de nouveaux talents artistiques ou encore à des campagnes d’intérêt général. Elles remplissent également des missions d’intégration et de formation et emploient près de 2 000 personnes. Le soutien aux radios associatives s'inscrit dans une dynamique croissante qui marque la volonté de pérennisation de cette aide publique par delà l'évolution de la maquette budgétaire. En effet, jusqu'au 31 décembre 2008, ces crédits étaient retracés au sein d’un compte d’affectation spéciale (« Cinéma, audiovisuel et expression radiophonique locale ») et correspondaient au produit d’une taxe sur les recettes publicitaires des radios et télévisions, selon une logique de redistribution des produits du marché publicitaire auquel les radios associatives n’ont que très peu accès. Compte tenu de la disparition de ce CAS, les crédits consacrés au soutien des radios associatives ont été inscrits à partir du 1er janvier 2009 dans le budget général de l'État au sein du programme 312 (« Soutien à l'expression radiophonique locale ») de la mission « Médias, livre et industries culturelles ». Dans un contexte de chute du marché publicitaire, cette budgétisation a permis de sécuriser le financement des radios de proximité en déconnectant son montant de la conjoncture publicitaire. Depuis 2011, les crédits du FSER constituent l'action 3 du programme 313. Le soutien de l’État aux radios associatives s’élevait à 29 M€ en 2010. Il comprenait une augmentation de 2 M€ par rapport à 2009 qui devait permettre de soutenir les radios associatives pour le passage à la radio numérique terrestre (RNT). Bien que le lancement de la RNT n’ait finalement pas eu lieu, l’effort en faveur des radios associatives a été reconduit en 2011 et se maintiendra à 29 M€ en 2012. Ce maintien des crédits permettra de faire face, comme en 2011, à l’augmentation du nombre de radios associatives, suite aux autorisations accordées par le Conseil supérieur de l’audiovisuel en FM ces dernières années. Du fait de l'automaticité des aides prévues par le législateur, l'augmentation du nombre de radios associatives autorisées s’est traduite mécaniquement par une augmentation des besoins. Ces crédits ne tiennent pas compte d'un éventuel lancement de la radio numérique terrestre. Une partie de ces crédits pourra servir à résorber le décalage de trésorerie, hérité du fonctionnement du compte d’affectation spéciale qui abritait le FSER jusqu’au 31 décembre 2008, et qui devrait se situer à hauteur de 4,1 M€ fin 2011. La performance de cette action s’articule autour de deux objectifs : « Soutenir les efforts des radios associatives dans leurs missions sociales de proximité » et « Diversifier les ressources des radios locales associatives ». Ces objectifs, et les indicateurs qui y sont associés, permettent, d’une part, d’engager les radios associatives à amplifier leurs efforts qualitatifs dans des domaines sensibles, particulièrement essentiels au maintien de la cohésion nationale, et d’autre part, d’inciter les associations bénéficiaires de l’aide, plus de 600, à développer leurs ressources propres.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 313 Contribution à l’audiovisuel et à la diversité radiophonique 107 -->
 
 ### Sous-action n°1 : soutien à l'expression radiophonique locale
 
@@ -3055,7 +2957,6 @@ Conseil supérieur de l’audiovisuel. Son montant maximal est de 16 000 € ;
 Cette action correspond aux dépenses de fonctionnement du FSER, principalement les remboursements des frais de déplacement des membres de la commission consultative chargée, à l’issue de ses délibérations, de proposer au ministre chargé de la communication, l’attribution de la subvention sélective.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Contribution à l’audiovisuel et à la diversité radiophonique Programme n° 313 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3081,7 +2982,6 @@ Précisions méthodologiques
 S’agissant du sous-indicateur « Part des subventions sélectives au sein du FSER », la progression importante des crédits consacrés au soutien aux radios associatives étant pour l'essentiel destinée aux aides dites automatiques (notamment la subvention d'exploitation), l'augmentation globale des crédits a conduit mécaniquement à faire diminuer la part consacrée aux subventions sélectives, sans que celle-ci ne diminue en volume (4,4 M€). En 2012, cette part pourrait diminuer afin de résorber le décalage de trésorerie. Source des données : DGMIC.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 313 Contribution à l’audiovisuel et à la diversité radiophonique 109 -->
 
 ### OBJECTIF n° 2 : Diversifier les ressources des radios locales associatives
 
@@ -3102,7 +3002,6 @@ Précisions méthodologiques
 L’indicateur est calculé en rapportant le montant du chiffre d’affaires hors subventions du FSER sur le montant total du chiffre d’affaires. La stagnation de la part moyenne des ressources propres au sein du chiffre d’affaires traduit la difficulté qu’ont les radios associatives à diversifier davantage leurs sources de financement. Source des données : DGMIC.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Contribution à l’audiovisuel et à la diversité radiophonique Programme n° 313 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3118,7 +3017,6 @@ L’indicateur est calculé en rapportant le montant du chiffre d’affaires hor
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2012 Contribution à l’audiovisuel et à la diversité radiophonique JUSTIFICATION AU PREMIER EURO Programme n° 313 111 -->
 
 <!-- tableau id=p111-t173 pages=111 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -3152,7 +3050,6 @@ L’indicateur est calculé en rapportant le montant du chiffre d’affaires hor
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2010 « solde des engagements non couverts par des paiements au 31/12/2010 ». ** Cette case correspond à un calcul théorique du solde des engagements non couverts par des paiements au 31/12/2012 en supposant que l’ensemble des ouvertures de crédits accordées en 2011 et demandées au Parlement en PLF 2012 auront été consommées. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Les crédits ouverts en LFI sont intégralement consommés en année N. Il n’y a donc pas d’engagements sur années antérieures non couverts par des paiements.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Contribution à l’audiovisuel et à la diversité radiophonique Programme n° 313 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3178,7 +3075,6 @@ L’indicateur est calculé en rapportant le montant du chiffre d’affaires hor
 Conformément à l’article 53 de la loi du 30 septembre 1986 relative à la liberté de communication, la nomination de M. Rémy Pflimlin à la présidence de France Télévisions (FTV) le 22 juillet 2010, pour une durée de cinq ans, a amené l’État et la société à des négociations en vue d'élaborer un nouveau contrat d’objectifs et de moyens (COM) pour la période 2011-2015, destiné à succéder à l'avenant au COM pour la période 2009-2012 signé le 28 juin 2010. Le projet de texte a été présenté pour information au conseil d’administration de la société le 20 juillet 2011. Comme le dispose la loi sus-visée, un plan d'affaires précisant une trajectoire de charges, de ressources propres et de dotation publique a été annexé au projet de COM. Dans ce cadre, la dotation publique allouée à France Télévisions via le programme 313 est de 443,9 M€ dans le PLF 2012. Cette dotation vient compléter les crédits retracés par le programme 841 qui s’élèvent, pour 2012, à 2 126,3 M€ TTC (soit 2 082,6 M€ HT). Le montant global de la dotation publique attribuée à France Télévisions dans le PLF 2012 s’élève donc à 2 526,5 M€ HT. Compte tenu de la bonne tenue des recettes publicitaires sur l’année 2011, la trajectoire financière annexée au projet de COM de France Télévisions prévoit un moindre versement de l'État à l'entreprise de 28 M€ en 2011. Ces crédits seront reportés en 2012, permettant de majorer la dotation de l'État à due concurrence. Au total, la dotation publique globale de France Télévisions pour l’année 2012 s’élève donc à 2 598,2 M€ TTC (soit 2 554,5 M€ HT), soit une augmentation de 3,6 % par rapport à la dotation publique en 2011. Les priorités de l’activité de France Télévisions en 2012 ainsi que des éléments indicatifs sur son budget prévisionnel pour 2012 sont présentés dans la justification au premier euro du programme 841 « France Télévisions », au sein de la mission « Avances à l’audiovisuel public ».
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2012 Contribution à l’audiovisuel et à la diversité radiophonique JUSTIFICATION AU PREMIER EURO Programme n° 313 113 -->
 
 <!-- tableau id=p113-t147 pages=113 -->
 - **Titre** : ACTION n° 02 : Passage à la télévision tout numérique
@@ -3228,7 +3124,6 @@ Le montant des frais de fonctionnement de la commission du FSER s’établit à 
 Les frais de déplacement des membres de la commission qui délibèrent sur les demandes de subventions sélectives à l’action radiophonique instruites pas les services de la direction du développement des médias sont pris en charge par le FSER. Cette commission comprend onze membres, qui viennent siéger une à deux fois par mois, d’avril à janvier.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Contribution à l’audiovisuel et à la diversité radiophonique Programme n° 313 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 Parmi eux, quatre représentants des radios associatives viennent de province ; leurs frais de déplacement et de séjour sont pris en charge, sur justificatif, selon le droit commun des remboursements de frais dans l’administration.
 
@@ -3267,14 +3162,12 @@ Au titre de l’année 2010, en application des arrêtés de barèmes du 21 juil
 - 4,4 M€ au titre de la subvention sélective à l’action radiophonique (en faveur de 576 radios), contre 4,4 M€ au titre de la majoration de la subvention de fonctionnement en 2009 pour 555 radios. L'année 2010 est marquée par la poursuite de l'augmentation du nombre de demandes de subventions (+ 15 par rapport à 2009, + 42 par rapport à 2008). Cette augmentation est liée pour partie aux nouvelles autorisations accordées par le Conseil supérieur de l'audiovisuel dans le cadre du plan FM + et pour une autre partie au développement de nouveaux services radiophoniques éligibles au FSER par des radios existantes. Compte tenu du caractère automatique des subventions (à l'exception de la subvention sélective à l'action radiophonique), l'augmentation du nombre de bénéficiaires se traduit de nouveau par une augmentation du montant des subventions automatiques accordées (en l'absence de revalorisation du montant unitaire des subventions). Malgré cette augmentation, l'application des barèmes 2010 a permis de respecter l'enveloppe de crédits votée en loi de finances initiale, en faisant de la subvention sélective la variable d'ajustement.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2012 Contribution à l’audiovisuel et à la diversité radiophonique JUSTIFICATION AU PREMIER EURO Programme n° 313 115 -->
 
 La différence entre le montant des AE consommées (28,6 M€) et le montant des aides accordées au titre de 2010 (27 M€), correspond à un décalage de trésorerie hérité du fonctionnement du compte d’affectation spéciale qui abritait le FSER jusqu’au 31 décembre 2008. Il convient de souligner que si 7,3 M€ d’aides 2008 ont bien été versés par le biais de crédits 2009, l'octroi de 1,1 M€ supplémentaires en loi de finances rectificative et la gestion stricte des subventions (aucune revalorisation des barèmes) avait permis de diminuer ce décalage à 5,7 M€ début 2010. Au terme de la gestion 2010, il a été ramené à 4,1 M€. Une stabilisation de ce décalage est prévue pour 2011.
 
 Pour 2012, le montant des crédits alloués à l’action « Soutien à l’expression radiophonique locale » est reconduit à son niveau de 2011, soit à 28,9 M€. Cette dotation permettra non seulement de maintenir l'effort en faveur du soutien aux radios associatives, mais également de faire face à l'augmentation du nombre de demandes de subventions de fonctionnement constatée chaque année : 27 demandes nouvelles en 2009 et 15 en 2010. Le nombre de demandes se stabilise en 2011 car, à la vingtaine de demandes émanant de radios nouvelles, viennent se soustraire une vingtaine de demandes non reconduites en 2011.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Contribution à l’audiovisuel et à la diversité radiophonique Programme n° 313 ANALYSE DES COÛTS PLF 2012 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3356,7 +3249,6 @@ L’ETAT
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2012 Contribution à l’audiovisuel et à la diversité radiophonique ANALYSE DES COÛTS Programme n° 313 117 -->
 
 ### OBSERVATIONS
 
@@ -3385,7 +3277,6 @@ Les modalités de déversement choisies pour les fonctions de soutien ne diffèr
 Les rémunérations des agents comptabilisés en crédits directs sur l’action 07 sont reventilées sur l’ensemble des autres actions des programmes de la mission « Culture » au prorata des effectifs totaux et complets par action. Ces effectifs, prévisionnels de l’année 2011, sont utilisés en ETPT. Un travail de consolidation est accompli annuellement par le ministère de la culture et de la communication, afin de répartir les effectifs centraux et déconcentrés sur chaque action des trois programmes de la mission culture. La base de calcul ainsi constituée prend en compte l'effectif total et complet du ministère, ventilé par action de chaque programme.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Contribution à l’audiovisuel et à la diversité radiophonique Programme n° 313 ANALYSE DES COÛTS PLF 2012 -->
 
 ### Crédits de fonctionnement
 
@@ -3418,7 +3309,6 @@ Les crédits directs du programme 313 « Contribution à l’audiovisuel et à l
 # PROGRAMME 115
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2012 Action audiovisuelle extérieure Programme n° 115 121 -->
 
 ### PROGRAMME 115
 
@@ -3435,7 +3325,6 @@ Les crédits directs du programme 313 « Contribution à l’audiovisuel et à l
 <!-- /sommaire -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Action audiovisuelle extérieure Programme n° 115 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3460,7 +3349,6 @@ Le programme 115 « Action audiovisuelle extérieure » regroupe les crédits bu
 - assurer la maîtrise de l’emploi et de la masse salariale et optimiser la gestion.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2012 PROJET ANNUEL DE PERFORMANCES Programme n° 115 Action audiovisuelle extérieure 123 -->
 
 Dans le cadre du regroupement de France 24, RFI et TV5MONDE au sein du nouveau groupe Audiovisuel Extérieur de la France, ces différentes sociétés sont en partie financées par les crédits inscrits au programme 115. En cohérence avec cette nouvelle organisation, les mêmes objectifs et indicateurs s’appliquent à France 24, RFI, TV5MONDE et la société holding Audiovisuel Extérieur de la France lorsque l’indicateur est pertinent compte tenu du statut de la holding. En termes d’audience (cf. indicateurs 2.1. et 2.2.), les travaux d’harmonisation des différents outils de mesure ont été poursuivis, notamment pour l'Afrique francophone avec l'adoption du baromètre Africascope pour les trois antennes, ou le choix des études EMS pour l'Europe. En termes de gestion (cf. indicateurs 1.1, 3.1, 3.2, 3.3), les travaux d’harmonisation déjà effectués permettent dorénavant de comparer les ratios d’une société à l’autre, dans la limite des choix d’organisation interne et de sous-traitance de chacune des entités. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3487,7 +3375,6 @@ Dans le cadre du regroupement de France 24, RFI et TV5MONDE au sein du nouveau g
 ### INDICATEUR 3.3 Frais généraux rapportés aux dépenses totales
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Action audiovisuelle extérieure Programme n° 115 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3512,7 +3399,6 @@ Dans le cadre du regroupement de France 24, RFI et TV5MONDE au sein du nouveau g
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 115 Action audiovisuelle extérieure 125 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3535,7 +3421,6 @@ Dans le cadre du regroupement de France 24, RFI et TV5MONDE au sein du nouveau g
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Action audiovisuelle extérieure Programme n° 115 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 <!-- tableau id=p126-t237 pages=126 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3548,7 +3433,6 @@ Dans le cadre du regroupement de France 24, RFI et TV5MONDE au sein du nouveau g
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 115 Action audiovisuelle extérieure 127 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -3562,7 +3446,6 @@ Dans le cadre du regroupement de France 24, RFI et TV5MONDE au sein du nouveau g
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Action audiovisuelle extérieure Programme n° 115 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -3583,7 +3466,6 @@ La chaîne française d’information internationale France 24 offre à un publi
 Radio France Internationale est chargée de contribuer à la diffusion de la culture française, par la conception et la programmation d’émissions de radio en français ou en langue étrangère destinées aux auditoires étrangers ainsi qu’aux Français résidant à l’étranger. Cette société assure une mission d’information relative à l’actualité française, francophone, européenne et internationale. La radio diffuse essentiellement de l’information, des magasines d’actualité et des programmes musicaux.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 115 Action audiovisuelle extérieure 129 -->
 
 ### TV5MONDE
 
@@ -3594,7 +3476,6 @@ Née d’une volonté commune franco-marocaine, Médi1 (Radio Méditerranée Int
 ACTION n° 01 : Action audiovisuelle extérieure
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Action audiovisuelle extérieure Programme n° 115 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -3611,14 +3492,12 @@ RFI (qui a notamment comme filiale Monte Carlo Doualiya, ex-RMC Moyen-Orient) as
 Présente dans le trio de tête des plus grands réseaux mondiaux de télévision, aux côtés de MTV et de CNN, la chaîne francophone TV5MONDE peut être reçue par plus de 220 millions de foyers dans plus de 200 pays. Elle diffuse 9 signaux spécifiques à chaque continent, tenant compte des décalages horaires et des sensibilités des publics. Ses programmes sont diffusés en français et sous-titrés en 13 langues (anglais, arabe, espagnol, portugais, néerlandais, allemand, roumain, russe, japonais, français auxquelles ont été ajoutées le coréen, le vietnamien et le polonais) afin d’élargir l’audience aux francophiles et de répondre aux exigences de certains opérateurs de distribution.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 115 Action audiovisuelle extérieure 131 -->
 
 ### Médi1
 
 Radio généraliste bilingue (français – arabe), diffusant des programmes d'information internationale et de divertissement, Medi1 est diffusé en FM au Maroc et en ondes courtes sur l'ensemble du Maghreb.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Action audiovisuelle extérieure Programme n° 115 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3657,7 +3536,6 @@ RFI : La stabilisation de ce ratio de 2010 à 2011 s'explique par les économies
 TV5MONDE : Les chiffres fournis sont à apprécier en tenant compte du fait que près de la moitié des programmes diffusés sont fournis gratuitement à la chaîne et ne sont donc pas valorisés alors que les dépenses associées à ces programmes concernant le personnel, la gestion, l’exploitation et le sous-titrage sont à la charge de TV5MONDE. La chaîne poursuit ses efforts d’investissement dans des contenus de qualité et diversifiés (plus de 67% de son budget devrait être consacré à ce poste en 2012), et sur tous supports : télévision, internet, mobilité (sites mobiles, Iphone, Ipad, Android), TV connectée et rattrapage. Elle renforce leur accessibilité par le développement de nouvelles langues de sous-titrage (le coréen fin 2010, le vietnamien et le polonais lancés en 2011) et l’augmentation du volume dans les 11 langues précédemment existantes. Sources des données : Audiovisuel Extérieur de la France, France 24, RFI et TV5MONDE. Indicateur de suivi 1-1-1 : Pour RFI, volume d’heures produites pour la diffusion sur RFI, rapporté au total des effectifs permanents
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 115 Action audiovisuelle extérieure 133 -->
 
 <!-- tableau id=p133-t191 pages=133 -->
 |  | Unité | Réalisation 2008 | Réalisation 2009 | Réalisation 2010 |
@@ -3693,7 +3571,6 @@ Trois indicateurs de performance ont été retenus. Le premier a été complét�
 L’indicateur vise à mesurer l’audience réelle des différentes chaînes par zone géographique. Étant donné qu’il n’existe pas de mesure de l’audience réelle au niveau mondial, les résultats présentés ci-dessous, résultant de différentes études menées sur des zones géographiques ciblées, sont parcellaires. Dans le cadre de la nouvelle organisation, des progrès ont toutefois été accomplis dans l'harmonisation des différents indicateurs d'audience. Ainsi, pour l'Afrique, les trois sociétés de l'audiovisuel extérieur souscrivent depuis 2010 à l'étude en syndication TNS-Sofres – Africascope, qui couvre une population plus large et diverse (personnes de 15 ans et plus, vivant dans les grandes villes de l'Afrique francophone) que les précédentes enquêtes « leaders d'opinion » conduites pour France 24. De même, depuis 2010, les trois entités se sont associées dans la souscription de l'étude TNS-Maghreboscope, construite sur le même modèle qu'Africascope et couvrant les grandes villes dans les trois principaux pays du Maghreb. Enfin, TV5 MONDE et France 24 souscrivent à la même étude Synovate-EMS se concentrant sur les 20% de foyers les plus riches.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Action audiovisuelle extérieure Programme n° 115 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 - Notoriété de France 24 et de TV5MONDE Cet indicateur de contexte rend compte de la notoriété de France 24 et de TV5MONDE dans certaines de leurs zones de diffusion. Les chiffres concernant France 24 fournis pour le Moyen Orient sont issus d’une étude menée par TNS-Sofres auprès d’un panel de leaders d’opinion, et les chiffres concernant l'Afrique francophone et le Maghreb sont issus des études TNS-Sofres Africascope et Maghreboscope. Les chiffres concernant TV5MONDE sont fournis par TNS-Sofres sur la base d’un échantillon représentatif de la population 15+ pour Africascope et sur la base d’un échantillon cadres / dirigeants élargi pour Maghreboscope.
 
@@ -3739,7 +3616,6 @@ indicateur de la mission
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 115 Action audiovisuelle extérieure 135 -->
 
 <!-- tableau id=p135-t113 pages=135 -->
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -3782,7 +3658,6 @@ FRANCE 24 :
 - Au Liban, TV5MONDE est la chaîne internationale francophone la plus regardée (devant TF1 et Euronews) sur les 4 ans et + et est leader également sur les CSP+, hors sa diffusion hertzienne (source : Ipsos Stat). Au Maroc, TV5MONDE est la première chaîne internationale non arabophone en audience cumulée mensuelle, en Tunisie et en Algérie elle est dans le duo de tête (TNS / cible 15ans et +). En Algérie, l’étude IMMAR (cible 9ans et +) place TV5MONDE en deuxième chaîne francophone la plus regardée.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Action audiovisuelle extérieure Programme n° 115 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 Sources des données :
 
@@ -3833,7 +3708,6 @@ Précisions méthodologiques Le pourcentage de notoriété totale est obtenu en 
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 115 Action audiovisuelle extérieure 137 -->
 
 Précisions méthodologiques
 
@@ -3871,7 +3745,6 @@ Les financements belges, suisses, canadiens et québécois ont été intégrés 
 La maîtrise des coûts des sociétés rend nécessaire la maîtrise de l’évolution de la masse salariale. Comme dans le PAP 2011, les salaires des correspondants étrangers salariés sont inclus dans cet indicateur.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Action audiovisuelle extérieure Programme n° 115 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 Cet indicateur de performance peut s’analyser au regard d’un indicateur de suivi donnant un éclairage complémentaire :
 
@@ -3914,7 +3787,6 @@ Les ressources propres sont constituées des recettes publicitaires et de parrai
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 115 Action audiovisuelle extérieure 139 -->
 
 Précisions méthodologiques Le PAP se plaçant du point de vue du contribuable français, l’indicateur de contexte des « ressources propres élargies » ci-dessus a pour objectif de prendre en compte le mode de financement spécifique de TV5MONDE qui bénéficie de financements complémentaires provenant de ses partenaires francophones. Ce ratio permet de suivre l’évolution des ressources provenant des financements belges, suisses, canadiens et québécois qui sont pris en compte en complément des ressources propres puis rapportés aux ressources totales. TV5MONDE : La part de financement de TV5MONDE ne faisant pas appel à la contribution publique française a progressé en 2010 (29,5% des besoins de financements, contre moins de 27% en 2009) et devrait poursuivre sa progression en 2011, grâce à l’augmentation des contributions des partenaires francophones (+7%) dans le cadre du rééquilibrage des financements et de leur contribution au plan stratégique (+51% entre 2008 et 2011).
 
@@ -3960,14 +3832,12 @@ Précisions méthodologiques La part de l’emploi non permanent dans l’emploi
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Action audiovisuelle extérieure Programme n° 115 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 Précisions méthodologiques
 
 (*) dans le cadre du projet de fusion juridique la structure AEF n'a plus de raison d'être en 2012 Le montant des frais généraux comprend les charges suivantes : loyers et charges locatives, communication institutionnelle, frais de gestion, taxes et contributions, coûts des fonctions supports et de la direction générale, etc. En revanche, il ne prend pas en compte la taxe sur les salaires payée en 2011 afin d'être comparable avec les années précédentes. Le ratio présenté par l’indicateur est égal au montant des frais généraux rapporté aux dépenses totales (hors taxe sur les salaires également en 2011). Les tendances ne prennent pas en compte les coûts exceptionnels induits par le projet de regroupement immobilier de toutes les filiales de l’AEF (hors TV5MONDE) sur un même site. La prise en compte de ces coûts exceptionnels se traduirait par une évolution haussière du ratio en question. France 24 : Une baisse du ratio est prévue pour l'exercice 2012, qui s'explique par la rationalisation des charges et les économies d’échelle réalisées dans le cadre notamment de la renégociation des contrats et du projet de fusion. RFI : Une baisse du ratio est prévue pour l'exercice 2012, qui s'explique par la rationalisation des charges et les économies d’échelle réalisées dans le cadre notamment de la renégociation des contrats et du projet de fusion. TV5MONDE : Le renforcement de l’activité de la direction des ressources humaines, dans le cadre de la négociation d’un nouvel accord d’entreprise rendu nécessaire par la caducité de la convention collective de l’audiovisuel public suite à la fusion de France Télévisions, et de la mise en place des nouveaux outils de gestion, conduit à une légère augmentation des coûts des fonctions supports. Sources des données : Audiovisuel Extérieur de la France, France 24, RFI et TV5MONDE.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 115 Action audiovisuelle extérieure 141 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3981,7 +3851,6 @@ Précisions méthodologiques
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Action audiovisuelle extérieure Programme n° 115 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p142-t173 pages=142 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -4015,7 +3884,6 @@ Précisions méthodologiques
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2010 « solde des engagements non couverts par des paiements au 31/12/2010 ». ** Cette case correspond à un calcul théorique du solde des engagements non couverts par des paiements au 31/12/2012 en supposant que l’ensemble des ouvertures de crédits accordées en 2011 et demandées au Parlement en PLF 2012 auront été consommées. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Les crédits ouverts en LFI sont intégralement consommés en année N. Il n’y a donc pas d’engagements sur années antérieures non couverts par des paiements.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 115 Action audiovisuelle extérieure 143 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4041,7 +3909,6 @@ Précisions méthodologiques
 Le montant total des crédits retracés par le programme 115 s’élève en PLF 2012 à 150,1 M€. Cette dotation se répartit entre 148,4 M€ destinés aux sociétés de l'audiovisuel extérieur de la France et 1,6 M€ destinés à la radio franco-marocaine Médi1. Concernant l’audiovisuel extérieur de la France, ces crédits sont complétés par les crédits issus du produit de la contribution à l’audiovisuel public et retracés par le programme 844 « Contribution au financement de l’action audiovisuelle extérieure » du compte de concours financiers « Avances à l’audiovisuel public ». Pour 2012, il est proposé d’allouer à la société holding Audiovisuel Extérieur de la France, et à travers elle à France 24, RFI et TV5MONDE une dotation totale de ressources publiques de 315,2 M€ HT répartie comme suit : 148,4 M€ à partir du programme 115 du budget général et 166,8 M€ HT (170,3 M€ TTC) à partir du programme 844 du compte de concours financiers. Pour rappel, cette dotation est une dotation globale. En effet, depuis 2009, dans le cadre de la réforme de l’audiovisuel extérieur, les dotations publiques ne sont plus attribuées société par société, à l’exception de la contribution au financement de Médi1. L’enveloppe globale prévue chaque année pour l’audiovisuel extérieur de la France (la société holding, ses filiales RFI et France 24 ainsi que TV5MONDE) est versée dans sa totalité à la société holding Audiovisuel Extérieur de la France qui la répartit entre les différentes entreprises. Cette répartition des ressources est validée par le conseil d’administration de la société holding, dans le cadre de l’adoption du budget consolidé. Concernant TV5MONDE, l'exercice de ses prérogatives, y compris financières, par AEF doit prendre en compte les règles de gouvernance définies dans l’entente gouvernementale conclue entre les différents actionnaires d’une part, et la participation minoritaire de la société de l’Audiovisuel Extérieur de la France au capital de la chaîne (49 %) d’autre part. Cette dotation représente une baisse par rapport à la LFI 2011, compte tenu des économies attendues dans le cadre de la réorganisation opérationnelle. Dns le PLF 2012, il est tenu compte de la perspective de déménagement de RFI et MCD à proximité de France 24 pour la mi-année 2012.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Action audiovisuelle extérieure Programme n° 115 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 Dans un paysage médiatique mondial riche et de plus en plus concurrentiel, la stratégie de l’Audiovisuel Extérieur de la France s’articule autour des quatre grandes missions suivantes :
 
@@ -4082,7 +3949,6 @@ Les priorités stratégiques de France 24 en 2012 sont les suivantes :
 - développer les synergies de contenus et de moyens dans le cadre de la fusion en une entreprise unique de toutes les filiales de l’Audiovisuel Extérieur de la France et avec TV5 Monde.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 115 Action audiovisuelle extérieure 145 -->
 
 ### Radio France Internationale
 
@@ -4119,7 +3985,6 @@ TV5MONDE poursuivra en 2012 la mise en œuvre des mesures de son plan stratégiq
 - poursuivre le développement des synergies avec ses télévisions partenaires historiques et avec les filiales de l’Audiovisuel Extérieur de la France.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Action audiovisuelle extérieure Programme n° 115 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p146-t139 pages=146 -->
 - **Titre** : Dans ce contexte, le compte de résultat présenté ci-dessous n'est qu'indicatif :

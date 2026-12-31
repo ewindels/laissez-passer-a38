@@ -18,7 +18,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: — 1 — -->
 
 # N° 1594
 
@@ -51,7 +50,6 @@ MME CHRISTINE PIRÈS BEAUNE ET M. DAVID AMIEL,
 Rapporteurs
 
 <!-- p. 3 -->
-<!-- entete-page: — 3 — -->
 
 <!-- sommaire -->
 - SOMMAIRE ___ Pages SYNTHÈSE ...................................................................................................................... — p. 7
@@ -72,7 +70,6 @@ Rapporteurs
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: — 4 — -->
 
 <!-- sommaire -->
     - 2. Les progrès obtenus doivent être consolidés et s’accompagner d’une révision des bases locatives cadastrales — p. 39
@@ -105,7 +102,6 @@ Rapporteurs
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: — 5 — -->
 
 <!-- sommaire -->
 - III. FONCIER INNOVANT : UN PROJET DONT L’ÉVALUATION EST POSITIVE MAIS QUI SUSCITE DES INTERROGATIONS — p. 79
@@ -138,7 +134,6 @@ Rapporteurs
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- entete-page: — 6 — -->
 
 <!-- sommaire -->
       - 3. Un transfert d’emplois incomplet qui inquiète — p. 106
@@ -153,7 +148,6 @@ Rapporteurs
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: — 7 — -->
 
 # SYNTHÈSE
 
@@ -176,7 +170,6 @@ I.  LES DYSFONCTIONNEMENTS DANS LA GESTION DES TAXES FONCIÈRES : DES ERREURS D�
 - Entre 2017 et 2024, les dégrèvements consécutifs à des erreurs d’attribution (envoi d’un avis d’imposition au mauvais foyer fiscal) ont représenté 480,93 millions d’euros en moyenne annuelle et concerné 394 391 dossiers en moyenne (soit environ 1,2 % des contribuables assujettis). Un pic de 628,45 millions d’euros a été atteint pendant la crise sanitaire. En 2024, le montant des dégrèvements suite aux erreurs d’attribution est redescendu à 229,85 millions d’euros (134 642 dossiers).
 
 <!-- p. 8 -->
-<!-- entete-page: — 8 — -->
 
 ÉVOLUTION DES CONTENTIEUX D’ATTRIBUTION
 
@@ -294,7 +287,6 @@ Source : rapports spéciaux sur la mission Remboursements et dégrèvements (pro
 - En 2023, le délai moyen de mise à jour du fichier immobilier est revenu à son niveau de 2012, soit moins de 53 jours. En 2024, il est estimé à 25
 
 <!-- p. 9 -->
-<!-- entete-page: — 9 — -->
 
 jours. Des disparités importantes demeurent entre les départements. Si en Savoie, ce délai est de 3 jours, il atteint 50 jours dans la Meuse.
 
@@ -313,7 +305,6 @@ LANCEMENT DIFFICILE DE GÉRER MES BIENS IMMOBILIERS
 - Outil destiné à approfondir la dématérialisation de la gestion des finances locales dans un objectif d’efficacité, GMBI est un service en ligne qui s’inscrit dans le nouveau contexte de la fiscalité locale : dématérialisation des déclarations foncières, transfert de la liquidation des taxes d’urbanisme à la DGFiP, projet de révision des valeurs locatives des locaux d’habitation et disparition de la taxe d’habitation sur les résidences principales. Il s’agit donc d’un outil qui doit à terme apporter plus d’efficacité, de précision et de rapidité dans le traitement des impôts fonciers.
 
 <!-- p. 10 -->
-<!-- entete-page: — 10 — -->
 
 - En lançant le service GMBI sans l’accompagner d’une pédagogie adaptée et sans prendre en compte la diversité des publics concernés, la DGFiP n’a toutefois pas réussi à organiser la campagne de déclaration d’occupation 2023 de manière compréhensible pour les propriétaires et sereine pour les agents des services des impôts des particuliers. En particulier, le lancement de GMBI a souffert de plusieurs défauts :
 
@@ -336,7 +327,6 @@ LANCEMENT DIFFICILE DE GÉRER MES BIENS IMMOBILIERS
 - La campagne déclarative 2024, moins ambitieuse, s’est indéniablement mieux déroulée tant pour les contribuables que pour les agents de la DGFiP. Néanmoins, les montants de dégrèvement demeurent très élevés, à 1,3 milliard d’euros, portés par la dynamique de la THLV et de la TLV. Les dégrèvements ont nettement baissé en ce qui concerne la THRS.
 
 <!-- p. 11 -->
-<!-- entete-page: — 11 — -->
 
 ÉVOLUTION DES MONTANTS DE THRS MIS EN RECOUVREMENT ET DÉGREVÉS (*)
 
@@ -387,7 +377,6 @@ MAIS QUI SUSCITE DES INTERROGATIONS
 - Le projet a été élargi à l’ensemble des bâtis non déclarés ou incorrectement imposés, et pas seulement aux piscines, dans une trentaine de départements. D’ici 2026, l’ensemble du territoire métropolitain devrait être couvert par cette nouvelle fonctionnalité. Ce nouveau volet du projet aura ainsi pour objet d’améliorer la représentation du bâti au plan cadastral. Le Foncier innovant représente un coût global de 35,17 millions d’euros.
 
 <!-- p. 12 -->
-<!-- entete-page: — 12 — -->
 
 - Cette technologie novatrice doit compléter et faciliter le travail des agents des finances publiques et, plus particulièrement, des géomètres du cadastre. En effet, plus de 60 % des détections automatiques sont en réalité des faux positifs. Par ailleurs, le travail des agents ne se limite pas à une vérification visuelle des détections de l’algorithme dans la mesure où tout bassin artificiel n’est pas nécessairement imposable. Enfin, il faut noter que la représentation au plan sera issue d’une prise de vue aérienne et non d’un relevé au sol, ce qui constitue un changement non négligeable dans la perception du bâti.
 
@@ -406,7 +395,6 @@ DGFIP : UN NIVEAU FAIBLE DE LIQUIDATION QUI NÉCESSITE VIGILANCE
 - Le transfert de la mission de liquidation est par ailleurs assorti d’un transfert de 290 ETP du MTE vers la DGFiP. Cet effectif est inférieur à celui antérieurement affecté à la mission de liquidation au MTE, ce qui est censé se justifier par les gains en efficacité attendus de la dématérialisation. Toutefois, seuls 107 emplois ont effectivement été pourvus par les agents du MTE.
 
 <!-- p. 13 -->
-<!-- entete-page: — 13 — -->
 
 - En conséquence, la liquidation des TU effectuée par la DGFiP atteint un faible niveau. Au 31 décembre 2024, seules 78 506 liquidations de TU ont été réalisées par la DGFiP sur l’ensemble du territoire français pour des montants s’élevant, pour 2024, à environ 38,8 millions d’euros. Le total des montants liquidés en 2024 (DDTM et DGFiP) s’inscrit donc en forte baisse par rapport à la moyenne des années 2019-2022 (– 31 %).
 
@@ -475,12 +463,10 @@ Source : données RPI et Chorus au 31 décembre 2024.
 [^1]: 1 000
 
 <!-- p. 14 -->
-<!-- entete-page: — 14 — -->
 
 Les effets de ces retards sur les finances des collectivités, encore peu perceptibles, sont potentiellement importants. Ainsi, le produit de taxe d’aménagement a baissé de 25 % entre 2022 et 2023 pour les collectivités adhérentes à France urbaine. Départements de France estime que le manque à gagner pour les départements depuis 2022 se situe entre 200 et 300 millions d’euros. Il existe un risque que l’impôt non liquidé ne soit pas recouvré et que le délai d’exercice du droit de reprise de l’administration fiscale soit échu. Il s’agirait alors d’une perte sèche pour les collectivités territoriales.
 
 <!-- p. 15 -->
-<!-- entete-page: — 15 — -->
 
 # PROPOSITIONS DES RAPPORTEURS
 
@@ -509,7 +495,6 @@ Proposition n° 9 : Communiquer le nombre d’avis d’imposition erronés, pour
 Proposition n° 10 : Renforcer la formation des agents France services en matière d’aide aux démarches déclaratives relatives aux impôts locaux.
 
 <!-- p. 16 -->
-<!-- entete-page: — 16 — -->
 
 Proposition n° 11 : Améliorer le parcours déclaratif des propriétaires en explicitant clairement les objectifs poursuivis et en renforçant l’ergonomie de l’application GMBI.
 
@@ -536,7 +521,6 @@ Proposition n° 19 : Mettre en œuvre le transfert de la liquidation de la taxe 
 Proposition n° 20 : Conserver dans les DRDFiP qui ne gèrent plus l’instruction des taxes d’urbanisme un agent référent permettant de faire le lien avec les services qui en ont la charge afin de prendre en compte la situation financière des collectivités concernées.
 
 <!-- p. 17 -->
-<!-- entete-page: — 17 — -->
 
 Proposition n° 21 : Traiter en priorité les dossiers de liquidation de taxes d’urbanisme encore en instance en fonction de leur montant absolu et de la part des recettes qu’elles représentent pour les collectivités bénéficiaires.
 
@@ -545,7 +529,6 @@ Proposition n° 22 : Informer les collectivités territoriales bénéficiaires d
 Proposition n° 23 : Compenser aux collectivités territoriales toute perte de recettes liée à l’expiration du délai d’exercice du droit de reprise de l’administration fiscale en matière de taxes d’urbanisme.
 
 <!-- p. 19 -->
-<!-- entete-page: — 19 — -->
 
 # INTRODUCTION
 
@@ -566,7 +549,6 @@ GMBI est cependant un outil d’une envergure bien plus large car il vise à ter
 C’est toutefois le lancement très difficile de la campagne déclarative sur GMBI lors du premier semestre 2023 qui, du fait de l’incompréhension qu’il a suscitée chez les contribuables, a alerté les rapporteurs sur la nécessité d’analyser les causes des dysfonctionnements du logiciel et leurs conséquences pour les usagers, les agents de la DGFiP et les collectivités territoriales. En 2024, la plateforme était encore à l’origine d’un nombre élevé de dégrèvements à la charge exclusive de l’État.
 
 <!-- p. 20 -->
-<!-- entete-page: — 20 — -->
 
 En 2023, 1,4 milliard d’euros de dégrèvements ont ainsi été versés par l’État au bénéfice des collectivités territoriales – celles-ci se voyant garantir le produit des impôts locaux –, versement qui n’aurait pas eu lieu sans ces erreurs.
 
@@ -583,7 +565,6 @@ La DGFiP se situe donc au cœur des travaux de la mission d’information. De fa
 (1) Cour des comptes, L’action de la direction générale des finances publiques auprès du bloc communal, communication à la commission des finances du Sénat, décembre 2023.
 
 <!-- p. 21 -->
-<!-- entete-page: — 21 — -->
 
 du fonctionnement financier des collectivités territoriales et de leurs établissements publics ».
 
@@ -606,7 +587,6 @@ Le projet de PAS a été supervisé par la DGFiP dans un délai très contraint 
 Le PAS a finalement été mis en place le 1er janvier 2019 après un report d’un an pour réaliser des expérimentations supplémentaires pour un coût total de 215 millions d’euros. Son succès est dû également au sérieux des agents de la DGFiP et à leur attachement sans faille au service public.
 
 <!-- p. 23 -->
-<!-- entete-page: — 23 — -->
 
 I.  LES DYSFONCTIONNEMENTS DANS LA GESTION DES TAXES FONCIÈRES : DES ERREURS D’ATTRIBUTION À L’ORIGINE DE DÉGRÈVEMENTS CONTENTIEUX
 
@@ -627,7 +607,6 @@ Quelques 500 millions d’euros de dégrèvements contentieux étaient prononcé
 (1) Cour des comptes, La gestion de la fiscalité directe locale par la DGFiP, communication à la commission des finances, de l’économie générale et du contrôle budgétaire de l’Assemblée nationale, janvier 2017. (2) Rapport spécial sur la mission Remboursements et dégrèvements de Mme Christine Pires Beaune, annexé au rapport sur le projet de loi de finances pour 2024 de M. Jean-René Cazeneuve, rapporteur général, octobre 2023. (3) Amendement n° II-CF152 de Mme Christine Pires Beaune, rapporteure spéciale, à l’article 38 (état G) du projet de loi de finances pour 2024. (4) Article 142 (état G) de la loi n° 2025-127 du 14 février 2025 de finances pour 2025. (5) Cf. introduction.
 
 <!-- p. 24 -->
-<!-- entete-page: — 24 — -->
 
 foncières (1). Ce montant avait atteint un pic de 628,45 millions d’euros en 2020, au plus fort de la crise sanitaire. Il concernait alors 547 313 dossiers.
 
@@ -650,7 +629,6 @@ Depuis 2021 (3), elles sont uniquement affectées aux communes et à leurs étab
 (1) Réponses au questionnaire adressé à la DGFiP. (2) Contribution foncière, contribution personnelle et mobilière, patente, contribution sur les portes et fenêtres. (3) Article 16 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020. Auparavant, elles bénéficiaient également aux départements. (4) Rapport de l’Observatoire des finances et de la gestion publique locales (OFGL), juillet 2024.
 
 <!-- p. 25 -->
-<!-- entete-page: — 25 — -->
 
 RECETTES DE LA FISCALITÉ LOCALE EN 2023
 
@@ -665,7 +643,6 @@ En application de l’article 1380 du code général des impôts (CGI), la TFPB 
 (1) OFGL, Cap sur… n° 20, « La contribution fiscale des entreprises aux services publics locaux », mars 2023. (2) Le Bulletin officiel des finances publiques (Bofip) distingue quatre catégories de biens imposables : les constructions proprement dites, les installations assimilables à des constructions, les bateaux utilisés en un point fixe et les terrains imposables à la TFPB. (3) Rapport de l’OFGL, op. cit.
 
 <!-- p. 26 -->
-<!-- entete-page: — 26 — -->
 
 Quant à la TFPNB, elle est établie annuellement sur les propriétés non bâties de toute nature sises en France (article 1393 du CGI). Elle concerne aussi les terrains occupés par les chemins de fer, les carrières, mines et tourbières, les étangs, les salines et marais salants ainsi que ceux occupés par les serres affectées à une exploitation agricole. Son assiette est également établie d’après la valeur locative cadastrale de ces terrains mais après une déduction de 20 % de son montant (contre 50 % pour la TFPB). Le taux d’imposition moyen des propriétés foncières non bâties était de 54,99 % en 2023 (42,76 % pour les seules communes).
 
@@ -684,7 +661,6 @@ Si le produit des taxes foncières constitue une recette solide et dynamique pou
 (1) La disparition progressive de cet impôt local a été initiée par la loi n° 2017-1837 du 30 décembre 2017 de finances pour 2018 (article 5). Pour les 80 % de foyers les plus modestes, la taxe d’habitation avait été allégé de 30 % en 2018, de 65 % en 2019 puis de 100 % en 2020. Pour le reste des contribuables, l’allègement de 30 % a eu lieu en 2021, celui de 65 % en 2022 et la suppression complète en 2023. (2) Cour des comptes, Les taxes foncières : exercices 2016-2021, observations définitives, février 2023.
 
 <!-- p. 27 -->
-<!-- entete-page: — 27 — -->
 
 ENSEMBLE DES DISPOSITIFS D’EXONÉRATION OU DE RÉDUCTION DES TAXES
 
@@ -719,7 +695,6 @@ Quant au programme 201 Remboursements et dégrèvements d’impôts locaux de la
 EPCI à fiscalité propre.
 
 <!-- p. 28 -->
-<!-- entete-page: — 28 — -->
 
 accordées aux contribuables en rapport avec les taxes foncières. S’ils concernent principalement des restitutions consécutives à des recours gracieux ou contentieux, ils portent aussi sur différents dispositifs comme les dégrèvements suite à la perte de récoltes sur pieds ou encore les déductions des dépenses de certains propriétaires engagées pour l’accessibilité et l’adaptation des logements aux personnes handicapées. En 2024, ces dégrèvements se sont élevés à 2,11 milliards d’euros (1).
 
@@ -780,7 +755,6 @@ Les erreurs d’attribution interviennent lorsqu’un avis d’imposition aux ta
 (1) Rapport annuel de performances (RAP) de la mission Remboursements et dégrèvements annexé au projet de loi relatif aux résultats de la gestion et portant approbation des comptes de l’année 2024.
 
 <!-- p. 29 -->
-<!-- entete-page: — 29 — -->
 
 bien imposable. Dans certains cas, les avis peuvent ne pas être envoyés du tout, ce qui est susceptible d’arriver pour les constructions neuves ou les mises en copropriété. Après un recours contentieux, elles sont résolues par l’administration fiscale en dégrevant le contribuable anormalement assujetti et en émettant un nouvel avis d’imposition pour le véritable propriétaire.
 
@@ -791,7 +765,6 @@ Entre 2017 et 2024, les dégrèvements consécutifs à des contentieux d’attri
 (1) Réponses au questionnaire adressé à la DGFiP. (2) Inscrits à l’action 02 Taxes foncières du programme 201 Remboursements et dégrèvements d’impôts locaux (mission Remboursements et dégrèvements), ces restitutions se sont élevées en moyenne à 1,84 milliard d’euros par an de 2017 à 2024. (3) D’après la DGFiP, 33 millions de personnes physiques et morales propriétaires étaient imposables aux taxes foncières en 2023.
 
 <!-- p. 30 -->
-<!-- entete-page: — 30 — -->
 
 <!-- tableau id=p030-t106 pages=30 -->
 - **Titre** : DESTINATION DES CRÉDITS DE L’ACTION 02 TAXES FONCIÈRES DU PROGRAMME 201 REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS LOCAUX EN 2023
@@ -859,7 +832,6 @@ Avant même le début de la crise sanitaire, ces restitutions étaient en forte 
 [^100]: 100 000
 
 <!-- p. 31 -->
-<!-- entete-page: — 31 — -->
 
 Sous l’effet des mesures prises par la DGFiP (cf. infra), l’année 2023 semble amorcer une décrue des dégrèvements (444,67 millions d’euros et 355 517 dossiers), confirmée en 2024 (229,85 millions d’euros et 134 642 dossiers).
 
@@ -872,7 +844,6 @@ Il apparaît que ces dysfonctionnements sont la conséquence directe de retards 
 En effet, la prise en compte des changements de propriétaires exige la publication préalable des actes qui l’attestent, comme le prévoit le décret n° 55-22 du 4 janvier 1955 portant réforme de la publicité foncière : « Il est tenu, pour chaque commune, par les services chargés de la publicité foncière, un fichier immobilier sur lequel, au fur et à mesure des dépôts, sont répertoriés, sous le nom de chaque propriétaire, et, par immeuble, des extraits des documents publiés […]. Le fichier immobilier présente, telle qu'elle résulte des documents publiés, la situation juridique actuelle des immeubles ».
 
 <!-- p. 32 -->
-<!-- entete-page: — 32 — -->
 
 DÉLAI MOYEN DE MISE À JOUR DU FICHIER IMMOBILIER PAR TRIMESTRE
 
@@ -957,7 +928,6 @@ En 2022, le programme 156 Gestion fiscale et financière de l’État et du sect
 (1) RAP de la mission Gestion des finances publiques annexé au projet de loi de règlement du budget et d’approbation des comptes pour 2022.
 
 <!-- p. 33 -->
-<!-- entete-page: — 33 — -->
 
 18 contractuels affectés aux SPF et aux services d’appui à la publicité foncière (SAPF) (1). Cinq ans plus tôt, 33 422 ETPT étaient rémunérés, dont 4 100 fonctionnaires et 7 contractuels dans les SPF.
 
@@ -980,7 +950,6 @@ Les rapporteurs formulent plusieurs recommandations visant à poursuivre ces eff
 (1) Réponses au questionnaire adressé à la DGFiP. (2) Cour des comptes, La DGFiP, dix ans après la fusion : une transformation à accélérer, rapport public thématique, juin 2018.
 
 <!-- p. 34 -->
-<!-- entete-page: — 34 — -->
 
 \1.  La réduction du délai moyen de mise à jour du fichier immobilier au niveau national devrait favoriser une diminution des erreurs d’attribution
 
@@ -999,7 +968,6 @@ Ces regroupements ont été menés entre 2018 et 2022. Au 1er janvier 2025, il n
 (1) Arrêté du 21 juillet 2017 portant réorganisation de postes comptables des services déconcentrés de la direction générale des finances publiques.
 
 <!-- p. 35 -->
-<!-- entete-page: — 35 — -->
 
 CARTE DES SERVICES EN CHARGE DE LA PUBLICITÉ FONCIÈRE EN 2025
 
@@ -1014,7 +982,6 @@ La concentration des SPF a logiquement conduit à augmenter la taille moyenne de
 (1) Réponses au questionnaire adressé à la DGFiP. (2) Cour des comptes, L’Action de la direction générale des finances publiques auprès du bloc communal, communication à la commission des finances du Sénat, décembre 2023.
 
 <!-- p. 36 -->
-<!-- entete-page: — 36 — -->
 
 # d’accompagnement liés à ces regroupements dans un contexte de réduction des effectifs.
 
@@ -1043,7 +1010,6 @@ Les SAPF ont vocation à traiter à distance une partie de l’activité des SPF
 (1) Circulaire du 12 juin 2019 relative à la mise en œuvre de la réforme de l’organisation territoriale de l’État. (2) Réponses au questionnaire adressé à la DGFiP.
 
 <!-- p. 37 -->
-<!-- entete-page: — 37 — -->
 
 - soutien et expertise sur les formalités considérées comme complexes ;
 
@@ -1074,7 +1040,6 @@ Le décret du 4 mai 2017 (2) a suivi cette préconisation en rendant obligatoire
 (1) Cour des comptes, La Gestion de la fiscalité directe locale par la DGFiP, op. cit. (2) Décret n° 2017-770 du 4 mai 2017 portant obligation pour les notaires d’effectuer par voie électronique leurs dépôts de documents auprès des services chargés de la publicité foncière.
 
 <!-- p. 38 -->
-<!-- entete-page: — 38 — -->
 
 Dans ses échanges avec les rapporteurs, la DGFiP a fait part de son intention d’élargir à moyen terme le champ des actes éligibles à la télétransmission afin de poursuivre la réduction d’envois en format papier.
 
@@ -1097,7 +1062,6 @@ Proposition n° 1 : Créer une application similaire à l’Accès des notaires 
 cit.
 
 <!-- p. 39 -->
-<!-- entete-page: — 39 — -->
 
 \2.  Les progrès obtenus doivent être consolidés et s’accompagner d’une révision des bases locatives cadastrales
 
@@ -1118,7 +1082,6 @@ Pour l’ensemble des SPF, les rapporteurs considèrent qu’il est nécessaire 
 Toutefois, les rapporteurs rappellent que la question de l’attractivité ne se limite pas aux seuls postes dans les SPF mais aussi à l’ensemble du réseau territorial de la DGFiP, voire des administrations déconcentrées de l’État.
 
 <!-- p. 40 -->
-<!-- entete-page: — 40 — -->
 
 Par ailleurs, les SAPF créés pour appuyer les SPF en souffrance doivent être consolidés. Les rapporteurs recommandent plus particulièrement d’y affecter en priorité les agents les plus expérimentés. En effet, au cours de leurs auditions, plusieurs organisations syndicales ont laissé entendre que les effectifs de certains SAPF étaient constitués à partir de SPF préexistants au niveau local au moment de la restructuration de ces derniers. Dès lors, la formation et l’expérience des agents qui travaillent dans ces deux structures sont en réalité similaires.
 
@@ -1141,7 +1104,6 @@ Au-delà de la problématique des erreurs d’attribution, la question de la ré
 En effet, la place centrale qu’occupent désormais les taxes foncières dans le paysage de la fiscalité locale conduit nécessairement à s’interroger sur l’obsolescence de leur assiette pour les locaux d’habitation. La mise en place de la plateforme Gérer mes biens immobiliers (cf. II du présent rapport d’information) rappelle que la fiabilisation des données cadastrales n’aura de pertinence que si elle s’accompagne d’une révision générale des valeurs locatives. De même, la généralisation de l’outil de détection des fraudes Foncier innovant (cf. III du présent rapport d’information), censé repérer les constructions non assujetties (principalement les piscines), met également en évidence le retard considérable pris dans l’actualisation de ces bases.
 
 <!-- p. 41 -->
-<!-- entete-page: — 41 — -->
 
 La revendication d’une révision générale des valeurs locatives a d’ailleurs été défendue à plusieurs reprises lors des auditions, notamment par l’Association des maires de France et des présidents d’intercommunalités (AMF), Intercommunalités de France, France Urbaine ainsi que les organisations syndicales.
 
@@ -1158,7 +1120,6 @@ Comme le recommande la Cour des comptes (3), les rapporteurs souhaitent que soie
 (1) Article 146 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020. (2) Article 106 de la loi n° 2022-1726 du 30 décembre 2022 de finances pour 2023. (3) Cour des comptes, Les taxes foncières : exercices 2016-2021, op. cit.
 
 <!-- p. 42 -->
-<!-- entete-page: — 42 — -->
 
 Proposition n° 7 – Mettre à disposition des collectivités territoriales les données relatives aux valeurs locatives cadastrales actualisées des locaux d’habitation.
 
@@ -1175,7 +1136,6 @@ Proposition n° 8 – Mettre en œuvre la première actualisation sexennale des 
 JO le 22 février 2024). (4) Réponses au questionnaire adressé à la DGFiP.
 
 <!-- p. 43 -->
-<!-- entete-page: — 43 — -->
 
 II.  LA DÉMATÉRIALISATION DES OBLIGATIONS DÉCLARATIVES : LE
 
@@ -1192,7 +1152,6 @@ GMBI doit ainsi permettre à l’administration d’améliorer l’information f
 Si GMBI est donc nécessaire à la meilleure gestion de la fiscalité locale, son lancement en 2023 auprès des contribuables s’est opéré de manière trop précipitée et a manifestement manqué de pédagogie en direction des propriétaires soumis à de nouvelles obligations déclaratives.
 
 <!-- p. 44 -->
-<!-- entete-page: — 44 — -->
 
 Ces dysfonctionnements ont provoqué l’émission d’avis d’imposition erronés, alimentant la confusion des usagers et provoquant une surcharge de travail conséquente pour les agents de la DGFiP concernés.
 
@@ -1219,7 +1178,6 @@ Le projet GMBI a été lancé en 2018 avant d’être institué par la loi de fi
 (1) Les dégrèvements au titre de 2024 s’appuient sur des données arrêtées au 5 mai 2025. (2) Article 16 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020 codifié à l’article 1418 du code général des impôts.
 
 <!-- p. 45 -->
-<!-- entete-page: — 45 — -->
 
 - le transfert de la liquidation des taxes d’urbanisme à la DGFiP (1) à compter du 1er septembre 2022 ;
 
@@ -1246,7 +1204,6 @@ Le transfert est assorti du décalage de la date d’exigibilité de la totalit�
 (1) Cette question est traitée dans la partie IV du présent rapport. (2) Propriétaires de locaux ou titulaires d’un droit réel. (3) Avant l’offre de déclaration dématérialisée, une offre de consultation des éléments caractéristiques des biens bâtis avait même été proposée dès août 2021 aux propriétaires pour l’ensemble des informations identifiées dans la base documentaire cadastrale. (4) Et non plus 12 mois après la délivrance de l’autorisation d’urbanisme. Voir la partie IV pour plus de détails.
 
 <!-- p. 46 -->
-<!-- entete-page: — 46 — -->
 
 Cette convergence a ainsi permis d’ouvrir à l’usager, via GMBI, un parcours unique et accompagné de déclaration des informations nécessaires à la fois pour l’évaluation foncière de son bien et pour l’émission de ses taxes d’urbanisme.
 
@@ -1269,7 +1226,6 @@ Cette modernisation consiste donc à automatiser la mise à jour des locaux en s
 (1) L’article 106 de la loi n° 2022-1726 du 30 décembre 2022 de finances pour 2023 prévoit que la prise en compte des résultats de la RVLLH dans les rôles d’imposition est en conséquence reportée à 2028. (2) La question de la RVLLH est traitée dans la partie I du présent rapport.
 
 <!-- p. 47 -->
-<!-- entete-page: — 47 — -->
 
 en temps réel sont ainsi censées contribuer à l’amélioration de la qualité des bases de la DGFiP et à la fiabilisation de la taxation.
 
@@ -1290,7 +1246,6 @@ Après une phase d’élaboration visant à préparer les modules et à assurer 
 - enfin, le 18 janvier 2023 a marqué l’ouverture du module de GMBI permettant aux propriétaires de procéder en ligne à la déclaration obligatoire de la (1) Sur les 34 millions de propriétaires, 24,8 millions de personnes morales ou physiques sont soumis à l’obligation déclarative du fait des indivisions selon la Cour des comptes. (2) Depuis la réforme des taxes d’urbanisme mise en œuvre à compter du 1er septembre 2022, les déclarations foncières et de taxes d’urbanisme ont lieu à l’achèvement des constructions et des aménagements.
 
 <!-- p. 48 -->
-<!-- entete-page: — 48 — -->
 
 situation d’occupation de leurs biens immobiliers en vue, le cas échéant, d’une taxation à la THRS, la THLV et la TLV. Cette obligation déclarative devait initialement être réalisée au plus tard le 30 juin 2023. Toutefois, face aux difficultés rencontrées lors du déploiement de GMBI (voir infra), la fin de l’obligation déclarative a été repoussée plusieurs fois jusqu’au 10 août 2023.
 
@@ -1323,7 +1278,6 @@ En dépit de certaines actions de communication menées en amont du lancement du
 (1) Se référer au IV du présent rapport.
 
 <!-- p. 49 -->
-<!-- entete-page: — 49 — -->
 
 insuffisamment anticipés se sont ajoutés à ces premières défaillances et ont organisé les conditions d’une campagne déclarative 2023 très difficile.
 
@@ -1346,7 +1300,6 @@ Le PAS avait ainsi pu bénéficier de fortes impulsions politiques plusieurs foi
 (1) Missionnées par une lettre du 9 octobre 2019, l’inspection générale de l’environnement et du développement durable (IGEDD) et l’inspection générale des finances (IGF) ont rendu en mars 2020 leur rapport relatif aux conditions de mise en œuvre du transfert de la liquidation de la taxe d’aménagement à la DGFiP. (2) Op. cit. (3) Cour des comptes, La mise en œuvre du prélèvement à la source, 2021.
 
 <!-- p. 50 -->
-<!-- entete-page: — 50 — -->
 
 A contrario, le projet GMBI a souffert de l’absence de portage politique fort et s’est caractérisé par une gouvernance complexe et diffuse. Ainsi que l’a relevé la Cour des comptes, la maîtrise d’ouvrage (MOA) et la maîtrise d’œuvre (MOE) du projet ont été assurées par des équipes différentes des services du cadastre, des particuliers et de l’informatique au sein de la DGFiP. Le portage stratégique du projet a par ailleurs été uniquement confié au niveau des chefs de service alors que la direction générale exerçait directement ce portage pour le PAS. Le positionnement hiérarchique insuffisamment élevé du portage stratégique a fragilisé la coordination des différents bureaux et a retardé le déploiement de GMBI.
 
@@ -1365,7 +1318,6 @@ Ces actions de communication ont permis de commencer à faire connaître GMBI. A
 (1) L’évolution du coût du projet GMBI est plus précisément abordée infra.
 
 <!-- p. 51 -->
-<!-- entete-page: — 51 — -->
 
 La campagne de déclaration de la situation d’occupation sur GMBI, censée avoir lieu au cours du premier semestre 2023, a mené à de nouvelles actions de communication de la part de la DGFiP.
 
@@ -1394,12 +1346,10 @@ Les premières relances au format papier ne sont ainsi intervenues qu’entre le
 La campagne de communication n’a par ailleurs pas réussi à faire comprendre simplement aux propriétaires la nature de leur obligation déclarative, qui ne portait que sur la situation d’occupation des biens immobiliers. Beaucoup de propriétaires se sont en effet concentrés sur le descriptif des locaux auquel ils avaient désormais accès, ce qui a conduit à des réticences à réaliser la démarche déclarative et à beaucoup de sollicitations des services fonciers (voir infra).
 
 <!-- p. 52 -->
-<!-- entete-page: — 52 — -->
 
 En effet, les éléments retenus par les services fiscaux et par les particuliers pour caractériser leurs biens immobiliers diffèrent, ce qui a été source de nombreuses incompréhensions. En particulier, la notion de « surface » varie selon ce qui est considéré :
 
 <!-- p. 53 -->
-<!-- entete-page: — 53 — -->
 
 Source : DDFiP du Puy-de-Dôme.
 
@@ -1416,7 +1366,6 @@ v.  Une déclaration trop complexe pour les grands comptes
 Au moment de la campagne déclarative, les personnes physiques et morales propriétaires de plus de 200 biens – s’élevant à environ 3 500 personnes – ont dû réaliser une déclaration spécifique en raison de la nature de leur patrimoine via un mode opératoire particulier par dépôt de fichier.
 
 <!-- p. 54 -->
-<!-- entete-page: — 54 — -->
 
 Cette modalité déclarative a également rencontré de nombreuses difficultés du fait d’une mise à disposition très tardive du dispositif technique de dépôt de fichier, de la complexité pour remplir le fichier ainsi que de règles de gestion restrictives qui conduisaient au rejet total du fichier dès qu’une ligne était en erreur.
 
@@ -1439,7 +1388,6 @@ Ces solutions se sont trouvées rapidement limitées en raison de l’afflux de 
 (1) Numéro national : 0 809 401 401 (service gratuit + prix d'un appel), du lundi au vendredi de 8 h 30 à 19 h. (2) Dématérialisation des services publics : trois ans après, où en est-on ?, Défenseur des droits, 2022.
 
 <!-- p. 55 -->
-<!-- entete-page: — 55 — -->
 
 En outre, les propriétaires occupants sont en moyenne plus âgés que les locateurs. Or, l’illectronisme touche plus particulièrement les populations âgées : 61,9 % des 75 ans ou plus et 24,2 % des 60-74 ans contre 5,9 % pour les 40-59 ans et 4,3 % pour les 25-39 ans selon l’Insee (1).
 
@@ -1460,7 +1408,6 @@ Ainsi, parmi les 71,4 millions de locaux, 55,2 millions ont été déclarés ent
 (1) Insee Première, n° 1953, juin 2023. (2) Communiqué de presse de la DGFiP en date du 23 juin 2023.
 
 <!-- p. 56 -->
-<!-- entete-page: — 56 — -->
 
 iii.  Des erreurs manifestes dans l’émission des avis d’imposition
 
@@ -1483,7 +1430,6 @@ Les services fiscaux, qui peuvent être contactés par les citoyens au moyen de 
 (1) « Taxe d'habitation : les avis erronés pleuvent sur les contribuables », Les Échos, 22 novembre 2023.
 
 <!-- p. 57 -->
-<!-- entete-page: — 57 — -->
 
 À cet égard, les rapporteurs souhaitent souligner le professionnalisme et l’engagement des agents de la DGFiP et de ses services déconcentrés qui ont répondu consciencieusement aux très nombreuses demandes des propriétaires.
 
@@ -1515,7 +1461,6 @@ IMMOBILIERS » (*)
 Par la suite, au moment de l’émission des avis d’imposition de THRS, de TLV et de THLV à l’automne 2023, les redevables ont sollicité des explications sur leur imposition ou ont formulé des réclamations contentieuses.
 
 <!-- p. 58 -->
-<!-- entete-page: — 58 — -->
 
 Au titre de la THRS, de la TLV et de la THLV, 901 937 demandes d’information et réclamations ont ainsi été adressées, en 2023, via la messagerie e-contact contre 652 248 en 2022, soit une hausse de 38 % en un an. Il s’agit d’une augmentation d’autant plus importante qu’en 2022 des contentieux et des sollicitations portaient également sur la THRP qui restait en partie due pour 20 % des foyers.
 
@@ -1561,7 +1506,6 @@ Face à cette surcharge de travail, les organisations syndicales ont confié aux
 Si ces sollicitations sont impossibles à chiffrer, la DGFiP assurant ne pas dénombrer les accueils physiques de manière exhaustive, les rapporteurs ont pu recueillir les témoignages d’agents de la DGFiP faisant état de files d’attente conséquentes et de quelques signalements d’incidents physiques dans les centres d’accueil.
 
 <!-- p. 59 -->
-<!-- entete-page: — 59 — -->
 
 À cet égard, les rapporteurs souhaitent souligner que les espaces France services permettent également de répondre à certaines des questions fiscales des contribuables. Si les agents de France services ne peuvent assurer le même degré de technicité que les DRDFiP, il s’agit toutefois d’un moyen utile de désengorgement des accueils physiques des services fiscaux. Il convient ainsi de renforcer la formation des agents qui y travaillent.
 
@@ -1578,7 +1522,6 @@ Il convient également d’ajouter au coût total du projet les mesures d’urge
 (1) Chiffre fourni par la Cour des comptes. (2) Cour des comptes, « Gérer mes biens immobiliers » Une campagne 2023 chaotique aux très lourdes conséquences financières pour l’État, Rapport public thématique, janvier 2025. (3) Coût estimé en mai 2024 par l’outil Mareva (« Méthode d’analyse et de remontée de la valeur ») qui permet d’analyser la valeur des projets SI de l’État.
 
 <!-- p. 60 -->
-<!-- entete-page: — 60 — -->
 
 Ces mesures ont pris la forme de recrutements exceptionnels :
 
@@ -1607,7 +1550,6 @@ Une partie de ces dégrèvements traduisent les ressauts de THRS, de THLV et de 
 Les dégrèvements de fiscalité sont opérés à l’appui d’une réclamation contentieuse transmise par la personne qui conteste son imposition. Les dégrèvements ne sont donc pas, en principe, opérés automatiquement.
 
 <!-- p. 61 -->
-<!-- entete-page: — 61 — -->
 
 Seule la situation des enfants mineurs taxés à tort au titre de la THRS a donné lieu à un dégrèvement d’office sans réclamation préalable de leurs parents. 16 500 dégrèvements d’office ont ainsi été opérés pour une valeur totale de 15 millions d’euros.
 
@@ -1632,7 +1574,6 @@ Le délai de réclamation contentieuse s’achève le 31 décembre de l’année
 En 2023, le nombre de dégrèvements de THRS s’est élevé à plus de 960 000, soit un doublement par rapport à 2022. Les montants de THRS dégrevés ont, eux, été presque multipliés par trois, passant de 377 millions d’euros en 2022 à 1,067 milliard d’euros en 2023 (+ 183 %). Le montant des dégrèvements de THRS représentait ainsi en 2023 plus d’un quart (26,8 %) du produit de cet impôt contre 12,7 % en 2022.
 
 <!-- p. 62 -->
-<!-- entete-page: — 62 — -->
 
 Cette augmentation considérable des montants dégrevés est directement liée aux dysfonctionnements rencontrés lors du déploiement de GMBI. En effet, la hausse des montants dégrevés est proportionnellement bien plus importante que celle du montant recouvré de THRS du fait de l’évolution des bases et des taux (+ 183 % contre + 34 %). L’augmentation différenciée des montants recouvrés et des montants dégrevés illustre ainsi l’importance des ressauts de THRS dus aux erreurs des avis d’imposition émis.
 
@@ -1662,7 +1603,6 @@ La TLV est affectée au budget général de l’État. L’assiette est la valeu
 (1) C’est-à-dire qu’ils possèdent des éléments de confort minimum (installation électrique, eau courante, équipements sanitaires…). (2) Article 74 de la loi n° 2022-1726 du 30 décembre 2022 de finances pour 2023.
 
 <!-- p. 63 -->
-<!-- entete-page: — 63 — -->
 
 34 % à compter de la deuxième année (1). La TLV s’applique seulement dans les communes incluses dans un périmètre (ou zonage) défini par deux critères cumulatifs :
 
@@ -1685,7 +1625,6 @@ Plusieurs situations peuvent donner lieu à un dégrèvement de TLV ou de THLV :
 (1) Auparavant, les taux s’élevaient respectivement à 12,5 % la première année d’imposition et 25 % à partir de la deuxième année. (2) Article 73 de la loi n° 2022-1726 du 30 décembre 2022 de finances pour 2023. (3) Décret n° 2023-822 du 25 août 2023. La liste des communes en application des nouveaux critères figure en annexe au décret.
 
 <!-- p. 64 -->
-<!-- entete-page: — 64 — -->
 
 - le logement se trouve vacant indépendamment de la volonté de son propriétaire ;
 
@@ -1719,7 +1658,6 @@ Les montants de THLV et de TLV dégrevés ont augmenté encore plus fortement, p
 (*) Situation au 5 mai 2025. Source : DGFiP
 
 <!-- p. 65 -->
-<!-- entete-page: — 65 — -->
 
 ÉVOLUTION DU NOMBRE D’AVIS ET DE DÉGRÈVEMENTS DE TLV ET MONTANTS MIS EN
 
@@ -1751,7 +1689,6 @@ La DGFiP a ainsi indiqué que le calcul des bases prévisionnelles d’impositio
 (1) La TLV est pour sa part affectée au budget général de l’État. (2) Article 1407 ter du CGI.
 
 <!-- p. 66 -->
-<!-- entete-page: — 66 — -->
 
 L’État a ainsi pris à sa charge 1,4 milliard d’euros de dégrèvement de THRS, de THLV et de TLV au titre de l’année 2023, soit 179 % de plus qu’en 2022.
 
@@ -1787,7 +1724,6 @@ Celle-ci a été d’une ampleur moindre que celle de 2023 car elle ne visait qu
 (1) Sur le site gouvernemental « Services publics + » disponible à l’adresse suivante : https://www.plus.transformation.gouv.fr/consulter-experiences?combine=gmbi&reponse=All&organisme=All&organisme_label=&thematic=All&date=All (2) Le détail du plan figure en annexe 1 du rapport.
 
 <!-- p. 67 -->
-<!-- entete-page: — 67 — -->
 
 Les montants des dégrèvements de THRS, de THLV et de TLV demeurent néanmoins à des niveaux élevés en 2024, malgré une baisse notable par rapport à 2023, ce qui conduit les rapporteurs à formuler des recommandations complémentaires au plan d’action auquel ils souscrivent par ailleurs.
 
@@ -1816,7 +1752,6 @@ i.  Un tiers des actions réalisées
 Les actions les plus urgentes ont ainsi été mises en œuvre rapidement en vue de la campagne 2024, à l’instar de la mise à disposition d’un formulaire « papier » (effectif depuis mars 2024) et de l’instauration d’un accusé de réception et d’une déclaration au format PDF dès la fin 2023. Le parcours déclaratif a été amélioré, en y clarifiant les notions de résidence secondaire et de local vacant (avril 2024), distinction mal comprise à l’origine de nombreuses erreurs de déclaration.
 
 <!-- p. 68 -->
-<!-- entete-page: — 68 — -->
 
 Le parcours déclaratif des grands comptes a été particulièrement ciblé du fait d’un taux de déclaration bien plus faible que pour l’ensemble des déclarations lors de la campagne 2023. Un outil d’aide à l’assistance nommé Vivaldi a été développé et diffusé à partir d’avril 2024 à destination des agents. Le fichier grands comptes a été simplifié pour faciliter son intégration.
 
@@ -1839,7 +1774,6 @@ Parmi les chantiers encore en cours, les rapporteurs souhaitent insister sur l�
 En particulier, il est nécessaire de permettre la visualisation de l’espace GMBI d’un usager par l’agent qui traite sa demande. Cette impossibilité a profondément complexifié le rôle des agents lors de la campagne déclarative 2023, incapables de comprendre la situation des contribuables venus demander leur assistance.
 
 <!-- p. 69 -->
-<!-- entete-page: — 69 — -->
 
 De même, le processus de mise à jour des modules de formation n’est pas encore abouti alors que les agents déplorent une complexité importante dans la gestion de certains cas (SCI immobilières, résidences étudiantes, établissements d’hébergement pour personnes âgées dépendantes, baux à construction, crédit-bail…).
 
@@ -1864,7 +1798,6 @@ Suite à l’adoption de cette mesure dans le cadre de la loi de finances pour 2
 (1) Article 115 de la loi n° 2025-127 du 14 février 2025 de finances pour 2025.
 
 <!-- p. 70 -->
-<!-- entete-page: — 70 — -->
 
 Source : DGFiP.
 
@@ -1879,7 +1812,6 @@ Le maintien de la THRS sur ce genre de locaux s’explique par la suppression de
 Cette situation, fort peu comprise et mal acceptée par les contribuables, engendrait par ailleurs des difficultés opérationnelles. Ainsi, la distinction entre des locaux non imposables, comme les salles de classes des établissements d’enseignement privé, et ceux qui le sont, comme les salles de professeurs, a conduit à des complexités de gestion et à de nombreuses réclamations.
 
 <!-- p. 71 -->
-<!-- entete-page: — 71 — -->
 
 Cette solution de rationalisation et de simplification, dont le coût est estimé à 85 millions d’euros par an pour l’État (1), doit contribuer à simplifier le recouvrement de la THRS et à diminuer les contestations et dégrèvements prononcés.
 
@@ -1902,7 +1834,6 @@ Au total, entre le 1er janvier 2023 et le 17 septembre 2024, 86,5 % des locaux o
 (1) La perte de recettes pour les collectivités est compensée par un prélèvement sur les recettes de l’État, évalué à 85 millions d’euros à l’article 122 de la loi de finances pour 2025. (2) Un local déclaré au cours de la campagne 2023 peut faire l’objet d’une nouvelle déclaration en 2024 en cas changement de la situation d’occupation.
 
 <!-- p. 72 -->
-<!-- entete-page: — 72 — -->
 
 ÉVOLUTION DU TAUX DE DÉCLARATION D’OCCUPATION DES LOCAUX À L’ISSUE DE LA
 
@@ -1959,7 +1890,6 @@ Si le taux de défaillance déclarative s’est ainsi nettement réduit, il deme
 La campagne 2024 a également permis un retour à un volume plus acceptable des sollicitations dont ont fait l’objet les agents de la DGFiP. De l’avis des organisations syndicales comme de la DGFiP elle-même, les sollicitations des usagers concernant GMBI et la campagne des avis de TH ont connu en 2024 une baisse significative par rapport à 2023, estimée à - 63 % par la DGFiP tous canaux confondus (guichet, appels téléphoniques et e-contacts via la messagerie sécurisée).
 
 <!-- p. 73 -->
-<!-- entete-page: — 73 — -->
 
 Cette baisse s’explique d’abord par le passage d’une campagne 2023 d’amorçage dirigée vers l’ensemble des propriétaires à une campagne plus ciblée en 2024, où seuls les changements de situation devaient être signalés à l'administration fiscale, tarissant mécaniquement le volume des questions.
 
@@ -1990,7 +1920,6 @@ De ce fait, les montants mis en recouvrement entre 2023 et 2024 opèrent une tra
 peuvent majorer leur THRS d’un pourcentage compris entre 5 % et 60 %.
 
 <!-- p. 74 -->
-<!-- entete-page: — 74 — -->
 
 ÉVOLUTION DES MONTANTS DE THRS, DE TLV ET DE THLV MIS EN RECOUVREMENT
 
@@ -2052,7 +1981,6 @@ Les dégrèvements au titre de l’année 2024 ne sont toutefois pas encore tous
 [^1]: 1 000
 
 <!-- p. 75 -->
-<!-- entete-page: — 75 — -->
 
 baisse de 23 % (passant de 827 à 635 millions d’euros), confirmant la tendance à la baisse des dégrèvements au titre de la THRS 2024. De même, le nombre de contentieux diminue de 37 % entre ces deux périodes.
 
@@ -2085,7 +2013,6 @@ Au total, au 5 mai 2025, les montants dégrevés des trois taxes au titre de 202
 (1) L’appréciation du caractère volontaire ou non de la vacance relève essentiellement de circonstances de fait, le contribuable devant prouver qu'il a effectué toutes les démarches nécessaires pour vendre ou louer son logement vacant ou que l'immeuble ne peut pas être occupé dans des conditions normales. Le caractère involontaire de la vacance ne peut être présumé par l'administration.
 
 <!-- p. 76 -->
-<!-- entete-page: — 76 — -->
 
 la THRS, qui connaît une nette amélioration dans son recouvrement, et des taxes relatives aux logements vacants, dont les dégrèvements s’affichent en forte hausse.
 
@@ -2104,7 +2031,6 @@ Les propriétaires ont été par ailleurs particulièrement décontenancés par 
 Cet engorgement s’est trouvé renforcé par l’absence de compétence des agents des SIP en matière de cadastre. Or, beaucoup de sollicitations des propriétaires pendant la campagne de déclaration d’occupation 2023 concernaient non pas l’occupation mais l’identification des biens. Les agents se sont ainsi trouvés d’autant plus débordés qu’ils ne bénéficiaient pas de l’accès usager sur l’outil GMBI. Les rapporteurs souhaitent donc un renforcement de la pédagogie de la plateforme GMBI ainsi que de la formation et des pouvoirs des agents des SIP pour éviter les engorgements observés en 2023.
 
 <!-- p. 77 -->
-<!-- entete-page: — 77 — -->
 
 Proposition n° 13 : Renforcer l’harmonisation des définitions utilisées pour caractériser les biens immobiliers et améliorer la pédagogie des termes employés à cette fin dans l’espace GMBI à destination des propriétaires.
 
@@ -2113,7 +2039,6 @@ Proposition n° 14 : Permettre aux agents des services d’impôts des particuli
 Proposition n° 15 : Mettre en place des formations adaptées aux agents des SIP sollicités afin qu’ils puissent répondre de manière adéquate aux questions des usagers concernant leurs biens immobiliers.
 
 <!-- p. 79 -->
-<!-- entete-page: — 79 — -->
 
 III.  FONCIER INNOVANT : UN PROJET DONT L’ÉVALUATION EST POSITIVE
 
@@ -2138,7 +2063,6 @@ Le Foncier innovant est un projet qui permet de faciliter le contrôle de potent
 Concrètement, des algorithmes extraient les contours des constructions des photographies prises par la flotte aérienne de l’Institut national de l’information géographique et forestière (IGN). En effet, cet établissement public est chargé de « réaliser et renouveler périodiquement la couverture en imagerie aérienne ou satellitaire de l’ensemble du territoire national » (1). À ce titre, l’IGN photographie, par avion, la totalité du pays à une résolution de 25 centimètres tous les trois ans (2).
 
 <!-- p. 80 -->
-<!-- entete-page: — 80 — -->
 
 Une fois ces données extraites, un traitement informatique effectue une comparaison entre les informations fournies par l’IA à partir des prises de vues de l’IGN et des déclarations des propriétaires, le but étant de recenser les anomalies entre les données dont l’administration fiscale a connaissance et ce que le Foncier innovant est susceptible de lui révéler.
 
@@ -2157,7 +2081,6 @@ Pour les rapporteurs, le Foncier innovant permet aussi d’assurer l’égalité
 - Le Foncier innovant a d’abord fait l’objet d’une expérimentation à compter de l’automne 2021, dont l’objectif était la détection des piscines non (1) Décret n° 2011-1371 du 27 octobre 2011 relatif à l’Institut national de l’information géographique et forestière. (2) Ces prises de vues sont publiques et consultables sur le site internet www.geoportail.gouv.fr. (3) Réponses au questionnaire adressé à la DGFiP.
 
 <!-- p. 81 -->
-<!-- entete-page: — 81 — -->
 
 imposées – l’un des principaux cas de figure de construction non déclarée (1). Cette expérimentation s’est déroulée dans neuf départements : Alpes-Maritimes, Ardèche, Bouches-du-Rhône, Maine-et-Loire, Morbihan, Rhône, Haute-Savoie, Var et Vendée. Ces territoires concentrent environ 20 % des piscines imposées en métropole.
 
@@ -2178,7 +2101,6 @@ Concernant les départements et régions d’outre-mer (DROM), le recours au Fon
 (1) L’article 324 L de l’annexe III du CGI précise que les piscines privées constituent des éléments de pur agrément appartenant à la catégorie des dépendances bâties. (2) En effet, l’article 1508 du CGI précise que « les cotisations afférentes à ces rehaussements sont calculées d’après les taux en vigueur pour l’année en cours. Sans pouvoir être plus que quadruplées, elles sont multipliées [par] le nombre d’années écoulées ». (3) Corse-Matin, « Piscines non déclarées en Corse, une première vague à 600 000 € », 20 juin 2023.
 
 <!-- p. 82 -->
-<!-- entete-page: — 82 — -->
 
 prise en compte des difficultés techniques propres à ces territoires. En effet, la DGFiP évoquait « la spécificité de certains bâtis, notamment comme les toits bleus, induisant des cas particuliers que l’algorithme a dû apprendre à ne pas identifier comme des piscines » (1). D’après elle, ces problèmes ont été résolus et ont permis l’utilisation du Foncier innovant à partir de la fin de l’année 2024.
 
@@ -2201,7 +2123,6 @@ Dans un rapport de la délégation à la prospective du Sénat (3), les sénateu
 (1) Réponses au questionnaire adressé à la DGFiP. (2) Rapport annuel de performances de la mission Gestion des finances publiques annexé au projet de loi relatif aux résultats de la gestion et portant approbation des comptes de l’année 2024. (3) Sénat, rapport d’information de la délégation à la prospective « IA, impôts, prestations sociales et lutte contre la fraude », M. Didier Rambaud et Mme Sylvie Vermeillet, avril 2024.
 
 <!-- p. 83 -->
-<!-- entete-page: — 83 — -->
 
 B.  UNE UTILISATION PROMISE À UNE EXTENSION QUI NÉCESSITERA DU
 
@@ -2226,7 +2147,6 @@ Au regard de la propension importante de l’algorithme à relever des élément
 (1) Réponses au questionnaire adressé à la DGFiP.
 
 <!-- p. 84 -->
-<!-- entete-page: — 84 — -->
 
 en se consacrant à des tâches à plus grande valeur ajoutée ». C’est également l’analyse de France Urbaine qui considère que « l’appréciation de ce dispositif ne doit pas se faire “dans l’absolu” mais au regard de ce que la mise en œuvre de moyens budgétaires identiques aurait permis par la voie traditionnelle de contrôles “physiques” ». Les rapporteurs sont également de cet avis.
 
@@ -2245,7 +2165,6 @@ Comme indiqué supra, les autres objectifs du projet, notamment la détection de
 (1) www.impots.gouv.fr: « J’installe une piscine, y a-t-il une incidence sur mes impôts locaux ? »
 
 <!-- p. 85 -->
-<!-- entete-page: — 85 — -->
 
 Proposition n° 17 – Remettre un rapport au Parlement sur le bilan du Foncier innovant à l’issue de la première campagne de recouvrement des impôts locaux.
 
@@ -2278,7 +2197,6 @@ Avant même la mise en place du Foncier innovant, les effectifs des géomètres 
 (1) Décret n° 2010-983 du 26 août 2010 portant statut particulier du corps des géomètres-cadastreurs des finances publiques. (2) Un document d’arpentage permet de constater tout changement de limite de propriété par suite de division, de lotissement ou de partage. (3) Mme Pauline Gourlet est chercheuse en psychologie cognitive, en ergonomie et en sociologie. Elle est spécialisée dans la conception des systèmes d’information.
 
 <!-- p. 86 -->
-<!-- entete-page: — 86 — -->
 
 représentaient 1 156 équivalents temps plein (ETP) (1). Dix ans plus tard, le corps ne comprenait plus que 816 ETP, soit une réduction de 29,4 %.
 
@@ -2319,7 +2237,6 @@ Les rapporteurs considèrent que ces inquiétudes sur l’évolution du métier 
 (1) Réponses au questionnaire adressé à la DGFiP.
 
 <!-- p. 87 -->
-<!-- entete-page: — 87 — -->
 
 Le recours à l’IA pour accélérer et perfectionner la mise à jour des plans cadastraux rappelle également que les définitions juridiques des surfaces employées en fonction des usages nécessitent d’être harmonisées. Cette problématique a déjà été évoquée au sujet de GMBI.
 
@@ -2328,7 +2245,6 @@ Proposition n° 18 – Engager une réflexion sur les modalités d’harmonisati
 Les rapporteurs précisent qu’il s’agit là d’une mesure de simplification essentielle.
 
 <!-- p. 88 -->
-<!-- entete-page: — 88 — -->
 
 IV.  LE TRANSFERT DE LA LIQUIDATION DES TAXES D’URBANISME À LA
 
@@ -2349,7 +2265,6 @@ Les rapporteurs souhaitent donc alerter tant la DGFiP que les élus locaux sur l
 (1) Loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021. (2) Le ministère de la transition écologique et de la cohésion des territoires (MTECT) s’intitule depuis décembre 2024 « ministère de la transition écologique, de la biodiversité, de la forêt, de la mer et de la pêche ». Pour des raisons de compréhension, seuls le terme « ministère de la transition écologique » et son acronyme MTE seront utilisés dans ce rapport. (3) Ordonnance n° 2022-883 du 14 juin 2022 relative au transfert à la direction générale des finances publiques de la gestion de la taxe d'aménagement et de la part logement de la redevance d'archéologie préventive. (4) En particulier le décret n° 2022-1102 du 1er août 2022 fixant les modalités et la date du transfert de la gestion de la taxe d’aménagement et de la part logement de la redevance d’archéologie préventive aux services de la direction générale des finances publiques.
 
 <!-- p. 89 -->
-<!-- entete-page: — 89 — -->
 
 A.  DES TAXES D’URBANISME DONT LA LIQUIDATION EST TRANSFÉRÉE
 
@@ -2380,7 +2295,6 @@ Cette taxe est composée de plusieurs parts (3).
 (1) Il existe également, pour les locaux situés en Île-de-France, une taxe sur la création de locaux à usage de bureaux, de locaux commerciaux et de locaux de stockage (TCBCS) considérée comme une taxe d’urbanisme mais non traitée dans cette section car n’étant pas liquidée par la DGFiP. (2) Article 111 de la loi n° 2025-127 du 14 février 2025 de finances pour 2025. (3) Article 1635 quater A du CGI.
 
 <!-- p. 90 -->
-<!-- entete-page: — 90 — -->
 
 - de plein droit, sauf renonciation expresse des collectivités bénéficiaires, dans les communes dotées d’un plan local d’urbanisme (PLU) ou d’un plan d’occupation des sols, dans les communautés urbaines, les métropoles – à l’exception de celle du Grand Paris – et la métropole de Lyon ;
 
@@ -2405,7 +2319,6 @@ Le fait générateur de la taxe est, selon le cas, la date de délivrance de l�
 (1) La liste des objectifs poursuivis par les collectivités en matière d’urbanisme est détaillée à l’article L.101-2 du code de l’urbanisme. (2) Article L. 331-3 du code de l’urbanisme. (3) Article 1639 A bis du CGI.
 
 <!-- p. 91 -->
-<!-- entete-page: — 91 — -->
 
 procès-verbal, la date d’achèvement des constructions ou des aménagements en cause (1).
 
@@ -2446,7 +2359,6 @@ L’ensemble des exonérations de plein droit ou facultatives est précisé à l
 (1) Article 1635 quater F du CGI.
 
 <!-- p. 92 -->
-<!-- entete-page: — 92 — -->
 
 # b. Assiette
 
@@ -2467,7 +2379,6 @@ Sur délibération motivée, ce taux peut être porté jusqu’à 20 % dans cert
 (1) Article 1635 quater H du CGI. (2) Décret n° 2024-496 du 30 mai 2024 portant incorporation au code général des impôts de divers textes modifiant et complétant certaines dispositions de ce code. (3) Article 1635 quater I du CGI. (4) Article 1635 quater J du CGI. (5) Article 1635 quater L du CGI.
 
 <!-- p. 93 -->
-<!-- entete-page: — 93 — -->
 
 urbains, de renforcer la biodiversité ou de développer l'usage des transports collectifs (1).
 
@@ -2492,7 +2403,6 @@ Les DDTM demeurent quant à elles compétentes pour traiter, jusqu’à apuremen
 (1) Article 1635 quater N du CGI. (2) Article 1635 quater M du CGI. (3) Ainsi qu’aux procès-verbaux établis après cette date constatant l’achèvement de constructions ou d’aménagements sans autorisation ou en infraction aux obligations résultant d’une autorisation d’urbanisme initiale dont la demande a été déposée après le 1er septembre 2022 ou d’une autorisation d’urbanisme s’y rattachant. Ces dispositions sont prévues par le décret n° 2022-1102 du 1er août 2022 fixant les modalités et la date du transfert de la gestion de la taxe d'aménagement et de la part logement de la redevance d'archéologie préventive aux services de la direction générale des finances publiques.
 
 <!-- p. 94 -->
-<!-- entete-page: — 94 — -->
 
 concerne l’émission des titres de perception faisant suite à des permis modificatifs et transferts de permis déposés après le 1er septembre 2022 se rapportant à une demande d’autorisation d’urbanisme initiale déposée avant cette date (1).
 
@@ -2521,7 +2431,6 @@ Ce changement permet d’aligner l’obligation déclarative en matière de taxe
 (1) Sont également transférés depuis le 1er janvier 2025 les dossiers pour lesquels l’émission des titres fait suite à des procès-verbaux constatant l'achèvement de constructions ou d'aménagements en infraction aux obligations résultant d'une autorisation d'urbanisme dont la demande a été déposée avant le 1er septembre 2022. (2) Article 1635 quater G du CGI. (3) La date de réalisation définitive des opérations s’entendant au sens du I de l’article 1406 du CGI.
 
 <!-- p. 95 -->
-<!-- entete-page: — 95 — -->
 
 Il s’agit donc de supprimer une partie des lourdeurs de gestion de cette taxe, en rapprochant la date de déclaration de la date de paiement, et en harmonisant le schéma de perception de cette taxe avec celui des taxes foncières.
 
@@ -2552,7 +2461,6 @@ En 2024, un montant total de 1,6 milliard d’euros a été liquidé pour cette 
 (1) Article 1647 du CGI. (2) Article 1679 octies du CGI. (3) Article 1635 quater S du CGI.
 
 <!-- p. 96 -->
-<!-- entete-page: — 96 — -->
 
 \2.  La redevance d’archéologie préventive
 
@@ -2581,7 +2489,6 @@ Le fait générateur de cette redevance est :
 - pour la composante « logement » de la RAP, le même que celui de la taxe d’aménagement, c’est-à-dire la délivrance de l’autorisation de construire ou d’aménager, la délivrance du permis modificatif, la naissance d’une autorisation tacite de construire ou d’aménager, la décision de non-opposition à une déclaration préalable ou, en cas de construction sans autorisation ou en infraction aux (1) Loi n° 2001-44 du 17 janvier 2001 relative à l’archéologie préventive. (2) Article 235 ter ZG du CGI. (3) Article L. 524-2 du code du patrimoine. (4) Il s’agit des constructions et aménagements mentionnés aux 1° à 4° et 8° à 11° du I de l'article 1635 quater D du CGI. (5) Article L. 524-3 du code du patrimoine. (6) Article L. 524-6 du code du patrimoine.
 
 <!-- p. 97 -->
-<!-- entete-page: — 97 — -->
 
 obligations résultant de l’autorisation de construire ou d’aménager, le procès-verbal constatant les infractions ;
 
@@ -2612,7 +2519,6 @@ Comme la taxe d’aménagement, la composante « logement » de la RAP était li
 (1) Article L. 524-4 du code du patrimoine. (2) Article L. 524-7 du code du patrimoine et article 1er de l’arrêté du 20 décembre 2024 portant fixation du taux de la redevance d'archéologie préventive.
 
 <!-- p. 98 -->
-<!-- entete-page: — 98 — -->
 
 taxe additionnelle à la taxe d’aménagement, dont elle partage le fait générateur, le champ d’application et, pour l’essentiel, les règles d’assiette.
 
@@ -2643,7 +2549,6 @@ Si ce schéma de transfert répond à une logique pertinente à laquelle souscri
 (1) Article L. 524-8 du code du patrimoine. (2) Données provenant du « Développement des opérations constatées au budget général » annexé au projet de loi relative aux résultats de la gestion et portant approbation des comptes de l’année 2024.
 
 <!-- p. 99 -->
-<!-- entete-page: — 99 — -->
 
 \1.  Le transfert à la DGFiP doit permettre des gains d’efficacité liés aux synergies créées et à un processus dématérialisé
 
@@ -2670,7 +2575,6 @@ De fait, l’omniprésence du circuit papier et la multiplicité des interlocute
 (DRIEA) qui est en charge de la liquidation de la taxe d’aménagement et de la composante « logement » de la RAP.
 
 <!-- p. 100 -->
-<!-- entete-page: — 100 — -->
 
 Ainsi, le fait que cette taxe soit acquittée 12 à 24 mois après la date de l’autorisation de construire entraînait nécessairement des annulations et des réductions de titres de perception. Après l’écoulement de ces délais, les autorisations d’urbanisme pouvaient également faire l’objet d’un transfert total ou partiel, conduisant à modifier l’identité du redevable et le montant taxable. Les projets pouvaient également être simplement abandonnés ou modifiés. Au total, l’évaluation préalable attachée au projet de loi de finances pour 2021 indique que les annulations et réductions de titres portaient annuellement sur des montants compris entre 230 et 240 millions d’euros. 8 % des titres émis étaient annulés.
 
@@ -2693,7 +2597,6 @@ Le rapport du CGEDD et de l’IGF estimait par ailleurs que cette réforme n’e
 La direction de l'habitat, de l'urbanisme et des paysages (DHUP), qui encadre le travail de liquidation des TU opéré par les DDTM, a en outre fait part aux rapporteurs de la pertinence d’un transfert de cette activité à la DGFiP. Elle considère en effet que la liquidation d’impôts demeurait une « curiosité », très « éloignée des missions traditionnellement dévolues aux DDTM ».
 
 <!-- p. 101 -->
-<!-- entete-page: — 101 — -->
 
 À terme, il est en effet souhaitable que le MTE n’exerce plus d’activités de gestion fiscale, celles-ci devant être concentrées au sein de la DGFiP pour une meilleure efficacité. De ce point de vue, les rapporteurs soutiennent la demande de la DHUP de transférer à la DGFiP la liquidation de la taxe sur la création de locaux à usage de bureaux, de locaux commerciaux et de locaux de stockage (TCBCS) qui continue d’être exercée par les agents du MTE en Île-de-France.
 
@@ -2718,7 +2621,6 @@ Il convient ici de rappeler brièvement leur utilité en s’appuyant sur les tr
 (1) « Surveillance Relance Foncière ».
 
 <!-- p. 102 -->
-<!-- entete-page: — 102 — -->
 
 DGFiP qui assure désormais la liquidation et le recouvrement des taxes d’urbanisme (1).
 
@@ -2741,7 +2643,6 @@ Les agents des DDTM collectent eux-mêmes les délibérations liées aux taxes d
 (1) Comme indiqué précédemment, les DDTM conservent la charge de liquider le « stock » des taxes d’urbanisme dont la demande d’autorisation d’urbanisme a été déposée avant le 1er septembre 2022 sans dépôt de permis modificatif ni de transfert de permis postérieur à cette date. (2) Délibérations des taxes annexes.
 
 <!-- p. 103 -->
-<!-- entete-page: — 103 — -->
 
 Ce nouvel outil ne prend en compte que les délibérations relatives aux taux, aux exonérations et aux abattements. Ainsi, les délibérations portant sur les reversements entre collectivités ne sont pas comptabilisées par Delta.
 
@@ -2764,7 +2665,6 @@ Le système d’information Surf se substitue à Lascot afin de permettre aux DR
 (1) Système d’information et de traitement automatisé des données élémentaires sur les logements et les locaux. (2) Gestion des locaux. (3) « Surveillance Relance Foncière ». (4) Gestion TU permet également de traiter le contentieux et les impositions correctives liés aux taxes d’urbanisme.
 
 <!-- p. 104 -->
-<!-- entete-page: — 104 — -->
 
 changements de consistance et d’affectation des propriétés bâties, permettant ainsi de recueillir auprès du propriétaire les informations nécessaires à l’évaluation de ses biens.
 
@@ -2787,7 +2687,6 @@ Dans ces deux situations, la DGFiP doit mener un long travail de pédagogie pour
 En outre, les usagers éloignés du numérique n’ont initialement pas pu déposer leur déclaration en format « papier ». Des imprimés s’appuyant sur la logique du parcours en ligne ont cependant été élaborés et diffusés par la suite.
 
 <!-- p. 105 -->
-<!-- entete-page: — 105 — -->
 
 L’amélioration progressive de ces outils une fois déployés soulève toutefois la question de la précocité de leur mise en place. Des phases d’expérimentation plus poussées auraient certainement permis d’analyser les difficultés constatées et d’y apporter des réponses.
 
@@ -2810,7 +2709,6 @@ L’organisation syndicale Solidaires Finances publiques estime quant à elle qu
 - Le module de GMBI dédié à la liquidation automatique des grands projets urbanistiques (supérieurs à 5 000 m²) n’a toujours pas été mis en place par la DGFiP qui estime qu’il devrait être opérationnel à compter de juillet 2025. Dans l’attente de ce développement informatique, les agents doivent traiter
 
 <!-- p. 106 -->
-<!-- entete-page: — 106 — -->
 
 # manuellement la liquidation des TU des « grands comptes », loin de l’objectif initial d’automatisation et d’efficacité accrue.
 
@@ -2835,7 +2733,6 @@ Le transfert de la liquidation des taxes d’urbanisme a donné lieu à un trans
 - au 1er septembre 2023, 159 postes étaient ouverts et 76 agents du MTE ont rejoint les services de la DGFiP (soit 48 % des postes ouverts) ;
 
 <!-- p. 107 -->
-<!-- entete-page: — 107 — -->
 
 - au 1er septembre 2024, 115 postes sont ouverts et 26 agents du MTE ont été retenus pour rejoindre les services de la DGFiP (soit 23 % des postes ouverts).
 
@@ -2858,7 +2755,6 @@ En particulier, une partie des postes non pourvus devrait l’être par des cont
 En outre, l’équipe des 16 agents préfigurateurs apparaît sous-dimensionnée face à l’importance du nombre d’agents de la DGFiP à former faute d’un recrutement complet auprès du MTE. Ces chargés de mission, répartis comme indiqué ci-dessous, ont chacun la charge de plusieurs départements.
 
 <!-- p. 108 -->
-<!-- entete-page: — 108 — -->
 
 Source : DGFiP.
 
@@ -2871,7 +2767,6 @@ La DGFiP a toutefois mis en place des groupes de travail avec les chargés de mi
 Par ailleurs, la spécialisation des DRDFiP a entraîné des regroupements territoriaux amenant certains services à traiter des actes concernant des communes qui ne relèvent pas de leur ressort géographique habituel. C'est le cas par exemple en Île-de-France où la DDFiP de Seine-et-Marne instruit les taxes d'aménagement de l'ensemble de la région sans toutefois connaître les situations financières des communes extérieures au département.
 
 <!-- p. 109 -->
-<!-- entete-page: — 109 — -->
 
 Cette perte de proximité peut amener à des décisions déconnectées des problématiques rencontrées par les collectivités. À titre d’exemple, une DDFiP peut accorder un délai de versement à un porteur de projet pour un montant élevé de taxe d’aménagement alors même que la commune bénéficiaire est en réseau d'alerte, amenant à un décalage d'exercice comptable.
 
@@ -2894,7 +2789,6 @@ Les montants de TU correspondant à ces liquidations s’élèvent, pour 2023, �
 Dans le même temps, les liquidations effectuées par les DDTM ont fortement diminué à partir de 2024 ; le nombre de titres de TU émis par les DDTM a ainsi diminué de 65 % entre 2023 et 2024 et les montants associés se sont réduits de 35 %, à 1,6 milliard d’euros (contre 2,4 milliards d’euros en 2023).
 
 <!-- p. 110 -->
-<!-- entete-page: — 110 — -->
 
 NOMBRE DE TITRES DE TAXES D’URBANISME ÉMIS
 
@@ -2961,7 +2855,6 @@ Le cumul des montants liquidés de taxe d’aménagement et de la part logement 
 En réponse à cette baisse conséquente, la DGFiP a rappelé aux rapporteurs que les nouvelles modalités de gestion des taxes d’urbanisme induisent un décalage dans leur liquidation par les services fonciers. Ainsi, la liquidation des TU par la DGFiP s’effectue de façon progressive, une autorisation d’urbanisme dont la demande est déposée à compter du 1er septembre 2022 devant d’abord être instruite et validée. Le propriétaire doit ensuite déposer sa déclaration dans les 90 jours suivant l’achèvement des travaux et non plus 12 mois après la délivrance de l’autorisation d’urbanisme.
 
 <!-- p. 111 -->
-<!-- entete-page: — 111 — -->
 
 Si ces éléments contribuent naturellement à de moindres liquidations – de même que le moindre dynamisme du marché immobilier et de la construction qui peut avoir une incidence sur le niveau du produit des taxes d’aménagement –, les rapporteurs ont pu constater l’absence totale de liquidation des taxes d’urbanisme par la DRDFiP dans certains départements lors des deux premières années de mise en œuvre du transfert, notamment dans le Maine-et-Loire.
 
@@ -2976,7 +2869,6 @@ Par ailleurs, le système automatisé de relance peut conduire à des délais su
 Malgré ces constats préoccupants, la DGFiP a assuré aux rapporteurs ne pas constater de retard dans la collecte des taxes d’urbanisme. Elle reconnaît néanmoins avoir différé certaines taxations « erronées » dues à des « erreurs déclaratives manifestes » sans préciser les montants concernés mais en assurant que ces dossiers seraient en cours de reprise.
 
 <!-- p. 112 -->
-<!-- entete-page: — 112 — -->
 
 Les rapporteurs déplorent le manque de clarté sur le niveau effectif de ces moindres liquidations, dont l’effet pourrait se faire ressentir sur les recettes fiscales des collectivités territoriales concernées.
 
@@ -2995,7 +2887,6 @@ Pour tenter de neutraliser les effets de cette réforme sur les recettes des col
 (1) Et non plus 12 mois après la délivrance de l’autorisation d’urbanisme puis éventuellement 24 mois après cette même date pour les montants de taxe de plus de 1 500 euros. (2) Rapport au Président de la République relatif à l’ordonnance n° 2022-883 du 14 juin 2022 relative au transfert à la direction générale des finances publiques de la gestion de la taxe d’aménagement et de la part logement de la redevance d’archéologie préventive.
 
 <!-- p. 113 -->
-<!-- entete-page: — 113 — -->
 
 Malgré ces acomptes, les représentants des élus locaux ont fait part aux rapporteurs de la survenue de signes avant-coureurs qui indiquent déjà un affaissement du rendement des taxes d’urbanisme, en particulier de la taxe d’aménagement.
 
@@ -3012,7 +2903,6 @@ Proposition n° 23 : Compenser aux collectivités territoriales toute perte de r
 (1) Estimation figurant dans un courrier de Départements de France adressé au ministre de l’économie en date du 25 février 2025. (2) Ce délai est de quatre ans suivant la naissance du fait générateur de la taxe pour la taxe d’aménagement.
 
 <!-- p. 115 -->
-<!-- entete-page: — 115 — -->
 
 # TRAVAUX DE LA COMMISSION
 
@@ -3031,7 +2921,6 @@ Le premier point porte sur l’évolution des erreurs d’attribution de taxes f
 Le deuxième point traite des graves dysfonctionnements de la campagne déclarative 2023 des taxes d’habitation sur le nouvel outil informatique « Gérer mes biens immobiliers » (GMBI), ainsi que des mesures prises par la DGFiP à la suite de ce lancement défaillant et l’amélioration sensible de la campagne déclarative 2024.
 
 <!-- p. 116 -->
-<!-- entete-page: — 116 — -->
 
 Le troisième point aborde la mise en place du dispositif « Foncier innovant », nouvel outil fondé sur l’intelligence artificielle dont s’est dotée la DGFiP pour détecter les constructions imposables non ou incorrectement déclarées.
 
@@ -3048,7 +2937,6 @@ Ces dysfonctionnements sont généralement neutres pour les finances publiques �
 Le niveau élevé des dégrèvements observés depuis les années 2010 résulte directement des retards accumulés par les services en charge de la publicité foncière dans la mise à jour du fichier immobilier, particulièrement pour l’enregistrement des changements de propriétaire. Le délai moyen d’actualisation de ce répertoire est passé d’une cinquantaine de jours à une centaine entre le début des années 2010 et 2020. La crise sanitaire a porté ce délai à un pic d’environ cent cinquante jours, et jusqu’au début de l’année 2023, il dépassait encore la centaine de jours. Cette dégradation ne résulte donc pas uniquement de la pandémie. Elle avait débuté antérieurement et s’est poursuivie après, bien que la situation se soit nettement améliorée depuis, retrouvant désormais le niveau de 2012.
 
 <!-- p. 117 -->
-<!-- entete-page: — 117 — -->
 
 Comment expliquer cet allongement des délais sur cette période ? Plusieurs facteurs se conjuguent. Nous avons constaté une réduction des effectifs dans les services de publicité foncière d’environ 9 % entre 2017 et 2022, quoique moindre que celle subie par la DGFiP dans son ensemble. La réorganisation des services de publicité foncière (SPF) a également joué un rôle, leur nombre passant de 354 en 2018 à 122 actuellement. Cette restructuration a permis d’augmenter leur taille moyenne, mais a vraisemblablement contribué à l’allongement des délais, un allongement qui s’avère temporaire puisque, une fois cette phase de transition achevée, les délais retrouvent leur niveau antérieur en dépit du regroupement des SPF et la diminution de leurs effectifs.
 
@@ -3061,7 +2949,6 @@ Mme Christine Pirès Beaune, rapporteure. La deuxième partie de notre rapport a
 En rédigeant notre rapport, nous n’avions aucunement l’intention de dénigrer GMBI, outil qui doit à terme améliorer le traitement des impôts locaux. Sa mise en œuvre s’est toutefois révélée particulièrement difficile. En 2023, les propriétaires ont dû déclarer l’occupation de leurs biens immobiliers sur ce nouvel outil. Cette tâche – d’une ampleur pour le moins certaine : il s’agissait de 71,4 millions de locaux – a été menée sans qu’aucune étude d’impact approfondie n’ait été conduite au préalable, sans pilotage simple et sans portage politique fort, contrairement à ce qui avait été mis en place pour le prélèvement à la source.
 
 <!-- p. 118 -->
-<!-- entete-page: — 118 — -->
 
 La communication auprès des propriétaires a manqué de pédagogie et s’est limitée au canal numérique. Les propriétaires souffrant d’illectronisme se sont ainsi trouvés en grande difficulté, situation aggravée par la menace d’une amende de 150 euros pour non-déclaration, bien que celle-ci n’ait pas encore été appliquée. Notre rapport documente de nombreuses autres défaillances, notamment la complexité excessive des déclarations pour les grands comptes possédant plus de deux cents biens, ainsi que les dysfonctionnements techniques de l’outil.
 
@@ -3074,7 +2961,6 @@ Tirant les leçons de ce lancement manqué, la DGFiP a élaboré un plan d’act
 Nous appelons à la plus grande vigilance quant à l’amélioration du processus déclaratif, tant pour les contribuables que pour les agents de la DGFiP. La campagne 2024, d’une ampleur moindre puisque limitée aux changements de situation d’occupation, s’est mieux déroulée que celle de 2023. Le taux de locaux déclarés est ainsi passé de 77 % à 87 % à l’issue de la campagne, laissant néanmoins 13 % de situations non régularisées.
 
 <!-- p. 119 -->
-<!-- entete-page: — 119 — -->
 
 Un point mérite toutefois notre attention : les montants des dégrèvements au titre de ces trois taxes demeurent extrêmement élevés en 2024, à 1,3 milliard d’euros. Si de nombreux facteurs extérieurs à GMBI expliquent le maintien de ce niveau, tous les dysfonctionnements liés à ce nouveau logiciel n’ont pas disparu. C’est pourquoi nous formulons plusieurs recommandations en complément du plan d’action établi par la DGFiP.
 
@@ -3089,7 +2975,6 @@ Nous estimons qu’il serait opportun que le Gouvernement remette un rapport au 
 Si de telles utilisations de l’intelligence artificielle pour améliorer et fiabiliser nos instruments fiscaux s’avèrent manifestement utiles et rentables, leur déploiement requiert, comme l’ont révélé nos auditions, un dialogue social approfondi pour répondre aux inquiétudes légitimes des agents. Nous avons notamment échangé avec les géomètres du cadastre à ce sujet. Il est évident que ces instruments, appelés à se généraliser dans de nombreux domaines de l’action publique, doivent compléter le travail des agents et faciliter leurs missions quotidiennes.
 
 <!-- p. 120 -->
-<!-- entete-page: — 120 — -->
 
 Mme Christine Pirès Beaune, rapporteure. Nous terminons cette présentation par la quatrième et dernière partie du rapport, relative au transfert de la liquidation des taxes d’urbanisme du ministère de la transition écologique vers la DGFiP.
 
@@ -3102,7 +2987,6 @@ Pour accompagner ce transfert de liquidation, 290 équivalents temps plein (ETP)
 Ces dysfonctionnements ont conduit à une situation préoccupante concernant la liquidation des taxes d’urbanisme effectuée par la DGFiP. Au 31 décembre 2024, on comptabilisait moins de 79 000 liquidations réalisées par la DGFiP et 317 000 par le ministère de la transition écologique, soit environ 400 000 liquidations au total, à comparer aux 912 000 liquidations de 2023 et aux plus d’un million de liquidations enregistrées en 2022. Le décalage du mode de paiement explique partiellement cette baisse, mais ne suffit pas à justifier un tel écart.
 
 <!-- p. 121 -->
-<!-- entete-page: — 121 — -->
 
 Le montant total liquidé a fortement diminué, s’établissant à 1,6 milliard d’euros pour les deux ministères confondus, contre 2,4 milliards d’euros en 2023, soit une baisse de 31 % par rapport à la moyenne des années 2019-2022. La DGFiP estime que cette diminution s’explique par la nouvelle date d’exigibilité des taxes d’urbanisme qui induit un décalage dans leur liquidation. Cette explication est partiellement fondée, mais nos travaux ont mis en évidence des difficultés bien réelles.
 
@@ -3117,7 +3001,6 @@ M. Philippe Brun, président. Je tiens à vous féliciter, madame et monsieur le
 Le transfert de la liquidation des taxes d’urbanisme du ministère de la transition écologique vers la DGFiP, inscrit dans la loi de finances pour 2022, s’accompagne de nouvelles règles de liquidation, particulièrement pour la taxe d’aménagement, désormais exigible à la date d’achèvement des travaux. Vous constatez dans votre rapport un retard significatif dans la collecte des recettes, auquel s’ajoutent des difficultés administratives, notamment dans le transfert de personnel. Est-il possible d’estimer le montant des pertes sèches pour les collectivités locales si le droit de reprise de l’administration fiscale n’est pas exercé dans les délais ?
 
 <!-- p. 122 -->
-<!-- entete-page: — 122 — -->
 
 Par ailleurs, sachant que les effectifs de la DGFiP ont considérablement diminué ces dernières années – 2 000 ETP par an en moyenne entre 2010 et 2018, soit 17 % des effectifs – cette réduction, combinée au recours aux nouvelles techniques évoqué par M. Amiel, et l’évolution du métier de géomètre du cadastre, constitue-t-elle une exigence raisonnable ? Ne risque-t-elle pas de complexifier davantage le bon recouvrement des impôts locaux ?
 
@@ -3136,7 +3019,6 @@ Nous ne sommes pas en mesure d’affirmer aujourd’hui que les collectivités l
 En revanche, notre rapport met en évidence non pas une perte pour les collectivités territoriales, mais un gain substantiel et inattendu de 1,4 milliard d’euros transférés de l’État aux collectivités. Ce gain résulte des dysfonctionnements de la plateforme GMBI affectant les taxes d’habitation sur les résidences secondaires adressées à tort puis dégrevées par l’État, mais dont le produit a été garanti aux collectivités bénéficiaires.
 
 <!-- p. 123 -->
-<!-- entete-page: — 123 — -->
 
 M. Philippe Brun, président. Nous en venons aux interventions des orateurs des groupes.
 
@@ -3153,7 +3035,6 @@ De même, l’exemple de Foncier innovant démontre que le recours à l’IA s�
 Les grands chantiers informatiques de l’État appellent naturellement des interrogations. Certains projets sont parfaitement menés, comme le prélèvement à la source de l’impôt sur le revenu, tandis que d’autres ont échoué, à l’instar de
 
 <!-- p. 124 -->
-<!-- entete-page: — 124 — -->
 
 GMBI. Cette situation nous interroge sur le portage politique et l’implication nécessaire, y compris celle du Parlement, dans le suivi des grands chantiers informatiques.
 
@@ -3172,7 +3053,6 @@ Le nombre de contentieux à propos de la taxe d’habitation sur les résidences
 Nous n’avons pas spécifiquement étudié la question de l’optimisation entre résidence secondaire et résidence principale. En revanche, s’agissant de simplification en matière d’urbanisme, la définition des surfaces constitue un véritable enjeu. Selon le contexte, il existe au moins trois ou quatre définitions différentes des surfaces, ce qui nuit considérablement à la compréhension et à la lisibilité, tant pour les contribuables que pour les collectivités locales et la DGFiP.
 
 <!-- p. 125 -->
-<!-- entete-page: — 125 — -->
 
 Une simplification dans ce domaine serait particulièrement bienvenue, quelle que soit l’institution qui s’en empare.
 
@@ -3191,7 +3071,6 @@ L’identification des locaux vacants repose en effet sur un principe de déclar
 Dans le cadre de nos travaux, j’ai interrogé une importante collectivité territoriale qui ignorait même l’existence du nouvel outil mis à disposition du service d’urbanisme. Ces défaillances révèlent des lacunes en matière de communication, mais surtout un manque flagrant d’anticipation. Elles montrent également que les effets collatéraux de la réforme de la taxe d’habitation n’ont pas encore été totalement absorbés.
 
 <!-- p. 126 -->
-<!-- entete-page: — 126 — -->
 
 Mme Estelle Mercier (SOC). Le rapport de la mission d’information constitue un document indispensable pour comprendre les erreurs commises lors du lancement chaotique de GMBI. Ces erreurs se rapportent à l’organisation, l’anticipation, la gestion des ressources humaines et, surtout, la relation avec les citoyens. J’espère vivement que l’on saura tirer tous les enseignements de cet épisode dans la perspective des prochains déploiements d’outils dédiés à l’administration.
 
@@ -3208,7 +3087,6 @@ Je distingue au moins deux différences majeures entre ces deux démarches. La p
 La seconde différence réside dans l’attention politique, médiatique et parlementaire portée sur le prélèvement à la source en raison de son impact structurant, alors que la plateforme GMBI est restée relativement dans l’ombre.
 
 <!-- p. 127 -->
-<!-- entete-page: — 127 — -->
 
 Cette situation n’a certainement pas facilité sa mise en œuvre et a probablement diminué la vigilance collective sur ce projet.
 
@@ -3227,7 +3105,6 @@ M. David Amiel, rapporteur. Le délai de publication foncière était estimé à
 Mme Christine Pirès Beaune, rapporteure. S’il convient de saluer ces progrès, il est notable que ces délais sont très disparates. En Savoie, le délai est de trois jours seulement, tandis que dans certains départements il dépasse cinquante jours. Cela montre l’importance des services de renforcement et d’appui, qu’il serait judicieux de concentrer davantage dans certains territoires.
 
 <!-- p. 128 -->
-<!-- entete-page: — 128 — -->
 
 Le Gouvernement a établi un plan d’action sur GMBI comportant quarante et une mesures détaillées en annexe de notre rapport. Certaines sont déjà opérationnelles, d’autres restent à déployer. Les déclarations doivent encore être améliorées puisque 13 % des biens demeurent non déclarés au terme de cette année. Les grands comptes ont certes commencé à effectuer leurs déclarations, mais des efforts significatifs restent indéniablement à poursuivre.
 
@@ -3246,7 +3123,6 @@ Concernant votre proposition 23 visant à compenser les pertes dues à l’expir
 Vous avez également souligné que la réforme de la taxe d’habitation a rompu le lien fiscal direct entre citoyens et collectivités, avec toutes les conséquences sur la taxe d’habitation des résidences secondaires et sur les locaux vacants, d’où l’explosion des dégrèvements constatés. Pensez-vous qu’il soit nécessaire de recréer un impôt local restaurant ce lien ?
 
 <!-- p. 129 -->
-<!-- entete-page: — 129 — -->
 
 M. David Amiel, rapporteur. La taxe d’habitation est un sujet de débat classique au sein de notre commission. Je tiens simplement à rappeler que cette taxe constituait une spécificité française, inexistante dans les autres pays européens comparables au nôtre. Or, à ma connaissance, le lien entre citoyens et collectivités territoriales demeure tout aussi important, voire davantage, dans des États fortement décentralisés comme l’Allemagne, l’Espagne ou l’Italie. En d’autres termes, le lien entre un citoyen et sa commune ne saurait se résumer à la taxe d’habitation.
 
@@ -3261,7 +3137,6 @@ Par ailleurs, il existe une disparité flagrante entre les communes. Une ville r
 M. Jean-Paul Mattei (Dem). Permettez-moi d’abord, monsieur le président, d’exprimer le profond regret que ce rapport fort intéressant ne nous ait été communiqué qu’hier soir, ce qui complique considérablement notre travail d’analyse. Disposer d’une nuit pour examiner un rapport, ce n’est pas très sérieux.
 
 <!-- p. 130 -->
-<!-- entete-page: — 130 — -->
 
 Pour avoir participé à de nombreuses commissions communales des impôts directs, je sais combien nous font défaut des outils de référence intégrant les données de mutations immobilières. Le rapport mentionne le travail accompli avec la DGFiP et le notariat concernant la dématérialisation par l’outil Télé@ctes destinée à accélérer les procédures de publication. Cependant, il me semble que les actes de transmission à titre gratuit, notamment les donations et les donations-partages, ne bénéficient pas du même traitement. Disposez-vous d’informations sur les raisons de ce blocage ?
 
@@ -3276,7 +3151,6 @@ Enfin, nous ne disposons pas de chiffres relatifs à l’estimation des recettes
 Mme Félicie Gérard (HOR). Le rapport dresse quatre constats qui constituent autant de chantiers fondamentaux. Premièrement, les erreurs significatives d’attribution des taxes foncières ont compromis la fiabilité de notre système d’imposition locale. Les délais s’améliorent certes, néanmoins les disparités territoriales demeurent préoccupantes. Deuxièmement, le déploiement de GMBI a généré une confusion certaine chez les propriétaires, une surcharge de travail pour les agents et des dégrèvements coûteux. À cet égard, les propositions d’ajustements concernant l’accessibilité et l’accompagnement formulées dans le rapport sont particulièrement pertinentes. Troisièmement, le projet Foncier innovant basé sur l’intelligence artificielle suscite des espoirs légitimes, mais également des inquiétudes quant à son articulation avec les acteurs de terrain.  Quatrièmement, le transfert de la liquidation des taxes d’urbanisme à la DGFiP, dans des conditions manifestement insuffisamment préparées, fait peser un risque sérieux sur les ressources des collectivités.
 
 <!-- p. 131 -->
-<!-- entete-page: — 131 — -->
 
 Ces constats doivent nous alerter, car le lien fiscal entre l’État et les collectivités est trop précieux pour être compromis par des réformes mal pilotées. Au-delà de vos recommandations, notamment celle préconisant la remise d’un rapport au Parlement, comment envisagez-vous que la représentation nationale puisse assurer efficacement le suivi de ces alertes et peser véritablement dans ce débat, afin que les collectivités ne demeurent pas les variables d’ajustement de la modernisation fiscale ?
 
@@ -3293,7 +3167,6 @@ Deuxièmement, la modification structurelle du régime des taxes d’aménagemen
 Troisièmement, le transfert de compétences du ministère de la transition écologique vers Bercy et les réorganisations qui en découlent ont vraisemblablement perturbé le processus de collecte.
 
 <!-- p. 132 -->
-<!-- entete-page: — 132 — -->
 
 À ce stade de nos travaux, nous ne pouvons déterminer avec certitude laquelle de ces trois hypothèses prédomine. C’est précisément pourquoi nous appelons à la vigilance et à mobiliser différents instruments afin de s’assurer, au moins, que les difficultés ne résultent pas principalement du troisième facteur.
 
@@ -3312,7 +3185,6 @@ M. Philippe Brun, président. Nous en venons aux questions des autres députés.
 M. Éric Woerth (EPR). Il convient d’observer que l’administration fiscale, bien que souvent critiquée, car elle assure une mission peu populaire, fait preuve d’une grande capacité d’adaptation aux nouvelles technologies. Elle ajuste également ses effectifs, souvent davantage que les autres administrations, et n’est absolument pas inhumaine, contrairement à ce qui a été affirmé par l’un de nos collègues. L’accessibilité de l’administration fiscale demeure très satisfaisante, que ce soit par courrier électronique ou par téléphone, avec une véritable présence humaine à l’autre bout de la ligne, ce qui est fondamental.
 
 <!-- p. 133 -->
-<!-- entete-page: — 133 — -->
 
 Je suis convaincu qu’un gouvernement, quelle que soit sa couleur politique, éprouvera les plus grandes difficultés à prendre une décision sur le sujet des valeurs locatives. C’est une affaire de courage politique, qui concerne tous les partis, sans exception. Peut-être faudrait-il confier aux collectivités, notamment aux intercommunalités, la possibilité de demander à l’administration d’effectuer cette révision pour leur territoire, afin d’initier un mouvement. Sans une telle impulsion, nous resterons dans la situation actuelle où les valeurs sont indexées dans chaque loi de finances, ce qui produit un résultat peu cohérent avec la réalité, sans pour autant créer un décrochage complet. Une approche plus fine requiert l’implication des élus locaux, et ces derniers ne manquent généralement pas de courage.
 
@@ -3329,7 +3201,6 @@ Par ailleurs, la suppression de la taxe d’habitation nous avait été présent
 Enfin, permettez-moi d’évoquer mon cas personnel : je suis moi-même confronté à GMBI, pour des biens situés en Corse, et j’en suis à ma troisième année de procédure sans parvenir à résoudre le problème, tout en devant m’acquitter simultanément d’une taxe sur le foncier bâti et de la taxe sur les logements vacants.
 
 <!-- p. 134 -->
-<!-- entete-page: — 134 — -->
 
 Existe-t-il des départements ou territoires accusant un retard particulier dans le traitement de ces questions ?
 
@@ -3346,7 +3217,6 @@ M. Nicolas Ray (DR). La taxation des locaux affectés aux meublés de tourisme, 
 L’administration fiscale justifie cette double imposition par le fait que les propriétaires pourraient théoriquement disposer de ces biens à titre personnel durant une partie de l’année, argument généralement infondé puisque ces propriétaires résident souvent dans la même commune que leur meublé touristique et n’ont donc aucun intérêt à y séjourner. La charge de la preuve incombe entièrement aux propriétaires, et les nombreux justificatifs fournis, y compris les versements de taxes de séjour, s’avèrent insuffisants. La seule solution permettant l’exonération consiste à confier la gestion à une conciergerie, pénalisant ainsi les propriétaires qui préfèrent gérer directement leur bien. Cette situation conduit certains propriétaires, dans plusieurs villes, à abandonner purement et simplement la location touristique. Avez-vous eu l’opportunité d’examiner cette question au cours de vos travaux ?
 
 <!-- p. 135 -->
-<!-- entete-page: — 135 — -->
 
 Mme Christine Pirès Beaune, rapporteure. Nous n’avons pas réellement étudié ce point dans le cadre de nos travaux. Cependant, j’ai interpellé Bercy, sans réponse à ce jour, sur cette question qui se pose avec insistance dans les villes thermales telles que Vichy ou Châtel-Guyon. Il me semble que ce point mérite un amendement transpartisan dans le cadre du projet de loi de finances, tant l’injustice me paraît manifeste.
 
@@ -3355,12 +3225,10 @@ Je souhaite, avant de conclure, et puisqu’il n’en a pas été question dans 
 La commission autorise, en application de l’article 145 du règlement de l’Assemblée nationale, la publication du rapport d’information.
 
 <!-- p. 137 -->
-<!-- entete-page: — 137 — -->
 
 # ANNEXE : PLAN D’ACTION GMBI VOLET « OCCUPATION »
 
 <!-- p. 141 -->
-<!-- entete-page: — 141 — -->
 
 # LISTE DES PERSONNES AUDITIONNÉES
 
@@ -3405,7 +3273,6 @@ La commission autorise, en application de l’article 145 du règlement de l’A
 - Maître François Devos, directeur des affaires juridiques.
 
 <!-- p. 142 -->
-<!-- entete-page: — 142 — -->
 
 # Conseil supérieur du notariat (audition mai 2025) * :
 
@@ -3446,7 +3313,6 @@ La commission autorise, en application de l’article 145 du règlement de l’A
 - M. Olivier Touvenin, chef du service de la gestion fiscale.
 
 <!-- p. 143 -->
-<!-- entete-page: — 143 — -->
 
 # Ministère de la transition écologique, de la biodiversité, de la forêt, de la mer et de la pêche - Direction de l’habitat, de l’urbanisme et des paysages (DHUP) :
 
@@ -3491,7 +3357,6 @@ Mme Pauline Gourlet, chercheuse au médialab de Sciences Po, membre du projet «
 - M. Mickael Wicke.
 
 <!-- p. 144 -->
-<!-- entete-page: — 144 — -->
 
 # Solidaires Finances publiques :
 

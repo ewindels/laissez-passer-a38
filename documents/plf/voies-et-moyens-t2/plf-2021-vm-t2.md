@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # ANNEXE AU PROJET DE LOI DE FINANCES POUR 2021
 
@@ -63,7 +62,6 @@ errata: []
 # Présentation générale
 
 <!-- p. 6 -->
-<!-- entete-page: 6 Présentation générale Voies et Moyens II INTRODUCTION PLF 2021 -->
 
 ## INTRODUCTION
 
@@ -90,7 +88,6 @@ La partie 2 « Liste des dépenses fiscales », diffusée dans un format élec
 Enfin, la partie 3 "Annexe" propose d'abord une répartition des dépenses fiscales selon la mission et le programme auxquels elles sont rattachées à titre principal dans la version papier ainsi qu'à titre subsidiaire dans la version dématérialisée, puis une table de correspondance juridique. et une table de des indicateurs rattachés aux dépenses fiscales.
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2021 SOUS-PARTIE I - LE CONCEPT DE DÉPENSE FISCALE Présentation générale Voies et Moyens II 7 -->
 
 ## SOUS-PARTIE I - LE CONCEPT DE DÉPENSE FISCALE
 
@@ -117,7 +114,6 @@ La notion de dépense fiscale doit être distinguée de celles de “rembourseme
 A titre d’exemple, la dépense fiscale “Crédit d'impôt au titre de l'emploi d'un salarié à domicile”, qui constitue un crédit d’impôt, se traduit pour une part par une minoration des recettes d’IR au regard de la quotité d’impôt qui aurait résulté de l’application de la norme. Cette minoration n’est pas retracée par la comptabilité budgétaire. Le crédit d'impôt donne lieu d’autre part, pour la part excédant l’impôt effectivement dû, à un remboursement en numéraire au profit de contribuables. Seul ce remboursement, à l’instar de l’ensemble des remboursements et dégrèvements sur impôts d’État, constitue une “dépense en atténuation de recette” imputée sur les recettes fiscales brutes de l’État. Le coût de la dépense fiscale constitue la somme de ces deux composantes.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Présentation générale Voies et Moyens II SOUS-PARTIE I - LE CONCEPT DE DÉPENSE FISCALE PLF 2021 -->
 
 #### Présentation de la norme par impôt
 
@@ -156,7 +152,6 @@ Conformément aux dispositions combinées des articles 84 de la loi n° 2017-183
 - pour les exercices ouverts à compter du 1er janvier 2018, un taux de 28 % s'applique à l'ensemble des redevables jusqu'à 500 000 € de bénéfices ; au-delà, le taux normal de l'impôt sur les sociétés est de 33,1/3 % ;
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2021 SOUS-PARTIE I - LE CONCEPT DE DÉPENSE FISCALE Présentation générale Voies et Moyens II 9 -->
 
 - pour les exercices ouverts à compter du 1er janvier 2019, un taux de 28 % s'applique à l'ensemble des redevables jusqu'à 500 000 € de bénéfices ; au-delà, le taux normal de l'impôt sur les sociétés est de 31 %. Toutefois, le taux normal de l’impôt sur les sociétés est maintenu à 33, 1/3 % pour les redevables ayant un chiffre d’affaires égal ou supérieur à 250 millions d’euros ;
 
@@ -193,7 +188,6 @@ De nombreux abattements et exonérations structurels ont été assimilés à la 
 Restent donc classés en dépenses fiscales les exonérations et abattements répondant à des objectifs poursuivis par le Gouvernement en matière de politique publique.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Présentation générale Voies et Moyens II SOUS-PARTIE I - LE CONCEPT DE DÉPENSE FISCALE PLF 2021 -->
 
 #### LA TAXE SUR LA VALEUR AJOUTÉE
 
@@ -248,7 +242,6 @@ En revanche, l’application du taux réduit de TVA pour soutenir économiquemen
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2021 SOUS-PARTIE I - LE CONCEPT DE DÉPENSE FISCALE Présentation générale Voies et Moyens II 11 -->
 
 #### LES TAXES INTÉRIEURES DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES, LE GAZ NATUREL, LE CHARBON ET L’ÉLECTRICITÉ
 
@@ -273,7 +266,6 @@ S’agissant des mesures compensées, les coûts indiqués correspondent aux mon
 [^3]: [3] En application de la loi organique relative aux lois de finances (LOLF), article 51 5°b.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Présentation générale Voies et Moyens II SOUS-PARTIE II - CHIFFRES-CLÉS PLF 2021 -->
 
 ## SOUS-PARTIE II - CHIFFRES-CLÉS
 
@@ -306,7 +298,6 @@ La loi de programmation des finances publiques (LPFP) pour les années 2018 à 2
 En 2019, le montant total des dépenses fiscales est estimé à 99,9 Md€. Les prévisions de recettes fiscales nettes (RFN) s’élèvent à 281,3 Md€ en 2019. Le rapport prévu par la LPFP au titre de 2019 s’élève ainsi à 99,9 / (281,3 + 99,9) = 26,2 %. La limite fixée par la LPFP 2018-2022 soit respectée en 2019.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2021 SOUS-PARTIE II - CHIFFRES-CLÉS Présentation générale Voies et Moyens II 13 -->
 
 En 2020, la prévision de solde des dépenses fiscales est estimée à 89,1 Md€. Les prévisions de RFN s’élèvent à 246,8 Md€ en 2020. Le rapport fixé dans la LPFP au titre de 2020 s’élève ainsi à 89,1 / (246,8 + 89,1) = 26,5 %. La limite fixée par la LPFP 2018-2022 est ainsi également respectée en 2020.
 
@@ -372,7 +363,6 @@ Le coût total des dépenses fiscales diminuerait en 2020 de l'ordre de 3 Md€,
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Présentation générale Voies et Moyens II SOUS-PARTIE II - CHIFFRES-CLÉS PLF 2021 -->
 
 ### Bilan des mesures législatives modifiant le coût des dépenses fiscales depuis le précédent PLF
 
@@ -493,7 +483,6 @@ Le tableau ci-dessous détaille l’ensemble des créations, augmentations, supp
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2021 SOUS-PARTIE II - CHIFFRES-CLÉS Présentation générale Voies et Moyens II 19 -->
 
 ### Dépenses fiscales les plus coûteuses
 
@@ -523,7 +512,6 @@ Le tableau ci-dessous détaille l’ensemble des créations, augmentations, supp
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Présentation générale Voies et Moyens II SOUS-PARTIE II - CHIFFRES-CLÉS PLF 2021 -->
 
 ### Dépenses fiscales dont le fait générateur est éteint
 
@@ -654,10 +642,8 @@ Le tableau ci-dessous détaille l’ensemble des dépenses fiscales dont le fait
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2021 SOUS-PARTIE II - CHIFFRES-CLÉS Présentation générale Voies et Moyens II 27 -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Présentation générale Voies et Moyens II SOUS-PARTIE III - EVOLUTION DEPUIS LE PRÉCÉDENT PLF PLF 2021 -->
 
 ## SOUS-PARTIE III - ÉVOLUTION DEPUIS LE PRÉCÉDENT PLF
 
@@ -709,10 +695,8 @@ Enfin sont retracées dans cette section les mesures ayant fait l’objet d’un
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2021 SOUS-PARTIE III - EVOLUTION DEPUIS LE PRÉCÉDENT PLF Présentation générale Voies et Moyens II 29 -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Présentation générale Voies et Moyens II SOUS-PARTIE III - EVOLUTION DEPUIS LE PRÉCÉDENT PLF PLF 2021 -->
 
 #### DÉPENSES FISCALES PARVENUES À ÉCHÉANCE
 
@@ -761,10 +745,8 @@ Les dépenses fiscales échues sont définies comme les mesures dont le fait gé
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2021 SOUS-PARTIE III - EVOLUTION DEPUIS LE PRÉCÉDENT PLF Présentation générale Voies et Moyens II 31 -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Présentation générale Voies et Moyens II SOUS-PARTIE III - EVOLUTION DEPUIS LE PRÉCÉDENT PLF PLF 2021 -->
 
 #### DÉPENSES FISCALES SUPPRIMÉES PAR LE LÉGISLATEUR
 
@@ -796,7 +778,6 @@ Les dépenses fiscales supprimées par le législateur sont définies commes les
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2021 SOUS-PARTIE III - EVOLUTION DEPUIS LE PRÉCÉDENT PLF Présentation générale Voies et Moyens II 33 -->
 
 ### Classements et déclassements de dépenses fiscales
 
@@ -834,7 +815,6 @@ Au titre du présent Voies et Moyens tome II, douze renumérotations ont été o
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Présentation générale Voies et Moyens II SOUS-PARTIE III - EVOLUTION DEPUIS LE PRÉCÉDENT PLF PLF 2021 -->
 
 Par ailleurs, un travail de revue des taxes intérieures de consommation a été mené en 2020 conduisant à distinguer les TIC selon la nature du produit taxé. Ce découpage permettra un meilleur suivi du coût des dépenses fiscales selon l'impôt auquel elles se rapportent. Dans le présent tome II apparaissent ainsi deux nouveaux impôts : la TICGN (gaz naturel) sous le numéro d'impôt 83 et la TICC (charbons) sous le numéro d'impôt 84.
 
@@ -856,14 +836,12 @@ Par ailleurs, un travail de revue des taxes intérieures de consommation a été
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2021 SOUS-PARTIE III - EVOLUTION DEPUIS LE PRÉCÉDENT PLF Présentation générale Voies et Moyens II 35 -->
 
 Ainsi, la dépense fiscale n° 800118 est désormais décomposée en n° 800118 et n° 830101, la dépense fiscale n°800210 en n° 800210, n° 830201 et n° 840201, la dépense fiscale n° 800211 en n° 800211, n° 830202 et n° 840202 et enfin la n° 800405 renumérotée n° 800229 en n° 800229 et n° 830204.
 
 Enfin, les dépenses fiscales n° 730229 relative au taux de TVA de 10 % sur les droits d’entrée pour la visite des parcs botaniques,  musées, monuments, grottes, sites et expositions culturelles et n° 730230 relative au taux de TVA de 10 % applicable aux foires, salons, expositions autorisés, jeux et manèges forains et visites de parcs à décors animés, font l'objet d'une fusion sous le numéro n° 730230 suite à l'adoption de l'article 37 de la loi de finances pour 2020 qui redéfinit et uniformise le champ d'application du taux réduit prévu aux b bis, b ter et b nonies de l'article 279 du code général des impôts.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Présentation générale Voies et Moyens II SOUS-PARTIE IV - EVOLUTION PROPOSÉE DANS LE PRÉSENT PLF PLF 2021 -->
 
 ## SOUS-PARTIE IV - ÉVOLUTION PROPOSÉE DANS LE PRÉSENT PLF
 
@@ -896,7 +874,6 @@ Le tableau suivant recense les augmentations de dépenses fiscales proposées en
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2021 SOUS-PARTIE IV - EVOLUTION PROPOSÉE DANS LE PRÉSENT PLF Présentation générale Voies et Moyens II 37 -->
 
 ### Suppressions et diminutions de dépenses fiscales
 
@@ -929,7 +906,6 @@ Le tableau suivant recense les diminutions de dépenses fiscales proposées en P
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Présentation générale Voies et Moyens II SOUS-PARTIE V - MÉTHODOLOGIE DE CHIFFRAGE DES DÉPENSES FISCALES PLF 2021 -->
 
 ## SOUS-PARTIE V - MÉTHODOLOGIE DE CHIFFRAGE DES DÉPENSES FISCALES
 
@@ -967,7 +943,6 @@ Pour chaque dépense chiffrée, la fiabilité de l’estimation est précisée d
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2021 SOUS-PARTIE V - MÉTHODOLOGIE DE CHIFFRAGE DES DÉPENSES FISCALES Présentation générale Voies et Moyens II 39 -->
 
 Par ailleurs, ce chiffrage n'intègre pas les effets secondaires d’une dépense fiscale qu’il est impossible de prendre en compte. En effet, une aide fiscale peut inciter les contribuables à modifier leur comportement, ce qui peut avoir des conséquences sur d'autres impôts. Les coûts qui figurent dans le présent document ne représentent donc que la conséquence immédiate et directe de la mesure concernée.
 
@@ -1000,7 +975,6 @@ S’agissant des mesures compensées, les coûts indiqués correspondent aux mon
 La norme fiscale de référence utilisée pour chiffrer le coût de chaque dépense fiscale est présentée pour chacune d’entre elles. Elle consiste à ne pas tenir compte de l’avantage procuré par la dépense fiscale lors de la détermination de l’impôt.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Présentation générale Voies et Moyens II SOUS-PARTIE V - MÉTHODOLOGIE DE CHIFFRAGE DES DÉPENSES FISCALES PLF 2021 -->
 
 ### Principes de numérotation des dépenses fiscales
 
@@ -1070,10 +1044,8 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2021 SOUS-PARTIE V - MÉTHODOLOGIE DE CHIFFRAGE DES DÉPENSES FISCALES Présentation générale Voies et Moyens II 41 -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Présentation générale Voies et Moyens II SOUS-PARTIE VI - INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ## SOUS-PARTIE VI - INDICATEURS DE PERFORMANCE
 
@@ -1156,14 +1128,12 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Présentation générale Voies et Moyens II SOUS-PARTIE VI - INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 <!-- p. 47 -->
 
 # Liste des dépenses fiscales
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2021 -->
 
 ## IMPÔT SUR LE REVENU
 
@@ -1224,7 +1194,6 @@ Finalité : Aider les propriétaires à protéger le patrimoine culturel privé
 <!-- /champs -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2021 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 49 -->
 
 ##### 100105 Déduction des avantages en nature consentis en l'absence d'obligation alimentaire à des personnes âgées de plus de 75 ans, de condition modeste, qui vivent sous le toit du contribuable
 
@@ -1307,7 +1276,6 @@ Finalité : Aider les personnes modestes âgées ou invalides
 <!-- /champs -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2021 -->
 
 ##### 100202 Abattement en faveur des contribuables ayant des enfants mariés ou chargés de famille rattachés à leur foyer fiscal
 
@@ -1366,7 +1334,6 @@ Finalité : Aider les personnes vivant seules et ayant eu des enfants à charge
 <!-- /champs -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2021 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 51 -->
 
 ##### 110103 Demi-part supplémentaire pour les contribuables (et leurs veuves) de plus de 74 ans titulaires de la carte du combattant et, à compter de 2021, pour les veuves de plus de 74 ans des personnes ayant bénéficié de la retraite du combattant
 
@@ -1447,7 +1414,6 @@ Finalité : Aider les personnes ayant des enfants à charge et dont le conjoint 
 <!-- /champs -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2021 -->
 
 ##### 110109 Demi-part supplémentaire ou quart de part supplémentaire en cas de résidence alternée, par enfant à charge titulaire de la carte d'invalidité ou part supplémentaire par personne rattachée au foyer fiscal titulaire de la carte d'invalidité
 
@@ -1530,7 +1496,6 @@ Finalité : Aider les associations d'intérêt général
 <!-- /champs -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2021 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 53 -->
 
 ##### 110202 Crédit d'impôt au titre des cotisations versées aux organisations syndicales représentatives de salariés et aux associations professionnelles nationales de militaires
 
@@ -1611,7 +1576,6 @@ Finalité : Orienter l'épargne vers la rente survie et l'épargne handicap
 <!-- /champs -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2021 -->
 
 ##### 110210 Réduction d’impôt au titre des investissements locatifs et de la souscription au capital de certaines sociétés réalisés jusqu’au 31/12/2017 et au titre des travaux de réhabilitation de logements réalisés jusqu’au 31/12/2020, dans les départements d'outre-mer, à Saint-Pierre-et-Miquelon, en Nouvelle-Calédonie, en Polynésie française, dans les îles Wallis et Futuna et les Terres australes et antarctiques françaises.
 
@@ -1692,7 +1656,6 @@ Finalité : Aider les personnes dépendantes
 <!-- /champs -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2021 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 55 -->
 
 ##### 110215 Réduction d'impôt pour frais de scolarité dans l'enseignement secondaire
 
@@ -1773,7 +1736,6 @@ Finalité : Orienter l'épargne vers le capital-risque
 <!-- /champs -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2021 -->
 
 ##### 110221 Réduction d'impôt au titre des investissements dans le secteur du tourisme
 
@@ -1854,7 +1816,6 @@ Finalité : Favoriser le versement de la prestation compensatoire sous forme de 
 <!-- /champs -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2021 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 57 -->
 
 ##### 110224 Réduction d'impôt sur le revenu à raison des investissements productifs réalisés dans les départements et collectivités d'outre-mer
 
@@ -1935,7 +1896,6 @@ Finalité : Orienter l'épargne vers le capital des PME d’un territoire donné
 <!-- /champs -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2021 -->
 
 ##### 110229 Réduction d'impôt au titre des intérêts d'emprunts souscrits par une personne physique en vue de financer la reprise d'une entreprise exploitée sous forme de société soumise à l'impôt sur les sociétés
 
@@ -2016,7 +1976,6 @@ Finalité : Développer l'enseignement supérieur (étudiants modestes)
 <!-- /champs -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2021 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 59 -->
 
 ##### 110239 Réduction d'impôt sur le revenu à raison des intérêts perçus au titre du différé de paiement accordé à des exploitants agricoles
 
@@ -2097,7 +2056,6 @@ Finalité : Aider le secteur sylvicole
 <!-- /champs -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2021 -->
 
 ##### 110242 Réduction d'impôt pour frais de scolarité dans l'enseignement supérieur
 
@@ -2178,7 +2136,6 @@ Finalité : Orienter l'épargne vers le capital des PME d’un territoire donné
 <!-- /champs -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2021 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 61 -->
 
 ##### 110246 Crédit d'impôt au titre de l'emploi d'un salarié à domicile
 
@@ -2259,7 +2216,6 @@ Finalité : Aider les propriétaires à protéger le patrimoine culturel privé
 <!-- /champs -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2021 -->
 
 ##### 110249 Réduction d’impôt sur le revenu au titre des dépenses de restauration d’immeubles bâtis situés dans les sites patrimoniaux remarquables (SPR), les quartiers anciens dégradés, et les quartiers du Nouveau programme national de renouvellement urbain (NPNRU) : Nouveau dispositif Malraux
 
@@ -2340,7 +2296,6 @@ Finalité : Augmenter l'offre de logements locatifs
 <!-- /champs -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2021 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 63 -->
 
 ##### 110252 Réduction d'impôt sur le revenu majorée en faveur de l'investissement locatif du 1er janvier 2009 au 31 décembre 2012 et, sous conditions, jusqu'au 31 mars 2013 dans le secteur intermédiaire dans les zones présentant un déséquilibre entre l'offre et la demande de logements accompagnée d'une déduction spécifique sur les revenus tirés de ces logements (sous conditions de loyer plus strictes et conditions de ressources du locataire) : Dispositif SCELLIER intermédiaire
 
@@ -2421,7 +2376,6 @@ Finalité : Favoriser la protection des espaces naturels
 <!-- /champs -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2021 -->
 
 ##### 110258 Réduction d'impôt sur le revenu en faveur des investissements locatifs réalisés outre-mer jusqu'au 31 décembre 2012 ou, sous conditions, jusqu'au 31 mars 2013 : dispositif SCELLIER OUTRE-MER
 
@@ -2502,7 +2456,6 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /champs -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2021 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 65 -->
 
 ##### 110261 Réductions d'impôt sur le revenu en faveur de l'investissement locatif intermédiaire (dispositifs Duflot et Pinel)
 
@@ -2583,7 +2536,6 @@ Finalité : Aider le secteur de la presse
 <!-- /champs -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2021 -->
 
 ##### 110264 Réduction d’impôt sur le revenu au titre des travaux de réhabilitation effectués dans une résidence de tourisme classée
 
@@ -2664,7 +2616,6 @@ Finalité : Augmenter l'offre de logements locatifs
 <!-- /champs -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2021 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 67 -->
 
 ##### 110267 Crédit d'impôt sur le revenu au titre du premier abonnement à un journal, à une publication périodique ou à un service de presse en ligne d'information politique et générale
 
@@ -2747,7 +2698,6 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /champs -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2021 -->
 
 ##### 110307 Imposition des salaires ou des bénéfices des écrivains, des artistes et des sportifs selon une moyenne triennale ou quinquennale
 
@@ -2802,7 +2752,6 @@ Finalité : Aider les personnes victimes d’actes terroristes
 <!-- /champs -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2021 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 69 -->
 
 ### Traitements, salaires, pensions et rentes viagères
 
@@ -2887,7 +2836,6 @@ Finalité : Orienter l'épargne des salariés vers le capital de leur entreprise
 <!-- /champs -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2021 -->
 
 ##### 120109 Exonération du salaire des apprentis et des gratifications versées aux stagiaires versées à compter du 12 juillet 2014
 
@@ -2968,7 +2916,6 @@ Finalité : Aider les entreprises à financer les vacances de leurs salariés
 <!-- /champs -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2021 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 71 -->
 
 ##### 120113 Exonération partielle de la prise en charge par l'employeur, une collectivité territoriale ou Pôle emploi, des frais de transport entre le domicile et le lieu de travail
 
@@ -3049,7 +2996,6 @@ Finalité : Aider les personnes allocataires d'indemnités pour accidents du tra
 <!-- /champs -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2021 -->
 
 ##### 120121 Exonération des primes et indemnités versées par l'État aux agents publics et aux salariés dans le cadre de la délocalisation
 
@@ -3130,7 +3076,6 @@ Finalité : Aider les expatriés (salariés)
 <!-- /champs -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2021 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 73 -->
 
 ##### 120126 Exonération des pensions servies en vertu des dispositions du code des pensions militaires d'invalidité et des victimes de guerre, de la retraite du combattant et des retraites mutuelles servies aux anciens combattants et aux victimes de guerre, ainsi que de certaines allocations servies aux anciens harkis et assimilées ou à leurs ayant droits
 
@@ -3211,7 +3156,6 @@ Finalité : Orienter l'épargne vers le capital des entreprises
 <!-- /champs -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2021 -->
 
 ##### 120129 Exonération de l'aide financière versée par l'État aux créateurs ou repreneurs d'entreprises (art. L. 5141-2 du code du travail)
 
@@ -3292,7 +3236,6 @@ Finalité : Aider les étudiants qui travaillent. Développer l'emploi estudiant
 <!-- /champs -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2021 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 75 -->
 
 ##### 120133 Exonération des indemnités versées aux victimes de l'amiante
 
@@ -3373,7 +3316,6 @@ Finalité : Favoriser la rupture conventionnelle du contrat de travail
 <!-- /champs -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2021 -->
 
 ##### 120139 Exonération des sommes correspondant à des jours de congés non-pris ou prélevées sur un compte épargne-temps (CET) pour alimenter un PERCO ou un plan d'épargne retraite d'entreprise collectif ou obligatoire, dans la limite de dix jours par an
 
@@ -3454,7 +3396,6 @@ Finalité : Accompagner la politique de redéploiement des armées
 <!-- /champs -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2021 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 77 -->
 
 ##### 120142 Exonération de la prise en charge directe à titre de pensions alimentaires des dépenses d'hospitalisation ou d'hébergement en établissement : - des ascendants privés de ressources suffisantes par leurs enfants ou petits-enfants ; - des enfants majeurs infirmes dénués de ressources par leurs parents
 
@@ -3535,7 +3476,6 @@ Finalité : Aider les militaires
 <!-- /champs -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2021 -->
 
 ##### 120145 Exonération de l’impôt sur le revenu de l’indemnité journalière d’absence temporaire versée aux personnels des compagnies républicaines de sécurité et aux gendarmes mobiles
 
@@ -3618,7 +3558,6 @@ Finalité : Aider les allocataires d'aides au logement
 <!-- /champs -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2021 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 79 -->
 
 ##### 120202 Exonération des prestations familiales et de l'allocation aux adultes handicapés
 
@@ -3699,7 +3638,6 @@ Finalité : Aider les personnes en longue-maladie indemnisées par la sécurité
 <!-- /champs -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2021 -->
 
 ##### 120205 Exonération de l'allocation personnalisée d'autonomie (APA)
 
@@ -3782,7 +3720,6 @@ Finalité : Favoriser les créations d'entreprises
 <!-- /champs -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2021 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 81 -->
 
 #### Abattements
 
@@ -3868,7 +3805,6 @@ Finalité : Aider les assistants maternels
 <!-- /champs -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2021 -->
 
 ##### 120503 Imposition, sous certaines conditions, aux taux forfaitaires de 41%, 30 % ou 18 % des gains de levée d'options de souscription ou d'achat d'actions attribuées avant le 28 septembre 2012
 
@@ -3949,7 +3885,6 @@ Finalité : Développer la distribution d'actions gratuites
 <!-- /champs -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2021 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 83 -->
 
 ##### 120507 Etalement sur quatre ans de l'imposition du montant des droits transférés d'un compte épargne-temps vers un plan d'épargne pour la retraite collectif (PERCO) ou d'un plan d'épargne entreprise investi en titres de l'entreprise ou assimilés et de la fraction imposable des indemnités de départ volontaire en retraite ou de mise à la retraite
 
@@ -4030,7 +3965,6 @@ Finalité : Aider les bénéficiaires de récompenses civiles et militaires
 <!-- /champs -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2021 -->
 
 ### Revenus fonciers
 
@@ -4117,7 +4051,6 @@ Finalité : Augmenter l'offre de logements loués sous conditions de ressources
 <!-- /champs -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2021 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 85 -->
 
 ##### 130204 Déduction dégressive sur les revenus des logements neufs loués à usage d'habitation principale : Dispositif PERISSOL
 
@@ -4198,7 +4131,6 @@ Finalité : Augmenter l'offre de logements loués sous conditions de ressources
 <!-- /champs -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2021 -->
 
 ##### 130211 Déduction sur les revenus des logements loués à usage d'habitation principale dans les zones de revitalisation rurale : Dispositif ROBIEN ZRR jusqu'en 2009 et SCELLIER ZRR à compter de 2009
 
@@ -4279,7 +4211,6 @@ Finalité : Augmenter l'offre de logements loués sous conditions de ressources
 <!-- /champs -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2021 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 87 -->
 
 ##### 130215 Déduction spécifique sur les revenus des logements donnés en location dans le cadre d'une convention ANAH : Dispositif BORLOO ancien
 
@@ -4360,7 +4291,6 @@ Finalité : Augmenter l'offre de logements locatifs
 <!-- /champs -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2021 -->
 
 #### Régimes spéciaux d'imposition
 
@@ -4422,7 +4352,6 @@ Finalité : Orienter l'épargne vers l'immobilier
 <!-- /champs -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2021 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 89 -->
 
 ##### 140102 Exonération des intérêts des livrets A
 
@@ -4503,7 +4432,6 @@ Finalité : Orienter l'épargne vers les projets de développement industriel ou
 <!-- /champs -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2021 -->
 
 ##### 140105 Exonération des intérêts des livrets d'épargne populaire
 
@@ -4584,7 +4512,6 @@ Finalité : Divers
 <!-- /champs -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2021 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 91 -->
 
 ##### 140109 Exonération des revenus provenant de l'épargne salariale (participation, plan d'épargne salariale et compartiment épargne salariale des plans d'épargne retraite)
 
@@ -4665,7 +4592,6 @@ Finalité : Orienter l'épargne vers des produits de moyen-long terme
 <!-- /champs -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2021 -->
 
 ##### 140120 Exonération des produits attachés à certains contrats d'assurance investis en actions ouverts avant le 1er janvier 2014
 
@@ -4746,7 +4672,6 @@ Finalité : Orienter l'épargne vers le capital-risque
 <!-- /champs -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2021 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 93 -->
 
 ##### 140123 Exonération des produits des plans d'épargne populaire
 
@@ -4827,7 +4752,6 @@ Finalité : Favoriser la capitalisation des entreprises françaises
 <!-- /champs -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2021 -->
 
 ##### 140127 Exonération des intérêts des sommes inscrites sur un compte épargne d'assurance pour la forêt (CEAF) ouverts jusqu'au 31 décembre 2013
 
@@ -4910,7 +4834,6 @@ Finalité : Aider les entreprises de divers secteurs
 <!-- /champs -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2021 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 95 -->
 
 ### Plus-values des particuliers
 
@@ -4995,7 +4918,6 @@ Finalité : Aider le secteur immobilier social
 <!-- /champs -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2021 -->
 
 ##### 150119 Exonération des plus-values immobilières au titre des cessions d'immeubles au profit des collectivités territoriales ou de certains établissements publics et sociétés en vue de leur cession par ceux-ci à des organismes en charge du logement social, réalisées du 1er janvier 2014 au 31 décembre 2022
 
@@ -5076,7 +4998,6 @@ Finalité : Aider les personnes âgées, modestes ou handicapées
 <!-- /champs -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2021 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 97 -->
 
 #### Plus-values réalisées lors de la cession d'immeubles : Modalités de calcul
 
@@ -5161,7 +5082,6 @@ Finalité : Renforcer l'attractivité du marché de l'art en France
 <!-- /champs -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2021 -->
 
 ##### 150406 Exonération temporaire des plus-values de cession d'un droit de surélévation réalisées par les particuliers en vue de la réalisation par le cessionnaire de locaux destinés à l'habitation
 
@@ -5244,7 +5164,6 @@ Finalité : Favoriser la transmission d'entreprises
 <!-- /champs -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2021 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 99 -->
 
 #### Gains de cessions de valeurs mobilières : Exonérations
 
@@ -5327,7 +5246,6 @@ Finalité : Orienter l'épargne vers le capital des entreprises
 <!-- /champs -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2021 -->
 
 ##### 150706 Exonération des plus-values réalisées à l'occasion de la cession ou du rachat de parts de fonds communs de placement à risques sous certaines conditions
 
@@ -5408,7 +5326,6 @@ Finalité : Orienter l'épargne vers le capital des entreprises
 <!-- /champs -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2021 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 101 -->
 
 ##### 150710 Exonération, sous certaines conditions, des gains nets réalisés lors des cessions à titre onéreux de titres de sociétés de capital-risque (SCR)
 
@@ -5489,7 +5406,6 @@ Finalité : Orienter l'épargne vers le capital des PME
 <!-- /champs -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2021 -->
 
 ### Bénéfices non commerciaux
 
@@ -5576,7 +5492,6 @@ Finalité : Réduire les zones à faible densité médicale
 <!-- /champs -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2021 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 103 -->
 
 ##### 160205 Exonération, dans la limite de 14,5 % d'un plafond révisable chaque année, des sommes perçues par les arbitres et juges sportifs
 
@@ -5659,7 +5574,6 @@ Finalité : Inciter les médecins au conventionnement avec la sécurité sociale
 <!-- /champs -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2021 -->
 
 ##### 160302 Déduction forfaitaire de 3 % déclarée par les médecins conventionnés
 
@@ -5742,7 +5656,6 @@ Finalité : Aider le secteur artistique (jeunes artistes plastiques)
 <!-- /champs -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2021 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 105 -->
 
 ### Bénéfices agricoles
 
@@ -5827,7 +5740,6 @@ Finalité : Aider le secteur agricole
 <!-- /champs -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2021 -->
 
 #### Abattements
 
@@ -5913,7 +5825,6 @@ Finalité : Aider le secteur agricole
 <!-- /champs -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2021 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 107 -->
 
 ##### 170308 Exclusion temporaire du revenu imposable des bénéfices provenant de l'exploitation de terrains auparavant non cultivés affectés à des cultures agréées pour la détermination du revenu imposable afférent aux exploitations agricoles situées dans les DOM
 
@@ -5972,7 +5883,6 @@ Finalité : Aider les commerçants ou artisans modestes partant à la retraite
 <!-- /champs -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2021 -->
 
 ##### 180102 Exonération accordée sous certaines conditions, aux personnes louant ou sous-louant en meublé, une partie de leur habitation principale jusqu'au 31 décembre 2023
 
@@ -6055,7 +5965,6 @@ Finalité : Aider le secteur immobilier
 <!-- /champs -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2021 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 109 -->
 
 ### Dispositions communes aux bénéfices industriels et commerciaux, bénéfices agricoles et bénéfices non commerciaux
 
@@ -6140,7 +6049,6 @@ Finalité : Aider les personnes en longue-maladie indemnisées par la sécurité
 <!-- /champs -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS PLF 2021 -->
 
 ## IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS
 
@@ -6201,7 +6109,6 @@ Finalité : Aider le secteur agricole
 <!-- /champs -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2021 IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS Liste des dépenses fiscales Voies et Moyens II 111 -->
 
 #### Dispositions diverses
 
@@ -6284,7 +6191,6 @@ Finalité : Augmenter les dépenses de recherche et d'innovation
 <!-- /champs -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS PLF 2021 -->
 
 #### Déductions
 
@@ -6367,7 +6273,6 @@ Finalité : Aider les entreprises grandes consommatrices d'énergie
 <!-- /champs -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2021 IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS Liste des dépenses fiscales Voies et Moyens II 113 -->
 
 ### Dispositions communes à l'impôt sur le revenu (bénéfices industriels et commerciaux, bénéfices agricoles et bénéfices non commerciaux) et à l'impôt sur les sociétés
 
@@ -6428,7 +6333,6 @@ Finalité : Aider le secteur artistique
 <!-- /champs -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS PLF 2021 -->
 
 #### Dispositions diverses
 
@@ -6511,7 +6415,6 @@ Finalité : Aider les entreprises ayant subi un sinistre
 <!-- /champs -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2021 IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS Liste des dépenses fiscales Voies et Moyens II 115 -->
 
 ##### 210308 Crédit d'impôt famille
 
@@ -6592,7 +6495,6 @@ Finalité : Développer l'apprentissage
 <!-- /champs -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS PLF 2021 -->
 
 ##### 210313 Crédits d'impôt "Prêt à taux zéro" et "Prêt à taux zéro renforcé PTZ+"
 
@@ -6673,7 +6575,6 @@ Finalité : Aider le secteur agricole biologique
 <!-- /champs -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2021 IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS Liste des dépenses fiscales Voies et Moyens II 117 -->
 
 ##### 210318 Crédit d'impôt en faveur des métiers d'art
 
@@ -6754,7 +6655,6 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /champs -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS PLF 2021 -->
 
 ##### 210324 Crédit d'impôt en faveur de la compétitivité et de l'emploi
 
@@ -6835,7 +6735,6 @@ Finalité : Améliorer la compétitivité des entreprises
 <!-- /champs -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2021 IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS Liste des dépenses fiscales Voies et Moyens II 119 -->
 
 ##### 210327 Exonération des aides reçues par les lauréats du concours "French Tech Tremplin"
 
@@ -6894,7 +6793,6 @@ Finalité : Aider certains espaces géographiques (urbains)
 <!-- /champs -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS PLF 2021 -->
 
 ##### 220102 Exonération plafonnée à 50 000 € du bénéfice réalisé par les entreprises qui exercent une activité dans une zone franche urbaine de troisième génération ou qui créent une activité dans une zone franche urbaine-territoire entrepreneur entre le 1er janvier 2006 et le 31 décembre 2020
 
@@ -6975,7 +6873,6 @@ Finalité : Augmenter les dépenses de recherche
 <!-- /champs -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2021 IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS Liste des dépenses fiscales Voies et Moyens II 121 -->
 
 ### Dispositions communes à l'impôt sur le revenu (bénéfices industriels et commerciaux) et à l'impôt sur les sociétés
 
@@ -7060,7 +6957,6 @@ Finalité : Aider le secteur du transport maritime
 <!-- /champs -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS PLF 2021 -->
 
 ##### 230104 Déduction exceptionnelle en faveur des simulateurs d'apprentissage de la conduite
 
@@ -7141,7 +7037,6 @@ Finalité : Aider les entreprises grandes consommatrices d'énergie
 <!-- /champs -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2021 IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS Liste des dépenses fiscales Voies et Moyens II 123 -->
 
 #### Crédits d'impôt
 
@@ -7226,7 +7121,6 @@ Finalité : Aider les bénéficiaires de subventions de développement
 <!-- /champs -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS PLF 2021 -->
 
 #### Provisions
 
@@ -7309,7 +7203,6 @@ Finalité : Aider le secteur des assurances
 <!-- /champs -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2021 IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS Liste des dépenses fiscales Voies et Moyens II 125 -->
 
 ##### 230411 Provision pour risque d’intervention du fonds de garantie des dépôts et de résolution
 
@@ -7392,7 +7285,6 @@ Finalité : Aider le secteur piscicole
 <!-- /champs -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS PLF 2021 -->
 
 ##### 230510 Exonération des plus-values de cession de bateaux affectés au transport fluvial de marchandises
 
@@ -7475,7 +7367,6 @@ Finalité : Aider certains espaces géographiques
 <!-- /champs -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2021 IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS Liste des dépenses fiscales Voies et Moyens II 127 -->
 
 ##### 230604 Exonération totale ou partielle des bénéfices réalisés par les jeunes entreprises innovantes et les jeunes entreprises universitaires (existantes au 1er janvier 2004 ou créées entre le 1er janvier 2004 et le 31 décembre 2022)
 
@@ -7556,7 +7447,6 @@ Finalité : Aider certains espaces géographiques (difficultés d'emploi)
 <!-- /champs -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS PLF 2021 -->
 
 ##### 230607 Exonération des bénéfices réalisés en France et des revenus de source française versés ou perçus par des organismes chargés de l'organisation en France d'une compétition sportive internationale et de leurs filiales, directement liés à l'organisation de la compétition sportive internationale.
 
@@ -7637,7 +7527,6 @@ Finalité : Aider certains espaces géographiques
 <!-- /champs -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2021 IMPÔT SUR LES SOCIÉTÉS Liste des dépenses fiscales Voies et Moyens II 129 -->
 
 ## IMPÔT SUR LES SOCIÉTÉS
 
@@ -7698,7 +7587,6 @@ Finalité : Aider le secteur immobilier social
 <!-- /champs -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LES SOCIÉTÉS PLF 2021 -->
 
 ##### 300106 Exonération des sociétés immobilières pour le commerce et l'industrie et des sociétés agréées pour le financement des télécommunications
 
@@ -7779,7 +7667,6 @@ Finalité : Soutenir l'économie sociale
 <!-- /champs -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2021 IMPÔT SUR LES SOCIÉTÉS Liste des dépenses fiscales Voies et Moyens II 131 -->
 
 ##### 300111 Exonération des bénéfices réalisés, au cours des 24 mois suivant leur création, par les sociétés créées entre le 1er juillet 2007 et le 31 décembre 2020 pour reprendre une entreprise ou des établissements industriels en difficulté
 
@@ -7862,7 +7749,6 @@ Finalité : Orienter l'épargne vers le capital-risque
 <!-- /champs -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LES SOCIÉTÉS PLF 2021 -->
 
 ##### 300204 Exonération d'impôt sur les sociétés de la valeur nette de l'avantage en nature consenti par les personnes morales qui ont pour objet de transférer gratuitement à leurs membres la jouissance d'un bien meuble ou immeuble
 
@@ -7943,7 +7829,6 @@ Finalité : Aider le secteur immobilier
 <!-- /champs -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2021 IMPÔT SUR LES SOCIÉTÉS Liste des dépenses fiscales Voies et Moyens II 133 -->
 
 ##### 300207 Exonération des sociétés unipersonnelles d'investissement à risque (SUIR)
 
@@ -8024,7 +7909,6 @@ Finalité : Aider le secteur des mutuelles
 <!-- /champs -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LES SOCIÉTÉS PLF 2021 -->
 
 ##### 300210 Exonération des sociétés de placement à prépondérance immobilière à capital variable (SPPICAV)
 
@@ -8107,7 +7991,6 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /champs -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2021 IMPÔT SUR LES SOCIÉTÉS Liste des dépenses fiscales Voies et Moyens II 135 -->
 
 ### Provisions et amortissements
 
@@ -8168,7 +8051,6 @@ Finalité : Aider les organismes sans but lucratif
 <!-- /champs -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LES SOCIÉTÉS PLF 2021 -->
 
 #### 320108 Taxation à un taux réduit de certains revenus de capitaux mobiliers perçus par les caisses de retraite et de prévoyance
 
@@ -8249,7 +8131,6 @@ Finalité : Développer les emplois de service à la personne
 <!-- /champs -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2021 IMPÔT SUR LES SOCIÉTÉS Liste des dépenses fiscales Voies et Moyens II 137 -->
 
 #### 320116 Franchise d'impôt sur les sociétés pour les activités lucratives accessoires de certains organismes sans but lucratif lorsque les recettes correspondantes n'excèdent pas une limite indexée, chaque année, sur la prévision de l'indice des prix à la consommation, hors tabac, retenue dans le projet de loi de finances
 
@@ -8330,7 +8211,6 @@ Finalité : Aider le secteur du transport maritime
 <!-- /champs -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LES SOCIÉTÉS PLF 2021 -->
 
 #### 320121 Crédit d'impôt pour dépenses de production d'oeuvres cinématographiques
 
@@ -8412,7 +8292,6 @@ Finalité : Aider le secteur artistique (industrie musicale)
 <!-- /champs -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2021 IMPÔT SUR LES SOCIÉTÉS Liste des dépenses fiscales Voies et Moyens II 139 -->
 
 #### 320129 Crédit d'impôt pour dépenses de production d'oeuvres audiovisuelles
 
@@ -8494,7 +8373,6 @@ Finalité : Aider le secteur audiovisuel
 <!-- /champs -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LES SOCIÉTÉS PLF 2021 -->
 
 #### 320136 Crédit d'impôt à raison des investissements effectués dans le secteur du logement social dans les départements d'outre-mer avant le 31 décembre 2025
 
@@ -8575,7 +8453,6 @@ Finalité : Augmenter les cessions de licences et brevets
 <!-- /champs -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2021 IMPÔT SUR LES SOCIÉTÉS Liste des dépenses fiscales Voies et Moyens II 141 -->
 
 #### 320140 Crédit d'impôt pour dépenses de production d'oeuvres cinématographiques et audiovisuelles engagées par des entreprises de production exécutive
 
@@ -8656,7 +8533,6 @@ Finalité : Aider le secteur artistique (spectacles)
 <!-- /champs -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LES SOCIÉTÉS PLF 2021 -->
 
 #### 320143 Réduction d'impôt pour mise à disposition d'une flotte de vélos
 
@@ -8711,7 +8587,6 @@ Finalité : Aider le secteur audiovisuel
 <!-- /champs -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2021 AUTRES IMPÔTS DIRECTS Liste des dépenses fiscales Voies et Moyens II 143 -->
 
 ## AUTRES IMPÔTS DIRECTS
 
@@ -8744,7 +8619,6 @@ Finalité : Soutenir le secteur sportif
 <!-- /champs -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Liste des dépenses fiscales Voies et Moyens II AUTRES IMPÔTS DIRECTS PLF 2021 -->
 
 ### Impôt sur la fortune immobilière
 
@@ -8829,7 +8703,6 @@ Finalité : Renforcer l'attractivité du territoire
 <!-- /champs -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2021 AUTRES IMPÔTS DIRECTS Liste des dépenses fiscales Voies et Moyens II 145 -->
 
 ##### 440104 Exonération en faveur des petits porteurs détenant moins de 5% du capital ou des droits de vote d'une société d'investissements immobiliers cotée (SIIC)
 
@@ -8886,7 +8759,6 @@ Finalité : Aider les organismes sans but lucratif
 <!-- /champs -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Liste des dépenses fiscales Voies et Moyens II DROITS D'ENREGISTREMENT ET DE TIMBRE PLF 2021 -->
 
 ## DROITS D'ENREGISTREMENT ET DE TIMBRE
 
@@ -8945,7 +8817,6 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /champs -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2021 DROITS D'ENREGISTREMENT ET DE TIMBRE Liste des dépenses fiscales Voies et Moyens II 147 -->
 
 ### Dispositions communes aux mutations à titre gratuit et à titre onéreux
 
@@ -9006,7 +8877,6 @@ Finalité : Aider certains organismes publics et collectivités locales
 <!-- /champs -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Liste des dépenses fiscales Voies et Moyens II DROITS D'ENREGISTREMENT ET DE TIMBRE PLF 2021 -->
 
 ##### 520105 Exonération des monuments historiques classés ou inscrits et des parts de SCI familiales détenant des biens de cette nature
 
@@ -9087,7 +8957,6 @@ Finalité : Aider la famille des victimes d'opérations militaires ou d'actes de
 <!-- /champs -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2021 DROITS D'ENREGISTREMENT ET DE TIMBRE Liste des dépenses fiscales Voies et Moyens II 149 -->
 
 ##### 520109 Exonération partielle de droits de mutation des bois et forêts, des sommes déposées sur un compte d'investissement forestier et d'assurance (CIFA), des parts d'intérêts détenues dans un groupement forestier, des biens ruraux loués par bail à long terme, des parts de GFA et de la fraction des parts de groupements forestiers ruraux représentative de biens de nature forestière et celle représentative de biens de nature agricole
 
@@ -9168,7 +9037,6 @@ Finalité : Aider les associations de protection de l'environnement ou des anima
 <!-- /champs -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Liste des dépenses fiscales Voies et Moyens II DROITS D'ENREGISTREMENT ET DE TIMBRE PLF 2021 -->
 
 ##### 520112 Exonération temporaire des mutations par décès portant sur des immeubles et des droits immobiliers situés en Corse
 
@@ -9249,7 +9117,6 @@ Finalité : Aider les sapeurs-pompiers
 <!-- /champs -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2021 DROITS D'ENREGISTREMENT ET DE TIMBRE Liste des dépenses fiscales Voies et Moyens II 151 -->
 
 ##### 520118 Exonération, sous certaines conditions, de droits de mutation à titre gratuit, à concurrence des trois quarts de leur montant, en faveur des successions et donations intéressant les propriétés non bâties qui ne sont pas de nature de bois et forêts et situées dans les sites NATURA 2000, les zones centrales des parcs nationaux, les réserves naturelles, les sites classés et les espaces naturels remarquables du littoral
 
@@ -9330,7 +9197,6 @@ Finalité : Aider les familles des policiers, gendarmes et agents des douanes d�
 <!-- /champs -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Liste des dépenses fiscales Voies et Moyens II DROITS D'ENREGISTREMENT ET DE TIMBRE PLF 2021 -->
 
 ##### 520123 Exonération de droits de succession sur les immeubles non bâtis ou les droits portant sur ces immeubles, de faible valeur et indivis au sein d'une parcelle cadastrale, pour lesquels le droit de propriété du défunt n'a pas été constaté avant son décès, sous condition de reconstitution des titres de propriété
 
@@ -9411,7 +9277,6 @@ Finalité : Favoriser la transmission de biens nécessitant la reconstitution du
 <!-- /champs -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2021 DROITS D'ENREGISTREMENT ET DE TIMBRE Liste des dépenses fiscales Voies et Moyens II 153 -->
 
 ##### 520127 Exonération de droits de mutation des dons en numéraires reçus par les victimes d'actes terroristes ou, en cas de décès, par leurs proches et des dons numéraires reçus par les militaires, policiers, gendarmes, sapeurs-pompiers ou agents des douanes blessés en opération ou, en cas de décès, par leurs proches
 
@@ -9492,7 +9357,6 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /champs -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Liste des dépenses fiscales Voies et Moyens II DROITS D'ENREGISTREMENT ET DE TIMBRE PLF 2021 -->
 
 #### Abattements
 
@@ -9577,7 +9441,6 @@ Finalité : Aider les anciens combattants
 <!-- /champs -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2021 DROITS D'ENREGISTREMENT ET DE TIMBRE Liste des dépenses fiscales Voies et Moyens II 155 -->
 
 #### Déductions de l'actif
 
@@ -9660,7 +9523,6 @@ Finalité : Favoriser la transmission de biens nécessitant la reconstitution du
 <!-- /champs -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Liste des dépenses fiscales Voies et Moyens II DROITS D'ENREGISTREMENT ET DE TIMBRE PLF 2021 -->
 
 ### Mutations à titre onéreux - Taxe de publicité foncière
 
@@ -9719,7 +9581,6 @@ Finalité : Favoriser les dons aux organismes d'intérêt général
 <!-- /champs -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2021 DROITS D'ENREGISTREMENT ET DE TIMBRE Liste des dépenses fiscales Voies et Moyens II 157 -->
 
 #### Mutations de biens meubles
 
@@ -9802,7 +9663,6 @@ Finalité : Aider certains espaces géographiques
 <!-- /champs -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Liste des dépenses fiscales Voies et Moyens II DROITS D'ENREGISTREMENT ET DE TIMBRE PLF 2021 -->
 
 ##### 530207 Application du droit d'enregistrement de 3% (0,1% à compter du 1er août 2012) pour les actes et conventions conclues à compter du 6 août 2008 sur les cessions d'actions de sociétés d'économie mixte exerçant une activité de construction ou de gestion de logements sociaux et d'organismes d'HLM
 
@@ -9883,7 +9743,6 @@ Finalité : Favoriser la transmission d'entreprises
 <!-- /champs -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2021 DROITS D'ENREGISTREMENT ET DE TIMBRE Liste des dépenses fiscales Voies et Moyens II 159 -->
 
 ##### 530212 Application d'un abattement de 300 000 € sur la valeur du fonds ou de la clientèle en cas de cession en pleine propriété de fonds artisanaux, de fonds de commerce, de fonds agricoles ou de clientèles d'une entreprise individuelle ou de parts ou actions d'une société
 
@@ -9940,7 +9799,6 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /champs -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Liste des dépenses fiscales Voies et Moyens II DROITS D'ENREGISTREMENT ET DE TIMBRE PLF 2021 -->
 
 ### Partages et opérations assimilées
 
@@ -10023,7 +9881,6 @@ Finalité : Aider certains espaces géographiques (Corse)
 <!-- /champs -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2021 DROITS D'ENREGISTREMENT ET DE TIMBRE Liste des dépenses fiscales Voies et Moyens II 161 -->
 
 #### 550105 Exonération du droit de partage de 2,5% à hauteur de la valeur des immeubles situés à Mayotte pour les partages de succession et les licitations de biens héréditaires établis entre le 1er janvier 2018 et le 31 décembre 2025
 
@@ -10082,7 +9939,6 @@ Finalité : Favoriser les échanges d'actifs au sein de groupes de sociétés
 <!-- /champs -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Liste des dépenses fiscales Voies et Moyens II DROITS D'ENREGISTREMENT ET DE TIMBRE PLF 2021 -->
 
 ##### 570102 Exonération du droit proportionnel ou progressif de mutation sur les apports à titre onéreux d'entreprises individuelles faits à des sociétés passibles de l'impôt sur les sociétés
 
@@ -10165,7 +10021,6 @@ Finalité : Aider certaines sociétés mutualistes ou coopératives
 <!-- /champs -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2021 DROITS D'ENREGISTREMENT ET DE TIMBRE Liste des dépenses fiscales Voies et Moyens II 163 -->
 
 ### Prélèvement de 20% sur l'assurance vie
 
@@ -10222,7 +10077,6 @@ Finalité : Favoriser l'investissement vers des actifs plus risqués et plus cib
 <!-- /champs -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Liste des dépenses fiscales Voies et Moyens II TAXE SUR LA VALEUR AJOUTÉE PLF 2021 -->
 
 ## TAXE SUR LA VALEUR AJOUTÉE
 
@@ -10281,7 +10135,6 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /champs -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2021 TAXE SUR LA VALEUR AJOUTÉE Liste des dépenses fiscales Voies et Moyens II 165 -->
 
 #### 710103 Niveau des taux en Guadeloupe, en Martinique et à La Réunion (8,5 % pour le taux normal et 2,1 % pour le taux réduit)
 
@@ -10362,7 +10215,6 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /champs -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Liste des dépenses fiscales Voies et Moyens II TAXE SUR LA VALEUR AJOUTÉE PLF 2021 -->
 
 #### 710107 Exonération de TVA des ventes et importations de riz à La Réunion
 
@@ -10443,7 +10295,6 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /champs -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2021 TAXE SUR LA VALEUR AJOUTÉE Liste des dépenses fiscales Voies et Moyens II 167 -->
 
 #### 710110 Taux de 2,10 % applicable à certaines opérations relatives au logement social outre-mer qui sont éligibles soit aux prêts locatifs sociaux, soit au crédit d’impôt sur les sociétés en faveur de l’investissement dans les logements neufs outre-mer
 
@@ -10502,7 +10353,6 @@ Finalité : Aider les associations conventionnées à but non lucratif
 <!-- /champs -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Liste des dépenses fiscales Voies et Moyens II TAXE SUR LA VALEUR AJOUTÉE PLF 2021 -->
 
 ##### 720107 Exonération des services rendus aux personnes physiques par les associations agréées en application de l'article L. 7232-1 du code du travail
 
@@ -10585,7 +10435,6 @@ Finalité : Aider certains espaces géographiques (Corse)
 <!-- /champs -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2021 TAXE SUR LA VALEUR AJOUTÉE Liste des dépenses fiscales Voies et Moyens II 169 -->
 
 ##### 720202 Exonération de la fourniture d'eau dans les communes ou groupements de communes de moins de 3 000 habitants, avec faculté de renoncer à l'exonération
 
@@ -10666,7 +10515,6 @@ Finalité : Aider le secteur piscicole
 <!-- /champs -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Liste des dépenses fiscales Voies et Moyens II TAXE SUR LA VALEUR AJOUTÉE PLF 2021 -->
 
 ##### 720207 Exonération de TVA sur les objets d'art, de collection et d'antiquité, importés par les établissements agréés par le ministre chargé des affaires culturelles
 
@@ -10725,7 +10573,6 @@ Finalité : Aider le secteur hôtelier
 <!-- /champs -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2021 TAXE SUR LA VALEUR AJOUTÉE Liste des dépenses fiscales Voies et Moyens II 171 -->
 
 ##### 730206 Taux de 10% applicable à la fourniture de logements dans les terrains de camping classés
 
@@ -10806,7 +10653,6 @@ Finalité : Aider le secteur thermal
 <!-- /champs -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Liste des dépenses fiscales Voies et Moyens II TAXE SUR LA VALEUR AJOUTÉE PLF 2021 -->
 
 ##### 730210 Taux de 10 % pour certaines opérations relatives aux logements locatifs sociaux
 
@@ -10887,7 +10733,6 @@ Finalité : Aider à l'amélioration du logement
 <!-- /champs -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2021 TAXE SUR LA VALEUR AJOUTÉE Liste des dépenses fiscales Voies et Moyens II 173 -->
 
 ##### 730214 Taux de 10% pour les services d'aide à la personne fournis par des associations, des entreprises ou des organismes déclarés en application de l'article L. 7232-1-1 du code du travail
 
@@ -10968,7 +10813,6 @@ Finalité : Augmenter la part des énergies renouvelables dans la consommation
 <!-- /champs -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Liste des dépenses fiscales Voies et Moyens II TAXE SUR LA VALEUR AJOUTÉE PLF 2021 -->
 
 ##### 730221 Taux de 10% pour la restauration commerciale (consommation sur place et vente à emporter en vue d'une consommation immédiate)
 
@@ -11049,7 +10893,6 @@ Finalité : Diminuer la consommation énergétique des logements
 <!-- /champs -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2021 TAXE SUR LA VALEUR AJOUTÉE Liste des dépenses fiscales Voies et Moyens II 175 -->
 
 ##### 730224 Taux de 5,5 % pour les droits d’entrée aux réunions sportives
 
@@ -11130,7 +10973,6 @@ Finalité : Aider les personnes âgées, modestes ou handicapées
 <!-- /champs -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Liste des dépenses fiscales Voies et Moyens II TAXE SUR LA VALEUR AJOUTÉE PLF 2021 -->
 
 ##### 730228 Taux de 5,5 % applicable aux importations d’œuvres d’art, d’objets de collection, y compris en provenance d’autre État-membre de l’Union européenne et pour les livraisons d’œuvres d’art effectuées par leur auteur ou ses ayants droits – taux de 10 % applicable aux livraisons d’œuvres d’art effectuées à titre occasionnel par les personnes qui les ont utilisées pour les besoins de leurs exploitations et chez qui elles ont ouvert droit à déduction de la TVA
 
@@ -11211,7 +11053,6 @@ Finalité : Aider le secteur artistique (spectacles)
 <!-- /champs -->
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2021 TAXE SUR LA VALEUR AJOUTÉE Liste des dépenses fiscales Voies et Moyens II 177 -->
 
 ##### 730232 Taux de 10 % applicable aux livraisons de bois de chauffage et produits de bois assimilés
 
@@ -11294,7 +11135,6 @@ Finalité : Aider le secteur artistique (spectacles)
 <!-- /champs -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Liste des dépenses fiscales Voies et Moyens II TAXE SUR LA VALEUR AJOUTÉE PLF 2021 -->
 
 ##### 730302 Taux de 2,10 % applicable aux ventes d'animaux de boucherie et de charcuterie à des personnes non assujetties à la TVA
 
@@ -11375,7 +11215,6 @@ Finalité : Aider certains espaces géographiques (Corse)
 <!-- /champs -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2021 TAXE SUR LA VALEUR AJOUTÉE Liste des dépenses fiscales Voies et Moyens II 179 -->
 
 ### Régimes particuliers
 
@@ -11458,7 +11297,6 @@ Aider les organismes sans but lucratif
 <!-- /champs -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Liste des dépenses fiscales Voies et Moyens II TAXES INTÉRIEURES DE CONSOMMATION PLF 2021 -->
 
 ## TAXES INTÉRIEURES DE CONSOMMATION
 
@@ -11519,7 +11357,6 @@ Finalité : Favoriser le secteur du transport fluvial
 <!-- /champs -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2021 TAXES INTÉRIEURES DE CONSOMMATION Liste des dépenses fiscales Voies et Moyens II 181 -->
 
 ##### 800118 Exonération pour divers gaz (gaz de houille, gaz à l’eau, gaz pauvre et gaz similaires)
 
@@ -11602,7 +11439,6 @@ Finalité : Aider les secteurs du transport maritime et aérien
 <!-- /champs -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Liste des dépenses fiscales Voies et Moyens II TAXES INTÉRIEURES DE CONSOMMATION PLF 2021 -->
 
 ##### 800203 Tarif réduit de taxe intérieure de consommation pour le gaz de pétrole liquéfié (butane, propane) utilisé comme carburant non routier
 
@@ -11683,7 +11519,6 @@ Finalité : Éviter la double taxation du carbone
 <!-- /champs -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2021 TAXES INTÉRIEURES DE CONSOMMATION Liste des dépenses fiscales Voies et Moyens II 183 -->
 
 ##### 800211 Tarif réduit pour les produits énergétiques (hors gaz naturel et charbon) utilisés dans les installations grandes consommatrices d’énergie exerçant une activité considérée comme exposée à un risque important de fuite carbone
 
@@ -11764,7 +11599,6 @@ Finalité : Éviter la double taxation du carbone
 <!-- /champs -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Liste des dépenses fiscales Voies et Moyens II TAXES INTÉRIEURES DE CONSOMMATION PLF 2021 -->
 
 ##### 800215 Tarif réduit pour le B100, carburant diesel synthétisé à partir d'acides gras
 
@@ -11845,7 +11679,6 @@ Finalité : Aider le secteur des taxis
 <!-- /champs -->
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2021 TAXES INTÉRIEURES DE CONSOMMATION Liste des dépenses fiscales Voies et Moyens II 185 -->
 
 ##### 800221 Tarif réduit (remboursement) pour le gazole utilisé comme carburant par les véhicules routiers de transport de marchandises d'au moins 7,5 tonnes
 
@@ -11926,7 +11759,6 @@ Finalité : Aider les entreprises de transport public
 <!-- /champs -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Liste des dépenses fiscales Voies et Moyens II TAXES INTÉRIEURES DE CONSOMMATION PLF 2021 -->
 
 ##### 800225 Tarif réduit pour le gazole utilisé pour le transport ferroviaire de personnes ou de marchandises sur le réseau ferré national
 
@@ -12007,7 +11839,6 @@ Finalité : Aider le secteur du transport maritime
 <!-- /champs -->
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2021 TAXES INTÉRIEURES DE CONSOMMATION Liste des dépenses fiscales Voies et Moyens II 187 -->
 
 ##### 800228 Tarif réduit pour l’essence E5 (essences SP98 et SP95) commercialisée en Corse
 
@@ -12090,7 +11921,6 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /champs -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Liste des dépenses fiscales Voies et Moyens II TAXES INTÉRIEURES DE CONSOMMATION PLF 2021 -->
 
 ### Taxe intérieure de consommation sur la fourniture d'électricité
 
@@ -12175,7 +12005,6 @@ Finalité : Aider les entreprises grandes consommatrices d'énergie
 <!-- /champs -->
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2021 TAXES INTÉRIEURES DE CONSOMMATION Liste des dépenses fiscales Voies et Moyens II 189 -->
 
 ##### 820204 Tarif réduit pour l’électricité consommée par les transports collectifs ferroviaires et routiers (train, métro, tramway, câble, autobus hybride rechargeable et électrique, trolleybus)
 
@@ -12256,7 +12085,6 @@ Finalité : Aider le secteur numérique
 <!-- /champs -->
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Liste des dépenses fiscales Voies et Moyens II TAXES INTÉRIEURES DE CONSOMMATION PLF 2021 -->
 
 ##### 820207 Tarif réduit pour l'électricité directement fournie, lors de leur stationnement à quai dans les ports, aux navires de pêche, aux navires des autorités publiques et aux navires utilisés à des fins commerciales
 
@@ -12311,7 +12139,6 @@ Finalité : Aider le secteur du transport maritime
 <!-- /champs -->
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2021 TAXES INTÉRIEURES DE CONSOMMATION Liste des dépenses fiscales Voies et Moyens II 191 -->
 
 ### Taxe intérieure de consommation sur le gaz naturel
 
@@ -12398,7 +12225,6 @@ Finalité : Aider le secteur énergétique - biomasse
 <!-- /champs -->
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Liste des dépenses fiscales Voies et Moyens II TAXES INTÉRIEURES DE CONSOMMATION PLF 2021 -->
 
 ##### 830203 Tarif réduit pour le gaz naturel consommé pour déshydrater les légumes et plantes aromatiques, autres que les pommes de terres, les champignons et les truffes, par les entreprises pour lesquelles cette consommation est supérieure à 800 wattheures par euro de valeur ajoutée
 
@@ -12453,7 +12279,6 @@ Finalité : Aider le secteur agricole
 <!-- /champs -->
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2021 TAXES INTÉRIEURES DE CONSOMMATION Liste des dépenses fiscales Voies et Moyens II 193 -->
 
 ### Taxe intérieure de consommation sur les charbons
 
@@ -12540,7 +12365,6 @@ Finalité : Aider le secteur énergétique - biomasse
 <!-- /champs -->
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Liste des dépenses fiscales Voies et Moyens II AUTRES DROITS PLF 2021 -->
 
 ## AUTRES DROITS
 
@@ -12603,7 +12427,6 @@ Finalité : Aider le secteur audiovisuel (production)
 <!-- /champs -->
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2021 AUTRES DROITS Liste des dépenses fiscales Voies et Moyens II 195 -->
 
 #### Taxe sur services fournis par les opérateurs de communications électroniques (TOCÉ)
 
@@ -12662,7 +12485,6 @@ Finalité : Favoriser l'accès des personnes modestes à la télévision
 <!-- /champs -->
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Liste des dépenses fiscales Voies et Moyens II AUTRES DROITS PLF 2021 -->
 
 #### 950102 Dégrèvement en faveur des personnes de condition modeste au titre des "droits acquis"
 
@@ -12745,7 +12567,6 @@ Finalité : Aider les personnes handicapées
 <!-- /champs -->
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2021 AUTRES DROITS Liste des dépenses fiscales Voies et Moyens II 197 -->
 
 #### 970102 Exonération pour les véhicules accessibles en fauteuil roulant et pour les véhicules acquis par les personnes titulaires d'une carte d'invalidité
 
@@ -12826,7 +12647,6 @@ Finalité : Aider les familles
 <!-- /champs -->
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Liste des dépenses fiscales Voies et Moyens II AUTRES DROITS PLF 2021 -->
 
 ### Composantes de la taxe générale sur les activités polluantes
 
@@ -12887,7 +12707,6 @@ Finalité : Aider les entreprises pour leurs travaux de prévention de risques
 <!-- /champs -->
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2021 IMPÔTS LOCAUX Liste des dépenses fiscales Voies et Moyens II 199 -->
 
 ## IMPÔTS LOCAUX
 
@@ -12948,7 +12767,6 @@ Finalité : Aider certains espaces géographiques (urbains)
 <!-- /champs -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Liste des dépenses fiscales Voies et Moyens II IMPÔTS LOCAUX PLF 2021 -->
 
 ##### 040106 Exonération en faveur des entreprises dont les établissements existants ou créés dans les ZFU créées en 2003 peuvent être exonérés de CFE en l’absence de délibération contraire d’une commune ou d’un EPCI
 
@@ -13029,7 +12847,6 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /champs -->
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2021 IMPÔTS LOCAUX Liste des dépenses fiscales Voies et Moyens II 201 -->
 
 ##### 040109 Exonération en faveur des entreprises dont les établissements existants au 1er janvier 2015 dans un quartier prioritaire de la politique de la ville (QPV) ou créés ou étendus entre le 1er janvier 2015 et le 31 décembre 2022 dans un QPV peuvent être exonérés de CFE en l'absence de délibération contraire d'une commune ou d'un établissement public de coopération intercommunale
 
@@ -13110,7 +12927,6 @@ Finalité : Aider certains espaces géographiques (urbains)
 <!-- /champs -->
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Liste des dépenses fiscales Voies et Moyens II IMPÔTS LOCAUX PLF 2021 -->
 
 ##### 040112 Exonération en faveur des établissements créés entre le 1er janvier 2019 et le 31 décembre 2020 dans une zone de développement prioritaire pouvant bénéficier de l’exonération de cotisation foncière des entreprises
 
@@ -13195,7 +13011,6 @@ Finalité : Aider les personnes âgées ou modestes
 <!-- /champs -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2021 IMPÔTS LOCAUX Liste des dépenses fiscales Voies et Moyens II 203 -->
 
 ##### 050102 Exonération en faveur des immeubles à caractère social
 
@@ -13276,7 +13091,6 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /champs -->
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Liste des dépenses fiscales Voies et Moyens II IMPÔTS LOCAUX PLF 2021 -->
 
 ##### 050108 Exonération des immeubles situés en zones franches urbaines (ZFU), rattachés entre le 1er janvier 2006 et le 31 décembre 2014, à un établissement implanté en ZFU pouvant bénéficier de l'exonération de cotisation foncière des entreprises
 
@@ -13357,7 +13171,6 @@ Finalité : Aider certains espaces géographiques (urbains)
 <!-- /champs -->
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2021 IMPÔTS LOCAUX Liste des dépenses fiscales Voies et Moyens II 205 -->
 
 ##### 050111 Exonération des immeubles situés dans un bassin urbain à dynamiser (BUD) et rattachés à un établissement implanté dans un BUD pouvant bénéficier de l'exonération de cotisation foncière des entreprises
 
@@ -13438,7 +13251,6 @@ Finalité : Aider certains espaces géographiques (espaces ruraux)
 <!-- /champs -->
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Liste des dépenses fiscales Voies et Moyens II IMPÔTS LOCAUX PLF 2021 -->
 
 #### Dégrèvements à la charge de l’État
 
@@ -13521,7 +13333,6 @@ Finalité : Aider les entreprises pour leurs travaux de prévention de risques
 <!-- /champs -->
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2021 IMPÔTS LOCAUX Liste des dépenses fiscales Voies et Moyens II 207 -->
 
 ##### 050204 Dégrèvement égal au quart des dépenses à raison des travaux d'économie d'énergie, sur la cotisation de taxe foncière sur les propriétés bâties pour les organismes HLM et les SEM
 
@@ -13580,7 +13391,6 @@ Finalité : Aider le secteur agricole
 <!-- /champs -->
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Liste des dépenses fiscales Voies et Moyens II IMPÔTS LOCAUX PLF 2021 -->
 
 ##### 060103 Exonération en faveur des terrains plantés en bois
 
@@ -13661,7 +13471,6 @@ Finalité : Aider certains espaces géographiques (Corse)
 <!-- /champs -->
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2021 IMPÔTS LOCAUX Liste des dépenses fiscales Voies et Moyens II 209 -->
 
 ##### 060106 Exonération en faveur des parcelles NATURA 2000
 
@@ -13742,7 +13551,6 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /champs -->
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Liste des dépenses fiscales Voies et Moyens II IMPÔTS LOCAUX PLF 2021 -->
 
 #### Dégrèvements à la charge de l’État
 
@@ -13825,7 +13633,6 @@ Finalité : Aider le secteur agricole
 <!-- /champs -->
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2021 IMPÔTS LOCAUX Liste des dépenses fiscales Voies et Moyens II 211 -->
 
 ### Taxe d'habitation
 
@@ -13912,7 +13719,6 @@ Finalité : Favoriser l'accès des personnes modestes à la location d'un logeme
 <!-- /champs -->
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Liste des dépenses fiscales Voies et Moyens II IMPÔTS LOCAUX PLF 2021 -->
 
 ##### 070204 Dégrèvement de taxe d'habitation en cas de décès du fait d'actes de terrorisme,de la participation à une opération extérieure ou de sécurité intérieure ou dans des circonstances ayant entraîné une citation à l'ordre de la Nation
 
@@ -13971,7 +13777,6 @@ Finalité : Aider certains espaces géographiques (espaces ruraux)
 <!-- /champs -->
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2021 IMPÔTS LOCAUX Liste des dépenses fiscales Voies et Moyens II 213 -->
 
 ##### 090104 Réduction de 25 % des bases imposées en Corse au profit des communes et des EPCI. Suppression des parts départementales et régionales.
 
@@ -14052,7 +13857,6 @@ Finalité : Aider certains espaces géographiques (espaces urbains)
 <!-- /champs -->
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Liste des dépenses fiscales Voies et Moyens II IMPÔTS LOCAUX PLF 2021 -->
 
 ##### 090107 Exonération en faveur des établissements existants au 1er janvier 2006 dans les zones franches urbaines (ZFU) de troisième génération ou créés ou étendus entre le 1er janvier 2006 et le 31 décembre 2014 dans les trois générations de ZFU
 
@@ -14133,7 +13937,6 @@ Finalité : Aider certains espaces géographiques (espaces urbains)
 <!-- /champs -->
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2021 IMPÔTS LOCAUX Liste des dépenses fiscales Voies et Moyens II 215 -->
 
 ##### 090110 Exonération en faveur des entreprises dont les établissements vendent au public des écrits périodiques en qualité de mandataires inscrits à la commission du réseau de la diffusion de la presse et revêtent la qualité de diffuseurs de presse spécialistes
 
@@ -14214,7 +14017,6 @@ Finalité : Aider les entreprises
 <!-- /champs -->
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Liste des dépenses fiscales Voies et Moyens II IMPÔTS LOCAUX PLF 2021 -->
 
 ##### 090113 Exonération de CFE en faveur des établissements créés entre le 1er janvier 2019 et le 31 décembre 2020 dans une zone de développement prioritaire
 
@@ -14301,7 +14103,6 @@ Finalité : Accompagner la politique de redéploiement des armées
 # Annexe
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Annexe Voies et Moyens II RÉPARTITION PAR MISSION ET PROGRAMME PLF 2021 -->
 
 ## RÉPARTITION DES DÉPENSES FISCALES PAR MISSION ET PROGRAMME
 
@@ -14356,7 +14157,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 210316 – Crédit d'impôt en faveur des entreprises agricoles utilisant le mode de production biologique
 
 <!-- p. 219 -->
-<!-- entete-page: PLF 2021 RÉPARTITION PAR MISSION ET PROGRAMME Voies et Moyens II Annexe 219 -->
 
 300101 – Exonération sous certaines conditions : - des coopératives agricoles et de leurs unions ; - des coopératives artisanales et de leurs unions ; - des coopératives d'entreprises de transport ; - des coopératives artisanales de transport fluvial ; - des coopératives maritimes et de leurs unions
 
@@ -14401,7 +14201,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 110249 – Réduction d’impôt sur le revenu au titre des dépenses de restauration d’immeubles bâtis situés dans les sites patrimoniaux remarquables (SPR), les quartiers anciens dégradés, et les quartiers du Nouveau programme national de renouvellement urbain (NPNRU) : Nouveau dispositif Malraux
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Annexe Voies et Moyens II RÉPARTITION PAR MISSION ET PROGRAMME PLF 2021 -->
 
 130302 – Imputation sur le revenu global sans limitation de montant des déficits fonciers supportés par les propriétaires d’immeubles classés ou inscrits au titre des monuments historiques ou labellisés Fondation du patrimoine (immeubles bâtis)
 
@@ -14452,7 +14251,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 120127 – Exonération des indemnités versées aux réservistes en période d'instruction, aux personnes accomplissant un service civique ou une autre forme de volontariat
 
 <!-- p. 221 -->
-<!-- entete-page: PLF 2021 RÉPARTITION PAR MISSION ET PROGRAMME Voies et Moyens II Annexe 221 -->
 
 120144 – Exonération de l’impôt sur le revenu des indemnités versées aux militaires au titre de leur participation aux opérations visant à la défense de la souveraineté de la France et à la préservation de l'intégrité de son territoire, engagées ou renforcées à la suite des attentats commis sur le territoire national en 2015
 
@@ -14505,7 +14303,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 150515 – Abattement fixe applicable aux cessions de titres ou droits par les dirigeants de PME partant à la retraite
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Annexe Voies et Moyens II RÉPARTITION PAR MISSION ET PROGRAMME PLF 2021 -->
 
 150518 – Abattement majoré appliqué aux plus-values sur cessions de titres acquis moins de dix ans après la création d'une PME
 
@@ -14562,7 +14359,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 300206 – Exonérations des produits retirés par les sociétés d'investissements immobiliers cotées, ainsi que par leurs filiales ou des filiales de sociétés de placement à prépondérance immobilière à capital variable ou des filiales conjointes de ces dernières sociétés, et provenant de la location d'immeubles, de la sous-location des immeubles pris en crédit bail ou dont la jouissance a été conférée à titre temporaire par l'État, une collectivité territoriale ou leurs établissements publics, de certains droits réels immobiliers et de certaines plus-values de cession
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2021 RÉPARTITION PAR MISSION ET PROGRAMME Voies et Moyens II Annexe 223 -->
 
 320134 – Crédit d'impôt pour le rachat des entreprises par les salariés
 
@@ -14609,7 +14405,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 820203 – Tarif réduit pour l’électricité consommée sur des sites industriels électro-intensifs où sont exploitées des installations industrielles et pour l’électricité consommée par des entreprises industrielles électro-intensives exploitant des installations industrielles
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Annexe Voies et Moyens II RÉPARTITION PAR MISSION ET PROGRAMME PLF 2021 -->
 
 820206 – Tarif réduit pour l’électricité consommée par un centre de stockage de données numériques, pour la fraction des quantités annuelles excédant un gigawattheure, lorsque la consommation totale d'électricité de ce centre est égale ou supérieure à 1 kilowattheure par euro de valeur ajoutée
 
@@ -14664,7 +14459,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 140107 – Exonération des lots d'obligations et primes de remboursement attachées à des emprunts négociables émis avant le 1er janvier 1992
 
 <!-- p. 225 -->
-<!-- entete-page: PLF 2021 RÉPARTITION PAR MISSION ET PROGRAMME Voies et Moyens II Annexe 225 -->
 
 140109 – Exonération des revenus provenant de l'épargne salariale (participation, plan d'épargne salariale et compartiment épargne salariale des plans d'épargne retraite)
 
@@ -14717,7 +14511,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 710109 – Exclusion de la base d'imposition des marges commerciales sur la distribution de tabac en Guadeloupe, en Martinique et à La Réunion
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Annexe Voies et Moyens II RÉPARTITION PAR MISSION ET PROGRAMME PLF 2021 -->
 
 ### Justice
 
@@ -14768,7 +14561,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 320144 – Crédit d'impôt pour dépenses de création audiovisuelle et cinématographique, redevances versées aux organismes de gestion collective et rémunérations versées directement aux auteurs
 
 <!-- p. 227 -->
-<!-- entete-page: PLF 2021 RÉPARTITION PAR MISSION ET PROGRAMME Voies et Moyens II Annexe 227 -->
 
 ### Anciens combattants, mémoire et liens avec la Nation
 
@@ -14823,7 +14615,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 110256 – Réduction d'impôt au titre des investissements effectués dans le secteur du logement social dans les départements et collectivités d'outre-mer
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Annexe Voies et Moyens II RÉPARTITION PAR MISSION ET PROGRAMME PLF 2021 -->
 
 110258 – Réduction d'impôt sur le revenu en faveur des investissements locatifs réalisés outre-mer jusqu'au 31 décembre 2012 ou, sous conditions, jusqu'au 31 mars 2013 : dispositif SCELLIER OUTRE-MER
 
@@ -14870,7 +14661,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 110242 – Réduction d'impôt pour frais de scolarité dans l'enseignement supérieur
 
 <!-- p. 229 -->
-<!-- entete-page: PLF 2021 RÉPARTITION PAR MISSION ET PROGRAMME Voies et Moyens II Annexe 229 -->
 
 120132 – Exonération d'impôt sur le revenu (sur option) des salaires perçus par les jeunes au titre d'une activité exercée pendant leurs études secondaires ou supérieures ou leurs congés scolaires ou universitaires
 
@@ -14923,7 +14713,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 920101 – Exonération de taxe sur la publicité télévisée sur les messages passés pour le compte d'oeuvres d'utilité publique à l'occasion de grandes campagnes nationales
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Annexe Voies et Moyens II RÉPARTITION PAR MISSION ET PROGRAMME PLF 2021 -->
 
 #### P183 – Protection maladie
 
@@ -14986,7 +14775,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 100201 – Abattement en faveur des personnes âgées ou invalides de condition modeste
 
 <!-- p. 231 -->
-<!-- entete-page: PLF 2021 RÉPARTITION PAR MISSION ET PROGRAMME Voies et Moyens II Annexe 231 -->
 
 110104 – Demi-part supplémentaire pour les contribuables invalides
 
@@ -15037,7 +14825,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 730224 – Taux de 5,5 % pour les droits d’entrée aux réunions sportives
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Annexe Voies et Moyens II RÉPARTITION PAR MISSION ET PROGRAMME PLF 2021 -->
 
 #### P163 – Jeunesse et vie associative
 
@@ -15090,7 +14877,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 800225 – Tarif réduit pour le gazole utilisé pour le transport ferroviaire de personnes ou de marchandises sur le réseau ferré national
 
 <!-- p. 233 -->
-<!-- entete-page: PLF 2021 RÉPARTITION PAR MISSION ET PROGRAMME Voies et Moyens II Annexe 233 -->
 
 820204 – Tarif réduit pour l’électricité consommée par les transports collectifs ferroviaires et routiers (train, métro, tramway, câble, autobus hybride rechargeable et électrique, trolleybus)
 
@@ -15147,7 +14933,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 110268 – Crédit d’impôt destiné à l’acquisition et à la pose de systèmes de charge pour véhicule électrique
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Annexe Voies et Moyens II RÉPARTITION PAR MISSION ET PROGRAMME PLF 2021 -->
 
 180105 – Exonération des produits de la vente d'électricité issue de l'énergie radiative du soleil
 
@@ -15202,7 +14987,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 990101 – Déductibilité de la composante "émissions dans l'air" des contributions ou dons de toute nature versés aux associations agréées de surveillance de la qualité de l’air
 
 <!-- p. 235 -->
-<!-- entete-page: PLF 2021 RÉPARTITION PAR MISSION ET PROGRAMME Voies et Moyens II Annexe 235 -->
 
 #### P217 – Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables
 
@@ -15253,7 +15037,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 120116 – Exonération des gratifications allouées à l'occasion de la remise de la médaille d'honneur du travail
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Annexe Voies et Moyens II RÉPARTITION PAR MISSION ET PROGRAMME PLF 2021 -->
 
 300109 – Exonération des syndicats professionnels et de leurs unions pour leurs activités portant sur l'étude et la défense des droits et des intérêts collectifs matériels ou moraux de leurs membres ou des personnes qu'ils représentent
 
@@ -15304,7 +15087,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 130204 – Déduction dégressive sur les revenus des logements neufs loués à usage d'habitation principale : Dispositif PERISSOL
 
 <!-- p. 237 -->
-<!-- entete-page: PLF 2021 RÉPARTITION PAR MISSION ET PROGRAMME Voies et Moyens II Annexe 237 -->
 
 130208 – Déduction dégressive sur les revenus des logements loués à usage d'habitation principale pour les investissements réalisés entre le 3 avril 2003 et le 31 décembre 2009 : Dispositifs ROBIEN classique et ROBIEN recentré
 
@@ -15351,7 +15133,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 520107 – Exonération sous certaines conditions et dans certaines limites des immeubles neufs acquis entre le 1er juin 1993 et le 31 décembre 1994 ou entre le 1er août et le 31 décembre 1995, et des immeubles anciens acquis entre le 1er août 1995 et le 31 décembre 1996
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Annexe Voies et Moyens II RÉPARTITION PAR MISSION ET PROGRAMME PLF 2021 -->
 
 520125 – Exonération temporaire de DMTG, sous conditions, des donations entre vifs réalisées en pleine propriété d’immeubles neufs à usage d’habitation, pour lesquels un permis de construire a été obtenu entre le 1er septembre 2014 et le 31 décembre 2016, constatées par un acte authentique signé au plus tard dans les trois ans suivant l'obtention du permis, dans la limite d'un plafond variable en fonction du lien de parenté et d'un plafond global de 100 000 € par donateur
 
@@ -15394,7 +15175,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 090114 – Exonération en faveur des établissements exerçant une activité commerciale dans une zone de revitalisation des commerces en milieu rural (ZoRCoMiR)
 
 <!-- p. 239 -->
-<!-- entete-page: PLF 2021 RÉPARTITION PAR MISSION ET PROGRAMME Voies et Moyens II Annexe 239 -->
 
 120121 – Exonération des primes et indemnités versées par l'État aux agents publics et aux salariés dans le cadre de la délocalisation
 
@@ -15441,7 +15221,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 040107 – Exonération en faveur des entreprises dont les établissements existants au 1er janvier 2006 dans les ZFU de troisième génération ou créés ou étendus entre le 1er janvier 2006 et le 31 décembre 2014 dans les trois générations de zones franches urbaines peuvent être exonérés de cotisation foncière des entreprises en l'absence de délibération contraire d'une commune ou d'un établissement public de coopération intercommunale
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Annexe Voies et Moyens II RÉPARTITION PAR MISSION ET PROGRAMME PLF 2021 -->
 
 040109 – Exonération en faveur des entreprises dont les établissements existants au 1er janvier 2015 dans un quartier prioritaire de la politique de la ville (QPV) ou créés ou étendus entre le 1er janvier 2015 et le 31 décembre 2022 dans un QPV peuvent être exonérés de CFE en l'absence de délibération contraire d'une commune ou d'un établissement public de coopération intercommunale
 
@@ -15478,7 +15257,6 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 950102 – Dégrèvement en faveur des personnes de condition modeste au titre des "droits acquis"
 
 <!-- p. 241 -->
-<!-- entete-page: PLF 2021 CORRESPONDANCE JURIDIQUE Voies et Moyens II Annexe 241 -->
 
 ## CORRESPONDANCE JURIDIQUE DES DÉPENSES FISCALES ET DES MODALITÉS DE CALCUL DE L'IMPÔT
 
@@ -15992,7 +15770,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 251 -->
-<!-- entete-page: PLF 2021 CORRESPONDANCE JURIDIQUE Voies et Moyens II Annexe 251 -->
 
 <!-- tableau id=p251-t587 pages=251-252 -->
 | Code des douanes | Dépense fiscale |
@@ -16042,7 +15819,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Annexe Voies et Moyens II CORRESPONDANCE JURIDIQUE PLF 2021 -->
 
 <!-- tableau id=p252-t549 pages=252 -->
 | Bulletin Officiel des Finances Publiques | Dépense fiscale |

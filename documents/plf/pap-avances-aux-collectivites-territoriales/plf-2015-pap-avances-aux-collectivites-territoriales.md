@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2015
 
@@ -80,7 +79,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Avances aux collectivités territoriales
 
@@ -99,7 +97,6 @@ Avances sur le montant des impositions revenant aux départements, communes, ét
 * * *
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Avances aux collectivités territoriales Mission PLF 2015 -->
 
 #### Textes pris dans le cadre de la LOLF :
 
@@ -116,7 +113,6 @@ Ce compte de concours financiers est composé de deux sections :
 - la seconde section retrace les avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes ; l’ordonnateur principal en est le ministre chargé du budget.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2015 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission Avances aux collectivités territoriales 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -139,7 +135,6 @@ Ce compte de concours financiers est composé de deux sections :
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Avances aux collectivités territoriales Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2015 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR SECTION ET LIGNE
 
@@ -157,7 +152,6 @@ Ce compte de concours financiers est composé de deux sections :
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2015 RÉCAPITULATION DES CRÉDITS Mission Avances aux collectivités territoriales 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -181,7 +175,6 @@ Ce compte de concours financiers est composé de deux sections :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Avances aux collectivités territoriales Mission RÉCAPITULATION DES CRÉDITS PLF 2015 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
@@ -197,7 +190,6 @@ Ce compte de concours financiers est composé de deux sections :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 832 -->
 
 # Avances aux collectivités et établissements publics, et à la Nouvelle- Calédonie
 
@@ -214,7 +206,6 @@ Ce compte de concours financiers est composé de deux sections :
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -235,7 +226,6 @@ Ce programme permet à l'État d'aider diverses collectivités qui connaissent d
 - cent deux BOP locaux, confiés aux préfets de départements et deux BOP confiés aux Hauts-Commissaires de la République en Polynésie française et en Nouvelle-Calédonie.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2015 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 832 15 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -276,7 +266,6 @@ Ce programme permet à l'État d'aider diverses collectivités qui connaissent d
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -315,7 +304,6 @@ Ce programme permet à l'État d'aider diverses collectivités qui connaissent d
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2015 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 832 17 -->
 
 <!-- tableau id=p017-t237 pages=17 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -328,7 +316,6 @@ Ce programme permet à l'État d'aider diverses collectivités qui connaissent d
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -345,7 +332,6 @@ Ce programme permet à l'État d'aider diverses collectivités qui connaissent d
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2015 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie JUSTIFICATION AU PREMIER EURO Programme n° 832 19 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -410,7 +396,6 @@ Totaux 6 000 000 0 0 0
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -440,7 +425,6 @@ Les deux procédures d’octroi de ces avances expliquent les modalités de calc
 Procédure déconcentrée : Les crédits sont mis à la disposition des préfets de départements de la métropole et d'outre-mer, de la collectivité territoriale de Saint-Pierre-et-Miquelon, ainsi que des hauts-commissaires de la République en Polynésie française et en Nouvelle-Calédonie.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2015 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie JUSTIFICATION AU PREMIER EURO Programme n° 832 21 -->
 
 Ces crédits permettent aux délégataires d'accorder des avances aux communes et à leurs établissements publics dans la double limite :
 
@@ -453,14 +437,12 @@ L'objet de cette action est de permettre au ministre de l'économie et des finan
 L'article 34 de la loi n° 53-1336 du 31 décembre 1953 habilite le ministre chargé des finances à accorder des avances sur recettes budgétaires à la Nouvelle-Calédonie, à la Polynésie française et aux îles Wallis et Futuna, lorsqu’elles sont confrontées à des difficultés de trésorerie liées à une différence de rythme entre le recouvrement des recettes et le paiement des dépenses.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 ### ACTION n° 04 Avances à la Nouvelle-Calédonie, au titre de la fiscalité du nickel
 
 En 1975, la Nouvelle-Calédonie a institué, à la demande de l'État, un impôt sur les bénéfices industriels et commerciaux des entreprises exerçant leurs activités dans la métallurgie du nickel, qui s'est substitué à un ensemble de droits indirects. En contrepartie de cet effort de modernisation fiscale, l'État s'était engagé à garantir la Nouvelle-Calédonie, jusqu'en 1982, contre tout risque de diminution de ses recettes budgétaires liée à la mise en œuvre de cette réforme fiscale, cette garantie prenant la forme d'avances du Trésor. Tel a été l'objet du protocole signé le 22 juillet 1975 entre l'État et la Nouvelle-Calédonie. La crise du nickel et les difficultés consécutives de la société Le Nickel (SLN) ont entraîné un alourdissement progressif des avances de l'État jusqu'au terme du protocole, qui a été repoussé à 1983. Un nouveau protocole entre l'État et la Nouvelle-Calédonie, signé le 29 juin 1984 pour une durée de dix ans, avait pour objet de réduire progressivement l'effort de l'État et d'inciter la Nouvelle-Calédonie à diversifier ses ressources budgétaires. Le nouveau dispositif mis en place pour dix ans a introduit un coefficient de dégressivité qui s'appliquait au volume réel d'exportations de nickel de la SLN et non plus au volume forfaitaire retenu antérieurement. Il prévoyait en outre qu'à l'expiration du protocole, en 1994, un dispositif de remboursement des avances non apurées serait mis en place. Depuis 1990, la Nouvelle-Calédonie était redevable à l’État de 289,42 M€ d’avances cumulées. Or, en vertu de la loi n° 2008-561 du 17 juin 2008 portant réforme de la prescription en matière civile, la créance de l’État sur la Nouvelle-Calédonie se prescrivait le 18 juin 2013. Compte tenu de l'engagement constant de l'État aux côtés de la Nouvelle-Calédonie, le Premier ministre a décidé de ne pas rouvrir le délai de prescription en demandant l’émission d’un titre de perception et sa notification à la Nouvelle-Calédonie. Le Parlement a voté l’apurement législatif de cette créance dans la loi n° 2013-1279 du 29 décembre 2013 de finances rectificative.
 
 <!-- p. 23 -->
-<!-- entete-page: PROGRAMME 833 -->
 
 # Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes
 
@@ -478,7 +460,6 @@ En 1975, la Nouvelle-Calédonie a institué, à la demande de l'État, un impôt
 <!-- /sommaire -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -499,7 +480,6 @@ Ce programme a pour finalité de garantir aux collectivités territoriales et à
 ### INDICATEUR 2.1 Taux de versement des avances aux collectivités sur la TICPE (ex Taxe Intérieure des Produits Pétroliers)
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2015 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 833 organismes 25 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -546,7 +526,6 @@ Précisions méthodologiques
 Le ratio est égal au nombre d’opérations réalisées à la date prévue rapporté au nombre d’opérations totales.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 Source des données : DGFiP / Enquête déclarative.
 
@@ -557,7 +536,6 @@ Les chiffres indiqués ci-dessus appellent les remarques suivantes :
 - la prévision actualisée 2014 (92,75 %) confirme cette tendance favorable. Cette amélioration continue confirme la bonne appréhension par les services du module comptable du progiciel CHORUS.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2015 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 833 organismes 27 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -588,7 +566,6 @@ Les chiffres indiqués ci-dessus appellent les remarques suivantes :
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -617,7 +594,6 @@ Les chiffres indiqués ci-dessus appellent les remarques suivantes :
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2015 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 833 organismes 29 -->
 
 <!-- tableau id=p029-t237 pages=29 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -630,7 +606,6 @@ Les chiffres indiqués ci-dessus appellent les remarques suivantes :
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -647,7 +622,6 @@ Les chiffres indiqués ci-dessus appellent les remarques suivantes :
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2015 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers JUSTIFICATION AU PREMIER EURO Programme n° 833 organismes 31 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -710,7 +684,6 @@ Totaux 101 466 412 512
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -757,7 +730,6 @@ Les crédits inscrits pour 2014 sur cette action constituent le support budgéta
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2015 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers JUSTIFICATION AU PREMIER EURO Programme n° 833 organismes 33 -->
 
 Cette action finance la compensation au profit des départements du transfert de la gestion et du paiement du revenu minimum d’insertion (RMI) prévue par l’article 59 de la loi de finances pour 2004, et à compter du 1e juin 2009, du revenu de solidarité active (RSA).
 
@@ -799,7 +771,6 @@ Dans le cadre du pacte de confiance et de responsabilité conclu le 16 juillet 2
 Ce transfert contribue à assurer aux départements les ressources pérennes et suffisantes nécessaires au financement des allocations individuelles de solidarité, notamment le RSA qui a fait l’objet d’une revalorisation exceptionnelle dans le cadre du plan de lutte contre la pauvreté et pour l’inclusion sociale.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 Ces nouvelles ressources sont réparties entre départements en fonction de critères de péréquation qui sont fonction d’un indicateur de ressources fiscales et financières, du revenu moyen par habitant, du taux de taxe foncière sur les propriétés bâties, ainsi que de la charge liée à la gestion du revenu de solidarité active, de l’allocation personnalisée d’autonomie et de la prestation de compensation du handicap.
 

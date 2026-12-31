@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # ANNEXE AU PROJET DE LOI DE FINANCES POUR 2023
 
@@ -69,7 +68,6 @@ Il s’inscrit par ailleurs dans le cadre de l’article L. 313-3 du code de la 
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: PLF 2023 − Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction -->
 
 # I. ORGANISATION D’ACTION LOGEMENT
 
@@ -100,7 +98,6 @@ Un bilan global de la réforme du groupe Action Logement a été effectué par l
 [^1]: 1 Le rôle spécifique de la société immobilière des chemins de fer français (SICF), a été préservé dans le cadre de la réforme, en faisant le seul collecteur encore agréé à collecter la PEEC en dehors d’ALS.
 
 <!-- p. 6 -->
-<!-- entete-page: PLF 2023 − Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction -->
 
 ## 3. Dispositif renforcé de suivi et de contrôle du groupe
 
@@ -125,7 +122,6 @@ L’État et les partenaires sociaux d’Action Logement ont conduit à partir d
 -une gouvernance plus efficace, avec la création d’un Comité d’orientation politique du Groupe, enceinte devant permettre aux partenaires sociaux d’échanger sur les orientations stratégiques du groupe, dans le respect des prérogatives des conseils d’administration du groupe et de ses entités.
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2023 − Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction -->
 
 ## 5. Négociation de la convention quinquennale 2023-2027
 
@@ -138,7 +134,6 @@ L’article 16 du présent projet de loi de finances 2023 prévoit la prise en c
 Par ailleurs, la négociation de la prochaine convention quinquennale devra tenir compte de la décision du comptable national (INSEE) de reclasser Action Logement Services, filiale d’Action Logement Groupe, dans le champ des administrations publiques, au sein du sous-secteur des organismes d’administration centrale (ODAC).
 
 <!-- p. 8 -->
-<!-- entete-page: PLF 2023 − Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction -->
 
 # II. RESSOURCES ET EMPLOIS D’ACTION LOGEMENT
 
@@ -165,7 +160,6 @@ La réduction significative et durable des frais de fonctionnement du réseau é
 [^2]: 2 Cet avenant a été conçu comme venant accompagner le plan de relance.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2023 − Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction -->
 
 ## 2. Le plan d’investissement volontaire 2019-2022
 
@@ -194,7 +188,6 @@ Enfin, la distribution de nouvelles aides dans le cadre du PIV induisant des co�
 Le rapport annuel de l’ANCOLS concernant l’évaluation et l’exécution de la convention quinquennale, prévu par l’article L. 342-2 du CCH, n’étant pas encore publié pour 2021, les données figurant dans cette partie proviennent du rapport d’exécution produit par Action Logement et n’ont par conséquent pas été contre-expertisées.
 
 <!-- p. 10 -->
-<!-- entete-page: PLF 2023 − Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction -->
 
 <!-- tableau id=p010-t134 pages=10 -->
 - **Titre** : a. Ressources 2018-2022
@@ -235,7 +228,6 @@ Le rapport annuel de l’ANCOLS concernant l’évaluation et l’exécution de 
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2023 − Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction -->
 
 La décroissance de la trésorerie ne recouvre pas exactement la différence emplois-ressources du fait d’un décalage temporel dans l’exécution des emplois qui est parfois de plusieurs années entre l’engagement et le décaissement définitif, et des périmètres mouvants de comptabilité. Ainsi, une partie du déficit de ressources 2018-2022 devra être couvert sur des emprunts réalisés pendant la période 2023-2027.
 
@@ -270,7 +262,6 @@ S’agissant des emplois, le total cumulé des emplois engagés sur la période 
 [^5]: 5 ENEAL : filiale d’ALI spécialisée dans la rénovation d’établissements médico-sociaux.
 
 <!-- p. 12 -->
-<!-- entete-page: PLF 2023 − Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction -->
 
 <!-- tableau id=p012-t097 pages=12 -->
 | Emplois (en M€) |  | Année | Année | 2018 | 2019 | 2019 | 2020 | 2020 | 2021 | 2021 | Cumul 2018-2021 | Cumul 2018-2021 | Objectif 2018-2022 | Objectif 2018-2022 |  | Exécution cumulée (%) (objectif indicatif : › 80%) |
@@ -301,7 +292,6 @@ Seuls les emplois de la Nouvelle convention quinquennale sont annualisés. Les e
 [^6]: 6 Aides à la mobilité emploi-logement
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2023 − Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction -->
 
 # III. CONTRIBUTION DE LA PEEC AU FINANCEMENT DES POLITIQUES NATIONALES
 
@@ -340,7 +330,6 @@ Concernant le NPNRU, la convention État-AL-ANRU du 11 juillet 2018 relative au 
 -de terrains ou droits à construire issus de l’aménagement foncier des quartiers prioritaires de la politique de la ville (QPV) bénéficiant d’une convention pluriannuelle de renouvellement urbain signée avec l’Agence : ces terrains et droits à construire correspondent à environ 17 500 logements, dont 12 000 seront réalisés par l’AFL et 5 500 par les filiales ESH du groupe ;
 
 <!-- p. 14 -->
-<!-- entete-page: PLF 2023 − Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction -->
 
 -et de droits de réservation de logements locatifs sociaux dans et hors QPV bénéficiant d’une convention pluriannuelle de renouvellement urbain signée avec l’Agence : ces droits de réservation correspondraient à environ 32 700 logements.
 

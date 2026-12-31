@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2023
 
@@ -145,7 +144,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Prêts et avances à des particuliers ou à des organismes privés
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Prêts et avances à des particuliers ou à des organismes privés Mission Présentation du compte PLF 2023 -->
 
 ## Présentation du compte
 
@@ -198,7 +196,6 @@ Ce compte est composé de quatre sections :
 La première section ne comporte plus, depuis 2014, que les « avances aux agents de l’État pour l’amélioration de l’habitat » (ligne de recettes n° 02 et action n° 02 du programme n° 861) et les « avances aux agents de l’État à l’étranger pour la prise en location d’un logement » (ligne de recettes n° 04 et action n° 04 du programme n° 861).
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2023 Prêts et avances à des particuliers ou à des organismes privés Présentation du compte Mission 9 -->
 
 La deuxième section correspond :
 
@@ -215,7 +212,6 @@ La troisième section comporte une unique action : « Prêts à la société c
 La quatrième section comporte une unique action : « Avances remboursables et prêts bonifiés aux entreprises touchées par la crise du covid-19 » (programme n° 877) qui retrace en dépenses et en recettes les versements et les remboursements des avances remboursables et des prêts bonifiés destinés à soutenir la liquidité des petites et moyennes entreprises.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Prêts et avances à des particuliers ou à des organismes privés Mission Équilibre du compte et évaluation des recettes PLF 2023 -->
 
 ## Équilibre du compte et évaluation des recettes
 
@@ -265,7 +261,6 @@ La quatrième section comporte une unique action : « Avances remboursables et
 (+ : excédent ; - : charge)
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2023 Prêts et avances à des particuliers ou à des organismes privés Équilibre du compte et évaluation des recettes Mission 11 -->
 
 ##### ÉVALUATION ET JUSTIFICATION DES RECETTES
 
@@ -289,7 +284,6 @@ La quatrième section comporte une unique action : « Avances remboursables et
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Prêts et avances à des particuliers ou à des organismes privés Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -323,7 +317,6 @@ La quatrième section comporte une unique action : « Avances remboursables et
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2023 Prêts et avances à des particuliers ou à des organismes privés Récapitulation des crédits et des emplois Mission 13 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2022, 2023, 2024 ET 2025
 
@@ -373,7 +366,6 @@ La quatrième section comporte une unique action : « Avances remboursables et
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Prêts et avances à des particuliers ou à des organismes privés Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2022
 
@@ -409,7 +401,6 @@ La quatrième section comporte une unique action : « Avances remboursables et
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Prêts et avances pour le logement des agents de l'État Programme n° 861 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -422,7 +413,6 @@ Responsable du programme n° 861 : Prêts et avances pour le logement des agent
 Afin de faciliter la prise de fonctions des agents de l’État servant à l’étranger, un dispositif d’avances a été créé par l’article 65 de la loi de finances initiale pour 1979, facilitant les démarches relatives à la location d’un logement à proximité du poste d’affectation, dans les pays où les bailleurs privés locaux demandent des montants pouvant aller jusqu’à deux ans de loyer, lors de la prise à bail. Le programme « Prêts et avances pour le logement des agents de l’État » porte les crédits permettant le financement de ces avances.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Prêts et avances pour le logement des agents de l'État Programme n° 861 17 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -451,7 +441,6 @@ Afin de faciliter la prise de fonctions des agents de l’État servant à l’�
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prêts et avances pour le logement des agents de l'État Programme n° 861 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p018-t226 pages=18 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -482,7 +471,6 @@ Afin de faciliter la prise de fonctions des agents de l’État servant à l’�
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2023 Prêts et avances pour le logement des agents de l'État Justification au premier euro Programme n° 861 19 -->
 
 ## Justification au premier euro
 
@@ -498,7 +486,6 @@ Afin de faciliter la prise de fonctions des agents de l’État servant à l’�
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prêts et avances pour le logement des agents de l'État Programme n° 861 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -536,7 +523,6 @@ Totaux 50 000 0 0 0
 Les dépenses du programme 861 sont des avances ; elles sont effectuées en AE et CP.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2023 Prêts et avances pour le logement des agents de l'État Justification au premier euro Programme n° 861 21 -->
 
 ### Justification par action
 
@@ -580,7 +566,6 @@ Chaque avance porte intérêt au taux de 1 % et est remboursable par mensualit�
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prêts pour le développement économique et social Programme n° 862 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -607,7 +592,6 @@ Les dispositifs mis en place dans le contexte de crise économique liée à la c
 ##### INDICATEUR 1.2 : Pérennité des entreprises soutenues, à n+3, mesurée par le taux de remboursement des prêts pour le développement économique et social accordés en n-3
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2023 Prêts pour le développement économique et social Objectifs et indicateurs de performance Programme n° 862 25 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -648,7 +632,6 @@ L’effet de levier est apprécié hors prêts participatifs pour le développem
 Source des données  : CODEFI et CIRI (suivi des prêts pour le développement économique et social).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Prêts pour le développement économique et social Programme n° 862 Objectifs et indicateurs de performance PLF 2023 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -688,7 +671,6 @@ Mode de calcul  : chaque sous-indicateur est construit sur la base du rapport e
 Source des données  : CODEFI et CIRI (suivi des prêts pour le développement économique et social).
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2023 Prêts pour le développement économique et social Objectifs et indicateurs de performance Programme n° 862 27 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -709,7 +691,6 @@ Pour 2023, la cible est révisée à 50 % afin de refléter la réalisation d�
 L’objectif fixé à 70 % traduit à la fois la volonté de renforcer la sélection des dossiers viables au moment de l’octroi des prêts et la prise en compte des conséquences économiques de la crise covid-19 et des risques de défaillance pour une fraction des entreprises soutenues.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Prêts pour le développement économique et social Programme n° 862 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -738,7 +719,6 @@ L’objectif fixé à 70 % traduit à la fois la volonté de renforcer la séle
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Prêts pour le développement économique et social Programme n° 862 29 -->
 
 <!-- tableau id=p029-t226 pages=29 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -769,7 +749,6 @@ L’objectif fixé à 70 % traduit à la fois la volonté de renforcer la séle
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Prêts pour le développement économique et social Programme n° 862 Justification au premier euro PLF 2023 -->
 
 ## Justification au premier euro
 
@@ -786,7 +765,6 @@ L’objectif fixé à 70 % traduit à la fois la volonté de renforcer la séle
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2023 Prêts pour le développement économique et social Justification au premier euro Programme n° 862 31 -->
 
 ### Dépenses pluriannuelles
 
@@ -824,7 +802,6 @@ Totaux 75 000 000 0 0 0
 Les prêts du FDES sont soumis au décret n° 60-703 du 15 juillet 1960 portant organisation du compte spécial « Prêts du fonds de développement économique et social ». Ils peuvent se composer de plusieurs tranches dont le paiement peut être prévu sur plusieurs années. Ce paiement peut être conditionné à la réalisation d’événements en fonction du plan de restructuration envisagé. Le versement de l’intégralité du montant peut être suspendu si l’entreprise a trouvé une solution à ses difficultés (cession d’actifs, nouveaux actionnaires…) ou si elle est entrée en procédure collective. Ainsi, certaines tranches ne sont pas encore tirées par les entreprises alors qu’elles ont été engagées.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Prêts pour le développement économique et social Programme n° 862 Justification au premier euro PLF 2023 -->
 
 ### Justification par action
 
@@ -860,7 +837,6 @@ Le cadre d’intervention a évolué dans le contexte de la crise de la covid-19
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2023 Prêts pour le développement économique et social Justification au premier euro Programme n° 862 33 -->
 
 Les dépenses du programme concernent des prêts remboursables ; elles constituent des dépenses d’opérations financières.
 
@@ -886,7 +862,6 @@ La possibilité de recourir à cet instrument, introduite en 2020, sera close au
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Prêts et avances pour le développement du commerce avec l'Iran Programme n° 868 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -899,7 +874,6 @@ Responsable du programme n° 868 : Prêts et avances pour le développement du 
 Ce programme a pour objectif de fournir les crédits nécessaires à l’amorçage d’un outil de financement souverain des échanges commerciaux avec l’Iran, alors que les canaux de paiements et les financements privés à destination de cet État sont de plus en plus incertains.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2023 Prêts et avances pour le développement du commerce avec l'Iran Présentation des crédits et des dépenses fiscales Programme n° 868 37 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -924,7 +898,6 @@ Ce programme a pour objectif de fournir les crédits nécessaires à l’amorça
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Prêts et avances pour le développement du commerce avec l'Iran Programme n° 868 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p038-t226 pages=38 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -945,7 +918,6 @@ Ce programme a pour objectif de fournir les crédits nécessaires à l’amorça
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2023 Prêts et avances pour le développement du commerce avec l'Iran Justification au premier euro Programme n° 868 39 -->
 
 ## Justification au premier euro
 
@@ -961,7 +933,6 @@ Ce programme a pour objectif de fournir les crédits nécessaires à l’amorça
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Prêts et avances pour le développement du commerce avec l'Iran Programme n° 868 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -997,7 +968,6 @@ Ce programme a pour objectif de fournir les crédits nécessaires à l’amorça
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2023 Prêts et avances pour le développement du commerce avec l'Iran Justification au premier euro Programme n° 868 41 -->
 
 ### Justification par action
 
@@ -1021,7 +991,6 @@ Aucun crédit n’est ouvert pour 2023 au titre de cette action.
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Soutien à la filière nickel en Nouvelle Calédonie Programme n° 878 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1034,7 +1003,6 @@ Responsable du programme n° 878 : Soutien à la filière nickel en Nouvelle Ca
 Le programme 878 contribue à soutenir les activités de la filière nickel en Nouvelle-Calédonie.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Soutien à la filière nickel en Nouvelle Calédonie Programme n° 878 45 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1063,7 +1031,6 @@ Le programme 878 contribue à soutenir les activités de la filière nickel en N
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Soutien à la filière nickel en Nouvelle Calédonie Programme n° 878 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p046-t226 pages=46 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -1085,7 +1052,6 @@ Le programme 878 contribue à soutenir les activités de la filière nickel en N
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2023 Soutien à la filière nickel en Nouvelle Calédonie Justification au premier euro Programme n° 878 47 -->
 
 ## Justification au premier euro
 
@@ -1101,7 +1067,6 @@ Le programme 878 contribue à soutenir les activités de la filière nickel en N
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Soutien à la filière nickel en Nouvelle Calédonie Programme n° 878 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -1137,7 +1102,6 @@ Le programme 878 contribue à soutenir les activités de la filière nickel en N
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2023 Soutien à la filière nickel en Nouvelle Calédonie Justification au premier euro Programme n° 878 49 -->
 
 ### Justification par action
 
@@ -1163,7 +1127,6 @@ Il n’y a pas de nouveau crédit ouvert pour 2023.
 ##### MINISTRE CONCERNÉE : ÉLISABETH BORNE, PREMIÈRE MINISTRE
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Prêts octroyés dans le cadre des programmes des investissements d'avenir Programme n° 876 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1192,7 +1155,6 @@ Le soutien public à ce plan entraînera de nombreux effets positifs pour les é
 - le soutien à l’innovation et à la compétitivité des filières situées en aval, ainsi que la sécurisation de leur approvisionnement en composants.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2023 Prêts octroyés dans le cadre des programmes des investissements d'avenir Présentation des crédits et des dépenses fiscales Programme n° 876 53 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1221,7 +1183,6 @@ Le soutien public à ce plan entraînera de nombreux effets positifs pour les é
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Prêts octroyés dans le cadre des programmes des investissements d'avenir Programme n° 876 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p054-t226 pages=54 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -1250,7 +1211,6 @@ Le soutien public à ce plan entraînera de nombreux effets positifs pour les é
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2023 Prêts octroyés dans le cadre des programmes des investissements d'avenir Justification au premier euro Programme n° 876 55 -->
 
 ## Justification au premier euro
 
@@ -1266,7 +1226,6 @@ Le soutien public à ce plan entraînera de nombreux effets positifs pour les é
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Prêts octroyés dans le cadre des programmes des investissements d'avenir Programme n° 876 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -1302,7 +1261,6 @@ Le soutien public à ce plan entraînera de nombreux effets positifs pour les é
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2023 Prêts octroyés dans le cadre des programmes des investissements d'avenir Justification au premier euro Programme n° 876 57 -->
 
 ### Justification par action
 
@@ -1336,7 +1294,6 @@ Ce prêt d’un montant de 200 M€ ouvert en loi de finances pour 2020 a pour 
 ##### MINISTRE CONCERNÉ : CHRISTOPHE BECHU, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET DE LA COHÉSION DES TERRITOIRES
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle Programme n° 869 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1369,7 +1326,6 @@ Les coûts d’investissement, correspondant au coût de construction de l’inf
 Une part substantielle des investissements, d’environ 530 M€, contribue directement à l’amélioration de l’infrastructure existante, notamment parcourue par le RER B, le Transilien K et les TER Paris-Laon. Le RER B verra par ailleurs sa fréquentation allégée d’une partie de sa clientèle, notamment aux heures de pointe, grâce à la création de la liaison CDG Express.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2023 Prêts à la société concessionnaire de la liaison express entre Paris et Présentation stratégique l'aéroport Paris-Charles de Gaulle Programme n° 869 61 -->
 
 Le besoin de financement, de 2,2 Md€, est couvert :
 
@@ -1390,7 +1346,6 @@ En 2020, le calendrier de réalisation du projet a été affecté par les confin
 Les implications financières de cette décision sont en cours d’instruction d’un point de vue juridique, opérationnel et financier. Elles ont vocation à être traduites dans le cadre d’un deuxième avenant au contrat de concession. A ce stade, compte tenu des premières estimations des surcoûts et afin de ne pas préempter la bonne réalisation des travaux nécessaires à une mise en service du projet début 2027, 200 M€ d’autorisations d’engagement sont ouvertes en 2023 sur le programme 869 avec l’objectif de poursuivre les discussions avec le concessionnaire.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle Programme n° 869 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1419,7 +1374,6 @@ Les implications financières de cette décision sont en cours d’instruction d
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2023 Prêts à la société concessionnaire de la liaison express entre Paris et Présentation des crédits et des dépenses fiscales l'aéroport Paris-Charles de Gaulle Programme n° 869 63 -->
 
 <!-- tableau id=p063-t226 pages=63 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -1450,7 +1404,6 @@ Les implications financières de cette décision sont en cours d’instruction d
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle Programme n° 869 Justification au premier euro PLF 2023 -->
 
 ## Justification au premier euro
 
@@ -1466,7 +1419,6 @@ Les implications financières de cette décision sont en cours d’instruction d
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2023 Prêts à la société concessionnaire de la liaison express entre Paris et Justification au premier euro l'aéroport Paris-Charles de Gaulle Programme n° 869 65 -->
 
 ### Dépenses pluriannuelles
 
@@ -1504,7 +1456,6 @@ Totaux 388 400 000 146 800 000 208 300 228 0
 Le total des AE de l’échéancier correspond aux montants des AE ouvertes sur le programme 869, soit 543 M€ de crédits engagés mais non encore couverts par des paiements au 31 décembre 2022, auxquels il faut ajouter 200  M€ d’AE ouvertes en PLF pour 2023.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle Programme n° 869 Justification au premier euro PLF 2023 -->
 
 ### Justification par action
 
@@ -1530,7 +1481,6 @@ L’article 24 de la loi organique n° 2001-692 du 1er août 2001 relative aux 
 À terme, les recettes du concessionnaire permettront de rembourser le prêt consenti par l’État. Les remboursements s’inscriront en recettes du compte de concours financiers, selon un échéancier défini lors de la signature de la convention de prêt. Le remboursement de ce prêt, sur une durée de 40 ans, assurera la neutralité financière de ce projet pour les finances de l’État. Par ailleurs, le paiement des intérêts constituera une recette non fiscale du budget général.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2023 Prêts à la société concessionnaire de la liaison express entre Paris et Justification au premier euro l'aéroport Paris-Charles de Gaulle Programme n° 869 67 -->
 
 En 2020, le calendrier de réalisation du projet a été affecté par les confinements liés à la crise sanitaire et par l’annulation partielle de l’autorisation environnementale par le tribunal administratif de Montreuil en novembre. Les travaux du chantier ont repris et les conséquences opérationnelles du contentieux sur le planning ont été examinées au sein du comité de suivi Axe Nord qui réunit l’ensemble des parties prenantes sous le pilotage du préfet de région Île-de-France. A la suite de ces travaux, il a été décidé de retenir le scénario le moins impactant pour l’ensemble des projets de l’axe Nord (1er trimestre 2027 pour le CDG Express). Cette décision a été annoncée en novembre 2021.
 
@@ -1555,7 +1505,6 @@ Les implications financières de cette décision sont en cours d’instruction d
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 Programme n° 877 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1600,7 +1549,6 @@ Afin d’accompagner ces entreprises, il leur sera désormais proposé uniquemen
 ##### INDICATEUR 2.3 : Nombre d’emplois soutenus
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2023 Avances remboursables et prêts bonifiés aux entreprises touchées par la Objectifs et indicateurs de performance crise de la covid-19 Programme n° 877 71 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1639,7 +1587,6 @@ Mode de calcul : Nombre d’entreprises ayant bénéficié du dispositif et ayan
 Depuis son instauration en 2020, le dispositif n’a cessé de monter en charge, ainsi le taux de défaillance prévu s’établit à 15 %. Malgré le sérieux qui est porté à l’instruction des dossiers d’octroi afin d’éviter tout risque de défaillance à court et moyen terme, il demeure cependant difficile d’établir des prévisions à moyen et long terme. Le taux reste jusqu’à présent mécaniquement contenu du fait du grand nombre de prêts nouveaux qui sont accordés, nonobstant l’augmentation du nombre de défaillances. Ainsi, 32 dossiers sont entrés en procédure collective, 17 d’entre eux ont fait l’objet d’une liquidation judiciaire.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 Programme n° 877 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -1692,7 +1639,6 @@ Mode de calcul  : Montant annuel des sommes dues et échues impayées / Total du
 En 2021, le taux de recouvrement a été supérieur aux prévisions (100 % contre 85 % prévus initialement). Les aides octroyées à partir de juillet 2020 bénéficient d’un différé de remboursement du capital de 1 ou 3 ans, de sorte que les entreprises ont remboursé trimestriellement les intérêts, ce qui a représenté en 2021 des sommes relativement faibles. Il est attendu que cet indicateur baisse, en répercussion de la hausse des défaillances d’entreprises ou de leurs difficultés pour rembourser les sommes dues. La prévision est donc de 85 % en 2022 et 2023.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2023 Avances remboursables et prêts bonifiés aux entreprises touchées par la Objectifs et indicateurs de performance crise de la covid-19 Programme n° 877 73 -->
 
 #### INDICATEUR
 
@@ -1753,7 +1699,6 @@ Source des données  : Reporting interne de la mission de restructuration des en
 Mode de calcul : Montant total accordé en € / Nombre d’emplois concernés
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 Programme n° 877 Objectifs et indicateurs de performance PLF 2023 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1808,7 +1753,6 @@ Mode de calcul : Nombre de salariés employés dans les entreprises bénéficiai
 Pour l’exercice 2021, le nombre d’emplois soutenus (11 711) est inférieur aux prévisions (20 000), reflet d’un nombre d’entreprises soutenues inférieur aux prévisions.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2023 Avances remboursables et prêts bonifiés aux entreprises touchées par la Présentation des crédits et des dépenses fiscales crise de la covid-19 Programme n° 877 75 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1833,7 +1777,6 @@ Pour l’exercice 2021, le nombre d’emplois soutenus (11 711) est inférieur 
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 Programme n° 877 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p076-t226 pages=76 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -1854,7 +1797,6 @@ Pour l’exercice 2021, le nombre d’emplois soutenus (11 711) est inférieur 
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2023 Avances remboursables et prêts bonifiés aux entreprises touchées par la Justification au premier euro crise de la covid-19 Programme n° 877 77 -->
 
 ## Justification au premier euro
 
@@ -1870,7 +1812,6 @@ Pour l’exercice 2021, le nombre d’emplois soutenus (11 711) est inférieur 
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 Programme n° 877 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -1906,7 +1847,6 @@ Pour l’exercice 2021, le nombre d’emplois soutenus (11 711) est inférieur 
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2023 Avances remboursables et prêts bonifiés aux entreprises touchées par la Justification au premier euro crise de la covid-19 Programme n° 877 79 -->
 
 ### Justification par action
 

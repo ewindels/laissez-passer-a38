@@ -57,7 +57,6 @@ Ce travail contribue à la littérature sur le sujet de plusieurs façons. En pr
 1.  Cette hypothèse n’est pas déterminante dans le profil des résultats en raison de la petite part que représentent les revenus non individuali­ sables dans le revenu. En revanche, elle apparaît plus cohérente avec les résultats de Frémeaux & Leturcq (2019) qui mettent en évidence que le patrimoine détenu au sein des couples a profondément évolué au cours de la période 1998‑2010, conduisant à une individualisation du patrimoine et à une augmentation des inégalités de patrimoine entre conjoints.
 
 <!-- p. 3 -->
-<!-- entete-page: Effets redistributifs de l’imposition des couples et des familles : une étude par microsimulation de l’impôt sur le revenu -->
 
 et familialisé en France (section 1). La section 2 est consacrée à la présentation d’une nouvelle méthode d’estimation des gains et des pertes associées aux mécanismes conjugaux et fami­ liaux de l’impôt sur le revenu. Une attention particulière est apportée aux hypothèses de répartition individuelle des revenus au sein des couples et de calcul des crédits et réductions d’impôt. Les effets de la conjugalisation et de la familialisation sont ensuite étudiés conjoin­ tement puis distinctement (section 3), puis une dernière partie conclut.
 
@@ -108,7 +107,6 @@ Le cadre légal de l’imposition générale des revenus a beaucoup évolué dep
 4.  Ce mécanisme de plafonnement limite les effets des gains fiscaux dus aux personnes à charge en fixant l’avantage maximal qui résulte du quotient familial. Introduit en 1983, il a suivi la même évolution que le barème général avec un ajustement sur l’inflation sauf en 2011, en raison du gel du barème entre 2011 et 2013. D’autres paramètres de plafonnement existent pour les personnes célibataires, veuves ou divorcées ayant des enfants à charge. 5.  La contribution sociale généralisée (CSG) s’appuie sur une assiette plus large que l’IR et des taux proportionnels sur différents types de revenus. Prélevée à la source, la CSG est souvent ignorée au point de faire dire à certains que les foyers non imposables au titre de l’IR ne paient pas d’impôt : en réalité, le taux moyen d’imposition (IR et CSG) des foyers les plus modestes se situe depuis 2000 autour de 5 %.
 
 <!-- p. 5 -->
-<!-- entete-page: Effets redistributifs de l’imposition des couples et des familles : une étude par microsimulation de l’impôt sur le revenu -->
 
 Les caractéristiques sociodémographiques ont elles aussi évolué sur longue période, comme par exemple l’augmentation du niveau d’éducation des femmes. D’après Bouchet‑Valat (2018), les couples dans lesquels la femme est la plus diplômée sont majoritaires en France en 2016 alors que ce n’était pas le cas avant les années 1960. La mise en commun des ressources au sein des couples a aussi changé (voir Frémeaux & Grégoire‑Marchand, 2018). Néanmoins, cette mutualisation n’est pas toujours complète parmi les couples qui la pratiquent (Ponthieux, 2012). Ainsi, la conjugalisation et la familialisation de l’impôt sur le revenu s’appuient sur des modes de vie qui ont évolué. Les conjoints non mariés et non pacsés ne sont pas fiscalement considérés comme étant en couple  ; l’étude des effets redistributifs de l’IR va permettre de mettre en évidence les ménages qui bénéficient de ces dispositifs et leur ampleur.
 
@@ -145,7 +143,6 @@ En ce qui concerne l’avantage fiscal accordé pour les enfants, certains pays 
 10.  Voir par exemple le tableau 2 dans Allègre et al. (2021) qui recense les différents systèmes appliqués dans les pays de l’OCDE. 11.  Ce modèle de microsimulation est semblable au modèle Ines utilisé dans cette étude. Il s’appuie notamment sur des données de l’ERFS.
 
 <!-- p. 7 -->
-<!-- entete-page: Effets redistributifs de l’imposition des couples et des familles : une étude par microsimulation de l’impôt sur le revenu -->
 
 en matière de conjugalité et d’offre de travail en réaction aux évolutions législatives ou régle­ mentaires, et que ces dernières n’ont pas d’effet à court terme sur les prix.
 
@@ -190,7 +187,6 @@ Pour évaluer la conjugalisation, les revenus des conjoints pacsés ou mariés s
 13.  Environ 50 % des ménages ne perçoivent pas de revenus non indivi­ dualisables. Pour 90 % des ménages, cette part est inférieure à 10 %. Elle dépasse 62 % pour 1 % des ménages.
 
 <!-- p. 9 -->
-<!-- entete-page: Effets redistributifs de l’imposition des couples et des familles : une étude par microsimulation de l’impôt sur le revenu -->
 
 ## 3.1. Structure de l’impôt et effets agrégés
 
@@ -307,7 +303,6 @@ Treize millions de ménages (soit 46 % du total des ménages) sont gagnants au 
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: Effets redistributifs de l’imposition des couples et des familles : une étude par microsimulation de l’impôt sur le revenu -->
 
 se répartissent différemment le long de l’échelle de niveau de vie. La part des ménages gagnants augmente avec le niveau de vie  ; celle des perdants est surtout concentrée entre les déciles 6 et 8. Le montant moyen des gains augmente avec le niveau de vie : il est de 812 € en moyenne pour les 145 000 ménages imposables gagnants appartenant aux 10 % les plus modestes et de 4 549 € en moyenne, soit 5.6 fois plus, pour les 1.9 million de ménages gagnants appartenant aux 10 % les plus aisés.
 
@@ -445,7 +440,6 @@ Lecture : les ménages les 5  % les plus aisés (dernier vingtième) concentren
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: Effets redistributifs de l’imposition des couples et des familles : une étude par microsimulation de l’impôt sur le revenu -->
 
 constat mis à part, les ménages en couple et ayant des enfants sont très nettement surreprésentés parmi les ménages gagnants dans la mesure où ils cumulent potentiellement l’avantage des deux mécanismes.
 
@@ -616,7 +610,6 @@ Individuel Conjugal Réel
 Note : le niveau de vie est celui calculé avec l’impôt sur le revenu en vigueur en 2017. Les catégories de niveau de vie sont calculées sur l’ensemble des individus et demeurent fixes. Lecture : voir Figure I‑B.
 
 <!-- p. 15 -->
-<!-- entete-page: Effets redistributifs de l’imposition des couples et des familles : une étude par microsimulation de l’impôt sur le revenu -->
 
 <!-- tableau id=p015-t085 pages=15 -->
 - **Titre** : Tableau 8 – Gain total des deux dispositifs par configuration familiale
@@ -819,7 +812,6 @@ Plus précisément, le calcul de l’impôt ici simulé correspond à un impôt 
 19.  Une prestation est redistributive si sa part dans le revenu primaire décroît avec le niveau de vie ou croît moins vite que le revenu. Un prélè­ vement est dit redistributif si sa part dans le revenu croît avec le niveau de vie. Il sera considéré comme neutre sur les inégalités s’il est proportionnel aux revenus.
 
 <!-- p. 17 -->
-<!-- entete-page: Effets redistributifs de l’imposition des couples et des familles : une étude par microsimulation de l’impôt sur le revenu -->
 
 #### Figure VII – Impôt mensuel en fonction du salaire net en part de Smic
 
@@ -1016,6 +1008,5 @@ Les gains liés à ces mécanismes bénéficient à 60  % aux couples avec enfa
 Allègre, G., Périvier, H. & Pucci, M. (2021). Taxation of Couples and Marital Status – Simulation of Three Reforms of the Marital Quotient in France. Economie et Statistique / Economics and Statistics, ce numéro. Allègre, G., Périvier, H. & Pucci, M. (2019). Imposition des couples en France et statut marital : simulation de trois réformes du quotient conjugal. OFCE Working paper N° 13. https://spire.sciencespo.fr/notice/2441/1u4nmlgre68gopcegtmgm6cb5s Amar, É. & Guérin, S. (2007). Se marier ou non  : le droit fiscal peut-il aider à choisir  ? Économie et Statistique, 401, 23–37. https://www.insee.fr/fr/statistiques/1377072?sommaire=1377076 André, M. (2019). L’imposition conjointe des couples mariés et pacsés organise une redistribution en direction des couples les plus aisés, dont les effets ont augmenté entre 2012 et 2017. In : Insee Références – France, portrait social, pp. 115–132. https://www.insee.fr/fr/statistiques/4238449?sommaire=4238781 André, M. & Guillot, M. (2014). 1914-2014 : cent ans d’impôt sur le revenu. Institut des politiques publiques, Note IPP N° 12. https://www.ipp.eu/actualites/1914-2014-cent-ans-impot-sur-le-revenu/ André, M. & Sireyjol, A. (2019). Imposition des couples et des familles : effets budgétaires et redistributifs de l’impôt sur le revenu. Insee, Document de travail N° G2019/10. https://www.insee.fr/fr/statistiques/4253854
 
 <!-- p. 19 -->
-<!-- entete-page: Effets redistributifs de l’imposition des couples et des familles : une étude par microsimulation de l’impôt sur le revenu -->
 
 André, M. & Solard, J. (2015). Au titre de la politique familiale, la nation a consacré 4 % du PIB aux enfants en 2013. In : Drees, coll. Études et statistiques. La protection sociale en France et en Europe en 2013, pp. 209–223. https://drees.solidarites-sante.gouv.fr/sites/default/files/2020-12/comptes-protection-sociale-2013.pdf Bouchet-Valat, M. (2018). Hypergamie et célibat selon le statut social en France depuis 1969 : une conver­ gence entre femmes et hommes ? Revue de l’OFCE, 160, 5–45. https://doi.org/10.3917/reof.160.0005 Carbonnier, C. (2007). L’impact de la fiscalité sur la participation des conjoints au marché du travail. Direction générale du Trésor, Documents de travail de la DGTPE N° 2007/05. https://www.tresor.economie.gouv.fr/Articles/7c0e3c63-aa95-4573-b228-d8f53f418f9b/files/ d6cb8ce5-de81-497a-b438-9d3a479b17e1 Collombet, C. (2013). Focus – La fiscalité familiale en Europe. Informations sociales, 175, 114–118. https://doi.org/10.3917/inso.175.0114 Eidelman, A. (2013). L’imposition commune des couples mariés ou pacsés : un avantage qui n’est pas systé­ matique. Insee Analyses N° 9. https://www.insee.fr/fr/statistiques/1521328 Échevin, D. (2003). L’individualisation de l’impôt sur le revenu : équitable ou pas ? Économie & prévision, 160(4), 149–165. https://doi.org/10.3917/ecop.160.0149 Fredon, S. & Sicsic, M. (2020). Ines, le modèle qui simule l’impact des politiques sociales et fiscales. Courrier des statistiques, 4, 42–60. https://www.insee.fr/fr/information/4497070?sommaire=4497095 Frémeaux, N. & Grégoire-Marchand, P. (2018). Le couple contribue-t-il encore à réduire les inégalités ? France Stratégie, Note d’analyse N° 71. https://www.strategie.gouv.fr/publications/couple-contribue-t-reduire-inegalites Frémeaux, N. & Leturcq, M. (2019). Individualisation du patrimoine au sein des couples : quels enjeux pour la fiscalité ? Revue de l’OFCE, 161, 145–175. https://doi.org/10.3917/reof.161.0145 Grobon, S. & Skandalis, D. (2014). Quotient familial, quotient conjugal, impôt individualisé : quels sont les enjeux du débat ? Regards croisés sur l’économie, 15(2), 251–257. https://doi.org/10.3917/rce.015.0251 Haut Conseil à Famille (2011). Architecture des aides aux familles : quelles évolutions pour les 15 prochaines années ? Annexe 3, simulations réalisées par la DG Trésor. Note adoptée par le Haut conseil à la famille, séance du 28 avril 2011. Kalíšková, K. (2014). Labor supply consequences of family taxation: evidence from the Czech Republic. Labour Economics, 30(c), 234–244. https://doi.org/10.1016/j.labeco.2014.04.010 Lalumia, S. (2008). The effects of joint taxation of married couples on labor supply and non-wage income. Journal of Public Economics, 92(7), 1698–1719. https://doi.org/10.1016/j.jpubeco.2008.01.009 Landais, C., Piketty, T. & Saez, E. (2012). Pour une révolution fiscale : un impôt sur le revenu pour le XXIe siècle. Paris : Le Seuil, coll. La République des idées. Martin, H. & Périvier, H. (2018). Les échelles d’équivalence à l’épreuve des nouvelles configurations fami­ liales. Revue économique, 692(2), 303–334. https://www.cairn.info/revue-economique-2018-2-page-303.htm Morin, T. (2014). Écarts de revenus au sein des couples : trois femmes sur quatre gagnent moins que leur conjoint. Insee Première N° 1492. https://www.insee.fr/fr/statistiques/1281400. Moyes, P. & Trannoy, A. (1999). Le quotient familial : une structure fiscale cohérente avec le critère de Lorenz relatif. Économie & prévision, 138-139, 111–124. https://doi.org/10.3406/ecop.1999.5962 Ponthieux, S. (2012). La mise en commun des revenus dans les couples. Insee Première N° 1409. https://www.insee.fr/fr/statistiques/1281044 Sterdyniak, H. (2012). Le système fiscal français doit rester familial. Travail, genre et sociétés, 27(1), 149–155. https://doi.org/10.3917/tgs.027.0149

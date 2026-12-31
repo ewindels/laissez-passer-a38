@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: MISSION SANTE 1 -->
 
 ## ANALYSES DE L’EXECUTION DU BUDGET DE
 
@@ -35,7 +34,6 @@ errata: []
 #### MAI 2012
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 # Mission
 
@@ -46,7 +44,6 @@ errata: []
 ## Programme 183 – Protection maladie
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION SANTE 3 -->
 
 ## Sommaire
 
@@ -71,7 +68,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION SANTE 5 -->
 
 ## Synthèse
 
@@ -98,7 +94,6 @@ Les crédits inscrits au PLF 2011 pour le programme 183 (638 M€ en AE et en CP
 [^1]: 1 La mission Santé étant dépourvue de titre 2, ce plafond d’emplois ne concerne que les opérateurs.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Mais la poursuite de telles ponctions sur le programme 204 conduirait à priver la politique de santé publique, en premier lieu la politique de prévention, des moyens qui lui sont nécessaires.
 
@@ -119,7 +114,6 @@ Aucune réflexion conjointe des ministères chargés de la santé et des finance
 [^2]: 2 LFI et LFR du 19 septembre.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION SANTE 7 -->
 
 #### 6 - Une répartition par titres peu significative
 
@@ -140,7 +134,6 @@ En résumé, l’évaluation apparemment correcte des crédits de la mission mas
 [^3]: 3 Le dynamisme de sa ressource principale (taxe de solidarité additionnelle due par les organismes complémentaires sur leur CA santé hors taxes) avait rendu la dotation d’équilibre superflue, mais la crise économique et le relèvement du plafond de ressources de l’aide à l’acquisition d’une complémentaire santé pourraient changer la donne.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ##### ___________ PRINCIPALES RECOMMANDATIONS __________
 
@@ -161,7 +154,6 @@ Au titre de l’exercice 2011, la Cour formule six nouvelles recommandations pri
 [^4]: 4 Et est susceptible de porter atteinte aux principes d’unité et d’universalité. 5 Sur ce thème, voir les recommandations déjà formulées par la Cour dans le rapport remis en novembre à la commission des affaires sociales du Sénat sur « les dépenses de l’assurance maladie (régime général) hors prise en charge des soins. »
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION SANTE 9 -->
 
 # Introduction
 
@@ -182,7 +174,6 @@ La budgétisation s’effectue au niveau des « unités de budgétisation », au
 [^6]: 6 Ils étaient auparavant pour partie sur le programme 171, pour partie sur le programme 204. 7 Ainsi, l’UO confiée à la DAJ dépend du BOP DGOS et du BOP DGS.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 #### 2 - Programme 183-Protection maladie
 
@@ -203,7 +194,6 @@ La mission Santé présente ainsi trois caractéristiques essentielles :
 [^8]: 8 Comme en 2009 ou 2010, le BOP CMUc n’a pas été doté en 2011, car le résultat cumulé prévisionnel du Fonds CMU, qui assure la gestion de la couverture maladie universelle complémentaire, était positif. 9 Trois sous-actions pour l’action 02 : AME de droit commun, AME « soins urgents » et « autres dispositifs AME » 10 PAP 2011 (page 8). 11 Qui sont de surcroît inférieurs aux dépenses fiscales rattachées à la mission.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION SANTE 11 -->
 
 ## I - PROGRAMMATION ET EXECUTION
 
@@ -241,7 +231,6 @@ Le périmètre du programme 204 a également évolué du fait de la recentralisa
 [^12]: 12 L’impact exact des trois LFR sur la mission Santé est une augmentation des crédits en AE et en CP de 177 124 €.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Il faut enfin noter l’intégration en 2011 du centre technique d’étude et de recherche sur les handicaps et les inadaptations (CTNERHI) au sein de l’École des hautes études en santé publique (EHESP), qui s’est traduite par le transfert en PLF 2011 de 12 ETPT et 1 M€ à l’EHESP au titre de la reprise des activités du Centre.
 
@@ -258,7 +247,6 @@ Pour l’aide médicale d’État de droit commun (action 2, sous-action 1), pri
 [^13]: 13 Transformation de l’Agence française de sécurité sanitaire des produits de santé (AFSSAPS) en Agence nationale de la sécurité du médicament (ANSM) au 1er janvier 2012 et volonté de rendre le financement de la nouvelle agence indépendant des taxes versées par l’industrie pharmaceutique : celles-ci seront désormais enregistrées en recettes de la sécurité sociale et l’ANSM sera financée par le versement d’une subvention pour charge de service public depuis le programme 204. 14 Les crédits de l’UB 1 sont passés entre 2010 et 2011 de 49,8 M€ à 38,7 M€ (-22,3 %) pour les AE, et de 52,9 M€ à 38,6 M€ (-27 %) pour les CP. 15 La ligne « formation médicale initiale » de l’UB6 est, entre 2010 et 2011, passée de 100,5 M€ à 121,4 M€, en AE et CP, soit une hausse de 20,8 %.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION SANTE 13 -->
 
 Le total de 638 M€ voté en LFI pour le programme 183 s’obtient en ajoutant 40 M€ pour les soins urgents des étrangers (action 02, sous-action 2, montant reconduit à l’identique), 8 M€ pour les autres dispositifs AME (action 02 sous-action 3, montant en nette diminution puisqu’il s’élevait à 14 M€ en LFI 2010), et 50 M€ pour le FIVA (action 03, montant reconduit à l’identique)16.
 
@@ -279,7 +267,6 @@ Par la LFR n° 2011-900 du 29 juillet 2011 destinée à financer des mesures en 
 [^16]: 16 La situation du Fonds CMUc (action 01) n’appelait de nouveau pas de dotation d’équilibre. 17 En réalité la dépense s’est avérée moindre que prévue. 18 Pas d’observation sur les deux autres BOP du programme 183.-19 Ceux du programme 183 étaient parallèlement abondés de 5 000 000 € pour indemnisation des victimes du benfluorex.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ##### L’amendement ANTARES
 
@@ -309,7 +296,6 @@ Une telle ponction (l’impact total des LFR s’élève à 39,8 M€ en AE et C
 s'expliquent par une montée en charge moins importante que prévue des stages de second cycle (externes) et de 6ème semestre (internes / SASPAS) due principalement au manque de maîtres de stage.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION SANTE 15 -->
 
 − La publication des textes relatifs au dispositif du développement professionnel continu (DPC) prévu par la loi HPST n’étant finalement intervenue qu'en décembre 2011, le retard important n'a pas permis de financer l’organisme gestionnaire (GIP OGDPC) en 2011.
 
@@ -328,7 +314,6 @@ Dans le cadre de la loi de finances rectificative du 29 juillet 2011, qui a cré
 [^20]: 20 CNG, ATIH, HAS et ASIP. 21 Occupant une place centrale dans le dispositif, l’ONIAM a également bénéficié de la création de 10 ETP.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ##### Calibrage de la LFR de fin d’exercice
 
@@ -369,7 +354,6 @@ Pour le programme 204, l’exécution en 2011 s’établit à 543 953 064 € en
 [^22]: 22 606 - (4 + 10 + 15) – 540 = 37. 23 Source India-Lolf.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION SANTE 17 -->
 
 <!-- tableau id=p017-t191 pages=17 -->
 - **Titre** : Programme 204 - Dépenses de l’exercice 2011 (AE en €)
@@ -410,7 +394,6 @@ Malgré le versement de 7,2 M€ par le BOP DGS à la CNAMTS, au titre de la det
 Les crédits non utilisés en 2011 sur les frais de justice ont permis d’absorber la dotation complémentaire allouée à l’ASIP (0,1 M€).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Pour le programme 183, l’exécution en 2011 au titre du programme 183 s’établit à 677 133 761 € en AE et à 678 689 138 € en CP. La consommation enregistrée pour cet exercice fait, par construction, ressortir un taux d’exécution voisin de 99,9 % par rapport aux crédits disponibles.
 
@@ -434,7 +417,6 @@ Mais la dépense réelle (de la CNAMTS) liée à l’AME de droit commun est lar
 [^24]: 24 La volonté d’assainir les relations financières entre l’État et la CNAMTS s’est en effet traduite par l’apurement des dettes passées (920 M€ en 2007 pour la dette cumulée jusqu’à fin 2006, et 278,5 M€ en 2009 pour la dette cumulée à fin 2008) et l’ouverture des crédits complémentaires nécessaires en LFR de fin de gestion, ce qui avait conduit à constater fin 2010 une créance cumulée de 15,1 M€ (6,0 M€ à fin 2009) de l’État sur la CNAMTS. 25 Les dépenses financées par la CNAMTS se sont élevées à 90 M€ alors que la dotation forfaitaire versée à la CNAMTS est - depuis 2009- restée stable à 40 M€.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION SANTE 19 -->
 
 <!-- tableau id=p019-t191 pages=19 -->
 - **Titre** : Dépenses AME de droit commun (en M€)
@@ -462,7 +444,6 @@ pour les programmes 204 et 183) et 2 % en CP (respectivement de -4,8 % et +9,1 %
 [^26]: 26 Sans tenir compte des reprises d’AE (6,3 M€ en 2010, 1,2 M€ en 2011).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 <!-- tableau id=p020-t191 pages=20 -->
 - **Titre** : Evolution des dépenses de la mission par rapport à 2010 (en M€ et %)
@@ -502,7 +483,6 @@ Source India-Lolf
 L’évolution est contrastée selon les titres et la base de comparaison : les AE consommées sont en augmentation de 3 % par rapport à 2010 et de 7 % par rapport aux AE consommées en 2007. Alors que les AE consommées sur le titre 6 diminuent, celles du titre 3 augmentent dans des proportions beaucoup plus importantes ; la part de ce titre dans la mission passe d’ailleurs de 24,2 % en 2008 à 32,3 % en 2011.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION SANTE 21 -->
 
 Les CP consommés sont, comme les AE, en hausse de 3 % par rapport à 2010 mais leur hausse par rapport à 2008 est double de celle des AE. Pour sa part, le programme 183 a vu sa consommation en AE et CP augmenter de manière très importante tout au long de la période, la stabilisation constatée en 2011 pouvant marquer de ce point de vue un tournant.
 
@@ -521,7 +501,6 @@ Les CP consommés sont, comme les AE, en hausse de 3 % par rapport à 2010 mais 
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION SANTE 23 -->
 
 ## II - PILOTAGE DES MOYENS ALLOUES A LA
 
@@ -544,7 +523,6 @@ Sur le programme 183, seules deux opérations, logiques, de fin de gestion 2011 
 [^27]: 27 A l’exception d’un montant résiduel sur le Fonds Etat Exemplaire de 1 302 €. 28 Au bénéfice, direct ou indirect, du financement de l’AME de droit commun. 29 Trois engagements compris entre 0,1 et 0,2 M€ : un marché d’audit sur les associations subventionnées par la DGS, un marché de fourniture de kits radon et un marché de numérisation des couches de captage des eaux. 30 Versement du 6 décembre au FNAME, à hauteur du total de la réserve dégelée (31,9 M€) et des crédits non consommés au titre des « autres dispositifs AME »
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 La mission ne comprend pas de crédits du titre 2, et il n’a donc pas été fait usage de la fongibilité asymétrique.
 
@@ -579,7 +557,6 @@ Les objectifs semblent stabilisés à - schématiquement - un par action (neuf p
 (7,4 M€) ; versement du 2 janvier 2012 au FNAME à hauteur des 35 M€ ouverts en LFR. 31 Sept pour la DGS, deux pour la DGOS.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION SANTE 25 -->
 
 Les indicateurs de mission étaient au nombre de quatre en 2011 : séropositivités diagnostiquées au stade « sida », participation au dépistage organisé du cancer du sein, consommation annuelle d’alcool par habitant, prévalence du tabagisme quotidien chez les jeunes. Mais ce dernier, alors même que le tabagisme constitue un enjeu majeur de santé publique, a été supprimé dans la liste des indicateurs de mission – et aussi dans celle des indicateurs du programme 204 du PAP 2012.
 
@@ -600,7 +577,6 @@ Du côté de la DGOS, les objectifs et indicateurs ne portent que sur des domain
 [^32]: 32 5,07 M€ pour la politique destinée à lutter contre les pratiques addictives, 7,4 M€ pour financer l’INPES sur ce thème (un tiers, l’assurance maladie apportant le reste), 40 M€ pour les campagnes de dépistage du cancer du sein, 6,1 M€ pour le plan national contre le SIDA, 8,24 M€ pour financer l’INPES sur le thème de la santé sexuelle, sommes auxquelles il conviendrait d’ajouter une partie de la subvention de l’INCa et bien sûr des subventions versées aux ARS.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Le ministère est d’avis que « les 9 objectifs et 13 indicateurs34 du programme 204 reflètent parfaitement les axes stratégiques des politiques publiques menées par la DGS [et la DGOS]. »
 
@@ -623,7 +599,6 @@ Pour le BOP « Prévention et sécurité sanitaire » du programme 204 (objectif
 [^33]: 33 Les crédits inscrits au budget de l’État représentent moins de 0,1 % de l’ensemble des dépenses faites au titre de la politique d’offre de soins (c’est en effet l’assurance maladie qui a vocation à couvrir ce type de dépenses). 34 14 indicateurs et 8 sous-indicateurs dans le PAP 2011, 13 indicateurs et 5 sous-indicateurs dans le PAP 2012 (après, notamment, suppression de l’indicateur et du sous-indicateur relatifs à la prévalence du tabagisme quotidien chez les jeunes). 35 Nombre d’indicateurs et sous-indicateurs ramené de 9 à 4 compte tenu de l’absence de crédits à ce titre.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION SANTE 27 -->
 
 Pour le BOP « Modernisation de l’offre de soins » du programme 204 (objectifs 8 et 9), les chiffres de 2011 ne sont pas encore connus ; les deux indicateurs retenus sur le budget triennal enregistrent pour 2010 et 2011 des résultats supérieurs ou très proches des prévisions faites (donc des cibles actualisées).
 
@@ -640,7 +615,6 @@ Il est aussi prévu d’introduire dans les prochains dialogues budgétaires ave
 Pour le BOP « modernisation de l’offre de soins », comme pour le BOP AME du programme 183, il n’y a pas de liens entre l’allocation des moyens et la performance dans la mesure où il s’agit pour la plupart de dépenses d’intervention dites « de guichet ».
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ## III - ANALYSES SPECIFIQUES
 
@@ -676,7 +650,6 @@ Pour le BOP « modernisation de l’offre de soins », comme pour le BOP AME du 
 Les crédits ouverts ont chaque année excédé le plafond prévu par le budget triennal, mais les CP ont davantage dérivé que les AE la première année (0,82 Md€ en AE et 0,91 Md€ en CP) et le sens s’est interverti la deuxième (0,77 Md€ en AE et 0,03 Md€ en CP). L’année 2011 fut plus proche du respect des plafonds, que ce soit en AE (+ 0,05 Md€) ou en CP (+0,04 Md€).
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION SANTE 29 -->
 
 Au total l’écart cumulé sur trois ans avec les plafonds du budget triennal s’élève à 1,64 Md€ en AE et 0,98 Md€ en CP.
 
@@ -705,7 +678,6 @@ On note en outre que l’année 2009 a été « exceptionnelle » du fait de la 
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 <!-- tableau id=p030-t173 pages=30 -->
 | CP en Md€ | 2011 | 2012 |  | 2013 |  |
@@ -750,7 +722,6 @@ Le nombre total des dépenses fiscales rattachées à la mission Santé est de 1
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Sur les 16 dépenses fiscales de la mission en 2011, huit seulement sont pérennes et ont un impact annuel chiffré par la DLF ; six ont été abrogées ou sont bornées dans le temps, et deux sont pérennes mais non chiffrées par la DLF.
 
@@ -792,15 +763,12 @@ Le Comité d’évaluation des dépenses fiscales et des niches sociales, a not�
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION SANTE 33 -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 [^38]: 38 Il semblerait que la somme figurant sur cette ligne résulte d’une imputation erronée
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION SANTE 33 -->
 
 Source : India-Lolf
 
@@ -815,7 +783,6 @@ Si l’on agrégeait ces sommes au titre 6, le total représenterait plus des qu
 [^39]: 39 Il semblerait que la somme figurant sur cette ligne résulte d’une imputation erronée. 40 Leurs crédits de fonctionnement sont imputés sur le programme 124 de la mission Solidarité ; les sommes qui leur sont versées pour la formation médicale initiale (107,9 M€ en 2011) sont déjà imputées au titre 6.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 #### 2 - Le dynamisme des principaux dispositifs depuis cinq ans
 
@@ -858,7 +825,6 @@ Le Fonds CMU, financé par une contribution des organismes complémentaires et, 
 (1) 1 = guichet ; 2 = dotation indexée ; 3 = discrétionnaire (2) Ménages en cas d'indemnisation suite à décision de justice
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Sur la période 2007-2011, la budgétisation de l’aide médicale de l’État (AME) a été marquée par une forte volonté d’assainir les relations financières entre l’État et la sécurité sociale qui s’est traduite par l’apurement des dettes passées (remboursement de 920 M€ en 2007 sur la dette constituée à fin 2006 et de 278,5 M€ en 2009 sur la  dette constituée à fin 2008), une budgétisation plus sincère à partir de l’exercice 2008 et un renforcement des conditions de maîtrise de la dépense, ainsi que la volonté de ne pas créer de nouvelles dettes vis-à-vis de la sécurité sociale44, en réalisant des ouvertures de crédits en LFR de fin de gestion.
 
@@ -875,7 +841,6 @@ La DGOS, sur la base de l’étude réalisée par le CBCM, a mis en place pour l
 [^44]: 44 En faisant voter des crédits supplémentaires dans les LFR de fin de gestion. 45 Quatre articles de la loi de finances pour 2010 ont modifié plusieurs dispositions du code de l’action sociale et des familles (droit de timbre et création du FNAME, ayants-droit, panier de soins, agrément préalable au-delà d’un seuil, renforcement des moyens de lutte contre abus et fraudes, etc.) ; l’article 50 de la LFR du 29 juillet 2011 a modifié la tarification des séjours à l’hôpital des bénéficiaires de l’AME. 46 Et échappent en partie à la maîtrise du responsable de programme. 47 Voir l’instruction n° DGOS/RH1/MAG/2011/193 du 24 mai 2011.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION SANTE 37 -->
 
 Les subventions versées à la Haute autorité de santé (HAS)48, rattachées au BOP de la DGOS, ont été multipliées par plus de sept en cinq ans pour dépasser 8,4 M€ en 2011.
 
@@ -963,7 +928,6 @@ Deux opérateurs ont été en 2011 financés intégralement par des ressources f
 [^50]: 50 La contribution de l’assurance maladie à l’EPRUS est plafonnée à 50 % d’une partie de ses dépenses ; mais, comme l’a déjà relevé la Cour, le fait que le respect de ce plafond s’apprécie sur trois ans peut conduire à des exercices déséquilibrés en faveur de l’assurance maladie. 51 A côté de la mission de service public et du contrôle de l’État, la définition prévoit « un financement en majorité assuré par l’État (subventions, ressources fiscales) ». 52 « Les dépenses de l’assurance maladie (régime général) hors prise en charge des soins », communication à la Commission des affaires sociales du Sénat au titre de l’article LO. 132-3-1 du code des juridictions financières (novembre 2011).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Le montant prévisionnel (au moment du PLF) des taxes et redevances dont bénéficiait l’AFSSAPS, ainsi que le niveau de son fonds de roulement, ont conduit l’État à ne pas lui verser de SCSP en 2011. Mais sa transformation en Agence nationale de la sécurité du médicament et des produits de santé (ANSM) s’est accompagnée de la volonté de rendre son financement indépendant des taxes versées par l’industrie pharmaceutique - qui seront dorénavant enregistrées en recettes de l’assurance maladie (article 26 de la LFSS pour 2012) – et à inscrire en 2012 une subvention de 134,91 M€ à son budget..
 
@@ -1024,7 +988,6 @@ La réduction des dépenses de fonctionnement s’est effectuée sur la base des
 [^56]: 56 Pour chaque opérateur, le CBCM a calculé le taux dépenses de personnel/dépenses totales du budget 2010 ; appliqué au montant de la subvention, ce taux permet de fixer l’assiette sur laquelle la mise en réserve de 0,5 % a été effectuée. 57 Par exemple, 99,5% des dépenses budgétées en 2010 pour l’EPRUS concernent les achats de médicaments et autres dépenses sur lesquelles l’opérateur n’a aucun pouvoir de réduction ; le fonctionnement de l’INCA intègre des dépenses de communication et des frais de déplacement d’experts qui relèvent directement de son activité. 58 Exemple l’INCa.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 #### 3 - Les emplois des opérateurs
 
@@ -1080,7 +1043,6 @@ Pour le Fonds CMU, la DSS, représentée au CA, participe également au comité 
 [^60]: 60 En 2012 (14 en 2011). 61 Les contrats de l’ANSèS et des ARS concernent d’autres chefs de file. 62 Il conviendrait peut-être d’envisager un contrat entre ADALIS et l’INPES.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ## IV - RECOMMANDATIONS DE LA COUR
 
@@ -1151,7 +1113,6 @@ Recommandation n°3 : Suivre attentivement l’impact sur les dépenses AME de l
 [^63]: 63 Sur ce thème, voir les recommandations déjà formulées par la Cour dans le rapport remis en novembre à la commission des affaires sociales du Sénat sur « les dépenses de l’assurance maladie (régime général) hors prise en charge des soins. »
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Recommandation n°4 : Améliorer encore la budgétisation du programme 183 dès lors que les marges de redéploiement entre les programmes de la mission sont épuisées ;
 

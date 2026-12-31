@@ -52,7 +52,6 @@ BUDGÉTAIRE SUR LE PROJET DE loi de finances pour 2025 (n° 324),
 # ____
 
 <!-- p. 3 -->
-<!-- entete-page: — 3 — -->
 
 ## SOMMAIRE
 
@@ -75,14 +74,12 @@ BUDGÉTAIRE SUR LE PROJET DE loi de finances pour 2025 (n° 324),
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: — 4 — -->
 
 L’article 49 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances (LOLF) fixe au 10 octobre la date limite pour le retour des réponses au questionnaire budgétaire
 
 Si, du fait de l’envoi tardif du questionnaire, à cette date, 2 % des réponses relatives à la mission étaient parvenues à la commission des finances, toutefois, la plupart des réponses avaient été reçues à la date de la réunion de la commission des finances, le 29 octobre.
 
 <!-- p. 5 -->
-<!-- entete-page: — 5 — -->
 
 # PRINCIPALES OBSERVATIONS DU RAPPORTEUR SPÉCIAL
 
@@ -101,12 +98,10 @@ Le rapporteur spécial s’est opposé aux suppressions de postes prévues par l
 Le rapporteur spécial, conscient de la nécessité de rationaliser la dépense publique, considère qu’il existe d’autres pistes d’économies que la réduction du nombre d’enseignants, dont la mission est vitale pour l’avenir de la Nation.
 
 <!-- p. 6 -->
-<!-- entete-page: — 6 — -->
 
 C’est pourquoi il s’est abstenu sur le vote des crédits de la mission Enseignement scolaire.
 
 <!-- p. 7 -->
-<!-- entete-page: — 7 — -->
 
 # DONNÉES CLÉS
 
@@ -148,7 +143,6 @@ Les cinq programmes de la mission Enseignement scolaire relevant du ministère d
 Les crédits de personnel, figurant au titre 2, représenteraient 83,3 milliards d’euros en autorisations d’engagement et en crédits de paiement, soit 94 % des crédits de la mission Enseignement scolaire. Ils représentaient 80,74 milliards d’euros d’autorisations d’engagement et de crédits de paiement en loi de finances initiale pour 2024 et augmenteraient donc de 3 % dans le présent projet de loi de finances.
 
 <!-- p. 8 -->
-<!-- entete-page: — 8 — -->
 
 ## Évolution des emplois de la mission Enseignement scolaire
 
@@ -179,7 +173,6 @@ Il existe cinq opérateurs relevant de la mission Enseignement scolaire. Ils son
 (1) À la différence de l’ETP, l’ETPT permet d’inclure dans le décompte la durée de la période de travail des agents sur l’année civile. Un agent qui travaille à 80 % entre le 1er mai et le 31 décembre représente 1x0,8x8 mois = 0,53 ETPT.
 
 <!-- p. 9 -->
-<!-- entete-page: — 9 — -->
 
 ## INTRODUCTION
 
@@ -196,7 +189,6 @@ Cette réforme de fond doit également inclure un recentrage sur les bases essen
 (1) Direction de l’évaluation, de la prospective et de la performance, L’Éducation Nationale en chiffres 2024.
 
 <!-- p. 10 -->
-<!-- entete-page: — 10 — -->
 
 # garantissons aux élèves les repères nécessaires pour aborder le collège avec confiance et progression.
 
@@ -205,7 +197,6 @@ Cependant, aucun de ces efforts ne peut porter pleinement ses fruits sans un cli
 Investir dans l’éducation, ce n’est pas remplir un « tonneau des Danaïdes ». C’est au contraire un engagement vital pour l’avenir de notre Nation. Par respect pour tous les professionnels qui œuvrent au sein de l’institution scolaire, et par respect pour l’effort que la Nation consacre à son école – fût-elle gravement malade, le rapporteur spécial s’est abstenu sur les crédits de la mission Enseignement scolaire en commission.
 
 <!-- p. 11 -->
-<!-- entete-page: — 11 — -->
 
 ## I. MALGRÉ UNE LÉGÈRE AUGMENTATION DES CRÉDITS, UN BUDGET DU
 
@@ -238,7 +229,6 @@ Cette légère augmentation des crédits ne doit pas faire oublier que l’exéc
 (1) Décret n° 2024-124 du 21 février 2024 portant annulation de crédits. (2) Source : réponses au questionnaire budgétaire.
 
 <!-- p. 12 -->
-<!-- entete-page: — 12 — -->
 
 Les crédits de personnel, au titre 2, représenteraient 94 % des crédits de paiement des programmes relevant du ministère de l’Éducation nationale. Ils s’élèveraient à 82,12 milliards d’euros en 2025 (1). Les crédits de titre 2 hors versements au compte d’affectation spéciale (CAS) Pensions représenteraient 58,04 milliards d’euros, contre 57,24 milliards d’euros dans la loi de finances initiale pour 2024, ce qui représenterait une augmentation de 1,4 % (0, 81 milliard d’euros). Cette augmentation a plusieurs causes, et notamment :
 
@@ -271,7 +261,6 @@ En revanche, le schéma d’emplois est négatif. En effet, si le Gouvernement p
 (1) Source : commission des finances d’après le projet annuel de performances pour 2025. (2) Il traduit notamment l’effet financier des évolutions de carrière des personnels (avancement d’échelon, changement de grade, etc.). (3) Sources : réponses au questionnaire budgétaire.
 
 <!-- p. 13 -->
-<!-- entete-page: — 13 — -->
 
 Le rapporteur spécial juge ces suppressions de postes malvenues. Tout d’abord, le Gouvernement les justifie par la baisse démographique, alors que la situation est très nuancée, comme le montrent les données présentées dans les A, B et D du présent I. D’ores et déjà, il convient de souligner que, si le nombre d’élèves baisse dans le premier degré, la baisse n’est pas aussi nette dans le second degré : elle ne s’amorce vraiment que dans les classes de collège dans l’enseignement public. Les effectifs de lycée de l’enseignement public ont augmenté jusqu’à récemment et aucune baisse n’est constatée, ni au collège, ni en lycée, dans l’enseignement privé sous contrat.
 
@@ -288,7 +277,6 @@ Autre exemple, les primes versées aux enseignants du secondaire exerçant en RE
 # Par ailleurs, comme l’ont souligné nos collègues Roger Chudeau et Agnès Carrel dans le rapport de la mission d’information chargée de dresser un panorama et un bilan de l’éducation prioritaire de juillet 2023 : « l’évaluation de la politique
 
 <!-- p. 14 -->
-<!-- entete-page: — 14 — -->
 
 publique de l’éducation prioritaire n’a pas été prévue lors de son lancement dans les années 1980 et il en [a été] de même au fil de ses réformes » (1). Les auteurs du rapport recommandent en particulier de « procéder obligatoirement à l’évaluation de chaque dispositif d’éducation prioritaire avant son éventuelle adaptation ou suppression. » (2).
 
@@ -301,7 +289,6 @@ Le plafond d’emplois du programme passerait de 342 947,00 ETPT en 2024 à 340 
 (1) Rapport d’information de la mission d’information chargée de dresser un panorama et un bilan de l’éducation prioritaire présenté par M. Roger Chudeau, président, et Mme Agnès Carel, rapporteure, Assemblée nationale, 12 juillet 2023, p. 119. (2) Ibid., p. 122. (3) Projet annuel de performances pour 2025, p. 47.
 
 <!-- p. 15 -->
-<!-- entete-page: — 15 — -->
 
 ÉVOLUTION DES EFFECTIFS D’ÉLÈVES DU PREMIER DEGRÉ
 
@@ -333,7 +320,6 @@ Le programme comporte en 2025 sept actions dont cinq (les actions 1, 2, 3, 5 et 
 (1) Source : réponse au questionnaire budgétaire.
 
 <!-- p. 16 -->
-<!-- entete-page: — 16 — -->
 
 <!-- tableau id=p016-t106 pages=16 -->
 - **Titre** : ÉVOLUTION DES CRÉDITS DU PROGRAMME 140 ENSEIGNEMENT SCOLAIRE PUBLIC DU PREMIER DEGRÉ PAR RAPPORT À 2024
@@ -362,7 +348,6 @@ Si le rapporteur spécial juge que la réduction du nombre d’enseignants ne do
 Lors de la création de ce fonds, il a été indiqué qu’il serait doté au total de 500 millions d’euros sur cinq ans. Or la situation actuelle des finances publiques impose de s’interroger sur l’utilité d’une dépense d’un demi-milliard d’euros, fût-elle programmée sur plusieurs années. Face aux défis que l’école doit relever – et en premier lieu celui du recentrage sur les apprentissages fondamentaux – cette dépense n’apparaît pas comme prioritaire. En 2023, certains projets retenus semblaient en tout cas bien loin de cet objectif. Par exemple, ce fonds a servi à financer la création d’un espace pédagogique d’éveil au numérique dans une école maternelle, alors même qu’on souhaite mettre les enfants en garde contre les écrans.
 
 <!-- p. 17 -->
-<!-- entete-page: — 17 — -->
 
 # Il a aussi financé la mise en place d’un FabLab pour promouvoir la fabrication d’objets du quotidien sur le modèle du « faites-le vous-mêmes » dans une école primaire.
 
@@ -383,7 +368,6 @@ Les prévisions de la direction de l’évaluation, de la prospective et de la p
 (1) Projet annuel de performances pour 2025, p. 104. (2) Source : réponses au questionnaire budgétaire. (3) Source : réponses au questionnaire budgétaire.
 
 <!-- p. 18 -->
-<!-- entete-page: — 18 — -->
 
 2025 (par rapport aux effectifs anticipés à la rentrée 2024). Une baisse des effectifs en lycée est également prévue à partir de la rentrée 2024 (de 0,25 %). Mais une légère hausse est prévue à la rentrée 2025 (0,8 %). La baisse des effectifs entrant en lycée à la rentrée 2024 s’explique par des raisons démographiques (la génération 2009, qui entre au lycée, est un peu moins nombreuse que la génération 2006 qui le quitte) ainsi que par la baisse du taux de passage entre la troisième et la seconde générale et technologique observée depuis 2021 (1).
 
@@ -415,7 +399,6 @@ Le programme comprend treize actions dont huit regrouperaient plus de 98 % de cr
 (1) Source : réponses au questionnaire budgétaire. (2) Source : réponse au questionnaire budgétaire.
 
 <!-- p. 19 -->
-<!-- entete-page: — 19 — -->
 
 <!-- tableau id=p019-t106 pages=19 -->
 - **Titre** : ÉVOLUTION DES CRÉDITS DU PROGRAMME 141 ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ PAR RAPPORT À 2024
@@ -446,7 +429,6 @@ Le programme comprend treize actions dont huit regrouperaient plus de 98 % de cr
 L’action 3 « Enseignement professionnel sous statut scolaire » serait dotée en 2025 de 5,51 milliards d’euros en autorisations d’engagement et en crédits de paiement. Elle comporterait 5,24 milliards d’euros de crédits de personnel (soit 95 % des crédits de l’action) ainsi que 0,97 million d’euros de dépenses de fonctionnement, qui correspondent aux frais de déplacement des enseignants. Enfin, elle comporterait 272,01 millions d’euros de dépenses d’intervention qui financent notamment l’allocation de stage des lycéens professionnels (265,65 millions d’euros). Cette allocation a été instituée par le décret n° 2023-765 du 11 août 2023 relatif au versement d’une allocation en faveur des lycéens de la voie professionnelle dans le cadre de la valorisation des périodes de formation en milieu professionnel.
 
 <!-- p. 20 -->
-<!-- entete-page: — 20 — -->
 
 L’action 4 Apprentissage serait dotée en 2025 de 8,20 millions d’euros en autorisations d’engagement et en crédits de paiement. Elle comprendrait 7,58 millions d’euros de crédits de personnel (soit 92 % des crédits de l’action) et 0,62 million d’euros de dépenses de subvention permettant de financer les centres de formation des apprentis, les sections d’apprentissage et des unités de formation par apprentissage implantées dans les établissements publics locaux d’enseignement.
 
@@ -461,7 +443,6 @@ L’action 13 Personnels en situations diverses concerne les personnels mis à d
 Le programme 230 finance les actions et moyens qui contribuent, en complément des enseignements, à faire respecter l’école, à améliorer le climat scolaire, à promouvoir la santé des élèves et à améliorer leur qualité de vie. Il serait doté en 2025 de 8,14 milliards d’euros en autorisations d’engagement contre 8,13 milliards d’euros en loi de finances pour 2024, soit une augmentation de moins de 0,2 %. En crédits de paiement, il serait doté de 8,15 milliards d’euros, contre 8,10 milliards d’euros en loi de finances pour 2024, soit une augmentation de près de 0,7 %. Il représenterait 9 % des crédits alloués à l’Éducation nationale et à la mission Enseignement scolaire.
 
 <!-- p. 21 -->
-<!-- entete-page: — 21 — -->
 
 Les dépenses de titre 2 représenteraient 5,48 milliards d’euros en autorisations d’engagement comme en crédits de paiement, soit 67 % des crédits du programme. Le plafond d’emplois du programme 230 passerait de 103 714 ETPT en 2024 à 124 758 ETPT en 2025 (1). Il augmenterait de 21 044 ETPT soit 20 %.
 
@@ -478,7 +459,6 @@ Le programme comprend sept actions en 2025. Les crédits des actions 2 « Santé
 (1) Projet annuel de performances pour 2025, p. 175. (2) Ibidem. (3)  Projet annuel de performances pour 2025, p. 175-176.
 
 <!-- p. 22 -->
-<!-- entete-page: — 22 — -->
 
 <!-- tableau id=p022-t098 pages=22 -->
 - **Titre** : ÉVOLUTION DES CRÉDITS DU PROGRAMME 230 PAR RAPPORT À 2024
@@ -505,7 +485,6 @@ L’action 2 « Santé scolaire » serait dotée en 2025 de 732,97 millions d’
 (1) La rémunération leur est versée par les établissements publics locaux d’enseignement mais ceux-ci sont subventionnés par l’État. (2) L’article 49 de la loi n° 2019-791 du 26 juillet 2019 pour une école de la confiance permet aux établissements d’enseignement de recruter des assistants d’éducation pour exercer au sein des établissements ou écoles des fonctions d’enseignement intégrées à leur parcours de préprofessionnalisation. Ce parcours est ouvert aux étudiants à partir de la licence 2. Ces derniers peuvent se voir progressivement confier des missions d’éducation, pédagogiques et d’enseignement. Leur quotité de travail est de 8 heures par semaine. (3) Projet annuel de performances pour 2025, p. 187.
 
 <!-- p. 23 -->
-<!-- entete-page: — 23 — -->
 
 L’action 3 « Inclusion scolaire des élèves en situation de handicap » serait dotée en 2025 de 3,01 milliards d’euros en autorisations d’engagement et en crédits de paiement. Elle serait composée à 99 % de dépenses de titre 2 (2,98 milliards d’euros), qui concernent la rémunération des AESH en CDI. Au 1er janvier 2025, la totalité des contrats d’AESH, doit être prise en charge par les rectorats sur le titre 2 et ils ne doivent plus être rémunérés par les établissements publics locaux d’enseignement à partir de subventions relevant du hors titre 2 (1). L’action 3 comprend également 28,79 millions d’euros de dépenses de fonctionnement, qui servent notamment à l’achat de matériel pédagogique adapté.
 
@@ -520,7 +499,6 @@ Enfin, 49,04 millions d’euros serviraient à financer des enveloppes de fonds 
 (1) Projet annuel de performances pour 2025, p. 193. (2) Projet annuel de performances pour 2025, p. 197. (3) Projet annuel de performances pour 2025, p. 197. (4) Évolution prévue par le décret n° 2024-306 du 3 avril 2024 relatif à l’examen automatique du droit à une bourse nationale d’études du second degré et portant diverses dispositions relatives aux bourses nationales du second degré.
 
 <!-- p. 24 -->
-<!-- entete-page: — 24 — -->
 
 l’action est composé de dépenses d’intervention. En particulier, 16,72 millions d’euros de crédits de paiement seraient consacrés au financement des frais de fonctionnement des internats de Sourdun, Montpellier, Marly-le-Roi et Jean Zay (à Paris) ainsi que le Centre international de Valbonne, qui sont des établissements publics nationaux à la charge de l’État.
 
@@ -531,7 +509,6 @@ L’action 7 « Scolarisation à 3 ans » serait dotée en 2025 de 45,21 million
 (1) Le Pass Culture concerne les élèves de moins de dix-huit ans. Il comprend une part collective permettant aux professeurs de financer des activités pour les classes de la sixième à la terminale (son montant varie de 20 à 30 euros par an et par élève. Cette part est financée par la mission Enseignement scolaire. Il comprend également une part individuelle. Les crédits correspondant à la part individuelle sont inscrits au budget du ministère de la Culture. (2) L’opération « École ouverte » vise à favoriser l’intégration sociale et scolaire des élèves et à contribuer à la réussite scolaire et éducative de tous. Elle consiste à accueillir les élèves à l’école pendant les vacances scolaires ainsi que les mercredis et samedis au cours de l’année scolaire. Des activités éducatives, scolaires, culturelles, sportives et de loisir sont ainsi proposées aux élèves. (3) Le programme « Vacances apprenantes » concerne tous les élèves scolarisés du CP à la terminale. Il est développé en priorité dans les réseaux REP et REP + et les quartiers prioritaires de la politique de la ville et une attention particulière est également portée aux territoires ruraux.
 
 <!-- p. 25 -->
-<!-- entete-page: — 25 — -->
 
 # ce titre par l’État ont été définies par le décret du 30 décembre 2019 (1) et l’arrêté du 30 décembre 2019 (2).
 
@@ -569,7 +546,6 @@ Le nombre d’élèves scolarisés dans le premier degré dans l’enseignement 
 2019 relatif aux modalités d’attribution des ressources dues aux communes au titre de l’abaissement de l’âge de l’instruction obligatoire. (3) Projet annuel de performances pour 2025, p. 231.
 
 <!-- p. 26 -->
-<!-- entete-page: — 26 — -->
 
 Par contre, le nombre d’élèves n’a cessé d’augmenter dans le second degré depuis 2017 : il est passé de 1 164 943 élèves à la rentrée 2017 à 1 190 487 élèves à la rentrée 2023 et a donc augmenté de 25 544, soit 2,20 %. Cette augmentation est due non seulement à la hausse des effectifs en lycée (qui ont augmenté de 1,58 % sur la période) mais aussi à celle des effectifs de collège (qui ont augmenté de 2,59 % sur la période) (1). Par ailleurs, alors que les effectifs de collégiens sont en baisse depuis la rentrée 2021 dans l’enseignement public, ils ont continué à augmenter dans l’enseignement privé : le nombre de collégiens est passé de 725 643 à la rentrée 2021 à 726 548, ce qui représente une augmentation de 905 élèves, soit 0,12 %.
 
@@ -580,7 +556,6 @@ Toutefois, le ministère anticipe une baisse des effectifs en collège à compte
 (18 330 élèves). Le nombre d’élèves de lycée est passé de 456 725 à la rentrée 2017 à 463 939 à la rentrée 2023, soit une hausse de 1,58 % (7 214 élèves). Source : commission des finances d’après les réponses au questionnaire budgétaire. (2) Source : réponses au questionnaire budgétaire.
 
 <!-- p. 27 -->
-<!-- entete-page: — 27 — -->
 
 <!-- tableau id=p027-t096 pages=27 -->
 - **Titre** : ÉVOLUTION DES EFFECTIFS D’ÉLÈVES DU SECOND DEGRÉ DANS L’ENSEIGNEMENT PRIVÉ SOUS CONTRAT ENTRE 2022 ET 2025
@@ -608,7 +583,6 @@ Ces légères variations d’effectifs ne sauraient justifier les suppressions d
 (1) Source : réponses au questionnaire budgétaire.
 
 <!-- p. 28 -->
-<!-- entete-page: — 28 — -->
 
 <!-- tableau id=p028-t106 pages=28 -->
 - **Titre** : ÉVOLUTION DES CRÉDITS DU PROGRAMME 139 ENSEIGNEMENT PRIVÉ DU PREMIER ET DU SECOND DEGRÉS PAR RAPPORT À 2024
@@ -642,7 +616,6 @@ L’action 5 Enseignement professionnel sous statut scolaire serait dotée en 20
 (1) L’action 10 « Formation des personnels enseignants » serait dotée en 2025 de 162,93 millions d’euros en autorisations d’engagement et en crédits de paiement. Les dépenses de personnel représenteraient 127,99 millions d’euros, soit près de 79 % des crédits de l’action. L’action 12 Soutien serait dotée en 2025 de 246,22 millions d’euros en autorisations d’engagement et en crédits de paiement et les dépenses de personnel représenteraient 242,63 millions d’euros, soit près de 99 % des crédits de l’action. L’action 12 comprend les crédits relatifs aux prestations versées aux enseignants pouvant prétendre à l’indemnisation de leurs frais de changement de résidence, des congés bonifiés et des frais de déplacement temporaire. Elle comprend aussi les crédits relatifs aux prestations versées aux enseignants bénéficiant du régime temporaire de retraite de l’enseignement privé (RETREP) ou de l’indemnisation du chômage.
 
 <!-- p. 29 -->
-<!-- entete-page: — 29 — -->
 
 L’action 8 Actions sociales en faveur des élèves serait dotée en 2025 de 84,63 millions d’euros en autorisations d’engagement et en crédits de paiement. Elle ne comprendrait que des dépenses d’intervention. Il s’agirait en premier lieu du financement des bourses attribuées dans le second degré, pour un montant de 80,17 millions d’euros. Il s’agirait également de fonds sociaux, pour un montant de 4,46 millions d’euros.
 
@@ -661,7 +634,6 @@ Les dépenses de fonctionnement seraient bien plus faibles (668,15 millions d’
 (1) Projet annuel de performances pour 2025, p. 289.
 
 <!-- p. 30 -->
-<!-- entete-page: — 30 — -->
 
 # en crédits de paiement) et les dépenses d’intervention (8,42 millions d’euros en autorisations d’engagement et 11,42 millions d’euros en crédits de paiement).
 
@@ -692,7 +664,6 @@ Le programme comprendra pas moins de onze actions en 2025. Les autorisations d�
 L’action 1 Pilotage et mise en œuvre des politiques éducatives serait dotée en 2025 de 521,38 millions d’euros en autorisations d’engagement et crédits de paiement, ce qui représenterait un peu plus de 17 % des crédits du programme. Elle comprend uniquement les dépenses de titre 2 relatives aux personnels de l’administration centrale et des services déconcentrés chargés de la conception des politiques éducatives et des contenus pédagogiques de l’enseignement, de la mise en œuvre des politiques éducatives et de l’organisation de la scolarité des élèves ainsi que du pilotage budgétaire et financier de l’ensemble des procédures de gestion administrative du ministère.
 
 <!-- p. 31 -->
-<!-- entete-page: — 31 — -->
 
 L’action 2 Évaluation et contrôle serait dotée en 2025 de 98,09 millions d’euros en autorisations d’engagement et en crédits de paiement et représenterait 3 % des crédits du programme. 94 % des crédits de l’action (92,21 millions d’euros) sont des crédits de titre 2. Cette action finance la rémunération des personnels de l’Inspection générale de l’éducation, du sport et de la recherche ainsi que les dépenses de rémunération et de fonctionnement du Conseil d’évaluation de l’école (1) et de la direction de l’évaluation, de la prospective et de la performance et des services statistiques académiques.
 
@@ -707,7 +678,6 @@ L’action 5 Action internationale serait dotée en 2025 de 13,04 millions d’e
 (1) Le Conseil d’évaluation de l’école a été créé par l’article 40 de la loi n° 2019-791 du 26 juillet 2019 pour une école de la confiance. Il a pour mission d’évaluer l’organisation et les résultats de l’enseignement scolaire. Il veille à la cohérence de toutes les évaluations conduites par le ministère (hors évaluation des personnels) et établit pour ce faire une synthèse des différents travaux d’évaluation sur le système éducatif. Il est aussi chargé de piloter le dispositif national d’évaluation des établissements scolaires déployé dans l’ensemble des académies à partir de l’année scolaire 2019-2020. (2) Le médiateur de l’Éducation nationale et de l’enseignement supérieur reçoit les réclamations individuelles concernant le fonctionnement du service public de l’éducation nationale dans ses relations avec les usagers et ses agents.
 
 <!-- p. 32 -->
-<!-- entete-page: — 32 — -->
 
 programme. Les crédits de personnel du titre 2 représenteraient pas moins de 733,29 millions d’euros, soit 85 % de l’action, qui regroupe notamment les crédits de rémunération des personnels de l’administration centrale et des services académiques chargés de la gestion des ressources humaines et les crédits d’organisation des concours de recrutement de l’ensemble des personnels.
 
@@ -730,7 +700,6 @@ L’action 9 Certification serait dotée en 2025 de 237,50 millions d’euros en
 (1) Ce réseau exerce auprès des établissements d’enseignement et des communautés universitaires et éducatives une mission d’édition de ressources éducatives. (2) Le CEREQ collecte et diffuse les informations utiles à la compréhension de la relation entre formation et emploi, auprès d’un public de chercheurs, de responsables administratifs et syndicaux et d’entreprises.
 
 <!-- p. 33 -->
-<!-- entete-page: — 33 — -->
 
 L’action 10 Transports scolaires serait dotée en 2025 de 3,32 millions d’euros en autorisations d’engagement et en crédits de paiement et représenterait 0,1 % des crédits du programme. Elle ne comprend que des crédits d’intervention qui couvrent les subventions allouées aux familles en vue de la prise en charge partielle des transports scolaires (terrestres, aériens ou maritimes) en Polynésie française, à Saint-Pierre-et-Miquelon et à Wallis-et-Futuna.
 
@@ -749,7 +718,6 @@ Cette augmentation pourrait toutefois ne pas devenir réalité, si, comme l’an
 Le Parisien, 28 octobre 2024, https://www.leparisien.fr/economie/achats-publics-de-fournitures-ces-entreprises-sengraissent-sur-le-dos-des-francais-28-10-2024-S6KMU3WOOFHWTH3MH224N7V33Q.php. (2) Décret n° 2024-124 du 21 février 2024 portant annulation de crédits.
 
 <!-- p. 34 -->
-<!-- entete-page: — 34 — -->
 
 En 2025, les dépenses de personnel, au titre 2, représenteraient 1,18 milliard d’euros en autorisations d’engagement comme en crédits de paiement, soit près de 68 % des crédits du programme. Le plafond d’emplois du programme 143 passerait de 15 605 ETPT en 2024 à 15 887 ETPT en 2025 (1). Il augmenterait de près de 2 % (282 ETPT). Cette évolution s’explique par une mesure de périmètre analogue à celle affectant le programme 230 Vie de l’élève de l’Éducation nationale, qui conduit à intégrer dans le titre 2 :
 
@@ -780,7 +748,6 @@ Le programme comprend cinq actions en 2024. Les crédits de paiement de l’acti
 (1) Projet annuel de performances pour 2025, p. 360. (2) Source : réponses au questionnaire budgétaire. (3) Du fait de coquilles figurant dans le projet annuel de performances pour le programme 143 signalées au rapporteur spécial, ce tableau est réalisé à partir des données que lui a fournies la Direction générale de l’enseignement et de la recherche du ministère de l’Agriculture et de la Souveraineté alimentaire.
 
 <!-- p. 35 -->
-<!-- entete-page: — 35 — -->
 
 L’action 1 Mise en œuvre de l’enseignement dans les établissements publics serait dotée en 2025 de 865,32 millions d’euros en autorisations d’engagement et en crédits de paiement, ce qui représenterait près de la moitié du programme. Il s’agirait à 95 % de crédits de personnel (822,32 millions d’euros) qui concernent les enseignants, les conseillers principaux d’éducation et les personnels administratifs, techniques et de santé ainsi que les accompagnants des élèves en situation de handicap en poste dans les établissements d’enseignement agricole publics.
 
@@ -797,12 +764,10 @@ L’action 3 Aide sociale aux élèves et santé scolaire (enseignement public e
 L’action 4 Mise en œuvre de l’enseignement agricole dans les territoires serait dotée en 2025 de 7,05 millions d’euros en autorisations d’engagement et de 5,25 millions d’euros de crédits de paiement et représenterait 0,3 % des crédits de paiement du programme. Il s’agit de dépenses d’intervention qui financent notamment la mise en œuvre de programmes d’animation et d’actions relatifs à l’insertion, à l’égalité des chances et à la lutte contre les violences, à la lutte contre le décrochage scolaire et les sorties sans qualification ainsi que le Pass Culture (pour la part collective, allouée aux établissements).
 
 <!-- p. 36 -->
-<!-- entete-page: — 36 — -->
 
 L’action 5 Moyens communs à l’enseignement technique agricole (public et privé) serait dotée en 2025 d’un peu plus de 63 millions d’euros en autorisations d’engagement et en crédits de paiement, soit moins de 4 % des crédits du programme. En particulier, 42 millions d’euros seraient consacrés au versement aux élèves de l’enseignement professionnel agricole d’une allocation pour leurs périodes de stage.
 
 <!-- p. 37 -->
-<!-- entete-page: — 37 — -->
 
 # EXAMEN EN COMMISSION
 
@@ -827,7 +792,6 @@ Le programme 141 Enseignement public du second degré représente 45 % des créd
 Quant au programme 139 Enseignement privé du premier et du second degrés, il représente 10 % des crédits alloués à l’Éducation nationale, avec 8,94 milliards d’euros – soit une baisse de 1 % par rapport à 2024. Son plafond d’emplois diminue également : il est réduit de 567 ETPT.
 
 <!-- p. 38 -->
-<!-- entete-page: — 38 — -->
 
 Le résultat médiocre de la France dans le classement Pisa (Programme international pour le suivi des acquis des élèves) devrait être un signal d’alarme nous incitant à recentrer notre politique éducative sur l’apprentissage et la maîtrise des fondamentaux : lire, écrire et compter. Dans ce contexte, il est crucial de maintenir les effectifs d’enseignants, surtout en primaire et au collège, afin de profiter de la baisse de la démographie pour améliorer le taux d’encadrement et offrir ainsi à chaque élève un environnement propice à la réussite.
 
@@ -852,7 +816,6 @@ En conclusion, je m’abstiendrai sur les crédits de la mission Enseignement sc
 M. Bertrand Sorre, rapporteur pour avis de la commission des affaires culturelles et de l’éducation. En 2025, la mission Enseignement scolaire est encore dotée du premier budget de l’État, avec 88,8 milliards d’euros de crédits. Pour l’essentiel, cela reflète la volonté affirmée par le Premier ministre lors de son discours de politique générale de continuer à faire de l’éducation une priorité – ce qui a été le cas des différents gouvernements depuis 2017. Comme l’a indiqué la ministre de l’Éducation nationale, l’heure est à la stabilité, à la continuité et à la consolidation des réformes déjà engagées.
 
 <!-- p. 39 -->
-<!-- entete-page: — 39 — -->
 
 Je me félicite que celles-ci soient pérennisées dans le projet de loi de finances (PLF) pour 2025 : poursuite des dédoublements de classes dans les REP et REP+ ; plafonnement à 24 élèves des effectifs des autres classes en grande section, CP et CE1 ; maintien du dispositif « Devoirs faits » ; mise en œuvre du choc des savoirs au collège, avec l’enseignement des mathématiques et du français en groupes de besoins ; poursuite de la réforme du lycée professionnel ; inclusion volontariste des élèves en situation de handicap, avec le déploiement des pôles d’appui à la scolarité et grâce au recrutement de 2 000 AESH supplémentaires lors de la rentrée prochaine.
 
@@ -877,7 +840,6 @@ Mme Véronique Louwagie (DR). L’amendement propose simplement de revenir au ni
 La commission rejette l’amendement.
 
 <!-- p. 40 -->
-<!-- entete-page: — 40 — -->
 
 Contre l’avis du rapporteur spécial, la commission rejette l’amendement II-CF776 de M. Nicolas Ray.
 
@@ -908,7 +870,6 @@ M. Bertrand Sorre, rapporteur pour avis. Mon amendement a pour but de revenir su
 La baisse du nombre d’élèves est indéniable : ils seront 90 000 en moins lors de la prochaine rentrée scolaire. C’est l’occasion de répartir de manière ambitieuse les 4 000 ETPT maintenus, afin d’éviter les fermetures de classes dans les zones rurales, de réussir le choc des savoirs au collège, de poursuivre la réforme du lycée professionnel et de garantir un climat scolaire apaisé. Cela permettra aussi, bien entendu, d’améliorer la scolarisation des enfants en situation de handicap, conformément à notre volonté d’inclusion.
 
 <!-- p. 41 -->
-<!-- entete-page: — 41 — -->
 
 M. Alexandre Sabatou, rapporteur spécial. Je suis d’accord avec vous en ce qui concerne le maintien du nombre d’enseignants, et je regrette moi aussi que le niveau de nos élèves soit inférieur à celui de nos voisins. Il est donc nécessaire de s’orienter vers une politique plus qualitative, ce qui suppose d’améliorer le taux d’encadrement des élèves.
 
@@ -933,7 +894,6 @@ M. Arnaud Bonnet (EcoS). Nous avons les classes les plus chargées d’Europe. L
 M. Alexandre Sabatou, rapporteur spécial. Monsieur Jolivet, les postes supprimés correspondent à des départs à la retraite qui ne seront pas remplacés. Lorsque des postes ne sont pas pourvus, on a recours à la liste complémentaire du concours de l’année précédente ou à des contractuels.
 
 <!-- p. 42 -->
-<!-- entete-page: — 42 — -->
 
 Les lycées techniques agricoles ont toujours été placés sous la tutelle du ministère chargé de l’Agriculture, de la souveraineté alimentaire et de la forêt, mais notre commission continue d’étudier leur situation et de procéder à des auditions à leur sujet dans le cadre de l’examen du budget. L’enseignement agricole a en outre fait l’objet d’un rapport lors du printemps de l’évaluation 2024.
 
@@ -970,7 +930,6 @@ Une partie d’entre eux exerce depuis de nombreuses années. On assiste au dév
 L’intérêt de la titularisation que nous proposons n’est donc pas seulement statutaire. Elle est au service d’un objectif éducatif et pédagogique, et donc des enfants.
 
 <!-- p. 43 -->
-<!-- entete-page: — 43 — -->
 
 M. Alexandre Sabatou, rapporteur spécial. Je considère pour ma part que le concours doit rester la porte d’entrée de la fonction publique et cette opinion est globalement partagée par l’ensemble des professeurs et des instituteurs. Recourir aux contractuels permet d’effectuer des remplacements de courte durée.
 
@@ -997,7 +956,6 @@ Comme l’a relevé M. Jolivet, la situation n’est plus tenable : on emploie d
 Mme Perrine Goulet (Dem). Si l’on propose des CDI à l’ensemble des contractuels, à quoi bon maintenir les concours ? Plus grand monde ne s’y présentera s’il devient bien plus facile de se faire embaucher en étant contractuel qu’en préparant un concours.
 
 <!-- p. 44 -->
-<!-- entete-page: — 44 — -->
 
 Plutôt que de créer une deuxième voie d’entrée dans la fonction publique, il faudrait s’interroger sur les modalités de sélection retenues lors des concours. En effet, des candidats titulaires d’un master 2 ne sont parfois pas admis alors même qu’ils ont eu d’excellentes évaluations comme enseignants contractuels.
 
@@ -1028,7 +986,6 @@ M. Alexandre Sabatou, rapporteur spécial. Je me rapprocherai du ministère pour
 M. Rodrigo Arenas (LFI-NFP). Je vous invite à poser la même question au ministère en ce qui concerne les infirmières, les médecins scolaires et les autres personnels. De nombreux postes sont créés sur le papier mais ne seront pas pourvus à la fin de l’exercice budgétaire ; cela représente autant de crédits disponibles, que nous pourrions mobiliser.
 
 <!-- p. 45 -->
-<!-- entete-page: — 45 — -->
 
 La commission rejette successivement les amendements.
 
@@ -1061,7 +1018,6 @@ M. Rodrigo Arenas (LFI-NFP). Nous soutenons cet amendement. Je tiens à votre di
 M. François Jolivet (HOR). Je me joins à ce soutien, tout en précisant que lorsqu’un élève est seul dans son niveau, il n’a guère de chance de réussir. L’inspecteur pédagogique du territoire doit disposer d’une certaine liberté pour organiser les classes.
 
 <!-- p. 46 -->
-<!-- entete-page: — 46 — -->
 
 M. Arnaud Bonnet (EcoS). Pour bien connaître la situation des territoires ruraux, nous voterons l’amendement.
 
@@ -1090,7 +1046,6 @@ M. Alexandre Sabatou, rapporteur spécial. Je suis défavorable à cet amendemen
 M. Rodrigo Arenas (LFI-NFP). Nos auditions et le travail étroit que nous menons avec la société civile organisée, en particulier celle qui est représentée au Conseil supérieur de l’Éducation, n’aboutissent pas au même constat que le vôtre. Sachez aussi qu’on ne peut élever le niveau sans professeurs. Dans certains territoires, qu’ils soient ruraux ou relèvent de la politique de la ville, le manque criant d’enseignants et l’absence de remplacements provoquent une baisse de niveau. Les récentes réformes n’ont opéré ni un rattrapage scolaire ni un rattrapage social, et n’ont pas placé les élèves à égalité devant les étapes qu’ils ont à franchir.
 
 <!-- p. 47 -->
-<!-- entete-page: — 47 — -->
 
 La commission rejette l’amendement.
 
@@ -1121,7 +1076,6 @@ M. Arnaud Bonnet (EcoS). Cet amendement de repli vise à augmenter les crédits 
 ## M. Alexandre Sabatou, rapporteur spécial. Avis défavorable.
 
 <!-- p. 48 -->
-<!-- entete-page: — 48 — -->
 
 La commission rejette l’amendement.
 
@@ -1150,7 +1104,6 @@ M. Erwan Balanant (Dem). Notre proposition d’abonder de 30 millions les crédi
 En octobre 2017, un rapport de l’Académie nationale de médecine relevait les nombreux dysfonctionnements de la médecine scolaire en France. C’est d’autant plus regrettable que les infirmiers et les médecins scolaires jouent un rôle déterminant de soutien auprès des enfants – j’en ai pris conscience lorsque j’ai travaillé sur le harcèlement scolaire.
 
 <!-- p. 49 -->
-<!-- entete-page: — 49 — -->
 
 M. Nicolas Sansu (GDR). Plus modestement, nous proposons d’augmenter ces crédits de 3 millions, ne serait-ce que pour enrayer le déclin de la médecine scolaire. Le nombre de médecins scolaires a chuté de 15 % depuis 2013 ; les postes sont de plus en plus occupés par des contractuels, faute de titulaires. Nous devons relancer la dynamique de prévention, y compris avec des psychologues, et ainsi éviter des coûts pour demain.
 
@@ -1171,7 +1124,6 @@ Amendement II-CF193 de M. Fabrice Brun
 M. Fabrice Brun (DR). Déjà essentiel, le rôle des agents territoriaux spécialisés des écoles maternelles (Atsem) a été renforcé par l’instauration de la scolarité obligatoire à 3 ans. Cette réforme a transformé leurs missions en profondeur. Or ces professionnels se sentent déconsidérés. Nous souhaitons créer une ligne budgétaire de 8 millions pour revaloriser leur rémunération – aux côtés des communes –, reconnaître leur rôle éducatif et faciliter leur formation.
 
 <!-- p. 50 -->
-<!-- entete-page: — 50 — -->
 
 M. Alexandre Sabatou, rapporteur spécial. Le recrutement des Atsem dépend des collectivités territoriales et n’est pas financé par le budget de l’État. Votre amendement n’a donc pas sa place dans le projet de loi de finances. Avis défavorable.
 
@@ -1198,7 +1150,6 @@ M. Alexandre Sabatou, rapporteur spécial. Ma réponse vaut pour l’ensemble de
 Depuis 2017, la situation des AESH a connu des évolutions profondes : il a été mis fin au recours aux contrats aidés ; désormais, les AESH bénéficient d’un contrat de trois ans renouvelable une fois avant l’éventuelle signature d’un CDI. Depuis 2023, les créations de poste sont ainsi financées sur le titre 2, avec un contrat signé par le recteur, permettant l’accès à une offre plus large dans le domaine de l’action sociale.
 
 <!-- p. 51 -->
-<!-- entete-page: — 51 — -->
 
 Les crédits du titre 2 du programme 230 sont calibrés de manière à assurer l’intégration de tous les AESH en CDD. Il est prévu une hausse du plafond d’emplois de 21 044 ETPT, soit 20 % entre 2024 et 2025. Les AESH bénéficient désormais d’une grille indiciaire revalorisée avec une progression automatique tous les trois ans. Il s’agit d’un quasi-statut. Il n’est donc pas nécessaire de créer un corps spécifique alors que les besoins d’accompagnement sont susceptibles de varier dans le temps et selon les zones géographiques.
 
@@ -1225,7 +1176,6 @@ Prenez le temps d’échanger avec elles et vous comprendrez que leur situation,
 M. François Jolivet (HOR). J’ai deux questions pour les auteurs des amendements : d’abord, puisque ce sont les MDPH qui prescrivent les AESH, il n’est pas facile d’anticiper les besoins de recrutement. C’est ce qui explique le décalage régulier entre la prescription et la présence d’un AESH aux côtés d’un enfant. Il ne sera pas simple de gérer la fonction publique au coup par coup.
 
 <!-- p. 52 -->
-<!-- entete-page: — 52 — -->
 
 Ensuite, comment ferez-vous lorsque vous serez privés de toutes les AESH qui ne pourront pas passer le concours de catégorie B car elles ne possèdent pas le baccalauréat ou le bac + 2 requis ? Votre mesure risque à court terme d’exclure 80 % des AESH actuelles. Ce n’est pas convenable. Que leur proposez-vous ?
 
@@ -1250,7 +1200,6 @@ Il faudrait mener une réflexion globale, sans a priori sur le sujet. La hausse 
 M. le président Éric Coquerel. Nous savons que la discussion en séance n’aura pas lieu ; nous savons que le texte final ne comprendra pas forcément les amendements que nous aurons adoptés.
 
 <!-- p. 53 -->
-<!-- entete-page: — 53 — -->
 
 L’amendement n’est peut-être pas parfait techniquement mais il me semble important que la représentation nationale envoie au Gouvernement un message fort. Je prends le pari que le problème des AESH ne sera pas résolu si on ne leur octroie pas un statut.
 
@@ -1283,7 +1232,6 @@ Mme Véronique Louwagie (DR). Pourrait-on envisager la création d’une mission
 M. le président Éric Coquerel. Nous essaierons de concrétiser votre idée, madame Louwagie.
 
 <!-- p. 54 -->
-<!-- entete-page: — 54 — -->
 
 L’amendement II-CF454 ayant été retiré, la commission rejette successivement les autres amendements.
 
@@ -1318,7 +1266,6 @@ M. Nicolas Sansu (GDR). L’objet de l’amendement est de développer la format
 M. Alexandre Sabatou, rapporteur spécial. Une circulaire de 2019 prévoit déjà une formation des enseignants d’un volume horaire de trois heures sur les positionnements respectifs des AESH et des enseignants en situation de classe ; une formation de six heures pour acquérir les connaissances de base afin de prévoir les aménagements pédagogiques les mieux adaptés aux besoins spécifiques de chaque élève. Votre amendement est donc satisfait.
 
 <!-- p. 55 -->
-<!-- entete-page: — 55 — -->
 
 L’amendement est retiré.
 
@@ -1349,7 +1296,6 @@ Il y a un impératif éducatif et républicain à garantir à tous les élèves 
 M. Arnaud Bonnet (EcoS). Face à la hausse du coût de l’alimentation, de très nombreuses communes ont fait de gros efforts pour ne pas augmenter le coût des repas à la cantine. Nombre de familles ont besoin d’aide pour que leurs enfants aient accès à la cantine. L’amendement vise à renforcer la communication auprès des parents sur l’existence des fonds sociaux auxquels ils peuvent faire appel pour prendre en charge le coût de la cantine.
 
 <!-- p. 56 -->
-<!-- entete-page: — 56 — -->
 
 M. Alexandre Sabatou, rapporteur spécial. Il est vrai que les dépenses liées à la scolarité pèsent sur le budget déjà très contraint des ménages.
 
@@ -1378,7 +1324,6 @@ Quant à l’existence des fonds sociaux, l’argument est hypocrite. Vous savez
 Enfin, nous avons voté une taxe sur le patrimoine des plus riches, dite taxe Zucman, qui devrait rapporter 13 milliards. Nous disposons donc de nouvelles recettes pour financer les 6 milliards que coûte notre proposition.
 
 <!-- p. 57 -->
-<!-- entete-page: — 57 — -->
 
 La commission adopte l’amendement II-CF451.
 
@@ -1411,7 +1356,6 @@ M. Arnaud Bonnet (EcoS). Il s’agit de développer une politique de découverte
 Le rapport Delahaye sur la grande pauvreté montre que les élèves sont exclus des séjours scolaires faute de pouvoir financer le reste à charge. En outre, trois millions d’enfants ne partent pas en vacances.
 
 <!-- p. 58 -->
-<!-- entete-page: — 58 — -->
 
 M. Alexandre Sabatou, rapporteur spécial. De nombreux dispositifs de soutien existent déjà au niveau local et national. En outre, il apparaît que les obstacles sont surtout organisationnels. Les voyages scolaires sont de plus en plus rares à cause de la charge qu’ils représentent et de la complexité administrative de leur organisation. Avis défavorable
 
@@ -1434,7 +1378,6 @@ M. Alexandre Sabatou, rapporteur spécial. Depuis quelques années, on connaît 
 M. Rodrigo Arenas (LFI-NFP). Nous voterons tous les amendements en discussion commune.
 
 <!-- p. 59 -->
-<!-- entete-page: — 59 — -->
 
 Un point doctrinaire : il faudrait que chacun sache où il habite. En effet, on ne peut pas invoquer tour à tour les collectivités territoriales et l’État pour ne pas voter un amendement quand cela nous arrange et inversement. Certains se sont opposés à la gratuité scolaire au motif que la mesure relevait des collectivités territoriales. La lutte contre le harcèlement relève également de la compétence des départements. Ici, on fait appel à l’État. Pour notre part, nous sommes d’accord pour considérer que l’État doit y avoir une part. Mais chacun doit être cohérent. En tout état de cause, pour lutter contre le harcèlement, nous avons besoin d’êtres humains et pas simplement de numéros verts dont la mise en place n’est pas toujours suivie d’effets sur le terrain – nous en avons malheureusement déjà fait l’expérience.
 
@@ -1457,7 +1400,6 @@ La commission adopte l’amendement.
 Amendements II-CF1886 de Mme Perrine Goulet, II-CF518 de Mme Sarah Legrain et II-CF960 de M. Arnaud Bonnet (discussion commune)
 
 <!-- p. 60 -->
-<!-- entete-page: — 60 — -->
 
 Mme Perrine Goulet (Dem). J’ai voulu comprendre pourquoi les trois heures annuelles d’éducation à la vie affective et sexuelle n’étaient pas toujours assurées. Certaines des professeures avec qui j’ai discuté m’ont dit ne pas se sentir prêtes à l’enseigner, d’autres étaient parfois elles-mêmes d’anciennes victimes. Le présent amendement vise à prévoir des crédits pour payer l’intervention d’associations lorsque les professeurs en ont besoin, afin qu’ils ne soient ni forcés ni jugés et que les enseignements soient malgré tout dispensés.
 
@@ -1476,7 +1418,6 @@ M. Arnaud Bonnet (EcoS). Votre réponse est irrecevable. On le sait, les profess
 M. François Jolivet (HOR). Je soutiens l’amendement de Mme Goulet. J’ajoute qu’on compte plus de recours à l’interruption volontaire de grossesse chez les jeunes filles de moins de 16 ans qu’en 1984. À l’époque, l’éducation à la vie intime et à la sexualité était assurée par les professeurs de sciences naturelles et de français. Au fil du temps, ces cours disparaissent. Pourquoi les enseignants ne les dispensent-ils pas dans le cadre de leur programme ? Certains sujets sont devenus tabous : nous devons nous demander pourquoi la République a tant reculé en quarante ans.
 
 <!-- p. 61 -->
-<!-- entete-page: — 61 — -->
 
 Mme Perrine Goulet (Dem). L’éducation à la vie affective concerne aussi les classes élémentaires, or l’enseignant est parfois seul dans l’école. En outre, c’est vrai, certains professeurs renoncent quand ils reçoivent des menaces de parents qui ne veulent pas que leurs enfants assistent à ces séances. L’intervention d’une association pourrait modifier la perception des parents. Il faut agir en ce sens car cette éducation est nécessaire, dès la maternelle pour l’éducation au corps, puis au cours de la scolarité. À l’heure des dérives en matière de prostitution et de l’influence grandissante de la pornographie dans les relations entre adolescents, il est temps que ces enseignements soient dispensés, et nous ne devons pas laisser les professeurs seuls pour les assurer.
 
@@ -1501,7 +1442,6 @@ M. Arnaud Bonnet (EcoS). Depuis trente ans, l’écart ne cesse de progresser en
 M. Alexandre Sabatou, rapporteur spécial. J’ai défendu un amendement qui visait lui aussi à supprimer le fonds d’innovation pédagogique dans l’enseignement privé. Vous ne l’avez pas voté. Le présent amendement sert, quant à lui, à cibler les crédits du privé, ce que je déplore. Or je ne souhaite pas raviver la guerre entre le privé et le public. Avis défavorable.
 
 <!-- p. 62 -->
-<!-- entete-page: — 62 — -->
 
 M. Paul Vannier (LFI-NFP). Il ne s’agit pas de déclencher une guerre, mais de faire en sorte que les élèves en situation de handicap soient accueillis et scolarisés. Le taux de ceux scolarisés dans les établissements privés sous contrat est très faible ; ces derniers n’ont quasiment pas d’unités localisées pour l’inclusion scolaire (Ulis). Il faut donc conditionner les financements publics pour atteindre les objectifs de la nation. Les établissements privés sous contrat sont investis d’une mission de service public : ils doivent concourir à l’inclusion scolaire.
 
@@ -1526,7 +1466,6 @@ Amendement II-CF464 de M. Paul Vannier
 M. Paul Vannier (LFI-NFP). Les établissements privés sous contrat reçoivent entre 10 et 15 milliards d’euros par an et les fonds publics représentent 75 % de leur budget. Dans le même temps, ils participent largement à aggraver la ségrégation socio-scolaire, dont les mécanismes sont largement documentés : ils accueillent trois fois moins d’élèves boursiers que les établissements publics, tandis que la proportion d’élèves très favorisés qui y sont scolarisés est passée de 26 % à plus de 40 % entre 2000 et 2021. Le présent amendement, d’appel, vise à lutter contre l’explosion des inégalités dans le système scolaire en diminuant le financement des établissements qui pratiquent une ségrégation sociale, mesurée à l’aide de l’indice de position sociale des élèves (IPS), actualisé en 2022.
 
 <!-- p. 63 -->
-<!-- entete-page: — 63 — -->
 
 M. Alexandre Sabatou, rapporteur spécial. Avis défavorable. J’entends vos arguments mais il faut se demander pourquoi les gens quittent le public pour aller dans le privé – c’est l’éléphant au milieu de la pièce ! Peut-être les parents préfèrent-ils un enseignement recentré sur les fondamentaux.
 
@@ -1555,7 +1494,6 @@ Amendements II-CF306, II-CF307, II-CF305 et II-CF309 de M. Matthias Renault
 M. Paul Vannier (LFI-NFP). Tous ces amendements, presque les seuls que les membres du groupe Rassemblement national aient déposés sur cette mission, montrent que les lepénistes sont des macronistes radicalisés : ils coupent encore plus profond dans les budgets des opérateurs publics. Si ces amendements, qui visent à retirer à cinq opérateurs environ 20 % de leurs crédits, étaient adoptés, le Centre national d’enseignement à distance (Cned), le Centre d’études et de recherches sur les qualifications (Cereq), l’Office national d’information sur les enseignements et les professions (Onisep) et le réseau Canopé pourraient disparaître, comme France Éducation international, qui œuvre pour la coopération internationale. Cela détruirait des centaines d’emplois publics, frapperait des centaines de milliers d’usagers et affaiblirait le rayonnement de la France.
 
 <!-- p. 64 -->
-<!-- entete-page: — 64 — -->
 
 M. Matthias Renault (RN). Nous sommes le seul groupe, avec la Droite républicaine, à avoir fait des propositions d’économie. Vous préférez les effets d’affichage, comme en témoigne votre amendement à 6 milliards.
 
@@ -1588,7 +1526,6 @@ Amendement II-CF165 de M. Bertrand Sorre
 M. Bertrand Sorre, rapporteur pour avis. Cet amendement propose d’augmenter les moyens des maisons familiales rurales (MFR), qui permettent notamment aux élèves de l’enseignement agricole de construire un projet professionnel et d’éviter le décrochage. Il s’agit de faire face à l’augmentation du nombre d’élèves et d’améliorer le taux d’encadrement des élèves de niveau de quatrième et de troisième.
 
 <!-- p. 65 -->
-<!-- entete-page: — 65 — -->
 
 Suivant l’avis du rapporteur spécial, la commission adopte l’amendement.
 
@@ -1621,7 +1558,6 @@ La commission adopte l’amendement.
 Amendement II-CF1289 de M. Jean-Claude Raux
 
 <!-- p. 66 -->
-<!-- entete-page: — 66 — -->
 
 M. Arnaud Bonnet (EcoS). Cet amendement vise à permettre l’accès à la santé à tous les élèves de l’enseignement technique agricole. Je rappelle que la santé mentale, notamment, se dégrade chez les jeunes.
 
@@ -1660,7 +1596,6 @@ Contre l’avis du rapporteur spécial, la commission adopte l’amendement II-C
 Amendement II-CF946 de M. Arnaud Bonnet
 
 <!-- p. 67 -->
-<!-- entete-page: — 67 — -->
 
 M. Arnaud Bonnet (EcoS). La transformation des pratiques alimentaires est indispensable. Cet amendement vise donc à créer un fonds pour permettre aux établissements de mettre en place des projets d’éducation à l’alimentation.
 
@@ -1695,7 +1630,6 @@ M. Alexandre Sabatou, rapporteur spécial. Cette réforme n’est pas parfaite, 
 Avis défavorable.
 
 <!-- p. 68 -->
-<!-- entete-page: — 68 — -->
 
 Mme Frédérique Meunier (DR). Monsieur Vannier, je vous invite à vous rendre dans un collège. J’ai pu constater sur le terrain que les élèves et les enseignants s’épanouissent dans les groupes de niveau.
 
@@ -1718,7 +1652,6 @@ M. Paul Vannier (LFI-NFP). On nous a transmis un budget d’une austérité part
 Ainsi modifiée, la mission épouse le programme du Nouveau Front populaire, donc nous voterons pour son adoption.
 
 <!-- p. 69 -->
-<!-- entete-page: — 69 — -->
 
 Mme Ayda Hadizadeh (SOC). Lorsque son enfant rentre de l’école, chaque parent lui demande s’il a bien travaillé. Pour que cela soit le cas, il faut des enseignants en face des élèves et investis de la confiance de la collectivité. Les autres adultes de la communauté éducative aident également les enfants à apprendre et à s’épanouir. Tous les amendements que nous avons adoptés, dont notre collègue Vannier vient de dresser la liste, vont dans ce sens, donc le groupe Socialistes et apparentés votera en faveur de ce budget.
 
@@ -1739,7 +1672,6 @@ M. François Jolivet (HOR). Nous n’avons pas été très sages : il s’agit c
 M. Nicolas Sansu (GDR). Le groupe de la Gauche démocrate et républicaine votera en faveur de l’adoption des crédits de la mission modifiés. Il n’y a aucune irresponsabilité de notre part, il n’y a que des choix politiques. Le Gouvernement souhaite supprimer 4 000 postes d’enseignants. Si l’on oppose les zones urbaines et rurales entre elles, on remettra en cause le dédoublement dans les REP et REP+ pour ne pas fermer un trop grand nombre de classes en zone rurale – des classes qu’il faut bien évidemment préserver.
 
 <!-- p. 70 -->
-<!-- entete-page: — 70 — -->
 
 Nos travaux de cet après-midi ont préservé l’égalité républicaine. Dans cette dernière, l’extension de la gratuité joue un grand rôle. Si nous prélevions 2 % du patrimoine de Bernard Arnault pour le bien public, nous dégagerions 3,4 milliards qui pourraient financer les trousses de tous les enfants, y compris les siens. L’universalité en matière d’éducation est capitale, l’égalité étant assurée par la différenciation des contributions en fonction des capacités de chacun.
 
@@ -1770,7 +1702,6 @@ La commission adopte l’amendement.
 Amendement II-CF2104 de M. Alexandre Sabatou
 
 <!-- p. 71 -->
-<!-- entete-page: — 71 — -->
 
 M. Alexandre Sabatou, rapporteur spécial. Un renforcement précoce de l’encadrement des élèves est nécessaire compte tenu de la baisse du niveau. C’est pourquoi l’amendement demande au Gouvernement la rédaction d’un rapport sur l’impact budgétaire d’un renforcement du nombre d’heures de présence des enseignants au sein des établissements du second degré.
 
@@ -1801,7 +1732,6 @@ M. Paul Vannier (LFI-NFP). Nous souhaitons que le Gouvernement remette au Parlem
 Aucun texte ne prévoit ce dialogue, alors que la loi n° 59-1557 du 31 décembre 1959 sur les rapports entre l’État et les établissements d’enseignement privés, dite « loi Debré », institue un dialogue entre l’État et les établissements sans intermédiaire. Or, chaque année, dans l’opacité la plus totale, les représentants du Sgec et des autres réseaux rencontrent ceux du ministère pour discuter de l’allocation de milliards d’euros d’argent public.
 
 <!-- p. 72 -->
-<!-- entete-page: — 72 — -->
 
 Un tel dialogue attente au principe de laïcité, notamment à l’article 2 de la loi du 9 décembre 1905 concernant la séparation des Églises et de l’État qui dispose que l’État ne reconnaît aucun culte. Or le secrétaire général de l’enseignement catholique est nommé par la Conférence des évêques de France : ce poste me semble donc posséder une dimension cultuelle.
 
@@ -1826,7 +1756,6 @@ M. Paul Vannier (LFI-NFP). Nous souhaitons que le Gouvernement transmette à la 
 M. Alexandre Sabatou, rapporteur spécial. Votre amendement demande un rapport destiné à évaluer certaines dépenses de l’État et des collectivités territoriales en faveur de l’enseignement privé sous contrat. C’est un sujet important. Il est difficile de mesurer cet effort, mais le problème ne concerne pas que l’enseignement privé sous contrat : ainsi, nous ignorons le montant total de l’engagement des régions vis-à-vis des lycées, notamment agricoles. La question que vous soulevez est pertinente, mais son champ doit couvrir l’ensemble de l’enseignement, public comme privé. En ne visant que ce dernier, vous cherchez, comme toujours, à rallumer la guerre scolaire. L’avis est défavorable.
 
 <!-- p. 73 -->
-<!-- entete-page: — 73 — -->
 
 Mme Marie-Christine Dalloz (DR). Les régions et les départements ont des compétences que vous n’exercerez pas à l’échelle nationale. Les communes financent les écoles primaires, les départements les collèges et les régions les lycées. Dans le Jura, seulement 10 % des sommes investies par le département dans les établissements scolaires vont aux collèges privés. Voici les éléments, il est donc inutile de demander un rapport.
 
@@ -1847,7 +1776,6 @@ M. Rodrigo Arenas (LFI-NFP). Cet amendement vise demander au Gouvernement un rap
 M. Alexandre Sabatou, rapporteur spécial. Je ne suis pas favorable à cet amendement car il existe déjà un dispositif pouvant procéder à cette évaluation. En effet, deux comités ont été installés pour suivre les expérimentations. Le premier est un comité de pilotage, présidé par la directrice générale de l’enseignement scolaire et composé de membres de l’Inspection générale de l’éducation, du sport et de la recherche, de recteurs et de représentants des collectivités territoriales, des équipes pédagogiques et des élèves. Il rend des avis sur les expérimentations en utilisant les données transmises par les établissements et les collectivités territoriales. Le deuxième est un comité de suivi, composé de la direction générale de l’enseignement scolaire et de la direction de l’évaluation, de la prospective et de la performance. Il encadre l’évaluation de l’expérimentation en s’appuyant sur un comité scientifique composé de chercheurs. L’avis est défavorable.
 
 <!-- p. 74 -->
-<!-- entete-page: — 74 — -->
 
 La commission adopte l’amendement.
 
@@ -1858,7 +1786,6 @@ M. Alexandre Sabatou, rapporteur spécial. L’amendement vise uniquement l’en
 La commission adopte l’amendement.
 
 <!-- p. 75 -->
-<!-- entete-page: — 75 — -->
 
 # PERSONNES AUDITIONNÉES PAR LE RAPPORTEUR SPÉCIAL
 
@@ -1897,7 +1824,6 @@ La commission adopte l’amendement.
 - M. Christophe Géhin, chef du service du budget et des politiques éducatives territoriales
 
 <!-- p. 76 -->
-<!-- entete-page: — 76 — -->
 
 # Ministère de l’Éducation nationale – Secrétariat général et direction des affaires financières
 
@@ -1948,7 +1874,6 @@ La commission adopte l’amendement.
 # *
 
 <!-- p. 77 -->
-<!-- entete-page: — 77 — -->
 
 # CONTRIBUTIONS ÉCRITES REÇUES PAR LE RAPPORTEUR SPÉCIAL
 

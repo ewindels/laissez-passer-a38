@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -124,7 +123,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Médias livre et industries culturelles Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA MISSION
 
@@ -143,7 +141,6 @@ Des mesures d’urgence ont été mises en place pour garantir la continuité de
 Le renforcement en 2021 des aides au pluralisme, qui constituent le cœur du soutien public historique au secteur sont renforcées, avec la mise en place d’une aide au pluralisme des services de presse en ligne d’information politique et générale et d’une aide pérenne à la presse ultra-marine, est reconduit en 2022. L’État apporte également un appui transversal à l’ensemble du secteur par le financement de l’Agence France-Presse, laquelle a bénéficié en 2019 et 2020 d’un soutien exceptionnel pour accompagner son plan de transformation.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA MISSION Médias livre et industries culturelles Mission 9 -->
 
 Dans le prolongement de l’appel à projets conduit avec succès en 2015 a été créé en 2016 un fonds de soutien pérenne en faveur des médias d’information sociale de proximité. Ces médias, souvent nouveaux ou de petite taille, sont notamment ceux qui agissent à destination des jeunes et dans les quartiers prioritaires de la politique de la ville, ou encore dans les territoires ruraux. Ils apportent ainsi une contribution essentielle au lien social de proximité. Ils continueront d’être soutenus en 2022.
 
@@ -160,7 +157,6 @@ La protection des œuvres sur Internet, jusqu’alors assurée par la Haute auto
 Enfin, le ministère de la Culture continue de développer le soutien à l’entrepreneuriat culturel, pour favoriser non seulement la professionnalisation et la structuration des entreprises existantes mais également la formation et l’insertion professionnelle des jeunes (étudiants ou jeunes diplômés) désireux d’entreprendre dans ces secteurs. Les moyens mobilisés à cette fin, inscrits depuis 2018 sur le programme 224 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture », seront maintenus en 2021.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Médias livre et industries culturelles Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 <!-- tableau id=p010-t150 pages=10 -->
 - **Titre** : TAXES AFFECTÉES PLAFONNÉES
@@ -194,7 +190,6 @@ Pour ce qui concerne la politique en faveur du livre et de la lecture, la priori
 En parallèle, si la lecture publique relève d’abord de la compétence et donc de la responsabilité des collectivités territoriales, l’État continue à encourager et à accompagner leurs efforts en matière de développement de l’offre de lecture, de diversification des supports et de professionnalisation du réseau de lecture publique, en intégrant les objectifs prioritaires assignés en matière d’éducation artistique et culturelle. C’est pourquoi, relayant une ambition présidentielle approfondie par le rapport d’Erik Orsenna remis en février 2018, le plan Bibliothèques du gouvernement a pour objectif de soutenir l’extension de l’ouverture des bibliothèques (« ouvrir plus ») et l’élargissement de leurs missions vers les champs éducatif, culturel et social (« offrir plus »).
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA MISSION Médias livre et industries culturelles Mission 11 -->
 
 À cette fin, les crédits du concours particulier « bibliothèques » de la dotation générale de décentralisation (DGD), mobilisés en faveur des projets d’investissements ou d’élargissement des horaires d’ouverture des bibliothèques, ont été augmentés ces dernières années, dans le cadre du Plan Bibliothèques : ils sont passés de 80,4 à 88,4 M€ en 2018. Si ces crédits sont inscrits au budget du ministère de l’Intérieur, l’instruction des dossiers est conduite par les services déconcentrés du ministère de la Culture, en lien avec les préfectures. Dans le cadre du plan de relance, ils ont été complétés de 15 M€ en 2021, montant maintenu en 2022. L’État mobilise ainsi plus de 100 M€ par an en 2021-2022 pour accompagner les collectivités territoriales dans leur investissement pour les bibliothèques. Des moyens budgétaires supplémentaires (+1,5 M€ en 2022) sont également inscrits au programme 361 de la mission « Culture » afin d’appuyer le déploiement du plan Bibliothèques, en direction des publics éloignés de la lecture, en cohérence avec l’affirmation de la lecture comme grande cause nationale en 2021-2022.
 
@@ -207,7 +202,6 @@ Concernant plus largement l’ensemble des industries culturelles, celles-ci fon
 Aboutissement d’une démarche initiée par le président de la République au printemps 2019, une enveloppe de 400 M€ issue du 4e Programme d’investissements d’avenir (PIA 4) sera dédiée à l’innovation au sein de la filière des industries culturelles et créatives, pour développer des projets structurants dont bénéficieront l’ensemble des secteurs culturels.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Médias livre et industries culturelles Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -239,7 +233,6 @@ Aboutissement d’une démarche initiée par le président de la République au 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Médias livre et industries culturelles Mission 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -269,7 +262,6 @@ Aboutissement d’une démarche initiée par le président de la République au 
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Médias livre et industries culturelles Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -289,7 +281,6 @@ Aboutissement d’une démarche initiée par le président de la République au 
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Médias livre et industries culturelles Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -322,7 +313,6 @@ Aboutissement d’une démarche initiée par le président de la République au 
 ### MINISTRE CONCERNÉE : ROSELYNE BACHELOT, MINISTRE DE LA CULTURE
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Presse et médias Programme n° 180 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -351,7 +341,6 @@ Le plan de relance de la filière presse vise à accompagner la transformation s
 - l’État s’est engagé à accompagner le plan de restructuration des imprimeries de la presse régionale (plan Prim) pour un montant total de 36 M€ (5 M€ votés en LFR3 2020 et 31 M€ inscrits au titre de ce plan de relance). Ces crédits sont délégués au ministère du travail (DGEFP). L’accord cadre national pour l’accompagnement du plan PRIM (accord « Engagement développement et compétences ») a été signé en juillet 2021.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Presse et médias Programme n° 180 19 -->
 
 Pour demeurer pertinent et efficient, le système des aides à la presse continue d’évoluer. Aussi, les dernières années ont été marquées par plusieurs diagnostics qui ont conduit à adapter les aides existantes, afin de les rendre plus efficaces et d’en faire de réels leviers d’impulsion du développement de la presse et de diversification de l’offre éditoriale. Afin d’élargir le soutien au pluralisme, l’aide aux quotidiens nationaux d’information politique et générale à faibles ressources publicitaires (en 2015) puis l’aide à la presse hebdomadaire régionale (en 2016) ont été étendues aux titres de périodicité plus longue. Ainsi, les crédits consacrés aux aides au pluralisme ont progressé de 40  % entre 2015 et 2017, effort inédit à la hauteur de l’enjeu. Si les LFI 2018, 2019 et 2020 ont stabilisé ces crédits, sanctuarisant ainsi l’aide au pluralisme, cœur de l’action des pouvoirs publics en faveur de la presse, le PLF 2022 reconduit les mesures de la LFI 2021, représentant une augmentation de 37,4 % des crédits alloués aux aides au pluralisme par rapport à 2020, grâce à la création de deux nouvelles aides, pour les titres ultramarins (2 M€) et les services de presse en ligne (4 M€).
 
@@ -374,7 +363,6 @@ janvier 2022, sous réserve de l’accord de la Commission européenne à qui ce
 - la création d’un Observatoire de la qualité de la distribution de la presse abonnée, couvrant à la fois le postage et le portage, réunissant les représentants de la presse et de La Poste.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Presse et médias Programme n° 180 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 Par ailleurs, l’État continue d’apporter son concours à la distribution au numéro des quotidiens d’information politique et générale (IPG) et de soutenir la restructuration industrielle indispensable à la pérennité du secteur. Créée en juillet 2020, la société France Messagerie  a repris la majeure partie des activités de la principale messagerie de presse, Presstalis, après sa faillite la même année.
 
@@ -391,7 +379,6 @@ Les crédits du programme 180 « Presse et médias » apportent également un 
 Enfin, les crédits alloués à la radio franco-marocaine Médi1 par l’intermédiaire de la Compagnie internationale de radio et télévision (CIRT), pour assurer la couverture des coûts salariaux des journalistes français travaillant à Médi1, sont maintenus en 2022.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Presse et médias Programme n° 180 21 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -416,7 +403,6 @@ Enfin, les crédits alloués à la radio franco-marocaine Médi1 par l’interm�
 ### INDICATEUR 4.1 Part des subventions sélectives au sein du Fonds de soutien à l'expression radiophonique
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Presse et médias Programme n° 180 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -460,7 +446,6 @@ Sources des données : AFP
 Concernant le sous-indicateur 1.1.1, retraité des effets de change, la croissance de la vidéo en 2021 par rapport à 2020 devrait être de + 5,6% selon l’estimé réalisé à fin juin et atteindre 22,2 M€. La vidéo reste au cœur de la stratégie de développement de l’Agence. Elle a bénéficié depuis fin 2017 de la mise en place d’une nouvelle régie de vidéo live à Hong Kong et à Washington, de l’augmentation des effectifs de la régie de Paris et de la diffusion de la vidéo live par Internet. Elle devrait continuer à progresser à un rythme très soutenu dans le futur en raison notamment de l’accroissement des moyens et des investissements de l’Agence dans ce domaine. L’AFP est au niveau de ses principaux concurrents comme le montre la conquête de nouveaux clients qui privilégient l’AFP au détriment d’autres grandes agences.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Presse et médias Programme n° 180 23 -->
 
 À taux de change similaires, le chiffre d’affaires du groupe hors France et hors Europe (1.1.2) devrait être en croissance de 5,2 % par rapport à 2020, passant de 57,5 M€ en 2020 à 60,5 M€ en 2021 (aux taux de change moyens de juin 2021).
 
@@ -497,7 +482,6 @@ Sources des données : AFP
 Concernant l’indicateur 1.2, l’évolution des charges d’exploitation entre 2020 et 2021 devrait montrer une progression de 3,8 % selon l’estimé à fin juin.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Presse et médias Programme n° 180 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Les charges de personnel seraient en légère progression (+2,3 % selon l’estimé) en raison notamment des automatismes salariaux, certains pays dans lesquels l’AFP est implantée connaissant de fortes inflations.
 
@@ -535,7 +519,6 @@ Depuis le PLF 2017, la fréquentation des sites en ligne d’actualité et d’
 Source des données  : Alliance pour les chiffres de la presse et des médias (ACPM)
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Presse et médias Programme n° 180 25 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -558,7 +541,6 @@ L’indicateur 3.1 mesure l’effet de levier des aides à la mutation et à la 
 L’indicateur 3.2 mesure la part des aides attribuées chaque année aux titres d’information politique et générale, rapportée à l’ensemble des aides directes.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Presse et médias Programme n° 180 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### INDICATEUR 3.1 – Effet de levier des aides directes d'investissement à la presse
 
@@ -601,7 +583,6 @@ Les bourses d’émergence du Fonds de soutien a l’émergence et à l’innova
 Source des données  : DGMIC
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Presse et médias Programme n° 180 27 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -632,7 +613,6 @@ Cet indicateur est complété par des indicateurs de suivi supplémentaires, non
 La subvention sélective est conçue comme un outil incitatif, spécialement dédié au développement de la mission de communication sociale de proximité des radios associatives. La réforme du décret régissant le FSER, effective depuis le début de l’année 2015, a permis notamment de mettre fin à l’augmentation du nombre de bénéficiaires de la subvention sélective directement liée au critère de la part de programmes produits par la radio demandeuse, constatée de 2007 à 2014. En effet, la part des radios bénéficiant d’une subvention sélective, qui s’élevait à 90,6 % en 2014, est passée à 57,5 % en 2020 avec 406 subventions sélectives accordées, contre 58,6 % et 403 subventions versées en 2019, traduisant des résultats conformes à l’objectif de sélectivité renforcée fixé par la réforme de 2015.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Presse et médias Programme n° 180 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 #### Part moyenne des ressources propres des radios locales associatives au sein de leur chiffre d’affaires (indicateur de suivi)
 
@@ -663,7 +643,6 @@ La part du budget du FSER consacrée aux subventions sélectives traduit le cara
 La cible de 20 % des crédits consacrés à la subvention sélective est maintenue en 2022.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Presse et médias Programme n° 180 29 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -696,7 +675,6 @@ La cible de 20 % des crédits consacrés à la subvention sélective est mainte
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Presse et médias Programme n° 180 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -727,7 +705,6 @@ La cible de 20 % des crédits consacrés à la subvention sélective est mainte
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Presse et médias Programme n° 180 31 -->
 
 <!-- tableau id=p031-t226 pages=31 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -744,7 +721,6 @@ La cible de 20 % des crédits consacrés à la subvention sélective est mainte
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Presse et médias Programme n° 180 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -776,7 +752,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Presse et médias Programme n° 180 33 -->
 
 <!-- tableau id=p033-t150 pages=33 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
@@ -811,7 +786,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Presse et médias Programme n° 180 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -843,7 +817,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Presse et médias Programme n° 180 35 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -881,7 +854,6 @@ Totaux 350 759 363 12 020 858 8 419 824 27 970 191
 S’agissant des aides à la presse, l’écart entre la consommation d’AE et celle de CP est principalement lié aux modalités de gestion du fonds stratégique pour le développement de la presse (FSDP), créé en 2012, constitué des anciens fonds d’aide à la modernisation de la presse (FDM) et d’aide au développement des services de presse en ligne (SPEL) et dont les trois sections initiales ont été fusionnées en 2014, ainsi qu’aux modalités de gestion du fonds de soutien à l’émergence et à l’innovation dans la presse (FSEIP), créé en 2016.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Presse et médias Programme n° 180 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 En effet, les subventions accordées et engagées au titre de ces aides ne sont effectivement payées, par tranches, qu’à réception des factures correspondantes attestant de la réalisation des investissements aidés. Les opérations de paiement s’étendent donc sur plusieurs mois, voire plusieurs années, en fonction du rythme d’investissement des entreprises.
 
@@ -904,7 +876,6 @@ Le solde des AE 2022 non couverts par des paiements au 31 décembre 2022, esti
 La différence importante observée entre les « Engagements sur années antérieures non couverts par des paiements au 31/12/2020 » du RAP 2020 (50 743 898 €) et l’« Évaluation des engagements non couverts par des paiements au 31/12/2021 » du PAP 2022 (48 410 873) s’explique par le travail important de « nettoyage », réalisé par le service opérationnel et qui nécessite un délai de traitement par les services financiers pour conduire à des retraits d’engagement et à une clôture effective des engagements juridiques antérieurs qui ne donneront plus lieu à des paiements. Par ailleurs, un taux de chute (CP non consommés sur AE engagées) sur le montant des engagements effectués peut être constaté pour les subventions attribuées au titre du FSDP.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Presse et médias Programme n° 180 37 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -944,7 +915,6 @@ Le versement au titre de la convention d’abonnement reste stable (21,7 M€).
 La compensation des MIG relève de la catégorie 62 (transferts aux entreprises) et les abonnements relèvent de la catégorie 31 (dépenses de fonctionnement autres que celles de personnel).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Presse et médias Programme n° 180 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### ACTION 51,1 %
 
@@ -999,7 +969,6 @@ Les « aides à la modernisation » regroupent les dispositifs destinés à fa
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Presse et médias Programme n° 180 39 -->
 
 ### *SOUS-ACTION 01 : AIDES À LA DIFFUSION (101,7 M€)
 
@@ -1022,7 +991,6 @@ L’aide à l’exemplaire posté est la contrepartie de la suppression du « 
 Le régime d’éligibilité à l’aide est identique, de manière générale, à celui existant pour les tarifs en vigueur jusqu’en 2021.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Presse et médias Programme n° 180 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 L’aide à l’exemplaire est ainsi destinée aux éditeurs des publications IPG et QFRP/QFRA d’une périodicité au maximum hebdomadaire bénéficiant actuellement des tarifs correspondants. Les titres éligibles à ces tarifs au 31 décembre 2021 deviendront automatiquement éligibles à l’aide à l’exemplaire le 1er janvier 2022.
 
@@ -1051,7 +1019,6 @@ Les montants unitaires constituant le barème de l’aide ont été déterminés
 L’aide à l’exemplaire porté sera gérée dans des conditions similaires aux aides actuelles. Étant assise sur les volumes portés pendant une année N, elle est liquidée et versée aux éditeurs au cours de l’année N+1. En outre, si le montant d’aide au portage versé aux titres en année N est supérieur à l’aide perçue en année N-1, alors le montant versé en année N ne pourra être supérieur à 1,5 fois celui versé en N-1. Cet écrêtement de l’aide à l’exemplaire porté est appliqué de façon dégressive jusqu’en 2026.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Presse et médias Programme n° 180 41 -->
 
 Le coût de l’aide est estimé à 32,7 M€ au titre des exemplaires portés en 2022 ; toutefois, cette aide ne sera liquidée qu’en 2023, une fois les données relatives aux volumes portés en 2022 connus. A titre transitoire, l’aide versée en 2022 sera donc calculée sur la base des seules données de portage connues en 2021 et selon la méthode prévue jusqu’ici par le décret n° 98-1009 du 6 novembre 1998 modifié, réformé en 2017 (décret n° 2017-1332 du 11 septembre 2017) pour une dotation 2022 identique aux années 2019, 2020 et 2021, soit 23,5 M€.
 
@@ -1088,7 +1055,6 @@ Les bénéficiaires sont les VCP ou porteurs de presse effectuant sur la voie pu
 L’exonération de cotisations patronales représente pour 2022 un taux de 20,90 % de l’assiette de cotisations.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Presse et médias Programme n° 180 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### SOUS-ACTION 02 : AIDES AU PLURALISME (22,03 M€)
 
@@ -1133,7 +1099,6 @@ L’aide attribuée au titre de la 3e section bénéficie à des quotidiens qui
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Presse et médias Programme n° 180 43 -->
 
 #### 2-1-b) Les publications nationales d’information politique et générale à faibles ressources publicitaires (PFRP)
 
@@ -1178,7 +1143,6 @@ Le total des crédits pour financer l’aide aux QFRPA est fixé à 1,40 M€ e
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Presse et médias Programme n° 180 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - Sous-action n° 2-3 : Aide au pluralisme de la presse périodique régionale et locale (1,47 M€)
 
@@ -1223,7 +1187,6 @@ Pour les deux premières sections, le nombre de bénéficiaires prévus devrait 
 L’aide au pluralisme des titres ultramarins est un nouveau dispositif, créé en LFI 2021 et reconduit pour 2022, avec une dotation annuelle de 2 M€. Elle permet de répondre à la situation particulière de la presse ultramarine et concerne les entreprises de presse écrite imprimée ou bi-médias des collectivités de l’article 73 de la Constitution, de Saint-Martin, de Nouvelle-Calédonie et de la Polynésie française. Elle vise exclusivement les publications papier et bi-médias payantes d’information politique et générale (IPG) de toute périodicité.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Presse et médias Programme n° 180 45 -->
 
 L’aide est divisée en deux sections :
 
@@ -1258,7 +1221,6 @@ La publication du décret devrait intervenir au cours du second semestre 2021, l
 L’aide à la modernisation sociale de la presse quotidienne d’information politique et générale, mise en place par l’article 135 de la loi de finances rectificative pour 2004, a pour objet d’accompagner le processus de modernisation professionnelle et sociale engagé dans les imprimeries de la presse quotidienne nationale, régionale et départementale. Il est destiné à lui permettre de surmonter ses difficultés structurelles et conjoncturelles. Il s’agit d’une dépense de guichet qui diminue progressivement avec la démographie des départs en retraite de ses bénéficiaires.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Presse et médias Programme n° 180 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Les crédits demandés en 2022 au titre de la participation de l’État au coût des départs anticipés pour la presse quotidienne nationale (PQN) et la presse quotidienne en régions (PQR) ont été fixés à 0,15 M€ (comme en 2020 et 2021 contre 0,30 M€ en 2019) et se répartissent entre la presse nationale à hauteur de 0,10 M€ et la presse en régions pour 0,05 M€, avec un nombre d’allocataires prévus en 2021 s’élevant à 3 pour la PQN et à 1 pour la PQR.
 
@@ -1283,7 +1245,6 @@ Instituée par l’article 134 de la loi de finances rectificative pour 2004, l�
 Créé par le décret n° 2012-484 du 13 avril 2012, le fonds stratégique pour le développement de la presse (FSDP) a notamment été modernisé par le décret n° 2020-1552 du 9 décembre 2020.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Presse et médias Programme n° 180 47 -->
 
 Cette réforme vise tout d’abord à mieux soutenir les territoires ultra-marins, la protection de la propriété intellectuelle et la transition écologique. Pour renforcer l’incitation envers les investissements verts et durables, le taux d’aide «  super-bonifié » de 70 %, réservé aux jeunes titres émergents de moins de 3 ans et de moins de 25 salariés, est désormais ouvert aux projets collectifs reconnus innovants pour le secteur et qui soutiennent cet objectif (majoré de 10 points comme l’ensemble des autres taux, il est en réalité de 80 % jusqu’à la fin de l’année 2022). Afin ensuite de tenir compte de la singularité de l’outre-mer, le taux bonifié de 60 % s’étend désormais à l’ensemble des projets portés par des titres ultra-marins (70 % jusqu’en 2022).
 
@@ -1310,7 +1271,6 @@ L’ensemble de ces actions est mené par le Club des innovateurs, qui rassemble
 En 2021, un quatrième dispositif a été créé dans le cadre du plan de relance et adossé au fonds de soutien à l’émergence et à l’innovation dans la presse : le fonds pour la transition écologique dans la presse dont les crédits (16 M€ sur 2021 et 2022) ont été intégralement prévus sur le programme 363.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Presse et médias Programme n° 180 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### ACTION 0,5 %
 
@@ -1344,7 +1304,6 @@ En 2021, 247 demandes ont été instruites et 152 ont obtenu une subvention, soi
 Les dossiers de candidature des structures aidées au titre du fonds de soutien aux médias d’information sociale et de proximité sont pré-instruits par les DRAC qui sont par ailleurs chargées de mettre en paiement les subventions précédemment validées lors d’une commission en administration centrale.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Presse et médias Programme n° 180 49 -->
 
 ### ACTION 9,4 %
 
@@ -1370,7 +1329,6 @@ Depuis le 28 février 2007, l’aide publique aux radios locales associatives es
 - les subventions annuelles de fonctionnement, comportant deux aides : i) la subvention d’exploitation, dont l’attribution revêt un caractère automatique, est déterminée par application d’un barème fixé par arrêté conjoint des ministres chargés de la Culture et de l’Action et des Comptes publics ; ii) la subvention sélective à l’action radiophonique, introduite par le décret du 25 août 2006, est attribuée par le ministre de la Culture sur proposition d’une commission consultative. Conçue comme un outil incitatif, elle a pour objet de soutenir les services de radio ayant réalisé des actions particulières dans un certain nombre de domaines tels que l’emploi, l’intégration, la lutte contre les discriminations, la culture et l’éducation ; le barème de cette subvention est fixé par arrêté conjoint des ministres chargés de la Culture et de l’Action et des Comptes publics ; elle représente au plus 25 % du montant total des subventions de fonctionnement attribuées chaque année.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Presse et médias Programme n° 180 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p050-t150 pages=50 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1409,7 +1367,6 @@ L’origine des recettes des radios est très variable :
 - les autres ressources dont bénéficient les radios de catégorie A proviennent des aides à l’emploi versées pour le compte de l’État par l’Agence de Services et de Paiement (principal bailleur public après le FSER), des aides versées par l’Agence nationale de la cohésion des territoires, des subventions des collectivités locales, du produit de certaines activités radiophoniques ou non radiophoniques, des cotisations et des dons. Ces autres ressources s’élèvent en moyenne à 55 000 € en 2020.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Presse et médias Programme n° 180 51 -->
 
 Pour 2022, le montant des crédits alloués à l’action « Soutien à l’expression radiophonique locale » est porté à 33,1 M€, soit une augmentation d’1,1 M€ par rapport à 2021, après une augmentation de 1,25 M€ par rapport à 2020. Cette hausse des moyens du FSER permettra de maintenir l’effort en faveur des radios associatives, tout en faisant face à l’augmentation constante du nombre de radios éligibles (en FM ou en DAB+) autorisées à émettre par le CSA, dans un contexte de fortes contraintes de leurs autres ressources.
 
@@ -1449,7 +1406,6 @@ Le niveau de dotation prévu en 2022, en reconduction par rapport à 2021, perme
 ### MINISTRE CONCERNÉE : ROSELYNE BACHELOT, MINISTRE DE LA CULTURE
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Livre et industries culturelles Programme n° 334 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1470,7 +1426,6 @@ Si la lecture publique est une compétence décentralisée, l’État accentue s
 L’État joue en outre un rôle moteur en matière d’expérimentation et d’innovation dans les pratiques de lecture. Cette politique passe soit par des opérations expérimentales sur les objectifs nationaux que constituent l’éducation artistique et culturelle ou l’éducation aux médias et à l’information, soit par un soutien aux associations qui développent des actions originales en direction de certains publics, en particulier les plus éloignés de la lecture (publics empêchés notamment). En la matière, la Bibliothèque publique d’information (Bpi), établissement public de référence, joue un rôle de laboratoire au service de toutes les bibliothèques, en expérimentant certaines pratiques pour élargir et diversifier les publics qui la fréquentent.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Livre et industries culturelles Programme n° 334 55 -->
 
 L’État s’attache parallèlement à la valorisation des collections patrimoniales dont les personnes publiques sont propriétaires, qu’elles soient conservées au sein de la Bibliothèque nationale de France (BnF) ou bien dans des bibliothèques relevant de collectivités territoriales. L’État soutient ainsi l’enrichissement, le signalement et la numérisation de ces collections, notamment au travers de la politique de coopération de la BnF dont Gallica et le catalogue collectif de France constituent les programmes les plus emblématiques. Il s’emploie aussi à préparer, au travers de l’adaptation du dépôt légal, la conservation de la production numérique, toute à la fois reflet de l’activité des industries culturelles et partie essentielle de notre patrimoine de demain.
 
@@ -1507,7 +1462,6 @@ Dans ce contexte, l’année 2022 sera principalement marquée, dans le domaine 
 - L’entrée en vigueur de la proposition de loi, actuellement examinée par le Parlement, relative à l’économie du livre, dont un certain nombre de dispositions auront un caractère structurant pour le secteur (modernisation de la loi de 1981 relative au prix du livre, relations entre auteurs et éditeurs, modernisation du dépôt légal...).
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Livre et industries culturelles Programme n° 334 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 Dans le secteur de la musique enregistrée, l’année 2022 sera marquée par l’achèvement de la montée en puissance des capacités d’intervention du Centre national de la musique (CNM), qui s’est fortement mobilisé, dès sa création au 1er janvier 2020, pour soutenir la filière musicale, très sévèrement affectée par la crise sanitaire. Dans ce contexte, et face à un secteur dont la reprise d’activité reste fragile, le CNM a été doté de moyens budgétaires supplémentaires, sa dotation progressant de 5 M€.
 
@@ -1534,7 +1488,6 @@ Ces actions en direction des industries culturelles seront par ailleurs amplifi�
 ### INDICATEUR 2.2 Part de marché des librairies indépendantes
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Livre et industries culturelles Programme n° 334 57 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1579,7 +1532,6 @@ Sources de données  :
 - 3e ligne : rapports annuels des bibliothèques municipales traités dans la base de données du service du livre et de la lecture du ministère de la culture.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Livre et industries culturelles Programme n° 334 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1604,7 +1556,6 @@ Du fait de la crise sanitaire et de la reprise d’activité très progressive d
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Livre et industries culturelles Programme n° 334 59 -->
 
 Précisions méthodologiques
 
@@ -1635,7 +1586,6 @@ La diversité, la vitalité, l’exigence et la plus large diffusion possible de
 - D’autre part, compte tenu du rôle largement reconnu de la librairie indépendante dans la viabilité économique des projets éditoriaux les plus novateurs, une surveillance étroite de sa part de marché est nécessaire au pilotage des politiques publiques du secteur.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Livre et industries culturelles Programme n° 334 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### INDICATEUR 2.1 – Renouvellement de la création éditoriale
 
@@ -1673,7 +1623,6 @@ Sources des données :
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Livre et industries culturelles Programme n° 334 61 -->
 
 Précisions méthodologiques
 
@@ -1694,7 +1643,6 @@ En effet, même si les librairies ont fait l’objet d’un regain d’intérêt
 La combinaison de ces actions suggère que la part de marché des librairies indépendantes demeurerait stable en 2022.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Livre et industries culturelles Programme n° 334 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1721,7 +1669,6 @@ La combinaison de ces actions suggère que la part de marché des librairies ind
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Livre et industries culturelles Programme n° 334 63 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1746,7 +1693,6 @@ La combinaison de ces actions suggère que la part de marché des librairies ind
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Livre et industries culturelles Programme n° 334 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- tableau id=p064-t226 pages=64 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1768,7 +1714,6 @@ La combinaison de ces actions suggère que la part de marché des librairies ind
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Livre et industries culturelles Programme n° 334 65 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1800,10 +1745,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Livre et industries culturelles Programme n° 334 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 67 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1845,14 +1788,12 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### MESURES DE PÉRIMÈTRE
 
 Le plafond d’emploi du programme bénéficie, pour 2022, d’une mesure de périmètre venant relever le plafond du CNC de 7 ETPT pour le porter à 460 ETPT. Cette mesure vise à intégrer les effectifs de l’association Film France au sein du CNC.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 69 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1888,7 +1829,6 @@ Totaux 324 433 311 17 810 000 18 120 000 20 642 262
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 L’évaluation des engagements non couverts par des paiements au 31/12/2021, soit 33,5 M€, se décompose comme suit :
 
@@ -1912,7 +1852,6 @@ Ce montant sera couvert en CP 2022 à hauteur de 7,6 M€, en CP 2023 à hauteu
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 71 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1940,7 +1879,6 @@ En ce qui concerne la BnF (35 millions de documents environ dont 13 millions d�
 - produire et mettre en commun des contenus et des services : la BnF conduit un grand nombre d’actions de coopération, à l’échelle nationale et internationale, qui favorisent le partage de ses expertises, la mutualisation de ses infrastructures et la coproduction de contenus. Plus largement, la BnF souhaite construire, avec les bibliothèques françaises, territoriales et universitaires, une présence innovante, durable et normalisée sur le web dans le cadre d’une stratégie orientée "données" autour de trois enjeux majeurs : le référencement des ressources ; la dissémination des contenus ; la constitution de corpus permettant, dans le respect de la réglementation, la fouille de données et de textes ;
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - adopter une gestion exemplaire et responsable, tournée vers l’avenir : la réorganisation de la fonction ressources humaines, en cours, se concentre, d’une part, sur une gestion prévisionnelle des ressources humaines intégrant la dynamique des mutations professionnelles opérées depuis plus de dix ans et, d’autre part, sur la poursuite de l’accompagnement au changement des métiers et des compétences, tout en attachant un soin particulier à l’amélioration des conditions de travail.
 
@@ -1963,7 +1901,6 @@ Pour l’essentiel, cependant, l’action de l’État en faveur de la lecture p
 En 2018, une mesure de périmètre a été opérée en lien avec la structuration du plan ministériel en faveur de l’éducation artistique et culturelle (dit « plan EAC »). L’intégralité des crédits dédiés aux différents dispositifs centraux et déconcentrés en faveur du développement de la lecture relevant de l’éducation artistique et culturelle est désormais inscrite sur le programme 361 « Transmission des savoirs et démocratisation de la culture ».
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 73 -->
 
 Parmi les dispositifs ainsi mis en œuvre, il convient de citer celui des «  contrats territoire-lecture » (CTL) qui constitue un outil de soutien majeur au développement de la lecture, en particulier dans les quartiers prioritaires. Avec la création en 2018 de contrats réservés aux seules bibliothèques départementales (CDLI) pour soutenir des actions au bénéfice des petites bibliothèques, et portés au niveau déconcentré par les directions régionales des affaires culturelles (DRAC), ces contrats se sont imposés comme un outil efficace pour ancrer le livre et la lecture dans les territoires et, parfois, mettre en exergue le rôle des bibliothèques dans l’aménagement culturel et économique du territoire.
 
@@ -1982,7 +1919,6 @@ Jusqu’en 2018, le CNL assurait ces missions en s’appuyant sur les ressources
 Les crédits de l’action « Livre et lecture » sont répartis en 4 sous-actions, comme suit :
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p074-t120 pages=74 -->
 | AE | Fonctionnement courant (catégorie 31) | Subventions pour charges de service public et dotations en fonds propres (catégorie 32 et 72) | Investissement (titre 5) | Intervention (titre 6) | TOTAL |
@@ -2027,7 +1963,6 @@ Ces crédits, inscrits aux sous-actions 3 « Développement de la lecture et de
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 75 -->
 
 Les crédits de fonctionnement et d’investissement de la BnF sont intégrés à la sous-action 1 « Bibliothèque nationale de France ». En 2022, les dotations en fonds propres sont augmentées de 4 M€ en CP au titre du projet de création d'un nouveau centre de stockage; les dotations de fonctionnement avant transferts et mesure de protection sociale complémentaire augmentent de 2 M€.
 
@@ -2050,7 +1985,6 @@ Cette opération désormais presque achevée était par ailleurs nécessaire afi
 Le projet de rénovation, dont le coût total actualisé est estimé à 247,6 M€ (intégrant le coût des études pour la restauration des façades, hors coût de déménagement et de premier équipement), fait l’objet d’un financement interministériel. La participation du ministère de la culture et de la BnF, qui s’élève à 205  M€ au total, est financée par le programme 334 à hauteur de 164,75 M€ (pour la partie aménagement intérieur, incluant un apport de 8,4 M€ de la BnF sur crédits propres issus de mécénat, notamment pour le financement des études et travaux liés à la restauration de la salle ovale ou à des aménagements d’espaces d’exposition), et par le programme 175 « Patrimoines » de la mission « Culture » à hauteur de 40,2 M€ (pour la partie monuments historiques, clos et couvert et façades, aménagement). Le ministère de l’Enseignement supérieur et de la recherche a contribué également pour 42,7  M€, au titre de la tutelle qu’il exerce sur l’ENC et de celle qu’il partage avec le ministère de la culture sur l’INHA.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p076-t140 pages=76 -->
 - **Titre** : S’agissant plus spécialement du programme 334, l’échéancier actualisé de l’opération est le suivant :
@@ -2096,7 +2030,6 @@ Il s’agit en premier lieu de crédits destinés aux bibliothèques territorial
 À cette action s’ajoutent les appels à projets coordonnés au niveau central et pour lesquels les crédits correspondants seront délégués au niveau déconcentré en cours d’année : c’est le cas en particulier de l’appel à projets organisé dans le cadre du Plan d’action pour le patrimoine écrit (PAPE), financé à hauteur de 0,4 M€ en 2022. Par ailleurs, des crédits d’intervention sont destinés à différentes structures intervenant en faveur du patrimoine écrit, telles que la Fédération des maisons d’écrivains et des patrimoines littéraires.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 77 -->
 
 Enfin, l’État participera, en partenariat avec les collectivités territoriales concernées, à la création d’une Maison européenne du dessin de presse et du dessin satirique, projet porté par Maryse Wolinski et la communauté des dessinateurs de presse. Sur la base d’un rapport de l’Inspection générale des affaires culturelles, le choix du site de cette Maison et des principes présidant à sa gouvernance devrait intervenir d’ici 2022. D’ores et déjà, ont été prévus au PLF 2022 +2 M€ en AE=CP, qui représentent la contribution de l’État à la préfiguration de ce futur équipement culturel.
 
@@ -2125,7 +2058,6 @@ Par ailleurs, depuis la LFI 2018, sont financées par le programme 224 puis 361 
 - le soutien aux manifestations littéraires et aux associations. En complément de l’action du Centre national du livre (CNL) dont le soutien se concentre sur les manifestations littéraires de qualité à rayonnement national, les DRAC ont pour mission d’aider des manifestations littéraires de qualité dont le rayonnement territorial est avéré et qui, de préférence, sont organisées en synergie avec d’autres disciplines (salons littéraires, accueil d’écrivains en résidence dès lors que ce séjour s’accompagne d’actions de rencontres avec la population du bassin d’accueil) tout au long de l’année ;
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - le développement des Contrats territoire lecture (CTL) et des contrats départementaux lecture-itinérance (CDLI) ;
 
@@ -2156,7 +2088,6 @@ Ces crédits ont principalement vocation à :
 - soutenir l’organisation de manifestations littéraires de qualité à un niveau local, associant des acteurs de la filière (libraires et éditeurs), et qui contribuent à valoriser la création éditoriale et les auteurs en assurant la visibilité de la production des éditeurs, notamment des plus petits d’entre eux, pour lesquels ces salons constituent des lieux privilégiés pour la diffusion de leurs ouvrages.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 79 -->
 
 <!-- tableau id=p079-t160 pages=79 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2197,7 +2128,6 @@ Aujourd’hui, le streaming (soit la mise à disposition d’un contenu en flux 
 La création du Centre national de la musique (CNM) au 1er janvier 2020, qui a progressivement regroupé différents leviers jusqu’alors dispersés entre différentes structures, doit permettre d’accroître l’efficacité de l’action publique en faveur de la filière musicale. La trajectoire triennale d’augmentation de ses moyens pérennes participera, en outre, au renforcement de la politique publique mise en œuvre et contribuera à accélérer le redémarrage de l’activité dans le secteur. Cependant, il convient de demeurer prudent sur son modèle de financement, dans la mesure où la crise sanitaire a bouleversé les équilibres ayant présidé à sa construction (effondrement des recettes fiscales liées à la taxe sur les billetteries de spectacles, amoindrissement des ressources des organismes de gestion collective, renforcé par les conséquences d’une décision de la CJUE du 8 septembre 2020 qui affecte la collecte des droits irrepartissables).
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Enfin, le soutien à la diversité et au renouvellement des acteurs de ce secteur se traduit également au travers du dispositif du crédit d’impôt en faveur de la production phonographique, qui représente une dépense fiscale d’environ 11 M€ par an. Ce crédit d’impôt constitue en effet un instrument structurel réel d’incitation à la prise de risque et à la promotion de la diversité musicale. Depuis le 1er octobre 2020, le CNM délivre, au nom du ministre chargé de la culture, les agréments prévus pour le bénéfice de ce dispositif, au même titre que ceux prévus pour le bénéfice du crédit d’impôt en faveur du spectacle vivant.
 
@@ -2222,7 +2152,6 @@ Enfin, d’autres organismes dédiés au développement, à la structuration et 
 La subvention versée par le ministère de la Culture à la Hadopi sur les crédits du programme 334 « Livre et industries culturelles » est transférée vers le programme 308 « Protection des droits et des libertés », dans le cadre du rapprochement de la Hadopi avec le CSA à travers la création de l’Autorité de régulation de la communication audiovisuelle et numérique (Arcom).
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 81 -->
 
 ### SOUS-ACTION 04 : SOUTIEN A L’ENTREPRENEURIAT CULTUREL
 
@@ -2260,7 +2189,6 @@ Par ailleurs, la dotation du CNM est complétée des crédits, à hauteur de 8 �
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -2307,7 +2235,6 @@ Par ailleurs, la dotation du CNM est complétée des crédits, à hauteur de 8 �
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 83 -->
 
 <!-- tableau id=p083-t165 pages=83 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -2326,7 +2253,6 @@ Par ailleurs, la dotation du CNM est complétée des crédits, à hauteur de 8 �
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLF 2022 -->
 
 ## OPÉRATEURS
 
@@ -2362,7 +2288,6 @@ En 2022, la BnF poursuivra l’achèvement du chantier de rénovation du quadril
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2022 Livre et industries culturelles OPÉRATEURS Programme n° 334 85 -->
 
 La subvention pour charges de service public connait une évolution de +3,16 M€ au total entre la LFI 2021 et le PLF 2022. Un ajustement à hauteur de + 2 M€ doit permettre d’accompagner, d’une part, la hausse mécanique des dépenses de personnel (GVT, politique indemnitaire) et, d’autre part, de supporter une partie des coûts liés à la réouverture du site de Richelieu. Par ailleurs, un abondement de 0,77 M€ en provenance du programme 224 au titre d’une mesure de rattrapage indemnitaire sera également réalisé. Enfin, l’établissement bénéficiera d’un abondement de 389 k€ au titre de la protection sociale complémentaire.
 
@@ -2396,7 +2321,6 @@ Le plafond d’emplois de l’établissement déterminé en 2021 est reconduit e
 La Bibliothèque publique d’information (Bpi) est un établissement public national à caractère administratif situé dans le Centre national d’art et de culture - Georges Pompidou. La Bpi est une bibliothèque encyclopédique et multimédia accessible gratuitement et sans formalité, qui met à la disposition du public des ressources documentaires françaises et étrangères de toute nature, à des fins de culture, de loisir, d’information et de formation. Elle offre à la fois des services sur place et en ligne. Au titre de son statut de bibliothèque nationale, elle coopère avec le réseau des bibliothèques publiques françaises et certains établissements étrangers. Elle participe également aux activités culturelles du Centre Pompidou.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLF 2022 -->
 
 ### Gouvernance et pilotage stratégique
 
@@ -2434,7 +2358,6 @@ La dotation en fonds propres de l’établissement connaît une progression +35,
 L’investissement courant (0,38 M€) demeure stable par rapport à 2021. Le maintien en base du montant de 2021 permettra à la Bpi de maintenir son investissement au niveau des années précédentes.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2022 Livre et industries culturelles OPÉRATEURS Programme n° 334 87 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -2487,7 +2410,6 @@ Le Centre national de la musique (CNM) est un établissement public à caractèr
 - participer au développement de l'éducation artistique et culturelle dans son champ de compétences, en complément du rôle joué par l'État et les collectivités territoriales en la matière.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLF 2022 -->
 
 Le CNM s’est substitué au Centre national de la chanson, des variétés et du jazz (CNV) et bénéficie à ce titre du produit de la taxe sur les spectacles de variétés prévue à l'article 76 de la loi de finances rectificative pour 2003 (loi n° 2003-1312 du 30 décembre 2003). Depuis le 1er novembre 2020, il intègre les quatre associations d’intérêt général visées par la loi du 30 octobre 2019 : le Bureau Export de la musique française, le Fonds pour la création musicale, le Centre d’information et de ressources pour les musiques actuelles et le Club action des labels et disquaires indépendants français, dont il reprend les moyens et les missions.
 
@@ -2512,7 +2434,6 @@ Le CNM, en mettant en œuvre dès ses premières semaines d’existence des mesu
 Afin de poursuivre cette politique de soutien à la filière musicale dans son ensemble, le CNM bénéficie dans le cadre du Plan de relance d’une enveloppe exceptionnelle de 200 M€ issus du programme 363. La première tranche de 170 M€ versée en 2020 est ainsi complétée par une enveloppe de 30 M€ en 2022, qui permettra au CNM de soutenir le redémarrage de l’activité du secteur au profit de l’ensemble de la filière (spectacle vivant, production et distribution phonographique, disquaires indépendants, auteurs-compositeurs et éditeurs, exposés à un risque de contrecoup différé de la crise sanitaire du fait du calendrier de répartition des droits).
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2022 Livre et industries culturelles OPÉRATEURS Programme n° 334 89 -->
 
 <!-- tableau id=p089-t150 pages=89 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -2551,7 +2472,6 @@ Pour les tableaux du budget initial 2021, l'écart du niveau de SCSP avec le tab
 Le plafond d’emploi fixé en LFI 2021 (111 ETPT) est reconduit pour le PLF 2022.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLF 2022 -->
 
 ### CNL - CENTRE NATIONAL DU LIVRE
 
@@ -2589,7 +2509,6 @@ Dans le prolongement des crédits déjà délégués en 2021, le CNL bénéficie
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2022 Livre et industries culturelles OPÉRATEURS Programme n° 334 91 -->
 
 La subvention pour charges de service public (SCSP) augmente en 2022 et s’établit à 27,325 M€ (AE=CP) soit +2,68 M€. Cette augmentation est liée d’une part à une mesure nouvelle de 1,7 M€ permettant à l’établissement de renforcer son action en faveur des auteurs et de la diffusion de la lecture, et d’autre part à un transfert de 973  k€ en provenance du programme 224 « Soutien aux politiques culturelles » afin de financer le transfert de la gestion des emplois anciennement imputés sur le Titre 2. Enfin, le centre se verra attribué une dotation complémentaire de 8,8  k€ au titre de la protection sociale complémentaire.
 
@@ -2623,7 +2542,6 @@ La mission du CNC est triple : économique, à travers le soutien à une indust
 Pour remplir sa mission culturelle et économique, le CNC attribue des aides dont les principes sont prévus dans le Règlement général des aides (RGA). En dehors des dotations exceptionnelles liées à la crise sanitaire, ces aides sont exclusivement financées par des taxes affectées suivant le principe selon lequel l’aval (les diffuseurs) finance l’amont (la création des œuvres qui enrichissent leurs programmes).
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLF 2022 -->
 
 ### Gouvernance et pilotage stratégique
 
@@ -2650,7 +2568,6 @@ L’adoption du décret relatif aux services de médias audiovisuels à la deman
 - structurer les secteurs de manière à favoriser la diversité et la qualité des œuvres diffusées, en renforçant les entreprises d'exploitation, de production, de distribution d'une part, et en misant sur la recherche et développement créative ainsi que sur les structures de production (studios) d’autre part ;
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2022 Livre et industries culturelles OPÉRATEURS Programme n° 334 93 -->
 
 - s’adapter à l’internationalisation croissante en renforçant l’attractivité de la France et la capacité d’exportation de ses œuvres. Pour cela le tissu industriel, le parc de plateaux de tournages et la promotion des dispositifs d’incitation fiscale (comme le crédit d’impôt international renforcé à 40 %) et des savoir-faire doivent être au meilleur niveau international. De même, la création de la Maison de l'Export portera l'ambition internationale de la France, de ses œuvres et de ses professionnels ;
 
@@ -2691,7 +2608,6 @@ Pour l'année 2021, les dotations exceptionnelles de l'État au CNC dans le cadr
 En PLF 2022, le CNC intégrera dans ses effectifs le personnel (7 salariés) de l’association «  Film France », ce qui se traduit par une augmentation du plafond d’emploi de l’établissement de 453 à 460 ETPT.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLF 2022 -->
 
 ### CINÉMATHÈQUE FRANÇAISE
 

@@ -284,7 +284,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Recherche et enseignement supérieur
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -301,7 +300,6 @@ L’année 2023 été marquée par la montée en puissance de la loi du 24 déce
 La loi du 24 décembre 2020 de programmation de la recherche pour les années 2021 à 2030 et portant diverses dispositions relatives à la recherche et à l’enseignement supérieur poursuit trois ambitions principales : mieux financer et évaluer la recherche publique, améliorer l’attractivité des métiers de la recherche et replacer la science dans une relation ouverte avec toute la société. En particulier, elle fixe la cible ambitieuse d’une dépense intérieure de recherche publique atteignant 1 % du produit intérieur brut (PIB) au cours de la décennie suivante, fournissant l’effet de levier nécessaire pour porter l’effort national de recherche global des administrations et des entreprises à 3 % du PIB. En 2023, la troisième « marche » de la LPR a été exécutée à hauteur de +369 M€ sur les programmes 150 et 172 (et +32 M€ sur le programme 193), comme prévu en loi de finances initiale.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 11 -->
 
 Cet effort inédit de réinvestissement dans la recherche, couplé à une simplification des démarches de financement pour les porteurs de projet, se traduit notamment par l’affirmation du rôle majeur de l’Agence nationale de la recherche (ANR) en matière de financement des projets dans le paysage institutionnel de la recherche. Conséquence de l’augmentation historique de son budget d’intervention, porté de 780 M€ en 2020 à 909 M€ en 2023, le taux de succès aux appels à projets, a dépassé 24 % en 2023, à comparer aux 17 % de 2020. Le renforcement de la recherche partenariale entre les acteurs de la recherche publique et le secteur privé est également à noter. L’entrée en vigueur de la LPR s’accompagne enfin de revalorisations indemnitaires pour les personnels de recherche, en particulier en début de carrière avec l’indemnité différentielle garantissant que les jeunes chercheurs soient au minimum payés à hauteur de 2 SMIC. Après le doublement en 2021 de la prime de recherche et d’enseignement supérieur (PRES), l’entrée en vigueur du nouveau régime indemnitaire des personnels enseignants et chercheurs (RIPEC) en 2022, l’année 2023 a été marquée par un renforcement indemnitaire des enseignants du secondaire affectés dans l’enseignement supérieur. Près de 290 M€ supplémentaires par rapport à 2020 ont ainsi été dotés en LFI 2023 au titre de la refonte indemnitaire prévue par la LPR.
 
@@ -316,7 +314,6 @@ Dans le domaine de la formation, les financements supplémentaires ont d’abord
 La logique de performance a pris un nouvel essor avec le déploiement d’une première vague de 17 contrats d’objectifs, de moyens et de performance (COMP) auprès de 36 établissements. Les COMP visent un meilleur pilotage des politiques publiques qu’ils mettent en œuvre. En ce sens, ils resserrent les liens entre les objectifs contractuels, les moyens alloués et la performance. Ils donnent une visibilité pluriannuelle sur une partie des moyens en contrepartie d’une responsabilisation accrue sur l’atteinte d’objectifs mesurables. Plus de 110 M€ ont été alloués pour trois ans aux établissements de la première vague de COMP, dont la moitié a été versée dès 2023. Les objectifs correspondants portent sur la recherche et l’innovation (28 %), le renforcement du pilotage (19 %), l’adaptation de l’offre de formation (15 %), la transition écologique et le développement soutenable (14 %), le bien-être étudiant (14 %) et la stratégie de l’établissement (10 %).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLR – RAP – Budget général / Budget annexe -->
 
 ##### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -367,7 +364,6 @@ Pour les diplômés de master, l’enquête a été réalisée à partir de déc
 Pour les titulaires du doctorat, l’enquête IPDOC est réalisée de décembre 2017 à avril 2018 auprès des 14 400 docteurs diplômés d’une école doctorale en 2014. La collecte est effectuée auprès de tous les établissements du supérieur co-accrédités pour une ou plusieurs écoles doctorales. Ils sont interrogés sur leur situation professionnelle au 1er décembre de l’année n, soit trois ans après l’obtention de leur doctorat. Le réalisé 2017 sera disponible en juin 2019.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 13 -->
 
 ##### Indicateur 1.2 : Pourcentage d'une classe d'âge obtenant un diplôme de l'enseignement supérieur en formation initiale (P150)
 
@@ -415,7 +411,6 @@ Ces données ne relèvent donc pas d’une mesure comme celles de la colonne pr�
 Sources des données : Base OST, Web of Science, calculs OST-Hcéres (Observatoire des sciences et techniques - Haut Conseil de l’évaluation de la recherche et de l’enseignement supérieur). Les supports de publication (revues et proceedings) du « Émerging Sources Citation Index » du WoS (ESCI) sont désormais pris en compte dans le corpus mondial. Ce nouvel index a été intégré car il comporte plus de supports en langues nationales, dans les domaines SHS ou encore nouvellement créés – tout en respectant les critères éditoriaux du WoS comme la mise en œuvre d’une évaluation par les pairs. Le nombre de publications de la France augmente moins que le total mondial (+10 %), avec comme conséquence une baisse marginale de la part mondiale de la France (de 0,1 %). Rappelons que la prévision du PAP comme les cibles ont été établies à partir des séries de données se basant sur un corpus mondial un peu moins large et sur une part de la France un peu plus élevée. Cet élargissement du périmètre de publications considéré peut expliquer, au moins en partie, l’écart entre d’une part la prévision 2023 et la cible, et d’autre part l’estimation 2023 (calculée en janvier 2024 sur le corpus plus large). Cet effet négatif d’une base plus large sur la part mondiale de publications se traduit par un effet plutôt positif sur les indicateurs relatifs à l’impact ou à la présence de la France dans les publications les plus citées (voir MRA2.2 et indicateur P172).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Indicateur 2.2 : Performance de la production scientifique française mesurée par la part dans le décile des publications les plus citées au monde (Top 10%) des corpus thématiques définis par les clusters du pilier 2 du programme-cadre européen Horizon Europe
 
@@ -444,7 +439,6 @@ Sources des données : Base OST, Web of Science, calculs OST-Hcéres (Observatoi
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 15 -->
 
 <!-- tableau id=p015-t113 pages=15 -->
 | Part européenne (UE 27) | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Réalisation | 2019 Réalisation | 2020 Réalisation | 2021 Réalisation | 2022 Réalisation (valeurs quasi-définitives) | 2023 Prévision (PAP 2023) | 2023 Réalisation (valeurs estimées) | 2024 Cible (PAP 2024 ) |
@@ -475,7 +469,6 @@ Afin d’identifier la production scientifique correspondant aux thématiques de
 Les corpus ont été délimités par modélisation thématique d’un ensemble d’articles obtenu par analyse textuelle ou par agrégation de catégories du Web of Science (pour les clusters Santé et Culture, créativité et société inclusive). De ce fait, un même article peut être sélectionné dans le corpus de plusieurs clusters. Les corpus retenus pour décrire les clusters étant partiellement recouvrants, les indicateurs ne peuvent être directement additionnés ou divisés. De plus, des biais de couverture de la base peuvent exister entre disciplines. Aussi, même si les indicateurs sont normalisés pour la dimension disciplinaire, leur comparaison une année donnée doit être considérée avec prudence ; c’est l’évolution temporelle des indicateurs qui constitue le signal le plus important pour apprécier l’évolution de la position de la France dans les recherches les plus visibles au niveau international.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLR – RAP – Budget général / Budget annexe -->
 
 Mode de calcul
 
@@ -514,14 +507,12 @@ L’articulation entre les stratégies française et européenne en matière de 
 Depuis le début du 21e siècle, la part mondiale des publications des pays historiquement intensifs en recherche, dont la France, tend à se réduire, malgré la croissance du volume de leurs publications jusqu’aux années récentes. Cette érosion est liée en premier lieu au développement des politiques de recherche dans les pays émergents, en particulier la Chine, en deuxième lieu à la progression des pays en voie de rattrapage (Espagne, Portugal, Pologne, etc.) et en dernier lieu aux évolutions constatées dans des pays ayant réalisé d’importantes réformes structurelles des actions publiques tous domaines d’intervention confondus. Ces politiques volontaristes ont pu s’appuyer sur des recommandations des objectifs de Lisbonne en Europe au début des années 2000, de même que sur l’expérience de pays membres de l’OCDE pour lesquels les politiques actives d’investissement durable dans l’effort de recherche et d’innovation ont permis des sorties de crise plus rapides, toutes choses étant égales par ailleurs. Ces phénomènes de rattrapage au niveau international se sont accélérés sur la fin de période, tant d’un point de vue qualitatif que quantitatif. Ainsi la Chine est-elle devenue le premier producteur mondial de publications scientifiques devant les États-Unis depuis le milieu des années 2010. Les années 2020-2022 ont été influencées par la crise du COVID, à la fois sur le volume de publications, qui a d’abord baissé, puis fortement augmenté en 2021, et sur l’importance prise par les publications dans le domaine biomédical. En 2020-2021, en tenant compte de l’élargissement de la base de publications mobilisée qui s’avère relativement plus favorable aux pays émergents, la part de la France dans les publications mondiales est de 2,3-2,4 % (le compte fractionnaire tenant compte du nombre d’auteurs par publication). Cette part est très proche de celles du Canada, de la Russie ou du Brésil. En 2021, dernière année complète de la base, la France est le 12e pays publiant le plus. Pour la production scientifique dans son ensemble, les indicateurs MRA 2.1 et MRA 2.2 montrent que l’effort de la communauté scientifique française a eu pour effet de contenir la tendance observée depuis le début des années 2000 d’une baisse notable de la part mondiale et européenne des publications scientifiques françaises. La défense de la place de la production scientifique française s’explique par l’impulsion, donnée au niveau national, à un soutien des travaux des équipes de recherche françaises (grands projets, plans nationaux, programmes prioritaires de recherche, etc.) ainsi qu’à l’échelle européenne par la participation aux projets soutenus par l’Union européenne (programmes cadres Horizon 2020 et Horizon Europe), tandis que l’émergence de la puissance scientifique de pays jusque-là peu présents sur ces scènes se confirme sous l’effet de l’accélération de leurs efforts. Cependant, la démographie scientifique et la progression limitée des effectifs de chercheurs et enseignants-chercheurs observée depuis 2014 ne permet pas de soutenir le rythme des États les mieux classés. La part mondiale de la France dans le décile des publications les plus citées est la plus élevée dans le cluster Santé (2,8 % en 2022). C’est aussi dans le cluster santé que la part européenne de la France est la plus élevée (11 % en 2022). Le second cluster dans lequel les parts mondiale et européenne de la France dans le décile des publications les plus citées sont relativement élevées est Alimentation, bioéconomie, ressources naturelles, agriculture et environnement (respectivement 2,2 % et 9,6 %).
 
 <!-- p. 17 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 17 -->
 
 La part de la France au sein de l’ensemble France-Allemagne-Royaume-Uni montre des évolutions en partie plus favorables, notamment en fin de période, pour trois des clusters considérés. En revanche, l’évolution reste défavorable pour deux clusters : « Numérique, industrie et espace », « Alimentation, bioéconomie, ressources naturelles, agriculture et environnement ».
 
 Dans ce contexte de vive concurrence scientifique internationale et d’importance croissante de certains pays, il convient de souligner l’impact positif que la politique de sites a eu sur la reconnaissance et l’attractivité de la recherche française, avec en 2023 la présence de 27 établissements français dans le classement de l’Academic Ranking of World Universities (ARWU) - plus connu sous le nom de Classement de Shanghai. En 2023, la France est quatrième dans le Top 50 derrière les États-Unis, le Royaume-Unis et la Chine, avec Paris-Saclay à la 15e place, PSL à la 41e place et Sorbonne Université à la 46e place. Paris-Saclay est numéro 2 mondial en mathématiques et Sorbonne Université est 4e.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLR – RAP – Budget général / Budget annexe -->
 
 ##### OBJECTIF 3 : Participer activement à la construction de l'Europe de la recherche
 
@@ -559,7 +550,6 @@ En parallèle, la base juridique de l’Entreprise commune dédiée aux semi-con
 Le programme « Horizon Europe » a été lancé en 2021, avec un retard dans le lancement des appels à projets. Par conséquent, les données associées à la première année du nouveau programme ne sont pas intégrées dans les indicateurs 2021 qui portent essentiellement sur le dernier appel à projet d’Horizon 2020. Il convient donc de noter que pour l’année 2021, les résultats ne portent que sur un nombre limité de thématiques et un budget limité. Le périmètre pour l’année 2021 n’est donc pas comparable aux années antérieures. Il est à noter que les résultats de l’année 2022 et 2023 ne sont pas définitifs tant que les conventions de subventions ne sont pas signées. Ils peuvent notamment varier en fonction de l’issue des négociations avec suite au rejet de certains projets britanniques non éligibles.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 19 -->
 
 Le retour français, insuffisant au regard de la place de la France dans la dépense intérieure européenne de R&D, n’est pas dû à l’insuffisance de qualité des projets déposés, mais a un nombre de dépôts proportionnellement plus faible que les meilleurs européens. En effet, le taux de succès (financement obtenu / financement demandé) des équipes françaises (24,1 %) est très supérieur à la moyenne (19,5 %). Cela peut en partie s’expliquer par le statut du Royaume-Uni. L’accord d’association du Royaume Uni à Horizon Europe n’est entré en vigueur qu’au 1er janvier 2024. Constatant un taux de retour insuffisant au titre des principales politiques publiques communes de l’Union européenne, le cabinet de la Première Ministre a décidé la création, au 1er janvier 2023, d’une cellule pérenne de mobilisation des fonds européens, au sein du SGAE. Elle a notamment comme objectif de parfaire les diagnostics et analyses expliquant les résultats obtenus et les difficultés rencontrées. Un plan d’action a été demandé à l’ensemble des ministères auxquels un fonds en gestion directe ou indirecte a été rattaché.
 
@@ -591,7 +581,6 @@ L’augmentation de la participation aux appels à projets reste un enjeu majeur
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLR – RAP – Budget général / Budget annexe -->
 
 Commentaires techniques
 
@@ -620,7 +609,6 @@ En 2023, le PIB progresse de 0,9 %. Aucune donnée n’est disponible pour la DI
 La part des dépenses intérieures de R&D des entreprises (DIRDE) dans la dépense intérieure de R&D (DIRD, soit le ratio DIRDE/DIRD) s’est établie à 65,7 % en 2021 (données définitives) et s’établirait à 65,8 % en 2022. Pour 2023, en estimant la DIRDE sur la base de son évolution tendancielle, le ratio DIRDE/DIRD se situerait aux alentours de 65,8 %, soit une stabilité par rapport à 2022. Là encore, la loi de programmation de la recherche et le plan France 2030 devraient contribuer à changer la donne dans les années à venir et leur impact sera pris en compte pour les prévisions qui seront affichées dans le cadre du prochain projet annuel de performance (PAP).
 
 <!-- p. 21 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 21 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -684,10 +672,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 23 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -807,10 +793,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 25 -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLR – RAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -914,14 +898,12 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 27 -->
 
 <!-- p. 29 -->
 
 # PROGRAMME 150 : Formations supérieures et recherche universitaire
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -944,7 +926,6 @@ En matière d’orientation, des investissements importants ont été fournis po
 Dans le domaine de la formation, les financements supplémentaires ont d’abord porté sur les études de santé (plus de 9 M€ supplémentaires), avec la montée en puissance d’opérations lancées depuis plusieurs années : réforme du 2e cycle (recrutements supplémentaires pour mettre en place des enseignements et évaluations plus pratiques, avec le déploiement d’examens cliniques objectifs et structurés), Ségur de la santé, création de six nouvelles facultés d’odontologie, renforcement de la formation en santé en région Centre-Val–de-Loire et développement d’une nouvelle antenne de médecine à l’université des Antilles. Au titre de l’adaptation des formations aux métiers d’avenir, en complément des actions engagées dans le cadre de France 2030, une attention particulière a été apportée à la poursuite du déploiement des BUT. Des financements ont été alloués au titre de la troisième année de formation et de l’ouverture de nouveaux départements. La prise en compte de la diversité des profils d’étudiants s’est également intensifiée. 2 nouveaux cycles pluridisciplinaires de l’enseignement supérieur ont été créés à la rentrée universitaire 2023 ; ils concernent dorénavant 16 établissements. L’accompagnement de l’offre française de formation supérieure à l’étranger constitue toujours une autre priorité forte, l’Afrique restant au cœur la stratégie française. De nombreuses initiatives ont été accompagnées : le Campus franco-sénégalais notamment, qui poursuit désormais son développement sur des bases solides, mais aussi l’université française d’Égypte. Le soutien aux mobilités croisées d’étudiants français vers l’Afrique et d’étudiants africains vers la France constitue la concrétisation de nos priorités en matière de projection internationale. Enfin, parallèlement aux mesures financées par le programme 231 « Vie étudiante », le programme 150 a aussi contribué à l’amélioration du bien-être étudiant. L’accompagnement médical des étudiants s’est renforcé grâce à des recrutements supplémentaires dans les services de santé des étudiants (SSE) dont les personnels ont été revalorisés. La prévention des violences sexistes et sexuelles a été affermie.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 31 -->
 
 ##### 3. Un accompagnement des établissements au titre du Rendez-vous salarial et des surcoûts énergétiques
 
@@ -957,7 +938,6 @@ La logique de performance a pris un nouvel essor avec le déploiement d’une pr
 L’évolution du paysage institutionnel participe aussi à la responsabilisation des établissements. Le 1er janvier 2023, l’Observatoire de la Côte d’Azur a accédé aux responsabilités et compétences élargies (RCE). Les rapprochements d’établissements, sur le fondement notamment de l’ordonnance du 12 décembre 2018, portent le nombre d’établissements publics expérimentaux à 14, dont 13 sous tutelle du ministère chargé de l’enseignement supérieur et 1 sous tutelle du ministre chargé des armées. Deux établissements expérimentaux ont été pérennisés en grand établissement en 2022 et 2023. En matière immobilière, les travaux préparatoires à la dévolution du patrimoine se sont poursuivis avec huit nouveaux établissements, accompagnés par l’inspection générale de l’éducation, du sport et de la recherche. Les investissements dans les opérations de la nouvelle génération de contrats de plan État-régions 2021-2027 se sont accélérés, après un démarrage ralenti par la crise sanitaire et la signature tardive des contrats. Fin 2023, 11 contrats sur 13 étaient signés.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLR – RAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -1010,7 +990,6 @@ L’évolution du paysage institutionnel participe aussi à la responsabilisatio
 ##### INDICATEUR 6.4 : Efficience environnementale
 
 <!-- p. 33 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 33 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1057,7 +1036,6 @@ Lecture : si les comportements (atteinte du bac, poursuite d’études, réussit
 Une hausse de l’indicateur signifie une hausse du niveau d’études d’une génération.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLR – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -1099,7 +1077,6 @@ Depuis plusieurs années, l’accroissement du nombre de bacheliers est pour l�
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 35 -->
 
 Commentaires techniques
 
@@ -1160,7 +1137,6 @@ Pour les titulaires de doctorat, le taux d’emploi permanent correspond à la p
 Tous ces sous-indicateurs sont sensibles à la conjoncture économique. Les jeunes diplômés de l’enseignement supérieur sont certes moins exposés que les autres aux aléas de la conjoncture, mais l’état du marché du travail reste cependant un facteur déterminant de l’insertion professionnelle.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLR – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -1183,7 +1159,6 @@ Un certain nombre de mesures ont été prises afin de permettre une meilleure va
 Les effets de ces mesures ne sont pas encore visibles. En effet, l’indicateur d’insertion professionnelle des docteurs issu de la dernière enquête réalisée, mesure l’insertion des diplômés 2018 qui avaient débuté leur thèse au plus tard en 2015 ou avant 2015 pour leur majorité. On peut seulement constater une relative stabilité de ce taux d’insertion sur le profil des doctorants ayant débuté leurs thèses avant 2018.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 37 -->
 
 #### INDICATEUR
 
@@ -1231,7 +1206,6 @@ Comme en 2022, le SIES n’a pas réalisé d’enquête en 2023 car un chantier 
 Plusieurs actions visent à renforcer le lien entre le monde académique et le monde socio-économique pour favoriser l’insertion professionnelle des étudiants diplômés. La loi du 5 septembre 2018 pour la liberté de choisir son avenir professionnel renforce cette orientation. Citons en particulier la démarche en termes de compétences qui contribue à donner de l’information sur les aptitudes des diplômés à occuper un poste. La formation continue (indicateur 1.3) contribue elle aussi significativement à la poursuite de l’objectif 1. Le sous-indicateur 1.3.1, qui mesure le volume d’heures dispensées aux stagiaires de la formation continue, a connu une forte baisse en 2020, de l’ordre de 30 %, en raison de la fermeture des établissements d’enseignement supérieur pendant les périodes de confinement. Le nombre de diplômés en formation continue (sous-indicateur 1.3.2) est resté à peu près stable, puisque les examens ont pu se dérouler quasi-normalement, les établissements ayant souvent basculé leurs modalités d’évaluation en distanciel. L’année 2021 s’inscrit dans cette tendance avec un ralentissement du flux de stagiaires de la formation continue formés dans les établissements, avant un retour progressif à la normale attendu en 2022.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLR – RAP – Budget général / Budget annexe -->
 
 À cette occasion, on devrait également mesurer les effets bénéfiques des incitations pour se former, dont bénéficient désormais les salariés dans le cadre issu de la loi pour la liberté de choisir son avenir professionnel réformant la formation professionnelle et ses financements.
 
@@ -1272,7 +1246,6 @@ L’échantillon de sortants ayant interrompu leurs études dans l’enseignemen
 Une autre limite importante tient à la faiblesse des échantillons qui restreint la représentativité d’évolutions de faible ampleur.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 39 -->
 
 <!-- tableau id=p039-t135 pages=39 -->
 - **Titre** : Historique des valeurs de l’indicateur :
@@ -1309,7 +1282,6 @@ Le cycle licence intègre désormais pleinement les licences professionnelles (L
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLR – RAP – Budget général / Budget annexe -->
 
 Commentaires techniques
 
@@ -1362,7 +1334,6 @@ Lecture pour le réalisé 2022 : 44,1 % des néo-bacheliers 2021 inscrits en pre
 Le taux d’obtention de la licence en trois ou quatre ans rapporte le nombre d’étudiants ayant obtenu un diplôme de licence à la session n au nombre d’étudiants inscrits pour la première fois en première année de licence à la rentrée universitaire N-4. Les étudiants ayant réussi le diplôme à la session N-1 à l’issue de la troisième année sont également inclus dans la réussite en 3 ou 4 ans.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 41 -->
 
 Sont retenus les étudiants entrant pour la première fois en première année de licence à la rentrée universitaire N-4 (les étudiants ayant pris une inscription parallèle en CPGE ou en DUT sont exclus). La licence couvre la licence LMD et la licence professionnelle en troisième année et, pour les années plus anciennes, le DEUG, le DEUG IUP, et les anciennes licences.
 
@@ -1415,7 +1386,6 @@ Les perspectives de réussite en licence sont fortement corrélées au type de b
 Les taux d’obtention de la licence en trois ou quatre ans dépendent de la discipline d’inscription en L1 : 43,6 % des étudiants inscrits en sciences-santé sont diplômés de licence en 3 ou 4 ans. À l’opposé, 48,6 % des étudiants inscrits en STAPS sont diplômés d’une licence quatre ans après leur inscription en L1.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLR – RAP – Budget général / Budget annexe -->
 
 L’amélioration significative des résultats en master résulte, en grande partie, des effets de la réforme de 2016 qui a instauré la sélection en 1re année et la garantie de poursuite en M2 en cas de validation du M1. La plus grande sélectivité à l’entrée s’est traduite par une baisse du taux de poursuite en master des diplômés de licence générale (57 % pour la cohorte 2022 contre 67 % pour la cohorte 2017 et 72 % pour la cohorte 2016).
 
@@ -1428,7 +1398,6 @@ Concernant la réussite en licence (sous-indicateur 2.2.3 et 2.2.4), la part des
 Le renforcement de la politique d’orientation active, ainsi que la mise en place de moyens spécifiques en faveur des dispositifs d’encadrement pédagogique, de suivi plus personnalisé des étudiants (contrat de réussite pédagogique, directeurs des études) et des préparations aux réorientations dans des filières mieux adaptées devraient consolider encore cette tendance. La nouvelle organisation de la licence fondée sur le principe d’une spécialisation progressive, mais aussi sur la personnalisation des parcours et la réforme des études de santé qui favorise la réussite des étudiants dans leur parcours de formation en mettant fin à un système de sélection basé sur le numerus clausus qui conduisait à plus de 60 % des candidats sans reconnaissance d’acquis, malgré deux ans passés à l’université contribue à renforcer la réussite en donnant le temps à l’étudiant de préciser son projet professionnel et en facilitant les réorientations sans redoublement. Enfin, les conventions liant les lycées accueillant des sections de l’enseignement supérieur et les universités, introduites par l’article L. 612-3 du code de l’éducation, contribuent à la constitution de passerelles entre les différents parcours de formation disponibles dans une même académie. Par ailleurs, la réussite au niveau master (sous-indicateur 2.2.5) a connu une nouvelle augmentation (73,8 % en 2022 et un écart de +1,5 points par rapport à la cohorte précédente). La réforme du cycle master, qui garantit notamment à tout étudiant engagé dans le cursus d’accéder en master 2 sans repasser par un processus sélectif explique cette progression. Cette réforme, introduite à la rentrée 2017, confirme le master comme diplôme de deuxième cycle de l’enseignement supérieur, en cohérence avec l’architecture européenne des diplômes.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 43 -->
 
 S’agissant, enfin, de la réussite en doctorat (sous-indicateur 2.2.6) l’objectif de réduction de la durée moyenne de soutenance d’une thèse, lié notamment à l’harmonisation de l’enseignement supérieur en Europe, doit prendre en compte la diversité de situations matérielles et/ou scientifiques dans lesquelles les doctorants préparent leur thèse : travail salarié ou non, charge d’enseignement ou non, spécificité de la recherche inhérente à la discipline.
 
@@ -1477,7 +1446,6 @@ La loi n° 2018-166 du 8 mars 2018 relative à l’orientation et à la réussit
 - un meilleur accompagnement à l’orientation du lycéen, d’une part, à travers la nomination d’un deuxième professeur principal en classe de terminale, et, d’autre part, par la mise en place à tous les niveaux du lycée d’un volume de 54h d’accompagnement dédié à l’aide à l’orientation ;
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLR – RAP – Budget général / Budget annexe -->
 
 - une meilleure information sur les attendus des formations dans Parcoursup, qui éclairent les lycées sur les connaissances et compétences nécessaires à la réussite en 1er cycle ;
 
@@ -1524,7 +1492,6 @@ Depuis la mise en place de Parcoursup en 2018, le champ des formations progresse
 Le déploiement de Parcoursup a marqué le passage d’une logique de gestion des flux à une démarche d’accompagnement des futurs étudiants dans le choix de la poursuite d’études la plus adaptée à leur profil et à leur projet. En effet, l’application ne constitue pas seulement un outil d’affectation dans les formations post-baccalauréat, mais vise à permettre à chacun d’intégrer la formation dans laquelle il a le plus de chances de réussite, au regard des attendus affichés par les responsables de ces formations et du regard porté par l’équipe pédagogique de la classe de terminale sur le parcours antérieur de l’élève et sur son projet de poursuite d’études. La mise en place de dispositifs d’accompagnement à l’université et la diversification des parcours prévue par l’arrêté du 30 juillet 2018 relatif au diplôme national de licence complètent ce dispositif, qui articule orientation et formation.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 45 -->
 
 En outre, pour répondre aux attentes des candidats et de leurs familles, pour les aider à mieux connaître les formations et à faire leurs choix de manière éclairée, le moteur de recherche et les fiches de formation de Parcoursup ont été renouvelés.
 
@@ -1578,7 +1545,6 @@ L’indicateur est calculé à partir des moyennes de trois ans du nombre de pub
 Les indicateurs bibliométriques ont été calculés sur la base OST actualisée en 2023, la dernière année de publication prise en compte étant 2022 (complète à 95 %). Les revues du Émerging Sources Citation Index (ESCI) sont prises en compte.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLR – RAP – Budget général / Budget annexe -->
 
 L’indicateur est qualifié de « semi-définitif » pour 2022 et seule une estimation (prolongation du meilleur polynôme ajusté sur la courbe) peut être fournie pour 2023.
 
@@ -1629,7 +1595,6 @@ Les établissements publics expérimentaux (EPE) sont pris en compte. Le calcul 
 - Les citations des publications de ces opérateurs sont considérées comme une mesure de l’impact scientifique de ces publications et l’indice d’impact est reconnu comme un indicateur essentiel pour évaluer la performance de la recherche. La mesure d’une part de la production doit être complétée par un indicateur de qualité de cette production.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 47 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -1654,7 +1619,6 @@ Les éléments suivants permettent également de comprendre l’évolution de ce
 Le quatrième et dernier sous-indicateur, « sciences de la durabilité », a été ajouté en 2023 : il s’agit d’un indicateur thématique et pluridisciplinaire, qui vise à évaluer la contribution des opérateurs du programme aux recherches relatives aux enjeux de la transition écologique et du développement durable dans un contexte de changement climatique et d’érosion de la biodiversité. Il permet de suivre l’évolution du rapport entre la part des publications des opérateurs du programme portant sur les sciences de la durabilité (tous domaines disciplinaires) et la part des publications mondiales dans ce domaine.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLR – RAP – Budget général / Budget annexe -->
 
 La comparaison entre la réalisation provisoire de l’année 2022, première année pour laquelle l’indicateur a été calculée, et l’estimation pour l’année 2023, ne fait pas apparaître de différence significative puisque la réalisation 2023 est estimée à 0,59.
 
@@ -1701,7 +1665,6 @@ Il est calculé à partir d’enquêtes auprès des institutions concernées car
 Les délais de collecte et de traitement par le service statistique national compétent font que la valeur de l’année n n’est disponible qu’en août n+2 et en analyse au RAP n+2.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 49 -->
 
 Les données définitives pour l’année 2022 devraient disponibles en septembre 2024.
 
@@ -1760,7 +1723,6 @@ Le poids des salaires dans les ressources (subventions) ne permet pas de prendre
 L’évolution des structures mises en place par les universités pour gérer la valorisation (par exemple : ADER, SAIC, ...) peut rendre difficile l’interprétation des évolutions.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLR – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -1805,7 +1767,6 @@ Limites et biais connus :
 L’enquête SISE est menée au 15 janvier ce qui induit une sous-estimation de la mobilité d’échange sur l’année académique.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 51 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -1856,7 +1817,6 @@ Le périmètre de la population des professeurs d’université inclut la popula
 Si l’on exclut cette population, la part des enseignants-chercheurs de nationalité étrangère recrutés représente 19,2 % de l’ensemble des enseignants-chercheurs néo-recrutés en 2023.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLR – RAP – Budget général / Budget annexe -->
 
 Par ailleurs, l’indicateur, tel qu’il est construit, ne renseigne pas sur les parcours antérieurs au recrutement : les informations disponibles ne permettent pas d’identifier, par exemple, la nationalité du doctorat. Cet indicateur donnerait cependant une vision plus fine des phénomènes de mobilité internationale des chercheurs.
 
@@ -1914,7 +1874,6 @@ Même si les variations de l’indicateur sont lentes, c’est son évolution au
 Compte tenu du temps nécessaire pour le recueil des données, l’identification des adresses et le calcul de valeurs fiables, la dernière valeur définitive disponible au moment de la préparation du PAP ou du RAP de l’année n est celle de n-3.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 53 -->
 
 Limites et biais :
 
@@ -1956,7 +1915,6 @@ On peut de même constater le maintien de la part des articles co-publiés avec 
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLR – RAP – Budget général / Budget annexe -->
 
 Commentaires techniques
 
@@ -2009,7 +1967,6 @@ Bien que la base utilisée permette une meilleure prise en compte de cette spéc
 L’espace européen de la recherche (EER) regroupe des politiques communautaires et nationales de recherche. Pour la période 2021-2027, le programme-cadre de recherche et d’innovation « Horizon Europe » constitue le principal instrument financier de ces politiques (indicateur 5.4). Il a démarré en 2021 avec un retard dans le lancement des appels à projets. Les résultats pour l’année 2021 ne portent donc que sur un nombre limité de thématiques et de budget. Les équipes nationales ont obtenu en moyenne 1,19 milliard € en année cumulée 2021-2022. Avec 10,7 % de part captée, la France se situe en deuxième position des pays bénéficiaires au programme Horizon Europe derrière l’Allemagne (14,8 %) et devant l’Espagne (9,8 %). Il est à noter que l’Espagne qui était quatrième bénéficiaire sous Horizon 2020, poursuit une progression constante observée depuis quinze ans et prend la troisième place jusqu’alors occupée par la France.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 55 -->
 
 Le taux de retour pour la France, insuffisant au regard de la place de la France dans la dépense intérieure européenne de R&D, n’est pas dû au manque de qualité des projets déposés, mais à un nombre de dépôts proportionnellement plus faible que les meilleurs européens. Avec 13 303 projets éligibles, la France se place en 5e position, derrière l’Allemagne (18 098), l’Espagne (16 555), l’Italie (16 303) et le Royaume Uni (13 533). Avec un taux de succès de 24,1 % (rapport entre le nombre de propositions retenues et le nombre de propositions déposées) la France se situe en 4e position, derrière la Belgique (25,3 %), les Pays-Bas (25 %) et l’Australie (21,1 %) et bien au-dessus de la moyenne européenne qui est de 19,5 %.
 
@@ -2030,7 +1987,6 @@ Par ailleurs, l’augmentation de la coordination de projets collaboratifs const
 - la mise en place de comités de liaison Europe à l’échelle régionale afin de mobiliser tous les acteurs du territoire (Conseil régional, Rectorat, DRARI, université, opérateurs, pôles de compétitivité, BPI…) et de définir une feuille de route commune.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLR – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 6 – Améliorer l'efficience des opérateurs
 
@@ -2084,7 +2040,6 @@ Concernant les licences (sous indicateur 6.1.1), la part des mentions enregistra
 En 2023, ce niveau franchit à nouveau la barre des 30 %. Les dialogues contractuels conduits avec les établissements font apparaître des besoins de plus en plus prégnants de créations de mentions spécifiques répondant aux besoins locaux des acteurs socio-économiques et donc à la stratégie de formation des établissements en lien avec son environnement. Ces mentions spécifiques, au nombre de 49 en 2021 sont 55 en 2023, et dépassent le total des mentions nationales, mais répondent aux besoins de qualifications du 1er cycle de l’enseignement supérieur ; contrairement aux formations utilisant la nomenclature nationale qui se déclinent en parcours pour s’adapter à la personnalisation des cursus des étudiants, celles-ci visent l’acquisition de compétences plus ciblées notamment identifiée dans leur fiche RNCP. Toutefois, depuis 2006, la part des mentions à faible effectif en licence se maintient autour des 30 % (et au-dessus des 35 % entre 2010 et 2015) même si la période 2019-2022 était en dessous.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 57 -->
 
 Sur le niveau master, la part des mentions enregistrant moins de 30 étudiants (sous indicateur 6.1.2) s’établit à 40,7 % en 2022 (41,3 % en 2021) et à 42,9 % en 2023. Cette part des mentions de masters à faible effectif est en hausse depuis 2014 (sauf en 2020), 2014 étant l’année de la refonte de la nomenclature des mentions de masters, qui s’est concrétisée par la disparition des spécialités de master au profit des parcours types de formation. Il faut souligner que ces mentions comprennent le plus souvent un seul parcours (il peut arriver qu’une mention en comprenne plus, jusqu’à 20 dans les masters enseignement par exemple). En outre, bon nombre de parcours ou de mentions comprennent des mutualisations d’unités d’enseignement communes, limitant de fait l’augmentation des volumes d’enseignement à la charge des établissements.
 
@@ -2122,7 +2077,6 @@ Sous-indicateur 1 : la fréquentation physique des bibliothèques est calculée 
 Sous-indicateur 2 : la consultation des ressources numériques est calculée comme le nombre d’unités vues ou téléchargées de la collection éditoriale (documentation acquise) + le nombre d’unités vues ou téléchargées de la documentation produite (collection numérisée + documentation pédagogique numérique + thèses, mémoires HDR, mémoires numériques + articles scientifiques) rapporté au nombre total d’usagers (nombre d’étudiants inscrits et enseignants-chercheurs titulaires des établissements couverts par l’enquête statistique sur les bibliothèques universitaires).
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLR – RAP – Budget général / Budget annexe -->
 
 Pour les années 2023 et suivantes, le nombre d’étudiants aux dénominateurs est une estimation basée sur les prévisions d’effectifs réalisées par le SIES, ramenée aux établissements couverts par l’enquête sur les bibliothèques universitaires. Le nombre d’enseignants-chercheurs est basé sur une hypothèse de stabilité.
 
@@ -2153,7 +2107,6 @@ L’évaluation chiffrée des usages des collections numériques repose pour bea
 Plusieurs facteurs viennent toutefois probablement limiter cette croissance. La modification de la norme internationale recommandée pour la mesure des usages numériques a connu une évolution majeure en 2019 et le nombre des rapports désormais fournis selon Counter 5 introduit une rupture méthodologique dans la série des données de consultation. Tous les éditeurs n’ayant pas encore mis en place cette nouvelle norme ni la méthodologie correspondante, la baisse déjà sensible en 2021 s’est poursuivie comme prévu en 2022 et se poursuivra probablement en 2023. Les nouvelles modalités de comptage induisent une baisse faciale du nombre de consultation chez presque tous les éditeurs ou fournisseurs de contenus : des téléchargements comptés en double selon la norme précédente augmentaient artificiellement le nombre de consultation et sont désormais dédoublonnés Le chiffre des consultations risque de baisser ou de stagner en dépit des usages bien établis.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 59 -->
 
 #### INDICATEUR
 
@@ -2209,7 +2162,6 @@ Commentaires  :
 - Concernant le second sous-indicateur, il convient de rappeler que chaque établissement détermine sa propre politique en matière d’offre territoriale de formation, et que les habilitations qui sont accordées par l’État ne comportent pas la mention du site d’enseignement. C’est donc dans le cadre de la politique contractuelle que la direction générale de l’enseignement supérieur et de l’insertion professionnelle peut effectuer une évaluation sous cet angle de cette offre et encourager les établissements à rationaliser leurs implantations universitaires, de manière à permettre une réelle complémentarité entre les différents sites existants dans chaque région, ceci dans la perspective d’une stabilisation du maillage universitaire.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLR – RAP – Budget général / Budget annexe -->
 
 Par ailleurs, la contribution financière des collectivités territoriales à des investissements de développement (ouverture de départements d’IUT) ou visant à conforter (vie étudiante) ces petits sites, peut faire obstacle à un resserrement significatif de la carte des formations.
 
@@ -2250,7 +2202,6 @@ Périmètre : les bâtiments de l’ESR sont des bâtiments relevant du secteur 
 La valeur de l’année N n’est disponible qu’au RAP N+2
 
 <!-- p. 61 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 61 -->
 
 Limites et biais :
 
@@ -2301,7 +2252,6 @@ Il sera difficile d’aligner ces consommations avec celles d’un parc tertiair
 - des financements accordés.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLR – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -2368,7 +2318,6 @@ Il sera difficile d’aligner ces consommations avec celles d’un parc tertiair
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 63 -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2400,7 +2349,6 @@ Il sera difficile d’aligner ces consommations avec celles d’un parc tertiair
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p064-t136 pages=64 lignes="Prévision LFI 2022|Consommation 2022" -->
 - **Titre** : 2022 / CRÉDITS DE PAIEMENT
@@ -2460,7 +2408,6 @@ Il sera difficile d’aligner ces consommations avec celles d’un parc tertiair
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 65 -->
 
 <!-- tableau id=p065-t327 pages=65 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -2493,7 +2440,6 @@ Il sera difficile d’aligner ces consommations avec celles d’un parc tertiair
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p066-t136 pages=66 -->
 - **Titre** : ARRÊTÉS DE RÉPARTITION POUR MESURES GÉNÉRALES
@@ -2541,7 +2487,6 @@ Il sera difficile d’aligner ces consommations avec celles d’un parc tertiair
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 67 -->
 
 <!-- tableau id=p067-t136 pages=67 -->
 - **Titre** : DÉCRETS DE TRANSFERT
@@ -2580,7 +2525,6 @@ Il sera difficile d’aligner ces consommations avec celles d’un parc tertiair
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLR – RAP – Budget général / Budget annexe -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -2610,7 +2554,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 69 -->
 
 ## Justification au premier euro
 
@@ -2661,7 +2604,6 @@ Réalisée en fin de gestion 2023, la fongibilité asymétrique de 0,64 M€ cor
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLR – RAP – Budget général / Budget annexe -->
 
 Le montant inscrit en loi de finances initiale (LFI) pour le programme 150 est de 15 205,81 M€ en AE et 14 907,80 M€ en CP, conforme au PLF.
 
@@ -2700,7 +2642,6 @@ Le décret n° 2023-510 du 27 juin 2023 portant virement de crédits a ouvert le
 - 0,08 M€ en AE et CP de crédits hors titre 2 depuis le programme 231 « Vie étudiante » destinés au financement d’un transfert de personnel du CNOUS vers l’université de Strasbourg à compter du 1er mars 2023.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 71 -->
 
 ###### Transferts sortants (-6,06 M€ en AE et -6,41 M€ en CP, dont -1,77 M€ en AE et CP de crédits de titre 2)
 
@@ -2741,7 +2682,6 @@ Le montant des crédits rattachés sur les fonds de concours du programme 150 es
 - fonds 1-1-00272 (« Participation du FEDER à la construction et à l’équipement de locaux universitaires (AE préalables ») : 1 M€ en CP ;
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLR – RAP – Budget général / Budget annexe -->
 
 - fonds 1-2-00532 (« Investissement d’avenir : ville de demain ») : 0,38 M€ en AE.
 
@@ -2785,7 +2725,6 @@ Hors titre 2 La loi du 30 novembre 2023 de fin de gestion (PLFG) pour 2023 a ann
 Une fongibilité asymétrique de 0,6 M€ en AE et CP a été réalisée au titre des 10 emplois budgétés à titre conservatoire en LFI sur le titre 2 pour des recrutements de personnels titulaires par l’établissement public du
 
 <!-- p. 73 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 73 -->
 
 Campus Condorcet (EPCC), finalement rendu possible avec un financement sur subventions pour charges de service public de l’établissement (crédits hors titre 2).
 
@@ -2837,7 +2776,6 @@ Les données d’exécution issues des restitutions Chorus montrent un écart se
 - le transfert d’emplois d’assistants de DRARI à hauteur de -4 ETPT.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p074-t150 pages=74 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -2885,7 +2823,6 @@ Compte tenu des transferts en gestion, la réalisation du plafond d’emplois 20
 La rubrique « Autres » regroupe des entités rattachées à l’administration centrale du MESR n’ayant pas la qualité d’opérateurs de l’État, comme le Bureau des longitudes, l’Académie de médecine et l’Institut de France.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 75 -->
 
 <!-- tableau id=p075-t136 pages=75 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -2939,7 +2876,6 @@ Le recensement correspond au nombre d’apprentis au titre du recrutement pour l
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p076-t150 pages=76 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -2989,7 +2925,6 @@ L’exécution 2023 est marquée par :
 - Une incidence du schéma d’emplois de 0,6 M€ hors CAS, comprenant -4 ETP en 2023 (nets des mouvements frictionnels de fin d’année, -27 ETP), contre +15 ETP en LFI 2023, et l’EAP du schéma de 2022 (+17 ETP). A noter que le schéma d’emplois prévu en LFI 2023 ne couvrait que le champ des emplois de recherche (LPR), concentrés sur les catégories 1320 et 1321. Ce schéma d’emplois a été intégralement réalisé ;
 
 <!-- p. 77 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 77 -->
 
 - Le financement des mesures salariales annoncées en 2022 en extension en année pleine 2023 et en juin 2023 pour un montant total de 7,9 M€ hors CAS, dont notamment la revalorisation du point d’indice de 1,5 % au 1er juillet 2023 (1,8 M€ hors CAS), la prime pouvoir d’achat (1,1 M€) et la mesure « bas de grille » des catégories B et C (0,1 M€ hors CAS)
 
@@ -3020,7 +2955,6 @@ L’exécution 2023 est marquée par :
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLR – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -3071,7 +3005,6 @@ L’enveloppe contractualisée par le MESR au titre du volet enseignement supér
 Le taux d’exécution du volet enseignement supérieur de cette génération de CPER, à son échéance au 31 décembre 2020, a atteint 91 % en autorisations d’engagement (931,84 M€ d’AE mises à disposition entre 2015 et 2020 par le MESR au titre des opérations immobilières inscrites dans les CPER 2015-2020 sur les programmes 150 et 231).
 
 <!-- p. 79 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 79 -->
 
 Pour le programme 150, le montant total des AE mises à disposition entre 2015 et 2020 pour cette génération de CPER est de 834,66 M€. Les CP mis en place entre 2015 et 2023 pour couvrir ces AE représentent un montant total de 717,97 M€ (dont 89,05 M€ consommés en 2023), soit un taux de couverture en CP des AE ouvertes de 86 %.
 
@@ -3092,7 +3025,6 @@ Pour le programme 150, le montant total des AE mises à disposition entre 2021 e
 Ces montants sont hors fonds de concours.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLR – RAP – Budget général / Budget annexe -->
 
 ##### CONTRATS DE CONVERGENCE ET DE TRANSFORMATION (CCT)
 
@@ -3133,7 +3065,6 @@ En 2023, les crédits mis à disposition sur le programme 150 sont de 10,54 M€
 Le contrat de partenariat signé le 24 juillet 2009 d’une durée de 30 ans, par l’université Denis Diderot (fusionnée depuis le 1er janvier 2020 avec l’université Paris V-Descartes et l’IPG au sein de l’université Paris Cité) est un « PPP historique ». Il a été confié au groupement UNICITÉ, composé lors de la signature du contrat de filiales de VINCI Construction France (GTM Bâtiment et SICRA), de GDF-Suez (Cofely), de Barclays Private Équity et de FIDEPPP (Caisses d’Épargne).
 
 <!-- p. 81 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 81 -->
 
 Le projet a permis d’achever l’implantation de l’université dans la ZAC Paris Rive Gauche avec la construction de quatre nouveaux bâtiments universitaires d’une surface globale de 44 550 m² pour un montant d’investissement de 157,87 M€ auquel s’est ajouté le financement de la dépollution des sols pour 0,8 M€ et du 1er équipement pour 6,41 M€. Les redevances sont financées par crédits budgétaires depuis la livraison du premier bâtiment, intervenue en novembre 2011, du second bâtiment en mai 2012 et des deux derniers en septembre 2012.
 
@@ -3163,7 +3094,6 @@ Le contrat de partenariat « recherche-cité scientifique » fait partie de l’
 La mise à disposition des locaux a été échelonnée entre 2018 et 2019. Le versement des premières redevances est intervenu à partir de 2018. En 2023, la participation du MESR au financement du PPP a représenté un montant de 1,46 M€ en CP pour la part investissement et un montant de 1,31 M€ en AE et CP dont 0,45 M€ au titre du fonctionnement et 0,86 M€ pour les frais financiers.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p082-t164 pages=82 lignes=AE|CP -->
 - **Titre** : MARCHÉ DE PARTENARIAT / CAMPUS PROMETTEUR PARIS-EST
@@ -3200,7 +3130,6 @@ Le contrat de partenariat portant sur la rénovation du parc zoologique de Paris
 Après une période de travaux démarrée en septembre 2011, le parc zoologique est à nouveau en exploitation depuis 2014.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 83 -->
 
 <!-- tableau id=p083-t149 pages=83 lignes=AE|CP -->
 - **Titre** : MARCHÉ DE PARTENARIAT / CAMPUS LORRAIN - UFR "MIM"
@@ -3235,7 +3164,6 @@ L’AE ouverte par l’État en 2015 de 36,84 M€ correspond à la participatio
 Le contrat de partenariat de l’Université de Versailles-Saint-Quentin (UVSQ) est un « PPP historique ». D’une durée de 25 ans à compter de la mise à disposition de l’ouvrage, il a été signé le 20 novembre 2009 avec la société ORIGO, constituée par les filiales du groupe Bouygues (Bouygues Bâtiment Île-de-France, SODEARIF, Exprimm, SEIEF et Dexia Crédit local). Le projet a consisté en la construction, sur un terrain cédé gratuitement par la communauté d’agglomération de Saint-Quentin-en-Yvelines, d’un bâtiment de 14 000 m² pour accueillir les locaux d’enseignement et de recherche de l’UFR de santé. Compte tenu des financements des collectivités territoriales de 13 M€ (6 M€ de la communauté d’agglomération de Saint-Quentin et 7 M€ du département des Yvelines) et des crédits État inscrits au CPER 2007-2014 pour 10 M€, l’AE mise en place par le MESR lors de la signature du contrat a été limitée à 28,91 M€. La livraison du bâtiment est intervenue fin juin 2012 impliquant le paiement des redevances à partir de cette date.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLR – RAP – Budget général / Budget annexe -->
 
 En 2023, la participation du MESR au financement du PPP a représenté un montant de 1,18 M€ en CP pour la part investissement et un montant de 2,01 M€ en AE et CP dont 1,56 M€ au titre du fonctionnement et 0,45 M€ pour les frais financiers.
 
@@ -3273,7 +3201,6 @@ Toutes les opérations immobilières faisant l’objet de ces contrats de parten
 - 31,51 M€ en AE et CP au titre des frais financiers et fonctionnement (dotations en titre 3 et en titre 6 pour le campus breton).
 
 <!-- p. 85 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 85 -->
 
 <!-- tableau id=p085-t164 pages=85 lignes=AE|CP -->
 - **Titre** : MARCHÉ DE PARTENARIAT / CAMPUS PROMETTEUR CLERMONT-FERRAND(LMV)
@@ -3312,7 +3239,6 @@ Le contrat de partenariat du campus numérique de l’université européenne de
 L’État a financé sur le programme 150 uniquement le volet immobilier du contrat pour un montant d’investissement de 36,06 M€. L’AE de 41,06 M€ ouverte en 2013 correspond à ce montant augmenté du dédit de 5 M€. Le MESR a couvert par ailleurs les frais de procédure et d’ingénierie pour un montant total de 2,14 M€ en dépenses de fonctionnement.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLR – RAP – Budget général / Budget annexe -->
 
 Le premier versement de redevances est intervenu en 2015 à la mise à disposition des locaux. En 2023, la participation du MESR au financement du PPP a représenté un montant de 1,05 M€ en CP pour la part investissement et un montant de 1,55 M€ en AE et CP dont 0,62 M€ au titre du fonctionnement et 0,93 M€ pour les frais financiers.
 
@@ -3340,7 +3266,6 @@ Le projet se déploie sur deux sites :
 La mise à disposition des locaux, effectuée de façon échelonnée à partir de mi 2016, a impliqué le versement de redevances à partir de 2016. En 2023, la participation du MESR au financement du PPP a représenté un montant de 1,72 M€ en CP pour la part investissement et un montant de 1,73 M€ en AE et CP dont 0,93 M€ au titre du fonctionnement et 0,80 M€ pour les frais financiers.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 87 -->
 
 <!-- tableau id=p087-t164 pages=87 lignes=AE|CP -->
 - **Titre** : MARCHÉ DE PARTENARIAT / CAMPUS LORRAIN - BIOLOGIE-SANTE BRABOIS
@@ -3379,7 +3304,6 @@ Le projet de reconstruction du site Sorbonne-Clignancourt situé rue Francis de 
 Le coût d’investissement (hors crédits CPER de 12 M€) s’est élevé à 61,31 M€ dont 3,2 M€ pour la dépollution des sols et 4,4 M€ de premier équipement.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLR – RAP – Budget général / Budget annexe -->
 
 Les redevances sont financées par le biais de crédits budgétaires depuis la livraison de la 1re tranche de travaux intervenue en juillet 2011 et de la 2e tranche au printemps 2013. En 2023, la participation du MESR au financement du PPP a représenté un montant de 1,25 M€ en CP pour la part investissement et un montant de 4,48 M€ en AE et CP dont 2,73 M€ au titre du fonctionnement et 1,75 M€ pour les frais financiers.
 
@@ -3405,7 +3329,6 @@ L’AE de 202 M€, mise en place au moment de la signature du contrat, correspo
 Par ailleurs, le MESR a également versé à l’université, en dépenses de fonctionnement, des crédits d’ingénierie et de procédure (indemnités dues aux candidats non retenus) pour un montant de 4,97 M€ dont 0,3 M€ en 2020 en vue de la renégociation du financement du contrat de partenariat, qui a abouti en 2023. L’opération a été réalisée en plusieurs phases de travaux avec des mises en service qui se sont échelonnées de mars 2015 à fin 2016. Le paiement de redevances a débuté en 2015 avec la mise à disposition de la 1re phase de travaux. En 2023, la participation du MESR au financement du PPP a représenté un montant de 5,25 M€ en CP pour la part investissement et un montant de 8,22 M€ en AE et CP dont 3,41 M€ au titre du fonctionnement et 4,81 M€ pour les frais financiers. Dans le cadre de la renégociation du financement du contrat, une économie annuelle de 0,47 M€ sur les frais est réalisée. Cette somme, incluse dans la part fonctionnement, est versée à l’université afin de renforcer sa stratégie de rénovation de son parc immobilier hors périmètre du PPP.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 89 -->
 
 <!-- tableau id=p089-t164 pages=89 lignes=AE|CP -->
 - **Titre** : MARCHÉ DE PARTENARIAT / CAMPUS INNOVANT UNIVERSITÉ DE BOURGOGNE
@@ -3427,7 +3350,6 @@ Cette opération a permis la rénovation énergétique du bâtiment Mirande, la 
 La mise à disposition de locaux, intervenue entre mai et juin 2015, a impliqué le paiement de redevances à partir du 2e trimestre 2015. En 2023, la participation du MESR au financement du PPP a représenté un montant de 0,57 M€ en CP pour la part investissement et un montant de 0,88 M€ en AE et CP dont 0,20 M€ au titre du fonctionnement et 0,68 M€ pour les frais financiers.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p090-t171 pages=90 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -3461,7 +3383,6 @@ La mise à disposition de locaux, intervenue entre mai et juin 2015, a impliqué
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 91 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 91 -->
 
 Le montant des restes à payer au 31/12/2022 est fixé à 896,17 M€. Ces restes à payer proviennent essentiellement de l’exécution de l’action 14 « immobilier » pour un montant de 890,38 M€ d’engagements non couverts par des crédits de paiement qui se décompose comme suit :
 
@@ -3476,7 +3397,6 @@ Le montant des restes à payer au 31/12/2022 est fixé à 896,17 M€. Ces reste
 - 16,57 M€ au titre d’opérations hors CPER dont l’exécution du contrat d’Avenir Pays de la Loire et la dépollution du site d’Arcueil.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLR – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -3520,7 +3440,6 @@ Ils comprennent notamment les moyens alloués aux établissements d’enseigneme
 - de la montée en puissance de la loi de programmation de la recherche (190,7 M€) soit 150,6 M€ de mesures RH (refonte indemnitaire des enseignants chercheurs et des personnels ITRF, revalorisation des jeunes chercheurs, repyramidage des professeurs d’université et maîtres de conférence) et 37,5 M€ pour le budget des universités (trajectoire d’emplois dont CPJ). Cela inclut également 2,6 M€ au titre des congés pour recherches ou conversions thématiques (CRCT) ;
 
 <!-- p. 93 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 93 -->
 
 - de la mise en œuvre des dispositions relatives à l’orientation et à la réussite des étudiants « ORE » soit 150,8 M€ au titre des capacités d’accueil dans les filières en tension, de la mise en place des dispositifs pour accompagner les étudiants vers la réussite en licence (notamment les dispositifs « oui si » et de l’investissement pédagogique des enseignants chercheurs).
 
@@ -3571,7 +3490,6 @@ Transferts aux collectivités territoriales (0,01 M€) 0,01 M€ ont été exé
 Transferts aux autres collectivités (0,05 M€) 0,05 M€ ont été versés à l’École des hautes études en santé publique (EHESP).
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p094-t161 pages=94 -->
 - **Titre** : ACTION 02 – Formation initiale et continue de niveau master
@@ -3619,7 +3537,6 @@ Les crédits se décomposent en :
 - crédits de masse salariale (2 467,9 M€) mobilisés pour le financement de la totalité de la masse salariale destinée aux personnels en charge de la formation initiale et continue de niveau master des établissements.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 95 -->
 
 Ils comprennent notamment des moyens alloués aux établissements d’enseignement supérieur au titre de :
 
@@ -3666,7 +3583,6 @@ Transferts aux collectivités territoriales 0,02 M€ de crédits en AE et CP on
 Transferts aux autres collectivités 6,3 M€ ont été alloués à Toulouse School of Économics (TSE) et 1,8 M€ à l’École des hautes études en santé publique (EHESP).
 
 <!-- p. 96 -->
-<!-- entete-page: 96 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p096-t161 pages=96 -->
 - **Titre** : ACTION 03 – Formation initiale et continue de niveau doctorat
@@ -3710,7 +3626,6 @@ Ils comprennent notamment :
 - le financement de l’impact de la hausse de la valeur du point intervenue le 1er juillet 2022 (12,9 M€) et des mesures du Rendez-vous salarial du 12 juin 2023 (2,1 M€).
 
 <!-- p. 97 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 97 -->
 
 De façon détaillée, les crédits versés au titre des subventions pour charge de service public pour l’action 03 se décomposent en :
 
@@ -3756,7 +3671,6 @@ DÉPENSES D’INTERVENTION Transferts aux ménages
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p098-t157 pages=98 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3798,7 +3712,6 @@ Il n’y a pas nécessairement identité entre l’association de gestion, bén�
 Les EESPIG délivrent des diplômes autorisés par le MESR (titre d’ingénieur diplômé, diplômes conférant grade universitaire ou visés par l’État) et signent avec celui-ci des contrats pluriannuels sur la période correspondant à la durée de la qualification d’EESPIG.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 99 -->
 
 En 2023, des contrats pluriannuels ont été conclus avec 25 EESPIG :
 
@@ -3830,7 +3743,6 @@ En 2023, les dotations calculées en 2022 ont donc été reconduites. FORMIRIS a
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p100-t157 pages=100 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3881,7 +3793,6 @@ Ces crédits ont été ventilés par grandes catégories d’opérateurs :
 - 8,9 M€ (8,4 %) financent le fonctionnement des « autres opérateurs d’enseignement supérieur et de recherche » dont : 2,6 M€ pour l’institut national d’histoire de l’art (INHA), 1,95 M€ pour l’école nationale supérieur des sciences de l’information et des bibliothèques (ENSSIB), 1,4 M€ pour l’école nationale des Chartes, 0,95 M€ sont versés au titre du fonctionnement des écoles normales supérieures (ENS), 0,7 M€ pour le Museum national d’histoire naturelle (MNHN), 0,5 M€ pour l’université Paris Dauphine-PSL, 0,5 M€ pour les instituts d’études politiques (IEP) incluant 0,4 M€ la fondation nationale des sciences politiques (FNSP). Les 0,3 M€ restants sont alloués à l’EPHE, la maison des sciences de l’Homme (MSH), l’école des hautes études en sciences Sociales (EHESS), au Conservatoire national des arts et métiers (CNAM), au Collège de France, l’école nationale supérieure des arts et techniques du théâtre (ENSATT) ;
 
 <!-- p. 101 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 101 -->
 
 - 1,5 M€ (1,4 %) au titre de la participation au fonctionnement des écoles et formations d’ingénieurs.
 
@@ -3896,7 +3807,6 @@ Ces crédits ont été ventilés par grandes catégories d’opérateurs :
 - 1,5 M€ au titre du soutien à la formation initiale et continue des personnels : l’objectif d’accompagner l’émergence de nouvelles compétences en matière d’information scientifique et technique (IST), notamment autour du numérique, nécessite d’organiser les structures régionales et nationales de formation des professionnels de l’information et de la documentation. Ainsi, cette action finance notamment les centres régionaux de formation aux carrières des bibliothèques (12 CRFCB) à hauteur de 0,8 M€, ainsi que les efforts pour favoriser leur fonctionnement en réseau, les unités régionales de formation à l’IST (7 URFIST) pour 0,4 M€, y compris les moyens liés au fonctionnement du groupement d’intérêt scientifique GIS Urfist qui fédère leur activité. L’école nationale supérieure des sciences de l’information et des bibliothèques (ENSSIB) est l’opérateur de soutien à la formation initiale et continue des personnels. Toutes ces structures, qui fonctionnent en réseaux parallèles, sont engagées dans une démarche de coopération renforcée, y compris avec les organismes de recherche, tant sur les programmes de formation que sur les actions de veille scientifique. En complément aux réseaux de formation à distance, CANAL U est une plateforme de ressources audiovisuelles de recherche et pédagogique financée à hauteur de 0,3 M€ ;
 
 <!-- p. 102 -->
-<!-- entete-page: 102 PLR – RAP – Budget général / Budget annexe -->
 
 - 0,7 M€ au titre du développement des collections numériques : dans ce cadre, l’agence bibliographique de l’enseignement supérieur (ABES) bénéficie de ces crédits pour porter différents groupements de commande qui contribuent à la montée en charge de la constitution de collections numériques ;
 
@@ -3950,7 +3860,6 @@ Ces crédits ont été ventilés par grandes catégories d’opérateurs :
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 103 -->
 
 DÉPENSES DE FONCTIONNEMENT
 
@@ -3997,7 +3906,6 @@ Ils se décomposent en :
 - 1,4 M€ au titre du Fonds national pour la science ouverte ;
 
 <!-- p. 104 -->
-<!-- entete-page: 104 PLR – RAP – Budget général / Budget annexe -->
 
 - 1,1 M€ pour des projets liés aux opérations de muséologie et de culture scientifique et technique (dont 0,6 pour l’office de coopération et d’information muséales (OCIM)) ;
 
@@ -4036,7 +3944,6 @@ Une dotation de 0,04 M€ a été versée au profit du centre historique minier 
 Une dotation de 0,1 M€ a été versée aux muséums d’histoire naturelle en région afin de contribuer à l’informatisation des collections naturalistes.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 105 -->
 
 ##### Transferts aux autres collectivités
 
@@ -4080,7 +3987,6 @@ En raison de la création de la catégorie 53, les crédits initialement prévus
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p106-t137 pages=106 -->
 | M€ | Fonctionnemen t › AE | Fonctionnemen t › CP | Investissement › AE | Investissement › CP | Dépenses d’intervention › AE | Dépenses d’intervention › CP | Opérations financières › AE | Opérations financières › CP | TOTAL exécution 2023 › AE | TOTAL exécution 2023 › CP |
@@ -4120,7 +4026,6 @@ Les crédits de l’action « immobilier » sont répartis de la manière suivan
 Au cours de l’exécution de la dépense, des crédits peuvent également être imputés sur le titre 3 - catégorie 31 - dépenses de fonctionnement et sur le titre 6 - crédits d’intervention - catégories 62, 63 et 64.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 107 -->
 
 ##### I - CONSTRUCTIONS ET RESTRUCTURATIONS (255,82 M€ en AE et 299,20 M€ en CP)
 
@@ -4147,7 +4052,6 @@ Pour l’exercice 2023, le montant d’AE engagées (sur AE affectées non engag
 - sur le titre 7 - 75,49 M€ en AE et 91,42 M€ en CP - Ces dépenses concernent des opérations réalisées avec une maîtrise d’ouvrage confiée aux établissements ou collectivités territoriales.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 PLR – RAP – Budget général / Budget annexe -->
 
 Les AE consommées correspondent à l’engagement d’opérations inscrites dans le contrat de convergence et de transformation (CCT) de La Réunion ou prévues au CPER 2021-2027 dont les opérations réalisées avec une maîtrise d’ouvrage confiée à un établissement suivantes : restructuration de l’IUT Brabois à Nancy – Université de Lorraine, la réhabilitation du Pôle Sciences au centre-ville d’Amiens – Université Picardie Jules Verne ou la déconstruction-reconstruction du restaurant universitaire n° 1 à Talence – Crous de Bordeaux. Les CP ont été consommés au titre du CCT de La Réunion, sur des opérations du CPER 2021-2027 dont la poursuite de l’opération Maupertuis de l’université Évry-Val d’Essonne et sur celles du CPER 2015-2020 dont la réhabilitation du bâtiment A de l’université Paris 8.
 
@@ -4176,7 +4080,6 @@ Les crédits alloués pour les constructions hors CPER (hors PPP, campus budgét
 - en subventions pour charges d’investissement : 19,30 M€ en AE et en CP correspondant à la mise en œuvre du plan de rénovation du Muséum national d’histoire naturelle pour lequel l’établissement a bénéficié en 2023 d’un soutien de l’État (13,80 M€ en AE et CP), à la première phase de l’expérimentation bretonne (rénovation thermique des universités bretonnes avec des cofinancements des collectivités locales et des universités (5 M€ en AE et CP) et au resserrement de l’INSHEA à Suresnes (0,50 M€ en AE et CP) ;
 
 <!-- p. 109 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 109 -->
 
 - sur le titre 6 : 0,65 M€ en CP correspondant à une contribution hors CPER du MESR au financement de l’extension de la bibliothèque universitaire de l’université de Polynésie française (0,15 M€ en CP) ainsi qu’au projet de logements étudiants pour l’antenne Nord de l’université de Nouvelle-Calédonie (0,50 M€ en CP) ;
 
@@ -4221,7 +4124,6 @@ Les crédits pour les opérations immobilières ont été consommés à hauteur 
 - 22,64 M€ en CP pour la part « investissement » (dotations en fonds propres) ;
 
 <!-- p. 110 -->
-<!-- entete-page: 110 PLR – RAP – Budget général / Budget annexe -->
 
 - 31,52 M€ en AE et CP pour la part « fonctionnement » (frais financiers, GER, frais de gestion…) dont 29,96 M€ en subventions pour charges de service public et 1,55 M€ en dépenses d’interventions pour le GIP numérique Bretagne ;
 
@@ -4268,7 +4170,6 @@ Ces crédits, versés en subventions pour charges de service public, corresponde
 - crédits spécifiques : 0,33 M€ en AE et en CP imputés en dépenses d’intervention versés à l’Institut de France, établissement n’étant pas un opérateur de l’État relevant du programme 150 au titre de la maintenance immobilière.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 111 -->
 
 ###### IV – TRAVAUX DE MISE EN SÉCURITÉ (59,09 M€ en AE et en CP en 2023)
 
@@ -4303,7 +4204,6 @@ Trois universités (Clermont 1, Poitiers et Toulouse 1) ont signé au cours de l
 - 6,135 M€ pour l’université Clermont-Auvergne (fusion des ex universités Clermont 1 et 2) ;
 
 <!-- p. 112 -->
-<!-- entete-page: 112 PLR – RAP – Budget général / Budget annexe -->
 
 - 10,8 M€ pour l’université de Poitiers ;
 
@@ -4349,7 +4249,6 @@ Les dépenses de fonctionnement autres que celles de personnels se sont élevés
 - 3,8 M€ en AE et 4,3 M€ CP pour le service à compétence nationale Parcoursup ;
 
 <!-- p. 113 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 113 -->
 
 - 3,5 M€ en AE et 3 M€ en CP pour l’administration centrale, notamment au titre des compensations versées pour les mises à disposition des personnels des établissements d’enseignement supérieur au bénéfice de l’administration centrale ;
 
@@ -4404,7 +4303,6 @@ Ils comprennent notamment les moyens alloués aux établissements d’enseigneme
 - 23,2 M€ (14 %) financent le fonctionnement des « autres opérateurs d’enseignement supérieur et de recherche » dont 5,8 M€ sont versés au titre du fonctionnement des écoles normales supérieures (ENS), 5,1 M€ pour le conservatoire national des arts et métiers (CNAM), 1,7 M€ pour l’université Paris Dauphine-PSL, 1,4 M€ pour l’école des hautes études en sciences sociales (EHESS), 1,3 M€ pour le muséum national d’histoire naturelle (MNHN), 1,1 M€ pour l’institut national des langues et civilisations orientales (INALCO), 1 M€ pour les instituts d’études politiques (IEP), 1 M€ pour le collège de France, 0,9 M€ pour l’école pratique des hautes études (EPHE), 0,9 M€ pour l’école nationale des Chartes , 0,8 M€ pour la fondation maison des sciences de l’Homme (FMSH), 0,8 M€ pour les observatoires de Paris et de la Côte d’Azur et 0,8 M€ pour l’institut physique du globe de Paris (IPG). Les 0,6 M€ restants contribuent au financement des établissements suivants : l’institut d’administration des entreprise (IAE) de Paris, l’école nationale des arts et techniques du théâtre (ENSATT), l’institut national d’histoire de l’art (INHA), l’institut d’enseignement supérieur et de recherche pour l’éducation des jeunes handicapés et les enseignements adaptés (INSHEA), l’école nationale supérieure des sciences de l’information et des bibliothèques (ENSSIB);
 
 <!-- p. 114 -->
-<!-- entete-page: 114 PLR – RAP – Budget général / Budget annexe -->
 
 - 20,9 M€ (12,6 %) participent au fonctionnement des « opérateurs de soutien à l’enseignement supérieur et la recherche » dont 9,6 M€ pour le groupement d’intérêt public GIP AMUE, 5,5 M€ pour le groupement d’intérêt public GIP RENATER, 4,7 M€ pour le CINES, 0,4 M€ pour le groupement d’intérêt public France université numérique chargé du pilotage de la plateforme de cours en ligne FUN-MOCC, 0,4 M€ pour le GIP ERASMUS, 0,2 M€ attribués à la chancellerie de Paris et 0,1 M€ pour l’agence de développement universitaire Drôme-Ardèche (GIP ADUDA) ;
 
@@ -4453,7 +4351,6 @@ DÉPENSES D’INTERVENTION Transferts aux ménages
 0,3 M€ ont été versés à Campus France et à la fondation maison des sciences de l’Homme (FMSH) au titre des actions concourant au rayonnement de la France universitaire et scientifique.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 115 -->
 
 ##### Transferts aux entreprises
 
@@ -4491,7 +4388,6 @@ Transferts aux autres collectivités 50,2 M€ de transferts aux autres collecti
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 PLR – RAP – Budget général / Budget annexe -->
 
 DÉPENSES DE FONCTIONNEMENT
 
@@ -4528,7 +4424,6 @@ Ils comprennent en particulier :
 - 33,1 M€ (23,4 %) participent au financement du fonctionnement des « autres opérateurs d’enseignement supérieur et de recherche » dont 7,6 M€ pour les écoles normales supérieures (ENS), 3,8 M€ pour les observatoires de Paris et de la Côte d’Azur, 3,6 M€ pour le collège de France, 3,6 M€ pour les cinq écoles françaises à l’étranger, 3,5 M€ pour les instituts d’études politiques (IEP), 2,3 M€ pour le Muséum national d’histoire naturelle (MNHN), 2 M€ pour la fondation maison des sciences de l’Homme (FMSH), 1,7 M€ pour l’institut physique du globe de Paris (IPGP), 1,3 M€ pour l’institut national d’histoire de l’art (INHA), 1,1 M€ pour l’école des hautes études en sciences sociales (EHESS), 0,8 M€ pour l’université Paris Dauphine-PSL, 0,7 M€ pour l’Institut national des langues et civilisations orientales (INALCO) et 0,6 M€ pour l’école pratique des hautes études (EPHE). Le 0,5 M€ restants sont ventilés entre les opérateurs suivants : l’Institut national supérieur de formation et de recherche pour l’éducation inclusive (INSEI), l’École nationale des Chartes (ENC), le conservatoire national des arts et métiers (CNAM), l’école nationale supérieure des sciences de l’information et des bibliothèques (ENSSIB) et l’Institut d’administration des entreprises de Paris (IAE Paris) ;
 
 <!-- p. 117 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 117 -->
 
 - 18,8 M€ (13,3 %) ont été attribués aux écoles et formations d’ingénieurs.
 
@@ -4555,7 +4450,6 @@ Transferts aux collectivités territoriales 0,8 M€ ont été versés au titre 
 0,006 M€ ont été versés à L’EHESP au titre de mesures LPR.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 PLR – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -4651,7 +4545,6 @@ Transferts aux collectivités territoriales 0,8 M€ ont été versés au titre 
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p120-t262 pages=120 -->
 - **Titre** : Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023, leur réalisation 2022 est sans objet.
@@ -4726,7 +4619,6 @@ Transferts aux collectivités territoriales 0,8 M€ ont été versés au titre 
 -
 
 <!-- p. 121 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 121 -->
 
 <!-- tableau id=p121-t114 pages=121 -->
 |  |  |  |
@@ -4781,7 +4673,6 @@ En 2023, l’ensemble des opérateurs de l’État bénéficiant de financements
 - les écoles d’enseignement supérieur agricole et vétérinaire sur le programme 142 « Enseignement supérieur et recherches agricoles » pour 1,2 M€ ;
 
 <!-- p. 122 -->
-<!-- entete-page: 122 PLR – RAP – Budget général / Budget annexe -->
 
 - l’institut polytechnique de Paris (IPP) sur le programme 144 « Environnement et prospective de la politique de défense » pour 0,6 M€ ;
 
@@ -4828,7 +4719,6 @@ En 2023, l’ensemble des opérateurs de l’État bénéficiant de financements
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 123 -->
 
 Pour l’année 2023, 193 651 ETPT ont été rémunérés par les opérateurs : -158 528 ETPT sont décomptés sous plafond ;
 
@@ -4850,7 +4740,6 @@ Emplois « hors plafond État » des opérateurs : financés sur ressources prop
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 PLR – RAP – Budget général / Budget annexe -->
 
 Le schéma d’emplois constaté (477 ETP au 31/12/2023) est principalement lié aux créations d’emplois dans le cadre de la loi de programmation de la recherche (LPR). Il convient de mettre en perspective ce chiffre avec le schéma d’emplois prévu en LFI (388 ETP). Il est ainsi constaté une sur-exécution du schéma d’emplois de 89 ETP qui résulte notamment de la mise en place des divers dispositifs en matière de santé (création de sites d’odontologie, création d’une UFR de médecine aux Antilles et à Orléans-Tours, réforme des services de santé des étudiants).
 
@@ -4871,7 +4760,6 @@ Les consommations d’emplois sous plafond des opérateurs de l’État ont augm
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 125 -->
 
 ## Opérateurs
 
@@ -4962,7 +4850,6 @@ Les données d’exécution budgétaire et financière pour l’année 2023, qui
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 127 -->
 
 Précisions méthodologiques relatives au tableau des établissements RCE :
 
@@ -5172,12 +5059,10 @@ Il s’agit du total des plafonds d’emplois notifiés aux établissements RCE 
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 131 -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2023. Leur réalisation 2022 est sans objet.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 PLR – RAP – Budget général / Budget annexe -->
 
 Les données présentées dans le tableau ci-dessus sont issues d’une extraction du système d’information financière Chorus regroupant de manière automatisée les données relatives à chaque catégorie d’opérateurs en utilisant les numéros SIREN. Cette automatisation peut conduire à ne pas prendre en compte les différents changements de périmètre opérés sur la catégorie d’opérateurs (fusion d’établissements expérimentaux…). Sur la base du suivi interne de la direction générale de l’enseignement supérieur et de l’insertion professionnelle (DGESIP), les crédits versés par le P150 pour l’exercice 2023 s’élèvent pour la catégorie « Universités et assimilés » à 12 245 M€ en AE et 12 267 M€ en CP se répartissant de la manière suivante :
 
@@ -5218,7 +5103,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 133 -->
 
 <!-- tableau id=p133-t141 pages=133 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -5253,7 +5137,6 @@ Le total des emplois (dépenses d’investissement) s’établit à 2 515 M€ d
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p134-t154 pages=134 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -5344,10 +5227,8 @@ Le total des emplois (dépenses d’investissement) s’établit à 2 515 M€ d
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 135 -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p136-t141 pages=136 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -5387,7 +5268,6 @@ Le total des emplois (dépenses d’investissement) s’établit à 2 515 M€ d
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 137 -->
 
 <!-- tableau id=p137-t151 pages=137 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -5424,7 +5304,6 @@ Concernant les subventions notifiées aux établissements RCE, il convient de se
 Pour toute précision méthodologique relative au tableau ci-dessous, se reporter à la partie « Universités et assimilés »
 
 <!-- p. 138 -->
-<!-- entete-page: 138 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p138-t114 pages=138 -->
 | ANNEE DE PASSAGE AU RCE | Établissement | Subvention pour charges de service public (SCSP) notifié en AE et CP en 2023 au titre du programme 150 | ETPT notifiés en 2023 au titre du programme 150 |
@@ -5552,12 +5431,10 @@ Pour toute précision méthodologique relative au tableau ci-dessous, se reporte
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 PLR – RAP – Budget général / Budget annexe -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2023. Leur réalisation 2022 est sans objet. Les données présentées dans le tableau ci-dessus sont issues d’une extraction du système d’information financière Chorus regroupant de manière automatisée les données relatives à chaque catégorie d’opérateurs en corrigeant les erreurs de regroupement.
 
 <!-- p. 141 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 141 -->
 
 Sur la base du suivi interne de la direction générale de l’enseignement supérieur et de l’insertion professionnelle (DGESIP), les crédits versés par le P150 pour l’exercice 2023 s’élèvent pour la catégorie « Écoles et formations d’ingénieurs » à 863 M€ en AE et en CP se répartissant de la manière suivante :
 
@@ -5598,7 +5475,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p142-t141 pages=142 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -5635,7 +5511,6 @@ Les dépenses d’investissement (total des emplois) s’établissent à 191,7 M
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 143 -->
 
 <!-- tableau id=p143-t154 pages=143 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -5726,10 +5601,8 @@ Les dépenses d’investissement (total des emplois) s’établissent à 191,7 M
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 145 -->
 
 <!-- tableau id=p145-t141 pages=145 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -5773,7 +5646,6 @@ Les dépenses s’élèvent à 1 433 M€ en crédit de paiement (1 500 M€ en 
 Le tableau d’équilibre financier, qui permet d’expliquer la variation de trésorerie des écoles et formations d’ingénieurs présente un prélèvement de trésorerie de 13,6 M€, en forte baisse, par rapport au budget initial 2023 (établi à 130,5 M€, soit -116,8 M€).
 
 <!-- p. 146 -->
-<!-- entete-page: 146 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p146-t151 pages=146 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -5804,7 +5676,6 @@ En 2023, la catégorie « Autres opérateurs d’enseignement supérieur et de r
 Les données d’exécution budgétaire et financière pour l’année 2023, qui sont présentées dans le volet « opérateurs » du RAP 2023, sont provisoires car les établissements n’avaient pour la plupart pas encore approuvé leur compte financier 2023 au moment de l’enquête déclarative PAP-RAP. Les échéances du vote des comptes financiers et de certification des comptes dans les établissements ayant accédé aux RCE sont en effet plus tardives que la production du RAP. Par conséquent, l’analyse de ces données doit être réalisée avec prudence. Concernant les subventions notifiées aux établissements RCE, il convient de se référer en priorité au tableau infra ainsi qu’au tableau « Financement de l’État ». Tous les opérateurs de cette catégorie ont répondu à l’enquête.
 
 <!-- p. 147 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 147 -->
 
 ##### Subventions et ETPT notifiés en 2023 pour les établissements RCE de la catégorie « Autres opérateurs d’enseignement supérieur et de recherche »
 
@@ -5974,14 +5845,12 @@ Les données d’exécution budgétaire et financière pour l’année 2023, qui
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 PLR – RAP – Budget général / Budget annexe -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2023. Leur réalisation 2022 est sans objet.
 
 Les données présentées dans le tableau ci-dessus sont issues d’une extraction du système d’information financière Chorus regroupant de manière automatisée les données relatives à chaque catégorie d’opérateurs en corrigeant les erreurs de regroupement.
 
 <!-- p. 151 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 151 -->
 
 Sur la base du suivi interne de la direction générale de l’enseignement supérieur et de l’insertion professionnelle (DGESIP), les crédits versés par le P150 pour l’exercice 2023 s’élèvent pour la catégorie « Autres opérateurs d’enseignement supérieur et de recherche » à 932 M€ en AE et en CP se répartissant de la manière suivante :
 
@@ -6022,7 +5891,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p152-t141 pages=152 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -6055,7 +5923,6 @@ Le total des dépenses d’investissement (total des emplois) s’établit à 17
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 153 -->
 
 <!-- tableau id=p153-t154 pages=153 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -6146,10 +6013,8 @@ Le total des dépenses d’investissement (total des emplois) s’établit à 17
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 155 -->
 
 <!-- tableau id=p155-t141 pages=155 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -6209,7 +6074,6 @@ Le tableau de l’équilibre financier présente un prélèvement de trésorerie
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 PLR – RAP – Budget général / Budget annexe -->
 
 (1) La réalisation reprend la présentation du RAP 2022. (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2023. La baisse des consommations d’emplois sous plafond État (-284 ETPT) dans la catégorie des « autres opérateurs de soutien à l’enseignement supérieur et à la recherche » découle notamment de la correction des erreurs d’imputation entre les plafonds constatées dans l’infocentre IndiaLolf. Ce retraitement des données masque l’augmentation nette des emplois sous plafond qui résulte de l’accession aux responsabilités et compétences élargies de l’Observatoire de la Côte d’Azur (106 ETPT) au 1er janvier 2023 et de la mise en œuvre des créations d’emplois au titre de la loi de programmation de la recherche (création de contrats doctoraux).
 
@@ -6273,12 +6137,10 @@ Les données d’exécution budgétaire et financière pour l’année 2023, qui
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 157 -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2023. Leur réalisation 2022 est sans objet. Les données présentées dans le tableau ci-dessus sont issues d’une extraction du système d’information financière Chorus regroupant de manière automatisée les données relatives à chaque catégorie d’opérateurs.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 PLR – RAP – Budget général / Budget annexe -->
 
 Sur la base du suivi interne de la direction générale de l’enseignement supérieur et de l’insertion professionnelle (DGESIP), les crédits versés par le P150 pour l’exercice 2023 s’élèvent pour la catégorie « Opérateurs de soutien à l’enseignement supérieur et à la recherche » à 60 M€ en AE et en CP se répartissant de la manière suivante :
 
@@ -6319,7 +6181,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 159 -->
 
 <!-- tableau id=p159-t141 pages=159 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -6370,7 +6231,6 @@ Les dépenses d’investissement (total des emplois) s’établissent à 35,7 M�
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p160-t130 pages=160 -->
 - **Unité** : (en milliers d'euros)
@@ -6421,7 +6281,6 @@ Les dépenses d’investissement (total des emplois) s’établissent à 35,7 M�
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 161 -->
 
 <!-- tableau id=p161-t141 pages=161 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -6465,7 +6324,6 @@ Les dépenses s’élèvent à 537 M€ en crédit de paiement, composées de 39
 Le tableau de l’équilibre financier présente un abondement de la trésorerie de 41 M€.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p162-t151 pages=162 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -6496,7 +6354,6 @@ L’EPAURIF a amplifié son action pour l’ESR, avec un niveau de décaissement
 L’établissement a par exemple continué à développer et capitaliser son expertise en réalisant des retours d’expérience sur divers sujets, tels que le réemploi sur les chantiers, la récupération de la TVA et l’organisation des commissions de sécurité. Il a mis en place une feuille de route développement durable, afin d’améliorer encore cette dimension dans les projets immobiliers qu’il conduit, en cohérence avec la stratégie environnementale des établissements de l’enseignement supérieur qu’il accompagne. L’EPAURIF s’est doté en fin d’année d’un progiciel de Gestion Opérationnelle des Projets (GOP), destiné à davantage maîtriser les informations clés des opérations. Il a systématisé la mise en œuvre d’une démarche partagée d’analyse des risques sur les projets.
 
 <!-- p. 163 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 163 -->
 
 Depuis plusieurs années, l’EPAURIF conduit également une démarche d’optimisation de sa performance interne. Ainsi, en 2023, de nouvelles procédures ont été définies pour les transferts d’opérations de la phase d’études de programmation à la phase opérationnelle. En matière d’achats, la démarche de regroupement des besoins et de mutualisation des contrats s’est poursuivie, avec la notification de cinq nouveaux accords-cadres transversaux couvrant des domaines variés comme les travaux tous corps d’État et les études d’économistes, d’accessibilité ou encore de sols. L’EPAURIF structure et sécurise ainsi ses approvisionnements sur des thématiques clés. Une nouvelle méthode visant à capitaliser l’expérience acquise et identifier les risques, dysfonctionnements et bonnes pratiques contractuelles a en outre été élaborée. L’EPAURIF a enfin déployé une politique d’achat durable ambitieuse, intégrant des clauses sociales et des prescriptions environnementales dans ses marchés de maîtrise d’œuvre. En 2023, l’EPAURIF a par ailleurs revu son Schéma Pluriannuel de Stratégie Immobilière (SPSI) pour la période 2023-2027. Les locaux qu’il occupait rue Réaumur à Paris ne répondaient plus à ses besoins. Au terme d’un diagnostic financier et fonctionnel, l’établissement a recherché de nouveaux locaux proposant une meilleure performance énergétique et des possibilités d’optimisation et d’évolution des espaces de travail. Son emménagement dans le XIIe arrondissement de Paris lui permet en 2024 de répondre à ces différents enjeux et de faire face à une éventuelle perspective de hausse d’activités, tout en maîtrisant ses dépenses immobilières (-9 % sur les charges immobilières récurrentes).
 
@@ -6517,7 +6374,6 @@ Depuis plusieurs années, l’EPAURIF conduit également une démarche d’optim
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 PLR – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -6562,7 +6418,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 165 -->
 
 <!-- tableau id=p165-t151 pages=165 -->
 - **Titre** : TRÉSORERIE
@@ -6614,7 +6469,6 @@ La trésorerie des opérations immobilières gérées pour compte de tiers const
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p166-t141 pages=166 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -6674,7 +6528,6 @@ La trésorerie des opérations immobilières gérées pour compte de tiers const
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 167 -->
 
 <!-- tableau id=p167-t151 pages=167 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -6713,7 +6566,6 @@ Subventions notifiées en 2023 pour les établissements RCE de la catégorie « 
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p168-t150 pages=168-169 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -6767,7 +6619,6 @@ Subventions notifiées en 2023 pour les établissements RCE de la catégorie « 
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 169 -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2023. Leur réalisation 2022 est sans objet. Les données présentées dans le tableau ci-dessus sont issues d’une extraction du système d’information financière Chorus regroupant de manière automatisée les données relatives à chaque catégorie d’opérateurs en utilisant les numéros SIREN. Cette automatisation peut conduire à ne pas prendre en compte les différents changements de périmètre opérés sur la catégorie.
 
@@ -6784,7 +6635,6 @@ Sur la base du suivi interne de la direction générale de l’enseignement sup�
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 PLR – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -6832,7 +6682,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 Le total des charges de fonctionnement s’établit à 186 M€, soit un taux d’exécution de 87,5 %, principalement porté par les dépenses de fonctionnement autre que les charges de personnel.
 
 <!-- p. 171 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 171 -->
 
 Le total des ressources permettant de financer les investissements s’élève à 138,16 M€.
 
@@ -6890,7 +6739,6 @@ Le total des emplois, comprenant les dépenses d’investissement s’établit �
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p172-t151 pages=172 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -6937,7 +6785,6 @@ Le total des emplois, comprenant les dépenses d’investissement s’établit �
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 173 -->
 
 <!-- tableau id=p173-t151 pages=173 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -6979,7 +6826,6 @@ Le total des emplois, comprenant les dépenses d’investissement s’établit �
 Les dépenses s’élèvent à 250,2 M€ en AE et 192,1 M€ en CP. Les frais de personnels représentent 60,4 M€ (soit 31,5 %) des dépenses), les dépenses de fonctionnement s’élèvent à 98,2 M€ (51,1 %), les dépenses d’investissement s’élèvent à 33,4 M€ (17,4 %). Les recettes propres (fléchées et non fléchées) sont de 78,4 M€ (32,8 % des recettes).
 
 <!-- p. 174 -->
-<!-- entete-page: 174 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p174-t151 pages=174 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -7004,7 +6850,6 @@ Les dépenses s’élèvent à 250,2 M€ en AE et 192,1 M€ en CP. Les frais d
 # PROGRAMME 231 : Vie étudiante
 
 <!-- p. 176 -->
-<!-- entete-page: 176 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -7039,7 +6884,6 @@ De plus, la plate-forme « Coordination nationale d’accompagnement des étudia
 En matière de logement, le Gouvernement a présenté en décembre 2023 une feuille de route visant à construire 35 000 nouveaux logements abordables d’ici la fin du quinquennat. De plus, le Gouvernement a également annoncé le 21 juin 2023, lors des Rencontres jeunesse de Matignon, l’objectif d’engager la rénovation des 12 000 logements vétustes du réseau des œuvres universitaires et sociales.
 
 <!-- p. 177 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 177 -->
 
 En outre, le MESR a engagé un chantier axé sur l’accès aux droits et au logement, en lien avec les ministères chargés du logement et de la transformation et de la fonction publiques. En effet, il existe une multiplicité d’offres, d’aides et de dispositifs pour l’accès aux logements. L’identification des barrières est en cours tout comme l’intégration au sein d’une seule plateforme numérique de toutes les informations relatives aux aides et dispositifs d’accès au logement dont les étudiants peuvent bénéficier. L’objectif est également d’intégrer à cette future plateforme, l’offre de logements étudiants vacants. Enfin, une approche territorialisée de la vie étudiante est engagée entre les acteurs territoriaux. Les recteurs ont rencontré des établissements, des étudiants, des collectivités pour identifier les besoins et problématiques spécifiques à leurs territoires et les synergies possibles. Le MESR souhaite que chaque établissement s’engage dans l’élaboration de schémas directeurs de vie étudiante (SDVE) et qu’ils rendent lisibles les dispositifs qui contribuent à améliorer le bien-être étudiant, l’accès aux droits et l’accès aux services. Le SDVE s’inscrit dans un cadre institutionnel, politique et stratégique avec l’ensemble des partenaires et acteurs de la vie étudiante au sein du territoire. Le MESR a mis en place un dispositif d’accompagnement, et un guide méthodologique.
 
@@ -7070,7 +6914,6 @@ En termes de prise en charge partenariale des ESH, Les mesures annoncées par le
 - L’accès aux bourses facilité et renforcé pour les étudiants en situation de handicap, ainsi que les étudiants aidants, Une formation à l’accessibilité pédagogique des nouveaux enseignants chercheurs ;
 
 <!-- p. 178 -->
-<!-- entete-page: 178 PLR – RAP – Budget général / Budget annexe -->
 
 - Une valorisation des initiatives des établissements d’enseignement supérieur concourant à l’amélioration de l’insertion professionnelle des ESH.
 
@@ -7107,7 +6950,6 @@ Afin de préserver la situation financière du réseau des œuvres universitaire
 ##### INDICATEUR 3.1 : Nombre moyen de consultation en SUMPPS par étudiant inscrit à l'université
 
 <!-- p. 179 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 179 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -7144,7 +6986,6 @@ Indicateur 1-1 : Accès à l’enseignement supérieur des jeunes de 20/21 ans s
 La crise sanitaire peut avoir eu une influence sur les indicateurs, la prise d’étude différée, la reprise d’étude ou la prolongation de cursus pouvant devenir une option privilégiée lorsque le marché de l’emploi devient difficilement accessible.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 PLR – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -7185,7 +7026,6 @@ Les enfants des cadres représentent plus de la moitié des étudiants en classe
 A l’université, les enfants de cadres et professions intellectuelles supérieures représentent 34 % des effectifs. Ils sont surreprésentés dans les disciplines de santé (48 %) et moins présents en « Art, lettres, langues, sciences humaines et sociales (SHS) » et « Économie, AES », au profit des enfants d’employés et d’ouvriers. Les études longues à l’université sont plus le fait d’enfants de cadres : leur part passe de 30 % en cursus licence à 40 % en cursus doctorat. Inversement, les enfants d’ouvriers représentent 11 % des effectifs en cursus licence et 5 % en cursus doctorat.
 
 <!-- p. 181 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 181 -->
 
 La politique engagée par le MESR avec le lancement du Plan Étudiants dès la rentrée 2017 et la loi relative à l’orientation et à la réussite des étudiants du 8 mars 2018 a renforcé les processus d’accompagnement à l’orientation des élèves au lycée et des étudiants lors des premières années de l’enseignement supérieur.
 
@@ -7200,7 +7040,6 @@ Enfin, la loi ORE a permis d’instaurer des mesures en faveur de l’accès des
 Pour améliorer les perspectives de poursuite d’études des bacheliers technologiques et professionnels, la loi ORE et la plateforme Parcoursup ont donné une nouvelle ambition : des pourcentages minimaux d’accès des bacheliers professionnels et des bacheliers technologiques respectivement en STS et en IUT sont fixés par les recteurs et intégrés dans l’outil de manière à renforcer l’accès de ces bacheliers aux filières courtes dans lesquelles ils réussissent le mieux ; l’expérimentation « Bac Pro-STS » (accès prioritaire en STS des bacheliers professionnels ayant un avis favorable du conseil de classe) participe également de cette politique volontariste pour susciter l’ambition des élèves, par une meilleure préparation de leur projet d’orientation, quelle que soit leur origine socio-professionnelle, et leur proposer des parcours de réussite. Parallèlement, avec la création des Bachelors Universitaires Technologiques (BUT) qui ont remplacé les DUT au sein des IUT, le ministère a souhaité impulser une politique volontariste pour augmenter le nombre de bacheliers technologiques admis dans cette filière dont la rénovation pédagogique a été pensée pour permettre à des profils variés de mieux réussir et en particulier les bacheliers technologiques. Sauf dérogation justifiée par une absence réelle de vivier, un taux minimal de 50 % de bacheliers technologiques apprécié à l’échelle de l’IUT a été fixé en 2023 dans plus de 800 formations par les autorités académiques au terme d’une concertation avec les présidents d’université et directeurs d’IUT. Cette réforme a porté ses fruits dès l’année 2021, année de son entrée en vigueur. Ces résultats sont confirmés chaque année. En 2023, 78 089 bacheliers technologiques ont confirmé au moins un vœu en BUT, soit 57,1 % d’entre eux. 40 110 bacheliers technologiques (51,4 % d’entre eux) ont reçu au moins une proposition en IUT, soit une augmentation de
 
 <!-- p. 182 -->
-<!-- entete-page: 182 PLR – RAP – Budget général / Budget annexe -->
 
 +16 points par rapport à 2020. 19 724 bacheliers technologiques ont accepté une proposition d’admission en IUT, soit 49 % d’entre eux. L’ensemble de ces dispositions couplées à la mise en place du contrat de réussite pédagogique à l’université proposé aux étudiants et du développement de la personnalisation des parcours en fonction du profil des bacheliers ont concouru à faire évoluer la représentation des origines socio-professionnelles des étudiants.
 
@@ -7243,7 +7082,6 @@ En 2022, le taux de réussite en L3 des boursiers reste supérieur à celui des 
 Le ratio des taux de réussite en 3e année de licence des étudiants boursiers et non boursiers avait augmenté entre 2019 et 2020, en passant de 112 à 114. En 2021 ce ratio avait diminué (111), et le phénomène s’accentue en 2022
 
 <!-- p. 183 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 183 -->
 
 (108). Cela s’explique par la plus forte baisse du taux de réussite des étudiants boursiers (-8,8 %) que celle du taux de réussite des étudiants non boursiers (-6,6 %) par rapport à l’année précédente.
 
@@ -7280,7 +7118,6 @@ Les enfants de cadres et professions intellectuelles supérieures représentent,
 Un ensemble de mesures conduisant à l’amélioration de cet indicateur a été mis en place. Le ministère chargé de l’enseignement supérieur a demandé aux recteurs d’académie de mobiliser l’ensemble des équipes pédagogiques pour que les lycéens d’origine modeste, dès lors qu’ils en ont les capacités, soient encouragés à émettre des vœux pour une poursuite d’étude ambitieuse. Plus largement, la loi Orientation et Réussite des Étudiants (ORE) a introduit l’obligation de l’intégration par les recteurs d’académie de pourcentages minimaux de bénéficiaires d’une bourse nationale de lycée, dans toutes les formations. Ces pourcentages tiennent compte de la part des candidats boursiers parmi les candidats ayant confirmé un vœu pour la formation considérée.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 PLR – RAP – Budget général / Budget annexe -->
 
 Le dispositif des « Cordées de la réussite » constitue également un levier pour la politique d’égalité des chances. Il vise à lever les obstacles psychologiques et culturels qui conduisent trop souvent les élèves issus de familles modestes à s’autocensurer alors qu’ils ont les capacités requises pour s’engager vers la diversité des formations de l’enseignement supérieur. Le dispositif repose sur des partenariats entre d’une part, un ou plusieurs établissements d’enseignement supérieur, y compris des lycées à classes préparatoires ou à section de technicien supérieur et, d’autre part, des lycées ou collèges. Il met l’accent sur les actions de tutorat, d’aide à l’orientation et à la réussite, d’accompagnement culturel et d’actions au sein de ces formations.
 
@@ -7295,7 +7132,6 @@ En 2023, près de 32 500 candidats lycéens avaient participé à une Cordée de
 En moyenne, la liste de vœux confirmés sur Parcoursup 2022, pour les bacheliers et tous bacs confondus, se compose à 6 % de vœux en CPGE, soit une baisse par rapport à 2020 (7 %). La hiérarchie des filières de formation dans les listes de vœux n’a pas été modifiée par l’élargissement des formations ouvertes sur Parcoursup.
 
 <!-- p. 185 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 185 -->
 
 La licence et les BTS sont les deux formations les plus demandées : près de sept candidats sur dix confirment au moins un vœu en licence (hors LAS) et près de la moitié en BTS. Il s’en suit les BUT qui sont demandés par un tiers des candidats confirmant un vœu, les LAS (19 %) et les CPGE (16 %). Cette part augmente de 1,1 point en licence mais elle diminue de 1,4 point en BTS et de 1,0 point en PASS. Comme les années précédentes, six candidats sur dix choisissent une ou deux filières de formations différentes dans leurs listes de vœux (respectivement 30 % et 28 %). Dans l’ensemble, la licence reste le choix complémentaire majoritaire des élèves de terminale, excepté pour ceux qui candidatent à un BTS, qui ne la demandent qu’à 48 %. Par ailleurs, la politique conduite par le ministère vise à renforcer la poursuite d’études des bacheliers boursiers vers l’ensemble des formations sélectives et non sélectives publiques. Cette politique s’est traduite par une répartition des élèves boursiers sur l’ensemble des formations, et pas uniquement sur les formations de CPGE. En 2023, 91,74 % des lycéens boursiers ont reçu une proposition d’admission d’une formation d’enseignement supérieure (0,5 point de mieux qu’en 2022). Ainsi, plus de 140 851 lycéens boursiers ont reçu au moins une proposition d’admission, soit 91,7 % d’entre eux. 115 531 lycéens boursiers ont accepté une proposition d’admission, soit 82 % d’entre eux. On estime à près de 14 580 le nombre de lycéens boursiers pour lesquels les taux boursiers ont été décisifs dans leur admission en 2023 (12 300 en 2022). Ces lycéens se sont inscrits dans une formation pour laquelle ils n’auraient vraisemblablement pas eu de proposition en phase principale sans l’application des taux minimum de boursiers. En 2023, plus de 12 445 formations étaient concernées par l’application des taux boursiers.
 
@@ -7328,7 +7164,6 @@ S’agissant de la répartition de la couverture des besoins en logement, le nom
 Cette hausse est supérieure à l’évolution du parc de logements Crous en un an, conduisant de fait à une légère dégradation de cet indicateur.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 PLR – RAP – Budget général / Budget annexe -->
 
 Il est à noter qu’en parallèle des constructions de nouveaux logements, l’effort se poursuit pour réhabiliter des logements anciens, en mobilisant les crédits de contractualisation alloués par le centre national, le recours à l’emprunt ou des financements sur ressources propres des Crous.
 
@@ -7362,7 +7197,6 @@ L’enquête restauration 2023, réalisée en novembre et décembre 2023, s’es
 Malgré ces contraintes opérationnelles fortes, la qualité du service offert aux étudiants s’est maintenue, voire même légèrement améliorée avec une note en progression de 0,1 point. Parmi les items les plus appréciés, citons les tarifs, l’accueil, le confort et l’ambiance, tous supérieurs à 80 % (satisfaits et très satisfaits). Le professionnalisme et l’amabilité des équipes des Crous sont également soulignés. Il convient de noter que 31,9 % des étudiants ont seulement entre 30 et 45 minutes pour déjeuner, temps de trajet compris, ce qui constitue très vraisemblablement un obstacle à la fréquentation des structures de restauration universitaires et engendre de fait des temps d’attente conséquents. Le temps d’attente est d’ailleurs, de très loin, le premier critère de non-fréquentation des structures de restauration Crous. L’enquête hébergement a, pour sa part, eu lieu en décembre 2023. La note attribuée sur la qualité des logements universitaires à l’occasion de la nouvelle enquête est également orientée à la hausse et ce conformément aux objectifs fixés, progressant de +0,4 point après une baisse observée en 2022. Si les logements Crous sont largement appréciés du fait du faible montant des loyers, la proximité avec le lieu de leurs études reste le premier critère de choix des étudiants (68,5 %). Les étudiants apprécient particulièrement l’accueil (79,7 %), les horaires d’ouverture (75,7 %), l’amabilité du personnel et leur professionnalisme (84 %) ainsi que les services de maintenance dont la qualité est soulignée avec 70,5 % d’avis positifs. La vie en résidence est considérée comme « tranquille » et
 
 <!-- p. 187 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 187 -->
 
 « sécurisée » par une grande majorité d’étudiants logés (respectivement 76,3 % et 77,1 %). Les principaux points à améliorer concernent les équipements à disposition dans les résidences : les laveries (50,3 % des étudiants peu ou pas satisfaits), les salles de travail (41,3 % de peu ou pas satisfaits) ou encore les salles de sport (42,9 % de peu ou pas satisfaits) ; l’insonorisation de certaines résidences (plus anciennes) reste aussi un axe de progression pour 58,2 % d’entre eux. Ces sujets de préoccupation font partie des priorités d’intervention des Crous lors des opérations de maintenance et de réhabilitation de résidences pour les prochaines années. Le plan de réhabilitation des logements étudiants, annoncé dans le cadre du Conseil National de la Refondation Jeunesse, contribuera ainsi à améliorer le niveau de satisfaction des étudiants.
 
@@ -7412,7 +7246,6 @@ Un changement de méthode de calcul intervient à compter du RAP 2021 et du PAP 
 - Exclusion des opérations non budgétaires : les dotations et reprises sur amortissements et provisions, opérations non budgétaires, étaient jusqu’à présent prises en compte dans le calcul du taux de couverture. Ces opérations sont sans impact en trésorerie l’année de leur inscription comptable ; leur évolution est irrégulière et ne reflète pas nécessairement celle de l’activité. Leur exclusion permet de retenir un indicateur simple et opérationnel (dépenses d’exploitation / recettes d’exploitation), plus adapté aux objectifs de pilotage infra et pluriannuel, de comparaison entre Crous et de répartition des moyens budgétaires annuels.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 PLR – RAP – Budget général / Budget annexe -->
 
 Les deux premières évolutions constituent des facteurs de dégradation du taux de couverture ; la troisième représentait, selon les années, un facteur d’amélioration ou de dégradation qui sera dorénavant neutralisé. Ces évolutions, conjuguées à la baisse conséquente de recettes induites par la crise sanitaire, conduisent mécaniquement à une baisse sensible des taux de couverture des activités d’hébergement et surtout de restauration.
 
@@ -7437,7 +7270,6 @@ Le nombre de repas boursiers augmente de 11 %. Le nombre de repas non boursiers 
 Le chiffre d’affaires 2023 de la restauration s’établit à 186,8 M€, ce qui représente une progression de 18,8 M€ par rapport à 2022 (soit +11,2 %).
 
 <!-- p. 189 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 189 -->
 
 Comme l’année dernière, cette progression massive de l’activité, a certes induit une hausse des dépenses de fonctionnement portant essentiellement sur le coût des denrées et des fluides, nécessaires à la production des repas, accentuée par les effets de la loi ÉGALIM et des surcoûts tant sur les achats de produits alimentaires que de fluides induit par le contexte international, pour un montant d’environ 40 M€. De même, les dépenses de personnel ont augmenté de 17,8 M€, soit une progression totale, toutes charges confondues, de 62,7 M€ (+13,2 %), supérieure en pourcentage à la progression des recettes qui s’élèvent en 2023 à 189,5 M€ (169,9 M€ en 2022, soit +11,6 %). Ces évolutions conduisent à une faible dégradation de 0,5 point du taux de couverture 2023 par rapport à 2022. Cependant, l’activité de restauration des Crous, par nature déficitaire, demeure structurellement à un niveau inférieur à celui connu avant la crise sanitaire, en lien avec les mesures tarifaires adoptées (repas à 1 € boursiers mais aussi gel du tarif social depuis 2018) qui limitent la hausse des recettes alors que les dépenses sont dynamiques.
 
@@ -7478,14 +7310,12 @@ Le nombre de consultations réalisées par étudiant inscrit à l’université 
 Le calcul du nombre total de consultations assurées par les services de santé étudiante prend en compte la globalité de l’activité du service en réponse aux besoins des étudiants sur ces différents champs : la prévention, l’accès aux soins et l’accompagnement social. L’indicateur prend en compte la réalisation des missions obligatoires des services de santé dont la réalisation de l’examen de santé prévu par le code de l’éducation ainsi que les actions de prévention et de soin sur les thématiques de santé mentale, santé sexuelle, addictions, vaccination... Il prend aussi en compte le soin et les consultations spécialisées proposées aux étudiants (médecine générale, psychiatrie, gynécologie, nutrition…).
 
 <!-- p. 190 -->
-<!-- entete-page: 190 PLR – RAP – Budget général / Budget annexe -->
 
 L’indicateur traduit l’accroissement de la demande des étudiants en santé mentale et l’augmentation des moyens alloués aux établissements pour assurer leurs missions et notamment des consultations psychologiques. Au cours de l’année 2023, le besoin d’accompagnement en santé mentale a représenté 39 % des motifs de consultation en service de santé étudiante.
 
 En outre, 2023 a été marquée par la publication des décrets et de la circulaire relatifs à la réforme des services de santé étudiante et par l’impulsion de sa mise en œuvre. Des moyens supplémentaires ont été alloués afin de répondre aux objectifs d’accès de l’ensemble des étudiants d’un territoire et d’élargissement des missions autour des trois piliers que sont la veille sanitaire, la prévention et l’accès aux soins de premier recours. Ces résultats ont été possibles grâce au recrutement de 80 personnels supplémentaires (personnels de santé et administration) intervenu au second semestre 2023 qui viennent renforcer l’offre des services. L’observation en 2024 devrait confirmer cette trajectoire.
 
 <!-- p. 191 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 191 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -7532,7 +7362,6 @@ En outre, 2023 a été marquée par la publication des décrets et de la circula
 <!-- /tableau -->
 
 <!-- p. 192 -->
-<!-- entete-page: 192 PLR – RAP – Budget général / Budget annexe -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -7571,7 +7400,6 @@ En outre, 2023 a été marquée par la publication des décrets et de la circula
 <!-- /tableau -->
 
 <!-- p. 193 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 193 -->
 
 <!-- tableau id=p193-t223 pages=193 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -7609,7 +7437,6 @@ En outre, 2023 a été marquée par la publication des décrets et de la circula
 <!-- /tableau -->
 
 <!-- p. 194 -->
-<!-- entete-page: 194 PLR – RAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -7652,7 +7479,6 @@ En outre, 2023 a été marquée par la publication des décrets et de la circula
 <!-- /tableau -->
 
 <!-- p. 195 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 195 -->
 
 <!-- tableau id=p195-t136 pages=195 -->
 - **Titre** : ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
@@ -7701,7 +7527,6 @@ En outre, 2023 a été marquée par la publication des décrets et de la circula
 <!-- /tableau -->
 
 <!-- p. 196 -->
-<!-- entete-page: 196 PLR – RAP – Budget général / Budget annexe -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -7730,7 +7555,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 197 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 197 -->
 
 <!-- tableau id=p197-t177 pages=197 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (2)
@@ -7744,7 +7568,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 198 -->
-<!-- entete-page: 198 PLR – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -7793,7 +7616,6 @@ Un premier arrêté (1er février 2023) a autorisé le report de crédits de pai
 Un deuxième arrêté (1er février 2023) a autorité le report d’autorisation d’engagement affectées non engagée pour 1,5 M€.
 
 <!-- p. 199 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 199 -->
 
 Un troisième arrêté portant report de crédits en date du 1er mars 2023 a ouvert des crédits d’un montant de 23,95 M€ en AE et 33,56 M€ en en CP. Ces reports concernent notamment des crédits CPER demeurés disponibles, des attributions de produits, le financement du prêt étudiant garanti par l’État, le financement en crédits de paiement d’association dédiés à la lutte contre la précarité alimentaire, les surcoûts énergétiques du réseau des œuvres.
 
@@ -7820,7 +7642,6 @@ Le programme 231 a fait l’objet de deux décrets de transfert et d’un décre
 - Enfin, 1 M€ en CP en provenance du plan de relance (programme 364) est venu abonder le programme 231 au titre des cordées de la réussite.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p200-t151 pages=200 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -7838,7 +7659,6 @@ La réserve de précaution sur le hors titre 2 du programme 231 a été majorée
 En fin de gestion, l’annulation de 50,6 M€ en AE et 51,4 M€ en CP correspond à l’annulation partielle de la réserve de précaution. L’essentiel de la réserve (238,1 M€ en AE et 237 M€ en CP) a été mobilisée pour financer les surcoûts liés à la réforme des bourses sur critères sociaux, ainsi que des mesures de soutien au réseau des œuvres universitaires (ticket U à 1 € et gel des loyers, notamment).
 
 <!-- p. 201 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 201 -->
 
 ### Dépenses pluriannuelles
 
@@ -7871,7 +7691,6 @@ Au regard des éléments connus à ce jour (contrats signés, protocoles), le mo
 Pour le programme 231, le montant total des AE mises à disposition entre 2021 et 2023 pour cette génération de CPER est de 47,01 M€ (dont 15,24 M€ d’AE en 2023). Les CP mis en place entre 2021 et 2023 pour couvrir ces AE représentent un montant total de 24,97 M€ (dont 14,53 M€ consommés en 2023), soit un taux de couverture en CP des AE ouvertes de 53,1 %.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 PLR – RAP – Budget général / Budget annexe -->
 
 ##### CONTRATS DE CONVERGENCE ET DE TRANSFORMATION (CCT)
 
@@ -7890,7 +7709,6 @@ Dans le cadre des contrats de convergence et de transformation des territoires d
 Les crédits, programmés par redéploiement en gestion des crédits prévus pour le CPER 2021-2027, ont été consommés sur l’exercice 2023 à hauteur de 1,79 M€ en AE et de 0,46 M€ en CP.
 
 <!-- p. 203 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 203 -->
 
 <!-- tableau id=p203-t171 pages=203 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -7924,12 +7742,10 @@ Les crédits, programmés par redéploiement en gestion des crédits prévus pou
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 204 -->
-<!-- entete-page: 204 PLR – RAP – Budget général / Budget annexe -->
 
 Depuis 2008, seuls les contrats de plan État-Régions sont inscrits pour des montants pour lesquels les autorisations d’engagement (AE) diffèrent des crédits de paiement (CP), selon un échéancier prévisionnel étalé sur trois années : les AE sont couvertes pour 25 % par des CP de l’année n, pour 50 % par des CP n+1 et pour le solde par des CP n+2.
 
 <!-- p. 205 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 205 -->
 
 ### Justification par action
 
@@ -7971,7 +7787,6 @@ Les crédits de « subventions pour charges de service public » sont les crédi
 - A une dépense de 0,1 M€ euros imputée dans cette catégorie pour le financement d’un dispositif d’aide mis en place au bénéfice des étudiants suivant des formations dispensées au campus franco-sénégalais (CFS) au Sénégal, dans le cadre d’un partenariat avec des établissements d’enseignement supérieur français. L’institut de recherche pour le développement (IRD) en est l’opérateur ;
 
 <!-- p. 206 -->
-<!-- entete-page: 206 PLR – RAP – Budget général / Budget annexe -->
 
 - A l’application de la réserve de précaution soit 0,2 M€.
 
@@ -8016,7 +7831,6 @@ Pour ce semestre, les taux annuels des bourses et allocations annuelles sont les
 -échelon 4 ……………… 4 217 € - échelon 5 ……………… 4 842 €
 
 <!-- p. 207 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 207 -->
 
 -échelon 6 ……………… 5 136 €
 
@@ -8051,7 +7865,6 @@ Comme l’aide au mérite, l’aide à la mobilité internationale (AMI) se pré
 Pendant l’année universitaire 2022-2023, 12 780 étudiants ont bénéficié d’une aide à la mobilité internationale. La reprise des mobilités internationales s’est accélérée notamment avec un financement sur reliquat des années précédentes suite à la crise sanitaire.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Les aides spécifiques : 46,3 M€
 
@@ -8082,7 +7895,6 @@ La Grande école du numérique (GEN) labellise des formations courtes et qualifi
 En 2023, 381 personnes ont bénéficié de cette aide (864 en 2020), dont 63 ont débuté leur formation cette même année, 181 en 2022, 98 en 2021 et 39 en 2020. L’écart entre la dépense par les CROUS et la consommation constatée a été financé par un reliquat de crédits de 2022.
 
 <!-- p. 209 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 209 -->
 
 TRANSFERTS AUX ENTREPRISES
 
@@ -8110,7 +7922,6 @@ En LFI 2023 le rattachement par voie d’attribution de produits d’un montant 
 L’écart de 59,6 M€ en AE et de 60,7 M€ en CP entre le montant des crédits inscrits en LFI et la consommation résulte principalement d’un abondement de la subvention pour charge de service public du réseau des œuvres principalement au titre des surcoûts liés à l’inflation.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p210-t157 pages=210 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -8149,7 +7960,6 @@ Les subventions pour charges de service public correspondent, sur cette action, 
 - L’application de la réserve de précaution pour un montant de 3,9 M€. DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL
 
 <!-- p. 211 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 211 -->
 
 DÉPENSES D’INVESTISSEMENT
 
@@ -8186,7 +7996,6 @@ DÉPENSES D’INTERVENTION
 Les transferts aux autres collectivités correspondent aux crédits mis en place pour la Cité Internationale Universitaire de Paris (CIUP) pour un montant de 5,6 M€ en AE et CP, dont un montant de 0,3 M€ au titre de la mise en accessibilité des locaux pour les personnes en situation de handicap et pour le fonctionnement de la Fondation de Santé des Étudiants de France (FSEF) (0,6 M€ en AE et CP).
 
 <!-- p. 212 -->
-<!-- entete-page: 212 PLR – RAP – Budget général / Budget annexe -->
 
 DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
@@ -8227,7 +8036,6 @@ DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL
 Les crédits inscrits en prévision correspondent aux rentes et cotisations pour les accidents du travail des étudiants (2 M€) et aux cordées de la réussite (0,5 M€). Ils correspondent également, pour 0,9 M€, au financement des prestations offertes par la coordination nationale d’accompagnement des étudiants (CNAE) qui comprend un marché de réponse téléphonique pour tous les étudiants. La consommation prend en compte les dépenses pour les rentes et cotisations (1,4 M€ en AE et en CP). Les crédits sont destinés aux paiements des cotisations URSSAF et aux rentes versées par l’État pour la réparation des accidents du travail survenus aux étudiants bénéficiant des dispositions du titre IV du code de la sécurité sociale. Les crédits mis en place correspondent aux dépenses effectuées par les académies en fonction du nombre d’étudiant.
 
 <!-- p. 213 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 213 -->
 
 La consommation dans cette catégorie est complétée par une dépense de 0,7 M€ en AE et 0,3 M€ en CP relative à la mise en place de la CNAE.
 
@@ -8268,7 +8076,6 @@ La consommation des crédits pour les associations étudiantes (3,2 M€ en AE e
 - Prise en charge de la formation des élus des organisations étudiantes représentatives conformément à l’article L.811-3 du code de l’éducation, qui prévoit des aides financières pour la formation de leurs élus en fonction des résultats aux élections de leurs représentants au conseil d’administration du Cnous et au Cneser (0,9 M€) ; -Subvention attribuée par le ministère pour la participation au fonctionnement des organisations étudiantes représentatives (0,6 M€) ;
 
 <!-- p. 214 -->
-<!-- entete-page: 214 PLR – RAP – Budget général / Budget annexe -->
 
 - Convention pluriannuelle d’objectifs entre le ministère et 6 associations (0,9 M€) : ANIMAFAC, l’association de la fondation étudiante pour la ville (Afev), INACTUS France, 100 % Handinamique (ex FEDEEH), Droit au savoir, la fédération des associations générales étudiantes (FAGE) pour un projet spécifique intitulé « éradiquer la pauvreté, préserver l’environnement, favoriser le vivre-ensemble » ;
 
@@ -8306,7 +8113,6 @@ DÉPENSES DE FONCTIONNEMENT
 Les crédits inscrits dans cette catégorie sont réservés au Centre national des œuvres universitaires et scolaires (CNOUS). Ils sont destinés à la rémunération des personnels administratifs du CNOUS, ainsi qu’à des actions spécifiques du réseau des œuvres universitaires (informatisation, formation continue, communication, etc.). Ils intègrent également le fonctionnement du CNOUS et de l’Observatoire de la vie étudiante (OVE).
 
 <!-- p. 215 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 215 -->
 
 L’écart de 3,3 M€ entre la consommation réelle et le montant des crédits inscrits en LFI se répartit comme suit :
 
@@ -8329,7 +8135,6 @@ L’écart constaté entre la prévision LFI et la consommation de -0,2 M€ cor
 Cf supra : « DÉPENSES D’INVESTISSEMENT ».
 
 <!-- p. 216 -->
-<!-- entete-page: 216 PLR – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -8408,12 +8213,10 @@ Cf supra : « DÉPENSES D’INVESTISSEMENT ».
 <!-- /tableau -->
 
 <!-- p. 217 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 217 -->
 
 Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023, leur réalisation 2022 est sans objet.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 PLR – RAP – Budget général / Budget annexe -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -8456,7 +8259,6 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023
 <!-- /tableau -->
 
 <!-- p. 219 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 219 -->
 
 ## Opérateurs
 
@@ -8491,7 +8293,6 @@ L’activité de restauration des Crous a été confrontée à plusieurs évolut
 Alors même que l’activité augmentait fortement (+15 % sur le repas social, +11 % au total en incluant toute l’activité étudiante y compris la restauration rapide), la note de satisfaction des étudiants a légèrement progressé de 0,1 point (passant de 6,1/10 à 6,2/10).
 
 <!-- p. 220 -->
-<!-- entete-page: 220 PLR – RAP – Budget général / Budget annexe -->
 
 Le gouvernement a annoncé, en mars 2023, la pérennisation de l’existence d’un repas à tarif très social, aux côtés d’un repas à tarif social. Après avoir émis un avis favorable à une tarification inchangée pour l’année universitaire 2023-2024, le conseil d’administration a d’ailleurs adopté lors du BR2 du Cnous l’attribution au réseau des Crous des crédits destinés au financement de la mesure pour le 1er semestre de l’année universitaire, à hauteur de 20 M€. Par ailleurs, la loi du 13 avril 2023 visant à favoriser l’accès de tous les étudiants à une offre de restauration à tarif modéré a été adoptée l’an dernier. Une première étape dans sa mise en œuvre a eu lieu dès l’exercice 2023 avec un soutien renforcé à la politique d’agréments portée par le réseau des Crous.
 
@@ -8512,7 +8313,6 @@ Plus largement, le réseau des Crous a assuré la mise en œuvre des mesures de 
 - Enfin le réseau des Crous poursuit ses efforts de simplification et de modernisation de ses démarches numériques au service des étudiants. L’exercice 2023 a ainsi été marqué par une refonte ergonomique totale de la procédure de demande de logement en ligne (TUL) comme du site de paiement de la CVEC. Les nouveaux sites internet des Crous, mis en ligne au début de l’année 2023, ont également pu contribuer à améliorer l’information des étudiants, de même que le nouveau simulateur d’éligibilité aux bourses sur critères sociaux. Au cours de l’exercice 2023, le Cnous a également fait adopter une stratégie de transition écologique ambitieuse pour l’ensemble du réseau, qui constitue l’aboutissement d’un travail amorcé de longue date par les Crous en matière de transition écologique que ce soit au niveau de la restauration ou des logements. Les objectifs et les indicateurs ont été déterminés à partir du bilan des émissions de gaz à effet de serre réalisées sur l’ensemble du réseau. Ainsi, les Crous avaient émis, en 2022, 366 314 tonnes d’équivalent CO2. Le réseau s’engage, sur cette base, à réduire de 4,7 % par an ses émissions et présentera au conseil d’administration de juillet 2024 le bilan 2023 de cette stratégie, déclinée en cinq axes :
 
 <!-- p. 221 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 221 -->
 
 - Axe 1 : Pilotage, organisation et financement de la transition écologique ;
 
@@ -8580,12 +8380,10 @@ Pour soutenir financièrement le réseau des Crous, un soutien exceptionnel à h
 <!-- /tableau -->
 
 <!-- p. 222 -->
-<!-- entete-page: 222 PLR – RAP – Budget général / Budget annexe -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2023. Leur réalisation 2022 est sans objet.
 
 <!-- p. 223 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 223 -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -8633,7 +8431,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 Elles sont constituées de la subvention pour charge de service public du ministère de l’enseignement supérieur et de la recherche, redistribuée dans les Crous à hauteur de 520,1 M€, le solde étant destiné à financer les charges du Cnous, y compris celles réalisées pour le bénéfice du réseau et des subventions allouées aux universités de la Nouvelle Calédonie et de la Polynésie française dans le cadre de conventions tripartites avec le MESR.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 PLR – RAP – Budget général / Budget annexe -->
 
 La subvention pour charges de service public inscrite en loi de finances initiale de 445,9 M€ a été abondée en cours d’exercice afin de financer les mesures interministérielles nouvelles en faveur des personnels, les surcoûts ou les pertes financières du réseau.
 
@@ -8670,7 +8467,6 @@ Elles proviennent des collectivités publiques (collectivités territoriales, é
 Ces produits s’élèvent à 919,7 M€ et sont pour l’essentiel composés des ressources propres du réseau pour 768,9 M€ dont principalement l’hébergement (567,7 M€) et la restauration (189,5 M€), mais aussi des opérations pour ordre : 132,3 M€.
 
 <!-- p. 225 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 225 -->
 
 Les opérations pour ordre sont constituées des produits de cession d’actifs (c/756) pour 1,3 M€, de la quote-part reprise au résultat des financements rattachés à des actifs (c/7813) pour 109,4 M€ et des reprises sur amortissements et provisions (c/7815 hors 7813) pour 21,6 M€.
 
@@ -8693,7 +8489,6 @@ Hébergement Le taux de couverture de l’hébergement s’élève à 92 %, en d
 Les montants initialement notifiés (91,4 M€ en AE et 83,7  M€ en CP) ont été modifiés par le transfert de 2,1 M€ à destination du titre 3, en raison de la nature des opérations d’investissement concernées (cf. supra).
 
 <!-- p. 226 -->
-<!-- entete-page: 226 PLR – RAP – Budget général / Budget annexe -->
 
 ##### LES DÉPENSES SUIVIES EN COMPTE DE TIERS Dépenses d’intervention (T6) : 64,7 M€ en AE et en CP
 
@@ -8731,7 +8526,6 @@ La capacité d’autofinancement du réseau s’élève à 59,9 M€ (47,595 M�
 <!-- /tableau -->
 
 <!-- p. 227 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 227 -->
 
 <!-- tableau id=p227-t154 pages=227 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -8792,7 +8586,6 @@ La capacité d’autofinancement du réseau s’élève à 59,9 M€ (47,595 M�
 <!-- /tableau -->
 
 <!-- p. 228 -->
-<!-- entete-page: 228 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p228-t151 pages=228 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -8847,7 +8640,6 @@ La capacité d’autofinancement du réseau s’élève à 59,9 M€ (47,595 M�
 (1) La réalisation reprend la présentation du RAP 2022. (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2023. Au 31 décembre 2023, la consommation du réseau (Crous et Cnous) est de 12 499,6 ETPT répartis en 12 379,4 ETPT sous plafond et 120,21 ETPT hors plafond, soit une sous-consommation sous plafond de 344,6 ETPT (333 ETPT au 31 décembre 2022).
 
 <!-- p. 229 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 229 -->
 
 L’exécution des emplois sous-plafond du réseau présente un écart de 2,8 % avec le plafond. La sous-consommation résulte de plusieurs facteurs :
 
@@ -8868,7 +8660,6 @@ Le taux d’exécution en 2023 est de 97,3 % contre 97,4 % en 2022 (96,3 % en 20
 # PROGRAMME 172 : Recherches scientifiques et technologiques pluridisciplinaires
 
 <!-- p. 232 -->
-<!-- entete-page: 232 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -8899,7 +8690,6 @@ La Loi de programmation de la recherche pour les années 2021 à 2030 (promulgu�
 Le premier objectif pour la recherche française reste celui de l’excellence scientifique, dans un contexte international de plus en plus concurrentiel. Cette excellence se mesure essentiellement par le nombre, et surtout la qualité, des publications scientifiques, ainsi que par les prix internationaux et le taux de réussite aux appels à projets européens et internationaux.
 
 <!-- p. 233 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 233 -->
 
 Dans le cadre de l’Union européenne à 28 jusqu’en 2020, sur l’ensemble de la durée du programme-cadre de recherche et d’innovation « Horizon 2020 » (2014-2020), la France est le troisième État membre bénéficiaire en montant de subventions, avec au total 7,443 milliards d’euros (Md€), derrière l’Allemagne (1er rang avec 9,851 Md€) et le Royaume-Uni (2e avec 7,782 Md€). L’Espagne et l’Italie se placent respectivement aux quatrième et cinquième rangs, avec des montants de subventions de respectivement 6,322 et 5,583 Md€. En 2023, le MESR a poursuivi la mise en œuvre de son plan de soutien au renforcement de la participation française aux programmes européens de recherche et d’innovation, structuré en trois axes : l’incitation des chercheurs du public et du privé à participer, l’accompagnement jusqu’à la réalisation des projets et enfin l’établissement d’une stratégie d’influence sur la préparation des textes européens.
 
@@ -8938,7 +8728,6 @@ L’Agence est parallèlement engagée depuis plusieurs années dans une démarc
 - Alléger les démarches des scientifiques et des établissements gestionnaires, et accélérer le financement des projets de recherche ;
 
 <!-- p. 234 -->
-<!-- entete-page: 234 PLR – RAP – Budget général / Budget annexe -->
 
 - Accompagner les communautés scientifiques en leur proposant des services simplifiés.
 
@@ -8975,7 +8764,6 @@ Dans ce contexte de vive concurrence scientifique internationale et d’importan
 ##### INDICATEUR 4.2 : Part des co-publications réalisées avec des partenaires de pays du Sud parmi les publications des opérateurs du programme
 
 <!-- p. 235 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 235 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -9015,7 +8803,6 @@ La réalisation 2022 est calculée sur la base de la dernière actualisation de 
 La réalisation 2023 est calculée en prolongeant une régression linéaire sur les 5 dernières années observées. Ces données ne relèvent donc pas d’une mesure comme celles de la colonne précédente.
 
 <!-- p. 236 -->
-<!-- entete-page: 236 PLR – RAP – Budget général / Budget annexe -->
 
 Observations méthodologiques :
 
@@ -9058,7 +8845,6 @@ En 2021, la France est en 10e position des pays comparés. Selon les modalités 
 Base OST, Web of Science, calculs OST (Hcérès). Tableau actualisé, en années individuelles (non lissées).
 
 <!-- p. 237 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 237 -->
 
 S’agissant de l’espace mondial, on observe depuis plusieurs années la montée en puissance d’acteurs très dynamiques (Chine, Inde, Corée du Sud, etc.). La Chine est ainsi depuis 2018 le premier producteur mondial de publications scientifiques, devant les États-Unis. Cette concurrence exerce une pression sur tous les opérateurs de recherche des grands pays de tradition scientifique (États-Unis, Allemagne, Royaume-Uni, Japon, etc.) dont la part de publications est, comme celle de la France, en constante diminution depuis plusieurs années. La France se positionne toutefois moins bien que ses grands partenaires scientifiques. Si l’on compare la production scientifique réalisée entre 2013 et 2021, la part mondiale des publications scientifiques de la France diminue de 31 %. En 2021 elle se classe ainsi en 10e position parmi les pays publiant le plus. Seul le Japon présente une baisse de sa part mondiale de publications scientifiques comparable à celle de la France. L’Italie et l’Espagne ont entrepris de profondes politiques structurelles suite à la crise de l’euro en 2012. Les réformes de l’Allemagne remontent à l’après crise de 2001. Les réformes ont été entamées avant la crise de 2001 dans les pays scandinaves et au Royaume-Uni. Un des facteurs explicatifs de la dégradation de la part française est la montée en puissance des pays émergents, visible à partir du début des années 2000 (ici Inde, Brésil, Chine). Il convient également de mentionner le phénomène de rattrapage des pays de l’est de l’Europe, telle que la Pologne. La part mondiale de l’Espagne dépasse désormais celle de la France.
 
@@ -9073,7 +8859,6 @@ Le redressement que permettra la LPR sera lui-même soutenu et renforcé par l�
 Sur la période 2013-2021, la dégradation de la situation française apparait parmi les plus marquées au niveau européen. La construction de l’Espace européen de la recherche et son articulation avec le programme-cadre « Horizon 2020 » ont permis un rattrapage scientifique important de certains de ses États membres, favorisant la construction d’infrastructures et la co-signature de publications de travaux de recherche menés conjointement. Ces évolutions, touchant en partie des pays d’Europe de l’Est (particulièrement la Pologne) dont les productions scientifiques sont cependant quantitativement nettement moindres que celles de la France, induisent une image de moindre dynamique de la production française, et ce malgré la progression du nombre absolu de publications françaises. Ce rattrapage scientifique de certains États membres favorisé par la collaboration européenne joue également pleinement pour les pays du Sud de l’Europe, à commencer par l’Italie et l’Espagne. Compte-tenu des différences de dynamiques, la part mondiale des publications scientifiques de l’Italie a ainsi dépassé en 2017 celle de la France.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 PLR – RAP – Budget général / Budget annexe -->
 
 Part européenne de certains pays et évolution
 
@@ -9119,7 +8904,6 @@ Les opérateurs du programme s’insèrent dans un espace international extrême
 <!-- /tableau -->
 
 <!-- p. 239 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 239 -->
 
 Tableau actualisé, en années individuelles (non lissées), compte fractionnaire. L’influence scientifique internationale à deux ans des publications des opérateurs du programme confirme l’érosion observée ces dernières années, en retrait par rapport à l’objectif d’amélioration de la reconnaissance internationale de la qualité de la production scientifique française. Entre 2013 et 2021, le recul de la France apparaît moins marqué que pour les parts de publication, même s’il reste important (-10 %). La cible en matière de reconnaissance internationale scientifique est dépassée (indice de 0.96 pour une cible de 0.8), dans un contexte où les pays émergents voient le nombre et la qualité de leurs publications scientifiques augmenter dans de fortes proportions : par exemple, l’indice d’impact de la Chine, qui était de 0,77 en 2013, est de 1,01 en 2021, donc supérieur à celui de la France en 2021 (+32 %). Dans le même intervalle, l’Inde connaît une progression de 29 % de son indice d’impact. Dans ces circonstances, la reconnaissance internationale scientifique des opérateurs du programme 172 s’avère difficile à maintenir au même niveau et justifie une action forte à travers la programmation pluriannuelle prévue par la LPR.
 
@@ -9155,7 +8939,6 @@ Observations méthodologiques :
 L’ensemble des formes de propriété intellectuelle est ici pris en compte en termes de ressources des opérateurs ce qui permet de qualifier globalement l’efficacité de la stratégie d’ensemble des opérateurs en matière de valorisation. Il faut cependant noter les difficultés concernant l’identification de ces ressources : en effet, la valorisation de la propriété intellectuelle peut dans certains cas être incluse dans des accords de partenariats, ne laissant pas apparaître de trace comptable systématique de l’exploitation par la sphère économique des résultats issus de la recherche publique.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 PLR – RAP – Budget général / Budget annexe -->
 
 - la variation du sous-indicateur « Part des contrats de recherche passés avec des entreprises dans les ressources des opérateurs » peut résulter non seulement de la variation de la recette de contrats de recherche passés avec des entreprises (au numérateur) mais aussi de celles des autres recettes avec lesquelles elle est cumulée au dénominateur.
 
@@ -9202,7 +8985,6 @@ Les résultats indiqués émanent des résultats d’études d’impact : de 201
 Mode de calcul : l’indicateur est un ratio d’impact « Dépense de R&D supplémentaire / CIR perçu par les entreprises ». Il est obtenu à partir d’études économétriques qui estiment l’impact effectif de la mesure sur son objectif principal, à savoir les dépenses de R&D des entreprises.
 
 <!-- p. 241 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 241 -->
 
 Sources des données :
 
@@ -9249,7 +9031,6 @@ Les organismes de recherche du programme 172 produisent des connaissances qui pe
 Le premier sous-indicateur de l’indicateur 2.1, qui mesure l’impact des politiques publiques en matière de valorisation de la propriété intellectuelle, en suivant l’évolution des retours financiers de contrats de licences des organismes de recherche du programme 172, affiche une baisse comparée à l’année 2022 et 2021. Comme indiqué les années précédentes, des variations importantes peuvent apparaître d’une année à l’autre sur cet indicateur, liées à des évènements particuliers (émergence d’un nouveau « blockbuster » ou, a contrario, passage dans le domaine public d’un brevet générant d’importants revenus). L’année 2021 avait ainsi été marquée par des retours financiers exceptionnels de l’Inserm.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 PLR – RAP – Budget général / Budget annexe -->
 
 Le renforcement des financements dédiés aux structures de valorisation (dans le cadre notamment de l’appel à projets « Accélération » financé par le PIA3 pour renforcer les actions des SATT, du programme maturation – pré-maturation de France 2030 et du déploiement national des pôles universitaires d’innovation), ainsi que la mise en œuvre opérationnelle de la nouvelle législation concernant le mandataire unique en matière de brevet, devraient permettre d’envisager à terme une progression de ce sous-indicateur. Le deuxième sous-indicateur de l’indicateur 2.1 complète le suivi de l’impact des politiques publiques en matière de valorisation en mesurant financièrement l’intensité de la recherche contractuelle entre les organismes et les entreprises. Cette recherche contractuelle, essentiellement portée par deux établissements (CEA et CNRS), croit légèrement en 2023 par rapport à 2022.
 
@@ -9275,7 +9056,6 @@ Les entreprises, de leur côté, sont symétriquement incitées à accroître le
 <!-- /tableau -->
 
 <!-- p. 243 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 243 -->
 
 Commentaires techniques
 
@@ -9321,7 +9101,6 @@ Certains opérateurs du programme 172 peuvent être impliqués dans un projet sa
 <!-- /tableau -->
 
 <!-- p. 244 -->
-<!-- entete-page: 244 PLR – RAP – Budget général / Budget annexe -->
 
 Commentaires techniques
 
@@ -9366,7 +9145,6 @@ L’espace européen de la recherche (EER) regroupe des politiques communautaire
 Les données associées aux premières années du nouveau programme sont à prendre avec réserve puisque nous ne disposons actuellement que de résultats consolidés partiels pour les années 2022 et 2023. En effet il existe un décalage moyen d’un an entre les résultats et la contractualisation avec la Commission européenne dont les projets concernés servent de base à l’analyse.
 
 <!-- p. 245 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 245 -->
 
 Indicateur 3.1
 
@@ -9391,7 +9169,6 @@ L’augmentation de la coordination de projets collaboratifs constitue une des p
 - La mise en place de comités de liaison Europe à l’échelle régionale afin de mobiliser tous les acteurs du territoire (Conseil régional, Rectorat, DRARI, université, opérateurs, pôles de compétitivité, Bpi…) et de définir une feuille de route commune.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 PLR – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 4 – Développer le rayonnement international de la recherche française
 
@@ -9448,7 +9225,6 @@ Cet indicateur permet de mesurer la part des publications des opérateurs du pro
 La liste des pays retenus est la liste des bénéficiaires de l’aide publique au développement (APD) définie par le Comité de l’aide au développement de l’OCDE (CAD).
 
 <!-- p. 247 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 247 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -9461,7 +9237,6 @@ Pour l’indicateur 4.1, malgré l’impact de la crise sanitaire, le taux de ch
 La tendance générale de l’indicateur 4.2 concernant les réalisations avec les partenaires du Sud reste globalement stable. Dans un contexte compétitif, la tendance traduit l’effort des opérateurs pour maintenir leurs activités dans des travaux impliquant les partenaires des pays du Sud, dans des programmes inter-établissements soutenant des équipes des pays du Sud et structurer leurs actions par des dispositifs de partenariat stabilisés dans la durée.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 PLR – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -9502,7 +9277,6 @@ La tendance générale de l’indicateur 4.2 concernant les réalisations avec l
 <!-- /tableau -->
 
 <!-- p. 249 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 249 -->
 
 <!-- tableau id=p249-t177 pages=249 lignes="Prévision LFI 2023|Consommation 2023" -->
 - **Titre** : 2023 / CRÉDITS DE PAIEMENT
@@ -9539,7 +9313,6 @@ La tendance générale de l’indicateur 4.2 concernant les réalisations avec l
 <!-- /tableau -->
 
 <!-- p. 250 -->
-<!-- entete-page: 250 PLR – RAP – Budget général / Budget annexe -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -9606,7 +9379,6 @@ La tendance générale de l’indicateur 4.2 concernant les réalisations avec l
 <!-- /tableau -->
 
 <!-- p. 251 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 251 -->
 
 <!-- tableau id=p251-t440 pages=251 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -9635,7 +9407,6 @@ La tendance générale de l’indicateur 4.2 concernant les réalisations avec l
 <!-- /tableau -->
 
 <!-- p. 252 -->
-<!-- entete-page: 252 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p252-t157 pages=252 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -9680,7 +9451,6 @@ La tendance générale de l’indicateur 4.2 concernant les réalisations avec l
 <!-- /tableau -->
 
 <!-- p. 253 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 253 -->
 
 <!-- tableau id=p253-t136 pages=253 -->
 - **Titre** : DÉCRETS DE TRANSFERT
@@ -9709,7 +9479,6 @@ La tendance générale de l’indicateur 4.2 concernant les réalisations avec l
 <!-- /tableau -->
 
 <!-- p. 254 -->
-<!-- entete-page: 254 PLR – RAP – Budget général / Budget annexe -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -9738,7 +9507,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 255 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 255 -->
 
 ## Justification au premier euro
 
@@ -9791,7 +9559,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 256 -->
-<!-- entete-page: 256 PLR – RAP – Budget général / Budget annexe -->
 
 Les crédits prévus au projet de loi de finances (PLF) pour l’année 2023 sont de 8 070 807 751 € en autorisations d’engagement (AE) et de 7 833 527 751 € en crédits de paiement (CP).
 
@@ -9834,7 +9601,6 @@ Des fonds de concours ont été rattachés par arrêtés en cours de gestion sur
 - la participation au projet NCP Academy (réseau des Points de Contact Nationaux (PCN) impliqués dans les dispositifs d’accompagnement dans le cadre d’Horizon Europe (1-1-00330) pour 0,03 M€ en AE et en CP.
 
 <!-- p. 257 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 257 -->
 
 <!-- tableau id=p257-t151 pages=257 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -9870,7 +9636,6 @@ La réserve de précaution initiale du P172 s’est élevée à 185,94 € en AE
 En fin de gestion, la loi n° 2023-1114 du 30 novembre 2023 de finances de fin de gestion pour 2023 a annulé 223,01 M€ en AE et 208,32 en CP de crédits mis en réserve du programme et dégelé 0,11 M€ de crédits en AE et en CP. Au total, 0,05 % des crédits de la réserve de précaution ont été dégelés, la quasi-intégralité (223,01 M€ en AE et 208,32 M€ en CP) ayant été annulée par la loi n° 2023-1114 du 30 novembre 2023 de finances de fin de gestion pour 2023.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 PLR – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -9917,7 +9682,6 @@ En fin de gestion, la loi n° 2023-1114 du 30 novembre 2023 de finances de fin d
 <!-- /tableau -->
 
 <!-- p. 259 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 259 -->
 
 Les tableaux ci-dessus présentent les crédits CPER portés par l’action 1 (y compris collectivités d’outre-mer pour 2 M€ et contrat de plan interrégional État-régions – CPIER - Vallée de la Seine pour 3 M€, impliquant la région Normandie et l’Île-de-France qui émargent sur cette ligne de crédits). La contribution au CPER apportée par les opérateurs du programme y figure également.
 
@@ -9934,7 +9698,6 @@ En 2023, au titre des opérations relevant du CPER 2021 – 2027, 32,59 M€ d�
 Les données présentées dans les tableaux ci-dessus, sont des sommes déclarées par les opérateurs et sont issues d’une enquête menée par les services du MESR.
 
 <!-- p. 260 -->
-<!-- entete-page: 260 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p260-t171 pages=260 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -9968,14 +9731,12 @@ Les données présentées dans les tableaux ci-dessus, sont des sommes déclaré
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 261 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 261 -->
 
 Sur le programme 172, les restes à payer fin 2023 (1 157,48 M€) concernent principalement les versements en titre 6 à destination de l’Agence nationale de la recherche (ANR) (1 124,73 M€), les versements de la première vague d’opérations (2022-2024) de la mesure « LPR équipement » des IR* en titre 7 (19,85 M€) ainsi que les CPER et divers marchés pluriannuels (soutien logistique et immobilier, actions de communication et études) (12,90 M€).
 
 Concernant l’évaluation des CP à ouvrir en 2024 et au-delà pour la couverture d’AE engagées à fin 2023 (23,10 M€), le calcul s’appuie sur les décaissements prévus et estimés pour l’ANR et les dispositifs susmentionnés.
 
 <!-- p. 262 -->
-<!-- entete-page: 262 PLR – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -10017,7 +9778,6 @@ Les écarts constatés par titres entre prévision et exécution résultent des 
 S’agissant des écarts sur le T5 et le T7, ils sont principalement liés à la création au 1er janvier 2023 d’une nouvelle catégorie de dépenses destinées à retracer les subventions pour charges d’investissement (SCI) accordées par l’État à ses opérateurs qui relèvent désormais du titre 5. Le T7 n’ayant vocation qu’à solder les SCI antérieures à 2023.
 
 <!-- p. 263 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 263 -->
 
 Sur le T6 : on relèvera notamment les dispositifs confiés à l’ANRT (CIFRE), à l’ANR, au Collège de France (PAUSE/Ukraine), au HCERES ou encore à l’AUF. Sur le T7 : l’opération enregistrée en dépenses de participations financières de 7 M€ concerne une subvention attribuée au grand équipement national de calcul intensif (GENCI) au bénéfice du projet Exascale.
 
@@ -10048,7 +9808,6 @@ SOUS-ACTION N° 2, ACTION EUROPEENNE ET INTERNATIONALE : 5,92 M€ EN AE ET 5,95
 Soutien aux programmes de recherche (équipement) à travers des CPER En 2023, 28,21 M€ en AE et 29,63 M€ en CP ont été consacrés au financement de ces projets. Certains de ces crédits ont été délégués aux DRARI sous l’autorité des recteurs de région académiques (RAA), pour un total de 13,73 M€ en AE et 13,72 M€ en CP.
 
 <!-- p. 264 -->
-<!-- entete-page: 264 PLR – RAP – Budget général / Budget annexe -->
 
 ###### L’Institut des hautes études scientifiques (IHES)
 
@@ -10105,7 +9864,6 @@ S’ajoute également un montant de 1,8 M€ destiné aux CIFRE dédiées à l�
 - les programmes internationaux pour 2,29 M€, notamment sur les changements globaux, dont 0,75 M€ pour la Fondation française pour la recherche sur la biodiversité (FFRB), 0,37 M€ pour les Technical Support Units du GIEC,
 
 <!-- p. 265 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 265 -->
 
 0,25 M€ pour la Global Biodiversity Information Facility (GBIF), 0,23 M€ pour Future Earth ou encore 0,2 M€ pour l’Institut du développement durable et des relations internationales (IDDRI) ;
 
@@ -10148,7 +9906,6 @@ Fonctionnement du site Descartes Les crédits de fonctionnement et de communicat
 Rapportés à l’effectif qu’accueille le site (soit 846 personnes), les crédits représentent en 2023 en moyenne 8 629 € par agent. Globalement, la dépense exécutée en 2023 pour le fonctionnement du site de la rue Descartes s’élève à 7,38 M€ en AE et 7,96 M€ en CP.
 
 <!-- p. 266 -->
-<!-- entete-page: 266 PLR – RAP – Budget général / Budget annexe -->
 
 ###### Communication
 
@@ -10173,7 +9930,6 @@ Les opérations financées au titre de l’animation scientifique concernent qua
 - l’appui au fonctionnement des instances et groupes de travail du Comité pour la science ouverte et la valorisation de leurs actions et de leurs productions aux échelles nationales et internationales ;
 
 <!-- p. 267 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 267 -->
 
 - l’approfondissement des données sur le portail Open Alex avec étude sur les images ;
 
@@ -10206,7 +9962,6 @@ Soutien aux incubateurs Initiés en 1999, date de lancement des projets « Incub
 Pôles Universitaires d’Innovation Cette mesure LPR consacrée aux pôles universitaires d’innovation (PUI) a donné lieu à un soutien à la phase d’expérimentation de 21 PUI en 2023 pour un montant de 2,60 M€ et à un versement à l’ANR de 5,95 M€ selon les termes de la convention de mandat signée le 16 novembre 2023.
 
 <!-- p. 268 -->
-<!-- entete-page: 268 PLR – RAP – Budget général / Budget annexe -->
 
 ##### SOUS-ACTION N° 7, DISPOSITIFS D’AIDE AUX JEUNES SCIENTIFIQUES : 69,72 M€ EN AE et 66,68 M€ EN CP
 
@@ -10227,7 +9982,6 @@ L’IHEST est un établissement public administratif régi par le décret n° 20
 Actions relatives au dialogue entre science, recherche et société L’enveloppe consacrée au dialogue entre science, recherche et société s’élève globalement (dépenses exécutées aux niveaux central ou déconcentrés) à 6,52 M€ en AE et 6,54 M€ en CP. En 2023, l’attribution du label « science avec et pour la société (SAPS) » a concerné 20 projets portés par des sites universitaires labellisés, pour un budget total de 4,58 M€. Accordée pour trois ans et assortie d’une dotation budgétaire annuelle, la labellisation SAPS vise à renforcer la structuration du paysage institutionnel à travers la création d’un réseau partenarial adossé aux sites universitaires et à faciliter le déploiement des politiques publiques en faveur du dialogue entre sciences, recherche et société au cœur des territoires.
 
 <!-- p. 269 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 269 -->
 
 De plus, le MESR soutient les associations qui partagent la culture scientifique et renouvellent le dialogue entre sciences, recherche et société. Ces partenaires associatifs fédèrent à travers la France des chercheurs, des étudiants, des professionnels de la médiation et de l’information scientifique, des acteurs de l’éducation et de la culture et de nombreux bénévoles. En 2023, l’appel à projets destiné à ces associations a permis de financer 25 associations, à hauteur de 0,58 M€. Ces associations sont variées, certaines étant régionales et d’autres d’envergure nationale, les plus grandes employant de 20 à 30 salariés, certaines mobilisant jusqu’à un millier de bénévoles. En complément, pour 1,36 M€, un programme d’actions nationales à fort rayonnement territorial a été financé pour la 32e édition de la Fête de la science (octobre 2023), sur le thème « Sport et science » (en prévision des JOP) :
 
@@ -10257,7 +10011,6 @@ Le montant des crédits votés en LFI 2023 était de 1 225,72 M€ en AE et 960,
 L’écart constaté correspond à la mise en réserve (-60,43 M€ en AE et -47,18 M€ en CP) ainsi qu’à un redéploiement de crédits de -4,00 M€ en provenance des dépenses d’intervention de l’ANR au bénéfice des opérateurs et organismes du P172.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p270-t157 pages=270 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -10295,7 +10048,6 @@ La démarche scientifique porte en soi le besoin de croisements et d’interacti
 S’appuyant sur une expertise approfondie et renouvelée dans chaque domaine, la dynamique interdisciplinaire est ainsi une des grandes caractéristiques de la recherche scientifique du XXIe siècle. Elle répond à la mobilisation de l’ensemble des compétences et outils scientifiques pour contribuer aux réponses aux grands enjeux auxquels notre société est confrontée.
 
 <!-- p. 271 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 271 -->
 
 Le montant des crédits votés en LFI 2023 sur l’action 11 du programme 172 était de 80,73 M€ en AE et en CP, intégralement positionnés sur du titre 3. Les crédits finalement versés en 2023 au titre de cette action s’élèvent à 80,87 M€ en AE et CP, intégralement versés sur du titre 3.
 
@@ -10339,7 +10091,6 @@ La France mène une politique ambitieuse en matière de science ouverte, formali
 Le montant des crédits votés en LFI 2023 sur l’action 12 du programme 172 était de 167,66 M€ en AE et en CP, intégralement positionnés sur du titre 3. Les crédits finalement versés en 2023 au titre de cette action s’élèvent à 167,10 M€ en AE et CP, intégralement versés sur du titre 3.
 
 <!-- p. 272 -->
-<!-- entete-page: 272 PLR – RAP – Budget général / Budget annexe -->
 
 L’exécution est conforme à la LFI après prise en compte de :
 
@@ -10385,7 +10136,6 @@ Le détail par opérateur est le suivant :
 Les infrastructures de recherche sont des outils dont le premier objectif est de mener une recherche d’excellence et d’assurer une mission de service pour une ou plusieurs communautés scientifiques. Ces infrastructures constituent des outils de recherche mutualisés à la frontière des connaissances technologiques et scientifiques. Leur coût de construction et d’exploitation est tel qu’il justifie un processus de décision et de financement concerté au niveau national et éventuellement européen ou international. L’édition 2021 de la Feuille de route stratégique nationale des infrastructures de recherche compte 108 objets labellisés.
 
 <!-- p. 273 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 273 -->
 
 Les infrastructures de recherche faisant l’objet d’un suivi budgétaire particulier sont dorénavant identifiées sous le label IR*.
 
@@ -10435,12 +10185,10 @@ Le détail par opérateur est le suivant :
 - GIP RENATER : 9,90 M€.
 
 <!-- p. 274 -->
-<!-- entete-page: 274 PLR – RAP – Budget général / Budget annexe -->
 
 Les dépenses exécutées en 2023 par les opérateurs pour les IR* de cette action sont indiquées ci-dessous :
 
 <!-- p. 275 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 275 -->
 
 Ce tableau intègre la précision méthodologique inscrite pour la première fois en commentaire du RAP 2014 : " Le tableau rend compte des dépenses supportées par les opérateurs du programme au titre des très grandes infrastructures de recherche dont ils ont la charge ; celles-ci peuvent ne pas correspondre à la part de leur subvention pour charges de service public imputée sur l’action 13." Le présent recensement des dépenses inclut donc les charges complémentaires supportées par l’établissement au titre des infrastructures considérées qui peuvent être financées sur subvention d’État ou sur ressources propres.
 
@@ -10475,7 +10223,6 @@ En 2023, les versements réalisés sont de 38,40 M€ (et ont donc donné lieu �
 - GENCI-Exascale : 19,39 M€ en CP.
 
 <!-- p. 276 -->
-<!-- entete-page: 276 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p276-t167 pages=276 -->
 - **Titre** : ACTION 14 – Moyens généraux et d'appui à la recherche
@@ -10527,7 +10274,6 @@ Les subventions versées aux opérateurs en 2023 au titre des dépenses de fonct
 - IPEV : 0,64 M€ ;
 
 <!-- p. 277 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 277 -->
 
 - INRAE : 202,15 M€ ;
 
@@ -10575,7 +10321,6 @@ L’exécution est conforme à la LFI après prise en compte de :
 - de dépenses non prévues en LFI (-0,44 M€) suite à des appels à contributions des organisations scientifiques internationales, lesquelles sont les LEBM, CEBM, CIRC, HFSPO, légèrement différents de ceux prévus en LFI.
 
 <!-- p. 278 -->
-<!-- entete-page: 278 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p278-t157 pages=278 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -10629,7 +10374,6 @@ Organisations internationales et assimilées :
 <!-- /tableau -->
 
 <!-- p. 279 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 279 -->
 
 Cette action a pour but d’intensifier des recherches fondamentales et appliquées en mathématiques, en sciences et techniques de l’information, en développement technologique, jusqu’à leur application et leur transfert par différents acteurs du monde socio-économique, industriel ou opérationnel.
 
@@ -10676,7 +10420,6 @@ Les subventions versées aux associations en 2023 s’élèvent à 0,63 M€ en 
 - Centre international de mathématiques pures et appliquées (CIMPA) : 0,24 M€.
 
 <!-- p. 280 -->
-<!-- entete-page: 280 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p280-t167 pages=280 -->
 - **Titre** : ACTION 17 – Recherches scientifiques et technologiques dans le domaine de l'énergie
@@ -10713,7 +10456,6 @@ Le montant des crédits votés en LFI 2023 sur l’action 17 du programme 172 é
 <!-- /tableau -->
 
 <!-- p. 281 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 281 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -10762,7 +10504,6 @@ OSI :
 Les crédits de DUNE, ESRF, ESS, E-XFEL, FAIR et ILL ont été versés sous forme de subventions fléchées au CNRS et au CEA. Ceux de EGO-Virgo sont versés uniquement au CNRS.
 
 <!-- p. 282 -->
-<!-- entete-page: 282 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p282-t167 pages=282 -->
 - **Titre** : ACTION 18 – Recherches scientifiques et technologiques dans le domaine de l'environnement
@@ -10800,7 +10541,6 @@ Les crédits finalement versés au titre de cette action en 2023 s’élèvent �
 <!-- /tableau -->
 
 <!-- p. 283 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 283 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -10852,7 +10592,6 @@ IR* internationales :
 Les sciences humaines et sociales (SHS) sont indispensables pour comprendre les enjeux et les évolutions des sociétés ainsi que les relations qu’elles entretiennent avec leur environnement physique et social. Le montant des crédits votés en LFI 2023 sur l’action 19 du programme 172 était de 440,91 M€ en AE et en CP, dont 439,69 M€ positionnés sur le titre 3, catégorie 32, et 1,22 M€ sur le titre 6, catégorie 64. Les crédits finalement versés au titre de cette action s’élèvent à 438,15 M€, dont 436,91 M€ positionnés sur le titre 3, catégorie 32 et 1,24 M€ sur le titre 6, catégorie 64.
 
 <!-- p. 284 -->
-<!-- entete-page: 284 PLR – RAP – Budget général / Budget annexe -->
 
 L’exécution est conforme à la LFI après prise en compte de :
 
@@ -10891,7 +10630,6 @@ Les subventions versées aux opérateurs en 2023 au titre des dépenses de fonct
 Les subventions versées au CEPREMAP en 2023 s’élèvent à 1,24 M€ en AE et 1,17 M€ en CP.
 
 <!-- p. 285 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 285 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -11020,7 +10758,6 @@ Les subventions versées au CEPREMAP en 2023 s’élèvent à 1,24 M€ en AE et
 <!-- /tableau -->
 
 <!-- p. 287 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 287 -->
 
 Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023, leur réalisation 2022 est sans objet. Le tableau ci-dessous récapitule les subventions versées sous forme de SCSP (T3) versés par chaque action du P172 à chacun des opérateurs du P172 et réparties par action du programme.
 
@@ -11031,7 +10768,6 @@ Ce tableau ne comptabilise donc pas :
 -les subventions versées à partir du P172 au profit d’opérateurs rattachés à d’autres programmes.
 
 <!-- p. 288 -->
-<!-- entete-page: 288 PLR – RAP – Budget général / Budget annexe -->
 
 NB 1 : les versements en provenance de l’action 1 financent des dispositifs particuliers, non nécessairement reconductibles d’une année sur l’autre.
 
@@ -11088,7 +10824,6 @@ Le tableau ci-dessous récapitule les contributions et subventions versées en t
 <!-- /tableau -->
 
 <!-- p. 289 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 289 -->
 
 Les tableaux ci-dessous récapitulent les différents mouvements intervenus en gestion 2023 au niveau des actions 02 à 19 du P172.
 
@@ -11179,7 +10914,6 @@ Les tableaux ci-dessous récapitulent les différents mouvements intervenus en g
 <!-- /tableau -->
 
 <!-- p. 291 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 291 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -11241,7 +10975,6 @@ Les tableaux ci-dessous récapitulent les différents mouvements intervenus en g
 <!-- /tableau -->
 
 <!-- p. 292 -->
-<!-- entete-page: 292 PLR – RAP – Budget général / Budget annexe -->
 
 Les mesures de périmètre suivantes sont à prendre en compte :
 
@@ -11274,7 +11007,6 @@ Le schéma d’emplois (à périmètre constant) est donc de +309 ETP.
 Cette évolution est à comparer au schéma d’emplois autorisé pour 2023 : +327 ETP dont +237 ETP en application de la LPR auxquels s’ajoutent +90 ETP spécifiquement pour le CEA.
 
 <!-- p. 293 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 293 -->
 
 ## Opérateurs
 
@@ -11295,7 +11027,6 @@ Accroître la diversité de l’Académie, la mobilisation des académiciens et 
 En 2023, a été mis en place un groupe de travail pour structurer une «  jeune Académie des technologies  » composée de doctorants, post-docs et autres jeunes chercheurs du public ou du privé, élus pour une durée déterminée. Par ailleurs, la ritualisation de soirées-débat (une par mois) sous forme de webinaires a permis une forte mobilisation des académiciens.
 
 <!-- p. 294 -->
-<!-- entete-page: 294 PLR – RAP – Budget général / Budget annexe -->
 
 L’élaboration de deux nouvelles conventions respectivement avec le Commissariat à l’énergie atomique (CEA) et la Direction générale des Entreprises (DGE) a permis la mise à disposition à titre gratuit de deux agents. Parallèlement, l’Académie a mis en place en décembre 2023 pour une durée de 6 mois une mission pour intervenir en direction des acteurs prépondérants que sont, dans le champ des technologies, les entreprises industrielles et les entreprises de service à contenu. Tenant compte des missions de la Fondation de l’Académie des technologies et d’un précédent (le Cénacle), l’ensemble a pour objectif une proposition de valeur aux entreprises. Les modalités de soutien financiers permettent une augmentation des ressources propres de l’Académie sans obérer son indépendance. La stratégie 2023
 
@@ -11314,7 +11045,6 @@ L’Académie fonctionne sur la base du bénévolat de ses membres. Il faut susc
 - Augmenter la diversité de l’Académie Poursuite des efforts de diversité thématiques (en particulier sur les sciences humaines et sociales), de composition et de positionnement (tendre vers la parité, élire des collègues d’autres pays comme membres à part entière ou comme correspondants, créer une « jeune Académie des technologies » composée de doctorants, post-docs et autres jeunes chercheurs du public ou du privé, élus pour une durée déterminée…).
 
 <!-- p. 295 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 295 -->
 
 <!-- tableau id=p295-t217 pages=295 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -11355,7 +11085,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 296 -->
-<!-- entete-page: 296 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p296-t141 pages=296 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -11399,7 +11128,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 297 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 297 -->
 
 <!-- tableau id=p297-t130 pages=297 -->
 - **Unité** : (en milliers d'euros)
@@ -11461,7 +11189,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 298 -->
-<!-- entete-page: 298 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p298-t127 pages=298 -->
 - **Unité** : (en milliers d'euros)
@@ -11515,7 +11242,6 @@ L’adoption en décembre 2020 de la Loi de programmation de la recherche (LPR) 
 - la valorisation des objectifs du développement durable ;
 
 <!-- p. 299 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 299 -->
 
 - la mise en place d’un portail unique des appels à projets ;
 
@@ -11542,7 +11268,6 @@ Les six axes du COP 2021-2025 sont :
 - optimiser le fonctionnement au service de la recherche et des bénéficiaires - Maîtrise des risques, dématérialisation, simplifications.
 
 <!-- p. 300 -->
-<!-- entete-page: 300 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p300-t165 pages=300 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -11590,7 +11315,6 @@ En 2021 et 2022, l’ANR a été en charge de deux mesures du plan de relance :
 - Mesure « Préservation de l’emploi », avec une dotation de 128 M€ en 2021 et 172 M€ en 2022, afin de soutenir le maintien en emploi de personnels de R&D privés ainsi que les jeunes diplômés ou docteurs dont les embauches seraient, au mieux, retardées par la crise et, au pire, supprimées
 
 <!-- p. 301 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 301 -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -11645,7 +11369,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 302 -->
-<!-- entete-page: 302 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p302-t154 pages=302 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -11708,7 +11431,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 303 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 303 -->
 
 <!-- tableau id=p303-t151 pages=303 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -11765,7 +11487,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 (1) La réalisation reprend la présentation du RAP 2022. (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2023.
 
 <!-- p. 304 -->
-<!-- entete-page: 304 PLR – RAP – Budget général / Budget annexe -->
 
 #### OPÉRATEUR BRGM - Bureau de recherches géologiques et minières
 
@@ -11794,7 +11515,6 @@ Par décret du 13 juillet 2023, Mme Catherine LAGNEAU a été nommée Président
 - Axe 3 : Un pilotage de l’établissement engagé au service du développement durable, modernisé et simplifié pour renforcer son modèle économique et ses ressources.
 
 <!-- p. 305 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 305 -->
 
 La légitimité du BRGM repose sur sa capacité à appréhender les enjeux de manière globale et son excellence scientifique laquelle constitue sa priorité et son ambition. La révision de sa stratégie scientifique sera l’occasion de réaffirmer en 2024 la place de la science au cœur de sa stratégie, de son organisation et de son action, au service de l’adaptation et l’atténuation du changement climatique. Un meilleur alignement entre cette stratégie, déclinée en programmes, et ses projets, sera recherché, pour accroître sa cohérence scientifique et son efficacité. Un effort tout particulier sera porté sur une meilleure capitalisation des connaissances existantes et leur utilisation facilitée par les nouvelles sciences de la donnée (IA…) pour développer un modèle cohérent et unifié du sous-sol national indispensable à un meilleur usage des ressources et une meilleure prévention des risques liés au sous-sol.
 
@@ -11860,7 +11580,6 @@ La légitimité du BRGM repose sur sa capacité à appréhender les enjeux de ma
 <!-- /tableau -->
 
 <!-- p. 306 -->
-<!-- entete-page: 306 PLR – RAP – Budget général / Budget annexe -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2023. Leur réalisation 2022 est sans objet.
 
@@ -11879,7 +11598,6 @@ PEPR RECYCLAGE
 PEPR REVIWEE
 
 <!-- p. 307 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 307 -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -11934,7 +11652,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 308 -->
-<!-- entete-page: 308 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p308-t177 pages=308 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -11982,7 +11699,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 La R&D du CEA s’appuie sur un socle de connaissances issues de la recherche fondamentale en sciences de la matière et sciences du vivant, et sur une recherche collaborative avec les grands organismes (CNRS, INSERM, INRIA…) et les universités, menée très souvent au sein d’unités mixtes de recherche implantées sur ses centres. Le CEA est un acteur structurant de la stratégie nationale de recherche et des politiques de site, notamment au sein de l’université Paris-Saclay et de l’université Grenoble Alpes en qualité d’organisme partenaire.
 
 <!-- p. 309 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 309 -->
 
 ##### Action 13 – Grandes infrastructures de recherche
 
@@ -11997,7 +11713,6 @@ Eu-XFEL est un nouveau laser à électrons libres pulsé construit à Hambourg e
 ESS est une source européenne pulsée de neutrons produits par spallation actuellement en cours de construction en Suède, et qui sera la source la plus puissante au monde. Le CEA réalise des contributions en nature pour la construction de l’accélérateur et de cinq grands instruments (diffractomètre et spectromètres). Les cryomodules de l’accélérateur ont été construits à Saclay puis livrés et testés en Suède, mais la livraison de certains instruments a été reportée au premier semestre 2024. Le CEA contribue aux deux spectromètres DREAM et BIFROST qui feront partie des tous premiers instruments en phase de tests hors faisceau en 2025.
 
 <!-- p. 310 -->
-<!-- entete-page: 310 PLR – RAP – Budget général / Budget annexe -->
 
 Jouvence des expériences du LHC. Le CEA accompagne la montée en luminosité du LHC grâce à l’amélioration des détecteurs ATLAS et CMS et au soutien à la R&D accélérateurs et détecteurs au CERN. La prise de données (Run 3) a démarré en juillet 2022 pour une durée de trois ans. Aujourd’hui en phase d’exploitation, le CEA prépare également la seconde phase d’évolution du LHC vers la très haute luminosité (HL-LHC) afin de gagner un facteur 10 sur la statistique des données avec la jouvence des systèmes de détection à l’occasion du prochain arrêt de l’accélérateur en 2026. FAIR (9 pays plus 2 associés) est un projet de construction d’un nouvel accélérateur au GSI (Allemagne) avec les grands instruments associés. L’engagement de la France dans ce projet est conditionné à un financement allemand croisé pour le GANIL. Cet échange offre une opportunité pour le GANIL de se positionner à l’international en complémentarité de FAIR. Les principales contributions du CEA dans FAIR concernent l’accélérateur linéaire, l’aimant GLAD et les dipôles du Super-FRS.
 
@@ -12014,7 +11729,6 @@ Du côté des technologies pour la médecine du futur, le rapprochement avec le 
 Dans le domaine des sciences et techniques de l’information, le CEA est présent sur l’ensemble de la chaîne de valeur – de la microélectronique jusqu’aux applications en passant par l’intégration système – en y incorporant la cybersécurité à chacun de ces niveaux. En préservant les intérêts stratégiques économiques et de souveraineté de la France dans ces domaines et en répondant aux préoccupations sociétales, le CEA contribue à la transition numérique.
 
 <!-- p. 311 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 311 -->
 
 Dans le domaine de la microélectronique, le CEA se positionne en soutien aux industriels français de la filière et en acteur majeur de R&D sur les concepts émergents. L’atteinte prochaine de la taille ultime de la gravure, l’explosion de la consommation électrique des centres de calcul et data-centers et les contraintes en matière de développement durable renforcent le besoin de recherche sur des procédés de fabrication, des architectures de calcul en rupture (empilement 3D, processeurs neuromorphiques, calcul quantique). Pionnier sur de nombreuses technologies microélectroniques (CMOS et mémoires notamment), le CEA prépare les futures briques technologiques matérielles et logicielles de ces nouveaux paradigmes de calcul. En 2023, le CEA a poursuivi le déploiement des recommandations issues de la Mission Numérique avec le déploiement de projets de démonstration (Moonshots) et l’initiation de projets de rupture (BlueSky). Dans le cadre du plan France 2030, le CEA a joué un rôle clé dans la mise en œuvre des Stratégies Nationales du numérique, notamment dans les domaines de la cybersécurité, de l’électronique, de la 5G et des réseaux du futur. Son engagement s’est manifesté à travers sa participation active dans les projets d’excellence et les partenariats d’innovation, consolidant ainsi sa position en tant qu’acteur majeur dans ces initiatives (responsable de plusieurs PEPR).
 
@@ -12027,7 +11741,6 @@ Dans le domaine des systèmes numériques, comprenant l’IA, les systèmes cybe
 En cybersécurité, le CEA a poursuivi ses actions de recherche, dans le cadre de partenariats industriels ou institutionnels, comme les PEPR des stratégies Cybersécurité et Quantique, l’IRT Nanoelec ou le programme Horizon Europe sur la sécurisation du matériel, des logiciels, des données et des réseaux. La nouvelle phase d’exécution du programme PULSE (portant particulièrement sur la cryptographie post-quantique) de l’IRT Nanoelec a officiellement été lancée le premier juillet 2023. Dans le cadre du programme Sécurité globale, les travaux ont porté en 2023 sur les technologies de sécurisation des composants contre les attaques invasives, de nouveaux systèmes avancés de détection d’intrusion réseau basés sur le machine learning, et de nouveaux outils de compilation pour la sécurité logicielle en réponse aux besoins de la DGA en cyberprotection.
 
 <!-- p. 312 -->
-<!-- entete-page: 312 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Action 17 – Recherches scientifiques et technologiques dans le domaine de l’énergie
 
@@ -12048,7 +11761,6 @@ Le CEA est un acteur reconnu de la recherche mondiale sur la fusion par confinem
 La stratégie du CEA en termes d’économie circulaire du carbone s’inscrit dans les objectifs de l’initiative européenne SUNERGY qui propose une feuille de route pour la production de carburants et de produits de synthèse sans recours aux ressources fossiles. Cette ambition passe par des innovations de rupture et une mobilisation de la recherche fondamentale en chimie, physico-chimie et biologie pour comprendre les mécanismes fondamentaux, optimiser et adapter les procédés et dispositifs, dans la perspective de les intégrer dans des systèmes de production, dans une logique de développement durable (analyse de cycle de vie). Elle vise également à concevoir et exploiter les matériaux et procédés innovants (recherche fondamentale pour l’énergie). Les travaux pour le développement d’une cellule photoélectrique à colorant pour la conversion du CO2 en gaz de synthèse ont permis en 2023, pour la première fois de démontrer la faisabilité de la réduction photo-électrochimique du CO2 avec une photocathode à colorant à base de ruthénium et un catalyseur moléculaire au cobalt. Des performances remarquables ont été atteintes permettant notamment d’obtenir des mélanges de gaz de synthèse riches en CO produits dans un électrolyte aqueux.
 
 <!-- p. 313 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 313 -->
 
 ##### Action 18 – Recherches scientifiques et technologiques dans le domaine des sciences de l’environnement
 
@@ -12110,7 +11822,6 @@ Le Laboratoire des sciences du climat et de l’environnement LSCE (CEA, CNRS, U
 <!-- /tableau -->
 
 <!-- p. 314 -->
-<!-- entete-page: 314 PLR – RAP – Budget général / Budget annexe -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2023. Leur réalisation 2022 est sans objet.
 
@@ -12119,7 +11830,6 @@ Précisions concernant les actions réalisées et financées par les crédits du
 11,8 M€ ont été versés en 2023 dans le cadre du plan de relance comme indiqué ci-dessous : 1,9 M€ pour le projet de multirecyclage en REP et 9,9 M€ pour les projets patrimoniaux de rénovation thermique des bâtiments.
 
 <!-- p. 315 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 315 -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -12174,7 +11884,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 316 -->
-<!-- entete-page: 316 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p316-t141 pages=316 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -12234,7 +11943,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 (1) La réalisation reprend la présentation du RAP 2022. (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2023.
 
 <!-- p. 317 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 317 -->
 
 #### OPÉRATEUR CIRAD - Centre de coopération internationale en recherche agronomique pour le développement
 
@@ -12257,7 +11965,6 @@ Une attention renouvelée a été portée aux besoins et attentes de tous ses pa
 Le 12 décembre 2023, le conseil d’administration du CIRAD a adopté le contrat d’objectifs, de moyens et de performance (COMP) entre l’État et l’établissement. Le contrat est d’une durée de 3 ans (2024-2026) afin d’être synchronisé avec la prochaine vague de contractualisation de l’Université de Montpellier (2027-2031).
 
 <!-- p. 318 -->
-<!-- entete-page: 318 PLR – RAP – Budget général / Budget annexe -->
 
 Le CIRAD a poursuivi sa politique de modernisation comme institution et établissement, en progressant notamment sur les sujets environnementaux et climatiques, avec des objectifs ambitieux confirmés par son nouveau contrat d’objectifs. La modernisation des laboratoires s’est poursuivie sans attendre le début des travaux autour du grand plan de réaménagement du site de Lavalette à Montpellier (projet Écosite), en mettant notamment l’accent sur la sécurité au travail. Sur le volet RH, l’établissement s’est doté d’un nouveau système de gestion RH, IRHIS. Il a également signé un nouvel accord sur le handicap.
 
@@ -12301,7 +12008,6 @@ Dans le cadre du plan de sobriété énergétique, le CIRAD a poursuivi avec suc
 <!-- /tableau -->
 
 <!-- p. 319 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 319 -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2023. Leur réalisation 2022 est sans objet.
 
@@ -12332,7 +12038,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 320 -->
-<!-- entete-page: 320 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p320-t141 pages=320 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -12383,7 +12088,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 321 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 321 -->
 
 <!-- tableau id=p321-t151 pages=321 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -12415,7 +12119,6 @@ Le contrat d’objectifs et de performance (COP) 2019-2023 CNRS – État a ét�
 - Politique européenne et internationale Au cours de l’année 2023, le CNRS a renforcé ses actions dans le cadre de la stratégie européenne du CNRS, avec notamment l’objectif d’accroître le volume de projets remportés par la France dans le cadre des programmes européens. Ainsi, après une première vague de recrutements en 2022 de 33 Ingénieurs Projets Européens (IPE), 33 autres IPE ont été recrutés en 2023, cette fois localisés principalement en laboratoire.
 
 <!-- p. 322 -->
-<!-- entete-page: 322 PLR – RAP – Budget général / Budget annexe -->
 
 Au plan international, la Direction Europe et international (DEI) a poursuivi la mise en place des « Centres Internationaux de Recherche » (IRC) avec des institutions de recherche de tout premier plan au niveau mondial. Après l’Université d’Arizona, l’Imperial College London, l’Université de Tokyo ainsi que l’Université de Chicago, ont été engagés en 2023 des IRC avec les universités de Sao Paulo au Brésil, du Witwatersrand, de Toronto et de Sherbrooke. Ces centres appuient la stratégie internationale du CNRS en renforçant ses partenariats stratégiques au niveau institutionnel. En 2023, le CNRS a financé de premiers projets dans le cadre du plan pluriannuel de développement des collaborations scientifiques avec les pays africains, en particulier avec l’Afrique subsaharienne, où la marge de progression en termes de coopérations est la plus importante. Au total, 35 projets ont été sélectionnés pour un financement en 2023 : 13 programmes de recherche conjoints d’une durée de 4 ans, 12 écoles résidentielles de recherche et 10 échanges de chercheurs sur une période d’un an, pour un montant total de 1,750 M€ pour 2023.
 
@@ -12430,7 +12133,6 @@ Par ailleurs, en 2023, le CNRS a été missionné par l’État pour coordonner 
 Enfin, des actions de promotion de la science, comme le lancement de l’année de la physique, ou les communications sur le lancement des Programmes et équipements prioritaires de recherche (PEPR) ont ponctué l’année. De stratégie d’accélération nationale ou exploratoire, les PEPR ont pour but de consolider la position de leadership de la France dans des domaines scientifiques liés à des transformations technologiques, économiques, sociétales, sanitaires ou environnementales jugées prioritaires à l’échelle nationale ou européenne. Le CNRS est aujourd’hui impliqué en tant que pilote ou copilote dans la totalité des PEPR exploratoires et dans les 2/3 de l’ensemble des PEPR, exploratoires ou liés à une stratégie d’accélération.
 
 <!-- p. 323 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 323 -->
 
 ##### Compte rendu d’exécution budgétaire
 
@@ -12471,7 +12173,6 @@ En 2022, le projet de SPSI 2022-2027 a été approuvé par les tutelles et valid
 Par ailleurs, le CNRS continue le déploiement de son SI Patrimoine avec pour objectif l’intégration d’un module « environnemental » permettant une gestion pointue des énergies et fluides et la mise en œuvre d’un système de gestion informatique de la maintenance immobilière (GMOA).
 
 <!-- p. 324 -->
-<!-- entete-page: 324 PLR – RAP – Budget général / Budget annexe -->
 
 Dans le cadre de France relance, 30 opérations immobilières du CNRS ont été sélectionnées en décembre 2020 pour un budget total de 29,50 M€. À fin 2023, les travaux de ces 30 projets financés par France Relance ont été livrés et le CNRS a perçu 23,9 M€ dont 12 M€ au titre de 2023. Le solde des décaissements devrait intervenir en 2024 avec la production des dernières factures.
 
@@ -12588,12 +12289,10 @@ Après avoir bénéficié du Plan « résilience » à hauteur de 1,6 M€ en 20
 <!-- /tableau -->
 
 <!-- p. 326 -->
-<!-- entete-page: 326 PLR – RAP – Budget général / Budget annexe -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2023. Leur réalisation 2022 est sans objet. Cf. le paragraphe consacré au SPSI dans les faits marquants de 2023
 
 <!-- p. 327 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 327 -->
 
 ##### AUTORISATIONS BUDGÉTAIRES DE L’EPST
 
@@ -12648,7 +12347,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 328 -->
-<!-- entete-page: 328 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p328-t144 pages=328 -->
 - **Titre** : DÉPENSES ET RECETTES DE L'EPST
@@ -12710,7 +12408,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 329 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 329 -->
 
 <!-- tableau id=p329-t127 pages=329 -->
 - **Unité** : (en milliers d'euros)
@@ -12752,7 +12449,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 Le GIP Genopole poursuit le développement de ses activités en s’inscrivant notamment dans le cadre du contrat d’objectifs et de moyens signé en mars 2021 entre le GIP et la Région Île-de-France, pour une durée de trois ans, avec pour ambition de faire de Genopole un des premiers campus mondiaux pour l’excellence scientifique et la transformation de la recherche en modèle industriel et économique. Ce contrat d’objectifs et de moyens prenant fin au 31 décembre 2023, un travail a été mené courant 2023 avec la Région Île-de-France en vue de son renouvellement pour une nouvelle période de 3 ans, de 2024 à 2026. Le nouveau contrat a été approuvé par les instances délibérantes de Genopole et de la Région respectivement en juin et novembre 2023, permettant de consolider les orientations stratégiques de Genopole et de réaffirmer le soutien financier de la Région.
 
 <!-- p. 330 -->
-<!-- entete-page: 330 PLR – RAP – Budget général / Budget annexe -->
 
 Genopole a par ailleurs signé en décembre 2023 une convention de partenariat avec l’Université Paris-Saclay, visant à renforcer leur collaboration et à promouvoir l’avancement scientifique et technologique dans les domaines de la santé et de l’environnement. Ce partenariat a pour ambition de faciliter le développement des projets de recherche collaboratifs novateurs, de renforcer les compétences et le savoir-faire en biotechnologies par la création de formations pour les étudiants et chercheurs et de soutenir les entreprises innovantes dans leur développement. Le GIP a également renforcé son partenariat avec la Chambre de commerce et d’industrie de l’Essonne (CCIE), avec laquelle une collaboration a été mise en place depuis plus de 20 ans afin d’encourager la création, l’accueil et le développement d’entreprises dans les champs d’activité couverts par Genopole. Cette collaboration a notamment donné lieu à la création, avec l’aide des collectivités territoriales, de la « Pépinière Genopole Entreprises ». La CCIE est devenue membre associé du GIP en octobre 2023.
 
@@ -12779,7 +12475,6 @@ Genopole a par ailleurs axé en 2023 ses activités en particulier sur : L’ada
 - La poursuite du soutien aux équipes de recherche, tant des laboratoires académiques que des entreprises, par le financement de moyens humains et d’équipements (dispositif ATIGE, projet européen COFUND – ApogeeBio),
 
 <!-- p. 331 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 331 -->
 
 - La continuité du soutien à la recherche translationnelle et aux projets structurants avec le CHSF :
 
@@ -12811,7 +12506,6 @@ Il est à noter également que le projet de réalisation et mise en exploitation
 <!-- /tableau -->
 
 <!-- p. 332 -->
-<!-- entete-page: 332 PLR – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -12866,7 +12560,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 333 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 333 -->
 
 <!-- tableau id=p333-t141 pages=333 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -12920,7 +12613,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 (1) La réalisation reprend la présentation du RAP 2022. (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2023.
 
 <!-- p. 334 -->
-<!-- entete-page: 334 PLR – RAP – Budget général / Budget annexe -->
 
 #### OPÉRATEUR IFREMER - Institut français de recherche pour l'exploitation de la mer
 
@@ -12945,7 +12637,6 @@ Reconnu dans le monde entier comme l’un des tout premiers instituts en science
 Le projet de l’Institut à l’horizon 2030 a été présenté en conseil d’administration en juin 2018. Il est structuré autour de quatre ambitions résumées dans les items : « être un acteur en prise avec la société », « comprendre et prévoir l’évolution de l’océan à l’horizon 2100, en consolidant le cercle vertueux entre la recherche, l’expertise en appui aux politiques publiques et l’innovation », « être un moteur de l’innovation », « être un catalyseur pour les sciences et technologies marines ». Sa déclinaison dans un contrat d’objectifs et de performances 2019-2023 a été approuvée par le conseil d’administration en 2019 et signée le 8 juin 2020.
 
 <!-- p. 335 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 335 -->
 
 ##### Faits marquants 2023
 
@@ -12986,7 +12677,6 @@ Toutefois, l’activité dans son ensemble est restée plutôt soutenue avec :
 - le renouvellement et la signature de nouvelles coopérations avec les instituts américains NOAA et Woods Hole Oceanographic Institution, et néo-zélandais Cawthron ;
 
 <!-- p. 336 -->
-<!-- entete-page: 336 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p336-t165 pages=336-337 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -13040,7 +12730,6 @@ Toutefois, l’activité dans son ensemble est restée plutôt soutenue avec :
 <!-- /tableau -->
 
 <!-- p. 337 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 337 -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2023. Leur réalisation 2022 est sans objet.
 
@@ -13088,7 +12777,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 338 -->
-<!-- entete-page: 338 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p338-t141 pages=338 -->
 - **Titre** : TRÉSORERIE
@@ -13156,7 +12844,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 339 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 339 -->
 
 <!-- tableau id=p339-t150 pages=339 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -13211,7 +12898,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 (1) La réalisation reprend la présentation du RAP 2022. (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2023.
 
 <!-- p. 340 -->
-<!-- entete-page: 340 PLR – RAP – Budget général / Budget annexe -->
 
 #### OPÉRATEUR IHEST - Institut des Hautes Etudes pour la Science et la Technologie
 
@@ -13228,7 +12914,6 @@ Les missions de l’IHEST sont restées identiques. L’IHEST assure une mission
 Outre la préparation de la transformation statutaire de l’institut, l’année 2023 a notamment été consacrée à la poursuite des travaux de l’IHEST notamment la mise en œuvre de ses orientations stratégiques et de ses axes prioritaires de développement et de fonctionnement définis dans son plan stratégique pour la période 2020-2024 ainsi que dans son contrat d’objectifs et de performance conclu pour la période 2020-2024. Dans ce cadre, 2023 a été la première année de refonte de l’organisation du cycle national de formation des auditeurs de l’IHEST. Sur la thématique « Individus, entreprises, territoires : habitabilité de la Terre et nouveaux modèles de société », l’institut a fait évoluer l’économie générale de ce cycle. Le planning des sessions a été allégé et resserré sur le premier semestre, de janvier à juillet. Le travail personnel a été pris en compte dans le décompte de jours de formation. Un séminaire de bilan a été inséré six mois après la fin du cycle, soit en décembre 2023. Enfin, le cycle a été complété par une évaluation des employeurs six mois après la fin du cycle. Les auditeurs et auditrices qui le souhaitaient ont, en outre, eu la possibilité d’obtenir la certification de la compétence « Utiliser la démarche scientifique dans la prise de décision », reconnue par France Compétences, le cycle étant éligible à la mobilisation, pour les auditeurs, de leur compte personnel de formation (CPF). Un bilan de cette nouvelle organisation du cycle a permis de constater le succès de ce format. En juin 2023, l’IHEST et la Banque des Territoire ont en outre organisé un séminaire thématique, sur la question des territoires face à la pénurie d’eau. Lors de ce séminaire, des scientifiques, des industriels, des professionnels de la gestion de l’eau ou encore des agriculteurs, ont pu apporter un éclairage pour réfléchir, ensemble, à une gestion durable et sobre de l’eau. Désormais accessible en podcast, ce séminaire enrichit les nombreuses ressources que l’institut met à disposition de tous les publics sur son site Internet.
 
 <!-- p. 341 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 341 -->
 
 <!-- tableau id=p341-t165 pages=341 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -13270,7 +12955,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 342 -->
-<!-- entete-page: 342 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p342-t141 pages=342 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -13314,7 +12998,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 343 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 343 -->
 
 <!-- tableau id=p343-t130 pages=343 -->
 - **Unité** : (en milliers d'euros)
@@ -13376,7 +13059,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 344 -->
-<!-- entete-page: 344 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p344-t127 pages=344 -->
 - **Unité** : (en milliers d'euros)
@@ -13420,7 +13102,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 Fondé en 1945, l’Institut National d’Études Démographiques (INED) est un établissement public à caractère scientifique et technologique (EPST) ayant pour missions l’étude des populations sous tous leurs aspects, la diffusion des connaissances produites dans ces domaines et la formation à la recherche par la recherche. Régi par les articles R.327-1 à R. 327-18 du code de la recherche, l’INED, placé sous la tutelle conjointe du ministre chargé des affaires sociales et du ministre chargé de la recherche (MESR), est un acteur majeur de la recherche en sciences de la population, tant au niveau national qu’international.
 
 <!-- p. 345 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 345 -->
 
 L’appartenance disciplinaire des chercheur·e·s de l’Ined est variée : démographie bien sûr mais aussi sociologie, économie, histoire, géographie, statistique ou épidémiologie. Les travaux menés visent en particulier à décrire et à comprendre les changements à l’œuvre au sein des populations en termes de fécondité, d’unions (formation et dissolution), de mobilités, de migrations et de mortalité. Ils étudient notamment les questions ayant trait aux rapports de genre, aux équilibres entre les générations, aux inégalités sociales ou géographiques ou encore aux liens entre population et environnement. Une part importante de la recherche porte sur la France mais le recours à la comparaison internationale est très fréquent. De nombreux travaux s’intéressent par ailleurs à d’autres aires géographiques. L’INED a ainsi une longue tradition de recherches sur les Suds. Gouvernance et pilotage stratégique
 
@@ -13437,7 +13118,6 @@ L’INED joue un rôle de premier plan dans la conception de grandes enquêtes a
 L’INED dispose de deux infrastructures d’enquêtes pluridisciplinaires et est partenaire de deux infrastructures européennes inscrites sur la feuille de route du European Strategy Forum on research infrastructure (ESFRI). Il s’agit du Programme Generations and Gender Programme (GGP) qui vise à mieux comprendre comment les rapports de genre et les relations entre les générations interagissent avec les parcours familiaux et de la première cohorte d’enfants européenne GUIDE (Growing Up in Digital Europe) -Eurocohort. Le projet LifeObs (Observatoire français des parcours de vie), lauréat du programme « Équipements structurants pour la recherche » (Équipex+) du PIA3, est financé pour 8 ans depuis février 2021. Cette infrastructure de recherche permettra de développer un programme d’enquêtes longitudinales innovantes sur les comportements familiaux. Sept grandes enquêtes nationales représentatives, qui couvrent toutes les étapes du cycle de vie, de l’enfance à la vieillesse, sont concernées. Le projet associe des équipes des universités, du CNRS et de la statistique publique (Insee). Enfin, l’INED héberge depuis 2011 une infrastructure d’enquêtes pluridisciplinaires, en association avec l’INSERM et l’Établissement français du sang
 
 <!-- p. 346 -->
-<!-- entete-page: 346 PLR – RAP – Budget général / Budget annexe -->
 
 (EFS) : l’étude longitudinale française depuis l’enfance (Élfe) consacrée au suivi des enfants. Il s’agit de la première cohorte française en la matière, elle est constituée de 18 000 enfants nés en France métropolitaine en 2011, soit 1 enfant sur 50 nés cette année-là, et aborde les multiples aspects de leur vie sous l’angle des sciences sociales, de la santé et de l’environnement
 
@@ -13473,7 +13153,6 @@ L’INED se distingue par une production éditoriale riche. Les Éditions de l�
 <!-- /tableau -->
 
 <!-- p. 347 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 347 -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2023. Leur réalisation 2022 est sans objet.
 
@@ -13504,7 +13183,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 348 -->
-<!-- entete-page: 348 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p348-t141 pages=348 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -13537,7 +13215,6 @@ La capacité d’autofinancement de 1 044 k€ ne permet pas de couvrir l’int�
 La trésorerie de l’établissement est en progression de +777 k€. Elle est principalement alimentée par des encaissements de recettes fléchées (+1 721 k€ de trésorerie fléchée ; -943 k€ de trésorerie non fléchée). L’écart entre la prévision et l’exécution s’explique par l’écart d’évaluation du résultat comptable, déficitaire en prévision et finalement bénéficiaire en exécution.
 
 <!-- p. 349 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 349 -->
 
 <!-- tableau id=p349-t154 pages=349 -->
 - **Titre** : DÉPENSES ET RECETTES DE L'EPST
@@ -13584,7 +13261,6 @@ Après BR, le taux d’exécution global en AE et en CP est respectivement de 98
 La baisse des AE comme des CP par rapport aux prévisions initiales s’explique essentiellement par une revue des projections des dépenses sur les recettes fléchées. Le niveau des recettes 2023 (26 581 k€) est en hausse par rapport à la prévision du budget initial 2023 avec un taux d’exécution à 103 %. Cette augmentation provient pour l’essentiel de versements ANR au titre de nouvelles conventions signées en cours d’année 2023 pour 803 k€.
 
 <!-- p. 350 -->
-<!-- entete-page: 350 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p350-t151 pages=350 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -13639,7 +13315,6 @@ La baisse des AE comme des CP par rapport aux prévisions initiales s’explique
 <!-- /tableau -->
 
 <!-- p. 351 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 351 -->
 
 Réalisation 2022
 
@@ -13672,7 +13347,6 @@ L’Institut national de recherche pour l’agriculture, l’alimentation et l�
 Leader mondial de la recherche sur l’agriculture, l’alimentation et l’environnement, INRAE produit des connaissances pour relever les défis mondiaux, à savoir le changement climatique, l’insécurité alimentaire et la perte de biodiversité. Pour réaliser les transitions agroécologiques, nutritionnelles et énergétiques indispensables pour surmonter ces défis, INRAE se caractérise par un solide ancrage territorial, favorisant les transferts vers le monde économique et le développement territorial. Grâce à son approche intégrée, INRAE est en mesure de développer des solutions aux applications multiples. Avec 75 % de ses effectifs implantés en province sur plus de 110 sites, rattachés à 18 centres de recherche, l’institut est présent dans la quasi-totalité des régions françaises, y compris Outre-mer.
 
 <!-- p. 352 -->
-<!-- entete-page: 352 PLR – RAP – Budget général / Budget annexe -->
 
 Organisées en 10 méta-programmes, 14 départements scientifiques et 272 unités de recherche, de service et expérimentales, les équipes d’INRAE sont impliquées dans des projets de recherche sur des enjeux européens ou internationaux tels que la sécurité alimentaire, l’adaptation de l’agriculture aux changements climatiques, la biodiversité et la gestion adaptative des ressources dans les territoires. L’institut s’appuie sur un dispositif d’infrastructures de recherche et d’unités expérimentales unique en Europe. Fort de 12 000 collaborateurs, et de 1,2 milliard d’euros de budget, INRAE souhaite renforcer ses engagements en s’appuyant toujours plus sur une démarche de responsabilité sociale et environnementale (RSE). INRAE a obtenu le label « HR Excellence in Research » de la Commission européenne et a été le premier organisme de recherche à obtenir, en 2020, la double labellisation Égalité et Diversité de l’AFNOR.
 
@@ -13695,7 +13369,6 @@ L’ensemble de ces ambitions est décliné au sein du contrat d’objectifs de 
 - Axe 2 : renforcer l’impact en plaçant la science, l’innovation et l’expertise au cœur des relations avec la société ;
 
 <!-- p. 353 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 353 -->
 
 - Axe 3 : affirmer le lien enseignement supérieur / recherche / innovation au niveau national et dans les sites universitaires en France, et être un leader dans les partenariats européens et internationaux ;
 
@@ -13806,7 +13479,6 @@ L’exercice 2023 a également été marqué par :
 <!-- /tableau -->
 
 <!-- p. 355 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 355 -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2023. Leur réalisation 2022 est sans objet.
 
@@ -13815,7 +13487,6 @@ Précisions concernant les actions réalisées et financées par les crédits du
 Dans le cadre du plan de relance « Préservation de l’emploi R&D » visant à renforcer les liens entre la recherche publique et les entreprises tout en préservant les compétences en R&D, INRAE a signé avec l’ANR en juin 2021 une convention de financement à hauteur de 2,9 M€, sur la base d’un potentiel de 50 emplois. L’établissement a perçu 834 k€ en 2023, soit au total 2 354 k€ depuis la mise en œuvre de cette mesure.
 
 <!-- p. 356 -->
-<!-- entete-page: 356 PLR – RAP – Budget général / Budget annexe -->
 
 ##### AUTORISATIONS BUDGÉTAIRES DE L’EPST
 
@@ -13870,7 +13541,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 357 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 357 -->
 
 <!-- tableau id=p357-t154 pages=357 -->
 - **Titre** : DÉPENSES ET RECETTES DE L'EPST
@@ -13932,7 +13602,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 358 -->
-<!-- entete-page: 358 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p358-t127 pages=358 -->
 - **Unité** : (en milliers d'euros)
@@ -13978,7 +13647,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 Régi par les articles R 326-1 à R 326-18 du code de la recherche (dont la partie règlementaire est entrée en vigueur au 1er janvier 2024 entraînant l’abrogation du précédent décret n° 85 831 du 2 août 1985 modifié par le décret n° 2014 801 du 16 juillet 2014), Institut national de recherche en informatique et en automatique (Inria), est un établissement public à caractère scientifique et technologique placé sous la tutelle des ministères chargés de la recherche et de l’industrie. Inria agit dans les domaines des sciences et technologies du numérique et de leurs usages, comme par exemple la santé numérique. La caractéristique d’Inria est de reposer sur un modèle organisationnel agile, bien adapté à la dynamique du numérique : le projet. Parmi les projets qu’opère Inria, on peut distinguer les équipes-projets de recherche (près de 230), les projets de créations de startup (une quarantaine), les projets-pilotes conjoints avec des partenaires publics et les projets d’infrastructures technologiques (une vingtaine). En particulier, une équipe-projet de recherche rassemble classiquement de 10 à 30 personnes autour de quelques scientifiques permanents et d’une feuille de route de recherche et d’innovation. Elle est créée pour une durée courte (quatre ans, renouvelée en moyenne une fois) et évaluée tous les quatre ans dans le cadre d’une évaluation nationale de son domaine de recherche. Ce modèle, éprouvé depuis plus de 50 ans, favorise la prise de risque scientifique, notamment à travers l’interdisciplinarité, et privilégie l’impact, que ce soit à travers le développement de technologies, qui sont souvent au cœur de l’activité scientifique, les partenariats industriels ou les démarches entrepreneuriales. Inria peut être vu comme une infrastructure de recherche et d’innovation dans le numérique, opérant un « portefeuille » de 300 projets dédiés à l’impact de la recherche publique, dont 220 équipes-projets (pour l’essentiel communes avec les grandes universités, souvent avec d’autres organismes de recherche, parfois avec des entreprises du tissu industriel national). Les activités sont menées au sein des neuf Centres Inria (Centre Inria de Paris, Centre Inria de Saclay, Centre Inria de l’Université de Lille, Centre Inria de l’Université de Rennes, Centre Inria de l’Université de Bordeaux, Centre Inria de l’Université Grenoble Alpes, Centre Inria de l’Université de Lorraine, Centre Inria de Lyon) auxquels s’ajoute l’Antenne Inria de l’Université de Montpellier.
 
 <!-- p. 359 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 359 -->
 
 2023 a été l’année de la fin du cycle de création des « Centres Inria de l’Université » et de la montée en puissance des organes de gouvernance associés, parachevant le rapprochement avec les universités entamé en 2021. 10 accords de création de « Centre Inria de l’Université » structurent les interactions entre Inria et ses universités partenaires.
 
@@ -13991,7 +13659,6 @@ Stratégie et mise en œuvre L’année 2023 qui marque la dernière année d’
 Enfin, le Contrat d’objectif et de performance d’Inria prenant fin en 2023, 2024 sera marquée par le démarrage d’un nouveau cycle stratégique, et l’établissement d’un nouveau contrat (contrat d’objectifs de moyens et de performance) avec l’État pour les années 2024 à 2028, sur la base de l’évaluation menée par le HCERES.
 
 <!-- p. 360 -->
-<!-- entete-page: 360 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p360-t150 pages=360 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -14028,7 +13695,6 @@ Enfin, le Contrat d’objectif et de performance d’Inria prenant fin en 2023, 
 <!-- /tableau -->
 
 <!-- p. 361 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 361 -->
 
 ##### AUTORISATIONS BUDGÉTAIRES DE L’EPST
 
@@ -14083,7 +13749,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 362 -->
-<!-- entete-page: 362 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p362-t144 pages=362 -->
 - **Titre** : DÉPENSES ET RECETTES DE L'EPST
@@ -14145,7 +13810,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 363 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 363 -->
 
 <!-- tableau id=p363-t127 pages=363 -->
 - **Unité** : (en milliers d'euros)
@@ -14195,7 +13859,6 @@ L’Inserm est entièrement dédié à la recherche biologique, médicale et à 
 La mission première de l’Inserm est ainsi de faciliter les échanges entre la recherche fondamentale, la recherche clinique, la recherche thérapeutique ou diagnostique et la recherche en santé publique.
 
 <!-- p. 364 -->
-<!-- entete-page: 364 PLR – RAP – Budget général / Budget annexe -->
 
 L’Inserm joue également un rôle stratégique dans le progrès des connaissances sur le vivant et les maladies ainsi que leur diffusion agissant de ce fait, pour et avec la société.
 
@@ -14214,7 +13877,6 @@ L’Inserm a également été retenu pour coordonner 4 Programmes et équipement
 L’effet du renforcement du dispositif d’accompagnement des équipes de recherche pour déposer aux appels à projets de la Commission européenne s’est par ailleurs fortement fait sentir en 2023 avec une progression de +34 % du nombre de contrats signés et le doublement des financements acquis (70 M€ signés en 2023 contre 36 M€ en 2022).
 
 <!-- p. 365 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 365 -->
 
 <!-- tableau id=p365-t165 pages=365-366 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -14266,7 +13928,6 @@ L’effet du renforcement du dispositif d’accompagnement des équipes de reche
 <!-- /tableau -->
 
 <!-- p. 366 -->
-<!-- entete-page: 366 PLR – RAP – Budget général / Budget annexe -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2023. Leur réalisation 2022 est sans objet.
 
@@ -14297,7 +13958,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 367 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 367 -->
 
 <!-- tableau id=p367-t141 pages=367 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -14352,7 +14012,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 368 -->
-<!-- entete-page: 368 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p368-t130 pages=368 -->
 - **Unité** : (en milliers d'euros)
@@ -14406,7 +14065,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 369 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 369 -->
 
 <!-- tableau id=p369-t151 pages=369 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -14442,7 +14100,6 @@ L’année 2023 a également été marquée par le renforcement des équipes des
 En Septembre 2023, le gouvernement Italien a annoncé son intention de financer la rénovation de la station franco-italienne de 15 M€ et aurait dévolu 7 M€ de crédits à ce plan co-signé par les deux pays en 2020. La France devrait doter le budget de l’institut de 15 M€ pour honorer la réciprocité d’investissement en 2024.
 
 <!-- p. 370 -->
-<!-- entete-page: 370 PLR – RAP – Budget général / Budget annexe -->
 
 À l’occasion de la réunion de « l’appel de Paris pour les glaciers et les pôles », en clôture du One Planet-Polar Summit, le 10 novembre 2023, le Président de la République a annoncé que la France investira 1 milliard d’euros jusqu’en 2030. Les stations de recherche Dumont d’Urville et Concordia seront respectivement reconstruites ou rénovées en tenant compte des meilleurs standards environnementaux.
 
@@ -14493,7 +14150,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 371 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 371 -->
 
 <!-- tableau id=p371-t141 pages=371 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -14538,7 +14194,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 372 -->
-<!-- entete-page: 372 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p372-t130 pages=372 -->
 - **Unité** : (en milliers d'euros)
@@ -14602,7 +14257,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 373 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 373 -->
 
 <!-- tableau id=p373-t127 pages=373 -->
 - **Unité** : (en milliers d'euros)
@@ -14646,7 +14300,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 Régi par les articles R. 325-1 à R. 325-26 du code de la recherche (dont la partie règlementaire est entrée en vigueur au 1er janvier 2024, l’Institut de recherche pour le développement (IRD) est un établissement public à caractère scientifique et technologique placé sous la double tutelle des ministères de l’Enseignement supérieur, de la Recherche (MESR) et de l’Europe et des Affaires étrangères (MEAE). Organisme pluridisciplinaire reconnu internationalement, l’IRD travaille principalement en partenariat avec les pays méditerranéens et intertropicaux. Il porte, par sa présence dans une cinquantaine de pays, une démarche originale de recherche, d’expertise, de formation et de partage des savoirs au bénéfice des territoires et pays qui font de la science et de l’innovation un des premiers leviers de leur développement.
 
 <!-- p. 374 -->
-<!-- entete-page: 374 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Gouvernance et pilotage stratégique
 
@@ -14711,7 +14364,6 @@ L’année 2023 a, parallèlement, été marquée par la mise à jour de son Pla
 <!-- /tableau -->
 
 <!-- p. 375 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 375 -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2023. Leur réalisation 2022 est sans objet.
 
@@ -14720,7 +14372,6 @@ Précisions concernant les actions réalisées et financées par les crédits du
 L’IRD bénéficie d’un financement issu du Plan France Relance pour la rénovation énergétique des bâtiments en Nouvelle-Calédonie. Initiée fin 2021 pour un montant de 9,540 M€, l’opération atteint, fin 2023, un niveau d’exécution à 9,322 M€ en AE, 6,424 M€ en CP et 5,742 M€ en recettes. Pour l’année 2023, uniquement, l’exécution est de 0,521 M€ en AE, 3,179 M€ en CP et 3 M€ en recettes.
 
 <!-- p. 376 -->
-<!-- entete-page: 376 PLR – RAP – Budget général / Budget annexe -->
 
 ##### AUTORISATIONS BUDGÉTAIRES DE L’EPST
 
@@ -14775,7 +14426,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 377 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 377 -->
 
 <!-- tableau id=p377-t154 pages=377 -->
 - **Titre** : DÉPENSES ET RECETTES DE L'EPST
@@ -14837,7 +14487,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 378 -->
-<!-- entete-page: 378 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p378-t127 pages=378 -->
 - **Unité** : (en milliers d'euros)
@@ -14879,7 +14528,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 # PROGRAMME 193 : Recherche spatiale
 
 <!-- p. 380 -->
-<!-- entete-page: 380 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -14900,7 +14548,6 @@ Dans le domaine des télécommunications spatiales, l’année 2023 a été marq
 Par ailleurs, l’année 2023 a permis la finalisation des travaux de mise à jour des textes réglementaires associés à la loi sur les opérations spatiales (LOS) et de poursuivre ainsi l’évolution du cadre juridique des activités spatiales en France. L’adoption de la loi de programmation militaire (LPM) au 1er août 2023 a permis d’introduire dans le champ d’application de la LOS les constellations de satellites et les cas de retours d’étages contrôlés. Cette évolution réglementaire a été l’opportunité d’intégrer dans le champ de la LOS des activités nouvelles apparues avec le développement du New Space maintenant l’attractivité du cadre juridique français. Elle intègre en particulier les activités de service en orbite, la possibilité d’extension de mission, des exigences en termes de cybersécurité et actualise les contraintes imposées en matière de durabilité des activités spatiales.
 
 <!-- p. 381 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 381 -->
 
 Le CNES, principal opérateur, continue de jouer un rôle décisif dans la mise en œuvre de la politique spatiale en s’appuyant sur la sécurité budgétaire établie par la loi de programmation de la recherche et les objectifs fixés par le contrat d’objectif et de performance (COP) établi pour la période 2022/2025. Dans ce cadre, il participe activement à la mise en œuvre du plan France 2030 et a déjà lancé dix appels d’offres pour des solutions spatiales répondant efficacement aux besoins des utilisateurs publics civils et militaires. Le COSPACE, comité de concertation État- Industrie a été relancé et fédère l’ensemble de l’écosystème national des acteurs de la recherche à l’aval. ConnectbyCNES continue par ailleurs de dynamiser les usages du spatial et de servir de relai auprès des nouveaux entrants. En lien avec l’Agenda 2030 de l’ONU et les priorités des ministères de tutelle, le CNES a élaboré une stratégie RSE pour répondre de manière globale et cohérente aux enjeux du développement durable. Il s’agit d’une démarche volontariste qui met l’accent sur des objectifs ciblés et concrets : insertion de clauses environnementales dans les contrats d’achats, création d’une commission de durabilité ou politique de réduction de l’empreinte carbone.
 
@@ -14929,7 +14576,6 @@ Enfin, la France via le CNES soutient et participe à une coopération scientifi
 ##### INDICATEUR 3.2 : Accompagnement des start-up
 
 <!-- p. 382 -->
-<!-- entete-page: 382 PLR – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -14969,7 +14615,6 @@ La reconnaissance scientifique est mesurée par l’impact (MNCS) des publicatio
 Tous les indicateurs sont calculés en compte fractionnaire, c’est-à-dire en tenant compte du nombre d’adresses d’affiliation figurant sur chaque publication. Par exemple, une publication qui a trois adresses différentes, deux en France et une en Allemagne, contribuera à la production française à hauteur de 2/3 et à la production allemande à hauteur de 1/3.
 
 <!-- p. 383 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 383 -->
 
 Afin de lisser les variations liées à l’évolution des supports de publications référencés dans chaque discipline, l’indicateur est calculé en moyenne triennale glissante : la valeur indiquée en année n est alors la moyenne des valeurs constatées en n, n-1 et n-2.
 
@@ -15006,7 +14651,6 @@ Sources des données  : CNES
 La base des données est le plan à moyen terme (PMT) multilatéral du CNES. On entend par projets européens les projets auxquels contribuent des organisations européennes (ESA, EUMETSAT, Union européenne, etc.) ou des États européens (Italie, Allemagne, Belgique, Suède, etc.). Les prévisions sont basées sur la programmation du CNES et sur une extrapolation pour les budgets de l’ESA, de l’UE et des États membres.
 
 <!-- p. 384 -->
-<!-- entete-page: 384 PLR – RAP – Budget général / Budget annexe -->
 
 Mode de calcul :
 
@@ -15029,7 +14673,6 @@ La participation française aux équipes scientifiques des missions du programme
 Le résultat du troisième sous-indicateur en 2023 est calculé en intégrant les données disponibles depuis le début du MFF en 2021. La valeur 2022 a ainsi été corrigée des dernières informations obtenues mi-2023 de la part de la Commission européenne, alors que la valeur reste provisoire sur 2023, s’entendant pour l’instant hors taux de retour pour les acteurs français sur GALILEO et hors opérations EGNOS. La performance sur les trois premières années est à nouveau excellente avec près de 32 % de retour en France. La stabilité de ce sous-indicateur entre 2022 et 2023 cache toutefois un excellent résultat sur le programme Horizon Europe avec près de 28 % des appels d’offre sur 2023, contre un taux de retour d’environ 20 % sur le MFF 2014-2020, plaçant à nouveau la France en tête des bénéficiaires de ce programme de recherche. Les résultats sur les programmes COPERNICUS et GALILEO sont quasiment similaires et permettent d’obtenir cette excellente moyenne tous programmes spatiaux européens confondu. Ces résultats reflètent la compétence et la compétitivité de l’écosystème spatial français, qui lui permettent de saisir les opportunités au niveau européen et plus généralement à l’export.
 
 <!-- p. 385 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 385 -->
 
 #### OBJECTIF 2 – Garantir à la France la maîtrise des technologies spatiales et un accès à l'espace autonome, compétitif et fiable
 
@@ -15079,7 +14722,6 @@ Les données considérées sont celles présentées au Conseil d’Administratio
 Les performances de coûts et délais des principaux projets en développement continuent de revenir à une situation plus habituelle, après la dégradation vécue en 2021 en particulier suite aux impacts de la crise COVID. Ces résultats sont mêmes excellents, avec des projets novateurs en fin de développement comme JUICE ou EUCLID (tous deux lancés en 2023) qui tiennent leurs coûts à achèvement et leurs jalons calendaires ou font même mieux. Certaines évolutions de calendrier de réalisation ne sont pas dues au management de projet du CNES mais à une recherche de créneau de lancement européen, étant donné les difficultés actuellement vécues sur Ariane 6 et Vega-C, ou aux coopérants comme sur CALLISTO avec un accord avec DLR et JAXA qui a tardé à se remettre en place.
 
 <!-- p. 386 -->
-<!-- entete-page: 386 PLR – RAP – Budget général / Budget annexe -->
 
 Comme l’année dernière, les principaux contributeurs pénalisant ces résultats, au demeurant excellents en termes de programmation des activités, sont les projets d’avant-garde Microcarb et IASI-NG, qui ont connu des difficultés techniques. Le satellite Microcarb est à présent prêt au lancement et un premier modèle de vol du sondeur Atmosphérique a été livré à EUMETSAT pour intégration sur le satellite de météorologie opérationnelle METOP-SG1.
 
@@ -15123,7 +14765,6 @@ Trois lancements ont été réalisés avec succès sur l’exercice 2023 d’Ari
 Le coût du kilogramme lancé (indicateur 2.2) est supérieur à celui de 2022. Il s’explique par des missions institutionnelles dont la mission non standard JUICE et l’effet du support à l’exploitation sur une cadence plus faible.
 
 <!-- p. 387 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 387 -->
 
 La contribution française sur le programme Ariane 6 et les décaissements réalisés par année depuis 2015 sont retracés dans le tableau ci-dessous :
 
@@ -15160,7 +14801,6 @@ L’indicateur mesure la compétitivité de l’offre spatiale française, mais 
 Les résultats estimés pour cette année, dans l’attente de la publication des chiffres 2023 (* étude EUROSPACE pour le GIFAS publiée à l’été), devraient être stables ou en légère baisse par rapport à ceux de 2022. Sur le marché des lancements, en période de transition entre Ariane 5 et Ariane 6 ainsi qu’entre Vega et Vega-C, Arianespace a été durement touché par les conséquences de la guerre en Ukraine et l’arrêt des lancements de Soyouz depuis le Centre spatial guyanais (CSG). En 2023, on ne compte que 3 lancements depuis le CSG. Il est attendu que l’année 2024 voit le vol inaugural d’Ariane 6 à l’été 2024 et le retour en vol de Vega-C fin 2024. Sur la période, le CSG poursuit sa transformation pour accueillir les futurs micro et mini-lanceurs.
 
 <!-- p. 388 -->
-<!-- entete-page: 388 PLR – RAP – Budget général / Budget annexe -->
 
 Dans le domaine de l’observation de la terre, le développement du programme CO3D et de la constellation Pleiades-Néo d’Airbus et des services de géo-intelligence associés sont retardés du fait en particulier de l’échec au lancement de Vega-C qui emportait deux satellites Pléiades Néo et de l’incendie de l’usine de production d’un sous-traitant pour cartes électroniques.
 
@@ -15199,7 +14839,6 @@ Limites et biais connus :
 Valeur estimée ne pouvant être affermie que l’année suivante, avec les dépenses effectivement réalisées après arrêté des comptes et qui sont synthétisées dans le PMT de décembre de l’année (n+1).
 
 <!-- p. 389 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 389 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -15236,12 +14875,10 @@ Indicateur ne fournissant pas d’indication sur la santé de ces entreprises et
 L’excellent résultat de l’indicateur 3.2 avec 78 sociétés différentes accompagnées en 2023 s’inscrit dans la même très forte dynamique que celle initiée les années passées. Les différents outils d’accompagnement mis en place par le CNES arrivent à maturité et répondent à une vraie demande de l’écosystème national. Le comité des nouveaux entrants du CNES a validé l’accompagnement de 22 sociétés (dont 19 ont bénéficié d’accompagnement technique), ainsi que les transferts de technologie (brevet, logiciel, savoir-faire) pour 14 autres entités. 9 sociétés ont été bénéficiaires d’un contrat du CNES dans le cadre des « challenges innovation » du jumeau numérique santé et Copernicus. A la suite de la finale d’ActInSpace 2022 qui a eu lieu en février 2023, le gagnant de l’édition française a été accompagné dans la création de sa startup. Le CNES a également procédé à 10 interventions directes et indirectes en capital (Space ticket, Cosmi-capital et Space-founders) - sans compter des due diligences de fonds. On dénombre par ailleurs 3 essaimages CNES et 5 start-ups incubées dans le cadre du dispositif Tech The Moon.
 
 <!-- p. 390 -->
-<!-- entete-page: 390 PLR – RAP – Budget général / Budget annexe -->
 
 Par ailleurs, le CNES participe à la sélection des dossiers ESA-BIC et à l’accompagnement dans le cadre des incubateurs ESA-BIC Sud et Nord avec 21 sociétés émergentes retenues sur l’année écoulée.
 
 <!-- p. 391 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 391 -->
 
 ## Présentation des crédits
 
@@ -15300,7 +14937,6 @@ Par ailleurs, le CNES participe à la sélection des dossiers ESA-BIC et à l’
 <!-- /tableau -->
 
 <!-- p. 392 -->
-<!-- entete-page: 392 PLR – RAP – Budget général / Budget annexe -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -15328,7 +14964,6 @@ Par ailleurs, le CNES participe à la sélection des dossiers ESA-BIC et à l’
 <!-- /tableau -->
 
 <!-- p. 393 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 393 -->
 
 <!-- tableau id=p393-t164 pages=393 lignes="Prévision LFI 2022|Consommation 2022" -->
 - **Titre** : 2022 / CRÉDITS DE PAIEMENT
@@ -15370,7 +15005,6 @@ Par ailleurs, le CNES participe à la sélection des dossiers ESA-BIC et à l’
 <!-- /tableau -->
 
 <!-- p. 394 -->
-<!-- entete-page: 394 PLR – RAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -15392,7 +15026,6 @@ Par ailleurs, le CNES participe à la sélection des dossiers ESA-BIC et à l’
 <!-- /tableau -->
 
 <!-- p. 395 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 395 -->
 
 ## Justification au premier euro
 
@@ -15437,7 +15070,6 @@ Par ailleurs, le CNES participe à la sélection des dossiers ESA-BIC et à l’
 <!-- /tableau -->
 
 <!-- p. 396 -->
-<!-- entete-page: 396 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p396-t151 pages=396 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -15461,7 +15093,6 @@ Trois dégels de la réserve de précaution, d’un montant total de 55 M€ son
 Enfin, 30,5 M€ de crédits ont été annulés dans le cadre de la loi de finances de fin de gestion du 1er décembre 2023.
 
 <!-- p. 397 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 397 -->
 
 <!-- tableau id=p397-t171 pages=397 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -15495,7 +15126,6 @@ Enfin, 30,5 M€ de crédits ont été annulés dans le cadre de la loi de finan
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 398 -->
-<!-- entete-page: 398 PLR – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -15529,7 +15159,6 @@ Le montant des crédits votés en LFI était de 78,9 M€ en AE et CP sur l’ac
 DÉPENSES D’INTERVENTION - Contribution française à l’agence spatiale européenne (ESA) La contribution française à l’ESA a été budgétée à hauteur de 1 079,4 M€ en LFI 2023. Sur l’action n° 01, le montant des crédits versés au CNES, représentant la France au Conseil exécutif de l’Agence et portant la contribution auprès de celle-ci, s’élève à ce titre à 163,8 M€ en AE et CP. Le montant des crédits de paiement versé est, quant à lui, de 152,7 M€.
 
 <!-- p. 399 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 399 -->
 
 <!-- tableau id=p399-t167 pages=399 -->
 - **Titre** : ACTION 02 – Développement de la technologie spatiale au service de l'observation de la terre
@@ -15559,7 +15188,6 @@ DÉPENSES DE FONCTIONNEMENT - Subvention pour charges de service public au Centr
 DÉPENSES D’INTERVENTION - Contribution française à l’agence spatiale européenne (ESA) La contribution française à l’ESA a été budgétée à hauteur de 1 079,4 M€ en LFI 2023. Sur l’action n° 02, le montant des crédits versés au CNES, représentant la France au Conseil exécutif de l’Agence et portant la contribution auprès de celle-ci, s’élève à ce titre à 163,8 M€ en AE et CP. Le montant des crédits de paiement versé est, quant à lui, de 152,7 M€.
 
 <!-- p. 400 -->
-<!-- entete-page: 400 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p400-t181 pages=400 -->
 - **Titre** : ACTION 03 – Développement de la technologie spatiale au service de la recherche en sciences de l'information et de la communication
@@ -15589,7 +15217,6 @@ DÉPENSES DE FONCTIONNEMENT - Subvention pour charges de service public au Centr
 La contribution française à l’ESA a été budgétée à hauteur de 1 079,4 M€ en LFI 2023. Sur l’action n° 03, le montant des crédits versés au CNES, représentant la France au Conseil exécutif de l’Agence et portant la contribution auprès de celle-ci, s’élève à ce titre à 117,2 M€ en AE et CP. Le montant des crédits de paiement versé est, quant à lui, de 109,2 M€.
 
 <!-- p. 401 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 401 -->
 
 <!-- tableau id=p401-t167 pages=401 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 04 – Maîtrise de l'accès à l'espace
@@ -15621,7 +15248,6 @@ Le montant des crédits votés en LFI était de 148,6 M€ en AE et CP sur l’a
 La contribution française à l’ESA a été budgétée à hauteur de 1 079,4 M€ en LFI 2023. Sur l’action n° 04, le montant des crédits versés au CNES, représentant la France au Conseil exécutif de l’Agence et portant la contribution auprès de celle-ci, s’élève à ce titre à 516,5 M€ en AE et CP. Le montant des crédits de paiement versé est, quant à lui, de 493,8 M€.
 
 <!-- p. 402 -->
-<!-- entete-page: 402 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p402-t167 pages=402 -->
 - **Titre** : ACTION 05 – Maîtrise des technologies orbitales et de l'innovation technologique
@@ -15661,7 +15287,6 @@ DÉPENSES DE FONCTIONNEMENT Subvention pour charges de service public au Centre 
 DÉPENSES D’INTERVENTION - Contribution française à l’agence spatiale européenne (ESA) La contribution française à l’ESA a été budgétée à hauteur de 1 079,4 M€ en LFI 2023. Sur l’action n° 05, le montant des crédits versés au CNES, représentant la France au Conseil exécutif de l’Agence et portant la contribution auprès de celle-ci, s’élève à ce titre à 151,9 M€ en AE et CP. Le montant des crédits de paiement versé est, quant à lui, de 141,6 M€.
 
 <!-- p. 403 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 403 -->
 
 <!-- tableau id=p403-t167 pages=403 -->
 - **Titre** : ACTION 06 – Moyens généraux et d'appui à la recherche
@@ -15691,7 +15316,6 @@ DÉPENSES DE FONCTIONNEMENT Subvention pour charges de service public au Centre 
 DÉPENSES D’INTERVENTION - Contribution française à l’agence spatiale européenne (ESA) La contribution française à l’ESA a été budgétée à hauteur de 1 079,4 M€ en LFI 2023. Sur l’action n° 06, le montant des crédits versés au CNES, représentant la France au Conseil exécutif de l’Agence et portant la contribution auprès de celle-ci, s’élève à ce titre à 44,8 M€ en AE et CP. Le montant des crédits de paiement versé est, quant à lui, de 41,8 M€.
 
 <!-- p. 404 -->
-<!-- entete-page: 404 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p404-t161 pages=404 -->
 - **Titre** : ACTION 07 – Développement des satellites de météorologie
@@ -15731,7 +15355,6 @@ L’appel à contribution française a été couvert par un transfert de 67,57 M
 - un prélèvement sur le fonds de roulement détenu par la France auprès d’EUMETSAT à hauteur de 1,02 M€.
 
 <!-- p. 405 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 405 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -15786,7 +15409,6 @@ L’appel à contribution française a été couvert par un transfert de 67,57 M
 <!-- /tableau -->
 
 <!-- p. 406 -->
-<!-- entete-page: 406 PLR – RAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -15815,7 +15437,6 @@ L’année 2023 a été principalement marquée par la poursuite de la mise en �
 L’excellence scientifique du CNES est reconnue et son rôle dans les programmes de défense spatiale est amené à s’amplifier. Afin de recentrer le CNES sur les activités à plus forte valeur ajoutée, une évolution des modes d’interventions est nécessaire. Cette évolution répond à trois principes résultant de la revue des missions du CNES de l’été 2021 : subsidiarité, diversification et agilité.
 
 <!-- p. 407 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 407 -->
 
 <!-- tableau id=p407-t165 pages=407 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -15866,7 +15487,6 @@ Précisions concernant les actions réalisées et financées par les crédits du
 Depuis 2021, au titre de la mise en œuvre des volets « Lanceurs ESA » et « Innovation France », le CNES a bénéficié de 330,6 M€ de transferts de crédits de paiement issus du programme 363 « Compétitivité ».
 
 <!-- p. 408 -->
-<!-- entete-page: 408 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p408-t113 pages=408 -->
 | CP en M€ › Encaissements | 2021 | 2022 | 2023 | Total |
@@ -15915,7 +15535,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 409 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 409 -->
 
 <!-- tableau id=p409-t141 pages=409 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -15960,7 +15579,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 410 -->
-<!-- entete-page: 410 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p410-t130 pages=410 -->
 - **Unité** : (en milliers d'euros)
@@ -16013,7 +15631,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 411 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 411 -->
 
 <!-- tableau id=p411-t151 pages=411 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -16074,7 +15691,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 # PROGRAMME 190 : Recherche dans les domaines de l'énergie, du développement et de la mobilité durables
 
 <!-- p. 414 -->
-<!-- entete-page: 414 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -16097,7 +15713,6 @@ Le CEA (Commissariat à l’énergie atomique et aux énergies alternatives) con
 En matière de nucléaire civil, les programmes du CEA visent prioritairement à soutenir, d’une part, l’exploitation des réacteurs du parc existant pendant au moins 60 ans et des usines du cycle et, d’autre part, à accompagner le développement des petits réacteurs modulaires (SMR) et autres réacteurs innovants ainsi que les nouveaux usages qui leur seront associés, en tenant compte de la complexité croissante du mix énergétique. Dans le cadre de l’émergence de nouveaux acteurs du nucléaire, le CEA pourra également apporter son soutien aux start-ups lauréates de l’appel à projets France 2030 sur les « réacteurs nucléaires innovants » (RNI). Le CEA poursuit par ailleurs des études sur la fusion thermonucléaire, en particulier via le projet international ITER. En appui de ses activités historiques dans le domaine nucléaire, le CEA a également développé une expertise en radiobiologie et toxicologie nucléaire et assure l’assainissement et le démantèlement de ses installations historiques. Dans le domaine des risques, le programme porte les crédits de l’Institut national de l’environnement industriel et des risques (INERIS) et de l’Institut de radioprotection et de sûreté nucléaire (IRSN) et de l’Agence nationale de sécurité sanitaire de l’alimentation, de l’environnement et du travail (ANSES).
 
 <!-- p. 415 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 415 -->
 
 La recherche de l’INERIS se développe en synergie avec ses activités d’appui et de services aux entreprises. Ses équipes mènent des travaux de recherche appliquée (moyens expérimentaux uniques, modélisations, expertise de terrain) au service de l’évaluation et de la maîtrise des risques technologiques. Ils concernent la compréhension, la simulation, l’anticipation des phénomènes dangereux et de l’impact environnemental et sanitaire des polluants chimiques, et le développement d’outils et de méthodes pour maîtriser et prévenir les risques pour protéger. Le COP 2021-2025 de l’INERIS identifie trois thématiques structurantes pour la recherche de l’institut :
 
@@ -16118,7 +15733,6 @@ En matière de mesure des impacts de l’environnement sur la santé, l’ANSES 
 Pluridisciplinaire, l’UGE forme des étudiants dans des domaines de compétences variés et mène des recherches pluridisciplinaires permettant de progresser, entre autres, sur les trois ambitions phares du projet scientifique sur la ville de demain I-Site FUTURE. Avec un axe fort autour des thématiques de la ville durable, l’offre de formation de l’UGE en porte l’écho, tout en maintenant son engagement dans les domaines que ses établissements investissaient déjà. Elle comprend également l’architecture et les domaines associés.
 
 <!-- p. 416 -->
-<!-- entete-page: 416 PLR – RAP – Budget général / Budget annexe -->
 
 Le CSTB est un établissement public industriel et commercial qui reçoit pour mission de l’État de procéder ou faire procéder à des recherches scientifiques et techniques directement liées à la préparation ou à la mise en œuvre des politiques publiques en matière de construction et d’habitat. Les recherches prévues contribuent à la transition écologique et énergétique, à la transition numérique et à la compétitivité du secteur.
 
@@ -16155,7 +15769,6 @@ L’action de soutien à la R&D aéronautique du plan de relance a été dotée 
 ##### INDICATEUR 5.1 : Taux de satisfaction des bénéficiaires de l'expertise de l'IRSN (services de l'État et autorités de sûreté)
 
 <!-- p. 417 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 417 -->
 
 ##### OBJECTIF 6 : Soutenir l’effort de R&D de la filière aéronautique civile et orienter prioritairement cet effort vers la transition écologique de l’aviation
 
@@ -16166,7 +15779,6 @@ L’action de soutien à la R&D aéronautique du plan de relance a été dotée 
 ##### INDICATEUR 6.3 : Montant d’autofinancement des dépenses de R&T de la filière aéronautique civile
 
 <!-- p. 418 -->
-<!-- entete-page: 418 PLR – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -16228,7 +15840,6 @@ Il permet de mesurer l’influence internationale des publications des opérateu
 NB : Les variations de l’indicateur sont lentes. C’est son évolution au cours du temps, notamment en comparaison avec celles d’acteurs comparables, qui constitue le signal le plus important.
 
 <!-- p. 419 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 419 -->
 
 Limites et biais connus  :
 
@@ -16259,7 +15870,6 @@ La production scientifique de l’IRSN, pour 2023, s’inscrit en conformité av
 L’indicateur relatif au nombre de publications par chercheur est en baisse, à 1,13 pour une cible fixée à 1,87 en PAP 2023. Les bases de calcul sont différentes puisque ces données sont désormais relatives à l’ensemble du périmètre de l’Université Gustave Eiffel, pour laquelle on compte 1244 chercheurs, enseignants-chercheurs et assimilés dans ces effectifs (avec des enseignants-chercheurs ne consacrant notamment qu’une partie de leur temps à la recherche), et 1410 publications, conduisant à un ratio de 1,13 publications par chercheur et par an.
 
 <!-- p. 420 -->
-<!-- entete-page: 420 PLR – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -16296,7 +15906,6 @@ En moyenne, sur la période 2021-2022, le taux de succès des propositions de l�
 Institut de radioprotection et de sûreté nucléaire (IRSN) Les résultats 2023 de l’IRSN s’inscrivent dans un contexte de clôtures de certains projets et de décalage de recettes, marquant à cette occasion la variabilité annuelle des financements. Au-delà de cette situation conjoncturelle, l’Institut poursuit, notamment dans le cadre du dispositif Euratom, son implication dans une recherche partenariale à l’échelle européenne, dans les domaines de la sûreté nucléaire, de la gestion des déchets et de la radioprotection.
 
 <!-- p. 421 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 421 -->
 
 ###### Université Gustave Eiffel (UGE)
 
@@ -16331,7 +15940,6 @@ Mode de calcul  : Il s’agit du montant annuel des contrats de recherche déten
 À ce sous-indicateur est associé un autre sous-indicateur à un niveau plus fin : part des contrats de recherche avec les partenaires « économiques ». Les recettes totales des contrats de recherche, objet de l’indicateur 2.1.1, incluent les recettes issues des partenaires économiques, objet de l’indicateur 2.1.2.
 
 <!-- p. 422 -->
-<!-- entete-page: 422 PLR – RAP – Budget général / Budget annexe -->
 
 Sous-indicateurs 2.1.3 concernant le CEA dans le nucléaire
 
@@ -16364,7 +15972,6 @@ L’IRSN vise à déployer en matière de recherche une stratégie partenariale 
 Les données indiquées concernent l’ensemble du périmètre de l’établissement, elles ne portent donc pas exclusivement sur le périmètre ex-IFFSTAR. L’activité contractuelle de l’Université Gustave Eiffel témoigne d’une bonne dynamique autour de la recherche partenariale. Elle est fortement ciblée en direction des agences de financement nationales telles que l’Agence nationale de la recherche (ANR), de l’Agence de l’environnement et de la maîtrise de l’énergie (ADEME) et de la Banque publique d’investissement (BPIFrance) et des dispositifs européens (Horizon Europe). On observe également l’impact de quelques projets remarquables tant sur le plan scientifique que financier. Le cumul de quelques projets dépassant 1,5 M€ d’aide (COFUND ClearDoc, Plan de relance PRRD, MADATLAS, ENA) s’ajoute au volume récurrent des projets lauréats des appels à projets génériques (AAPG).
 
 <!-- p. 423 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 423 -->
 
 ###### Commissariat à l’énergie atomique et aux énergies alternatives (CEA)
 
@@ -16401,7 +16008,6 @@ Dénominateur : les charges directes retenues sont constituées par le budget to
 Cet indicateur est en hausse en 2023 par rapport à 2022 en raison de l’augmentation des redevances Axens. Les redevances atteignent 52,8 M€ en 2023.
 
 <!-- p. 424 -->
-<!-- entete-page: 424 PLR – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 3 – Accroître, par la recherche, la compétitivité et la sécurité nucléaire sur l'ensemble du cycle
 
@@ -16439,7 +16045,6 @@ Sous-indicateur 3.1.2. En 2022, un nouveau sous-indicateur 3.1.2 a été introdu
 Le taux de dépenses de SENEX dans l’assainissement et le démantèlement s’établit à 44,9 % en 2023, au niveau de la cible de 45 %. Le CEA a poursuivi en 2023 les actions d’optimisation visant à réduire la part des coûts de SENEX dans l’assainissement-démantèlement.
 
 <!-- p. 425 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 425 -->
 
 #### OBJECTIF 4 – Soutenir par la recherche, le développement des nouvelles technologies de l'énergie (NTE) et de l'efficacité énergétique
 
@@ -16479,7 +16084,6 @@ Sous-indicateur 4.1.1. Le nombre de brevets déposés par le CEA dans le domaine
 Sous-indicateur 4.1.3. Les ressources tirées de la valorisation de la recherche du CEA dans le domaine des NTE sont en très légère hausse en 2023 (39,1 M€) par rapport à 2022 (36,1 M€). Le niveau de recettes externes semble donc être stabilisé à un niveau comparable à celui d’avant la crise sanitaire (36,8 M€ en 2019), ce qui confirmerait les effets des différentes actions des plans de relance et France 2030.
 
 <!-- p. 426 -->
-<!-- entete-page: 426 PLR – RAP – Budget général / Budget annexe -->
 
 ###### Institut français du pétrole - Énergies nouvelles (IFEPN)
 
@@ -16510,7 +16114,6 @@ La mesure de satisfaction est établie à l’issue des réunions des comités d
 Les résultats de la satisfaction des bénéficiaires institutionnels de l’appui technique de l’IRSN, pour l’exercice 2023, seront disponibles en avril 2024.
 
 <!-- p. 427 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 427 -->
 
 #### OBJECTIF 6 – Soutenir l’effort de R&D de la filière aéronautique civile et orienter prioritairement cet effort vers la transition écologique de l’aviation
 
@@ -16553,7 +16156,6 @@ Commentaires techniques
 Sources des données : Nombre de brevets enregistrés auprès de l’INPI ou autre organisme (OEB, OMPI…) tels que déclarés chaque année par chacun des partenaires des projets faisant l’objet d’une convention de soutien. Pour les PME, les dépôts d’enveloppes Soleau sont également pris en compte dès lors que l’information du dépôt est portée à la connaissance de la DGAC.
 
 <!-- p. 428 -->
-<!-- entete-page: 428 PLR – RAP – Budget général / Budget annexe -->
 
 Mode de calcul : Les valeurs déclarées au titre de l’année n par les partenaires des projets soutenus sont sommées pour tous les projets en cours d’exécution cette même année (ces projets ont donc été conventionnés sur les années n, n-1, n-2, ...). Un brevet co-déposé par plusieurs bénéficiaires n’est comptabilisé qu’une seule fois.
 
@@ -16584,7 +16186,6 @@ Mode de calcul : Montant des dépenses de R&T exécutées annuellement duquel es
 Selon les données récentes issues des plans de moyen terme (PMT) des principaux industriels de la filière, leur effort d’autofinancement s’est intensifié depuis 2022 et va rester très important sur les 5 prochaines années, en cohérence avec le rétablissement progressif des capacités propres des industriels et les fortes ambitions de la filière sur la préparation technologique des prochaines générations d’aéronefs « bas carbone ». Compte tenu de cette dynamique plus forte que prévu et d’une baisse du taux de soutien global à la R&T à la sortie du plan de relance, les cibles de l’indicateur pour les années 2022 et 2023 avaient été significativement revues à la hausse, et cette hausse d’activité devrait se maintenir jusqu’en 2026. La réalisation 2023 de 1 309 M€ d’autofinancement des dépenses de R&T dépasse l’objectif de 850 M€ communiqué par la DGAC en 2022 lors de la mise à jour du PAP 2023.
 
 <!-- p. 429 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 429 -->
 
 ## Présentation des crédits
 
@@ -16661,7 +16262,6 @@ Selon les données récentes issues des plans de moyen terme (PMT) des principau
 <!-- /tableau -->
 
 <!-- p. 430 -->
-<!-- entete-page: 430 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p430-t413 pages=430-431 lignes="Prévision LFI 2023|Consommation 2023" -->
 - **Titre** : 2023 / CRÉDITS DE PAIEMENT
@@ -16734,10 +16334,8 @@ Selon les données récentes issues des plans de moyen terme (PMT) des principau
 <!-- /tableau -->
 
 <!-- p. 431 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 431 -->
 
 <!-- p. 432 -->
-<!-- entete-page: 432 PLR – RAP – Budget général / Budget annexe -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -16809,7 +16407,6 @@ Selon les données récentes issues des plans de moyen terme (PMT) des principau
 <!-- /tableau -->
 
 <!-- p. 433 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 433 -->
 
 <!-- tableau id=p433-t303 pages=433-434 lignes="Prévision LFI 2022|Consommation 2022" -->
 - **Titre** : 2022 / CRÉDITS DE PAIEMENT
@@ -16879,7 +16476,6 @@ Selon les données récentes issues des plans de moyen terme (PMT) des principau
 <!-- /tableau -->
 
 <!-- p. 434 -->
-<!-- entete-page: 434 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p434-t523 pages=434 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -16905,7 +16501,6 @@ Selon les données récentes issues des plans de moyen terme (PMT) des principau
 <!-- /tableau -->
 
 <!-- p. 435 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 435 -->
 
 <!-- tableau id=p435-t157 pages=435 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -16951,7 +16546,6 @@ Selon les données récentes issues des plans de moyen terme (PMT) des principau
 <!-- /tableau -->
 
 <!-- p. 436 -->
-<!-- entete-page: 436 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p436-t164 pages=436 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -16971,7 +16565,6 @@ Selon les données récentes issues des plans de moyen terme (PMT) des principau
 <!-- /tableau -->
 
 <!-- p. 437 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 437 -->
 
 ## Justification au premier euro
 
@@ -17052,7 +16645,6 @@ Selon les données récentes issues des plans de moyen terme (PMT) des principau
 <!-- /tableau -->
 
 <!-- p. 438 -->
-<!-- entete-page: 438 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p438-t507 pages=438 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -17077,7 +16669,6 @@ Des rattachements de crédits sont intervenus au titre de l’attribution de pro
 - Arrêté de rattachement d’attribution de produits du 8 août 2023 pour 1 540 € ;
 
 <!-- p. 439 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 439 -->
 
 - Arrêté de rattachement d’attribution de produits du 23 octobre 2023 pour 1 260 €.
 
@@ -17117,7 +16708,6 @@ Deux dégels de crédits mis en réserve sont intervenus en cours de gestion :
 - un second dégel consécutif à la promulgation de la loi de finances de fin de gestion pour 2023 à hauteur de 3 776 598 € en AE et 11 276 598 € en CP au bénéfice du Centre scientifique et technique du bâtiment (CSTB) pour 3 776 598 € en AE=CP et pour 7 500 000 € en CP à l’action 14 « recherche dans le domaine de l’aéronautique civile ».
 
 <!-- p. 440 -->
-<!-- entete-page: 440 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p440-t171 pages=440 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -17151,12 +16741,10 @@ Deux dégels de crédits mis en réserve sont intervenus en cours de gestion :
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 441 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 441 -->
 
 Pour l’essentiel, les engagements non couverts au 31 décembre 2023 sont adossés à des crédits de soutien à la R&D aéronautique ouverts au titre du plan de relance et intégralement portés par le programme 190, après transfert des crédits du programme 362 « Écologie » de la mission « plan de relance ».
 
 <!-- p. 442 -->
-<!-- entete-page: 442 PLR – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -17196,7 +16784,6 @@ La part d’activité consacrée à la recherche de l’institut a été de plus
 Néanmoins, le taux de succès des propositions de l’INERIS sur ces guichets se maintient à un taux élevé à 39 %.
 
 <!-- p. 443 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 443 -->
 
 Sur le plan national, l’Institut a activement participé à la mise en place de programmes et équipements prioritaires de recherche (PEPR) exploratoires : le PEPR IRIMA « risque sur la maîtrise des risques naturels et technologiques » et le PEPR « sous-sol bien commun » sur les risques liés à l’exploitation du sous-sol. Dans le cadre du premier PEPR, l’établissement coordonne le projet ciblé « Urban Natech » qui vise à développer des méthodes innovantes pour évaluer les risques technologiques induits par des événements naturels extrêmes sur trois territoires exposés. Au total, 90 articles ont été publiés dans des revues référencées dans la base ISI Web of Science (objectif annuel atteint) dont 46 % de co-publications internationales. Toutes les publications dont l’INERIS est premier auteur sont désormais accessibles via les archives ouvertes HAL-Ineris3.
 
@@ -17219,7 +16806,6 @@ Dans le domaine de la recherche en sûreté nucléaire, l’année 2023 a été 
 - le projet européen R2CA initié en 2020. Ce projet avait pour objectif de proposer, en complément de l’approche conservative en vigueur, une nouvelle méthodologie et des outils de calculs associés afin d’évaluer de manière réaliste et si possible diminuer les conséquences radiologiques des situations accidentelles de référence susceptibles d’affecter un réacteur électronucléaire.
 
 <!-- p. 444 -->
-<!-- entete-page: 444 PLR – RAP – Budget général / Budget annexe -->
 
 Le cinquième essai du programme international CIP (essai CIP3-3) a été réalisée en 2023, il étudie le comportement thermomécanique de crayons de combustible du parc électronucléaire (différents combustibles, différents matériaux de gainage) lors d’un transitoire de puissance représentatif d’un accident d’insertion de réactivité susceptible de se produire lorsque le réacteur est en fonctionnement. Ce programme, placé sous l’égide de l’Agence pour l’énergie nucléaire de l’Organisation de coopération et de développement économique (OCDE), est piloté par l’IRSN et réalisé dans le réacteur CABRI exploité par le Commissariat à l’énergie atomique et aux énergies alternatives (CEA). L’année 2023 a aussi été marquée par le démarrage des travaux d’analyse et d’interprétation du quatrième essai CIP1-2B réalisé en 2022 et par la réalisation des actions préparatoires et des pré-calculs pour les deux essais prévus en 2024, à savoir CIP4-1P et CIP-Z. Les travaux en support à l’évaluation du maintien dans le temps de la capacité de confinement des ouvrages en génie civil des centrales nucléaires ont été poursuivis. Ainsi, l’IRSN poursuit ses études sur le vieillissement du béton des enceintes de confinement des réacteurs électronucléaires dans le cadre du programme expérimental mené à Cadarache dans l’installation ODE (plateforme pour le vieillissement accéléré de blocs de béton de grandes dimensions). En complément, l’établissement a réalisé sur la plateforme MACUMBA sur le site de Saclay les premières mesures de taux de fuite sous chargement en pression d’une maquette représentative d’une enceinte de confinement en béton de réacteurs de 1300 MWe.
 
@@ -17236,7 +16822,6 @@ Dans le domaine de l’environnement, les travaux menés en 2023 ont concerné l
 Sur la question de la gestion des territoires contaminés, les travaux s’inscrivent principalement dans le cadre du projet DEMETERRES-MOUSSE financé par BpiFrance. Plusieurs stratégies de remédiation des territoires contaminés résultant de ce scénario d’accident ont été définis en 2023 pour tester deux approches méthodologiques d’aide à la décision.
 
 <!-- p. 445 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 445 -->
 
 Dans le domaine des aléas naturels, les travaux menés portent sur le séisme et les aléas hydro-météorologiques.
 
@@ -17265,7 +16850,6 @@ S’agissant des travaux visant la détection au plus tôt des effets secondaire
 - les travaux concernant l’apparition d’arythmie cardiaque après radiothérapie du sein. L’IRSN a lancé en 2023 un projet exploratoire afin de dépister et évaluer le risque d’arythmie cardiaque grâce à l’utilisation d’une montre connectée en complément du suivi régulier dont bénéficie les patientes.
 
 <!-- p. 446 -->
-<!-- entete-page: 446 PLR – RAP – Budget général / Budget annexe -->
 
 S’agissant des travaux visant le traitement des effets secondaires des radiothérapies :
 
@@ -17286,7 +16870,6 @@ Dans le domaine de la surveillance radiologique de l’environnement, le déploi
 L’appui aux pouvoirs publics s’inscrit dans le cadre de conventions pluriannuelles et de protocoles annuels liant l’IRSN aux ministères concernés. Les actions répondant aux grands objectifs prioritaires ont été réalisées, en particulier le suivi dosimétrique de l’exposition des travailleurs, la gestion de l’inventaire des anciens sites miniers d’uranium ou bien encore la surveillance des denrées alimentaires sur le territoire. Dans le cadre de son appui technique au ministère de l’Agriculture et de la souveraineté alimentaire (MASA) en matière d’organisation et de méthodologie de la surveillance radiologique des denrées du territoire, l’IRSN en tant que laboratoire national de référence des radionucléides, a organisé en 2023 un essai inter-laboratoires d’aptitude portant sur la mesure de radionucléides émetteurs gamma artificiels et du Potassium 40 dans un échantillon végétal. L’analyse des résultats de cet essai a fait l’objet d’un rapport fourni au Ministère sur les performances des laboratoires. Dans le cadre de l’appui technique au ministère du Travail, de la santé et des solidarités (MTSS), le nouveau « Système d’information et de surveillance de l’exposition des travailleurs aux rayonnements ionisants » (SISERI) a été mis en service. Ce nouveau portail national du MTSSdonne un accès à l’ensemble des acteurs (travailleurs, employeurs, services de médecine du travail, organismes et laboratoires de mesures, inspection du travail, IRSN) pour le renseignement et la consultation des données. Il s’interface avec les bases de données existantes (référentiel entreprise SIRENE, SI des laboratoires, AMELI, Annuaire en Santé) pour automatiser et fiabiliser la collecte des données.
 
 <!-- p. 447 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 447 -->
 
 En lien avec le MTSS, l’Institut a également été mobilisé dans la mise en œuvre du plan national d’actions radon (PNAR), avec la production d’un rapport sur la faisabilité de la mise à disposition des données de mesure du radon au grand public (action 8 du PNAR) et d’un rapport d’étape concernant la présence de radon en zone karstique (action 9 du PNAR).
 
@@ -17321,7 +16904,6 @@ Dans la perspective du démarrage et de la mise en service de l’EPR de Flamanv
 Dans le cadre de l’expertise anticipée en vue d’une demande d’autorisation de création d’une paire de réacteurs de type EPR2, l’IRSN a rendu des avis concernant le dossier d’options des soupapes de sûreté du pressuriseur, les choix technologiques et les processus de développement retenus pour la réalisation de l’Interface Homme-Machine principale, la prise en compte des risques d’incendie et d’explosion d’origine interne et la prise en compte des agressions externes en considérant le site du Tricastin. L’année 2023 a également vu le démarrage de l’instruction relative au dossier de demande d’autorisation de création du projet Cigéo de stockage profond de déchets radioactifs déposé par l’Agence nationale pour la gestion des déchets radioactifs (ANDRA).
 
 <!-- p. 448 -->
-<!-- entete-page: 448 PLR – RAP – Budget général / Budget annexe -->
 
 L’IRSN a également présenté aux membres du groupe permanent d’experts pour le démantèlement (GPDEM) les conclusions de son expertise du dossier de démantèlement de la centrale nucléaire de Fessenheim présenté par EDF.
 
@@ -17351,7 +16933,6 @@ Au titre de son appui technique au MEFSIN pour les questions liées à l’appli
 <!-- /tableau -->
 
 <!-- p. 449 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 449 -->
 
 <!-- tableau id=p449-t157 pages=449 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -17388,7 +16969,6 @@ L’UGE est également co-pilote de deux programmes et équipements prioritaires
 - aux côtés de l’Institut français du pétrole - Énergies nouvelles (IFPEN), le PEPR « Digitalisation et Décarbonation des Mobilités » (PEPR MOBIDEC), qui a été lancé en décembre 2023 et donnera lieu à un premier appel à projets en 2024.
 
 <!-- p. 450 -->
-<!-- entete-page: 450 PLR – RAP – Budget général / Budget annexe -->
 
 Ces PEPR ont pour ambition de structurer une communauté scientifique nationale.
 
@@ -17407,7 +16987,6 @@ La dépense de ces crédits versés en fin de gestion 2023 est planifiée sur un
 Le CSTB est un établissement public industriel et commercial qui reçoit pour mission de l’État de procéder ou faire procéder à des recherches scientifiques et techniques directement liées à la préparation ou à la mise en œuvre des politiques publiques en matière de construction et d’habitat. Les recherches prévues contribuent à la transition écologique et énergétique, à la transition numérique et à la compétitivité du secteur. Afin de répondre à ces grands enjeux, l’activité du CSTB se structure autour de quatre domaines d’action stratégiques : bâtiments et quartiers pour bien vivre ensemble ; bâtiments et villes face au changement climatique ; innovation, fiabilisation de l’acte de construire et Rénovation ; économie circulaire et ressources pour le bâtiment. Il s’agit notamment de réaliser de nouvelles avancées vers une démarche globale de performance environnementale ou de proposer une approche au niveau du quartier et de l’îlot urbain, avec mutualisation des consommations et productions. Il convient de travailler sur une adaptation des bâtiments aux enjeux du changement climatique et de faire émerger de nouveaux modes constructifs permettant une meilleure qualité ou une baisse des coûts de construction, ainsi qu’une montée en compétence des professionnels. Par exemple, le CSTB contribue significativement à la transition numérique de l’ensemble de la filière, en particulier au travers du développement du projet de maquette numérique. Le CSTB développe des activités de recherche et d’expertise à destination de l’ensemble des acteurs du secteur de la construction et de la ville durable. Il répond ainsi aux questions posées à la recherche par les ministères, les collectivités territoriales et répond aux appels à projets de l’Agence nationale de la recherche (ANR), de l’Agence de l’environnement et de la maîtrise de l’énergie (ADEME), et du programme européen de recherche et d’innovation, ainsi qu’aux besoins de travaux scientifiques des entreprises privées. Il active de nombreux partenariats avec d’autres laboratoires publics et universités.
 
 <!-- p. 451 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 451 -->
 
 La dotation a été utilisée très majoritairement pour financer des projets de recherche, projets qui constituent des actifs de recherche par l’immobilisation des coûts, hors frais généraux. Ainsi le développement de 28 actifs de recherche (dite 100 % ou collaborative) a été financé avec la subvention d’investissement pour 14,4 M€. Le reliquat a financé de l’investissement matériel.
 
@@ -17435,7 +17014,6 @@ La dotation a été utilisée très majoritairement pour financer des projets de
 <!-- /tableau -->
 
 <!-- p. 452 -->
-<!-- entete-page: 452 PLR – RAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -17456,7 +17034,6 @@ L’APR général porte sur l’évaluation et l’analyse des risques environne
 L’exécution d’un montant de 286 112 € en AE=CP en 2023 correspond à la quote-part du programme 190 à la participation française à l’exposition universelle d’OSAKA prévue en 2025.
 
 <!-- p. 453 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 453 -->
 
 <!-- tableau id=p453-t167 pages=453 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 14 – Recherche et développement dans le domaine de l'aéronautique civile
@@ -17486,7 +17063,6 @@ Les crédits ouverts en LFI 2023 sur l’action 14 étaient de 125 M€ de CP. C
 Les AE ont été consommées à hauteur de 97,4 % (0,102 M€). Pour mémoire, à fin octobre 2022, sur le périmètre complet du volet R&D aéronautique du plan de relance incluant l’action aéronautique du PIA, l’intégralité de l’enveloppe disponible (près de 1,6 Md€) a été engagée en soutien à près de 230 projets de recherche représentant au total plus de 3 Md€ d’investissements. Ces projets associent largement la filière : 254 entités différentes dont près de 210 équipementiers, ETI et PME et 37 organismes de recherche partenaires ou leaders de projets. Les ETI et PME ont reçu directement 12 % des soutiens engagés au total. Les organismes de recherche ont perçu 7 % en volume financier. En tenant compte de la redistribution via la sous-traitance (plus de 25 % de la valeur des travaux soutenus), il ressort qu’environ 40 % des soutiens engagés bénéficie in fine aux partenaires des grands intégrateurs. Pour les PME-ETI en particulier, cet investissement représente un effort considérable au vu de leur chiffre d’affaires, d’autant plus dans le contexte économique actuel. Cette association large aux travaux de préparation technologique des futurs programmes d’aéronefs est essentielle pour ces entreprises : elle leur offrira une très grande longueur d’avance d’ici 5 à 10 ans, lorsqu’il s’agira pour les grands intégrateurs de sélectionner les partenaires industriels de leurs nouveaux programmes basés sur les acquis de ces travaux de recherche technologique. La dotation en CP, abondée des mouvements réglementaires et de gestion, était de 446,4 M€ après mise en réserve. La dotation a été consommée à hauteur de 418,9 M€, soit 94 % des crédits ouverts.
 
 <!-- p. 454 -->
-<!-- entete-page: 454 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p454-t157 pages=454 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -17534,7 +17110,6 @@ En 2023, la dotation d’AE de 105 075 € a été affectée à la sous-action �
 L’action de soutien à la R&D aéronautique du plan de relance a été dotée d’une enveloppe de 1,5 Md€ sur la période 2020-2022, à laquelle s’ajoutent 300 M€ d’AE complémentaires au titre de l’action aéronautique du plan France 2030 en 2022. L’intégralité de cette enveloppe a été engagée dès octobre 2022. Cette action, pilotée par la DGAC, vise à mettre en œuvre la feuille de route que l’État a définie en concertation avec les industriels français dans le cadre du conseil pour la recherche aéronautique civile (CORAC) lors de la préparation du plan de soutien aéronautique. Cette feuille de route est structurée autour d’une vingtaine de grandes thématiques, qui couvrent l’intégralité des grands domaines d’excellence de la filière nationale. Elle présente une forte continuité avec les axes de soutien des années 2018-2019 définis dans le cadre du Grand Plan d’Investissement, avec cependant une ambition plus importante tant du point de vue du calendrier que du niveau de rupture technologique visés. Cette action est incluse, pour 1,4 Md€, dans le plan de relance et de résilience qui fait l’objet d’un remboursement dans le cadre du Plan européen « Next Generation UE ». L’action faisait intégralement partie de la deuxième demande de paiement française, qui a abouti au versement des 10 Md€ attendus fin 2023. La poursuite de cette action de soutien à la préparation technologique des futur aéronefs décarbonés s’est effectuée via des engagements du programme 424 « Financement des investissements stratégiques » de la mission « Investir pour la France de 2030 » en 2023. La dotation en CP du P190 a été abondée par la mission Relance qui l’a portée à 446,4 M€. Cette dotation a été consommée à hauteur de 408,2 M€ sur la sous-action Recherche amont.
 
 <!-- p. 455 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 455 -->
 
 La dotation de 0,105 M€ en AE a été affectée à la sous-action « subventions à des organismes de recherche » et a été consommée à hauteur de 102 291 € pour l’engagement d’un dossier sur la normalisation aéronautique.
 
@@ -17564,7 +17139,6 @@ En 2023, 3,8 M€ de CP ont été mobilisés au titre de cette sous-action, sur 
 Dans le cadre de la mise en œuvre de l’article 20 de la loi n° 2006-739 du 28 juin 2006 de programme relative à la gestion durable des matières et déchets radioactifs, une convention cadre entre l’État et le Commissariat à l’énergie atomique et aux énergies alternatives (CEA), signée le 19 octobre 2010, permet de couvrir les charges nucléaires de long terme du CEA pour les installations en exploitation ou à l’arrêt au 31 décembre 2009.
 
 <!-- p. 456 -->
-<!-- entete-page: 456 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p456-t157 pages=456 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -17611,7 +17185,6 @@ Les crédits ouverts en LFI 2023 s’élevaient à 780 M€ en AE=CP. Les crédi
 - la réalisation d’une première évacuation vers l’installation ISAI de combustible usée OSIRIS (oxydes non retraitables) pour conditionnement avant entreposage dans la future installation CASCAD.
 
 <!-- p. 457 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 457 -->
 
 - La quote-part de financement des coûts d’exploitation (79,3 M€), d’investissement et de rénovation pour les opérations de démantèlement, RCD et installations de service et de transports et emballages (91,3 M€) des installations de service du CEA, qui comprennent :
 
@@ -17653,7 +17226,6 @@ Ainsi les dépenses constatées sont relativement stables par rapport au réalis
 Cette action a pour principal objectif de financer les activités de recherche du Commissariat à l’énergie atomique et aux énergies alternatives (CEA) dans le domaine de l’énergie nucléaire. Elles portent essentiellement sur le nucléaire civil et sur l’alerte aux tsunamis.
 
 <!-- p. 458 -->
-<!-- entete-page: 458 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p458-t152 pages=458 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -17689,7 +17261,6 @@ Le CEA conduit également un programme important de modernisation de ses install
 Les domaines nucléaires actuel et de demain comprennent des activités portant sur les réacteurs et sur le cycle du combustible. Les crédits ouverts en LFI 2023 s’élevaient à 419,8 M€ en AE=CP. Les montants exécutés s’élèvent à 401,6 M€ en AE=CP. L’écart s’explique par des crédits mis en réserve, l’application du surgel de +1 %, de la quote-part au financement de la participation française à l’exposition universelle d’OSAKA et à des crédits redéployés vers l’action 17 à hauteur de 5,3 M€ en AE=CP.
 
 <!-- p. 459 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 459 -->
 
 Les crédits au titre de l’exécution 2023 ont participé au financement des activités suivantes :
 
@@ -17730,7 +17301,6 @@ Pour les activités en amont du cycle, le CEA apporte son appui sur des enjeux d
 Pour contribuer au maintien en conditions opérationnelles de l’usine de retraitement des combustibles usés d’Orano située à La Hague, le CEA a réalisé en 2023 un bilan de l’ensemble des travaux réalisés concernant l’impact des contraintes mécaniques sur la corrosion des aciers inox massifs qui y sont utilisés. Dans les conditions étudiées, les travaux n’ont fait ressortir aucun phénomène spécifique de corrosion et ont conclu, au premier ordre, que la contrainte mécanique ne modifie pas de manière importante la cinétique de corrosion de ces aciers.
 
 <!-- p. 460 -->
-<!-- entete-page: 460 PLR – RAP – Budget général / Budget annexe -->
 
 En 2023, le CEA a poursuivi les études sur la chimie du circuit secondaire des réacteurs à eau pressurisée, avec pour objectif d’améliorer la connaissance des phénomènes à l’origine de l’encrassement des générateurs de vapeur et du colmatage de leurs plaques entretoises. Cette recherche s’inscrit en soutien à l’optimisation de l’exploitation des réacteurs.
 
@@ -17753,7 +17323,6 @@ Dans le cadre du plan France relance, le CEA développe, avec ses partenaires in
 Dans le cadre de sa participation au projet Nuward[1], les études du CEA ont porté en particulier sur la mise en service en décembre 2023 de la boucle expérimentale EVEREST, destinée à tester le fonctionnement et les performances du système de refroidissement passif de Nuward. En parallèle, le CEA a apporté un soutien à l’industriel Naval Group, qui est chargé de l’industrialisation de la fabrication des Générateurs de Vapeur à Plaque (GVP). Outre ces études, le CEA est impliqué dans les études de sûreté visant en particulier à démontrer la stratégie de rétention du corium en cuve en cas d’accident grave.
 
 <!-- p. 461 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 461 -->
 
 Au-delà de sa participation au projet Nuward, le CEA mène des projets plus prospectifs sur des concepts de SMR pour des usages tel que la production d’hydrogène ou de carburants de synthèse, des applications calogènes industrielles ou pour le chauffage urbain, qui pourraient être combinés à une production électrique.
 
@@ -17776,7 +17345,6 @@ La subvention pour charges de services public participe au financement des coût
 Le CEA héberge un centre d’alerte (CENALT), à Bruyères-le-Châtel, qui surveille les séismes et analyse les risques de tsunamis en Méditerranée occidentale et dans l’Atlantique Nord-Est, afin d’alerter la Sécurité civile en cas d’évènement critique.
 
 <!-- p. 462 -->
-<!-- entete-page: 462 PLR – RAP – Budget général / Budget annexe -->
 
 [1]NUWARD® (abréviation de « NUclear forWARD ») est un projet de petit réacteur nucléaire modulaire (SMR en anglais pour « Small Modular Reactor ») en cours de développement par un consortium composé d’EDF, de TechnicAtome, de Naval Group, de Framatome, de Tractebel et du CEA.
 
@@ -17814,7 +17382,6 @@ Le CEA héberge un centre d’alerte (CENALT), à Bruyères-le-Châtel, qui surv
 Le Commissariat à l’énergie atomique et aux énergies alternatives (CEA) se positionne comme un accélérateur de la transition énergétique et soutient une approche intégrée du système énergétique de demain qui s’appuie sur les modes de production (énergie nucléaire et énergies renouvelables) et leurs interactions au sein du réseau (stockage, pilotage, conversion). Il développe des briques technologiques du système énergétique, en concentrant ses efforts sur des composants clés, pour les besoins nationaux et européens, à court et moyen terme, tout en explorant certaines pistes de plus long terme. Le CEA apporte une valeur ajoutée à la fois en matière de production d’électricité d’origine solaire photovoltaïque, de stockage de l’électricité, de composantes du mix énergétique comme le vecteur hydrogène. Les travaux sur les réseaux et l’efficacité énergétique sont développés dans un objectif d’optimisation globale de systèmes énergétiques via une approche multi-vecteurs « électricité, gaz, chaleur ».
 
 <!-- p. 463 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 463 -->
 
 Les crédits ouverts en LFI 2023 s’élevaient à 61 M€ en AE=CP. Les montants exécutés s’élèvent à 66,3 M€ en AE=CP. L’écart s’explique par des crédits redéployés depuis l’action 6 à hauteur de 5,3 M€ en AE=CP.
 
@@ -17847,7 +17414,6 @@ En complément de ces actions de développement sur la technologie des batteries
 Les principales activités de R&D du CEA dans le domaine de l’hydrogène concernent : les composants et les systèmes pour la production d’hydrogène par électrolyse à haute température (EHT), le stockage de l’hydrogène dans des réservoirs haute pression et plus récemment sous forme liquide (Liquid organic hydrogen carrier - LOHC[1] cryogénique) et la conversion avec les piles à combustible de type Proton Exchange Membrane Fuel Cells (PEMFC)[2], à basse température, ou les piles de type Solid oxide fuel cells (SOFC)[3], à haute température. Ces activités s’inscrivent parfaitement dans le cadre de la Stratégie nationale Hydrogène portée par l’État.
 
 <!-- p. 464 -->
-<!-- entete-page: 464 PLR – RAP – Budget général / Budget annexe -->
 
 En 2023, l’accompagnement de la société Genvia s’est poursuivi, notamment pour la réalisation et la validation d’un premier prototype industriel de 200 kg/jour de capacité de production d’hydrogène. Cette étape passe par la réalisation des premiers empilements (stacks) de puissance (~20 kW) et leur transfert en production chez Genvia sur son site de Béziers. Ces stacks servent d’éléments de base aux différents modules de puissance.
 
@@ -17874,7 +17440,6 @@ Les activités du CEA dans le second domaine s’articulent autour :
 [^3]: [3] Solid oxide fuel cells (SOFC).
 
 <!-- p. 465 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 465 -->
 
 #### SOUS-ACTION
 
@@ -17897,7 +17462,6 @@ L’IFPEN joue un rôle clé dans le développement de technologies innovantes d
 L’IFPEN a développé le capteur ÉLÉMENTS de polluants gazeux basé sur la spectrométrie UV. Cette innovation a été intégré à l’analyseur REAL-e, qui mesure les polluants automobiles, et à la Flair Box. Un contrat de transfert concernant la technologie ÉLÉMENTS a été signé en 2023 avec l’ETI française ENVEA. La gamme des composés mesurés sera élargie et le premier marché visé est celui des cheminées industrielles. Concernant Flair, l’année 2023 marque la consolidation du positionnement de la technologie dans la surveillance industrielle et environnementale des gaz avec le déploiement sur le site de stockage de gaz de TEREGA, dans le sud-ouest de la France, de 8 Flair Box, qui permettent d’analyser une large gamme de molécules à de très faibles teneurs. De plus, en partenariat avec Tidav, start-up ayant mis au point un drone capable de résister à de fortes rafales de vent, et l’Office national d’études et de recherches aérospatiales (ONERA), l’établissement développe une solution aéroportée du monitoring multi-gaz. Une extension de son utilisation devrait également permettre la surveillance du trafic maritime. L’Institut réalise des études d’impact des transports sur les émissions, des analyses de cycle de vie, et développe des outils de modélisation. Ainsi, en 2023, une étude a été conduite pour le ministère de la Transition écologique et de la cohésion des territoires (MTECT) concernant les motorisations deux roues alimentées en bioéthanol et une autre a débuté sur les émissions des véhicules lourds en usage réel. Par ailleurs, le comparateur interactif de l’empreinte environnementale des véhicules hybrides rechargeables (PHEV), développé de 2021 à 2022 pour le Concawe, a été étendu en 2023 aux poids lourds.
 
 <!-- p. 466 -->
-<!-- entete-page: 466 PLR – RAP – Budget général / Budget annexe -->
 
 Afin de guider les régions en matière de qualité de l’air et d’émissions polluantes liés à la mobilité, l’IFPEN a développé l’outil R-TAMS qui fournit en temps réel et avec précision les émissions de polluants du trafic routier, ainsi que les niveaux sonores afférents, offrant ainsi une vision globale de l’impact de la mobilité sur un territoire. Dans le cadre du projet Territoires d’Innovation de Grande Ambition (TIGA) Île-de-France « Construire au futur, habiter au futur », l’établissement, Paris Ouest La Défense et l’université Paris Nanterre ont collaboré pour comprendre les données de mobilité sur le territoire. Le site web « otsmob » a été créé pour mettre en avant le schéma directeur du plan vélo sur ce territoire. Recyclage des matériaux
 
@@ -17916,7 +17480,6 @@ Dans le domaine de la production de biocarburants avancés pour les transports r
 Concernant la chimie biosourcée, l’année 2023 a été marqué en particulier par le démarrage de l’expérimentateur pré-industriel Biobutterfly à Bassens, suivi de la production de lots de butadiène pour la fabrication d’élastomère entrant dans la composition des pneus par Michelin. Cette année a vu la finalisation du dossier de base procédé du projet Cerisea et la réalisation des études d’ingénierie de la première unité industrielle. Ce procédé permet la transformation de sucre en une molécule biosourcée utilisée dans la fabrication de résines non-toxiques et durables pour le collage du bois.
 
 <!-- p. 467 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 467 -->
 
 ##### Production d’énergie en milieu marin et stockage d’énergie
 
@@ -17943,7 +17506,6 @@ L’IFPEN a consolidé son positionnement comme accompagnateur technologique pou
 Dans le domaine des motorisations électriques, des projets de développement de moteurs et d’électroniques de puissance intégrant des solutions de l’IFPEN ont été menés en partenariat avec des sociétés françaises comme GCK et sa filiale Solution F, EREM ou Punch Powertrain France. Deux motorisations ont été validées, l’une en basse tension et forte densité de puissance pour la mobilité légère, et l’autre à forte tension et puissance continue supérieure à 300 kW pour une application off-road. Le projet Melchior, mené avec le CEA-Liten s’est achevé. Il a permis de prototyper une machine électrique innovante plus sobre en terme d’ACV, à base d’aimant recyclable. En 2024, cette action se poursuivra dans le cadre du projet européen Magellan coordonné par ORANO. Enfin, l’IFPEN a rejoint le projet européen Archimedes qui vise à augmenter l’efficacité et la durée de vie des électroniques de puissance à base de composants à grand gap dans l’automobile, l’aviation et les infrastructures.
 
 <!-- p. 468 -->
-<!-- entete-page: 468 PLR – RAP – Budget général / Budget annexe -->
 
 Concernant les batteries, le développement de méthodologies et des outils numériques se poursuit et sont intégrés dans le logiciel Simcenter Amesim de la société SIEMENS. Ces travaux visent à rendre les systèmes batteries plus performants, à mettre au point les nouvelles générations et à en améliorer le recyclage. Un effort particulier est consacré à l’étude et la modélisation de l’emballement thermique des cellules de batteries. En 2023, le projet européen MODALIS² s’est terminé, offrant d’excellents résultats de simulation des batteries Gen 3b (alliages avec du silicium pour les électrodes négatives) et Gen 4b (électrolytes solides). Plusieurs projets européens ont été lancés (HELENA, BATCAT, BATSS, HYLIST), afin de poursuivre les travaux sur cette thématique.
 
@@ -17962,7 +17524,6 @@ Les derniers développements en modélisation CFD 3D sont intégrés dans le cod
 Pour anticiper les besoins d’innovation à long terme et pour préparer le développement de nouveaux produits et procédés, l’IFPEN oriente en permanence ses questionnements scientifiques de façon à acquérir de nouvelles connaissances et compétences.
 
 <!-- p. 469 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 469 -->
 
 Depuis la compréhension des mécanismes à l’échelle atomique jusqu’à l’évaluation de l’impact économique et environnemental des procédés et produits, les neuf verrous scientifiques structurent l’ensemble du cheminement de la recherche et innovation de l’établissement.
 
@@ -17995,14 +17556,12 @@ L’IFPEN mène une politique de soutien aux PME, ETI et start-up dans les domai
 Pour identifier des opportunités de collaboration avec des PME ou jeunes entreprises innovantes et améliorer la veille sur de nouveaux domaines, l’établissement s’appuie sur un riche réseau de partenaires : incubateurs ciblés, réseaux de soutien à l’innovation ou encore le réseau des Instituts Carnot. L’Institut compte aujourd’hui une dizaine de partenaires parmi les incubateurs et accélérateurs ayant une dimension nationale ou plus locale. En 2023, l’IFPEN a débuté sa participation à l’EIC Scaling Club, réseau européen de financeurs en présidant le groupe de travail énergies renouvelables.
 
 <!-- p. 470 -->
-<!-- entete-page: 470 PLR – RAP – Budget général / Budget annexe -->
 
 Des réflexions sont également en cours sur la potentielle création d’entreprises autour d’innovations issues de ses travaux de recherche et développement. L’année 2023 a ainsi été marqué par la création de GreenWITS.
 
 Enfin, grâce à un dispositif d’essaimage, l’IFPEN accompagne également ses salariés dans leur projet d’entreprise. Après avoir soutenu en 2022, une salariée dans la création de SO SPONGE, une entreprise qui propose une solution de régulation de l’humidité dans les serres agricoles sans consommation d’énergie, IFP Investissement a contribué en 2023 au financement de la société en entrant au capital de celle-ci de manière minoritaire.
 
 <!-- p. 471 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 471 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -18070,12 +17629,10 @@ Enfin, grâce à un dispositif d’essaimage, l’IFPEN accompagne également se
 <!-- /tableau -->
 
 <!-- p. 472 -->
-<!-- entete-page: 472 PLR – RAP – Budget général / Budget annexe -->
 
 Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023, leur réalisation 2022 est sans objet. Les crédits versés par le programme aux autres établissements hors programme 190 l’ont été en grande partie dans le cadre de la recherche aéronautique civile.
 
 <!-- p. 473 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 473 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -18116,7 +17673,6 @@ L’évolution du schéma d’emploi de l’IRSN (périmètre sous-plafond) est 
 - l’évolution en réalisation prend en compte l’évolution des ETP entre le 31/12/2022 et le 31/12/2023, dont +35,6 ETP CDI. L’évolution est principalement liée aux CDI.
 
 <!-- p. 474 -->
-<!-- entete-page: 474 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p474-t136 pages=474 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -18147,7 +17703,6 @@ Ce schéma reflète +18 ETP pour l’IFPEN en raison de sa politique de reconsti
 <!-- /tableau -->
 
 <!-- p. 475 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 475 -->
 
 ## Opérateurs
 
@@ -18170,7 +17725,6 @@ Les domaines d’activité relatifs aux nouvelles technologies de l’énergie (
 De nombreux partenariats sont noués avec les milieux industriels et académiques nationaux, européens et internationaux. L’IFPEN contribue à la création de richesse et d’emplois, en soutenant la compétitivité des acteurs industriels et en favorisant le développement économique des filières liées aux secteurs de la mobilité, de l’énergie et des éco-industries. La mise sur le marché de ses innovations se fait au travers de collaborations étroites avec des industriels et via les filiales de son groupe. L’IFPEN accompagne le développement de start-up et PME dans le cadre d’accords leur permettant de bénéficier de son savoir-faire technique et juridique.
 
 <!-- p. 476 -->
-<!-- entete-page: 476 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p476-t165 pages=476 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -18205,7 +17759,6 @@ Les financements liés au programme 362 « Écologie » de la mission « plan de
 - isolation et rénovation des ventilations. Les financements liés aux autres programmes (P218 et P348 pour 2023) s’expliquent par le développement de programmes de recherche communs avec d’autres établissements.
 
 <!-- p. 477 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 477 -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -18257,7 +17810,6 @@ Avertissement Le compte financier de l’opérateur a été certifié par un com
 - les autres produits sont constitués à hauteur de 143 M€ par des ressources propres, en particulier par des redevances (52,9 M€), prestations et recherches collaboratives (38,2 M€), dividendes (43,2 M€), production immobilisée (6,5 M€), quote-part de subvention d’investissement (1,5 M€) et produits exceptionnels (1,1 M€) ;
 
 <!-- p. 478 -->
-<!-- entete-page: 478 PLR – RAP – Budget général / Budget annexe -->
 
 - les dépenses de personnel correspondent à la masse salariale, charges sociales incluses, pour un montant de 155,1 M€. Le nombre d’ETPT rémunérés en 2023 est de 1 746.
 
@@ -18305,7 +17857,6 @@ L’amélioration de la trésorerie en fin d’année 2023 par rapport au BI 202
 <!-- /tableau -->
 
 <!-- p. 479 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 479 -->
 
 <!-- tableau id=p479-t151 pages=479 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -18339,7 +17890,6 @@ Le gouvernement a déposé un projet de loi relatif à une évolution de l’org
 - Le transfert des personnels de la direction de l’expertise nucléaire de défense vers le CEA pour une mise à disposition du délégué à la sureté nucléaire et à la radioprotection pour les activités et installations intéressant la défense. Indépendamment des futures structures d’accueil des activités menées jusqu’en 2024 par l’IRSN, la mise en œuvre des missions de l’IRSN s’inscrit, depuis plusieurs années, dans un contexte présentant des enjeux et des défis majeurs, à la fois du fait de l’évolution du paysage électronucléaire en lien avec la transition énergétique, de l’usage croissant et diversifiés des rayonnements ionisants que ce soit dans le monde de la recherche ou du secteur médical, des attentes sociétales croissantes sur la compréhension des risques et d’accès à l’expertise.
 
 <!-- p. 480 -->
-<!-- entete-page: 480 PLR – RAP – Budget général / Budget annexe -->
 
 En réponse à ces attentes et à ces enjeux, l’action de l’IRSN s’organise autour des quatre axes stratégiques suivants :
 
@@ -18386,7 +17936,6 @@ Par ailleurs, l’importance de la disponibilité opérationnelle du réacteur C
 <!-- /tableau -->
 
 <!-- p. 481 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 481 -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2023. Leur réalisation 2022 est sans objet. La subvention pour charge de service public allouée à l’IRSN au titre du programme 190 s’élève à 175,1 M€ en 2023, en augmentation de +7,7 M€ par rapport à 2022, à la suite des différents constats posés concernant la soutenabilité financière de l’Institut.
 
@@ -18419,7 +17968,6 @@ Avertissement Le compte financier de l’opérateur a été certifié par un com
 <!-- /tableau -->
 
 <!-- p. 482 -->
-<!-- entete-page: 482 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p482-t141 pages=482 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -18455,7 +18003,6 @@ L’insuffisance d’autofinancement, prévue lors du BI 2023 à -1,7 M€, s’
 L’écart entre BI et exécution en ressources est de -14,3 M€, dont +1,2 liés à la CAF, -13,5 M€ lié au reclassement de subvention, et -2 M€ sur financements d’investissement (12,2 M€ prévus en BI au titre du plan de relance, exécutés à hauteur de 10,3 M€).
 
 <!-- p. 483 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 483 -->
 
 ##### Emplois
 
@@ -18517,7 +18064,6 @@ L’évolution significative du niveau de trésorerie par rapport au niveau pré
 <!-- /tableau -->
 
 <!-- p. 484 -->
-<!-- entete-page: 484 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p484-t151 pages=484 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -18575,7 +18121,6 @@ L’évolution significative du niveau de trésorerie par rapport au niveau pré
 <!-- /tableau -->
 
 <!-- p. 485 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 485 -->
 
 <!-- tableau id=p485-t127 pages=485 -->
 - **Unité** : (en milliers d'euros)
@@ -18604,7 +18149,6 @@ En fonctionnement, l’exécution des CP, de -4,7 M€ par rapport au BI, compre
 L’exécution est en retrait de -0,8 M€ par rapport au budget initial, soit 293,6 M€ au lieu de 294,4 M€. Cet écart comprend notamment un décalage de versement de financements de -1,1 M€ concernant le projet de recherche en sûreté des systèmes passifs, et un écart favorable de 0,5 M€ au titre de la contribution versée par les exploitants en lien avec le décalage de l’impact financier de la sortie de deux installations nucléaires de base - INB du périmètre assujetti. Par rapport au budget initial 2023, le solde budgétaire s’améliore de 9,3 M€, +5,7 M€ au lieu de -3,6 M€, et l’évolution de la trésorerie s’améliore de 10,4 M€, +6,1 M€ au lieu de -4,3 M€, principalement sous l’effet de la limitation des dépenses de fonctionnement et du décalage des dépenses d’investissement, évoqués ci-dessus.
 
 <!-- p. 486 -->
-<!-- entete-page: 486 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p486-t151 pages=486 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -18626,7 +18170,6 @@ L’exécution est en retrait de -0,8 M€ par rapport au budget initial, soit 2
 # PROGRAMME 192 : Recherche et enseignement supérieur en matière économique et industrielle
 
 <!-- p. 488 -->
-<!-- entete-page: 488 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -18647,7 +18190,6 @@ Le soutien public à la recherche se traduit, dans le cadre du programme 192, en
 Considérant ces évaluations positives, et conformément aux recommandations du rapport remis au Gouvernement par le député Paul Midy en juin 2023, le dispositif JEI a été renforcé par la loi de finances pour 2024. Les avantages sont étendus à une nouvelle catégorie « Jeunes entreprises de croissance » (JEC), et les particuliers investissant dans des JEI/JEC sont désormais éligibles à des réductions d’impôt. Parallèlement, l’exonération totale ou partielle des bénéfices a été supprimée pour les JEI créées à partir du 1er janvier 2024. Les exonérations de cotisations sociales et d’impôts locaux restent maintenues.
 
 <!-- p. 489 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 489 -->
 
 La réduction d’impôt au titre de la souscription de parts de fonds communs de placement dans l’innovation (FCPI), l’amortissement exceptionnel sur cinq ans des investissements réalisés dans les petites et moyennes entreprises innovantes, et l’imputation sur le revenu global du déficit provenant des frais de prise de brevet et de maintenance représentent, en cumulé, 57 M€ de dépenses fiscales.
 
@@ -18666,7 +18208,6 @@ Au-delà de ces actions de soutien à l’innovation, le programme porte une par
 - Le nouveau décret constitutif de l’École nationale supérieure de création industrielle (ENSCI) est paru au Journal officiel le 21 novembre 2023, actant notamment le passage de la tutelle de la DGE au Conseil général de l’économie (CGE) ainsi que la création d’un conseil scientifique et d’un conseil d’administration resserré. L’ENSCI a été évaluée par le Haut Conseil de l’évaluation de la recherche et de l’enseignement supérieur (HCERES) en octobre 2023, dont le rapport doit être communiqué au printemps 2024 pour la phase contradictoire. La recherche de l’école se structure progressivement pour s’intégrer dans le paysage de la recherche de l’enseignement supérieur. Un accord stratégique avec l’université Paris-Saclay a été signé le 1er septembre 2023. Les effectifs en formation initiale (création industrielle et design textile) restent stables. Les effectifs en mastère spécialisé ont augmenté à partir de 2021 avec la création d’un troisième mastère spécialisé ;
 
 <!-- p. 490 -->
-<!-- entete-page: 490 PLR – RAP – Budget général / Budget annexe -->
 
 Enfin, par le biais des dotations versées au Laboratoire national de métrologie et d’essais (LNE), le programme promeut des actions de transfert de connaissances du LNE vers l’industrie et participe à la compétitivité des entreprises en ayant un rôle majeur dans la définition de standards internationaux en matière de mesure. Le LNE a poursuivi ses travaux sur les thématiques ciblées dans le contrat d’objectifs : technologies quantiques, intelligence artificielle, nanométrologie, fabrication additive, métrologie chimique pour la santé et l’environnement. Dans le domaine de la métrologie scientifique, le LNE a achevé des projets dans le domaine de la transition écologique (environnement, qualité de l’air et énergie) et de la métrologie électrique. Enfin, le LNE a contribué activement à l’adoption par l’ITU (Union Internationale des Télécommunications) du Temps universel coordonné (UTC) « continu » comme l’échelle de temps de référence recommandée au niveau international. Cette avancée majeure permettra de supprimer les secondes dites intercalaires pour ainsi éviter les risques de dysfonctionnement d’infrastructures numériques. C’est le fruit d’un travail de plus de 23 années pour lequel la France a joué un rôle majeur.
 
@@ -18695,7 +18236,6 @@ Enfin, par le biais des dotations versées au Laboratoire national de métrologi
 [^3]: [3] DGE, Rapport du Gouvernement au Parlement, juin 2022.
 
 <!-- p. 491 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 491 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -18728,7 +18268,6 @@ L’objectif 1 est associé à l’action « Organismes de formation supérieure
 L’activité de recherche des écoles placées sous tutelle du ministère de l’économie, des finances et de la souveraineté industrielle et numérique est largement orientée vers les préoccupations des entreprises, auxquelles elles entendent répondre par une démarche scientifique de haut niveau, se traduisant notamment par la production de résultats donnant lieu à des publications de premier rang international. Ce modèle de recherche partenariale vise à développer dans les laboratoires des écoles des actions de recherche menées en étroite collaboration avec les entreprises dans un souci de transfert technologique, et permet ainsi d’allier la production de connaissances académiques et leur valorisation industrielle.
 
 <!-- p. 492 -->
-<!-- entete-page: 492 PLR – RAP – Budget général / Budget annexe -->
 
 Le financement de la recherche est ainsi assuré à quasi parité par la partie de la subvention pour charges de service public et les salaires d’agents de l’État affectés à la recherche, et par des ressources propres, constituées des financements des entreprises, les apports des collectivités locales et les financements publics nationaux et européens sur projets. La crise sanitaire de 2020 et 2021 a rendu incertaines les prévisions.
 
@@ -18761,7 +18300,6 @@ Mode de calcul : Publications scientifiques de rang « A » annuelles, rapporté
 Le résultat ne peut pas être estimé au moment de la rédaction du rapport annuel de performances.
 
 <!-- p. 493 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 493 -->
 
 #### INDICATEUR
 
@@ -18812,7 +18350,6 @@ Mode de calcul : cet indicateur est calculé sur la base de réponses obtenues a
 L’excellent taux d’emploi à 6 mois des ingénieurs et managers confirme la forte attractivité des métiers d’ingénieurs et de managers des entreprises et atteint un niveau légèrement supérieur au taux global des écoles de la Conférence des grandes écoles. Il faut noter que le taux de recrutement des diplômés des écoles du programme à 18 mois est encore supérieur (97 %).
 
 <!-- p. 494 -->
-<!-- entete-page: 494 PLR – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 2 – Favoriser l'innovation par les entreprises
 
@@ -18859,7 +18396,6 @@ Pour rappel, les données nécessaires au calcul de cet indicateur, à savoir la
 Pour l’année 2021, le résultat définitif (+117 %) s’établit nettement au-dessus du résultat provisoire communiqué dans le projet annuel de performances (PAP) pour 2024 (+78 %), ce qui s’explique par les différentes sources de données d’emploi. On observe également que le niveau de l’indicateur est proche de celui de 2020 (+137 %) bien que moins élevé. Ceci conduit à la même conclusion qu’en 2020 : les JEI semblent avoir été plus résilientes face à la crise sanitaire que leurs homologues non-JEI.
 
 <!-- p. 495 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 495 -->
 
 #### INDICATEUR
 
@@ -18878,7 +18414,6 @@ Pour l’année 2021, le résultat définitif (+117 %) s’établit nettement au
 Pour 2022, le chiffre s’établit à 343, après consolidation des données mi-2023, le temps que les dépôts aient bien été pris en compte par l’INPI. La cible pour les cinq ans du programme 2018-2022 s’établissait à 2 000 brevets. Bien que le résultat final soit d’environ 1 700, le résultat est satisfaisant, en tenant compte de l’impact de la crise COVID-19. Il est notable que pour des thématiques aussi précises d’innovation dans un domaine – la microélectronique – déjà très breveté, le nombre de dépôts par an se maintienne et se stabilise à ce niveau.
 
 <!-- p. 496 -->
-<!-- entete-page: 496 PLR – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -18921,7 +18456,6 @@ Pour 2022, le chiffre s’établit à 343, après consolidation des données mi-
 <!-- /tableau -->
 
 <!-- p. 497 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 497 -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -18956,7 +18490,6 @@ Pour 2022, le chiffre s’établit à 343, après consolidation des données mi-
 <!-- /tableau -->
 
 <!-- p. 498 -->
-<!-- entete-page: 498 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p498-t222 pages=498 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -18992,7 +18525,6 @@ Pour 2022, le chiffre s’établit à 343, après consolidation des données mi-
 <!-- /tableau -->
 
 <!-- p. 499 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 499 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -19042,7 +18574,6 @@ Pour 2022, le chiffre s’établit à 343, après consolidation des données mi-
 <!-- /tableau -->
 
 <!-- p. 500 -->
-<!-- entete-page: 500 PLR – RAP – Budget général / Budget annexe -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -19073,7 +18604,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 501 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 501 -->
 
 ## Justification au premier euro
 
@@ -19121,7 +18651,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 502 -->
-<!-- entete-page: 502 PLR – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -19146,7 +18675,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 503 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 503 -->
 
 <!-- tableau id=p503-t171 pages=503 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -19180,7 +18708,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 504 -->
-<!-- entete-page: 504 PLR – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -19225,7 +18752,6 @@ L’action n° 1 représente 4 152 ETPT rémunérés par les établissements (18
 <!-- /tableau -->
 
 <!-- p. 505 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 505 -->
 
 DÉPENSES DE FONCTIONNEMENT
 
@@ -19255,7 +18781,6 @@ S’agissant du GENES, les dépenses destinées aux bourses sociales des élève
 Enfin, une subvention de 200 000 € a été versée au GIP « Grande école du numérique » (GEN). Par arrêté du 21 octobre 2021, le GIP GEN est actuellement à durée indéterminée. Il a pour objectif de répondre aux besoins d’emplois dans le secteur du numérique et de favoriser l’insertion sociale et professionnelle des personnes éloignées de l’emploi et de la formation, en particulier des jeunes, des femmes et des publics issus des quartiers prioritaires de la politique de la ville. Pour son fonctionnement, la GEN bénéficie d’une subvention de trois ministères (trois fois 200 000 €), le ministère chargé de l’emploi, le ministère chargé de l’éducation et de la jeunesse et le ministère de l’économie, des finances et de la souveraineté industrielle et numérique. En 2023, la GEN a continué la réalisation de sa feuille de route : appel à projets innovation, appel à labellisation de formations, mise en place d’un observatoire des métiers du numérique (GEN-SCAN).
 
 <!-- p. 506 -->
-<!-- entete-page: 506 PLR – RAP – Budget général / Budget annexe -->
 
 DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
@@ -19294,7 +18819,6 @@ L’action 2 « Soutien et diffusion de l’innovation technologique » vise à 
 <!-- /tableau -->
 
 <!-- p. 507 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 507 -->
 
 DÉPENSES DE FONCTIONNEMENT
 
@@ -19313,7 +18837,6 @@ Dans le secteur énergétique, des projets ont permis de développer de nouveaux
 Enfin, le RNMF a contribué activement, en 2023, à l’adoption par l’ITU (Union Internationale des Télécommunications) du Temps universel coordonné (UTC) « continu » comme l’échelle de temps de référence recommandée au niveau international. Cette avancée majeure permettra de supprimer les secondes dites intercalaires pour ainsi éviter les risques de dysfonctionnement d’infrastructures numériques. C’est le fruit d’un travail de plus de 23 années pour lequel la France a joué un rôle majeur.
 
 <!-- p. 508 -->
-<!-- entete-page: 508 PLR – RAP – Budget général / Budget annexe -->
 
 L’écart entre la LFI 2023 (4 884 052 €) et l’exécution (4 557 167 €), de -326 885 €, est lié à la réserve de précaution et à l’application d’un surgel, d’une part, et à un redéploiement entre les trois enveloppes de crédits disponibles du LNE, d’autre part, les crédits d’intervention (T6) et de la dotation en fonds propres (T7) ayant été légèrement diminués au profit de la SCSP.
 
@@ -19345,7 +18868,6 @@ L’écart entre la LFI 2023 (0,37 M€ en AE et 16,5 M€ en CP) et l’exécut
 L’action 3 porte les dépenses des dispositifs du FCE (fonds de compétitivité des entreprises), dont le programme Nano 2022 couvrant la période 2018 - 2022, RAPID (financé par des crédits transférés du ministère des armées jusqu’à 2020, date de sa mise en extinction sur le programme) et du FUI (fonds unique interministériel des pôles de compétitivité), dispositif mis en extinction depuis 2019 sur le programme. L’action 3 (dépenses cumulées d’intervention et de fonctionnement) fait apparaître une consommation d’autorisations d’engagement de 10 918 160 € (une fois neutralisés 115 278 313 € de retraits d’AE engagées les années antérieures à 2023) et de crédits de paiements de 151 477 6780 €. L’écart entre les crédits ouverts sur l’action 3 en LFI et les crédits consommés est lié à la réserve de précaution, à un surgel de crédits, à un redéploiement interne au programme, aux reports et à un transfert entrant de crédits dont le détail figure ci-dessus. En autorisations d’engagement (données nettes CHORUS), ce montant est inférieur de 115 278 313 € au montant effectif des engagements de l’État réalisés au cours de l’exercice 2023. Cet écart s’explique par des mouvements sur des engagements juridiques des années antérieures (retraits d’AE) qui viennent minorer la consommation CHORUS.
 
 <!-- p. 509 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 509 -->
 
 Pour déterminer la consommation effective, il convient d’effectuer les retraitements suivants :
 
@@ -19393,7 +18915,6 @@ D’autres projets du FCE ont fait l’objet de paiements de restes à payer en 
 - Les paiements réalisés au titre des projets de recherche et développement stratégique se sont élevés à 2,4 M€.
 
 <!-- p. 510 -->
-<!-- entete-page: 510 PLR – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -19450,7 +18971,6 @@ D’autres projets du FCE ont fait l’objet de paiements de restes à payer en 
 <!-- /tableau -->
 
 <!-- p. 511 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 511 -->
 
 Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023, leur réalisation 2022 est sans objet.
 
@@ -19494,7 +19014,6 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023
 Le schéma d’emplois (+7 ETP) comprend la réalisation de +2 EPT sur le GENES et de +5 ETP au GMT.
 
 <!-- p. 512 -->
-<!-- entete-page: 512 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p512-t183 pages=512 -->
 - **Titre** : FISCALITÉ AFFECTÉE AUX OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
@@ -19508,7 +19027,6 @@ Le schéma d’emplois (+7 ETP) comprend la réalisation de +2 EPT sur le GENES 
 <!-- /tableau -->
 
 <!-- p. 513 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 513 -->
 
 ## Opérateurs
 
@@ -19531,7 +19049,6 @@ Le CREST est un centre de recherche pluridisciplinaire, structuré autour de qua
 L’ENSAE – ENSAI Formation Continue forme près de 1 200 stagiaires par an dans les domaines des statistiques, de l’économie et de la finance. ENSAE – ENSAI Formation Continue développe notamment une offre de formations longues aboutissant sur une certification reconnue par la commission nationale de la certification professionnelle, en inter ou en intra-entreprises. Ses formations s’adressent également à un public international (statisticiens européens). Enfin, il contribue à la création de « MOOCs »[1] avec Openclassroom.
 
 <!-- p. 514 -->
-<!-- entete-page: 514 PLR – RAP – Budget général / Budget annexe -->
 
 - l’implantation, de l’ENSAE Paris et du CREST sur le campus de Paris Saclay permet de renforcer les synergies en matière d’enseignement et de recherche avec d’autres établissements présents sur le plateau de Saclay et notamment ceux de l’Institut Polytechnique de Paris avec par exemple la création du centre interdisciplinaire de recherche et d’enseignement consacré à l’IA et aux Sciences des données (Hi ! Paris) ;
 
@@ -19568,7 +19085,6 @@ L’ENSAE – ENSAI Formation Continue forme près de 1 200 stagiaires par an da
 [^1]: [1] « massive open online course » en anglais = formation en ligne ouverte à tous Principaux axes stratégiques de développement
 
 <!-- p. 515 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 515 -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -19623,7 +19139,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 516 -->
-<!-- entete-page: 516 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p516-t154 pages=516 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -19690,7 +19205,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 517 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 517 -->
 
 <!-- tableau id=p517-t150 pages=517 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -19745,7 +19259,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 (1) La réalisation reprend la présentation du RAP 2022. (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2023.
 
 <!-- p. 518 -->
-<!-- entete-page: 518 PLR – RAP – Budget général / Budget annexe -->
 
 #### OPÉRATEUR Groupe Mines Télécom
 
@@ -19766,7 +19279,6 @@ En 2023, les écoles du groupe comptaient 14 912 élèves, dont 10 417 élèves 
 Les écoles forment des ingénieurs dotés d’une culture scientifique et technologique orientée vers l’innovation et de compétences managériales ainsi que des docteurs aptes à contribuer au développement technologique des entreprises. Les diplômes d’ingénieur et de management sont enregistrés de droit au répertoire national des compétences professionnelles (RNCP) et décrit individuellement par des fiches publiquement accessibles sur le site de France compétences. L’implication des écoles dans l’enseignement des problématiques de responsabilité sociétale et environnementale a été développé de façon très ambitieuse afin d’impliquer les ingénieurs et managers formés dans les dynamiques de développement durable, d’économie circulaire et d’adaptation au changement climatique dans les domaines industriels et des services.
 
 <!-- p. 519 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 519 -->
 
 Les écoles du Groupe assurent également la formation initiale de deux corps de fonctionnaires : les ingénieurs du corps des mines (à Mines Paris et à Télécom Paris) et les ingénieurs de l’industrie et des mines (à l’IMT Nord Europe).
 
@@ -19789,7 +19301,6 @@ L’excellence de sa recherche lui a permis de tisser des liens étroits avec le
 Depuis mars 2006, deux regroupements des écoles du Groupe sont labellisés Carnot par le ministère chargé de la recherche, eu égard au niveau et à la qualité de leur recherche partenariale. Ces deux labels : « Télécom et Société numérique » et « M.I.N.E.S » (Méthodes Innovantes pour l’entreprise et la Société) ont été renouvelés en 2020 pour des périodes de 5 ans.
 
 <!-- p. 520 -->
-<!-- entete-page: 520 PLR – RAP – Budget général / Budget annexe -->
 
 Les écoles du groupe participent à de nombreux pôles de compétitivité à vocation mondiale. Elles sont également très impliquées dans le programme cadre de recherche et de développement technologique Horizon Europe de l’Union européenne. Il faut noter quelques succès remportés dans l’obtention des très sélectives bourses ERC (conseil européen de recherche).
 
@@ -19858,12 +19369,10 @@ Après l’adoption d’une stratégie renforçant son positionnement sur quatre
 <!-- /tableau -->
 
 <!-- p. 521 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 521 -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2023. Leur réalisation 2022 est sans objet.
 
 <!-- p. 522 -->
-<!-- entete-page: 522 PLR – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -19918,7 +19427,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 523 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 523 -->
 
 <!-- tableau id=p523-t154 pages=523 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -19983,7 +19491,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 524 -->
-<!-- entete-page: 524 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p524-t151 pages=524 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -20038,7 +19545,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 (1) La réalisation reprend la présentation du RAP 2022. (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2023.
 
 <!-- p. 525 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 525 -->
 
 #### OPÉRATEUR LNE - Laboratoire national de métrologie et d'essais
 
@@ -20063,7 +19569,6 @@ Dans le domaine de la métrologie scientifique, le LNE a achevé des projets dan
 Les investissements engagés dans la performance énergétique ont été moindres qu’en 2022 afin de préserver la situation financière de l’établissement, dans un contexte de très forte croissance des coûts de l’énergie. La mise en œuvre du schéma prévisionnel de stratégie immobilière a ainsi légèrement marqué le pas en 2023. Les investissements de laboratoire ont en revanche sensiblement progressé. L’essentiel de ces investissements a en effet été financé (4 M€ sur 6,6 M€) par le Plan national quantique.
 
 <!-- p. 526 -->
-<!-- entete-page: 526 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p526-t165 pages=526 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -20094,7 +19599,6 @@ Les investissements engagés dans la performance énergétique ont été moindre
 <!-- /tableau -->
 
 <!-- p. 527 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 527 -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -20140,7 +19644,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 528 -->
-<!-- entete-page: 528 PLR – RAP – Budget général / Budget annexe -->
 
 La subvention de l’État est supérieure au niveau intégré au budget initial, bien que la réserve de précaution ait été supérieure à celle anticipée par le LNE dans ce cadre (le taux de mise en réserve a été rehaussé en cours d’année). La subvention versée par le programme 192 a été à ce titre diminuée de 75 k€, la subvention versée par ACTIA (réseau des instituts techniques de l’agro-alimentaire) également de 1 k€, mais la subvention versée par le ministère chargé de la recherche (+50 k€) n’était pas intégrée au budget, tout comme l’aide énergie dont le LNE a bénéficié en 2023 (+369 k€). Le financement de l’actif par l’État est légèrement inférieur au budget car la subvention pour charges d’investissement a été inférieure à celle prévue au budget, en raison du surgel et de la légère modification de la répartition des crédits en gestion entre les 3 titres budgétaires. A cela s’ajoute le fait que la subvention perçue par le LNE dans le cadre du réseau de la métrologie française étant enregistrée en compte de tiers, seule la part engagée par le LNE pour investir dans l’année apparaît sur la ligne « financement de l’actif par l’État » ; celle-ci a été légèrement inférieure aux prévisions.
 
@@ -20185,7 +19688,6 @@ La trésorerie très excédentaire s’explique à la fois par la croissance des
 <!-- /tableau -->
 
 <!-- p. 529 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 529 -->
 
 (1) La réalisation reprend la présentation du RAP 2022. (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2023. Les effectifs sous plafond sont stables. Les effectifs hors plafond sont en retrait par rapport à la prévision, en raison du gel des recrutements opéré au cours du 1er semestre 2023. L’anticipation d’une forte augmentation de la facture énergétique a en effet conduit le LNE à geler les recrutements dès le début de l’année. A cela s’ajoute le flux de départs en retraite (une quinzaine par an) et de démissions.
 
@@ -20196,7 +19698,6 @@ Le nombre de contrats aidés (contrats de recherche financés par le ministère 
 # PROGRAMME 191 : Recherche duale (civile et militaire)
 
 <!-- p. 532 -->
-<!-- entete-page: 532 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -20231,7 +19732,6 @@ En ce qui concerne le CEA, la gouvernance du P191 a été formalisée dans un ac
 ##### INDICATEUR 1.1 : Proportion du montant de projets dont des retombées potentielles pour la défense ont été précisément identifiées
 
 <!-- p. 533 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 533 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -20268,7 +19768,6 @@ Dénominateur : montant du programme 191
 Ce résultat s’explique majoritairement par le fait que les industriels titulaires des marchés du CNES ont pris du retard par rapport aux échéances, et dans une moindre mesure par la levée tardive de la réserve de précaution en toute fin d’année et qui n’a pu être utilisée par le CNES en 2023. Concernant le CNES, l’indicateur est calculé sur la base des crédits de paiements consacrés aux projets ayant des retombées avérées pour la défense. Une part importante de ces projets est contractualisée auprès des industriels du secteur spatial, qui n’ont pu tenir les échéances prévues en fin d’année 2023, entraînant ainsi un report des paiements en 2024, principalement sur les projets CASTOR et Constellation Optique 3D (CO3D).
 
 <!-- p. 534 -->
-<!-- entete-page: 534 PLR – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits
 
@@ -20313,7 +19812,6 @@ Ce résultat s’explique majoritairement par le fait que les industriels titula
 <!-- /tableau -->
 
 <!-- p. 535 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 535 -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -20352,7 +19850,6 @@ Ce résultat s’explique majoritairement par le fait que les industriels titula
 <!-- /tableau -->
 
 <!-- p. 536 -->
-<!-- entete-page: 536 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p536-t222 pages=536 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -20372,7 +19869,6 @@ Ce résultat s’explique majoritairement par le fait que les industriels titula
 <!-- /tableau -->
 
 <!-- p. 537 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 537 -->
 
 ## Justification au premier euro
 
@@ -20420,7 +19916,6 @@ Ce résultat s’explique majoritairement par le fait que les industriels titula
 <!-- /tableau -->
 
 <!-- p. 538 -->
-<!-- entete-page: 538 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p538-t177 pages=538 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -20444,7 +19939,6 @@ Ce résultat s’explique majoritairement par le fait que les industriels titula
 <!-- /tableau -->
 
 <!-- p. 539 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 539 -->
 
 <!-- tableau id=p539-t171 pages=539 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -20478,7 +19972,6 @@ Ce résultat s’explique majoritairement par le fait que les industriels titula
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 540 -->
-<!-- entete-page: 540 PLR – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -20530,7 +20023,6 @@ En ce qui concerne les sciences du vivant en 2023, cinq projets pluriannuels son
 - le développement et l’optimisation d’un nez optoélectronique pour l’analyse des odeurs et des composés organiques volatiles.
 
 <!-- p. 541 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 541 -->
 
 <!-- tableau id=p541-t113 pages=541 -->
 | Niveau | Description | AE › LFI | AE › Utilisation | AE › Écart Utilisation / LFI | CP › LFI | CP › Utilisation | CP › Écart Utilisation / LFI |
@@ -20571,7 +20063,6 @@ En ce qui concerne les sciences du vivant en 2023, cinq projets pluriannuels son
 <!-- /tableau -->
 
 <!-- p. 542 -->
-<!-- entete-page: 542 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p542-t167 pages=542 -->
 - **Titre** : ACTION 02 – Recherche duale en sciences et techniques de l'information et de la communication
@@ -20619,7 +20110,6 @@ Les principaux résultats obtenus dans le domaine des composants et de la photon
 Le bon avancement des travaux dans les trois domaines couverts par l’action 02 justifient du bien-fondé des investissements réalisés en 2023.
 
 <!-- p. 543 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 543 -->
 
 <!-- tableau id=p543-t136 pages=543 -->
 | Niveau | Description | AE › LFI | AE › Utilisation | AE › Écart Utilisation / LFI | CP › LFI | CP › Utilisation | CP › Écart Utilisation / LFI |
@@ -20660,7 +20150,6 @@ Le bon avancement des travaux dans les trois domaines couverts par l’action 02
 <!-- /tableau -->
 
 <!-- p. 544 -->
-<!-- entete-page: 544 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p544-t161 pages=544 -->
 - **Titre** : ACTION 03 – Recherche duale dans le domaine aérospatial
@@ -20688,7 +20177,6 @@ En 2023, la participation de l’État dans le cadre de cette action a permis no
 - KINEIS/SATAIS : il est prévu une participation au financement de la démonstration en orbite d’une mission AIS (Automatic Identification System) haute performance à l’aide d’une constellation de nanosatellites. La société KINEIS a été créée fin 2018 pour porter ce projet ambitieux de constellation d’une vingtaine de nanosatellites en LEO (Low Earth Orbit), afin de couvrir l’évolution des besoins dans le domaine de la collecte de données et de développer de nouveaux marchés institutionnels et commerciaux autour de l’Internet des Objets. Le point clé de démarrage du projet a eu lieu fin 2019. Un accord entre le CNES, le ministère des armées et la société KINEIS a été conclu en avril 2020 sur le périmètre des bénéficiaires pour la diffusion des données AIS au ministère. Une extension des capacités de l’AIS haute performance a été décidée mi-2023 et la mise à poste est prévue en 2024.
 
 <!-- p. 545 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 545 -->
 
 - Dans le domaine de l’exploitation des données spatiales, deux programmes sont en cours : les « services analytics duaux (SAND) » qui visent à enrichir les outils et services d’analyse des données spatiales pour répondre à la fois à des besoins défense et civils et les « services 3D duaux (S3D2) », qui ont pour objectif de proposer des applications utilisant des données de la mission CO3D ou des capteurs optiques disponibles. Deux projets de cas d’usage en rupture applicative ont été contractualisés (Cartographie des dégâts post-tempêtes et Planification de vol de drone) avec un démarrage en janvier 2024 et un appel d’offres a été lancé sur trois autres thématiques à l’été 2023.
 
@@ -20726,7 +20214,6 @@ En 2023, la participation de l’État dans le cadre de cette action a permis no
 <!-- /tableau -->
 
 <!-- p. 546 -->
-<!-- entete-page: 546 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p546-t157 pages=546 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -20776,7 +20263,6 @@ Dans le domaine des systèmes énergétiques embarqués, les recherches sont ori
 - contribution à l’émergence d’une filière française de production de biogaz compétitive par gazéification hydrothermale.
 
 <!-- p. 547 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 547 -->
 
 <!-- tableau id=p547-t127 pages=547 -->
 | Niveau | Description | AE › LFI | AE › Utilisation | AE › Écart Utilisation / LFI | CP › LFI | CP › Utilisation | CP › Écart Utilisation / LFI |
@@ -20817,7 +20303,6 @@ Dans le domaine des systèmes énergétiques embarqués, les recherches sont ori
 <!-- /tableau -->
 
 <!-- p. 548 -->
-<!-- entete-page: 548 PLR – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -20845,7 +20330,6 @@ Dans le domaine des systèmes énergétiques embarqués, les recherches sont ori
 # PROGRAMME 142 : Enseignement supérieur et recherche agricoles
 
 <!-- p. 550 -->
-<!-- entete-page: 550 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -20872,7 +20356,6 @@ L’enseignement supérieur agricole connaît une augmentation de 2 % de ses eff
 La priorité est donnée à la réussite des élèves et étudiants, à leur insertion professionnelle, à la promotion sociale, ainsi qu’à l’appui à l’enseignement technique agricole, notamment par la formation initiale et continue de ses personnels et par le transfert des résultats de la recherche. Le recrutement post-bac des ENV a atteint ses objectifs en matière de diversification sociale avec 35 % de boursiers sur critères sociaux et un recrutement qui permet une plus grande diversité géographique des lauréats.
 
 <!-- p. 551 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 551 -->
 
 L’enseignement supérieur agricole a connu des évolutions importantes en 2023 dont le transfert des bourses de l’enseignement supérieur agricole court (BTS agricoles) du programme 143 vers le programme 142 au 1er janvier 2023 dans le but de simplifier et fluidifier les relations avec les CROUS qui n’ont plus qu’un seul interlocuteur au MASA.
 
@@ -20897,7 +20380,6 @@ La coopération européenne et internationale demeure une priorité de l’ensei
 ##### INDICATEUR 3.1 : Nombre d’opérations collectives portées par INRAE mobilisant une expertise scientifique en appui aux politiques publiques par an
 
 <!-- p. 552 -->
-<!-- entete-page: 552 PLR – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -20939,7 +20421,6 @@ En 2023, le taux d’insertion des diplômés de l’enseignement supérieur agr
 Outre la qualité reconnue des formations, de tels résultats s’expliquent par la politique développée par les écoles, consistant à donner une place importante aux stages en entreprises et à l’organisation de sessions de préparation à l’emploi en dernière année.
 
 <!-- p. 553 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 553 -->
 
 #### OBJECTIF 2 – Organiser les formations dans des conditions optimales de coût et de qualité de service
 
@@ -20980,7 +20461,6 @@ Les hausses d’effectifs ont par conséquent été financées par une légère 
 Le coût unitaire de formation pour les vétérinaires ressort à 16 609 € contre 17 767 € pour les formations d’ingénieurs. Cet écart s’explique, bien que la formation vétérinaire demande un investissement technologique plus important, par le plan de renforcement des ENV qui a eu pour effet d’augmenter significativement les promotions d’étudiants (+15 % entre 2019 et 2022) tout en étant financé pour partie par une augmentation des ressources propres des établissements liés au développement de l’activité des centres hospitaliers universitaires vétérinaires (hors du champ de calcul de l’indicateur).
 
 <!-- p. 554 -->
-<!-- entete-page: 554 PLR – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 3 – Développer la valorisation de la recherche vers les secteurs professionnels et l'appui aux politiques publiques
 
@@ -21014,7 +20494,6 @@ Les cibles des indicateurs relatifs à l’appui aux politiques publiques par IN
 Les travaux se poursuivent sur d’autres missions candidates à des dispositifs pérennes, comme la thématique de gestion des ressources génétiques forestières, la conservation des ressources génétiques végétales, la lutte contre les incendies de forêts, la surveillance des tiques, le système d’information sur les avalanches, la sécurité des ouvrages hydrauliques, etc.
 
 <!-- p. 555 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 555 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -21053,7 +20532,6 @@ Les travaux se poursuivent sur d’autres missions candidates à des dispositifs
 <!-- /tableau -->
 
 <!-- p. 556 -->
-<!-- entete-page: 556 PLR – RAP – Budget général / Budget annexe -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -21084,7 +20562,6 @@ Les travaux se poursuivent sur d’autres missions candidates à des dispositifs
 <!-- /tableau -->
 
 <!-- p. 557 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 557 -->
 
 <!-- tableau id=p557-t222 pages=557 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -21125,7 +20602,6 @@ Les travaux se poursuivent sur d’autres missions candidates à des dispositifs
 <!-- /tableau -->
 
 <!-- p. 558 -->
-<!-- entete-page: 558 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p558-t136 pages=558 -->
 - **Titre** : DÉCRETS DE TRANSFERT
@@ -21163,7 +20639,6 @@ Les travaux se poursuivent sur d’autres missions candidates à des dispositifs
 <!-- /tableau -->
 
 <!-- p. 559 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 559 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -21200,7 +20675,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 560 -->
-<!-- entete-page: 560 PLR – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -21245,7 +20719,6 @@ Les mouvements réglementaires intervenus en gestion sont les suivants :
 Le décret n° 2023-1060 du 20 novembre 2023 portant virement de crédits a autorisé le virement de +105 448 € en provenance du programme 215 « Conduite et pilotage des politiques de l’agriculture » de la mission " Agriculture, alimentation, forêt et affaires rurales » destiné au financement de certaines dépenses de masse salariale. Le même décret a autorisé le virement de -873 205 € à destination du programme 206 « Sécurité et qualité sanitaires de l’alimentation » de la mission « Agriculture, alimentation, forêt et affaires rurales » destinés au financement du redéploiement des crédits entre les différents programmes du ministère de l’Agriculture et de la Souveraineté alimentaire.
 
 <!-- p. 561 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 561 -->
 
 - 2) Crédits hors titre 2
 
@@ -21283,7 +20756,6 @@ Les crédits de titre 2 de la réserve de précaution ont été dégelés en int
 <!-- /tableau -->
 
 <!-- p. 562 -->
-<!-- entete-page: 562 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p562-t127 pages=562 -->
 - **Unité** : (en ETPT)
@@ -21328,7 +20800,6 @@ Les sorties réalisées en 2023 (289 pour 307 prévues en LFI) et les entrées c
 <!-- /tableau -->
 
 <!-- p. 563 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 563 -->
 
 <!-- tableau id=p563-t141 pages=563 -->
 - **Unité** : (en ETP)
@@ -21370,7 +20841,6 @@ Les dépenses du titre 2 au titre des apprentis sont calculées pour l’année 
 Les effectifs du programme sont gérés par des agents rattachés au programme 215 « Conduite et pilotage des politiques de l’agriculture ». Les indicateurs de gestion des ressources humaines sont donc retracés au niveau ministériel sur ce programme.
 
 <!-- p. 564 -->
-<!-- entete-page: 564 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p564-t151 pages=564 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -21430,7 +20900,6 @@ Les allocations de retour à l’emploi ont concerné 123 agents pour un montant
 <!-- /tableau -->
 
 <!-- p. 565 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 565 -->
 
 En 2023, le montant total des dépenses de personnel (hors CAS pensions) est de 168,57 M€, soit une augmentation de +7,2 % par rapport à l’exécution 2022 retraitée.
 
@@ -21467,7 +20936,6 @@ En 2023, les mesures catégorielles représentent pour le programme 142 une dép
 -des orientations ministérielles communes pour l’ensemble des programmes portant des dépenses de personnel, notamment l’accompagnement des parcours professionnels via deux plans de requalification (catégorie C vers catégorie B et catégorie B vers catégorie A) et la revalorisation des agents de catégorie B (début de carrière) ; - la revalorisation de la prime d’enseignement supérieur par alignement sur les personnels de l’enseignement supérieur du ministère de la recherche ; - l’impact sur 2023 de la revalorisation de la rémunération des agents contractuels aux fins d’alignement avec la rémunération des agents titulaires.
 
 <!-- p. 566 -->
-<!-- entete-page: 566 PLR – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -21494,7 +20962,6 @@ En 2023, les mesures catégorielles représentent pour le programme 142 une dép
 <!-- /tableau -->
 
 <!-- p. 567 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 567 -->
 
 <!-- tableau id=p567-t171 pages=567 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -21528,12 +20995,10 @@ En 2023, les mesures catégorielles représentent pour le programme 142 une dép
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 568 -->
-<!-- entete-page: 568 PLR – RAP – Budget général / Budget annexe -->
 
 Le montant de 12 502 743 € d’AE non couverts par des CP au 31 décembre 2023 correspond à la gestion pluriannuelle des investissements de mise en sécurité et d’accessibilité ainsi que de mise à niveau des outils numériques pour assurer la continuité pédagogique dont 3,8 M€ pour l’Institut Agro pour la rénovation de ses sites d’Angers, Clermont, Dijon, Florac, Montpellier et Rennes.
 
 <!-- p. 569 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 569 -->
 
 ### Justification par action
 
@@ -21577,7 +21042,6 @@ Ces crédits correspondent aux frais de gestion versés aux CROUS dans le cadre 
 À noter qu’à compter du 1er janvier 2023, l’ensemble des bourses sur critères sociaux de l’enseignement supérieur agricole (court et long) est porté par le programme 142.
 
 <!-- p. 570 -->
-<!-- entete-page: 570 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Autres dépenses de fonctionnement : 246 620 € en AE et 247 520 € en CP
 
@@ -21612,7 +21076,6 @@ DÉPENSES D’INVESTISSEMENT (y compris les dotations en fonds propres issues d�
 Ces crédits ont principalement permis d’engager des travaux de mise en sécurité (sécurisation des campus, réhabilitation de bâtiments, électricité, alarmes incendie), de mise aux normes sanitaires (réseaux d’assainissement notamment), d’accessibilité dans les établissements ou d’infrastructure numérique afin d’assurer la continuité des enseignements.
 
 <!-- p. 571 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 571 -->
 
 ##### Investissements des établissements d’enseignement supérieur publics CPER : 10 668 762 € en AE et 11 099 088 € en CP
 
@@ -21649,7 +21112,6 @@ Le nombre de bénéficiaires des bourses sur critères sociaux et des aides d’
 Les étudiants de l’enseignement supérieur agricole peuvent bénéficier de bourses pour des stages professionnalisants ou pour des mobilités académiques en Europe ou à l’étranger. Les mobilités tous pays doivent avoir une durée minimale de six semaines. D’autre part, il existe deux programmes de coopération bilatérale avec le Brésil (Brafagri) et l’Argentine (Arfagri) grâce auxquels les étudiants réalisent des mobilités académiques d’un ou deux semestres. La subvention attribuée aux aides à la mobilité « tous pays » a été de 586 762 € et de 90 000 € pour les mobilités au titre des programmes Brafagri (Brésil) et Arfagri Argentine).
 
 <!-- p. 572 -->
-<!-- entete-page: 572 PLR – RAP – Budget général / Budget annexe -->
 
 TRANSFERTS AUX AUTRES COLLECTIVITÉS 27 496 039 € en AE et en CP
 
@@ -21689,7 +21151,6 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES L’exécution sur ce titre est une erreu
 <!-- /tableau -->
 
 <!-- p. 573 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 573 -->
 
 ###### DÉPENSES DE FONCTIONNEMENT
 
@@ -21716,7 +21177,6 @@ Afin de stimuler l’innovation, en application de la loi n° 2006-11 du 5 janvi
 - la réalisation des missions d’intérêt général assignées aux instituts techniques agro-industriels (ITAI) pour 1,85 M€ en AE et en CP;
 
 <!-- p. 574 -->
-<!-- entete-page: 574 PLR – RAP – Budget général / Budget annexe -->
 
 - la réalisation d’actions liées aux missions de contrôle préalable du plan gouvernemental « Réduction de l’utilisation des additifs nitrites/nitrates dans les aliments » par le réseau ACTIA et l’INRAE pour 1,3 M€ en AE et en CP.
 
@@ -21727,7 +21187,6 @@ Des éléments complémentaires figurent dans la partie « Opérateurs » (ACTA/
 Ces crédits ont contribué à la réalisation d’actions liées aux missions de contrôle préalable du plan gouvernemental « Réduction de l’utilisation des additifs nitrites/nitrates dans les aliments ».
 
 <!-- p. 575 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 575 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -21761,7 +21220,6 @@ Ces crédits ont contribué à la réalisation d’actions liées aux missions d
 <!-- /tableau -->
 
 <!-- p. 576 -->
-<!-- entete-page: 576 PLR – RAP – Budget général / Budget annexe -->
 
 ##### DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -21812,7 +21270,6 @@ Ces crédits ont contribué à la réalisation d’actions liées aux missions d
 <!-- /tableau -->
 
 <!-- p. 577 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 577 -->
 
 ## Opérateurs
 
@@ -21829,7 +21286,6 @@ Des contrôleurs généraux économiques et financiers sont nommés par le minis
 Les deux associations bénéficient chacune d’un nouveau contrat d’objectif pour la période 2022-2027 signé avec le ministère de l’Agriculture et de la Souveraineté alimentaire. Le ministère souhaite rationaliser les réseaux existants, renforcer l’excellence de la recherche effectuée dans les instituts et centres techniques et développer leurs liens avec la recherche et la formation. À cet effet, en application de la loi n° 2006-11 du 5 janvier 2006 d’orientation agricole, le ministère a élaboré une procédure de qualification des instituts et centres techniques (la qualification de l’ACTA et de l’ACTIA, renouvelée en 2018 pour une période de 5 ans est en cours de renouvellement) et promeut de nouvelles formes de partenariat avec les organismes de recherche et d’enseignement supérieur (unités mixtes technologiques et réseaux mixtes technologiques).
 
 <!-- p. 578 -->
-<!-- entete-page: 578 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p578-t165 pages=578 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -21871,7 +21327,6 @@ Le financement de ces dispositifs 2023 ainsi que les seconds versements et les s
 Concernant le transfert en provenance du P143, il correspond au paiement partiel de la convention ACTA pour la mise en œuvre du dispositif de délivrance du certificat individuel produits phytopharmaceutiques (Certiphyto). Cette certification répond à une obligation de formation inscrite dans la directive européenne 2009/128/CE du 21 octobre 2009 instaurant un cadre d’action communautaire pour parvenir à une utilisation des pesticides compatible avec le développement durable et les articles R.4412-11 et suivants du code du travail.
 
 <!-- p. 579 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 579 -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -21925,7 +21380,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 580 -->
-<!-- entete-page: 580 PLR – RAP – Budget général / Budget annexe -->
 
 Les données issues du compte financier ne sont pas disponibles à date.
 
@@ -21965,7 +21419,6 @@ Les dix établissements publics d’enseignement supérieur agricole placés sou
 Ces établissements assurent par ailleurs d’autres cursus de formation (licences pro, masters, doctorat, mastères spécialisés, diplôme national d’œnologue, etc.) suivis par 2 000 personnes au cours de la même année scolaire.
 
 <!-- p. 581 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 581 -->
 
 Ils constituent une catégorie particulière d’établissements publics créés en application de l’article L.812-3 du code rural et de la pêche maritime. Six d’entre eux revêtent la forme d’établissement public à caractère administratif (EPA) régis par les articles R.812-3 à R.812-24 du code rural et de la pêche maritime.
 
@@ -22072,7 +21525,6 @@ Les établissements publics d’enseignement supérieur sont principalement fina
 <!-- /tableau -->
 
 <!-- p. 583 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 583 -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2023. Leur réalisation 2022 est sans objet.
 
@@ -22103,7 +21555,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 584 -->
-<!-- entete-page: 584 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p584-t141 pages=584 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -22152,7 +21603,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 585 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 585 -->
 
 <!-- tableau id=p585-t130 pages=585 -->
 - **Unité** : (en milliers d'euros)
@@ -22205,7 +21655,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 586 -->
-<!-- entete-page: 586 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p586-t141 pages=586 -->
 - **Titre** : ÉQUILIBRE FINANCIER

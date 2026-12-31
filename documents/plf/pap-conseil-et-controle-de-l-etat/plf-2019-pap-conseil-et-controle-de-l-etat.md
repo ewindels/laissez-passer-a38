@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2019
 
@@ -100,7 +99,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Conseil et contrôle de l'État
 
@@ -114,7 +112,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Conseil et contrôle de l'État Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2019 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -137,7 +134,6 @@ Le programme 164 « Cour des comptes et autres juridictions financières » regr
 - les améliorations de gouvernance et de management dans la gestion publique. Ces priorités, harmonisées entre la Cour des comptes et les chambres régionales et territoriales des comptes, permettent de couvrir les grands enjeux d’actualité du contrôle des finances publiques, tant au niveau national qu’au niveau local, notamment dans le cadre des travaux communs réalisés en formations inter-juridictions. Par ailleurs, la loi n° 2015-991 du 7 août 2015 portant nouvelle organisation territoriale de la République prévoit que la Cour des comptes, en liaison avec les CRTC, conduit une expérimentation « de dispositifs destinés à assurer la régularité, la sincérité et la fidélité des comptes des collectivités territoriales et de leurs groupements. […] Cette expérimentation est ouverte, trois ans après la promulgation de la présente loi, pour une durée de cinq ans. […] L’expérimentation fait l’objet d’un bilan intermédiaire au terme des trois ans […], puis d’un bilan définitif au terme de huit ans à compter de la promulgation de la présente loi ». L'année 2017 a été consacrée à la phase de préparation de l'expérimentation (diagnostic partagé d'entrée dans l'expérimentation, signature d'une convention entre la Cour et chacune des collectivités expérimentatrices). En 2018, l'expérimentation est poursuivie avec la réalisation d'audits adaptés.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Conseil et contrôle de l'État Mission 9 -->
 
 D’autre part, le législateur a instauré en 2016 un contrôle des juridictions financières sur les cliniques privées. La Cour des comptes et les chambres régionales des comptes se sont saisies dès 2017 de cette compétence en engageant, dans le cadre d’une enquête reposant sur une méthodologie commune, le contrôle d’un panel illustratif de 16 cliniques à but lucratif. Ces travaux, confortés en 2018, se prolongeront en 2019 par la programmation de nouveaux contrôles organiques. Dans ce contexte, le budget triennal 2018-2020 du programme 164 est principalement marqué par les dépenses d’investissements liées à :
 
@@ -160,7 +156,6 @@ Créé par une disposition de la loi organique n°2012-1403 du 17 décembre 2012
 Le Conseil économique, social et environnemental (CESE) est la troisième assemblée constitutionnelle de la République. Cette assemblée consultative est composée de 233 membres désignés soit sur proposition des plus grandes organisations socioprofessionnelles nationales, associations, organisations non gouvernementales, soit par le Président de la République.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Conseil et contrôle de l'État Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2019 -->
 
 La révision constitutionnelle du 23 juillet 2008 et la loi organique du 28 juin 2010 ont été à l’origine d’une évolution institutionnelle ouvrant la possibilité de saisines parlementaires et le droit de pétition aux citoyens, et permettant, sur la base d’une parité hommes-femmes, l’entrée au Conseil des acteurs environnementaux et la constitution d’un groupe représentant les organisations de jeunesse. Le Conseil est principalement investi des missions suivantes :
 
@@ -203,7 +198,6 @@ Le schéma d’emplois est fixé à +132 ETP en 2019, dont 122 créations d’em
 La juridiction administrative poursuit sa politique de recherche systématique d’économies en matière de dépenses de fonctionnement et d’investissement. Les économies effectuées sur les dépenses de fonctionnement courant grâce à la professionnalisation de l’achat public, au rattachement aux marchés interministériels et à la mise en œuvre des téléprocédures contribuent au financement de l’augmentation inéluctable des dépenses contraintes (frais de justice, loyers, maintenance…). La dotation 2019 permettra notamment de financer les dépenses immobilières et de fonctionnement nécessaires au renforcement de la CNDA ainsi que l’installation de nouvelles salles de vidéo-audiences destinées notamment au traitement du contentieux de l’asile. Elle financera également la généralisation à l’ensemble des tribunaux administratifs et cours administratives d’appel de l’application Télérecours citoyens, qui permettra aux particuliers ainsi qu’aux personnes morales de droit privé de saisir le juge administratif, d’échanger des documents et de suivre l’avancement de son dossier de manière dématérialisée.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Conseil et contrôle de l'État Mission 11 -->
 
 Les ressources qui seront affectées au programme en investissement seront consacrées à la poursuite de la rénovation et de la modernisation des équipements. Les travaux d’investissements sont destinés d’une part à mettre les juridictions en conformité avec des normes multiples et coûteuses (mises aux normes énergétiques ou d’accessibilité), d’autre part à augmenter le nombre de salles d’audiences ou de travail voire à reloger des juridictions pour absorber l’augmentation d’activité.
 
@@ -230,7 +224,6 @@ En outre, les rigoureuses mesures de gestion prises ont permis d’assurer l’�
 Le développement important des actions de valorisation du Palais d’Iéna partiellement classé monument historique a permis d’assurer l’entretien et la modernisation de ce dernier. Grâce notamment à ses recettes propres, le CESE s’est donné les moyens de financer son plan pluriannuel d’investissement couvrant la période 2013/2017 d’un montant de l’ordre de 8 millions d’euros afin d’assurer la conservation du bâtiment d’Auguste Perret, de déployer la mise aux normes des bâtiments dans le cadre de l’agenda programmé d’accessibilité (AD’AP) et de conduire la politique immobilière du Conseil dans une démarche environnementale.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Conseil et contrôle de l'État Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2019 -->
 
 Pour 2019, les moyens financiers affectés au programme 126 « Conseil économique, social et environnemental » sont stables par rapport à la loi de finances 2018. Le plafond d’emploi est maintenu à 150 ETPT et les crédits alloués en titre 2 réévalués afin de prendre en compte notamment le glissement vieillesse technicité (GVT) et la poursuite de la mise en œuvre du protocole « Parcours professionnels, carrières et rémunérations » (PPCR).
 
@@ -253,7 +246,6 @@ Cependant, la CNDA reste confrontée à un double défi. En effet, elle doit abs
 Afin de répondre à l’objectif gouvernemental de réduction à six mois du délai moyen de traitement (phase contentieuse comprise) des demandes d’asile, dans un contexte de forte progression de ce contentieux, la Cour nationale du droit d’asile se verra à nouveau affecter la très grande majorité des créations d’emplois obtenus pour l’ensemble du programme en 2019. La Cour bénéficiera de la création de 5 nouvelles chambres, soit 122 emplois d’agents et de rapporteurs et 5 emplois de magistrat.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Conseil et contrôle de l'État Mission 13 -->
 
 ### PROGRAMME 164 « COUR DES COMPTES ET AUTRES JURIDICTIONS FINANCIÈRES »
 
@@ -282,7 +274,6 @@ Dans le cadre de la mission Conseil et contrôle de l'État, l’indicateur de p
 L’indicateur 2.1 « Suites données aux recommandations de la Cour et des chambres régionales et territoriales des comptes » permet de mesurer tant l’audience et la pertinence des recommandations formulées par les juridictions financières, que l’implication des pouvoirs publics dans leur mise en œuvre.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Conseil et contrôle de l'État Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2019 -->
 
 ### OBJECTIF MCA.1 (P126.1) : Associer les principales organisations de la société civile à l'élaboration de la politique économique sociale et environnementale de la Nation
 
@@ -322,7 +313,6 @@ L’indicateur 2.1 « Suites données aux recommandations de la Cour et des cham
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2019 RÉCAPITULATION DES CRÉDITS Conseil et contrôle de l'État Mission 15 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -356,7 +346,6 @@ L’indicateur 2.1 « Suites données aux recommandations de la Cour et des cham
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Conseil et contrôle de l'État Mission RÉCAPITULATION DES CRÉDITS PLF 2019 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -391,7 +380,6 @@ L’indicateur 2.1 « Suites données aux recommandations de la Cour et des cham
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2019 RÉCAPITULATION DES CRÉDITS Conseil et contrôle de l'État Mission 17 -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -406,7 +394,6 @@ L’indicateur 2.1 « Suites données aux recommandations de la Cour et des cham
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PROGRAMME 165 -->
 
 # Conseil d'État et autres juridictions administratives
 
@@ -424,7 +411,6 @@ L’indicateur 2.1 « Suites données aux recommandations de la Cour et des cham
 <!-- /sommaire -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Conseil d'État et autres juridictions administratives Programme n° 165 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -437,7 +423,6 @@ En outre, la Cour nationale du droit d’asile (CNDA) a été saisie de 53 581 r
 Par ailleurs, le dispositif relatif à la question prioritaire de constitutionnalité continue de représenter une charge significative pour les juridictions administratives et, en particulier, pour le Conseil d’État.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2019 Conseil d'État et autres juridictions administratives PROJET ANNUEL DE PERFORMANCES Programme n° 165 21 -->
 
 Afin de répondre à l’objectif gouvernemental de réduction à six mois du délai moyen de traitement (phase contentieuse comprise) des demandes d’asile, la majeure partie des créations d’emplois prévues pour l’année 2019 sont destinées au renforcement de la capacité de jugement de la Cour nationale du droit d’asile (122 ETP).
 
@@ -461,7 +446,6 @@ Dans les années à venir, le Conseil d’État poursuivra la modernisation de s
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Conseil d'État et autres juridictions administratives Programme n° 165 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -496,7 +480,6 @@ Au Conseil d’État, le délai moyen constaté de jugement des affaires devrait
 Dans les deux niveaux de juridiction, la forte augmentation des entrées durant les 6 premiers mois de 2018 (+8,5 % dans les CAA et +4,5 % dans les TA), et la mise en œuvre d’une politique volontariste d’élimination des dossiers anciens, nous conduisent à ajuster les prévisions réalisées lors de l’élaboration du PAP 2018.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conseil d'État et autres juridictions administratives Programme n° 165 23 -->
 
 Dans les cours administratives d’appel, le délai de jugement devrait toutefois être en diminution en 2018 et 2019 par rapport au délai constaté en 2017. Dans les TA, le délai de jugement devrait être stable en 2018, par rapport à celui constaté en 2017 et connaître une légère augmentation en 2019.
 
@@ -536,7 +519,6 @@ Cet indicateur mesure l’ancienneté du stock.
 Au Conseil d’État, le stock des affaires enregistrées depuis plus de deux ans a considérablement diminué depuis 2014 (-44 %). Un taux exceptionnel de 1,6 % a été atteint au 31 décembre 2016 et de 2,3% en 2017. Toutefois il parait difficile de descendre en dessous compte tenu de la part incompressible de dossiers présentant une complexité particulière ou lourds en instruction et nécessitant parfois de poser une question préjudicielle. Il est donc plus raisonnable de rester sur un objectif d’une proportion inférieure à 3 %.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Conseil d'État et autres juridictions administratives Programme n° 165 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 Dans les cours administratives d’appel, le pourcentage du nombre de dossiers en instance de plus de deux ans, exceptionnellement bas en 2016 (1,9 %), a augmenté en 2017 à 3,2 %. Il pourrait encore connaître une progression en 2018 mais être contenu à un niveau satisfaisant de l’ordre de 4%. Cette progression est le résultat d’une forte augmentation des entrées des CAA sur le 1er semestre 2018 de près de 9%, en particulier en contentieux des étrangers dont les dossiers sont jugés rapidement. Le traitement des autres dossiers est donc différé ce qui augmente le stock des dossiers plus anciens.
 
@@ -576,7 +558,6 @@ Mode de calcul :
 - le taux d’annulation par le Conseil d’État des arrêts des cours administratives d’appel correspond à la part des décisions du Conseil d’État, rendues sur des pourvois en cassation dirigés contre les arrêts et ordonnances des cours administratives d’appel, donnant une satisfaction partielle ou totale au requérant.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conseil d'État et autres juridictions administratives Programme n° 165 25 -->
 
 - le taux d’annulation par le Conseil d’État des jugements des tribunaux administratifs correspond à la part des décisions du Conseil d’État, rendues sur des pourvois en cassation dirigés contre les jugements et ordonnances des tribunaux administratifs, donnant une satisfaction partielle ou totale au requérant.
 
@@ -616,7 +597,6 @@ Nombre d’affaires réglées par le Conseil d’État au cours de l’année (e
 Les données brutes désignent l’ensemble des requêtes enregistrées et traitées dans les juridictions au cours d’une période. Les données nettes désignent l’ensemble des requêtes enregistrées et traitées dans les juridictions au cours d’une période hormis celles référencées comme appartenant aux séries (affaires relatives à une question ayant déjà fait l’objet d’une décision juridictionnelle et n’appelant pas de nouvelle appréciation ou qualification de faits).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Conseil d'État et autres juridictions administratives Programme n° 165 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -652,7 +632,6 @@ Pour ce qui concerne les agents de greffe, l’utilisation de données brutes da
 S’agissant du Conseil d’État, le nombre d’affaires réglées par agent de greffe a atteint un niveau de 189 en 2017 du fait d’un taux de couverture exceptionnel en données brutes lié à un nombre particulièrement important de séries contentieuses traitées et d’ordonnances rendues. En 2018, ce chiffre devrait revenir à 170 du fait notamment d’un nombre de sorties par ordonnances en nette réduction. Ce chiffre reste toutefois en progression par rapport à 2015 (151) et 2016 (157) et ce grâce à un effort fait en matière de réduction des effectifs de la section du contentieux. Dans les tribunaux administratifs et les cours administratives d’appel, nombre d’agents de greffe sont polyvalents et remplissent plusieurs missions, dont certaines seulement ont un caractère juridictionnel. Compte tenu de l’imbrication des fonctions, le ratio est calculé en prenant en considération l’ensemble des agents de greffe affectés dans ces juridictions, quand bien même ils n’exerceraient pas des tâches de greffe stricto sensu mais des tâches liées au fonctionnement général de la juridiction (accueil, budget, documentation, secrétariat du président).
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conseil d'État et autres juridictions administratives Programme n° 165 27 -->
 
 La productivité des agents de greffe des tribunaux administratifs et cours administratives est directement corrélée à l’activité des juridictions. Le niveau constaté durant l’exercice 2017, largement supérieur aux cibles fixées pour 2020, devrait pouvoir être maintenu en 2018 et 2019. Pour la Cour nationale du droit d’asile, l’indicateur est calculé en tenant compte des agents affectés dans les services participant à l’activité juridictionnelle : agents affectés en section, au bureau d’aide juridictionnelle, au service de l’interprétariat, au greffe central, au service central d’enrôlement, au service des ordonnances et au service de l’accueil des parties et des avocats.
 
@@ -688,7 +667,6 @@ Mode de calcul :nombre de textes examinés par les sections administratives du C
 Les bons résultats obtenus les années précédentes, qui se sont traduits par une large réalisation des objectifs fixés, et la difficulté de fixer des objectifs globaux normés dans ce domaine, au regard de la grande hétérogénéité des textes examinés, a conduit à maintenir la prévision en fixant un objectif plancher de 95 % des lois et ordonnances et de 80 % des décrets examinés en moins de deux mois par les sections administratives du Conseil d’État.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Conseil d'État et autres juridictions administratives Programme n° 165 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -725,7 +703,6 @@ Les bons résultats obtenus les années précédentes, qui se sont traduits par 
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conseil d'État et autres juridictions administratives Programme n° 165 29 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -760,7 +737,6 @@ Les bons résultats obtenus les années précédentes, qui se sont traduits par 
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Conseil d'État et autres juridictions administratives Programme n° 165 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 <!-- tableau id=p030-t237 pages=30 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -783,7 +759,6 @@ Les bons résultats obtenus les années précédentes, qui se sont traduits par 
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2019 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 31 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -819,7 +794,6 @@ Les crédits hors titre 2 tiennent compte d’une modification de périmètre du
 A périmètre constant, les crédits hors titre 2 sont en augmentation (+6,12 M€ par rapport à la LFI 2018) en raison du renforcement des moyens de la CNDA (frais de justice et dépenses immobilières) et de la hausse des dépenses locatives du programme.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -871,7 +845,6 @@ Le schéma d’emplois du programme est de +132 ETP. Ces créations d’emplois 
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2019 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 33 -->
 
 Les tribunaux administratifs, les cours administratives d’appel et la CNDA n’étant pas des « Services régionaux ou départementaux », leurs effectifs ont été inscrits dans la rubrique « Autres ». Les emplois inscrits en « Administration centrale » correspondent aux membres et agents du Conseil d’État répartis sur les actions 1, 4, 5 et 6, étant précisé que les plafonds ont été redimensionnés afin qu'ils soient plus proches des niveaux d'exécution observés en gestion.
 
@@ -897,7 +870,6 @@ Action 1 : Fonction juridictionnelle – Conseil d’État 215 ETPT seront affec
 - les tribunaux administratifs et les cours administratives d’appel peuvent être saisis de demandes d’avis émanant des préfets ; cette activité requiert 2 ETPT, dont 1 emploi de magistrat. Action 5 : Fonction études, expertise et services rendus aux administrations de l’État et des collectivités 85 ETPT seront affectés à cette action, dont 17 membres du Conseil d’État, 35 magistrats administratifs, 21 agents du Conseil d’État et 12 agents de greffe. Action 6 : Soutien 598 ETPT seront affectés à cette action, soit 312 agents et 12 membres du Conseil d’État, 28 magistrats administratifs et 246 agents de greffe. Action 7 : Cour nationale du droit d’asile 648 ETPT seront affectés directement à cette action, dont 1 membre au titre de la présidence de la Cour nationale du droit d’asile, 29 magistrats administratifs et 618 agents (dont 345 rapporteurs).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 <!-- tableau id=p034-t164 pages=34 -->
 - **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
@@ -943,7 +915,6 @@ Les agents de greffe (hors assistants de justice) sont gérés conjointement par
 Un montant de 0,53 M€ est prévu en 2019 au titre de l’allocation d’aide au retour à l’emploi pour 88 bénéficiaires.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2019 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 35 -->
 
 <!-- tableau id=p035-t140 pages=35 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -995,7 +966,6 @@ Le « glissement vieillesse technicité » solde prévu pour 2019 s’élève à
 - -1,51 M€ au titre du GVT négatif ou effet de noria (-1,12 % de la masse salariale).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 <!-- tableau id=p036-t136 pages=36 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -1038,7 +1008,6 @@ Les mesures catégorielles concernent :
 - la prime exceptionnelle de productivité au profit des agents de la CNDA décidée dans le cadre du protocole d’accord du 12 mars 2018 pour 0,05 M€.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2019 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 37 -->
 
 <!-- tableau id=p037-t151 pages=37 -->
 - **Titre** : ACTION SOCIALE – HORS TITRE 2
@@ -1084,7 +1053,6 @@ Toutefois, le programme « Conseil d’État et autres juridictions administrati
 La direction de l’équipement poursuit ses efforts en matière de recherche d’économies, d’optimisation de l’entretien de son patrimoine, tout en privilégiant les conditions de confort des occupants et d’accueil du public. Les efforts menés les exercices précédents pour poursuivre la mise en accessibilité des bâtiments seront prolongés en 2019, en association avec l’amélioration de la sûreté des juridictions, qu’il s’agisse d’équipements électroniques ou de traitement des flux public/privé.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 La recherche d’économies plus substantielles reste une préoccupation de la direction, à travers des opérations de travaux lourds permettant d’optimiser les consommations énergétiques. La base de données patrimoniales et le référentiel technique de la Direction de l’Immobilier de l’État, dont l’enrichissement doit se poursuivre, constituent une aide précieuse dans l’identification et le suivi des opérations de travaux.
 
@@ -1100,7 +1068,6 @@ La recherche d’économies plus substantielles reste une préoccupation de la d
 Le renouvellement du cinquième du matériel bureautique est reconduit. Aucune évolution du parc bureautique n’est prévue pour l’année 2019.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2019 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 39 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1136,7 +1103,6 @@ Le renouvellement du cinquième du matériel bureautique est reconduit. Aucune �
 Le montant prévisionnel des engagements non soldés au 31/12/2018 est évalué à 119,6 M€. Il est principalement constitué des AE couvrant, après 2018, la durée ferme des baux en cours des juridictions administratives (79,5 M€), les dépenses relatives à l'immobilier (28,4 M€), les opérations lancées en matière de projets informatiques (7 M€) et les divers engagements pluriannuels (4,7 M€).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1166,7 +1132,6 @@ La section du contentieux du Conseil d’État est chargée de mettre en œuvre 
 Le président de la section du contentieux fixe, en liaison avec le vice-président du Conseil d’État, les objectifs à court et moyen terme de l’action juridictionnelle du Conseil d’État. Il contrôle la réalisation de ces objectifs, grâce au suivi d’indicateurs de résultats préalablement définis.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2019 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 41 -->
 
 ACTION N° 02 11,4 %
 
@@ -1203,7 +1168,6 @@ Il existe 42 tribunaux, dont 31 en France métropolitaine (Amiens, Bastia, Besan
 Les tribunaux administratifs sont organisés et se prononcent conformément aux dispositions du code de justice administrative. Ils sont composés d’un président, de présidents de chambre, de premiers conseillers et de conseillers qui exercent les fonctions de rapporteur ou de rapporteur public. Les magistrats sont assistés par des agents de greffe qui assurent notamment la transmission des mémoires et pièces entre les parties et la notification des décisions rendues.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ACTION N° 04 3,3 %
 
@@ -1238,7 +1202,6 @@ Cette fonction regroupe plusieurs missions dont peuvent être chargés les membr
 La fonction « études » est exercée par la section du rapport et des études du Conseil d’État qui réalise le rapport annuel du Conseil d’État ainsi que diverses études à la demande du gouvernement. Le Conseil d’État a retenu comme thème de son étude annuelle 2017 : Puissance publique et plateformes numériques : accompagner l’ « ubérisation ».
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2019 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 43 -->
 
 La fonction « expertise » est exercée par les membres du Conseil d’État et les magistrats des tribunaux administratifs et des cours administratives d’appel qui sont mis à disposition des cabinets ministériels, des institutions européennes, des assemblées parlementaires nationales ou des États étrangers. La fonction « services rendus aux administrations de l’État et des collectivités » est exercée par :
 
@@ -1281,7 +1244,6 @@ Les dépenses de fonctionnement (titre 3) comprennent les dépenses de frais de 
 Les frais de justice, exclusivement imputés sur la sous-action 06-01, sont essentiellement constitués des frais postaux, des dépenses d’interprétariat et des dépenses de consommables (papier). Le montant total prévisionnel de cette dépense représente 12,75 M€ en AE=CP, répartis entre le Conseil d’État (0,32 M€), la Cour nationale du droit d’asile (6,92 M€), les tribunaux administratifs (4,84 M€) et les cours administratives d’appel (0,68 M€), pour l’exercice de leur activité juridictionnelle.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 Les dépenses de fonctionnement courant (hors frais de justice) sont imputées sur la sous-action 06-02. Elles résultent, d’une part, des frais directement engagés par chaque juridiction pour assurer son propre fonctionnement, et d’autre part, des crédits consommés par les services du secrétariat général du Conseil d’État pour l’ensemble du périmètre de la juridiction administrative (notamment dans les domaines des travaux d’entretien courant, de la documentation, des frais de déplacement, de la formation et de l’action sociale).
 
@@ -1317,7 +1279,6 @@ Les dépenses d’investissement affectées à la sous-action 06-02 regroupent l
 - en matière d’équipement et de transports (0,60 M€ d'AE et 0,54 M€ de CP), l’achat de matériels divers et de véhicules.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2019 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 45 -->
 
 ACTION N° 07 7,6 %
 
@@ -1345,7 +1306,6 @@ Les enjeux actuels de la Cour sont doubles :
 - d’autre part, la poursuite du mouvement de modernisation (informatisation, dématérialisation) de son organisation afin notamment de faire face à l’augmentation du contentieux.
 
 <!-- p. 47 -->
-<!-- entete-page: PROGRAMME 126 -->
 
 # Conseil économique, social et environnemental
 
@@ -1363,7 +1323,6 @@ Les enjeux actuels de la Cour sont doubles :
 <!-- /sommaire -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Conseil économique, social et environnemental Programme n° 126 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1396,7 +1355,6 @@ En 2019, le CESE devrait être un acteur essentiel de la réforme institutionnel
 ### Enfin, la composition du Conseil serait également appelée à évoluer, de 233 à 155 membres
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2019 Conseil économique, social et environnemental PROJET ANNUEL DE PERFORMANCES Programme n° 126 49 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1417,7 +1375,6 @@ En 2019, le CESE devrait être un acteur essentiel de la réforme institutionnel
 ### INDICATEUR 2.3 Gestion environnementale de l'institution
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Conseil économique, social et environnemental Programme n° 126 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1462,7 +1419,6 @@ Source des données : le CESE et le prestataire régie événementielle du CESE.
 Le nombre de colloques et de visiteurs peut légèrement baisser en 2019 en raison des travaux d’accessibilité menés au CESE de mai à septembre 2019.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conseil économique, social et environnemental Programme n° 126 51 -->
 
 ### INDICATEUR 1.3 Diffusion des avis du CESE et mention dans la presse de l'institution et de ses travaux
 
@@ -1509,7 +1465,6 @@ Mode de calcul : les taux de présence en section sont calculés de manière dif
 Les taux de présence constatés au premier semestre 2018 permettent d’espérer un maintien des taux en plénière et une augmentation en section.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Conseil économique, social et environnemental Programme n° 126 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 ### INDICATEUR 2.2 Fonctionnement
 
@@ -1554,7 +1509,6 @@ Bilan carbone des déplacements des conseillers : 95% des données sont fournies
 Le Conseil continue sa politique de développement durable en limitant le bilan carbone des déplacements des conseillers, notamment en favorisant la tenue des réunions par visioconférence, et en réduisant l’ensemble des consommations de fluides. En outre, le parc automobile a été changé en 2017, en diminuant la flotte de véhicules et en abandonnant la motorisation des véhicules diesel au profit des véhicules électriques et hybrides.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conseil économique, social et environnemental Programme n° 126 53 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1583,7 +1537,6 @@ Le Conseil continue sa politique de développement durable en limitant le bilan 
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Conseil économique, social et environnemental Programme n° 126 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1610,7 +1563,6 @@ Le Conseil continue sa politique de développement durable en limitant le bilan 
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conseil économique, social et environnemental Programme n° 126 55 -->
 
 <!-- tableau id=p055-t237 pages=55 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1631,7 +1583,6 @@ Le Conseil continue sa politique de développement durable en limitant le bilan 
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Conseil économique, social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1663,7 +1614,6 @@ Compte tenu de la CSG et de la CRDS, le montant net mensuel perçu est de 2 804,
 En ce qui concerne les personnalités associées, le montant maximum annuel de leur rémunération est de 13 381,28 €. Ce montant a été précisé par le décret n° 2012-288 du 29 février 2012 : la rémunération des personnalités associées est de 288,39 € par présence en réunion de section auxquels s’ajoutent éventuellement 461,42 € pour chacun des rapports qu’elles sont amenées à présenter.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2019 Conseil économique, social et environnemental JUSTIFICATION AU PREMIER EURO Programme n° 126 57 -->
 
 ### Le financement budgétaire de la caisse de retraite des anciens membres
 
@@ -1707,7 +1657,6 @@ Pour 2019, le financement budgétaire de la Caisse de retraite est prévu pour 8
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Conseil économique, social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -1759,7 +1708,6 @@ Pour 2019, le financement budgétaire de la Caisse de retraite est prévu pour 8
 Le montant de la ligne « Prestations sociales et allocations diverses » de 214 300 € comprend les prestations relatives aux allocations d’aide au retour à l’emploi qui seront susceptibles d’être versées à quatre bénéficiaires (153 201 €).
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2019 Conseil économique, social et environnemental JUSTIFICATION AU PREMIER EURO Programme n° 126 59 -->
 
 <!-- tableau id=p059-t140 pages=59 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -1817,7 +1765,6 @@ Le montant de la ligne « Autres » de la rubrique « Autres variations des dép
 Le coût moyen des sorties des agents contractuels inférieur au coût moyen des entrées s’expliquent par la nature des emplois : les sorties concernent des emplois de secrétariat de courte durée, alors que les entrées correspondent à des contrats pérennes (dont le recrutement d’un directeur de la communication).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Conseil économique, social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 <!-- tableau id=p060-t136 pages=60 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -1846,7 +1793,6 @@ Le coût moyen des sorties des agents contractuels inférieur au coût moyen des
 Les montants indiqués dans le tableau ci-dessus correspondent aux subventions versées par le Conseil aux agents dont les enfants participent aux activités d’un centre de loisir, conformément au décret n° 2006-21 du 6 janvier 2006 relatif à l’action sociale au bénéfice des personnels de l’État. Le CESE participe à la prise en charge conformément au tarif interministériel applicable (circulaire DGAFP-B9 n°11–BCRF 1102447C et DB–2BPSS n° 11-3302 du 1 er avril 2011 relative aux prestations interministérielles d’action sociale à réglementation commune).
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2019 Conseil économique, social et environnemental JUSTIFICATION AU PREMIER EURO Programme n° 126 61 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1880,7 +1826,6 @@ Totaux 7 100 000 0 0 0
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Conseil économique, social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1927,7 +1872,6 @@ ACTION N° 02 29,0 %
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2019 Conseil économique, social et environnemental JUSTIFICATION AU PREMIER EURO Programme n° 126 63 -->
 
 ACTION N° 03 3,6 %
 
@@ -1950,7 +1894,6 @@ ACTION N° 03 3,6 %
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PROGRAMME 164 -->
 
 # Cour des comptes et autres juridictions financières
 
@@ -1968,7 +1911,6 @@ ACTION N° 03 3,6 %
 <!-- /sommaire -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Cour des comptes et autres juridictions financières Programme n° 164 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1989,7 +1931,6 @@ Par ailleurs, la loi n° 2015-991 du 7 août 2015 portant nouvelle organisation 
 D’autre part, le législateur a instauré en 2016 un contrôle des juridictions financières sur les cliniques privées. La Cour des comptes et les chambres régionales des comptes se sont saisies dès 2017 de cette compétence en engageant, dans le cadre d’une enquête reposant sur une méthodologie commune, le contrôle d’un panel illustratif de 16 cliniques à but lucratif. Ces travaux, confortés en 2018, se prolongeront en 2019 par la programmation de nouveaux contrôles organiques.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2019 Cour des comptes et autres juridictions financières PROJET ANNUEL DE PERFORMANCES Programme n° 164 67 -->
 
 Dans ce contexte, le budget triennal 2018-2020 du programme 164 est principalement marqué par les dépenses d’investissements liées à :
 
@@ -2026,7 +1967,6 @@ Dans ce contexte, le budget triennal 2018-2020 du programme 164 est principaleme
 ### INDICATEUR 5.1 Délais de jugement
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Cour des comptes et autres juridictions financières Programme n° 164 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2068,7 +2008,6 @@ Le taux est constitué par le rapport entre :
 Les prévisions et cibles fixées de l'indicateur, comprises entre 15 et 25 %, tant pour la Cour des comptes que pour les chambres régionales et territoriales des comptes, reflètent la stratégie de contrôle qui vise à concentrer l'activité sur les masses financières les plus significatives ou les plus risquées, tout en tenant compte de la fréquence de contrôle de ces masses (tous les 4 à 5 ans). Elles permettent également de garantir un exercice équilibré de cette mission avec les autres activités des juridictions financières.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Cour des comptes et autres juridictions financières Programme n° 164 69 -->
 
 ### INDICATEUR 1.2 Effets sur les comptes des travaux de certification
 
@@ -2107,7 +2046,6 @@ Il s'agit, pour la Cour et pour les chambres régionales et territoriales des co
 - en second lieu, par le délai moyen de réalisation des contrôles (indicateur 2.2). Pour ce second indicateur, les cibles fixées permettent à la fois de procéder à des investigations de qualité tout en formulant des observations qui demeurent opérationnelles. A moyen terme, un objectif de réduction des délais, compatible avec ce double objectif, a été retenu.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Cour des comptes et autres juridictions financières Programme n° 164 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 ### INDICATEUR 2.1 mission
 
@@ -2153,7 +2091,6 @@ Le taux global de suivi des recommandations des juridictions financières est ai
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Cour des comptes et autres juridictions financières Programme n° 164 71 -->
 
 Précisions méthodologiques
 
@@ -2198,7 +2135,6 @@ Source des données : Cour des comptes
 Mode de calcul : Dans le cas des « rapports obligatoires » prévus par la LOLF et la LOLFSS, le délai pris comme référence est celui résultant de ces textes. Dans le cas des travaux réalisés en application de l’article L. 132-7 du code des juridictions financières, ce délai est celui convenu entre la Cour des comptes et le Premier ministre. Dans le cas des travaux réalisés au titre des articles LO. 132-3-1, L. 132-5 et L. 132-6 du code des juridictions financières, il s’agit de celui convenu entre la Cour des comptes et le Parlement.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Cour des comptes et autres juridictions financières Programme n° 164 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2237,7 +2173,6 @@ La prévision 2019 et la cible 2020 reposent sur l’hypothèse que le nombre é
 La Cour rend publique une part importante de ses travaux. Sont disponibles en ligne sur le site internet des juridictions financières (et à la documentation française), outre le rapport public annuel, tous les rapports publics thématiques, les six rapports annuels présentés au Parlement en application de la LOLF et de la LOLFSS, ainsi que les rapports de contrôle de l’emploi des dons collectés par appel à la générosité publique ou ouvrant droit à avantage fiscal. Depuis le 1er janvier 2012, les référés de la Cour sont désormais mis en ligne sur le site Internet, accompagnés des réponses reçues. Les jugements des chambres régionales des comptes sont communicables aux tiers dès leur lecture publique. Une sélection en est mise en ligne sur le site Internet des juridictions financières. Leurs avis et rapports d’observations définitives sont communicables aux tiers dès la première réunion de l’assemblée délibérante concernée suivant leur notification. Ils sont mis en ligne sur le site Internet.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Cour des comptes et autres juridictions financières Programme n° 164 73 -->
 
 Deux indicateurs mesurent la réalisation de cet objectif :
 
@@ -2287,7 +2222,6 @@ Source des données : Cour des comptes.
 Mode de calcul : nombre de visiteurs uniques sur le site internet des juridictions financières durant l’année civile. Cet indicateur est composé à partir des statistiques disponibles dans le cadre de l’exploitation technique du site internet.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Cour des comptes et autres juridictions financières Programme n° 164 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2330,7 +2264,6 @@ La tendance observée en ce début d’année est actuellement supérieure à la
 Pour la Cour de discipline budgétaire et financière, une moyenne de 36 mois constitue un objectif cible équilibré compte tenu des délais constatés depuis plusieurs années.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Cour des comptes et autres juridictions financières Programme n° 164 75 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2367,7 +2300,6 @@ Pour la Cour de discipline budgétaire et financière, une moyenne de 36 mois co
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Cour des comptes et autres juridictions financières Programme n° 164 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2402,7 +2334,6 @@ Pour la Cour de discipline budgétaire et financière, une moyenne de 36 mois co
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Cour des comptes et autres juridictions financières Programme n° 164 77 -->
 
 <!-- tableau id=p077-t237 pages=77 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2427,7 +2358,6 @@ Pour la Cour de discipline budgétaire et financière, une moyenne de 36 mois co
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2463,7 +2393,6 @@ Pour la Cour de discipline budgétaire et financière, une moyenne de 36 mois co
 Le plafond d’emplois (PAE) 2019 est stable à 1 840 ETPT. Des corrections techniques ont été introduites pour tenir compte des modifications intervenues sur la répartition des plafonds par catégorie d'emplois. Ces corrections techniques sont sans impact sur le plafond d'autorisation d'emplois ministériel.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2019 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 79 -->
 
 <!-- tableau id=p079-t149 pages=79 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -2519,7 +2448,6 @@ Il est prévu 47 départs à la retraite, qui se décomposent comme suit :
 - 4 agents de catégorie C (1 agent de la Cour et 3 agents des CRTC).
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### Autres départs définitifs
 
@@ -2562,7 +2490,6 @@ Pour ces 3 dernières catégories, les arrivées s’effectuent par la voie du d
 La prévision intègre également le retour de 35 magistrats (réintégration après détachement ou mise en disponibilité) dont 23 à la Cour et 12 en CRTC, et de 2 agents de catégorie B.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2019 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 81 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -2613,7 +2540,6 @@ Les agents de la Cour des comptes figurent sur la ligne « Administration centra
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 <!-- tableau id=p082-t702 pages=82 -->
 - **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
@@ -2629,7 +2555,6 @@ Les agents de la Cour des comptes figurent sur la ligne « Administration centra
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2019 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 83 -->
 
 <!-- tableau id=p083-t127 pages=83 -->
 | Effectifs inclus dans le plafond d’emplois | + | Effectifs hors plafond d’emplois | Effectifs hors plafond d’emplois |
@@ -2681,7 +2606,6 @@ Le numérateur ainsi retraité porte les effectifs « gérants » à 28,8 ETP.
 Le montant de la contribution employeur au compte d’affectation spéciale pensions est de 48,80 M€ dont 48,06 M€ au titre des personnels civils (taux de 74,60 %) et 0,74 M€ au titre des personnels militaires (taux de 126,07 %). Les prestations relatives aux allocations d’aide au retour à l’emploi (ARE) concernent 25 agents pour un montant estimé à 0,2 M€.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 <!-- tableau id=p084-t153 pages=84 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -2731,7 +2655,6 @@ Le GVT positif de l’ensemble des personnels des juridictions financières s’
 Le GVT négatif (ou effet de noria) représente une économie de masse salariale de -1,7 M€ hors CAS Pensions, soit 1,11 % de la masse salariale, le solde total du GVT s’établissant à 0,1 M€.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2019 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 85 -->
 
 <!-- tableau id=p085-t136 pages=85 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -2789,7 +2712,6 @@ L’action sociale mise en œuvre dans les juridictions financières couvre nota
 - la médecine de prévention, à la fois dans le cadre des conventions conclues avec des prestataires publics, dont les ministères économiques et financiers, et d’un marché avec un prestataire privé ;
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 - les prestations en santé et sécurité au travail et de service social (financement du réseau des assistant-e-s de service social (ASS) et inspecteurs-trices santé et sécurité au travail (ISST)).
 
@@ -2830,7 +2752,6 @@ A cet égard et s'agissant du programme 164, les dépenses projetées en adminis
 S’agissant des chambres régionales et territoriales des comptes (CRTC), les dépenses porteront simultanément sur des actions de menu entretien des locaux ainsi que sur d’autres actions ponctuelles permettant d’améliorer la sécurisation et la performance thermique des bâtiments, notamment pour les CRC Provence Alpes-Côte-d ‘Azur et Hauts-de-France.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2019 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 87 -->
 
 #### Sur l’entretien lourd :
 
@@ -2870,7 +2791,6 @@ En 2019, le ratio restera élevé du fait de la migration des postes de travail 
 La migration vers Windows 10 nécessite d’anticiper des renouvellements de matériels (postes de travail, imprimantes et autres périphériques) et d’avoir recours à diverses prestations de préparation, de migration, d’accompagnement et de formation.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -2908,7 +2828,6 @@ Le montant total des engagements non couverts par des paiements au 31/12/2017 s'
 Au 31 décembre 2018, le montant des engagements non couverts par des paiements est estimé à 19,35 M€ dont 7,25 M€ à payer sur l’exercice 2019 (4,46 M€ hors loyers et 2,79 M€ de loyers) et 12,10 M€ correspondant essentiellement à des loyers à payer sur les exercices suivants. Pour ce qui concerne les restes à payer sur 2019 hors loyers, ils regroupent les services aux bâtiments (gardiennage, nettoyage, entretien) pour la Cour et les CRTC (2,47 M€), l’informatique et la télécommunication (0,49 M€), les marchés d’assistance pour la certification des comptes de l’État et du régime général de la sécurité sociale (0,10 M€) et diverses dépenses de communication, de transports et déplacements, de formation et d’action sociale (1,40 M€).
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2019 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 89 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2938,7 +2857,6 @@ La Cour et les chambres régionales et territoriales des comptes examinent les c
 Le montant des crédits de fonctionnement inscrits sur l’action n°21 (1,4 M€) correspond aux dépenses liées aux marchés d’expertise liés à la certification des comptes de l’État et du régime général de la sécurité sociale, et à l'expérimentation de la certification des comptes locaux. Les autres crédits de fonctionnement ainsi que les crédits d’investissement du programme sont intégralement affectés à l’action n°27.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ACTION N° 22 7,1 %
 
@@ -2967,7 +2885,6 @@ ACTION N° 23 26,9 %
 Cette action recouvre l’ensemble des contrôles effectués sur la régularité et la qualité de la gestion des collectivités et organismes publics par la Cour des comptes et les chambres régionales et territoriales des comptes. Il s’agit de la première activité des juridictions financières par le volume des moyens qu’elles y consacrent. En ce qui concerne la Cour, l’appréciation de la régularité et de la qualité de la gestion s’applique à l’État, aux établissements publics nationaux, aux organismes de sécurité sociale, aux entreprises publiques et aux organismes privés recevant des subventions publiques. Les chambres régionales et territoriales des comptes exercent les mêmes contrôles sur les collectivités territoriales et les organismes qui en dépendent. Par ailleurs, la Cour peut exercer des contrôles à l’égard de certains organismes privés. Elle est ainsi chargée de contrôler la conformité aux objectifs affichés de l’emploi des dons collectés par appel à la générosité publique ou ouvrant droit à un avantage fiscal.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2019 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 91 -->
 
 ACTION N° 24 15,5 %
 
@@ -3005,7 +2922,6 @@ Depuis la loi constitutionnelle du 23 juillet 2008, l’article 47-2 de la Const
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 Lors des contrôles des comptes des comptables publics, la Cour et les chambres régionales et territoriales des comptes peuvent mettre en jeu la responsabilité personnelle et pécuniaire des comptables publics. Cette procédure juridictionnelle peut également s’appliquer aux gestionnaires de fait, c'est-à-dire à des responsables publics qui, sans avoir le statut de comptable public, en ont de facto exercé les fonctions. Par ailleurs, à l’égard de l’ensemble des gestionnaires, et notamment des ordonnateurs, en cas d’irrégularité ou de faute de gestion, la Cour et les chambres régionales et territoriales des comptes peuvent également saisir toutes les autorités chargées d’exercer des poursuites, parmi lesquelles la Cour de discipline budgétaire et financière ou le juge judiciaire. La Cour de discipline budgétaire et financière sanctionne directement les irrégularités ou les fautes de gestion commises par tous les gestionnaires.
 
@@ -3038,7 +2954,6 @@ Le Premier président est chargé de l’administration de la Cour, des chambres
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2019 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 93 -->
 
 Le montant des dépenses de fonctionnement et d’investissement ne tient pas compte des crédits inscrits sur le programme 723 « Opérations immobilières nationales et des administrations centrales » dans le cadre de la politique globale d’entretien des bâtiments de l’État. Par rapport à la LFI 2018, le maintien des crédits de l'action 27 en 2019 à 23,38 M€ en CP est notamment permis par la poursuite, dans le cadre interministériel, de la politique d'optimisation des achats dans laquelle les juridictions financières sont engagées depuis plusieurs années.
 
@@ -3065,7 +2980,6 @@ Parmi les dépenses de titre 3, les dépenses immobilières (9,33 M€ en CP) re
 - Les projets du schéma stratégique des systèmes d'information (S2SI) : 0,71 M€ Ces projets inscrits au S2SI pour 2019 concernent les évolutions de l’application Ccomptes.fr, l’accompagnement méthodologique ARGOS, l’infocentre, les travaux d’urbanisation, le déploiement de Windows 10, la virtualisation des postes de travail, le remplacement du logiciel de gestion du parc informatique et le RGPD. Pour ce qui concerne les dépenses de fonctionnement courant (5,85 M€ en CP), les transports et les déplacements, effectués essentiellement par les magistrats et les vérificateurs dans le cadre de leurs contrôles sur pièces et sur place, représentent près de 40 % du poste. Le fonctionnement courant intègre également les dépenses liées à la documentation (papier et multimédias) en appui aux missions de contrôle, à la communication, à la gestion des archives, à la maintenance de matériels techniques, aux frais postaux, aux travaux d’impression ainsi qu’à diverses dépenses courantes (fournitures, mobilier, petit équipement, etc.).
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 Le poste « Ressources humaines » (2,9 M€ en CP) regroupe :
 
@@ -3102,7 +3016,6 @@ Les dépenses d’investissement programmées en 2019 portent sur des projets in
 Les travaux immobiliers (0,5 M€ en CP) concernent des actions de rénovation au sein de la Cour des comptes et des chambres régionales et territoriales des comptes. Dépenses d'intervention 0,05 M€ sont inscrits sur le titre 6 afin de financer les cotisations d’adhésion des juridictions financières aux organisations internationales d’institutions supérieures de contrôle.
 
 <!-- p. 95 -->
-<!-- entete-page: PROGRAMME 340 -->
 
 # Haut Conseil des finances publiques
 
@@ -3120,7 +3033,6 @@ Les travaux immobiliers (0,5 M€ en CP) concernent des actions de rénovation a
 <!-- /sommaire -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Haut Conseil des finances publiques Programme n° 340 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3141,7 +3053,6 @@ Créé par une disposition de la loi organique n°2012-1403 du 17 décembre 2012
 ### INDICATEUR 1.1 Avis rendus dans les délais
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Haut Conseil des finances publiques Programme n° 340 97 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3170,7 +3081,6 @@ Proportion des avis rendus dans les délais légaux et réglementaires, dans le 
 Soucieux de contribuer à la qualité de l'élaboration des textes financiers (lois de finances, lois de programmation des finances publiques, programmes de stabilité), le Haut-Conseil s'organise pour rendre systématiquement ses avis dans les délais prévus par la loi organique du 17 décembre 2012.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Haut Conseil des finances publiques Programme n° 340 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3195,7 +3105,6 @@ Soucieux de contribuer à la qualité de l'élaboration des textes financiers (l
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Haut Conseil des finances publiques Programme n° 340 99 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3218,7 +3127,6 @@ Soucieux de contribuer à la qualité de l'élaboration des textes financiers (l
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Haut Conseil des finances publiques Programme n° 340 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 <!-- tableau id=p100-t237 pages=100 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3235,7 +3143,6 @@ Soucieux de contribuer à la qualité de l'élaboration des textes financiers (l
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Haut Conseil des finances publiques Programme n° 340 101 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3280,7 +3187,6 @@ REPARTITION DES EFFECTIFS
 Le plafond d’emplois du programme 340 demeure fixé pour l’exercice 2019 à 3 ETPT. Il n’est pas prévu de flux d’entrées ou de sorties sur l’année : le solde des entrées et sorties est par conséquent égal à 0 ETP.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Haut Conseil des finances publiques Programme n° 340 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 Les 3 ETPT du programme représentent un coût total toutes charges incluses de 0,38 M€. Il s’agit de deux magistrats de la Cour des comptes et d'un rapporteur extérieur (catégorie A+) : le rapporteur général chargé de diriger le secrétariat permanent du Haut Conseil des finances publiques, un rapporteur général adjoint et un rapporteur. Ils sont chargés de préparer les projets d’avis du Haut Conseil et d’assurer le bon fonctionnement de l’institution.
 
@@ -3322,7 +3228,6 @@ Les effectifs de la ligne « Administration centrale » correspondent aux effect
 L’action unique « Haut Conseil des finances publiques » du programme 340 comprend 3 ETPT de catégorie A+.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Haut Conseil des finances publiques Programme n° 340 103 -->
 
 <!-- tableau id=p103-t138 pages=103 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -3384,7 +3289,6 @@ La masse salariale prévisionnelle, toutes charges incluses, s’établit à 0,3
 La masse salariale prévue en 2019 (0,29 M€) connaît une légère diminution par rapport à la LFI 2018 (0,30 M€), qui s’explique par l'adaptation au plus juste des crédits de masse salariale du programme. Dans le cadre de la réglementation applicable à leur statut respectif, les personnels rattachés au programme 340 peuvent prétendre aux avancements de grades et de corps.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Haut Conseil des finances publiques Programme n° 340 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### ACTION SOCIALE – HORS TITRE 2
 
@@ -3397,7 +3301,6 @@ L’action sociale du programme 340 est financée par le programme 164 « Cour d
 Le Haut Conseil des finances publiques est installé au sein des locaux de la Cour des comptes dont les surfaces sont comptabilisées dans les documents budgétaires relatifs au programme 164 « Cour des comptes et autres juridictions financières » : il utilise notamment une salle de réunion pour accueillir les séances de son collège.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Haut Conseil des finances publiques Programme n° 340 105 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -3433,7 +3336,6 @@ Totaux 50 000 0 0 0
 Il n’est pas prévu d’engagements non couverts par des paiements au 31 décembre 2018.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Haut Conseil des finances publiques Programme n° 340 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 

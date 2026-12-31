@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -277,7 +276,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Écologie développement et mobilité durables Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA MISSION
 
@@ -302,7 +300,6 @@ La rénovation thermique des bâtiments et tout particulièrement la lutte contr
 Les énergies renouvelables sont un levier essentiel de réduction des émissions de gaz à effet de serre, en même temps qu’elles contribuent à l’indépendance énergétique. L’objectif fixé par la loi de 2015 relative à la transition énergétique pour la croissance verte et par la loi de 2019 relative à l’énergie et au climat est de porter leur part à 23  % de la consommation finale en 2020 et 33 % en 2030.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE DE LA MISSION Écologie développement et mobilité durables Mission 11 -->
 
 ### Une politique globale de mobilité multimodale innovante au service des citoyens
 
@@ -339,7 +336,6 @@ La France en tant que deuxième puissance maritime mondiale doit être exemplair
 Le plan de modernisation des affaires maritimes porte des efforts importants du ministère en matière d’investissements sur des technologies d’avenir, de signalisation maritime, de modernisation des systèmes de navigation, de télécommunication et d’information, de renouvellement des moyens des services ainsi que de dématérialisation des procédures. Des actions sont proposées à ce titre dans le plan de relance, notamment pour la modernisation des infrastructures (réseau de CROSS) mais aussi pour le remplacement de moyens nautiques intégrant des caractéristiques de verdissement.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Écologie développement et mobilité durables Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2021 -->
 
 ### Protéger les Français en leur offrant un environnement plus sain et plus sûr, respectueux de la biodiversité et de notre ressource en eau
 
@@ -366,7 +362,6 @@ En lien avec les impératifs rappelés ci-dessus, la question de la santé liée
 La crise sanitaire de la Covid-19 et l’exposition croissante aux zoonoses ont fait émerger des interrogations sur notre rapport au vivant et rappellent le lien étroit entre santé humaine, santé animale et santé de l’environnement. Les actions relevant du 4e Plan National Santé Environnement (PNSE) en préparation permettront, notamment en s’appuyant sur les opérateurs du ministère (ANSES, INERIS…), de s’informer sur l’état de notre environnement et les bons gestes à adopter, de réduire les expositions environnementales affectant notre santé, de démultiplier les actions concrètes menées dans les territoires et enfin, de mieux connaître les expositions et les effets de l’environnement sur la santé des populations.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE DE LA MISSION Écologie développement et mobilité durables Mission 13 -->
 
 L’incendie des sites de Lubrizol et de Normandie Logistique le 26 septembre 2019 a fortement marqué les esprits. En s’appuyant sur les conclusions des différentes missions parlementaires et enquêtes ainsi que sur le retour d’expérience, un plan d’action du Gouvernement a été présenté au Parlement le 11 février, dont la traduction réglementaire, actuellement en cours d’élaboration, permettra de poursuivre l’amélioration de la prévention des risques industriels et de la gestion d’un accident.
 
@@ -393,7 +388,6 @@ Il est également prévu de poursuivre la politique de réduction de la producti
 De façon générale, l’accompagnement des nouvelles activités de la transition écologique fera l’objet d’une attention particulière. L’État agira pour simplifier, faciliter et encourager le déploiement des filières vertes, telles que le recours au génie écologique qui permet la reconstitution de milieux naturels, la restauration de milieux dégradés et l’optimisation de fonctions assurées par les écosystèmes ou des processus inspirés du vivant, tel que le biomimétisme.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Écologie développement et mobilité durables Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2021 -->
 
 Par ailleurs, le développement d'activités vertes chez les grands acteurs industriels nécessitera l'impulsion du secteur financier, tandis que le développement de technologies innovantes impliquera une redirection des capitaux vers le capital-risque et le capital-développement. La place financière de Paris, si elle souhaite devenir un centre de référence pour l'investissement vert, devra se structurer en conséquence : elle pourra notamment se baser sur l'actuel label "Greenfin" pour les fonds d'investissement finançant les entreprises durables et la création d'un label d'impact pour les fonds d'investissement finançant les entreprises en transition.
 
@@ -418,7 +412,6 @@ La démarche dite du « budget vert », dont l’objectif est d’évaluer l�
 L’année 2021 sera particulièrement marquée par la mise en œuvre de France relance, le plan de relance adopté pour faire face aux conséquences économiques inédites provoquées par la pandémie de la Covid-19. Sur les 100 milliards mobilisés pour surmonter cette crise, près du tiers est consacré à la transition écologique. France relance vise ainsi à accélérer la conversion écologique de l'économie et du tissu productif en favorisant l'investissement dans les énergies de demain, la rénovation thermique des bâtiments, la décarbonation de l’industrie, le développement de transports plus propres…
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE DE LA MISSION Écologie développement et mobilité durables Mission 15 -->
 
 Les crédits budgétaires de France Relance sont retracés sur une mission budgétaire ad hoc. Cette dernière est composée de trois programmes: l'un relatif à l'écologie, le second à la compétitivité et le troisième à la cohésion sociale et territoriale.
 
@@ -464,7 +457,6 @@ Le programme de relance relatif à l'écologie comporte des impacts importants s
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Écologie développement et mobilité durables Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2021 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -517,7 +509,6 @@ Le programme de relance relatif à l'écologie comporte des impacts importants s
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2021 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Écologie développement et mobilité durables Mission 17 -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -537,7 +528,6 @@ Le programme de relance relatif à l'écologie comporte des impacts importants s
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Écologie développement et mobilité durables Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2021 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -630,7 +620,6 @@ Le programme de relance relatif à l'écologie comporte des impacts importants s
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Écologie développement et mobilité durables Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2021 -->
 
 <!-- tableau id=p020-t634 pages=20-22 -->
 | Numéro et intitulé du programme ou de l'action | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
@@ -721,10 +710,8 @@ Le programme de relance relatif à l'écologie comporte des impacts importants s
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Écologie développement et mobilité durables Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2021 -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2021 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Écologie développement et mobilité durables Mission 23 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -778,7 +765,6 @@ Le programme de relance relatif à l'écologie comporte des impacts importants s
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Écologie développement et mobilité durables Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2021 -->
 
 <!-- tableau id=p024-t360 pages=24-25 -->
 | Numéro et intitulé du programme ou du titre | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
@@ -830,7 +816,6 @@ Le programme de relance relatif à l'écologie comporte des impacts importants s
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2021 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Écologie développement et mobilité durables Mission 25 -->
 
 <!-- p. 27 -->
 
@@ -843,7 +828,6 @@ Le programme de relance relatif à l'écologie comporte des impacts importants s
 ### MINISTRE CONCERNÉE : BARBARA POMPILI, MINISTRE DE LA TRANSITION ÉCOLOGIQUE
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Infrastructures et services de transports Programme n° 203 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -882,7 +866,6 @@ La mise en œuvre du programme est assurée par les agents du ministère répart
 - les services déconcentrés, notamment les directions régionales de l’environnement, de l’aménagement et du logement (DREAL) et les directions interdépartementales des routes (DIR).
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE Infrastructures et services de transports Programme n° 203 29 -->
 
 Les effectifs de ces services sont inscrits à l'action 8 du programme 217 « Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables ».
 
@@ -919,7 +902,6 @@ Ce haut niveau d’investissement, notamment permis par la reprise par l’État
 La sécurité des transports, en particulier par rail, reste une priorité stratégique du programme 203. Elle figure également au cœur des priorités de SNCF Réseau dans le contrat de performance entre l’État et SNCF Réseau.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Infrastructures et services de transports Programme n° 203 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 Elle se concrétise non seulement au travers des dotations à SNCF Réseau pour la maintenance des infrastructures, de la subvention à l’Établissement public de sécurité ferroviaire pour l’exercice de ses missions (qui remplace la taxe affectée supprimée en 2021), et des crédits de l’AFITF consacrés à la sécurisation des passages à niveau et des tunnels ferroviaires, mais aussi au travers de nombreuses autres actions de mobilisation, de formation et de management qui, si elles n’ont pas d’impact budgétaire significatif, permettent toutefois de donner leur pleine efficacité à l’ensemble de ces investissements de sécurité.
 
@@ -948,7 +930,6 @@ S’agissant du secteur ferroviaire, la loi n°2018-515 pour un nouveau pacte fe
 - l’objectif d’une trajectoire économique soutenable : la loi encadre la détermination des redevances d’infrastructure, afin d’assurer à SNCF Réseau un niveau de recettes qui couvre ses coûts tout en favorisant le développement du trafic et en préservant la desserte du territoire. Elle cadre les conditions d’investissement pour empêcher la reconstitution d’une dette insoutenable ;
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE Infrastructures et services de transports Programme n° 203 31 -->
 
 - les modalités d’ouverture à la concurrence du marché ferroviaire de voyageurs : un calendrier progressif est retenu, d’une part pour les services librement organisés, d’autre part pour laisser les autorités organisatrices décider du rythme d’ouverture de leurs contrats. Les conditions et modalités de transfert des salariés de la SNCF vers un nouvel opérateur à la suite d’un changement d’attributaire du contrat de service public ont été concertées, avec les organisations syndicales notamment. La loi assure un haut niveau de garanties sociales.
 
@@ -969,7 +950,6 @@ La convention d’exploitation des TET conclue avec SNCF Voyageur pour la pério
 Cette amélioration est notamment la résultante du recentrage du périmètre de l’offre dont l’État a la responsabilité et qui montrait jusqu’alors une forte hétérogénéité. L’important travail de concertation mené avec les régions, afin de permettre une meilleure articulation des TET et TER, et ainsi d’offrir aux voyageurs un service plus lisible, plus efficient et d’une meilleure qualité, s’est traduit par la reprise par les régions de plusieurs lignes TET d’intérêt régional entre le 1er janvier 2017 et le 1er janvier 2020. Depuis cette date, l’État est responsable de trois lignes de longue distance structurantes à l’échelle du territoire national, au-delà du réseau à grande vitesse (Paris-Orléans-Limoges-Toulouse, Paris-Clermont-Ferrand, Bordeaux-Toulouse-Marseille), de trois lignes d’aménagement du territoire (Nantes-Bordeaux, Nantes-Lyon et Toulouse-Hendaye), de deux dessertes fines du territoire (Clermont-Ferrand-Béziers et Clermont-Ferrand-Saint-Martin-Sail-les-Bains) et de deux lignes de nuit (Paris-Briançon et Paris-Rodez / Latour-de-Carol / Cerbère). L’État a ainsi pu travailler à l’amélioration de l’attractivité et de la compétitivité de ce périmètre recentré. Ce travail s’est traduit par l’adoption de schémas directeurs sur les trois lignes structurantes et sur deux lignes d’aménagement du territoire (Nantes-Lyon et Nantes-Bordeaux) dont le processus d’ouverture à la concurrence a été engagé au début de l’année 2020 pour un début d’exploitation à l’horizon 2022.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Infrastructures et services de transports Programme n° 203 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 Cela passe également par le renouvellement du matériel roulant des lignes. Au-delà du soutien apporté par l’État au renouvellement des matériels roulants des lignes reprises par les régions, soit à travers des contributions financières soit à travers la fourniture de rames Alstom neuves, l’État s'est engagé dans le renouvellement du matériel roulant des lignes TET du périmètre conventionné.
 
@@ -998,7 +978,6 @@ Dans le domaine fluvial, au-delà des efforts menés en faveur de la régénéra
 En outre, afin de permettre au transport fluvial de marchandises de se positionner comme un mode de transport plus propre et une solution crédible à la congestion routière, l’État continuera en 2021 à apporter sa contribution financière au plan d’aide à la modernisation et à l’innovation (PAMI), mis en œuvre et financé par VNF.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE Infrastructures et services de transports Programme n° 203 33 -->
 
 Dans le domaine portuaire, les grands ports maritimes métropolitains finaliseront leurs nouveaux projets stratégiques à 5 ans.
 
@@ -1019,7 +998,6 @@ L’État soutient le développement des services numériques à la mobilité re
 La démarche France Mobilités promeut l’expérimentation et le déploiement de solutions innovantes répondant aux besoins de mobilité, et anime et fédère l’écosystème des mobilités.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Infrastructures et services de transports Programme n° 203 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 Afin d’encourager la mise en place de ces services innovants, la démarche France Mobilités intègre une mesure de soutien à l’ingénierie des collectivités avec deux axes de travail proposés : un appel à manifestation d’intérêt TENMOD « France Mobilités - Territoires d’expérimentation de nouvelles mobilités durables » porté par l’ADEME, le CEREMA et plusieurs partenaires des services déconcentrés de l’État d’une part, la mise en place de cellules régionales d’appui à l’ingénierie de mobilité dans les territoires peu denses d’autre part :
 
@@ -1046,7 +1024,6 @@ France Mobilités valorise la politique de développement d’une mobilité du q
 \4. Le développement du véhicule automatisé, s’appuyant sur les nouvelles technologies, constitue un enjeu majeur pour la mobilité future, la sécurité routière et l’industrie nationale. La LOM permet, par ses articles 31 et 32, de mettre en place le cadre législatif et réglementaire de déploiement des systèmes de mobilité automatisée et connectée. Ces textes, ainsi que les référentiels techniques de démonstration de sécurité qui les accompagneront, ont fait l’objet de travaux en lien avec les acteurs de la filière, regroupés au sein de France véhicules autonomes. Ces travaux se poursuivront en 2021, en vue de disposer d’un cadre permettant les premiers déploiements, au-delà de l’expérimentation, en 2022.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE Infrastructures et services de transports Programme n° 203 35 -->
 
 Enfin, la stratégie nationale bas carbone (SNBC) ainsi que la stratégie de développement de la mobilité propre (SDMP) ont été publiées en avril 2020, en prenant en compte notamment les orientations du plan climat et l’objectif de neutralité carbone à l’horizon 2050. La SNBC prévoit une décarbonation complète des transports terrestres, maritimes (domestiques) et fluviaux, soit par le passage à des motorisations électrices peu émettrices (sur leur cycle de vie), soit par le passage à des carburants alternatifs fortement décarbonés (en analyse de cycle de vie). La transformation complète du parc de véhicules est donc nécessaire, ainsi que le développement des infrastructures de recharge électrique et de distribution de gaz renouvelables (biogaz, hydrogène…).
 
@@ -1069,7 +1046,6 @@ Dans ce contexte, les activités de contrôle du secteur des transports routiers
 ### Au niveau européen, la France soutient les travaux d’harmonisation et de partage des bonnes pratiques de contrôle menés sous l’égide d’Euro Contrôle Route (ECR), instance intergouvernementale de coopération européenne. Le
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Infrastructures et services de transports Programme n° 203 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 processus de transformation d’ECR en Groupement Européen de Coopération Territoriale, doté d’une personnalité juridique et de moyens propres, doit contribuer au renforcement et à la pérennisation de son action.
 
@@ -1106,7 +1082,6 @@ processus de transformation d’ECR en Groupement Européen de Coopération Terr
 ### INDICATEUR 4.5 Nombre de trains en grand retard (>30 minutes)
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Infrastructures et services de transports Programme n° 203 37 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1150,7 +1125,6 @@ Champ : opérations de développement ferroviaires, fluviales et portuaires d’
 Source des données : maîtres d’ouvrage des projets (SNCF, VNF, grands ports maritimes…)
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Infrastructures et services de transports Programme n° 203 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Les opérations ferroviaires et fluviales prises en compte dans le calcul du sous-indicateur sont celles qui doivent faire l’objet d’une convention de réalisation au cours de l’année considérée. Concernant les opérations portuaires maritimes, il s’agit des opérations dont la décision de subvention a été prise.
 
@@ -1191,7 +1165,6 @@ Dans le domaine fluvial, il n’y a aucune opération d’un montant supérieur 
 La cible à horizon 2023 est maintenue à la valeur fixée pour la cible 2020 (>3 € / € investi).
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Infrastructures et services de transports Programme n° 203 39 -->
 
 La liste des opérations routières entrant dans le périmètre de cet indicateur de 2018 à 2021 est la suivante :
 
@@ -1212,7 +1185,6 @@ La prévision 2020 reste identique à celle renseignée dans le PAP 2020 (béné
 Quant à la prévision 2021, la programmation budgétaire des autorisations d’engagement en 2020 permet d’envisager en 2021 le lancement de la réalisation de trois opérations pour lesquelles la rentabilité socio-économique peut être calculée, cette dernière s’évalue à 2,5 euros par euro public investi (valeur médiane sur ces trois opérations).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Infrastructures et services de transports Programme n° 203 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### OBJECTIF
 
@@ -1245,7 +1217,6 @@ Cet indicateur comprend quatre sous-indicateurs concernant l’état des structu
 Ce sous-indicateur demeure toutefois sensible aux événements météorologiques (crues, gel, étiages) qui peuvent affecter l’utilisation du réseau fluvial.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Infrastructures et services de transports Programme n° 203 41 -->
 
 ### INDICATEUR 2.1 – Coût des opérations de régénération et d'entretien du réseau ferré
 
@@ -1293,7 +1264,6 @@ S’agissant du coût du GOPEQ 2020 de 1 494 k€, la prévision a été actual
 Quant à la cible 2023, la cible 2020 (< 1 305 k€ courants par km) est reconduite en attente de la finalisation du futur contrat État-SNCF Réseau.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Infrastructures et services de transports Programme n° 203 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 #### 2.1.2 Coût kilométrique moyen des opérations d’entretien
 
@@ -1350,7 +1320,6 @@ I  Réhabilitation à déterminer
 Une classe est déterminée pour chaque section de 200m du réseau.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Infrastructures et services de transports Programme n° 203 43 -->
 
 Afin de traduire l’indicateur de qualité de service (pour les usagers), l’indicateur du PAP, présente les linéaires des classes D à I pour déterminer le linéaire de chaussées nécessitant un entretien de surface et de structure. Ce linéaire est ensuite rapporté à la totalité du linéaire toute classe confondue.
 
@@ -1405,7 +1374,6 @@ L’indicateur est calculé en rapportant le nombre de jours effectivement dispo
 Les arrêts de navigation sont saisis sur la base « Avis à la batellerie ».
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Infrastructures et services de transports Programme n° 203 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1444,7 +1412,6 @@ L’indicateur traduit l’écart entre le nombre de jours réels de navigation 
 Pour 2020, le réseau prioritaire est resté disponible à la navigation pendant la crise sanitaire, dont l’impact précis reste à analyser. Dans cette attente, la prévision actualisée 2020 reste fixée à 98 %.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Infrastructures et services de transports Programme n° 203 45 -->
 
 ### OBJECTIF mission
 
@@ -1490,7 +1457,6 @@ Précisions méthodologiques
 Sources des données :    Rapport annuel 2019 (provisoire et incomplet à la date de la rédaction) de la Commission des comptes des transports de la nation (CCTN), dont l’élaboration repose notamment sur le service de la donnée et des études des statistiques (SDES) du Commissariat général du développement durable (CGDD).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Infrastructures et services de transports Programme n° 203 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Pour l’évaluation de la part modale du vélo dans les trajets domicile-travail, les données reposent sur l’enquête annuelle de recensement de la population de l’INSEE, citée dans le rapport annuel 2019 de la Commission des comptes des transports de la nation.
 
@@ -1532,7 +1498,6 @@ Le rapport pour l’année 2019 n’est pas encore publié mais les premiers ré
 En 2019, le transport intérieur (en voyageurs-kilomètres) de voyageurs croît de 0,3 % par rapport à 2018. Cette hausse est principalement due au transport ferré qui renoue avec la croissance après les grèves du deuxième trimestre 2018 et malgré celles de décembre 2019. Le transport collectif routier est quasi stable (- 0,1 %), et celui en véhicules particuliers décroît légèrement (- 0,3 %).
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Infrastructures et services de transports Programme n° 203 47 -->
 
 Compte tenu des incertitudes liées à la crise de la Covid-19, les valeurs indiquées pour 2020 n’ont pas été actualisées – elles sont identiques à celles indiquées dans le PAP 2020 – et celles de 2021 sont des parts modales conformes à la trajectoire qui permet d’atteindre la cible fixée pour 2023, sans tenir compte des effets de la crise. Conformément à l’explication ci-dessus, la cible 2023 pour la part modale des transports collectifs terrestres dans l’ensemble des transports intérieurs de voyageurs est prévue pour être supérieure à 19,6 %.
 
@@ -1572,7 +1537,6 @@ Sources
 - Les trafics portuaires français sont transmis au Ministère de la Transition Écologique (MTE) par les autorités portuaires françaises dans le cadre de l’arrêté R154-1 du code des ports maritimes.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Infrastructures et services de transports Programme n° 203 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 - Depuis le PAP 2017, le MTE utilise la nouvelle liste de vingt-quatre ports étrangers pour lesquels les trafics sont régulièrement publiés sur leur site Internet ; ces ports enregistrent des trafics significatifs et concurrencent les ports français : Algeciras, Ancona, Amsterdam, Antwerpen, Barcelona, Bilbao, Bremen Bremerhaven, Cartagena, Ferrol San-Cibrao, Genova, Ghent, Gijón, Hamburg, Huelva, La Coruña, La Spezia, Livorno, Ravenna, Rotterdam, Tarragona, Trieste, Valencia, Venezia et Zeebrugge.
 
@@ -1618,7 +1582,6 @@ Précisions méthodologiques
 Source des données : Bases de données GRECO (gérées par la DGITM) sur la base des informations remplies par les directions régionales de l’environnement, de l’aménagement et du logement (DREAL).
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Infrastructures et services de transports Programme n° 203 49 -->
 
 ##### 3.3.1 Intensité des contrôles des entreprises de transport routier de marchandise
 
@@ -1649,7 +1612,6 @@ La cible 2023, fixée à 9 %, cette dernière intègre les impacts à moyen ter
 S’agissant des contrôles en bord de route et du taux de véhicules en infraction, il est maintenu au niveau prévisionnel de 19 % pour 2020 et 2021 compte tenu de la priorité donnée aux contrôles en bord de route pendant la période post confinement due à la crise sanitaire, et des orientations de contrôles actualisées sur l’année 2020.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Infrastructures et services de transports Programme n° 203 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 La recherche de véhicules en infraction reste soutenue par l’amélioration du ciblage des véhicules, assortie du renforcement des contrôles sur les quais de chargement et déchargement, permettant de concentrer l’activité des agents de contrôle sur un espace réduit.
 
@@ -1684,7 +1646,6 @@ Cette contribution à l’exploitation pour les différents exercices convention
 À partir du PAP 2020, les charges de capital liées au matériel roulant sont incluses dans le calcul de la contribution à l’exploitation. Bien que le nom de l’indicateur reste inchangé par rapport aux projets annuels de performance (PAP) et aux rapports annuels de performance (RAP) antérieurs, les résultats de cet indicateur figurant dans ces rapports ne sont pas comparables aux résultats figurant dans le présent PAP. Pour le présent rapport, les valeurs de l’indicateur pour les années 2018 et 2019 ont été recalculées selon cette nouvelle méthode de calcul.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Infrastructures et services de transports Programme n° 203 51 -->
 
 Source des données
 
@@ -1741,7 +1702,6 @@ Le taux de remplissage se calcule à partir du remplissage (calculé comme le ra
 - pour les rapports annuels performance (RAP) uniquement, la réalisation de l’année N-1 est calculée également pour chaque ligne TET en utilisant une hypothèse de nombre de places disponibles par train adaptée aux spécificités de chaque ligne.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Infrastructures et services de transports Programme n° 203 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Source des données :
 
@@ -1790,7 +1750,6 @@ La prévision 2020 pour cet indicateur, établie à 72,8 %, est en retrait par 
 Tout d’abord, la période de déconfinement progressive entamée le 11 mai s’est accompagnée de mesures pour garantir la sécurité sanitaire des passagers et du personnel à bord qui ont eu pour conséquence de retarder le départ des trains en gare (respect d’un mètre de distance, filtrages en gare, demande et vérification des attestations de déplacement, etc.). Ensuite, l’immobilisation du matériel roulant pendant de longues semaines a engendré de nombreuses pannes de locomotives. Enfin, des limitations temporaires de vitesse mises en place par le gestionnaire d’infrastructure ont occasionné également de nombreux retards.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Infrastructures et services de transports Programme n° 203 53 -->
 
 La régularité moyenne de chacune des lignes du périmètre conventionné sur les mois de janvier à juin 2020 est précisée à titre indicatif dans le tableau ci-après :
 
@@ -1841,7 +1800,6 @@ Les prévisions 2020 et 2021 correspondent à une prévision à dire d’expert 
 Pour l’année 2023, la cible est fixée pour cet indicateur à 1,6 %. L’hypothèse retenue est une stabilité globale de l’indicateur rapport aux derniers exercices (à périmètre comparable). D’une part, celle-ci repose sur une stabilité du pourcentage de trains supprimés pour des causes liées au matériel roulant. En effet, l’amélioration de la situation constatée sur les lignes d’aménagement du territoire où le matériel roulant a été renouvelé en 2018 et 2019, est compensée par une dégradation progressive de la situation sur les autres lignes du fait de l’ancienneté du matériel roulant, en particulier sur les lignes structurantes. D’autre part, elle repose sur une stabilité du pourcentage de trains supprimés pour des causes externes à l’opérateur (intempéries, accidents de voyageurs, actes de malveillance, problème d’infrastructure, etc.).
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Infrastructures et services de transports Programme n° 203 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 En cohérence avec l’objectif cible 2023, un objectif de 1,6 % de trains supprimés est fixé pour l’année 2021. Cette même valeur est retenue pour la prévision 2020 de l’indicateur compte tenu de la non disponibilité, à ce stade, des données de trains supprimés pour défaillance de matériel roulant au-delà du mois de février 2020.
 
@@ -1893,7 +1851,6 @@ Comme pour l’indicateur précédent :
 - en cohérence avec cet objectif cible, un objectif de 7,7 % de trains en grand retard est fixé pour 2021 ;
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Infrastructures et services de transports Programme n° 203 55 -->
 
 - cette valeur est également retenue pour l’actualisation de la prévision 2020, compte tenu de la non disponibilité, à ce stade, des données de trains supprimés au-delà du mois de juin 2020.
 
@@ -1917,7 +1874,6 @@ A titre indicatif, le pourcentage de trains en grand retard pour chacune des lig
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Infrastructures et services de transports Programme n° 203 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1964,7 +1920,6 @@ A titre indicatif, le pourcentage de trains en grand retard pour chacune des lig
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Infrastructures et services de transports Programme n° 203 57 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2007,7 +1962,6 @@ A titre indicatif, le pourcentage de trains en grand retard pour chacune des lig
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Infrastructures et services de transports Programme n° 203 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- tableau id=p058-t226 pages=58 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2027,7 +1981,6 @@ A titre indicatif, le pourcentage de trains en grand retard pour chacune des lig
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Infrastructures et services de transports Programme n° 203 59 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -2067,7 +2020,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Infrastructures et services de transports Programme n° 203 61 -->
 
 <!-- tableau id=p061-t321 pages=61 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
@@ -2080,7 +2032,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2119,7 +2070,6 @@ Le programme 203 (P203) connaît deux évolutions de périmètre cette année :
 Un financement budgétaire du P203 de 293 M€ est donc prévu en 2021 pour compenser le déficit d’exploitation des TET. Pour l’ESPF, une subvention pour charges de service public (SCSP) de 13,2 M€ est prévue. Ces évolutions de périmètre contribuent à accroître la lisibilité de l’action de l’État dans la politique publique des transports.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 63 -->
 
 ### MODIFICATIONS DE MAQUETTE
 
@@ -2143,7 +2093,6 @@ En effet, il s’agit d’une mesure ponctuelle qui doit être mise en œuvre pa
 Le transfert sortant de 300 000 € en AE et en CP vers le programme 122 « Concours spécifiques et administration » correspond au solde de la subvention d’équilibre destinée à couvrir le déficit d’exploitation des aérodromes transférés à la Polynésie française ; il s’ajoute au transfert de 900 k€ prévu au PLF 2020, pour prendre en compte l’effet année pleine.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -2176,7 +2125,6 @@ a) Les coûts d’investissement (coûts de conception et de construction de la 
 - i) en période de construction, par les collectivités territoriales qui versent l’intégralité de leur part (coûts+indexation) et par l’État pour le montant correspondant à la seule indexation de la part d’investissement lui revenant ; Il est à noter que les versements effectués en période de construction par l’État comprennent, outre la seule indexation des coûts d’investissement lui revenant, les parts des coûts d’investissement du conseil départemental des Bouches-du-Rhône (22,5 % de l’investissement) et de la communauté urbaine Marseille Provence Métropole (22,5 % de l’investissement) dont l’État fait l’avance au titre d’une convention de fonds de concours.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 65 -->
 
 - ii) à compter de la mise à disposition des ouvrages : uniquement par l’État pour la part des coûts d’investissement lui revenant, via une redevance spécifique versée semestriellement au moyen de fonds de concours de l’AFITF jusqu’à la fin du contrat.
 
@@ -2214,7 +2162,6 @@ Les dépenses pour 2019 et les années antérieures ont été différentes des p
 Enfin l’échéancier a également été mis à jour pour refléter des discussions avec le titulaire pour mettre fin aux contentieux.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### MARCHÉ DE PARTENARIAT / RÉALISATION DES CENTRES D'ENTRETIEN ET D'INTERVENTION (CEI) DU RÉSEAU ROUTIER NATIONAL NON CONCÉDÉ
 
@@ -2259,7 +2206,6 @@ Outre le programme fonctionnel, et en cohérence avec la procédure « haute qua
 L’atteinte des performances par le futur titulaire s’apprécie par rapport au nombre d’anomalies recensées au regard des exigences détaillées fixées contractuellement pour chacun des différents thèmes.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 67 -->
 
 <!-- tableau id=p067-t141 pages=67 lignes=AE|CP -->
 - **Unité** : (en millions d'euros)
@@ -2308,7 +2254,6 @@ Le montant prévisionnel total des redevances 2020-2022 à payer s’établit à
 Le tableau CPER 2015-2020 présente l'avancement en AE et CP des contrats, la prévision 2021 qui correspond aux prévision de fonds de concours de l'AFITF. Les "CP sur engagements à couvrir après 2021" sont entendus au sens large. Sont présentés les estimations de CP à couvrir sur les montants contractualisés au CPER et non payés fin 2021.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Contrats de plan État-Régions 2015-2020 – Volet mobilité multimodale
 
@@ -2345,7 +2290,6 @@ Il convient de noter que les ressources dédiées aux modes alternatifs à la ro
 Fin 2019, pour l’ensemble des contrats État-Région et des CPIER Vallée de la Seine, le taux national d’exécution en autorisation d’engagement (AE) est de 52,6 %. Par mode, le taux d’avancement du volet ferroviaire est de 49 % et celui du volet routier de 46 %, ceux des volets portuaire et transports collectifs en Île-de-France s’établissant respectivement à 56 % et 72 %.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 69 -->
 
 ### Programmation prévisionnelle 2020 et 2021
 
@@ -2385,7 +2329,6 @@ Totaux 5 873 493 602 1 700 000 000 1 600 000 000 1 479 458 273
 Le montant des restes à payer annuels du programme 203 (évaluation à 4,5 Md€ fin 2020, soit de l’ordre de 2/3 du programme annuel en comptant les fonds de concours) semble important en valeur mais ce montant élevé est normal dans la mesure où le programme 203 finance un nombre important d’opérations d’investissement dans les infrastructures dont les paiements s’échelonnent sur plusieurs exercices.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2421,7 +2364,6 @@ La réalisation d’opérations sous forme concédée s’effectue, d’une mani
 Ce tableau ne contient pas de crédits car cette action 1 n'est pas financée par des crédits loi de finances, elle est financée exclusivement par voie de fonds de concours.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 71 -->
 
 ### FONDS DE CONCOURS
 
@@ -2489,7 +2431,6 @@ Le coût final est celui de l’opération à la mise en service, intégrant une
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Enfin à ces crédits s’ajoute une enveloppe spécifique dans le cadre du plan de relance pour les infrastructures routières et les ouvrages d’art du réseau routier national et des collectivités.
 
@@ -2512,7 +2453,6 @@ Le coût initial est celui de l’avant-projet lorsqu’il n’y a pas de DUP ou
 Le coût final est celui de l’opération à la mise en service, intégrant une estimation des dépenses ultérieures. Le coût exact, issu des clôtures comptables ultérieures, n’est pas pris en compte dans le calcul de l’indicateur.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 73 -->
 
 Les prévisions 2020 ont été modifiées. La déviation de Villeneuve sur la RN7 a été mise partiellement en service en 2019 et devrait l'être totalement en 2020, nous l’avons donc considérée comme mise en service totalement en 2020. Concernant l’échangeur B5, A14/A86, 83,3 M€ avait déjà été affectés pour ces travaux avec des MES en 2001 pour les bretelles B1 et B2 d’une part, et en 2004 pour les bretelles B3 et B4 d’autre part, l’ensemble de l’échangeur sera ainsi mis en service en 2020.
 
@@ -2552,7 +2492,6 @@ Afin d’assurer la sécurité des usagers de son réseau routier et le respect 
 - répondre aux enjeux environnementaux sur le réseau existant (eau, biodiversité, ressources naturelles, qualité de l’air).
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### La viabilité
 
@@ -2595,7 +2534,6 @@ Pour mémoire, sur le réseau concédé, les sociétés concessionnaires sont re
 Ces derniers contrats comportent notamment des indicateurs de performance relatifs aux prestations principales que doit assurer le concessionnaire. La DGITM veille à l’adaptation de ces contrats et à leur respect.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 75 -->
 
 <!-- tableau id=p075-t150 pages=75 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2634,7 +2572,6 @@ Ouvrages d’art : ce poste comprend notamment la maintenance, l’inspection, l
 Équipements : ce poste comprend les dépenses relatives à l’entretien, la réparation ou le remplacement des bassins et réseaux d’assainissement, des dispositifs de retenue, des clôtures, de la signalisation horizontale, des portiques, potences et hauts mâts, de la signalisation verticale, du réseau d’appel d’urgence, de l’éclairage et des ouvrages de protection contre les chutes de pierre et les avalanches.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Fonctionnement et maintenance des équipements en tunnels et des systèmes de régulation dynamique
 
@@ -2679,7 +2616,6 @@ Le contrat de partenariat pour les CEI conclu en 2009 concerne à présent l’e
 Les dépenses prévues dans ce poste des moyens couvrent donc la construction de la demi-douzaine de centres d’entretien et d’intervention (CEI) qui n’ont pas été inclus dans le contrat de partenariat, la construction d’annexes à certains CEI (hangars, couverture de stockage de sel, sécurisation de la gestion des déchets, traitement des eaux des plates-formes avant rejet au milieu naturel) ainsi que l’extension, la réparation, les travaux réglementaires et le maintien de la sécurité et de la salubrité des 160 CEI existants et en cours d’exploitation.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 77 -->
 
 ### FONDS DE CONCOURS
 
@@ -2764,7 +2700,6 @@ Les fonds de concours de l’AFITF pourront être utilisés pour couvrir, notamm
 - A62 – Réparation d’ouvrages hydrauliques – Nouvelle Aquitaine
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - Mise aux normes RN11 e RN88 – Nouvelle Aquitaine
 
@@ -2825,7 +2760,6 @@ Les travaux sur les aires suivantes se poursuivront en 2021 :
 - Divers travaux de réhabilitation d’aires de repos, pour en améliorer l’hygiène, l’assainissement et la sécurité.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 79 -->
 
 ### ACTION 62,5 %
 
@@ -2859,7 +2793,6 @@ Enfin, la loi n°2018-515 du 27 juin 2018 pour un nouveau pacte ferroviaire comp
 La programmation des infrastructures pour les dix prochaines années est partie intégrante de la loi d’orientation des mobilités, publiée au Journal Officiel le 26 décembre 2019, qui donne la priorité aux transports du quotidien. Cinq programmes d’investissement prioritaires sont ainsi définis, notamment l’entretien des réseaux existants et la désaturation des grands nœuds ferroviaires. S’agissant des grands projets, le Gouvernement s’inscrit dans une approche reposant sur une réalisation phasée des projets, commençant en priorité par les opérations concourant d’abord à l’amélioration des déplacements du quotidien.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Listes des principales opérations de développement ou d’amélioration de la performance du réseau ferré national
 
@@ -2894,7 +2827,6 @@ En 2020, les principales opérations mises en service seront :
 Le coût initial est celui de l’avant-projet lorsqu’il n’y a pas de DUP ou celui qui est indiqué dans la déclaration de DUP. Lorsqu’il existe un avant-projet détaillé modificatif, l’estimation de ce dernier est utilisée dans le calcul de l’indicateur. Le coût final est celui de l’opération à la mise en service, intégrant une estimation des dépenses ultérieures. Le coût exact, issu des clôtures comptables ultérieures, n’est pas pris en compte dans le calcul de l’indicateur.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 81 -->
 
 Les mesures liées à la crise sanitaire (« mesures Covid ») entrainent un dépassement des coûts sur quatre projets en 2020 (Modernisation Serqueux – Gisors, St Pol Etaples, St Pol Béthune, régénération voie Bordeaux La Rochelle), à hauteur de 11 % en moyenne.
 
@@ -2935,7 +2867,6 @@ Le contexte réglementaire ferroviaire européen a été principalement marqué 
 Les paquets ferroviaires successifs ont progressivement engagé l’ouverture à la concurrence du transport de fret ferroviaire (effectif en France depuis 2006), puis des services de transport ferroviaire international (mis en œuvre dans notre pays depuis 2009). Ils ont également défini le cadre des autorités de régulation du secteur avec la mise en place d’un organisme de contrôle chargé de garantir un accès équitable et non discriminatoire au réseau ferré ainsi qu’un égal niveau de prestation aux entreprises ferroviaires (l’Autorité de régulation des transports).
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 L’agence ferroviaire européenne est chargée de piloter les travaux techniques en matière de sécurité et d’interopérabilité et de la création, dans chaque État membre, d’une autorité de sécurité chargée de veiller au respect des règles relatives à la sécurité et à l’interopérabilité des transports ferroviaires (en France l’Établissement public de sécurité ferroviaire, EPSF), opérateur du programme 203 qui est présenté dans la partie opérateur de ce PAP. La rebudgétisation de l’EPSF sera réalisée en 2021.
 
@@ -2964,7 +2895,6 @@ La prévision de fonds de concours 2021, hors SNCF réseau, venant abonder les m
 Les opérations principalement financées concernent la part de l’État au financement des contrats de plan État-régions 2015-2020 pour le volet ferroviaire (197 M€ de CP). Le reste des crédits sera notamment consacrée à financer la lutte contre le bruit ferroviaire, les mesures d’accessibilité pour les personnes à mobilité réduite (PMR) et le réseau capillaires Fret.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 83 -->
 
 Les principales opérations qui pourraient être financées sur l'enveloppe CPER en 2021 sont les suivantes :
 
@@ -3012,7 +2942,6 @@ Le transport fluvial intérieur de marchandises bénéficie des possibilités d�
 La loi d’orientation des mobilités adoptée fin 2019 fixe parmi les priorités nationales en matière de transport la régénération du réseau de voies navigables. Cette priorité sera portée par l’établissement public Voies navigables de France (VNF) qui est en charge de l’exploitation, de la maintenance, de la modernisation et du développement de 6 700 km de voies navigables.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p084-t150 pages=84 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3054,7 +2983,6 @@ Les moyens de l’action 42 sont complétés par des fonds de concours versés p
 L’action « Ports » finance trois volets principaux que sont : les infrastructures portuaires, l’entretien des ports ainsi que les dispositifs de soutien, de régulation et de contrôle des transports maritimes.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 85 -->
 
 ### INFRASTRUCTURES PORTUAIRES ET ENTRETIEN DES PORTS
 
@@ -3085,7 +3013,6 @@ Les crédits budgétaires (hors AFITF) concernant les infrastructures portuaires
 Respect des réglementations nationales et européennes afin de garantir un bon niveau de sécurité et une concurrence loyale
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Le rôle de l’État en matière de politique maritime est aussi de faire appliquer les conventions internationales et règles européennes (concurrence, sécurité, sûreté, environnement). Ainsi, à l’occasion du passage dans les ports dont l’organisation est parfois décentralisée, l’État assure la réglementation générale, notamment celle concernant la sécurité des opérations portuaires.
 
@@ -3121,7 +3048,6 @@ Ce budget comprend notamment les besoins d’investissement pour l’achat de ma
 0,15 M€ en AE et en CP sont prévus au titre de l’informatique portuaire (sous-action 43-03). Ces dépenses correspondent à des mesures de continuité informatique pour l’application de directives européennes (statistiques communautaires, suivi des navires à risques, suivi des déchets des navires et contrôles par l’État du port). Il s’agit de maintenir, d’adapter et renouveler les applications correspondantes.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 87 -->
 
 ### DÉPENSES D’INTERVENTION
 
@@ -3152,7 +3078,6 @@ Sur cette enveloppe de 1,73 M€, il est également prévu des mesures pour acc
 5 M€ en AE et en CP sont prévues au titre du versement solidaire au fonds collecteur Manutention géré par l’assureur retenu pour la gestion des dispositifs de l’annexe 3 de la Convention collective nationale unifiée, actés dans le cadre de la réforme portuaire.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### FONDS DE CONCOURS
 
@@ -3192,7 +3117,6 @@ En matière d’infrastructures de transports collectifs, l’action de l’Éta
 En Île-de-France, la saturation des réseaux de transports collectifs nécessite de poursuivre les investissements à un niveau soutenu. La réalisation du métro automatique du Grand Paris Express (GPE) réalisé et financé par la Société du Grand Paris (SGP), qui bénéficie pour ce faire de taxes affectées, et le plan de mobilisation pour les transports collectifs visent à répondre aux enjeux de modernisation, de développement et de désengorgement de ces réseaux.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 89 -->
 
 Les projets de transports collectifs en site propre (TCSP) tels que de métro ou de tramway sont réalisés sous la maîtrise d’ouvrage d’Île-de-France Mobilités ou de la RATP sur ses réseaux. Les projets ferroviaires destinés au trafic régional (Transilien) sont réalisés par SNCF-Réseau. Leur financement est principalement supporté par la région, l’État et les autres collectivités locales dans le cadre du CPER 2015-2020 signé le 9 juillet 2015 et de son avenant du 7 février 2017.
 
@@ -3233,7 +3157,6 @@ b) les contributions versées par l’État aux régions au titre de sa particip
 c)  les dépenses liées à l'exercice par l'État de ses responsabilités d'autorité organisatrice des TET  : enquêtes sur la qualité de service, frais d'études et de missions de conseil juridique, financier ou technique (activité n°03).
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Les dépenses prévues en 2021 pour le financement des TET sont les suivantes :
 
@@ -3283,7 +3206,6 @@ Pour 2021, les dépenses affectées aux TET s’élèvent à 293,0 M€. Ce mon
 En termes d’exécution budgétaire, il convient toutefois de rappeler que seule une partie des crédits de paiement prévus pour couvrir la compensation d’exploitation des TET au titre de l’année 2021 sera effectivement consommée en 2021. En effet, conformément aux stipulations de la convention d’exploitation des TET, un acompte d’un montant égal à 90 % de la compensation prévisionnelle doit être versé à l’exploitant durant l’année N, le solde de la compensation étant versé seulement l’année N+1 après contrôle par l’État du projet de facture relatif à l’exécution réelle du service et des justificatifs associés. Une partie des crédits de paiement ouverts en LFI 2021 devra ainsi être reportée en 2022.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 91 -->
 
 19,4 M€ en AE et CP sont prévus au titre de la compensation aux entreprises ferroviaires des tarifications sociales nationales pour les voyageurs (44-03). Ces dernières sont mises en œuvre à la demande de l’État sur les services d’intérêt national dans le but de favoriser l’accès de certaines catégories sociales au transport ferroviaire.
 
@@ -3317,7 +3239,6 @@ Dans le cadre du PLF 2021, les crédits inscrits comprennent, outre les soutiens
 Ces 170 M€ pourront porter sur plusieurs dispositifs : complément à la prise en charge complémentaire par l’État d’une partie des péages dus par les opérateurs à SNCF Réseau  pour faire baisser les péages (en complément des 110 M€ ouverts dans l’action ferroviaire), augmentation du soutien à l’aide au transport combiné, y compris de nouveaux services et enfin une aide au wagon isolé. Les montants entre ces dispositifs sont en cours de définition.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Aides au transport combiné
 
@@ -3354,7 +3275,6 @@ L’enveloppe supplémentaire de 170 M€ d’aide à l’exploitation des serv
 10 M€ d’AE sont inscrits en 2021 afin de couvrir le service transitoire, en compléments des AE déjà ouvertes en LFI 2018. 5 M€ de CP sont prévus en 2021 pour payer le service transitoire.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 93 -->
 
 ### ACTION 1,0 %
 
@@ -3399,7 +3319,6 @@ Les premiers paragraphes de cette section présentent les crédits votés en loi
 7,8 M€ en AE et en CP sont prévus pour les études générales pour le développement des savoirs, des méthodes et de la doctrine technique qui contribuent à faciliter la mise en œuvre d’une politique efficace des transports.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Ces études générales contribuent en particulier à améliorer la connaissance de la demande de transport de passagers et de marchandises afin d’adapter les politiques publiques à la situation réelle observée et afin d’évaluer l’effet des politiques publiques. La connaissance des comportements de mobilité par l’exploitation de l’enquête nationale transport en est une illustration.
 
@@ -3428,7 +3347,6 @@ FONDS DE CONCOURS
 La prévision d’attributions de produits venant abonder les moyens de l’action s’élève à 1,85 M€ en AE et en CP.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 95 -->
 
 ### ACTION 0,1 %
 
@@ -3474,7 +3392,6 @@ L’État veille ainsi aux conditions d’emploi, de formation et de travail des
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -3511,7 +3428,6 @@ En 2021, les crédits seront notamment ciblés sur l’amélioration et le renfo
 - développement de l’outil de verbalisation électronique (paiement immédiat...).
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 97 -->
 
 ### DEPENSES D’INTERVENTION
 
@@ -3549,7 +3465,6 @@ La sécurité des passagers et des biens dans les transports terrestres concerne
 En matière de sécurité des transports guidés (métro, tramways), des remontées mécaniques et ferroviaires, des réglementations spécifiques ont également été édictées. En particulier, l’arrêté du 18 mars 1991 relatif au classement, à la réglementation et à l’équipement des passages à niveau a été modifié le 19 avril 2017. Cette modification permet de mieux définir les délais de fermeture et le type d’équipement pour chaque passage à niveau.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 S’agissant des passages à niveau (PN), un plan d’action a été mis en place le 3 mai 2019. Ce plan est composé de quatre volets :
 
@@ -3605,7 +3520,6 @@ Cette action est consacrée au transport aérien et se décline en deux volets �
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 99 -->
 
 ### Soutenir le développement des infrastructures aéroportuaires
 
@@ -3652,7 +3566,6 @@ Ce financement intervient dans le cadre de conventions pluriannuelles (de 3 à 4
 Cette politique a permis d’améliorer le désenclavement des collectivités desservies, avec des gains de temps significatifs pour les liaisons métropolitaines et en fournissant le mode de transport permettant de rallier Saint-Pierre-et-Miquelon ou des communes isolées de l’intérieur de la Guyane.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 En 2020, avec la crise du Covid, des dessertes ponctuelles ont été ouvertes en outre-mer afin de réaliser des rapatriements en urgence : Tahiti-Paris, Nouméa-Wallis, Pointe-à-Pitre/ St Martin/St Barthélemy, La Réunion-Mayotte. Ces dessertes ont été financées par transfert de crédits du ministère de l’outre-mer.
 
@@ -3672,7 +3585,6 @@ En AE, il est notamment prévu le renouvellement de Brive-Paris (6 M€), le so
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 101 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -3699,7 +3611,6 @@ Le programme 203 finance VNF et, à partir de 2021, l’EPSF via une subvention 
 La SCSNE devient établissement public local au 1er avril 2020, suite à la loi n°2019-1428 du 24 décembre 2019 d’orientation des mobilités. Ainsi, les collectivités de rattachement (Région Hauts-de-France, Départements du Nord, du Pas-de-Calais, de l’Oise et de la Somme) sont majoritaires au conseil de surveillance, qui comporte également des représentants de l’État à raison d’un tiers de ses membres. Cet établissement public perd donc la qualification d’opérateur de l’État à compter du 1er avril 2020.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### CONSOLIDATION DES EMPLOIS
 
@@ -3737,7 +3648,6 @@ La SCSNE devient établissement public local au 1er avril 2020, suite à la loi 
 Le schéma d'emploi des opérateurs du programme 203 s'élève en 2021 à +151 ETP, dont +250 ETP pour la SGP et -99 ETP pour VNF.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2021 Infrastructures et services de transports OPÉRATEURS Programme n° 203 103 -->
 
 ## OPÉRATEURS
 
@@ -3773,7 +3683,6 @@ A partir du 1er janvier 2021, le droit de sécurité sera supprimé et remplacé
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Infrastructures et services de transports Programme n° 203 OPÉRATEURS PLF 2021 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -3814,7 +3723,6 @@ d) Le développement de l'usage des mobilités les moins polluantes et des mobil
 e) Le soutien à une politique de transport des marchandises ambitieuse, et notamment le renforcement de l'accessibilité des ports, des pôles logistiques et des grands itinéraires internationaux ferroviaires, maritimes et fluviaux.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2021 Infrastructures et services de transports OPÉRATEURS Programme n° 203 105 -->
 
 Ainsi, le champ d’intervention de l’AFITF ne se limite pas aux grands projets d’infrastructures d’intérêt national, mais inclut aussi les dépenses de modernisation, de gros entretien et de régénération des réseaux et, pour les transports collectifs de personnes et les mobilités actives, des projets portés par des collectivités territoriales.
 
@@ -3853,7 +3761,6 @@ La situation tout à fait particulière de l’année 2020 avec les impacts de l
 (1) LFI ou LFR le cas échéant
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Infrastructures et services de transports Programme n° 203 OPÉRATEURS PLF 2021 -->
 
 ### SGP - SOCIÉTÉ DU GRAND PARIS
 
@@ -3907,7 +3814,6 @@ Le rythme des travaux sera soutenu, avec notamment une croissance de dépenses s
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2021 Infrastructures et services de transports OPÉRATEURS Programme n° 203 107 -->
 
 La SGP est financée par endettement et par fiscalité affectée mise en place par le législateur afin d’assurer in fine le remboursement de sa dette. En 2020, la SGP est ainsi affectataire :
 
@@ -3952,7 +3858,6 @@ VNF est chargé de l’exploitation, l’entretien, la maintenance, l’amélior
 A la suite de l’audit rendu fin 2017 relatif à l’état du réseau fluvial géré par VNF, la loi d’orientation des mobilités a confirmé la priorité conférée à la régénération des réseaux existants. Dès 2018, la subvention de régénération de l'AFITF a été progressivement augmentée et s’est accompagnée d’une subvention spécifique dédiée à la modernisation des méthodes d’exploitation pour renforcer la productivité et la fiabilité de l’exploitation.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Infrastructures et services de transports Programme n° 203 OPÉRATEURS PLF 2021 -->
 
 ### Gouvernance et pilotage stratégique
 
@@ -4010,7 +3915,6 @@ Pour le PLF 2021, le schéma d'emplois sous plafond s’établit à 99 ETP et le
 ### MINISTRE CONCERNÉE : ANNICK GIRARDIN, MINISTRE DE LA MER
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Affaires maritimes Programme n° 205 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -4051,7 +3955,6 @@ Dans un secteur particulièrement ouvert mais aussi réglementé sur le plan int
 Le programme 205 contribue ainsi à la politique maritime intégrée (PMI), et s’appuie pour cela sur les directions interrégionales de la mer (DIRM) et directions de la mer (DM), services des affaires maritimes et direction des territoires, de l’alimentation et de la mer en outre-mer, ainsi que sur les directions départementales des territoires et de la mer (DDTM). Ces différentes directions participent notamment à la mise en œuvre de la stratégie nationale de la mer et du littoral et jouent un rôle majeur dans l'exercice de la planification spatiale maritime.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE Affaires maritimes Programme n° 205 111 -->
 
 Afin d’apporter des solutions aux défis sociétaux en offrant un meilleur service aux usagers de la mer, la direction des affaires maritimes a entrepris un chantier de modernisation « Affaires maritimes 2022 » (AM 2022) qui implique toutes les composantes de son action. Le plan de modernisation des affaires maritimes porte des efforts importants du ministère en matière d’investissements sur des technologies d’avenir, de signalisation maritime, de modernisation des systèmes de navigation, de télécommunication et d’informations, de renouvellement des moyens des services ainsi que de dématérialisation des procédures.
 
@@ -4074,7 +3977,6 @@ Le programme encourage l’évolution de l’enseignement supérieur par l’int
 La simplification des procédures administratives, qui vise à améliorer la compétitivité des entreprises maritimes ainsi que l’efficience des services, est également un axe important du programme. L’administration des affaires maritimes se réforme structurellement en misant notamment sur les technologies numériques, avec la généralisation progressive de la dématérialisation des procédures.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Affaires maritimes Programme n° 205 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 4) La préservation de l’environnement marin est enfin un axe majeur de développement. En matière de lutte contre les pollutions marines accidentelles (marées noires), le programme maintient les moyens du plan POLMAR-Terre (acquisition et entretien du matériel, organisation d’exercices dans les départements littoraux) tout en travaillant à la modernisation de l’organisation. Les systèmes des CROSS permettent en outre une meilleure identification des navires pollueurs responsables.
 
@@ -4105,7 +4007,6 @@ INDICATEUR 2.1 Taux des actifs maritimes (employés dans les domaines maritime e
 ### INDICATEUR 3.2 Contrôles menés par le dispositif de contrôle et de surveillance des affaires maritimes (DCS) dans le cadre de la politique commune des pêches
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Affaires maritimes Programme n° 205 113 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4144,7 +4045,6 @@ Les personnes mises hors de danger (saines et sauves) sont les personnes retrouv
 Cet indicateur est soumis à des variations aléatoires dues à l’intervention d’événements maritimes majeurs pouvant occasionner un grand nombre de victimes.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Affaires maritimes Programme n° 205 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -4191,7 +4091,6 @@ L’amélioration des techniques d’identification des navires pollueurs a eu u
 53 de ces pollutions ont été rattachées à un navire source, et 30 d’entre elles présentent un caractère accidentel. En effet, l’année 2019 est une année atypique marquée par le naufrage du navire de commerce GRANDE AMERICA dans le golfe de Gascogne, qui a suscité un grand nombre de signalements de pollutions.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Affaires maritimes Programme n° 205 115 -->
 
 Parmi les 23 rejets restants, 17 sont considérés comme volontaires mais effectués dans le respect de la réglementation en vigueur, tandis que 6 sont caractérisés par une insuffisance des preuves d’infraction.
 
@@ -4231,7 +4130,6 @@ Le sous-indicateur n°1 dépend de la mise en place progressive d’un système 
 Pour le sous-indicateur n°2, le renforcement des contrôles environnementaux devrait entraîne une augmentation du nombre de procédures en valeur absolue, mais pas de façon proportionnelle. Le taux de poursuite engagée devrait ainsi décroître du fait de l’effet dissuasif recherché, généré par ce renforcement. La réalisation 2019 semble à cet effet conforter les effets associés à la prévision de l’évolution du sous-indicateur.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Affaires maritimes Programme n° 205 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### OBJECTIF
 
@@ -4270,7 +4168,6 @@ Enfin, pour soutenir, adapter et moderniser l’ensemble du secteur, plusieurs a
 - moderniser le droit social maritime et prendre en compte le volet social au niveau du droit international et européen, notamment au sein de l’organisation maritime internationale (OMI), de l’organisation internationale du travail (OIT) ou à l’occasion des conseils des ministres des transports européens, afin de lutter contre le « dumping social » dans un contexte de mondialisation très forte ;
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Affaires maritimes Programme n° 205 117 -->
 
 - mettre en œuvre les politiques du travail et de l’emploi, gérer et accompagner les adaptations du secteur ;
 
@@ -4320,7 +4217,6 @@ Par ailleurs, la formation implique une constante adaptation aux attentes des ac
 La situation du marché de l’emploi incite à actualiser le taux des actifs maritimes issus des lycées professionnels maritimes (LPM) à 80 % pour 2020. La réforme des baccalauréats professionnels et certificats d’aptitude professionnelle (CAP) des spécialités maritimes, menée en concertation avec l’ensemble des acteurs (employeurs, enseignants, …) est entrée en vigueur à la rentrée scolaire de septembre 2019 pour les classes de seconde et les premières années de CAP. Elle devrait améliorer l’employabilité des élèves issus de ces filières, grâce au renforcement des matières techniques et au développement de la polyvalence « filière pont/filière machine », pour les CAP mais aussi pour les bacheliers, avec l’expérimentation dans deux lycées d’un baccalauréat « polyvalent ».
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Affaires maritimes Programme n° 205 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Le contexte de l’épidémie de la Covid-19 et le ralentissement de l’activité économique qui s’en est suivi du 16 mars 2020 au 11 mai 2020 ont créé un choc de l’offre d’emploi justifiant a minima une stabilisation des prévisions en termes de taux d’insertion professionnelle des diplômés de l’enseignement maritime.
 
@@ -4362,7 +4258,6 @@ Il est attendu de la loi n° 92-1443 du 31 décembre 1992 portant réforme du r�
 Pour tenir compte d’un contexte défavorable dans d’autres secteurs du transport et des services maritimes, il est prévu une stabilité de la cible en 2020.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Affaires maritimes Programme n° 205 119 -->
 
 #### S'agissant du sous-indicateur 2 :
 
@@ -4394,7 +4289,6 @@ La prise en compte de la protection de l’environnement marin s’est accrue de
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Affaires maritimes Programme n° 205 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Précisions méthodologiques
 
@@ -4438,7 +4332,6 @@ Une inspection au débarquement correspond à un contrôle d’un navire à quai
 Le ciblage des jours de mer et des contrôles au débarquement est défini par les besoins de contrôle émis par la direction des pêches maritimes et de l’aquaculture (DPMA) du ministère de l'Agriculture et de l'Alimentation et l’effort maximal que peut consentir le dispositif de contrôle et de surveillance pour ces missions. La cible du nombre de jours de mers dédiés au DCS rapporté à l’objectif du nombre de jours de mer dévolu au DCS est fixée à 100 %.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Affaires maritimes Programme n° 205 121 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4471,7 +4364,6 @@ Le ciblage des jours de mer et des contrôles au débarquement est défini par l
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Affaires maritimes Programme n° 205 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -4502,7 +4394,6 @@ Le ciblage des jours de mer et des contrôles au débarquement est défini par l
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Affaires maritimes Programme n° 205 123 -->
 
 <!-- tableau id=p123-t226 pages=123 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -4524,7 +4415,6 @@ Le ciblage des jours de mer et des contrôles au débarquement est défini par l
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Affaires maritimes Programme n° 205 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -4556,7 +4446,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Affaires maritimes Programme n° 205 125 -->
 
 <!-- tableau id=p125-t382 pages=125 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
@@ -4569,7 +4458,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4589,7 +4477,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Affaires maritimes Programme n° 205 127 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -4607,7 +4494,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 Les crédits budgétés en 2020 et les années suivantes au titre du CPER 2015-2020 ont pour objet de contribuer au financement de la construction, à Nantes, d’un bâtiment commun à l’Ecole centrale et l’ENSM pour une rentrée effective dans les nouveaux locaux en 2022. Ce projet s’inscrit dans le programme de restructuration et de modernisation de cette dernière.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -4636,7 +4522,6 @@ Les crédits budgétés en 2020 et les années suivantes au titre du CPER 2015-2
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Affaires maritimes Programme n° 205 129 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4670,7 +4555,6 @@ Enfin, le bureau enquête accident (BEA–mer) réalise les enquêtes techniques
 Le Memorandum d’entente de Paris et la directive européenne 2009/16/CE sur le contrôle des navires au titre de l’État du port prévoient l’obligation pour chaque État membre d’effectuer un nombre déterminé d’inspection des navires battant pavillon étranger faisant escale dans les ports de cet État. Le système d’information européen THETIS procède à un ciblage en temps réel des navires à inspecter selon des critères prédéfinis. Le respect de la réalisation de ces obligations est vérifié annuellement par l’Agence européenne de sécurité maritime (AESM), qui rend compte des résultats chiffrés à la Commission européenne.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Le contrôle des navires étrangers, au titre de l’État du port, consiste, pour les inspecteurs de la sécurité des navires, à vérifier la conformité aux différentes conventions internationales couvrant les domaines de la sécurité (SOLAS, Load-Line), la qualification des équipages (STCW), la prévention des pollutions marines (MARPOL) et les normes sociales (MLC 2006). Ces contrôles sont effectués selon des modalités communes à l’ensemble des États signataires du Memorandum d’entente, et exigent des compétences et des qualifications spécifiques de la part des inspecteurs.
 
@@ -4691,7 +4575,6 @@ Le projet du système français d'alerte précoce pour la surveillance de la nav
 Les collectivités territoriales et les ports versent au programme des fonds de concours correspondant à leur contribution à l’entretien de la signalisation maritime réalisée par les services des phares et balises. Des conventions de financements conjoints des Établissements de Signalisation Maritimes (ESM) peuvent être contractualisées avec ces mêmes tiers.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Affaires maritimes Programme n° 205 131 -->
 
 <!-- tableau id=p131-t150 pages=131 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4737,7 +4620,6 @@ Crédits d’investissement (1,19 M€ en AE et 1,25 M€ en CP)
 En ce qui concerne l’extension des systèmes de télécommunication et d’information, le système modulaire SeaMIS d’assistance à la conduite des missions de recherche et sauvetage en mer constitue une priorité de l’action. Cette opération, initiée en décembre 2016, est désormais menée dans le cadre du plan de modernisation de l’administration des affaires maritimes. Après la mise en service opérationnelle du système, la phase de maintien en condition opérationnelle et de maintenance évolutive sera effective en 2020. Ce système fait appel aux techniques d'intelligence artificielle.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 S’agissant du réseau de radiocommunication VHF, l’exécution du marché de renouvellement des équipements radio et AIS sera poursuivi, pour répondre aux exigences du système mondial de détresse et de sécurité en mer. Il s’agira aussi de finaliser la mise en place d’un réseau VHF à Mayotte, télécommandé depuis la Réunion, pour faire face efficacement aux situations de personnes en détresse en mer, en lien avec la problématique de migration par voie maritime.
 
@@ -4766,7 +4648,6 @@ Crédits de fonctionnement (0,05 M€ en AE et 0,05 M€ en CP)
 Cette dotation permet au BEA Mer d’assurer son fonctionnement technique : matériel, expertise, études et honoraires. L’application de la directive européenne relative aux principes fondamentaux régissant les enquêtes sur les accidents dans le secteur des transports maritimes entraîne des contraintes pour le BEA Mer.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Affaires maritimes Programme n° 205 133 -->
 
 ### Signalisation maritime, Phares et Balises : 13,07 M€ en AE et 13,34 M€ en CP
 
@@ -4795,7 +4676,6 @@ Dans le cadre du plan de modernisation des affaires maritimes, des actions d’i
 - de la poursuite du plan quinquennal de déploiement d’un système d’identification automatique des aides à la navigation les plus sensibles porté par le réseau interministériel de l’État (RIE) ;
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - de poursuivre et finaliser le déploiement des émetteurs/récepteurs de signal DGPS. Ce programme de positionnement GPS amélioré permettra aux navires de disposer d’une meilleure fiabilité du calcul de leur position ;
 
@@ -4837,7 +4717,6 @@ Le programme porte également une action sociale et médicale en faveur des mari
 Il s’agit également du fonctionnement du service de santé des gens de mer, qui assure la médecine de santé au travail des marins et qui a la responsabilité de délivrer les certificats d’aptitude pour embarquer. Enfin, l’action vise le soutien aux associations d’accueil des marins dans les ports, ou qui agissent pour aider les marins sans emploi, dans le cadre des dispositions prévues par la convention du travail maritime de l’organisation internationale du travail. Les moyens consacrés à ce soutien constituent désormais uniquement un complément au financement principal issu d’une partie des taxes portuaires, à la suite de la réforme intervenue en la matière.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Affaires maritimes Programme n° 205 135 -->
 
 <!-- tableau id=p135-t200 pages=135 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4873,7 +4752,6 @@ Des crédits sont également employés (0,80 M€ en AE et en CP) pour subventi
 Le financement des aides aux élèves boursiers (0,94 M€ AE et en CP) des LPM, dont la proportion dépasse régulièrement les 50 % dans l’enseignement maritime secondaire (contre environ 36 % dans les établissements d’enseignement gérés par le ministère de l’éducation nationale), représente une priorité de l’action. Les barèmes applicables sont identiques à ceux qui existent dans l’éducation nationale et dans les lycées professionnels agricoles. Des crédits sont également utilisés pour assurer la présence d’assistantes sociales (0,05  M€ en AE et en CP) au sein des établissements, dans des missions médico-sociales, notamment la prévention contre les addictions.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Formation continue des marins : 0,22 M€ en AE et en CP
 
@@ -4904,7 +4782,6 @@ Dépenses d’intervention (0,12 M€ en AE et en CP)
 Des subventions sont destinées aux associations d’accueil des marins dans les ports dans le cadre des dispositions prévues par la convention du travail maritime de l’OIT(0,08 M€ en AE et en CP) en vue notamment de soutenir plusieurs dépenses d’investissement en matériel nécessaires à ces associations, ou encore de l’abondement du fonds de solidarité destinés aux marins abandonnés (0,03 M€ en AE et en CP).
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Affaires maritimes Programme n° 205 137 -->
 
 ### ACTION 51,2 %
 
@@ -4949,7 +4826,6 @@ L’action finance aussi le comité de gestion des risques d’accidents du trav
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Contribution au financement de compléments retraite et rentes d’accidents du travail de la CGMF : 7,81 M€ en AE et en CP
 
@@ -4991,7 +4867,6 @@ Dans ce contexte, les personnels et les unités du dispositif de contrôle et de
 Le dispositif de contrôle et de surveillance s’articule autour de deux composantes, d’une part un dispositif hauturier composé de deux patrouilleurs (46 et 52 mètres) et de trois vedettes régionales d’une trentaine de mètres basés en métropole, ainsi que d’un troisième patrouilleur basé à La Réunion (l’Osiris II) dédié à la surveillance des Terres australes et antarctiques françaises (TAAF) et qui a été renouvelé en 2019, et d’autre part, un réseau d’unités littorales des affaires maritimes (ULAM) qui, à l’échelon départemental à terre et en mer, participent au contrôle des activités maritimes côtières dans leur diversité. L’ensemble de ces moyens nautiques assure des missions de surveillance et contrôle des pêches (60 % de l’activité), selon une réglementation européenne très évolutive et prégnante, ainsi que d’autres missions de surveillance (environnement marin, navigation, activités de plaisance) et prévention des pollutions, assistance et sauvetage en mer (40 % de l’activité).
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Affaires maritimes Programme n° 205 139 -->
 
 Le dispositif entre aussi dans le cadre du plan de modernisation AM2022. Notamment, d’une manière générale, l’ensemble des contrôles sera organisé par ciblage. Des entrepreneurs d’intérêt général (EIG) travaillent à la réalisation d’un tel système basé sur l’analyse de données numériques.
 
@@ -5008,7 +4883,6 @@ Concernant la connaissance du secteur, le ministère développe des bases d'info
 Dans le domaine de  l’accidentologie, l’ouverture des données a fait l’objet d’un effort particulier notamment avec le système national d’observation de la sécurité des activités nautiques (SNOSAN). Le SNOSAN est un observatoire interministériel créé en juillet 2015. Il vise à mieux connaître les caractéristiques des accidents relatifs à la plaisance et aux sports nautiques, à des fins de prévention. Il associe quatre partenaires publics et une association  : le ministère de la mer  (direction des affaires maritimes, DAM), le ministère des Sports, le ministère de l’Intérieur, l’École nationale de voile et des sports nautiques (ENVSN) et la Société nationale de sauvetage en mer (SNSM). Le SNOSAN a pris une nouvelle dimension en 2018 grâce au projet « PrédiSauvetage ». Piloté par la direction des affaires maritimes dans le cadre du programme EIG (entrepreneurs d’intérêt général), ce projet innovant de data science permet d’améliorer l’analyse des données d’accidentologie en mer. En juillet 2018, la DAM a publié sur Internet les données sur les opérations de sauvetage et d’assistance des CROSS effectuées depuis 1985, ainsi qu’une cartographie de ces opérations. Le SNOSAN a également ouvert un site web sur lequel une cartographie des avis urgents aux navigateurs est consultable en direct. Cet observatoire permet d’avoir les bilans quasiment en temps réel.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p140-t150 pages=140 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5051,7 +4925,6 @@ Le fonctionnement des centres interdépartementaux de stockage, notamment l’en
 Les centres peuvent également acquérir de petits matériels pour les centres sur marchés nationaux (marché d’équipements et de protections individuelles, petits outillages) ou par commandes locales (palettes, bacs de stockage, racks de rangement).
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Affaires maritimes Programme n° 205 141 -->
 
 Dépenses d’investissement (0,58 M€ en AE et en CP)
 
@@ -5082,7 +4955,6 @@ Crédits de fonctionnement
 La Stratégie nationale pour la mer et le littoral (SNML), publiée en février 2017, représente un plan d’action stratégique à décliner opérationnellement dans chaque façade de métropole ou bassin d’outre-mer. Les documents stratégiques de façades (DSF) représentent le vecteur opérationnel de la SNML avec des objectifs revus tous les six ans. Ils sont également des instruments de la mise en œuvre de la directive planification de l’espace marin transposée en droit français. Ces documents, au nombre de huit, ont donné lieu jusqu'à présent à une phase de concertation importante avec les différents usagers de la mer, et sont soumis à une évaluation environnementale préalable (confiées à des bureaux d’études spécialisées). Ils sont actuellement en cours de finalisation. L'année 2021 devrait permettre de poursuivre l'élaboration de leurs documents de suivi et de plans d'actions pour chacun des DSF.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ACTION 4,7 %
 
@@ -5130,7 +5002,6 @@ Dépenses de fonctionnement
 Ces crédits permettent le fonctionnement de l’École nationale de la sécurité et de l’administration de la mer (ENSAM) située à Nantes, ainsi que l’organisation de formations initiales à destination des officiers et agents des affaires maritimes (CVRH).
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Affaires maritimes Programme n° 205 143 -->
 
 ### Fonctionnement du centre SI de Saint-Malo : 0,41 M€ en AE et en CP
 
@@ -5139,7 +5010,6 @@ Dépenses de fonctionnement
 Ces crédits concernent le site des affaires maritimes de Saint-Malo hébergeant le centre-serveur des activités maritimes. Ces dépenses couvrent aussi bien les loyers que les dépenses d’infrastructures techniques (serveurs, réseaux) et la modernisation des applications informatiques hébergées par la sous-direction des systèmes d’information maritimes.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -5175,7 +5045,6 @@ Ces crédits concernent le site des affaires maritimes de Saint-Malo hébergeant
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Affaires maritimes Programme n° 205 145 -->
 
 <!-- tableau id=p145-t140 pages=145 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
@@ -5194,7 +5063,6 @@ Ces crédits concernent le site des affaires maritimes de Saint-Malo hébergeant
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Affaires maritimes Programme n° 205 OPÉRATEURS PLF 2021 -->
 
 ## OPÉRATEURS
 
@@ -5237,7 +5105,6 @@ La réforme engagée par l’ENSM s’articule autour de trois chantiers princip
 Si la sélection des élèves est incontournable pour préserver la qualité du recrutement, les modalités de recrutement sur concours doivent être adaptées, pour appuyer et développer la vision et les valeurs de l’école : rayonnement international, différenciation de la formation, tradition des valeurs maritimes. Les modalités des futurs recrutements devront s’inscrire dans le cadre de l’adhésion de l’ENSM à Parcoursup.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2021 OPÉRATEURS Affaires maritimes Programme n° 205 147 -->
 
 #### 2. Diversification des modalités de formation
 
@@ -5287,7 +5154,6 @@ Le site du Havre a été confirmé comme siège de l’école. Y sont regroupés
 ### MINISTRE CONCERNÉE : BARBARA POMPILI, MINISTRE DE LA TRANSITION ÉCOLOGIQUE
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Paysages eau et biodiversité Programme n° 113 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -5326,7 +5192,6 @@ Cela implique la mise en œuvre des SDAGE 2017-2021 et l’élaboration des SDAG
 Cette loi interdit l’utilisation des produits phytosanitaires dans les espaces publics à compter du 1er janvier 2017. L’attribution du label « terre saine – commune sans pesticide » à plus de 427 communes au 30 juin 2019 illustre cette démarche. L’extension de la loi Labbé est en cours notamment pour les espaces privés à usage collectif et à usage d’hébergement ou de loisir, les cimetières et les terrains de sport.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE Paysages eau et biodiversité Programme n° 113 151 -->
 
 \3. La réglementation et les contrôles avec :
 
@@ -5355,7 +5220,6 @@ En outre, conformément à ses engagements internationaux et européens, la Fran
 La protection de la biodiversité inclut également la lutte contre les espèces exotiques envahissantes (EEE) dont la présence menace les écosystèmes en entrant en compétition avec les espèces indigènes, particulièrement en outre-mer. La réglementation évolue et une stratégie nationale permet l’animation des acteurs nationaux concernés par le sujet (OFB, MNHN, CEREMA, ONF, FCEN, UICN…). Sur le terrain, des actions de gestion et de contrôle des espèces réglementées sont menées avec l’appui scientifique et technique d’acteurs locaux. Les DREAL pilotent et supervisent la politique au niveau régional, aidées le cas échéant par les conservatoires d’espaces naturels qui prennent en charge la coordination des opérations.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Paysages eau et biodiversité Programme n° 113 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ### 3. Protection des espaces naturels
 
@@ -5380,7 +5244,6 @@ Le réseau Natura 2000, outil de la politique européenne de préservation de la
 La TVB permet de créer des continuités territoriales pour faciliter la migration naturelle des espèces. Son déploiement a fortement progressé à travers la mise en œuvre des Schémas régionaux de cohérence écologique (SRCE) qui ont vocation à intégrer les schémas régionaux d’aménagement, de développement durable et d’égalité des territoires (SRADDET) en cours d’élaboration. Ceci est réalisé au travers de l’accompagnement des acteurs locaux. L’État s’est également engagé (plan biodiversité) à soutenir des opérations de résorption de points de conflit pour la faune sauvage afin de rétablir des continuités écologiques d’importance nationale. Cette politique s’appuie notamment sur la restauration de la continuité écologique de cours d’eau avec la mise aux normes d’ouvrages prioritaires dont la liste sera avalisée par les comités de bassin sous l’égide du préfet coordonnateur de bassin avant la fin de l’année 2020. Par ailleurs, la France s’est engagée dans le cadre de la convention internationale pour la protection du Rhin à réaliser des passes à poissons sur trois barrages de façon à permettre la remontée des poissons migrateurs jusqu’à Bâle (2021 à 2030).
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE Paysages eau et biodiversité Programme n° 113 153 -->
 
 ### Milieux humides
 
@@ -5413,7 +5276,6 @@ L’agence de financement des infrastructures de transport de France (AFITF) fin
 Le ministère copréside et cofinance avec le ministère des Outre-mer le réseau IFRECOR des acteurs agissant en faveur des récifs coralliens français (10 % des récifs coralliens mondiaux) et des écosystèmes associés (mangroves, herbiers). L’IFRECOR dispose d’un programme d’actions quinquennal qui sera renouvelé en 2021. La politique de protection des récifs coralliens s’amplifie, en raison de l’augmentation des pressions (urbanisation, pêche…) et de l’impact des changements globaux. Le législateur a fixé un objectif de protection de 75  % des récifs français d’ici 2021, taux porté à 100 % d’ici 2025 dans le plan biodiversité (un plan d’actions a été adopté en comité interministériel de la mer en 2019 en ce sens et qui s’appuie sur l’IFRECOR). En 2021 sera réalisé le bilan quinquennal de l’état des récifs coralliens français.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Paysages eau et biodiversité Programme n° 113 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ### 4. Lutte contre les pollutions
 
@@ -5442,7 +5304,6 @@ La méthode des plans paysage est par ailleurs utilisée et promue pour l’éla
 La politique en matière de publicité extérieure vise à améliorer la qualité du cadre de vie, à lutter contre les nuisances visuelles et à favoriser la mise en valeur du paysage et du patrimoine culturel, tout en garantissant le respect de la liberté d'expression et de la liberté du commerce et de l'industrie. Elle promeut et encourage les collectivités à élaborer des règlements locaux de publicité, de préférence intercommunaux, afin d’adapter aux spécificités et enjeux de leur territoire la réglementation nationale.
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE Paysages eau et biodiversité Programme n° 113 155 -->
 
 Enfin, sur le plan international, depuis la ratification par la France en 1975 de la Convention du patrimoine mondial, 45 biens ont été inscrits sur la Liste du patrimoine mondial, dont 5 au titre des biens naturels et 1 bien mixte. Les priorités pour l’année 2021 portent sur les dossiers de candidature de la Martinique et des îIes Marquises, la participation française à l’extension du bien européen « forêts primaires et anciennes de hêtres des Carpates et d’autres régions d’Europe» et le suivi des sites déjà inscrits avec une attention particulière portée aux menaces générées par les espèces invasives et la sur-fréquentation.
 
@@ -5477,7 +5338,6 @@ Dans le cadre de ce programme, interviennent également d’autres organismes do
 ### INDICATEUR 2.3 Retour à la conformité en police de l'eau et de la nature
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Paysages eau et biodiversité Programme n° 113 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5504,7 +5364,6 @@ Les sous-indicateurs relatifs au bon état des masses d'eau sont en cours de ré
 - "Bon état sur le paramètre biologique invertébrés", indicateur impliqué par la DCE : jusqu’au 27 juillet 2018, l’indicateur biologique prescrit réglementairement par l’arrêté du 25 janvier 2010 modifié pour l’élément de qualité invertébrés était l’indicateur biologique global normalisé (IBGN). A ce titre, l’indicateur de performance associé au programme 113 1-1 utilisait précédemment l’IBGN. Toutefois, ayant été créé antérieurement à la DCE, il n’était pas compatible avec le cadre de la directive. En outre, il ne répondait qu’à un nombre limité de pressions et était donc peu représentatif de l’état des masses d’eau si observé indépendamment d’autres indicateurs. Pour ces raisons, l’arrêté du 27 juillet 2018 modifiant l’arrêté du 25 janvier 2010 a remplacé l’indicateur biologique IBGN par l’I2M2.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Paysages eau et biodiversité Programme n° 113 157 -->
 
 A la différence de l’IBGN, l’I2M2 est à la fois compatible avec le cadre de la DCE et sensible à une large gamme de pressions anthropiques. Ainsi, depuis 2018, la question de l’évolution de l’indicateur 113-1-1 a été étudiée afin de rendre compte de l’évolution du cadre réglementaire. Elle est rendue effective à partir du PLF 2021. Étant donné que l’IBGN et l’I2M2 sont calculés sur la base des mêmes données, il a été possible de rétrocalculer les valeurs de l’indicateur 113-1-1 dans sa version « I2M2 » jusqu’en 2014.
 
@@ -5541,7 +5400,6 @@ Au-delà des actions d’information, de sensibilisation et d’incitation, l’
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Paysages eau et biodiversité Programme n° 113 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Précisions méthodologiques
 
@@ -5588,7 +5446,6 @@ Le paramètre « ammonium » présente un taux de bon état important (proche 
 S'agissant du sous-indicateur "nombre de SDAGE mis en œuvre", leur élaboration constitue une procédure longue de concertation et d’appropriation des enjeux de préservation du territoire par les acteurs locaux. La phase de validation et de consultation de divers organismes (dont le comité de bassin, les collectivités territoriales), ainsi que celle d’une enquête publique, a une durée moyenne d’une année.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Paysages eau et biodiversité Programme n° 113 159 -->
 
 Les SAGE, outils de planification de la gestion de l’eau au niveau des sous-bassins, créés par la loi sur l’eau du 3 janvier 1992, ont connu un réel développement depuis une dizaine d’années. L’objectif n’est pas actuellement de couvrir l’intégralité des bassins versants, car il importe que les SAGE soient, d’une part, de vrais outils de mise en œuvre de la DCE afin d’atteindre le bon état des eaux et, d’autre part, qu’ils soient réalisés là où ils font défaut.
 
@@ -5613,7 +5470,6 @@ Ainsi depuis 2017, les sujets liés à la biodiversité connaissent une importan
 La police de l’eau et de la nature, quant à elle, dans le cadre de cette stratégie nationale, permet sur l’ensemble du territoire, au-delà du réseau d’espaces naturels, de prévenir et agir sur toute pression anthropique.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Paysages eau et biodiversité Programme n° 113 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### INDICATEUR 2.1 – Préservation de la biodiversité ordinaire
 
@@ -5655,7 +5511,6 @@ A moyen terme, la loi pour la reconquête pour la biodiversité des paysages et 
 Ces ambitions de protection et de restauration des écosystèmes, et de limitation des pressions qui s'exercent sur eux, seront portées par la nouvelle stratégie nationale pour la biodiversité 2021-2030 (SNB3), dont l'adoption est prévue en 2021.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Paysages eau et biodiversité Programme n° 113 161 -->
 
 S’agissant du sous-indicateur relatif aux sites Natura 2000 en phase d’animation , le nombre de sites Natura 2000 en phase d’animation est en légère progression depuis 2018, année d’une importante extension du réseau en mer (notification à la Commission de 11 nouveaux sites faisant passer la surface marine couverte par Natura 2000 de 11 à
 
@@ -5700,7 +5555,6 @@ Pour 2020, l’indicateur devrait évoluer grâce notamment aux extensions et cr
 Au total, la concrétisation des projets prévus pourrait permettre d’atteindre la proportion de 1,87  % du territoire national sous protection forte.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Paysages eau et biodiversité Programme n° 113 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### INDICATEUR 2.3 – Retour à la conformité en police de l'eau et de la nature
 
@@ -5749,7 +5603,6 @@ L'indicateur étant mis en place cette année, la donnée 2018 n'est pas disponi
 Cet indicateur ne concerne que les activités des services déconcentrés de l’État ( services de DDT(M) et services de DREAL/DEAL/DRIEE).
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Paysages eau et biodiversité Programme n° 113 163 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5778,7 +5631,6 @@ Cet indicateur ne concerne que les activités des services déconcentrés de l�
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Paysages eau et biodiversité Programme n° 113 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -5805,7 +5657,6 @@ Cet indicateur ne concerne que les activités des services déconcentrés de l�
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Paysages eau et biodiversité Programme n° 113 165 -->
 
 <!-- tableau id=p165-t226 pages=165 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -5828,7 +5679,6 @@ Cet indicateur ne concerne que les activités des services déconcentrés de l�
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Paysages eau et biodiversité Programme n° 113 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -5857,7 +5707,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Paysages eau et biodiversité Programme n° 113 167 -->
 
 <!-- tableau id=p167-t150 pages=167 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (3)
@@ -5884,7 +5733,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Paysages eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5916,7 +5764,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 Dans le cadre de la création de l'action "Guyane" du programme 162, le programme 113 apporte une contribution complémentaire à celle versée en 2020 de 0,24 M€ (AE=CP) sur une période de 2 ans.
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Paysages eau et biodiversité Programme n° 113 169 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -5959,7 +5806,6 @@ Ces crédits contractualisés sont destinés à engager des projets visant notam
 - engager des actions de préservation de la biodiversité (espèces, milieux, connaissance) ;
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Paysages eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - reconquérir la biodiversité et préserver les ressources ;
 
@@ -5982,7 +5828,6 @@ Pour le programme 113, concerné par le volet 3 "territoires résilients", le mo
 Pour l'OFB les montants des CCT ne sont pas distingués des montants des CPER 2015-2020.
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Paysages eau et biodiversité Programme n° 113 171 -->
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -6013,7 +5858,6 @@ La prévision du montant des engagements antérieurs non couverts par des paieme
 - des mesures territoriales dans le domaine de l’eau et des espaces marins (30 % du total). Il s’agit principalement des opérations entreprises dans le cadre de la politique de gestion du trait de côte, de défense contre la mer et de protection du littoral, d’une part, de la restauration de la continuité écologique des cours d’eau (domaine public fluvial non navigable) d’autre part. Ces dépenses sont en partie couvertes par les concours financiers de l’Agence de financement des infrastructures de transport de France (AFITF) pour les premières, des agences de l’eau pour les secondes, selon un échéancier pluriannuel. Environ 40 % des restes à payer constatés pour ces deux sous-actions seront couverts par les fonds de concours cités ;
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Paysages eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - de la connaissance et de la préservation de la biodiversité (22 %). Ces restes à payer sont constitués pour la moitié par les engagements des marchés passés dans le cadre de l’organisation du congrès mondial de la nature de l’Union internationale pour la conservation de la nature (UICN). Ils seront payés à l’issue de la manifestation prévue au second semestre 2021 ;
 
@@ -6022,7 +5866,6 @@ La prévision du montant des engagements antérieurs non couverts par des paieme
 Les engagements non couverts par des paiements connaissent ces dernières années une baisse progressive. Ainsi entre la situation arrêtée fin 2019 et celle prévue à fin 2020, la diminution devrait représenter environ 6 %.
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Paysages eau et biodiversité Programme n° 113 173 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -6064,7 +5907,6 @@ La connaissance du paysage, traduite notamment dans les observatoires photograph
 La politique du paysage du Gouvernement répond à deux objectifs majeurs : d’une part garantir la qualité et la diversité des paysages à l’échelle nationale, et d’autre part, faire du paysage un outil au service des territoires en matière d’aménagement de l’espace.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Paysages eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Directement inspirée de la Convention européenne du paysage, cette politique vise à reconquérir la diversité et la qualité des paysages, tout en favorisant la concertation locale. Il s’agit de :
 
@@ -6113,7 +5955,6 @@ Réseaux régionaux du paysage (1,18 M€ en AE et 1,21 M€ en CP)
 Sur recommandation de ses acteurs, au vu de la réussite de cette démarche et de l’intérêt suscité par les appels à projets « plan de paysage », une orientation renforcée a été donnée à la fin de l’année 2015 consistant à développer autour des DREAL des réseaux régionaux du paysage permettant de démultiplier les démarches et les projets. Le positionnement de ces réseaux doit être facilité par l’importance que la politique du paysage prend pour les régions en charge des SRADDET, le paysage étant nécessairement un objectif devant s’inscrire transversalement à ces documents prenant en compte un nombre conséquent des volets de l'aménagement du territoire.
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Paysages eau et biodiversité Programme n° 113 175 -->
 
 Soutien aux partenaires associatifs (0,20 M€ en AE=CP)
 
@@ -6142,7 +5983,6 @@ Le titre VI de la loi pour la reconquête de la biodiversité, de la nature et d
 Les sites protégés, qui constituent les plus beaux fleurons du patrimoine paysager de la France, sont souvent les plus visités. Ils sont aussi le siège d’activités traditionnelles agricoles, pastorales, forestières, conchylicoles, ou de loisirs. Pour conserver les caractéristiques qui assurent leur attractivité et qui sont la source du développement local, ils doivent faire l’objet d’une mise en valeur patrimoniale et d’une gestion irréprochable. Dans le cadre de la politique d’inscription et de gestion des biens inscrits sur la Liste du patrimoine mondial, des études contribuant à la définition du bien ou à la clarification des actions à mener en matière de gestion peuvent être nécessaires. Une enveloppe de 1,70 M€ (AE=CP) est consacrée à ces actions.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Paysages eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Parmi les 2 693 sites classés, représentant 1,14 million d’hectares soit 1,8 % du territoire national, certains bénéficient de la qualité d’« Opérations grands sites » (OGS) ou encore du label « Grands sites de France » (GSF). Un « Grand site » est un territoire remarquable pour ses qualités paysagères, naturelles et culturelles, dont la dimension nationale est reconnue par un classement d’une partie significative du territoire au titre de la loi de 1930, qui accueille un large public et nécessite une démarche partenariale de gestion durable et concertée pour en conserver la valeur et l’attrait.
 
@@ -6167,7 +6007,6 @@ Plusieurs dossiers de candidatures au patrimoine mondial sont soutenus par le MT
 Enfin, le ministère apporte également son soutien au Conseil international des monuments et des sites (ICOMOS), à l’Union internationale pour la conservation de la nature (UICN) et à la Convention France-UNESCO (CFU). Ces partenariats contribuent à développer des actions de coopération multilatérale en matière de gestion du patrimoine culturel et naturel et permettent également de donner à la France, la réputation d’être un pays pouvant mobiliser son expertise patrimoniale vers l’international.
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Paysages eau et biodiversité Programme n° 113 177 -->
 
 ### ACTION 2,5 %
 
@@ -6209,7 +6048,6 @@ Les contentieux en matière d’ingénierie publique, représentant la part la p
 Les dispositions issues du Grenelle de l’environnement et relatives à la publicité, en vigueur depuis 2012, prévoient une réglementation plus contraignante en matière de publicité extérieure. Par ailleurs, lorsque la commune n'est pas couverte par un règlement local de publicité, l'autorité compétente en matière de police est le préfet de département. Quand la commune est couverte par un tel règlement, c'est le maire qui exerce cette compétence au nom de la commune. Dans ce dernier cas, le préfet peut toutefois être amené à se substituer au maire lorsque celui-ci ne met pas en œuvre ses pouvoirs de police pour faire cesser l'infraction. Cette réglementation de la publicité génère du contentieux, sans pour autant connaître un développement significatif.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Paysages eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Les contentieux européens et certains contentieux des mines ne sont pas budgétisés sur le programme  113 en raison de leur caractère interministériel et de leur montant très élevé au regard de la dotation du programme.
 
@@ -6251,7 +6089,6 @@ Au titre de la politique de préservation de la biodiversité, cette action vise
 - conserver et restaurer les populations d’espèces animales et végétales les plus menacées ou présentant des enjeux particuliers, notamment à travers la mise en œuvre de plans nationaux d’action, complémentaires au dispositif de protection légale de ces espèces ; il s’agit aussi d’améliorer le bien-être de la faune sauvage captive, en interdisant certaines activités utilisant des animaux d'espèces non domestiques et en améliorant, en faveur de leur bien-être, les normes de détention et de présentation de ces animaux dans d'autres activités, tout en accompagnant les professions impactées ;
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Paysages eau et biodiversité Programme n° 113 179 -->
 
 - développer le réseau des espaces à protection réglementaire afin de garantir une meilleure protection des espèces et des écosystèmes sur le territoire national : dans le cadre des objectifs et priorités de la SNB et des stratégies de création des aires protégées (SCAP), la France a recours à des outils juridiques réglementaires qui ont leur équivalent dans de nombreux pays, à savoir les parcs nationaux et les réserves naturelles ;
 
@@ -6276,7 +6113,6 @@ Au titre de la politique d’approvisionnement en matières premières non éner
 Enfin, l’action 7 est également celle sur laquelle sont rattachés les crédits réservés à la mise en œuvre, pour la troisième année consécutive, du plan biodiversité. L’enveloppe allouée à ce plan pour 2021 est de 10 M€ (AE=CP).
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Paysages eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p180-t126 pages=180 -->
 | sous-action | politique | opération | action du plan | AE=CP |
@@ -6327,7 +6163,6 @@ Des fonds de concours (10,93 M€ en AE=CP) sont attendus notamment en provenan
 La France attache une grande importance à la préservation du littoral et des milieux marins compte tenu, d’une part de la surface de son espace maritime (deuxième espace maritime sous juridiction au monde avec 10,8 millions de km², soit 20 fois le territoire métropolitain), et d’autre part, de la richesse de premier plan de la biodiversité dans ces espaces. Pour mémoire, l’océan absorbe 30 % des gaz à effet de serre et produit 50 % de l’oxygène mondial. Son bon fonctionnement est donc essentiel.
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Paysages eau et biodiversité Programme n° 113 181 -->
 
 Les politiques marines et littorales de protection de la biodiversité sont en forte croissance. La France renforce en effet son intervention dans ce domaine, notamment pour répondre à ses engagements nationaux et internationaux, à ses obligations européennes, et pour mener des opérations de contrôle et de surveillance des activités pour la protection de l’environnement marin.
 
@@ -6356,7 +6191,6 @@ La directive-cadre du 17 juin 2008 (2008/56/CE du 17 juin 2008) fixe un objectif
 Il s’agit d’une approche intégrée de la gestion du milieu marin s’appuyant sur des dispositifs locaux, nationaux et communautaires. La stratégie vise à les fédérer et à en accroître l’efficacité en cohérence avec la stratégie de mise en œuvre des aires marines protégées, la directive-cadre sur l’eau, la directive «  habitats, faune, flore », la directive-cadre « planification de l’espace maritime » (transposée durant l’été 2016) ainsi qu’avec les engagements de la France au niveau international (que ce soit lors des conférences des parties – COP 21 et 22 sur le climat ou dans le cadre des conventions internationales de protection d’espèces marines, de la convention relative à la lutte contre les pollutions marines accidentelles, des conventions de mer régionale pour l’Atlantique nord et la Méditerranée).
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Paysages eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Au-delà des aspects strictement environnementaux, de nombreuses activités humaines dépendent du bon état des milieux marins (pêche, tourisme, etc.) tout comme la santé humaine.
 
@@ -6381,7 +6215,6 @@ La protection du DPMn a pris ces dernières années une acuité particulière. L
 Le financement via les crédits budgétaires du programme concerne pour l’essentiel des opérations incontournables d’entretien, de réparation, de mise en sécurité, de délimitation pour lesquels des risques de contentieux importants sont identifiés. En 2021, ils représentent 4,44 M€ en AE et 4,43 M€ en CP dont environ 3,40 M€ (AE=CP) seront exécutés en services déconcentrés.
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Paysages eau et biodiversité Programme n° 113 183 -->
 
 La protection du littoral et de gestion intégrée du trait de côte permet de répondre à des enjeux essentiels. Environ un quart du littoral français (France continentale et outre-mer) est affecté par l’érosion côtière, les submersions marines et les dégâts occasionnés par des événements météorologiques exceptionnels. La France a pris de nombreux engagements nationaux et internationaux en la matière, lors des conférences sur la croissance bleue (lancement d’appel à projet pour l’adaptation des territoires littoraux et appels à idées «  imaginons le littoral de demain »), des conférences environnementales, dans la loi sur la reconquête de la biodiversité (article 51 ter A relatif à la protection des mangroves et des récifs coralliens dans une perspective de lutte contre le changement climatique).
 
@@ -6406,7 +6239,6 @@ c) Natura 2000 en mer et Aires marines protégées
 Le réseau Natura 2000 est le levier principal de la politique communautaire pour la conservation de la biodiversité en métropole. Le fondement juridique du réseau Natura 2000 repose essentiellement sur la directive 2009/147/CE du 30 novembre 2009 (reprenant les termes de la directive « oiseaux » de 1979 concernant la conservation des oiseaux sauvages) et la directive 92/43/CEE du 21 mai 1992 concernant la conservation des habitats naturels ainsi que de la faune et de la flore sauvages (dite directive « habitats »).
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Paysages eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 En ce qui concerne sa part marine, le réseau regroupe actuellement 220 sites soit 11,2 % de la zone économique exclusive (ZEE).
 
@@ -6431,7 +6263,6 @@ Les objectifs principaux de la stratégie sont les suivants : compléter le ré
 La stratégie sera déclinée en trois plans d’actions triennaux, dont le premier accompagnera la publication de la stratégie à l’automne 2020. Le plan d’actions 2020-2023 comporte notamment deux projets phare de protection maritime dans les Terres Australes et Antarctiques Françaises (TAAF), qui ont été présentés lors du premier conseil de défense écologique : la création d’une zone de protection forte dans la ZEE de Saint-Paul et Amsterdam, et la transformation du parc naturel marin des Glorieuses en réserve naturelle nationale (RNN).
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Paysages eau et biodiversité Programme n° 113 185 -->
 
 Après avoir consommé la totalité de l’enveloppe dévolue à la protection de la biodiversité marine dans le FEAMP actuel, le MTE participe aux négociations en cours sur le FEAMP pour la période 2021/2027 afin d’accroître la part dévolue à la biodiversité, et notamment aux aires marines protégées.
 
@@ -6466,7 +6297,6 @@ Le SIMM permet de répondre :
 - à la mise en œuvre de la politique de l’ « open data », dans le respect des dispositions de la directive européenne « Inspire », relative à l’établissement d’une infrastructure d’information géographique dans la Communauté européenne pour favoriser la protection de l’environnement, et de la loi n° 2016-1321 du 7 octobre 2016 pour une République numérique.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Paysages eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Au total, l’enveloppe allouée à l’ensemble des actions entreprises en matière d’études et connaissance sur les milieux marins est arrêtée à 0,89 M€ en AE et 0,88 M€ en CP.
 
@@ -6495,7 +6325,6 @@ La France attache une grande importance à la préservation de ces écosystèmes
 Un important plan d’actions a donc été mis en place visant la préservation et la gestion durable des récifs coralliens placés sous la juridiction de la France dans tous les océans. À cet égard, le ministère de l’écologie finance depuis 20 ans l’IFRECOR (Initiative française pour les récifs coralliens) qui est une plate-forme de mise en réseau des acteurs pour la gestion durable des récifs coralliens et de leurs écosystèmes associés (mangroves, herbiers).
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Paysages eau et biodiversité Programme n° 113 187 -->
 
 Dans ce cadre, le programme 113 finance notamment :
 
@@ -6530,7 +6359,6 @@ Les crédits prévus dans la lutte contre les pollutions marines servent égalem
 Les atlas de sensibilité POLMAR sont des inventaires des sites sensibles du littoral et ont pour finalité de définir les zones d’action prioritaire dans le cadre de l’organisation de la lutte contre une pollution marine majeure et de permettre ainsi aux autorités en charge de la préparation à la lutte d’opérer des choix stratégiques en période de crise. Les DREAL et les DREAL de zone de défense peuvent être pilotes de la réalisation de ces documents qui s’insèrent dans les plans ORSEC Polmar-terre.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Paysages eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Il est à noter que certaines des actions dans ce domaine renvoient aux obligations internationales de la France aux termes des conventions relatives à la lutte contre les pollutions marines accidentelles (cf. MARPOL).
 
@@ -6565,7 +6393,6 @@ Les mesures pour le volet 2 traitent du partage de l’eau, de son économie, de
 Le soutien à la politique de l’eau sera doté d’une enveloppe de 1,18 M€ (AE=CP).
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Paysages eau et biodiversité Programme n° 113 189 -->
 
 b) Police de l’eau
 
@@ -6590,7 +6417,6 @@ c) Bon état des eaux souterraines et superficielles
 Les laboratoires d’hydrobiologie des DREAL contribuent par leur travail à garantir la pertinence des réseaux de contrôle des eaux de surface continentales constitués de 1 871 stations pour le réseau de contrôle de surveillance, et de 4 481 stations pour le réseau de contrôle opérationnel (dont 1 072 stations communes avec le réseau de contrôle de surveillance). Le maintien de l’expertise en hydrobiologie en DREAL est un enjeu stratégique pour l’État dans la mesure où des compétences techniques minimales sont indispensables pour exercer les missions régaliennes de contrôle de l’évaluation et de validation de l'état écologique des cours d’eau, notamment dans le cadre du rapportage à la Commission européenne.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Paysages eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 L’activité en régie au sein des DREAL a été rationalisée dès 2012 par une circulaire ministérielle. Cette rationalisation a conduit à ce qu’en métropole, la production de données en sous-traitance fasse l’objet d’un transfert des marchés des DREAL vers les agences de l’eau. L’activité en régie est cependant maintenue a minima selon les dispositions de la circulaire. En Outre-mer, la production des données de surveillance des réseaux Directive cadre sur l’eau (DCE) est prise en charge par l'OFB. Ainsi, et de façon très efficace, moins de 10 % des données d’hydrobiologie sont produites par les laboratoires des DREAL, ce qui permet le maintien d’une compétence nécessaire à la validation des 90  % des données restantes produites par les bureaux d’études sous marchés des agences de l’eau.
 
@@ -6621,7 +6447,6 @@ L’action du programme 113 sert également à financer les outils informatiques
 Enfin, le programme 113 finance aussi la mise en œuvre du volet méthodologique du plan « eau et assainissement » dans les DOM, qui doit conduire au rétablissement d’un fonctionnement normal de ces services, avec une clarification de leur gouvernance et de leur responsabilité, la mobilisation de crédits nationaux, et une montée en compétence des opérateurs sur ces secteurs. Ce plan doit permettre d’apporter des solutions de moyen et long terme aux situations de crise chroniques et exceptionnelles que ces services connaissent. En outre, le programme finance des expertises sur le fonctionnement de certaines stations de traitement des eaux usées de façon à améliorer leurs performances et éviter les non conformités.
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Paysages eau et biodiversité Programme n° 113 191 -->
 
 - Concernant les pollutions agricoles :
 
@@ -6644,7 +6469,6 @@ Le seul moyen de rétablir la continuité écologique consiste donc à supprimer
 L’État demeure responsable de la plus grande partie du domaine public fluvial (DPF), constitué d’environ 14 720 km de cours d’eau et canaux en métropole auxquels s’ajoutent les cours d’eau des DOM (environ 10 000 km auxquels s’ajoutent l’immense « chevelu » de Guyane – les collectivités sont propriétaires de 1 600 km).
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Paysages eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Les crédits d’entretien du DPF non navigable (environ 6 500 km en métropole auquel il faut ajouter le réseau des DOM – le reste du DFP relevant de Voies navigables de France) augmentent de 2  M€ par rapport à 2020 pour atteindre 7,54 M€ en AE et 7,49 M€ en CP. Selon les années des abondements sont nécessaires en gestion pour faire face aux dépenses imprévues liées aux inondations (exemple : crue de l’Aude en 2018, effondrement de roches en Guadeloupe...) dont la fréquence et l’intensité peuvent évoluer avec les impacts du changement climatique.
 
@@ -6671,7 +6495,6 @@ La gestion des ressources minérales est au croisement des enjeux de compétitiv
 Dans le cadre de ces missions, l’enveloppe allouée à cet établissement est de 0,81 M€ (AE=CP).
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Paysages eau et biodiversité Programme n° 113 193 -->
 
 Par ailleurs, au niveau déconcentré, la stratégie nationale pour la gestion durable des granulats terrestres et marins et des matériaux et substances de carrières se décline particulièrement par la mise en place de documents d’orientation pour une gestion durable des granulats marins au niveau des façades maritimes par les DIRM, et par l’élaboration de schémas régionaux des carrières par les préfets de région (mission régalienne de l’État).
 
@@ -6700,7 +6523,6 @@ L’article 23 de la loi Grenelle I fixait la constitution d’une trame verte e
 Sous la coordination du MTE, le Centre de ressources TVB, qui regroupe les compétences de l’OFB, de l’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAe), de l’Unité mixte de service Patrimoine naturel (UMS PatriNat) et du Centre d’études et d’expertise sur les risques, l’environnement, la mobilité et l’aménagement (CEREMA) développe ses activités d’appui technique, d’expertise, de soutien d’études et de prospective, d’animation et de mutualisation de bonnes pratiques, de formation et de communication autour de trois pôles :
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Paysages eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - le pôle ressources piloté par l'OFB dont les missions principales portent sur la coordination de l’offre de formation sur la TVB, la gestion du portail internet TVB, la capitalisation et la valorisation de retours d’expériences ainsi que la réalisation d’outils pédagogiques et de communication ;
 
@@ -6735,7 +6557,6 @@ Ils sont créés à l’initiative des Conseils régionaux, avec un classement o
 Les PNR, au nombre de 56 au 1er août 2020, couvrent 9,6 millions d’hectares soit plus de 15 % du territoire national, répartis dans 15 régions et concernant plus de 4 560 communes. Les PNR Baie de Somme Picardie Maritime et Mont
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Paysages eau et biodiversité Programme n° 113 195 -->
 
 Ventoux sont les deux derniers parcs créés, en juillet 2020. Les PNR représentent, au regard de leur surface, la première infrastructure écologique avec une perspective de croissance du réseau. Plus de 2 250 agents y travaillent.
 
@@ -6770,7 +6591,6 @@ Par ailleurs, les décrets de création des RNN de l'Archipel des Glorieuses (TA
 Les conservatoires d’espaces naturels (CEN) sont des associations à but non lucratif qui font l’acquisition de terrains à la biodiversité remarquable ou qui interviennent sous convention de gestion. Leur action est très importante pour la mise en œuvre des plans nationaux d’action (PNA) sur les espèces menacées et le soutien à la dynamique d’animation des territoires en faveur de la protection de la biodiversité. Il s’agit d’un effet de levier remarquable puisque ces associations lèvent environ 90 % de fonds pour 10 % de fonds d’État.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Paysages eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Il existe 29 CEN (22 conservatoires régionaux et 7 conservatoires départementaux) qui gèrent un réseau cohérent et fonctionnel de 3 442 sites naturels couvrant plus de 178 000 hectares en métropole et outre-mer. Ils rassemblent plus de 1 000 salariés et de 7 000 adhérents.
 
@@ -6797,7 +6617,6 @@ Enfin, le programme finance des actions de recherche et d’expertise sur la pri
 Une dotation en fonds propres d’un montant de près de 3,90 M€ (AE=CP), soit une quasi multiplication par 4 par rapport à la programmation initiale 2020, est prévue sur le programme 113 en faveur des parcs nationaux pour la réalisation d’investissements notamment en matière immobilière (maisons de parc, logements pour nécessité absolue de service, sièges). En effet, les parcs nationaux sont dotés d'un patrimoine bâti constitué de 311 bâtiments, aux usages diversifiés tels que l’accueil du public (maisons de parcs, refuges) ou encore des bâtiments patrimoniaux historiques (forts militaires, etc.) sur lesquels un effort accru a été décidé.
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Paysages eau et biodiversité Programme n° 113 197 -->
 
 #### 4. Natura 2000 - 28,47 M€ en AE et 28,60 M€ en CP
 
@@ -6834,7 +6653,6 @@ En 2019, 99 % des sites étaient dotés d’un document d’objectif (adopté o
 En 2020, le programme 113 consacrera une enveloppe de 19,02 M€ en AE et 18,79 M€ en CP à l’élaboration et l’animation des DOCOB ;
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Paysages eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 3 – en troisième lieu, la gestion des sites Natura 2000 repose notamment sur la conclusion de contrats Natura  2000, passés par les acteurs locaux propriétaires ou gestionnaires des sites avec l’État, en vue du maintien ou de l’amélioration de la conservation des habitats ou espèces présents dans ces sites (conservation de la diversité forestière, entretien des milieux humides, maintien de continuités écologiques en zones agricoles, etc.). Ces contrats sont généralement conclus pour une durée de 5 ans. Leur gestion financière est majoritairement confiée à l’Agence de services et de paiements (ASP). L’enjeu est de développer ces contrats Natura 2000, porteurs directs d’actions au bénéfice de la biodiversité. Environ 2 200 contrats sont actuellement passés.
 
@@ -6859,7 +6677,6 @@ L’État soutient les porteurs de projets, d’une part au travers d’une assi
 Par ailleurs, l’OFB est également fondé à soutenir des actions dans le cadre de projets Life, et en particulier à soutenir voire coordonner des projets « intégrés » (projets mettant en œuvre sur un territoire étendu un plan ou une stratégie liés à l’environnement ou au climat exigés par une réglementation environnementale ou climatique spécifique de l’UE, développés conformément à d’autres lois de l’Union ou par d’autres autorités des États Membres, essentiellement dans les domaines de la nature, y compris gestion du réseau Natura 2000).
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Paysages eau et biodiversité Programme n° 113 199 -->
 
 #### 5. Connaissance et préservation de la biodiversité - 40,64 M€ en AE et 40,62 M€ en CP :
 
@@ -6904,7 +6721,6 @@ L’actualisation des inventaires reste pilotée au niveau national par le minis
 Compte tenu de l’importance des opérations d’inventaires à conduire qui concernent à la fois l’actualisation d’inventaires existants et la réalisation d’inventaires nouveaux sur des espèces spécifiques, il est nécessaire de soutenir un réseau naturaliste qui s’appuie sur des associations. La réalisation des actions d’inventaires des espèces de la faune et de la flore sauvages par le réseau associatif (Ligue de protection des oiseaux, Société française d’herpétologie, etc.), assure un complément de valeur scientifique notable aux actions des services de l’État ou des collectivités locales à un coût économique réduit. Atout pour la connaissance de la biodiversité, ce réseau historique est le premier producteur de données sur la faune. Les dotations publiques contribuent au soutien à son organisation et à la coordination des travaux des bénévoles.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Paysages eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Parmi les partenaires dans le cadre de ce champ d’action, il convient de rappeler le rôle joué par les 11 conservatoires botaniques nationaux (CBN). Le réseau des CBN a reçu, après agrément des structures par l’État, des missions de connaissance, de conservation et de sensibilisation du public concernant la flore sauvage et les habitats naturels et semi-naturels par l’article L.414-10 du code de l’environnement. Leur contribution à la connaissance de la flore est fondamental pour le système d’information sur la biodiversité (SIB) mis en place en 2020. Ces intervenants bénéficieront d’un soutien à hauteur de 6,54 M€ en AE et 6,51 M€ en CP, soit le double de la prévision 2020, dont 0,73 M€ (AE=CP) en faveur de leur tête de réseau, la Fédération des conservatoires botaniques nationaux (FCBN).
 
@@ -6937,7 +6753,6 @@ Enfin, la mobilisation des acteurs de la biodiversité passe également par la c
 Dans ce cadre, le programme mobilise une enveloppe de 2,29 M€ en AE et 1,72 M€ en CP.
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Paysages eau et biodiversité Programme n° 113 201 -->
 
 b) Préservation des espèces : AE = 21,83 M€ – CP = 21,86 M€
 
@@ -6962,7 +6777,6 @@ La politique de protection des milieux naturels et des espèces sauvages repose 
 En 2021, une enveloppe de 1,20 M€ (AE=CP) sera affectée à ces dispositifs de lutte. Elle comprend 0,50 M€ (AE=CP) prévus pour la mise en œuvre de l’action 45 du plan biodiversité qui vise entre autres à mener des actions de prévention contre les espèces exotiques envahissantes et des actions exemplaires de lutte dans les territoires insulaires particulièrement concernés par cet enjeu.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Paysages eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - Politique des grands prédateurs
 
@@ -7001,7 +6815,6 @@ d) Organisation de l’UICN
 La France a été désignée comme hôte du Congrès mondial de la nature de l’Union internationale pour la conservation de la nature (UICN). L’organisation de cet événement par notre pays est une volonté forte exprimée par le Président de la République et le ministre de la transition écologique et solidaire. Elle permettra à la France de consolider son rôle moteur en matière de protection de la biodiversité et de l’environnement en général.
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Paysages eau et biodiversité Programme n° 113 203 -->
 
 Initialement programmée en 2020, cette manifestation a dû être reportée au second semestre 2021 compte tenu de la situation sanitaire.
 
@@ -7012,7 +6825,6 @@ Les dernières opérations nécessaires à la tenue du congrès seront notamment
 La sous-action opérateur comprend les subventions pour charges de service public versées à l’OFB pour 51,20  M€, au Muséum national d’histoire naturelle (MNHN) pour 1,37 M€ et enfin à Établissement public du marais poitevin pour 0,50 M€.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Paysages eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -7076,7 +6888,6 @@ La sous-action opérateur comprend les subventions pour charges de service publi
 <!-- /tableau -->
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Paysages eau et biodiversité Programme n° 113 205 -->
 
 Les crédits versés aux opérateurs depuis le budget général représentent une faible partie du financement global des opérateurs du programme 113. En effet les ressources fiscales affectées constituent l’essentiel du financement des opérateurs, que ce soit (les chiffres sont présentés en encaissements budgétaires) :
 
@@ -7089,7 +6900,6 @@ S’agissant des crédits budgétaires, le montant brut des subventions pour cha
 Les prévisions de dépenses de transferts aux opérateurs pour 2020 s’élèvent à 43,4 M€ en AE et 45,9 M€ en CP. Sont notamment prévus les transferts à destination de l'ASP pour 20 M€ en AE et CP, de l’ONF pour 12,5 M€ en AE et 13,2 M€ en CP avec notamment 2,5 M€ au titre de la compensation financière dans le cadre de la création du 11 e parc national et une augmentation de 7 M€ de la subvention qui lui est versée au titre de ses missions d’intérêt général en faveur de la biodiversité, aux différents opérateurs de l'enseignement supérieur et de la recherche pour 7,6 M€ en AE et 8,9 M€ en CP, et 0,7 M€ de crédits versés au Conservatoire botanique national de Porquerolles dans la catégorie des parcs nationaux.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Paysages eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Le montant de l’enveloppe des dotations en fonds propres pour l’année 2021 allouées aux parcs nationaux s’élève à 4,5 M€ en AE et en CP, soit une hausse de 3 M€ par rapport à la LFI 2020. Cette hausse des dotations doit permettre de soutenir leurs besoins d’avances de trésorerie et de diminuer l’autofinancement parfois important que ceux-ci doivent mettre en œuvre pour ces chantiers.
 
@@ -7131,7 +6941,6 @@ Le tableau ci-dessous détaille pour l'OFB et les parcs nationaix les différent
 <!-- /tableau -->
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Paysages eau et biodiversité Programme n° 113 207 -->
 
 Les prévisions d'emplois hors plafond s’élèvent pour 2021 à 239 ETPT, dont 63 ETPT de contrats aidés (contrats d'avenir notamment pour des tâches administratives), 1,5 ETPT dans le cadre du dispositif de thèse CIFRE, 44 ETPT pour des apprentis et 131 ETPT sur conventions fléchées. On observe notamment par rapport aux prévisions 2020 la poursuite de l'augmentation des recrutements d'apprentis et surtout d'emplois sur conventions fléchées, ainsi que la poursuite de la baisse des contrats aidés. Les opérateurs prévoient également 73 ETPT de volontaires de services civiques (VSC).
 
@@ -7159,7 +6968,6 @@ Le schéma d’emploi global des opérateurs du programme 113 au PLF 2021 s'éta
 Le mouvement de régularisation entre les parcs nationaux et l’OFB ne porte que sur les ETPT et n’impacte pas les ETP.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Paysages eau et biodiversité Programme n° 113 OPÉRATEURS PLF 2021 -->
 
 ## OPÉRATEURS
 
@@ -7196,7 +7004,6 @@ Les 11ᵉ programmes des agences de l’eau répondent aux priorités suivantes 
 - La recherche d'efficacité, sélectivité, simplicité et lisibilité.
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2021 Paysages eau et biodiversité OPÉRATEURS Programme n° 113 209 -->
 
 Ces programmes intègrent par ailleurs les mesures annoncées lors de la conclusion de la première séquence des Assises de l’eau et de la seconde séquence et répondent aux deux priorités du Gouvernement :
 
@@ -7228,7 +7035,6 @@ Ces taxes affectées sont plafonnées par l’article 46 modifié de la loi de f
 Enfin, les agences de l'eau seront impliquées dans le plan France Relance, notamment au titre des aides au petit cycle de l’eau et la restauration écologique.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Paysages eau et biodiversité Programme n° 113 OPÉRATEURS PLF 2021 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -7259,7 +7065,6 @@ La lettre de mission pluriannuelle de la directrice du Conservatoire du littoral
 Son action passe principalement par l’intervention foncière avec une répartition géographique et écologique des acquisitions de parcelles et une diversité des surfaces à acquérir. Il acquiert, à un rythme annuel moyen situé entre 2 500 et 3 500 hectares, des espaces naturels littoraux soumis à des pressions importantes, dégradés ou menacés, les restaure et les aménage pour en préserver la biodiversité et la qualité patrimoniale (paysagère et architecturale) tout en veillant à favoriser l'accueil du public et le maintien d'activités économiques traditionnelles. La gestion courante des terrains est confiée en priorité aux collectivités territoriales ou, à défaut, à des associations ou fondations et à des établissements publics. Près de 900 agents employés par les organismes gestionnaires, parmi lesquels plus de 350 gardes du littoral commissionnés, assurent la surveillance et l'entretien du domaine du Conservatoire qui accueille chaque année plus de 40 millions de visiteurs.
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2021 Paysages eau et biodiversité OPÉRATEURS Programme n° 113 211 -->
 
 Au 31 décembre 2019, le domaine protégé du Conservatoire du littoral composé d'environ 750 sites (soit près de 15  % du linéaire côtier) couvre 206 456 hectares, soit 2 412 hectares supplémentaires de surfaces protégées par rapport à 2018, dont 1 887 hectares de parcelles en propriété (qui a induit la signature record de 508 actes, en augmentation de 43 % par rapport à 2018) et 495 hectares de parcelles attribuées et 30 hectares de parcelles affectées.
 
@@ -7291,7 +7096,6 @@ Le Conservatoire du littoral bénéficie depuis 2006 de l'affectation d’une ta
 L’établissement devrait également percevoir des crédits de transferts du programme 113 dans le cadre de cofinancements d'opérations. Au PLF 2021 des crédits de paiement à hauteur de 0,272 M€ sont ainsi prévus.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Paysages eau et biodiversité Programme n° 113 OPÉRATEURS PLF 2021 -->
 
 D’autres crédits peuvent être apportés par l’État sur des opérations cofinancées, notamment les acquisitions de terrain. Ces opérations sont intégrées dans les comptes au fur au fur et à mesure de leur consolidation (en dotations propres ou en transferts selon les cas) ce qui peut conduire à des écarts entre les données PLF, LFI et BI, toutes étant réalisées à des dates différentes.
 
@@ -7332,7 +7136,6 @@ Cet établissement a deux objectifs principaux :
 - la gestion de l’eau, à l’exception de l’eau potable, et la prévention des risques liés aux inondations. Il s’assure donc de la régulation optimale des niveaux d’eau au sein de la zone humide que constitue le marais. A ce titre, il anime deux commissions consultatives regroupant les acteurs du territoire, l’une pour le suivi de la gestion opérationnelle des niveaux d’eau et l’autre chargée de proposer la répartition des prélèvements d’eau dans les nappes et les cours d’eau du bassin versant. L’établissement assure ainsi un programme de surveillance des niveaux d’eau des cours d’eau et des canaux du marais ainsi que la production et la diffusion de référentiels géographiques ;
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2021 Paysages eau et biodiversité OPÉRATEURS Programme n° 113 213 -->
 
 - la préservation de la biodiversité : le site Natura 2000, la mise en place de servitudes imposant des pratiques aux gestionnaires de terrains, la préemption ou l’acquisition de biens fonciers font à ce titre partie de ses attributions tout comme son dispositif permettant une meilleure prise en compte des enjeux de biodiversité dans la mise en œuvre des politiques de l’eau (études sur les interactions qui existent entre gestion de l’eau et biodiversité sur le territoire du marais).
 
@@ -7378,7 +7181,6 @@ Le contrat d’objectifs et de performance (COP) de l’établissement pour la p
 <!-- /tableau -->
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Paysages eau et biodiversité Programme n° 113 OPÉRATEURS PLF 2021 -->
 
 La subvention pour charges de service public allouée à l’Etablissement public du Marais poitevin (EPMP) est maintenue dans le cadre du PLF 2021 à 0,501 M€.
 
@@ -7419,7 +7221,6 @@ Les missions confiées ont pour objectif général le développement de la conna
 - la police de l’environnement et la police sanitaire ;
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2021 Paysages eau et biodiversité OPÉRATEURS Programme n° 113 215 -->
 
 - la formation et la mobilisation des citoyens et des parties prenantes (rôle de centre de ressources national). Il assurera une mission de formation des acteurs, notamment en matière de police ;
 
@@ -7453,7 +7254,6 @@ L'établissement perçoit également en recette fléchée le prélèvement annue
 Le PLF 2021 prévoit l’intégration sous plafond de la part de redevances pour pollutions diffuses reversée à l'OFB, au titre du financement du volet national du programme Ecophyto, plafonné à 41 M€ par an par l’article L. 213-10-8 du code de l’environnement. De la même manière les deux contributions des agences de l’eau (financement principal non fléché et le versement des 41 M€) seront fusionnées sous une seule et même contribution au montant égale à l’addition des deux montants antérieurs pour assurer la neutralité de l’opération.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Paysages eau et biodiversité Programme n° 113 OPÉRATEURS PLF 2021 -->
 
 L'OFB devrait également recevoir 0,14 M€ en CP de transferts du programme 113 en 2021 au titre du cofinancement de plusieurs projets Life.
 
@@ -7494,7 +7294,6 @@ En 2021 l'OFB prévoit également d'accueillir 23 ETPT mises à disposition, don
 Le territoire français est pourvu en 2021 de onze parcs nationaux (création du parc national de forêts le 8 novembre 2019), dont les zones cœurs terrestres et maritimes couvrent respectivement 2,62 millions d'hectares.  Ils concernent 389 communes, dont plus de la moitié en zone de cœur à protection forte. Leur nombre total a légèrement diminué par rapport à 2019 (417), à la suite de fusions de communes, principalement dans les parcs nationaux des Ecrins, Cévennes, Mercantour et Vanoise. Les aires d’adhésion des 11 parcs nationaux s’élèvent à 2,61 millions d’hectares.
 
 <!-- p. 217 -->
-<!-- entete-page: PLF 2021 Paysages eau et biodiversité OPÉRATEURS Programme n° 113 217 -->
 
 La charte de parc national fixe le projet du territoire du parc pour quinze ans, notamment s’agissant de la protection des cœurs de parc. Élaborée en concertation avec l’ensemble des acteurs concernés puis validée en Conseil d’État, elle rassemble  les communes qui décident d’y adhérer et constitue le document cadre pour la mise en œuvre des 3 principales missions du parc. Ces chartes sont ensuite déclinées en conventions opérationnelles passées avec les communes adhérentes et d’autres acteurs des territoires.
 
@@ -7513,7 +7312,6 @@ Les parcs nationaux contribuent aux programmes nationaux et internationaux d’a
 Les parcs nationaux mettent en œuvre des actions de police générale, en particulier police de l’environnement, à la fois au plan administratif et judiciaire. Elles ont pour objectif de prévenir les atteintes aux milieux et espèces et de sanctionner ou faire sanctionner les comportements susceptibles de porter atteinte aux milieux et espèces. Seuls les parcs nationaux des Calanques, de la Guadeloupe et de la Guyane ont fait le choix d’un armement des inspecteurs de l’environnement. En matière de police administrative, les parcs nationaux délivrent chaque année entre 200 et 450 autorisations relatives au survol, prises de son et de vues, les travaux, les circulations de véhicules terrestres à moteur, les prélèvements d’espèces et les manifestations. Il n’y a que très peu de contentieux (moins de 5 affaires par an en moyenne). Des actions de police interservices, consacrées à l'application du code de l'environnement (réglementation des espaces protégés, braconnage, pollution, etc.) ont été menées par la plupart des établissements publics de parcs nationaux en concertation avec l’OFB et l’ONF et dans le cadre des MISEN. 6 parcs nationaux disposent d’un accord particulier avec le Parquet, prévoyant des transactions pénales et/ou des avertissements judiciaires. Dans le cadre de la lutte contre l’orpaillage illégal en Guyane, le Parc amazonien de Guyane organise, en étroite collaboration avec les forces armées guyanaises et les gendarmes, des campagnes de survol héliportés et des missions fluviales et terrestres pour repérer les sites illégaux d’orpaillage sur le secteur du Maroni. Les parcs nationaux conduisent également de nombreuses opérations de protection et de restauration du patrimoine naturel : mesures agro-environnementales et climatiques dans les parcs de montagne, lutte contre les espèces exotiques envahissantes, restauration de milieux naturels dégradés, réintroduction d’espèces et restauration du patrimoine historique. Dans le cadre du plan biodiversité, l'installation de dispositifs de mouillage pour protéger les milieux marins ont notamment été effectués.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Paysages eau et biodiversité Programme n° 113 OPÉRATEURS PLF 2021 -->
 
 ### 3. Accompagnement des acteurs dans une logique de développement durable
 
@@ -7545,7 +7343,6 @@ L’année 2021 sera marquée par plusieurs évènements nationaux et internatio
 <!-- /tableau -->
 
 <!-- p. 219 -->
-<!-- entete-page: PLF 2021 Paysages eau et biodiversité OPÉRATEURS Programme n° 113 219 -->
 
 L’article 137 modifié de la loi de finances initiale pour 2018 instaure un financement annuel par l'OFB en faveur des parcs nationaux, dans le cadre d'une fourchette comprise entre 63 à 68,5 M€. Cette contribution financière est fixée par un arrêté ministériel renouvelé chaque année. Un montant prévisionnel de 67,5 M€ serait alloué aux parcs nationaux en 2021, afin notamment d'accompagner la montée en puissance du 11e parc national de Forêts (PNFor).
 
@@ -7582,7 +7379,6 @@ Le plafond d’emplois des 11 parcs nationaux au PLF 2021 est fixé à 803 ETPT,
 Le schéma d'emplois applicable aux 11 parcs nationaux est nul pour 2021.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Paysages eau et biodiversité Programme n° 113 OPÉRATEURS PLF 2021 -->
 
 Concernant les emplois hors plafond, les parcs nationaux prévoient 47 ETPT hors plafond en 2021, contre 56 en 2020, du fait de la fin de projets LIFE +, dont 1 ETPT sous forme de contrats aidés, 7 ETPT d'apprentis et 39 ETPT d'emplois sur conventions fléchées (par exemple sur les appels à projets européens Leader en Guyane, LIFE loup Wolfalps, POIA Espèces arctico-alpines, FEDER INTERREG Italie-France, LIFE Habitats Calanques, LIFE Marha, MPA Engage, ou encore le dispositif des écogardes pour la surveillance des feux de forêts).
 
@@ -7601,7 +7397,6 @@ Les parcs nationaux prévoient également 4 ETPT mis à disposition par d'autres
 ### MINISTRE CONCERNÉE : BARBARA POMPILI, MINISTRE DE LA TRANSITION ÉCOLOGIQUE
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Expertise information géographique et météorologie Programme n° 159 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -7630,7 +7425,6 @@ L’action 11 du programme 159 porte la SCSP du Cérema. Ce centre de ressources
 Le Cérema met en place un processus de programmation visant à associer davantage les collectivités locales, tout en modernisant son organisation et son action au travers de son projet de transformation Cérem'Avenir. Dans ce contexte, les travaux d'élaboration du contrat d'objectifs et de performance (COP) entre l'État et l'établissement débuteront en septembre 2020, et se poursuivront jusqu’au début de l’année 2021. Le Cérema a poursuivi tout au long de l’année 2019 un important travail de finalisation de son projet d’établissement Cérem’avenir approuvé lors du conseil d’administration du 16 juillet 2020. Cette validation était indispensable au lancement du COP. Les travaux déjà initiés relatifs à l’élaboration du projet stratégique et du contrat d’objectifs et de performance vont à présent se poursuivre et s’intensifier de septembre jusqu’au début de l’année 2021.
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2021 Expertise information géographique et météorologie PRÉSENTATION STRATÉGIQUE Programme n° 159 223 -->
 
 Dans le cadre de sa stratégie, sa mission est :
 
@@ -7659,7 +7453,6 @@ Engagé dans la démarche "Action publique 2022", l’IGN déploie depuis 2019 u
 Aujourd'hui, le contrat d'objectifs et de performance 2020-2024 élaboré entre l'IGN et les co-tutelles (ministère de la transition écologique et ministère de l'agriculture et de l'alimentation) est en cours de signature et fixe la feuille de route de l'établissement en appui aux politiques publiques. Dans ce cadre, les productions de données souveraines au profit du ministère des armées et du ministère chargé de l’agriculture et des forêts sont poursuivies.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Expertise information géographique et météorologie Programme n° 159 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 Des expérimentations ont été menées pour définir les méthodes d’élaboration de nouvelles données en réponse à des besoins de politiques publiques, notamment dans le domaine du suivi de l’artificialisation des sols, de l’évolution de la politique agricole commune, ou des nouveaux modes de transport (véhicules autonomes). L’ensemble des projets intègrent la politique d’ouverture des données : la base adresse nationale est disponible sous licence ouverte depuis le 1er janvier 2020.
 
@@ -7692,7 +7485,6 @@ Les dépenses prévues à ces titres sont notamment couvertes par une subvention
 Météo-France a engagé le renouvellement de son supercalculateur, afin de permettre à l'établissement de maintenir son niveau d'excellence scientifique dans les domaines de la prévision du temps et du climat ainsi que ses capacités de coopérations internationales et européennes. La bascule de la production opérationnelle de l’établissement sur ce nouvel équipement est prévue en fin d'année 2020.
 
 <!-- p. 225 -->
-<!-- entete-page: PLF 2021 Expertise information géographique et météorologie PRÉSENTATION STRATÉGIQUE Programme n° 159 225 -->
 
 Par décret du 15 juillet 2020 relatif aux attributions du ministre de l'économie, des finances et de la relance, le Haut-commissariat à l’économie sociale et solidaire et à l’innovation sociale est passé sous l’autorité du ministère de l’économie, des finances et de la relance (décret n°2020-871). Ainsi, les crédits de l’économie sociale et solidaire font l’objet d’un transfert vers le programme 305 « Stratégie économique et fiscale ».
 
@@ -7717,7 +7509,6 @@ Par décret du 15 juillet 2020 relatif aux attributions du ministre de l'économ
 ### INDICATEUR 4.1 Contribuer à l’information publique relative à l’environnement et au développement durable
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Expertise information géographique et météorologie Programme n° 159 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -7746,7 +7537,6 @@ L‘indicateur 1.1 mesure la production et la diffusion des connaissances scient
 L’indicateur 1.2 mesure la part des ressources propres dans le budget total du Cérema, part que l’établissement s’est donnée l’ambition d’accroître. Il traduit la reconnaissance de l’établissement comme un centre de ressources de référence par les acteurs locaux, sa capacité à développer des relations de partenariat et à mettre en œuvre un modèle économique soutenable.
 
 <!-- p. 227 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Expertise information géographique et météorologie Programme n° 159 227 -->
 
 ### IGN (sous-indicateurs 1.1.2 et 1.2.2)
 
@@ -7775,7 +7565,6 @@ D’autre part, Météo-France valorise ses capacités opérationnelles, ses com
 L’indicateur 1.2 vient traduire les efforts menés par Météo-France pour répondre aux attentes des divers acteurs économiques (adapter les produits, développer des offres – notamment commerciales - compétitives et innovantes) en tenant compte de l’explosion des nouveaux supports de communication (Internet, mobile, autre) qui transforment la structure du marché de l’information. L'indicateur retenu traduit l’adéquation de l’offre de l’établissement aux besoins des acteurs économiques.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Expertise information géographique et météorologie Programme n° 159 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### INDICATEUR 1.1 – Production et diffusion des connaissances scientifiques et techniques
 
@@ -7840,7 +7629,6 @@ Numérateur : seules sont retenues les publications dans des revues scientifiqu
 Dénominateur : les chercheurs pris en compte sont ceux qui font l’objet d’une évaluation de type recherche, présents au sein de Météo-France et dans le laboratoire en cotutelle Météo-France-CNRS.
 
 <!-- p. 229 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Expertise information géographique et météorologie Programme n° 159 229 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -7875,7 +7663,6 @@ La valeur cible de 1,5 publication par chercheur de Météo-France et par an rep
 Le nombre de publications dépend notamment de la puissance de calcul disponible pour les travaux de recherche qui est contrainte, d’une part, par la puissance totale de l’infrastructure de calcul et, d’autre part, par l’utilisation de celle-ci pour les activités opérationnelles.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Expertise information géographique et météorologie Programme n° 159 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Or, la bascule de la production opérationnelle sur le nouveau supercalculateur (avec un gain de puissance qui devrait atteindre un facteur 5,45) a été reportée en raison de la crise sanitaire. Elle est désormais programmée pour le mois de novembre 2020.
 
@@ -7934,7 +7721,6 @@ Le taux obtenu pour déterminer l’indicateur résulte d’un calcul de pourcen
 - Dénominateur : il est constitué par l’ensemble des recettes de l’établissement y compris la subvention pour charge de service public (SCSP). Le calcul du taux de ressources propres est exprimé sur la base des recettes encaissées en comptabilité budgétaire.
 
 <!-- p. 231 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Expertise information géographique et météorologie Programme n° 159 231 -->
 
 Sous-indicateur 1.2.3
 
@@ -7973,7 +7759,6 @@ Le contexte lié à la Covid-19 est d’ailleurs particulièrement impactant pou
 Pour 2023, l’hypothèse d’une stabilité est également retenue à ce stade.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Expertise information géographique et météorologie Programme n° 159 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### OBJECTIF
 
@@ -8018,7 +7803,6 @@ Il est mesuré en tera octets (To) et concerne plusieurs éléments additionnés
 Cet indicateur peut prendre en compte, au fur et à mesure de l’ouverture (déploiement), de nouveaux vecteurs de diffusion ou de consultation utilisant l’infrastructure du Géoportail.
 
 <!-- p. 233 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Expertise information géographique et météorologie Programme n° 159 233 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -8057,7 +7841,6 @@ La réalisation de cet objectif mobilise largement l’ensemble des moyens et de
 Plusieurs activités menées dans le cadre du programme contribuent directement à cet objectif, notamment l’amélioration des capacités d’observation et de calcul ainsi que le développement des modèles de prévision numérique et des systèmes de production qui permettent aux prévisionnistes de formaliser et de partager leur expertise. Les actions de modernisation du management et de gestion des ressources, comme la démarche qualité, la formation et la mise en place d’une gestion prévisionnelle des emplois et des compétences y contribuent également.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Expertise information géographique et météorologie Programme n° 159 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Deux sous-indicateurs traduisent directement la performance atteinte en distinguant :
 
@@ -8111,7 +7894,6 @@ Cet indicateur concerne chacune des sept directions interrégionales de Météo-
 Chaque année, la valeur de cet indicateur dépasse la cible (>86 %) définie par le contrat d’objectifs et de performance (COP) 2017-2021 de Météo-France. Les variations interannuelles de cet indicateur doivent néanmoins être analysées avec prudence ; une éventuelle dégradation ponctuelle pouvant être liée à la nature ou au nombre de phénomènes rencontrés durant l’année
 
 <!-- p. 235 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Expertise information géographique et météorologie Programme n° 159 235 -->
 
 Pour être utile, le dispositif de vigilance doit permettre d’anticiper les évènements dangereux tout en limitant autant que possible les fausses alarmes et l’absence de détections. On constate depuis 2017 une amélioration significative de ce taux d'anticipation. Mais celle-ci reste difficile à garantir ; le risque étant d'augmenter le taux de fausses alarmes, surtout pour des années riches en évènements à prévisibilité limitée à l'échelle départementale (orages notamment).
 
@@ -8138,7 +7920,6 @@ Il est chargé, en lien avec le secrétariat général en en appui aux direction
 Il élabore et diffuse de nombreuses publications, dans deux grandes familles de collection : Datalab, pour faire état des connaissances à un instant donné (données et chiffres-clés) et Théma, pour rendre compte de travaux d'études et d'expertise. Pour réaliser l'ensemble de ces missions éditoriales, le commissariat général au développement durable, dont l'organisation a été adaptée en 2019, s'appuie sur la sous-direction de la stratégie éditoriale et de la diffusion. Elle propose et met en œuvre la stratégie éditoriale du commissariat, en assurant la programmation, la coordination éditoriale et le suivi des productions, ainsi que leur réalisation numérique, leur diffusion et leur valorisation. Elle contribue à l’information publique environnementale et s’inscrit dans un contexte d’action marqué notamment par la transition numérique, l’ouverture des données et le rôle croissant de la société civile.
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Expertise information géographique et météorologie Programme n° 159 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 L’indicateur retenu pour apprécier la contribution à l’information publique environnementale et sur les thématiques du développement durable, du point de vue du citoyen, est le nombre de pages vues sur les sites web gérés par le CGDD concourant à cette information.
 
@@ -8177,7 +7958,6 @@ Les prévisions pour 2020 s’appuient sur la prolongation des tendances de fré
 Pour établir une cible en 2023, une progression annuelle continue de 10 % par an a été retenue. L’ouverture programmée d’un nouveau site web regroupant des sites existants pourrait cependant affecter cette cible.
 
 <!-- p. 237 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Expertise information géographique et météorologie Programme n° 159 237 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -8208,7 +7988,6 @@ Pour établir une cible en 2023, une progression annuelle continue de 10 % par 
 <!-- /tableau -->
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Expertise information géographique et météorologie Programme n° 159 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -8239,7 +8018,6 @@ Pour établir une cible en 2023, une progression annuelle continue de 10 % par 
 <!-- /tableau -->
 
 <!-- p. 239 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Expertise information géographique et météorologie Programme n° 159 239 -->
 
 <!-- tableau id=p239-t226 pages=239 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -8255,7 +8033,6 @@ Pour établir une cible en 2023, une progression annuelle continue de 10 % par 
 <!-- /tableau -->
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Expertise information géographique et météorologie Programme n° 159 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -8292,7 +8069,6 @@ L'action 14 "Économie sociale et solidaire" fait l'objet d'un transfert vers le
 <!-- /tableau -->
 
 <!-- p. 241 -->
-<!-- entete-page: PLF 2021 Expertise information géographique et météorologie JUSTIFICATION AU PREMIER EURO Programme n° 159 241 -->
 
 <!-- tableau id=p241-t136 pages=241 -->
 - **Titre** : TRANSFERTS EN CRÉDITS
@@ -8309,7 +8085,6 @@ L'action 14 "Économie sociale et solidaire" fait l'objet d'un transfert vers le
 L'économie sociale et solidaire relevant des attributions du ministère de l'économie des finances et de la relance, les crédits de l'action 14 seront désormais portés par le programme 305 "Stratégie économique et fiscale".
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Expertise information géographique et météorologie Programme n° 159 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -8354,7 +8129,6 @@ Le Géoportail est accessible via le site de consultation https://www.geoportail
 L’évolution affichée de la durée totale en mois (63,4 %) n’est qu’en partie représentative du décalage réel de planning du projet Géoportail. Lors de l’actualisation de la fiche de suivi budgétaire en janvier 2019 dans le cadre du Panorama des grands projets SI de l’État, une correction a été effectuée afin de calculer l’évolution de la durée totale du projet en mois par rapport au début du projet Géoportail (juin 2015) et non plus par rapport à la date de validation du projet (juin 2016). Cette évolution  est calculée par rapport au projet initial.
 
 <!-- p. 243 -->
-<!-- entete-page: PLF 2021 Expertise information géographique et météorologie JUSTIFICATION AU PREMIER EURO Programme n° 159 243 -->
 
 Ainsi, la date de fin de projet a été reportée à décembre 2020 lors de la mise à jour du Panorama des Grands Projets SI de l’État de novembre 2019. L'infrastructure Géoportail hébergée sur "Oshimae" est cependant d'ores et déjà aujourd'hui opérationnelle.
 
@@ -8391,7 +8165,6 @@ La mise en œuvre des recommandations de la Dinum s’est traduite par plusieurs
 Ce plan vise, d’une part, à réduire les incidents au niveau applicatif et, d’autre part, à améliorer les processus d’exploitation en cas de survenance d’un incident. Le plan de sécurisation concernant OSHIMAE sera lancé lorsque la cible d’hébergement sera connue.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Expertise information géographique et météorologie Programme n° 159 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Offre de service (Entrepôt V2) permettant à des tiers de charger leurs données dans l'infrastructure Géoportail.
 
@@ -8423,7 +8196,6 @@ Le financement de ces projets vise à favoriser l’élaboration dans les collec
 La contribution du P159 aux CPER soutient également les démarches d’éducation au développement durable, assurant ainsi le déploiement d’actions éducatives, de formation et de sensibilisation, soit à destination de publics adultes (habitants ou professionnels), soit en faveur des jeunes, en favorisant leur implication active dans la mise en œuvre des projets territoriaux, plans et schémas régionaux de transition écologique et énergétique.
 
 <!-- p. 245 -->
-<!-- entete-page: PLF 2021 Expertise information géographique et météorologie JUSTIFICATION AU PREMIER EURO Programme n° 159 245 -->
 
 ### CONTRAT DE CONVERGENCE ET DE TRANSFORMATION (CCT)
 
@@ -8442,7 +8214,6 @@ Dans le cadre du CCT 2019-2022 de la Réunion, le MTE contribue au projet du Gro
 Les montants du CCT indiqués se réfère à ce projet.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Expertise information géographique et météorologie Programme n° 159 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -8475,7 +8246,6 @@ Cela explique que le tableau supra ne présente de 5 523 726 € en restes-à-p
 La totalité des restes-à-payer au programme en 2021 sera donc constituée d'engagements sur l'action 10, correspondant à l'action du CGDD et des DREAL au titre des crédits qu'elles reçoivent du programme 159.
 
 <!-- p. 247 -->
-<!-- entete-page: PLF 2021 Expertise information géographique et météorologie JUSTIFICATION AU PREMIER EURO Programme n° 159 247 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -8509,7 +8279,6 @@ Le CGDD dispose d’un service spécialisé dans la production statistique, reco
 En liaison avec les entreprises et les autres ministères menant une activité de recherche, le CGDD contribue à la définition de la politique nationale de recherche et d’innovation en matière d’environnement, de transport et d’énergie. Le CGDD pilote le réseau scientifique et technique (RST), réseau composé d’une trentaine d’organismes à finalité scientifique et technique dans les thématiques du ministère. Il définit les orientations stratégiques et organise le partage de connaissances aux niveaux national et européen.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Expertise information géographique et météorologie Programme n° 159 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### 4) l’animation et l’impulsion du développement durable
 
@@ -8549,7 +8318,6 @@ En matière de dépenses d’intervention, le CGDD soutient les associations qui
 En ce qui concerne les dépenses de fonctionnement, le CGDD réalise ou fait réaliser, en administration centrale ou par l’intermédiaire des Directions régionales de l'environnement, de l'aménagement et du logement (DREAL), des études et enquêtes. Ces activités renvoient à l’énergie (production et consommation, notamment dans les secteurs résidentiels et tertiaires), au logement (par exemple en tenant à jour le répertoire du parc locatif social  (RPLS), ou en menant des enquêtes régulières relatives au prix des terrains à bâtir), aux transports (connaissance du parc automobile et autres enquêtes répondant à des obligations européennes), à la qualité des sols, à la biodiversité et à la pollution.
 
 <!-- p. 249 -->
-<!-- entete-page: PLF 2021 Expertise information géographique et météorologie JUSTIFICATION AU PREMIER EURO Programme n° 159 249 -->
 
 Les dépenses d’intervention recouvrent le financement de la contribution du MTE au groupement d’intérêt scientifique Sol. Le GIS SOL est le programme d'acquisition de données sur la qualité et la nature de l'ensemble des sols français et de leur évolution.
 
@@ -8582,7 +8350,6 @@ Les dépenses de fonctionnement permettent l’élaboration et la diffusion de n
 Cette sous-action assure le financement du fonctionnement des services centraux du CGDD, ainsi que de son service d'Orléans. La dotation est destinée aux frais de déplacement, à la formation, au remboursement d’agents mis à disposition et à des prestations de service diverses.
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Expertise information géographique et météorologie Programme n° 159 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ACTION 39,7 %
 
@@ -8628,7 +8395,6 @@ La SCSP contribue ainsi au financement des activités de l’établissement, don
 Le Cérema assure des activités de conseil, d’appui méthodologique et d’assistance aux maîtres d’ouvrage, de normalisation et certification, de diffusion des savoirs et des connaissances, de recherche et d’innovation, de capitalisation des savoirs et des savoir-faire et de diffusion des savoirs et des connaissances.
 
 <!-- p. 251 -->
-<!-- entete-page: PLF 2021 Expertise information géographique et météorologie JUSTIFICATION AU PREMIER EURO Programme n° 159 251 -->
 
 Dans le cadre de son projet de transformation, le Cérema vise à confirmer sa vocation d’expert public de référence par :
 
@@ -8683,7 +8449,6 @@ Les sous-actions 12.1 « Production de l’information géographique » et 12.2 
 Les crédits de l'IGN sont répartis dans la sous-action 12.1 "Production de l'information géographique" (75,8 M€) et dans la sous-action 12.2 "Recherche dans le domaine de l'information géographique" (13,4 M€).
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Expertise information géographique et météorologie Programme n° 159 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### 12.1- Production de l'information géographique (75 819 570 € en AE et en CP)
 
@@ -8714,7 +8479,6 @@ L’IGN s’est donné comme objectif de renforcer sa capacité à rendre les av
 Pour atteindre l’objectif d’accroître l’efficience en matière d’entretien des données géographiques souveraines, le nouveau schéma directeur de recherche et technologies (SDRT) de l’IGN est focalisé plus fortement sur les technologies de localisation, de collecte, de traitement de masse et de géovisualisation des données, les méthodes automatiques de production, d'intégration ou de contrôle, et les dispositifs collaboratifs.
 
 <!-- p. 253 -->
-<!-- entete-page: PLF 2021 Expertise information géographique et météorologie JUSTIFICATION AU PREMIER EURO Programme n° 159 253 -->
 
 C’est dans cette logique que l’Ecole nationale des sciences géographiques (dite aussi ENSG -Géomatique) est depuis le 1er janvier 2020, « école membre » de l’Université Gustave Eiffel (UGE) afin de placer la recherche et la formation IGN au cœur des grands projets « Villes et territoires de demain ».
 
@@ -8754,7 +8518,6 @@ Les différentes activités de cette sous-action sont décrites, ci-après, selo
 Cette sous-action comprend toutes les activités de Météo-France destinées à l’amélioration des techniques d’observation, de la connaissance et de la modélisation de l’atmosphère et de ses interactions avec les autres milieux et les activités humaines, à des fins de prévision météorologique, d’étude et de production de scenarii climatiques.
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Expertise information géographique et météorologie Programme n° 159 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Ces travaux contribuent à l’actuelle stratégie nationale de recherche (SNR), s’inscrivant par ailleurs dans le périmètre thématique de l’Alliance nationale de recherche pour l’environnement (AllEnvi) dont Météo-France est l’un des membres fondateurs.
 
@@ -8795,14 +8558,12 @@ Les crédits de la sous-action 2 « Recherche dans le domaine météorologique �
 Les actions de recherche menées par Météo-France sont à la source des progrès réalisés dans les domaines de l'observation, de la prévision du temps et de la connaissance du climat. Elles portent principalement sur la prévisibilité des phénomènes atmosphériques, l’étude du climat et du changement climatique, le cycle de l’eau, l’étude des échanges océan-atmosphère, la physico-chimie atmosphérique (pour la qualité de l'air et le climat) et la météorologie urbaine, l’assimilation et la modélisation pour la prévision numérique du temps, les développements instrumentaux et la structure du manteau neigeux.
 
 <!-- p. 255 -->
-<!-- entete-page: PLF 2021 Expertise information géographique et météorologie JUSTIFICATION AU PREMIER EURO Programme n° 159 255 -->
 
 L’objectif d’excellence scientifique et de développement d’outils de modélisation numérique de prévision du temps et du climat est une spécificité de Météo-France au sein de la communauté scientifique française puisqu’elle permet un transfert direct des productions scientifiques de la recherche vers le secteur opérationnel. Ce transfert est favorisé par le partage des moyens de calcul intensif entre ces deux domaines d'activité.
 
 L'enjeu pour l'établissement est de maintenir ce potentiel au meilleur niveau international tout en renforçant sa capacité à mieux répondre aux besoins des autres activités de l'établissement ainsi qu'aux attentes de la société et des pouvoirs publics. Pour ce qui concerne les besoins de l'établissement et les attentes des usagers, conformément aux objectifs scientifiques fixés dans le cadre du COP, un accent particulier est porté sur la prévision numérique et la simulation climatique à fine échelle, ainsi que sur la prévision probabiliste. Ces ambitions sont cohérentes avec le remplacement du supercalculateur de l'établissement et l'augmentation de la puissance de calcul induite.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Expertise information géographique et météorologie Programme n° 159 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -8829,7 +8590,6 @@ L'enjeu pour l'établissement est de maintenir ce potentiel au meilleur niveau i
 Le programme 159 finance les trois opérateurs qui lui sont rattachés ainsi que le Bureau de recherches géologiques et minières (BRGM) qui reçoit un financement à hauteur de 236 000 € en AE et en CP pour les prestations qu'il assure au titre du Géocatalogue (maintenance corrective et évolutive et assistance aux utilisateurs) sur la base d’une convention entre le ministère et le BRGM.
 
 <!-- p. 257 -->
-<!-- entete-page: PLF 2021 Expertise information géographique et météorologie JUSTIFICATION AU PREMIER EURO Programme n° 159 257 -->
 
 ### CONSOLIDATION DES EMPLOIS
 
@@ -8871,7 +8631,6 @@ La crise sanitaire a impacté la production de l'IGN et l'IGN se mobilise pour r
 Le schéma d’emplois pour 2021 est de -36 ETP. Le plafond d‘emplois 2021 est prévu à 1 397 ETPT.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Expertise information géographique et météorologie Programme n° 159 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 L'IGN a besoin de maintenir sa capacité à recruter sur les emplois clés et stratégiques, en particulier en matière de nouvelles technologies de l'information. Le maintien de la capacité de recrutement dans ce domaine est l'une des conditions nécessaires à la réussite de la transformation de l'IGN, dans le cadre du projet d'établissement élaboré en 2018 et du contrat d’objectifs et de performance (COP) de l’IGN pour la période 2020-2024, approuvé par le Conseil d’administration du 26 juin 2020 et entré dans la phase finale du processus de signature.
 
@@ -8893,7 +8652,6 @@ L'IGN a besoin de maintenir sa capacité à recruter sur les emplois clés et st
 <!-- /tableau -->
 
 <!-- p. 259 -->
-<!-- entete-page: PLF 2021 Expertise information géographique et météorologie OPÉRATEURS Programme n° 159 259 -->
 
 ## OPÉRATEURS
 
@@ -8920,7 +8678,6 @@ Météo-France, établissement public à caractère administratif, a pour missio
 La mission de recherche dans le domaine météorologique est également une composante primordiale de l'activité de Météo-France. Elle nourrit tous les progrès opérationnels tant en matière de météorologie (progression dans la qualité et la fiabilité des modèles de prévision déterministes à maille de plus en plus fine, développement d'une prévision probabiliste à même de mieux caractériser les incertitudes autour des phénomènes météorologiques) que de climat. Sur ce dernier plan, il convient de rappeler le rôle essentiel joué par l'établissement dans la compréhension du réchauffement climatique et dans la lutte contre l’effet de serre. Météo-France contribue par ailleurs à affirmer la présence de la France sur ces questions au niveau international, notamment par sa participation aux travaux du
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Expertise information géographique et météorologie Programme n° 159 OPÉRATEURS PLF 2021 -->
 
 Groupe d'experts Intergouvernemental sur l'Évolution du Climat (GIEC). Pour assurer l’ensemble de ses missions, l’établissement dispose de centres à vocation nationale ainsi que d’un réseau structuré autour de onze Directions interrégionales (dont quatre en outre-mer) et composé de 55 implantations locales en métropole. Cette organisation est amenée à évoluer puisque Météo-France s’est engagé, dans le cadre de la démarche « Action Publique 2022 », à limiter sa présence territoriale aux seuls besoins justifiant une proximité géographique. Cette nouvelle phase de restructuration territoriale s’inscrit dans un projet global d’établissement destiné à mettre en adéquation les ressources et les moyens humains dédiés à Météo-France avec les ambitions de l’établissement définies par les axes stratégiques du Contrat d’Objectifs et de Performance 2017-2021 :
 
@@ -8960,7 +8717,6 @@ Dans cette logique d’optimisation de son fonctionnement, l’opérateur souhai
 Sur la période 2019-2022, Météo-France bénéficie d’une dotation complémentaire issue du programme 159 (fixée à 8,3 M€ en 2021) intégralement dédiée au financement des surcoûts liés à la mise en service d’un nouveau supercalculateur.
 
 <!-- p. 261 -->
-<!-- entete-page: PLF 2021 Expertise information géographique et météorologie OPÉRATEURS Programme n° 159 261 -->
 
 En complément de cette SCSP, Météo-France reçoit du budget général les financements suivants :
 
@@ -8987,7 +8743,6 @@ Les subventions versées par le programme 181 sont intégrés soit dans le compt
 Dans le tableau des autorisations budgétaires, la ligne "Autres financements" intègre aussi la subvention versée par le MTE dans le cadre du projet de renouvellement des moyens de calcul intensif de l'établissement. Par ailleurs, cette ligne n'intègre pas la totalité des subventions versées par le programme 181, une partie de ces subventions étant prise en compte au niveau des recettes fléchées.
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Expertise information géographique et météorologie Programme n° 159 OPÉRATEURS PLF 2021 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -9024,7 +8779,6 @@ Sur demande du ministère chargé de la défense, l'institut contribue égalemen
 Il apporte un soutien à la définition, à la mise en œuvre et à l'évaluation des politiques publiques dans différents secteurs liés au territoire : aménagement, urbanisme, développement durable et protection de l'environnement, défense et sécurité nationale, prévention des risques, agriculture, foresterie, énergie, transports, éducation, santé, loisirs, tourisme, culture...Il contribue directement au développement de la politique d'information géographique et de la politique forestière en France et au niveau international.
 
 <!-- p. 263 -->
-<!-- entete-page: PLF 2021 Expertise information géographique et météorologie OPÉRATEURS Programme n° 159 263 -->
 
 A l’heure de la révolution numérique, la puissance publique doit être en mesure de préserver les conditions d’exercice de sa souveraineté, au sens de sa capacité à agir de manière indépendante et à exercer son autorité. La donnée géographique symbolise les mutations en cours dans la société numérique et le risque de « disruption » de la puissance publique par des acteurs internationaux, tels que les majors de l'Internet qui disposent d’immenses quantités de données. Il est donc plus que jamais essentiel que la puissance publique conserve la maîtrise des données géographiques sur la base desquelles elle fonde ses décisions.
 
@@ -9060,7 +8814,6 @@ La subvention pour charges de service public (SCSP) qui sera versée par le prog
 En complément de cette subvention, l'IGN reçoit d'autres subventions de l'État dans le cadre de projets spécifiques menés pour le compte de l'État. Le montant estimé de ces subventions au titre de 2021 n'est pas encore connu. Au titre de l'année 2020, le budget initial de l'établissement prévoyait 4,3 M€ de subvention de l'État en complément de la SCSP, dont 1,2 M€ pour l'appui à la gestion des risques naturels et 0,5 M€ au titre de la connaissance de l'évolution de la biodiversité et du domaine forestier.
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Expertise information géographique et météorologie Programme n° 159 OPÉRATEURS PLF 2021 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -9100,7 +8853,6 @@ Pour 2021, le plafond d’emplois est fixé à 1 397 ETPT compte tenu du schéma
 - promouvoir aux échelons territorial, national, européen et international les règles de l’art et le savoir-faire développés dans le cadre de ses missions et en assurer la capitalisation.
 
 <!-- p. 265 -->
-<!-- entete-page: PLF 2021 Expertise information géographique et météorologie OPÉRATEURS Programme n° 159 265 -->
 
 Il intervient dans les grands domaines techniques des deux ministères, notamment l’environnement, les transports et infrastructures, la prévention des risques, la sécurité routière et maritime, mer, l’urbanisme, les constructions, l’habitat, le logement, l’énergie et le climat. L’établissement assure essentiellement des activités de conseil, d’appui méthodologique et d’assistance aux maîtres d’ouvrage, de normalisation et certification, de diffusion des savoirs et des connaissances, de recherche et d’innovation, de capitalisation des savoirs et des savoir-faire et de diffusion des savoirs et des connaissances. L’établissement public est administré par un conseil d’administration composé de quatre collèges comprenant au total vingt et un membres : le premier constitué de représentants de l’État ; le second constitué d’élus ; le troisième constitué de personnalités qualifiées ; et le quatrième constitué de représentants du personnel. Le dispositif spécifique de gouvernance de l’établissement lui permet à la fois d’accomplir ses missions essentiellement à la demande de l’État, mais aussi d’assurer la prise en compte des attentes des collectivités, notamment grâce à la présence de plusieurs élus locaux dans son conseil d’administration, celui-ci s’appuyant, pour les sujets d’ordre stratégique, sur un conseil stratégique constitué à parts égales de représentants de l’État et d’élus représentant les collectivités territoriales. Ces dernières seront également présentes, aux côtés des services déconcentrés de l’État, au sein de comités d’orientations territoriaux, permettant d’adapter l’activité au plus près des besoins des acteurs des territoires.
 
@@ -9132,7 +8884,6 @@ Le Cérema s’est doté d’un projet stratégique, adopté en CA le 29 avril 2
 L'écart entre le montant de la subvention pour charges de service public (SCSP) inscrit dans le tableau de financement de l'État au titre de la LFI 2020 et le montant figurant dans les comptes de l'opérateur s'explique par la mise en réserve initiale et l'impact des amendements votés entre le PLF et la LFI 2020. Le montant de la SCSP inscrit en PLF 2021 pour le Cérema s'élève à 191 069 k€.
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Expertise information géographique et météorologie Programme n° 159 OPÉRATEURS PLF 2021 -->
 
 Le montant de transfert de 700 k€ en provenance du P113 relève de la prévision 2020 des commandes de ce programme auprès du Cérema (prestation de services).
 
@@ -9167,7 +8918,6 @@ En PLF 2021, le plafond d’emplois est fixé à 2 507 ETPT et le schéma d’em
 ### MINISTRE CONCERNÉE : BARBARA POMPILI, MINISTRE DE LA TRANSITION ÉCOLOGIQUE
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Prévention des risques Programme n° 181 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -9206,7 +8956,6 @@ Le programme porte en outre, depuis 2018, le financement de l’Agence de l’En
 - des interventions pour la mise en sécurité des sites pollués à responsable défaillant.
 
 <!-- p. 269 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE Prévention des risques Programme n° 181 269 -->
 
 L’accroissement des exigences communautaires et la multiplicité des conventions internationales imposent d’honorer des engagements, tant qualitatifs que quantitatifs, afin d’atteindre un niveau élevé de protection des populations, des biens et des milieux écologiques. Tel est le cas par exemple de la mise en œuvre du règlement REACH (réglementation des produits chimiques) et des réglementations sur les biocides, dont les produits phytosanitaires. Le caractère transversal de ce programme requiert la participation d’autres missions (« Agriculture, alimentation, forêt et affaires rurales », « Outre-mer ») et l’intervention de partenaires variés et de nombreux opérateurs de l’État afin de répondre à l’attente des citoyens.
 
@@ -9239,7 +8988,6 @@ Elle intègre la lutte contre les pollutions générées par les installations i
 - l’association des parties prenantes à l’action de l’État pour en partager les motivations et les objectifs, garante d’une meilleure démultiplication des démarches initiées.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Prévention des risques Programme n° 181 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 Dans le cadre de la réduction des risques technologiques, un enjeu majeur pour le programme réside dans la fin de l’approbation et la mise en œuvre des plans de prévention des risques technologiques (PPRT). L’exécution des mesures foncières, des mesures supplémentaires de réduction des risques et l’accompagnement des riverains pour la réalisation des travaux de renforcement, continuera de représenter une part importante des engagements financiers du programme.
 
@@ -9262,7 +9010,6 @@ Le domaine du nucléaire est confronté à des défis majeurs qui nécessitent u
 La politique de prévention des risques naturels et hydrauliques vise à préparer nos territoires et notre société à faire face aux aléas naturels inévitables, afin de réduire leur vulnérabilité et d’améliorer leur résilience, c’est-à-dire de limiter les dommages sur les populations, les activités, les biens et l’environnement, et de retrouver rapidement un fonctionnement acceptable après une crise. Cette politique s’articule autour de plusieurs leviers d’actions complémentaires :
 
 <!-- p. 271 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE Prévention des risques Programme n° 181 271 -->
 
 - améliorer la connaissance des risques et des enjeux sur le territoire français par des études confiées à des organismes publics ou privés ;
 
@@ -9293,7 +9040,6 @@ Enfin, l’importance d’une sensibilisation et d’une information adéquate e
 À partir de 2021, les interventions portées jusqu’à présent par le fonds de prévention des risques naturels majeurs (FPRNM), alimenté par un prélèvement de 12 % sur le produit des primes et cotisations additionnelles relatives à la garantie contre les effets des catastrophes naturelles, seront reprises sur le programme 181 au sein d’une nouvelle action 14 dédiée.
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Prévention des risques Programme n° 181 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 Cette évolution permettra au Parlement de se prononcer à compter de 2021 sur les dépenses effectuées par le fonds, là où l’autorisation parlementaire portait jusqu’à présent uniquement sur le niveau des recettes affectées. Cette évolution est sans incidences sur les lignes directrices qui encadrent ces interventions ainsi que sur les engagements de l’État déjà pris vis-à-vis de tiers, qui sont repris sur le programme 181. Les ressources de la nouvelle action 14, portées à 205 M€ en 2021 contre 131 M€ en 2020 permettent de poursuivre les financements des subventions des projets (études, travaux et équipement) portés par les collectivités, les mesures individuelles de réduction de la vulnérabilité, les actions de connaissances et d’évaluation des risques naturels (élaboration des PPRN, information préventive réglementaire) et les travaux sur les digues domaniales.
 
@@ -9316,7 +9062,6 @@ Dans une optique de redéveloppement des territoires impactés par l’activité
 L’ADEME est un acteur essentiel de la transition écologique et énergétique. Dans le cadre de la programmation pluriannuelle de l’énergie, de la loi relative à l'énergie et au climat ainsi que de la loi relative à la lutte contre le gaspillage et à l’économie circulaire, l’ADEME pourra ainsi poursuivre et amplifier la réalisation des objectifs du plan climat et de la feuille de route économie circulaire auxquels ses actions contribuent et qui nécessitent des soutiens financiers pour déclencher des modifications sociales et économiques, notamment au travers du fonds chaleur et du fonds économie circulaire. Ce financement permettra également de garantir les interventions de l’opérateur sur les sites et sols pollués et de développer les nouveaux fonds d’intervention (air, mobilité, hydrogène).
 
 <!-- p. 273 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE Prévention des risques Programme n° 181 273 -->
 
 ### Le financement de l’Institut national de l’environnement industriel et des risques (INERIS) (action n° 13)
 
@@ -9349,7 +9094,6 @@ L’INERIS a pour ambition d’être l’expert public national de référence, 
 ### INDICATEUR 4.1 Maîtrise des délais de publication des décisions de l'Autorité de sûreté nucléaire
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Prévention des risques Programme n° 181 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -9388,7 +9132,6 @@ Afin de limiter l’exposition des personnes, des biens et de l’environnement 
 La notion de « sécurité industrielle » est directement corrélée aux risques technologiques dus aux matériels et installations réglementés. À travers les réglementations afférentes, le MTE dispose des moyens d’action pour prévenir et limiter l’exposition à ces risques afin d’assurer un haut niveau de protection des personnes, des biens et de l’environnement.
 
 <!-- p. 275 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Prévention des risques Programme n° 181 275 -->
 
 ### INDICATEUR mission 1.1 – Nombre total de contrôles des installations classées sur effectif de l'inspection (en ETPT)
 
@@ -9429,7 +9172,6 @@ Cet indicateur permet de suivre l’intensité des contrôles en matière d’in
 Dans le cadre des orientations stratégiques de l’inspection des installations classées, une augmentation du nombre de visites est prévue via plusieurs leviers : poursuite des simplifications, transformation numérique, adaptation des postures et des organisations. L’objectif fixé est d’aboutir d’ici 2022 à 50 % d’augmentation par rapport à la réalisation 2018, soit 21 contrôles par ETPT, contre 14,1 réalisés en 2018. La prévision 2020 actualisée reste à 17 :  mais la période de confinement Covid 19 complique l’atteinte de l’objectif, en raison des mesures de gel partiel des procédures et de la non disponibilité de certains agents.
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Prévention des risques Programme n° 181 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### OBJECTIF
 
@@ -9480,7 +9222,6 @@ Tous les projets ne font cependant pas l’objet d’un soutien de l’ADEME, et
 Du fait de la structure de l’indicateur, des variations annuelles significatives des résultats sont attendues et feront l’objet de commentaires dans les rapports annuels et projets annuels de performance.
 
 <!-- p. 277 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Prévention des risques Programme n° 181 277 -->
 
 ### OBJECTIF
 
@@ -9519,7 +9260,6 @@ Le processus d’élaboration d’un PPRN dure en moyenne trois ans. Le nombre d
 En outre, l’instruction du gouvernement du 6 février 2019 relative aux thèmes prioritaires d’actions en matière de prévention des risques naturels et hydrauliques pour 2019 à 2021 demande aux préfets de mettre en place une priorisation régionale d’élaboration et de révision des PPRN. Les « porter à connaissance » en direction des maires et des présidents d’EPCI en vue de la prise en compte des risques naturels sont des outils pertinents qui peuvent être suffisants et adaptés à certains territoires.
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Prévention des risques Programme n° 181 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Aussi, l’augmentation du nombre de contentieux entraînant des annulations des PPRN approuvés ainsi que l’allongement des délais de concertation avec les collectivités territoriales, justifie une évolution annuelle de l’ordre d’un point de l’indicateur jusqu’en 2023.
 
@@ -9566,7 +9306,6 @@ L'ASN propose au Gouvernement la réglementation qui encadre les activités nucl
 Le principe fondamental de la sûreté nucléaire et de la radioprotection repose sur  la responsabilité première de celui qui entreprend une activité nucléaire ou exploite une installation. Dans ses décisions et ses actions, l'ASN veille au respect de ce principe. En conséquence, la contribution directe de l'ASN à l'évolution des indicateurs quantitatifs de sûreté nucléaire et de radioprotection est rarement dissociable de celle des exploitants.
 
 <!-- p. 279 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Prévention des risques Programme n° 181 279 -->
 
 Par ses actions de réglementation, d'autorisation et d'inspection, l'ASN contribue à prévenir et limiter les risques et les nuisances dus aux activités nucléaires.
 
@@ -9610,7 +9349,6 @@ En 2019, l’ASN a conduit 1642 instructions, dont 92 % ont respecté les déla
 Dans le domaine du nucléaire de proximité, plusieurs arrêtés et décisions de l’ASN appelés par les décrets de transposition de la directive n° 2013/59/Euratom du Conseil du 5 décembre 2013 fixant les normes de base relatives à la protection sanitaire contre les dangers résultant de l'exposition aux rayonnements ionisants ont été publiés en 2019. Ils introduisent des modifications des régimes administratifs des activités industrielles, médicales et de recherche, dont la création d'un nouveau régime d'enregistrement.
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Prévention des risques Programme n° 181 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Ces changements vont permettre de poursuivre la mise en œuvre de l’approche graduée de la radioprotection au regard des enjeux et de la manière dont les responsables d’activité ou les exploitants exercent leurs responsabilités.
 
@@ -9639,7 +9377,6 @@ Au cours des trois prochaines années, l'ASN sera confrontée à des enjeux qui 
 - Les 4es visites décennales des réacteurs électronucléaires viennent de commencer et demandent un investissement conséquent de l’ASN, en particulier de la part de ses agents en divisions.
 
 <!-- p. 281 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prévention des risques Programme n° 181 281 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -9676,7 +9413,6 @@ Au cours des trois prochaines années, l'ASN sera confrontée à des enjeux qui 
 <!-- /tableau -->
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Prévention des risques Programme n° 181 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -9707,7 +9443,6 @@ Au cours des trois prochaines années, l'ASN sera confrontée à des enjeux qui 
 <!-- /tableau -->
 
 <!-- p. 283 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prévention des risques Programme n° 181 283 -->
 
 <!-- tableau id=p283-t226 pages=283 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -9733,7 +9468,6 @@ Au cours des trois prochaines années, l'ASN sera confrontée à des enjeux qui 
 <!-- /tableau -->
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Prévention des risques Programme n° 181 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -9771,7 +9505,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 285 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prévention des risques Programme n° 181 285 -->
 
 <!-- tableau id=p285-t150 pages=285 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
@@ -9794,7 +9527,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -9828,7 +9560,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 La budgétisation du Fonds de prévention des risques naturels majeurs sur le programme 181 se traduit par la création de l'action 14 en 2021, sur laquelle sont regroupés les crédits du FPRNM, jusqu'alors gérés de manière extra-budgétaire.
 
 <!-- p. 287 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 287 -->
 
 <!-- tableau id=p287-t164 pages=287 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -9875,7 +9606,6 @@ En 2021, le plafond d’emplois de l’ASN s’élèvera donc à 444 ETPT. Cette
 - l’extension en année pleine des schémas d’emplois 2020 sur 2021 de +1 ETPT ;
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - le transfert de 2 ETPT (et ETP) depuis le plafond d’emplois de l’Institut de radioprotection et de sûreté nucléaire (IRSN) vers celui de l’ASN. Le transfert depuis le plafond d’emplois de l’IRSN vers celui de l’ASN correspond aux emplois entrant dans le cadre de l’application de la convention de mobilité signée le 28 octobre 2011 entre l’ASN et l’IRSN qui dispose que les agents administratifs mis à disposition de l’ASN, de l’ordre de 15 initialement, ne seront plus remplacés par l’IRSN et qu’il appartient à l’ASN de procéder au recrutement sur l’emploi vacant transféré par l’IRSN. Ainsi, dans le cadre du PLF 2021, un transfert de deux de ces emplois vers l’ASN est donc prévu.
 
@@ -9912,7 +9642,6 @@ Le tableau ci-dessus relatif à l’évolution des emplois de l’ASN fait état
 En conséquence, au titre du PLF 2021, le strict schéma d’emplois de l’ASN se traduit par un solde positif de + 1 ETP.
 
 <!-- p. 289 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 289 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -9955,7 +9684,6 @@ Par ailleurs, l’ASN dispose de personnels mis à disposition auprès d’organ
 L’intégralité des emplois de l’ASN sont inscrits sur l’action 9.
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p290-t178 pages=290 -->
 - **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
@@ -10003,7 +9731,6 @@ L’ASN contribue, en lien avec les établissements concernés, à la gestion de
 <!-- /tableau -->
 
 <!-- p. 291 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 291 -->
 
 Le montant prévisionnel des crédits afférents aux allocations de retour à l’emploi est de 12 000 € (2 bénéficiaires).
 
@@ -10053,7 +9780,6 @@ GLISSEMENT VIEILLESSE-TECHNICITÉ
 L’impact du « Glissement – Vieillesse – Technicité » (GVT) est lié à l’incidence des avancements, promotions, transformations ou examens professionnels d’une part, et à l’effet dû aux recrutements d’intervenants qualifiés, essentiellement en catégorie A. Ainsi, le GVT solde de l’ASN s’élève à environ 0,23  M€. Il se décompose de la manière suivante :
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - un GVT positif de l’ordre de 0,33 M€ - un GVT négatif de l’ordre de -0,10 M€.
 
@@ -10098,7 +9824,6 @@ Par ailleurs, pour assurer la restauration collective de l’ensemble de ses per
 Enfin, l’ASN alloue une subvention à l’association qui regroupe l’ensemble de ses personnels pour leur permettre de mettre en œuvre notamment des actions de solidarité.
 
 <!-- p. 293 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 293 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -10121,7 +9846,6 @@ Extra-budgétaires jusqu'en 2020, les crédits du FPRNM sont budgétisés sur la
 En ce qui concerne l'ADEME, l'année 2020 est la dernière année de la génération de CPER 2015-2020. Les engagements 2020 estimés à 124 M€ aboutissent à un taux d’exécution prévisionnel de 97 % à fin 2020 avec 717,5 M€ d’engagements. Près de 35 % de ces montants concernent le Fonds Chaleur, environ 25 % le Fonds Déchets et 22 % le programme Bâtiment. En matière de crédits de paiements, le taux d’exécution prévisionnel à fin 2020 est estimé à 47 %, avec des montants de CP à couvrir jusqu’en 2024. Ces données relatives aux CPER 2015-2020 intègrent les données des unités de gestion Outre-mer des années 2019 et 2020 qui ont été reprises dans les nouvelles contractualisations CCT qui portent sur la période 2019 - 2022.
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### CONTRAT DE CONVERGENCE ET DE TRANSFORMATION (CCT)
 
@@ -10141,7 +9865,6 @@ En ce qui concerne l'ADEME, l'année 2020 est la dernière année de la généra
 <!-- /tableau -->
 
 <!-- p. 295 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 295 -->
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -10170,7 +9893,6 @@ Le montant  des Restes à Payer du PAP 2021 ne comprend pas les RAP de l'action
 Dans cette attente, les 205 M€ de CP 2021 prévus au titre du FPRNM sont comptabilisés par défaut parmi les CP 2021 hors fonds de concours demandés sur les nouvelles AE 2021 de l'échéancier ci-dessus, alors que ceux-ci serviront également à l'apurement d'engagements antérieurs dans une proportion qu'il est impossible à ce stade d'évaluer.
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -10208,7 +9930,6 @@ La mise en œuvre de cette action mobilise la direction générale de la préven
 Les établissements publics sous tutelle ou cotutelle du MTE qui interviennent dans le cadre de cette action sont l’Agence de l’environnement et de la maîtrise de l’énergie (ADEME), l’Agence nationale de sécurité sanitaire de l’alimentation, de l’environnement et du travail (Anses), le Bureau de recherches géologiques et minières (BRGM), l’Institut français de recherche pour l’exploitation de la mer (IFREMER), l’Institut National de l'environnement industriel et des risques (INERIS), l’Institut de la radioprotection et de la sûreté nucléaire (IRSN), le Centre scientifique et technique du bâtiment (CSTB).
 
 <!-- p. 297 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 297 -->
 
 La mise en œuvre de cette action implique également le Laboratoire national d’essais (LNE) ainsi que des associations loi 1901 comme le Centre d’information et de documentation sur le bruit (CIDB), le Centre de documentation de recherche et d’expérimentations (CEDRE), l’Institut français des formateurs risques majeurs et protection de l’environnement (IFFORME), ARMINES et les associations agréées de surveillance de la qualité de l’air (AASQA).
 
@@ -10258,7 +9979,6 @@ Ce fonds de concours est abondé par les versements des éco-organismes agréés
 <!-- /tableau -->
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Santé - Environnement et économie circulaire
 
@@ -10297,7 +10017,6 @@ Un soutien sera apporté aux études, par exemple dans le cadre du Plan national
 De plus, la mise en œuvre équitable de la réglementation suppose un système de contrôle efficace. Le MTE mobilise les DREAL et coordonne les contrôles interministériels. À ce titre, le renouvellement en 2020 de la convention qui le lie à la direction générale des douanes et droits indirects et au service commun des laboratoires, permet la réalisation des analyses en laboratoire d’échantillons prélevés par les inspecteurs (recherche de substances réglementées).
 
 <!-- p. 299 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 299 -->
 
 Ces analyses seront également utilisées pour évaluer la pertinence d’actions supplémentaires dans certains domaines notamment dans le cadre de la mise en œuvre de la deuxième stratégie nationale sur les perturbateurs endocriniens (exemple : bisphénol A dans les jouets). Enfin, des actions de contrôles spécifiques auront lieu chez les opérateurs manipulant des fluides frigogènes, et les distributeurs d’équipements pré-chargés en fluides hydrofluorocarbures (HFC) afin de contribuer aux objectifs climatiques de la France.
 
@@ -10334,7 +10053,6 @@ Il convient également de poursuivre la dématérialisation des procédures init
 La mise en place de l’autorisation environnementale crée de fortes tensions sur cette ligne. Il est en effet nécessaire de refondre le logiciel S3IC en passant en « client léger », d’intégrer un module de gestion commun de l’instruction de l’autorisation environnementale et de mettre en place un portail d’authentification. Ces démarches s’inscrivent dans le développement d’un guichet unique numérique (Service Public) visant à permettre le dépôt en ligne des dossiers de demande d'autorisation.
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### D’autres actions de modernisation des systèmes d’information métiers plus thématiques sont également nécessaires et en particulier :
 
@@ -10379,7 +10097,6 @@ Les actions portent sur :
 - la participation aux travaux de recherche sur la prévention des risques liés au vieillissement des canalisations (méthode de surveillance en particulier).
 
 <!-- p. 301 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 301 -->
 
 ### Contentieux
 
@@ -10421,7 +10138,6 @@ Le BRGM intervient également dans le domaine « santé environnement et écon
 <!-- /tableau -->
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p302-t170 pages=302 -->
 - **Titre** : TRANSFERT AUX ENTREPRISES
@@ -10467,7 +10183,6 @@ L’article L. 515-19-1 du Code de l’environnement prévoit un financement pa
 Par ailleurs, un dispositif de financement par défaut a été voté dans le cadre de la LFI  2012, prévoyant une participation forfaitaire d’un tiers de chaque partie appelée au financement dès lors qu’une année s’est écoulée après l’approbation du PPRT sans que les co-financeurs ne signent de convention prévoyant une participation respective différente. Il est attendu qu’en moyenne sur le territoire, la participation de l’État sera au final d’un tiers des montants nécessaires.
 
 <!-- p. 303 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 303 -->
 
 Les montants seront néanmoins très différents sur l’ensemble des 385 PPRT approuvés (près de la moitié d’entre eux ne connaîtront pas de mesure foncière tandis que quelques dizaines de plans coûteront plusieurs dizaines de millions d’euros).
 
@@ -10508,7 +10223,6 @@ Le budget alloué correspond principalement aux subventions des secrétariats pe
 Par ailleurs, la DGPR contribue au financement d’associations environnementales lorsqu’elles interviennent dans le domaine des risques technologiques (FNE, Robin des Bois...).
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ACTION 10,6 %
 
@@ -10550,7 +10264,6 @@ Aujourd’hui, l’ASN est confrontée à des enjeux de sûreté sans précéden
 - le développement du projet de stockage géologique profond de déchets radioactifs CIGEO ;
 
 <!-- p. 305 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 305 -->
 
 - la montée en puissance de la problématique du démantèlement ;
 
@@ -10593,7 +10306,6 @@ La prévision de recettes est de 500 000 € et concerne :
 - la convention particulière de coopération entre la Polynésie française et l’ASN.
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p306-t150 pages=306 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -10634,7 +10346,6 @@ Par ailleurs, l’ASN poursuit sa politique d’optimisation de ses moyens afin 
 Les moyens prévus au titre du PLF 2021 permettent à l’ASN de prendre en charge les dépenses recensées dans le tableau ci-dessous.
 
 <!-- p. 307 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 307 -->
 
 <!-- tableau id=p307-t120 pages=307 -->
 |  | Autorisations d’engagement | Crédits de paiement |
@@ -10668,7 +10379,6 @@ Le système d’information de l’ASN a été profondément transformé ces der
 Les crédits destinés à prendre en charge ce domaine d’action fondamental pour son fonctionnement permettront notamment le financement et le développement des outils informatiques nécessaires aux métiers de l’ASN, en particulier le système d’information et ses applications périphériques et le pilotage des prestations externes nécessaires au fonctionnement quotidien de l’ASN (infrastructures réseau, système d’information, infogérance, messagerie et moyens de communications). Différents projets structurants sont conduits dans ce secteur, il s’agit notamment des travaux relatifs au plan de continuité informatique, à la transformation numérique et au déploiement d’un nouveau système de gestion documentaire (SI de l’ASN).
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Expertises de sûreté et de radioprotection
 
@@ -10705,7 +10415,6 @@ Les crédits de fonctionnement comprennent également les dépenses que l’ASN 
 Par ailleurs, l'ASN a signé des conventions particulières avec les associations qui mettent en œuvre les prestations d'action sociale pour les agents du MEF afin de permettre à ses agents de bénéficier des mêmes prestations.
 
 <!-- p. 309 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 309 -->
 
 ### Remboursement des personnels mis à disposition
 
@@ -10744,7 +10453,6 @@ L'ASN organise également sur ses crédits de fonctionnement, la conférence ann
 Parmi les crédits d’intervention prévus pour 2021, les transferts au bénéfice des CLI et de l'ANCCLI s’élèvent à 1 295 000 € en AE et en CP.
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ACTION 3,5 %
 
@@ -10784,7 +10492,6 @@ Elles se structurent dans le cadre de plans d’actions gouvernementaux ou terri
 La mise en œuvre de ces actions mobilise la direction générale de la prévention des risques (DGPR) du MTE, les DREAL/DEAL/DRIEE au niveau régional, et les DDT(M) au niveau départemental. Les services de l’État accompagnent les acteurs locaux qui réalisent les projets de prévention sur leurs territoires afin de réduire les conséquences dommageables des phénomènes naturels. La diffusion d’informations (dossier départemental des risques majeurs, informations acquéreurs locataires, …), préventivement aux événements, permet le développement de la culture du risque pour mieux préparer nos concitoyens à réagir face aux événements dommageables et à leurs conséquences et faciliter ainsi le retour à la vie normale.
 
 <!-- p. 311 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 311 -->
 
 Les établissements publics sous tutelle ou cotutelle du MTE comme l’INRAE, le BRGM, l’INERIS, l’ONF, l’IFSTTAR, le CEREMA et Météo France interviennent également dans la mise en œuvre de la politique ainsi que des associations et partenaires contractants.
 
@@ -10834,7 +10541,6 @@ Le montant de cette recette prévu à hauteur de 500 000 €, est estimatif à
 <!-- /tableau -->
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p312-t142 pages=312 -->
 - **Titre** : DÉPENSES DE FONCTIONNEMENT
@@ -10893,7 +10599,6 @@ Les crédits de fonctionnement courant programmés pour la prévention des risqu
 Les crédits prévus sont consacrés à l’accompagnement méthodologique et technique de l’État en tant que maître d’ouvrage de barrages et de digues. Ils contribuent également à l’amélioration de la connaissance relative aux risques liés aux ouvrages et à l’information des gestionnaires d’ouvrages.
 
 <!-- p. 313 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 313 -->
 
 ### - Fonctionnement du SCHAPI, des SPC et de l’hydrométrie
 
@@ -10939,7 +10644,6 @@ Des crédits sont également consacrés à la restauration des capacités d’é
 - l’appui technique national mis en place par le MTE/DGPR d’une part au profit des services régionaux (DREAL) pour leur mission de contrôle de la sécurité des ouvrages hydrauliques et d’autre part au développement de méthodes et d’outils d’évaluation du risque engendré par ces ouvrages ;
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - la mise au point de la base de données d'informations historiques sur les inondations (BDHI), au développement de méthodes de connaissances des débits, à la capitalisation des connaissances dans le domaine du ruissellement, au développement de méthodes pour la cartographie des zones inondables, et à l’expertise des analyses économiques menées dans le cadre des programmes d’actions de prévention des inondations (PAPI).
 
@@ -10980,7 +10684,6 @@ Les dépenses prévues permettent la poursuite des actions engagées pour l'amé
 Les dépenses prévues répondent aux besoins d’expertises et d’études dans le cadre de la mise à jour  des plans de gestion des risques d’inondation (PGRI) qui incombent à l’État tous les 6 ans en application des dispositions prévues par L.566-3 du code de l’environnement.
 
 <!-- p. 315 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 315 -->
 
 ### DÉPENSES POUR IMMOBILISATIONS INCORPORELLES
 
@@ -11035,7 +10738,6 @@ Les dépenses prévues en 2021 sur l’action 10 concernent le financement des p
 <!-- /tableau -->
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### - Culture du risque, sensibilisation et information sur les risques naturels
 
@@ -11077,7 +10779,6 @@ L’action vise à limiter le plus possible les séquelles éventuelles des anci
 En cas de disparition ou de défaillance de l’ancien exploitant minier, l’État est, de par la loi, le garant de la réparation des dommages dus aux anciennes activités minières (travaux de réparation ou indemnisation). L’État répond ainsi à une demande forte des victimes de dommages.
 
 <!-- p. 317 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 317 -->
 
 L’État assume également directement certaines des obligations de Charbonnages de France conformément aux dispositions du décret n° 2007-1806 du 21 décembre 2007 prononçant la liquidation de cet établissement public.
 
@@ -11108,7 +10809,6 @@ Le groupement d’intérêt public GEODERIS (qui regroupe des compétences du Bu
 Depuis 2006, le BRGM est chargé, au travers d’un département dédié, le département prévention et sécurité minière (DPSM), d’assurer pour le compte de l’État les missions de surveillance des anciens sites miniers, de gestion des installations hydrauliques de sécurité, et de maîtrise d’ouvrage déléguée des travaux de mise en sécurité.
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p318-t150 pages=318 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -11158,7 +10858,6 @@ Mi 2020, 8 PPRM prescrits sont encore en cours d’élaboration, et un PPRM, d�
 Les travaux de mise en sécurité réalisés par le Département de prévention et de sécurité minière (DPSM) du BRGM concernent à la fois :
 
 <!-- p. 319 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 319 -->
 
 - la réalisation d’opérations nouvelles ou ponctuelles, du fait de l’apparition des désordres ou d’aléas, ou découlant de la surveillance réalisée par le DPSM ;
 
@@ -11205,7 +10904,6 @@ L’activité après-mine en 2021 et les crédits nécessaires à sa conduite so
 - les opérations de remise en état de certaines stations de relevage des eaux du Nord ;
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - le déploiement de la mission et des adaptations à la demande du public (archives, renseignement minier, numérisation et mise en ligne de l’information, etc.) ;
 
@@ -11234,7 +10932,6 @@ En fonction de l’étude des aléas miniers, et plus généralement de la surve
 Dans les prochaines années, le nombre d’immeubles concernés sera vraisemblablement limité, de l’ordre de quelques habitations (2 à 3 nouvelles procédures d’expropriations totales ou partielles lancées chaque année), hors cas découlant de l’accident géothermique de Lochwiller. Plusieurs procédures d’expropriations sont d’ores et déjà en cours et nécessiteront des crédits en 2021. Par ailleurs, le rapport du CGE et du CGEDD relatif à l’accident de Lochwiller recommande fortement d’exproprier ou d’acquérir à l’amiable une vingtaine de propriétés, dont certaines ont déjà été indemnisées pour tout ou partie par le fonds de garantie assurances obligatoires de dommages (FGAO), afin de couper les arrivées d’eau dans cette zone, en parallèle de la réalisation des pompages mis en place par le DPSM, pour faire cesser les dommages. Les habitants attendant de trouver ou de se faire construire un nouveau logement, ces acquisitions s’échelonneront sur les prochaines années.
 
 <!-- p. 321 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 321 -->
 
 <!-- tableau id=p321-t150 pages=321 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -11269,7 +10966,6 @@ Acteur essentiel de la transition énergétique et environnementale, l’ADEME p
 Depuis la loi de finances pour 2018, les actions de l’agence sont financées par une dotation budgétaire du programme 181. Ce choix permet de construire une trajectoire budgétaire crédible pour l’ADEME, propre à assurer le financement des reste-à-payer issus des engagements antérieurs et à maintenir l’action de l’agence à un niveau élevé en faveur de la transition écologique et solidaire.
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Ce mode de financement présente également l’avantage d’une plus grande souplesse en termes de trésorerie infra-annuelle ainsi qu’une meilleure lisibilité du budget général et des dépenses publiques afférentes aux politiques publiques dont chaque ministre est chargé de rendre compte au Parlement.
 
@@ -11316,7 +11012,6 @@ L’INERIS intervient sur plusieurs des domaines de compétence de sa tutelle en
 L’INERIS contribue également à la réalisation de la recherche sur l’évaluation et la prévention des risques technologiques et des pollutions, au titre du Programme 190 «recherche dans les domaines de l’énergie, du développement et de l’aménagement durables ».
 
 <!-- p. 323 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 323 -->
 
 <!-- tableau id=p323-t150 pages=323 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -11365,7 +11060,6 @@ Des éléments de justification complémentaires figurent dans la partie « Op�
 <!-- /tableau -->
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 À compter de 2021, le Fonds de prévention des risques naturels (FPRNM), jusqu’alors géré de manière extra-budgétaire, est budgétisé sur le programme 181. Les crédits sont regroupés au sein d’une nouvelle action 14 intitulée « Fonds de prévention des risques naturels ». Ses ressources plafonnées jusqu’alors à 131,5 M€ (hors frais d’assiette) sont portées à 205 M€ en PLF 2021.
 
@@ -11407,7 +11101,6 @@ Les textes législatifs qui encadrent le FPRNM, définissent les dépenses élig
 <!-- /tableau -->
 
 <!-- p. 325 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 325 -->
 
 Les crédits de paiement correspondants permettront de couvrir une partie de ces nouveaux engagements mais également des engagements pris par le fonds jusqu’au 31 décembre 2020,  et non encore soldés, qui feront l’objet d’une reprise dans les outils budgétaires et comptables de l’État.
 
@@ -11453,7 +11146,6 @@ Ces crédits prévus sont dédiés aux opérations de renforcement parasismique 
 Ces crédits permettent de financer les mesures annexes (démolitions, diagnostics, mise en sécurité…) des parcelles acquises par l’État au titre des mesures de délocalisation de biens situés en zone à risque et menaçant gravement les vies humaines (les frais liés à l’achat du bien sont comptabilisés parmi les dépenses d’investissement).
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p326-t170 pages=326 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -11499,7 +11191,6 @@ La programmation pour les opérations réalisées par l’État repose sur l’a
 Les crédits prévus sont dédiés au financement des études et travaux de réduction de la vulnérabilité pour les biens des particuliers imposés par un PPRN approuvé ou identifiés par un diagnostic dans le cadre d’un PAPI.
 
 <!-- p. 327 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 327 -->
 
 Ce dispositif de financement est destiné à inciter à la mise en œuvre des mesures nécessaires pour réduire la vulnérabilité des personnes et des biens dont la situation, au regard des risques encourus, n’appelle pas de mesure de protection collective ou de délocalisation préventive ou qui ne sont pas éligibles au financement d’une telle mesure.
 
@@ -11542,7 +11233,6 @@ Les crédits sont dédiés aux acquisitions amiables, expropriations, mesures an
 Les crédits sont consacrés au financement des opérations de confortement parasismiques des services départementaux d’incendies et de secours (SDIS) et bâtiments rattachés ainsi qu’aux logements sociaux aux Antilles. Ces opérations s’inscrivent dans le cadre du Plan Séisme Antilles.
 
 <!-- p. 328 -->
-<!-- entete-page: 328 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -11583,7 +11273,6 @@ Les financements apportés par ce programme aux opérateurs sont décrits dans l
 - ANSES : actions relevant du troisième Plan national santé environnement (PNSE) : air intérieur, nanomatériaux, radiofréquences, amiante, perturbateurs endocriniens, bruit, OGM ; expertise pour les règlements REACH et CLP et évaluation des demandes d’AMM de produits biocides ; mise en œuvre de stratégies et plans gouvernementaux (par exemple, la deuxième Stratégie nationale sur les perturbateurs endocriniens) ;
 
 <!-- p. 329 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 329 -->
 
 - CEREMA : financement des développements du logiciel Plamade permettra une réalisation plus rapide et automatisée des cartes de bruit demandées par la directive européenne sur le bruit dans l'environnement ; le financement 2021 sera déterminé en gestion ;
 
@@ -11613,7 +11302,6 @@ Les financements apportés par ce programme aux opérateurs sont décrits dans l
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 330 -->
-<!-- entete-page: 330 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p330-t140 pages=330 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
@@ -11635,7 +11323,6 @@ Les financements apportés par ce programme aux opérateurs sont décrits dans l
 La correction technique de + 27 ETPT sur le plafond d'emplois de l'ADEME correspond à la création, dès 2020, d'une instance de régulation des filières à responsabilité élargie des producteurs à l'ADEME, tel que prévu par la loi relative à la lutte contre le gaspillage et à l'économie.
 
 <!-- p. 331 -->
-<!-- entete-page: PLF 2021 OPÉRATEURS Prévention des risques Programme n° 181 331 -->
 
 ## OPÉRATEURS
 
@@ -11668,7 +11355,6 @@ Ces niveaux de financement permettent de rendre compatible le paiement des reste
 En outre, l’Ademe, en tant qu’opérateur central en matière de transition énergétique et de soutien à l’économie circulaire, pourra se voir confier la gestion de plusieurs dispositifs exceptionnels mis en place dans le cadre du plan de relance.
 
 <!-- p. 332 -->
-<!-- entete-page: 332 Prévention des risques Programme n° 181 OPÉRATEURS PLF 2021 -->
 
 <!-- tableau id=p332-t150 pages=332 -->
 - **Titre** : FINANCEMENT DE L'ÉTAT
@@ -11708,7 +11394,6 @@ La réorientation progressive du programme, passant d’un soutien à la gestion
 - le soutien à la prévention des déchets et l’animation des territoires à hauteur de 40 M€, une priorité des politiques publiques dans ce domaine ;
 
 <!-- p. 333 -->
-<!-- entete-page: PLF 2021 OPÉRATEURS Prévention des risques Programme n° 181 333 -->
 
 - le soutien aux investissements publics et privés, à hauteur de près de 51 M€ (+ 10 M€ /2018) pour le tri, le recyclage et la valorisation des déchets ménagers, industriels et du BTP, permettant de dépasser l’objectif de valorisation tri recyclage à 800 000 t/an avec 1 136 000 t/an ;
 
@@ -11739,7 +11424,6 @@ Par ailleurs, l’agence assure un soutien à la reconversion de friches urbaine
 Ces accompagnements se sont adaptés à la maturité des collectivités à l’intégration de nos thématiques « énergie », « climat » et « économie circulaire » dans leur politique territoriale.
 
 <!-- p. 334 -->
-<!-- entete-page: 334 Prévention des risques Programme n° 181 OPÉRATEURS PLF 2021 -->
 
 Elle s’appuie majoritairement pour cela sur des contrats d’objectifs où l’aide est versée au vu des résultats, qui s’adaptent aux thématiques et à l’ambition de la collectivité.
 
@@ -11777,7 +11461,6 @@ En 2021, l’ADEME concentrera son action sur les territoires en contentieux au 
 L'évolution des effectifs de l'agence intègre un ajustement technique du plafond d'emplois à hauteur de + 27 ETPT pour tenir compte de la création dès 2020 d'une instance de régulation des filières à responsabilité élargie des producteurs, tel que prévu par la loi relative à la lutte contre le gaspillage et à l'économie circulaire. Pour le reste, les effectifs sous plafond de l'établissement poursuivent leur évolution conformément au schéma d'emplois (- 18 ETPT en 2021). Enfin, une augmentation du nombre d'emplois hors plafond est également prévue en 2021.
 
 <!-- p. 335 -->
-<!-- entete-page: PLF 2021 OPÉRATEURS Prévention des risques Programme n° 181 335 -->
 
 ### GEODERIS
 
@@ -11827,7 +11510,6 @@ La baisse des missions « historiques » (risque d’effondrement, études d’a
 <!-- /tableau -->
 
 <!-- p. 336 -->
-<!-- entete-page: 336 Prévention des risques Programme n° 181 OPÉRATEURS PLF 2021 -->
 
 L'écart entre les montants de subvention pour charges de service public (SCSP) présentés dans le tableau de Financement de l'État et les comptes de l'opérateur s'explique notamment par la mise en réserve.
 
@@ -11868,7 +11550,6 @@ Au titre du programme 174 « énergie, climat et après-mines », les activit�
 Au titre du programme 190 « recherche dans les domaines de l’énergie, du développement et de l’aménagement durables », l'Ineris contribue à la réalisation de la recherche sur l’évaluation et la prévention des risques technologiques et des pollutions.
 
 <!-- p. 337 -->
-<!-- entete-page: PLF 2021 OPÉRATEURS Prévention des risques Programme n° 181 337 -->
 
 ### Gouvernance et pilotage stratégique
 
@@ -11935,7 +11616,6 @@ Dans le cadre des orientations du nouveau COP, l’Institut envisage de structur
 - Ecotoxicologie et biodiversité
 
 <!-- p. 338 -->
-<!-- entete-page: 338 Prévention des risques Programme n° 181 OPÉRATEURS PLF 2021 -->
 
 L’Institut souhaite par ailleurs renforcer ses actions d’ouverture à la société et ses activités de veille, notamment prospective, sur les risques émergents.
 
@@ -11981,7 +11661,6 @@ La nouvelle action 13 du programme 181 « INERIS », qui regroupe désormais t
 - Evaluation des impacts sanitaires des installations, sites pollués et zones sensibles ; évaluation et diffusion des modes « Meilleures Technologies Disponibles » au travers notamment des BREF ; évaluation des filières de valorisation et de traitement des déchets ; évaluation des risques et impacts liés aux installations d’élevages, notamment intensifs ;
 
 <!-- p. 339 -->
-<!-- entete-page: PLF 2021 OPÉRATEURS Prévention des risques Programme n° 181 339 -->
 
 - Connaissance et évaluation des risques accidentels liés aux atmosphères explosibles, aux matériaux énergétiques et autres produits dangereux, aux procédés et installations fixes et mobiles (i.e. transports de matières dangereuses) ; modélisation et quantification des phénomènes accidentels ; dispositions techniques et organisationnelles de prévention des risques ; analyse du vieillissement des installations ; transmission des savoirs (site Aida d’information réglementaire relative au droit de l’environnement industriel, développé à la demande du ministère en charge de l’écologie) ; appui à la mise en œuvre de la politique de prévention des risques à l’échelle d’un territoire, en particulier au travers des « outils PPRT » ;
 
@@ -12024,7 +11703,6 @@ L’activité de recherche est articulée autour des cinq objectifs suivants :
 - Développer les connaissances sur la sécurité, l’impact et l’efficacité environnementale des innovations technologiques nécessaires à la transition énergétique et au développement de l’économie circulaire ;
 
 <!-- p. 340 -->
-<!-- entete-page: 340 Prévention des risques Programme n° 181 OPÉRATEURS PLF 2021 -->
 
 - Sécuriser l’innovation en enrichissant, dès les premiers signaux, les connaissances sur les questions émergentes ;
 
@@ -12061,7 +11739,6 @@ Le schéma d’emplois de l’Ineris s’établit à -13 ETP en 2021, soit un pl
 ### MINISTRE CONCERNÉE : BARBARA POMPILI, MINISTRE DE LA TRANSITION ÉCOLOGIQUE
 
 <!-- p. 342 -->
-<!-- entete-page: 342 Énergie climat et après-mines Programme n° 174 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -12100,7 +11777,6 @@ Le programme soutient les évolutions vers un parc automobile moins émetteur de
 L’année 2021 verra aboutir la transformation complète du crédit d’impôt pour la transition énergétique (CITE) en prime, dite « MaPrimeRénov’ », distribuée par l’Agence nationale de l’habitat (ANAH) et lancée en janvier 2020. Avec cette prime, les ménages éligibles, propriétaires occupants du parc privé ont accès à un soutien plus direct et lisible que les crédits d’impôts existant précédemment, avec un financement durant l’année de réalisation des travaux et sous conditions de ressources. Le plan de relance prévoit d’ouvrir de manière exceptionnelle, pour les deux ans de sa mise en œuvre, cette prime à de nouveaux bénéficiaires : les ménages appartenant aux deux derniers déciles de revenu, non éligibles au dispositif de droit commun, ainsi que les copropriétés et les propriétaires bailleurs. Le budget de
 
 <!-- p. 343 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE Énergie climat et après-mines Programme n° 174 343 -->
 
 MaPrimeRénov’ est augmenté de 2 Md€ cumulé sur 2021-2022, à destination en particulier des travaux de rénovation globale et en ciblant davantage les « passoires thermiques ». Les crédits afférents sont détaillés dans le projet annuel de performances de la mission Relance.
 
@@ -12137,7 +11813,6 @@ En matière de lutte contre l’effet de serre, les actions seront centrées sur
 Les travaux de rapportage liés aux obligations européennes et internationales de la France (Convention cadre des Nations-Unies sur les changements climatiques - CCNUCC, Protocole de Kyoto, Commission européenne) ainsi que les études d’évaluation des politiques de lutte contre le changement climatique se poursuivront également pour appuyer et consolider la position française dans le cadre de la coordination européenne relative à la mise en œuvre de l’accord de Paris, ratifié par la France le 15 juin 2016. Diverses actions spécifiques (études d’impacts socio-économiques, organisation d’ateliers, etc.) seront également menées, afin d’appuyer les positions défendues par la
 
 <!-- p. 344 -->
-<!-- entete-page: 344 Énergie climat et après-mines Programme n° 174 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 France sur le rehaussement de l’ambition climatique européenne, sur sa stratégie de long terme, sur la mise en place d’un prix-plancher du carbone ou d’un mécanisme d’inclusion du carbone aux frontières de l’UE.
 
@@ -12173,7 +11848,6 @@ Des opérateurs interviennent également dans la mise en œuvre du programme 174
 <!-- /tableau -->
 
 <!-- p. 345 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Énergie climat et après-mines Programme n° 174 345 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -12210,7 +11884,6 @@ Il est à noter que les prévisions ne prennent pas en compte, à ce stade, l'ef
 La maîtrise de la consommation d’énergie et le développement des énergies renouvelables font partie des priorités de la politique énergétique, réaffirmées dans la loi n° 2015-992 du 17 août 2015 relative à la transition énergétique pour la croissance verte (LTECV) et la loi n° 2019-1147 du 8 novembre 2019 relative à l'énergie et au climat.
 
 <!-- p. 346 -->
-<!-- entete-page: 346 Énergie climat et après-mines Programme n° 174 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Les objectifs de la France visent à réduire la consommation d’énergie finale de 20 % d’ici 2030 et de 50 % d’ici 2050, et à porter en parallèle la part des énergies renouvelables à 23 % de la consommation finale d’énergie en 2020 et à 33 % en 2030, tout en veillant à la diversification des sources d’approvisionnement.
 
@@ -12250,7 +11923,6 @@ Ces résultats sont obtenus à un coût pour les finances publiques qui peut êt
 Malgré ce succès, seulement 21,3 % de la chaleur consommée en 2019 était d’origine renouvelable, alors que l’objectif est de 23 % pour 2020.
 
 <!-- p. 347 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Énergie climat et après-mines Programme n° 174 347 -->
 
 Pour l'instant, le coût (en €) de la tep produite reste contenu pour l’ensemble des filières du fonds chaleur, en raison des gains d’efficience déjà réalisés. Avec le temps, les projets sont plus difficiles à monter, plus petits et/ou plus complexes, ce qui laisse penser qu’une augmentation progressive de ce coût unitaire sera observée. Le niveau de contribution climat-énergie (CCE) joue aussi un rôle direct et important sur ce coût unitaire.
 
@@ -12279,7 +11951,6 @@ La loi n° 2015-992 du 17 août 2015 relative à la transition énergétique pou
 La France contribue à l’objectif de réduction de 20 % des émissions de gaz à effet de serre de l’Union européenne à l’horizon 2020 par rapport à 1990. Dans ce cadre, les installations les plus émettrices de gaz à effet de serre (essentiellement des installations industrielles et des unités de production d’électricité) sont regroupées au sein d’un système d’échanges de quotas d’émissions (ETS) dont le plafond d'émissions a diminué de 21 % entre 2005 et 2020.
 
 <!-- p. 348 -->
-<!-- entete-page: 348 Énergie climat et après-mines Programme n° 174 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 L’aviation pour les vols intra-européens est également incluse dans cet ensemble. Les autres secteurs (notamment le résidentiel-tertiaire, l’agriculture et le reste des transports) relèvent d’une décision communautaire de partage de l’effort entre les États membres (ESD).
 
@@ -12324,7 +11995,6 @@ Mode de calcul :
 - Pour les prévisions 2020, 2021 et 2022, les émissions totales annuelles (ESD+ETS) sont les projections d’émissions réalisées dans le cadre de la mise à jour de la Stratégie nationale bas carbone (SNBC) compte-tenu des mesures supplémentaires qui seront adoptées. Ces émissions sont, hors secteur UTCATF, respectivement de 443 Mt CO2 e, 436 Mt CO2 e et 423 Mt CO2 e. Les prévisions d’émissions par habitant incluant le bilan net des puits et sources sont calées après prise en compte de la séquestration de carbone des forêts et des sols (chiffres également issus des projections d’émissions : respectivement, 39 Mt CO2 e en 2020 et également en 2021, et 38 Mt CO2 e pour 2022), en divisant les valeurs d’émissions par le nombre d’habitants au 1er janvier 2020 (67,064 millions habitants) en 2019. La différence entre la prévision du PAP 2018 et du PAP 2019 pour l’année 2019 vient de projections différentes pour la population.
 
 <!-- p. 349 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Énergie climat et après-mines Programme n° 174 349 -->
 
 - Les émissions prises en compte au titre de l’ETS comprennent les émissions des installations fixes et de l’aviation (vols intracommunautaires dont les émissions sont attribuées à la France). Du fait de son fonctionnement européen, l’ETS ne fixe pas d’objectif par pays. Pour les prévisions, il a été estimé que la proportion des émissions 2017 relevant de l’ETS restait constante pour les années ultérieures.
 
@@ -12365,7 +12035,6 @@ Source des données  : Agence de services et de paiement (ASP), Direction gén�
 Mode de calcul  : Ratio entre le nombre de chèque utilisés (données fournies par l’ASP, en charge du traitement des dossiers de demande d’aide) et le nombre de bénéficiaire du chèque énergie (liste des bénéficiaires établie par la DGFiP).
 
 <!-- p. 350 -->
-<!-- entete-page: 350 Énergie climat et après-mines Programme n° 174 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -12378,7 +12047,6 @@ Les taux d’usage sont amenés à évoluer progressivement à la hausse pour te
 Ce taux est ainsi majoré d’environ sept points pour 2020, par rapport à la réalisation de 2019, et de d’un point supplémentaire en 2021 et 2023 par rapport à 2020.
 
 <!-- p. 351 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Énergie climat et après-mines Programme n° 174 351 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -12413,7 +12081,6 @@ Ce taux est ainsi majoré d’environ sept points pour 2020, par rapport à la r
 <!-- /tableau -->
 
 <!-- p. 352 -->
-<!-- entete-page: 352 Énergie climat et après-mines Programme n° 174 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -12446,7 +12113,6 @@ Ce taux est ainsi majoré d’environ sept points pour 2020, par rapport à la r
 <!-- /tableau -->
 
 <!-- p. 353 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Énergie climat et après-mines Programme n° 174 353 -->
 
 <!-- tableau id=p353-t226 pages=353 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -12465,7 +12131,6 @@ Ce taux est ainsi majoré d’environ sept points pour 2020, par rapport à la r
 <!-- /tableau -->
 
 <!-- p. 354 -->
-<!-- entete-page: 354 Énergie climat et après-mines Programme n° 174 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -12519,10 +12184,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 357 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Énergie climat et après-mines Programme n° 174 357 -->
 
 <!-- p. 358 -->
-<!-- entete-page: 358 Énergie climat et après-mines Programme n° 174 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- tableau id=p358-t150 pages=358 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (3)
@@ -12548,7 +12211,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 359 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Énergie climat et après-mines Programme n° 174 359 -->
 
 <!-- tableau id=p359-t150 pages=359 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (3)
@@ -12563,7 +12225,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 360 -->
-<!-- entete-page: 360 Énergie climat et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -12596,7 +12257,6 @@ La maquette du programme 174 a évolué afin de prendre en compte la prise en ch
 De la même façon, la sous-action consacrée aux études techniques, financières et juridiques préalables aux lancements d’appels d’offre relatifs aux éoliennes en mer, intégrée jusqu’en 2020 au programme 764 du CAS « Transition énergétique » est désormais transférée au programme 174. L'action consacrée au développement des interconnexions, actuellement portée par le programme 764 est intègrée à l'action 1 "Politique de l'énergie" du programme 174.
 
 <!-- p. 361 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Énergie climat et après-mines Programme n° 174 361 -->
 
 <!-- tableau id=p361-t204 pages=361 -->
 - **Titre** : TRANSFERTS EN CRÉDITS
@@ -12622,7 +12282,6 @@ De la même façon, la sous-action consacrée aux études techniques, financièr
 A compter du 1er  janvier 2021, le crédit d’impôt pour la transition énergétique est intégralement transformé en prime budgétée sur l'action 2 du programme 174. La mesure de périmètre liée à cette transformation s’établit à 350  M€ en 2021.
 
 <!-- p. 362 -->
-<!-- entete-page: 362 Énergie climat et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -12640,7 +12299,6 @@ A compter du 1er  janvier 2021, le crédit d’impôt pour la transition énerg
 La contractualisation de 9 M€ au titre des CPER 2015-2020 porte sur la subvention versée par l’État à Airparif, association agréée de surveillance de la qualité de l’air (AASQA) pour la région Île-de-France.
 
 <!-- p. 363 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Énergie climat et après-mines Programme n° 174 363 -->
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -12677,7 +12335,6 @@ La ventilation des CP demandés pour couvrir les engagements non couverts par de
 De plus, un taux de chute a été appliqué pour les campagnes du chèque énergie 2019 et 2020 réduisant le montant des engagements non couverts de 204 M€.
 
 <!-- p. 364 -->
-<!-- entete-page: 364 Énergie climat et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -12716,7 +12373,6 @@ Les moyens de la politique de l’énergie s’appuient sur la DGEC ainsi que su
 Les dépenses de fonctionnement de l’action « Politique de l’énergie » regroupent des dépenses de fonctionnement autres que de personnel (sécurisation des barrages, frais de débats public, contentieux et les études liées aux projets éoliens en mer) et une subvention pour charges de service public (ANDRA). Les dépenses d’intervention correspondent quant à elles principalement à des transferts aux autres collectivités (coopération internationale, CLIS de Bure, Fonds interconnexions, Médiateur de l'énergie), à l'exception des dépenses de revitalisation des territoires (transferts aux collectivités territoriales).
 
 <!-- p. 365 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Énergie climat et après-mines Programme n° 174 365 -->
 
 ### L’Agence nationale pour la gestion des déchets radioactifs (ANDRA) : 2,63 M€ en AE et en CP
 
@@ -12753,7 +12409,6 @@ Cette ligne finance les études de la DGEC dans le domaine de l’énergie. A co
 Par ailleurs, les éventuels contentieux résultant des procédures d’appels d’offres mises en œuvre dans le cadre du soutien aux énergies renouvelables relèvent également de cette ligne de dépense.
 
 <!-- p. 366 -->
-<!-- entete-page: 366 Énergie climat et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Le fonds d’interconnexion : 21 M€ en AE et en CP
 
@@ -12792,7 +12447,6 @@ A l'image de ce qui a été engagé pour Fessenheim, le fonds charbon permet de 
 Cette mesure nouvelle est la traduction d'une autre disposition de l’article 12 de la loi n° 2019-1147 relative à l’énergie et au climat du 8 novembre 2019, qui a habilité le Gouvernement à prendre une ordonnance relative à l'accompagnement social des salariés dont l'emploi est supprimé.
 
 <!-- p. 367 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Énergie climat et après-mines Programme n° 174 367 -->
 
 Cet accompagnement s'adresse à trois types de publics : les salariés des centrales à charbon dont les employeurs mettent en œuvre un plan de sauvegarde de l’emploi assortis de congés de reclassement, les salariés des ports chargés de la manutention du charbon et enfin, dans une moindre mesure, les salariés de l’ensemble de la chaîne de sous-traitance. En ce qui concerne les deux premières catégories de salariés citées, l’État met en place un dispositif d’accompagnement spécifique au travers notamment du financement d’un congé ad hoc, d’une durée maximale de 30 mois, permettant de donner aux salariés concernés le temps nécessaire pour retrouver un emploi, sans obérer leurs droits à chômage et de bénéficier d’une cellule d’accompagnement au retour à l’emploi. Pour les salariés des sous-traitants, l’État financera une cellule d’accompagnement par anticipation à la perte d’emploi.
 
@@ -12836,7 +12490,6 @@ Avec cette prime, les ménages propriétaires du parc privé auront accès à un
 La loi du 17 août 2015 relative à la transition énergétique pour la croissance verte a instauré le chèque énergie. Il s’agit d’un titre spécial de paiement permettant aux ménages dont le revenu fiscal de référence est, compte tenu de la composition du ménage, inférieur à un plafond, d’acquitter notamment tout ou partie du montant des dépenses d’énergie relatives à leur logement.
 
 <!-- p. 368 -->
-<!-- entete-page: 368 Énergie climat et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Le chèque énergie remplace depuis le 1er janvier 2018 les tarifs sociaux de l’électricité et du gaz (TPN et TSS). Sa gestion est confiée à l’Agence de Services et de Paiement (ASP), en application de l’article L. 124-1 du code de l’énergie.
 
@@ -12882,7 +12535,6 @@ La gestion des deux dispositifs est confiée à lAgence de services et de paieme
 Les dépenses de cette action sont essentiellement des dépenses d’intervention (transferts aux ménages).
 
 <!-- p. 369 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Énergie climat et après-mines Programme n° 174 369 -->
 
 ### Prime à la conversion : 128 M€ en AE et en CP
 
@@ -12921,7 +12573,6 @@ Les prévisions d’augmentation des ventes de véhicules électriques par rappo
 Le plan de relance renforcera par ailleurs les moyens dédiés au bonus automobile afin de soutenir sur la période 2021-2022 la demande en véhicules propres et accélérer le verdissement du parc automobile. Les dépenses supplémentaires au titre du plan de relance sont précisées dans le projet annuel de performances de la mission dédiée.
 
 <!-- p. 370 -->
-<!-- entete-page: 370 Énergie climat et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ACTION 12,4 %
 
@@ -12959,7 +12610,6 @@ L’action finance enfin le paiement des contentieux dits sociaux de Charbonnage
 Les dépenses de l’action « Gestion économique et sociale de l’après-mines » regroupent la subvention pour charges de service public versée à l’ANGDM et une majorité de dépenses correspondant à des transferts aux ménages (prestations versées par l’ANGDM, par la CANSSM et par la Caisse nationale des industries électriques et gazières ainsi que le coût des contentieux ), à l'exception de la ligne relative aux Mines de potasse d'Alsace (transferts aux entreprises).
 
 <!-- p. 371 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Énergie climat et après-mines Programme n° 174 371 -->
 
 ### PRESTATIONS SERVIES PAR L’ANGDM (12,63 M€ EN AE ET EN CP DE SUBVENTION POUR CHARGES DE SERVICE PUBLIC ET 257,07 M€ EN AE ET EN CP DE DÉPENSES D’INTERVENTION)
 
@@ -12996,7 +12646,6 @@ Les droits des mineurs qui relèvent du régime spécial de sécurité sociale s
 - Mines de potasse d’Alsace (MDPA) : la fermeture des MDPA a conduit cette entreprise à mettre en place un plan social le 22 mai 1997. Ce plan prévoit des dispositifs de reconversions et des mesures d’âge. Dans ce dernier cas, des retraites anticipées et des cessations anticipées d’activité sont prévues. L’État rembourse à la CANSSM les dépenses de pensions anticipées de base et les indemnités conventionnelles de cessation anticipée d’activité, les autres prestations étant prises en charge par l’ANGDM ;
 
 <!-- p. 372 -->
-<!-- entete-page: 372 Énergie climat et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - Mines de Salsigne : le plan social a été mis en œuvre à compter du 1er juillet 2004. Les mesures d’âge prises en charge par l’État et servies par la Caisse des dépôts et consignations pour le compte de la CANSSM concernent des pensions de retraite anticipée, des indemnités conventionnelles de cessation anticipée d’activité et des compléments temporaires de carrière mixte.
 
@@ -13021,7 +12670,6 @@ Sur cette base, l’exploitant a déposé auprès du préfet, en janvier 2015, u
 Le déstockage des déchets mercuriels et des déchets phytosanitaires (zirame) a pris fin en novembre 2017. 95  % des déchets de mercures ont été déstockés. Afin d’éclairer le gouvernement, le bureau de recherche géologique et minière
 
 <!-- p. 373 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Énergie climat et après-mines Programme n° 174 373 -->
 
 (BRGM) a été missionné en avril 2018 pour expertiser le délai et les conditions d’un déstockage supplémentaire hors bloc incendié.
 
@@ -13059,7 +12707,6 @@ Les objectifs de l’action sont organisés autour de cinq axes stratégiques af
 - mobiliser l’ensemble des outils réglementaires et incitatifs afin de réduire les émissions de polluants atmosphériques, notamment les particules et les oxydes d’azote pour lesquels les normes réglementaires dans l’air ne sont pas respectées.
 
 <!-- p. 374 -->
-<!-- entete-page: 374 Énergie climat et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Concernant la sécurité et l’émission des véhicules, l’action recouvre l’élaboration des textes réglementaires relatifs aux véhicules et à leur immatriculation, l’encadrement des opérateurs du contrôle technique périodique et la fonction d’autorité compétente pour la délivrance des réceptions communautaires ou nationales des véhicules et de leurs équipements.
 
@@ -13096,7 +12743,6 @@ Par ailleurs, cette ligne subventionne, dans un cadre pluriannuel, l’associati
 En matière d’adaptation aux effets du changement climatique, il s'agit en premier lieu de coordonner la mise en œuvre de l'ensemble des actions inscrites au plan national d’adaptation au changement climatique (PNACC-2). Ces actions se font par l’intermédiaire de l’observatoire national sur les effets du réchauffement climatique (ONERC), qui assure également la fonction de point focal national du GIEC. Parmi les priorités du plan figurent l’articulation optimale des actions d’adaptation entre l’État et les collectivités territoriales avec une attention particulière portée à l’outre-mer, le traitement optimal de la dimension internationale et transfrontalière de l’adaptation et la promotion des solutions d’adaptation fondées sur la nature.
 
 <!-- p. 375 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Énergie climat et après-mines Programme n° 174 375 -->
 
 ### Engagement internationaux (0,5 M€ en AE et en CP)
 
@@ -13123,7 +12769,6 @@ La mise en œuvre du PRÉPA permettra de limiter fortement les dépassements des
 Plusieurs actions du PREPA sont d’ores déjà engagées, par exemple dans le secteur industriel (textes réglementaires pour les installations moyennes de combustion renforcés), les transports (déploiement des certificats «  qualité de l’air », travaux lancés pour réduire les émissions liées aux navires, primes à la conversion, évolution des conditions d’homologation des véhicules, etc.) et le résidentiel (fonds air bois de l’ADEME, etc).
 
 <!-- p. 376 -->
-<!-- entete-page: 376 Énergie climat et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 D’autres actions relatives à la qualité de l’air sont également financées :
 
@@ -13162,7 +12807,6 @@ Créé en 1991, le LCSQA est un groupement d'intérêt scientifique constitué d
 - assurer la coordination, l’animation et le suivi du dispositif national de surveillance de la qualité de l’air dans le respect des exigences européennes et assurer la valorisation des données au service de la mise en œuvre des politiques publiques en faveur de la qualité de l’air.
 
 <!-- p. 377 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Énergie climat et après-mines Programme n° 174 377 -->
 
 Le programme de travail annuel du LCSQA est fixé en cohérence avec les priorités du plan national de surveillance de la qualité de l’air sur 2016-2021 et conformément au contrat de performance établi avec la DGEC.
 
@@ -13199,7 +12843,6 @@ Cette ligne budgétaire permet également de financer les missions de la fédér
 Compte-tenu de la crise sanitaire de 2019, le modèle de financement tri-partite des AASQA (État, collectivités, entreprises) a été considérablement fragilisé, de nombreux dons de TGAP n'ayant pas pu être versés du fait des difficultés rencontrées par les entreprises dont l'apport représente 50 % des ressources des associations. De plus, des besoins supplémentaires, en particulier d'investissement apparaissent, pour répondre à de nouveaux objectifs (surveillance de nouveaux polluants, par exemple). Il a donc été décidé de verser à titre exceptionnel en 2021 une subvention complémentaire d'un montant total de 14 M€ pour l'ensemble des AASQA, soit un montant total de 32 M€.
 
 <!-- p. 378 -->
-<!-- entete-page: 378 Énergie climat et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ÉTUDES ET ESSAIS VÉHICULES : 0,58 M€ EN AE ET EN CP
 
@@ -13230,7 +12873,6 @@ A l’occasion de la nouvelle procédure de marché lancée en 2018 pour la pér
 Dans le cadre du nouveau marché, les nouvelles régions administratives ont été regroupées en 5 macro-régions suffisamment homogènes, avec des volumes de ventes et des modes d’approvisionnement comparables.
 
 <!-- p. 379 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Énergie climat et après-mines Programme n° 174 379 -->
 
 ### CENTRE INTERPROFESSIONNEL D’ÉTUDE DE LA POLLUTION ATMOSPHÉRIQUE (CITEPA) : 1,4 M€ EN AE ET EN CP
 
@@ -13282,7 +12924,6 @@ Un marché de formation continue des agents du réseau des DREAL en charge des a
 La DGEC a besoin de compétences dans des domaines sectoriels très spécifiques. Dans ce cadre, elle dispose de plusieurs agents qui sont, soit mis à disposition par des organismes, notamment le CEA, soit directement recrutés sur contrat lorsque leurs règles statutaires le permettent. Cette enveloppe couvre les remboursements des mises à disposition.
 
 <!-- p. 380 -->
-<!-- entete-page: 380 Énergie climat et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Informatique métier
 
@@ -13303,7 +12944,6 @@ Ce montant couvre notamment :
 L'action « Soutien » porte également des dépenses substantielles liées à la liquidation d’astreintes dans le cadre de différents contentieux, notamment dans le domaine minier (hydrocarbures).
 
 <!-- p. 381 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Énergie climat et après-mines Programme n° 174 381 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -13341,7 +12981,6 @@ Pour l’INERIS, les transferts correspondent au financement d’études sur la 
 Les éléments relatifs à l’ANGDM, l’ANDRA et au CITEPA sont détaillés dans la partie opérateur du programme 174.
 
 <!-- p. 382 -->
-<!-- entete-page: 382 Énergie climat et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### CONSOLIDATION DES EMPLOIS
 
@@ -13378,7 +13017,6 @@ Les éléments relatifs à l’ANGDM, l’ANDRA et au CITEPA sont détaillés da
 Le schéma d’emplois s’élève à -14 ETP en 2021 dont -6 pour l’ANGDM et -8 pour l’ANDRA.
 
 <!-- p. 383 -->
-<!-- entete-page: PLF 2021 Énergie climat et après-mines OPÉRATEURS Programme n° 174 383 -->
 
 ## OPÉRATEURS
 
@@ -13417,7 +13055,6 @@ L’ANDRA est placée sous la tutelle des ministères chargés de l'énergie, de
 Ses priorités stratégiques sont pour l’essentiel transverses à l’organisation managériale de l’ANDRA et conçues pour disposer d’une lisibilité au-delà de la période quinquennale du contrat. Elles sont issues d’une démarche de construction collective menée avec l’encadrement de l’agence et partagée en interne avec l’ensemble du personnel. Elle s’est enrichie d’une écoute des parties prenantes externes : producteurs, évaluateurs, partenaires et ONG.
 
 <!-- p. 384 -->
-<!-- entete-page: 384 Énergie climat et après-mines Programme n° 174 OPÉRATEURS PLF 2021 -->
 
 La première priorité stratégique – conduire la transformation de l’agence – est à la fois un préalable et un accompagnement pour la réussite des 5 autres :
 
@@ -13459,7 +13096,6 @@ Pour 2020, la subvention pour charge de service public de l’ANDRA est fixée �
 - la contribution spéciale pour la gestion des déchets radioactifs – dite « Conception » – instaurée par l'article 58 de la loi de finances rectificative du 29 décembre 2013 et versée par les exploitants d’installations nucléaires de base : elle est dédiée au financement des études de conception industrielle et des travaux préliminaires de Cigéo ; non plafonnée, son montant est estimé à 148 M€ en 2020.
 
 <!-- p. 385 -->
-<!-- entete-page: PLF 2021 Énergie climat et après-mines OPÉRATEURS Programme n° 174 385 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -13496,7 +13132,6 @@ Enfin, l’ANGDM assume les obligations de l’employeur pour les 56 anciens sal
 L'agence est placée sous la double tutelle du ministre chargé des mines et du ministre chargé du budget. Son conseil d'administration comprend, outre son Président, un représentant du ministre chargé des mines, un représentant du ministre chargé du budget, un représentant du ministre chargé de la sécurité sociale, un représentant du ministre chargé du logement, ainsi qu’un représentant de chacune des cinq fédérations syndicales des anciens mineurs et ardoisiers et cinq personnes désignées en raison de leur compétence en matière économique et sociale. La Direction de l’énergie dispose d’un siège de commissaire du Gouvernement.
 
 <!-- p. 386 -->
-<!-- entete-page: 386 Énergie climat et après-mines Programme n° 174 OPÉRATEURS PLF 2021 -->
 
 L’Agence assure également, depuis le 1er avril 2012, la gestion de l’action sanitaire et sociale (ASS) du régime minier de sécurité sociale. Le financement des dépenses correspondantes (prestations, masse salariale et fonctionnement) est assuré principalement par un transfert du régime minier de sécurité sociale (36,864  M€ au BI 2020). Les dépenses et les recettes afférentes à la gestion de l’ASS ne sont donc pas retracées dans les tableaux ci-après. Les effectifs correspondants (153 ETP / 153,5 ETPT au BI 2020) ne figurent pas non plus dans le tableau des emplois de l’opérateur.
 
@@ -13540,7 +13175,6 @@ La subvention pour charges de service public de 12,63 M€, avant imputation de
 Le schéma d’emplois de l’ANGDM est de -6 ETP pour 2021 ramenant le plafond d'emplois à 125 ETPT.
 
 <!-- p. 387 -->
-<!-- entete-page: PLF 2021 Énergie climat et après-mines OPÉRATEURS Programme n° 174 387 -->
 
 ### CITEPA - CENTRE INTERPROFESSIONNEL TECHNIQUE D'ÉTUDES DE LA POLLUTION ATMOSPHÉRIQUE
 
@@ -13561,7 +13195,6 @@ Le CITEPA est une association à but non lucratif (loi 1901) qui rassemble plus 
 Concernant les travaux réalisés en matière d’inventaires d’émissions pour le compte de l’État, les évolutions à venir s'inscrivent dans la continuité des travaux actuels, car la lutte contre le changement climatique est un chantier de long terme. Les activités du CITEPA découlent ainsi notamment des engagements internationaux de la France. Des développements nouveaux sont également en cours, notamment en matière d'amélioration des inventaires. En particulier, le CITEPA travaille sur une méthodologie visant à obtenir des inventaires spatialisés pour le secteur des terres. Le CITEPA contribue également à l’assistance aux pays en développement avec des actions comme le Cluster francophone, qui contribue à l’internalisation des techniques de rapportage et d’inventaire au sein des administrations de pays francophones en développement. Cette démarche permet à la France de démontrer son action en termes de construction de capacité des pays en développement, dans le cadre de ses engagements internationaux sur le climat.
 
 <!-- p. 388 -->
-<!-- entete-page: 388 Énergie climat et après-mines Programme n° 174 OPÉRATEURS PLF 2021 -->
 
 <!-- tableau id=p388-t150 pages=388 -->
 - **Titre** : FINANCEMENT DE L'ÉTAT
@@ -13615,7 +13248,6 @@ Le plafond d’emplois du CITEPA est stable et s'établit à 16 ETPT en 2021.
 ### MINISTRE CONCERNÉE : BARBARA POMPILI, MINISTRE DE LA TRANSITION ÉCOLOGIQUE
 
 <!-- p. 390 -->
-<!-- entete-page: 390 Service public de l'énergie Programme n° 345 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -13644,7 +13276,6 @@ Les obligations de service public assignées aux entreprises du secteur de l'él
 - D’autre part, cette évolution s’accompagne par ailleurs d’un recentrage du programme 345 sur les dépenses relatives au règlement des charges de service public de l’énergie et d’un transfert du programme 345 vers le programme 174 des autre dépenses. Le dispositif public de médiation dans le secteur de l’énergie, qui s’appuie sur le Médiateur national de l’énergie, est ainsi transféré vers le programme 174 à compter de 2021, tout comme les frais liés au coûts opérationnels de traitement des dossiers de contentieux relatifs à la contribution au service public de l’énergie antérieure à la réforme intervenue en 2016.
 
 <!-- p. 391 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE Service public de l'énergie Programme n° 345 391 -->
 
 - Enfin, le financement du chèque énergie, qui a remplacé depuis le 1er janvier 2018 sur l’ensemble du territoire les anciens tarifs sociaux de l’énergie, a été transféré en 2020 sur le programme 174 « Énergie, climat et après-mines ». Cependant, le programme 345 continue de financer les compensations de charges de service public de l’énergie, évaluées par la Commission de régulation de l’énergie, des entreprises des secteurs de l’électricité et du gaz concernant la protection des consommateurs en situation de précarité énergétique.
 
@@ -13673,7 +13304,6 @@ La péréquation tarifaire permet aux consommateurs des zones non interconnecté
 La cogénération au gaz naturel, qui consiste en la production simultanée d’électricité et de chaleur, fait l'objet en France de dispositifs de soutien depuis la fin des années 1990. Les installations présentent ainsi de meilleurs rendements énergétiques que les centrales électriques classiques (environ 80-90 % contre 50-55 % pour les centrales à cycle combiné au gaz (CCG), 35-40 % pour les centrales au charbon et 30-35 % pour les centrales au fioul) et contribuent de ce fait à l’amélioration de l’efficacité énergétique et à la réduction de la consommation d’énergie primaire. Cependant, afin de répondre à l’urgence climatique, il est nécessaire de limiter au maximum l’utilisation de combustibles fossiles, dont le gaz naturel fait partie. Ainsi, la Programmation pluriannuelle de l’énergie, adoptée en avril 2020, prévoit la fin du soutien à cette filière, en cohérence avec l’objectif de neutralité climatique que la France s’est fixée à l’horizon 2050.
 
 <!-- p. 392 -->
-<!-- entete-page: 392 Service public de l'énergie Programme n° 345 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 Le soutien du développement des effacements de consommation vise à disposer de moyens de flexibilité efficaces et respectueux de l’environnement pour répondre notamment à la pointe de consommation constatée en hiver, en évitant la construction de moyens de pointe émetteurs de CO2. En outre, ils contribuent à la transition énergétique et accompagnent le développement des énergies renouvelables, en apportant une réponse structurelle à l’enjeu croissant de l’intermittence de la production électrique en France et en Europe. Enfin, ils peuvent permettre des économies d’énergie qui se traduisent par des baisses de factures, notamment pour les ménages.
 
@@ -13693,7 +13323,6 @@ Enfin, les dispositions sociales pour les consommateurs mettent en œuvre des pr
 <!-- /tableau -->
 
 <!-- p. 393 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Service public de l'énergie Programme n° 345 393 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -13728,7 +13357,6 @@ Enfin, les données concernant les énergies renouvelables thermiques et l’hyd
 Les prévisions 2020 et 2021 de la production totale d’électricité se fondent sur les données internes de la direction générale de l’énergie et du climat utilisées pour l’élaboration et le suivi des programmations pluriannuelles de l’énergie (PPE). La cible pour 2023 correspond aux objectifs fixés par la Programmation pluriannuelle de l’énergie 2019 - 2028 adoptée en avril 2020.
 
 <!-- p. 394 -->
-<!-- entete-page: 394 Service public de l'énergie Programme n° 345 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### OBJECTIF
 
@@ -13759,7 +13387,6 @@ Pour l’année 2021, alors que le montant des charges à compenser en 2021 pour
 La cible pour 2023 correspond quant à elle à l’objectif mentionné à l’article 5 du décret n°  2020-456 du 21 avril 2020 relatif à la programmation pluriannuelle de l’énergie.
 
 <!-- p. 395 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Service public de l'énergie Programme n° 345 395 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -13797,7 +13424,6 @@ La cible pour 2023 correspond quant à elle à l’objectif mentionné à l’ar
 <!-- /tableau -->
 
 <!-- p. 396 -->
-<!-- entete-page: 396 Service public de l'énergie Programme n° 345 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- tableau id=p396-t136 pages=396 -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -13831,7 +13457,6 @@ La cible pour 2023 correspond quant à elle à l’objectif mentionné à l’ar
 <!-- /tableau -->
 
 <!-- p. 397 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Service public de l'énergie Programme n° 345 397 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -13866,7 +13491,6 @@ La cible pour 2023 correspond quant à elle à l’objectif mentionné à l’ar
 <!-- /tableau -->
 
 <!-- p. 398 -->
-<!-- entete-page: 398 Service public de l'énergie Programme n° 345 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- tableau id=p398-t226 pages=398 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -13882,7 +13506,6 @@ La cible pour 2023 correspond quant à elle à l’objectif mentionné à l’ar
 <!-- /tableau -->
 
 <!-- p. 399 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Service public de l'énergie Programme n° 345 399 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -13920,7 +13543,6 @@ La cible pour 2023 correspond quant à elle à l’objectif mentionné à l’ar
 <!-- /tableau -->
 
 <!-- p. 400 -->
-<!-- entete-page: 400 Service public de l'énergie Programme n° 345 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Les charges de service public de l’électricité et du gaz liées aux actions 09 à 15 ont été évaluées par la Commission de régulation de l’énergie (CRE) dans sa délibération du 15 juillet 2020 relative à l’évaluation des charges de service public de l’énergie pour 2021.
 
@@ -13949,7 +13571,6 @@ Or, une part conséquente de ces charges relève de contrats de long terme sign�
 Au 31 décembre 2019, ces engagements hors bilan sont évalués à hauteur de 108,2 milliards d'euros en euros courants (hors actualisation) dont 96,9 Md€ de soutien aux énergies renouvelables électriques, 5,5 Md€ de soutien à l’injection de biométhane et 5,8 Md€ de soutien à la cogénération au gaz naturel.
 
 <!-- p. 401 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Service public de l'énergie Programme n° 345 401 -->
 
 Le comité de gestion des charges de service public de l’électricité1 (CGCSPE), institué par la loi n° 2015-992 du 17 août 2015 relative à la transition énergétique et pour la croissance verte, a pour vocation d’éclairer les citoyens et parlementaires sur ces engagements pluriannuels. Placé auprès du ministre chargé de l’énergie, sa composition vise à garantir l’objectivité de ses évaluations incluant trois personnes qualifiées respectivement pour leurs compétences dans les domaines des énergies renouvelables, des zones non interconnectées et de la protection des consommateurs, des représentants des institutions concernées par les charges de service public de l’énergie (Cour des comptes, Commission de régulation de l’énergie, ministères chargés de l’énergie, de l’économie, du budget et des outre-mer).
 
@@ -13983,7 +13604,6 @@ Le reste à payer des engagements pris avant fin 2019 se traduit par des charges
 - décroîtront moins fortement entre 2033 et 2037 (autour de 2,5 Md€ par an entre ces deux bornes), année après laquelle les charges annuelles diminueront sous l’effet de l’arrivée à échéance des contrats éolien en mer, qui en régime permanent, auront représenté de l’ordre de 1,3 Md€ par an.
 
 <!-- p. 402 -->
-<!-- entete-page: 402 Service public de l'énergie Programme n° 345 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Source : rapport du Comité de gestion des charges de service public de l’énergie sur l’exercice 2019 (p.34) Chronique prospective à horizon 2043 des charges correspondantes aux restes à payer pour les engagements pris jusqu’à fin 2019 pour les deux scénarios de prix de marché (56  €/MWh et de 42 €/MWh en 2028) (élaboré sur la base de données CRE et MTE/DGEC)
 
@@ -14008,7 +13628,6 @@ Sont ainsi transférées du programme 764 « Soutien à la transition énergét
 [^3]: 3 https://www.ecologie.gouv.fr/sites/default/files/Avis-CGCSPE-PPE2019.pdf
 
 <!-- p. 403 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Service public de l'énergie Programme n° 345 403 -->
 
 - l’action « Soutien à l’injection de biométhane » (ancienne action 03 du programme 764) qui devient la nouvelle action 10 du programme ;
 
@@ -14032,7 +13651,6 @@ La maquette évolue également en transférant d’anciennes actions du programm
 <!-- /tableau -->
 
 <!-- p. 404 -->
-<!-- entete-page: 404 Service public de l'énergie Programme n° 345 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -14068,7 +13686,6 @@ Sur les 686,9 M€ de restes à payer au 31/12/2019, 279,9 M€ relatifs au ch
 Les 407 000 000€ restants correspondent à l'engagement des frais d’indemnisation pour la fermeture de la centrale de Fessenheim. Cet engagement sera soldé en 2020.
 
 <!-- p. 405 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Service public de l'énergie Programme n° 345 405 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -14102,7 +13719,6 @@ Ces charges se répartissent entre les principales filières suivantes, qui font
 <!-- /tableau -->
 
 <!-- p. 406 -->
-<!-- entete-page: 406 Service public de l'énergie Programme n° 345 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Sous-action
 
@@ -14137,7 +13753,6 @@ En 2021, la programmation pluriannuelle de l’énergie prévoit l’attribution
 Les charges prévisionnelles au titre de 2021 évaluées par la Commission de régulation de l’énergie dans sa délibération sur la base des prévisions des opérateurs s’élèvent à 2 901,3 M€ pour le solaire photovoltaïque.
 
 <!-- p. 407 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Service public de l'énergie Programme n° 345 407 -->
 
 ### Sous-action
 
@@ -14183,7 +13798,6 @@ La présente action vise à compenser les opérateurs de ce surcoût.
 <!-- /tableau -->
 
 <!-- p. 408 -->
-<!-- entete-page: 408 Service public de l'énergie Programme n° 345 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Sous-action
 
@@ -14215,7 +13829,6 @@ Plus précisément, les charges liées à la production d’électricité dans l
 - des surcoûts d’achat d’électricité dans le cadre de contrats conclus entre les producteurs tiers et les fournisseurs historiques, qu’ils relèvent de l’obligation d’achat (arrêtés tarifaires et appels d’offre) ou du gré à gré. Les surcoûts d’achat sont calculés comme l’écart entre le prix auquel le fournisseur historique achète l’électricité à un producteur tiers et la part production du tarif réglementé de vente.
 
 <!-- p. 409 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Service public de l'énergie Programme n° 345 409 -->
 
 Les coûts correspondants ont été évalués de façon prévisionnelle par la Commission de régulation de l’énergie à 2136,7 M€ pour l’année 2021.
 
@@ -14269,7 +13882,6 @@ Le total de cette sous-action s’élève à 1 458,2 M€ pour l’année 2021.
 <!-- /tableau -->
 
 <!-- p. 410 -->
-<!-- entete-page: 410 Service public de l'énergie Programme n° 345 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 La cogénération désigne le processus de production simultanée de chaleur et d’électricité, qui permet d’atteindre des rendements énergétiques globaux supérieurs à ceux obtenus via la production séparée de chaleur (chaudières) et d’électricité (centrales électriques). La cogénération permet ainsi de générer des économies d’énergie primaire, ce qui contribue à l’atteinte des objectifs de réduction de la consommation énergétique.
 
@@ -14311,7 +13923,6 @@ Les charges évaluées par la Commission de régulation de l’énergie au titre
 Cette dépense correspond au financement des appels d’offres prévus par l’article L 271-4 du code de l’énergie organisés à partir de 2018 et visant à développer les capacités d’effacement de consommation électrique.
 
 <!-- p. 411 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Service public de l'énergie Programme n° 345 411 -->
 
 <!-- tableau id=p411-t150 pages=411 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -14359,7 +13970,6 @@ Cette action assure le financement des dispositifs d’aide aux ménages en situ
 Les opérateurs peuvent bénéficier de la prise en charge d’une partie de leur contribution au fonds de solidarité logement. L’arrêté du 6 avril 2018 fixant le montant et la limite de compensation des contributions des fournisseurs d’électricité au fonds de solidarité pour le logement réforme les règles de compensation des fournisseurs  : celle-ci est portée à un euro par client résidentiel titulaire d’un contrat dont la puissance électrique souscrite est égale ou inférieure à 36 kVA au 1er janvier de l’année considérée, dans la limite de 90 % de leur contribution. Cette évolution vise à préserver le caractère incitatif du fonds de solidarité logement pour les fournisseurs, tout en participant à l’objectif de maîtrise des dépenses publiques.
 
 <!-- p. 412 -->
-<!-- entete-page: 412 Service public de l'énergie Programme n° 345 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Les charges prévisionnelles au titre de 2021 évaluées par la Commission de régulation de l’énergie pour les contributions aux fonds de solidarité logement s’élèvent à 23,8 M€.
 
@@ -14386,7 +13996,6 @@ Ce montant compense trois dispositifs sociaux :
 - Les protections associées au chèque énergie, qui a remplacé depuis le 1er janvier 2018 sur l’ensemble du territoire les anciens tarifs sociaux de l’énergie, et dont le financement a été transféré en 2020 sur le programme 174 « Énergie, climat et après-mines ». Le programme 345 continue de financer les compensations de charges, évaluées par la Commission de régulation de l’énergie, des fournisseurs concernant les services liés à la fourniture des bénéficiaires du chèque énergie.
 
 <!-- p. 413 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Service public de l'énergie Programme n° 345 413 -->
 
 ### ACTION 0,8 %
 
@@ -14430,7 +14039,6 @@ Les frais de service de la Caisse des dépôts et consignations sont inclus dans
 Les frais d’intermédiation sont composés également des frais de l'organisme mentionné à l'article L. 314-14 du code de l'énergie pour la mise aux enchères prévue à l'article L. 314-14-1. Ils s’élèvent pour 2021 à 581  260 € (348 400 € de frais prévisionnels pour 2021 et 232 860 € de frais réalisés en 2019).
 
 <!-- p. 414 -->
-<!-- entete-page: 414 Service public de l'énergie Programme n° 345 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Le montant total de cette sous-action représente 0,7 M€ pour l’année 2021.
 
@@ -14453,7 +14061,6 @@ Ces nouvelles dispositions n'engendrent en principe pas de dépenses nouvelles p
 ### MINISTRE CONCERNÉE : BARBARA POMPILI, MINISTRE DE LA TRANSITION ÉCOLOGIQUE
 
 <!-- p. 416 -->
-<!-- entete-page: 416 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -14486,7 +14093,6 @@ Le programme 217 porte les effectifs et la masse salariale du pôle ministériel
 Les emplois et la masse salariale correspondant aux personnels affectés dans les services ministériels ou dans les directions départementales interministérielles sont répartis entre quinze actions distinctes. 13 de ces actions, dites « miroirs » permettent d’identifier et de répartir les moyens en personnel comme s’ils étaient inscrits directement dans les programmes de politique publique correspondants, tout en offrant une gestion plus souple et optimisée du plafond d’emplois ministériels et des crédits de personnel attachés. Le regroupement sur un programme de la quasi-totalité des moyens ministériels en personnel facilite également la mise en œuvre des réformes en permettant une plus grande fluidité dans la gestion des ressources humaines. Les actions miroirs 7 à 24 et l’action 28 portent les moyens de personnel dédiés aux différentes politiques publiques du MTE et aux fonctions transverses. L’action 15 porte les moyens de personnel œuvrant pour les politiques du programme Urbanisme, territoires et aménagement de l’habitat. L’action 11 porte les moyens de personnel œuvrant aux missions du ministère de la mer.
 
 <!-- p. 417 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'écologie du développement et de la PRÉSENTATION STRATÉGIQUE mobilité durables Programme n° 217 417 -->
 
 Ce programme assure également le financement des activités « transverses » nécessaires à la mise en œuvre des politiques du pôle ministériel, et en particulier les moyens de l’administration centrale et des politiques portées par le secrétariat général (action sociale, transformation numérique du pôle ministériel, action internationale…). Les moyens de fonctionnement des directions régionales et départementales sont désormais intégrés au programme 354 « Administration territoriale de l’État ».
 
@@ -14513,7 +14119,6 @@ Les emplois et crédits des trois autorités administratives indépendantes, la 
 ### INDICATEUR 2.2 Taux d'emploi des travailleurs handicapés au sein du pôle ministériel
 
 <!-- p. 418 -->
-<!-- entete-page: 418 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -14554,7 +14159,6 @@ Concernant le fonctionnement des services, les actions de long cours déjà enta
 - accompagner les services dans la prise en compte de la stratégie nationale d’achat de véhicules à faibles émissions de gaz à effet de serre et de polluants atmosphériques (moins de 60 g de CO2 par km).
 
 <!-- p. 419 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'écologie du développement et de la OBJECTIFS ET INDICATEURS DE PERFORMANCE mobilité durables Programme n° 217 419 -->
 
 ### INDICATEUR transversal *
 
@@ -14617,7 +14221,6 @@ Source des données
 - dénominateur : informations issues du système d’information dédié à la gestion des ressources humaines, croisées avec des données d’annuaire et des outils de suivi renseignés par les services.
 
 <!-- p. 420 -->
-<!-- entete-page: 420 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -14673,7 +14276,6 @@ Sous-indicateur 1.2.1 : ratio d'entretien courant (coût d'entretien courant / m
 La prévision 2020 est révisée à la hausse, estimée à 40,79 €/m². Les postes exploitation-maintenance, nettoyage et entretien courant sont ainsi prévus respectivement à 1,67 M€, 0,9 M€ et 2,6 M€.
 
 <!-- p. 421 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'écologie du développement et de la OBJECTIFS ET INDICATEURS DE PERFORMANCE mobilité durables Programme n° 217 421 -->
 
 Le renouvellement du marché d’exploitation-maintenance (multi-techniques) pour le Pôle ministériel de Saint-Germain interviendra en 2020, ce qui pourra conduire à une variation du montant sur le poste de dépense afférent.
 
@@ -14726,7 +14328,6 @@ La prévision 2021 n’est pas encore connue. En effet, la DAE n'a pas encore d�
 Le gouvernement a annoncé lors du comité interministériel de la transformation publique du 20 juin 2019 le lancement d’un plan de réduction du coût des achats de l’État pour la période 2020-2022, visant l’obtention d’économies budgétaires liées à l’achat à hauteur de 1 Md€. Ce plan se traduira par une hausse significative des objectifs fixés aux ministères, par la mise en œuvre de nouveaux processus de mesure de la transformation des économies achat en économie budgétaire.
 
 <!-- p. 422 -->
-<!-- entete-page: 422 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Par ailleurs, il convient de noter que la DAE va déployer fin 2020 un nouveau système d’information des achats de l’État, APPACH, qui permettra de mesurer la performance économique des projets d’achats tout au long de leur cycle de vie et de déterminer les économies d’achats par programme budgétaire principal.
 
@@ -14773,7 +14374,6 @@ Source des données  :
 - au dénominateur : les données sont issues d’ODE (Observatoire des rémunérations) pour le décompte des emplois réalisés au périmètre ministériel de gestion (en ETPT), et enrichis à partir de SALSA pour divers sous-ensembles.
 
 <!-- p. 423 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'écologie du développement et de la OBJECTIFS ET INDICATEURS DE PERFORMANCE mobilité durables Programme n° 217 423 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -14818,7 +14418,6 @@ Les données sont collectées dans le cadre d’une enquête annuelle de recense
 Les prévisions révisées 2020 et 2021 sont estimées à 8,5 %. L’objectif étant désormais de stabiliser le résultat de l’indicateur sur ce taux.
 
 <!-- p. 424 -->
-<!-- entete-page: 424 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -14847,7 +14446,6 @@ Les prévisions révisées 2020 et 2021 sont estimées à 8,5 %. L’objectif �
 <!-- /tableau -->
 
 <!-- p. 425 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'écologie du développement et de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES mobilité durables Programme n° 217 425 -->
 
 <!-- tableau id=p425-t178 pages=425 -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -14872,7 +14470,6 @@ Les prévisions révisées 2020 et 2021 sont estimées à 8,5 %. L’objectif �
 <!-- /tableau -->
 
 <!-- p. 426 -->
-<!-- entete-page: 426 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -14903,7 +14500,6 @@ Les prévisions révisées 2020 et 2021 sont estimées à 8,5 %. L’objectif �
 <!-- /tableau -->
 
 <!-- p. 427 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'écologie du développement et de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES mobilité durables Programme n° 217 427 -->
 
 <!-- tableau id=p427-t136 pages=427 -->
 - **Titre** : 2020 / CRÉDITS DE PAIEMENT
@@ -14932,7 +14528,6 @@ Les prévisions révisées 2020 et 2021 sont estimées à 8,5 %. L’objectif �
 <!-- /tableau -->
 
 <!-- p. 428 -->
-<!-- entete-page: 428 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- tableau id=p428-t226 pages=428 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -14955,7 +14550,6 @@ Les prévisions révisées 2020 et 2021 sont estimées à 8,5 %. L’objectif �
 <!-- /tableau -->
 
 <!-- p. 429 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'écologie du développement et de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES mobilité durables Programme n° 217 429 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -14992,7 +14586,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 430 -->
-<!-- entete-page: 430 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -15021,7 +14614,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 431 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'écologie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 431 -->
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -15074,7 +14666,6 @@ Les transferts affectant le titre 2 sont détaillés ci-dessous dans la section 
 <!-- /tableau -->
 
 <!-- p. 432 -->
-<!-- entete-page: 432 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 S’agissant des crédits de titre 2, les transferts entrants suivants ont été actés :
 
@@ -15105,7 +14696,6 @@ Les transferts sortants suivants ont également été actés :
 - 1 ETPT depuis l’action 15 (Urbanisme, territoires, amélioration de l'habitat, relevant du MCTRCT) vers le programme 163 «Jeunesse et vie associative» du ministère de l’éducation nationale, jeunesse et sports au titre de la mise en place de la mission de préfiguration du service national universel.
 
 <!-- p. 433 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'écologie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 433 -->
 
 ### Effet des mesures antérieures de décentralisation sur le PAE ministériel
 
@@ -15142,7 +14732,6 @@ En 2021 le programme 217 connaîtra une évolution de son plafond d’emplois de
 L’effet des corrections techniques, correspondant à l’ajustement de la structure du plafond d’emplois résultant des promotions internes, est neutre.
 
 <!-- p. 434 -->
-<!-- entete-page: 434 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p434-t150 pages=434 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -15196,7 +14785,6 @@ L’administration centrale comprend les effectifs de :
 Les services régionaux comprennent : les effectifs des services régionaux et interrégionaux ou interdépartementaux des directions régionales de l’environnement, de l’aménagement et du logement (DREAL), de la Direction régionale et interdépartementale de l’équipement et de l’aménagement d’Île-de-France (DRIEA), de la Direction régionale et interdépartementale de l’hébergement et du logement d’Île-de-France (DRIHL), des directions interrégionales de la mer
 
 <!-- p. 435 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'écologie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 435 -->
 
 (DIRM), des directions interdépartementales des routes (DIR) et des directions de l’environnement, de l’aménagement et du logement (DEAL).
 
@@ -15235,7 +14823,6 @@ Nombre d'apprentis pour l'année scolaire 2020-2021 :  400
 Le ministère a prévu de recruter 400 apprentis pour l’année scolaire 2020-2021, dont 180 sur le périmètre du budget général.
 
 <!-- p. 436 -->
-<!-- entete-page: 436 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p436-t136 pages=436 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -15299,7 +14886,6 @@ Les allocations d’aide au retour à l’emploi pour les personnels représente
 <!-- /tableau -->
 
 <!-- p. 437 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'écologie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 437 -->
 
 Le glissement vieillesse technicité (GVT) positif indiciaire est évalué à 1,97 % des rémunérations principales de l'ensemble des agents du programme, y compris ceux mis à disposition des collectivités locales dans le cadre de la loi n° 2004-809 du 13 août 2004 relative aux libertés et responsabilités locales, représentant une progression de la masse salariale de 25,7 M€ hors CAS.
 
@@ -15322,7 +14908,6 @@ FONDS DE CONCOURS : En application de l'article 10-III de la loi n° 2009-1291 
 <!-- /tableau -->
 
 <!-- p. 438 -->
-<!-- entete-page: 438 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p438-t161 pages=438 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -15356,7 +14941,6 @@ L'enveloppe catégorielle prise en compte dans le plafond de crédits du minist�
 Les dépenses d’action sociale sont détaillées au sein de l’action 7 « Pilotage, support, audit et évaluations » du programme
 
 <!-- p. 439 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'écologie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 439 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -15409,7 +14993,6 @@ La signature des contrats a été réalisée le 30 septembre 2014, avec la soci�
 <!-- /tableau -->
 
 <!-- p. 440 -->
-<!-- entete-page: 440 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -15444,7 +15027,6 @@ Ceci a pour corollaire la diminution progressive des restes à payer, accentuée
 Le montant des engagements non couverts par des paiements au 31 décembre 2020 devrait être d’environ 648 M€.
 
 <!-- p. 441 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'écologie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 441 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -15494,7 +15076,6 @@ Les effectifs de l’administration centrale regroupent principalement les perso
 Les effectifs des services déconcentrés regroupent principalement les agents en poste dans les secrétariats généraux des directions régionales de l'environnement, de l'aménagement et du logement (DREAL), les effectifs présents dans les secrétariats généraux des directions départementales interministérielles étant transférés au ministère de l'intérieur.
 
 <!-- p. 442 -->
-<!-- entete-page: 442 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p442-t150 pages=442 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -15556,7 +15137,6 @@ Le tableau suivant présente le détail des dépenses à la maille fine de l’a
 <!-- /tableau -->
 
 <!-- p. 443 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'écologie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 443 -->
 
 Les prestations de conseil et assistance aux directions d'administration centrale et aux services déconcentrés (50 000 € en AE et en CP) permettent la commande de prestations de conseil juridique en matière d'environnement, de logement, de droit public, ou de droit des transports.
 
@@ -15605,7 +15185,6 @@ Le tableau suivant présente le détail des dépenses à la maille fine de l’a
 <!-- /tableau -->
 
 <!-- p. 444 -->
-<!-- entete-page: 444 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Il est à noter qu'outre les dépenses des services centraux en matière d'achats et de rénovation de mobiliers, l’activité « Achat et rénovation de mobilier » couvre également les opérations passées pour le transfert et le déménagement voire le réaménagement de directions et/ou d'entités sur les sites de l'administration centrale.
 
@@ -15632,7 +15211,6 @@ Cette sous-action revêt une double finalité :
 Le tableau ci-après présente le détail des dépenses à la maille fine de l’activité.
 
 <!-- p. 445 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'écologie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 445 -->
 
 <!-- tableau id=p445-t147 pages=445 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR ACTIVITÉS
@@ -15671,7 +15249,6 @@ Priorité est donnée à la dématérialisation et à la simplification des proc
 Le déclenchement des plans de continuité d’activité ministériels dû à la crise sanitaire de la Covid-19 a fortement augmenté la dotation de cette sous-action en 2021 (+10 M€ en AE et +7,5 M€ en CP). Des investissements complémentaires sont nécessaires pour mieux équiper les agents permettant le travail à distance et pour améliorer la disponibilité des services de télécommunications. Les charges d’administration des parcs d’ordinateurs et de téléphone portables sont également plus importantes.
 
 <!-- p. 446 -->
-<!-- entete-page: 446 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 La sous-action 4 « Services numériques - Fonctionnement des infrastructures et évolution des systèmes d’informations » recouvre trois domaines  définis au niveau interministériel :
 
@@ -15731,7 +15308,6 @@ Le tableau suivant présente le détail des dépenses à la maille fine de l’a
 <!-- /tableau -->
 
 <!-- p. 447 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'écologie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 447 -->
 
 Le poste « domaine d’échanges » recouvre le financement des dispositifs d'échange interpersonnels (annuaire, messagerie, agenda, travail collaboratif, sites web). Ces derniers revêtent une importance cruciale pour permettre l'exercice au quotidien des missions du pôle ministériel en fluidifiant la circulation de l'information et en réduisant la dépendance à la localisation géographique des acteurs impliqués (25 000 agents d'administration centrale et de services déconcentrés, y compris en situation de télé-travail, personnels d'organismes externes, etc.). Ils s'inscrivent dans le cadre des actions de mutualisation interministérielle, d'une part en offrant un service en ligne à d'autres administrations (35 000 agents du ministère chargé de l'agriculture, des directions départementales interministérielles et du Cerema), d'autre part en constituant le socle de la messagerie collaborative de l’État, utilisé notamment par la direction générale des finances publiques. L’augmentation de ce poste pour 2021 s’inscrit parfaitement dans la réforme du ministère en matière de travail à distance des agents.
 
@@ -15744,7 +15320,6 @@ Les services de transport de données constituent l'infrastructure socle en mati
 Les services mutualisés recouvrent d'une part des dispositifs mutualisés d'infrastructure (socles bureautique, géomatique, décisionnel) utilisés tant par les équipes de projet que par les utilisateurs finaux et d'autre part des dispositifs de nature méthodologique destinés à développer l'agilité des réponses aux besoins des politiques publiques (architecture des systèmes, coaching des équipes agiles, incubation de produits innovants par des start-ups d’État). Ils s'inscrivent à ce titre pleinement dans la transformation numérique des métiers du pôle ministériel. Ils s'inscrivent par ailleurs dans le cadre des actions interministérielles de mutualisation, en tant que fournisseur (serveurs bureautiques Eole mutualisés avec l'éducation nationale, socle géomatique mutualisé avec le ministère de l'agriculture).
 
 <!-- p. 448 -->
-<!-- entete-page: 448 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### SOUS-ACTION 5 « MOYENS HORS TITRE 2 CONSACRÉS AUX RESSOURCES HUMAINES » (27 549 969 € EN AE ET EN CP)
 
@@ -15790,7 +15365,6 @@ Les dépenses de prévention des risques professionnels permettent le financemen
 - la mise en œuvre d’actions de formations individuelles des agents du secrétariat général d’administration centrale sur les thématiques support et transversales ;
 
 <!-- p. 449 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'écologie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 449 -->
 
 - le développement d’actions relatives à l’égalité des droits entre les hommes et les femmes et la lutte contre les discriminations ;
 
@@ -15839,7 +15413,6 @@ Dans le domaine des relations multilatérales, les crédits de fonctionnement se
 - les relations avec les acteurs extérieurs à l’administration et la société civile.
 
 <!-- p. 450 -->
-<!-- entete-page: 450 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Dans le domaine communautaire, il s'agit de financer :
 
@@ -15885,7 +15458,6 @@ Ces crédits sont destinés au fonctionnement courant du CGEDD, mais aussi de l�
 Ils recouvrent la prise en charge des frais de mission (déplacements), de réception et de représentation, de financement de l’informatique spécifique (notamment suivi et gestion des rapports et audits), de la communication, des publications, ou encore des colloques organisés par le Conseil et des prestations d’études et de conseil.
 
 <!-- p. 451 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'écologie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 451 -->
 
 ### SOUS-ACTION 8 « MOYENS CONSACRÉS À L'ENPC ET ENTPE » (46 751 073 € EN AE ET EN CP)
 
@@ -15943,7 +15515,6 @@ Ces personnels sont répartis de façon analytique selon les différentes action
 En 2021, le programme intègre les effectifs de l’ancien programme « transports aériens ».
 
 <!-- p. 452 -->
-<!-- entete-page: 452 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p452-t162 pages=452 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -15994,7 +15565,6 @@ En 2021, les 2626 ETPT (900 A, 1008 B et 718 C) œuvrant à la mise en œuvre de
 - action interministérielle de la mer
 
 <!-- p. 453 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'écologie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 453 -->
 
 <!-- tableau id=p453-t162 pages=453 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -16044,7 +15614,6 @@ Le programme comprend les actions 01, 02 et 07 qui portent des ETPT
 <!-- /tableau -->
 
 <!-- p. 454 -->
-<!-- entete-page: 454 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ACTION 22,6 %
 
@@ -16097,7 +15666,6 @@ Cette action regroupe les personnels affectés tant en administration centrale q
 Pour 2021, les personnels œuvrant pour les politiques du programme représentent un total de 3 183 ETPT (1 552 A, 1 168 B et 463 C).
 
 <!-- p. 455 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'écologie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 455 -->
 
 <!-- tableau id=p455-t178 pages=455 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -16142,7 +15710,6 @@ Chaque année, l'action 22 est abondée des effectifs des nouveaux services tran
 Pour 2021, cette action regroupe 271 ETPT (64 A, 185 B et 22 C) travaillant pour les collectivités et payés par le MTE.
 
 <!-- p. 456 -->
-<!-- entete-page: 456 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 L' « effet décentralisation » sur le plafond autorisé d’emplois (PAE), c'est-à-dire les ETPT retirés du PAE ministériel au titre des droits d'option exprimés en 2020 des départs définitifs en cours d’année 2020, etc. n’est pas pris en compte à ce stade. Un amendement gouvernemental permettra d’ajuster le plafond d’emplois de l’action 22 lors du débat budgétaire afin de tenir compte des différents mouvements liés aux services transférés, à l’exercice du droit d’option et aux ajustements en fonction de la réalité constatée dans les transferts.
 
@@ -16188,7 +15755,6 @@ En 2021, 766 ETPT (380 A, 233 B et 153 C) vont œuvrer à la mise en œuvre du p
 <!-- /tableau -->
 
 <!-- p. 457 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'écologie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 457 -->
 
 ### ACTION 0,1 %
 
@@ -16238,7 +15804,6 @@ Devraient être rattachés au programme 2 500 000 € via des fonds de concours
 L'exercice budgétaire 2021 permettra de poursuivre l’application des dispositions issues de l’ordonnance 2016-1060 du 3 août 2016 et ratifiée par la loi du 2 mars 2018.
 
 <!-- p. 458 -->
-<!-- entete-page: 458 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Les missions que la CNDP doit désormais exercer sont les suivantes :
 
@@ -16292,7 +15857,6 @@ Le nombre d’ETP rattachés à cette action est de 11 hors président (4 A+, 3 
 <!-- /tableau -->
 
 <!-- p. 459 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'écologie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 459 -->
 
 Les crédits de l’ACNUSA de titre 3 sont destinés à couvrir ses dépenses dans les trois domaines suivants : fonctionnement général, études, communication et documentation.
 
@@ -16328,7 +15892,6 @@ Ces deux décennies d’ouverture des marchés énergétiques, dont la CRE a ét
 Pour 2021, le plafond d'autorisations d'emplois s'élève à 155 ETPT (145A / 8B / 2C)
 
 <!-- p. 460 -->
-<!-- entete-page: 460 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p460-t150 pages=460 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -16369,7 +15932,6 @@ La CRE a engagé le montant total des AE pour la durée de son bail en 2020.
 Les dépenses liées à l’immobilier comprennent désormais seulement les charges locatives, la maintenance de l’immeuble, ainsi que les dépenses relatives à la sécurité, l’accueil, le nettoyage, les fluides, etc.
 
 <!-- p. 461 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'écologie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 461 -->
 
 ### 3. Dépenses de fonctionnement courant (250 000 € en AE et 244 000 € en CP)
 
@@ -16413,7 +15975,6 @@ Les effectifs du Commissariat général au développement durable correspondent 
 <!-- /tableau -->
 
 <!-- p. 462 -->
-<!-- entete-page: 462 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -16454,7 +16015,6 @@ Pour l’ENPC, les 141 emplois hors plafond, financés par des ressources propre
 Pour l’ENTPE, les 39 emplois hors plafond concernent quant à eux exclusivement des CDD, financés sur ressources propres.
 
 <!-- p. 463 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'écologie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 463 -->
 
 <!-- tableau id=p463-t178 pages=463 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
@@ -16476,7 +16036,6 @@ Pour l’ENTPE, les 39 emplois hors plafond concernent quant à eux exclusivemen
 Dans le cadre de la contribution des organismes à l’effort de redressement des comptes publics, les schémas d’emplois des deux opérateurs (ENPC et ENTPE) rattachés au programme 217 s’établissent, en 2021 à  -5 ETP (ETP=ETPT). Ainsi, les plafonds d’emplois inscrits au PLF 2021 s’élèvent respectivement à 307  ETPT pour l’ENPC et 158 ETPT pour l’ENTPE, soit un total de 465 ETPT.
 
 <!-- p. 464 -->
-<!-- entete-page: 464 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 OPÉRATEURS PLF 2021 -->
 
 ## OPÉRATEURS
 
@@ -16525,7 +16084,6 @@ Les perspectives 2021 portent en particulier sur la finalisation du contrat d'ob
 Il est également prévu de consolider la stratégie d'alliances de l'ENPC, notamment à travers le développement d'une coopération avec l'Université Gustave Eiffel sur le sujet de la ville de demain et son ingéniérie adaptée aux préoccupations de la transition écologique, ainsi qu'à travers la poursuite du partenariat engagé avec l'Institut polytechnique de Paris, concernant un projet d'implantation d'antenne de l'ENPC à Saclay.
 
 <!-- p. 465 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'écologie du développement et de la OPÉRATEURS mobilité durables Programme n° 217 465 -->
 
 <!-- tableau id=p465-t192 pages=465 -->
 - **Titre** : FINANCEMENT DE L'ÉTAT
@@ -16561,7 +16119,6 @@ Au titre du financement des missions de l’école liées à la recherche , le p
 L'écart entre le montant de SCSP inscrit dans le tableau de financement de l'État au titre de la LFI 2020 et le montant figurant dans les comptes de l'opérateur s'explique par le calendrier d'élaboration du budget initial, antérieur à l'adoption de la LFI et par la prise en compte prévisionnelle en BI de la mise en réserve initiale appliquée à l'opérateur.
 
 <!-- p. 466 -->
-<!-- entete-page: 466 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 OPÉRATEURS PLF 2021 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -16606,7 +16163,6 @@ Forme juridique :  établissement public à caractère scientifique, culturel et
 Date de création :  1954 Texte de référence :  décret n° 2006-1545 du 7 décembre 2006 relatif à l’École nationale des travaux publics de l’État
 
 <!-- p. 467 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'écologie du développement et de la OPÉRATEURS mobilité durables Programme n° 217 467 -->
 
 Directeur général :  Jean-Baptiste Lesort
 
@@ -16646,7 +16202,6 @@ En fonction de l’avancement des projets immobiliers de l’ENTPE, des décisio
 L'écart entre le montant de SCSP inscrit dans le tableau de financement de l'État au titre de la LFI 2020 et le montant figurant dans les comptes de l'opérateur s'explique par le calendrier d'adoption du budget initial, antérieur à l'adoption de la LFI et par la mise en réserve initiale sur les crédits de l'opérateur, prise en compte de manière prévisionnelle dans le BI.
 
 <!-- p. 468 -->
-<!-- entete-page: 468 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 OPÉRATEURS PLF 2021 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -16682,7 +16237,6 @@ L’ENTPE prend ainsi part à la démarche de réduction des déficits publics e
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 470 -->
-<!-- entete-page: 470 Charge de la dette de SNCF Réseau reprise par l'État (crédits évaluatifs) Programme n° 355 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -16699,7 +16253,6 @@ Les crédits du programme correspondent aux charges d'intérêt résultant de la
 Le responsable du programme est la directrice générale du Trésor, à laquelle est rattachée l'Agence France Trésor (AFT), service à compétence nationale chargé de la gestion des emprunts et de la trésorerie de l’État. L'AFT assure la mise en paiement des échéances de la dette reprise de SNCF Réseau. Les crédits de ce programme sont évaluatifs, comme pour la charge sur la dette d’État, car une partie des emprunts est à taux variables ou indexée sur l’inflation. La charge budgétaire sur ces emprunts dépend de l’évolution des taux d’intérêt ou de l’inflation, qui ne sont pas sous le contrôle de l’administration.
 
 <!-- p. 471 -->
-<!-- entete-page: PLF 2021 Charge de la dette de SNCF Réseau reprise par l'État (crédits évaluatifs) PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 355 471 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -16724,7 +16277,6 @@ Le responsable du programme est la directrice générale du Trésor, à laquelle
 <!-- /tableau -->
 
 <!-- p. 472 -->
-<!-- entete-page: 472 Charge de la dette de SNCF Réseau reprise par l'État (crédits évaluatifs) Programme n° 355 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -16757,7 +16309,6 @@ Le responsable du programme est la directrice générale du Trésor, à laquelle
 <!-- /tableau -->
 
 <!-- p. 473 -->
-<!-- entete-page: PLF 2021 Charge de la dette de SNCF Réseau reprise par l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 355 473 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -16779,7 +16330,6 @@ Les crédits portés par ce programme visent à enregistrer la charge de la dett
 À fin de simplification, les emprunts en devises de SNCF Réseau et leurs couvertures contre le risque de change, au moyen de contrats à terme d'échange de devises contre euros, sont synthétisés en engagements en euros. Les flux de paiement sur ces derniers sont identiques aux flux de paiement nets résultant de la somme des emprunts en devises et de leur couverture.
 
 <!-- p. 474 -->
-<!-- entete-page: 474 Charge de la dette de SNCF Réseau reprise par l'État (crédits évaluatifs) Programme n° 355 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -16806,7 +16356,6 @@ Les crédits portés par ce programme visent à enregistrer la charge de la dett
 <!-- /tableau -->
 
 <!-- p. 475 -->
-<!-- entete-page: PLF 2021 Charge de la dette de SNCF Réseau reprise par l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 355 475 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -16845,7 +16394,6 @@ Après amortissement de 1,7 Md€ de principal en 2020, la structure des engage
 <!-- /tableau -->
 
 <!-- p. 476 -->
-<!-- entete-page: 476 Charge de la dette de SNCF Réseau reprise par l'État (crédits évaluatifs) Programme n° 355 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Ventilation par année d'échéance du principal de la dette de SNCF Réseau reprise par l'État (encours début 2021)
 

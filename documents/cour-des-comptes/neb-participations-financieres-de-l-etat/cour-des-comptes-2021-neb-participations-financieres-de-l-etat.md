@@ -30,7 +30,6 @@ errata: []
 # 2021
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 # Compte d’affectation spéciale – Participations financières de l’État
 
@@ -41,7 +40,6 @@ errata: []
 ###### Graphique n° 1 : Compte d’affectation spéciale « Participations financières de l’État » - exécution 2021 (CP, en M€)
 
 <!-- p. 3 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 3 -->
 
 # Synthèse
 
@@ -62,7 +60,6 @@ L’exécution constatée à fin 2021 s’élève finalement à 4,767 Md€ en r
 Ces mouvements d’annulation de crédits d’un côté et de création d’un nouveau programme de l’autre, en apparence contradictoires, sont motivés par la nécessité de distinguer au sein du CAS les opérations d’urgence et de relance (financées par le programme 358) et les opérations plus « classiques » financées, en l’absence de recettes de cessions, par le programme 367. C’est donc la nature des dépenses réalisées via le CAS qui a déterminé l’origine et le montant de ses recettes.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 Ces deux programmes ont en revanche comme objectif commun de combler les carences de financement du CAS en l’absence de recette de cession. C’est la raison qui justifie leur création, mais elle ne constitue pas pour autant une politique publique en soi. En conséquence, les programmes budgétaires 358 et 367 ont un objet largement indéfini et ne peuvent être rattachés à une mission sectorielle, ce qui va à l’encontre du principe de spécialité budgétaire.
 
@@ -79,7 +76,6 @@ La participation de l’État dans des fonds d’investissement, confiés en ges
 De plus, la méthode d’investissement dans ces fonds sectoriels ne correspond pas toujours à la logique budgétaire du CAS : pour trois fonds financés grâce au programme 358 (fonds automobile, fonds aéronautique, fonds nucléaire), les crédits requis pour la totalité de la souscription ont été transférés vers le CAS depuis le P 358 en une seule fois pour le montant total de la souscription, alors que les appels de fonds n’interviennent que très progressivement. Des crédits de paiement non encore utilisés restent donc sur le CAS, qui ne doivent cependant être mobilisés pour aucune autre dépense. Cette méthode impose un suivi extracomptable de ces recettes jusqu’à ce que le fonds ait été entièrement constitué. Cette pratique diffère de celle adoptée pour d’autres fonds, notamment ceux liés au PIA, qui consiste à doter le CAS PFE chaque année avec les ressources nécessaires pour couvrir les décaissements à réaliser au titre des seuls appels de fonds de l’année N. Il serait souhaitable de retenir seulement cette pratique à l’avenir.
 
 <!-- p. 5 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 5 -->
 
 Enfin, il est difficile pour l’État de prévoir le rendement de ces fonds, dont la gestion est confiée à des tiers. Pour 2021, les recettes issues de ce type de participations ont ainsi été supérieures à la prévision (498 M€, soit cinq fois plus que la prévision qui s’élevait à 96 M€). Elles ont été affectées au CAS PFE, contrairement aux dividendes en numéraire des participations de l’État qui sont versés au budget général, mais il n’existe pas de doctrine établie sur l’usage de ces retours financiers (désendettement, nouvelles participations, abondement de nouveaux véhicules financiers).
 
@@ -94,7 +90,6 @@ De plus, ce changement d’utilisation se fait en l’absence de mise en place d
 Le CAS PFE n’a été abondé massivement en 2021 comme en 2020 que par des crédits budgétaires puisqu’aucune cession n’est intervenue dans un contexte de crise pour financer les dépenses réalisées dans le périmètre des participations de l’État. L’année 2022 devrait confirmer cette dépendance du CAS vis-à-vis du budget général, puisqu’en LFI, les programmes 358 et 367 continuent à contribuer au CAS, à hauteur de respectivement de 2,35 Md€ et 1,748 Md€, en dépit de leur caractère régulièrement réaffirmé comme provisoire.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Le portefeuille de l’APE est en plus centré sur des valeurs défensives qui ont moins progressé, en termes boursiers, que d’autres entreprises cette année. La valorisation du portefeuille côté de l’APE est ainsi passée de 71 Md€ début 2021 à 69 Md€ début 2022, soit une baisse de 2 %, alors qu’en parallèle le CAC 40 progressait de 30 %. Il n’est pas à exclure que d’importantes opérations soient nécessaires dans les années à venir pour accompagner des réformes structurelles ou rattraper des investissements non réalisés du fait de la crise. Ce contexte rend probable la poursuite d’un financement budgétaire du CAS.
 
@@ -103,7 +98,6 @@ Dans cette optique, et pour favoriser la traçabilité des flux budgétaires, il
 Enfin, les investissements à venir peuvent aussi être liés à la transition écologique des entreprises du portefeuille, et notamment à la mise en place au niveau européen de l’outil de la taxonomie, qui devrait contribuer à réorienter massivement les investissements publics et privés. À cet égard, le renforcement de l’information relative aux engagements RSE des participations de l’État, notamment quand ces engagements ont été conditionnés à l’octroi de l’aide d’urgence, apparaît comme une première étape indispensable. Ce renforcement concerne tant les participations de l’État dans des entreprises que la souscription à des fonds d’investissements.
 
 <!-- p. 7 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 7 -->
 
 ## Recommandations
 
@@ -118,7 +112,6 @@ Par ailleurs, dans le cadre de l’examen de l’exécution de la mission Plan d
 \1. Supprimer la mission lors de la loi de finances pour 2023 et ouvrir les crédits éventuellement nécessaires dans les programmes existants. (DB)
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 # Sommaire
 
@@ -149,7 +142,6 @@ Par ailleurs, dans le cadre de l’examen de l’exécution de la mission Plan d
 <!-- /sommaire -->
 
 <!-- p. 9 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 9 -->
 
 <!-- sommaire -->
   - A - Les spécificités budgétaires du CAS PFE — p. 44
@@ -169,7 +161,6 @@ Par ailleurs, dans le cadre de l’examen de l’exécution de la mission Plan d
 <!-- /sommaire -->
 
 <!-- p. 11 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 11 -->
 
 # Introduction
 
@@ -190,7 +181,6 @@ Dans un récent rapport relatif à l’État actionnaire3, la Cour recommande de
 [^1]: 1 Loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances. 2 Les conditions d’utilisation du compte, en recettes comme en dépenses, sont définies à l’article 48 de la loi de finances pour 2006. 3 Cour des comptes, Rapport public thématique, La gestion des participations financières de l’Etat durant la crise sanitaire, février 2022.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 En effet, en 2020, priorité avait été donnée à la gestion de la crise sanitaire. Le CAS PFE avait alors été utilisé comme support pour réaliser des prises de participations en fonds propres et quasi-fonds propres dans des entreprises en difficulté du fait de la crise. Ces opérations avaient été financées par un programme spécifique créé par la deuxième loi de finances rectificative de 20204 au sein de la mission « Plan d’urgence », le programme 358 Renforcement exceptionnel des participations financières de l’État dans le cadre de la crise sanitaire.
 
@@ -199,7 +189,6 @@ En 2021, quelques opérations d’urgence ont également eu lieu, quoique d’am
 [^4]: 4 Loi n° 2020-473 du 25 avril 2020 de finances rectificative pour 2020.
 
 <!-- p. 13 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 13 -->
 
 # Chapitre I
 
@@ -214,7 +203,6 @@ Le périmètre du CAS PFE porte d’une part sur les participations de l’État
 Le poids des principales participations du périmètre APE est rappelé dans le graphique ci-dessous.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ###### Graphique n° 2 : Les principales participations de l’APE
 
@@ -229,7 +217,6 @@ D’autre part, l’Agence de Gestion de l’Immobilier de l’État (AGILE) est
 Enfin, conformément à l’article 130 de la loi n°2019-1428 du 24 décembre 2019 d’orientation des mobilités, à l’ordonnance n°2021-614 du 19 mai 2021 et au décret n°2021-618 du 19 mai 2021, le port autonome de Paris et les grands ports maritimes du Havre et de Rouen ont fusionné le 1er juin 2021 en un établissement publique unique nommé Grand port fluvio-maritime de l’axe Seine.
 
 <!-- p. 15 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 15 -->
 
 ###### Le périmètre de l’action de l’APE
 
@@ -250,7 +237,6 @@ Sur la base de ces principes, 88 entités têtes de groupe et leurs filiales fig
 Par ailleurs, le CAS retrace les activités d’entreprises qui ne sont pas gérées par l’APE, mais qui relèvent d’opérations patrimoniales de l’État. Les mouvements sont opérés via le CAS, conformément à l’article 21 de la LOLF, et se sont élevés à 2,7 Md€ en 2021, soit près de la moitié des montants passés par le CAS (cf. infra).
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ## II - Des recettes modifiées en cours d’exercice du fait de l’évolution de la situation sanitaire et économique
 
@@ -267,7 +253,6 @@ En 2019, les recettes provenant des cessions et opérations du périmètre APE a
 [^5]: 5 État B de la loi du 25 avril 2020 relativement à l’article 9 de cette même loi. 6 État D de la loi du 25 avril 2020, relativement à l’article 10 de cette même loi. 7 Arrêté du 21 décembre portant reports de crédits 8 Sur un total de 2,8 Md€ de recettes encaissées, 1,8 Md était dus à la privatisation de la Française des Jeux. Les versements fléchés du budget général ont représenté environ 353 M€ en 2019.
 
 <!-- p. 17 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 17 -->
 
 En 2020, sur 10,92 Md€, 8,3 Md€ ont été versés au titre de l’aide d’urgence (Programme 358), complétés par des versements budgétaires au titre des PIA (1,08 Md€) et d’autres d’ampleur moindre. In fine en 2020, les versements du budget général avaient représenté environ 86 % des recettes du CAS et a contrario, les cessions de titres et autres recettes provenant directement des participations financières de l’État, seuls 13 %.
 
@@ -284,7 +269,6 @@ Même si le contexte sanitaire est source d’incertitudes, l’annulation au mo
 [^9]: 9 Loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021. 10 En effet, sur 8,932 Md€ de recettes prévues sur le CAS par le PLF 2022, 8,753 viennent du budget général, dont 1,748 Md€ fléchés du programme 367 et 3,13 Md€ fléchés du programme 358. 11 Décret n° 2021-620 du 19 mai 2021 portant ouverture et annulation de crédits à titre d'avance
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 \202012. Les reports de crédits en 2021 pour le programme 358 ont de fait constitué une réserve de crédits pouvant être redéployés sur d’autres programmes. L’entorse au principe de spécialité budgétaire qui résulte de reports croisés a été soulignée par la Cour lors du rapport 2020 sur le budget de l’État et elle est renforcée par le décret d’avance du 19 mai 2021.
 
@@ -303,7 +287,6 @@ Enfin, l’existence d’un programme spécifique du budget général pour finan
 [^12]: 12 Cour des comptes, Rapport sur l’exécution du budget de l’État en 2020. 13 État B de la loi n° 2021-1549 du 1er décembre 2021 de finances rectificative pour 2021.
 
 <!-- p. 19 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 19 -->
 
 #### D - Les ressources en provenance du nouveau Programme 367 de la mission Économie : une conséquence de l’insuffisance des recettes du CAS en période de crise
 
@@ -314,7 +297,6 @@ En conséquence, la loi n°2021-953 du 19 juillet 2021 de finances rectificative
 Sur les 2 Md€ de crédits ouverts sur ce programme, seul 1 Md€ est effectivement venu abonder le CAS PFE en recettes en 2021, afin de sécuriser le solde du compte face à une insuffisance du CAS à pallier ses propres besoins. Le solde des crédits disponibles, soit 1 Md€ a été reporté en 202214.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 La mise en place de ce nouveau programme montre qu’en période de crise, le CAS est insuffisant à financer ses dépenses à partir de recettes qui lui sont propres.
 
@@ -329,7 +311,6 @@ Enfin, les programmes 358 et 367 ont en commun de n’avoir aucun lien avec les 
 [^14]: 14 Arrêté de reports de crédits du 17 mars 2022. 15 En 2022, l’intitulé du programme devient : « Financement des opérations patrimoniales envisagées en 2021 et 2022 sur le CAS PFE ».
 
 <!-- p. 21 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 21 -->
 
 ## III - Une sous-exécution marquée
 
@@ -348,7 +329,6 @@ Au total, le CAS PFE a bénéficié de 9,2 Md€ d’ouverture nette de crédits
 [^16]: 16 Pour mémoire, les crédits sont débloqués opération par opération, par le CBCM, après demande de l’APE et autorisation de la direction du budget
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ###### Graphique n° 3 : Autorisations d’engagements sur le CAS PFE
 
@@ -365,7 +345,6 @@ Cet écart provient principalement de la moindre utilisation du programme 358 «
 Hors du périmètre de l’APE, l’exécution n’est pas non plus en ligne avec la prévision, même si cet écart important est moins marqué. Le renforcement des fonds propres de l’Agence Française de Développement (AFD) avait été évalué à 1,453 Md€ en LFI pour 2021, soit une prévision très légèrement supérieure à l’exécution en recettes et en dépenses (1,420 Md€). Concernant les recettes du CAS PFE liées au PIA en revanche, le PAP du programme 731 ne mentionne que 500 M€ de recettes liées au PIA 3. Finalement, le CAS aura bénéficié d’un abondement de 1,070 Md€ lié aux recettes du PIA.
 
 <!-- p. 23 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 23 -->
 
 <!-- tableau id=p023-t220 pages=23 -->
 - **Titre** : Tableau n° 1 : Exécution des recettes du CAS PFE (en M€)
@@ -408,7 +387,6 @@ b) 48 % des crédits disponibles effectivement consommés
 Sur ces 11,58 Md€, seuls 5,535 Md€ de crédits ont été consommés, soit 48 % des crédits disponibles sur le compte tenant compte des ouvertures et annulations de crédits sur les programmes 731 et 732.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Sur les 14,421 Md€ ouverts en LFI au titre du programme 731, la documentation annexée au PLF en explicitait 1,755 Md€.
 
@@ -423,7 +401,6 @@ Finalement, les opérations d’urgence ou de relance n’ont pas pris l’ample
 L’exécution est finalement résumée, par type d’opération et périmètre (APE, hors APE) dans le tableau ci-dessous.
 
 <!-- p. 25 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 25 -->
 
 <!-- tableau id=p025-t181 pages=25 -->
 - **Titre** : Tableau n° 2 : Dépenses du CAS PFE (en M€)
@@ -466,7 +443,6 @@ Source APE
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 #### C - Le moindre poids des dépenses du périmètre de l’APE
 
@@ -481,7 +457,6 @@ Ce constat ne peut pas être reconduit en 2021. La part des dépenses du périm�
 La clôture de l’exercice 2020 avait permis d’établir le solde de fin de gestion du CAS à 2,455 Md€, reportés en 2021. À fin 2021, le solde du CAS, tenant compte donc des mouvements de cours d’année, est de 1,686 Md€. Ce niveau est inférieur à la moyenne du solde du CAS en fin d’exercice sur les cinq dernières années, renforçant les incertitudes sur son caractère autosuffisant pour 2022.
 
 <!-- p. 27 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 27 -->
 
 ###### Graphique n° 4 : Solde du CAS en fin d’exercice
 
@@ -494,14 +469,12 @@ Le versement de 1 Md€ venant en recettes du programme 367 a permis d’éviter
 Les mouvements intervenus sur le CAS depuis deux ans montrent les grandes difficultés de l’APE à anticiper le financement des besoins de ses participations, ce qui est compréhensible dans le cas de l’urgence de la crise sanitaire mais qui l’est moins sur des opérations plus prévisibles ou sans lien avec la crise. Ils soulignent également le pilotage et la capacité d’anticipations limités de la gestion du CAS PFE.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ###### Schéma n° 1 : Synthèse de l’équilibre du CAS en 2021
 
 Source : APE, Cour des comptes
 
 <!-- p. 29 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 29 -->
 
 # Chapitre II
 
@@ -524,7 +497,6 @@ Le 6 avril 2021, le groupe Air France - KLM a annoncé un plan de mesures de ren
 Ainsi le 14 avril 2021, conformément à l’arrêté en date du 12 avril 2021 l’y autorisant, l’État a souscrit à l’augmentation de capital de la société Air France - KLM pour 122 560 251 actions au prix unitaire de souscription de 4,84€ soit pour un total de 593 M€. Le règlement des titres est intervenu le 22 avril 2021. Dans le cadre de cette augmentation de capital, Air France KLM a émis 213 999 999 actions nouvelles portant la participation directe de l’État à 28,60 %.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Parallèlement, l’État a souscrit le 20 avril 2021 à 3 Md€ de titres super subordonnés à durée indéterminée (TSS). Conformément à la décision du ministre de l’économie, des finances et de la relance du 20 avril 2021 et à la convention de compte courant d’actionnaire en date du 6 mai 2020 conclue entre l’État et la société Air France KLM et modifiée par un avenant n°1 en date du 20 avril 2021, le règlement est intervenu le même jour par conversion en TSS de l’avance en compte courant d’actionnaire du même montant accordée en 2020.
 
@@ -541,7 +513,6 @@ De son côté, New AREVA, autre entité issue de la séparation, devient ensuite
 [^17]: 17 Seuls les actionnaires demeurent « derrière » les détenteurs de ces titres. Dans le référentiel comptable international, ces titres ne sont pas classés en dettes financières mais en fonds propres. 18 Le chargement du combustible nucléaire est intervenu au cours de la dernière semaine de mars 2021. Les prochaines étapes attendues pour le projet sont la première connexion au réseau en 2022, et la génération régulière d’électricité.
 
 <!-- p. 31 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 31 -->
 
 Dans sa décision du 10 janvier 201719, la Commission européenne avait expressément considéré que la cession de la participation par AREVA SA au capital d’Orano pourrait constituer un moyen pour AREVA de faire face à ses besoins de financement, notamment dans le cadre de l’achèvement de l’EPR finlandais.
 
@@ -556,7 +527,6 @@ Un accord a été donné par les actionnaires pour le transfert à l’État de 
 19https://ec.europa.eu/competition/state_aid/cases/265315/265315_1876750_333_4.pd f, point 278 20 Les termes de finalisation du chantier de l’EPR d’Olkiluoto (financement et régime des pénalités de retard) avaient été prévus par un accord le 27 mars 2018 entre AREVA SA, Siemens (qui travaille avec AREVA sur le projet) et leur client local, le producteur finlandais d’électricité TVO. 21 Dans le cadre d’une fiducie. Mise en place par la loi du 19 février 2007 modifiée par la loi de modernisation de l'économie du 4 août 2008, la fiducie est définie par l'article 2011 du Code civil. La fiducie est « l'opération par laquelle un ou plusieurs constituants transfèrent des biens, des droits ou des sûretés, ou un ensemble de biens, droits ou de sûretés, présents ou futurs, à un ou plusieurs fiduciaires qui, les tenant séparés de leur patrimoine propre, agissent dans un but déterminé au profit d'un ou plusieurs bénéficiaires ».
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 auprès d’AREVA SA, pour un prix de 224, 8 M€. Le flux sur le CAS date du 22 février 2021.
 
@@ -569,7 +539,6 @@ Enfin, une dernière étape a été effectuée par l’arrêté du 23 septembre 
 [^22]: 22 Arrêté du ministre de l’économie, des finances et de la relance en date du 2 juillet 2021 23 Arrêté du ministre de l’économie, des finances et de la relance en date du 2 juillet 2021
 
 <!-- p. 33 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 33 -->
 
 Au total, l’État a racheté à AREVA l’ensemble de sa participation dans Orano dont il est désormais actionnaire à près de 80 %. Ces différentes opérations ont représenté un montant total de 1 782 M€ en dépenses sur le CAS et appellent plusieurs remarques.
 
@@ -588,14 +557,12 @@ Enfin, il convient de mentionner le fait que l’APE ait été contrainte par le
 La crise sanitaire est venue renforcer une tendance qui émergeait déjà à savoir la prise de participations par l’État dans des PME et PMI par l’intermédiaire de fonds sectoriels. Le nombre d’opérations liée à des fonds et transitant par le CAS PFE a ainsi augmenté, ce qui révèle une nouvelle dimension de la stratégie patrimoniale de l’État, comme (co)investisseur dans des fonds et non plus seulement actionnaire direct d’entreprises.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ###### Tableau n° 3 : Principaux fonds sectoriels
 
 Source : APE, Ace Management se présente maintenant comme Tikehau Ace Capital P144 : « Environnement et prospective de la politique de défense » P 358 : « Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire »
 
 <!-- p. 35 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 35 -->
 
 En 2021, les principales opérations liées aux fonds auxquels l’État a souscrit ont été les suivantes :
 
@@ -618,7 +585,6 @@ Le solde de recettes disponibles à ce jour sur le CAS PFE pour le financement d
 L’État et EDF ont annoncé le 21 octobre 2021 la création d’un fonds visant à soutenir la filière nucléaire. Il a pour objectif un montant de 200 M€ d’investissements et sera souscrit à hauteur de 100 M€ au maximum par l’État et à hauteur de 100 M€ par EDF. Conformément à l’arrêté du 7 octobre 2021 du ministre de l’économie, des finances et de la relance, l’État a souscrit à ce fonds pour un montant total de 50 M€. À ce jour, une seule libération est intervenue à hauteur de 10 M€ à partir des disponibilités du CAS PFE, celui-ci ayant bénéficié d’un abondement préalable du CAS PFE en recettes à partir du Programme 358 à hauteur de 50 M€.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Le solde de recettes disponibles à ce jour sur le CAS PFE pour le financement des prochains appels de fonds au titre de ce Fonds s’élève à 40 M€.
 
@@ -635,7 +601,6 @@ Pour autant, cette pratique présente certaines limites qu’il convient de soul
 D’abord, le métier d’investisseur dans des fonds est différent du métier d’actionnaire exercé par l’APE. Il fait intervenir des logiques financières inhabituelles pour l’agence (libération de capital, etc.), la temporalité de l’investissement est différente et les modalités de son rendement le sont également. Une société est certes chargée de gérer le fonds, mais l’État doit être capable de s’assurer que les participations correspondent à ses objectifs prioritaires, ou encore de la qualité des entreprises sélectionnées par le fonds. Ces investissements reposent donc sur des compétences spécifiques qui sont en cours de renforcement partiel à l’APE. Le montant des sommes investies via des fonds, qui pourrait croître dans les prochaines années24, nécessite en effet une adéquation entre les enjeux et les compétences disponibles. Cette expertise est d’autant plus indispensable qu’une utilisation accrue de ces fonds suppose une dissémination plus grande des investissements. Un nombre plus élevé de petits investissements nécessite un suivi attentif et l’utilisation d’outils de pilotage permettant d’appréhender les risques d’ensemble.
 
 <!-- p. 37 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 37 -->
 
 Par ailleurs, la multiplication récente des fonds sectoriels pose la question de la logique pour l’État d’investir dans ces fonds alors que Bpifrance et la Caisse des Dépôts et Consignations le font déjà, et qu’aucune doctrine d’ensemble n’a été établie à ce stade pour donner une cohérence à ce type d’investissements.
 
@@ -648,7 +613,6 @@ Enfin, les hypothèses de retour sont aujourd’hui mal connues et il n’existe
 [^24]: 24 Le PLF 2022 mentionnait une prévision d’investissement de 2,9 Md€ via des fonds pour 2022.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ###### Recommandation n°1 (APE, DB) : Décrire, à l’occasion du prochain projet de loi de finances, la doctrine de recours par l’État à des fonds d’investissement.
 
@@ -667,7 +631,6 @@ D’autre part, en plus des fonds mentionnés ci-dessus, des investissements sec
 [^25]: 25 « Le Programme d’investissement d’avenir, un acquis à consolider, un rôle spécifique à mieux définir ». Octobre 2021, page 74.
 
 <!-- p. 39 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 39 -->
 
 En lien avec cette conditionnalité, en avril 2021, le gouvernement devait avoir remis un rapport au Parlement « détaillant le bon usage des ressources publiques ainsi que l'état de la mise en œuvre des objectifs de responsabilité sociale, sociétale et environnementale dans la stratégie des établissements et sociétés, cotées et non cotées, contrôlées par l'État, notamment en matière de lutte contre le changement climatique et de respect de l'Accord de Paris sur le climat ». Ce rapport a été écrit et remis par l’APE. Il détaille précisément les efforts réalisés par EDF et les moyens que l’entreprise a mis en œuvre (94 % des investissements du groupe en 2020 sont réalisés en conformité avec l’objectif de neutralité carbone par exemple) mais également pour la SNCF, bénéficiaire d’une augmentation de capital en décembre 2020 dont le caractère urgent pouvait être remis en question.
 
@@ -680,7 +643,6 @@ S’il relève bien de la responsabilité de la société de gestion de chaque f
 26Stratégie Nationale Bas Carbone : feuille de route nationale pour lutter contre le changement climatique, introduite par la loi n° 2015-992 du 17 août 2015 relative à la transition énergétique pour la croissance verte.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ## II - Le changement d’optique du programme 732 « Désendettement de l’État et d’établissements publics de l’État »
 
@@ -697,7 +659,6 @@ La loi de finances initiale pour 2022 crée le programme 36928 « Amortissement 
 [^27]: 27 État D de la loi n° 2021-1549 du 1er décembre 2021 de finances rectificative pour 2021. 28 État B de la loi n° 2021-1900 du 30 décembre 2021 de finances pour 2022. 29 Loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006.
 
 <!-- p. 41 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 41 -->
 
 Caisse de la dette publique, il a été décidé de retracer ces mouvements budgétaires sur le CAS PFE. Les AE du programme 369 sont de 165 Md€, évaluation faite du montant total de la dette liée au COVID-19. Le montant annuel des CP y afférant (1,885 Md€ pour 2022) résulte d’une formule d’amortissement de la dette établie par l’Agence France Trésor, en charge de l’émission et de la gestion de la dette de l’État.
 
@@ -716,7 +677,6 @@ Le second objectif est d’assurer le succès des opérations de cessions des pa
 Or, autant le deuxième objectif est de facto rendu caduc par l’environnement actuel, autant les deux premiers indicateurs du premier objectif (ROCE et suivi de l’endettement) auraient pu faire l’objet d’un suivi qui n’a pas été communiqué. Ainsi, pour ces deux indicateurs, si la réalisation au titre de l’année 2020 a été indiquée dans le PAP 2022, aucune cible ni prévision pour 2021 n’ont été déterminées.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Pour justifier cette absence d’objectifs, les administrations concernées avancent des raisons de confidentialité, d’impossibilité technique ou de diversité du portefeuille, empêchant de fixer des objectifs consolidés pertinent.
 
@@ -733,7 +693,6 @@ Les documents budgétaires sont déjà très peu diserts sur l’allocation des 
 C’est d’autant plus vrai qu’en parallèle, les sujets liés à la performance extra-financière augmentent dans le secteur financier et deviennent des éléments discriminants entre fonds. L’État pourrait ainsi compléter le volet performance à partir d’indicateurs suivis dans son rapport d’activité (qui lui fait 260 pages) par exemple sur les conséquences climatiques, territoriales, sociales ou sociétales de ses participations.
 
 <!-- p. 43 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 43 -->
 
 La logique de rendement financier n’est pas le seul critère pour les décisions de l’État actionnaire. Une approche par la performance plurielle permettrait de mieux cerner les différents déterminants (sociaux, économiques, environnementaux) de sa stratégie d’actionnaire et d’investisseur (cf. III).
 
@@ -750,7 +709,6 @@ Enfin, comme vu plus haut, le CAS est abondé en recettes par le programme 358 �
 Or, il convient de rappeler que les notes d’exécution budgétaires des missions Économie (programme 367) et Plan d’urgence face à la crise sanitaire (programme 358) soulignent le caractère succinct au regard des enjeux du suivi de la performance du programme 358 et l’absence d’un tel suivi dans le cas du programme 367.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 # Chapitre III
 
@@ -769,7 +727,6 @@ Alors que le financement budgétaire pourrait s’avérer structurellement néce
 Au regard de la LOLF, le CAS PFE jouit de plusieurs dérogations par rapport aux principes budgétaires, certaines tenant à sa nature de compte d’affectation spéciale, d’autres à la nature des opérations que sont les participations financières. Ainsi le CAS bénéficie de recettes affectées par exception au principe d’universalité ; le Gouvernement dispose d’une autorisation de dépense globale, par exception au principe de spécialité ; enfin le solde du CAS donne à l’exécutif une marge d’action pluriannuelle.
 
 <!-- p. 45 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 45 -->
 
 Pour autant, les principes budgétaires ne sont qu’aménagés, et demeurent applicables au CAS PFE.
 
@@ -788,7 +745,6 @@ Autrement dit, toute opération réalisée sur le CAS pour un montant supérieur
 Si le CAS est un outil budgétaire, il n’est pas un instrument stratégique de définition de la politique actionnariale de l’État. La vision en flux donnée par le CAS est par nature limitative pour appréhender la politique actionnariale de l’État dans la mesure où elle n’est pas complétée de l’encours de chaque participation.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Toutefois, l’article 21 de la LOLF dispose que « les opérations de nature patrimoniale liées à la gestion des participations financières de l'État, à l'exclusion de toute opération de gestion courante, sont, de droit, retracées sur un unique compte d'affectation spéciale ». Le CAS devrait quand même donc pouvoir permettre de retracer l’ensemble des flux relatifs aux opérations patrimoniales de l’État dans leur intégralité et donc d’avoir une vision d’ensemble de celles-ci.
 
@@ -799,7 +755,6 @@ Un document d’information annexé au projet de loi de finances (jaune budgéta
 [^30]: 30 L'article 142 modifié de la loi n°2001-420 du 15 mai 2001 relatif aux nouvelles régulations économiques prévoit que le gouvernement rédige chaque année un rapport relatif à l’État actionnaire (REA) transmis au Parlement en même temps que le PLF 31 Cette doctrine peut être publique (l’APE la rappelle chaque année à l’occasion de la publication du CAS ; Bpifrance l’a adoptée le 25 juin 2013, en application de la loi du 31 décembre 2012) ou non (il n’existe pas de doctrine d’investissement publiée par la CDC). La Cour a déjà souligné dans son rapport public thématique sur l’État actionnaire de 2017 que la répartition des rôles entre l’État, Bpifrance et la Caisse des dépôts manque actuellement de clarté. 32 Rapport de la Cour des compte sur « La gestion des participations financières de l’État durant la crise sanitaire » - février 2022, dont la recommandation n°6 est la suivante : « Mettre à jour la doctrine d’intervention en capital dans les entreprises à participation publique pour tenir compte du contexte nouveau postérieur à la crise sanitaire : - en précisant les motifs de l’intervention publique ; - en définissant les ressources financières mobilisables ; - et en veillant à bien articuler les stratégies actionnariales des différents pôles de l’actionnariat public (APE, CDC, Bpifrance) ».
 
 <!-- p. 47 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 47 -->
 
 Ainsi, non seulement le CAS ne tient pas compte de tous les flux actionnariaux indirects de l’État et ne présente pas de vision en encours, mais aucun document n’existe qui permettrait d’avoir une vue consolidée sur les participations directes ou indirectes de l’État. Le CAS est inapproprié pour tenir une position récapitulative de la politique actionnariale de l’État, pourtant manquante actuellement, et dont la mise en place est une condition nécessaire à un suivi et un pilotage cohérents de cette politique.
 
@@ -818,7 +773,6 @@ Les dividendes en numéraire perçus par l’État actionnaire se montent à 922
 Depuis 2018, la Cour a souligné dans les NEB le caractère inadapté et injustifié du fonds pour l’innovation et l’industrie (FII) et recommandé sa rebudgétisation. Aucune suite n’a pour le moment été donnée à cette recommandation.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Les constats effectués par la Cour demeurent valables pour l’exercice 2021 : non seulement sa construction est complexe, mais les dépenses qu’il permis d’engager sont restées modestes, ne contribuant que marginalement au financement de l’innovation.
 
@@ -833,7 +787,6 @@ Le fonds a été doté au départ d’un apport en numéraire pour 1,6 Md€, pl
 Depuis, aucun versement en numéraire n’a été réalisé sur le FII en 2021 ni de rachat de titres effectué par l’État.
 
 <!-- p. 49 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 49 -->
 
 #### B - Une possible fragilisation du modèle de recettes à horizon 2023
 
@@ -852,7 +805,6 @@ Ces recettes sont complétées par des intérêts perçus sur la dotation numér
 Si les dernières évolutions de marché vont dans le sens d’une remontée de l’inflation, le retrait des mesures exceptionnelles liées à la crise et, corollairement, l’ajustement des conditions de marché et des taux souverains ne seront pas immédiats. Il est donc envisageable que le taux de l’OAT 50 ans soit inférieur à 2,5 % d’ici fin 2022, enclenchant ainsi le mécanisme de révision et compromettant le modèle de recettes du FII33.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 #### C - La mobilisation de crédits du PIA 4 pour le FII en 2021
 
@@ -869,7 +821,6 @@ Enfin, les revenus excédentaires dégagés par le Fonds au cours des exercices 
 [^33]: 33 Cette reprise serait imputée sur les intérêts à venir à partir de la révision le 1er janvier 2023, la formule de calcul de cette révision, prévue dans l’article 2 de la convention du 6 septembre 2018 entre l’État et Bpifrance prévoit un lissage de la reprise de l’éventuel excédent sur 50 ans. Cette reprise n’entrainerait donc, pour le FII, pas de sortie de numéraire immédiate.
 
 <!-- p. 51 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 51 -->
 
 #### D - Une montée en puissance lente de dépenses financées par ailleurs
 
@@ -895,7 +846,6 @@ Par ailleurs, les dépenses engagées relèvent en fait principalement de progra
 Au vu de ces constats de complexité de construction, de ressources peu sécurisées et de dépenses partiellement effectuées, la Cour réitère sa recommandation de supprimer du FII et de réintégrer les dépenses correspondantes dans des programmes du budget général. Le FII ne présente pas d’avantages tels qu’il puisse justifier une absence d’intervention parlementaire sans limite de durée une fois donnée l’autorisation initiale de 2018.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 Recommandation n°3 (APE, SGPI) : Supprimer le fonds pour l’innovation et l’industrie et ouvrir les crédits correspondants dans la mission Programme d’investissements d’avenir (recommandation reformulée).
 
@@ -912,7 +862,6 @@ Source : APE, Boursorama pour les cours, Part de l’État et valeur de sa parti
 Cette moindre performance s’explique par la construction sectorielle du portefeuille de l’APE, où la place des services et de la finance est moindre et où certains secteurs porteurs sont absents (technologies de l’information, santé).
 
 <!-- p. 53 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 53 -->
 
 ###### Graphique n° 7 : Composition sectorielle du portefeuille de l’APE
 
@@ -927,7 +876,6 @@ La crise sanitaire a mis en exergue la difficulté à autofinancer par les recet
 [^34]: 34 L’article 181 de la loi n° 2021-1900 du 30 décembre 2021 de finances pour 2022 contraint EDF à vendre à bas prix de l’électricité à ses concurrents, représentant un coût pour l’entreprise évalué par le ministère de l’économie, des finances et de la relance à entre 7,7 et 8,4 Md€ sur l’excèdent brut d’exploitation d’EDF. Cet article vient s’ajouter à l’abandon du projet de réforme structurelle d’EDF, dit « projet Hercule » à l’été 2021.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Pour réaliser ses cessions, l’APE recherche de plus des repreneurs ou investisseurs qui soient stables et cohérents. Ces caractéristiques de cessions, si elles n’appellent pas de commentaire particulier, engendrent toutefois une sélectivité plus importante des repreneurs ou investisseurs et donc une moindre fluidité des cessions opérées par l’APE.
 
@@ -938,7 +886,6 @@ Un schéma d’ensemble est donc envisageable dans lequel les entreprises de l�
 Pour pallier les difficultés de financement du CAS PFE en l’absence de recettes de cession et augmenter la traçabilité des flux budgétaires, il pourrait également être possible d’établir, au sein de chaque mission ministérielle concernée (énergie, transports, etc.) un programme budgétaire spécifiquement destiné à abonder le CAS PFE en recettes, en vue d’opérations en fonds propres ou quasi-fonds propres d’entités relevant de la mission ministérielle en question. Suivant cette logique, les opérations portant sur Orano auraient pu, par exemple, être rattachées à la mission « Écologie, développement et mobilité durables » qui regroupe entre autres les programmes liés au secteur de l’énergie.
 
 <!-- p. 55 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 55 -->
 
 ### Annexe n° 1 : : Liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -949,7 +896,6 @@ Le Programme d’investissement d’avenir, un acquis à consolider, un rôle sp
 La gestion des participations financières de l’État durant la crise sanitaire, février 2022.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 ### Annexe n° 2 : : Un suivi des critères de
 
@@ -972,7 +918,6 @@ En droit français, le reporting extra-financier des investisseurs est prévu pa
 Une étape supplémentaire a été initiée à partir de 2018 par la Commission européenne, qui souhaite massivement orienter ses financements (notamment en termes d’investissements) mais également ceux d’autres investisseurs vers des activités économiques à impact environnemental neutre ou positif. L’enjeu n’est donc plus seulement réputationnel, mais bien économique, avec le risque, pour les entreprises qui n’entreraient pas dans le champ de la taxonomie de rencontrer plus de difficultés à se financer.
 
 <!-- p. 57 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 57 -->
 
 ###### La taxonomie européenne
 
@@ -993,7 +938,6 @@ En parallèle, la Commission a également présenté, le 21 avril 2021, une prop
 La France a progressivement intégré cette évolution et, depuis 2018, l’APE a engagé une réflexion sur les enjeux de responsabilité sociale, sociétale et environnementale (RSE) et en particulier sur la réduction des émissions de CO2 des entreprises de son portefeuille. L’agence a structuré sa doctrine autour de 4 axes :
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 - intégrer pleinement la RSE dans la stratégie des entreprises (considération des enjeux sociaux et environnementaux dans les décisions de la gouvernance) ;
 

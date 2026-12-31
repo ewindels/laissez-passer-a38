@@ -21,14 +21,12 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # ANNEXE AU PROJET DE LOI DE FINANCES POUR 2019
 
 # JEUX OLYMPIQUES ET PARALYMPIQUES DE PARIS 2024
 
 <!-- p. 3 -->
-<!-- entete-page: PLF 2019 − Jeux olympiques et paralympiques de paris 2024 3 -->
 
 # Table des matières
 
@@ -66,7 +64,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 PLF 2019 − Jeux olympiques et paralympiques de paris 2024 -->
 
 <!-- sommaire -->
   - 1. Le programme optimisé de réalisations pour les Jeux Olympiques et Paralympiques de Paris 2024 — p. 30
@@ -76,7 +73,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: PLF 2019 − Jeux olympiques et paralympiques de paris 2024 5 -->
 
 # Introduction : État des dépenses publiques engagées relatives à l’accueil des jeux olympiques et paralympiques de paris 2024
 
@@ -103,7 +99,6 @@ Le CFSI a engagé une réflexion sur l’opportunité pour la France de se porte
 [^1]: 1 Conformément au texte d’application de l’article 33 de la Charte olympique, « le CIO conclut un contrat écrit avec la ville hôte et le CNO hôte (…) communément appelé Contrat de ville hôte »
 
 <!-- p. 6 -->
-<!-- entete-page: 6 PLF 2019 − Jeux olympiques et paralympiques de paris 2024 -->
 
 Tirant les enseignements de l’échec des candidatures précédentes (Paris 1992, 2008 et 2012 ainsi qu’Annecy 2018), il a préconisé notamment de mettre le mouvement sportif en position de chef de file de la démarche et la recherche du consensus entre les différents acteurs principaux (État, Région Île-de-France, Ville de Paris, CNOSF, CPSF) quant à la réponse à apporter aux trois questions suivantes :
 
@@ -128,7 +123,6 @@ Un délégué interministériel aux jeux Olympiques et Paralympiques a été nom
 Le premier, le Comité d’organisation des jeux Olympiques et Paralympiques (COJO) dont les statuts ont été déposés à la préfecture de police le 22 décembre 2017, est une association loi 1901 qui dispose d’un budget pluriannuel global de 3,8 milliards d’euros et dont le financement est à 97 % d’origine privée. Ces ressources prévisionnelles proviennent à titre principal du CIO et de ses partenaires de marketing, de la billetterie, et des entreprises partenaires du COJO lui-même. Le financement public résiduel de 100 millions d’euros est destiné aux ressources de fonctionnement des jeux Paralympiques.
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2019 − Jeux olympiques et paralympiques de paris 2024 7 -->
 
 Le COJO a pour rôle principal de planifier, d’organiser et de livrer les Jeux ainsi que de financer les dépenses organisationnelles ou de structures provisoires et non pérennes.
 
@@ -149,7 +143,6 @@ En outre, l’État, soucieux d’adopter les dispositions législatives et rég
 L’existence du présent document budgétaire annexé au projet de loi de finances (PLF) pour 2019, résulte de l’article 174 de la loi n°2017-1837 du 30 décembre 2017 de finances pour 2018, selon lequel « Le Gouvernement présente, en annexe générale au projet de loi de finances de l'année, un rapport présentant les dépenses publiques engagées relatives à l'accueil des jeux Olympiques et Paralympiques de Paris en 2024 intitulé : « Jeux Olympiques et Paralympiques de Paris 2024 ».
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLF 2019 − Jeux olympiques et paralympiques de paris 2024 -->
 
 Il se fixe pour objectif de répertorier l’ensemble des dépenses de l’État, des collectivités territoriales, des établissements publics et des dépenses fiscales relatives à l’accueil des jeux Olympiques et Paralympiques de 2024.
 
@@ -162,7 +155,6 @@ Ce document budgétaire, a donc vocation à dresser l’état des dépenses publ
 Il doit contribuer, par là-même, à l’information des citoyens qui participent à cet effort de financement.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2019 − Jeux olympiques et paralympiques de paris 2024 9 -->
 
 # 1. Le financement public des structures ayant porté la candidature de Paris 2024 : association « Ambition olympique et paralympique 2024 », puis « GIP Paris 2024 »
 
@@ -189,7 +181,6 @@ Son principal objet a consisté à préparer le dépôt officiel de la candidatu
 Au titre des autres travaux accomplis par l’association, doivent être également cités l’avancement du projet technique (par exemple, le choix du site de voile à Marseille), la mobilisation du grand public, l’implication des entreprises et la préparation de la création d'un comité de candidature.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLF 2019 − Jeux olympiques et paralympiques de paris 2024 -->
 
 L’association a donc été dotée d’un budget de 2 M€ pris en charge à parts égales par le CNOSF, l’État, la Région Île-de-France et la Ville de Paris.
 
@@ -216,7 +207,6 @@ Trois mois après avoir officiellement fait acte de candidature auprès du CIO p
 La convention constitutive du GIP a été approuvée par arrêté du 11 décembre 2015. Son premier conseil d’administration s’est tenu le 18 décembre 2015.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2019 − Jeux olympiques et paralympiques de paris 2024 11 -->
 
 ### 1.2.2 Gouvernance
 
@@ -243,7 +233,6 @@ Pendant les Jeux Olympiques (5 au 21 août 2016) et Paralympiques (7 au 18 septe
 7 octobre 2016 : remise au CIO du dossier de phase 2 portant sur « la gouvernance et les aspects juridiques et financiers » : cette étape cruciale a nécessité la forte mobilisation de l’État, qui sera le principal financeur des infrastructures pérennes et d’intenses négociations avec les collectivités territoriales sur la maîtrise d’ouvrage des équipements et sur leur contribution financière ; de plus, près de 230 lettres émanant de 80 signataires différents ont été adressées au président du CIO, dont 35 signées au nom de l’État par le Premier ministre après une large coordination interministérielle.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLF 2019 − Jeux olympiques et paralympiques de paris 2024 -->
 
 15 et 16 novembre 2016 : présentation de la candidature de Paris 2024, notamment sous la forme d’un film promotionnel, à l’assemblée générale des comités nationaux olympiques du monde entier réunis à Doha, ce qui constitue la première communication d’envergure internationale sur ce projet.
 
@@ -264,7 +253,6 @@ Ces recettes ont permis de financer les frais de fonctionnement, études, honora
 Dans le détail, ce budget a permis de financer les dépenses des différentes directions du comité de candidature : administration et finances (20,3 M€, dont 15,3 M€ de charges de personnel), direction technique, planification et études (11,4 M€), communication et mobilisation (10,7 M€), relations internationales (5,3 M€), mais aussi direction générale et projets spéciaux, impact et héritage, sports et partenariats. Chacune des trois collectivités publiques a contribué à ses ressources à hauteur de 10 M€, le complément reposant sur la recherche de partenariats privés et marginalement sur des subventions du mouvement sportif.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2019 − Jeux olympiques et paralympiques de paris 2024 13 -->
 
 S’agissant de l’État, le CA du CNDS du 1er décembre 2015 a tout d’abord voté la délibération n° 2015-33 portant sur le principe d’une subvention de 10 M€ attribuée au GIP « Paris 2024 ».
 
@@ -293,7 +281,6 @@ Le même arrêté nomme un liquidateur. Une assemblée générale consacrée à 
 Conformément aux stipulations de la convention constitutive du GIP Paris 2024 (article XVII), l’excédent de la liquidation sera réparti entre les trois financeurs publics au prorata de leurs apports.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLF 2019 − Jeux olympiques et paralympiques de paris 2024 -->
 
 # 2. Le financement public des structures portant l’organisation des Jeux (SOLIDEO et COJO)
 
@@ -316,7 +303,6 @@ La première concerne les infrastructures sportives.
 Le dossier de candidature a privilégié l’utilisation de nombreux équipements prestigieux existants (Stade de France, Parc des Princes, stade Roland Garros), d’infrastructures nouvelles livrées lors de ces dernières années (vélodrome de Saint-Quentin-en-Yvelines, U Arena à Nanterre) et sur le point de l’être (base nautique de Vaires-sur-Marne) ou encore fortement rénovées au cours de l’actuelle décennie (stade Jean Bouin, Accorhôtels Arena).
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2019 − Jeux olympiques et paralympiques de paris 2024 15 -->
 
 C’est pourquoi, seuls deux équipements sportifs devront être construits spécifiquement pour les Jeux : d’une part, un centre aquatique comportant un bassin de plongeon et une piscine de water-polo pérennes, d’autre part, une salle omnisport de jauge intermédiaire (7 500 places).
 
@@ -345,7 +331,6 @@ La SOLIDEO est un établissement public industriel et commercial placé sous la 
 Il est présidé par Madame Anne Hidalgo, maire de Paris, élue lors du premier CA le 30 mars 2018. Son Directeur Général Exécutif, Nicolas Ferrand, a été nommé par décret du 30 décembre 2017.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLF 2019 − Jeux olympiques et paralympiques de paris 2024 -->
 
 Le conseil d’administration de la SOLIDEO est composé de 38 membres :
 
@@ -381,7 +366,6 @@ Tableau des contributions et des droits de vote au CA de la SOLIDEO
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2019 − Jeux olympiques et paralympiques de paris 2024 17 -->
 
 ### 2.1.3 Synthèse des activités
 
@@ -409,7 +393,6 @@ Annexe à la loi de finances initiale pour 2018, le programme 350 « Jeux Olympi
 Au cours des 2018 et 2019, seule la SOLIDEO bénéficiera de financements publics au titre du programme 350.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLF 2019 − Jeux olympiques et paralympiques de paris 2024 -->
 
 Les dépenses d’aménagement, liées notamment à la nécessité d’acquérir rapidement le foncier nécessaire, devraient se concentrer sur les années 2018 à 2021.
 
@@ -447,7 +430,6 @@ Les collectivités territoriales financeurs ont été sollicitées pour fournir 
 Elles seront ensuite votées dans les meilleurs délais par les organes délibérants de ces collectivités, afin que les versements au titre de 2018 puissent intervenir avant la fin de l’année.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2019 − Jeux olympiques et paralympiques de paris 2024 19 -->
 
 Il convient toutefois de noter que le tableau ci-dessus intègre d’ores et déjà une augmentation de la contribution totale de la Ville de Marseille de 12 à 22 M€ sur la période 2018-2025, dans le prolongement d’une délibération de la commune en date du 25 juin 2018 fixant à un total de 30 M€ le programme de travaux nécessaires au réaménagement de la marina qui accueillera les épreuves olympiques et paralympiques de voile en 2024.
 
@@ -474,7 +456,6 @@ Le choix de la nature juridique du Comité d’Organisation des Jeux Olympiques 
 Le COJO est présidé par Tony Estanguet, la présidence d’honneur étant assurée par Bernard Lapasset. Ces désignations procèdent directement des statuts de l’association (respectivement prévues aux articles 13 et 14).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLF 2019 − Jeux olympiques et paralympiques de paris 2024 -->
 
 Son directeur général exécutif, Etienne Thobois, précédemment directeur général de l’association « Ambition olympique et paralympique 2024 » et du GIP « Paris 2024 », a été nommé par le président au moment du dépôt des statuts du COJO.
 
@@ -495,7 +476,6 @@ Et sur proposition du président, le conseil d’administration désigne, à la 
 -un représentant des organisations représentatives des salariés ; - un représentant des organisations représentatives des employeurs ; - des représentants issus de la société civile, du monde économique ou des organisations non gouvernementales.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2019 − Jeux olympiques et paralympiques de paris 2024 21 -->
 
 Chaque membre de droit du conseil d’administration dispose d’une voix.
 
@@ -518,7 +498,6 @@ La répartition des contributions publiques au bénéfice du COJO pour un total 
 Les dates des subventions de la Région Île-de-France et de la Ville de Paris ne sont pas encore connues.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLF 2019 − Jeux olympiques et paralympiques de paris 2024 -->
 
 # 3. Le financement public de la « haute performance 2024 »
 
@@ -545,7 +524,6 @@ Dans le premier cas, l’enjeu est de garantir un niveau de ressources suffisant
 « Aux côtés des fédérations et de tous les acteurs du sport professionnel, vous vous attacherez à permettre une meilleure détection des potentiels et à donner aux jeunes sportifs les conditions sportives et matérielles nécessaires à la réussite sportive, tout en vous projetant au-delà des compétitions. Vous poursuivrez ainsi la réforme de l’organisation de la haute performance sportive, en assurant une meilleure articulation des interventions de l’INSEP, de la Direction des Sports, des Directions Techniques
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2019 − Jeux olympiques et paralympiques de paris 2024 23 -->
 
 Nationales (DTN), et du CNOSF, et une plus grande implication du secteur de la recherche. Vous veillerez par ailleurs à renforcer l’accompagnement et la reconversion des sportifs de haut niveau, en vous appuyant sur les dispositifs de validation des acquis de l’expérience, la multiplication des partenariats avec les entreprises et sur une évolution des aides personnalisées aux sportifs de haut niveau vers des bourses d’excellence sur la base de critères objectifs et transparents. Vous porterez une attention particulière à cet accompagnement concernant les personnes en situation de handicap  » (extrait de la lettre du Premier ministre à la ministre des sports en date du 9 août 2017).
 
@@ -562,7 +540,6 @@ L’enveloppe de 17 M€ complétant les aides directes aux sportifs permettra d
 - l’accompagnement de la haute performance paralympique à travers la mise en place de plateaux techniques, afin d’améliorer la prise de mesures et l’adaptation du matériel aux sportifs, la formation de classificateurs, la détection ou le transfert des sportifs handisport, l’accompagnement de l’encadrement, etc.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLF 2019 − Jeux olympiques et paralympiques de paris 2024 -->
 
 # 4. Les autres dépenses relatives à l’accueil des Jeux Olympiques et Paralympiques 2024
 
@@ -587,7 +564,6 @@ La liste des grands événements sportifs figurant dans le décret précité aur
 Toutefois, pour cette compétition, des dispositions législatives autonomes seront envisagées lors d’une prochaine loi de finances. Elles auront en effet une portée plus large que celles de l’actuel article 1655 septies du CGI.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2019 − Jeux olympiques et paralympiques de paris 2024 25 -->
 
 Une demande de rescrit fiscal du COJO auprès du ministère de l’action et des comptes publics sera formulée en ce sens.
 
@@ -604,7 +580,6 @@ L’essentiel des dépenses afférentes à la charge de l’État ne seront tout
 En effet, il conviendra, au préalable, d’assurer une estimation précise de la nature et de l’intensité des risques et des menaces qui pèseront sur l’événement et qui ne peuvent être précisément anticipées dès à présent.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLF 2019 − Jeux olympiques et paralympiques de paris 2024 -->
 
 # Annexe 1 : Protocole pour des Jeux olympiques et paralympiques ambitieux pour toute la France − Nouvelle maquette financière
 
@@ -613,21 +588,18 @@ En effet, il conviendra, au préalable, d’assurer une estimation précise de l
 L’État Représenté par Monsieur Édouard PHILIPPE, Premier ministre, ET La ville de Paris, Représentée par Madame Anne HIDALGO, agissant en qualité de maire, ET La Région Île-de-France Représentée par Madame Valérie PECRESSE, agissant en qualité de Présidente, ET Le Département de Seine-Saint-Denis Représenté par Monsieur Stéphane TROUSSEL, agissant en qualité de Président, ET Le Département des Hauts-de-Seine, Représenté par Monsieur Patrick DEVEDJIAN, agissant en qualité de Président, ET Le Département des Yvelines, Représenté par Monsieur Pierre BEDIER, agissant en qualité de Président, ET La Métropole du Grand Paris Représenté par M Patrick OLLIER, agissant en qualité de Président, ET L’établissement Public Territorial Plaine Commune, représenté par Monsieur Patrick BRAOUEZEC, agissant en qualité de Président, ET L’établissement Public Territorial Paris Terres d’Envol, représenté par Monsieur Bruno BESCHIZZA, agissant en qualité de Président, ET La Communauté d’agglomération de Saint-Quentin-en-Yvelines Représentée par Monsieur Jean-Michel FOURGOUS, agissant en qualité de Président
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2019 − Jeux olympiques et paralympiques de paris 2024 27 -->
 
 ## ET
 
 La ville de Marseille, Représentée par M Jean Claude GAUDIN, agissant en qualité de maire, ET La ville du Bourget, Représentée par Monsieur Yannick HOPPE, agissant en qualité de maire, ET La Ville de Dugny, Représentée par Monsieur André VEYSSIERE, agissant en qualité de maire Et Le mouvement sportif Le Comité d’organisation Paris 2024 Représenté par Monsieur Tony ESTANGUET, son président ET Le Comité National Olympique et Sportif Français Représenté par Monsieur Denis MASSEGLIA, son président ET Le Comité Paralympique et Sportif Français Représenté par Madame Emmanuelle ASSMANN, sa présidente Et La Société de Livraison des Ouvrages Olympiques La Société de Livraison des Ouvrages Olympiques, Représenté par Monsieur Nicolas FERRAND, son directeur général exécutif En présence des collectivités concernées par les investissements olympiques La ville de L’Île-Saint-Denis Représentée par Monsieur Mohamed GNABALY, agissant en qualité de maire, ET La ville de Saint-Denis Représentée par Monsieur Laurent RUSSIER, agissant en qualité de maire, ET La ville de Saint-Ouen Représentée par Monsieur William DELANNOY, agissant en qualité de maire, ET La ville de La Courneuve, représentée par Monsieur Gilles POUX, agissant en qualité de maire, ET La ville d’Élancourt, représentée par Monsieur Jean-Michel FOURGOUS, agissant en qualité de maire
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLF 2019 − Jeux olympiques et paralympiques de paris 2024 -->
 
 ## ET
 
 La ville de Colombes, représentée par Madame Nicole GOUETA, agissant en qualité de maire ET La ville de Vaires-sur-Marne, représentée par Madame Isabelle RECIO, agissant en qualité de maire
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2019 − Jeux olympiques et paralympiques de paris 2024 29 -->
 
 ## Préambule
 
@@ -646,7 +618,6 @@ Dans ce contexte, un travail approfondi d’optimisation du concept Olympique et
 À l’issue de ce travail, un programme optimisé de constructions pérennes pour les Jeux Olympiques et Paralympiques a été élaboré et est agréé par l’ensemble des signataires du présent protocole.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLF 2019 − Jeux olympiques et paralympiques de paris 2024 -->
 
 ## 1. Le programme optimisé de réalisations pour les Jeux Olympiques et Paralympiques de Paris 2024
 
@@ -661,7 +632,6 @@ Sur le Cluster des Médias
 \9. La construction à Dugny d’un quartier de 1300 logements familiaux et ses équipements publics (école, gymnase, crèche) pouvant accueillir 3500 à 4000 journalistes pendant les Jeux. 10. L’acquisition des terrains appartenant au Conseil départemental de la Seine-Saint-Denis à un prix maitrisé avec introduction d’une clause de retour à meilleure fortune. 11. Le maintien de deux sites de compétitions Olympiques (Terrains des Essences à la Courneuve et terrains CEREMA au Bourget). 12. La construction d’une Passerelle au-dessus de l’autoroute A1 piétons / modes doux avec, au moins, une voie de bus. 13. La réorganisation du Parc sportif du Bourget (déménagement des deux écoles, réaménagement / reconstitution des équipements existants dans le respect de l’enveloppe allouée) prévoyant un gymnase double et pouvant accueillir en mode héritage un pôle espoir paralympique. 14. La contribution au déménagement d’au moins un des deux sites (site logistique ou site de Chimirec) pour réaliser, en héritage, un parc d’activités dans le respect des enveloppes prévues. 15. Aménagement du terrain des essences, dépollution et participation à la renaturation du site. 16. Aménagement des cheminements piétons Le Bourget-RER / Parc sportif / Aéroport.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2019 − Jeux olympiques et paralympiques de paris 2024 31 -->
 
 Sur les sujets aquatiques,
 
@@ -676,7 +646,6 @@ Autres sommes inscrites
 \30. Pour faire face à l’avenir, des enveloppes sont constituées à hauteur de 113 M€ pour les risques identifiés (essentiellement la pollution) et 140 M€ de provisions pour aléas. Ces sommes sont incluses dans les coûts d’objectifs déterminés pour chaque objet. Par ailleurs, une enveloppe de 100 M€ est isolée pour absorber les évolutions programmatiques (nouveaux programmes intervenant à l’initiative des parties françaises, de la Famille Olympique et Paralympique ou des fédérations internationales). 31. L’enveloppe des sites d’entraînement est portée à 90 M€ comprenant 20 M€ de participations à la rénovation de certaines bases avancées sur l’ensemble du territoire national présentant un caractère stratégique. 32. Un fonds pour l’innovation, notamment écologique, est prévu à hauteur de 50 M€.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLF 2019 − Jeux olympiques et paralympiques de paris 2024 -->
 
 ## 2. Le nouveau tableau financier
 
@@ -712,7 +681,6 @@ Sur les bases programmatiques reprises ci-dessus, une maquette financière optim
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2019 − Jeux olympiques et paralympiques de paris 2024 33 -->
 
 <!-- tableau id=p033-t114 pages=33 -->
 | Maquette optimisée, k€ HT valeur octobre 2016 › Dépenses | Maquette optimisée, k€ HT valeur octobre 2016 › Recettes Privées et recettes hors Jeux Olympiques | Maquette optimisée, k€ HT valeur octobre 2016 › Besoin en Financement Public | Maquette optimisée, k€ HT valeur octobre 2016 › Besoin en Financement Public |  |  |
@@ -741,7 +709,6 @@ Sur les bases programmatiques reprises ci-dessus, une maquette financière optim
 L’ensemble du tableau étant élaboré Hors Taxes en Euros constants valeur octobre 2016, les signataires s’accordent sur la nécessité d’une clause de revoyure pour prendre notamment en compte les questions d’actualisation à due proportion des apports de chacun, à l’horizon 2021. Ils demandent au Directeur Général Exécutif de la SOLIDEO de rendre compte à chaque Conseil d’Administration de l’évolution du contexte économique et financier de la maquette.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLF 2019 − Jeux olympiques et paralympiques de paris 2024 -->
 
 ## 3.Dispositions finales
 
@@ -774,10 +741,8 @@ Premier ministre
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLF 2019 − Jeux olympiques et paralympiques de paris 2024 -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2019 − Jeux olympiques et paralympiques de paris 2024 37 -->
 
 <!-- tableau id=p037-t130 pages=37 -->
 | Monsieur Jean-Michel Fourgous, Maire de la ville d’Élancourt | Madame Nicole Goueta, Maire de la ville de Colombes |
@@ -786,6 +751,5 @@ Premier ministre
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLF 2019 − Jeux olympiques et paralympiques de paris 2024 -->
 
 # Annexe 2

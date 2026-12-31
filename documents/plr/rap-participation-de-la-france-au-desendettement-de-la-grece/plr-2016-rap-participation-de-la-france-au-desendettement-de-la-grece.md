@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2016
 
@@ -89,7 +88,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Participation de la France au désendettement de la Grèce
 
@@ -98,7 +96,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### PARTICIPATION DE LA FRANCE AU DÉSENDETTEMENT DE LA GRÈCE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Participation de la France au désendettement de la Grèce Mission PRÉSENTATION DU COMPTE PLR 2016 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -115,7 +112,6 @@ a) le versement de la France à la Grèce au titre de la restitution à cet Éta
 b) des rétrocessions de trop-perçu à la Banque de France.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2016 Participation de la France au désendettement de la Grèce ÉQUILIBRE DU COMPTE ET RECETTES Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -135,7 +131,6 @@ b) des rétrocessions de trop-perçu à la Banque de France.
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Participation de la France au désendettement de la Grèce Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2016 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -147,7 +142,6 @@ b) des rétrocessions de trop-perçu à la Banque de France.
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2016 Participation de la France au désendettement de la Grèce RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -170,7 +164,6 @@ b) des rétrocessions de trop-perçu à la Banque de France.
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Participation de la France au désendettement de la Grèce Mission RÉCAPITULATION DES CRÉDITS PLR 2016 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -186,7 +179,6 @@ b) des rétrocessions de trop-perçu à la Banque de France.
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2016 Participation de la France au désendettement de la Grèce RÉCAPITULATION DES CRÉDITS Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -200,7 +192,6 @@ b) des rétrocessions de trop-perçu à la Banque de France.
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 795 -->
 
 # Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs
 
@@ -215,7 +206,6 @@ b) des rétrocessions de trop-perçu à la Banque de France.
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs Programme n° 795 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -234,7 +224,6 @@ Le communiqué de l’Eurogroupe du 25 mai met en effet en avant la remise en œ
 [^1]: 1 En l’absence de conclusion de la 5e revue du second programme d’assistance financière depuis juillet 2014, la rétrocession à la Grèce des profits SMP au titre de l’année 2014 avait été suspendue.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2016 Versement de la France à la Grèce au titre de la restitution à cet État des PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES revenus perçus sur les titres grecs Programme n° 795 17 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -271,7 +260,6 @@ Le communiqué de l’Eurogroupe du 25 mai met en effet en avant la remise en œ
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs Programme n° 795 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -297,7 +285,6 @@ Le communiqué de l’Eurogroupe du 25 mai met en effet en avant la remise en œ
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2016 Versement de la France à la Grèce au titre de la restitution à cet État des PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES revenus perçus sur les titres grecs Programme n° 795 19 -->
 
 <!-- tableau id=p019-t237 pages=19 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -315,7 +302,6 @@ Le communiqué de l’Eurogroupe du 25 mai met en effet en avant la remise en œ
 (*) y.c. FDC et ADP
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs Programme n° 795 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -336,7 +322,6 @@ Le communiqué de l’Eurogroupe du 25 mai met en effet en avant la remise en œ
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2016 Versement de la France à la Grèce au titre de la restitution à cet État des JUSTIFICATION AU PREMIER EURO revenus perçus sur les titres grecs Programme n° 795 21 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -369,7 +354,6 @@ Le communiqué de l’Eurogroupe du 25 mai met en effet en avant la remise en œ
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs Programme n° 795 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p022-t161 pages=22 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -405,7 +389,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2016 Versement de la France à la Grèce au titre de la restitution à cet État des JUSTIFICATION AU PREMIER EURO revenus perçus sur les titres grecs Programme n° 795 23 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -414,7 +397,6 @@ Concernant la restitution des revenus sur les titres grecs détenus en compte pr
 Concernant la restitution des revenus sur les titres grecs détenus au titre du programme pour les marchés de titres, les versements de la Banque de France sont effectués annuellement, de sorte que les AE sont ouvertes et consommées annuellement, au même rythme que les CP.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs Programme n° 795 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -450,7 +432,6 @@ L’impact du compte sur le déficit budgétaire annuel de l’État a donc ét�
 Le montant de -304,8 M€ correspond à un retrait d’engagements antérieurs à 2014.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2016 Versement de la France à la Grèce au titre de la restitution à cet État des JUSTIFICATION AU PREMIER EURO revenus perçus sur les titres grecs Programme n° 795 25 -->
 
 <!-- tableau id=p025-t206 pages=25 -->
 - **Titre** : ACTION N° 02 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs détenus au titre du portefeuille dit SMP
@@ -482,7 +463,6 @@ Si le dispositif était bien reconduit à l’issue du programme, les décaissem
 L’impact du compte sur le déficit budgétaire annuel de l’État a donc été nul en 2013 et 2014, positif en 2015 et 2016 et devrait à nouveau être nul à partir de 2017.
 
 <!-- p. 27 -->
-<!-- entete-page: PROGRAMME 796 -->
 
 # Rétrocessions de trop-perçus à la Banque de France
 
@@ -493,7 +473,6 @@ L’impact du compte sur le déficit budgétaire annuel de l’État a donc ét�
 Bilan stratégique du rapport annuel de performances 28
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Rétrocessions de trop-perçus à la Banque de France Programme n° 796 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -502,7 +481,6 @@ Odile RENAUD-BASSO Directrice générale du Trésor Responsable du programme n°
 Le plan de désendettement de la Grèce adopté le 21 juillet 2011 et mis en œuvre le 20 février 2012 prévoit en contrepartie de l’aide financière apportée à la Grèce un certain nombre de conditions d’exécution à la charge de cette dernière. Dans le cas où celles-ci ne seraient plus réunies, il y aurait lieu de revoir les conditions dans lesquelles la France rétrocède à la Grèce les revenus tirés des titres détenus par la Banque de France en compte propre et au titre du programme pour les marchés de titres. Les articles 2 des conventions du 3 mai 2012 et du 26 juin 2013 prévoient que « le dispositif sera revu dans l’hypothèse d’une rupture par la Grèce des conditions contractuelles fixées par le plan, ou d’une restructuration des titres détenus par la Banque de France ou de l’annonce par le Fonds monétaire international et/ou de l’Union européenne de l’interruption de leur soutien financier en raison d’une rupture par la Grèce des conditions qui y sont attachées ». Ce programme met en œuvre cette clause de rendez-vous, en permettant, le cas échéant, le reversement à la Banque de France de tout ou partie des sommes versées au compte d’affectation spéciale par la Banque de France dans l’hypothèse d’une révision dans ce sens des conventions du 3 mai 2012 et du 26 juin 2013. Le présent programme serait alors doté des crédits nécessaires au reversement à la Banque de France des montants agréés. Le compte d’affectation spéciale est ouvert du 1er septembre 2012 jusqu’au 31 décembre 2020. Si les conventions du 3 mai 2012 et du 26 juin 2013 devaient être révisées durant cette période et si un reversement à la Banque de France devait être décidé dans ce cadre, le présent programme serait doté des crédits nécessaires à ce reversement.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Rétrocessions de trop-perçus à la Banque de France Programme n° 796 29 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -535,7 +513,6 @@ Le plan de désendettement de la Grèce adopté le 21 juillet 2011 et mis en œu
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Rétrocessions de trop-perçus à la Banque de France Programme n° 796 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 

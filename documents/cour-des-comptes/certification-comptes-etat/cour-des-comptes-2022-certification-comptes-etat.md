@@ -86,7 +86,6 @@ La Cour souligne que, pour la première fois depuis 2006, exercice à partir duq
 Ont participé au délibéré : M. Moscovici, Premier président, Mme Podeur, M. Charpy, Mmes Camby, Démier, M. Bertucci, Mme Hamayon, MM. Meddah, Rolland, présidents de chambre,  MM. Barbé, Lefebvre, Guéroult, Mme Bouygard, M. Frentz, Mmes de Coincy, Périn, MM. Miller, Cabourdin, Chatelain, Appia, Mmes Latournarie-Willems, Riou-Canals, MM. Sitbon, Chastenet de Géry, Mmes Roche, Mercereau, M. Bonnaud, Mmes Lignot-Leloup, Legrand, conseillers maîtres, Mme Prost, MM. Pelé, Autran, conseillers maîtres en service extraordinaire, MM. Lejeune, Diringer, présidents de chambre régionale des comptes.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Ont été entendus :
 
@@ -135,7 +134,6 @@ Une anomalie est un écart entre :
 - et le montant, le classement, la présentation ou les informations exigés pour cet élément selon les normes comptables applicables.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 #### 1 - La sous-évaluation des provisions et dépréciations liées aux matériels militaires
 
@@ -188,7 +186,6 @@ Cependant, la loi dite Pacte2 a renforcé le pouvoir de contrôle de l’État s
 [^1]: 1 C’est-à-dire des obligations « hybrides » qui offrent des options de remboursement et de rémunération sous le seul contrôle d’EDF. 2 Loi n° 2019-486 du 22 mai 2019 relative à la croissance et à la transformation des entreprises.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Le contrôle exercé par l’État sur la section générale de la CDC devrait conduire à inscrire cette dernière à l’actif du bilan de l’État pour sa valeur d’équivalence, soit 44,0 Md€ au 31 décembre 2022, et non pour la valeur historique de 23,9 Md€ établie au 1er janvier 2006.
 
@@ -235,7 +232,6 @@ D’autre part, dans le cas des terrains et bâtiments évalués au coût histor
 [^3]: 3 Pièces comptables, documents justificatifs, informations provenant d’autres sources internes ou externes à l’entité auditée, notamment. 4 Il est rappelé que tous les biens historiques et culturels identifiés jusqu’à l’entrée en vigueur, le 1er janvier 2013, de la norme comptable qui leur est applicable ont été comptabilisés, dans un nombre limité de cas, pour une valeur non révisable et non amortissable et, dans tous les autres cas, à l’euro symbolique (car réputés incessibles). 5 Bâtiments techniques, sanitaires et sociaux, d’enseignement ou à usage sportif.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Par ailleurs, dans le cas des bâtiments à usage d’habitation et de bureaux, dont la valeur à la clôture de l’exercice correspond à leur valeur vénale (41,1 Md€ au 31 décembre 2022), les vérifications réalisées sur un échantillon d’une centaine de sites font ressortir une ou plusieurs des anomalies suivantes dans 21 % des cas : superficies non documentées, absence de visite sur place, données utilisées à des fins de comparaison peu pertinentes, défaut de justification des décotes appliquées.
 
@@ -286,7 +282,6 @@ Dans le cas des matériels militaires dont la production est confiée à un éta
 [^8]: 8 Cour des comptes, L’entretien des routes nationales et départementales, rapport public thématique, mars 2022.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 #### 4 - La valeur de certaines entités contrôlées par l’État
 
@@ -339,7 +334,6 @@ Au 31 décembre 2022, les créances fiscales que l’État recouvre pour son com
 Cette dépréciation est déterminée sans que le millésime des créances fiscales soit suivi en comptabilité. L’ancienneté des créances est pourtant une information nécessaire pour mesurer le risque statistique que certaines d’entre elles ne puissent finalement être recouvrées par l’État.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Par ailleurs, l’information nécessaire pour identifier les créances fiscales faisant l’objet d’un litige est indisponible en comptabilité. Dès lors, ces créances sont dépréciées pour prendre en compte le seul risque d’insolvabilité des redevables. Elles devraient l’être aussi lorsque la probabilité est forte que des contentieux avec des redevables, par ailleurs solvables, connaissent une issue défavorable pour l’État.
 
@@ -388,7 +382,6 @@ Dans le cas, notamment, de la prime d’activité, des aides au logement et de l
 [^10]: 10 Article 181 de la loi n° 2021-1900 du 30 décembre 2021 de finances pour 2022 ; décret n° 2022-514 du 9 avril 2022 relatif à l'aide en faveur de l'habitat collectif résidentiel face à l'augmentation du prix du gaz naturel ; Décret n° 2022-967 du 1er juillet 2022 instituant une aide visant à compenser la hausse des coûts d’approvisionnement de gaz naturel et d’électricité des entreprises particulièrement affectées par les conséquences économiques et financières de la guerre en Ukraine ; décret n° 2022-1764 du 30 décembre 2022 relatif à l’aide en faveur de l’habitat collectif résidentiel face à l’augmentation du prix de l’électricité au second semestre.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 En outre, la fiabilité des montants des exonérations, des réductions et des aides au paiement de prélèvements sociaux (6,4 Md€ en 2022) reste affectée par les insuffisances du contrôle interne du réseau des unions de recouvrement des cotisations de Sécurité sociale (Urssaf), sans que le montant des erreurs puisse être évalué.
 
@@ -435,7 +428,6 @@ Au 31 décembre 2022, son montant a été évalué par l’administration à 1 6
 En complément du montant de l’engagement, l’annexe des comptes de l’État comporte une information sur le besoin ou l’excédent de financement du régime. Au 31 décembre 2022, les comptes font apparaître un excédent cumulatif du régime de 159 Md€ contre 92 Md€ un an auparavant, ce qui fait ressortir une amélioration de la situation financière du régime de 67 Md€ en un an. L’augmentation du taux d’actualisation utilisé (de – 1,37 % à + 0,91 %) serait responsable d’une dégradation de 238 Md€ du besoin de financement du régime. En sens inverse, un changement du modèle de prévision expliquerait une amélioration de 334 Md€, divers autres effets expliquant le reste de l’évolution entre fin 2021 et fin 2022.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Hors effet du changement du taux d’actualisation, les éléments produits par l’administration n’ont pas permis à la Cour de confirmer que le montant des engagements de retraite et celui de l’excédent de financement du régime de retraite des fonctionnaires de l’État présentés au 31 décembre 2022 sont exempts d’anomalies significatives.
 
@@ -460,7 +452,6 @@ Dans le domaine de la certification des comptes, les normes ISSAI sont, au 31 d�
 [^13]: 13 Conformément à la norme ISA 200 « Objectifs généraux de l’auditeur indépendant et conduite d’un audit selon les normes internationales d’audit ».
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Conformément à l’arrêté du Premier président n° 19-1022 du 3 janvier 2020 portant sur les normes professionnelles de la Cour des comptes et des chambres régionales et territoriales des comptes, pris en application de l’article L. 120-4 du code des juridictions financières (CJF), la Cour des comptes applique les normes ISA et la norme ISQC 1 dans la mesure de leur compatibilité avec la nature particulière de ses missions de certification ainsi qu’avec les dispositions du CJF.
 
@@ -509,7 +500,6 @@ En raison des limites inhérentes à cette démarche, le risque que certaines an
 [^14]: 14 Norme ISA 320 « Caractère significatif lors de la planification et de la réalisation d’un audit ».
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ### B - Caractéristiques des comptes annuels soumis à certification
 
@@ -560,7 +550,6 @@ En particulier :
 - un service de la direction générale des finances publiques (DGFiP) est chargé de la fonction financière et comptable de l’État ainsi que de l’élaboration du CGE.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ### C - Vérifications réalisées par la Cour
 
@@ -607,7 +596,6 @@ En 2022, après avoir plus particulièrement examiné le contrôle interne des a
 [^16]: 16 Décret du 22 avril 2022 relatif au contrôle et à l’audit internes de l’État ; arrêté du 18 décembre 2018 relatif au cadre de référence interministériel du contrôle interne financier applicable aux contrôles internes budgétaire et comptable de l’État. 17 La norme ISA 315 définit le contrôle interne comme « le système dont la conception, la mise en place et le maintien sont assurés par les responsables de la gouvernance, la direction et d’autres membres du personnel et dont l’objet est de fournir une assurance raisonnable quant à la réalisation des objectifs de l’entité en ce qui concerne la fiabilité de son information financière, l’efficacité et l’efficience de ses activités et la conformité aux textes légaux et réglementaires applicables ».
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Ces lacunes rendent indispensables, lors de l’audit, des travaux approfondis, tels que décrits ci-après, sur les enregistrements comptables et les données de gestion sous-jacentes.
 
@@ -664,7 +652,6 @@ La Cour a pris connaissance des informations contenues dans le rapport sur le co
 La Cour a par ailleurs vérifié la cohérence et l’articulation du résultat en comptabilité générale avec le solde d’exécution des lois de finances de l’exercice, tous deux soumis à l’approbation du Parlement dans le cadre du projet de loi de règlement du budget et d’approbation des comptes de l’année 2022.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Conformément à la norme ISA 580 – « Déclarations écrites », la Cour a été destinataire d’une lettre d’affirmation, datée du 23 mars 2023, de la part du comptable centralisateur des comptes de l’État. Celui-ci y indique notamment avoir satisfait à ses responsabilités relatives à l’établissement des comptes de l’État et y confirme, par ailleurs, les informations et les hypothèses importantes ayant concouru à l’arrêté des comptes de l’État de l’exercice 2022.
 
@@ -731,7 +718,6 @@ LOLF ............. Loi organique relative aux lois de finances.
 Annexe n° 1 : résumé du CGE pour 2022 ......................................................40
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ## Annexe n° 1 : résumé du CGE pour 2022
 
@@ -821,7 +807,6 @@ En M€
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 <!-- tableau id=p042-t180 pages=42 -->
 | En M€ | 2022 |  | 2021 retraité | Variation |
@@ -893,7 +878,6 @@ ANNEXE
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 <!-- tableau id=p044-t176 pages=44 -->
 | ENGAGEMENTS RECUS 31/12/2022 31/12/2021 Variation exprimés en M€ retraité | ENGAGEMENTS RECUS 31/12/2022 31/12/2021 Variation exprimés en M€ retraité | ENGAGEMENTS RECUS 31/12/2022 31/12/2021 Variation exprimés en M€ retraité |  |

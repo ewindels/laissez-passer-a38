@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2014
 
@@ -89,7 +88,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Aides à l'acquisition de véhicules propres
 
@@ -98,7 +96,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### AIDES À L'ACQUISITION DE VÉHICULES PROPRES
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Aides à l'acquisition de véhicules propres Mission PRÉSENTATION DU COMPTE PLR 2014 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -109,7 +106,6 @@ Le compte retrace :
 - En dépenses : des contributions au financement de l’attribution d’aides à l’acquisition de véhicules propres ou au retrait de véhicules polluants.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2014 ÉQUILIBRE DU COMPTE ET RECETTES Aides à l'acquisition de véhicules propres Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -129,7 +125,6 @@ Le compte retrace :
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Aides à l'acquisition de véhicules propres Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2014 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -144,7 +139,6 @@ Le compte retrace :
 Compte tenu du renforcement de la rigueur des règles du barème du malus intervenu au 1 er janvier 2014, il avait été prévu un niveau de reports important des achats de véhicules soumis au malus vers des véhicules éligibles au bonus ou n’étant ni soumis au malus ni éligibles au bonus. Ces reports d’achat n’ont pas été aussi importants que prévu. Il suit de là un niveau de recettes constaté plus important que ce qui avait été indiqué au PAP 2014.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2014 Aides à l'acquisition de véhicules propres RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -167,7 +161,6 @@ Compte tenu du renforcement de la rigueur des règles du barème du malus interv
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Aides à l'acquisition de véhicules propres Mission RÉCAPITULATION DES CRÉDITS PLR 2014 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -181,7 +174,6 @@ Compte tenu du renforcement de la rigueur des règles du barème du malus interv
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2014 Aides à l'acquisition de véhicules propres RÉCAPITULATION DES CRÉDITS Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -195,7 +187,6 @@ Compte tenu du renforcement de la rigueur des règles du barème du malus interv
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 791 -->
 
 # Contribution au financement de l'attribution d'aides à l'acquisition de véhicules propres
 
@@ -213,7 +204,6 @@ Compte tenu du renforcement de la rigueur des règles du barème du malus interv
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Contribution au financement de l'attribution d'aides à l'acquisition de véhicules propres Programme n° 791 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -244,7 +234,6 @@ Par ailleurs, partant du constat que plusieurs offres de commercialisation de v�
 ### INDICATEUR 1.2 Part des véhicules bénéficiaires du bonus dans les ventes totales
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2014 Contribution au financement de l'attribution d'aides à l'acquisition de OBJECTIFS ET INDICATEURS DE PERFORMANCE véhicules propres Programme n° 791 17 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -297,7 +286,6 @@ Pour 2015, une modification des indicateurs a été retenue : ce sont désormais
 Source des données : MEDDE / CGDD / SoeS
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Contribution au financement de l'attribution d'aides à l'acquisition de véhicules propres Programme n° 791 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -310,7 +298,6 @@ Cette baisse masque l’augmentation des ventes de véhicules électriques, auxq
 Compte tenu du renforcement de la rigueur des règles du barème du malus intervenu au 1 er janvier 2014, il avait été prévu un niveau de reports important des achats de véhicules soumis au malus vers des véhicules éligibles au bonus ou n’étant ni soumis au malus ni éligibles au bonus. Ces reports d’achat n’ont pas été aussi importants que prévu. Il suit de là un niveau de recettes constaté plus important que ce qui avait été indiqué au PAP 2014.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2014 Contribution au financement de l'attribution d'aides à l'acquisition de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES véhicules propres Programme n° 791 19 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -345,7 +332,6 @@ Compte tenu du renforcement de la rigueur des règles du barème du malus interv
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Contribution au financement de l'attribution d'aides à l'acquisition de véhicules propres Programme n° 791 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -372,7 +358,6 @@ Compte tenu du renforcement de la rigueur des règles du barème du malus interv
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2014 Contribution au financement de l'attribution d'aides à l'acquisition de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES véhicules propres Programme n° 791 21 -->
 
 <!-- tableau id=p021-t237 pages=21 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -390,7 +375,6 @@ Compte tenu du renforcement de la rigueur des règles du barème du malus interv
 (*) y.c. FDC et ADP
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Contribution au financement de l'attribution d'aides à l'acquisition de véhicules propres Programme n° 791 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -411,7 +395,6 @@ Compte tenu du renforcement de la rigueur des règles du barème du malus interv
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2014 Contribution au financement de l'attribution d'aides à l'acquisition de JUSTIFICATION AU PREMIER EURO véhicules propres Programme n° 791 23 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -452,7 +435,6 @@ Compte tenu du renforcement de la rigueur des règles du barème du malus interv
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Contribution au financement de l'attribution d'aides à l'acquisition de véhicules propres Programme n° 791 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p024-t161 pages=24 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -487,7 +469,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2014 Contribution au financement de l'attribution d'aides à l'acquisition de JUSTIFICATION AU PREMIER EURO véhicules propres Programme n° 791 25 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -518,7 +499,6 @@ La part des véhicules hybrides éligibles au bonus, dont les prévisions de ven
 Enfin, un montant total de 0,7 M€ a été versé par le CAS au titre des frais de gestion du dispositif de « bonus-malus » à l’ASP
 
 <!-- p. 27 -->
-<!-- entete-page: PROGRAMME 792 -->
 
 # Contribution au financement de l'attribution d'aides au retrait de véhicules polluants
 
@@ -536,7 +516,6 @@ Enfin, un montant total de 0,7 M€ a été versé par le CAS au titre des frais
 <!-- /sommaire -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Contribution au financement de l'attribution d'aides au retrait de véhicules polluants Programme n° 792 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -563,7 +542,6 @@ Le paiement des super-bonus est effectué par l’Agence de services et de paiem
 ### INDICATEUR 1.1 Nombre de véhicules bénéficiaires du super-bonus
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2014 Contribution au financement de l'attribution d'aides au retrait de véhicules OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 792 polluants 29 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -596,7 +574,6 @@ Le dispositif a repris à compter du 1er avril 2011, avec une aide de 300 €. L
 Compte tenu du dispositif très incitatif précédent (prime à la casse) et du renouvellement du parc automobile déjà effectué, les super-bonus ont été moins sollicités que prévu en 2014, ce qui explique l’écart à la prévision.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Contribution au financement de l'attribution d'aides au retrait de véhicules polluants Programme n° 792 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -631,7 +608,6 @@ Compte tenu du dispositif très incitatif précédent (prime à la casse) et du 
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2014 Contribution au financement de l'attribution d'aides au retrait de véhicules PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 792 polluants 31 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -658,7 +634,6 @@ Compte tenu du dispositif très incitatif précédent (prime à la casse) et du 
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Contribution au financement de l'attribution d'aides au retrait de véhicules polluants Programme n° 792 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p032-t237 pages=32 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -676,7 +651,6 @@ Compte tenu du dispositif très incitatif précédent (prime à la casse) et du 
 (*) y.c. FDC et ADP
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2014 Contribution au financement de l'attribution d'aides au retrait de véhicules JUSTIFICATION AU PREMIER EURO Programme n° 792 polluants 33 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -717,7 +691,6 @@ Compte tenu du dispositif très incitatif précédent (prime à la casse) et du 
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Contribution au financement de l'attribution d'aides au retrait de véhicules polluants Programme n° 792 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p034-t161 pages=34 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -752,7 +725,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2014 Contribution au financement de l'attribution d'aides au retrait de véhicules JUSTIFICATION AU PREMIER EURO Programme n° 792 polluants 35 -->
 
 ### JUSTIFICATION PAR ACTION
 

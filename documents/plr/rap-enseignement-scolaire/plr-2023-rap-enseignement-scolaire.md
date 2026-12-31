@@ -227,7 +227,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Enseignement scolaire
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -250,7 +249,6 @@ Au lycée général, les combinaisons de spécialités choisies par les élèves
 Par ailleurs, la rénovation du contenu des formations de l’enseignement agricole technique a permis de s’assurer que ces formations soient toujours en phase avec les attentes des jeunes, les évolutions des métiers et les besoins des filières professionnelles. Les diplômes sont rénovés autour des compétences psycho-sociales des jeunes : le but est de faire vivre aux élèves des situations sociales et professionnelles qui les amènent à mobiliser les bonnes ressources, savoir-être et savoir-faire développés en formation.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 11 -->
 
 ##### Garantir l’égalité des chances et la mixité
 
@@ -271,7 +269,6 @@ En parallèle, notamment dans le 1er degré, les partenariats avec les instituti
 Les enseignements spécifiques d’éducation socio-culturelle assurent également cette mission au sein de l’enseignement agricole en consacrant le rôle fondamental joué par la culture dans le développement personnel du jeune et l’apprentissage de la citoyenneté.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Renforcer l’attractivité du métier de professeur et faire confiance aux acteurs en soutenant leurs projets
 
@@ -290,7 +287,6 @@ Dans le contexte de la transition climatique et écologique, l’éducation au d
 Au sein de l’enseignement agricole, 70 % des diplômes intègrent depuis 2022 les enjeux des transitions, de l’agroécologie et du bien-être animal dans leur référentiel.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 13 -->
 
 ##### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -340,7 +336,6 @@ Calcul : nombre d’élèves performants (score moyen supérieur à 225 et appar
 Depuis le PAP 2022, les résultats des évaluations exhaustives annuelles des acquis des élèves de sixième ont été intégrés à la mission. Deux indicateurs, basés sur les résultats des élèves en français (indicateur 1) et en mathématiques (indicateur 2) à l’entrée en sixième, sur le champ commun des établissements de l’enseignement public et privé sous contrat sont présentés. Chacun de ces deux indicateurs est décliné par sexe ainsi que, pour le public, selon l’appartenance à l’éducation prioritaire. Au PAP 23, les deux indicateurs retenus à la mission ont évolué : ils ne présentent plus la proportion d’élèves ayant une maîtrise satisfaisante ou très bonne des connaissances et des compétences en français ou en mathématiques à l’entrée en 6e mais la « Proportion d’élèves performants et score moyen de l’ensemble des élèves en français à l’entrée en 6e » (indicateur 1) et « Proportion d’élèves performants et score moyen de l’ensemble des élèves en mathématiques à l’entrée en 6e » (indicateur 2).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLR – RAP – Budget général / Budget annexe -->
 
 La restitution de cet indicateur sous cette forme permet de concilier, d’une part, son appropriation aisée par les professeurs et, d’autre part, un rapprochement de la répartition des standards internationaux et de ceux utilisés dans le cycle national d’évaluations sur échantillon CEDRE. Les élèves sont ainsi répartis dans six groupes de score, du groupe 1 (scores les plus faibles) au groupe 6 (scores les plus élevés). Les élèves appartenant aux groupes 3 à 6 sont considérés comme « performants ». L’analyse des scores standardisés permet également de mesurer les progrès de l’équité aussi bien entre filles et garçons qu’entre l’éducation prioritaire (EP) et l’éducation hors EP.
 
@@ -382,7 +377,6 @@ Les évaluations exhaustives des élèves à l’entrée en sixième, menées pa
 Seuls les résultats du 1er sous indicateur relatif aux mathématiques sont ciblés.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 15 -->
 
 A partir de leurs résultats à ces évaluations, les élèves sont répartis en six groupes selon leur niveau d’acquisition des compétences : des élèves les moins performants (groupe 1) aux élèves les plus performants (groupe 6).
 
@@ -427,7 +421,6 @@ Il s’agit d’un indicateur conjoncturel, qui mesure le taux d’accès d’un
 La population par âge est issue des estimations publiées chaque année par l’INSEE. Les deux dernières années sont soumises à révision ainsi, en 2023, les taux des sessions 2021 et 2022 sont encore provisoires.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLR – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -475,7 +468,6 @@ La population par âge est issue des estimations publiées chaque année par l�
 Cet indicateur mesure le taux d’accès d’une population théorique. Il ne s’agit pas du taux d’accès d’une génération réelle, qui ne peut être calculé que lorsque celle-ci a atteint 30 ans. En particulier, si les taux de redoublement évoluent et si les taux de réussite se modifient fortement, ce taux conjoncturel est déformé par rapport au taux d’accès réel d’une génération.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 17 -->
 
 Il est important d’éviter la confusion entre la notion de taux d’accès au baccalauréat, c’est-à-dire la proportion de bacheliers dans une génération et les notions de :
 
@@ -504,7 +496,6 @@ A la session 2023, le taux d’accès au baccalauréat des enfants de familles a
 Les dispositifs mis en place ces dernières années, tant du point de vue de l’aide à l’apprentissage (Devoirs faits en collège, stages de réussite...) que de l’orientation (Découverte des métiers) ou de lutte contre le décrochage scolaire devraient permettre l’augmentation des taux d’accès des enfants de familles appartenant aux PCS défavorisées toutes voies confondues.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Indicateur 2.3 : Proportion de jeunes âgés de 18 à 24 ans ne possédant ni CAP, ni BEP, ni diplôme plus élevé et qui ne poursuivent ni études, ni formation (champs public et privé)
 
@@ -547,7 +538,6 @@ Parmi les objectifs fixés à l’horizon 2030 :
 La diminution des taux de sorties précoces s’observe aussi bien chez les filles que chez les les garçons, mais il y a toujours davantage de sorties précoces parmi les garçons que parmi les filles : en 2022, 9,2 % des garçons en France contre 6 % des filles en France. Le nombre d’élèves décrocheurs en 2020 s’élèvent à 71 000, en baisse de 7,8 % par rapport à 2019.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 19 -->
 
 L’objectif de 9 % de la proportion d’élèves quittant prématurément l’éducation est d’ores et déjà atteint témoignant des effets du renforcement de l’ensemble des dispositifs en faveur de la persévérance scolaire. A la rentrée 2023, l’entrée en vigueur des premiers éléments de la réforme de la voie professionnelle y contribue : travail en groupes à effectifs réduits en français et en mathématiques, allocation au titre des périodes de formation en milieu professionnel, création des bureaux des entreprises pour assurer le lien entre l’établissement et le tissu économique, mise en place du dispositif « tous droits ouverts » qui évite les ruptures de parcours, etc.
 
@@ -604,7 +594,6 @@ Champ : public, France métropolitaine + DOM, étudiants en première et seconde
 Mode de calcul : il s’agit de la proportion d’étudiants en classes préparatoires issus de familles appartenant aux professions et catégories socioprofessionnelles (PCS) défavorisées parmi l’ensemble des étudiants en classes préparatoires. Cette proportion est obtenue en calculant le rapport du nombre d’étudiants de cette catégorie socioprofessionnelle en classes préparatoires sur le nombre d’étudiants en classes préparatoires de ce même champ.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLR – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -613,7 +602,6 @@ Les valeurs 2023 du « taux de poursuite des nouveaux bacheliers dans l’enseig
 La proportion d’élèves de familles de PCS défavorisées qui poursuivent des études supérieures en CPGE (classes préparatoires aux grandes écoles) est stable dans le public entre 2022 et 2023 mais en baisse de 0,7 point dans le privé entre 2021 et 2022. La cible 2023 peine à être atteinte. Le renforcement des politiques en faveur de l’égalité des chances, notamment l’extension du déploiement des cordées de la réussite, y compris en milieu rural avec l’augmentation du nombre de CPGE tête de cordée doit être poursuivi. La lutte contre l’auto censure fait également partie de cet enjeu de mixité sociale qui doit être renforcé au lycée.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 21 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -671,10 +659,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 23 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -806,10 +792,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 25 -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLR – RAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -911,14 +895,12 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 27 -->
 
 <!-- p. 29 -->
 
 # PROGRAMME 140 : Enseignement scolaire public du premier degré
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -939,7 +921,6 @@ La rentrée scolaire 2023, marquée par une nouvelle baisse des effectifs d’é
 Le plafonnement des effectifs des classes de GS, CP et CE1 à 24 élèves hors éducation prioritaire, débuté à la rentrée 2020, s’est poursuivi en 2023. Cette mesure complète le dédoublement des classes sur ces mêmes niveaux en éducation prioritaire. En permettant aux professeurs d’individualiser les apprentissages et d’être au plus près des élèves pour les aider à surmonter leurs difficultés, ces mesures confortent l’acquisition des savoirs fondamentaux par tous les élèves.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 31 -->
 
 Ce volontarisme pédagogique s’appuie sur le déploiement d’un enseignement explicite, structuré et progressif. Les repères de progression et des attendus de fin d’année pour le français et les mathématiques, entrés en vigueur à la rentrée 2019, continuent d’être la référence. Tout en préservant la cohérence des cycles, ces outils aident les professeurs à mieux organiser leur enseignement en précisant ce qui doit être acquis à la fin de chaque année scolaire du CP à la classe de CM2. Dans ce contexte, l’accompagnement et la formation continue des enseignants constituent un enjeu majeur pour faire évoluer les pratiques pédagogiques. Plusieurs guides sont mis à la disposition des professeurs pour construire et accompagner leur enseignement à l’école maternelle et à l’école élémentaire. En complément de ces ressources, le déploiement des plans de formation en français et en mathématiques sur l’ensemble des territoires en 2023 favorise une approche de la formation de proximité en constellations, avec déjà plus de 50 % des professeurs formés. À la rentrée 2023, le plan maternelle s’est déployé, après une première formation des formateurs nationaux au premier semestre, avec le triple objectif d’assurer le bien-être des élèves, de donner les mêmes chances de réussite à tous et de garantir des apprentissages ambitieux et adaptés.
 
@@ -956,7 +937,6 @@ La lutte contre les inégalités sociales et territoriales passe également par 
 L’ambition d’une école qui accueille l’ensemble des élèves, y compris les élèves en situation de handicap, est le premier engagement pris par le Président de la République lors de la Conférence nationale du handicap du 26 avril 2023. L’inclusion des élèves en situation de handicap au sein de l’école continue de s’améliorer : en 2022-2023,
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLR – RAP – Budget général / Budget annexe -->
 
 201 623 élèves en situation de handicap étaient scolarisés dans le premier degré public, contre 192 107 en 2021-2022, soit une augmentation de 5 %.
 
@@ -985,7 +965,6 @@ Enfin, l’engagement des jeunes dans des activités physiques et sportives pend
 ##### INDICATEUR 2.2 : Écarts de taux d'encadrement à l'école primaire entre éducation prioritaire (EP) et hors EP et proportion d'enseignants avec 5 ans et plus d'ancienneté en EP
 
 <!-- p. 33 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 33 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1027,7 +1006,6 @@ Limitée au domaine 1 du socle, cette évaluation porte sur deux composantes de 
 Chaque évaluation au niveau national se décline sur quatre secteurs : total public, REP+*, REP* et hors REP+*/REP* (la refondation de l’éducation prioritaire (EP) est pleinement déployée depuis la rentrée 2015 ; la liste des réseaux est arrêtée par le ministre chargé de l’éducation nationale). L’échantillon national constitué de 15 000 élèves permet de rendre les intervalles de confiance négligeables.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLR – RAP – Budget général / Budget annexe -->
 
 Les quatre premiers sous-indicateurs indiquent le pourcentage d’élèves maîtrisant la composante « Comprendre, s’exprimer en utilisant la langue française à l’oral et à l’écrit (domaine 1) » : total (public), REP+, REP et hors REP+/REP. Les quatre sous-indicateurs suivants indiquent le pourcentage d’élèves maîtrisant la composante « Comprendre, s’exprimer en utilisant les langages mathématiques, scientifiques et informatiques (domaine 1) » : total (public), REP+, REP et hors REP+/REP.
 
@@ -1046,7 +1024,6 @@ Les évaluations du niveau de maîtrise des compétences du socle sont réalisé
 Ces résultats mettent en évidence la nécessité de concentrer les efforts et transformations des pratiques pédagogiques sur les premières années de la scolarité : le Plan maternelle, plan de formation pluriannuel, met l’accent sur le développement de l’enfant et les conditions de son bien-être ainsi que la consolidation des connaissances des enseignants en français, mathématiques et éducation physique et sportive. Les dispositifs tels que les stages de réussite, l’École ouverte, ainsi que la publication des feuilles de routes dans le cadre des conseils académiques des savoirs fondamentaux doivent favoriser un accompagnement plus appuyé des élèves en difficulté. Les Plans mathématiques et français, déployés depuis 2020, se poursuivent, ce qui sera mis à profit pour permettre une progression du niveau d’acquisition des compétences par les élèves dans ces deux disciplines. L’objectif est de former 16 % de professeurs des écoles chaque année. La crise sanitaire a fortement impacté l’année scolaire 2020-2021 et 2021-2022. Le retard pris n’a pas encore été rattrapé. À la rentrée scolaire 2024, 52 % des enseignants (total des enseignants de la DEPP) auront été formé en français et 59 % en mathématiques.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 35 -->
 
 #### INDICATEUR
 
@@ -1086,7 +1063,6 @@ Cet indicateur se décline sur quatre secteurs : ensemble des élèves (total), 
 Une hausse de la « proportion d’élèves entrant en sixième avec au moins un an de retard » est observée en 2023 par rapport à l’année précédente, excepté en Rep+ où ce retard se stabilise, après une baisse continue depuis 2020. Cette proportion s’éloigne ainsi des cibles établies quel que soit le secteur. Elle s’élève à 6,5 % au total (+0,7 point par rapport à 2022), à 9,9 % en Rep+ comme en 2022, à 8,1 % en Rep (+0,2 point par rapport à 2022) et à 5,9 % hors éducation prioritaire (+0,7 point). L’évolution du discours institutionnel sur le redoublement, concrétisée par la modification du décret n° 2018-119 du 20 février 2018 relatif au redoublement, explique cette hausse progressive. Avant 2018, seules les « ruptures dans les apprentissages » pouvaient donner lieu à un redoublement. Après 2018, l’absence de progrès des élèves en dépit de la mise en place d’un accompagnement pédagogique peut aussi justifier un redoublement.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLR – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -1130,7 +1106,6 @@ Cet indicateur est renseigné à partir de l’enquête « postes » de la DGESC
 La loi n° 2005-102 du 11 février 2005 pour l’égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées a consacré le droit à l’éducation pour tous les enfants, quel que soit leur handicap, et favorisé le développement de la scolarisation de ces derniers en milieu ordinaire. Depuis 2005, on observe ainsi chaque année une progression du nombre d’élèves en situation de handicap scolarisés dans les écoles : à la rentrée 2023, les élèves en situation de handicap représentent 3,9 % des élèves scolarisés en milieu ordinaire dans le premier degré public. L’indicateur « scolarisation des élèves du premier degré en situation de handicap » mesure l’écart entre les besoins exprimés et les inclusions scolaires dans les dispositifs collectifs « ULIS écoles ». La proportion d’élèves en situation de handicap parmi les élèves du premier degré continue à augmenter (3,4 % en 2021, 3,6 % en 2022 et 3,9 % en 2023).
 
 <!-- p. 37 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 37 -->
 
 Dans ce contexte d’augmentation du nombre d’élèves en situation de handicap dans le premier degré, le « pourcentage de postes spécialisés en ULIS écoles occupés par des enseignants spécialisés ou en cours de spécialisation » passe de 65 % à 62,9 % entre 2022 et 2023, soit une baisse de 2,1 points. Ces résultats, qui restent en deçà des objectifs de 2023 (-11,1 points), illustrent les difficultés rencontrées pour pourvoir l’intégralité des postes proposés dans le contexte d’augmentation du nombre d’« ULIS écoles » (+79 en 2022 et +77 en 2023).
 
@@ -1178,7 +1153,6 @@ Une dotation globale non équilibrée ne témoigne pas nécessairement d’un ma
 Assurer la réussite de chaque élève constitue la priorité du ministère de l’Éducation nationale et de la jeunesse. Conformément à l’objectif de « promouvoir un aménagement équilibré du territoire éducatif en optimisant les moyens », les méthodes d’allocation des moyens doivent, dans le cadre de la maîtrise des dépenses publiques, veiller à l’équité des dotations académiques. Outre le poids de l’académie et la démographie des élèves, le modèle de répartition des moyens d’enseignement utilisé depuis la rentrée 2015 vise à mieux prendre en compte les inégalités sociales et territoriales, à partir d’indicateurs externes au système scolaire : revenu fiscal médian par unité de consommation, indicateurs INSEE… Ceux-ci reflètent des préoccupations plus qualitatives, telles que le maintien du service public dans les zones rurales, le respect des caractéristiques du réseau scolaire académique et la volonté de favoriser la réussite scolaire des élèves issus des catégories sociales les plus défavorisées.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLR – RAP – Budget général / Budget annexe -->
 
 Les moyens mobilisés au titre de l’équité territoriale, qui sont alloués en priorité aux académies « déficitaires », permettent d’atténuer les écarts avec les académies « excédentaires ». La convergence des académies vers leur dotation cible s’effectue sur une trajectoire pluriannuelle.
 
@@ -1227,7 +1201,6 @@ Sous-indicateur : « Proportion d’enseignants avec 5 ans et plus d’anciennet
 Le champ comprend les enseignants en activité à la date d’observation, titulaires de leur poste, les enseignants stagiaires, les enseignants en affectation provisoire ou à l’année ainsi que les remplaçants sur support vacant. Les données sont extraites des bases de gestion des personnels du ministère (BSA).
 
 <!-- p. 39 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 39 -->
 
 L’ancienneté des enseignants correspond à la différence entre la date d’observation (novembre année AAAA) et la première date d’arrivée dans l’établissement où se trouve cet enseignant (sans interruption). Ce mode de calcul permet ainsi de corriger le biais inhérent au type d’affectation : le calcul est similaire pour les personnes en affectation provisoire, à l’année ou en poste définitif.
 
@@ -1244,7 +1217,6 @@ Par ailleurs, le sous-indicateur mesurant la « proportion d’enseignants avec 
 Les données relatives à la « Proportion d’enseignants avec 5 ans et plus d’ancienneté dans une école en éducation prioritaire » ne sont pas encore disponibles pour l’année 2023. Elles seront renseignées au PAP 2025.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLR – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits
 
@@ -1303,7 +1275,6 @@ Les données relatives à la « Proportion d’enseignants avec 5 ans et plus d�
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 41 -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1331,7 +1302,6 @@ Les données relatives à la « Proportion d’enseignants avec 5 ans et plus d�
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p042-t164 pages=42 lignes="Prévision LFI 2022|Consommation 2022" -->
 - **Titre** : 2022 / CRÉDITS DE PAIEMENT
@@ -1383,7 +1353,6 @@ Les données relatives à la « Proportion d’enseignants avec 5 ans et plus d�
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 43 -->
 
 <!-- tableau id=p043-t170 pages=43 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -1422,7 +1391,6 @@ Les données relatives à la « Proportion d’enseignants avec 5 ans et plus d�
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p044-t136 pages=44 -->
 - **Titre** : ARRÊTÉS DE REPORT DE FDC
@@ -1470,7 +1438,6 @@ Les données relatives à la « Proportion d’enseignants avec 5 ans et plus d�
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 45 -->
 
 ## Justification au premier euro
 
@@ -1515,7 +1482,6 @@ Les données relatives à la « Proportion d’enseignants avec 5 ans et plus d�
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLR – RAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -1552,7 +1518,6 @@ Des arrêtés de rattachement de fonds de concours et d’attribution de produit
 - 7 434 461 € sur le fonds de concours n° 1-2-00647 « Investissement d’avenir : participation aux dépenses hors titre 2 du programme 140 » ;
 
 <!-- p. 47 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 47 -->
 
 - 422 921 € sur le fonds de concours n° 1-2-00884 « Participations diverses aux dépenses dans le domaine de l’éducation » ;
 
@@ -1584,7 +1549,6 @@ Plusieurs mouvements de fongibilité asymétrique, pour un montant total de 15 9
 - la mise à disposition d’agents auprès de maisons départementales de personnes handicapées (MDPH) conformément à la convention entre l’académie d’Orléans-Tours et les MDPH de l’Indre, de l’Indre-et-Loire et du Cher, pour un montant de 72 933 €.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLR – RAP – Budget général / Budget annexe -->
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -1624,7 +1588,6 @@ Les « corrections techniques » prennent en compte les effets frictionnels ment
 Ces changements de périmètre font l’objet, lorsqu’il s’agit d’un mouvement pérenne, de corrections techniques dans la LFI 2024.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 49 -->
 
 L’écart à la LFI est de -2 745 ETPT, après – 3 087 ETPT en 2022, il s’explique principalement par un nombre de sorties supérieur aux prévisions sous-jacentes à la LFI, partiellement compensés par des recrutements de non titulaires plus tardifs dans l’année, tel que détaillé dans la partie suivante.
 
@@ -1662,7 +1625,6 @@ Le solde des entrées-sorties sur ce programme s’établit à -642 ETP, soit un
 Les 12 401 départs de personnels relevant de la catégorie « enseignants du premier degré » sont supérieurs de +1 401 ETP à ceux prévus en LFI. La sur-exécution s’explique principalement par les démissions, la progression des sorties temporaires telles que les temps partiels, les disponibilités ou encore les congés parentaux. Le nombre de départs en retraite est proche de la prévision (+32 ETP). Depuis 2019, les psychologues de l’Éducation nationale dont le corps a été créé en septembre 2017 sont distingués dans les documents budgétaires. Leurs sorties s’élèvent à 208 ETP, dont 120 départs en retraite, elles ne sont que partiellement compensées par les entrées au concours.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLR – RAP – Budget général / Budget annexe -->
 
 S’agissant de la catégorie d’emplois « enseignants stagiaires », le nombre de départs s’élève à 9 479 ETP et correspond principalement à la prise de fonction des stagiaires de la session 2022 qui entrent dans la catégorie d’emplois des « enseignants du premier degré ».
 
@@ -1704,7 +1666,6 @@ Par convention, la rubrique « Services régionaux » a été complétée avec l
 Dans la rubrique « Autres » figurent les enseignants affectés à un poste adapté au centre national d’enseignement à distance (CNED) rémunérés par les rectorats.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 51 -->
 
 <!-- tableau id=p051-t136 pages=51 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -1757,7 +1718,6 @@ L’action 06 « Pilotage et encadrement pédagogique » finance les inspecteurs
 Le montant de la contribution employeur au compte d’affectation spéciale des pensions s’est élevé à 8 837,7 M€, dont 8 799,9 M€ au titre des pensions civiles (taux de 74,28 %) et 37,7 M€ au titre des allocations temporaires d’invalidité. L’écart à la LFI correspond à une sous consommation de 152,3 M€ représentant 1,7 % des crédits inscrits à ce titre.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLR – RAP – Budget général / Budget annexe -->
 
 ##### PRESTATIONS SOCIALES EMPLOYEURS
 
@@ -1805,7 +1765,6 @@ Le schéma d’emplois impacte l’exécution 2023 pour -32,1 M€, en raison no
 Le GVT solde s’élève à 124,6 M€ (hors CAS pensions), correspondant à 0,75 % de la masse salariale du programme. Le GVT positif (273,59 M€ hors CAS), soit 1,65 % de la masse salariale, est compensé pour partie par le GVT négatif pour un montant de -149,00 M€ hors CAS, soit –0,90 % de la masse salariale.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 53 -->
 
 La ligne « Rebasage de dépenses au profil atypique hors GIPA » (-67,9 M€) correspond notamment aux retenues pour faits de grève constatées en 2023 (-58,6 M€), aux rétablissements de crédits (-14,9 M€) et au versement de la prime de précarité en 2023 (5,6 M€).
 
@@ -1854,7 +1813,6 @@ Au total, les personnels relevant du programme 140 ont bénéficié de mesures c
 Cette enveloppe couvre l’extension en année pleine de la revalorisation et de l’extension de la prime d’attractivité engagée en 2022 prévue pour les enseignants en début et milieu de carrière (8,5 M€). Elle reflète aussi l’extension en année pleine de l’indemnité servie aux professeurs fonctionnaires stagiaires lauréats des nouveaux concours enseignants et l’amélioration de la prise en compte de l’expérience professionnelle au moment du reclassement dans la grille des lauréats issus des 3es concours (6,8 M€).
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLR – RAP – Budget général / Budget annexe -->
 
 Cette enveloppe assure le déploiement des mesures de revalorisation nouvelles portées par le Gouvernement au bénéficie des personnels enseignants pour leur pleine reconnaissance et pour l’amélioration du système éducatif pour un montant de 298 M€ dont 233,5 M€ au titre d’une revalorisation inédite et sans condition des enseignants mise en œuvre à la rentrée scolaire 2023.
 
@@ -1865,7 +1823,6 @@ Cette enveloppe permet également le déploiement progressif des revalorisations
 Elle finance la poursuite de la mise en œuvre des dernières mesures issues du protocole Parcours professionnels, carrières et rémunérations pour un montant de 7,9 M€ HCAS.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 55 -->
 
 ### Dépenses pluriannuelles
 
@@ -1890,7 +1847,6 @@ Les crédits pédagogiques sont à différencier des crédits relevant du « Fon
 Certaines actions pédagogiques liées aux besoins éducatifs particuliers dans l’enseignement du premier degré sont également financées sur ces crédits.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p056-t140 pages=56 -->
 - **Titre** : Les crédits pédagogiques (TNE inclus) s’élèvent à 12,2 M€ en CP et sont répartis comme suit :
@@ -1931,7 +1887,6 @@ Le nombre d’agents indemnisés est en augmentation de +1,8 % par rapport à 20
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 57 -->
 
 <!-- tableau id=p057-t171 pages=57 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1965,12 +1920,10 @@ Le nombre d’agents indemnisés est en augmentation de +1,8 % par rapport à 20
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLR – RAP – Budget général / Budget annexe -->
 
 L’essentiel des consommations de ce programme s’effectue en AE=CP. Néanmoins, des engagements tardifs notamment relatifs aux crédits pédagogiques et à la formation sont intervenus en fin de gestion. Cela se traduit, chaque année, par un différentiel de la consommation en AE et en CP dont le volume est difficilement prévisible.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 59 -->
 
 ### Justification par action
 
@@ -2011,7 +1964,6 @@ Les dépenses de fonctionnement courant imputées sur cette action correspondent
 Le solde correspond au versement de diverses subventions.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLR – RAP – Budget général / Budget annexe -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -2054,7 +2006,6 @@ Les crédits de fonctionnement consommés sur cette action concernent majoritair
 Prévues en LFI à hauteur de 6 902 770 €, les dépenses se sont élevées à 6 752 132 € en AE et 6 341 544 € en CP. Crédits pédagogiques : 4 220 819 € en AE et 3 800 761 € en CP (4 328 738 € prévus en LFI), dont 20 000 € en AE=CP correspondant à une subvention pour charges de service public à la Fédération des Œuvres Laïques.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 61 -->
 
 ##### Frais de déplacement : 2 493 816 € en AE et 2 503 215 € en CP (2 574 032 € prévus en LFI)
 
@@ -2085,7 +2036,6 @@ Un protocole d’accord transitoire d’un an renouvelable a été signé le 29 
 Par ailleurs, les deux accords couvrant la période 2009-2011, signés le 4 décembre 2009 avec, d’une part, la Société des auteurs, compositeurs et éditeurs de musique (SACEM) pour l’interprétation vivante d’œuvres musicales, l’utilisation d’enregistrements sonores d’œuvres musicales et l’utilisation de vidéo-musiques, et, d’autre part, avec la Société des producteurs de cinéma et de télévision (PROCIREP) pour l’utilisation des œuvres cinématographiques et audiovisuelles, se reconduisent tacitement par période triennale. Ils ont été reconduits pour la période 2021-2023. Ils prévoient une indexation des redevances sur l’indice de l’évolution des salaires dans le secteur des arts, spectacles et activités récréatives. Le solde (997 294 € en AE et 1 000 894 € en CP) correspond à des subventions accordées à des associations et fondations soutenant les politiques éducatives développées dans l’enseignement élémentaire (348 480 € en AE=CP) ainsi qu’à des partenariats pour le financement de voyages scolaires et de classes culturelles transplantées (648 814 € en AE et 652 414 € en CP) qui permettent la fréquentation notamment de lieux culturels (musées, sites et monuments historiques, etc. – cf. coûts synthétiques crédits pédagogiques).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p062-t346 pages=62 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 03 – Besoins éducatifs particuliers
@@ -2120,7 +2070,6 @@ L’exécution hors-titre 2 s’élève à 10 904 651 € en AE et 10 914 818 �
 Les crédits de fonctionnement de l’action 03 « Besoins éducatifs particuliers » recouvrent principalement les crédits pédagogiques et les frais de déplacement. Prévues en LFI à hauteur de 4 540 873 €, les dépenses se sont élevées à 4 856 737 € en AE et 4 872 798 € en CP, après correction des erreurs d’imputation.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 63 -->
 
 ##### Crédits pédagogiques : 245 131 € en AE et 263 417 € en CP (615 475 € prévus en LFI)
 
@@ -2162,7 +2111,6 @@ Des dépenses d’intervention ont été réalisées pour un montant de 6 049 54
 L’exécution hors-titre 2 s’élève à 17 681 651 € en AE et 17 807 435 € en CP, après correction des erreurs d’imputation.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLR – RAP – Budget général / Budget annexe -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -2189,7 +2137,6 @@ Les dépenses d’intervention s’élèvent à 1 056 593 € en AE=CP et couvre
 Ces crédits intègrent également le programme de recherche « Lecture » (500 000 €) conduit par l’association « Agir pour l’école » dont l’objectif est de favoriser la réussite de tous les élèves dans l’apprentissage de la lecture. Cette action, reconduite en 2023, complète les différentes expérimentations menées sur le territoire dans les classes de grande section de maternelle, de cours préparatoire dédoublées et de cours élémentaire de première année de l’éducation préparatoire.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 65 -->
 
 <!-- tableau id=p065-t167 pages=65 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 05 – Remplacement
@@ -2236,7 +2183,6 @@ Ces crédits intègrent également le programme de recherche « Lecture » (500 
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLR – RAP – Budget général / Budget annexe -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -2271,7 +2217,6 @@ Les dépenses de l’action 06 « Pilotage et encadrement pédagogique » porten
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 67 -->
 
 Les dépenses de l’action 07 « Personnels en situations diverses » portent sur le Fonds d’innovation pédagogique (FIP) mis en œuvre en 2023 dans le cadre du programme « Notre école, faisons-la ensemble » (NEFE).
 
@@ -2292,7 +2237,6 @@ Sur les 33 M€ mobilisables en 2023, 31,4 M€ ont été délégués aux acadé
 Dans le premier degré, le circuit de la dépense des projets pédagogiques peut prendre différentes formes : achat direct par les académies, subvention aux communes ou groupement de communes, versement à un EPLE qui prend en charge les acquisitions de matériel prévues par une ou plusieurs écoles. Selon les modalités retenues, le décalage entre la consommation des AE et des CP peut être important.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLR – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2323,7 +2267,6 @@ Dans le premier degré, le circuit de la dépense des projets pédagogiques peut
 # PROGRAMME 141 : Enseignement scolaire public du second degré
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -2344,7 +2287,6 @@ Au LEGT, l’introduction des mathématiques dans le tronc commun en classe de 1
 Scolariser et faire réussir tous les élèves, quels que soient leur lieu et leurs conditions de vie, qu’ils soient ou non en situation de handicap, constitue un enjeu majeur. Les parcours scolaires des élèves en situation de handicap se diversifient et s’allongent, traduisant ainsi la continuité des apprentissages désormais permise par l’École inclusive. Faire en sorte que tous les élèves qui doivent être accueillis le soient, mais aussi que leurs conditions d’accueil, d’accompagnement, notamment pédagogique, et d’apprentissage rendent possible leur épanouissement et leur plein accomplissement est essentiel. La poursuite du recrutement et de la revalorisation des accompagnants d’élèves en situation de handicap (AESH) ainsi que le déploiement de dispositifs médico-sociaux intégrés, contribuent au succès de l’École inclusive. La prise en compte des spécificités de chaque territoire participe de la lutte contre les inégalités. L’implantation de sections internationales dans les établissements les moins favorisés, l’augmentation du nombre d’élèves boursiers dans les établissements les plus favorisés, l’amplification des travaux autour de la sectorisation des établissements accroissent la mixité sociale. Le dispositif « Vacances apprenantes », qui renforce la continuité éducative en articulant mieux le travail de l’école et des acteurs associatifs, les cordées de la réussite, le tutorat ou le mentorat consolident le parcours de formation des élèves qui en ont le plus besoin. Le développement des « campus d’excellence », construits en lien étroit avec les régions et les entreprises, crée de nouveaux lieux de vie et d’innovation et proposent aux jeunes une large gamme de formations dans un champ d’activité d’avenir. Les Cités éducatives des quartiers prioritaires de la politique de la ville continuent quant à elles de renforcer la mobilisation et l’articulation des politiques locales engagées autour de l’enjeu éducatif sur tous les temps de la vie de l’élève. Certaines se sont engagées dans l’expérimentation d’un accueil élargi de 8h00 à 18h00. Pour accompagner des établissements qui ne relèvent pas de l’éducation prioritaire, les contrats locaux d’accompagnement (CLA), permettent d’appuyer les équipes éducatives sur l’ensemble des problématiques ayant un impact sur la réussite des élèves, à travers la prise en compte « sur mesure » et ponctuelle des besoins d’enseignement et des stratégies à mettre en œuvre. Le label « internat d’excellence », qui encourage l’ambition des élèves et facilite leur mobilité, a bénéficié d’un nouvel appel à manifestation d’intérêt. Dans les territoires ruraux ou de montagne, le recours aux ressources numériques, le renforcement des liaisons école-collège, ou encore l’extension à tous les départements des « Territoires éducatifs ruraux » (TER), sont autant d’outils au service de la justice sociale et territoriale. L’éducation artistique et culturelle concourt à la recherche de l’égalité d’accès à la culture et au bien-être des élèves. Déjà bien ancrée dans les pratiques pour les élèves de la 4e à la terminale, la part collective du Pass culture (90 % des EPLE l’ont activée et 50 % des élèves éligibles en bénéficient) a été étendue aux classes de 6e et de 5e à la rentrée scolaire 2023. Guidé par un objectif d’équité, l’État lutte contre les inégalités en mettant en œuvre une optimisation des moyens autorisant des mesures d’accompagnement pédagogique et éducatif plus soutenues dans les territoires et les établissements qui en ont le plus besoin. L’optimisation et l’équité dans l’utilisation des moyens nécessitent que tous les élèves bénéficient de l’intégralité des heures d’enseignement auxquelles ils ont droit. La question du remplacement des enseignants absents constitue une préoccupation majeure. Pour limiter les heures d’enseignement non assurées, le déploiement du PACTE à la rentrée 2023 a comme objectif d’encourager la mobilisation des personnels à l’échelle de l’établissement pour des missions de remplacement de courte durée. Mieux accompagner les élèves dans leurs choix
 
 <!-- p. 71 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 71 -->
 
 À la rentrée scolaire 2023, le déploiement de la découverte des métiers dès la 5e et sur tout le cycle 4 offre aux élèves les informations et perspectives leur permettant de construire progressivement leur parcours. La promotion de l’égalité entre les filles et les garçons et la prévention des stéréotypes sociaux ou de genre sont au cœur de ces démarches. La réforme du lycée général et la transformation de la voie professionnelle concourent à l’objectif d’acquisition par les élèves de compétences visant à favoriser la poursuite d’études dans l’enseignement supérieur ou l’insertion professionnelle. Dans ce cadre, l’accompagnement à l’orientation est essentiel afin que les élèves élaborent leur propre parcours de manière réfléchie et éclairée.
 
@@ -2353,7 +2295,6 @@ Au lycée général, les spécialités offrent en outre la possibilité de chois
 Au lycée professionnel, l’organisation de la classe de 2de par famille de métiers, la co-intervention des professeurs ou encore la réalisation d’un chef-d’œuvre, offrent aux élèves une meilleure progressivité et une meilleure lisibilité des parcours envisageables. A la rentrée scolaire 2023, la mise en place des 12 mesures de la réforme contribue à faire du lycée professionnel un choix d’avenir pour les jeunes et les entreprises (gratification des périodes de stages, dispositifs de lutte contre le décrochage, rénovation de la carte des formations, création d’un bureau des entreprises dans chaque lycée professionnel, effectifs réduits dans les enseignements fondamentaux…). Elles éclairent davantage le choix de la spécialité de baccalauréat professionnel effectué à l’issue de la classe de 2de. Cette nouvelle organisation s’ajoute à l’accompagnement renforcé à l’orientation proposé aux élèves et participe à la construction de leur projet professionnel. Parmi les nombreuses évolutions, le CAP peut être obtenu en 1, 2 ou 3 ans, selon le parcours scolaire et le projet professionnel de chacun. Les parcours mixtes de formation, permettant de terminer en apprentissage un parcours engagé sous statut scolaire, facilitent l’insertion professionnelle des jeunes apprentis. Dans ce cadre, tous les lycées professionnels et polyvalents ont désormais la possibilité d’accueillir des apprentis. Ils peuvent ainsi proposer aux élèves un parcours sécurisé en apprentissage, sans les changer de structure. Par ailleurs, l’obligation de formation des jeunes de 16 à 18 ans qui ne sont ni en études, ni en formation, ni en emploi, aide à identifier les jeunes concernés pour les accompagner vers la reprise d’études et l’insertion professionnelle. Le développement des structures de retour à l’école, les actions mises en œuvre au niveau académique par les MLDS et les plateformes de suivi et de soutien aux décrocheurs, ainsi que les deux dispositifs lancés en 2023, « Tous droits ouverts » et « Ambition emploi », contribuent à la lutte contre le décrochage scolaire et apportent une réponse adaptée à la sécurisation des parcours.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLR – RAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -2392,7 +2333,6 @@ INDICATEUR 3.3 : Pourcentage d'heures d'enseignement non assurées (pour indispo
 ##### INDICATEUR 3.4 : Pourcentage d'heures d'enseignement délivrées devant des groupes de dix élèves ou moins
 
 <!-- p. 73 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 73 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2432,7 +2372,6 @@ Limitée au domaine 1 du socle, cette évaluation porte sur deux composantes de 
 Chaque évaluation au niveau national se décline sur quatre secteurs : total public, REP+*, REP* et hors REP+*/REP*.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLR – RAP – Budget général / Budget annexe -->
 
 L’échantillon national constitué de 15 000 élèves permet de rendre les intervalles de confiance négligeables.
 
@@ -2472,7 +2411,6 @@ Pour la 6e, qui constitue la dernière année du cycle 3, la première évaluati
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 75 -->
 
 Commentaires techniques
 
@@ -2528,7 +2466,6 @@ Mode de calcul :
 Cet indicateur doit permettre, sous réserve d’être attentif aux conditions de comparabilité, liées notamment aux caractéristiques sociales des publics concernés, d’analyser l’ampleur et l’évolution des écarts entre les résultats au diplôme national du brevet (DNB) des élèves scolarisés en éducation prioritaire et les résultats des élèves des collèges publics hors éducation prioritaire (« hors EP* »).
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLR – RAP – Budget général / Budget annexe -->
 
 L’indicateur est fondé sur les deux écarts « a – c » et « b – c », avec :
 
@@ -2582,7 +2519,6 @@ ST2S : sciences et technologies de la santé et du social.
 Toutes les réalisations 2023 de l’indicateur 1.4 « mixité des filles et des garçons en terminale » sont à la hausse, exceptée la dernière concernant la part de garçons ayant choisi la spécialité HGGSP. La proportion de filles en terminale STI2D augmente chaque année depuis 2016. Pour 2023, l’amélioration est de +1,3 point par rapport à l’année précédente.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 77 -->
 
 De même, la proportion de garçons en terminale ST2S est en augmentation depuis 2016 et gagne +0,9 point en 2023 par rapport à 2022.
 
@@ -2627,7 +2563,6 @@ Cet indicateur mesure la capacité des lycées d’enseignement général et tec
 Il ne s’agit pas du taux d’accès au baccalauréat d’une promotion d’élèves de seconde, mais d’un taux d’accès transversal, produit des taux d’accès de seconde en première, de première en terminale et de terminale au baccalauréat, pour l’année scolaire considérée.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLR – RAP – Budget général / Budget annexe -->
 
 Taux d’accès à un CAP, un baccalauréat professionnel ou un BTS des élèves et apprentis de première année des cycles de formation correspondants
 
@@ -2685,7 +2620,6 @@ Il est décliné par réseau REP+, REP, hors REP+/REP.
 *EP : éducation prioritaire.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 79 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -2731,7 +2665,6 @@ Pourcentage de postes spécialisés (coordonnateurs ULIS) occupés par des ensei
 Cet indicateur est renseigné par l’enquête « Postes » de la DGESCO auprès des directions des services départementaux de l’éducation nationale (IEN-ASH), normalement conduite au premier trimestre de l’année scolaire N / N+1 pour la valeur de réalisation N. Cet indicateur est calculé comme suit : Nombre de postes ULIS occupés par des personnes spécialisées ou en cours de spécialisation/ Nombre total de postes ULIS. Nombre total de postes ULIS = Nombre de postes ULIS occupés par des personnes spécialisées ou en cours de spécialisation + nombre de postes ULIS occupés par des personnes non spécialisées + nombre de postes ULIS non occupés.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLR – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -2766,7 +2699,6 @@ Source des données : MESR-DGESIP-DGRI SIES et MENJ-DEPP
 Champ : bacheliers des établissements publics (y compris de ceux qui relèvent du ministère de l’agriculture) et privés France métropolitaine + DROM.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 81 -->
 
 Mode de calcul :
 
@@ -2835,7 +2767,6 @@ Numérateur : bacheliers professionnels, par voie scolaire ou par voie d’appre
 Dénominateur : bacheliers professionnels de l’académie de scolarisation session N. Ce taux ne tient pas compte des inscriptions en STS dans le cadre de poursuites d’études sous contrat de professionnalisation.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLR – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -2846,7 +2777,6 @@ Les données relatives à l’indicateur 2.1 « Poursuite d’études des nouvea
 Ce taux baisse de 0,4 point entre 2021 et 2022 chez les filles tandis qu’il progresse légèrement pour les garçons (+0,1 point). L’origine sociale reste un facteur déterminant dans la poursuite d’études. Pour lutter contre ce déterminant, il s’agit à la fois d’ouvrir davantage l’accès aux voies d’excellence en collaboration avec les établissements de l’enseignement supérieur, et de lever les obstacles psychologiques, sociaux et culturels qui peuvent freiner l’accès des jeunes aux formations de l’enseignement supérieur, notamment aux filières d’excellence. Après une baisse continue entre 2019 et 2021 (-4,2 points), le « Taux de poursuite dans les 4 filières de l’enseignement supérieur des nouveaux bacheliers issus de familles appartenant aux PCS défavorisées » remonte de 1,4 point en 2022 et s’établit à 61,6 %. De plus, la « Proportion d’élèves de familles appartenant aux PCS défavorisées parmi les élèves de CPGE » se stabilise à 12,3 % (comme en 2022) alors qu’une tendance à la baisse était observée les années précédentes. Cette évolution positive peut en partie s’expliquer par l’adhésion au dispositif des Cordées de la réussite qui a été renforcé cette année encore. La loi n° 2013-660 du 22 juillet 2013 relative à l’enseignement supérieur et la recherche, qui donne notamment la priorité aux bacheliers professionnels pour l’accès aux sections de techniciens supérieurs, a entrainé une hausse du taux de poursuite des bacheliers professionnels en BTS. Après un léger creux probablement dû à la crise sanitaire, le taux continue de s’améliorer en 2021 (+3,8 points) et en 2022 (+0,4 point) et s’établit à 38,7 %. Le taux de poursuite des bacheliers technologiques vers un DUT continue d’augmenter avec une hausse de 0,6 point (14,5 % en 2021 vs 15,1 % en 2022) après un bond de 2,9 points en 2021. Le renforcement de l’accompagnement vers une orientation choisie et la mise en œuvre de l’obligation de formation des 16-18 ans doivent permettre une progression des taux de poursuite d’études des élèves dans les différentes filières qui leur sont proposées.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 83 -->
 
 #### INDICATEUR
 
@@ -2894,7 +2824,6 @@ Note  : L’emploi mesuré par InserJeunes inclut pour la première fois l’emp
 L’indicateur « Taux d’emploi 6 mois après la sortie de formation selon le diplôme préparé » est basé sur le dispositif InserJeunes, qui permet de rendre compte de l’insertion professionnelle des sortants de formation professionnelle en lycée. La première mesure du taux d’emploi, utilisée pour cet indicateur, est réalisée 6 mois après la sortie de formation, puis renouvelée 12, 18 et 24 mois après cette sortie. Pour la première fois cette année, l’emploi public est pris en compte dans les chiffres de ce dispositif. Outre les taux d’emploi après la sortie de formation, le dispositif InserJeunes constitue un outil utile aux jeunes afin de mieux préparer leur projet de formation, dans la mesure où il permet de calculer et de diffuser (sous réserve d’effectifs suffisants) pour chaque établissement des indicateurs relatifs aux taux de poursuite d’études, d’interruption en cours de formation, et à la valeur ajoutée de l’établissement sur le taux d’emploi.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLR – RAP – Budget général / Budget annexe -->
 
 Les taux d’emploi à 6 mois avec ou sans diplôme sont tous en augmentation entre 2022 et 2023 et seul le « Taux d’emploi 6 mois après la sortie de formation des élèves de BTS ayant obtenu le diplôme » n’atteint pas la cible pour 0,4 %. Ces hausses conséquentes (entre 5 et 8 points) peuvent en partie s’expliquer par la rupture de série du mode de calcul qui inclut désormais l’emploi public dans la statistique.
 
@@ -2942,7 +2871,6 @@ Les académies pour lesquelles l’écart à la dotation théorique est supérie
 - les mieux dotées (dotation constatée — dotation théorique > 2 % de la dotation théorique) ;
 
 <!-- p. 85 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 85 -->
 
 - les moins dotées (dotation théorique — dotation constatée > 2 % de la dotation théorique).
 
@@ -2988,7 +2916,6 @@ Mode de calcul :
 Il s’agit ici de rendre compte de l’effort de compensation fait en direction des élèves de l’éducation prioritaire, afin que ceux-ci bénéficient de conditions d’enseignement améliorées.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLR – RAP – Budget général / Budget annexe -->
 
 L’indicateur compare le nombre d’élèves par division (classe) de chaque type de collège de l’éducation prioritaire au nombre d’élèves par division dans les autres collèges publics.
 
@@ -3040,7 +2967,6 @@ Les causes des heures d’enseignement non assurées sont liées à :
 Ces deux premières catégories de raisons sont regroupées dans le premier sous-indicateur « pour indisponibilité des locaux ou des enseignants ».
 
 <!-- p. 87 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 87 -->
 
 Les causes des heures d’enseignement non assurées sont également liées aux :
 
@@ -3077,7 +3003,6 @@ Durant l’année scolaire 2022-2023, 4,1 % des heures d’enseignement n’ont 
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLR – RAP – Budget général / Budget annexe -->
 
 Commentaires techniques
 
@@ -3100,7 +3025,6 @@ L’indicateur 3.4 « Pourcentage d’heures d’enseignement délivrées devant
 Dans les classes de collège et lycées, le « Pourcentage d’heures d’enseignement délivrées devant des groupes de dix élèves ou moins » augmente légèrement. En LP, il baisse de 0,8 % et retrouve le niveau de 2021 après une hausse en 2022, en SEGPA il augmente de +1,2 point. Suite à une augmentation très importante du « Pourcentage d’heures d’enseignement délivrées devant des groupes de dix élèves ou moins » dans le post-bac en 2022 ; les taux baissent de 0,2 % en CPGE et de 5,3 % en STS. Les efforts d’optimisation des effectifs en CPGE et STS ont fait effet.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 89 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -3145,7 +3069,6 @@ Dans les classes de collège et lycées, le « Pourcentage d’heures d’enseig
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p090-t164 pages=90 lignes="Prévision LFI 2023|Consommation 2023" -->
 - **Titre** : 2023 / CRÉDITS DE PAIEMENT
@@ -3186,7 +3109,6 @@ Dans les classes de collège et lycées, le « Pourcentage d’heures d’enseig
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 91 -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3261,7 +3183,6 @@ Dans les classes de collège et lycées, le « Pourcentage d’heures d’enseig
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p092-t438 pages=92 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3293,7 +3214,6 @@ Dans les classes de collège et lycées, le « Pourcentage d’heures d’enseig
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 93 -->
 
 <!-- tableau id=p093-t157 pages=93 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -3348,7 +3268,6 @@ Dans les classes de collège et lycées, le « Pourcentage d’heures d’enseig
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p094-t324 pages=94 -->
 - **Titre** : ARRÊTÉS DE REPORT DE FDC
@@ -3388,7 +3307,6 @@ Dans les classes de collège et lycées, le « Pourcentage d’heures d’enseig
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 95 -->
 
 <!-- tableau id=p095-t164 pages=95 -->
 - **Titre** : DÉCRETS DE VIREMENT
@@ -3419,7 +3337,6 @@ Dans les classes de collège et lycées, le « Pourcentage d’heures d’enseig
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 PLR – RAP – Budget général / Budget annexe -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -3447,7 +3364,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 97 -->
 
 ## Justification au premier euro
 
@@ -3494,7 +3410,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p098-t136 pages=98 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -3531,7 +3446,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 - l’arrêté du 2 février 2023 portant report de crédits a abondé les crédits à hauteur de 2 430 986 € en AE=CP au titre de fonds de concours non consommés en 2022.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 99 -->
 
 ##### Sur le hors titre 2 : +57,5 M€ en AE et +60 M€ en CP
 
@@ -3574,7 +3488,6 @@ Des arrêtés de rattachement de fonds de concours et d’attribution de produit
 - 8 474 € sur le fonds de concours n° 1-2-00441 « Investissement d’avenir : innovation numérique pour l’excellence éducative ».
 
 <!-- p. 100 -->
-<!-- entete-page: 100 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p100-t151 pages=100 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -3604,7 +3517,6 @@ Plusieurs mouvements de fongibilité asymétrique, d’un montant total de 1 185
 - la couverture des dépenses de masse salariale nécessaires à l’exécution de la mission de l’Agence nationale pour la rénovation urbaine (ANRU) dans le cadre du programme d’investissements d’avenir (PIA) et de la convention financière avec l’État associée, pour un montant de 229 955.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 101 -->
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -3646,7 +3558,6 @@ Dans la colonne « Mesures de transfert », sont comptabilisés en ETPT, le cas 
 Les « corrections techniques » prennent en compte les effets frictionnels mentionnés supra et les changements de périmètre dans les décomptes opérés par catégorie d’emplois entre 2022 et 2023. Elles visent également à corriger les écarts de consommations d’emplois infra annuels. Ces changements de périmètre font l’objet, lorsqu’il s’agit d’un mouvement pérenne, de corrections techniques dans la LFI 2024.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 PLR – RAP – Budget général / Budget annexe -->
 
 L’écart à la LFI est de -4 613 ETPT en 2023 après – 5 024 ETPT en 2022, il s’explique principalement par un rattrapage, tardif en 2023, de la sous-consommation du schéma d’emplois constaté fin 2022.
 
@@ -3688,7 +3599,6 @@ Les 6 949 sorties figurant dans la catégorie « enseignants stagiaires » corre
 Les 11 135 départs des personnels relevant de la catégorie « enseignants du second degré » comprennent 7 179 départs en retraite. Les départs en retraite dans cette catégorie d’emplois sont légèrement inférieurs à ceux prévus en LFI (-331 ETP), de même que les autres sorties (autres départs, définitifs ou temporaires, et sorties de personnels non titulaires, -52 ETP).
 
 <!-- p. 103 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 103 -->
 
 Les sorties dans les autres catégories d’emplois (personnels d’encadrement, personnels d’accompagnement et de suivi des élèves et personnels administratifs, techniques et de service) s’établissent à 3 430 ETP et sont supérieures à la LFI (+559 ETP)
 
@@ -3724,7 +3634,6 @@ La rubrique « Services régionaux » regroupe les effectifs des « services dé
 Par convention, les enseignants du second degré affectés dans des établissements scolaires qui ne font pas partie des opérateurs de l’État, sont comptabilisés parmi les effectifs en services déconcentrés.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 PLR – RAP – Budget général / Budget annexe -->
 
 Dans la rubrique « Autres » figurent les enseignants en réadaptation au centre national d’enseignement à distance (CNED) rémunérés par les rectorats.
 
@@ -3779,7 +3688,6 @@ Dans la rubrique « Autres » figurent les enseignants en réadaptation au centr
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 105 -->
 
 COMPTE D’AFFECTATION SPECIALE DES PENSIONS
 
@@ -3827,7 +3735,6 @@ Le montant de l’allocation de retour à l’emploi (ARE) s’élève à 99,7 M
 La ligne « Débasage de dépenses au profil atypique » (-43,4 M€) correspond notamment à la dépense 2022 liée aux retenues pour faits de grèves constatées en 2022 (+24,9 M€), aux rétablissements de crédits (+36,5 M€ hors CAS pensions), aux impacts de la crise sanitaire en 2022 non soclés (-47,2 M€), au versement de la prime inflation constaté en 2022 (-10,6 M€), au versement de la prime précarité constaté en 2022 (-22,3 M€), de la GIPA versée en 2022 (-18,9 M€) ainsi qu’à diverses fongibilités vers le hors titre 2 (-3,7 M€).
 
 <!-- p. 106 -->
-<!-- entete-page: 106 PLR – RAP – Budget général / Budget annexe -->
 
 Le GVT solde s’élève à +153,5 M€ (hors CAS pensions), correspondant à 0,62 % de la masse salariale du programme. Le GVT positif 319,45 M€ (hors CAS), soit 1,30 % de la masse salariale, est compensé pour partie par le GVT négatif pour un montant de -165,98 M€ hors CAS, soit 0,67 % de la masse salariale.
 
@@ -3879,7 +3786,6 @@ La ligne « Autres variations des dépenses de personnel » (+152 M€) correspo
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 107 -->
 
 Au total en 2023, les personnels relevant du programme 141 ont bénéficié de mesures catégorielles à hauteur de 404,5 M€ (hors CAS pensions).
 
@@ -3892,7 +3798,6 @@ L’enveloppe finance également à hauteur de 27,8 M€ HCAS les mesures de rev
 Elle finance la poursuite de la mise en œuvre des dernières mesures issues du protocole Parcours professionnels, carrières et rémunérations pour un montant de 6,1 M€ HCAS.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 PLR – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -3928,7 +3833,6 @@ Les transferts directs aux EPLE permettent de couvrir les dépenses pédagogique
 Outre l’achat de manuels scolaires, les subventions versées aux EPLE concernent notamment l’achat des carnets de correspondance destinés aux élèves de collège, le remboursement des frais de stage en entreprise (hébergement et restauration) pour les élèves sous statut scolaire des lycées professionnels accueillis en entreprise dans le cadre de leur formation, le remboursement au centre français d’exploitation du droit de copie (CFC) des droits liés à la reproduction des œuvres protégées ainsi que les dépenses liées au dispositif « cordées de la réussite ».
 
 <!-- p. 109 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 109 -->
 
 Les transferts directs aux EPLE se sont élevés à 38 474 745 €, en augmentation de 2,7 M€ par rapport à 2022.
 
@@ -3976,7 +3880,6 @@ Les frais de déplacement ont notamment pour objet d’indemniser les personnels
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 PLR – RAP – Budget général / Budget annexe -->
 
 Le nombre d’enseignants indemnisés au titre des services partagés est estimé à 12 500 personnels, chiffre stable par rapport à 2022. Les services partagés ont une incidence sur les consommations des actions 01, 02, 03 et 05 (14 109 317 € contre 13 605 735 € ouverts en LFI).
 
@@ -3985,7 +3888,6 @@ Les dépenses imputées sur les actions 08 et 12 correspondent à des frais de d
 Les dépenses imputées sur les autres actions, soit 707 022 €, concernent des missions ponctuelles qui ont fait l’objet de remboursement auprès des personnels. En 2023, le montant des dépenses de frais de déplacement a augmenté de 1 % par rapport à 2022.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 111 -->
 
 <!-- tableau id=p111-t171 pages=111 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -4019,12 +3921,10 @@ Les dépenses imputées sur les autres actions, soit 707 022 €, concernent des
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 112 -->
-<!-- entete-page: 112 PLR – RAP – Budget général / Budget annexe -->
 
 L’essentiel de la consommation de ce programme s’effectue en AE=CP. Néanmoins, des engagements tardifs sont intervenus en fin de gestion notamment relatifs aux crédits pédagogiques et à la formation. Cela se traduit par un différentiel de la consommation en AE et en CP dont le volume est difficilement prévisible.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 113 -->
 
 ### Justification par action
 
@@ -4072,7 +3972,6 @@ Les dépenses d’intervention s’élèvent à 26 247 999 € en AE et 26 210 2
 - aux subventions ont été versées à hauteur de 1 464 523 € à des associations, à des établissements publics et à des GIP qui apportent localement leur concours à des activités pédagogiques (Agence pour l’enseignement du français à l’étranger - AEFE, partenariat avec l’université Paris Descartes pour le centre international de formation d’outils à destination des maîtres, écoles européennes françaises, journée de l’innovation, prix éco-délégué, office public de soutien à la langue occitane, etc.) ;
 
 <!-- p. 114 -->
-<!-- entete-page: 114 PLR – RAP – Budget général / Budget annexe -->
 
 - à la prise en charge d’agents du ministère de l’éducation nationale et de la jeunesse détachés auprès de l’Institut de France à hauteur de 955 866 €, conformément aux dispositions de la convention triennale entre l’institut de France et le MENJ du 22 novembre 2022 ainsi qu’aux avenants financiers signés du 9 novembre 2023 ;
 
@@ -4113,7 +4012,6 @@ Les dépenses d’intervention s’élèvent à 26 247 999 € en AE et 26 210 2
 L’exécution 2023 pour le hors-titre 2 s’élève à 21 804 579 € en AE et 21 925 926 € en CP.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 115 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -4155,7 +4053,6 @@ Les transferts aux autres collectivités, pour un montant de 1 418 903 € en CP
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p116-t157 pages=116 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4202,7 +4099,6 @@ Les transferts aux autres collectivités, à hauteur de 426 425 € en CP, corre
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 117 -->
 
 <!-- tableau id=p117-t157 pages=117 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4243,7 +4139,6 @@ Les dépenses d’intervention s’élèvent à 146 000 € en AE=CP. La consomm
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p118-t157 pages=118 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4290,7 +4185,6 @@ Les dépenses d’intervention s’élèvent à 768 789 € en AE=CP et correspo
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 119 -->
 
 <!-- tableau id=p119-t157 pages=119 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4326,7 +4220,6 @@ Les dépenses d’intervention s’élèvent à 1 743 658 € en AE et 1 743 518
 Le niveau de consommation de crédits constaté sur la seule action 06 ne reflète pas la réalité des moyens effectivement consacrés à l’ensemble des dispositifs, la dépense liée aux classes relais et aux SEGPA étant en grande partie intégrée à l’enveloppe globalisée versée aux établissements supports, notamment sur l’action 01 « Enseignement en collège ».
 
 <!-- p. 120 -->
-<!-- entete-page: 120 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p120-t167 pages=120 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 07 – Aide à l'insertion professionnelle
@@ -4371,7 +4264,6 @@ Mission de lutte contre le décrochage scolaire : Les dépenses au titre de la m
 - 651 216 € au bénéfice d’organismes divers dont des groupements d’intérêt public.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 121 -->
 
 ###### Ingénieurs pour l’école :
 
@@ -4409,7 +4301,6 @@ L’exécution 2023 pour le hors-titre 2 s’élève à 2 420 830 € en AE et 2
 Frais de déplacement : 2 424 471 € en CP, dont 9 513 € en titre 6 au bénéfice de la Polynésie française.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p122-t167 pages=122 -->
 - **Titre** : ACTION 09 – Formation continue des adultes et validation des acquis de l'expérience
@@ -4455,7 +4346,6 @@ Les dépenses d’intervention se répartissent entre les dispositifs suivants :
 - 1 406 848 € en CP au titre de la formation continue des adultes. Il s’agit essentiellement des subventions versées aux GIP FCIP (charges de fonctionnement indirect versées aux GIP FCIP).
 
 <!-- p. 123 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 123 -->
 
 ##### DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
@@ -4501,7 +4391,6 @@ Les dépenses de fonctionnement comprennent des subventions pour charges de serv
 - 50 000 € ont été versés à l’École nationale supérieure de création industrielle (ENSCI).
 
 <!-- p. 124 -->
-<!-- entete-page: 124 PLR – RAP – Budget général / Budget annexe -->
 
 Les autres dépenses de fonctionnement se répartissent, pour 25 848 827 € en CP de la manière suivante :
 
@@ -4547,7 +4436,6 @@ Les autres dépenses d’intervention (1 182 555 € en CP) correspondent pour l
 Frais de déplacement : 862 € en AE=CP (cf. coûts synthétiques transversaux), correspondant à une erreur d’imputation.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 125 -->
 
 <!-- tableau id=p125-t167 pages=125 -->
 - **Titre** : ACTION 12 – Pilotage, administration et encadrement pédagogique
@@ -4591,7 +4479,6 @@ Les dépenses d’intervention s’élèvent à 12 985 € en AE=CP, après corr
 - à des transferts directs aux EPLE dans le cadre du fonds de concours destiné aux territoires numériques éducatifs pour un montant de 6 676 €.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p126-t167 pages=126 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 13 – Personnels en situations diverses
@@ -4633,7 +4520,6 @@ Le périmètre du FIP est bien distinct de celui des crédits pédagogiques qui 
 En 2023, le programme 141 a bénéficié d’un report de crédits généraux d’un montant de 25 M€ en AE=CP et de transferts provenant du SGPI pour un total de 40 M€. Le deuxième transfert de 23 M€ en AE=CP en fin de gestion 2023 n’a pas pu être mobilisé.
 
 <!-- p. 127 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 127 -->
 
 Sur les 42 M€ mobilisables en 2023, 39 M€ ont été délégués aux académies, 3 M€ étaient conservés pour des projets d’envergure nationale. Sur les 39 M€ délégués aux académies, 37,4 M€ ont été engagés (AE) et 36,1 M€ ont été payés (CP), ce qui correspond à un engagement de 96 % des crédits délégués aux académies.
 
@@ -4654,7 +4540,6 @@ Ces dépenses se décomposent de la façon suivante ;
 Les dépenses d’intervention, soit 35 905 796 € en CP, correspondent exclusivement à des subventions aux EPLE pour le financement des projets validés par les recteurs au titre du FIP dans le cadre de « Notre école faisons-la ensemble ».
 
 <!-- p. 128 -->
-<!-- entete-page: 128 PLR – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -4708,7 +4593,6 @@ Les dépenses d’intervention, soit 35 905 796 € en CP, correspondent exclusi
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 129 -->
 
 Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023, leur réalisation 2022 est sans objet.
 
@@ -4717,7 +4601,6 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023
 # PROGRAMME 230 : Vie de l'élève
 
 <!-- p. 132 -->
-<!-- entete-page: 132 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -4742,7 +4625,6 @@ La mise en œuvre du programme de lutte contre le harcèlement et le cyber harc�
 ##### Le numéro d’alerte 30 18 fait l’objet d’une large communication et figure dans le cahier de liaison de l’élève. A l’occasion de la journée nationale de lutte contre le harcèlement, et à compter de cette année, un questionnaire
 
 <!-- p. 133 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 133 -->
 
 anonyme d’auto-évaluation est mis à disposition de l’ensemble des écoles, collèges et lycées et est passé annuellement par tous les élèves du CE2 à la terminale. Son exploitation est du ressort de chaque structure scolaire. A la formation des équipes ressources s’ajoutent, la formation des élèves du CP à la terminale, à raison d’au moins 10 heures par année scolaire, la formation de tous les personnels, d’ici la rentrée 2027, et des parents volontaires.
 
@@ -4761,7 +4643,6 @@ L’amélioration de la qualité de vie perçue des élèves de 3e (indicateur 2
 La qualité de vie scolaire de plus de 478 000 élèves en situation de handicap scolarisés dans les écoles et établissements publics et privés sous contrat repose notamment sur les réponses apportées à leurs besoins d’accompagnement. Fin 2023, plus de 292 000 élèves bénéficiaient d’un accompagnement par un AESH (hors accompagnement collectif en ULIS). Le taux de couverture des prescriptions d’aide humaine et de matériel pédagogique adapté des commissions des droits et de l’autonomie des personnes handicapées (indicateur 2.3) a progressé pour l’accompagnement humain, dans un contexte de hausse marquée des prescriptions d’aide humaine individuelle et de légère baisse de la part des prescriptions d’aide humaine mutualisée (63 % du total).
 
 <!-- p. 134 -->
-<!-- entete-page: 134 PLR – RAP – Budget général / Budget annexe -->
 
 Le taux de couverture de l’ensemble des prescriptions d’aide humaine atteint 92,2 % fin 2023. Les 136 000 AESH qui accompagnent les élèves à titre individuel, mutualisé ou collectif en ULIS, sont recrutés sur contrat de droit public de trois ans, avec un accès possible à un contrat à durée indéterminée (CDI) après trois ans. Ils bénéficient d’une prime de fonctions et d’une grille de rémunération revalorisée depuis la rentrée 2023, ainsi que de formations.
 
@@ -4786,7 +4667,6 @@ Les prescriptions de matériel pédagogique adapté, couvertes à près de 62 % 
 ##### INDICATEUR 2.3 : Taux de couverture des prescriptions des commissions des droits et de l'autonomie des personnes handicapées pour la scolarisation des élèves en situation de handicap
 
 <!-- p. 135 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 135 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -4833,7 +4713,6 @@ Faire respecter l’école, améliorer le climat scolaire et favoriser l’appre
 L’indicateur 1.1 mesure le manquement à l’obligation scolaire constitué à partir de quatre demi-journées d’absence non justifiées par mois. Les écoles et les établissements doivent suivre toutes les absences des élèves et prendre contact avec les familles pour rétablir l’assiduité.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 PLR – RAP – Budget général / Budget annexe -->
 
 Le taux d’absentéisme, mesuré au mois de janvier, baisse légèrement au collège en 2023 par rapport à 2022 (-0,3 point, à 6,6 %) - il s’élevait à 3,9 % en janvier 2019 ; au lycée d’enseignement général et technologique, il augmente de façon notable (+3,1 points, à 9,9 %), à un niveau également plus élevé qu’en 2019 (7,1 %) ; au lycée professionnel, le taux d’absentéisme mesuré en janvier 2023, en forte hausse par rapport à janvier 2022 (+5 points, à 19,4 %), est proche de celui de janvier 2019 (19,7 %). Dans tous les types d’établissements, ces hausses s’écartent de la trajectoire visée et des cibles 2023.
 
@@ -4861,7 +4740,6 @@ Les outils numériques déployés, dont le dispositif « La mallette des parents
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 137 -->
 
 Commentaires techniques
 
@@ -4894,7 +4772,6 @@ En 2022-2023, les taux de signalements augmentent à l’école (+1,6 point, à 
 La lutte contre l’échec scolaire participe de la prévention de la violence, ainsi que les démarches de lutte contre le harcèlement et d’amélioration du climat scolaire, qui s’appuient sur le développement des compétences psycho-sociales des élèves. L’enseignement moral et civique (EMC), qui sera renforcé au cycle 4 (en classe de 5e à la rentrée 2024), enrichi de l’éducation aux médias et à l’information, y contribue, ainsi que la mise en œuvre du parcours citoyen et la participation des élèves à la vie sociale de l’établissement et de son environnement (CVC, éco-délégués, CVL). L’interdiction de l’utilisation du téléphone portable à l’école et au collège doit aussi participer à la lutte contre le cyberharcèlement.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 PLR – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -4941,7 +4818,6 @@ Les représentants des élèves au conseil d’administration sont élus, depuis
 Depuis les élections d’octobre 2021 et surtout d’octobre 2022, année de renouvellement des élus lycéens dans les conseils académiques de la vie lycéenne (CAVL), le taux de participation des lycéens aux élections des CVL a fortement progressé. Aux élections d’octobre 2023, ce taux augmente encore en LEGT (+1,1 point, à 44,6 %) et dans l’ensemble des lycées (+1 point, à 44,8 %), dépassant les cibles de 2023, malgré une très légère baisse en LP (-0,2 point, à 45,3 %). Les semaines de l’engagement, avant les élections lycéennes et celles des représentants des parents d’élèves dans les conseils d’administration des EPLE, organisées au cours de la semaine de la démocratie scolaire, favorisent la mobilisation des établissements, de même que l’engagement des élus lycéens dans la lutte contre le harcèlement scolaire, les violences à caractère sexiste et sexuel, ou la promotion de l’éducation au développement durable.
 
 <!-- p. 139 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 139 -->
 
 #### OBJECTIF 2 – Promouvoir la santé des élèves et contribuer à améliorer leur qualité de vie
 
@@ -4990,7 +4866,6 @@ Les réalisations de 2023 (2022-2023) montrent une amélioration pour les deux s
 Dans leur 6e année, 20,7 % des élèves scolarisés en éducation prioritaire ont bénéficié d’une visite médicale en 2022-2023, soit une légère amélioration par rapport à l’année précédente (+0,4 point). La cible fixée n’est pas atteinte mais, dans un contexte où un tiers des postes de médecins scolaires sont vacants, malgré les revalorisations indiciaires et indemnitaires intervenues, l’effort en faveur des élèves de l’éducation prioritaire est maintenu ; à l’inverse, la situation s’est dégradée hors EP (-7,9 points, à 10,8 %). La proportion d’élèves dont les dossiers médicaux ont été analysés par un médecin de l’éducation nationale, sans être vus ensuite par eux, augmente légèrement hors EP (+0,9 point, à 12,9 %), mais diminue en éducation prioritaire (-1,8 point, à 12,2 %).
 
 <!-- p. 140 -->
-<!-- entete-page: 140 PLR – RAP – Budget général / Budget annexe -->
 
 Dans leur 12e année, 76,4 % des élèves ont bénéficié d’un dépistage réalisé par un infirmier de l’éducation nationale en 2022-2023, une progression notable (+5,4 points), cependant un peu en deçà de la cible fixée (80 %).
 
@@ -5030,7 +4905,6 @@ Pour l’ensemble des sous-indicateurs, les données présentées visent à dist
 Pour les élèves se déclarant porteur d’un handicap, le taux de 69 % en 2021 est à comparer à un taux de 79 % en 2018 pour les élèves avec ou sans restriction de participation, au lieu de 72 % pour les seuls élèves déclarant une restriction de participation.
 
 <!-- p. 141 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 141 -->
 
 - Proportion d’élèves déclarant avoir été victime de harcèlement au collège au cours des deux derniers mois (une ou deux fois) : question unique précédée d’une définition du harcèlement avec 5 possibilités de réponse allant de « pas de harcèlement » à « plusieurs fois par semaine ». Le terme de harcèlement, désormais largement utilisé en contexte scolaire et présent dans toutes les enquêtes de climat scolaire et de victimation a remplacé celui de « brimades » depuis 2018.
 
@@ -5053,7 +4927,6 @@ A l’inverse, la part des élèves de 3e déclarant avoir été victimes de har
 L’attention aux élèves les plus fragiles et l’apprentissage de l’acceptation de la différence doivent rester une priorité, afin de promouvoir des modes d’apprentissage plus coopératifs entre élèves et de lutter contre toutes les formes de violence et de harcèlement. L’école joue un rôle important dans la qualité de vie des élèves et plus encore pour les élèves porteurs de handicap. Les différences de prévalence observées entre élèves, porteurs ou non d’un handicap, doivent ainsi être non significatives à terme.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 PLR – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -5099,14 +4972,12 @@ L’indicateur 2.3 permet d’apprécier les conditions dans lesquelles l’éco
 Alors que le nombre d’élèves en situation de handicap scolarisés dans l’enseignement public et l’enseignement privé dépasse 478 000 à la rentrée 2023, les prescriptions d’aide humaine (316 786 au 31 décembre 2023) ont augmenté de 7,4 % par rapport à fin décembre 2022 (6 % l’année précédente, mais 13 % et 17,8 % les années antérieures). Les prescriptions d’aide humaine mutualisée représentent 63 % des prescriptions d’aide humaine fin décembre 2023 : leur hausse annuelle (+6 %) est inférieure à celle des prescriptions d’aide humaine individuelle (+10 %).
 
 <!-- p. 143 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 143 -->
 
 Dans ce contexte, l’institution scolaire alloue des moyens humains d’accompagnement en hausse importante, organisés au sein de pôles inclusifs d’accompagnement localisés (PIAL), pour répondre rapidement aux besoins des élèves, en complément d’autres aides, notamment pédagogiques. Le taux de couverture global des prescriptions a ainsi légèrement augmenté fin 2023, à 92,2 % (+0,4 point), sans atteindre la cible de 100 %.
 
 Les accompagnants d’élèves en situation de handicap (AESH) bénéficient d’un contrat à durée déterminée (CDD), dont la durée est fixée à trois ans pour les recrutements et renouvellements de contrat, avec la possibilité d’accéder à un contrat à durée indéterminée (CDI) après trois années dans ces fonctions. Le taux de couverture des prescriptions de mise à disposition de matériels pédagogiques adaptés, qui répondent aux besoins particuliers d’enfants déficients sensoriels ou moteurs scolarisés, baisse légèrement en 2023 (-1,1 point, à 61,9 %, après -4 points en 2022), un niveau inférieur à la cible, dans un contexte de forte hausse annuelle des prescriptions des CDAPH (+13 % en 2023, après +12 % en 2022). Les académies travaillent à optimiser les procédures de mise à disposition des matériels, pour en réduire les délais et améliorer le taux de couverture des prescriptions.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 PLR – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -5165,7 +5036,6 @@ Les accompagnants d’élèves en situation de handicap (AESH) bénéficient d�
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 145 -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -5193,7 +5063,6 @@ Les accompagnants d’élèves en situation de handicap (AESH) bénéficient d�
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p146-t164 pages=146 lignes="Prévision LFI 2022|Consommation 2022" -->
 - **Titre** : 2022 / CRÉDITS DE PAIEMENT
@@ -5246,7 +5115,6 @@ Les accompagnants d’élèves en situation de handicap (AESH) bénéficient d�
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 147 -->
 
 <!-- tableau id=p147-t170 pages=147 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -5289,7 +5157,6 @@ Les accompagnants d’élèves en situation de handicap (AESH) bénéficient d�
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p148-t136 pages=148 -->
 - **Titre** : ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
@@ -5328,7 +5195,6 @@ Les accompagnants d’élèves en situation de handicap (AESH) bénéficient d�
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 149 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -5365,7 +5231,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 PLR – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -5414,7 +5279,6 @@ L’écart entre le PLF et la LFI s’explique par :
 - l’amendement II-1682 adopté par l’Assemblée nationale a majoré le programme 230 « Vie de l’élève de 35 000 000 € en AE=CP sur les crédits hors titre 2 et de 45 000 000 € sur les crédits titre 2 afin de financer la revalorisation des AESH à compter du 1er septembre 2023 ;
 
 <!-- p. 151 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 151 -->
 
 - l’amendement II-1256 adopté par le Sénat a minoré le programme 230 « Vie de l’élève » de -565 000 € en AE=CP en faveur du programme 143 « enseignement technique agricole » afin d’augmenter les crédits affectés au fonds social lycéen pour l’enseignement agricole.
 
@@ -5445,7 +5309,6 @@ Divers mouvements législatifs et règlementaires ont modifié le montant des cr
 - un transfert sortant de -150 000 € en AE=CP, à destination du programme 224 « Soutien aux politiques de la culture » de la mission « Culture », destiné au financement de la préparation des États généraux de l’information (EGI).
 
 <!-- p. 152 -->
-<!-- entete-page: 152 PLR – RAP – Budget général / Budget annexe -->
 
 - L’arrêté du 2 février 2023 portant reports de crédits de fonds de concours : 2 751 360 € en AE et 3 029 845 € en CP ;
 
@@ -5483,7 +5346,6 @@ Concernant le titre 2, les crédits mis en réserve (18 344 465 € en AE=CP) on
 Concernant le hors titre 2, 13 806 988 € en AE=CP ont fait l’objet, en mai 2023, d’un surgel. La totalité de la réserve a été dégelée conformément aux arbitrages de fin de gestion. (82 841 928 en AE=CP).
 
 <!-- p. 153 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 153 -->
 
 - Fongibilité
 
@@ -5514,7 +5376,6 @@ La loi n° 2022-1574 du 16 décembre 2022 visant à lutter contre la précarité
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p154-t127 pages=154 -->
 - **Unité** : (en ETPT)
@@ -5542,7 +5403,6 @@ La bascule progressive des emplois d’AESH sous plafond d’emplois opérée en
 Concernant les personnels administratif, technique et de service et des personnels éducatifs et médicaux sociaux, les écarts à la LFI peuvent s’expliquer par un réajustement de la répartition des effectifs entre catégories et par les difficultés de recrutement sur les emplois médicaux sociaux. La sous-consommation du plafond est enfin liée, en partie, à des facteurs techniques tenant aux règles de décompte des effectifs dans les systèmes d’information.
 
 <!-- p. 155 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 155 -->
 
 <!-- tableau id=p155-t165 pages=155 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -5582,7 +5442,6 @@ Les 1 340 entrées réalisées dans la catégorie « personnels éducatifs et m�
 - aux recrutements sur contrats des CPE non titulaires.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 PLR – RAP – Budget général / Budget annexe -->
 
 Pour l’ensemble des personnels hors AESH, les entrées sont supérieures de 248 ETP aux prévisions de la LFI. Cette différence s’explique principalement par les entrées de personnels éducatifs et médico-sociaux.
 
@@ -5626,7 +5485,6 @@ Globalement, compte tenu d’entrées plus dynamiques, le solde des entrées et 
 L’action 01 « Vie scolaire et éducation à la responsabilité » comprend la catégorie d’emplois « enseignants stagiaires » dont la rémunération s’impute sur cette action. Ceux-ci contribuent, selon leurs modalités de service, à hauteur de 155 ETPT en moyens d’encadrement des élèves.
 
 <!-- p. 157 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 157 -->
 
 <!-- tableau id=p157-t151 pages=157 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -5692,7 +5550,6 @@ Le montant de l’allocation de retour à l’emploi (ARE) s’élève à 22,9 M
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 PLR – RAP – Budget général / Budget annexe -->
 
 La ligne « Débasage de dépenses au profil atypique » (-0,3 M€) correspond, principalement, aux retenues pour faits de grèves constatées en 2022 (+1,06 M€), aux rétablissements de crédits (+9,2 M€ hors CAS pensions), au débasage de la prime inflation versée en 2022 (-6,37 M€), au débasage de la prime de précarité (-2,73 M€) et au débasage de la GIPA (-0,67 M€).
 
@@ -5727,7 +5584,6 @@ La ligne « Autres variations des dépenses de personnel » (+403,44 M€) corre
 Les coûts globaux sont calculés à partir du plafond d’emplois de chaque catégorie, sur l’ensemble des dépenses exécutées en 2023, hors prestations sociales et hors heures supplémentaires et vacations du dispositif de l’accompagnement qui peuvent être versées à des personnes émargeant sur les autres programmes de la mission.
 
 <!-- p. 159 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 159 -->
 
 <!-- tableau id=p159-t151 pages=159 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -5758,7 +5614,6 @@ Par ailleurs, cette enveloppe permet également le déploiement progressif des r
 Elle permet de poursuivre la convergence indemnitaire interministérielle des personnels médico-sociaux (médecins et infirmiers) ainsi que l’extension de l’indemnité de sujétion spéciale en éducation prioritaire aux personnels médico-sociaux non affectés mais exerçant dans un établissement classé en REP+. Enfin, elle finance la poursuite de la mise en œuvre des dernières mesures issues du protocole Parcours professionnels, carrières et rémunérations pour un montant de 0,2 M€ HCAS.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 PLR – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -5801,7 +5656,6 @@ En 2023, les maisons départementales des personnes handicapées ont accordé de
 Les autres dépenses correspondent aux frais de formation des accompagnants, à leurs frais de déplacement et au financement de matériels pédagogiques adaptés ou d’une prise en charge spécialisée (interprétariat en langue française des signes, codage en langage parlé complété, aide au français écrit par un professionnel de la surdité, ou toute aide technique au travail personnel).
 
 <!-- p. 161 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 161 -->
 
 <!-- tableau id=p161-t171 pages=161 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -5835,12 +5689,10 @@ Les autres dépenses correspondent aux frais de formation des accompagnants, à 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 162 -->
-<!-- entete-page: 162 PLR – RAP – Budget général / Budget annexe -->
 
 L’essentiel des consommations sur ce programme s’effectue en AE=CP. Néanmoins, des engagements tardifs peuvent intervenir en fin de gestion ; ce qui se traduit chaque année par un différentiel de la consommation en AE et CP dont le volume n’est pas prévisible mais qui reste très marginal.
 
 <!-- p. 163 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 163 -->
 
 ### Justification par action
 
@@ -5881,7 +5733,6 @@ Corrigées des erreurs d’imputation, les dépenses de fonctionnement s’élè
 Ces crédits de fonctionnement ont permis de financer les dépenses relatives à la couverture des accidents de travail des élèves ainsi que diverses autres dépenses de fonctionnement :
 
 <!-- p. 164 -->
-<!-- entete-page: 164 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Couverture des accidents du travail des élèves : 17 269 658 € en AE et 17 241 437 € en CP.
 
@@ -5922,7 +5773,6 @@ L’organisme d’accueil doit servir aux volontaires une prestation nécessaire
 Les assistants d’éducation exercent des missions de surveillance et d’encadrement des élèves dans les EPLE.
 
 <!-- p. 165 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 165 -->
 
 La LFI 2023 prévoyait une dotation de 1 498 424 167 € pour couvrir la rémunération des assistants d’éducation (hors auxiliaires de vie scolaire – AESH). La dépense de l’État s’élève à 1 620 640 931 € ; elle prend la forme de subventions versées aux EPLE qui rémunèrent ces personnels. Ce surcoût par rapport à la prévision LFI 2023 s’explique par :
 
@@ -5957,7 +5807,6 @@ Les crédits ainsi affectés permettent de financer des actions d’information 
 Prise en charge de la rémunération des personnels mis à disposition de la Polynésie française : 4 577 000 € en AE=CP Il s’agit de la participation de l’État à la rémunération des agents de la fonction publique territoriale exerçant des fonctions de surveillance dans les établissements publics territoriaux d’enseignement de la Polynésie française, conformément aux dispositions de la convention du 4 avril 2007.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Personnels en contrat CUI-PEC : 12 144 021 € en AE et 12 144 023 € en CP
 
@@ -5999,7 +5848,6 @@ Corrigée des erreurs d’imputation, l’exécution HT2 de l’action 2 s’él
 Les dépenses de fonctionnement concernent les frais de déplacement des personnels itinérants de santé à hauteur de 1 801 950 € en CP, soit 702 680 € en AE=CP au titre des frais de déplacement des médecins scolaires et 1 099 270 € en CP au titre des frais de déplacement des personnels infirmiers.
 
 <!-- p. 167 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 167 -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -6039,7 +5887,6 @@ En 2023, 10 villes ont été destinataires de cette subvention versée par les a
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 PLR – RAP – Budget général / Budget annexe -->
 
 Corrigées des erreurs d’imputations, l’exécution HT2 de l’action 3 est de 1 175 452 273 € en AE et 1 174 863 221 € en CP.
 
@@ -6070,7 +5917,6 @@ Les Territoires numériques éducatifs ont pour objectif la mise en œuvre de la
 Le financement est assuré par fonds de concours.
 
 <!-- p. 169 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 169 -->
 
 ##### Frais de déplacement : 2 178 314 € en AE et 2 182 270 € en CP
 
@@ -6104,7 +5950,6 @@ Les subventions de fonctionnement versées aux MDPH se sont élevées à 314 362
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p170-t157 pages=170 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6155,7 +6000,6 @@ Les bourses attribuées aux familles en 2023 se répartissent comme suit entre l
 Un reste à payer de 0,4 M€ au titre de l’exercice 2022 a également été réglé en 2023. Dans les établissements publics, le constat de rentrée 2023 fait état d’une baisse du nombre d’élèves boursiers de collège de 0,1 % et d’une hausse du nombre d’élèves boursiers de lycée de 1,2 % par rapport à la rentrée scolaire 2022.
 
 <!-- p. 171 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 171 -->
 
 L’augmentation de la dépense constatée au titre des bourses en 2023 (+1,5 % en CP par rapport à 2022) s’explique par :
 
@@ -6180,7 +6024,6 @@ La mesure « petit déjeuner », inscrite dans le cadre de la stratégie intermi
 Le coût forfaitaire d’un petit-déjeuner s’élève à 1,30 € en métropole et 2 € en outre-mer par élève. La dépense constatée en 2023 est de 17,4 M€ en CP et augmente de 17,5 % par rapport à 2022. Cette augmentation s’explique notamment par la forte adhésion à ce dispositif des académies ultra marines, dont particulièrement Mayotte et la Guyane.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p172-t161 pages=172 -->
 - **Titre** : ACTION 05 – Politique de l'internat et établissements à la charge de l'Etat
@@ -6232,7 +6075,6 @@ Les établissements restant à la charge de l’État sont :
 L’effectif total concerné est de 58 503 élèves, soit un coût moyen total de 228,58 € par élève.
 
 <!-- p. 173 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 173 -->
 
 <!-- tableau id=p173-t127 pages=173 -->
 |  | Nombre d’établissements | Effectifs d’élèves |
@@ -6266,7 +6108,6 @@ La subvention au titre des internat d’excellence : 6 271 229 € en AE et 6 26
 Conformément aux dispositions de la convention du 14 novembre 2011, il est prévu de rembourser à la collectivité départementale de Mayotte la rémunération des 50 agents du département mis à disposition des lycées et collèges exerçant les fonctions de TOS. En 2023, cette dépense s’est élevée à 2 994 950 €.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p174-t161 pages=174 -->
 - **Titre** : ACTION 06 – Actions éducatives complémentaires aux enseignements
@@ -6312,7 +6153,6 @@ Il s’agit des subventions pour charges de service public attribuées à l’é
 Les dépenses d’intervention s’élèvent à 161 540 052 € en AE et 184 898 589 € en CP après retraitement des erreurs d’imputation.
 
 <!-- p. 175 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 175 -->
 
 ##### TRANSFERTS AUX MÉNAGES : 24 000 000 € en AE et 51 000 000 € en CP
 
@@ -6345,7 +6185,6 @@ En 2023, un versement de 34 794 778 € a été effectué à l’ASP. Ce verseme
 Le dispositif « école ouverte / vacances apprenantes » permet d’accueillir des enfants et des jeunes dans les collèges et les lycées pendant les vacances scolaires, ainsi que des mercredis et samedis de l’année scolaire. Il s’adresse particulièrement aux jeunes qui ne partent pas ou peu en vacances, qui ne fréquentent pas ou peu les structures locales d’accueil et de loisirs et qui vivent dans des zones urbaines et rurales défavorisées ou dans des contextes économiques et sociaux difficiles. Il est, depuis deux ans, développé en priorité dans les établissements des réseaux de l’éducation prioritaire. Sont également concernés les établissements situés dans des territoires relevant de la nouvelle géographie prioritaire de la politique de la ville. Ce dispositif propose un programme d’activités éducatives dans les domaines scolaire, culturel, sportif et de loisirs. L’opération favorise l’intégration sociale et scolaire des élèves et contribue à la réussite scolaire et éducative de tous.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 PLR – RAP – Budget général / Budget annexe -->
 
 Les dépenses totales à ce titre s’élèvent à 24 684 893 € en AE et 24 659 865 € en CP. Crédits éducatifs divers : 10 369 516 € en AE et 6 719 606 € en CP
 
@@ -6368,7 +6207,6 @@ Depuis 2022, à titre expérimental, les territoires éducatifs ruraux ont été
 - Contrats locaux d’accompagnement (CLA) : 932 792 € en AE=CP Les CLA constituent un nouvel outil destiné à répondre aux besoins spécifiques des territoires et des publics socialement défavorisés situés en dehors de l’éducation prioritaire et sont complémentaires de celle-ci. Établis par les autorités académiques pour une durée de 3 ans, les CLA mettent en œuvre une allocation progressive des moyens en faveur des écoles et des établissements situés dans des territoires confrontés à des chocs conjoncturels ou présentant des besoins d’accompagnement particuliers identifiés. Ils bénéficient donc aux écoles et aux établissements dont les caractéristiques sont proches de celles des REP (réseaux d’éducation prioritaire) et des REP+ (réseaux d’éducation prioritaire renforcés). A la rentrée 2023, dans l’enseignement public, 292 écoles dont 224 écoles élémentaires, 104 collèges et 66 lycées de 14 académies (dont académies ultramarines) sont engagés dans la démarche avec la formalisation d’un projet éducatif. Dans l’enseignement privé, le dispositif concerne à ce jour 1 école, 10 collèges et 3 lycées.
 
 <!-- p. 177 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 177 -->
 
 Concernant le programme 230 « Vie de l’élève », les formes d’accompagnement apportées par les autorités académiques concernent :
 
@@ -6419,7 +6257,6 @@ En 2023, les conventions pluriannuelles d’objectifs conclues avec les 12 assoc
 - Association de la Fondation Étudiante pour la Ville (AFEV) ;
 
 <!-- p. 178 -->
-<!-- entete-page: 178 PLR – RAP – Budget général / Budget annexe -->
 
 - Fédération nationale Léo Lagrange (FLL) ;
 
@@ -6486,7 +6323,6 @@ Par ailleurs, une convention pluriannuelle a été signée avec la Fédération 
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 179 -->
 
 <!-- tableau id=p179-t408 pages=179 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 07 – Scolarisation à 3 ans
@@ -6516,7 +6352,6 @@ L’exécution HT2 de l’action 7 s’élèvent à 48 073 447 € en AE et 48 2
 L’article 11 de la loi n° 2019-791 du 26 juillet 2019 pour une école de la confiance instaure l’instruction obligatoire dès l’âge de 3 ans. Cette extension de l’obligation d’instruction constitue pour les communes une extension de compétences qui, en application des dispositions de l’article 72-2 de la Constitution, doit donner lieu à une attribution de ressources financières de la part de l’État.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 PLR – RAP – Budget général / Budget annexe -->
 
 Cet abaissement de l’âge de l’instruction obligatoire couplé à l’obligation des communes de prendre en charge les dépenses de fonctionnement des classes privées sous contrat, pour les élèves domiciliés sur leur territoire, dans les mêmes conditions que pour les classes correspondantes de l’enseignement public, peut générer une hausse des dépenses.
 
@@ -6533,7 +6368,6 @@ Les modalités de mise en œuvre, des dispositions contenues à l’article 17 d
 -280 pour une demande, initiale ou de réévaluation, au titre de l’année scolaire 2021-2022. Les dépenses totales à ce titre s’élèvent à 48 073 447 € en AE et 48 204 522 € en CP.
 
 <!-- p. 181 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 181 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -6576,7 +6410,6 @@ Les modalités de mise en œuvre, des dispositions contenues à l’article 17 d
 # PROGRAMME 139 : Enseignement privé du premier et du second degrés
 
 <!-- p. 184 -->
-<!-- entete-page: 184 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -6597,7 +6430,6 @@ Le remplacement des maîtres absents constitue une préoccupation majeure afin q
 Le bien-être et la santé mentale des élèves constituent des enjeux majeurs à l’école à l’heure où celle-ci continue de faire face à une recrudescence de phénomènes de harcèlement entre élèves. La lutte contre le harcèlement à l’école demeure une priorité nationale dans l’enseignement privé sous contrat pour laquelle les principaux réseaux ont mis en place diverses mesures spécifiques de lutte dans leurs établissements au-delà des actions présentées dans le plan interministériel du 27 septembre 2023.
 
 <!-- p. 185 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 185 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -6632,7 +6464,6 @@ Le bien-être et la santé mentale des élèves constituent des enjeux majeurs �
 ##### INDICATEUR 4.2 : Nombre d'académies bénéficiant d'une dotation en personnels équilibrée
 
 <!-- p. 186 -->
-<!-- entete-page: 186 PLR – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -6672,7 +6503,6 @@ Introduit au PAP 2017 pour tenir compte de la mise en œuvre du socle commun de 
 Ces résultats mettent en évidence la nécessité de concentrer les efforts et transformations des pratiques pédagogiques sur les premières années de la scolarité : le Plan maternelle, la consolidation des connaissances des enseignants en français, mathématiques. Les dispositifs tels que les stages de réussite ainsi que la publication des feuilles de routes dans le cadre des conseils académiques des savoirs fondamentaux doivent favoriser un accompagnement plus appuyé des élèves en difficulté. La poursuite des Plans mathématiques et français doit permettre une progression du niveau d’acquisition des compétences par les élèves dans ces deux disciplines.
 
 <!-- p. 187 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 187 -->
 
 #### INDICATEUR
 
@@ -6722,7 +6552,6 @@ Commentaires techniques
 Source des données : MENJ – MESR – SG-DEPP
 
 <!-- p. 188 -->
-<!-- entete-page: 188 PLR – RAP – Budget général / Budget annexe -->
 
 Champ : enseignement privé sous contrat, France métropolitaine + DROM
 
@@ -6768,7 +6597,6 @@ Cette évaluation de fin de 3e est limitée au domaine 1 et porte sur deux compo
 La taille de l’échantillon constitué de 15 000 élèves permet de rendre les intervalles de confiance négligeables.
 
 <!-- p. 189 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 189 -->
 
 Les indicateurs sont présentés avec leur intervalle de confiance à 95 %, indiquant la marge d’incertitude liée à l’échantillonnage.
 
@@ -6818,7 +6646,6 @@ La proportion de filles en Terminale STI2D augmente chaque année depuis 2016. P
 Concernant la proportion de filles en Terminale professionnelle des spécialités de production, on constate une évolution positive depuis 2020. En 2023, elle augmente de +0,9 point par rapport à l’année précédente. La valeur 2023 est ainsi très proche de la cible fixée.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 PLR – RAP – Budget général / Budget annexe -->
 
 La proportion de garçons en Terminale professionnelle des spécialités plurivalentes sanitaires et sociales est en augmentation constante depuis 2016. La valeur 2023, en hausse de +0,7 point par rapport à 2022, est très proche de la cible fixée.
 
@@ -6863,7 +6690,6 @@ Taux d’accès à un CAP, un baccalauréat professionnel ou un BTS des élèves
 Les sous-indicateurs (CAP, baccalauréat professionnel et BTS) sont calculés selon le même principe. Ils mesurent la capacité des lycées et des centres de formation d’apprentis (CFA) à conduire leurs élèves et apprentis tout au long d’un cycle de formation au CAP, au baccalauréat professionnel ou au BTS, jusqu’à l’obtention du diplôme.
 
 <!-- p. 191 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 191 -->
 
 Il ne s’agit pas du taux d’accès au diplôme d’une cohorte réelle d’élèves, mais d’un taux fictif, obtenu en effectuant le produit de taux d’accès intermédiaires observés la même année, pour des élèves de niveaux différents.
 
@@ -6912,7 +6738,6 @@ Total : élèves de 3e dans le privé sous contrat et ayant au moins un an de re
 La proportion d’élèves en retard à l’entrée en troisième est en baisse progressive depuis 2016 et dépasse d’ores et déjà les cibles fixées pour 2023 et 2024 comme dans l’enseignement public. Cette diminution est très marquée en 2023 : -2,4 points par rapport à 2022. Elle l’est encore plus dans l’enseignement public : -3,2 points par rapport à 2022.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 PLR – RAP – Budget général / Budget annexe -->
 
 Elle permet d’attester de l’efficacité des actions entreprises et des dispositifs déployés au cours des dernières années dont, en particulier, les dispositifs d’accompagnement des élèves (« devoirs faits » mis en place depuis l’automne 2017 et devenu obligatoire en classe de sixième depuis la rentrée 2023, la mise en place de stages de réussite scolaire pour les collégiens en difficultés ou encore le livret scolaire unique). Depuis 2018, le dispositif de prévention et d’accompagnement de la mise en œuvre du redoublement est déployé afin d’identifier et de résoudre les difficultés d’apprentissage le plus tôt possible (décret n° 2018-119 du 20 février 2018 relatif au redoublement). Ainsi, des mesures d’accompagnement pédagogique sont mises en place en cours d’année scolaire lorsque des difficultés importantes d’apprentissage sont détectées. Le redoublement ne peut intervenir que lorsque ces mesures n’ont pas permis de résoudre les difficultés constatées, et après une phase de dialogue avec les élèves concernés et leurs représentants légaux.
 
@@ -6959,7 +6784,6 @@ Mode de calcul :
 - Dénominateur : bacheliers session N.
 
 <!-- p. 193 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 193 -->
 
 Les remontées des effectifs d’étudiants dans l’enseignement supérieur sont réalisées à partir d’une dizaine d’enquêtes qui se déroulent en avril N+1. La synthèse de toutes les données recueillies concernant l’année scolaire N/N+1 (pour les élèves qui ont obtenu leur bac l’année N) est effectuée en juin N+1. C’est à partir de cette synthèse que l’on calcule le taux de poursuite des bacheliers dans l’enseignement supérieur, disponible en juin N+1.
 
@@ -7022,7 +6846,6 @@ Les données relatives à l’indicateur 2.1 « Poursuite d’études des nouvea
 Le « Taux de poursuite des nouveaux bacheliers dans l’enseignement supérieur » a légèrement reculé entre 2021 et 2022 (-0,2 point pour s’établir à 78,4 %, dernière donnée disponible). Ce taux baisse de 0,4 point entre 2021 et 2022 chez les filles tandis qu’il progresse légèrement pour les garçons (+0,1 point).
 
 <!-- p. 194 -->
-<!-- entete-page: 194 PLR – RAP – Budget général / Budget annexe -->
 
 L’origine sociale reste un facteur déterminant dans la poursuite d’études. Pour lutter contre ce déterminant, il s’agit à la fois d’ouvrir davantage l’accès aux voies d’excellence en collaboration avec les établissements de l’enseignement supérieur, et de lever les obstacles psychologiques, sociaux et culturels qui peuvent freiner l’accès des jeunes aux formations de l’enseignement supérieur, notamment aux filières d’excellence. Après une baisse continue entre 2019 et 2021 (-4,2 points), le « Taux de poursuite dans les 4 filières de l’enseignement supérieur des nouveaux bacheliers issus de familles appartenant aux PCS défavorisées » remonte de 1,4 point en 2022 et s’établit à 61,6 %.
 
@@ -7054,7 +6877,6 @@ Champ  : Sortants en année N d’une dernière année de formation professionne
 Mode de calcul : Le dispositif InserJeunes permet de rendre compte de l’insertion professionnelle des sortants de formation professionnelle en lycée ou en apprentissage. Par l’appariement de fichiers de suivi des scolarités et des Déclarations Sociales Nominatives, il permet de déterminer si les élèves inscrits en année terminale d’une formation professionnelle sont sortis du système éducatif ou s’ils poursuivent leurs études, que ce soit en apprentissage ou en voie scolaire, dans le secondaire ou le supérieur en France. Sont considérés comme sortants les élèves qui ne sont plus inscrits en formation l’année scolaire suivante. Puis, pour les sortants, il permet de déterminer s’ils occupent un emploi salarié 6 mois après la sortie.
 
 <!-- p. 195 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 195 -->
 
 Les types d’emploi retenus pour le calcul du taux d’emploi des sortants sont les suivants :
 
@@ -7079,7 +6901,6 @@ Les taux d’emploi à 6 mois avec ou sans diplôme sont tous en augmentation en
 Les taux d’emploi avec un diplôme professionnel restent plus importants avec que sans diplôme, et sont d’autant plus élevés que le niveau de qualification est haut. Ces constats, similaires aux années précédentes, doivent encourager les jeunes à élever leur niveau de qualification. Par ailleurs, la politique menée par le ministère visant à prévenir plus efficacement le « décrochage » scolaire et faciliter le retour vers l’École des jeunes sortis du système scolaire sans un diplôme, ainsi que l’amélioration de l’offre de formation, doit permettre une progression constante de ce taux d’emploi, afin d’atteindre les objectifs fixés.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 PLR – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 4 – Répondre aux besoins éducatifs de tous les élèves sur l'ensemble du territoire
 
@@ -7123,7 +6944,6 @@ Sous-indicateurs 3, 6, 7 et 8 : les proportions d’élèves en situation de han
 Comme dans l’enseignement public, la proportion d’élèves en situation de handicap progresse chaque année dans l’enseignement privé sous contrat. En 2023, la plus forte progression est enregistrée parmi les élèves de lycée professionnel : +1 point par rapport à 2022. La hausse est moins marquée parmi les élèves scolarisés en collège et lycée d’enseignement général et technologique où elle est de +0,2 point. Dans le premier degré, il est observé une certaine stabilité en 2023 par rapport à 2022 (+0,2 point).
 
 <!-- p. 197 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 197 -->
 
 La diminution du taux de couverture des notifications d’affectations en ULIS se poursuit en 2023 tant dans le premier que dans le second degré, s’éloignant ainsi des cibles établies. Ce taux enregistre, comme dans l’enseignement public, une baisse significative en 2023 de 2,1 points dans le premier degré et 3,4 points dans le second degré. Cela peut s’expliquer par l’augmentation annuelle du nombre de notifications d’affectations en ULIS, particulièrement dans le second degré où une hausse de 19 % des notifications a été enregistrée entre 2020 et 2023 (6 190 en 2020, 6 505 en 2021, 6 869 en 2022 et 7 359 en 2023). Cette tendance témoigne de la volonté d’accueillir chaque année une plus forte proportion d’élèves en situation de handicap.
 
@@ -7167,7 +6987,6 @@ Une dotation globale non équilibrée ne témoigne pas nécessairement d’un ma
 La réalisation 2023 fait apparaître un nombre d’académies bénéficiant d’une dotation en personnels équilibrée en diminution par rapport à l’année précédente. Ce constat est dû à une rupture dans les modalités de construction de cet indicateur. A compter du RAP 2023, le calcul est opéré en distinguant le premier du second degré avec les taux d’encadrement qui leur sont propres comme dans l’enseignement public : P/E pour le premier degré et H/E pour le second degré. En 2023, 18 académies sur 30 se situent dans les limites préconisées (fourchette de + ou -5 % d’écart au taux moyen national) pour garantir un taux d’encadrement comparable à la moyenne nationale du secteur.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 PLR – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits
 
@@ -7246,7 +7065,6 @@ La réalisation 2023 fait apparaître un nombre d’académies bénéficiant d�
 <!-- /tableau -->
 
 <!-- p. 199 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 199 -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -7284,7 +7102,6 @@ La réalisation 2023 fait apparaître un nombre d’académies bénéficiant d�
 <!-- /tableau -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p200-t301 pages=200 lignes="Prévision LFI 2022|Consommation 2022" -->
 - **Titre** : 2022 / CRÉDITS DE PAIEMENT
@@ -7320,7 +7137,6 @@ La réalisation 2023 fait apparaître un nombre d’académies bénéficiant d�
 <!-- /tableau -->
 
 <!-- p. 201 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 201 -->
 
 <!-- tableau id=p201-t152 pages=201 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -7358,7 +7174,6 @@ La réalisation 2023 fait apparaître un nombre d’académies bénéficiant d�
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- entete-page: 202 PLR – RAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -7408,7 +7223,6 @@ La réalisation 2023 fait apparaître un nombre d’académies bénéficiant d�
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 203 -->
 
 ## Justification au premier euro
 
@@ -7453,7 +7267,6 @@ La réalisation 2023 fait apparaître un nombre d’académies bénéficiant d�
 <!-- /tableau -->
 
 <!-- p. 204 -->
-<!-- entete-page: 204 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p204-t136 pages=204 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -7491,7 +7304,6 @@ Aucun mouvement réglementaire n’est intervenu en cours de gestion 2023 sur le
 <!-- /tableau -->
 
 <!-- p. 205 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 205 -->
 
 La réserve de précaution initiale du programme 139 s’élevait à 48 553 231 € en AE et CP, correspondant à un taux de mise en réserve de 0,5 % pour les crédits T2 et quasi-T2 (la part « personnel » du forfait d’externat et la gratification des stagiaires) et 5 % pour les crédits HT2.
 
@@ -7529,7 +7341,6 @@ Les réalisations retracées dans ces tableaux, exprimées en ETPT, intègrent l
 Les consommations en ETPT traduisent au-delà de l’impact des schémas d’emplois, un effet frictionnel variable d’une année sur l’autre lié à des variations saisonnières (sous-consommation en contractuels durant les vacances scolaires, pics de remplacement…).
 
 <!-- p. 206 -->
-<!-- entete-page: 206 PLR – RAP – Budget général / Budget annexe -->
 
 Dans la colonne « mesures de transfert », sont comptabilisés en ETPT, le cas échéant, les transferts réalisés en 2023. Les transferts qui visent à ajuster les plafonds d’emplois par catégorie en fonction des constats des exécutions antérieures n’ont pas d’effet sur l’évolution des consommations.
 
@@ -7564,7 +7375,6 @@ SORTIES RÉALISÉES EN 2023
 Les 2 026 sorties figurant dans la catégorie « enseignants stagiaires » correspondent à la prise de fonctions des lauréats des concours de la session 2022 qui entrent dans les catégories « enseignants du premier degré » et « enseignants du second degré ». Ces sorties sont légèrement inférieures de -124 ETP à la prévision de la LFI 2023.
 
 <!-- p. 207 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 207 -->
 
 Les 6 743 départs des personnels enseignants des premiers et seconds degrés comprennent 3 149 départs en retraite, le solde est constitué d’autres départs définitifs ou temporaires (détachement, disponibilité…).
 
@@ -7600,7 +7410,6 @@ Globalement, les entrées réalisées sont supérieures de 3 397 ETP aux prévis
 Les enseignants affectés dans des établissements d’enseignement qui ne constituent pas des opérateurs de l’État sont imputés sous la rubrique « services régionaux ».
 
 <!-- p. 208 -->
-<!-- entete-page: 208 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p208-t136 pages=208 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -7649,7 +7458,6 @@ COMPTE D’AFFECTATION SPECIALE DES PENSIONS
 Le montant de la contribution employeur au compte d’affectation spéciale des pensions s’est élevé à 47,5 M€, dont47,3 M€ au titre des pensions civiles (taux de 74,28 %) et 0,2 M€ au titre des allocations temporaires d’invalidité (taux de 0,2 %). L’écart à la LFI correspond à un dépassement de 2,08 M€ représentant 4,57 % des crédits inscrits à ce titre.
 
 <!-- p. 209 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 209 -->
 
 PRESTATIONS SOCIALES EMPLOYEURS
 
@@ -7699,7 +7507,6 @@ Le schéma d’emplois impacte l’exécution 2023 pour -51,0 M€, en raison no
 Le GVT solde s’élève à 23,6 M€ (hors CAS Pensions), correspondant à 0,31 % de la masse salariale du programme. Le GVT positif (78,49 M€ hors CAS Pensions), soit 1,04 % de la masse salariale, est compensé pour partie par le GVT négatif pour un montant de -54,89 M€ hors CAS Pensions, soit -0,73 % de la masse salariale.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 PLR – RAP – Budget général / Budget annexe -->
 
 La ligne « Rebasage de dépenses au profil atypique hors GIPA » (-0,57 M€) correspond notamment aux retenues pour grèves constatées en 2023 (-5,1 M€), aux rétablissements de crédits constatés (-8,6 M€) et au versement de la prime de précarité en 2023 (13,1 M€).
 
@@ -7746,7 +7553,6 @@ Les coûts globaux sont calculés à partir de l’exécution des emplois de cha
 Au total, les personnels relevant du programme 139 ont bénéficié de mesures catégorielles à hauteur de 188 M€ (hors CAS Pensions). Cette enveloppe couvre l’extension en année pleine de la revalorisation et de l’extension de la prime d’attractivité engagée en 2022 prévue pour les enseignants en début et milieu de carrière (4,3 M€) ainsi que de l’indemnité servie aux professeurs fonctionnaires stagiaires lauréats des nouveaux concours enseignants (réforme entrée en vigueur en 2022) (3,2 M€).
 
 <!-- p. 211 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 211 -->
 
 Cette enveloppe permet également le déploiement des mesures de revalorisation nouvelles portées par le Gouvernement au bénéficie des personnels enseignants pour leur pleine reconnaissance et pour l’amélioration du système éducatif pour un montant de 176,9 M€ dont 117,5 M€ au titre d’une revalorisation inédite et sans condition des enseignants mise en œuvre à la rentrée scolaire 2023.
 
@@ -7755,7 +7561,6 @@ Cette revalorisation donne lieu à un doublement des primes statutaires, en part
 Elle permet aussi de mettre en œuvre d’autres mesures de revalorisation : l’extension en année pleine de l’indemnité de sujétion de formation des contractuels alternants pour 0,3 M€ HCAS, la bonification d’ancienneté des lauréats de concours pour 0,5 M€. Enfin, elle permet de financer la poursuite de la mise en œuvre des dernières mesures issues du protocole Parcours professionnels, carrières et rémunérations pour un montant de 2,8 M€ HCAS.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p212-t171 pages=212 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -7789,7 +7594,6 @@ Elle permet aussi de mettre en œuvre d’autres mesures de revalorisation : l�
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 213 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 213 -->
 
 ### Justification par action
 
@@ -7824,7 +7628,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 <!-- /tableau -->
 
 <!-- p. 214 -->
-<!-- entete-page: 214 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p214-t157 pages=214 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -7870,7 +7673,6 @@ La consommation retracée ici au titre des dépenses d’intervention correspond
 Les consommations retracées ici au titre des dépenses de fonctionnement et d’intervention correspondent à une erreur d’imputation.
 
 <!-- p. 215 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 215 -->
 
 <!-- tableau id=p215-t161 pages=215 -->
 - **Titre** : ACTION 04 – Enseignement général et technologique en lycée
@@ -7919,7 +7721,6 @@ La consommation retracée ici au titre des dépenses d’intervention correspond
 <!-- /tableau -->
 
 <!-- p. 216 -->
-<!-- entete-page: 216 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p216-t161 pages=216 -->
 - **Titre** : ACTION 06 – Enseignement post-baccalauréat en lycée
@@ -7964,7 +7765,6 @@ La consommation retracée ici au titre des dépenses d’intervention correspond
 <!-- /tableau -->
 
 <!-- p. 217 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 217 -->
 
 <!-- tableau id=p217-t161 pages=217 -->
 - **Titre** : ACTION 08 – Actions sociales en faveur des élèves
@@ -8018,7 +7818,6 @@ La dépense se répartit comme suit :
 L’exécution 2023 est supérieure de 1 040 450 € en CP à la prévision inscrite en LFI. Cela s’explique principalement par l’augmentation des demandes d’aides des familles les plus fragilisées du fait de la forte inflation et de la volonté du ministère de favoriser une plus grande mixité sociale dans les établissements privés sous contrat traduite par la signature d’un protocole signé entre le ministère et le secrétariat général à l’enseignement catholique en mai 2023.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p218-t232 pages=218 -->
 - **Titre** : ACTION 09 – Fonctionnement des établissements
@@ -8052,7 +7851,6 @@ Les dépenses d’opérations financières s’élèvent à 16 000 € en AE et 
 - Forfait d’externat : 686 057 849 € en AE et en CP (692 031 210 € en LFI) Le forfait d’externat, régi par l’article L. 442-9 du code de l’éducation, représente près de 99 % de la dépense au titre de l’action 09. Il est versé aux établissements d’enseignement privé du second degré pour chacun de leurs élèves inscrits dans une classe sous contrat d’association avec l’État. Le montant alloué au titre de chaque élève aux « taux du forfait » varie en fonction des formations suivies. Les taux sont fixés par un arrêté interministériel annuel.
 
 <!-- p. 219 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 219 -->
 
 La moindre dépense de -5,9 M€ constatée en 2023 au titre du forfait d’externat par rapport à la prévision inscrite en LFI s’explique, pour l’essentiel, par un nombre d’élèves à la rentrée 2022 moins élevé que prévu en LFI.
 
@@ -8093,7 +7891,6 @@ En 2023, la dépense constatée au titre de la participation de l’État au fin
 - 15 543 € en AE et CP correspondant à une subvention, non prévue en LFI, dans le cadre du financement de la prise en charge de l’inscription au dispositif « je veux parler français » dispensé par l’opérateur « Centre national d’enseignement à distance » (CNED) aux élèves allophones nouvellement arrivés en France scolarisés dans les classes des collèges et lycées d’enseignement privés sous contrat. Cette dépense est imputée sur le titre 3 (cf. infra « récapitulation des crédits et emplois alloués aux opérateurs de l’État »).
 
 <!-- p. 220 -->
-<!-- entete-page: 220 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p220-t140 pages=220 -->
 - **Titre** : En CP, ce financement se répartit de la façon suivante :
@@ -8133,7 +7930,6 @@ Elle se répartit comme suit :
 - FIP au bénéfice des élèves scolarisés dans les établissements d’enseignement privé sous contrat du second degré : 859 180 € en AE et 427 638 € en CP pour 103 projets pédagogiques au bénéfice de 40 149 élèves.
 
 <!-- p. 221 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 221 -->
 
 En 2023, outre cette dépense, une dépense de 7 205 € en AE et en CP a été exécutée pour les remboursements des frais engagés dans le cadre de ces projets au titre de la formation des maîtres (imputés sur l’action 10) et des frais de déplacement afférents (imputés sur l’action 12).
 
@@ -8158,7 +7954,6 @@ En 2023, la dépense concerne la prise en charge de formations adaptées.
 En 2023, une dépense effective de 30 163 € en AE et CP a été financée partialement par un mouvement de fongibilité de 29 555 €.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p222-t167 pages=222 -->
 - **Titre** : ACTION 10 – Formation des personnels enseignants
@@ -8198,7 +7993,6 @@ Les dépenses d’intervention, corrigées des erreurs d’imputation, correspon
 Depuis la rentrée 2022, les maîtres stagiaires accomplissent, à la suite de la réussite de leur concours, une année de formation initiale au sein des établissements supérieurs de formation de l’enseignement privé. Le surcoût lié à cette année supplémentaire est pris en charge, à parts égales, par la mission « Enseignement scolaire » et la mission « Recherche et enseignement supérieur ».
 
 <!-- p. 223 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 223 -->
 
 La dépense constatée en 2023 pour les deux derniers trimestres de l’année scolaire 2022-2023 et le premier trimestre de l’année scolaire 2023-2024 fait apparaître une moindre dépense de -0,3 M€ par rapport à la LFI. Cet écart résulte pour l’essentiel du nombre de stagiaires légèrement moins élevé que prévu en LFI.
 
@@ -8221,7 +8015,6 @@ Conformément aux crédits inscrits en loi de finances, elle permet également d
 Cette subvention a été versée à hauteur de 95 % à FORMIRIS, fédération des associations pour la formation et la promotion professionnelles dans l’enseignement catholique. En 2022-2023, cette fédération a consacré une partie de cette subvention à hauteur de 6,8 M€ au remboursement des frais annexes (repas et hébergement) auprès des maîtres ayant participé aux actions de formation en présentiel. Par ailleurs, 281 323 € ont été destinés au financement de la formation continue en Nouvelle-Calédonie.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p224-t167 pages=224 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 11 – Remplacement
@@ -8272,7 +8065,6 @@ Cette subvention a été versée à hauteur de 95 % à FORMIRIS, fédération de
 <!-- /tableau -->
 
 <!-- p. 225 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 225 -->
 
 Les dépenses hors titre 2 regroupées sous cette action sont uniquement des dépenses de fonctionnement.
 
@@ -8299,7 +8091,6 @@ Ces dépenses d’action sociale financent les aides mises en place au bénéfic
 Les visites médicales obligatoires de contrôle, d’expertise et d’embauche des enseignants des établissements privés sous contrat (hors accidents de service et maladies professionnelles) effectuées par un médecin sans lien juridique avec l’État sont assimilées à des prestations de service.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 PLR – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -8321,7 +8112,6 @@ Les visites médicales obligatoires de contrôle, d’expertise et d’embauche 
 # PROGRAMME 214 : Soutien de la politique de l'éducation nationale
 
 <!-- p. 228 -->
-<!-- entete-page: 228 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -8348,7 +8138,6 @@ Pour une plus grande efficience du système éducatif, les trois objectifs du pr
 \3. optimiser les moyens alloués aux fonctions support.
 
 <!-- p. 229 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 229 -->
 
 Les ressources du programme 214 ont pour but d’améliorer les résultats de notre système éducatif au service de l’excellence, de l’égalité des chances et de l’épanouissement de chacun des élèves. Ces objectifs reposent notamment sur la transformation en profondeur de sa gestion des ressources humaines avec l’objectif d’une gestion plus qualitative, plus personnalisé en terme d’écoute, d’information, de conseil et d’accompagnement.
 
@@ -8375,7 +8164,6 @@ Les résultats 2023 illustrent les démarches de maîtrise des coûts des examen
 La qualité de la gestion des personnels enseignants est une condition indispensable à la réalisation des objectifs de la politique éducative. L’action du ministère est donc fondée sur la meilleure utilisation possible de la ressource humaine au service de la qualité pédagogique. Elle doit également permettre de concourir à l’attractivité du métier d’enseignant, à fidéliser les personnels et à renforcer l’accompagnement personnalisé des agents. Les mesures de revalorisation des rémunérations, des carrières et des missions des professeurs applicables à compter de la rentrée 2023 ont attesté de l’effort engagé. Des mesures ont également concerné la revalorisation des filières administrative et technique.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 PLR – RAP – Budget général / Budget annexe -->
 
 L’efficience du modèle de gestion administrative et financière des ressources humaines est réaffirmée en 2023 (indicateur 2.1). Cette performance, qui demeure au premier rang interministériel, repose sur la professionnalisation des gestionnaires et l’effort soutenu d’adaptation des services et des systèmes d’information.
 
@@ -8400,7 +8188,6 @@ Les principaux résultats ont été les suivants :
 - la maîtrise des coûts par une politique d’achat, en lien avec les orientations de la direction des achats de l’État (DAE), développée aux niveaux national et local (indicateur 3.5).
 
 <!-- p. 231 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 231 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -8431,7 +8218,6 @@ Les principaux résultats ont été les suivants :
 ##### INDICATEUR 3.5 : Efficience de la fonction achat
 
 <!-- p. 232 -->
-<!-- entete-page: 232 PLR – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -8474,7 +8260,6 @@ Le nombre de postes non pourvus lors de la rentrée scolaire 2023 est en augment
 Pour le second degré, le nombre de postes non pourvus à la rentrée 2023 est en diminution de -5,72 % et s’établit à 2 929 contre 3 107 en 2022 et 2 690 en 2021. La durée moyenne de vacance de poste pour le second degré progresse : 28,6 jours contre 27,6 jours en 2022 (et 26,8 jours en 2021).
 
 <!-- p. 233 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 233 -->
 
 Les postes vacants se concentrent principalement sur neuf disciplines : lettres modernes, mathématiques, maths-sciences physiques, histoire-géographie, sciences physiques et chimiques, lettres-histoire-géographie, anglais, éducation physique et sportive, économie-gestion option commerce et vente.
 
@@ -8520,7 +8305,6 @@ Les ratios des examens des élèves sont estimés à partir de l’enquête SICE
 - « CHORUS » pour les frais d’organisation (hors titre 2) ;
 
 <!-- p. 234 -->
-<!-- entete-page: 234 PLR – RAP – Budget général / Budget annexe -->
 
 - « OCEAN » (pour une partie des concours) et CYCLADES (pour les examens et une partie des concours) pour les effectifs de candidats présents. L’application CYCLADES remplace progressivement OCEAN).
 
@@ -8545,7 +8329,6 @@ La suppression en 2021 du brevet d’études professionnelles (BEP) a impliqué 
 Concernant le baccalauréat, le coût moyen réalisé en 2023 au titre de la session 2022, de 61,7 € par candidat présent, est en hausse par rapport à la session de 2021 (49,1 €, réalisation 2022), les épreuves de spécialité ayant pu se tenir en 2022 alors qu’elles avaient été remplacées par le contrôle continu lors de la session 2021 en raison de la crise sanitaire.
 
 <!-- p. 235 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 235 -->
 
 S’agissant des BTS, le coût moyen par candidat présent est de 106,7 € à la session 2022. Cette augmentation par rapport à la session 2021 (103,7 €, réalisation 2022) est notamment liée à l’instauration d’une indemnité de chef de centre. Pour cette même session, l’internalisation de l’activité de numérisation à partir de l’outil Santorin a permis de limiter les dépenses liées au paiement de la licence annuelle auprès d’opérateurs externes.
 
@@ -8592,7 +8375,6 @@ Mode de calcul :
 - Les agents considérés comme gérés comprennent l’ensemble des personnels émargeant sur le plafond d’emplois État (titre 2) des programmes 139, 140, 141, 230 et 214 relevant de la mission interministérielle « enseignement scolaire » (MIES).
 
 <!-- p. 236 -->
-<!-- entete-page: 236 PLR – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -8635,7 +8417,6 @@ La date d’observation de cet indicateur est fixée en juin de l’année n pou
 Pour l’année scolaire 2022-2023, les surnombres disciplinaires totalisent 439 ETP, contre 436 ETP en 2021-2022 et 470 ETP en 2020-2021, soit une augmentation de +0,7 % (+3 ETP) en comparaison de l’année scolaire 2021-2022. Ce résultat est conforme à la prévision et confirme dans la durée une amélioration du calibrage des ressources par rapport au besoin.
 
 <!-- p. 237 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 237 -->
 
 Les 439 ETP surnuméraires se décomposent ainsi :
 
@@ -8687,7 +8468,6 @@ Taux d’optimisation du potentiel de professeurs remplaçants :
 - dénominateur : nombre de demi-journées potentielles de remplacement dues par les titulaires remplaçants et les contractuels chargés du remplacement pour tous types d’absences (tous motifs confondus) pendant une année scolaire.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 PLR – RAP – Budget général / Budget annexe -->
 
 Les deux sous-indicateurs du second degré mesurent l’efficacité et l’efficience du remplacement des absences des personnels enseignants d’une durée de 15 jours et plus. Ils sont construits à partir de l’application de gestion des personnels enseignants du second degré (EPP) et de l’entrepôt de données du PIAD (pôle inter académique décisionnel).
 
@@ -8712,7 +8492,6 @@ Dans le second degré, le taux d’efficacité de remplacement des absences de l
 L’efficacité du remplacement des enseignants absents et plus particulièrement la capacité des services académiques à mobiliser les ressources dans tous les territoires se heurte à une double contrainte géographique et disciplinaire. Les absences résiduelles non couvertes (environ 5 %) sont particulièrement suivies par les familles et font l’objet d’une attention continue des services.
 
 <!-- p. 239 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 239 -->
 
 #### OBJECTIF 3 – Optimiser les moyens des fonctions support
 
@@ -8754,7 +8533,6 @@ Le coût moyen national de fonctionnement courant 2023 s’élève à 1 203 € 
 L’indicateur de coût moyen national de fonctionnement courant est composé de deux agrégats de dépenses :« fonctionnement courant » et « équipement informatique et téléphonie », dont les résultats affichent des variations contrastées. Au niveau national, les dépenses du bloc « fonctionnement courant » (fournitures de bureau, frais d’impression, frais postaux) sont en baisse de -20,3 % par rapport à 2022 et représentent 38 % des dépenses. Les dépenses en informatique et téléphonie sont en baisse de -11 % par rapport à 2022 et représentent 62 % des dépenses.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 PLR – RAP – Budget général / Budget annexe -->
 
 Ce constat s’analyse différemment en administration centrale et dans les services déconcentrés et fait l’objet de suivis réguliers :
 
@@ -8802,7 +8580,6 @@ Ainsi, l’indicateur comprend :
 * les dépenses de télécommunications individuelles (téléphonie fixe et mobile et audiovisuel (solutions de projection, visioconférences, etc.) que ce soit sous forme matérielle (téléphones fixes et portables, vidéoprojecteurs, câblage, etc.), d’abonnement ou de facturation individuelle ou collective (hors frais de transport de données relevant des réseaux LAN (local) et WAN (longue distance)) ;
 
 <!-- p. 241 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 241 -->
 
 * l’estimation des dépenses salariales des personnels (hors CAS pensions) relevant des services bureautiques (tels que définis par le référentiel interministériel des activités des systèmes d’information et de communication).
 
@@ -8857,7 +8634,6 @@ Ratio SUN / Poste de travail et à compter du PAP 2024 ratio SUB / Résident
 Le nombre de postes de travail correspond aux résidents administratifs des locaux retenus pour les calculs de surfaces ci-dessus exerçant une activité régulière, à temps complet ou partiel. Il s’agit des agents, des consultants, des personnels externes, des intérimaires, des stagiaires, exclusion faite des agents techniques des services généraux (agents techniques de maintenance et d’exploitation, agents d’entretien, personnel de restauration, agents de sécurité, hôtesse d’accueil et d’orientation, agents courrier, jardiniers, reprographes, chauffeurs).
 
 <!-- p. 242 -->
-<!-- entete-page: 242 PLR – RAP – Budget général / Budget annexe -->
 
 La circulaire du 8 février 2023 de la DIE sur la nouvelle doctrine de la politique immobilière de l’État et la mesure des surfaces et de l’occupation définit des notions nouvelles de résidents, de position de travail et de surface de bureau aménageable, ainsi qu’un seul ratio à valeur normative, le ratio d’optimisation immobilière exprimé en m² / résident. Conformément à cette circulaire, le sous-indicateur 3.3 « efficience de la gestion immobilière-1-ratio SUN/poste de travail » est modifié comme suit : 3.3 « efficience de la gestion immobilière-1-ratio SUB/nombre de résidents » à partir du PAP 2024.
 
@@ -8906,7 +8682,6 @@ Occupation : ratio SUN/poste de travail Le ratio 2023 est établi à 12,6 m² de
 - Pour l’administration centrale, le ratio 2023 s’élève à 41,7 €/m², contre 24,3 €/m² en 2022. Cette évolution est notamment liée à l’opération de réfection de l’étanchéité des toitures du site Descartes, en phase d’achèvement.
 
 <!-- p. 243 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 243 -->
 
 L’année 2023 est marquée par une tendance à l’augmentation des prestations d’entretien courant et lourd, fortement impactées par la poussée inflationniste du prix des matériaux, des énergies et des fluides.
 
@@ -8964,7 +8739,6 @@ La réhabilitation du site « Descartes », qui abrite notamment l’administrat
 L’opération de construction dans la ZAC de l’Échat à Créteil d’un bâtiment domanial permettra le regroupement des services du rectorat de Créteil, de la direction des services départementaux de l’éducation nationale (DSDEN) du Val-de-Marne, du groupement d’intérêt public pour la formation continue et l’insertion professionnelle (GIP FCIP) et du centre régional des œuvres universitaires et scolaires (CROUS) de Créteil.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 PLR – RAP – Budget général / Budget annexe -->
 
 Le projet Versailles Campus Lesseps prévoit le regroupement des services du rectorat, de la DSDEN, du CROUS et la construction de la cour administrative d’appel de Versailles sur le site actuel du rectorat. L’indicateur ne tient pas compte des financements au titre de la cour administrative d’appel, qui ne sont pas portés par le programme 214.
 
@@ -8987,7 +8761,6 @@ L’étude visant à définir le programme de densification du site Descartes a 
 A Créteil, le projet de regroupement des services du rectorat, de la direction des services départementaux de l’éducation nationale (DSDEN) du Val-de-Marne, du groupement d’intérêt public pour la formation continue et l’insertion professionnelle (GIP FCIP) et du centre régional des œuvres universitaires et scolaires (CROUS) se poursuit. L’opération consiste à construire 20 000 m² de surface de plancher afin d’accueillir 1 120 agents. Son coût, validé en conférence de l’immobilier public du 16 février 2017, était évalué à 80,50 M€. Ce montant a été réévalué à 91,72 M€ en raison du contexte économique, des difficultés d’approvisionnement et de l’augmentation des coûts des matériaux. La livraison est prévue pour la fin octobre 2024. S’agissant du rectorat de Versailles, le projet « campus Lesseps » a été validé en conférence nationale de l’immobilier public en 2022 pour un coût initial estimé à 118,3 M€. L’opération prévoit un regroupement des services du rectorat, de la DSDEN, du CROUS. Le budget prévisionnel avait été réactualisé à 123 M€. La trajectoire est susceptible d’évolutions du fait de l’introduction d’une phase de négociation supplémentaire, dans le cadre d’un marché global de performances. La livraison complète est estimée pour 2028.
 
 <!-- p. 245 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 245 -->
 
 #### INDICATEUR
 
@@ -9060,7 +8833,6 @@ En 2021 et 2022, le déploiement de l’outil s’est accéléré. La DAE a fait
 En lien avec les orientations de la direction des achats de l’État (DAE), la politique d’achat du secrétariat général des trois ministères intervient sur les différents leviers qui permettent d’accroître la performance économique des achats. L’année 2023 a été marquée par la continuité de la montée en charge de l’aide au pilotage des achats, à travers la poursuite du déploiement du SI APPACH qui fiabilise et consolide les informations achats au sein d’un seul et même outil, interconnecté avec les systèmes déjà en place. Des formations ont permis d’accompagner les acheteurs des services déconcentrés, particulièrement dans la saisie de la performance, et de faciliter leur appropriation de l’outil. L’administrateur SI Achats permet, quant à lui, de renforcer le pilotage des outils et de constituer une interface entre les services du ministère et le support SI interministériel. Enfin, l’application « base des marchés de la mission achats » (BDM MDA) qui suit l’exécution financière des marchés, s’est enrichie d’alertes spécifiques relatives à la surveillance des montants en AE et CP de chaque transaction. Depuis le 12 juillet 2022, la DAE a lancé le portail APProch, interfacé avec APPACH, dans le cadre du projet de « Transformation numérique de la commande publique » (TNCP). Ce portail permet aux entreprises d’identifier les projets d’achats des services de l’État et de leurs établissements publics, des établissements hospitaliers et des collectivités territoriales afin d’anticiper les consultations à venir dans leurs domaines d’activité. Toute entité soumise au code de la commande publique peut publier ses projets d’achats sur APProch. La mise en ligne des projets de consultations sur APProch vise à développer le dialogue entre les acheteurs et les entreprises candidates potentielles en permettant à celles-ci de mieux anticiper les besoins d’achats potentiels des trois fonctions publiques.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 PLR – RAP – Budget général / Budget annexe -->
 
 Comme pour 2022, la direction des achats de l’État a décidé de ne pas décliner l’objectif global d’économie achats au niveau des ministères en 2023.
 
@@ -9087,14 +8859,12 @@ Pour le MENJ, le MESR et le MSJOP, le montant des économies achats constaté en
 - Travaux de mise en sûreté des sites académiques du rectorat de Lyon et de la DSDEN 69, menuiseries intérieures et agencement. Montant total des économies TTC : 41 282,40 € (dont 41 282,40 € sur 2023) ;
 
 <!-- p. 247 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 247 -->
 
 - Prestations d’assistance à la préparation de marchés dans le domaine de l’informatique : assistance au sourcing, à la rédaction de DCE, à l’analyse des offres et à la négociation, pour le compte des trois ministères. Montant total des économies TTC : 80 260,26 € (dont 40 130 € sur 2023) ;
 
 - Mise à disposition d’outils de mesure d’audience des espaces numériques de travail (ENT) et réalisation de prestations associées pour le compte du MENJ et du MESR : Lot 2 : Assistance à la maîtrise d’ouvrage concernant le pilotage et l’animation du dispositif national de mesure d’audience des espaces numériques de travail (DNMA ENT) du 1er degré et 2d degré et Lot 1 : MEN-SG-MN-23028. Montant total des économies TTC : 125 626,50 € (dont 31 407 € sur 2023).
 
 <!-- p. 248 -->
-<!-- entete-page: 248 PLR – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits
 
@@ -9169,7 +8939,6 @@ Pour le MENJ, le MESR et le MSJOP, le montant des économies achats constaté en
 <!-- /tableau -->
 
 <!-- p. 249 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 249 -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -9205,7 +8974,6 @@ Pour le MENJ, le MESR et le MSJOP, le montant des économies achats constaté en
 <!-- /tableau -->
 
 <!-- p. 250 -->
-<!-- entete-page: 250 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p250-t303 pages=250 lignes="Prévision LFI 2022|Consommation 2022" -->
 - **Titre** : 2022 / CRÉDITS DE PAIEMENT
@@ -9239,7 +9007,6 @@ Pour le MENJ, le MESR et le MSJOP, le montant des économies achats constaté en
 <!-- /tableau -->
 
 <!-- p. 251 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 251 -->
 
 <!-- tableau id=p251-t152 pages=251 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -9283,7 +9050,6 @@ Pour le MENJ, le MESR et le MSJOP, le montant des économies achats constaté en
 <!-- /tableau -->
 
 <!-- p. 252 -->
-<!-- entete-page: 252 PLR – RAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -9328,7 +9094,6 @@ Pour le MENJ, le MESR et le MSJOP, le montant des économies achats constaté en
 <!-- /tableau -->
 
 <!-- p. 253 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 253 -->
 
 <!-- tableau id=p253-t136 pages=253 -->
 - **Titre** : ARRÊTÉS DE RÉPARTITION POUR MESURES GÉNÉRALES
@@ -9377,7 +9142,6 @@ Pour le MENJ, le MESR et le MSJOP, le montant des économies achats constaté en
 <!-- /tableau -->
 
 <!-- p. 254 -->
-<!-- entete-page: 254 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p254-t136 pages=254 -->
 - **Titre** : DÉCRETS DE TRANSFERT
@@ -9418,7 +9182,6 @@ Pour le MENJ, le MESR et le MSJOP, le montant des économies achats constaté en
 <!-- /tableau -->
 
 <!-- p. 255 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 255 -->
 
 ## Justification au premier euro
 
@@ -9471,7 +9234,6 @@ Pour le MENJ, le MESR et le MSJOP, le montant des économies achats constaté en
 <!-- /tableau -->
 
 <!-- p. 256 -->
-<!-- entete-page: 256 PLR – RAP – Budget général / Budget annexe -->
 
 Bien qu’il n’y ait aucun écart entre le PLF et la LFI, plusieurs amendements ont été adoptés afin de modifier l’enveloppe de crédits du programme 214 telle qu’inscrite au PLF :
 
@@ -9502,7 +9264,6 @@ Les décrets de transfert n° 2023-511 du 27 juin 2023 et n° 2023-1061 du 20 no
 - deux transferts sortants d’un montant total de -286 598 € en AE et en CP, à destination du programme 219 « Sport » de la mission « Sport, jeunesse et vie associative » pour la poursuite du transfert du sport de haut niveau aux centres de ressources, d’expertise et de performance sportives (CREPS).
 
 <!-- p. 257 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 257 -->
 
 Les décrets de virement n° 2023-510 du 27 juin 2023 et n° 2023-1060 du 20 novembre 2023 ont réalisé :
 
@@ -9547,7 +9308,6 @@ Les décrets de transfert n° 2023-511 du 27 juin 2023 et n° 2023-1061 du 20 no
 - +143 267 € en AE et en CP en provenance du programme 216 « Conduite et pilotage des politiques de l’intérieur » de la mission « Administration générale et territoriale de l’État » ;
 
 <!-- p. 258 -->
-<!-- entete-page: 258 PLR – RAP – Budget général / Budget annexe -->
 
 - +39 914 € en AE et en CP en provenance du programme 217 « Conduite et pilotage des politiques de l’écologie, du développement et de la mobilité durables » de la mission « Écologie, développement et mobilité durables » ;
 
@@ -9586,7 +9346,6 @@ Les décrets de transfert n° 2023-511 du 27 juin 2023 et n° 2023-1061 du 20 no
 - un transfert sortant d’un montant de -983 € en AE et en CP, à destination du programme 217 « Conduite et pilotage des politiques de l’écologie, du développement et de la mobilité durables » de la mission « Écologie, développement et mobilité durables » afin de financer l’application Jitsi permettant l’organisation de réunions à distance ;
 
 <!-- p. 259 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 259 -->
 
 - deux transferts sortants d’un montant de -79 766 € en AE et en CP à destination du programme 156 « Gestion fiscale et financière de l’État et du secteur public local » de la mission « Gestion des finances publiques » :
 
@@ -9623,7 +9382,6 @@ Les décrets de transfert n° 2023-511 du 27 juin 2023 et n° 2023-1061 du 20 no
 - l’arrêté du 3 mars 2023 portant report de crédits reporte 2 555 692 € en AE et 6 116 100 € en CP au titre de crédits généraux.
 
 <!-- p. 260 -->
-<!-- entete-page: 260 PLR – RAP – Budget général / Budget annexe -->
 
 ##### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -9664,7 +9422,6 @@ Des arrêtés de rattachement de fonds de concours et d’attributions de produi
 <!-- /tableau -->
 
 <!-- p. 261 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 261 -->
 
 - Réserve de précaution :
 
@@ -9701,7 +9458,6 @@ Cette mesure a concerné les ITRF exerçant dans les cinq opérateurs sous tutel
 La convention pluriannuelle d’objectifs pour la période 2020 – 2024, conclue le 15 septembre 2020, entre les ministères de l’éducation nationale, de la jeunesse et des sports, et de l’enseignement supérieur, de la recherche et de l’innovation d’une part, et l’association d’entraide d’autre part, a acté le versement, en son article 3, d’une subvention au titre de l’action sociale pour les personnels de l’administration centrale recouvrant le remboursement des personnels de l’administration mis à disposition de l’association. Pour 2023, ce montant a été estimé à 900 000 €.
 
 <!-- p. 262 -->
-<!-- entete-page: 262 PLR – RAP – Budget général / Budget annexe -->
 
 ###### Une mesure de fongibilité asymétrique au titre des frais de gestion de l’allocation d’aide au retour à l’emploi :
 
@@ -9747,7 +9503,6 @@ Un mouvement, pour un montant de 184 873 €, a permis la couverture des dépens
 <!-- /tableau -->
 
 <!-- p. 263 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 263 -->
 
 Les consommations retracées dans ces tableaux, exprimées en ETPT, intègrent l’effet en 2023 des mesures intervenues à la rentrée scolaire 2022, l’effet des mesures intervenues à la rentrée 2023 ainsi que l’impact des mesures intervenues en 2023 en année pleine (transferts). Les consommations en ETPT traduisent, au-delà de l’impact des schémas d’emplois, un effet frictionnel variable d’une année sur l’autre lié à des variations saisonnières (sous consommation des contractuels pendant les vacances scolaires, remplacements…).
 
@@ -9758,7 +9513,6 @@ La colonne 8 « Corrections techniques » prend en compte les changements de pé
 L’écart à la LFI en tenant compte des transferts intervenus en gestion est de – 2 320 ETPT soit 8,2 % du plafond du programme, plus important que l’écart observé en 2022 (-1 840 ETPT). Cet écart plus important s’explique principalement par une sous-consommation d’origine frictionnelle liée au rythme de recrutement des contractuels et à la fin des contrats des agents recrutés en 2022 au titre de la lutte anti covid. Cette sous-consommation du plafond est également liée, en partie, à des facteurs techniques tenant aux règles de décompte des effectifs dans les systèmes d’information.
 
 <!-- p. 264 -->
-<!-- entete-page: 264 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p264-t165 pages=264 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -9786,7 +9540,6 @@ ENTRÉES RÉALISÉES EN 2023
 Les entrées réalisées sur ce programme s’élèvent à 1 929 ETP contre 983 inscrits en LFI (+946 ETP), en lien notamment avec les recrutements de personnels administratif, technique et de service opérés dans le cadre du report du schéma d’emplois 2022et des transferts d’emplois de gestionnaires (+150 ETP issus du programme 141).
 
 <!-- p. 265 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 265 -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -9836,7 +9589,6 @@ Dans la rubrique « Autres » figurent les emplois de l’Institut des hautes é
 <!-- /tableau -->
 
 <!-- p. 266 -->
-<!-- entete-page: 266 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p266-t151 pages=266 -->
 - **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
@@ -9877,7 +9629,6 @@ L’écart à la LFI sur le CAS (-16,6 M€) représentant 3,2 % des crédits in
 Le montant de l’allocation de retour à l’emploi (ARE) s’élève à 10,1 M€, en hausse de 2,6 M€ par rapport à 2022.
 
 <!-- p. 267 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 267 -->
 
 <!-- tableau id=p267-t150 pages=267 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -9921,7 +9672,6 @@ Le schéma d’emplois 2023 est principalement impacté par les recrutements de 
 Le GVT solde s’élève à 5,5 M€ (hors CAS pensions), correspondant à 0,38 % de la masse salariale du programme. Le GVT positif (7,48 M€ hors CAS pensions), soit 0,51 % de la masse salariale, est compensé pour partie par le GVT négatif pour un montant de -1,97 M€ hors CAS pensions, soit -0,13 % de la masse salariale. La ligne « rebasage des dépenses au profil atypique – hors GIPA » (1,1 M€) correspond à la monétisation des jours de congé non pris (+3,8 M€) et aux atténuations de dépenses en 2023 liées aux rétablissements de crédits (-4,5 M€). La ligne « Autres variations des dépenses de personnel » (+32,9 M€) correspond principalement au versement de la prime de pouvoir d’achat exceptionnelle (+9,4 M€), à l’aide au retour à l’emploi (+6,4 M€), à la mise en œuvre de la réforme de la haute fonction publique (+6,5 M€), à la relance de l’apprentissage (+1,4 M€) ainsi que diverses variations des indemnités, prestations et cotisations.
 
 <!-- p. 268 -->
-<!-- entete-page: 268 PLR – RAP – Budget général / Budget annexe -->
 
 A ces éléments conjoncturels s’ajoute une augmentation de la dépense concernant la prime de précarité (+2,6 M€) liée à la fin des contrats à durée déterminée des agents contractuels recrutés en 2022 au titre de la lutte anti covid.
 
@@ -9954,7 +9704,6 @@ A ces éléments conjoncturels s’ajoute une augmentation de la dépense concer
 Au total en 2023, les personnels relevant du programme 214 ont bénéficié de mesures catégorielles à hauteur de 22,7 M€ (hors CAS pensions). Cette enveloppe permet de poursuivre le plan de requalification de la filière administrative du ministère de l’éducation nationale et de la jeunesse ainsi que de revaloriser le régime indemnitaire, en vue de poursuivre la convergence interministérielle des filières administrative, technique et médico-sociale. L’enveloppe finance également l’extension de l’indemnité de sujétion spéciale en éducation prioritaire aux personnels médico-sociaux non affectés mais exerçant dans un établissement classé en REP+ et la revalorisation de la grille des personnels de catégorie.
 
 <!-- p. 269 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 269 -->
 
 ### Dépenses pluriannuelles
 
@@ -10006,7 +9755,6 @@ Les bénéfices attendus du projet Op@le sont :
 - une meilleure capacité d’évolution à la réglementation. Le déploiement d’OP@LE va permettre de supprimer à terme les 8 000 serveurs mis à disposition par les collectivités pour permettre de faire fonctionner l’application actuelle GFC. Par ailleurs, la dématérialisation des processus financiers (commandes, factures, etc.) ainsi que la mise à disposition des comptes financiers vers l’infocentre DGFiP favorisent la réalisation d’économies : diminution de la consommation papier en EPLE, diminution des coûts de transport, suppression de la redevance des licences pour les logiciels de gestion des immobilisations des EPLE, diminution des frais d’archivage et de fournitures administratives afférentes. Le gain attendu après bascule de tous les établissements sur OP@LE est estimé à 4,5 M€ par an.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 PLR – RAP – Budget général / Budget annexe -->
 
 Fin 2023, l’application était déployée dans près de 1 500 établissements soit environ 20 % de la cible de déploiement. En février 2023, la dernière version d’Op@le mise en production a permis de couvrir l’ensemble du périmètre fonctionnel, finalisant ainsi la trajectoire initiale élaborée au démarrage du projet.
 
@@ -10045,7 +9793,6 @@ Le calendrier du déploiement des établissements a été revu, pour une fin pr�
 <!-- /tableau -->
 
 <!-- p. 271 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 271 -->
 
 ##### SIERH (HORS ENSEIGNANTS)
 
@@ -10098,7 +9845,6 @@ En 2023, le ministère a consommé les crédits qui lui ont été alloués à ha
 <!-- /tableau -->
 
 <!-- p. 272 -->
-<!-- entete-page: 272 PLR – RAP – Budget général / Budget annexe -->
 
 - Migration RenoiRH
 
@@ -10123,7 +9869,6 @@ En 2023, la mise en œuvre du Pacte dans le 2d degré a fait l’objet d’évol
 S’appuyant pour moitié sur un financement du Fonds pour la transformation de l’action publique (FTAP), le projet de création d’une plateforme nationale mutualisée portant un catalogue de processus RH robotisés et déployables à toutes les académies a été officiellement lancé le 9 novembre 2023. Cette instance a permis de partager les objectifs du projet de mise à disposition d’une plateforme ministérielle de robotisation de processus RH, et de présenter la méthodologie de travail et les échéances de court terme : mise en place d’une gouvernance permettant de sélectionner les processus à robotiser, robotisation de deux processus prioritaires en cohérence avec les orientations de la DITP (génération des attestations Pôle Emploi et recouvrement des indus de paie). Ces robots seront généralisés à l’ensemble des académies dès 2024. Au total, l’objectif vise à atteindre une soixantaine de processus RH robotisés sur 3 ans.
 
 <!-- p. 273 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 273 -->
 
 Le chiffrage figurant dans le panorama des grands projets informatiques de l’État varie, dans de faibles proportions, par rapport à ce qui est indiqué dans le tableau ci-dessus. Cela s’explique par le décalage qui existe entre l’actualisation de la trajectoire budgétaire et la déclaration à la DINUM, mais également par le périmètre retenu. Les projets en phase de pré-étude ne sont pas intégrés au panorama.
 
@@ -10152,7 +9897,6 @@ Le chiffrage figurant dans le panorama des grands projets informatiques de l’�
 La programmation de l’extension aux populations enseignantes de la solution RenoiRH (ou d’une solution de progiciel de gestion intégrée équivalente) nécessite l’affermissement du coût total du projet. Une première estimation est incluse et sera actualisée à l’issue de la pré-étude en cours avec le Cisirh (fin du premier trimestre 2024).
 
 <!-- p. 274 -->
-<!-- entete-page: 274 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p274-t171 pages=274 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -10186,7 +9930,6 @@ La programmation de l’extension aux populations enseignantes de la solution Re
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 275 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 275 -->
 
 ### Justification par action
 
@@ -10225,7 +9968,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 L’action « Évaluation et contrôle » rassemble les crédits de rémunération de l’Inspection générale de l’éducation, des sports et de la recherche (IGÉSR), ainsi que les crédits de rémunération et de fonctionnement du Conseil d’évaluation de l’école (CEE), de la direction de l’évaluation, de la prospective et de la performance (DEPP) et des services statistiques académiques.
 
 <!-- p. 276 -->
-<!-- entete-page: 276 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p276-t157 pages=276 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -10272,7 +10014,6 @@ Ces opérations regroupent des dépenses de fonctionnement et des dépenses d’
 - les évaluations du Programme international de recherche en lecture scolaire (PIRLS), Trends in International Mathematics and Science Study (TIMSS), International Computer and Information Literacy Study (ICILS) et
 
 <!-- p. 277 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 277 -->
 
 International Civic and Citizenship Éducation Study (ICCS) qui s’intéressent aux performances scolaires en compréhension de l’écrit, en mathématiques et en sciences, ainsi qu’aux compétences sociales et civiques, sous l’égide de l’association internationale pour l’évaluation des compétences scolaires (IEA) ;
 
@@ -10303,7 +10044,6 @@ Ces évaluations, comme les autres enquêtes menées par le MENJ, ont vocation �
 Les frais de déplacement des 277 membres de l’Inspection générale de l’éducation, du sport et de la recherche (IGÉSR) et des 10 inspecteurs santé et sécurité au travail (ISST) sont maîtrisés par rapport à 2022. Ils s’élèvent à 1,31 M€ en AE et 1,32 M€ en CP dont 108 457 € de charges à payer en 2023. Le nombre de missions est de 3 786 (5 660 prévues en LFI). Le coût moyen par mission est de 319 € (253 € en LFI. 3 630 missions ont été réalisées en 2022 pour un coût moyen à 336 €).
 
 <!-- p. 278 -->
-<!-- entete-page: 278 PLR – RAP – Budget général / Budget annexe -->
 
 L’augmentation du coût moyen constatée par rapport à la LFI s’explique notamment par la revalorisation des taux d’indemnité de mission intervenue en gestion d’une part, et de la revalorisation des indemnités kilométriques (+10 % depuis 2022) d’autre part.
 
@@ -10347,7 +10087,6 @@ L’action « Communication » rassemble les crédits de rémunération des pers
 L’exécution hors dépenses de personnel de l’action 3 s’élève à 7 661 553 € en AE et 7 567 808 € en CP.
 
 <!-- p. 279 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 279 -->
 
 <!-- tableau id=p279-t157 pages=279 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -10403,7 +10142,6 @@ Les dépenses de fonctionnement s’élèvent à 7 660 753 € en AE et 7 567 00
 <!-- /tableau -->
 
 <!-- p. 280 -->
-<!-- entete-page: 280 PLR – RAP – Budget général / Budget annexe -->
 
 L’écart à la LFI s’explique principalement par la campagne d’image et de revalorisation du métier de professeur de grande ampleur qui a été réalisée pour la première fois en 2023. Elle s’inscrit dans un cadre général de difficulté de recrutement et d’attractivité des métiers de la fonction publique. Cette campagne a permis de renforcer le soutien à l’inscription aux concours enseignants 2024 et a coûté 3,8 M€.
 
@@ -10435,7 +10173,6 @@ Cette action regroupe :
 - les crédits relatifs aux frais de justice et aux réparations civiles.
 
 <!-- p. 281 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 281 -->
 
 Les crédits inscrits sur cette action permettent :
 
@@ -10478,7 +10215,6 @@ L’arrêt du 5 juillet 2023 rendu par la 1re chambre civile de la cour d’appe
 L’exécution des dépenses de fonctionnement s’élèvent à -2 645 730 € en AE et -2 620 013 € en CP. L’écart par rapport à la LFI (5,98 M€ en AE et en CP) est de -8,6 M€ en AE et en CP mais ne reflète pas la tendance générale du fait du rétablissement de crédits susmentionnés. Hors rétablissements de crédits, la consommation est de 7,1 M€.
 
 <!-- p. 282 -->
-<!-- entete-page: 282 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p282-t140 pages=282 -->
 - **Titre** : Les dépenses de fonctionnement liées aux activités d’expertise juridique se décomposent de la manière suivante :
@@ -10519,7 +10255,6 @@ L’essentiel de la dépense hors titre 2 de l’action 4 est réalisé par les 
 L’action 5 « action internationale » regroupe les crédits de rémunération des personnels en charge de cette activité, les crédits de formation professionnelle et d’actions de promotion, les crédits de fonctionnement de la Délégation aux relations européennes et internationales et à la coopération (DREIC) et les subventions octroyées par le ministère à des associations, institutions internationales ou opérateurs au titre de la réalisation de projets éducatifs à dimension européenne et internationale.
 
 <!-- p. 283 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 283 -->
 
 <!-- tableau id=p283-t157 pages=283 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -10559,7 +10294,6 @@ Les dépenses de fonctionnement se sont élevées à 5 019 559 € en AE et 4 99
 Le recours important à la plateforme numérique de ressources pédagogiques Imaginécole a été poursuivi avec ses développements sur la formation des professeurs. Un appui financier à l’edTech Maskott a permis d’assurer la maintenance de la plateforme Tactiléo, mais aussi d’assurer la formation des usagers.
 
 <!-- p. 284 -->
-<!-- entete-page: 284 PLR – RAP – Budget général / Budget annexe -->
 
 - des subventions pour charges de service public allouées à différents opérateurs publics : 4 509 948 € en AE et en CP.
 
@@ -10605,7 +10339,6 @@ Le ministère a financé, à titre d’exemple :
 - Amérique latine : les actions de coopération avec les pays de la Caraïbe ont repris grâce au soutien financier apporté aux académies ;
 
 <!-- p. 285 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 285 -->
 
 - Pays d’Asie : le partenariat entre la France et le Japon avec l’association COLIBRI, favorisant les échanges d’élèves de ces deux pays s’est poursuivi tout comme les projets d’éducation au développement durable (EDD) organisé entre les académies et l’ONG Friendship à destination du Bangladesh ;
 
@@ -10639,7 +10372,6 @@ Le ministère a financé, à titre d’exemple :
 L’action « Politique des ressources humaines » regroupe les crédits de rémunération des personnels de l’administration centrale et des services académiques chargés de la gestion des ressources humaines, les crédits de formation des personnels non enseignants et des apprentis aux métiers administratifs et techniques, les remboursements de frais de changement de résidence, de congés bonifiés et de congés administratifs, les crédits d’organisation des concours de recrutement de l’ensemble des personnels, les crédits d’action sociale et les crédits relatifs aux subventions d’équipement à caractère éducatif et social en faveur des personnels du ministère de l’Éducation nationale et de la Jeunesse et du ministère des Sports et des Jeux Olympiques et Paralympiques.
 
 <!-- p. 286 -->
-<!-- entete-page: 286 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p286-t157 pages=286 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -10689,7 +10421,6 @@ Les dépenses de fonctionnement relatives aux frais de changement de résidence,
 Les dépenses sont en hausse de 8,1 % par rapport à la LFI 2023.
 
 <!-- p. 287 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 287 -->
 
 Cette hausse s’explique, d’une part, par les dispositions légales impactant ces dispositifs :
 
@@ -10714,7 +10445,6 @@ La dépense constatée au titre des honoraires relatifs aux visites médicales o
 Les dépenses de fonctionnement hors titre 2 au titre de la formation s’élèvent à 13 634 424 € en AE et 12 459 228 € en CP. L’écart par rapport à la LFI 2023 est de -5,3 M€ en AE et -6,5 M€ en CP, et s’explique notamment par une tension sur le P214, en l’absence de dégel intégral de la réserve, ayant contraint à des redéploiements de crédits de la brique formation vers d’autres briques en fin de gestion par les services centraux et déconcentrés (notamment systèmes d’information, frais de changement de résidence et congés bonifiés, examens et concours et frais de déplacement).
 
 <!-- p. 288 -->
-<!-- entete-page: 288 PLR – RAP – Budget général / Budget annexe -->
 
 - La formation initiale et continue – hors IHEEF (7 382 984 € en AE et 7 236 113 € en CP) Les dépenses de formation initiale et continue s’élèvent à 7 382 984 € en AE et 7 236 113 € en CP imputées sur le titre 3 et correspondent à :
 
@@ -10737,7 +10467,6 @@ Les personnels concernés par le PNF sont :
 - l’ensemble des cadres et responsables des personnels RH, administratifs, techniques, sociaux et de santé des ministères ;
 
 <!-- p. 289 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 289 -->
 
 - l’ensemble du haut encadrement correspondant de la DGRH (secrétaires généraux d’académies, directeurs des ressources humaines académiques, directeurs des EAFC, délégués académiques et conseillers techniques auprès des recteurs, DASEN, personnels d’encadrement et formateurs).
 
@@ -10766,7 +10495,6 @@ L’IHEEF assure la formation initiale et continue des personnels d’encadremen
 - 22 % au titre des autres dépenses d’organisation des formations (convention, dépenses transversales)
 
 <!-- p. 290 -->
-<!-- entete-page: 290 PLR – RAP – Budget général / Budget annexe -->
 
 En 2023, 30 564 journées-stagiaires ont été dispensées au titre de la formation initiale (personnels d’encadrement notamment), de la formation continue et des autres dispositifs de formation, soit une baisse de 12 % par rapport à 2022.
 
@@ -10809,7 +10537,6 @@ L’action sociale en faveur des personnels constitue un volet important de la g
 <!-- /tableau -->
 
 <!-- p. 291 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 291 -->
 
 ##### b) Aides sociales relevant du hors titre 2 : 62 980 075 € en AE et 56 421 567 € en CP
 
@@ -10847,7 +10574,6 @@ Concernant les autres dépenses :
 - diverses actions de développement des ressources humaines : prestations d’actuariat pour le suivi des conventions de référencement conclues avec les organismes de protection sociale complémentaire en 2017 et la mise en place d’un nouveau régime collectif obligatoire de PSC en santé, accompagnement par un prestataire à l’audit de suivi dans le cadre du double label AFNOR Égalité et Diversité ;
 
 <!-- p. 292 -->
-<!-- entete-page: 292 PLR – RAP – Budget général / Budget annexe -->
 
 - autres prestations d’action sociale et dépenses relatives à l’accueil, l’information et le conseil en faveur des personnels.
 
@@ -10870,7 +10596,6 @@ L’année 2023 a été marquée par l’assujettissement à la TVA de la PIM re
 -1 780 000 € pour des actions pour l’aide au soutien à la vie professionnelle et familiale qui se déclinent en deux axes : les réseaux Prévention, Aide, Suivi (PAS) et les centres de réadaptation. Les réseaux PAS ont pour objet de favoriser le maintien dans l’emploi et la réinsertion professionnelle des personnels du MENJ, mutualistes ou non, soumis à des risques professionnels particuliers ou atteints par une ou des affectations entraînant des difficultés dans leur exercice professionnel. Ce dispositif compte 7 centres opérationnels intervenant auprès des académies d’Île-de-France, Bordeaux/Poitiers, Aix-Marseille/Nice, Nantes, Grenoble, Toulouse/Montpellier et Amiens. En 2023, l’aide au soutien et à la vie professionnelle a permis d’accompagner 15 301 agents ; -50 000 € en faveur de l’emploi de techniciens d’intervention sociale et familiale, et d’aides ménagères à domicile en faveur des personnels en activité des ministères. Le ministère a versé à la MGEN une subvention de 50 000 € pour l’année 2023. Le bilan provisoire fait état de 64 interventions ;
 
 <!-- p. 293 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 293 -->
 
 -136 590 € versés à d’autres associations pour la réalisation de diverses actions sociales.
 
@@ -10909,7 +10634,6 @@ Les dépenses d’intervention s’élèvent à 4 816 249 € en AE et 4 630 905
 [^1]: [1] Cour administrative d’appel de Lyon, 5e chambre B, du 10 décembre 2018 (n° 17LY00853).
 
 <!-- p. 294 -->
-<!-- entete-page: 294 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p294-t167 pages=294 -->
 - **Titre** : ACTION 07 – Établissements d'appui de la politique éducative
@@ -10960,7 +10684,6 @@ Les opérateurs du programme 214 ont également perçu 0,5 M€ en provenance de
 - Une subvention a été versée à l’EPPPD dans le cadre de son projet pluriannuel d’investissement. L’écart entre le montant inscrit en prévision de dépenses (1,06 M€) sur la LFI et la réalisation (1 M€) résulte de la mise en réserve qui n’a pas donné lieu à un dégel en fin d’année.
 
 <!-- p. 295 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 295 -->
 
 <!-- tableau id=p295-t161 pages=295 -->
 - **Titre** : ACTION 08 – Logistique, système d'information, immobilier
@@ -11012,7 +10735,6 @@ L’action 8 a pour finalités la définition, la mise en œuvre et le pilotage 
 Hors fonds de concours et attribution de produits, les dépenses sont conformes à la LFI 2023 (10,2 M€).
 
 <!-- p. 296 -->
-<!-- entete-page: 296 PLR – RAP – Budget général / Budget annexe -->
 
 L’exécution 2023 en titre 3 s’élève à 10 730 894 € en AE et 10 705 270 € en CP, dont 428 650 € en CP au titre des frais de transport des personnels handicapés financés par le fonds de concours FIPHFP, 78 587 € en CP au titre du fonds de concours ERASMUS et programme européen et 16 467 € en CP au titre des attributions de produits des recettes provenant de la rémunération de prestations fournies par l’ensemble des services.
 
@@ -11070,7 +10792,6 @@ Les dépenses de fonctionnement courant exécutées se répartissent ainsi :
 - travaux d’impression et copieurs (hors location) : 1 401 168 €
 
 <!-- p. 297 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 297 -->
 
 - frais de télécommunications des services déconcentrés (téléphonie, internet et frais des réseaux) : 1 251 073 € ;
 
@@ -11111,7 +10832,6 @@ SUB (surface utile brute) en locations y compris les logements pour les services
 185 baux ont été renouvelés en 2023 en régions académiques, soit moins d’un quart du total des baux en cours. Par ailleurs, en 2023, deux renouvellements de baux ont fait l’objet de consommation particulièrement significatives : le rectorat d’Orléans-Tours a engagé près de 4 M€ d’AE pour le relogement de la Direction des services départementaux de l’Éducation nationale (DSDEN) d’Indre-et-Loire et le rectorat de Versailles a engagé près de 3 M€ pour le relogement de la DSDEN du Val-d’Oise à Cergy. La moindre exécution en AE (-3,1 M€) est essentiellement la conséquence du report de la convention réglant les baux des circonscriptions de l’académie de Paris (dans l’attente, le bail est renouvelé pour une année). Ce moindre coût a été partiellement compensé par le financement du bail permettant le relogement provisoire de la DSDEN de l’Isère dans le cadre de la rénovation de la cité administrative Dode de Grenoble. La moindre exécution en CP (-2 M€) correspond à des décalages de paiements de loyers du fait de retards d’émission d’avis de paiement par certaines collectivités territoriales. L’exigence d’un niveau de performance énergétique répondant à la nouvelle réglementation environnementale se traduit par une hausse du coût des nouveaux loyers, parfois au-delà de l’augmentation du taux ILAT (+7,4 % en 2023). La recherche de locaux s’oriente ainsi désormais vers ceux présentant des performances énergétiques de niveau B ou C et permettant de répondre aux évolutions de l’organisation du travail.
 
 <!-- p. 298 -->
-<!-- entete-page: 298 PLR – RAP – Budget général / Budget annexe -->
 
 L’augmentation de la surface occupée entre 2022 et 2023 est de 4 453 m². Elle s’explique principalement par le déménagement provisoire de la DSDEN 38 de la Cité Dode (domanial) vers le site Flaubert (location) (+3 943 m²), par la fiabilisation des données surfaciques au sein de la DSDEN 78 à Guyancourt (+1 167 m²), par l’augmentation des surfaces suite au déménagement de la DSDEN 95 d’Osny à Cergy en automne 2023 (+686 m²) et par la création de 5 nouvelles IEN à Créteil (Créteil 1 et 2, Vitry 1 et 2, Maisons Alfort : +480 m²). Il convient de noter également des diminutions de surfaces qui viennent partiellement compenser les augmentations constatées :
 
@@ -11144,7 +10864,6 @@ Les principaux postes 2023 concernent l’engagement des AE en 2023 des marchés
 Services déconcentrés Les crédits en LFI 2023 sont de 80 980 933 € en AE et de 43 309 405 € en CP, soit un écart en exécution de -28,3 M€ en AE et de -0,4 M€ en CP. La sous-exécution résulte principalement de la révision du cadencement, de 4 ans à 2 ans, par la DAE de la négociation des marchés d’énergies et fluides pour maîtriser l’inflation : les montants avaient ainsi été budgétés sur une durée de 4 ans tandis que la décision de réduire la temporalité de renégociation des marchés est intervenue en cours de gestion 2023.
 
 <!-- p. 299 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 299 -->
 
 Dans le cadre de la réorganisation territoriale des services déconcentrés du MENJSJOP, des opérations de relogement des personnels des services en charge de la jeunesse, des sports et de la vie associative au sein des DSDEN, des rectorats et de certains services des directions régionales à la recherche et à la technologie (DRARI) dans les rectorats se sont poursuivies en 2023 en articulation avec la stratégie définie sur les emprises partagées avec les autres services de l’État. Lorsque la densification de l’occupation des locaux déjà occupés par les DSDEN était possible, l’accueil au sein de ces espaces est privilégié. Toutefois, dans la plupart des cas une prise en charge de surfaces supplémentaires, domaniales prioritairement, ou en location, s’est avérée nécessaire. Au total, sur le titre 3, la structure de la dépense exécutée sur l’exercice 2023 par l’administration centrale et les services déconcentrés est la suivante :
 
@@ -11194,7 +10913,6 @@ Les dépenses informatiques relevant de l’action 8 s’élèvent, hors titre 2
 <!-- /tableau -->
 
 <!-- p. 300 -->
-<!-- entete-page: 300 PLR – RAP – Budget général / Budget annexe -->
 
 ##### 4-1 Les grands projets informatiques hors nouvelle trajectoire SIRH (5 974 998 € en AE et 6 430 941 € en CP en titre 3) : Hors titre 2, la dépense s’élève à 8 194 098 € en AE et 12 754 724 € en CP et se répartit de la manière suivante :
 
@@ -11222,7 +10940,6 @@ La sous-exécution par rapport aux crédits ouverts en LFI s’explique principa
 Pour assurer le respect des coûts et des délais, les grands projets font l’objet d’un suivi particulier de la direction interministérielle du numérique (DINUM) et figurent au panorama des grands projets SI de l’État. A cet égard, dans le volet performance du RAP, l’indicateur 3.4 « respect des coûts et délais des grands projets » ainsi que les « éléments transversaux du programme » rendent compte de l’avancement de chacun de ces grands projets (cf. « Éléments transversaux » au programme partie « Grands projets informatiques »).
 
 <!-- p. 301 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 301 -->
 
 <!-- tableau id=p301-t153 pages=301 -->
 - **Titre** : 4-2 Les grands projets informatiques de la nouvelle trajectoire SIRH (14 015 765 € en AE et 15 874 520 € en CP, en titre 3) :
@@ -11266,7 +10983,6 @@ La sur-exécution constatée en CP sur l’agrégat des services applicatifs a p
 - L’intégration (avec un budget de plus d’un million d’euros) dans l’écosystème applicatif du MENJ du livret de parcours inclusif, initié par la caisse nationale de solidarité pour l’autonomie (CNSA) est totalement effectif fin 2023, permettant un suivi et un partage entre les différents acteurs des informations pour favoriser le parcours des élèves à besoins particuliers et gérer les aménagements nécessaires à leurs apprentissages ;
 
 <!-- p. 302 -->
-<!-- entete-page: 302 PLR – RAP – Budget général / Budget annexe -->
 
 - Le suivi du remplacement de courte durée des professeurs dans les établissements a été mis en place dans des délais contraints. Il s’appuie sur la remontée automatique régulière d’informations gérées dans les logiciels de vie scolaire fournis par des éditeurs privés (0,1 M€ engagés en 2023) ;
 
@@ -11291,7 +11007,6 @@ SI examens et concours : Le passage de l’ensemble des concours pour le recrute
 Ces crédits sont dédiés à la sécurisation et à la modernisation des différents SIRH existants, qui seront à terme intégrés dans le nouveau SIRH, pour assurer la continuité de service en particulier sur la gestion des moyens, les mouvements et le remplacement des personnels, ainsi que sur le périmètre de la gestion administrative et de la paye des enseignants des premier et second degrés.
 
 <!-- p. 303 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 303 -->
 
 L’intégration progressive des solutions dans le nouveau SIRH se traduit par une baisse régulière de la dépense sur cette ligne (340 417 € d’AE tous titres confondus en 2023 contre 1,3 M€ en 2022).
 
@@ -11320,7 +11035,6 @@ Hors titre 2, la dépense totale s’élève à 46 624 153 € en AE et 40 856 1
 - 406 853 € en AE et 332 062 € en CP imputés sur le titre 6.
 
 <!-- p. 304 -->
-<!-- entete-page: 304 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p304-t113 pages=304 -->
 |  | Prévisions (en €) › 2023 › AE | Prévisions (en €) › 2023 › CP | Exécuté (en €) › 2023 › AE | Exécuté (en €) › 2023 › CP |
@@ -11349,7 +11063,6 @@ Les coûts de I’hébergement externe, au travers de Ia pIateforme d’héberge
 La mise à disposition de baies informatiques dans les deux datacentres de Osny et AuzeviIIe s’éIève à 1 M€.
 
 <!-- p. 305 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 305 -->
 
 Les dépenses de transport de données entre sites distants ou locaux (WAN et LAN) représentent 7,6 M€ en AE et 8,3 M€ en CP dont 1,13 M€ en AE et CP de subvention pour charge de service public versée au GIP RENATER, I’opérateur du réseau nationaI Éducation, Enseignement, Recherche et dont les infrastructures sont en support du réseau interministérieI de I’État (RIE). Les dépenses entre sites distants (WAN) financent les interconnexions des sites de I’administration centraIe, le raccordement des rectorats aux points de présence du réseau RENATER, les Iiaisons pour interconnecter le rectorat avec ses DSDEN, IEN et CIO dans les académies. Elles s’éIèvent à 4,6 M€ en AE et 4,1 M€ en CP, en légère baisse par rapport aux années antérieures.
 
@@ -11376,7 +11089,6 @@ Hors titre 2, la dépense totale s’élève à 24 553 680 € en AE et 26 417 2
 <!-- /tableau -->
 
 <!-- p. 306 -->
-<!-- entete-page: 306 PLR – RAP – Budget général / Budget annexe -->
 
 Les dépenses de l’année 2023 représentent des dépenses de fonctionnement récurrent. Les premiers engagements vers les services déconcentrés ont eu lieu en fin de gestion pour initier le nouveau marché SOLIMP 4 (accord cadre porté par la DAE avec un subséquent des MENJ et MSJOP).
 
@@ -11405,7 +11117,6 @@ L’engagement continu dans le Programme national de formation « Hautes technol
 Les investissements se sont concentrés sur l’urbanisation et l’architecture des systèmes d’information, la gestion et le déploiement de référentiels généraux et techniques, ainsi que le pilotage des activités. Des efforts significatifs ont été consacrés à plusieurs chantiers : environ 0,87 M€ ont été engagés pour la refonte des processus et outils de pilotage et de programmation de la Direction du numérique pour l’éducation et 0,64 M€ pour les travaux d’élaboration de la feuille de route numérique et données publiques déclinant la stratégie du ministère. Les dépenses transversales autour de l’architecture et l’urbanisation ont représenté 1,33 M€ en 2023.
 
 <!-- p. 307 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 307 -->
 
 ##### 4-7 Numérique pour l’éducation (ex-TICE) (10 660 536 € en AE et 12 001 980 € en CP en titre 3 et fonds de concours inclus)
 
@@ -11450,7 +11161,6 @@ Au sein du ministère, une stratégie éditoriaIe se structure pour mieux identi
 Le ministère s’attache à maintenir et à faire évoluer les plateformes de ressources dont elle a la charge. Ces ressources sont utilisées dans le cadre de la classe ou de la formation continue des enseignants.
 
 <!-- p. 308 -->
-<!-- entete-page: 308 PLR – RAP – Budget général / Budget annexe -->
 
 De nombreuses initiatives ont été financées en ce sens en 2023 comme la migration de la plateforme Éduthèque vers Lumni Enseignement (1,3 M€ en AE tous titres confondus), le maintien et l’évolution de la plateforme des ressources du premier degré Prim à bord, le maintien de la plateforme ETINCEL (0,16 M€ en AE), qui regroupe des ressources issues de l’industrie pour l’enseignement technologique et professionnel ou le maintien de la plateforme PIX à destination des élèves : PIX élèves collèges et lycées. Soutien à la communauté éducative par une offre numérique raisonnée, pérenne et inclusive (468 724 € en AE-CP hors fonds de concours)
 
@@ -11469,7 +11179,6 @@ Dans le cadre du PIA, l’arbitrage de 3,24 M€ effectué par le Comité des é
 En 2023, une commande de 1,56 M€ en AE a été passée pour financer un assistant pédagogique pour les enseignants et les élèves pour l’enseignement du français en cycle 2 et une série de commandes a été passée pour un montant de 1,974 M€ pour le financement d’un dispositif de remédiation pour les élèves de seconde en mathématiques.
 
 <!-- p. 309 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 309 -->
 
 <!-- tableau id=p309-t136 pages=309 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -11512,7 +11221,6 @@ Les AE consommées sur tranches fonctionnelles (TF) en 2023 en investissement po
 - la construction du nouveau collège du Centre-Est (3,22 M€).
 
 <!-- p. 310 -->
-<!-- entete-page: 310 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p310-t140 pages=310 -->
 - **Titre** : Le détail, ventilé par titre, des dépenses réalisées au titre des constructions scolaires à Mayotte est le suivant :
@@ -11554,7 +11262,6 @@ Les opérations immobilières relatives à l’administration centrale se sont �
 - des opérations de rénovation du site Descartes : encloisonnement coupe-feu, densification du site, réhabilitation du bâtiment Monge ayant fait l’objet d’une affectation sur tranche fonctionnelle d’un montant de 14 M€ en 2023. 987 200 € ont été engagées fin 2023 ;
 
 <!-- p. 311 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 311 -->
 
 - des opérations de travaux hors tranche fonctionnelle sur le site de l’IHEEF (676 116 € en AE et 323 441 € en CP) ainsi que le portage sur le P214 d’une quote-part concernant les nouveaux espaces de travail du secrétariat général principalement porté par le P348.
 
@@ -11605,7 +11312,6 @@ Cf. éléments détaillés en dépenses de fonctionnement de titre 3 (Évolution
 <!-- /tableau -->
 
 <!-- p. 312 -->
-<!-- entete-page: 312 PLR – RAP – Budget général / Budget annexe -->
 
 Sur la composante services applicatifs, les dépenses imputées sur le titre 5 concernent principalement les SI du champ « Examens et concours et enseignement supérieur et recherche ».
 
@@ -11648,7 +11354,6 @@ L’exécution totale des dépenses d’intervention est de 11 624 098 € en AE
 La construction d’un nouveau collège a consommé 6,97 M€ en CP. Cette opération est financée dans le cadre de la convention du 22 novembre 2019 prévoyant un financement de 15 M€ sur le programme 214 dont 7,5 M€ transférés en 2019 depuis le programme 123 « Conditions de vie outre-mer » du ministère chargé des Outre-mer (MIOM). L’évolution de la consommation des dépenses est en lien avec le rythme d’avancement des opérations. Dans ce cadre, 2,17 M€ et 4,80 M€ ont été versés sous la forme de subventions d’investissement aux services de l’Éducation nationale en fonction des rapports d’exécution validés en 2023.
 
 <!-- p. 313 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 313 -->
 
 Enfin, d’autres opérations de transfert portent sur le versement annuel au groupement d’intérêt public (GIP) Trousse à projets (193 447 €) et le financement de ressources relatives aux espaces scolaires.
 
@@ -11698,7 +11403,6 @@ Cf. éléments détaillés en dépenses de fonctionnement
 Sur le titre 6, il convient de noter que concernant les crédits du budget général, la consommation en 2023 a été impactée par une opération de rétablissement de crédits sur fonds de concours, dans le cadre du dispositif des territoires numériques éducatifs (TNE) imputée par erreur sur les crédits du budget général, minorant ainsi l’exécution réelle à hauteur de 449 437 € en AE. Cf. éléments détaillés en dépenses de fonctionnement
 
 <!-- p. 314 -->
-<!-- entete-page: 314 PLR – RAP – Budget général / Budget annexe -->
 
 ##### 4/ Dépenses de fonctionnement courant (1 303 491 € en AE et 1 318 921 € en CP)
 
@@ -11739,15 +11443,12 @@ Cette action regroupe les crédits d’organisation des examens de l’enseignem
 <!-- /tableau -->
 
 <!-- p. 315 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 315 -->
 
 <!-- p. 314 -->
-<!-- entete-page: 314 PLR – RAP – Budget général / Budget annexe -->
 
 [^1]: [1] Arrêté du 20 septembre 2023 revalorisant les taux interministériels des indemnités de mission et plus particulièrement des indemnités d’hébergement et repas sur la fin de l’exercice et arrêté du 27 mars 2023 fixant le barème forfaitaire permettant l’évaluation des frais de déplacement relatifs à l’utilisation d’un véhicule par les bénéficiaires de traitements et salaires optant pour le régime des frais réels déductibles.
 
 <!-- p. 315 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 315 -->
 
 La part de dépenses relevant du titre 2 correspond majoritairement au règlement des vacations et indemnités de jury. En 2023, cette dépense a représenté 56 M€ (contre 52 M€ en 2022).
 
@@ -11774,7 +11475,6 @@ Corrigées d’une erreur d’imputation (339 €), les dépenses de fonctionnem
 L’enquête « Système d’information relatif au coût des examens et concours » (SICEC) reposant sur la collecte auprès des académies de données relatives aux dépenses et effectifs de candidats aux épreuves sur le périmètre du programme 214, a permis de déterminer les coûts moyens par examen de la session 2022.
 
 <!-- p. 316 -->
-<!-- entete-page: 316 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p316-t127 pages=316 -->
 | Examens | Coûts moyens 2023 (au titre de la session 2022) par candidat présent (en €) * |
@@ -11812,7 +11512,6 @@ Les coûts moyens des examens observés pour la session 2022 (cible et réalisat
 Corrigées d’une erreur d’imputation (339 €), ces dépenses, budgétées en titre 3, correspondent à des subventions versées dans le cadre du remboursement des frais d’organisation d’examens pris en charge par des établissements publics locaux d’enseignement (EPLE), des établissements privés ou des collectivités locales : elles ont été exécutées à hauteur de 4 605 640 € en AE et 4 571 432 € en CP.
 
 <!-- p. 317 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 317 -->
 
 <!-- tableau id=p317-t167 pages=317 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 10 – Transports scolaires
@@ -11860,7 +11559,6 @@ Il s’agit de dépenses imputées à tort sur le titre 3. Les crédits sont dé
 <!-- /tableau -->
 
 <!-- p. 318 -->
-<!-- entete-page: 318 PLR – RAP – Budget général / Budget annexe -->
 
 Les dépenses d’intervention de l’action 10, y compris celles imputées à tort sur le titre 3, s’élèvent à 3 163 971 € en AE et 3 143 365 € en CP et se répartissent comme suit :
 
@@ -11907,7 +11605,6 @@ Le coût moyen par élève des transports maritimes (497 € en 2022 pour 1 614 
 <!-- /tableau -->
 
 <!-- p. 319 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 319 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -11979,7 +11676,6 @@ Le coût moyen par élève des transports maritimes (497 € en 2022 pour 1 614 
 <!-- /tableau -->
 
 <!-- p. 320 -->
-<!-- entete-page: 320 PLR – RAP – Budget général / Budget annexe -->
 
 Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023, leur réalisation 2022 est sans objet.
 
@@ -12013,7 +11709,6 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023
 <!-- /tableau -->
 
 <!-- p. 321 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 321 -->
 
 <!-- tableau id=p321-t339 pages=321 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -12047,7 +11742,6 @@ En année 2023, le total des ETP réalisés étant de 2734,23, le schéma d’em
 <!-- /tableau -->
 
 <!-- p. 322 -->
-<!-- entete-page: 322 PLR – RAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -12095,7 +11789,6 @@ La démarche de réduction des dépenses entreprise depuis quelques années par 
 <!-- /tableau -->
 
 <!-- p. 323 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 323 -->
 
 ##### Programme 214
 
@@ -12136,7 +11829,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 324 -->
-<!-- entete-page: 324 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p324-t141 pages=324 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -12183,7 +11875,6 @@ Le fonds de roulement au 31 décembre 2023 s’établit à 5,8 M€. La trésore
 <!-- /tableau -->
 
 <!-- p. 325 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 325 -->
 
 <!-- tableau id=p325-t130 pages=325 -->
 - **Unité** : (en milliers d'euros)
@@ -12245,7 +11936,6 @@ Le fonds de roulement au 31 décembre 2023 s’établit à 5,8 M€. La trésore
 <!-- /tableau -->
 
 <!-- p. 326 -->
-<!-- entete-page: 326 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p326-t127 pages=326 -->
 - **Unité** : (en milliers d'euros)
@@ -12295,7 +11985,6 @@ Le fonds de roulement est de 5,8 M€ après un prélèvement de 0,41 M€.
 (1) La réalisation reprend la présentation du RAP 2022. (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2023.
 
 <!-- p. 327 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 327 -->
 
 L’établissement a ajusté la réalisation 2022 après le vote du compte financier en raison d’une erreur de décompte. Le nombre d’emplois sous plafond était de 95 ETPT au 31 décembre 2022.
 
@@ -12328,7 +12017,6 @@ Au cours de l’année 2023, la première tranche des travaux d’accessibilité
 L’établissement maîtrise ses coûts de fonctionnement courant, notamment grâce à une mise en concurrence régulière des contrats, au renouvellement des marchés et à l’adhésion aux groupements de commandes de marchés mutualisés au niveau de l’État.
 
 <!-- p. 328 -->
-<!-- entete-page: 328 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p328-t165 pages=328 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -12364,7 +12052,6 @@ Le versement de 0,09 M€ est un financement du fonds pour la transformation de 
 Le versement de ces subventions correspond à des conventions avec le ministère de l’Europe et des affaires étrangères dans le cadre de projets d’appui aux systèmes éducatifs menés par FEi dans différents pays.
 
 <!-- p. 329 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 329 -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -12412,7 +12099,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 Le fonds de roulement s’établit à 23 M€ au 31 décembre 2023. Le montant de la trésorerie est de 17,9 M€ au 31 décembre 2023, en hausse de 0,6 M€.
 
 <!-- p. 330 -->
-<!-- entete-page: 330 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p330-t151 pages=330 -->
 - **Titre** : TRÉSORERIE
@@ -12484,7 +12170,6 @@ Le fonds de roulement s’établit à 23 M€ au 31 décembre 2023. Le montant d
 <!-- /tableau -->
 
 <!-- p. 331 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 331 -->
 
 <!-- tableau id=p331-t295 pages=331 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -12530,7 +12215,6 @@ Le fonds de roulement s’établit à 23 M€ au 31 décembre 2023. Le montant d
 La réalisation des recettes est supérieure au budget initial, pour atteindre 31,2 M€.
 
 <!-- p. 332 -->
-<!-- entete-page: 332 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p332-t136 pages=332 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -12577,7 +12261,6 @@ Le schéma pluriannuel de stratégie immobilière (SPSI) 2019-2024 du CNED a ét
 - adapter son parc immobilier à l’évolution de ses besoins, ce qui pourrait conduire à des cessions. Le SPSI sera renouvelé en 2024.
 
 <!-- p. 333 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 333 -->
 
 ##### Rationalisation des fonctions support
 
@@ -12634,7 +12317,6 @@ Les versements correspondent à la subvention pour charges de service public vot
 Le versement de 0,02 M€ résulte d’une convention « élèves allophones, je veux parler français » relative au nombre d’élèves allophones de 3e et de lycée inscrits dans l’enseignement privé.
 
 <!-- p. 334 -->
-<!-- entete-page: 334 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Programme 140
 
@@ -12681,7 +12363,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 335 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 335 -->
 
 <!-- tableau id=p335-t141 pages=335 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -12726,7 +12407,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 336 -->
-<!-- entete-page: 336 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p336-t130 pages=336 -->
 - **Unité** : (en milliers d'euros)
@@ -12794,7 +12474,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 337 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 337 -->
 
 <!-- tableau id=p337-t127 pages=337 -->
 - **Unité** : (en milliers d'euros)
@@ -12835,7 +12514,6 @@ Au 31 décembre 2023, le fonds de roulement s’élève à 63,6 M€ (+2,8 M€ 
 Le niveau de trésorerie a progressé de 3,5 M€ pour s’établir à 42 M€.
 
 <!-- p. 338 -->
-<!-- entete-page: 338 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p338-t151 pages=338 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -12877,7 +12555,6 @@ L’établissement poursuit l’objectif d’une occupation sur ses différents 
 Un nouveau schéma pluriannuel de stratégie immobilière (SPSI) est en cours de finalisation.
 
 <!-- p. 339 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 339 -->
 
 ##### Rationalisation des fonctions support
 
@@ -12913,7 +12590,6 @@ Ces versements correspondent à des subventions pour charges de service public l
 Ces versements de subventions correspondent au projet SIRIUS qui vise à aider les jeunes dans leurs choix d’orientation en leur donnant accès aux témoignages des apprentis.
 
 <!-- p. 340 -->
-<!-- entete-page: 340 PLR – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -12959,7 +12635,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 341 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 341 -->
 
 <!-- tableau id=p341-t151 pages=341 -->
 - **Titre** : TRÉSORERIE
@@ -13031,7 +12706,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 342 -->
-<!-- entete-page: 342 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p342-t369 pages=342 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -13073,7 +12747,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 - Les dépenses de personnel (23,6 M€) ont été exécutées à 99,8 % par rapport au budget initial 2023 ;
 
 <!-- p. 343 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 343 -->
 
 - Les dépenses de fonctionnement (5,2 M€) ont été exécutées à 86 %, soit un écart de 0,8 M€ à la LFI. La diminution résulte notamment de dépenses moindres pour l’élaboration et la mise à disposition des différents supports d’information et d’orientation (-0,73 M€), et à une baisse des frais financiers liés aux ventes (-0,08 M€) ;
 
@@ -13116,7 +12789,6 @@ Au cours de l’exercice budgétaire 2023, Réseau Canopé a conforté ses nouve
 - Ambition 2 : Porter une offre de formation intégrée dans les stratégies académiques en proximité avec les enseignants ;
 
 <!-- p. 344 -->
-<!-- entete-page: 344 PLR – RAP – Budget général / Budget annexe -->
 
 - Ambition 3 : Identifier ou concevoir puis diffuser une offre de ressources, de services numériques intégrée aux actions de formation des enseignants ;
 
@@ -13181,7 +12853,6 @@ Réseau Canopé continue sa démarche de rationalisation des fonctions supports,
 <!-- /tableau -->
 
 <!-- p. 345 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 345 -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2023. Leur réalisation 2022 est sans objet.
 
@@ -13204,7 +12875,6 @@ Ces versements correspondent au règlement de prestations de services par plusie
 Ce versement concerne une subvention (0,05 M€) par le ministère de l’Europe et des affaires étrangères relative à la contribution de Réseau Canopé au « LabelFrancÉducation » qui vise à promouvoir des filières ou des établissements, publics ou privés, hors de France.
 
 <!-- p. 346 -->
-<!-- entete-page: 346 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Programme 361
 
@@ -13258,7 +12928,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 347 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 347 -->
 
 Le prélèvement sur la trésorerie pour 2023 s’élève à 8,3 M€, en raison du solde budgétaire négatif ainsi que d’encaissements (1,8 M€) et de décaissements (0,5 M€) sur des opérations non budgétaires pour 1,4 M€.
 
@@ -13312,7 +12981,6 @@ La trésorerie s’établit à 28,3 M€ au 31 décembre 2023.
 <!-- /tableau -->
 
 <!-- p. 348 -->
-<!-- entete-page: 348 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p348-t151 pages=348 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -13372,7 +13040,6 @@ La trésorerie s’établit à 28,3 M€ au 31 décembre 2023.
 <!-- /tableau -->
 
 <!-- p. 349 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 349 -->
 
 ##### Recettes
 
@@ -13413,7 +13080,6 @@ Le fonds de roulement s’établit à 23,6 M€ au 31 décembre 2023. La trésor
 # PROGRAMME 143 : Enseignement technique agricole
 
 <!-- p. 352 -->
-<!-- entete-page: 352 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -13432,7 +13098,6 @@ Face aux défis de souveraineté alimentaire, du renouvellement des génération
 Les travaux de préparation du Pacte et loi d’orientation pour le renouvellement des générations en agriculture (PLORGA) menés au fil de l’année 2023 ont permis de partager le constat que l’agriculture, en dépit des gains de productivité, nécessite l’emploi d’un nombre élevé d’actifs pour assurer les activités de production et pour répondre aux enjeux des transitions agro-écologique et climatique. Principal pourvoyeur des emplois de l’agriculture, l’enseignement agricole s’est donc préparé au rôle majeur qu’il doit jouer pour relever les défis du PLORGA. Les concertations nationale et régionale pilotées par le Ministère en lien avec les Régions et animée par les chambres d’agriculture en région étaient organisées de janvier à mai 2023 en trois groupes de travail : « orientation et formation », « installation et transmission », « adaptation et transition face au changement climatique ». Chaque groupe comprenait entre 100 et 130 organisations afin de refléter la diversité des acteurs. Des consultations ont également été organisées avec et par les jeunes des établissements de l’enseignement agricole. Près de 50 établissements ont tenu des temps d’échange entre leurs apprenants et les acteurs du territoire ou des séminaires de formulation par les jeunes de propositions concrètes d’action. Le 15 décembre 2023, le ministre de l’Agriculture et de la Souveraineté alimentaire a présenté en Seine-Maritime le Pacte d’orientation pour le renouvellement des générations en agriculture. Les mesures visent à doter les agriculteurs d’outils adaptés pour accélérer les transitions agroécologique et climatique, mais aussi à s’appuyer sur l’enseignement agricole pour assurer, dans les décennies à venir, l’émergence d’une nouvelle génération d’agriculteurs prête à affronter les défis de demain. C’est ainsi que tout au long de l’année 2023 le ministère continué à rénover ses diplômes pour intégrer encore mieux les enjeux des transitions agro-écologique et climatique et que les lycées agricoles ont poursuivi la mise en œuvre des plans régionaux « Enseigner à produire autrement pour les transitions et l’agro-écologie » pour accompagner la réalisation des plans locaux des établissements.
 
 <!-- p. 353 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 353 -->
 
 Le « Pacte enseignant » annoncé en avril 2023 par le Président de la République a été pleinement mis en œuvre dans l’enseignement agricole technique dès la rentrée scolaire 2023-2024. Cette mesure a permis de revaloriser la rémunération des professeurs et conseillers principaux d’éducation (CPE) par une augmentation de certaines indemnités, une fluidification du déroulement de carrière et l’exercice de missions complémentaires, sur la base du volontariat, pour améliorer sensiblement le remplacement de courte durée, l’accompagnement des élèves, le fonctionnement des établissements et renforcer la capacité de l’enseignement agricole à accomplir ses missions. 58 % des personnels concernés de l’enseignement agricole technique ont ainsi souscrit au moins à une des missions (briques) du Pacte.
 
@@ -13445,7 +13110,6 @@ L’enseignement agricole est pleinement engagé depuis de nombreuses années da
 La politique d’inclusion de tous les élèves en milieu scolaire est également une priorité pour l’enseignement agricole où 100 % des demandes d’accompagnement des élèves en situation de handicap sont satisfaites. Ceux-ci bénéficient d’aides humaines, techniques ou organisationnelles dans le cadre de leur scolarisation et d’aménagement lors des sessions d’examens, y compris en contrôle en cours de formation. En 2023, l’effort budgétaire du ministère de l’agriculture et de la souveraineté alimentaire pour le financement de ces accompagnants d’élèves en situation de handicap (AESH) été majeur avec une augmentation de la dotation dédiée de 5,2 M€ (+20 %) et une meilleure gestion et professionnalisation des AESH, avec une revalorisation à hauteur de 10 % à partir de la rentrée 2023 de leur rémunération et leur CDIsation au bout de 3 ans d’activité contre 6 ans auparavant. Enfin, un programme de formation dédié aux AESH a également été développé par l’École nationale supérieure de formation de l’enseignement agricole (ENSFEA) du ministère de l’agriculture.
 
 <!-- p. 354 -->
-<!-- entete-page: 354 PLR – RAP – Budget général / Budget annexe -->
 
 Enfin, l’enseignement agricole, c’est aussi une ouverture marquée sur l’Europe et à l’international. Alors qu’il représente près de 3 % des effectifs scolarisés sur les tranches d’âge correspondantes en France, près de 9 % des crédits alloués par l’agence Erasmus+ France en 2023 l’ont été au bénéfice de l’enseignement agricole technique. Il s’est de nouveau particulièrement impliqué dans des actions de coopération dans le monde entier, en lien direct avec la politique d’influence française. Ces actions ont contribué à l’éducation des jeunes, à la transmission des valeurs de la République et au développement de la fraternité, de l’ouverture culturelle et de la compréhension de l’altérité entre jeunes européens et du monde.
 
@@ -13462,7 +13126,6 @@ Enfin, l’enseignement agricole, c’est aussi une ouverture marquée sur l’E
 ##### INDICATEUR 2.1 : Dépense de l’État pour la formation d’un élève de l’enseignement agricole technique
 
 <!-- p. 355 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 355 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -13505,7 +13168,6 @@ Les taux de réussite sont calculés par type de diplôme. Un taux de réussite 
 Le taux de réussite aux examens des élèves et étudiants de l’enseignement agricole technique progresse avec 87,5 % de réussite en 2023 sur l’ensemble de ses diplômes, du certificat d’aptitude professionnelle agricole (CAPa) au brevet de technicien supérieur agricole (BTSA) (session de septembre 2023, dite « définitive »).
 
 <!-- p. 356 -->
-<!-- entete-page: 356 PLR – RAP – Budget général / Budget annexe -->
 
 Ce taux de réussite aux examens est particulièrement satisfaisant, supérieur à la fois à celui de l’an passé (86,6 %) et à la cible fixée initialement (86 %). Ces taux font suite à des résultats 2020 et 2021 caractérisés par des chiffres historiquement très élevés en raison de la modification des conditions d’organisation des épreuves et des modalités de délivrance des diplômes, à la suite de la crise sanitaire qui avait perturbé les enseignements et l’organisation des épreuves. Pour déconstruire les stéréotypes, l’enseignement technique agricole développe de nombreuses actions en faveur de l’égalité des chances entre les femmes et les hommes, et de la sensibilisation des apprenants et des enseignants à l’approche liée au genre. Un taux de réussite aux examens plus important des femmes peut être observé ces dernières années alors qu’elles bénéficient d’un taux d’insertion professionnelle inférieur aux hommes. En 2023, l’écart de réussite aux examens entre les femmes et les hommes se réduit par rapport à l’année précédente, avec un écart de 2 points contre 2,5 points en 2022. Un travail d’analyse et de recherche a été engagé par le ministère sur la question du genre et de la mixité des filières ainsi que les actions menées.
 
@@ -13551,7 +13213,6 @@ Mode de calcul : Taux d’emploi
 Les sortants (diplômés ou non) de l’année N-1 des formations par voie scolaire (apprentissage exclu) sont interrogés sur leur situation au 1er février de l’année N. L’indicateur est calculé hors élèves ou étudiants ayant poursuivi leurs études.
 
 <!-- p. 357 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 357 -->
 
 L’indicateur a été modifié à compter des résultats 2017 pour l’harmoniser avec l’indicateur équivalent du ministère de l’éducation nationale :
 
@@ -13582,7 +13243,6 @@ Ces résultats particulièrement satisfaisants confirment que plus le niveau de 
 Que ce soit pour le CAP agricole, le baccalauréat professionnel agricole ou le BTSA, les différentes spécialités proposées forment à des professions variées porteuses d’emploi. Ces spécialités ne sont pas suivies directement dans l’indicateur de taux d’insertion. A titre d’exemple, le taux de la spécialité « Analyse, conduite et stratégie de l’entreprise agricole » (ACSE), qui prépare à l’installation en exploitation agricole, s’élève à 96 %, celui du BTSA « Productions animales » à plus de 95 % et celui du BTSA « Agronomie – productions végétales » à 97 %.
 
 <!-- p. 358 -->
-<!-- entete-page: 358 PLR – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 2 – Optimiser la gestion de la formation initiale scolaire
 
@@ -13630,14 +13290,12 @@ Le nouvel indicateur « Dépense de l’État pour la formation d’un élève �
 La dépense de l’État pour la formation d’un élève ou étudiant, connaît une hausse de 5,5 % en 2023, principalement portées par l’impact de la hausse du point d’indice des fonctionnaires (qui n’avait impacté qu’une partie de l’année 2022) et du glissement vieillesse-technicité. Les dépenses de personnels constituent en effet la grande majorité de la dépense de formation. Tel qu’anticipé, les dépenses pour l’inclusion scolaire des élèves en situation de handicap connaissent de nouveau une forte hausse (+20 % correspondant à +5,2 M€) du fait de l’augmentation des ETP d’accompagnants des élèves en situation de handicap (AESH) pour répondre à la hausse de notification d’élèves bénéficiaires via les maisons départementales pour les personnes handicapées (MDPH).
 
 <!-- p. 359 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 359 -->
 
 Par ailleurs, le MASA a créé un sous-indicateur spécifique pour répondre au besoin d’objectiver la contribution du programme 143 aux dépenses de formation de l’enseignement public et privé. En effet, l’indicateur général prend en compte les dépenses de l’État au titre des pensions de retraite des agents qui présentent un biais si on souhaite y distinguer le public et le privé car l’État finance à des niveaux différents les pensions de retraites des personnels titulaires et contractuels.
 
 Afin de maîtriser ce biais de calcul, le sous-indicateur « Part de la dépense dédiée à l’enseignement agricole public correspondant au périmètre couvert par la subvention destinée aux établissements privés » constitue un nouvel outil d’échange avec les fédérations de l’enseignement privé agricole, en phase avec les coûts réels supportés par les établissements publics. Il est utilisé comme point de repère dans le calcul de la subvention aux établissements privé temps plein sous contrat de l’enseignement agricole en utilisant les coûts équivalents que le programme 143 couvre pour les établissements publics. Il se substitue à l’enquête quinquennale qui était utilisée jusque-là pour établir le coût moyen d’un élève scolarisé au sein de l’enseignement public, particulièrement complexe et chronophage. Pour mémoire, les crédits destinés à la paie des enseignants des établissements privés du temps plein sont pris en charge sur le titre 2 du programme 143 et ne sont pas compris dans cette subvention et qui couvre uniquement les dépenses de fonctionnement et les frais de personnel non enseignant.
 
 <!-- p. 360 -->
-<!-- entete-page: 360 PLR – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -13688,7 +13346,6 @@ Afin de maîtriser ce biais de calcul, le sous-indicateur « Part de la dépense
 <!-- /tableau -->
 
 <!-- p. 361 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 361 -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -13731,7 +13388,6 @@ Afin de maîtriser ce biais de calcul, le sous-indicateur « Part de la dépense
 <!-- /tableau -->
 
 <!-- p. 362 -->
-<!-- entete-page: 362 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p362-t381 pages=362 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -13762,7 +13418,6 @@ Afin de maîtriser ce biais de calcul, le sous-indicateur « Part de la dépense
 <!-- /tableau -->
 
 <!-- p. 363 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 363 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -13813,7 +13468,6 @@ Afin de maîtriser ce biais de calcul, le sous-indicateur « Part de la dépense
 <!-- /tableau -->
 
 <!-- p. 364 -->
-<!-- entete-page: 364 PLR – RAP – Budget général / Budget annexe -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -13840,7 +13494,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 365 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 365 -->
 
 ## Justification au premier euro
 
@@ -13883,7 +13536,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 L’amendement n° II-1256 vise à renforcer l’aide apportée aux élèves en augmentant les crédits HT2 du programme 143 de 565 000 € en AE et en CP le fonds social lycéen pour l’enseignement technique agricole.
 
 <!-- p. 366 -->
-<!-- entete-page: 366 PLR – RAP – Budget général / Budget annexe -->
 
 ##### MODIFICATIONS DE MAQUETTE
 
@@ -13924,7 +13576,6 @@ Les mouvements réglementaires intervenus en gestion sont les suivants :
 - 189 633 € en AE et en CP destination du programme 214 « Soutien de la politique de l’éducation nationale » destiné au financement d’études d’intérêt commun ;
 
 <!-- p. 367 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 367 -->
 
 - 962 681 € en AE et en CP en provenance du programme 230 « Vie de l’élève » destiné au financement de la revalorisation, à compter de la rentrée scolaire 2023, des accompagnants d’élèves en situation de handicap (AESH) du ministère chargé de l’agriculture ;
 
@@ -13962,7 +13613,6 @@ Les crédits de titre 2 de la réserve de précaution ont été dégelés en int
 <!-- /tableau -->
 
 <!-- p. 368 -->
-<!-- entete-page: 368 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p368-t141 pages=368 -->
 - **Unité** : (en ETPT)
@@ -14007,7 +13657,6 @@ Le programme 143 a réalisé un schéma d’emplois de +65 ETP en dépassement d
 <!-- /tableau -->
 
 <!-- p. 369 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 369 -->
 
 <!-- tableau id=p369-t127 pages=369 -->
 - **Unité** : (en ETP)
@@ -14066,7 +13715,6 @@ Les effectifs du programme sont gérés par des agents rattachés au programme 2
 <!-- /tableau -->
 
 <!-- p. 370 -->
-<!-- entete-page: 370 PLR – RAP – Budget général / Budget annexe -->
 
 Les allocations de retour à l’emploi ont concerné 830 agents pour un montant de 3,53 M€
 
@@ -14110,7 +13758,6 @@ En 2023, le montant total des dépenses de personnel (hors CAS pensions) est de 
 Le glissement vieillesse-technicité (GVT) « solde » sur les dépenses de masse salariale (hors CAS pensions) est constaté à 2 923 223,26 € (arrondi à 2,92 M€ dans le tableau ci-dessus), soit 0,37 % de la masse salariale contre 0,13 % en 2022. En outre, le glissement vieillesse-technicité (GVT) solde intègre un GVT positif de +12 950 000 € et un GVT négatif en augmentation à -10 026 776 € (arrondi à -1,03 M€ dans le tableau ci-dessus) compte tenu de l’évolution des flux (hausse des sorties) par rapport à la budgétisation initiale.
 
 <!-- p. 371 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 371 -->
 
 <!-- tableau id=p371-t136 pages=371 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -14146,7 +13793,6 @@ Les mesures catégorielles présentent pour le programme 143 une dépense de 23,
 -la revalorisation de la rémunération des agents contractuels aux fins d’alignement avec la rémunération des agents titulaires pour 0,6 M€ ; - l’application aux enseignants du ministère de l’agriculture des mesures prises en faveur des enseignants du ministère de l’éducation nationale au titre du pacte enseignant pour 20,4 M€ (10,8 M€ pour le socle et 9,7 M€ pour la part fonctionnelle). Ces mesures ont été financées en gestion par un transfert de crédits d’un montant équivalent en provenance du programme 141 « enseignement scolaire public du second degré » de la mission enseignant scolaire.
 
 <!-- p. 372 -->
-<!-- entete-page: 372 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p372-t171 pages=372 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -14180,7 +13826,6 @@ Les mesures catégorielles présentent pour le programme 143 une dépense de 23,
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 373 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 373 -->
 
 En 2023, les restes à payer s’élèvent à 3 503 312 € pour le hors titre 2 du programme 143, contre 2 674 249 M€ en 2022, soit une augmentation de 0,82 M€.
 
@@ -14197,7 +13842,6 @@ Ils s’expliquent principalement par l’engagement non suivi de paiements de :
 - 0,13 M€ au titre des bourses sur critères sociaux.
 
 <!-- p. 374 -->
-<!-- entete-page: 374 PLR – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -14235,7 +13879,6 @@ Cette action regroupe les moyens humains et financiers affectés à la mise en �
 L’exécution, corrigée des erreurs d’imputation hors titre 2, s’élève à 45 001 347 € en AE et 44 965 009 € en CP.
 
 <!-- p. 375 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 375 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -14266,7 +13909,6 @@ Ces subventions ont été imputées en tant que transfert aux collectivités ter
 La dépense a été exécutée à hauteur de 0,08 M€ en AE et en CP pour l’aménagement des locaux du lycée de Opunohu (Polynésie) dédiés à la pédagogie et l’acquisition des équipements nécessaires (informatique et laboratoires).
 
 <!-- p. 376 -->
-<!-- entete-page: 376 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Frais de déplacement des personnels enseignants : 174 567 € en AE et en CP
 
@@ -14302,7 +13944,6 @@ Cette action spécifique aux établissements privés de l’enseignement agricol
 Les enseignants du public et temps plein sont rémunérés sur le titre 2 du programme 143 alors que les enseignants du rythme approprié sont directement pris en charge par les établissements.
 
 <!-- p. 377 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 377 -->
 
 <!-- tableau id=p377-t157 pages=377 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -14347,7 +13988,6 @@ Un accord entre l’État et les fédérations du temps plein, Union Nationale R
 Cette enveloppe budgétaire intègre, en outre, les frais de déplacement des enseignants exerçant au sein de deux établissements distants géographiquement, ainsi que les visites médicales des nouveaux enseignants à hauteur de 0,35 M€ (dont 0,09 M€ concernent les visites médicales imputées sur des dépenses de fonctionnement).
 
 <!-- p. 378 -->
-<!-- entete-page: 378 PLR – RAP – Budget général / Budget annexe -->
 
 Par ailleurs, cette ligne comprend une dépense de fonctionnement de 0,02 M€ pour le financement des « classeurs » TUTorat des Agents Contractuels (TUTAC) d’appui à la prise de fonction mis à disposition des enseignants nouvellement recrutés dans les établissements privés du temps plein.
 
@@ -14389,7 +14029,6 @@ Cette action, commune à l’enseignement agricole public et privé, regroupe le
 <!-- /tableau -->
 
 <!-- p. 379 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 379 -->
 
 L’exécution est de 79 490 954 € en AE et 79 561 203 € en CP sur cette action. La dépense augmente sensiblement par rapport à celle enregistrée en 2022 (+2 %, soit +1,93 M€) du fait de l’augmentation du nombre d’élèves en situation de handicap reconnus comme nécessitant un accompagnement (+2,61 M€) et du fonds social lycéen (+0,02 M€). L’exécution au titre des bourses sur critères sociaux s’est révélée, quant à elle, inférieure à celle enregistrée en 2022 (-1,52 M€).
 
@@ -14423,7 +14062,6 @@ Le ministère chargé de l’agriculture a appliqué à la rentrée 2022 une rev
 Au 1er janvier 2023, la gestion des bourses sur critères sociaux de l’enseignement supérieur court a été transférée vers le programme 142 « recherche et enseignement supérieur agricole » pour un montant de 25,87 M€ en AE et en CP.
 
 <!-- p. 380 -->
-<!-- entete-page: 380 PLR – RAP – Budget général / Budget annexe -->
 
 Le programme 143 continue à supporter les aides spécifiques à destination des étudiants de l’enseignement supérieur court, boursiers ou non, rencontrant des difficultés financières. Pour 2023, les dépenses s’élèvent à 275 000 €.
 
@@ -14450,7 +14088,6 @@ Néanmoins, le décret n° 2023-851 du 31 août 2023 relatif aux modalités de p
 Réparation des accidents du travail des élèves et étudiants : 2 328 535 € en AE et en CP Cette sous-action a été intégrée à l’action 03 depuis l’exercice 2023.
 
 <!-- p. 381 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 381 -->
 
 L’exécution 2023 se décompose comme suit :
 
@@ -14490,7 +14127,6 @@ Cette action regroupe les moyens humains et financiers affectés à la mise en �
 - le développement des partenariats pour la mise en œuvre de la mission de coopération européenne et internationale, le développement de la mobilité en Europe et à l’international des jeunes de l’enseignement technique agricole grâce à des bourses.
 
 <!-- p. 382 -->
-<!-- entete-page: 382 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p382-t157 pages=382 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -14529,7 +14165,6 @@ Au total, les dépenses en matière d’apprentissage et de formation profession
 La sous-consommation (0,86 M€ en AE et 0,83 M€ en CP) par rapport aux prévisions de la LFI s’explique notamment par la non-reconduction en 2023 de la convention avec l’ACTA (Association de coordination technique agricole) sur le programme de formation Certiphyto. La mesure de périmètre interne de transfert des dépenses au titre du dispositif national d’appui (DNA) vers l’action 05 représente pour la sous-action « Apprentissage et formation continue en AC - actions nationales » un montant de 0,44 M€. Cette mesure de périmètre n’était pas prise en compte dans la LFI, ce qui explique la sous consommation observée.
 
 <!-- p. 383 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 383 -->
 
 ##### Moyens affectés aux missions spécifiques de l’enseignement agricole (insertion, adaptation pédagogique, animation et développement rural) : 1 906 785 € en AE et 2 051 234 € en CP
 
@@ -14560,7 +14195,6 @@ En 2023, les activités des réseaux ont pu réintégrer des missions à l’ét
 Ces crédits ont également été utilisés pour financer les déplacements qui ont pu reprendre vers et en provenance d’une majorité des pays partenaires. Le travail d’accompagnement des établissements dans le montage de projets et la création ou le développement de partenariats n’a rien perdu de sa volumétrie. Il a même revêtu une importance accrue au regard de la nécessité de remettre en mouvement un certain nombre de projets et actions. Les réseaux ont en outre développé encore leurs contributions à la valorisation des coopérations conduites par les établissements de l’enseignement agricole à travers plusieurs canaux de communication internes (intranet du MASA) et externes (PORTAILCOOP) mais aussi via une série d’évènements dont certains ont eu lieu dans le cadre du salon international de l’agriculture : concours des jeunes européens, trophée international de l’enseignement agricole, etc.
 
 <!-- p. 384 -->
-<!-- entete-page: 384 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p384-t232 pages=384 -->
 - **Titre** : ACTION 05 – Moyens communs à l'enseignement technique agricole (public et privé)
@@ -14604,7 +14238,6 @@ Par ailleurs, la sous-action 143-05-02 « suivi de l’insertion professionnelle
 Corrigée des erreurs d’imputation, l’exécution, s’élève à 21 083 114 € en AE et 20 037 739 € en CP.
 
 <!-- p. 385 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 385 -->
 
 Sur cette action qui identifie les moyens communs à l’enseignement technique agricole (public et privé), l’écart à la prévision de la LFI, est de -1,04 M€ en AE et -2,09 M€ en CP. Cet écart s’explique essentiellement par des difficultés pour mener l’ensemble des nombreux projets informatiques prévus en 2022 et qui ont perduré en 2023, ce qui génère le report de certains de ces projets.
 
@@ -14631,7 +14264,6 @@ Cette nouvelle sous-action a été créée en 2023 et représente des dépenses 
 Par ailleurs, 2 785 940 € en AE et CP correspondent à des dépenses de transferts aux autres collectivités. Ce sont les dépenses informatiques réalisées dans le cadre du DNA sur la maintenance éditoriale des sites Web de l’enseignement agricole, sur la mise en place du nouveau Système d’information comptable (SIC) et d’autres logiciels utilisés en établissements (tels que l’outil PlanEval déployé en 2023 pour le suivi du contrôle en cours de formation) ainsi que sur le développement de nouvelles plateformes (OBSERVATOIRE ET ACACED).
 
 <!-- p. 386 -->
-<!-- entete-page: 386 PLR – RAP – Budget général / Budget annexe -->
 
 La contribution annuelle du groupement d’intérêt public pour l’évaluation, de développement et de certification des compétences numériques ou GIP PIX (0,15 M€) est aussi comptabilisée en dépense de transferts aux autres collectivités.
 
@@ -14670,7 +14302,6 @@ Le dispositif national d’appui a pour objectifs :
 - mettre en œuvre pour le compte de la DGER des dispositifs et appels à projets nationaux à destination des établissements pour favoriser leurs missions d’animation des territoires, d’expérimentation et d’innovation.
 
 <!-- p. 387 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 387 -->
 
 ###### Innovation pédagogique :
 
@@ -14711,7 +14342,6 @@ Actions structurelles : Ces actions recouvrent essentiellement :
 - l’appui à la mission examens : reproduction et diffusion des sujets d’examens, y compris sous les formes adaptées pour certains apprenants à besoins particuliers.
 
 <!-- p. 388 -->
-<!-- entete-page: 388 PLR – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 

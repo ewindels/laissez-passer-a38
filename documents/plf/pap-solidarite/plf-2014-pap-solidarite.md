@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2014
 
@@ -103,7 +102,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Solidarité, insertion et égalité des chances
 
@@ -117,7 +115,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Solidarité, insertion et égalité des chances Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2014 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -139,7 +136,6 @@ Les budgets de la mission « Solidarité, insertion et égalité des chances » 
 La mission se compose de quatre programmes rattachés à la Ministre des affaires sociales et de la santé et d’un programme rattaché à la Ministre chargée des droits des femmes. Il s’agit du programme 304 « Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales », du programme 106 « Actions en faveur des familles vulnérables », du programme 157 « Handicap et dépendance », du programme support 124 « Conduite et soutien des politiques sanitaires et sociales », et enfin du programme 137 « Egalité entre les femmes et les hommes ». Quatre programmes concernent les politiques publiques dont la directrice générale de la cohésion sociale (DGCS) est responsable. Le programme 157 « Handicap et dépendance » vise à améliorer les conditions de vie des personnes dépendantes et handicapées, suivant les orientations fixées par la loi du 11 février 2005 pour l'égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées, qui a affirmé le principe de l’accessibilité généralisée aux dispositifs de droit commun et le droit à compensation du handicap. Le programme finance essentiellement les ressources d'existence (allocation aux adultes handicapés et allocation supplémentaire d'invalidité), ainsi que les mécanismes d'incitation à l'activité professionnelle (dotations et aides aux postes versées aux établissements et services d'aide par le travail), et les actions mises en œuvre pour renforcer les dispositifs de lutte contre la maltraitance des personnes âgées. L’Etat participe également au fonctionnement des Maisons départementales des personnes handicapées (MDPH). Le programme 304 « Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales »  a essentiellement pour objet le financement de la partie « activité » du revenu de solidarité active » (RSA-activité). Généralisé en juin 2009 en France métropolitaine, en janvier 2011 dans les départements et certaines collectivités d’outre-mer et en janvier 2012 à Mayotte dans le cadre de sa départementalisation, le RSA constitue le principal levier de la politique gouvernementale de lutte contre la pauvreté. Destiné à assurer un revenu minimum aux personnes privées de ressources et un complément de revenus pour les travailleurs modestes, le dispositif vise aussi à simplifier les mécanismes de solidarité et à encourager le retour à l’emploi. D’autre part, le programme finance des expérimentations en matière d’insertion économique et professionnelle, d’éducation et de santé et permet d’accompagner le développement de l’économie sociale et solidaire. Enfin, dans le cadre des dispositifs de lutte contre la pauvreté, la politique de soutien à l’aide alimentaire est rattachée au programme depuis 2013. Les dispositifs concernant la qualification en travail social ont également été transférés au programme 304 cette même année. Le programme 106 « Actions en faveur des familles vulnérables » vise à accompagner et à protéger les personnes vulnérables. L'essentiel des crédits du programme est consacré au dispositif de protection juridique des majeurs, modifié en 2009 par la loi du 5 mars 2007 portant réforme de la protection juridique des majeurs. Le programme participe également, en lien avec l'ensemble des acteurs concernés à la protection de l'enfance et des familles et à la lutte contre la maltraitance. Depuis 2013, le programme porte le soutien aux dispositifs en faveur des jeunes au travers notamment des points d’accueil et d’écoute des jeunes (PAEJ). Le programme 137 « Egalité entre les femmes et les hommes »  vise à impulser et coordonner les actions relatives à l’égalité entre les femmes et les hommes dans la vie professionnelle, économique, politique et sociale, à la promotion des droits et à la prévention et la lutte contre les violences faites aux femmes. La politique de l’égalité entre les femmes et les hommes s’inscrit ainsi dans une démarche interministérielle et partenariale qui permet par effet de levier budgétaire, sur les champs d’intervention du programme, de mobiliser des partenaires (européens, nationaux, territoriaux, mais aussi des entreprises et des branches professionnelles), ainsi que leurs financements. Enfin la mission comprend un programme dit « support », le programme 124 « Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative », dont le directeur des affaires financières, informatiques, immobilières et des services (DAFIIS) est responsable. Ce programme regroupe l’essentiel des moyens humains et de fonctionnement nécessaires à la mise en œuvre des politiques de l'Etat dans les domaines sanitaires, sociaux, des sports, de la jeunesse, de la vie associative et de la ville, et les dépenses de personnel du ministère des droits des femmes. Il assure ainsi la gestion des ressources humaines et du fonctionnement de neuf directions d’administration centrale, de quatre délégations interministérielles ou ministérielles, des inspections générales des affaires sociales et de la jeunesse et des sports, des directions régionales de la jeunesse, des sports et de la cohésion sociale et des vingt-six agences régionales de santé, ainsi qu’une fraction des emplois des directions départementales interministérielles de la cohésion sociale et des directions départementales de la cohésion sociale et de la protection des populations. Le programme vise à fournir à ces services un appui de qualité pour l’exercice de leurs missions et à optimiser la gestion des moyens et modes de fonctionnement dans une logique d’efficacité et de maîtrise des coûts.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Solidarité, insertion et égalité des chances 9 -->
 
 ### ÉVOLUTION DES CRÉDITS POUR 2014
 
@@ -169,7 +165,6 @@ La mission se compose de quatre programmes rattachés à la Ministre des affaire
 (1) Ce montant correspond aux autorisations de crédits pour 2014 qui figurent dans le rapport préparatoire au débat d'orientation des finances publiques.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Solidarité, insertion et égalité des chances Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2014 -->
 
 L’autorisation de dépenses sollicitée auprès du Parlement pour 2014 tient compte de l’effort d’économies demandé aux ministères pour redresser les finances publiques.
 
@@ -192,7 +187,6 @@ L’architecture du programme 304 est reconfigurée depuis 2013, essentiellement
 S’agissant de la politique de l’égalité entre les femmes et les hommes, un nouveau plan interministériel de lutte contre les violences sera mis en place pour la période 2014-2016, succédant au 3ème plan interministériel de lutte contre les violences achevé en 2013. Un plan interministériel de lutte contre la traite des êtres humains de deux ans débutera également en 2014. Le renforcement de la contractualisation avec le secteur associatif sera poursuivi en 2014, afin de mieux piloter et organiser le travail partenarial. Enfin, le fonds budgétaire constitué au sein du programme depuis 2013 pour mettre en œuvre des actions de soutien et d’expérimentations et fonder les bases de nouvelles pratiques en matière d’égalité professionnelle et de protection des femmes face aux violences est prolongé pour amplifier la modernisation des modes d’intervention en faveur de l’égalité.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Solidarité, insertion et égalité des chances 11 -->
 
 L’architecture du programme 137 est modifiée en 2014 avec la création d’une nouvelle action spécifique consacrée à la prévention et à la lutte contre la prostitution et la traite des êtres humains. Il s’agit de redéploiements internes de dispositifs déjà existants au sein du programme.
 
@@ -218,7 +212,6 @@ La mission « Solidarité, insertion et égalité des chances » poursuit de nom
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Solidarité, insertion et égalité des chances Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2014 -->
 
 ### OBJECTIF : Garantir aux adultes vulnérables une protection juridique adaptée à leurs besoins
 
@@ -246,7 +239,6 @@ La mission « Solidarité, insertion et égalité des chances » poursuit de nom
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2014 RÉCAPITULATION DES CRÉDITS Mission Solidarité, insertion et égalité des chances 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -296,10 +288,8 @@ La mission « Solidarité, insertion et égalité des chances » poursuit de nom
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Solidarité, insertion et égalité des chances Mission RÉCAPITULATION DES CRÉDITS PLF 2014 -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2014 RÉCAPITULATION DES CRÉDITS Mission Solidarité, insertion et égalité des chances 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -334,7 +324,6 @@ La mission « Solidarité, insertion et égalité des chances » poursuit de nom
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PROGRAMME 304 -->
 
 # Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales
 
@@ -353,7 +342,6 @@ La mission « Solidarité, insertion et égalité des chances » poursuit de nom
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales Programme n° 304 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -376,7 +364,6 @@ Un constat sévère sur la pauvreté en France a été dressé à l’occasion d
 - coordonner l’action sociale et valoriser les acteurs. Sa mise en œuvre doit être suivie chaque année lors de la réunion du CILE ; ce suivi s’appuiera sur l’évaluation de la mise en œuvre du plan confiée à François Chérèque, inspecteur général des affaires sociales, chargé d’une mission de suivi et de territorialisation du plan pluriannuel. Conformément à ce plan, un vaste programme d’accès au droit doit être lancé afin de lutter contre le non recours et sécuriser les aides tandis que le montant du revenu de solidarité active (RSA) sera revalorisé afin de lui redonner une trajectoire de croissance en volume.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2014 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales PROJET ANNUEL DE PERFORMANCES Programme n° 304 19 -->
 
 S’agissant de la lutte contre le non-recours, elle doit s’appuyer sur les mesures de simplification des démarches conçues et testées dans le cadre de la modernisation de l’action publique (MAP). L’année 2014 devra permettre l’étude, avant leur généralisation, de l’impact des expérimentations de plusieurs actions correctives, conduites en Seine-et-Marne et en Loire-Atlantique, en vue de développer une meilleure communication auprès des bénéficiaires potentiels, améliorer leur orientation et alléger la constitution des dossiers. S’agissant du RSA, le gouvernement s’est engagé à une revalorisation sur 10 ans de son montant forfaitaire. Après le premier coup de pouce de +2 % en septembre 2013, il continuera sa progression supérieure à l’inflation pour lui permettre de gagner 10 % en sus de l’inflation en 2017. De plus, conformément encore au plan gouvernemental, 2014 permettra la mise en œuvre de la réforme de l’aide personnalisée de retour à l’emploi (APRE), également financée par le fonds national des solidarités actives, qui bénéficie d’une subvention d’équilibre du programme 304. La réforme sera menée selon l’un des scénarios proposés par un comité de pilotage ad hoc, constitué par la DGCS, et qui a associé 7 représentants de conseils généraux. Ils visent à simplifier un dispositif dont la complexité de gestion a pu entraver le développement, en vue de conforter son efficience dans un cadre budgétaire ajusté aux engagements pluriannuels en matière de finances publiques. L’année 2014 doit encore permettre de conforter la politique de soutien à l’aide alimentaire, tant au niveau communautaire que national, qui offre un point de départ efficace pour initier des démarches d’insertion. La modernisation du secteur de l’aide alimentaire, en application de la loi n° 2010-874 de modernisation de l’agriculture et de la pêche permettra de mieux répondre aux besoins des populations, de normaliser les procédures d’intervention des acteurs nationaux et de terrain et de fournir des informations de qualité sur les demandes, les produits distribués et les opérateurs. Enfin, dans l’ensemble de ce champ, des expérimentations seront initiées sur la base des propositions issues de l’évaluation, sous l’égide de la MAP, de la gouvernance territoriale de la lutte contre l’exclusion : le comité de pilotage de l’évaluation en validera les cahiers des charges à l’automne 2013, tandis que devraient être lancés des chantiers de transformation, au niveau national sur la base du plan d’action adopté au CIMAP de la rentrée.
 
@@ -385,7 +372,6 @@ S’agissant de la lutte contre le non-recours, elle doit s’appuyer sur les me
 Avec la nomination d’un ministre délégué auprès du ministre de l’économie et des finances chargé de l’économie sociale et solidaire et de la consommation, le Gouvernement porte l’ambition d’un changement d’échelle pour l’économie sociale et solidaire sous tous ses aspects, à la suite des engagements pris par le Président de la République en faveur de son développement. Cette stratégie est fondée sur la mise au point, en coopération avec les entreprises de l’économie sociale et solidaire, d’une stratégie de croissance durable, plus robuste, plus riche en emplois, plus juste socialement. La volonté de mettre à contribution le potentiel de développement de l’économie sociale et solidaire se traduira dans le cadre d’une loi qui a pour objet la reconnaissance et le développement de l’économie sociale en lui assurant une meilleure visibilité et une sécurité juridique accrue par un régime qui lui est propre. Dans ce contexte l’économie sociale et solidaire sera mieux à même de porter ces initiatives de création d’activité et d’emplois tout en s’inscrivant comme acteur essentiel des politiques publiques dans les domaines de l’appui aux entreprises du secteur et de l’investissement, de l’emploi, de la cohésion sociale, du soutien au développement des territoires, de l’utilité sociale et de l’innovation sociale. L’action 12 du programme 304 porte les crédits destinés à soutenir le développement de ce secteur, à favoriser l’émergence de nouveaux modèles économiques de développement, à appuyer les capacités d’innovation des entreprises associatives, coopératives et mutualistes, et à favoriser l’expérimentation en lien avec les orientations européennes pour l’entrepreneuriat social.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales Programme n° 304 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 Le soutien financier apporté par l’État vise à renforcer l’ingénierie et le conseil déployés par les grands réseaux à l’égard des structures adhérentes et à favoriser la structuration des acteurs tant au niveau national que local, de façon à conforter le secteur et à faciliter le dialogue. Plusieurs conventions de partenariat donnent lieu au soutien à des initiatives s’inscrivant dans les politiques en faveur de l’emploi et du développement territorial. Il doit également servir d’effet levier pour encourager l’engagement financier d’autres partenaires, régions ou fondations privées, afin de répondre aux besoins de structures souvent confrontées à des difficultés de financement qui freinent leur développement et entravent le potentiel de croissance du secteur.
 
@@ -408,7 +394,6 @@ Le programme se décline en 5 actions. Pour les actions 11, 12 et 13, le program
 ### INDICATEUR 2.1 Part des bénéficiaires du RSA sans activité inscrits au Pôle Emploi
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2014 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 304 21 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -452,7 +437,6 @@ Mode de calcul : Chaque reprise d’emploi est comptabilisée, même si elle ne 
 Source des données : fichiers CNAF, CCMSA, ASP
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales Programme n° 304 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -497,7 +481,6 @@ Mode de calcul : L’indicateur est calculé en faisant la moyenne sur 4 trimest
 Source des données : fichiers CNAF
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2014 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 304 23 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -530,7 +513,6 @@ Source des données : fichiers CNAF, MSA, Pôle emploi (Statistiques mensuelles 
 En 2012, la réalisation s’élève à 30 %. Début 2013, l’indicateur augmente de façon significative, à un rythme supérieur à 8 % par an. Entre mars 2011 et mars 2013, le nombre de bénéficiaires du RSA inscrits à Pôle emploi est ainsi passé de 391 000 à 501 000, alors que dans le même temps le nombre de bénéficiaires du RSA socle seul (en incluant les conjoints) est passé de 1 332 000 à 1 457 000. Les cibles 2013, 2014 et 2015 ont été calculées en se basant sur le prolongement de la tendance constatée. Le maintien d’une cible élevée pour cet indicateur se justifie par la priorité donnée par la loi généralisant le RSA (1er décembre 2008) à l’orientation des BRSA vers Pôle emploi.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales Programme n° 304 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -563,7 +545,6 @@ En 2012, la réalisation s’élève à 30 %. Début 2013, l’indicateur augmen
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2014 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 304 25 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -594,7 +575,6 @@ En 2012, la réalisation s’élève à 30 %. Début 2013, l’indicateur augmen
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales Programme n° 304 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 <!-- tableau id=p026-t237 pages=26 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -610,7 +590,6 @@ En 2012, la réalisation s’élève à 30 %. Début 2013, l’indicateur augmen
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2014 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 304 27 -->
 
 ### DÉPENSES FISCALES1
 
@@ -634,7 +613,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable. 2 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2013 ou 2012) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales Programme n° 304 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -658,7 +636,6 @@ Le programme regroupe les actions et crédits contribuant au financement du reve
 Le programme 304 du projet de loi de finances pour 2014 prend en compte les mesures du plan pluriannuel contre la pauvreté et pour l’inclusion sociale adopté le 21 janvier 2013, lors de la réunion du Comité interministériel de lutte contre les exclusions (CILE), qui seront mises en œuvre en 2014. Le revenu supplémentaire et temporaire d’activité (RSTA), dispositif mis en place en 2009 pour les salariés ultra-marins rémunérés jusqu’à 1,4 SMIC (Martinique, Guadeloupe, Guyane, Réunion, Saint-Barthélemy, Saint-Martin, Saint-Pierre-et-Miquelon), a été prolongé une première fois du 1er janvier 2011 au 31 décembre 2012, et une seconde fois jusqu’au 31 mai 2013. Ce dispositif est éteint depuis le 1er juin 2013.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2014 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales JUSTIFICATION AU PREMIER EURO Programme n° 304 29 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -721,7 +698,6 @@ Totaux 575 440 450 0 0 0
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales Programme n° 304 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -757,7 +733,6 @@ Il est prévu en 2014 une contribution de l’État au FNSA de 544 M€ en AE=CP
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2014 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales JUSTIFICATION AU PREMIER EURO Programme n° 304 31 -->
 
 ### FONDS NATIONAL DES SOLIDARITÉS ACTIVES (FNSA)
 
@@ -784,7 +759,6 @@ La prévision du RSA activité pour 2014, soit 1 662 M€, s’appuie sur la pou
 La prévision de dépense du RSA activité tient également compte de la mesure gouvernementale relative à la revalorisation annuelle de 2% du RSA en sus de l’inflation annoncée dans le cadre du plan pluriannuel de lutte contre la pauvreté adopté le 21 janvier 2013.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales Programme n° 304 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p032-t157 pages=32 -->
 - **Titre** : Le tableau ci-après détaille le nombre de bénéficiaires et les montants moyens servis :
@@ -819,7 +793,6 @@ Dans un premier temps, ces prestations ont représenté le quart de leur montant
 Conformément aux engagements du Gouvernement, le montant forfaitaire du RSA mahorais a fait l’objet d’une revalorisation exceptionnelle de 52,29 % en janvier 2013 afin de réduire son écart avec le montant applicable en métropole et dans les autres départements et collectivités d’outre-mer. Une seconde revalorisation exceptionnelle de 33% du RSA mahorais devrait être effective au 1er janvier 2014, afin de porter son montant à 50 % du montant métropolitain et des autres départements et collectivités d’outre-mer. Le RSA à Mayotte sera également revalorisé de
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2014 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales JUSTIFICATION AU PREMIER EURO Programme n° 304 33 -->
 
 2% en septembre 2013, comme le RSA métropolitain (mesure du plan pluriannuel contre la pauvreté et pour l’inclusion sociale).
 
@@ -844,7 +817,6 @@ Ces deux dépenses nouvelles ont été financées en 2013 par l’accroissement 
 Le coût global de ces aides exceptionnelles s’élève ainsi à 476 M€.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales Programme n° 304 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 #### Frais de gestion
 
@@ -884,7 +856,6 @@ La subvention de l’État inscrite au programme 304 vient compléter les recett
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2014 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales JUSTIFICATION AU PREMIER EURO Programme n° 304 35 -->
 
 ### ACTION n° 12 Economie sociale et solidaire
 
@@ -938,7 +909,6 @@ Les initiatives conduites ces dernières années et poursuivies dans le cadre de
 Il conviendra également de poursuivre un travail de révision des dispositions règlementaires propres à chaque type de statut.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales Programme n° 304 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 L’ensemble de ces orientations s’appuie notamment sur la participation active des acteurs de l’économie sociale et solidaire au Conseil supérieur de l’économie sociale et solidaire (CSESS) dont la direction générale de la cohésion sociale (DGCS) assure le secrétariat. Au sein de ce conseil, une mobilisation des compétences permettra la poursuite des travaux engagés en faveur du soutien à l’innovation sociale et de la mesure de l’impact social. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -971,7 +941,6 @@ D’autre part, la dotation 2014 permettra d’appuyer la mobilisation des acteu
 L’identification des opportunités de développement du secteur sera également encouragée avec la mise en place d’un programme de recherche et par le soutien à l’observation de l’ESS. Un soutien aux orientations du Conseil supérieur de l’économie sociale et solidaire sera apporté par le financement d’études spécifiques.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2014 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales JUSTIFICATION AU PREMIER EURO Programme n° 304 37 -->
 
 Un appel à projet pour l'accompagnement des structures de développement et d'accompagnement des entreprises sociales viendra compléter le programme d’études. Enfin, la DGCS poursuivra une politique d’expérimentations, de soutien aux innovations du secteur et d’évaluation de ces actions. ACTION n° 13 Autres expérimentations
 
@@ -997,7 +966,6 @@ Les crédits de cette action doivent permettre le soutien à des pratiques innov
 La dotation 2014 de 981 487 € en AE=CP permettra d’accompagner le développement d’expérimentations en anticipation et en appui des politiques publiques en faveur des solidarités et de la cohésion sociale. Les crédits de l’action 13 permettront ainsi de soutenir les actions des associations têtes de réseaux, notamment l’Agence nouvelle des solidarités actives (ANSA), en matière d’expérimentations, de mutualisation et de diffusion des bonnes pratiques entre les territoires en matière d’accès aux droits des bénéficiaires de minimas sociaux, de mise en réseau des intervenants sociaux, de lutte contre la pauvreté et de prévention de la rupture du lien social. Dans le cadre de la mise en œuvre du Plan de lutte contre la pauvreté et pour l’inclusion sociale, ils doivent également permettre le développement de démarches d'ingénierie sociale au profit des services déconcentrés pour renforcer leur capacité d’appui aux initiatives visant à renforcer le lien social et le développement social dans les territoires. C’est le cas par exemple dans le cadre de la mesure du plan visant à développer un réseau de « Points conseils budget » sur l’ensemble du territoire national. Un groupe de travail multipartenarial a été mis en place en juillet 2013 avec l’objectif d’élaborer des recommandations opérationnelles qui feront l’objet d’un rapport de synthèse remis aux ministres en décembre 2013. L’ANSA apporte un appui technique à ces travaux notamment par la réalisation d’un état des lieux de l’existant et la formalisation de différentes pistes de travail.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales Programme n° 304 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### ACTION n° 14 Aide alimentaire
 
@@ -1029,7 +997,6 @@ Le montant consacré à l’aide alimentaire en 2014 est de 23,38 M€ (AE=CP), 
 - pour une autre part, aux associations nationales habilitées à mettre en œuvre l’aide alimentaire qui interviennent dans la collecte, le tri, le stockage, la transformation et la mise à disposition des autres réseaux des denrées surproduites, invendues ou retirées du marché conformément à la règlementation européenne. Par ailleurs, une partie de cette dotation est déléguée aux services déconcentrés chargés de la cohésion sociale pour l’appui à la gestion locale de l’aide alimentaire et au fonctionnement des lieux de distribution. L’ensemble de ces financements contribue à assurer la mise à disposition d’une aide alimentaire à plus de 3,5 millions de personnes se traduisant par la fourniture d’environ 640 millions de repas par an.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2014 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales JUSTIFICATION AU PREMIER EURO Programme n° 304 39 -->
 
 ### ACTION n° 15 Qualification en travail social
 
@@ -1065,7 +1032,6 @@ Le montant consacré à la qualification en travail social en 2014 est de 2,076 
 - Des actions d’animation et de soutien aux partenariats locaux permettant de faciliter ou d’accompagner la mobilisation de l’ensemble des acteurs locaux et dynamiser les partenariats (journées de réflexions sur l’apprentissage, le développement des sites qualifiants…).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales Programme n° 304 ANALYSE DES COÛTS PLF 2014 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1112,7 +1078,6 @@ P333 Moyens mutualisés des administrations
 déconcentrées
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2014 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales ANALYSE DES COÛTS Programme n° 304 41 -->
 
 <!-- tableau id=p041-t178 pages=41 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -1177,7 +1142,6 @@ déconcentrées
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales Programme n° 304 ANALYSE DES COÛTS PLF 2014 -->
 
 ### ÉVOLUTION DU MODÈLE
 
@@ -1206,7 +1170,6 @@ A chaque action émettrice du programme 124 vers le programme 304, correspond un
 ### Au total, douze clés permettent de déterminer le coût complet du programme 304 : dix au titre du programme 124, une au titre du programme 333 et une au titre du programme 309.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2014 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales ANALYSE DES COÛTS Programme n° 304 43 -->
 
 ### PRÉSENTATION DES ACTIONS DE SOUTIEN
 
@@ -1239,7 +1202,6 @@ correspondent respectivement aux dépenses de personnel concourant aux fonctions
 L’écart de +3,8 % entre les coûts directs et les coûts complets du programme 304 traduit les déversements de 20,3 M€ au titres des actions du programme 124, de 1,3 M€ au titre du programme 333 et de 0,04 M€ au titre du programme 309. Ce faible écart entre coûts directs et coûts complets pour le programme 304 tient à la part quasi-exclusive des dépenses d’interventions, constituées par le financement du Fonds National de Solidarité Active (FNSA).
 
 <!-- p. 45 -->
-<!-- entete-page: PROGRAMME 106 -->
 
 # Actions en faveur des familles vulnérables
 
@@ -1259,7 +1221,6 @@ L’écart de +3,8 % entre les coûts directs et les coûts complets du programm
 <!-- /sommaire -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Actions en faveur des familles vulnérables Programme n° 106 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1278,14 +1239,12 @@ La directrice générale de la cohésion sociale est la responsable du programme
 - de permettre le redressement financier de la branche famille dans la justice. En premier lieu, les décisions prises relatives aux aides financières à la famille, sur la base des travaux de la mission confiée à Bertrand Fragonard lancée par le 1er comité interministériel pour la modernisation de l’action publique (CIMAP) de décembre 2012, visent à assurer la pérennité de la branche famille et à rendre la politique familiale plus juste en assurant une meilleure redistribution : baisse du plafond de l’avantage fiscal lié au quotient familial, rénovation de la prestation d’accueil du jeune enfant (PAJE), majoration de 50 % du complément familial pour les familles modestes, revalorisation de 25 % de l’allocation de soutien familial. S’agissant des services aux familles, le gouvernement a affirmé un objectif de création de 275 000 solutions d’accueil du jeune enfant au cours des cinq prochaines années et a décidé le doublement des moyens consacrés par la branche famille au soutien à la parentalité sur la même période. Cet objectif ne se limite pas à une approche quantitative dès lors que l’accent sera mis sur la qualité de l’accueil, avec le développement de réponses adaptées aux besoins des parents (accueil en horaires atypiques et en urgence, accueil des enfants porteurs de handicap…) et la réduction des inégalités, territoriales et sociales. La nouvelle convention d’objectifs et de gestion (COG) 2013-2017 signée le 16 juillet dernier entre l’Etat et la branche famille traduit cet objectif. Les nouvelles solutions d’accueil collectif seront prioritairement déployées dans les territoires où la tension est la plus forte entre l’offre d’accueil et la demande des parents. Par ailleurs, la gouvernance de la politique relative à la petite enfance et au soutien à la parentalité a fait l’objet d’une évaluation de politique publique décidée par le 1er CIMAP de décembre 2012. Sur la base de ces travaux, le gouvernement a décidé, à l’occasion du 3ème CIMAP du 17 juillet 2013, de réformer cette gouvernance en s’appuyant sur l’élaboration de schémas territoriaux qui définiront les territoires prioritaires et mettront en cohérence les interventions des différents acteurs, tant en matière d’accueil du jeune enfant que de soutien à la parentalité. Les financements bonifiés prévus dans la COG entre l’État et la CNAF seront orientés en cohérence avec ces schémas. Dans le champ du soutien à la jeunesse, de nombreuses initiatives ont également été prises et présentées par le gouvernement lors du comité interministériel de la jeunesse du 21 février 2013 en rappelant la priorité que constitue cette politique pour le Président de la République. A ce titre notamment, une réflexion a été engagée dès la mi-juillet 2013, afin de rationaliser les dispositifs d’information à destination des jeunes, notamment les plus vulnérables, afin d’offrir une gamme de services de proximité de bonne qualité et diversifiée en fonction des besoins, des territoires et des publics. Dans cet ensemble très large, le programme 106 est structuré autour de deux axes :
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2014 PROJET ANNUEL DE PERFORMANCES Programme n° 106 Actions en faveur des familles vulnérables 47 -->
 
 - un premier niveau d’intervention visant à assurer aux enfants et aux jeunes, par des mesures de prévention des risques ou d’accompagnement spécifiques, une protection et des conditions de vie de nature à permettre leur bon développement et leur inscription dans un parcours d’autonomie (action « Accompagnement des jeunes et des familles vulnérables ») ;
 
 - un second niveau d’intervention qui concerne la protection des enfants ou des adultes vulnérables en danger ou en risque de danger de maltraitance ou de délaissement, ainsi que des adultes qui, du fait d’une perte de leurs facultés, ont besoin d’un accompagnement ou d’une protection juridique (action « Protection des enfants et des familles »). S’agissant de l’action « Accompagnement des jeunes et des familles vulnérables », les dispositifs en faveur des jeunes (PAEJ) sont co-financés par l’État et les collectivités locales tandis que les établissements d’information, de consultation et de conseil familial (EICCF) bénéficient presque exclusivement d’un soutien de l’Etat. L’ensemble de ces dispositifs participant à l’information et l’accompagnement des jeunes inscrivent ces derniers dans des démarches d’autonomie. Dans le cadre du comité interministériel de la jeunesse précité, le lancement d’une réflexion destinée à rationaliser les dispositifs d’information des jeunes, dont les points d’accueil et d’écoute jeune (PAEJ), a été décidée afin d’offrir une gamme de services de proximité de bonne qualité, diversifiée en fonction des besoins des territoires et des publics. La réforme de la gouvernance du soutien à la parentalité et le doublement des moyens de la branche famille pour le soutien à la parentalité décidés par le gouvernement s’accompagnent d’une mesure de simplification visant à éviter des financements croisés qui complexifient la gestion des mesures et génèrent des délais de coordination entre co-financeurs. La branche famille devient l’acteur principal en matière de soutien à la parentalité tandis que le périmètre du programme 106 évolue en conséquence et ne comprend plus les dispositifs des réseaux d’écoute, d’appui et d’accompagnement des parents (REAAP) et de la médiation familiale. La modification de l’intitulé de l’action par rapport à 2013 illustre notamment cette évolution de périmètre. Dans le domaine de la protection de l’enfance et de l’adoption, le programme permet le financement par l’Etat, à parité avec les départements, du groupement d’intérêt public (GIP) gestionnaire à la fois du service national d’accueil téléphonique de l’enfance en danger (SNATED) et de l’observatoire national de l’enfance en danger (ONED). Les crédits de l’action 1 portent également la dotation pour charge de service public servie à l’agence française de l’adoption (AFA). Le gouvernement poursuit son action dans le cadre des objectifs de la loi du 5 mars 2007 réformant la protection de l’enfance. A ce titre, le 3ème CIMAP a décidé d’engager une évaluation sur la gouvernance de la protection de l’enfance, en vue d’améliorer la gouvernance nationale et locale de cette politique ainsi que la qualité de la réponse apportée aux besoins des enfants et de leur famille. En outre, dans le cadre des objectifs du plan pluriannuel contre la pauvreté et pour l’inclusion sociale et des orientations du comité interministériel des villes du 19 février 2013, le gouvernement a lancé en septembre 2013, dans 7 départements, une expérimentation concernant l’accompagnement des jeunes sortants de l’aide sociale à l’enfance (ASE). Ce projet vise à prévenir le risque de précarisation des jeunes à l’issue de leur prise en charge par l’ASE ou par la justice et à éviter toute récidive pour les jeunes suivis par la protection judiciaire de la jeunesse. Enfin, le gouvernement souhaite renforcer la connaissance en matière de protection de l’enfance afin de permettre aux décideurs de disposer de données de pilotage leur permettant d’ajuster cette politique publique aux besoins des mineurs. Les recommandations remises en juin 2013 par un comité d’experts indépendant devront permettre à l’observatoire national de l’enfance en danger (ONED) d’élaborer en 2014, sous l’égide de l’État et des départements, un dispositif statistique fiable et pertinent sur la population des mineurs bénéficiant d’une mesure de protection de l’enfance. En matière de protection des personnes, l’État participe au financement des mesures de protection juridique - tutelle, curatelle, sauvegarde de justice ou mesure d’accompagnement judiciaire - prononcées par le juge des tutelles et exécutées par deux types d’intervenants : les services mandataires ou les mandataires individuels. Ces mesures concernent les personnes majeures qui ne sont pas en situation de pourvoir à leurs intérêts en raison d’une altération médicalement constatée de leurs facultés mentales ou corporelles, de nature à empêcher l’expression de leur volonté. Le financement de ces mesures relève d’abord de la personne concernée en application de l’article 419 du code civil. En fonction du niveau de ses ressources, une aide publique peut également venir contribuer au financement de sa mesure. Ce financement public, qui intervient alors en déduction des prélèvements réalisés sur les ressources de la personne protégée, incombe, en fonction des prestations sociales perçues, à l’État, aux organismes de sécurité sociale ou aux départements. Il est alloué sous forme de dotation globale aux services mandataires ou sur la base d’un tarif mensuel forfaitaire à la mesure aux personnes physiques exerçant à titre individuel. Les modalités de recours à ces mesures et leur financement ont été profondément réformées par la loi n 2007-308 du 5 mars 2007 portant réforme de la protection juridique des majeurs. La réforme de la tarification des services mandataires a visé à renforcer l’équité de l’allocation des ressources entre services, par la réduction des écarts de dotation entre eux et une meilleure objectivation de leurs charges. En outre, conformément à une décision du Conseil d’État considérant que la participation des personnes protégées ne pouvait être supérieure au coût de leur mesure, certaines modalités de rémunération des mandataires individuels ont été modifiées en 2011 et 2012 pour permettre, sur la base d’indicateurs de coût, un plafonnement des participations des majeurs protégés. Ce principe devrait être étendu à la rémunération des services mandataires à l’issue des travaux actuellement engagés avec l’ensemble des fédérations du secteur. Le réseau déconcentré de l’État chargé de la cohésion sociale – direction régionale de la jeunesse, des sports et de la cohésion sociale (DRJSCS) et direction départementale de la cohésion sociale et de la protection des populations (DDCS – PP) - est compétent en matière d’habilitation des mandataires, de planification et de contrôle de l’activité tutélaire, de tarification et de financement des mesures de protection exercées par les mandataires, ainsi que de suivi du dispositif de formation des mandataires. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Actions en faveur des familles vulnérables Programme n° 106 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 <!-- tableau id=p048-t595 pages=48 -->
 |  |  |
@@ -1300,7 +1259,6 @@ La directrice générale de la cohésion sociale est la responsable du programme
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 106 Actions en faveur des familles vulnérables 49 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1327,7 +1285,6 @@ Source des données : Ministère des affaires étrangères et européennes (serv
 Par rapport à la cible 2012 prévue à 20 %, la réalisation 2012 a été de 19,37 %. L’attitude de certains pays, qui se sont fermés à l’adoption, explique pour partie ce constat, ainsi que le gel des procédures en Haïti depuis le séisme du 12 janvier 2010. La montée en charge de l’AFA a également été plus lente que prévue. Toutefois, à la demande du gouvernement, l’AFA a engagé des actions susceptibles d’améliorer cette situation. Des modifications importantes sont intervenues dans la convention constitutive du 6 décembre 2011, notamment la mise en place du dossier unique par candidat et la possibilité d’écarter les dossiers « ne répondant pas aux exigences du pays choisi ou à la réalité de l’adoption dans ce pays ». L’enjeu consiste à renforcer l’efficience de l’AFA. La prévision 2014 a été fixée à 25 % dans la convention d’objectifs et de gestion (COG) 2012-2014 de l’agence qui prévoit que l’AFA doit réaliser à son terme au moins un quart des adoptions d’enfants étrangers. La cible 2015 était fixée à 30 % pour le PAP 2013. Toutefois, compte tenu du contexte international, il a été fait le choix de ramener la cible de 2015 à 25 %.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Actions en faveur des familles vulnérables Programme n° 106 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ### OBJECTIF n° 2 : Lutter contre les situations de maltraitance des personnes vulnérables
 
@@ -1369,7 +1326,6 @@ Le 4ème sous-indicateur vise à mesurer la réponse aux appels téléphoniques 
 Seul le premier sous-indicateur (taux d’appels décrochés par le SNATED pour 100 appels reçus) progresse car il traduit la performance du personnel du pré-accueil. C’est pourquoi la valeur cible a été fixée pour 2015 à 62 %. Le deuxième sous-indicateur (taux d’appels traités par un écoutant du SNATED pour 100 appels décrochés par le pré-accueil) traduit l’activité des écoutants du SNATED qui dépend de la nature des appels décrochés : certains appels n’étant pas en lien direct avec l’objet du service ne sont pas traités par ces écoutants. Les résultats atteints ne dépendent donc pas uniquement de la performance du personnel du SNATED. La cible est ainsi stabilisée en 2014 et 2015. Les sous indicateurs 3 et 4 permettent de suivre les traitements des appels par les conseils généraux. Leur évolution étant dépendante des différents types d'appels reçus. La mesure de leur réalisation vient illustrer non seulement l'activité de l'opérateur mais reflète également le caractère transférable de l'appel.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 106 Actions en faveur des familles vulnérables 51 -->
 
 ### OBJECTIF n° 3 : Garantir aux adultes vulnérables une protection juridique adaptée à leurs besoins
 
@@ -1407,7 +1363,6 @@ Les indicateurs mentionnés portent sur l’ensemble des mesures de protection j
 Les prévisions relatives aux résultats des taux de sorties ainsi que les cibles 2015 ont été corrigées à la baisse pour tenir compte des résultats définitifs obtenus en 2012.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Actions en faveur des familles vulnérables Programme n° 106 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ### INDICATEUR 3.2 : Coût moyen par département des mesures de protection exercées par les services tutélaires
 
@@ -1444,7 +1399,6 @@ Cette nouvelle approche permet d’appréhender de manière plus précise la cha
 Depuis 2009, la mesure de la dispersion des services et des départements par rapport à la valeur moyenne de la valeur du point service (VPS) s’est faite en retenant un écart de plus ou moins 20 % par rapport à la moyenne. Ce pourcentage était justifié en début de réforme puisqu’il existait de grandes disparités à la fois entre services et entre départements. La politique de convergence tarifaire a permis de réduire de manière significative les écarts entre les services les mieux dotés et les moins dotés, ce qui rend désormais moins pertinente la mesure de la convergence tarifaire autour d’une majoration on d’une minoration de la VPS de 20 %. Ainsi, la colonne « 2013 Prévision PAP 2013 » présente des cibles fixées selon ce pourcentage antérieur de 20 %. Pour 2014, il a été décidé de mesurer la dispersion des départements et des services en prenant comme référence la valeur du point service moyenne majorée ou minorée de 10 %. L’ensemble des valeurs (2014 et 2015, ainsi que les données de réalisations passées et les cibles 2013) ont été actualisées en tenant compte de ce nouveau référentiel.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 106 Actions en faveur des familles vulnérables 53 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1473,7 +1427,6 @@ Depuis 2009, la mesure de la dispersion des services et des départements par ra
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Actions en faveur des familles vulnérables Programme n° 106 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1500,7 +1453,6 @@ Depuis 2009, la mesure de la dispersion des services et des départements par ra
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 106 Actions en faveur des familles vulnérables 55 -->
 
 <!-- tableau id=p055-t237 pages=55 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1516,7 +1468,6 @@ Depuis 2009, la mesure de la dispersion des services et des départements par ra
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Actions en faveur des familles vulnérables Programme n° 106 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 ### DÉPENSES FISCALES3
 
@@ -1595,15 +1546,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 106 Actions en faveur des familles vulnérables 57 -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Actions en faveur des familles vulnérables Programme n° 106 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 [^3]: 3 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 106 Actions en faveur des familles vulnérables 57 -->
 
 <!-- tableau id=p057-t604 pages=57-58 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (6)
@@ -1648,15 +1596,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Actions en faveur des familles vulnérables Programme n° 106 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 106 Actions en faveur des familles vulnérables 57 -->
 
 [^4]: 4 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2013 ou 2012) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 106 Actions en faveur des familles vulnérables 59 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1672,7 +1617,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Actions en faveur des familles vulnérables Programme n° 106 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p060-t170 pages=60 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1707,7 +1651,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 Il n’est pas prévu dans le PLF 2014 de dépense en AE différentes des CP, qu’il s’agisse d’AE ouvertes antérieurement à 2014 ou en 2014.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 106 Actions en faveur des familles vulnérables 61 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1739,7 +1682,6 @@ Le financement des dispositifs de médiation familiale et des réseaux d’écou
 En 2014, les dépenses d’intervention portées par l’action n°1 s’élèvent à 9,6 M€. Cette action permet à titre principal le financement des dispositifs locaux d’accompagnement des jeunes par les services déconcentrés (8,2 M€), ainsi que le versement à la SNCF de la participation annuelle de l'État au financement de la carte « enfant famille » qui, depuis le 25 mars 2009, permet aux familles modestes ayant un ou deux enfants de moins de 18 ans de bénéficier de réductions de tarif de 25 % à 50 % sur le prix des billets de train (0,5 M€ prévu pour 2014). Il permet également le soutien au niveau national à quelques associations "têtes de réseaux" intervenant en faveur  des jeunes, des familles vulnérables et de l'enfance (0,8 M€). Les crédits déconcentrés sont destinés à financer le conseil conjugual et familial et les points accueil – écoute jeune (PAEJ). Le conseil conjugal et le planning familial font l’objet d’un effort soutenu de l’État, avec 2,7 M€ en faveur du Mouvement français du planning familial (MFPF) et des 220 établissements d’information, de consultation ou de conseil familial (EICCF).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Actions en faveur des familles vulnérables Programme n° 106 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 Enfin, le programme 106 contribue, à hauteur de 5,5 M€, au financement des PAEJ, environ 350 structures légères de proximité qui offrent des prestations situées en renfort des moyens d’action de droit commun :
 
@@ -1757,7 +1699,6 @@ Enfin, le programme 106 contribue, à hauteur de 5,5 M€, au financement des PA
 La protection des enfants et des familles concerne : - les pupilles de l’État, qui sont sous la responsabilité de l’État parce qu’ils ont perdu tout lien avec leur famille ; - les enfants et les adultes en risque de délaissement, de maltraitance, que ce soit dans leur milieu familial ou leurs différents milieux de vie, et notamment en établissement social ; - les adultes qui, du fait de la perte d’une partie de leurs facultés, ont besoin d’un accompagnement social ou d’une protection juridique. L’intervention du ministère chargé de la famille dans le domaine de l’adoption vise prioritairement à trouver une famille aux pupilles de l’État et à garantir que les adoptions, notamment celles d’enfants à l’étranger (qui constituent la majorité des adoptions en France), soient faites dans l’intérêt des enfants, des familles adoptantes et accompagnées par des organismes habilités à cet effet. L’État cofinance avec les départements des organisations régionales de concertation sur l’adoption (ORCA), services spécialisés interdépartementaux pour la préparation à l’adoption d’enfants pupilles grands ou handicapés. Le développement des démarches d’adoption internationale accompagnées s’appuie notamment sur l’agence française de l’adoption (AFA), créée par la loi n° 2005-744 du 4 juillet 2005. L’AFA constituée sous forme de GIP associant plus particulièrement l’État et les départements, a, outre un rôle d’information et de conseil, une mission d’intermédiaire pour l’adoption des mineurs étrangers de moins de quinze ans. Le service national d’accueil téléphonique pour l’enfance en danger (SNATED), créé par la loi du 10 juillet 1989, est chargé de recevoir les appels d’enfants victimes de mauvais traitements ou susceptibles de l’être et de toute personne confrontée à des situations de danger, et de transmettre des informations les concernant aux départements. L’observatoire national de l’enfance en danger (ONED), créé par la loi du 2 janvier 2004, est quant à lui chargé de trois missions : le recueil et l’analyse des données d’origines diverses concernant l’enfance en danger, une connaissance approfondie et une analyse des phénomènes de maltraitance pour orienter l’action, le recensement et la valorisation des pratiques de prévention et de prise en charge de l’enfance en danger. La prévention et la lutte contre toutes les formes de maltraitance et de délaissement des enfants comme des adultes vulnérables, pour leur assurer une protection adaptée à leurs besoins et promouvoir leurs droits, passent par le développement de la prévention et le repérage des risques de maltraitance (contrôle de 4 000 structures dans le cadre de la reconduction du programme d’inspections pour 2013/2017) et la réalisation d’inspections à la suite des plaintes de maltraitance les plus graves. Le dispositif de protection juridique des majeurs, mis en œuvre depuis le 1er janvier 2009, suite à la loi n° 2007-308 du 5 mars 2007 portant réforme de la protection juridique des majeurs, vise à garantir aux adultes vulnérables une protection juridique adaptée à leurs besoins : - en donnant sa pleine effectivité aux principes de nécessité et de subsidiarité, s’agissant de mesures privatives de liberté (mise en œuvre des dispositions du code civil correspondantes et de la mesure d’accompagnement social personnalisé en amont et en aval du dispositif judiciaire prévue par le code de l’action sociale et des familles) ; - en améliorant la qualité du service rendu par les mandataires (au niveau des démarches à accomplir pour les personnes protégées, de l’individualisation de la prise en charge, du respect des droits des majeurs protégés grâce notamment à l’obligation de formation et d’habilitation des mandataires, au financement et au contrôle de l’activité tutélaire) ; - en allouant les ressources aux services mandataires en charge de ces mesures (plus de 80% de l’activité tutélaire) au regard de leurs besoins réels, mieux objectivés (en fonction du volume d’activité, de la lourdeur des prises en charge, de la nature des prestations). Les DDCS et les DDCSPP assurent le suivi du dispositif ainsi que le financement des mesures de protection juridique relevant de la compétence de l’État, en relation avec les DRJSCS, et exercent le contrôle de l’activité des mandataires judiciaires. Les crédits de l’action 3 concourent au financement des services mandataires judiciaires à la protection des majeurs et des mandataires exerçant à titre individuel. Ce financement des mesures de protection se caractérise par, d’une part, un système de prélèvement sur les revenus des majeurs protégés comportant un barème unique et, d’autre part, à titre subsidiaire (lorsque la participation financière de la personne protégée est inférieure au coût de sa mesure), un financement public. L’Etat, via l’action 3 du programme 106, prend en charge les tutelles et curatelles pour les personnes qui, soit n’ont pas de prestation sociale, soit perçoivent une prestation sociale à la charge du département ou une prestation sociale qui n’est pas dans la liste fixée par décret n°2008-1498 du 22 décembre 2008. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 106 Actions en faveur des familles vulnérables 63 -->
 
 <!-- tableau id=p063-t506 pages=63 -->
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
@@ -1779,7 +1720,6 @@ Les crédits inscrits permettent de verser une subvention à l’agence françai
 Les crédits de cette unité budgétaire participent au financement des têtes de réseau des associations œuvrant dans le domaine de la protection des enfants et des familles et de la lutte contre les dérives sectaires, ainsi qu’au cofinancement, avec les départements, des organisations régionales de concertation sur l’adoption (ORCA), services spécialisés interdépartementaux pour la préparation d’adoption d’enfants grands ou handicapés. La dotation programmée en 2014 s’établit à 0,8 M€. Ces crédits participent également à financer le dispositif du numéro d'appel d'urgence européen 116 000 destiné à traiter les appels relatifs aux disparitions d'enfants. Cette prestation est composée de deux volets : une plateforme d'accueil et d'écoute téléphonique et une unité de suivi et d'accompagnement des familles. Ces prestations ont donné lieu à la passation d'un appel d'offre et la conclusion d'une convention de gestion avec le ministère de la Justice, qui participe au financement à hauteur de 50 %. Un transfert de crédits en gestion d'un montant de 105 000€ est prévu à ce titre du programme 101 "Accès au droit et à la justice" vers le programme 106. S’agissant de la protection de l’enfance, un dispositif national est mis en place pour la mise à l’abri, l’évaluation et l’orientation des mineurs isolés étrangers, auquel l’Etat participe en prenant en charge les frais liés à cette phase pour une durée maximale de 5 jours. Dans le mesure où ce dispositif vient appuyer les collectivités territoriales dans l’exercice de leur compétence, la dépense est portée par le programme 122 « Concours spécifiques et administration » de la mission « Relations avec les collectivités territoriales».
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Actions en faveur des familles vulnérables Programme n° 106 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### GIP ENFANCE EN DANGER (GIPED)
 
@@ -1798,7 +1738,6 @@ Cadre général La loi du 5 mars 2007 portant réforme de la protection juridiqu
 La loi du 5 mars 2007 a en outre modifié les règles de répartition du financement entre les acteurs publics pour les services mandataires et les mandataires individuels. Le critère de répartition retenu entre les financeurs publics est la perception, ou non, par la personne protégée d’une prestation sociale. Dans ce cadre, l'État finance depuis le 1er janvier 2009 les mesures (tutelle, curatelle, sauvegarde de justice) des personnes qui ne perçoivent pas de prestation sociale ainsi que les mesures de tutelle, curatelle et sauvegarde des personnes percevant une prestation sociale à la charge du département (revenu de solidarité active – allocation perte d’autonomie – prestation de compensation du handicap). Les organismes de sécurité sociale (caisse nationale d’allocations familiales, caisse nationale d’assurance maladie des travailleurs salariés et caisse centrale de la mutualité sociale agricole principalement) financent pour leur part les mesures des personnes qui perçoivent une prestation sociale (allocation adulte handicapé, allocation de solidarité aux personnes âgées, allocations logements…). Les mandataires préposés ne sont pas concernés par cette nouvelle règle de répartition.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 106 Actions en faveur des familles vulnérables 65 -->
 
 Évolution du nombre de mesures
 
@@ -1833,7 +1772,6 @@ L’évolution de la valeur du point service entre 2013 et 2014 de 0,13 % permet
 - un effet prix : une progression de 2 % correspondant à la prévision de revalorisation du salaire minimum interprofessionnel de croissance (SMIC) horaire pour 2014,
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Actions en faveur des familles vulnérables Programme n° 106 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 - un effet volume résultant de leur mode de financement forfaitaire, l’effet volume étant fonction de l’évolution du nombre de mesures confiées à cette catégorie d’intervenant. L’estimation pour 2014 de l’évolution des mesures confiées aux mandataires individuels tient compte de l’arrivée d’un nombre important de nouveaux mandataires individuels et du nombre de mesures qui leur est confié. En effet, si la réforme a eu pour conséquences, par la mise en place de conditions d’exercice plus contraignantes (obligation de formation notamment) de faire disparaître un nombre important d’anciens mandataires individuels, elle a eu pour effet également d’augmenter le nombre de nouveaux mandataires. Ceux-ci, contrairement aux anciens, souhaitent exercer cette activité à temps plein, et, par conséquent, avoir une activité importante. Au regard de ces éléments, le taux d’évolution des mesures confiées aux mandataires individuels devrait être de 8,4 % en 2014.
 
@@ -1874,7 +1812,6 @@ Enfin, le montant de la dotation 2014 des services (non financés sous DGF) situ
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2014 Actions en faveur des familles vulnérables OPÉRATEURS Programme n° 106 67 -->
 
 ## OPÉRATEURS
 
@@ -1919,7 +1856,6 @@ Enfin, le montant de la dotation 2014 des services (non financés sous DGF) situ
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Actions en faveur des familles vulnérables Programme n° 106 OPÉRATEURS PLF 2014 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -1968,7 +1904,6 @@ En 2014, il est prévu de verser une subvention d’un montant de 2,93 M€ à l
 (1) voté
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2014 Actions en faveur des familles vulnérables OPÉRATEURS Programme n° 106 69 -->
 
 <!-- tableau id=p069-t131 pages=69 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -2002,7 +1937,6 @@ Le tableau des dépenses par destination, en cours de consolidation, devrait êt
 (1) La réalisation 2012 reprend la présentation du RAP 2012. (2) LFI ou LFR le cas échéant. Compte tenu de l’importance des défis à relever (notamment en termes d’implantation dans des pays à enjeux comme Haïti ou la Russie) et sur proposition de la mission IGAS-IGAE, le nombre de correspondants locaux à l’étranger est stabilisé à 18 ETP, hors plafond d’emploi, pour faire face aux besoins de déploiement. L’efficacité de l’action de l’AFA est mesurée au travers d’un indicateur faisant l’objet d’un suivi spécifique dans le volet performance du programme 106 (indicateur 1.1 « Proportion d’adoptions internationales réalisées par l’intermédiaire de l’AFA).
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Actions en faveur des familles vulnérables Programme n° 106 ANALYSE DES COÛTS PLF 2014 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2045,7 +1979,6 @@ P333 Moyens mutualisés des administrations
 déconcentrées
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2014 Actions en faveur des familles vulnérables ANALYSE DES COÛTS Programme n° 106 71 -->
 
 <!-- tableau id=p071-t178 pages=71 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -2108,7 +2041,6 @@ déconcentrées
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Actions en faveur des familles vulnérables Programme n° 106 ANALYSE DES COÛTS PLF 2014 -->
 
 ### ÉVOLUTION DU MODÈLE
 
@@ -2125,7 +2057,6 @@ Le second répond à une spécificité propre aux ministères sociaux. Une fract
 Les règles de ventilation des crédits entrants sur le programme 106 « Action en faveur des familles vulnérables » sont régies par la répartition des effectifs du plafond d’emplois du programme 124 pour 2014. Cette répartition est fondée sur des données issues d’enquêtes activités réalisées auprès des services centraux et déconcentrés. A chaque action émettrice du programme 124 vers le programme 106 correspond une clé de répartition ; de même, les déversements des programmes 333 et 309 impliquent l'élaboration de clés propres. Au total, douze clés permettent de déterminer le coût complet du programme 106 : dix au titre du programme 124, une au titre du programme 333 et une au titre du programme 309.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2014 Actions en faveur des familles vulnérables ANALYSE DES COÛTS Programme n° 106 73 -->
 
 ### PRÉSENTATION DES ACTIONS DE SOUTIEN
 
@@ -2162,7 +2093,6 @@ Les crédits issus du programme 333 « Moyens mutualisés des administrations d�
 L’écart de +20,6 % entre les coûts directs et les coûts complets du programme 106 traduit les déversements de 47,9 M€ au titre des actions du programme 124, de 3,2 M€ au titre du programme 333 et de 0,1 M€ au titre du programme 309. Cette progression relativement peu importante entre coûts directs et coûts complets tient à l’importance des dépenses d’intervention dans ce programme, qui en constituent plus de 98 % des crédits, et sont notamment constituées par le financement de la protection juridique des majeurs (tutelles et curatelles).
 
 <!-- p. 75 -->
-<!-- entete-page: PROGRAMME 157 -->
 
 # Handicap et dépendance
 
@@ -2181,7 +2111,6 @@ L’écart de +20,6 % entre les coûts directs et les coûts complets du program
 <!-- /sommaire -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Handicap et dépendance Programme n° 157 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2198,7 +2127,6 @@ Les besoins d’aide à l’autonomie, qu’ils soient liés au handicap ou au g
 - « Droit à compensation », pris en charge par la solidarité nationale. Une place centrale est donnée au projet de vie de la personne handicapée et à l’évaluation de ses besoins qui conditionnent les réponses individualisées qui lui sont apportées. La stratégie gouvernementale de prise en compte du handicap a pour objectif de créer une société inclusive. Elle s’appuie sur deux moyens complémentaires et indissociables pour y parvenir : la recherche d’une accessibilité universelle et la prise en compte des spécificités d’un parcours de vie d’une personne en situation de handicap. Afin de réaffirmer la place des personnes handicapées dans toutes les composantes de la vie collective, le Gouvernement prévoit de réunir un comité interministériel du handicap avant la fin de l’année 2013. Ce comité aura pour objectif d’élaborer et de mettre en œuvre une stratégie gouvernementale de prise en compte du handicap, avec la volonté d’insuffler un nouvel élan à la politique du handicap et de favoriser l’émergence d’une société plus inclusive, aussi bien dans le monde du travail que dans la vie de la cité en général. Il s’agit ainsi de passer d’une société qui considère les handicaps sous le seul prisme du coût personnel et collectif qu’ils engendrent, à une société qui considère aussi les gains économiques et sociaux que leur gestion attentive permet. Une loi d’adaptation de la société au vieillissement est également en cours d’élaboration, embrassant les différentes dimensions de la prise en compte de l’avancée en âge. Cette politique s’appuie également sur de nombreux acteurs au plan interministériel, de nombreux organismes sociaux, les collectivités territoriales et les acteurs associatifs dont le rôle est particulièrement important. Ainsi, les établissements et services accueillant des personnes âgées et des personnes handicapées sont financés sur les crédits de l’objectif national de dépenses d’assurance maladie (ONDAM), dans sa composante médico-sociale, abondés par la Caisse nationale de solidarité pour l’autonomie (CNSA). Le recours à cet opérateur permet de rassembler tous les moyens mobilisables pour prendre en charge la perte d’autonomie liée au handicap ou à l’âge, veiller à l’égalité de traitement sur le territoire, et développer la prévention et l’anticipation du risque dépendance. Les dépenses publiques en ces domaines sont donc principalement retracées par la loi de financement de la sécurité sociale.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2014 PROJET ANNUEL DE PERFORMANCES Programme n° 157 Handicap et dépendance 77 -->
 
 Les collectivités territoriales, et en premier lieu les conseils généraux, sont également fortement mobilisées pour répondre aux différents besoins de ces personnes, en fonction de leur âge, de leur degré de handicap ou de perte d’autonomie, de la nature de leurs restrictions en matière de participation à la vie sociale. C’est pourquoi la palette de réponses doit être diversifiée en renforçant les solidarités locales pour une adaptation au plus près des besoins. Au total, l’État, l’assurance maladie, la CNSA et les collectivités territoriales mobilisent des moyens financiers considérables pour apporter à nos concitoyens les plus fragiles toute l’aide que requiert leur droit à l’autonomie. Les dépenses de protection sociale liées à la compensation de la perte d’autonomie des personnes âgées et handicapées (hors dépenses de santé) se sont élevées à près de 52 milliards d’euros (Md€) en 2012 dont environ 19 Md€ en faveur des personnes âgées et 33 Md€ pour les personnes handicapées (source : chiffres clés CNSA 2013). Outre des dépenses fiscales importantes, recensées dans ce projet annuel de performances, qui poursuivent deux objectifs principaux : soutenir le revenu des personnes handicapées, notamment lorsqu’elles sont engagées dans un parcours professionnel, et compléter la compensation des surcoûts liés au handicap ou à la perte d’autonomie due à l’âge, les dépenses de l’État comprennent non seulement les crédits inscrits au programme « Handicap et dépendance » mais également le coût des pensions militaires d’invalidité, des crédits relatifs à l’accompagnement scolaire des enfants handicapés et aux aides aux ateliers protégés, des programmes « Vie scolaire » et « Accès et retour à l’emploi ».
 
@@ -2207,7 +2135,6 @@ Les collectivités territoriales, et en premier lieu les conseils généraux, so
 Les crédits du programme 157 contribuent au soutien du revenu des personnes handicapées par le financement de l’allocation aux adultes handicapés, d’une part, ainsi que par l’aide au poste (garantie de rémunération des travailleurs handicapés) destinée à garantir le niveau de rémunération des travailleurs handicapés en établissements et services d’aide par le travail (ESAT) d’autre part. Les crédits du programme contribuent ensuite à leur insertion par le travail, au travers du financement du fonctionnement de ces ESAT. Ils concourent enfin au fonctionnement des maisons départementales des personnes handicapées (MDPH). Dans le cadre des travaux de modernisation de l’action publique (MAP), une évaluation de la politique publique de pilotage de l’allocation aux adultes handicapés (AAH) a été retenue dans le cycle 1 des évaluations par le CIMAP. Elle doit permettre d’élaborer un plan d’actions, avant la fin de l’année 2013, en vue de renforcer le pilotage partenarial de la prestation, en prenant appui à la fois sur la démarche d’amélioration du pilotage de l’AAH initiée fin 2011 par la DGCS en direction des services déconcentrés chargés de la cohésion sociale, d’une part, et sur l'expérimentation relative à l’employabilité des demandeurs de l’AAH conduite dans 10 MDPH, qui vient de faire l’objet d’une évaluation remise en juillet 2013, d’autre part, et dont les modalités de la généralisation seront définies dans le cadre de travaux menés à l’issue du comité interministériel du handicap. En complément de ces actions, la démarche de formation et d’accompagnement des services déconcentrés, représentant de l’État en CDAPH, sera poursuivie, l’année 2014 devant permettre de développer, en complément de l’animation de l’ensemble des territoires, une démarche d’accompagnement ciblé des départements connaissant des difficultés dans le pilotage de la prestation. En 2014, les actions relatives à l’AAH se concentreront, à partir de l’évaluation de politique publique menée courant 2013, sur la réduction des disparités territoriales et l’amélioration de l’employabilité des bénéficiaires de l’AAH. L’État participe au fonctionnement des MDPH dont il est le deuxième contributeur après les conseils généraux, confirmant ainsi son implication dans un dispositif partenarial d’information, d’accueil et d’orientation privilégiant les réponses de proximité et garantissant la participation des personnes handicapées et de leur famille aux prises de décision les concernant. Le maintien des moyens de fonctionnement des MDPH représente un effort significatif légitimé par l’importance de l’activité de ces instances, avec des attentes qualitatives fortes de la part des usagers et des partenaires. La mise en œuvre de mesures d’amélioration des services aux usagers et de simplification des démarches en MDPH demeure une priorité pour 2014, fortement soutenue par le programme de simplification initié par le gouvernement. Dans ce cadre, la mise en œuvre du suivi en ligne des demandes s’adressant aux MDPH doit être facilitée par la diffusion du guide d’aide à la réalisation d’un tel suivi, réalisé conjointement par la CNSA, la DGCS et le secrétariat général de la modernisation de l’action publique (SGMAP) avec le soutien de plusieurs MDPH expérimentatrices. En outre, un formulaire simplifié de demande doit être élaboré pour 2014.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Handicap et dépendance Programme n° 157 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 ### La politique en faveur des personnes âgées (action 5)
 
@@ -2232,7 +2159,6 @@ Au titre du pilotage, le programme « Handicap et dépendance » finance une par
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 157 Handicap et dépendance 79 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2266,7 +2192,6 @@ Source des données : échanges annuels MDPH/CNSA dans l’attente de la mise en
 Mode de calcul : Numérateur : Somme des délais de décisions enfants ou adultes. Dénominateur : Nombre de décisions prises concernant respectivement les enfants et les adultes.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Handicap et dépendance Programme n° 157 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2326,7 +2251,6 @@ Mode de calcul : la fixation de la cible n’est pas possible dans le cadre du P
 Il porte sur l’AAH bénéficiant aux personnes ayant un taux d’incapacité compris entre 50% et 80% et subissant une restriction substantielle et durable pour l’accès à l’emploi (RSDAE).
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 157 Handicap et dépendance 81 -->
 
 L’indicateur cherche à appréhender le caractère quasi-automatique ou non des accords d’AAH au titre d’un renouvellement. Outre les perspectives d’évolution favorable du handicap sur une période inférieure à 2 ans (handicap récent non stabilisé, handicap psychique fluctuant, maladie chronique dont les effets invalidants fluctuent…), l’amélioration de la qualité de l’accompagnement social et professionnel devrait permettre une évolution positive de la situation d’un certain nombre de demandeurs, notamment au titre du L. 821-2, d’autant que les facteurs extérieurs à la personnes, mais pris en compte pour apprécier la RSDAE, peuvent être très évolutifs (offre de formation, contexte local du marché du travail, accessibilité des moyens de transport…). L’évolution de ce sous-indicateur est souhaitée à la baisse.
 
@@ -2349,7 +2273,6 @@ L’insertion professionnelle des personnes handicapées est un élément fondam
 - l’effort des entreprises pour atteindre l’objectif fixé par la loi de 6 % d’emplois au profit des travailleurs handicapés. L’effort exigé des ESAT de trouver des solutions d’insertion en milieu ordinaire de travail adaptées à la situation individuelle de leurs travailleurs constitue également un levier d’insertion professionnelle de ces personnes. C’est à ce titre que l’objectif a été modifié et que l’indicateur « Part des travailleurs handicapés (en ESAT) concernés par une formation ou par une mise en emploi ordinaire » a été choisi, associé à deux sous-indicateurs mesurant l’importance particulière attachée par l’ESAT à, respectivement, l’évolution de la qualification des travailleurs accueillis et l’insertion en milieu ordinaire.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Handicap et dépendance Programme n° 157 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ### INDICATEUR 2.1 : Part des travailleurs handicapés (en ESAT) concernés par une formation ou par une mise en emploi en milieu ordinaire
 
@@ -2385,7 +2308,6 @@ Cet objectif consiste principalement à mettre en cohérence les mesures d’aid
 L’indicateur 3.1 « Part des allocataires de l’AAH percevant une rémunération d’activité », au travers de ses quatre sous-indicateurs associés, permet de mesurer le niveau de réussite de cet objectif stratégique.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 157 Handicap et dépendance 83 -->
 
 ### INDICATEUR 3.1 : Part des allocataires de l’AAH percevant une rémunération d’activité
 
@@ -2429,7 +2351,6 @@ Cet indicateur a évolué à la hausse, notamment suite à la revalorisation exc
 Ce sous-indicateur a pour objet de mesurer l’impact des politiques d’incitation à l’emploi en faveur des bénéficiaires de l’AAH. Cette incitation constitue l’une des priorités de la direction générale de la cohésion sociale qui a lancé, en 2011, avec plusieurs MDPH volontaires, une expérimentation des processus d’évaluation de l’employabilité des personnes handicapées. Les modalités de renseignement de ce sous-indicateur sont en cours d’étude, notamment via des enquêtes DREES / DARES, puisque les systèmes d’information actuels ne fournissent pas ces données.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Handicap et dépendance Programme n° 157 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ### OBJECTIF n° 4 : Lutter contre les situations de maltraitance des personnes vulnérables
 
@@ -2456,7 +2377,6 @@ Source des données : Système d’information du dispositif national d’écout
 Le taux de 83 % observé en 2011 est exceptionnel (année où le volume d’appels a été exceptionnellement bas du fait de l’absence de campagne d’information à la prise en charge de la maltraitance). La valeur de 80 % retenue comme cible pluriannuelle constitue une cible ambitieuse, il n’est donc pas envisagé de fixer une valeur supérieure pour 2014 et 2015.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 157 Handicap et dépendance 85 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2491,7 +2411,6 @@ Le taux de 83 % observé en 2011 est exceptionnel (année où le volume d’appe
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Handicap et dépendance Programme n° 157 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2524,7 +2443,6 @@ Le taux de 83 % observé en 2011 est exceptionnel (année où le volume d’appe
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 157 Handicap et dépendance 87 -->
 
 <!-- tableau id=p087-t237 pages=87 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2540,7 +2458,6 @@ Le taux de 83 % observé en 2011 est exceptionnel (année où le volume d’appe
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Handicap et dépendance Programme n° 157 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 ### DÉPENSES FISCALES5
 
@@ -2644,15 +2561,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Handicap et dépendance Programme n° 157 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Handicap et dépendance Programme n° 157 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 [^5]: 5 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Handicap et dépendance Programme n° 157 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 <!-- tableau id=p090-t444 pages=90-91 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (4)
@@ -2683,15 +2597,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 157 Handicap et dépendance 91 -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Handicap et dépendance Programme n° 157 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 [^6]: 6 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2013 ou 2012) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 157 Handicap et dépendance 91 -->
 
 <!-- tableau id=p091-t286 pages=91-92 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (7)
@@ -2744,10 +2655,8 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Handicap et dépendance Programme n° 157 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 157 Handicap et dépendance 93 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2766,7 +2675,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Handicap et dépendance Programme n° 157 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p094-t170 pages=94 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -2799,7 +2707,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 La budgétisation du programme 157 s’effectue en AE=CP.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 157 Handicap et dépendance 95 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2829,7 +2736,6 @@ La dotation de 2014 s’élève à 64,4 M€, soit une augmentation de 2,51 % pa
 Ces crédits pourront être abondés par transfert en cours de gestion pour tenir compte des départs éventuels constatés au cours de l’exercice 2014. Les transferts en base correspondent à la compensation des postes devenus vacants en 2013 pour le programme 155 et en 2012 pour le programme 124.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Handicap et dépendance Programme n° 157 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 La participation de l’État soutient plus particulièrement deux activités principales :
 
@@ -2869,7 +2775,6 @@ Il incombe aux MDPH de veiller à l’accompagnement des personnes dans leurs d�
 - rénover le pilotage de la politique de l’emploi.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 157 Handicap et dépendance 97 -->
 
 Les établissements et services d’aide par le travail (ESAT), établissements médico-sociaux qui accueillent, sur orientation de la commission des droits et de l'autonomie des personnes handicapées (CDAPH), des adultes handicapés, à partir de l’âge de 20 ans, ayant une capacité de travail inférieure à un tiers de la capacité normale, et qui, de ce fait, ne peuvent momentanément ou durablement exercer une activité professionnelle en milieu ordinaire, constituent, dans cet ensemble, un outil original à double vocation :
 
@@ -2889,7 +2794,6 @@ Les crédits de l’action 2 permettent également le financement de la part com
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Handicap et dépendance Programme n° 157 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 Les crédits de cette action sont très majoritairement consacrés au financement des établissements et services d’aide par le travail d’une part, et celle de la garantie de rémunération des travailleurs handicapés d’autre part. La dotation globale de fonctionnement des établissements et services d’aide par le travail - ESAT (1 448,7 M€)
 
@@ -2904,7 +2808,6 @@ La GRTH est versée aux ESAT par l’intermédiaire de l’Agence des Services e
 Les ESAT figurent parmi les structures les plus anciennes du secteur médico-social et connaissent des besoins importants en termes de modernisation, auxquels ils ne peuvent souvent répondre faute principalement de fonds propres (structures majoritairement associatives). Ces structures n’étant pas éligibles aux financements de la CNSA (réservés aux établissements financés par l’assurance-maladie), des crédits sont prévus pour soutenir l’investissement et ainsi répondre, au-delà des besoins primaires de mises aux normes et de sécurité des personnes, à l’enjeu majeur du repositionnement de ces établissements sur des activités commerciales porteuses. Afin d’aller au terme de l’engagement initial, le plan d’aide à l’investissement est poursuivi en 2014 pour un montant de 3,5 M€ (AE=CP), soit un montant en augmentation par rapport aux années précédentes (1 M€ en 2011, 1 M€ en 2012 et 2,5 M€ en 2013). L’enveloppe dédiée à l’investissement sera déployée notamment dans le cadre d’une aide à l’acquisition de l’équipement matériel et mobilier accompagnant une opération de modernisation. L’amélioration de l’outil productif peut également constituer un moyen pour les ESAT de s’adapter aux contraintes du marché, surtout en période de difficultés économiques. La gestion de ces crédits est assurée par l’ASP.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 157 Handicap et dépendance 99 -->
 
 ### ACTION n° 03 Ressources d’existence
 
@@ -2932,7 +2835,6 @@ L’allocation supplémentaire d’invalidité vise à compléter les ressources
 Le droit à l'ASI prend fin lorsque l’allocataire atteint l'âge légal de départ à la retraite ; il peut alors bénéficier de l'allocation de solidarité aux personnes âgées (ASPA). Son montant peut atteindre 4 816,28 € par an pour une personne seule  et 7 947,60 € par an pour un couple marié (données au 1er avril 2013, date de la revalorisation des montants). L’allocation est versée sous conditions de ressources, les plafonds étant fixés à 8 373,81 € par an pour une personne seule et 14 667,32 € par an pour un couple marié.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Handicap et dépendance Programme n° 157 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 Les bénéficiaires de l’ASI peuvent percevoir une AAH différentielle, si le niveau de l’allocation invalidité est inférieur au montant de l’AAH : l’AAH partielle représentera la différence entre le montant maximum de l’AAH et leurs ressources. Ils doivent pour cela présenter un taux d'incapacité permanente au moins égal à 80% apprécié par la commission des droits et de l'autonomie des personnes handicapées (CDAPH).
 
@@ -2962,7 +2864,6 @@ Depuis 2008, l’évolution du nombre d’allocataires est notable. Elle résult
 - l’évolution du nombre de bénéficiaires (« effet volume »), en particulier celle des bénéficiaires relevant du L. 821-2, calculée à partir des données d’exécution disponibles et des prévisions de la direction de la recherche, des études, de l’évaluation et des statistiques (DREES). Pour 2014, la progression retenue est ainsi de 0,2 % pour les bénéficiaires de l’article L821-1 et de 3,5 % pour les bénéficiaires de l’article L 821-2. Pour ces derniers, le ralentissement observé entre juin 2012 et décembre 2012 devrait se poursuivre jusqu’en décembre 2013. La définition de la notion de restriction substantielle et durable pour l’accès à l’emploi (RSDAE) et la fin de la revalorisation pluriannuelle de 25 % de l’allocation constituent des éléments explicatifs à la décélération observée. Ce modèle prend également en compte, a contrario, l’hypothèse de la poursuite des effets de la crise économique et l’augmentation progressive du nombre d’allocataires du fait du décalage de l’âge d’ouverture des droits à pension de vieillesse ;
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 157 Handicap et dépendance 101 -->
 
 - les effets de la revalorisation annuelle (« effet prix ») au 1er septembre 2013 (1,75 %) ainsi que celle de 2014 ;
 
@@ -2987,7 +2888,6 @@ On observe depuis plusieurs années une baisse du nombre de bénéficiaires de l
 La baisse enregistrée sur les derniers exercices s’explique principalement par l’amélioration relative des ressources des pensionnés d’invalidité. La progression de leurs ressources étant globalement plus rapide que l’évolution de l’inflation sur laquelle est indexé le plafond de ressources de l’ASI, les dépenses engagées au titre de ce dispositif sont spontanément orientées à la baisse. Cet effet peut se traduire de différentes manières, qu’il s’agisse d’une diminution du nombre d’entrées dans le dispositif, de la réduction du montant de l’allocation différentielle distribuée aux bénéficiaires ou encore de la sortie de certains d’entre eux du dispositif.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Handicap et dépendance Programme n° 157 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 S’agissant plus particulièrement des allocataires ressortissants de la CNAV, la diminution des effectifs tient compte par ailleurs de la baisse du nombre de bénéficiaires entrants, lesquels sont essentiellement des femmes percevant une pension de réversion. En effet, le relèvement au 1er janvier 2009 de l’âge requis pour bénéficier d’une pension de réversion (55 ans contre 51 ans depuis le 1er juillet 2007) a conduit à la réduction des candidats à l’ASI.
 
@@ -3017,7 +2917,6 @@ La satisfaction des besoins découlant du plan personnalisé de compensation de 
 La subvention aux instituts nationaux pour enfants et adolescents déficients sensoriels couvre la rémunération des personnels enseignants des cinq instituts : institut national des jeunes aveugles (INJA) de Paris, instituts nationaux de jeunes sourds (INJS) de Bordeaux, Chambéry, Metz et Paris. Les personnels enseignants concernés sont des professeurs d’enseignement général, des professeurs d’enseignement technique et des élèves professeurs.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 157 Handicap et dépendance 103 -->
 
 Ils sont chargés de la prise en charge d’enfants jeunes aveugles ou sourds au stade de l’éducation précoce, préélémentaire, élémentaire, secondaire et technique. L’organisation administrative et le régime financier de ces instituts nationaux sont régis par le décret n° 74-335 du 26 avril 1974.
 
@@ -3055,7 +2954,6 @@ Cette action finance principalement le développement de la politique de bientra
 - la promotion d’une culture de la bientraitance dans les établissements accueillant des personnes âgées ou des personnes handicapées, appuyée notamment par l’Agence nationale d’évaluation sociale et médico-sociale (ANESM) qui en suit les progrès au travers d’une enquête auprès des établissements, reposant sur un questionnaire d’autoévaluation des pratiques de bientraitance. Le dispositif initié pour les établissements hébergeant des personnes âgées (EHPAD) a été étendu en 2012 (en alternance tous les deux ans) à certains établissements hébergeant des adultes handicapés (MAS et FAM).
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Handicap et dépendance Programme n° 157 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p104-t149 pages=104 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3082,7 +2980,6 @@ La Fédération ALMA France mène, comme HABEO, des actions de sensibilisation d
 Un processus de rapprochement des deux associations gestionnaires du dispositif a été par ailleurs engagé (une confédération a été créée en juin 2013), en vue d’améliorer la cohérence et l’efficacité du dispositif national (renforcement des fonctions de pilotage stratégique, de communication, de statistiques, de développement et d’accompagnement du réseau afin d’harmoniser et d’améliorer les pratiques et la qualité du service rendu aux usagers).
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 157 Handicap et dépendance 105 -->
 
 ### ACTION n° 06 Pilotage du programme
 
@@ -3126,7 +3023,6 @@ Une participation au financement de l’ANESM, créée en 2007 et constituée so
 Le pilotage de l’ANESM constitue un enjeu important, avec pour objectif le développement de procédures, de références et de recommandations de bonnes pratiques professionnelles pour les établissements et services accueillant des personnes âgées ou handicapées.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Handicap et dépendance Programme n° 157 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 Dans le contexte des premières évaluations externes pour les établissements sociaux et médico-sociaux (ESMS), des chantiers prioritaires émergent pour l’agence :
 
@@ -3163,7 +3059,6 @@ Il s’agit de subventions à des associations de niveau national jouant un rôl
 Elle permet de financer, notamment, l’Union nationale des amis et familles de malades mentaux (UNAFAM) et l’Association nationale des centres régionaux pour l'enfance et l'adolescence inadaptée (ANCREAI).
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2014 ANALYSE DES COÛTS Programme n° 157 Handicap et dépendance 107 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3209,7 +3104,6 @@ P333 Moyens mutualisés des administrations
 déconcentrées
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Handicap et dépendance Programme n° 157 ANALYSE DES COÛTS PLF 2014 -->
 
 <!-- tableau id=p108-t180 pages=108 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -3255,7 +3149,6 @@ déconcentrées
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2014 ANALYSE DES COÛTS Programme n° 157 Handicap et dépendance 109 -->
 
 <!-- tableau id=p109-t139 pages=109 -->
 - **Titre** : OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
@@ -3287,7 +3180,6 @@ En conséquence, les dépenses indirectes du programme 157 relèvent de trois pr
 Le second répond à une spécificité propre aux ministères sociaux. Une fraction des crédits du programme 124 n’est pas déversée. Il s'agit d'une part, de crédits correspondant au coût de fonctionnement de dispositifs qui ne se rattachent pas à des missions de politique publique au sens de la LOLF, mais à des missions d'intérêt général, directement liées aux crédits de l’assurance maladie, dans le cadre de la loi de financement de la sécurité sociale (LFSS) et de l’objectif national des dépenses d’assurance maladie (ONDAM) ; il s'agit d'autre part, de crédits correspondant au fonctionnement des agences régionales de santé qui ne peuvent être ventilées, puisqu’à ce stade le ministère ne dispose pas d’enquêtes activités finalisées. Le développement du contrôle de gestion au sein des ARS permettra d’objectiver l’activité de l’opérateur.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Handicap et dépendance Programme n° 157 ANALYSE DES COÛTS PLF 2014 -->
 
 Enfin, le projet de loi de finances (PLF) 2014 marque l’intégration de la CAC dans l’outil comptable Chorus. Les services du contrôleur budgétaire et comptable ministériel (SCBCM) sont associés aux choix analytiques retenus ; ils valident le modèle et vérifient son paramétrage dans l’outil comptable.
 
@@ -3320,7 +3212,6 @@ Dans la mesure où la nomenclature budgétaire du programme 124 présente les d�
 - les actions 22 « Personnels transversaux et de soutien » et 23 « Autres dépenses de personnels », qui correspondent respectivement aux dépenses de personnel concourant aux fonctions transversales et de soutien des services centraux et déconcentrés et aux dépenses de personnel hors masse salariale (formation, action sociale, médecine de prévention, mise à disposition de personnels).
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2014 ANALYSE DES COÛTS Programme n° 157 Handicap et dépendance 111 -->
 
 Les crédits issus du programme 309 « Entretien des bâtiments de l’État » regroupent une partie des crédits d’entretien du propriétaire : leur nature est assimilable à celle des crédits de l'action 12 « Affaires immobilières » présentée ci-dessus. Les crédits issus du programme 333 « Moyens mutualisés des administrations déconcentrées »  regroupent des crédits de fonctionnement des directions départementales interministérielles (DDI), des crédits immobiliers d’une grande partie des services déconcentrés de l’État (DDI, directions régionales de la jeunesse, des sports et de la cohésion sociale), ainsi qu’une partie des crédits de personnels des directeurs des DDI et de leurs adjoints : les natures budgétaires sont assimilable respectivement à celles des crédits des actions 10 « Fonctionnement des services » , 12 « Affaires immobilières » présentées ci-dessus et 18 « Personnels mettant en œuvre les politiques sociales et de la santé » .
 
@@ -3329,7 +3220,6 @@ Les crédits issus du programme 309 « Entretien des bâtiments de l’État » 
 L’écart de +0,9 % entre les coûts directs et les coûts complets traduit les déversements de 96,91 M€ au titres des actions du programme 124, de 6,43 M€ au titre du programme 333 et de 0,23 M€ au titre du programme 309. L'écart entre le coût direct et le coût complet n'est pas significatif, compte-tenu du poids prépondérant des dépenses d'intervention (transferts aux ménages et aux autres collectivités).
 
 <!-- p. 113 -->
-<!-- entete-page: PROGRAMME 137 -->
 
 # Égalité entre les femmes et les hommes
 
@@ -3348,7 +3238,6 @@ L’écart de +0,9 % entre les coûts directs et les coûts complets traduit les
 <!-- /sommaire -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Égalité entre les femmes et les hommes Programme n° 137 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3365,7 +3254,6 @@ L’écart de +0,9 % entre les coûts directs et les coûts complets traduit les
 [^7]: 7 Circulaire du Premier ministre du 23 août 2012 relative à la prise en compte dans la préparation des textes législatifs et réglementaires de leur impact en termes d'égalité entre les femmes et les hommes
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2014 PROJET ANNUEL DE PERFORMANCES Programme n° 137 Égalité entre les femmes et les hommes 115 -->
 
 - le soutien à la territorialisation de la politique des droits des femmes, comprenant la formalisation d’une stratégie régionale d’action et l’animation du réseau des déléguées et chargées de mission aux droits des femmes et à l’égalité entre les femmes et les hommes. Mobilisant tous les leviers pour réaliser l’égalité réelle entre les femmes et les hommes (conventions partenariales, instructions, normes), la stratégie développée en 2014 s’appuiera sur le projet de loi pour l’égalité entre les femmes et les hommes, en cours de discussion au Parlement. Premier projet de loi à aborder l’égalité dans toutes ses dimensions, il propose des évolutions législatives pour consolider les droits, et en garantir l’effectivité lorsqu’elle n’est pas acquise, ainsi que pour ouvrir de nouvelles perspectives à l’égalité, notamment via des expérimentations. L’action conduite investira tous les champs de la vie sociale, notamment :
 
@@ -3380,7 +3268,6 @@ En dépit des principes d’égalité salariale posés par la loi, les femmes pe
 [^8]: 8 « Le revenu salarial des femmes reste inférieur à celui des hommes », Thomas Morin et Nathan Remila, INSEE première N°1436 - MARS 2013
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Égalité entre les femmes et les hommes Programme n° 137 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 Faisant de l’égalité professionnelle effective et de la lutte contre la précarité une priorité, le projet de loi pour l’égalité entre les femmes et les hommes favorise un meilleur partage des responsabilités familiales (réforme du CLCA, expérimentation en matière de CET), renforce les obligations des entreprises en matière d’égalité professionnelle et expérimentera la création d’une garantie publique contre le risque d’impayés de pensions alimentaires. 3) La lutte contre les violences faites aux femmes et la garantie du droit des femmes à disposer de leur corps À la suite des principes d’action définis lors du comité interministériel aux droits des femmes du 30 novembre 2012, un 4ème plan interministériel de lutte contre les violences faites aux femmes (2014-2016) sera mis en œuvre et décliné localement, en adéquation avec la stratégie nationale de prévention de la délinquance, arrêtée par le Premier ministre. Il s’appuiera sur les avancées législatives récentes (loi n° 2013-711 du 5 août 2013 portant diverses dispositions d'adaptation dans le domaine de la justice en application du droit de l'Union européenne et des engagements internationaux de la France), celles portées par le projet de loi de ratification de la convention d’Istanbul et le projet de loi pour l’égalité entre les femmes et les hommes et déclinera les priorités suivantes : prévenir les violences par la sensibilisation et l’éducation ; améliorer le premier accueil et renforcer la protection des femmes ; former les professionnels ; prendre en charge les auteurs et prévenir la récidive ; accompagner les victimes. Pour améliorer la connaissance sur les violences, la grande étude VIRAGE sera lancée à la rentrée 2013. Cette politique de lutte contre les violences ne se conçoit efficacement que dans un cadre interministériel réaffirmé. Ainsi, la nouvelle stratégie nationale de prévention de la délinquance 2013-2017 a retenu au titre de ses trois priorités la prévention des violences faites aux femmes et des violences intrafamiliales ainsi que l’aide aux victimes. Pour 2014-2015, 19 % des crédits du fonds interministériel de prévention de la délinquance (FIPD) y seront consacrés et participeront au soutien de la stratégie interministérielle définie par le ministère des droits des femmes. Concernant plus spécifiquement la lutte contre la traite des êtres humains, et notamment à des fins d’exploitation sexuelle, un premier plan d’action national de lutte contre la traite des êtres humains sur la période 2014-2016 sera élaboré, déclinant les engagements internationaux pris par la France. Le ministère travaille par ailleurs en lien avec les ministères concernés en vue de renforcer le droit des femmes à disposer de leurs corps, dans la continuité des mesures prises pour favoriser l’accès à l’IVG et assurer l’accès gratuit à la contraception pour les mineures de 15 ans.
 
@@ -3403,7 +3290,6 @@ Au titre de son rôle d’animation de cette politique publique, la direction g�
 - prévention et lutte contre la prostitution et la traite des êtres humains. Un renouvellement des objectifs et indicateurs a été entrepris dans le cadre du PLF 2014 en cohérence avec les besoins et les avancées de la politique pour l’égalité entre les femmes et les hommes.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2014 PROJET ANNUEL DE PERFORMANCES Programme n° 137 Égalité entre les femmes et les hommes 117 -->
 
 Si l’essentiel des actions conduites vise les droits des femmes, le programme 137 se donne aussi pour objectif de contribuer à la lutte contre les violences et les discriminations fondées sur l’orientation sexuelle et l’identité de genre et à la lutte contre les violences au titre de la mission d’impulsion et de coordination interministérielle confiée par le Premier ministre sur cette question à la ministre des droits des femmes en 2012.
 
@@ -3429,7 +3315,6 @@ Le pilotage du programme 137 est assuré au niveau national par la DGCS. Les dé
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Égalité entre les femmes et les hommes Programme n° 137 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3456,7 +3341,6 @@ Précisions méthodologiques
 Mode de calcul :  Nombre de textes conventionnels de branche visant à la réduction des inégalités entre les femmes et les hommes parmi l’ensemble des textes conventions conclus, convention collective, accord interprofessionnel ou professionnel et avenant.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 137 Égalité entre les femmes et les hommes 119 -->
 
 Nombre de textes conventionnels d’entreprise visant la réduction des inégalités entre les femmes et les hommes parmi l’ensemble des textes conventionnels adoptés au sein de l’entreprise (conventions d’entreprise conclus). Proportion de mises en demeure parmi les entreprises contrôlées au titre des obligations en matière d’égalité professionnelle entre les femmes et les hommes. Sources : Direction générale du travail (DGT) et direction de l'animation de la recherche, des études et des statistiques (DARES).
 
@@ -3485,7 +3369,6 @@ Après une phase de forte contribution du P137 aux expérimentations (27 % en 20
 Le ministère des droits des femmes assure le pilotage de l’action interministérielle en matière de lutte contre toutes les violences faites aux femmes. Des actions spécifiques sont mises en œuvre en matière d’accueil, d’écoute et d’orientation des femmes victimes de violences. Dans ce cadre, le téléphone constitue une première réponse assurant une écoute bienveillante, un conseil de premier niveau et une orientation vers les structures locales les plus adaptées. Entre initiatives nationales et locales, un nombre important de numéros de téléphone sont accessibles aux femmes victimes de violences. Cela rend le dispositif peu lisible. Par ailleurs, il existe à l’heure actuelle une demande non couverte.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Égalité entre les femmes et les hommes Programme n° 137 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 Le ministère est engagé dans un partenariat, par conventions triennales, avec deux permanences téléphoniques nationales : la Fédération nationale solidarité femmes (FNSF) et le Collectif féministe contre le viol (CFCV). La FNSF gère notamment, depuis juin 1992, le service téléphonique national « Violence conjugal, Femmes info-service » qui, depuis mars 2007, est devenu « Violences conjugales info : 39.19 », dont l’objet est d'écouter, de conseiller et d'orienter les femmes victimes de violences, leur entourage et les professionnels concernés. Le constat rappelé ci-dessus conduit le ministère, en cohérence avec les engagements conventionnels contractés au niveau international par la France (Convention d’Istanbul), à décider de renforcer la plateforme « 39 19 » qui deviendra en 2014 le numéro de référence gratuit d’écoute et d’orientation des femmes victimes de violence, accessible 7 jours sur 7. Un travail conduit avec les associations permettra de construire ce numéro par le renforcement des moyens de la plateforme dédiée et une meilleure articulation avec les acteurs locaux ou les associations spécialisées qui prennent en charge les victimes. Le nouveau numéro ainsi créé sera désormais gratuit. Ainsi, l’accès à la plateforme sera non seulement accessible à un plus grand nombre de femmes ; il sera également anonyme. L’objectif fixé est de renforcer le service offert aux usagers afin :
 
@@ -3513,7 +3396,6 @@ Précisions méthodologiques
 Mode de calcul : le calcul de l’indicateur est basé sur les « appels traitables » et « les appels traités ». Appels traitables : appels de nature à pouvoir être traités (appels entrants). Appels traités : appels auxquels une personne de la permanence a répondu. Source des données : Rapports d’activité FNSF et CFCV.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 137 Égalité entre les femmes et les hommes 121 -->
 
 ### INDICATEUR 2.2 : Accompagnement offert par les CIDFF
 
@@ -3534,7 +3416,6 @@ Mode de calcul : l’indicateur est calculé à partir du rapport entre le nombr
 La différence entre 2011 et 2012 ne reflète pas une baisse de l’activité des CIDFF mais s’explique par la mise en place d’une nouvelle base statistique que de nombreux CIDFF ont mis du temps à s’approprier. Concernant les prévisions, l’évolution défavorable de la conjoncture économique peut aggraver les facteurs sociaux (pauvreté, précarité, violence, emploi…), en ayant un impact sur la vie des femmes et pourrait donc entraîner la hausse du nombre de personnes reçues. Parallèlement, les congés maladie ou maternité, voire les départs non remplacés, bien que difficiles à anticiper, sont susceptibles d’impacter la charge de travail des professionnels restant en poste. Les prévisions 2014 et 2015 restent donc identiques.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Égalité entre les femmes et les hommes Programme n° 137 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3567,7 +3448,6 @@ La différence entre 2011 et 2012 ne reflète pas une baisse de l’activité de
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 137 Égalité entre les femmes et les hommes 123 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3596,7 +3476,6 @@ La différence entre 2011 et 2012 ne reflète pas une baisse de l’activité de
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Égalité entre les femmes et les hommes Programme n° 137 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 <!-- tableau id=p124-t237 pages=124 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3613,7 +3492,6 @@ La différence entre 2011 et 2012 ne reflète pas une baisse de l’activité de
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 137 Égalité entre les femmes et les hommes 125 -->
 
 ### DÉPENSES FISCALES9
 
@@ -3653,7 +3531,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^9]: 9 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable. 10 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2013 ou 2012) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Égalité entre les femmes et les hommes Programme n° 137 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3671,7 +3548,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 137 Égalité entre les femmes et les hommes 127 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -3734,7 +3610,6 @@ Totaux 24 264 378
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Égalité entre les femmes et les hommes Programme n° 137 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3768,7 +3643,6 @@ Les interventions et les activités prévues dans cette action consistent à pro
 - les associations dont l’objet est de sensibiliser les femmes et les hommes à la parité et à la prise de responsabilité politique au niveau local, national et européen ;
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 137 Égalité entre les femmes et les hommes 129 -->
 
 - les fédérations d’associations, pour favoriser une représentation équilibrée des femmes et des hommes dans leurs instances de décision et dans celles des associations adhérentes ; L’action du ministère des droits des femmes est conduite avec le concours du Haut conseil à l’égalité entre les femmes et les hommes (décret n° 2013-8 du 3 janvier 2013) dont l’une des commissions est dédiée à la parité en matière politique, administrative et dans la vie économique et sociale.
 
@@ -3808,7 +3682,6 @@ En un siècle, le droit français a progressivement reconnu aux femmes la pleine
 Les financements inscrits au titre de l’action 12 portent ainsi plus particulièrement sur des actions d’information et d’orientation des femmes, sur la prévention, l’accompagnement et la prise en charge des femmes victimes de violences physiques et sexuelles (au sein du couple, mariage forcé, mutilation sexuelle, viol…) mais également sur des actions en matière de santé génésique et d’interruption volontaire de grossesse. S’agissant en particulier des violences faites aux femmes, pour laquelle la France déploie une diplomatie active des droits des femmes dans les instances internationales, les politiques volontaristes de l’Union européenne et du Conseil de l’Europe contribuent à la mise en place de nouvelles protections et à l’organisation de campagnes communes de sensibilisation. La France est pleinement engagée dans la mise en œuvre de ces orientations :
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Égalité entre les femmes et les hommes Programme n° 137 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 un projet de loi de ratification de la « convention du Conseil de l'Europe pour prévenir et combattre la violence à l’égard des femmes et la violence domestique »  est en cours de discussion au Parlement ; la loi n° 2013-711 du 5 août 2013 dite « DDAI » adapte notre droit pénal aux obligations de la Convention d’Istanbul pour apporter de meilleures protections aux femmes contre les violences ; la France participe aux appels à projets européens, notamment à l’appel à projets -« Support for information
 
@@ -3835,7 +3708,6 @@ Le montant des crédits prévus en 2014 s’établit à 13,90 M€ en AE=CP. La 
 S’agissant de la promotion des droits, de la prévention et de la lutte contre les violences sexistes, un montant de 2,18 M€ sera consacré aux associations nationales. La construction de relations pérennes avec les associations têtes de réseaux ou les grandes associations nationales a été privilégiée via des conventions le plus souvent pluriannuelles permettant de fixer les objectifs en fonction des priorités ministérielles, de sécuriser les financements publics et de construire des dispositifs performants de suivi et d’évaluation. Ainsi, le ministère a prévu de poursuivre un partenariat pluriannuel avec plusieurs associations telles que le Centre national d’information sur les droits des femmes et des familles (CNIDFF), association tête de réseau qui assure à titre principal une mission d’accueil, d’information et de conseil aux femmes, l’Association européenne contre les violences faites aux femmes au travail (AVFT) qui informe et accompagne les femmes victimes de harcèlement sexuel, le Collectif féministe contre le viol (CFCV) ainsi que le Mouvement français pour le planning familial (MFPF). Les principaux financements accordés au niveau national sous forme de conventions pluriannuelles d’objectifs se répartissent comme suit :
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 137 Égalité entre les femmes et les hommes 131 -->
 
 CNIDFF (Centre national d'information sur les droits des femmes et des familles) : 1 320 000 € CFCV (Collectif féministe contre le viol) : 312 500 € AVFT (Association européenne contre les Violences faites aux Femmes au Travail) : 235 000 € MFPF (Mouvement français pour le planning familial) : 213 000 € GAMS (Groupe femmes pour l'abolition des mutilations sexuelles) : 42 000 € Femmes solidaires : 19 000 €
 
@@ -3856,7 +3728,6 @@ Les crédits de l’action 12 seront mobilisés en 2014 pour le soutien aux mesu
 Ainsi, pour améliorer le premier accueil des femmes victimes de violences, en cohérence avec les engagements conventionnels contractés au niveau international par la France (Convention d’Istanbul) et à la suite d’une étude conduite par le secrétariat général pour la modernisation de l’administration, un numéro de référence d’accueil téléphonique et d’orientation des femmes victimes de violences sera mis en place à compter du 1er janvier 2014. Celui-ci prendra appui sur la permanence téléphonique « 39.19 » gérée par la Fédération nationale solidarité femmes
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Égalité entre les femmes et les hommes Programme n° 137 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 (FNSF) et sur la mise en réseau des autres numéros existants et des partenaires associatifs concernés. Dans cette perspective, des moyens supplémentaires sont prévus pour 0,3 M€ et s’inscriront dans le cadre d’une nouvelle convention pluriannuelle avec la FNSF pour un montant total de 1 245 000 €. Ils permettront de mettre en place de manière pérenne un service gratuit, accessible 7 jours sur 7 et mieux articuler avec les acteurs locaux, notamment les membres   du réseau FNSF mais aussi les autres associations spécialisées qui prennent en charge les victimes.
 
@@ -3884,7 +3755,6 @@ Enfin, parce que la prévention de la récidive des auteurs de violence constitu
 Le programme « Égalité entre les femmes et les hommes » est mis en œuvre avec des moyens qui sont retracés, pour partie, dans cette action. Les efforts de gestion réalisés sur le programme permettent une économie de l’ordre de 0,16 M€, affectés à la prévention et à la lutte contre la prostitution et la traite des êtres humains. L’action 13 ne retrace pas les dépenses de personnel des agents du service des droits des femmes et de l’égalité entre les femmes et les hommes au niveau national et au niveau déconcentré (rémunérations, indemnités, cotisations sociales, prestations sociales…) qui sont gérées au sein du programme « support » de la mission, le programme 124 « Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative ». Par ailleurs, depuis 2012, les frais de déplacement des déléguées régionales aux droits des femmes ont été transférés sur le programme 124, les frais de déplacement des chargées de mission départementales relevant quant à eux, depuis 2010, du programme 333 « Moyens mutualisés des administrations déconcentrées », à la suite de leur intégration dans les directions départementales interministérielles (DDJS ou DDJSCS). En revanche, le programme 137 continue de financer les dépenses de fonctionnement courant des délégations régionales aux droits des femmes.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 137 Égalité entre les femmes et les hommes 133 -->
 
 L’action 13 bénéficie en outre en 2014 d’une dotation de 1 M€ transférée du programme support 124 « Conduite et soutien des politique sanitaires, sociales, du sport, de la jeunesse et de la vie associative ». Ce transfert permettra un meilleur pilotage et rendra plus visible les actions de communication de la politique portée par le programme 137. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -3916,7 +3786,6 @@ Les dispositifs soutenus doivent permettre notamment de tester différentes moda
 L’ensemble des actions sont conduites dans le cadre de partenariats, les crédits d’intervention du programme « Egalité entre les femmes et les hommes » ayant un effet levier d’autant plus important qu’ils permettent d’engager des acteurs et des financements non seulement nationaux (ministères, institutions de recherche) mais aussi européens, régionaux, départementaux et locaux, dans une dynamique d’action pour l’égalité réelle. Aux crédits de l’Etat, s’ajoutent la participation d’entreprises, d’organismes paritaires collecteurs agréés (OPCA) ou de branches professionnelles volontaires et la mobilisation des crédits du fonds social européen. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Égalité entre les femmes et les hommes Programme n° 137 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p134-t210 pages=134 -->
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
@@ -3947,7 +3816,6 @@ D’autres actions sont dédiées à la diversification des filières de formati
 D’autres expérimentations sont également conduites dans le champ de la lutte contre les violences, en particulier en matière de formation des professionnels. En cohérence avec le projet de loi pour l’égalité entre les femmes et les hommes, la MIPROF a engagé un programme expérimental de formation des professionnels débutant par les professionnels de santé en 2013 et qui s’étendra progressivement à l’ensemble des professionnels concernés aussi bien par la prévention, la détection et la protection des violences.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 137 Égalité entre les femmes et les hommes 135 -->
 
 ### Etudes, recherches et évaluations
 
@@ -3979,7 +3847,6 @@ La création d’une action spécifique consacrée à la prévention et à la lu
 Le montant des crédits prévus pour 2014 est de 2,4 M€ en AE=CP, soit en progression de près de 23 % en comparaison des crédits inscrits dans le PLF 2012 à périmètre constant. Ces crédits sont destinés à soutenir les actions conduites par les associations au niveau national comme au niveau local.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Égalité entre les femmes et les hommes Programme n° 137 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### Au niveau national
 
@@ -4000,7 +3867,6 @@ Les crédits déconcentrés financent, d’une part, des actions de rencontre, d
 Les actions spécifiques de lutte contre la traite des êtres humains seront menées pour l’application du plan interministériel mentionné supra.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2014 Égalité entre les femmes et les hommes ANALYSE DES COÛTS Programme n° 137 137 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -4045,7 +3911,6 @@ P309 Entretien des bâtiments de l’Etat
 P333 Moyens mutualisés des administrations déconcentrées
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Égalité entre les femmes et les hommes Programme n° 137 ANALYSE DES COÛTS PLF 2014 -->
 
 <!-- tableau id=p138-t180 pages=138 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -4090,7 +3955,6 @@ P333 Moyens mutualisés des administrations déconcentrées
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2014 Égalité entre les femmes et les hommes ANALYSE DES COÛTS Programme n° 137 139 -->
 
 <!-- tableau id=p139-t139 pages=139 -->
 - **Titre** : OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
@@ -4122,7 +3986,6 @@ En conséquence, les dépenses indirectes du programme 137 relèvent de trois pr
 Le second répond à une spécificité propre aux ministères sociaux. Une fraction des crédits du programme 124 n’est pas déversée. Il s'agit d'une part, de crédits correspondant au coût de fonctionnement de dispositifs qui ne se rattachent pas à des missions de politique publique au sens de la LOLF, mais à des missions d'intérêt général, directement liées aux crédits de l’assurance maladie, dans le cadre de la loi de financement de la sécurité sociale (LFSS) et de l’objectif national des dépenses d’assurance maladie (ONDAM) ; il s'agit d'autre part, de crédits correspondant au fonctionnement des agences régionales de santé qui ne peuvent être ventilées, puisqu’à ce stade le ministère ne dispose pas d’enquêtes activités finalisées. Le développement du contrôle de gestion au sein des ARS permettra d’objectiver l’activité de l’opérateur.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Égalité entre les femmes et les hommes Programme n° 137 ANALYSE DES COÛTS PLF 2014 -->
 
 Enfin, le projet de loi de finances (PLF) 2014 marque l’intégration de la CAC dans l’outil comptable Chorus. Les services du contrôleur budgétaire et comptable ministériel (SCBCM) sont associés aux choix analytiques retenus ; ils valident le modèle et vérifient son paramétrage dans l’outil comptable.
 
@@ -4153,7 +4016,6 @@ Dans la mesure où la nomenclature budgétaire du programme 124 présente les d�
 - l’action 20 « Personnels mettant en œuvre les politiques pour les droits des femmes », qui regroupe les dépenses de rémunération des personnels concourant aux politiques du ministère ;
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2014 Égalité entre les femmes et les hommes ANALYSE DES COÛTS Programme n° 137 141 -->
 
 - les actions 22 « Personnels transversaux et de soutien » et 23 « Autres dépenses de personnels », qui correspondent respectivement aux dépenses de personnel concourant aux fonctions transversales et de soutien des services centraux et déconcentrés et aux dépenses de personnel hors masse salariale (formation, action sociale, médecine de prévention, mise à disposition de personnels). Les crédits déversés depuis l’action 13 « Soutien du programme égalité entre les hommes et les femmes » du programme 137 sont de nature comparable à celle de l’action 10 « Fonctionnement des services » et de l’action 14 « Communication » du programme 124. Les crédits issus du programme 309 « Entretien des bâtiments de l’État » regroupent une partie des crédits d’entretien du propriétaire : leur nature est assimilable à celle des crédits de l'action 12 « Affaires immobilières » présentée ci-dessus. Les crédits issus du programme 333 « Moyens mutualisés des administrations déconcentrées » regroupent des crédits de fonctionnement des directions départementales interministérielles (DDI), des crédits immobiliers d’une grande partie des services déconcentrés de l’État (DDI, directions régionales de la jeunesse, des sports et de la cohésion sociale), ainsi qu’une partie des dépenses de personnels des directeurs des DDI et de leurs adjoints : les natures budgétaires sont assimilable respectivement à celles des crédits des actions 10 « Fonctionnement des services » , 12 « Affaires immobilières » et de l’action 20 « Personnels mettant en œuvre les politiques pour les droits des femmes » présentées ci-dessus.
 
@@ -4162,7 +4024,6 @@ Dans la mesure où la nomenclature budgétaire du programme 124 présente les d�
 Les dépenses indirectes du programme 137 sont de 18,91 M€ et de 20,41 M€, en tenant compte des crédits de l’action-soutien 13. En effet, le déversement interne au programme 137 correspond à l’intégralité des crédits l’action 13, soit 1,5 M€. Les dépenses support relèvent à 85 % du programme 124. Cela s’explique d’une part, par le déversement intégral des crédits de l‘action 20 du programme 124 au titre des dépenses de personnels mettant en œuvre les politiques pour le droit des femmes, et d’autre part, par le soutien du programme 124, au fonctionnement du service des droits des femmes et de l'égalité (SDFE). En conséquence, l’écart de +77,9 % entre les coûts directs et les coûts complets du programme 137 traduit les déversements de 17,27 M€ au titre des actions du programme 124, de 1,6 M€ au titre du programme 333, de 56 K€ au titre du programme 309.
 
 <!-- p. 143 -->
-<!-- entete-page: PROGRAMME 124 -->
 
 # Conduite et soutien des politiques sanitaires, sociales, du sport, de la
 
@@ -4186,7 +4047,6 @@ Les dépenses indirectes du programme 137 sont de 18,91 M€ et de 20,41 M€, e
 <!-- /sommaire -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -4199,7 +4059,6 @@ Les dépenses indirectes du programme 137 sont de 18,91 M€ et de 20,41 M€, e
 Le programme 124 porte l’ensemble des moyens de fonctionnement des administrations du secteur des affaires sociales, de la santé, du sport, de la jeunesse, de la vie associative et de la ville ainsi que les dépenses de personnel, du ministère des droits des femmes. Sur le terrain, il permet de financer le fonctionnement des directions régionales de la jeunesse, des sports et de la cohésion sociale et des agences régionales de santé, ainsi qu’une fraction de celui des directions départementales interministérielles de la cohésion sociale et de la protection des populations. Le programme 124 remplit les deux finalités suivantes : - fournir aux services un appui de qualité pour l’exercice de leurs missions, en termes de ressources humaines, de moyens de fonctionnement, de systèmes d’information, de politique immobilière, de conseil juridique, de logistique, de documentation, ainsi qu’en matière d’études et recherche, de communication et d’affaires internationales et européennes ; - optimiser les moyens et les modes de fonctionnement dans une logique d’efficacité. Le programme poursuivra en 2014, dans le prolongement des efforts déjà réalisés au cours des années récentes, la réduction des coûts dans les domaines suivants: achats, entretien, véhicules, consommation énergétique, affranchissement, téléphonie, etc. L’année 2014 sera, en particulier, marquée par la mise en œuvre des réformes arrêtées dans le cadre de la politique de modernisation de l’action publique visant, à la fois, l’amélioration du service rendu et l’optimisation des moyens. Les trois ministères du champ social, qui disposent d’un Secrétaire général commun, ont en effet décidé de réorganiser leurs directions support en administration centrale. Ainsi, la direction des affaires financières, informatiques, immobilières et des services (DAFIIS) et la direction des ressources humaines (DRH) pour le ministère des affaires sociales et de la santé et le ministère des sports, de la jeunesse, de l’éducation populaire et de la vie associative et la direction de l’administration générale et de la modernisation des services (DAGEMO) pour le ministère du travail, de l’emploi, de la formation professionnelle et du dialogue social se transforment fin 2013 pour donner lieu à trois nouvelles directions spécialisées par « métier » : la direction des ressources humaines (DRH), la direction des finances, des achats et des services (DFAS) et la direction des systèmes d’Information (DSI). Cette restructuration de l’administration centrale, qui est sans conséquence pour les services territoriaux, sera source de progrès car elle permettra de regrouper les compétences, les savoir-faire, les outils techniques, les matériels et les infrastructures (réseau informatique, réseau téléphonique, etc.). Cette mise en commun permettra aux structures support d’acquérir une taille critique et de renforcer leur gestion des ressources humaines et leur gestion logistique. La qualité de la gestion des ressources humaines, dans le cadre de la mutualisation des outils avec le secteur travail, est au cœur du projet de modernisation en cours. L’accent sera en particulier mis par la nouvelle direction des ressources humaines sur les conditions de travail des agents, sur le dialogue social dans le respect de l’identité de chaque ministère, sur la proximité avec les réseaux territoriaux et sur la facilitation des parcours professionnels. En matière de fonctionnement courant, le regroupement des services supports vise à améliorer la qualité du soutien aux projets opérationnels, tout en permettant des économies d’échelle et la simplification des procédures. Par ailleurs, la mise en œuvre de la réforme des achats de l’État, pilotée pour l’ensemble des services du ministère par le responsable ministériel des achats (RMA) permettra, sur les segments d’achats courants, d’améliorer les modes de gestion et de rechercher une plus grande performance des achats dans le contexte contraint des finances publiques.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2014 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative PROJET ANNUEL DE PERFORMANCES Programme n° 124 145 -->
 
 Les ministères s’inscriront, à cet égard, dans l’objectif général de baisse des dépenses de fonctionnement courant en 2014. Certains besoins inévitables et très spécifiques font toutefois l’objet d’efforts particuliers comme l’investissement pour renouveler l’infrastructure technique informatique des ministères – devenue obsolète – et l’effort pour doter le groupe des agences régionales de santé (ARS) d’outils informatiques adaptés. Les pistes d’économies recherchées pour 2014 se poursuivront notamment dans les domaines des solutions d’impression, de l’affranchissement, de la réduction du coût d’acquisition des véhicules, de l’optimisation des dépenses de déplacement et des fournitures de bureau. En matière de dépenses immobilières, les ministères s’inscrivent pleinement dans la stratégie immobilière de l’État, en liaison avec France Domaine. La fin des travaux de rénovation de l’immeuble Duquesne, siège des ministères sociaux, permet d’améliorer les conditions de travail des agents tout en optimisant les espaces et en abandonnant à due concurrence des surfaces en location. Par ailleurs, la renégociation des baux et la meilleure occupation des espaces réalisée grâce aux regroupements de services conduisent à prévoir une réduction des dépenses de loyers en administration centrale en 2014. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4232,7 +4091,6 @@ Les ministères s’inscriront, à cet égard, dans l’objectif général de ba
 ### INDICATEUR 4.1 Qualité du dispositif de Contrôle Interne dans les structures territoriales
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4254,7 +4112,6 @@ indicateur transversal
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2014 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 124 147 -->
 
 Précisions méthodologiques
 
@@ -4297,7 +4154,6 @@ Pour atteindre cet objectif, la DRH a mis en place les actions suivantes :
 - l’intégration des travailleurs handicapés au sein des services en mettant en place des outils de communication et / ou des formations, en lien avec les réseaux des correspondants ;
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 - l’identification des raisons pour lesquelles certains agents en situation de handicap ne demandent pas la reconnaissance de la qualité de travailleur handicapé et l’information de tous les agents (valides ou non) des droits liés à la RQTH. Par ailleurs, le taux de 6 % peut également être atteint grâce à une attention particulière portée sur les recrutements, notamment de catégorie A. Dans cet esprit, la DRH a mis en place, pour faciliter les recrutements relevant de procédures déconcentrées, un plan d’accompagnement des services (guide de recrutement des travailleurs handicapés, fiches-outils). OBJECTIF n° 2 : Accroître l’efficacité de gestion des fonctions d’appui
 
@@ -4316,7 +4172,6 @@ L’administration sanitaire, sociale, du sport, de la jeunesse et de la vie ass
 Les ministères sociaux accomplissent des efforts majeurs de rationalisation immobilière dans le cadre de la mise en œuvre du schéma pluriannuel de stratégie immobilière (SPSI) qui a été validé par le conseil de l’immobilier de l’État. A ce titre, est particulièrement suivie l’évolution du ratio « m²/agent » afin de se rapprocher du ratio cible de 12 m² de surface utile nette par agent (soit environ 20 m² de surface utile brute par agent). Cette rationalisation a notamment conduit à une réduction significative des coûts des loyers, par l’abandon de surfaces locatives dans Paris. En parallèle, la réhabilitation du site Duquesne permet d’optimiser l’occupation du site, au rythme de la livraison des tranches ; la dernière tranche, livrée en 2014, permettra l’hébergement de 2 110 postes de travail (hors cabinets).
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2014 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 124 149 -->
 
 Cet axe est mesuré par l’indicateur 2.4. « Taux d’occupation des locaux » qui connaît une nette amélioration, les ministères se voulant exemplaires. Le second axe d’optimisation de l’efficience immobilière est la maîtrise des coûts de maintenance et d’exploitation, permise notamment par le resserrement des surfaces et la mutualisation des moyens. Cet axe est mesuré par l’indicateur 2.3. « Coûts d’entretien courant ».
 
@@ -4350,7 +4205,6 @@ Sources des données : direction des affaires financières, informatiques, immob
 - d’un coût moyen par catégorie arrondi du RAP n-1. Le dénominateur du ratio, depuis le PAP 2011, est calculé sur la base du nombre de PC fixes et portables ou, si le nombre de postes est supérieur au nombre d’ETPT, sur la base des ETPT.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -4395,7 +4249,6 @@ indicateur transversal
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2014 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 124 151 -->
 
 Précisions méthodologiques
 
@@ -4431,7 +4284,6 @@ Sources des données : direction des affaires financières, informatiques, immob
 Pour l’administration centrale En 2014, avec la fin des opérations de restructuration du site Duquesne, 13 151 m² SUB (7 735 m² SUN) actuellement loués (bail Montparnasse Nord-pont) seront libérés et leurs occupants relogés dans les locaux rénovés du site Duquesne (11 500 m² SUB / 6 500 m² SUN environ seront livrés à l’issue de la dernière tranche). En incluant la surface dorénavant occupée par le bureau des pensions à Nantes (407 m² SUB / 363 m² SUN), la SUN sera en 2014 réduite d’environ 800 m² ce qui, à effectifs constants, entraînera une légère amélioration du ratio.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 Pour les agences régionales de santé (ARS) La cible fixée à 13,8 m² pour 2014 résulte des informations dans les baux que les ARS ont été amenés à souscrire dans le cadre de la RéATE et des schémas immobiliers validés par les préfets. Ces baux ont tous reçu l’accord de France Domaine. La diminution de ce ratio à 13,5 m² à l’horizon 2015 est un objectif volontariste dans la mesure où la plupart des baux ne seront renégociables qu’à leur échéance dans plusieurs années.
 
@@ -4458,7 +4310,6 @@ Depuis 2010, la cible de gains théoriques annuels fixée par le Service des ach
 Les ministères sociaux se caractérisent par une forte activité réglementaire et par la nécessité de disposer de données statistiques spécifiques à leur champ d’action. Une partie des fonctions support est donc organisée pour répondre à ces deux enjeux majeurs. S'agissant de l'application des lois, il convient de maintenir le délai de publication moyen à 12 mois au plus, soit la prévision pour 2012. Le volume et le rythme de production des lois étant à peu près constant il n’y a pas lieu d’établir d’autres prévisions que celles-ci. S'agissant de la transposition des directives, la prévision de dépassement moyen du délai avait été fixée pour 2013 à 0 mois. Néanmoins, en raison d’un calendrier parlementaire particulièrement chargé, l’adoption pour la fin octobre 2013 du projet de loi permettant de transposer trois directives arrivant à échéance à cette date est compromise ; un dépassement du délai de transposition est donc à prévoir pour 2013, voire 2014 (+0,75 mois en moyenne). Les cibles 2013 et 2014 sont donc actualisées pour en tenir compte.
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2014 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 124 153 -->
 
 Concernant le domaine des statistiques (géré au sein du ministère par la DREES), l’objectif de l’indicateur 3.2 vise la rapidité de production et de mise à disposition des informations statistiques sanitaires et sociales, à destination des citoyens, des décideurs publics et des collectivités territoriales, dans un contexte marqué par de profondes évolutions du cadre législatif et réglementaire et une demande accrue d’évaluations. L’axe privilégié est celui du délai de fourniture des données, essentiel au pilotage des politiques publiques. Cet axe est d’ailleurs l’un des indicateurs de qualité du code des bonnes pratiques de la statistique européenne (principe 13 : actualité et ponctualité).
 
@@ -4512,7 +4363,6 @@ La valeur exacte de l’indicateur pour une année donnée est établie en tout 
 La direction des affaires juridiques (DAJ) a mis en place un outil partagé de suivi de l’application des lois qui permet aux directions d’avoir une visibilité sur l’ensemble des textes qu’elles doivent produire et l’état d’avancement de ce processus, et à la DAJ de mieux assurer sa mission de pilotage en matière de production normative. Ce tableau devrait permettre à terme d’abaisser les prévisions. Toutefois, l’appropriation de cet outil par les directions n’étant pas achevée, il est trop tôt pour anticiper cet effet positif.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ### INDICATEUR 3.2 : Ecart moyen entre les dates de mise à disposition ayant fait l’objet d’un engagement et les dates effectives de mise à disposition de statistiques
 
@@ -4546,7 +4396,6 @@ Conformément à l’article 69-8 du décret n°2012-1246 du 7 novembre 2012 rel
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2014 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 124 155 -->
 
 Précisions méthodologiques
 
@@ -4579,7 +4428,6 @@ Sources des données : direction des affaires financières, informatiques, immob
 En fonction des résultats de la cartographie des risques comptables et financiers, ces dispositifs - qui s'appliquent exclusivement aux processus à enjeux financiers et à risques des ministères sociaux - s'appuient sur les trois leviers du contrôle interne : l'organisation, la documentation et la traçabilité, auxquels sont rattachés différents outils, et sur le pilotage de la démarche de déploiement. L'indicateur associé à cet objectif mesure, dans les DRJSCS et dans les ARS, le niveau de déploiement des outils fixés dans la feuille de route annuelle de maîtrise des risques financiers des DRJSCS et des ARS. Chaque année, l’exigence attendue en termes de qualité comptable s’accroît. La démarche progresse régulièrement, en dépit du renforcement du degré d’exigence, comme expliqué dans les précisions méthodologiques. Ainsi, les scores 2013 seront meilleurs que ceux réalisés en 2012 et 2014 marquera de nouveaux progrès grâce à la mobilisation des équipes et à l’appui technique apporté par l’administration centrale des ministères et par le réseau des comptables de la direction générale des finances publiques. La Cour des Comptes a d’ailleurs noté ces progrès réguliers.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4608,7 +4456,6 @@ En fonction des résultats de la cartographie des risques comptables et financie
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2014 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 124 157 -->
 
 <!-- tableau id=p157-t254 pages=157 -->
 - **Titre** : 2014 / CRÉDITS DE PAIEMENT
@@ -4633,7 +4480,6 @@ En fonction des résultats de la cartographie des risques comptables et financie
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -4660,7 +4506,6 @@ En fonction des résultats de la cartographie des risques comptables et financie
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2014 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 124 159 -->
 
 <!-- tableau id=p159-t254 pages=159 -->
 - **Titre** : 2013 / CRÉDITS DE PAIEMENT
@@ -4685,7 +4530,6 @@ En fonction des résultats de la cartographie des risques comptables et financie
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 <!-- tableau id=p160-t237 pages=160 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -4707,7 +4551,6 @@ En fonction des résultats de la cartographie des risques comptables et financie
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2014 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative JUSTIFICATION AU PREMIER EURO Programme n° 124 161 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4738,7 +4581,6 @@ En fonction des résultats de la cartographie des risques comptables et financie
 Les trois directions d’appui que sont la direction des affaires financières, informatiques, immobilières et des services (DAFIIS) et la direction des ressources humaines (DRH) pour les ministères des affaires sociales et de la santé d’une part, et des sports, de la jeunesse, de l’éducation populaire et de la vie associative d’autre part, ainsi que la direction de l’administration générale et de la modernisation des services (DAGEMO) pour le ministère du travail, de l’emploi, de la formation professionnelle et du dialogue social se réorganisent à l’automne 2013 pour donner naissance à trois nouvelles directions spécialisées par métier  : la direction des ressources humaines (DRH), la direction des finances des achats et des services (DFAS) et la direction des systèmes d’information (DSI), chacune compétente sur le champ des trois départements ministériels. Les moyens des deux secteurs santé-social-sport-jeunesse et travail-emploi demeurent présentés au sein de deux programmes distincts : le programme 124 « conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative » et le programme 155 « conception, gestion et évaluation des politiques de l’emploi et du travail ». Néanmoins, en matière de dépenses de fonctionnement courant, les réalités de la gestion ainsi que l’objectif poursuivi de réaliser des économies d’échelle impliquent de mettre en œuvre, là où cela est possible, des solutions de mutualisation. C’est pourquoi la nomenclature des actions du programme 124 est complétée pour autoriser des mouvements en gestion tout en assurant la traçabilité des crédits.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p162-t156 pages=162 -->
 - **Titre** : DÉPENSES DE PERSONNEL
@@ -4787,7 +4629,6 @@ Suite aux mouvements de périmètre très importants intervenus ces dernières a
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2014 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative JUSTIFICATION AU PREMIER EURO Programme n° 124 163 -->
 
 Le plafond d’emplois 2014 est fixé à 10 947 ETPT. La variation de -210 ETPT par rapport à 2013 résulte de deux facteurs :
 
@@ -4804,7 +4645,6 @@ Les sorties prévues en 2014 représentent 931 départs (ETP). Elles se décompo
 Les entrées prévues en 2013 sont estimées à 708 arrivées (ETP). Elles se décomposent en 313 primo-recrutements et 395 autres entrées (arrivées en détachement, réintégrations, etc.)
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -4840,7 +4680,6 @@ La création d’un service à compétence nationale « Centre de gestion opéra
 Le programme 124 « Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative » porte l’ensemble des personnels des administrations des secteurs de la santé, de la solidarité, du sport, de la jeunesse et de la vie associative et des droits des femmes ainsi qu’une part des personnels relevant de la politique de la ville et du logement.
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2014 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative JUSTIFICATION AU PREMIER EURO Programme n° 124 165 -->
 
 Les agents des ministères sociaux sont répartis au sein de cinq actions : l’une de ces actions (n° 22) regroupe des agents exerçant des fonctions transversales et de soutien ; les quatre autres actions (n°18, 19, 20, 21) regroupent les personnels œuvrant pour les différents périmètres ministériels. La rémunération des agents affectés au sein des agences régionales de santé (ARS) n’est pas comptabilisée dans le plafond d’emplois du ministère. Elle est inscrite à l’action 17. La présente prévision de répartition est établie sur la base du poids constaté des effectifs consacrés à chaque politique publique en 2012. L’impact des réductions d’emplois résultant de l’application des engagements gouvernementaux est ainsi réparti de manière uniforme entre chacune des actions, à l’exception de l’action 20 (personnels mettant en œuvre les politiques pour les droits des femmes) qui bénéficie de 2 emplois supplémentaires en 2014.
 
@@ -4886,7 +4725,6 @@ Le montant des crédits disponibles (hors contribution employeur au CAS Pension)
 (*) y compris charges sociales hors CAS Pensions.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 Le faible écart entre les coûts d’entrée et de sortie s’explique notamment par le volume des agents contractuels et, dans le cas particulier de la catégorie A administratifs, par le recrutement d’agents dotés de compétences très spécifiques.
 
@@ -4913,7 +4751,6 @@ Le coût des mesures indemnitaires et statutaires sera de 3M€ en 2014. Les min
 Le GVT solde retenu pour l’estimation de la masse salariale 2014 est de 5,8 M€. Le GVT positif (effet de carrière) est estimé à 2,2 % des rémunérations brutes (soit + 8,2 M€). Le GVT négatif (effet du différentiel de coûts des entrées et des sorties à effectif constant) s’établit à -2,4 M€.
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2014 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative JUSTIFICATION AU PREMIER EURO Programme n° 124 167 -->
 
 <!-- tableau id=p167-t150 pages=167 -->
 - **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
@@ -4965,12 +4802,10 @@ Le coût des prestations et allocations versées par l’État s’établit pour
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 Les données relatives à l’effectif concerné figurant dans le tableau ci-dessus sont déclaratives : elles sont issues des enquêtes annuelles menées auprès des services déconcentrés et incluent l’administration centrale. Les prévisions de dépenses inscrites dans la rubrique « autres » correspondent aux prestations pour les travailleurs handicapés. Les crédits d’action sociale inscrits sur le hors titre 2 s’élèvent pour 2013 à 6,3 M€ (AE=CP). Ces crédits financent notamment la restauration (ce poste représente 46 % des dépenses d’action sociale), l’aide à la famille en faveur des enfants incluant les dépenses de fonctionnement des crèches et l’organisation des arbres de Noël ainsi que la médecine de prévention, bien qu’il ne s’agisse pas de crédits d’action sociale au sens strict (mais de dépenses obligatoires de l’employeur) et les actions en faveur des travailleurs handicapés. L’administration apporte également un soutien aux associations locales de personnel (plus d’une centaine dans toute la France), qui proposent des activités culturelles, sportives et de loisirs aux agents adhérents. Par ailleurs, la convention de référencement passée avec la Mutuelle Générale des Affaires Sociales (MGAS) en faveur du financement de la protection complémentaire des agents du secteur de la santé et de la cohésion sociale qui a pris effet le 1er janvier 2011, prévoit une participation financière annuelle du ministère de 0,23 M€.
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2014 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative JUSTIFICATION AU PREMIER EURO Programme n° 124 169 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -5035,7 +4870,6 @@ Totaux 767 297 595 39 915 665 4 410 499 4 162 451
 Les engagements restant à couvrir concernent les sommes dues au titre de l’immobilier (loyers), ainsi que les montants dus au titre des marchés de prestation pluriannuelles (principalement en informatiques, études et statistiques).
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5081,7 +4915,6 @@ Cette action regroupe les dépenses de fonctionnement des services de l’admini
 Ces dépenses concernent le fonctionnement tant de l’administration centrale que des services déconcentrés régionaux. Ces dépenses correspondent à l’achat de matériel et fournitures de bureau, aux frais de déplacement et de correspondance, de représentation et de réception, d’abonnements et de documentation, de reprographie, d’audiovisuel, d’achat de carburants, de réparation et d’entretien des mobiliers et des véhicules. Elles incluent également les achats de matériels informatiques (PC, copieurs, imprimantes) effectués par les directions régionales. Le mouvement de baisse engagé depuis plusieurs années, qui a conduit à une maîtrise des volumes et des prix, se poursuivra en 2014 avec une baisse de 4 % des crédits par rapport à 2013, notamment par l’amélioration de la performance des achats.
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2014 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative JUSTIFICATION AU PREMIER EURO Programme n° 124 171 -->
 
 Le regroupement, au niveau central, des services supports des ministères des secteurs santé, social, sport jeunesse, vie associative, travail et emploi vise à améliorer la qualité du soutien aux projets opérationnels, tout en permettant des économies d’échelle et la simplification des procédures. Par ailleurs, la mise en œuvre de la réforme des achats de l’État, pilotée pour l’ensemble des services du ministère par le responsable ministériel des achats (RMA) permet, sur les segments d’achats courants, d’améliorer les modes de gestion et de rechercher une plus grande performance des achats dans le contexte contraint des finances publiques via la professionnalisation des achats à tous les niveaux (administration centrale, services déconcentrés et les Agences régionales de santé), la formation des managers et l’établissement d’une cartographie des achats. A cet égard, les ministères adhèrent aussi souvent que possible aux procédures de marchés interministériels qui permettent, par massification, de réduire les coûts. Au delà des actions menées sur certains segments d’achats (par exemple téléphonie fixe et mobile, etc.), de nouveaux marchés interministériels sont disponibles. A titre d'exemple, le service des achats de l’Etat (SAE) a donné un avis favorable à un projet de renouvellement de matériels de reprographie haut volume qui conduit non seulement à une rationalisation des moyens conséquente mais également à une baisse significative de la dépense dédiée (37 %). Enfin, les ministères sociaux sont pleinement engagés dans la poursuite de la réalisation des objectifs de développement durable qui leur sont assignés dans le but d’une réduction de certaines consommations (notamment de papier et de  solution d’impression), dans le cadre du plan « administration exemplaire ». Les efforts d’économies réalisés ces dernières années, sont commentés dans la partie performance (indicateur 2.2).
 
@@ -5098,7 +4931,6 @@ Les frais de contentieux et, de manière générale, les réparations civiles in
 Ces crédits permettent de financer trois types de dépenses : 1. les dépenses de fonctionnement du comité économique des produits de santé (CEPS), soit 78 % des crédits dédiés au pilotage de la sécurité sociale. Le CEPS contribue à l'élaboration de la politique du médicament et notamment à la fixation des prix des médicaments, au suivi des dépenses et à la régulation financière du marché. Les dépenses comptabilisées ici concernent l’achat de statistiques sur les médicaments et l’informatisation de ses procédures de gestion.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 \2. les dépenses relatives au fonctionnement du GIP institut des données de santé (IDS) et du GIP santé protection sociale internationale (SPSI), soit 18 % des crédits inscrits. 3. les dépenses relatives aux autres marchés passés au titre du pilotage de sécurité sociale (notamment le recours à des consultants), soit seulement 4 % des crédits. Les dépenses relatives aux recours à des prestations de conseils, d’expertise et d’audit de la mission nationale de contrôle des organismes de protection sociale (MNC) sont incluses dans le poste de « dépenses de fonctionnement courant ». ACTION n° 11 Systèmes d’information
 
@@ -5140,7 +4972,6 @@ Les crédits informatiques s’élèvent à 25 133 290 € en AE et en CP.
 En termes stratégiques, et afin d’obtenir des gains d’efficience et de rationaliser les moyens, les ministères sociaux ont engagé en 2013 une réorganisation des fonctions support. Cela va se traduire par la création d’une direction des systèmes d’information (fusion des sous-directions informatiques santé/sports et travail et emploi). Cette réorganisation va permettre de mutualiser un certain nombre de ressources, de services et d’infrastructures. Des gains seront réalisables après la phase de fusion et de mise en œuvre d’infrastructures communes.
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2014 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative JUSTIFICATION AU PREMIER EURO Programme n° 124 173 -->
 
 En matière d’infrastructures, 2014 sera ainsi marqué par la mise en place d’une infrastructure commune aux ministères sociaux (MASS/MTEFPDS/MSJEPVA), avec la poursuite des renouvellements des serveurs et des logiciels obsolètes ainsi que par la mise en place de solutions nouvelles de messagerie et de travail collaboratif. Ces travaux particulièrement lourds se poursuivront en 2015. Dans le même temps, des actions de réduction de la partie récurrente du budget informatique ont été entreprises et vont se poursuivre dans les années à venir notamment par l’adhésion aux marchés interministériels (téléphonie, serveurs, antivirus, etc.). Les autres actions prioritairement menées en 2014 dans les ministères seront les suivantes :
 
@@ -5178,7 +5009,6 @@ Cette action porte l’ensemble des dépenses immobilières de l’administratio
 L’écart entre le montant des autorisations d’engagement (AE) et celui des crédits de paiement (CP) s’explique par les modalités d’engagement des baux. L’engagement du bail s’effectue la première année pour sa totalité – 3 ou 6 ans. Des baux, dont les loyers sont à payer en 2014 (CP), ont été engagés avant 2014, d’où un montant de CP supérieur à celui des AE.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### Dépenses liées aux loyers
 
@@ -5229,7 +5059,6 @@ Sont inscrites à l’action 12 l’ensemble des dépenses d’exploitation et d
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2014 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative JUSTIFICATION AU PREMIER EURO Programme n° 124 175 -->
 
 L’action regroupe les dépenses liées au processus de certification professionnelle (dont la valorisation des acquis et de l’expérience). Elle comprend les dépenses relatives à la gestion de tâches administratives et logistiques liées au processus de délivrance des certifications professionnelles dans les champs sanitaire et sociaux. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -5265,7 +5094,6 @@ Cette action couvre les dépenses de communication du ministère des affaires so
 Les dépenses de communication intègrent l’objectif du Gouvernement de maîtrise des coûts de fonctionnement. Les crédits budgétés ont connu une forte baisse au cours des années récentes.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 Elles se répartissent en trois grands groupes : 1 – Les dépenses « de socle » qui regroupent les crédits destinés aux actions d’information et de communication pérennes des champs sanitaires, sociaux, de la jeunesse, des sports et de la vie associative, aux moyens d’appui consacrés aux activités de production et de diffusion (conception graphique, impression, routage et affranchissements) et aux vecteurs de communication transverses (gestion des sites internet et intranet, abonnements à des services d’agences de presse ou de revues de presse, publications internes et externes). Ces dépenses de socle représentent environ 50 % du total. 2 – Les dépenses liées aux campagnes de communication et à l’actualité qui couvrent les sujets à venir dans le cadre des priorités ministérielles. Pour les champs sanitaires et sociaux, afin d’accompagner les mesures engagées à la fin 2013, la campagne sur les retraites se poursuit en 2014. Les actions de communication et d’information concernent l’actualisation de la loi de santé publique, l’accessibilité des personnes handicapées et le non recours aux droits sociaux des bénéficiaires des minima sociaux. Une campagne sur le thème « mieux consommer sa santé » sera menée. Les actions de communication des champs sport, jeunesse et vie associative concernent :
 
@@ -5283,7 +5111,6 @@ Elles se répartissent en trois grands groupes : 1 – Les dépenses « de socle
 <!-- /tableau -->
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2014 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative JUSTIFICATION AU PREMIER EURO Programme n° 124 177 -->
 
 Cette action regroupe les crédits nécessaires aux missions de coopération et d’activités européenne et internationale, qui sont notamment de :
 
@@ -5321,7 +5148,6 @@ Cette subvention s’élève pour l’année 2014 à 3, 3 M€ en A = CP. La tut
 Le mandat du GIP consiste à développer des actions dans tout pays ayant besoin de renforcer sa stratégie de lutte contre la pandémie du sida avec une priorité donnée aux pays à indice de développement humain faible ou moyen. Le GIP favorise et coordonne la mise en œuvre et le suivi de l’intervention d’établissements hospitaliers français auprès d’établissements de santé d’une vingtaine de pays partenaires. Le GIP favorise également le soutien des ONG des pays partenaires afin d’assurer une prise en charge globale des patients vivants avec le VIH/SIDA.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 Les crédits d’intervention couvrent les financements de coopération internationale (contributions volontaires) pour un montant en 2014 de 2,9 M€ en AE = CP répartis comme suit :
 
@@ -5359,7 +5185,6 @@ Les dépenses de fonctionnement inscrites à l’action n°16 concernent les ét
 En 2014, ces opérations représenteront environ 75 % de la dépense totale de fonctionnement de l’action 16. Les dépenses relatives aux statistiques et aux études des secteurs de la santé et de la solidarité ne sont qu’en partie liées à des déterminants physiques ou financiers. Elles sont avant tout fonction du programme d’opérations arrêté chaque année lors du comité des programmes après concertation avec l’ensemble des partenaires du ministère.
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2014 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative JUSTIFICATION AU PREMIER EURO Programme n° 124 179 -->
 
 Globalement, les crédits d’études et de statistiques permettent à la direction de la recherche, des études, de l’évaluation et des statistiques (DREES) d’assurer, en matière d’observation de la santé, de l’assurance maladie et de la solidarité :
 
@@ -5370,7 +5195,6 @@ Globalement, les crédits d’études et de statistiques permettent à la direct
 L’informatique liée aux opérations de statistiques représentera environ 25 % de la dépense totale de fonctionnement de l’action n°16 en 2014. Le développement des opérations informatiques statistiques comporte l’utilisation renforcée des technologies Web ainsi que la mise à disposition d’outils de lancement, de gestion et de suivi des enquêtes. Les crédits de fonctionnement se répartissent entre assistance à maîtrise d’ouvrage et à maîtrise d’œuvre informatiques, maintenance des systèmes d’information, acquisition et droit d’usage de logiciels informatiques. Ils concernent en 2014 principalement les opérations suivantes : maintien en condition opérationnelle des systèmes informatiques de production statistique Finess, Adeli, système de collecte par Internet ; acquisition des droits annuels d’usage de licences SAS ; mise en place d’un entrepôt de données statistiques ; automatisation de la diffusion de données sur Internet. Les dépenses d’intervention relatives aux études et statistiques et au soutien à la recherche (2,5 M€) sont consacrées pour l’essentiel au financement de partenariats (IRDES, INSERM, INED, équipes universitaires) et ce tant en administration centrale qu’en services déconcentrés. L’utilisation des crédits d’intervention est liée au mode de réalisation des études et recherches pilotées par la DREES et/ou DRJSCS. Les études peuvent être confiées à des opérateurs par conventions pluriannuelles d’objectifs ou par subventions, ou menées en partenariat avec des organismes publics.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 Ce mode de réalisation garantit une mutualisation de données existantes. Dans le cas où le ministère cofinance ces études auprès d’un opérateur, dans une approche partenariale avec d’autres organismes publics, la propriété intellectuelle des données d’enquêtes est en effet partagée entre l’ensemble des commanditaires. Les crédits recherche permettront notamment de développer des travaux relatifs aux risques sociaux, en particulier concernant la famille et les majeurs protégés, aux politiques sociales locales ainsi qu’à la décentralisation. ACTION n° 17 Financement des agences régionales de santé
 
@@ -5402,7 +5226,6 @@ Les agences régionales de santé sont des établissements publics, avec à leur
 - organisation, orientation et régulation de l’ensemble de l’offre de services en santé (prévention, soins de premier recours, établissements de santé, établissements et services médico-sociaux, structures de soins) au service d’objectifs de qualité, d’efficacité, d’efficience et de respect de l’objectif national des dépenses de l’assurance maladie. Les agences garantissent une approche plus cohérente et plus efficace des politiques de santé menées sur un territoire et permettent une plus grande fluidité du parcours de soin, pour répondre aux besoins des patients. Comme la loi le prévoit, les ARS sont financées par l’État et par les régimes obligatoires de l’assurance-maladie.
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2014 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative JUSTIFICATION AU PREMIER EURO Programme n° 124 181 -->
 
 ### ACTION n° 18 Personnels mettant en oeuvre les politiques sociales et de la santé
 
@@ -5451,7 +5274,6 @@ L’action regroupe les dépenses de rémunération des personnels affectés tan
 L’action regroupe les dépenses de rémunération des personnels affectés tant en administration centrale qu’en services déconcentrés concourant, au sein de la mission solidarité, à la mise en œuvre des politiques de la ville, du logement et de l’hébergement.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### ACTION n° 22 Personnels transversaux et de soutien
 
@@ -5505,12 +5327,10 @@ Cette action regroupe l’ensemble des dépenses de personnel hors masse salaria
 L’action sociale : la justification des crédits d’action sociale, soit 6,3 M€ (AE=CP) est décrite dans la partie du titre 2 portant sur les crédits d’action sociale.
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2014 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative JUSTIFICATION AU PREMIER EURO Programme n° 124 183 -->
 
 La formation : 4 503 225 € en AE et CP. Ces crédits couvrent les formations mises en œuvre en administration centrale et les formations prioritaires nationales liées aux métiers sanitaires, sociaux, du sport et de la jeunesse. Ces actions « d’initiative nationale » sont destinées à accompagner la mise en œuvre des grandes politiques publiques conduites par les ministères. Elles concernent les agents de l’administration centrale et des services territoriaux. Le budget de la formation professionnelle couvre également les formations mises en œuvre par les directions régionales afin de répondre aux besoins spécifiques locaux. L’accompagnement des agents et services au changement reste en 2014 dans  le plan ministériel de formation une priorité compte tenu des évolutions en cours tant en termes de missions que d’organisation des services. Ce plan intègre également dans sa programmation les priorités interministérielles fixées par la DGAFP et poursuit la mise en œuvre de formations relatives aux « préparations concours réservés » destinées à accompagner la loi du 12 mars 2012 relative à l’accès à l’emploi titulaire et à l’amélioration des conditions d’emploi des agents contractuels dans la fonction publique, à la lutte contre les discriminations et portant diverses dispositions relatives à la fonction publique. Cette action finance également la formation initiale et statutaire des cadres de l’État via le CREPS de Poitou-Charentes pour le secteur des sports, de la jeunesse, de l’éducation populaire et de la vie associative et via l’École des hautes études en santé publique (EHESP) pour le secteur sanitaire. Pour ce secteur, l’EHESP participe aussi à leur formation continue. Le remboursement des personnels mis à disposition et la gratification des stagiaires : 12 567 148 € en AE et CP Les crédits permettent principalement le remboursement des personnels mis à disposition du ministère. Ce dispositif permet notamment de recruter des compétences techniques très spécifiques qui ne se trouvent pas nécessairement dans les corps du ministère. Les gratifications des étudiants de l’enseignement supérieur accueillis en stage (environ 0,25 M€) sont également financées sur ce poste.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 OPÉRATEURS PLF 2014 -->
 
 ## OPÉRATEURS
 
@@ -5559,7 +5379,6 @@ Les crédits alloués aux opérateurs pour 2014 comprennent :
 <!-- /tableau -->
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2014 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative OPÉRATEURS Programme n° 124 185 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -5582,7 +5401,6 @@ Les agences régionales de santé (ARS), instituées par la loi n° 2009-879 du 
 Gouvernance et pilotage stratégique : Le pilotage du réseau des ARS est placé sous la responsabilité du Conseil national de pilotage des ARS (CNP). Instance de débat, de réflexion et de décision, le CNP est présidé par le ministre chargé des affaires sociales et de la santé ou par délégation par le secrétaire général des ministères chargés des affaires sociales, de la santé, du sport, de la jeunesse et de la vie associative. Le CNP adresse des orientations et des directives aux ARS pour la mise en œuvre des politiques de santé, approuve les contrats pluriannuels d’objectifs et de moyens (CPOM), évalue l’action des ARS et valide les instructions qui leur sont données. Le CNP doit également connaître des financements et de leur répartition afin de veiller au  respect de l’objectif de « réduction des inégalités » précisé par la loi. Enfin, le CNP conduit le pilotage et l’animation du réseau des ARS. Différents réseaux (directeurs généraux des ARS, secrétaires généraux, DRH, chefs des services financiers-agents comptables, référents contrôle interne…) sont également réunis régulièrement, selon les cas, par le secrétariat général des ministères sociaux ou par les directions supports afin de partager les bonnes pratiques en ateliers de travail et d’échanger en séance plénière sur les problématiques communes et sur la mise en œuvre des orientations stratégiques définies par les tutelles ministérielles Les CPOM des ARS conclus pour une durée de quatre ans (2010 – 2013) ont été signés en début d’année 2011. Ils font l’objet d’un suivi annuel qui consiste à tenir avec chaque agence et les membres du Conseil national de pilotage, des réunions portant sur le degré de réalisation des objectifs mentionnés dans les CPOM.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 OPÉRATEURS PLF 2014 -->
 
 La direction des affaires financières, immobilières, informatiques et des services (DAFIIS) du ministère des affaires sociales et de la santé a mis en œuvre avec les ARS un dialogue budgétaire et un contrôle de gestion visant à optimiser la répartition et l’utilisation des crédits budgétaires. Les ARS participent pleinement à l’effort de maîtrise de la dépense publique et réduisent, en particulier, leurs coûts de fonctionnement par diverses actions pour lesquelles la DAFIIS joue un rôle de pilotage et d’appui aux agences. Le budget 2014 des ARS intègre ainsi une baisse de 4 % des frais de fonctionnement courant. A cet égard il faut souligner les actions suivantes : Politique immobilière : Toutes les ARS ont produit leur schéma pluriannuel de stratégie immobilière (SPSI). Ces schémas stratégiques intègrent les axes de progrès demandés par France Domaine à tous les opérateurs à la fois en matière de densification des surfaces occupées, d’optimisation environnementale et d’améliorations opérationnelles (gains économiques, optimisation environnementale, conformité aux règles d’accessibilité, …). Rationalisation des fonctions support : En application de la circulaire du 2 juillet 2010 relative à la rationalisation de la gestion de la flotte automobile, la DAFIIS accompagne les ARS pour la mise en œuvre d’une politique de réduction ou de renouvellement de leurs véhicules conforme aux objectifs économiques et écologiques fixés par la circulaire. Les ARS ont ainsi produit un recensement de leur parc de véhicules permettant d’en répertorier toutes les composantes (fusion des parcs des ARH, DRASS santé-environnement, DRJS…) et les caractéristiques techniques. 1 545 véhicules ont ainsi été recensés dont 43 % auront atteint le critère d'âge (10 ans) en 2013. Conformément à la circulaire, seul 1 véhicule sur 2 fera l’objet d’un renouvellement. Cette politique d'achats maitrisés permettra, à périmètre constant des missions, de faire passer en trois ans le parc des ARS de 1 545 véhicules à 1 166 véhicules (soit une baisse de 25 %). Mutualisation des achats : Pour les ARS, la mutualisation ministérielle et interministérielle des achats est conduite, en lien avec le service des achats de l’État, par la mission des achats et du développement durable de la DAFIIS. A compter du 16 octobre 2013, cette mission sera renforcée et constituée en département des achats et du développement durable au sein de la future direction des Finances, des achats et des services (DFAS). Dans ce cadre, les ARS bénéficient depuis 2011 de l’adhésion à plusieurs accords cadres interministériels :
 
@@ -5593,7 +5411,6 @@ La direction des affaires financières, immobilières, informatiques et des serv
 - au marché de fourniture de carburants. En outre, les ARS peuvent bénéficier de la convention entre l’union des groupements d’achats publics (UGAP) et les opérateurs de l’État qui permet de réaliser des économies substantielles sur des segments de dépenses récurrentes et en particulier sur les commandes de papier éco-responsable, sur les consommables d'impression, l’informatique et la visioconférence, le mobilier, l’accueil, le nettoyage et le gardiennage. Cette convention porte également sur les achats de véhicules automobiles ainsi que sur leur entretien et leur réparation. La mission des achats et du développement durable, futur département des achats et du développement durable a accompagné ce processus de rationalisation et d’optimisation des achats avec la mise en œuvre d’une stratégie ministérielle des achats pour l'année 2013 et suivantes et la mise en place d'un réseau achats-marchés dans les ARS destiné à faciliter et amplifier les mutualisations et synergies au sein du réseau de ces opérateurs.
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2014 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative OPÉRATEURS Programme n° 124 187 -->
 
 <!-- tableau id=p187-t144 pages=187 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -5652,7 +5469,6 @@ Les Agences régionales de santé mettent, par ailleurs, en paiement les dépens
 (1) voté
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 OPÉRATEURS PLF 2014 -->
 
 <!-- tableau id=p188-t157 pages=188 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -5691,7 +5507,6 @@ Le tableau des dépenses par destination, en cours de consolidation, devrait êt
 (1) La réalisation 2012 reprend la présentation du RAP 2012. (2) LFI ou LFR le cas échéant. L’actualisation des données de la réalisation 2012 en ce qui concerne les autres emplois rémunérés par d’autres collectivités ou organismes étant en cours, la prévision 2013 ne peut être renseignée à ce stade.
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2014 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative ANALYSE DES COÛTS Programme n° 124 189 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -5810,7 +5625,6 @@ P183 Protection maladie
 P163 Jeunesse et vie associative
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 ANALYSE DES COÛTS PLF 2014 -->
 
 TRAVAIL, EMPLOI, FORMATION PROFESSIONNELLE
 
@@ -5906,7 +5720,6 @@ P303 Immigration et asile
 <!-- /tableau -->
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2014 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative ANALYSE DES COÛTS Programme n° 124 191 -->
 
 <!-- tableau id=p191-t144 pages=191 -->
 - **Unité** : (en milliers d’euros)
@@ -5954,7 +5767,6 @@ P303 Immigration et asile
 <!-- /tableau -->
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 ANALYSE DES COÛTS PLF 2014 -->
 
 <!-- tableau id=p192-t139 pages=192 -->
 - **Titre** : OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
@@ -5979,7 +5791,6 @@ P303 Immigration et asile
 Le programme 124 « Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative » apporte son concours aux programmes de politique des ministères sociaux. La méthode régissant les déversements des crédits est commune aux administrations concernées par la mutualisation des fonctions support. En cohérence avec les spécificités des ministères sociaux et avec le souci de valoriser les conclusions du contrôle de gestion, l’intégralité des crédits du programme 124 ne peut pas être déversée sur les programmes de politique publique. Ainsi, les principes applicables à l'architecture du présent modèle analytique s'appuient sur les conclusions de la nouvelle enquête activités menée en administration centrale ainsi que sur celles menées en services déconcentrés (qui existent depuis 2011). Bien que pour la première fois, une enquête activités soit lancée dans les ARS en 2013, les résultats n’en sont pas connus, ni exploitables pour la CAC 2014. En conséquence, les crédits de l'action 17 « Financement des agences régionales de santé » ne sont pas ventilés et le seront dans la CAC 2015. Hors action 17, les crédits restants sur les actions de soutien correspondent au coût de fonctionnement des dispositifs qui ne se rattachent pas à des missions de politique publique financées sur des crédits de l’État, mais à des missions d'intérêt général, directement financées sur des crédits de l’assurance maladie et pilotées par plusieurs directions et services d’administration centrale, dans le cadre de la loi de financement de la sécurité sociale (LFSS) et de l’objectif national des dépenses d’assurance maladie (ONDAM). Le projet de loi de finances (PLF) 2014 marque l’intégration de la CAC dans l’outil comptable Chorus. Les services du contrôleur budgétaire et comptable ministériel (SCBCM) sont associés aux choix analytiques retenus ; ils valident le modèle et vérifient son paramétrage dans l’outil comptable.
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2014 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative ANALYSE DES COÛTS Programme n° 124 193 -->
 
 ### PRÉSENTATION DES ACTIONS DE SOUTIEN
 
@@ -6012,7 +5823,6 @@ Dans la mesure où la nomenclature budgétaire du programme 124 présente les d�
 - de l’action 23 « Autres dépenses de personnel », au titre des dépenses de personnel hors masse salariale (formation, action sociale, médecine de prévention, mise à disposition de personnels) concourant à la mise en œuvre de ces programmes.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 ANALYSE DES COÛTS PLF 2014 -->
 
 ### MODALITÉS DE DÉVERSEMENT RETENUES POUR LE PLF 2014
 
@@ -6035,7 +5845,6 @@ Le programme 124 assure le soutien des programmes mis en œuvre par les ministè
 - la mission « Immigration, asile et intégration » au titre des programmes 104 « Intégration et accès à la nationalité française » et 303 « Immigration et asile ». Enfin, il intervient en appui des programmes de la mission « Travail et emploi », au titre des programmes 102 « Accès et retour à l’emploi », 103 « Accompagnement des mutations économiques et développement de l’emploi » » et 111 « Amélioration de la qualité de l’emploi et des relations de travail ».
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2014 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative ANALYSE DES COÛTS Programme n° 124 195 -->
 
 ### ANALYSE DES ÉCARTS
 

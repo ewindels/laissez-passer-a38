@@ -73,7 +73,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ANNEXES .................................................................................................................................. 49
 
@@ -92,7 +91,6 @@ L’exécution de la mission s’est élevée à 6 063,6 M€, soit une sous-ex�
 Une réserve de précaution a été constituée puis levée en fin de gestion. La Cour note que la direction du budget, prenant acte de ses remarques réitérées sur le fait que la mise en réserve pour une mission aux dépenses peu pilotables n’était guère justifiée, a révisé ses pratiques en 2025. La réserve sur les crédits de la mission pour l’exercice 2025 a ainsi été réduite à 0,5 %, au lieu de 5,5 % en 2024, soit le taux réduit applicable aux dépenses de personnel et aux missions qui portent majoritairement des dépenses de prestations sociales.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ###### Une mission qui regroupe désormais tous les régimes spéciaux recevant des crédits budgétaires, hors celui des fonctionnaires de l’État
 
@@ -161,7 +159,6 @@ De plus, la loi de financement de la sécurité sociale (LFSS) pour 2024 prévoi
 [^3]: 3 Les données ne concernent que la branche vieillesse lorsque l’organisme considéré – en particulier l’Énim – est également chargé de la gestion d’autres risques.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 <!-- tableau id=p012-t134 pages=12 -->
 - **Titre** : Tableau n° 1 : crédits ouverts en LFI pour 2024 par programme à périmètre courant
@@ -261,7 +258,6 @@ Paris et de la Comédie-Française ont été transférés en 2024 au programme 1
 [^4]: 4 Référé n° 2017-2207 relatif aux recommandations des notes d’exécution budgétaire susceptibles d’être mises en œuvre dans la prochaine loi de finances adressé au ministre de l’action et comptes publics.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Au terme de ces changements de périmètre de la mission, il ne figure plus de régimes spéciaux subventionnés par des crédits budgétaires dans d’autres missions du budget général de l’État5.
 
@@ -316,7 +312,6 @@ Conformément à l’article 516 de la loi organique relative aux lois de financ
 [^6]: 6 Article 51, 4° bis : « des mesures envisagées pour assurer en exécution le respect du plafond global des dépenses […] en particulier […] le taux de mise en réserve ».
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 La direction du budget considère que la réserve de précaution permet principalement une plus grande vigilance des responsables de programme et ne souhaite pas faire d’exception à l’application du principe de mise en réserve. Les responsables des programmes estiment quant à eux que la réserve ayant été levée suffisamment tôt, ce système ne crée pas de risque particulier, mais suppose une certaine prudence en termes de gestion pour assurer la continuité des opérations de versement aux organismes bénéficiaires.
 
@@ -354,7 +349,6 @@ ANALYSE DE L’EXECUTION BUDGETAIRE
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 <!-- tableau id=p020-t147 pages=20 -->
 - **Titre** : Tableau n° 4 :  crédits autorisés et exécutés en 2024 par action (CP, en M€)
@@ -408,7 +402,6 @@ Source : Cour des comptes
 En 2024, les dépenses de la mission ont progressé de 2,2 % (+ 131,3 M€ en AE et en CP) par rapport à l’exécution 2023. Cette augmentation résulte d’un effet de périmètre découlant du transfert à la mission, en 2024, du financement des régimes de l’Opéra national de Paris et de la Comédie-Française (+ 26,6 M€) et de la forte revalorisation des pensions au 1er janvier 2024 (+ 5,3 %) en application de leur indexation sur l’inflation.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Les dépenses du programme 195 ont augmenté de 24,6 M€ (+ 2,3 %) compte tenu de ce changement de périmètre. À périmètre constant, elles auraient diminué de 2 M€, moins que les années précédentes.
 
@@ -502,7 +495,6 @@ La singularité du régime des marins demeure : 74 % de ses dépenses de pension
 [^8]: 8 Cour des comptes, L’Établissement national des invalides de la marine (Énim), septembre 2023. 9 Dans le cas de la CRP RATP, la subvention correspond au besoin d’équilibre du régime estimé par la caisse. L’écart d’estimation est in fine supporté par la CRP RATP via sa trésorerie. Dans le cas de la CPRP SNCF, la subvention doit couvrir le besoin effectif d’équilibre du régime, pouvant conduire à une dette ou une créance de l’État en cas d’écart à la prévision.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 #### B - Un nouveau schéma global de financement des régimes spéciaux fermés
 
@@ -541,7 +533,6 @@ La recommandation formulée par la Cour dans sa note d’analyse de l’exécuti
 [^13]: 13 L’annexe 9 du PLFSS 2025 indiquait : « La caisse (Cnav) recevra pour ce faire des crédits budgétaires prévus en loi de finances. Cet équilibrage est réalisé à compter de l’exercice au cours duquel les régimes auraient épuisé leurs réserves ». 14 La sous-exécution budgétaire constatée sur la CPRP SNCF pour l’exercice 2023 (- 204 M€) montre que des erreurs sur l’assiette de cotisation ou sur le calcul de l’indexation des pensions peuvent avoir des conséquences financières importantes.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Elle a également précisé  que « les crédits budgétaires dédiés à l’équilibrage de ces régimes spéciaux sont devenus en 2025 un dispositif de compensation de l’État à la sécurité sociale. En conséquence, ils seront intégrés dans le suivi global du « solde État-sécurité sociale » et feront à ce titre l’objet d’un contrôle périodique renforcé de leur exécution et de leur adéquation au besoin de financement afin d’assurer le respect de la neutralité financière ». Les futurs équilibres du financement des régimes spéciaux seront précisés courant 2025.
 
@@ -597,7 +588,6 @@ La programmation initiale de 2024 était alignée sur la dotation ouverte en LFI
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 La subvention de l’État au régime de la Seita en LFI (129,4 M€) est quant à elle stable par rapport à 2023 (132,4 M€ exécutés). Comme précisé supra, un décret de virement de 7,34 M€ en provenance du programme 198 a été pris pour couvrir les besoins du régime15 (hausse du nombre de bénéficiaires par rapport à la prévision budgétaire), portant l’exécution à 135 M€.
 
@@ -642,7 +632,6 @@ En ce qui concerne les cotisations, l’exécution est supérieure de 15,8 M€ 
 Au total, la prévision de solde du régime de retraite des marins fait apparaître un déficit de 20,8 M€ pour l’exercice 2024 (cf. infra chapitre III, II.A).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 <!-- tableau id=p030-t147 pages=30 -->
 - **Titre** : Tableau n° 8 :  compte de résultat simplifié du régime de retraite des marins en 2024 (en M€)
@@ -706,7 +695,6 @@ Les conséquences de la mise en place du nouveau dispositif de financement devro
 [^17]: 17 Convention relative aux transferts financiers entre la CPRP SNCF, la Cnav et l'Agirc-Arrco en application de l'article 25 de la loi n° 2019-1446 du 24 décembre 2019 de financement de la sécurité sociale pour 2020. 18 Coefficient visant à tenir compte de la part estimée des cotisations liées aux recrutements au cadre permanent dans les cotisations relatives à la totalité des recrutements des salariés pris en compte pour l’estimation. 19 Elles tiennent compte de la déduction de la compensation démographique inter-régimes. En effet, par son mécanisme de calcul, la compensation démographique inter-régimes tient compte de l'arrêt, par la SNCF, des recrutements au cadre permanent à compter du 1er janvier 2020. Le différentiel de compensation démographique inter-régimes dû à l'arrêt des recrutements au statut doit être soustrait de la compensation prévue par l'article 25 de la loi n° 2019-1446 du 24 décembre 2019 de financement de la sécurité sociale pour 2020 à charge de la Cnav.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ###### 2 - Un nouveau dispositif spécifique de cessation d’activité
 
@@ -757,7 +745,6 @@ Un écart significatif entre la LFI et l’exécution provisoire (hors subventio
 En conséquence, par rapport à un montant de 3 464,40 M€ inscrit en LFI pour 2024, l’exécution de la subvention d’équilibre au régime spécial de la SNCF a été abaissée à 3 316,56 M€ (- 147,84 M€).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 <!-- tableau id=p034-t133 pages=34 -->
 - **Titre** : Tableau n° 11 : compte de résultat simplifié de la CPRP SNCF en 2024 (en M€)
@@ -821,7 +808,6 @@ Dans cette attente, la Cour ne peut que réitérer ses constats et recommandatio
 Les indicateurs de performance utilisés dans les différents documents budgétaires préparatoires à destination des parlementaires sont pour l’essentiel des indicateurs de gestion. Ces indicateurs gagneraient à être harmonisés pour renseigner de manière plus pertinente sur l’efficience de la gestion des organismes chargés de ces régimes. Ils devraient en outre être complétés afin de mesurer la qualité du service rendu aux bénéficiaires.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Des indicateurs de performance concentrés sur l’efficience de la gestion des régimes
 
@@ -870,7 +856,6 @@ La soutenabilité des régimes représente, comme l’a souligné la Cour à plu
 [^22]: 22 Le périmètre pris en compte est celui des frais directs et indirects de personnel et de fonctionnement, hors charges non décaissables.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Ces éléments sont indispensables pour documenter les efforts réalisés par ces régimes (augmentation des cotisations, allongement de la durée d’assurance, relèvement des âges de départ à la retraite, etc.), au même titre que le régime général et le régime des fonctionnaires, par exemple.
 
@@ -921,7 +906,6 @@ L’Énim gère l’ensemble de la protection sociale des marins (retraite, mala
 En 2024, les objectifs de la COG pour les différentes dépenses de fonctionnement de l’Énim ont été atteints, à l’exception des dépenses de personnel du fait des revalorisations intervenues en cours d’année. Au total, cela conduit à une dépense exécutée légèrement inférieure aux objectifs.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 <!-- tableau id=p042-t106 pages=42 -->
 - **Titre** : Tableau n° 13 :  dépenses de fonctionnement de l’Énim 2019-2024 (en M€)
@@ -992,7 +976,6 @@ L’évolution de la trésorerie de la branche vieillesse de l’Énim depuis 20
 Le niveau final du fonds de roulement de l’Énim au 31 décembre 2023 s’établissait à 194,76 M€ et serait plus faible de 32 M€ au 31 décembre 2024. Cette diminution s’explique notamment par les prélèvements opérés en 2024 (prélèvement exceptionnel de 27,7 M€ prévu dans le PAP 2025 et surgel de 12,85 M€ au titre du programme 197).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 En l’absence de justification liée à l’augmentation des montants exonérés depuis le transfert à l’Acoss, le paiement par l’État du solde des exonérations pour concurrence internationale de 2023 sur l’exercice 2025 (29,6 M€) est gelé. Le non-versement du solde des exonérations pourrait avoir pour conséquence une rupture de paiement pour l’Énim en 2025, en l’absence de mesure correctrice, compte tenu des prélèvements opérés sur la trésorerie de la branche vieillesse en 2024. Compte tenu du niveau de trésorerie de la branche vieillesse, l’impasse de trésorerie de l’Énim en 2025 devrait être de 11,88 M€.
 
@@ -1038,7 +1021,6 @@ La mission, malgré l’élargissement de son périmètre en 2024, ne recouvre p
 [^25]: 25 Le montant mensuel de pension spéciale (hors bonifications pour enfants) était en moyenne de 191 € et en médiane de 140 € en 2021. 26 Les régimes de retraite des IEG et de la Banque de France notamment ne bénéficient pas de crédits budgétaires.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 ###### Schéma n° 1 : présentation globale des moyens consacrés par l’État aux régimes de retraite en 2024 (en M€) (voir l’annexe n° 3)
 
@@ -1081,7 +1063,6 @@ Champ : évolution à périmètre courant. Source : Cour des comptes à partir d
 ## Annexes
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques dans le champ de la mission
 
@@ -1113,7 +1094,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 <!-- p. 53 -->
 

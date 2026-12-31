@@ -30,7 +30,6 @@ errata: []
 # 2020
 
 <!-- p. 2 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 2 -->
 
 ## Mission Action et transformation publiques
 
@@ -49,7 +48,6 @@ Source : Chorus, traitement Cour des comptes
 [^1]: 1 Le programme 351 met les crédits à disposition des projets lauréats du FAIRH par décret de transfert et décret de virement (4,8 M€ en 2020). Ce graphique ne comprend pas les dépenses de personnel au titre des programmes 349 et 352, qui recourent également à des décrets de transfert et de virement pour financer les dépenses de personnel des projets qu’ils soutiennent.
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 3 -->
 
 ###### Graphique n° 2 : LFI et exécution 2018-2020 (AE, M€)2
 
@@ -62,7 +60,6 @@ Source : Chorus, traitement Cour des comptes
 [^2]: 2 L’exécution ne comprend pas la consommation de crédits sous forme de décret de transfert et décret de virement et elle est entendue hors fonds de concours. 3 L’exécution ne comprend pas la consommation de crédits sous forme de décret de transfert et décret de virement et elle est entendue hors fonds de concours.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 5 -->
 
 ## Synthèse
 
@@ -77,7 +74,6 @@ La mission a connu, depuis sa création, de nombreuses évolutions. Les programm
 Les critères d’éligibilité au Fonds pour la transformation de l’action publique (FTAP), porté par le programme 349, ont également connu de nouvelles évolutions en 2021. Ainsi, le critère du niveau d’économies générées par le projet candidat a été assoupli, attestant d’une réduction du degré d’ambition du FTAP à cet égard. En outre, les seuils d’éligibilité des projets candidats au FTAP ont été réduits, afin de pouvoir sélectionner des projets de plus faible envergure, susceptibles d’être mis en œuvre plus rapidement.
 
 <!-- p. 6 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 6 -->
 
 ##### Une budgétisation particulièrement optimiste
 
@@ -94,7 +90,6 @@ Seuls 21,3 % des AE et 23,7 % des CP ouverts en LFI pour 2020 et reportés de 20
 [^4]: 4 Ces chiffres sont entendus hors fonds de concours.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 7 -->
 
 La situation sanitaire a eu des effets de deux ordres sur les trajectoires de décaissement des programmes. Elle a fait prendre du retard aux procédures de désignation des nouveaux lauréats qui a conduit à une montée en charge plus lente qu’attendue des projets déjà sélectionnés les années précédentes. Ainsi, les projets liés à la réforme de l’organisation territoriale de l’État soutenus par le FAIRH ont été reportés à 2021. Les rénovations, constructions et reconstructions soutenues dans le cadre du programme 348 ont également pris du retard : certains travaux ont dû s’interrompre, des études préalables au début de plusieurs chantiers ont été repoussées et un délai supplémentaire a été laissé aux entreprises dans la plupart des projets qui étaient en phase de consultation.
 
@@ -109,7 +104,6 @@ Comme en 2019, tous les projets soumis au comité de sélection du FAIRH en 2020
 [^5]: 5 Le FAIRH fonctionne selon une logique « au fil de l’eau » où les dossiers sont examinés dès leur réception et les porteurs de projets, avant de déposer, ont le plus souvent des échanges avec la DGAFP afin de s’assurer qu’ils répondent aux exigences du fonds.
 
 <!-- p. 8 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 8 -->
 
 ##### Deux programmes qui gagneraient à être absorbés par d’autres programmes poursuivant des objectifs similaires
 
@@ -120,7 +114,6 @@ Le programme 352, ainsi que la Cour le relevait déjà l’an passé, gagnerait 
 [^6]: 6 Le programme 148 porte trois fonds : le fonds d’innovation RH (FIRH), le fonds interministériel pour l’amélioration des conditions de travail (FIACT) et le fonds en faveur de l’égalité professionnelle (FEP). 7 À l’exception des dépenses liées aux Entrepreneurs d’intérêt général, précédemment financées dans le cadre du programme d’investissements d’avenir.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 9 -->
 
 # RECOMMANDATIONS
 
@@ -129,7 +122,6 @@ Le programme 352, ainsi que la Cour le relevait déjà l’an passé, gagnerait 
 Recommandation n°2 (DINUM) : Rattacher les actions portées par le programme 352 Fonds d’accélération des startups d’État au programme 129 Coordination du travail gouvernemental (recommandation nouvelle).
 
 <!-- p. 10 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 10 -->
 
 ## Sommaire
 
@@ -144,7 +136,6 @@ Introduction ...................................................................
 2.1 Programme 348 – Rénovation des cités administratives et autres sites domaniaux multi-occupants .............................. 28 2.2 Programme 349 – Fonds pour la transformation de l’action publique ................................................................................ 34 2.3 Programme 351 – Fonds d’accompagnement interministériel Ressources humaines (FAIRH) ............................................ 43 2.4 Programme 352 – Fonds pour l’accélération du financement des start-up d’État (FAST) ................................................... 47
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 11 -->
 
 ## Introduction
 
@@ -159,7 +150,6 @@ Composée, lors de sa création par la loi de finances initiale (LFI) pour 2018,
 [^8]: 8 Annexe au projet de loi de finances pour 2019 Grand plan d’investissement. 9 Il s’agit des programmes 348 et 349. 10 Exposé des motifs de l’article 55 du projet de loi de finances n°3360 pour 2021.
 
 <!-- p. 12 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 12 -->
 
 Le programme 348 – Rénovation des cités administratives11 et autres sites domaniaux multi-occupants, créé en 2018 et porté par la direction de l’immobilier de l’État (DIE) a pour objectif « d’accélérer la transition énergétique du parc immobilier de l’État»12. Doté d’une enveloppe pluriannuelle limitative de 1 Md€, ce programme permet de financer intégralement les coûts des études techniques, des opérations de restructuration immobilière, d’acquisition ou de construction de bâtiments neufs, ainsi que des travaux.
 
@@ -168,7 +158,6 @@ Le programme 349 – Fonds pour la transformation de l’action publique, créé
 [^11]: 11 L’instruction n° 07-035-D8 du 19 janvier 2007 de la direction générale de la comptabilité publique définit la notion de cité administrative comme « un ensemble immobilier où sont logés au moins trois services administratifs, cette condition devant s’apprécier au regard de départements ministériels différents. » 12 Projet annuel de performance 2019 de la mission Action et transformation publiques. 13 Rapport annuel de performance 2018 de la mission Action et transformation publiques. 14 Un amendement gouvernemental dans le cadre des débats sur le PLF pour 2021 a retiré 10 M€ à ce programme en AE et en CP, afin de contribuer au financement du développement de l’apprentissage dans la fonction publique d’État. Un prélèvement de 5 M€ en AE était également intervenu par voie d’amendement parlementaire dans le cadre des débats sur le PLF pour 2019. Ces prélèvements pourraient avoir pour effet de minorer l’enveloppe totale du FTAP pour la porter à 685 M€. 15 Circulaire du 12 juin 2019 relative à la mise en œuvre de la réforme de l’organisation territoriale de l’État. 16 0,4 M€ par préfecture de région sauf pour la Corse, la Réunion, la Guadeloupe, la Guyane, la Martinique et Mayotte qui ont chacune bénéficié de 0,2 M€.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 13 -->
 
 Le programme 351 – Fonds d’accompagnement interministériel ressources humaines, créé en 2019 a pour responsable la directrice générale de l’administration et de la fonction publique (DGAFP). Sa création a été annoncée lors du Comité interministériel de la transformation publique du 29 octobre 201817. Il permet de financer « des dispositifs de formation, de valorisation ou d’acquisition des compétences ainsi que des indemnités versées aux agents pour faciliter les mobilités ou les départs hors de la fonction publique »18. Les projets soutenus par le fonds d’accompagnement interministériel ressources humaines (FAIRH) doivent s’articuler avec les enjeux de transformation ministérielle, ils doivent être cofinancés par les porteurs et ils sont également évalués sur leur impact sur les effectifs et la masse salariale.
 
@@ -181,12 +170,10 @@ Cependant, sous l’effet de la crise sanitaire et notamment des mesures de rest
 [^17]: 17 Conclusions du CITP du 29 octobre 2018. 18 Projet annuel de performance 2020 de la mission Action et transformation publiques. 19 Présentation du FAST sur le site blog.beta.gouv.fr.
 
 <!-- p. 14 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 14 -->
 
 [^20]: 20 Ces chiffres sont entendus hors fonds de concours.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 15 -->
 
 # 1 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
@@ -201,7 +188,6 @@ Source : Chorus, traitement Cour des comptes
 [^21]: 21 Arrêtés de report du 22 janvier 2020, du 6 février 2020 et du 12 février 2020.
 
 <!-- p. 16 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 16 -->
 
 Après la création, en 2019, de deux nouveaux programmes, le programme 351 - Fonds d’accompagnement interministériel ressources humaines et le programme 352 - Fonds pour l’accélération du financement des start-up d’État, la maquette de la mission est demeurée la même en 2020. Les programmes 348 et 349 entrent dans leur troisième année d’existence et les programmes 351 et 352 dans leur deuxième année. Pour autant, en dépit d’une montée en charge prévisible, les hypothèses sous-jacentes sur lesquelles a été bâtie la prévision 2020 apparaissent volontaristes, voire décorrélées des besoins anticipés des projets lauréats.
 
@@ -216,7 +202,6 @@ De plus, le programme 352 a vu son périmètre s’élargir progressivement. D�
 [^22]: 22 Loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020. 23 Présentation du programme Entrepreneurs d’intérêt général sur le site internet http://entrepreneur-interet-general.etalab.gouv.fr. 24 Selon le PAP 2021 du programme, le programme 352 permet désormais de financer le recours à des designers d’intérêt général (DIG) ainsi qu’à divers experts numériques.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 17 -->
 
 Le programme 352 a, en outre, depuis sa création, une appellation inadéquate, qui ne traduit pas la réalité du contenu des actions qu’il finance. Il avait en effet été nommé Fonds pour l’accélération du financement des start-up d’État (FAST) alors même que les dépenses engagées au titre du FAST ont toujours été minoritaires au sein du programme27. Cette dénomination est devenue encore plus inadaptée depuis l’intégration de l’initiative EIG au sein du programme, ce qui a amené à son changement de nom en LFI pour 2021 au profit de l’appellation Innovation et transformation numériques.
 
@@ -231,7 +216,6 @@ Les crédits de paiement disponibles en 2020 au titre des programmes 348 et 349 
 [^25]: 25 Cahiers des charges des différents appels à projets du FAST. 26 Cahier des charges de l’appel à projets n°6 du FAST. 27 Moins de 5 % des AE et des CP consommés en 2019 ont financé des projets sélectionnés par le FAST et, en 2020, les projets FAST représentent à peine 22 % du total des CP consommés par le programme.
 
 <!-- p. 18 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 18 -->
 
 La programmation budgétaire de la mission en LFI pour 2020, à l’image de celle de 2019, repose sur l’hypothèse d’une montée en charge rapide des programmes, et en particulier des programmes 348 et 349.
 
@@ -246,7 +230,6 @@ Concernant le programme 349, la direction du Budget avait estimé que les besoin
 [^28]: 28 20 projets ont été retenus par la CNIP entre fin novembre 2018 et mi-février 2019, 13 projets ont été sélectionnés en mai 2019 et 6 projets en juillet. Ces six derniers projets lauréats ont bénéficié de l’inéligibilité d’un projet qui avait été présélectionné. 29 Examen préalable des documents prévisionnels de gestion valant avis sur le programme 348, CBCM des ministères économiques et financiers, 21 février 2020.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 19 -->
 
 Ainsi, il apparaît que les CP ouverts au titre du programme 349 étaient supérieurs aux besoins prévisionnels a minima de 35 M€.
 
@@ -255,7 +238,6 @@ La Cour relève également que le niveau des crédits de titre 2 dont bénéfici
 [^30]: 30 Pour rappel, l’année de leur sélection, les lauréats 2019 n’ont consommé que 2,1 M€ de crédits de paiement. Même si l’ambition du FTAP était de procéder aux sélections des lauréats plus tôt dans l’année, il était certain que le besoin en CP des lauréats 2020 demeurerait très modeste. 31 Article 12 de la LOLF.
 
 <!-- p. 20 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 20 -->
 
 Enfin, si les CBCM concernés ont tous émis des avis favorables en termes de soutenabilité des différents programmes, le CBCM des ministères économiques et financiers a toutefois constaté que les reports demandés de 2019 vers 2020 au titre du programme 352 « conduisaient à recréer un déséquilibre entre les engagements et les crédits de paiement disponibles pour les couvrir […] La différence de 5 M€ entre les ouvertures d’AE et de CP lors de la création du programme n’a été compensée qu’à hauteur de 3,13 M€ à ce stade »32
 
@@ -272,7 +254,6 @@ En définitive, la Cour appelle de nouveau l’attention des responsables des pr
 [^32]: 32 Examen préalable des documents prévisionnels de gestion valant avis sur le programme 352, CBCM des ministères économiques et financiers, 7 février 2020. 33 Dossier de presse du 2ème comité interministériel de la transformation publique (29 octobre 2018).
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 21 -->
 
 ### 1.2 Une sous-consommation significative et des difficultés de gestion qui demeurent
 
@@ -287,7 +268,6 @@ Source : Chorus, traitement Cour des comptes
 [^34]: 34 Ces chiffres sont entendus hors fonds de concours.
 
 <!-- p. 22 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 22 -->
 
 Cette annulation significative de crédits de paiement en LFR s’explique par trois motifs principaux : l’existence d’une surbudgétisation en LFI de plus de 100 M€, le fonctionnement de la mission sous forme d’appels à projets induisant des délais de sélection ainsi que des trajectoires de consommation de crédits difficiles à anticiper et la crise sanitaire.
 
@@ -302,7 +282,6 @@ Le FAST a quant à lui permis de cofinancer le déploiement national du projet S
 Tout d’abord, les processus de sélection des nouveaux lauréats ont été décalés. Le processus de sélection des lauréats de la 1ère session 2020 du FTAP a pris deux mois de plus que prévu compte-tenu de l’impossibilité de tenir les auditions des porteurs de projets à la mi-mars du fait du confinement. Le report des auditions au 17 avril a entraîné un report de la date du comité de pilotage, qui s’est tenu le 9 juin 2020, soit deux mois après la date initialement prévue. La date limite de dépôt des candidatures au titre de la 2ème session 2020 du FTAP a également été décalée du 5 juin au 31 juillet, pour laisser plus de temps aux porteurs de projets, compte tenu du contexte, pour se faire connaître. Ce décalage a entraîné un glissement d’un mois de la date de sélection des lauréats, au 6 octobre 2020 au lieu du début du mois de septembre.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 23 -->
 
 La crise sanitaire s’est également traduite par une montée en puissance bien plus lente qu’anticipée des projets lauréats des années précédentes. Le FAIRH finance plusieurs projets liés à la réforme de l’organisation territoriale de l’État, parmi lesquels la mise en place de secrétariats généraux communs aux préfectures de département et aux directions départementales interministérielles (DDI) ou bien encore la mise en place des directions régionales de l’économie, de l’emploi, du travail et des solidarités. Or, ces deux réformes, qui devaient initialement voir le jour en 2020, ont été respectivement décalées au 1er janvier et au 1er avril 2021. Les dépenses liées à la mise en œuvre opérationnelle de ces réformes, qui auraient dû faire l’objet en 2020 d’un financement au titre du FAIRH, ne se matérialiseront donc qu’en 2021.
 
@@ -311,7 +290,6 @@ La crise sanitaire s’est également traduite par une montée en puissance bien
 Source : Chorus, traitement Cour des comptes
 
 <!-- p. 24 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 24 -->
 
 Les projets de rénovation ou de reconstruction des 39 cités administratives lauréates du programme 348 ont également pris du retard sous l’effet du contexte sanitaire. Ainsi, les travaux en cours au sein de la cité administrative de Rouen ont dû s’interrompre durant le premier confinement. Certaines études préalables35 au début des travaux dans plusieurs cités administratives ont dû être repoussées car elles nécessitaient que le prestataire se déplace physiquement sur le site. Les projets au stade de la consultation des entreprises ont, de manière générale, souhaité laisser plus de temps aux soumissionnaires pour se faire connaître, ce qui a également entraîné un glissement calendaire. À ce stade, la DIE constate un retard d’environ trois mois dans la signature des différents marchés, certaines maîtrises d’ouvrage jugeant crédible un rattrapage de ce retard, d’autres non.
 
@@ -326,7 +304,6 @@ Le financement des dépenses de personnel est accordé « de manière exceptionn
 [^35]: 35 Ces études consistent notamment en des fouilles archéologiques, et en des diagnostics divers (structure, potentiel photovoltaïque, amiante…). 36 Cahier des charges du FTAP. 37 27 % des CP consommés au titre du programme 352 en 2020 ont servi à financer des dépenses de personnel. 38 En LFI pour 2020, 80% des AE et des CP ouverts au titre du programme 351 étaient des crédits de titre 2.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 25 -->
 
 Les responsables du FAIRH ont fait le choix de financer les dépenses hors titre 2 des lauréats du fonds de la même manière, grâce au recours exclusif aux décrets de transfert et aux décrets de virement. 4,4 M€ ont ainsi été transférés en 2020 vers les programmes supports des projets lauréats au titre des dépenses hors titre 2. Le FAIRH ne consomme ainsi directement aucun crédit.
 
@@ -337,7 +314,6 @@ En outre, le programme 351 a de nouveau été amené à contourner cette règle 
 [^39]: 39 En application de l’article 12 de la LOLF, lorsqu’un projet est porté par un programme ne relevant pas du même ministère que le programme portant les crédits, un décret de transfert est pratiqué. Lorsqu’un projet est porté par un programme du même ministère, un décret de virement est réalisé. 40 Article 12 de la LOLF. 41 Le programme 351 disposait de 40 M€ de crédits de titre 2 ouverts en LFI pour 2020 et de 10 M€ de crédits hors titre 2. Par conséquent, le montant total de crédits pouvant faire l’objet d’un décret de virement s’établissait à 0,8 M€ pour les dépenses de T2 et de 0,2 M€ pour les dépenses hors titre 2, soit 2% des montants totaux ouverts.
 
 <!-- p. 26 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 26 -->
 
 Cette difficulté cessera néanmoins de se poser pour les projets portés par la DGFiP à compter de 2021. En effet, le remaniement ministériel de juillet 2020 a entraîné la création d’un ministère de la transformation et de la fonction publiques, auquel sont rattachées la DITP, nouveau responsable du programme 349, et la DGAFP, responsable du programme 351. Ces deux directions relevaient jusque-là du périmètre des ministères économiques et financiers. Ce changement de périmètre permettra à ces deux programmes de financer les projets portés par la DGFiP par le biais de décrets de transfert, non plafonnés, et non plus de décrets de virement – car la DGFiP relève toujours du ministère de l’économie, des finances et de la relance. Cependant, de nouvelles difficultés de gestion risquent de se poser pour les futurs lauréats de ces fonds qui relèveront du périmètre du ministère de la transformation et de la fonction publiques.
 
@@ -350,7 +326,6 @@ La Cour suggère, dans le prolongement de ce rapprochement, que le FAIRH, s’il
 [^42]: 42 Tamponné n°27 du 16 novembre 2020 et tamponné n°28 du 24 novembre 2020. 43 Le programme 148 était quant à lui rattaché à la mission Gestion des finances publiques et des ressources humaines, devenue depuis la LFI pour 2021 mission Gestion des finances publiques afin de prendre en compte la sortie du programme 148.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 27 -->
 
 Cette solution permettrait également une meilleure articulation entre le FAIRH et les autres fonds portés par le programme 148. Le programme 148 porte en effet trois fonds, le fonds d’innovation RH (FIRH), le fonds interministériel pour l’amélioration des conditions de travail (FIACT) et le fonds en faveur de l’égalité professionnelle (FEP). Des recoupements existant nécessairement entre ces différents fonds, il semble opportun qu’ils relèvent d’une gouvernance et d’un programme budgétaire communs.
 
@@ -363,7 +338,6 @@ Recommandation n°2 (DINUM) : Rattacher les actions portées par le programme 35
 [^44]: 44 En 2021, le programme 148 a été doté de 224,4 M€ en CP, soit 5,4 fois plus que le programme 351 (41,3 M€). 45 À l’exception du dispositif des entrepreneurs d’intérêt général (EIG) qui étaient financés dans le cadre du programme d’investissements d’avenir. 46 Mission Action et transformation publiques – Note d’analyse de l’exécution budgétaire 2019, avril 2020, Cour des comptes.
 
 <!-- p. 28 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 28 -->
 
 # 2 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -378,7 +352,6 @@ Les AE ouvertes en LFI pour 2020 (80 M€) représentaient moins de 9 % du total
 [^47]: 47 Il s’agit des crédits budgétaires ouverts en LFI pour 2020, des crédits reportés de l’exercice 2019 vers l’exercice 2020 et des virements opérés en provenance d’autres programmes pour abonder le programme 348.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 29 -->
 
 Au vu des crédits réellement disponibles au titre du programme, la sous-exécution apparaît donc particulièrement importante. Seules 18 % des AE et 17 % des CP disponibles ont ainsi été consommés.
 
@@ -389,7 +362,6 @@ L’objectif du programme 348 demeure de parvenir à un engagement de l’ensemb
 [^48]: 48 Décret n°2020-1016 du 7 août 2020 portant virement de crédits. 49 Mission Action et transformation publiques – Note d’analyse de l’exécution budgétaire 2019, avril 2020, Cour des comptes.
 
 <!-- p. 30 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 30 -->
 
 ###### Graphique n° 8 : État de la consommation des AE depuis le lancement du programme
 
@@ -402,7 +374,6 @@ Dans l’hypothèse où cet objectif ne serait pas atteint en 2022, la DIE pourr
 [^50]: 50 La LFI pour 2021 ne prévoit pas d’ouverture d’AE au titre du programme mais repose sur l’hypothèse d’un report intégral des AE non consommées au titre de l’exercice 2020 soit 735,2 M€.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 31 -->
 
 ###### La nouvelle cité administrative lilloise
 
@@ -425,7 +396,6 @@ Actuellement, le projet en est à la phase de consultation des candidats potenti
 Les retards pris en 2020 par le programme, sous l’effet d’une phase de contractualisation plus lente que prévue et de la crise sanitaire, amènent les dépenses de travaux, qui sont pourtant le cœur du programme, à demeurer, comme en 2019, minoritaires.
 
 <!-- p. 32 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 32 -->
 
 ###### Graphique n° 9 : Ventilation des autorisations d’engagement consommées en 2020 par type de dépenses
 
@@ -434,7 +404,6 @@ Source : DIE, traitement Cour des comptes
 Les dépenses de travaux ne représentent en 2020 que 35 % des AE et 41 % des CP consommés (57,9 M€ en AE et 14,4 M€ en CP). Les crédits engagés au titre de l’action Travaux et gros entretien à la charge du propriétaire ont principalement été couvert le démarrage des travaux des cités de Bordeaux et de Colmar. Selon les prévisions de la DIE, les travaux ne devraient constituer la majorité des dépenses du programme qu’en 2022 où leur coût représenterait près de 68 % des dépenses annuelles du programme et près des trois quarts des CP ouverts chaque année au titre du programme, au cours des exercices 2023 et suivants.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 33 -->
 
 ###### Graphique n° 10 : Ventilation des crédits de paiement consommés en 2020 par type de dépenses
 
@@ -443,7 +412,6 @@ Source : DIE, traitement Cour des comptes
 En 2020, ce sont encore les dépenses liées aux études ainsi que celles liées aux acquisitions qui ont mobilisé l’essentiel des crédits du programme. Ainsi, les crédits engagés au titre des études (10,2 M€ en AE et 7,1 M€ en CP) ont principalement couvert la partie conception des marchés globaux de performance, notamment pour le projet de Colmar ainsi que des dépenses liées à la rémunération des assistances à maîtrise d’ouvrage et des études et expertises préalables au démarrage de travaux, en particulier des diagnostics amiante. Les dépenses dites d’acquisition et de construction (97,6 M€ en AE et 13,4 M€ en CP) ont quant à elles principalement porté sur les acquisitions foncières et immobilières dans le cadre des projets de Lyon et de Toulon ainsi que sur les frais liés au démarrage attendu des travaux de la nouvelle cité d’Amiens.
 
 <!-- p. 34 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 34 -->
 
 ### 2.2 Programme 349 – Fonds pour la transformation de l’action publique
 
@@ -460,7 +428,6 @@ En 2018, deux appels à projets ont permis d’allouer une enveloppe de 165,9 M�
 [^51]: 51 Il s’agit de la somme des crédits budgétaires ouverts en LFI pour 2020 ainsi que des reports de crédits de l’exercice 2019 vers l’exercice 2020. 52 Il s’agit de la somme des crédits budgétaires consommés ainsi que des dépenses intervenues sous forme de décrets de transfert ou de virement, aux fins de financement des dépenses de personnel des projets lauréats. 53 Montant consolidé tenant compte de l’abandon de trois projets lauréats (France Connect, France Cloud et Padotems) et des sommes mises à disposition dans le cadre de l’enveloppe déconcentrée.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 35 -->
 
 ###### Graphique n° 12 : Thématiques des projets lauréats 2020
 
@@ -471,7 +438,6 @@ Ce format en deux sessions a été repris pour l’année 2020, avec une premiè
 [^54]: 54 Un amendement parlementaire dans le cadre des débats sur le PLF pour 2021 a retiré 10 M€ à ce programme en AE et en CP, afin de contribuer au financement du développement de l’apprentissage dans la fonction publique d’État. Un prélèvement de 5 M€ en AE était également intervenu par voie d’amendement parlementaire dans le cadre des débats sur le PLF pour 2019, ramenant le niveau de crédits pouvant être engagé par le FTAP à 685 M€.
 
 <!-- p. 36 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 36 -->
 
 L’année 2021 sera donc essentiellement consacrée au suivi et à l’accompagnement des lauréats déjà sélectionnés. La DITP veillera en particulier à ce que les lauréats respectent le calendrier sur lequel ils se sont engagés. Le suivi de l’atteinte des objectifs d’impact des projets sur les conditions de travail des agents et sur la qualité des relations avec les usagers devra également monter en puissance. Enfin, du point de vue quantitatif, la Cour souligne la nécessité de suivre l’atteinte par les projets de leur cible d’économies.
 
@@ -484,7 +450,6 @@ La DITP s’est dotée d’une équipe pour assurer le suivi du FTAP. Celle-ci e
 [^55]: 55 Ces montants incluent l’enveloppe déconcentrée mise à disposition des préfets de région pour financer des projets territoriaux liés à la réforme de l’organisation territoriale de l’État.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 37 -->
 
 FTAP repose, pour les projets portés par les administrations centrales56, sur une mise à disposition annuelle des AE et des CP et sur une consommation des crédits après certification du service fait, ce qui tend à multiplier les opérations lorsque la plupart des projets ont démarré et sont en phase de montée en charge.
 
@@ -499,7 +464,6 @@ Confirmant la tendance observée en 201962, l’année 2020 est marquée par une
 [^56]: 56 Pour les projets portés par les opérateurs, les modalités sont simplifiées : les AE sont mises à disposition en intégralité à la signature du contrat et les CP sur une base annuelle. 57 10 projets lauréats portés par des acteurs locaux en 2019, contre 2 en 2018. 58 Au total, sur 65 candidatures reçues en 2020, seules 13 étaient portées par des acteurs locaux. 59 8 projets sur 35 relèvent de ce périmètre en 2020 (23% des lauréats) ; 18 projets (dont 15 portés par le ministère de l’action et des comptes publics) sur 62 relevaient déjà de ce périmètre en 2018 et 2019 (29% des lauréats). 60 Le ministère de la transformation et de la fonction publique ainsi que le ministère de la cohésion des territoires ne sont porteurs que d’un seul projet lauréat et les ministères de l’Agriculture, du Travail et des Armées de deux projets chacun. 61 C’est le cas par exemple du ministère des Affaires étrangères. 62 En 2019, 59% des projets avaient un impact direct sur la qualité de service aux usagers, contre 84% en 2018.
 
 <!-- p. 38 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 38 -->
 
 ###### Graphique n° 14 : Répartition des lauréats du FTAP par périmètre ministériel en 2020 (en nombre de projets)63
 
@@ -508,7 +472,6 @@ Source : DITP, traitement Cour des comptes
 [^63]: 63 Le nombre total de projets figurant dans le graphique est supérieur au nombre de projets lauréats, certains projets étant portés par plusieurs ministères et étant donc comptés plusieurs fois.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 39 -->
 
 #### 2.2.3 Un nouvel assouplissement des critères de sélection et un élargissement des candidatures éligibles pour permettre une montée en charge plus rapide
 
@@ -521,7 +484,6 @@ En outre, la très lente montée en charge du programme et la volonté de dispos
 [^64]: 64 Cahier des charges du 5ème appel à projets du FTAP. 65 Les seuils portent sur le coût global des projets. 66 Après un premier abaissement du seuil d’éligibilité des projets locaux de 500 000 € à 200 000 € en 2019, ce seuil a à nouveau été réduit à 150 000 € en 2020.
 
 <!-- p. 40 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 40 -->
 
 Trois lauréats du FTAP concentrent à eux seuls près d’un tiers
 
@@ -536,7 +498,6 @@ Le projet France Identité Numérique (46 M€ dont 27,7 M€ de subvention FTAP
 [^67]: 67 À titre de comparaison, en 2018, seuls deux projets (Intelligence Emploi et France Cloud) ont bénéficié d’une enveloppe supérieure à 20 M€ et en 2019, il n’y en avait qu’un seul (Prison expérimentale).
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 41 -->
 
 La Cour relève que l’objectif initial, lié au GPI, d’une extinction du programme en 2022 ne sera pas atteinte, du fait de cette montée en charge bien moins rapide qu’anticipé. 18 % des crédits de paiement du FTAP (128,1 M€) sont désormais positionnés en 2023 et au-delà.
 
@@ -553,7 +514,6 @@ La Cour note avec satisfaction deux évolutions intervenues dans la maquette de 
 [^68]: 68 Cf. PAP 2021 : « pourcentage de lauréats pour lesquels le contrat est signé au cours de leur année de sélection ».
 
 <!-- p. 42 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 42 -->
 
 La Cour note également une évolution pertinente de l’indicateur relatif à l’impact des projets. Ce dernier est à présent décliné en deux sous-indicateurs, l’un relatif à l’impact sur la qualité de service aux usagers et l’autre à l’impact sur la qualité de travail des agents69, qui permet d’apporter une information plus fine quant à la nature et aux effets des projets soutenus par le FTAP.
 
@@ -562,7 +522,6 @@ En revanche, la Cour réitère le constat de l’absence d’indicateur lié à 
 [^69]: 69 Cf. PAP 2021 : « part des projets ayant un impact direct sur la qualité de service aux usagers » et « part des projets ayant un impact direct sur la qualité de travail des agents ».
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 43 -->
 
 ### 2.3 Programme 351 – Fonds d’accompagnement interministériel Ressources humaines (FAIRH)
 
@@ -577,7 +536,6 @@ En 2020, le programme a soutenu ses projets lauréats à hauteur de 4,8 M€ en 
 Comme indiqué supra, un projet sur les treize, celui de la réorganisation du réseau de la DGFiP, n’a pu être financé par décret de virement du fait du plafonnement. Il a nécessité une annulation de crédits sur le programme 351 en LFR, compensée par une moindre annulation à due proportion sur le programme support du projet de la DGFiP, le programme 156, à hauteur de 2,04 M€.
 
 <!-- p. 44 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 44 -->
 
 #### 2.3.1 Un programme sans réelle valeur ajoutée
 
@@ -594,7 +552,6 @@ Comme en 2019, tous les projets soumis au comité de sélection du FAIRH en 2020
 [^70]: 70 Mission Action et transformation publiques – Note d’analyse de l’exécution budgétaire 2019, avril 2020, Cour des comptes.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 45 -->
 
 Il s’agit en effet :
 
@@ -617,7 +574,6 @@ La Cour se félicite de l’ajout d’un indicateur d’impact permettant de s�
 [^71]: 71 Création des secrétariats généraux communs aux préfectures de département et aux DDI, réforme des services de développement économique au sein des DIRECCTE. 72 Restructuration de l’Office national d’information sur les enseignements et les professions (ONISEP), restructuration de l’Institut français du cheval et de l’équitation, transformation de la Réunion des musées nationaux – Grand Palais notamment. 73 Nouveau réseau de proximité des finances publiques (DGFiP), réorganisation de la direction générale des entreprises. 74 Voir annexe n°4 pour plus de précisions.
 
 <!-- p. 46 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 46 -->
 
 <!-- tableau id=p046-t206 pages=46 -->
 - **Titre** : Tableau n° 1 : Objectifs et indicateurs de performance retenus au titre du PAP 2021
@@ -631,7 +587,6 @@ La Cour se félicite de l’ajout d’un indicateur d’impact permettant de s�
 Un nouveau sous-indicateur visant à mesurer le taux de consommation effective des plafonds de cofinancement alloués est venu compléter le sous-indicateur portant sur le délai d’instruction des projets. Ce nouvel indicateur a, selon la DGAP, vocation à apprécier l’état d’avancement du projet sur une année.
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 47 -->
 
 ### 2.4 Programme 352 – Fonds pour l’accélération du financement des start-up d’État (FAST)
 
@@ -642,7 +597,6 @@ Source : Chorus, traitement Cour des comptes
 Le programme 352 disposait, en 2020, de 16,6 M€ d’AE disponibles et de 16,4 M€ de CP. Ce chiffre inclut les reports de crédits de 2019 vers 2020 ainsi que les crédits issus de fonds de concours. La sous-exécution constatée au cours de l’année a amené à une annulation de 1,5 M€ en CP en LFR. Il est à noter qu’en complément des 6,2 M€ de crédits budgétaires et issus de fonds de concours consommés au titre du programme et retracés dans le graphique ci-dessus, 1,45 M€ de crédits de titre 2 ont été transférés sur huit programmes budgétaires pour financer le recours à des entrepreneurs d’intérêt général ou à d’autres dispositifs de soutien à l’emploi portés par le programme. Ils sont retracés dans le graphique ci-dessus dans la rubrique Dépenses de T2 sous forme de décrets de transfert et de virement. En effet, le programme 352 ne portant pas d’emploi, il ne lui est pas possible d’utiliser directement ces crédits, qui doivent donc faire l’objet de décrets de transfert ou de virement à destination des programmes budgétaires supports des administrations accueillant ces profils.
 
 <!-- p. 48 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 48 -->
 
 #### 2.4.1 Un programme dont la très large majorité des dépenses ne concerne pas l’accélération des start-ups d’État
 
@@ -657,7 +611,6 @@ La Cour relève également que ce programme semble avoir été, dans un contexte
 [^75]: 75 Chiffres hors fonds de concours mais incluant les décrets de transfert liés à la prise en charge des dépenses de personnel des dispositifs Entrepreneurs d’intérêt général (EIG), Designers d’intérêt général (DIG) et Commando UX.
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 49 -->
 
 Conduite et pilotage des politiques de l’écologie, du développement et de la mobilité durables.
 
@@ -674,7 +627,6 @@ La maquette du programme 352 n’ayant pas évolué, la Cour réitère le consta
 [^76]: 76 Voir annexe n°4 pour plus de précisions.
 
 <!-- p. 50 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 50 -->
 
 #### Annexe n° 1 : Liste des projets lauréats du FTAP
 
@@ -689,7 +641,6 @@ Agriculture – Transition écologique : Le projet Refonte des systèmes d’inf
 Économie et finances : Plan 2020-2022 pour les achats de l’État est un projet visant à mettre en œuvre un plan global de transformation de la fonction achat de l’État. Recouvrement Optimisé des Créances du Secteur public est une application offrant aux usagers une vision complète de leur situation au regard du recouvrement forcé des différents types de créances de la sphère publique. Initiative interministérielle pilotée par la Douane, le Point de contact unique aux frontières est une plateforme numérique via laquelle les acteurs de la chaîne logistique peuvent assurer l’ensemble des formalités aux frontières. Refonte du Fichier des Comptes Bancaires et Assimilés est un projet de modernisation et de fiabilisation du fichier. Enfin, la Douane modernise le data center de son site d’hébergement toulousain dans l’optique, à horizon 2023, de répondre aux normes techniques et environnementales afin de transférer certaines activités de Paris vers la province.
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 51 -->
 
 Enseignement supérieur – Travail : Porté par le CNRS, le projet User first vise à faciliter le travail au sein des laboratoires de recherche en fournissant un ensemble d’outils numériques (accès aux données de pilotage ou cahier de laboratoire électronique par exemple). Support coopératif renforcé d’agents digitaux est un projet visant à améliorer le partage de solutions aux problèmes rencontrés par les universités. Proposé sur les territoires guadeloupéens et martiniquais, le projet Mettre fin aux handicaps liés à l’insularité a pour ambition de développer et d’améliorer la qualité l’offre de cours à distance et d’outils numériques à destination des étudiants. Enfin, dans l’optique de limiter les doubles saisies d’informations par les divers acteurs mobilisés, Portail de surveillance de l’exposition des travailleurs aux rayonnements ionisants est un portail unique de renseignement et de consultation des données sur la santé au travail.
 
@@ -700,21 +651,18 @@ Cinq problématiques se détachent parmi les 19 lauréats de cette seconde sessi
 Transition écologique : La Direction générale de l’aménagement, du logement et de la nature a développé un Référentiel d’occupation et d’usage des sols qui permet de diffuser les données relatives à l’artificialisation des sols pour permettre à l’Etat et aux territoires de lutter contre l’étalement urbain.  S’appuyant sur des techniques d’intelligence artificielle, le projet Contrôles automatisés visant à diminuer la circulation de véhicules polluants et à améliorer la qualité de l’air permet la mise en œuvre de contrôles et de verbalisations automatisés afin de sanctionner les véhicules circulant dans des voies et zones réservées aux transports en commun, taxis, covoiturage ou véhicules peu polluants. Le dispositif Trackdéchets est une plateforme de suivi des déchets dangereux, permettant à la Direction générale de la prévention et des risques de détecter des sites illicites de production de déchets. Le projet Forêt 4.0, qui s’inscrit dans le chantier de transformation numérique des métiers de l’ONF, permet aux agents forestiers d’avoir accès à une base de données et à un certain nombre d’autres outils numériques lors de leurs déplacements. L’IGN développe la technologie Lidar Haute Densité, qui améliore la qualité et la précision de ses cartographies en trois dimensions. Enfin, la Direction des affaires maritimes met en place un Portail « démarches-plaisance » qui permet aux plaisanciers d’effectuer leurs démarches de manière dématérialisée.
 
 <!-- p. 52 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 52 -->
 
 Insertion et protection sociale : L’Agence du travail d’intérêt général et de l’insertion professionnelle (ATIGIP) crée un système d’information, baptisé ATIGIP360°, permettant de visualiser en temps réel les offres de travaux et de formations proposées en établissement pénitentiaire. La préfecture et la Direction régionale des entreprises, de la concurrence, de la consommation, du travail et de l'emploi (DIRECCTE) d’Île-de-France ainsi que la Direction départementale de la cohésion sociale (DDCS) de Paris développent conjointement une plateforme numérique de Mutualisation, dématérialisation et informatisation des procédures visant la protection et l’emploi des enfants âgés de moins de seize ans dans le spectacle en Île de France, qui permet notamment de déposer en ligne les dossiers de demande d’autorisation d’emploi. Enfin, le projet Résorption-bidonvilles, également lauréat du FAST, est une plateforme de partage d’informations sur les bidonvilles, telles que leur localisation ou les actions qui y sont déployées. Elle est alimentée par les différentes parties prenantes : préfectures, DDCS, opérateurs.
 
 L’attractivité économique et culturelle : Le projet de création du Portail commun du recouvrement fiscal et social vise d’une part à offrir aux contribuables une interface unique de messagerie ainsi qu’un tableau de bord recensant l’ensemble de leurs paiements et déclarations, et d’autre part, à simplifier la collecte de l’ensemble des recettes par les administrations fiscales et sociales. La Plateforme d’assistance et d’orientation du guichet unique formalités permet aux entreprises de réaliser l’ensemble de leurs démarches administratives (création, cession, etc.) de manière dématérialisée. France Éducation international développe une Solution automatisée d’aide et d’assistance à la correction d’épreuves d’expression écrite en langue française, basée sur l’intelligence artificielle, qui permet d’assister les correcteurs dans l’évaluation du niveau d’expression écrite des candidats. Enfin, le projet de Sécurité économique augmentée consiste à intégrer l’intelligence artificielle dans les outils du Service de l’Information Stratégique et de la Sécurité Économique afin de mieux identifier les secteurs, technologies et entités stratégiques.
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 53 -->
 
 Sécurité : La Direction générale de la police nationale développe Geopol, un outil numérique de gestion du temps de travail pour la police nationale. La Direction générale de la gendarmerie nationale lance quant à elle un projet de fusion des deux régions de gendarmerie Haute et Basse Normandie.
 
 Coopération interministérielle : Le projet Design System de l’État consiste à mettre à disposition des services de communication des administrations un ensemble de canevas de pages web, formulaires et boutons afin d’harmoniser les sites internet de l’Etat. Porté par la région des Pays de la Loire, CAP 2030 regroupe un ensemble de 17 actions de modernisation de son administration, parmi lesquelles une dématérialisation de l’archivage et la mise en place d’un incubateur. Le projet Sciences comportementales et optimisation de l’action publique a pour ambition de promouvoir les sciences comportementales comme outil d’évaluation des politiques publiques, via le lancement d’une trentaine de partenariats entre l’équipe sciences comportementales de la DITP et d’autres administrations. Enfin, la Direction générale des collectivités locales met en place un Système d’information pour le pilotage et le suivi des Contrats de plan État-Régions.
 
 <!-- p. 54 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 54 -->
 
 #### Annexe n° 2 : Liste des projets lauréats 2020 du FAIRH
 
@@ -731,14 +679,12 @@ Atout France : L’opérateur de l’État en matière de tourisme s’est engag
 Office national d’information sur les enseignements et les professions (ONISEP) : Le transfert aux régions de certaines compétences jusqu’alors exercées par les délégations régionales de l’ONISEP, conséquence de la mise en œuvre de la « loi pour la liberté de choisir son avenir professionnel » du 5 septembre 2018, conduit à une redéfinition de leurs missions. Ce transfert de compétences entraîne une réorganisation en profondeur de l’ONISEP (se traduisant par des modifications voire des suppressions de postes) et l’instauration d’un protocole RH afin d’accompagner les personnels dans cette restructuration.
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 55 -->
 
 Météo France : L’opérateur est actuellement engagé dans un plan de transformation qui devrait notamment aboutir à un resserrement de ses implantations territoriales. Déjà lauréat en 2019, le projet avait reçu une première enveloppe ayant vocation à financer des mesures d’accompagnement individuel (bilans de compétence ou formations). L’enveloppe accordée en 2020 sert quant à elle à financer le volet indemnitaire de la restructuration.
 
 Voies Navigables de France (VNF) : Engagé dans une automatisation et une dématérialisation de ses systèmes, l’opérateur souhaite professionnaliser sa filière RH pour mieux accompagner les agents concernés par ces évolutions.
 
 <!-- p. 56 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 56 -->
 
 #### Annexe n° 3 : Liste des projets lauréats 2020 du FAST
 
@@ -757,7 +703,6 @@ Enfin, un projet a dû être abandonné. Il s’agit du projet Focus plus, port�
 Cet appel à projet a abouti à la sélection de 5 lauréats sur un total de 11 candidatures.
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 57 -->
 
 Trois projets sont en phase de construction. CarbuRe est une base de données sur laquelle les différents acteurs impliqués dans la production (opérateurs) et la gestion administrative (Direction générale de l’énergie et du climat, services douaniers) peuvent partager les données. La plateforme a ainsi pour ambition de permettre une gestion centralisée et sécurisée des flux physiques et administratifs de biocarburants. Potentiel est une plateforme de gestion commune des projets d’énergie renouvelable soutenus par les appels d’offres de l’Etats. L’ambition de ce projet est que les différents acteurs impliqués dans cette gestion – CRE, DGEC, DREAL, porteurs de projets – puissent échanger l’ensemble de leurs informations de manière dématérialisée. Enfin, Acceslibre est une plateforme permettant de collecter et diffuser les informations d’accessibilité pour les personnes handicapées des établissements recevant du public en France.
 
@@ -772,7 +717,6 @@ En phase de construction, Oz Ensemble est une plateforme d’addictologie démat
 Deux projets sont en phase d’accélération. Domi’Fa est un outil numérique s’adressant aux structures d’hébergement pour personnes sans domicile stable. Celles-ci peuvent instruire et valider des demandes par le biais de cette plateforme ainsi qu’enregistrer les passages de manière dématérialisée. MobiLIC est une version numérique du livret individuel de contrôle (LIC) sur lequel les salariés du secteur routier peuvent renseigner leur temps de travail.
 
 <!-- p. 58 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 58 -->
 
 Seul projet en phase de consolidation, Signaux faibles est un algorithme permettant à la Direction générale des entreprises de détecter les entreprises en difficulté via le croisement de données collectées par l’URSSAF, les Direccte ou encore la Banque de France.
 

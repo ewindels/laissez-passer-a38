@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2017
 
@@ -84,7 +83,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Transition énergétique
 
@@ -93,7 +91,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### TRANSITION ÉNERGÉTIQUE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Transition énergétique Mission PRÉSENTATION DU COMPTE PLF 2017 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -140,7 +137,6 @@ d) La compensation, en application de l'article L. 121-36 du même code, des cha
 e) La régularisation, mentionnée au premier alinéa de l'article L. 121-41 du même code, des dépenses du d du présent 2° ainsi que la charge ou le produit mentionné au second alinéa du même article L. 121-41 et induit par les dépenses du même d ;
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DU COMPTE Transition énergétique Mission 9 -->
 
 f) Des versements au profit du budget général correspondant aux montants des remboursements et dégrèvements au titre de la taxe intérieure sur la consommation finale d'électricité prévue à l'article 266 quinquies C du code des douanes ;
 
@@ -149,7 +145,6 @@ g) Des versements au profit de la Caisse des dépôts et consignations correspon
 h) Lorsqu'elles sont liées à l'implantation d'installations produisant de l'électricité à partir d'une source d'énergie renouvelable, les dépenses, mentionnées à l’article L. 311-10-2 du code de l’énergie, relatives à la réalisation d’études techniques de qualification des sites d'implantation sur lesquels portent les procédures de mise en concurrence mentionnées à l’article L. 311-10 du même code, ou celles relatives à l'organisation matérielle des consultations du public en lien avec la mise en œuvre de ces procédures, notamment s'agissant du choix des sites d'implantation ;
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Transition énergétique Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2017 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -169,7 +164,6 @@ h) Lorsqu'elles sont liées à l'implantation d'installations produisant de l'é
 (+ : excédent ;   - : charge)
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2017 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Transition énergétique Mission 11 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
@@ -195,7 +189,6 @@ Justification des recettes prévues pour 2017:
 - Le produit de la taxe intérieure sur la consommation de produits énergétiques (TICPE) revenant à l’État est évalué à 17 577 M€ pour l’année 2017 donc la fraction de TICPE qui abondera le compte d’affectation spéciale, équivalente à 7,72 % de ce produit, représentera 1 357 M€ en 2017.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Transition énergétique Mission RÉCAPITULATION DES CRÉDITS PLF 2017 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -215,7 +208,6 @@ Justification des recettes prévues pour 2017:
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2017 RÉCAPITULATION DES CRÉDITS Transition énergétique Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -229,7 +221,6 @@ Justification des recettes prévues pour 2017:
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 764 -->
 
 # Soutien à la transition énergétique
 
@@ -247,7 +238,6 @@ Justification des recettes prévues pour 2017:
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Soutien à la transition énergétique Programme n° 764 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -270,7 +260,6 @@ Dans certains cas, l’identification de zones propices au développement des En
 Concernant le gaz naturel, l’objectif fixé par la loi relative à la transition énergétique pour la croissance verte est de porter la part des énergies renouvelables à 10 % de la consommation à l’horizon 2030. Cet objectif passe notamment par un développement de l’injection du biométhane dans les réseaux de transport et de distribution de gaz naturel. Les travaux de préparation de la programmation pluriannuelle de l’énergie ont montré que l’atteinte de cet objectif nécessite l’injection annuelle d’environ 6,1 TWh de biométhane à l’horizon 2023. Les surcoûts supportés par les fournisseurs de gaz naturel au titre de l’achat du biométhane injecté donnent lieu à compensation via le programme 764, par référence au prix moyen constaté sur le marché de gros du gaz naturel, et prise en compte des coûts de gestion du dispositif.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2017 PROJET ANNUEL DE PERFORMANCES Soutien à la transition énergétique Programme n° 764 17 -->
 
 ### 2- Soutenir le développement des effacements de consommation
 
@@ -292,7 +281,6 @@ La loi relative à la transition énergétique pour la croissance verte a introd
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Soutien à la transition énergétique Programme n° 764 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -329,7 +317,6 @@ La cible 2017 est calculée à partir des objectifs de développement des énerg
 L’objectif défini par la loi relative à la transition énergétique pour la croissance verte d’atteindre, à horizon 2030, 10 % de renouvelables dans la consommation annuelle de gaz naturel passe notamment par un développement de l’injection du biométhane dans les réseaux de transport et de distribution de gaz naturel. Les travaux de préparation de la programmation pluriannuelle de l’énergie ont montré que l’atteinte de cet objectif nécessite l’injection annuelle d’environ 6,1 TWh de biométhane à l’horizon 2023.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien à la transition énergétique Programme n° 764 19 -->
 
 ### INDICATEUR 2.1 Volume de bio-méthane injecté
 
@@ -350,7 +337,6 @@ L’indicateur est calculé par la Commission de régulation de l’énergie en 
 L’injection de biométhane est une filière récente, connaissant une forte croissance. La poursuite de cette phase de montée en puissance conduit à prévoir une cible de 0,6 TWh de biométhane injecté pour l’année 2017, cible cohérente avec l’objectif d’injection à l’horizon 2023. Dans le cadre de sa délibération du 13 juillet 2016 relative à l’évaluation des charges de service public de l’énergie, et sur la base des prévisions d’achat des fournisseurs de gaz naturel, la CRE prévoit l’injection d’environ 0,6 TWh de biométhane en 2017.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Soutien à la transition énergétique Programme n° 764 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -379,7 +365,6 @@ L’injection de biométhane est une filière récente, connaissant une forte cr
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien à la transition énergétique Programme n° 764 21 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -406,7 +391,6 @@ L’injection de biométhane est une filière récente, connaissant une forte cr
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Soutien à la transition énergétique Programme n° 764 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 <!-- tableau id=p022-t237 pages=22 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -419,7 +403,6 @@ L’injection de biométhane est une filière récente, connaissant une forte cr
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Soutien à la transition énergétique Programme n° 764 23 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -435,7 +418,6 @@ L’injection de biométhane est une filière récente, connaissant une forte cr
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Soutien à la transition énergétique Programme n° 764 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -468,7 +450,6 @@ L’injection de biométhane est une filière récente, connaissant une forte cr
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Soutien à la transition énergétique Programme n° 764 25 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -511,7 +492,6 @@ Dans sa délibération du 13 juillet 2016, la Commission de régulation de l’�
 L’augmentation des charges liées aux énergies renouvelables en 2017 par rapport à 2016 s’élève à + 915 M€. En 2017, elles sont composées à 55 % par les charges de la filière photovoltaïque et à 27 % par celles de la filière éolienne. Cette augmentation s’explique principalement par l’augmentation des capacités installées. Les hypothèses de prix de marché en baisse par rapport aux prix utilisés pour la prévision 2016 dans la délibération d’octobre 2015 contribuent également à l'augmentation des charges.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Soutien à la transition énergétique Programme n° 764 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 <!-- tableau id=p026-t132 pages=26 -->
 | Charges (en M€) | Constatées en 2015 | Prévisionnelles pour 2016 | Prévisionnelles pour 2017 | Evol. sur 1 an | Evol. sur 2 ans |
@@ -549,7 +529,6 @@ L’identification de zones propices au développement des EnR en amont d’une 
 Cette action correspond au financement des appels d’offres prévus par l’article L271-4 du code de l’énergie visant à développer les capacités d’effacement de consommation électrique. Ces appels d’offres seront organisés à partir de 2018. Le montant est par conséquent nul pour 2017. Pour 2017, l’ancien dispositif de soutien aux effacements perdure, celui-ci étant financé par le tarif d’utilisation des réseaux publics d’électricité (TURPE).
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Soutien à la transition énergétique Programme n° 764 27 -->
 
 <!-- tableau id=p027-t156 pages=27 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -589,7 +568,6 @@ Dans sa délibération du 13 juillet 2016, la Commission de régulation de l’�
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PROGRAMME 765 -->
 
 # Engagements financiers liés à la transition énergétique
 
@@ -607,7 +585,6 @@ Dans sa délibération du 13 juillet 2016, la Commission de régulation de l’�
 <!-- /sommaire -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Engagements financiers liés à la transition énergétique Programme n° 765 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -644,7 +621,6 @@ Le programme 765 retrace également deux autres dépenses :
 ### INDICATEUR 1.1 Réduction du déficit de compensation de la CSPE
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2017 Engagements financiers liés à la transition énergétique OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 765 31 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -677,7 +653,6 @@ Source des données : Les données sont issues de l’échéancier de remboursem
 La cible correspond à la prise en compte de l’échéancier défini par arrêté.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Engagements financiers liés à la transition énergétique Programme n° 765 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -706,7 +681,6 @@ La cible correspond à la prise en compte de l’échéancier défini par arrêt
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Engagements financiers liés à la transition énergétique Programme n° 765 33 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -733,7 +707,6 @@ La cible correspond à la prise en compte de l’échéancier défini par arrêt
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Engagements financiers liés à la transition énergétique Programme n° 765 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 <!-- tableau id=p034-t237 pages=34 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -746,7 +719,6 @@ La cible correspond à la prise en compte de l’échéancier défini par arrêt
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2017 Engagements financiers liés à la transition énergétique JUSTIFICATION AU PREMIER EURO Programme n° 765 35 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -762,7 +734,6 @@ La cible correspond à la prise en compte de l’échéancier défini par arrêt
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Engagements financiers liés à la transition énergétique Programme n° 765 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -795,7 +766,6 @@ La cible correspond à la prise en compte de l’échéancier défini par arrêt
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2017 Engagements financiers liés à la transition énergétique JUSTIFICATION AU PREMIER EURO Programme n° 765 37 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -841,7 +811,6 @@ Cette dépense vise à compenser au budget général de l’État le montant des
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Engagements financiers liés à la transition énergétique Programme n° 765 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ACTION N° 03 5,8 %
 

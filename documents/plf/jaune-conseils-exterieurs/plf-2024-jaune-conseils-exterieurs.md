@@ -108,7 +108,6 @@ La fiabilité des informations dépend du niveau de qualité comptable des écri
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2024 Recours aux conseils extérieurs 7 -->
 
 # 1. Orientations stratégiques
 
@@ -135,7 +134,6 @@ La mise en place de cette politique a fait l’objet à l’automne 2022 d’une
 La Cour des comptes a également publié le 10 juillet 2023 un rapport d’initiative citoyenne intitulé « le recours par l’État aux prestations intellectuelles des cabinets de conseil ».
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Recours aux conseils extérieurs PLF 2024 -->
 
 #### Dispositif ministériel de pilotage, d’encadrement et de contrôle interne des dépenses de conseil
 
@@ -160,7 +158,6 @@ En matière de prestations de conseil, la DAE joue un rôle différencié en fon
 Le recours par la DITP à des prestations intellectuelles bénéficie pour l’essentiel aux autres administrations. Ses dépenses sont imputées au titre des crédits interministériels du P349 « Transformation publique ». Jusqu’en 2022, la DITP menait l’essentiel de ses projets en équipes « mixtes » composés de consultants internes de la DITP et de consultants externes. Ce mode d’intervention fonctionne de la façon suivante. Des agents de la DITP, généralement un directeur de projets et un chef de projets, cadrent la mission (calendrier, méthodologie, livrables…) et font valider leur proposition d’intervention par le ministère accompagné. Une lettre de mission du ministre ou de son directeur de cabinet est adressée au délégué interministériel à la transformation publique sur cette base. Ensuite, si nécessaire pour des questions de disponibilité des ressources ou de besoin d’expertise particulier, les agents de la DITP renforcent leur équipe en sollicitant un cabinet externe et constituent ainsi une équipe projet « mixte » sous pilotage DITP. En 2022, parmi les 10 ETP supplémentaires octroyés à la DITP, 7 d’entre eux ont été spécifiquement prévus pour renforcer le conseil interne et 3 autres pour internaliser des expertises rares. 10 autres ETP ont été octroyés en 2023 et 20 ETP sont proposés en 2024. Cette croissance des effectifs permet désormais à la DITP d’internaliser la grande majorité des missions qu’elle conduit pour d’autres administrations. Ainsi, pour les missions démarrées en 2023, les seules pour lesquelles il a été fait appel à des consultants externes concernent l’accompagnement de plusieurs académies du ministère de l’Éducation nationale pour améliorer l’efficacité de leurs services RH (voir montant ci-dessous). En effet, compte tenu de la nécessité d’accompagner plusieurs sites, un renfort capacitaire de consultants externes était nécessaire. Toutes les autres missions lancées en 2023 ont été menées avec des équipes composées intégralement d’agents du service « conseil interne » de la DITP conformément à la stratégie de diminution du recours à des prestataires externes au profit d’une internalisation des compétences décidée par le Gouvernement. Cette orientation devrait encore s’accentuer en 2024 grâce à la poursuite de la croissance des effectifs du service conseil interne. Au-delà des missions conduites avec ses ressources pour d’autres administrations, le service va développer des activités de formation, de partage des connaissances et d’animation de communautés à destination des agents de l’État impliqués dans des activités de transformation publique.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2024 Recours aux conseils extérieurs 9 -->
 
 #### Création d’un pôle interministériel d’achat de prestations intellectuelles en matière de stratégie et d’organisation
 
@@ -201,7 +198,6 @@ Le PIAPI a pour mission en matière de conseil en stratégie et en organisation 
 - d’informer les ministères sur les prestations déjà commandées par l’État, les agents publics ayant porté ces projets et éventuellement les livrables qui peuvent être partagés ;
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Recours aux conseils extérieurs PLF 2024 -->
 
 - de collecter les évaluations de prestations rendues par les services bénéficiaires et de conduire une revue semestrielle avec les titulaires de marchés interministériels des prestations rendues et de leur évaluation ;
 
@@ -232,7 +228,6 @@ Il comporte trois lots : le premier porte sur le conseil en stratégie, le deuxi
 Le nouvel accord-cadre pose le principe d’un recours exclusif et obligatoire pour tout projet compris entre 40 000 euros HT et 2 millions d’euros HT. Les projets supérieurs à ce montant doivent donner lieu à un appel d’offres dédié, avec une mise en concurrence ouverte à tous les opérateurs économiques, titulaires ou non de l’accord-cadre interministériel. Pour les projets d’un montant supérieur au seuil de 40 000 euros, l’État ne peut pas recourir à l’accord-cadre de l’UGAP, à un autre accord-cadre ou à un autre groupement d’achats.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2024 Recours aux conseils extérieurs 11 -->
 
 De plus, le droit de suite est limité pour les premier et deuxième lots. L’administration ne peut conclure qu’un seul bon de commande complémentaire sur la base du bon de commande initial dans les limites suivantes :
 
@@ -259,7 +254,6 @@ Des clauses additionnelles de sécurité informatique viennent renforcer ces dis
 Une évaluation systématique des prestataires est effectuée à la fin de chaque mission. Les bénéficiaires établissent à la fin de chaque mission une fiche d’évaluation qualitative des prestations réalisées par les titulaires / co-traitants / sous-traitants qui permet de noter les prestations et éventuellement d’appliquer une pénalité au prestataire ou d’opérer une réfaction. Le cahier des charges précise que ces évaluations pourront être publiées, sous réserve des éléments protégés par le secret et des règles édictées par le Code des relations entre le public et l'administration (CRPA) et précisées par la Commission d'accès aux documents administratifs (CADA).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Recours aux conseils extérieurs PLF 2024 -->
 
 En sus des réunions semestrielles organisées par la DITP, l’accord-cadre prévoit une remontée trimestrielle par les prestataires de la liste des missions réalisées et des évaluations de fin de mission réalisées par les administrations. Des réunions ad hoc de suivi du marché peuvent également être organisées, sans surcoût.
 
@@ -300,7 +294,6 @@ Lot 1 Lot 2 Lot 3
 [^0]: 0 €
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2024 Recours aux conseils extérieurs 13 -->
 
 #### Evolution des montants commandés TTC (hors EP)
 
@@ -365,7 +358,6 @@ Exemples de missions lancées en 2023 totalement internalisées :
 Dans ses processus internes, la DITP est dotée d’un comité d’engagement pour l’ensemble de ses prestations, quels qu’en soit la nature et le montant. La DITP s’attache à appliquer l’ensemble des disposit ions de la circulaire PM du 19 janvier 2022. Au titre des bonnes pratiques remarquables, des agents de la DITP sont systématiquement impliqués dans les projets, afin de garantir une prescription alignée avec le juste besoin, un pilotage fin en temps réel et une qualité de prestations à la hauteur des attentes. Une évaluation est systématiquement réalisée à la fin d’un projet.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Recours aux conseils extérieurs PLF 2024 -->
 
 ## 1.3 Synthèse des dépenses réalisées
 
@@ -414,7 +406,6 @@ Afin de répondre aux obligations législatives et de tenir compte de l’object
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2024 Recours aux conseils extérieurs 15 -->
 
 <!-- tableau id=p015-t329 pages=15-16 -->
 - **Titre** : Tableau comparant les engagements réalisés par ministères, au sens des ministères auxquels les crédits sont mis à disposition en LFI entre le premier semestre 2022 et le premier semestre 2023
@@ -449,7 +440,6 @@ Afin de répondre aux obligations législatives et de tenir compte de l’object
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Recours aux conseils extérieurs PLF 2024 -->
 
 <!-- tableau id=p016-t307 pages=16-17 -->
 - **Titre** : Répartition des engagements par mission du budget de l’État
@@ -492,14 +482,12 @@ Afin de répondre aux obligations législatives et de tenir compte de l’object
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2024 Recours aux conseils extérieurs 17 -->
 
 Comme en 2021, la mission Écologie, développement et mobilité durables est la première mission en niveau d’engagements 2022. Elle est portée en très grande partie par le ministère de la Transition écologique (cf. infra). À noter que plusieurs de ces engagements sont pris pour le compte d’autorités administratives indépendantes.
 
 À mi-gestion 2023, c’est la mission Défense qui représente la première mission en montant d’engagements (soit 20,6 % des dépenses constatées sur le premier semestre 2023).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Recours aux conseils extérieurs PLF 2024 -->
 
 <!-- tableau id=p018-t161 pages=18-20 -->
 - **Titre** : Part des dépenses dans le total des crédits alloués à la mission
@@ -558,7 +546,6 @@ Comme en 2021, la mission Écologie, développement et mobilité durables est la
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Recours aux conseils extérieurs PLF 2024 -->
 
 ### Répartition des commandes de conseils extérieurs par titulaire
 
@@ -567,7 +554,6 @@ Graphique de répartition par principaux fournisseurs des commandes, AE cumulée
 Entre le 1er janvier 2022 et le 30 juin 2023, l’État a passé commande de prestations de conseils extérieurs à 2 249 tiers distincts (contre plus de 2 900 entre le 1er janvier 2021 et le 30 juin 2022). La concentration des dépenses sur certains fournisseurs est limitée en raison des règles d’attribution des commandes sur les accords-cadres multi-attributaires. En outre, les règles de la commande publique empêchent les attributions arbitraires (mise en concurrence, critères de classement des offres).
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2024 Recours aux conseils extérieurs 21 -->
 
 Les cinq prestataires suivants constituent les principaux fournisseurs sur la période considérée (2022 et 1ersemestre 2023) :
 
@@ -615,7 +601,6 @@ Les cinq prestataires suivants constituent les principaux fournisseurs sur la p�
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Recours aux conseils extérieurs PLF 2024 -->
 
 <!-- tableau id=p022-t163 pages=22 -->
 - **Titre** : Le tableau ci-dessous apporte des précisions sur les prestataires intervenus sur 14 commandes les plus importantes passées auprès de l’UGAP :
@@ -645,7 +630,6 @@ Les cinq prestataires suivants constituent les principaux fournisseurs sur la p�
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2024 Recours aux conseils extérieurs 23 -->
 
 - CAPGEMINI CONSULTING (SIREN n° 479766800) a fait l’objet de 24 commandes pour un montant total de 6,5 M€, réparti entre les différents ministères de la manière suivante :
 
@@ -687,7 +671,6 @@ Les cinq prestataires suivants constituent les principaux fournisseurs sur la p�
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Recours aux conseils extérieurs PLF 2024 -->
 
 - EUROGROUP CONSULTING FRANCE (SIREN n° 323912998) a fait l’objet de 65 commandes pour un montant total de 5,4 M€, réparti entre les différents ministères de la manière suivante :
 
@@ -717,7 +700,6 @@ Les cinq prestataires suivants constituent les principaux fournisseurs sur la p�
 Comme en 2021, les dépenses 2022 de conseil extérieur concernent en majorité les natures d’achat suivantes : « conseil en stratégie et en organisation » et « prestations de conseil métier ».
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2024 Recours aux conseils extérieurs 25 -->
 
 # 2. Politiques ministérielles de recours aux conseils extérieurs
 
@@ -749,7 +731,6 @@ La représentation par le vice-Président du Conseil Général de l'Alimentation
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Recours aux conseils extérieurs PLF 2024 -->
 
 En 2021, des projets d’envergure liés à l'évolution de processus en administration centrale ont nécessité un appui externe : accompagnement au projet stratégique de la direction des pêches maritimes et de l'aquaculture (DPMA) et préfiguration de la direction générale des affaires maritimes, de la pêche et de l'aquaculture (DGAMPA), processus associés aux analyses dans le cadre des contrôles officiels de la police sanitaire, retour d’expérience de la gestion de crise Covid-19 et accompagnement de la réorganisation de la fonction numérique.
 
@@ -797,7 +778,6 @@ Le montant des engagements en 2022 a diminué de 59 % par rapport à 2021. La qu
 78 % des dépenses du ministère en 2022 concernent la nature d’achat « conseil en stratégie et organisation » (GM 40.01.02). Sur le 1er semestre 2023, les engagements sont répartis plus équitablement sur quatre groupes de marchandises.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2024 Recours aux conseils extérieurs 27 -->
 
 <!-- tableau id=p027-t170 pages=27 -->
 - **Titre** : Liste de prestations réalisées auprès des 5 principaux fournisseurs pour le ministère
@@ -842,7 +822,6 @@ Le montant des engagements en 2022 a diminué de 59 % par rapport à 2021. La qu
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Recours aux conseils extérieurs PLF 2024 -->
 
 <!-- tableau id=p028-t127 pages=28 -->
 | BEARINGPOINT FRANCE SAS SIREN n° 443021241 Montant 43 620 € | BEARINGPOINT FRANCE SAS SIREN n° 443021241 Montant 43 620 € |
@@ -875,7 +854,6 @@ Au-delà des dispositions déjà mises en place par le Ministère en matière de
 -Renforcement de la démarche d’internalisation : la DTPM a dans ses attributions une mission d’accompagnement à la transformation, en internalisant une partie des expertises de conseil, de méthodologie et de techniques traditionnellement dévolues à des cabinets extérieurs. Pour chaque demande de conseil, la DTPM vérifie ainsi systématiquement si la demande peut être internalisée et motive sa décision dans le cas contraire (manque de compétence et/ou d’expertise spécifique, incompatibilité avec le plan de charge existant…). Chaque titulaire est engagé contractuellement à adresser l’ensemble des livrables fournis pour chaque prestation réalisée au sein du MINARM.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2024 Recours aux conseils extérieurs 29 -->
 
 -Renforcement du comité d’engagement à travers la mise en place du Comité ministériel des achats (CMA), formation spécialisée, présidé par le secrétaire général pour l’administration. Le CMA réunit notamment l’EMA1, la DGA2, la DTPM et le CGA3, il vaut comité d’engagement au sens de la circulaire du Premier ministre en procédant à l’examen de l’ensemble des demandes de conseil. S’agissant des demandes de conseil supérieur à un montant de 500 000 € TTC, la DITP est associée au comité d’engagement. Ce comité s’est réuni à trois reprises depuis juillet 2022. - Renforcement de l’encadrement et du suivi du déroulement des travaux conduits par les assistances à maîtrise d’ouvrage (AMO) : il est demandé aux prescripteurs que la maîtrise d’ouvrage interne soit suffisamment structurée pour garantir le pilotage et le suivi de l’accompagnement du cabinet de conseil, et permettre d’assurer ainsi à terme le transfert de compétences. Des équipes mixtes ou binômes sont donc constitués.
 
@@ -892,7 +870,6 @@ La création en 2020 de la DTPM constitue un axe majeur de maîtrise du recours 
 -son laboratoire permet d’associer à ces démarches un prototypage rapide des solutions envisagées voire une numérisation complète des démarches administratives concernées, permettant une mise en œuvre opérationnelle accélérée des projets ; - les retours d’expérience et les bonnes pratiques sont diffusées de la façon la plus large possible afin de permettre aux armées, directions et services de s’emparer des méthodes utilisées pour poursuivre eux-mêmes et approfondir les démarches engagées ;
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Recours aux conseils extérieurs PLF 2024 -->
 
 -elle développe en parallèle des programmes d’innovation managériale ouverts à l’ensemble du Ministère permettant d’accélérer les changements et d’acculturer l’ensemble des agents aux transformations digitales ;
 
@@ -934,7 +911,6 @@ Le montant des engagements en 2022 a diminué de 32 % par rapport à 2021.
 93 % des dépenses du ministère en 2022 sont concentrées sur les programmes 178, 146 et 212.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2024 Recours aux conseils extérieurs 31 -->
 
 <!-- tableau id=p031-t143 pages=31 -->
 - **Titre** : Détail des AE consommées par nature d’achat
@@ -990,7 +966,6 @@ Le montant des engagements en 2022 a diminué de 32 % par rapport à 2021.
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Recours aux conseils extérieurs PLF 2024 -->
 
 <!-- tableau id=p032-t127 pages=32 -->
 |  | ACCENTURE SIREN n° 732075312 |
@@ -1033,7 +1008,6 @@ L’instruction ministérielle précitée du 10 janvier 2023 organise, outre la 
 Elle rappelle et explicite également la mise en œuvre des principes et bonnes pratiques à suivre en cas de recours à des prestations intellectuelles réalisées par des consultants extérieurs.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2024 Recours aux conseils extérieurs 33 -->
 
 ### 2.3.3) Développement et valorisation des compétences de conseil en interne
 
@@ -1072,7 +1046,6 @@ Le ministère de la Culture constate parallèlement que la mise en place d’un 
 Le montant des engagements en 2022 a diminué de 21 % par rapport à 2021. 92 % des dépenses du ministère en 2022 sont concentrées sur les programmes 224 et 175.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Recours aux conseils extérieurs PLF 2024 -->
 
 <!-- tableau id=p034-t143 pages=34 -->
 - **Titre** : Détail des AE consommées par nature d’achat
@@ -1115,7 +1088,6 @@ Le montant des engagements en 2022 a diminué de 21 % par rapport à 2021. 92 % 
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2024 Recours aux conseils extérieurs 35 -->
 
 <!-- tableau id=p035-t114 pages=35 -->
 | EXAIL SIREN n° 433185121 Montant 316 482 € | EXAIL SIREN n° 433185121 Montant 316 482 € |
@@ -1148,7 +1120,6 @@ Le montant des engagements en 2022 a diminué de 21 % par rapport à 2021. 92 % 
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Recours aux conseils extérieurs PLF 2024 -->
 
 ## 2.4. Ministère de l’Économie, des Finances et de la Souveraineté Industrielle et Numérique et Ministère de la Transformation et de la Fonction publiques
 
@@ -1177,7 +1148,6 @@ Pour les besoins de conseil en stratégie et politiques publiques, le CME peut, 
 - Enfin, les marchés de prestations intellectuelles comme tous les marchés en fonction d’un certain seuil sont soumis à l’avis conforme de la Responsable ministérielle des achats (RMA) conformément aux dispositions du décret 2016-247 du 3 mars 2016 modifié par le décret 2017-201 du 17 février 2017. Cet avis intervient préalablement au lancement des consultations.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2024 Recours aux conseils extérieurs 37 -->
 
 ### 2.4.2) Mesures de contrôle interne déployées par le ministère
 
@@ -1210,7 +1180,6 @@ De plus, la charte pose le principe d’obligation de déport de tout agent en s
 La capitalisation des livrables poursuit un objectif de rationalisation des commandes. En effet, elle permettrait d’éviter les doubles commandes et favoriser le partage et la réutilisation des livrables pour des missions similaires. Ces travaux sont pilotés par la DITP.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Recours aux conseils extérieurs PLF 2024 -->
 
 ### 2.4.3) Développement et valorisation des compétences de conseil en interne
 
@@ -1242,7 +1211,6 @@ Les procédures d’encadrement des prestations intellectuelles ont permis au ME
 Les effets du dispositif d’encadrement se sont renforcés sur le premier semestre 2023. Un pilotage resserré est mené afin de mieux anticiper et maîtriser la trajectoire des dépenses.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2024 Recours aux conseils extérieurs 39 -->
 
 <!-- tableau id=p039-t162 pages=39 -->
 - **Titre** : Détail des AE consommées par programme budgétaire
@@ -1292,7 +1260,6 @@ Le montant des engagements en 2022 a diminué de 48 % par rapport à 2021.
 66 % des dépenses du ministère en 2022 sont concentrées sur les natures d’achat « conseil et expertise juridique » (GM 40.03.01) et « audit comptable et financier » (GM 40.01.01).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Recours aux conseils extérieurs PLF 2024 -->
 
 <!-- tableau id=p040-t132 pages=40 -->
 | MTFP : natures d’achat | + | AE 2022 | AE S1 2023 |
@@ -1345,7 +1312,6 @@ Le montant des engagements en 2022 a diminué de 48 % par rapport à 2021.
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2024 Recours aux conseils extérieurs 41 -->
 
 <!-- tableau id=p041-t132 pages=41 -->
 |  | FRESHFIELDS BRUCKHAUS DERINGER LLP SIREN n° 505 178 095 |
@@ -1385,7 +1351,6 @@ Enfin, dans un souci d’internalisation, une cellule de consultants internes (C
 La procédure ministérielle d’encadrement du recours aux marchés de prestations intellectuelles (note du Secrétariat général du 22 juin 2022) fixe des orientations pour le contrôle interne des marchés de prestations intellectuelles. Dans cette procédure ministérielle, les points à sécuriser au sein des dispositifs de contrôle interne de chaque direction ou service sont identifiés. A cette fin, la procédure met à disposition de la première ligne de maîtrise plusieurs outils-types de gestion de ces risques (ex : fiche de déclaration de déport des agents en conflit d’intérêts permettant la traçabilité et le suivi centralisé des déports, grille d’évaluation de la qualité finale d’une prestation) et prévoit des contrôles a posteriori.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Recours aux conseils extérieurs PLF 2024 -->
 
 ### 2.5.3) Développement et valorisation des compétences de conseil en interne
 
@@ -1412,7 +1377,6 @@ En 2022, le MENJS a réalisé une diminution de 58% de ses engagements par rappo
 Le MESR a connu une hausse de 15 % de ses engagements entre 2021 et 2022, expliquée par une mauvaise imputation d’un bon de commande de 364 K€ qui n’aurait pas dû être intégré au périmètre de suivi des dépenses de conseil extérieur.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2024 Recours aux conseils extérieurs 43 -->
 
 <!-- tableau id=p043-t143 pages=43 -->
 - **Titre** : Détail des AE consommées par programme budgétaire
@@ -1467,7 +1431,6 @@ Le MESR a connu une hausse de 15 % de ses engagements entre 2021 et 2022, expliq
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Recours aux conseils extérieurs PLF 2024 -->
 
 <!-- tableau id=p044-t143 pages=44 -->
 - **Titre** : Liste de prestations réalisées auprès des 5 principaux fournisseurs pour le ministère
@@ -1522,7 +1485,6 @@ Le MESR a connu une hausse de 15 % de ses engagements entre 2021 et 2022, expliq
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2024 Recours aux conseils extérieurs 45 -->
 
 ## 2.6. Ministère de l’Europe et des Affaires étrangères
 
@@ -1560,7 +1522,6 @@ Le recours par le MEAE aux cabinets de conseil est strictement limité aux prest
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Recours aux conseils extérieurs PLF 2024 -->
 
 <!-- tableau id=p046-t143 pages=46 -->
 - **Titre** : Détail des AE consommées par nature d’achat
@@ -1611,7 +1572,6 @@ Le recours par le MEAE aux cabinets de conseil est strictement limité aux prest
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2024 Recours aux conseils extérieurs 47 -->
 
 <!-- tableau id=p047-t114 pages=47 -->
 | MONSIEUR ANTONIN TIS SIREN n° 519546642 Montant 24 283 € | MONSIEUR ANTONIN TIS SIREN n° 519546642 Montant 24 283 € |
@@ -1652,7 +1612,6 @@ Enfin, le ministère a renforcé le respect des bonnes pratiques dans l’exécu
 Certains points du dispositif adapté sont en cours de validation.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Recours aux conseils extérieurs PLF 2024 -->
 
 ### 2.7.2) Mesures de contrôle interne déployées par le ministère
 
@@ -1689,7 +1648,6 @@ Pour le ministère de l’Intérieur, les principaux retraitements 2022 sont li�
 -un pilotage renforcé du recours aux prestations intellectuelles assuré par le référent conseil avec un accompagnement des services dans le pilotage des prestations, - une meilleure auto administration des directions métier sur les GM concernés, - un transfert des commandes sur des GM non concernés par le dispositif d’encadrement. Le ministère souligne également qu’un certain nombre de projets ont été reportés.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2024 Recours aux conseils extérieurs 49 -->
 
 <!-- tableau id=p049-t143 pages=49 -->
 - **Titre** : Détail des AE consommées par programme budgétaire
@@ -1740,7 +1698,6 @@ Pour le ministère de l’Intérieur, les principaux retraitements 2022 sont li�
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Recours aux conseils extérieurs PLF 2024 -->
 
 <!-- tableau id=p050-t114 pages=50 -->
 | THE BOSTON CONSULTING GROUP SIREN n° 722055738 Montant 387 000 € | THE BOSTON CONSULTING GROUP SIREN n° 722055738 Montant 387 000 € |
@@ -1791,7 +1748,6 @@ Le ministère de la justice a diffusé à l’ensemble des directions, le 31 mar
 Un bilan annuel, réalisé par le Département ministériel des achats (DMA), est présenté aux directions et services concernés ; il permet de suivre les évolutions de consommation entre 2021, 2022 et 2023.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2024 Recours aux conseils extérieurs 51 -->
 
 Enfin, la Charte de déontologie des acheteurs publics du ministère a été actualisée suite aux recommandations de la circulaire du Premier ministre du 19 janvier 2022. Elle a été diffusée à l’ensemble des agents intervenant dans le cadre de la fonction achat en août 2023 et sera présentée à chaque nouvel arrivant sur ces fonctions.
 
@@ -1818,7 +1774,6 @@ Pour faire suite à la dernière réunion du CME qui s’est tenue fin août 202
 -les recrutements des profils liés à cette typologie de prestation sont difficiles : jusqu’à 18 mois parfois pour cibler le besoin et procéder au recrutement. Les rémunérations sont peu attractives en compa-raison des structures privées ou d’autres personnes publiques.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Recours aux conseils extérieurs PLF 2024 -->
 
 ### 2.8.4) Détail des dépenses de conseil extérieur réalisées par le ministère
 
@@ -1865,7 +1820,6 @@ De plus, dans le cadre du contrôle interne financier, la cartographie des risqu
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2024 Recours aux conseils extérieurs 53 -->
 
 <!-- tableau id=p053-t143 pages=53 -->
 - **Titre** : Liste de prestations réalisées auprès des 5 principaux fournisseurs pour le ministère
@@ -1900,7 +1854,6 @@ De plus, dans le cadre du contrôle interne financier, la cartographie des risqu
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Recours aux conseils extérieurs PLF 2024 -->
 
 <!-- tableau id=p054-t127 pages=54 -->
 | THE BOSTON CONSULTING GROUP ET CIE SIREN n° 722055738 Montant 324 000 € | THE BOSTON CONSULTING GROUP ET CIE SIREN n° 722055738 Montant 324 000 € |
@@ -1923,7 +1876,6 @@ De plus, dans le cadre du contrôle interne financier, la cartographie des risqu
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2024 Recours aux conseils extérieurs 55 -->
 
 ## 2.9. Services de la Première ministre
 
@@ -1972,7 +1924,6 @@ L’équipe est actuellement mobilisée pour accompagner les services dans la co
 - Le renouvellement du label égalité-diversité
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Recours aux conseils extérieurs PLF 2024 -->
 
 - La feuille de route de la direction pour 2023-2026
 
@@ -2017,7 +1968,6 @@ Enfin, la création d’emplois est demandée dans le cadre du PLF 2024 pour pro
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2024 Recours aux conseils extérieurs 57 -->
 
 <!-- tableau id=p057-t143 pages=57 -->
 - **Titre** : Détail des AE consommées par nature d’achat
@@ -2068,7 +2018,6 @@ Enfin, la création d’emplois est demandée dans le cadre du PLF 2024 pour pro
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Recours aux conseils extérieurs PLF 2024 -->
 
 <!-- tableau id=p058-t125 pages=58 -->
 | VAE SOLIS CORPORTATE SIREN n°443805197 Montant 291 336 € | VAE SOLIS CORPORTATE SIREN n°443805197 Montant 291 336 € |
@@ -2107,7 +2056,6 @@ La circulaire du Premier ministre du 19 janvier 2022 a conduit, au sein des mini
 - Dispositif particulier sur la mission Travail/ Emploi en 2023 : publication d’une note ministre en date du 7 février 2023 afin de renforcer le contrôle des dépenses sur le champ travail pour prendre en compte la complexité des engagements sur crédits délégués en services déconcentrés. Par cette note, le ministre du travail a souhaité garantir pour 2023 le respect d’un plafond de dépenses sur le seul champ de la mission travail et emploi.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2024 Recours aux conseils extérieurs 59 -->
 
 - Note du secrétaire général en date du 14 juin 2023 définissant les plafonds 2023 par programme et renforçant ainsi le dispositif de suivi des dépenses engagées en matière de prestations intellectuelles.
 
@@ -2126,7 +2074,6 @@ En lien avec les différents dispositifs internes cités précédemment, certain
 - Le comité d’engagement pour les dépenses relevant du « Conseil en stratégie et organisation » a traité 7 dossiers en 2022. En 2023, 1 dossier a été soumis au comité.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Recours aux conseils extérieurs PLF 2024 -->
 
 - Le premier comité de suivi du recours aux prestations intellectuelles s’est tenu le 24 mai dernier dans le cadre du Comité Ministériel des Achats (CMA). Un bilan à 6 mois du suivi du dispositif ministériel sur les prestations intellectuelles avait été présenté lors du CMA de novembre 2022.
 
@@ -2172,7 +2119,6 @@ Le point d’attention sur la gestion 2022 porte sur la mission « Travail et em
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2024 Recours aux conseils extérieurs 61 -->
 
 <!-- tableau id=p061-t143 pages=61 -->
 - **Titre** : Détail des AE consommées par nature d’achat
@@ -2230,7 +2176,6 @@ Le point d’attention sur la gestion 2022 porte sur la mission « Travail et em
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Recours aux conseils extérieurs PLF 2024 -->
 
 <!-- tableau id=p062-t127 pages=62 -->
 | MC KINSEY & COMPANY INC FRANCE* SIREN n° 344738976 Montant 1 017 540 € | MC KINSEY & COMPANY INC FRANCE* SIREN n° 344738976 Montant 1 017 540 € |
@@ -2259,7 +2204,6 @@ Les notes précitées en date du 9 mai 2022 et du 25 mai 2023 ont introduit :
 les GM « Études et analyses d’opinion » et « Formation management communication et RH » font éga-lement l’objet d’un contrôle a priori du secrétariat général, afin de l’assurer que les prestations deman-dées ne relèvent pas du périmètre d’intervention de la DITP. Ce contrôle a priori donne lieu à une fiche de pré-instruction, qui décrit les efforts déployés par le service prescripteur pour limiter le périmètre de l’externalisation, qui justifie le bien-fondé du recours au regard des critères définis par la circulaire du 19 janvier 2022 et explicite la prise en compte, dès l’expression du besoin, d’une comitologie adap-tée, de la nécessaire évaluation du commanditaire et de la production d’un livrable de capitalisation. Si l’avis du responsable ministériel des achats (RMA) est requis, cet avis reste conditionné par la valida- tion de la fiche de pré-instruction ;
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2024 Recours aux conseils extérieurs 63 -->
 
 -la mise en place d’un contrôle a posteriori annuel sur le suivi global des dépenses relevant des
 
@@ -2298,7 +2242,6 @@ Les directions générales doivent également mettre en place une capitalisation
 Pour le ministère de la transition écologique, les retraitements concernent des prestations relatives à l’éolien en mer et à des contrôles réglementaires (certificat d’économie d’énergie et contrôles pour les véhicules). Ont été également exclues des dépenses effectuées pour le compte de l’ANAH dans le cadre du projet MaPrimRénov et donc remboursées par l’ANAH. Plus marginalement des flux internes (commandes à des tiers publics) ont été neutralisés.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Recours aux conseils extérieurs PLF 2024 -->
 
 Le dispositif mis en place a permis une diminution importante des nouveaux engagements en 2022 par rapport à l’année 2021. Cette diminution s’explique par l’efficacité du dispositif ministériel mis en place mais aussi par la fin de projets structurants pour le ministère, qui se sont réalisés entre 2018 et 2021 (réforme des aides au logement, réorganisations internes de la DGITM et de la DGALN, rebudgétisation du fonds de prévention des risques naturels majeurs par exemple).
 
@@ -2342,7 +2285,6 @@ Les directions du ministère ont établi une programmation 2023 du recours aux p
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2024 Recours aux conseils extérieurs 65 -->
 
 <!-- tableau id=p065-t161 pages=65 -->
 - **Titre** : Liste de prestations réalisées auprès des 5 principaux fournisseurs pour le ministère
@@ -2387,7 +2329,6 @@ Les directions du ministère ont établi une programmation 2023 du recours aux p
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Recours aux conseils extérieurs PLF 2024 -->
 
 <!-- tableau id=p066-t114 pages=66 -->
 | 360 Montant | SIREN n° 823822291 974 234 € |

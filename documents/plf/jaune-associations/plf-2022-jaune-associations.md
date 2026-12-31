@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # ANNEXE AU PROJET DE LOI DE FINANCES POUR 2022
 
@@ -66,7 +65,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: PLF 2022 Effort financier de l’État en faveur des associations PRÉSENTATION GÉNÉRALE 5 -->
 
 # Présentation générale
 
@@ -83,7 +81,6 @@ Le présent document présente les orientations stratégiques de la politique na
 D’autre part, la liste des crédits attribués diffusée dans un format électronique et classée en fonction des programmes sur lesquels les versements sont imputés.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 Effort financier de l’État en faveur des associations ORIENTATIONS STRATÉGIQUES PLF 2022 -->
 
 # Orientations stratégiques
 
@@ -114,7 +111,6 @@ Le plan de développement de la philanthropie traduit le développement du trois
 Deux lois promulguées le 1er juillet 2021 se sont inscrites pleinement dans la feuille de route « Vie associative » : la loi en faveur de l’engagement associatif et la loi visant à améliorer la trésorerie des associations.
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2022 Effort financier de l’État en faveur des associations ORIENTATIONS STRATÉGIQUES 7 -->
 
 Les mesures de simplification de la gestion associative entreprises se sont poursuivies afin que les bénévoles puissent consacrer leur énergie à l’action. De nouvelles démarches en ligne des associations ont été facilitées avec Le Compte association et Le Compte bénévole et une nouvelle offre servicielle va être proposée fin 2021 et début 2022.
 
@@ -135,7 +131,6 @@ Au-delà de ces mesures spécifiques qui impactent le secteur associatif, les as
 Les informations détaillées sont publiées sur https://www.economie.gouv.fr/plan-de-relance/tableau-de-bord ainsi que dans le rapport annuel de performance du ministère de l’économie, des finances et de la relance.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Effort financier de l’État en faveur des associations ORIENTATIONS STRATÉGIQUES PLF 2022 -->
 
 En parallèle de ce soutien accru de l’État aux associations durant cette crise, le Gouvernement a souhaité renforcer et réaffirmer des sujets essentiels qui touchent à des principes qui fondent le droit français des associations. La loi renforce ce droit afin de lutter contre le séparatisme. Ainsi, les associations qui ne respectent pas les principes républicains n’ont pas à être subventionnées. En outre, les associations agréées par l’État ou agréées au titre du service civique doivent respecter les principes républicains. La loi prévoit que ces associations s’engagent :
 
@@ -162,7 +157,6 @@ Il convient enfin de noter que les critères de classement des subventions suive
 95 821 versements aux associations au niveau des programmes constituent le périmètre des versements décrit plus haut, qu’il s’agisse de subventions ou d’autres crédits dont notamment les prestations de service. Au total, les versements représentent près 9 milliards d’euros, soit une moyenne de 93 800 € par versement d’un programme au siège d’une association ou à un de ses établissements. Le montant médian est, quant à lui, égal à 5 600 euros (pour la moitié des versements, le montant est inférieur ou égal à 5 600 euros).
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2022 Effort financier de l’État en faveur des associations ORIENTATIONS STRATÉGIQUES 9 -->
 
 <!-- tableau id=p009-t156 pages=9 -->
 - **Titre** : RÉPARTITION DES VERSEMENTS DES PROGRAMMES AUX SIÈGES DES ASSOCIATIONS OU À LEURS ÉTABLISSEMENTS PAR TYPE DE FLUX FINANCIER
@@ -201,7 +195,6 @@ Près de 70 % des versements aux associations au niveau des programmes sont des 
 Presque les trois quarts (72,8 %) de l’ensemble des versements aux associations au niveau des programmes (69 781 sur 95 821) sont constitués de montants inférieurs à 20 K€. Le montant de ces versements aux associations au niveau des programmes compte pour 3,7 % dans le montant total des versements aux associations. À l’opposé, 9,8 % des versements aux associations au niveau des programmes sont constitués de montants supérieurs ou égaux à 100 K€ (3,5 % sont mêmes constituées de montants supérieurs ou égaux à 500 K€) et représentent 88,3 % du montant total des versements aux associations au niveau des programmes (72,8 % pour les versements supérieurs ou égaux à 500 K€). La part des versements de subventions dont le montant est inférieur à 20 K€ est un peu plus faible (67 %) et 13 % des versements de subventions sont supérieurs ou égaux à 100 K€. Le montant moyen des versements de subventions (110 300 €) est ainsi supérieur à celui de l’ensemble des versements (93 800 €).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Effort financier de l’État en faveur des associations ORIENTATIONS STRATÉGIQUES PLF 2022 -->
 
 <!-- tableau id=p010-t626 pages=10-11 -->
 - **Titre** : RÉPARTITION DES MONTANTS VERSÉS PAR POLITIQUE PUBLIQUE
@@ -259,7 +252,6 @@ Presque les trois quarts (72,8 %) de l’ensemble des versements aux association
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2022 Effort financier de l’État en faveur des associations ORIENTATIONS STRATÉGIQUES 11 -->
 
 La segmentation des versements par mission du budget de l’État, ainsi qu’aux programmes budgétaires correspondants, témoigne de leur articulation avec les politiques publiques mises en œuvre. Leur classement par ministère n’a pas été retenu dans la mesure où les changements de périmètres ministériels compliquent la lecture des données.
 
@@ -268,7 +260,6 @@ Comme l’indique le tableau ci-dessus, quatre missions du budget général se d
 Concernant les subventions, cinq missions du budget général se détachent en ce qui concerne le montant versé aux associations par l’État : « Égalité des territoires et logement », avec 1 868 M€, « Enseignement scolaire » (1 138 M€), « Solidarité, insertion et égalité des chances » 808 M€) « Immigration, asile et intégration » (700 M€) et « Travail et emploi » (682 M€). Ces cinq missions représentent 71 % du total de subventions versées en faveur des associations et 23 % du nombre de versements de subventions.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Effort financier de l’État en faveur des associations ORIENTATIONS STRATÉGIQUES PLF 2022 -->
 
 ### RÉPARTITION GÉOGRAPHIQUE DES ASSOCIATIONS OU DE LEURS ÉTABLISSEMENTS BÉNÉNFICIAIRES
 
@@ -303,7 +294,6 @@ Les services de Bretagne s’appuyant sur un autre téléservice que le Compte a
 Compte tenu de la disponibilité des totaux mais pas des données par secteur pour la Bretagne, le Bas -Rhin, le Haut-Rhin, la Moselle et par conséquent le Grand Est, le total par secteur n’est pas égal au total général en raison de l’absence de données pour ces territoires.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Effort financier de l’État en faveur des associations ORIENTATIONS STRATÉGIQUES PLF 2022 -->
 
 ## LISTE DES DÉPENSES FISCALES RELATIVES AUX ASSOCIATIONS
 
@@ -341,10 +331,8 @@ Les dépenses fiscales relatives aux associations sont celles qui peuvent concer
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Effort financier de l’État en faveur des associations ORIENTATIONS STRATÉGIQUES PLF 2022 -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2022 Effort financier de l’État en faveur des associations POLITIQUES MINISTÉRIELLES DE SUBVENTIONNEMENT 19 -->
 
 # Politiques ministérielles de subventionnement
 
@@ -375,7 +363,6 @@ Ces subventions couvrent aussi :
 - aux organisations syndicales, à l'association des membres du mérite agricole, au Réseau d'Information Comptable Agricole.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Effort financier de l’État en faveur des associations POLITIQUES MINISTÉRIELLES DE SUBVENTIONNEMENT PLF 2022 -->
 
 ## ARMÉES
 
@@ -410,7 +397,6 @@ Cette action est menée par des politiques :
 - de soutien, au moyen de subventions d’études à des fondations reconnues d’utilité publique, pour des travaux portant sur l’entretien de la pensée stratégique de défense dans le domaine de l’armement, des technologies et de la base industrielle et technologique de défense (BITD).
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2022 Effort financier de l’État en faveur des associations POLITIQUES MINISTÉRIELLES DE SUBVENTIONNEMENT 21 -->
 
 En 2020, les subventions ont été versées pour un montant total de 2,9 M€ (en baisse de 0,5 M€ par rapport à 2019, en raison du contexte liée à la crise sanitaire).
 
@@ -439,7 +425,6 @@ Au-delà de la situation particulière des petites associations de quartier parf
 [^1]: 1 Association départementale de parents et d'amis des personnes handicapées mentales
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Effort financier de l’État en faveur des associations POLITIQUES MINISTÉRIELLES DE SUBVENTIONNEMENT PLF 2022 -->
 
 Dans un contexte général de diminution des subventions publiques, ces associations sont souvent confrontées à des difficultés d’ordre financier, matériel et humain. En outre, elles ont parfois des difficultés à appréhender les contraintes administratives liées à la présentation et à la justification de leurs demandes et de leurs projets.
 
@@ -478,7 +463,6 @@ Dans le cadre de la mobilisation nationale pour les quartiers, la feuille de rou
 - Au doublement du nombre de postes FONJEP de coordonnateurs associatifs dans les quartiers prioritaires dès 2019 (1 520 postes contre 760 aujourd’hui), afin de soutenir l’emploi associatif et contribuer à la consolidation des interventions au plus près des habitants ; en outre, le soutien à ces postes dans les quartiers sera revalorisé à hauteur de 7 000 € par an ;
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2022 Effort financier de l’État en faveur des associations POLITIQUES MINISTÉRIELLES DE SUBVENTIONNEMENT 23 -->
 
 - À l’attribution de 15 M€ supplémentaires aux associations nationales les plus structurantes qui permettront de mobiliser celles qui sont implantées dans les quartiers, afin qu’elles amplifient et déploient davantage leurs actions. Les associations de proximité implantées dans ces mêmes quartiers seront également confortées grâce à des partenariats sous forme de conventions pluriannuelles d’objectifs (CPO) sécurisant leurs financements.
 
@@ -513,7 +497,6 @@ LE SOUTIEN AUX ASSOCIATIONS NATIONALES POUR LE DEVELOPPEMENT DES TERRITOIRES
 Le programme 112 participe au niveau central à la politique de soutien aux associations par le biais de l’action 12 « FNADT section générale » pour financer les actions d’associations œuvrant sur l’ensemble du territoire national en matière d’aménagement du territoire. Ces associations participent ainsi, à travers différentes thématiques (culture, éducation, sport, environnement etc.) au déploiement des politiques d’aménagement et de cohésion des territoires.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Effort financier de l’État en faveur des associations POLITIQUES MINISTÉRIELLES DE SUBVENTIONNEMENT PLF 2022 -->
 
 LE SOUTIEN DECONCENTRE AUX ASSOCIATIONS POUR LE DEVELOPPEMENT DES TERRITOIRES
 
@@ -528,7 +511,6 @@ Le programme 177 permet le financement de subventions aux associations et têtes
 Les associations constituent des partenaires essentiels pour la mise en œuvre des politiques publiques incombant au ministère de la Culture. La souplesse de la loi de 1901 se prête particulièrement à la multiplicité des missions d’intérêt général dont le ministère a la charge : démocratisation, médiation, promotion de la culture de proximité, mise en valeur des patrimoines sous toutes leurs formes, spectacle vivant, promotion des arts plastiques, vitalité du pluralisme, en particulier radiophonique, autant de domaines dans lesquels l’association est une forme répandue, voire majoritaire, d’organisation. L’effort financier du ministère envers les associations se déploie donc sur deux axes complémentaires : aide structurelle de celles qui concourent de manière pérenne aux missions du ministère, aide ponctuelle sur projet à celles qui sont les plus innovantes.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2022 Effort financier de l’État en faveur des associations POLITIQUES MINISTÉRIELLES DE SUBVENTIONNEMENT 25 -->
 
 ## ÉCONOMIE, FINANCES ET RELANCE
 
@@ -557,7 +539,6 @@ Les subventions allouées aux associations de consommateurs s’inscrivent dans 
 Sont définies comme relevant du service d’intérêt économique général assuré par les associations de consommateurs les actions visant à l’organisation de l’accueil des consommateurs, l’activité de traitement amiable des réclamations et de participation aux modes alternatifs de  règlement amiable des litiges, l’activité de communication externe, à l’exclusion d’une activité commerciale de presse.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Effort financier de l’État en faveur des associations POLITIQUES MINISTÉRIELLES DE SUBVENTIONNEMENT PLF 2022 -->
 
 ### POLITIQUE DE SUBVENTIONNEMENT DE LA DIRECTION GÉNÉRALE DES ENTREPRISES
 
@@ -586,7 +567,6 @@ En 2020, sur un total de 119,69 M€ pour la mission « enseignement scolaire »
 Le MENJS se fixe comme priorité d’aider les associations à porter leur projet associatif. Il apporte un appui aux têtes de réseaux et coordinations (7 M€ en 2020) ainsi qu’à la structuration du tissu associatif (38 M€ versés aux associations par l’intermédiaire du fonds de coopération de jeunesse et d’éducation populaire – FONJEP - en 2020). Au niveau local, il aide les projets portés par des organismes agréés de jeunesse et d’éducation populaire (10,2 M€ en 2020).
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2022 Effort financier de l’État en faveur des associations POLITIQUES MINISTÉRIELLES DE SUBVENTIONNEMENT 27 -->
 
 Par ailleurs, le programme « Jeunesse et vie associative » soutient les actions de formation organisées par les associations à destination de leurs bénévoles. Il favorise l’émergence de projets ou d’activités créés par les associations au service de la population et répondant aux enjeux territoriaux dans une logique de développement de la vie associative locale. En 2020, 7 M€ ont été versés au titre du Fonds de développement de la vie associative (FDVA) sur son volet « Formation des bénévoles », et 25 M€ sur son volet « Fonctionnement et innovations ».
 
@@ -605,7 +585,6 @@ Aux termes de l’article L811-3 du code de l’éducation, les premières sièg
 Les relations partenariales entre le MESRI et ces associations s’appuient en général sur des conventions annuelles ou des conventions pluriannuelles d’objectifs. Même si le dispositif de recherche s’appuie principalement sur le financement de ses opérateurs au travers de subventions pour charges de service public, un certain nombre d’opérations sont exécutées par des associations sur l'action Pilotage de la recherche et de l’innovation du programme 172 avec des objectifs divers dont les principaux sont la promotion de la science à tous les âges et à chaque niveau de la société, l’accompagnement des projets de création d’entreprises (incubateurs) ou la mise en œuvre du dispositif des conventions industrielles de formation par la recherche (Cifre).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Effort financier de l’État en faveur des associations POLITIQUES MINISTÉRIELLES DE SUBVENTIONNEMENT PLF 2022 -->
 
 ## EUROPE ET AFFAIRES ÉTRANGÈRES
 
@@ -632,7 +611,6 @@ La DGAFP contribue au soutien d'associations œuvrant dans ses domaines d’acti
 Les versements effectués par le P216 à l’égard des associations concernent en majorité le paiement de prestations réalisées par celles-ci pour le fonctionnement courant, des prestations médicales, la formation et une partie de l’action sociale. Pour le BOP-CAJC, les versements effectués correspondent à des règlements au profit d'avocats dans le cadre de l'exécution de jugements qui passent par des comptes CARPA, à des règlements au FGTI (présent dans le fichier même si ce n’est pas une association), à des transactions avec des associations (qui gèrent des logements dans le cadre de refus de concours de la force publique) ou au paiement de condamnation par les juridictions. Dans tous ces cas, ces versements ne relèvent pas du soutien aux associations. Le secrétariat général du comité interministériel de prévention de la délinquance et de la radicalisation est chargé de concevoir, au plan national, les politiques de prévention de la délinquance et de prévention de la radicalisation. Il coordonne l’animation des réseaux des services déconcentrés de l’État, interministériel et européen, et des grands réseaux associatifs dans la déclinaison de ces deux politiques publiques au plan territorial. Ces politiques s’appuient principalement sur deux cadres d’intervention : la stratégie nationale de prévention de la délinquance 2020-2024 et le plan national de prévention de la radicalisation « Prévenir pour protéger » du 23 février 2018. Le fonds interministériel de prévention de la délinquance (FIPD) en est l’outil de financement. Dans ce cadre, le FIPD s’adresse à tout type d’opérateurs, à l’exclusion des personnes physiques et des organismes relevant de l’État. Les collectivités territoriales d’une part et les réseaux associatifs nationaux et locaux de prévention spécialisée d’autre part en sont les principaux bénéficiaires.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2022 Effort financier de l’État en faveur des associations POLITIQUES MINISTÉRIELLES DE SUBVENTIONNEMENT 29 -->
 
 ### PRÉSENTATION DE LA PARTICIPATION DU PROGRAMME 161 À LA POLITIQUE DE SUBVENTIONNEMENT DU MINISTÈRE
 
@@ -649,7 +627,6 @@ Les associations constituent un appui indispensable pour mener à bien les multi
 - Des dépenses sur droits constatés (dépenses dites « de guichet »). Ce sont les rétributions des auxiliaires de justice pour les missions qu’ils ont effectuées au profit de justiciables bénéficiant de l’aide juridictionnelle, dans le cadre de la loi du 91-647 du 10 juillet 1991 sur l’aide juridique. Cela concerne, d’une part, 122 caisses des règlements judiciaires des avocats (CARPA), qui paient les avocats pour leurs missions d’aide juridictionnelle et, d’autre part, 246 associations diverses réalisant directement des prestations au titre de l’aide juridictionnelle
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Effort financier de l’État en faveur des associations POLITIQUES MINISTÉRIELLES DE SUBVENTIONNEMENT PLF 2022 -->
 
 - Des dépenses discrétionnaires dans le cadre soit de la commande publique soit de l’article 9-1 de la loi n° 2000-321 du 12 avril 2000 relative aux droits des citoyens dans leurs relations avec les administrations. Programme 107 « Administration pénitentiaire » : la direction de l’administration pénitentiaire (DAP) fait intervenir plusieurs associations menant des actions de maintien des liens familiaux, la lutte contre les addictions, de lutte contre l'indigence et de réinsertion mais aussi de préparation à la sortie. À ce titre, la DAP organise des réunions en présence de l’ensemble des associations en vue d’échanger sur différentes thématiques ou questionnements des associations. Par ailleurs, la DAP associe ces structures à différents groupes de travail (amélioration des relations des personnes détenues avec leur famille, lutte contre la pauvreté, développement de lieux d’hébergement, accompagnement des personnes bénéficiant d’un aménagement de peine pour raison médicale, statut des intervenants, modalités d’intervention du secteur associatif au sein des établissements pénitentiaires, etc.) ; Programme 166 « Justice judiciaire » : la direction des services judiciaires (DSJ) verse notamment des subventions au Conseil national des barreaux (CNB) et à la Fédération des conciliateurs de France ; Programme 182 « Protection judiciaire de la jeunesse » : la direction de la protection judiciaire de la jeunesse (DPJJ) contribue au soutien d’associations qui réalisent des actions visant à enrichir le contenu des mesures éducatives et favoriser l’éducation et/ou l’insertion des mineurs sous protection judiciaire, dans les domaines de la citoyenneté, du sport, de l’insertion, de la culture, de la santé, ou de la protection de l’enfance. L’éducation aux médias et à l’information ainsi que l’accès à la santé sont des domaines faisant l’objet d’une attention particulière du ministère de la justice ; Programme 310 « Conduite et pilotage politique de la justice » : ce programme participe à la politique du gouvernement en faveur du développement de la vie associative et de l’engagement citoyen, via le versement de subventions, la commande de prestations et plus rarement le règlement des cotisations auprès des associations dont le ministère de la Justice est membre.
 
@@ -666,7 +643,6 @@ Sur le programme 123 « conditions de vie outre-mer », les subventions couvrent
 - l’accompagnement des citoyens dans leurs démarches pour accéder à un logement social. Sur le programme 138 « emploi outre-mer », les subventions couvrent à titre principal, le champ du micro-crédit et les associations contribuant au fonctionnement des régiments du service militaire adapté.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2022 Effort financier de l’État en faveur des associations POLITIQUES MINISTÉRIELLES DE SUBVENTIONNEMENT 31 -->
 
 Pour l’essentiel, les subventions aux associations allouées par le ministère des Outre-mer visent à améliorer la cohésion sociale et à favoriser l’égalité des chances outre-mer. Pour ce faire, elles interviennent dans le domaine sanitaire et social d’une part, en matière culturelle, sportive et en faveur de la jeunesse d’autre part. De fait, les collectivités d’outre-mer sont confrontées à des enjeux de santé publique identiques à ceux de l’Hexagone, mais également à des difficultés spécifiques liées notamment au climat tropical ou à l’environnement. Dans le domaine de la nutrition, la prévalence de l’obésité et des maladies associées (diabète, hypertension…) est plus élevée qu’en France hexagonale. Parallèlement, les contextes socio-économiques des Outre-mer accentuent certains phénomènes de marginalisation sociale, qui rendent particulièrement nécessaire le renforcement des actions menées en direction des associations dans le domaine sanitaire et social, en complémentarité avec les politiques menées par les autres ministères concernés. En outre, dans les collectivités territoriales d’outre-mer, où les jeunes représentent une part sensiblement plus importante de la population qu’en France hexagonale, le sport, la culture et l’éducation contribuent fortement au lien social et constituent des secteurs où les Outre-mer possèdent des atouts spécifiques (sportifs de haut niveau ; diversité culturelle) qu’il convient de soutenir à travers l’aide au milieu associatif local, l’organisation d’événements fédérateurs, ou la participation à des événements nationaux ou internationaux.
 
@@ -675,7 +651,6 @@ Pour l’essentiel, les subventions aux associations allouées par le ministère
 Les subventions accordées par les services du Premier ministre se répartissent sur différents programmes. Les subventions issues des programmes 129 et 308 sont destinées aux fondations et associations œuvrant en faveur des droits de l'homme ou du développement de la citoyenneté. Le programme 137 subventionne principalement des associations au titre d’action de soutien en faveur des droits des femmes et contre la violence faite aux femmes. Ces associations contribuent notamment à la prévention et lutte contre toutes les formes d’agissements et de violences sexistes et sexuelles, y compris au travail ; de promotion de l’égalité professionnelle dans toutes ses dimensions et réduction drastique de l’inégalité salariale à l’horizon 2022 ; diffusion de la culture de l’égalité, exemplarité de l’État et des collectivités publiques et implication de la France dans une diplomatie internationale « féministe » active. Le programme 157 subventionne principalement des associations et fédérations œuvrant en faveur des personnes âgées et des personnes handicapées, dans la lutte contre la maltraitance des personnes âgées et/ou handicapées et promouvant la bientraitance. Les subventions octroyées sur le programme 162 sont destinées aux associations intervenant dans les domaines du développement agricole, de la pêche, de la protection de l’environnement, de l’emploi, de la formation, de l’égalité femmes/hommes, de la lutte contre les violences sexistes et sexuelles, de la culture et du sport. Le programme 165 accorde des subventions à des associations de restauration collective et des associations promouvant les activités culturelles, sociales et sportives au profit des personnels des juridictions administratives. De la même manière, l’effort financier réalisé au profit des associations par la Direction de l’information légale et administrative sur les programmes 623 et 624 est destiné au financement des actions en faveur de ses personnels.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Effort financier de l’État en faveur des associations POLITIQUES MINISTÉRIELLES DE SUBVENTIONNEMENT PLF 2022 -->
 
 ## SOLIDARITÉS ET SANTÉ
 
@@ -702,7 +677,6 @@ Nombre de ces associations sont présentes au sein d’instances consultatives n
 Les crédits sont également attribués aux associations de la société civile qui, par le contact qu’elles sont en mesure d’établir avec les citoyens, présentent un intérêt avéré pour le ministère, en ce qu’elles contribuent efficacement à un débat public ouvert et de qualité dans le domaine de l’environnement et de la transition écologique. Enfin, des subventions sont accordées afin de consolider les fédérations et associations qui contribuent à une meilleure coordination du tissu associatif environnemental et à la formation des bénévoles
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2022 Effort financier de l’État en faveur des associations DESCRIPTION DE LA LISTE DES CRÉDITS ATTRIBUÉS 33 -->
 
 # Description de la liste des crédits attribués
 
@@ -727,7 +701,6 @@ L’administration utilise le service public des données de référence prévu 
 Les établissements situés dans les collectivités des outre-mer et à l’étranger ne sont pas immatriculés avec un SIRET. Il peut toutefois exister des exceptions.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Effort financier de l’État en faveur des associations DESCRIPTION DE LA LISTE DES CRÉDITS ATTRIBUÉS PLF 2022 -->
 
 ### DESCRIPTION DES INFORMATIONS
 

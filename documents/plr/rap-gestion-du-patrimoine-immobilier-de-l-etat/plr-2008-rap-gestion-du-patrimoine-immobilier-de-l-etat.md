@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2008
 
@@ -92,7 +91,6 @@ Intègre le Rapport annuel de performances (RAP), qui comporte les éléments su
 # PRÉSENTATION DU COMPTE
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2008 PRÉSENTATION DU COMPTE Mission Gestion du patrimoine immobilier de l’État 7 -->
 
 ### PRÉSENTATION DU COMPTE
 
@@ -117,7 +115,6 @@ Les SPSI constituent une étape essentielle de la mise en œuvre de la politique
 En 2008, outre l’actualisation des 15 SPSI des administrations centrales, France Domaine a lancé cette démarche en province, sur un périmètre géographique significatif : 25 départements comprenant 10 des plus grandes agglomérations ont été concernés pour 3317 bâtiments environ. Le volet stratégique sera réalisé en 2009. La démarche a été généralisée en 2009 sur l’ensemble du territoire et concernera également les établissements publics.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Gestion du patrimoine immobilier de l’État Mission PRÉSENTATION DU COMPTE PLR 2008 -->
 
 #### L’externalisation de la gestion locative des cités administratives :
 
@@ -154,7 +151,6 @@ Pour le service France domaine, comme pour les gestionnaires immobiliers dans le
 - d’intégration des outils de gestion tant de France Domaine que des ministères de façon à supprimer les doubles saisies, sources d’erreur et coûteuses en personnel ;
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2008 PRÉSENTATION DU COMPTE Mission Gestion du patrimoine immobilier de l’État 9 -->
 
 - d’une amélioration de la fonction immobilière via une professionnalisation des acteurs qui disposeront à terme d’un véritable outil de pilotage.
 
@@ -189,12 +185,10 @@ D’autre part, afin de fiabiliser les surfaces des immeubles domaniaux, en prio
 En matière d’évaluations d’immeubles domaniaux, France Domaine peut faire intervenir des professionnels privés. Pour 2008, cette procédure a été utilisée pour la valorisation de l’emprise du site de l’École nationale vétérinaire à Maisons-Alfort (94) et pour une étude sur le coût de construction d’un immeuble sur le site de Picpus. Un autre bien, l’Hôpital Richaud à Versailles (78), a fait l’objet d’une telle expertise. Le recours à ce type de prestations externes devrait être étendu en 2009, localement, pour l’évaluation d’immeubles particuliers, afin de résoudre d’éventuels contentieux en cas d’écarts d’évaluation.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Gestion du patrimoine immobilier de l’État Mission PRÉSENTATION DU COMPTE PLR 2008 -->
 
 Enfin, en matière de gestion des cités administratives et à compter du 1er janvier 2009, les cités administratives situées dans deux départements (Nord, Haut-Rhin) se sont engagées dans une expérimentation consistant à confier à une société de service la fonction de syndic, aujourd’hui assurée par le service du Domaine, sous l’autorité du secrétaire général de la préfecture. Cette expérimentation est importante car elle doit pouvoir faire l’objet d’une extension, génératrice de gains de productivité et d’une amélioration du service rendu tant aux fonctionnaires qui exercent leurs fonctions dans ces cités qu’aux usagers qui les fréquentent.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2008 PRÉSENTATION DU COMPTE Mission Gestion du patrimoine immobilier de l’État 11 -->
 
 ### ÉQUILIBRE DU COMPTE PRÉVU EN LFI
 
@@ -227,7 +221,6 @@ Enfin, en matière de gestion des cités administratives et à compter du 1er ja
 (+ : excédent ;   - : charge)
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Gestion du patrimoine immobilier de l’État Mission PRÉSENTATION DU COMPTE PLR 2008 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -295,7 +288,6 @@ Les deux opérations les plus importantes sont parisiennes :
 - le transfert à la SOVAFIM (selon l’article 145 de la loi de finances pour 2008) des deux immeubles mitoyens de l’avenue Bosquet à Paris 7e qui accueilleront en 2010 la maison de la francophonie (siège de l’organisation internationale de la Francophonie). L’un de ces immeubles était propriété de l’État, l’autre était un bien propre des offices agricoles. La SOVAFIM est chargé de la maîtrise d’ouvrage de la reconversion de cet ensemble. Cette vente a rapporté 18,5 M€ à l’État.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2008 PRÉSENTATION DU COMPTE Mission Gestion du patrimoine immobilier de l’État 13 -->
 
 En 2008, c’est le MEEDDAT qui a le plus vendu, avec 34 % des produits de cessions (en volume). Le ministère de la Défense arrive en 2e position avec 20 % des recettes. Suivent les ministères de l’Agriculture et le MBCPFP, avec 7,5 %, et le MAEE avec 7 %. (cf. graphique ci-dessous).
 
@@ -368,7 +360,6 @@ industrie
 4 %
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Gestion du patrimoine immobilier de l’État Mission PRÉSENTATION DU COMPTE PLR 2008 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME
 
@@ -392,7 +383,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2008 PRÉSENTATION DU COMPTE Mission Gestion du patrimoine immobilier de l’État 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -406,7 +396,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Gestion du patrimoine immobilier de l’État Mission PRÉSENTATION DU COMPTE PLR 2008 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -427,7 +416,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 # PROGRAMME 721
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2008 Contribution au désendettement de l’État Programme n° 721 19 -->
 
 ### PROGRAMME 721
 
@@ -443,7 +431,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Contribution au désendettement de l’État Programme n° 721 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -464,7 +451,6 @@ Ce taux est proche de celui constaté en 2007, soit 16,05 % (soit 131 737 890,25
 Le programme 721 étant alimenté par une partie du produit des cessions, sa performance est donc mécaniquement liée au volume des ventes réalisées sur l’année. Aucun objectif ou indicateur n’est donc rattaché à ce programme.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 721 Contribution au désendettement de l’État 21 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -499,7 +485,6 @@ Le programme 721 étant alimenté par une partie du produit des cessions, sa per
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Contribution au désendettement de l’État Programme n° 721 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -526,7 +511,6 @@ Le programme 721 étant alimenté par une partie du produit des cessions, sa per
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 721 Contribution au désendettement de l’État 23 -->
 
 <!-- tableau id=p023-t236 pages=23 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -543,7 +527,6 @@ Le programme 721 étant alimenté par une partie du produit des cessions, sa per
 (*) y.c. FDC et ADP
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Contribution au désendettement de l’État Programme n° 721 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -564,7 +547,6 @@ Le programme 721 étant alimenté par une partie du produit des cessions, sa per
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2008 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 721 Contribution au désendettement de l’État 25 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -578,7 +560,6 @@ Le programme 721 étant alimenté par une partie du produit des cessions, sa per
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Contribution au désendettement de l’État Programme n° 721 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2008 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -587,7 +568,6 @@ Le programme 721 étant alimenté par une partie du produit des cessions, sa per
 ACTION n° 01 : Contribution au désendettement de l’État
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 721 Contribution au désendettement de l’État 27 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -608,7 +588,6 @@ ACTION n° 01 : Contribution au désendettement de l’État
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Contribution au désendettement de l’État Programme n° 721 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p028-t170 pages=28 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -642,7 +621,6 @@ Le montant des engagements sur des années antérieures non couverts par des cr�
 Les 103 062 295 €  alors affichés auraient en effet dû être imputés sur le programme 722 nouvellement créé en 2007 et non pas maintenus sur le programme 721. Ce montant a donc été soustrait du programme 721 pour faire apparaître une absence d’engagements restant à couvrir par des crédits de paiement, son contenu et son mode d’exécution n’induisant que des consommations de CP égales aux AE. En contrepartie, il a été ajouté au programme 722.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 721 Contribution au désendettement de l’État 29 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -694,7 +672,6 @@ Le tableau ci-après reprend certains des éléments évoqués ci-dessus et fait
 # PROGRAMME 722
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2008 Dépenses immobilières Programme n° 722 31 -->
 
 ### PROGRAMME 722
 
@@ -711,7 +688,6 @@ Le tableau ci-après reprend certains des éléments évoqués ci-dessus et fait
 <!-- /sommaire -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Dépenses immobilières Programme n° 722 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -748,7 +724,6 @@ L’opération de regroupement du rectorat de Dijon et de l'inspection académiq
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 722 Dépenses immobilières 33 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -783,7 +758,6 @@ L’opération de regroupement du rectorat de Dijon et de l'inspection académiq
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Dépenses immobilières Programme n° 722 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -810,7 +784,6 @@ L’opération de regroupement du rectorat de Dijon et de l'inspection académiq
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 722 Dépenses immobilières 35 -->
 
 <!-- tableau id=p035-t236 pages=35 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -847,7 +820,6 @@ L’opération de regroupement du rectorat de Dijon et de l'inspection académiq
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Dépenses immobilières Programme n° 722 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -896,7 +868,6 @@ L’opération de regroupement du rectorat de Dijon et de l'inspection académiq
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2008 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 722 Dépenses immobilières 37 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -910,7 +881,6 @@ L’opération de regroupement du rectorat de Dijon et de l'inspection académiq
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Dépenses immobilières Programme n° 722 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2008 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -919,7 +889,6 @@ L’opération de regroupement du rectorat de Dijon et de l'inspection académiq
 ACTION n° 01 : Dépenses immobilières
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 722 Dépenses immobilières 39 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -958,7 +927,6 @@ Le chiffre de 30 % de cessions en 2008 parmi les biens identifiés à la fin de 
 Pour autant, la cible reste sans changement en dépit d’une conjoncture 2009 que l’on peut prévoir en demi-teinte afin de matérialiser le volontarisme du service s’agissant de la politique de cessions immobilières.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Dépenses immobilières Programme n° 722 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 ### OBJECTIF n° 2 : S’assurer du caractère économiquement rentable des opérations de relogement de services
 
@@ -981,7 +949,6 @@ Le résultat de 2008 est peu significatif compte tenu du faible nombre de dossie
 En 2008, sur les 11 dossiers de relogement examinés par France Domaine, 6 devraient aboutir à une réduction des coûts de fonctionnement d’au moins 10 %. S’agissant des 5 autres dossiers, leur étude fait apparaître un maintien prévisionnel des coûts.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 722 Dépenses immobilières 41 -->
 
 ### OBJECTIF n° 3 : Améliorer la qualité des évaluations domaniales
 
@@ -1004,7 +971,6 @@ Les résultats de l’année s’expliquent essentiellement par la part importan
 C’est pourquoi, il a été choisi de ne pas modifier les cibles pour les exercices à venir, ce type d’indicateur devant être observé sur longue période.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Dépenses immobilières Programme n° 722 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1025,7 +991,6 @@ C’est pourquoi, il a été choisi de ne pas modifier les cibles pour les exerc
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 722 Dépenses immobilières 43 -->
 
 <!-- tableau id=p043-t173 pages=43 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1056,7 +1021,6 @@ Les 103 062 295 € qui figuraient sur le programme 721 auraient dû être affic
 La correction correspondante a été opérée (cf. commentaire sur le programme 721).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Dépenses immobilières Programme n° 722 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1108,7 +1072,6 @@ La correction correspondante a été opérée (cf. commentaire sur le programme 
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 722 Dépenses immobilières 45 -->
 
 La dépense s’établit en 2008 en autorisations d’engagement (AE), comme en crédits de paiement (CP aux alentours de 306 M€).
 
@@ -1153,7 +1116,6 @@ La situation de trésorerie du CAS au 31/12/2008 s’établit donc comme suit :
 [^2]: [2] Crédits de paiement mis à disposition par France domaine sur le compte d’affectation spéciale (en milliers d’euros).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Dépenses immobilières Programme n° 722 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p046-t124 pages=46 -->
 | Ministère MEEDDAT | Catégorie de l’opération Dossier de relogement | Description de l'opération Financement des travaux nécessaires au développement en 2009 du pôle ministériel du Bd St Germain | Montant (en k€) 2 300 | AE m. à d. par FD sur le CAS (en k€) [1] 1 785 | CP m. à d. par FD sur le CAS (en k€) [2] 1 785 | Réduct. des surfaces | Réduct. des coûts d’exploit. | Nb de m² | ETPT | Nouveau ratio m²/agent |
@@ -1195,7 +1157,6 @@ Les cinq ministères ayant connu les plus fortes dépenses (51 M€ en AE) sont 
 [^2]: [2] Crédits de paiement mis à disposition par France domaine sur le compte d’affectation spéciale (en milliers d’euros). Répartition de la dépense par ministère
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 722 Dépenses immobilières 47 -->
 
 <!-- tableau id=p047-t117 pages=47 -->
 | BOP Ministères | Dépense en AE (au 31/12/2008) | Dépense en CP (au 31/12/2008) |
@@ -1299,7 +1260,6 @@ Dépense en CP au 31/12/2008
 [^10]: 10 000 000,00
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Dépenses immobilières Programme n° 722 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p048-t146 pages=48 -->
 - **Titre** : Répartition de la dépense par titre - Année 2008

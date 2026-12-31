@@ -72,7 +72,6 @@ Le II de l’article 1613 ter du code général des impôts est ainsi modifié :
 1/2
 
 <!-- p. 2 -->
-<!-- entete-page: APRÈS ART. 9 N° 124 -->
 
 3° La seconde phrase du quatrième alinéa est supprimée.
 

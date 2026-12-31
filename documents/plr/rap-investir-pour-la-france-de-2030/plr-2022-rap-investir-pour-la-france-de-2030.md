@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -179,7 +178,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Investir pour la France de 2030
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Investir pour la France de 2030 Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -220,7 +218,6 @@ L’innovation est un axe majeur des politiques publiques d’investissement. Po
 - Investir le champ des fonds marins.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Investir pour la France de 2030 Mission 9 -->
 
 ##### Ces dix objectifs s’accompagnent de conditions indispensables à leur réalisation :
 
@@ -255,7 +252,6 @@ En parallèle des engagements ininterrompus sur le PIA 3, France 2030, incluant 
 Pour mémoire, à la différence des premiers PIA, dont les objectifs et les enveloppes étaient définis ab initio, France 2030 fait le choix de la souplesse, pour permettre à l’État de déployer ses outils financiers au service de stratégies d’investissement et d’objectifs de long terme, à travers une gouvernance interministérielle simplifiée. De même, son architecture juridique repose dorénavant sur un nombre restreint de conventions État-Opérateurs prises en application de l’article 8 de la loi précitée et publiées au Journal officiel de la République française. Là où les 3 précédents programmes étaient régis par plus de 110 conventions et presque autant de comités de pilotage, France 2030 repose sur une dizaine de textes juridiques. A cette date, l’ensemble du cadre juridique permettant la mise en œuvre des projets de France 2030 a été adopté pour la partie subventionnelle. Les conventions plus spécifiques encadrant les fonds propres sont élaborées au fur et à mesure de la définition des instruments d’intervention. Enfin, les conventions financières par opérateur permettant de les rémunérer pour leurs activités sont en cours de finalisation. Ce cadre plus souple et plus simple a permis de rendre le PIA 4 opérationnel dès le printemps 2021 et de faire toutes les adaptations nécessaires début 2022 pour France 2030.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Investir pour la France de 2030 Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 D’un point de vue budgétaire, près de 26 Md€ sur les 34 Md€ ouverts en LFI ont pu être engagés et affectés aux 4 opérateurs gestionnaires des crédits (pour mémoire, les AE sont consommées lors qu’elles sont confiées aux opérateurs de France 2030). Un montant de 5,3 Md€ leur a été versé sur leurs comptes au Trésor afin de pouvoir soutenir les besoins des lauréats sélectionnés.
 
@@ -306,7 +302,6 @@ Total 11 093
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Investir pour la France de 2030 Mission 11 -->
 
 Commentaires techniques
 
@@ -347,7 +342,6 @@ Le périmètre couvre l’ensemble du PIA (1, 2 et 3) afin d’avoir une vision 
 Pour 2022, la part des frais de gestion dans la moyenne des engagements, contractualisations et décaissements de l’ensemble des actions des 3 PIA représente environ 2 %. Il est important d’établir une distinction entre cette part portant sur les actions en aides d’État (0,8 %) et la moyenne pour les actions en fonds d’investissement (11,7 %). Cette part est légèrement réduite dans la mesure où les engagements, contractualisations et décaissements du PIA 3 connaissent une croissance toujours dynamique. Ce ratio n’est plus représentatif de l’intégralité de la mission puisque les frais de gestion liés au déploiement France 2030 (programmes 424 et 425) font désormais l’objet d’une facturation au forfait. L’indicateur est élargi au périmètre de l’ensemble de la mission à compter du PLF 2023.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Investir pour la France de 2030 Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -394,7 +388,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Investir pour la France de 2030 Mission 13 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -470,10 +463,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Investir pour la France de 2030 Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Investir pour la France de 2030 Mission 15 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -531,7 +522,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 421 : Soutien des progrès de l'enseignement et de la recherche
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -558,7 +548,6 @@ Les crédits de paiement (CP) ouverts en 2022 à hauteur de 245 M€ ont été 
 En 2022, la mise en œuvre des actions engagées depuis 2018 s’est poursuivie  : à la fin 2022, 90 % de l’enveloppe disponible avait fait l’objet d’un engagement du Premier ministre et la moitié avait été décaissée auprès de bénéficiaires.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2022 Soutien des progrès de l'enseignement et de la recherche Bilan stratégique Programme n° 421 19 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -577,7 +566,6 @@ En 2022, la mise en œuvre des actions engagées depuis 2018 s’est poursuivie 
 ##### INDICATEUR 3.1 : Part des cofinancements dans la gestion des équipements structurants soutenus par le PIA
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -609,7 +597,6 @@ Les données relatives à ces actions sont rapportées au nombre total d’élè
 Cet indicateur vise avant tout à témoigner du fait que les actions du PIA 3 orientées vers l’innovation pédagogique et la transformation de l’enseignement supérieur accompagnent un nombre substantiel d’élèves, d’étudiants et de personnel enseignant. A ce stade, s’agissant d’actions lancées en 2017, il apparaît complexe de mesurer l’impact de ces dispositifs sur l’insertion professionnelle par exemple. La réalisation pour 2022 est nettement moins élevée que celle indiquée dans le cadre du PAP 2022. Les données se situeraient respectivement aux alentours de 7,5 % et de 15 % mais ont vocation à augmenter ensuite nettement en raison de la population impliquée dans les « CMQ » et les « campus connectés » pour les années à venir.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2022 Soutien des progrès de l'enseignement et de la recherche Objectifs et indicateurs de performance Programme n° 421 21 -->
 
 #### OBJECTIF 2 – Intégrer et soutenir l'excellence de la recherche et enseignement supérieur
 
@@ -657,7 +644,6 @@ Cet indicateur permet de mesurer sur le long terme la politique de soutien aux u
 Il est construit à partir des données du Center for Science and Technologies Studies (CWTS) de l’Université de Leiden pour le dénombrement des publications et des citations (en compte de présence). L’indicateur de l’année n correspond à la part exprimée en pour mille des publications issues d’un établissement partie prenante d’un IdEx publiées entre les années n -5 et n-2 qui appartiennent aux 10 % les plus citées au monde. L’appartenance de l’établissement à l’IdEx est enregistrée à la date du 1 er janvier de l’année n. La construction de l’indicateur ISITE est identique. L’utilisation de la base de données du CWTS peut conduire à une légère surestimation de ces parts du fait de publications dont les auteurs peuvent appartenir à deux IdEx ou ISITE différents.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -694,7 +680,6 @@ Montant des cofinancements (publics et privés) rapporté au montant du financem
 Les montants présentés correspondent au cofinancement des EQUIPEX des 3 PIA rapporté à leur financement total (montant contractualisé en dotations consommables au titre des équipements +cofinancements) s’élèvent à 400  M€ de cofinancements pour 1 Md€ contractualisés au 31 décembre 2022.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Soutien des progrès de l'enseignement et de la recherche Programme n° 421 23 -->
 
 ## Présentation des crédits
 
@@ -726,7 +711,6 @@ Les montants présentés correspondent au cofinancement des EQUIPEX des 3 PIA ra
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p024-t136 pages=24 lignes="Prévision LFI 2022|Consommation 2022" -->
 - **Titre** : 2022 / CRÉDITS DE PAIEMENT
@@ -768,7 +752,6 @@ Les montants présentés correspondent au cofinancement des EQUIPEX des 3 PIA ra
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Soutien des progrès de l'enseignement et de la recherche Programme n° 421 25 -->
 
 <!-- tableau id=p025-t136 pages=25 lignes="Prévision LFI 2021|Consommation 2021" -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -803,7 +786,6 @@ Les montants présentés correspondent au cofinancement des EQUIPEX des 3 PIA ra
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -848,7 +830,6 @@ Les montants présentés correspondent au cofinancement des EQUIPEX des 3 PIA ra
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2022 Soutien des progrès de l'enseignement et de la recherche Justification au premier euro Programme n° 421 27 -->
 
 <!-- tableau id=p027-t164 pages=27 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -882,12 +863,10 @@ Les montants présentés correspondent au cofinancement des EQUIPEX des 3 PIA ra
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 Justification au premier euro PLR 2022 -->
 
 Les autorisations d’engagement correspondant à l’intégralité du PIA 3 ont été ouvertes en 2017, soit 10  Md€ (10,3 Md€ après redéploiements depuis les PIA 1 et 2 et/ou transferts). Les CP destinés à couvrir les AE sont ouverts chaque année depuis 2018 pour être versés sur les comptes au Trésor des quatre opérateurs du PIA 3  : la Caisse des dépôts et consignations (CDC), Bpifrance, l’Agence de l’environnement et de la maîtrise de l’énergie (ADEME) et l’Agence nationale de la recherche (ANR). Depuis 2018, 2,4 Md€ ont été engagés et, à fin 2022, il restait un montant de 1,3 Md€ à couvrir sur l’enveloppe des actions du P421. Les échéanciers de paiement sont revus à la lumière des mouvements qui ont donc été opérés sur les programmes depuis 2018 ainsi que des besoins liés à l’état de la mise en œuvre des actions retracée par ailleurs dans le jaune budgétaire dédié.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2022 Soutien des progrès de l'enseignement et de la recherche Justification au premier euro Programme n° 421 29 -->
 
 ### Justification par action
 
@@ -911,7 +890,6 @@ Sur les 114 projets déposés au total, 36 projets ont été sélectionnés pour
 L’appel à projets intitulé « Hybridation des formations de l’enseignement supérieur » avait pour objectif de répondre aux difficultés occasionnées par la prolongation des mesures sanitaires liées à la lutte contre la COVID 19 et ce, afin de développer de nouveaux modes d’enseignement à la fois en présentiel et en distanciel. 15 lauréats ont été sélectionnés pour un montant total d’aide de 21,7 M€. Les projets, d’une durée initiale de 18 mois, ont tous demandé une prolongation d’a minima 6 mois (soit des termes échelonnés entre le 16 juillet et le 16 novembre 2022). Tous les projets sont contractualisés depuis janvier 2019 (signature d’un contrat entre l’opérateur et le porteur de projet bénéficiaire de l’aide) et sont en cours de mise en œuvre. 19,1 M€ avaient été versés aux bénéficiaires au 31/12/2022.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p030-t152 pages=30 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -951,7 +929,6 @@ Ce programme doté de 30 M€ avait donc pour objectif de faire venir des cherc
 Pour rappel, 44 dossiers ont été sélectionnés (32 pour la vague 1 et 12 pour la vague 2) pour un montant total d’aide de 27 M€.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2022 Soutien des progrès de l'enseignement et de la recherche Justification au premier euro Programme n° 421 31 -->
 
 Les premiers bilans à mi-parcours ont débuté depuis septembre 2020. Globalement il apparaît que les trois objectifs identifiés au début de ce programme, à savoir la conduite d’une recherche d’excellence, l’accroissement du rayonnement de la recherche français et l’ancrage de la thématique, au travers par exemple d’une potentielle stabilisation des lauréats sur des postes permanents, sont en passe d’être atteints. Les indicateurs associés à la mise en œuvre de ce dispositif sont les suivants :
 
@@ -986,7 +963,6 @@ Ces 4 instituts 3IA sont labellisés pour une période initiale de quatre ans, a
 - un appel à manifestation d’intérêt (AMI) « Maladies rares » a pour ambition d’accélérer la recherche sur les MR en mettant en œuvre des programmes de recherche s’appuyant sur le recueil et le partage de données de qualité, accessibles, interopérables et réutilisables sur les maladies rares, avec l’obligation d’intégrer avant la fin des projets les bases de données dans la plateforme France Cohortes (Inserm). L’AMI a permis de sélectionner 12 projets pour un montant d’aide octroyé de 16 M€ dans le but d’accélérer la recherche dans ce domaine en mettant en œuvre des programmes de recherche ambitieux s’appuyant sur le recueil et le partage de données sur les maladies rares. Des réunions de lancement, organisées en présence de représentants de l’ANR, ont eu lieu entre juin et décembre 2022, souvent couplées avec une réunion scientifique. La première collecte d’indicateurs sur l’avancement des projets aura lieu à la fin du premier trimestre 2023 et donnera lieu à une analyse des premières réalisations des projets. Les accords de consortium et les Plans de Gestion des Données devront être tous livrés au cours de l’année 2023.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 Justification au premier euro PLR 2022 -->
 
 - Dans le cadre du PPR « Océan et Climat » à hauteur de 40 M€, un AAP « Un océan de solutions », doté de 28 M€, s’est clôturé en novembre 2021. Il s’articule autour de 7 grands défis ouverts à l’ensemble des disciplines de recherche qui s’emparent de questions scientifiques, intégrant les enjeux d’économie bleue, de géostratégie, de gestion intégrée des socio-écosystèmes, du bien-être des êtres vivants et des sociétés, d’équité sociale, d’engagement des parties prenantes et de l’ensemble de la société. A ce stade, 6 projets sont financés pour un montant de 15 M€.
 
@@ -1020,7 +996,6 @@ L’exécution 2022 s’explique par la mobilisation d’un montant de 20 M€
 L’utilisation d’équipements scientifiques de qualité, régulièrement renouvelés, conformes aux plus hauts standards internationaux en termes de performance, est une condition de compétitivité de la recherche française. Leur impact sur la production scientifique et la génération de propriété intellectuelle est majeur. Elles en constituent également un important facteur de structuration : ces équipements favorisent les synergies entres les équipes, entre les disciplines, mais également entre recherche publique et privée, et sont autant d’atouts dans un contexte de concurrence internationale accrue.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2022 Soutien des progrès de l'enseignement et de la recherche Justification au premier euro Programme n° 421 33 -->
 
 L’action « Équipements structurants pour la recherche », encadrée par la convention du 22 décembre 2017 entre l’État et l’ANR, est dotée de 434 M€ après redéploiements 2021 (266 M€ en subventions et 168 M€ en dotations décennales). Un effort important est donc consenti par le PIA 3, pour les équipements d’envergure nationale, dont la vocation principale est la recherche scientifique, et qui soutiennent un leadership scientifique français. La dimension numérique, utile à tous les champs de la connaissance, et à même de permettre des approches scientifiques et conceptuelles nouvelles, est particulièrement importante. Le financement d’équipements structurants pour la recherche répond aux défis transversaux tels que le stockage et le traitement de données de masse à l’échelle nationale, et permet le soutien d’équipements en lien direct avec la transition numérique et pour lesquels les enjeux de recherche dépendent directement de la mise à disposition d’équipements de pointe. Un appel à manifestation d’intérêt, doté de 224 M€, avait été publié en décembre 2019.
 
@@ -1045,7 +1020,6 @@ Au 31 décembre 2022, 64,9 M€ avaient été versés aux bénéficiaires dont 
 L’exécution 2022 s’explique par une mobilisation de 20 M€ en CP de l’action 2 vers l’action 3.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p034-t161 pages=34 -->
 - **Titre** : ACTION 04 – Soutien des grandes universités de recherche
@@ -1079,7 +1053,6 @@ Dans le cadre du PIA 3, la France a décidé d’appuyer cette initiative europ�
 Au 31 décembre 2022, 148,7 M€ ont été versés aux bénéficiaires de cette action.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2022 Soutien des progrès de l'enseignement et de la recherche Justification au premier euro Programme n° 421 35 -->
 
 <!-- tableau id=p035-t152 pages=35 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1113,7 +1086,6 @@ La maturation des EUR sera plus ou moins lente, et les années 2022 et 2023 sero
 Pour 296 M€ engagés sur 53 projets, 109,2 M€ avaient été versés aux bénéficiaires au 31 décembre 2022.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p036-t152 pages=36 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1152,7 +1124,6 @@ Les redéploiements initiés sur cette action depuis 2020 seront finalisés en f
 L’action « Territoires d’innovation pédagogique », encadrée par la convention du 29 décembre 2017 modifiée entre l’État et la Caisse des dépôts et consignations, était initialement dotée de 500  M€ (400 M€ en subventions et 100 M€ en dotations décennales) ouverts en loi de finances pour 2017.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2022 Soutien des progrès de l'enseignement et de la recherche Justification au premier euro Programme n° 421 37 -->
 
 Après redéploiements et transferts, elle est à ce jour dotée de 295 M€ (195 M€ en subventions et 100 M€ en dotations décennales). Cette action vise à financer des innovations dans le domaine éducatif, principalement pour l’enseignement scolaire et la transition avec l’enseignement supérieur. Elle se décline à travers plusieurs dispositifs :
 
@@ -1171,7 +1142,6 @@ Après redéploiements et transferts, elle est à ce jour dotée de 295 M€ (1
 \5. Les « Territoires numériques éducatifs ».  L’ambition des « Territoires numériques éducatifs » (TNE) consiste à actionner de manière concertée et immédiate, dans une approche intégrée, l’ensemble des leviers de l’éducation au et par le numérique, avec la mise à disposition d’équipements, d’un accompagnement, de formations adaptées et de ressources pédagogiques. Ils se sont traduits par une expérimentation visant à créer un démonstrateur numérique de proximité sur le numérique éducatif. Dans deux départements, l’Aisne et le Val-d’Oise, un dispositif d’équipement et de formation adapté aux besoins et aux contextes locaux est ainsi déployé, afin d’en mesurer les effets sur les pratiques pédagogiques et sur la capacité de résilience de l’École en cas de crise, et au-delà sur les améliorations possibles pour le système éducatif. 27,3 M€ y sont consacrés par l’intermédiaire de deux porteurs de projets : le « Réseau Canopé » et le GIP « la Trousse à projets ».
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 Justification au premier euro PLR 2022 -->
 
 Dans le cadre des mesures prises en réponse à la crise sanitaire, l’action a également contribué au financement du projet Académie Numérique du CNED et au projet eINSPE (Institut national du professorat et de l’éducation numérique) confié au Réseau Canopé pour un total de 25 M€ (respectivement 14,8 M€ et 10 M€). L’Académie Numérique doit pouvoir proposer des offres d’enseignements étendues aux élèves, aux établissements, aux académies, aux territoires et aux pays francophones. Le projet eINSPE vise le développement d’une plateforme nationale pour l’accompagnement au développement professionnel des enseignants, la production et l’animation de formation, et d’activités de recherche.
 
@@ -1192,7 +1162,6 @@ Tous les appels à projets et procédures prévus pour cette action sont à pré
 L’exécution de dépenses est conforme à la prévision initiale.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2022 Soutien des progrès de l'enseignement et de la recherche Justification au premier euro Programme n° 421 39 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1216,7 +1185,6 @@ Cette section fait uniquement apparaître les dotations en subventions et en dot
 # PROGRAMME 422 : Valorisation de la recherche
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Valorisation de la recherche Programme n° 422 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1237,7 +1205,6 @@ Les crédits de paiement (CP) ouverts en 2022 à hauteur de 846 M€ ont été 
 A ce titre, les dispositifs lancés depuis 2018 dans le cadre des conventions adoptées en 2017 et 2018 entre l’État et les opérateurs poursuivent leur mise en œuvre. A ce jour, 80 % de l’enveloppe disponible a fait l’objet d’un engagement, 52 % a été décaissé auprès des bénéficiaires.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2022 Bilan stratégique Valorisation de la recherche Programme n° 422 43 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -1254,7 +1221,6 @@ A ce titre, les dispositifs lancés depuis 2018 dans le cadre des conventions ad
 ##### INDICATEUR 2.1 : Taux de réussite commerciale des actions concourant à la performance environnementale
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Valorisation de la recherche Programme n° 422 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1310,7 +1276,6 @@ Les dépenses totales sont les charges facturées dans l’année au sens compta
 - Fonds levés par les start-ups issues des SATT en cumul depuis leur création (nombre en M€). Ils sont exprimés en cumul afin de contrebalancer les effets conjoncturels.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Valorisation de la recherche Programme n° 422 45 -->
 
 #### INDICATEUR
 
@@ -1347,7 +1312,6 @@ Le premier sous-indicateur a pour objectif de déterminer la capacité des SATT 
 Enfin, pour le dernier indicateur, la cible a été atteinte en 2021. Il est supprimé à compter du PAP 2023. En effet, les accords de consortium des 24 projets de territoires d’innovation de grande ambition ont associé 790 partenaires, soit une moyenne de 33 partenaires par projet.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Valorisation de la recherche Programme n° 422 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### OBJECTIF
 
@@ -1380,7 +1344,6 @@ Formule de calcul = Cumul avances remboursables remboursées au 31-12-N / Cumul 
 Un retour cumulé de 137 M€ a été déclaré à fin 2022 pour les actions « Démonstrateurs » pour les 3 PIA ainsi que « Véhicules du futur » des PIA 1 et 2 et « Transports et mobilité durable » du PIA 3 pour un montant d’avances versées cumulées de 654 M€. La légère augmentation de la part des avances remboursables effectivement remboursées souligne l’amélioration en 2022 de la réussite technique voire commerciale des projets concernés par rapport aux années précédentes.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Valorisation de la recherche Programme n° 422 47 -->
 
 ## Présentation des crédits
 
@@ -1429,7 +1392,6 @@ Un retour cumulé de 137 M€ a été déclaré à fin 2022 pour les actions «
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Valorisation de la recherche Programme n° 422 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1466,7 +1428,6 @@ Un retour cumulé de 137 M€ a été déclaré à fin 2022 pour les actions «
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Valorisation de la recherche Programme n° 422 49 -->
 
 <!-- tableau id=p049-t152 pages=49 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1487,7 +1448,6 @@ Un retour cumulé de 137 M€ a été déclaré à fin 2022 pour les actions «
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Valorisation de la recherche Programme n° 422 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -1528,7 +1488,6 @@ Un retour cumulé de 137 M€ a été déclaré à fin 2022 pour les actions «
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Valorisation de la recherche Programme n° 422 51 -->
 
 <!-- tableau id=p051-t164 pages=51 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1562,14 +1521,12 @@ Un retour cumulé de 137 M€ a été déclaré à fin 2022 pour les actions «
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Valorisation de la recherche Programme n° 422 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 Les autorisations d’engagement correspondant à l’intégralité du PIA 3 ont été ouvertes en 2017, soit 10  Md€ (10,3 Md€ après redéploiements depuis les PIA 1 et 2 et/ou transferts). Les CP destinés à couvrir les AE sont ouverts chaque année depuis 2018 pour être versés sur les comptes au Trésor des quatre opérateurs du PIA 3  : la Caisse des dépôts et consignations (CDC), Bpifrance, l’Agence de l’environnement et de la maîtrise de l’énergie (ADEME) et l’Agence nationale de la recherche (ANR).
 
 Sur les 3,5 Mds d’engagements ouverts sur le programme 422, au 31/12/2022, 3 066 M€ de CP avaient été versés et 419 M€ restaient à payer pour couvrir l’enveloppe des actions du P422. Les échéanciers de paiement sont revus à la lumière des mouvements qui ont été opérés sur les programmes depuis 2018 ainsi que des besoins liés à l’état de la mise en œuvre des actions retracée par ailleurs dans le jaune budgétaire dédié.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Valorisation de la recherche Programme n° 422 53 -->
 
 ### Justification par action
 
@@ -1601,7 +1558,6 @@ L’action « Intégration des SATT, incubateurs et accélérateurs », encadr
 L’exécution de dépenses est conforme à la prévision initiale.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Valorisation de la recherche Programme n° 422 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p054-t161 pages=54 -->
 - **Titre** : ACTION 02 – Fonds national post-maturation "Frontier venture"
@@ -1635,7 +1591,6 @@ En outre, en réponse à la crise sanitaire et ses conséquences, des mesures ex
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Valorisation de la recherche Programme n° 422 55 -->
 
 <!-- tableau id=p055-t161 pages=55 -->
 - **Titre** : ACTION 03 – Démonstrateurs et territoires d'innovation de grande ambition
@@ -1661,7 +1616,6 @@ En 2022, 20 M€ ont été versés à la CDC en subventions et 50 M€ en fond
 - Volet « Démonstrateurs » : Ce volet vise à financer des projets de démonstration de solutions et technologies innovantes dans le domaine de la transition écologique et énergétique : énergies renouvelables, réseaux intelligents et stockage de l’énergie, efficacité énergétique (bâtiment, industrie, agriculture), économie circulaire, écosystèmes et biodiversité. Ces innovations ont pour principaux objectifs de :
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Valorisation de la recherche Programme n° 422 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 - générer de la croissance pour l’économie française et développer des emplois durables dans le domaine de la transition écologique et énergétique en réduisant l’impact environnemental ;
 
@@ -1686,7 +1640,6 @@ En 2022, 100 M€ ont été versés à l’ADEME en fonds propres, 39 M€ en 
 Le dernier versement à l’ANR dans le cadre de cette action s’est élevé à 84 M€ en 2022 conformément à la trajectoire définie pour la mise en œuvre du projet
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Valorisation de la recherche Programme n° 422 57 -->
 
 <!-- tableau id=p057-t152 pages=57 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1721,7 +1674,6 @@ L’action « Nouveaux écosystèmes d’innovation » vise à poursuivre le f
 \2. S’agissant du volet relatif aux SATT, l’avenant n° 5 du 27 décembre 2017 à la convention du 29 juillet 2010 entre l’État et l’ANR relative au « Fonds national de valorisation » doit permettre d’assurer une couverture plus large du territoire national, notamment les territoires d’outre-mer, par un nombre limité d’expérimentations complémentaires des SATT. 30 M€ au titre du PIA 3 y sont consacrés. Les expérimentations complémentaires concernent les projets suivants :
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Valorisation de la recherche Programme n° 422 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 - Quatre projets ont été retenus pour financement liés à l’extinction de la SATT Grand Centre : « C-Valo » regroupant des établissements présents sur les sites de Tours et d’Orléans, projet porté par l’Université de Tours ; « Agence Alienor Transfert » regroupant des établissements présents sur les sites de Poitiers et de Limoges, porté par l’Université Confédérale Léonard de Vinci ; « Clermont Auvergne Innovation » porté par la SAS ex SATT Grand Centre dont l’objet social et l’actionnariat ont évolué en 2019 pour devenir SAS Clermont Auvergne Innovation au bénéfice des acteurs du site de Clermont Ferrand ; « AST La Rochelle » sur le site de la Rochelle porté par la SATT Aquitaine Science transfert.
 
@@ -1755,7 +1707,6 @@ Le versement d’1 M€ au titre du volet d’IHU vient solder le versement de 
 Dans la continuité des PIA 1 et 2, cette action vise à accélérer le passage du laboratoire de recherche à la commercialisation en continuant à alimenter les écosystèmes performants par des financements réguliers compétitifs alloués à des projets ambitieux. Cette action dotée de 960 M€ après redéploiements, est constituée de 4 volets, pilotés par 3 opérateurs du PIA 3.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Valorisation de la recherche Programme n° 422 59 -->
 
 1) Le volet « Accélération des SATT », régi par l’avenant n° 6 du 28 décembre 2017 à la convention du 29 juillet 2010 entre l’État et l’ANR relative à l’action « Fonds national de valorisation ». En 2022, à la suite des résultats de l’AAP dédié, 182,7 M€ ont été octroyés par décision du Premier ministre afin de permettre à 12 SATT de poursuivre leur autonomisation financière progressive après échéance du PIA 1 et de mener à bien leur mission de valorisation des inventions issues des laboratoires de recherche (maturation, transfert, prestations…). Les projets sont en cours mise en œuvre. Un montant de 70 M€ a été versé à l’ANR pour couvrir les besoins.
 
@@ -1780,7 +1731,6 @@ Conformément au rythme prévisionnel de décaissement actualisé dans les conve
 4) Le volet « Transports et mobilité durables », régi par la convention du 15 décembre 2017 entre l’État et l’ADEME, pour lequel 125 M€ (83 M€ en subventions et 42 M€ en avances remboursables après redéploiements) sont destinés au financement de projets ambitieux et présentant un fort potentiel de retombées socio-économiques issus des travaux conduits par les structures de recherche et de valorisation de la recherche soutenue financièrement par l’État, dans le domaine des transports et de la mobilité, tous segments confondus. Un avenant n° 1 du 27 juillet 2020 à la convention permet (i) d’élargir les possibilités d’intervention de l’action notamment pour soutenir des projets de R&D portés par des entreprises, petites, moyennes ou grandes, seules ou associées au sein d’un consortium et soutenir des projets pouvant comporter des phases de recherche industrielle et aller jusqu’à la démonstration plus aval et (ii) de pleinement contribuer au financement du volet relatif à l’innovation et au développement industriel du plan de soutien à l’automobile lancé par le gouvernement en mai 2020. En 2022, 10 M€ ont été versés à l’ADEME en subventions et 5 M€ en avances remboursables. Au 31 décembre 2022, l’action était engagée à hauteur de 115  M€ et décaissée à hauteur de 58 M€.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Valorisation de la recherche Programme n° 422 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p060-t152 pages=60 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1798,7 +1748,6 @@ Conformément au rythme prévisionnel de décaissement actualisé dans les conve
 L’exécution 2022 s’explique par une mobilisation de 5,8M € de l’action 4 « Nouveaux écosystèmes d’innovation » vers l’action 5 « Accélération du développement des écosystèmes d’innovation performants ».
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Valorisation de la recherche Programme n° 422 61 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1824,7 +1773,6 @@ Cette section fait uniquement apparaître les dotations en subventions allouées
 # PROGRAMME 423 : Accélération de la modernisation des entreprises
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Accélération de la modernisation des entreprises Programme n° 423 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1859,7 +1807,6 @@ Au 31 décembre 2022, le volet subventionnel du programme a été engagé à hau
 ##### INDICATEUR 2.1 : Evolution du nombre de partenaires privés impliqués dans des projets d'innovation collaborative (PSPC)
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2022 Accélération de la modernisation des entreprises Bilan stratégique Programme n° 423 65 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1910,7 +1857,6 @@ Les informations contenues en matière de capital-innovation proviennent des don
 S’agissant du premier indicateur, le programme French Tech 120 est un dispositif d’accompagnement renforcé de la part de l’État à destination de 120 entreprises en capacité de devenir des leaders technologiques de rang mondial. Ces entreprises figurent parmi les plus prometteuses du pays et sont représentatives de la diversité des modèles de développement. La promotion 2021 intègre également les 40 entreprises du Next40 qui présentent le potentiel de devenir des leaders technologiques de rang mondial. Dans ce cadre, il apparaît pertinent de mesurer le nombre d’entreprises de la liste French Tech 120 ayant été soutenues par le PIA.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Accélération de la modernisation des entreprises Programme n° 423 Bilan stratégique PLR 2022 -->
 
 Sur la promotion 2022, le PIA a financé 108 projets, pour une aide totale octroyée cumulée de 448 M€ et représentant 59 entreprises du FT 120, soit près de la moitié. La promotion 2023 a été annoncée en février 2023.
 
@@ -1947,7 +1893,6 @@ L’objectif est d’augmenter chaque année la proportion d’acteurs ayant des
 En 2022, le nombre de nouveaux partenaires privés a atteint 46 nouveaux partenaires privés (60 partenaires au total). La tendance de cet indicateur est cependant à la baisse compte tenu du lancement de nouveaux dispositifs à compter de mi-2022 uniquement via le PIA 4 et France 2030.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Accélération de la modernisation des entreprises Programme n° 423 67 -->
 
 ## Présentation des crédits
 
@@ -2013,7 +1958,6 @@ En 2022, le nombre de nouveaux partenaires privés a atteint 46 nouveaux partena
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Accélération de la modernisation des entreprises Programme n° 423 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2042,7 +1986,6 @@ En 2022, le nombre de nouveaux partenaires privés a atteint 46 nouveaux partena
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Accélération de la modernisation des entreprises Programme n° 423 69 -->
 
 <!-- tableau id=p069-t136 pages=69 lignes="Prévision LFI 2021|Consommation 2021" -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -2085,7 +2028,6 @@ En 2022, le nombre de nouveaux partenaires privés a atteint 46 nouveaux partena
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Accélération de la modernisation des entreprises Programme n° 423 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2107,7 +2049,6 @@ En 2022, le nombre de nouveaux partenaires privés a atteint 46 nouveaux partena
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2022 Accélération de la modernisation des entreprises Justification au premier euro Programme n° 423 71 -->
 
 ## Justification au premier euro
 
@@ -2156,7 +2097,6 @@ En 2022, le nombre de nouveaux partenaires privés a atteint 46 nouveaux partena
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Accélération de la modernisation des entreprises Programme n° 423 Justification au premier euro PLR 2022 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -2165,7 +2105,6 @@ Le mouvement de 35 M€ depuis l’action « Accompagnement et transformation 
 L’ouverture de 50 M€ en AE et en CP sur le programme 423 a été permis par décret de transfert depuis le programme 103 afin de financer un nouveau dispositif intitulé « Défi-Num » dans le cadre de l’action « Adaptation et qualification de la main d’œuvre » opéré par la CDC. La convention a fait l’objet d’un avenant pour élargir le périmètre de l’action du PIA. Au total, 100 M€ ont été transférés en 2 fois.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2022 Accélération de la modernisation des entreprises Justification au premier euro Programme n° 423 73 -->
 
 <!-- tableau id=p073-t164 pages=73 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2199,12 +2138,10 @@ L’ouverture de 50 M€ en AE et en CP sur le programme 423 a été permis pa
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Accélération de la modernisation des entreprises Programme n° 423 Justification au premier euro PLR 2022 -->
 
 Les autorisations d’engagement correspondant à l’intégralité du PIA 3 ont été ouvertes en 2017, soit 10  Md€ (10,3 Md€ après redéploiements depuis les PIA 1 et 2 et/ou transferts). Les CP destinés à couvrir les AE sont ouverts chaque année depuis 2018 pour être versés sur les comptes au Trésor des quatre opérateurs du PIA 3  : la Caisse des dépôts et consignations (CDC), Bpifrance, l’Agence de l’environnement et de la maîtrise de l’énergie (ADEME) et l’Agence nationale de la recherche (ANR). Depuis 2018, 4,4 Md€ ont été engagés et, à fin 2021, il reste un montant de 449 M€ à couvrir sur l’enveloppe des actions du P423. Les échéanciers de paiement sont revus à la lumière des mouvements qui ont donc été opérés sur les programmes depuis 2018 ainsi que des besoins liés à l’état de la mise en œuvre des actions retracée par ailleurs dans le jaune budgétaire dédié.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2022 Accélération de la modernisation des entreprises Justification au premier euro Programme n° 423 75 -->
 
 ### Justification par action
 
@@ -2240,7 +2177,6 @@ Au 31 décembre 2022, la totalité de cette enveloppe a été engagée auprès d
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Accélération de la modernisation des entreprises Programme n° 423 Justification au premier euro PLR 2022 -->
 
 Les CP 2022 ont été versés conformément à la prévision initiale
 
@@ -2268,7 +2204,6 @@ Elle comprend tout d’abord une partie subventionnelle dotée de 790,8 M€ (5
 Au 31 décembre 2022, tous les dispositifs était clos. L’action était engagée à 93 % en 2022 sur son volet subventionnel.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2022 Accélération de la modernisation des entreprises Justification au premier euro Programme n° 423 77 -->
 
 Enfin, cette action comprend également une partie en fonds propres à hauteur de 715,527 M€ après redéploiements. Ces fonds propres initialement rattachés au fonds SPI-Société de projets industriels créé par la convention du 27 novembre 2014 entre l’État et Bpifrance relative à l’action « Projets industriels d’avenir » (PIAVE) seront mobilisés dans le cadre du SPI 2, faisant l’objet d’une nouvelle convention en date du 31 mars 2022 entre l’État, l’EPIC Bpifrance et la société par actions simplifiée Bpifrance Investissement relative au plan France 2030 (action « Accélération de la croissance (fonds propres) » - volet « Société de projets industriels 2 »). Le Fonds est également abondé par France 2030 pour atteindre un volume total d’1 Md€. Une première souscription a été effectuée 2022 à hauteur de 665,5 M€, 120 M€ de CP ont été versés en 2022 à Bpifrance. Sur cette tranche, 91 M€ ont été investis dans des fonds et 29 M€ décaissés au 31 décembre 2022.
 
@@ -2302,7 +2237,6 @@ L’exécution du volet subventionnel s’explique par une partie de dépenses v
 L’action « Industrie du futur », encadrée par la convention du 29 décembre 2017 entre l’État et Bpifrance relative au volet « Développement de l’offre », était initialement dotée de 150 M€ (75 M€ en subventions et 75 M€ en avances remboursables). Dans le cadre de la LFR 2019, ces crédits ont été redéployés vers l’action « Concours d’innovation », opérée par Bpifrance, dont la logique d’intervention en soutien du développement de l’offre est proche. En outre, les crédits du volet « Industrie du futur », initialement doté de 200 M€, avaient été intégralement redéployés en faveur du plan « Nano 2022 » du programme 422 en 2018.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Accélération de la modernisation des entreprises Programme n° 423 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p078-t161 pages=78 -->
 - **Titre** : ACTION 04 – Adaptation et qualification de la main d'oeuvre
@@ -2330,7 +2264,6 @@ Le volet «  Ingénierie de formations professionnelles d’offres d’accompag
 Le volet « French Tech ticket et diversité », rebaptisé « tremplin » dans le cadre d’un avenant n° 1 à la convention, a objectif de favoriser une plus grande diversité sociale dans l’écosystème de la French Tech et des start-ups en France, en soutenant des projets présentés par des entrepreneurs issus de la diversité sociale. L’appel à projets intitulé « French Tech tremplin », lancé en 2019, s’est déroulé en deux temps pour aider les porteurs de projets à démarrer leur entreprise ou à l’accélérer. Une première édition (2019-2020) du concours a permis de mobiliser, dans 18 capitales et communautés French Tech, 400 candidats en phase « prépa » et 800 en phase « incubation », principalement issus de quartiers dits « politique de la ville », moins diplômés en moyenne. Parmi les projets, certains ont rencontré un certain succès (par exemple 2 projets classé parmi les « 100 start-up où investir en 2021 » du magazine Challenges). Au total, 331 entrepreneurs ont obtenu des financements pour un montant total de 10,5 M€.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2022 Accélération de la modernisation des entreprises Justification au premier euro Programme n° 423 79 -->
 
 Une deuxième édition, lancée à l’été 2021, a donné lieu à la sélection de 328 projets, sur 500 dossiers déposés pour la phase prépa et 266 projets pour la phase « incubation » pour un montant total d’aide 11,2 M€.
 
@@ -2366,7 +2299,6 @@ Les opérateurs de cette action sont Bpifrance, à hauteur de 293 M€ (198,4 
 Le Concours d’innovation vise à favoriser l’émergence accélérée d’entreprises leaders sur leur domaine et pouvant prétendre à une envergure mondiale. L’expérience du Concours mondial d’innovation (complété par l’appel à projets Initiative PME, le Concours d’innovation numérique et les Initiatives innovantes dans l’agriculture et l’agroalimentaire) a montré tout l’intérêt d’un accompagnement dans la durée des start-ups et PME. Cette approche est ici pérennisée et étendue à d’autres secteurs. L’action a vocation à accompagner des startups et PME dans leurs projets d’innovation en élargissant les champs proposés par les actions des précédents PIA. Par ailleurs, la part de l’action «  Concours d’innovation » opérée par Bpifrance est ouverte à la territorialisation sous la dénomination de « Projets d’innovation ».
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Accélération de la modernisation des entreprises Programme n° 423 Justification au premier euro PLR 2022 -->
 
 Dans ce cadre, l’octroi des financements est co-décidé : 124,8 M€ (après redéploiements) sont dédiés à la création de guichets, à parité avec les Conseils régionaux, pour financer les projets demandant moins de 500  k€ d’aide et s’inscrivant dans les priorités des SRDEII (schémas régionaux de développement économique, d’innovation et d’internationalisation). Au 31 décembre 2022, 943 entreprises pour 986 projets (dont 35 en 2022) ont été soutenues à parité entre l’État et les Régions, pour un montant d’aide décidé (part État) de 124,03 M€.
 
@@ -2400,7 +2332,6 @@ Le FNA 2 a vocation à renforcer les fonds d’investissement intervenant à l�
 Le FNA2 poursuit la stratégie initiée par le premier FNA, en recherchant l’accroissement de l’investissement privé et l’effet de levier, et en permettant au secteur de consolider son modèle de rentabilité et de prendre plus largement son autonomie. Ainsi, le FNA 2 permettra le changement d’échelle du capital amorçage en France et donc la pérennité des entreprises innovantes grâce à des tours de table plus importants et donc de plus gros tickets d’investissement. Au 31 décembre 2022, le FNA 2 a souscrit 410 M€ dans 20 fonds, et décaissé 106 M€.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2022 Accélération de la modernisation des entreprises Justification au premier euro Programme n° 423 81 -->
 
 <!-- tableau id=p081-t234 pages=81 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2426,7 +2357,6 @@ L’exécution est conforme à la prévision initiale.
 L’action « Fonds à l’internationalisation des PME » était dotée initialement de 200 M€ en crédits de fonctionnement ; ces derniers transitent par le compte d’affectation spéciale « Participations financières de l’État » Pour la mise en œuvre de cette action, il a été créé le Fonds pour la croissance par l’internationalisation, encadré par la convention du 29 novembre 2017 entre l’État et la Caisse des dépôts et consignations, destiné à accompagner les prises de position stratégiques des PME et ETI françaises à l’étranger, qui souhaitent passer par des acquisitions ciblées permettant soit d’acquérir une technologie spécifique, soit étendre une aire commerciale. Pour cela, une première tranche de 100  M€ avait été souscrite en 2018 et les CP versés à l’opérateur. Néanmoins, aucun projet n’était parvenu jusqu’au stade du comité d’engagement, dans un contexte de marché des opérations transfrontalières très ralenti par la crise sanitaire et ce pour une durée indéterminée. Constatant cette situation, il a été mis fin de manière anticipée au Fonds. L’intégralité des crédits disponibles a été redéployée en 2020 et en 2021.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Accélération de la modernisation des entreprises Programme n° 423 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p082-t161 pages=82 -->
 - **Titre** : ACTION 08 – Fonds de fonds "Multicap Croissance" n° 2
@@ -2461,7 +2391,6 @@ L’action « Grands défis » est à présent dotée de deux volets :
 - Un volet encadré par la convention du 26 décembre 2019 entre l’État et la Caisse des dépôts relative au programme d’investissements d’avenir (action « Grands défis ») et publiée au Journal officiel du 28 décembre 2019. Dans ce cadre, 500 M€ seront mobilisés afin de mettre en œuvre certaines recommandations exprimées par M. Philippe Tibi dans son rapport sur le financement des entreprises technologiques françaises.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2022 Accélération de la modernisation des entreprises Justification au premier euro Programme n° 423 83 -->
 
 Dans la logique de ces recommandations, elle permettra principalement d’apporter des capitaux massifs, selon le principe de l’investisseur avisé, à des fonds d’investissement prenant des participations dans des sociétés technologiques cotées ou lors de leur introduction en bourse (« Global Tech  ») afin, d’une part, de faire monter en compétences les équipes de gestion dans le secteur technologique aujourd’hui peu couvert par les gestionnaires d’actifs et, d’autre part, d’accompagner des start-up au fort potentiel de croissance dans leur développement. De nombreux fonds cotés et non cotés ont été auditionnés par le comité technique de l’initiative dont le pilotage est assuré par la DG Trésor et auquel participe le SGPI aux côtés des 20 autres investisseurs partenaires de l’initiative. Sur le segment du marché coté, objet du volet Global tech, treize fonds sont désormais labellisés par l’initiative. Chaque investisseur partenaire peut désormais procéder selon ses propres méthodes et procédures à la sélection effective des fonds labellisés.
 
@@ -2486,7 +2415,6 @@ Les CP pour 2022 ont été mobilisés pour la souscription du fonds SPI 2 (actio
 # PROGRAMME 424 : Financement des investissements stratégiques
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Financement des investissements stratégiques Programme n° 424 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -2513,7 +2441,6 @@ Enfin, l’unification des dispositifs sous une seule et même gouvernance « F
 - Sur le plan opérationnel : les stratégies nationales intégrées aux nouveaux objectifs France 2030 sont en cours de mise en œuvre, la programmation des nouveaux secteurs stratégiques identifiés (espace, fonds marins) a été validée par la gouvernance interministérielle. Au total, 90 procédures de sélection ont été lancées depuis le printemps 2021, dont 57 depuis 2022 au titre du présent programme. Au 31 décembre 2022 (vision cumulée depuis le printemps 2021), 6 Md€ ont été formellement engagés auprès de porteurs de projets et de lauréats. Cela représente 1056 projets pour plus de 1400 bénéficiaires uniques.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2022 Financement des investissements stratégiques Bilan stratégique Programme n° 424 87 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -2526,7 +2453,6 @@ Enfin, l’unification des dispositifs sous une seule et même gouvernance « F
 ##### INDICATEUR 2.1 : Effet de levier du PIA 4 sur des cofinancements publics et privés
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Financement des investissements stratégiques Programme n° 424 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2569,7 +2495,6 @@ En premier lieu, les indicateurs ont évolué pour le prochain PAP depuis la ref
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Financement des investissements stratégiques Programme n° 424 89 -->
 
 Commentaires techniques
 
@@ -2584,7 +2509,6 @@ Les premiers lauréats dans le cadre des stratégies nationales ayant été majo
 La maquette de performance du programme 424 a été revue en 2022 pour (i) élargir les indicateurs transverses au périmètre de France 2030, et (ii) proposer de nouveaux indicateurs permettant d’intégrer les objectifs de France 2030 et de le mettre en cohérence avec la démarche d’évaluation in itinere amorcée dans le PIA 4 et repris au dans le cadre de la gouvernance de France 2030. Aussi, les indicateurs issus du PAP 2022 n’ont pas pu être récoltés du fait de ce changement méthologique auprès des opérateurs et des porteurs de projet en cours d’année.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Financement des investissements stratégiques Programme n° 424 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits
 
@@ -2639,7 +2563,6 @@ La maquette de performance du programme 424 a été revue en 2022 pour (i) élar
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Financement des investissements stratégiques Programme n° 424 91 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2676,7 +2599,6 @@ La maquette de performance du programme 424 a été revue en 2022 pour (i) élar
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Financement des investissements stratégiques Programme n° 424 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p092-t152 pages=92 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2717,7 +2639,6 @@ La maquette de performance du programme 424 a été revue en 2022 pour (i) élar
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Financement des investissements stratégiques Programme n° 424 93 -->
 
 <!-- tableau id=p093-t136 pages=93 -->
 - **Titre** : DÉCRETS DE VIREMENT
@@ -2737,7 +2658,6 @@ La maquette de performance du programme 424 a été revue en 2022 pour (i) élar
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Financement des investissements stratégiques Programme n° 424 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -2786,7 +2706,6 @@ Le passage du PLF à la LFI en AE et en CP s’explique par :
 - l’annulation de 1,7 M€ en AE et en CP lié à l’amendement II-936 relatif aux emplois du SGPI.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2022 Financement des investissements stratégiques Justification au premier euro Programme n° 424 95 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -2797,7 +2716,6 @@ Les mouvements de crédits s’expliquent :
 - par l’annulation de 90 M€ transférés vers le programme 149 pour des actions dans le domaine agricole et de 755 k€ transférés vers le programme 129 en faveur du SIG pour les actions de communication du programme France 2030.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Financement des investissements stratégiques Programme n° 424 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p096-t164 pages=96 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2831,14 +2749,12 @@ Les mouvements de crédits s’expliquent :
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2022 Financement des investissements stratégiques Justification au premier euro Programme n° 424 97 -->
 
 A la suite du lancement de France 2030, les AE du programme 424 ont été abondées de 28  Md€ et se sont ajoutées au 12,5 Md€ du volet « innovation dirigée » du PIA 4 pour atteindre au total 40,4 Md€ d’AE disponibles (après transferts). Les CP destinés à couvrir les AE sont ouverts depuis la LFI 2021 pour être versés sur les comptes au Trésor des quatre opérateurs du PIA 4 : la Caisse des dépôts et consignations (CDC), Bpifrance, l’Agence de l’environnement et de la maîtrise de l’énergie (ADEME) et l’Agence nationale de la recherche (ANR).
 
 En AE, à la fin 2022, avec une consommation de 10,5 Md € en 2021 et de 22,6 Md€ d’AE en 2022, 7,3 Md€ restent à engager. En CP, après une consommation de 5,5 Md€ de CP (1,5 Mds € en 2021 et 4 Mds€ en 2022), 34,9 Md€ restaient à payer pour couvrir l’enveloppe des actions du programme 424, déjà engagées et restant à engager.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Financement des investissements stratégiques Programme n° 424 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -2870,7 +2786,6 @@ S’agissant plus spécifiquement des PEPR, l’action est mise en œuvre à tra
 La liste des PEPR par stratégie et leurs enveloppes est récapitulée infra :
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2022 Financement des investissements stratégiques Justification au premier euro Programme n° 424 99 -->
 
 <!-- tableau id=p099-t114 pages=99 -->
 | Objectif/Levier | PEPR | Financement alloué | Pilotes scientifiques |
@@ -2904,7 +2819,6 @@ La liste des PEPR par stratégie et leurs enveloppes est récapitulée infra :
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Financement des investissements stratégiques Programme n° 424 Justification au premier euro PLR 2022 -->
 
 Au 31 décembre 2022, 216 M€ avaient été engagés auprès de porteurs de projets comme suit :
 
@@ -2938,7 +2852,6 @@ Cette action, dotée initialement dotée d’1,5 Md€, a été portée à 3 M
 - des programmes d’innovation de rupture sur le modèle des « grands défis » financés par le Fonds pour l’innovation et l’industrie, qui constituent des formes d’actions nouvelles dans lesquelles la prise de risque est particulièrement favorisée. L’ambition est d’identifier les ruptures technologiques, qui répondent à des enjeux majeurs de transition et qui sont souvent susceptibles d’irriguer plusieurs marchés (technologies diffusantes). A titre d’exemple, des Grands défis ont été lancés sur la certification des systèmes fondés sur l’Intelligence artificielle (« IA de confiance ») ou sur la bioproduction dédiée à la santé
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2022 Financement des investissements stratégiques Justification au premier euro Programme n° 424 101 -->
 
 - l’accompagnement de projets de R&D portés par des entreprises, seules ou en consortium, en partenariat avec des laboratoires de recherche publique (validation de preuves de concept, développement de prototypes, levée de verrous technologiques) ;
 
@@ -2985,7 +2898,6 @@ Enfin, un appel à projets générique transverse, piloté par l’ANR, a été 
 En 2023, il a été décidé de financer 17 projets couvrant 16 stratégies pour un volume maximal sur 5 ans de 269 M€.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Financement des investissements stratégiques Programme n° 424 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p102-t152 pages=102 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3026,7 +2938,6 @@ Ces démonstrations en conditions réelles sont essentielles pour :
 - consolider les points qui le nécessitent avant de déployer vers des échelles plus larges.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2022 Financement des investissements stratégiques Justification au premier euro Programme n° 424 103 -->
 
 Avec France 2030, en plus des stratégies nationales déjà lancées, l’action viendra soutenir les premières réalisations industrielles de projets innovants dans différents domaines, comme les énergies renouvelables, les industries culturelles, les puces électroniques, le bois de construction, soit de nouveaux domaines, comme l’espace ou les robots industriels.
 
@@ -3055,7 +2966,6 @@ Parmi les dispositifs actuellement ouverts et/ou en cours de sélection :
 Au 31 décembre 2022, 443 projets étaient soutenus par l’action « Démonstration en conditions réelles, amorçage et premières commerciales » pour un montant de 1,8 Md€ engagés en subventions et avances remboursables et dont 350 M€ avaient déjà été décaissés au profit des bénéficiaires.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Financement des investissements stratégiques Programme n° 424 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p104-t152 pages=104 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3089,7 +2999,6 @@ Avec France 2030, en plus des stratégies nationales déjà lancées, elle contr
 Depuis 2021, ce sont 18 dispositifs (appels à projets/appels à manifestation d’intérêt) au total qui ont été lancés et ont donné lieu à sélection de projets. Un grand nombre est encore ouvert et/ou en cours de sélection. L’année 2022 a été marquée par le lancement des appels à projet suivants :
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2022 Financement des investissements stratégiques Justification au premier euro Programme n° 424 105 -->
 
 - « Soutien au déploiement des projets eFRAN » : lancé dans le cadre de la mission interministérielle sur le numérique éducatif, l’appel à projets eFRAN (espaces de formation, de recherche et d’animation numériques) a pour objectif de favoriser les partenariats entre le monde de l’éducation, de la recherche et de l’industrie, avec le soutien de l’autorité académique, pour le développement de territoires éducatifs d’innovation numérique. Au 31 décembre 2022, 23 avaient été sélectionnés pour un montant de 20,5 M€ engagés (dont 17,7 M€ décaissés aux bénéficiaires).
 
@@ -3119,7 +3028,6 @@ Au 31 décembre 2022, 1,8 Md€ avaient été formellement engagés auprès de 
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Financement des investissements stratégiques Programme n° 424 Justification au premier euro PLR 2022 -->
 
 L’exécution laisse apparaître des AE non consommées à hauteur de 1,75 Md€ en raison des enveloppes dont l’emploi n’a pas encore été finalisé, et une sous-consommation de CP de 80 M€ en raison de l’ajustement aux rythmes de mise en œuvre des dispositifs opérationnels de l’action ainsi qu’un transfert de 40 M€ vers le programme 149 destiné au financement des dispositifs de guichet dans le domaine des « agroéquipements », du renouvellement forestier et du soutien aux filières.
 
@@ -3151,7 +3059,6 @@ Elle se décompose des instruments suivants :
 Enfin, d’autres instruments sont en cours d’élaboration, notamment pour succéder au Fonds national d’amorçage n°  2 ainsi que pour soutenir des projets particuliers comme les fermes de demain dans l’agriculture
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2022 Financement des investissements stratégiques Justification au premier euro Programme n° 424 107 -->
 
 <!-- tableau id=p107-t152 pages=107 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3185,7 +3092,6 @@ Au regard de la programmation définie à ce jour, l’enveloppe disponible a é
 A ce jour, une dizaine de dispositifs (appels à projets et appels à manifestation d’intérêt) a été lancé depuis mars 2022 et continuent à être déployés.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Financement des investissements stratégiques Programme n° 424 Justification au premier euro PLR 2022 -->
 
 Les derniers appels à projets lancés en 2022 ont déjà donné lieu à des engagements auprès de bénéficiaires  au 31 décembre 2022 :
 
@@ -3211,7 +3117,6 @@ Les derniers appels à projets lancés en 2022 ont déjà donné lieu à des eng
 L’exécution 2022 fait apparaître des restes à réaliser de 1,6983 Md€ en AE (discussions en cours). En CP, 50 M€ ont été transférés au P149.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2022 Financement des investissements stratégiques Justification au premier euro Programme n° 424 109 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -3241,7 +3146,6 @@ Cette section fait uniquement apparaître les dotations en subventions allouées
 # PROGRAMME 425 : Financement structurel des écosystèmes d'innovation
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Financement structurel des écosystèmes d'innovation Programme n° 425 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -3264,7 +3168,6 @@ Une enveloppe de 6 Md€ d’AE a ainsi été ouverte en 2022 pour abonder les 
 S’agissant du volet subventionnel, toutes les conventions entre l’État et les opérateurs chargés de la mise en œuvre des 2 actions et de ses différents volets ont été publiées au Journal officiel de la République française et ont été ajustées en fonction des besoins avec la mise en place des mesures pour France 2030. Les dotations correspondantes ont été consommées lors de la mise en place du cadre juridique et, à fin 2022, sur 10 Md€ d’AE disponibles, un montant de 7,7 Md€ a été engagé et confié aux opérateurs. Les crédits de paiement 2022 ont été intégralement versés aux opérateurs, pour un montant total versé en 2 ans de plus de 1,9 Md€. Les conventions relatives aux nouveaux fonds issus de l’action 3 sont en cours d’élaboration. Depuis 2021, 17 appels à projets ont été lancés, dont 9 depuis début 2022. En outre, 5 Md€ ont été formellement engagés auprès de porteurs de projets (yc IDNC et FII).
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2022 Financement structurel des écosystèmes d'innovation Bilan stratégique Programme n° 425 113 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -3275,7 +3178,6 @@ S’agissant du volet subventionnel, toutes les conventions entre l’État et l
 ##### INDICATEUR 1.2 : Écart entre la croissance des entreprises aidées par Bpifrance financement et celle des entreprises comparables
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Financement structurel des écosystèmes d'innovation Programme n° 425 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3330,7 +3232,6 @@ La population des entreprises aidées dans le cadre du programme « Aides guich
 En fonction des effectifs des cellules obtenues, un travail est entrepris pour réaliser des regroupements en strates représentatives. Le taux de croissance, entre les années n-5 et n-2, du CA des entreprises aidées en année n-9 (engagement) par un dispositif d’innovation de Bpifrance Financement est obtenu par la sommation des taux de croissance de chaque strate, pondérés par la part du CA des entreprises de chaque strate dans le total du CA des entreprises aidées par un dispositif d’innovation de Bpifrance Financement pour le compte de l’État.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2022 Financement structurel des écosystèmes d'innovation Objectifs et indicateurs de performance Programme n° 425 115 -->
 
 Le taux de croissance des entreprises similaires est obtenu avec les pondérations visées à l’alinéa précédent, sur la base des taux de croissance de chaque strate d’une population d’entreprises françaises de stratification identique.
 
@@ -3345,7 +3246,6 @@ Pour 2022, le nombre d’entreprises innovantes financées par l’action 2 « 
 -256 financés dans le cadre du volet « aides nationales » (projets soutenus pour les dispositifs i-LAB, i-NOV, i-DEMO, Première Usine).
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Financement structurel des écosystèmes d'innovation Programme n° 425 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits
 
@@ -3388,7 +3288,6 @@ Pour 2022, le nombre d’entreprises innovantes financées par l’action 2 « 
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Financement structurel des écosystèmes d'innovation Programme n° 425 117 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3436,7 +3335,6 @@ Pour 2022, le nombre d’entreprises innovantes financées par l’action 2 « 
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Financement structurel des écosystèmes d'innovation Programme n° 425 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3467,7 +3365,6 @@ Pour 2022, le nombre d’entreprises innovantes financées par l’action 2 « 
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2022 Financement structurel des écosystèmes d'innovation Justification au premier euro Programme n° 425 119 -->
 
 ## Justification au premier euro
 
@@ -3510,7 +3407,6 @@ Le passage du PLF à la LFI en AE et en CP s’explique par l’ouverture de 6 �
 Le montant de 11 M€ en AE correspond à une mesure de périmètre relative aux concours i-lab initialement budgétés sur le P172 et désormais intégrés dans le P425.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Financement structurel des écosystèmes d'innovation Programme n° 425 Justification au premier euro PLR 2022 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -3521,7 +3417,6 @@ Les mouvements de crédits s’expliquent :
 - par un transfert de 60 M€ en AE=CP vers les programmes 139, 140 et 141 pour constituer le fonds pour l’innovation pédagogique dans le cadre du conseil national de la refondation
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2022 Financement structurel des écosystèmes d'innovation Justification au premier euro Programme n° 425 121 -->
 
 <!-- tableau id=p121-t164 pages=121 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -3555,7 +3450,6 @@ Les mouvements de crédits s’expliquent :
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Financement structurel des écosystèmes d'innovation Programme n° 425 Justification au premier euro PLR 2022 -->
 
 A la suite du lancement de France 2030, les AE du programme 425 ont été abondées de 6 Md€ en 2022 et se sont ajoutés au volet structurel du PIA 4 pour atteindre un montant de 9,97 Md€ d’AE sur le P425 (après transferts).
 
@@ -3564,7 +3458,6 @@ Les CP destinés à couvrir les AE sont ouverts chaque année depuis 2021 pour �
 En AE, à la fin 2022, avec une consommation de 7,7 Md€ depuis 2021, 2,2 Md€ resteront à engager. En CP, après une consommation de 1,9 Md€ de CP (0,5 Ms € en 2021 et 1,4 Mds€ en 2022), 8,6 Md€ restaient à payer pour couvrir l’enveloppe des actions du programme 424, déjà engagées et restant à engager.
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2022 Financement structurel des écosystèmes d'innovation Justification au premier euro Programme n° 425 123 -->
 
 ### Justification par action
 
@@ -3596,7 +3489,6 @@ Initialement, le volume cible d’aide s’élevait à 4,25 Md€ sur 5 ans, d�
 Au regard de la programmation définie à ce jour, l’ANRgère une enveloppe de 2,74 Md€ et la Caisse des dépôts et consignations une enveloppe de 250 M€. En 2022, 160 M€ ont été versés à l’ANR et 25 M€ à la CDC en CP.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Financement structurel des écosystèmes d'innovation Programme n° 425 Justification au premier euro PLR 2022 -->
 
 L’enveloppe sera mobilisée plus particulièrement au travers de trois dispositifs :
 
@@ -3625,7 +3517,6 @@ Enfin, une vague 6 pour les RHU dans la continuité du PIA 3 est actuellement ou
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2022 Financement structurel des écosystèmes d'innovation Justification au premier euro Programme n° 425 125 -->
 
 L’exécution 2022 laisse apparaître des restes à réaliser à hauteur de 260 M€ en AE en raison d’un transfert de 60 M€ (AE = CP) vers les programmes 139, 140 et 141 pour alimenter un fonds d’innovation pédagogique et un décalage de consommation de 200 M€ dont l’emploi est encore en discussion.
 
@@ -3651,7 +3542,6 @@ Ce volet est financé à la fois par les crédits du présent programme et par d
 \2. Les aides nationales encadrées par la convention du 14 mai 2021 entre l’État, l’EPIC Bpifrance et la société anonyme Bpifrance relative au programme d’investissements d’avenir (action « aides à l’innovation bottom-up », volet « aides nationales »). Dotées d’un volume cible de 2,3 Md€ sur 5 ans (PIA 4 et FR30), elles englobent :
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Financement structurel des écosystèmes d'innovation Programme n° 425 Justification au premier euro PLR 2022 -->
 
 - les concours d’innovation à destination des start-ups et PME, qui accompagnent la création et la croissance d’entreprises innovantes et fortement technologiques, à travers des aides destinées à orienter les jeunes chercheurs vers la création d’entreprises, à valoriser les résultats de la recherche publique, et enfin à financer des projets d’innovation à fort potentiel portés par des start-ups et des PME. Les lauréats des concours d’innovation interviennent sur différentes thématiques : numérique, santé, transports et mobilités durables, énergies renouvelables, etc. Ils représentent un volume cible de 500 M€ sur 5 ans. Tout comme dans le PIA 3, ils seront organisés en différentes vagues. 93 projets ont bénéficié d’une aide 72 M€ au titre des vagues 8 et 9 des concours d’innovation. Pour l’édition 2022 du Concours d’innovation i-Lab, le jury d’experts a distingué 78 lauréats, à hauteur de 28,4 M€. Cette 24e édition se caractérise par une majorité de projets lauréats issus de la recherche publique (70 %), par une prédominance des domaines de la santé et du numérique (81,6 % des projets lauréats) et par une hausse de la part des femmes qui représentent 17 % des lauréats, contre 13 % en 2021.
 
@@ -3672,7 +3562,6 @@ Le cadre juridique général qui vient d’être adopté à vocation à se décl
 Avec 363,9 M€ déjà engagés dans 11 conventions, soit 727,7 M€ en incluant l’engagement des conseils régionaux, le nouveau volet du PIA régionalisé est pleinement déployé. 4 conventions sont en cours de signature (Normandie, Guadeloupe et Guyane ainsi qu’avec Mayotte) soit un engagement complémentaire à attendre de 62,3 M€.
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2022 Financement structurel des écosystèmes d'innovation Justification au premier euro Programme n° 425 127 -->
 
 30 M€ de CP ont été versés afin d’alimenter la mise en œuvre du PIA régionalisé. Au niveau des projets, au 31 décembre 2022, 25 M€ avaient déjà été engagés au profit de 111 projets :
 
@@ -3710,7 +3599,6 @@ Les fonds propres de France 2030 sont souscrits par tranche et transitent par le
 En 2022, la Convention entre l’État, l’EPIC Bpifrance et la société par actions simplifiée Bpifrance Investissement relative au fonds Multcap croissance n° 4 a été signée le 14 septembre 2022 et publiée au Journal officiel le 16 septembre 2022 : il a vocation à soutenir l’émergence de fonds de capital-risque et de « growth » français à hauteur de 1,1 Md€ consommées en AE en 2022. Une première tranche de souscription à hauteur de 600  M€ a été effectuée en
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Financement structurel des écosystèmes d'innovation Programme n° 425 Justification au premier euro PLR 2022 -->
 
 2022, le montant de CP correspondant à cette première tranche versé a été à Bpifrance. Au 31 décembre 2022, 110 M€ avaient été engagés par le fonds Multicap croissance 4 dont 600 k€ décaissés.
 
@@ -3729,7 +3617,6 @@ Le Fonds de fonds « Scale-Up », géré par le Fonds européen d’investisse
 L’exécution 2022 est conforme à la prévision initiale. Les AE non consommées seront consacrées aux instruments en cours d’élaboration.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2022 Financement structurel des écosystèmes d'innovation Justification au premier euro Programme n° 425 129 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 

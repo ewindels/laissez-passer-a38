@@ -30,7 +30,6 @@ errata: []
 # 2018
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Mission Santé
 
@@ -77,7 +76,6 @@ Dépense budgétaire (CP exécutés)
 [^1]: 1 338
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION SANTÉ 3 -->
 
 ###### Graphique n° 2 : Mission Santé - dépenses (en M€)
 
@@ -108,7 +106,6 @@ Dépense budgétaire (CP exécutés)
 AE CP
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ## Synthèse
 
@@ -131,7 +128,6 @@ Par ailleurs, les crédits ouverts en LFI 2018 pour l’agence de santé de Wall
 Les dépenses des quatre opérateurs recevant des concours financiers de la mission (ANSP, ANSM, INCa et ANSES) sont restées quasiment stables en 2018 à périmètre constant, avec une hausse limitée à 2 M€.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION SANTÉ 5 -->
 
 En particulier, les dépenses de l’ANSP, créée en 2016 par fusion de l’INPES, de l’InVS, de l’EPRUS et du GIP ADALIS, sont restées constantes en 2018, alors qu’elles avaient augmenté en 2017.
 
@@ -148,7 +144,6 @@ L’efficacité et l’efficience des dépenses fiscales rattachées à la missi
 Une réévaluation de l’efficacité et de l’efficience des dépenses fiscales rattachées à la mission apparaît ainsi souhaitable, en vue d’une évolution ou de la suppression des dispositifs qui seraient évalués négativement.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 # Recommandations
 
@@ -161,7 +156,6 @@ Recommandation n° 1 (DGS) : Préciser dans le projet annuel de performances la 
 #### Recommandation n° 4 (DSS/DGS) : Procéder à la revue des dépenses fiscales rattachées à la mission Santé afin de pouvoir évaluer leur efficacité, et étudier, le cas échéant, leur suppression ou leur évolution (recommandation réitérée).
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION SANTÉ 7 -->
 
 ## Sommaire
 
@@ -176,7 +170,6 @@ Introduction ...................................................................
 2.1 Des dépenses fiscales qui n’ont pas été réévaluées sur la période récente ..................................................................... 29 2.2 Une progression des concours financiers aux opérateurs plus soutenue qu’en 2017............................................................. 31 2.3 Des indicateurs de performance révisés, mais qui restent centrés sur la gestion ............................................................ 37 2.4 Des dépenses totales de la mission globalement stables depuis 2012 ...................................................................................... 39
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ## Introduction
 
@@ -191,14 +184,12 @@ La mission présente la caractéristique de ne comporter que des crédits releva
 Les crédits de la mission ne résument toutefois pas l’effort financier en matière de santé publique, puisque cette politique relève de nombreux autres acteurs (organismes de sécurité sociale, agences régionales de santé, agences sanitaires) et d’autres programmes du budget de l’État, notamment le programme 124. En outre, la mission comporte aussi des dépenses fiscales, qui sont vues comme des outils de la politique de santé.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION SANTÉ 9 -->
 
 La mission Santé se caractérise par la réduction de son périmètre depuis plusieurs années, qui affecte principalement le programme 204, à l’inverse du programme 183 dont les composantes sont restées stables. Les missions sorties du périmètre du programme 204 entre 2012 et 2018 correspondent ainsi à un montant de crédits équivalant à 32 % des crédits du programme exécutés en 2012.
 
 À cet égard, la réduction du périmètre de la mission pose la question de la cohérence de la répartition du financement des opérateurs chargés de la mise en œuvre des politiques de santé entre l’État et l’assurance maladie.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 # 1 ANALYSE DE L’EXECUTION BUDGETAIRE
 
@@ -215,7 +206,6 @@ Toutefois, cette simplication ne semble pas découler d’une réflexion sur la 
 Recommandation n° 1. Préciser dans le projet annuel de performances la doctrine de répartition du financement des opérateurs entre l’État et l’assurance maladie, en fonction notamment de la nature des missions exercées.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION SANTÉ 11 -->
 
 #### 1.1.2 Une hausse des crédits ouverts du fait principalement des dépenses d’AME et de l’indemnisation des victimes de la Dépakine
 
@@ -226,7 +216,6 @@ Les crédits du programme 183 sont en hausse de 66,5 M€, soit 8 %, par rapport
 [^1]: 1 En l’absence de précision, tous les montants de crédits cités dans la partie 1.1.1. sont des CP, les montants d’autorisations d’engagement (AE) de la mission Santé ne différant des CP que pour les crédits alloués à l’agence de Santé de Wallis-et-Futuna.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 <!-- tableau id=p012-t194 pages=12 -->
 - **Titre** : Tableau n° 1 :  Budgétisation initiale de la mission Santé (CP, M€)
@@ -258,7 +247,6 @@ Les crédits du programme 183 sont en hausse de 66,5 M€, soit 8 %, par rapport
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION SANTÉ 13 -->
 
 Pour le programme 204, les crédits sont en hausse de 66,4 M€, soit 16 %, par rapport à la LFI 2017 à champ constant, c’est-à-dire en excluant de la comparaison les crédits alloués en LFI 2017 à l’ABM et à l’EHESP.
 
@@ -271,7 +259,6 @@ Les crédits consacrés à la politique de santé mise en œuvre en administrati
 Les autorisations d’engagement (AE) sont égales aux crédits de paiement (CP) sur l’ensemble de la mission, hormis 1,3 M€ de surplus de CP finançant la troisième annuité de remboursement par l’agence de santé de Wallis-et-Futuna du prêt consenti en 2015 par l’Agence française de développement pour apurer la dette de l’agence à l’égard du centre hospitalier de Nouméa et de la caisse de protection sociale de Nouvelle-Calédonie.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 #### 1.1.3 Une programmation plus sincère mais dont les hypothèses manquent encore de transparence
 
@@ -280,7 +267,6 @@ Les crédits du programme 183 apparaissent avoir été budgétés de manière r�
 Toutefois, ces hypothèses sous-tendant la programmation des dépenses d’AME manquent de transparence. Contrairement aux données fournies par la DSS à la Cour des comptes, les informations présentées dans le projet annuel de performances au sujet des hypothèses de prévision de la dépense d’AME sont très limitées et ne permettent pas d’apprécier la sincérité de cette dernière. Ce manque de transparence des hypothèses caractérise aussi l’amendement gouvernemental qui a réduit, au cours de la discussion parlementaire de la loi de finances, de 40 M€ les crédits pour l’AME de droit commun. Alors que la baisse du nombre de bénéficiaires de l’AME amorcée au 2e trimestre 2016 avait été considérée comme conjoncturelle et transitoire, sa confirmation au cours de l’année 2017 aurait conduit à prévoir sa prolongation en 2018, entraînant ainsi une diminution des prévisions de dépenses d’AME. Le chiffrage de cette révision n’a pas été présenté, alors même que les dépenses d’AME de droit commun présentent une hausse tendancielle de moyen-terme (+ 48 % entre 2009 et 2017), et que les déterminants de la baisse du nombre de bénéficiaires en 2016 et au début de 2017 restaient inconnus.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION SANTÉ 15 -->
 
 Recommandation n° 2. Présenter de manière plus détaillée dans le projet annuel de performances la méthode utilisée pour la construction des hypothèses sous-jacentes à la prévision des dépenses d’AME (évolution du nombre de bénéficiaires consommants et du coût moyen des dépenses de santé prises en charge).
 
@@ -289,7 +275,6 @@ Concernant le programme 204, les crédits ouverts en LFI 2018 pour l’agence de
 Recommandation n° 3. Mieux déterminer la dotation destinée à l’agence de Wallis-et-Futuna, afin de couvrir ses dépenses à due concurrence de besoins mieux maîtrisés et éviter ainsi toute reconstitution de dettes (recommandation réitérée).
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ### 1.2 Des mouvements en gestion visant à financer le dépassement des crédits alloués à l’AME et à l’agence de santé de Wallis-et-Futuna
 
@@ -314,7 +299,6 @@ Le programme 183 a ainsi fait l’objet d’une mise en réserve de 26,7 M€ en
 La réserve de précaution a été répartie proportionnellement entre les BOP « AME », pour 26,5 M€, et « FIVA », pour 0,2 M€. Au sein du BOP « AME », la participation de l’État au financement des soins urgents a été exemptée de mise en réserve en raison de sa nature forfaitaire, exemption compensée par un surcroît de mise en réserve sur les crédits d’AME de droit commun. La réserve a été entièrement dégelée en fin de gestion pour financer le dépassement des crédits alloués aux dépenses d’AME de droit commun. On notera que la réserve ne peut par elle-même avoir d’effet modérateur sur les dépenses d’AME, mais uniquement sur la part de ces dépenses remboursée par l’État, la part restante se traduisant par une dette de l’État à l’égard de l’assurance maladie.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION SANTÉ 17 -->
 
 Sur le programme 204, la mise en réserve s’est élevée à 10,4 M€ en AE et 10,5 M€ en CP, soit 2,2 % des AE et 2,1 % des CP ouverts en LFI 2018. Ce taux correspond à l’application d’un taux de 3 % aux crédits du programme hors subventions pour charges de service public (SCSP) allouées aux opérateurs, qui bénéficient d’un taux réduit. Le taux de 0,5 % applicable aux crédits ouverts sur le titre 2 a été appliqué à la part de la SCSP des opérateurs destinée à financer des dépenses de personnel, conformément à la circulaire du 11 août 2017 relative à la gestion budgétaire et comptable publique des organismes et des opérateurs de l’État pour 2018. L’agence de santé de Wallis-et-Futuna a, au vu de sa situation financière, bénéficié de la même modulation du taux de réserve que les opérateurs.
 
@@ -338,7 +322,6 @@ L’ensemble des crédits mis en réserve sur le programme 204 a été annulé e
 Concernant le programme 183, l’évolution tendancielle des dépenses d’AME de droit commun a été revue à la hausse en cours de gestion. En septembre 2018, au second compte-rendu de gestion, un besoin de financement s’élevant à 21,7 M€ après dégel de la réserve était anticipé. Pour financer ce surplus de dépenses d’AME de droit commun, l’ensemble des crédits de la réserve a été dégelé, tandis qu’un virement du programme 204 de 9,7 M€ (décret n° 2018-1024 du 23 novembre 2018) et une ouverture de crédits supplémentaires de 11,6 M€ en loi de financement rectificative ont été effectués.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 <!-- tableau id=p018-t206 pages=18 -->
 - **Titre** : Tableau n° 4 : Mouvements en cours de gestion du programme 183 (en M€)
@@ -360,7 +343,6 @@ Concernant le programme 183, l’évolution tendancielle des dépenses d’AME d
 Concernant le programme 204, le retard dans le début de l’indemnisation des victimes de la Dépakine, aucune indemnisation n’ayant été effectuée en 2018, a mené au surgel d’1,7 M€ en CP et 1,8 M€ en AE et à l’annulation de l’ensemble des crédits mis en réserve, soit 12,1 M€ en AE et 12,3 M€ en CP, par la LFR 2018. Un virement de 9,7 M€ vers le programme 183 a été effectué pour financer l’AME. Par ailleurs, sur les 77,7 M€ prévus pour l’indemnisation de la Dépakine, une dotation de 16 M€ a été allouée à l’ONIAM et 12,4 M€ ont été utilisés pour des mouvements internes au programme, notamment pour financer les dépenses de l’agence de santé de Wallis-et-Futuna.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION SANTÉ 19 -->
 
 <!-- tableau id=p019-t206 pages=19 -->
 - **Titre** : Tableau n° 5 : Mouvements en cours de gestion du programme 204 (en M€)
@@ -386,7 +368,6 @@ Concernant le programme 204, le retard dans le début de l’indemnisation des v
 À la fin de l’exercice 2018, 97 % des crédits (CP et AE) ouverts en 2018 pour la mission Santé avaient été consommés, dont 100 % des crédits ouverts pour le programme 183 et 92 % des crédits ouverts pour le programme 204.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ###### Graphique n° 3 : de la LFI à l’exécution (CP, en M€)
 
@@ -395,7 +376,6 @@ Source : Chorus
 La sous-consommation du programme 204 s’explique essentiellement par la sous-exécution des dépenses d’indemnisation de victimes de la Dépakine en 2018.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION SANTÉ 21 -->
 
 ### 1.3 Une hausse des dépenses due principalement à l’aide médicale d’État (AME)
 
@@ -420,7 +400,6 @@ Les dépenses de la mission Santé ont connu en 2018 une hausse de 7,1 % (+89 M�
 La hausse de 100 M€ des dépenses d’intervention du programme 183 résulte pour l’essentiel de l’accroissement des dépenses d’AME (+99 M€), qui représentent 99 % des dépenses du programme.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Le dynamisme de ces dépenses en 2018 (+12,4 %) découle :
 
@@ -450,7 +429,6 @@ Outre les dépenses d’AME de l’exercice, cette hausse des dépenses d’inte
 À cet égard, il serait de bonne gestion de procéder sans délai à l’apurement complet du stock de dette en loi de finances, à l’occasion le cas échéant du collectif budgétaire de fin d’année.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION SANTÉ 23 -->
 
 <!-- tableau id=p023-t206 pages=23 -->
 - **Titre** : Tableau n° 8 : Évolution de la dette de l’État à l’égard de l’assurance maladie au titre de l’AME (en M€)
@@ -480,7 +458,6 @@ Le dynamisme des dépenses du programme 204 a également contribué, bien que da
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Les dépenses de fonctionnement du programme se sont en effet accrues de près de 18 M€ en CP à périmètre constant du fait quasi exclusivement de la hausse des dépenses de subvention pour charges de service public à destination de l’Agence nationale de santé publique (ANSP), de l’Agence nationale de sécurité du médicament et des produits de santé (ANSM), de l’Institut national du cancer (INCa) et de l’Agence nationale de la sécurité sanitaire de l’alimentation, de l’environnement et du travail (ANSES).
 
@@ -504,7 +481,6 @@ Les dépenses d’intervention du programme 204 sont à l’inverse en diminutio
 Parmi les autres dépenses d’intervention, les frais de justice ont crû de près de 16 M€. La dotation attribuée à l’ONIAM au titre de la Dépakine a atteint 16 M€ en 2018 contre 500 000 euros en 2017, afin d’anticiper les premières dépenses d’indemnisation susceptibles d’intervenir début 2019 et de couvrir les dépenses de fonctionnement du dispositif. Les dépenses allouées à l’agence de santé de Wallis-et-Futuna ont également connu une augmentation en 2018, de 2 M€, bien que d’une ampleur plus modérée qu’en 2017 (+5 M€).
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION SANTÉ 25 -->
 
 En revanche, les dépenses liées à la politique de santé publique mise en œuvre en administration centrale ont diminué de près de 5 M€ en 2018, sous l’effet notamment d’une baisse des dépenses de subvention aux associations de 14 à 12 M€.
 
@@ -533,7 +509,6 @@ Malgré leur progression, les dépenses de la mission s’établissent en 2018 �
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ### 1.4 Des facteurs de risque qui demeurent pour les exercices futurs
 
@@ -554,7 +529,6 @@ S’agissant du programme 204, près des trois quarts des restes à payer concer
 Une part plus modérée mais néanmoins significative de restes à payer porte sur le financement de la relocalisation du Centre international de recherche sur le cancer (CIRC). La convention signée le 21 décembre 2017 entre la métropole de Lyon et le ministère des Solidarité et de la Santé prévoit une participation de ce dernier à hauteur de 5,3 M€. Les autorisations d’engagement correspondantes ont été engagées en totalité en 2017 pour des paiements de 0,33 M€ en 2018, 1 M€ en 2019 et 2 M€ en 2020 et 2021. Au 31 décembre 2018, les restes à payer correspondants s’établissaient ainsi à 5 M€.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION SANTÉ 27 -->
 
 Enfin, une part résiduelle des restes à payer du programme 204 renvoie à des engagements contractés par la DGS et la DGOS dans le cadre de conventions avec des associations et des établissements publics.
 
@@ -582,7 +556,6 @@ S’agissant de l’agence de santé de Wallis-et-Futuna, les crédits du progra
 L’indemnisation des victimes de la Dépakine apparaît elle aussi porteuse de risques en dépenses pour les exercices futurs. En effet, le coût de l’indemnisation est aujourd’hui estimé par la DGS à 424 M€ sur la période 2018-2023, hors expertises et dépenses de fonctionnement, mais il ne s’agirait d’après la DGS que d’une fourchette basse susceptible d’être révisée à la hausse en cours de période. Par ailleurs, le coût d’éventuelles actions récursoires, considérées comme inévitables par la DGS, et qui n’a pas fait l’objet de chiffrages à ce stade, pourrait se traduire par des dépenses supplémentaires.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION SANTÉ 29 -->
 
 # 2 AUTRES ELEMENTS D’EVALUATION BUDGETAIRE D’ENSEMBLE
 
@@ -610,7 +583,6 @@ Concernant le programme 204, ses huit dépenses fiscales portent sur certains so
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Lecture : le score du comité d’évaluation est de 0 si la mesure est considérée comme inefficace et, si la mesure est considérée comme efficace, de 1, 2 ou 3, le score étant d’autant plus élevé que la mesure est considérée comme efficiente. Source : PAP 2019 et rapport du comité d’évaluation des dépenses fiscales et des niches sociales de 2011.
 
@@ -629,7 +601,6 @@ De la même manière, les trois dépenses fiscales du programme 183 (indemnités
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION SANTÉ 31 -->
 
 Néanmoins, en l’absence d’évaluation nouvelle depuis le rapport du comité d’évaluation des dépenses fiscales et des niches sociales de 2011, l’efficacité et l’efficience de ces dépenses fiscales demeurent sujettes à caution. Ce rapport critiquait notamment la coexistence pour les indemnités journalières (IJ) AT-MP de deux dispositifs répondant à un même objectif d’indemnisation plus généreuse que pour les IJ maladie, d’une part l’exonération partielle d’impôt sur le revenu pour les IJ AT-MP et, d’autre part, l’écart de taux de remplacement dont bénéficient par ailleurs les IJ AT-MP (60 % jusqu’au 28e jour d’arrêt) relativement aux IJ maladie (50 %).
 
@@ -642,7 +613,6 @@ Recommandation n° 4. Procéder à la revue des dépenses fiscales rattachées �
 Avec le transfert à l’assurance maladie en 2018 du financement de l’Agence de la biomédecine (ABM) et de l’École des hautes études de santé publique (EHESP), les opérateurs bénéficiant de concours financiers de la mission Santé, tous portés par le programme 204, sont désormais au nombre de quatre : l’Agence nationale de santé publique (ANSP), l’Agence nationale de sécurité du médicament et des produits de santé (ANSM), 2 Cour des comptes, Rapport public annuel 2019, Tome II. Les urgences hospitalières : des services toujours trop sollicités, p. 211-239. La Documentation française, février 2019, disponible sur www.ccomptes.fr.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 l’Institut national du cancer (INCa) et l’Agence nationale de la sécurité sanitaire de l’alimentation, de l’environnement et du travail (ANSES).
 
@@ -672,7 +642,6 @@ Les subventions pour charges de service public (SCSP), qui représentaient 99,7 
 [^3]: 3 Les concours financiers bruts correspondent à la somme des SCSP, des transferts et des dotations en fonds propres. La part résiduelle des concours financiers du programme 204 ne correspondant pas à des SCSP renvoie à des transferts à l’ANSES pour un montant de 1,3 M€ en 2018, en légère baisse par rapport à 2017 (1,8 M€).
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION SANTÉ 33 -->
 
 <!-- tableau id=p033-t206 pages=33 -->
 - **Titre** : Tableau n° 16 : Évolution des impôts et taxes affectés (ITAF) à l’ANSP (en M€)
@@ -706,7 +675,6 @@ S’agissant plus particulièrement de l’ANSP, les mesures d’économies hors
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Ces mesures d’économies ont contribué à la stabilisation des dépenses exécutées de l’ANSP, de l’ANSM et de l’Inca, qui apparaissent en légère baisse en 2018 par rapport à 2017. À l’inverse, les dépenses de l’ANSES ont connu une hausse de 4 M€ en 2018, annulant la baisse observée l’année précédente.
 
@@ -730,7 +698,6 @@ Ces mesures d’économies ont contribué à la stabilisation des dépenses exé
 À l’exception de l’ANSES, la hausse des concours financiers du programme 204 en 2018 devrait favoriser une amélioration de la situation financière des opérateurs, dont le fonds de roulement était en 2017 proche de deux mois de charges décaissables pour trois d’entre eux, l’ANSM, l’INCa et l’ANSES, soit un niveau qui apparaît comme une valeur minimale à ne pas franchir.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION SANTÉ 35 -->
 
 ###### Graphique n° 4 : Fonds de roulement des opérateurs recevant des concours financiers du programme 204, en nombre de mois de charges décaissables
 
@@ -771,7 +738,6 @@ Après une baisse en 2017 des effectifs des opérateurs dont le programme 204 es
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Cette quasi stabilité des effectifs en 2018 recouvre en réalité des évolutions contraires des emplois sous-plafond et hors plafond. Les emplois hors plafond se sont ainsi accrus de 11 ETPT. En effet, dans le contexte du Brexit, l’ANSM s’est vu réattribuer à ce jour l’instruction de 22 dossiers d’autorisation de mise sur le marché de médicaments (AMM) initialement confiés au Royaume-Uni. L’agence a pour cela procédé au recrutement de 10 ETPT supplémentaires hors plafond en 2018, après 3 ETPT supplémentaires sous plafond en 2017.
 
@@ -798,7 +764,6 @@ Le budget initial 2019 de l’ANSM prévoit néanmoins un surcroît de ressource
 Le plafond d’emplois des ces opérateurs a, lui, diminué plus fortement en 2018 (-43 ETPT à périmètre constant), ce qui devrait avoir pour effet de limiter l’ampleur de l’écart observé lors des exercices précédents entre le plafond et les emplois exécutés (les emplois exécutés étaient supérieurs de 13 ETPT au plafond en 2018, après un écart de 61 ETPT en 2016).
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION SANTÉ 37 -->
 
 <!-- tableau id=p037-t206 pages=37 -->
 - **Titre** : Tableau n° 21 : Évolution des emplois sous plafond des opérateurs dont le programme 204 est chef de file (en ETPT)
@@ -826,7 +791,6 @@ Les indicateurs de performance de la mission, dont les résultats apparaissent g
 Ainsi, conformément aux recommandations de la Cour, l’indicateur du programme 183 relatif à la part des dossiers d’AME contrôlés parmi ceux pour lesquels les demandeurs faisaient état d’une absence totale de ressources, qui atteignait déjà 100 % en 2014, a été remplacé par un indicateur relatif à la part des dossiers contrôlés parmi l’ensemble des dossiers d’AME.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Par ailleurs, s’agissant de l’indicateur de pourcentage des signalements de risques sanitaires traités en une heure par le centre opérationnel de réception et de régulation des urgences sanitaires et sociales (CORRUSS), la cible, manifestement définie à des niveaux trop élevés au cours des exercices précédents (90 % en 2016 et 97 % en 2017), a été revue à la baisse en 2018 (85 %), bien qu’à un niveau supérieur au pourcentage réalisé en 2016 (82 %).
 
@@ -835,7 +799,6 @@ Indépendamment de ces ajustements, et de manière plus générale, les indicate
 Ainsi, trois indicateurs parmi les six du programme 204 décrivent une variable de résultat (prévalence du tabagisme quotidien chez les personnes âgées de 15 à 75 ans), ou s’en rapprochent (taux de couverture vaccinale contre la grippe et taux de participation au dépistage du cancer colorectal, qui permettent d’apprécier l’impact des politiques de prévention). Les trois autres indicateurs renvoient en revanche à la gestion (pourcentage d’unités de distribution d’eau potable présentant des dépassements des limites de qualité, pourcentage de signalements traités en une heure par le CORRUSS, délai de traitement des autorisations de mise sur le marché).
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION SANTÉ 39 -->
 
 ### 2.4 Des dépenses totales de la mission globalement stables depuis 2012
 
@@ -850,12 +813,10 @@ La dépense fiscale est elle aussi restée globalement stable, comprise entre 2,
 En revanche, la dépense des opérateurs non couverte par les crédits de la mission Santé a diminué de 43 %, passant de 323 M€ à 184 M€ sur la période. Près de la moitié de cette baisse s’explique par le transfert à l’assurance maladie du financement de certains opérateurs à partir de 2015 : l’Agence technique de l’information sur l’hospitalisation (ATIH) et le Centre national de gestion (CNG). Les dépenses de ces opérateurs non couvertes par des financements de la mission Santé s’élevaient respectivement à 18 M€ et 44 M€ au cours de l’exercice précédant le transfert de leur financement. Par ailleurs, le transfert en 2017 au programme 204 de la part du financement de l’ANSP assurée auparavant par l’assurance maladie, à hauteur de 64M€, a eu pour effet de diminuer d’autant les dépenses des opérateurs non couvertes par la mission Santé.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Les taxes affectées aux opérateurs de la mission sont au nombre de deux, et représentent de faibles montants depuis 2012 (5 M€ au total en 2017).
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION SANTÉ 41 -->
 
 <!-- tableau id=p041-t145 pages=41 -->
 |  |
@@ -889,7 +850,6 @@ Dépense budgétaire
 Source : Chorus, PAP, RAP. Note : les dépenses des opérateurs présentées sont celles des opérateurs dont le programme chef de file appartient à la mission Santé. Sont exclues les dépenses des opérateurs auxquels des crédits de la mission Santé sont alloués mais dont le programme chef de file appartient à une autre mission (dont agences régionales de santé, agence nationale de sécurité sanitaire de l’alimentation, de l’environnement et du travail, agence de service et de paiement). Note : l’évaluation du coût d’une des dépenses fiscales rattachées à la mission Santé, à savoir le taux de 2,10 % de TVA applicable aux médicaments remboursables ou soumis à autorisation temporaire d'utilisation et aux produits sanguins, a été affectée par la hausse du taux intermédiaire de TVA de 7 % à 10 % en 2014, le taux intermédiaire étant utilisé comme norme fiscale de référence pour évaluer le coût de cette dépense fiscale. Ce graphique présente l’évaluation de cette dépense fiscale à taux de TVA intermédiaire constant.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 <!-- tableau id=p042-t233 pages=42 -->
 - **Titre** : Tableau n° 22 : Montants des changements de périmètre de la mission (en CP, en M€) entre 2013 et 2018

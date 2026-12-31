@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2009
 
@@ -97,7 +96,6 @@ Intègre le Rapport annuel de performances (RAP), qui comporte les éléments su
 # PRÉSENTATION DU COMPTE
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2009 PRÉSENTATION DU COMPTE Mission Gestion du patrimoine immobilier de l’État 7 -->
 
 ### PRÉSENTATION DU COMPTE
 
@@ -130,7 +128,6 @@ L’ensemble des loyers acquittés en 2009 a fait l’objet d’une indexation s
 Des comités de politique immobilière (CPI) se sont tenus pendant l’année 2009 au sein de chaque ministère. Ces instances, qui réunissent, outre les représentants du ministère concerné, le contrôleur financier, le secrétariat général du Conseil de l’Immobilier de l’État et France Domaine, sont le lieu d’examen de la programmation immobilière des ministères sur tous les supports budgétaires dont ils disposent (CAS immobilier, programme 309 et programmes support du budget général) en cohérence avec les schémas pluriannuels de stratégie immobilière (SPSI) d’administration centrale.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Gestion du patrimoine immobilier de l’État Mission PRÉSENTATION DU COMPTE PLR 2009 -->
 
 27 CPI se sont tenus en 2009, au cours desquels ont été évoqués environ 1 600 projets pour une dépense immobilière globale (tous supports confondus) de 5,68 Md€ environ.
 
@@ -167,7 +164,6 @@ Fin 2009, plus des deux tiers des départements avaient obtenu un avis favorable
 Les projets actuellement présentés par les préfets doivent conduire à réduire de près de 14 M€ les loyers acquittés par l’État, de plus de 15 % les surfaces occupées par les services et d’environ un tiers le nombre de sites et bâtiments.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2009 PRÉSENTATION DU COMPTE Mission Gestion du patrimoine immobilier de l’État 9 -->
 
 #### 6. L’amélioration de la connaissance du patrimoine immobilier des opérateurs de l’État :
 
@@ -208,7 +204,6 @@ La DGFiP a donc mené les travaux de conception du module immobilier de Chorus a
 Une première étape a permis de reprendre les fonctionnalités des anciennes applications immobilières dans Chorus. Ces fonctionnalités ont été déployées en 2009 sur l’ensemble du territoire national et pour l’ensemble des ministères. Les biens immobiliers de l’État et de ses opérateurs sont désormais suivis au moyen de deux modules de Chorus : RE-Fx, pour le suivi de l’inventaire physique, et FI-AA, pour l’inventaire comptable des biens inscrits au bilan de l’État.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Gestion du patrimoine immobilier de l’État Mission PRÉSENTATION DU COMPTE PLR 2009 -->
 
 Cette première étape a fait l’objet d’un effort important de conduite du changement en 2009 qui se poursuivra dans les années à venir. La gestion de l’immobilier de l’État et de ses opérateurs dans le logiciel Chorus est en effet appelée à se mettre en œuvre progressivement.
 
@@ -231,7 +226,6 @@ Les travaux visent à décrire les fonctionnalités de la politique immobilière
 Ils se poursuivront en 2010 sous la forme d’ateliers de travail, dont la fin est prévue pour juillet 2010. Après  validation par le comité de pilotage du projet et présentation au comité d’orientation stratégique Chorus, ces travaux permettront de lancer les travaux de conception générale et détaillée des fonctionnalités qui devront être implémentées dans Chorus.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2009 PRÉSENTATION DU COMPTE Mission Gestion du patrimoine immobilier de l’État 11 -->
 
 ### ÉQUILIBRE DU COMPTE PRÉVU EN LFI
 
@@ -264,7 +258,6 @@ Ils se poursuivront en 2010 sous la forme d’ateliers de travail, dont la fin e
 (+ : excédent ;   - : charge)
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Gestion du patrimoine immobilier de l’État Mission PRÉSENTATION DU COMPTE PLR 2009 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -298,7 +291,6 @@ Comme les années précédentes, une part importante (63 % des encaissements en 
 En 2009, c’est le ministère de la Défense qui a le plus vendu, avec 62 % des produits de cessions. Le ministère de l’Écologie arrive en 2e position avec 12 % des recettes. Suivent le MAEE avec 5 %, le ministère du budget et le ministère de l’enseignement supérieur avec 3 % (cf. graphique ci-dessous). Par ailleurs, les cessions ayant vocation à alimenter les produits d’initiative locale (PIL) représentent en 2009 4 % des encaissements.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2009 PRÉSENTATION DU COMPTE Mission Gestion du patrimoine immobilier de l’État 13 -->
 
 Répartition des encaissements des cessions par ministère - Année 2009
 
@@ -353,7 +345,6 @@ en millions d'euros
 0
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Gestion du patrimoine immobilier de l’État Mission PRÉSENTATION DU COMPTE PLR 2009 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME
 
@@ -377,7 +368,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2009 PRÉSENTATION DU COMPTE Mission Gestion du patrimoine immobilier de l’État 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -391,7 +381,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Gestion du patrimoine immobilier de l’État Mission PRÉSENTATION DU COMPTE PLR 2009 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -412,7 +401,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 # PROGRAMME 721
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2009 Contribution au désendettement de l’État Programme n° 721 19 -->
 
 ### PROGRAMME 721
 
@@ -428,7 +416,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Contribution au désendettement de l’État Programme n° 721 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -451,7 +438,6 @@ Les paiements intervenus en gestion 2009 comprennent les trois premiers versemen
 Le programme 721 étant alimenté par une partie du produit des cessions, sa performance est donc mécaniquement liée au volume des ventes réalisées sur l’année. Aucun objectif ou indicateur n’est donc rattaché à ce programme.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 721 Contribution au désendettement de l’État 21 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -486,7 +472,6 @@ Le programme 721 étant alimenté par une partie du produit des cessions, sa per
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Contribution au désendettement de l’État Programme n° 721 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -513,7 +498,6 @@ Le programme 721 étant alimenté par une partie du produit des cessions, sa per
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 721 Contribution au désendettement de l’État 23 -->
 
 <!-- tableau id=p023-t236 pages=23 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -530,7 +514,6 @@ Le programme 721 étant alimenté par une partie du produit des cessions, sa per
 (*) y.c. FDC et ADP
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Contribution au désendettement de l’État Programme n° 721 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -559,7 +542,6 @@ Le programme 721 étant alimenté par une partie du produit des cessions, sa per
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2009 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 721 Contribution au désendettement de l’État 25 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -573,7 +555,6 @@ Le programme 721 étant alimenté par une partie du produit des cessions, sa per
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Contribution au désendettement de l’État Programme n° 721 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2009 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -590,7 +571,6 @@ Après avoir constaté l’encaissement, en recettes du compte d’affectation s
 ACTION n° 01 : Contribution au désendettement de l’État
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 721 Contribution au désendettement de l’État 27 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -611,7 +591,6 @@ ACTION n° 01 : Contribution au désendettement de l’État
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Contribution au désendettement de l’État Programme n° 721 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p028-t180 pages=28 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -646,7 +625,6 @@ ACTION n° 01 : Contribution au désendettement de l’État
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 721 Contribution au désendettement de l’État 29 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -701,7 +679,6 @@ Le tableau ci-après reprend certains des éléments évoqués ci-dessus et fait
 # PROGRAMME 722
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2009 Contribution aux dépenses immobilières Programme n° 722 31 -->
 
 ### PROGRAMME 722
 
@@ -718,7 +695,6 @@ Le tableau ci-après reprend certains des éléments évoqués ci-dessus et fait
 <!-- /sommaire -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Contribution aux dépenses immobilières Programme n° 722 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -749,7 +725,6 @@ Les crédits correspondants sont mis à disposition des ministères tous les tri
 ### INDICATEUR 2.1 Écart moyen entre valeur vénale et prix réalisé à la vente, au titre des ventes d’un montant supérieur à 2 millions d’euros
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 722 Contribution aux dépenses immobilières 33 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -784,7 +759,6 @@ Les crédits correspondants sont mis à disposition des ministères tous les tri
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Contribution aux dépenses immobilières Programme n° 722 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -811,7 +785,6 @@ Les crédits correspondants sont mis à disposition des ministères tous les tri
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 722 Contribution aux dépenses immobilières 35 -->
 
 <!-- tableau id=p035-t236 pages=35 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -849,7 +822,6 @@ Les crédits correspondants sont mis à disposition des ministères tous les tri
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Contribution aux dépenses immobilières Programme n° 722 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -894,7 +866,6 @@ Les crédits correspondants sont mis à disposition des ministères tous les tri
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 722 Contribution aux dépenses immobilières 37 -->
 
 <!-- tableau id=p037-t137 pages=37 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -905,7 +876,6 @@ Les crédits correspondants sont mis à disposition des ministères tous les tri
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Contribution aux dépenses immobilières Programme n° 722 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2009 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -919,7 +889,6 @@ Les crédits correspondants sont mis à disposition des ministères tous les tri
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2009 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 722 Contribution aux dépenses immobilières 39 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -936,7 +905,6 @@ Il constate l’encaissement des recettes résultant de la vente des immeubles e
 ACTION n° 01 : Dépenses immobilières
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Contribution aux dépenses immobilières Programme n° 722 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -979,7 +947,6 @@ Le chiffre de 37 % de cessions réalisées en 2009 parmi les biens identifiés �
 Toutefois, il convient de noter une nette évolution (7 points supplémentaires) par rapport aux résultats de l’année 2008, pour tendre au plus près de la prévision actualisée pour l’année 2009 s’élevant à 40 %.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 722 Contribution aux dépenses immobilières 41 -->
 
 Aussi, la cible pour l’année 2010 est-elle ajustée à 45% pour coller aux réalisations et à la conjoncture, tout en restant ambitieuse afin de maintenir le niveau élevé d'engagement du service en matière de cessions immobilières.
 
@@ -1012,7 +979,6 @@ Ces résultats sont également le fruit des efforts constants réalisés par les
 Mais, ces résultats s’expliquent également par la part importante que constituent les cessions de gré à gré (plus de la moitié des cessions) notamment lorsque le droit de priorité des communes est exercé. Il l’est en effet à la valeur domaniale, voire en deçà lorsqu’une décote pour la construction de logements sociaux (prévue par la loi ENL) est mise en œuvre.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Contribution aux dépenses immobilières Programme n° 722 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1033,7 +999,6 @@ Mais, ces résultats s’expliquent également par la part importante que consti
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 722 Contribution aux dépenses immobilières 43 -->
 
 <!-- tableau id=p043-t184 pages=43 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1075,7 +1040,6 @@ Mais, ces résultats s’expliquent également par la part importante que consti
 Le montant de CP consommés en 2009 sur engagements antérieurs à 2009 constitue une estimation.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Contribution aux dépenses immobilières Programme n° 722 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1128,7 +1092,6 @@ Le montant de CP consommés en 2009 sur engagements antérieurs à 2009 constitu
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 722 Contribution aux dépenses immobilières 45 -->
 
 <!-- tableau id=p045-t137 pages=45 -->
 - **Titre** : Les principales opérations financières en 2009 sur le programme 722 figurent dans le tableau suivant :
@@ -1158,7 +1121,6 @@ Les cinq ministères ayant lancé les opérations les plus importantes (347 M€
 [^2]: [2] Crédits de paiement mis à disposition par France domaine sur le compte d’affectation spéciale (en milliers d’euros).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Contribution aux dépenses immobilières Programme n° 722 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 - affaires étrangères et européennes : essentiellement le financement de travaux de rénovation-réinstallation réalisés à l’étranger (92 M€) ;
 
@@ -1198,7 +1160,6 @@ Les cinq ministères ayant lancé les opérations les plus importantes (347 M€
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 722 Contribution aux dépenses immobilières 47 -->
 
 Répartition des AE - Année 2009
 
@@ -1263,7 +1224,6 @@ Dotations en CP 2009
 Dépense en CP au 31/12/2009
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Contribution aux dépenses immobilières Programme n° 722 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p048-t165 pages=48 -->
 - **Titre** : Répartition de la dépense par titre :
@@ -1327,14 +1287,12 @@ Près de 16 % des dépenses engagées et près de 18 % des paiements sur le prog
 # ANNEXE 1
 
 <!-- p. 51 -->
-<!-- entete-page: PLR Suivi des prises à bail et des acquisitions de l’État et des opérateurs de l’État au cours de l’année 2009 (article 144 de la loi de finances pour 2010) Annexe 1 51 -->
 
 ### ANNEXE 1
 
 SUIVI DES PRISES À BAIL ET DES ACQUISITIONS DE L’ÉTAT ET DES OPÉRATEURS DE L’ÉTAT AU COURS DE L’ANNÉE 2009 (ARTICLE 144 DE LA LOI DE FINANCES POUR 2010) L'article 144 de la loi de finances pour 2010 prévoit que le Gouvernement joint au projet de loi de règlement une annexe récapitulant les acquisitions immobilières de l’État et de ses opérateurs et leurs principaux baux réalisés au cours de l’année. Il s’agit de récapituler les acquisitions de plus de 0,5 million d’euros hors taxes et les prises à bail de l’État et de ses opérateurs dont le loyer est supérieur à un million d'euros hors taxes dans la région Île-de-France et à 0,5 million d’euros hors taxes dans les autres régions. Les tableaux ci après font apparaître que l'État a acquis, en 2009, 44 biens d’une valeur supérieurs à 500 000 €, soit un montant de 199 millions d’euros et pris à bail 26 immeubles auprès de bailleurs privés. Les opérateurs de l'État ont quant à eux acquis 28 biens, d’une valeur totale de 144 millions d’euros et contracté 3 baux privés. Cette disposition est dans le prolongement des actions déjà engagées en 2009 par l'État pour améliorer la connaissance et la gestion de son patrimoine immobilier. Un premier axe d’amélioration de la gestion du patrimoine a été engagé à la suite du rapport du Sénat « L’État-locataire : une gestion à bâtir », diffusé en juillet 2009, avec la mise en place une enquête nationale recensant les baux privés portant sur des superficies de plus de 1000 m². Cette enquête, conduite dans les chefs-lieux de région, sera un point d’appui pour affiner la stratégie de l'État en matière de négociation de baux. En moyenne, les loyers acquittés par l'État s’établissent à 278 €/m² hors taxe, hors charge. Bien entendu, cette moyenne dissimule des écarts très importants selon les régions. L’agglomération lyonnaise est après l’Île-de-France, la zone où les loyers sont les plus élevés. L'État a par ailleurs engagé, pour l’Ile de France, une opération de renégociation de ses baux privés d’un montant annuel supérieur à 500 000 €. Cette opération, qui s’appuie sur 5 prestataires sélectionnés dans le cadre d’un marché public, permettra à l'État de profiter de la baisse du niveau des loyers observée sur le marché immobilier. La professionnalisation de la gestion des loyers de l'État lui a ainsi permis d’économiser 8 M€ sur le bail des locaux occupés par l'administration centrale du ministère de la Jeunesse et des Sports au 95 avenue de France dans le 13ème arrondissement de Paris, moyennant une baisse de loyer annuel HT/HC de 677 €/m2 à 430 €/m2 et une optimisation des surfaces louées.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Suivi des prises à bail et des acquisitions de l’État et des opérateurs de l’État au cours de l’année 2009 (article 144 de la loi de finances pour 2010) Annexe 1 PLR -->
 
 ### TABLEAU DES ACQUISITIONS DE BIENS IMMOBILIERS PAR L'ÉTAT EN 2009
 
@@ -1388,7 +1346,6 @@ SUIVI DES PRISES À BAIL ET DES ACQUISITIONS DE L’ÉTAT ET DES OPÉRATEURS DE 
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR Suivi des prises à bail et des acquisitions de l’État et des opérateurs de l’État au cours de l’année 2009 (article 144 de la loi de finances pour 2010) Annexe 1 53 -->
 
 ### TABLEAU DES ACQUISITIONS DES OPÉRATEURS DE L'ÉTAT EN 2009
 
@@ -1423,7 +1380,6 @@ SUIVI DES PRISES À BAIL ET DES ACQUISITIONS DE L’ÉTAT ET DES OPÉRATEURS DE 
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Suivi des prises à bail et des acquisitions de l’État et des opérateurs de l’État au cours de l’année 2009 (article 144 de la loi de finances pour 2010) Annexe 1 PLR -->
 
 ### TABLEAU DE SUIVI DES PRISES À BAIL DE L'ÉTAT EN 2009
 
@@ -1459,7 +1415,6 @@ SUIVI DES PRISES À BAIL ET DES ACQUISITIONS DE L’ÉTAT ET DES OPÉRATEURS DE 
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR Suivi des prises à bail et des acquisitions de l’État et des opérateurs de l’État au cours de l’année 2009 (article 144 de la loi de finances pour 2010) Annexe 1 55 -->
 
 ### TABLEAU DE SUIVI DES PRISES À BAIL DES OPÉRATEURS DE L'ÉTAT EN 2009
 

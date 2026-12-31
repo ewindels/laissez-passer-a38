@@ -64,7 +64,6 @@ Les principales conclusions de ces études sont les suivantes :
 - La réforme du CIR a eu des effets positifs et statistiquement significatifs sur les activités de R & D et le chiffre d’affaires mais pas sur la valeur ajoutée et l’investissement, à l’exception de l’investissement incorporel (acquisition de logiciels, de brevets, etc.). Plus précisément, pour les entreprises déjà bénéficiaires du CIR avant 2008, les effets identifiés sont positifs sur les PME, mais non significatifs sur les grandes entreprises. Ces résultats ont été établis avec des méthodes économétriques axées sur la recherche d’un éventuel lien causal, comme les résultats rappelés ci-dessus pour le montant additionnel de dépenses de R & D ;
 
 <!-- p. 6 -->
-<!-- entete-page: Avis de la CNEPI 2021– Évaluation du crédit d’impôt recherche -->
 
 - Les entreprises entrées dans le dispositif après 2008 ont de bons chiffres sur leur activité, mais sans qu’on puisse établir de lien de cause à effet avec le CIR, s’agissant généralement d’entreprises jeunes ayant une bonne dynamique de croissance ;
 
@@ -103,7 +102,6 @@ Président de la CNEPI Commissaire général de France Stratégie
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: Avis de la CNEPI 2021– Évaluation du crédit d’impôt recherche -->
 
 <!-- sommaire -->
       - 3.4. Des effets positifs sur les PME, mais pas d’effet significatif sur les ETI et les grandes entreprises — p. 41
@@ -135,7 +133,6 @@ Président de la CNEPI Commissaire général de France Stratégie
 <!-- /sommaire -->
 
 <!-- p. 9 -->
-<!-- entete-page: Table des matières -->
 
 ##### ANNEXES
 
@@ -166,7 +163,6 @@ En 2018, dernière année pour laquelle on dispose de données estimées1, 26 35
 [^1]: 1 Les entreprises disposent de trois ans pour déposer des déclarations rétroactives. En conséquence, les données du CIR de l’année n ne sont définitives qu’en l’année n+3.
 
 <!-- p. 12 -->
-<!-- entete-page: Avis de la CNEPI 2021– Évaluation du crédit d’impôt recherche -->
 
 (200 millions supplémentaires par an) et une stabilisation du nombre d’entreprises depuis 2014.
 
@@ -189,7 +185,6 @@ La commission nationale d’évaluation des politiques d’innovation (CNEPI) ar
 [^3]: 3 PIA : Programme d’investissements d’avenir. 4 CICE : Crédit d’impôt pour la compétitivité et l’emploi.
 
 <!-- p. 13 -->
-<!-- entete-page: Synthèse -->
 
 La CNEPI a achevé une première étape d’évaluation du dispositif en 2019. Dans le premier avis publié en mars 20191, qui en a rendu compte, ont été présentés les résultats de trois études sur le CIR commandées par la CNEPI à des laboratoires de recherche, ainsi que d’une étude lancée par le ministère de l’Enseignement supérieur, de la Recherche et de l’Innovation. Les conclusions étaient convergentes : les entreprises qui bénéficiaient déjà du CIR avant la réforme de 2008 ont augmenté leurs dépenses de recherche et développement d’un montant globalement égal au surcroît d’aide dont elles ont bénéficié. Mais de nombreuses questions restaient en suspens, notamment celle de l’analyse des effets de ce dispositif selon la taille des entreprises.
 
@@ -206,7 +201,6 @@ Les estimations de l’étude IPP-PSE portent sur l’évolution des entreprises
 [^2]: 2 Ces études sont publiées simultanément à cet avis et disponibles sur le site de France Stratégie. Voir Bach L., Bozio A., Guillouzouic A., Malgouyres C., Serrano-Velarde N. (2021), Les impacts du crédit impôt recherche sur la performance économique des entreprises, rapport de recherche IPP n° 32, Paris, février. Lhuillery S., Menu S., Tellechea M., Thiéry S. (2021), La R&D des groupes français et le CIR, NEOMA Business School, rapport de recherche pour la CNEPI, Reims, Rouen et Paris, mars.
 
 <!-- p. 14 -->
-<!-- entete-page: Avis de la CNEPI 2021– Évaluation du crédit d’impôt recherche -->
 
 Cet effet modéré sur les activités de R & D est confirmé par des études récentes de l’OCDE1 qui a mené des travaux relatifs à sept pays2 dotés de dispositifs d’aide fiscale à la R & D. Les résultats montrent d’une part qu’en moyenne un euro additionnel de dépense fiscale entraîne un surcroît de dépenses de R & D d’environ un euro chez les entreprises bénéficiaires, mais avec de fortes disparités entre pays. D’autre part, l’effet est en général plus fort dans le cas des PME et plus faible pour les grandes entreprises. Dans le cas de la France, l’OCDE observe que ce ratio est plus faible que pour les autres pays, où l’aide fiscale est moins généreuse et de facto ciblée généralement sur les entreprises de taille modeste. Du reste, l’OCDE précise que ce ratio est malgré tout proche de 1 pour la France quand sont retirées de l’échantillon les grandes entreprises qui biaisent la comparaison.
 
@@ -221,7 +215,6 @@ En termes d’analyse causale, l’étude IPP-PSE s’est concentrée sur les en
 [^2]: 2 L’Australie, la Belgique, la France, la Norvège, le Portugal, la République tchèque et la Suède.
 
 <!-- p. 15 -->
-<!-- entete-page: Synthèse -->
 
 En ce qui concerne l’impact du CIR sur les entreprises selon leur taille, les travaux de l’OCDE précités1 corroborent les résultats de l’étude IPP-PSE. En effet, l’OCDE avance « que l’impact des incitations fiscales en faveur de la R-D serait inversement proportionnel à la taille des entreprises. Pour chaque euro d’aide fiscale reçue, les petites entreprises (moins de 50 salariés) investissent plus de 1,4 euro dans la R-D, les moyennes entreprises (50-249 salariés) 1 euro et les grandes entreprises (250 salariés ou plus) seulement 0,4 euro.) ».
 
@@ -240,7 +233,6 @@ Un des fait marquants de l’évolution du nombre de groupes par pays dans le cl
 [^1]: 1 OCDE (2020), op. cit.
 
 <!-- p. 16 -->
-<!-- entete-page: Avis de la CNEPI 2021– Évaluation du crédit d’impôt recherche -->
 
 Sur un total de 861 milliards d’euros de dépenses de R & D en 2019 des groupes classés dans la base des principaux 2 000 investisseurs mondiaux en R & D, près de 12 % sont désormais effectués par des groupes chinois, contre seulement 0,2 % en 2005. L’étude souligne les performances des groupes des États-Unis et de la Suisse, qui ont maintenu des poids en valeur en 2019 équivalents à ceux de 2005, mais qui ont connu des évolutions contrastées durant la période. Le poids relatif de la R & D des groupes français baisse d’un tiers (4,6 % en 2019 contre 6,8 % en 20051), même si la R & D des groupes français reste en valeur au cinquième rang mondial. La baisse du poids des groupes français est plus marquée (un tiers de moins), que celle des groupes de l’Allemagne (un quart) et du Japon (un cinquième) et a fortiori que celle des groupes des États-Unis et du Royaume-Uni (un dixième de moins dans les deux cas). En outre, l’étude souligne une forte concentration de la R & D des groupes français et peu de renouvellement au sein des groupes leaders du classement, à la différence de la situation observée pour les groupes de pays tels que les États-Unis.
 
@@ -253,7 +245,6 @@ Les données sur l’évolution de la R & D en France couplées avec celles sur 
 [^1]: 1 Sur la période, la baisse de la part de la France dans le PIB mondial est d’un ordre de grandeur équivalent.
 
 <!-- p. 17 -->
-<!-- entete-page: Synthèse -->
 
 ###### L’approche qualitative suggère que l’aide à la R & D n’est pas le facteur décisif pour la localisation des activités de R & D des firmes multinationales
 
@@ -266,7 +257,6 @@ Depuis sa mise en place, le CIR s’est vu assigner des objectifs explicites ou 
 [^1]: 1 Le Mouël P. et Zagamé P. (2020), Évaluation économique du renforcement du CIR. Exercice de simulation avec le modèle NEMESIS, rapport final, Seureco/ERASME, novembre.
 
 <!-- p. 18 -->
-<!-- entete-page: Avis de la CNEPI 2021– Évaluation du crédit d’impôt recherche -->
 
 Au regard de ces trois objectifs, la CNEPI considère que :
 
@@ -295,7 +285,6 @@ Quant au crédit d’impôt innovation (CII), qui a été instauré par la loi d
 Par ailleurs, le CIR s’est vu attribuer des objectifs complémentaires, explicites ou implicites, notamment le recrutement de jeunes docteurs dans les services de R & D des entreprises et le développement des coopérations public-privé, mais aussi la compétitivité des entreprises et l’attractivité de la France pour leurs activités de R & D1.
 
 <!-- p. 20 -->
-<!-- entete-page: Avis de la CNEPI 2021– Évaluation du crédit d’impôt recherche -->
 
 #### 2. Plus de 6 milliards de coût budgétaire et les trois cinquièmes des soutiens publics à l’innovation
 
@@ -328,7 +317,6 @@ Source : MESRI-DGRI-Sittar, GECIR novembre 2020 (données provisoires)
 [^2]: 2 Projet de loi de finances pour 2021, évaluations des voies et des moyens, Tome II, les dépenses fiscales.
 
 <!-- p. 21 -->
-<!-- entete-page: Présentation du dispositif et de son évolution CHAPITRE 1 -->
 
 En France, le CIR est devenu le principal instrument de soutien public à la R & D des entreprises. Selon les estimations de la CNEPI (2016), actualisées en 2020 par France Stratégie1 le CIR représente à lui seul près de 60 % de l’ensemble des aides publiques à l’innovation. En 2018, dernière année pour laquelle on dispose de données estimées2, 26 358 entreprises ont déclaré des dépenses au titre du CIR, soit près de 2,7 fois leur nombre de 2007 (9 886 déclarants, un an avant la réforme de 2008) et plus de cinq fois leur nombre de 2003 (5 833). Ce dispositif a généré une créance fiscale de 6,8 milliards d’euros en 2018, soit 3,8 fois plus qu’avant la réforme (1,8 milliard en 2007). On note toutefois depuis 2010 une moindre croissance3 de l’usage de ce dispositif en termes de créance fiscale (200 millions supplémentaires par an, voir Graphique 1) et une stabilisation du nombre d’entreprises depuis 2014.
 
@@ -405,7 +393,6 @@ Source : GECIR juillet 2018 - MESRI-DGRI-SITTAR ; tous volets du dispositif conf
 [^3]: 3 Ministère de l’Enseignement supérieur, de la Recherche et de l’Innovation (2019), « Le crédit d’impôt recherche (CIR) en 2015 », octobre.
 
 <!-- p. 22 -->
-<!-- entete-page: Avis de la CNEPI 2021– Évaluation du crédit d’impôt recherche -->
 
 #### 3. Le CIR en France est le plus généreux des dispositifs fiscaux d’aides à la R & D des pays de l’OCDE
 
@@ -424,7 +411,6 @@ La principale motivation avancée par le gouvernement fédéral allemand pour l�
 [^2]: 2 Lorsqu’une entreprise fait partie d’un groupe, ces indications en termes de plafonnement sont consolidées à l’échelle de l’ensemble de ce groupe. Il n’y a donc pas en Allemagne de possibilité de rester en partie en deçà de ces plafonds en répartissant les dépenses éligibles sur plusieurs filiales.
 
 <!-- p. 23 -->
-<!-- entete-page: Présentation du dispositif et de son évolution CHAPITRE 1 -->
 
 R & D du pays à au moins 3,5 % du PIB d’ici 2025. Au-delà de cet objectif global et compte tenu du faible niveau du plafond de dépenses éligibles, le dispositif vise de facto à y renforcer plus spécifiquement l’effort de R & D des entreprises de relativement faible taille. Ce ciblage répond au constat que, ces dernières années, l’effort de R & D des entreprises en Allemagne a été de plus en plus concentré sur les grandes entreprises, au détriment de son nécessaire renouvellement via à les PME et les startups1. A contrario, l’introduction de ce dispositif fiscal en Allemagne ne semble guère avoir répondu à des considérations d’attractivité internationale, c’est-à-dire à une volonté de davantage attirer ou retenir en Allemagne les activités de R & D des grands groupes multinationaux.
 
@@ -457,7 +443,6 @@ Source : OCDE (Indicateurs d’incitations fiscales à la R & D), mars 2021
 [^1]: 1 Voir Rammer C. et Schubert T. (2016), Concentration on the Few? R & D and Innovation in German Firms 2001 to 2013, ZEW Discussion Paper No. 16-005, Mannheim. Voir aussi KfW (2017), KfW-Innovationsbericht Mittelstand 2016 – Innovationen konzentrieren sich auf immer weniger Unternehmen, KfW-Research, Frankfurt am Main, avril.
 
 <!-- p. 24 -->
-<!-- entete-page: Avis de la CNEPI 2021– Évaluation du crédit d’impôt recherche -->
 
 #### 4. La distribution du CIR selon le secteur d’activité
 
@@ -505,7 +490,6 @@ Les données de 2018, dernière année disponible, montrent que 60 % du crédit 
 Concernant les entreprises de services, elles représentent 40 % de la créance recherche. Le conseil et l’assistance en informatique est le principal bénéficiaire et représente à lui seul le tiers de cette créance (14,35 %). Il est suivi des secteurs des services d’architecture et d’ingénierie (6,4 %) et du commerce (5,1 %).
 
 <!-- p. 25 -->
-<!-- entete-page: Présentation du dispositif et de son évolution CHAPITRE 1 -->
 
 <!-- tableau id=p025-t127 pages=25 -->
 - **Titre** : Tableau 2 – La répartition du CIR selon le secteur d’activité en 2018 (en pourcentage)
@@ -542,7 +526,6 @@ Concernant les entreprises de services, elles représentent 40 % de la créance 
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: Avis de la CNEPI 2021– Évaluation du crédit d’impôt recherche -->
 
 #### 5. La répartition du CIR selon la taille des entreprises reflète-t-elle leurs poids dans les dépenses de R & D déclarées ?
 
@@ -566,7 +549,6 @@ Concernant les entreprises de services, elles représentent 40 % de la créance 
 [^1]: 1 Le mode de calcul du CIR relatif aux groupes d’entreprises se fonde sur les montants de CIR déclarés par les filiales et consolidés par les sociétés mères. L’étude de la distribution selon la taille des entreprises s’opère donc au niveau de ces ensembles consolidés.
 
 <!-- p. 27 -->
-<!-- entete-page: Présentation du dispositif et de son évolution CHAPITRE 1 -->
 
 Toutefois, si on considère la répartition par catégories d’entreprise selon la définition de la Loi de modernisation de l’économie (LME, voir Encadré 2 page suivante), la taille de l’entreprise bénéficiaire est celle obtenue en sommant les effectifs salariés de chaque entreprise déclarante du groupe fiscal, les résultats obtenus sont significativement différents (Graphique 4). En 2018, alors que les entreprises de moins de 250 salariés représentaient 33,8 % de la créance du CIR, ces entreprises selon la définition de la LME ne représentaient que 27,1 %. De même pour les entreprises de taille intermédiaire qui, selon la catégorie LME, bénéficient seulement de 27,1 % de la créance alors que sans tenir compte des intégrations fiscales elles représentent un peu plus de 30,4 %. En conséquence, les grandes entreprises voient leur part passer à 45,8 % selon la définition LME alors que sans tenir compte des intégrations fiscales leur part serait de 35,8 %, soit 600 millions d’euros de créance de plus que la répartition selon la seule taille.
 
@@ -665,7 +647,6 @@ Source : MESRI-DGRI-C1, Gecir novembre 2020 - données 2018 provisoires et Insee
 [^1]: 1 à 249 salariés 250 à 4 999 salariés 5 000 salariés et plus
 
 <!-- p. 28 -->
-<!-- entete-page: Avis de la CNEPI 2021– Évaluation du crédit d’impôt recherche -->
 
 Encadré 2 – De l’analyse par taille d’unité légale
 
@@ -684,7 +665,6 @@ Source : « Photographie du tissu productif en 2017 », Insee références, déc
 Par ailleurs, en 2018, le seuil de 100 millions d’euros de dépenses de R & D déclarées n’est atteint que par une faible proportion d’entreprises déclarantes. Seules 28 groupes cumulent des dépenses de recherche de leurs filiales, dont seuls 14 ont au moins une filiale qui déclare plus de 100 millions d’euros de dépenses. Ces 28 groupes totalisent à eux seuls 7,3 milliards d’euros de dépenses de R & D déclarées, soit le tiers du total. Ils ont une créance moyenne de 62 millions d’euros et leur part dans la créance totale du CIR s’élève à 27 %.
 
 <!-- p. 29 -->
-<!-- entete-page: Présentation du dispositif et de son évolution CHAPITRE 1 -->
 
 Tableau 5 – Bénéficiaires du CIR 2018 en fonction du seuil
 
@@ -715,7 +695,6 @@ Le Graphique 5 montre la forte concentration des créances du CIR. Les entrepris
 [^1]: 1 Parmi les entreprises présentes dans le dispositif en 2004, celles dont les salaires se situent entre 50 % et 75 % de la masse salariale pour l’ensemble de la population se situent entre la 91e et la 99e centiles de la distribution des masses salariales des entreprises (voir tableau 2-1, page 34 du rapport IPP).
 
 <!-- p. 30 -->
-<!-- entete-page: Avis de la CNEPI 2021– Évaluation du crédit d’impôt recherche -->
 
 Graphique 4 – Montant annuel de la créance de CIR des entreprises
 
@@ -730,7 +709,6 @@ Les entreprises1 sont réparties selon le montant de leur créance CIR en diffé
 [^1]: 1 « L’une des avancées de ce rapport par rapport à Bozio et al. (2019) est de construire le recours au CIR et en analyser les transformations induites au niveau des groupes économiques plutôt qu’au niveau des unités légales, niveau auquel il est observé dans les données (via la tête du groupe fiscal bénéficiaire) », voir page 27 du rapport d’étude IPP.
 
 <!-- p. 31 -->
-<!-- entete-page: Présentation du dispositif et de son évolution CHAPITRE 1 -->
 
 Graphique 5 – Part de la créance associée aux groupes d’entreprises en fonction
 
@@ -769,7 +747,6 @@ Note : évolution de la part annuelle dans la créance totale de chaque groupe d
 Source : étude IPP-PSE, 2021
 
 <!-- p. 32 -->
-<!-- entete-page: Avis de la CNEPI 2021– Évaluation du crédit d’impôt recherche -->
 
 Graphique 6 – Part de la créance associée aux groupes d’entreprises en fonction
 
@@ -818,7 +795,6 @@ Pour y répondre, la CNEPI a donc lancé une seconde étape d’évaluation, ach
 [^1]: 1 CNEPI (2019), L’impact du crédit d’impôt recherche, op. cit.
 
 <!-- p. 34 -->
-<!-- entete-page: Avis de la CNEPI 2021– Évaluation du crédit d’impôt recherche -->
 
 #### 1. Forte baisse induite du taux implicite d’imposition sur les sociétés
 
@@ -833,7 +809,6 @@ L’étude IPP-PSE a approfondi ce point d’analyse par cohorte par une étude 
 [^3]: 3 La réforme de 2008 a notamment conduit à faire passer le taux d’aide assis sur le volume de dépenses de R & D de 10 % à 30 % (et à 5 % au-dessus du seuil de 100 millions d’euros de dépenses).
 
 <!-- p. 35 -->
-<!-- entete-page: Le CIR et les performances des entreprises en France CHAPITRE 2 -->
 
 Graphique 8 – Taux effectif d’imposition sur les bénéfices (Impôt sur les bénéfices/Excédent brut d’exploitation) par cohorte
 
@@ -846,7 +821,6 @@ Note : taux effectif d’imposition (IS rapporté à l’EBE) pour les entrepris
 Source : étude IPP-PSE, 2021
 
 <!-- p. 36 -->
-<!-- entete-page: Avis de la CNEPI 2021– Évaluation du crédit d’impôt recherche -->
 
 #### 2. Effets du CIR sur les entreprises entrées dans le dispositif depuis 2008
 
@@ -863,7 +837,6 @@ Ces entrées se traduisent aussi par des taux de sortie du dispositif très éle
 [^1]: 1 Avant 2004, le calcul de la créance était exclusivement basé sur la variation de dépenses de R & D relativement aux années précédentes. La réforme de 2004 a introduit une partie en volume, c’est-à-dire basée sur le niveau de dépenses R & D.
 
 <!-- p. 37 -->
-<!-- entete-page: Le CIR et les performances des entreprises en France CHAPITRE 2 -->
 
 Graphique 7 – Nombre d’entreprises ayant recours au CIR par année de premier recours
 
@@ -876,7 +849,6 @@ L’âge moyen des entreprises qui entrent dans le dispositif CIR pour la premi�
 Les écarts entre ces deux populations portent aussi sur le niveau de productivité. En début de période, les entreprises entrant dans le dispositif qui se situent à la médiane sont au 67e centile de la distribution de la productivité, mais cette position diminue tout au long de la période pour atteindre le 55e centile en 2016, soit un niveau de productivité très proche de l’entreprise médiane dans l’économie. La même tendance est observée lorsque l’on compare les entreprises qui entrent dans le dispositif du CIR avec la population d’entreprises du même secteur. En effet, l’entreprise médiane se situe au 58e centile en 2004 mais seulement au 44e centile en 2016. Les entreprises qui entrent dans le dispositif depuis la réforme de 2008 sont moins productives que l’entreprise médiane de leur secteur. Le constat reste valide lorsque l’on s’intéresse au 3e quartile de la distribution plutôt qu’à la médiane.
 
 <!-- p. 38 -->
-<!-- entete-page: Avis de la CNEPI 2021– Évaluation du crédit d’impôt recherche -->
 
 ###### 2.2. Des effets positifs du CIR sur la R & D et l’innovation et sur les performances économiques (chiffre d’affaires, investissement et exportations), mais un impact causal non confirmé
 
@@ -889,7 +861,6 @@ Par rapport à un groupe contrefactuel d’entreprises non bénéficiaires du CI
 - Une hausse de l’effort d’investissement et notamment du taux d’investissement incorporel mais déjà selon une tendance perceptible au cours des (trois) années précédant le premier recours au CIR (et la hausse est transitoire : elle s’inverse au cours des années qui suivent l’année du premier recours). Ceci, là encore, corrobore l’hypothèse de l’endogénéité du recours au CIR : les dépenses de R & D sont en général engagées plusieurs années avant que l’entreprise concernée ne demande à bénéficier du CIR.
 
 <!-- p. 39 -->
-<!-- entete-page: Le CIR et les performances des entreprises en France CHAPITRE 2 -->
 
 De même, l’association entre recours au CIR et d’autres variables de performance économique montre que :
 
@@ -908,7 +879,6 @@ L’approche adoptée par l’étude IPP-PSE repose sur l’étude des changemen
 [^1]: 1 Appliquée aux cohortes 2004-2007 (donc dans le contexte pré-réforme de 2008), cette approche montre qu’un premier recours au CIR est associé à des résultats globalement similaires à ceux qui caractérisent les cohortes ultérieures mais d’ampleur généralement moindre. Pour ces cohortes, l’analyse causale est possible et ses résultats sont présentés dans le point 4.
 
 <!-- p. 40 -->
-<!-- entete-page: Avis de la CNEPI 2021– Évaluation du crédit d’impôt recherche -->
 
 Encadré 3 – Aspects méthodologiques de l’étude IPP-PSE
 
@@ -927,7 +897,6 @@ Les données de contrôles du CIR permettent d’identifier les entreprises qui 
 Sur la base de ces « nouvelles » données (DADS, etc.), les auteurs réexaminent l’impact de la réforme de 2008 à la marge intensive, c’est-à-dire sur les entreprises qui ont bénéficié du CIR avant et après cette réforme. Dans la mesure où cette dernière, qui a accru la générosité du CIR, peut être considérée comme (purement) exogène, cette analyse permet d’identifier des liens de cause à effet entre le bénéfice du CIR réformé et certaines variables d’activité de R & D et de performance économique. À cet égard, une autre différence par rapport au précédent rapport IPP1 pour France Stratégie est que celui-ci repose non pas sur la comparaison avec un contrefactuel d’entreprises n’ayant pas recours au CIR mais sur une approche de régression sur discontinuité (regression discontinuity design). Cela revient à examiner les changements de trajectoire intervenus autour de l’année 2008 pour des entreprises entrées dans le dispositif du CIR à une époque antérieure et à des dates différentes. Cela permet d’identifier séparément la dynamique autour de l’année du recours au CIR et l’effet de la réforme du CIR opérée en 2008. Le rapport identifie de la sorte une série d’impacts significatifs propres à la réforme, à court terme et dans les secteurs intensifs en CIR. La méthode d’estimation adopté par l’IPP revient à identifier des effets de court terme, puisqu’elle utilise les années relatives d = 1 à d = 3, d étant pour une entreprise i le temps écoulé entre une année calendaire t et l’année de traitement notée ti0, avec donc d = t − ti0.
 
 <!-- p. 41 -->
-<!-- entete-page: Le CIR et les performances des entreprises en France CHAPITRE 2 -->
 
 Pour plus d’éléments sur les hypothèses et la méthodologie, voir le rapport de recherche IPP-PSE.
 
@@ -942,7 +911,6 @@ En outre, l’étude n’observe pas d’effet supplémentaire sur la probabilit
 [^2]: 2 Estimation statistiquement presque significative au seuil de 10 %.
 
 <!-- p. 42 -->
-<!-- entete-page: Avis de la CNEPI 2021– Évaluation du crédit d’impôt recherche -->
 
 ###### 3.2. Le CIR n’a pas eu d’impact significatif sur la valeur ajoutée et sur l’investissement, à l’exception de l’investissement incorporel
 
@@ -963,7 +931,6 @@ Enfin, une baisse du taux d’imposition des entreprises notamment du fait de la
 [^3]: 3 Guillou S., Mini C, et Lallement R. (2018), L’investissement des entreprises françaises est-il efficace ?, copublié par La Fabrique de l’Industrie et France Stratégie, Presses des Mines, octobre.
 
 <!-- p. 43 -->
-<!-- entete-page: Le CIR et les performances des entreprises en France CHAPITRE 2 -->
 
 (IS) rapporté à l’excédent brut d’exploitation (EBE), éclairent sur l’ampleur du bénéfice financier que les entreprises en tirent. Les estimations indiquent que les entreprises appartenant aux cohortes CIR 2004 à 2007 auraient bénéficié d’un surplus de créance rapportée à leur actif équivalent au triplement de la créance, ce qui est relativement cohérent avec la variation nominale du taux du crédit d’impôt. En conséquence, l’impact associé à la réforme de 2008 sur le taux implicite d’imposition des entreprises est estimé à environ 13 points de pourcentage. Si l’on y ajoute l’effet initial (antérieur à 2008) lié au recours de l’entreprise au CIR, estimé à 8 points, l’effet total du CIR sur le taux d’imposition des entreprises présentes ou entrées dans le dispositif entre 2004 et 2007 est estimé à environ 20 points. C’est un niveau presque équivalent à celui dont ont bénéficié les entreprises des autres cohortes entrées plus tard dans le dispositif, c’est-à-dire sur la période post réforme de 2008 (2008-2016).
 
@@ -976,7 +943,6 @@ Concernant les effectifs d’ingénieurs et les brevets, les impacts sont très 
 Des travaux d’estimation complémentaires ont donc été menés en distinguant les entreprises selon leur taille. Globalement, les résultats mettent en évidence que l’essentiel des impacts positifs sont identifiés pour les petites et moyenne entreprises (micro et PME). En revanche, l’étude ne trouve pas d’effet positif significatif pour les relativement plus grandes entreprises, y compris les ETI (innovation, investissement, chiffres d’affaires, VA, exportations, etc.). Par ailleurs, la réforme du CIR a malgré tout pu aider certaines ETI à surmonter des difficultés liées notamment à la crise de 2008-2009.
 
 <!-- p. 44 -->
-<!-- entete-page: Avis de la CNEPI 2021– Évaluation du crédit d’impôt recherche -->
 
 En termes d’impact sur les effectifs d’ingénieurs et sur les brevets, la décomposition par taille d’entreprise montre que les effets significatifs sur les microentreprises et PME sont très proches des résultats généraux. Par contre, les estimations effectuées sur l’échantillon des grandes entreprises et les ETI indiquent qu’il n’existe pas d’effets significatifs de la réforme du CIR sur l’intensité en emploi d’ingénieurs ou sur la probabilité de déposer un brevet, puisque le coefficient estimé pour ces variables dépendantes est négatif et non significatif.
 
@@ -989,7 +955,6 @@ En ce qui concerne l’impact du CIR sur les variables comptables reflétant l�
 Entre 2007 et 2019, c’est-à-dire entre l’année qui a précédé la dernière grande réforme du CIR et la dernière année pour laquelle les données de comparaison internationale sont disponibles, le rapport entre le total de la dépense intérieure de R & D (DIRD) et le produit intérieur brut (PIB) est en France passé de 2,02 % à 2,19 % (voir Graphique 10). Or cette hausse de 0,17 point de pourcentage est nettement inférieure à celle qui a été observée au cours de la même période dans l’ensemble des pays de l’OCDE (+ 0,30 point) et, plus encore, à celle de l’ensemble des 27 pays de l’actuelle Union européenne (UE) (+ 0,40 point). La progression est plus forte encore en Chine (+ 0,86 point), pays pour lequel le ratio DIRD/PIB dépasse désormais celui de la France.
 
 <!-- p. 45 -->
-<!-- entete-page: Le CIR et les performances des entreprises en France CHAPITRE 2 -->
 
 Graphique 8 – Total de la dépense intérieure de R & D rapportée au PIB (en pourcentage)
 
@@ -1032,7 +997,6 @@ d’après les données agrégées
 En première analyse – et même si un tel ratio ne saurait constituer un indicateur d’impact au sens d’une relation de cause à effet –, une indication globale sur le rendement des aides publiques à la R & D peut être avancée en mettant en rapport leur évolution globale et celle de la dépense intérieure de R & D des entreprises (DIRDE). Sur la période 2007-2018, la hausse de la DIRDE en France, qui atteint quelque 0,16 point de PIB, y équivaut ainsi sensiblement au surcroît total d’aides publiques en faveur de la R & D : l’ensemble cumulé des aides directes (subventions, prêts bonifiés, etc.) et des aides fiscales est en effet passé d’environ 0,22 % du PIB en 2007 à près de 0,40 % en 2018, soit un différentiel d’un peu moins de 0,18 point de PIB1. En ce sens, ces aides publiques additionnelles à la R & D se sont traduites par une hausse d’un montant très légèrement inférieur pour l’effort de R & D des entreprises sur le territoire français.
 
 <!-- p. 46 -->
-<!-- entete-page: Avis de la CNEPI 2021– Évaluation du crédit d’impôt recherche -->
 
 La situation a été similaire au Royaume-Uni sur la même période 2007-2018 avec, d’une part, des aides publiques à la R & D sensiblement accrues au total (+ 0,21 point de PIB) et, d’autre part, une moindre hausse pour la DIRDE (+ 0,16 point de PIB). En ce sens, et par rapport à la France, le rendement apparent des aides publiques à la R & D a dans l’ensemble été légèrement moindre outre-Manche. À l’inverse, ce rendement apparent semble avoir été meilleur en Belgique2, où l’on peut mettre en rapport, d’un côté, des aides publiques à la R & D accrues au total de 0,14 point de PIB et, d’autre part, une hausse de 0,59 point de PIB pour la DIRDE. Pour l’ensemble des pays de l’OCDE, la variation moyenne a été pour les aides publiques à la R & D de seulement +0,02 point de PIB (entre 2007 et 2018), contre +0,26 point de PIB pour la DIRDE (entre 2007 et 2019). Face à ce constat et à ces décalages entre pays, l’interprétation la plus plausible est que les aides publiques ne sont au fond qu’un déterminant parmi d’autres de l’effort de R & D des entreprises, et que ce dernier dépend dans l’ensemble moins du degré de générosité du cadre fiscal que d’autres facteurs fondamentaux concernant la qualité des systèmes d’innovation et de production, le poids de l’industrie et du numérique, pour les pays en présence3.
 
@@ -1045,7 +1009,6 @@ Au cours des douze dernières années, le constat est en tout cas contrasté. Ce
 [^3]: 3 À ce sujet, voir notamment les résultats issus du rapport de l’équipe NEOMA-BS, présentés ci-après dans le chapitre 3. Voir également sur l’effet de structure l’avis 2019 de la CNEPI sur le CIR.
 
 <!-- p. 47 -->
-<!-- entete-page: Le CIR et les performances des entreprises en France CHAPITRE 2 -->
 
 Le fait que la hausse observée pour la dépense intérieure de R & D des entreprises soit d’un montant très proche de la hausse concomitante des aides publiques à la R & D, y compris sous forme d’aides directes (voir encadré 4), rappelle d’autres constats du même ordre mais établis cette fois à partir de données individuelles d’entreprises1.
 
@@ -1066,7 +1029,6 @@ Toujours selon les données de l’OCDE, l’évolution pour notre pays est éga
 [^5]: 5 Les données disponibles se limitent à l’industrie.
 
 <!-- p. 48 -->
-<!-- entete-page: Avis de la CNEPI 2021– Évaluation du crédit d’impôt recherche -->
 
 Graphique 9 – La dépense intérieure de R & D des entreprises (DIRDE)
 
@@ -1141,7 +1103,6 @@ Espagne
 Source : France Stratégie d’après la base de données de l’OCDE sur les Principaux indicateurs de la science et de la technologie (données extraites en avril 2021)
 
 <!-- p. 49 -->
-<!-- entete-page: Le CIR et les performances des entreprises en France CHAPITRE 2 -->
 
 Graphique 11 – Le personnel de R & D en entreprise, en équivalent temps plein (pour mille
 
@@ -1186,7 +1147,6 @@ La plupart des travaux d’évaluation du CIR s’attachent de facto, compte ten
 [^3]: 3 Le Mouël P. et Zagamé P. (2020), Évaluation économique du renforcement du CIR : Exercice de simulation avec le modèle NEMESIS, rapport final, Seureco/ERASME, novembre.
 
 <!-- p. 50 -->
-<!-- entete-page: Avis de la CNEPI 2021– Évaluation du crédit d’impôt recherche -->
 
 Encadré 5 – L’approche suivie par l’étude Seureco
 
@@ -1197,7 +1157,6 @@ Pour les besoins de cette étude, deux catégories de scénarios ont été disti
 [^1]: 1 C’est la raison pour laquelle seuls sont présentés ici les résultats de ce second groupe de scénarios.
 
 <!-- p. 51 -->
-<!-- entete-page: Le CIR et les performances des entreprises en France CHAPITRE 2 -->
 
 Au-delà, différents scénarios permettent également de mener une analyse de sensibilité concernant deux paramètres clés du modèle, à savoir, d’une part, le fonctionnement du marché du travail (via l’effet Phillips concernant la boucle prix-salaires) et, d’autre part, le comportement des exportateurs en matière de marge bénéficiaire.
 
@@ -1214,7 +1173,6 @@ Ce travail de simulation fournit une représentation de la dynamique des impacts
 - Un troisième temps, qualifié de phase d’obsolescence, correspond à un phénomène d’essoufflement apparaissant au bout d’une quinzaine d’années et qui est lié non seulement à l’épuisement des innovations précédentes mais aussi à des facteurs tels qu’un relatif manque de ressources humaines (compétences) ou à des tensions inflationnistes.
 
 <!-- p. 52 -->
-<!-- entete-page: Avis de la CNEPI 2021– Évaluation du crédit d’impôt recherche -->
 
 Graphique 14 – Les impacts du renforcement du CIR sur le PIB et ses composantes,
 
@@ -1265,7 +1223,6 @@ Il convient de mettre en perspective l’impact sur l’emploi de ce renforcemen
 [^1]: 1 Le calcul réalisé correspond en réalité à une lecture « en creux », indiquant en l’espèce qu’en l’absence de cette réforme du CIR, le PIB aurait été moindre de 0,98 point de pourcentage en 2021.
 
 <!-- p. 53 -->
-<!-- entete-page: Le CIR et les performances des entreprises en France CHAPITRE 2 -->
 
 ###### Les principaux résultats issus des autres scénarios
 
@@ -1282,7 +1239,6 @@ Après avoir examiné les résultats découlant du mode de fonctionnement habitu
 [^2]: 2 Le chiffre de 400 000 peut être qualifié de surestimé. Voir France Stratégie (2020), Évaluation du Crédit d’impôt pour la compétitivité et l’emploi – Synthèse des travaux d’approfondissement, rapporteurs A. Naboulet, A. Baïz et G. Tabarly, septembre.
 
 <!-- p. 54 -->
-<!-- entete-page: Avis de la CNEPI 2021– Évaluation du crédit d’impôt recherche -->
 
 - Simulation à la fois sans l’effet Phillips et sans comportement de marge à l’exportation. Ce scénario, qui conserve l’hypothèse d’un ratio d’additionnalité pour la R & D des entreprises égal à 1, conduit à un multiplicateur de dépense fiscale qui, sur la période 2008-2030 atteint sa plus grande valeur, à savoir 6,5. De même, le surcroît d’emplois induit par la réforme du CIR de 2008 culmine alors à 216 000, en moyen annuelle.
 
@@ -1297,7 +1253,6 @@ Par ailleurs, l’étude apporte quelques éclairages supplémentaires qui relè
 [^1]: 1 De même, une simulation plus rudimentaire menée il y a une douzaine d’années pour évaluer ex ante le renforcement du CIR avait conclu qu’un euro de dépense publique via le CIR réformé en 2008 déboucherait à long terme (à l’horizon 2020) sur une augmentation de PIB comprise entre 2,25 et 4,5 euros, notamment selon que l’élasticité de la dépense privée au coût de la R & D était supposée valoir 1 ou 2. Voir Cahu P., Demmou L. et Massé E. (2010), « L’impact macroéconomique de la réforme 2008 du crédit d’impôt recherche », Revue économique 2010/2, vol. 61 ; voir aussi le résumé dans l’avis de la CNEPI paru en 2019.
 
 <!-- p. 55 -->
-<!-- entete-page: Le CIR et les performances des entreprises en France CHAPITRE 2 -->
 
 CIR distribué du fait de la réforme du CIR de 2008, l’étude produit des chiffrages sur le taux de rendement social de ce dispositif réformé, ainsi que sur les impacts sur les finances publiques. À ce sujet, le principal résultat est que, dans les différents scénarios envisagés, le renforcement du CIR exerce sur les budgets publics un impact légèrement positif1. L’interprétation est cependant malaisée. En effet et comme déjà indiqué, l’étude fait en général l’hypothèse que les coûts induits par la réforme du CIR de 2008 sont financés ex nihilo, à l’instar d’un financement par l’emprunt qui serait sans effet sur les conditions auxquelles l’État peut emprunter. Pour la plupart des scénarios envisagés, les simulations ne prennent ainsi en compte ni le coût du financement de la mesure, ni son coût d’opportunité en comparaison avec d’autres politiques qui pourraient être menées avec les mêmes ressources de financement public.
 
@@ -1324,7 +1279,6 @@ Cette étude est focalisée sur la place des groupes français et de la France d
 [^1]: 1 Comme indiqué ci-après, l’ordre de grandeur est similaire concernant le cas particulier des dépenses de R & D des entreprises en France.
 
 <!-- p. 58 -->
-<!-- entete-page: Avis de la CNEPI 2021– Évaluation du crédit d’impôt recherche -->
 
 En termes de méthodes, l’étude s’appuie sur une analyse statistique descriptive, complétée d’une part par une approche économétrique sur les facteurs de localisation et, d’autre part, par une enquête qualitative sur la base d’entretiens avec un échantillon de décideurs. L’étude permet d’appréhender, en comparaison internationale, le comporte-ment des multinationales en matière de localisation de la R & D, de part et d’autre de la frontière française.
 
@@ -1341,7 +1295,6 @@ L’analyse de l’évolution temporelle de la R & D permet d’analyser l’év
 [^2]: 2 Cette enquête annuelle du MESRI sur les moyens consacrés par les entreprises à la R & D permet notamment de préciser les caractéristiques des groupes présents en France.
 
 <!-- p. 59 -->
-<!-- entete-page: Le CIR et la localisation de la R & D des multinationales CHAPITRE 3 -->
 
 ###### 1.1. Dans le classement mondial des grands groupes investisseurs en R & D, le nombre de groupes français est assez stable entre 2005 et 2016, mais le poids de leurs R & D baisse d’un tiers
 
@@ -1374,7 +1327,6 @@ Tableau 6 – Nombre de groupes dans le classement des grands investisseurs mond
 [^1]: 1 Voir CNEPI (2019), OCDE (2020), op. cit.
 
 <!-- p. 60 -->
-<!-- entete-page: Avis de la CNEPI 2021– Évaluation du crédit d’impôt recherche -->
 
 Les groupes chinois ont vu leur nombre multiplié par cinq pour atteindre 243 en 2019, soit le double du nombre d’entreprises françaises dans ce classement. Si des pays de l’OCDE comme l’Autriche, l’Allemagne, l’Irlande1 ou la Corée affichent aussi une forte croissance, la montée de plusieurs pays de l’Asie dans le classement va globalement de pair avec une baisse du nombre de groupes issus de l’OCDE, notamment ceux originaires des États-Unis, du Japon ou du Royaume-Uni. Le rang de la France (6e) reste relativement stable dans ce classement, avec un nombre de groupes autour de 117 unités depuis 2005. La croissance sur la période 2010-2011 – avec 128 groupes français classés – s’explique notamment par la chute des investissements en R & D des groupes étrangers après la crise de 2008. La Suède, la Suisse ou Taïwan ont connu une évolution similaire.
 
@@ -1387,7 +1339,6 @@ On observe des évolutions très contrastées des efforts de R & D des groupes m
 [^2]: 2 Un reclassement de nationalités a été mené pour les entreprises domiciliées aux Pays-Bas, au Luxembourg, aux Îles Cayman et aux Îles Vierges (et qui concernent essentiellement des multinationales chinoises et américaines). Le reclassement des firmes sous pavillon irlandais n’a pas été mené.
 
 <!-- p. 61 -->
-<!-- entete-page: Le CIR et la localisation de la R & D des multinationales CHAPITRE 3 -->
 
 Graphique 12 – Évolution des montants de R & D dépensés par les groupes
 
@@ -1432,7 +1383,6 @@ La baisse du poids des groupes français concerne aussi les groupes leaders, com
 [^1]: 1 À peu près au même rythme que la part relative de la France dans le PIB mondial.
 
 <!-- p. 62 -->
-<!-- entete-page: Avis de la CNEPI 2021– Évaluation du crédit d’impôt recherche -->
 
 Tableau 7 – Le nombre de groupes appartenant au top 10 % des dépenses de R & D
 
@@ -1463,7 +1413,6 @@ Tableau 7 – Le nombre de groupes appartenant au top 10 % des dépenses de R & 
 Les données du classement mondial des plus grands investisseurs français en R & D montrent une stabilité importante en tête du classement, avec les piliers de la recherche industrielle que sont Sanofi, Airbus, Peugeot et Renault, ou encore ST Microelectronics. Ce classement permet de souligner à la fois la volatilité des budgets de certains groupes (Total, L’Oréal, Orange ou même Schneider) et la disparition du classement de leaders français cédés en totalité ou en partie, tels que les sociétés Alcatel ou Alstom. Ces disparitions peuvent refléter un changement de contrôle d’un groupe français qui devient étranger et ne se traduisent pas forcément par des conséquences immédiates sur leurs efforts de R & D en France. La tête de classement montre aussi l’importance de l’industrie pharmaceutique, de l’automobile ou du numérique. La présence en tête de classement national de plusieurs groupes de l’aéronautique et du spatial (civils et militaires) souligne une spécialisation relative de la France par rapport à l’Allemagne.
 
 <!-- p. 63 -->
-<!-- entete-page: Le CIR et la localisation de la R & D des multinationales CHAPITRE 3 -->
 
 Douze leaders français concentrent l’essentiel de la R & D industrielle effectuée par les groupes français. Près de 70 % de la R & D réalisée par les groupes français dans le monde est ainsi faite par ces 12 groupes et cette concentration a augmenté au cours des dix dernières années, y compris en termes de dépenses réalisées en France (voir point 2). Les trois premiers acteurs représentent plus du tiers des dépenses comptables de R & D des groupes français ; les douze premiers, plus des deux tiers. Le poids de ces groupes a décru entre 2005 et 2013. Cependant, on assiste à une stabilité dans la composition de ce groupe. Le poids de Sanofi est relativement plus important que celui des autres groupes français et ce poids est constant sur la période observée. Si le taux de concentration1 de la R & D des groupes français (voir Tableau 8) est similaire à celui des groupes allemands, le nombre d’entreprises françaises dans ce classement équivaut à un peu plus de la moitié de celui des entreprises allemandes, et leur poids dans la R & D des entreprises du classement représente moins de la moitié de celui des entreprises allemandes. Il faut rappeler ici aussi que les dépenses de R & D des entreprises en Allemagne sont aussi équivalentes, au total, au double de celles des entreprises en France.
 
@@ -1493,7 +1442,6 @@ Douze leaders français concentrent l’essentiel de la R & D industrielle effec
 [^1]: 1 Défini comme l’inverse de l’indice d’Hirshman-Herfindhal (voir le rapport à la page 23).
 
 <!-- p. 64 -->
-<!-- entete-page: Avis de la CNEPI 2021– Évaluation du crédit d’impôt recherche -->
 
 Au sein des grands groupes de la plupart des nationalités (sauf Royaume-Uni), ce degré de concentration de l’effort de R & D s’est globalement maintenu sur l’ensemble de la période 2005-2019. Cette stabilité apparente correspond en fait à un mouvement décroissant de 2005 à 2012, suivi d’une tendance inverse par la suite, avec un renforcement de la concentration surtout aux États-Unis, au Japon et à Taïwan. À cet égard, l’évolution a été similaire pour les groupes français1.
 
@@ -1512,7 +1460,6 @@ Le constat est encore plus flagrant pour la R & D dans le numérique, un domaine
 [^4]: 4 Rapporté à l’ensemble de la dépense intérieure de R & D des entreprises (DIRDE), le poids très important de Sanofi en France est similaire à celui du groupe Volkswagen en Allemagne, selon le rapport.
 
 <!-- p. 65 -->
-<!-- entete-page: Le CIR et la localisation de la R & D des multinationales CHAPITRE 3 -->
 
 ###### 1.3. Une intensité de la R & D des groupes français et européens, plus faible que celles des concurrents américains et asiatiques
 
@@ -1529,7 +1476,6 @@ Si le poids des grands groupes français baisse au niveau mondial, il augmente e
 [^3]: 3 Le rapport suggère là aussi qu’un relatif désengagement a pu se produire pour les grands groupes français à l’étranger, suite notamment aux mouvements de fusion-acquisition, de démembrement ou de cession qui
 
 <!-- p. 66 -->
-<!-- entete-page: Avis de la CNEPI 2021– Évaluation du crédit d’impôt recherche -->
 
 Graphique 13 – Évolution des investissements de R & D des groupes français
 
@@ -1576,7 +1522,6 @@ ont visé les groupes Alcatel-Lucent, Alstom ou Lafarge, ainsi qu’en raison de
 [^1]: 1 Ces indications sont obtenues en appariant les données de l’enquête nationale (du MESRI) sur les efforts de R & D de entreprises avec la base sur les liaisons financières entre entreprises (fichier LIFI).
 
 <!-- p. 67 -->
-<!-- entete-page: Le CIR et la localisation de la R & D des multinationales CHAPITRE 3 -->
 
 France (DIRDE). Le reste, soit environ 7 % incombe aux entreprises indépendantes des groupes, y compris les startups. Cette part relative des entreprises indépendantes a en outre reculé globalement au cours des quinze dernières années (Tableau 9).
 
@@ -1609,7 +1554,6 @@ Sur la période 2000-2016, le poids des groupes étrangers dans la R & D des ent
 [^1]: 1 L’année de réforme du CIR (2008) ne marque pas de rupture nette de tendance.
 
 <!-- p. 68 -->
-<!-- entete-page: Avis de la CNEPI 2021– Évaluation du crédit d’impôt recherche -->
 
 L’étude NEOMA-BS a précisé cette analyse par grande zone géographique. Elle montre la primauté des groupes de l’Europe et de l’Amérique du Nord. Près des deux tiers des investissements en R & D réalisés par des groupes étrangers en France sont le fait de filiales de groupes européens1, avec une part du total plutôt stable sur la période et qui s’est montée à 12 % de la DIRDE en 2016. Ceux des groupes nord-américains représentent environ 6 % de la DIRDE (1,8 milliard) en baisse depuis le milieu des années 2000. Le poids des autres nationalités reste somme toute modeste, passant de 0,5 % à 1,6 % de la DIRDE entre 2001 et 2016. En évolution, l’étude montre une baisse tendancielle du poids dans la DIRDE des groupes nord-américains, une légère hausse du poids des filiales de groupes européens et une croissance relativement faible du poids des groupes d’autres nationalités.
 
@@ -1618,7 +1562,6 @@ Si les groupes des États-Unis restent les premiers investisseurs étrangers en 
 [^1]: 1 À ce sujet, l’étude mentionne les pays de l’Union européenne (EU27), la Grande-Bretagne, la Suisse et la Norvège.
 
 <!-- p. 69 -->
-<!-- entete-page: Le CIR et la localisation de la R & D des multinationales CHAPITRE 3 -->
 
 Graphique 14 – La R & D réalisée à l’étranger par les filiales étrangères des groupes américains, par région et par pays sélectionnés (en millions de dollars américains 2010)
 
@@ -1657,7 +1600,6 @@ Au total, si le poids des groupes étrangers situés en France baisse légèreme
 Certes, les groupes étrangers n’ont pas un degré de présence identique dans tous les secteurs. En France, et alors que leur part relative dans la DIRDE a été en 2016 de 20 % en moyenne, elle a ainsi été plus prononcée dans les services informatiques (22 %), les composants électroniques (25 %1), la chimie (33 %) et, surtout, la construction mécanique (53 %). À l’extrême inverse, elle n’a été que de 2 % dans le secteur de l’aéronautique et du spatial. En parts relatives, les groupes étrangers ont réduit en France leurs efforts en R & D dans les secteurs des composants électroniques, de la pharmaceutique et de l’automobile. Cette évolution n’a pas été compensée par un engagement accru dans le domaine – plus récemment émergé – du numérique, notamment dans le cas des GAFAM (Google, Apple, Facebook, Amazon et Microsoft), qui n’ont constitué qu’une présence modeste dans la R & D française.
 
 <!-- p. 70 -->
-<!-- entete-page: Avis de la CNEPI 2021– Évaluation du crédit d’impôt recherche -->
 
 ###### 2.2. Le renforcement du CIR n’a pas empêché la perte d’attractivité de la France en termes de localisation de la R & D des groupes étrangers
 
@@ -1670,7 +1612,6 @@ Le cas des investissements des groupes originaires des États-Unis est éclairan
 [^2]: 2 Pour les multinationales qui consolident leurs résultats financiers aux États-Unis, les pratiques de l’administration fiscale américaine conduisent à réintégrer les impôts qu’une filiale d’un groupe américain implantée à l’étranger a pu y payer. Ceci implique que, pour une filiale française d’un groupe américain, un allègement fiscal obtenu en France via le CIR est compensé en partie par un surcroît de charge fiscale payé par la maison mère aux États-Unis au titre de l’impôt sur les sociétés.
 
 <!-- p. 71 -->
-<!-- entete-page: Le CIR et la localisation de la R & D des multinationales CHAPITRE 3 -->
 
 Graphique 15 – Évolution des investissements de R & D des groupes, au niveau mondial
 
@@ -1715,7 +1656,6 @@ Sources : NEOMA-BS 2021 à partir des données du Scoreboard IPTS, 2005-2017 et 
 La comparaison de la croissance des dépenses des groupes peut aussi être faite par nationalité et ce, aussi bien pour leurs dépenses mondiales que pour leurs dépenses faites aux États-Unis (Graphique 18). On retrouve en orange les deux courbes du graphique 15 concernant les entreprises françaises, à comparer à celles des groupes d’autres nationalités. L’évolution montre que les groupes suisses et japonais ont, comme les groupes français, investi plus aux États-Unis que dans le reste du monde. La polarisation vers la recherche américaine n’est pas observée pour les groupes britanniques et les groupes allemands : les premiers, bien plus présents aux États-Unis que les groupes français, y ont investi au même rythme que dans le reste du monde ; les seconds ont relativement plutôt désinvesti dans la recherche outre-Atlantique au cours de la période. Toutefois, la croissance des dépenses externes de R & D vers l’étranger des groupes allemands suggère une internationalisation de la R & D en dehors de l’Allemagne au même rythme que la R & D allemande (avec une industrie automobile qui investit plus en Allemagne et un secteur de la construction mécanique qui semble délocaliser sa R & D de manière plus prononcée). Dès lors, la croissance des investissements aux États-Unis se retrouve sur une trajectoire supérieure à celle de la France ainsi qu’à celle des autres pays.
 
 <!-- p. 72 -->
-<!-- entete-page: Avis de la CNEPI 2021– Évaluation du crédit d’impôt recherche -->
 
 Les données américaines publiées par le Bureau of Economic Analysis (BEA) permettent de préciser comment ont évolué ces activités de R & D des groupes français aux États-Unis, historiquement la première destination étrangère pour des investissements en R & D des multinationales françaises. Il en ressort qu’avec un flux équivalent à environ 4,6 milliards d’euros en 2017 (dont 1,8 milliard pour le seul secteur chimie-pharmacie), la France a constitué sous cet angle le cinquième pays investisseur aux États-Unis (derrière la Suisse, le Royaume-Uni, le Japon et l’Allemagne) et y a renforcé sa présence globalement au même rythme depuis 2000 que la moyenne des pays de l’UE1.
 
@@ -1728,7 +1668,6 @@ La production de connaissance par les entreprises dépend non seulement de leurs
 [^1]: 1 À cet égard, la réforme du CIR de 2008 semble avoir joué un rôle plus faible que celui qu’ont pu avoir les stratégies spécifiques de quelques grands groupes français, notamment au rythme de grandes opérations de fusion-acquisition ou, à l’inverse, de cessions.
 
 <!-- p. 73 -->
-<!-- entete-page: Le CIR et la localisation de la R & D des multinationales CHAPITRE 3 -->
 
 Les relations avec l’étranger peuvent se traduire aussi bien par des substitutions que par des complémentarités entre activités de R & D des entreprises. L’externalisation à l’étranger d’une partie de la R & D d’une entreprise française ou étrangère en France peut aboutir à un moindre développement de ses capacités de R & D industrielle en France, voire à une réduction de ses personnels de R & D. Dans le cas d’activités de R & D complémentaires qui permettent à l’entreprise de mener à bien son projet ou même d’évincer l’accès à des compétences par ses concurrents, l’externalisation peut se traduire aussi par la croissance des dépenses de R & D en France. L’externalisation de la R & D lorsqu’elle donne lieu à des flux financiers est mesurée par les enquêtes en dépenses dites externes de R & D (DERDE).
 
@@ -1739,7 +1678,6 @@ L’impact de l’exécution à l’étranger de travaux de R & D faits pour le 
 En France, les dépenses externes des entreprises pour travaux de R & D (DERDE) hors de France représentaient 11,6 milliards d’euros en 2016, à rapporter aux 32 milliards du total des dépenses en R & D des entreprises. Ces dépenses externes de R & D croissent fortement sur les quinze années analysées, avec une part de la DERD rapportée à leur dépense intérieure de R & D des entreprises qui passe de 6,8 % à 11 % entre 2001 et 2013, puis à 15,8 % 2016. L’analyse de ces dépenses par type de destinataire permet de saisir les liens de R & D entre les entreprises localisées en France et celles localisées à l’étranger (Tableau 10). Cette croissance est toutefois irrégulière, avec une très forte hausse en 2014, due à la réincorporation de dépenses vers l’étranger de multinationales qui précédemment ne classaient pas leurs dépenses externes dans cette catégorie.
 
 <!-- p. 74 -->
-<!-- entete-page: Avis de la CNEPI 2021– Évaluation du crédit d’impôt recherche -->
 
 Tableau 5 – Évolution des flux financiers pour travaux de R & D (DERD),
 
@@ -1772,7 +1710,6 @@ Pour les groupes étrangers situés en France, cette part passe sur la même pé
 [^1]: 1 La R & D peut aussi être externalisée vers des organismes publics de recherche.
 
 <!-- p. 75 -->
-<!-- entete-page: Le CIR et la localisation de la R & D des multinationales CHAPITRE 3 -->
 
 La répartition par nationalité des groupes montre que le poids de la R & D intragroupe réalisée à l’étranger dans la DIRDE augmente pour les groupes français et américains, mais a tendance à décroître pour les groupes européens situés en France. Pour les groupes français, la croissance de la sous-traitance intragroupe peut être un signe d’intégration européenne croissante des groupes français.
 
@@ -1803,7 +1740,6 @@ En revanche, l’étude NEOMA-BS indique que les montants de R & D sous-traités
 [^2]: 2 Il s’agit aujourd’hui des États membres de l’Union européenne ou d’autres États parties à l’accord sur l’Espace économique européen ayant conclu avec la France une convention d’assistance administrative en vue de lutter contre la fraude et l’évasion fiscales.
 
 <!-- p. 76 -->
-<!-- entete-page: Avis de la CNEPI 2021– Évaluation du crédit d’impôt recherche -->
 
 ###### 3.2. Avec des financements reçus qui croissent moins que les financements versés, le déficit de la balance extérieure des services en R & D s’est creusé
 
@@ -1814,7 +1750,6 @@ En 2016, les entreprises françaises reçoivent 2,85 milliards d’euros de fina
 Une décomposition par catégorie d’entreprises bénéficiaires souligne que ces financements privés reçus croissent pour les groupes français sur la période, au même rythme que la DIRDE, en restant en deçà des 3 %. Les groupes étrangers situés en France perçoivent donc des recettes plus importantes et croissantes de la part de l’étranger à partir de 2008, atteignant 14 % au milieu des années 2010, et essentiellement en provenance des entreprises du même groupe (4/5 environ). Les financements intragroupes reçus de l’étranger pour travaux de R & D par les groupes français restent stables autour de 1 % de la DIRDE sur la période. Par ailleurs, ces recettes de R & D vis-à-vis d’entreprises situées à l’étranger sont en baisse ou sont stagnantes pour les entreprises indépendantes.
 
 <!-- p. 77 -->
-<!-- entete-page: Le CIR et la localisation de la R & D des multinationales CHAPITRE 3 -->
 
 Tableau 7 – Financements reçus pour travaux de R & D, en provenance des entreprises
 
@@ -1860,7 +1795,6 @@ La comparaison entre les dépenses externes vers l’étranger pour travaux de R
 Les éléments méthodologiques présentés dans le rapport NEOMA-BS (voir synthèse dans l’annexe 5) conduisent à retenir quatre indicateurs pour examiner la localisation des activités de R & D des groupes français à l’étranger. Cette grille d’analyse est appliquée à 81 groupes français qui représentent la majeure partie de la R & D des entreprises en France. En termes d’évolution temporelle, elle permet notamment d’observer dans quelle mesure le CIR a pu se répercuter sur les choix de localisation de ces groupes pour leurs activités de R & D.
 
 <!-- p. 78 -->
-<!-- entete-page: Avis de la CNEPI 2021– Évaluation du crédit d’impôt recherche -->
 
 ###### 4.1. Les enseignements fournis par l’analyse des dépôts de brevets
 
@@ -1881,7 +1815,6 @@ Les situations et les évolutions sont très contrastées selon les entreprises 
 [^5]: 5 Ceci correspond par exemple au cas de Legrand, Areva, Orange, Renault ou Neopost (devenu Quadient).
 
 <!-- p. 79 -->
-<!-- entete-page: Le CIR et la localisation de la R & D des multinationales CHAPITRE 3 -->
 
 ###### 4.2. Une propension plus ou moins forte à produire des publications scientifiques, sans lien évident avec les investissements en R & D
 
@@ -1906,7 +1839,6 @@ Le fait que la France – plutôt que des sites à l’étranger – demeure ain
 [^3]: 3 Cela vaut notamment pour Sanofi, Total, Alstom, Air Liquide, Ipsen ou Dassault.
 
 <!-- p. 80 -->
-<!-- entete-page: Avis de la CNEPI 2021– Évaluation du crédit d’impôt recherche -->
 
 ###### 4.3. L’apport des données sur les investissements directs de R & D à l’étranger
 
@@ -1927,7 +1859,6 @@ Enfin, les rapports d’activités apportent un éclairage complémentaire. Cert
 [^4]: 4 Les auteurs font l’hypothèse que les activités de R & D dans ces parties de l’Europe seraient parfois passées sous silence dans les rapports d’activités parce qu’elles seraient considérées comme peu distinctes de la base domestique (la France) de ces groupes.
 
 <!-- p. 81 -->
-<!-- entete-page: Le CIR et la localisation de la R & D des multinationales CHAPITRE 3 -->
 
 Concernant les pays ou groupes de pays considérés, les évolutions au cours des années 2004-2015 présentent quelques grandes tendances. Sur l’ensemble de cette période et en parts relatives, l’Europe reste prédominante mais connaît une relative désaffection après 2012, devant l’Asie qui monte en puissance par paliers successifs (notamment en Inde et en Asie du Sud-Est) et alors que décroissent l’Amérique du Nord – assez nettement mais à partir d’un niveau élevé1 – et l’Amérique du Sud – à un moindre degré et Brésil mis à part.
 
@@ -1956,7 +1887,6 @@ Est-ce imputable à l’existence du CIR et notamment à sa réforme de 2008 ? P
 [^4]: 4 Voir l’annexe 10 de l’étude NEOMA-BS, qui couvre les pages 149 à 228.
 
 <!-- p. 82 -->
-<!-- entete-page: Avis de la CNEPI 2021– Évaluation du crédit d’impôt recherche -->
 
 L’étude NEOMA-BS reste très prudent sur ce dernier sujet, rappelant les limites de cet exercice d’analyse descriptive. Selon lui, certes, on ne peut pas exclure que le fait d’avoir rendu le CIR plus généreux en 2008 a pu endiguer la tendance des groupes français à accroître le degré d’internationalisation de leurs activités de R & D, en les conduisant à renforcer surtout en France leur potentiel de R & D1.
 
@@ -1975,7 +1905,6 @@ Les données de brevets permettent cependant un diagnostic plus précis, notamme
 [^2]: 2 Pour savoir dans quelle mesure le CIR a pu être efficace, il faudrait notamment disposer sur un nombre suffisant d’années de données précises sur l’activité de R & D des groupes dans les différents pays concernés, s’appuyer aussi sur un échantillon de groupes étrangers présentant des caractéristiques similaires à celles des groupes français, et tenir également compte d’autres déterminants dont l’ampleur relative des différentes sortes d’aide publique à la R & D qui y sont proposées aux entreprises.
 
 <!-- p. 83 -->
-<!-- entete-page: Le CIR et la localisation de la R & D des multinationales CHAPITRE 3 -->
 
 2004-2015, les dépôts de brevets réalisés par le groupe Sanofi l’ont été concernant des inventions réalisées à plus de 90 % dans quatre pays (France, Allemagne, Royaume-Uni et États-Unis1), laissant un poids assez résiduel aux inventeurs identifiés dans 29 autres pays. À partir de ces données sur le lieu de résidence des inventeurs, la comparaison dans le temps montre aussi que, par rapport au poids relatif de la France, celui des pays étrangers a fortement crû au cours de ces douze années.
 
@@ -1988,7 +1917,6 @@ Les données du Financial Times sur les investissements directs à l’étranger
 [^1]: 1 À l’égard de ce pays, l’élément déterminant a été l’acquisition de Genzyme en 2011.
 
 <!-- p. 84 -->
-<!-- entete-page: Avis de la CNEPI 2021– Évaluation du crédit d’impôt recherche -->
 
 France (+282 postes). Pour les projets d’IDE en R & D, c’est surtout depuis 2013 que Sanofi semble avoir délaissé l’Europe pour la Chine et les États-Unis.
 
@@ -2001,7 +1929,6 @@ Source : synthèse France Stratégie, à partir de l’étude NEOMA-BS
 [^1]: 1 Sur ce clivage entre stratégie home-base-exploiting et stratégie home-base-augmenting, voir Kümmerle W. (1997), « Building Effective R & D Capabilities Abroad », Harvard Business Review, vol. 75, n° 2, mars-avril, p. 61-70.
 
 <!-- p. 85 -->
-<!-- entete-page: Le CIR et la localisation de la R & D des multinationales CHAPITRE 3 -->
 
 #### 5. L’approche qualitative suggère que l’aide à la R & D n’est pas le facteur décisif pour la localisation des activités de R & D des firmes multinationales
 
@@ -2018,7 +1945,6 @@ L’existence de compétences stratégiques est la première motivation guidant 
 [^2]: 2 Un récent travail économétrique a montré que les aides fiscales à la R & D jouent un rôle significatif comme facteur d’attractivité des centres d’innovation dans 27 pays européens (dont la France), sur la période 2007-2018. Il se limite cependant aux nombres de projets de créations ou extensions de sites, sans tenir compte de la valeur de ces projets. Voir Lachaux A. et Lallement R. (2020), « Les facteurs d’attractivité des sites de production, d’innovation et des sièges sociaux en Europe », France Stratégie, Note de synthèse, novembre.
 
 <!-- p. 86 -->
-<!-- entete-page: Avis de la CNEPI 2021– Évaluation du crédit d’impôt recherche -->
 
 Au-delà des clusters industriels spécialisés, les décideurs déclarent se positionner par rapport à des « écosystèmes » considérés comme des réservoirs de ressources relatives à différents secteurs ou domaines technologiques. Certains répondants sont notamment attentifs à l’existence d’un réseau dense de relations entre entreprises déjà implantées localement, afin de bénéficier d’effets de réseau et d’apprentissage porteurs d’avantage compétitif.
 
@@ -2049,7 +1975,6 @@ Reposant sur une logique de proximité géographique, ces écosystèmes sont don
 La question des aides financières est bien prise en compte dans la décision de localisation, aussi bien au niveau national qu’à l’international.
 
 <!-- p. 87 -->
-<!-- entete-page: Le CIR et la localisation de la R & D des multinationales CHAPITRE 3 -->
 
 La qualité des compétences des chercheurs est considérée comme élevée en France par rapport à d’autres régions du monde. Ceci étant, les incitations financières y représentent pour les entreprises une manière d’atténuer le niveau jugé élevé du coût des chercheurs1 et surtout de la fiscalité des entreprises. Sur ce dernier point, le lien entre CIR et taux d’impôt sur les sociétés est explicitement cité : « Avoir un CIR et payer 33 % de taux d’impôt sur les sociétés, ou ne pas avoir de CIR (dans un autre pays) […], mais avoir un taux d’impôt sur les sociétés de 25 % à 15 % lorsque vous investissez dans la R & D ».
 
@@ -2064,7 +1989,6 @@ Enfin, l’étude souligne qu’à aucun moment les changements importants de 20
 [^1]: 1 Voir notamment la comparaison internationale sur le cours du chercheur réalisée par l’ANRT : panel ANRT CIR 2020, Et maintenant, prêts pour la relocalisation industrielle créatrice de valeur !, décembre.
 
 <!-- p. 88 -->
-<!-- entete-page: Avis de la CNEPI 2021– Évaluation du crédit d’impôt recherche -->
 
 ###### Le respect de la propriété intellectuelle
 
@@ -2081,7 +2005,6 @@ L’intensité technologique du secteur d’une entreprise peut avoir une influe
 Quel que soit le niveau d’intensité technologique du secteur, la taille même du site de R & D à localiser semble aussi intervenir dans le choix d’une implantation. Un site de plus grande taille nécessitera que les pays/zones candidats répondent aux critères de disponibilité des chercheurs à embaucher, de surface occupée, de coûts liés au transport d’équipements de recherche, etc.
 
 <!-- p. 89 -->
-<!-- entete-page: Le CIR et la localisation de la R & D des multinationales CHAPITRE 3 -->
 
 ###### Le rôle des préférences historiques, pour certaines entreprises
 
@@ -2110,7 +2033,6 @@ Comme les résultats issus de ces travaux n’avaient encore que peu de recul te
 [^1]: 1 Commission nationale d’évaluation des politiques d’innovation (2016), Quinze ans de politiques d’innovation en France, France Stratégie, janvier.
 
 <!-- p. 92 -->
-<!-- entete-page: Avis de la CNEPI 2021– Évaluation du crédit d’impôt recherche -->
 
 Le CIR s’est vu assigner depuis 1983 de nombreux objectifs, dont les trois principaux sont : inciter les entreprises à amorcer ou faire davantage de R & D, accroître les performances économiques des entreprises innovantes et améliorer l’attractivité de la France pour la localisation des activités de R & D des entreprises multinationales étrangères ou françaises. En outre, la réforme du CIR de 2008 a joué un rôle contra-cyclique lors de la crise survenue en 2009-2010. À l’aune de ces objectifs explicites ou implicites, et sur la base de ses travaux, la CNEPI retient les principaux résultats suivants :
 
@@ -2125,7 +2047,6 @@ avant 2008. Concernant les grandes entreprises et les ETI, les études d’impac
 [^1]: 1 L’Australie, la Belgique, la Norvège, le Portugal, la République tchèque et la Suède.
 
 <!-- p. 93 -->
-<!-- entete-page: Conclusion -->
 
 ─ en second lieu, d’autres résultats sont identifiés pour les entreprises entrées
 
@@ -2194,7 +2115,6 @@ Sacha Kallenbach, inspecteur général de l’éducation, du sport et de la rech
 [^2]: 2 Jean-Richard Cytermann, Igésr, était membre jusqu’au 31 mai 2019.
 
 <!-- p. 102 -->
-<!-- entete-page: Avis de la CNEPI 2021– Évaluation du crédit d’impôt recherche -->
 
 Laurent Kott, président du directoire de la société de capital-risque IT-Translation Investissement (IT2 Investissement)
 
@@ -2249,7 +2169,6 @@ Les politiques d’innovation poursuivies en France au cours des quinze dernièr
 [^2]: 2 Sur cette typologie en cinq familles d’instruments de promotion de l’innovation et sur les justifications propres à chacune d’elles, voir CNEPI (2016), Quinze ans de politiques d’innovation en France, op. cit.
 
 <!-- p. 104 -->
-<!-- entete-page: Avis de la CNEPI 2021– Évaluation du crédit d’impôt recherche -->
 
 Depuis sa création, le dispositif de CIR en France a connu de nombreuses évolutions.
 
@@ -2298,7 +2217,6 @@ certaines dépenses connexes (brevets, veille) ;
 de la R & D, dans le cas des PME (dépenses plafonnées à 400 000 euros, au taux de 20 %).
 
 <!-- p. 105 -->
-<!-- entete-page: Évolution des dispositions du CIR, 1983-2021 ANNEXE 3 -->
 
 - Le CIR comporte aussi des mesures visant à :
 
@@ -2343,7 +2261,6 @@ une option.
 - Disparition du CIR en volume et instauration d’un CIR en accroissement égal à 50 % de [n - (n-1 + n-2)/2], plafond porté à 40 millions de francs.
 
 <!-- p. 106 -->
-<!-- entete-page: Avis de la CNEPI 2021– Évaluation du crédit d’impôt recherche -->
 
 - Frais de fonctionnement portés de 55 % à 75 %, dotations aux amortissements des biens meubles et immeubles.
 
@@ -2382,7 +2299,6 @@ Loi d’orientation pour l’aménagement du territoire, en date du 4 février 1
 - Lors d’un contrôle, les services fiscaux sollicitent l’avis du ministère en charge de la Recherche et de l’Innovation sur l’appréciation du caractère scientifique des travaux.
 
 <!-- p. 107 -->
-<!-- entete-page: Évolution des dispositions du CIR, 1983-2021 ANNEXE 3 -->
 
 - Obligation pour les groupes de faire « remonter » les crédits d’impôt négatifs de leurs filiales (effet rétroactif sur l’année 1998).
 
@@ -2427,7 +2343,6 @@ Impact sur les dépenses 2005 :
 - La recherche externe de 2 millions d’euros est portée à 10 millions à la condition qu’il n’existe pas de lien de dépendance entre le donneur d’ordre et le sous-traitant.
 
 <!-- p. 108 -->
-<!-- entete-page: Avis de la CNEPI 2021– Évaluation du crédit d’impôt recherche -->
 
 - Remboursement du CIR, l’année de création et les quatre années suivantes pour les entreprises créées à compter du 1er janvier 2004.
 
@@ -2470,7 +2385,6 @@ Calcul du CIR :
 - Dépenses de brevets : à compter de la déclaration de l’année 2008 sont éligibles, dans la limite de 60 000 euros par an, les primes et cotisations ou la part des primes et cotisations afférentes à des contrats d’assurance de protection juridique prévoyant la prise en charge des dépenses exposées, à l’exclusion de celles procédant d’une condamnation éventuelle, dans le cadre de litiges portant sur un brevet ou un certificat d’obtention végétale dont l’entreprise est titulaire.
 
 <!-- p. 109 -->
-<!-- entete-page: Évolution des dispositions du CIR, 1983-2021 ANNEXE 3 -->
 
 - Avances remboursables : à compter de la déclaration de l’année 2008, les avances remboursables sont déduites de l’assiette, au même titre que les subventions. Elles sont ajoutées aux bases de calcul du crédit d’impôt de l’année au cours de laquelle elles sont remboursées à l’organisme qui les a versées.
 
@@ -2503,7 +2417,6 @@ Article L 80B 3° bis du Livre des procédures fiscales (nouvel article) :
 - établissements publics de coopération scientifique agréés par le MESR ;
 
 <!-- p. 110 -->
-<!-- entete-page: Avis de la CNEPI 2021– Évaluation du crédit d’impôt recherche -->
 
 - fondations reconnues d’utilité publique du secteur de la recherche agréées conformément au d bis du II de l’article 244 quater B du CGI agréées par le MESR.
 
@@ -2532,7 +2445,6 @@ LFR
 - Déduction de l’assiette du CIR du montant des dépenses de prestation de conseils.
 
 <!-- p. 111 -->
-<!-- entete-page: Évolution des dispositions du CIR, 1983-2021 ANNEXE 3 -->
 
 Des taux majorés :
 
@@ -2567,7 +2479,6 @@ CIR au cours de la même période cinq années ;
 - La loi de finances initiale pour 2013 supprime les taux majorés de 40 % la première année et 35 % la deuxième année. Un taux unique de 30 % est appliqué.
 
 <!-- p. 112 -->
-<!-- entete-page: Avis de la CNEPI 2021– Évaluation du crédit d’impôt recherche -->
 
 - Le régime du CIR est étendu à certaines dépenses d’innovation en faveur des PME. Ce nouveau dispositif permet aux PME au sens du droit communautaire de prendre en compte dans l’assiette de leur crédit d’impôt recherche certaines dépenses d’innovation relatives à la réalisation d’opérations de conception de prototypes ou installations pilotes de nouveaux produits. Ces dépenses entrent dans la base du crédit d’impôt recherche dans la limite de 400 000 euros par an et le taux applicable est de 20 %.
 
@@ -2594,7 +2505,6 @@ CIR au cours de la même période cinq années ;
 - La loi de finances 2015 porte le taux de 30 % à 50 % pour les dépenses de recherche exposées dans des exploitations situées dans un département d’outre-mer et le taux de 20 % à 40 % pour les dépenses d’innovation exposées dans des exploitations situées dans un département d’outre-mer.
 
 <!-- p. 113 -->
-<!-- entete-page: Évolution des dispositions du CIR, 1983-2021 ANNEXE 3 -->
 
 - La loi de finances précise la définition du docteur en faisant référence à l’article L. 612-7 du Code de l’éducation. Le doctorat est un titre sanctionnant une expérience de recherche ainsi que la rédaction et la soutenance d’un mémoire ou d’une thèse. Ce diplôme national est l’unique diplôme de niveau Bac + 8, plus haut niveau du référentiel européen de Bologne (dit « 3-5-8 » ou « LMD » en France). Ne sont donc pris en compte que les titres et diplômes conférant le grade de docteur ou leur équivalent international (PhD), excluant, pour le dispositif « Jeunes docteurs », les diplômes d’État de docteur (médecine, pharmacie, vétérinaire, dentiste).
 
@@ -2611,7 +2521,6 @@ CIR au cours de la même période cinq années ;
 - Les dépenses exposées pour la réalisation d’opérations de sous-traitance confiées à des stations ou fermes expérimentales agricoles dans le secteur de la recherche scientifique et technique agricole, ayant pour membre une chambre d’agriculture départementale ou régionale, peuvent être prises en compte pour le double de leur montant pour le calcul du crédit d’impôt recherche à la condition qu’il n’existe pas de liens de dépendance entre l’entreprise qui bénéficie du crédit d’impôt et ces mêmes entités.
 
 <!-- p. 114 -->
-<!-- entete-page: Avis de la CNEPI 2021– Évaluation du crédit d’impôt recherche -->
 
 ###### 2017
 
@@ -2644,7 +2553,6 @@ base,
 - L’article 150 étend au territoire de la collectivité de Corse le bénéfice des taux majorés de crédit d’impôt pour dépenses de recherche et d’innovation applicables dans les départements d’outre-mer (50 %, au lieu de 30 % pour la fraction des dépenses de recherche inférieure ou égale à 100 millions d’euros et de 5 % pour la fraction des dépenses supérieure à ce montant
 
 <!-- p. 115 -->
-<!-- entete-page: Évolution des dispositions du CIR, 1983-2021 ANNEXE 3 -->
 
 ###### 2020
 
@@ -2695,7 +2603,6 @@ docteurs et le forfait de dépenses de fonctionnement prévu dans le cadre du CI
 - L’article 35 de la loi de finances pour 2021 (loi n° 2020-1721 du 29 décembre 2020) consacré aux CIR et CII :
 
 <!-- p. 116 -->
-<!-- entete-page: Avis de la CNEPI 2021– Évaluation du crédit d’impôt recherche -->
 
 ‒ Tout d’abord, est supprimé le doublement des dépenses de recherches confiées
 
@@ -2758,7 +2665,6 @@ L’accès aux données sur les contrôles fiscaux au titre du CIR ont permis au
 [^1]: 1 L’appariement tient compte de la taille de l’entreprise en termes d’effectifs, de son âge, de son secteur d’activité (NAF rev. 2, 2 digit) et de l’année de son premier recours au CIR.
 
 <!-- p. 118 -->
-<!-- entete-page: Avis de la CNEPI 2021– Évaluation du crédit d’impôt recherche -->
 
 À la suite des interventions d’experts mandatés par le ministère en charge de la Recherche (MESRI), la proportion d’avis considérés comme défavorables a fluctué entre 16 % et 28 % par an depuis 2011, alors qu’elle était plus proche de 10 % au cours des années 2008-2010. L’échantillon considéré contient 1 010 entreprises contrôlées, dont 256 cas ont se sont traduits par un avis défavorable.
 
@@ -2773,7 +2679,6 @@ L’économétrie permet aussi de déterminer les facteurs qui sont significativ
 [^1]: 1 Dans cette perspective, le Médiateur des entreprises, institué par décret en avril 2010, a publié une liste qui a entre avril 2015 et août 2019 référencé 41 sociétés de conseil en CIR–CII.
 
 <!-- p. 119 -->
-<!-- entete-page: Compléments au chapitre 2 ANNEXE 4 -->
 
 ###### Liens avec les contrôles fiscaux a posteriori au titre du CIR
 
@@ -2784,7 +2689,6 @@ Pour les entreprises concernées, en tout cas, un contrôle fiscal (avec ou sans
 [^1]: 1 Selon le cabinet de conseil Ayming, qui a enquêté auprès de 1 500 responsables CIR dans des entreprises de toutes tailles faisant de la R & D, les 20 % d’entreprises considérées comme les plus matures dans leur gestion du CIR ont pour à 90 % d’entre elles déjà subi un contrôle fiscal ; elles déclarent en moyenne près de 5 millions d’euros de CIR, 71 % d’entre elles ont plus de dix ans de pratique du dispositif CIR et 100 % plus de 5 ans et elles travaillent le plus souvent dans les secteurs de la chimie, des matériaux, de la mécanique ou de l’environnement. À l’inverse, les deux déciles d’entreprises qui obtiennent les moins bons scores n’ont en majorité (57 %) jamais subi de contrôle fiscal ; les entreprises en question déclarent en moyenne 415 000 euros de CIR, utilisent en majorité (52 %) ce dispositif depuis moins de 5 ans et sont principalement actives dans l’informatique. Voir Ayming, 85 % des entreprises qui font de la R & D n’ont pas une gestion « mature » de leur CIR, communiqué de presse daté du 18 octobre 2018).
 
 <!-- p. 120 -->
-<!-- entete-page: Avis de la CNEPI 2021– Évaluation du crédit d’impôt recherche -->
 
 Encore une fois, l’une des limites majeures de la démarche adoptée, relevée par les auteurs eux-mêmes, est que les contrôles fiscaux puissent être en partie endogènes, comme le montre le fait – bien établi sur la base des données présentées – que ces contrôles visent de facto les entreprises qui présentent certaines caractéristiques ou adoptent certains comportements2.
 
@@ -2867,7 +2771,6 @@ Source : Données DGFIP (2021)
 [^2]: 2 Sortie du dispositif du CIR, baisse du montant du CIR, présence d’un revenu fiscal négatif ou bien d’un impôt négatif, entreprise de grande taille (en termes de VA), créance fiscale de grande ampleur, recours à des cabinets de conseil, etc.
 
 <!-- p. 121 -->
-<!-- entete-page: Compléments au chapitre 2 ANNEXE 4 -->
 
 ###### 3. Créance CIR rapportée à l’actif des entreprises par année relative au premier recours pour chaque cohorte
 
@@ -2894,7 +2797,6 @@ Il est vrai que, dans la base de données du tableau de bord européen du JRC (s
 [^2]: 2 Voir notamment Banque de France (2015), Méthodologie de la balance des paiements et de la position extérieure.
 
 <!-- p. 124 -->
-<!-- entete-page: Avis de la CNEPI 2021– Évaluation du crédit d’impôt recherche -->
 
 ###### 2. Quels indicateurs pour l’analyse de la localisation de la R & D des groupes ?
 
@@ -2913,7 +2815,6 @@ Si le critère des publications scientifiques n’est clairement pas un indicate
 [^3]: 3 Voir l’article de Philippe Escande, « Accenture, croisé de la mondialisation », Les Échos, 25 novembre 2009.
 
 <!-- p. 125 -->
-<!-- entete-page: Compléments au chapitre 3 ANNEXE 5 -->
 
 En pratique, les données payantes sur les brevets (notamment via la base Orbis) ou sur les publications (notamment la base Scopus) ne permettent que très imparfaitement d’attribuer les brevets et publications à leurs groupes de rattachement, en particulier du fait qu’elles peinent à correctement prendre en compte ces fusions acquisitions et cessions. Aller au-delà et véritablement identifier les vrais portefeuilles annuels de brevets et publications des groupes nécessiterait un fastidieux travail de retraitement.
 
@@ -2928,7 +2829,6 @@ D’autres informations utiles résident dans les rapports annuels des grandes e
 Une autre source d’information fructueuse pour cette recherche, selon les auteurs, réside dans la base de données du Financial Times sur les investissements directs à l’étranger (fDi Markets). Ces données, qui portent sur a priori sur les investissements transfrontaliers dans tous les pays et tous les secteurs depuis 2003, ont l’avantage de préciser la fonction principale remplie par chaque projet d’investissement direct, notamment lorsqu’il s’agit de R & D. Fondée sur des informations publiées par les entreprises elles-mêmes, la base se restreint aux nouveaux projets (création ou expansion), excluant de la sorte les opérations de fusion-acquisition. Outre le fait que certains de ces projets ne sont pas rendus publics car jugés stratégiques, l’une des principales limites de ces données est qu’elles ne fournissent pas d’information sur la pérennité des projets ainsi engagés. Car certains des projets annoncés peuvent ultérieurement être revus à la baisse ou jamais réalisés et car les données ne renseignent pas non plus sur les désinvestissements, c’est-à-dire sur les projets abandonnés après avoir été réalisés.
 
 <!-- p. 126 -->
-<!-- entete-page: Avis de la CNEPI 2021– Évaluation du crédit d’impôt recherche -->
 
 ###### La base de données Capital IQ de Standard & Poor’s, sur les fusions-acquisitions
 
@@ -2939,7 +2839,6 @@ Complémentaires aux précédentes, qui excluent les opérations de reprise, les
 Seul le croisement de ces différentes sources d’information permet en pratique de retracer finement et dans leur ensemble les indications sur la localisation des activités de R & D des multinationales. Mais la répartition géographique des montants en jeu et leur évolution dans le temps restent le plus souvent très difficiles à cerner autrement que par approximation. S’il existe entre certains types d’indicateurs un fort degré de corrélation pour leur distribution géographique – notamment entre les brevets d’invention et les publications scientifiques –, d’autres types de données offrent des éclairages qui se complètent plus qu’ils ne se recoupent. En conclusion, selon les auteurs, les indicateurs sont utiles car ils donnent des indices, dont il faut regarder les recoupements ou absence de recoupements, et dont la vocation est surtout d’aider à chercher dans la bonne la bonne approche.
 
 <!-- p. 127 -->
-<!-- entete-page: Compléments au chapitre 3 ANNEXE 5 -->
 
 <!-- tableau id=p127-t145 pages=127 -->
 - **Titre** : 3. Les 80 plus grands groupes mondiaux par l’ampleur de leurs dépenses annuelles de R & D
@@ -2990,7 +2889,6 @@ Seul le croisement de ces différentes sources d’information permet en pratiqu
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: Avis de la CNEPI 2021– Évaluation du crédit d’impôt recherche -->
 
 <!-- tableau id=p128-t103 pages=128 -->
 |  |  |  |  |  |  |  |
@@ -3039,7 +2937,6 @@ Seul le croisement de ces différentes sources d’information permet en pratiqu
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: Compléments au chapitre 3 ANNEXE 5 -->
 
 Encadré 7 – Le classement mondial des 2 500 groupes effectuant le plus de dépenses de R & D : illustration à travers le cas du groupe Amazon
 
@@ -3050,7 +2947,6 @@ Ainsi, le groupe Amazon ne figure pas dans la version 2020 de ce tableau de bord
 Sources : France Stratégie, d’après les versions 2020, 2019 et 2015 du tableau de bord de l’institut IPTS-JRC (EU Industrial R & D Investment Scoreboard)
 
 <!-- p. 130 -->
-<!-- entete-page: Avis de la CNEPI 2021– Évaluation du crédit d’impôt recherche -->
 
 ###### 4. L’attractivité pour les activités de R & D au vu des données sur les projets d’investisseurs étrangers
 
@@ -3127,7 +3023,6 @@ Nicolas Serrano-Velarde, professeur associé à l’Université de Bocconi à Mi
 [^2]: 2 Il s’agit des auteurs de ces travaux et des experts chargés d’en discuter les résultats d’étape ou le rapport final, au cours de réunions organisées par France Stratégie entre juillet 2019 et mai 2021.
 
 <!-- p. 132 -->
-<!-- entete-page: Avis de la CNEPI 2021– Évaluation du crédit d’impôt recherche -->
 
 Discutants : Pierre Mohnen, membre de la CNEPI et Haithem Ben Hassine, chef de projet à France Stratégie
 
@@ -3176,7 +3071,8 @@ Simon Liu, CGEIET, ministère en charge de l’Économie
 [^4]: 4 Jusqu’en février 2020.
 
 <!-- p. 133 -->
-<!-- entete-page: Remerciements ANNEXE 6 -->
+
+##### Annexe 6 – Remerciements
 
 Claude Mathieu, chercheur au laboratoire ERUDITE, professeur à l’université Paris-Est Créteil, conseiller scientifique à France Stratégie
 
@@ -3236,7 +3132,6 @@ Michel Schmitt, CGEIET, ministère en charge de l’Économie
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: Avis de la CNEPI 2021– Évaluation du crédit d’impôt recherche -->
 
 <!-- p. 137 -->
 

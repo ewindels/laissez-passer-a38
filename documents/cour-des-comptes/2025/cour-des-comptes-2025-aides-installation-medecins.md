@@ -107,7 +107,6 @@ Le Parlement peut demander à la Cour des comptes la réalisation d’enquêtes,
 La Cour des comptes a été saisie par le président de la commission des affaires sociales du Sénat, par lettre du 2 juillet 2025, en application de l’article LO 132-3-1 du code des juridictions financières, d’une demande d’enquête relative aux aides à l’installation versées aux médecins libéraux, directes et fiscales, dans un contexte où ce sujet avait été initialement proposé et soutenu par un nombre important de citoyens sur la plateforme de participation citoyenne ouverte par la Cour.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Cette demande a été acceptée par le Premier président par lettre du 16 juillet 2025, répondant
 
@@ -142,7 +141,6 @@ De cette situation, les constats suivants peuvent être tirés :
 - le nombre des divers régimes d’aide et leur absence de cohérence les rendent peu compréhensibles et opaques, ce qui entraîne leur méconnaissance de la part des jeunes médecins en phase d’installation, leur utilisation par un nombre restreint de bénéficiaires (à l’exception des aides accordées par la Cnam) et des coûts de gestion élevés au regard des montants versés ;
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 - les zonages se concurrencent, entre ceux visant à favoriser l’installation des médecins et ceux s’appliquant au soutien général de l’activité et de l’emploi, pour lequel les médecins peuvent prétendre à d’importantes exonérations fiscales et réductions d’impôts, sans contrepartie en termes de services rendus aux patients ;
 
@@ -181,7 +179,6 @@ En troisième lieu, des travaux de recherche montrent que l’origine géographi
 [^1]: 1 Cette exonération qui bénéficie à d’autres professionnels de santé conventionnés, n’a qu’un faible intérêt pour les médecins, au regard de l’importante exonération des cotisations d’assurance maladie et familiales dont bénéficient 80 % des médecins libéraux conventionnés. 2 La Cour des comptes avait déjà recommandé, dans sa communication au Sénat sur l’accès aux études de santé de décembre 2024, la constitution d’une offre territoriale de formations donnant accès aux études de santé et le développement de dispositifs d’orientation des lycéens ruraux ou issus de milieux socialement défavorisés, afin de les encourager à rejoindre les filières de médecine, de maïeutique, d’odontologie et de pharmacie. Cour des comptes, L’accès aux études de santé, quatre ans après la réforme, une simplification indispensable, communication à la commission des affaires sociales du Sénat, décembre 2024.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ###### Un nécessaire recentrage sur les besoins de la population et sur la coordination pluriprofessionnelle, à un échelon local pertinent
 
@@ -222,7 +219,6 @@ Une telle coordination pourrait être organisée à l’échelle des départemen
 \7. D’ici la fin de 2026, pour soutenir la concertation locale dans l’élaboration du schéma départemental d’initiatives concertées, mettre à la disposition des partenaires locaux une base de données commune sur les besoins et sur l’offre de soins primaires, territorialisées par département, par territoire de vie-santé, par établissement public de coopération intercommunale, par territoire de communauté professionnelle territoriale de santé et par commune (ministre de la santé, des familles, de l'autonomie et des personnes handicapées, caisse nationale d’assurance maladie, conseil national de l’Ordre des médecins, Institut national de la statistique et des études économiques).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 \8. Concevoir, d’ici à la fin de 2026, une aide financière pour réduire le coût du temps de formation obligatoire au bénéfice des médecins souhaitant revenir à la pratique de la médecine générale, après avoir arrêté cette activité pendant plus de trois ans, sous condition d’installation en zone sous-dense (ministre de la santé, des familles, de l'autonomie et des personnes handicapées, caisse nationale d’assurance maladie).
 
@@ -241,7 +237,6 @@ Pour cette enquête, comme y invitait la demande citoyenne, la Cour a centré so
 [^5]: 5 On parle alors de « densité standardisée », densité qui rapporte l’offre à la population corrigée par son besoin de soins. Ce dernier est évalué à partir des soins constatés par classes d’âges quinquennales. Aussi, le besoin de soin d’une population âgée sera-t-il plus important que celui d’une population plus jeune. La population et, de ce fait, la densité sont corrigées de cet effet de structure d’âge. 6 Même si les mesures favorisant l’activité des médecins en les libérant de missions confiées aux assistants médicaux ou aux pratiques avancées, d’autres professionnels de santé peuvent, à nombre de médecins identique, accroître leur offre de soins. 7 Cf. annexe n°3 sur la région Centre-Val de Loire.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Les analyses des aides à l’installation des médecins libéraux portent souvent sur celles dont la vocation est de les inciter à s’installer dans les territoires que la puissance publique à rendus éligibles (les zones d’intervention prioritaire ou Zip – les plus défavorisées en termes d’adéquation entre l’offre de soins et les besoins – et zones d’action complémentaire ou Zac – zones un peu moins critiques). Il s’agit essentiellement des aides, dites démographiques, accordées par la Cnam, et des diverses aides de l’État qui viennent en complément. La Cour a élargi le champ de ses investigations aux autres aides accordées aux médecins en raison de leur installation dans des zones qui ne sont pas nécessairement sanitaires. C’est en particulier le cas des zones France ruralités revitalisation (FRR - ex ZRR) et des zones franches urbaines (ZFU) qui n’ont pas été créées pour répondre à la difficulté d’attirer des médecins dans les territoires déficitaires.
 
@@ -296,7 +291,6 @@ Les zones d’action complémentaire (Zac) couvrent les territoires où l’offr
 d’engagements de service public (CESP) versées aux étudiants ; d’autres sont calculées sur le fondement des exonérations de bénéfices non commerciaux des médecins issues des liasses fiscales (données de réductions d’impôts) ; d’autres, enfin, sont estimées par la Cour (dépenses de CESP qui ont été perçues par les médecins installés en 2023). 10 Cf. arrêté du 1er octobre 2021 modifiant l’arrêté du 13 novembre 2017 relatif à la méthode applicable à la profession de médecin pour la détermination des zones prévues au 1° de l’article L. 1434-4 du code de la santé publique. 11 Article 151 ter du code général des impôts. 12 Article L. 1511-8 du code général des collectivités territoriales.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 La détermination des Zip et des Zac
 
@@ -341,7 +335,6 @@ Le premier d’entre eux, le plus ancien, est le contrat d’engagement de servi
 [^16]: 16 Dont 51,7 M€ pour environ 4 700 médecins en France hexagonale. 17 Un peu plus de 1 100 € après prélèvement de la contribution sociale généralisée (CSG). 18 Le non-respect de cette double clause (engagement en zone sous-dense et durée minimale de maintien dans cette zone) entraîne un remboursement de toutes les sommes perçues et une pénalité additionnelle qui peut aller jusqu’à 20 000 € ; la durée minimale d’engagement en zone sous-dense est de deux ans (i.e. : pour un étudiant qui aurait perçu l’aide moins de deux ans, la durée minimale de service requise en Zip ou Zac est néanmoins de deux ans).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Le contrat d’engagement de service public
 
@@ -398,14 +391,12 @@ La quatrième aide de l’État associée au zonage sanitaire21 consiste en une 
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 <!-- p. 21 -->
 
 [^20]: 20 Comme l’ont proposé les deux députés, MM. Jean-François Rousset et Yannick Monnet, rapporteurs de la mission d’évaluation et de contrôle des lois de financement de la sécurité sociale. Jean-François Rousset, Yannick Monnet, Les dispositifs d’aide directe à l’installation des jeunes médecins », chapitre 3 du rapport n° 1649 déposé par la commission des affaires sociales de l’Assemblée nationale en conclusion des travaux du printemps de l’évaluation, 11juin 2025. 21 N’est pas examiné ici, car trop récent, le dispositif d’exonération de cotisations sociales des revenus des médecins exerçant en cumul emploi-retraite dans une zone prioritaire, institué par la loi n° 2025-199 du 28 février 2025 (art. 6) et précisé par le décret n° 2025-810 du 13 août 2025 (plafond du revenu exonéré fixé à 70 000 €). 22 Cette exonération est exclusivement prévue pour les revenus professionnels de la permanence des soins ambulatoires, et non pour ceux issus de la participation à la permanence des soins en établissement de santé (PDS-ES), missions attribuées par les agences régionales de santé dans le cadre des schémas régionaux de santé mais qui peuvent concerner des médecins libéraux. Les revenus issus de la PDS-ES d’un urgentiste libéral ont fait l’objet d’un redressement fiscal confirmé par la cour administrative d’appel (CAA) de Douai, 17 décembre 2020, n° 18DA02506.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 * Les médecins ou futurs médecins ayant pu bénéficier de plusieurs dispositifs d’aide au cours de l’année (notamment d’une aide de la CNAM et d’une exonération fiscale au titre de la PDSA), le total des médecins n’est pas présentable, après une énumération mesure par mesure, cf. infra. Source : Cour des comptes, d’après les données Cnam, CNG, DGOS, ARS, DGFiP-DLF
 
@@ -442,7 +433,6 @@ Quatre zonages spécifiques offrent des exonérations sur le bénéfice non comm
 [^25]: 25 Article 42 de la loi n° 95-115 du 4 février 1995 d'orientation pour l'aménagement et le développement du territoire. 26 Article 5 de la loi n° 2014-173 du 21 février 2014 de programmation pour la ville et la cohésion urbaine. 27 Sauf délibération contraire de la collectivité. 28 Les trois années suivantes, l’exonération est progressivement réduite et disparaît à la 9e année (avec des modalités de dégressivité de l’aide fiscale légèrement différentes en ZRR et en ZFU). Dans les ZRR, l’exonération est limitée par la règle européenne « de minimis » [non curat praetor] qui autorise les aides d’État aux opérateurs économiques jusqu’à 300 000 € sur trois ans glissants ; en ZFU, le plafond est réduit à 50 000 € sur 12 mois successifs (ou 200 000 € pour trois ans glissants).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 - dans les zones à finalité régionale (ZAFR) et les bassins d’emplois à redynamiser (BER), les avantages fiscaux sont un peu moins favorables et ne concernent qu’assez peu de médecins (377), pour environ 6 M€.
 
@@ -499,7 +489,6 @@ La simplification des dispositifs dans la nouvelle convention professionnelle co
 [^32]: 32 Il s’est agi successivement du contrat de praticien territorial de médecin général (PTMG), du contrat de praticien de médecine ambulatoire (PTMA), du contrat de praticien isolé à activité saisonnière (PISA) et du contrat de praticien de remplacement (PTMR) ; hormis le PTMG qui a réussi à séduire environ 450 médecins en cinq ans, ce qui reste assez modeste, les autres contrats ont été quasi inutilisés (71 PTMA, 19 PTMR et 9 PIAS). 33 Documentation qui peut être encore plus foisonnante lorsqu’elle intègre les aides des collectivités territoriales ; cf. annexe n° 3 sur la région Centre-Val de Loire. 34 La proportion de candidats signant un CESP de médecin par rapport aux contrats offerts, oscille selon les années entre 50 % et 80 %. 35 ANEMF, Contribution – Territorialisation de la formation, janvier 2025 ; Contribution – Universitarisation des territoires, juin 2025. 36 La majoration sera de 50 % la première année de la primo-installation, de 30 % la deuxième année, puis reviendra au « taux commun » de 10 % à partir de la troisième année.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Le devenir des ZFU et des QPV, soumis à la discussion parlementaire au titre de l’article 12 du PLF pour 2026, invite à s’interroger sur la rationalité des aides fiscales aux médecins dans des zones non sanitaires. L’éventuelle extension des aides fiscales aux médecins dans les QPV (en accordant les mêmes droits que ceux des ZFU) pourrait induire une forte hausse du nombre de médecins bénéficiant d’exonérations fiscales sur leurs bénéfices non commerciaux et, de ce fait, une hausse des réductions d’impôts. En effet, la population résidant en QPV est environ trois fois plus importante que celle installée en ZFU (avec 5,5 millions d’habitants contre 1,7 million - cf. infra). La dépense en ZFU s’établit à près de 33 M€ en 2023. Avec une population trois fois plus nombreuse, le nombre de médecins s’installant en QPV, et les dépenses fiscales afférentes, pourraient en quelques années atteindre des niveaux nettement supérieurs à ceux constatés en ZFU.
 
@@ -536,7 +525,6 @@ UN DISPOSITIF D’AIDES FINANCIÈRES MORCELÉ ET PEU LISIBLE, À RECENTRER SUR L
 Nota : CESP (contrat d’engagement de service public), PDSA (permanence des soins ambulatoires), BNC ZRR (bénéfices non commerciaux en zone de revitalisation rurale), BNC ZFU (bénéfices non commerciaux en zone franche urbaine), AFR (aides à finalité régionale), BER (bassins d’emploi à redynamiser) ; le nombre de médecins bénéficiaires d’aides ne peut pas être totalisé puisqu’un médecin peut bénéficier de plusieurs aides en même temps. Source : Cour des comptes, d’après les données Cnam, DGFiP-DLF
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Pour analyser les aides sur le plan territorial, il est nécessaire de ne pas tenir compte des aides aux étudiants (CESP pour 32,9 M€) car elles ne sont pas encore affectées à des zones d’installation. Par convention, dans cette approche, les aides CESP pour 2023 sont intégrées en estimant le montant des aides qui ont été versées aux médecins qui se sont installés en 2023 après avoir perçu le CESP lorsqu’ils étaient étudiants (le montant estimé est de 12,4 M€). Par ailleurs, les données sur les aides de faible montant (telles que le CDE, par exemple) n’ont pas pu être réparties territorialement. Le montant des aides territorialisées atteint environ 180 M€.
 
@@ -592,14 +580,12 @@ La part des aides dont bénéficient les spécialistes (en nombre de médecins c
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 <!-- p. 29 -->
 
 [^38]: 38 16 000 € pendant cinq ans, puis 12 000 € la 6e année, 8 000 € la 7e année et 4 000 € la 8e et dernière année. 39 Les principaux spécialistes concernés sont les psychiatres, les cardiologues, les gynécologues.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Source : Cour des comptes, d’après les données DGFiP et Cnam, appariées en nombre de médecins selon le répertoire partagé des professionnels de santé (RPPS), un médecin pouvant cumuler plusieurs aides
 
@@ -632,7 +618,6 @@ Nota : les départements sous les règles du secret statistique apparaissent en 
 [^41]: 41 Une bonne partie de ces départements sont peu, voire très peu, peuplés, de sorte qu’il suffit d’un montant modéré d’aides pour que le ratio par habitant ressorte à un assez haut niveau relativement à la moyenne nationale.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 #### B - Des zonages multipliant les effets de frontière et la concurrence entre territoires
 
@@ -680,7 +665,6 @@ Or, comme l’illustre la carte n° 3 présentant la classification des communes
 [^46]: 46 Les ZFU, définies comme des quartiers intra-communaux, ne peuvent pas être cartographiées à l’échelle régionale.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ###### Carte n° 3 : interactions entre les zones d’intervention prioritaires et les zones de revitalisation rurales (ZRR) en Centre-Val de Loire en 2023
 
@@ -709,7 +693,6 @@ Hors contrat d’engagement de service public au titre duquel une aide est vers�
 48 Soit 50 000 € de Caim sur les deux premières années, 30 000 € de Coscom sur les six années suivantes (5 000 € par an). À nouveau, les aides versées au titre des Caim et Coscom étant imposables, l’avantage final est diminué de 16 000 €, de sorte que l’aide nette ne serait plus que de 64 000 €. Comme précédemment, on n’intègre pas d’éventuelle réduction d’impôt au titre de la PDSA pour simplifier les comparaisons. 49 Même calcul de réduction d’impôt que dans le premier cas. 50 En reprenant l’exemple d’un médecin dégageant un BNC moyen annuel de l’ordre de 80 000 € et un taux moyen d’imposition de 20 %. Les taux d’exonération en ZFU sont de 100 % sur cinq ans (comme en ZRR) et la dégressivité est un peu moindre qu’en ZRR, de 60 %, 40 % et 20 % pour les trois dernières années. Toutefois, la différence avec la ZRR tient surtout au plafond annuel d’exonération, de 50 000 € pour 12 mois consécutifs, qui s’applique dans les ZFU. 51 Même si comme vu plus haut, on peut les affecter à une année donnée en estimant l’aide qui a été versée précédemment aux étudiants qui s’installent lors de cette année donnée. 52 Les exonérations fiscales sur les revenus et les bénéfices sont extraites des liasses fiscales par le département des études et des statistiques fiscales (Desf) de la DGFiP ; il s’agit donc d’une donnée issue des déclarations. La réduction d’impôt qui en est déduite, donc l’aide fiscale, est en revanche une estimation, fondée sur le taux moyen d’imposition constaté par profession et par dispositif d’exonération. Elle n’est pas réalisée au niveau individuel. En effet, la DLF a pour mission de chiffrer le coût total des dépenses fiscales (dans le tome 2 des Voies et moyens, document annexé aux projets de loi de finance) en ne calculant qu’un taux moyen. Dès lors, le rapport porte sur les exonérations de bénéfices ou de revenus et d’estimation de la réduction d’impôt associée. L’estimation de la réduction d’impôt (ou aide fiscale) fondée sur un taux moyen est cohérente avec les exonérations dès lors qu’elle est pratiquée sur un nombre suffisant de médecins. En revanche, elle manquerait de sens au niveau individuel puisque le taux d’imposition de chaque médecin diffère, par exemple, en raison de son quotient familial ou du niveau de ses revenus et, donc, de son taux marginal d’imposition (cf. annexe n° 2).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 En 2023, 15 000 médecins ont bénéficié, soit des aides de la Cnam, soit des exonérations fiscales en zones sanitaires et surtout en zones « économiques », soit des deux, pour un total d’aides de 149,5 M€ (49,6 M€ d’aides démographiques de la Cnam et presque 100 M€ d’aides fiscales)53. Sur ce total, 12 500 généralistes ont reçu 114,5 M€ d’aides, dont 38,3 M€ d’aides démographiques de la Cnam et 76,2 M€ d’aides fiscales ; un peu plus de 2 500 spécialistes ont bénéficié de 35 M€ d’aides dont 11,3 M€ de la Cnam et 23,8 M€ de baisses d’impôts.
 
@@ -742,7 +725,6 @@ D’une part, parmi les médecins aidés, seule une minorité perçoit le Caim (
 D’autre part, et surtout, la concentration traduit le rôle des exonérations des bénéfices non commerciaux et des aides fiscales qui en découlent en ZRR et, dans une moindre mesure, en ZFU, et donc la grande générosité des exonérations fiscales pour les personnes installées dans ces zones, sans rapport direct avec une installation dans une zone médicalement sous-dense. En effet, les aides fiscales représentent près de 60 % (50 M€) des 85 M€ d’aides que perçoivent les 20 % de médecins les plus aidés.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 <!-- tableau id=p038-t149 pages=38 -->
 - **Titre** : Tableau n° 7 : cumul des aides pour les 10 % et les 20 % des médecins les plus aidés en 2023
@@ -805,7 +787,6 @@ La pertinence du décompte statistique des professionnels de santé et celle de 
 [^56]: 56 Par exemple, le rapport inter-inspections de l’inspection générale des finances (IGF), du conseil général de l’environnement et du développement durable (CGEDD), de l’inspection générale de l’administration (IGA), et de l’inspection générale des affaires sociales (Igas) Les dispositifs zonés de soutien du développement économique et de l’emploi dans les territoires de juillet 2020, indique dès le début de sa synthèse que « les exonérations fiscales et sociales n’ont pas démontré leur efficacité en matière de création d’entreprises et d’emploi, en particulier en ZRR ». 57 Cour des comptes, L’organisation territoriale des soins de premier recours, rapport public thématique, mai 2024.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 #### A - Des indicateurs nationaux qui surestiment l’offre médicale et fondent des zonages inadéquats
 
@@ -850,7 +831,6 @@ Pour toutes ces raisons, les zonages sanitaires font l’objet de critiques asse
 [^60]: 60 L’indicateur d’accessibilité potentielle localisée (APL) mesure l’adéquation territoriale entre l’offre et la demande de soins de ville. Il tient compte de la structure d’âge de la population, de la disponibilité et de la proximité des professionnels de santé. 61 Données du Cnom au 1er janvier 2025. 62 Intersyndicale nationale des internes, Contribution, Accès aux soins : une réponse pour les territoires par les territoires, janvier 2025.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Les conséquences de l’ensemble de ces biais sur les mesures prises au niveau national pour améliorer la répartition de l’offre de soins de ville sur le territoire peuvent être formulées comme il suit :
 
@@ -901,7 +881,6 @@ Or, ces initiatives ne sont pas recensées et ne s’inscrivent pas dans une str
 [^64]: 64 Association des Maires de France (département action sociale, éducative, sportive et culturelle), Contribution : Accès aux soins, – N/Réf : SR/NJ – Note n° 56 ter, 29 avril 2025.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Une organisation unifiée pour l’accès aux aides ou, à tout le moins, une concertation entre l’État, l’assurance maladie et les collectivités territoriales, est nécessaire. Elle suppose une connaissance partagée des aides des collectivités territoriales, a minima des aides financières directes, en facilitant leur identification dans leur comptabilité. L’annexe fonctionnelle des dépenses des collectivités territoriales (M57)65 comporte d’ores et déjà plusieurs « sous-sous fonctions » détaillées (protection maternelle et infantile et planning familial (90-411) ; prévention et éducation pour la santé (90-412) ; sécurité alimentaire (90-413) ; dispensaires et établissements de santé (90-414). Il est donc possible d’insérer une catégorie complémentaire intitulée « aides à l’installation des professionnels de santé » (90-415), sans perturber la structuration comptable et les organisations de travail existantes. Cette modalité permettrait de suivre tout autant les dépenses d’investissement66 que les dépenses de fonctionnement67, sans engendrer de charge de travail spécifique, plutôt que de conserver l’imputation indifférenciée actuelle dans la M57, au titre des « autres actions » (90-418).
 
@@ -942,7 +921,6 @@ L’AMF71 prend appui notamment sur cet exemple pour réclamer de « sécuriser 
 [^68]: 68 TA de Strasbourg, jugement du 12 février 2021, n° 2001541. 69 Association des Maires de France (département action sociale, éducative, sportive et culturelle), Contribution : Accès aux soins, – N/Réf : SR/NJ – Note n° 56 ter, 29 avril 2025. 70 www.anticor.org/affaires-anticor/affaire-grand-fort-philippe. 71 Cf. note n° 59.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 D’autres préoccupations peuvent peser sur les élus locaux comme l’inquiétude de consentir des efforts financiers importants pour la construction d’une maison de santé pluriprofessionnelle (MSP), avec le risque que les locaux restent vides ou surdimensionnés. Cette crainte est citée par 41 % des répondants à l’enquête réalisée par la Cour, en partenariat avec Départements de France, auprès des départements. Le rapport d’information du Sénat relatif aux initiatives des territoires en matière d’accès aux soins avait déjà souligné cette crainte72.
 
@@ -981,7 +959,6 @@ La Cour formule les recommandations suivantes :
 \3. limiter, à partir du 1er janvier 2026, à dix ans la durée de perception de l’aide versée au titre du contrat d’engagement de service public (CESP) et contrôler le respect de l’engagement d’exercice et de sa durée en zone sous-dense des médecins ayant bénéficié de cette aide pendant leurs études (ministre de la santé, des familles, de l’autonomie et des personnes handicapées) ;
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 \4. identifier, d’ici à la fin de 2026, dans la nomenclature fonctionnelle des dépenses des collectivités territoriales, les aides financières directes aux professionnels de santé (ministre de l’économie, des finances et de la souveraineté industrielle, énergétique et numérique, ministre de l’action et des comptes publics, ministre de l’aménagement du territoire et de la décentralisation).
 
@@ -1012,7 +989,6 @@ La direction de la recherche, des études, de l’évaluation et des statistique
 [^75]: 75 Dominique Polton, Hélène Chaput, Mickaël Portela et alii, Remédier aux pénuries de médecins dans certaines zones géographiques, les leçons de la littérature internationale, Les dossiers de la Drees, n° 89, décembre 2021.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 ###### Graphique n° 2 : les motifs d’installation des médecins généralistes
 
@@ -1051,7 +1027,6 @@ Elle souligne que ces choix résultent d’une trajectoire en plusieurs étapes 
 [^78]: 78 Conseil national de l’Ordre des médecins, Étude sur l’installation des jeunes médecins, Cnom data, 2019. 79 Exemple de la faculté de médecine d’Angers : https://formations.univ-angers.fr/fr/offre-de-formation/diplome-d-universite-DUC/sciences-technologies-sante-STS/diu-pour-la-qualification-a-l-exercice-de-la-medecine-generale-MDURPG_1.html. 80 Magali Dumontet, Résultats du projet MEDSPE et travaux futurs, Agence nationale de la recherche et Centre national de la recherche scientifique, Economix, université de Paris-Nanterre, 2022-2024, juillet 2025. 81 Puis épreuves dématérialisées nationales (EDN). 82 https://esante.gouv.fr/produits-services/repertoire-rpps.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 L’analyse montre notamment que les étudiants originaires d’une zone rurale choisissent davantage la médecine générale (+ 4 %) que leurs collègues issus des grandes villes. En sens inverse, ces derniers privilégient largement les spécialités hospitalières (+ 30 %), par rapport à leurs collègues d’origine rurale. Lorsqu’ils choisissent la médecine générale, les étudiants issus des zones rurales préfèrent exercer dans celles-ci (+ 20 %). Ainsi, en augmentant de 5 % la proportion d’étudiants provenant des zones rurales, on augmenterait d’environ 13 % la proportion des internes en médecine générale souhaitant y exercer83.
 
@@ -1082,7 +1057,6 @@ Par ailleurs, il est nécessaire de structurer un suivi dans la durée des traje
 [^89]: 89 Dans le même sens, article à paraître dans Rural and remote health d’une équipe d’enseignants-chercheurs en médecine générale de la faculté de Tours. Isabelle Ettori et alii, From prejudice to pride : How to prevent medical student relocation. 90 Perrine Nedelec et alii, Les médecins généralistes ruraux ont des trajectoires personnelles et professionnelles différentes de celles de leurs collègues urbains : une étude de cas, BMC Medical Education, 2023, 23 : 842. 91 Cour des comptes, Le rôle des CHU dans l’offre de soins, Communication à la commission des affaires sociales du Sénat, novembre 2018. 92 La Cour des comptes a déjà appelé à cette diversification dans son rapport : L’accès aux études de santé -Quatre ans après la réforme, une simplification indispensable, décembre 2024, recommandations n° 1 et n° 8, pages 13 et 14, et page 103. 93 La circulaire interministérielle du 5 septembre 2025 sur le « Pacte de lutte contre les déserts médicaux – Accès aux études de santé dans chaque département » décrit les premiers objectifs, dont celui d’organiser au plus tard pour la rentrée universitaire 2027, la 1ère année d’accès aux études de santé dans les 25 départements qui en sont dépourvus. 94 Medicine in Australia : Balancing Employment and Life (Mabel). Australia’s national longitudinal survey of doctors. 95 Système d’information sur le suivi de l’étudiant (SISE).
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 #### C - Faciliter l’exercice coordonné
 
@@ -1113,7 +1087,6 @@ Dans le cadre du congrès de la société savante « Welfare and policy » (WAP)
 [^99]: 99 Julien Mousquès, Guillaume Chevrillard et alli, Money to come? The Impact of zoning policy combine with financial Incentives on French GP’s practice location in underserved areas, Irdes-EHESP, Welfare and policy (WAP), Bordeaux, 6 mai 2025. 100 Cf. annexe n° 4.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 Dans les communes étudiées, l’effet bénéfique des MSP sans aide sur la densité médicale est supérieur à celui des MSP avec aides, ce qui est paradoxal. Pour l’interpréter, il est possible de formuler l’hypothèse que l’existence d’aides financières conduit à l’existence d’une petite frange de praticiens qui se déterminent pour cette raison et qui seraient donc moins stables, une fois les bénéfices de l’aide estompés. L’exemple cité le plus souvent est celui de praticiens qui quittent un territoire où des aides leur ont été délivrées par la Cnam pour se réinstaller dans un territoire juste voisin, dans lequel des aides fiscales sont présentes (ZRR, ZFU).
 
@@ -1150,7 +1123,6 @@ Outre les subventions d’investissement, le soutien des collectivités territor
 [^105]: 105 En 2023, les quatre fonds nationaux pilotés par la DGCL - avec une instruction préfectorale - ont soutenu 192 projets pour 40,7 M€ sur le plan national, avec une subvention moyenne de 207 000 € et un maximum de 1,8 M€. Le taux de subvention moyen est de 24 %, avec un effet levier de 4,25 pour atteindre 173 M€ investis. Les chiffres sont stables dans le temps. Par ailleurs, le fonds de modernisation et l’investissement en santé (FMIS) piloté par la DGOS engage 15 M€ pendant trois ans, avec la circulaire DGOS/FIP1/AS2/2024/45 du 8 avril 2024 relative à la première délégation des crédits du Fonds pour la modernisation et l’investissement en santé (FMIS) au titre de l’année 2024. Les ARS peuvent compléter ces subventions par une intervention du fonds d’intervention régional (FIR) mais la DGOS ne recense pas ces subventions. 106 En 2023, les financements de l’ACI-MSP s’établissent à 153,5 M€ (source DGOS). 107 Dans le même sens de l’intérêt de déployer des sites « secondaires » des praticiens, cf. Contribution de la conférence nationale des unions régionales de professionnels de santé – médecins libéraux, page 2, et la Contribution de l’Association des maires de France, page 4. 108 Association des Maires de France (département action sociale, éducative, sportive et culturelle), Contribution : Accès aux soins, – N/Réf : SR/NJ – Note n° 56 ter, 29 avril 2025. 109 Un grand nombre de maisons de santé pluriprofessionnelles et de centres de santé sont d’ores et déjà exonérés par le seul fait qu’ils sont la propriété de communes ou d’intercommunalités ou de départements. Il s’agirait donc d’une mesure d’égalisation des conditions d’exploitation en faveur des MSP de statut privé. 110 Avec le même objectif pour les centres de santé ; actuellement, les professionnels de santé exerçant dans les MSP et dans les centres de santé sont connus des instances nationales mais pas les propriétaires des locaux.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 Enfin, comme l’ont indiqué les représentants du Collège de la médecine générale à la Cour, le départ à la retraite ou pour une autre installation d’un médecin associé d’une MSP, dans une zone sous-dense, peut avoir pour effet de provoquer ensuite le départ ultérieur du seul médecin associé restant car il doit faire face à un niveau de charges trop élevé qui n’est plus mutualisé avec un confrère. Un soutien financier du médecin devenu isolé, en attendant l’arrivée d’un nouveau confrère serait nécessaire dans cette situation. Ce type d’intervention ne peut procéder de mesures paramétrées au niveau national et repose sur une concertation entre les autorités publiques locales et les professionnels concernés.
 
@@ -1179,7 +1151,6 @@ Le départ de médecins des zones rurales, après quatre années d’exercice da
 [^114]: 114 Guillaume Chevrillard, Véronique Lucas-Gabrielli, Julien Mousquès, Les médecins généralistes libéraux diplômés à l’étranger contribuent à renforcer l’offre de soins dans les zones sous-dotées, Irdes, Questions d’économie de la santé n° 282, , Octobre 2023.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 En tout état de cause, l’implantation durable en zone rurale ou en périphérie des zones urbaines sous-dotées pourrait être intégrée dans la stratégie publique d’accueil des médecins titulaires de diplômes délivrés en dehors de l’Union européenne.
 
@@ -1240,7 +1211,6 @@ Les revenus des médecins sont hétérogènes entre spécialités mais aussi au 
 [^118]: 118 Nombre de patients déclarant un médecin traitant au 31 décembre 2023. 119 En secteur 2, la moyenne est de 80 461 € ; les 10 % les plus faibles sont à 10 530 € et les 10 % les plus élevés à 163 453 €.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 Pour mieux apprécier l’effet des aides accordées, l’activité des médecins qui en bénéficient a été comparée120 à celles des médecins n’en percevant pas mais présentant des caractéristiques d’activité similaires : nombre d’actes et de consultations, âge du médecin, APL des médecins de moins de 65 ans dans la commune d’exercice, part de la population de plus de 65 ans dans la commune d’exercice, classification Insee de la commune.
 
@@ -1281,7 +1251,6 @@ L’efficacité de la stratégie d’aides à l’installation des médecins lib
 [^128]: 128 Stéphanie Rasse, Trajectoires des médecins ayant obtenu leur diplôme d’État entre 2005 et 2009 et leurs départements d’inscription en activité régulière, et selon leur mode d’exercice, 2010, 2015, 2020 et 2025, Cnom, Août 2025. Mouvement intra-départemental 2010-2025 pour les généralistes, cardiologues, gynécologues, pédiatres et ophtalmologistes. 129 Cnom, op.cit. 130 Cnom, op.cit.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 #### B - Intégrer les besoins de santé prioritaires et prendre en compte des indicateurs complémentaires
 
@@ -1324,7 +1293,6 @@ L’observation de la proportion des passages en CCMU 1 peut être associée au 
 [^132]: 132 La limite économique de cette alternative est que les téléconsultations nécessitent parfois une seconde consultation, en présence du médecin. 133 Si la population avait consulté en 2022 au même niveau qu’en 2013. 134 La classification comporte cinq niveaux, complétés par deux classifications particulières : CCMU 1 : patients stables, sans acte complémentaire nécessaire. CCMU 2 : patients stables mais nécessitant un acte diagnostique ou thérapeutique (ex : sutures, radiographies) ; CCMU 2 : concerne certains actes spécifiques non réalisables en ville, entraînant une majoration financière ; CCMU 3 : patients instables avec risque d’aggravation, sans mise en jeu immédiate du pronostic vital ; CCMU 4 : pathologie engageant le pronostic vital, sans geste de réanimation immédiat CCMU 5 : Patients dont le pronostic vital est engagé, nécessitant une réanimation CCMU P : Problèmes psychiatriques sans pathologie somatique instable CCMU D : Patients décédés à l’arrivée ou rapidement après, sans réanimation. 135 Dans le rapport d’une mission d’information sur les urgences, le Sénat a estimé sur la base d’un sondage à 20 % des patients la proportion de ceux d’entre eux qui recourent aux urgences hospitalières, faute d’une solution identifiée et accessible en ville. Source : Laurence Cohen, Catherine Génisson, René-Paul Savary, Les urgences hospitalières, miroir des dysfonctionnements de notre système de santé, Rapport d'information fait au nom de la commission des affaires sociales du Sénat, n° 685, déposé le 26 juillet 2017.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 ###### Carte n° 5 : taux de recours aux services d’urgences cotés « CCMU 1 »
 
@@ -1359,7 +1327,6 @@ Classique dans le secteur hospitalier depuis 20 ans, le « taux de fuite » des 
 [^137]: 137 Ce que la Cour n’a pu réaliser, faute de données et de temps.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 ###### Graphique n° 6 : taux de fuite pour des consultations et actes libéraux, par département, en région Centre-Val de Loire, en 2024
 
@@ -1388,7 +1355,6 @@ Un rapport remis en juin 2024141 souligne la possibilité d’objectiver statist
 [^139]: 139 Les bénéficiaires de la complémentaire santé solidaire sont ici pris en compte sur l’option gratuite et payante. 140 Cf. annexe n° 3 et site internet : https://medecins-solidaires.fr/qui-sommes-nous/lassociation/#single/0; Libération, Centres de santé en zone rurale : le pari utopique du départ fonctionne, 9 décembre 2024, page 16 ; Le Monde, Contre les déserts médicaux : médecins solidaires, l’association qui entend soigner les territoires ruraux, 26 juin 2025 ; Postcast du journal Le Monde du 23 août 2025, https://podcasts.lemonde.fr/le-monde-festival-international-de-journalisme-les-rencontre/202508230400-pourquoi-la-france-fait-face-aux-deserts-medicaux. 141 Santé et territoires : la place et le rôle de Départements de France, sous la supervision technique du Pr Samir Henni, médecin et directeur général des Hôpitaux universitaires de Strasbourg, praticien hospitalier et professeur des universités (faculté d’Angers), Départements de France, juin 2024. 142 Charlotte de Fontgalland et alii, Accès aux actes et consultations de second recours en région Centre-Val de Loire, Santé publique, 2023/3 (vol. 35), pages 235 à 250.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 (CPTS), ainsi qu’en effectif de professionnels manquant. Au-delà de l’imagerie médicale précitée, les spécialités les plus concernées par les manques sont la pédiatrie, avec une équivalence à l’activité de 28 spécialistes, la pathologie cardio-vasculaire (21), la gynécologie (20)143, la dermatologie (17), la gastro-entérologie et hépatologie (16). Cette approche leur a permis également d’estimer les besoins de formation des internes.
 
@@ -1425,7 +1391,6 @@ L’Irdes a réalisé une étude sur l’accessibilité des soins de santé147 t
 [^146]: 146 La mesure de l’accessibilité potentielle localisée (APL) n’a été établie que pour les médecins généralistes, mais pas pour toutes les autres spécialités médicales. 147 Marie Bonal, Cindy Padilla, Guillaume Chevillard, Véronique Lucas-Gabrielli, Une approche multiprofessionnelle de l’accessibilité aux soins de premier recours : des configurations territoriales très diverses, Irdes, document de travail n° 93, mars 2025.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 Sur ce socle de données, une typologie territoriale a été construite, permettant de distinguer sept classes communales d’accès aux soins primaires.
 
@@ -1450,7 +1415,6 @@ Une étude a été publiée sur les dynamiques territoriales observées depuis l
 [^149]: 149 Dans sa contribution du 6 juin 2025, l’Association des maires de France souligne l’importance de mobiliser tous les professionnels de santé pour répondre aux besoins des territoires sous-denses, au-delà des seuls médecins. Source : Association des Maires de France, département action sociale, éducative, sportive et culturelle, Lutte contre les déserts médicaux et accès aux soins, N/Réf :SR/NJ– Note n° 74, page 5. 150 Thomas Karnycheff, Véronique Lucas-Gabrielli, Julien Mousquès Guillaume Chevillard, Soins de suivi gynécologique : quelles dynamiques territoriales depuis l’élargissement des compétences des sage-femmes ? Revue francophone sur la santé et les territoires, 23 février 2025, page 11. 151 Ibid., page 3. La carte à l’échelle globale (territoire hexagonal et ultra-marin) figure en page 14 de la même publication mais la finesse d’analyse rend sa lecture malaisée.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 ###### Carte n° 8 : dynamique d’évolution de l’accès au suivi gynécologique en région Centre-Val de Loire, en quatre classes d’accessibilité des professionnels qui y contribuent
 
@@ -1477,7 +1441,6 @@ La mise en cohérence des diverses aides financières à l’installation des m�
 [^152]: 152 Ouest-France, Le mammobile, cabinet de radiologie mobile, sillonne le Calvados, 3 octobre 2022. ARS de Normandie, communiqué du 21 octobre 2024. 153 Dans sa contribution du 6 juin 2025, l’Association des maires de France souligne l’intérêt de l’exercice médical mixte reliant médecine de ville et médecine hospitalière. Source : Association des Maires de France, département action sociale, éducative, sportive et culturelle, Lutte contre les déserts médicaux et accès aux soins, N/Réf : SR/NJ– Note n° 74, page 5. 154 Cour des comptes, Les actes et consultations externes à l’hôpital : une activité à intégrer à la définition de l’offre de soins, Rapport annuel sur l’application des lois de financement de la sécurité sociale 2019, recommandation n° 28, page 311, octobre 2019.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 Des initiatives reposant sur le volontariat de médecins se sont déployées dans certains territoires, comme au sein de l’association « médecins solidaires », avec l’appui d’élus locaux et des ARS.
 
@@ -1506,7 +1469,6 @@ Ces aides à destination directe des professionnels de santé sont définies à 
 Compte-tenu des exigences de conformité avec les priorités géographiques définies dans le cadre du code de la santé publique, ces conventions d’attribution des aides doivent être obligatoirement transmises pour information aux ARS, aux organismes locaux d’assurance maladie, et au préfet, pour l’exercice du contrôle de légalité. Ces conventions doivent préciser, d’une part, « les engagements pris par le bénéficiaire en contrepartie des aides accordées, qui incluent obligatoirement l’engagement d’exercice effectif » dans une zone définie, « pour une période minimale de trois ans » et, d’autre part, « les conditions dans lesquelles les aides prennent fin » ainsi que « les conditions dans lesquelles l’intéressé s’oblige, en cas de non-respect de ses engagements, à restituer, en tout ou en partie, les aides perçues ».
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 Pour la définition des priorités géographiques, le 1° de l’article L. 1434-4 du CSP auquel renvoie le CGCT est ainsi rédigé : « 1° Les zones caractérisées par une offre de soins insuffisante ou par des difficultés dans l’accès aux soins, pour les professions de santé et pour les spécialités ou groupes de spécialités médicales pour lesquels des dispositifs d’aide sont prévus en application du 4° du I de l’article L. 162-14-1 du code de la sécurité sociale »158.
 
@@ -1543,7 +1505,6 @@ Le niveau départemental est nettement mis en avant par la proposition de loi «
 [^163]: 163 L’intérêt de l’échelon départemental a déjà été souligné par la Cour. Source : Cour des comptes, L’organisation territoriale des soins de premier recours, rapport public thématique, mai 2024. 164 Philippe Mouiller et Patricia Schillinger, Les initiatives des territoires en matière d’accès aux soins, Rapport d’information n°63 fait au nom de la délégation aux collectivités territoriales et à la décentralisation, relatif au 14 octobre 2021, page 24. 165Op.cit. 166 Cour des comptes, L’organisation territoriale des soins de premier recours, rapport public thématique, mai 2024. 167 Dans sa contribution, la conférence nationale des unions régionales des professionnels de santé – médecins libéraux, souligne l’intérêt de la maille départementale pour déployer des aides efficacement, pages 4 et 5.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 Un exemple peut être tiré du secours aux personnes, pour lequel le schéma départemental
 
@@ -1588,7 +1549,6 @@ La cohérence des options entre collectivités territoriales est d’autant plus
 [^169]: 169 Dans le même sens d’une cohérence du soutien des installations organisée au niveau départemental, la contribution de la conférence nationale des unions régionales de professionnels de santé – médecins libéraux, pages 4 et 5. 170 Dans sa contribution du 6 juin 2025, département Action sociale, éducative, sportive et culturelle, N/Réf:SR/NJ– Note n°74 « Lutte contre les déserts médicaux et accès aux soins », l’Association des maires de France insiste sur le fait que la santé est de la responsabilité de l’État, page 3. 171 Cf. note 123. 172 Loi du 21 février 2022 relative à la différenciation, la décentralisation, la déconcentration et portant diverses mesures de simplification de l’action publique locale.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 La connaissance du territoire par les membres de ce comité de concertation conditionne sa qualité de fonctionnement. Certaines séances de travail pourraient avec profit inviter le doyen de la Faculté de médecine et les coordonnateurs de spécialité, notamment de médecine générale, pour la promotion des stages en zones sous-dense et le soutien des maîtres de stage. Tel pourrait également être le cas du rectorat, pour aborder les enjeux partagés d’attractivité des métiers de la santé et de l’autonomie, dans le cadre de l’enseignement secondaire.
 
@@ -1633,7 +1593,6 @@ Ce diagnostic partagé pourrait servir à l’élaboration d’un schéma dépar
 Il conviendrait également d’intégrer les contributions possibles des centres de santé et des établissements de santé, ainsi que des autres professionnels de santé.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 Dans le cadre concerté du SDIC, il serait alors possible de lancer des appels à manifestation d’intérêts (AMI) en direction des médecins susceptibles de vouloir venir s’installer. Ceux-ci pourraient être d’autant plus intéressés que les principaux paramètres de nature à orienter leurs choix seraient pris en considération. Cette méthode simplifierait la connaissance, par les médecins, des aides dont ils peuvent bénéficier et permettrait de mieux coordonner les soutiens apportés par l’État, par les collectivités territoriales et par l’assurance maladie.
 
@@ -1654,7 +1613,6 @@ La Cour formule les recommandations suivantes :
 ACI ................... Accord conventionnel interprofessionnel ACI-MSP.......... Accord conventionnel interprofessionnel spécifique aux maisons de santé pluriprofessionnelles ADF .................. Départements de France AJPP ................. Allocation journalière de présence parentale AMF ................. Association des maires de France AMI .................. Appel à manifestation d’intérêt AMRF .............. Association des maires ruraux de France ANMF .............. Association nationale des étudiants en médecine de France Anap ................. Agence nationale d’appui à la performance des établissements de santé Anru ................. Agence nationale de rénovation urbaine ANSM .............. Agence nationale de sécurité du médicament et des produits de santé ARF .................. Régions de France ARS .................. Agence régionale de santé – pilote régional de la politique de santé ASP .................. Agence des services de paiement de l’État ASV .................. Atelier santé ville Caim/CAI ......... Contrat d’aide à l’installation des médecins (aide démographique de la Cnam – convention de 2016) CDE .................. Contrat de début d’exercice (contrat État pour l’aide à l’installation ou au remplacement de médecins – crée par la loi de financement de la sécurité sociale pour 2020) CDS .................. Centre de santé CESP ................ Contrat d’engagement de service public (contrat de « bourse étudiant » liée à un engagement à servir en zones sous-denses pour médecins et odontologistes) CET .................. Contrat d’engagement territorial CMG ................. Collège de médecine générale Cnam ................ Caisse nationale d’assurance maladie CNG ................. Centre national de gestion CNP .................. Conseil national professionnel Cnom ................ Conseil national de l’Ordre des médecins (équivalents pour pharmaciens, dentistes, sages-femmes, infirmiers, kinés) Coscom ............. Contrat de coordination Coscom ............. Contrat de stabilisation et de coordination des médecins (aide démographique de la Cnam – convention de 2016) ; Cotram .............. contrat de transition médecin (aide démographique de la Cnam – convention de 2016) CPAM .............. Caisse primaire d’assurance maladie CPTS ................ Communauté professionnelle territoriale de santé CSMF ............... Confédération des syndicats médicaux français
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 CSTM ............... Contrat de solidarité territoriale médecins (aide démographique de la Cnam – convention de 2016) ; DCGDR ............ Direction de la coordination de la gestion du risque DGS .................. Direction générale de la santé DGOS ............... Direction générale de l’offre de soins DGCS ............... Direction générale de la cohésion sociale DGFiP .............. Direction générale des finances publiques DLF .................. Direction de la législation fiscale Drees ................ Direction de la recherche, des études, de l’évaluation et des statistiques Dreets ............... Directions régionales de l’économie, de l’emploi, du travail et des solidarités EHESP.............. École des hautes études en santé publique ESP ................... Équipe de soins primaires ETP ................... Équivalent temps plein Feder ................. Fonds européen de développement régional FMF .................. Fédération des médecins de France FMT ................. Forfait médecin traitant HAS .................. Haute Autorité de santé Insee ................. Institut national de la statistique et des études économiques Inserm ............... Institut national de la santé et de la recherche médicale INPES ............... Institut national de prévention et d’éducation pour la santé (absorbé par SPF) Irdes .................. Institut de recherche et documentation en économie de la santé ISNI .................. Intersyndicale nationale des Internes MEP ................. Médecin en exercice particulier MG France ....... Syndicat des médecins généralistes MSP (structure)  Maison de santé pluriprofessionnelle MSP (ministère)  . Ministère de la Santé et de la Prévention MT .................... Médecin traitant PDSA ............... Permanence des soins ambulatoires PRS ................... Projet régional de santé PRSE ................ Plan régional santé environnement QPV .................. Quartiers prioritaires de la politique de la ville : zonage fiscal – impôts locaux uniquement (y compris pour professionnels de santé) SNDS ............... Système national des données de santé Samu ................. Service d’aide médicale urgente Sisa ................... Société interprofessionnelle de soins ambulatoires Smur ................. Service mobile d’urgence et de réanimation Sniiram ............. Système national d’information inter-régimes de l’assurance maladie SPF ................... Santé publique France (Agence nationale de santé publique) TVS .................. Territoire de vie-santé. Maille infra-départementale utilisée pour mesurer l’accessibilité aux soins de premier recours (médecins généralistes, pharmacies, etc.) UNCAM ........... Union nationale des caisses d’assurance maladie URPS ................ Union régionale des professionnels de santé Urssaf ............... Union de recouvrement des cotisations de sécurité sociale et d’allocations familiales
 
@@ -1677,7 +1635,6 @@ Annexe n° 1 : les aides de l’État pour l’installation des médecins, hors 
 en économie de la santé ........................................................................................... 135
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : les aides de l’État pour l’installation des médecins, hors contrat d’engagement de service public (CESP)
 
@@ -1706,7 +1663,6 @@ Ce contrat était réservé aux médecins généralistes, dès lors qu’ils sou
 [^175]: 175 Évaluation des aides à l’installation des jeunes médecins, rapport du Dr Sophie Augros, déléguée nationale à l’accès aux soins, septembre 2019.
 
 <!-- p. 91 -->
-<!-- entete-page: ANNEXES 91 -->
 
 - Les autres contrats
 
@@ -1731,7 +1687,6 @@ Le médecin doit exercer en secteur 1 ou en secteur à dépassements maîtrisés
 [^176]: 176 Ibid. 177 Ibid. 178 Ibid.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 Dans une logique qui rappelle celle qui prévalait pour le PTMG, ce contrat donne droit à une garantie de versement de complément de rémunération, reliée à un montant minimal d’honoraires perçus pour y accéder, et ce, uniquement la 1ère année, dans une logique d’aide initiale au démarrage de l’activité. S’y ajoutent des garanties de versement en cas d’arrêt maladie, à partir du 8e jour d’arrêt, comparables à celles qui prévalaient avec le PTMA.
 
@@ -1756,7 +1711,6 @@ Cette mesure « s’applique sur les montants de cotisations sociales restant au
 [^179]: 179 Cf. circulaire CIR-11/2020 de l’assurance maladie.
 
 <!-- p. 93 -->
-<!-- entete-page: ANNEXES 93 -->
 
 Il est à noter que la mission d’évaluation et de contrôle des lois de financement de la sécurité sociale de l’Assemblée nationale, dans son analyse de ces aides180, indique que, d’une part, seuls 349 praticiens ont bénéficié de cette prise en charge et, d’autre part, que le montant des dépenses sur cinq ans (2020 à 2024) s’est élevé à 4,2 M€ (ce qui est cohérent avec l’estimation de 0,6 à 0,8 M€ par an indiquée supra).
 
@@ -1777,7 +1731,6 @@ Les quelques aides supplémentaires que peuvent accorder les ARS, en mobilisant 
 180Jean-François Rousset, Yannick Monnet, Les dispositifs d’aide directe à l’installation des jeunes médecins, chapitre 3 du rapport n° 1649 déposé par la commission des affaires sociales de l’Assemblée nationale en conclusion des travaux du printemps de l’évaluation, 11juin 2025.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 ##### Annexe n° 2 : les aides fiscales dont peuvent bénéficier les médecins dans les zones sanitaires et non sanitaires
 
@@ -1804,7 +1757,6 @@ Les aides au titre de la fiscalité locale (CFE) ont atteint 3,8 M€. Toutefois
 Au total, l’ensemble des aides fiscales retenues dans cette enquête atteint 114,3 M€ au niveau national (Drom inclus).
 
 <!-- p. 95 -->
-<!-- entete-page: ANNEXES 95 -->
 
 Hors fiscalité locale, ces exonérations (soit 113,5 M€) sur les revenus PFDSA ou sur le bénéfice non commercial soumis à l’impôt sur le revenu (BNC-IR) ont bénéficié à 14 400 médecins (avec de possibles cumuls et doubles comptes dans le cas des médecins aidés par l’exonération des revenus perçus au titre de la permanence des soins ambulatoire, PDSA).
 
@@ -1837,7 +1789,6 @@ Les rémunérations concernées sont les suivantes :
 Ce dispositif est donc centré sur les services rendus par les médecins en Zip et renforce les aides à l’installation et les aides au maintien dans les zones sous-denses au sens sanitaire, ce qui le distingue parmi les aides fiscales dont peuvent bénéficier les médecins.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 En 2023, selon les données de la direction de la législation fiscale (DLF), 8 955 médecins (essentiellement des généralistes) ont bénéficié de cette aide fiscale, d’un montant total estimé à 31,2 M€, ce qui correspond à une aide moyenne par médecin de 3 487 €.
 
@@ -1864,7 +1815,6 @@ La proportion de médecins émargeant à ce dispositif en regard de l’ensemble
 [^181]: 181 10 000 € pendant cinq ans, puis 6 000 € la 6e année, 4 000 € la 7e année et 2 000 € la 8e et dernière année.
 
 <!-- p. 97 -->
-<!-- entete-page: ANNEXES 97 -->
 
 Le recours des médecins aux exonérations et baisses d’impôts en ZFU-TE est assez nettement en baisse, par rapport à l’année 2019. Les aides fiscales au bénéfice des médecins étaient alors de 43,2 M€ pour 3 351 médecins. Cette baisse de 25,7 % des montants de réductions d’impôts en 2023 par rapport à 2019 se partage de manière à peu près égale entre la diminution du nombre de médecins et celle de la réduction d’impôt moyenne.
 
@@ -1891,7 +1841,6 @@ En 2024, les zones de revitalisation rurales (ZRR) ont été remplacées par les
 [^182]: 182 16 000 € pendant cinq ans, puis 12 000 € la 6e année, 8 000 € la 7e année et 4 000 € la 8e et dernière année.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 Durant deux ans de période transitoire pour le passage en FRR, le zonage étendu demeurera. Le nombre de communes éligibles à la défiscalisation va même augmenter de plus de 10 % pendant cette période. En effet, le nouveau zonage FRR supprime environ 2 150 communes qui sortent du dispositif mais en intègre 2 165 autres, ce qui ne réduit pas son amplitude territoriale. En outre, le fait de maintenir jusqu’en 2027 en territoire ZRR (ou « ZRR maintenue »), les 2 159 communes a priori supprimées du dispositif augmente le nombre de communes bénéficiant d’un dispositif fiscal, qui aurait dû être limité à celles qui en ont le plus besoin. Ainsi, entre 2025 et 2027, presque 19 900 communes vont bénéficier des réductions d’impôts ZFRR.
 
@@ -1914,7 +1863,6 @@ En 2019, on comptait dans ce dispositif (à nouveau « élargi ») 318 médecins
 Globalement, l’augmentation de cette dépense fiscale de 2019 à 2023 (17 %) résulte d’une hausse du nombre de bénéficiaires (18 %) et d’une légère diminution de l’aide moyenne par médecin, de 1 %).
 
 <!-- p. 99 -->
-<!-- entete-page: ANNEXES 99 -->
 
 - L’exonération totale au titre du zonage BER
 
@@ -1945,7 +1893,6 @@ Dans leur principe, les exonérations de bénéfice non commercial et les réduc
 [^183]: 183 La zone d’emploi Vallée de la Meuse en région Grand-Est et la zone d’emploi Lavelanet en région Occitanie.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 Toutefois, lorsque les activités du praticien ne sont pas sédentaires (par exemple, dans le cas d’un médecin ayant un cabinet en zone d’exonération au sein duquel il n’exerce pas à titre principal son activité, car pratiquant des visites à domicile), des dispositions spécifiques permettent de considérer que l’activité est exercée dans cette zone d’exonération, même dans le cas où les patients sont hors zone. Chaque dispositif répond à des conditions particulières, comme l’emploi d’un salarié en zone, ou la réalisation d’un pourcentage de chiffres d’affaires dans la zone.
 
@@ -1970,7 +1917,6 @@ Les exonérations dans les ZRR, les ZFU-TE les ZAFR et les BER, sont ouvertes à
 [^184]: 184 Source : direction de la législation fiscale. 185 Source : direction de la législation fiscale. 186 Dans une décision de 2003 n°2003-477 DC Loi pour l’initiative économique.
 
 <!-- p. 101 -->
-<!-- entete-page: ANNEXES 101 -->
 
 Selon l’analyse par la direction de la législation fiscale de la norme constitutionnelle, la jurisprudence administrative précitée étant méconnue, les exonérations sont ouvertes aux médecins qu’ils soient conventionnés ou non, et les bases exonérées (et par suite les réductions d’impôts) comprennent l’ensemble des honoraires facturés pour des consultations réalisées dans la zone, y compris, le cas échéant, avec dépassement d’honoraires (qu’ils soient ou non des dépassements contenus dans la logique des contrats Optam).
 
@@ -1989,7 +1935,6 @@ La réforme du zonage ZRR vers le zonage FRR s’accompagne de mesures nouvelles
 [^187]: 187 TA Strasbourg, 12 février 2021, n° 2001541. 188 Règlement « de minimis » adopté par la Commission européenne, le 13 décembre 2023. 189 À titre d’information, il reprend aussi un dispositif précédent qui ne concernait pas les médecins : les zones de revitalisation des commerces en milieu rural (ZORCOMIR), offrant des possibles exonérations partielles ou totales, mais ne concernaient que la fiscalité locale.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 COUR DES COMPTES -->
 
 Le code général des impôts (article 44 quindecies A, chap. XI) dispose : « le contribuable qui cesse volontairement son activité en zone France ruralités revitalisation en la délocalisant dans un autre lieu moins de cinq ans après avoir bénéficié pour la dernière fois de l’exonération, est tenu de verser les sommes qu’il n’a pas acquittées en application des exonérations qui lui ont été consenties. Le bénéfice des exonérations est remis en cause au titre de l’année au cours de laquelle le contribuable cesse volontairement son activité dans une zone France ruralités revitalisation ».
 
@@ -2012,7 +1957,6 @@ En 2024, on comptait 162 ZFU, situées dans 158 communes. Selon les données de 
 [^190]: 190 Une hausse de 15 % de la population dans ces zones correspondrait à une population d’un peu plus de 1,7 million de personnes.
 
 <!-- p. 103 -->
-<!-- entete-page: ANNEXES 103 -->
 
 Le champ des QPV est beaucoup plus étendu : les 1 362 QPV sont situés dans près de 800 communes. Les données de l’Insee, à partir du recensement 2020, indiquent que la population vivant dans ces quartiers s’établit à 5,3 millions d’habitants en population municipale et à 5,4 millions en population totale191.
 
@@ -2042,7 +1986,6 @@ Le bilan coût-avantage de ces mesures est en outre peu concluant. En témoignen
 [^191]: 191 La population totale d’une commune est égale à la somme de la population municipale et de la population comptée à part de la commune (par exemple, des étudiants installés dans la commune alors qu’ils viennent d’une autre localité). 192 IGF, CGEDD, IGA, Igas.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 COUR DES COMPTES -->
 
 ##### Annexe n° 3 : cahier territorial - Les aides à l’installation versées aux médecins libéraux dans la région Centre-Val de Loire
 
@@ -2061,7 +2004,6 @@ La carte de France présentant la densité de médecins généralistes en activi
 [^193]: 193 Statista, données 2021. 194 Cnom, ibid. Page 141. 195 Cnom, ibid. page 50.
 
 <!-- p. 105 -->
-<!-- entete-page: ANNEXES 105 -->
 
 ###### Carte n° 9 : densité départementale des médecins généralistes en activité au 1er janvier 2025 (pour 100 000 habitants)
 
@@ -2070,7 +2012,6 @@ Source : Cnom
 La carte établie par le Cnom sur l’évolution départementale de 2010 à 2025 montre un phénomène de dégradation continue pour l’ensemble des départements de la région, à l’exception de l’Indre-et-Loire.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 COUR DES COMPTES -->
 
 ###### Carte n° 10 : variation de la densité de médecins généralistes de 2010 à 2025 (%)
 
@@ -2083,7 +2024,6 @@ La carte nationale ci-dessous montre l’enjeu, concentré sur la région Centre
 [^196]: 196 Cnom, ibid. page 59.
 
 <!-- p. 107 -->
-<!-- entete-page: ANNEXES 107 -->
 
 ###### Carte n° 11 : âge moyen des médecins en activité par département au 1er janvier 2025
 
@@ -2098,14 +2038,12 @@ Cette situation démographique préoccupante se traduit dans une pyramide des â
 [^197]: 197 Cnom, ibid. pages 34 et 37. 198 Réponse de l’ARS Centre-Val de Loire au questionnaire de la Cour.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 COUR DES COMPTES -->
 
 ###### Graphique n° 9 : structure par sexe et âge de l’effectif des médecins généralistes actifs réguliers libéraux en France au 1er janvier 2025
 
 Source : Cnom
 
 <!-- p. 109 -->
-<!-- entete-page: ANNEXES 109 -->
 
 ###### Graphique n° 10 : structure par sexe et par âge de l’effectif des médecins généralistes actifs réguliers libéraux, en Centre-Val de Loire, au 1er janvier 2025
 
@@ -2118,7 +2056,6 @@ Les modalités actuelles de calcul de l’accessibilité potentielle localisée 
 [^199]: 199 Il n’existe pas à l’heure actuelle de mesure de l’APL pour les autres spécialistes.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 COUR DES COMPTES -->
 
 ###### Les faits marquants résultant de la situation de la région Centre-Val de Loire, des analyses et des initiatives des parties prenantes
 
@@ -2151,7 +2088,6 @@ Loire ;
 - le potentiel élevé de l’approche pluriprofessionnelle dans la réponse aux besoins de santé primaire.
 
 <!-- p. 111 -->
-<!-- entete-page: ANNEXES 111 -->
 
 ###### L’importance d’une meilleure connaissance de l’exercice effectif de la médecine de premier recours par les médecins généralistes
 
@@ -2172,7 +2108,6 @@ Sur ce fondement, les auteurs recalculent une densité médicale « effective »
 [^200]: 200 Atlas de la démographie médicale en France, Cnom, situation au 1er janvier 2025, page 153. 201 Katerina Kononovich, Charlotte de Fontgalland, Frédérique Ménoret, Jean-Marc Macé, « Identification du médecin spécialiste en médecine générale parmi les omnipraticiens du SNIIRAM », Journal de Gestion et d’Economie de la Santé, 2025, Vol.43, n°1, 3-22 202 Ibid. 203 Les auteurs de l’étude mentionnée en note 209 estiment en effet qu’au-delà d’une proportion de 10 % d’actes techniques ou investigations faisant l’objet d’une cotation dans le cadre de la CCAM, la pratique médicale considérée n’est plus caractéristique d’un exercice de médecine générale de premier recours.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 COUR DES COMPTES -->
 
 <!-- tableau id=p112-t138 pages=112 -->
 - **Titre** : Tableau n° 14 : densité médicale effective par département en 2022
@@ -2199,7 +2134,6 @@ Les zonages fiscaux procèdent d’une définition nationale tandis que les zona
 [^204]: 204 Note de l’ARS Centre-Val de Loire : « Le nouveau zonage médecin en 2022 ».
 
 <!-- p. 113 -->
-<!-- entete-page: ANNEXES 113 -->
 
 Depuis 2022, la totalité des départements du Cher, de l’Eure-et-Loir, de l’Indre, du Loir-et-Cher et du Loiret sont en zone prioritaire, Zip ou Zac205. L’ARS avait anticipé la dégradation des indicateurs dans ces départements et avait établi, dès décembre 2020, une batterie d’aides financières similaires à celles de la Cnam, dans des « Zac régionales » (ZACR), assumée par le fonds d’intervention régional (FIR). L’ARS indique aussi que, désormais, seules les villes importantes des cinq départements susvisés sont en Zac, et que le dimensionnement financier du FIR ne lui permet plus de poursuivre ses ZACR.
 
@@ -2214,7 +2148,6 @@ Source : Cour des comptes, d’après les données de la Drees et de l’ANCTA m
 [^205]: 205 Ibid.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 COUR DES COMPTES -->
 
 ###### Les revenus professionnels contrastés des médecins libéraux et le montant des aides directes et indirectes perçues dans les six départements
 
@@ -2247,7 +2180,6 @@ C’est au regard des revenus professionnels constatés (ou pouvant être espér
 [^206]: 206 Les effectifs de spécialistes par département sont trop faibles pour être significatifs, selon la Carmf.
 
 <!-- p. 115 -->
-<!-- entete-page: ANNEXES 115 -->
 
 Les mesures fiscales intègrent les réductions d’impôt au titre des ZRR, ZFU-TE, AFR, BER et PDSA207. Les mesures dites sanitaires correspondent aux aides démographiques de la Cnam au titre des Caim, Coscom, Cotram et CSTM208. Les bourses correspondent aux contrats d’engagement de service public (CESP) pour les étudiants en médecine.
 
@@ -2266,7 +2198,6 @@ Des exemples de concentrations fortes et paradoxales de médecins libéraux, gé
 [^207]: 207 Zone de revitalisation rurale (ZRR), zone franche urbaine – territoires entrepreneurs (ZFU-TE), aide à finalité régionale (AFR), bassin d’emploi à redynamiser (BER), permanence des soins ambulatoire (PDSA). 208 Contrat d’aide à l’installation des médecins (Caim), contrat de stabilisation et de coordinations des médecins (Coscom), contrat de transition (Cotram) et contrat de solidarité territoriale médecin (CSTM).
 
 <!-- p. 116 -->
-<!-- entete-page: 116 COUR DES COMPTES -->
 
 ###### Carte n° 13 : exemple d’un effet indésirable du zonage ZRR sur le choix d’installation et la densité de médecins libéraux
 
@@ -2283,7 +2214,6 @@ Les analyses sont plus nuancées - moins critiques que pour les aides fiscales -
 Enfin, les critiques concernent les aides fiscales conçues comme des « guichets juridiques nationaux » : elles ne comportent pas de cahier des charges formalisant des contreparties directes en services rendus pour les concitoyens et assurés sociaux du territoire au titre duquel l’aide est allouée. Or, ces contreparties pourraient être définies avec un haut niveau de consensus en termes de priorités d’activité clinique, de nombre de patients « médecin traitant »
 
 <!-- p. 117 -->
-<!-- entete-page: ANNEXES 117 -->
 
 suivis, de patients sous ALD sans médecin traitant pris en charge, de patients en situation précaire ayant besoin de la complémentaire santé solidaire (C2S), etc.
 
@@ -2308,7 +2238,6 @@ Cette préférence exprimée en direction du modèle hospitalo-universitaire dom
 [^209]: 209 Géraldine Bloy, À quoi bon former des médecins généralistes ? Un modèle d’apprentissage et un modèle professionnel sous tensions, Revue Française des Affaires Sociales, 2014 - N° 1-2 | 171.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 COUR DES COMPTES -->
 
 Cette situation appelle une réflexion sur le plan national pour adapter le recrutement des étudiants et les maquettes de formation à l’objectif de favoriser des installations en milieu rural, et dans les établissements de santé périphériques auxquels ces praticiens doivent pouvoir s’adosser pour sécuriser leur pratique, donc s’installer (cf. le rapport principal). Cela appelle sans doute également des mesures volontaristes associant les ARS avec les doyens et les coordonnateurs de spécialités de la faculté de médecine.
 
@@ -2325,7 +2254,6 @@ Source : ARS Centre-Val de Loire
 [^210]: 210 Note du CHU d’Orléans pour la ministre du travail, de la santé et des solidarités, pour la ministre de l’enseignement supérieur et de la recherche et pour le ministre délégué charge de la santé et de la prévention, janvier 2024.
 
 <!-- p. 119 -->
-<!-- entete-page: ANNEXES 119 -->
 
 Toutefois, et en dépit de ces évolutions positives, l’analyse montre qu’elles ne produisent encore que des effets limités dans le rééquilibrage : l’Indre (6 % de l’effectif d’internes de médecine générale), le Cher (8 %), le Loir-et-Cher (14 %), l’Eure-et-Loir (19 %) restent encore en retrait des proportions de l’Indre-et-Loire (28 %) et du Loiret (26 %) pour les 360 internes en 2024. La situation demeure beaucoup plus difficile pour la répartition des internes des autres spécialités (cf. supra).
 
@@ -2342,7 +2270,6 @@ D’autres aides ont été engagées par les communes sous la forme de bourses p
 [^211]: 211 CRC Centre-Val de Loire, Synthèse régionale : les interventions locales en matière d’accès aux soins de premier recours en Centre-Val de Loire, juillet 2023, & Communauté de communes des Terres du Val-de-Loire (Loiret), juillet 2023. 212https://www.centre-valdeloire.fr/agir/favoriser-le-bien-etre-et-la-sante/la-sante-au-coeur-des-priorites-de-la-region
 
 <!-- p. 120 -->
-<!-- entete-page: 120 COUR DES COMPTES -->
 
 Cette métropole a également engagé des investissements d’envergure avec la création de deux maisons de santé importantes, pouvant accueillir un grand nombre de professionnels de santé, à proximité de la gare et de l’hôpital213. Des bourses ont également été mises en place pour les étudiants en médecine, qui varient entre 6 000 et 12 000 € : un article de l’Écho Républicain souligne que, sur six étudiants retenus, « quatre d’entre eux sont originaires de la région chartraine »214.
 
@@ -2355,7 +2282,6 @@ Pour sa part, le département d’Eure-et-Loir a structuré un travail partenari
 [^213]: 213 Au Québec, des exemples existent de « groupements de médecins de famille » (GMF), équivalents des maisons de santé professionnelles en France, comportant près de 100 professionnels de santé, dans des zones urbaines. 214 Edition du 16 juin 2025. 215 Site internet du département de l’Indre ; https://www.doc36.fr/aides-financieres.html 216 CRC Centre-Val de Loire, Les interventions locales en matière d’accès aux soins de premier recours en Centre-Val de Loire, exercices 2017 et suivants, mars 2023. 217 Easis, Diagnostic sur les causes de la sous-densité médicale et paramédicale eurélienne, octobre 2023. 218 Ibid. pages 8 et 19.
 
 <!-- p. 121 -->
-<!-- entete-page: ANNEXES 121 -->
 
 Dans le Département du Loir-et-Cher, un plan intitulé « Le 41 en bonne santé 2022-2028 »221 a été engagé. En effet, 25 % des habitants du département ne disposent pas d’un médecin traitant, contre 11 % en moyenne nationale. Ces actions mobilisent un agent de la collectivité et trois salariés de l’agence d’attractivité à plein temps qui se déplacent aussi dans les facultés, aident à trouver des logements, des places en crèche, etc. Dans ce cadre, 80 professionnels de santé se sont installés depuis 2023 ; 2024 est la première année où le département voit s’équilibrer les départs et les arrivées de médecins. Le département a aussi mis en place des bourses, moyennant trois ans d’obligation d’exercice sur le territoire, en médical et en paramédical. Il propose des allocations pour les stagiaires et une bourse pour les internes de médecine générale, à hauteur de 12 000 € (500 € mensuels sur les deux dernières années d’études). Des subventions d’investissement de 2 000 à 20 000 € sont accordées par ailleurs pour la constitution des plateaux techniques, et un fonds a été constitué avec des banques pour pouvoir accorder des prêts d’honneur à taux zéro à hauteur de 50 000 € (étudiants, professionnels de santé nouveaux ou déjà présents). Sur le plan immobilier, 16 MSP ont été aidées en deux ans et demi. Un campus santé est en projet à Blois, pour accueillir des étudiants en médecine après une première étape pour des études paramédicales. Globalement, les dépenses engagées par le département pour l’ensemble des mesures de son plan santé 2022-2028 s’établit à 25 M€.
 
@@ -2364,7 +2290,6 @@ Pour le Loiret, un guichet unique départemental a de même été constitué sou
 [^219]: 219 Ibid. pages 11 et suivantes. 220 https://eurelien.fr/wp-content/uploads/2024/11/20241104_DP-PACTE-SANTE_4-11-24.pdf. 221 https://www.departement41.fr/ses-missions/solidarites/le-41-en-bonne-sante/. 222 https://www.caploiretsante.fr/vous-etes/professionnel-de-sante/aide-linstallation.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 COUR DES COMPTES -->
 
 Concernant le département du Cher, le plan « Cher Santé »223 déploie des mesures qui s’apparentent à celles des cinq autres départements mais qui comporte une originalité : la mise en place d’un cabinet médical itinérant en juillet 2023. Destiné aux habitants du Cher dépourvus de médecin traitant, il a été composé initialement d’un médecin généraliste salarié et d’un chauffeur-secrétaire. Dix-neuf communes ont été ainsi desservies, avec près de 2 000 consultations réalisées au prix de 10 000 kilomètres parcourus. Depuis novembre 2024, la collaboration avec une sage-femme a élargi les possibilités d’intervention en consultations gynécologiques (dépistage des cancers féminins, prévention et contraception). La coopération avec la maison départementale des personnes handicapées du Cher (MDPH) permet d’organiser des solutions médicales pour des personnes handicapées sans suivi224.
 
@@ -2373,7 +2298,6 @@ Le département du Cher expérimente avec l’ARS le programme « Ambition PACES
 [^223]: 223 https://www.departement18.fr/Le-plan-Cher-Sante 224 Journal des départements, hors-série juin 2025, page 24.
 
 <!-- p. 123 -->
-<!-- entete-page: ANNEXES 123 -->
 
 Le département d’Indre-et-Loire a mis en place des aides aux professionnels de santé, similaires à celles des autres départements de la région avec, notamment, des solutions de places en crèches et avec des assistants maternels. Le contexte de démographie médicale est différent dans ce département qui bénéficie de l’implantation ancienne d’une faculté de médecine et d’un CHU, mais avec des contrastes territoriaux importants.
 
@@ -2386,7 +2310,6 @@ La région a aussi pris l’initiative de créer un GIP-Santé en 2021 pour dév
 [^225]: 225 L’Écho républicain, « Difficultés financières, lutte contre les déserts médicaux, etc. : les dossiers chauds des présidents des Départements du Centre-Val de Loire », 11 novembre 2023. 226 https://www.centre-valdeloire.fr/agir/favoriser-le-bien-etre-et-la-sante/la-sante-au-coeur-des-priorites-de-la-region.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 COUR DES COMPTES -->
 
 ###### Les initiatives complémentaires de l’association « médecins solidaires »227, présente dans la région Centre-Val de Loire
 
@@ -2403,7 +2326,6 @@ Pour décrire la patientèle majoritaire, les représentants de l’association 
 [^227]: 227 Médecins solidaires, rapport d’activité 2024, page 6. Site internet : https://medecins-solidaires.fr/qui-sommes-nous/lassociation/#single/0. Egora, « Portrait de Martial Jardel, le médecin "solidaire" qui repeuple les déserts médicaux », 26 novembre 2024 ; Libération, « Centres de santé en zone rurale : le pari utopique du départ fonctionne », 9 décembre 2024, page 16 ; Le Monde : « Contre les déserts médicaux : médecins solidaires, l’association qui entend soigner les territoires ruraux », 26 juin 2025 ; postcast du journal Le Monde du 23 août 2025, https://podcasts.lemonde.fr/le-monde-festival-international-de-journalisme-les-rencontre/202508230400-pourquoi-la-france-fait-face-aux-deserts-medicaux
 
 <!-- p. 125 -->
-<!-- entete-page: ANNEXES 125 -->
 
 Les représentants de l’association ont calculé qu’à compter de la gestion de 21 centres de santé, il leur sera possible d’assumer eux-mêmes les frais de structure228. L’association s’est fixée toutefois pour règle de considérer que le centre de santé est saturé à compter du suivi de 1 250 personnes (1 100 par médecin), tout en conservant des créneaux d’urgence et pour des visites à domicile. Ils estiment aussi que le recrutement d’une infirmière de pratique avancée (IPA) pourrait permettre le suivi de 700 personnes supplémentaires mais ils constatent peu de candidatures à ce stade. Le schéma cible est de deux médecins et d’une IPA par centre de santé. Toutefois et dans les limites du dispositif, les représentants de l’association soulignent que les déserts médicaux sont parfois plus encore des « déserts médico-sociaux » : ainsi, un des centres de santé a été sollicité pour les résidents d’une structure médico-sociale accueillant 40 personnes, adultes handicapées, toutes dépourvues d’un suivi médical, mais il lui a été impossible de répondre positivement à cette attente compte-tenu de la grande difficulté des résidents pour se déplacer.
 
@@ -2414,7 +2336,6 @@ Les zonages sanitaires actuels, Zip et Zac, reposent sur une rencontre théoriqu
 [^228]: 228 L’association a une équipe nationale de 14 salariés, soit une dépense de 800 000 € et elle a indiqué à la Cour que, dans l’attente de l’atteinte de la taille critique de 21 centres permettant un fonctionnement sans subvention, une contribution de 160 000 € est demandée aux communes accueillant un centre de santé, ce qui représente 1/5e de la dépense de fonctionnement sur le plan national.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 COUR DES COMPTES -->
 
 ###### Carte n° 14 : accessibilité potentielle localisée des médecins et proportion des patients sous affection de longue durée, par territoire de vie-santé (TVS)
 
@@ -2425,7 +2346,6 @@ La cartographie des patients sous ALD sans médecin traitant présente l’inté
 La carte de la région Centre-Val de Loire montre des défis élevés au regard du nombre de zones en couleur violet, soit beaucoup de patients sous ALD sans médecins traitants, et une faible densité médicale en regard : sud de l’Indre, sud-est du Cher, nord-est du Loiret et de l’Eure et Loir, franges du Loir et Cher. Malgré ces handicaps élevés, il est encourageant de noter que cette région s’inscrit dans un contexte d’une proportion de patients sous ALD et sans médecin traitant (1,4 %) plutôt bien positionnée au regard des données nationales (4 %). Seules les communes de Corbeilles, Lorcy, Mézières et Gâtinais (plus de 6 %) Bondaroy, Préfontaines (plus de 4 %) dépassent le repère national.
 
 <!-- p. 127 -->
-<!-- entete-page: ANNEXES 127 -->
 
 ###### Tableau n° 16 : pourcentage des assurés sous ALD sans médecin traitant (MT)
 
@@ -2460,7 +2380,6 @@ Une première explication tient à un suivi de ce taux par communauté professio
 [^229]: 229 Assurance complémentaire de santé solidaire.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 COUR DES COMPTES -->
 
 ###### L’analyse du taux de fuite des patients et l’effet d’« impasse territoriale » observé pour les patients bénéficiaires de la C2S
 
@@ -2477,7 +2396,6 @@ L’analyse réalisée souligne l’importance des secteurs du radiodiagnostic e
 Ce constat corrobore celui des responsables de l’association « Médecins solidaires » sur « les oubliés » qui ne disposent pas du ressort social pour aller chercher du soin ailleurs : pour ces assurés sociaux, le manque de médecins se traduit par un effet d’« impasse territoriale », avec une privation de leur accès aux droits.
 
 <!-- p. 129 -->
-<!-- entete-page: ANNEXES 129 -->
 
 ###### Graphique n° 13 : taux de fuite par tranche d’âge vers les spécialistes et les plateaux techniques selon la présence ou non de la C2S230 en 2024
 
@@ -2492,7 +2410,6 @@ Le taux de séjour pour 1 000 habitants est en effet de 0,20 en moyenne national
 [^230]: 230 Les bénéficiaires de la C2S pris en compte correspondent à la globalité de la mesure, gratuite et payante.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 COUR DES COMPTES -->
 
 ###### Le potentiel élevé de l’approche pluriprofessionnelle de la réponse aux besoins de santé de premier recours
 
@@ -2505,14 +2422,12 @@ Sur ce socle de données, une typologie territoriale a été construite, permett
 [^231]: 231 Irdes, document de travail n° 93, Une approche multiprofessionnelle de l’accessibilité aux soins de premier recours : des configurations territoriales très diverses, Bonal M., Padilla C. Chevillard, G. Lucas-Gabrielli V., Mars 2025. La carte à l’échelle globale (territoire hexagonal et ultra-marin) figure en page 14 de la même publication mais la finesse d’analyse rend sa lecture malaisée.
 
 <!-- p. 131 -->
-<!-- entete-page: ANNEXES 131 -->
 
 ###### Carte n° 15 : représentation de la région Centre-Val de Loire avec les sept classes d’accessibilité des soins primaires
 
 Source : Irdes, document de travail n °93, « Une approche multiprofessionnelle de l’accessibilité aux soins de premier recours : des configurations territoriales très diverses », Bonal M., Padilla C. Chevillard, G. Lucas-Gabrielli V., Mars 2025, page 14.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 COUR DES COMPTES -->
 
 Cette carte confirme l’ampleur des défis pour l’accès aux soins dans cette région mais elle apporte une nuance multiprofessionnelle novatrice qui permet d’évoluer des expressions consacrées « déserts médicaux » ou « zones sous-denses en médecins » vers celle de « communes prioritaires pour l’amélioration de l’accès aux soins primaires », clarificatrice pour engager des actions concrètes.
 
@@ -2523,7 +2438,6 @@ Une étude a été publiée sur les dynamiques territoriales observées depuis l
 [^232]: 232 Revue francophone sur la santé et les territoires, Karnycheff T., Lucas-Gabrielli V., Mousquès J. Chevillard G. Soins de suivi gynécologique : quelles dynamiques territoriales depuis l’élargissement des compétences des sage-femmes ? 23 février 2025. 233 Ibid., page 3. La carte à l’échelle globale (territoire hexagonal et ultra-marin) figure en page 14 de la même publication mais la finesse d’analyse rend sa lecture malaisée.
 
 <!-- p. 133 -->
-<!-- entete-page: ANNEXES 133 -->
 
 ###### Carte n° 16 : dynamique d’évolution de l’accès au suivi gynécologique en région Centre-Val de Loire, en quatre classes d’accessibilité
 
@@ -2536,7 +2450,6 @@ Mousquès J. Chevillard G. Soins de suivi gynécologique : quelles dynamiques te
 suivi gynécologique : quelles dynamiques territoriales depuis l’élargissement des compétences des sage-femmes ? revue francophone sur la santé et les territoires, 23 février 2025, page 11 ;
 
 <!-- p. 134 -->
-<!-- entete-page: 134 COUR DES COMPTES -->
 
 L’étude indique qu’il demeure des zones de recours aux soins gynécologiques particulièrement difficiles, notamment en temps d’accès. Elle souligne aussi l’importance d’une approche fine au niveau communal, pour une compréhension de certains contrastes invisibles dans une maille géographique de taille supérieure, notamment en Île-de-France. L’étude présente également le grand intérêt d’intégrer dans son analyse l’offre de soins primaires apportée par les établissements de santé, notamment sous la forme d’actes et consultations externes (ACE), souvent ignorés dans les travaux statistiques sur les soins de première ligne. Ce point important avait fait l’objet d’une recommandation de la Cour234. L’intégration du secteur hospitalier dans ce périmètre de réflexion est encore plus pertinente si on élargit le champ de vision aux besoins de périnatalité-et d’obstétrique, et ainsi aux enjeux de permanence des soins dans un territoire sous-dense où le devenir d’une maternité peut être en jeu.
 
@@ -2545,7 +2458,6 @@ En effet, lorsque des gynécologues-obstétriciens quittent l’exercice hospita
 [^234]: 234 Cour des comptes, Les actes et consultations externes à l’hôpital : une activité à intégrer à la définition de l’offre de soins, Rapport annuel d’application des lois de la sécurité sociale 2019, , recommandation n° 28, page 311, Octobre 2019.
 
 <!-- p. 135 -->
-<!-- entete-page: ANNEXES 135 -->
 
 ##### Annexe n° 4 : l’efficacité comparée des aides à l’installation selon une étude Irdes-EHESP en économie de la santé
 
@@ -2566,7 +2478,6 @@ Pour cette étude, réalisée avec les données du conseil national de l’Ordre
 [^235]: 235 Abdul Saleem, Guillaume Chevillard et Julien Mousquès, « Money to come ? The Impact of zoning policy combine with financial Incentives on French GP’s practice location in underserved areas ». Irdes-EHESP, Welfare and policy (WAP), Bordeaux, 6 mai 2025
 
 <!-- p. 136 -->
-<!-- entete-page: 136 COUR DES COMPTES -->
 
 Les résultats se présentent sous la forme statistique suivante.
 
@@ -2579,7 +2490,6 @@ Les points sur les droites montrent, année par année, l’effet moyen de l’i
 [^236]: 236 L’étude comporte un groupe « intervention d’une mesure » et un groupe « contrôle », pour l’évaluation statistique, ce qui permet une analyse de l’effet moyen en mobilisant la méthode évaluative des doubles différences : différence « post-pre » pour le groupe intervention ; différence « post-pre » pour le groupe contrôle. La double différence résulte donc de la soustraction des résultats entre le groupe « intervention d’une mesure » et le groupe « contrôle ». Pour chaque coefficient estimé en post-période, le calcul repose sur une comparaison avec l’année antérieure (-1) à la première année d’éligibilité (0) de la commune aux incitations financières. La rigueur de la méthode des doubles différences, quasi-expérimentale, permet de sortir de la corrélation pour avancer vers la causalité, avec une maîtrise des effets de sélection (« optimal matching »), ainsi qu’un contrôle des effets dans le temps, avec des effets fixes.
 
 <!-- p. 137 -->
-<!-- entete-page: ANNEXES 137 -->
 
 ###### Graphique n° 15 : l’effet des aides fiscales ZRR sur la densité des médecins généralistes de moins de 40 ans (2055-2022)
 
@@ -2590,7 +2500,6 @@ Les points sur les droites montrent, année par année, l’effet moyen de l’i
 [^237]: 237 Cf note de méthode 239.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 COUR DES COMPTES -->
 
 ###### Graphique n° 16 : effet des aides de la Cnam (Caim et Coscom), lorsqu’isolées (sans MSP), sur la densité des médecins généralistes (2005-2022)
 
@@ -2601,7 +2510,6 @@ Les points montrent, année par année, l’effet moyen de l’incitation financ
 [^238]: 238 Cf. note de méthode 239.
 
 <!-- p. 139 -->
-<!-- entete-page: ANNEXES 139 -->
 
 ###### Graphique n° 17 : effet de l’ouverture d’une maison de santé pluriprofessionnelle (MSP) dans une commune, sans aide financière, sur la densité des médecins généralistes (2005-2022)
 
@@ -2612,7 +2520,6 @@ Les points montrent, année par année, l’effet moyen de l’incitation de l�
 [^239]: 239 Cf. note de méthode 239.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 COUR DES COMPTES -->
 
 ###### Graphique n° 18 : l’effet de l’ouverture d’une maison de santé pluriprofessionnelle dans une commune en présence d’une aide financière, sur la densité des médecins généralistes (2005-2022)
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2014
 
@@ -98,7 +97,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Culture
 
@@ -114,7 +112,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Culture Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2014 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -135,7 +132,6 @@ Le programme n°175 « Patrimoines » finance les politiques publiques destinée
 Le programme a poursuivi son action en 2014 dans le domaine de la valorisation du patrimoine sur l’ensemble du territoire national dans une perspective d’élargir son accès à tous les publics. A ce titre, il a conduit des initiatives innovantes visant à rapprocher les œuvres des citoyens, notamment avec le projet « L’entreprise à l’œuvre » et poursuivi sa politique de mise en accessibilité qu’illustre la remise du prix « Patrimoine pour tous ». L’action en faveur de l’égalité des territoires dans la valorisation du patrimoine s’est également traduite par l’inauguration de plusieurs musées territoriaux, tels que le musée Soulages à Rodez qui contribuent au rééquilibrage de l’offre patrimoniale sur le territoire. De même, le MuCEM situé à Marseille a confirmé son succès public cette année avec 650 000 visiteurs. 2014 a également permis l’élaboration d’un document stratégique d’intervention de l’État en région dans le domaine des monuments historiques qui formalise les axes stratégiques de programmation de l’État dans chaque région. Enfin, 2014 a été marquée par deux découvertes majeures en matière d’archéologie, à Pont-Sainte-Maxence et à Lavau, ainsi que par l’inscription de la grotte ornée de Chauvet-Pont d’Arc sur la liste des biens culturels du patrimoine mondial. Ces efforts trouvent leur traduction dans les indicateurs de fréquentation du public qui présentent des résultats satisfaisants pour 2014, stables ou en progression depuis 2012. En investissements, le programme « Patrimoines » poursuit le financement de grandes opérations sur des monuments majeurs du Patrimoine (schéma directeur de Versailles, de Fontainebleau) ou des grands musées nationaux (rénovation de l’hôtel Biron qui abrite le musée Rodin, lancement du projet « Pyramide » au Musée du Louvre).
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2014 BILAN DE LA PROGRAMMATION PLURIANNUELLE Culture Mission 9 -->
 
 Cette orientation est aussi au cœur des dispositions du projet de loi relatif à la création, à l’architecture et au patrimoine qui doit être présenté au Parlement au second semestre 2015. Ce projet de loi, porteur d’une grande ambition, puisqu’il aborde de manière inédite tous les champs des politiques culturelles, a donné lieu tout au long de l’année à une concertation ouverte avec l’ensemble des acteurs concernés.
 
@@ -160,7 +156,6 @@ L'État a conforté le soutien aux artistes en 2014 tant dans le secteur du spec
 Le programme a poursuivi sa politique de structuration et de dynamisation des professions liées au spectacle vivant, en lien avec les collectivités territoriales en parallèle de la mission de concertation sur les intermittents du spectacle lancée par le Premier ministre en juin 2014 qui a rendu son rapport le 7 janvier 2015. Le dispositif d’appui aux très petites entreprises du spectacle vivant (Da-TPE SV) a en outre été élargi avec la signature d’un nouvel accord-cadre de développement de l’emploi et des compétences en direction des micro-entreprises du spectacle vivant. S’agissant des métiers d’art, le ministère a poursuivi son action en faveur de la promotion et de la valorisation des savoir-faire rares de ces métiers.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Culture Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2014 -->
 
 Le processus de clarification des modes d’intervention de l’État s’est appuyé quant à lui sur l’élaboration du projet de loi relatif à la création, à l’architecture et au patrimoine, qui réaffirme le principe de liberté de création et vise à consolider les instruments de la politique en faveur de la création en tenant compte des réalités d’un secteur en mutation, de sa diversité et du nouvellement des expressions artistiques et créatives. Ce processus a également été marqué en 2014 par la poursuite de l’évaluation des politiques en faveur du spectacle vivant engagée dans le cadre du chantier de modernisation de l’action publique (MAP) avec l’élaboration d’un programme de réforme visant à répondre aux faiblesses du secteur.
 
@@ -177,7 +172,6 @@ Dans le domaine de la vie étudiante, les prestations sociales du ministère de 
 L’action gouvernementale en faveur de la jeunesse, l'éducation artistique et culturelle (EAC), a constitué la priorité majeure du programme, avec l’élaboration d’un plan national courant 2013 en partenariat avec le ministère chargé de l’éducation nationale. Inscrite dans la loi du 8 juillet 2013 d’orientation et de programmation pour la refondation de l’école de la République, l’EAC constitue une composante fondamentale de la formation de tous les élèves, autour de l’acquisition de connaissances, de la pratique artistique et de la rencontre avec les œuvres et les artistes. En 2014, des moyens spécifiques ont été mis en place pour accompagner cette priorité, avec l’instauration de comités territoriaux régionaux associant les services de l’État et les collectivités, qui a permis de financer près de 300 projets. Enfin, une convention a été signée le 5 mars 2014 avec le ministère en charge de la ville au sein de laquelle une attention particulière a été accordée à la jeunesse.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2014 BILAN DE LA PROGRAMMATION PLURIANNUELLE Culture Mission 11 -->
 
 Le ministère a fait par ailleurs de sa politique de soutien à la numérisation du patrimoine et de la création une seconde priorité, dans l’objectif d'augmenter significativement l'offre de ressources culturelles numériques et d’en favoriser la consultation libre et ouverte. L’appel à projets « services numériques culturels innovants 2014 » a par ailleurs soutenu 60 projets centrés sur la jeunesse et le tourisme culturel, favorisant l’innovation en réseau.
 
@@ -212,7 +206,6 @@ Pour le programme « Transmission des savoirs et démocratisation de la culture 
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Culture Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2014 -->
 
 #### OBJECTIF : Inciter à l'innovation et à la diversité de la création
 
@@ -253,7 +246,6 @@ L’indicateur permettant d’illustrer l’action du ministère en matière de 
 L’indicateur du programme « Création » retenu au niveau de la mission est le « renouvellement des bénéficiaires des dispositifs de soutien à la création » qui se décline en deux sous-indicateurs : « part des artistes bénéficiant pour la première fois de commandes, d’acquisitions et d’aides à la création par l’État » et « taux d’entrée des équipes artistiques dans les dispositifs de conventionnement et d’aides à projet ». Le ministère vise un maintien du niveau de renouvellement des bénéficiaires, socle jugé satisfaisant.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2014 BILAN DE LA PROGRAMMATION PLURIANNUELLE Culture Mission 13 -->
 
 Dans le domaine de la transmission des savoirs (à travers l’action des établissements d'enseignement supérieur du ministère) et dans celui de la démocratisation de l'accès à la culture (notamment par le biais de l'éducation artistique et culturelle), les indicateurs qui permettent d’illustrer l’action du ministère en la matière sont :
 
@@ -268,7 +260,6 @@ Une réflexion a été conduite en 2014 sur l'amorce d'une démarche de comptabi
 Dans le cadre de la mise en œuvre du décret GBCP, le Ministère de la Culture et de la Communication a initié en 2014 une démarche de présentation coordonnée et harmonisée par destination des crédits des établissements publics qui doit être mise en place au 1er janvier 2016. Cette démarche, poursuivie en 2015, a permis de définir un ensemble de référentiels par grands groupes d’opérateurs sur des secteurs proches (musées, établissements publics monumentaux, spectacle vivant, etc.)permettant d’avoir une approche consolidée des enjeux.Un référentiel unique a ainsi été mis en place pour tous les établissements d’enseignement supérieur du MCC (ENS arts, ENS architecture, conservatoires, ENSMIS). A l'inverse, des référentiels ad hoc sont en cours de définitionpour les opérateurs présentant des particularités importantes : BNF, BPI, CNC, CNL, CNV, EPPGHV, INRAP, OPPIC et Universcience. Pour l'ensemble des opérateurs, le référentiel relatif aux fonctions supports sera harmonisé.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Culture Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2014 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -308,7 +299,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2014 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Culture Mission 15 -->
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -352,7 +342,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Culture Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2014 -->
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -410,10 +399,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2014 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Culture Mission 17 -->
 
 <!-- p. 19 -->
-<!-- entete-page: PROGRAMME 175 -->
 
 # Patrimoines
 
@@ -433,7 +420,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /sommaire -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Patrimoines Programme n° 175 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -464,7 +450,6 @@ En 2014, le programme « Patrimoines » s’est attaché à financer des projets
 - dans le domaine des monuments historiques, dont le budget est délégué au niveau déconcentré pour les deux tiers, l’année 2014 a vu se poursuivre des projets d’ampleur comme la restauration des remparts Vauban de Neuf-Brisach en Alsace, les fortifications et la citadelle de Besançon en Franche-Comté, mais aussi l’abbaye de Corbigny en Bourgogne ou celle de Saint-Michel de Cuxa en Languedoc-Roussillon. L’année 2014 a été celle de l’inauguration, en septembre, de la restauration du grand orgue de la cathédrale Notre-Dame de Paris. De même, le programme « Patrimoines » s’attache à accompagner durablement les collectivités autour de leurs projets, comme la commune d’Avignon (restaurations pluriannuelles du Palais des Papes, du couvent des Carmes, des collégiales Saint-Agricol et Saint-Didier ainsi que des remparts). Il permet également de nombreuses interventions sur les objets mobiliers classés ou inscrits en particulier dans les territoires ruraux mais aussi sur le patrimoine technique (comme la péniche Catherine conçue par l’architecte Le Corbusier). Son action se porte sur l’ensemble des patrimoines de France y compris ceux relevant d’autres départements ministériels, au travers de projets spécifiques comme pour le phare de Cordouan (partenariat avec le ministère de l’écologie, du développement durable et de l’énergie) ou de partenariats pérennes (protocole Culture-Défense) ;
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2014 RAPPORT ANNUEL DE PERFORMANCES Programme n° 175 Patrimoines 21 -->
 
 - dans le domaine des musées, la politique territoriale du ministère s’est traduite en 2014 par la poursuite du soutien à l’investissement des musées territoriaux. Outre les musées rénovés et inaugurés en 2011 puis 2013, une dizaine de projets supplémentaires environ ont trouvé leur aboutissement, soit un total cumulé d’une quarantaine de musées finalisés et inaugurés depuis 2010. Parmi ceux-ci, on peut notamment mentionner le musée Soulages de Rodez, le musée de la Guerre de 1870 et de l’Annexion de Gravelotte, le musée de la Faïence de Moustiers, la Cité de la préhistoire d’Aven d’Orgnac ou le musée-forum de l’Aurignacien d’Aurignac.
 
@@ -489,7 +474,6 @@ Témoignant de la modernisation du rôle de l’État, cet axe prioritaire s’e
 - dans le domaine du patrimoine urbain et paysager (espaces protégés), la démarche de révision des zones de protection du patrimoine architectural, urbain et paysager (ZPPAUP) en aires de mise en valeur de l’architecture et du patrimoine (AVAP) se poursuit. La fusion des ZPPAUP, des AVAP et des secteurs sauvegardés et leur transformation automatique en cités historiques, prévues dans le projet de loi relatif à la liberté de création, à l’architecture et au patrimoine (LCAP), permettront d’assurer la préservation et la mise en valeur des espaces remarquables aujourd’hui couverts par les ZPPAUP, tout en modernisant le régime des espaces protégés.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Patrimoines Programme n° 175 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 #### 4) Le développement des partenariats avec l’ensemble des acteurs de l’architecture et du patrimoine
 
@@ -512,7 +496,6 @@ L’action internationale et européenne du programme a été marquée en 2014 p
 Le colloque organisé à l’Unesco le 29 septembre 2014 à l’initiative de la France sur la destruction du patrimoine de l’Irak, en partenariat avec la délégation de l’Irak auprès de l’Unesco, a permis d’alerter et de sensibiliser la communauté internationale sur les questions de pillage et de destruction du patrimoine, et de concevoir un plan d’action, en cours de mise en œuvre.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2014 RAPPORT ANNUEL DE PERFORMANCES Programme n° 175 Patrimoines 23 -->
 
 Parallèlement, l’année a été marquée par la participation française à la 14ᵉ biennale d’architecture de Venise, avec un Pavillon français consacré à la « modernité » et soulignant les enjeux sociaux de la discipline.
 
@@ -537,7 +520,6 @@ En matière d’archéologie, après la mise à jour de la programmation scienti
 La politique en faveur du français s’est illustrée en 2014 par de nombreuses initiatives visant à renforcer la mise en œuvre de son cadre légal dans la société. Cette action s’est construite notamment autour de la célébration du vingtième anniversaire de la loi du 4 août 1994 relative à l’emploi de la langue française, qui a donné lieu à un colloque de référence au Sénat le 13 octobre 2014. Un travail d’information et de sensibilisation a été entrepris pour valoriser les atouts liés à l’emploi du français dans les différents secteurs de la vie économique, sociale et professionnelle. Élément de notre pacte républicain, la garantie d’un « droit au français » pour nos concitoyens n’est pas exclusive d’une ouverture à la diversité linguistique qui caractérise notre société. Ainsi, le projet « Jocondelab » a permis de mettre en valeur sur internet le catalogue des collections des musées de France, en le rendant accessible en quatorze langues, dont quatre langues régionales. Plusieurs recommandations du comité consultatif pour la promotion de la pluralité linguistique interne ont été suivies d’effet, par exemple la réalisation d’un code des langues de France, qui regroupe et organise l’ensemble des textes législatifs et réglementaires assurant la présence de ces langues dans la société, ou encore la rédaction d’une circulaire ministérielle visant à appliquer aux projets culturels et artistiques en langues régionales les dispositifs de droit commun mis en œuvre pour les projets en langue française.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Patrimoines Programme n° 175 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 À l’issue de l’ensemble des mouvements intervenus au cours de la gestion 2014, le montant des crédits disponibles s’est élevé à 828,63 M€ en AE et 767,29 M€ en CP.
 
@@ -576,7 +558,6 @@ En CP, 727,18 M€ ont été consommés, soit un taux de consommation de 99,99 %
 #### INDICATEUR 1.4 Qualité de la maîtrise d'ouvrage Etat
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2014 RAPPORT ANNUEL DE PERFORMANCES Programme n° 175 Patrimoines 25 -->
 
 #### OBJECTIF 2 Accroître l'accès du public au patrimoine national
 
@@ -593,7 +574,6 @@ En CP, 727,18 M€ ont été consommés, soit un taux de consommation de 99,99 %
 #### INDICATEUR 3.2 Taux de ressources propres des institutions patrimoniales et architecturales
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Patrimoines Programme n° 175 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -637,7 +617,6 @@ I = N1 / N2, exprimé en %, où :
 N1 = Somme des crédits de paiements (CP) exécutés en DRAC sur les titres 3 et 6 (fonctionnement) pour l’entretien des monuments historiques classés ou inscrits + montant des CP exécutés par le CMN pour l’entretien des bâtiments (classés ou inscrits) (crédits de fonctionnement uniquement) (en euros) au cours de l’année civile considérée ;
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 175 Patrimoines 27 -->
 
 N2 = Somme des CP exécutés sur les titres 5 et 6 (investissement) pour la restauration des monuments historiques classés ou inscrits + montant des CP exécutés par le CMN pour les travaux de restauration des bâtiments (classés ou inscrits) au cours de l’année civile considérée (crédits d’investissement uniquement) (en euros).
 
@@ -685,7 +664,6 @@ Mode de calcul de l’indicateur :
 N1 = coût total des travaux à la date de réception ;
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Patrimoines Programme n° 175 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 N2 = coût des travaux prévu à l’avant-projet définitif (soit coût actualisé à la valeur moyenne des indices pour des travaux prévus à l’APD).
 
@@ -714,7 +692,6 @@ En matière d’archéologie préventive (indicateur 1.3), les taux de prescript
 Concernant la qualité de la maîtrise d’ouvrage État (indicateur 1.4), le ministère a poursuivi ses efforts pour s’assurer à la fois du respect des coûts des opérations réalisées par l’Opérateur du patrimoine et des projets immobiliers de la culture (OPPIC), et du respect de la programmation des projets de restauration des monuments historiques réalisés en DRAC. Concernant le respect des coûts des opérations conduites par l’OPPIC, le premier sous-indicateur, qui porte sur les opérations passées sous convention-cadre, reste en 2014 très près de la cible fixée à 100 %. Ce résultat satisfaisant s’explique majoritairement par une optimisation soutenue des évaluations des coûts globaux initiaux et la qualité des offres des prestataires retenus. Le chiffre 2014 du second indicateur est également conforme à la cible : pour les opérations sous convention de mandat de maîtrise d’ouvrage en cours et terminées dans l’année, la proportion entre le coût total et le coût prévu dans les conventions de mandats initiales (corrigées uniquement des révisions de prix), qui s’élève à 112,33 %, est inférieure à la cible de 115 %, seuil pour lequel il est estimé que les modifications n’ont pas d’impact sur la structure du projet, par analogie au seuil maximum de tolérance accepté pour les maîtres d’œuvres. On notera que ce sous-indicateur est en constante amélioration depuis trois ans, couronnant une politique volontariste en matière de suivi des investissements structurants du programme.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 175 Patrimoines 29 -->
 
 #### OBJECTIF N° 2 Accroître l'accès du public au patrimoine national
 
@@ -739,7 +716,6 @@ Les données 2012 et 2013 ont donc été actualisées par rapport aux données i
 Pour mémoire, mode de calcul 2013 : 1ère ligne : Moyenne des taux d’ouverture quotidiens pondérés par la surface (le taux d’ouverture quotidien correspond au rapport entre les surfaces ouvertes au public et les surfaces totales ouvrables de présentation des collections permanentes). La valeur de l’indicateur est (N1xN2) / (N3xN4) avec : N1 = nombre total de m² de présentation des collections permanentes réellement ouverts au public ; N2 = nombre réel d’heures d’ouverture au public ; N3 = nombre total de m² de présentation des collections permanentes en état d’être ouverts au public ; N4 = nombre théorique d’heures d’ouverture au public. 2ᵉ ligne : I = N1/N2 exprimé en euros par m² de salles ouvertes avec : N1 : coût total de la surveillance de jour des collections permanentes dans les musées nationaux, avec N1 = X1 + X2 + X3 avec : X1 : dépenses de personnel des corps de surveillance de jour des collections permanentes dont vacations ; X2 : coût de la sous-traitance éventuelle de la surveillance de jour des collections permanentes ; X3 : coût de maintenance des outils de surveillance, des postes de contrôle et des équipements de sécurité des collections permanentes (caméras, câbles, détecteurs, contacteurs, etc.) ; N2 : nombre total de m² de présentation des collections permanentes ouverts dans les musées nationaux. 3ᵉ ligne : Périmètre : ensemble des services d’archives nationales (SCN), des services d’archives départementales (soit 104 services). I = N1 / N2, exprimé en %, où : N1 = nombre de services d’archives publiques offrant des services « web-collaboratifs » ; N2 = nombre de services d’archives publiques du périmètre considéré.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Patrimoines Programme n° 175 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 #### INDICATEUR 2.2 mission Fréquentation des institutions patrimoniales et architecturales
 
@@ -775,7 +751,6 @@ Mode de calcul : 1ère ligne : L’indicateur est égal à la somme des entrées
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 175 Patrimoines 31 -->
 
 Commentaires techniques
 
@@ -798,7 +773,6 @@ On observe une nouvelle progression des monuments nationaux de +2,7 % et une qua
 En 2014, la fréquentation des musées nationaux (y compris CAPA) fait apparaître 7 musées dépassant un million de visites, 9 musées recevant entre 100 000 et 1 million de visites et 15 accueillant moins de 100 000 visites. Si une hausse de la fréquentation de leurs collections permanentes est observée en 2014, les musées du Louvre (-0,8 %), d’Orsay (-4,9 %) et du Centre Pompidou (-7,7 %) connaissent des baisses relatives après des résultats exceptionnels en 2012 et 2013 liés à l’ouverture de nouveaux espaces ou d’expositions temporaires particulièrement fréquentées, comme pour les Arts Décoratifs (-39 %), la CAPA (-15 %) ou l’Orangerie (-13 %). Le musée du quai Branly, grâce au succès de ses expositions temporaires « Tatoueurs-tatoués », « Indiens des plaines », « Tiki-pop » et « Mayas, révélation d’un temps sans fin », a attiré près de 1,5 million de visites et atteint son plus haut niveau de fréquentation depuis son ouverture. Le château de Versailles (7,7 millions de visites) poursuit sa progression (+3 %) en particulier les châteaux de Trianon et le domaine de Marie-Antoinette (+8 %) avec 1,6 million de visites. Les musées-châteaux de la Malmaison (+41,5 %), de Fontainebleau (+19 %) et de Saint-Germain-en-Laye (+11 %) progressent sensiblement, notamment grâce à une programmation culturelle attrayante (3 expositions au Château de la Malmaison liées au Bicentenaire de la mort de Joséphine ; la Commémoration des adieux de Napoléon Iᵉʳ à sa garde et la réouverture du théâtre Impérial à Fontainebleau ; 2 expositions au musée d’Archéologie nationale, « Saint Louis et Saint-Germain-en-Laye, Portraits de famille » et « La Grèce des Origines », qui se sont déroulées dans la chapelle du château).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Patrimoines Programme n° 175 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Inauguré à Marseille en juin 2013, le MuCEM a enregistré en 2014 plus de 674 000 visites de ses espaces de collections permanentes et d’expositions temporaires (6 expositions temporaires) et accueilli plus de 1,3 million de promeneurs, soit près de 2 millions de visiteurs pour l’ensemble du site.
 
@@ -815,7 +789,6 @@ Au-delà d’une politique d’élargissement des institutions aux publics, le m
 Concernant l’accessibilité physique des collections (indicateur 2.1), les résultats sont légèrement en deçà des prévisions établies. Pour les musées nationaux dépendant du programme « Patrimoines », le taux d’ouverture des salles des collections permanentes se maintient à un niveau élevé proche de 94 % et de la valeur attendue de 95 %. Concernant l’indicateur sur le coût de la surveillance de jour des collections permanentes des musées nationaux, on constate également un ajustement à la baisse des valeurs historiques, suite à la poursuite de l’amélioration du renseignement de l’indicateur et à sa fiabilisation. Le retour à un coût inférieur à 270 euros s’explique par une maîtrise des coûts à surface d’ouverture constante. Les résultats restent cependant hétérogènes d’un musée à l’autre, en raison des fermetures pour travaux de certains espaces muséographiques, mais surtout de la disparité des équipements et de la configuration des locaux.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 175 Patrimoines 33 -->
 
 Pour les archives nationales, deux nouveaux services départementaux d’archives ont acquis en 2013 des systèmes d’indexation collaborative. Ce chiffre un peu inférieur aux prévisions montre que les dispositifs se diffusent progressivement. L’étude réalisée par le SIAF en 2014 sur les sites internet d’archives départementales, dont la diffusion en 2015 sera assortie de fiches de conseils et de préconisations, devrait permettre d’accélérer ce rythme.
 
@@ -856,7 +829,6 @@ Commentaires techniques
 Sources de données : 1ère et 2ᵉ lignes : Comptes financiers des musées nationaux suivants : CNAC-GP, Louvre, Versailles, Rodin, Moreau, Henner, Orsay, Guimet, Quai Branly, Arts décoratifs, et Château de Fontainebleau. Il est à noter la prise en compte des résultats du MuCEM dans l’exercice 2014. 3ᵉ ligne : Comptes financiers du Centre des monuments nationaux (CMN), du Domaine national de Chambord et de la Cité de l’architecture et du patrimoine (CAPA). Les chiffres des réalisations 2012 et 2013 ont été actualisés avec la prise en compte des données des comptes financiers non disponibles au moment du RAP 2013. Les données de l’année 2014 sont provisoires.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Patrimoines Programme n° 175 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Mode de calcul de l’indicateur : 1ère ligne : I = N1 / (N2 + N3) avec : N1 = somme des ressources propres des établissements muséaux (billetterie, domanial et valorisation du site, activités commerciales et éditoriales, mécénat financier pour le fonctionnement…) ; N2 = somme des ressources totales de l’établissement (dont subvention pour charge de service public) ; N3 = valorisation des personnels État travaillant au sein des établissements.
 
@@ -877,7 +849,6 @@ Le taux provisoire de ressources propres des opérateurs musées nationaux pours
 Le taux provisoire de ressources propres des opérateurs monuments nationaux et de la Cité de l’architecture et du patrimoine (CAPA) s’accroît également entre 2013 et 2014 (62,83 % contre 60,63 %).
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 175 Patrimoines 35 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -910,7 +881,6 @@ Le taux provisoire de ressources propres des opérateurs monuments nationaux et 
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Patrimoines Programme n° 175 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p036-t256 pages=36 lignes="Prévision LFI 2014|Consommation 2014" -->
 - **Titre** : 2014 / CRÉDITS DE PAIEMENT
@@ -939,7 +909,6 @@ Le taux provisoire de ressources propres des opérateurs monuments nationaux et 
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 175 Patrimoines 37 -->
 
 #### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -990,7 +959,6 @@ Le taux provisoire de ressources propres des opérateurs monuments nationaux et 
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Patrimoines Programme n° 175 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p038-t237 pages=38 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1028,7 +996,6 @@ Le taux provisoire de ressources propres des opérateurs monuments nationaux et 
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 175 Patrimoines 39 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1072,7 +1039,6 @@ Le taux provisoire de ressources propres des opérateurs monuments nationaux et 
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Patrimoines Programme n° 175 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p040-t138 pages=40 -->
 - **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
@@ -1131,7 +1097,6 @@ Le taux provisoire de ressources propres des opérateurs monuments nationaux et 
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 175 Patrimoines 41 -->
 
 <!-- tableau id=p041-t164 pages=41 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -1152,7 +1117,6 @@ Le taux provisoire de ressources propres des opérateurs monuments nationaux et 
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Patrimoines Programme n° 175 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 #### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -1184,20 +1148,16 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Patrimoines Programme n° 175 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Patrimoines Programme n° 175 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Patrimoines Programme n° 175 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 [^2]: 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2014 ou 2013) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 45 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1246,7 +1206,6 @@ L’amendement n°508 a d’une part majoré ces crédits de 1,11 M€ en AE=CP 
 La LFI 2014 a donc doté le programme « Patrimoines » de 761,08 M€ en AE et 746,56 M€ en CP.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 #### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -1263,7 +1222,6 @@ Décrets d’annulation Une annulation de trop-perçus de fonds de concours est 
 Lois de finances rectificatives La loi n° 2014-891 du 8 août 2014 de finances rectificative pour 2014 a diminué les crédits de 48,80 M€ en AE et CP, dont 16,4 M€ en AE=CP sur crédits disponibles et 32,4 M€ en AE=CP sur crédits mis en réserve de précaution. La loi n°2014-1655 du 31 décembre 2014 de finances rectificatives pour 2015 a augmenté les crédits de 5 000 € en AE et en CP.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 47 -->
 
 Décret de virement — Le budget du programme a été abondé par voie de décret de virement (décret n° 2014-1487 du 10 décembre 2014) en provenance du programme 224 « Transmission des savoirs », pour un montant total de 9,89 M€ en AE et 10,77 M€ en CP, dont 71 000 € en AE=CP pour le fonctionnement du musée Adrien Dubouché, le solde ayant été ouvert au profit de l’INRAP (cf infra) ; — un virement en provenance de ce même programme d’un montant de 45 000 € en AE=CP pour Cantu in Paghella.
 
@@ -1296,7 +1254,6 @@ Le montant des crédits disponibles en fin de gestion 2014 est reporté sur l’
 En fin de gestion 2013, les reports de fonds de concours et attributions de produits vers 2014 s’étaient pour mémoire élevés à 4,53 M€ en AE et 12,64 M€ en CP.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p048-t150 pages=48 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -1334,7 +1291,6 @@ Les mouvements de fongibilité, portant principalement sur l’action 1 et l’a
 La construction du centre de conservation et de ressources (CCR) du Musée des civilisations de l’Europe et de la Méditerranée (MuCEM), dédié au stockage et à l’étude des collections, a fait l’objet d’un partenariat public-privé (PPP) avec la société civile immobilière 2C Marseille (ICADE) conclu le 9 décembre 2009, pour une durée de 25 ans à compter de la prise de possession du bâtiment. Le bâtiment du CCR du MuCEM a été livré le 31 août 2012. L’échéancier du PPP a été actualisé afin de prendre en compte les dépenses réellement effectuées. Le versement des loyers a débuté en 2012. Le montant du loyer prend en compte le financement de l’investissement et du dédit (34,7 M€ en AE et 29,9 M€ en CP), des frais financiers (21,9 M€ AE=CP) et du fonctionnement pendant les 25 années du contrat (35,6 M€ AE=CP), soit un coût total de 87,4 M€ à l’issue de celui-ci en 2037, dans la perspective d’une absence de dédit.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 49 -->
 
 <!-- tableau id=p049-t149 pages=49 lignes=AE|CP -->
 - **Titre** : Les consommations pour 2014 sont conformes aux prévisions.
@@ -1373,7 +1329,6 @@ La consommation s’élève en 2014 à 9,9 M€ en AE et 22,6 M€ en CP. Ces cr
 - sur l’action 1 « Patrimoine monumental » : le château du Haut-Koenigsbourg en Alsace (montant total = 3,2 M€), l’abbaye de la Chaise-Dieu en Auvergne (3 M€), les fortifications de Belfort (0,9 M€) et de Besançon (3,8 M€) en Franche-Comté, l’abbaye de Royaumont en région Île-de-France (1 M€), l’abbaye de Fontevraud en région Pays-de-la-Loire (6 M€) ou encore le familistère de Guise en région Picardie (3 M€) ;
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 - sur l’action 3 « Musées de France » : le musée Crozatier du Puy-en-Velay en région Auvergne (montant total = 3,2 M€), le musée des beaux-arts de Dijon en Bourgogne (8,7 M€), le musée d’Aubusson (cité internationale de la tapisserie et de l’art tissé) en région Limousin (1,5 M€) ou encore le musée des vallées cévenoles en Languedoc-Roussillon (1,2 M€) et le musée Soulages à Rodez en Midi-Pyrénées (3 M€).
 
@@ -1457,10 +1412,8 @@ La consommation s’élève en 2014 à 9,9 M€ en AE et 22,6 M€ en CP. Ces cr
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 51 -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p052-t161 pages=52 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1496,7 +1449,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 53 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -1527,7 +1479,6 @@ Les restes à payer sur crédits centraux correspondent notamment :
 Les restes à payer sur les crédits gérés par les DRAC concernent essentiellement la politique d’investissement du programme en faveur de la restauration des monuments historiques (83 %), par exemple au titre des travaux de restauration de la cathédrale de Reims (2,16 M€) ou de la cathédrale Saint-Jean-Baptiste de Lyon (1,98 M€), puis des musées territoriaux (8 %), dont notamment le musée des Beaux-Arts de Nantes en Pays-de-la-Loire (3,98 M€), la rénovation du musée des beaux-arts de Besançon en Franche-Comté (1,59 M€) ou encore le musée de Picardie à Amiens (1,20 M€).
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -1570,7 +1521,6 @@ L’exécution totale de l’action 1 s’élève à 278,67 M€ en AE et 277,80
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 55 -->
 
 #### A/ CRÉDITS MONUMENTS HISTORIQUES « HORS GRANDS PROJETS » : 236,91 M€ en AE et 239,65 M€ en CP contre 313,24 M€ en AE et 297,97 M€ en CP en LFI
 
@@ -1585,7 +1535,6 @@ En crédits de paiement, les écarts se justifient par les mouvements suivants :
 - 14,84 M€ sont venus abonder le périmètre des crédits MH « hors grands projets », dans le cadre des reports de 2013 vers 2014, - une fongibilité entrante de 3,8 M€ en CP pour l’acquisition auprès de la Ville de Paris du terrain d’assiette du Grand Palais, initialement prévus en dépenses d’investissement sur les crédits du patrimoine monumental (action 1), - l’annulation de la mise en réserve de précaution (21,85 M€) par la loi de finances rectificative du 8 août 2014, - une annulation de 13,47 M€ a été effectuée sur crédits disponibles, également dans le cadre de la loi de finances rectificative du 8 août 2014, - la mobilisation par les directions régionales des affaires culturelles, de crédits prévus initialement pour les monuments historiques, qui ont permis le financement, par fongibilité sortante, d’actions de promotion du patrimoine monumental, de l’architecture et des dispositifs de soutien aux Villes et pays d’art et d’histoire (5,1 M€), - des mouvements de fongibilité au bénéfice de l’action 9 ont également été effectués à destination des actions de promotions du patrimoine archéologique, de fouilles et de soutien aux centres de conservations et d’études, à hauteur de 9,08 M€, - une fongibilité sortante de 3,85 M€ au profit des crédits des monuments historiques « grand projets », -1,4 M€ inscrits et prévus sur cet agrégat ont été mobilisés pour l’organisation des fêtes et cérémonies nationales, et ainsi imputés en catégorie 31, - enfin, une demande de mesure de reports de l’exercice 2014 vers 2015 est portée, à hauteur de 27,73 M€, dont 17,15 M€ au titre des reports bloqués et 5,05 M€ de fonds de concours.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 #### 1) DEPENSES DE FONCTIONNEMENT : 22,88 M€ en AE et 22,54 M€ en CP
 
@@ -1624,7 +1573,6 @@ Il s’agit des crédits déconcentrés d’investissement finançant la restaur
 Ces crédits ont financé l’exécution des dépenses de restauration effectuées en administration centrale, ainsi que les dépenses de fonctionnement au titre de la restauration des Pieux établissements à Rome, qui avaient initialement été inscrites en dépenses d’investissement au PLF.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 57 -->
 
 Crédits déconcentrés : 113,64 M€ en AE et de 112,8 M€ en CP - 13,64 M€ en AE et 13,67 M€ en CP ont été versés à des collectivités ou à des particuliers pour les travaux d’entretien qu’ils réalisent sur les monuments historiques, orgues et objets mobiliers dont ils sont propriétaires.
 
@@ -1662,7 +1610,6 @@ Une description détaillée des missions et du budget du CMN est présentée dan
 Ces crédits ont permis de financer le paiement de la convention d’études préalables relative aux travaux de la maison Chapp en Guadeloupe, par fongibilité des crédits monuments historiques hors grands projets.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 #### 2) DEPENSES D’INVESTISSEMENT : 0,4 M€ en AE et 3,78 M€ en CP
 
@@ -1710,7 +1657,6 @@ Les écarts entre la LFI et l’exécution s’expliquent notamment, après appl
 - le transfert de 0,17 M€ pour le Centre des monuments nationaux, au titre du fonctionnement du fort de Brégançon.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 59 -->
 
 #### - Crédits déconcentrés : 5,35 M€ en AE et 4,89 M€ en CP
 
@@ -1755,7 +1701,6 @@ Ces subventions, versées aux associations sur l’ensemble du territoire, visen
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p060-t150 pages=60 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1803,7 +1748,6 @@ Ces subventions, versées aux associations sur l’ensemble du territoire, visen
 Ces crédits ont permis de financer des études et des prestations de service en architecture, afin d’acquérir des données de nature à améliorer la connaissance des architectures récentes et à accroître la capacité d’expertise des services dans leurs missions de pilotage et d’accompagnement, notamment dans le cadre de la mise en œuvre du Grenelle de l’environnement, d’une part, et, d’autre part, dans le cadre de la promotion de la qualité architecturale dans le domaine des constructions publiques.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 61 -->
 
 #### Crédits déconcentrés : 3,61 M€ en AE et 2,61 M€ en CP
 
@@ -1857,7 +1801,6 @@ Crédits déconcentrés : 0,63 M€ en AE et 0,42 M€ en CP ont participé au s
 Crédits centraux : 0,02 M€ en AE=CP ont contribué à la promotion, à la diffusion et à la sensibilisation à l’architecture.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Crédits déconcentrés : 0,11 M€ en AE et 0,24 M€ en CP ont été consommés en DRAC pour soutenir des études et des travaux engagés par des sociétés aux abords des espaces protégés.
 
@@ -1895,7 +1838,6 @@ La dotation en fonds propres versée à la Cité de l'architecture et du patrimo
 L’exécution totale de l’action 3 s’élève à 321,87 M€ en AE et 335,72 M€ en CP, contre 336,70 M€ et 339,60 M€ prévus en LFI hors fonds de concours et attributions de produits.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 63 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1941,7 +1883,6 @@ Les dépenses de fonctionnement s’élèvent à 261,17 M€ en AE et 269,89 M�
 Au regard de la LFI, l’exécution se comprend après mise en réserve, et elle intègre les crédits inscrits en PLF en investissement au titre de la restauration des collections, lesquels sont très majoritairement consommés en fonctionnement.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p064-t164 pages=64 -->
 - **Titre** : Dépenses de fonctionnement des services à compétence nationale (SCN) autres que les musées, et dépenses relatives au marché d’entreposage des œuvres d’art des musées nationaux et du PPP : 2,63 M€ en AE et 5,1 M€ en CP
@@ -1984,7 +1925,6 @@ SUBVENTION POUR CHARGES DE SERVICE PUBLIC : 242,73 M€ en AE et 249,24 M€ en 
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 65 -->
 
 Les versements effectués aux opérateurs « musées » appellent néanmoins les précisions suivantes : — les subventions pour charges de service public présentées ci-dessous participent à la mise en réserve pour aléas de gestion pour un montant 4,5 M€ en AE=CP, lesquels ont fait l’objet d’une annulation en LFR du 8 août 2014 ; — des annulations correspondant au montant de la masse salariale d’agents ayant accepté leur titularisation (au titre de la Loi Sauvadet) et qui ne sont plus à la charge de l’établissement public sont intervenues pour un montant de 0,4 M€ en AE=CP ; — un complément de 1,3 M€ en AE=CP a été versé au musée Picasso, pour couvrir les derniers besoins relatifs à sa ré-ouverture, financé par redéploiement d’AE inscrites en action 1 et de CP issus des crédits inscrits en investissement des musées de France ; — enfin, les compensations de la gratuité de l’accès aux collections permanentes pour les enseignants détenteurs du « Pass-Educ » sont venues abonder les budgets de ces opérateurs pour un montant total de 0,84 M€ en AE=CP.
 
@@ -2020,7 +1960,6 @@ Le différentiel en AE au regard des CP versés pour le CNAC-GP (6,5 M€) s’e
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Pour ces opérateurs, les écarts entre la LFI et l’exécution constatée en fonctionnement s’expliquent par : — une mise en réserve pour aléas de gestion d’un montant de 1,1 M€ en AE=CP, qui a été annulée en LFR ; — un complément de crédits de 0,04 M€ en AE=CP pour l’INHA afin de couvrir les dépenses relatives au festival d’histoire de l’art et de 0,05 € en AE=CP pour l’INP destinés à couvrir l’augmentation des charges immobilières, non prévisible en PLF.
 
@@ -2056,7 +1995,6 @@ Ces crédits ont été exécutés pour le musée Clémenceau en région Pays-de-
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 67 -->
 
 Les dépenses d’intervention représentent : 23,37 M€ en AE et 27,98 M€ en CP, contre 27,48 M€ en AE et en CP en LFI.
 
@@ -2087,7 +2025,6 @@ Par ailleurs, de nouvelles opérations appelant le concours du ministère ont é
 3,9 M€ en CP ont été fongibilisés depuis les transferts aux autres collectivités afin de couvrir les dépenses engagées sur ces actions.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 #### Transfert aux autres collectivités : 7,86 M€ en AE et 7,57 M€ en CP
 
@@ -2140,7 +2077,6 @@ Sont également financés sur ces crédits, notamment : — la participation du 
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 69 -->
 
 Sur ces opérateurs, les écarts entre la LFI et l’exécution constatée en fonctionnement s’expliquent comme suit :
 
@@ -2174,7 +2110,6 @@ Il convient enfin de préciser que le tableau ci-dessus intègre des crédits sp
 L’exécution totale de l’action 4 s’élève à 16,40 M€ en AE et 22,66 M€ en CP, contre 23,54 M€ en AE et 27,12 M€ en CP prévus en LFI hors fonds de concours et attributions de produits.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2226,7 +2161,6 @@ D’autre part, 0,30 M€ en AE et 0,44 M€ en CP ont été exécutés en admin
 Enfin, 0,01 M€ en AE=CP ont été consommés par la COM Mayotte.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 71 -->
 
 #### Subventions pour charges de service public : 0,16 M€ en AE=CP
 
@@ -2268,7 +2202,6 @@ Les autres dépenses en investissement concernent à hauteur de 0,05 M€ en AE 
 Par ailleurs, 1,43 M€ en AE et 2,26 M€en CP ont été versés à l’OPPIC notamment pour des travaux de couverture aux ANMT et pour pallier les incidents intervenus sur le site des Archives nationales à Fontainebleau.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p072-t150 pages=72 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -2308,7 +2241,6 @@ Ces crédits d’investissement ont contribué principalement à aider la constr
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 73 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2362,7 +2294,6 @@ Ces crédits ont notamment contribué au financement des actions renforçant la 
 - la création de Sémanticpédia (plateforme de collaboration entre le Ministère de la culture et de la communication, l’INRIA et Wikimedia France pour réaliser des programmes de recherche et développement appliqués à des corpus ou des projets collaboratifs culturels, utilisant des données extraites des projets de Wikimedia).
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Ces crédits contribuent à la sensibilisation des publics et au développement d’espaces d’expression à l’image de la journée de la langue Française et de la journée européenne des langues.
 
@@ -2407,7 +2338,6 @@ Les autres dépenses de fonctionnement (0,003 M€ en AE et 0,004 M€ en CP) re
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 75 -->
 
 <!-- tableau id=p075-t140 pages=75 -->
 - **Titre** : Le montant des crédits consommés s’élève à 2,66 M€ en AE= CP, répartis comme suit :
@@ -2458,7 +2388,6 @@ Dont  :
 - 0,44 M€ en AE = CP pour l’enrichissement des collections des musées territoriaux (Musée d’art moderne de Céret), - 0,09 M€ en CP de documents archivistiques et iconographiques, au bénéfice des archives départementales et de certaines communes.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Crédits déconcentrés : 1,14 M€ en AE et 1,12 M€ en CP
 
@@ -2504,7 +2433,6 @@ Au regard de la LFI, les crédits complémentaires ouverts aux établissements p
 Le Fonds du patrimoine a également participé à l’enrichissement des collections de la Bibliothèque François Mitterrand, pour l’acquisition d’un trésor national, le manuscrit autographe des « Variations symphoniques pour piano et orchestre » de César Franck.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 77 -->
 
 <!-- tableau id=p077-t162 pages=77 -->
 - **Titre** : ACTION N° 09 Patrimoine archéologique
@@ -2551,7 +2479,6 @@ Ces crédits correspondent aux dépenses de fonctionnement des services régiona
 Ces crédits correspondent à des études et recherches dans le domaine de l’archéologie réalisées à Mayotte.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p078-t138 pages=78 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -2598,7 +2525,6 @@ Crédits centraux : 0,03 M€ en AE=CP Ces crédits ont permis d’apporter une 
 Crédits déconcentrés : 2,61 M€ en AE et 2,62 M€ en CP Une subvention de fonctionnement à hauteur de 2,4 M€ en AE=CP a été versée au centre archéologique européen de Bibracte (EPCC), dont la mission principale est de gérer le site archéologique du Mont-Beuvray. Par ailleurs, 0,21 M€ en AE et 0,22 M€ en CP ont contribué à apporter une aide financière à des organismes agissant en faveur de la conservation et de la diffusion du patrimoine archéologique au niveau régional.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 79 -->
 
 - Transferts aux collectivités territoriales : 5,79 M€ en AE et 5,57 M€ en CP
 
@@ -2615,7 +2541,6 @@ Crédits centraux : 32,36 M€ en AE=CP Ces crédits ont contribué au soutien d
 Crédits déconcentrés : 5,25 M€ en AE et 3,94 M€ en CP Ces crédits ont participé au financement : — d’opérations de recherches, de travaux archéologiques et de fouilles programmées en régions (1,42 M€ en AE et 1,51 M€ en CP), — d’opérations de promotion et de diffusion du patrimoine archéologique (3,83 M€ en AE et 2,43 M€ en CP).
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Patrimoines Programme n° 175 OPÉRATEURS PLR 2014 -->
 
 ## OPÉRATEURS
 
@@ -2687,7 +2612,6 @@ Crédits déconcentrés : 5,25 M€ en AE et 3,94 M€ en CP Ces crédits ont pa
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2014 OPÉRATEURS Programme n° 175 Patrimoines 81 -->
 
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2014 fait référence aux plafonds votés en Loi de finances initiale 2014 ou, le cas échéant, en Loi de finances rectificative 2014.
 
@@ -2714,7 +2638,6 @@ Conformément aux années précédentes, les emplois rémunérés sur le budget 
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Patrimoines Programme n° 175 OPÉRATEURS PLR 2014 -->
 
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2014 fait référence aux plafonds votés en Loi de finances initiale 2014 ou, le cas échéant, en Loi de finances rectificative 2014.
 
@@ -2740,7 +2663,6 @@ Les données de la LFI 2014 n’intègrent pas les emplois du musée Rodin (100 
 Outre les emplois rémunérés par les opérateurs, des emplois sont directement pris en charge sur les crédits de titre 2 de la mission « Culture », qui sont regroupés sur le programme 224 « Transmission des savoirs et démocratisation de la culture ».
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2014 OPÉRATEURS Programme n° 175 Patrimoines 83 -->
 
 #### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -2782,7 +2704,6 @@ Le plan d’action achats pour 2015 a été présenté au conseil d’administra
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Patrimoines Programme n° 175 OPÉRATEURS PLR 2014 -->
 
 L’écart entre les crédits votés en LFI 2014 et l’exécution 2014 sur le programme 175 « Patrimoines » s’explique en fonctionnement par :
 
@@ -2830,7 +2751,6 @@ Plusieurs événements importants ont jalonné l’année.
 La célébration du 800e anniversaire de la naissance de Louis IX a été suivie dans de nombreux monuments du réseau. A la Conciergerie, l'exposition Saint Louis, présentée du 8 octobre 2014 au 11 janvier 2015, a connu une affluence record de 196 000 visiteurs.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2014 OPÉRATEURS Programme n° 175 Patrimoines 85 -->
 
 L’installation de l’artiste JR sur le Panthéon (4 000 portraits d’anonymes couvrant le tambour, le sol de la nef et la coupole intérieure) a été l’occasion de diversifier la fréquentation de ce monument, symbole des valeurs républicaines.
 
@@ -2878,7 +2798,6 @@ En fonctionnement, l'écart entre les crédits votés en LFI 2014 et l'exécutio
 - une subvention complémentaire de 175 k€ en AE=CP pour assurer l’ouverture du Fort de Brégançon.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Patrimoines Programme n° 175 OPÉRATEURS PLR 2014 -->
 
 En investissement, l’écart entre les crédits votés en LFI 2014 et l’exécution 2014 sur le programme 175 s’explique par :
 
@@ -2931,7 +2850,6 @@ Les ressources propres de fonctionnement 2014 se décomposent de la façon suiva
 Les dépenses de fonctionnement hors masse salariale ont évolué de 898 k€ par rapport au budget initial 2014. Une augmentation des dotations aux amortissements est compensée par la baisse des achats liée à la diminution du chiffre d’affaires sur le négoce et à la sous-consommation des crédits d'entretien des monuments.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2014 OPÉRATEURS Programme n° 175 Patrimoines 87 -->
 
 La masse salariale est en augmentation de 419 k€ par rapport à l’exécution 2013, en raison du plan de pérennisation d’agents nécessaires pour l’ouverture des monuments (notamment de la filière accueil et surveillance).
 
@@ -2981,7 +2899,6 @@ Avertissement
 Les « autres emplois » rémunérés par d’autres programmes de l’Etat correspondent aux fonctionnaires affectés à l’établissement, payés sur les crédits de titre 2 du programme 224 « Transmission des savoirs et démocratisation de la culture ».
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Patrimoines Programme n° 175 OPÉRATEURS PLR 2014 -->
 
 #### CNAC-GP - Centre national d'art et de culture - Georges Pompidou
 
@@ -3022,7 +2939,6 @@ Le CNAC-GP ne dispose pas de contrat de performance à ce jour. Sa rédaction se
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2014 OPÉRATEURS Programme n° 175 Patrimoines 89 -->
 
 L'écart entre les crédits votés en LFI 2014 et l'exécution 2014 sur le programme 175 « Patrimoines » s'explique principalement par :
 
@@ -3075,7 +2991,6 @@ Les principales évolutions entre le budget initial 2014 et l’exécution sont 
 En fonctionnement, le niveau des recettes se situe légèrement au-delà de la prévision initiale grâce aux bons résultats de fréquentation et de ventes de « Paris museum pass ». La billetterie constitue l'essentiel des ressources propres. Le volume des premiers produits issus du futur Centre Pompidou Provisoire Malaga est comptabilisé fin 2014, ce qui avait été anticipé en budget rectificatif n°3.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Patrimoines Programme n° 175 OPÉRATEURS PLR 2014 -->
 
 Le niveau des dépenses se situe au niveau des prévisions initiales (hors opérations d’ordre), et en deçà concernant les dépenses de personnels. Le résultat de l’exercice 2014 est bénéficiaire, il s'établit à hauteur de 801 k€
 
@@ -3125,7 +3040,6 @@ Les écarts constatés entre le réalisé 2014 et le plafond d’emplois 2014 (1
 - une part importante de contrats de temps partiel : sur 1 005 agents permanents présents au 31/12/2014, 139 agents (soit près de 14 %) travaillent à temps partiel, ce qui équivaut à 39,7 ETP non pourvus.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2014 OPÉRATEURS Programme n° 175 Patrimoines 91 -->
 
 #### CONTRIBUTION À LA RÉALISATION DES DÉPENSES D’AVENIR
 
@@ -3160,7 +3074,6 @@ L'établissement a entamé, avec ses tutelles, la rédaction d’un nouveau cont
 Enfin, le plan d’action achat 2015–2017, présenté au conseil d'administration du 13 novembre 2014, identifie notamment les axes suivants : le développement de la culture de l’achat, l’achat innovant et l’achat auprès des petites et moyennes entreprises, l’achat responsable (respect des objectifs de développements durable et social) et enfin la performance économique.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Patrimoines Programme n° 175 OPÉRATEURS PLR 2014 -->
 
 <!-- tableau id=p092-t144 pages=92 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -3224,7 +3137,6 @@ L’écart entre les crédits votés en LFI 2014 et l’exécution 2014 sur le p
 Les ressources propres de fonctionnement se décomposent de la manière suivante : 4,7 M€ de billetterie, 1,9 M€ de ressources domaniales et de valorisation du site (dont 0,6 M€ pour les redevances et concessions et 1,3 M€ pour la location d’espaces), 1,1 M€ de mécénat financier, 0,9 M€ d’activités commerciales et 9,7 M€ d’autres ressources (dont les reprises sur provisions et amortissements).
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2014 OPÉRATEURS Programme n° 175 Patrimoines 93 -->
 
 #### Analyse des écarts prévision / exécution
 
@@ -3264,7 +3176,6 @@ Avertissement
 En 2014, le musée du quai Branly a de nouveau connu un fort taux de renouvellement de ses équipes, même si celui-ci a été moins important qu'en 2013. Le taux de renouvellement des emplois permanents s'est ainsi élevé à 5,5 %. L’exécution 2014 est stable par rapport à celle de 2013.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Patrimoines Programme n° 175 OPÉRATEURS PLR 2014 -->
 
 #### EPV - Etablissement public du musée et du domaine national de Versailles
 
@@ -3297,7 +3208,6 @@ L'établissement prépare, avec ses tutelles, un nouveau contrat de performance 
 Un plan d'actions « Achat » pluriannuel 2015-2017 a été présenté auconseil d’administration de novembre 2014. Il s'articule principalement autour de la mise en place d'outils de reporting afin de rendre compte des achats de l'établissement au regard des axes de performance déclinés par le service des achats de l’État.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2014 OPÉRATEURS Programme n° 175 Patrimoines 95 -->
 
 <!-- tableau id=p095-t144 pages=95 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -3347,7 +3257,6 @@ Par ailleurs, l’EPV a également bénéficié sur le programme 186 « Recherch
 (1) voté
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Patrimoines Programme n° 175 OPÉRATEURS PLR 2014 -->
 
 <!-- tableau id=p096-t130 pages=96 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -3385,7 +3294,6 @@ En ce qui concerne l’investissement, l’augmentation des ressources est liée
 L’enrichissement des collections par le biais de dons est valorisé en 2014 à hauteur de 33,1 M€ (dont la commode en laque pour la chambre de Louis XV de Gaudreaus pour 30 M€). Par ailleurs, l’utilisation des ressources a été destinée à des opérations de travaux (7,2 M€), à la valorisation de la Villa Romaine à Hyères léguée à l’établissement public ou encore à des opérations de restauration des collections. Elle permet d’expliquer la forte augmentation des emplois entre le budget initial et l’exécution 2014.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2014 OPÉRATEURS Programme n° 175 Patrimoines 97 -->
 
 #### DÉPENSES 2014 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -3439,7 +3347,6 @@ Les « autres emplois » rémunérés par d’autres programmes de l’Etat corr
 L’Établissement public du château de Fontainebleau (EPCF) a poursuivi ses efforts pour enrichir sa programmation culturelle et assurer une hausse de fréquentation.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Patrimoines Programme n° 175 OPÉRATEURS PLR 2014 -->
 
 La programmation culturelle du château a été particulièrement marquée par les expositions («François Gérard,peintre des rois, roi des peintres» et «Secrets d'ébène»), la commémoration des adieux de Napoléon Ier à sa garde et la réouverture du théâtre Impérial.
 
@@ -3479,7 +3386,6 @@ L'écart entre les crédits votés en LFI 2014 et l'exécution 2014 sur le progr
 - le versement d’une subvention de 4 k€ en AE=CP au titre de la participation de l’établissement à l’événement des « Portes du temps 2014 ».
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2014 OPÉRATEURS Programme n° 175 Patrimoines 99 -->
 
 <!-- tableau id=p099-t138 pages=99 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3521,7 +3427,6 @@ Le projet d’établissement 2015-2020 intitulé « Chambord ou la cité idéale
 Le contrat de performance est en cours d’élaboration.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Patrimoines Programme n° 175 OPÉRATEURS PLR 2014 -->
 
 <!-- tableau id=p100-t144 pages=100 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -3573,7 +3478,6 @@ L’exécution à hauteur de 16,3 ETPT de contrats aidés, qui se décomposent e
 Les « autres emplois » rémunérés par d’autres programmes de l’État correspondent aux fonctionnaires affectés à l’établissement, la plupart de ces derniers sont rémunérés sur les crédits de titre 2 du programme 224 « Transmission des savoirs et démocratisation de la culture ». Les « autres emplois » rémunérés par d'autres collectivités ou organismes correspondent aux mises à disposition de l’Office National des Forêts (ONF).
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2014 OPÉRATEURS Programme n° 175 Patrimoines 101 -->
 
 #### INRAP - Institut national de recherches archéologiques préventives
 
@@ -3623,7 +3527,6 @@ A l'issue de ces deux premiers volets, 122 agents du vivier auront été recrut�
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Patrimoines Programme n° 175 OPÉRATEURS PLR 2014 -->
 
 L’écart entre les crédits votés en LFI 2014 et l’exécution sur le programme 175 « Patrimoines » s’explique essentiellement par le versement de subventions exceptionnelles à hauteur de 25 M€ en AE=CP pour compenser la faiblesse de rendement de la RAP.
 
@@ -3668,7 +3571,6 @@ Les ressources propres de fonctionnement proviennent essentiellement des recette
 L’écart entre le tableau de financement de l’État et le montant inscrit au compte de résultat s’explique par le versement de subventions par divers services de l’État au titre de missions d’expertise.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2014 OPÉRATEURS Programme n° 175 Patrimoines 103 -->
 
 #### Analyse des écarts prévision / exécution
 
@@ -3722,7 +3624,6 @@ L’écart entre les exécutions 2013 et 2014 s’explique essentiellement par :
 - la baisse de 141,9 ETPT (soit -40 %) du volume de CDD/CDA. Cette évolution intègre la mise en œuvre de l’accord sur la réduction de l’emploi précaire avec le recrutement en CDI de CDD déjà en poste à l’Inrap et l’ajustement du recours aux CDD à la réalité de l’activité.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Patrimoines Programme n° 175 OPÉRATEURS PLR 2014 -->
 
 #### Musée des arts décoratifs
 
@@ -3774,7 +3675,6 @@ L’écart entre les crédits votés en LFI 2014 et l’exécution sur le progra
 - le versement d’une subvention de 3 k€ (transferts) pour l’organisation d'un séminaire franco-chinois sur les politiques linguistiques.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2014 OPÉRATEURS Programme n° 175 Patrimoines 105 -->
 
 <!-- tableau id=p105-t150 pages=105 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3818,7 +3718,6 @@ Des manifestations exceptionnelles ont également permis d’attirer le public, 
 Le travail de mise en réseau avec les structures culturelles et sociales du territoire s’est poursuivi avec notamment la signature d’une convention avec Cultures du cœur 13 et la mise en place d’un groupe de structures culturelles « Vivre ensemble » dont l’objectif est de fédérer la prospection des publics éloignés des pratiques muséales.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Patrimoines Programme n° 175 OPÉRATEURS PLR 2014 -->
 
 Le MuCEM a également initié le projet Mix Food, associant durant 6 mois 4 quartiers de Marseille à la genèse de l’exposition Food. Ce projet a permis de toucher un millier de personnes peu familières des musées.
 
@@ -3866,7 +3765,6 @@ Par rapport à la prévision initiale 2014, le plafond d’ETPT a été respect�
 Les « autres emplois » rémunérés par d’autres programmes de l’État correspondent aux fonctionnaires affectés à l’établissement, payés sur les crédits de titre 2 du programme 224 « Transmission des savoirs et démocratisation de la culture ».
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2014 OPÉRATEURS Programme n° 175 Patrimoines 107 -->
 
 #### Musée d'Orsay et musée de l'Orangerie
 
@@ -3893,7 +3791,6 @@ L'année 2014 a été particulièrement marquée par le renouvellement du march�
 Le président de l’établissement dispose d’une lettre de mission.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Patrimoines Programme n° 175 OPÉRATEURS PLR 2014 -->
 
 <!-- tableau id=p108-t144 pages=108 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -3954,7 +3851,6 @@ En investissement, l’écart entre la LFI 2014 et l’exécution 2014 s’expli
 Les ressources propres de fonctionnement 2014 se décomposent de la façon suivante (hors recettes non décaissables) : 24,3 M€ pour la billetterie, 4,2 M€ pour le domanial et la valorisation du site (2,6 M€ de redevances et de concessions et 1,6 M€ de locations d’espaces), 0,3 M€ de recettes liées aux activités commerciales, 2,6 M€ de mécénat financier et 6,7 M€ d’autres ressources (prestations vendues à l’Agence France-Museums, produits de coéditions, exploitation du fonds photographique...).
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2014 OPÉRATEURS Programme n° 175 Patrimoines 109 -->
 
 #### Analyse des écarts prévision / exécution
 
@@ -3994,7 +3890,6 @@ Avertissement
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) La prévision 2014 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2014 ou, le cas échéant, en Loi de finances rectificatives 2014.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Patrimoines Programme n° 175 OPÉRATEURS PLR 2014 -->
 
 Le niveau des emplois sous plafond rémunérés par l'établissement se situe à 208 ETPT en 2014 contre 206 ETPT en 2013. L'évolution de 2013 à 2014 (+2 ETPT) s'explique par deux mesures de transfert :
 
@@ -4037,7 +3932,6 @@ La réorganisation des services des directions « supports » du musée, faisant
 Le président de l’établissement dispose d’une lettre de mission. L'établissement a travaillé à l’élaboration de son premier Projet Scientifique et Culturel (PSC), ainsi qu’à son prochain contrat de performance pour la période 2015-2019.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2014 OPÉRATEURS Programme n° 175 Patrimoines 111 -->
 
 Le schéma pluriannuel de stratégie immobilière (SPSI) 2011-2015 a été approuvé lors du conseil d’administration du 25 novembre 2011. Le musée a débuté en 2014 une politique de regroupement des locaux administratifs. La fin du bail du Louvre des Antiquaires et la conclusion d’un nouveau bail rue Sainte Anne, faits marquants de l’année, ont permis une baisse de la surface locative ainsi que des charges locatives.
 
@@ -4091,7 +3985,6 @@ En investissement, l’écart entre les crédits LFI2014 et l’exécution 2014 
 (1) voté
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Patrimoines Programme n° 175 OPÉRATEURS PLR 2014 -->
 
 <!-- tableau id=p112-t156 pages=112 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -4139,7 +4032,6 @@ Avertissement
 Le tableau ci-dessus reprend les éléments du dernier budget rectificatif de l’année 2014 et du budget initial 2015 en matière de prévisions de dépenses de personnel et d’investissement.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2014 OPÉRATEURS Programme n° 175 Patrimoines 113 -->
 
 <!-- tableau id=p113-t138 pages=113 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -4183,7 +4075,6 @@ Le musée a achevé en 2014 le récolement décennal des collections.
 Le schéma pluriannuel de stratégie immobilière (SPSI) de l’établissement a été approuvé par le conseil d’administration du 28 mars 2013. L’établissement a intégré la plate-forme interministérielle de commandes publiques en signant en 2013 avec l’UGAP pour trois années une convention opérateur en groupement d’achat public relative au nettoyage, aux fournitures de bureau et de papier, au matériel informatique, au déménagement administratif et à l’entretien des espaces verts. Le musée Guimet ne dispose pas de contrat de performance à ce jour.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Patrimoines Programme n° 175 OPÉRATEURS PLR 2014 -->
 
 <!-- tableau id=p114-t144 pages=114 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -4233,7 +4124,6 @@ Le musée est fermé depuis le 17 septembre 2013 pour permettre la rénovation d
 Depuis, l’essentiel de l’activité est consacrée à la préparation de la réouverture, au récolement, à la restauration des collections et à leur conditionnement ainsi qu'à l’archivage des documents privés et publics de l’établissement.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2014 OPÉRATEURS Programme n° 175 Patrimoines 115 -->
 
 #### Gouvernance et pilotage stratégique
 
@@ -4281,7 +4171,6 @@ Ils n’ont toutefois pu être achevé à l’automne 2014, mais en janvier 2015
 Pendant cette période de travaux, l’équipe scientifique a poursuivi et terminé le reconditionnement et le dépoussiérage de plus de 13 000 œuvres graphiques en réserves extérieures. Le récolement des collections a également été achevé en 2014.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Patrimoines Programme n° 175 OPÉRATEURS PLR 2014 -->
 
 Le musée est resté ouvert au public durant ces travaux. La fréquentation a continué d'augmenter pour atteindre 41 318 visites, soit le plus haut niveau que le musée ait connu. Cette hausse traduit les efforts menés en termes de communication ainsi que le succès des activités culturelles proposées (concerts, ateliers, cours de dessins, conférences, etc.). À ce titre, à partir de l'automne 2014, un cycle de lectures d’œuvres est proposé au public grâce à un partenariat signé entre le musée et la Comédie-Française.
 
@@ -4327,7 +4216,6 @@ L’écart entre les crédits votés en LFI 2014 sur le programme 175 « Patrimo
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) La prévision 2014 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2014 ou, le cas échéant, en Loi de finances rectificatives 2014.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2014 OPÉRATEURS Programme n° 175 Patrimoines 117 -->
 
 Le plafond d'emploi autorisé en 2014 était de 4 ETPT et l’exécuté est de 4,14 ETPT. Ce faible dépassement s’explique par la nécessité de recruter des agents d’accueil et de surveillance vacataires en remplacement des agents titulaires pendant leurs congés et garantir ainsi l’ouverture du musée.
 
@@ -4372,7 +4260,6 @@ L'écart entre les crédits votés en LFI 2014 et l'exécution 2014 sur le progr
 - le versement complémentaire de crédits d’investissement à hauteur de 700 k€ en AE = CP afin de parachever le programme de réouverture et d’extension du musée.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Patrimoines Programme n° 175 OPÉRATEURS PLR 2014 -->
 
 <!-- tableau id=p118-t150 pages=118 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -4410,7 +4297,6 @@ Les activités éditoriales de la Rmn-GP continuent d’être portées par le su
 Le résultat net en 2014 est toutefois déficitaire de -0,5 M€ (contre +3,8 M€ en 2013).Le résultat en retrait s’explique principalement par la moindre performance des librairies-boutiques (-3,4 M€).
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2014 OPÉRATEURS Programme n° 175 Patrimoines 119 -->
 
 L'établissement a par ailleurs poursuivi un programme d'investissements soutenu. L’année 2014 a été consacrée à la poursuite des études préalables et au schéma de financement du projet de schéma directeur de restauration et d’aménagement du Grand Palais (SDRA), pour lequel l’agence d’architecture LAN (Local Architecture Network) a été sélectionnée. Des travaux ont par ailleurs été conduits au Grand Palais pour 2,5 M€ afin d’améliorer les conditions d’exploitation des espaces ainsi que les dispositifs de sécurité et sûreté du site.
 
@@ -4452,7 +4338,6 @@ Enfin, l’établissement a également reçu un transfert de 58 k€ en AE=CP du
 L’écart avec le compte de résultat de l’opérateur s’explique principalement par le versement d’une subvention versée via le fonds du patrimoine (titre 5) qui n’est pas recensée dans le tableau ci-dessus.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Patrimoines Programme n° 175 OPÉRATEURS PLR 2014 -->
 
 #### COMPTE FINANCIER 2014 DE L’OPÉRATEUR
 
@@ -4505,7 +4390,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2014 OPÉRATEURS Programme n° 175 Patrimoines 121 -->
 
 <!-- tableau id=p121-t138 pages=121 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -4551,7 +4435,6 @@ L’évolution entre 2013 et 2014 (-28 ETPT) résulte de quatre phénomènes dis
 (1) Somme des crédits encaissés par l’opérateur en 2012 et 2013 au titre des différents projets auxquels il participe (qu’il en soit le coordinateur ou non). (2) Prévision du montant des crédits encaissés par l’opérateur en 2014.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Patrimoines Programme n° 175 ANALYSE DES COÛTS PLR 2014 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -4604,7 +4487,6 @@ P333 Moyens mutualisés des administrations
 déconcentrées
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2014 ANALYSE DES COÛTS Programme n° 175 Patrimoines 123 -->
 
 <!-- tableau id=p123-t186 pages=123 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
@@ -4658,7 +4540,6 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Patrimoines Programme n° 175 ANALYSE DES COÛTS PLR 2014 -->
 
 <!-- tableau id=p124-t168 pages=124 -->
 - **Titre** : TABLEAU DE SYNTHÈSE DES RÉSULTATS
@@ -4693,7 +4574,6 @@ Après opérations de déversement en provenance d’autres programmes (419,9 M�
 - 2,2 M€ du programme 309 « Entretien des bâtiments de l’État ». Les crédits du programme 309 « Entretien des bâtiments de l’État » portent sur des dépenses d'entretien dit "lourd", relevant de l'État propriétaire, sur des opérations de maintenance préventive, de contrôles réglementaires, de travaux de rénovation thermique. Les ministères contribuent proportionnellement au montant des loyers budgétaires dont ils sont redevables. Les dépenses concernent à la fois les bâtiments des établissements patrimoniaux parisiens (CNAC-GP, Louvre, Grand-Palais, BNF) et des administrations centrales et un certain nombre de DRAC. Le déversement est effectué sur les actions de tous les programmes relevant du ministère de la culture et de la communication au prorata des effectifs complets correspondant aux actions concernées.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2014 ANALYSE DES COÛTS Programme n° 175 Patrimoines 125 -->
 
 - 7,5 M€ du programme 333 « Moyens mutualisés des administrations déconcentrées ». Les crédits déversés du programme 333 proviennent exclusivement du Titre 3 de fonctionnement courant de l’occupant, c'est-à-dire, les loyers privés et les autres dépenses liées aux bâtiments, telles que les fluides (eau, électricité, gaz, fuel de chauffage, etc.), les contrats de maintenance, les travaux de l'occupant, les impôts et taxes, la quote-part de cité administrative, etc… Ces crédits mis à disposition du ministère de la culture et de la communication représentent les charges dites « de l’occupant ». Les crédits du programme 333 sont donc reversés sur les programmes sur lesquels émargent les Directions régionales des affaires culturelles (DRAC), et ce, au prorata des effectifs d’administration déconcentrée du ministère.
 
@@ -4727,7 +4607,6 @@ La comptabilité patrimoniale est une comptabilité en droits constatés qui ref
 Les dépenses directes supérieures de 149,98 M€ aux coûts directs s’expliquent en partie par des dépenses d’investissement importantes (157,23 M€) qui n’entrent pas dans les coûts directs d’une politique publique. Cela signifie que l’État a correctement entretenu son patrimoine et qu’une part conséquente du programme « Patrimoine » est consacrée à des dépenses d’avenir ou immobilisables.
 
 <!-- p. 127 -->
-<!-- entete-page: PROGRAMME 131 -->
 
 # Création
 
@@ -4747,7 +4626,6 @@ Les dépenses directes supérieures de 149,98 M€ aux coûts directs s’expliq
 <!-- /sommaire -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Création Programme n° 131 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -4778,7 +4656,6 @@ Dans le secteur musical, la politique de l’État s'est attachée, en concertat
 La commande publique et la politique du 1 % artistique manifestent la volonté de l'État de soutenir la création plasticienne et contribuent au développement du patrimoine national. Ces procédures visent aussi à mettre à la disposition des artistes des outils leur permettant de réaliser des projets dont l’ampleur nécessite des moyens inhabituels. En 2014, le soutien apporté par le ministère à ces projets s’est orienté en priorité vers les démarches participatives et dans des territoires urbains ou ruraux où l'offre culturelle est très restreinte.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2014 RAPPORT ANNUEL DE PERFORMANCES Programme n° 131 Création 129 -->
 
 Par ailleurs, une mission nationale pour l'art et la culture dans l'espace public (MNACEP) a été mise en place le 16 avril 2014 par la ministre de la culture et de la communication. Plateforme de réflexion et laboratoire d'idées, la MNACEP a pour but de faire se croiser les approches et les métiers de la création - arts plastiques et spectacle vivant, plus particulièrement les arts de la rue - autour de l'enjeu commun que constitue l'espace public.
 
@@ -4811,7 +4688,6 @@ Par ailleurs, le dispositif d'appui aux très petites entreprises du spectacle v
 En outre, le volet social du fonds de professionnalisation et de solidarité abondé par le ministère de la Culture et de la Communication a permis d’aider plusieurs centaines de personnes en difficulté en complément des fonds sociaux existants.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Création Programme n° 131 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 S'agissant des métiers d'arts, le ministère de la culture et de la communication a poursuivi son engagement dans la promotion et la valorisation des savoir-faire, en favorisant notamment la transmission et en encourageant la création contemporaine parallèlement à la conservation des patrimoines matériels et immatériels.
 
@@ -4846,7 +4722,6 @@ Dans le secteur des arts plastiques, le ministère de la Culture et de la Commun
 La conservation et la sauvegarde du patrimoine dans le champ de la création concernent, pour des raisons historiques, principalement le domaine chorégraphique. La poursuite de ces objectifs s’est donc traduit en 2014 par le soutien prioritaire aux quatre dispositifs suivants :
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2014 RAPPORT ANNUEL DE PERFORMANCES Programme n° 131 Création 131 -->
 
 - « Danse et numérisation » : projet de numérisation du patrimoine chorégraphique, de soutien à l’édition de projets chorégraphiques innovants sur support numérique, développement de la banque de données chorégraphiques en ligne.
 
@@ -4897,7 +4772,6 @@ La réalisation de nouveaux équipements verra l’achèvement des projets lanc�
 #### INDICATEUR 4.3 Intensité de représentations des spectacles
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Création Programme n° 131 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4949,7 +4823,6 @@ Pour le second sous-indicateur, les données de trois DRAC ne sont pas disponibl
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 131 Création 133 -->
 
 Commentaires techniques
 
@@ -4978,7 +4851,6 @@ Le renouvellement des compagnies aidées au titre du conventionnement ou des dis
 La place de la création dans les structures de production augmente sensiblement passant ainsi de 39 % en 2013 à 41 % en 2014. Ce niveau atteint pour la première fois la cible inscrite dans les PLF (>40 %). Cette évolution traduit l’importance et la cohérence des objectifs assignés aux dirigeants d’établissements publics de spectacle vivant dans le cadre de leur lettre de mission. Cette évolution générale (+2 points) est toutefois à différencier selon la nature des institutions, comme le démontrent les sous-indicateurs. Dans les institutions dites de répertoire (Comédie-Française et Opéra national de Paris), cette part calculée sur trois saisons se stabilise à 34 %. Les très bons résultats de l’Opéra de Paris sur la saison 2013-2014 (+18 points) n’ont pas permis de rattraper la saison 2012/2013 qui avait vu le nombre de créations diminuer en raison de la programmation de l’événement Ring. Dans les autres institutions (hors répertoire), le taux de création continue à augmenter avec un point de plus par rapport à la saison précédente, ce résultat ne devant pas occulter la grande hétérogénéité des résultats des établissements : taux de création sur les trois dernières saisons de 42 % dans le réseau des centres dramatiques et de 54 % pour l’Opéra Comique. Il convient enfin de souligner que le taux de création dans les centres dramatiques nationaux, dont l'offre de spectacle représente près de la moitié de la jauge totale des institutions, est en constante progression (+8 points par rapport à la saison précédente).
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Création Programme n° 131 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 #### OBJECTIF N° 2 Donner des bases économiques et professionnelles solides à la création
 
@@ -5046,7 +4918,6 @@ N2 = Somme de la masse salariale totale des structures (personnels artistiques, 
 2e ligne : N1 / N2 en % où :
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 131 Création 135 -->
 
 N1 = Montant des acquisitions et des commandes réalisées auprès d’artistes par les FRAC et le CNAP + Montant des acquisitions et des commandes réalisées auprès des galeries par les FRAC et le CNAP x 50 % (coefficient correctif qui permet de ne pas prendre en compte dans le calcul de l'indicateur la part versée aux galeristes pour de telles transactions) ;
 
@@ -5091,7 +4962,6 @@ Pour les opérateurs de l'État intervenant dans le domaine du spectacle vivant,
 En 2014, la recette moyenne par place offerte s’élève donc à 63 € mais la situation est différente selon les établissements : la recette moyenne par place offerte s’échelonne entre 12 € au Théâtre national de Strasbourg et 100 € à l’Opéra national de Paris. Dans plusieurs établissements (Opéra Comique, théâtre national de la Colline et théâtre national de Chaillot) les recettes issues des locations d’espaces ou du mécénat et des co-productions sont en nette augmentation.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Création Programme n° 131 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 La part des charges fixes au sein des budgets se maintient au même niveau que 2013 soit 69 %. Pour l’exercice 2014, les données provisoirement fournies font toutefois apparaître une légère diminution des charges totales (-0,54 %) et des charges fixes (-0,67 %) par rapport à l’exercice de l’année 2013.
 
@@ -5104,7 +4974,6 @@ Dans le secteur des arts plastiques, l’État a la maîtrise des acquisitions d
 Les conventions d’objectifs avec les structures et leur évaluation constituent un levier d’action fondamental pour le ministère dans la mise en œuvre des objectifs du programme. Le renouvellement de ces conventions est l’occasion d’introduire de manière systématique, en accord avec les collectivités partenaires, les objectifs et les indicateurs du programme pertinents pour la structure concernée. Le troisième indicateur retenu mesure l’effort de conventionnement avec les structures subventionnées. Le travail en cours a permis d'augmenter les résultats de cet indicateur malgré le report de certains conventionnements. Les résultats sont ainsi en augmentation pour les structures appartenant aux réseaux concernés par la circulaire sur les labels et réseaux nationaux du spectacle vivant du 31 août 2010 modifiée en 2013. La politique de soutien en faveur des SMAC s'est poursuivie en 2014 avec le conventionnement de huit nouvelles structures. Dans le secteur des arts plastiques, l'indicateur continue d’augmenter avec une évolution de plus de 3 points par rapport à 2013. L’augmentation est plus nette dans les centres d'art avec une hausse de 10 %.
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 131 Création 137 -->
 
 #### OBJECTIF N° 3 Augmenter la fréquentation du public dans les lieux culturels sur l'ensemble du territoire
 
@@ -5158,7 +5027,6 @@ Les données (ex. 2014) correspondent à la programmation (ex. 2013/2014).
 Le ministère de la Culture et de la Communication encourage le développement de la fréquentation des lieux culturels subventionnés, notamment par le public jeune. Les indicateurs retenus mesurent, d’une part, le niveau de fréquentation des institutions dans le domaine du spectacle vivant et des arts plastiques et, d’autre part, la proportion du public scolaire dans cette fréquentation. Les résultats obtenus au titre de l’année 2014 pour les établissements de spectacle vivant attestent d’une relative stabilisation de la fréquentation avec le maintien de la part relative des publics scolaires accueillis au sein de ces structures.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Création Programme n° 131 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Les premiers résultats concernant la fréquentation payante au siège pour l'ensemble des institutions de spectacle vivant (opérateurs + labels et réseaux) baissent de quelques milliers de places vendues par rapport à 2013 mais restent dans la fourchette haute de ces dernières années. La prévision ambitieuse des 5 550 000 visiteurs inscrite au PAP 2015 n’est par conséquent, pas atteinte. Cependant, il convient de préciser que certaines données relatives aux scènes nationales et aux centres dramatiques nationaux sont manquantes. Ces chiffres sont donc provisoires et seront consolidés dans le PAP 2016.
 
@@ -5175,7 +5043,6 @@ Ce chiffre de fréquentation totale est toutefois à nuancer du fait de la grand
 En termes de public scolaire, à périmètre constant, la part du public scolaire du secteur des arts plastiques enregistre une augmentation marquée de plus de 2 points entre 2013 et 2014 et représente en valeur plus de 450 000 jeunes. Ce chiffre exceptionnellement haut traduit ainsi l’adéquation de la politique artistique et culturelle des opérateurs et labels présents sur le territoire aux besoins des établissements d’enseignement scolaire. Ainsi, le nombre de scolaires accueillis est plus important dans les FRAC par rapport à l’année dernière (+6 points). Chez les opérateurs de l’État, la part du public scolaire reste relativement stable.
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 131 Création 139 -->
 
 #### OBJECTIF N° 4 Diffuser davantage les oeuvres et les productions culturelles en France et à l'étranger
 
@@ -5239,7 +5106,6 @@ Les réseaux de diffusion considérés sont les suivants : centres dramatiques, 
 Mode de calcul : Cet indicateur a fait l’objet d’un changement de présentation et de périmètre depuis la parution du RAP 2012. Les théâtres lyriques nationaux ont été retirés du périmètre. Les données des saisons précédentes ont été retraitées afin d’obtenir un périmètre identique de comparaison. Désormais les données de l’année n correspondent aux résultats des spectacles produits en n-3 et diffusés sur les trois saisons. Ex les données 2014 correspondent aux résultats des spectacles produits lors de la saison 2011/2012 et diffusés sur les saisons 2011/2012, 2012/2013, 2013/2014 dans les centres dramatiques nationaux, les théâtres nationaux, les scènes nationales et les scènes conventionnées.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Création Programme n° 131 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 #### INDICATEUR 4.3 Intensité de représentations des spectacles
 
@@ -5276,7 +5142,6 @@ Certaines structures de spectacles connaissent, quant à elles, une augmentation
 Ces différentes évolutions permettent de maintenir la moyenne des résultats sur les trois dernières saisons et confirment ainsi la prévision.
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 131 Création 141 -->
 
 En ce qui concerne les arts plastiques, le nombre de manifestations hors les murs organisées par les FRAC durant l'année 2014 est en légère diminution (-1 point). Cette baisse s'explique par l'ouverture en 2013 de quatre nouveaux lieux dits de « nouvelle génération ». Ces nouvelles structures disposent désormais de galerie d'expositions au sein de leurs murs pour présenter leurs collections.
 
@@ -5289,7 +5154,6 @@ En 2014, la moyenne du nombre de représentations par spectacle s’élève à 3
 Malgré cette volonté politique forte de progression du nombre de représentations, le résultat de 2014 reste inférieur à la prévision actualisée. De nombreux outils de pilotage ont été mobilisés pour favoriser une évolution à la hausse de cet indicateur (lettres de missions, objectifs précisés dans les contrats de performance, inscription de cette mesure comme prioritaire dans la Directive nationale d'orientation 2014). Cet indicateur reste néanmoins largement dépendant d’une programmation très anticipée des saisons. L’impact des leviers d’actions devrait se faire ressentir de manière positive au cours des prochaines saisons.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Création Programme n° 131 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5328,7 +5192,6 @@ Malgré cette volonté politique forte de progression du nombre de représentati
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 131 Création 143 -->
 
 #### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -5359,7 +5222,6 @@ Malgré cette volonté politique forte de progression du nombre de représentati
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Création Programme n° 131 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p144-t237 pages=144 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -5397,7 +5259,6 @@ Malgré cette volonté politique forte de progression du nombre de représentati
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 131 Création 145 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -5442,7 +5303,6 @@ Malgré cette volonté politique forte de progression du nombre de représentati
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Création Programme n° 131 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p146-t138 pages=146 -->
 - **Titre** : OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
@@ -5481,7 +5341,6 @@ Malgré cette volonté politique forte de progression du nombre de représentati
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 131 Création 147 -->
 
 #### ÉVALUATION DES DÉPENSES FISCALES3
 
@@ -5507,15 +5366,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Création Programme n° 131 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 131 Création 147 -->
 
 [^3]: 3 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Création Programme n° 131 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p148-t448 pages=148-149 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (5)
@@ -5532,15 +5388,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 131 Création 149 -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Création Programme n° 131 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 [^4]: 4 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2014 ou 2013) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5585,7 +5438,6 @@ Dans le cadre du PLF 2014, le programme « Création » a demandé au Parlement 
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 151 -->
 
 #### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -5633,7 +5485,6 @@ En début de gestion 2014, la réserve de précaution appliquée au programme «
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 La consommation des CP concernant les CPER font état d’une sous-exécution de 3,44 M€ en CP (-1,34 M€ pour l’action 1 et -2,09 M€ pour l’action 2). Cet écart s’explique notamment par le fait que les collectivités territoriales, maîtres d’ouvrage, n’ont pas produit leurs factures dans les temps impartis. Le renouvellement des équipes municipales issues des élections de mars aura parfois constitué un frein à la poursuite des projets engagés.
 
@@ -5704,10 +5555,8 @@ Les CP consommés sur l’action 2 « soutien à la création, à la production 
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 153 -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p154-t161 pages=154 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -5743,7 +5592,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 155 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -5768,7 +5616,6 @@ Les restes à payer des services déconcentrés les plus significatifs sont :
 Il est à noter que la majeure partie des restes à payer des services déconcentrés (20,21 M€ soir 43 %) s’inscrit dans le cadre des contrats de projets État-région 2007-2014 (CPER) dédiés soit à la rénovation ou à la construction d’équipements de spectacle vivant (scènes nationales, CDN et SMAC) soit au programme de création des FRAC de deuxième génération (Aquitaine et Nord-Pas-de-Calais par exemple), et parfois aux deux.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -5815,7 +5662,6 @@ Ces dépenses non prévues en LFI recouvrent au titre des crédits centraux (0,2
 Le solde correspond à diverses dépenses exécutées par erreur d’imputation sur la catégorie 31.
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 157 -->
 
 <!-- tableau id=p157-t138 pages=157 -->
 - **Titre** : Subventions pour charges de service public
@@ -5864,7 +5710,6 @@ Par ailleurs, 0,08 M€ ont été imputés par erreur sur les crédits de catég
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p158-t124 pages=158 -->
 | Projets | LFI › AE | LFI › CP | Exécution › AE | Exécution › CP |
@@ -5902,7 +5747,6 @@ Après la validation du permis de construire en avril 2014, le chantier a démar
 Ces dépenses de 2,4 M€ en AE et 0,3 M€ en CP ont contribué notamment au financement de diverses opérations au profit du théâtre du Tarmac (0,22 M€ en AE pour des travaux d’accessibilité et de sécurité), du théâtre de Bussang (0,221 M€ en AE et 0,015 M€ en CP pour la rénovation des loges et des bureaux de l’aile Nord) ou du Centre national de la danse (2 M€ en AE pour le traitement des bétons de la façade).
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 159 -->
 
 <!-- tableau id=p159-t138 pages=159 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -5954,7 +5798,6 @@ A – LES DÉPENSES D’INTERVENTION GÉRÉES EN ADMINISTRATION CENTRALE
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 La consommation est globalement équivalente à la prévision (écart de 0,08 M€) mais la répartition entre sous-actions diffère de celle prévue en LFI pour trois d’entre elles :
 
@@ -5983,7 +5826,6 @@ Les autres dépenses exécutées concernent principalement :
 -le soutien aux Tréteaux de France (1,83 M€), centre dramatique national géré sur crédits centraux en raison de sa spécificité. Itinérant, ses missions et sa diffusion concernent l’ensemble du territoire national ; - les structures non labellisées de création et de diffusion (12,80 M€) : dans le domaine théâtral, ce soutien concerne notamment : le théâtre du Vieux Colombier (1,97 M€), le Théâtre du Rond-Point (2 M€), le Tarmac (1,64 M€) ; le Théâtre de l’Athénée-Louis Jouvet (1,8 M€) ou celui des Bouffes du Nord (0,8 M€) ; - les dépenses relatives à la réserve parlementaire (0,78 M€ en AE = CP).
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 161 -->
 
 #### Recherche, ressources et valorisation du patrimoine du spectacle vivant : 14,08 M€ en AE=CP contre 14,12 M€ en AE=CP prévus en LFI
 
@@ -6006,7 +5848,6 @@ Ces crédits se répartissent principalement de la manière suivante :
 4,5 M€ en AE=CP ont été versés au titre de la subvention de fonctionnement de l'association de préfiguration de la Philharmonie de Paris contre 5,7 M€ en AE=CP initialement prévus en LFI. Les réserves financières de l'association abondées par des produits financiers plus importants que prévus du fait du décalage dans le temps de certaines dépenses de chantier importantes, ainsi que l'effort de maîtrise des coûts de fonctionnement demandé par la Ville de Paris et le ministère de la Culture et de la Communication, ont permis de revoir à la baisse le niveau de subventionnement nécessaire au titre de l’année 2014.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p162-t147 pages=162 -->
 - **Titre** : Les dépenses d’intervention en investissement de l’administration centrale
@@ -6038,7 +5879,6 @@ L’écart entre les crédits de paiements ouverts (48,8 M€) et les dépenses 
 -les dotations d'investissement en faveur de l’équipement des festivals (0,05 M€ en AE et 0,25 M€ en CP) ; - les dépenses en faveur des orgues non protégées (0,13 M€ en AE et 0,25 M€ en CP) notamment les orgues d’Alençon ou de Wissembourg ; - les crédits pour l'association pour le soutien du théâtre privé (ASTP) exécutés à hauteur de 0,17 M€ en AE et 0,24 M€ en CP, en faveur notamment du théâtre Rive Gauche ou celui de la Porte Saint-Martin ; - les crédits relatifs à la sécurité et au matériel scénique et technique des autres lieux franciliens, exécutés à hauteur de 0,43 M€ en AE et 0,50 M€ en CP, ont permis la poursuite des aides en faveur de la mise en sécurité et de l'achat de matériel technique et scénique, notamment en faveur des théâtres du Soleil, de l’Athénée ou du Rond-Point.
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 163 -->
 
 B – DEPENSES D’INTERVENTION SUR CREDITS DECONCENTRES
 
@@ -6093,7 +5933,6 @@ B – DEPENSES D’INTERVENTION SUR CREDITS DECONCENTRES
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Les dépenses en AE=CP ont été exécutées à hauteur de 283,37 M€ pour une prévision de 283,72 M€. Ces crédits ont été consacrés au financement des dispositifs d’intervention gérés par les DRAC en faveur des institutions, des artistes, des festivals, des résidences et des lieux structurants de création et de diffusion du spectacle vivant.
 
@@ -6114,7 +5953,6 @@ Au-delà de ces variations, les dépenses d’intervention de l’action 1 du pr
 Ces écarts en moindre exécution s’expliquent principalement du fait que l’État n’exerce pas la maîtrise d’ouvrage sur les opérations d’investissement financées sur crédits d’intervention en investissement. Ainsi, le suivi des calendriers de réalisation des travaux, ainsi que l’engagement et les paiements des subventions, connaissent une forte variabilité. Cette situation s’est accrue en 2014, du fait notamment de l’alourdissement des contraintes économiques et des changements d’équipes municipales survenus à l’issue des élections de mars 2014. De ce fait, et principalement pour les autorisations d’engagement, des ajustements se sont avérés nécessaires par rapport à la prévision budgétaire initiale, notamment parce que plusieurs nouvelles municipalités ont souhaité réexaminer l’opportunité des projets avant de s’engager dans de nouvelles dépenses. Il convient par ailleurs de noter que sur 10 M€ de sous exécution en AE, 6 M€ seront reportés au titre de l’engagement des travaux afférents à la Maison de la Culture de Bourges (scène nationale).
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 165 -->
 
 Dans le cadre des contrats de projets État-Région (CPER), les crédits ont été consommés à hauteur de 9,86 M€ en CP, pour une prévision budgétaire initiale de 10,99 M€. L’écart se justifie par un rythme différé de facturation de la part des collectivités territoriales.
 
@@ -6155,7 +5993,6 @@ Cette exécution s'explique par :
 -le transfert de la maîtrise d’ouvrage des travaux de rénovation de la salle Favart de l'Opéra Comique : à ce titre, l’établissement s’est vu déléguer 9,6 M€ d’AE et 0,3 M€ de CP sur les 10,2 M€ d’AE initialement prévus en LFI 2014 en titre 5 ; - le report de crédits sur opérations antérieurs (0,7 M€ en CP notamment pour les ateliers Berthier de l’Odéon) ; - une fongibilité depuis les dotations en fonds propres vers les subventions pour charges de service public (0,94 M€ en AE et CP) ; - des dotations complémentaires à hauteur de 3,1 M€ ; - la mise en réserve de crédits à hauteur de 0,5 M€.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p166-t162 pages=166 -->
 - **Titre** : ACTION N° 02 Soutien à la création, à la production et à la diffusion des arts plastiques
@@ -6197,7 +6034,6 @@ Les dépenses du service à compétence nationale du Mobilier national et des ma
 Les autres dépenses correspondent à diverses opérations exécutées par erreur d’imputation sur la catégorie 31 (0,07 M€ nets en AE=CP), dont une dépense à hauteur de 144 K€ en faveur de la RMN-GP au titre du financement de l’exposition Monumenta.
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 167 -->
 
 #### Subventions pour charges de service public
 
@@ -6245,7 +6081,6 @@ Catégorie Prévision LFI Consommation Prévision LFI Consommation
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Cité de la céramique Sèvres- Limoges 2 M€ en AE et 0,25 M€ en CP ont été dépensés dans le cadre de la convention de délégation de maîtrise d’ouvrage à l’OPPIC pour financer les études et les travaux d’aménagement de la deuxième phase de l’immeuble dit Roux Spitz.
 
@@ -6289,7 +6124,6 @@ Les dépenses d'intervention s'élèvent à 41,97 M€ en AE et 43,66 M€ en CP
 Les dépenses d’intervention en fonctionnement ont représenté 14,93 M€ en AE=CP soit une surconsommation de 0,3 M€ en AE=CP. Cet écart s’explique notamment par le versement en titre 6 de la subvention prévue en titre 3 à la RMN-GP pour l’organisation de Monumenta (0,5 M€). En 2015, cette 6e édition confiée au couple d’artistes Ilya et Emilia Kabakov, ayant pour nom « L’étrange cité », a accueilli plus de 145 000 visiteurs (soit 3 585 visiteurs/jour), une fréquentation comparable à celle des Monumenta d’Anselm Kiefer, Christian Boltanski ou encore Richard Serra. Il s’agit d’un grand succès pour une installation d’art conceptuel qui a été l'occasion d'un riche débat d'idées au sein de la critique française et de retombées internationales majeures.
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 169 -->
 
 <!-- tableau id=p169-t132 pages=169 -->
 |  | LFI | Exécution |
@@ -6331,7 +6165,6 @@ Les crédits exécutés en 2014 au titre des dépenses d’intervention en inves
 -aux travaux d’agrandissement de la Collection Lambert faisant suite à la demande contractualisée par le collectionneur Yvon Lambert, qui a fait don à l’État de plus de 550 œuvres mis en dépôt inaliénable à la Ville d’Avignon. L’État participe à ces travaux dans l’Hôtel de Montfaucon et dans l’Hôtel de Caumont à hauteur de 8 M€ ; 2 M€ en CP ont été versés en 2014. L’ouverture au public est prévue à l’issue de ces travaux à l’été 2015 ; - à une subvention d’investissement pour divers travaux de sécurité au Jeu de Paume.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 #### B/ Les dépenses d’intervention gérées en administration déconcentrée
 
@@ -6368,7 +6201,6 @@ Ainsi, le soutien au réseau des lieux qualifiés et le soutien direct à la cr�
 Les dépenses d’intervention en investissement déconcentrées ont été exécutées à hauteur de 6,92 M€ en AE et 6,57 M€ en CP, contre 9,07 M€ en AE et 10,94 M€ en CP prévus dans la LFI.
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 171 -->
 
 #### Crédits consommés dans le cadre des contrats de projet État-Région (CPER) :
 
@@ -6413,7 +6245,6 @@ Enfin, le solde des crédits a été fongibilisé vers le CNAP (0,5 M€) afin d
 L’exécution des dotations en fonds propres des opérateurs de l’État à hauteur de 3,96 M€ est supérieure de 1,06 M€ à la prévision de la LFI.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Cette exécution s’explique par :
 
@@ -6422,7 +6253,6 @@ Cette exécution s’explique par :
 Par ailleurs 0,2 M€ ont été imputés par erreur sur la catégorie dotations en fonds propre (subvention d’investissement pour le Palais de Tokyo) en complément des 0,1 M€ versés au titre des dépenses de participations financières.
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2014 OPÉRATEURS Programme n° 131 Création 173 -->
 
 ## OPÉRATEURS
 
@@ -6497,7 +6327,6 @@ Par ailleurs 0,2 M€ ont été imputés par erreur sur la catégorie dotations 
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Création Programme n° 131 OPÉRATEURS PLR 2014 -->
 
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2014 fait référence aux plafonds votés en Loi de finances initiale 2014 ou, le cas échéant, en Loi de finances rectificative 2014.
 
@@ -6516,7 +6345,6 @@ Conformément aux années précédentes, les emplois rémunérés sur le budget 
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2014 fait référence aux plafonds votés en Loi de finances initiale 2014 ou, le cas échéant, en Loi de finances rectificative 2014.
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2014 OPÉRATEURS Programme n° 131 Création 175 -->
 
 <!-- tableau id=p175-t150 pages=175 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -6538,7 +6366,6 @@ En complément du schéma d’emploi des opérateurs du ministère de la culture
 Outre les emplois rémunérés par les opérateurs, des emplois sont directement pris en charge sur les crédits de titre 2 de la mission « Culture », qui sont regroupés sur le programme 224 « Transmission des savoirs et démocratisation de la culture ».
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Création Programme n° 131 OPÉRATEURS PLR 2014 -->
 
 #### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -6575,7 +6402,6 @@ Le contrat de performance de l’établissement s’est terminé en 2014. Le cha
 <!-- /tableau -->
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2014 OPÉRATEURS Programme n° 131 Création 177 -->
 
 L'écart entre le niveau de subvention prévu en LFI 2014 et celui qui a été exécuté s'explique par les versements suivants:
 
@@ -6621,7 +6447,6 @@ Par ailleurs, pour sa cinquième édition, le Festival « Day's off » a confirm
 Le fort taux de fréquentation des publics scolaires observé en 2013 (10 %), s’est maintenu en 2014. Il illustre, d’une part, l’adéquation entre la politique artistique et culturelle menée par la Cité de la musique et les besoins des établissements d’enseignement scolaire, et, d’autre part, l’attention que l’établissement porte au public jeune en général. Ainsi, 126 811 spectateurs ou visiteurs jeunes sont venus à la Cité de la musique en 2014, soit une progression de 2,2 % par rapport à 2013, dépassant les prévisions fixées à 110 000 entrées.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Création Programme n° 131 OPÉRATEURS PLR 2014 -->
 
 La fréquentation du Musée de la musique s’est élevée à 170 623 visiteurs, dépassant largement l’objectif initial de 150 000 entrées. Malgré le succès de l’exposition « Great Black Music », qui enregistre l’une des meilleures performances depuis l’ouverture du Musée (81 300 visiteurs), la fréquentation 2014 est en diminution par rapport à celle de l’année dernière (-13 %). Cela s’explique cependant par le fait qu’une seule exposition temporaire a été présentée sur l’année civile, et que le musée a fermé ses portes pour travaux au cours de l’été.
 
@@ -6660,7 +6485,6 @@ En outre, en recettes, les écarts constatés sont dus à un tassement de l’ac
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2014 OPÉRATEURS Programme n° 131 Création 179 -->
 
 L'écart entre le niveau de subvention pour charges de service public prévu en LFI 2014 et celui qui a été exécuté s'explique par les versements suivants :
 
@@ -6715,7 +6539,6 @@ Le montant indiqué dans le tableau de financement État est supérieur à celui
 (1) voté
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Création Programme n° 131 OPÉRATEURS PLR 2014 -->
 
 Le compte financier 2014 de l’opérateur est présenté « consolidé » c’est-à-dire toutes activités et tous SACD confondus.
 
@@ -6785,7 +6608,6 @@ Avertissement
 L'écart entre la prévision 2014 et l’exécution 2014 s'explique en partie par le non remplacement d’agents en arrêt maladie ou partis en cours d’exercice. Il en va de même de l’écart entre les exécutions 2013 et 2014. Les emplois hors plafond correspondent à des contrats d’apprentissage, à deux contrats de professionnalisation ainsi que 3 CAE.
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2014 OPÉRATEURS Programme n° 131 Création 181 -->
 
 #### CNAP - Centre national des arts plastiques
 
@@ -6816,7 +6638,6 @@ Le contrat de performance de l’établissement a été adopté au conseil d’a
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Création Programme n° 131 OPÉRATEURS PLR 2014 -->
 
 L'écart entre le niveau de subvention prévu en LFI 2014 et celui qui a été exécuté s'explique par les versements suivants :
 
@@ -6860,7 +6681,6 @@ Le CNV a poursuivi son activité de redistribution de la taxe de 3,5 % perçue s
 De plus, l’année 2014 a été marquée par la présentation et l’adoption par le conseil d’administration du dispositif IFCIC. Ce dispositif permet l’octroi aux entreprises créées depuis plus de 2 ans, affiliées au CNV et réalisant un chiffre d’affaires compris entre 1 et 5 millions d’euros, d’avances remboursables d’un montant maximum de 200 k€ destinées au financement d’investissements structurels.
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2014 OPÉRATEURS Programme n° 131 Création 183 -->
 
 Par ailleurs, le centre de ressources de l’établissement a continué son travail d’observation du secteur des variétés avec la réalisation d’une enquête économique et sociale des entreprises de spectacles de musiques actuelles et de variétés qui a permis de réaliser un tendanciel des évolutions de 2010 à 2014. Cette étude a été présentée en conférence lors du MaMA festival qui s’est tenu en octobre.
 
@@ -6905,7 +6725,6 @@ Le niveau de subvention exécuté en 2014 est conforme à celui inscrit en LFI 2
 Les emplois hors plafond correspondent à 2 emplois d’avenir. L'écart entre la prévision 2014 et l’exécution 2014 s'explique par le recrutement de 2 emplois d’avenir employés au service de perception de la taxe fiscale depuis janvier 2014.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Création Programme n° 131 OPÉRATEURS PLR 2014 -->
 
 #### Comédie Française
 
@@ -6938,7 +6757,6 @@ Le processus de mise en place d'un contrôle interne financier a débuté en sep
 La politique des achats repose sur une systématisation des mises en concurrence, et sur des appels d’offre formalisés lorsqu’ils sont exigés par les textes. S’agissant des contrats les plus significatifs, la prestation de maintenance du chauffage et de la climatisation a fait l’objet d’un appel d'offre fin 2014, et la mise en place d'un SIRH fait l'objet d'une procédure de mise en concurrence en cours (préparée à la fin de 2014 et lancée début 2015, avec une assistance à maîtrise d’ouvrage).
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2014 OPÉRATEURS Programme n° 131 Création 185 -->
 
 #### Analyse des écarts entre le budget prévisionnel 2014 et l’exécution 2014
 
@@ -6971,7 +6789,6 @@ L'écart entre le niveau de subvention prévu en LFI 2014 et celui qui a été e
 L'écart entre le montant inscrit en exécution dans le tableau de financement État et le compte financier de l'établissement s'explique par la TVA acquittée sur la subvention de fonctionnement (0,5 M€).
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Création Programme n° 131 OPÉRATEURS PLR 2014 -->
 
 #### COMPTE FINANCIER 2014 DE L’OPÉRATEUR
 
@@ -7038,7 +6855,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2014 OPÉRATEURS Programme n° 131 Création 187 -->
 
 <!-- tableau id=p187-t150 pages=187 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -7082,7 +6898,6 @@ Le résultat annuel de l’orchestre devrait être déficitaire à hauteur de 80
 L’année 2014 est la dernière année du contrat de performance 2011-2013 avec un avenant en 2014. Au regard de ses objectifs prioritaires, son bilan est positif en ce qui concerne la recherche d’une nouvelle direction musicale, la diffusion de l’Ensemble en France, le développement des actions éducatives et culturelles et la recherche de partenariats et de synergies. Le prochain contrat de performance 2015-2017, en cours de rédaction, tiendra compte du bilan 2011-2014.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Création Programme n° 131 OPÉRATEURS PLR 2014 -->
 
 Le contrat du directeur musical Matthias Pintscher a été renouvelé pour 3 saisons (de 2016-2017 à 2018-2019).
 
@@ -7123,7 +6938,6 @@ L’Ensemble Intercontemporain s’est engagé depuis 2013 dans une démarche de
 En dépit d’une saison estivale marquée par de mauvaises conditions météorologiques, qui sont à l’origine de plusieurs annulations et d’une diminution de la fréquentation des Scènes d’été et du Festival de cinéma en plein air (86 250 spectateurs sur le festival de cinéma en 2014, contre 138 450 en 2013, 15 000 spectateurs sur les Scènes d’été contre 23 700 en 2013), la fréquentation globale des manifestations s’élève à 328 950 spectateurs, niveau analogue à la fréquentation globale de l’exercice 2013 (333 605 spectateurs). Cette excellente fréquentation résulte du succès des principales manifestations notamment du Cirque Plume fréquenté par 64 506 spectateurs. De nombreux artistes ont marqué cet exercice : parmi eux, outre le Cirque Plume, Roméo Castellucci, Hofesh Schechter, Lucy et Jorge Orta, Raphaëlle Boitel ou encore la dernière promotion d’élèves du Centre national des arts du cirque ont connu un grand succès public et critique.
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2014 OPÉRATEURS Programme n° 131 Création 189 -->
 
 Les parcours d’éducation artistique ont mobilisé en 2014 les publics médiation sur la programmation des spectacles, les expositions et sur l’offre ateliers Villette. Ils associent découverte de spectacles, ateliers, découverte d’expositions et actions d’accompagnement : mise en réseau, débats, formations, rencontres d’artistes, montage de projets, accueil personnalisé. Les actions menées autour de la programmation ont permis de mobiliser 10 071 jeunes, dont environ deux tiers de groupes scolaires et un tiers de groupes « champ social » ou « handicap », soit 6,97 % de la fréquentation totale payante. Par ailleurs, 48 030 participants ont assisté à des actions culturelles, ateliers, services culturel des expositions et des jardins passagers.
 
@@ -7156,7 +6970,6 @@ L’exercice 2014 s’est soldé par un résultat bénéficiaire de 2,77 M€ al
 <!-- /tableau -->
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Création Programme n° 131 OPÉRATEURS PLR 2014 -->
 
 L'écart entre le niveau de subvention prévu en LFI 2014 et celui qui a été exécuté s'explique par les versements suivants :
 
@@ -7219,7 +7032,6 @@ Les principales ressources propres de l'établissement se décomposent ainsi :
 - autres ressources : 3,28 M€ HT (dont refacturations de charges : 2,41 M€ HT).
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2014 OPÉRATEURS Programme n° 131 Création 191 -->
 
 #### DÉPENSES 2014 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -7265,7 +7077,6 @@ L’établissement a connu en 2014 des chiffres de fréquentation remarquables g
 Par ailleurs, l’année 2014 a été marquée par une manifestation inédite : Outdoors 2014. Cette manifestation a consisté en une exposition d’œuvres d’art d’extérieur, un événement au format novateur dans le paysage artistique international. Inspiré des biennales et des foires, ce modèle d'exposition a réuni les galeries d’art contemporain de l’association Galeries Mode d’Emploi (GME). Cette initiative est le fruit d’une volonté commune entre la Cité de la céramique à Sèvres et l’association GME de promouvoir et partager la création contemporaine. Des rencontres de professionnels de l’art contemporain ont eu lieu à Sèvres durant 4 jours, du 26 au 29 juin 2014. À partir du 30 juin, cette exposition en plein air a été ouverte librement afin d’attirer de nouveaux publics dans les espaces extérieurs de la Cité de la céramique. Sèvres Outdoors 2014 s’est clôturée lors des Journées européennes du patrimoine, les 20 et 21 septembre 2014.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Création Programme n° 131 OPÉRATEURS PLR 2014 -->
 
 Enfin l’exposition « Les Routes bleues » du Musée Adrien Dubouché à Limoges qui s’est déroulée du 27 juin au 13 octobre 2014 a rencontré un véritable succès. Cette exposition a été l'occasion d'associer plus d'une centaine d’œuvres exceptionnelles – porcelaines, peintures, sculptures, textiles, bijoux et parures – issues de collections nationales prestigieuses, avec des œuvres contemporaines d'art issues de collection nationale.
 
@@ -7313,7 +7124,6 @@ Investissement :
 - le versement en gestion (pour un montant total de 1 M€) de subventions complémentaires destinées à la remise à niveau des systèmes de sécurité des sites de Sèvres et Limoges, à améliorer les conditions de production dans les ateliers de la manufacture et à moderniser le système d’information. Ces subventions complémentaires ont également permis à l’établissement de lancer la 2ᵉ tranche des travaux de réaménagement des bureaux de l’administration (bâtiment 6).
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2014 OPÉRATEURS Programme n° 131 Création 193 -->
 
 Fonctionnement :
 
@@ -7368,7 +7178,6 @@ Les principales ressources propres de l'établissement se décomposent principal
 -activités commerciales (vente de la porcelaine de Sèvres) : 2,04 M€ ; - billetterie : 0,36 M€ ; - partenariat et mécénat : 0,55 M€ ; - locations d’espaces : 0,1 M€.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Création Programme n° 131 OPÉRATEURS PLR 2014 -->
 
 #### DÉPENSES 2014 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -7411,7 +7220,6 @@ L'écart entre exécution 2013 et 2014 se justifie par l'augmentation du nombre 
 Au cours de la saison 2013-2014, l’Opéra-Comique a donné 73 représentations payantes et a accueilli dans ses murs 56 175 spectateurs, dont 5 351 exonérés. La fréquentation payante est en légère augmentation par rapport à la saison précédente (+5 %). Elle est liée notamment au succès de Written on skin, création d’une œuvre contemporaine de G. Benjamin, et de Platée de J.-P. Rameau. La fréquentation exonérée reste quant à elle dans la moyenne des saisons précédentes. Trente-trois spectacles ont été programmés à l’Opéra-Comique, soit un nombre moyen de représentations par spectacle de 2,18. Ce taux, en dessous de la moyenne nationale, est toutefois à nuancer car il ne fait pas la distinction entre les productions lyriques (représentées en moyenne 4,62 fois) et les autres formes (les « Rumeurs » sont représentées 1,4 fois par spectacle en moyenne). En outre, il ne comprend pas les représentations des spectacles de l’Opéra-Comique données dans le cadre des tournées.
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2014 OPÉRATEURS Programme n° 131 Création 195 -->
 
 S’agissant des investissements, l’année 2014 est marquée par la finalisation de l’avant-projet définitif relatif à la 3 ème phase du programme de rénovation générale du théâtre, prévue de juin 2015 à décembre 2016, et portant principalement sur la mise en sécurité et la mise en conformité de l’édifice, désenfumage et ventilation de la salle, l’accessibilité pour le public et le personnel et la réorganisation des espaces de travail (création d’un foyer pour le personnel, restauration du Central Costumes). Un avenant n°2 à la convention de maîtrise d’ouvrage actant le transfert de la maîtrise d’ouvrage à l’Opéra-Comique a été signé en juillet 2014, accompagné d’un transfert des crédits à l’établissement, la maîtrise d’ouvrage déléguée étant confiée à l’OPPIC.
 
@@ -7436,7 +7244,6 @@ S’agissant du contrôle interne financier, la direction administrative et fina
 Le résultat de l’exercice 2014 affiche un résultat positif de 18 k€, se concrétisant par une mesure exceptionnelle dès le vote du budget initial (subvention d’exploitation exceptionnelle de 0,2 M€), par la levée partielle de la mise en réserve intervenue lors du BR3 (à hauteur de 312 k€) qui a contribué à l’équilibre de l’exercice, mais aussi du fait de la réduction des charges de fonctionnement (-83 K€ par rapport au BI) et d’un niveau de recettes annexes supérieur aux prévisions. Les recettes annexes sont en effet en augmentation de 371 k€ par rapport aux prévisions de l’EPRD, notamment grâce au succès de la vente de costumes et des commercialisations, et représentent 807 k€ au total. Par ailleurs, les dépenses de personnel sont en diminution dans le compte financier 2014 car elles tiennent compte du montant cumulé du crédit d'impôt pour la compétitivité et l'emploi (CICE) pour les années 2013 (-122 k€) et 2014 (-198 K€), soit -320 k€ en crédit du compte 649 venant ainsi réduire les charges de personnel du compte 64.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Création Programme n° 131 OPÉRATEURS PLR 2014 -->
 
 <!-- tableau id=p196-t144 pages=196 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -7488,7 +7295,6 @@ Le montant indiqué dans le tableau de financement État est supérieur à celui
 (1) cf. commentaires ci-après
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2014 OPÉRATEURS Programme n° 131 Création 197 -->
 
 <!-- tableau id=p197-t130 pages=197 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -7542,7 +7348,6 @@ Avertissement
 Il est à noter que les charges de personnel par destination en prévision et en consommation 2014 intègrent les charges artistiques et les charges de saison. À ce titre, leur ventilation diffère de celle indiquée dans le compte de résultat.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Création Programme n° 131 OPÉRATEURS PLR 2014 -->
 
 <!-- tableau id=p198-t138 pages=198 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -7580,7 +7385,6 @@ Cette amélioration de la fréquentation s’explique par une augmentation signi
 La stabilisation du taux de fréquentation, le nombre plus important de représentations par rapport à l’année 2013, ainsi que les effets résultant de la modification du plan de salle et des catégories tarifaires ont engendré une hausse des recettes de billetterie (+12 M€), en dépit des mouvements de grèves liés à l’intermittence.
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2014 OPÉRATEURS Programme n° 131 Création 199 -->
 
 #### Gouvernance
 
@@ -7622,7 +7426,6 @@ Le résultat 2014 se solde par un bénéfice de 3,66 M€ contre 1,92 M€ initi
 Le montant indiqué dans le tableau de financement État est supérieur à celui qui figure dans les comptes de l’établissement en raison de l’assujettissement de la subvention à la TVA.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Création Programme n° 131 OPÉRATEURS PLR 2014 -->
 
 #### COMPTE FINANCIER 2014 DE L’OPÉRATEUR
 
@@ -7679,7 +7482,6 @@ Les ressources propres issues de l’exploitation se décomposent de la façon s
 Le prélèvement sur fonds de roulement de 973 k€ s’explique principalement par la diminution mécanique de la capacité d’autofinancement de l’établissement suite à des reprises de provisions au terme de contentieux.
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2014 OPÉRATEURS Programme n° 131 Création 201 -->
 
 #### DÉPENSES 2014 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -7721,7 +7523,6 @@ Par ailleurs, l’orchestre a poursuivi sa politique volontariste pour limiter l
 Enfin, 2014 a été la dernière année d’occupation de la salle Pleyel par l’Orchestre de Paris. Cette dernière année a été consacrée au déménagement et à l’installation de l’Orchestre à la Philharmonie de Paris, dont il devient orchestre résident. L’orchestre a lancé une importante campagne de communication pour sensibiliser son public à cette évolution, avec succès puisque les premiers concerts de l’Orchestre de Paris à la Philharmonie en 2015 présentent des taux de fréquentation importants.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Création Programme n° 131 OPÉRATEURS PLR 2014 -->
 
 #### Gouvernance
 
@@ -7760,7 +7561,6 @@ Le TNC a poursuivi son engagement auprès des publics éloignés de la propositi
 La programmation culturelle est marquée en 2014 par le début de la résidence de Carolyn Carlson, artiste associée à Chaillot pour trois ans (saisons 2014-2015 et 2015-2016) et par le lancement de la Belle saison pour la jeunesse (6 spectacles et 51 représentations jeune public ou tout public en 2014 - principalement dans la salle Maurice Béjart) et par la mise en place des journées consacrées à l'Artiste et son monde (Philippe Decouflé, Carolyn Carlson, Jean-Claude Gallotta ; Angelin Prejlocaj ; José Montalvo).
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2014 OPÉRATEURS Programme n° 131 Création 203 -->
 
 Le programme de grands travaux de rénovation du théâtre, sous maîtrise d'ouvrage délégué à l'OPPIC, initié en 2013, se poursuit avec la rénovation en cours de la Salle Gémier dont la réouverture est prévue en 2017 (le chantier ayant été reculé de plusieurs mois compte tenu des délais de délivrance du permis de construire). Le Théâtre maintient néanmoins une activité artistique conséquente (comparable en volume à celle des saisons précédentes) en salle Jean Vilar et en salle Maurice Béjart ou encore dans le Grand Foyer.
 
@@ -7795,7 +7595,6 @@ L'écart entre le niveau de la dotation en fonds propres prévu en LFI 2014 et c
 - le versement d’une subvention complémentaire en fin d’année pour les travaux d’investissement (+ 1 000 k€).
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Création Programme n° 131 OPÉRATEURS PLR 2014 -->
 
 <!-- tableau id=p204-t138 pages=204 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -7827,7 +7626,6 @@ Concernant le contexte social, dans le prolongement de l’adoption en 2013 d’
 De plus, l’établissement poursuit sa politique en faveur de l’insertion des jeunes. Le projet autour de la transmission des savoirs, développé pendant trois ans, de 2011 à 2013, et qui avait permis l’engagement d’une vingtaine de jeunes dans le cadre de contrats de professionnalisation ou de stages dans les différentes filières technique, administrative et artistique, trouve un prolongement en 2014 dans la mise en place d’un nouveau projet « Prépa technique Avenir ». Ce projet, soutenu par plusieurs mécènes, la Fondation Total, l’association Culture et Diversités, la région Île-de-France, la Bred, avec le concours de l’AFDAS et du FPSPP pour le financement du volet formation, propose un programme de formation en alternance avec le CFPTS et un parcours diversifié au sein de la Colline, destiné à accueillir six jeunes en emploi d’avenir engagés en 2014, avec la perspective de poursuivre avec un autre groupe en 2015.
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2014 OPÉRATEURS Programme n° 131 Création 205 -->
 
 #### Gouvernance
 
@@ -7875,7 +7673,6 @@ L'écart entre le niveau de subvention prévu en LFI 2014 et celui qui a été e
 L'écart entre la prévision 2014 et l’exécution 2014 s'explique par l’existence d’emplois CDI, laissés vacants, dans l’attente de décisions quant à leur positionnement dans l’organisation.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Création Programme n° 131 OPÉRATEURS PLR 2014 -->
 
 L'écart entre exécution 2013 et 2014 s’explique par la comptabilisation des emplois aidés, notamment contrats de professionnalisation, dans le plafond d’emplois jusqu’à l’exercice 2013, puis leur comptabilisation hors plafond à partir de l’année 2014, selon les instructions données.
 
@@ -7904,7 +7701,6 @@ Le plan de contrôle interne financier (CICF) a été présenté au conseil d’
 Concernant la politique d'achats, les marchés de l'infogérance et de régie publicitaire ont été notifiés en 2014, les marchés des voyages et des assurances sont en cours de réalisation sur 2015.
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2014 OPÉRATEURS Programme n° 131 Création 207 -->
 
 <!-- tableau id=p207-t144 pages=207 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -7954,7 +7750,6 @@ Les 2 emplois hors plafond correspondent à un contrat de professionnalisation a
 La saison 2013-2014 marque une diminution sensible de la fréquentation payante du Théâtre national de Strasbourg. Un peu plus de 41 000 spectateurs sont venus assister aux 143 représentations. Ce niveau de fréquentation est historiquement bas au regard des résultats atteints au cours des dernières années. Concernant la fréquentation des scolaires, celle-ci diminue également, et représente 23 % de la fréquentation totale. La programmation 2013-2014 s’est révélée moins adaptée aux publics scolaires qu’au cours des précédentes saisons.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Création Programme n° 131 OPÉRATEURS PLR 2014 -->
 
 Le volume des tournées en 2013-2014 représente 6 % du nombre total des représentations de l’établissement contre 15 % les années précédentes.
 
@@ -8004,7 +7799,6 @@ L’écart entre le niveau de subvention prévu en LFI 2014 et celui qui a été
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) La prévision 2014 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2014 ou, le cas échéant, en Loi de finances rectificatives 2014.
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2014 ANALYSE DES COÛTS Programme n° 131 Création 209 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -8051,7 +7845,6 @@ P309 Entretien des bâtiments de l’État
 déconcentrées
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Création Programme n° 131 ANALYSE DES COÛTS PLR 2014 -->
 
 <!-- tableau id=p210-t199 pages=210 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
@@ -8095,7 +7888,6 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 <!-- /tableau -->
 
 <!-- p. 211 -->
-<!-- entete-page: PLR 2014 ANALYSE DES COÛTS Programme n° 131 Création 211 -->
 
 <!-- tableau id=p211-t155 pages=211 -->
 - **Titre** : TABLEAU DE SYNTHÈSE DES RÉSULTATS
@@ -8131,7 +7923,6 @@ Au titre des déversements extérieurs, le programme 131 reçoit :
 - 0,97 M€ du programme 333 « Moyens mutualisés des administrations déconcentrées ». Les crédits déversés du programme 333 proviennent exclusivement du Titre 3 de fonctionnement courant de l’occupant, c'est-à-dire, les loyers privés et les autres dépenses liées aux bâtiments, telles que les fluides (eau, électricité, gaz, fuel de chauffage, etc.), les contrats de maintenance, les travaux de l'occupant, les impôts et taxes, la quote-part de cité administrative, etc… Ces crédits mis à disposition du ministère de la culture et de la communication représentent les charges dites « de l’occupant ». Les crédits du programme 333 sont donc reversés sur les programmes sur lesquels émargent les Directions régionales des affaires culturelles (DRAC), et ce, au prorata des effectifs d’administration déconcentrée du ministère.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Création Programme n° 131 ANALYSE DES COÛTS PLR 2014 -->
 
 La variation des dépenses du programme 131 « Création » après ventilation (+9,6 %) est en légère baisse par rapport celles des crédits après ventilation en PLF 2014 (+10,3 %) et à celle de la LFI 2014 (+10,3 %). Après retraitement de l’impact d’une erreur technique de paramétrage dans Chorus, les dépenses indirectes en comptabilité d’analyse des coûts (déversements entre programmes) sont stables entre le RAP 2013 et le RAP de 2014.
 
@@ -8161,7 +7952,6 @@ L’augmentation des charges à payer entre 2013 et 2014 représente en net 2,49
 Les dépenses directes sont supérieures de 22,14 M€ aux coûts directs. Cela s’explique en partie par des dépenses d’investissement importantes (37,67 M€) qui n’entrent pas dans le montant des coûts directs d’une politique publique. Cela signifie que l’État a correctement entretenu son patrimoine et qu’une part conséquente du programme « Création » (21 %) est consacrée à des dépenses d’avenir.
 
 <!-- p. 213 -->
-<!-- entete-page: PROGRAMME 224 -->
 
 # Transmission des savoirs et démocratisation de la culture
 
@@ -8181,7 +7971,6 @@ Les dépenses directes sont supérieures de 22,14 M€ aux coûts directs. Cela 
 <!-- /sommaire -->
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Transmission des savoirs et démocratisation de la culture Programme n° 224 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -8216,7 +8005,6 @@ Quant à l’attractivité, elle passe notamment par des mesures de modernisatio
 [^5]: 5 Loi n° 2013-660 du 22 juillet 2013 relative à l'enseignement supérieur et à la recherche.
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2014 Transmission des savoirs et démocratisation de la culture RAPPORT ANNUEL DE PERFORMANCES Programme n° 224 215 -->
 
 Dans le même souci de modernisation et de démocratie, le ministère est en train de constituer une commission consultative, à la fois un “parlement” des écoles et organismes de recherche, un lieu d’échange et de dialogue avec les professionnels et les autres acteurs de formation et de recherche et une instance opérationnelle instruisant les questions sectorielles.
 
@@ -8249,7 +8037,6 @@ Le plan de lutte contre la pauvreté et pour l'inclusion sociale lancé en 2013,
 [^7]: 7 Circulaire interministérielle n°2013-073 du 3 mai 2013
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Transmission des savoirs et démocratisation de la culture Programme n° 224 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 Elle se décline également via le soutien à la numérisation des contenus culturels et au développement d'une politique numérique fondée sur les usages. L'objectif est, tout en poursuivant le développement de l'offre de ressources culturelles numériques, d’en favoriser les usages et la réutilisation libre et ouverte. Cette politique initiée à l'occasion de l'Automne numérique 2013 s'articule autour de trois axes principaux d'intervention :
 
@@ -8280,7 +8067,6 @@ En termes d’organisation, un diagnostic mené au 1 er semestre 2014 a permis d
 En termes de système d’information, la deuxième année d'exécution de son schéma directeur SI 2013-2015 a permis de mettre en production plusieurs projets lancés en 2013 dont les principaux sont le déploiement de la « carte agent », la mise en place d’un plan de reprise d’activité (PRA) une nouvelle base de données statistiques pour le ministère de la culture et de la communication et la refonte du site « 10 mois 10 mots ». D’autres projets plus techniques peuvent également être cités : la simplification de l'exploitation du système d'information archivistique, l’étude sur les systèmes d'information des centres de documentation et de bibliothèques, le traitement de l'information géoréférencée, la Plateforme d'échange des données ou la convergence technique entre les sites Culture.fr et CultureCommunication.gouv.fr.
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2014 Transmission des savoirs et démocratisation de la culture RAPPORT ANNUEL DE PERFORMANCES Programme n° 224 217 -->
 
 Une refonte de l'infrastructure téléphonique a également été engagée en 2014 et le projet de schéma directeur correspondant a commencé à être déployé à partir de février 2015.
 
@@ -8319,7 +8105,6 @@ Les actions du MCC porteront particulièrement sur l’optimisation du maillage 
 - au renforcement des partenariats avec les services déconcentrés de la direction de l'administration pénitentiaire et de la direction de la protection judiciaire de la jeunesse.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Transmission des savoirs et démocratisation de la culture Programme n° 224 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 Dans le cadre du déploiement de la parole citoyenne, un appel à projet sera lancé en 2015 afin de soutenir les médias citoyens de proximité. L’appel à projet permettra d’identifier les besoins et d’expérimenter la mise en place d’un fonds de soutien pérenne.
 
@@ -8364,7 +8149,6 @@ Le ministère sera également fortement mobilisé sur la réforme de l’adminis
 #### INDICATEUR 3.6 Indicateur transversal d'efficience de la fonction achats
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2014 Transmission des savoirs et démocratisation de la culture OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 224 219 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -8416,7 +8200,6 @@ Sources des données : enquête ESC menée par le ministère en décembre 2014-j
 La 7e édition de l’enquête d’insertion des Diplômés de l'Enseignement Supérieur Culture 3 ans après l’obtention du diplôme (DESC 7) concerne les diplômés de 2011, soit 4 845 diplômés recensés par les 84 établissements participant à l'enquête. Le taux de réponse de 60 % est suffisamment représentatif pour garantir la fiabilité des résultats de l’enquête.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Transmission des savoirs et démocratisation de la culture Programme n° 224 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Le taux d'insertion dans le champ du diplôme (indicateur 1.1.4) est en légère hausse passant de 80,3 % en 2013 à 81 % en 2014 et dépasse le niveau de la prévision du PAP 2014. Le taux d'activité professionnelle global (dans le champ ou hors champ du diplôme) se maintient à un niveau élevé (86 % en 2014).
 
@@ -8451,7 +8234,6 @@ NB1 : il s’agit d’actions d’éducation artistique et culturelle menées pa
 NB2 : l’augmentation d’1/2 point du résultat de l’indicateur revient à faire bénéficier d’actions d’éducation artistique et culturelle près de 55 000 enfants supplémentaires. Le ratio affiché prend en compte au numérateur le nombre de bénéficiaires de ces dispositifs. Le dénominateur décompte le nombre d'enfants et de jeunes scolarisés, dans le primaire et le secondaire, dans les établissements scolaires publics et privés en France.
 
 <!-- p. 221 -->
-<!-- entete-page: PLR 2014 Transmission des savoirs et démocratisation de la culture OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 224 221 -->
 
 Sources des données : l’outil de collecte et d’analyse ministériel OPUS permet de centraliser les informations des DRAC. En 2014, seule la DAC Réunion n’a pas été en mesure de renseigner les indicateurs relatifs à l’EAC. Le panel de renseignement des indicateurs d’EAC est donc plus complet en 2014 qu’il ne l’était en 2013 et 2012. Les données relatives au nombre d’enfants scolarisés dans les différentes régions sont issues des informations fournies aux DRAC par le ministère de l’Éducation nationale.
 
@@ -8492,7 +8274,6 @@ Commentaires techniques
 Périmètre : Lors du PLF 2014, l’indicateur a été modifié, désormais le programme se concentre sur les établissements qui dépendent de son périmètre, les établissements d’enseignement supérieur sous tutelle culture.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Transmission des savoirs et démocratisation de la culture Programme n° 224 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Mode de calcul : 1ère ligne : on rapporte le nombre d’établissements d’enseignement supérieur en conformité avec la loi de 1975 sur les personnes à mobilité réduite (PMR) au nombre total d’établissements d’enseignement supérieur dépendant du programme 224. Cette conformité dépend de la date de rénovation des écoles, les écoles ayant été rénovées après l’entrée en vigueur de la loi ont ainsi été mises en conformité. 2e ligne : on rapporte le nombre d’établissements d’enseignement supérieur en conformité avec la loi de 2005 relative à l’accessibilité des personnes en situation de handicap (PMR, handicap auditif, visuel…) au nombre total d’établissements d’enseignement supérieur dépendant du programme 224. Ce chiffre est donné pour information et n’est donc pas assorti de prévision. 3e ligne : on rapporte le nombre d’établissements d’enseignement supérieur ayant entamé des travaux de mise en conformité au nombre total d’établissements d’enseignement supérieur non encore accessibles selon la loi de 2005 et dépendant du programme 224. Ce chiffre est donné pour information et n’est donc pas assorti de prévision. Sources des données : directions générales en charge de la tutelle des établissements d’enseignement supérieur
 
@@ -8509,7 +8290,6 @@ En termes d’accessibilité, le ministère poursuit ses efforts et les oriente,
 8Loi n° 2005-102 du 11 février 2005 pour l'égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées
 
 <!-- p. 223 -->
-<!-- entete-page: PLR 2014 Transmission des savoirs et démocratisation de la culture OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 224 223 -->
 
 #### OBJECTIF N° 3 Optimiser l'utilisation des crédits dédiés aux fonctions soutien
 
@@ -8554,7 +8334,6 @@ Sont comptabilisés comme “affectés à la gestion des ressources humaines” 
 <!-- /tableau -->
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Transmission des savoirs et démocratisation de la culture Programme n° 224 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Commentaires techniques
 
@@ -8614,7 +8393,6 @@ Commentaires techniques
 Périmètre : Bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987 par rapport aux effectifs sous plafond d'emplois du ministère. Mode de calcul : Le taux d'emploi correspond au calcul suivant : (Bénéficiaires de l'obligation d'emploi au 1er janvier de l’année écoulée + nombre d'unités déductibles) / effectif total x 100 Source des données : Service des ressources humaines. NB : le résultat de cet indicateur est affiné au cours du 1er trimestre de chaque année pour transmission définitive fin mai au FIPHFP.
 
 <!-- p. 225 -->
-<!-- entete-page: PLR 2014 Transmission des savoirs et démocratisation de la culture OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 224 225 -->
 
 #### INDICATEUR 3.6 transversal Indicateur transversal d'efficience de la fonction achats
 
@@ -8643,7 +8421,6 @@ Co ût des fonctions de soutien par ETP (indicateur 3.1) Le coût moyen des fonc
 9Le calcul de l’indicateur se base sur le coût moyen sortie prévu en PLF, les données de réalisation étant connu postérieurement à la rédaction du volet performance du RAP.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Transmission des savoirs et démocratisation de la culture Programme n° 224 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Efficience de la fonction ressources humaines (indicateur 3.2) Entre 2013 et 2014, le nombre des effectifs gérés a augmenté notamment suite à la titularisation d'agents contractuels dans le cadre de la loi dite « Sauvadet », passant à 11 824 personnes physiques. Les titularisations « Sauvadet » se poursuivant en 2015, 2016 et 2017, le ratio sera amené à diminuer ou tout au moins à se stabiliser autour de la valeur 2014. On note que le nombre de gestionnaires est stabilisé par rapport aux années antérieures (374,07 ETPT).
 
@@ -8656,7 +8433,6 @@ Part des bénéficiaires de l’obligation d’emploi de personnes handicapées 
 Efficience de la fonction achats (indicateur 3.6) Le calcul de cet indicateur dépend du nombre et du coût des marchés passés dans l’année. Or, les marchés les plus coûteux sont souvent pluriannuels (principalement quadriennaux). Aucun de ces marchés pluriannuels d’envergure n’a été renouvelé en 2014. L’année 2014 a été marquée par un nombre important de marchés passés mais très peu concernaient des marchés à gros budget (systèmes d’information, dépenses liées à la communication, à la maintenance immobilière,etc.). Ainsi, le résultat 2014 est en dessous de la prévision, laquelle avait été faussée par une estimation erronée, établie sur la base des résultats antérieurs, des marchés à passer dans l’année. Pourtant de réels progrès ont été opérés : le nombre de marchés ayant fait l’objet d’une démarche de performance achat mesurée est en forte hausse (101 en 2014 contre 59 en 2013) et les gains d’achats obtenus sont en très forte progression (18 % en 2014 contre 7 % en 2013).
 
 <!-- p. 227 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Transmission des savoirs et démocratisation de la culture Programme n° 224 227 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -8707,7 +8483,6 @@ Efficience de la fonction achats (indicateur 3.6) Le calcul de cet indicateur d�
 <!-- /tableau -->
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Transmission des savoirs et démocratisation de la culture Programme n° 224 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 #### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -8750,7 +8525,6 @@ Efficience de la fonction achats (indicateur 3.6) Le calcul de cet indicateur d�
 <!-- /tableau -->
 
 <!-- p. 229 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Transmission des savoirs et démocratisation de la culture Programme n° 224 229 -->
 
 <!-- tableau id=p229-t237 pages=229 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -8793,7 +8567,6 @@ Efficience de la fonction achats (indicateur 3.6) Le calcul de cet indicateur d�
 <!-- /tableau -->
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Transmission des savoirs et démocratisation de la culture Programme n° 224 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -8835,7 +8608,6 @@ Efficience de la fonction achats (indicateur 3.6) Le calcul de cet indicateur d�
 <!-- /tableau -->
 
 <!-- p. 231 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Transmission des savoirs et démocratisation de la culture Programme n° 224 231 -->
 
 <!-- tableau id=p231-t138 pages=231 -->
 - **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -8893,7 +8665,6 @@ Efficience de la fonction achats (indicateur 3.6) Le calcul de cet indicateur d�
 <!-- /tableau -->
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Transmission des savoirs et démocratisation de la culture Programme n° 224 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p232-t150 pages=232 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -8904,7 +8675,6 @@ Efficience de la fonction achats (indicateur 3.6) Le calcul de cet indicateur d�
 <!-- /tableau -->
 
 <!-- p. 233 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Transmission des savoirs et démocratisation de la culture Programme n° 224 233 -->
 
 #### ÉVALUATION DES DÉPENSES FISCALES10
 
@@ -8931,7 +8701,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^11]: 11 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2014 ou 2013) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -8980,7 +8749,6 @@ En titre 2, les crédits s’élèvent à 658 087 228 € dont:
 Hors titre 2, les crédits s’élèvent à 423 102 425 € en AE et 431 243 917 € en CP.
 
 <!-- p. 235 -->
-<!-- entete-page: PLR 2014 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 235 -->
 
 L’amendement n°508 adopté par l’Assemblée nationale le 13 décembre 2013 procède par ailleurs aux modifications de crédits suivantes :
 
@@ -9005,7 +8773,6 @@ Le décret n° 2014-1469 du 9 décembre 2014 portant transfert de crédits consi
 Le décret n° 2014-1471 du 9 décembre 2014 portant transfert de crédits correspond au remboursement par le ministère chargé de la ville des agents mis à disposition par d’autres ministères, pour la mise en œuvre de la politique de la ville, dans le cadre du dispositif des délégués du préfet. Ce transfert du programme 147 « Politique de la ville » de la mission « Égalité des territoires, logement et ville » à destination du programme 224 s’est élevé sur crédits de titre 2 à 60 000 € en AE=CP.
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Le décret n° 2014-1473 du 9 décembre 2014 portant transfert de crédits du programme 126 vers le programme 224 permet de financer l’intervention de l’Opérateur du patrimoine et des projets immobiliers de la culture (OPPIC) en faveur des locaux du Conseil économique, social et environnemental pour un montant de 25 000 € en AE=CP hors titre 2.
 
@@ -9022,7 +8789,6 @@ L'arrêté n° BUDB1405071A du 27 mars 2014portant report de crédits s'est trad
 L'arrêté n° BUDB1405133A du 27 mars 2014 portant report de crédits a par ailleurs ouvert des crédits de fonds de concours pour un montant de 2 758 703 € en AE et en CP, dont 332 € sur titre 2.
 
 <!-- p. 237 -->
-<!-- entete-page: PLR 2014 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 237 -->
 
 #### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -9053,7 +8819,6 @@ L'arrêté n° BUDB1405133A du 27 mars 2014 portant report de crédits a par ail
 <!-- /tableau -->
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p238-t150 pages=238 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -9095,7 +8860,6 @@ Aucun mouvement de fongibilité asymétrique n’a été réalisé en gestion 20
 <!-- /tableau -->
 
 <!-- p. 239 -->
-<!-- entete-page: PLR 2014 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 239 -->
 
 <!-- tableau id=p239-t148 pages=239 -->
 - **Titre** : DÉPENSES DE PERSONNEL
@@ -9150,7 +8914,6 @@ L’impact du schéma d’emplois 2014 par catégorie d’emplois est de -55 ETP
 <!-- /tableau -->
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Le schéma d'emplois du ministère de la culture et de la communication était de -15 ETP en LFI 2013 et de -83 ETP en LFI 2014, soit un objectif de réduction d’emplois de 98 ETP sur ces deux exercices. En accord avec la direction du budget, le ministère de la culture et de la communication a choisi de lisser cet effort de réduction d’emplois, avec un schéma d’emplois pour 2013 porté à -55 ETP et un schéma d’emplois pour 2014 ramené à -43 ETP, dans le respect de l’objectif global de 98 suppressions en deux ans
 
@@ -9183,7 +8946,6 @@ Sont comptabilisés dans la catégorie « autres » les emplois affectés au mus
 Entre 2013 et 2014, les effectifs de l’administration centrale ont connu une diminution (1783 ETPT en 2014 contre 1808 ETPT en 2013) tandis que les effectifs des services régionaux sont restés stables (2 393 ETPT en 2014 et 2396 ETPT en 2013) et que les effectifs dans les opérateurs ont progressé (4 451 ETPT en 2014 contre 4385 ETPT en 2013).
 
 <!-- p. 241 -->
-<!-- entete-page: PLR 2014 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 241 -->
 
 <!-- tableau id=p241-t162 pages=241 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -9228,7 +8990,6 @@ La vacance d’emplois brute correspond à 99 ETPT (0,9 % du plafond d’emplois
 <!-- /tableau -->
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Partant d’une exécution 2013 d’un montant de 454,033 M€, le socle d’exécution de l’année 2014 s’élevait à 456,874 M€ après réalisation de divers retraitements concernant :
 
@@ -9274,7 +9035,6 @@ Les autres variations de dépenses entre 2013 et 2014 ont notamment porté sur :
 Les coûts d’entrée et de sortie prévisionnels figurant dans le projet annuel de performance pour 2014 avaient été définis au vu des coûts constatés en 2013. Les coûts d’entrée constatés en 2014 se sont avérés supérieurs à la prévision dans les deux filières d’emplois administrative et scientifique. Ils sont au contraire légèrement inférieurs à la prévision dans la filière technique et d’enseignement en raison d’un nombre important de primo-recrutements. Les coûts de sortie se révèlent inférieurs aux prévisions, sauf dans la filière d’accueil, de surveillance et magasinage.
 
 <!-- p. 243 -->
-<!-- entete-page: PLR 2014 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 243 -->
 
 <!-- tableau id=p243-t135 pages=243 -->
 - **Titre** : PRINCIPALES MESURES CATÉGORIELLES
@@ -9307,7 +9067,6 @@ En outre, avec l’accord de la direction du budget, la modification à compter 
 Le taux de glissement-vieillesse technicité (GVT) positif s’est élevé à 1,80 % en 2014 contre 1,79 % prévu en LFI 2014 (taux moyen ministériel incluant agents titulaires et agents non titulaires).
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p244-t138 pages=244 -->
 - **Titre** : CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
@@ -9359,7 +9118,6 @@ La ligne « autres » se décompose de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 245 -->
-<!-- entete-page: PLR 2014 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 245 -->
 
 Les crédits exécutés au titre des CPER sur le programme 224 portent sur les opérations suivantes :
 
@@ -9444,10 +9202,8 @@ Les crédits exécutés au titre des CPER sur le programme 224 portent sur les o
 <!-- /tableau -->
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- p. 247 -->
-<!-- entete-page: PLR 2014 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 247 -->
 
 <!-- tableau id=p247-t161 pages=247 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -9483,7 +9239,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -9516,7 +9271,6 @@ Les restes à payer sur les crédits gérés en DRAC, majoritairement concentré
 - sur l’action 2, la construction du centre européen du judaïsme (1,55 M€), la construction d'un espace de diffusion de spectacles à Rambouillet (0,82 M€), ou encore les travaux d'agrandissement du bâtiment Hélios de la «Maison des enfants d’Izieu» (0,63 M€).
 
 <!-- p. 249 -->
-<!-- entete-page: PLR 2014 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 249 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -9557,7 +9311,6 @@ Les frais de gestion du CNOUS sont programmés sur l’activité « bourse » : 
 Les divers marchés en lien avec l’enseignement supérieur Culture (ESC) correspondent aux opérations suivantes : marché d’étude avec l’Institut de recherche sur l’éducation (IREDU) sur les motivations des étudiants en écoles d’art, marché biblire, marché sur le système de gestion des bibliothèques des ENSA.
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 #### Subventions pour charges de service public : 132,19 M€ en AE et 132,39 M€ en CP
 
@@ -9599,7 +9352,6 @@ L’exécution des subventions pour charges de service public par établissement
 [^12]: 12 Loi n°2012-347 du 12 mars 2012 relative à l'accès à l'emploi titulaire et à l'amélioration des conditions d'emploi des agents contractuels dans la fonction publique, à la lutte contre les discriminations et portant diverses dispositions relatives à la fonction publique.
 
 <!-- p. 251 -->
-<!-- entete-page: PLR 2014 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 251 -->
 
 <!-- tableau id=p251-t138 pages=251 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -9625,7 +9377,6 @@ Ces crédits ont été redéployés vers les dépenses d’opérations financiè
 Ces dépenses se décomposent donc de la manière suivante :
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 #### Écoles d’architecture : 0,60 M€ en AE et 7,44 M€ en CP dont 0,58 M€ en AE et 7,28 M€ en CP sur le titre 5
 
@@ -9653,7 +9404,6 @@ Par ailleurs, le ministère a poursuivi, pour un montant de 0,3 M€ en AE = CP,
 Ces opérations sont détaillées ci-dessous :
 
 <!-- p. 253 -->
-<!-- entete-page: PLR 2014 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 253 -->
 
 <!-- tableau id=p253-t116 pages=253 -->
 | En M€ › Ecoles d'art | LFI › AE | LFI › CP | Exécution › AE | Exécution › CP |
@@ -9694,7 +9444,6 @@ Comme évoqué supra, cela s’explique par :
 Ces crédits sont destinés aux travaux de mise en accessibilité des établissements publics d’enseignement supérieur sous tutelle du ministère de la culture et de la communication aux personnes en situation de handicap. Ces crédits ont principalement permis de poursuivre des travaux de mise en accessibilité sur l’ENSA de Lyon (1 M€ en AE=CP), sur l’école nationale supérieure d’architecture Paris Malaquais (0,8 M€ en AE=CP), sur l’ENSA de Rennes (0,3 M€ en AE), sur l’école d’art de Limoges (0,1 M€ en AE et 0,5 M€ en CP), sur l’école d’art de Dijon (0,2 M€ en CP).
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p254-t150 pages=254 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -9738,7 +9487,6 @@ Ces crédits permettent également de financer un fonds national d’aides d’u
 Depuis 2011, le ministère de la culture et de la communication a mis en place, à la demande du Médiateur de la République, une aide au mérite pour les bacheliers obtenant une mention très bien. En 2014, cette aide qui concerne désormais quatre promotions d’étudiants a touché un nombre d’élèves supérieur à celui estimé en PLF.
 
 <!-- p. 255 -->
-<!-- entete-page: PLR 2014 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 255 -->
 
 <!-- tableau id=p255-t152 pages=255 -->
 - **Titre** : B/ Dépenses d’intervention hors bourses : transferts aux entreprises, aux collectivités territoriales et aux autres collectivités territoriales (41,98 M€ en AE et 45,56 M€ en CP)
@@ -9783,7 +9531,6 @@ La consommation s’élève à 15,7 M€ pour une prévision en LFI de 16 M€. 
 Le réseau des écoles supérieures d’art comprend quarante-cinq établissements : dix écoles nationales sous tutelle (voir supra catégorie 32 « dépenses de fonctionnement - SCSP ») et trente-cinq écoles territoriales placées sous le contrôle pédagogique du ministère de la culture et de la communication (31 établissements publics de coopération culturelle (EPCC), 1 établissement public local, 2 écoles en régie municipale et 1 association : Le Fresnoy, Studio national des arts contemporains). Le ministère contribue entre 10 % et 15 % au fonctionnement des écoles territoriales qui forment des créateurs, designers et artistes plasticiens dans le cadre de cursus sanctionnés par des diplômes nationaux.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Au sein du réseau des trente-cinq écoles supérieures d'art territoriales, le Fresnoy, Studio national des arts contemporains, au statut associatif, et l'École européenne supérieure de l’image (EESI) d’Angoulême-Poitiers, au statut d’EPCC, reçoivent chacun une dotation de 2 M€ en AE=CP.
 
@@ -9810,7 +9557,6 @@ Dans le domaine de la musique, l’Orchestre français des jeunes (OJF) (0,6 M�
 Les crédits restants sont destinés à la formation continue des architectes, aux arts plastiques et à des actions transversales telles que la formation de demandeurs d’emplois ou de jeunes sortant du dispositif d’emploi jeune ainsi que des créations d’emplois de formateurs. Le soutien à ces dernières actions passe par des moyens apportés à des structures comme le Fonds de coopération de la jeunesse et de l’éducation populaire (FONJEP), le Centre national pour l’aménagement des structures des exploitations agricoles (CNASEA) et l’association Organisation pour les projets alternatifs des entreprises (OPALE).
 
 <!-- p. 257 -->
-<!-- entete-page: PLR 2014 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 257 -->
 
 #### Crédits d’intervention en investissement : 1,24 M€ en AE et 1,54 M€ en CP (crédits déconcentrés uniquement)
 
@@ -9859,7 +9605,6 @@ L’exécution est supérieure de 3 M€ en AE et 3,2 M€ en CP par rapport à 
 Le détail par opérateur est présenté dans la partie opérateurs du présent document.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p258-t162 pages=258 -->
 - **Titre** : ACTION N° 02 Soutien à la démocratisation et à l'éducation artistique et culturelle
@@ -9903,7 +9648,6 @@ La partie opérateurs du RAP détaille la justification au premier euro des cré
 <!-- /tableau -->
 
 <!-- p. 259 -->
-<!-- entete-page: PLR 2014 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 259 -->
 
 <!-- tableau id=p259-t152 pages=259 -->
 - **Titre** : Les dépenses d’intervention s’élèvent à 71,31 M€ en AE et 71,87 M€ en CP, dont 70,34 M€ en AE et 70,84 M€ en CP en fonctionnement et 0,97 M€ en AE et 1 M€ en CP en investissement.
@@ -9936,7 +9680,6 @@ Ces crédits comprennent les dépenses d’intervention à hauteur de 70,34 M€
 14 Le décret n° 2014-1487 du 10 décembre 2014 portant virement de crédits à destination du programme 131 « Création » et 175 « Patrimoines »
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p260-t139 pages=260 -->
 - **Titre** : Ces dépenses se décomposent de la manière suivante :
@@ -9988,7 +9731,6 @@ En 2014, le plan pluriannuel d’éducation artistique et culturelle (plan EAC) 
 - le renforcement des actions d’EAC pour les jeunes en situation spécifique (dans les champs suivants : justice, handicap, santé, ville, etc.). Ces actions ont été menées en articulation avec les dispositifs existants.
 
 <!-- p. 261 -->
-<!-- entete-page: PLR 2014 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 261 -->
 
 Les actions menées par les DRAC dans le cadre de l’EAC, au-delà du plan EAC, se répartissent entre les dispositifs partenariaux, les projets fédérateurs, les actions d’éducation à l’image, les actions de formation et documentation (soutien aux pôles de ressources pour l'éducation artistique et culturelle – PREAC – notamment) et les programmes de sensibilisation.
 
@@ -10005,7 +9747,6 @@ Enfin, des programmes de sensibilisation (2,46 M€ en AE = CP) sont également 
 #### Nombre d’enfants bénéficiaires d’actions d’éducation artistique et culturelle (sources : OPUS, mars 2015) par rapport au montant de l’action d’éducation artistique et culturelle :
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p262-t113 pages=262 -->
 |  | 2014 |
@@ -10047,7 +9788,6 @@ Ces dispositifs gérés en central et par les DRAC concernent les personnes en s
 Ces opérations peuvent s’intégrer dans des dispositifs interministériels cadrés par des conventions nationales telles que culture/justice, culture/santé ou culture/handicap, et peuvent ensuite se décliner en conventions régionales entre les DRAC et les agences régionales de santé (ARS) ou, les directions interrégionales de la protection judiciaire de la jeunesse (PJJ).
 
 <!-- p. 263 -->
-<!-- entete-page: PLR 2014 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 263 -->
 
 #### Les services déconcentrés (5,68 M€) soutiennent des projets de différentes natures en direction des publics spécifiques
 
@@ -10072,7 +9812,6 @@ Au niveau central, l'engagement s'élève à 0,71 M€, qui permettent de financ
 - pour les personnes en grande difficulté sociale, une aide de 0,3 M€ est apportée aux actions culturelles impulsées au niveau national par ATD Quart-Monde, le secours populaire, la fondation Abbé Pierre. Ces associations, comme les fédérations d’éducation populaire, sont également soutenues par le biais de postes du fonds de coopération de la jeunesse et de l’éducation populaire (FONJEP) afin de structurer les réseaux grâce à l’action de référents culture intervenant à plein temps sur cette thématique.
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Enfin, les crédits centraux (0,25 M€) ont permis dans les domaines de la lutte contre l’exclusion d'organiser conjointement des séminaires de formation notamment en direction des enseignants de l'enseignement agricole et d'éditer chaque année un numéro spécial de la revue partagée « champs culturels ».
 
@@ -10101,7 +9840,6 @@ Les crédits relatifs à l’aménagement du territoire sont destinés à rééq
 Les 6,85 M€ en AE et les 6,83 M€ en CP exécutés en action 2 au titre de la réserve parlementaire incluent la totalité des crédits destinés à la réserve parlementaire sur le programme 224, soit 6,93 M€ en AE=CP, ce qui explique la sur-exécution constatée par rapport au montant de la réserve parlementaire en LFI 2014 sur l’action 2 (6,80 M€ en AE=CP). Les crédits non consommés ont été demandés en reports sur l’exercice 2015 pour assurer le traitement des dossiers qui n’ont pas pu être traités en fin d’année 2014.
 
 <!-- p. 265 -->
-<!-- entete-page: PLR 2014 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 265 -->
 
 #### - Crédits d’intervention en investissement : 0,97 M€ en AE et 1 M€ en CP
 
@@ -10146,7 +9884,6 @@ En 2014, une délégation en gestion sur dotation en fonds propres a été réal
 15 La loi n° 2014-891 du 8 août 2014 de finances rectificative pour 2014
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 - le décret16 du 10 décembre 2014 portant virement de crédits à destination du programme 131 « Création » et 175 « Patrimoines » visait à assurer le financement de la préservation des polyphonies corses, inscrites depuis 2008 sur la liste de sauvegarde de l’UNESCO, à régulariser le montant des crédits de fonctionnement du musée Adrien Dubouché, dans le cadre de son rattachement à la Cité de la céramique - Sèvres et Limoges, et à financer par auto-assurance une partie des besoins relatifs aux travaux de la Philharmonie de Paris ainsi qu’à l’Institut national de recherches archéologiques préventives. Ce décret s’est traduit par un virement à hauteur de 17 157 050 € en AE et 18 167 758 € en CP hors titre 2.
 
@@ -10190,7 +9927,6 @@ En 2014, 5,7 M€ en AE et 5,5 M€ en CP ont été dépensés au titre de l’a
 16 Le décret n° 2014-1487 du 10 décembre 2014portant virement de crédits à destination du programme 131 « Création » et 175 « Patrimoines »
 
 <!-- p. 267 -->
-<!-- entete-page: PLR 2014 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 267 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -10227,7 +9963,6 @@ Les dépenses d’intervention se décomposent de la manière suivante :
 17La loi n° 2014-891 du 8 août 2014 de finances rectificative pour 2014
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p268-t114 pages=268 -->
 | En M€ | Crédits centraux › LFI › AE | Crédits centraux › LFI › CP | Crédits centraux › Exécution › AE | Crédits centraux › Exécution › CP | Crédits déconcentrés › LFI › AE | Crédits déconcentrés › LFI › CP | Crédits déconcentrés › Exécution › AE | Crédits déconcentrés › Exécution › CP | TOTAL › LFI › AE | TOTAL › LFI › CP | TOTAL › Exécution › AE | TOTAL › Exécution › CP |
@@ -10255,7 +9990,6 @@ Le soutien aux industries culturelles françaises à l’étranger s’opère no
 Diffusion des cultures étrangères en France et accueil des professionnels de la culture et des artistes étrangers en France (2,9 M€ en AE et 2,7 M€ en CP) Au titre de la diffusion des cultures étrangères en France, les principaux bénéficiaires du soutien du ministère sont l’Institut français à hauteur de 1,1 M€ et la Maison des cultures du monde (MCM) à hauteur de 0,6 M€ en 2014. L’Institut français est un établissement public placé sous tutelle du ministère des affaires étrangères et européennes mais dont les orientations sont définies conjointement par le ministère des affaires étrangères et européennes et le ministère de la culture et de la communication. Le soutien apporté par le ministère de la culture et de la communication correspond essentiellement à la participation aux saisons et aux années mettant à l’honneur des cultures étrangères en France. En 2014, la saison vietnamienne en France (de janvier à septembre 2014) a fait suite à la saison française au Vietnam et a été l’occasion de célébrer le 40ᵉ anniversaire de l’établissement de relations diplomatiques entre les deux pays. On citera également les nombreux événements et projets (plus de 400 événements) réalisés pour célébrer le 50ᵉ anniversaire de l’établissement de relations diplomatiques entre la France et la Chine tout au long de l’année 2014.
 
 <!-- p. 269 -->
-<!-- entete-page: PLR 2014 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 269 -->
 
 La MCM est l’association référente en France en matière de patrimoine culturel immatériel. La subvention du ministère à cette structure permet principalement de soutenir le Festival de l’Imaginaire dans le cadre duquel sont invités des créateurs dans les domaines de la musique, de la danse, du théâtre et des performances. Par ailleurs, la mise en œuvre des politiques de diffusion des cultures étrangères en France est également assurée par l’Office national de la diffusion artistique (ONDA) notamment au niveau européen. La participation du programme 224 « Transmission des savoirs et démocratisation de la culture » pour l’ONDA s’élève à 0,23 M€ en 2014 (le principal contributeur de l’ONDA au ministère de la culture est le programme 131 « Création »). Au titre de l’accueil des professionnels de la culture et des artistes étrangers en France, le ministère s’attache à financer des structures et des projets permettant de nouer des liens durables avec les artistes et professionnels de la culture du monde entier et renforçant le rayonnement culturel international de la France. On peut ainsi citer, le financement du programme « Profession Culture » qui permet l’immersion d’artistes et professionnels de la culture dans des établissements publics sous tutelle du ministère (0,14 M€ en 2014).
 
@@ -10282,7 +10016,6 @@ En 2014, 653,1 M€ en AE=CP ont été exécutés au titre des dépenses de pers
 <!-- /tableau -->
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 #### Dépenses de fonctionnement autres que celles de personnel 74,95 M€ en AE et 71,60 M€ en CP
 
@@ -10320,7 +10053,6 @@ Affaires générales : 19,15 M€ en AE et 19,40 M€ en CP dont 9,56 M€ en AE
 Ces crédits comprennent en particulier les dépenses d’affranchissement et de courrier (1,3 M€), de mobilier – acquisition, restauration, transport – (0,8 M€), de véhicule – entretien, maintenance, location – (1,07 M€ en AE et 1,09 M€ en CP), de gestion et évacuation des déchets (0,99 M€ en AE et 0,11 M€ en CP), de prestation de nettoyage (2,67 M€ en AE et 2,48 M€ en CP), de reprographie, imprimerie, édition (1,22 M€ en AE et 1,05 M€ en CP), de location de salle (0,58 M€ en AE et 0,64 M€ en CP), de fourniture de bureau (0,47 M€), d’indemnités et frais de changement de résidence (0,22 M€), de prise en charge des déplacements (4,92 M€ en AE et 4,85 M€ en CP). La différence entre les AE et les CP s’explique par la réception tardive de certaines factures de l’exercice précédent.
 
 <!-- p. 271 -->
-<!-- entete-page: PLR 2014 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 271 -->
 
 #### Affaires juridiques : 0,84 M€ en AE et 0,85 M€ en CP
 
@@ -10359,7 +10091,6 @@ L’année 2014 a été marquée par l’organisation du forum « avenir de la c
 Ces dépenses recouvrent tant les études transversales menées par le département des études de la prospective et des statistiques (en 2014, on peut citer à ce titre une étude sur « les valeurs culturelles des français », « cultures des jeunes à l’ère de la globalisation », etc.) que celles menées par les différentes directions métiers du ministère. L’écart entre AE et CP s’explique par le caractère généralement pluriannuel des études.
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 #### Subvention pour charges de service public : 8,19 M€ en AE=CP
 
@@ -10395,7 +10126,6 @@ L’écart constaté entre la LFI et l’exécution s’explique par un mouvemen
 Ces dépenses s’expliquent par des erreurs comptables et ont été réimputées en dépenses de fonctionnement. Par ailleurs, les 10 000 € en AE=CP prévus en LFI 2014 au titre de la réserve parlementaire ont été exécutés sur l’action 2.
 
 <!-- p. 273 -->
-<!-- entete-page: PLR 2014 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 273 -->
 
 ## OPÉRATEURS
 
@@ -10468,7 +10198,6 @@ Ces dépenses s’expliquent par des erreurs comptables et ont été réimputée
 <!-- /tableau -->
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2014 -->
 
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2014 fait référence aux plafonds votés en Loi de finances initiale 2014 ou, le cas échéant, en Loi de finances rectificative 2014.
 
@@ -10486,7 +10215,6 @@ Conformément aux années précédentes, les emplois rémunérés sur le budget 
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2014 fait référence aux plafonds votés en Loi de finances initiale 2014 ou, le cas échéant, en Loi de finances rectificative 2014.
 
 <!-- p. 275 -->
-<!-- entete-page: PLR 2014 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 275 -->
 
 <!-- tableau id=p275-t164 pages=275 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -10508,7 +10236,6 @@ En complément du schéma d’emploi en financé sur titre 3 du ministère de la
 Les données de la LFI 2014 intègrent les emplois de la Cinémathèque française (213 ETPT) qui était rattachée au programme 334 de la mission « Médias et industries culturelles » jusqu’en 2013 (réalisation 2013 : 212 ETPT sous plafond, 4 ETPT hors plafond dont 4 contrats aidés). 10 ETPT sont mis à disposition par le ministère de l’écologie, du développement durable et de l’énergie dans les écoles nationales supérieures d’architecture. Ces mises à disposition porte l’effectif de ces écoles à 1632 ETPT en 2014.
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2014 -->
 
 #### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -10537,7 +10264,6 @@ Dans un souci de réduction des dépenses de fonctionnement, l’établissement 
 Outre la maîtrise des dépenses, l’objectif pour 2015 est de préparer les « acheteurs publics » que sont les différents départements de l’Académie à la modernisation et à la fiabilisation de la chaîne commande publique du fait de l’application du décret relatif à la gestion budgétaire et comptable publique (GBCP). Il s’agit d’internaliser, dans une version complètement repensée du progiciel AGE mais également dans les procédures internes, l’amont de la chaîne que constituent la commande et le service fait, afin de maîtriser en temps réel l’exécution budgétaire dans la diversité de ses composantes.
 
 <!-- p. 277 -->
-<!-- entete-page: PLR 2014 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 277 -->
 
 <!-- tableau id=p277-t144 pages=277 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -10587,7 +10313,6 @@ Le Centre national des arts du cirque est un établissement de formation supéri
 Il dispose par ailleurs d’un pôle Recherche et développement, d’ateliers de prototypage, d’un centre de ressources et de recherche et d’une unité de production audiovisuelle. Il accueille chaque année 2 promotions (18 élèves pour la 27ᵉ promotion et 17 élèves pour la 28ᵉ promotion) d’étudiants et accompagne dans le cadre de la CIP la professionnalisation des 16 étudiants sortants.
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2014 -->
 
 L’établissement poursuit dans le cadre de la convention de partenariat signée avec l’ENACR-CNAC le rapprochement pédagogique entre les deux établissements. Le CNAC a reçu cette année l’habilitation de délivrer le DNSP (Diplôme national supérieur professionnel) d’ « Artiste de cirque » qui clôture les 3 années de ce cycle de formation.
 
@@ -10626,7 +10351,6 @@ L'écart entre le niveau de subvention prévu en LFI 2014 et celui qui a été e
 - un mouvement de fongibilité lors du dégel de 73 k€ de la subvention de fonctionnement vers l’investissement.
 
 <!-- p. 279 -->
-<!-- entete-page: PLR 2014 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 279 -->
 
 <!-- tableau id=p279-t138 pages=279 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -10672,7 +10396,6 @@ Sur l’ensemble de l’année, la fréquentation totale s’élève à 376 114 
 Cette fréquentation en 2014 se traduit par des recettes salles de 917 k€, des recettes expositions de 1,6 M€ et un chiffre d’affaires librairie de 600 k€. Les ressources propres, hors mécénat, s’élèvent ainsi en 2014 à 3,8 M€ contre 4,9 M€ en 2013.
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2014 -->
 
 En 2014, les recettes de mécénat sont en hausse de 30 % par rapport à 2013 (+215 k€). Globalement, les recettes s’élèvent à 32,6 M€, soit une baisse de 3,5 % par rapport à 2013.
 
@@ -10711,7 +10434,6 @@ La Cinémathèque française est rattachée en 2014 au programme 224, mais n’e
 Au 31 décembre 2014,  les effectifs de la Cinémathèque française étaient composés de 240 collaborateurs dont 213 en CDI, 19 en CDD, 5 contrats de professionnalisation et 3 contrats d’apprentissage, soit 213 ETPT. Faute de données disponibles, la ventilation des ETPT entre les emplois sous plafond et les emplois hors plafond résulte d’une convention retenue par le ministère de la culture et de la communication.
 
 <!-- p. 281 -->
-<!-- entete-page: PLR 2014 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 281 -->
 
 #### CNC - Centre national du cinéma et de l'image animée
 
@@ -10745,7 +10467,6 @@ Sur le plan budgétaire, l’on enregistre plusieurs écarts significatifs entre
 Le CNC est principalement rattaché à l'action 2 du programme 224 « Soutien à la démocratisation culturelle et à l'éducation artistique et culturelle », mais a également reçu des crédits de l'action 6 « Action culturelle internationale ». Le fonctionnement courant du Centre est intégralement financé par un prélèvement forfaitaire sur le produit des taxes affectées et par des ressources propres de l’établissement.
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2014 -->
 
 Les crédits versés par l’État en gestion 2014 et repris dans le tableau ci-dessous correspondent à des aides ponctuelles notamment pour l’édition et la diffusion de l’audiovisuel. Elles sont comptabilisées en tant que ressources affectées dans le budget de l’établissement sur la ligne « autres subventions » ce qui explique l’écart entre le tableau de financement État et le budget de l’établissement.
 
@@ -10794,7 +10515,6 @@ En fonctionnement, les ressources de l'établissement proviennent à hauteur de 
 - En 2014, ces dotations ont représenté 42,2 % de l’ensemble des dépenses d’intervention de l’établissement.
 
 <!-- p. 283 -->
-<!-- entete-page: PLR 2014 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 283 -->
 
 #### DÉPENSES 2014 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -10840,7 +10560,6 @@ Au 31 décembre 2014,  les effectifs du CNC étaient composés de 458 ETP sous p
 Le CNSAD a pour mission principale de dispenser un enseignement spécialisé de l'art dramatique, au titre de la formation supérieure (premier cycle de formation du comédien, deuxième cycle de formation à la mise en scène et doctorat SACRe) et de la formation continue. Ses enseignements comprennent les connaissances théoriques et la maîtrise pratique nécessaires à l'exercice du métier de comédien. En 2014, le conservatoire a recruté 30 élèves sur concours qui ont intégré la première année du premier cycle.
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2014 -->
 
 À la suite de la nomination de Claire Lasne Darcueil par décret du Président de la République du 6 décembre 2013, l'année 2014 a eu pour objectif principal de mettre en œuvre sur les plans pédagogiques, financiers et fonctionnels le nouveau programme des enseignements développé, pour chacun des trois cycles, dans le projet de candidature de la directrice. Ce nouveau programme a pu être déployé à compter de la rentrée de septembre 2014 (épreuves du concours et programme d'enseignement). En 2014, le CNSAD a déposé une demande pour le renouvellement de son habilitation du DNSPC (diplôme national supérieur professionnel du comédien).
 
@@ -10880,7 +10599,6 @@ L'écart entre le niveau de subvention prévu en LFI 2014 et celui qui a été e
 - et enfin, le versement d’une subvention complémentaire en investissement de 120 k€ pour des travaux de rénovation d’un local.
 
 <!-- p. 285 -->
-<!-- entete-page: PLR 2014 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 285 -->
 
 Au titre de l'année 2014, une subvention de fonctionnement d'un montant de 7 778 € a été attribuée à l'établissement au titre du FNAUAC (fonds national d'aide d'urgence annuelle culture).
 
@@ -10916,7 +10634,6 @@ L’année 2014 a été marquée par la validation par le conseil pédagogique d
 Le conservatoire a signé en 2014, une convention de partenariat avec la société P3A (label pour la musique de chambre) dont l’objectif est d’associer les enjeux artistiques et de professionnalisation du Master de Musique de Chambre et del’Artist Diploma du conservatoire aux mises en situations professionnelles proposées dans le cadre de la manifestation la belle saison. Le CNSMDL a donc participé à plusieurs résidences assorties de concerts et de programmes d’actions pédagogiques, essentiellement à destination du jeune public.
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2014 -->
 
 De plus, le conservatoire a poursuivi ses collaborations avec les structures culturelles présentes sur le territoire Lyonnais(la Biennale de la Danse, la Biennale Musiques en scène, la Biennale d’Art contemporain, le Centre d'histoire de la Résistance et de la Déportation de Lyon, le Musée d’Art Contemporain de Lyon et le Musée des Beaux-Arts de Lyon).
 
@@ -10958,7 +10675,6 @@ L'écart entre le niveau de subvention prévu en LFI 2014 et celui qui a été e
 Les transferts correspondent à une subvention de 3 889 € attribuée au conservatoire pour ses dépenses de fonctionnement au titre du FNAUAC (fond national d’aide d’urgence culture).
 
 <!-- p. 287 -->
-<!-- entete-page: PLR 2014 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 287 -->
 
 #### COMPTE FINANCIER 2014 DE L’OPÉRATEUR
 
@@ -11015,7 +10731,6 @@ Les principales ressources propres de l'établissement se décomposent par aille
 Les autres subventions sont constituées essentiellement des recettes fléchées relatives aux conventions internationales (ERASMUS, mécénat musical société générale et projet ICSS).
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2014 -->
 
 #### DÉPENSES 2014 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -11055,7 +10770,6 @@ L’année 2014 a été marquée par la poursuite et le renforcement de la polit
 Le Conservatoire a mis en œuvre plusieurs actions en direction des publics scolaires qui s’insèrent dans le plan de l’éducation artistique et culturelle : ainsi l’organisation dans sa plus grande salle publique de deux représentations d’un concert symphonique interprété par l’Orchestre des élèves du Conservatoire et présenté par deux élèves de musicologie. Au total, ce sont 25 classes d’élèves en classe élémentaire et en collèges, principalement du XIXe arrondissement, soit environ 500 enfants, qui ont assisté à ces représentations. Il a, de plus, reçu 18 classes d’écoles élémentaires et de collèges, pour des répétitions d’orchestre, des cours (jazz, improvisation, orgue, violoncelle, chant) et des visites des parcs instrumentaux.
 
 <!-- p. 289 -->
-<!-- entete-page: PLR 2014 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 289 -->
 
 Au cours de l’exercice 2014, plus de 3 millions d’euros ont été dépensés en section d’investissement. Les chantiers de rénovation se sont poursuivis, avec notamment des travaux au niveau des espaces extérieurs, la réhabilitation de la médiathèque et la réhabilitation des bassins. De plus, le Conservatoire a dû remplacer certains instruments de musique (514 677 €) et une partie de son matériel (580 370 €).
 
@@ -11095,7 +10809,6 @@ L’écart entre le niveau de subvention prévu en LFI 2014 et celui qui a été
 - enfin 1 000 k€ en AE et 1 000 k€ en CP ont été versés, en avance sur 2015, au titre des opérations de sécurité et de mise aux normes du bâtiment.
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2014 -->
 
 #### COMPTE FINANCIER 2014 DE L’OPÉRATEUR
 
@@ -11156,7 +10869,6 @@ La diminution des recettes 2014 est la conséquence d’une baisse des recettes 
 Au final, le résultat bénéficiaire, en augmentant la capacité d’autofinancement, permet à l’établissement de financer la totalité des opérations d’investissement 2014 dont le montant s’élève à 3 013 514 € et d’avoir un apport au fonds de roulement de 78 396 €.
 
 <!-- p. 291 -->
-<!-- entete-page: PLR 2014 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 291 -->
 
 #### DÉPENSES 2014 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -11206,7 +10918,6 @@ L’année 2014 a par ailleurs été marquée par :
 - la réalisation d’importants travaux avec la rénovation intégrale de l’amphithéâtre principal de l’École et la création d’une nouvelle salle. Ces deux opérations ont été financées par prélèvement sur le fonds de roulement pour la première et par mécénat et prélèvement sur le fonds de roulement pour la seconde.
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2014 -->
 
 Le contrat de performance 2012-2014, approuvé le 23 mars 2012 par le conseil d’administration, prévoit trois axes stratégiques concernant respectivement l'enseignement et la recherche, la diffusion culturelle et la gestion de l'établissement.
 
@@ -11250,7 +10961,6 @@ L'écart entre les crédits votés en LFI 2014 et l'exécution 2014 sur le progr
 Le faible dépassement du hors plafond autorisé par le conseil d’administration (2,9 ETPT au lieu de 2,5 ETPT) s’explique par un appel à projet remporté par l’École du Louvre. 15 K€ ont été reçus pour rémunérer des collaborateurs recrutés en hors plafond et pouvoir ainsi assurer la bonne conduite du projet.
 
 <!-- p. 293 -->
-<!-- entete-page: PLR 2014 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 293 -->
 
 #### Ecoles d'architecture - Ecoles nationales supérieures d'architecture
 
@@ -11277,7 +10987,6 @@ L'année 2014 a été marquée, pour le réseau des écoles nationales supérieu
 Plusieurs changements de direction d'écoles sont intervenus au cours de l'année 2014 : à l’ENSA de Paris-Belleville le 2 février 2014, à l’ENSA de Clermont-Ferrand le 10 mars 2014, à l’ENSA de Bretagne le 24 juin 2014, à l’ENSA de Paris-Val-de-Seine le 22 août 2014, à l’ENSA de Montpellier le 1 er septembre 2014. Dans le cadre des suites de la concertation nationale sur l'enseignement supérieur et la recherche en architecture et de l'adoption de la loi n° 2013-660 du 22 juillet 2013 relative à l'enseignement supérieur et à la recherche, il est prévu que la relation entre l'administration centrale et les vingt écoles évolue. Cela prend la forme d'une lettre de mission signée par la ministre, adressée à chaque nouveau directeur nommé (la première lettre de mission pour l'ENSA de Montpellier a été signée le 29 décembre2014) et d'un contrat pluriannuel d'objectifs et de performance.
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2014 -->
 
 En 2014, les ENSA de Marne-La-Vallée, Versailles et l’ENSAP de Lille ont été soumises à une procédure d’évaluation de leur gouvernance qui a donné lieu à trois rapports publiés. Les sections « recherche » de ces mêmes écoles, ainsi que la section recherche de l'ENSA Montpellier ont également fait l'objet d'une évaluation spécifique par l'HCERES (ex-AERES).
 
@@ -11315,7 +11024,6 @@ L'écart entre les crédits votés en LFI 2014 et l'exécution 2014 sur le progr
 - Des crédits ont également été versés en cours de gestion sur le programme 186 « Recherche culturelle et culture scientifique » au titre des programmes de recherche des ENSA (640 k€ en AE= CP) et du soutien à des publications ou à des opérations spécifiques de recherche (197 k€ en AE et 213 k€ en CP). Enfin, un transfert de 34 k€ sur le programme 175 « Patrimoines » a abondé le budget de l’ENSA Versailles dans le cadre de ses actions de communication et de formation.
 
 <!-- p. 295 -->
-<!-- entete-page: PLR 2014 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 295 -->
 
 #### COMPTE FINANCIER 2014 DE L’OPÉRATEUR
 
@@ -11368,7 +11076,6 @@ L’écart entre le tableau de financement de l’État et le montant de ressour
 Les ressources de l’État représentent 39 % du montant total des ressources des écoles.
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2014 -->
 
 Les ressources propres des ENSA sont notamment constituées par les droits d'inscription (6.8 M€) soit 39 % du total des ressources propres, de la taxe d’apprentissage (1,38 M€), soit 8 % du total des ressources propres, et des programmes de recherche.
 
@@ -11423,7 +11130,6 @@ Les effectifs inscrits dans le tableau au titre de la réalisation 2014 n’incl
 Ces crédits sont dédiés au laboratoire d’excellence « Architecture, environnement et cultures constructives » de l’ENSA Grenoble et au laboratoire de l'ENSA Versailles.
 
 <!-- p. 297 -->
-<!-- entete-page: PLR 2014 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 297 -->
 
 #### Ecoles d'art en Région
 
@@ -11452,7 +11158,6 @@ Plusieurs travaux sont par ailleurs en cours :
 ENSA Dijon : Sophie CLAUDEL a été nommée directrice de l'École nationale supérieure d'art de Dijon à compter du 1er septembre 2014 ; ENSA Limoges : Formalisation du contrat de performance de l'établissement qui a été approuvé par le C.A. du 12 novembre 2014 ; ENSA Bourges : renouvellement de l’équipe de direction. Renouvellement des personnalités qualifiées au sein du CA (Présidence Christophe THEBAULT, Sophie CAZE, Sandra PATRON) ; ENSA Nancy : rédaction du rapport pour le Haut Conseil de l'évaluation de la recherche et de l'enseignement supérieur (HCERES) ; ENSA Arles : Renouvellement du corps enseignant et des personnes qualifiées au sein du CA (Présidence Delphine ERNOTTE-CUNCI, Agnès SIRE et Didier QUILLAIN) ; ENSA Nice : Rédaction du contrat de performance 2015-2017 et du rapport pour le HCERES ; ENSA Cergy : Rédaction du contrat de performance 2015-2017 et du rapport pour le HCERES.
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2014 -->
 
 <!-- tableau id=p298-t157 pages=298 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -11502,7 +11207,6 @@ Sur la subvention d'investissement :
 Les transferts correspondent à une subvention de 3 889 € attribuée pour des dépenses de fonctionnement au titre du FNAUAC (fond national d’aide d’urgence culture).
 
 <!-- p. 299 -->
-<!-- entete-page: PLR 2014 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 299 -->
 
 <!-- tableau id=p299-t138 pages=299 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -11544,7 +11248,6 @@ L'École a consolidé ses activités de recherche et ses partenariats avec le mo
 Marc Partouche a été nommé le 18 mars 2014 par décret du Président de la République, directeur de l'École nationale supérieure des arts décoratifs, en remplacement de Mme Geneviève Gallot.
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2014 -->
 
 Isabelle de Ponfilly, directeur général de Vitra France, à été nommée présidente du Conseil d'administration par décret du 1er août 2014.
 
@@ -11596,7 +11299,6 @@ Au titre de l'année 2014, une subvention de fonctionnement d'un montant de 7 77
 L’écart entre la prévision et la réalisation s’explique par des vacances de postes.
 
 <!-- p. 301 -->
-<!-- entete-page: PLR 2014 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 301 -->
 
 #### ENSBA - Ecole nationale supérieure des beaux-arts
 
@@ -11646,7 +11348,6 @@ L'écart entre le niveau de subvention prévu en LFI 2014 et celui qui a été e
 Les crédits versés en « transferts » correspondent aux bourses (personnel et étudiants) attribuées par le ministère.
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2014 -->
 
 #### COMPTE FINANCIER 2014 DE L’OPÉRATEUR
 
@@ -11705,7 +11406,6 @@ S’agissant des dépenses de fonctionnement, le montant prévisionnel budgété
 L’ensemble de ces efforts permettent à l’établissement de proposer un compte financier excédentaire de 476 000 € attestant d’une situation de gestion maîtrisée.
 
 <!-- p. 303 -->
-<!-- entete-page: PLR 2014 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 303 -->
 
 #### Tableau de financement abrégé
 
@@ -11745,7 +11445,6 @@ Avertissement
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) La prévision 2014 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2014 ou, le cas échéant, en Loi de finances rectificatives 2014.
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2014 -->
 
 L'écart entre la prévision 2014 et l’exécution 2014 s'explique en partie par la vacance de postes d’enseignants dont le recrutement sera effectif en 2015 et du gel de deux postes d’agents en congés pour convenance personnelle.
 
@@ -11772,7 +11471,6 @@ Bernard Kahane, directeur de l’ENSCI, dispose d’une lettre de mission qui lu
 L’établissement dispose d’un contrat de performance valide couvrant la période 2015-2017. Ce dernier a été approuvé en conférence de tutelle en novembre 2014 et validé en conseil d’administration du 25 novembre. Ce dernier prévoit la mise en place d’un contrôle interne notamment des crédits de personnels et des contrats de partenariats.
 
 <!-- p. 305 -->
-<!-- entete-page: PLR 2014 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 305 -->
 
 <!-- tableau id=p305-t144 pages=305 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -11825,7 +11523,6 @@ Au titre de l'année 2014, une subvention de fonctionnement d'un montant de 3 88
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) La prévision 2014 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2014 ou, le cas échéant, en Loi de finances rectificatives 2014.
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2014 -->
 
 #### ENSMIS - Ecole nationale supérieure des métiers de l'image et du son
 
@@ -11866,7 +11563,6 @@ Enfin, l’Association des anciens étudiants de La Fémis et de l’IDHEC a ét
 Un plan d'achat est en cours de rédaction. Des actions concrètes ont d’ores et déjà été menées pour les achats de gaz et la mutuelle.
 
 <!-- p. 307 -->
-<!-- entete-page: PLR 2014 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 307 -->
 
 <!-- tableau id=p307-t144 pages=307 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -11914,7 +11610,6 @@ L’année 2014 a été marquée par l’engagement de la rédaction des deux pr
 Le directeur général de l’établissement dispose d’une lettre de mission.
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2014 -->
 
 Le schéma pluriannuel de stratégie immobilière (SPSI) de l'Établissement a été approuvé par le conseil d'administration en 2010.
 
@@ -11960,7 +11655,6 @@ L'écart entre les crédits votés en LFI 2014 et l'exécution 2014 sur le progr
 En investissement, une subvention de 200 k€ en AE=CP est venue abonder le budget de l’établissement afin de financer une convention d’études préalables avec l’OPPIC sur la mise en œuvre du schéma directeur de mise aux normes. L’EPPDCNHI a également bénéficié en cours de gestion d’une subvention de 6 k€ en AE=CP sur le programme « Patrimoines » (175) au titre de sa participation à l’événement des « Portes du temps 2014 ».
 
 <!-- p. 309 -->
-<!-- entete-page: PLR 2014 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 309 -->
 
 #### COMPTE FINANCIER 2014 DE L’OPÉRATEUR
 
@@ -12015,7 +11709,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2014 -->
 
 <!-- tableau id=p310-t138 pages=310 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -12051,7 +11744,6 @@ En termes d’égalité des chances et diversité, la promotion 2013-2014 de la 
 L’année 2014 a également été marquée par la conclusion d’un partenariat avec la Fondation « Culture et Diversité » pour la création d’un programme « Égalité des chances » relatif à la préparation au concours de restaurateur du patrimoine.
 
 <!-- p. 311 -->
-<!-- entete-page: PLR 2014 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 311 -->
 
 Enfin, le département des restaurateurs a été relocalisé à la Manufacture des allumettes à Aubervilliers. Les travaux et le déménagement ont eu lieu au cours du second semestre 2014 pour une installation en janvier 2015.
 
@@ -12098,7 +11790,6 @@ En investissement, l’écart s’explique par :
 - le versement d’une subvention complémentaire pour le financement des premiers équipements à la suite de la relocalisation à Aubervilliers du département des conservateurs (650 k€ en AE=CP).
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2014 -->
 
 L’établissement a également bénéficié de transferts en cours de gestion sur le programme 224 :
 
@@ -12142,7 +11833,6 @@ Les « autres emplois » rémunérés par d’autre programmes de l’Etat corre
 L’année 2014 a été marquée par une décrue des grands projets au profit des opérations d’entretien lourd sur le protocole culture défense et la convention-cadre culture (nouvelle tranche des Invalides, opérations à Vincennes et façades du Château de Saint-Germain en Laye), ce qui n’engendre pas pour autant de baisse d’activité. La plus grande concentration des montants engagés se situe en convention cadre et en maîtrise d’ouvrage directe.
 
 <!-- p. 313 -->
-<!-- entete-page: PLR 2014 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 313 -->
 
 L’OPPIC a toutefois poursuivi la réalisation de plusieurs grandes opérations d’investissement sur conventions de mandat avec, notamment, la rénovation des écoles d’enseignement supérieur en régions, le réaménagement du site Richelieu de la Bibliothèque nationale de France, le théâtre national de Chaillot, le musée de l’Homme, les réserves Dugny du musée de la marine, les phases 1 et 2 du schéma directeur de Versailles et celui de Fontainebleau.
 
@@ -12187,7 +11877,6 @@ L’écart entre les crédits votés en LFI 2014 et l’exécution 2014 sur le p
 (1) soumis à l'approbation du conseil d'administration
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2014 -->
 
 <!-- tableau id=p314-t144 pages=314 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -12231,7 +11920,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 315 -->
-<!-- entete-page: PLR 2014 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 315 -->
 
 <!-- tableau id=p315-t138 pages=315 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -12249,7 +11937,6 @@ Avertissement
 L’année 2014 a été caractérisée par la stabilisation de la consommation du plafond d’emploi. L’écart de 1,76 ETPT entre le plafond d’emplois (110 ETPT) et l’exécuté (108,24 ETPT) correspond à de la vacance frictionnelle et à un gel d’emploi décidé en fin d’année 2014 à la suite d’un départ à la retraite, afin de permettre des tuilages au 1er semestre 2015. Malgré une autorisation d’emplois « hors plafond » de 8 ETPT, 3 seulement ont été consommés du fait des difficultés de recrutement et de maintien en poste des emplois d’avenir. En outre, un emploi « hors plafond » (Conseil économique, social et environnemental) ayant été pris en charge « sous plafond » en cours d’exercice, le nombre d’autorisations d’emplois « hors plafond » est passé de 8 ETPT à 7 ETPT inscrits en budget rectificatif.
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Transmission des savoirs et démocratisation de la culture Programme n° 224 ANALYSE DES COÛTS PLR 2014 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -12321,7 +12008,6 @@ déconcentrées
 [^07]: 07 - Fonctions de soutien du ministère
 
 <!-- p. 317 -->
-<!-- entete-page: PLR 2014 Transmission des savoirs et démocratisation de la culture ANALYSE DES COÛTS Programme n° 224 317 -->
 
 <!-- tableau id=p317-t186 pages=317 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
@@ -12379,7 +12065,6 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 <!-- /tableau -->
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Transmission des savoirs et démocratisation de la culture Programme n° 224 ANALYSE DES COÛTS PLR 2014 -->
 
 <!-- tableau id=p318-t342 pages=318 -->
 - **Titre** : TABLEAU DE SYNTHÈSE DES RÉSULTATS
@@ -12406,7 +12091,6 @@ Les règles de calcul définies en LFI 2014 (clés de répartition notamment) on
 La totalité des crédits contenus dans l’action 224.07 « Fonctions de soutien du ministère » (737,3 M€) a vocation à permettre la réalisation des projets et des politiques du ministère de la culture et de la communication. Leur ventilation a posteriori sur l’ensemble des actions de la mission Culture et de la mission Médias, livre et industries culturelles, ainsi que sur le programme 186 « Recherche culturelle et culture scientifique » de la mission Recherche et enseignement supérieur est nécessaire afin de mieux appréhender le coût complet des actions et, ainsi, le coût réel de mise en œuvre des politiques. Pour les fonctions de soutien, les modalités de déversement choisies ne diffèrent pas d’un programme à l’autre.
 
 <!-- p. 319 -->
-<!-- entete-page: PLR 2014 Transmission des savoirs et démocratisation de la culture ANALYSE DES COÛTS Programme n° 224 319 -->
 
 Nature des crédits déversés : Les fonctions de soutien du ministère de la culture et de la communication sont regroupées dans l’action 07 du programme « Transmission des savoirs et démocratisation de la culture ». Elles se répartissent comme suit : 1 - Masse salariale (Titre 2) :il s’agit des crédits de rémunération des agents d’administration centrale et des personnels des directions régionales des affaires culturelles (DRAC), des services à compétence nationale, de même que des personnels des archives départementales, des bibliothèques municipales classées et de certains établissements publics nationaux sous tutelle du ministère, et rémunérés par lui. 2 - Fonctionnement (Titre 3) : les crédits de fonctionnement prennent en compte la subvention de fonctionnement de l’OPPIC ; les crédits de fonctionnement déconcentrés ; les crédits de fonctionnement centraux (tels que : la sous-direction des systèmes d’information, la formation, le département de la communication, l’action sociale, les affaires juridiques ou les crédits d’études). 3 - Investissement (Titre 5) : composés de crédits d’investissement déconcentrés et centraux parmi lesquels les crédits d’investissement gérés par l’OPPIC pour le compte du ministère, des crédits de numérisation, la prise en compte de travaux et de provisions relatifs à ces travaux, des investissements informatiques. 4 - Les fonds de concours :il s’agit essentiellement de participations de tiers aux opérations de communication engagées par le ministre chargé de la culture et de la communication à l’occasion de la Nuit des musées, des Journées du Patrimoine, des Rendez-vous aux jardins ou de la mission mécénat.
 
@@ -12431,7 +12115,6 @@ Après opérations de déversements en provenance d’autres programmes (3,2 M�
 Au titre des déversements internes, le programme 224 re-ventile 174,4 M€ de l’action 224.07 pour le pilotage et les fonctions de soutien du ministère.
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Transmission des savoirs et démocratisation de la culture Programme n° 224 ANALYSE DES COÛTS PLR 2014 -->
 
 #### Au titre des déversements extérieurs, le programme 224 reçoit :
 
@@ -12461,7 +12144,6 @@ La comptabilité patrimoniale est une comptabilité en droits constatés qui ref
 <!-- /tableau -->
 
 <!-- p. 321 -->
-<!-- entete-page: PLR 2014 Transmission des savoirs et démocratisation de la culture ANALYSE DES COÛTS Programme n° 224 321 -->
 
 #### Différentes évolutions constatées entre le montant des charges calculées du RAP 2013 et ceux du RAP 2014 :
 

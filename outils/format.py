@@ -14,7 +14,6 @@ SUITE = "+"  # seul dans la première cellule : la ligne suivante d'une même ra
 # d'en-tête : la colonne continue celle de gauche (un libellé imprimé en deux colonnes sous un seul en-tête)
 
 _PAGE = re.compile(r"^<!-- p\. (\d+) -->$")
-_HORS_FLUX = re.compile(r"^<!-- (entete-page): (.*) -->$")  # titre courant
 _OUVRE = re.compile(
     r"^<!-- (tableau|figure|encadre|champs|sommaire)((?: [a-z_]+=(?:\"[^\"]*\"|\S+))*) -->$"
 )
@@ -177,11 +176,6 @@ def _ecrire_blocs(blocs):
         ty = b["type"]
         if ty == "page":
             out.append(f"<!-- p. {b['page']} -->")
-            for sorte, txt in b.get("hors_flux") or ():
-                txt = " ".join(txt.split())
-                if "--" in txt:
-                    raise ValueError(f"« -- » dans un {sorte} : {txt[:60]}")
-                out.append(f"<!-- {sorte}: {txt} -->")
         elif ty == "titre":
             out.append("#" * b["niveau"] + " " + " ".join(b["texte"].split()))
         elif ty == "paragraphe":
@@ -643,10 +637,6 @@ def _lire_blocs(lignes, debut, offset, ids, page=None, dans_encadre=False):
                 page = int(m.group(1))
                 i += 1
                 continue
-            if m := _HORS_FLUX.match(l):
-                blocs.append({"type": m.group(1), "page": page, "texte": m.group(2)})
-                i += 1
-                continue
             m = _OUVRE.match(l)
             if not m:
                 raise ErreurFormat(n, f"commentaire inconnu : {l[:60]}")
@@ -832,7 +822,7 @@ def _lire_blocs(lignes, debut, offset, ids, page=None, dans_encadre=False):
             )
         elif m := _LISTE.match(l):
             niveau = len(m.group(1)) // 2 + 1
-            precedent = next((b for b in reversed(blocs) if b["type"] != "entete-page"), {})  # la liste passe la page
+            precedent = blocs[-1] if blocs else {}  # la liste passe la page
             if len(m.group(1)) % 2 or niveau > 1 + (precedent["niveau"] if precedent.get("type") == "liste" else 0):
                 raise ErreurFormat(
                     n, "un élément de liste : deux espaces de retrait par niveau, au plus un niveau sous celui du dessus"

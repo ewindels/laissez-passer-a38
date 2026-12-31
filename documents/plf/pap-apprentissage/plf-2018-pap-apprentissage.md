@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2018
 
@@ -83,7 +82,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Financement national du développement et de la modernisation de l'apprentissage
 
@@ -92,7 +90,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### FINANCEMENT NATIONAL DU DÉVELOPPEMENT ET DE LA MODERNISATION DE L'APPRENTISSAGE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Financement national du développement et de la modernisation de l'apprentissage Mission PRÉSENTATION DU COMPTE PLF 2018 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -123,7 +120,6 @@ Désormais, compte tenu des dispositions législatives prises par la loi n° 201
 2º En dépenses : a) Le versement aux régions, à la collectivité territoriale de Corse et au département de Mayotte d’une partie de la ressource régionale pour l’apprentissage prévue à l’article L 6241-2 du code du travail ; b) Le reversement de recettes indûment perçues au titre des années antérieures à l'exercice budgétaire en cours.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2018 Financement national du développement et de la modernisation de ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES l'apprentissage Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -143,7 +139,6 @@ Désormais, compte tenu des dispositions législatives prises par la loi n° 201
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Financement national du développement et de la modernisation de l'apprentissage Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2018 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
@@ -160,7 +155,6 @@ Les recettes du compte d’affectation spéciale sont constituées de la fractio
 La prévision de recettes du CAS FNDMA pour 2018 a été établie sur le base des recettes de taxe d’apprentissage constatées en 2017 et d’une hypothèse de progression de la masse salariale de 2,90 % en 2018.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2018 Financement national du développement et de la modernisation de RÉCAPITULATION DES CRÉDITS l'apprentissage Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -176,7 +170,6 @@ La prévision de recettes du CAS FNDMA pour 2018 a été établie sur le base de
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Financement national du développement et de la modernisation de l'apprentissage Mission RÉCAPITULATION DES CRÉDITS PLF 2018 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -190,7 +183,6 @@ La prévision de recettes du CAS FNDMA pour 2018 a été établie sur le base de
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 787 -->
 
 # Répartition régionale de la ressource consacrée au développement de l'apprentissage
 
@@ -207,7 +199,6 @@ La prévision de recettes du CAS FNDMA pour 2018 a été établie sur le base de
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Répartition régionale de la ressource consacrée au développement de l'apprentissage Programme n° 787 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -251,7 +242,6 @@ Elle est constituée de :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2018 Répartition régionale de la ressource consacrée au développement de PROJET ANNUEL DE PERFORMANCES Programme n° 787 l'apprentissage 15 -->
 
 La part fixe garantit aux régions et collectivités concernées le maintien des ressources perçues, préalablement à la réforme du financement de l’apprentissage, au titre de :
 
@@ -268,7 +258,6 @@ Cette nouvelle organisation financière de la taxe d’apprentissage permet dés
 Une part dynamique de la ressource régionale pour l’apprentissage, définie à l’article L. 6241-2 du code du travail correspond au solde disponible, après versement de la part fixe de la ressource régionale. Sa répartition régionale s’inscrit dans une logique de péréquation, selon des critères définis à l’article L. 6241-2 du code du travail et prenant en compte les disparités régionales dans les versements de taxe d’apprentissage mais également l’évolution des effectifs régionaux d’apprentis inscrits dans les centres de formation d’apprentis et les sections d’apprentissage.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Répartition régionale de la ressource consacrée au développement de l'apprentissage Programme n° 787 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -293,7 +282,6 @@ Une part dynamique de la ressource régionale pour l’apprentissage, définie �
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2018 Répartition régionale de la ressource consacrée au développement de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 787 l'apprentissage 17 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -316,7 +304,6 @@ Une part dynamique de la ressource régionale pour l’apprentissage, définie �
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Répartition régionale de la ressource consacrée au développement de l'apprentissage Programme n° 787 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 <!-- tableau id=p018-t237 pages=18 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -329,7 +316,6 @@ Une part dynamique de la ressource régionale pour l’apprentissage, définie �
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2018 Répartition régionale de la ressource consacrée au développement de JUSTIFICATION AU PREMIER EURO Programme n° 787 l'apprentissage 19 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -343,7 +329,6 @@ Une part dynamique de la ressource régionale pour l’apprentissage, définie �
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Répartition régionale de la ressource consacrée au développement de l'apprentissage Programme n° 787 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -369,7 +354,6 @@ Une part dynamique de la ressource régionale pour l’apprentissage, définie �
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2018 Répartition régionale de la ressource consacrée au développement de JUSTIFICATION AU PREMIER EURO Programme n° 787 l'apprentissage 21 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -425,7 +409,6 @@ Pour 2018, la fraction de TICPE qui complète la fraction régionale de la taxe 
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PROGRAMME 790 -->
 
 # Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage
 
@@ -443,7 +426,6 @@ Pour 2018, la fraction de TICPE qui complète la fraction régionale de la taxe 
 <!-- /sommaire -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage Programme n° 790 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -473,7 +455,6 @@ Le versement aux régions s’est élevé à 146,1 M€ au titre de l’exercice
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2018 Correction financière des disparités régionales de taxe d'apprentissage et OBJECTIFS ET INDICATEURS DE PERFORMANCE incitations au développement de l'apprentissage Programme n° 790 25 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -503,7 +484,6 @@ Source des données : 1er sous-indicateur concernant les effectifs d’apprentis
 Le développement de l’apprentissage reste au cœur des priorités gouvernementales : ainsi le Premier ministre dans son discours de politique générale a annoncé qu’un chantier de refonte de l’apprentissage serait lancé à l’automne 2017 avec l’objectif de présenter au Parlement au printemps 2018 un projet de loi et un plan d’actions. Ce faisant, si la prévision 2018 reprend l’évolution du nombre d’apprentis connue en 2016, la fixation de cible pour 2020 n’est à ce stade pas opportune.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage Programme n° 790 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -528,7 +508,6 @@ Le développement de l’apprentissage reste au cœur des priorités gouvernemen
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2018 Correction financière des disparités régionales de taxe d'apprentissage et PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES incitations au développement de l'apprentissage Programme n° 790 27 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -551,7 +530,6 @@ Le développement de l’apprentissage reste au cœur des priorités gouvernemen
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage Programme n° 790 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 <!-- tableau id=p028-t237 pages=28 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -564,7 +542,6 @@ Le développement de l’apprentissage reste au cœur des priorités gouvernemen
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2018 Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage JUSTIFICATION AU PREMIER EURO Programme n° 790 29 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -578,7 +555,6 @@ Le développement de l’apprentissage reste au cœur des priorités gouvernemen
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage Programme n° 790 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -604,7 +580,6 @@ Le développement de l’apprentissage reste au cœur des priorités gouvernemen
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2018 Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage JUSTIFICATION AU PREMIER EURO Programme n° 790 31 -->
 
 ### JUSTIFICATION PAR ACTION
 

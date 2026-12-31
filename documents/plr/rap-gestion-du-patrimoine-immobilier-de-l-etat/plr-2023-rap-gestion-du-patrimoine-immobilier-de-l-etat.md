@@ -98,7 +98,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Gestion du patrimoine immobilier de l'État
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation du compte
 
@@ -143,7 +142,6 @@ Le périmètre des dépenses imputables sur le CAS concerne les biens immobilier
 - le produit des redevances domaniales ou des loyers perçus par l’État, provenant des concessions ou autorisations de toute nature de la compétence du représentant du ministre chargé du budget dans le département, des concessions de logement dont l’État est propriétaire ou locataire et des locations d’immeubles de son domaine privé, ainsi que les redevances et les loyers du domaine public et privé dont le ministre des armées est le gestionnaire.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 9 -->
 
 2° en dépenses :
 
@@ -158,7 +156,6 @@ Le périmètre des dépenses imputables sur le CAS concerne les biens immobilier
 - jusqu’au 31 décembre 2025, des dépenses d’investissement ou d’entretien du propriétaire réalisées par l’État sur les infrastructures opérationnelles de la défense nationale.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -203,7 +200,6 @@ Les informations relatives aux surfaces utiles brutes (SUB) et au nombre de post
 Le périmètre d’étude concerne plus précisément les bâtiments situés en France (France métropolitaine et d’outre-mer) dans lesquels la SUN représente plus de 50 % de la SUB du bâtiment (immeubles majoritairement de bureaux). Le périmètre retenu prend en compte l’occupation des surfaces par les services de l’État (hors opérateurs) en propriété ou en location.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 11 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -214,7 +210,6 @@ Le ratio d’occupation des surfaces a un objectif baissier, reflétant ainsi la
 - les opérations provisoires, dites « tiroirs » dans le cadre de projets immobiliers qui incluent un volet de densification, conduisant à des biens à libérer coexistant avec des biens qui seront densifiés mais peuvent dégrader temporairement l’indicateur pendant la phase de transition. C’est notamment ce qui explique la contre-performance 2023, pour autant la DIE poursuit l’objectif de réduction de 25 % des surfaces de bureaux, décliné et mis en œuvre dans les prochaines générations de schéma de stratégie immobilière. Les objectifs 2025-2026 sont donc baissiers, dans la logique de la politique de densification et d’optimisation des surfaces de la politique immobilière de l’État.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Équilibre du compte et recettes
 
@@ -247,7 +242,6 @@ La baisse des engagements constatée en 2023 concerne globalement les ministère
 En trésorerie, le solde du CAS, de 641,0 € au 1er janvier 2023, s’est finalement établi à 707,1 M€ au 31 décembre. La variation de trésorerie s’est donc élevée à +66 M€ en 2023.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 13 -->
 
 ##### RECETTES CONSTATÉES ET JUSTIFICATION DES ÉCARTS
 
@@ -284,7 +278,6 @@ Le montant de 176,2 M€ de recettes exceptionnelles provient :
 Le bilan d’application, arrêté au 31 décembre 2022, de la loi du 18 janvier 2013 relative à la mobilisation du foncier public en faveur du logement et au renforcement des obligations de production de logement social fait état de 146 fonciers domaniaux cédés (1 en 2013, 12 en 2014, 21 en 2015, 34 en 2016, 21 en 2017, 18 en 2018, 13 en 2019, 6 en 2020 et 10 en 2021, 3 en 2022 et 7 en 2023). Ces emprises permettront la réalisation de près de 13 000 logements, dont plus de 9 000 sociaux.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 L’effort financier consenti par l’État à l’occasion de ces cessions s’élève sur la période 2013-2023 au total à 251,8 M€, pour un produit de cession de 159,2 M€.
 
@@ -297,7 +290,6 @@ Les recettes du CAS sont complétées par des versements du budget général pou
 5,5 M€ sont rattachés au CAS au titre des fonds de concours. Tout comme pour les versements du budget général, leur montant et leur nombre est très fluctuant et donc difficilement prévisible. Les versements de fonds de concours correspondent principalement aux sommes versées aux prestataires dans le cadre de l’utilisation de l’accord-cadre porté par la direction régionale des finances publiques de Paris pour des missions d’assistance et de conseil en vue de l’acquisition de biens immobiliers, de la cession d’actifs domaniaux, de la location d’immeubles et du renouvellement de baux pour le compte de l’État en région Île-de-France par différents établissements publics. Ils peuvent être également utilisés pour recevoir la participation de collectivités territoriales pour certaines opérations liées au plan de relance pour lequel la DIE est également responsable de budget opérationnel du programme 362. Le versement en fonds de concours de 2,9 M€ par le conseil départemental de la Drôme pour des travaux de rénovations énergétique financés sur le plan de relance peut être cité à titre d’exemple.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 15 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -330,7 +322,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -352,7 +343,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 17 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -388,7 +378,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 721 : Contribution des cessions immobilières au désendettement de l'État
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -403,7 +392,6 @@ Le Directeur de l’immobilier de l’État est responsable du présent programm
 Aucune programmation de crédits n’a été ouverte pour 2023 et aucune contribution au désendettement de l’État n’a été prélevée sur les produits de cessions immobilières encaissés sur le CAS en 2023. Aucun indicateur de performance n’a été retenu pour ce programme.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 21 -->
 
 ## Présentation des crédits
 
@@ -436,7 +424,6 @@ Aucune programmation de crédits n’a été ouverte pour 2023 et aucune contrib
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -463,7 +450,6 @@ Aucune programmation de crédits n’a été ouverte pour 2023 et aucune contrib
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 23 -->
 
 ## Justification au premier euro
 
@@ -486,7 +472,6 @@ Aucune programmation de crédits n’a été ouverte pour 2023 et aucune contrib
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p024-t166 pages=24 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -526,7 +511,6 @@ Le montant des engagements non couverts par des paiements au 31/12/2023 est éga
 # PROGRAMME 723 : Opérations immobilières et entretien des bâtiments de l'État
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -549,7 +533,6 @@ L’élaboration des programmations immobilières et financières supportées pa
 Le responsable de programme recherche une sélectivité accrue dans ses choix. Il s’agit notamment des travaux lourds et de remise en état, pour lesquels, en dehors des ressources qui doivent rester allouées aux opérations d’entretien préventif, une plus grande concentration des dépenses sur un nombre restreint de projets exemplaires et structurants est recherchée. La charte de gestion du CAS « Gestion du patrimoine immobilier de l’État » recense les règles de gestion et le rôle de chaque intervenant dans un souci de clarté et de lisibilité. Une équipe dédiée de la direction de l’immobilier de l’État est en contact régulier avec les responsables de BOP dans une logique interministérielle de dialogue de gestion et dans le cadre de la procédure budgétaire classique.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 27 -->
 
 La principale opération financée en 2023 est l’acquisition d’un ensemble immobilier dénommé « Osmose » dans le cadre de l’installation du siège du Parlement européen à Strasbourg. Cette opération a pu être financée grâce à une avance de trésorerie du CAS, compensée en partie par un versement du budget général de 26 M€ pour la part « État » de l’acquisition, et par le paiement de quatre collectivités territoriales d’Alsace qui se sont portées acquéreuses à hauteur de 32,1 M€. Le bien est désormais détenu en indivision par les quatre collectivités publiques. Les opérations financées en 2023 comprennent également les poursuites d’opérations immobilières engagées antérieurement notamment celles du ministère des armées (projets consistant en la construction de deux bâtiments de relogement de services parisiens, regroupement de services sur le site Fort neuf de Vincennes).
 
@@ -560,7 +543,6 @@ La principale opération financée en 2023 est l’acquisition d’un ensemble i
 ##### INDICATEUR 1.1 : Surfaces de bureaux remis au Domaine, inoccupées depuis 36 mois ou plus
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Objectifs et indicateurs de performance
 
@@ -601,7 +583,6 @@ La DIE à ce titre met en œuvre plusieurs actions essentielles dans un objectif
 - les travaux engagés par la DIE pour traiter les biens qui ne peuvent être remployés par des services ou valorisés (invendables ou insusceptibles d’être loués aux prix du marché). Il s’agit à la fois d’étudier de quelle manière ils peuvent être remployés pour d’autres politiques publiques tout en évitant de devenir une charge coûteuse pour les finances publiques.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 29 -->
 
 En tout état de cause, l’État fait le choix de ne pas céder des biens emblématiques à forte valeur financière dès lors que ses intérêts financiers ne sont pas sauvegardés, dans l’attente d’un retour à un marché plus favorable.
 
@@ -610,7 +591,6 @@ L’exégèse de cet indicateur comporte un écueil : une évolution favorable d
 Ainsi, alors que les bureaux remis au Domaine (dénominateur de l’indicateur) avaient une valeur de 221,6 M€ au 31 décembre 2020, ils représentent 169,4 M€ au 31 décembre 2021, 159,1 M€ au 31 décembre 2022 et 177,5 M€ au 31 décembre 2023.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation des crédits
 
@@ -657,7 +637,6 @@ Ainsi, alors que les bureaux remis au Domaine (dénominateur de l’indicateur) 
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 31 -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -696,7 +675,6 @@ Ainsi, alors que les bureaux remis au Domaine (dénominateur de l’indicateur) 
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p032-t223 pages=32 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -735,7 +713,6 @@ Ainsi, alors que les bureaux remis au Domaine (dénominateur de l’indicateur) 
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 33 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -777,7 +754,6 @@ Ainsi, alors que les bureaux remis au Domaine (dénominateur de l’indicateur) 
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p034-t136 pages=34 -->
 - **Titre** : ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
@@ -806,7 +782,6 @@ Ainsi, alors que les bureaux remis au Domaine (dénominateur de l’indicateur) 
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 35 -->
 
 ## Justification au premier euro
 
@@ -841,7 +816,6 @@ Les crédits consommés représentent 77 % des autorisations d’engagement disp
 La baisse des engagements constatée en 2023 concerne principalement le ministère des armées qui retrouve une consommation en AE similaire à celle de 2021 et ne représente plus que 36 % des engagements en matière de projets immobiliers contre 55,9 % l’année précédente (48,7 M€ engagés en 2023, 97 M€ en 2022, 48,6 M€ en 2021). Par ailleurs, l’appel à projets résilience ne connaît qu’un reliquat d’engagements en 2023. Cependant, les engagements sont en hausse pour les régions de 38 % par rapport à 2022 (163,3 M€ engagés contre 118,2 M€ en 2022), notamment en raison de l’acquisition du bâtiment « Osmose » engagée en 2023 par la région Grand-Est (64,3 M€).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 À l’inverse, le niveau de consommation des CP est supérieur à celui de l’exercice précédent et s’établit à 278,1 M€ pour les ministères (contre 242,5 M€ en 2022) et 180,3 M€ pour les régions (contre 105,6 M€ en 2022). Cela s’explique, pour les régions, notamment par l’opération d’acquisition du bâtiment « Osmose » qui a été engagée et payée pour un montant de 64,3 M€ et de manière générale pour l’ensemble du programme par un fort apurement des restes à payer des années antérieures. En effet, fin 2023, le solde des restes à payer de 290,3 M€ est inférieur à la prévision du projet annuel de performances (PAP) annexé au projet de LFI pour 2024 (-26 %). Quatre ministères dont le ministère des armées et la préfecture de région Île-de-France participent en particulier à ce fort taux d’apurement (65 % des restes à payer antérieurs dont 43 % pour les armées).
 
@@ -856,7 +830,6 @@ La baisse des engagements constatée en 2023 concerne principalement le ministè
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 37 -->
 
 <!-- tableau id=p037-t171 pages=37 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -890,7 +863,6 @@ La baisse des engagements constatée en 2023 concerne principalement le ministè
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Les restes à payer au 31 décembre 2022 s’élevaient au total pour le programme 723 « Opérations immobilières et entretien des bâtiments de l’État » à 389,6 M€.
 
@@ -905,7 +877,6 @@ La baisse des restes à payer au 31 décembre 2023 par rapport à 2022 et l’é
 Les BOP du ministère des armées, du ministère de l’économie, des finances et de la souveraineté industrielle et numérique, des services du Premier Ministre, du ministère de l’intérieur et de la région Île-de-France participent pour 65 % à l’apurement des restes à payer des années antérieures (165,6 M€ payés sur 256,4 M€). Le BOP du ministère des armées représente à lui seul 43 % de l’apurement des restes à payer antérieurs avec 110,3 M€ acquittés en 2023. Au 31 décembre 2023, le ministère des armées, le ministère de l’Europe et des affaires étrangères et le ministère de l’économie, des finances et de la souveraineté industrielle et numérique comptabilisent 47 % des restes à payer 2023. Comme l’année dernière, l’Île-de-France et Provence-Alpes-Côte d’Azur enregistrent les restes à payer les plus élevés en région (respectivement 15,1 M€ et 17,4 M€).
 
 <!-- p. 39 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 39 -->
 
 ### Justification par action
 
@@ -933,7 +904,6 @@ Ces opérations immobilières ont été financées en tout ou partie par les pro
 La consommation sur l’action 11 est inférieure à la prévision LFI en AE (-32 %) et en hausse en CP (+46 %). Cette différence s’explique notamment par le décalage à 2024 d’opérations dont le financement était attendu en 2023, notamment le projet Quai d’Orsay XXI du ministère de l’Europe et des affaires étrangères (estimé initialement à au moins 70 M€) et le projet Saint-Mandé du ministère de la transition écologique (estimé originellement autour 40 M€). La consommation est toutefois en hausse sur cette action par rapport à 2022 tant au niveau des engagements que des paiements avec notamment la poursuite des opérations menées par le ministère des armées et celles du ministère de l’Europe et des affaires étrangères (ces deux ministères représentant 57 % des projets immobiliers engagés en 2023) et l’opération d’acquisition du bâtiment « Osmose » à Strasbourg pour un montant de 64,3 M€. Cette opération, non prévue à l’origine dans la programmation du programme 723, a fait l’objet d’un financement par le CAS en AE et en CP, le principe retenu étant que l’acquisition du bien soit à terme partagée entre l’État et quatre collectivités territoriales concernées.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p040-t157 pages=40 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -966,7 +936,6 @@ Les dépenses de fonctionnement (titre 3) réalisées sur l’action 11 pour 42,
 Les dépenses d’intervention (titre 6) d’un montant de 0,5 M€ en AE et 0,6 M€ en CP et les dépenses d’opérations financières (titre 7) d’un montant de 7,1 M€ en AE et 3,9 M€ en CP) sont marginales et représentent respectivement 0,3 % en AE et 0,2 % en CP pour les premières et 3,4 % en AE et 1,6 % en CP des dépenses de l’action 11. Les dépenses d’opérations financières concernent principalement des dotations en fonds propres au profit d’opérateurs et de manière plus exceptionnelle des avances au titre d’opérations réalisées à l’étranger.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 41 -->
 
 <!-- tableau id=p041-t167 pages=41 -->
 - **Titre** : ACTION 12 – Contrôles règlementaires, audits, expertises et diagnostics
@@ -1002,7 +971,6 @@ Les dépenses de l’action 12, qui concernent des contrats de prestations intel
 Les dépenses d’investissement représentent seulement 11,8 % des dépenses de l’action 12 en CP. Notamment, les dépenses d’audits, expertises et diagnostics peuvent relever du titre 5 si elles sont rattachées à des projets immobiliers.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p042-t180 pages=42 -->
 - **Titre** : ACTION 13 – Maintenance à la charge du propriétaire
@@ -1041,7 +1009,6 @@ Les dépenses d’investissement représentent 5,3 % des dépenses de l’action
 Les dépenses d’intervention constatées en titre 6 représentent moins de 5,8 % des dépenses de l’action 13 en CP.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 43 -->
 
 <!-- tableau id=p043-t167 pages=43 -->
 - **Titre** : ACTION 14 – Gros entretien, réhabilitation, mise en conformité et remise en état
@@ -1078,7 +1045,6 @@ Le niveau d’engagements est toutefois largement inférieur à 2022 (82,6 M€ 
 Ces dépenses correspondent aux travaux lourds réalisés sur le bâti et les équipements de remise aux normes, d’amélioration de la performance énergétique, des agendas d’accessibilité programmés (Ad’ap). Les dépenses concernent également des travaux de mise en sécurité incendie, des travaux d’isolation du clos et couvert, de ravalement de façades, des opérations de mise en accessibilité, de mise en sécurité électrique, etc. À l’inverse des autres actions d’entretien bâtimentaire, les dépenses d’investissement (titre 5) représentent 75,9 % des AE et 46,4 % en CP des paiements de l’action 14. Les dépenses de fonctionnement (titre 3) représentent seulement 24,6 % des engagements et 50 % en CP des dépenses de l’action 14.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1147,7 +1113,6 @@ Ces dépenses correspondent aux travaux lourds réalisés sur le bâti et les é
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 45 -->
 
 Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023, leur réalisation 2022 est sans objet. Les principaux bénéficiaires de crédits en 2023 sont l’office national des forêts (ONF), le centre régional des œuvres universitaires et scolaires (CROUS) et voies navigables de France (VNF). Ces sommes correspondent au reversement de produits de cessions.
 

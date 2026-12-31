@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -154,7 +153,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## DIRECTION DE L'ACTION DU GOUVERNEMENT
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Direction de l'action du Gouvernement Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA MISSION
 
@@ -189,7 +187,6 @@ Il est rappelé que la loi n° 2019-1063 du 18 octobre 2019 relative à la moder
 Le programme 359 « Présidence française du Conseil de l’Union européenne » est une création du projet de loi de finances pour 2021. Il regroupe les dépenses consacrées par l’ensemble des départements ministériels à la présidence française de l’Union européenne, du 1er janvier au 30 juin 2022. Si l’essentiel des dépenses interviendra sur l’exercice budgétaire 2022, il est néanmoins nécessaire de mettre en place une équipe de préparation et d’engager les premières dépenses liées à la préparation de cette présidence dès 2021. A l’instar de l’organisation retenue en 2008 lors de la précédente présidence française de l’Union européenne, le Gouvernement a décidé de créer un Secrétariat général de la présidence française du Conseil de l’Union européenne (SGPFUE), chargé de coordonner l’ensemble des manifestations liées à cette présidence et de piloter les dépenses associées, en lien avec les différents départements ministériels. Le Gouvernement a également décidé que le SGPFUE serait placé sous l’autorité du Premier ministre, ce qui souligne son caractère interministériel et son importance au sein de l’action du Gouvernement. Ce choix donne plus de visibilité et de transparence dans l’autorisation parlementaire puis dans l’exécution budgétaire, et facilite les économies d’échelle.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE DE LA MISSION Direction de l'action du Gouvernement Mission 9 -->
 
 La stratégie de la mission « Direction de l’action du Gouvernement » s'articulera en 2021 autour des priorités suivantes :
 
@@ -206,7 +203,6 @@ La stratégie de la mission « Direction de l’action du Gouvernement » s'ar
 - contribuer aux efforts de rationalisation des structures et de maîtrise des finances publiques. Le projet de loi de finances pour 2021 prend notamment en compte le rapprochement de la MIVILUDES (mission interministérielle de vigilance et de lutte contre les dérives sectaires) et du SGCIPDR (secrétariat général du comité interministériel de prévention de la délinquance et de la radicalisation) au sein du ministère de l’intérieur et la suppression de l’Institut national des hautes études de la sécurité et de la justice. Ces opérations contribuent au financement d’une partie des mesures nouvelles en faveur des AAI, de l’ANSSI et du GIC.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Direction de l'action du Gouvernement Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2021 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -249,7 +245,6 @@ La stratégie de la mission « Direction de l’action du Gouvernement » s'ar
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2021 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Direction de l'action du Gouvernement Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -288,7 +283,6 @@ La stratégie de la mission « Direction de l’action du Gouvernement » s'ar
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Direction de l'action du Gouvernement Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2021 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -322,7 +316,6 @@ La stratégie de la mission « Direction de l’action du Gouvernement » s'ar
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2021 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Direction de l'action du Gouvernement Mission 13 -->
 
 <!-- tableau id=p013-t154 pages=13 -->
 | Numéro et intitulé du programme ou de l'action | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
@@ -354,7 +347,6 @@ La stratégie de la mission « Direction de l’action du Gouvernement » s'ar
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Direction de l'action du Gouvernement Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2021 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -386,7 +378,6 @@ La stratégie de la mission « Direction de l’action du Gouvernement » s'ar
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2021 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Direction de l'action du Gouvernement Mission 15 -->
 
 <!-- tableau id=p015-t154 pages=15 -->
 | Numéro et intitulé du programme ou du titre | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
@@ -426,7 +417,6 @@ La stratégie de la mission « Direction de l’action du Gouvernement » s'ar
 ### MINISTRE CONCERNÉ : JEAN CASTEX, PREMIER MINISTRE
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Coordination du travail gouvernemental Programme n° 129 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -478,7 +468,6 @@ Dans cette perspective, la stratégie de performance du programme s’articule a
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE Coordination du travail gouvernemental Programme n° 129 19 -->
 
 ### OBJECTIF 4 Eclairer la décision politique en offrant une expertise reconnue
 
@@ -515,7 +504,6 @@ Dans cette perspective, la stratégie de performance du programme s’articule a
 ### INDICATEUR 8.1 Délais moyens d’instruction et de paiement des demandes d’indemnisation des victimes des essais nucléaires
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -550,7 +538,6 @@ Dans l’exercice de sa mission de coordination interministérielle, le secréta
 Le secrétariat général du Gouvernement doit ainsi contribuer à ce que les décrets soient adoptés dans le délai raisonnable au-delà duquel, selon le juge administratif, naît une faute de l’État à n’avoir pas pris les mesures conditionnant l’application de la loi. A cet effet, il est en mesure de déployer, sous l’autorité du cabinet du Premier ministre, un ensemble d’actions propres à éviter des retards. Il consacre un soin particulier à l’examen de la question de l’application des lois dès le stade de la préparation des projets législatifs du Gouvernement. De plus, il a la charge de la mise à jour de l’information publiquement diffusée par le Gouvernement sur le site internet Légifrance quant à l’état de l’application des lois. Il peut également, dans une certaine mesure, contribuer à la programmation des travaux du Conseil d’État pour permettre la parution des décrets soumis à son examen dans les meilleurs délais.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Coordination du travail gouvernemental Programme n° 129 21 -->
 
 Il convient toutefois de rappeler que chaque ministère reste seul compétent pour évaluer la charge de la conception et de l’organisation du travail interservices pour l’élaboration d’un texte. Aussi le secrétariat général du Gouvernement ne peut fournir qu’un indicateur d’application a posteriori et n’est pas en mesure de prévoir et de fixer des cibles dans ce domaine.
 
@@ -580,7 +567,6 @@ L’organisation du suivi de la transposition des directives au plan interne ré
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Précisions méthodologiques
 
@@ -645,7 +631,6 @@ Les mesures présentant un caractère « éventuel » (notamment lorsque le text
 Le secrétariat général du Gouvernement ne peut fournir que des données a posteriori en termes de taux et de délai d’application des lois. Il n’est pas en mesure de prévoir et de fixer des cibles puisque chaque ministère reste seul compétent pour évaluer la charge de la conception et de l’organisation du travail interservices pour l’élaboration d’un texte.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Coordination du travail gouvernemental Programme n° 129 23 -->
 
 ### INDICATEUR mission 1.2 – Taux de déficit de transposition des directives européennes
 
@@ -697,7 +682,6 @@ Dès lors qu’il ne peut, aujourd’hui, être établi que les travaux de tra
 La cible restera, pour l’année 2021, de ne pas dépasser le seuil de 1 % de directives en retard de transposition, conformément à l’objectif fixé par le Conseil européen.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### OBJECTIF
 
@@ -736,7 +720,6 @@ Cet objectif exige une coordination interministérielle confiée à la mission i
 Le sondage grand public réalisé sur la période du précédent plan gouvernemental 2013-2017 a évolué afin d’être mis en cohérence avec les priorités du nouveau plan national de mobilisation contre les addictions 2018-2022, en particulier la première d’entre elles : « Éclairer pour responsabiliser ». En effet, les différentes études menées auprès de la population française mettent en évidence une méconnaissance partielle de la réalité des risques liés à la consommation des produits psychoactifs. C’est pourquoi le plan vise particulièrement l’adoption d’un discours public, clair et partagé, sur les risques et les dommages liés aux consommations, notamment d’alcool et de cannabis. Ce discours, fondé sur les dernières données scientifiques nationales et internationales, doit être largement relayé pour que les connaissances des Français évoluent et que les niveaux de consommation diminuent.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Coordination du travail gouvernemental Programme n° 129 25 -->
 
 ### INDICATEUR 2.1 – Niveau d'information sur l'action du gouvernement
 
@@ -790,7 +773,6 @@ Pour ce premier semestre 2020, les chiffres de la Toile gouvernementale sont tr�
 La communication gouvernementale a occupé le paysage numérique en France, en informant en continu les citoyens à travers des dispositifs numériques liés aux mesures gouvernementales. Les citoyens ont consulté massivement et quasi quotidiennement ces sources d’informations gouvernementales officielles. Ex : gouvernement.fr a été le site le plus consulté de la toile gouvernementale pendant la période de confinement et pré-déconfinement.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Dans la continuité de 2020, les éléments suivants sont à considérer pour estimer ce sous-indicateur :
 
@@ -833,7 +815,6 @@ Les prévisions pour les années 2020-2021 sont donc portées à 74 et 75 %.
 L’évolution de cet indicateur est perçue comme un outil de pilotage de l’action interministérielle et permet d’ajuster l’action gouvernementale en matière de lutte contre les drogues et conduites addictives sur les cinq prochaines années.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Coordination du travail gouvernemental Programme n° 129 27 -->
 
 ### OBJECTIF
 
@@ -880,7 +861,6 @@ L’ensemble de ces nouvelles actions devrait permettre aux chefs de projet de c
 Dans ce contexte, la MILDECA estime la progression de cet indicateur à 3 points entre 2018 et 2021.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### OBJECTIF
 
@@ -926,7 +906,6 @@ Source des données  : le suivi de ce sous-indicateur pour France Stratégie et 
 Mode de calcul : ce sous-indicateur rend compte, pour une année donnée, du nombre de références à France Stratégie et aux organismes rattachés précités dans tous les supports médiatiques confondus (presse écrite, Internet, radio, télévision et Twitter). Les données sont obtenues mensuellement   à partir des restitutions fournies par les sociétés prestataires (Argus de la presse, Kantarmédia et Meltwater).
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Coordination du travail gouvernemental Programme n° 129 29 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -961,7 +940,6 @@ Conformément au décret n° 2019-1088 du 25 octobre 2019, la DINUM anime le ré
 Elle contribue à la transformation numérique des politiques publiques. A cet effet, elle accompagne les administrations dans la mobilisation des leviers numériques et technologiques pour faire évoluer leurs méthodes de travail, leurs processus et leurs modalités d’action.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Elle s’assure que les ressources financières et les expertises sont sollicitées au juste niveau et au bon moment sur les grands projets numériques conduits par les administrations, et que ces dernières analysent et tirent tous les bénéfices de la mutualisation. Le cas échéant, elle prend les actions adaptées pour organiser cette mutualisation.
 
@@ -1007,7 +985,6 @@ Modalités de calcul : la valeur de ce sous-indicateur de politique transversale
 - le pourcentage de produits labellisés par l’ANSSI par rapport à des objectifs pour chaque catégorie de produits. De nouvelles catégories peuvent être ajoutées chaque année, pour suivre l’évolution des technologies et de la menace, comme ce fut le cas en 2013 avec l’ajout des sondes permettant la surveillance d’incidents de sécurité.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Coordination du travail gouvernemental Programme n° 129 31 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1078,7 +1055,6 @@ L’indicateur I(m) est calculé pour chaque département ministériel ‘m’ :
 \05. Offre ou utilisation d'un service de SIRH mutualisé
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 \06. Offre ou utilisation d'un service VITAM
 
@@ -1129,7 +1105,6 @@ Selon le décret n° 2019-1088 du 25 octobre 2019, la DINUM anime le réseau des
 Elle contribue à la transformation numérique des politiques publiques. A cet effet, elle accompagne les administrations dans la mobilisation des leviers numériques et technologiques pour faire évoluer leurs méthodes de travail, leurs processus et leurs modalités d’action.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Coordination du travail gouvernemental Programme n° 129 33 -->
 
 Elle s’assure que les ressources financières et les expertises sont sollicitées au juste niveau et au bon moment sur les grands projets numériques conduits par les administrations, et que ces dernières analysent et tirent tous les bénéfices de la mutualisation. Le cas échéant, elle prend les actions adaptées pour organiser cette mutualisation.
 
@@ -1175,7 +1150,6 @@ Les données sont en opendata et n’ont aucun caractère personnel. Elles sont 
 Au regard de la faible proportion des démarches « pré -remplies » par les administrations, le Gouvernement a lancé lors du 4e CITP de novembre 2019, un plan d’accélération du « Dites-le-nous une fois » (DLNUF) avec un calendrier précis de mise en œuvre et a chargé la Direction interministérielle du numérique de le mettre en place avec l’ensemble des administrations concernées. Api.gouv.fr est au cœur de cette stratégie d’accélération de la mise en œuvre du DLNUF car il est le point d’entrée des APIs du service public, mises à la disposition des collectivités, des ministères et des entreprises pour construire des services informatiques au service de tous.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Afin d'aider toutes les organisations qui veulent construire un service informatique, api.gouv.fr référence les APIs de toutes les administrations qui rendent leurs données disponibles.
 
@@ -1223,7 +1197,6 @@ Modalités de calcu l : les résultats sont obtenus à partir du quotient suivan
 Pour les coûts directs, sont pris en compte les crédits de paiement de l’année N.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Coordination du travail gouvernemental Programme n° 129 35 -->
 
 Pour les coûts indirects, l’unité de calcul est l’homme-jour, avec l’hypothèse de calcul suivante : un homme jour est égal à un jour travaillé, et un ETP est égal à 218 hommes-jours.
 
@@ -1262,7 +1235,6 @@ Les ratios d'efficience bureautique 2020 (1 961 €/poste) et 2021 (1 955 �
 En 2021, l’OSIIC va engager une démarche de diminution du nombre de postes par agent.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### INDICATEUR transversal *
 
@@ -1321,7 +1293,6 @@ La prévision 2021 résulte d'une SUN de 47 853 m², en augmentation par rapport
 Des bâtiments libérés par le regroupement de services dans l’ensemble immobilier Ségur-Fontenoy (immeubles situés Cité Martignac, Hôtel de Castries) ont été ré-ouverts en 2020 pour accueillir des services, entraînant des travaux d’entretien supplémentaires  C’est pourquoi la cible actualisée pour 2020 est en augmentation, passant de 63,4€/m² SUB à 68,85 €/m². Elle résulte d’un montant d’entretien courant qui s’élève à 5 897 646 € pour une surface de 85 663 m² SUB.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Coordination du travail gouvernemental Programme n° 129 37 -->
 
 La prévision 2021 est inférieure à la prévision actualisée 2020, ces travaux d’entretien ponctuels supplémentaires d’entretien devant être terminés fin 2020
 
@@ -1381,7 +1352,6 @@ Les quotités individuelles déclarées ont été multipliées à l’ETPT de ch
 -SGDSN : les effectifs gérés correspondent aux ETP de toutes les entités et directions composant le SGDSN, soit 1 214,3 personnes en 2020 et 1 276,3 en 2021 (y/c militaires mis à disposition sans remboursement).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 -Hors SGDSN : les effectifs sont décomptés en effectif physique et se composent de ceux inclus dans le plafond d’emploi (intégralement ou partiellement gérés) et présents dans l’outil RENOIRH, dans lequel figurent tous les agents gérés par la DSAF donc des agents des programmes 129, 158 et 308.
 
@@ -1430,7 +1400,6 @@ Sous-indicateurs : « Taux d'écart calendaire agrégé (projets immobiliers)�
 Sources des données : pour les sous-indicateurs des systèmes d’information et de communication (SIC), la liste des projets informatiques sensibles a été élaborée par la direction interministérielle des systèmes d'information et de communication (DISIC).
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Coordination du travail gouvernemental Programme n° 129 39 -->
 
 Les données renseignées pour l'immobilier sont extraites des documents budgétaires et agrègent l'ensemble du périmètre du P129 (incluant DSAF et SGDSN). Concernant les sous-indicateurs immobiliers, le seuil des projets suivis s’élève à 5 millions d’euros.
 
@@ -1483,7 +1452,6 @@ La DINUM dispose de plusieurs leviers afin d’atteindre progressivement sa cibl
 La cible de 20 % à fin 2022 est l’objectif fixé par le programme TECH.GOUV. Bien qu’ambitieuse, celle-ci est atteignable en maîtrisant les dérives des nouveaux projets intégrant le Top50 et avec la fin programmée de certains grands projets à venir.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### INDICATEUR transversal *
 
@@ -1535,7 +1503,6 @@ Dans l’attente des résultats de ces travaux l’objectif à 2,5 M€ de gain
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Coordination du travail gouvernemental Programme n° 129 41 -->
 
 Précisions méthodologiques
 
@@ -1589,7 +1556,6 @@ Modalités de calcu l : les résultats sont obtenus à partir du quotient suivan
 - dénominateur : nombre de demandes ayant fait l’objet d’une d’instruction sur l’année considérée.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Sous-indicateur : « Délai de paiement de l’indemnisation. Délai allant de la réception de l’expertise médicale (rapport définitif) à l’établissement du certificat administratif pour mise en paiement »
 
@@ -1616,7 +1582,6 @@ Les prévisions des délais de paiement sur les exercices 2020 et 2021 sont de 3
 Ce délai pourra être réduit à deux mois sur les exercices 2022 et 2023 avec un recours plus important des moyens de communication électronique, en particulier lors des échanges avec des demandeurs résidant en Polynésie française.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Coordination du travail gouvernemental Programme n° 129 43 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1655,7 +1620,6 @@ Ce délai pourra être réduit à deux mois sur les exercices 2022 et 2023 avec 
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Coordination du travail gouvernemental Programme n° 129 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1692,7 +1656,6 @@ Ce délai pourra être réduit à deux mois sur les exercices 2022 et 2023 avec 
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Coordination du travail gouvernemental Programme n° 129 45 -->
 
 <!-- tableau id=p045-t226 pages=45 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1719,7 +1682,6 @@ Ce délai pourra être réduit à deux mois sur les exercices 2022 et 2023 avec 
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Coordination du travail gouvernemental Programme n° 129 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1746,7 +1708,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 47 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1769,7 +1730,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 49 -->
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -1810,7 +1770,6 @@ En second lieu, l'Institut national des hautes études de la Sécurité et de la
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p050-t136 pages=50 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -1852,7 +1811,6 @@ Les crédits de titre 2 font l'objet de transferts sortants à hauteur de - 233 
 - 1 ETPT et 80 000 € à destination du programme 218 " Conduite et pilotage des politiques économiques et financières " de la DINUM vers la DITP au titre du partenariat pour un gouvernement ouvert (PGO) ;
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 51 -->
 
 Les crédits de titre 2 font également l'objet de transferts entrants à hauteur de 26 ETPT et de 2 040 280  € dont 34 590 € de crédits CAS " Pensions ", se décomposant comme suit :
 
@@ -1879,7 +1837,6 @@ Les crédits hors titre 2 font l'objet de transferts sortants à hauteur de 2 17
 - 174 785 € en AE et CP à destination du programme 218 " Conduite et pilotage des politiques économiques et financières " entre la DINUM et la DITP dans le cadre du partenariat pour un gouvernement ouvert (PGO) ;
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - 90 000 € en AE et CP à destination du programme 216 " Conduite et pilotage des politiques de l'intérieur " au titre du rattachement de la MIVILUDES auprès du Comité interministériel de prévention de la délinquance et de la radicalisation (CIPDR) au ministère de l'Intérieur ;
 
@@ -1912,7 +1869,6 @@ Pour 2021, le plafond d'emplois du programme 129 s'élève à 2 782 ETPT, en bai
 - du solde des transferts entrants et sortants à hauteur de - 207 ETPT (cf partie relative au transfert en ETPT).
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 53 -->
 
 <!-- tableau id=p053-t176 pages=53 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -1960,7 +1916,6 @@ La suppression de 63 emplois liée à la suppression de l’institut national de
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p054-t271 pages=54 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -1985,7 +1940,6 @@ Parmi les personnels titulaires, la forte proportion d'agents de catégorie C s'
 La répartition par catégorie de l'action 02 est fortement impactée par le débasage du programme 129 des ETPT des personnels mis à disposition par le ministère des Armées au profit du SGDSN.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 55 -->
 
 ### RECENSEMENT DU NOMBRE D'APPRENTIS
 
@@ -2014,7 +1968,6 @@ Nombre d'apprentis pour l'année scolaire 2020-2021 :  82
 Le montant de la contribution employeur au compte d'affectation spéciale (CAS) "Pensions" est de 30 953 429  € au titre des personnels civils (taux de cotisation de 74,6 %) et de 4 913 707 € au titre des personnels militaires (taux de cotisation de 126,07 %).
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 La ventilation du compte d'affectation spéciale (CAS) "Pensions" au sein des actions du programme 129 est détaillée dans le tableau "Ventilation des crédits - Plafond 2021".
 
@@ -2066,7 +2019,6 @@ L'impact du schéma d'emplois de l'année 2020 s'élève à 1 795 509 € et co
 L'impact du schéma d'emplois de l'année 2021 s'élève à 4 150 764  € et correspond aux créations d'emplois détaillées dans le chapitre relatif à l'évolution des emplois.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 57 -->
 
 Le montant des mesures catégorielles s'élève à 923 564 €.
 
@@ -2106,7 +2058,6 @@ Le coût moyen d'entrée supérieur au coût moyen de sortie de certains agents 
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p058-t136 pages=58 -->
 - **Titre** : ACTION SOCIALE - HORS TITRE 2
@@ -2125,7 +2076,6 @@ Le coût moyen d'entrée supérieur au coût moyen de sortie de certains agents 
 Le montant global de l'action sociale s'élève à 2 032 120 €, composé majoritairement de dépenses relatives à la restauration pour un montant prévisionnel de 1 450 000 € auxquelles s'ajoutent 253 100 € d'action sociale relative à la famille, à la crèche et aux vacances, 70 000 € pour les mutuelles et les associations. Les autres dépenses correspondent à la salle de sport de Ségur ainsi qu'aux honoraires médicaux.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 59 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -2161,7 +2111,6 @@ Au-delà de ce premier projet « FranceConnect », un projet « FranceConnect ph
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### COÛT ET DURÉE DU PROJET
 
@@ -2209,7 +2158,6 @@ Ces gains sont répartis entre toutes les administrations (FranceConnect est uti
 Le programme VITAM, lancé en 2015 par les ministères chargés des affaires étrangères, de la culture et des armées sous le pilotage de la direction interministérielle du numérique et du système d'information et de communication de l'État (DINSIC), a pour but de mettre en place un socle d’archivage électronique implémenté par les porteurs du programme et réutilisable par les autres administrations. A ce titre, une solution logicielle libre d'archivage numérique, évolutive, facilement interfaçable et qui permette la gestion unitaire et sécurisée de très gros volumes d’archives est en cours d’élaboration : la solution logicielle Vitam.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 61 -->
 
 Le programme couvre ainsi : le projet solution logicielle Vitam, les trois projets d'implémentation de la solution logicielle Vitam (Adamant, Archipel et Saphir) dans les trois ministères porteurs du programme et le projet Ad-Essor qui vise à la promotion de l'archivage numérique et de la solution logicielle Vitam.
 
@@ -2252,7 +2200,6 @@ L'objectif du projet Vitam est de créer un système d'archivage numérique enco
 Le projet Vitam ne met pas en place une nouvelle application qui en remplace une ancienne mais un logiciel de type back-office dont la mise en œuvre est imposée par la dématérialisation des procédures. Cette dématérialisation nécessite un composant de type Vitam pour conserver la valeur probante, juridique voire historique des fichiers numériques essentiels.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Le calcul du retour sur investissement de Vitam n’est pas possible. Le gain est réalisé par les projets des réutilisateurs de la solution logicielle. Pour mémoire, le Ministère de la Culture a ouvert un service en phase opérationnelle fin 2018 et le Ministère des Affaires étrangères a ouvert un service en phase pilote mi-2019 et comptait passer en phase opérationnelle avant la fin 2019.
 
@@ -2261,7 +2208,6 @@ La recherche de l’efficacité économique repose à la fois sur la mutualisati
 Par ailleurs, dans le cadre des engagements pris à partir du financement sur le programme d’investissement d’avenir (PIA), le programme Vitam avait un objectif de développement d’un écosystème autour de la solution logicielle en lien avec le secteur privé. La réutilisation de Vitam par le plus grand acteur français privé du secteur de l’archivage, au titre de fournisseur de services, l’investissement de multiples entreprises de services du numérique, au titre d’intégrateurs, et la création d’une communauté de développement logiciel libre Vitam avec des contributions du secteur privé démontrent l’atteinte de cet objectif.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 63 -->
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -2292,7 +2238,6 @@ Ségur : 279,3 M€. Ces montants correspondent principalement aux décaisseme
 Secrétariat général à la défense et à la sécurité nationale : 74,2 M€. Ce montant de restes à payer correspond principalement à des engagements pluriannuels de type location immobilière (dont le réengagement du loyer de la Tour Mercure), convention de recherche, participation au financement de data center, fonctionnement de services ou maintenance programmée et corrective d'équipement, principalement dans le domaine des installations techniques, réseaux et systèmes d'information et de communication sécurisés interministériels ou gouvernementaux, dont la couverture se poursuivra en 2021.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Direction interministérielle du numérique : 13,2 M€. Ce montant de restes à payer correspond principalement :
 
@@ -2307,7 +2252,6 @@ Mission interministérielle de lutte contre les drogues et les conduites addicti
 Service d’information du gouvernement : 4,1 M€. Ce montant correspond principalement au décalage d’activité pour les dépenses relatives au Grand débat national ainsi qu’au financement d’études et campagnes de communication concernant la crise sanitaire.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 65 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2359,7 +2303,6 @@ Les crédits de titre 2 inscrits sur l'action 01 permettent aussi le financement
 Le comité d’indemnisation des victimes des essais nucléaires (CIVEN) a été institué en application de la loi n° 2010-2 du 5 janvier 2010. Depuis la loi de finances initiale pour 2014 et le rattachement de ce comité au programme 129, les crédits de l’action 01 prennent en charge les indemnisations versées sous forme de capital aux victimes ainsi que les frais d’expertise médicale y afférant.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p066-t150 pages=66 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2401,7 +2344,6 @@ Ce budget doit permettre d'assurer le fonctionnement du service autour de 6 enti
 - Département Stratégie et coordination interministérielle : adresse à la direction du SIG des recommandations stratégiques sur la base des indicateurs produits par le département Veille et Analyse ; et travaille à l’harmonisation et à la rationalisation de la communication gouvernementale, auprès des cabinets ministériels et des directions de la communication des ministères : 0,5 M€ en AE et en CP ;
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 67 -->
 
 - Département Ecosystème numérique : chargé de deux projets essentiels pour la digitalisation et la modernisation de la communication gouvernementale : le design system l’État et la refonte du site internet du Gouvernement. Le département supervise aussi les projets digitaux du SIG, de la sphère gouvernementale : 1,2 M€ en AE et en CP.
 
@@ -2445,7 +2387,6 @@ L’action du secrétariat général de la défense et de la sécurité national
 - transmissions gouvernementales : il organise les moyens de commandement et de communication nécessaires au Gouvernement en matière de défense et de sécurité nationale et en fait assurer le fonctionnement. Cette action correspond en particulier aux crédits mis à disposition de l’Opérateur des systèmes d’information interministériels classifiés (OSIIC), service à compétence nationale relevant du SGDSN créé par décret du 21 avril 2020 ;
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - sécurité des systèmes d’information : en qualité d’expert national, il propose et met en œuvre la politique du Gouvernement en la matière et apporte son concours aux services de l’État dans ce domaine. Cette action correspond en particulier aux crédits mis à disposition de l’Agence nationale de la sécurité des systèmes d’information (ANSSI), service à compétence nationale créé par décret du 7 juillet 2009 relevant du SGDSN ;
 
@@ -2487,7 +2428,6 @@ Le GIC est adossé administrativement et financièrement au SGDSN depuis le 1er 
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 69 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -2522,7 +2462,6 @@ Les crédits de fonctionnement du SGDSN hors GIC sont évalués à 61,7 M€ en
 - 13,4 M€ en AE et 12,9 M€ en CP seront consacrés aux dépenses immobilières pour les sites de l’Hôtel national des Invalides, de la Tour Mercure, du Fort du Mont-Valérien et de la zone de stockage de Pantin. Ces crédits recouvrent les loyers, charges, taxes, dépenses d’énergie et de fluides, ainsi que les services aux bâtiments comme la maintenance multi technique, la sécurité, ou le nettoyage. Un marché de fluide biennal sera en particulier engagé en 2021 pour 3,2 M€ et couvrira les années 2021 et 2022.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 #### Fonctionnement courant de la structure
 
@@ -2557,7 +2496,6 @@ Les dépenses d’investissement prévues par le SGDSN hors GIC pour 2021 sont �
 - 2,4 M€ en AE et 2,3 M€ en CP seront engagés au titre des travaux d’expertise technique incluant l’équipement des laboratoires.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 71 -->
 
 #### Communication électroniques sécurisées de l'État
 
@@ -2588,7 +2526,6 @@ Les dépenses d’investissement prévues par le GIC pour 2021 sont prévues pou
 Le SGDSN a prévu une dotation de 4,4 M€ en AE et 3,7 M € en CP pour les dépenses d’intervention au profit d’entités privées ou publiques qui œuvrent par la veille et la recherche dans le domaine de la défense et la sécurité nationale ainsi que dans le champ de la cyber sécurité. Celles-ci sont notamment l’agence nationale pour la recherche et le groupement d’intérêt public pour l’assistance aux victimes d’actes de cyber malveillance (ACYMA).
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ACTION 2,3 %
 
@@ -2640,7 +2577,6 @@ Conformément au décret n° 2005-1283 du 17 octobre 2005, le Secrétariat gén�
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 73 -->
 
 Les crédits hors titre 2 du Secrétariat général des affaires européennes (SGAE) s’élèvent à 4,2  M€ en AE et en CP et se répartissent de la manière suivante :
 
@@ -2676,7 +2612,6 @@ La direction des services administratifs et financiers (DSAF) du Premier ministr
 Ses missions sont définies par le décret n° 2017-1531 du 3 novembre 2017 et son organisation par l’arrêté du 3 décembre 2019 relatif à l’organisation de la direction des services administratifs du Premier ministre.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Dans ce cadre, la DSAF assure la fonction de soutien des services rattachés au Premier ministre dans les domaines suivants :
 
@@ -2723,7 +2658,6 @@ Enfin, en lien avec le chef de cabinet du Premier ministre, elle exerce le souti
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 75 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -2781,7 +2715,6 @@ Le site Ségur-Fontenoy implique des dépenses relatives au fonctionnement coura
 Les autres dépenses liées au bâtiment Ségur-Fontenoy comprennent principalement le nettoyage, le gardiennage, la sécurité incendie et l'accueil (3,5 M€ en AE et 3,3 M€ en CP), les fluides (1,4 M€ en AE et 0,9 M€ en CP), la maintenance et les travaux divers (0,8 M€ en AE et 0,7 M€ en CP).
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 #### 2. Dépenses immobilières des sites historiques domaniaux et de baux privés (12,7 M€ en AE et 7,5 M€ en CP)
 
@@ -2836,7 +2769,6 @@ Les dépenses se déclinent en deux postes :
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 77 -->
 
 #### 4. Dépenses informatiques et de télécommunications (12,5 M€ en AE et 12,1 M€ en CP)
 
@@ -2879,7 +2811,6 @@ Ces dépenses concernent également les prestations d’assistance technique en 
 Les moyens mutualisés (1 M€ en AE et CP) regroupent diverses prestations intellectuelles (audits-études-expertises), l’ensemble des formations spécifiques (certifications-qualifications), les coûts afférents à l’opération de reprise d’une partie de l’activité du standard du ministère des affaires sociales ainsi que la prestation d’assistance de proximité (0,4 M€ en AE et CP).
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Les dépenses de téléphonie (0,8 M€ en AE et 0,8 M€ CP) regroupent les abonnements et les communications de la téléphonie mobile et fixe, cryptées ainsi que le coût d’abonnements au service de SMS de masse.
 
@@ -2926,7 +2857,6 @@ Ces crédits sont destinés aux dépenses suivantes :
 - les frais de fonctionnement du service de santé au travail ;
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 79 -->
 
 - la cellule d’écoute comprenant un dispositif de prévention de risques psychosociaux et un dispositif d’accompagnement des agents s’estimant en situation de discrimination ou victime d’agression sexuelle ;
 
@@ -2981,7 +2911,6 @@ Les autres dépenses de fonctionnement du Défenseur des droits (notamment les d
 Les autres dépenses sont constituées de frais de représentation (0,7 M€ en AE et CP), des frais de déplacements (2,4 M€ en AE et CP), ainsi que de dépenses diverses telles des prestations de services et études (0,4  M€ en AE et CP), des dépenses de séminaires et actions de communication (0,2 M€ en AE et CP) et des dépenses de fonctionnement courant (0,6 M€ en AE et CP).
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p080-t170 pages=80 -->
 - **Titre** : DÉPENSES D'INVESTISSEMENT
@@ -3023,7 +2952,6 @@ Les crédits d’intervention sur l’action 10 s’élèvent à 8,3 M€ en AE
 - 0,1 M€ afin de maintenir un soutien pérenne à la Fondation pour la recherche scientifique (FRS) à la suite de la dissolution du GIP Conseil supérieur de la formation et de la recherche scientifique.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 81 -->
 
 ### ACTION 3,5 %
 
@@ -3067,7 +2995,6 @@ Créé par le décret n° 2000-393 du 10 mai 2000, le Conseil d’orientation de
 - décrire les évolutions et les perspectives à moyen et long terme des régimes de retraite légalement obligatoires, au regard des évolutions économiques, sociales et démographiques, et élaborer, au moins tous les cinq ans, des projections de leur situation financière ;
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - apprécier les conditions requises pour assurer la viabilité financière à terme de ces régimes ;
 
@@ -3106,7 +3033,6 @@ Le décret n° 2016-1441 du 25 octobre 2016 en fixe sa composition et son foncti
 Créé par décret du 7 octobre 2003, pérennisé par la loi du 19 décembre 2005 de financement de la sécurité sociale pour 2006, le Haut Conseil pour l’avenir de l’assurance maladie (HCAAM) est une instance de réflexion et de propositions, rassemblant tous les acteurs du système d’assurance maladie et des personnalités qualifiées, qui contribue à une meilleure connaissance des enjeux, du fonctionnement et des évolutions envisageables des politiques d’assurance maladie.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 83 -->
 
 Il a pour mission d’évaluer le système, de décrire la situation financière et les perspectives des régimes d’assurance maladie, d’apprécier les conditions requises pour assurer leur pérennité à terme et de veiller à la cohésion du système au regard de l’égal accès à des soins de haute qualité et d’un financement juste et équitable.
 
@@ -3141,7 +3067,6 @@ Il est compétent dans trois domaines :
 - la réduction de l’empreinte carbone de la France.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Il rend chaque année un rapport sur :
 
@@ -3190,7 +3115,6 @@ Les quatre missions de France Stratégie font appel à l'ensemble des activités
 - l'évaluation : France Stratégie est chargé d’animer les comités (CICE, Suivi des aides aux entreprises) présidés par le Premier ministre où doivent être présentés des résultats de recherche académique. En 2020, elle poursuivra, en outre, l'évaluation des mesures contenues dans les ordonnances réformant le code du travail ;
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 85 -->
 
 - l’élaboration de propositions en réponse aux demandes du Gouvernement, et notamment les études et recherches induites par les rapports pluridisciplinaires.
 
@@ -3243,7 +3167,6 @@ L’essentiel de leurs ressources provient de la subvention pour charges de serv
 - financer à hauteur de 40 % minimum et les études et travaux de recherches conçus et réalisés par les organisations syndicales sous leur propre responsabilité.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ACTION 3,9 %
 
@@ -3290,7 +3213,6 @@ Pour la mise en œuvre de cette action, la MILDECA s’appuie sur un groupement 
 Le centre interministériel de formation anti-drogue (CIFAD), GIP qui avait pour objet l’organisation d’actions de formations spécialisées, principalement dans les domaines de la lutte contre les trafics et le blanchiment dans une zone géographique prioritaire (zone des Caraïbes) a été dissous au 31 mars 2020 et ses missions reprises par l’Office anti-stupéfiants (OFAST, rattaché au ministère de l'Intérieur, P176).
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 87 -->
 
 La MILDECA bénéficie également du produit de la vente après jugement des biens des trafiquants saisis et confisqués, qui alimente le fonds de concours « Produits des cessions des biens confisqués dans le cadre de la lutte contre les produits stupéfiants », dit « fonds de concours drogues » (1-2-00864). Le montant des rattachements sur ce fonds de concours s'élève à 25,7 M€ pour l'année 2019. La MILDECA redistribue ces crédits, selon une clef de répartition actée en réunion interministérielle en 2007, aux ministères de l’Intérieur, de la Justice et de l’Économie (direction générale des douanes et droits indirects) en vue de financer des projets en matière de lutte contre les trafics de stupéfiants  ; 10 % des crédits sont alloués à des actions de prévention.
 
@@ -3315,7 +3237,6 @@ La lutte contre les drogues et les conduites addictives appelle une approche int
 Ce volet doit permettre d’améliorer la connaissance des routes de la drogue et d’accroître la coordination entre les ministères concernés par une mutualisation des moyens et des actions.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p088-t150 pages=88 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3358,7 +3279,6 @@ Les actions de cet opérateur sont détaillées dans la partie « opérateurs 
 Les dépenses d’investissement permettent le financement de matériels contribuant à la lutte contre le trafic de stupéfiants. Ce type de projets n'est pas financé sur les crédits issus de la loi de finances, d'où l'absence de budgétisation supra, mais sur les ressources tirées du produit de cessions de biens confisqués selon les projets annuels proposés sur le fonds de concours 1-2-00864 « Produit des cessions de biens confisqués dans le cadre de la lutte contre les produits stupéfiants » par les ministères régaliens. Par dérogation, les ressources du fonds de concours sont gérées en année N+1 : le fonds de concours 2020 sera ouvert en gestion en mars 2021 au plus tard.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 89 -->
 
 ### DÉPENSES D'INTERVENTION
 
@@ -3400,7 +3320,6 @@ Les missions de la direction interministérielle du numérique (DINUM) consisten
 Ces missions appellent une grande variété de métiers et de formats d’action : la DINUM opère le réseau d’échanges de données et de communications électroniques (réseau interministériel de l’État - RIE), veille à la qualité, à la sécurité et à la maîtrise des coûts des  grands socles informatiques (cloud, bases de données, infrastructures profondes). Elle autorise le lancement des nouveaux grands projets informatiques et intervient pour éviter leurs dérives. Elle soutient la diffusion dans l’administration de la culture et des méthodes numériques (utilisations des données, recours aux méthodes agiles), la coopération avec la société civile et les écosystèmes innovants ( open data, GOV TECH). Elle collabore avec les services compétents en matière d’achat, de gestion des ressources humaines, de travail législatif ou de négociations internationales pour ce qui concerne le numérique ou les systèmes d’information.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p090-t212 pages=90 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3441,7 +3360,6 @@ Les dépenses de fonctionnement sont présentées ci-dessous, en distinguant les
 Les crédits de fonctionnement du programme TECH.GOUV portés par le programme 129 (une autre partie est portée par le programme 352 « Fonds pour l'accélération du financement des start-up d'État »), soit 16,4  M€ en AE et 13,3 M€ en CP, doivent permettre de développer les projets ci-dessous :
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 91 -->
 
 #### Labelliser les solutions et outils numériques recommandés (mission LABEL)
 
@@ -3490,7 +3408,6 @@ Cette mission a vocation à appuyer la transformation publique par le numérique
 - en mesurant la qualité des services numériques perçue par les usagers et les agents publics, et en conduisant les plans d’amélioration continue en la matière.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 La direction de programme a pour mission d’anticiper, évaluer et préparer les incidences sociétales et juridiques de la transformation numérique et de la politique de l’État en la matière.
 
@@ -3539,7 +3456,6 @@ Le département ISO des infrastructures et des services opérés est en charge d
 - les avances de crédits sujettes à remboursement par voie de transfert en gestion ou de refacturation, pour des prestations réalisées au bénéfice de différentes administrations (accès au RIE mutualisé ou non, usage des services de transport de cœur de réseau et des services associés au réseau, matériels ou prestations spécifiques nécessaires à l’utilisation du RIE).
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 93 -->
 
 L’écart de la ressource entre AE et CP correspond aux restes à payer résultant notamment de commandes pluriannuelles (financement du backbone du réseau interministériel).
 
@@ -3560,7 +3476,6 @@ La DINUM dispose de 4 fonds de concours hors titre 2 sur le programme 129  :
 - le fonds de concours n° 1-2-00523 dont les versements sont faits par le FIPHFP (Fonds pour l’insertion des personnes handicapées dans la fonction publique). Un rattachement est attendu en 2021 à hauteur de 0,7 M€.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -3605,7 +3520,6 @@ En second lieu, l'Institut national des hautes études de la Sécurité et de la
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 95 -->
 
 En 2021, deux opérateurs du programme 129 disparaissent. En premier lieu, les missions du centre interministériel de formation anti-drogues (CIFAD) sont reprises par l’Office anti-stupéfiant (OFAST) qui relève du ministère de l'intérieur, conduisant à sa suppression. En second lieu, l'Institut national des hautes études de la Sécurité et de la Justice (INHESJ) disparaît au 31 décembre 2020.
 
@@ -3629,7 +3543,6 @@ En 2021, deux opérateurs du programme 129 disparaissent. En premier lieu, les m
 Le plafond d’emplois des opérateurs résulte de la disparition de l’INHESJ (- 63 ETP) et pour l’IHEDN de l'impact de l'extension en année pleine du schéma d'emplois de 2020  de - 6 ETPT.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLF 2021 -->
 
 ## OPÉRATEURS
 
@@ -3682,7 +3595,6 @@ D’autre part, l’institution poursuit ses projets relatifs à ses missions pr
 - optimisation du parc immobilier dont l’Ordre est propriétaire (schémas directeurs, programmation pluriannuelle d’investissement, réaménagement et optimisation de certains espaces non-occupés) ;
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2021 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 97 -->
 
 - mise en œuvre du plan pluriannuel d’investissement (phase 1 – prévision d’intervention sur 10 ans, soit 26 millions d’euros) ;
 
@@ -3722,7 +3634,6 @@ L'Ordre de la Légion d'honneur a l'obligation de pourvoir à l'entretien de ses
 La dotation en fonds propres constitue à cet effet une ressource minimale pour assurer l'entretien courant et le maintien aux normes de ce patrimoine immobilier, ainsi que pour acquérir divers mobiliers et matériels à immobiliser, indispensables au fonctionnement de l'Ordre. Cette dotation ne permet toutefois pas de financer tous les travaux de restauration nécessaires dans le cadre de la préservation du patrimoine national, c'est pourquoi les grands chanceliers successifs ont engagé, depuis plusieurs années déjà, une politique de recours à des mécènes et/ou donateurs dans le but de participer à ce financement.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLF 2021 -->
 
 Par ailleurs, les différentes opérations d'investissement réalisées, en matière de restauration, de rénovation, de mise aux normes, d'extension, de sécurisation, induisent un coût de fonctionnement substantiel en matière de contrats de maintenance des installations, de nettoyage des surfaces et de gardiennage qui jusqu'alors sont financés à enveloppe constante.
 
@@ -3770,7 +3681,6 @@ Les 6 emplois rémunérés par d’autres programmes en fonction au sein de la G
 Le plan stratégique 2019 / 2022 a pour objectif le recentrage des activités de l’IHEDN sur son cœur de métier en augmentant la qualité de service rendu tout en diminuant son coût de production. Il s’articule autour des quatre axes suivants :
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2021 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 99 -->
 
 - construire une nouvelle offre de formation et d’études d’excellence ;
 
@@ -3826,7 +3736,6 @@ L'écart entre la SCSP prévue en LFI pour 2020 et l'inscription au BI 2020 est 
 (1) LFI ou LFR le cas échéant
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLF 2021 -->
 
 Le plafond d’emplois de 83 ETPT en 2021 traduit l’impact de l'extension en année pleine (-5 ETPT) du schéma d'emplois 2020 (-9 ETP).
 
@@ -3862,7 +3771,6 @@ L’année 2021 sera la 25e année d’observations du champ des addictions par 
 L'écart entre la SCSP prévue en LFI et l'inscription au BI 2020 est égal au montant de la réserve de précaution.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2021 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 101 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -3897,7 +3805,6 @@ Il s'ajoute au poste transféré au même titre en provenance du ministère de l
 ### MINISTRE CONCERNÉ : JEAN CASTEX, PREMIER MINISTRE
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Protection des droits et libertés Programme n° 308 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3952,7 +3859,6 @@ La mutualisation des fonctions support entre les différentes autorités indépe
 ### INDICATEUR 3.4 Part des bénéficiaires de l'obligation d'emploi prévue par la loi n°87-517 du 10 juillet 1987
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 105 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3985,7 +3891,6 @@ Les missions de la Commission nationale de l’informatique et des libertés (CN
 - information et conseil du grand public et des responsables de traitement par son service des relations avec les publics (1.1) ;
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 - traitement des saisines reçues par son service des plaintes (1.2) ;
 
@@ -4022,7 +3927,6 @@ Dans un délai de deux mois, soit soixante jours, suivant la notification de la 
 L’indicateur retenu s’attache à mesurer la performance de la CNCTR à l’égard de l’usager, entendu ici comme toute personne présentant une réclamation : en fixant à la CNCTR un délai maximal de soixante jours pour répondre aux réclamations qui lui sont présentées, l’indicateur garantit, d’une part, que toute personne disposera d’une réponse expresse de la commission avant d’exercer, le cas échéant, son droit de recours auprès du Conseil d’État et, d’autre part, que l’éventuel recours contentieux pourra intervenir systématiquement dans de meilleurs délais que ceux prévus faute de réponse de la  commission.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 107 -->
 
 #### Comité consultatif national d’éthique pour les sciences de la vie et de la santé (CCNE)
 
@@ -4057,7 +3961,6 @@ Les traitements de données à caractère personnel intéressant la sûreté de 
 Le sous-indicateur CNIL 1.3 met en évidence le nombre de vérifications conduites auprès des services gestionnaires de fichiers par le service du droit d’accès indirect de la CNIL.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### Indicateur « Taux d'effectivité du suivi des prises de position des autorités administratives indépendantes »
 
@@ -4113,7 +4016,6 @@ Commission d’accès aux documents administratifs (CADA)
 Sources des données : les données sont fournies respectivement par le secrétariat général de la Commission et par la direction des services administratifs et financiers (DSAF) du Premier  ministre.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 109 -->
 
 Modalités de calcul : les résultats sont obtenus à partir du quotient suivant :
 
@@ -4160,7 +4062,6 @@ En 2019, la Commission a eu à traiter en entrée 6 884 saisines, ce qui constit
 Seuls les dossiers faisant l’objet d’un avis de la Commission ou d’une ordonnance de son président sont pris en compte, ainsi que l’examen de la recevabilité de l’ensemble des saisines. Les agents de la Commission répondent toutefois également à de nombreuses demandes de renseignements téléphoniques ou par mail, qui sont elles-mêmes en forte augmentation.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 C’est pourquoi il n’est pas envisagé à court terme de diminution du nombre de dossiers traités par agent.
 
@@ -4195,7 +4096,6 @@ Ce contexte de sollicitation massive du service des relations avec les publics, 
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 111 -->
 
 Précisions méthodologiques
 
@@ -4250,7 +4150,6 @@ Sources de données  : les données sont fournies par le secrétariat général 
 Modalités de calcu l : les données s’appuient sur l’utilisation d’un système automatisé de gestion et d’information dans lequel est saisi chaque événement de la procédure de traitement pour chaque demande (date d’enregistrement de la demande, date de départ de la lettre de notification). Le délai affiché correspond à la moyenne du nombre de jours entre la date d’enregistrement et la date de notification pour l’ensemble des demandes inscrites aux séances de l’année.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -4281,7 +4180,6 @@ Deux observations peuvent toutefois être formulées :
 - les prévisions 2019 et 2020 avaient été définies de façon ambitieuse, dans une optique de mobilisation des services, mais en sous-estimant en partie l’importance de « l’effet RGPD » qui a pu être constaté en 2018 et qui s’est confirmé par la suite, et le temps consacré à la coopération européenne pour les agents du service des plaintes ;
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 113 -->
 
 - la dégradation du délai constatée en 2019 doit être relativisée (+ 12,5 %) compte tenu des volumes entrants en nette hausse (+ 27 %) et de la complexification du traitement des saisines reçues, ce qui démontre la mobilisation des équipes.
 
@@ -4324,7 +4222,6 @@ Compte tenu des échéances électorales locales et des nouvelles compétences d
 La crise épidémique a eu pour effet, cette année, de ralentir quelque peu l’instruction des dossiers en cours du CCNE, et le délai moyen de leur instruction. Le Comité ayant basculé sur des sujets liés au Covid-19 sans pour autant laisser les dossiers amorcés précédemment totalement de côté. Une amélioration sanitaire dans les prochains mois devrait permettre au Comité de diminuer le délai d’instruction pour les prochaines années 2022 et 2023.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### Commission d'accès aux documents administratifs (CADA)
 
@@ -4375,7 +4272,6 @@ Modalités de calcul : somme des missions de vérifications conduites sur l’an
 Pour l’année 2020, la prévision est également à la baisse pour des raisons strictement conjoncturelles.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 115 -->
 
 - La crise sanitaire a entraîné la suspension des missions de contrôle sur sites dans les lieux de privation de liberté
 
@@ -4406,7 +4302,6 @@ Le plan de retour progressif à la pleine activité de la CNCTR adopté le 20 av
 Sous réserve de l’évolution de la pandémie, la CNCTR espère, à ce jour, atteindre l’objectif révisé de 75 contrôles réalisés au cours de l’année 2020.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### Commission nationale de l’informatique et des libertés (CNIL)
 
@@ -4451,7 +4346,6 @@ Modalités de calcul : une requête ciblée sur AGORA permet de recenser tous le
 Commission nationale de l’informatique et des libertés (CNIL)
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 117 -->
 
 Sources des données : les données sont issues de l’application métier utilisée par le service des sanctions.
 
@@ -4488,7 +4382,6 @@ Cette effectivité doit être considérée au regard, d’une part, de la qualit
 La prévision 2020 et la cible pour les années suivantes sont maintenues à 90 % de suivi effectif des mises en demeure adressées aux responsables de traitement.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### OBJECTIF
 
@@ -4511,7 +4404,6 @@ La CNCDH, créée en 1947 et refondée par la loi n°2007-292 du 5 mars 2007, es
 Créé par la loi du 17 janvier 1989, le Conseil supérieur de l’audiovisuel (CSA) a pour mission de garantir la liberté de communication audiovisuelle en France. La loi du 30 septembre 1986, modifiée à de nombreuses reprises, lui confie de larges responsabilités, parmi lesquelles : la protection des mineurs et des consommateurs, l’organisation des campagnes électorales à la radio et à la télévision, l’attribution des fréquences aux opérateurs, ainsi que le fait de veiller au respect de l'expression pluraliste des courants d'opinion, de la dignité de la personne humaine et à la rigueur dans le traitement de l'information. De plus, le Conseil est chargé de « veiller à la défense et à l’illustration de la langue et de la culture françaises » sur les antennes. Il a également pour missions de veiller à l’accessibilité des programmes de la télévision aux personnes souffrant d'un handicap auditif ou visuel ; de veiller à la représentation de la diversité de la société française dans les médias ; de contribuer aux actions en faveur de la protection de la santé, etc. Pour toutes ces missions, le Conseil procède régulièrement à la publication d’avis, de rapports, d’études, et formule chaque année des propositions d’évolution de la législation et de la réglementation du secteur de l’audiovisuel. En intervenant publiquement par la voix de ses représentants lors d’événements nationaux et internationaux, il contribue à la visibilité des grands enjeux liés au secteur de l’audiovisuel et à l’animation du débat public sur ces thèmes.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 119 -->
 
 ### INDICATEUR 2.1 – Développer et offrir une expertise reconnue permettant d'éclairer avec réactivité la décision politique ou le débat public
 
@@ -4581,7 +4473,6 @@ La contribution du CSA au débat public revêt différentes formes  :
 Modalités de calcul : Du 1er janvier au 31 décembre de  l’année N,  nombre de  rapports et  études publiés, nombre d’interventions du Président et des membres du CSA devant les commissions parlementaires et nombre de modifications proposées.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -4620,7 +4511,6 @@ Les efforts se poursuivent et portent sur les marges de progrès identifiées :
 - l’adaptation des téléservices de saisine et de formalités préalables (nouveaux scénarios, amélioration de l’information des usagers sur les éléments ayant une incidence sur la recevabilité des dossiers) et l’adaptation de l’application métier interne (« back office ») dans le cadre du Schéma directeur des systèmes d’information de la CNIL 2019-2021.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 121 -->
 
 Enfin, le dispositif de télétravail déployé à compter du 1er trimestre 2020 a permis de limiter les effets du confinement sur l’activité de la direction de la conformité de la CNIL.
 
@@ -4649,7 +4539,6 @@ Au plan international , l’activité de la CNCDH a également été intense. Au
 Par ailleurs, en vertu des engagement pris à la Conférence de Bruxelles, la CNCDH est étroitement associée au circuit de l’exécution des arrêts européens, et le ministère des Affaires étrangères saisit de façon systématique la CNCDH, soit pour recueillir ses observations sur les bilans d’exécution que déposera le gouvernement devant le Comité des ministres, soit pour recueillir ses suggestions sur  les  plans d’exécutions envisagés.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 La CNCDH a également été sollicitée par les instances internationales, Rapporteurs spéciaux des Nations unies et Commissaire aux droits de l’homme du Conseil de l’Europe notamment, dans le contexte de la crise sanitaire et de la mise en œuvre de l’état d’urgence, afin de participer au contrôle des engagements internationaux de la France en matière de respect effectif des droits et libertés fondamentaux pendant cette période de crise.
 
@@ -4696,7 +4585,6 @@ La prévision 2021 est estimée comme la moyenne des réalisations constatées e
 Les cibles 2022 et 2023 sont estimées sur la base de la moyenne entre la prévision actualisée 2020 et la prévision 2021. Elles ne prennent pas en compte le potentiel d’évolution lié au projet de fusion des deux entités CSA-HADOPI.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 123 -->
 
 ### OBJECTIF
 
@@ -4725,7 +4613,6 @@ Concernant la fonction « ressources humaines », le faible nombre de personnes 
 Enfin, la CNIL poursuit les efforts entrepris pour se conformer à la loi du 10 juillet 1987 sur le taux d’emploi des personnes handicapées.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### INDICATEUR transversal *
 
@@ -4790,7 +4677,6 @@ Les dépenses propres de l’institution, valorisation des dépenses de masse sa
 Après une période de baisse régulière, ce ratio devrait néanmoins connaître une légère augmentation au cours de l’année 2020 avec la mise en œuvre du bureau virtuel des délégués afin que l’Institution réponde aux exigences de la directive européenne relative à la RGPD.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 125 -->
 
 Ce projet, d’un montant global d’environ 800 000 €, implique plusieurs tranches d’investissements et concerne pour l’année 2020 l’acquisition de serveurs, de licences pour un coût estimatif de 460 000 €.
 
@@ -4819,7 +4705,6 @@ Par ailleurs, le parc des serveurs de l’institution s’est enrichi d’un nou
 Les investissements réalisés durant cet exercice impacté fortement par la crise sanitaire, amènent la CNIL à un niveau d’équipement lui permettant de maintenir son activité, et qui devrait entraîner une baisse du ratio d’efficience bureautique sur les exercices 2021 à 2023.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### INDICATEUR transversal *
 
@@ -4881,7 +4766,6 @@ Le ratio susmentionné ne prend pas en compte le potentiel d’évolution lié a
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 127 -->
 
 Précisions méthodologiques
 
@@ -4942,7 +4826,6 @@ Les effectifs gérants du Conseil correspondent aux ETPT affectés au départeme
 Les effectifs du Conseil avaient vocation à augmenter en 2020 pour arriver à saturation du plafond d’emplois, désormais fixé à 290 ETPT en raison de l’évolution des missions de l’institution. La crise sanitaire a entraîné un report de la mise en œuvre d’une partie de ces nouvelles attributions et des recrutements afférents. En conséquence, les effectifs gérés en 2020 sont estimés à 310 agents. En 2021, 2022 et 2023, l’augmentation des effectifs initialement prévue en 2020 devrait entraîner la saturation du plafond d’emplois, les effectifs gérés passant alors de 310 à 315 agents.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Concernant les effectifs gérants, il n’est pas prévu de recrutement dans les prochaines années. Les autorisations de recours au temps partiel accordées à deux agents du département des ressources humaines arrivant à échéance en 2021, sous réserve d’absences imprévues ou de nouvelles demandes de passage à temps partiel, les effectifs gérants devraient légèrement augmenter et passer de 7,78 en 2021 à 8 en 2022 et 2023.
 
@@ -5003,7 +4886,6 @@ Modalités de calcul : les résultats sont obtenus à partir du quotient suivant
 - dénominateur : ETPT totaux.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 129 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -5042,7 +4924,6 @@ Elle conduit par ailleurs des actions de sensibilisation des agents, en lien ave
 Pour illustration, en 2019, la CNIL a enregistré une hausse de son taux, compte tenu de la reconnaissance de la situation de handicap d’un agent en poste, portant le total à 6 bénéficiaires de ce dispositif au sein de la CNIL. Cette situation est maintenue pour l’année suivante avec un ajustement lié à la hausse du plafond d’emploi (208 ETPT en 2019 et 220 en 2020).
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Protection des droits et libertés Programme n° 308 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5081,7 +4962,6 @@ Pour illustration, en 2019, la CNIL a enregistré une hausse de son taux, compte
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Protection des droits et libertés Programme n° 308 131 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -5118,7 +4998,6 @@ Pour illustration, en 2019, la CNIL a enregistré une hausse de son taux, compte
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Protection des droits et libertés Programme n° 308 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- tableau id=p132-t226 pages=132 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -5140,7 +5019,6 @@ Pour illustration, en 2019, la CNIL a enregistré une hausse de son taux, compte
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 133 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5163,7 +5041,6 @@ Pour illustration, en 2019, la CNIL a enregistré une hausse de son taux, compte
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 135 -->
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -5210,7 +5087,6 @@ Pour 2021, le plafond d'emplois du programme 308 "Protection des droits et liber
 - l'impact du schéma d'emplois 2021 sur 2021 s'élevant à + 14 ETPT correspondant aux créations d'emplois pour la CNIL (+ 10 ETPT), pour le Défenseur des droits (+ 2 ETPT) et pour la HATVP (+2 ETPT) ;
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - des transferts en PLF à hauteur de 4 ETPT suite à la prise en charge des missions de la Commission de déontologie de la fonction publique par la Haute autorité pour la transparence de la vie publique ;
 
@@ -5258,7 +5134,6 @@ Le schéma d'emplois pour 2021 est de + 27 ETP et correspond aux éléments suiv
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 137 -->
 
 <!-- tableau id=p137-t174 pages=137 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -5281,14 +5156,12 @@ L'effectif du programme 308 se compose essentiellement d'agents contractuels (67
 La forte proportion des contractuels au sein de la Commission nationale de l'informatique et des libertés (CNIL) et du Défenseur des droits (DDD) découle de la nécessité de disposer de profils très spécialisés, pour lesquels il n'existe pas de filière organisée au sein de la fonction publique, en rapport avec l'objet des études qui leurs sont confiées.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### RECENSEMENT DU NOMBRE D'APPRENTIS
 
 Nombre d'apprentis pour l'année scolaire 2020-2021 :  3
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 139 -->
 
 <!-- tableau id=p139-t136 pages=139 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -5352,7 +5225,6 @@ En outre, il est prévu un montant de 90 000 € au titre du versement de l'all
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 La prévision d'exécution 2020 hors compte d'affectation spéciale (CAS) "Pensions" s'élève à 43 470 355 €.
 
@@ -5385,7 +5257,6 @@ Les autres variations de personnel s'élèvent à 45 000 € et sont constitué
 Le coût moyen d'entrée supérieur au coût moyen de sortie pour les agents contractuels s'explique par le recrutement de profils spécialisés.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 141 -->
 
 <!-- tableau id=p141-t136 pages=141 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -5418,7 +5289,6 @@ Le montant des mesures catégorielles est de 103 300 € pour 2021 et comprend 
 Le montant global de l'action sociale relative au programme "Protection des droits et libertés" s'élève à 557 600  € composé majoritairement des dépenses concernant la restauration collective pour un montant de 305 000 € pour 466 agents.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -5458,7 +5328,6 @@ La prévision du solde des engagements non couverts par des paiements au 31 déc
 L’écart entre les AE et le CP sur l’exercice 2021 résulte du réengagement du bail des locaux du CGLPL et d’un rééquilibrage entre AE et CP pour la HATVP.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 143 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5484,7 +5353,6 @@ En complément de sa mission de régulateur de la protection des données person
 La régulation des données personnelles portée par la CNIL se veut donc équilibrée dans son architecture, reposant sur deux piliers d’importance égale : en amont, l’accompagnement des opérateurs avec le développement d’instruments de sécurité juridique, d’actions et d’outils sectoriels d’accompagnement (packs de conformité, certification, codes de conduite, référentiels, service dédié à l’accompagnement des délégués à la protection des données) ; en aval, le contrôle de la mise en œuvre des traitements, à travers la gestion des plaintes, les enquêtes et les sanctions.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Les moyens de la Commission sont constitués de crédits de personnel, de fonctionnement, d’investissement et d’intervention.
 
@@ -5528,7 +5396,6 @@ La CNIL poursuit également ses missions de conseil et d’expertise de haut niv
 Il s’agit des coûts liés aux activités de contrôles, y compris au niveau européen, mais également aux coûts des déplacements, de l’hébergement, des frais de missions, ainsi que des frais de traductions juridiques et de signification des actes. La CNIL doit faire face à un accroissement constant du nombre de plaintes.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 145 -->
 
 - Les dépenses de sensibilisation des publics et de communication pour un montant de 0,4 M€ en AE et CP.
 
@@ -5557,7 +5424,6 @@ Les dépenses d’investissement sont prévues à hauteur de 180 000 € sur l
 Les dépenses d’intervention sont constituées des cotisations d’adhésions versées à des associations, dont l’Association Francophone des Autorités de Protection des Données Personnelles (AFAPDP) pour un montant de 6 000 €.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ACTION 36,0 %
 
@@ -5591,7 +5457,6 @@ La loi n° 2013-1028 du 15 novembre 2013 a redonné au Conseil le pouvoir de nom
 Le CSA est consulté sur tous les projets de lois et de décrets concernant l’audiovisuel. Il peut être saisi de demandes d'avis ou d'études par le Gouvernement, les présidents de l'Assemblée nationale ou du Sénat et les commissions compétentes de ces deux assemblées. Il est également consulté par l’Autorité de la concurrence sur des pratiques potentiellement restrictives de la concurrence et les concentrations économiques intervenant dans le secteur audiovisuel.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 147 -->
 
 Le projet de loi relatif à la communication audiovisuelle et à la souveraineté culturelle à l’ère numérique, adopté par la commission des affaires culturelles de l’Assemblée nationale en première lecture en mars 2020, prévoit notamment la réunion du CSA et de la Haute Autorité pour la diffusion des œuvres et la protection des droits sur internet (HADOPI) au sein d’une autorité renommée Autorité de régulation de la communication audiovisuelle et numérique (ARCOM). Cette fusion devrait intervenir à compter du 1er janvier 2021.
 
@@ -5630,7 +5495,6 @@ Les dépenses de fonctionnement du Conseil se répartissent comme suit :
 Des éléments complémentaires sont présentés dans l'annexe « jaune » du PLF sur les autorités administratives indépendantes.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ACTION 6,1 %
 
@@ -5660,7 +5524,6 @@ Depuis 2017, le Contrôleur général des lieux de privation de liberté a stabi
 Les compétences de l’institution ainsi que la structure dédiée à leur réalisation sont actuellement stabilisées.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 149 -->
 
 <!-- tableau id=p149-t162 pages=149 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5706,7 +5569,6 @@ L’action 06 retrace les moyens de trois autorités indépendantes : la Commiss
 La Commission d’accès aux documents administratifs (CADA) créée par la loi n° 78-753 du 17 juillet 1978, est une autorité administrative indépendante qui a pour mission de veiller au respect de la liberté d’accès aux documents administratifs et aux archives publiques ainsi qu’à l’application du chapitre II de la loi relative à la réutilisation des informations publiques. Plus particulièrement :
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - elle émet des avis sur le caractère communicable de documents administratifs dont la communication a été refusée par l’autorité administrative qui les détient, ou, en cas de litige, sur les modalités d’accès ou encore en matière de réutilisation d’informations publiques ; dans ces domaines de compétences, la saisine de la CADA est un préalable obligatoire à l’exercice de tout recours contentieux ;
 
@@ -5731,7 +5593,6 @@ Les missions du CCNE ont été complétées par la loi n° 2011-814 du 7 juillet
 Par ailleurs, le CCNE établit et rend public un rapport annuel d'activités qui est remis au Président de la République et au Parlement. Ce rapport est étendu aux domaines de compétences de l'Agence de biomédecine et aux neurosciences. Il doit en particulier faire la synthèse des rapports d'activités que lui adressent chaque année les espaces de réflexion éthiques régionaux et interrégionaux créés par l'arrêté du 4 janvier 2012 relatif à la constitution, à la composition et au fonctionnement des espaces de réflexion éthique régionaux et interrégionaux.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 151 -->
 
 ### 3. Commission nationale consultative des droits de l’homme
 
@@ -5774,7 +5635,6 @@ Elle décerne chaque année le « Prix des droits de l’homme de la Républiqu
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -5805,7 +5665,6 @@ Les dépenses d'intervention figurant sur cette action correspondent à la remi
 L'organisation de la remise du « Prix des Droits de l’Homme de la République française – Liberté – Égalité – Fraternité » aux lauréats, qui se tient chaque année au mois de décembre à Paris, engendre également des frais de mission et de représentation qui sont imputés aux dépenses de fonctionnement de la CNCDH.
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 153 -->
 
 ### ACTION 22,1 %
 
@@ -5837,7 +5696,6 @@ En second lieu, il dispose d’une gamme importante d’outils juridiques pour r
 Par ailleurs, au titre de la promotion de l’égalité et de l’accès aux droits, le Défenseur des droits peut engager toute initiative de nature à assurer la prévention d’actes ou de comportements portant atteinte au respect des droits et des libertés individuelles ou à l’égalité de traitement (actions de communication, instauration de partenariats, développement d’études ou propositions d’évolution de la législation et de la règlementation).
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p154-t188 pages=154 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5870,7 +5728,6 @@ La répartition prévisionnelle des dépenses, pour 2021, se décline ainsi :
 - 0,8 M€ en AE et en CP pour couvrir les dépenses résiduelles de fonctionnement courant non-mutualisées avec les services du Premier ministre, essentiellement la gestion de la plateforme téléphonique et du service courrier ainsi que celle des locaux mis à disposition des agents affectés en région. L’année 2020 sera notamment marquée par une déconcentration de l’activité du Défenseur des droits avec l’installation de juristes confirmés en régions (métropole et outre-mer) pour renforcer l’appui au réseau des délégués et permettre qu’un nombre toujours plus significatif de dossiers soit traité au niveau local.
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 155 -->
 
 ### ACTION 7,7 %
 
@@ -5904,7 +5761,6 @@ Ce répertoire vise à renforcer la transparence du processus d’élaboration d
 La loi n° 2019-828 du 6 août 2019 de transformation de la fonction publique confie enfin à la Haute Autorité, depuis le 1er février 2020, le contrôle des allers-retours des agents publics (pour les trois fonctions publiques) entre le secteur public et le secteur privé (pantouflage, rétro-pantouflage et cumul d’activités). Ce contrôle est obligatoire pour un certain nombre d’emplois dont le niveau hiérarchique ou la nature des fonctions le justifie et dont la liste a été fixée par le décret n° 2020-69 du 30 janvier 2020 relatif aux contrôles déontologiques dans la fonction publique. La Haute Autorité peut par ailleurs être saisie pour avis pour tous les autres emplois lorsque le contrôle exercé au niveau local par l’autorité hiérarchique ou le référent déontologue n’a pas permis de lever les doutes sur une situation.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 De plus, la loi prévoit que la Haute Autorité doit effectuer, pendant les trois années suivant son avis, un contrôle des réserves qu’elle aura émises dont le non-respect pourra entraîner des sanctions disciplinaires (mission nouvelle qui n’était pas exercée jusqu’alors par la Commission de déontologie de la fonction publique).
 
@@ -5957,7 +5813,6 @@ La répartition prévisionnelle des dépenses de fonctionnement pour 2021 se dé
 - 0,7 M€ en AE et CP au titre des dépenses informatiques (gestion et pilotage du système d’information, développement d’applicatifs).
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 157 -->
 
 ### DÉPENSES D’INVESTISSEMENT
 
@@ -6009,7 +5864,6 @@ Les autres dépenses (énergie, entretien des locaux, entretien du véhicule, fo
 La CNCTR devrait faire face en 2021 à des modifications du cadre législatif applicable au renseignement, affectant son champ de compétence.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ACTION 0,6 %
 
@@ -6053,7 +5907,6 @@ L’essentiel des dépenses de fonctionnement consistent en remboursement aux se
 ### MINISTRE CONCERNÉ : JEAN CASTEX, PREMIER MINISTRE
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Présidence française du Conseil de l'Union européenne en 2022 Programme n° 359 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -6094,14 +5947,12 @@ Pour coordonner efficacement l’ensemble de ces manifestations et les dépenses
 En reconduisant l'expérience concluante de la présidence française de 2008, il a été décidé que le SGPFUE serait placé sous l’autorité du Premier ministre, ce qui souligne son caractère interministériel et son importance au sein de l’action du Gouvernement. Ce choix donne plus de visibilité et de transparence dans l’autorisation parlementaire puis dans l’exécution budgétaire, et facilite les économies d’échelle. Il est conforme à l’esprit de la LOLF, et avait fait l’objet d’une appréciation positive par la Cour des comptes à l’issue de la présidence de 2008.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2021 Présidence française du Conseil de l'Union européenne en 2022 PRÉSENTATION STRATÉGIQUE Programme n° 359 161 -->
 
 Le succès de la présidence française en 2022 est d’autant plus crucial que plusieurs textes d'importance capitale pour l'Union européenne vont être débattus et adoptés pendant son mandat. Il s'agit des actes faisant partie des 6 initiatives clés de la Commission européenne, à savoir le Pacte vert européen, une Europe adaptée à l'ère du numérique, une économie au service des personnes, une Europe plus forte sur la scène internationale, la promotion du mode de vie européen et un nouvel élan pour la démocratie européenne. Enfin, la clôture de la Conférence pour l'avenir de l'Europe est prévue au cours de la présidence française.
 
 La présidence tournante donne à l’État-membre l'opportunité de laisser son empreinte sur les dossiers prioritaires qu’il fera avancer, mais aussi de renforcer son image auprès de ses partenaires et de sensibiliser ses citoyens au fonctionnement des institutions de l’Union européenne.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Présidence française du Conseil de l'Union européenne en 2022 Programme n° 359 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6118,7 +5969,6 @@ La stratégie de performance du programme s’articule autour d’un objectif un
 S’agissant d’un programme support, il n’est pas prévu d’indicateur d’efficacité socio-économique.
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2021 Présidence française du Conseil de l'Union européenne en 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 359 163 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -6147,7 +5997,6 @@ S’agissant d’un programme support, il n’est pas prévu d’indicateur d’
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Présidence française du Conseil de l'Union européenne en 2022 Programme n° 359 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -6168,7 +6017,6 @@ S’agissant d’un programme support, il n’est pas prévu d’indicateur d’
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2021 Présidence française du Conseil de l'Union européenne en 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 359 165 -->
 
 <!-- tableau id=p165-t226 pages=165 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -6181,7 +6029,6 @@ S’agissant d’un programme support, il n’est pas prévu d’indicateur d’
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Présidence française du Conseil de l'Union européenne en 2022 Programme n° 359 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6248,7 +6095,6 @@ La ventilation présentée ci-après sera susceptible de faire l’objet d’aju
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2021 Présidence française du Conseil de l'Union européenne en 2022 JUSTIFICATION AU PREMIER EURO Programme n° 359 167 -->
 
 <!-- tableau id=p167-t424 pages=167-168 -->
 - **Titre** : PAP 2021/ Programme 359 : PRESIDENCE FRANCAISE DE L'UNION EUROPEENNE
@@ -6295,10 +6141,8 @@ La ventilation présentée ci-après sera susceptible de faire l’objet d’aju
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Présidence française du Conseil de l'Union européenne en 2022 Programme n° 359 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2021 Présidence française du Conseil de l'Union européenne en 2022 JUSTIFICATION AU PREMIER EURO Programme n° 359 169 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -6334,7 +6178,6 @@ Totaux 47 439 494 79 159 555 0 0
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Présidence française du Conseil de l'Union européenne en 2022 Programme n° 359 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -6379,7 +6222,6 @@ Observation : Les réunions formelles du Conseil européen, qui se tiennent à B
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2021 Présidence française du Conseil de l'Union européenne en 2022 JUSTIFICATION AU PREMIER EURO Programme n° 359 171 -->
 
 <!-- tableau id=p171-t150 pages=171 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2016
 
@@ -92,7 +91,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Services nationaux de transport conventionnés de voyageurs
 
@@ -101,7 +99,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### SERVICES NATIONAUX DE TRANSPORT CONVENTIONNÉS DE VOYAGEURS
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Services nationaux de transport conventionnés de voyageurs Mission PRÉSENTATION DU COMPTE PLR 2016 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -124,7 +121,6 @@ b) les contributions liées au matériel roulant des services nationaux de trans
 c) les dépenses relatives aux enquêtes de satisfaction sur la qualité de service et aux frais d'études et de missions de conseil juridique, financier ou technique directement liés à l'exercice par l'État de ses responsabilités d'autorité organisatrice des services nationaux de transport conventionnés de voyageurs.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2016 Services nationaux de transport conventionnés de voyageurs ÉQUILIBRE DU COMPTE ET RECETTES Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -144,7 +140,6 @@ c) les dépenses relatives aux enquêtes de satisfaction sur la qualité de serv
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Services nationaux de transport conventionnés de voyageurs Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2016 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -159,7 +154,6 @@ c) les dépenses relatives aux enquêtes de satisfaction sur la qualité de serv
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2016 Services nationaux de transport conventionnés de voyageurs RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -182,7 +176,6 @@ c) les dépenses relatives aux enquêtes de satisfaction sur la qualité de serv
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Services nationaux de transport conventionnés de voyageurs Mission RÉCAPITULATION DES CRÉDITS PLR 2016 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -199,7 +192,6 @@ c) les dépenses relatives aux enquêtes de satisfaction sur la qualité de serv
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2016 Services nationaux de transport conventionnés de voyageurs RÉCAPITULATION DES CRÉDITS Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -214,7 +206,6 @@ c) les dépenses relatives aux enquêtes de satisfaction sur la qualité de serv
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 785 -->
 
 # Exploitation des services nationaux de transport conventionnés
 
@@ -230,7 +221,6 @@ c) les dépenses relatives aux enquêtes de satisfaction sur la qualité de serv
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Exploitation des services nationaux de transport conventionnés Programme n° 785 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -249,7 +239,6 @@ Pour sa part, SNCF Mobilités est pleinement mobilisée pour redresser l’offre
 Le présent programme a essentiellement vocation à couvrir le financement de la part de la compensation relative à l’exploitation des trains d’équilibre du territoire, la part de la compensation relative à la contribution de l’État aux investissements concernant la maintenance de régénération du matériel roulant existant, relève du second programme de ce compte d’affectation spéciale.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2016 Exploitation des services nationaux de transport conventionnés RAPPORT ANNUEL DE PERFORMANCES Programme n° 785 17 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -264,7 +253,6 @@ Le présent programme a essentiellement vocation à couvrir le financement de la
 ### INDICATEUR 2.1 Régularité des services nationaux de transport conventionnés
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Exploitation des services nationaux de transport conventionnés Programme n° 785 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -303,7 +291,6 @@ Source des données : SNCF Mobilités Mode de calcul : le remplissage est calcul
 Pour l’année 2016, la contribution à l’exploitation ramenée aux véhicules-kilomètres est estimée à 8,83 €/véhicules-km sur la base des éléments provisoires communiqués par SNCF Mobilités (les données définitives seront transmises dans le rapport annuel d’activité transmis fin mai par l’exploitant). La forte hausse de cet indicateur par rapport à 2015 s’explique par la hausse de la compensation versée au titre de l’exploitation des TET (+30 % en 2016), afin de prendre en compte la diminution des recettes réelles qui se traduit également dans l’augmentation du déficit d’exploitation des TET constaté, dont la trajectoire de la précédente convention s’était éloignée.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2016 Exploitation des services nationaux de transport conventionnés OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 785 19 -->
 
 Pour l’année 2016, les éléments transmis par SNCF Mobilités permettent d’évaluer le taux de remplissage à 34 %, stable par rapport à 2015. Pour obtenir ce résultat, SNCF Mobilités et l’État ont fait le choix d’encourager une politique de « petits prix », mise en œuvre par l’exploitant, afin de lutter contre le covoiturage et les autocars de longue distance. Malgré une baisse du panier-moyen par voyageur, le remplissage des trains est maintenu, enjeu jugé comme prioritaire par l’entreprise dans le climat concurrentiel actuel très fort.
 
@@ -337,7 +324,6 @@ Les résultats de la régularité des TET en 2016 se situent à un niveau moindr
 D’une manière générale, les trains ont souffert des limitations de vitesse et du moindre débit provoqué par les importantes campagnes de travaux qui fragilisent sensiblement la production avec un effet domino dans les zones denses dès qu’un train se trouve en retard. Les lignes utilisant du matériel thermique ont également connu une baisse de leur performance du fait de l'ancienneté du matériel et de sa faible fiabilité.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Exploitation des services nationaux de transport conventionnés Programme n° 785 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -376,7 +362,6 @@ D’une manière générale, les trains ont souffert des limitations de vitesse 
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2016 Exploitation des services nationaux de transport conventionnés PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 785 21 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -407,7 +392,6 @@ D’une manière générale, les trains ont souffert des limitations de vitesse 
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Exploitation des services nationaux de transport conventionnés Programme n° 785 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p022-t237 pages=22 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -426,7 +410,6 @@ D’une manière générale, les trains ont souffert des limitations de vitesse 
 (*) y.c. FDC et ADP
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2016 Exploitation des services nationaux de transport conventionnés PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 785 23 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -455,7 +438,6 @@ D’une manière générale, les trains ont souffert des limitations de vitesse 
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Exploitation des services nationaux de transport conventionnés Programme n° 785 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -502,7 +484,6 @@ L’arrêté du 18 mars 2016 portant report de crédits a permis le report de 10
 L’article 5 de la loi n°2016-1918 du 29 décembre 2016 de finances rectificative pour 2016 a ouvert 65 M€ de taxe d’aménagement du territoire (TAT) supplémentaires au bénéfice du CAS (AE=CP).
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2016 Exploitation des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 785 25 -->
 
 <!-- tableau id=p025-t161 pages=25 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -538,7 +519,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 +reports 2015 +mouvements réglementaires +FDC +ADP +fongibilité asymétrique +LFR
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Exploitation des services nationaux de transport conventionnés Programme n° 785 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -573,7 +553,6 @@ En 2016, seul un versement à SNCF Mobilités est intervenu : il a eu pour objet
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2016 Exploitation des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 785 27 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -592,7 +571,6 @@ Les crédits de l’action n° 2 ont permis :
 - de poursuivre les prestations confiées au conseil juridique recruté par l’AO afin de l’assister notamment dans la négociation de la prochaine convention des TET.
 
 <!-- p. 29 -->
-<!-- entete-page: PROGRAMME 786 -->
 
 # Matériel roulant des services nationaux de transport conventionnés
 
@@ -608,7 +586,6 @@ Les crédits de l’action n° 2 ont permis :
 <!-- /sommaire -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -635,7 +612,6 @@ Aux termes de l’article 5.2.3.2. de la convention TET, un programme d’invest
 Pour l’année 2016, les investissements réalisés dans le cadre de ce programme d’investissement ont permis la mise en circulation de rames rénovées sur la ligne Bordeaux-Toulouse-Marseille-Nice (poursuite des rénovations pour cette ligne) améliorant ainsi la qualité du service et le confort à bord de ces trains. Une partie du programme a également été destinée aux locomotives des lignes Paris-Caen-Cherbourg, Paris-Limoges-Toulouse, Paris-Clermont-Ferrand et Paris-Troyes-Belfort.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2016 Matériel roulant des services nationaux de transport conventionnés RAPPORT ANNUEL DE PERFORMANCES Programme n° 786 31 -->
 
 L’État a en outre décidé d’apporter un soutien très important au renouvellement des matériels roulants. Des précisions ont été apportées par le Secrétaire d’État aux Transports lors des annonces du 12 janvier 2017 sur les modalités d’acquisition de ces nouveaux matériels. Ainsi, sur les lignes structurantes qui imposent notamment des caractéristiques spécifiques de vitesse (Paris-Limoges-Toulouse et Paris-Clermont-Ferrand), un appel d’offres a été lancé par SNCF Mobilités. S’agissant de la Transversale Sud (Bordeaux-Toulouse-Marseille), des réflexions sont engagées sur le choix du matériel roulant à retenir pour cette ligne structurante qui se dote progressivement d’infrastructures nouvelles à grande vitesse également à prendre en compte (contournement de Nîmes-Montpellier et à plus long terme Grand Projet ferroviaire du Sud-Ouest, appelé GPSO, sur l’axe-Bordeaux-Toulouse).
 
@@ -650,7 +626,6 @@ Ces investissements s’ajoutent à ceux relatifs aux 34 rames neuves en cours d
 ### INDICATEUR 1.2 Nombre de trains supprimés à cause d'une défaillance du matériel roulant (du point de vue de l'usager)
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -689,7 +664,6 @@ Source des données : SNCF Mobilités Mode de calcul : cet indicateur (le nombre
 Cet objectif traduit la performance globale de la contribution au matériel roulant des services nationaux de transport conventionnés de voyageurs. Du point de vue de l’efficience de la gestion, la performance est évaluée par l’indicateur « contribution au matériel roulant rapportée aux véhicules-kilomètres ». Cet indicateur a pour finalité d’évaluer les efforts financiers publics déployés pour assurer la bonne disponibilité du matériel roulant nécessaire à l’exploitation des trains d’équilibre du territoire du fait des travaux de maintenance de régénération réalisés.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2016 Matériel roulant des services nationaux de transport conventionnés OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 786 33 -->
 
 L’indicateur relatif au nombre de trains supprimés du fait d’une cause « matériel roulant » permet d’évaluer, du point de vue de l’usager, l’amélioration de la qualité du service apportée par la régénération du matériel roulant, laquelle est financée par la convention d’exploitation des trains d’équilibre du territoire. Les défaillances de matériel roulant sont la première cause de suppression de trains, mettant ainsi en exergue la moyenne d’âge élevée des matériels roulants nécessaires à l’exploitation des trains d’équilibre du territoire et leur fragilité qui en découle. Le programme d’investissement engagé a notamment pour but de réduire leur nombre.
 
@@ -700,7 +674,6 @@ Sur la base des premiers éléments transmis par SNCF Mobilités, l’indicateur
 Le projet annuel de performances qui sera établi pour le projet de loi de finances pour 2018 permettra de communiquer la valeur exacte de ces deux indicateurs pour 2016.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -735,7 +708,6 @@ Le projet annuel de performances qui sera établi pour le projet de loi de finan
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2016 Matériel roulant des services nationaux de transport conventionnés PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 786 35 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -764,7 +736,6 @@ Le projet annuel de performances qui sera établi pour le projet de loi de finan
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p036-t237 pages=36 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -784,7 +755,6 @@ Le projet annuel de performances qui sera établi pour le projet de loi de finan
 (*) y.c. FDC et ADP
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2016 Matériel roulant des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 786 37 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -817,7 +787,6 @@ L’exécution budgétaire du CAS n’a porté que sur le programme 785, étant 
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p038-t161 pages=38 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -853,7 +822,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 +reports 2015 +mouvements réglementaires +FDC +ADP +fongibilité asymétrique +LFR
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2016 Matériel roulant des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 786 39 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -890,7 +858,6 @@ En effet, les délais nécessaires à l’élaboration et la conclusion de la no
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 

@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2019
 
@@ -88,7 +87,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: LA POLITIQUE TRANSVERSALE -->
 
 # Lutte contre l’évasion et la fraude fiscales
 
@@ -97,7 +95,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### LUTTE CONTRE L’ÉVASION ET LA FRAUDE FISCALES
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Lutte contre l’évasion et la fraude fiscales DPT LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### LISTE DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -109,7 +106,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Lutte contre l’évasion et la fraude fiscales DPT 9 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE
 
@@ -132,7 +128,6 @@ S'agissant de la DGFiP, celle-ci poursuit l'objectif d'améliorer l'efficacité 
 Un des axes majeurs consiste à détecter efficacement les incohérences déclaratives et exploiter les informations de différentes sources pour mieux cibler les affaires et réaliser ainsi des contrôles du bureau ou sur place à bon escient. C’est pourquoi, l’administration fiscale met en œuvre de nouvelles modalités d’exploitation des données pour améliorer la programmation (analyse-risque, datamining) tout en mobilisant ses services de recherche qui recueillent des informations autres que déclaratives. Ainsi, les projets informatiques du Service du contrôle fiscal visent à automatiser la conception, l'exploitation et le suivi de listes de dossiers. Le ciblage fin réalisé par la Mission Requêtes et Valorisation (MRV), permettra d'atteindre ces objectifs au moyen d'un silo intégrant de façon décloisonnée des données de nature et d'origine différentes, adossé au suivi rapproché de l'exploitation des dossiers sélectionnés. La DGFiP tirera tous les bénéfices de ces avancées innovantes en développant également le recours au traitement de données non structurées (text-mining), l’exploitation des données ouvertes dans le respect du règlement général sur la protection des données (RGPD) ou encore le recours à des data-scientists. Par ailleurs, les services de recherche restent positionnés sur le terrain pour recueillir les informations notamment auprès des partenaires externes (Justice, Police, gendarmerie, organismes sociaux…) à des fins de recoupement avec les données déclarées et de détection de la fraude fiscale. Les services de contrôle sont organisés au plan local pour assurer une meilleure coordination des travaux.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Lutte contre l’évasion et la fraude fiscales DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### LUTTER CONTRE LES DIFFERENTES FORMES DE FRAUDE
 
@@ -153,7 +148,6 @@ Pour être efficace tout en étant dissuasif, la lutte contre la fraude doit abo
 [^1]: 1 Détails communiqués en annexe 2
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Lutte contre l’évasion et la fraude fiscales DPT 11 -->
 
 La lutte contre la fraude réside également dans les actions facilitant le recouvrement de sommes éludées :l’action menée depuis plus de quatre ans par le service de traitement des déclarations rectificatives (STDR) des contribuables détenant des avoirs à l’étranger a permis à ces derniers de venir régulariser leur situation. Depuis la fin de l'année 2017, aucun nouveau dossier n'est accepté par ce service, en raison de la mise en œuvre de l’échange automatique de renseignements sur les avoirs financiers détenus à l'étranger. Plus récemment, les mesures de la loi ESSOC (application d’un taux d’intérêt de retard réduit à 50 %, développement de la procédure de régularisation, encadrement juridique d’un contrôle à la demande pour une meilleure sécurité juridique…) encouragent le civisme fiscal et permettent d’améliorer le recouvrement de l'impôt.
 
@@ -174,7 +168,6 @@ Enfin, la priorité accordée à la recherche des infractions relatives au manqu
 [^2]: 2 Détail des résultats du contrôle fiscal en annexe 1
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Lutte contre l’évasion et la fraude fiscales DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### RÉCAPITULATION DES AXES, SOUS-AXES ET OBJECTIFS DE PERFORMANCE
 
@@ -187,7 +180,6 @@ Améliorer l'efficacité du recouvrement, de la lutte contre la fraude fiscale e
 Améliorer l'efficacité du recouvrement, de la lutte contre la fraude fiscale et du traitement des dépenses publiques
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Lutte contre l’évasion et la fraude fiscales DPT 13 -->
 
 ### LA LUTTE CONTRE LA FRAUDE FISCALE
 
@@ -229,7 +221,6 @@ Il comprend, au dénominateur, le nombre total des opérations principales de co
 Les majorations appliquées en cas de défaillances déclaratives sont exclues de son périmètre. En effet, elles ne correspondent pas toujours à un comportement frauduleux.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Lutte contre l’évasion et la fraude fiscales DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 - Sous indicateur : “Part des opérations en fiscalité internationale”
 
@@ -274,7 +265,6 @@ Cet indicateur peut être impacté par une rectification ou un dégrèvement exc
 Dans ces conditions, le cap fixé à l'horizon 2020 est maintenu et le niveau de cible stabilisé à 14 %.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Lutte contre l’évasion et la fraude fiscales DPT 15 -->
 
 ### LA LUTTE CONTRE LA FRAUDE DOUANIÈRE
 
@@ -320,7 +310,6 @@ S’agissant du nombre de contentieux à enjeu, la cible fixée est ambitieuse e
 S’agissant du «taux de contrôle positif en matière de dédouanement», la cible 2018 est établie à 4,3 % et a été fixée en fonction de la tendance récente, le résultat du taux d’efficacité du ciblage de 2017 de 5,4 % constituant un score exceptionnel.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Lutte contre l’évasion et la fraude fiscales DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -335,7 +324,6 @@ S’agissant du «taux de contrôle positif en matière de dédouanement», la c
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Lutte contre l’évasion et la fraude fiscales DPT 17 -->
 
 ### PRÉSENTATION DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -366,7 +354,6 @@ La maîtrise des coûts de gestion de la DGFIP au profit d’une efficience accr
 Par ailleurs, la DGFiP participe à la modernisation de l’action publique au travers de la mise en œuvre du prélèvement à la source de l’impôt sur le revenu, de la politique immobilière de l’État et la simplification des démarches administratives au bénéfice des particuliers et des entreprises.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Lutte contre l’évasion et la fraude fiscales DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ### MANIERE DONT LE PROGRAMME CONTRIBUE A LA POLITIQUE TRANSVERSALE
 
@@ -396,7 +383,6 @@ La stratégie du programme « Facilitation et sécurisation des échanges » ser
 En premier lieu, la sortie du Royaume-Uni de l’Union européenne (le «Brexit»), en cas d’absence d’accord se traduira à partir du 30 mars 2019 par le rétablissement de formalités et de contrôles des marchandises et des passagers, en provenance et à destination de ce pays. Quelle que soit la conclusion des négociations entre la Commission européenne et le Royaume-Uni – existence ou non d’une période transitoire, éventuelle conclusion d’un nouvel accord d’association – la douane française se prépare, en lien avec les autres administrations concernées, les gestionnaires d’infrastructures de transports et les entreprises, à la gestion de cette nouvelle frontière dans l’objectif de ne pas affecter la fluidité des échanges et en portant une attention toute particulière à la région des Hauts de France et au lien transmanche. En 2019, 350 douaniers seront recrutés dans le cadre des 700 recrutements prévus à ce titre sur la période 2018 – 2020.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Lutte contre l’évasion et la fraude fiscales DPT 19 -->
 
 Dans ce contexte, la certification des opérateurs du commerce extérieur et la dématérialisation des formalités douanières sont, plus que jamais, une priorité dans un double objectif d’attractivité de notre économie et de compétitivité de nos entreprises. Un investissement particulier sera consacré par le réseau douanier à la mise au standard du nouveau code des douanes de l’Union, avant le 1ermai 2019, des procédures douanières des opérateurs du commerce extérieur. Par ailleurs, l’entrée en vigueur de la loi pour un État au service d’une société de confiance permettra à la douane de renforcer ses fonctions de conseil et d’accompagnement des entreprises notamment à travers la délivrance de rescrits, le certificat d’information et la mise en œuvre du droit au contrôle et du droit à l’erreur. Enfin, la douane maintiendra sa contribution au rétablissement de nos comptes publics en poursuivant la modernisation du dispositif de collecte des recettes qui lui sont confiées. Dans l’objectif, annoncé par le Ministre de l’action et des comptes publics, de constitution d’une agence du recouvrement des prélèvements obligatoires, une première étape importante sera marquée par la loi de finances pour 2019 avec le rapprochement du recouvrement douanier avec celui de la direction générale des finances publiques pour les taxes recouvrées comme la taxe sur la valeur ajoutée. S’appuyant sur ces nouveaux outils et sur son réseau d’unités terrestres et aéromaritimes, les priorités de la douane demeurent la lutte contre les produits stupéfiants et les contrefaçons, les trafics d’armes et contre les flux financiers illicites nourrissant le financement du terrorisme. Une priorité toute particulière est donnée à la lutte contre la contrebande de tabac et de cigarettes, en soutien au programme national de lutte contre le tabac annoncé par le Gouvernement en juillet 2018. Cette priorité bénéficiera, à partir de mai 2019, de la mise en œuvre, sous la responsabilité de la douane, d’un système de traçabilité des produits du tabac indépendant de l’industrie. Enfin, la douane maintiendra sa contribution au rétablissement de nos comptes publics en poursuivant la modernisation du dispositif de collecte des recettes qui lui sont confiées. Dans l’objectif, annoncé par le Ministre de l’action et des comptes publics, de constitution d’une agence du recouvrement des prélèvements obligatoires, une première étape importante sera marquée par la loi de finances pour 2019 avec le rapprochement du recouvrement douanier avec celui de la direction générale des finances publiques pour les taxes recouvrées comme la taxe sur la valeur ajoutée. Plus globalement, les gains de productivité tirés de la modernisation de ses processus, notamment fiscaux, dans le cadre du programme de transformation «action publique 2022» permettront, en 2019, une contribution de la douane à la réduction de l’emploi public à hauteur de 100 emplois. La création nette d’emplois douaniers en 2019 s’établira ainsi à 250 en 2019 (+350 au titre du Brexit ; -100 au titre de la transformation de l’action publique).
 
@@ -411,12 +397,10 @@ Dans un contexte de mondialisation des échanges et de massification des flux, l
 Dans cette perspective, le SARC est également en charge de la production de l’intégralité des analyses de risques et études à vocation opérationnelle portant sur l’avant dédouanement, le dédouanement et la fiscalité. Il développe également les techniques du datamining. Les analyses de risque produites par le SARC sont exploitées au niveau des services déconcentrés par les cellules de renseignement et de pilotage des contrôles (CRPC) dont la fonction principale vise le pilotage et la programmation des contrôles des services opérationnels. Le SARC s’appuie tant sur les leviers douaniers tels que les CRPC, les services centraux ou bien le réseau des attachés douaniers à l’étranger, que sur des coopérations interministérielles (DGFiP, DGCCRF, etc.), communautaires (OLAF et TAXUD) ou internationales.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Lutte contre l’évasion et la fraude fiscales DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Dans le même temps, l’action de contrôle et répressive de la douane sera concentrée sur les fraudes les plus marquées, en exploitant plus systématiquement le patrimoine de données de la douane au moyen d’outils de datamining et d’intelligence artificielle d’une part et en tirant profit des nouveaux pouvoirs et outils créés ou renforcés par le projet de loi relatif à la lutte contre la fraude d’autre part. La douane apportera de plus, via son service de douane judiciaire, une contribution active à l’affectation d’officiers fiscaux judiciaires au sein du ministère de l’action et des comptes publics prévue par ce projet de loi.
 
 <!-- p. 21 -->
-<!-- entete-page: ANNEXES -->
 
 # Lutte contre l’évasion et la fraude fiscales
 
@@ -425,7 +409,6 @@ Dans le même temps, l’action de contrôle et répressive de la douane sera co
 ### LUTTE CONTRE L’ÉVASION ET LA FRAUDE FISCALES
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Lutte contre l’évasion et la fraude fiscales DPT ANNEXES PLF 2019 -->
 
 ### TABLE DE CORRESPONDANCE DES OBJECTIFS DU DPT ET DES OBJECTIFS DES PAP
 
@@ -438,7 +421,6 @@ Dans le même temps, l’action de contrôle et répressive de la douane sera co
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2019 Lutte contre l’évasion et la fraude fiscales ANNEXES DPT 23 -->
 
 ### LES RÉSULTATS DES OPÉRATIONS DE CONTRÔLE FISCAL
 
@@ -451,7 +433,6 @@ Le tableau ci-après fait apparaître les résultats obtenus en matière de cont
 ### RÉSULTATS DU CONTRÔLE FISCAL
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Lutte contre l’évasion et la fraude fiscales DPT ANNEXES PLF 2019 -->
 
 ((1) Les chiffres indiqués sont nets des réductions de déficits pour l’impôt sur les sociétés et l’impôt sur le revenu. (2) (3) (6) et (7) Résultats inclus du STDR pour les années 2014, 2015, 2016 et 2017. (4) Contrôle sur pièces de TVA immobilière et prélèvement sur les profits immobiliers, et plus-values immobilières inclus. À partir de 2011, les contributions sociales et les taxes suivantes sont incluses : taxe d’apprentissage, taxe sur les salaires, TVS, PEEC, FPC, CAP, cotisation minimale TP, TASCOM, CAP et CVAE. (5) Y compris la relance des défaillants.
 
@@ -484,7 +465,6 @@ La répartition des résultats entre les différents impôts traduit cette anné
 Au total, les montants rectifiés proviennent pour 44,2 % de la vérification de grandes entreprises (chiffre d’affaires supérieur à 152,4 millions d’euros pour les entreprises de vente ou 76,6 millions d’euros pour les prestataires de service). La part des directions nationales, qui contrôlent les grandes entreprises et les contribuables disposant de revenus élevés, et des DIRCOFI en charge des entreprises de taille intermédiaire, est ainsi prépondérante. En 2017, ces directions ont réalisé 37,5 % des contrôles, pour 77,7 % des droits nets.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2019 Lutte contre l’évasion et la fraude fiscales ANNEXES DPT 25 -->
 
 ### Des délais de contrôle en diminution
 
@@ -521,7 +501,6 @@ S'agissant de l'impôt sur le revenu, les résultats du contrôle au titre de l�
 La déclaration pré-remplie, enrichie des revenus de capitaux mobiliers en 2008, permet de limiter certaines erreurs déclaratives dont la correction relevait auparavant de la mission de contrôle.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Lutte contre l’évasion et la fraude fiscales DPT ANNEXES PLF 2019 -->
 
 Le montant des droits supplémentaires issus du contrôle d’initiative est en recul mais la généralisation des pôles de contrôle revenus patrimoine (PCRP) permet la mise en place d’équipes dédiées au contrôle.
 
@@ -563,7 +542,6 @@ Le montant global des sommes recouvrées est en baisse en 2017, compte tenu de l
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2019 Lutte contre l’évasion et la fraude fiscales ANNEXES DPT 27 -->
 
 Indépendamment des rectifications notifiées sur le fondement de l’article 57 du CGI, les services de contrôle peuvent, sur le fondement de l’acte anormal de gestion, refuser la déduction de charges facturées par des entités domiciliées à l’étranger. Ce fondement juridique a été utilisé à 154 reprises en 2017 pour notifier un montant égal à 177 M€ de rectifications en base.
 
@@ -613,7 +591,6 @@ Ce dispositif permet d’imposer les revenus perçus par une personne domicilié
 En 2017, ce dispositif a été appliqué à 32 reprises pour un montant de rectifications de 21 M€ (en base).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Lutte contre l’évasion et la fraude fiscales DPT ANNEXES PLF 2019 -->
 
 - L’article 209 B du CGI
 
@@ -634,7 +611,6 @@ Cet article vise à lutter contre les versements faits à destination de pays à
 En 2017, ce dispositif a été appliqué à 24 reprises pour un montant de rectifications de 8 M€ (en base).
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2019 Lutte contre l’évasion et la fraude fiscales ANNEXES DPT 29 -->
 
 ### FOCUS SUR L’ACTIVITÉ DE CONTRÔLE FISCAL À CARACTÈRE RÉPRESSIF ET PÉNAL
 
@@ -672,7 +648,6 @@ La commission des infractions fiscales a examiné, au cours de l’année 2017, 
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Lutte contre l’évasion et la fraude fiscales DPT ANNEXES PLF 2019 -->
 
 ### Répartition par catégorie socioprofessionnelle
 
@@ -719,7 +694,6 @@ La commission des infractions fiscales a examiné, au cours de l’année 2017, 
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2019 Lutte contre l’évasion et la fraude fiscales ANNEXES DPT 31 -->
 
 ### L'ORGANISATION DU CONTRÔLE FISCAL ET LA LUTTE CONTRE LA FRAUDE FISCALE
 
@@ -754,7 +728,6 @@ Les services disposent de trois sources de programmation, dont la combinaison co
 - L’analyse risquequi repose sur le croisement des bases de données de la DGFiP et vise à identifier par des requêtes informatiques des incohérences et des ruptures de comportement. En matière d’analyse risque, les directions locales bénéficient du soutien des pôles de programmation mis en place en septembre 2016 dans les DIRCOFI (voir infra). Les pôles prennent en charge les travaux informatiques les plus complexes et identifient, pour généralisation au niveau de l’interrégion, les requêtes les plus pertinentes.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Lutte contre l’évasion et la fraude fiscales DPT ANNEXES PLF 2019 -->
 
 - La recherche d’informations fiscalesqui repose sur la mobilisation et la fiscalisation de renseignements externes (police, gendarmerie, justice, affaires sociales, douane…) et incombe au plan local et interrégional aux brigades de contrôle et de recherche (BCR) et au plan national à la Direction nationale des enquêtes fiscales (DNEF). Cette source de programmation est positionnée sur le terrain répressif. Premier maillon de la chaîne du contrôle fiscal, la recherche est une activité dont le pilotage et le suivi sont essentiels pour la réalisation des objectifs du contrôle fiscal, notamment en matière de lutte contre la fraude.
 
@@ -787,7 +760,6 @@ Le contrôle fiscal prend plusieurs formes complémentaires. Les trois modalité
 - Le contrôle sur place ou « contrôle fiscal externe » consiste en la vérification de la comptabilité des entreprises ou en l’examen de la situation fiscale personnelle des particuliers (ESFP).
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2019 Lutte contre l’évasion et la fraude fiscales ANNEXES DPT 33 -->
 
 La vérification de comptabilité permet de confronter les déclarations du redevable avec l’examen sur place (en général dans les locaux de l’entreprise) des écritures comptables en vue de contrôler la sincérité de ces déclarations. L’ESFP permet à l’administration de vérifier la cohérence entre d’une part les revenus déclarés et d’autre part la situation patrimoniale, la situation de trésorerie et les éléments de train de vie des membres du foyer fiscal. Cette procédure comprend l’examen des comptes bancaires.
 
@@ -812,7 +784,6 @@ La mission de contrôle fiscal est exercée par des services différents avec ch
 Le contrôle fiscal est assuré par trois niveaux de contrôle (national, inter-régional, et départemental) qui correspond à une segmentation du tissu fiscal des entreprises (grandes, moyennes, petites).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Lutte contre l’évasion et la fraude fiscales DPT ANNEXES PLF 2019 -->
 
 ### L'organisation du contrôle fiscal au niveau national
 
@@ -847,7 +818,6 @@ La Direction des vérifications nationales et internationales (DVNI) est chargé
 Elle est composée de 26 brigades spécialisées par secteur socio-professionnel, d'un service composé de 24 consultants financiers et internationaux et de 11 brigades spécialisées dans l'expertise des systèmes comptables informatisées (BVCI).
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2019 Lutte contre l’évasion et la fraude fiscales ANNEXES DPT 35 -->
 
 ### L'organisation du contrôle fiscal au niveau interrégional
 
@@ -880,7 +850,6 @@ Outre les formes usuelles de détection des dossiers frauduleux, la DGFiP s'int�
 A cette fin, la DGFiP a constitué, dès 2014, une équipe spécialisée qui analyse les données regroupées issues des applications professionnelles, personnelles et patrimoniales de la DGFiP. Cette cellule dispose ainsi d'une vision globale des entreprises et de leurs dirigeants ou associés afin d'effectuer des travaux informatiques actuellement impossibles ou réalisés de façon dispersée. Elle a étendu ses travaux, depuis juillet 2017, à la recherche des fraudes réalisées par les particuliers.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Lutte contre l’évasion et la fraude fiscales DPT ANNEXES PLF 2019 -->
 
 Les travaux sont menés en liaison étroite avec les huit pôles de programmation inter-régionaux cités infra. Ainsi, ces pôles sont destinataires depuis l'automne 2016, de signalements issus de travaux d'analyse risque ou d'analyse prédictive (data-mining) qu'ils sont chargés de diffuser auprès des directions territoriales de la DGFiP.
 
@@ -909,7 +878,6 @@ Toutefois, de toutes les directions des finances publiques, seule la DNEF est co
 Si ce mode d'investigation est d'ores et déjà bien connu des services de recherche et de programmation, toutes les réponses reçues des tiers sollicités n’ont pas encore été exploitées. D’une manière générale, les services font face à un volume important d’informations à traiter et doivent monter en puissance dans l'exploitation de ces données. Depuis le 1er janvier 2017, date à laquelle la DGFiP s'est dotée d'un outil de suivi des DCNN, plusieurs dizaines de contrôles ayant pour origine une information recueillie dans le cadre de ce dispositif, ont été engagés, mais aucun de ces contrôles n'est, pour l'heure, achevé.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2019 Lutte contre l’évasion et la fraude fiscales ANNEXES DPT 37 -->
 
 ### Des évolutions organisationnelles pour améliorer la détection de la fraude
 
@@ -944,7 +912,6 @@ Forte de cette expérience, la DGFiP souhaite augmenter la fréquence des réuni
 Pour les huit premiers mois de 2018, seize alertes ont été transmises au réseau, impliquant notamment des opérateurs utilisant les services de plates-formes proposant des services de paiement en ligne.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Lutte contre l’évasion et la fraude fiscales DPT ANNEXES PLF 2019 -->
 
 ### La DGFiP a défini des axes prioritaires concernant certains secteurs à risques
 
@@ -981,7 +948,6 @@ Les normes des FEC ont été définies après consultation de la profession (exp
 La part de fichiers conformes remis par les entreprises représente près de 95 % des dossiers, contre 47 % au moment de sa création.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2019 Lutte contre l’évasion et la fraude fiscales ANNEXES DPT 39 -->
 
 #### L’examen de comptabilité
 
@@ -1018,7 +984,6 @@ En outre, les contribuables qui demandent que le contrôle ne soit pas effectué
 Ces dispositions sont applicables aux vérifications de comptabilité engagées à compter du 1 er janvier 2017.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Lutte contre l’évasion et la fraude fiscales DPT ANNEXES PLF 2019 -->
 
 De plus, en l'absence de remise des copies des fichiers soumis à contrôle, en cas de non conservation des données, ou si ces données sont remises sous un format ne respectant pas les normes fixées par arrêté du ministre du budget, une amende de 5 000 euros ou, en cas de rehaussement, à 10 % des droits supplémentaires mis à la charge du contribuable est applicable.
 
@@ -1059,7 +1024,6 @@ Ainsi, ils disposent de trois options pour envoyer leurs factures :
 Cette piste d'audit doit permettre de reconstituer, dans un ordre chronologique, la totalité du processus de facturation, depuis son origine (par exemple, le bon de commande) jusqu'au document facturé c’est-à-dire de reconstituer le processus documenté (bon de commande, bon de livraison, extrait de compte...) d'une opération et de relier les différents documents de ce processus.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2019 Lutte contre l’évasion et la fraude fiscales ANNEXES DPT 41 -->
 
 Outre l’assouplissement des conditions de stockage des factures hors de l’Union européenne, la transposition a adapté les pouvoirs de contrôles de l'administration notamment pour vérifier la fiabilité de la piste d'audit que les entreprises ont mise en place (article L. 13 D du LPF).
 
@@ -1094,7 +1058,6 @@ La Direction nationale des vérifications de situations fiscales (DNVSF) a été
 - la mission de surveillance et de contrôle corrélé des revenus et du patrimoine d’un portefeuille dédié, constitué des dossiers de contribuables à très forts enjeux (DTFE) répondant aux critères suivants : revenu brut supérieur à 2 millions d’euros ou actif brut imposable à l’ISF supérieur à 15 millions d’euros.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Lutte contre l’évasion et la fraude fiscales DPT ANNEXES PLF 2019 -->
 
 La DNVSF procède au contrôle approfondi et global de la situation des contribuables relevant de son portefeuille. Dans ce cadre, elle contrôle tous les impôts ou taxes dont le contribuable est ou devrait être redevable, et notamment l’impôt sur le revenu, l’impôt de solidarité sur la fortune et les droits d’enregistrement (succession et donation),…
 
@@ -1125,7 +1088,6 @@ Plusieurs plans de contrôles ont été réalisés dans ce cadre, qui résultent
 Depuis 2017, le réseau collaboratif de la DGFiP (wiFiP) est utilisé avec succès d'une part, pour décloisonner les échanges entre la cellule opérations coordonnées et les agents des différents services locaux chargés des contrôles, d'autre part, pour accélérer la mutualisation des informations et des procédures.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2019 Lutte contre l’évasion et la fraude fiscales ANNEXES DPT 43 -->
 
 ### LA TRANSVERSALITÉ DE LA LUTTE CONTRE LA FRAUDE : RENFORCER LA COOPÉRATION ENTRE ADMINISTRATIONS
 
@@ -1168,7 +1130,6 @@ Les échanges entre les deux directions empruntent différents canaux :
 [^4]: 4 FICOBA permet d'identifier les banques détenant les comptes d'une personne afin d’exercer, le cas échéant, un droit de communication auprès d'elles.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Lutte contre l’évasion et la fraude fiscales DPT ANNEXES PLF 2019 -->
 
 - des contrôles conjoints ou coordonnés : en 2016, plusieurs contrôles conjoints ont été initiés essentiellement autour de l'activité des hôtels, cafés, restaurants mais également sur des activités de rachat d'or. De même, la DGFiP participe au niveau européen à certains contrôles multilatéraux avec la Douane en raison de problématiques mixtes (application du régime 425) ;
 
@@ -1201,7 +1162,6 @@ Le nombre des agents composant la BNRDF s'élève à une cinquantaine, dont 21 s
 [^5]: 5 Le régime 42 est un régime douanier permettant d'importer en exonération de TVA des biens qui font ensuite l'objet d'une livraison intracommunautaire.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2019 Lutte contre l’évasion et la fraude fiscales ANNEXES DPT 45 -->
 
 #### La Brigade nationale d’enquêtes économiques (BNEE)
 
@@ -1236,7 +1196,6 @@ Aujourd'hui, 26 agents de la DGFiP participent à l’exercice de cette mission 
 Ces mécanismes, qui ne peuvent être mis en œuvre par l’administration fiscale que sur le fondement d’informations obtenues auprès des services de sécurité dans le cadre de la lutte contre les trafics ou du Ministère public à la suite d’investigations pénales, offrent des garanties spécifiques au contribuable. Celui-ci dispose notamment de la faculté de justifier des modalités de financement de son train de vie et de combattre la présomption établie par la DGFiP. Ces dispositifs ont été mis en œuvre plus de 300 fois en 2017.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Lutte contre l’évasion et la fraude fiscales DPT ANNEXES PLF 2019 -->
 
 ### La collaboration entre la DGFiP et la Justice
 
@@ -1275,7 +1234,6 @@ Les notes de renseignement sont marquées par une recrudescence des thématiques
 La DNEF a reçu 2 337 notes de renseignement en provenance de TRACFIN entre le 01/10/2009 et le 31/12/2017.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2019 Lutte contre l’évasion et la fraude fiscales ANNEXES DPT 47 -->
 
 <!-- tableau id=p047-t114 pages=47 -->
 | Période | Nombre d’informations reçues |
@@ -1315,7 +1273,6 @@ De même, dès lors que le contribuable est concerné par un montage abusif publ
 Enfin, dès lors qu'un contrôle est engagé, le contribuable peut demander la mise en œuvre de la procédure de régularisation prévue à l'article L.62 du livre des procédures fiscales et régulariser les erreurs commises dans les déclarations fiscales qu'il a préalablement souscrites.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Lutte contre l’évasion et la fraude fiscales DPT ANNEXES PLF 2019 -->
 
 Conformément à son objectif de prévention et de transparence, la publication de montages fiscaux abusifs vise à sensibiliser les contribuables quant à l'examen de leur situation fiscale et à les inciter à une démarche pro-active dans leurs relations avec l'administration fiscale, y compris en cas de pratiques fiscales abusives. La publication des montages est très suivie par les conseils et directeurs fiscaux. Cette initiative remplit pleinement son objectif de « dissuasion ».
 
@@ -1346,7 +1303,6 @@ En 2017, la France a participé activement au renforcement de la transparence fi
 L'échange de renseignements, qui permet d'obtenir des informations détenues à l'étranger, est un instrument indispensable dans la lutte contre la fraude fiscale. Il prend principalement deux formes : l'échange sur demande et l'échange automatique.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2019 Lutte contre l’évasion et la fraude fiscales ANNEXES DPT 49 -->
 
 LES ÉCHANGES SUR DEMANDE
 
@@ -1387,7 +1343,6 @@ Lors de leur réunion des 14 et 15 avril 2016, les Ministres des Finances du G20
 - l'adhésion à la Convention multilatérale sur l'assistance mutuelle de l'OCDE ou à un réseau d'échange suffisamment important permettant à la fois l'échange automatique d'informations et l'échange d'informations sur demande.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Lutte contre l’évasion et la fraude fiscales DPT ANNEXES PLF 2019 -->
 
 Afin de permettre aux pays considérés comme non-conformes ou partiellement conformes de ne pas figurer sur cette liste, le Forum mondial a mis en place une procédure d’évaluation simplifiée et plus rapide, appelée « fast track », pour constater les éventuelles améliorations en juillet 2017. Cette procédure a incité les pays concernés à progresser rapidement, tant au niveau de leur cadre juridique que de leur pratique de l’échange de renseignements.
 
@@ -1426,7 +1381,6 @@ La France est engagée, par ailleurs, dans plusieurs dispositifs internationaux 
 Depuis 2015 (pour l'année 2014), les États membres s'échangent chaque année les informations sur les montants des salaires, jetons de présence, pensions, produits d'assurance-vie et revenus de la propriété immobilière.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2019 Lutte contre l’évasion et la fraude fiscales ANNEXES DPT 51 -->
 
 Les données qui sont communiquées au titre de ces échanges européens sont celles qui sont déjà disponibles dans les bases de données des administrations fiscales européennes.
 
@@ -1457,7 +1411,6 @@ Ce type d'échange s'effectue également, depuis 2016, avec les États non europ
 Depuis 2016, la France a transmis 49 décisions fiscales anticipées et en a reçu plus de 2000.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Lutte contre l’évasion et la fraude fiscales DPT ANNEXES PLF 2019 -->
 
 Les échanges sur la déclaration pays-par-pays
 
@@ -1497,7 +1450,6 @@ Même si la fraude n'est pas encore avérée, les sociétés présentant des niv
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2019 Lutte contre l’évasion et la fraude fiscales ANNEXES DPT 53 -->
 
 #### Une démarche offensive de sécurisation du recouvrement
 
@@ -1536,7 +1488,6 @@ L'abaissement du seuil de chiffre d'affaires pour la déclaration des prix de tr
 La France poursuivra cet effort en transposant dans la loi la directive DAC6 instituant une obligation de déclaration à la charge des intermédiaires intervenant dans les dispositifs de planification fiscale transfrontières. Dans le cadre de l’action 12 du projet BEPS de l’OCDE, la Commission européenne a en effet proposé d’amender à nouveau la directive 2011/16/UE afin de mettre en place une nouvelle obligation de déclaration à la charge des « monteurs » de dispositifs de planification fiscale, les déclarations devant alors être échangées spontanément et automatiquement entre les administrations fiscales des États membres par l’intermédiaire du réseau commun de communication (CCN).
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Lutte contre l’évasion et la fraude fiscales DPT ANNEXES PLF 2019 -->
 
 Le conseil ECOFIN du 25 mai 2018 a définitivement adopté la directive DAC 6 dont les dispositions devront être transposées en droit interne au plus tard le 31 décembre 2019 pour une mise en œuvre à compter du 1 er juillet 2020.
 
@@ -1567,7 +1518,6 @@ La lutte contre une fraude de plus en plus sophistiquée et internationalisée p
 L'information du Parlement est assurée au moyen de rapports précisant notamment le nombre de mises en œuvre et le montant des indemnisations versées.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2019 Lutte contre l’évasion et la fraude fiscales ANNEXES DPT 55 -->
 
 ### L'ACTIVITÉ DE CONTRÔLE FISCAL À CARACTÈRE RÉPRESSIF ET PÉNAL
 
@@ -1613,7 +1563,6 @@ En 2017, sur les 215 procédures de visite et de saisie réalisées, 114 dossier
 Les éléments recueillis ont également permis de démontrer des transferts de bénéfices (art. 57 du CGI) ou de motiver la mise en œuvre de dispositifs anti-abus.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Lutte contre l’évasion et la fraude fiscales DPT ANNEXES PLF 2019 -->
 
 <!-- tableau id=p056-t114 pages=56 -->
 | Typologies des affaires en L. 16B | 2014 | 2015 | 2016 | 2017 |
@@ -1657,7 +1606,6 @@ Le contribuable n’est informé ni de la saisine de la commission des infractio
 En cas d’avis favorable, le parquet, chargé de la plainte, peut confier l’enquête à la brigade nationale de répression de la délinquance fiscale (BNRDF) dite « police fiscale » placée au sein du ministère de l’Intérieur.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2019 Lutte contre l’évasion et la fraude fiscales ANNEXES DPT 57 -->
 
 La DGFiP est avisée en cours et à l'issue de la procédure judiciaire, par la voie du droit de communication (articles L. 82 C et L. 101 du LPF), des éléments de nature à pouvoir être exploités fiscalement. Ces échanges avec l'autorité judiciaire sont amenés à évoluer dans le cadre du projet de loi relatif à la lutte contre la fraude avec l'automaticité de la transmission au parquet des dossiers de contrôle fiscal remplissant certains critères.
 
@@ -1696,7 +1644,6 @@ Le caractère artificiel des structures interposées à l’étranger entre les 
 Les enjeux fiscaux de ces dossiers consistent non seulement en la taxation des revenus et des plus-values, mais également en la fiscalisation des flux à l’origine du patrimoine dissimulé.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Lutte contre l’évasion et la fraude fiscales DPT ANNEXES PLF 2019 -->
 
 - L’organisation d’insolvabilité
 
@@ -1717,7 +1664,6 @@ Le recours à la « police fiscale » peut être envisagé à l’encontre des f
 La judiciarisation immédiate de ces affaires puis leur fiscalisation doit permettre de traiter l’ensemble du réseau en temps réel en confondant en flagrant délit les contribuables et leurs donneurs d’ordre. En présence de fraudes en bande organisée, il n’est en effet pas efficace de fractionner l’action administrative en une succession de contrôles fiscaux, suivis de plaintes pour fraude fiscale, intervenant souvent après liquidation des sociétés et offrant peu de perspectives de recouvrement.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2019 Lutte contre l’évasion et la fraude fiscales ANNEXES DPT 59 -->
 
 ### L'ACTION DE LA DIRECTION GÉNÉRALE DES DOUANES ET DROITS INDIRECTS (DGDDI)
 
@@ -1750,7 +1696,6 @@ Grace au concours de la DGFIP, la douane peut dorénavant utiliser ces formulair
 6Le régime 42 est un régime d’exonération de la TVA due sur les importations. Il équivaut à la mise en libre pratique et mise en circulation des marchandises tierces.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Lutte contre l’évasion et la fraude fiscales DPT ANNEXES PLF 2019 -->
 
 ### Le développement des contrôles multilatéraux en matière d’accises (MLC)
 
@@ -1775,7 +1720,6 @@ La forte implication de la DGDDI dans la rédaction et la conception du PNLF 201
 La DGDDI a également adressé à la DNLF de nouvelles propositions d’actions (refonte du protocole de coopération DGDDI – DGFIP et mesures visant à favoriser le recouvrement).
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2019 Lutte contre l’évasion et la fraude fiscales ANNEXES DPT 61 -->
 
 ### LES MOYENS DE LUTTE CONTRE L’ÉVASION ET LA FRAUDE FISCALES
 
@@ -1810,7 +1754,6 @@ Le renforcement de l’action de la DGDDI en matière de lutte contre la fraude 
 Sur le plan communautaire, dans le cadre de la réécriture du règlement UE n° 1889/2005 relatif aux contrôles d’argent liquide, la France a proposé une extension de l'obligation déclarative à l'or, aux cartes prépayées et au fret.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Lutte contre l’évasion et la fraude fiscales DPT ANNEXES PLF 2019 -->
 
 Un texte de compromis a été présenté au Parlement en 1re lecture début septembre. Ce projet de texte prévoit :
 
@@ -1839,7 +1782,6 @@ Pour compléter ces deux dispositifs, la DGDDI a porté dans le projet de loi de
 Outre l'extension du champ de compétence du SNDJ aux délits d'association de malfaiteurs en lien avec les infractions mentionnées à l'article 28-1-I du code de procédure pénale (loi du 6 décembre 2013), la compétence du SNDJ a également été étendue par la loi du 3 juin 2016 aux infractions de blanchiment en lien avec une entreprise terroriste et de financement du terrorisme. L’extension de compétence prévue par l'article 31 de la loi du 6 décembre 2013 comporte un fort enjeu en matière de lutte contre la fraude fiscale dans la mesure où l'association de malfaiteurs permet souvent de conforter les infractions de blanchiment (notamment blanchiment douanier) et d’escroquerie à la TVA et de mener des investigations sur des réseaux actifs de criminalité.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2019 Lutte contre l’évasion et la fraude fiscales ANNEXES DPT 63 -->
 
 ### RÉSULTATS CHIFFRÉS ET QUALITATIFS DE LA LCF
 

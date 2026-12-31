@@ -76,7 +76,6 @@ Le Parlement peut demander à la Cour des comptes la réalisation d’enquêtes,
 La Cour des comptes a été saisie par la commission des finances de l’Assemblée nationale, en application du 2° de l’article 58 de la loi organique n° 2001 - 692 du 1er août 2001 relative aux lois de finances, d’une demande d’enquête portant sur les impôts appliqués aux plus-values immobilières des particuliers. Cette demande a été acceptée par le Premier président qui, par une lettre datée du 24 février 2025, a précisé les modalités d’organisation des travaux demandés à la Cour et confiés à sa première chambre.
 
 <!-- p. 7 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Le lancement des travaux de la Cour a été notifié aux administrations et organismes publics
 

@@ -67,7 +67,6 @@ b) Le II est ainsi rédigé ;
 1/4
 
 <!-- p. 2 -->
-<!-- entete-page: APRÈS ART. 13 N° 775 -->
 
 « Pour le calcul de la quantité de sucres ajoutés en kilogrammes, celle-ci est arrondie à l’entier le plus proche.
 
@@ -94,7 +93,6 @@ Or, la réduction de la consommation de sucres, et notamment de boissons sucrée
 2/4 l’apport de sucres ajoutés chez l’adulte et l’enfant. Une diminution conduisant à limiter les sucres ajoutés à moins de 10 % de la ration énergétique totale réduit le risque de surpoids, d’obésité et de carie dentaire. L’ANSES en a tiré la conclusion pour la France d’une limite supérieure de 100g de sucre par jour pour une population générale adulte saine. Elle rappelle que 20 % des adultes ont des apports en sucres totaux supérieurs à cette limite mais aussi que cette limite, pourtant déjà élevée pour des populations vulnérables comme les enfants et les adolescents est dépassée par 20 % des 3-10 ans.
 
 <!-- p. 3 -->
-<!-- entete-page: APRÈS ART. 13 N° 775 -->
 
 Par ailleurs, une récente étude de l’INRA[2] montre que 15 à 27 % des sucres ajoutés proviennent des boissons sucrées et que pour les consommateurs excessifs de ces sucres doivent pour atteindre les recommandations nutritionnelles de l’Organisation mondiale de la santé réduire leur consommation de boissons sucrées (hors jus de fruits) de 66 %.
 
@@ -119,7 +117,6 @@ La taxation n’est pas modifiée pour le département de Mayotte.
 3/4
 
 <!-- p. 4 -->
-<!-- entete-page: APRÈS ART. 13 N° 775 -->
 
 - Par ailleurs, l’article réduit la taxation des produits contenant des édulcorants de 7,53 euros par hL à 3,5 euros par hL, afin que les boissons sucrées soient toujours soumises, quel que soit le niveau de sucre qu’elles contiennent, à une taxation au moins aussi élevée que les édulcorants. l’article prévoit également que les deux taxes seront cumulables, afin de tenir compte des boissons contenant à la fois des édulcorants et du sucre.
 

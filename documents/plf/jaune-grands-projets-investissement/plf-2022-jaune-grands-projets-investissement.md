@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # ANNEXE AU PROJET DE LOI DE FINANCES POUR 2022
 
@@ -58,12 +57,10 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 Évaluation des grands projets d’investissements publics INTRODUCTION GÉNÉRALE PLF 2022 -->
 
 # INTRODUCTION GÉNÉRALE
 
 <!-- p. 5 -->
-<!-- entete-page: PLF 2022 Évaluation des grands projets d’investissements publics INTRODUCTION GÉNÉRALE 5 -->
 
 La France se caractérise par un niveau élevé d’investissement public par rapport à ses principaux partenaires européens, à la fois en valeur absolue (86,1 Md€ en 2020, deuxième montant le plus élevé dans l’Union européenne) mais aussi en part de la richesse nationale (3,8 % du PIB en 2020, contre 3,3 % en moyenne dans la zone euro).
 
@@ -86,7 +83,6 @@ Cet inventaire repose sur une démarche déclarative. Il n’est aujourd’hui p
 [^1]: 1 L’article 17 de la loi n°2012-1558 du 31 décembre 2012 de programmation des finances publiques pour les années 2012 à 2017 dispose : « Les projets d'investissements civils financés par l'État, ses établissements publics, les établissements publics de santé ou les structures de coopération sanitaire font l'objet d'une évaluation socio-économique préalable. Lorsque le montant total du projet et la part de financement apportée par ces personnes excèdent des seuils fixés par décret, cette évaluation est soumise à une contre-expertise indépendante préalable. Le Gouvernement transmet au Parlement les évaluations et les contre-expertises mentionnées au premier alinéa. Les conditions d'application du présent article sont prévues par décret. » 2 Pour certains, la France disposerait d’investissements publics nombreux et de qualité, mais ne se situant pas dans les secteurs ni sur les segments de marché les plus porteurs sur le plan économique (France Stratégie, septembre 2014, Y a-t-il un retard d’investissement en France et en Europe depuis 2007 ? Fabien Dell, Pierre Douillard, Lionel Janin et Nicolas Lorac).
 
 <!-- p. 6 -->
-<!-- entete-page: 6 Évaluation des grands projets d’investissements publics INTRODUCTION GÉNÉRALE PLF 2022 -->
 
 Néanmoins, nous observons bien dans l’inventaire 2021 le fruit des décisions publiques de la gestion de crise :
 
@@ -107,14 +103,12 @@ La présente annexe budgétaire est publiée en application de l’article 4 du 
 [^3]: 3 Les informations obtenues dans des fiches standardisées remplies et transmises par les ministères et les établissements publics s’organisent autour de quatre rubriques : 1/ une description rapide du projet et de sa localisation ; 2/ des indications financières simples sur le financement ; 3/ des précisions sur la nature des évaluations déjà constituées et celles en cours ; 4/ un calendrier des étapes décisives du projet. Ont été ajoutées cette année quelques éléments qualitatifs concernant les impacts environnementaux des projets. Les réponses disponibles à ce jour restent trop peu nombreuses pour être exploitées dans ce document et donneront lieu à un travail spécifique dans l’année à venir.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Évaluation des grands projets d’investissements publics INTRODUCTION GÉNÉRALE PLF 2022 -->
 
 # PREMIÈRE PARTIE
 
 ## Les investissements financés par l’État, ses établissements publics, les établissements publics de santé et les structures de coopération sanitaire
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2022 Évaluation des grands projets d’investissements publics INTRODUCTION GÉNÉRALE 9 -->
 
 ## 1. L’investissement public en France
 
@@ -192,7 +186,6 @@ Pologne Suède Pays-Bas Espagne Italie France Allemagne
 Allemagne Italie Irlande Pays-Bas France Pologne Suède Estonie Hongrie
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Évaluation des grands projets d’investissements publics INTRODUCTION GÉNÉRALE PLF 2022 -->
 
 Ce niveau d’investissement public est relativement stable. Il oscille en effet depuis les années 2000 entre 3,3 % et 4,5 % du PIB, après avoir culminé pendant les Trente Glorieuses à près de 6 % (5,8 % en 1968) (figure 5). Même après la crise économique de 2008, l’investissement public s’est maintenu en France, à la différence de ce qui s’est observé dans les principaux pays européens comparables (figure 5). Ce n’est ainsi qu’en raison d’une augmentation plus marquée des autres dépenses, en particulier des dépenses de protection sociale, que la part de l’investissement dans le total des dépenses publiques a diminué (respectivement 12 %, 8 % et 7 % en 1959, 2000 et 2019) (figures 3 et 4). La cyclicité conjoncturelle de l’investissement public local, lié au cycle électoral du bloc communal, explique des variations à la hausse ou à la baisse sans invalider cette stabilité structurelle sur longue période. L’ensemble de ces chiffres est issu des données de la comptabilité nationale et n’inclut donc que les investissements des administrations publiques (APU) au sens strict. Les investissements des entreprises du secteur public, tels que ceux d’EDF, ne sont pas inclus.
 
@@ -227,7 +220,6 @@ Ce niveau d’investissement public est relativement stable. Il oscille en effet
 Fonctionnement Investissement Charges d'intérêts Prestations sociales autres que transferts sociaux en nature Autres
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2022 Évaluation des grands projets d’investissements publics INTRODUCTION GÉNÉRALE 11 -->
 
 #### Figure 4 : Dépense publique par nature (en points de PIB)
 
@@ -284,7 +276,6 @@ Fonctionnement Investissement Charges d'intérêts Prestations sociales autres q
 Union européenne Zone euro Allemagne France
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Évaluation des grands projets d’investissements publics INTRODUCTION GÉNÉRALE PLF 2022 -->
 
 ### 1.2. Le rôle des différents acteurs de l’investissement public
 
@@ -325,7 +316,6 @@ Administrations locales* APUC ASSO
 * Les administrations locales incluent les administrations publiques locales (APUL) et les États fédérés. L’État investit essentiellement dans le domaine de la Défense, qui totalise 75,8 % des investissements réalisés par le budget général (projet de loi de finances pour 2022 - PLF 2022). Les autres missions qui bénéficient de crédits d’investissement importants sont les missions « Justice » (1,1 Md€), « Plan de relance » (0,8 Md€), « Sécurités » (0,7 Md€), « Transformation et fonction publiques » (0,4 Md€), « Gestion des finances publiques » (0,2 Md€) et « Culture » (0,2 Md€). Parallèlement, les opérateurs de l’État, qui relèvent des administrations centrales en comptabilité nationale, réalisent surtout des investissements dans les domaines de l’enseignement supérieur et des affaires économiques.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2022 Évaluation des grands projets d’investissements publics INTRODUCTION GÉNÉRALE 13 -->
 
 Le projet de loi de finances pour 2022 marquera la deuxième année de déploiement du quatrième volet du programme d’investissements d’avenir (PIA 4). Doté d’une enveloppe de 20 Md€ sur cinq ans, dont 2 Md€ de crédits de paiement ouverts en 2022 sur la mission « Investissements d’avenir », ce nouvel effort financier de l’Etat participera à la relance à court terme de notre économie tout en préparant l’avenir et en accélérant l’innovation. A cette somme s’ajoutent également 1,5 Md€ de crédits de paiement sur la mission « Investissements d’avenir » au titre du troisième programme d’investissement d’avenir (PIA), qui seront alloués aux bénéficiaires finaux par les opérateurs chargés de la mise en œuvre de ce troisième volet. Ces montants sont complétés par l’important effort d’investissement à destination des établissements d’enseignement supérieur et de recherche fourni par l’Etat dans le cadre des deux premiers PIA : 5 Md€ de dotations non consomptibles ont été consacrés à la rénovation et à la réhabilitation de dix campus universitaires dans le cadre du plan Campus, auxquels s’ajoute 1 Md€ pour le projet Paris-Saclay.
 
@@ -356,7 +346,6 @@ Les projets peuvent être réalisés :
 [^4]: 4 Les chiffres du projet de loi de finances sont exprimés en comptabilité budgétaire, et leur destination correspond à celle des missions du budget général hors mission « Investissements d’avenir ». Cela peut expliquer certaines divergences avec les données de la comptabilité nationale utilisées par l’INSEE et Eurostat.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Évaluation des grands projets d’investissements publics INTRODUCTION GÉNÉRALE PLF 2022 -->
 
 Les collectivités locales investissent essentiellement dans le domaine du BTP, qu’il s’agisse des transports, du logement et de l’urbanisme ou des réseaux divers comme celui de la gestion des eaux notamment. Au niveau de toutes les administrations publiques, les investissements publics en France sont essentiellement destinés aux transports et équipements, ainsi que, dans une moindre mesure, à la santé et à l’enseignement supérieur. Conformément aux priorités définies par le Gouvernement, les investissements dans le domaine des infrastructures de transport privilégieront les transports de la vie quotidienne et le maintien de la qualité et de l’efficacité des réseaux de transport existants et leur optimisation. S’agissant du secteur ferroviaire et du réseau routier national, la priorité porte sur la rénovation et la modernisation du réseau existant par opposition à la construction de nouvelles lignes et de nouveaux axes ; s’agissant des transports collectifs urbains, le principal projet est celui de la Société du Grand Paris, étant précisé que les autorités organisatrices des transports au plan local sont les collectivités locales qui ont chacune leurs priorités ; s’agissant enfin des transports fluviaux, l’amélioration des performances du réseau grand gabarit et le développement des hinterlands des ports constituent aujourd’hui les priorités. Dans le cadre de ces priorités, le Gouvernement a organisé fin 2017 des Assises de la mobilité afin de conduire les acteurs à repenser collectivement la mobilité. Ces Assises ont conduit à l’adoption, le 24 décembre 2019, de la loi d’orientation des mobilités.
 
@@ -395,7 +384,6 @@ Transports Défense Equipements* Santé Enseignement Autres
 * Les dépenses d’équipements regroupent ici les fonctions « Logement et équipements collectifs » et « Protection de l’environnement »
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2022 Évaluation des grands projets d’investissements publics INTRODUCTION GÉNÉRALE 15 -->
 
 ## 2. La gouvernance des investissements publics
 
@@ -438,7 +426,6 @@ L’exemple le plus emblématique à ce titre est celui des contrats de plan Ét
 [^5]: 5 Décret n° 2012-1246 du 7 novembre 2012
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Évaluation des grands projets d’investissements publics INTRODUCTION GÉNÉRALE PLF 2022 -->
 
 À cette fin, ils sont le fruit d’une négociation menée localement par les préfets de région avec les exécutifs régionaux, ainsi que d’une coordination interministérielle, pour identifier des projets, à forte dimension structurante dans les territoires, propres à exercer un effet de levier pour l’investissement local. Ils peuvent, le cas échéant, être déclinés par les conseils régionaux dans le cadre de conventions associant les collectivités de rang infrarégional. Dans le cadre de la génération 2015-2020, ce sont plus de 28 Md€ qui sont ainsi mobilisés, dont 13 Md€ au titre des programmes, opérateurs et agences de l’État. Parallèlement, certains investissements particulièrement risqués font l’objet d’un contrôle spécifique. C’est notamment le cas des marchés de partenariat, qui se sont substitués aux partenariats public-privé. Aucun acheteur public ne peut recourir à cette forme contractuelle dérogatoire sans avoir recueilli l’avis de la mission d'appui au financement des infrastructures. Pour les ODAC et l’État, le ministre chargé des finances dispose d’un droit de regard accru, et son autorisation est nécessaire dès le lancement de la procédure de passation des contrats, puis de nouveau de façon préalable à leur signature, depuis la loi de programmation des finances publiques pour les années 2014 à 2019 6. Certains ministères ont par ailleurs développé une expertise de haut niveau en centralisant la gestion des projets, comme par exemple le ministère de la justice dont les nombreux marchés de partenariat sont suivis par l’Agence publique pour l'immobilier de la justice (APIJ).
 
@@ -453,7 +440,6 @@ Les investissements à destination des établissements d’enseignement supérie
 [^7]: 7 Le COPERMO a été instauré par la circulaire N°DGOS/PF1/DSS/DGFiP/2013/271 du 5 juin 2013
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2022 Évaluation des grands projets d’investissements publics INTRODUCTION GÉNÉRALE 17 -->
 
 Le Grand plan d’investissement (GPI), annoncé par le Premier ministre le 25 septembre 2017, prévoyait, sur la période 2018-2022, de mobiliser 57 Md€ sur 4 axes de transformation prioritaires pour le gouvernement : transition écologique, compétences, compétitivité et innovation, et transition numérique de l’Etat.
 
@@ -466,14 +452,12 @@ Le plan France Relance, doté de 100 Md€ en réponse à la crise sanitaire de 
 [^8]: 8 Rapport public thématique que la Cour des comptes, Le programme d’investissements d’avenir, décembre 2015. Rapport Barbizet : Le Programme d'investissements d'avenir, un outil à préserver, une ambition à refonder, novembre 2019.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Évaluation des grands projets d’investissements publics INTRODUCTION GÉNÉRALE PLF 2022 -->
 
 # DEUXIÈME PARTIE
 
 ## Inventaire des projets d’investissements publics à l’étude
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2022 Évaluation des grands projets d’investissements publics INTRODUCTION GÉNÉRALE 19 -->
 
 ## 1. Les principaux éléments à retirer de l’inventaire 2020
 
@@ -506,7 +490,6 @@ L’inventaire recense un stock mais se construit sur des flux qui reflètent la
 [^9]: 9 S’agissant de projets « à l’étude », les montants envisagés sont parfois très préliminaires et ne correspondent pas toujours aux dépenses finales. 10 Ce chiffre n’intègre toutefois pas les nouveaux projets de certains contributeurs, comme l’ANRU ou une ARS ni les nouveaux projets d’école, collèges ou lycées. 11 Par convention, l’inventaire de l’année conserve les projets dont la réalisation débute cette même année.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Évaluation des grands projets d’investissements publics INTRODUCTION GÉNÉRALE PLF 2022 -->
 
 -en sens inverse, certains projets (154 en 2021 pour un montant de 36,4 Md€) entrent dans l’inventaire. Cette année, le secteur hospitalier a ajouté 78 projets à l’étude, le transport 26 et la recherche 16. S’y ajoutent 9 projets immobiliers, 7 visant la modernisation de l’Etat, 6 concernant le domaine culturel et 3 dans le domaine de l’énergie.
 
@@ -551,7 +534,6 @@ Les projets d’investissement à l’étude ne concernent pas tous les ministè
 [^12]: 12 Certains projets concernent souvent plusieurs ministères et certaines agences ont plusieurs tutelles. Les ministères « pilotes » sont ceux qui ont la responsabilité principale du projet.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2022 Évaluation des grands projets d’investissements publics INTRODUCTION GÉNÉRALE 21 -->
 
 ### 2.2. Les projets sont diversement répartis entre les territoires
 
@@ -591,7 +573,6 @@ L’interprétation des tableaux et graphiques qui suivent doit en effet intégr
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Évaluation des grands projets d’investissements publics INTRODUCTION GÉNÉRALE PLF 2022 -->
 
 #### Figure 10 : répartition des projets sur le territoire par montant/PIB régional et par montant/habitant (réalisée sur la base de l’inventaire 2020 avec l’outil cartographique en ligne https://www.observatoire-des- territoires.gouv.fr)
 
@@ -608,7 +589,6 @@ En faisant l’hypothèse simplificatrice que les dépenses prévues se réparti
 [^13]: 13 Les montants de projets visant la France ou l’international sont répartis dans les régions au prorata de leur PIB.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2022 Évaluation des grands projets d’investissements publics INTRODUCTION GÉNÉRALE 23 -->
 
 #### Figure 11 : Prévisions des financements des projets à l’étude (en Mds€)14
 
@@ -621,7 +601,6 @@ L’inventaire permet de repérer les évaluations disponibles en distinguant le
 [^14]: 14 Pour construire ce graphique, les montants prévisionnels de dépenses de l’Etat et de ses établissements sont répartis de façon uniforme sur le nombre d’années envisagé entre le début des travaux et la mise en service. 15 S’il est légitime qu’une part importante des projets à l’étude ne fassent pas encore état d’évaluation, on peut regretter que cela soit encore le cas pour des projets ayant déjà franchi le stade des études préalables – l’application du décret devrait se traduire à terme par 100 % d’évaluations socio-économiques disponibles pour les projets approuvés.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Évaluation des grands projets d’investissements publics INTRODUCTION GÉNÉRALE PLF 2022 -->
 
 #### Tableau 4 : Nombre de projets à l’étude bénéficiant d’une évaluation socio-économique
 
@@ -652,14 +631,12 @@ Parmi ces évaluations, certaines, comme celles relatives aux projets hospitalie
 L’ambition des années qui viennent est de profiter des contre-expertises des dossiers d’évaluation des grands projets, imposées par la loi, pour renforcer les ébauches d’évaluation qui existent, capitaliser les bonnes pratiques d’évaluation et alimenter les pratiques existantes par des approches renouvelées et homogénéisées.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Évaluation des grands projets d’investissements publics INTRODUCTION GÉNÉRALE PLF 2022 -->
 
 # TROISIÈME PARTIE
 
 ## Les contre-expertises des évaluations socio-économiques des projets
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2022 Évaluation des grands projets d’investissements publics INTRODUCTION GÉNÉRALE 27 -->
 
 ## 1. La mise en œuvre effective de la procédure de contre-expertise depuis 2013
 
@@ -690,7 +667,6 @@ Les secteurs des transports (27 projets) et des hôpitaux (28) sont des sources 
 [^16]: 16 dont 9 projets actuellement en cours de contre-expertise et 7 attendus avant la fin de l’année 2021 aux dires des porteurs de projets. Signalons que certains projets ont eu à présenter 2 fois des dossiers à la contre-expertise, comme par exemple les lignes 18 et 15 du Grand Paris. Ces doubles expertises portent ainsi sur une dizaine de Mds d’euros d’investissements. Le « financement de l’Etat » renvoie dans cette partie au financement de l’Etat et de ses établissements au sens de la loi et du décret sur l’évaluation socio-économique
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Évaluation des grands projets d’investissements publics INTRODUCTION GÉNÉRALE PLF 2022 -->
 
 #### Tableau 5 : Répartition par domaine des contre-expertises réalisées 2013-2021
 
@@ -720,7 +696,6 @@ La « taille » des projets (en termes de montants du financement de l’État) 
 (registre SGPI des contre-expertises)
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2022 Évaluation des grands projets d’investissements publics INTRODUCTION GÉNÉRALE 29 -->
 
 ### 1.2. Les dossiers devraient se multiplier dans les années qui viennent
 
@@ -737,7 +712,6 @@ Les projets susceptibles d’être contre-expertisés dans les années à venir 
 Les avis rendus par le SGPI (81 de 2013 à septembre 2021), même lorsqu’ils sont favorables (38, figure 15), sont le plus souvent assortis de recommandations issues de la contre-expertise. Quelques avis défavorables ont été rendus (6), conduisant le plus souvent à une refonte des projets et à une re-soumission aux contre-experts. Lorsque le dossier d’évaluation du porteur de projet s’avère peu convaincant, mais que son utilité pour la collectivité semble avérée sous certaines conditions, le SGPI formule dans son avis des réserves (37) qui permettent de reconfigurer certains aspects du projet. Parfois, une contre-expertise est menée à la demande du porteur du projet alors qu’elle n’était pas obligatoire. Dans ce cas, elle n’a pas été suivie d’un avis formel du SGPI mais souvent d’un courrier formulant une appréciation du projet et le cas échéant des recommandations. Ainsi, ce sont 86 contre-expertises qui ont été conduites et achevées de 2013 à septembre 2021, l’écart étant dans la figure 15 comptabilisé dans la catégorie « Autre ».
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Évaluation des grands projets d’investissements publics INTRODUCTION GÉNÉRALE PLF 2022 -->
 
 #### Figure 15 : Avis rendus sur les projets contre-expertisés depuis 2013
 
@@ -756,7 +730,6 @@ Le tableau 6 caractérise les projets dont l’évaluation socio-économique a d
 #### s’adresser à contre-expertise@pm.gouv.fr consulter http://www.gouvernement.fr/ESE
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2022 Évaluation des grands projets d’investissements publics CONTRE-EXPERTISES DES ÉVALUATIONS DES PROJETS 31 -->
 
 <!-- tableau id=p031-t134 pages=31 -->
 - **Titre** : Tableau 6 : Les contre-expertises organisées par le SGPI de juillet 2020 à juillet 2021
@@ -788,7 +761,6 @@ Le tableau 6 caractérise les projets dont l’évaluation socio-économique a d
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Évaluation des grands projets d’investissements publics ANNEXE PLF 2022 -->
 
 ## Liste des tableaux
 

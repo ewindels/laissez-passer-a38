@@ -30,7 +30,6 @@ errata: []
 # 2020
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION JUSTICE 3 -->
 
 ## Avant-propos
 
@@ -39,7 +38,6 @@ En application des dispositions des articles L. 143-1 et L. 143-4 du code des ju
 La divulgation prématurée, par quelque personne que ce soit, des présentes observations provisoires, qui conservent un caractère confidentiel jusqu’à l’achèvement de la procédure contradictoire, porterait atteinte à la bonne information des citoyens par la Cour. Elle exposerait en outre à des suites judiciaires l’auteur de toute divulgation dont la teneur mettrait en cause des personnes morales ou physiques ou porterait atteinte à un secret protégé par la loi.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION JUSTICE 5 -->
 
 ## Justice
 
@@ -58,7 +56,6 @@ La divulgation prématurée, par quelque personne que ce soit, des présentes ob
 ###### Graphique n° 1 : Mission Justice - exécution 2020 (CP, en M€)
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION JUSTICE 7 -->
 
 ## Synthèse
 
@@ -79,7 +76,6 @@ Les exigences de la crise sanitaire ont également imposé de nouvelles dépense
 Les dépenses de fonctionnement supplémentaires occasionnées par la crise n’ont pas fait exploser la consommation de crédits disponibles en fin d’exercice et n’ont conduit qu’à limiter les sous-exécutions au sein des crédits disponibles, en particulier des crédits d'investissement immobilier, car les projets ont pris du retard, en partie seulement du fait de la crise.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ##### Un contexte également marqué par l’expérimentation budgétaire
 
@@ -90,7 +86,6 @@ Selon le CBCM, cette expérimentation budgétaire demeure encore perfectible. Le
 Au cours de l’exercice 2020, deux recommandations de la Cour ont été mises en œuvre : celle sur la création d’un indicateur de contexte de la récidive pour le programme 166 et celle visant à faire figurer l’AGRASC parmi les opérateurs du ministère de la justice dans les documents budgétaires à destination du Parlement.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION JUSTICE 9 -->
 
 # RECOMMANDATIONS
 
@@ -101,7 +96,6 @@ Recommandation n°2 (Direction des services judiciaires et direction de l’admi
 #### Recommandation n°3 (Secrétariat général) : Établir un suivi plus fin des dépenses informatiques, par projet et nature des dépenses, afin de pouvoir mieux piloter ces investissements. (Recommandation nouvelle)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ## Sommaire
 
@@ -120,7 +114,6 @@ Introduction ...................................................................
 3.1 Les dépenses fiscales ............................................................ 53 3.2 Les opérateurs et les taxes affectées ..................................... 54 3.3 Les fonds sans personnalité juridique .................................. 56 3.4 Les programmes d’investissements d’avenir ........................ 57 3.5 L’évolution de la dépense totale sur moyenne période ........ 57
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION JUSTICE 11 -->
 
 ## Introduction
 
@@ -147,12 +140,10 @@ Deux comptes de commerce sont également rattachés à la mission Justice (cf. N
 - Le compte 909 - Régie industrielle des établissements pénitentiaires - Le compte 912 - Cantine et travail des détenus dans le cadre pénitentiaire.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 La mission Justice fait partie des missions prioritaires depuis 2012 et connait à ce titre une progression régulière de ses crédits. En 2020, ses crédits de paiement progressent encore de près de 3,68 % (contre 4 % en 2019). Elle constitue 1,96 % du budget général de l’État en LFI (relativement stable). Les dépenses de personnel constituent près de 61 % des dépenses de la mission et son plafond d’emploi représente 4,5% du plafond d’emplois de l’État.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION JUSTICE 13 -->
 
 # 1 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
@@ -186,7 +177,6 @@ La mission justice a bénéficié en loi de finances initiale de crédits progra
 [^1]: 1 Ce montant inclut également les amendements votés en LFI pour un montant de 0,61 M€.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ###### Tableau n° 2 : Crédits programmés en LFI
 
@@ -197,7 +187,6 @@ Concernant la qualité de la programmation budgétaire, le CBCM2 fait notamment 
 [^2]: 2 Avis sur la soutenabilité et la qualité de la programmation budgétaire du DPU 2020 pour la mission « Justice » en date du 24 février 2020. 3 Relatives à l’élaboration, au contenu, à la validation et au contrôle des documents de programmation et de répartition budgétaires, pris en application de l’article 36 du décret n°2018-803 du 24 septembre 2018.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION JUSTICE 15 -->
 
 ### 1.2 La gestion des crédits et sa régularité
 
@@ -214,7 +203,6 @@ Concernant les AE, la consommation de crédits disponibles est en forte augmenta
 Concernant les CP, la quasi-totalité de la sous-consommation (72,6 M €) concerne le HT2, et en particulier le P101 (en raison d’une moindre consommation de l’aide juridictionnelle due à l’arrêt des juridictions).
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 La sous-consommation des CP d’investissement par rapport à la LFI témoigne d’une capacité́ d’engagement limitée sur l’immobilier (lié notamment à des difficultés sur l’acquisition foncière pour l’administration pénitentiaire qui peine à engager ses crédits sur le plan 15 000 places). Les crédits de personnels sont presque tous consommés (98,98%), comme l’an dernier (99,5%).
 
@@ -244,7 +232,6 @@ La crise sanitaire a également imposé de nouvelles dépenses pour l’achat de
 [^4]: 4 Loi n° 2020-289 du 23 mars 2020 de finances rectificative pour 2020 ; LOI n° 2020-473 du 25 avril 2020 de finances rectificative pour 2020 ; Loi n° 2020-935 du 30 juillet 2020 de finances rectificative pour 2020 ; Loi n° 2020-1473 du 30 novembre 2020 de finances rectificative pour 2020.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ###### 1.2.2. Fongibilité et auto-assurance
 
@@ -263,7 +250,6 @@ Sur l’ensemble des crédits de la réserve, 14,9 M€ en AE et 22,1 M€ en CP
 En T2, les dégels se sont établis à 22,8 M€ (18,3 M€ et 4,5 M€ en CAS). Les programmes budgétaires principalement concernés sont l’administration pénitentiaire, à hauteur de 8,6 M€, la protection judiciaire de la jeunesse, pour 2,7 M€ et la justice judiciaire pour un montant de 11,3 €. Le reste des crédits de la réserve ont été annulés en fin d’année.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION JUSTICE 19 -->
 
 ###### b. Un virement entre le programme 107 et le programme 310
 
@@ -282,7 +268,6 @@ Les attributions de produits (3,2 M€ contre 2 M€ en 2019) bénéficient au P
 [^5]: 5 Décret n° 2020-1539 du 8 décembre 2020 portant virement de crédits
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ##### b. Les transferts de crédits en gestion
 
@@ -299,19 +284,16 @@ Ces transferts sont composés :
 [^6]: 6 JORF n°0195 du 9 août 2020 décret n° 2020-1015 du 7 août 2020 portant transfert de crédits et JORF n°0286 du 26 novembre 2020 décret n°2020-1448 du 24 novembre 2020 portant transfert de crédits.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION JUSTICE 21 -->
 
 ###### Graphique n° 4 : LFI et exécution 2016-2020 (AE, Mds €)
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ###### Graphique n° 5 : LFI et exécution 2016-2020 (CP, Mds €)
 
 Le taux de consommation des AE par rapport à la loi de finances initiale est encore plus élevé qu’en 2019 (110% contre 101% en 2019, du fait des reports de crédits, alors qu’il était de 76,8% en 2018). Celui des CP est stable par rapport à 2019, avec un taux de 98,6%.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION JUSTICE 23 -->
 
 ###### Graphique n° 6 : Les dépenses 2016-2020 de la mission par titre (CP, en M€)
 
@@ -324,7 +306,6 @@ Les dépenses d’investissements progressent d’une année sur l’autre : ell
 Les dépenses d’intervention, elles, restent stables à 7,8% du total.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 #### 1.3.1 Les emplois et les dépenses de personnel
 
@@ -339,7 +320,6 @@ Source : Cour des comptes d’après la LFI et le ministère de la justice
 Ces créations d’emplois sont concentrées, en nombre, au sein des programmes justice judiciaire et administration pénitentiaire. Le taux d’évolution du plafond d’emplois pour les programmes « protection judiciaire de la jeunesse » et « conduite et pilotage de la justice » est cependant en nette progression en 2020.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION JUSTICE 25 -->
 
 <!-- tableau id=p025-t209 pages=25 -->
 - **Titre** : Tableau n° 4 : Évolution du plafond d’emplois par programme en ETPT
@@ -361,7 +341,6 @@ En 2020, la mission Justice a exécuté 86 736 emplois, soit un taux d’exécut
 Le ministère justifie la non-atteinte des 100% d’exécution de son plafond d’emplois par la limitation de la masse salariale, insuffisante pour absorber l’ensemble des dépenses afférentes au plein emploi.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ##### 1.3.1.2 Le schéma d’emploi
 
@@ -376,7 +355,6 @@ En incluant les ETP de la justice de proximité, le schéma d’emploi conduisai
 ###### L’augmentation constatée en exécution est de 2 419 ETP, soit une sur-exécution de 49 ETP, avec un taux d’exécution de 102 % (en
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION JUSTICE 27 -->
 
 2019, l’augmentation constatée s’élevait à 1 086 ETP, alors que la LFI 2019 prévoyait 1 300 ETP, soit un taux d’exécution de 83,5%).
 
@@ -389,7 +367,6 @@ L’exécution du schéma d’emploi se décompose ainsi, par programme :
 Les crédits de titre 2 progressent cette année encore, de 2,48 %, mais dans une proportion légèrement supérieure à 2019 (+2,2%), pour atteindre 5,739 Md€ en 2020. Les primes liées à la crise sanitaires sont estimées à 25 M€. La masse salariale représente 61 % du budget total de la mission (en légère baisse de 1 point par rapport à 2019) et ces crédits représentent 68 % du programme 166 – Justice judiciaire et 67 % du programme 107 – Administration pénitentiaire. La programmation et l’exécution de ces crédits est donc primordiale pour la mission, d’autant qu’ils portent des enjeux prioritaires.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ###### Tableau n° 6 : Les différentes composantes de la masse salariale par programme (en M€)
 
@@ -408,7 +385,6 @@ En 2020, les crédits, bien qu’ayant augmenté de 26 M€, n’ont pas été s
 [^7]: 7 Comme indiqué au 1.3.1.2., la sur-exécution apparente du schéma d’emplois du P107 ne traduit pas la réalisation totale du schéma d’emplois, mais une nette diminution des flux sortants de surveillants par rapport au constat des années précédentes (-170 départs en 2020 par rapport à 2019).
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION JUSTICE 29 -->
 
 Les sous-exécutions liées à la crise sanitaire (formation, frais de déplacement…) n’ont finalement pas eu d’impact à la baisse sur les dépenses de fonctionnement, qui ont augmenté sur d’autres postes (nettoyage, équipement informatique, …).
 
@@ -435,7 +411,6 @@ Le ministère explique notamment le dynamisme de cette brique, et ce malgré le 
 [^8]: 8 Comme pour les exercices précédents, les chiffres de la LFI 2019 et de l’exécuté 2019 correspondent à ceux de 2019, format 2020, puisque les mesures de transfert et de périmètre ayant affecté la mission « justice » concernent essentiellement les titres 2 et 6. 9 Un plan d’actions sur le gardiennage est en cours de réalisation au sein du ministère.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Comme pour l’exercice 2019, la brique « frais de justice », qui est régulièrement en tension, a fait l’objet d’importants mouvements de fongibilité ainsi que d’un dégel de réserve.
 
@@ -452,7 +427,6 @@ La Cour avait formulé en 2012 et 2013 et à nouveau à partir de 2017 une recom
 [^10]: 10 Avis sur la soutenabilité et la qualité de la programmation budgétaire du Document de Programmation Unique 2020 de la mission « Justice » en date du 24 février 2020. 11 La DSJ précise que ces charges étant payées en flux 4, il n’y a pas d’engagements préalables permettant d’avoir la visibilité sur les CAP.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION JUSTICE 31 -->
 
 Projet de recommandation n° 1. Améliorer la connaissance des frais de justice en optimisant les outils de gestion afin de contribuer à une meilleure maitrise.
 
@@ -477,7 +451,6 @@ Enfin, la généralisation du télétravail a engendré un coût de 7,8 M€ pou
 L’ensemble des crédits consommés de titre 3 sur le programme 107 s’élève à 915 M€ pour une dotation de 922 M€.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Sur le programme 310- conduite et pilotage de la politique de la justice, les dépenses de fonctionnement concernent l’action sociale pour 30 M€, l’informatique pour 81,5 M€, l’immobilier pour 36,2 M€, le fonctionnement courant pour 16,8 M€, ainsi que les opérateurs pour 13,9 M€. Le dynamisme de la consommation de la brique de budgétisation informatique est lié pour partie à l’avancement du projet PTN, mais également à la crise sanitaire ayant conduit le ministère à s’équiper davantage en outils numériques.
 
@@ -492,7 +465,6 @@ Les crédits de titre 5 de la mission Justice représentent 736,4 M€ en AE et 
 Source : RAP et Chorus
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION JUSTICE 33 -->
 
 ###### Graphique n° 9 : Évolution des crédits d’investissements en CP depuis 2012 (en M€)
 
@@ -501,7 +473,6 @@ Source : RAP et Chorus
 Sur ces enveloppes, ont été consommés 1,71 Md€ en AE et 589,3 M€ en CP, soit une forte sur-exécution en AE (979,6 M€ sur consommés, du fait d’un niveau de reports de crédits issus de 2019 particulièrement importants) et une sous-exécution en CP (182,7 M€ non consommés). Ces crédits sont majoritairement affectés aux opérations immobilières, mais ils financent également les projets informatiques. Ainsi, les deux principaux programmes bénéficiaires de crédits de titre 5 sont le programme 107, avec 1,107 Md€ d’AE et 322.3 M€ de CP consommés et le programme 166 avec 462 M€ d’AE et 140 M€ de CP. Les programmes 182 et 310 ont consommé respectivement 23,7 M€ d’AE et 13 M€ de CP et 124 M€ d’AE et de 114 M€ de CP.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 <!-- tableau id=p034-t187 pages=34 -->
 - **Titre** : Tableau n° 8 : Consommation des crédits de titre 5 par programme en 2020
@@ -526,7 +497,6 @@ Sur ces enveloppes, ont été consommés 1,71 Md€ en AE et 589,3 M€ en CP, s
 L’exécution 2019 fait apparaitre une sous-exécution en CP tant sur l’immobilier du P107 que sur celui du P166 et du P310. Pour les P107 et P166, cette sous-exécution trouve sa source dans des retards de projets, notamment dus à la crise sanitaire, et dans la difficulté d’accès au foncier à laquelle fait face le ministère, souvent par refus des collectivités territoriales de voir s’implanter l’administration pénitentiaire sur leur territoire. En effet, la crise sanitaire, qui a beaucoup affecté les chantiers, a entraîné un décalage estimé de deux à trois mois par la mission pour les travaux lourds des sites de l’administration centrale, place Vendôme, et du site d’archivage de Russy-Bémont.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION JUSTICE 35 -->
 
 Sur les AE, l’ampleur des reports ne permet pas une budgétisation représentative des engagements. La mise en œuvre du plan de construction des 15 000 places rencontre d’importants reports de crédits en AE (1,14 Md€) issus de l’exercice 2019 sur la mission qui expliquent l’écart constaté entre les crédits d’AE en LFI et les crédits consommés.
 
@@ -553,7 +523,6 @@ Cette situation se confirme en 2020 : le montant des dépenses réalisées en 20
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Comme lors des exercices précédents, le ministère continue d’effectuer sa programmation annuelle des dépenses de fonctionnement et de financement relatives aux PPP en AE=CP, en vertu des prescriptions de la direction du budget12, qui considère que cette comptabilisation est pertinente.
 
@@ -568,7 +537,6 @@ Le plan de transformation numérique (PTN) lancé en 2018 et piloté par le secr
 [^12]: 12 Arrêté du 30 juin 2017 relatif aux règles de la comptabilité budgétaire de l’État pris en application de l’article 54 du décret no 2012-1246 du 7 novembre 2012 modifié relatif à la gestion budgétaire et comptable publique 13 Article 8 de la LOLF et article 159 du décret 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION JUSTICE 37 -->
 
 Sur le programme 310, les crédits informatiques en investissement étaient de 70 M€ en AE et 136 M€ en CP en LFI, sur un total de 206 M€ de crédits informatiques, dont fonctionnement, ce qui représente une hausse de 7% par rapport à 2019.
 
@@ -581,7 +549,6 @@ Les grands projets informatiques du ministère se sont ainsi poursuivis cette an
 Selon la direction du budget, le pilotage des investissements informatiques ne présente pas la même maturité que celui des investissements immobiliers. Au-delà de l’effet conjoncturel de la crise sanitaire, des améliorations sont donc attendues en la matière, notamment via un schéma directeur. Ce constat est corroboré par celui du CBCM, qui signale que la situation en matière d’investissement informatique, levier principal de transformation de l’action publique ministérielle, a été caractérisée par une très grande confusion, due seulement partiellement aux difficultés induites par la crise sanitaire. En effet, le CBCM regrette le manque de documentation des sous-jacents de la dépense et donc de suivi des dépenses informatiques, avec un manque de visibilité sur la dépense par projet et la nature des dépenses.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Projet de recommandation n° 3 : Établir un suivi plus fin des dépenses informatiques, par projet et nature des dépenses, afin de pouvoir mieux piloter ces investissements.
 
@@ -609,7 +576,6 @@ Les dépenses d’intervention s’élèvent à 716 M€ en 2020, elles marquent
 [^14]: 14 Pour le programme 107 : subvention versée aux associations et versements directs aux personnes détenues sans ressources financières. Pour le programme 310 : indemnisation des familles de mineurs licenciés en 1948 et 1952 pour faits de grève, action sociale, diverses cotisations, …
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION JUSTICE 39 -->
 
 Les dépenses d’intervention progressent régulièrement depuis plusieurs années, toutes catégories confondues.
 
@@ -628,7 +594,6 @@ La part de la trésorerie des barreaux consacrée à la rétribution des avocats
 [^15]: 15 Référé du 23 décembre 2016 « La gestion et financement de l’aide juridictionnelle et des aides à l’intervention de l’avocat ». 16 C’est un mécanisme qui permet l’extinction totale d’une obligation et son remplacement par une nouvelle obligation. Ces deux opérations s’opèrent simultanément.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Le montant mis en recouvrement en 2020 – 9 561 564 € – représente 3,0 % (taux qui diminue régulièrement : 4,5 % en 2018 et 3,7 % en 2019) des dépenses d’aide juridictionnelle dans les matières où un recouvrement est possible si les conditions normatives soient réunies.
 
@@ -649,7 +614,6 @@ Par ailleurs, une sous-consommation des indemnités de placement familiale à ha
 [^17]: 17 Au total, les crédits disponibles sur le SAH, qui s’élevaient donc à 229,4 M€, ont été consommés à 99,1%.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION JUSTICE 41 -->
 
 ##### 1.3.4.3 L’aide aux victimes
 
@@ -666,7 +630,6 @@ Ces crédits d’intervention soutiennent, au titre de l’accès au droit, les 
 Ils soutiennent, d’autre part, la médiation familiale et le développement des espaces de rencontre parents-enfants qui améliorent le règlement des conflits familiaux et s’inscrivent dans la loi de programmation et de réforme de la justice. Les crédits consommés s’élèvent à 8,6 M€, en progression par rapport à l’année précédente (0,9 M€ soit 14,3 %). La principale hausse concerne les associations locales de médiation familiale qui bénéficient d’une hausse de 0,5 M€ dans le cadre de l’expérimentation de la médiation obligatoire, et depuis peu, de la possibilité offerte au juge statuant sur l’autorité parentale de proposer une médiation ou d’enjoindre les parties à rencontrer un médiateur. Les espaces de rencontre bénéficient par ailleurs d’une hausse de 0,36 M€ afin de faire face à la complexité croissante des situations et de pallier la saturation des structures spécialisées.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ### 1.4 Perspectives associées à la trajectoire budgétaire
 
@@ -689,7 +652,6 @@ Elles s’élèvent à 405,2 M€ (contre 350,6 M€ en 2019) et concernent majo
 Selon le CBCM, les charges à payer générées par les frais de justice demeurent donc un sujet de préoccupation important. C’est pourquoi, il a demandé au ministère d’améliorer son suivi des charges à payer par la production d’un tableau dédié et actualisé en cours d’exercice.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION JUSTICE 43 -->
 
 #### 1.4.2 La soutenabilité budgétaire à moyen terme est fragilisée par des restes à payer qui progressent et des reports sortants importants
 
@@ -708,7 +670,6 @@ Le mode de comptabilisation des AE sur les contrats de PPP du ministère conduit
 Les reports d’AE de 2020 à 2021 s’élèvent à 750,9 M€, montant en forte baisse (-34%) par rapport à 2019 (1,15 Md€) et 2018 (1,45 Md€), ce qui traduit essentiellement la mise en œuvre des engagements en matière de grands projets immobiliers et informatiques. Ainsi, cette diminution est principalement portée par le programme 166 (-261 M€ par rapport à 2019) et par le programme 107 qui a consommé un niveau élevé de reports entrants au titre de l’immobilier. Ils sont en revanche élevés sur le P101 (près de 57 M€ en AE et en CP) en raison de la sous-consommation de l’aide juridictionnelle sur l’exercice.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Même s’ils diminuent, l’importance des reports d’AE fragilise ainsi la gestion de l’exercice à venir, car elle suppose d’obtenir les crédits concernés et de ne pas voir ces deniers gelés. La capacité de la mission à engager des AE sur de nouveaux projets ou de nouvelles tranches est donc fortement contrainte.
 
@@ -734,7 +695,6 @@ La LFI 2020 (7,6 Md€ de crédits sous norme) fait apparaître un montant en re
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION JUSTICE 45 -->
 
 # 2 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -751,7 +711,6 @@ Le service public de la justice a aussi pâti retard numérique du ministère, p
 [^18]: 18 Elles concernaient, en grande partie, des audiences pénales urgentes, des présentations devant le juge d'instruction et le juge des libertés et de la détention ou des audiences du tribunal pour enfants
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 ###### ii) Des résultats mitigés en termes de performance et des indicateurs toujours insuffisants
 
@@ -766,7 +725,6 @@ De fait, l’introduction d’un indicateur de contexte sur la récidive dans le
 Sans sous-estimer les efforts déjà entrepris, ni les difficultés techniques liées à la mise en œuvre de cette recommandation, la Cour réaffirme la nécessité de faire évoluer les études sur l’impact de la réponse pénale et les systèmes d’information métiers dans le sens
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION JUSTICE 47 -->
 
 ###### d’une meilleure systématisation de l’agrégation des données afin d'améliorer la performance d’ensemble.
 
@@ -785,7 +743,6 @@ Au cours du premier confinement, la population pénale a diminué de 12 959 pers
 [^19]: 19 Ordonnance n° 2020-303 du 25 mars 2020 portant adaptation de règles de procédure pénale sur le fondement de la loi n° 2020-290 du 23 mars 2020 d’urgence pour faire face à l’épidémie de covid-19
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Par conséquent, les activités du P107 ont été marquées par la crise. En particulier, la restauration en gestion publique et les crédits de marché (loyers) en gestion déléguée et partenariat public privé (PPP), ont fait l’objet d’un ajustement de la prévision de consommation au regard des projections de la population carcérale.
 
@@ -802,7 +759,6 @@ Si la mission a bénéficié d’un accroissement de ses moyens en LFI, c’est 
 Depuis, 2 000 places ont été mises en service, dont 826 en 2019 avec l’ouverture de la maison d’arrêt de Paris-La Santé et le quartier de semi-liberté de Nanterre. Les opérations du programme prennent néanmoins du retard, ce qui explique l’ampleur des reports sur le P107 (948 M€).
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION JUSTICE 49 -->
 
 Au 31 décembre 2020, pour les 7 000 places qui doivent être livrées en 2022, le foncier est acquis pour 90 % d’entre elles, le groupement de maîtrise d’œuvre et d’entreprises a été choisi pour 89 % mais le lancement des travaux n'est effectif que pour 46 %. En 2020, aucune nouvelle livraison n’est intervenue. Les prochaines livraisons interviendront en 2021 avec les établissements de Lutterbach et de Koné (Nouvelle-Calédonie). 1 500 places devraient être livrées à partir de 2022 en structure d’accompagnement (SAS) vers la sortie.
 
@@ -819,7 +775,6 @@ La mission signale également qu’en 2020, les conférences de performance se s
 Le programme transversal 310, porté par le secrétariat général du ministère, a également bénéficié ces dernières années d’un renforcement en moyens et emplois afin de rationaliser l’organisation et la gestion du ministère et de piloter le chantier du plan de transformation numérique
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 (PTN), qui est une action prioritaire (et qui a été retenu au titre du grand plan d’investissement (GPI)), au même titre que le développement de l’action sociale et de la sécurité au travail à destination de tous les agents.
 
@@ -840,14 +795,12 @@ La capacité d’accès à distance à l’environnement de travail par VPN a pa
 3 500 téléphones sécurisés ont également été déployés en 2020.
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION JUSTICE 51 -->
 
 Ces avancées s’inscrivent dans le cadre de trois axes définis par le plan de transformation numérique que sont « l’adaptation du socle technique et des outils de travail », « les projets applicatifs » et « l’accompagnement des utilisateurs ».
 
 Le programme 310 ne comporte pas d’indicateurs prioritaires de performance.
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION JUSTICE 53 -->
 
 # 3 MOYENS CONSACRÉS PAR L’ÉTAT A LA POLITIQUE DE LA JUSTICE
 
@@ -876,7 +829,6 @@ Le coût de ces quatre mesures étant négligeable, il n’est pas estimé par l
 Aucun indicateur de performance n’est associé aux dépenses fiscales.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ### 3.2 Les opérateurs et les taxes affectées
 
@@ -905,7 +857,6 @@ Ces opérateurs bénéficient de 80,9 M€ en LFI (contre 77,8 M€ en 2019). Su
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION JUSTICE 55 -->
 
 Depuis 2015, les deux écoles bénéficient chaque année d’emplois supplémentaires dans le cadre de la lutte contre le terrorisme afin d’accompagner les recrutements d’élèves supplémentaires. Ainsi l’ENM a-t-elle bénéficié de 2 ETP supplémentaires en 2020 et l’ENAP d’un abondement en gestion de 3 ETPT, sans transfert de masse salariale, dans le cadre de la création du département de formation au renseignement pénitentiaire. Ces ETPT supplémentaires ont induit une correction technique du plafond de l’opérateur en LFI 2021.
 
@@ -927,7 +878,6 @@ De plus, l’APIJ qui pilote le programme 15 000 places et connait donc une inte
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 Alors même qu’elle en présentait les caractéristiques, l’AGRASC n’était pas en 2020 un opérateur de la mission. L’AGRASC avait même fait l’objet d’un contrôle de la Cour ayant donné lieu à un référé en 201620, rappelant notamment pour la tutelle la nécessité de définir une stratégie claire pour l’établissement et d’en renforcer le pilotage.
 
@@ -942,7 +892,6 @@ Aucun fond sans personnalité juridique n’est rattachable à la mission Justic
 [^20]: 20 Référé de la Cour des comptes du 29 juin 2016 relatif à l’AGRASC ;
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION JUSTICE 57 -->
 
 ### 3.4 Les programmes d’investissements d’avenir
 
@@ -967,7 +916,6 @@ La mission justice a bénéficié d’une forte hausse de ses crédits de paieme
 Dépense budgétaire Dépense fiscale Dépense extra-budgétaire
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 #### Annexe n° 1 : Liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -984,7 +932,6 @@ Dépense budgétaire Dépense fiscale Dépense extra-budgétaire
 - Organisation et fonctionnement de la justice commerciale (Référé du 13/05/2013)
 
 <!-- p. 59 -->
-<!-- entete-page: MISSION JUSTICE 59 -->
 
 <!-- tableau id=p059-t192 pages=59 -->
 - **Titre** : Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2019
@@ -995,7 +942,6 @@ Dépense budgétaire Dépense fiscale Dépense extra-budgétaire
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 Comme indiqué les années précédentes, les modalités de couverture des engagements du ministère de la justice correspondant aux opérations immobilières financées en PPP sont conformes à l’arrêté du 16 juillet 2014 relatif aux règles de la comptabilité budgétaire de l’État pris en application de l’article 54 du décret du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique. Ce recueil précise notamment, s’agissant des règles de consommation des AE et des CP des (AOT-LOA et contrat de partenariat) : « Les modalités de couverture des engagements du ministère de la justice correspondant aux opérations immobilières financées en PPP sont conformes à l’arrêté du 16 juillet 2014 relatif aux règles de la comptabilité budgétaire de l’Etat pris en application de l’article 54 du décret du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique ».
 
@@ -1020,7 +966,6 @@ fonctionnement alors que leur caractère obligatoire découle du contrat. Elle f
 depuis 2014, sans que cette dernière soit reprise dans les arrêtés budgétaire et comptable. Au regard du poids financier que ces dépenses constituent pour
 
 <!-- p. 61 -->
-<!-- entete-page: MISSION JUSTICE 61 -->
 
 <!-- tableau id=p061-t153 pages=61 -->
 |  |  |  | la mission, la recommandation est reconduite. |  |
@@ -1030,7 +975,6 @@ depuis 2014, sans que cette dernière soit reprise dans les arrêtés budgétair
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 sanctionner", propose une réforme du financement de l'AGRASC, et notamment la suppression des affectations de recettes, et le financement de l'Agence par une subvention pour charges de service public. Cette question est actuellement à l'étude avec le ministère de l'action et des comptes publics dans le cadre du
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2012
 
@@ -92,7 +91,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Développement agricole et rural
 
@@ -101,7 +99,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### DÉVELOPPEMENT AGRICOLE ET RURAL
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Développement agricole et rural Mission PRÉSENTATION DU COMPTE PLR 2012 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -112,7 +109,6 @@ Ce compte d’affectation spéciale retrace :
 - en dépenses : les opérations relatives au développement agricole et rural.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2012 ÉQUILIBRE DU COMPTE ET RECETTES Mission Développement agricole et rural 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -132,7 +128,6 @@ Ce compte d’affectation spéciale retrace :
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Développement agricole et rural Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2012 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -145,7 +140,6 @@ Ce compte d’affectation spéciale retrace :
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2012 RÉCAPITULATION DES CRÉDITS Mission Développement agricole et rural 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -169,7 +163,6 @@ Ce compte d’affectation spéciale retrace :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Développement agricole et rural Mission RÉCAPITULATION DES CRÉDITS PLR 2012 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -185,7 +178,6 @@ Ce compte d’affectation spéciale retrace :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2012 RÉCAPITULATION DES CRÉDITS Mission Développement agricole et rural 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -201,7 +193,6 @@ Ce compte d’affectation spéciale retrace :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 775 -->
 
 # Développement et transfert en agriculture
 
@@ -219,7 +210,6 @@ Ce compte d’affectation spéciale retrace :
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Développement et transfert en agriculture Programme n° 775 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -244,7 +234,6 @@ Pour le programme 775, chacune des trois principales familles d'acteurs (chambre
 L’augmentation prévue en 2012 par rapport aux années précédentes, de la part des ETP consacrée par les bénéficiaires du programme 775 aux trois actions du PNDAR contribuant directement au développement durable, conforte la dynamique de soutien mise en œuvre par le ministère de l’agriculture, de l’agroalimentaire et de la forêt (MAAF).
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2012 RAPPORT ANNUEL DE PERFORMANCES Programme n° 775 Développement et transfert en agriculture 17 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -253,7 +242,6 @@ L’augmentation prévue en 2012 par rapport aux années précédentes, de la pa
 ### INDICATEUR 1.1 Part d’ETP consacrée aux 3 actions prioritaires du PNDAR contribuant directement au développement durable, par les organismes bénéficiaires du programme 775
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Développement et transfert en agriculture Programme n° 775 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -276,7 +264,6 @@ Mode de calcul : Part d’ETP consacrée aux trois actions prioritaires du PNDAR
 Les prévisions actualisées mi-2012 confirment les prévisions du PAP 2012. Les résultats définitifs de l’indicateur ne seront connus qu’en juin 2013 à l’issue des assemblées générales des organismes affectataires des fonds du CAS DAR. Ils rendent compte de la réalisation de leurs programmes auprès de leurs assemblées générales respectives qui se tiennent entre mars et avril de l’année N+1. Les données ainsi validées ne parviennent à la DGPAAT qu'en juin. La hausse prévisible de la valeur de l’indicateur pour l’année 2012 dépendra de la montée en charge des actions prioritaires consacrées à la réduction des intrants et au développement de l’agriculture biologique.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 775 Développement et transfert en agriculture 19 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -315,7 +302,6 @@ Les prévisions actualisées mi-2012 confirment les prévisions du PAP 2012. Les
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Développement et transfert en agriculture Programme n° 775 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -346,7 +332,6 @@ Les prévisions actualisées mi-2012 confirment les prévisions du PAP 2012. Les
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 775 Développement et transfert en agriculture 21 -->
 
 <!-- tableau id=p021-t236 pages=21 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -365,7 +350,6 @@ Les prévisions actualisées mi-2012 confirment les prévisions du PAP 2012. Les
 (*) y.c. FDC et ADP
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Développement et transfert en agriculture Programme n° 775 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -394,7 +378,6 @@ Les prévisions actualisées mi-2012 confirment les prévisions du PAP 2012. Les
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 775 Développement et transfert en agriculture 23 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -417,7 +400,6 @@ Les prévisions actualisées mi-2012 confirment les prévisions du PAP 2012. Les
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Développement et transfert en agriculture Programme n° 775 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -538,14 +520,12 @@ maximal des CP nécessaires après 2013 pour couvrir les engagements non couvert
 [^744]: 744 248
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 775 Développement et transfert en agriculture 25 -->
 
 ### ANALYSE DES RÉSULTATS
 
 La majorité des dossiers financés par le CAS DAR sont payés en deux ans. L'échéancier de paiement a été modifié en 2012 : les dossiers engagés en 2012 sont payés à hauteur de 85 % l'année d'engagement et de 15 % l'année suivante (respectivement 80 % et 20 % précédemment).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Développement et transfert en agriculture Programme n° 775 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -595,7 +575,6 @@ Cette action a permis de lancer des actions innovantes ou de diffusion de l'inno
 Les principaux partenaires sont : FNCUMA (150 000 €), CA Bouches du Rhône (56 340 €), ANSGAEC (105 080 €), FRCIVAM pays de la Loire (79 750 €), Coop de France (149 554 €), Réseau action climat France (139 714 €),
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 775 Développement et transfert en agriculture 27 -->
 
 FRCIVAM Languedoc Roussillon (60 000 €), FNAB (419 000 €), FADEAR (85 596 €), LEADER France (40 000 €), FEDELIS (92 000 €), ANSGAEC (67 548 €), APCA (organisme unique de gestion collective de l’eau) (25 600 €), APCA (agriculture périurbaine) (99 943 €).
 
@@ -637,7 +616,6 @@ La fonction support du programme 775 couvre :
 - les frais de logistique inhérent à la gestion du programme 775 : organisation de réunions techniques et des conseils scientifiques, frais de déplacements des personnels DGPAAT, frais de participation d'experts, de membres des conseils scientifiques, organisation de comités de pilotages, notamment des évaluations ;
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Développement et transfert en agriculture Programme n° 775 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 - les frais d'organisation de séminaires techniques dans le champ du développement agricole et rural permettant une transversalité entre programmes et une évolution des programmes vers les priorités ministérielles ;
 
@@ -660,7 +638,6 @@ Le montant de 100 000 € programmé en 2012 au titre de la fonction support du 
 Erreur d’imputation : Ces crédits ont été imputés par erreur en dépense d’intervention. Il s’agit de dépenses de fonctionnement.
 
 <!-- p. 29 -->
-<!-- entete-page: PROGRAMME 776 -->
 
 # Recherche appliquée et innovation en agriculture
 
@@ -678,7 +655,6 @@ Erreur d’imputation : Ces crédits ont été imputés par erreur en dépense d
 <!-- /sommaire -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Recherche appliquée et innovation en agriculture Programme n° 776 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -695,7 +671,6 @@ Le programme « Recherche appliquée et innovation en agriculture » est chargé
 - les programmes pluriannuels mis en œuvre par les instituts techniques agricoles : ce mode de financement concerne les projets de recherche à moyen et long terme développés par les instituts techniques agricoles et coordonnés par l’Association de coordination technique agricole (ACTA). Le ministre chargé de l’agriculture approuve chaque année les opérations prévues par les instituts techniques agricoles et l’ACTA dans le cadre de leurs programmes pluriannuels. Il se prononce après avis du conseil scientifique et technique de l’ACTA et fixe le montant maximum de subventions accordées pour leur financement. Les instituts techniques font l’objet d’une qualification accordée par le ministère qui est revue tous les 5 ans. La procédure de réexamen a été menée courant 2012 sur la base d’un cahier des charges renouvelé publié par arrêté ministériel. Treize instituts techniques ont ainsi été qualifiés en décembre 2012, dont un nouveau consacré à l’agriculture biologique. En revanche, deux instituts ont perdu la qualification. En complément, le programme 776 soutient des actions d’accompagnement correspondant à des thématiques d’actualité, qui ne peuvent être anticipées dans le cadre des programmes pluriannuels. Elles peuvent être liées à la résolution de crises sanitaires, économiques, environnementales ou à l’adaptation rapide face aux évolutions technologiques ou réglementaires. Cette voie de financement concerne l’ensemble des filières.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2012 RAPPORT ANNUEL DE PERFORMANCES Programme n° 776 Recherche appliquée et innovation en agriculture 31 -->
 
 La conduite du programme 776 est suivie dans le cadre de la commission technique spécialisée du Conseil supérieur d'orientation et de coordination de l'économie agricole et alimentaire. Les échanges contribuent à arrêter les orientations pour les programmes annuels et pour les thématiques des appels à projets. Les travaux d’évaluation font l’objet systématiquement de présentation devant cette commission. Les contrôles et les évaluations sont réalisés sur la base de plans d’échantillonnage arrêtés annuellement. Les contrôles sont réalisés sous forme de contrôles dits « sur pièce et sur place » effectués par la direction générale de l’enseignement et de la recherche, examinant à la fois les comptes et l’effectivité des actions, et sous forme de contrôles du conseil général de l’alimentation, de l’agriculture et des espaces ruraux (CGAAER). Les évaluations sont conduites par le CGAAER et par des consultants extérieurs. Elles peuvent porter sur des projets ou des programmes pluriannuels, sur les projets d’un organisme, ou de manière transverse sur une thématique financée par le programme. Outre l’évaluation du dispositif des RMT, ont été conduites en 2012 l’évaluation du programme d’un institut technique, celle de deux projets sélectionnés dans le cadre de l’appel à projets « Innovation et partenariat » de 2007 et l’évaluation de l’action 3 (conception de systèmes optimisant les ressources propres des exploitations) et de l’action 8 (développement de l’agriculture biologique) du contrat d’objectifs de l’ACTA. Par ailleurs, un bilan et une évaluation de la mise en œuvre du PNDAR 2009-2013 ont été lancés en vue de la définition des orientations de la programmation  2014-2020 du PNDAR. La baisse observée en 2010 et 2011, concernant l’indicateur de pilotage relatif aux appels à projets, s’est poursuivie cette année. Elle résulte à la fois des critères plus restrictifs établis pour la sélection de projets en lien avec un RMT, et de la baisse depuis 2011 des crédits affectés à ce dispositif, de la réduction du nombre de RMT agréés et de la fin de cycle des RMT agréés fin 2013. Concernant les programmes pluriannuels des instituts techniques agricoles, dans la mesure où les travaux de recherche s’inscrivent nécessairement dans le cadre pluriannuel du contrat d’objectifs 2009-2013, l’évolution d’une année sur l’autre ne peut être que progressive. L’augmentation est néanmoins de plus de deux points en 2012.
 
@@ -706,7 +681,6 @@ La conduite du programme 776 est suivie dans le cadre de la commission technique
 ### INDICATEUR 1.1 Part des financements correspondant aux priorités retenues pour l’évolution qualitative
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Recherche appliquée et innovation en agriculture Programme n° 776 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -746,7 +720,6 @@ Cette politique de partenariat et de sélection exigeante et équitable induit u
 La part des financements portant principalement sur des problématiques de développement durable pour la compétitivité de l’agriculture dans les programmes pluriannuels progresse de 2,6 points et de 1,1 point par rapport à la prévision du PAP 2012. Les thèmes de travail ont été arrêtés dans le contrat d’objectifs 2009-2013 avec l’ACTA. Dans la mesure où ces travaux de recherche s’inscrivent nécessairement dans ce cadre pluriannuel, l’évolution d’une année sur l’autre ne peut être que progressive.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Recherche appliquée et innovation en agriculture Programme n° 776 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -785,7 +758,6 @@ La part des financements portant principalement sur des problématiques de déve
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 776 Recherche appliquée et innovation en agriculture 35 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -816,7 +788,6 @@ La part des financements portant principalement sur des problématiques de déve
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Recherche appliquée et innovation en agriculture Programme n° 776 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 <!-- tableau id=p036-t236 pages=36 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -837,7 +808,6 @@ La part des financements portant principalement sur des problématiques de déve
 (*) y.c. FDC et ADP
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 776 Recherche appliquée et innovation en agriculture 37 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -866,7 +836,6 @@ La part des financements portant principalement sur des problématiques de déve
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -889,7 +858,6 @@ La part des financements portant principalement sur des problématiques de déve
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2012 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 39 -->
 
 <!-- tableau id=p039-t170 pages=39 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -925,14 +893,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2012 + reports 2011 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Le montant des engagements non couverts par des CP au 31 décembre 2012 correspond aux programmes de développement agricole et rural des instituts techniques agricoles et à leurs actions d’accompagnement ainsi qu’aux projets pluriannuels sélectionnés dans le cadre d’appel à projets. Il est fait dans cette évaluation l’hypothèse que la totalité des crédits de paiement disponibles en 2013 sera consommée, sachant que le rythme de la gestion des appels à projets et des programmes d’actions implique vraisemblablement la présence d’un report de crédits de paiement à caractère frictionnel.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2012 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 41 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -986,7 +952,6 @@ Les engagements et paiements se répartissent comme suit :
 Lorsque les programmes de développement agricole et rural, les actions d’accompagnement ou les projets sélectionnés dans le cadre d'appels à projets n'ont pas été intégralement réalisés dans les conditions prévues, une réduction ou, le cas échéant, un remboursement du trop-perçu de la subvention est opéré lors de l'établissement du solde. Le montant global de ces réfactions s'élève pour 2012 à 353 715 €. Ces réfactions font l'objet d'un ajustement des autorisations d'engagement correspondantes minorant d'autant le montant apparent des AE réalisées en 2012
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 Les programmes de développement agricole et rural des instituts techniques agricoles (ITA) ont permis de réaliser un engagement fort autour des trois actions prioritaires du contrat d'objectifs relatives aux systèmes de production, aux intrants et à l'agriculture biologique. Les ITA ont consacré à ces 3 actions 17,8 M€, soit près de 42 % du financement CAS DAR :
 
@@ -1021,7 +986,6 @@ Quatre appels à projets ont été organisés en 2012 sur la base de cahiers des
 - l’appel à projets de « Recherche finalisée » qui se déroule en une phase a permis de sélectionner 10 projets (sur 26 projets présentés), pour un financement global de 2,6 M€ ;
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2012 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 43 -->
 
 - l’appel à projets pour la prolongation des « Réseaux mixtes technologiques » (RMT agréés en 2008 pour un période de 3 ans) a permis la prolongation de 3 RMT (sur 4) après avis des comités techniques et scientifiques de l’ACTA et de l’APCA, pour un financement de 0,3 M€ ;
 
@@ -1065,7 +1029,6 @@ Les crédits de fonctionnement du programme couvrent :
 - les frais de développement et de maintenance du logiciel DARWIN de gestion des programmes pluriannuels de développement agricole et rural relevant des deux programmes de la mission « développement agricole et rural ».
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p044-t150 pages=44 -->
 - **Titre** : DÉPENSES D’INTERVENTION

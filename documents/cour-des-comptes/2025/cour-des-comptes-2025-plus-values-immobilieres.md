@@ -60,7 +60,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
 - CHAPITRE III FAUT-IL RÉFORMER L’IMPOSITION DES PLUS-VALUES IMMOBILIÈRES ? — p. 63
@@ -95,7 +94,6 @@ Le Parlement peut demander à la Cour des comptes la réalisation d’enquêtes,
 La Cour des comptes a été saisie par la commission des finances de l’Assemblée nationale, en application du 2° de l’article 58 de la loi organique n° 2001 - 692 du 1er août 2001 relative aux lois de finances, d’une demande d’enquête portant sur les impôts appliqués aux plus-values immobilières des particuliers. Cette demande a été acceptée par le Premier président qui, par une lettre datée du 24 février 2025, a précisé les modalités d’organisation des travaux demandés à la Cour et confiés à sa première chambre.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Le lancement des travaux de la Cour a été notifié aux administrations et organismes publics
 
@@ -128,7 +126,6 @@ Souvent critiqué pour l’effet de rétention qu’il exercerait sur l’offre 
 De longue date, la revente de la résidence principale est exonérée de toute imposition, sociale et fiscale, sur la plus-value réalisée. L’impôt sur les PVI des particuliers est donc de fait un impôt sur les résidences secondaires et les biens à usage d’investissement locatif, suivant un régime qui entend favoriser leur détention sur une longue période en dissuadant les reventes rapides à des fins spéculatives, avec un taux de taxation élevé lorsque le bien est revendu peu de temps après son acquisition (36,2 % en cas de vente avant cinq ans, augmenté d’une surtaxe dans le cas des plus-values les plus importantes). L’assiette imposable fait l’objet d’un abattement progressif sur une durée de 30 ans avant de déboucher sur une exonération totale, ce qui différencie la France d’autres pays européens pratiquant ce type d’abattement progressif dans le temps, notamment l’Allemagne, la Belgique ou l’Italie, dans lesquels l’exonération est acquise plus rapidement. À l’inverse, les PVI sont taxées sans limitation de durée de détention aux Etats-Unis ou au Royaume-Uni. Neuf exonérations ciblées ont également été mises en place en France, au profit de certaines catégories de contribuables vulnérables (personnes âgées ou en situation de handicap) ou pour favoriser des politiques d’aménagement du territoire, et notamment la construction de logements sociaux. Ces exonérations représentent un coût estimé à une centaine de millions d’euros mais qui demeure mal connu de l’administration, leurs effets n’étant ni suivis, ni évalués.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 La part du parc immobilier susceptible par son usage de faire l’objet d’une imposition sur la PVI peut être estimée en 2023 à 38 % des logements, auxquels s’ajoutent les autres biens immobiliers détenus par des particuliers, constitués de garages, biens agricoles, locaux d’activité et terrains sans habitation. Les terrains nus rendus constructibles, dont la valeur est plus que décuplée par leur changement de statut, sont soumis lors de leur première cession à une taxe complémentaire nationale, complétée le cas échéant par une taxe locale.
 
@@ -205,7 +202,6 @@ En sus de ce travail sur les données, le présent rapport présente une analyse
 [^1]: 1 En première lecture à l’Assemblée nationale du projet de loi de finances pour 2025, les amendements n° I-1414, n° I-1730, n° I-1923, n° I-2049, n° I-2083, n° I-2316, n° I-3592 ont été portés par les principaux groupes politiques.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 <!-- p. 15 -->
 
@@ -224,7 +220,6 @@ La fiscalité des PVI tire sa justification de principe par l’enrichissement d
 L’imposition des PVI a été complétée par plusieurs taxes connexes, relatives notamment aux plus-values réalisées en cas de cession d’un terrain nu devenu constructible, créées respectivement en 2006 (taxe locale facultative) et 2010 (taxe nationale obligatoire).
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 #### A - Une imposition hors résidence principale qui encourage la détention de long terme
 
@@ -269,7 +264,6 @@ Cette durée, qui est celle d’une génération (le cycle de renouvellement d�
 [^5]: 5 L’existence d’un abattement permettant de réduire tout ou partie l’assiette de l’impôt n’existe pas dans tous les pays. Au Royaume-Uni, les plus-values réalisées lors de la cession d’un bien immobilier résidentiel ne constituant pas la résidence principale du contribuable (notamment les résidences secondaires ou les biens locatifs) sont soumises à la Capital Gains Tax (CGT), quelle que soit la durée de détention. Le gain imposable correspond à la différence entre le prix de cession et le prix d’acquisition, majoré des frais afférents à la transaction et des dépenses d’amélioration justifiables. Le régime prévoit une exonération annuelle (de 3 000 livres sterling par personne au titre de l’année fiscale 2024-2025). Le taux d’imposition applicable varie selon le niveau de revenu du contribuable.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ###### 3 - Une imposition des plus-values immobilières allégée par un certain nombre d’abattements exceptionnels et d’exonérations
 
@@ -316,7 +310,6 @@ Au-delà d’une plus-value de 60 000 € et jusqu’à 100 000 €, le taux add
 [^12]: 12 Cour des comptes, note d’exécution budgétaire, Dépenses fiscales, avril 2025. 13 Article 1609 nonies G du code général des impôts.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ###### 2 - Le cas particulier des terrains devenus constructibles
 
@@ -361,7 +354,6 @@ Quel que soit le montant de la plus-value, celle-ci peut également être grevé
 [^15]: 15 Données publiques DGFiP au 30 avril 2025. 16 Cécile Claveirole, Du sol au foncier, des fonctions aux usages, quelle politique foncière ?, Cese, janvier 2023. 17 Conseil des prélèvements obligatoires, Pour une fiscalité du logement plus cohérente, 2023. 18 Jean René Cazeneuve, Rapport sur l’application des mesures fiscales, Assemblée nationale, septembre 2023. 19 Article 223 sexies du code général des impôts.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Depuis le 1er janvier 2025, de surcroît, la contribution différentielle sur les hauts revenus20 instaure un taux minimal d’imposition de 20 % au titre de l’IR21, pour les contribuables dont le revenu fiscal de référence est supérieur à 250 000 € pour un célibataire et 500 000 € pour un couple.
 
@@ -417,7 +409,6 @@ Une des spécificités de la France tient au fait d’imposer des PS sur ce type
 En dehors de l’exonération complète appliquée à la résidence principale, plusieurs pays prévoient des exonérations complémentaires dans des cas particuliers qui visent principalement à favoriser la mobilité résidentielle ou la protection patrimoniale :
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 - en Allemagne, une exonération totale si le bien est demeuré à usage personnel pendant toute la durée de détention ou deux années pleines avant la vente ;
 
@@ -462,7 +453,6 @@ D’après le compte du logement25, la France comptait 38 millions de logements 
 [^23]: 23 D’autres pays comme les États-Unis, le Canada ou le Royaume-Uni autorisent la compensation des moins-values immobilières avec d’autres plus-values et permettent un report sur plusieurs années sur des revenus comparables. 24 Ce taux passe de 30,5 % la neuvième année à 29,1 % la dixième année, puis continue de décroître. 25 Publication statistique des ministères de l’aménagement du territoire et de la transition écologique.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Pour connaître le périmètre concerné par la taxation des PVI, il est cependant nécessaire d’ajouter aux résidences secondaires d’agrément non seulement les logements vacants, mais également les logements qui constituent un investissement locatif pour leur propriétaire et la résidence principale de leur occupant.
 
@@ -514,7 +504,6 @@ Les taux de détention les plus importants d’un logement autre que la résiden
 [^27]: 27 Pour ce calcul, seule la moitié des logements loués par des bailleurs personnes morales autres que sociales est considérée par convention comme relevant de la fiscalité des PVI des particuliers. L’autre moitié est considérée comme constituée de bailleurs institutionnels de type sociétés d’assurance. 28 L’enquête Patrimoine de l’Insee permet d'observer la distribution du patrimoine au sein des ménages, ainsi que les taux de détention des différents actifs patrimoniaux (actifs financiers, immobiliers et professionnels des ménages, emprunts). La dernière édition de cette enquête (Histoire de vie et Patrimoine 2023) porte sur les données 2021, la précédente portant sur les données 2018.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ###### Graphique n° 2 : taux de détention des actifs immobiliers par décile de revenu en 2021 (%)
 
@@ -549,7 +538,6 @@ Les cessions donnant lieu à une imposition au titre de la plus-value représent
 [^29]: 29 Le compte satellite du logement (CSL) synthétise un grand nombre de sources de données afin de dresser un bilan comptable complet et structuré des dépenses de logement de l’ensemble des acteurs économiques.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ###### 1 - Des données statistiques publiques ne renseignant pas sur l’usage des biens cédés
 
@@ -580,7 +568,6 @@ Le décrochage du nombre de transactions enregistré de la fin 2011 au premier s
 Source : Observatoire Crédit Logement/CSA
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Effet sur le marché de la réforme de 2011 allongeant à 30 ans la durée nécessaire
 
@@ -635,7 +622,6 @@ Cette base ne renseigne toutefois pas sur l’usage du bien par le vendeur (rés
 L’exploitation qui en a été faite dans le cadre de la présente enquête permet néanmoins de poser un certain nombre de constats sur l’ensemble des transactions, dont il n’est pas possible d’affirmer qu’ils peuvent être transposés aux transactions sur les seules résidences secondaires, mais qui éclairent néanmoins utilement le montant et la répartition des plus-values dont une partie fait l’objet d’une imposition.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Il ressort de cette exploitation que les transactions sur les appartements représentaient en 2022 de l’ordre de 32 % du nombre d’actes et de leur montant, les maisons pesant respectivement pour 39 % du nombre d’actes et 46 % de leur montant, la structure des ventes dans les trois années précédentes n’étant pas très éloignée. Les autres biens cédés étaient notamment constitués de biens agricoles, locaux industriels et commerciaux, garages et terrains.
 
@@ -680,7 +666,6 @@ Les plus-values brutes réalisées s’élèvent pour la même année à 49 644 
 De manière non surprenante, compte tenu de la hausse des prix de l’immobilier sur les deux dernières décennies, les plus-values les plus importantes correspondent aux durées de détention les plus élevées, avec cependant un écart croissant entre les valeurs en dessous du premier quartile (valeur en dessous de laquelle se situent le quart des cessions) et celles au-dessus du troisième quartile (valeur au-dessus de laquelle se situent 25 % des cessions).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ###### Graphique n° 8 : distribution des plus-values par durée de détention et type de bien
 
@@ -731,7 +716,6 @@ L’IR et les PS représentent en moyenne 96 % de la fiscalité appliquée aux P
 [^36]: 36 Le rendement 2024 des impôts afférents aux PVI n’est pas encore stabilisé au sein de l’administration fiscale.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Le produit annuel de la taxe sur les PVI élevées représente 106 M€ en 2023, pour une assiette taxable de 2,8 Md€, soit un taux moyen d’imposition additionnelle de 3,8 %, correspondant à une assiette moyenne de 146 345 €. Cette taxe s’est appliquée à 19 199 transactions en 2023 (pour une moyenne de 17 422 transactions par an sur la période 2017-2023). À titre de comparaison, l’assiette moyenne des PVI imposées à l’IR s’élevait en 2023 à 11 524 € et celle des PVI auxquelles sont appliqués des PS à 25 000 €.
 
@@ -772,7 +756,6 @@ Source : données DGFiP, calculs Cour des comptes. Échelle : les impôts sont e
 Le rendement budgétaire dépend également de la valeur moyenne des plus-values réalisées à l’occasion des transactions, mais l’assiette moyenne est plus stable dans le temps que le nombre de transactions.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ###### Graphique n° 10 : évolution comparée de l’assiette moyenne et du rendement annuel des impôts sur les PVI entre 2017 et 2023
 
@@ -828,7 +811,6 @@ Pour certains départements, le rendement budgétaire relativement élevé de l�
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 L’assiette moyenne de l’IR par contribuable variait de 4 843 € (Lot-et-Garonne) à 16 727 € (Paris). L’écart de valeur est encore plus notable pour la taxe sur les plus-values élevées, dont l’assiette moyenne par contribuable varie de 63 515 € dans l’Aube à 579 € dans la Nièvre.
 
@@ -867,7 +849,6 @@ Le graphique suivant illustre la répartition du produit de l’impôt entre les
 [^42]: 42 Cerema, outil Dynmark, 2024. 43 Soit le premier centile des contribuables classés par importance de l’impôt acquitté (par ordre décroissant). 44 Mais hors surtaxe pour les plus-values élevées. 45 Soit le premier décile des contribuables classés par importance de l’impôt acquitté (par ordre croissant).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 ###### Graphique n° 11 : produit de l’imposition des PVI et montant des impositions individuelles
 
@@ -934,7 +915,6 @@ Un examen de la décomposition de cette assiette par décile de revenus montre q
 La forte concentration de l’assiette imposable sur les revenus élevés se vérifie année après année, avec néanmoins une légère diminution du poids des déciles 9 et 10 de 2018 à 2022. Ce constat, réalisé ci-dessus à partir des données concernant l’assiette imposable après abattements au titre des PS, se vérifie également, dans des proportions quasi identiques, pour l’assiette imposable après abattements au titre de l’IR, qui est plus étroite puisqu’elle exclut les biens détenus depuis plus de 22 ans.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 #### D - La nécessité de doter la DGFIP d’une capacité d’expertise de l’impôt
 
@@ -979,7 +959,6 @@ La déclaration de l’impôt et sa liquidation auprès des services fiscaux doi
 47 L’IR et la CSG afférents à la PVI, la taxe sur les PVI élevées via la déclaration2048-IMM et les deux taxes sur la cession de terrains nus devenus constructibles via la déclaration 2048-TAB. 48 La liquidation définitive est effectuée dans l’application de gestion Fidji de la DGFIP par l’agent qui enregistre l’acte. 49 Procédure détaillée : au moment d’une vente immobilière, les notaires sont chargés de saisir les données de l’acte (identité des parties, désignation du bien, prix de cession, etc.), à l’aide de logiciels métiers utilisés par les études notariales. Pour préparer la rédaction des actes, ils utilisent ANF qui leur permet d’obtenir de façon dématérialisée des réponses aux demandes de renseignements ainsi que des copies d’actes ; ils vérifient les données d’état civil en utilisant la plate-forme Comedec. Les justificatifs (frais d’acquisition, factures de travaux, attestation de résidence principale, etc.) peuvent être manuellement intégrés (le notaire reçoit les documents sous format papier ou PDF et saisit manuellement les montants dans son logiciel) ou semi-automatisés : certains logiciels permettent d’importer directement des factures électroniques ou de reprendre des montants à partir d’un tableau récapitulatif scanné ou « OCRisé », mais cela reste rare et non normé. Le contrôle de leur validité repose sur une vérification humaine. 50 Le notaire remplit la déclaration de plus-value (formulaires 2048-IMM et 2048-TAB) et prélève directement l’impôt dû. Il reverse les montants au Trésor Public dans le mois suivant la cession. Il remet au vendeur une attestation du calcul effectué et du montant prélevé. Ces actions passent par la plateforme Télé@ctes, qui est un système sécurisé de télétransmission entre les études notariales et le service de publicité foncière (SPF) (anciennement les hypothèques). Il permet l’envoi de la déclaration au service de publicité foncière (anciennement conservation des hypothèques) ; le paiement de l’impôt est effectué par virement via un compte de la comptabilité notariale. Enfin les actes notariés sont archivés électroniquement dans les bases notariales (Micen), avec valeur probante. Les documents relatifs à la fiscalité (attestations, formulaires) peuvent être remis de façon dématérialisée au vendeur. La DGFIP conserve une copie de l’acte et la déclaration 2048 de façon dématérialisée dans l’outil d’archivage dématérialisé Atlas.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Le cadre juridique de la relation entre notaires et DGFiP
 
@@ -1030,7 +1009,6 @@ Les contribuables ont accès à un simulateur de calcul des taxes dues au titre 
 [^53]: 53 Cour des comptes, Gérer mes biens immobiliers, Une campagne 2023 chaotique aux très lourdes conséquences financières pour l’État, 2025.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 Les contribuables n’étant pas chargés du calcul et de la déclaration des impôts dus au titre des PVI, ils n’ont pas directement accès aux échanges entre leur notaire et l’administration fiscale au moment de la déclaration. Les représentants de la profession notariale rencontrés n’ont pas signalé de difficultés particulières exprimées par les contribuables concernant ces modalités de déclaration, qui s’apparentent à celles retenues pour le calcul des droits de mutation à titre onéreux. En cas d’erreur de calcul aboutissant à un redressement fiscal, les contribuables peuvent se retourner contre leur notaire, au titre de l’article 1240 du code civil.
 
@@ -1078,7 +1056,6 @@ Sauf exceptions locales, il n’existe pas de stratégie de contrôle fiscal con
 [^54]: 54 Pour être assujetti à la contribution exceptionnelle sur les hauts revenus (CEHR), le revenu fiscal de référence doit excéder 250 000 € pour une personne seule et 500 000 € pour un couple soumis à imposition commune. 55La DGFIP indique avoir en outre réalisé sur la même période 6 713 redressements qu’elle qualifie de « redressements en base » pour un montant « en base » (et non en droits) de 1,362 Md€.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Cette situation est le résultat de la stratégie de contrôle mise en place par la DGFiP depuis le milieu des années 2010 : le contrôle fiscal des particuliers s’est progressivement recentré sur une approche globale, fondée sur l’analyse de la situation patrimoniale et financière d’ensemble du contribuable, plutôt que sur un traitement segmenté impôt par impôt. Cette inflexion, amorcée avec la création progressive des pôles de contrôle des revenus et du patrimoine (PCRP) à partir de 2013, s’est consolidée avec la montée en puissance des outils de traitement automatisé de données (datamining) et le développement de dispositifs nationaux spécialisés tels que le pôle national de soutien au réseau consacré au contrôle patrimonial (PNSR CPat) créé en janvier 2023 au sein de la direction nationale des vérifications de situations fiscales (DNVSF)56. Elle traduit la volonté de la DGFiP de mieux cibler les comportements frauduleux complexes et les stratégies d’optimisation patrimoniale, qui se caractérisent par des interactions multiples entre IR, PS, plus-values, impôt sur la fortune immobilière (Ifi) et contribution exceptionnelle sur les hauts revenus (CEHR).
 
@@ -1123,7 +1100,6 @@ Les DDFIP rencontrées ont décrit des pratiques locales de priorisation des con
 [^57]: 57 Les analyses établies par le bureau SJCF-1D visent à identifier chaque trimestre des contribuables à surveiller, en fonction de croisements de données (PVI, crédits d’impôt, IR). Les données mobilisées proviennent de plusieurs bases : Fidji, qui centralise les informations issues des actes notariés enregistrés, et la base nationale de données patrimoniales (BNDP), renseignées par les agents de la DGFIP à partir des documents transmis par les notaires. 58 Les pôles de contrôle des revenus et du patrimoine (PCRP) ou le PNSR CPat (Pôle national de surveillance du revenu et du capital) ; la direction nationale des vérifications de situations fiscales (DNVSF) ; les pôles de contrôle des revenus et du patrimoine (PCRP) dans les DRFIP ; ou les services des impôts des particuliers (Sip) dans les DDFIP.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 Il peut exister des exceptions locales : la DDFIP des Hauts-de-Seine a ainsi choisi de spécialiser sur cette thématique un agent du PCRP de Neuilly, qui réalise près de 65 % des contrôles relatifs aux PVI, en plus de l’action des agents des cinq PCRP du département.
 
@@ -1165,7 +1141,6 @@ L’insuffisante qualité des données disponibles pour un contrôle automatisé
 Lors de la cession d’un bien immobilier, le notaire établit la déclaration n°2048-IMM-SD, qui contient les éléments de calcul de la plus-value nette imposable, notamment le prix de cession, le prix d’acquisition (ou sa valeur déclarée), les éventuelles dépenses de travaux ou de voirie, ainsi que les abattements en fonction de la durée de détention. Cette déclaration mentionne également l’identité du ou des cédants, le montant de la plus-value imposable, le montant de l’impôt prélevé et la nature du bien cédé (terrain à bâtir, résidence secondaire, etc.). L’ensemble de ces informations est ensuite télétransmis à l’administration fiscale via le système Télé@ctes. Les champs de la déclaration ne sont pas transformés à cette occasion en données structurées utilisables à des fins de statistiques ou de contrôle. Les données ne peuvent donc pas être interconnectées avec d'autres données fiscales, en particulier celles issues de la déclaration d’ensemble des revenus (formulaire 2042) ou celles de l’application GMBI (Gérer mes biens immobiliers). Enfin, d'autres sources internes comme les bases bancaires, les flux détectés par Tracfin ou les déclarations d’impôt sur la fortune immobilière (IFI) ne sont pas mobilisées de manière systématique dans le traitement de ces opérations, alors qu’elles pourraient utilement contribuer à fiabiliser le calcul de l’assiette ou à détecter des anomalies.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 Les données issues des actes et déclarations sont centralisées dans différentes bases fiscales,
 
@@ -1210,7 +1185,6 @@ Au sein de l’une des directions réalisant le plus grand nombre de contrôles 
 [^59]: 59 La déclaration de soupçon à Tracfin est une obligation en vertu de l’article L. 561-2 du Code monétaire et financier, dans le cadre de la lutte contre le blanchiment et le financement du terrorisme. Ce signalement doit être réalisé sans en informer le client, sous peine de sanction pénale (art. L. 574-1 CMF).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 #### C - Des contentieux alimentant une jurisprudence fiscale désormais plus fournie
 
@@ -1239,7 +1213,6 @@ S’agissant du premier cas de figure, il est aujourd’hui problématique que l
 64https://www.legifrance.gouv.fr/search/cetat?tab_selection=cetat&searchField=ALL&query=plus-values+immobili%C3%A8res&searchType=ALL&dateDecision=01%2F01%2F2012+%3E+31%2F12%2F2024 &sortValue=DATE_DESC&pageSize=10&page=1&tab_selection=cetat#cetat
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 ###### ___________________ CONCLUSION ET RECOMMANDATIONS __________________
 
@@ -1280,7 +1253,6 @@ Quelles que soit les modifications envisagées, celles-ci doivent aussi intégre
 [^65]: 65 En première lecture à l’Assemblée nationale du projet de loi de finances pour 2025, les amendements n° I-1414, n° I-1730, n° I-1923, n° I-2049, n° I-2083, n° I-2316 et n° I-3592 ont été portés par les principaux groupes politiques. 66 Cf. rapport du Conseil des prélèvements obligatoires (CPO), Pour une fiscalité du logement plus cohérente, de décembre 2023. Le CPO y formule notamment la recommandation suivante : « Limiter la rétention des biens en remplaçant les abattements sur les plus-values de cessions foncières et immobilières en fonction de la durée de détention par une prise en compte de l’évolution des prix de la construction et des travaux d’amélioration réalisés par le vendeur et en réhaussant, pour les terrains nus rendus constructibles, la taxe forfaitaire ». 67 Décision n° 2013-685 DC du 29 décembre 2013, considérant n° 46. Le Conseil constitutionnel a considéré que la non prise en compte de l’érosion monétaire pour l’imposition des PVI (via un abattement en fonction de la durée de détention ou la prise en compte de l’inflation ou d’un autre indice de révision du prix d’acquisition) pouvait conduire à taxer non plus seulement la plus-value mais également le capital initial, en contradiction avec l’objet d’une taxe supposée frapper l’enrichissement qui résulte de l’augmentation de la valeur du bien.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 ### I - Une fiscalité des plus-values immobilières dont les effets sur les acteurs et le marché ne sont pas univoques
 
@@ -1325,7 +1297,6 @@ L’obligation de réinvestissement, lorsqu’elle conditionne l’exonération 
 [^71]: 71 The tax elasticity of capital gains. Evidence from millions of housing sales, Antoine Levy, octobre 2021.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 Le traitement différencié selon le type de bien – exonération large pour la résidence principale,
 
@@ -1374,7 +1345,6 @@ Il existe par ailleurs au moins un cas de figure dans lequel le souhait d’éch
 [^73]: 73 Le nombre de contribuables qui gagneraient à attendre 3 à 5 ans avant la 22ème année dans le seul but d’échapper à la surtaxe sur les plus-values élevées est en tout état de cause limité : sachant que moins de 22 000 contribuables étaient assujettis à cette surtaxe en 2023, ils devaient avoir une assiette de PVI avant abattement au moins égale à 312 000 € après 19 années de détention, 500 000 € après 20 années et 1 250 000 € après 21 années pour être encore affectés par cette surtaxe, qui s’applique aux PVI après abattement au titre de l’IR supérieures à 50 000 €.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 #### B - D’autres leviers fiscaux et réglementaires mobilisables pour accroître l’offre de logements
 
@@ -1430,7 +1400,6 @@ La présente enquête a repris la méthode utilisée par la DGFiP pour calculer 
 [^79]: 79 Cf. Cour des comptes, Les taxes foncières; Observations définitives, février 2023. 80 Cf. annexe 4 détaillant les calculs.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 Le terme de « coût » ne signifie cependant pas qu’une suppression de ces deux mécanismes d’exonération (indépendamment de sa constitutionnalité s’agissant de la durée de détention) rapporterait le même montant : une telle suppression entraînerait en effet une contraction du volume de transactions dont l’ampleur et la pérennité ne peuvent être anticipées compte tenu du caractère inédit qu’aurait en France l’imposition des plus-values de cessions des résidences principales.
 
@@ -1485,7 +1454,6 @@ En termes de taux d’imposition, en prenant pour hypothèse une inflation tenda
 [^82]: 82 Décision n° 2013-685 DC du 29 décembre 2014, considérant 46.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 ###### Graphique n° 12 : abattement n’intégrant qu’une inflation annuelle de 2 %
 
@@ -1530,7 +1498,6 @@ La suppression de l’exonération accordée pour la résidence principale, ou l
 La nécessité sociale d’intégrer  au régime d’imposition les contraintes de la vie professionnelle et familiale pour tenir compte notamment des mobilités « contraintes »
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 conduirait à d’inévitables nombreuses dérogations dont serait nécessairement assortie une telle réforme, générant imprévisibilité, charge administrative et contentieux.
 
@@ -1587,7 +1554,6 @@ Lorsqu’on l’examine séparément les types de taxation (IR d’une part, PS 
 La combinaison des deux calendriers d’abattement se traduit en réalité par une réduction du taux d’imposition homogène tout au long des 30 ans de détention conduisant à une exonération totale, ce qui n’était pas le cas dans la période 2011-2013, au cours de laquelle des réductions sensibles intervenaient après la 17ème et après la 24ème année.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 ###### Graphique n° 14 : taux d’imposition effectif de la plus-value selon la durée de détention
 
@@ -1632,7 +1598,6 @@ Cette rétribution pourrait également reposer sur une plus forte captation par 
 [^85]: 85 CPO, Vers un rapprochement des régimes fiscaux de la location meublée et de la location nue, note n° 9, octobre 2024.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 ###### 5 - Des effets contrastés sur le volume des transactions et sur les recettes fiscales, selon les voies de réforme privilégiées
 
@@ -1678,7 +1643,6 @@ Ces réformes peuvent toutefois à titre illustratif être rassemblées autour d
 La connaissance imparfaite du comportement des acteurs du marché immobilier face aux modifications de la fiscalité incite à considérer avec prudence ces deux derniers scénarios, en raison de la grande incertitude entourant leurs effets prix et volume. Le scénario 2 peut en effet se traduire à court terme par une fragilisation de la reprise d’un marché immobilier ayant déjà traversé deux ans de crise, tandis que les effets favorables du scénario 3 sur l’offre de logements pourraient n’être, malgré le coût significatif pour les finances publiques, que de second ordre par rapport à ceux de l’évolution des taux d’intérêt.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 ###### 1 - Un scénario d’ajustement de certains paramètres de l’impôt, à architecture fiscale inchangée
 
@@ -1723,7 +1687,6 @@ Dans l’hypothèse d’un retour à la situation prévalant avant 2011, où l�
 De manière générale, la situation des comptes publics empêche de recommander une telle réforme, dont l’effet négatif immédiat sur les recettes de l’État serait certain et important, en contrepartie d’un effet macroéconomique sur l’offre de logements hypothétique et en tout état de cause limité.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 _______________________________ CONCLUSION ______________________________
 
@@ -1744,7 +1707,6 @@ Sans occulter la nécessité première d’améliorer la gestion de l’impôt e
 Bien .................. Base d’informations économiques notariales BNDP ............... Base nationale des données patrimoniales CAA ................. Cour administrative d’appel CEHR ............... Contribution exceptionnelle sur les hauts revenus CFVR ............... Ciblage de la fraude et valorisation des requêtes CGDD .............. Conseil général du développement durable CGI ................... Code général des impôts CGT .................. Capital gains tax CJUE ................ Cour de justice de l’Union européenne CMF ................. Code monétaire et financier Comedec ........... Communication électronique des données de l’état civil CPO .................. Conseil des prélèvements obligatoires CRDS ............... Contribution au remboursement de la dette sociale CSG .................. Contribution sociale généralisée CSN .................. Conseil supérieur du notariat CSP ................... Catégorie socio-professionnelle DDFiP .............. Direction départementale des finances publiques DRFiP ............... Direction régionale des finances publiques DGFiP .............. Direction générale des finances publiques DNVSF ............. Direction nationale de vérification des situations fiscales EPCI ................. Établissement public de coopération intercommunale ESFP ................. Examen de la situation fiscale personnelle Ermes ............... Échange de renseignements par messagerie en environnement sécurisé FIDJI ................ Fichier informatisé des données juridiques immobilières GMBI ............... Gérer mes biens immobiliers Ifi ...................... Impôt sur la fortune immobilière IGEDD ............. Inspection générale de l’environnement et du développement durable Insee ................. Institut national des statistiques et des études économiques IPC ................... Indice des prix à la consommation IR ...................... Impôt sur le revenu MAJIC .............. Mise à jour des informations cadastrales OCDE ............... Organisation pour la coopération et le développement économiques OCR ................. Optical character regonition PCRP ................ Pôle de contrôle des revenus patrimoniaux Perval ............... Données immobilières notariales réservées aux professionnels de l’immobilier PFU .................. Prélèvement forfaitaire unique
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 PLF ................... Projet de loi de finances PNSR ................ Pôle national de soutien au réseau PS ..................... Prélèvements sociaux PVI ................... Plus-value immobilière SIP .................... Service des impôts des particuliers SPF ................... Service de la publicité foncière THRS ............... Taxe d’habitation sur les résidences secondaires Tele@ctes ......... Télétransmission des actes notariés Tissufip ............. Outil d’analyse du tissu fiscal des particuliers Tracfin .............. Traitement du renseignement et action contre les circuits financiers clandestins Zan ................... Zéro artificialisation nette
 
@@ -1755,7 +1717,6 @@ PLF ................... Projet de loi de finances PNSR ................ Pôle na
 Annexe n° 1 : lettre de cadrage .............................................................................................................. 86 Annexe n° 2 : liste des personnes rencontrées........................................................................................ 88 Annexe n° 3 : exonérations sur les plus-values immobilières ................................................................ 91 Annexe n° 4 : détail des calculs présentés dans le rapport ..................................................................... 92
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : lettre de cadrage
 
@@ -1766,7 +1727,6 @@ ANNEXES
 87
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 ##### Annexe n° 2 : liste des personnes rencontrées
 
@@ -1851,7 +1811,6 @@ SDSLC – Sous-direction du système de logement et construction
 - M. Pascal Berthaud – Directeur général (Cerema)
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 - Mme Annabelle Ferry – Directrice (Cerema) - Mme Maxine Gayraud – Administratrice (Assemblée nationale, commission des finances)
 
@@ -1884,7 +1843,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 ##### Annexe n° 4 : détail des calculs présentés dans le rapport
 
@@ -1939,7 +1897,6 @@ Suivant cette démarche, la DGFIP a donc pu reconstituer le tableau suivant :
 [^87]: 87 Comme, pour chaque transaction, Impôt IR = PV brute * taux effectif d’imposition IR après abattements, et Impôt PS = PV brute * taux effectif d’imposition PS après abattement, Impôt PS/Impôt IR = taux effectif PS/taux effectif IR.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 <!-- tableau id=p094-t149 pages=94 -->
 - **Titre** : Tableau n° 18 : durée de détention et PVI brutes des transactions imposées au titre de l’IR en 2022
@@ -2003,7 +1960,6 @@ brutes après la 21ème année satisfaisant à cette exigence consiste à faire 
 La limite de cette méthode tient au fait qu’un profil de plus-values différent après la 22ème année, répondant à la même contrainte de rendements, pourrait déboucher sur un résultat sensiblement différent.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 <!-- tableau id=p096-t149 pages=96 -->
 - **Titre** : Tableau n° 20 : calcul des coûts IR et PS des abattements en fonction de la durée de détention sur extraction DGFIP pour 2022
@@ -2092,7 +2048,6 @@ Cette évaluation peut être faite à partir du fichier SAS transmis par la DGFI
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 Appliqué aux données 2022, le coût d’un raccourcissement à 15 ans de la période d’abattements et donc d’imposition s’élève dans cette approche à 2,4 Md€.
 
@@ -2139,7 +2094,6 @@ Le remplacement du taux d’imposition forfaitaire de 36,2 % par le taux du PFU 
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 ###### Réévaluation du coût de l’abattement en fonction de la durée de détention avec une situation de référence comprenant la prise en compte de l’érosion monétaire
 

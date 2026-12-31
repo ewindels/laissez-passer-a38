@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -124,7 +123,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Relations avec les collectivités territoriales Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA MISSION
 
@@ -151,7 +149,6 @@ Le plan de relance consacre 5,2 Md€ au soutien des collectivités territoriale
 L’efficacité des dotations d’investissement de l’État aux collectivités territoriales peut être mesurée par l’effet de levier. Il s’agit alors d’évaluer le volume des investissements ayant bénéficié de subventions et de s’assurer que celles-ci exercent un effet incitatif. Par l'attribution de subventions à l'investissement local, l’État cherche, selon les spécificités et règles de gestion propres à chaque dotation, à soutenir des projets à la fois structurants pour les collectivités territoriales et s'inscrivant dans les domaines d'intervention qu'il veut promouvoir à travers les champs de dépenses légalement éligibles aux dotations.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE DE LA MISSION Relations avec les collectivités territoriales Mission 9 -->
 
 <!-- tableau id=p009-t147 pages=9 -->
 - **Titre** : Indicateur 1.1 : Pourcentage de projets bénéficiant d'un effet de levier optimisé (P119)
@@ -190,7 +187,6 @@ Pour illustrer l’objectif de cette double péréquation, trois indicateurs ont
 - Un troisième indicateur est créé pour 2021, visant à identifier la part des communes dont le potentiel financier est significativement rehaussé grâce à l’intervention de la péréquation verticale, de manière à mesurer plus concrètement l’effet de la péréquation sur les ressources des communes les plus fragiles.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Relations avec les collectivités territoriales Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2021 -->
 
 ### Indicateur 2.1 : Contribution de la péréquation verticale à la réduction des écarts de richesses
 
@@ -241,7 +237,6 @@ La prévision 2021 est en légère hausse par rapport à la prévision 2019, du 
 - à la progression de la dotation de péréquation des départements de 10 M€ ;
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE DE LA MISSION Relations avec les collectivités territoriales Mission 11 -->
 
 Le comité des finances locales pourra majorer la progression de ces dotations lors de sa séance du début d’année 2021.
 
@@ -276,7 +271,6 @@ Pour les départements, la hausse observée cette année résulte à la fois de 
 Pour les régions, la cible 2023 est fixée en faisant l’hypothèse de la création, à la suite de l’accord de méthode État-Régions de France d’un fonds mobilisant 2 % des recettes réelles de fonctionnement des régions;
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Relations avec les collectivités territoriales Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2021 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -296,7 +290,6 @@ Pour les régions, la cible 2023 est fixée en faisant l’hypothèse de la cré
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2021 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Relations avec les collectivités territoriales Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -320,7 +313,6 @@ Pour les régions, la cible 2023 est fixée en faisant l’hypothèse de la cré
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Relations avec les collectivités territoriales Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2021 -->
 
 <!-- tableau id=p014-t114 pages=14 -->
 | Numéro et intitulé du programme ou de l'action | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
@@ -342,7 +334,6 @@ Pour les régions, la cible 2023 est fixée en faisant l’hypothèse de la cré
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2021 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Relations avec les collectivités territoriales Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -387,7 +378,6 @@ Pour les régions, la cible 2023 est fixée en faisant l’hypothèse de la cré
 ### MINISTRE CONCERNÉE : JACQUELINE GOURAULT, MINISTRE DE LA COHÉSION DES TERRITOIRES ET DES RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -419,7 +409,6 @@ La compensation des charges supportées par les collectivités territoriales à 
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2021 Concours financiers aux collectivités territoriales et à leurs groupements OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 119 19 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -454,7 +443,6 @@ Pour illustrer cet objectif, cinq indicateurs ont été retenus pour 2021 :
 - l’effet levier de la DPV, illustrant le même phénomène pour les enveloppes départementales de DPV.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### INDICATEUR mission 1.1 – Pourcentage de projets bénéficiant d'un effet de levier optimisé
 
@@ -497,7 +485,6 @@ Source des données  : Préfectures.
 Explications sur la construction de l’indicateur : Le calcul de l’indicateur est établi à partir du recensement du montant des subventions accordées à des projets concourant à la transition écologique sur l'ensemble des subventions notifiées aux collectivités locales au titre de la DETR et de la DSIL. L’objectif fixé est adressé aux préfectures.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2021 Concours financiers aux collectivités territoriales et à leurs groupements OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 119 21 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -546,7 +533,6 @@ Source des données  : Préfectures.
 Explications sur la construction de l’indicateur : Les données de l’indicateur sont établies à partir d’une comptabilisation du montant annuel de l’investissement total des projets subventionnés au titre de la DSIL, par l’ensemble des préfets, et du montant annuel total des subventions accordées par ceux-ci. Le premier chiffre est divisé par le second pour obtenir l’effet de levier annuel de la dotation.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -577,7 +563,6 @@ La fixation de la cible à 3 correspond à la réalisation constatée lors de l'
 Il s’agit d’atteindre l’objectif suivant : pour 1 € de subvention accordée par les préfets de région au titre de la DPV sur le budget de l’État, des projets d'un montant 3 fois plus élevés sont financés.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2021 Concours financiers aux collectivités territoriales et à leurs groupements PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 119 23 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -616,7 +601,6 @@ Il s’agit d’atteindre l’objectif suivant : pour 1 € de subvention accor
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -649,7 +633,6 @@ Il s’agit d’atteindre l’objectif suivant : pour 1 € de subvention accor
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2021 Concours financiers aux collectivités territoriales et à leurs groupements PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 119 25 -->
 
 <!-- tableau id=p025-t226 pages=25 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -662,7 +645,6 @@ Il s’agit d’atteindre l’objectif suivant : pour 1 € de subvention accor
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -685,7 +667,6 @@ Il s’agit d’atteindre l’objectif suivant : pour 1 € de subvention accor
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2021 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 27 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -723,7 +704,6 @@ Totaux 3 722 782 454 1 829 251 310 1 182 375 823 2 638 371 511
 Une part importante du programme 119 se compose de crédits faisant l’objet d’une exécution équivalente en autorisations d’engagement (AE) et en crédits de paiement (CP) sur l’exercice : il s’agit de l’ensemble des crédits de compensation figurant sur le programme (DGD des actions n° 2, 4, 5 et 6, indemnités des régisseurs de police municipale, dotation titres sécurisés, dotation « protection fonctionnelle », dotation communale d'insularité et dotation de soutien aux communes pour la protection de la biodiversité sur l'action n° 1) ainsi que de la part «  péréquation » de la dotation de soutien à l’investissement des départements (DSID) sur l’action n° 3.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Quatre dotations d'investissement du programme 119, figurant dans les actions n° 1, 3, et 9 font l’objet d’une consommation pluriannuelle et donc différenciée en AE et en CP sur un exercice donné :
 
@@ -738,7 +718,6 @@ Quatre dotations d'investissement du programme 119, figurant dans les actions n�
 Les AE sont notifiées et engagées lors de l’octroi de la subvention, tandis que les CP ne sont mandatés qu’au fur et à mesure de l’avancement des travaux sur plusieurs années.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2021 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 29 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -776,7 +755,6 @@ L’instauration d’une dotation unique, répartie par enveloppes départementa
 L'ouverture des autorisations d'engagement (AE) pour la DETR s'est élevée à 815 M€ en 2015 puis 996 M€ en 2017 et 1,046 Md€ entre 2018 et 2020. En 2021, il est prévu de reconduire un montant d’AE de 1046 M€. La confirmation de ce niveau élevé de crédits vise à poursuivre l’effort engagé par le Gouvernement depuis 2015 dans le soutien à l’investissement public local. En conséquence, les crédits de paiement (CP) s'élèvent à 888  M€ afin de tenir compte de l'augmentation des engagements depuis 2015 et de leur maintien en 2021.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DPV - Dotation politique de la ville (150 M€ en AE et 129 M€ en CP)
 
@@ -813,7 +791,6 @@ En LFI 2020, le montant a été majoré de 6 M€ par rapport à 2019 afin de co
 Les coûts de production, fonctionnement et maintenance des stations sont quant à eux directement pris en charge par l’Agence nationale des titres sécurisés (ANTS).
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2021 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 31 -->
 
 ### IRPM - Dotation "régisseurs de police municipale” (0,5 M€ en AE = CP)
 
@@ -861,7 +838,6 @@ De façon générale, la DGD est stabilisée en valeur depuis 2009. Il convient 
 - les transferts de compétences : la ressource est équivalente aux dépenses consacrées, à la date du transfert, par l’État, au titre des compétences transférées (le montant de la compensation définitive est fixé par arrêté conjoint du ministre chargé de l’intérieur et du ministre en charge du budget, après avis de la commission consultative sur l’évaluation des charges) ;
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - les créations de compétences au sens de l’article 72-2 de la Constitution (la nature et le montant de la ressource de compensation sont déterminés par la loi) ;
 
@@ -911,7 +887,6 @@ Pour sa deuxième année d’existence, l’architecture de la DSID en deux « f
 - La première part (77 %) se rapproche du fonctionnement de la dotation de soutien à l’investissement local (DSIL) des communes et des groupements de communes. Elle est répartie en enveloppes régionales, sur la base de la population municipale des régions et de la population des communes situées en dehors des unités urbaines ou dans de petites unités urbaines. Le préfet de région attribue ces crédits sous forme de subventions d’investissement dans les domaines jugés prioritaires au niveau local.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2021 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 33 -->
 
 - La deuxième part (23 %) est répartie au bénéfice des départements, proportionnellement à l’insuffisance de leur potentiel fiscal. Comme pour l’ex-DGE, les crédits alloués au titre de cette fraction continuent d’abonder directement la section d’investissement du budget des départements et restent libres d’emploi.
 
@@ -945,7 +920,6 @@ Dans le cadre de la réforme des concours financiers initiée en 2004, la DGD de
 La DGD des départements prend également en compte les mouvements financiers résultant de l’application de la loi n° 85-1098 du 11 octobre 1985 dont l’objet vise à mettre en œuvre le transfert des personnels lié aux transferts de compétences prévus par les lois relatives à la décentralisation opérée en 1983. Aucun mouvement financier au titre de cette procédure de transfert de services n’est inscrit au PLF 2021.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ACTION 31,0 %
 
@@ -985,7 +959,6 @@ Elle comprend notamment :
 Dans le PLF 2021, l’action 05 bénéficie de 292 659 123 € supplémentaires au profit des conseils régionaux au titre de la formation professionnelle. Depuis la LFI pour 2014 (article 41), les régions bénéficiaient notamment du versement des frais de gestion de la taxe d’habitation, de la cotisation sur la valeur ajoutée des entreprises (CVAE) et de la cotisation foncière des entreprises (CFE) en compensation de l’exercice des compétences régionales en matière de formation professionnelle. En raison de la suppression de la taxe d’habitation, le G du V de l’article l’article 16 de la LFI pour 2020 prévoit à compter de 2021 de substituer aux frais de gestion de la taxe d’habitation une dotation de l’État d’un montant égal aux frais versés en 2020 aux régions, à savoir 292,7 M€.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2021 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 35 -->
 
 ### ACTION 6,5 %
 
@@ -1025,7 +998,6 @@ Ce concours vise également à financer le transfert des ports à toute collecti
 Les crédits de ce concours de la DGD visent à financer le transfert aux collectivités territoriales ou groupements de collectivités territoriales des 150 aérodromes civils appartenant précédemment à l’État, en application de l’article 28 de la loi n° 2004-809 du 13 août 2004 relative aux libertés et responsabilités locales.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DGD – Concours particulier de la DGD pour les bibliothèques municipales, intercommunales et départementales (88,4 M€ en AE = CP)
 
@@ -1058,7 +1030,6 @@ Par ailleurs, trois dotations budgétaires sont créées sur le programme 119 af
 - la dotation de compensation de taxe la additionnelle spéciale annuelle (TASA) pour la région Île-de-France.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2021 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 37 -->
 
 ### ACTION 0,0 %
 
@@ -1100,7 +1071,6 @@ Les projets subventionnés devront faire l’objet d’un examen attentif quant 
 ### MINISTRE CONCERNÉE : JACQUELINE GOURAULT, MINISTRE DE LA COHÉSION DES TERRITOIRES ET DES RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Concours spécifiques et administration Programme n° 122 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1121,7 +1091,6 @@ Le programme 122 dispose d’un unique objectif visant à mesurer la réactivit�
 INDICATEUR 1.1 Délai moyen de versement de l'aide aux collectivités locales pour leurs biens non assurables dans le cadre de la procédure d'indemnisation pour les dommages causés par les intempéries
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Concours spécifiques et administration Programme n° 122 41 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1154,7 +1123,6 @@ Mode de calcul : cet indicateur est calculé par les services de la DGCL, à par
 Après une année 2019 marquée par une dégradation de l'indicateur en raison du nombre important de dossiers présentant des dégâts supérieurs à 1 M€, l'indicateur devrait se rapprocher de la cible de 6 mois de délai entre les intempéries et le versement des subventions. Il demeure au-delà de la cible en 2020 (6 mois) et dépasse les prévisions inscrites au PAP 2020. Toutefois, il marque une amélioration et, si l'on exclut deux dossiers concernant des intempéries de 2018, les 13 autres délégations réalisées l'ont été dans un délai de 7,2 mois en moyenne.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Concours spécifiques et administration Programme n° 122 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1183,7 +1151,6 @@ Après une année 2019 marquée par une dégradation de l'indicateur en raison d
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Concours spécifiques et administration Programme n° 122 43 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1210,7 +1177,6 @@ Après une année 2019 marquée par une dégradation de l'indicateur en raison d
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Concours spécifiques et administration Programme n° 122 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- tableau id=p044-t226 pages=44 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1227,7 +1193,6 @@ Après une année 2019 marquée par une dégradation de l'indicateur en raison d
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Concours spécifiques et administration Programme n° 122 45 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1257,7 +1222,6 @@ Après une année 2019 marquée par une dégradation de l'indicateur en raison d
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1288,7 +1252,6 @@ Après une année 2019 marquée par une dégradation de l'indicateur en raison d
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Concours spécifiques et administration Programme n° 122 47 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1330,7 +1293,6 @@ Le montant des autorisations d’engagement et des crédits de paiement ouverts 
 Comme pour l’année 2020, aucun crédit nouveau n’est ouvert au titre de cette subvention pour l’année 2021. Pour financer les communes subissant les conséquences des dissolutions et transferts d’unités intervenus de 2011 à 2021, des redéploiements internes de crédits seront effectués en fin de gestion.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Remboursement frais de garde-élu local (7M€ en AE=CP)
 
@@ -1378,7 +1340,6 @@ Les crédits de titre 3 de l’action « Administration des relations avec les 
 - le fonctionnement d’organismes nationaux relatifs aux collectivités territoriales.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Concours spécifiques et administration Programme n° 122 49 -->
 
 \1. Le budget prévisionnel de fonctionnement interne de la direction générale des collectivités locales couvre les dépenses de fournitures de bureau, de maintenances diverses, de reprographie, d’affranchissement, de télécommunications, de missions, les frais d’entretien du parc automobile ainsi que la politique de travaux d’aménagement et d’entretien des locaux qui lui sont dédiés. La direction générale des collectivités locales intègre en son sein un département de documentation et de publication. Outre la fonction de documentation, elle assume aussi une mission de publication à destination du public et en particulier des élus locaux, dont le budget est chiffré à 0,05  M€ en 2021.
 
@@ -1418,7 +1379,6 @@ Les crédits informatiques de la DGCL ont fait l’objet en 2020 d’un transfer
 L’action 04 « Dotations Outre-mer » regroupe les crédits de la dotation globale de fonctionnement versée par l’État aux provinces de Nouvelle-Calédonie ainsi que les crédits destinés à compenser les charges de la Nouvelle-Calédonie et de la Polynésie française qui résultent d’un transfert de compétences.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### 1) Dotation globale de fonctionnement des provinces de Nouvelle-Calédonie (82 747 941€ en AE = CP)
 
@@ -1453,7 +1413,6 @@ Les crédits de la dotation globale de compensation (DGC) allouée à Saint-Mart
 ## RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexes RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES PLF 2021 -->
 
 ## OBJECTIFS ET INDICATEURS DE RÉSULTATS DES PRÉLÈVEMENTS SUR RECETTES
 
@@ -1478,7 +1437,6 @@ La loi de finances pour 2020 a procédé à un travail de rationalisation de la 
 En 2021 cette dynamique de développement de la péréquation assise sur les ressources des collectivités locales est donc, selon les catégories de collectivités, renforcée ou stabilisée à un niveau élevé, avec notamment la reconduction des ressources du FPIC à 1 milliard d’euros.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2021 Objectifs et indicateurs de résultats des prélèvements sur recettes RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES Annexes 53 -->
 
 ### CONCOURS FINANCIERS AUX COMMUNES ET GROUPEMENTS DE COMMUNES, AUX DÉPARTEMENTS ET AUX RÉGIONS
 
@@ -1533,7 +1491,6 @@ JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 La prévision 2021 reste stable, compte tenu des contraintes et de la difficulté pour réduire ces délais (collecte et retraitement de données fournies par les préfectures et d’autres ministères), ainsi que des résultats des années antérieures. Jusqu’en 2020, l’indicateur distinguait la date mise en ligne de la part forfaitaire et de la part péréquation de la DGF. Ces deux parts étant, depuis plusieurs années, mises en ligne conjointement, l’indicateur porte, à compter de 2021, sur la mise en ligne de l’ensemble de la DGF.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexes RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES PLF 2021 -->
 
 ### OBJECTIF N° 2 :Assurer la péréquation des ressources entre collectivités
 
@@ -1577,7 +1534,6 @@ Explications sur la construction de l’indicateur :
 Source des données : cet indicateur est renseigné annuellement par la DGCL.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2021 Objectifs et indicateurs de résultats des prélèvements sur recettes RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES Annexes 55 -->
 
 JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1624,7 +1580,6 @@ INDICATEUR : 2.3 – Volumes financiers relatifs consacrés à la péréquation
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexes RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES PLF 2021 -->
 
 Précisions méthodologiques
 
@@ -1651,7 +1606,6 @@ L’émiettement communal français pose la question de la mise en commun des mo
 Il s’agit de veiller à ce que les groupements à fiscalité propre soient effectivement des acteurs centraux du développement local. Pour illustrer cet objectif, un indicateur a été retenu: le niveau du coefficient d’intégration fiscale (CIF), qui permet de mesurer la part des compétences effectivement exercées par le groupement.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2021 Objectifs et indicateurs de résultats des prélèvements sur recettes RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES Annexes 57 -->
 
 <!-- tableau id=p057-t144 pages=57 -->
 - **Titre** : INDICATEUR : 3.1 – Niveau du CIF (du point de vue du citoyen)
@@ -1677,7 +1631,6 @@ JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 La légère progression de cet indicateur indique la montée en puissance de l’intégration des EPCI et tient compte des niveaux de réalisation des années précédentes.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Concours financiers de l'État aux collectivités territoriales Annexes RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES PLF 2021 -->
 
 ## CONCOURS FINANCIERS DE L'ÉTAT AUX COLLECTIVITÉS TERRITORIALES
 
@@ -1728,4 +1681,3 @@ Le présent tableau retrace les concours de l’État aux collectivités territo
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2021 RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES Concours financiers de l'État aux collectivités territoriales Annexes 59 -->

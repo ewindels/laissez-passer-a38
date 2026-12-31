@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2012
 
@@ -85,7 +84,6 @@ Conformément aux dispositions de la LOLF, cette annexe, relative à un compte d
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2012 Gestion du patrimoine immobilier de l’État Mission 7 -->
 
 ### COMPTE D’AFFECTATION SPÉCIALE
 
@@ -116,7 +114,6 @@ Le service France Domaine de la Direction générale des finances publiques (DGF
 Plusieurs chantiers ont été lancés dans le cadre des orientations fixées par les deux circulaires du Premier ministre précitées.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Gestion du patrimoine immobilier de l’État Mission PLF 2012 -->
 
 #### 1. La mise en place de conventions d’utilisation
 
@@ -151,7 +148,6 @@ Le préfet de région, particulièrement, voit son rôle précisé : il est char
 L’un des chantiers les plus urgents a concerné le volet immobilier de la réforme de l’administration territoriale de l’État (RéATE). Les préfets opèrent une première mutualisation au niveau local des crédits relatifs au financement des opérations immobilières dans le cadre de la RéATE. A cette mutualisation locale s’ajoute une mutualisation nationale qui permet de financer des avances et des projets dégageant un besoin de financement mais économiquement rentables. Sont hors de ce périmètre les ministères de la défense, de l'enseignement supérieur et de la recherche (universités), de la justice (hors direction de la protection judiciaire de la jeunesse), ainsi que la DGFIP, qui continuent de financer les opérations relatives à leurs services déconcentrés sur les produits de cession des bâtiments qu’ils utilisent.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2012 Gestion du patrimoine immobilier de l’État Mission 9 -->
 
 #### 5. Le recensement du parc utilisé par les opérateurs de l’État et la mise en œuvre d’une stratégie immobilière par chaque opérateur
 
@@ -172,7 +168,6 @@ Le conseil de modernisation des politiques publiques (CMPP) a fixé une cible de
 Le service France Domaine procède à une actualisation régulière de ces données, qui permettent de mesurer la réalité de la mise en œuvre de la politique immobilière et la rationalisation du parc de l’État pour chacun des ministères occupants. Pour cela, le service central de France Domaine collecte auprès des services locaux les diminutions et les augmentations de surfaces. Avant publication officielle du montant de l'évolution des surfaces de bureaux occupées par l'État par le ministre du Budget, le service France Domaine soumet à chaque ministère les chiffres qui le concernent afin qu'il valide ou précise certaines augmentations ou diminutions de surfaces. Cette exigence de transparence a été étendue pour la première fois aux autorités administratives dans le cadre de la mise en œuvre des recommandations du rapport d’information n° 2925 déposé le 25 octobre 2010 par MM. Christian VANNESTE et René DOSIÈRE, députés. Un travail exhaustif de recensement a ainsi été réalisé par France Domaine sur les superficies occupées par les autorités administratives indépendantes. Il s’agit d’une première étape visant à étendre progressivement à ces autorités les orientations de la politique immobilière de l’État.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Gestion du patrimoine immobilier de l’État Mission PLF 2012 -->
 
 D’une manière générale, ces échanges sont l’occasion pour France Domaine de rappeler aux administrations occupantes la terminologie et le mode de calcul des surfaces, dont la typologie a fait l’objet d’une circulaire en date du 19 février 2010. Les définitions de surface (SHOB, SHON, SUB et SUN) sont en effet déterminantes pour définir un outil de mesure partagé entre l’État propriétaire et les services occupants et suivre les engagements de performance immobilière, principalement la cible de 12 m2 SUN par poste de travail.
 
@@ -209,7 +204,6 @@ Par ailleurs, des travaux d’enrichissement des données (notamment à partir d
 Au titre de l’année 2010, la DGFiP (service France Domaine) a retenu deux axes pour ses travaux :
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2012 Gestion du patrimoine immobilier de l’État Mission 11 -->
 
 - l’amélioration et la sécurisation des modalités de gestion de la campagne de valorisation du parc immobilier contrôlé par l’État ;
 
@@ -228,7 +222,6 @@ A partir du 1er janvier 2012, une nouvelle étape doit être franchie dans la pr
 Par ailleurs, dans le but de s’assurer de la transparence et du mieux disant dans le domaine des cessions immobilières, les exigences procédurales ont été rappelées aux services locaux du domaine. C’est ainsi que l’organe de contrôle des cessions immobilières, la commission chargée de la transparence et de la qualité des opérations immobilières (CTQ), est désormais saisie a priori pour veiller aux conditions de recours aux procédures particulières de cessions énumérées par les articles R. 129-5 et R. 148-3 du code du domaine de l’Etat. Parallèlement, dans le cadre de la politique générale de maîtrise des risques en vigueur au sein de la DGFiP, des guides de procédure – qui permettent d’intégrer les dernières actualisations de la politique immobilière de l’État et complètent les outils «métiers » disponibles – seront prochainement diffusés.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Gestion du patrimoine immobilier de l’État Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2012 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -248,7 +241,6 @@ Par ailleurs, dans le but de s’assurer de la transparence et du mieux disant d
 (+ : excédent ;   - : charge)
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2012 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission Gestion du patrimoine immobilier de l’État 13 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
@@ -268,7 +260,6 @@ Ces prévisions intègrent les cessions réalisées dans le cadre de la poursuit
 Depuis 2007, cette politique de rationalisation et de réorganisation s’est traduite par la réduction des surfaces de bureaux de l’État de 330 307 m², soit environ 3 % du parc de bureaux (en SUB) de l’État.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Gestion du patrimoine immobilier de l’État Mission RÉCAPITULATION DES CRÉDITS PLF 2012 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -284,7 +275,6 @@ Depuis 2007, cette politique de rationalisation et de réorganisation s’est tr
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2012 RÉCAPITULATION DES CRÉDITS Mission Gestion du patrimoine immobilier de l’État 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -302,7 +292,6 @@ Depuis 2007, cette politique de rationalisation et de réorganisation s’est tr
 # PROGRAMME 721
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2012 Contribution au désendettement de l’État Programme n° 721 17 -->
 
 ### PROGRAMME 721
 
@@ -319,7 +308,6 @@ Depuis 2007, cette politique de rationalisation et de réorganisation s’est tr
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Contribution au désendettement de l’État Programme n° 721 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -354,7 +342,6 @@ La création de ces nouveaux indicateurs de performance correspond à la volont�
 Cette augmentation est progressive, par paliers de 5 % par an à compter du 1er janvier 2012. La mise en œuvre de la mesure a été fixée au 1er janvier 2012 en vue de sécuriser le financement des opérations immobilières déjà lancées antérieurement à l’augmentation de la contribution au désendettement. Cette augmentation démontre également la volonté du Gouvernement de renforcer l’optimisation des opérations immobilières de l’État. Ce contexte d’ensemble justifie l’exigence de documentation de la performance du programme 721. Deux nouveaux objectifs (et indicateurs) de performance ont ainsi été créés pour mesurer les résultats de France Domaine en matière de qualité des estimations domaniales. En effet, le baromètre ultime reste le prix de marché. Le produit de cession et la contribution au désendettement reposent donc sur la capacité d’absorption du marché immobilier ainsi que sur la qualité des évaluations domaniales. Les indicateurs visent ainsi à « challenger » les services locaux du Domaine par les prix du marché immobilier, qui constitue l’arbitre ultime des cessions d’actifs.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2012 PROJET ANNUEL DE PERFORMANCES Programme n° 721 Contribution au désendettement de l’État 19 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -365,7 +352,6 @@ Cette augmentation est progressive, par paliers de 5 % par an à compter du 1er 
 ### INDICATEUR 1.2 Mesure de l’écart type des prix réalisés à la vente et évaluations domaniales
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Contribution au désendettement de l’État Programme n° 721 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -390,7 +376,6 @@ Cette augmentation est progressive, par paliers de 5 % par an à compter du 1er 
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 721 Contribution au désendettement de l’État 21 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -413,7 +398,6 @@ Cette augmentation est progressive, par paliers de 5 % par an à compter du 1er 
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Contribution au désendettement de l’État Programme n° 721 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 <!-- tableau id=p022-t237 pages=22 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -426,7 +410,6 @@ Cette augmentation est progressive, par paliers de 5 % par an à compter du 1er 
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 721 Contribution au désendettement de l’État 23 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -440,7 +423,6 @@ Cette augmentation est progressive, par paliers de 5 % par an à compter du 1er 
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Contribution au désendettement de l’État Programme n° 721 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -477,7 +459,6 @@ Après avoir constaté l’encaissement, en recettes du compte d’affectation s
 ACTION n° 01 : Contribution au désendettement de l’État
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 721 Contribution au désendettement de l’État 25 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -496,7 +477,6 @@ Il s’agit de vérifier que le service France Domaine a su déterminer une vale
 Les résultats obtenus permettent également de vérifier, en dépit d’une conjoncture fluctuante ces dernières années, le report de certaines cessions.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Contribution au désendettement de l’État Programme n° 721 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -537,7 +517,6 @@ Cet indicateur vise à s’assurer que les estimations domaniales des biens de l
 Source des données : France Domaine.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 721 Contribution au désendettement de l’État 27 -->
 
 ### INDICATEUR 1.2 : Mesure de l’écart type des prix réalisés à la vente et évaluations domaniales
 
@@ -560,7 +539,6 @@ La prévision pour 2012 est évaluée sur la base des prévisions de ventes qui 
 Source des données : France Domaine.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Contribution au désendettement de l’État Programme n° 721 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -574,7 +552,6 @@ Source des données : France Domaine.
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 721 Contribution au désendettement de l’État 29 -->
 
 <!-- tableau id=p029-t173 pages=29 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -608,7 +585,6 @@ Source des données : France Domaine.
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2010 « solde des engagements non couverts par des paiements au 31/12/2010 ». ** Cette case correspond à un calcul théorique du solde des engagements non couverts par des paiements au 31/12/2012 en supposant que l’ensemble des ouvertures de crédits accordées en 2011 et demandées au Parlement en PLF 2012 auront été consommées. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. NOTE sur (1) et (2) : Les crédits LFI 2011 en AE et CP sont de 60 000 000 €, augmentés des AE et des CP reportés sur 2011 pour 15 447 360 €.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Contribution au désendettement de l’État Programme n° 721 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -642,7 +618,6 @@ Ce montant est déterminé à partir de l’analyse des encaissements constatés
 # PROGRAMME 723
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2012 Contribution aux dépenses immobilières Programme n° 723 33 -->
 
 ### PROGRAMME 723
 
@@ -659,7 +634,6 @@ Ce montant est déterminé à partir de l’analyse des encaissements constatés
 <!-- /sommaire -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Contribution aux dépenses immobilières Programme n° 723 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -690,7 +664,6 @@ Au-delà de ces objectifs, un indicateur mérite d’être présenté ici, dans 
 Depuis 2007, le service France Domaine de la DGFiP procède en effet à une étude sur l’évolution des surfaces de bureaux utilisés par les services de l’État sur l’ensemble du territoire métropolitain. Les résultats des dernières années illustrent les effets de la politique immobilière de l’État : la réduction des surfaces a été engagée à partir de 2007 après une croissance observée jusqu’en 2006. Le tableau ci-après présente ces résultats par ministère.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2012 PROJET ANNUEL DE PERFORMANCES Programme n° 723 Contribution aux dépenses immobilières 35 -->
 
 <!-- tableau id=p035-t125 pages=35 -->
 | Ministère | Année | Accroissement des surfaces | Diminution des surfaces | Différence | Évolution 2007-2010 |
@@ -711,7 +684,6 @@ Depuis 2007, le service France Domaine de la DGFiP procède en effet à une étu
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Contribution aux dépenses immobilières Programme n° 723 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
 
 Les conséquences immobilières de la réforme de l’administration territoriale de l’État, la poursuite de la mise en place de conventions d’utilisation assorties d’engagement de performance immobilière et le déploiement des loyers budgétaires devraient notamment conduire à une accélération du mouvement de réduction des surfaces, de l’ordre de 500 000 m2 supplémentaires dans les années à venir.
 
@@ -724,7 +696,6 @@ Les conséquences immobilières de la réforme de l’administration territorial
 ### INDICATEUR 1.2 Rendement d’occupation des surfaces : nombre de m2 de SUN par poste de travail
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 723 Contribution aux dépenses immobilières 37 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -749,7 +720,6 @@ Les conséquences immobilières de la réforme de l’administration territorial
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Contribution aux dépenses immobilières Programme n° 723 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -772,7 +742,6 @@ Les conséquences immobilières de la réforme de l’administration territorial
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 723 Contribution aux dépenses immobilières 39 -->
 
 <!-- tableau id=p039-t237 pages=39 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -785,7 +754,6 @@ Les conséquences immobilières de la réforme de l’administration territorial
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Contribution aux dépenses immobilières Programme n° 723 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -799,7 +767,6 @@ Les conséquences immobilières de la réforme de l’administration territorial
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 723 Contribution aux dépenses immobilières 41 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -828,7 +795,6 @@ Il constate l’encaissement des recettes résultant de la vente des immeubles e
 ACTION n° 01 : Dépenses immobilières
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Contribution aux dépenses immobilières Programme n° 723 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -837,7 +803,6 @@ ACTION n° 01 : Dépenses immobilières
 La présentation du programme vaut pour l’unique action qui lui est attachée.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 723 Contribution aux dépenses immobilières 43 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -872,7 +837,6 @@ Les prévisions et résultats ne seront connus qu’à compter de 2012.
 Source des données : France Domaine.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Contribution aux dépenses immobilières Programme n° 723 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 ### INDICATEUR 1.2 : Rendement d’occupation des surfaces : nombre de m2 de SUN par poste de travail
 
@@ -901,7 +865,6 @@ La cible ultime que l’État se doit d’atteindre est de 12 m² par poste de t
 Source des données : France Domaine.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 723 Contribution aux dépenses immobilières 45 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -915,7 +878,6 @@ Source des données : France Domaine.
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Contribution aux dépenses immobilières Programme n° 723 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p046-t173 pages=46 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -951,7 +913,6 @@ Source des données : France Domaine.
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2010 « solde des engagements non couverts par des paiements au 31/12/2010 ». ** Cette case correspond à un calcul théorique du solde des engagements non couverts par des paiements au 31/12/2012 en supposant que l’ensemble des ouvertures de crédits accordées en 2011 et demandées au Parlement en PLF 2012 auront été consommées. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Les CP demandés sur AE antérieures à 2012 sont évalués en faisant l’hypothèse d’une couverture intégrale en 2012 des restes à payer constatés à fin 2010. De la même manière, il est fait l’hypothèse que les restes à payer évalués fin 2012 seront couverts intégralement en 2013.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 723 Contribution aux dépenses immobilières 47 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -991,7 +952,6 @@ Le ministère du travail, de l’emploi et de la santé (MTES) poursuit le finan
 Le ministère de la culture et de la communication poursuit la mise en œuvre de son SPSI d’administration centrale, soit par ordre décroissant, étant précisé que la densification du hall d’accueil du site ministériel des Bons-Enfants aura été achevé dès 2011 : travaux d’accessibilité des écoles nationales supérieures d'architecture de Lyon, Montpellier, Nancy,
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Contribution aux dépenses immobilières Programme n° 723 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 Normandie, Paris- Belleville, Versailles Lille, Malaquais (6,18 M€), travaux d’accessibilité des écoles nationales supérieures d'arts de Bourges, Cergy, Dijon, Limoges, Arles, ENSBA (4,58 M€), poursuite de l’aménagement de la médiathèque de l'architecture et du patrimoine (3,6 M€).
 

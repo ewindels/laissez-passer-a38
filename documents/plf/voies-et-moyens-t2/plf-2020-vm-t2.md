@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # ANNEXE AU PROJET DE LOI DE FINANCES POUR 2020
 
@@ -59,7 +58,6 @@ errata: []
 # Présentation générale
 
 <!-- p. 6 -->
-<!-- entete-page: 6 Présentation générale Voies et Moyens II INTRODUCTION PLF 2020 -->
 
 ## INTRODUCTION
 
@@ -86,7 +84,6 @@ La seconde partie est la « Liste des dépenses fiscales .» Elle présente le
 Le second support est diffusée dans un format électronique authentifié par une signature électronique. Il est également nommé « Liste des dépenses fiscales » et contient la même information que son homonyme dans le premier support. Il présente, en plus, les mesures regardées comme des modalités de calcul de l’impôt.
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2020 SOUS-PARTIE I - LE CONCEPT DE DÉPENSE FISCALE Présentation générale Voies et Moyens II 7 -->
 
 ## SOUS-PARTIE I - LE CONCEPT DE DÉPENSE FISCALE
 
@@ -113,7 +110,6 @@ La notion de dépense fiscale doit être distinguée de celles de “rembourseme
 A titre d’exemple, la dépense fiscale “Crédit d'impôt au titre de l'emploi d'un salarié à domicile”, qui constitue un crédit d’impôt, se traduit pour une part par une minoration des recettes d’IR au regard de la quotité d’impôt qui aurait résulté de l’application de la norme. Cette minoration n’est pas retracée par la comptabilité budgétaire. Le crédit d'impôt donne lieu d’autre part, pour la part excédant l’impôt effectivement dû, à un remboursement en numéraire au profit de contribuables. Seul ce remboursement, à l’instar de l’ensemble des remboursements et dégrèvements sur impôts d’État, constitue une “dépense en atténuation de recette” imputée sur les recettes fiscales brutes de l’État. Le coût de la dépense fiscale constitue la somme de ces deux composantes.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Présentation générale Voies et Moyens II SOUS-PARTIE I - LE CONCEPT DE DÉPENSE FISCALE PLF 2020 -->
 
 #### Présentation de la norme par impôt
 
@@ -152,7 +148,6 @@ Conformément aux dispositions combinées des articles 84 de la loi n° 2017-183
 - pour les exercices ouverts à compter du 1er janvier 2018, un taux de 28 % s'applique à l'ensemble des redevables jusqu'à 500 000 € de bénéfices ; au-delà, le taux normal de l'impôt sur les sociétés est de 33,1/3 % ;
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2020 SOUS-PARTIE I - LE CONCEPT DE DÉPENSE FISCALE Présentation générale Voies et Moyens II 9 -->
 
 - pour les exercices ouverts à compter du 1er janvier 2019, un taux de 28 % s'applique à l'ensemble des redevables jusqu'à 500 000 € de bénéfices ; au-delà, le taux normal de l'impôt sur les sociétés est de 31 %. Toutefois, le taux normal de l’impôt sur les sociétés est maintenu à 33, 1/3 % pour les redevables ayant un chiffre d’affaires égal ou supérieur à 250 millions d’euros ;
 
@@ -189,7 +184,6 @@ De nombreux abattements et exonérations structurels ont été assimilés à la 
 Restent donc classés en dépenses fiscales les exonérations et abattements répondant à des objectifs poursuivis par le Gouvernement en matière de politique publique.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Présentation générale Voies et Moyens II SOUS-PARTIE I - LE CONCEPT DE DÉPENSE FISCALE PLF 2020 -->
 
 #### LA TAXE SUR LA VALEUR AJOUTÉE
 
@@ -216,7 +210,6 @@ En revanche, l’application du taux réduit de TVA pour soutenir économiquemen
 LE TABLEAU CI-APRÈS RECENSE LES TAUX RÉDUITS DE TVA QUI NE SONT ACTUELLEMENT PAS CLASSÉS COMME DES DÉPENSES FISCALES :
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2020 SOUS-PARTIE I - LE CONCEPT DE DÉPENSE FISCALE Présentation générale Voies et Moyens II 11 -->
 
 <!-- tableau id=p011-t113 pages=11 -->
 | Mesures non considérées comme des dépenses fiscales |
@@ -249,7 +242,6 @@ La taxation des produits énergétiques et de l’électricité est encadrée pa
 La norme fiscale de référence pour les produits exonérés ou soumis à un taux réduit de TIC est la taxation de ces produits au taux de produits de substitution soumis au tarif de droit commun. Tel est le cas notamment de l’application d’un taux réduit de TIC au fioul domestique utilisé comme carburant diesel dont la dépense est chiffrée en prenant le tarif du gazole comme norme de référence.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Présentation générale Voies et Moyens II SOUS-PARTIE I - LE CONCEPT DE DÉPENSE FISCALE PLF 2020 -->
 
 La norme fiscale de référence est la suppression du remboursement partiel de TIC pour les remboursements partiels autorisés par la directive énergie pour soutenir économiquement certains acteurs économiques, tels les transporteurs routiers, les exploitants de taxis ou les exploitants agricoles.
 
@@ -268,7 +260,6 @@ S’agissant des mesures compensées, les coûts indiqués correspondent aux mon
 [^3]: [3] En application de la loi organique relative aux lois de finances (LOLF), article 51 5°b.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2020 SOUS-PARTIE II - CHIFFRES-CLÉS Présentation générale Voies et Moyens II 13 -->
 
 ## SOUS-PARTIE II - CHIFFRES-CLÉS
 
@@ -305,7 +296,6 @@ En tenant compte des mesures proposées en PLF 2020, le nombre des dépenses fis
 La loi de programmation des finances publiques (LPFP) pour les années 2018 à 2022 dispose en son article 20 que « le rapport entre, d'une part, le montant annuel des dépenses fiscales et, d'autre part, la somme des recettes fiscales du budget général, nettes des remboursements et dégrèvements, et des dépenses fiscales ne peut excéder 28 % pour les années 2018 et 2019, 27 % pour l'année 2020, 26 % pour l'année 2021 et 25 % pour l'année 2022 ».
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Présentation générale Voies et Moyens II SOUS-PARTIE II - CHIFFRES-CLÉS PLF 2020 -->
 
 En 2018, le montant total des dépenses fiscales est estimé à 99,0 Md€. Les prévisions de recettes fiscales nettes (RFN) s’élèvent à 295,4 Md€ en 2018. Le rapport prévu par la LPFP au titre de 2018 s’élève ainsi à 99,0 / (295,4 + 99,0) = 25,1 %. Il est donc prévu que la limite fixée par la LPFP 2018-2022 soit respectée en 2018.
 
@@ -349,7 +339,6 @@ Le coût total des dépenses fiscales diminuerait en 2020 de l'ordre de 9 Md€,
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2020 SOUS-PARTIE II - CHIFFRES-CLÉS Présentation générale Voies et Moyens II 15 -->
 
 <!-- tableau id=p015-t135 pages=15 -->
 - **Titre** : Dépenses fiscales par impôt
@@ -375,7 +364,6 @@ Le coût total des dépenses fiscales diminuerait en 2020 de l'ordre de 9 Md€,
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Présentation générale Voies et Moyens II SOUS-PARTIE II - CHIFFRES-CLÉS PLF 2020 -->
 
 ### Bilan des mesures législatives modifiant le coût des dépenses fiscales depuis le précédent PLF
 
@@ -474,10 +462,8 @@ Le tableau ci-dessous détaille l’ensemble des créations, augmentations, supp
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Présentation générale Voies et Moyens II SOUS-PARTIE II - CHIFFRES-CLÉS PLF 2020 -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2020 SOUS-PARTIE II - CHIFFRES-CLÉS Présentation générale Voies et Moyens II 21 -->
 
 ### Dépenses fiscales les plus coûteuses
 
@@ -508,7 +494,6 @@ Le tableau ci-dessous détaille l’ensemble des créations, augmentations, supp
 * Dernier coût connu (2018) retenu pour la dépense fiscale n° 130201.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Présentation générale Voies et Moyens II SOUS-PARTIE II - CHIFFRES-CLÉS PLF 2020 -->
 
 ### Dépenses fiscales dont le fait générateur est éteint
 
@@ -618,10 +603,8 @@ Le tableau ci-dessous détaille l’ensemble des dépenses fiscales dont le fait
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2020 SOUS-PARTIE II - CHIFFRES-CLÉS Présentation générale Voies et Moyens II 25 -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Présentation générale Voies et Moyens II SOUS-PARTIE III - EVOLUTION DEPUIS LE PRÉCÉDENT PLF PLF 2020 -->
 
 ## SOUS-PARTIE III - EVOLUTION DEPUIS LE PRÉCÉDENT PLF
 
@@ -646,7 +629,6 @@ Enfin sont retracées dans cette section les mesures ayant fait l’objet d’un
 Les dépenses fiscales créées sont définies comme les mesures votées depuis la parution de la précédente annexe « Dépenses fiscales ».
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2020 SOUS-PARTIE III - EVOLUTION DEPUIS LE PRÉCÉDENT PLF Présentation générale Voies et Moyens II 27 -->
 
 <!-- tableau id=p027-t110 pages=27 -->
 - **Unité** : (en millions d'euros)
@@ -673,7 +655,6 @@ Les dépenses fiscales créées sont définies comme les mesures votées depuis 
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Présentation générale Voies et Moyens II SOUS-PARTIE III - EVOLUTION DEPUIS LE PRÉCÉDENT PLF PLF 2020 -->
 
 #### SUPPRESSIONS
 
@@ -704,7 +685,6 @@ Les dépenses fiscales créées sont définies comme les mesures votées depuis 
 Les dépenses fiscales supprimées par le législateur sont définies comme les mesures supprimées par un vote depuis la parution de la précédente annexe « Dépenses fiscales ». Elles peuvent cependant continuer à représenter un coût budgétaire pendant plusieurs années.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2020 SOUS-PARTIE III - EVOLUTION DEPUIS LE PRÉCÉDENT PLF Présentation générale Voies et Moyens II 29 -->
 
 <!-- tableau id=p029-t110 pages=29 -->
 - **Unité** : (en millions d'euros)
@@ -733,7 +713,6 @@ Les dépenses fiscales supprimées par le législateur sont définies comme les 
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Présentation générale Voies et Moyens II SOUS-PARTIE III - EVOLUTION DEPUIS LE PRÉCÉDENT PLF PLF 2020 -->
 
 ### Classements et déclassements de dépenses fiscales
 
@@ -761,7 +740,6 @@ Au titre du présent Voies et Moyens Tome II, 6 classements de dépenses fiscale
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2020 SOUS-PARTIE III - EVOLUTION DEPUIS LE PRÉCÉDENT PLF Présentation générale Voies et Moyens II 31 -->
 
 #### DÉCLASSEMENTS
 
@@ -790,7 +768,6 @@ Au titre du présent Voies et Moyens tome II, deux renumérotations ont été op
 [^1]: [1] Cf. Rapport d’information sur Les niches fiscales de la commission des finances de l’Assemblée nationale, présenté par MM. Didier Migaud, Président, Gillez Carrez, Rapporteur général, Jean-Pierre Brard, Jérôme Cahuzac, Charles de Courson et Gaël Yanno, rapport n°946, 5 juin 2008.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Présentation générale Voies et Moyens II SOUS-PARTIE IV - EVOLUTION PROPOSÉE DANS LE PRÉSENT PLF PLF 2020 -->
 
 ## SOUS-PARTIE IV - EVOLUTION PROPOSÉE DANS LE PRÉSENT PLF
 
@@ -823,7 +800,6 @@ Au titre du présent Voies et Moyens tome II, deux renumérotations ont été op
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2020 SOUS-PARTIE IV - EVOLUTION PROPOSÉE DANS LE PRÉSENT PLF Présentation générale Voies et Moyens II 33 -->
 
 ### Suppressions et diminutions de dépenses fiscales
 
@@ -863,7 +839,6 @@ Au titre du présent Voies et Moyens tome II, deux renumérotations ont été op
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Présentation générale Voies et Moyens II SOUS-PARTIE V - MÉTHODOLOGIE DE CHIFFRAGE DES DÉPENSES FISCALES PLF 2020 -->
 
 ## SOUS-PARTIE V - MÉTHODOLOGIE DE CHIFFRAGE DES DÉPENSES FISCALES
 
@@ -892,7 +867,6 @@ Le nombre de bénéficiaires des dépenses est indiqué depuis le PLF 2006 en re
 Les années de création et de dernière modification des dépenses fiscales sont mentionnées depuis le PLF 2007.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2020 SOUS-PARTIE V - MÉTHODOLOGIE DE CHIFFRAGE DES DÉPENSES FISCALES Présentation générale Voies et Moyens II 35 -->
 
 #### LA DERNIÈRE ANNÉE D’INCIDENCE BUDGÉTAIRE
 
@@ -917,7 +891,6 @@ La norme fiscale de référence utilisée pour chiffrer le coût de chaque dépe
 La numérotation de chaque dépense fiscale comprend six chiffres. Les deux premiers précisent l’impôt et éventuellement une sous-catégorie de celui-ci. Les deux suivants correspondent aux caractéristiques de l’impôt concernées et les deux derniers à des numéros d’ordre.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Présentation générale Voies et Moyens II SOUS-PARTIE V - MÉTHODOLOGIE DE CHIFFRAGE DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- tableau id=p036-t110 pages=36 -->
 | Code | Catégorie d'impôt |
@@ -957,7 +930,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2020 SOUS-PARTIE V - MÉTHODOLOGIE DE CHIFFRAGE DES DÉPENSES FISCALES Présentation générale Voies et Moyens II 37 -->
 
 <!-- tableau id=p037-t110 pages=37 -->
 | Code | Catégorie d'impôt |
@@ -1006,7 +978,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 # Liste des dépenses fiscales
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2020 -->
 
 ## IMPÔT SUR LE REVENU
 
@@ -1093,7 +1064,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2020 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 41 -->
 
 ##### 100114 Déduction des travaux de grosses réparations supportés par les nus-propriétaires dans le cas de démembrements de propriété consécutifs à une succession ou une donation
 
@@ -1176,7 +1146,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2020 -->
 
 ### Calcul de l'impôt
 
@@ -1261,7 +1230,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2020 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 43 -->
 
 ##### 110107 Maintien du quotient conjugal pour les contribuables veufs ayant des enfants à charge
 
@@ -1366,7 +1334,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2020 -->
 
 <!-- champs id=p044-c01 -->
 - **Norme fiscale de référence** : Absent du barème de impôt sur le revenu
@@ -1454,7 +1421,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2020 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 45 -->
 
 ##### 110210 Réduction d’impôt au titre des investissements locatifs et de la souscription au capital de certaines sociétés réalisés jusqu’au 31/12/2017 et au titre des travaux de réhabilitation de logements réalisés jusqu’au 31/12/2020, dans les départements d'outre-mer, à Saint-Pierre-et-Miquelon, en Nouvelle-Calédonie, en Polynésie française, dans les îles Wallis et Futuna et les Terres australes et antarctiques françaises.
 
@@ -1557,7 +1523,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2020 -->
 
 <!-- champs id=p046-c01 -->
 - **Norme fiscale de référence** : Absent du barème de impôt sur le revenu
@@ -1645,7 +1610,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2020 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 47 -->
 
 ##### 110222 Crédit d'impôt pour la transition énergétique
 
@@ -1749,7 +1713,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2020 -->
 
 <!-- champs id=p048-c01 -->
 - **Méthode de chiffrage** : Simulation
@@ -1836,7 +1799,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2020 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 49 -->
 
 ##### 110238 Crédit d'impôt à raison des intérêts des prêts souscrits entre le 1er septembre 2005 et le 31 décembre 2008 en vue du financement de leurs études par les personnes âgées de vingt-cinq ans au plus
 
@@ -1939,7 +1901,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2020 -->
 
 <!-- champs id=p050-c01 -->
 - **Norme fiscale de référence** : Absence de réduction d'impôt
@@ -2027,7 +1988,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2020 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 51 -->
 
 ##### 110246 Crédit d'impôt au titre de l'emploi d'un salarié à domicile (jusqu'en 2017: pour les contribuables exerçant une activité professionnelle ou demandeurs d'emploi depuis au moins trois mois)
 
@@ -2130,7 +2090,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2020 -->
 
 <!-- champs id=p052-c01 -->
 - **Norme fiscale de référence** : Absence de réduction d'impôt
@@ -2218,7 +2177,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2020 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 53 -->
 
 ##### 110256 Réduction d'impôt au titre des investissements effectués dans le secteur du logement social dans les départements et collectivités d'outre-mer
 
@@ -2321,7 +2279,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2020 -->
 
 <!-- champs id=p054-c01 -->
 - **Norme fiscale de référence** : Absence de réduction d'impôt
@@ -2409,7 +2366,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2020 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 55 -->
 
 ##### 110263 Réduction d'impôt accordée au titre des souscriptions en numéraire au capital d'entreprises de presse
 
@@ -2490,7 +2446,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2020 -->
 
 #### Dispositions diverses
 
@@ -2573,7 +2528,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2020 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 57 -->
 
 ### Traitements, salaires, pensions et rentes viagères
 
@@ -2678,7 +2632,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2020 -->
 
 <!-- champs id=p058-c01 -->
 - **Bénéficiaires** : Non déterminé
@@ -2768,7 +2721,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2020 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 59 -->
 
 ##### 120116 Exonération des gratifications allouées à l'occasion de la remise de la médaille d'honneur du travail
 
@@ -2873,7 +2825,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2020 -->
 
 <!-- champs id=p060-c01 -->
 - **Référence** : code général des impôts 81-29°
@@ -2959,7 +2910,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2020 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 61 -->
 
 ##### 120128 Exonération de la rente viagère lorsqu'un PEA ou un PEP se dénoue après 8 ans
 
@@ -3062,7 +3012,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2020 -->
 
 <!-- champs id=p062-c01 -->
 - **Fiabilité du réalisé** : Ordre de grandeur
@@ -3151,7 +3100,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2020 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 63 -->
 
 ##### 120138 Exonération sous plafond des indemnités reçues par les salariés en cas de rupture conventionnelle du contrat de travail (ou dispositifs assimilés)
 
@@ -3255,7 +3203,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2020 -->
 
 <!-- champs id=p064-c01 -->
 - **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
@@ -3342,7 +3289,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2020 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 65 -->
 
 ##### 120145 Exonération de l’impôt sur le revenu de l’indemnité journalière d’absence temporaire versée aux personnels des compagnies républicaines de sécurité et aux gendarmes mobiles
 
@@ -3446,7 +3392,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2020 -->
 
 <!-- champs id=p066-c01 -->
 - **Fiabilité du réalisé** : Ordre de grandeur
@@ -3535,7 +3480,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2020 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 67 -->
 
 ##### 120206 Exonération de la prestation de compensation servie aux personnes handicapées en application de l'article L. 245-1 du code de l'action sociale et des familles
 
@@ -3640,7 +3584,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2020 -->
 
 <!-- champs id=p068-c01 -->
 - **Norme fiscale de référence** : Barème progressif de l'impôt sur le revenu sans application de la déduction
@@ -3732,7 +3675,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2020 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 69 -->
 
 ##### 120503 Imposition, sous certaines conditions, aux taux forfaitaires de 41%, 30 % ou 18 % des gains de levée d'options de souscription ou d'achat d'actions attribuées avant le 28 septembre 2012
 
@@ -3813,7 +3755,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2020 -->
 
 ##### 120507 Etalement sur quatre ans de l'imposition du montant des droits transférés d'un compte épargne-temps vers un plan d'épargne pour la retraite collectif (PERCO) ou d'un plan d'épargne entreprise investi en titres de l'entreprise ou assimilés et de la fraction imposable des indemnités de départ volontaire en retraite ou de mise à la retraite
 
@@ -3894,7 +3835,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2020 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 71 -->
 
 ### Revenus fonciers
 
@@ -3981,7 +3921,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2020 -->
 
 ##### 130204 Déduction dégressive sur les revenus des logements neufs loués à usage d'habitation principale : Dispositif PERISSOL
 
@@ -4082,7 +4021,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2020 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 73 -->
 
 <!-- champs id=p073-c01 -->
 - **Bénéficiaires** : 14 000 Menages
@@ -4172,7 +4110,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2020 -->
 
 ##### 130215 Déduction spécifique sur les revenus des logements donnés en location dans le cadre d'une convention ANAH : Dispositif BORLOO ancien
 
@@ -4253,7 +4190,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2020 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 75 -->
 
 #### Régimes spéciaux d'imposition
 
@@ -4341,7 +4277,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2020 -->
 
 ##### 140103 Exonération des intérêts des livrets bleus
 
@@ -4447,7 +4382,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2020 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 77 -->
 
 <!-- champs id=p077-c01 -->
 - **Mission et programme** : Engagements financiers de l'État/ P145 Épargne
@@ -4554,7 +4488,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2020 -->
 
 <!-- champs id=p078-c01 -->
 - **Norme fiscale de référence** : Barème progressif de l'impôt sur le revenu
@@ -4642,7 +4575,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2020 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 79 -->
 
 ##### 140122 Exonération, sous certaines conditions, des revenus des parts de fonds communs de placement à risques (FCPR) et des produits distribués des sociétés de capital risque (SCR)
 
@@ -4746,7 +4678,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2020 -->
 
 <!-- champs id=p080-c01 -->
 - **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
@@ -4835,7 +4766,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2020 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 81 -->
 
 ##### 140309 Mécanisme d’imputation de la perte en capital subie en cas de non-remboursement de prêts participatifs ou de minibons exclusivement sur les intérêts d’autres prêts participatifs ou d’autres minibons
 
@@ -4920,7 +4850,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2020 -->
 
 ##### 150118 Exonération des plus-values immobilières au titre des cessions d’immeubles au profit d’organismes en charge du logement social ou, sous conditions, à tout cessionnaire prenant l’engagement de construire des logements sociaux, réalisées du 1er janvier 2014 au 31 décembre 2020
 
@@ -5022,7 +4951,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2020 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 83 -->
 
 <!-- champs id=p083-c01 -->
 - **Fiabilité du réalisé** :
@@ -5113,7 +5041,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2020 -->
 
 #### Plus-values réalisées lors de la cession de biens meubles : Exonérations
 
@@ -5196,7 +5123,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2020 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 85 -->
 
 #### Plus-values réalisées lors de la cession de biens meubles, de droits sociaux ou gains de cession de valeurs mobilières : Modalités de calcul
 
@@ -5301,7 +5227,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2020 -->
 
 <!-- champs id=p086-c01 -->
 - **Bénéficiaires** : Non déterminé
@@ -5391,7 +5316,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2020 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 87 -->
 
 ##### 150708 Exonération ou imposition à taux réduit des gains de cession de valeurs mobilières réalisés dans le cadre d'un plan d'épargne en actions
 
@@ -5495,7 +5419,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2020 -->
 
 <!-- champs id=p088-c01 -->
 - **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
@@ -5586,7 +5509,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2020 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 89 -->
 
 <!-- champs id=p089-c01 -->
 - **Référence** : code général des impôts 151 ter
@@ -5674,7 +5596,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2020 -->
 
 ##### 160302 Déduction forfaitaire de 3 % déclarée par les médecins conventionnés
 
@@ -5757,7 +5678,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2020 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 91 -->
 
 ### Bénéfices agricoles
 
@@ -5864,7 +5784,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2020 -->
 
 <!-- champs id=p092-c01 -->
 - **Bénéficiaires** : 14 053 Entreprises
@@ -5954,7 +5873,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2020 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 93 -->
 
 <!-- champs id=p093-c01 -->
 - **Référence** : code général des impôts 76 bis
@@ -6044,7 +5962,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2020 -->
 
 #### Dispositions diverses
 
@@ -6131,7 +6048,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2020 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 95 -->
 
 ##### 190212 Exonérations des indemnités journalières de sécurité sociale servies au titre des maladies "longues et coûteuses"
 
@@ -6160,7 +6076,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS PLF 2020 -->
 
 ## IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS
 
@@ -6245,7 +6160,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2020 IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS Liste des dépenses fiscales Voies et Moyens II 97 -->
 
 <!-- champs id=p097-c01 -->
 - **Référence** : code général des impôts 39 AA quater
@@ -6333,7 +6247,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS PLF 2020 -->
 
 ##### 200310 Crédit d'impôt en faveur de l'innovation
 
@@ -6416,7 +6329,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2020 IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS Liste des dépenses fiscales Voies et Moyens II 99 -->
 
 ##### 200401 Déduction exceptionnelle de 40% du prix de revient de certains biens limitativement énumérés, pratiquée sur la durée normale d'utilisation du bien
 
@@ -6497,7 +6409,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS PLF 2020 -->
 
 ### Dispositions communes à l'impôt sur le revenu (bénéfices industriels et commerciaux, bénéfices agricoles et bénéfices non commerciaux) et à l'impôt sur les sociétés
 
@@ -6586,7 +6497,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2020 IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS Liste des dépenses fiscales Voies et Moyens II 101 -->
 
 ##### 210305 Crédit d'impôt pour investissement en Corse
 
@@ -6692,7 +6602,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS PLF 2020 -->
 
 <!-- champs id=p102-c01 -->
 - **Mission et programme** : Solidarité, insertion et égalité des chances/ P304 Inclusion sociale et protection des personnes
@@ -6800,7 +6709,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2020 IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS Liste des dépenses fiscales Voies et Moyens II 103 -->
 
 <!-- champs id=p103-c01 -->
 - **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
@@ -6907,7 +6815,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS PLF 2020 -->
 
 <!-- champs id=p104-c01 -->
 - **Bénéficiaires** : 1 419 Entreprises
@@ -6997,7 +6904,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2020 IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS Liste des dépenses fiscales Voies et Moyens II 105 -->
 
 ##### 210324 Crédit d'impôt en faveur de la compétitivité et de l'emploi
 
@@ -7082,7 +6988,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS PLF 2020 -->
 
 ##### 220102 Exonération plafonnée à 50 000 € du bénéfice réalisé par les entreprises qui exercent une activité dans une zone franche urbaine de troisième génération ou qui créent une activité dans une zone franche urbaine-territoire entrepreneur entre le 1er janvier 2006 et le 31 décembre 2020
 
@@ -7163,7 +7068,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2020 IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS Liste des dépenses fiscales Voies et Moyens II 107 -->
 
 ### Dispositions communes à l'impôt sur le revenu (bénéfices industriels et commerciaux) et à l'impôt sur les sociétés
 
@@ -7248,7 +7152,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS PLF 2020 -->
 
 #### Crédits d'impôt
 
@@ -7356,7 +7259,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2020 IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS Liste des dépenses fiscales Voies et Moyens II 109 -->
 
 <!-- champs id=p109-c01 -->
 - **Fiabilité du réalisé** : Très bonne
@@ -7445,7 +7347,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS PLF 2020 -->
 
 ##### 230411 Provision pour risque d’intervention du fonds de garantie des dépôts et de résolution
 
@@ -7528,7 +7429,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2020 IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS Liste des dépenses fiscales Voies et Moyens II 111 -->
 
 ##### 230509 Etalement des plus-values à court terme réalisées par les entreprises de pêche maritime lors de la cession de navires de pêche ou de parts de copropriété de tels navires avant le 31 décembre 2010
 
@@ -7632,7 +7532,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS PLF 2020 -->
 
 <!-- champs id=p112-c01 -->
 - **Fiabilité du réalisé** : Bonne
@@ -7721,7 +7620,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2020 IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS Liste des dépenses fiscales Voies et Moyens II 113 -->
 
 ##### 230607 Exonération des bénéfices réalisés en France et des revenus de source française versés ou perçus par des organismes chargés de l'organisation en France d'une compétition sportive internationale et de leurs filiales, directement liés à l'organisation de la compétition sportive internationale.
 
@@ -7802,7 +7700,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LES SOCIÉTÉS PLF 2020 -->
 
 ## IMPÔT SUR LES SOCIÉTÉS
 
@@ -7888,7 +7785,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2020 IMPÔT SUR LES SOCIÉTÉS Liste des dépenses fiscales Voies et Moyens II 115 -->
 
 <!-- champs id=p115-c01 -->
 - **Mission et programme** : Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
@@ -7974,7 +7870,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LES SOCIÉTÉS PLF 2020 -->
 
 #### Exonérations de produits
 
@@ -8078,7 +7973,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2020 IMPÔT SUR LES SOCIÉTÉS Liste des dépenses fiscales Voies et Moyens II 117 -->
 
 <!-- champs id=p117-c01 -->
 - **Fiabilité du réalisé** :
@@ -8167,7 +8061,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LES SOCIÉTÉS PLF 2020 -->
 
 ##### 300209 Exonération des droits d'adhésion perçus par les sociétés d'assurance mutuelles
 
@@ -8272,7 +8165,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2020 IMPÔT SUR LES SOCIÉTÉS Liste des dépenses fiscales Voies et Moyens II 119 -->
 
 <!-- champs id=p119-c01 -->
 - **Norme fiscale de référence** : Absence d'exonération
@@ -8340,7 +8232,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LES SOCIÉTÉS PLF 2020 -->
 
 #### 320108 Taxation à un taux réduit de certains revenus de capitaux mobiliers perçus par les caisses de retraite et de prévoyance
 
@@ -8442,7 +8333,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2020 IMPÔT SUR LES SOCIÉTÉS Liste des dépenses fiscales Voies et Moyens II 121 -->
 
 <!-- champs id=p121-c01 -->
 - **Fiabilité du réalisé** :
@@ -8531,7 +8421,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LES SOCIÉTÉS PLF 2020 -->
 
 #### 320122 Déduction pour les groupements d'employeurs des sommes inscrites à un compte d'affectation spéciale et destinées à couvrir leur responsabilité solidaire pour le paiement des dettes salariales
 
@@ -8636,7 +8525,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2020 IMPÔT SUR LES SOCIÉTÉS Liste des dépenses fiscales Voies et Moyens II 123 -->
 
 <!-- champs id=p123-c01 -->
 - **Référence** : code général des impôts 220 nonies, 220 R, 223 O-1-r
@@ -8742,7 +8630,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LES SOCIÉTÉS PLF 2020 -->
 
 <!-- champs id=p124-c01 -->
 - **Bénéficiaires** : Non déterminé
@@ -8832,7 +8719,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2020 IMPÔT SUR LES SOCIÉTÉS Liste des dépenses fiscales Voies et Moyens II 125 -->
 
 #### 320143 Réduction d'impôt pour mise à disposition d'une flotte de vélos
 
@@ -8861,7 +8747,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Liste des dépenses fiscales Voies et Moyens II AUTRES IMPÔTS DIRECTS PLF 2020 -->
 
 ## AUTRES IMPÔTS DIRECTS
 
@@ -8924,7 +8809,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2020 AUTRES IMPÔTS DIRECTS Liste des dépenses fiscales Voies et Moyens II 127 -->
 
 ##### 440102 Exonération partielle des bois et forêts, des parts de groupement forestier, des biens ruraux loués par bail à long terme et des parts de GFA
 
@@ -9005,7 +8889,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Liste des dépenses fiscales Voies et Moyens II AUTRES IMPÔTS DIRECTS PLF 2020 -->
 
 #### Réductions de droits
 
@@ -9036,7 +8919,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2020 DROITS D'ENREGISTREMENT ET DE TIMBRE Liste des dépenses fiscales Voies et Moyens II 129 -->
 
 ## DROITS D'ENREGISTREMENT ET DE TIMBRE
 
@@ -9119,7 +9001,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Liste des dépenses fiscales Voies et Moyens II DROITS D'ENREGISTREMENT ET DE TIMBRE PLF 2020 -->
 
 <!-- champs id=p130-c01 -->
 - **Norme fiscale de référence** : Absence d'exonération
@@ -9208,7 +9089,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2020 DROITS D'ENREGISTREMENT ET DE TIMBRE Liste des dépenses fiscales Voies et Moyens II 131 -->
 
 <!-- champs id=p131-c01 -->
 - **Méthode de chiffrage** :
@@ -9295,7 +9175,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Liste des dépenses fiscales Voies et Moyens II DROITS D'ENREGISTREMENT ET DE TIMBRE PLF 2020 -->
 
 ##### 520111 Exonération des dons et legs consentis à des associations d'utilité publique de protection de l'environnement et de défense des animaux
 
@@ -9398,7 +9277,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2020 DROITS D'ENREGISTREMENT ET DE TIMBRE Liste des dépenses fiscales Voies et Moyens II 133 -->
 
 <!-- champs id=p133-c01 -->
 - **Norme fiscale de référence** : Absence d'exonération
@@ -9486,7 +9364,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Liste des dépenses fiscales Voies et Moyens II DROITS D'ENREGISTREMENT ET DE TIMBRE PLF 2020 -->
 
 ##### 520123 Exonération de droits de succession sur les immeubles non bâtis ou les droits portant sur ces immeubles, de faible valeur et indivis au sein d'une parcelle cadastrale, pour lesquels le droit de propriété du défunt n'a pas été constaté avant son décès, sous condition de reconstitution des titres de propriété
 
@@ -9567,7 +9444,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2020 DROITS D'ENREGISTREMENT ET DE TIMBRE Liste des dépenses fiscales Voies et Moyens II 135 -->
 
 ##### 520127 Exonération de droits de mutation des dons en numéraires reçus par les victimes d'actes terroristes ou, en cas de décès, par leurs proches et des dons numéraires reçus par les militaires, policiers, gendarmes, sapeurs-pompiers ou agents des douanes blessés en opération ou, en cas de décès, par leurs proches
 
@@ -9671,7 +9547,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Liste des dépenses fiscales Voies et Moyens II DROITS D'ENREGISTREMENT ET DE TIMBRE PLF 2020 -->
 
 <!-- champs id=p136-c01 -->
 - **Fiabilité du réalisé** : Bonne
@@ -9764,7 +9639,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2020 DROITS D'ENREGISTREMENT ET DE TIMBRE Liste des dépenses fiscales Voies et Moyens II 137 -->
 
 ##### 520403 Déduction de la valeur déclarée d'immeubles ou de droits immobiliers transmis par donation, des frais de reconstitution des titres de propriété y afférents engagés dans les vingt-quatre mois précédant la donation et mis à la charge du donateur par le notaire, sous condition de reconstitution des titres de propriété.
 
@@ -9848,7 +9722,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Liste des dépenses fiscales Voies et Moyens II DROITS D'ENREGISTREMENT ET DE TIMBRE PLF 2020 -->
 
 <!-- champs id=p138-c01 -->
 - **Mission et programme** : Économie/ P305 Stratégie économique et fiscale
@@ -9935,7 +9808,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2020 DROITS D'ENREGISTREMENT ET DE TIMBRE Liste des dépenses fiscales Voies et Moyens II 139 -->
 
 ##### 530207 Application du droit d'enregistrement de 3% (0,1% à compter du 1er août 2012) pour les actes et conventions conclues à compter du 6 août 2008 sur les cessions d'actions de sociétés d'économie mixte exerçant une activité de construction ou de gestion de logements sociaux et d'organismes d'HLM
 
@@ -10038,7 +9910,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Liste des dépenses fiscales Voies et Moyens II DROITS D'ENREGISTREMENT ET DE TIMBRE PLF 2020 -->
 
 <!-- champs id=p140-c01 -->
 - **Norme fiscale de référence** : Absence d'abattement
@@ -10126,7 +9997,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2020 DROITS D'ENREGISTREMENT ET DE TIMBRE Liste des dépenses fiscales Voies et Moyens II 141 -->
 
 <!-- champs id=p141-c01 -->
 - **Norme fiscale de référence** : Absence d'exonération
@@ -10216,7 +10086,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Liste des dépenses fiscales Voies et Moyens II DROITS D'ENREGISTREMENT ET DE TIMBRE PLF 2020 -->
 
 <!-- champs id=p142-c01 -->
 - **Référence** : code général des impôts 809-I-3° et II, 810-III
@@ -10305,7 +10174,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2020 DROITS D'ENREGISTREMENT ET DE TIMBRE Liste des dépenses fiscales Voies et Moyens II 143 -->
 
 ### Prélèvement de 20% sur l'assurance vie
 
@@ -10362,7 +10230,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Liste des dépenses fiscales Voies et Moyens II TAXE SUR LA VALEUR AJOUTÉE PLF 2020 -->
 
 ## TAXE SUR LA VALEUR AJOUTÉE
 
@@ -10445,7 +10312,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2020 TAXE SUR LA VALEUR AJOUTÉE Liste des dépenses fiscales Voies et Moyens II 145 -->
 
 <!-- champs id=p145-c01 -->
 - **Norme fiscale de référence** : Taux normal de TVA de 20%
@@ -10534,7 +10400,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Liste des dépenses fiscales Voies et Moyens II TAXE SUR LA VALEUR AJOUTÉE PLF 2020 -->
 
 #### 710106 Exonérations de TVA relatives à la mise en valeur agricole de terres dans les DOM
 
@@ -10619,7 +10484,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2020 TAXE SUR LA VALEUR AJOUTÉE Liste des dépenses fiscales Voies et Moyens II 147 -->
 
 ##### 720107 Exonération des services rendus aux personnes physiques par les associations agréées en application de l'article L. 7232-1 du code du travail
 
@@ -10722,7 +10586,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Liste des dépenses fiscales Voies et Moyens II TAXE SUR LA VALEUR AJOUTÉE PLF 2020 -->
 
 <!-- champs id=p148-c01 -->
 - **Bénéficiaires** : Non déterminé
@@ -10813,7 +10676,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2020 TAXE SUR LA VALEUR AJOUTÉE Liste des dépenses fiscales Voies et Moyens II 149 -->
 
 <!-- champs id=p149-c01 -->
 - **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
@@ -10898,7 +10760,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Liste des dépenses fiscales Voies et Moyens II TAXE SUR LA VALEUR AJOUTÉE PLF 2020 -->
 
 <!-- champs id=p150-c01 -->
 - **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
@@ -10986,7 +10847,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2020 TAXE SUR LA VALEUR AJOUTÉE Liste des dépenses fiscales Voies et Moyens II 151 -->
 
 ##### 730230 Taux de 10 % applicable aux foires, salons, expositions autorisés, jeux et manèges forains et visites de parcs à décors animés
 
@@ -11092,7 +10952,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Liste des dépenses fiscales Voies et Moyens II TAXE SUR LA VALEUR AJOUTÉE PLF 2020 -->
 
 <!-- champs id=p152-c01 -->
 - **Référence** : code général des impôts 279-a 3ème alinéa
@@ -11179,7 +11038,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2020 TAXE SUR LA VALEUR AJOUTÉE Liste des dépenses fiscales Voies et Moyens II 153 -->
 
 ##### 730221 Taux de 10% applicable aux ventes à consommer sur place, à l'exception des ventes de boissons alcooliques
 
@@ -11282,7 +11140,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Liste des dépenses fiscales Voies et Moyens II TAXE SUR LA VALEUR AJOUTÉE PLF 2020 -->
 
 <!-- champs id=p154-c01 -->
 - **Fiabilité du réalisé** : Bonne
@@ -11371,7 +11228,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2020 TAXE SUR LA VALEUR AJOUTÉE Liste des dépenses fiscales Voies et Moyens II 155 -->
 
 ##### 730232 Taux de 10 % applicable aux livraisons de bois de chauffage et produits de bois assimilés
 
@@ -11475,7 +11331,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Liste des dépenses fiscales Voies et Moyens II TAXE SUR LA VALEUR AJOUTÉE PLF 2020 -->
 
 <!-- champs id=p156-c01 -->
 - **Bénéficiaires** : 1 700 Entreprises
@@ -11567,7 +11422,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2020 TAXE SUR LA VALEUR AJOUTÉE Liste des dépenses fiscales Voies et Moyens II 157 -->
 
 ### Régimes particuliers
 
@@ -11652,7 +11506,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Liste des dépenses fiscales Voies et Moyens II TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES PLF 2020 -->
 
 ## TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES
 
@@ -11736,7 +11589,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2020 TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES Liste des dépenses fiscales Voies et Moyens II 159 -->
 
 <!-- champs id=p159-c01 -->
 - **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
@@ -11823,7 +11675,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Liste des dépenses fiscales Voies et Moyens II TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES PLF 2020 -->
 
 ##### 800119 Exonération de taxe intérieure de consommation pour les carburants destinés aux moteurs d'avions et de navires lorsqu'ils sont utilisés dans le cadre de la construction, du développement, de la mise au point, des essais ou de l'entretien des aéronefs et navires et de leurs moteurs
 
@@ -11906,7 +11757,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2020 TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES Liste des dépenses fiscales Voies et Moyens II 161 -->
 
 ##### 800209 Tarif réduit de taxe intérieure de consommation (remboursement) pour le gazole utilisé pour les engins à l’arrêt équipant les véhicules de transport de marchandises et les véhicules à usages spéciaux (dépanneuses, camions-grues…)
 
@@ -12007,7 +11857,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Liste des dépenses fiscales Voies et Moyens II TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES PLF 2020 -->
 
 <!-- champs id=p162-c01 -->
 - **Bénéficiaires** : Non déterminé
@@ -12097,7 +11946,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2020 TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES Liste des dépenses fiscales Voies et Moyens II 163 -->
 
 ##### 800216 Tarif réduit de taxe intérieure sur la consommation pour l'E85, carburant essence comprenant entre 65 % et 85 % d'éthanol
 
@@ -12203,7 +12051,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Liste des dépenses fiscales Voies et Moyens II TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES PLF 2020 -->
 
 <!-- champs id=p164-c01 -->
 - **Fiabilité du réalisé** : Très bonne
@@ -12292,7 +12139,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2020 TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES Liste des dépenses fiscales Voies et Moyens II 165 -->
 
 ### Taxe intérieure de consommation sur la fourniture d'électricité
 
@@ -12377,7 +12223,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Liste des dépenses fiscales Voies et Moyens II TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES PLF 2020 -->
 
 ##### 820206 Tarif réduit pour l’électricité consommée par un centre de stockage de données numériques, pour la fraction des quantités annuelles excédant un gigawattheure, lorsque la consommation totale d'électricité de ce centre est égale ou supérieure à 1 kilowattheure par euro de valeur ajoutée
 
@@ -12458,7 +12303,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2020 AUTRES DROITS Liste des dépenses fiscales Voies et Moyens II 167 -->
 
 ## AUTRES DROITS
 
@@ -12543,7 +12387,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Liste des dépenses fiscales Voies et Moyens II AUTRES DROITS PLF 2020 -->
 
 <!-- champs id=p168-c01 -->
 - **Bénéficiaires** : Non déterminé
@@ -12633,7 +12476,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2020 AUTRES DROITS Liste des dépenses fiscales Voies et Moyens II 169 -->
 
 <!-- champs id=p169-c01 -->
 - **Référence** : code général des impôts 1691 ter
@@ -12699,7 +12541,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Liste des dépenses fiscales Voies et Moyens II AUTRES DROITS PLF 2020 -->
 
 #### Tarifs réduits
 
@@ -12730,7 +12571,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2020 IMPÔTS LOCAUX Liste des dépenses fiscales Voies et Moyens II 171 -->
 
 ## IMPÔTS LOCAUX
 
@@ -12816,7 +12656,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Liste des dépenses fiscales Voies et Moyens II IMPÔTS LOCAUX PLF 2020 -->
 
 <!-- champs id=p172-c01 -->
 - **Mission et programme** : Cohésion des territoires/ P147 Politique de la ville
@@ -12901,7 +12740,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2020 IMPÔTS LOCAUX Liste des dépenses fiscales Voies et Moyens II 173 -->
 
 ##### 040110 Exonération de cotisation sur la valeur ajoutée en faveur des entreprises dont les établissements vendent au public des écrits périodiques en qualité de mandataires inscrits au Conseil supérieur des messageries de presse et revêtent la qualité de diffuseurs de presse spécialistes
 
@@ -12982,7 +12820,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Liste des dépenses fiscales Voies et Moyens II IMPÔTS LOCAUX PLF 2020 -->
 
 ### Taxe foncière sur les propriétés bâties
 
@@ -13089,7 +12926,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2020 IMPÔTS LOCAUX Liste des dépenses fiscales Voies et Moyens II 175 -->
 
 <!-- champs id=p175-c01 -->
 - **Norme fiscale de référence** : Absent du barème de impôts locaux
@@ -13177,7 +13013,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Liste des dépenses fiscales Voies et Moyens II IMPÔTS LOCAUX PLF 2020 -->
 
 ##### 050111 Exonération des immeubles situés dans un bassin urbain à dynamiser (BUD) et rattachés à un établissement implanté dans un BUD pouvant bénéficier de l'exonération de cotisation foncière des entreprises
 
@@ -13283,7 +13118,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2020 IMPÔTS LOCAUX Liste des dépenses fiscales Voies et Moyens II 177 -->
 
 <!-- champs id=p177-c01 -->
 - **Méthode de chiffrage** : Simulation
@@ -13374,7 +13208,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Liste des dépenses fiscales Voies et Moyens II IMPÔTS LOCAUX PLF 2020 -->
 
 ##### 060103 Exonération en faveur des terrains plantés en bois
 
@@ -13478,7 +13311,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2020 IMPÔTS LOCAUX Liste des dépenses fiscales Voies et Moyens II 179 -->
 
 <!-- champs id=p179-c01 -->
 - **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -13567,7 +13399,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Liste des dépenses fiscales Voies et Moyens II IMPÔTS LOCAUX PLF 2020 -->
 
 ##### 060202 Association foncière pastorale
 
@@ -13652,7 +13483,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2020 IMPÔTS LOCAUX Liste des dépenses fiscales Voies et Moyens II 181 -->
 
 #### Dégrèvements à la charge de l'Etat
 
@@ -13735,7 +13565,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Liste des dépenses fiscales Voies et Moyens II IMPÔTS LOCAUX PLF 2020 -->
 
 ### Cotisation foncière des entreprises
 
@@ -13841,7 +13670,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2020 IMPÔTS LOCAUX Liste des dépenses fiscales Voies et Moyens II 183 -->
 
 <!-- champs id=p183-c01 -->
 - **Fiabilité du réalisé** : Très bonne
@@ -13930,7 +13758,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Liste des dépenses fiscales Voies et Moyens II IMPÔTS LOCAUX PLF 2020 -->
 
 ##### 090107 Exonération en faveur des établissements existants au 1er janvier 2006 dans les zones franches urbaines (ZFU) de troisième génération ou créés ou étendus entre le 1er janvier 2006 et le 31 décembre 2014 dans les trois générations de ZFU
 
@@ -14033,7 +13860,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2020 IMPÔTS LOCAUX Liste des dépenses fiscales Voies et Moyens II 185 -->
 
 <!-- champs id=p185-c01 -->
 - **Norme fiscale de référence** : Absence d'exonération

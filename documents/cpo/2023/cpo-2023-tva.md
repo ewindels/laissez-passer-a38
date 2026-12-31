@@ -26,7 +26,6 @@ errata: []
 ## Février 2023
 
 <!-- p. 3 -->
-<!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT III -->
 
 #### Le Conseil des prélèvements obligatoires, une institution associée à la Cour des comptes
 
@@ -49,7 +48,6 @@ Le CPO est pluridisciplinaire dans sa composition et collégial dans son mode de
 Afin d’assurer l’information du CPO, le directeur général du Trésor, le directeur de la législation fiscale, le directeur du budget, le directeur général des collectivités locales, le directeur de la sécurité sociale, le directeur général des entreprises et le directeur général de l’Agence centrale des organismes de sécurité sociale assistent, à la demande de son président, à ses réunions et s’y expriment, sans voix délibérative, ou s’y font représenter.
 
 <!-- p. 4 -->
-<!-- entete-page: IV CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 #### L’élaboration des rapports du Conseil des prélèvements obligatoires
 
@@ -62,7 +60,6 @@ Chaque étude ou enquête est réalisée par un ou deux rapporteurs généraux, 
 Le rapport général comme les rapports particuliers, sont rendus publics et sont consultables sur le site internet www.ccomptes.fr/CPO. Seul le rapport général engage le CPO.
 
 <!-- p. 5 -->
-<!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT V -->
 
 ## Les rapports du Conseil des prélèvements obligatoires
 
@@ -87,7 +84,6 @@ Le rapport général comme les rapports particuliers, sont rendus publics et son
 <!-- /tableau -->
 
 <!-- p. 6 -->
-<!-- entete-page: VI CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Octobre 2010 Entreprises et "niches" fiscales et sociales – Des dispositifs dérogatoires nombreux
 
@@ -114,7 +110,6 @@ Juillet 2021 Note n°2 Les enjeux pour la France des négociations à l’OCDE s
 Juillet 2021 Note n°1 Quel taux pour l’impôt sur les sociétés en France ?
 
 <!-- p. 7 -->
-<!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT VII -->
 
 ## Les rapports du Conseil des impôts
 
@@ -140,7 +135,6 @@ Juillet 2021 Note n°1 Quel taux pour l’impôt sur les sociétés en France ?
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: VIII CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 <!-- tableau id=p008-t092 pages=8 -->
 |  |  |
@@ -156,7 +150,6 @@ Juillet 2021 Note n°1 Quel taux pour l’impôt sur les sociétés en France ?
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT IX -->
 
 Le Conseil des prélèvements obligatoires est présidé par M. Pierre MOSCOVICI, Premier président de la Cour des comptes.
 
@@ -205,7 +198,6 @@ Le secrétariat du Conseil des prélèvements obligatoires (CPO) est assuré par
 Les travaux de secrétariat du conseil sont réalisés par Mme Marie DIAWARA CAMARA, chargée de mission.
 
 <!-- p. 10 -->
-<!-- entete-page: X CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Le rapport, présenté par M. Louis de CREVOISIER, inspecteur des finances, a été délibéré et arrêté au cours des séances du 5 janvier et du 17 janvier 2023.
 
@@ -252,7 +244,6 @@ Par ailleurs, ont été auditionnés par le Conseil :
 Les études préliminaires sont des documents de travail n’engageant pas en tant que tels le Conseil des prélèvements obligatoires. Ces études sont consultables sur le site internet www.ccomptes.fr/CPO.
 
 <!-- p. 11 -->
-<!-- entete-page: SOMMAIRE 1 -->
 
 # Sommaire
 
@@ -284,7 +275,6 @@ Les études préliminaires sont des documents de travail n’engageant pas en ta
 <!-- /sommaire -->
 
 <!-- p. 12 -->
-<!-- entete-page: 2 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 <!-- sommaire -->
     - A - À la différence de ses voisins européens, la France a privilégié d’autres instruments que la TVA en réponse au choc énergétique — p. 46
@@ -298,7 +288,6 @@ Les études préliminaires sont des documents de travail n’engageant pas en ta
 <!-- /sommaire -->
 
 <!-- p. 13 -->
-<!-- entete-page: SYNTHÈSE 3 -->
 
 # Synthèse du rapport
 
@@ -313,7 +302,6 @@ Malgré ces affectations, la TVA conserve sa vocation de financement des service
 D’une part, les récentes estimations de la fraude à la TVA sont plus importantes que ce qui avait été suggéré antérieurement, l’INSEE estimant les irrégularités, intentionnelles ou non, entre 20 et 26 Md€ sur la base de données de 2012. Si certains schémas de fraude à la TVA sont désormais bien identifiés par les pouvoirs publics, tels que la fraude « carrousel » et l’économie souterraine, de nouveaux mécanismes frauduleux apparaissent en lien avec la numérisation de l’économie. À ce titre, le paquet TVA « e-commerce », entré en vigueur en 2021, a profondément révisé le cadre juridique des importations dans l’Union européenne (UE) en provenance d’États tiers, en instituant notamment un mécanisme de redevabilité pour les plateformes de vente de biens en ligne aux particuliers. De même, afin de lutter contre les activités économiques occultes et les distorsions économiques et fiscales qu’elles génèrent, un mécanisme de reporting a été imposé aux plateformes de mise en relation par voie électronique de l’« économie du partage » ainsi qu’aux prestataires de service de paiement. Enfin, la facturation électronique entre entreprises et la transmission des données de transactions seront déployées en France à l’horizon 2024 à 2026.
 
 <!-- p. 14 -->
-<!-- entete-page: 4 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Dans ce contexte, le CPO suggère d’approfondir ces dispositifs dans le sens d’un contrôle plus étroit des plateformes de ventes de biens d’États tiers à l’UE, de la redevabilité des plateformes de mise en relation par voie électronique, et de l’harmonisation de la facturation électronique au sein de l’UE. C’est le sens du récent paquet « TVA à l’ère numérique », présenté par la Commission européenne le 8 décembre 2022. Ces orientations, de même que la réorganisation des services d’enquêtes fiscales et des autorités judiciaires, et le recours en matière fiscale à de nouveaux instruments juridiques, tels que la reconnaissance préalable de culpabilité et la convention judiciaire d’intérêt public, devraient permettre, à court terme, d’inverser la tendance à la baisse constatée ces dernières années en matière de droits de TVA rappelés. Elles pourront utilement alimenter les réflexions en cours sur le plan de lutte contre les fraudes, fiscale, sociale et douanière, annoncé par le Gouvernement pour la fin du premier semestre 2023.
 
@@ -330,7 +318,6 @@ En revanche, dans le contexte actuel post-Brexit, la TVA doit intégrer des enje
 En deuxième lieu, face au choc énergétique et à l’inflation qui en découle, une baisse de TVA sur les énergies apparaît moins efficace que d’autres instruments budgétaires ou fiscaux.
 
 <!-- p. 15 -->
-<!-- entete-page: SYNTHÈSE 5 -->
 
 À la différence de la plupart de ses voisins européens, la France a privilégié d’autres instruments qu’une baisse de la TVA en réponse à la hausse des prix de l’énergie. Les simulations réalisées pour le CPO confirment que le « bouclier tarifaire » apparaît plus efficace qu’une baisse de la TVA à 10 % sur le gaz et l’électricité pour limiter la hausse des prix, tout en étant trois fois plus coûteux. De même, le chèque énergie protège davantage les ménages vulnérables qu’une mesure de baisse de TVA non ciblée, tout en engendrant un coût moindre pour les finances publiques.
 
@@ -343,7 +330,6 @@ De même, la TVA n’est pas un instrument efficace face aux défis environnemen
 [^1]: 1 CPO, février 2022, « Redistribution, innovation, lutte contre le changement climatique : trois enjeux fiscaux majeurs en sortie de crise sanitaire ».
 
 <!-- p. 17 -->
-<!-- entete-page: SYNTHÈSE 7 -->
 
 # Synthèse des constats et des recommandations
 
@@ -376,7 +362,6 @@ Recommandation n° 3 : Renforcer la lutte contre la fraude à la TVA dans le con
 - l’adaptation de la programmation du contrôle fiscal pour tenir compte des obligations de reporting des prestataires de services de paiement ;
 
 <!-- p. 18 -->
-<!-- entete-page: 8 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 - le soutien, sous réserve des arbitrages sur divers points de difficultés, à une réforme au niveau européen du régime de redevabilité des plateformes de services de transport et d’hébergement.
 
@@ -397,7 +382,6 @@ Recommandation n° 10 : Préférer les accises à la TVA comme principal instrum
 Recommandation n° 11 : Écarter la modulation des taux de TVA comme instrument de santé publique en matière nutritionnelle.
 
 <!-- p. 19 -->
-<!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT 9 -->
 
 # Introduction
 
@@ -414,7 +398,6 @@ Sur le plan budgétaire, les recettes de TVA, de l’ordre de 186 Md€ en 2021,
 D’autre part, les travaux de chiffrage de la fraude à la TVA, qui affecte son rendement, suggèrent un phénomène de plus grande ampleur que les estimations réalisées dans les années 2010 : les différents chiffrages réunis par le CPO en 2015 convergeaient vers un montant de l’ordre de 10 Md€ par an. Or, des travaux de l’Institut national de la statistique et des études économiques (INSEE) de 2022 actualisent cette estimation pour un montant compris entre 20 et 25 Md€ sur la base de données de 2012. Ce phénomène est, aujourd’hui, alimenté de façon croissante par la numérisation de l’économie, au travers notamment du recours à des plateformes de ventes en ligne. Dans ce contexte, le paquet TVA « e-commerce », adopté en décembre 2017 et entré en vigueur en juillet 2021, a profondément modifié le cadre juridique des importations provenant d’États tiers dans l’Union européenne (UE) en instituant un nouveau mode de déclaration via un guichet électronique, et un mécanisme de redevabilité pour les plateformes de vente en ligne aux particuliers. Leur bonne mise en œuvre est donc essentielle.
 
 <!-- p. 20 -->
-<!-- entete-page: 10 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 En parallèle, le développement des plateformes de mise en relation dans le cadre de l’« économie du partage », notamment dans les secteurs de l’hébergement ou des transports, facilite la fraude via des opérations occultes faussement présentées comme des services entre particuliers, et est à l’origine depuis plusieurs années de distorsions fiscales et économiques avec les opérateurs traditionnels concurrents. Pour y répondre, un dispositif de reporting auprès de l’administration fiscale a été introduit en France, dès 2019, pour ces plateformes.
 
@@ -429,7 +412,6 @@ En premier lieu, les crises récentes (crise sanitaire, crise énergétique et c
 [^2]: 2 Selon les données de l’INSEE, en décembre 2022, les prix à la consommation ont augmenté en moyenne de 5,9 % sur un an, de 12,1 % pour l’alimentation et de 15,1 % pour l’énergie en France.
 
 <!-- p. 21 -->
-<!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT 11 -->
 
 En deuxième lieu, l’acuité toujours croissante des débats relatifs aux défis socio-économiques de long terme, tels que les inégalités, le changement climatique ou encore la santé publique, suscite dans le débat public des propositions nombreuses d’utilisation de la TVA à des fins de redistribution et d’orientation des comportements. L’absence d’éléments probants confirmant l’efficacité de la TVA comme instrument de redistribution et d’incitation économique, soulignée par le rapport du CPO de 2015, n’a pas éteint les débats sur ce sujet. Au contraire, ceux-ci apparaissent plus nombreux depuis la directive du 5 avril 2022 qui autorise, comme cela est rappelé ci-avant, un usage plus souple des taux réduits par les États membres. Dans ce contexte, le CPO a souhaité éclairer les choix des pouvoirs publics sur l’efficacité à attendre de tels dispositifs.
 
@@ -448,7 +430,6 @@ Pour répondre à cette question, le présent rapport s’articule en deux chapi
 [^3]: 3 113,7 % du PIB à la fin du troisième trimestre 2022 selon l’INSEE. 4 Cf. Cour des comptes, 2022, « La situation et les perspectives des finances publiques ».
 
 <!-- p. 22 -->
-<!-- entete-page: 12 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Cette deuxième partie présente, en revanche, une réflexion originale sur la TVA par rapport aux précédents travaux du CPO, justifiée par les évolutions du contexte économique et les enjeux socio-économiques de long terme qui ont émergé depuis 2015 tels que rappelés ci-avant.
 
@@ -467,7 +448,6 @@ Enfin, cinq rapports particuliers, issus d’échanges des rapporteurs avec prè
 * * *
 
 <!-- p. 23 -->
-<!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT 13 -->
 
 # Chapitre I - L’enjeu de la sécurisation des recettes de TVA
 
@@ -484,7 +464,6 @@ Le cadre juridique de la TVA est harmonisé de longue date au niveau européen5.
 [^5]: 5 Pour le détail du cadre juridique de la TVA, cf. rapport particulier n° 1 : F-R. Burnod, 2022, « Le cadre juridique de la taxe sur la valeur ajoutée ». 6 Un travail de codification devrait toutefois aboutir, en 2023, à inscrire le régime fiscal de la TVA dans le nouveau code des impositions sur les biens et services (CIBS).
 
 <!-- p. 24 -->
-<!-- entete-page: 14 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 <!-- tableau id=p024-t097 pages=24 -->
 - **Titre** : Tableau 1 : Taux de TVA applicables en France au 31 décembre 2022
@@ -512,7 +491,6 @@ Un opérateur exerçant une activité non-assujettie ou exonérée n’est pas a
 [^7]: 7 S’y ajoute une exonération avec droit à déduction sur la vente par les pêcheurs en mer des produits de leur pêche, qui a le même effet qu’un taux à 0 %. 8 La TVA n’est provisoirement pas applicable dans les collectivités de Guyane et Mayotte ; dans ces territoires, l’octroi de mer se substitue pour partie à la TVA.
 
 <!-- p. 25 -->
-<!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT 15 -->
 
 Ces règles ont donc vocation à être réexaminées dans le cadre des travaux de recodification de la partie du CGI relative à la TVA au sein du code des impositions sur les biens et services (CIBS).
 
@@ -533,7 +511,6 @@ La TVA représentait 17 % des prélèvements obligatoires en 2021, une proportio
 [^9]: 9 Conseil d’État, 2021, Commune de Sarlat-la-Canéda, n° 441739, et Commune de Castelnaudary, n° 442378.
 
 <!-- p. 26 -->
-<!-- entete-page: 16 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Graphique 1 : Poids des principales catégories de prélèvements obligatoires en France
 
@@ -572,7 +549,6 @@ La TVA présente de nombreux avantages pour les finances publiques et l’écono
 [^10]: 10 Pour une présentation détaillée de la TVA dans les finances publiques en France, cf. rapport particulier n° 2 : C. Dutruel et V. Verzat, 2022, « La place de la taxe sur la valeur ajoutée dans les finances publiques ». 11 Ce dynamisme peut provenir de trois facteurs dont la contribution est difficile à mesurer : la hausse de la part de la consommation finale dans le PIB ; une diminution de la fraude ; un effet de composition lié, par exemple, à une consommation au taux normal plus importante.
 
 <!-- p. 27 -->
-<!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT 17 -->
 
 Ces avantages expliquent le caractère quasi-universel de cette imposition. La TVA est en effet devenue, en l’espace d’une soixantaine d’années, un impôt quasi-universel, présent dans 172 États et concernant 95 % de la population mondiale (cf. carte 1), à l’exception notable des États-Unis qui disposent néanmoins d’une « sales tax » sur les ventes de détail12.
 
@@ -585,7 +561,6 @@ En comparaison des autres pays de l’UE, le poids de la TVA dans les finances p
 [^12]: 12 Pour une présentation détaillée de la TVA à l’international, cf. rapport particulier n° 3 : O. Alaoui, V. Dedrie et A. Garcia-Gonzalez, 2022, « La comparaison internationale des systèmes de taxe sur la valeur ajoutée ». 13 TVA effectivement perçue rapportée à la base taxable.
 
 <!-- p. 28 -->
-<!-- entete-page: 18 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Graphique 2 : Dépenses publiques dans le PIB et taux effectif de TVA au sein de
 
@@ -703,7 +678,6 @@ Contributions sociales (nettes)
 Source : CPO, à partir d’Eurostat.
 
 <!-- p. 29 -->
-<!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT 19 -->
 
 Constat n° 1 : La TVA est le premier impôt en France et représente 17 % des prélèvements obligatoires en 2021. Cette part est toutefois relativement faible par rapport à d’autres pays européens, en raison d’un taux normal parmi les plus bas et de l’importance des taux réduits en France.
 
@@ -754,7 +728,6 @@ Source : CPO, d’après les lois de règlement. Note de lecture : La TVA repré
 La TVA a été affectée de façon croissante aux organismes de protection sociale et aux collectivités territoriales. D’une part, dans le champ de la protection sociale, la TVA est essentiellement affectée aujourd’hui à l’Assurance maladie (20 % de ses recettes en 2021) et à l’Unédic (10 %). Il est notable que l’affectation de TVA aux organismes de protection sociale a été quadruplée en 2019, en passant de 6 % des recettes totales de TVA en 2018 à 24 % en 2019 (cf. graphique 5). Cette forte hausse traduit principalement la transformation du crédit d’impôt pour la compétitivité et l’emploi (CICE) en une réduction de cotisations d’assurance maladie et une extension des allègements généraux aux cotisations d’assurance retraite complémentaire et d’assurance chômage – conduisant à affecter une fraction de TVA à l’Urssaf Caisse nationale14 pour compenser l’Unédic et l’AGIRC-ARRCO. Les logiques à l’œuvre sont toutefois différentes selon les cas : alors que l’affectation à l’Assurance maladie répondait, historiquement, à une logique de compensation des exonérations, tel n’est plus strictement le cas aujourd’hui. Elle s’inscrit désormais dans le financement pérenne de cette branche. En revanche, ce lien subsiste pour la TVA affectée à l’Unédic et à l’AGIRC-ARRCO, pour lesquels le montant compensé correspond à la perte de recettes engendrée par l’exonération sur les bas salaires.
 
 <!-- p. 30 -->
-<!-- entete-page: 20 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Graphique 5 : Affectation des recettes de TVA entre 2015 et 2021
 
@@ -791,7 +764,6 @@ D’autre part, la TVA joue un rôle majeur dans la réforme de la fiscalité lo
 [^14]: 14 Nouveau nom, depuis 2021, de l’Agence centrale des organismes de sécurité sociale (ACOSS). 15 Les collectivités territoriales n’avaient aucun pouvoir de modulation des taux ou de l’assiette de la CVAE ; en revanche, les communes et EPCI disposent d’un pouvoir de taux pour la taxe d’habitation. 16 Conseil constitutionnel, décision n° 2019-796 DC du 27 décembre 2019.
 
 <!-- p. 31 -->
-<!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT 21 -->
 
 La TVA fait également l’objet d’une affectation dans certains Etats membres de l’UE. En effet, si la majeure partie des pays européens n’affectent pas la TVA, compte tenu du dynamisme de son rendement, elle fait traditionnellement partie des sources de financement des collectivités territoriales dans les États de type fédéral ou assimilé – c’est ainsi le cas en Allemagne, en Espagne, en Belgique ou en Italie (cf. graphique 6). En revanche, dans les pays nordiques, la forte fiscalisation des dépenses sociales exclut toute forme de fléchage ou d’affectation de la TVA.
 
@@ -819,7 +791,6 @@ La TVA constitue désormais un véhicule budgétaire « ordinaire » des relatio
 Toutefois, ces affectations posent la question de la soutenabilité des finances publiques dans leur ensemble. Qu’il s’agisse des collectivités territoriales ou des organismes de protection sociale, dès lors que des affectations de TVA compensent des recettes préalables supprimées ou réduites, elles fragilisent, toutes choses égales par ailleurs, l’objectif de soutenabilité des finances publiques, l’État se trouvant doté de ressources fiscales moindres pour financer un niveau équivalent de dépenses publiques. De ce fait, la poursuite de ces affectations n’est soutenable qu’à condition de s’accompagner d’un effort de maîtrise des dépenses publiques partagé entre l’ensemble des administrations publiques ou d’une hausse des recettes fiscales.
 
 <!-- p. 32 -->
-<!-- entete-page: 22 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 L’affectation de TVA à d’autres organismes doit être évitée. C’est le cas, notamment, de la fraction de TVA affectée au compte de concours financier « Avances à l’audiovisuel public », en compensation de la suppression de la contribution à l’audiovisuel public (CAP) fixée par la loi de finances rectificative du 16 août 2022. Le recours à ce mécanisme dérogatoire et complexe pour financer par la TVA des entités économiques opérant sur des marchés concurrentiels, peut être interrogé. Cette affectation illustre la tendance, désormais bien engagée, consistant, à chaque réforme fiscale d’ampleur, à puiser dans les recettes de TVA de l’État en compensation.
 
@@ -836,7 +807,6 @@ Si certains schémas de fraude à la TVA sont désormais bien identifiés par le
 [^17]: 17 CPO, 2013, « La fiscalité affectée. Constats, enjeux et réformes » ; CPO, 2018, « Les taxes affectées : des instruments à mieux encadrer ». 18 Cf. Inspection générale des finances, 2022, « Réforme du financement de l’audiovisuel public ».
 
 <!-- p. 33 -->
-<!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT 23 -->
 
 Deux mécanismes frauduleux sont, en revanche, en plein essor – sans qu’il soit possible d’en chiffrer le préjudice pour la puissance publique. D’une part, la livraison directe (« dropshipping »), qui fait intervenir un site de vente en ligne sans stock localisé dans un pays tiers, souvent asiatique, comme intermédiaire entre un fournisseur à l’étranger et un particulier en France, donne rarement lieu à facturation et à collecte de la TVA. D’autre part, le régime dit « de l’article 42 », qui permet d’importer en exonération de TVA des biens qui font ensuite l’objet d’une livraison intracommunautaire, apparaît également fraudogène19, notamment lorsque des biens en transit sont en réalité revendus en France.
 
@@ -853,7 +823,6 @@ Or, plusieurs travaux récents, fondés sur une variété de méthodes, aboutiss
 [^19]: 19 Cour des comptes, 2015, « L’action de la douane dans la lutte contre les fraudes et trafics ». 20 CPO, 2007, « La fraude aux prélèvements obligatoires et son contrôle ». 21 Cour des comptes, 2019, « La fraude aux prélèvements obligatoires ».
 
 <!-- p. 34 -->
-<!-- entete-page: 24 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ### B - Face à la baisse des droits de TVA rappelés, les moyens et l’organisation du contrôle fiscal ont été renforcés
 
@@ -901,7 +870,6 @@ Il semble difficile d’admettre que cette situation provienne d’une moindre i
 À ce titre, la programmation des contrôles par le recours aux nouvelles technologies (datamining) devrait permettre de renforcer l’efficacité des contrôles (cf. encadré 4), de même que les mesures de la loi du 23 octobre 2018 de lutte contre la fraude fiscale (accès des services d’enquête aux données fiscales, indemnisation des aviseurs fiscaux, etc.) et le déploiement en cours de la facturation électronique et de la transmission automatique de données (cf. section I.II.D infra).
 
 <!-- p. 35 -->
-<!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT 25 -->
 
 #### Encadré 4 : La lutte contre la fraude à la TVA dans l’Union européenne
 
@@ -914,7 +882,6 @@ Depuis 2015, l’organisation de l’autorité judiciaire et des services d’en
 [^22]: 22 OCDE, 2022, « Tax Administration 2022 ». 23 Commission européenne, 2021, 9ème rapport sur les procédures d'immatriculation, de perception et de contrôle en matière de TVA.
 
 <!-- p. 36 -->
-<!-- entete-page: 26 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ### C - Les évolutions du régime de territorialité de la TVA contribuent à sécuriser son recouvrement, notamment face à la fraude liée au commerce en ligne
 
@@ -939,7 +906,6 @@ Face au développement du commerce en ligne, le cadre juridique des importations
 [^24]: 24 Les opérations réalisées entre assujettis sont qualifiées dans ce rapport d’opérations business-to-business, ou « BtoB », et les opérations réalisées par un assujetti pour un non-assujetti de business-to consumer, ou « BtoC ».
 
 <!-- p. 37 -->
-<!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT 27 -->
 
 <!-- tableau id=p037-t103 pages=37 -->
 - **Titre** : Encadré 6 : Le recours au guichet unique IOSS de TVA
@@ -959,7 +925,6 @@ Plus stable, le cadre juridique des importations en « BtoB » d’États tiers 
 Les livraisons de biens intracommunautaires en « BtoC » ont aussi été sécurisées par le recours à un guichet électronique. Jusqu’à la transposition du paquet commerce électronique, la vente à distance de biens à des consommateurs était en principe taxable au pays d’origine du vendeur. La taxation dans le pays de destination ne s’appliquait qu’au-delà d’un seuil fixé par chaque État membre, mais cette règle était mal comprise, voire donnait lieu à des comportements abusifs de la part de certains vendeurs qui déclaraient incorrectement la TVA sur ces opérations. Depuis le 1er juillet 2021, ces règles ont évolué dans le sens de la généralisation de la taxation au pays de destination. Seules les entreprises dont la valeur annuelle des ventes à distance réalisées dans l’UE est inférieure à 10 000 € sont taxées dans le pays d’origine des biens.
 
 <!-- p. 38 -->
-<!-- entete-page: 28 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Les assujettis réalisant des ventes à distance dans l’UE peuvent désormais acquitter la TVA correspondante sur un guichet unique One-Stop-Shop (OSS). En revanche, le développement des guichets uniques sur les opérations « BtoC » (IOSS, OSS) ne trouve pas de contrepartie en « BtoB » (cf. encadré 7).
 
@@ -982,7 +947,6 @@ La Commission européenne a présenté le 8 décembre 2022 une série de mesures
 - l’introduction d'un enregistrement unique à la TVA dans l’ensemble de l’UE.
 
 <!-- p. 39 -->
-<!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT 29 -->
 
 Dans ce contexte, une attention particulière devra être portée à la question de la sécurisation du numéro IOSS ; une possibilité serait de faire évoluer le guichet IOSS, d’une simple déclaration agrégée de chiffre d’affaires vers un état récapitulatif de l’ensemble des envois, permettant l’attribution d’un numéro unique aux envois déclarés sur ce guichet. Le paquet TVA à l’ère numérique généralise par ailleurs la redevabilité des plateformes vendant des biens en provenance de pays tiers à des consommateurs au sein de l’UE, qu’elles soient situées à l'intérieur ou à l'extérieur de l’UE.
 
@@ -1001,7 +965,6 @@ Encadré 9 : « e-invoicing » et « e-reporting », de quoi parle-t-on ?
 - la transmission automatique de données, ou « e-reporting », s’appliquera à certaines opérations transfrontalières, notamment les livraisons de biens et les prestations de service intracommunautaires ainsi que les opérations « BtoC ». Les données relatives au statut du paiement des opérations devront être transmises automatiquement à l’administration, dès lors que ces éléments déterminent l’exigibilité de la TVA. Ce mécanisme devrait permettre, à terme, le développement de solutions de pré-remplissage des déclarations de TVA.
 
 <!-- p. 40 -->
-<!-- entete-page: 30 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Les régimes nationaux de facturation électronique vont être encadrés au niveau européen. Comme la France, d’autres États membres ont déjà mis en place des solutions de déclaration en temps réel par voie électronique. Toutefois, ces mesures prises isolément peuvent entraîner une fragmentation dans l’UE, avec pour conséquence des coûts accrus de mise en conformité pour les entreprises et des contrôles transfrontières inefficaces. Dans ce contexte, le paquet TVA à l’ère numérique, présenté par la Commission le 8 décembre 2022, prévoit (i) la généralisation dans l’UE de la facturation électronique pour les opérations transfrontalières entre entreprises, (ii) la faculté pour les États membres d’introduire une facturation électronique obligatoire pour les opérations nationales entre entreprises sans demande de dérogation, suivant une norme européenne vers laquelle ils devront converger à l’horizon 2028. La Commission estime que le passage à la facturation électronique contribuera, dans les dix prochaines années, à réduire la fraude à la TVA à hauteur de 11 Md€ par an dans l’UE et les coûts de mise en conformité pour les entreprises de plus de 4,1 Md€ par an.
 
@@ -1018,7 +981,6 @@ Cette situation génère un triple risque. Un risque de perte de ressources fisc
 Les obligations fiscales des plateformes ont été renforcées afin de lutter contre les activités occultes. D’abord, la loi de finances pour 2019, puis la loi de finances pour 2022, transposant une directive du 22 mars 2021 (dite « DAC 7 »), ont instauré des obligations larges de reporting pesant sur les plateformes de mise en relation par voie électronique. Celles-ci doivent transmettre chaque année à l’administration fiscale un document récapitulatif des transactions réalisées – mais il n’est toutefois pas certain que ce mécanisme, prévu au niveau européen, réponde efficacement aux besoins de l’administration fiscale française liés spécifiquement au calcul de la TVA sur des opérations internes. En outre, depuis le 1er janvier 2020, l’administration fiscale peut engager la solidarité de paiement de ces plateformes si celles-ci ne réagissent pas à un signalement relatif au non-respect par un assujetti de ses obligations en matière de TVA.
 
 <!-- p. 41 -->
-<!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT 31 -->
 
 En parallèle, une directive du 18 février 2020, transposée au 1er janvier 2023, a institué pour les prestataires de services de paiement établis dans l’UE une obligation de reporting pour leurs opérations transfrontalières. Alors que les fraudes à la TVA à l’importation concernent, dans leur grande majorité, des opérations « BtoC » d’achats en ligne via de tels prestataires, cette obligation permettra de compléter les outils de contrôle de l’administration fiscale, dont la programmation devra être adaptée en conséquence.
 
@@ -1035,7 +997,6 @@ Les éléments qui précèdent doivent conduire à moderniser le système de TVA
 - le soutien, sous réserve des arbitrages sur divers points de difficultés, à une réforme au niveau européen du régime de redevabilité des plateformes de services de transport et d’hébergement.
 
 <!-- p. 42 -->
-<!-- entete-page: 32 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ## III - Les taux réduits de TVA, plus largement utilisés en France que dans le reste de l’Europe, sont coûteux pour les finances publiques, peu efficaces économiquement et rarement évalués
 
@@ -1050,7 +1011,6 @@ Les mesures dérogatoires au taux normal de TVA représentent un manque à gagne
 [^25]: 25 Sont considérés comme des dépenses fiscales, les taux ayant une visée de soutien sectoriel ou incitative ; à l’inverse, ne sont pas considérés comme des dépenses fiscales les taux réduits de TVA destinés non à favoriser un secteur ou un comportement, mais visant à influer sur la consommation de certains produits de base.
 
 <!-- p. 43 -->
-<!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT 33 -->
 
 <!-- tableau id=p043-t103 pages=43 -->
 - **Titre** : Tableau 2 : Dix mesures dérogatoires de TVA les plus coûteuses en 2020
@@ -1077,7 +1037,6 @@ Le coût des dépenses fiscales de TVA a doublé entre 2001 et 2022, passant de 
 Le poids des mesures dérogatoires de TVA en France apparaît élevé en comparaison avec le reste de l’Union européenne. En effet, la France se caractérise par une assiette taxée au taux normal relativement plus faible que ses voisins, qui représente 65 % de l’assiette totale pour une moyenne européenne de 71 %, se situant ainsi au 19ème rang de l’UE (cf. graphique 8).
 
 <!-- p. 44 -->
-<!-- entete-page: 34 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Graphique 8 : Part de la base taxable de TVA soumise au taux normal ou à un taux
 
@@ -1162,7 +1121,6 @@ La situation actuelle tient, en second lieu, à l’extension progressive des ta
 [^26]: 26 Difficulté à prendre des décisions futures en raison de l’influence des décisions passées.
 
 <!-- p. 45 -->
-<!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT 35 -->
 
 ### B - Les taux réduits de TVA sont des outils inefficaces de politique économique
 
@@ -1183,7 +1141,6 @@ Il n’est pas surprenant que le Comité d’évaluation des dépenses fiscales 
 [^27]: 27 Cf. pour plus de détails sur les taux réduits de TVA, rapport particulier n° 4 : G. Bianquis, I. Salin et R. Mir, 2022, « La taxe sur la valeur ajoutée comme outil de politique économique ». 28 INSEE, Q. Lafféter et P. Sillard, mai 2014, « L’addition est-elle moins salée ? La réponse des prix à la baisse de TVA dans la restauration en France », document de travail, F1404. 29 Cour des comptes, 2016, « Le taux réduit de TVA sur les travaux d’entretien et d’amélioration des logements de plus de deux ans » ; 2016, « L’efficience des dépenses fiscales relatives au développement durable ».
 
 <!-- p. 46 -->
-<!-- entete-page: 36 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Les taux réduits sont par ailleurs un élément de complexité pour les entreprises. En effet, des mesures dérogatoires peuvent avoir un effet individuel positif, mais des effets indirects et croisés négatifs, notamment au travers de la complexité accrue et de l’instabilité du système fiscal qu’elles peuvent induire. Pour ne prendre qu’un seul exemple, les débats récurrents sur le taux applicable au chocolat selon qu’il est noir (5,5 %), au lait ou blanc (20 %), sous forme de chocolat de ménage (5,5 % pour le chocolat au lait) ou de bonbons de chocolat (5,5 %), illustrent les limites d’un tel système30. Cette situation n’est pas propre à la France, les autres systèmes de TVA européens avec des taux réduits produisant des exemples tout aussi incongrus. Au Royaume-Uni, le cas du « Jaffa cake », taxé différemment selon qu’il était considéré comme un gâteau (taux zéro) ou un biscuit (taux normal), a été tranché devant la CJUE31.
 
@@ -1198,7 +1155,6 @@ Les offres complexes ou composites regroupent plusieurs opérations qui, si elle
 [^30]: 30 D’autres curiosités existent. Ainsi la vente de taureaux de combat accompagnée de la fourniture de spectacle taurin (toreros et membre de la troupe, chevaux, transport, etc.) constitue une prestation unique relevant du taux normal de la TVA. En revanche, en application du 3° de l'article 278 bis du CGI, la vente à la boucherie de taureaux morts au combat est soumise au taux réduit de 10 % de la TVA dès lors qu'ils sont destinés à la consommation humaine. 31 CJUE, C-309/06 (Marks & Spencer), 2008.
 
 <!-- p. 47 -->
-<!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT 37 -->
 
 ### C - L’adoption de nouveaux taux réduits doit être évitée et les mesures dérogatoires existantes soumises à des modalités révisées d’évaluation, conduisant à supprimer ou relever les taux réduits inefficaces
 
@@ -1228,7 +1184,6 @@ Tableau 3 : Marges de manœuvre des États membres en matière de taux réduits
 Le bilan des taux existants doit toutefois conduire à limiter l’adoption de nouveaux taux réduits. En effet, le choix d’une mesure de TVA est rarement le plus rationnel économiquement : d’autres outils permettent d’atteindre à moindre coût des objectifs en matière d’emploi ou de mieux prendre en compte les effets redistributifs des dépenses budgétaires ou fiscales. De ce fait, dès lors que le recours à un taux réduit de TVA est envisagé, les autres outils existants permettant d’atteindre les mêmes objectifs devraient être étudiés et comparés (cf. section II.II infra). La faible capacité à suivre les effets des taux réduits de TVA en comparaison des mesures budgétaires (cf. encadré 11) incite aussi à privilégier cette deuxième catégorie d’outils.
 
 <!-- p. 48 -->
-<!-- entete-page: 38 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Encadré 11 : Le suivi administratif des taux réduits de TVA
 
@@ -1241,7 +1196,6 @@ Surtout, malgré les résultats des évaluations et les recommandations de remet
 En tout état de cause, dès lors qu’il est établi qu’une mesure dérogatoire est difficile à remettre en cause, les nouvelles mesures de taux réduits de TVA ne devraient pas s’appuyer sur des difficultés conjoncturelles de secteurs de l’économie mais seulement, si cela est jugé nécessaire, sur des objectifs de long terme (cf. section II.II infra).
 
 <!-- p. 49 -->
-<!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT 39 -->
 
 À court terme, le suivi et l’évaluation des taux réduits de TVA doivent être renforcés. L’amélioration du suivi des dérogations fiscales en matière de TVA doit s’inscrire dans une démarche de transparence et de performance. Il conviendrait à ce titre de présenter dans les documents accompagnant les projets de lois de finances les mêmes informations sur les taux réduits qui ne sont pas considérés comme des dépenses fiscales que sur ceux qui le sont (objectif, coût pour les finances publiques, bénéficiaires). De plus, les taux réduits, anciens comme nouveaux, devraient être associés à des objectifs et à des indicateurs de performance permettant leur évaluation régulière. À ce titre, sur le modèle de l’évaluation approfondie du crédit d’impôt recherche (CIR) par la commission nationale d'évaluation des politiques d'innovation (CNEPI), les principaux taux réduits de TVA devraient faire l’objet d’une évaluation économétrique pluriannuelle confiée au CPO ou à une instance ad hoc, permettant de comparer leur efficacité et leur efficience avec celles d’autres politiques sectorielles.
 
@@ -1254,7 +1208,6 @@ Dans ce contexte, pourrait être étudiée la possibilité de relever de plusieu
 #### Recommandation n° 5 : Supprimer les taux réduits de TVA dont les évaluations confirment l’inefficacité ; à défaut de leur suppression, les relever à un taux supérieur dans le barème.
 
 <!-- p. 51 -->
-<!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT 41 -->
 
 # Chapitre II – La TVA face à de nouvelles questions
 
@@ -1269,7 +1222,6 @@ Un mouvement de hausse des taux de TVA est intervenu en Europe après la crise d
 [^32]: 32 Les ménages substituent de la consommation présente à de la consommation future.
 
 <!-- p. 52 -->
-<!-- entete-page: 42 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Graphique 9 : Évolution du taux normal de TVA dans huit pays européens et dans
 
@@ -1304,7 +1256,6 @@ En réaction à la pandémie de covid-19, la Commission européenne a suspendu l
 [^33]: 33 Graphique au 1er janvier de chaque année ; de ce fait la baisse de TVA en Allemagne de juillet 2020 n’apparaît pas.
 
 <!-- p. 53 -->
-<!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT 43 -->
 
 ### B - La TVA est toutefois un instrument de pilotage conjoncturel peu pertinent
 
@@ -1333,7 +1284,6 @@ Les études empiriques sur les mesures prises en Europe depuis 2008 révèlent d
 [^34]: 34 Cf. pour plus de détails, en particulier sur l’étude Lafféter et Pak, 2015, page 30 du rapport particulier n° 4 « La taxe sur la valeur ajoutée comme outil de politique économique » (G. Bianquis, I. Salin et R. Mir).
 
 <!-- p. 54 -->
-<!-- entete-page: 44 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Cinq facteurs au moins peuvent expliquer l’impact limité d’une baisse temporaire de TVA : des comportements d’épargne « ricardiens », liés au fait que les agents anticipent que le creusement du déficit public présent entraînera une hausse des impôts pour le financer à l’avenir ; un taux de répercussion sur les prix limité ; la faible élasticité-prix de certains produits ; un effet d’éviction externe, c’est-à-dire la consommation de biens importés qui bénéficient aussi de la mesure ; l’incertitude, particulièrement élevée en période de crise, qui vient affecter la demande.
 
@@ -1348,7 +1298,6 @@ Les règles de territorialité applicables n’excluent pas toute concurrence fi
 Les services financiers « BtoC » sont en effet taxables, sur la base du principe d’origine, dans l’État du prestataire de services. Dès lors, les États peuvent être engagés dans une concurrence fiscale directe portant sur les taux applicables aux services financiers « BtoC » non-exonérés – par exemple les services de conseil financier fournis à des particuliers. Les services financiers « BtoB » sont taxables selon le principe de destination, dans l’État du preneur du service. Dans ce cas, la directive TVA encadre en principe les droits à déduction que l’État du prestataire peut lui accorder sur une telle opération transfrontalière. Ce régime est néanmoins vulnérable à la concurrence fiscale menée par des États tiers, non soumis à la directive, voire par d’autres États de l’UE lorsqu’ils accordent à leurs acteurs financiers des arrangements pratiques destinés à limiter leur rémanence de TVA.
 
 <!-- p. 55 -->
-<!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT 45 -->
 
 Dans le contexte actuel post-Brexit, le régime de TVA du secteur financier pourrait être modernisé. En effet, des réflexions sont en cours au Royaume-Uni sur la réforme des exemptions des services financiers post-Brexit afin de renforcer la compétitivité du secteur, première source d’exportation de services du pays. Dans le cadre du budget pour 2020, le Trésor britannique (HM Treasury) a annoncé une révision du régime des fonds britanniques et une réflexion plus large sur l'avenir de la TVA. Dans ce contexte, compte tenu de la sensibilité à la fiscalité des choix de localisation de filiales étrangères dans la finance35, le régime de TVA du secteur financier pourrait être modernisé selon deux axes : l’actualisation, au niveau européen, du périmètre et des notions du régime d’option (cf. encadré 13) ; une réflexion sur l’usage des règles d’exonération avec droit à déduction à des fins compétitives, qui pourrait être conduite dans le cadre de l’OCDE.
 
@@ -1368,7 +1317,6 @@ Dans le contexte actuel post-Brexit, le régime de TVA du secteur financier pour
 [^35]: 35 Conseil d’analyse économique, 2017, « Brexit : saisir les opportunités et limiter les risques dans la finance ». 36 CPO, 2013, « Les prélèvements obligatoires et les entreprises du secteur financier », p. 128 et s.
 
 <!-- p. 56 -->
-<!-- entete-page: 46 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Recommandation n° 6 : Moderniser le régime de TVA du secteur financier en actualisant le périmètre et les notions du régime d’option et en conduisant une réflexion sur l’usage des règles d’exonération avec droit à déduction à des fins compétitives.
 
@@ -1391,7 +1339,6 @@ Source : CPO.
 En France, le « bouclier tarifaire » a protégé l’ensemble des ménages face à la hausse des prix de l’énergie. Le Gouvernement a, en effet, mis en place des mesures visant à baisser leur prix pour les consommateurs par un « bouclier tarifaire » sur les prix du gaz, de l’électricité et des carburants (cf. encadré 14), et à soutenir le revenu des ménages vulnérables, notamment par un chèque énergie exceptionnel versé à 12 millions de ménages. Au total, le coût net de l’ensemble des mesures exceptionnelles annoncées fin septembre 2022 pour faire face à la hausse des prix de l’énergie s’élève à 22,1 Md€ en 2022 et leur coût prévisionnel à 17,3 Md€ en 2023. D’après les analyses de l’OFCE (E. Heyer et X. Timbeau, 2022), le « bouclier tarifaire » sur les prix de l’énergie permettrait de réduire l’inflation de 2,1 points en 2022 et de 3,6 points en 2023. Au-delà de ces mesures, la question s’est posée, dans le débat public, de l’opportunité d’une baisse de la TVA sur les énergies comme ailleurs en Europe.
 
 <!-- p. 57 -->
-<!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT 47 -->
 
 Encadré 14 : Le « bouclier tarifaire » mis en place en France
 
@@ -1414,7 +1361,6 @@ En effet, une baisse du taux de TVA à 10 % sur le gaz et l’électricité, par
 [^37]: 37 Défini comme les dépenses d’énergie hors carburants rapportées au revenu.
 
 <!-- p. 58 -->
-<!-- entete-page: 48 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 est aussi trois fois plus coûteux qu’une baisse de taux de TVA à 10 % sur le gaz et l’électricité ; mais une baisse au taux de 5,5 % aurait un impact toujours deux fois inférieur au « bouclier tarifaire ».
 
@@ -1443,7 +1389,6 @@ Le chèque énergie « ordinaire »38 protège davantage les ménages modestes q
 [^38]: 38 La simulation présentée dans ce rapport est réalisée sur la base du chèque énergie « ordinaire » versé chaque année à 5,8 millions de ménages modestes, et non du chèque énergie exceptionnel de décembre 2022.
 
 <!-- p. 59 -->
-<!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT 49 -->
 
 Graphique 11 : Bénéfice comparé sur les dépenses énergétiques entre une baisse
 
@@ -1502,7 +1447,6 @@ Source : CGDD, modèle Prometheus. Note de lecture : En 2022, après application
 [^40]: 40 La simulation présentée n’intègre pas le chèque énergie exceptionnel et le chèque bois de décembre 2022, ou encore l’indemnité carburant de 2023, de ce fait les taux d’effort réels diffèrent de ceux présentés.
 
 <!-- p. 60 -->
-<!-- entete-page: 50 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 En conclusion, le chèque énergie permet de réduire davantage le nombre de ménages en situation de précarité énergétique pour un coût pour les finances publiques quatre fois moins élevé qu’une baisse de la TVA de 20 % à 10 % sur le gaz et l’électricité. Cette situation tient au fait qu’à la différence d’une baisse de TVA, qui profite à tous les ménages, il s’agit d’un instrument ciblé. Le chèque énergie est aussi plus vertueux au point de de vue environnemental, dans la mesure où il limite l’aide à un montant de dépenses énergétiques donné.
 
@@ -1517,7 +1461,6 @@ S’il existe un large éventail de politiques publiques pour lutter contre le c
 [^41]: 41 Cf. pour plus de détails sur la TVA face au choc énergétique, rapport particulier n° 5 : C. Grégoire et P-A. Veillon, 2022, « La taxe sur la valeur ajoutée face aux défis socioéconomiques ».
 
 <!-- p. 61 -->
-<!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT 51 -->
 
 La structure de la fiscalité de l’énergie présente des incohérences au regard de cet objectif. La fiscalité des énergies hors TVA (44 Md€ en 2020) est composée à 90 % de l’accise sur l’énergie, subdivisée en cinq fractions regroupant les anciennes « taxes intérieures de consommation ». À cela, s’ajoute la TVA sur les consommations finales d’énergie, qui obéit à un régime dual avec l’application du taux réduit à 5,5 % aux abonnements d’électricité, de gaz et de chaleur et du taux normal de 20 % aux fournitures d’énergie hors abonnement42.
 
@@ -1565,7 +1508,6 @@ Source : CPO, d’après la direction de la législation fiscale (DLF) et le ser
 [^42]: 42 Pour les abonnements d’électricité, le taux réduit ne s’applique que lorsque la puissance souscrite est inférieure ou égale à 36 kilovoltampères. La fourniture de chaleur peut toutefois bénéficier du taux réduit à 5,5 % lorsque le réseau de chaleur utilise plus de 50 % d’énergie renouvelable ou de récupération.
 
 <!-- p. 62 -->
-<!-- entete-page: 52 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Plusieurs scénarios d’évolution de la fiscalité française des énergies pourraient être envisagés en tenant compte des exigences du cadre européen. En cours d’examen au Conseil, la proposition de révision de la directive relative à la taxation des produits énergétiques et de l’électricité vise à renforcer l’harmonisation fiscale entre États membres et à mettre en cohérence la fiscalité énergétique avec la réduction de 55 % des émissions de GES en 2030 (cf. encadré 15). À la date de parution du présent rapport, cette proposition de révision, soumise à la règle de l’unanimité, ne fait toutefois pas l’objet d’un consensus entre les États membres.
 
@@ -1588,7 +1530,6 @@ L’application de ces principes exigerait de la France deux ajustements structu
 Quelle que soit l’issue des négociations européennes, la refonte de la structure des accises et de la TVA au profit d’une taxation à terme défavorable aux combustibles fossiles reste possible en sortie de « bouclier tarifaire » au plan national. Les objectifs de réduction des émissions de GES, de même que le droit européen, en matière d’accises comme de TVA, suggèrent une taxation de l’électricité moindre que celle des produits fossiles.
 
 <!-- p. 63 -->
-<!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT 53 -->
 
 Outre la suppression des taux réduits de TVA sur le bois de chauffage et le gaz en application du droit européen (cf. section II.III.B infra), il pourrait ainsi être étudié un scénario de convergence des tarifs des accises sur l’électricité et le gaz réalisée à budget constant43 dans le cadre de trajectoires qui auraient l’avantage d’offrir de la visibilité aux acteurs44.
 
@@ -1603,7 +1544,6 @@ Dans ce contexte, le recours à la fiscalité de l’énergie dans une logique i
 [^43]: 43 Le tarif commun d’accise sur l’électricité et les combustibles fossiles devrait être fixé à environ 18,5 €/MWh contre 8,45 €/MWh sur le gaz naturel combustible et au moins 20 €/MWh sur l’électricité aujourd’hui (source DLF). 44 De tels alignements conduiraient à (i) un transfert de charge fiscale des ménages se chauffant à l’électricité vers les ménages se chauffant au gaz, au fioul domestique, au GPL et au bois, et (ii) un effet différencié sur les particuliers et les entreprises, l’écart entre les niveaux de taxation de l’électricité et du gaz étant supérieur pour les premiers que pour les secondes. 45 Le maintien d’un soutien fiscal à la chaleur renouvelable pourrait passer par une extension à la chaleur de la taxe incitative relative à l’utilisation d’énergie renouvelable dans le transport (TIRUERT). 46 CPO, M. Clément, A. Godzinski, I. Vincent, 2019, « Les effets économiques de la fiscalité environnementale sur les ménages et les entreprises ».
 
 <!-- p. 64 -->
-<!-- entete-page: 54 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ## III - La TVA est moins efficace que d’autres outils pour relever les défis socio-économiques de long terme
 
@@ -1618,7 +1558,6 @@ Les effets de la TVA doivent toutefois être mis en regard des effets redistribu
 [^47]: 47 S. Georges-Kot, 2015, « Annual and lifetime incidence of the value-added tax in France », documents de travail de l’INSEE. 48 CPO, 2022, M. André, « Les prélèvements obligatoires au regard des enjeux redistributifs ».
 
 <!-- p. 65 -->
-<!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT 55 -->
 
 Constat n° 5 : La TVA est un impôt régressif, au sens où sa part dans le revenu des ménages est plus élevée pour les ménages modestes, qui consomment une part plus grande de leur revenu. Ce constat peut toutefois être nuancé si l’on prend en considération la consommation différée d’une partie de l’épargne et le fait que la TVA finance des dépenses qui, pour certaines, bénéficient davantage aux ménages modestes.
 
@@ -1629,7 +1568,6 @@ Une baisse de la TVA ne constituerait pas une mesure efficace pour soutenir le p
 Au demeurant, même avec une hypothèse de transmission de la baisse de TVA à hauteur de 80 % au consommateur, cette mesure n’aurait qu’un impact limité sur le pouvoir d’achat des plus modestes. D’une part, à coût budgétaire équivalent, une baisse de TVA sur les produits alimentaires, par essence indifférenciée selon le revenu du consommateur, serait moins efficace que le versement d’une prestation monétaire ciblée, pour un coût budgétaire identique (cf. graphique 14). Indépendamment de leur pertinence, les scénarios présentés au graphique 14 attestent du meilleur ciblage des transferts monétaires, de type prime ou chèque, par rapport à une baisse de la TVA – non ciblée sur certaines catégories de ménages.
 
 <!-- p. 66 -->
-<!-- entete-page: 56 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Graphique 14 : Variation du niveau de vie pour plusieurs mesures de soutien au
 
@@ -1660,7 +1598,6 @@ La TVA est aujourd’hui peu utilisée pour poursuivre des objectifs environneme
 Pour autant, il n’existe pas de vision exhaustive de l’impact environnemental des différents taux réduits de TVA. En effet, le rapport sur l’impact environnemental du budget de l’État (ou « budget vert ») ne procède pas à la cotation de l’ensemble des taux réduits de TVA, mais seulement d’une part minime d’entre eux, excluant notamment les mesures non considérées comme des dépenses fiscales (cf. tableau 5). De ce fait, il n’intègre pas d’autres mesures susceptibles d’avoir des effets indirects sur l’environnement, tels que le taux réduit sur les abonnements de gaz, l’exonération sur les trajets aériens à l’étranger et le taux intermédiaire sur les liaisons aériennes domestiques.
 
 <!-- p. 67 -->
-<!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT 57 -->
 
 <!-- tableau id=p067-t103 pages=67 -->
 - **Titre** : Tableau 5 : Taux réduits de TVA évalués dans le « budget vert » 2023
@@ -1701,7 +1638,6 @@ Recommandation n° 9 : Systématiser l’intégration de la dimension environnem
 Au demeurant, le régime dual de TVA applicable à la fourniture d’énergies sera amené à évoluer pour se conformer au cadre juridique européen. En effet, en application de la directive du 5 avril 2022, le taux réduit de 5,5 % sur l’abonnement aux offres de gaz naturel et le bois de chauffage devra être supprimé au plus tard le 1er janvier 2030, ce qui devrait procurer des recettes supplémentaires de l’ordre de 500 M€. Un tel réaménagement devrait être envisagé dans le cadre d’une réforme en profondeur de la fiscalité des énergies (cf. section II.II.C supra).
 
 <!-- p. 68 -->
-<!-- entete-page: 58 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 L’introduction d’une « TVA environnementale » se heurte à des obstacles juridiques et économiques. La proposition de moduler la TVA selon l’impact écologique des biens et services est régulièrement avancée dans le débat public. Or, il apparaît peu pertinent, et difficile en pratique, de généraliser le principe d’une « TVA environnementale », sur le fondement de quatre principaux arguments :
 
@@ -1720,7 +1656,6 @@ Les éléments qui précèdent amènent à considérer que les accises, à condi
 Plus généralement, les exemples de taux réduits visant des objectifs de long terme demeurent rares en Europe, peu d’États s’étant, à ce stade, emparés des nouvelles possibilités de taux réduits ouvertes par la directive du 5 avril 2022 (cf. section I.III.C supra). L’Allemagne a ainsi adopté un taux zéro sur l’installation de panneaux photovoltaïques ainsi qu’un taux réduit à 7 % sur les billets de train. Ces expériences étrangères tendent néanmoins à montrer que l’efficacité de taux réduits ou des taux zéro sur des produits identifiés comme « vertueux » peut être très variable. Elle dépend de l’élasticité-prix de la demande et se heurte aux limites de l’utilisation de la TVA comme instrument de politique économique, exposées à la section I.III.B supra.
 
 <!-- p. 69 -->
-<!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT 59 -->
 
 Face aux enjeux de santé publique, les spécificités de la fiscalité nutritionnelle doivent être préservées. Les contraintes budgétaires tendent à orienter les consommateurs vers des aliments de forte densité énergétique et riches en sel, sucres et graisses, là où ce type d’aliments favorise l’obésité et les maladies chroniques. Dès lors, une baisse du prix relatif des aliments de bonne qualité nutritionnelle permettrait d’améliorer la santé nutritionnelle de la population, en particulier pour les ménages sous budget contraint, comme le recommandent l’OMS et l’OCDE.
 
@@ -1735,7 +1670,6 @@ Plusieurs acteurs, dont la Convention citoyenne pour le Climat, ont proposé l�
 L’impact d’une baisse de TVA sur le volume du trafic ferroviaire est toutefois incertain. En premier lieu, une baisse de la TVA sur les billets de train, même répercutée dans les prix, aurait un effet limité sur la fréquentation des lignes opérant déjà à un niveau proche de leur capacité maximale, comme c’est le cas pour les services de trains à grande vitesse (TGV). En outre, la transmission de la baisse de la TVA dans les prix apparaît difficile à estimer ex ante, et dépend des modalités d’organisation des segments ferroviaires, qui sont réglementés (TER et intercités) ou non (TGV). Au demeurant, l’absence d’évaluation de la baisse de TVA sur les billets de train en Allemagne ne permet pas, à date, de conclure sur son effectivité. Enfin, l’application de taux de TVA distincts aux différents modes de transport compliquerait fortement le traitement fiscal des offres multimodales, dont le développement a été encouragé par la loi du 24 décembre 2019 d’orientation des mobilités (LOM).
 
 <!-- p. 70 -->
-<!-- entete-page: 60 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Face à la hausse des prix des billets de train, des mesures de soutien ciblé apparaissent préférables pour soutenir les usagers les plus modestes et dépendants. Dans le prolongement de la tendance observée dans le secteur ferroviaire en 2022, de nouvelles hausses de prix sont anticipées pour 2023 en raison du renchérissement attendu des consommations d’électricité. Là où une baisse de TVA ne permet pas un soutien ciblé aux ménages les plus affectés par cette hausse, d’autres outils plus ciblés mériteraient d’être étudiés, tels qu’une mesure de type « bouclier tarifaire » ciblée sur les voyageurs les plus dépendants des transports urbains au quotidien et/ou les plus modestes, ou la mise en œuvre de forfaits multimodaux au niveau national – comme c’est le cas en Allemagne, depuis le 1er janvier 2023, avec le Deutschlandticket.
 
@@ -1756,7 +1690,6 @@ L’article L. 541-1-1 du code de l’environnement distingue :
 - la réutilisation, qui désigne « toute opération par laquelle des substances, matières ou produits qui sont devenus des déchets sont utilisés de nouveau ». Elle permet, dès lors, le second usage d’un bien déjà au stade du déchet.
 
 <!-- p. 71 -->
-<!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT 61 -->
 
 Or, une baisse de TVA n’est pas la mesure la mieux adaptée pour surmonter les freins au développement de l’économie circulaire. D’abord, la TVA ne constitue pas une réponse aux freins non-financiers (appropriation, habitudes, professionnalisation, etc.) qui continuent de pénaliser la demande pour le réemploi et la réparation. Ensuite, l’atomisation et les enjeux des acteurs de la réparation et du réemploi suggèrent un besoin d’accompagnement à la structuration des deux secteurs, que ne permet qu’indirectement la TVA (via une éventuelle consolidation des marges des acteurs), ainsi qu’une approche sectorielle et de proximité. Enfin, le degré de transmission au prix d’une baisse de la TVA est incertain, compte tenu de la fragmentation des marchés de la réparation et du réemploi.
 
@@ -1769,7 +1702,6 @@ Plutôt que la modulation du taux de TVA, le recours à des mesures non-fiscales
 [^49]: 49 On peut identifier notamment les équipements médicaux ou à destination des handicapés, les livres, les vêtements et chaussures pour enfants ou encore les bicyclettes. 50 Notamment s’agissant du processus de labélisation des réparateurs éligibles au « bonus réparation », du périmètre du fonds de réemploi et de la mise en œuvre du système de primes et pénalités d’écoconception.
 
 <!-- p. 73 -->
-<!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT 63 -->
 
 # Conclusion
 

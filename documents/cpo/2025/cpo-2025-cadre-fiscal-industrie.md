@@ -24,7 +24,6 @@ errata: []
 ## Septembre 2025
 
 <!-- p. 3 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE -->
 
 FRANÇAISE I
 
@@ -61,7 +60,6 @@ Chaque rapport est réalisé par un ou deux rapporteurs généraux, qui s’appu
 Le rapport général comme les rapports particuliers, sont rendus publics et sont consultables sur le site internet www.ccomptes.fr/CPO. Seul le rapport général engage le CPO.
 
 <!-- p. 5 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE -->
 
 FRANÇAISE III
 
@@ -117,7 +115,6 @@ FRANÇAISE III
 <!-- /tableau -->
 
 <!-- p. 7 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE -->
 
 FRANÇAISE V
 
@@ -167,7 +164,6 @@ VI CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE -->
 
 <!-- tableau id=p009-t190 pages=9 -->
 - **Titre** : FRANÇAISE VII
@@ -225,7 +221,6 @@ Il comprenait, lors de l’adoption de ce rapport :
 -M. Jean-Pierre VIOLA, conseiller maître à la Cour des comptes, en tant que personnalité qualifiée
 
 <!-- p. 11 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE -->
 
 FRANÇAISE IX
 
@@ -286,7 +281,6 @@ Par ailleurs, ont été auditionnés par le Conseil :
 Les rapports particuliers sont des documents de travail n’engageant pas en tant que tels le Conseil des prélèvements obligatoires. Ces rapports particuliers sont consultables sur le site internet www.ccomptes.fr/CPO
 
 <!-- p. 13 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 1 -->
 
 # Sommaire
 
@@ -316,7 +310,6 @@ Les rapports particuliers sont des documents de travail n’engageant pas en tan
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 2 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 <!-- sommaire -->
     - 2.3. Les allègements de cotisations sur les salaires ont des effets variables selon les sous-secteurs et globalement limités sur la compétitivité de l’industrie — p. 77
@@ -343,7 +336,6 @@ Les rapports particuliers sont des documents de travail n’engageant pas en tan
 <!-- /sommaire -->
 
 <!-- p. 15 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 3 -->
 
 <!-- sommaire -->
     - 2.1. Inscrire la stratégie fiscale de réindustrialisation dans un cadre stable et durable — p. 122
@@ -356,7 +348,6 @@ Les rapports particuliers sont des documents de travail n’engageant pas en tan
 <!-- /sommaire -->
 
 <!-- p. 17 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 5 -->
 
 # Synthèse du rapport
 
@@ -371,7 +362,6 @@ Or, le secteur industriel présente des caractéristiques économiques fortes qu
 Pour autant, le secteur industriel n’est pas homogène : l’intensité capitalistique est plus forte dans les sous-secteurs de la chimie, de la pharmacie, de l’automobile ou de la production et de la distribution d’énergie, ce dernier étant le seul à être peu exposé à la concurrence internationale. Les rémunérations sont plus élevées dans la cokéfaction et le raffinage, moins dans l’industrie agro-alimentaire. Dès que cela est possible et pertinent, le rapport précise les particularités notables de tel ou tel sous-secteur, mais usera du terme plus générique de « secteur industriel » dans les principaux enseignements de l’analyse.
 
 <!-- p. 18 -->
-<!-- entete-page: 6 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Ce secteur industriel ainsi défini est affecté par des prélèvements obligatoires nombreux et de natures diverses, qui ne le concernent exclusivement que pour un nombre limité d’entre eux :
 
@@ -394,7 +384,6 @@ La prise de conscience du phénomène de désindustrialisation a été tardive, 
 Ces mesures d’allègements ont consisté à réduire l’écart de fiscalité qui existait pour les entreprises entre la France et ses principaux partenaires commerciaux. Ce rattrapage s’est opéré de manière distincte selon les composantes de la structure des prélèvements obligatoires, prioritairement au travers de la baisse du taux de l’impôt sur les sociétés, des allègements de cotisations sociales et de la baisse de certains impôts de production.
 
 <!-- p. 19 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 7 -->
 
 Le taux statutaire d’imposition sur les bénéfices des sociétés (25,8 %) s’est rapproché de la moyenne des pays de l’OCDE (23,9 %), ce qui constitue, dans un contexte d’internationalisation et d’ouverture économique, un signal fiscal positif susceptible de peser sur les choix de localisation des activités économiques de l’entreprise. Le taux implicite moyen d’imposition des entreprises industrielles avant crédits d’impôts est ainsi passé de 23,2 à 17,5 %, soit une baisse de 5,7 points, contre 3,2 points en moyenne pour l’ensemble des entreprises. Cette évolution a cependant été inversée en loi de finances pour 2025 avec la création pour une année d’une contribution exceptionnelle sur les bénéfices des grandes entreprises.
 
@@ -403,7 +392,6 @@ Les mesures d’allègement de cotisations sociales ont permis de limiter la hau
 La France a enfin consenti un effort de stabilisation, puis de réduction, des impôts sur la production assis sur d’autres assiettes que les salaires, qui s’est concentré sur les impôts fonciers, la cotisation sur la valeur ajoutée des entreprises (CVAE) et, dans une moindre mesure, la contribution sociale de solidarité des sociétés (C3S). Leur niveau reste cependant sensiblement supérieur à celui de nos principaux partenaires européens, Or les entreprises industrielles sont particulièrement pénalisées par les impôts de production pour deux raisons principales. D’une part, leur exposition à la CVAE (25,9 % en 2023), à la C3S (29,6 %) ou à la contribution foncière des entreprises (24,4 %) est supérieure à ce qu’elles représentent dans la valeur ajoutée (14,5 %). D’autre part, certains de ces impôts, la C3S en particulier, ont des « effets de cascade » à chaque transaction, très pénalisants pour les biens complexes et transformés, comme ceux produits par les entreprises du secteur industriel.
 
 <!-- p. 20 -->
-<!-- entete-page: 8 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Pour contribuer à la consolidation du processus de réindustrialisation, l’outil fiscal n’est pas le levier principal : la disponibilité d’un foncier adapté, l’accès aux réseaux de transports, le coût de l’énergie, l’acceptabilité environnementale et sociale, l’adéquation de la main d’œuvre locale à leurs besoins quantitatifs et qualificatifs figurent au nombre des préoccupations centrales des entreprises industrielles.
 
@@ -414,7 +402,6 @@ Au-delà, en raison de leur impact direct sur la compétitivité industrielle, i
 Ces deux dernières mesures seraient conjointement presque neutres pour les finances publiques. En fonction de la répartition de l’incidence de la mesure sur les cotisations entre salariés et entreprises, l’effet favorable sur l’industrie pourrait représenter jusqu’à un milliard d’euros (et plus de quatre milliards sur l’ensemble des entreprises).
 
 <!-- p. 21 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 9 -->
 
 # Synthèse des recommandations
 
@@ -429,12 +416,10 @@ Recommandation n° 1 : Inscrire un cadrage pluriannuel par grandes catégories d
 Recommandation n° 4 : Réduire les effets de distorsion économique des prélèvements fiscaux sur l’industrie en privilégiant une suppression de la C3S sur celle prévue de la contribution sur la valeur ajoutée des entreprises (CVAE).
 
 <!-- p. 22 -->
-<!-- entete-page: 10 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Recommandation n° 5 : Supprimer les dispositifs d’exonération fiscale et sociale sur les heures supplémentaires pour financer la diminution de la C3S. L’effet net des recommandations n° 4 et 5 serait quasiment neutre pour les finances publiques, mais représenterait un effet favorable, aux bornes du secteur industriel, pouvant représenter jusqu’à un milliard d’euros.
 
 <!-- p. 23 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 11 -->
 
 # Introduction
 
@@ -453,7 +438,6 @@ Source : Insee, section « Définitions, méthode et qualité ».
 [^1]: 1 Verley P., La Révolution industrielle, 1997
 
 <!-- p. 24 -->
-<!-- entete-page: 12 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Selon cette définition, l’industrie représente 14,5 % de la valeur ajoutée, 15,5 % de l’emploi salarié privé et 12,1 % de l’emploi salarié total en France en 2023. Elle rassemble 274 212 entreprises, pour un chiffre d’affaires de 1 255 milliards d’euros (Md€), dégageant une valeur ajoutée de 368 Md€ et employant 3,2 millions de salariés2. Il convient néanmoins de noter une porosité croissante entre les deux périmètres du secteur industriel et des services, du fait des mutations récentes de l’industrie, notamment le recours accru à l’externalisation et le développement des services industriels3.
 
@@ -464,7 +448,6 @@ Ces évolutions importantes du périmètre de l’industrie ont pu susciter des 
 [^2]: 2 Insee, Valeur ajoutée par branche, Données annuelles de 1949 à 2023. 3 Crozet M. & Milet E., “Should everybody be in services? The effect of servitization on manufacturing firm performance”, Journal of Economics & Management Strategy, 2017, 26, 4, p. 820-841. 4 « Quel est vraiment le poids de l’industrie en France et en Allemagne ? », paru le 12 juillet 2024 sur le Blog de l’Insee.
 
 <!-- p. 25 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 13 -->
 
 Lorsque cela s’est avéré pertinent, des approches complémentaires ont été mobilisées pour compléter et enrichir la compréhension de certaines réalités économiques du secteur industriel et de ses composantes, en particulier : la mesure de l’exposition internationale des secteurs industriels5 ; l’indicateur des ouvertures nettes de sites industriels6 ; le suivi des dépenses de recherche et développement7.
 
@@ -487,7 +470,6 @@ L’analyse par branche fait toutefois ressortir des différences sensibles au s
 [^5]: 5 La direction régionale Grand-Est de l’Insee définit le degré d’exposition comme la somme du taux d’exportation (qui rapporte la production nationale exportée d’un produit à l’ensemble de la production nationale de ce produit) et du taux de pénétration du marché intérieur (qui rapporte les importations d’un produit sur la consommation nationale de la production sectorielle), dont est retranché leur produit. Insee (2020), « L’internationalisation de l’économie du Grand Est s’intensifie malgré la désindustrialisation », Insee Grand Est. 6 Direction générale des entreprises, « Où en est la réindustrialisation de la France ? », Thémas de la DGE, n° 20, mai 2024. 7 Ce suivi assuré par la sous-direction des systèmes d’information et études statistiques (SIES) du ministère de l’enseignement supérieur et de la recherche s’appuie sur une nomenclature propre par branche de recherche et développement mais dont la correspondance avec le périmètre statistique de la NAF est assurée par une table spécifique.
 
 <!-- p. 26 -->
-<!-- entete-page: 14 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Au regard de ses caractéristiques, le secteur industriel représente un enjeu spécifique qui a conduit le Gouvernement à afficher la réindustrialisation comme l’un des quatre axes prioritaires de son action8. Depuis 2016, on observe une augmentation du nombre d’implantations industrielles que cherche à mesurer le baromètre établi par la direction générale des entreprises. Certaines régions françaises en ont particulièrement bénéficié. L’Île-de-France, l’Auvergne Rhône-Alpes et les Hauts-de-France figurent parmi les territoires les plus dynamiques en termes de création d’usines. Ces régions offrent un environnement favorable aux entreprises grâce à leurs infrastructures développées, leur main-d’œuvre qualifiée, et leur soutien institutionnel.
 
@@ -500,7 +482,6 @@ Les principaux « impôts et droits sur les importations » sont les droits de d
 [^8]: 8 https://www.info.gouv.fr/politiques-prioritaires.
 
 <!-- p. 27 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 15 -->
 
 Les « impôts sur les produits » sont les impôts dus par unité de bien ou de service échangée (notamment, l’accise sur l’énergie). La TVA qui est collectée par étapes par les entreprises mais intégralement supportée en dernier ressort par l’acheteur final est exclue du champ de l’analyse9. Certains autres impôts sur les produits (accise sur l’énergie, par exemple) peuvent également être répercutés par les entreprises industrielles en aval vers leurs clients ou en amont vers leurs fournisseurs. Cette répercussion n’est toutefois pas aussi automatique que dans le cas de la TVA et dépend du pouvoir de marché exercé par ces entreprises, ce qui justifie de les inclure dans le champ de l’analyse.
 
@@ -515,7 +496,6 @@ Au total, selon les estimations du CPO, hors droits de douane, les principaux pr
 [^9]: 9 Le CPO l’a étudiée dans un rapport de février 2023 intitulé « La TVA : une taxe à recentrer sur son objectif de rendement pour les finances publiques ».
 
 <!-- p. 28 -->
-<!-- entete-page: 16 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 <!-- tableau id=p028-t225 pages=28 -->
 - **Titre** : Tableau n° 1 : Estimation du rendement des principaux prélèvements obligatoires pour le secteur industriel en 2023
@@ -548,7 +528,6 @@ Au total, selon les estimations du CPO, hors droits de douane, les principaux pr
 [^10]: 10 De Rocca E. et Jehan A, « Les caractéristiques du secteur industrie et la structure des prélèvements obligatoires sur l’industrie », CPO, septembre 2025
 
 <!-- p. 29 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 17 -->
 
 #### Graphique 1 : Répartition des principaux prélèvements sur l’industrie en 2023 (en %)
 
@@ -559,7 +538,6 @@ Depuis le milieu des années 1970 et pendant près de quarante ans, la France a 
 [^11]: 11 Ibid.
 
 <!-- p. 30 -->
-<!-- entete-page: 18 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Depuis la fin des années 2000, de nombreuses mesures fiscales et sociales ont concerné les entreprises et ont bénéficié à l’industrie (chapitre 2)12.
 
@@ -574,7 +552,6 @@ Le rapport n’analyse pas dans le détail l’accord intervenu le 27 juillet 20
 [^13]: 13 Les États-Unis porteront désormais à 15 %, à compter du 1er août (effectif au 8 août) les droits de douane sur la majorité des exportations européennes. L’UE s’engage à acheter pour 750 milliards de dollars US d’énergie américaine sur trois ans et à investir 600 milliards de dollars supplémentaires aux États-Unis. Certains secteurs, comme la pharmacie et une partie de l’aéronautique, bénéficient d’exemptions temporaires.
 
 <!-- p. 31 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 19 -->
 
 # Chapitre I – Un déclin industriel accentué par des choix fiscaux discontinus
 
@@ -585,7 +562,6 @@ Or le secteur industriel est à la confluence d’enjeux centraux (souveraineté
 En effet, outre la conséquence évidente d’un renchérissement du coût de la production, les prélèvements obligatoires sont susceptibles d’influer sur la structure et la combinaison des facteurs de production ou sur la compétitivité hors prix à travers le signal fiscal donné sur les dépenses de recherche ou de développement. Depuis la fin des années 2000, le rattrapage des écarts liés à la structure nationale des prélèvements obligatoires est réel mais encore partiel, avec un poids relativement plus élevé des prélèvements sur les salaires et les impôts de production et une instabilité de la politique fiscale de nature à pénaliser les décisions d’investissement industriel. Si la tendance à la désindustrialisation est freinée, celle relative à une réindustrialisation reste à confirmer et à consolider.
 
 <!-- p. 32 -->
-<!-- entete-page: 20 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ## 1. Les grandes caractéristiques de l’industrie
 
@@ -600,7 +576,6 @@ L’intensité capitalistique moyenne de l’industrie était de 329 000 €/éq
 [^14]: 14 Site de l’Insee, rubrique « Définitions, méthodes et qualité ».
 
 <!-- p. 33 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 21 -->
 
 #### Graphique 2 : Intensité capitalistique des entreprises en fonction de leur secteur et de leur taille (en milliers d’euros/ETP en 2022)
 
@@ -665,7 +640,6 @@ Corollaire de cette intensité, l’industrie est également fortement endettée
 Plus d’un tiers de la production industrielle a été exportée entre 2019 et 2022, et près de la moitié de la consommation de produits industriels était issue des importations sur la même période (cf. graphique 3).
 
 <!-- p. 34 -->
-<!-- entete-page: 22 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 #### Graphique 3 : Comparaison de l’exposition internationale des secteurs à l’importation et à l’exportation (moyenne 2019-2022)
 
@@ -732,7 +706,6 @@ L’exposition à la concurrence internationale concerne l’ensemble des sous-s
 [^15]: 15 Fermond E. et Lacassagne F.E., « Les prélèvements obligatoires sur la masse salariale de l’industrie », CPO, septembre 2025
 
 <!-- p. 35 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 23 -->
 
 #### Graphique 4 : Exposition internationale moyenne entre 2019 et 2022 des sous-secteurs économiques
 
@@ -745,7 +718,6 @@ Cette exposition internationale peut conduire à accentuer le caractère cycliqu
 [^16]: 16 Ibid.
 
 <!-- p. 36 -->
-<!-- entete-page: 24 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Une caractéristique forte de l’industrie est aussi d’absorber une part importante de consommations intermédiaires. Sur la période 2012-2022, celles-ci représentent en moyenne 77 % du chiffre d’affaires industriel contre 55 % dans les services marchands hors finance, assurance et immobilier (cf. graphique 5).
 
@@ -788,7 +760,6 @@ Source : Fermond et Lacassagne (2025)17, pôle données de la Cour des comptes, 
 [^17]: 17 Ibid.
 
 <!-- p. 37 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 25 -->
 
 En fonction de leur répercussion ou non sur le niveau du salaire net, les prélèvements obligatoires sur les salaires peuvent ainsi avoir une incidence non seulement directe sur le coût du travail, mais aussi indirecte sur le coût des consommations intermédiaires issues de la production nationale, dans la mesure où celui-ci dépend aussi du coût du travail qu’elles incorporent. En revanche, lorsque les consommations intermédiaires de l’industrie sont importées, le cadre socio-fiscal français est neutre.
 
@@ -799,7 +770,6 @@ Les inquiétudes quant à la compétitivité de l’industrie européenne ont mi
 [^18]: 18 Institut des politiques publiques, « Réindustrialisation et prélèvements obligatoires en France », à paraître. 19 M. Draghi, « The future of European competitiveness, 9 septembre 2024 ».
 
 <!-- p. 38 -->
-<!-- entete-page: 26 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Graphique 6 : Répartition de l'écart de prix de l'électricité par rapport
 
@@ -812,7 +782,6 @@ En matière d’électricité, au sein de l’Union européenne, une comparaison
 [^20]: 20 Institut Bruegel, B. McWilliams, G. Sgaravatti, S. Tagliapietra & G. Zachmann, « Europe’s under-the-radar industrial policy : intervention in electricity pricing », 11 janvier 2024.
 
 <!-- p. 39 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 27 -->
 
 ### 1.3. Des rémunérations et une productivité des salariés plus élevées
 
@@ -837,7 +806,6 @@ Le niveau structurellement plus élevé des salaires dans l’industrie s’expl
 [^21]: 21 Fermond E. et Lacassagne F.E., « Les prélèvements obligatoires sur la masse salariale de l’industrie », CPO, septembre 2025
 
 <!-- p. 40 -->
-<!-- entete-page: 28 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 <!-- tableau id=p040-t219 pages=40 -->
 - **Titre** : Tableau n° 3 : Catégorie socio-professionnelle des salariés suivant le secteur de l’entreprise (2023)
@@ -868,7 +836,6 @@ Le niveau structurellement plus élevé des salaires dans l’industrie s’expl
 [^22]: 22 Ibid. 23 Ibid.
 
 <!-- p. 41 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 29 -->
 
 D’un point de vue économique, ce niveau structurellement plus élevé des salaires se fonde sur une productivité horaire du facteur travail supérieure dans l’industrie à celle constatée dans le secteur des services.
 
@@ -881,7 +848,6 @@ Source : De Rocca et Jehan (2025)24, d’après les données de la comptabilité
 [^24]: 24 Op. cit.
 
 <!-- p. 42 -->
-<!-- entete-page: 30 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Malgré des rémunérations élevées, l’industrie est confrontée à des enjeux en termes d’attractivité et de formation qui sont structurants pour l’économie française. En juillet 2022, 67 % des entreprises industrielles déclaraient avoir des difficultés de recrutement, un niveau inégalé depuis 199125. L’agence nationale de la cohésion des territoires (ANCT) a cherché à documenter les raisons des difficultés récurrentes de recrutement26 dans l’industrie. Elle les attribue :
 
@@ -896,7 +862,6 @@ Le soutien public devrait théoriquement faciliter l’accès à la formation po
 [^25]: 25 Insee (2022). En juillet 2022, dans l’industrie manufacturière, les difficultés de recrutement s’accentuent. Informations Rapides N° 187. https://www.insee.fr/fr/statistiques/6478188 26 ANCT (2025), Attractivité des métiers et des compétences industrielles 27 Cf. Dares situation du marché de l’emploi au 1er trimestre 2025 28 M.-C. Lepetit, M. Jarry et al., Revue des dépenses publiques d’apprentissage et de formation professionnelle, IGAS n°2023-123R IGF n°2023-M-112-04. Le CPO n’a pas
 
 <!-- p. 43 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 31 -->
 
 En termes de structure de rémunérations enfin, celle des salariés de l’industrie est assise sur une part relativement plus importante de compléments salariaux que celle d’autres secteurs, à 11 % contre 9,3 % sur l’ensemble29. Ce constat est homogène par sous-secteurs, tous finançant au moins 9,5 % de la rémunération au moyen de ces dispositifs30. Parmi les compléments salariaux, le recours aux heures supplémentaires, pour partie exonérées de cotisations sociales et d’impôt, reste en revanche modéré dans le secteur industriel, soit 2,3 % de la rémunération pour 2,5 %, tous secteurs confondus.
 
@@ -909,12 +874,10 @@ L’intégration du progrès technique joue un rôle essentiel dans l’industri
 examiné ces soutiens essentiellement budgétaires et non fiscaux, dans le cadre de ce rapport. 29 Seul le secteur des activités financières, assurantielles et immobilières rémunère davantage ses salariés par ce canal (12,9 % en moyenne). 30 Les sous-secteurs de l’industrie textile, d’une part, de la cokéfaction et du raffinage, d’autre part, se distinguent par une part de compléments salariaux représentant entre 15 % et 20 % du total des rémunérations. 31 Sous-direction des systèmes d’information et des études statistiques (SIES) du ministère chargé de l’enseignement supérieur et de la recherche, note d’information « L’activité de R&D selon les catégories d’entreprises en 2022 », du 31 mars 2025.
 
 <!-- p. 44 -->
-<!-- entete-page: 32 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 #### Graphique 8 : Les quatre phases de la révolution industrielle
 
 <!-- p. 45 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 33 -->
 
 Définie comme le développement de l’ensemble des champs technologiques et numériques applicables au secteur industriel (« industrie du futur » ou « « industrie 4.0 »), la transition numérique offre des opportunités de gains de compétitivité coût et hors coût. D’une part, la numérisation et l’automatisation de l’ensemble de la chaîne de valeur sont susceptibles d’augmenter les marges des entreprises industrielles par des gains de productivité. D’autre part, l’innovation numérique contribue à la montée en gamme de l’industrie française et devrait favoriser une différenciation par rapport à la concurrence32. La transition numérique serait cependant aussi susceptible de transformer la structure des emplois de l’industrie française, en accentuant la déformation du partage de la valeur, en faveur du capital et au détriment du travail33. Contrairement aux précédentes vagues d’informatisation, l’intelligence artificielle exposerait désormais les emplois des travailleurs les plus qualifiés34. Les conséquences de cette révolution technologique sont cependant difficiles à cerner.
 
@@ -923,7 +886,6 @@ Ses effets sur l’emploi et la productivité font encore très largement débat
 [^32]: 32 Le rapport de France Stratégie sur les politiques industrielles en France (2020) met en avant l’absence de montée en gamme de l’industrie française, notamment en comparaison de l’Allemagne, comme un des facteurs de sa perte de compétitivité. 33 Eloundou, T., Manning, S., Mishkin, P., and Rock, D., ‘GPTs are GPTs: An Early Look at the Labor Market Impact Potential of Large Language Models’, Working Paper, 2023 34 Voir rapport Draghi sur la compétitivité de l’Europe et l’étude du Fonds monétaire international Brollo et al., 2024. “Broadening the Gains from Generative AI: The Role of Fiscal Policies.” IMF Staff Discussion Note SDN2024/002, International Monetary Fund, Washington, DC. 35 Cf. Emploi et IA générative : panorama des travaux économiques existants | Unédic.org
 
 <!-- p. 46 -->
-<!-- entete-page: 34 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 <!-- tableau id=p046-t225 pages=46-47 -->
 - **Titre** : Tableau n° 5 : Méthodologie des travaux et ordres de grandeur des emplois exposés à l'intelligence artificielle générative (IAG)
@@ -941,17 +903,14 @@ Ses effets sur l’emploi et la productivité font encore très largement débat
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 35 -->
 
 <!-- p. 48 -->
-<!-- entete-page: 36 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Source : Acemoglu (2024), « The simple macroeconomics of AI » ; Aghion & al. (2024), « IA : Notre ambition pour la France », Commission de l’intelligence artificielle ; Hatzius & al. (2023), « The potentially large effects of artificial intelligence on economic growth » ; Gmyrek & al. (2023), « Generative AI and jobs: A global analysis of potential effects on job quantity and quality », Working paper 96 du BIT ; Cazzaniga & al. (2024) « Gen-AI: Artificial intelligence and the future of work », rapport du FMI SDN/2024/001 ; Hazan & al. (2024), « A new future of work: The race to deploy AI and raise skills in Europe and beyond. », McKinsey ; Brynjolfsson, Chandar, Chen (2025), “Canaries in the coal mine ? Six facts about the recent employment effects of artificial intelligence » ; Roland Berger (2023), « L’impact de l’IA générative sur l’emploi en France » ; Unédic.
 
 La transition numérique des entreprises industrielles peut être ralentie par des défaillances potentielles de marché, au nombre desquelles l’insuffisance des infrastructures et des compétences numériques, des investissements privés notamment dans les petites et moyennes entreprises, de cybersécurité, ce qui est de nature à justifier un accompagnement et un soutien publics (y compris fiscal). Or, les entreprises françaises sont en retard dans leur transformation numérique par rapport à leurs homologues européennes (cf. graphique 9).
 
 <!-- p. 49 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 37 -->
 
 #### Graphique 9 : Comparaison de la numérisation des entreprises françaises en 2024
 
@@ -1062,7 +1021,6 @@ Le sondage réalisé par le groupe Deloitte à l’automne 202437 auprès de plu
 [^36]: 36 Canet A. et Huin-Morales B., « Industrie et transitions numérique et environnementale », CPO, septembre 2025. 37 Cf. Confiance dans l’IA générative : les Européens optimistes mais prudents｜ Deloitte France
 
 <!-- p. 50 -->
-<!-- entete-page: 38 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Selon le rapport de la Commission de l’intelligence artificielle remis au président de la République en mars 202438, plusieurs études montrent néanmoins déjà des effets positifs de l’IA sur la productivité avec par exemple une réduction des tâches fastidieuses ou une diminution du risque d’erreur. De façon plus générale, « les gains générés par l’IA augmenteraient significativement le taux de croissance de la France » et « de tels gains de productivité pendant dix ans conduiraient à une hausse du PIB comprise dans une fourchette allant de 250 milliards d’euros à 420 milliards d’euros en 2034 ».
 
@@ -1073,7 +1031,6 @@ Les activités industrielles sont réparties sur l’ensemble du territoire avec
 [^38]: 38 Cf. Un rapport pour saisir les opportunités de l’intelligence artificielle | info.gouv.fr
 
 <!-- p. 51 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 39 -->
 
 #### Tableau n° 6 : Part des emplois dans des établissements industriels sur le total des emplois selon le type de commune, en 2012 et en 2022
 
@@ -1084,7 +1041,6 @@ La répartition des entreprises industrielles sur le territoire national obéit 
 [^39]: 39 Malgouyres C., « The impact of Chinese import competition on the local structure of employment and wages: evidence from France », septembre 2016.
 
 <!-- p. 52 -->
-<!-- entete-page: 40 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ## 2. Une prise de conscience tardive du phénomène de désindustrialisation
 
@@ -1107,7 +1063,6 @@ Le phénomène de désindustrialisation est perceptible à travers plusieurs ind
 En un demi-siècle, entre 1973 et 2023, la part de la valeur ajoutée de l’industrie dans le produit intérieur brut de la France est passé de 25% à 15% en France, avec un rebond en 2022 et 2023 (cf. graphique 10 : 10). Ce rebond récent s’explique toutefois en grande partie par la crise des prix de l’énergie, qui a conduit à une forte hausse de la valeur ajoutée du secteur de la production d’énergie.
 
 <!-- p. 53 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 41 -->
 
 #### Graphique 10 : Évolution de la part de l’industrie dans le PIB en France de 1973 à 2024
 
@@ -1147,7 +1102,6 @@ La désindustrialisation ne frappe pas de la même manière l’ensemble des ter
 [^40]: 40 Op. cit. 41 Cf. Rapport de la Cour des Comptes, « Le programme Territoires d’industrie 2018-2023 », novembre 2024
 
 <!-- p. 54 -->
-<!-- entete-page: 42 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Graphique 11 : Proportion d’emplois industriels relative à la moyenne
 
@@ -1158,14 +1112,12 @@ Source : Cour des comptes d’après les données de l’Urssaf, novembre 2024.
 Elle concerne en revanche tous les sous-secteurs de l’industrie (cf. graphique n° 12).
 
 <!-- p. 55 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 43 -->
 
 #### Graphique 12 : Part des sous-secteurs de l’industrie dans la valeur ajoutée brute nationale de 1973 à 2023 (en % du PIB)
 
 Source : CPO (données : Insee).
 
 <!-- p. 56 -->
-<!-- entete-page: 44 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Sur la période 1973-2024, l’emploi industriel est passé de 5,0 millions d’équivalents temps plein (ETP) à 2,8 millions d’ETP, soit une baisse de 43 % sur la période. Le chiffre de l’emploi pour 2024 fait cependant ressortir une inflexion récente après un point bas constaté en 2017 (cf. graphique n°13).
 
@@ -1196,7 +1148,6 @@ Source : De Rocca et Jehan (2025)42, d’après les données de la comptabilité
 [^42]: 42 Op. cit.
 
 <!-- p. 57 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 45 -->
 
 Un troisième aspect permettant de qualifier la désindustrialisation française est l’évolution de sa balance des biens par rapport à celle de ses principaux concurrents européens et internationaux (cf. graphique 14 : ). Alors que la balance des biens de la France était excédentaire dans les années 1990, elle est devenue déficitaire à partir de 2000. Cette dégradation de la balance des biens résulte d’une perte de parts de marché pour la France, qui représentait 2,6 % des exportations mondiales en 2024 contre 3 % en 2019, 3,9 % en 2014 et 5,1 % en 2000. Dans le même temps, la Chine est passée de 3,9 % des exportations mondiales en 2000 à 14,6 % en 2024 pendant que l’Allemagne limitait ses pertes de parts de marché à 1,7 point (8,6 % à 6,9 %) et les États-Unis revenaient de 12,1 % à 8,5 %, soit une baisse de 3,6 points.
 
@@ -1229,14 +1180,12 @@ Royaume-Uni
 Source : Organisation mondiale du commerce (OMC) et Insee Lecture : en 2024, le montant des exportations de marchandises de la France représente 2,6 % des exportations mondiales.
 
 <!-- p. 58 -->
-<!-- entete-page: 46 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Cette perte de compétitivité peut être expliquée essentiellement par une dégradation de la compétitivité hors-prix. Elle est le résultat de plusieurs ruptures. Dans les années 2000, l’érosion des parts de marché des entreprises françaises a été favorisée par la montée en puissance des pays émergents, mais aussi par une part moindre de la France dans les exportations au sein de l’Union européenne. Comme la Cour des comptes le relève dans son rapport de 2024 sur les politiques industrielles, les crises de 2008-2009 et la crise sanitaire de 2020 ont eu un impact durable sur l’industrie française, qui a tardé à retrouver son niveau d’exportation d’avant crise. Ce troisième facteur est particulièrement marqué dans certains sous-secteurs de l’industrie, notamment l’automobile.
 
 Un quatrième élément de diagnostic qui tend à accréditer la prise de conscience de la nécessité d’un renouvellement de l’appareil industriel est l’évolution du taux d’investissement dans l’industrie. Alors qu’il qui stagnait aux alentours de 20% jusqu’au milieu des années 2000, il se maintient au-dessus de 25 % depuis 2007 et a même dépassé 30 % en 2022 à la suite du rattrapage de la crise Covid19. Cette bonne tenue de l’investissement industriel s’inscrit dans un contexte de légère progression de la rentabilité opérationnelle de l’industrie sur longue période en France (37% entre 1979 et 2006 ; 40% depuis 2013 et même au-delà de 45 % sur les deux dernières années).
 
 <!-- p. 59 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 47 -->
 
 #### Graphique 15 : Évolution de la rentabilité opérationnelle et du taux d’investissement de l’industrie française entre 1979 et 2024
 
@@ -1247,7 +1196,6 @@ L’indicateur de « démographie » industrielle, qui rapproche les données re
 [^43]: 43 Op. cit. 44 La base de créations des entreprises industrielles, tenue par l’Insee et alimentée par le répertoire Sirene (système national d’identification et du répertoire des entreprises et de leurs établissements), est précise et exhaustive. Celle des défaillances est tenue par la Banque de France, sur la base des informations collectées auprès des greffes des tribunaux de commerce et des tribunaux judiciaires compétents en matière commerciale. La défaillance est qualifiée par l’ouverture d’une procédure collective donnant lieu au dépôt d’une déclaration de cessation de paiement (soit les redressements
 
 <!-- p. 60 -->
-<!-- entete-page: 48 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 #### Graphique 16 : Créations et défaillances d’entreprises dans l’industrie (2006-2024)
 
@@ -1258,7 +1206,6 @@ La dynamique industrielle s’est stabilisée, sans que se dégage cependant une
 et liquidations judiciaires). Or, toutes les procédures de redressement et de liquidation judiciaires ne sont pas nécessairement suivies d’une défaillance de l’entreprise et certaines défaillances peuvent intervenir sans ouverture d’une procédure judiciaire. La base n’est donc pas aussi exhaustive que la base Sirene. L’Insee et la Banque de France travaillent conjointement à des modalités de rapprochement des données. 45 Cf. Tableau de bord de France Industrie, Rexecode, juillet 2025.
 
 <!-- p. 61 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 49 -->
 
 ### 2.2. Une tendance plus marquée en France qu’en Europe
 
@@ -1273,7 +1220,6 @@ Source : Cour des comptes (2024), d’après des données Eurostat.
 [^46]: 46 Insee, Pourquoi depuis deux ans la production industrielle résiste-t-elle en France et en Espagne alors qu’elle décroche en Allemagne et en Italie ?- mars 2025
 
 <!-- p. 62 -->
-<!-- entete-page: 50 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Dans une étude de 201747, la Banque de France a proposé une évaluation des causes de la désindustrialisation française. Elle identifie six facteurs explicatifs.
 
@@ -1288,7 +1234,6 @@ Dans une étude de 201747, la Banque de France a proposé une évaluation des ca
 [^47]: 47 Kalantzis Y. & Thubin C., « Les causes de la désindustrialisation en France », Bloc-notes Éco de la Banque de France, 13 novembre 2017. 48 « Quel est vraiment le poids de l’industrie en France et en Allemagne ? », paru le 12 juillet 2024 sur le Blog de l’Insee.
 
 <!-- p. 63 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 51 -->
 
 − une concentration des excédents commerciaux de la France sur les secteurs de la fabrication de matériels de transports et des industries agroalimentaires (cf. graphique 18), secteurs dont la demande mondiale évolue moins rapidement que d’autres sous-secteurs (fabrication d’équipements électriques, électroniques, informatiques et de machines) ;
 
@@ -1301,7 +1246,6 @@ Source : De Rocca et Jehan (2025)49, d’après les comptes nationaux de l’Ins
 [^49]: 49 Op. cit. 50 Cf. notamment « Les multinationales françaises, fer de lance du commerce extérieur français, mais aussi de sa dégradation », La lettre du Cepii, n°427, mai 2022 et « Les stratégies internationales des entreprises françaises », Trésor-Éco, n°267, sept. 2020
 
 <!-- p. 64 -->
-<!-- entete-page: 52 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 − une orientation plus forte de l’investissement vers les services (activités immobilières, commerce et transport),  au détriment de l’industrie ; − une propension plus marquée de l’épargne nationale à s’orienter vers des investissements à l’extérieur.
 
@@ -1318,7 +1262,6 @@ En deuxième lieu, les prélèvements obligatoires qui pèsent sur la production
 En troisième lieu, les prélèvements obligatoires peuvent influer sur la compétitivité hors prix en encourageant ou en décourageant certaines dépenses, en particulier les dépenses d’innovation. C’est notamment le cas de certaines dépenses fiscales, comme le crédit d’impôt recherche (CIR).
 
 <!-- p. 65 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 53 -->
 
 ### 3.1 Un rattrapage encore partiel par rapport au niveau de prélèvement de nos partenaires
 
@@ -1333,7 +1276,6 @@ En effet, sur la période 2017-2022, l’écart du poids des prélèvements obli
 [^51]: 51 Pour les comparaisons internationales du présent rapport, les prélèvements obligatoires sur l’industrie correspondent aux cotisations sociales effectives, aux impôts sur le revenu (notamment l’impôt sur les sociétés), et aux impôts sur la production (impôts sur la masse salariale et autres impôts de production). Les impôts sur les produits (inclus dans le tableau n°1) et les droits de douane ne sont pas pris en compte.
 
 <!-- p. 66 -->
-<!-- entete-page: 54 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 #### Graphique 19 : Évolution de l’écart du niveau des prélèvements obligatoires avec la France entre 2017 et 2022 (en points de valeur ajoutée brute)
 
@@ -1346,7 +1288,6 @@ Le rattrapage partiel de la France s’est opéré de manière distincte selon l
 [^52]: 52 Fleurance P. et Galokho O., Comparaison internationale des prélèvements obligatoires portant sur le secteur industriel, CPO, 2025
 
 <!-- p. 67 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 55 -->
 
 Même s’il demeure supérieur, le taux statutaire d’imposition des bénéfices sur les sociétés (25,8 %)53 s’est rapproché de la moyenne des pays de l’OCDE (23,9 %) et il est désormais inférieur aux taux néerlandais, canadien, coréen, italien, japonais et allemand (cf. graphique 20), ce qui est positif dans un contexte d’internationalisation croissante et d’ouverture économique, dans lequel les modalités d’imposition des bénéfices peuvent influencer les choix de localisation des activités.
 
@@ -1361,7 +1302,6 @@ Le coût du travail demeure plus élevé en France, mais les baisses de cotisati
 [^53]: 53 Taux général de 25 % auquel s’ajoute la contribution sociale sur l’IS pour 0,8% de (3,3 % du montant de l’IS dû). 54 Op. cit.
 
 <!-- p. 68 -->
-<!-- entete-page: 56 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 #### Graphique 21: Part des coûts non salariaux dans le coût du travail dans l’industrie manufacturière en 2023 (en %)
 
@@ -1372,7 +1312,6 @@ Les mesures d’allègements des cotisations sociales ont néanmoins permis de m
 [^55]: 55 Ibid.
 
 <!-- p. 69 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 57 -->
 
 #### Graphique 22: Évolution des cotisations sociales employeurs (en % de VA brute)
 
@@ -1383,7 +1322,6 @@ Sur la même période (2012-2024), la progression des coûts salariaux unitaires
 [^56]: 56 Ibid. 57 Le coût salarial nominal unitaire (CSU) est le ratio entre le coût de la main-d'œuvre (rémunérations à prix courants par salarié) et la productivité de la main-d'œuvre (PIB en volume ramené à l’emploi total).
 
 <!-- p. 70 -->
-<!-- entete-page: 58 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 #### Graphique 23 : Évolution des CSU nominaux dans l’industrie manufacturière (base 2012 = 100)
 
@@ -1394,7 +1332,6 @@ Depuis 2017, la France a également consenti un effort de stabilisation, puis de
 [^58]: 58 Op. cit.
 
 <!-- p. 71 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 59 -->
 
 #### Graphique 24 : Évolution des impôts sur la production (hors impôts sur les salaires) dans l’industrie manufacturière 2012-2023 (en % de la VA brute)
 
@@ -1407,7 +1344,6 @@ En parallèle, les impôts sur la production sont demeurés relativement stables
 [^59]: 59 National Tax List pour l’Allemagne. 60 National Tax List pour la Pologne - Opłaty za uprawnienia do emisji gazów cieplarnianych (« frais pour les quotas d’émission des gaz à effet de serre »).
 
 <!-- p. 72 -->
-<!-- entete-page: 60 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 L’écart entre la France et l’Italie s’est d’abord creusé, compte tenu de réformes visant à alléger l’IRAP61, le principal impôt de production italien. Après l’introduction en 2011 de mécanismes de déductibilité des coûts salariaux, la part salariale de l’IRAP a été supprimée par la loi de finances pour 2015. Néanmoins, cette tendance s’est inversée et l’IRAP a progressé fortement depuis 2016 (+35 % entre 2016 et 2022).
 
@@ -1420,7 +1356,6 @@ L’incertitude des orientations de politique économique tend globalement à s�
 [^61]: 61 Imposta Regionale sulla Attività Produttive. 62 Lachaux A., Lallement. R (2020), Les facteurs de localisation des investissements directs étranger en Europe, France stratégie 63 Pour la méthodologie, cf. Baker S., Bloom N. et Davis S. (2015), Measuring economic policy uncertainty, NBER Working paper n° 21 863 – mars 2016.
 
 <!-- p. 73 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 61 -->
 
 #### Graphique 25 : Indice d’incertitude de la politique économique dans les principaux pays européens (2005-2024)
 
@@ -1433,7 +1368,6 @@ La France se caractérise notamment par une plus forte instabilité du taux stat
 [^64]: 64 Fouquet O., « Améliorer la sécurité juridique des relations entre l’administration fiscale et les contribuables : une nouvelle approche, rapport au ministre du Budget, des comptes publics et de la fonction publique », juin 2008, p.8.
 
 <!-- p. 74 -->
-<!-- entete-page: 62 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Graphique 26 : Évolution du taux nominal d’impôt sur les sociétés
 
@@ -1450,7 +1384,6 @@ S’agissant des impôts de production, des baisses importantes ont été consen
 Au total, malgré une forte mobilisation de l’outil fiscal depuis la fin des années 2000 pour soutenir la réindustrialisation, l’absence de financement des baisses d’impôts réalisées et la difficulté à mettre en œuvre l’ensemble des annonces faites peuvent conduire les entreprises, notamment industrielles, à une attitude de prudence en ne prenant pas pleinement en compte ces évolutions favorables du cadre fiscal dans leurs anticipations et leurs décisions d’investissement à moyen terme.
 
 <!-- p. 75 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 63 -->
 
 # Chapitre II – Une singularité dommageable de la fiscalité sur la production
 
@@ -1459,7 +1392,6 @@ La fiscalité des entreprises industrielles ne peut être spécifique tant en ra
 En revanche, les entreprises industrielles sont fiscalement plus pénalisées par les impôts de production (contribution sociale de solidarité sur les sociétés ou contribution sur la valeur ajoutée des entreprises, en particulier), dont elles représentent environ le quart du produit perçu, et qui créent des distorsions dans la chaîne de production. Le report des perspectives d’allègements supplémentaires, voire de suppression, de certains de ces impôts nuit à la lisibilité du cadre fiscal et complique les processus de décision d’investissement des entreprises qui s’inscrivent dans un horizon de temps long, a fortiori dans un environnement international incertain en termes d’évolution des mesures protectionnistes, de prix des énergies ou de mesures de transition environnementale.
 
 <!-- p. 76 -->
-<!-- entete-page: 64 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ## 1. L’imposition des profits des entreprises revient dans la moyenne internationale
 
@@ -1493,7 +1425,6 @@ L’impôt sur les sociétés (IS) est le premier impôt direct et le second pr�
 [^65]: 65 Après les cotisations sociales.
 
 <!-- p. 77 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 65 -->
 
 L’IS frappe l’ensemble des bénéfices ou revenus réalisés par les entreprises66. Compte tenu de son assiette, il présente moins d’effets de distorsion que des impositions qui frappent des composantes situées plus en amont dans la chaîne de production.
 
@@ -1504,7 +1435,6 @@ Pour cette raison, le taux nominal normal de l’IS a été progressivement rame
 [^66]: 66 Code général des impôts, article 206. 67 Pour chaque catégorie de transaction contrôlée, l'entreprise doit indiquer la méthode de détermination des prix de transfert la plus adaptée et les raisons pour lesquelles cette méthode a été retenue. Cette présentation est effectuée sous la forme d’un tableau avec, en lignes, les catégories de transactions et, en colonnes, l’indication, d’une part, de la ou des méthodes des prix de transfert appliquées, d’autre part, des raisons qui ont conduit au choix de ces méthodes. Ce tableau peut être complété par des précisions littérales. 68 Si les choix de localisation entre États sont pondérés par plusieurs critères (poids des prélèvements obligatoires ou des contraintes administratives, qualité de la main d’œuvre, des infrastructures, etc.), le taux de l’IS est un facteur d’attractivité. 69 CPO, « Adapter l’impôt sur les sociétés à une économie ouverte », décembre 2016.
 
 <!-- p. 78 -->
-<!-- entete-page: 66 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 #### Graphique 27 : Distribution internationale des taux nominaux d’impôt sur les sociétés par décennie de 1980 et 2024 (en %)
 
@@ -1515,7 +1445,6 @@ Ce mouvement généralisé de baisse de l’IS souligne un enjeu de mimétisme, 
 [^70]: 70 Op. cit. 71 Madiès T., La concurrence fiscale internationale, La Découverte, 2020.
 
 <!-- p. 79 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 67 -->
 
 #### Encadré 2 : Plan d’action contre l’érosion des bases fiscales de l’OCDE et « pilier 2 »
 
@@ -1530,7 +1459,6 @@ Elles ont en revanche plus bénéficié que les autres entreprises de la baisse 
 La notion de taux implicite, soit le ratio entre les recettes d’impôt sur les sociétés et l’excédent brut d’exploitation, qui constitue l’assiette économique de cet impôt, permet de mesurer cette baisse.
 
 <!-- p. 80 -->
-<!-- entete-page: 68 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Entre 2016 et 2022, selon un document de travail réalisé par des collaborateurs de la DGFiP et de l’Insee à la demande du CPO et publié quelques jours avant le présent rapport72, le taux implicite moyen des entreprises industrielles avant crédits d’impôt est passé de 23,2 à 17,5% (cf. graphique 28), soit une baisse de 5,7 points, tandis que celui de l’ensemble des entreprises ne se contractait que de 3,2 points, passant de 20,7 à 17,5 %.
 
@@ -1541,7 +1469,6 @@ Dans un contexte de nécessaire maîtrise des finances publiques en France, la l
 [^72]: 72 O. Arnal (DGFiP), Ugo di Nallo, J.-P. Martin (Insee), La réforme du taux statutaire de l’impôt sur les sociétés, septembre 2025- La réforme du taux statutaire de l’Impôt sur les Sociétés - Documents de travail - 2025-18 | Insee
 
 <!-- p. 81 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 69 -->
 
 Limitée dans sa durée, cette contribution est due par les entreprises dont le chiffre d’affaires réalisé en France est supérieur ou égal à 1 Md€. Elle est assise sur la moyenne de l’IS constatée au cours de l’exercice pour lequel la contribution est due et de l’exercice qui précède. Il est majoré :
 
@@ -1560,7 +1487,6 @@ En 2023, le coût horaire du travail en France était supérieur de 20% à la mo
 [^73]: 73 Insee, Dares, Salaires et coût du travail en Europe, juillet 2024.
 
 <!-- p. 82 -->
-<!-- entete-page: 70 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 <!-- tableau id=p082-t212 pages=82 -->
 - **Titre** : Tableau n° 8 : Coût horaire du travail (en €, 2023)
@@ -1588,7 +1514,6 @@ En 2023, les prélèvements obligatoires acquittés par les employeurs sur la ma
 [^74]: 74 Hors contributions sociales assises sur les revenus : CSG, CRDS..
 
 <!-- p. 83 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 71 -->
 
 2,1 Md€ pour la contribution à la formation professionnelle, 1,8 Md€ pour le forfait social et 1,5 Md€ pour le versement mobilité.
 
@@ -1607,7 +1532,6 @@ Dans une logique de soutien à l’emploi, les prélèvements sur la masse salar
 [^76]: 76 Contrairement aux cotisations sociales dont les montants ont en moyenne baissé en raison des allègements généraux, la part des impôts sur les salaires et la main d’œuvre dans le PIB a augmenté de manière significative durant les dernières années, passant de 1 % du PIB en 1995 à 1,9 % en 2023. La plupart d’entre eux, à l’image du versement mobilité, versé par les entreprises aux autorités organisatrices de transports, n’a pas d’équivalent au niveau européen.
 
 <!-- p. 84 -->
-<!-- entete-page: 72 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 #### Graphique 29: Chronique des taux de cotisations et allègements au niveau du SMIC depuis 1980
 
@@ -1620,7 +1544,6 @@ En 2019, la prime exceptionnelle de pouvoir d'achat (PEPA) a été introduite, p
 [^77]: 77 Op. cit. 78 Loi n° 2018-1213 du 24 décembre 2018, portant mesures d'urgence économiques et sociales
 
 <!-- p. 85 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 73 -->
 
 La loi n° 2019-486 du 22 mai 2019 relative à la croissance et la transformation des entreprises dite PACTE a introduit des mesures pour réduire le coût du travail pour les entreprises en croissance, en relevant les seuils pour certaines impositions (FNAL) et en modifiant les règles de franchissement des seuils d'effectif en les moyennisant.
 
@@ -1635,7 +1558,6 @@ La loi de financement de la sécurité sociale pour 202581 va plus loin en réfo
 [^79]: 79 Décret n° 2021-848 du 29 juin 2021 relatif à l'expérimentation d'un dispositif de modulation des contributions d'assurance chômage 80 Le taux de séparation est le ratio entre le nombre de fins de contrats de travail ou de missions d'intérim suivies par une inscription de l'ancien salarié ou intérimaire dans les 3 mois à France Travail et l'effectif moyen annuel de l'entreprise. Source : service public. 81 Loi de financement de la sécurité sociale pour 2025, article 18.
 
 <!-- p. 86 -->
-<!-- entete-page: 74 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 #### Encadré 3 : Rapport Bozio-Wasmer
 
@@ -1646,7 +1568,6 @@ Source : CPO.
 Les dispositifs d’allègement sont fusionnés en une réduction générale dégressive qui cesse de s’appliquer à un plafond de rémunération, fixé par décret. Pour 2025, la LFSS fixe le point de sortie du bandeau maladie à 2,25 Smic (contre 2,5 SMIC précédemment) et celui du bandeau famille à 3,3 Smic contre 3,5 SMIC précédemment (cf. graphique 30). En 2026, les bandeaux maladie et famille seront supprimés, et un dispositif de réduction dégressive unique sera mis en place (dégressivité convexe de 1 SMIC à 3 SMIC contre 3,3 aujourd’hui), avec la possibilité d’ajuster par la voie réglementaire le coefficient des exonérations.
 
 <!-- p. 87 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 75 -->
 
 #### Graphique 30: Barème des allègements généraux de cotisations
 
@@ -1711,7 +1632,6 @@ En l’absence de dispositif spécifique, le secteur industriel bénéficie des 
 [^82]: 82 Op. cit.
 
 <!-- p. 88 -->
-<!-- entete-page: 76 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ### 2.2. L’exposition du secteur industriel aux allègements sur les heures supplémentaires est similaire à celle des autres secteurs
 
@@ -1782,7 +1702,6 @@ Autres Prime partage de la valeur Heures supplémentaires Santé, prévoyance et
 Source : Fermond et Lacassagne (2025). Champ : hors participation au paiement d’une complémentaire santé
 
 <!-- p. 89 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 77 -->
 
 Cette part importante de compléments salariaux, supérieure de plus de 1,5 point de pourcentage à la moyenne, est fortement tirée à la hausse par la participation et l’intéressement (respectivement 2,1 % et 2,3 % des rémunérations dans l’industrie contre 1,2 % et 1,3 % en moyenne pour l’ensemble des salariés). Seuls les secteurs de la finance, des assurances et de l’immobilier rémunèrent davantage leurs salariés par ce canal.
 
@@ -1795,7 +1714,6 @@ Le coût du travail reste élevé en France, mais le levier de l’allègement d
 [^83]: 83 Cf. annexe pour les modalités de cette estimation. 84 Bach C. Fize E., Guillouizouic A., de Lachapelle L., Malgouyres C, Paya R. (2025), « Réindustrialisation et prélèvements obligatoires en France », IPP 85 Carbonnier C., Malgouyres C., Py L., Urvoy C. (2022) « Who benefits from tax incentives? The heterogeneous wage incidence of a tax credit. » Journal of Public Economics, 206, 10457
 
 <!-- p. 90 -->
-<!-- entete-page: 78 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Des disparités existent néanmoins entre sous-secteurs industriels, tant en ce qui concerne leur exposition aux coûts salariaux nationaux que le pouvoir de négociation des salariés des branches (cf. graphique 32). Une étude de l’IPP réalisée pour le compte du CPO montre que l’exposition aux coûts salariaux nationaux varie du simple (environ 10 %) au triple (autour de 30 %) entre le raffinage d’une part, les industries alimentaires, textiles ou métallurgiques d’autre part.
 
@@ -1804,7 +1722,6 @@ Des disparités existent néanmoins entre sous-secteurs industriels, tant en ce 
 Source : Institut des politiques publiques, Réindustrialisation et prélèvements obligatoires en France,  septembre 2025.
 
 <!-- p. 91 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 79 -->
 
 Les niveaux de rémunérations et le pouvoir de négociation des salariés sont également variables. Le salaire mensuel par tête est sensiblement plus réduit dans l’industrie agro-alimentaire (2 529 € en 2023) que dans la production (5 217 €) ou la distribution d’énergie (4 723 €)86.
 
@@ -1819,7 +1736,6 @@ Dans cette partie, seront présentés les effets sur l’industrie des taxes fon
 [^86]: 86 Urssaf Caisse nationale, Stat’ur bilan, octobre 2024, n° 387. 87 Cahuc P., Carcillo S., (2012), La défiscalisation des heures supplémentaires : les enseignements de l’expérience française, IPP 88 Cottet S. (2023), Les entreprises face à la demande de travail et au coût du travail : Impact des réformes de cotisations employeur en France, Chapter II : The Effects of Taxing Overtime Hours: Quasi-Experimental Evidence from France, EHESS
 
 <!-- p. 92 -->
-<!-- entete-page: 80 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ### 3.1. Les impôts de production ont donné lieu à plusieurs allègements depuis une quinzaine d’années pour en réduire les effets distorsifs
 
@@ -1838,7 +1754,6 @@ Depuis 2010, les impôts de production ont fait l’objet de vagues de réforme 
 [^89]: 89 Martin P. & Trannoy A., « Les impôts sur (ou contre) la production », Les notes du CAE, n° 53, juin 2019. 90 Initialement conçue pour taxer tous les facteurs de production ainsi que le bénéfice, la taxe professionnelle est devenue progressivement distorsive, par la voie d’allègements dont la répartition sur l’assiette n’a pas été homogène. En 2003, la composante salariale a été exclue, laissant trois bases d’imposition (recettes, valeur locative foncière, valeur locative des équipements et biens immobiliers, se cumulant selon une combinatoire complexe avec des effets de seuil et des exemptions (matériels récemment acquis, par exemple). Un plafonnement en fonction de la valeur ajoutée était également appliqué afin de limiter le poids de la taxe professionnelle pour les entreprises à faible rentabilité. 91 La réforme prévoyait une suppression de la C3S en 2017. Celle-ci a finalement été différée, bien que le régime social des indépendants (RSI), que la C3S devait contribuer à équilibrer financièrement lors de sa création en 1970, ait été intégré au régime général en 2020.
 
 <!-- p. 93 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 81 -->
 
 − la réforme de 2021 a diminué de moitié le poids cumulé sur l’industrie de la CVAE, de la CFE et de la taxe foncière sur les propriétés bâties (TFPB)92 ; il est ainsi passé de 3,61 % de la valeur ajoutée industrielle en 2020, soit 9,4 Md€, à 1,94 % en 2021, soit 5,5 Md€ (cf. graphique 3333).
 
@@ -1849,7 +1764,6 @@ Source : De Rocca et Jehan (2025)93, d’après les données de la DGFiP et de l
 [^92]: 92 La loi de finances pour 2021 a réduit de moitié la valeur locative cadastrale (VLC) qui constitue l’assiette de taxation de la TFPB et de la CFE, par la division par deux de l’estimation des taux d’intérêt appliqués sur les valeurs d’acquisition. 93 Op. cit.
 
 <!-- p. 94 -->
-<!-- entete-page: 82 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Dans des travaux pour le CPO relatifs aux réformes de 2010 (remplacement de la taxe professionnelle par la CVAE) et de 2021 (allègement de la CET) visant à prendre en compte à la fois les effets directs de ces réformes sur les entreprises industrielles et les répercussions indirectes par l’intermédiaire des hausses ou baisses de prix des fournisseurs, l’Institut des politiques publiques (IPP) a mis en évidence que les objectifs fixés ont été atteints. En effet :
 
@@ -1864,7 +1778,6 @@ Ces réformes ont eu un effet positif sur la compétitivité des entreprises ind
 [^94]: 94 Institut des politiques publiques, « Réindustrialisation et prélèvements obligatoires en France », septembre 2025.
 
 <!-- p. 95 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 83 -->
 
 ### 3.2. Les entreprises sont taxées sur la propriété, bâtie et non bâtie, et l’utilisation des moyens immobiliers
 
@@ -1883,7 +1796,6 @@ La part de l’industrie dans le rendement de la TFPB et de la TFPNB chez les pr
 [^95]: 95 La base d’imposition de la TFPB est établie d'après la valeur locative cadastrale des propriétés, après réduction de 50 %, destinée à compenser les frais de gestion, d'assurance, d'amortissement, d'entretien et de réparation du propriétaire ; celle de la TFPNB fait l’objet d’une déduction forfaitaire de 20 %. 96 Commune ou établissement public de coopération intercommunale à fiscalité propre.
 
 <!-- p. 96 -->
-<!-- entete-page: 84 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 #### 3.2.2. La cotisation foncière des entreprises (CFE) taxe les moyens immobiliers de production des entreprises industrielles
 
@@ -1898,7 +1810,6 @@ Les entreprises industrielles sont surreprésentées dans le produit de la CFE :
 [^97]: 97 L’article 1647 D du code général des impôts (CGI) prévoit un montant plancher de la base taxable de 243 à 579 €, si le chiffre d’affaires est inférieur ou égal à 10 000 €, et de 243 à 7 533 € si le chiffre d’affaires est supérieur à 500 000 €. Dans cette fourchette, le montant de la base est décidé par la collectivité. 98 Le plafond correspond à celui de la contribution économique territoriale (CET), soit la somme de la CFE et de la cotisation sur la valeur ajoutée des entreprises (CVAE). Il est fixé à 1,531 % de la CET (par rapport à la valeur ajoutée) en 2024, 1,438 % pour 2025 et 1,344 % pour 2026 (CGI, article 1647 B sexies). À compter des impositions de CFE établies au titre de 2027, le taux sera fixé à 1,25 %. La CET étant supprimée à compter du 1er janvier 2027, il s'agira alors d'un mécanisme de plafonnement de la CFE en fonction de la valeur ajoutée. 99 Martin P. et Trannoy, A., « Les impôts sur (ou contre) la production », note n°53 du conseil de l’analyse économique, juin 2019.
 
 <!-- p. 97 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 85 -->
 
 Les potentiels effets d’optimisation des choix de localisation sur la base d’un différentiel de fiscalité entre les territoires sont réfutés par les études économétriques100.
 
@@ -1911,7 +1822,6 @@ En s’appuyant sur un solde intermédiaire de gestion, comme la valeur ajoutée
 [^100]: 100 Rathelot et Sillard (2008) : « Zones franches urbaines : quels effets sur l’emploi salarié et les créations d’établissements ? », Économie et Statistique, n° 416-415, pp. 81-99 – cité par la note du CAE de juin 2019. 101 L’autre composante étant la cotisation foncière des entreprises (CFE). 102 Les produits à retenir entrant dans la détermination de l’assiette de la CVAE comprennent le chiffre d’affaires, la production stockée et la production immobilisée, les subventions d’exploitation, les autres produits de gestion courante, les transferts de cotisations déductibles de la valeur ajoutée, les rentrées sur créances amorties se rapportant au résultat d’exploitation. 103 Les cotisations imputables comprennent les achats de marchandises, de matières premières et d’approvisionnement, les prestations et frais payés, les services extérieurs, les moins-values de cession d’immobilisation corporelles ou incorporelles, les variations de stocks, les autres cotisations de gestion courante, les taxes sur le chiffre d’affaires et assimilées, les contributions indirectes et les accises, les dotations aux amortissements pour dépréciation afférentes aux biens corporels mis en location (sous condition). 104 Depuis le 1er janvier 2023, les parts communales et départementales de la CVAE sont budgétisées et financées par octroi d’une fraction de la TVA. L’État est seul destinataire des recettes de CVAE.
 
 <!-- p. 98 -->
-<!-- entete-page: 86 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Son principe désavantage néanmoins les entreprises qui présentent un chiffre d’affaires important, dans la mesure où ce paramètre détermine le taux applicable, qui est progressif et plafonne à 0,19 % lorsque le chiffre d’affaires dépasse 50 M€.
 
@@ -1934,7 +1844,6 @@ La baisse de la CVAE a été initiée, mais sa suppression totale a été repous
 [^105]: 105 Par comparaison, une entreprise d’un secteur à forte rentabilité mais faible valeur ajoutée (comme le secteur des activités financières, par exemple) serait redevable d’un montant de CVAE moindre qu’une entreprise industrielle, à chiffre d’affaires égal. 106 Loi n° 2022-1726 du 30 décembre 2022 de finances pour 2023, article 55. 107 Loi n° 2023-1322 du 29 décembre 2023 de finances pour 2024, article 79. 108 Goutebroze H. et Lapierre A., « Compétitivité industrielle et prélèvements obligatoires », CPO, septembre 2025.
 
 <!-- p. 99 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 87 -->
 
 Le taux nominal de la CVAE a diminué depuis 2022, passant de 0,75 % à 0,19 % en 2025, auquel s’ajoute en 2025 une contribution complémentaire de 0,09 %109. La LFI pour 2025 prévoit une stabilisation du taux à 0,28 % en 2026 (la remontée de la CVAE étant compensée par la suppression de la contribution complémentaire) puis une reprise de la baisse à compter de 2028 jusqu’à sa suppression effective en 2030.
 
@@ -1956,7 +1865,6 @@ Si le rendement de la CVAE a effectivement diminué fortement depuis 2019, l’�
 [^109]: 109 La loi de finances pour 2025 n’a pas été votée à temps pour neutraliser la baisse initialement prévue cette même année ; cette baisse a été cependant compensée par la création d’une contribution complémentaire.
 
 <!-- p. 100 -->
-<!-- entete-page: 88 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ### 3.4. La C3S présente les plus forts effets de distorsion
 
@@ -2007,7 +1915,6 @@ Source : CPO, d’après les données URSSAF.
 [^110]: 110 Bien que recouvrée par les organismes de sécurité sociale, elle est qualifiée comme telle par le Conseil constitutionnel (décision n° 91-302 DC du 30 décembre 1991).
 
 <!-- p. 101 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 89 -->
 
 La proportion de la C3S acquittée par le secteur industriel a augmenté sur la période récente, passant de 24,8 % à 29,6 % entre 2013 et 2023. D’une part, les réformes de 2015-2016 ont moins profité au secteur industriel compte tenu d’un chiffre d’affaires moyen par entreprise redevable plus élevé que celui des autres secteurs. D’autre part, de façon plus ponctuelle, l’augmentation des prix de l’énergie a fortement gonflé l’assiette en 2023.
 
@@ -2024,7 +1931,6 @@ Cela entraîne plusieurs effets négatifs :
 [^111]: 111 Martin P. et Trannoy, A., « Les impôts sur (ou contre) la production », note n°53 du conseil de l’analyse économique, juin 2019. 112 Ibid.
 
 <!-- p. 102 -->
-<!-- entete-page: 90 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 #### Graphique 35 : Estimation des effets-prix générés par la C3S par sous-secteur industriel (en %) en 2019
 
@@ -2035,7 +1941,6 @@ Prévue en 2014 pour 2017 dans le cadre du pacte de responsabilité113, la suppr
 [^113]: 113 Loi de financement rectificative de la sécurité sociale pour 2014, article 3.
 
 <!-- p. 103 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 91 -->
 
 #### Graphique 36: Répartition sectorielle du versement du produit de la C3S en 2023
 
@@ -2044,7 +1949,6 @@ Source : De Rocca et Jehan (2025)114, d’après les données URSSAF.
 [^114]: 114 Op. cit.
 
 <!-- p. 104 -->
-<!-- entete-page: 92 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ## 4. Le recours aux dépenses fiscales, notamment en matière de recherche et d’innovation, est ancien mais peu ciblé
 
@@ -2057,7 +1961,6 @@ En 2023, les principales dépenses fiscales et exonérations et réduction de co
 [^115]: 115 La dépense fiscale est une moindre recette découlant de dispositions dérogatoires à la norme fiscale et qui a pour effet une moindre recette ; elle a pour objet d’inciter à certains comportements ou activités au moyen de déductions, de crédits d’impôts, de report ou d’exemptions fiscales.
 
 <!-- p. 105 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 93 -->
 
 #### Graphique 37: Évolution du montant des dépenses fiscales et sociales en faveur de la recherche et de l’innovation sur la période 2021-2025 (en Md€)
 
@@ -2070,7 +1973,6 @@ L’avantage comparatif que conférait le CIR à la France a toutefois diminué 
 [^116]: 116 Op. cit.
 
 <!-- p. 106 -->
-<!-- entete-page: 94 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 La France continue toutefois de se distinguer par l’importance de ses aides à la recherche et à l’innovation qui représentaient 0,42 % du PIB en 2021, contre 0,18% en moyenne dans l’Union européenne, dont 67 % de crédits d’impôt en France et 58 % dans l’UE à 27117 (cf. graphique 38).
 
@@ -2081,7 +1983,6 @@ Source : Fleurance et Galokho (2025)118, d’après les données OCDE. Note : en
 [^117]: 117 Outre le CIR et la patent box, les principales autres dépenses fiscales en faveur de la recherche et de l’innovation sont le crédit d’impôt innovation et le dispositif « jeunes entreprises innovantes ». 118 Op. cit.
 
 <!-- p. 107 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 95 -->
 
 Le CIR a fait l’objet de nombreuses évaluations, dont il ressort deux critiques principales : son effet multiplicateur sur les dépenses de recherche est insuffisant (proche de 1)119, ce qui le rend sensible aux effets d’aubaine au bénéfice des plus grandes entreprises, mais aussi en matière d’embauche, voire de niveau des salaires120. Une étude de l’IPP relève des effets positifs mais modérés et concentrés sur les PME, permettant de développer l’activité sans nécessairement privilégier une stratégie d’innovation121.
 
@@ -2098,7 +1999,6 @@ Dans son rapport de 2022123, le CPO avait examiné plusieurs scénarios d’évo
 [^119]: 119 Mulkay et Mairesse (2018 – période d’étude 1994 2013). 120 Dortet Bernadet et Sicsic, 2017 et Bach et al., 2021 pour la CNEPI. 121 Bach L., A. Bozio, A. Guillouzouic & C. Malgouyres, Les impacts du crédit impôt recherche sur la performance économique des entreprises, Institut des Politiques Publiques, n° 33, 2021. 122 Ministère de l’enseignement supérieur et de la recherche, service d’information et d’études statistiques, Les dépenses de R &D des entreprises en 2023 (données provisoires), 2025 123 Conseil des prélèvements obligatoires, « Redistribution, innovation, lutte contre le changement climatique : trois enjeux fiscaux majeurs en sortie de crise sanitaire », février 2022.
 
 <!-- p. 108 -->
-<!-- entete-page: 96 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Depuis la publication de ce rapport, les soutiens à la recherche et à l’innovation ont été complétés par le crédit d’impôt en faveur de l’investissement dans l’industrie verte (cf. 4.2). Une partie des mesures de rationalisation envisagées dans le deuxième scénario a également été mise en œuvre par la loi de finances pour 2025124. Celles-ci pourraient être utilement complétées par une mesure visant à apprécier le CIR au niveau du groupe, et non plus de l’établissement, ou à supprimer la possibilité de prendre en compte dans les dépenses éligibles les dépenses sous-traitées à des entités privées125.
 
@@ -2115,7 +2015,6 @@ En consolidant le CIR des filiales détenues à hauteur de 95 % ou plus, et en v
 [^124]: 124 Suppression du doublement de l’assiette pour les jeunes docteurs, suppression de la prise en compte des frais de brevet et de veille technologique dans l’assiette du CRI, taux forfaitaire de prise en compte des dépenses de fonctionnement ramené de 43 % à 40 %, notamment. 125 Le rapport de la commission d‘enquête du Sénat sur les aides publiques aux entreprises paru en juillet 2025 propose également d’engager une réflexion sur la réduction du plafond de sous-traitance et sur le taux applicable. Rietmann O., Gay F., L’utilisation des aides publiques aux grandes entreprises et à leurs sous-traitants, Sénat, commission d ‘enquête, juillet 2025 126126 Cf. annexe pour le détail des chiffrages.
 
 <!-- p. 109 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 97 -->
 
 Par ailleurs, afin d’attirer les revenus tirés de la propriété intellectuelle et relocaliser des centres de recherche et développement, 13 États membres de l’UE sur 27 disposent de « boîtes à brevet ».
 
@@ -2128,7 +2027,6 @@ La question du resserrement du dispositif pourrait donc se poser, par exemple en
 [^127]: 127 Böhm et al., 2015 ; Alstadsaeter et al., « Patent boxes design, patent location and local R&D », Taxation papers, Working paper, n° 57-2015, 2015 ; Commission européenne, « Tax policies in the European Union », section 2.1.3, 2020. 128 L’Italie a supprimé sa boîte à brevets en 2021 au profit d’une super-déduction des dépenses de brevets dans le cadre de son crédit impôt recherche ; l’Allemagne n’a pas de dispositif équivalent, elle a au contraire introduit en 2017 une disposition limitant la déductibilité des charges résultant des redevances de brevets versées dans des pays ne respectant pas l’approche de l’OCDE visant à limiter le champ des boîtes à brevets.
 
 <!-- p. 110 -->
-<!-- entete-page: 98 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ### 4.2. Le crédit d’impôt « investissement dans l’industrie verte » (C3IV), dispositif récent et original
 
@@ -2141,7 +2039,6 @@ Cette aide peut prendre la forme de subventions ou d’avantages fiscaux, de nou
 [^129]: 129 Loi n° 2023-1322 du 29 décembre 2023 portant loi de finances pour 2024, article 35. 130 Les filières des électrolyseurs et des dispositifs de captation de carbone étant déjà soutenus par France 2030, le choix a été fait de ne pas leur ouvrir ce nouveau dispositif.
 
 <!-- p. 111 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 99 -->
 
 En raison de son caractère récent, le dispositif n’a pas été encore évalué. L’étude d’impact anticipait qu’il favoriserait des investissements à hauteur de 23 Md€ et la création de 40 000 emplois directs d’ici 2030, tout en contribuant à réduire les émissions à hauteur de 35 millions de tonnes équivalent carbone. La dépense fiscale représenterait entre 2,9 et 3,6 Md€ sur toute la durée de vie du dispositif. À l’automne 2024, selon des données provisoires de la DLF, 64 demandes d’agrément avaient été déposées, pour un montant total d’investissements de 13 Md€, en nette majorité (8,9 Md€) par des entreprises de la filière batterie. Cinq agréments avaient été délivrés. Le PLF pour 2025 prévoit une dépense fiscale de 70 M€.
 
@@ -2152,7 +2049,6 @@ Au total, le C3IV est un dispositif innovant qui, par ses caractéristiques (agr
 Pour soutenir des territoires en difficulté ou en reconversion économique, le législateur a multiplié les régimes fiscaux et sociaux favorables, aussi appelés « régimes zonés », afin d’y relancer l’emploi, notamment par la création d’entreprises industrielles. Ces régimes qui ne sont pas spécifiques à l’industrie ouvrent droit à exonérations, notamment sur les cotisations sociales, les impôts de production (CFE, CVAE, TFPB) ou l’impôt sur les sociétés. Dix régimes principaux peuvent être distingués (cf.  tableau 11).
 
 <!-- p. 112 -->
-<!-- entete-page: 100 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 #### Tableau n° 11 : Liste des principaux régimes zonés (hors outre-mer)
 
@@ -2180,7 +2076,6 @@ L’efficacité des régimes zonés n’est pas établie : selon un rapport inte
 [^131]: 131 Op. cit. 132 Mission interministérielle IGF-IGA-IGAS-CGEDD, Les dispositifs zonés de soutien du développement économique et de l’emploi dans les territoires, juillet 2020.
 
 <!-- p. 113 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 101 -->
 
 Le secteur industriel bénéficie peu de ces zonages : en 2019, selon une étude portant sur les cinq principaux dispositifs, il représentait 8% des entreprises bénéficiaires pour 8,6 % des montants exonérés, pour une part de 13,4 % dans la valeur ajoutée nationale133. Les principaux sous-secteurs industriels bénéficiaires étaient ceux des industries agro-alimentaires et de la production et de la distribution de gaz et d’électricité.
 
@@ -2201,7 +2096,6 @@ Une première simplification des régimes zonés a été engagée dans la loi de
 [^133]: 133 DGFiP Analyses n° 5, Panorama des dispositifs zonés d’exonération fiscales pour les entreprises, novembre 2023. 134 Rapport IGF-IGAS de juillet 2020 susmentionné. 135 Ibid. 136 Chaire d’économie urbaine de l’ESSEC, France Urbaine, « Quel est l’impact de la fiscalité économique locale sur l’attractivité des territoires et sur les choix d’implantation des entreprises ? », septembre 2020.
 
 <!-- p. 114 -->
-<!-- entete-page: 102 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 La réforme n’a cependant pas été menée à son terme :
 
@@ -2214,7 +2108,6 @@ La réforme n’a cependant pas été menée à son terme :
 Source : Commission des finances du Sénat.
 
 <!-- p. 115 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 103 -->
 
 Des dispositifs fiscaux géographiquement délimités ont parfois été mis en place dans d’autres États afin d’attirer des investissements ou protéger certains secteurs d’activités. Comme en France, leurs effets ont été ambivalents et leur efficacité limitée :
 
@@ -2229,7 +2122,6 @@ Des dispositifs fiscaux géographiquement délimités ont parfois été mis en p
 [^137]: 137 Kennedy, Patrick and Wheeler, Harrison, « Neighborhood-Level Investment from the U.S. Opportunity Zone Program: Early Evidence », University of California, Berkeley (April 2021). Coyne, David and Johnson, Craig E., « Use of the Opportunity Zone Tax Incentive: What the Tax Data Tell Us », Office of Tax Analysis, November 2022. 138 Ministère du développement et de la technologie de Pologne, 2023 139 Song, Yeongkwan (2015) « Evaluation of Special Economic Zone Policy and Suggestions for Vitalization of Free Economic Zone », KDI Focus, No. 47, Korea Development Institute (KDI) 140 Paul Swinney, « In the zone? Have enterprise zones delivered the jobs they promised? », Centre for Cities, Juillet 2019 141 Istituto Nazionale della Previdenza Sociale, 2025. 142 Dans un rapport de mai 2020, la Commission européenne estime que le dispositif de régime zoné en place aux Canaries a permis d’atténuer le déclin, mais sans favoriser un développement.
 
 <!-- p. 116 -->
-<!-- entete-page: 104 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 − de la même manière, le Portugal a mis en place une zone franche sur l’île de Madère, le Centre d’affaires international de Madère (CINM), qui offre un taux réduit de 5 % pour l’impôt sur les sociétés (contre 21 % au Portugal continental) et une déduction fiscale de 50 % pour les entreprises ayant des activités à haute valeur ajoutée, recourant à une main d’œuvre hautement qualifiée, créant au moins 15 emplois sur cinq ans ou encore contribuant à l’innovation technologique. L’évaluation conduite en 2020 par la Commission européenne143 souligne toutefois que le régime d’aide a bénéficié à des entreprises qui n’avaient pas contribué au développement économique de la région, et que cette mise en œuvre n’était pas conforme aux objectifs visés initialement ;
 
@@ -2240,7 +2132,6 @@ Compte tenu des effets ambivalents et limités des dispositifs zonés au regard 
 [^143]: 143 Commission européenne, State aid: Commission concludes that the Madeira Free Zone scheme not implemented in line with approved condition, 4 décembre 2020
 
 <!-- p. 117 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 105 -->
 
 <!-- tableau id=p117-t224 pages=117 -->
 - **Titre** : Tableau n° 12 : Coût budgétaire (en M€) des allègements d’IR et d’IS prévus dans les principaux régimes zonés (hors outre-mer) en 2025
@@ -2264,7 +2155,6 @@ Compte tenu des effets ambivalents et limités des dispositifs zonés au regard 
 Une difficulté centrale pour conduire une politique de prélèvements obligatoires qui sous-tende l’objectif de réindustrialisation tient aux incertitudes de l’environnement international. Tout d’abord, les coûts de l’énergie sont défavorables à l’Europe malgré une fiscalité faible. En second lieu, les menaces protectionnistes comme la remise en cause de la clause de la nation la plus favorisée menacent les chaînes de valeur internationales de la plupart des secteurs industriels. Enfin, les conséquences fiscales des transitions énergétiques et environnementales peuvent être lourdes.
 
 <!-- p. 118 -->
-<!-- entete-page: 106 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ### 5.1. Facteur clé de compétitivité, un coût de l’énergie défavorable à l’Europe malgré une fiscalité faible
 
@@ -2279,7 +2169,6 @@ Source : Rapport Draghi, 2024. Note : À gauche, les prix de l’électricité a
 [^144]: 144 Commission européenne, « The future of European competitiveness, part A – A competitiveness strategy for Europe », 2024, p.14.
 
 <!-- p. 119 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 107 -->
 
 Privée des approvisionnements en pétrole et surtout en gaz russes depuis le déclenchement de l’invasion de l’Ukraine par la Russie, la compétitivité de l’industrie européenne en ressort dégradée par rapport à ses principaux concurrents, en particulier pour les industries grandes consommatrices d’énergie (métallurgie, chimie, production de plastique et de minéraux non métalliques, agroalimentaire, etc.). Cet écart des prix de l’énergie contribue également à perturber les cycles de production des industriels, compte tenu de la durée des investissements, a fortiori dans un contexte de volatilité des prix.
 
@@ -2292,7 +2181,6 @@ Encadré par le droit européen, le régime d’accises organise la taxation des
 [^145]: 145 Commission européenne, « Action Plan for Affordable Energy – Unlocking the true value of our Energy Union to secure affordable, efficient and clean energy for all Europeans », COM(2025) 79, 26 février 2025, p. 10 146 Les droits d’accises sont des taxes prélevées sur la vente ou la consommation de certains produits, en général le tabac, l’alcool et les carburants. Au niveau européen, ils sont régis par la directive 2003/96/CE du Conseil du 27 octobre 2003 restructurant le cadre communautaire de taxation des produits énergétiques et de l’électricité. En France, le régime des accises est codifié dans le code des impositions sur les biens et les services (CIBS), depuis l’ordonnance n° 2001-1843 du 22 décembre 2021.
 
 <!-- p. 120 -->
-<!-- entete-page: 108 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Les accises sont un impôt qui comprend cinq fractions : sur l’électricité, les gaz naturels, les produits énergétiques autres que gaz et charbon, les charbons et une fraction spécifique à l’outre-mer. Une « composante carbone » à visée incitative a été ajoutée en 2014147.
 
@@ -2305,7 +2193,6 @@ Les entreprises industrielles bénéficient d’ores et déjà largement d’exo
 [^147]: 147 L’article 32 de la loi de finances pour 2014 a introduit une trajectoire de hausse des accises sur plusieurs produits énergétiques fossiles, pour en accroître progressivement le coût d’ici 2030 et inciter à la décarbonation. La hausse de cette composante est cependant suspendue et maintenue constante au niveau de 2018 (30,5 €/tonne pour une cible initiale à 100 €/tonne en 2030). 148 Un produit énergétique est à double usage lorsqu’il est destiné à être utilisé à la fois comme combustible et pour des usages autres que ceux de carburant ou de combustible. L’utilisation de produits énergétiques pour la réduction chimique et l’électrolyse ainsi que dans les procédés métallurgiques est considérée comme un double usage (article 2 de la directive européenne de 2003) 149 Les entreprises « énergo-intensives » sont celles « dont les achats de produits énergétiques et d’électricité atteignent au moins de 3 % de la valeur de la production pour laquelle le montant total des taxes énergétiques nationales dues est d’au moins 0,5 % de la valeur ajoutée » (CIBS, articles L. 312-76 et L. 312-77).
 
 <!-- p. 121 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 109 -->
 
 − plus spécifiquement, les entreprises « électro-intensives »150 peuvent bénéficier de tarifs réduits d’accises lorsqu’elles présentent un niveau minimal d’électro-intensité dans les établissements de sous-secteurs industriels particuliers151 ou quand, sous réserve d’un niveau minimal d’électro-intensité, l’entreprise appartient à un sous-secteur152 exposé à la concurrence internationale ou qu’elle pratique une activité à risque de fuite carbone.
 
@@ -2320,7 +2207,6 @@ La loi de finances pour 2025 prévoit une simplification de la grille des tarifs
 [^150]: 150 Entreprises dont au moins 50 % de la consommation d’électricité est consacrée au processus de production. 151 Industries extractives, industrie manufacturière, production et distribution de certaines énergies et production et distribution d’eau. 152 Extraction de minerais de fer, de minéraux pour l’industrie chimique et d’engrais naturels, métallurgie, fabrication de produits chimiques de base autres que les gaz industriels, les colorants et pigments et l’alcool éthylique dénaturé, la fabrication de produits azotés et d’engrais, la fabrication de matières plastiques de certaines bases, la filature de coton, la fabrication de papiers et de cartons 153 Le « bouclier tarifaire » avait eu pour effet d’abaisser fortement les tarifs normaux, sur la base desquels est calculé le coût de la dépense fiscale. Pour mémoire, le coût de la dépense fiscale était en moyenne de 1,4 Md€ par an sur la période 2017-2021.
 
 <!-- p. 122 -->
-<!-- entete-page: 110 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 − les activités dont les produits présentent la plus forte exposition à la concurrence internationale sont déterminées par arrêté du ministre chargé de l’économie, et non plus par un acte délégué de la Commission européenne ;
 
@@ -2335,7 +2221,6 @@ L’environnement géopolitique international marqué, depuis le début d’ann�
 Si elles ne peuvent être complètement anticipées dans leur ampleur et leur intensité, les conséquences dommageables d’une prolifération de mesures protectionnistes n’en demeurent pas moins un risque fort.
 
 <!-- p. 123 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 111 -->
 
 Selon une étude du service statistique des douanes154, publiée le 25 juillet 2025, l’augmentation des droits de douane représente une pression supplémentaire sur l’économie française. En 2024, hors secteurs agricole et financier, près de 14.700 entreprises françaises ont exporté pour 43,9 Md€ de biens vers les États-Unis (1,5% du PIB), un marché clé notamment pour les secteurs de l’aéronautique, de la parfumerie, de la maroquinerie, des préparations pharmaceutiques et de l’agroalimentaire. 5 600 entreprises industrielles représentent plus de 80% de ces exportations, et, au sein de celles-ci, 94 % sont réalisées par 1 274 grandes entreprises et entreprises de taille intermédiaire. Environ 2 000 entreprises françaises sont fortement exposées avec plus de 10 % de leur chiffre d'affaires réalisé sur ce marché.
 
@@ -2348,7 +2233,6 @@ L’accord ne prévoit par ailleurs pas de relèvement des droits de douane euro
 [^154]: 154 Direction générale des douanes et des droits indirects, Les entreprises et le marché américain, juillet 2025 155 L’analyse des droits de douanes à l’entrée sur le marché européen est rendue difficile par le fait que ce sont le plus souvent des entreprises intermédiaires, et notamment logistiques, qui s’acquittent des droits de douanes, et non pas les entreprises consommatrices finales, ce qui rend difficile de déterminer l’incidence sur le secteur industriel des droits de douane payés.
 
 <!-- p. 124 -->
-<!-- entete-page: 112 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Pour réduire la dépendance aux chaînes de valeur internationales, dont la criticité s’est révélée au moment de la crise sanitaire, et limiter les vulnérabilités en termes d’accessibilité aux ressources stratégiques, la Commission européenne a annoncé la mise en œuvre prochaine du Critical Raw Materials Act156157, visant à faciliter la diversification des sources d’approvisionnement pour une liste de matériaux critiques et les achats conjoints en lien avec les industriels concernés et les États-membres. En 2026, serait adopté un Circular Economy Act, pour accélérer le recyclage de ces matériaux au sein de l’Union et limiter la dépendance aux importations.
 
@@ -2361,7 +2245,6 @@ L’essentiel de cette dynamique de baisse s’explique par la baisse de l’int
 [^156]: 156 Commission européenne, « The Clean Industrial Deal: A joint roadmap for competitiveness and decarbonation », 26 février 2025, p.15. 157 La demande de l’UE pour les métaux des terres rares devrait être multipliée par six d’ici 2030 et par sept d’ici 2050, tandis que pour le lithium, la demande de l’UE devrait être multipliée par douze d’ici 2030 et par vingt et un d’ici à 2050. Aujourd’hui, l’Europe dépend fortement des importations, souvent en provenance d’un seul pays tiers. Fort de ce constat, le règlement (UE) 2024/1152 du Parlement européen et du Conseil du 11 avril 2024 vise à renforcer toutes les étapes de la chaîne de valeur européenne des matières premières critiques, à diversifier les importations de l’UE afin de réduire les dépendances stratégiques, à améliorer la capacité de l’UE à surveiller et à atténuer les risques de perturbations de l’approvisionnement en matières premières critiques et à renforcer l’économie circulaire et la durabilité. 158 Par comparaison, les secteurs des transports et de l’agriculture en représentent respectivement 34 % et 20 % (données CITEPA, chiffres clés du climat).
 
 <!-- p. 125 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 113 -->
 
 #### 5.3.1. La tarification du carbone : des effets sur l’industrie limités par les dépenses fiscales
 
@@ -2374,7 +2257,6 @@ Actualisée en 2025, la troisième version de cette stratégie fixe un objectif 
 Le scénario dit « AMS » dessine une trajectoire de réduction des émissions de gaz à effet de serre jusqu’à l’atteinte de la neutralité carbone en 2050, à partir de laquelle sont définis les budgets Carbone. Ce scénario doit composer entre un effet haussier résultant de la croissance projetée de la population (qui atteindrait près de 70 millions d’habitants en 2050 dans la SNBC 2) et de l’économie (la SNBC 2 postule une croissance réelle continue du PIB à un rythme moyen de près de 1,6% par an) et un effet baissier très important du fait de l’efficacité énergétique. En outre, différents chocs imprévus peuvent engendrer des écarts notables à la trajectoire voulue, notamment des chocs économiques, technologiques, sociaux ou encore géopolitiques. Par ailleurs, les évolutions supposées dans le cadre du scénario AMS reposent sur la mise en œuvre progressive de politiques publiques de plus en plus ambitieuses, qui ne sont pas toutes décrites explicitement et ne sont pas actées à ce jour.
 
 <!-- p. 126 -->
-<!-- entete-page: 114 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 La politique de décarbonation de l’industrie s’articule autour de plusieurs outils de politique publique159, dont le marché carbone (SEQE) est le plus structurant : en donnant un prix au carbone, il incite à son élimination et à l’innovation et procure des ressources pour compenser certaines externalités. La littérature économique confirme empiriquement son efficacité160 et constate qu’il n’a pas nui à la productivité de l’industrie européenne161.
 
@@ -2387,7 +2269,6 @@ Les conséquences fiscales à court terme seraient limitées pour l’industrie 
 [^159]: 159 Outre les instruments-prix ou marchés carbone, les principaux leviers sont les instruments hors-prix (certificats d’économie d’énergie, subventions, prêts et garanties, par exemple), la notation et l’information extra-financière (reporting), des dispositifs contractuels (contrats de transition écologique passés, en France, avec les 50 sites industriels les plus émetteurs de gaz à effet de serre, par exemple), la fiscalité (en particulier celle sur l’énergie). 160 CAE, Estimation de l’effet du marché du carbone européen sur l’industrie manufacturière française, Focus n° 101, 2023 ; Dechezleprêtre A., Nachitgall D., Venmans F., « The joint impact of the EU emissions trading system on carbon emissions and economic performance », Journal of Environmental Economics and Management, 2023 ; Boining, Di Nino, Folger, « Benefits and costs of the ETS in the EU, a lesson learned for the CBAM design », ECB Working Paper Series, 2023 161 Colmer, Martin, Muûls, Wagner, « Does Pricing Carbon Mitigate Climate Change? Firm-level Evidence from the EU ETS », Review of Economic Studies, 2024.
 
 <!-- p. 127 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 115 -->
 
 #### 5.3.2. Le mécanisme d’ajustement carbone aux frontières, un outil de protection efficace contre le « dumping environnemental » ?
 
@@ -2400,7 +2281,6 @@ D’autres outils fiscaux pourraient être mobilisés pour accompagner la décar
 [^162]: 162 Règlement (UE) 2023/956 du Parlement européen et du Conseil du 10 mai 2023 établissant un mécanisme d’ajustement carbone aux frontières. 163 Certains auteurs ont toutefois pointé le caractère limité de ces fuites de carbone avant la mise en œuvre du MACF et son efficacité limitée pour les réduire. Branger, Quirion et Chevallier (2016), « Carbon Leakage and Competitiveness of Cement and Steel Industries under EU ETS : Much Ado about Nothing », The Energy Journal. Naegele H. et A. Zaklan (2019), "Does the EU ETS cause carbon leakage in European manufacturing?", Journal of Environmental Economics and Management. 164 Coster P., di Giovanni J. et Méjean I., « Firms’ Supply Chain Adaptation to Carbon Taxes », octobre 2024. 165 Campolmi A., Wagner U. Fadinger H., Forlati C., Stillger S., « Designing effective carbon border adjustment with minimal information requirements. Theory and Empirics », CEPR Discussion paper n° 18645, 2024. 166 Campolmi, Wagner (2024), précité.
 
 <!-- p. 128 -->
-<!-- entete-page: 116 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Encadré 4 : Taxe générale sur les activités polluantes (TGAP) et taxe sur
 
@@ -2413,7 +2293,6 @@ Au total, pour être efficace, la stratégie énergétique et climatique doit ê
 [^167]: 167 Cf. notamment Blanchard O., Tirole J., Les grands défis économiques, 2021
 
 <!-- p. 129 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 117 -->
 
 # Chapitre III – Inscrire les prélèvements obligatoires dans un cadre pluriannuel propice à la réindustrialisation
 
@@ -2432,7 +2311,6 @@ Le Conseil des prélèvements obligatoires propose en conséquence deux orientat
 − la seconde propose de continuer le rééquilibrage du cadre fiscal au profit des entreprises industrielles en finançant la poursuite de l’allègement des impôts de production par la remise en cause ciblée d’allègements de cotisations sociales et d’impôt sur le revenu présentant des effets d’aubaine.
 
 <!-- p. 130 -->
-<!-- entete-page: 118 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ## 1. Les principes d’une politique de prélèvements obligatoires favorable à la réindustrialisation
 
@@ -2459,7 +2337,6 @@ Dès lors, dans ce panorama d’ensemble, les propositions du CPO cherchent à s
 − souveraineté économique, notamment au regard de certains secteurs de production jugées stratégiques ;
 
 <!-- p. 131 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 119 -->
 
 − créations d’emplois ;
 
@@ -2478,7 +2355,6 @@ Si la fiscalité n’est pas un levier d’enclenchement de la dynamique de réi
 [^168]: 168 L’Assemblée nationale a récemment consacré une commission d‘enquête à ses ces freins à la réindustrialisation. Rodwell C. (président), Loubet A. (rapporteurs), Les freins à la réindustrialisation de la France, juillet 2025.
 
 <!-- p. 132 -->
-<!-- entete-page: 120 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ### 1.2. Un cadre fiscal prévisible est nécessaire pour engager une dynamique de réindustrialisation
 
@@ -2493,7 +2369,6 @@ La théorie économique suggère l’existence d’un lien négatif entre l’in
 [^169]: 169 Cf. International Tax Competitiveness Index 2024 | Tax Foundation 170 Bernanke, 1983, Irreversibility, Uncertainty and Cyclical Investment, Quarterly Journal of Economics. Baker, Bloom & Davis, 2015, Measuring economic policy uncertainty, NEB working paper n° 21633.
 
 <!-- p. 133 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 121 -->
 
 ### 1.3. Ce cadre fiscal doit contribuer à structurer les transitions environnementale et numérique qui demeurent prioritaires pour l’industrie
 
@@ -2508,7 +2383,6 @@ Compte tenu des enjeux d’innovation et de recherche dans l’industrie, notamm
 Dans le contexte de situation dégradée des finances publiques, une éventuelle baisse supplémentaire des prélèvements obligatoires sur l’industrie n’aura un effet positif sur l’investissement que si son maintien dans la durée est crédible et si la mesure est financée. Ce financement ne peut provenir que d’économies en dépenses ou d’un transfert de charge fiscale entre l’industrie et d’autres acteurs économiques.
 
 <!-- p. 134 -->
-<!-- entete-page: 122 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Le Conseil des prélèvements obligatoires, qui n’a pas de mandat en matière de politique de dépenses, propose dans les pages qui suivent deux orientations cumulatives :
 
@@ -2531,7 +2405,6 @@ L’efficacité d’une stratégie de prélèvements obligatoires en faveur de l
 Dans un contexte international mouvant sur le plan fiscal, la préservation de la stabilité du cadre fiscal national à moyen terme est de nature à réduire les incertitudes susceptibles d’entourer les décisions d’investissement ou d’organisation de la production.
 
 <!-- p. 135 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 123 -->
 
 Dans un souci de cohérence et de crédibilité en termes de maîtrise des finances publiques, le cadre fiscal pourrait être fixé sur la durée d’une loi de programmation des finances publiques (cinq ans), en déclinant les orientations en matière de prélèvements obligatoires au cours de la période de programmation par grandes catégories d’impôts et de cotisations, et non plus seulement au regard du taux de prélèvements obligatoires par rapport au PIB. Sauf actualisation de la programmation des finances publiques en vigueur, cette recommandation pourrait être mise en œuvre à l’occasion de la plus prochaine loi de programmation des finances publiques, à compter de 2027, sur la base d’une stratégie fiscale préalablement établie.
 
@@ -2548,7 +2421,6 @@ Cette contribution renchérit d’autant le montant de l’imposition des profit
 [^171]: 171 Cf. annexe pour les modalités du chiffrage.
 
 <!-- p. 136 -->
-<!-- entete-page: 124 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 La non-prorogation ou la disparition progressive de cette contribution exceptionnelle permettrait de préserver le signal fiscal favorable en termes de compétitivité internationale qu’a représenté la baisse du taux nominal de l’impôt sur les sociétés pour le placer à un niveau comparable à celui de la moyenne européenne. Le CPO souligne que le financement de cette non-prorogation, annoncée par le Gouvernement, n’est à ce stade pas défini. Pour que celle-ci soit crédible, les mesures de financement qui accompagneraient la fin de la contribution exceptionnelle devraient être rapidement explicitées.
 
@@ -2567,7 +2439,6 @@ Recommandation n° 3 : Financer en partie la non-reconduction de la contribution
 [^172]: 172 Conseil des prélèvements obligatoires, « Redistribution, innovation, lutte contre le changement climatique : trois enjeux fiscaux majeurs en sortie de crise sanitaire », février 2022.
 
 <!-- p. 137 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 125 -->
 
 ## 3. Orientation n° 2 : poursuivre l’allégement des impôts de production en privilégiant la suppression de la C3S
 
@@ -2582,7 +2453,6 @@ Le CPO estime que, si un tel effort fiscal en faveur des entreprises devait êtr
 Compte tenu du niveau déjà faible de la fiscalité de l’énergie, des effets néfastes des droits de douane et de l’incidence incertaine des allègements des cotisations sociales à des niveaux s’éloignant du SMIC, la poursuite de la baisse des impôts de production apparaît comme l’instrument le plus efficient pour construire un cadre fiscal plus favorable à la réindustrialisation.
 
 <!-- p. 138 -->
-<!-- entete-page: 126 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Au nombre des impôts de production, le rendement prévu de la C3S en 2025 est de 5,4 Md€. Elle présente les effets de distorsion les plus importants sur l’activité des entreprises173, sous la forme de taxation en « cascade » qui imposent chaque consommation intermédiaire de bien entrant dans le processus de production.
 
@@ -2599,7 +2469,6 @@ Compte tenu de l’effet favorable de cette mesure sur les profits et par voie d
 [^173]: 173 Martin P. & Trannoy A., « Les impôts sur (ou contre) la production », Les notes du CAE, n° 53, juin 2019. 174 Ibid. La CAE a comparé la situation des entreprises ayant bénéficié de l’abattement sur la C3S en 2015 ou en 2016 avec celles continuant à le payer.
 
 <!-- p. 139 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 127 -->
 
 #### Recommandation n° 4 : Réduire les effets de distorsion économique des prélèvements fiscaux sur le secteur industriel en privilégiant une suppression de la C3S sur celle prévue de la CVAE.
 
@@ -2614,7 +2483,6 @@ Par ailleurs, l’industrie est une utilisatrice mesurée de ces dispositifs qui
 [^175]: 175 Conseil des prélèvements obligatoires, « Conforter l’égalité des citoyens devant l’imposition des revenus », octobre 2024, en particulier les rapports particuliers relatifs à « La progressivité de l’imposition des revenus des personnes physiques », pp. 68-71 et aux « Dépenses fiscales et autres avantages fiscaux », pp. 117-120. 176 Cahuc, Carcillo (2012), La défiscalisation des heures supplémentaires : les enseignements de l’expérience française, IPP 177 Cochard, Cornilleau, Heyer (2011), Les marchés du travail face à la crise, Economie et statistique 178 Heyer (2017), Quel impact doit-on attendre de l’exonération des heures supplémentaires ? OFCE 179 Cottet S. (2023), Les entreprises face à la demande de travail et au coût du travail : Impact des réformes de cotisations employeur en France, Chapter II : The Effects of Taxing Overtime Hours: Quasi-Experimental Evidence from France, EHESS
 
 <!-- p. 140 -->
-<!-- entete-page: 128 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Ceci conduit le CPO à proposer de financer la suppression de la C3S par la remise en cause des dépenses fiscales et des allègements de cotisations portant sur les heures supplémentaires180, soit :
 
@@ -2633,7 +2501,6 @@ Au total, une suppression de la C3S compensée par la remise en cause des régim
 [^180]: 180 Heures de travail effectuées au-delà de la durée légale de travail, à la demande l’employeur ou avec son accord même implicite pour les salariés à temps complet. 181 Loi n° 2022-1158du 16 août 2022, article 2. 182 Loi n° 2018-1203 du 22 décembre 2018 de financement de la sécurité sociale pour 2019, article 7. 183 Code général des impôts, article 81 quater, modifié par la loi n° 2018-1203 précitée.
 
 <!-- p. 141 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 129 -->
 
 # Conclusion
 
@@ -2646,7 +2513,6 @@ Dans ce contexte, la stabilité du cadre fiscal national est nécessaire pour fa
 Au-delà, en fonction des marges disponibles, l’effort d’allègement fiscal visant à améliorer la compétitivité industrielle mérite d’être poursuivi, par une baisse supplémentaire des impôts de production et, plus précisément, une suppression de la contribution sociale de solidarité des sociétés (C3S), impôt qui présente les effets de distorsion les plus pénalisants pour le coût des exportations et l’organisation de la chaîne de valeur industrielle. Elle peut être financée par la suppression des régimes dérogatoires fiscaux et sociaux relatifs aux heures supplémentaires dont les études disponibles mettent en évidence les effets faibles sur l’organisation du travail et la performance des entreprises.
 
 <!-- p. 142 -->
-<!-- entete-page: 130 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 # Annexe : chiffrage des recommandations et effets sur les entreprises et l’industrie
 
@@ -2665,7 +2531,6 @@ Recommandation n° 3 : Financer en partie la non-reconduction de la contribution
 Le CIR est aujourd’hui calculé au niveau d’une société au lieu de faire l’objet d’une consolidation au niveau du groupe. Comte-Bellot et de
 
 <!-- p. 143 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 131 -->
 
 Crevoisier (2021)184 ont estimé pour le CPO les effets potentiels d’un calcul du CIR au niveau du groupe, défini avec un seuil de détention de 95% pour les filiales, sur la base des liasses fiscales de 2016. Ils avaient ensuite actualisé leur estimation en appliquant le taux de croissance des créances de CIR entre 2016 et 2019 pour obtenir une estimation du rendement de la mesure de 470 M€ en 2019, reprise dans le rapport du CPO de 2022 sur les enjeux de la fiscalité en sortie de crise sanitaire185.
 
@@ -2680,7 +2545,6 @@ Le rendement d’une éventuelle suppression des allègements d’impôt sur le 
 [^184]: 184 Comte-Bellot A. et de Crevoisier L., La fiscalité de l’innovation : améliorer l’efficacité des dispositifs existants, poursuivre leur évaluation, CPO, octobre 2021 185 Conseil des prélèvements obligatoires, Redistribution, innovation, lutte contre le changement climatique : trois enjeux fiscaux majeurs en sortie de crise sanitaire, février 2022 186 Les ZFANG constituent un régime spécifique à l’outre qui n’est pas concerné par la recommandation du CPO.
 
 <!-- p. 144 -->
-<!-- entete-page: 132 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 <!-- tableau id=p144-t260 pages=144 -->
 - **Titre** : Tableau n° 13 :  coût des allègements d’IR et d’IS, liés aux principaux régimes zonés hors outre-mer (en M€)
@@ -2702,7 +2566,6 @@ Le rendement d’une éventuelle suppression des allègements d’impôt sur le 
 [^187]: 187 Arnal A. et Soulignac C., Panorama des dispositifs zonés d’exonération fiscale pour les entreprises, DGFIP analyses n° 5, novembre 2023.
 
 <!-- p. 145 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 133 -->
 
 #### Synthèse sur l’orientation n° 1
 
@@ -2723,7 +2586,6 @@ Par rapport à la situation de 2025, l’orientation n° 1 conduit à un allège
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 134 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 #### Orientation n° 2 : poursuivre l’allégement des impôts de production en privilégiant la suppression de la C3S
 
@@ -2740,7 +2602,6 @@ Le coût budgétaire net de la suppression de la C3S ressort ainsi à 4 423 M€
 [^188]: 188 Arnal A., Di Nallo U., Martin J. P. (2025), La réforme du taux statutaire de l’impôt sur les sociétés, à paraître.
 
 <!-- p. 147 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 135 -->
 
 <!-- tableau id=p147-t212 pages=147 -->
 - **Titre** : Tableau n° 15 :  Effets de la suppression de la C3S
@@ -2771,7 +2632,6 @@ Le coût budgétaire net de la suppression de la C3S ressort ainsi à 4 423 M€
 Le coût des régimes fiscaux et sociaux dérogatoires en faveur des heures supplémentaires est estimé pour 2025 à 1 787 M€ pour l’exonération d’impôt sur le revenu (PLF pour 2025, annexe Voies et moyens, tome I), 2 473 M€ pour les exonérations de cotisations salariales et 870 M€ pour les déductions de cotisations patronales (PLFSS, annexe 4).
 
 <!-- p. 148 -->
-<!-- entete-page: 136 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 À court terme, leur suppression procurerait en première analyse des recettes de même montant. Elles seraient cependant en partie compensées par des pertes d’impôt sur les sociétés si les entreprises maintenaient un niveau équivalent de masse salariale et diminuaient leurs profits ou par des pertes de TVA si elles ajustaient leur masse salariale, soit en réduisant les heures supplémentaires, soit en augmentant moins rapidement les salaires nets.
 
@@ -2792,7 +2652,6 @@ S’agissant de l’impôt sur le revenu, il est fait l’hypothèse que son aug
 L’incidence est plus incertaine pour les cotisations salariales ou patronales. Il est généralement considéré que le salaire net est rigide à proximité du SMIC, tandis qu’une part croissante des variations des cotisations serait répercutée dans la masse salariale (via le salaire net horaire ou le temps de travail) pour les rémunérations plus élevées. En analysant la suppression des déductions de cotisations patronales pour les entreprises de plus de 20 salariés sur les heures supplémentaires réalisée en 2012 (avant leur rétablissement en 2018), Cottet (2023)189 met en évidence que cette réforme n’avait pas entraîné de baisse des heures supplémentaires, mais ne parvient pas à identifier la façon dont le surcoût a été partagé entre entreprises et salariés. Compte tenu de cette incertitude, les effets sur l’industrie ont été calculés dans les deux hypothèses extrêmes d’une incidence portant intégralement sur les salariés ou sur les entreprises.
 
 <!-- p. 149 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 137 -->
 
 Lorsque l’incidence porte sur les entreprises, l’effet retour sur l’impôt sur les sociétés est calculé en utilisant le taux implicite moyen de 17,5% avant crédit d’impôts calculé par Arnal, Di Nallo et Martin (2025)
 
@@ -2803,7 +2662,6 @@ Lorsque l’incidence porte sur les salariés, l’effet retour sur la TVA est c
 [^189]: 189 Cottet S. (2023) 190 Arnal A., Di Nallo U., Martin J. P. (2025), La réforme du taux statutaire de l’impôt sur les sociétés, Insee-DGFiP, septembre 2025.
 
 <!-- p. 150 -->
-<!-- entete-page: 138 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 <!-- tableau id=p150-t224 pages=150 -->
 - **Titre** : Tableau n° 18 :   Effets de la suppression de la déduction de cotisations patronales sur les heures supplémentaires
@@ -2821,7 +2679,6 @@ Lorsque l’incidence porte sur les salariés, l’effet retour sur la TVA est c
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: TRACER UN CADRE FISCAL ET SOCIAL PLURIANNUEL POUR L’INDUSTRIE FRANÇAISE 139 -->
 
 #### Tableau n° 19 : Effets de la suppression de l’exonération de cotisations salariales sur les heures supplémentaires
 
@@ -2856,7 +2713,6 @@ Source : CPO (données : PLFSS pour 2025, annexe 4 et Urssaf)
 Au total, une suppression de la C3S compensée par la remise en cause des régimes fiscaux et sociaux dérogatoires sur les heures supplémentaires serait quasiment neutre pour les finances publiques. En fonction de la répartition de l’incidence de la mesure sur les cotisations entre salariés et entreprises, l’effet favorable sur l’industrie pourrait représenter jusqu’à un milliard d’euros (plus de quatre milliards sur l’ensemble des entreprises).
 
 <!-- p. 152 -->
-<!-- entete-page: 140 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 <!-- tableau id=p152-t236 pages=152 -->
 - **Titre** : Tableau n° 20 :  effets combinés de la suppression de la C3S et des régimes et sociaux dérogatoire sur les heures supplémentaires (orientation n° 2)

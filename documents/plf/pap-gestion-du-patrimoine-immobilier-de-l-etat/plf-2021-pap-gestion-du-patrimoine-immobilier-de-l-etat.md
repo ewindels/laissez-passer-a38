@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -102,7 +101,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## GESTION DU PATRIMOINE IMMOBILIER DE L'ÉTAT
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Gestion du patrimoine immobilier de l'État Mission PRÉSENTATION DU COMPTE PLF 2021 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -151,7 +149,6 @@ Le compte retrace :
 - le produit des redevances domaniales ou des loyers perçus par l’État, provenant des concessions ou autorisations de toute nature de la compétence du représentant du ministre chargé du budget dans le département, des concessions de logement dont l’État est propriétaire ou locataire et des locations d'immeubles de son domaine privé, ainsi que les redevances et les loyers du domaine public et privé dont le ministre des armées est le gestionnaire.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2021 Gestion du patrimoine immobilier de l'État PRÉSENTATION DU COMPTE Mission 9 -->
 
 2° en dépenses :
 
@@ -168,7 +165,6 @@ Le compte retrace :
 Les données concernant l’évolution des surfaces de bureaux utilisées par les services de l’État sont compilées dans le cadre de la constitution du document de politique transversale (DPT) consacré à la politique immobilière de l’État.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Gestion du patrimoine immobilier de l'État Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA MISSION
 
@@ -203,7 +199,6 @@ Les projets supérieurs à 5 millions d’euros hors Île-de-France et supérieu
 Aucun impact direct du plan de relance sur les programmes du compte d'affectation spéciale « Gestion du patrimoine immobilier de l’État » n'est prévu. Par définition, les projets immobiliers, souvent programmées et exécutées sur du long terme sur le programme 723 du CAS immobilier, seront distincts des opérations immobilières financées sur la mission relance, lesquelles devront avoir été intégralement engagées avant fin 2022, et pourront faire l'objet de redéploiements en cas de retards.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE DE LA MISSION Gestion du patrimoine immobilier de l'État Mission 11 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -242,12 +237,10 @@ Le résultat de l’indicateur 1.1 « Rendement d’occupation des surfaces : n
 L'amélioration du ratio m² de SUN / poste de travail est obtenue notamment par la réduction des surfaces occupées et leur réagencement qui est l'un des enjeux stratégiques de la politique immobilière de l’État. Plusieurs leviers d'action ont été définis pour réduire les coûts d'occupation dont l'optimisation des m² (suppression des m² vides/non occupés ou des m² sous-densifiés), la gestion des emprises (regroupement géographique des implantations) et la gestion des sites (multi-occupations). Pour autant, le ratio peut dans certains cas augmenter mécaniquement en cas de réduction des effectifs, et ne s'oriente à la baisse qu'à l'occasion des restructurations de service, c'est-à-dire sur une proportion plutôt modeste de l'ensemble du patrimoine à usage de bureaux. Dans ces conditions, la compensation à la baisse en totalité ou en partie des hausses mécaniques dues à l'attrition des effectifs est déjà une cible ambitieuse.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Gestion du patrimoine immobilier de l'État Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2021 -->
 
 Le dernier résultat connu est celui de l’année 2019, avec un ratio de 14,4 m². Ce résultat confirme la tendance pluriannuelle à la baisse constatée depuis 2012 (15,98 m²) et s’inscrit positivement dans l'orientation de la politique immobilière de l’État et dans la volonté de dynamiser le rendement d’occupation des surfaces de bureaux occupées par les services de l’État.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2021 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Gestion du patrimoine immobilier de l'État Mission 13 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -265,7 +258,6 @@ Le dernier résultat connu est celui de l’année 2019, avec un ratio de 14,4 
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Gestion du patrimoine immobilier de l'État Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2021 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES
 
@@ -296,7 +288,6 @@ L'impact des cessions « loi du 18 janvier 2013 » sur les ressources du CAS e
 Le taux annuel moyen de décote dépend fortement des caractéristiques des opérations réalisées dans l’année. Ces caractéristiques varient chaque année en fonction des projets présentés et acceptés par l’État. À titre d’exemple, ces caractéristiques peuvent être la valeur du bien, la mixité sociale du projet, les facteurs de renchérissement du coût de construction (caractéristiques du sol, par exemple), la zone géographique (A1, B1, B2 ou C).
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2021 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Gestion du patrimoine immobilier de l'État Mission 15 -->
 
 Pour chaque opération, la décote dépend, au cas par cas, du projet concret, dans les limites posées par les dispositions législatives et réglementaires qui encadrent le dispositif. Il est donc possible que deux opérations a priori similaires, par exemple la construction de logements PLAI, donnent lieu à un taux de décote différent.
 
@@ -307,7 +298,6 @@ Ce dispositif vise à éviter les usages abusifs du mécanisme de décote DUFLOT
 Par ailleurs, au 31 décembre 2019, 9 biens ont été cédés à l'euro symbolique cette même année (cessions relevant des dispositions spécifiques relatives aux terrains militaires) pour un prix de cession fixe de 1€ et un taux de décote de 100 % représentant une décote de 17 550 440 €. Le coût cumulé total depuis l’existence du dispositif (2009) s’élève à 273 857 022 €.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Gestion du patrimoine immobilier de l'État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2021 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -338,7 +328,6 @@ Par ailleurs, au 31 décembre 2019, 9 biens ont été cédés à l'euro symboliq
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2021 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Gestion du patrimoine immobilier de l'État Mission 17 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -369,7 +358,6 @@ Par ailleurs, au 31 décembre 2019, 9 biens ont été cédés à l'euro symboliq
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Contribution des cessions immobilières au désendettement de l'État Programme n° 721 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -386,7 +374,6 @@ Aucune programmation de crédits n'est envisagée pour 2021.
 Il n'est donc pas retenu d'indicateur de performance pour ce programme.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2021 Contribution des cessions immobilières au désendettement de l'État PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 721 21 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -429,7 +416,6 @@ Il n'est donc pas retenu d'indicateur de performance pour ce programme.
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Contribution des cessions immobilières au désendettement de l'État Programme n° 721 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -459,7 +445,6 @@ Il n'est donc pas retenu d'indicateur de performance pour ce programme.
 Le montant des engagements non couverts par des paiements au 31/12/2020 est égal à zéro.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2021 Contribution des cessions immobilières au désendettement de l'État PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 721 23 -->
 
 ### Échéancier des CP à ouvrir
 
@@ -478,7 +463,6 @@ En l'absence de programmation de crédits pour 2021, il n'y a pas de CP demandé
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -509,7 +493,6 @@ S'agissant en particulier de l'entretien à la charge du propriétaire, (qui à 
 Le responsable de programme recherche une sélectivité accrue dans ses choix. Il s'agit notamment des travaux lourds et de remise en état, pour lesquels, en dehors des ressources qui doivent rester allouées aux opérations d'entretien préventif, une plus grande concentration des dépenses sur un nombre restreint de projets exemplaires et structurants est recherchée.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2021 Opérations immobilières et entretien des bâtiments de l'État PRÉSENTATION STRATÉGIQUE Programme n° 723 27 -->
 
 La charte de gestion du CAS « Gestion du patrimoine immobilier de l’État » recense les règles de gestion et le rôle de chaque intervenant dans un souci de clarté et de lisibilité. Une équipe dédiée de la direction de l’immobilier de l’État est en contact régulier avec les responsables de BOP dans une logique interministérielle de dialogue de gestion et dans le cadre de la procédure budgétaire classique.
 
@@ -524,7 +507,6 @@ Les objectifs du programme 723 visent à rendre compte pour partie de la perform
 ### INDICATEUR 1.1 Surfaces de bureaux remis au Domaine, inoccupées depuis 36 mois ou plus
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -559,7 +541,6 @@ Mode de calcul : Calcul d’un taux entre le total de la valeur nette comptable 
 Valeur nette comptable bureaux remis au Domaine depuis 36 mois x     100 Valeur nette comptable bureaux remis au Domaine au 31/12/N
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2021 Opérations immobilières et entretien des bâtiments de l'État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 723 29 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -572,7 +553,6 @@ Les cibles annuelles ont été déterminées en fonction d'un objectif de diminu
 De façon plus globale, l'herméneutique de l'indicateur implique de le recontextualiser : les immeubles de bureau les plus aisément réemployables ont été cédés ou réutilisés à d'autres fins, et la valeur des biens plus difficilement réemployables est en tendance haussière. Dès lors, les prévisions d'évolution de l'indicateur demeurent relativement prudentes.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -603,7 +583,6 @@ De façon plus globale, l'herméneutique de l'indicateur implique de le recontex
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 31 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -632,7 +611,6 @@ De façon plus globale, l'herméneutique de l'indicateur implique de le recontex
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- tableau id=p032-t226 pages=32 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -651,7 +629,6 @@ De façon plus globale, l'herméneutique de l'indicateur implique de le recontex
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2021 Opérations immobilières et entretien des bâtiments de l'État JUSTIFICATION AU PREMIER EURO Programme n° 723 33 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -682,7 +659,6 @@ La décomposition par action permet de ventiler l’utilisation des crédits du 
 - les travaux lourds de gros entretien et de renouvellement des équipements, liés à la sécurité des biens et des personnes, à la remise aux normes réalisée au regard des objectifs de performance énergétique ou des impératifs de mise en accessibilité des bâtiments publics, sur l’action 14.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -711,7 +687,6 @@ La décomposition par action permet de ventiler l’utilisation des crédits du 
 Le solde prévisionnel des engagements non couverts par des paiements au 31 décembre 2020 concerne des dépenses immobilières ne permettant pas, au regard de leur nature, une gestion en AE et CP au cours de la même année. Il s'agit d'opérations de marchés, pouvant nécessiter une mobilisation importante d’AE engagées initialement en totalité, dont la couverture par des crédits de paiement s’effectuera les années suivantes.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2021 Opérations immobilières et entretien des bâtiments de l'État JUSTIFICATION AU PREMIER EURO Programme n° 723 35 -->
 
 Cette évaluation est réalisée sur la base des restes à payer au 31/12/2019 des BOP ministériel et régionaux au titre de leurs projets immobiliers et de leurs dépenses d'entretien du propriétaire, soit au total 519,15 M€.
 
@@ -724,7 +699,6 @@ La prévision de dépenses 2021 du programme n° 723 s’élève à 275 M€ e
 Comme indiqué supra, il n’y aura ni engagement ni paiement de dépenses sur le BOP Armées du programme 723 en 2021. La programmation prévue initialement sur le CAS pour cette annuité sera portée sur le budget général par les crédits ministériels. Une bascule technique des engagements juridiques non soldés pris sur le programme 723 au cours de l'année 2020 et des années précédentes sera ainsi réalisée vers les programmes concernés du ministère des Armées.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -766,7 +740,6 @@ La crise sanitaire du printemps 2020 pèsera manifestement sur ces montants. En 
 Le responsable du programme 723 a lancé une enquête auprès de ses responsables de budget opérationnel (RBOP) pour estimer les projets susceptibles d’être reportés en raison de la crise sanitaire. Parmi les RBOP ayant répondu au sondage, peu sont en mesure de déterminer ou de chiffrer les projets qui seraient décalés en 2021.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2021 Opérations immobilières et entretien des bâtiments de l'État JUSTIFICATION AU PREMIER EURO Programme n° 723 37 -->
 
 Pour mesurer et limiter les impacts de la crise, la DIE poursuit son accompagnement et s’informe régulièrement auprès des responsables de BOP porteurs des projets. Pour chacun des projets, les calendriers sont actualisés au fil de l’eau.
 
@@ -801,7 +774,6 @@ Elles concernent principalement :
 - les dépenses de prestations intellectuelles (études, assistance à la maîtrise d'ouvrage, etc.), de frais divers (publication, etc.) relatives à des opérations lorsqu'elles ne peuvent être rattachées à des acquisitions, constructions ou travaux structurants.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ACTION 6,6 %
 
@@ -835,7 +807,6 @@ Les audits, expertises et diagnostics peuvent être financés sur le programme d
 - de diagnostics préalables à des opérations lourdes devant permettre de juger de l’opportunité et de la faisabilité d’une opération donnée.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2021 Opérations immobilières et entretien des bâtiments de l'État JUSTIFICATION AU PREMIER EURO Programme n° 723 39 -->
 
 <!-- tableau id=p039-t150 pages=39 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -883,7 +854,6 @@ Pour l’année 2021, 14,4 % de l'enveloppe totale du programme seront consacré
 Le taux s'élève à 29,3 % de l’enveloppe dédiée à l'entretien du propriétaire (c'est-à-dire hors action n° 11).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p040-t150 pages=40 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -925,7 +895,6 @@ Les travaux lourds à la charge du propriétaire, sont scindés en deux rubrique
 - des travaux de remise en état du bâti ou de ses équipements suite à une dégradation continue d’un bien. À la différence de la maintenance corrective, ces travaux n’interviennent pas suite à une défaillance ou à la constatation d’un dégât mais compte tenu de la nécessité de remettre le bien à niveau, c’est-à-dire dans un état satisfaisant de fonctionnement et d’utilisation.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2021 Opérations immobilières et entretien des bâtiments de l'État JUSTIFICATION AU PREMIER EURO Programme n° 723 41 -->
 
 Des crédits seront également consacrés en 2021 au financement du programme d’actions d’économies d’énergie à gains rapides « TIGRE » créé par la DIE en 2020 pour les opérations qui n’auront pas été soldées en 2020 (paiements prévisionnels de 25 M€). Doté de 20 M€ en 2020, ce programme vise à massifier les actions d’économie d’énergie à faible investissement dans les bâtiments de l’État, à travers 4 axes :
 
@@ -968,7 +937,6 @@ Il s’agit, en pratique, de remédier à des situations de vétusté et d’obs
 Les crédits de cette action sont majoritairement inscrits en investissement (62 % en AE et 66 % en CP), même si en gestion, certaines dépenses effectuées peuvent relever du fonctionnement.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Relèvent principalement de l'investissement, les dépenses d'entretien à la charge du propriétaire de gros entretien-renouvellement (GER), de travaux lourds de remise aux normes, d'amélioration de la performance énergétique, des agendas d'accessibilité programmés (Ad'ap).
 
@@ -981,7 +949,6 @@ En effet, dans le cadre de son schéma directeur immobilier, la Présidence de l
 Une décision a été signée au titre de 2019 par la responsable du programme 723 pour un premier versement de 5,62 M€ à l'été 2019 au profit des Pouvoirs publics. En complément du montant déjà versé en 2019, un versement d'un montant de 6,5 M€ a été réalisé au titre de 2020. Il s'agit d'un préfinancement correspondant à la prochaine cession ou valorisation locative d'un bien dont la Présidence n'aura plus l'utilité à l'issue des travaux.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2021 Opérations immobilières et entretien des bâtiments de l'État JUSTIFICATION AU PREMIER EURO Programme n° 723 43 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 

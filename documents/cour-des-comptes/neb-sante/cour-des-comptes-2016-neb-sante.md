@@ -30,7 +30,6 @@ errata: []
 # 2016
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Santé
 
@@ -41,12 +40,10 @@ errata: []
 ###### 0,4 % du budget général hors R & D
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ###### Nombre de dépenses fiscales : 10
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION SANTÉ 5 -->
 
 ###### Principaux opérateurs :
 
@@ -69,7 +66,6 @@ errata: []
 - Institut de veille sanitaire (InVS) - fusionné au sein de l’ANSP en cours d’exercice
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ## Synthèse
 
@@ -88,7 +84,6 @@ Les crédits retracés par les deux programmes (183 et 204) de la mission ne son
 L’exécution du programme 183 reste caractérisée, comme les exercices précédents, par la dynamique des dépenses d’AME de droit commun, qui a nécessité l’ouverture de crédits supplémentaires (85,7 M€) en LFR et accru la dette accumulée par l’État vis-à-vis de la CNAMTS au titre du financement de l’AME. La sous-budgétisation du programme 183 apparaît néanmoins moins marquée que lors des exercices précédents, l’écart entre programmation et réalisation s’étant réduit pour la quatrième année consécutive.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION SANTÉ 7 -->
 
 ###### Une contrainte forte pesant sur le programme 204
 
@@ -107,7 +102,6 @@ Comme les années précédentes, la soutenabilité de la programmation initiale 
 La multiplication des contentieux liés au valproate de sodium (Dépakine) constitue un risque significatif pour la soutenabilité du programme 204. Les coûts de procédure, d’expertise et d’indemnisation, qui ont fait l’objet d’une budgétisation forfaitaire de 10 M€ pour l’exercice 2017, pourraient s’élever à près de 80 M€ en année pleine.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ###### Un partage des responsabilités et des charges entre l’État et l’assurance maladie qui n’apparaît pas stabilisé
 
@@ -122,7 +116,6 @@ Le coût des neuf dépenses fiscales de la mission Santé en 2016 (dont le péri
 En dépit de l’importance de ce montant, et malgré l’obligation introduite par la loi de programmation des finances publiques, une évaluation de leur efficacité n’est toujours pas programmée.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION SANTÉ 9 -->
 
 #### Les recommandations de la Cour
 
@@ -141,7 +134,6 @@ Des évolutions significatives ont en revanche été mises en œuvre dans le cad
 Si le décroisement des responsabilités et des financements ainsi mis en œuvre semble aller dans le sens d’une simplification de bon aloi, il n’est pas manifeste qu’il ait procédé d’une vision préalable d’ensemble des rôles respectifs de l’État et de l’assurance maladie en matière de pilotage des politiques de santé. L’attrition progressive des crédits portés par le programme 204 (-31% entre 2014 et 2017) peut également interroger quant à l’affaiblissement de la capacité d’action et de pilotage de l’État en matière de politique de santé.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ##### Les recommandations formulées au titre de la gestion 2016
 
@@ -154,7 +146,6 @@ Recommandation n° 4 : Fonder les hypothèses de budgétisation initiale de l’
 Recommandation n° 5 : Procéder à un renouvellement de la maquette de performance du programme 183, dont certains des indicateurs paraissent peu opérants
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION SANTÉ 11 -->
 
 ## Sommaire
 
@@ -177,7 +168,6 @@ Introduction ...................................................................
 ###### 4.1 Le suivi des recommandations formulées au titre de 2015... 47 4.2 Récapitulatif des recommandations formulées au titre de la gestion 2016 ......................................................................... 49
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ## Introduction
 
@@ -196,7 +186,6 @@ Le programme 183 « Protection maladie » (754 M€ en CP = AE en PLF 2016), sou
 [^1]: 1 L’UO correspondante, confiée à la DAJ, dépend des deux BOP (DGOS et DGS).
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION SANTÉ 13 -->
 
 - le Fonds d’indemnisation des victimes de l’amiante (action 03) est chargé d’assurer la réparation des préjudices subis par les victimes de l’amiante. Outre la dotation budgétaire de l’État, les ressources du fond sont constituées majoritairement par la contribution de la branche AT-MP. Le PLF 2016 prévoyait une participation de l’État à son budget de 10 M€ (après deux années de participation nulle en 2013 et 2014, compte tenu du niveau important de réserves du fonds égal à 47 M€ fin 2012, et une participation de 10 M€ en 2015).
 
@@ -205,7 +194,6 @@ Les crédits retracés par ces deux programmes ne sont toutefois pas représenta
 L’autre caractéristique essentielle de la mission Santé réside dans le fait qu’elle ne comporte que des crédits relevant des titres 3 (dépenses de fonctionnement et subventions pour charges de service public) et 6 (dépenses d’intervention), à l’exclusion des titres 5 (dépenses d’investissement) et 2 : les crédits de rémunération des personnels concourant aux actions de la mission figurent en effet dans le programme 124 « Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative » de la mission Solidarité, insertion et égalité des chances.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 # 1 L’EXÉCUTION DE LA DEPENSE
 
@@ -230,7 +218,6 @@ La programmation initiale du programme 204 a été établie, dans le respect de 
 - stricte application aux opérateurs de l’objectif d’économies transversales sur les dépenses de fonctionnement et de personnel.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION SANTÉ 15 -->
 
 Sur cette base, la loi de finances initiale pour 2016 prévoit un montant de 498 125 083 en CP et de 496 825 083 M€ en AE, contre 515 070 444 € en AE=CP en 2015, soit une baisse de 3,5% en AE. L’essentiel de cette baisse a été porté par les SCSP, en baisse de 5,2 % en CP (301 M€ à 285,4 M€).
 
@@ -255,7 +242,6 @@ Le montant de la dotation aux soins urgents (40 M€) était fixé au même nive
 Par ailleurs, la dotation FIVA était également augmentée, par amendement, de 10 M€ en 2015 à 13,4 M€, afin «de permettre au FIVA de financer la remise gracieuse sur indus d’indemnisation de victimes de l’amiante consécutivement à un contentieux gagné par le FIVA ».
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ###### 1.2.2.2 La qualité et la sincérité de la programmation
 
@@ -270,7 +256,6 @@ Les hypothèses de budgétisation retenues en 2016 sont strictement identiques �
 Il convient néanmoins de souligner qu’au regard des montants débloqués ultérieurement en LFR, la sous-budgétisation apparaît de moindre ampleur que les exercices précédents, et en baisse continue.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION SANTÉ 17 -->
 
 <!-- tableau id=p017-t206 pages=17 -->
 - **Titre** : Tableau n° 1 : Montants de CP ouverts pour le programme 183 par les LFR (en M€)
@@ -291,7 +276,6 @@ La LFI a procédé à des ouvertures en CP supérieures d’1,3 M€ aux ouvertu
 [^2]: 2 Le montant des crédits programmés atteignait 12 788 000 € en AE / CP et les dernières prévisions d’exécution 20 984 291 €, soit un besoin de financement supplémentaire de 8 196 291 €. 3 L’avis du CBCM soulignait qu’il était d’ores et déjà envisagé, au stade de la programmation, une majoration de la dotation versée à l’agence, soit un besoin complémentaire de 2,23 M€ par rapport aux crédits disponibles, nécessitant un redéploiement entre OP. Par ailleurs, la dette de l’Agence atteignait près de 22 M€ au titre de l’exécution 2014.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ###### L’emprunt contracté par l’agence de santé de Wallis-et-Futuna
 
@@ -310,7 +294,6 @@ Les deux programmes de la mission ont connu une évolution différenciée. Le pr
 [^5]: 5 Les crédits de fonctionnement de l’agence ont été transférés depuis le 1er janvier 2013 du programme 123 « Conditions de vie Outre-mer » au programme 204 (les crédits d’investissement restant portés par le programme 123).
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION SANTÉ 19 -->
 
 ##### 1.2.1 Une mise en réserve qui n’a de portée que pour le programme 204
 
@@ -342,7 +325,6 @@ Le montant de la réserve initiale du programme 204 a été fixé à 28 032 354 
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 L’évolution de la réserve en cours de gestion est résumée dans le tableau ci-après :
 
@@ -370,7 +352,6 @@ S'agissant de la ventilation de la réserve de précaution, l'AME « soins urgen
 À l’exception de crédits mis en réserve sur la ligne « autres dispositifs d’AME », qui ont fait l’objet d’une annulation à hauteur de 240 000 €, l’intégralité de la réserve initiale a été dégelée en fin de gestion pour abonder le financement de l’AME de droit commun :
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION SANTÉ 21 -->
 
 <!-- tableau id=p021-t194 pages=21 -->
 - **Titre** : Tableau n° 4 :  Gestion de la réserve du programme 183
@@ -406,7 +387,6 @@ Le programme 204 a fait l’objet de nombreux mouvements de crédits au cours de
 - une ouverture de crédits de 0,01 M€ par la loi de finances rectificative du 29 décembre 2016, au titre de la réserve parlementaire.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 <!-- tableau id=p022-t194 pages=22 -->
 - **Titre** : Tableau n° 5 : Mouvements de crédits du programme 204
@@ -448,7 +428,6 @@ Pour le programme 183, les projections actualisées ont conduit à solliciter un
 Source Cour, d’après les informations du CBCM
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION SANTÉ 23 -->
 
 ##### 1.2.3 Des redéploiements de crédits au sein des programmes
 
@@ -465,7 +444,6 @@ Conformément aux observations du CBCM, qui avait fait figurer, tant en 2015 qu�
 Il serait à cet égard souhaitable que la dotation initiale de l’agence soit calibrée à due concurrence de ses besoins réels, afin que la couverture de ses dépenses ne dépende pas de redéploiements de crédits, en gestion, dans un contexte déjà particulièrement contraint pour le responsable du programme 204, et que l’agence n’accumule une nouvelle dette. L’augmentation de 2 M€ entre le PLF 2016 et le PLF 2017 de la dotation initiale de l’agence, ainsi portée à 30,5 M€, constitue un pas dans la bonne direction.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 S’agissant du programme 183, des redéploiements de crédits ont été effectués de l’action FIVA, à hauteur de 1 072 000€, et de la ligne « autres dispositifs d’AME » à hauteur de 968 437 €, vers l’action « AME de droit commun ».
 
@@ -476,7 +454,6 @@ S’agissant du programme 183, des redéploiements de crédits ont été effectu
 L’exécution 2016 de la mission Santé s’écarte de près de 90 M€ de la trajectoire prévue par la loi de programmation pluriannuelle 2014-2019, qui plafonnait les crédits consommés à 1,296 Md €. Cet écart est entièrement imputable à la dynamique de l’AME de droit commun, de laquelle résulte un dépassement à hauteur de 130 M€ du plafond de crédits prévu pour le programme 183.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION SANTÉ 25 -->
 
 <!-- tableau id=p025-t206 pages=25 -->
 - **Titre** : Tableau n° 7 : Comparaison de l’exécution aux plafonds prévus par la LPFP 2014-2019
@@ -503,7 +480,6 @@ Seul le programme 204 a contribué à la réalisation de l’objectif d’écono
 Les économies dégagées sur le programme 204, égales à 34 062 233 € en 2016, correspondent aux annulations opérées par décret au cours de l’exercice, desquelles ont été retranchées la dotation complémentaire (à hauteur de 4,92 M€) affectée en cours d’exercice à l’Agence de santé de Wallis-et-Futuna pour couvrir l’insuffisance de la budgétisation initiale, les
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 <!-- tableau id=p026-t145 pages=26 -->
 |  |
@@ -530,7 +506,6 @@ Source : Ministère
 La budgétisation du programme 183 pour l’exercice 2017 présente, comme tous les ans, de forts risques d’insoutenabilité. La programmation de dépenses d’AME de droit commun, établie à 772,55 M€, soit à un niveau correspondant à « l’évolution tendancielle de la dépense avec un effort de budgétisation de 76,2 M€ par rapport à 2016 », reste inférieure aux dépenses réellement encourues par la CNAMTS au titre de l’exercice 2016
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION SANTÉ 27 -->
 
 (782,7 M€ ). Une telle prévision de dépenses, dans un contexte d’évolution très dynamique des effectifs de bénéficiaires d’AME, et sans que ne soit avancée d’autre piste d’économies qu’« une diminution du coût moyen des dépenses de santé prises en charge prenant en compte les économies réalisées dans le cadre de l’objectif national de dépenses d’assurance maladie pour 2017, qui intègrent notamment les résultats de la lutte contre la fraude et des mesures visant à contenir les dépenses de médicaments », apparaît pour le moins optimiste.
 
@@ -551,7 +526,6 @@ Le PLF prévoit néanmoins le transfert à l’assurance maladie du financement 
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ##### 1.4.2 Une soutenabilité à moyen-terme que pourrait fragiliser l’indemnisation des victimes de la Dépakine
 
@@ -590,7 +564,6 @@ Seul le programme 204 présente des restes à payer, relativement stables d’un
 Les contentieux liés à l’indemnisation des victimes du valproate de sodium (Dépakine) constituent un risque significatif pour la soutenabilité du programme 204. L’État pourrait être en effet amené à supporter, dans les années à venir, le coût des indemnités versées par l’ONIAM.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION SANTÉ 29 -->
 
 L’impact budgétaire des procédures d’indemnisation a été partiellement pris en compte dans le cadre de la LFI 2017. Un amendement gouvernemental au PLF a ainsi augmenté la dotation du programme 204 de 10 M€, afin de couvrir les dépenses de fonctionnement liés à l’activité du collège d’experts et du comité d’indemnisation, estimés au minimum à 3 M€ annuels6, et les premiers frais d’expertises nécessaires à la recherche de l’imputabilité des dommages au médicament, (dont le coût unitaire est estimé entre 1 000 et 5 000 euros par expertise). Il n’est pas prévu en revanche que le versement d’indemnités intervienne dès l’exercice 2017, au vu des délais de procédure.
 
@@ -609,7 +582,6 @@ La dépense annuelle au titre du dispositif Dépakine est donc estimée en anné
 [^6]: 6 Réponses du programme 204 au questionnaire du CBCM en vue du CRG du 21 septembre 2016
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 # 2 LES GRANDES COMPOSANTES DE LA DEPENSE
 
@@ -634,7 +606,6 @@ Les dépenses de personnel de la mission étant supportées par le programme 124
 En 2016, le titre 6 a ainsi représenté ainsi 79 % des crédits disponibles en CP. Si l’on y ajoute les subventions pour charges de service public versées aux opérateurs, on constate que les « transferts » représentent la quasi-totalité (99%) de la mission Santé.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION SANTÉ 31 -->
 
 ### 2.1 Des opérateurs indispensables à l’exécution du programme 204
 
@@ -667,7 +638,6 @@ Huit opérateurs bénéficient d’une subvention pour charges de service public
 Une refonte majeure du périmètre des opérateurs du programme a néanmoins été mise en œuvre par l’ordonnance du 14 avril 2016 et le décret du 27 avril 2016 portant création de l’agence nationale de santé publique, qui, tel que le prévoyait la loi de modernisation de notre système de santé, regroupe l’ensemble des missions et moyens des agences sanitaires dédiés à la protection des populations (l’InVS, l’INPES , l’EPRUS) et du GIP ADALIS.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ##### 2.1.2 Un impact budgétaire non perceptible de la fusion en 2016
 
@@ -692,7 +662,6 @@ La nouvelle agence est réinscrite dans le cadre du PLF 2017 dans une trajectoir
 À périmètre constant, la SCSP de l’ANSP diminue de 90 M€ en LFI 2016 à 87,5 M € en LFI 2017, soit une baisse de 2,7%, très légèrement supérieure à la réduction des SCSP tous opérateurs confondus (-2,5% à périmètre constant). La fusion apparaît à cet égard n’avoir un impact qu’encore modeste sur la programmation initiale 2017.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION SANTÉ 33 -->
 
 ##### 2.1.3 Un effort de réduction des emplois
 
@@ -723,7 +692,6 @@ La diminution apparaît plus marquée en exécution (- 61 ETPT par rapport à l�
 [^7]: 7 Les emplois de l’ANSES relèvent du programme 206.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 A contrario, si la dotation initiale des opérateurs en emplois hors plafond est restée stable entre la LFI 2015 et la LFI 2016, le nombre d’emplois exécutés a augmenté de 1%.
 
@@ -752,7 +720,6 @@ Les subventions allouées au titre du programme 204 aux opérateurs de la missio
 Les SCSP allouées aux opérateurs du programme ont été amputées de près de 15 M€, en tenant compte de l’évolution à la baisse du plafond d’emplois, entre la programmation 2015 et la programmation 2016, d’économies attendues sur les dépenses de fonctionnement et de la mise à contribution des fonds de roulement. En exécution, le montant des SCSP versé aux opérateurs de la mission diminue dans des proportions comparables (-11 M€, soit -4% par rapport à l’exécution 2015).
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION SANTÉ 35 -->
 
 <!-- tableau id=p035-t206 pages=35 -->
 - **Titre** : Tableau n° 14 : Montant des SCSP versées aux opérateurs en 2015 et 2016
@@ -791,7 +758,6 @@ Deux opérateurs ont bénéficié de crédits budgétaires hors SCSP du programm
 Le calcul de la réserve de précaution applique la répartition définie par la LFI, pour 2015, soit 0,5% pour les crédits de titre 2 (les frais de personnels) et 8% pour les crédits hors titre 2. Le montant de la SCSP nette reversée aux opérateurs est de 258,97 M€. Outre la réserve de précaution, certains opérateurs ont vu le montant de leur SCSP nette diminué d’un surgel. Ce surgel a été réparti par opérateurs en fonction de leurs priorités stratégiques et du niveau de leurs fonds de roulement.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ### 2.2 En dehors des subventions pour charges de service public, des dépenses de fonctionnement minimes
 
@@ -818,7 +784,6 @@ Les dépenses d’intervention du programme 183 sont liées à l’aide médical
 Les dépenses du programme 183 ont évolué de la façon suivante :
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION SANTÉ 37 -->
 
 <!-- tableau id=p037-t194 pages=37 -->
 - **Titre** : Tableau n° 17 :  Évolution des dépenses du programme 183
@@ -845,7 +810,6 @@ La croissance des dépenses d’intervention du programme 183 entre l’exécuti
 L’évolution de la dépense d’AME de droit commun est tributaire en premier lieu de la croissance des effectifs de bénéficiaires et de consommants, retracée dans le tableau ci-après, qui sous-tend la dynamique de la dépense tendancielle. La croissance des effectifs de bénéficiaires s’est maintenue à un niveau élevé (+4,1%) en 2016, quand bien même elle a légèrement fléchi par rapport à 2015 (+5,4%).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 <!-- tableau id=p038-t206 pages=38 -->
 - **Titre** : Tableau n° 18 :  Évolution du nombre de bénéficiaires et de consommants d’AME de droit commun
@@ -874,7 +838,6 @@ Si la dette accumulée au titre des exercices antérieurs à 2015 a fait l’obj
 [^8]: 8 Moyenne sur les trois premiers trimestres
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION SANTÉ 39 -->
 
 TVA, l’exécution des exercices 2015 et 2016 a donné lieu à la reconstitution d’une dette de 11,5 M€.
 
@@ -899,7 +862,6 @@ Les dépenses d’intervention du programme ont diminué de façon significative
 Outre les crédits alloués aux ARS au titre du FIR, qui représentent 55% du total, ces dépenses d’intervention recouvrent essentiellement des subventions aux associations, à divers établissements publics (notamment l’agence de Wallis-et-Futuna, divers instituts de recherche et universités) et aux comités de protection des personnes.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 <!-- tableau id=p040-t206 pages=40 -->
 - **Titre** : Tableau n° 20 :  Répartition des dépenses d’intervention du programme 204
@@ -928,7 +890,6 @@ Il convient de souligner que l’État se désengagera complètement, à compter
 [^9]: 9 Elles ne sont pas opérateurs du programme 204 mais du programme 124 qui leur verse leurs subventions pour charges de services publics.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION SANTÉ 41 -->
 
 ###### Autres subventions
 
@@ -945,7 +906,6 @@ S’agissant de l’évaluation de leur efficience et de leur efficacité prévu
 [^10]: 10 Voir tableau ci-après.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 <!-- tableau id=p042-t194 pages=42 -->
 - **Titre** : Tableau n° 21 :  Évolution des dépenses fiscales de la mission Santé
@@ -970,7 +930,6 @@ S’agissant de l’évaluation de leur efficience et de leur efficacité prévu
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION SANTÉ 43 -->
 
 # 3 LA QUALITE DE LA GESTION
 
@@ -999,7 +958,6 @@ La sincérité de la budgétisation initiale du programme 183 apparaît sujette 
 Comme souligné précédemment, la sous-budgétisation du programme est néanmoins moins marquée que lors des exercices précédents, au regard de l’évolution des montants de crédits supplémentaires autorisés par la LFR.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ### 3.2 Une maquette de performance renouvelée
 
@@ -1016,7 +974,6 @@ La réduction du nombre d’indicateurs a été poursuivie : cinq indicateurs (r
 Le maintien de certains des indicateurs du programme 183 est discutable. Ainsi, le résultat relatif au deuxième sous-indicateur de l’indicateur 1.2 (pourcentage des dossiers contrôlés par entretien et ayant conduit à un refus du droit à l’AME) pour l’exercice 2015 n’a pas été documenté, plus d’un an après la clôture de l’exercice. La DSS a indiqué à ce sujet qu’elle travaillait à l’élaboration d’un nouvel indicateur plus pertinent. De même, la cible et le résultat afférents à l’indicateur 1.2 (pourcentage des dossiers présentant des ressources nulles contrôlés) n’ont pas varié de 100% depuis 3 ans, ce qui interroge sur l’utilité opérationnelle d’un tel indicateur, en tant que variable de pilotage du dispositif.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION SANTÉ 45 -->
 
 ##### 3.2.2 Des indicateurs de qualité de service dont l’évolution apparaît globalement conforme aux objectifs
 
@@ -1040,7 +997,6 @@ Les six indicateurs du programme 183 peuvent être assimilés à des indicateurs
 L’évolution des résultats au cours des exercices 2015 et 2016 apparaît conforme aux cibles fixées.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 <!-- tableau id=p046-t206 pages=46 -->
 - **Titre** : Tableau n° 23 :  Évolution des cibles et résultats des indicateurs du programme 183
@@ -1058,7 +1014,6 @@ L’évolution des résultats au cours des exercices 2015 et 2016 apparaît conf
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION SANTÉ 47 -->
 
 # 4 LES RECOMMANDATIONS DE LA COUR
 
@@ -1077,7 +1032,6 @@ L’état des réflexions en matière d’évaluation des dépenses fiscales de 
 Recommandation n° 3 : Clarifier dans la loi de finances la répartition des responsabilités et des charges avec les autres financeurs de la politique de santé, en particulier l’assurance maladie.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 La recommandation formulée par la Cour en 2015 visait à prévenir les reports de charges du budget de l’État vers l’assurance maladie, observés tant sur le programme 183  (forfaitisation des remboursements de l’État à l’assurance maladie s’agissant de l’aide médicale « soins urgents ») que sur le programme 204 (transfert du financement de la formation médicale initiale, de l’ATIH et du CNG, qui conduisait à faire disparaître de nombreuses informations quant aux objectifs poursuivis par la politique publique de santé et aux moyens qui lui sont consacrés).
 
@@ -1090,7 +1044,6 @@ La simplification des circuits de financement ainsi mise en œuvre semble faire 
 Il ne semble pas, néanmoins, que ces modifications de la répartition des compétences entre assurance maladie et État aient procédé d’une vision d’ensemble de leurs rôles respectifs, et notamment que les principes présidant au maintien de tel opérateur dans le giron de l’État ou au transfert de tel autre à l’assurance maladie aient été explicités. On peut s’inquiéter au demeurant de l’affaiblissement de la capacité d’action et de pilotage de l’État en matière de politique de santé, au regard du désengagement budgétaire dont a témoigné l’évolution des crédits du programme 204 au cours des derniers exercices (-31% entre 2014 et 2017).
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION SANTÉ 49 -->
 
 <!-- tableau id=p049-t206 pages=49 -->
 - **Titre** : Tableau n° 24 : Les mesures de transferts entre l’Etat et l’assurance maladie entre 2014 et 2017
@@ -1113,7 +1066,6 @@ La DSS n’a pas réalisé d’estimation rigoureuse des économies attendues de
 Recommandation n° 1 : Procéder à la revue des dépenses fiscales de la mission Santé afin de pouvoir évaluer leur pertinence, mais aussi proposer leur suppression, leur diminution, leur meilleur ciblage, voire leur réaffectation.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Recommandation n° 2 : Donner à la répartition des compétences entre l’État et l’assurance maladie et au décroisement des financements des opérateurs un cadre rationnel stabilisé, déterminant clairement et explicitement le partage des rôles entre l’un et l’autre en matière de pilotage de la politique de santé et de financement de la prise en charge des soins.
 

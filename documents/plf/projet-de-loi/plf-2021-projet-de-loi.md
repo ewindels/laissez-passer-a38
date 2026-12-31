@@ -19,7 +19,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # PROJET DE LOI DE FINANCES POUR 2021
 
@@ -165,7 +164,6 @@ errata: []
 # Exposé général des motifs
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Projet de loi de finances EXPOSÉ GÉNÉRAL DES MOTIFS PLF 2021 -->
 
 #### Orientations générales et équilibre budgétaire du projet de loi de finances pour 2021
 
@@ -188,7 +186,6 @@ Grâce aux importants efforts de redressement des comptes publics réalisés en 
 En 2020, le solde public connaît une forte dégradation et devrait atteindre -  10,2 % du PIB sous l’effet à la fois de la baisse de l’activité et des mesures d’urgence mises en œuvre par le Gouvernement pour protéger les ménages, en particulier les plus vulnérables, les entreprises et l’emploi, de l'impact de la crise (les mesures affectant le déficit public 2020 s’élevant à environ 3 points de PIB, auxquelles s’ajoutent les mesures de soutien en trésorerie et garanties). En 2021, le déficit public commencerait à se résorber, sous l’effet du rebond de l’activité économique accentué par l’impact de « France relance », et atteindrait - 6,7 % du PIB, soit une amélioration de 3,5 points de PIB par rapport à 2020.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2021 EXPOSÉ GÉNÉRAL DES MOTIFS Projet de loi de finances 9 -->
 
 ###### Évolution du déficit public (en % de PIB)
 
@@ -203,7 +200,6 @@ Du fait des mesures d’urgence prises par le Gouvernement, le taux de croissanc
 De la même manière, l’endettement public décroîtrait pour atteindre 116,2 % du PIB en 2021 grâce au redressement de l’activité, après avoir connu une hausse marquée en 2020 (117,5 % du PIB).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Projet de loi de finances EXPOSÉ GÉNÉRAL DES MOTIFS PLF 2021 -->
 
 ###### 2. La priorité aux moyens en faveur de la relance et à la poursuite des baisses d’impôts
 
@@ -238,7 +234,6 @@ Par rapport à la troisième loi de finances rectificative (LFR III) adoptée pa
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2021 EXPOSÉ GÉNÉRAL DES MOTIFS Projet de loi de finances 11 -->
 
 En 2021, le solde budgétaire s’établirait à - 152,8 Md€, en amélioration de + 42,4 Md€ par rapport à la prévision pour 2020.
 
@@ -271,7 +266,6 @@ Enfin, le solde budgétaire traduit les importantes mesures fiscales de poursuit
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Projet de loi de finances EXPOSÉ GÉNÉRAL DES MOTIFS PLF 2021 -->
 
 ###### b. L'’évolution des prélèvements obligatoires
 
@@ -320,7 +314,6 @@ Enfin, le solde budgétaire traduit les importantes mesures fiscales de poursuit
 Le budget 2021 amplifie et accélère la baisse des impôts engagée depuis 2017 pour favoriser le pouvoir d’achat, la croissance et l’emploi. Le taux de prélèvements obligatoires s’établira ainsi à 43,8 % de la richesse nationale en 2021, en baisse de 1 point par rapport à 2020 et de 0,3 point par rapport à 2019. En 2020, le taux de prélèvements obligatoires serait transitoirement plus élevé qu’en 2019 et en 2021 car les recettes de prélèvements obligatoires ont diminué moins vite que la richesse nationale, effet qui agirait en sens inverse lors de la phase de rebond en 2021.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2021 EXPOSÉ GÉNÉRAL DES MOTIFS Projet de loi de finances 13 -->
 
 D’ici la fin de l’année 2021, les prélèvements obligatoires sur les ménages auront diminué de 21,9 Md€ depuis le début du quinquennat. Les ménages bénéficieront en 2021 de la poursuite de la suppression de la taxe d’habitation (- 2,4 Md€). Les ménages continueront de bénéficier de la baisse de l’impôt sur le revenu votée en LFI 2020 ainsi que l’exonération d’impôt sur le revenu et de cotisations sociales des heures supplémentaires.
 
@@ -349,7 +342,6 @@ Les recettes fiscales pour 2020 ont été révisées à la hausse de 19,6  Md�
 - les recettes d’impôt sur les sociétés seraient supérieures de + 14,2 Md€ à la prévision de LFR III, et atteindraient un niveau de 29,9 Md€, en raison surtout de la révision des hypothèses de bénéfice fiscal 2019 et 2020, qui ont un impact direct sur les acomptes et le solde de l’année 2020 ;
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Projet de loi de finances EXPOSÉ GÉNÉRAL DES MOTIFS PLF 2021 -->
 
 - les recettes de taxe sur la valeur ajoutée augmenteraient de + 5,1 Md€ par rapport à la LFR III, pour atteindre un niveau de 111,3 Md€ ; l’amélioration de la consommation par rapport aux hypothèses initialement retenues se reflète notamment dans le dynamisme observé des encaissements de recettes à fin août ;
 
@@ -378,7 +370,6 @@ Les recettes fiscales pour 2020 ont été révisées à la hausse de 19,6  Md�
 En 2020, les recettes non fiscales s’élèveraient à 16,3 Md€, en plus-value de +  1,9 Md€ par rapport à la LFI pour 2020 et de + 0,8 Md€ par rapport à la LFR III. Par rapport à la loi de finances initiale pour 2020, ces plus-values s’expliquent par des recettes exceptionnelles (CJIP avec la société Airbus et des amendes prononcées par l’Autorité de la concurrence) qui compensent les moins-values, généralement liées à la crise de la Covid-19 (versements de la Caisse des dépôts et consignations et dividendes des entreprises non financières notamment).
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2021 EXPOSÉ GÉNÉRAL DES MOTIFS Projet de loi de finances 15 -->
 
 Par rapport à la LFR III, l’écart s’explique principalement par la réévaluation du dividende versé par la Banque de France et des recettes tirées des enchères carbone, par les nouvelles amendes prononcées par l’Autorité de la concurrence ainsi que par la rémunération de la garantie de l’État, liée au dispositif du « Prêt garanti par l’État », pour 0,4 Md€ en 2020.
 
@@ -397,7 +388,6 @@ En 2021, le solde des comptes spéciaux s’établirait à - 0,1 Md€, soit un
 Cette évolution s’explique par l’absence de reconduction ou l’atténuation de plusieurs des dispositifs adoptés en 2020 et de moindres besoins du budget annexe « Contrôle et exploitation aériens » (+ 1,1 Md€). Le solde du compte d’avances aux collectivités territoriales s’améliorerait de 2,4 Md€, du fait notamment du contrecoup de l’avance de DMTO accordée en 2020. Par ailleurs, le remboursement par l’AFD d’emprunts à taux préférentiels en échange d’un renforcement de ses fonds propres afin de se conformer à la réglementation prudentielle et un remboursement par la Grèce d’un prêt bilatéral amélioreraient le solde du compte de concours financiers « Prêts à des États étrangers » (+ 1,2 Md€). Enfin, le compte d’affectation spéciale « Participations financières de l’État » améliorerait son solde en 2021 (+ 1,4 Md€).
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Projet de loi de finances EXPOSÉ GÉNÉRAL DES MOTIFS PLF 2021 -->
 
 ##### II. Relancer l'activité et bâtir la France de 2030
 
@@ -438,7 +428,6 @@ Sur la mission « Plan de relance », chacune de ces trois priorités est port
 La rénovation énergétique des bâtiments publics et privés est accélérée. Dans le parc privé, la transformation du crédit d’impôt pour la transition énergétique (CITE) en prime dite « MaPrimeRénov’ », entamée en 2020, va être menée à terme, permettant un financement l’année contemporaine des travaux. Le plan de relance viendra compléter cette enveloppe à hauteur de 2 Md€ (au-delà du socle de la prime financé à hauteur de 0,8 Md€ sur le budget ordinaire) en cumulé sur 2021 et 2022. En augmentant notamment le soutien aux travaux lourds de rénovation, le plan de relance mobilisera des moyens exceptionnels pour accélérer le traitement des passoires thermiques au moyen de rénovations globales. L’État consacrera 4 Md€ à la rénovation thermique des bâtiments publics dont 1 Md€ à destination du bloc communal et des départements et une enveloppe spécifique affectée aux régions pour rénover les lycées par exemple.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2021 EXPOSÉ GÉNÉRAL DES MOTIFS Projet de loi de finances 17 -->
 
 La décarbonation de l’industrie est engagée pour concilier compétitivité et impératif de transition écologique . En complément des ouvertures déjà effectuées en LFR III (0,2 Md€), le projet de loi de finances pour 2021 porte une capacité d’engagement de 1 Md€ pour aider les entreprises industrielles, qui représentent près de 20 % des émissions de gaz à effet de serre françaises, à investir dans des équipements moins émetteurs de CO2. Ce soutien est nécessaire dans la mesure où ces équipements restent généralement plus chers et moins rentables que l’utilisation d’énergies fossiles.
 
@@ -459,7 +448,6 @@ Le Gouvernement soutient le développement du secteur ferroviaire et des transpo
 Le plan « vélo » lancé en 2018 fait l’objet d’une accélération, à travers un abondement exceptionnel de  200 M€ dans le cadre du plan de relance (25 M€ en crédit de paiement dès 2021). Il permettra notamment d’intensifier le développement des aménagements cyclables sécurisés et d’améliorer la sécurité routière, avec pour objectif le triplement de la part de vélo dans les déplacements pour atteindre 9 % en 2024.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Projet de loi de finances EXPOSÉ GÉNÉRAL DES MOTIFS PLF 2021 -->
 
 Le Gouvernement amplifie les moyens dédiés à la préservation de la biodiversité, à travers la mobilisation de 1,3 Md€ supplémentaires dans le plan de relance, qui s’additionnent aux 1,2 Md€ consacrés à la transition agricole et qui contribueront également au renforcement de la biodiversité. Dans ce cadre, 300  M€ sont ouverts pour être consacrés au financement d’opérations d’adaptation, de restauration écologique sur les territoires, et de renforcement de la résilience avec une capacité de paiement de 70 M€ en 2021. Par ailleurs, l’Office français de la biodiversité (OFB) créé en 2020 sera conforté dans son rôle d’opérateur majeur de la biodiversité.
 
@@ -476,7 +464,6 @@ Les PME et ETI bénéficieront d’un soutien à l’export pour ne pas perdre l
 La relance doit renforcer notre souveraineté économique. 1 Md€ sont ainsi prévus dans le cadre du plan de relance pour soutenir des investissements qui permettront à l’économie française d’assurer son indépendance et sa résilience. Cet effort vise d’abord à soutenir les filières les plus stratégiques dans la sécurisation de leurs approvisionnements et mobilisera une capacité d’engagement de 0,5 Md€ dès 2021 dont 240  M€ de crédits de paiement en PLF 2021. Il passe ensuite par la préservation des emplois de R&D fragilisés par la crise mais déterminants pour conserver notre ambition technologique. 300 M€ sont ainsi prévus dans le plan de relance, dont
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2021 EXPOSÉ GÉNÉRAL DES MOTIFS Projet de loi de finances 19 -->
 
 128 M€ de crédits de paiement dès 2021, pour préserver l’emploi de R&D privée, notamment par l’accueil temporaire, dans des laboratoires publics, de certains salariés de R&D et de jeunes diplômés ou docteurs.
 
@@ -501,7 +488,6 @@ Une aide a également été créée dès la troisième loi de finances rectifica
 Le projet de loi de finances renforce également les dispositifs d’accompagnement des jeunes vers l’emploi. Ainsi, 35 000 jeunes bénéficieront en 2021 du Pacte d’ambition par l’activité économique qui crée des emplois au sein des structures d’insertion par l’activité économique (IAE). La Garantie jeunes passera en 2021 de 100 000 à 150 000 jeunes accompagnés et les parcours contractualisés d’accompagnement vers l’emploi et l’autonomie (PACEA) de
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Projet de loi de finances EXPOSÉ GÉNÉRAL DES MOTIFS PLF 2021 -->
 
 340 000 à 420 000. Une cible de 50 000 jeunes bénéficiant de contrats aidés dans le secteur marchand est fixée pour 2021, ainsi que de 80 000 jeunes bénéficiaires de parcours emploi-compétence (PEC). En parallèle, les moyens des opérateurs clés de l'emploi et de l'insertion sont accrus : afin de renforcer la soutenabilité du financement de l’alternance et de la formation professionnelle, le PLF 2021 prévoit ainsi une subvention de 750 M€ à France Compétences et un renforcement de son pilotage financier ; 250 M€ sont également ouverts au profit de Pôle Emploi sur la mission « Plan de relance ».
 
@@ -524,7 +510,6 @@ Le patrimoine et les filières de la culture font l’objet d’un soutien finan
 Le déploiement de la relance dans les territoires concerne également les territoires ultramarins et s’appuiera fortement sur les entreprises locales, dans un objectif de résilience accrue. Les collectivités territoriales bénéficient ainsi de la garantie de recettes fiscales au titre de 2020 et de l’abondement exceptionnel de la dotation de soutien à l’investissement local (DSIL) d’1 Md€ d’AE en LFR III. Le PLF 2021 prévoit également, au titre des crédits du programme « Écologie » de la mission « Plan de relance », une dotation de 50 M€, dont 15 M€ de crédits de paiement dès 2021, pour renforcer les bâtiments sensibles dans les Antilles face aux risques sismiques, en valorisant les savoir-faire des entreprises antillaises. Le « plan eau DOM » sera également accéléré pour une meilleure résilience sur l’approvisionnement en eau, à travers une modernisation des réseaux d’eau, avec une enveloppe dédiée de 50 M€ dont 15 M€ de crédits de paiement en 2021.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2021 EXPOSÉ GÉNÉRAL DES MOTIFS Projet de loi de finances 21 -->
 
 Le plan de relance portera enfin une attention particulière à l’économie sociale et solidaire (ESS), dont les structures jouent un rôle de premier plan dans l’économie circulaire, l’insertion ou encore l’agriculture. Celles-ci bénéficieront notamment des mesures prévues pour l’emploi ou le soutien aux associations.
 
@@ -561,7 +546,6 @@ La norme de dépenses pilotables de l’État s’élève à 290,1 Md€, soit 
 *Les exécutions et la LFI pour 2020 sont retraitées des changements de maquette budgétaire intervenus dans le cadre du PLF 2021, s’agissant essentiellement de la rebudgétisation des comptes d’affectation spéciale « Transition énergétique » et « Services nationaux de transport conventionnés de voyageurs ». Cela permet une meilleure comparaison de l’évolution de la dépense entre les différents agrégats de la norme.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Projet de loi de finances EXPOSÉ GÉNÉRAL DES MOTIFS PLF 2021 -->
 
 La hausse de la norme de dépenses pilotables est de 7,8 Md€ (hors programme 114 : « Appels en garantie de l’État »).
 
@@ -582,7 +566,6 @@ Les effectifs seront sanctuarisés en 2021 sur le périmètre du ministère de l
 Sur le périmètre de l’objectif de dépenses totales de l’État (ODETE), la dépense augmente, à structure constante, de 42,7 Md€ par rapport à la LFI 2020 dont plus de la moitié en raison de la nouvelle mission « Plan de relance » (22 Md€).
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2021 EXPOSÉ GÉNÉRAL DES MOTIFS Projet de loi de finances 23 -->
 
 Le prélèvement sur recettes au profit de l'Union européenne augmente de 5,4 Md€ en 2021 par rapport à la LFI pour 2020 en raison de l’entrée en vigueur du nouveau cadre financier pluriannuel 2021-2027, des conséquences du Brexit et de l’effet de la crise économique qui réduit les autres recettes. Les transferts aux collectivités territoriales augmentent de 4,1 Md€ principalement en raison des prélèvements sur recettes aux profits des collectivités, dont 3,3 Md€ au titre du nouveau prélèvement sur recettes de compensation de la réduction de 50  % des valeurs locatives de la taxe foncière sur les propriétés bâties (TFPB) et de la cotisation foncière des entreprises (CFE) des locaux industriels.
 
@@ -627,7 +610,6 @@ Enfin, les crédits de la mission « Investissements d’avenir » augmentent 
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Projet de loi de finances EXPOSÉ GÉNÉRAL DES MOTIFS PLF 2021 -->
 
 ###### 2. Poursuivre les transformations et l’amélioration de la gestion et de la gouvernance des finances publiques.
 
@@ -652,7 +634,6 @@ Cette stabilité globale des effectifs en 2021, après une baisse de - 7 131 
 S’agissant de 2020, des emplois ont été créés en gestion pour faire face à la crise, notamment au sein de Pôle  Emploi ou des Agences régionales de santé, ou encore au ministère de l’éducation nationale afin de préserver la carte scolaire en ruralité. Au-delà de ces recrutements d’urgence, la crise sanitaire a également un impact sur les recrutements initialement prévus, qui ont pu être revus ou décalés, ainsi que sur les départs d’agents. Un bilan de l’année 2020 sera présenté lors du projet de loi de finances rectificative de fin de gestion.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2021 EXPOSÉ GÉNÉRAL DES MOTIFS Projet de loi de finances 25 -->
 
 Les dépenses de personnel du budget général de l’État s’élèvent à 135,3 Md€ pour 2021 , dont 91,2 Md€ hors contributions au compte d’affectation spéciale « Pensions », qui ne sont pas incluses dans la norme de dépense pilotable. L’augmentation de la masse salariale hors pensions, à hauteur de 1,6 Md€ (soit + 1,2 %) par rapport à la loi de finances initiale pour 2020, s’explique notamment par :
 
@@ -673,7 +654,6 @@ La loi de finances pour 2020 a poursuivi l’amélioration de la sincérité du 
 Afin de poursuivre cette démarche de responsabilisation, le taux de mise en réserve global sera maintenu à 3 % globalement sur les crédits hors masse salariale (titre 2) en 2021 tout en appliquant comme en 2020 un taux réduit de mise en réserve à trois programmes particulièrement contraints. Les programmes de la mission «  Plan de relance » seront, par ailleurs, exonérés de mise en réserve afin de permettre une mobilisation immédiate des crédits pour répondre à l’objectif stratégique de relance de l’économie française. Il en est de même pour les programmes de la mission « Plan d’urgence face à la crise sanitaire » (P356 : « Prise en charge du dispositif exceptionnel de chômage partiel à la suite de la crise sanitaire », P357 : « Fonds de solidarité pour les entreprises à la suite de la crise sanitaire », P358 : « Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire » et P360 : « Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire »), ainsi que pour les programmes de la mission « Investissements d’avenir ».
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Projet de loi de finances EXPOSÉ GÉNÉRAL DES MOTIFS PLF 2021 -->
 
 La mise en réserve permettra de constituer, dès le début de la gestion 2021, un gel de précaution d’environ 5,4  Md€ sur le budget général en crédits de paiement dont 4,4 Md€ portant sur les crédits hors titre 2, 0,7 Md€ portant sur les dépenses de personnel, et 0,3 Md€ sur les CAS.
 
@@ -698,7 +678,6 @@ Des crédits à hauteur de 270 M€ sont transférés vers la sécurité sociale
 En raison de l’extension en année pleine des mesures 2020 de régulation de l'accès aux soins des demandeurs d'asile, des crédits sont transférés à hauteur de 30 M€ vers le budget de l’État. Le transfert de compétences concernant les pôles sociaux entraîne un transfert de 13,8 M€ depuis la sécurité sociale vers la mission « Justice ». Le transfert aux caisses d’allocation familiale des compétences résiduelles en matière de famille que porte la direction générale de la cohésion sociale sur le programme 304 entraîne un transfert de 8,9 M€. Les missions de l’INTS sont reprises par l’INSERM pour un montant de 3 M€. Une partie des compétences concernant le fonds CMU est transférée depuis la sécurité sociale vers l’État, à hauteur de 0,1 M€ en dépenses de personnel et de 0,7 M€ pour les autres dépenses.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2021 EXPOSÉ GÉNÉRAL DES MOTIFS Projet de loi de finances 27 -->
 
 ###### 3. Les mesures de périmètre liées à la suppression ou la rebudgétisation de taxes affectées, des modifications de répartition entre recettes affectées et crédits budgétaires ou à l’évolution de la fiscalité ou assimilé
 
@@ -721,7 +700,6 @@ Le compte d’avances aux collectivités locales est majoré de 2,1 Md€ depuis
 La recentralisation du RSA à la Réunion et Mayotte entraîne une mesure de périmètre à hauteur de - 60 M€ en miroir de l’abondement de crédits sur la mission « Solidarité, insertion et égalité des chances ».
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Projet de loi de finances EXPOSÉ GÉNÉRAL DES MOTIFS PLF 2021 -->
 
 <!-- tableau id=p028-t150 pages=28-30 -->
 - **Titre** : Typologie des changements de périmètre depuis 2017
@@ -746,10 +724,8 @@ La recentralisation du RSA à la Réunion et Mayotte entraîne une mesure de pé
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Projet de loi de finances EXPOSÉ GÉNÉRAL DES MOTIFS PLF 2021 -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2021 EXPOSÉ GÉNÉRAL DES MOTIFS Projet de loi de finances 31 -->
 
 <!-- tableau id=p031-t169 pages=31 -->
 - **Titre** : Évaluation des Recettes du budget général
@@ -787,7 +763,6 @@ La recentralisation du RSA à la Réunion et Mayotte entraîne une mesure de pé
 # Articles du projet de loi et exposé des motifs par article
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 ###### PROJET DE LOI
 
@@ -804,7 +779,6 @@ Décrète :
 Le présent projet de loi, délibéré en Conseil des ministres, après avis du Conseil d’État, sera présenté à l’Assemblée nationale par le ministre de l’économie, des finances et de la relance et par le ministre délégué auprès du ministre de l’économie, des finances et de la relance, chargé des comptes publics, qui sont chargés d’en exposer les motifs et d’en soutenir la discussion.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 35 -->
 
 ###### Article liminaire : Prévisions de solde structurel et de solde effectif de l’ensemble des administrations publiques de l’année 2021, prévisions d’exécution 2020 et exécution 2019
 
@@ -841,7 +815,6 @@ Le passage des prévisions du rapport préparatoire au DOFP à la trajectoire du
 - La prise en compte des mesures de relance, annoncées par le Gouvernement le 3 septembre pour permettre à l’économie de retrouver au plus vite son niveau de richesse d’avant crise, diminuerait à court terme le solde public en comptabilité nationale de - 0,1 pt en 2020 et - 0,8 pt en 2021 (chiffres nets des financements européens) ;
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 - La prise en compte du nouvel objectif national de dépenses d’assurance maladie 2021 (Ondam 2021) et des hausses de rémunération adoptées dans le cadre du Ségur de la santé, pour - 0,4 pt de PIB en 2021 ;
 
@@ -871,7 +844,6 @@ S'il est probable que la crise aura un impact sur la croissance potentielle, la 
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 37 -->
 
 ## PREMIÈRE PARTIE : CONDITIONS GÉNÉRALES DE L’ÉQUILIBRE FINANCIER
 
@@ -898,7 +870,6 @@ S'il est probable que la crise aura un impact sur la croissance potentielle, la 
 Cet article reprend l’autorisation annuelle de percevoir les impôts et produits existants et fixe, comme chaque année, les conditions de l’entrée en vigueur des dispositions qui ne comportent pas de date d’entrée en vigueur particulière.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 #### B – Mesures fiscales
 
@@ -966,7 +937,6 @@ Cet article reprend l’autorisation annuelle de percevoir les impôts et produi
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 39 -->
 
 (19) » ;
 
@@ -1000,7 +970,6 @@ Cet article reprend l’autorisation annuelle de percevoir les impôts et produi
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 (22) » ;
 
@@ -1046,12 +1015,10 @@ Le présent article prévoit d’indexer les tranches de revenus du nouveau bar�
 Le présent article prévoit également, pour les revenus perçus ou réalisés à compter du 1er janvier 2021, d'ajuster les limites des tranches de revenus des grilles de taux par défaut du prélèvement à la source en fonction de l’évolution du barème de l’impôt sur le revenu.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 41 -->
 
 Ces dispositions permettront de neutraliser les effets de l’inflation sur le niveau d’imposition des ménages.
 
 <!-- p. 42 -->
-<!-- entete-page: Article 3 : 42 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 ###### Baisse de la cotisation sur la valeur ajoutée des entreprises à hauteur de la part affectée aux régions et ajustement du taux du plafonnement de la contribution économique territoriale en fonction de la valeur ajoutée
 
@@ -1114,7 +1081,6 @@ Ces dispositions permettront de neutraliser les effets de l’inflation sur le n
 (29) III. – Après le vingtième alinéa du II de l’article 46 de la loi n° 2005–1719 du 30 décembre 2005 de finances pour 2006, il est inséré un alinéa ainsi rédigé :
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 43 -->
 
 (30) « À compter de 2021, la seconde section mentionnée au cinquième alinéa retrace également les versements aux régions, au Département de Mayotte, à la collectivité de Corse et aux collectivités territoriales de Martinique et de Guyane des produits de la taxe sur la valeur ajoutée prévus à l’article XX de la loi n° XXXX-XX du XX décembre 2020 de finances pour 2021. Ces produits sont versés mensuellement, à raison d’un douzième du montant dû. »
 
@@ -1155,7 +1121,6 @@ Ces dispositions permettront de neutraliser les effets de l’inflation sur le n
 (48) E. – Le K du I s’applique aux acomptes dus par les redevables au titre de 2022 et des années suivantes.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 ##### Exposé des motifs
 
@@ -1172,7 +1137,6 @@ Conjugué avec la révision des modalités de calcul de la valeur locative des �
 En contrepartie est affectée aux régions, au Département de Mayotte, à la collectivité de Corse et aux collectivités de Martinique et de Guyane une fraction de la TVA égale, en 2021, au montant de la CVAE qu’ils ont perçu en 2020. Ainsi, l’échelon régional ne sera pas exposé à la baisse prévisible des recettes de CVAE du fait de la crise sanitaire. Les règles d’affectation de la CVAE sont adaptées afin de maintenir à l’identique les ressources perçues par le bloc communal et les départements.
 
 <!-- p. 45 -->
-<!-- entete-page: Article 4 : PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 45 -->
 
 ###### Modernisation des paramètres de la méthode d'évaluation de la valeur locative des établissements industriels et modification du coefficient de revalorisation de la valeur locative de ces établissements
 
@@ -1221,7 +1185,6 @@ En contrepartie est affectée aux régions, au Département de Mayotte, à la co
 (22) 1° Après le cinquième alinéa, il est inséré un alinéa ainsi rédigé :
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 (23) « À compter des impositions établies au titre de 2021, le produit réparti, en 2020, entre les personnes assujetties à la taxe foncière sur les propriétés bâties et celles assujetties à la cotisation foncière des entreprises, pour les locaux évalués selon les dispositions de l’article 1499, est pris en charge, pour moitié, par l’État. » ;
 
@@ -1278,7 +1241,6 @@ En contrepartie est affectée aux régions, au Département de Mayotte, à la co
 (49) C. – Au C du IV :
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 47 -->
 
 (50) 1° Au 1° :
 
@@ -1317,7 +1279,6 @@ En contrepartie est affectée aux régions, au Département de Mayotte, à la co
 (67) En cas de création de commune nouvelle ou lorsque, à la suite d'une création, d'un changement de régime fiscal ou d'une fusion, un établissement public de coopération intercommunale fait application, à compter du  1er janvier 2020, du régime prévu au I de l'article 1609 quinquies C du code général des impôts ou à l'article 1609 nonies C du même code, le taux à prendre en compte pour le calcul de la compensation prévue au présent C correspond au taux moyen pondéré des communes membres ou préexistantes constaté pour 2020, majoré le cas échéant dans les conditions prévues à l’alinéa précédent.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 (68) B. – 1° À compter de 2021, une dotation de l'État est versée aux établissements publics mentionnés aux articles 1607 bis, 1607 ter, 1609 B, 1609 C, 1609 D et 1609 G du code général des impôts. Le montant de cette dotation est égal à la moitié du produit réparti, en 2020, entre les personnes assujetties à la taxe foncière sur les propriétés bâties et celles assujetties à la cotisation foncière des entreprises, pour les locaux évalués selon les dispositions de l’article 1499 du même code ;
 
@@ -1344,7 +1305,6 @@ En contrepartie est affectée aux régions, au Département de Mayotte, à la co
 (79) C. – Le 1° du K du I s’applique aux impositions établies à compter de 2022.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 49 -->
 
 ##### Exposé des motifs
 
@@ -1371,7 +1331,6 @@ En outre, le présent article vise à neutraliser les effets de cette modernisat
 Enfin, les conséquences de cet article sur le calcul des indicateurs financiers utilisés dans le calcul des dotations et fonds de péréquation à compter de 2022 sont neutralisées par ailleurs dans le présent projet de loi de finances.
 
 <!-- p. 50 -->
-<!-- entete-page: Article 5 : 50 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 ###### Neutralisation fiscale de la réévaluation libre des actifs
 
@@ -1410,7 +1369,6 @@ Autorisée par l’article L123-18 du code de commerce pour les exercices ouver
 En l’état actuel du droit, les opérations de réévaluation d’actifs sont susceptibles de générer une imposition immédiate de l’accroissement de valeur des actifs constaté, les plus-values latentes ainsi matérialisées constituant un produit imposable. Ce ressaut d’imposition est susceptible de freiner le recours à ces opérations. Dans le contexte de la crise économique liée à la pandémie de Covid-19, il apparaît justifié de déroger temporairement à cette règle afin d’assouplir les modalités de réalisation de ces opérations en limitant leur impact fiscal.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 51 -->
 
 La présente disposition introduit une mesure temporaire de neutralisation des conséquences fiscales des réévaluations d’actifs. Cette mesure serait optionnelle, certaines entreprises pouvant avoir intérêt à inclure immédiatement leurs plus-values latentes dans leur résultat imposable. La mesure proposée consiste à instaurer, pour les immobilisations amortissables, un régime d’étalement de l’imposition des écarts de réévaluation et, pour les immobilisations non-amortissables, un régime de sursis d’imposition des écarts de réévaluation jusqu’à la cession ultérieure de ces biens.
 
@@ -1421,7 +1379,6 @@ Pour les immobilisations non amortissables, les provisions constatées ultérieu
 Cette mesure, qui représente un coût en trésorerie pour l’État, n’induit pas à terme de perte de recettes définitive.
 
 <!-- p. 52 -->
-<!-- entete-page: Article 6 : 52 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 ###### Étalement de la plus-value réalisée lors d'une opération de cession-bail d'immeuble par une entreprise
 
@@ -1450,12 +1407,10 @@ L’étalement de la plus-value sur la durée du contrat de crédit-bail, sans p
 Néanmoins, s’agissant d’un dispositif dérogatoire du droit commun et représentant un coût immédiat en trésorerie pour l’État, il n’a pas vocation à être pérennisé. À l’instar de ce qui avait été prévu en  2009, il est proposé de rétablir les dispositions de l’article 39 novodecies du CGI au titre des cessions d’immeubles précédées d’une promesse de vente ayant acquis date certaine à compter de la date de présentation en conseil des ministres du présent projet loi de finances (soit le 28 septembre 2020) et jusqu’au 31 décembre 2022.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 53 -->
 
 Afin d’assurer l’efficience de cette mesure et de lever les ambiguïtés qui ont pu naître de la rédaction de l’article 39 novodecies du CGI dans sa rédaction issue de la loi de finances rectificative pour  2009, il est proposé de réserver l’application du nouveau dispositif aux immeubles affectés à l’activité économique des entreprises qui recourent à la cession-bail, à l’exclusion des immeubles de placement. Il est toutefois prévu une exception à cette exclusion afin de tenir compte des modalités de détention de l’immobilier propres à certaines entreprises ou groupes de sociétés. Ainsi, la mesure permettra de soutenir les sociétés opérationnelles qui ont besoin de liquidités pour relancer leur activité.
 
 <!-- p. 54 -->
-<!-- entete-page: Article 7 : 54 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 ###### Suppression progressive de la majoration de 25 % des bénéfices des entreprises qui n'adhèrent pas à un organisme de gestion agréé
 
@@ -1488,7 +1443,6 @@ Par ailleurs, dans le contexte de crise économique liée à la pandémie de Cov
 Le présent article propose de supprimer cette règle de majoration de façon progressive, afin de permettre aux acteurs concernés (OGA) de réorganiser leur modèle économique et d’étaler dans le temps l’impact budgétaire de la mesure pour l’État.
 
 <!-- p. 55 -->
-<!-- entete-page: Article 8 : PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 55 -->
 
 ###### Aménagements du crédit d'impôt recherche et du crédit d'impôt innovation
 
@@ -1549,7 +1503,6 @@ Le présent article propose de supprimer cette règle de majoration de façon pr
 (28) C. – Le II s’applique aux demandes de rescrit déposées à compter du 1er janvier 2021.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 ##### Exposé des motifs
 
@@ -1564,7 +1517,6 @@ L’augmentation du taux du CII de 20 % à 35 % incitera les entreprises à aug
 En dernier lieu, afin de mettre le droit en cohérence avec la pratique et dès lors que toutes les demandes de rescrit ou d’expertises sont adressées au ministère chargé de la recherche, il est proposé de supprimer dans la loi la possibilité d’adresser de telles demandes à des organismes autres chargés de soutenir l’innovation, telle que l’Agence nationale de la recherche (ANR), qui ne sont plus organisés pour traiter de telles demandes.
 
 <!-- p. 57 -->
-<!-- entete-page: Article 9 : PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 57 -->
 
 ###### Clarification des règles de TVA applicables aux offres composites
 
@@ -1613,7 +1565,6 @@ En dernier lieu, afin de mettre le droit en cohérence avec la pratique et dès 
 (22) 8° L’article 268 bis est ainsi rédigé :
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 (23) « Art. 268 bis. – I. – Le présent article est applicable aux offres d’abonnement comprenant plusieurs services, dont au moins l’un des services mentionnés aux 10° à 12° de l’article 259 B, qui sont fournis en contrepartie d’un prix forfaitaire, lorsqu’elles sont constituées de plusieurs opérations imposables à la taxe sur la valeur ajoutée.
 
@@ -1668,7 +1619,6 @@ En dernier lieu, afin de mettre le droit en cohérence avec la pratique et dès 
 (48) 16° Au II de l’article 298 bis :
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 59 -->
 
 (49) a) Au 3°, les mots : « des opérations commerciales d’achat, d’importation, d’acquisition intracommunautaire, de vente, de commission et de courtage » sont remplacés par les mots : « des achats, des livraisons, des importations, des acquisitions intracommunautaires ou des services d’intermédiation » ;
 
@@ -1709,12 +1659,10 @@ Par suite, il est proposé par la présente mesure :
 - d’expliciter les dérogations à ce principe, pour le régime des agences de voyages et l’application du taux particulier de 2,1 % ;
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 - de généraliser à l’ensemble des services numériques les règles de détermination de la base imposable introduites par le législateur pour contenir les pratiques d’optimisation.
 
 <!-- p. 61 -->
-<!-- entete-page: Article 10 : PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 61 -->
 
 ###### Report de l'entrée en vigueur des règles modifiant le régime de TVA du commerce électronique
 
@@ -1757,7 +1705,6 @@ Le présent article modifie la date d’entrée en vigueur des dispositions de l
 Ces directives ont fixé la date d’entrée en vigueur de l’essentiel de la réforme des règles de TVA relatives au commerce électronique au 1er janvier 2021. La crise sanitaire liée à la pandémie de coronavirus 2019 (« Covid-19 »)
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 et ses répercussions au sein de l’Union européenne (UE) ont conduit le Conseil, sur proposition de la Commission, à décider du report de six mois de cette date d’entrée en vigueur, la portant ainsi au 1er juillet 2021.
 
@@ -1770,7 +1717,6 @@ En deuxième lieu, le dispositif adopté en loi de finances pour 2020 a introdu
 En dernier lieu, conformément à la faculté offerte par l’article 369 septivicies bis de la directive TVA, il est proposé, dans un but de simplification et de fluidité des opérations de dédouanement, d’appliquer le taux de droit commun de la TVA à l’ensemble des importations soumises au régime particulier institué par l’article 298 sexdecies I du code général des impôts (CGI). Ce régime facultatif permet la déclaration et le paiement de la TVA à l’importation par les personnes qui présentent les marchandises en douane pour le compte de leur destinataire pour des biens contenus dans des envois d’une valeur intrinsèque ne dépassant pas 150 € dans des situations résiduelles où n’est pas utilisée la faculté de recourir au guichet électronique de déclaration et de paiement de la TVA (Import One Stop Shop ou IOSS).
 
 <!-- p. 63 -->
-<!-- entete-page: Article 11 : PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 63 -->
 
 ###### Mise en conformité avec le droit européen du régime de TVA des gains de course hippique
 
@@ -1789,7 +1735,6 @@ Par cet arrêt, la Cour a considéré que ne constitue pas une prestation de ser
 Or le droit interne soumet à la TVA les sommes attribuées par les sociétés de course au titre des gains de course réalisés par les entraîneurs pour les chevaux dont ils sont propriétaires. Il convient donc de supprimer ces dispositions de droit interne.
 
 <!-- p. 64 -->
-<!-- entete-page: Article 12 : 64 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 ###### Maintien d'un crédit d'impôt en faveur de l'acquisition et de la pose de systèmes de charge pour véhicule électrique
 
@@ -1836,7 +1781,6 @@ Or le droit interne soumet à la TVA les sommes attribuées par les sociétés 
 (20) « c. Lorsque le bénéficiaire du crédit d'impôt n'est pas en mesure de produire une facture comportant les mentions prévues au b, il fait l'objet, au titre de l'année d'imputation et dans la limite du crédit d'impôt obtenu, d'une reprise égale au montant de l'avantage fiscal accordé à raison de la dépense non justifiée.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 65 -->
 
 (21) « 8. Un contribuable ne peut, pour une même dépense, bénéficier à la fois des dispositions du présent article et d'une déduction de charges pour la détermination de ses revenus catégoriels.
 
@@ -1863,7 +1807,6 @@ Le présent article a pour objet la création d’un nouveau crédit d’impôt 
 Le présent article comporte également des précisions relatives au CITE en vigueur jusqu’au 31 décembre 2020. D’une part, il confirme l’éligibilité au CITE des foyers fermés et inserts à bûches ou granulés pour un montant forfaitaire de 600 € pour les dépenses engagées en 2020. D’autre part, il étend les dispositions transitoires de l’article 15 de la loi de finances 2019-1479 du 28 décembre 2019 de finances pour 2020 aux dépenses de travaux engagées en 2018 et payées en 2020. Enfin, il comporte des dispositions transitoires relatives à l’application du crédit d’impôt, dans sa rédaction applicable aux dépenses payées en 2020, pour les dépenses payées en 2021. Ces dépenses pourront bénéficier de ce dispositif dès lors que le contribuable justifiera de l’acceptation d’un devis et du paiement d’un acompte en 2019 ou en 2020.
 
 <!-- p. 66 -->
-<!-- entete-page: Article 13 : 66 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 ###### Simplification de la taxation de l'électricité
 
@@ -1906,7 +1849,6 @@ Le présent article comporte également des précisions relatives au CITE en vi
 (19) 5° L’article L. 5212-24, dans sa rédaction résultant de l’article 216 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020, est ainsi modifié :
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 67 -->
 
 (20) a) Au deuxième alinéa, les mots : « au deuxième alinéa de » sont remplacés par le mot : « à » ;
 
@@ -1961,7 +1903,6 @@ Le présent article comporte également des précisions relatives au CITE en vi
 (45) « Art. L. 3333-2. – I. – Il est institué, au profit des départements et de la métropole de Lyon, une part départementale de la taxe intérieure sur la consommation finale d’électricité mentionnée l’article 266 quinquies C du code des douanes.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 (46) « II. – Au titre de l’année 2022, le montant de la part départementale perçue par les départements et la métropole de Lyon est égal au produit de la taxe départementale sur la consommation finale d’électricité mentionnée au présent article, dans sa rédaction en vigueur au 31 décembre 2020, perçue au titre de l’année 2020, augmenté de 1,5 %.
 
@@ -2014,7 +1955,6 @@ Le présent article comporte également des précisions relatives au CITE en vi
 (70) « Art. L. 2333-2. – I. – Il est institué au profit des communes ou, selon le cas, des établissements publics de coopération intercommunale ou des départements qui leur sont substitués au titre de leur compétence d'autorité organisatrice de la distribution publique d'électricité mentionnée à l'article L. 2224-31, une part communale de la taxe intérieure sur la consommation finale d’électricité mentionnée à l’article 266 quinquies C du code des douanes.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 69 -->
 
 (71) « II. – Au titre de l’année 2023, le montant de la part communale perçue par les communes, les établissements publics de coopération intercommunale ou les départements est égal au produit de la taxe communale sur la consommation finale d’électricité mentionnée au présent article, dans sa rédaction en vigueur au 31 décembre 2021, perçue au titre de l’année 2021, augmenté de 1,5 %.
 
@@ -2065,7 +2005,6 @@ Le présent article comporte également des précisions relatives au CITE en vi
 (94) b) Le deuxième alinéa est remplacé par un alinéa ainsi rédigé : « Le montant de la part communale attribuée au syndicat intercommunal ou au conseil départemental est déterminé dans les conditions prévues à l’article L. 2333-4. » ;
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 (95) c) Les troisième à neuvième alinéas sont supprimés ;
 
@@ -2116,14 +2055,12 @@ Compte tenu des chantiers opérationnels à conduire, une réforme en trois éta
 - au 1er janvier 2021, il sera procédé à un premier alignement des dispositifs juridiques, notamment des tarifs, de la taxe intérieure (TICFE) et des taxes communales (TCCFE) et départementales (TDCFE) ;
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 71 -->
 
 - au 1er janvier 2022, la gestion de la TICFE et des TDCFE sera transférée à la DGFiP et il sera procédé à un deuxième alignement pour les TCCFE ;
 
 - au 1er janvier 2023, la gestion des TCCFE sera transférée à la DGFiP.
 
 <!-- p. 72 -->
-<!-- entete-page: Article 14 : 72 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 ###### Refonte des taxes sur les véhicules à moteur
 
@@ -2175,7 +2112,6 @@ Compte tenu des chantiers opérationnels à conduire, une réforme en trois éta
 (19) d) Après le 5°, il est inséré un 5° bis ainsi rédigé :
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 73 -->
 
 (20) « 5° bis Les véhicules de collection s’entendent des véhicules présentant, en France, un intérêt historique au sens du 7 de l'article 3 de la directive 2014/45/UE du Parlement européen et du Conseil du 3 avril 2014 relative au contrôle technique périodique des véhicules à moteur et de leurs remorques, et abrogeant la directive 2009/40/CE ; »
 
@@ -2264,14 +2200,12 @@ Compte tenu des chantiers opérationnels à conduire, une réforme en trois éta
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 ###### (29)
 
 (30) « - lorsque les émissions sont supérieures à 269 grammes par kilomètre, le tarif est égal au produit entre les émissions et 29 euros par gramme par kilomètre ; »
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 75 -->
 
 (31) 6° À compter de la date prévue au A du V, le II de la section III du chapitre III du titre IV de la première partie du livre premier est ainsi rédigé :
 
@@ -2328,7 +2262,6 @@ Compte tenu des chantiers opérationnels à conduire, une réforme en trois éta
 (57) « Art. 1010 quinquies. – I. – Le montant des taxes mentionnées à l’article 1010 est égal, pour chaque véhicule, au produit entre, d’une part, la proportion annuelle d’utilisation définie au II et, d’autre part, un tarif fixé dans les conditions prévues au III du présent article.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 (58) « Le montant cumulé des deux taxes annuelles prévues au 1° de l’article 1010 devenues exigibles au titre des véhicules mentionnés au 2° du II de l’article 1010 bis fait l’objet d’un abattement de 15 000 €.
 
@@ -2373,7 +2306,6 @@ Compte tenu des chantiers opérationnels à conduire, une réforme en trois éta
 (73) « III. – Les tarifs de chaque taxe sont fixés, pour chaque véhicule, en fonction de ses caractéristiques techniques à la date d’utilisation, dans les conditions prévues aux articles 1010 septies à 1010 nonies.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 77 -->
 
 (74) « En cas de recours à l’option mentionnée au B du II, lorsque, pour un même véhicule et une même taxe, plusieurs tarifs sont susceptibles de s’appliquer au cours d’un même trimestre ou d’une même période de quatre-vingt-dix jours consécutifs, le tarif le plus élevé est retenu.
 
@@ -2412,7 +2344,6 @@ Compte tenu des chantiers opérationnels à conduire, une réforme en trois éta
 (91) «
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 <!-- tableau id=p078-t114 pages=78-79 -->
 | Émissions de dioxyde de carbone (en g/km) | Tarif par véhicule (en €) | Émissions de dioxyde de carbone (en g/km) | Tarif par véhicule (en €) | Émissions de dioxyde de carbone (en g/km) | Tarif par véhicule (en €) | Émissions de dioxyde de carbone (en g/km) | Tarif par véhicule (en €) |
@@ -2483,7 +2414,6 @@ Compte tenu des chantiers opérationnels à conduire, une réforme en trois éta
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 79 -->
 
 ###### (92)
 
@@ -2508,7 +2438,6 @@ Compte tenu des chantiers opérationnels à conduire, une réforme en trois éta
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 ###### (96)
 
@@ -2567,7 +2496,6 @@ Compte tenu des chantiers opérationnels à conduire, une réforme en trois éta
 (118) « - les émissions de dioxyde de carbone, ou la puissance administrative, n’excèdent pas le double des seuils mentionnés au précédent alinéa et l’ancienneté du véhicule, déterminée à partir de sa date de première immatriculation, n’excède pas trois années.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 81 -->
 
 (119) « Art. 1010 octies. – I. – A. – Le tarif de la taxe annuelle relative aux émissions de polluants atmosphériques prévue au b du 1° du de l’article 1010 est déterminé en fonction de l’année de la première immatriculation du véhicule et de sa source d’énergie à partir du barème suivant :
 
@@ -2622,7 +2550,6 @@ Compte tenu des chantiers opérationnels à conduire, une réforme en trois éta
 (139) « 2° Les tracteurs et semi-remorques composant l’ensemble sont considérés comme un véhicule unique dont l’utilisateur est celui du véhicule tracteur, dont le poids total autorisé en charge est égal au poids total roulant autorisé et dont le nombre d’essieux est celui de la seule semi-remorque.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 (140) « Par dérogation au 2°, les différents utilisateurs des véhicules composant l’ensemble peuvent conjointement désigner parmi eux, pour tout ou partie de la période d’utilisation de cet ensemble, un redevable autre que l’utilisateur du véhicule tracteur. À cette fin, ils établissent une attestation datée au plus tard à la fin du trimestre civil qui suit l’échéance de cette période et au plus tard le 15 janvier de l’année qui suit celle au cours de laquelle la taxe est devenue exigible. L’attestation reprend l’identification et les caractéristiques des véhicules composant l’ensemble, la dénomination des utilisateurs et du redevable désigné ainsi que la période concernée. L’ensemble des utilisateurs sont alors solidaires du paiement de la taxe.
 
@@ -2665,7 +2592,6 @@ Compte tenu des chantiers opérationnels à conduire, une réforme en trois éta
 (150) « 4° Les véhicules constitués d’un châssis routier sur lesquels sont installés à demeure, dans le cadre de travaux publics et industriels en France, les équipements suivants et qui sont exclusivement utilisés pour le transport de ces équipements :
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 83 -->
 
 (151) « a) Engins de levage et de manutention ;
 
@@ -2739,7 +2665,6 @@ Compte tenu des chantiers opérationnels à conduire, une réforme en trois éta
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 (171) » ;
 
@@ -2778,7 +2703,6 @@ Compte tenu des chantiers opérationnels à conduire, une réforme en trois éta
 (179) III. – À compter de la date prévue au A du V, au 2° de l’article L. 131-8 du code de la sécurité sociale, les mots : « de la taxe mentionnée à » sont remplacés par les mots : « des taxes annuelles prévues au 1° de ».
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 85 -->
 
 (180) IV. – Le III de la section III du chapitre III du titre IV de la première partie du livre premier du code général des impôts, dans sa rédaction résultant de l’article 69 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020 est ainsi modifié :
 
@@ -2843,7 +2767,6 @@ Compte tenu des chantiers opérationnels à conduire, une réforme en trois éta
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 ###### (191)
 
@@ -2882,7 +2805,6 @@ Compte tenu des chantiers opérationnels à conduire, une réforme en trois éta
 (200) c) Au V :
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 87 -->
 
 (201) - au 2°, les mots : « cette carte » sont remplacés par les mots : « l’une de ces cartes » ;
 
@@ -2917,7 +2839,6 @@ Dans cette perspective, le présent article comprend :
 - la finalisation du cadre fixant les modalités de mise en œuvre des nouvelles méthodes de détermination des émissions de CO2 (passage dit « NEDC-WLTP »), mis en place par l’article 69 de la loi de finances pour 2020.
 
 <!-- p. 88 -->
-<!-- entete-page: Article 15 : 88 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 ###### Renforcement des incitations à l'utilisation d'énergies renouvelables dans les transports
 
@@ -2970,7 +2891,6 @@ pas 0,005 g/litre 11 Hectolitre 67,29
 (22) « 7° Les graisses et huiles usagées s’entendent des produits mentionnés à la partie B de l’annexe IX de la directive ENR. » ;
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 89 -->
 
 (23) iii) Au dernier alinéa, le mot : « Toutefois » est remplacé par les mots : « Par dérogation aux 1° et 2° » ;
 
@@ -3025,7 +2945,6 @@ pas 0,005 g/litre 11 Hectolitre 67,29
 (44) « 4. Pour l’application du 1, l’énergie renouvelable est comptabilisée uniquement lorsque les conditions suivantes sont remplies :
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 (45) « 1° La traçabilité des produits dans lesquels l’énergie renouvelable est contenue est assurée depuis leur production dans des conditions définies par décret, compte tenu de leurs caractéristiques propres et des règles de calcul particulières prévues aux C et E. L’application des règles de calcul plus avantageuses peut être subordonnée à des conditions de traçabilité plus strictes ;
 
@@ -3071,7 +2990,6 @@ pas 0,005 g/litre 11 Hectolitre 67,29
 (53) « VI. – 1. Le redevable de la taxe incitative relative à l’utilisation d’énergie renouvelable dans les transports peut acquérir, y compris à titre onéreux, des droits de comptabilisation de quantités d’énergie renouvelables additionnelles, dans les conditions prévues au B du V, auprès des autres redevables de cette taxe ou des personnes qui fournissent de l’électricité en France pour l’alimentation de véhicules routiers au moyen d’infrastructures de recharge ouvertes au public.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 91 -->
 
 (54) « Les droits ainsi cédés sont comptabilisés pour la détermination de la quantité d’énergie renouvelable selon les modalités, prévues aux B à E du V, applicables au titre de la même année aux matières sur lesquels ces droits portent.
 
@@ -3128,7 +3046,6 @@ Hydrogène 2 aucun aucun sans objet
 (79) IV. – Dans l'ensemble des textes législatifs et réglementaires :
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 (80) 1° Les références aux produits identifiés par les indices 11 bis et 11 ter mentionnés au tableau du second alinéa du 1° du tableau B du 1 de l'article 265 du code des douanes s’entendent de références aux indices mentionnés à ce tableau dans la rédaction de cet article au 1er janvier 2021 ;
 
@@ -3159,7 +3076,6 @@ Parallèlement, il intègre au dispositif de nouvelles formes d’énergie et de
 Enfin, les trois tarifs différents de taxe intérieure de consommation sur les produits énergétiques  (TICPE) pour les essences traditionnelles (supercarburants sans plomb E5, E10 et, de manière accessoire, l’essence contenant un additif antirécession de soupape) sont alignés sur deux années (2021 et 2022). L’enjeu est de supprimer le tarif réduit dont bénéficie l’E10, qui constitue un soutien direct à l’énergie fossile, accordé sans garantie quant à la présence d’énergie renouvelable dans le carburant ou au respect par cette dernière des critères de durabilité. En effet, la différence de taxation entre l’E5 et l’E10 a été introduite pour permettre la diffusion de ce second carburant. Cet objectif est désormais atteint. En tout état de cause, il est poursuivi de manière plus efficace par la hausse continue des taux de TIRIB intervenue depuis 2017 (+ 1,7 %), essentiellement au bénéfice des résidus sucriers. Cet alignement est réalisé à niveau moyen de taxation inchangé pour les ménages et n’induit que des impacts budgétaires négligeables.
 
 <!-- p. 94 -->
-<!-- entete-page: Article 16 : 94 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 ###### Suppression de taxes à faible rendement
 
@@ -3224,7 +3140,6 @@ Enfin, les trois tarifs différents de taxe intérieure de consommation sur les 
 (30) B. –  Les dispositions du V entrent en vigueur le 1er janvier 2021.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 95 -->
 
 ##### Exposé des motifs
 
@@ -3237,7 +3152,6 @@ En proposant la suppression de prélèvements fondés sur une assiette qui est d
 La compensation des pertes de recettes pour les affectataires résultant de la suppression de ces taxes sera assurée par le budget général de l’État, selon des modalités propres à chacun des affectataires.
 
 <!-- p. 96 -->
-<!-- entete-page: Article 17 : 96 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 ###### Suppression de dépenses fiscales inefficientes
 
@@ -3256,7 +3170,6 @@ Le présent article vise, conformément aux dispositions de la loi de programmat
 - l’exonération de taxe intérieure de consommation pour les huiles végétales pures utilisées comme carburant agricole ou pour l'avitaillement des navires de pêche professionnelle.
 
 <!-- p. 97 -->
-<!-- entete-page: Article 18 : PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 97 -->
 
 ###### Suppression du caractère obligatoire de l'enregistrement de certains actes de société
 
@@ -3287,7 +3200,6 @@ Afin d’alléger non seulement les démarches des sociétés, mais également 
 La seconde mesure rend possible le dépôt des actes de sociétés au greffe du tribunal avant l’exécution de la formalité d’enregistrement au service des impôts, même lorsque celle-ci est obligatoire. En effet, lorsque les actes de sociétés qui restent soumis obligatoirement à enregistrement subissent un retard dans l’exécution de cette formalité, les entreprises ne peuvent les déposer auprès des greffes des tribunaux. Il en résulte un manque de fluidité de leurs démarches et donc de leur activité économique.
 
 <!-- p. 98 -->
-<!-- entete-page: Article 19 : 98 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 ###### Harmonisation des procédures de recouvrement forcé des créances publiques
 
@@ -3342,7 +3254,6 @@ La seconde mesure rend possible le dépôt des actes de sociétés au greffe du 
 (25) 7° Le premier alinéa de l’article L. 274 est ainsi rédigé :
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 99 -->
 
 (26) « Sauf dispositions contraires et sous réserve de causes suspensives ou interruptives de prescription, l'action en recouvrement des créances de toute nature dont la perception incombe aux comptables publics se prescrit par quatre ans à compter du jour de la mise en recouvrement du rôle ou de l'envoi du titre exécutoire tel que défini à l’article L. 252 A. » ;
 
@@ -3395,7 +3306,6 @@ La seconde mesure rend possible le dépôt des actes de sociétés au greffe du 
 (50) a) A la deuxième phrase, le mot : « compétent » est supprimé ;
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 (51) b) La dernière phrase est supprimée ;
 
@@ -3444,7 +3354,6 @@ Le présent article a pour objet, après une première étape dans la loi de fin
 Les enjeux financiers du recouvrement forcé des créances publiques correspondant au montant des restes à recouvrer s’établissent à fin 2019 à 41,7 Md€ pour les créances fiscales des professionnels et des particuliers, à 6,8 Md€ pour les amendes, à 3,5 Md€ pour les recettes non fiscales de l’État et à 2,1 Md€ pour les créances douanières.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 101 -->
 
 La mesure d’harmonisation comprend quatre volets :
 
@@ -3459,7 +3368,6 @@ La mesure d’harmonisation comprend quatre volets :
 Ces dispositions s’inscrivent dans une démarche de simplification et de rationalisation de l’action publique favorisant, d’une part, une meilleure synergie entre les différents comptables publics et, d’autre part, une meilleure lisibilité des procédures de recouvrement pour l’usager. Ces mesures constituent également un préalable au rapprochement des outils informatiques du recouvrement forcé des créances publiques avec la création d’un outil unique de recouvrement optimisé des créances du secteur public (ROCSP).
 
 <!-- p. 102 -->
-<!-- entete-page: Article 20 : 102 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 ###### Prorogation du taux de l'intérêt de retard et de l'intérêt moratoire
 
@@ -3474,7 +3382,6 @@ La période d’application de ces taux arrive à échéance.
 Les taux d’intérêt appliqués pour les crédits à court terme accordés aux particuliers et aux entreprises par les établissements financiers n’ayant pas évolué de manière significative depuis 2017, il est proposé de proroger le taux de 0,20 % par mois.
 
 <!-- p. 103 -->
-<!-- entete-page: Article 21 : PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 103 -->
 
 ###### Modernisation des contributions à l'AMF
 
@@ -3527,7 +3434,6 @@ Les taux d’intérêt appliqués pour les crédits à court terme accordés aux
 (24) « Pour les prestataires de services sur actifs numériques agréés en France dans les conditions prévues à l’article L. 54-10-5, la contribution est égale à un montant fixé par décret, supérieur à 2 000 euros et inférieur ou égal à 10 000 euros. Le paiement de ce montant vaut paiement de la contribution liée à l’enregistrement pour fournir au moins un service sur actifs numériques mentionné 1° et 2° de l’article L. 54-10-2 lorsque l’enregistrement est demandé simultanément à l’agrément. »
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 (25) C. – Au second alinéa du II ter :
 
@@ -3564,7 +3470,6 @@ En parallèle, afin de donner plus de flexibilité à l’avenir à la fixation 
 - de 20 000 € à 5 000 € pour i) les succursales d’entreprises d’investissement ou d’établissements de crédit de l’UE habilitées à fournir leurs services en libre établissement en France et ii) les sociétés de gestion d’OPCVM et de FIA de l’UE habilitées à fournir leurs services en libre établissement en France.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 105 -->
 
 Il n’est toutefois pas prévu de modification par décret des montants effectifs appliqués aux forfaits standards à moyen terme.
 
@@ -3597,7 +3502,6 @@ S’agissant des modalités de paiement, il est proposé de préciser dans les t
 [^2]: [2 Les prestataires sont obligatoirement enregistrés par l’AMF après avis conforme de l’Autorité de contrôle prudentiel et de résolution (ACPR) lorsqu’ils fournissent i) le service de conservation pour le compte de tiers d'actifs numériques ou d'accès à des actifs numériques, le cas échéant sous la forme de clés cryptographiques privées, en vue de détenir, stocker et transférer des actifs numériques ou ii) le service d'achat ou de vente d'actifs numériques en monnaie ayant cours légal (art. L.54-10-3 du code monétaire et financier).]
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 #### II – RESSOURCES AFFECTÉES
 
@@ -3644,7 +3548,6 @@ S’agissant des modalités de paiement, il est proposé de préciser dans les t
 ###### (19)
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 107 -->
 
 (20) III. – Pour chacune des dotations minorées en application du II du présent article, le montant de la minoration est réparti entre les collectivités ou établissements bénéficiaires de la dotation au prorata des recettes réelles de fonctionnement de leur budget principal telles que constatées dans les comptes de gestion afférents à l’exercice  2019. Si, pour l’une de ces collectivités ou l’un de ces établissements, la minoration de l’une de ces dotations excède le montant perçu en 2020, la différence est répartie entre les autres collectivités ou établissements selon les mêmes modalités. Pour la minoration de la dotation mentionnée au C du II, les collectivités bénéficiaires au sens de la première phrase du présent alinéa s’entendent des départements.
 
@@ -3667,7 +3570,6 @@ Ce redéploiement de crédits au sein de l’enveloppe permet notamment de compe
 Les concours financiers plafonnés progressent au total de + 350 M€ par rapport à la LFI pour 2020, hors compensation de la suppression de la taxe d’habitation sur les résidences principales (nouvelle dotation en faveur des régions de 293 M€), sous l’effet de mesures nouvelles non gagées :
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 - la création d’un prélèvement sur recettes de compensation des pertes de recettes fiscales subies par le bloc communal en raison de la crise sanitaire et économique créé dans le cadre de la loi de finances rectificative pour 2020 adoptée le 30 juillet 2020 : + 250 M€ ;
 
@@ -3680,7 +3582,6 @@ En 2021, seules les parts régionales et départementales de la DCRTP ainsi que 
 Le III du présent dispositif précise les modalités de minoration des variables d’ajustement pour 2021. Dans un souci d’équité, comme en 2020, la minoration des variables d’ajustement est effectuée au prorata des recettes réelles de fonctionnement de leurs bénéficiaires.
 
 <!-- p. 109 -->
-<!-- entete-page: Article 23 : PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 109 -->
 
 ###### Évaluation des prélèvements opérés sur les recettes de l'État au profit des collectivités territoriales
 
@@ -3724,7 +3625,6 @@ Le III du présent dispositif précise les modalités de minoration des variable
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 ##### Exposé des motifs
 
@@ -3761,14 +3661,12 @@ D’autre part, le montant des PSR pour 2021 évolue sous l’effet de plusieurs
 - l’actualisation de la dotation forfaitaire de Mayotte dans le cadre de la recentralisation du RSA soit une hausse de +0,6 M€ ;
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 111 -->
 
 - le montant du Fonds de mobilisation départementale pour l’insertion (FMDI) diminue de 1,1 M€ pour tenir compte de la recentralisation du RSA à La Réunion ;
 
 - le montant de la compensation des exonérations relatives à la fiscalité locale est diminué de 2 138 M€ en conséquence de la suppression de la taxe d’habitation votée en LFI 2020, ce qui entraîne mécaniquement la suppression de ces exonérations et de leur compensation. Cette baisse est toutefois neutre pour les recettes du bloc communal : en effet, ce montant est intégré au produit global de la taxe d’habitation que L’État compense aux communes en 2021.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 #### B – Impositions et autres ressources affectées à des tiers
 
@@ -3829,7 +3727,6 @@ D’autre part, le montant des PSR pour 2021 évolue sous l’effet de plusieurs
 (27) 25° Après la soixante-septième ligne, il est inséré une ligne ainsi rédigée :
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 113 -->
 
 (28) «
 
@@ -3892,7 +3789,6 @@ intellectuelle
 (53) VII. – Au H du V de l’article 16 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020, le mot : « fonciers » est supprimé, et les mots : « , 1609 D et 1609 G » sont remplacés par les mots : « et 1609 D ».
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 (54) VIII. – Le XIII de l’article 26 de la loi n° 2018-1203 du 22 décembre 2018 de financement de la sécurité sociale pour 2019 est abrogé.
 
@@ -3925,7 +3821,6 @@ Le présent projet d’article met en œuvre ces orientations selon plusieurs mo
 - l’intégration d’une ressource affectée dans le champ du plafonnement, pour un total de 233,9 M€ conséquence de la volonté de plafonner les redevances perçues par l’Institut national de la propriété industrielle au titre de ses missions de politique publique dans le domaine de la propriété industrielle et de la lutte anti-contrefaçon et d’intégrer au sein du plafond relatif aux agences de l’eau la part plafonnée à 41 M€ de la redevance pour pollution diffuse affectée au programme national Ecophyto.
 
 <!-- p. 115 -->
-<!-- entete-page: Article 25 : PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 115 -->
 
 ###### Intégration au budget de l’État du Fonds de prévention des risques naturels majeurs (FPRNM)
 
@@ -3964,7 +3859,6 @@ Le Fonds de prévention des risques naturels majeurs constitue un moyen d’acti
 Afin de simplifier et de sécuriser la mise en œuvre de cette politique publique, le Gouvernement propose d’intégrer le Fonds de prévention des risques naturels majeurs au programme 181 du budget général de l’État, relatif à la prévention des risques. Alors que les ressources affectées à ce fonds, nettes de frais de gestion, étaient jusqu’à présent plafonnées annuellement à hauteur de 131,5 M€, elles seront portées à 205 M€ pour l’action correspondante du programme 181 créée par la présente loi de finances. Les conditions d’emploi du fonds sont inchangées.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 #### C – Dispositions relatives aux budgets annexes et aux comptes spéciaux
 
@@ -3981,7 +3875,6 @@ Le 3° du I de l’article 34 de la même loi organique prévoit que « la loi d
 En conséquence, l’objet de cet article est de confirmer pour 2021 les affectations résultant des lois de finances antérieures, sous réserve des dispositions de la présente loi.
 
 <!-- p. 117 -->
-<!-- entete-page: Article 27 : PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 117 -->
 
 ###### Actualisation et reconduction du dispositif de garantie des ressources de l’audiovisuel public (compte de concours financiers « Avances à l'audiovisuel public ») et stabilisation du tarif de la contribution à l’audiovisuel public (CAP)
 
@@ -4004,7 +3897,6 @@ Il ajuste à ce titre le montant des ressources affectées à l’audiovisuel pu
 Compte tenu de cet effort, il est proposé, comme l’année précédente, de ne pas indexer en 2021 les tarifs de la CAP sur l’inflation.
 
 <!-- p. 118 -->
-<!-- entete-page: Article 28 : 118 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 ###### Suppression du compte d’affectation spéciale « Services nationaux de transports conventionnés de voyageurs » (CAS SNTCV)
 
@@ -4031,7 +3923,6 @@ Or, si le principe de la péréquation susmentionnée reste pertinent, l’ouver
 La rebudgétisation de la compensation du déficit des activités TET au sein de la mission « Écologie, développement et mobilités durables » est dès lors indiquée.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 119 -->
 
 #### D. - Autres dispositions
 
@@ -4064,12 +3955,10 @@ En effet, la réforme du financement des charges de service public de l’énerg
 Une disposition législative est donc nécessaire pour permettre un reversement des soldes des comptes historiques sur le budget général et mettre ainsi fin à ce régime transitoire de la réforme de la CSPE.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 Le II du présent article vise à inscrire dans la loi la compensation des frais de gestion de la Caisse des dépôts et consignations et de l’organisme chargé des mises aux enchères des garanties d’origine prévues à l'article L.  314-14-1 pour le compte de l’État en tant que charges imputables aux missions de service public compensées par l’État. L’abrogation de l’article 5 I) et II) de la loi de finances rectificative pour 2015 par l’article 89 de la loi n° 2019-1479 du 28 décembre 2019 rend nécessaire de rattacher les frais de gestion et d'inscription au registre national des garanties d'origine pour la mise aux enchère et les frais de gestion de la Caisse pour permettre leur compensation aux articles L. 121-7,  lequel énumère les charges imputables aux missions de service public compensées par l’État, et L. 121-16, lequel prévoit le rôle de la Caisse des dépôts et consignations.
 
 <!-- p. 121 -->
-<!-- entete-page: Article 30 : PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 121 -->
 
 ###### Relations financières entre l'État et la sécurité sociale
 
@@ -4102,7 +3991,6 @@ La fraction de TVA est par ailleurs ajustée pour tenir compte du financement d�
 Enfin, le dispositif prévoit, en son II, une affectation spécifique de TVA destinée à assurer la compensation à la sécurité sociale du coût du dispositif d’exonération ciblée de cotisations sociales au bénéfice des travailleurs occasionnels et demandeurs d’emploi, dit « TO-DE ».
 
 <!-- p. 122 -->
-<!-- entete-page: Article 31 : 122 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 ###### Évaluation du prélèvement opéré sur les recettes de l'État au titre de la participation de la France au budget de l'Union européenne (PSR-UE)
 
@@ -4133,7 +4021,6 @@ L'augmentation de la prévision du PSR-UE en 2021 par rapport à la prévision i
 - les conséquences de la crise économique de la COVID-19 sur les ressources propres traditionnelles de l'Union européenne (+ 0,7 Md€).
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 123 -->
 
 ### TITRE II : DISPOSITIONS RELATIVES À L’ÉQUILIBRE DES RESSOURCES ET DES CHARGES
 
@@ -4176,7 +4063,6 @@ L'augmentation de la prévision du PSR-UE en 2021 par rapport à la prévision i
 * Les montants figurant dans le présent tableau sont arrondis au million d'euros le plus proche ; il résulte de l'application de ce principe que le montant arrondi des totaux et sous-totaux peut ne pas être égal à la somme des montants arrondis entrant dans son calcul.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 (2) II. - Pour 2021 :
 
@@ -4229,7 +4115,6 @@ L'augmentation de la prévision du PSR-UE en 2021 par rapport à la prévision i
 (15) Il y a constatation de tels surplus si, pour l’année 2021, le produit des impositions de toute nature établies au profit de l’État net des remboursements et dégrèvements d’impôts, révisé dans la dernière loi de finances rectificative de l’année 2020 ou, à défaut, dans le projet de loi de finances pour 2021, est, à législation constante, supérieur à l’évaluation figurant dans l’état A mentionné au I du présent article.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 125 -->
 
 ##### Exposé des motifs
 
@@ -4254,14 +4139,12 @@ Les ressources de financement proviennent principalement des émissions nouvelle
 Le plafond de la variation nette de la dette négociable d’une durée supérieure à un an, demandé au Parlement, est fixé à 132,7 Md€. Ce plafond correspond, pour les titres à moyen et long termes, à la différence entre les émissions nettes des rachats et les amortissements tels qu’ils figurent dans le tableau de financement pour leur valeur faciale (c’est-à-dire hors suppléments d’indexation versés lors des remboursements ou des rachats et hors suppléments d’indexation perçus lors des émissions).
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 Le III de l’article fixe le plafond autorisé des emplois pour 2021, exprimé en équivalents temps plein travaillé, rémunérés par l’État.
 
 Le IV de l’article précise, enfin, les modalités d’utilisation des éventuels surplus de recettes constatés par rapport aux évaluations de la présente loi de finances, en prévoyant l’affectation par principe de ces surplus à la réduction du déficit budgétaire.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 127 -->
 
 ## SECONDE PARTIE : MOYENS DES POLITIQUES PUBLIQUES ET DISPOSITIONS SPÉCIALES
 
@@ -4282,7 +4165,6 @@ Les tableaux de comparaison, par mission et programme, des crédits ouverts en 2
 Conformément aux dispositions de l’article 43 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, la discussion des crédits du budget général donne lieu à un vote par mission ; les votes portent à la fois sur les autorisations d’engagement et sur les crédits de paiement.
 
 <!-- p. 128 -->
-<!-- entete-page: Article 34 : 128 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 ###### Crédits des budgets annexes
 
@@ -4295,7 +4177,6 @@ Les demandes de crédits sont établies dans le cadre du projet annuel de perfor
 Conformément aux dispositions de l’article 43 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, les crédits des budgets annexes sont votés par budget annexe.
 
 <!-- p. 129 -->
-<!-- entete-page: Article 35 : PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 129 -->
 
 ###### Crédits des comptes d'affectation spéciale et des comptes de concours financiers
 
@@ -4310,7 +4191,6 @@ Les demandes de crédits sont établies dans le cadre du projet annuel de perfor
 Conformément aux dispositions de l’article 43 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, les crédits des comptes spéciaux sont votés par compte spécial.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 #### II – AUTORISATIONS DE DÉCOUVERT
 
@@ -4327,7 +4207,6 @@ Les autorisations de découvert au titre des comptes de commerce et des comptes 
 Conformément aux dispositions de l’article 43 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, les découverts sont votés par compte spécial.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 131 -->
 
 ### TITRE II : AUTORISATIONS BUDGÉTAIRES POUR 2021 – PLAFONDS DES AUTORISATIONS D'EMPLOIS
 
@@ -4369,7 +4248,6 @@ Les plafonds des autorisations d’emplois sont établis dans les projets annuel
 Pour 2021, le solde global des créations et des suppressions d’emplois sur l’État s’élève à -11 ETP.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 Il résulte:
 
@@ -4392,7 +4270,6 @@ Les plafonds annuels d’autorisation d’emplois augmentent au total de +2 440
 Conformément aux dispositions de l’article 43 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, les plafonds des autorisations d’emplois font l’objet d’un vote unique.
 
 <!-- p. 133 -->
-<!-- entete-page: Article 38 : PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 133 -->
 
 ###### Plafonds des emplois des opérateurs de l'État
 
@@ -4488,7 +4365,6 @@ Conformément aux dispositions de l’article 43 de la loi organique n° 2001-
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 135 -->
 
 ###### (3)
 
@@ -4511,7 +4387,6 @@ Cette évolution intègre :
 Enfin, le présent article revient sur une disposition dérogatoire au plafond des autorisations d’emplois des opérateurs de l’État, votée dans le cadre de la loi n° 2020-105 du 10 février 2020 relative à la lutte contre le gaspillage et à l'économie circulaire pour permettre la comptabilisation en dehors du plafond des autorisations d’emplois de l’Agence de l'environnement et de la maîtrise de l'énergie (Ademe) des agents recrutés au sein d’un pôle de suivi et de régulation des filières à responsabilité élargie du producteur (« REP »). Alors qu’une dérogation temporaire au plafond d’emplois de l’agence a permis d’initier la constitution de ce pôle dès l’année 2020 en cohérence avec le calendrier de déploiement des nouvelles missions confiées à l’établissement, la réintégration de ces emplois au sein du plafond à partir de 2021 (+ 27 ETP) prévue dans le présent projet de loi rend désormais caduque cette dérogation aux dispositions de l’article 64 de la loi de finances initiale pour 2008.
 
 <!-- p. 137 -->
-<!-- entete-page: Article 39 : PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 137 -->
 
 ###### Plafonds des emplois des établissements à autonomie financière
 
@@ -4539,7 +4414,6 @@ Les EAF sont des établissements et organismes de diffusion culturelle ou de rec
 Comme en 2020, ce plafond s’applique aux seuls agents de droit local recrutés à durée indéterminée.
 
 <!-- p. 138 -->
-<!-- entete-page: Article 40 : 138 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 ###### Plafonds des emplois de diverses autorités publiques
 
@@ -4579,12 +4453,10 @@ Le présent article fixe, pour 2021, des plafonds couvrant l’ensemble des empl
 - le Médiateur national de l’énergie : + 2 ETPT pour accompagner l’augmentation des litiges dont est saisie l’autorité.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 139 -->
 
 Les  plafonds des autres entités sont stables par rapport à 2020.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 ### TITRE III : REPORTS DE CRÉDITS DE 2020 SUR 2021
 
@@ -4625,12 +4497,10 @@ Le présent article fixe la liste des programmes bénéficiant d’une telle exc
 - « Renforcement exceptionnel des participations financières de l’État dans le cadre de la crise sanitaire » de la mission « Plan d’urgence face à la crise sanitaire », compte tenu du décalage d’opérations de recapitalisation ;
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 141 -->
 
 - « Vie politique, culturelle et associative » de la mission « Administration générale et territoriale de l’État », au titre notamment des dépenses réalisées dans le cadre des élections municipales et du référendum en Nouvelle-Calédonie.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 ### TITRE IV : DISPOSITIONS PERMANENTES
 
@@ -4671,7 +4541,6 @@ Le présent article fixe la liste des programmes bénéficiant d’une telle exc
 (16) « L’exonération est subordonnée à une délibération des communes ou des établissements publics de coopération intercommunale à fiscalité propre prise dans les conditions définies au I de l'article 1639 A bis. Elle porte sur la totalité de la part revenant à chaque commune ou établissement public de coopération intercommunale à fiscalité propre.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 143 -->
 
 (17) « II. – Pour bénéficier de l'exonération prévue au I, les entreprises en adressent la demande, dans les délais prévus à l'article 1477, au service des impôts dont relève chacun des établissements concernés. A défaut du dépôt de cette demande dans les délais prévus au même article, l’exonération n’est pas accordée au titre de l’année concernée.
 
@@ -4704,7 +4573,6 @@ Dans ces conditions, stimuler les investissements fonciers des entreprises et fa
 Ce dispositif, conditionné à une délibération des collectivités, vise à accorder aux entreprises nouvellement créées ou qui réalisent des investissements fonciers une exonération temporaire de CFE ; il prolongera ainsi de trois ans la durée au cours de laquelle les créations et extensions d’établissement ne sont pas prises en compte pour l’établissement de la CFE. Conformément aux règles applicables en matière de CET, cette exonération, applicable aux créations et extensions intervenues à compter du 1er janvier 2021, sera transposable à la cotisation sur la valeur ajoutée des entreprises (CVAE) due au titre de l’établissement concerné.
 
 <!-- p. 144 -->
-<!-- entete-page: Article 43 : 144 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 ###### Adaptation de la taxe d'aménagement en vue de lutter contre l'artificialisation des sols
 
@@ -4743,7 +4611,6 @@ Afin de parvenir à cet objectif, il convient d’adopter dès aujourd’hui des
 Elle a pour objet d’élargir les emplois de la part départementale de la taxe d’aménagement affectée aux espaces naturels sensibles aux opérations de renaturation, c’est-à-dire de transformation en espaces naturels de terrains abandonnés ou laissés en friche. La transformation de terrains artificialisés, laissés en friche ou dégradés en espaces naturels doit pouvoir se développer, notamment en zone urbaine. La part départementale de la taxe d’aménagement (TA) permet de financer la politique des « espaces naturels sensibles » (ENS), qui relève de la compétence des départements. Elle a pour finalité de préserver la qualité des sites, des paysages et des milieux naturels ainsi que la biodiversité qui la compose en finançant des actions d’acquisition, d’aménagement, d’entretien et de gestion d’espaces naturels sensibles. Le financement des opérations de renaturation et de transformation en espaces naturels des terrains laissés en friche est fragile et mérite d’être conforté ;
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 145 -->
 
 - une deuxième mesure (2° à 4° du I de l’article) destinée à inciter à la densification et à la sobriété foncière
 
@@ -4754,7 +4621,6 @@ Elle a pour objet d’exonérer de taxe d’aménagement les places de stationne
 Elle a pour objet d’élargir les motifs d’emploi de la taxe d’aménagement à des actions de renouvellement urbain qui sont aujourd’hui exclues et contraint les collectivités à prendre en compte les aménités urbaines, la biodiversité et le dérèglement climatique dans leurs choix d’investissement. Elle a également pour objectif de faciliter le financement des aménagements nécessaires à l’accueil de nouvelles populations et activités. La législation actuelle prévoit en effet la démonstration de la stricte proportionnalité du taux appliqué au service rendu, qui est techniquement difficile à établir et qui affecte la possibilité pour les collectivités territoriales concernées d’y recourir. C’est pourquoi la mesure proposée assouplit les critères d’instauration de taux majorés de la taxe d’aménagement en supprimant ce critère de proportionnalité.
 
 <!-- p. 146 -->
-<!-- entete-page: Article 44 : 146 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 ###### Transfert à la DGFIP de la gestion des taxes d'urbanisme
 
@@ -4809,7 +4675,6 @@ Elle a pour objet d’élargir les motifs d’emploi de la taxe d’aménagement
 (25) II. – Le 4° de l’article L. 3662-1 du code général des collectivités territoriales est abrogé.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 147 -->
 
 (26) III. – Le b du II de l’article 302 septies B du code général des impôts est abrogé.
 
@@ -4856,7 +4721,6 @@ Elle a pour objet d’élargir les motifs d’emploi de la taxe d’aménagement
 (47) VI. – A. – Les B et C du I, les II et III ainsi que le 1° et le a du 2° du IV s’appliquent aux sommes dues à compter du 1er janvier 2021.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 (48) B. – Le A du I, à l’exception des 1° et 3°, ainsi que le b du 2° du IV s’appliquent à compter d’une date et selon des modalités fixées par décret et au plus tard le 1er janvier 2023.
 
@@ -4879,7 +4743,6 @@ Le présent article propose en outre d’habiliter le Gouvernement à légifére
 Enfin, l’article vise à abroger le versement pour sous-densité (VSD) compte tenu de son inefficacité à atteindre ses objectifs en matière de lutte contre l’étalement urbain et des dispositifs plus efficients introduits par ailleurs par le présent projet de loi de finances.
 
 <!-- p. 149 -->
-<!-- entete-page: Article 45 : PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 149 -->
 
 ###### Création d’un régime de groupe de TVA et révision du champ du dispositif du groupement autonome de personnes
 
@@ -4920,7 +4783,6 @@ Enfin, l’article vise à abroger le versement pour sous-densité (VSD) compte
 (18) « III. – 1. Une personne assujettie ne peut être membre que d’un seul assujetti unique. Un assujetti unique ne peut pas être membre d’un autre assujetti unique.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 (19) « 2. Les membres de l’assujetti unique désignent parmi eux un représentant qui s’engage à accomplir les obligations déclaratives ainsi que toute formalité en matière de taxe sur la valeur ajoutée incombant à l’assujetti unique et, en cas d’opérations imposables, à acquitter la taxe en son nom ainsi qu’à obtenir le remboursement de crédit de taxe sur la valeur ajoutée. Chaque membre de l’assujetti unique reste tenu solidairement au paiement de la taxe sur la valeur ajoutée et, le cas échéant, des intérêts de retard, majorations et amendes fiscales correspondantes dont l’assujetti unique est redevable, à hauteur des droits et pénalités dont il serait redevable s'il n'était pas membre de l'assujetti unique.
 
@@ -4955,7 +4817,6 @@ Enfin, l’article vise à abroger le versement pour sous-densité (VSD) compte
 (34) « L’adhésion ou la sortie d’un assujetti en tant que membre d’un assujetti unique constitué en application de l’article 256 C constitue le transfert d’une universalité totale bénéficiant des dispositions du présent article. » ;
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 151 -->
 
 (35) C. – L’article 260 B est complété par un alinéa ainsi rédigé :
 
@@ -5000,7 +4861,6 @@ Enfin, l’article vise à abroger le versement pour sous-densité (VSD) compte
 (55) D. – Après le 5° de l’article L. 51, il est inséré un 5° bis ainsi rédigé :
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 (56) « 5° bis Dans les cas de vérification ou d'examen de la comptabilité du représentant d'un assujetti unique mentionné à l’article 256 C du code général des impôts ; »
 
@@ -5043,7 +4903,6 @@ La constitution d’un assujetti unique est facultative et est offerte à tous l
 Les assujettis ayant opté pour constituer un assujetti unique désignent l’un d’entre eux comme tête de groupe afin de remplir l’ensemble des obligations liées à la taxe et procéder au paiement dont ils restent solidairement tenus. Le groupe est obligatoirement constitué pour une durée minimale de trois ans.
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 153 -->
 
 Des modalités particulières de contrôle sont prévues afin de tenir compte de la mise en place d’un assujetti unique. Les membres ne sont en effet plus des assujettis et n’ont plus d’obligations déclaratives en matière de TVA. Toutefois, le contrôle ne peut se concevoir qu'auprès de la personne qui détient la comptabilité afférente aux opérations contrôlées. À l’instar des modalités de contrôle du groupe fiscal à l’impôt sur les sociétés, il est ainsi prévu la possibilité de contrôler les membres d’un assujetti unique, le paiement des éventuels rappels, intérêts de retard et pénalités pesant sur la tête de groupe.
 
@@ -5056,7 +4915,6 @@ Son introduction s’accompagnera à compter du 1er janvier 2023 de la révis
 Cette révision s’avère nécessaire pour tenir compte de la jurisprudence de la Cour de justice de l’Union européenne qui en a restreint la portée aux seuls GAP dont les membres sont soit des non assujettis, soit des assujettis qui exercent des activités d’intérêt général exonérées conformément à l’article 132 de la directive TVA (CJUE, 21 septembre 2017aff. C-605/15, Aviva et aff. C-326/15, DNB Banka), ce qui en exclut les entreprises du secteur financier exonérées sur le fondement des dispositions de l’article 261 C du CGI.
 
 <!-- p. 154 -->
-<!-- entete-page: Article 46 : 154 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 ###### Sécurisation du droit de communication à la DGFIP des données de connexion
 
@@ -5091,7 +4949,6 @@ L'évolution des exigences constitutionnelles et de la jurisprudence de la Cour 
 Le présent article a pour objet de placer l'exercice de ce droit de communication par l'administration fiscale sous l'autorisation d’un contrôleur des demandes de données de connexion. Le dispositif est ainsi rendu similaire à celui instauré pour l’Autorité des marchés financiers (article L. 621-10-2 du code monétaire et financier) et pour l’Autorité de la concurrence et les agents de la concurrence, de la consommation et de la répression des fraudes (article L. 450-3-3 du code de commerce). Ce dispositif avait été approuvé par le Conseil d’État comme instaurant « un régime présentant des garanties suffisantes, conformes aux exigences constitutionnelles ainsi qu’à celles relevant de l’Union européenne en matière de respect du droit à la vie privée ».
 
 <!-- p. 156 -->
-<!-- entete-page: Article 47 : 156 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 ###### Prélèvement exceptionnel sur le groupe Action Logement
 
@@ -5104,7 +4961,6 @@ Le présent article vise à instaurer une contribution du groupe Action Logeme
 Ce prélèvement sur les ressources accumulées d’Action Logement Services est pleinement soutenable pour cette société, qui dispose d’une trésorerie de l’ordre de 5,9 Md€ au 1er janvier 2020 et des ressources de la participation des employeurs à l’effort de construction (PEEC), qui représentent environ 3 Md€ par an (y compris retours de prêts). Il est également pleinement compatible avec les engagements pris par Action Logement dans le cadre de la convention quinquennale 2018-2022 et dans le cadre du plan d’investissement volontaire.
 
 <!-- p. 157 -->
-<!-- entete-page: Article 48 : PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 157 -->
 
 ###### Suppression pour l’année 2021 de l’indexation de la réduction de loyer de solidarité (RLS)
 
@@ -5117,7 +4973,6 @@ La réduction de loyer de solidarité (RLS), prévue à l’article 126 de la lo
 Conformément au Pacte d’investissement pour le logement social pour la période 2020-2022, et de manière identique au projet de loi de finances pour 2020, le présent article a pour objet de mettre en œuvre la suspension pour 2021 de l’indexation au 1er janvier des plafonds de ressources mensuelles ouvrant droit à la réduction de loyer de solidarité, sur l’évolution de l'indice des prix à la consommation des ménages hors tabac constatée pour l'année précédant cette revalorisation.
 
 <!-- p. 158 -->
-<!-- entete-page: Article 49 : 158 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 ###### Garantie de l’État aux projets immobiliers des établissements français d’enseignement à l’étranger
 
@@ -5146,7 +5001,6 @@ Cette garantie contribuera ainsi au développement du réseau d’enseignement �
 La quotité du prêt garantie par l’État est plafonnée à 80 % des sommes restant dues, en conformité avec le droit de l’Union européenne relatif aux aides d’État. Cette quotité est plafonnée à 90 % pour les établissements français d’enseignement privés situés dans un État non membre de l’Union européenne. En effet, la sécurité financière, juridique et politique qui caractérise le territoire de l’UE justifie, de manière objective, un taux de garantie moindre que pour les établissements situés dans des pays tiers. Par ailleurs, l’encours total garanti ne pourra excéder 350 M€. La garantie est accordée par un arrêté du ministre chargé de l’économie.
 
 <!-- p. 159 -->
-<!-- entete-page: Article 50 : PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 159 -->
 
 ###### Modification du régime d’appel de la garantie de l’État au Comité international olympique (CIO)
 
@@ -5173,7 +5027,6 @@ Il est à noter que ce dispositif est neutre budgétairement concernant les somm
 La modification de cet article de garantie permet ainsi à l’État et au COJO de signer l’Accord sur le remboursement des droits de diffusion télévisuelle. Il permet également de circonscrire dans le temps l’ensemble du dispositif avec une date butoir au 31 décembre 2027.
 
 <!-- p. 160 -->
-<!-- entete-page: Article 51 : 160 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 ###### Garantie par l’État des emprunts de l’Unédic émis en 2021
 
@@ -5188,7 +5041,6 @@ Le présent article autorise ainsi le ministre chargé de l’économie à accor
 Le niveau du plafond a été fixé de manière à couvrir le remboursement de 3 Md€ de titres obligataires arrivant à échéance  en 2021, ainsi que le besoin de financement de l’assurance chômage estimé à 7 Md€, dont environ 2 Md€ au titre de l’activité partielle.
 
 <!-- p. 161 -->
-<!-- entete-page: Article 52 : PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 161 -->
 
 ###### Garantie de l’État aux prêts participatifs des PME et entreprises de taille intermédiaire
 
@@ -5225,7 +5077,6 @@ Le niveau du plafond a été fixé de manière à couvrir le remboursement de 3�
 (16) III. – Un décret fixe les conditions d’application du présent article, notamment les règles applicables aux garanties, à la maturité des prêts et aux conventions mentionnées au I.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 ##### Exposé des motifs
 
@@ -5242,7 +5093,6 @@ Il est dès lors prévu d’étendre, à ces collectivités, cette catégorie de
 Un décret précisera les modalités de cette garantie et déterminera le cadre des conventions entre l’État et les fonds d’investissements qui bénéficieront de cette garantie.
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 163 -->
 
 #### II – AUTRES MESURES
 
@@ -5263,7 +5113,6 @@ En échange de ces moyens accrus, la BAfD a pris de nombreux engagements de réf
 Le contexte de crise liée à la Covid-19 et les forts besoins de financement qui en découlent dans les pays récipiendaires rendent d’autant plus nécessaire l’augmentation de capital de la banque.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 #### Anciens combattants, mémoire et liens avec la Nation
 
@@ -5290,7 +5139,6 @@ Afin d’atténuer cet écart, source de difficultés pour les conjoints et part
 Le présent article a pour objet d’étendre le bénéfice de cette majoration aux conjoints ou partenaires survivants de pensionnés dont le taux de pension était à leur décès d’au moins 6 000 points. L’effectif de bénéficiaires supplémentaires, calculé sur l’effectif de pensionnés possédant le nombre de points requis compris entre 6 000 et 10 000, est de 197 personnes maximum au 31 décembre 2019 pour un surcoût annuel estimé à environ 1 M€ au sein du programme 169 : « Reconnaissance et réparation en faveur du monde combattant ».
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 165 -->
 
 #### Investissements d'avenir
 
@@ -5337,7 +5185,6 @@ Le présent article a pour objet d’étendre le bénéfice de cette majoration 
 (20) II. – Le 27° de l’article 179 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020 est abrogé.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 ##### Exposé des motifs
 
@@ -5372,12 +5219,10 @@ Il est toutefois procédé à trois ajustements :
 En second lieu, les trois axes du plan de relance – verdissement, indépendance et compétitivité, cohésion territoriale et sociale – recoupent les quatre priorités identifiées dans le cadre du Grand plan d’investissement (GPI) – transition écologique, compétences, compétitivité, numérique –, les initiatives poursuivant par ailleurs le même objectif d’accompagnement des réformes structurelles et de transformation de notre économie.
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 167 -->
 
 Le présent article en tire les conséquences en supprimant l’annexe générale au projet de loi de finances relative au GPI à compter de 2021.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 #### Plan de relance
 
@@ -5410,12 +5255,10 @@ Le présent article prévoit les conditions dans lesquelles cette dotation excep
 A cette fin et en s’appuyant notamment sur les recommandations du rapport IGF/IGAS, l’opérateur devra en particulier revoir les niveaux de prise en charge de l’alternance en 2021, en visant une baisse annuelle des niveaux de prise en charge des contrats d’apprentissage Un rapport sera en parallèle présenté chaque année au Parlement, sous forme d’annexe générale au projet de loi de finances, afin d’établir un bilan sur la situation financière de l’opérateur et prévoir, le cas échéant, les mesures permettant de rétablir l’équilibre financier.
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 169 -->
 
 Le présent article met enfin en cohérence les dispositions législatives relatives à France compétences avec l’exigence d’équilibre budgétaire de l’opérateur.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 #### Relations avec les collectivités territoriales
 
@@ -5458,7 +5301,6 @@ Le présent article met enfin en cohérence les dispositions législatives relat
 (18) 4° Après l’article L. 1615-12, il est inséré un article L. 1615-13 ainsi rédigé :
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 171 -->
 
 (19) « Art. L. 1615-13. – Les dispositions des septième et huitième alinéas de l’article L. 1615-2, du second alinéa de l’article L. 1615-3, des articles L. 1615-7, L. 1615-10, L. 1615-11 et L. 1615-12 et du quatrième alinéa de l’article L. 1511-8 s’appliquent uniquement aux dépenses réalisées jusqu’à l’exercice budgétaire 2020. »
 
@@ -5487,7 +5329,6 @@ En conséquence, le Gouvernement souhaite privilégier une mise en œuvre progre
 Par ailleurs, cet article procède à un toilettage de certaines dispositions, qui concernent soit des dépenses qui n’entrent pas dans l’assiette automatisée, soit des dépenses déjà éligibles car incluses dans l’assiette automatisée dont la définition sera précisée par arrêté.
 
 <!-- p. 172 -->
-<!-- entete-page: Article 58 : 172 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 ###### Répartition de la dotation globale de fonctionnement (DGF)
 
@@ -5536,7 +5377,6 @@ Par ailleurs, cet article procède à un toilettage de certaines dispositions, q
 (22) « 6° Le montant perçu l'année précédente au titre du prélèvement sur les recettes de l’État prévu au [III] de l’article [4] de la loi n° .... du .... 2020 de finances pour 2021. La part du prélèvement compensant la perte de recettes de taxe foncière sur les propriétés bâties résultant des dispositions du A du I du même article prise en compte est multipliée par le coefficient mentionné au B du IV de l’article 16 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020. » ;
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 173 -->
 
 (23) iv) Au dernier alinéa, après les mots : « taxe d’habitation » sont insérés les mots : « sur les résidences secondaires et autres locaux meublés non affectés à l'habitation principale » ;
 
@@ -5581,7 +5421,6 @@ Par ailleurs, cet article procède à un toilettage de certaines dispositions, q
 (43) « 1° ter Le produit déterminé par l'application aux bases communales d'imposition de taxe foncière sur les propriétés bâties de la différence entre le taux moyen national communal d'imposition de cette taxe et la somme des taux de taxe foncière sur les propriétés bâties communal et départemental appliqués sur le territoire de la commune en 2020 ;
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 (44) « 1° quater Le produit déterminé par l’application aux bases intercommunales de taxe foncière sur les propriétés bâties situées sur le territoire de l’ensemble intercommunal du taux moyen national intercommunal d’imposition de cette taxe » ;
 
@@ -5632,7 +5471,6 @@ Par ailleurs, cet article procède à un toilettage de certaines dispositions, q
 (67) b) Après le 5°, il est inséré un 6° ainsi rédigé :
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 175 -->
 
 (68) « 6° La différence entre le produit mentionné au 1° du présent article, dans sa rédaction antérieure à la loi n° .... du .... 2020 de finances pour 2021 et tel que calculé pour la répartition de la dotation globale de fonctionnement en 2021, et le produit mentionné au 1° du présent article calculé pour la répartition de la dotation globale de fonctionnement en 2022. » ;
 
@@ -5677,7 +5515,6 @@ Par ailleurs, cet article procède à un toilettage de certaines dispositions, q
 (88) IV. – Pour l’application du premier alinéa de l’article L. 2334-2 du code général des collectivités territoriales aux communes de Mayotte, la population prise en compte est celle déterminée par le décret n°  2017-1688 du
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 14 décembre 2017 authentifiant les résultats du recensement de la population 2017 de Mayotte, à laquelle est appliquée un taux d’évolution résultant pour chaque commune, du rapport entre la population municipale de Mayotte estimée par l’institut national de la statistique et des études économiques, en application du règlement européen n° 1260/2013 du Parlement européen et du Conseil du 20 novembre 2013 sur les statistiques démographiques européennes, et la population municipale de Mayotte authentifiée par le décret précité.
 
@@ -5712,7 +5549,6 @@ Le présent article comprend plusieurs évolutions des modalités de répartitio
 - la recentralisation des compétences de certains départements en matière sanitaire, en application des dispositions de l’article 199-1 de la loi n° 2004-809 du 13 août 2004 relative aux libertés et responsabilités locales et de l’article 57 de la loi n° 2019-1446 du 24 décembre 2019 de financement de la sécurité sociale pour 2020. Si la dotation de compensation est insuffisante à cette fin, ce qui est le cas pour trois départements, le solde est prélevé sur les douzièmes de fiscalité qui leur sont versés.
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2021 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 177 -->
 
 4. En outre, l’article prévoit un ajustement du calcul des populations utilisées pour le calcul des dotations et fonds destinés à Mayotte. En effet, les dispositions de l’article 147 de la loi n° 2017-256 du 28 février 2017 de programmation relative à l’égalité réelle outre-mer conduisent au changement des modalités de recensement de la population à Mayotte, pour adopter les modalités en vigueur dans les départements métropolitains et dans les autres départements ultramarins. Pour des raisons techniques, ce changement conduira à reporter de plusieurs années la publication de la nouvelle population légale, qui ne pourra intervenir, au mieux, qu’au 1 er janvier 2026 (alors qu’avec l’ancien système, basé sur un recensement exhaustif tous les 5 ans, les populations légales de Mayotte auraient été actualisées au 1er janvier 2023).
 
@@ -5725,7 +5561,6 @@ Afin de rester en cohérence avec le millésime des populations des autres dépa
 6. Enfin, l’article prévoit deux ajustements sur les dispositifs de péréquation horizontale départementaux pour tenir compte, d’une part, de la baisse de la CVAE départementale attendue en 2021 et donc préserver la capacité du fonds de péréquation de la CVAE à assurer une redistribution des ressources l’année prochaine et, d’autre part, de la réforme de la péréquation horizontale assise sur les DMTO votée en loi de finances pour 2020, de manière à ajuster le plafonnement des prélèvements au titre du fonds de péréquation des ressources des départements franciliens en conséquence.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2021 -->
 
 Fait à Paris, le 28 septembre 2020.
 
@@ -5746,7 +5581,6 @@ Olivier DUSSOPT
 # États législatifs annexés
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2021 -->
 
 #### ÉTAT A (Article 32 du Projet de loi) Voies et moyens
 
@@ -5940,10 +5774,8 @@ Olivier DUSSOPT
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2021 -->
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2021 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 185 -->
 
 <!-- tableau id=p185-t192 pages=185 -->
 - **Titre** : Récapitulation des recettes du budget général
@@ -5978,7 +5810,6 @@ Olivier DUSSOPT
 <!-- /tableau -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2021 -->
 
 <!-- tableau id=p186-t192 pages=186 -->
 - **Titre** : BUDGETS ANNEXES
@@ -6026,7 +5857,6 @@ Olivier DUSSOPT
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2021 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 187 -->
 
 <!-- tableau id=p187-t192 pages=187-190 -->
 - **Titre** : COMPTES D'AFFECTATION SPÉCIALE
@@ -6139,10 +5969,8 @@ Olivier DUSSOPT
 <!-- /tableau -->
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2021 -->
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2021 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 191 -->
 
 <!-- tableau id=p191-t192 pages=191-192 -->
 - **Titre** : COMPTES DE CONCOURS FINANCIERS
@@ -6201,10 +6029,8 @@ Olivier DUSSOPT
 <!-- /tableau -->
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2021 -->
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2021 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 193 -->
 
 #### ÉTAT B (Article 33 du projet de loi) Répartition, par mission et programme, des crédits du budget général
 
@@ -6443,10 +6269,8 @@ Olivier DUSSOPT
 <!-- /tableau -->
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2021 -->
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2021 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 199 -->
 
 #### ÉTAT C (Article 34 du projet de loi) Répartition, par mission et programme, des crédits des budgets annexes
 
@@ -6469,7 +6293,6 @@ Olivier DUSSOPT
 <!-- /tableau -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2021 -->
 
 #### ÉTAT D (Article 35 du projet de loi) Répartition, par mission et programme, des crédits des comptes d'affectation spéciale et des comptes de concours financiers
 
@@ -6510,7 +6333,6 @@ Olivier DUSSOPT
 <!-- /tableau -->
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2021 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 201 -->
 
 <!-- tableau id=p201-t192 pages=201-202 -->
 - **Titre** : COMPTES DE CONCOURS FINANCIERS
@@ -6555,10 +6377,8 @@ Olivier DUSSOPT
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2021 -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2021 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 203 -->
 
 #### ÉTAT E (Article 36 du projet de loi) Répartition des autorisations de découvert
 
@@ -6600,7 +6420,6 @@ Olivier DUSSOPT
 # Informations annexes
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Projet de loi de finances INFORMATIONS ANNEXES PLF 2021 -->
 
 <!-- tableau id=p206-t184 pages=206-207 -->
 - **Titre** : Présentation des recettes et dépenses budgétaires pour 2021 en une section de fonctionnement et une section d'investissement
@@ -6640,10 +6459,8 @@ Olivier DUSSOPT
 <!-- /tableau -->
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2021 INFORMATIONS ANNEXES Projet de loi de finances 207 -->
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Projet de loi de finances INFORMATIONS ANNEXES PLF 2021 -->
 
 #### Tableaux d’évolution des dépenses et observations générales
 
@@ -6684,7 +6501,6 @@ Olivier DUSSOPT
 <!-- /tableau -->
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2021 INFORMATIONS ANNEXES Projet de loi de finances 209 -->
 
 <!-- tableau id=p209-t117 pages=209-213 -->
 - **Unité** : (en euros)
@@ -6844,10 +6660,8 @@ Olivier DUSSOPT
 <!-- /tableau -->
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2021 INFORMATIONS ANNEXES Projet de loi de finances 213 -->
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Projet de loi de finances INFORMATIONS ANNEXES PLF 2021 -->
 
 <!-- tableau id=p214-t188 pages=214 -->
 - **Titre** : 2. Tableau de comparaison, par titre, mission et programme du budget général, des crédits proposés pour 2021 à ceux votés pour 2020 (hors fonds de concours)
@@ -6878,7 +6692,6 @@ Olivier DUSSOPT
 ###### Missions ministérielles
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2021 INFORMATIONS ANNEXES Projet de loi de finances 215 -->
 
 <!-- tableau id=p215-t131 pages=215-217 -->
 - **Unité** : (en euros)
@@ -6973,10 +6786,8 @@ Olivier DUSSOPT
 <!-- /tableau -->
 
 <!-- p. 217 -->
-<!-- entete-page: PLF 2021 INFORMATIONS ANNEXES Projet de loi de finances 217 -->
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Projet de loi de finances INFORMATIONS ANNEXES PLF 2021 -->
 
 <!-- tableau id=p218-t139 pages=218 -->
 - **Unité** : (en euros)
@@ -7025,7 +6836,6 @@ Olivier DUSSOPT
 <!-- /tableau -->
 
 <!-- p. 219 -->
-<!-- entete-page: PLF 2021 INFORMATIONS ANNEXES Projet de loi de finances 219 -->
 
 <!-- tableau id=p219-t117 pages=219 -->
 - **Unité** : (en euros)
@@ -7076,7 +6886,6 @@ Olivier DUSSOPT
 <!-- /tableau -->
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Projet de loi de finances INFORMATIONS ANNEXES PLF 2021 -->
 
 <!-- tableau id=p220-t117 pages=220-222 -->
 - **Unité** : (en euros)
@@ -7163,10 +6972,8 @@ Olivier DUSSOPT
 <!-- /tableau -->
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Projet de loi de finances INFORMATIONS ANNEXES PLF 2021 -->
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2021 INFORMATIONS ANNEXES Projet de loi de finances 223 -->
 
 <!-- tableau id=p223-t131 pages=223 -->
 - **Unité** : (en euros)
@@ -7183,7 +6990,6 @@ Olivier DUSSOPT
 <!-- /tableau -->
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Projet de loi de finances INFORMATIONS ANNEXES PLF 2021 -->
 
 <!-- tableau id=p224-t139 pages=224 -->
 - **Unité** : (en euros)
@@ -7238,7 +7044,6 @@ Olivier DUSSOPT
 <!-- /tableau -->
 
 <!-- p. 225 -->
-<!-- entete-page: PLF 2021 INFORMATIONS ANNEXES Projet de loi de finances 225 -->
 
 <!-- tableau id=p225-t117 pages=225 -->
 - **Unité** : (en euros)
@@ -7283,7 +7088,6 @@ Olivier DUSSOPT
 <!-- /tableau -->
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Projet de loi de finances INFORMATIONS ANNEXES PLF 2021 -->
 
 <!-- tableau id=p226-t117 pages=226 -->
 - **Unité** : (en euros)
@@ -7308,7 +7112,6 @@ Olivier DUSSOPT
 <!-- /tableau -->
 
 <!-- p. 227 -->
-<!-- entete-page: PLF 2021 INFORMATIONS ANNEXES Projet de loi de finances 227 -->
 
 <!-- tableau id=p227-t139 pages=227 -->
 - **Unité** : (en euros)
@@ -7478,10 +7281,8 @@ Olivier DUSSOPT
 <!-- /tableau -->
 
 <!-- p. 231 -->
-<!-- entete-page: PLF 2021 INFORMATIONS ANNEXES Projet de loi de finances 231 -->
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Projet de loi de finances INFORMATIONS ANNEXES PLF 2021 -->
 
 <!-- tableau id=p232-t139 pages=232 -->
 - **Unité** : (en euros)
@@ -7534,7 +7335,6 @@ Olivier DUSSOPT
 <!-- /tableau -->
 
 <!-- p. 233 -->
-<!-- entete-page: PLF 2021 INFORMATIONS ANNEXES Projet de loi de finances 233 -->
 
 <!-- tableau id=p233-t117 pages=233 -->
 - **Unité** : (en euros)
@@ -7573,7 +7373,6 @@ Olivier DUSSOPT
 <!-- /tableau -->
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Projet de loi de finances INFORMATIONS ANNEXES PLF 2021 -->
 
 <!-- tableau id=p234-t194 pages=234 -->
 - **Titre** : 3. Tableau de comparaison, par titre et catégorie, des crédits proposés pour 2021 à ceux votés pour 2020 (budget général ; hors fonds de concours)
@@ -7609,7 +7408,6 @@ Olivier DUSSOPT
 <!-- /tableau -->
 
 <!-- p. 235 -->
-<!-- entete-page: PLF 2021 INFORMATIONS ANNEXES Projet de loi de finances 235 -->
 
 <!-- tableau id=p235-t166 pages=235-236 -->
 - **Titre** : 4. Tableau d’évolution des plafonds d’emplois
@@ -7691,10 +7489,8 @@ Olivier DUSSOPT
 <!-- /tableau -->
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Projet de loi de finances INFORMATIONS ANNEXES PLF 2021 -->
 
 <!-- p. 237 -->
-<!-- entete-page: PLF 2021 INFORMATIONS ANNEXES Projet de loi de finances 237 -->
 
 <!-- tableau id=p237-t162 pages=237 -->
 - **Titre** : 5. Tableau de comparaison, par mission et programme du budget général, des évaluations de crédits de fonds de concours pour 2021 à celles de 2020
@@ -7744,7 +7540,6 @@ Olivier DUSSOPT
 <!-- /tableau -->
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Projet de loi de finances INFORMATIONS ANNEXES PLF 2021 -->
 
 <!-- tableau id=p238-t117 pages=238-239 -->
 - **Unité** : (en euros)
@@ -7818,10 +7613,8 @@ Olivier DUSSOPT
 <!-- /tableau -->
 
 <!-- p. 239 -->
-<!-- entete-page: PLF 2021 INFORMATIONS ANNEXES Projet de loi de finances 239 -->
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Projet de loi de finances INFORMATIONS ANNEXES PLF 2021 -->
 
 <!-- tableau id=p240-t194 pages=240-243 -->
 - **Titre** : 6. Présentation, regroupée par ministère, des crédits proposés pour 2021 par programme du budget général
@@ -7978,10 +7771,8 @@ Olivier DUSSOPT
 <!-- /tableau -->
 
 <!-- p. 243 -->
-<!-- entete-page: PLF 2021 INFORMATIONS ANNEXES Projet de loi de finances 243 -->
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Projet de loi de finances INFORMATIONS ANNEXES PLF 2021 -->
 
 #### Tableaux de synthèse des comptes spéciaux
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2013
 
@@ -93,7 +92,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Participation de la France au désendettement de la Grèce
 
@@ -102,7 +100,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### PARTICIPATION DE LA FRANCE AU DÉSENDETTEMENT DE LA GRÈCE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Participation de la France au désendettement de la Grèce Mission PRÉSENTATION DU COMPTE PLR 2013 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -119,7 +116,6 @@ a) le versement de la France à la Grèce au titre de la restitution à cet Éta
 b) des rétrocessions de trop-perçu à la Banque de France.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2013 Participation de la France au désendettement de la Grèce ÉQUILIBRE DU COMPTE ET RECETTES Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -138,7 +134,6 @@ b) des rétrocessions de trop-perçu à la Banque de France.
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Participation de la France au désendettement de la Grèce Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2013 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -152,7 +147,6 @@ b) des rétrocessions de trop-perçu à la Banque de France.
 Le montant inscrit en loi de finances initiale correspond à la restitution des revenus perçus par la Banque de France sur les titres grecs détenus en compte propre. A ce titre, la Banque de France s’est engagée, dans une convention signée le 3 mai 2012 avec le ministre de l’économie et des finances, à verser à l’État la somme de 754,3 M€ pour la période 2012-2020, dont 198,7 M€ en 2012 et le solde soit 555,6 M€ en 2013. L’écart entre le montant des recettes constaté et le montant prévu en loi de finances s’élève à 450 M€, et correspond à la restitution des revenus perçus par la Banque de France sur les titres grecs détenus dans le cadre du programme pour les marchés de titres. A ce titre, la Banque de France s’est engagée, dans une deuxième convention signée le 26 juin 2013 avec le ministre de l’économie et des finances, à verser à l’État le montant décidé par l’Eurogroupe, soit 2 060 M€, par tranches annuelles dont une première tranche de 450 M€ en 2013 et une tranche de 399 M€ en 2014.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2013 Participation de la France au désendettement de la Grèce RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -175,7 +169,6 @@ Le montant inscrit en loi de finances initiale correspond à la restitution des 
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Participation de la France au désendettement de la Grèce Mission RÉCAPITULATION DES CRÉDITS PLR 2013 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -192,7 +185,6 @@ Le montant inscrit en loi de finances initiale correspond à la restitution des 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2013 Participation de la France au désendettement de la Grèce RÉCAPITULATION DES CRÉDITS Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -206,7 +198,6 @@ Le montant inscrit en loi de finances initiale correspond à la restitution des 
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 795 -->
 
 # Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs
 
@@ -223,7 +214,6 @@ Le montant inscrit en loi de finances initiale correspond à la restitution des 
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs Programme n° 795 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -236,7 +226,6 @@ Le montant inscrit en loi de finances initiale correspond à la restitution des 
 Ce programme retrace le versement de la France à la Grèce, au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs détenus soit en compte propre, soit au titre du programme pour les marchés de titres (PMT ou SMP en anglais pour « Security Market programme », programme de la Banque centrale européenne d’achat sur le marché secondaire de titres des Etats membres en difficulté). Du fait de l'article 123 du TFUE, article qui interdit des remontées de flux financiers entre la BCE et les banques centrales d'une part, et les États d'autre part (sauf prélèvement sur les bénéfices tels que fiscalité ou dividendes), ces versements n’ont pu être effectués directement par la Banque de France, qui a dû passer par le budget de l’État. La mise en place d’un compte d’affectation spéciale a découlé de ces caractéristiques. En effet, afin d’alléger la charge de la dette grecque, un nouveau plan d’aide à la Grèce a été annoncé par les partenaires européens le 21 juillet 2011, plan d’aide dont les modalités ont été précisées lors de la réunion de l’Eurogroupe du 20 février 2012. Parmi les mesures décidées figure la restitution à la Grèce des revenus perçus par les banques centrales de la zone euro sur les titres grecs détenus pour compte propre au titre de la période 2012-2020, pour un total de 4 Mds€. L’action 1 de ce programme concerne la mise en œuvre de cette décision. La quote-part de la France a été fixée à un montant de 754,3 M€. Le compte d’affectation spéciale est alimenté par un versement de la Banque de France, selon les termes de la convention du 3 mai 2012. En 2013, la Banque de France a versé à l’État un montant de 555,6 M€, correspondant au montant à verser sur la période 2013-2020. L’Etat a rétrocédé à la Grèce le montant prévu pour 2013, soit 149 M€. Par ailleurs, le 26 novembre 2012, l’Eurogroupe a  conclu un accord comprenant des mesures supplémentaires pour assurer le financement du programme et la soutenabilité de la dette grecque. Ces mesures incluent la rétrocession par les États membres à la Grèce des profits tirés des obligations grecques détenues par les banques centrales de l’Eurosystème au titre du programme pour les marchés de titres (SMP, « Security Market Programme »). L’action 2 de ce programme concerne la mise en œuvre de cette dernière mesure. La quote-part française représente 2,06 Mds€ au total sur la période 2013-2025. Le compte d’affectation spéciale est alimenté par un versement de la Banque de France, selon les termes de la convention du 26 juin 2013. En 2013, la Banque de France a versé à l’État un montant de 450 M€, que ce dernier a lui-même reversé à la Grèce.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2013 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 795 titres grecs 17 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -281,7 +270,6 @@ Ce programme retrace le versement de la France à la Grèce, au titre de la rest
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs Programme n° 795 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -312,7 +300,6 @@ Ce programme retrace le versement de la France à la Grèce, au titre de la rest
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2013 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 795 titres grecs 19 -->
 
 <!-- tableau id=p019-t236 pages=19 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -332,7 +319,6 @@ Ce programme retrace le versement de la France à la Grèce, au titre de la rest
 (*) y.c. FDC et ADP
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs Programme n° 795 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -361,7 +347,6 @@ Ce programme retrace le versement de la France à la Grèce, au titre de la rest
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2013 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les JUSTIFICATION AU PREMIER EURO Programme n° 795 titres grecs 21 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -383,7 +368,6 @@ Ce programme retrace le versement de la France à la Grèce, au titre de la rest
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs Programme n° 795 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -502,14 +486,12 @@ maximal des CP nécessaires après 2014 pour couvrir les engagements non couvert
 [^304]: 304 800 000
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2013 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les JUSTIFICATION AU PREMIER EURO Programme n° 795 titres grecs 23 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Concernant la restitution des revenus sur les titres grecs détenus en compte propre, la Banque de France a versé à l’État, conformément à la convention du 3 mai 2012, l’intégralité du montant décidé par l’Eurogroupe, soit 754,3 M€, dont une première tranche de 198,7 M€ en 2012 et le solde en 2013 (555,6 M€ dont 149 M€ reversés à la Grèce en 2013 et 406,6 M€ restant à verser entre 2014 et 2020). Par conséquent, l’intégralité des 555,6 M€ a été engagé en 2013, après ouverture des AE nécessaires en loi de finances rectificative. Concernant la restitution des revenus sur les titres grecs détenus au titre du programme pour les marchés de titres, les versements de la Banque de France seront effectués annuellement, de sorte que les AE seront ouvertes et consommées annuellement, au même rythme que les CP.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs Programme n° 795 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -551,7 +533,6 @@ En 2013, la Banque de France a bien versé comme prévu la somme de 555,6 M€ �
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2013 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les JUSTIFICATION AU PREMIER EURO Programme n° 795 titres grecs 25 -->
 
 <!-- tableau id=p025-t159 pages=25 -->
 - **Titre** : ACTION n° 02 : Versement de la France à la Grèce au titre de la restitution à cet Etat des revenus perçus par la Banque de France sur les titres grecs détenus au titre du portefeuille dit SMP
@@ -583,7 +564,6 @@ En 2013, la Banque de France a bien versé la somme de 450 M€ à l’État. Le
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PROGRAMME 796 -->
 
 # Rétrocessions de trop-perçus à la Banque de France
 
@@ -596,7 +576,6 @@ En 2013, la Banque de France a bien versé la somme de 450 M€ à l’État. Le
 Bilan stratégique du rapport annuel de performances 28
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Rétrocessions de trop-perçus à la Banque de France Programme n° 796 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -609,7 +588,6 @@ Bilan stratégique du rapport annuel de performances 28
 Le plan de désendettement de la Grèce adopté le 21 juillet 2011 et mis en œuvre le 20 février 2012 prévoit en contrepartie de l’aide financière apportée à la Grèce un certain nombre de conditions d’exécution à la charge de cette dernière. Dans le cas où celles-ci ne seraient plus réunies, il y aurait lieu de revoir les conditions dans lesquelles la France rétrocède à la Grèce les revenus tirés des titres détenus par la Banque de France en compte propre et au titre du programme pour les marchés de titres. Ainsi, les articles 2 des conventions du 3 mai 2012 et du 26 juin 2013 prévoient que « le dispositif sera revu dans l’hypothèse d’une rupture par la Grèce des conditions contractuelles fixées par le plan, ou d’une restructuration des titres détenus par la Banque de France ou de l’annonce par le Fonds monétaire international et/ou de l’Union européenne de l’interruption de leur soutien financier en raison d’une rupture par la Grèce des conditions qui y sont attachées ». Ce programme met en œuvre cette clause de rendez-vous, en permettant, le cas échéant, le reversement à la Banque de France de tout ou partie des sommes versées au compte d’affectation spéciale par la Banque de France dans l’hypothèse d’une remise en cause du plan de désendettement de la Grèce. Le présent programme serait alors doté des crédits nécessaires au reversement à la Banque de France du trop-perçu. Le compte d’affectation spéciale est ouvert du 1er septembre 2012 jusqu’au 31 décembre 2020. Si l’une des conditions prévues aux articles 2 des conventions du 3 mai 2012 et du 26 juin 2013 devait survenir durant cette période, le présent programme serait doté des crédits nécessaires au reversement à la Banque de France du trop-perçu.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 796 Rétrocessions de trop-perçus à la Banque de France 29 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -642,7 +620,6 @@ Le plan de désendettement de la Grèce adopté le 21 juillet 2011 et mis en œu
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Rétrocessions de trop-perçus à la Banque de France Programme n° 796 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 

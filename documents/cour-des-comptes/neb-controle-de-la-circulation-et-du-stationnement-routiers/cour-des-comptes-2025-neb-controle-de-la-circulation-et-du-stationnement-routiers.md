@@ -73,7 +73,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
 - C - Des dépenses en forte sous-exécution pour la deuxième année de suite — p. 49
@@ -103,7 +102,6 @@ Le CAS est alimenté par les recettes d’amendes issues des radars et par les a
 [^1]: 1 Loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Cependant, cette augmentation globale masque une sous-exécution des recettes d’amendes radars pour la deuxième année de suite, avec un écart de 101 M€ (790 M€ anticipés, 689 M€ exécutés). Les recettes affectées au CAS issues des amendes radars sont certes préservées, dans la mesure où elles lui sont prioritairement attribuées (à hauteur de 507 M€), tandis que l’AFITF, attributaire du solde, absorbe en 2025 l’essentiel de l’écart entre recettes prévisionnelles et recettes constatées (de 245 M€ à 144 M€).
 
@@ -142,7 +140,6 @@ En outre le nombre d’équipements de contrôle automatisé est susceptible de 
 [^2]: 2 L’article 135 de la loi n° 2023-1322 du 29 décembre 2023 de finances pour 2024 modifie l’article 49 de la loi n° 2005-1719 du 30 décembre 2005, pour exclure du périmètre des recettes affectées au CAS les amendes sanctionnant les infractions aux règles de circulation édictées dans les zones à faibles émissions mobilité (ZFE-m) prévues à l’article L.2213-4-1 du CGCT. 3 Le projet de loi de finances pour 2025 prévoit une affectation de produits supplémentaire à l’ANTAI, qui vient en déduction du solde attribué à l’AFITF, pour un montant de 13 M€, afin de compenser les nouvelles missions qui lui sont attribuées en vertu de l’article 53 de la loi n°2022-217 du 21 février 2022 dite « 3DS », cf. infra. 4 Document de politique transversale 2025 « sécurité routière » : total des crédits en CP consacrés à la politique transversale au PLF 2025.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Dans ces conditions, et compte tenu du niveau d’acceptabilité sociale de ces équipements (taux de paiement et de recouvrement perfectible, épisodes de vandalisme récurrents), la Cour considère que toute augmentation significative du parc ne doit être envisagée qu’en parallèle d’un travail interministériel d’amélioration du taux de paiement et de recouvrement des amendes radars.
 
@@ -181,7 +178,6 @@ Après une présentation du CAS et des raisons pour lesquelles son existence ne 
 [^5]: 5 Loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ###### Compte d’affectation spéciale Contrôle de la circulation et du stationnement routiers
 
@@ -274,7 +270,6 @@ INTRODUCTION
 Source : Cour des comptes
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ###### Graphique n° 3 : évolution des recettes affectées au CAS 2021-2025 (en M€)
 
@@ -352,7 +347,6 @@ Le compte d’affectation spéciale a été créé en 2006, quelques années apr
 Les nombreuses modifications apportées à son architecture et son fonctionnement au cours des 20 dernières années rendent aujourd’hui ce lien peu lisible. L’objectif qui avait motivé la création du CAS n’est plus atteint.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ###### Graphique n° 5 : CAS Contrôle de la circulation et du stationnement routiers - Exécution 2025 (CP, en M€)
 
@@ -403,7 +397,6 @@ Seul le programme 751 – Structures et dispositifs de sécurité routière fait
 [^9]: 9 Article 89 de la loi n°2018-1317 du 28 décembre 2018 de finances pour 2019. 10 Article 135 de la loi n°2023-1322 du 29 décembre 2023 de finances pour 2024. 11 Article 130 de la loi n°2025-127 du 14 février 2025 de finances pour 2025. 12 Article 53 de la loi n°2022-217 du 21 février 2022 relative à la différenciation, la décentralisation, la déconcentration et portant diverses mesures de simplification de l’action publique locale.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 L’objet initial du programme 753 - Contrôle et modernisation de la politique de la circulation et du stationnement routiers était de financer le remplacement des amendes papier par les procès-verbaux électroniques. Cette action de modernisation est achevée. Ce programme a désormais pour seule action de verser une subvention au profit de l’ANTAI, renouvelée chaque année en LFI, pour un montant de 26,2 M€ au titre des frais liés à l’envoi et au traitement des avis de contravention.
 
@@ -460,7 +453,6 @@ Par ailleurs, depuis 2024 les amendes tirées des infractions aux règles régis
 [^13]: 13 Décret n°2024-1257 du 30 décembre 2024. Elles représentent un montant de 0,1 M€ d’amendes forfaitaires et amendes forfaitaires majorées constatées en 2025, qui seront reversées aux collectivités territoriales en 2026.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 À l’inverse, le CAS reçoit des recettes sans lien avec la sécurité routière, et ce en contradiction avec l’article 49 de la loi de finances pour 2006, qui dispose que le CAS ne peut recevoir que des amendes en lien avec la police de la circulation et du stationnement routier.
 
@@ -517,7 +509,6 @@ De plus, l’information essentielle que constitue l’agrégat consolidé des r
 Si des efforts ont été accomplis par la délégation à la sécurité routière (DSR) pour parfaire l’information sur l’usage des crédits de l’AFITF et des collectivités territoriales, les données demeurent parfois peu détaillées et restent éloignées des demandes de la Cour, car elles ne permettent pas d’évaluer la part des crédits effectivement alloués à la sécurité routière.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ### IV - Des indicateurs de performance sans lien avec les résultats de la politique de contrôle-sanction automatisé
 
@@ -570,7 +561,6 @@ Concernant la recommandation de présenter dans une annexe budgétaire unique l�
 La direction générale des collectivités locales (DGCL) indique qu’elle est indirectement concernée par la recommandation de la Cour. Elle rappelle que les échanges interministériels visant à améliorer la lisibilité du CAS, tout en préservant un lien direct et clair entre les recettes issues de la lutte contre la délinquance routière et les investissements de sécurité routière réalisés par les collectivités, doivent se poursuivre. Elle insiste sur le fait qu’une rebudgétisation du CAS ne pourrait être envisagée que si elle s’accompagnait de garanties visant à assurer aux collectivités territoriales la stabilité et la prévisibilité des montants versés d’une année sur l’autre.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 La Cour considère que, compte tenu de l’évolution qu’il a connue, le CAS n’assure plus la lisibilité recherchée à l’origine et ne garantit pas la bonne correspondance entre les recettes issues des contrôles automatisés et les dépenses de sécurité routière. Elle réitère donc sa demande de suppression du CAS et de création d’une annexe budgétaire unique décrivant l’ensemble des recettes et des dépenses affectées à la sécurité routière.
 
@@ -605,7 +595,6 @@ Les hypothèses de prévision de recettes sont réalisées par la délégation �
 Les hypothèses de prévisions pour la LFI 2025 sont similaires à celles retenues en LFI 2024.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Le nombre d’équipements (4 700) et leur taux de disponibilité (93 %) sont stables par rapport aux prévisions des années précédentes, tandis que le taux de transformation des messages d’infractions en ACO augmente légèrement, à 68,8 % (contre 67,7 % en 2024). Le taux de paiement retenu pour les avis de contraventions pour les immatriculations françaises (75 %) et (71 %) est également en hausse par rapport au PLF 2024 (71 % et 68 %), ce qui entraîne donc une hausse des prévisions de recettes d’amendes radars de 2,7% (+ 21 M€ entre le PLF 2024 et 2025).
 
@@ -661,7 +650,6 @@ La LFI 2025 prévoit des recettes en hausse de 17% par rapport à la prévision 
 Après deux années 2020 et 2021 de sous-exécution sensible des recettes, marquées par les conséquences de la pandémie de covid-19, l’année 2025 s’inscrit dans un retour à une certaine convergence entre le prévisionnel et l’exécuté, plus marquée encore qu’en 2023 et 2024. Sur près de 2,2 milliards de recettes attendues, le différentiel d’exécution est de - 63 M€, soit une légère sous-exécution de 3%.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ###### Graphique n° 6 : comparaison entre les recettes prévisionnelles et exécutées de l’ensemble des amendes de la police de la circulation, en M€, de 2020 à 2025
 
@@ -761,7 +749,6 @@ Ces deux facteurs explicatifs (délai de renouvellement du marché de maintenanc
 Malgré cela, la DSR continue de construire ses hypothèses de recettes sur la base d’un taux de disponibilité qui parait peu prudent, le taux de disponibilité semblant durablement installé en deçà de 90%. A l’inverse, l’hypothèse du nombre d’équipements installés servant à construire les prévisions de recettes demeure bloqué à 4 700 depuis 5 ans, alors que ces derniers ont crû de 9% sur la même période de façon régulière (cf. tableau n°3).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 <!-- tableau id=p030-t150 pages=30 -->
 - **Titre** : Tableau n° 3 :  comparaison, de 2021 à 2025, entre le nombre prévisionnel d’équipements de contrôle installés et leur disponibilité prévisionnelle, et l’exécuté.
@@ -874,7 +861,6 @@ taux de paiement des amendes forfaitaires radar taux de paiement des amendes for
 Source : Délégation à la sécurité routière et Cour des comptes
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Le taux de paiement des amendes établies par PVe est également en légère hausse, à 54,7 % contre 53,7% en 2024, ce qui correspond à 12,7 millions d’avis de contravention (ACO) envoyés (nombre d’avis en hausse de 5,9 % par rapport à la période de juillet 2023 à juin 2024). On constate des différences importantes de taux de paiement des ACO selon la famille d’infractions. En effet, le taux de paiement varie de 26,5 % pour les ACO envoyés relatifs aux nuisances (tapage et dépôt d’ordures) à 74,2 % pour les ACO envoyés relatifs à la vitesse, sur la période juillet 2024 - juin 2025. De manière générale, le taux de paiement est plus élevé lorsqu’il s’agit d’ACO relatifs au périmètre routier (55,2 %) que non-routier (29,1 %).
 
@@ -951,7 +937,6 @@ La loi de finances de fin de gestion n° 2025-1173 du 8 décembre 2025 a ajusté
 [^17]: 17 La fraude aux cartes grises | Cour des comptes
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 En application des règles de répartition prévues par l’article 49 de la loi de finances pour 2006, cet ajustement a eu pour conséquence de majorer les ressources affectées :
 
@@ -1006,7 +991,6 @@ Il est alimenté par un versement forfaitaire du produit des amendes forfaitaire
 Les recettes effectivement affectées au P755 en 2025 s’élèvent à 742 M€. Les dépenses exécutées s’élèvent à 729 M€, et correspondent aux recettes des amendes constatées à fin novembre. Ce montant est alors versé au budget général en 2025. Le reliquat (13 M€) alimente un solde budgétaire positif pour le CAS.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Les dépenses du programme 754 avaient atteint un niveau historiquement bas en 2021 en raison de la chute du produit des amendes encaissé en 2020. La reprise observée depuis 2022 augmente mécaniquement les dépenses en 2024, qui s’élèvent à 736 M€.
 
@@ -1068,7 +1052,6 @@ D’un point de vue plus structurel, la loi dite « 3DS » permettant aux collec
 Pour 2026, la DSR anticipe l’installation de 200 radars au dernier trimestre. La DSR juge qu’au vu de l’appétence pour cet équipement évoqué par plusieurs collectivités (grandes villes souhaitant limiter l’accès à la voiture, petites villes traversées par des routes dangereuses), un déploiement de 1 000 radars en 2027 est à anticiper. Le marché passé par la DSR prévoit un maximum de 5 000 nouveaux radars « collectivités », avec un déploiement progressif de 1 000 nouveaux radars par an.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ###### Graphique n° 12 : nombre d'équipements de contrôle automatisé, constaté et prévisionnel
 
@@ -1187,7 +1170,6 @@ Le programme 751 est plafonné à 336,7 M€ par l’article 49 de la loi de fin
 [^19]: 19 Arrêté du 10 mars 2025 portant report de crédits - Légifrance
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Les crédits de la LFI ont été consommés à hauteur de 98,6 % en AE et 98,3 % CP, les AE non consommées correspondant à des gels mis en œuvre par le CBCM.
 
@@ -1269,7 +1251,6 @@ Les coûts de maintenance des radars s’élèvent à 50 M€ en 2025, et sont e
 [^20]: 20 Soit les huit régions Bretagne, Pays-de-Loire, Centre-Val-de-Loire, Nouvelle-Aquitaine, Bourgogne-Franche-Comté, Grand Est, Hauts-de-France et Normandie.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Si l’effet volume explique en partie cette évolution, d’autres facteurs entrent en jeu. En effet, la généralisation de la mesure d’externalisation de la conduite des voitures radars augmente de facto les coûts de maintenance (cf. tableau n° 9 relatif au coût unitaire de maintenance des voitures radars).
 
@@ -1324,7 +1305,6 @@ Plusieurs répartitions de crédits sont mises en œuvre au cours d’un même e
 [^21]: 21 La loi de finances du 30 décembre 2015 prévoit une dotation d’au moins la moyenne des trois dernières années pour les départements et une distribution spécifique à l’Ile-de-France (50 % pour le syndicat des transports d’Ile-de-France, 25 % pour la région Ile-de-France et 25 % aux communes d’Ile-de-France).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 - à l’automne de l’année n pour les crédits attribués aux départements correspondant aux recettes de l’année n (64 M€ fixés par l’article 47 de la loi de finances initiale pour 2013).
 
@@ -1390,7 +1370,6 @@ Le COP définitif 2024-2027 a été adopté à l’occasion du conseil d’admin
 [^22]: 22 Loi n° 2014-58 du 27 janvier 2014 de modernisation de l’action publique territoriale et d’affirmation des métropoles.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 #### B - Des recettes de l’ANTAI très dynamiques, tirées par les financements publics
 
@@ -1463,7 +1442,6 @@ En termes de volumétrie, le niveau global de l’activité de l’année 2025 a
 - s’agissant des délits forfaitisés, plus de 465 000 amendes forfaitaires délictuelles ont été envoyées, soit +30,2 % par rapport à 2023.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 <!-- tableau id=p050-t136 pages=50 -->
 - **Titre** : Tableau n° 14 :  évolution de l’activité des quatre chaînes de traitement (2022-2025)
@@ -1531,7 +1509,6 @@ L’agence invoque également un décalage important dans le décaissement des d
 [^23]: 23 La LOPMI a prévu l’augmentation du plafond d’emploi de 18 ETP sur la période 2023-2027 selon la chronique suivante : +4 ETP en 2023, +6 ETP en 2024, +2 ETP en 2025, +2 ETP en 2026, +4 ETP en 2027. 24 Montant prévisionnel fourni par la direction du budget, en l’absence de données transmises par le ministère de l’intérieur
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 L’agence prévoit un budget 2026 à l’équilibre avec de nouveau un objectif ambitieux de dépenses fixé à 173,5 M€ (soit une hausse de 19% par rapport à 2025), et souhaite préserver ce niveau de trésorerie pour pouvoir faire face à d’éventuelles dépenses exceptionnelles (notamment le renforcement de la sécurité des chaînes de traitement) qu’elle juge nécessaires mais qu’elle ne semble pourtant pas avoir budgétées pour 2026.
 
@@ -1580,7 +1557,6 @@ Ce taux a gagné 4,48 points au cours de l’année 2025, passant de 78,39 % en 
 [^25]: 25 Il s’agit du ratio annuel entre le nombre de radars en état de fonctionnement et le nombre de radars mis en service.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Le caractère modéré de cette augmentation s'explique par deux raisons :
 
@@ -1599,7 +1575,6 @@ Le ratio ACO/DIF du PVe des services de l’État s’élève à 98,5 % en 2025,
 Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB ......................................................................... 56 Annexe n°2 :  suivi des recommandations formulées au titre de l’exécution budgétaire 2024 ... 57
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -1622,7 +1597,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 Faire du paiement et du recouvrement des amendes de la police de la circulation et du stationnement routier
 

@@ -32,7 +32,6 @@ errata: []
 #### MAI 2013
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 # Mission
 
@@ -43,7 +42,6 @@ errata: []
 ## Programme 123 – Conditions de vie outre-mer
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION OUTRE-MER 3 -->
 
 #### Sommaire
 
@@ -70,7 +68,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 # Synthèse
 
@@ -99,7 +96,6 @@ Le transfert, par le décret n° 2012-1411 du 18 décembre 2012, de 2,57 M€ d�
 .
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION OUTRE-MER 5 -->
 
 ##### ___________ PRINCIPALES RECOMMANDATIONS __________
 
@@ -116,7 +112,6 @@ La Cour formule cinq principales recommandations au titre de l’exercice 2012 :
 - Recommandation n°5 : trouver les solutions juridiques et économiques relatives au marché concernant la desserte maritime de Saint-Pierre-et-Miquelon afin que l’Etat soit en mesure de couvrir ses engagements.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 # Introduction et présentation de la mission
 
@@ -139,7 +134,6 @@ La mission Outre-mer était jusqu’en 2012 rattachée au ministère de l’int�
 La maquette budgétaire de la mission outre-mer ne connaît aucune évolution en termes de structures des programmes en 2011 et 2012 et n’a connu aucune modification en gestion.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION OUTRE-MER 7 -->
 
 ## Les dépenses de l’exercice et la gestion des I - crédits
 
@@ -173,7 +167,6 @@ Le tableau ci-dessous présente les montants des crédits initiaux alloués à l
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 #### 2 - L’ouverture des crédits
 
@@ -196,7 +189,6 @@ Les montants des crédits consommés en 2012 sont supérieurs à ceux de 2011 (2
 Les taux de consommation en 2012 sont supérieurs à ceux de 2011 (98,5 % en AE et 98,2 % en 2012, contre 96,5 % en AE et 96,2 % en CP en 2011).
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION OUTRE-MER 9 -->
 
 ### B - La programmation des crédits
 
@@ -225,7 +217,6 @@ Sur l’action 2 « aménagement du territoire » du programme 123, le montant d
 Sur l’action 1 « logement » du programme 123, le montant des restes à payer au titre de la LBU est évalué à la fin 2012 à 920 M€, contre
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 901 M€ au 31 décembre 2011. Des efforts ont été réalisés par le ministère en 2010 et 2011 dans l’annulation des AE relatifs à des projets non concrétisés. Un travail sur les restes à payer et la mise en place d’échéanciers de paiement a été réalisé en fin de l’année 2011 et au cours de l’année 2012, qui a été pris en compte dans le cadre de la préparation du budget 2013. Toutefois, compte tenu des montants en jeu, il est à noter que la soutenabilité des politiques pluriannuelles, en l’occurrence contrats de projets et aides au logement, reste très fragile, estimée à travers le ratio AE/CP ouverts et le montant important des restes à payer en fin d’année. La Cour incite donc la DéGéOM et les services déconcentrés à poursuivre la fiabilisation de la comptabilité des engagements et à annuler les AE prévues pour des projets qui ne se réalisent pas.
 
@@ -238,7 +229,6 @@ S’agissant de la dette auprès des organismes sociaux (compensation des exoné
 Sur le programme 123, la sous-budgétisation depuis plusieurs années de la ligne affectée à la desserte maritime de Saint-Pierre-et-Miquelon (4 039 000 € budgétés en LFI, alors que le coût accepté par l’Etat est supérieur et évolue à la hausse) n’a pas permis d’honorer l’ensemble des dépenses dues au titre des marchés conclus pour la desserte internationale, qui s’élevaient à plus de 8 M€. Des redéploiements en 2012 ont permis de régler l’essentiel des dettes qui couraient depuis 2010.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION OUTRE-MER 11 -->
 
 ### C - La gestion des crédits en cours d’exercice
 
@@ -265,7 +255,6 @@ b) Les mouvements opérés en cours d’année
 Sur le programme 123, des transferts entre programmes ont été opérés, qui n’appellent pas de remarque particulière.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Sur le programme 138, une annulation de 25 M€ en AE et CP a été opérée par LFR 2012-354 du 14 mars 2012, représentant une part des crédits initialement gelés au titre de la réserve gouvernementale 2012.
 
@@ -288,7 +277,6 @@ Sur le programme 123, l’action 1 « Logement » a été la principale bénéfi
 Sur le programme 138, si des actions de globalisation entre les actions 1 et 2 du programme 138 n’ont pas été nécessaires en 2012, des redéploiements au sein de l’action 1 « Soutien aux entreprises » ont toutefois été réalisées. En effet, compte tenu des besoins exprimés par les caisses de sécurité sociale au titre des compensations des exonérations de charges patronales, les marges dégagées sur l’aide au fret et l’aide à la rénovation hôtelière, ont contribué pour partie aux versements complémentaires effectués en toute fin d’exercice 2011 au profit de l’ACOSS et de la CCMSA.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION OUTRE-MER 13 -->
 
 #### 4 - Les opérations de fin de gestion
 
@@ -307,7 +295,6 @@ Tous les trimestres se réunit, sous la direction de la direction de la sécurit
 Bien que des efforts soient consentis depuis quelques années dans le sens d’une amélioration des prévisions ainsi que d’un suivi plus continu des dépenses, la Cour recommande de poursuivre l’incitation des organismes de sécurité sociale à améliorer leurs outils de prévision afin de réduire davantage les incertitudes sur le coût des exonérations.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ## Les grandes composantes de la dépense II -
 
@@ -328,7 +315,6 @@ Concernant l’opérateur LADOM (l’agence de l’outre-mer pour la mobilité),
 Les personnels employés par LADOM sont rémunérés directement par l’agence, le ministère des outre-mer ne mettant pas de personnels à disposition de l’opérateur. Dans le cadre de la RGPP, les opérateurs sont soumis à une réduction d’effectifs. LADOM a vu son plafond d’emplois réduit de 2 ETP par an, passant de 126 en 2009 à 124 en 2010, cette réduction se matérialisant par deux départs en retraite, et de 124 à 122 en 2011. Il s’élève à 150 en 2012 et diminue à 134 au PLF 2013.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION OUTRE-MER 15 -->
 
 ### B - Les autres dépenses de fonctionnement (catégorie 31)
 
@@ -347,7 +333,6 @@ Il est à noter que le SMA exécute depuis 2011 environ 46 M€ par an en T3 alo
 Les efforts ont essentiellement porté sur la limitation du périmètre des soutiens faisant l’objet d’une externalisation (nettoyage de locaux, marchés d’entretien des espaces verts), par ailleurs les dépenses d’entretien courant des bâtiments ont été consacrées essentiellement aux opérations de sécurité.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 #### 3 - Un changement au PLF 2013
 
@@ -379,7 +364,6 @@ Les dépenses d’intervention se répartissent entre dépenses de guichet, dép
 Le programme 138 est essentiellement constitué de dépenses de guichet (à 96 %) ; le programme 123 est constitué à 62 % de dépenses discrétionnaires.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION OUTRE-MER 17 -->
 
 Le tableau ci-après présente, par catégorie de dépenses, la répartition des montants consommés par les principaux dispositifs d’intervention.
 
@@ -425,7 +409,6 @@ Tableau n° 3 : Montants des AE consommés en 2012 par dispositifs
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Source : DéGéOM
 
@@ -459,7 +442,6 @@ Les annexes de La loi de programmation des finances publiques pour 2011-2014 pr�
 Pour les dépenses « de guichet », le responsable de programme bénéficie d’une marge de manœuvre budgétaire limitée. En revanche, dans le cadre du pluriannuel, il lui est possible de faire valoir l’intérêt de modifier des cadres législatifs, règlementaires ou contractuels. Cependant, la contrainte politique est particulièrement lourde dans le champ des interventions ultra-marines.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION OUTRE-MER 19 -->
 
 ### D - Les dépenses d’investissement (titre 5)
 
@@ -489,7 +471,6 @@ L’exécution en AE est proche de la cible. Elle doit être consolidée de 1,21
 Les restes à payer des dépenses d’investissement sont d’environ 18 M€. Par rapport au stock d’AE de la mission dont le montant s’élève à 1 573 M€ (1 510 M€ sur le programme 123 et 63 M€ sur le programme 138), la proportion des restes à payer d’investissement est de 1 %. Les 18 M€ de restes à payer en investissement représente moins d’une année d’exercice budgétaire.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ### E - Les dépenses fiscales
 
@@ -514,7 +495,6 @@ Les résultats de ces deux évaluations, livrés en 2012, se révèlent instruct
 La Cour recommande à nouveau de développer le nombre et la portée de ces évaluations compte tenu des montants en jeu.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION OUTRE-MER 21 -->
 
 ### F - Les opérateurs
 
@@ -537,7 +517,6 @@ c) Des effectifs accrus
 L'évaluation des besoins en termes de personnel supplémentaire pour l’exercice 2011 était de 30 ETP, comptabilisés et autorisés hors plafond, pour assurer des fonctions de guichet, d'instruction des dossiers et de contrôle. Dans la mesure où les discussions menées par LADOM avec les différentes collectivités pour la mise en place des GIP n’ont pas abouti fin 2011, il a été proposé, dans le cadre du PLF 2012, de consolider les 30 ETP dans le plafond d’emploi de LADOM.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 #### 2 - Les subventions
 
@@ -552,7 +531,6 @@ S’agissant des subventions d’intervention allouées à LADOM, les mises en r
 Le transfert, par le décret n° 2012-1411 du 18 décembre 2012, de 2,57 M€ d’AE et de CP (en titre 2) du programme 138 vers le programme 195 Régime de retraite des mines, de la SEITA et divers de la mission Régimes sociaux et de retraite pose problème. Cette opération fait entorse au II de l’article 12 de la LOLF aux termes duquel « des transferts peuvent modifier la répartition des crédits entre programmes de ministères distincts, dans la mesure où l’emploi des crédits ainsi transférés, pour un objet déterminé, correspond à des actions du programme d’origine ». Or, l’usage de ces crédits dans le domaine de divers régimes de retraite ne correspond à aucune action du programme 138 d’origine.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION OUTRE-MER 23 -->
 
 ### B - La démarche de performance
 
@@ -587,7 +565,6 @@ Dans le PAP 2013, l’indicateur 2.1, « Taux d’insertion des volontaires du S
 -le périmètre du premier sous-indicateur, « Taux d'insertion des volontaires du SMA en fin de contrat », a été modifié : l’accueil des volontaires techniciens (1ère expérience professionnelle) participant davantage à une mission de « soutien à l’emploi » qu’à une mission d’insertion, les volontaires techniciens ont été sortis du calcul de ce sous-indicateur. Seuls les volontaires stagiaires sont désormais pris en considération. Il conviendrait alors d’indiquer explicitement « volontaires stagiaires » dans la formulation du sous-indicateur.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 -un deuxième sous-indicateur a été créé, relatif au « Taux de sorties anticipées du dispositif sans insertion professionnelle ». Ce sous-indicateur, créé au PAP 2013, complète l’analyse du précédent en indiquant le taux de sortie anticipée du SMA, c'est-à-dire le pourcentage de volontaires stagiaires qui renoncent à effectuer la totalité du parcours SMA et qui partent sans être insérés.
 
@@ -602,7 +579,6 @@ L’indicateur « Pourcentage des crédits de l’action n°1 "logement" engagé
 -Ratio du nombre de demandeurs de logements sociaux (hors demande de mutations internes) en fin d’année N rapporté au nombre de relogements de demandeurs au cours de l’année N (hors mutations internes) en outre-mer - Taux de mobilité dans le parc social Cet indicateur est identique à l’indicateur 135-1-1 du programme 135 - Développement et amélioration de l’offre de logement », utilisé pour suivre l’action de l’Etat dans l’hexagone. Contrairement à l’ancien indicateur, celui-ci apporte des éléments d’informations concernant la satisfaction de la demande de logement social, principal enjeu de cette action du programme.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION OUTRE-MER 25 -->
 
 #### 2 - Des résultats globalement mitigés
 
@@ -624,7 +600,6 @@ Concernant le sous-indicateur 1 de l’indicateur 138-1.1., il est négatif depu
 Concernant le sous-indicateur 2 de l’indicateur 138-1.1, une amélioration avait été constatée en 2011, l’évolution étant positive de 2,7 points en 2010 et 4 en 2011. En 2012, le résultat retombe à 2,7.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 L’indicateur « taux d’insertion des volontaires du SMA en fin de contrat », qui culminait à 79,6 % en 2008, s’érode progressivement, passant de 77,2 % en 2009, à 75,2 % en 2010, 74,8 % en 2011 et 71,9 % en 2011. La déclinaison de cet indicateur en deux sous-indicateurs pourra permettre de suivre plus précisément le phénomène de moindre efficacité de ce dispositif, et surtout d’apporter les réorientations nécessaires.
 
@@ -657,7 +632,6 @@ Le résultat des indicateurs de performance sur les exercices précédents est p
 Le montant total des crédits ouverts est éloigné des plafonds prévus par le triennal 2011-2013 en raison des reports. L’écart au triennal est moindre en 2012 qu’en 2011. En exécution, les montants constatés en 2012 sont supérieurs au plafond prévu par le triennal 2011-2013.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION OUTRE-MER 27 -->
 
 #### 2 - Une trajectoire au-delà de 2012 à surveiller
 
@@ -674,7 +648,6 @@ La recommandation 1. « Mettre en place au PAP un indicateur permettant de mesur
 La recommandation 4. « Engager les démarches auprès de chaque responsable de programme impliqué dans l’outre-mer (89 programmes) et auprès de l’AIFE afin de disposer, via le système d’information
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Chorus, d’une vision transversale sur les dépenses de l’Etat outre-mer. » a été suivie : dans ce cadre, la DéGéOM a pris l’attache de l’AIFE et de la direction du budget afin de bénéficier d’une licence en consultation sur l’ensemble des programmes contribuant à l’action de l’Etat en outre-mer. La possibilité technique de créer une telle licence a été confirmée. Il est toutefois demandé par l’AIFE et la direction du budget que la DéGéOM obtienne l’accord préalable de l’ensemble des responsables de programme concernés avant de paramétrer une licence en consultation. Des démarches en ce sens sont à ce stade en cours, et devraient se concrétiser dans le courant de l’année 2013.
 

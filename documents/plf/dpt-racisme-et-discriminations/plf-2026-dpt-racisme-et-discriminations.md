@@ -143,7 +143,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 # La politique transversale
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Présentation stratégique de la politique transversale
 
@@ -162,7 +161,6 @@ Ces constats exigent une mobilisation forte de la puissance publique. La priorit
 Depuis sa création, la DILCRAH est chargée de concevoir, de coordonner et d’animer la politique de l’État en matière de lutte contre le racisme, l’antisémitisme et la haine anti-LGBT+. La Délégation a été créée en février 2012 mais son champ d’intervention s’est élargi à la lutte contre la haine et les discriminations anti-LGBT+ fin 2016, à la suite de la recommandation d’institutions européennes. Depuis janvier 2023, la DILCRAH est également compétente en matière de lutte contre les discriminations liées à l’origine.
 
 <!-- p. 11 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 11 -->
 
 Placée sous la tutelle du Premier ministre depuis 2014, la DILCRAH exerce un rôle de conseil et d’animation auprès des ministères et a vocation à être l’interlocutrice privilégiée des acteurs institutionnels et associatifs de défense des droits de l’homme, et de lutte contre le racisme, l’antisémitisme et la haine anti-LGBT+.
 
@@ -197,7 +195,6 @@ Axe 1 : Affirmer la réalité du racisme et de notre modèle universaliste L’u
 - Mobiliser le secteur culturel ;
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - Mieux investir le sport. Plusieurs mesures phares sont à souligner, notamment :
 
@@ -228,7 +225,6 @@ Axe 2 : Mesurer les phénomènes de racisme, d’antisémitisme et les discrimin
 - Développer des outils d’analyse et d’évaluation de la diversité dans le cinéma et le spectacle vivant (théâtre, danse, musique) et publier les résultats.
 
 <!-- p. 13 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 13 -->
 
 Axe 3 – Mieux éduquer et mieux former La formation occupe un rôle essentiel dans la lutte contre le racisme, l’antisémitisme et les discriminations liées à l’origine. Ces faits se nourrissent d’un grand nombre de préjugés, de fausses croyances, de représentations mensongères. Le travail éducatif, dès le plus jeune âge, doit permettre de lutter contre toute forme de haine et contre toute pensée raciste et antisémite. Face à la montée en puissance des réseaux sociaux et à la diffusion sans précédent des mythes complotistes, le travail de transmission de la réalité historique comme de la pensée universaliste, humaniste et égalitaire est fondamental. Les préjugés ne s’arrêtent pas avec l’arrivée à l’âge adulte et des représentations erronées peuvent produire, même de manière inconsciente, de la discrimination. C’est la raison pour laquelle la sensibilisation de l’ensemble des personnels, notamment de la fonction publique, à ces thématiques est indispensable pour prévenir efficacement toute forme de préjugés et de discriminations.
 
@@ -261,7 +257,6 @@ Axe 3 – Mieux éduquer et mieux former La formation occupe un rôle essentiel 
 Il existe aujourd’hui un décalage manifeste entre l’ampleur du racisme, de l’antisémitisme et des discriminations et le très faible nombre de sanctions prononcées chaque année. Ce fossé contribue à nourrir un sentiment d’impunité des auteurs de ces actes, lèse les victimes et nuit à l’effectivité du droit comme à celle des principes républicains. Cette réalité s’explique notamment par une sous-déclaration massive des actes racistes, antisémites ou discriminatoires. Lorsqu’il fait l’objet d’une déclaration, il n’est pas toujours simple de qualifier judiciairement l’acte mis en cause. La preuve de l’acte peut également être difficile à apporter, notamment en matière de discrimination.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### Ces entraves à la sanction sont aujourd’hui renforcées par l’existence d’une haine en ligne décomplexée et anonymisée qui rend très difficile la mise en place de sanctions. Plusieurs mesures et instruments sont déployés pour améliorer la poursuite des auteurs et faciliter leur sanction.
 
@@ -302,7 +297,6 @@ Le faible nombre de sanctions procède, pour une part importante, du non-recours
 - Mieux protéger et mieux accompagner les salariés et les entreprises face aux situations de racisme, d’antisémitisme et de discriminations ;
 
 <!-- p. 15 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 15 -->
 
 - Améliorer le recueil et le traitement des plaintes par les forces de l’ordre ;
 
@@ -329,7 +323,6 @@ Le DPT intègre la description des crédits et des actions de chacun des axes co
 #### [1] Enquête « Vécu et ressenti en matière de sécurité », ministère de l’Intérieur, 2023. [2] Enquête « Trajectoires et Origines », INEED, 2019.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### RECAPITULATION DES AXES, SOUS-AXES ET OBJECTIFS DE PERFORMANCE
 
@@ -346,7 +339,6 @@ Le DPT intègre la description des crédits et des actions de chacun des axes co
 #### AXE : Accompagner les victimes
 
 <!-- p. 17 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 17 -->
 
 ## Évaluation des crédits consacrés à la politique transversale
 
@@ -397,7 +389,6 @@ Le DPT intègre la description des crédits et des actions de chacun des axes co
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### AUTRES PROGRAMMES CONCOURANT A LA POLITIQUE TRANSVERSALE
 
@@ -408,7 +399,6 @@ Axe : Mieux éduquer et mieux former P139 Enseignement privé du premier et du s
 # AXE 1 : Lutte contre le racisme, l'antisémitisme et les discriminations liées à l'origine
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Présentation
 
@@ -441,7 +431,6 @@ L’accompagnement et le soutien financier aux acteurs engagés est une mission 
 - Les appels à projets (local et national) ;
 
 <!-- p. 21 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 21 -->
 
 - Les conventions pluriannuelles d’objectifs ;
 
@@ -478,7 +467,6 @@ Au total, en 2024, la DILCRAH a soutenu de l’ordre de 1000 projets. Les acteur
 Pour renforcer la logique de partenariat et pérenniser le financement de structures dont les actions s’inscrivent dans la régularité sur un temps long et dont la gouvernance et les équipes permettent un suivi précis et analytique,
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### la DILCRAH conclut chaque année des conventions pluriannuelles d’objectifs (CPO). En 2024, la DILCRAH a soutenu 48 associations dans le cadre de conventions pluriannuelles d’objectifs.
 
@@ -513,7 +501,6 @@ Le plan national de lutte contre le racisme, l’antisémitisme et les discrimin
 Cet objectif est d’ores et déjà atteint pour les policiers et gendarmes. Des modules de formation sont, en effet, dispensés dans chaque école de police et de gendarmerie. L’objectif fixé est également de sensibiliser 100 % des magistrats en formation initiale. La puissance publique travaille également au renforcement de la formation
 
 <!-- p. 23 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 23 -->
 
 #### continue. En 2024, 25 000 policiers et gendarmes ont été formés dans le cadre de la formation initiale. 35 000 l’ont été dans le cadre de la formation continue.
 
@@ -538,7 +525,6 @@ D’une part, lutter contre les discriminations liées à l’origine consiste �
 D’autre part, la DILCRAH participe désormais au financement, dans le cadre de ses appels à projets, au financement de projets associatifs relatifs à la lutte contre les discriminations liées à l’origine. Une quarantaine d’associations, présente sur l’ensemble du territoire, bénéficient d’un financement au motif de la lutte contre les discriminations liées à l’origine.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Enfin, la lutte contre les discriminations liées à l’origine a été pleinement intégré à l’ensemble des actions, de formation notamment, réalisées par la DILCRAH.
 
@@ -583,7 +569,6 @@ Par ailleurs, le préfet veille systématiquement à associer aux réunions :
 - Les représentants des associations du territoire dont l’objet social et les actions portent sur la lutte contre le racisme, l’antisémitisme, l’antitsiganisme, la haine anti-LGBT et les discriminations liées à l’origine.
 
 <!-- p. 25 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 25 -->
 
 La DILCRAH dispose d’un référent en préfecture chargé d’animer la politique territoriale de lutte contre le racisme, l’antisémitisme, la haine anti-LGBT et les discriminations liées à l’origine. Les CORAHD se réunissent à minima deux fois par an. Il est fréquent qu’un membre de la DILCRAH soit présent lors des réunions des différents CORAHD pour assurer le bon déploiement des politiques mais aussi la bonne remontée d’informations du niveau local au niveau national.
 
@@ -594,7 +579,6 @@ La DILCRAH porte la voix de la France dans les groupes de travail au niveau euro
 Au niveau européen, la DILCRAH participe notamment au nom de la France aux travaux du Comité directeur sur l’anti-discrimination, la diversité et l’inclusion (CDADI). Créé par le Comité des ministres en 2019, le CDAI oriente les travaux intergouvernementaux du Conseil de l’Europe en vue de promouvoir l’égalité pour toutes et tous et de construire des sociétés plus inclusives, offrant une protection efficace contre la discrimination et la haine et respectant la diversité. Parallèlement, la DILCRAH soutient les travaux du Conseil de l’Europe en matière de lutte contre le racisme et l’intolérance (ECRI). Cette instance unique est chargée de contrôler l’action contre le racisme, la discrimination et l’intolérance en Europe. Dans le cadre de l’adoption par la Commission européenne de son « plan d’action contre le racisme 2020-2025 », la DILCRAH fait partie de différents groupes d’experts depuis plusieurs années dont le groupe de lutte contre le discours et les crimes de haine. Elle est enfin le point de contact français pour la mise en œuvre de la stratégie européenne de lutte contre l’antisémitisme et de promotion de la vie juive (2020-2030).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Programmes concourant à la politique transversale de cet axe
 
@@ -623,7 +607,6 @@ En 2024, les services du Premier ministre ont été audités par l’AFNOR dans 
 La cellule d’écoute Allodiscrim, dédiée à la lutte contre les discriminations, a été financée à hauteur de 28 109 € en 2024.
 
 <!-- p. 27 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 27 -->
 
 En matière de formation, les services ont poursuivi le déploiement des modules relatifs à la diversité : depuis le lancement des actions associées au Label Alliance, 2 118 agents aux profils variés (encadrants, experts RH, représentants syndicaux, agents) ont été formés. Le coût relatif aux formations en matière de diversité s’élève, au 31 décembre 2024, à 4 200 €. Ne sont pas comptabilisées les formations à la diversité et à la lutte contre les discriminations effectuées en interne par les responsables de ces politiques et de leur mise en œuvre (7 heures de formation sur site pour une soixantaine d’agents en 3 sessions.
 
@@ -652,7 +635,6 @@ Afin de diffuser une culture commune de l’égalité et de la diversité au sei
 Les dispositifs de signalement et de traitement des potentiels cas de discrimination des services du Premier ministre (Vigisouffrance, la cellule d’écoute psychologique et la cellule de conseil juridique Allodiscrim) sont accessibles aux agents de l’Institut. Pour favoriser le recueil de la parole, l’INSP a également déployé des dispositifs propres : cellule de signalement interne et consultations gratuites auprès d’une psychologue du travail, accessibles aux agents comme aux élèves de l’Institut. L’existence de ces dispositifs est régulièrement rappelée aux publics de l’INSP : fiche de présentation des dispositifs d’accompagnement et de signalement diffusée sur l’intranet et remise à tous les nouveaux agents et élèves, affichage dans les locaux, campagnes de communication.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### En 2026
 
@@ -681,7 +663,6 @@ Le programme 308 « Protection des droits et libertés » regroupe les crédits 
 L’ARCOM, née le 1er janvier 2022 de la fusion entre le Conseil supérieur de l’audiovisuel (CSA) et la Haute Autorité pour la diffusion des œuvres et la protection des droits sur Internet (Hadopi), a poursuivi en 2023 sa contribution active à la politique de l’égalité entre les femmes et les hommes. Cela s’est manifesté notamment par sa candidature à l’obtention du double label « Diversité/Égalité professionnelle entre les femmes et les hommes ». L’évaluation a eu lieu au mois de novembre 2023. La commission Diversité aura lieu à une date qui n’a pas encore été définie.
 
 <!-- p. 29 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 29 -->
 
 L’ARCOM s’est dotée d’un référent diversité-égalité, affecté au département des ressources humaines. Il est notamment en charge de la mise en œuvre et de la coordination de la politique de l’institution en matière de lutte contre les discriminations définies en liens avec le groupe de suivi diversité-égalité, au sein duquel siègent notamment la direction générale et les représentants du personnel.
 
@@ -704,7 +685,6 @@ En 2009, le Conseil supérieur de l’audiovisuel (ancêtre de l’ARCOM) a adop
 La même année, a été créé le baromètre de la diversité ; publié une fois par an, il a pour objectif de mesurer la diversité à la télévision. Les chaînes ont globalement adhéré au principe de l’étude en reconnaissant qu’elle permettait de disposer d’une « photographie » et d’aborder concrètement leurs réalisations, tout en suggérant à l’ARCOM certains aménagements permettant de mieux rendre compte du sujet traité. Parmi les 7 critères étudiés, l’origine perçue : il s’agit de répartir les indexés selon des catégories de sens communs à partir desquelles, en France, les personnes sont aujourd’hui vues comme « blanches », « noires », « asiatiques », « autres » mais en s’appuyant sur toutes les indications pouvant être recueillies dans les commentaires ou par auto-désignation.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Annexe au projet de loi de finances : Document de politique transversale -->
 
 L’ARCOM a également créé l’Observatoire de l’égalité, de l’éducation et de la cohésion sociale, un lieu privilégié de réflexion sur les perspectives d’amélioration possibles en matière de diversité à la télévision et à la radio, et guide l’ARCOM dans son action en formulant des propositions concrètes et en menant des actions de sensibilisation auprès du monde de l’audiovisuel.
 
@@ -729,7 +709,6 @@ L’action de la CNCDH en qualité de Rapporteur national indépendant se décli
 Étant l’Institution nationale française des droits de l’homme, accréditée de statut A auprès des Nations Unies, la CNCDH a deux missions essentielles : Contrôler l’effectivité des engagements internationaux et régionaux de la France en matière de lutte contre le racisme, l’antisémitisme et les discriminations liées à l’origine
 
 <!-- p. 31 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 31 -->
 
 En application de la Convention internationale sur l’élimination de toutes les formes de discrimination raciale (CERD) de 1965, ratifiée par la France, la CNCDH participe à l’examen périodique de la France par le Comité en charge du suivi de cette convention.
 
@@ -750,7 +729,6 @@ Au cours du second semestre 2025, deux actions supplémentaires seront organisé
 En 2026, la CNIL prévoit de renforcer cette dynamique en proposant des formations plus approfondies, adaptées aux besoins spécifiques de chaque public cible : agents, encadrants, représentants du personnel et autres acteurs concernés.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - Défenseur des droits (DDD) En 2024 et en 2025, le nombre d’ETPT consacrés à cette politique correspond à l’animation de la plateforme antidiscriminations.fr, au traitement des saisines, à la contribution de l’institution au suivi du Prado - et plus largement des politiques législatives en la matière -, ainsi qu’aux activités de promotion de l’égalité. Un accent a par ailleurs été mis sur l’accompagnement au changement de pratiques des professionnels. 2024 a également vu le lancement de la seconde édition de l’enquête sur l’accès aux droits (AAD2), chantier prioritaire de l’institution pour les années à venir. Elle reviendra sur les difficultés rencontrées en matière d’accès aux droits dans les champs de compétences de l’institution et en mesurera l’évolution, à partir d’un sondage mené en partenariat avec IPSOS.
 
@@ -783,7 +761,6 @@ Les études et rapports : En 2024, l’institution a publié plusieurs études i
 Dans son rapport annuel sur l’année 2024 publiée en mars 2025, l’institution a par ailleurs décidé de mettre en avant la question des discriminations, et en particulier l’augmentation des discriminations rapportées liées à l’origine et à la religion. L’institution accompagne par ailleurs le projet de testing répété auprès des guichets d’enregistrement d’une demande de logement social porté par la Fondation pour le logement des défavorisés (ex-Fondation Abbé Pierre) et l’équipe Théorie et Évaluation des Politiques Publiques (TEPP) du CNRS.
 
 <!-- p. 33 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 33 -->
 
 #### Les outils à destination des acteurs :
 
@@ -816,7 +793,6 @@ Le suivi du Prado et des politiques en lien avec les discriminations liées à l
 - un avis relatif à la proposition de loi, adoptée par l’Assemblée nationale après engagement de la procédure accélérée, visant à renforcer les conditions d’accès à la nationalité française à Mayotte le 6 février 2025 (Avis 25-04 du 14 mars 2025) ;
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - un avis relatif à la proposition de loi n° 906 pour réformer l’accueil des gens du voyage (Avis 25-05 du 21 mars 2025) ;
 
@@ -851,7 +827,6 @@ Comme en 2024, l’instruction des saisines a donné lieu à des médiations (r�
 Les études, rapports : En 2025, l’institution a publié plusieurs études issues de travaux de recherche qu’elle a soutenus ainsi que des rapports thématiques, qui portent entièrement ou partiellement sur les questions de discriminations liées à l’origine :
 
 <!-- p. 35 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 35 -->
 
 - Étude « Solliciter les forces de l’ordre : évolutions et inégalités relatives à l’accès au service public policier » - mars 2025 ;
 
@@ -890,7 +865,6 @@ En 2026, l’institution poursuivra sa mission en faveur de la lutte contre les 
 - Poursuite des formations de formateurs des organisations syndicales sur la lutte contre les discriminations.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P624 – Pilotage et ressources humaines
 
@@ -917,7 +891,6 @@ La formation constitue un autre axe fort. Une formation obligatoire aux enjeux d
 La communication interne occupe une place essentielle dans la stratégie de sensibilisation. Des messages réguliers sont diffusés via DILANET, la Gazette et les écrans internes, et des actions spécifiques sont menées lors d’événements. Un document de synthèse est établi par le département de la communication afin de recenser ces actions. Les thématiques couvertes portent notamment sur la démarche de labellisation, les ressources disponibles pour mieux comprendre les enjeux liés à la diversité, ainsi que les actions conduites au sein des services du Premier ministre et de la DILA. En tant qu’éditeur public, la DILA diffuse de nombreux contenus en lien avec les politiques publiques en faveur de l’égalité et de la diversité. Le site vie-publique.fr offre l’accès à tous les rapports et discours publics sur ce thème ainsi qu’à des brèves d’actualité, des interviews, des dossiers.
 
 <!-- p. 37 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 37 -->
 
 Quelques exemples publiés en 2025 :
 
@@ -938,7 +911,6 @@ En complément d’un relai d’information autour des dispositifs d’écoute m
 # AXE 2 : Affirmer la réalité du racisme et de notre modèle universaliste
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Présentation
 
@@ -955,7 +927,6 @@ De son côté, le Ministère de l’Éducation nationale et de la Jeunesse a fai
 Connaître et faire connaître l’histoire du racisme et de l’antisémitisme est un enjeu majeur pour mieux en appréhender les manifestations et mieux agir sur elles. Cet effort engage l’ensemble des secteurs concernés, à débuter par l’Éducation nationale et la Jeunesse, en actualisant les programmes d’enseignement dans les disciplines concernées (histoire-géographie, mais également éducation morale et civique, lettres, langues vivantes…).
 
 <!-- p. 41 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 41 -->
 
 Le secteur culturel joue également un rôle significatif. Les médias nationaux d’information jouent un rôle prescriptif significatif pour fournir des éléments de connaissance, par leur programmation, mais également pour sensibiliser le grand public consacrant les temps forts de cette lutte, notamment à l’occasion de la journée internationale d’élimination de la discrimination raciale (21 mars) ou par le biais de campagnes de communication nationale qu’ils relaient.
 
@@ -966,7 +937,6 @@ Par ailleurs, la DILCRAH pilote chaque année depuis 2018 le prix Ilan Halimi. C
 L’axe ici présenté détaille l’ensemble des programmes, éducatifs et mémoriels notamment, qui renforcent la connaissance de notre Histoire, des valeurs de la République, de notre modèle universaliste et visent à prévenir ainsi l’émergence de toute forme de haine.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Programmes concourant à la politique transversale de cet axe
 
@@ -1003,7 +973,6 @@ En 2024, ce sont 226 radios associatives qui ont bénéficié d’une aide au ti
 Pour 2025, concernant les subventions sélectives du FSER, sans qu’il soit possible de présager du montant qui sera attribué au titre des actions menées en faveur de l’intégration et de la lutte contre les discriminations par les radios associatives, un montant de 1 000 000 € est programmé à titre conservatoire dans la maquette budgétaire accompagnant la présente note.
 
 <!-- p. 43 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 43 -->
 
 ### PROGRAMME P175 – Patrimoines
 
@@ -1038,7 +1007,6 @@ Le rôle des musées, lieux citoyens, est éminent : cette responsabilité a par
 - Co-organisation d’une séquence de formation intitulée « Histoire, mémoires héritages de l’esclavage : apports scientifiques et didactiques à destination des enseignants de lycée professionnels de l’académie de Créteil ;
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - Organisation d’un événement le 17 avril 2025 aux Archives nationales dans le cadre du bicentenaire de l’ordonnance par laquelle le roi Charles X a reconnu l’indépendance d’Haïti ;
 
@@ -1063,7 +1031,6 @@ Le rôle des musées, lieux citoyens, est éminent : cette responsabilité a par
 - Collecte des archives des témoins de la Shoah : les Archives nationales collectent les archives des témoins de la Shoah, célèbres ou inconnus, de Simone Veil à Albert Grunberg, coiffeur juif réfugié de septembre 1942 à août 1944 dans une chambre de bonne de la rue des Écoles, où il rédigea un journal manuscrit de 1 200 pages, témoin exceptionnel de la vie quotidienne et des pensées d’un Juif reclus pour échapper à la déportation. Ce long travail de collecte d’archives privées a porté ses fruits en permettant de souligner ce que fut la vie des femmes déportées à Ravensbrück au travers d’une exposition intitulée « Déportées à Ravensbrück, 1942-1945 » (2023).
 
 <!-- p. 45 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 45 -->
 
 - Actions éducatives fondées sur les archives : le service éducatif des Archives nationales propose et accompagne plusieurs projets contre l’antisémitisme : des visites-ateliers pour les élèves du primaire et des collégiens dans le cadre d’un partenariat avec le Mémorial de la Shoah, sur le thème « La vie quotidienne sous l’Occupation » ; des visites-ateliers avec le musée d’Art et d’Histoire du judaïsme (MAHJ), pour les collégiens et lycéens, sur le thème « Rumeurs et complots » ; un accompagnement, chaque année, des classes franciliennes qui travaillent sur Concours national de la Résistance et de la Déportation ; un accompagnement du dispositif « Par les Vivants », qui porte sur la vie des populations juives pendant la Seconde Guerre mondiale dans l’espace proche des élèves.
 
@@ -1082,7 +1049,6 @@ Le rôle des musées, lieux citoyens, est éminent : cette responsabilité a par
 - Soutien à l’association Collectif Archives LGBTQI+ : une convention annuelle d’objectifs signée le 20 mai 2025 entre l’association et le ministère de la Culture établit notamment l’attribution d’une aide financière sous forme de subvention. D’un montant de 30 000 euros sur les crédits 2025 du programme 175, celle-ci contribue significativement au budget de fonctionnement du Centre d’Archives pour la réalisation de ses missions : sauvegarder les mémoires des minorités LGBTQI+, écrire et diffuser leurs histoires et transmettre leur héritage culturel. En 2025, les Archives nationales ont procédé au classement et mis à disposition les archives de Daniel Defert, fondateur d’AIDES, association œuvrant notamment contre l’exclusion (politique, sociale, économique, juridique) des séropositifs et des malades du sida.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ##### Le ministère de la Culture travaille à faciliter l’accès aux archives pour tous les usagers :
 
@@ -1105,7 +1071,6 @@ Le rôle des musées, lieux citoyens, est éminent : cette responsabilité a par
 - Soutien scientifique à l’itinéraire culturel européen Al Andalus qui met l’accent sur les patrimoines des trois monothéismes en Espagne, au Portugal, en France, en Italie et au Maroc notamment.
 
 <!-- p. 47 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 47 -->
 
 ### PROGRAMME P216 – Conduite et pilotage des politiques de l'intérieur
 
@@ -1138,7 +1103,6 @@ Le SG-CIPDR est chargé de concevoir, animer et évaluer la stratégie nationale
 La stratégie nationale de prévention de la délinquance est en cours de renouvellement pour répondre aux nouveaux enjeux liés à des victimes et des auteurs de plus en plus jeunes, au développement des rixes mais aussi aux risques croissants liés à l’omniprésence des réseaux sociaux. Ainsi, si les orientations de la stratégie de prévention de la délinquance ne visent pas spécifiquement la lutte contre le racisme, l’antisémitisme et les discriminations, la sensibilisation des jeunes, dans le cadre de la prévention primaire, aux risques cyber, à l’autonomie de réflexion et au respect mutuel ainsi que la lutte contre les préjugés et le harcèlement contribuent naturellement à cette politique publique (axe 1), tout comme les actions de lutte contre les violences et de promotion de la citoyenneté. De même, la priorité donnée au repérage, à l’orientation et à la prise en charge des victimes dans l’axe 2 peut être soulignée, notamment via le dispositif des intervenants sociaux en commissariat et gendarmerie (ISCG) qui ont vocation à accueillir et orienter toute victime vers les services compétents.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### CONTRIBUTION DU SG-CIPDR AU TITRE DE SES MISSIONS DANS LA POLITIQUE DE PREVENTION DE LA RADICALISATION ET DE PROMOTION DES VALEURS DE LA REPUBLIQUE.
 
@@ -1153,7 +1117,6 @@ Cette volonté politique forte s’est accompagnée d’une dotation spécifique
 En 2024, en raison des fortes contraintes budgétaires obérant les capacités du programme 216, ces dotations spécifiques au titre des quartiers de reconquête républicaine n’ont pas pu être versées. Certaines actions ont cependant été soutenues localement sur les fonds dédiés à la prévention de la radicalisation par les préfectures, pour un montant exécuté de 593 k€ en AE et 756 k€ en CP. En 2025, la réfaction des crédits ne permettra pas d’envisager une délégation complémentaire et spécifique au titre des QRR. Toutefois, les préfectures disposent de possibilités d’engagement des crédits au profit d’action soutenant l’égalité des chances dans les territoires, possibilités qui leur ont été rappelées dans la circulaire ministérielle FIPD pour l’année en cours. Cette mission sera poursuivie en 2026 en privilégiant, pour la partie directement liée au soutien à l’égalité des chances, les actions localement adaptées aux territoires et à la main des préfets.
 
 <!-- p. 49 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 49 -->
 
 ### PROGRAMME P169 – Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation
 
@@ -1176,7 +1139,6 @@ La Direction de la mémoire, de la culture et des archives anime la politique de
 Les actions réalisées par les Armées et coordonnées par la Direction du service national et de la jeunesse dans le cadre de la politique ministérielle en faveur de la jeunesse participent au renforcement de la cohésion nationale (plan « Ambition armées jeunesse », journée défense et citoyenneté, participation à la montée en puissance du service national universel, insertion professionnelle des jeunes les plus éloignés de l’emploi par le service militaire volontaire (en métropole), et par le service militaire adapté (outre-mer).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P230 – Vie de l'élève
 
@@ -1211,7 +1173,6 @@ Le ministère participe à l’axe 2 du DPT « Affirmer la réalité du racisme 
 - Tenue du 1er dialogue bilatéral franco-américain sur la lutte contre l’antisémitisme en novembre 2024 ayant permis d’aboutir à une feuille de route conjointe qui sera déclinée sur l’année 2025-2026 ;
 
 <!-- p. 51 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 51 -->
 
 - 80 ans de la libération des camps et visite de l’Ambassadrice à Auschwitz-Birkenau à l’occasion du 27 janvier 2025. Cette date anniversaire a également été l’occasion d’organisation de plusieurs événements mémoriels tels que la tenue d’une exposition à Berlin sur Étty Hillesum, Charlotte Salomon et Hélène Berr, artistes juives assassinées durant la Shoah. Un événement dédié à Hélène Berr sera organisé à la Sorbonne le 27 octobre prochain par l’Ambassadrice, en lien avec Mariette Job, nièce d’Hélène Berr ;
 
@@ -1239,7 +1200,6 @@ Le montant des subventions pour 2026 n’est pas encore connu.
 # AXE 3 : Mesurer les phénomènes de racisme, d’antisémitisme et les discriminations
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Présentation
 
@@ -1262,7 +1222,6 @@ D’autres données publiques nationales et européennes permettent de compléte
 - Des enquêtes de victimation et de ressenti comme les enquêtes « Trajectoires et origines » (TeO1 et TeO2), l’enquête « Vécu et ressenti en matière de sécurité » (VRS) réalisée en 2022 ou encore, au niveau européen, l’Enquête sociale européenne (ESS) ;
 
 <!-- p. 55 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 55 -->
 
 - Des baromètres comme celui produit chaque année par le Défenseur des droits en collaboration avec l’Organisation internationale du travail (OIT) sur la perception des discriminations dans l’emploi.
 
@@ -1287,7 +1246,6 @@ Ces deux bilans chiffrés sont à distinguer. Le Service statistique ministérie
 Les données 2024 indiquent une très légère baisse de 6 % des faits antisémites. Pour autant, le nombre de faits antisémites recensés en 2024 par la DNRT de 1 570 a augmenté de 260 % par rapport à l’année 2022.[2] L’explosion des faits antisémites sur l’année 2023 et 2024 est en lien direct avec les attaques terroristes du Hamas du 7 octobre en Israël. La diffusion des images de ces massacres de civils a été suivie d’une augmentation massive des actes antisémites le jour même. Le service de protection de la communauté juive (SPCJ), qui collabore avec la Direction nationale du renseignement territorial (DNRT) pour faciliter la remontée et l’analyse des actes antisémites, note que de telles augmentations soudaines sont régulièrement observées après un événement visant des lieux et des personnes juives : l’attentat contre l’école juive de Toulouse en 2012 avait également été suivi d’une augmentation du nombre de faits par rapport aux moyennes précédentes, de même que l’attentat de l’Hypercacher en 2015. En 2023 et 2024, cependant, l’augmentation des actes est inédite par son ampleur. Rien qu’entre le 7 octobre et le 14 novembre 2023, 928 actes ont été enregistrés. L’augmentation des faits antisémites sur le seul dernier trimestre de 2023 est ainsi de +1050 %. Le bilan des trois mois suivants l’attaque égale le nombre d’actes antisémites des trois dernières années cumulées. Les faits comptabilisés sont en majorité des atteintes aux personnes (60 % des cas) avec, pour l’essentiel, des propos ou gestes menaçants commis surtout dans la sphère privée (qui inclut, dans les catégories de la DNRT, le lieu de
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### travail) et dans le milieu scolaire. Ce regain très fort d’antisémitisme touche l’ensemble du territoire national sans qu’une tendance géographique ne se dessine.
 
@@ -1312,7 +1270,6 @@ S’agissant des remontées réalisées par le biais de l’application « Faits
 La mesure des discriminations liées à l’origine est complexe et nécessite de croiser plusieurs sources pour avoir une idée de l’ampleur globale des discriminations. Les statistiques publiques, notamment celles du ministère de la Justice ne permettent pas d’objectiver l’ampleur réelle des discriminations liées à l’origine. Le nombre de condamnations pour des faits de discrimination demeurent, en effet, trop faible pour cela. En 2024, le ministère en dénombre 8. Ce nombre ne permet pas d’appréhender la réalité du phénomène mais révèle au contraire un problème d’effectivité du droit de la non-discrimination. Plusieurs mesures du plan national de lutte contre le racisme, l’antisémitisme et les discriminations liées à l’origine, tout comme plusieurs programmes d’administrations, visent à améliorer l’accompagnement et la prise en charge des victimes et à renforcer la sanction des auteurs. Ceux-ci sont présentés dans l’axe 5 et l’axe 6 de ce DPT. Cette faible réponse pénale impose de se tourner vers d’autres sources pour quantifier les discriminations liées à l’origine. A ce titre, les enquêtes de victimation, notamment réalisées par le Défenseur des droits, sont très précieuses. Le Défenseur des droits réalise chaque année, en collaboration avec l’Organisation internationale du travail (OIT) une enquête relative à la perception des discriminations dans le champ de l’emploi.
 
 <!-- p. 57 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 57 -->
 
 D’après le 16e baromètre des discriminations dans l’emploi, une personne sur cinq parmi celles ayant rapporté des discriminations dans l’emploi, les rattache au critère de l’origine ou de la couleur de peau. L’origine est le second motif de saisine (après le handicap) et représente 13 % des 7 % des réclamations reçues pour discrimination en 2023. Parmi l’ensemble des saisines pour discrimination à raison de l’origine reçues en 2023, l’emploi est le domaine le plus majoritairement invoqué (48 %). Sont ensuite invoqués l’accès aux biens et services privés (14 %) et l’éducation/formation (8 %).[5]
 
@@ -1327,7 +1284,6 @@ Le sentiment discriminatoire est en augmentation. En 2019-2020, 18 % des personn
 - Par la direction de l’animation de la recherche, des études et des statistiques (DARES) du ministère du Travail, de la Santé et des Solidarités ;
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - Par des équipes de recherche : de nombreux travaux de recherche documentent l’existence de discriminations liées à l’origine. C’est le cas de la Fédération de Recherche « Théorie et Évaluation des Politiques Publiques » (TEPP) ou encore l’Institut des politiques publiques (IPP) ;
 
@@ -1348,7 +1304,6 @@ La DILCRAH prévoit la création d’un baromètre national des discriminations 
 La statistique publique ne peut mesurer que les faits qui sont portés à sa connaissance, ce qui nécessite le plus souvent un dépôt de plainte, une intervention policière, un signalement ou une poursuite judiciaire. De fait, une certaine quantité de faits relevant du racisme, de l’antisémitisme et des discriminations liées à l’origine (notamment en matière d’emploi et de logement) échappent à la mesure. Ce décalage est désigné par la Commission nationale consultative des droits de l’Homme (CNCDH) par l’expression « chiffre noir ».
 
 <!-- p. 59 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 59 -->
 
 Celui-ci désigne l’ensemble des actes de racisme, d’antisémitisme et de discriminations liées à l’origine qui ne sont pas déclarés et échappent ainsi à toute possibilité de sanction judiciaire.
 
@@ -1373,7 +1328,6 @@ Le besoin d’améliorer les instruments de mesure demeure primordial pour affin
 [^6]: [6] Enquête TeO2, INEED, 2019.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Programmes concourant à la politique transversale de cet axe
 
@@ -1408,7 +1362,6 @@ L’office central de lutte contre les crimes contre l’humanité et les crimes
 L’IGGN contrôle l’action de la gendarmerie. Elle dispose de deux plateformes de signalement, externe et interne à l’institution qui participent à la remontée d’information susceptibles de révéler des manquements déontologiques.
 
 <!-- p. 61 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 61 -->
 
 Depuis 2014, la plateforme des signalements internes « Stop-Discri » participe à la prévention des discriminations, du harcèlement moral ou sexuel, des agissements sexistes et des violences au sein de la Gendarmerie nationale. L’ensemble des personnels, civils et militaires, d’active ou de réserve, s’estimant victimes eux-mêmes ou témoins de l’une des cinq catégories de faits susmentionnés, peut contacter les opérateurs de l’Inspection générale de la gendarmerie nationale (IGGN). Au total, ce sont 255 signalements dont 42 demandes de conseil qui ont été effectués sur la plateforme en 2024. Les discriminations ont représenté 24 signalements (la majorité des signalements invoqués concernent le harcèlement moral au travail). Les enquêtes menées ont permis de confirmer un fait avéré sur les 24 signalements émis pour ce motif.
 
@@ -1423,7 +1376,6 @@ Enfin, créé en 2023, l’observatoire de la gendarmerie pour l’égalité et 
 L’observatoire est présidé par un conseiller d’État, et son comité exécutif est composé de l’Inspecteur général des armées-gendarmerie (IGAG), du Major général (MG), du Directeur des ressources humaines de la gendarmerie nationale (DRHGN), du chef de l’Inspection générale de la gendarmerie nationale (IGGN), du chef du Service d’information et de relations publiques des armées–gendarmerie (SIRPA-G), du chef du Service de la transformation (ST) et du secrétaire général de l’observatoire.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P148 – Fonction publique
 
@@ -1456,7 +1408,6 @@ Depuis cette date, 5 vagues de testings ont été réalisées. Le programme de r
 \1. En 2015, le Professeur Yannick L’Horty a été chargé par le Premier ministre d’évaluer les discriminations à l’embauche dans les trois versants de la fonction publique en utilisant des opérations de testing sur les critères du sexe, de l’origine maghrébine, du lieu de résidence. Le rapport remis en 2016 a révélé des inégalités importantes, notamment pour les femmes, les personnes nées hors de France métropolitaine, et celles résidant dans des zones urbaines sensibles.
 
 <!-- p. 63 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 63 -->
 
 \2. En 2017, une nouvelle mission a été confiée au Professeur L’Horty pour approfondir la connaissance dans ce domaine. Les testings ont porté sur les critères du sexe, de l’origine maghrébine, du lieu de résidence, et pour la première fois, de l’orientation sexuelle. Aucune discrimination n’a été mise en évidence pour les candidats et candidates présumés homosexuels.
 
@@ -1477,7 +1428,6 @@ Des travaux d’évaluation sont en cours afin de déterminer l’opportunité d
 Au terme des campagnes de testing qui ont été conduites, la fonction publique doit désormais s’inscrire dans le cadre de la démarche globale pour tester les discriminations à l’embauche et dans le milieu professionnel du quatrième axe « sanctionner les auteurs », et plus précisément dans l’objectif opérationnel #8 « Systématiser les testings sur les discriminations à l’embauche et dans le monde du travail » du Plan national de lutte contre le racisme, l’antisémitisme et les discriminations liées à l’origine pour la période 2023-2026.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P166 – Justice judiciaire
 
@@ -1519,7 +1469,6 @@ Sur le décompte par type de contentieux, seules les discriminations et les autr
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 65 -->
 
 Source : SG-SSER SID/CASSIOPEE-Traitement DACG/BEPP *Autres infractions : contestations de crimes contre l’humanité, introduction d’objet rappelant une idéologie raciste ou xénophobe dans une enceinte sportive, entraves à l’exercice du culte et atteintes aux lieux de culte
 
@@ -1557,7 +1506,6 @@ Les infractions d’injures et diffamations à caractère raciste restent les pl
 8 condamnations pour une infraction de discrimination sont recensées en 2024.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Les atteintes aux biens augmentent en 2024 avec 55 condamnations, soit 3 % des infractions. Les infractions d’entraves à l’exercice du culte et les atteintes aux lieux de culte restent stables avec 26 condamnations, soit 1 % des infractions.
 
@@ -1598,7 +1546,6 @@ Les condamnations délictuelles pour provocations à la discrimination, à la ha
 - Les atteintes aux biens voient leur taux d’emprisonnement diminuer à 54 % en 2024 (82 % en 2023) et leur taux d’emprisonnement ferme baisser à 23 % en 2024 (45 % en 2023).
 
 <!-- p. 67 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 67 -->
 
 <!-- tableau id=p067-t127 pages=67 -->
 - **Titre** : Tableau 4 : Taux de prononcé de l’emprisonnement et de l’emprisonnement ferme des infractions délictuelles
@@ -1639,7 +1586,6 @@ Les condamnations délictuelles pour provocations à la discrimination, à la ha
 En raison du principe du secret statistique, les données inférieures à 5 unités ne peuvent pas être communiquées
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P310 – Conduite et pilotage de la politique de la justice
 
@@ -1668,7 +1614,6 @@ L’engagement fort du ministère se traduit par la création de postes de dél�
 - En 2025 : 1 ETPT
 
 <!-- p. 69 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 69 -->
 
 En hors titre 2, le programme 310 contribue à la politique transversale sur trois points.
 
@@ -1697,7 +1642,6 @@ Les actions associées à la politique de lutte contre le racisme, l’antisémi
 L’enseignement technique agricole, piloté par la direction générale de l’enseignement et de la recherche (DGER) au ministère de l’Agriculture et de la Souveraineté alimentaire (MASA), continue d’attirer chaque année davantage d’apprenants, avec +1,3 % d’élèves et d’apprentis à la dernière rentrée scolaire 2024-2025. Ce sont désormais plus de 200 000 apprenants qui sont formés aux métiers du vivant de la 4e au brevet de technicien supérieur agricole (BTSA), avec plus de 155 000 élèves et étudiants au titre de la formation initiale scolaire et plus de 45 000 apprentis. Cette nouvelle augmentation constitue ainsi une hausse de 6 % des effectifs sur les cinq dernières années. En complément, plus de 9,7 millions d’heures-stagiaires de formation continue ont été délivrées auprès de 89 000 stagiaires. Ces enseignements sont assurés au sein des près de 800 établissements (publics et privés) couvrant l’ensemble du territoire métropolitain et ultra-marin. L’enseignement agricole constitue ainsi le deuxième système d’éducation et de formation du pays.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Annexe au projet de loi de finances : Document de politique transversale -->
 
 L’objectif de l’enseignement agricole est de former toujours plus de citoyens et de professionnels, notamment dans le domaine de l’agriculture, en leur assurant une réussite scolaire et une insertion professionnelle conforme à leurs aspirations.
 
@@ -1716,7 +1660,6 @@ La construction du bien-vivre et du bien-être pour les apprenants mais aussi po
 - Dans le cadre de la signature de la convention entre le ministère chargé de l’agriculture et le Mémorial de la Shoah, des formations ont été mises en place à destination des personnels enseignants et de direction (en décembre 2024 et en mars 2025) et co-construction d’un appel à projet d’éducation mémorielle dans le cadre de la commémoration en 2025 des 80 ans de la libération des camps de concentration et d’extermination sur la thématique « Shoah et ruralité ».
 
 <!-- p. 71 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 71 -->
 
 - Par ailleurs, des webinaires destinés aux apprenants et aux personnels sont régulièrement organisés sur ces thématiques, comme par exemple avec l’historien Pascal Blanchard sur le thème « Travailler par l’image pour lutter contre le racisme et l’antisémitisme », à travers l’exposition « Racisme et antisémitisme en images, comment les images ont construit, siècle après siècle, une culture visuelle produisant le racisme et l’antisémitisme ».
 
@@ -1749,7 +1692,6 @@ Ce plan ministériel 2025-2028 est organisé autour de 5 axes :
 - Assurer la gouvernance et le suivi des actions du plan
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Preuve de leur engagement et particularité des Ministères économiques et financiers, le Secrétariat Général dispose d’une délégation ministérielle à la diversité et à l’égalité professionnelle (DDEP) qui assure la définition, la concertation, le pilotage, la coordination et la mise en œuvre des politiques et engagements ministériels en faveur de l’égalité, de la diversité et de la lutte contre les discriminations, dans toutes les directions.
 
@@ -1770,7 +1712,6 @@ Coût : 71 000 €TTC Une opération de Testing sur les discriminations à l’e
 Coût : 39 000 k€TTC En mai 2025, à l’occasion du mois de la diversité, la DGFIP a publié une infographie sur la diversité et la lutte contre les discriminations. Le but était de montrer que la diversité est un levier de la Qualité de Vie au Travail et de la performance de la DGFIP. 88 % des agents estiment évoluer dans un environnement sans discrimination, et 68 % reconnaissent les efforts déployés par la DGFIP en faveur de l’inclusion et de l’égalité.
 
 <!-- p. 73 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 73 -->
 
 ### PROGRAMME P230 – Vie de l'élève
 
@@ -1809,7 +1750,6 @@ Sur le volet de la prévention, l’action du ministère se centre autour de deu
 - la mise en œuvre de sessions de sensibilisation à destination des trois réseaux du ministère par l’intermédiaire du secteur associatif subventionné ; Le ministère assure l’actualisation et la diffusion de son guide intitulé « Petit guide juridique – Mieux connaître les conséquences d’une incivilité, d’une violence et d’une discrimination dans le champ du sport ». La version actuelle (3e édition – Janvier 2021) a été largement diffusée à l’occasion des Jeux Olympiques et Paralympiques (JOP) de Paris 2024 (en livret au Club France et en version numérique). La question de la prévention du racisme y est abordée sous un angle juridique, afin de permettre une prise de conscience des acteurs du sport. Un flyer de prévention coréalisé avec la ligue internationale contre le racisme et l’antisémitisme (LICRA) est également diffusé aux réseaux du ministère.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Outre ces outils, le ministère publie chaque année un appel à manifestation d’intérêt consacré à la prévention des violences et des discriminations dans le sport. À ce titre, plusieurs partenariats sont conclus pour ne plus banaliser les comportements racistes ou antisémites dans ce domaine.
 
@@ -1832,7 +1772,6 @@ Sans en être pilote, le ministère chargé des sports s’implique également d
 - Mesurer les phénomènes de racisme, d’antisémitisme et les discriminations ;
 
 <!-- p. 75 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 75 -->
 
 - Pour la population générale : proposer la thématique « racisme, antisémitisme et discriminations liées à l’origine » pour le questionnaire thématique 2025 de l’enquête Vécu et ressenti en matière de sécurité. Si la thématique n’était pas retenue, reproduire en 2025 le questionnaire de 2022 sur les rapports entre la police et la population ;
 
@@ -1861,7 +1800,6 @@ L’action 3 relative à la prévention par le sport et à la protection des spo
 # AXE 4 : Mieux éduquer et mieux former
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Présentation
 
@@ -1888,7 +1826,6 @@ Une attention particulière est aussi portée au corps enseignant. Si les enseig
 Au sein de l’Éducation nationale, la lutte contre le racisme et l’antisémitisme est une thématique prioritaire du schéma directeur de la formation continue 2022-2025, incluse dans son premier axe intitulé « Incarner, faire vivre et transmettre les valeurs de la République et les principes généraux de l’éducation ». Cette priorité se traduit notamment, au niveau national, par l’inscription de la lutte contre le racisme, l’antisémitisme et les discriminations liées à l’origine au plan national de formation sous la forme de séminaires nationaux dont les actes numériques sont publiés sur la plateforme Éduscol et, à partir de 2025, de parcours de formation sur la plateforme M@gistère. Ces contenus sont déployés dans les rectorats par les plans académiques de formation. Si des entrées générales sur la thématique y sont présentes, celle-ci est parfois articulée avec le traitement d’autres discriminations, l’étude des stéréotypes et des préjugés ainsi que la question du complotisme et de l’esprit critique en lien avec l’éducation aux médias et à l’information (EMI). Par ailleurs, les entrées historiques et mémorielles demeurent très majoritaires.
 
 <!-- p. 79 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 79 -->
 
 #### Plus largement, chaque Ministère déploie le lot 2 du marché interministériel pour atteindre l’objectif fixé par le plan national de lutte contre le racisme, l’antisémitisme et les discriminations liées à l’origine.
 
@@ -1911,7 +1848,6 @@ C’est la raison pour laquelle le plan national de lutte contre le racisme, l�
 - La formation de l’ensemble des étudiants des filières de l’enseignement supérieur : Les autorités compétentes (conférence des doyens) sont invitées dans le cadre du plan national de lutte à renforcer les modules d’enseignement pour les étudiants de toutes les filières sur la lutte contre le racisme, l’antisémitisme et les discriminations liées à l’origine.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Annexe au projet de loi de finances : Document de politique transversale -->
 
 S’agissant des services civiques, les organismes agréés au titre de l’engagement de Service Civique doivent notamment organiser une formation civique et citoyenne de deux jours minimum, destinée à développer la citoyenneté des volontaires à travers des temps d’échange collectifs.
 
@@ -1930,7 +1866,6 @@ Plus largement, les pouvoirs publics renforcent le dialogue et les échanges de 
 - De valoriser et de promouvoir la diversité dans la sphère du travail et dans toutes les étapes ou actes de gestion de la carrière (accueil, intégration, formation, rémunération, promotion…) ;
 
 <!-- p. 81 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 81 -->
 
 - De prévenir et de corriger d’éventuels mécanismes de discrimination. L’obtention de ce label dépend de l’évaluation de 7 critères, considérés comme essentiels en matière de lutte contre les discriminations, parmi lesquels :
 
@@ -1947,7 +1882,6 @@ A ce jour, un peu plus de 40 organismes publics ont adopté et conservé le labe
 Environ 60 structures privées ont également obtenu cette labélisation. Au total, le label diversité couvre de l’ordre d’1,2 millions d’actifs. L’axe 4 présente ainsi l’ensemble des actions et programmes de l’État de nature à mieux éduquer et mieux former à la lutte contre le racisme, l’antisémitisme et les discriminations liées à l’origine.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Programmes concourant à la politique transversale de cet axe
 
@@ -1980,7 +1914,6 @@ Des référents « prévention des discriminations » ont été nommés dans les
 Des formations contre les violences et le harcèlement sexistes et sexuelles sont désormais obligatoires dans tous les établissements de l’ESC. Par ailleurs, les agents des établissements de l’ESC sont incités à suivre des formations concernant Les fondamentaux de la diversité et de la lutte contre les discriminations, le management inclusif et la laïcité.
 
 <!-- p. 83 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 83 -->
 
 Les établissements sont tous invités à participer aux programmes « Égalité de chances » et « cordées de la réussite » afin de renforcer l’accessibilité des établissements de l’ESC au plus grand nombre et de permettre à des jeunes d’origines géographiques et sociales diverses d’être informés et accompagnés. A ce jour, 44 établissements participent au programme Égalité des chances et 18 établissements participent au programme « cordées de la réussite ». Des cours sur les humanités ou l’histoire internationale des arts sont dispensés dans les écoles afin d’ouvrir les étudiants à diverses cultures et des chartes diversité et égalité ont été signées dans certaines écoles. Enfin, cette lutte contre le racisme, l’antisémitisme et les discriminations liées à l’origine transparait à travers chacun des cinq axes de la Stratégie ministérielle de l’enseignement supérieur Culture 2024-2027 que sont :
 
@@ -1999,7 +1932,6 @@ Parmi les réseaux les plus actifs on peut citer diverses initiatives menées pa
 Par ailleurs, le ministère de la Culture se mobilise fortement en faveur de la participation à la vie culturelle des personnes placées sous main de justice. L’accès à la culture des adultes incarcérés ou suivis dans le cadre du milieu ouvert ou des jeunes de la protection judiciaire de la jeunesse (PJJ) s’intègre au sein d’un véritable parcours exigeant, de qualité et accompagné. Ce dernier permet de limiter les effets désocialisant de l’incarcération ou du placement en structures de la PJJ et peut aussi être un vecteur de prévention de la récidive et de la réitération. La valorisation à l’extérieur et auprès du grand public des projets artistiques et culturels développés dans les structures du ministère de la Justice permet, en outre, de contribuer à l’évolution des représentations sur les personnes placées sous main de justice et à la reconnaître comme citoyens d’un territoire.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le ministère de la Culture est également partenaire de réseaux représentatifs des communautés de Gens du voyage, notamment la FNASAT (Fédération nationale des associations solidaires d’actions avec les Tsiganes et les Gens du voyage), et membre de la CNCGDV (Commission nationale consultative des Gens du voyage).
 
@@ -2028,7 +1960,6 @@ Par ailleurs, la DGDCER apporte son soutien et participe à la Semaine d’éduc
 Dans le cadre de son plan en faveur de l’éducation aux médias et à l’information (EMI), le ministère de la Culture a consolidé, en 2023, les moyens budgétaires dégagés depuis 2018, à hauteur de 11,3 M€, dont 3,4 M€ en 2024. Ce budget a permis, d’une part, de conforter l’aide apportée au niveau national à des acteurs et des outils d’EMI pour soutenir des outils, des formations de formateurs et des dispositifs d’évaluation d’actions d’EMI. Il a permis, d’autre part, de consolider les moyens financiers en région, en permettant aux DRAC d’organiser également des appels à projets, des programmes de résidences de journalistes ou des partenariats avec les collectivités locales ou les acteurs de l’éducation populaire en faveur de l’EMI.
 
 <!-- p. 85 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 85 -->
 
 Au-delà du décryptage des fausses informations, de la meilleure compréhension du travail journalistique et du fonctionnement des médias et des réseaux sociaux, le ministère de la Culture soutient les acteurs de l’éducation aux médias et à l’information en vue de développer l’esprit critique de l’ensemble de la population (jeunes et adultes), afin de lutter contre les contenus haineux en ligne, de déconstruire les théories complotistes et de fournir des clés de compréhension pour faire obstacle au séparatisme et à la radicalisation et lutter contre le racisme. En 2024, le ministère de la Culture a ainsi soutenu Les petits débrouillards pour la conception, en partenariat avec la Fondation Lilian Thuram, de nouvelles ressources pour le développement de l’esprit critique autour des enjeux de la discrimination et du racisme, dans le prolongement du projet « Être humain, vivre ensemble ».
 
@@ -2039,7 +1970,6 @@ Le lancement de la plateforme éducative commune des acteurs de l’audiovisuel 
 Le ministère de la Culture participe également au développement des politiques culturelles territoriales et coordonne les initiatives visant à renforcer l’aménagement culturel du territoire, en partenariat avec les DRAC et les collectivités territoriales. Il mène une politique volontariste d’irrigation des territoires en apportant une attention particulière aux quartiers de la politique de la ville, aux territoires ruraux et ultramarins, aux côtés notamment des collectivités territoriales, des structures culturelles, des artistes, des associations et des partenaires interministériels. Il mobilise ses politiques d’accès à l’offre et aux pratiques artistiques et culturelles et ses dispositifs nationaux (Pass culture, Micro-Folies, plan fanfare, été culturel, fonds d’innovation territoriale par exemple) en direction des publics les plus éloignés des offres culturelles et en direction des territoires prioritaires (quartiers politique de la ville, territoires ruraux). S’agissant plus particulièrement des territoires ultramarins, le ministère de la Culture déploie son action dans les départements et collectivités d’Outre-mer grâce à la présence des Directions des affaires culturelles, en lien étroit avec les collectivités territoriales. En Polynésie Française et en Nouvelle Calédonie, ce sont des « missions des affaires culturelles » qui viennent en appui des gouvernements locaux investis de la compétence culturelle, pour apporter un soutien en expertise et un accompagnement à la structuration des politiques culturelle, dans le cadre de conventions pluriannuelles. Via le Pacte en faveur des artistes et de la culture ultramarine, cosigné en mars 2022 avec le ministère en charge des Outre-mer avec 21 lieux et réseaux culturels, le ministère de la Culture s’engage à accroître la visibilité des artistes et des cultures ultramarines et vise à construire un réseau de structures de diffusion, de ressources et de formations partenaires dans l’Hexagone, à faciliter la mobilité des artistes et la circulation des œuvres et à encourager les échanges entre artistes d’horizons différents. Les actions menées dans ce cadre contribuent aux échanges entre les territoires ultramarins et l’Hexagone, dans le souci de changer les regards, d’accepter les différences culturelles et de renforcer la cohésion sociale.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P152 – Gendarmerie nationale
 
@@ -2064,7 +1994,6 @@ Ce dispositif consiste à mener des campagnes de sensibilisation destinées à p
 Dans le cadre de la doctrine nationale relative à la lutte contre les crimes de haine en France mise en œuvre en 2022, la gendarmerie nationale a mis en place un réseau départemental de 100 formateurs-relais « lutte contre les crimes de haine ». Ils ont pour mission de déployer au profit des gendarmes de tous les départements une formation à l’accueil des victimes de discrimination et à la conduite des enquêtes (au 1er juillet 2025, 28 926 militaires sensibilisés). En novembre 2025 sera organisé le troisième séminaire de formation des formateurs-relais de la gendarmerie nationale, sous financement européen, avec la délivrance d’une mallette pédagogique numérique. Les policiers devraient rejoindre les rangs des formateurs-relais gendarmerie.
 
 <!-- p. 87 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 87 -->
 
 La gendarmerie nationale a également créé une application accessible en mobilité sur néogend (Néo Haine) à destination des forces de l’ordre afin d’accompagner les enquêteurs dans la lutte contre les crimes et délits de haine. Elle permet d’accéder à des ressources pédagogiques immédiatement consultables, de choisir les qualifications juridiques les plus opportunes et de parfaire les compétences sur les particularismes procéduraux. Il a été également mis à la disposition des enquêteurs un guide des crimes et délits haineux et un guide de l’audition des victimes de crimes et délits haineux conçu en lien avec le secteur associatif. Par ailleurs, sur la scène européenne, l’OCLCH intervient également au profit du CEPOL dans le cadre de la formation des forces de sécurité intérieure à la lutte contre les crimes et délits haineux.
 
@@ -2099,7 +2028,6 @@ Le SG-CIPDR est chargé de concevoir, animer et évaluer la stratégie nationale
 Les mesures déclinées au sein de ces axes prioritaires permettent d’outiller les préfectures de département et les acteurs de terrain dans la mise en œuvre et le suivi des politiques de prévention de la délinquance. Fortement déconcentrés, les crédits dédiés à la prévention de la délinquance sont autant de leviers permettant de soutenir l’action locale, dans le cadre des orientations fixées par la circulaire annuelle du FIPD et fournissant une capacité d’adaptation des actions conduites aux spécificités de chaque territoire.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Annexe au projet de loi de finances : Document de politique transversale -->
 
 La stratégie nationale de prévention de la délinquance est en cours de renouvellement pour répondre aux nouveaux enjeux liés à des victimes et des auteurs de plus en plus jeunes, au développement des rixes mais aussi aux risques croissants liés à l’omniprésence des réseaux sociaux.
 
@@ -2118,7 +2046,6 @@ Comme les autres politiques publiques pilotées par le SG-CIPDR, ces missions so
 Ces missions seront poursuivies en 2026, dans un contexte budgétaire qui privilégiera la délégation de crédits aux préfectures mais aussi l’outillage par le niveau national, via des formations ou des modules de communication que les services déconcentrés pourront décliner ou relayer.
 
 <!-- p. 89 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 89 -->
 
 ### PROGRAMME P148 – Fonction publique
 
@@ -2157,7 +2084,6 @@ Cette politique trouve son fondement dans le statut de la fonction publique. Les
 - Accompagner les victimes.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - La circulaire du 20 juin 2023 relative à la prise en compte de la diversité des familles et au respect de l’identité des personnes transgenres dans la fonction publique de l’État, vise à renforcer la prévention et la lutte contre toutes les formes de discrimination. Elle facilite la prise en considération la diversité des familles des agents publics et à faciliter l’utilisation du prénom d’usage, du pronom et, le cas échéant, de la civilité choisis par les agents transgenres dans les documents non officiels. Elle rend également visible l’engagement des employeurs publics pour favoriser la création d’un environnement de travail inclusif et prévenir les discriminations.
 
@@ -2190,7 +2116,6 @@ Le Label Diversité est attribué aux organismes qui respectent un cahier des ch
 Le schéma directeur de la formation professionnelle tout au long de la vie des agents de l’État 2024-2027 consacre l’un de ses 5 axes stratégiques aux valeurs et principes de la République. Il s’agit de permettre aux agents publics d’acquérir un socle commun de connaissances notamment grâce à un marché interministériel de formation aux « Valeurs de la République ». L’offre de formation de ce marché interministériel de formation est destinée aux agents des ministères, affectés en administration centrale, dans les services déconcentrés dont les plateformes régionales d’appui interministériel à la GRH ou dans les établissements publics. Le marché et le référentiel de formation y afférent ont été élaborés sous l’égide de la DGAFP en concertation avec les employeurs publics et avec l’expertise de la DILCRAH.
 
 <!-- p. 91 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 91 -->
 
 Ce marché de formation est composé de 4 lots dont l’un est dédié aux formations relatives à la lutte contre le racisme, l’antisémitisme, à la lutte contre la haine anti-lgbt+, à la diversité et à la lutte contre les discriminations.
 
@@ -2231,7 +2156,6 @@ En 2024, la DGCL a entrepris 641 actions en lien avec des acteurs locaux du mond
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p092-t141 pages=92 -->
 - **Titre** : Ces actions sont menées dans plusieurs parties du territoire :
@@ -2280,7 +2204,6 @@ Les services judiciaires ont pour mission de rendre la justice, en matière civi
 En cohérence avec les objectifs du plan national de lutte contre le racisme, l’antisémitisme et les discriminations liées à l’origine 2023-2026 (PRADO 2023-2026), et notamment le 9e objectif opérationnel « Renforcer la formation des magistrats » de l’axe 3 « Mieux éduquer et mieux former », la nécessaire formation des magistrats à la lutte contre le racisme, l’antisémitisme et les discriminations a été rappelée lors de la réunion des magistrats référents anti-discriminations organisée le 3 octobre 2023 à la direction des affaires criminelles et des grâces (DACG).
 
 <!-- p. 93 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 93 -->
 
 Lors de cette réunion, Olivier KLEIN, délégué interministériel à la lutte contre le racisme, l’antisémitisme et la haine anti-LGBT a présenté notamment le plan national de lutte contre le racisme, l’antisémitisme et les discriminations liées à l’origine (PRADO) 2023-2026, dans ses dimensions judiciaires. À ce titre, il a rappelé la nécessité de renforcer la formation des magistrats, la capacité des parquets à demander des testing judiciaires, et insisté sur l’importance de réunir les comités opérationnels de lutte contre le racisme, l’antisémitisme et la haine anti-LGBT (CORAH). A également été évoquée la circulaire de politique pénale générale du 20 septembre 2022, afin d’inviter les parquets à avoir recours, à chaque fois que cela est adapté aux circonstances de commission des faits et à la personnalité de l’auteur, à des alternatives aux poursuites au contenu pédagogique et des compositions pénales mises en œuvre au plus proche du temps et du lieu de commission de l’infraction. Enfin, dans le prolongement de la mise en œuvre de ce plan, la DACG a rappelé la capacité du parquet à demander des testing judiciaires, la nécessité de privilégier le dépôt de plainte en lieu et place des mains courantes et d’apporter une attention particulière à l’accueil des victimes dans le cadre du contentieux des discriminations.
 
@@ -2305,7 +2228,6 @@ Les objectifs sont de rappeler les fondamentaux de la prévention des discrimina
 #### 1. Sensibilisation sur la prévention des discriminations avec la tenue d’un stand par l’association FLAG à chaque nouvelle promotion et à destination du personnel permanent de l’ENG
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### 1. Mise en place d’une cellule d’écoute extérieure à l’ENG mais à Dijon, en complément du dispositif ALLO DISCRIM dans le cadre de la convention AMACOD précitée, à destination du personnel de l’ENG et des stagiaires
 
@@ -2334,7 +2256,6 @@ Le département international de l’ENM organise, dans le cadre du projet europ
 [1] Antenne municipale et associative de lutte contre les discriminations
 
 <!-- p. 95 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 95 -->
 
 ### PROGRAMME P182 – Protection judiciaire de la jeunesse
 
@@ -2371,7 +2292,6 @@ La DPJJ veille, dans un cadre interministériel, à ce que les politiques publiq
 En outre, la DPJJ affirme l’importance d’une gouvernance rénovée. A ce titre, elle confirme la place et le rôle des directions interrégionales (DIR) et territoriales (DT) dans le pilotage et la participation aux politiques transversales en faveur de la jeunesse dans les champs judiciaire, social ou éducatif[4].
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### CONTRIBUTION DU PROGRAMME A LA POLITIQUE TRANSVERSALE :
 
@@ -2392,7 +2312,6 @@ Mémorial de la Shoah : depuis 5 ans, le Mémorial a créé des formations déce
 ONACVG : le partenariat vise notamment à renforcer la place de la mémoire commune dans les actions proposées à la jeunesse. Cela se traduit par des actions pédagogiques autour des parcours d’anciens combattants et victimes de guerre, l’organisation et la participation aux cérémonies de commémoration, le développement d’actions et de supports pédagogiques sur les mémoires des conflits contemporains. Des formations seront aussi proposées à l’attention des professionnels.
 
 <!-- p. 97 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 97 -->
 
 La FME : la fondation pour la mémoire de l’esclavage a été invitée dans le cadre d’une réunion du groupe technique thématique « Vivre ensemble en République », qui rassemble un formateur de chaque PTF de l’ENPJJ pour présenter ses missions, ses ressources et la manière dont il œuvre pour lutter contre les discriminations racistes. Un des PTF de l’ENPJJ souhaite organiser d’ici fin 2025 ou 2026 une formation en collaboration avec la FME.
 
@@ -2415,7 +2334,6 @@ L’éducation des jeunes à la lutte contre le racisme, l’antisémitisme et l
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -2448,7 +2366,6 @@ Le ministère permet et valorise la promotion interne par une importante offre d
 - la Marine nationale propose un recrutement, niveau 3e, de jeunes qui, en rejoignant l’École des mousses, peuvent accéder à de belles perspectives de carrière. Elle met également en place des dispositifs d’aide au recrutement ou équivalent (au sein des lycées de défense ou des écoles des armées) niveau 1re PRO, pour atteindre le BAC PRO ou le niveau terminale pour des BTS. Ceci permet de couvrir le champ de la 3e à BAC +5 par des dispositifs d’accompagnement diversifiés et équitables.
 
 <!-- p. 99 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 99 -->
 
 Par ailleurs, tant en interne qu’en externe, le ministère des armées contribue, par des actions de formation et/ou de sensibilisation à la promotion de cette politique en faveur de la diversité.
 
@@ -2477,7 +2394,6 @@ Les actions associées à la politique de lutte contre le racisme, l’antisémi
 L’enseignement agricole est de longue date mobilisé et engagé au quotidien pour la défense des valeurs de la République et la lutte contre toute forme de violence et de discrimination. Cela se traduit, entre autres par l’effort de compréhension nuancée de sujets complexes, par l’acceptation de l’altérité, par la culture du débat et par l’expression des positions et des divergences.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Faire partager à tous les apprenants, dans leur diversité, les valeurs de la République, au titre desquelles figurent la lutte contre le racisme, l’antisémitisme et les discriminations liées à l’origine est l’une des deux priorités définies par la DGER pour la rentrée scolaire 2025-2026. La note de service DGER/SET/2025-436 du 8 juillet 2025 requiert la mobilisation des communautés des personnels des établissements de l’enseignement technique agricole, des autorités académiques (DRAAF/DAAF) pour garantir, en tout lieu et en tout temps, le respect des principes généraux de l’éducation définis au livre premier du code de l’éducation (L.111-1 à L.111-6). La mobilisation de l’enseignement agricole autour des valeurs de la République s’est accrue à la suite des attentats qui ont endeuillé la France en janvier et novembre 2015, puis après les assassinats de Samuel PATY, de Dominique BERNARD et de Mélanie GRAPINET. Plusieurs plans d’action ont été mis en œuvre ces dernières années : un plan d’action de défense des valeurs de la République et de la laïcité et un second pour lutter contre les violences et les discriminations ont été mis en place en 2015 ; un plan de lutte et de prévention contre les violences et les discriminations mis en place en 2017 sera renouvelé et actualisé dès le début de l’année civile 2026 ; le plan de lutte contre le harcèlement scolaire a été initié en novembre 2023.
 
@@ -2502,7 +2418,6 @@ Les établissements de l’enseignement agricole établissent sur l’année sco
 L’école, par les valeurs qu’elle porte, se doit d’être pleinement investie contre le racisme, l’antisémitisme et les discriminations liées à l’origine et en faveur du bien-vivre ensemble et de la promotion des valeurs de la République. L’enseignement agricole s’y engage, tant dans les référentiels de formation que dans tous les autres temps de vie scolaire des apprenants. Si les connaissances historiques et sociologiques sont majeures dans la compréhension des enjeux, les démarches interculturelles, favorisées par l’approche capacitaire et les enseignements spécifiques de l’enseignement agricole, sont autant d’atouts nécessaires et complémentaires à la levée de tous les préjugés.
 
 <!-- p. 101 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 101 -->
 
 En complément de l’éducation morale et civique (1h par semaine en 4e et 3e), les référentiels comprennent, au lycée et CAPa, des modules dédiés à l’apprentissage du respect de l’autre et à la construction de la citoyenneté, à la construction d’une culture humaniste, au développement d’une identité culturelle ouverte sur le monde, à l’expérience du vivre et de l’agir ensemble dans le respect de l’autre ou encore à l’exercice du débat.
 
@@ -2517,7 +2432,6 @@ La culture de l’engagement est au cœur des politiques menées par le ministè
 - « Le sort des Juifs dans les campagnes françaises de 1940 à 1944 : traque, refuge et résistance » : cet appel à projet, en partenariat avec le Mémorial de la Shoah, s’inscrit dans la thématique globale « d’Histoire/Mémoires/Citoyenneté ».
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - Plaidoiries Citoyennes de l’Enseignement Agricole : la parole est à l’avenir. Pour la 5e édition, la thématique des Plaidoiries citoyennes de l’enseignement agricole, portera sur la citoyenneté européenne, proposant aux jeunes de réfléchir aux droits et valeurs qui rassemblent les 450 millions de citoyens européens.
 
@@ -2540,7 +2454,6 @@ Par ailleurs, plusieurs réseaux viennent fournir des outils aux enseignants en 
 - un réseau national spécifique en matière d’égalité, de diversité et de lutte contre toute forme de violences et de discriminations, composé de référents en autorité académique et animé par un agent à temps plein. L’animation et les frais de fonctionnement de ces réseaux sont estimés pour ce DPT à 0,1 M€ en 2024, 2025 et 2026.
 
 <!-- p. 103 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 103 -->
 
 ### PROGRAMME P142 – Enseignement supérieur et recherche agricoles
 
@@ -2567,7 +2480,6 @@ La lutte contre le racisme et l’antisémitisme fait partie des actions éducat
 Les établissements s’appuient sur le plan national de lutte contre le racisme, l’antisémitisme et les discriminations 2023-2026, décliné dans la fiche réflexe « Racisme, antisémitisme : comment agir dans l’enseignement supérieur ? " et le guide « Lutter contre la haine et les discriminations anti-LGBT+ dans l’enseignement supérieur et la recherche ». Ce guide permet une approche transversale des discriminations et apporte des solutions très concrètes pour les personnes en charge de ces questions sur le terrain.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Annexe au projet de loi de finances : Document de politique transversale -->
 
 S’agissant par ailleurs des personnels, plusieurs formations sont disponibles sur la plateforme de formation en ligne « Mentor ». Un kit de prévention des discriminations dans l’enseignement supérieur est également disponible en ligne.
 
@@ -2594,7 +2506,6 @@ Pour exemple, les personnels affectés à la division de l’accueil numérique 
 De plus, des outils de collecte de données plus précis ont été mis en place pour mieux mesurer l’ampleur du phénomène et suivre l’efficacité des actions entreprises. Cela permet notamment d’identifier et de répertorier les lieux où sont commis des crimes liés aux origines, racistes, antisémites ou LGBTphobe pour y renforcer la protection des personnes et des biens.
 
 <!-- p. 105 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 105 -->
 
 Des « référents racisme, antisémitisme et discriminations » ont été désignés au sein des directions départementales et interdépartementales de la police nationale. En outre, le réseau territorial de l’aide aux victimes est structuré autour de la mise en place des délégations départementales d’aide aux victimes dans l’ensemble des services départementaux et interdépartementaux de la police judiciaire et des délégations locales d’aide aux victimes dans les circonscriptions de police nationale. Les 725 (dont 592 à la DNPJ) délégués départementaux et locaux d’aide aux victimes sont les interlocuteurs uniques des partenaires locaux de l’aide aux victimes et des victimes sur un territoire, quel que soit le type d’infraction concernée (violences intra familiales, discrimination, haine anti-LGBTQIA+, etc.). En outre, la préfecture de police de Paris a mis en place un officier de liaison LGBT qui est chargé de représenter la direction de la sécurité de proximité de l’agglomération parisienne (DSPAP) auprès des partenaires institutionnels et du tissu associatif. Son action est relayée par 133 référents LGBTQ au sein des circonscriptions de sécurité publique.
 
@@ -2609,7 +2520,6 @@ Le dispositif des « Journées républicaines de la jeunesse 75 » s’appuie su
 En 2024, ce sont 4 329 jeunes qui ont fréquenté le dispositif « JRJ ». Outre ces dispositifs, les sanctions et peines encourues se sont également intensifiées. En cas de violences, qu’elles soient physiques ou morales, l’intention discriminatoire constitue une circonstance aggravante. En cas d’injures et de diffamation, la peine encourue peut aller jusqu’à 1 an d’emprisonnement et 45 000 € d’amende. En cas d’agression physique, l’auteur des faits risque une peine pouvant aller jusqu’à 3 ans de prison et 45 000 € d’amende. Cependant, en cas de violences physiques plus graves et invalidantes, les sanctions peuvent être plus élevées, proportionnellement à l’importance des blessures subies par la victime.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Si l’auteur des faits est un agent public (par exemple dans un poste de police, une préfecture, une mairie, ...) et a commis des actes discriminatoires dans le cadre de ses fonctions, les peines peuvent aller jusqu’à 5 ans de prison et 75 000 € d’amende.
 
@@ -2644,7 +2554,6 @@ Ce plan ministériel 2025-2028 est organisé autour de 5 axes :
 Preuve de leur engagement et particularité des Ministères économiques et financiers, le Secrétariat Général dispose d’une délégation ministérielle à la diversité et à l’égalité professionnelle (DDEP) qui assure la définition, la concertation, le pilotage, la coordination et la mise en œuvre des politiques et engagements ministériels en faveur de l’égalité, de la diversité et de la lutte contre les discriminations, dans toutes les directions.
 
 <!-- p. 107 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 107 -->
 
 Composée d’une déléguée, d’une cheffe de mission, d’une chargée d’études et d’un chargé de mission, elle mobilise un réseau de près de 120 référentes et référents « diversité et égalité professionnelle » répartis dans l’ensemble des directions d’administration centrale et des directions à réseaux et sur l’ensemble du territoire. Ce réseau constitue le fer de lance de lance de la déclinaison des engagements ministériels ; il permet leur mise en œuvre opérationnelle et adaptée aux enjeux spécifiques des directions et territoires.
 
@@ -2667,7 +2576,6 @@ De même, la DG Trésor a créé une page web portant sur ses valeurs : ouvertur
 Des actions de prévention et de sensibilisation sont mises en place toute l’année pour lutter contre les stéréotypes et toute forme de discrimination
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ##### Au niveau ministériel
 
@@ -2690,7 +2598,6 @@ Dans le cadre du projet de la plateforme « Comprendre pour agir », un guide d�
 Coût : 31 620 € TTC À la DGDDI, une campagne d’affichage a été mis en place en 2021, après la constatation de propos racistes dans certains services. Cette action de sensibilisation se poursuit actuellement, traitant diverses situations de discrimination (dont un focus sur le racisme), et rappelant l’ensemble des dispositifs de signalement et les acteurs susceptibles d’être sollicités. À l’occasion de la journée internationale pour l’élimination de la discrimination raciale, le 21 mars, la douane publie, depuis 3 ans, un article sur son intranet directionnel (article en PJ) relatif à la prévention et la lutte contre toutes les formes de discrimination, dont celle liée à une origine ethnique réelle ou supposée. Cette sensibilisation rappelle les définitions, les outils de sensibilisation aux stéréotypes, les moyens pour identifier ces actes, les signaler et être accompagné dans cette démarche.
 
 <!-- p. 109 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 109 -->
 
 A la DGCCRF, un article a été publié en Une de l’intranet à l’occasion de la journée du 21 mars de lutte contre le racisme et dans le cadre de la semaine d’action contre le racisme et l’antisémitisme. Une information a été diffusée en Une de l’intranet GECI annonçant la publication du rapport 2024 de la Commission nationale consultative des droits de l’homme (CNCDH) consacré à la lutte contre le racisme, l’antisémitisme et la xénophobie publié le 17 juin 2025. Ces documents ont été transmis à tous les référents régionaux, et responsables RH du réseau interministériel régional et départemental. La DG Trésor, relaie sur son intranet, les publications diffusées par la DDEP, notamment celle liée à la Journée internationale pour l’élimination de la discrimination raciale. La DG Trésor a en outre mis en place la Manafleur : Coût total : 7500 €TTC
 
@@ -2711,7 +2618,6 @@ Les MEF développent une politique de partenariats ciblés pour favoriser la cul
 - Enfin, les MEFs sont membres de l’Association Française des Managers de la Diversité.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Coût de ces partenariats : 25 000 €/an Dans la continuité de ces actions ministérielles, en 2025, l’administration centrale des MEF a accueilli dans ses services 17 collégiens de 3e issus de 12 établissements classés en réseaux d’éducation prioritaire (REP et REP+). Au programme de cette semaine : découverte du site de Bercy, présentation des missions et d’une large palette des métiers que l’on peut exercer au sein des MEF, échanges avec leurs parrains et marraines dans les services, ainsi que des visites du musée de l’économie et du Sénat. L’occasion de découvrir de l’intérieur le fonctionnement de l’administration, et peut-être de susciter des vocations pour envisager de rejoindre le service public. Pratiquer un recrutement inclusif et diversifié, c’est faire le choix d’un recrutement non-discriminant, et qui donne la même chance à toutes et tous et sans aucun à priori ou préjugé vis-à-vis d’eux. Un ensemble d’outils, comprenant notamment des actions de formation, ont été développés pour permettre un recrutement fondé sur les compétences et le respect des principes de non-discrimination. D’autres visent à favoriser l’intégration de l’agent au sein du service. Des améliorations sont apportées dans les process RH pour favoriser l’égalité de traitement, la transparence et la traçabilité.
 
@@ -2732,7 +2638,6 @@ La formation fait partie des leviers cruciaux pour une prise de conscience indiv
 L’IGPDE développe également des formations à la diversité et à l’égalité professionnelle femmes/hommes ciblées sur les cadres supérieurs. Sur les années 2020 à 2024 ces formations ont été suivies par près de 240 cadres supérieurs. Une formation d’une journée permet de former systématiquement les membres et présidents de jury à l’égalité professionnelle et la lutte contre les stéréotypes de genre. Elle se concentre sur la prise de conscience des stéréotypes, des biais et des risques associés par leurs propres pratiques en lien avec la promotion de l’égalité professionnelle entre les femmes et les hommes et la lutte contre toutes les formes de discrimination. Deux catégories de concours et examens sont concernées :
 
 <!-- p. 111 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 111 -->
 
 - des concours et examens professionnels d’administration centrale MEF organisés par le SRH, la DGFIP et la DGCCRF ;
 
@@ -2745,7 +2650,6 @@ A la DGE, de nombreuses formations sont suivies, notamment celle destinée aux m
 Dans le cadre de son « onboarding » (Accueil des nouveaux arrivants), la DG Trésor sensibilise ses nouveaux agents aux valeurs de la direction et celle du service public. La DG Trésor organise quatre sensibilisations par an dédiées à la déontologie et une sensibilisation sur la lutte contre la corruption en partenariat avec l’AFA. Ces sensibilisations sont ouvertes à tous les agents en administration centrale et dans le réseau international et intégrées au parcours « on boarding des nouveaux arrivants ». Le parcours de formation des managers du Trésor intègre une formation sur le traitement des signalements. Les responsables RH ainsi que l’équipe de direction du secrétariat général et l’inspection IGDG ont également suivi une formation sur le traitement des signalements et des enquêtes administratives. La DGFIP veille à dispenser à ses agents nouvellement recrutés (catégories A, B et C) les valeurs du service public et les règles de déontologie dans le cadre des parcours de formation initiale (socle généraliste suivi par 5 151 agents en 2024). Elle bénéficie également aux inspecteurs principaux et aux inspecteurs divisionnaires lors de leur formation à la prise de poste. En 2024, 501 agents de catégorie A+ ont suivi cette formation. Par ailleurs, la formation systématique des jurys de concours intègre une sensibilisation aux risques de discrimination et à la gestion des stéréotypes. 1 084 membres de jury et Présidents de jury ont suivi cette formation en 2024. A la DGDDI, la sensibilisation et la formation contre toutes les formes de discrimination sont organisées dès la scolarité en écoles nationales des douanes où des modules sont intégrés à la formation initiale (147 stagiaires formés en 2023). Tous les primo managers sont également formés à la lutte contre les discriminations, à l’occasion de leur prise de fonction. Les membres de jurys de concours (recrutement initial ou interne), sont formés à la neutralisation des biais discriminants dans les processus de recrutement. Les membres du CA plénier ont également été sensibilisés à cette thématique.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Annexe au projet de loi de finances : Document de politique transversale -->
 
 D’autres actions en faveur de la diversité et à l’égalité professionnelle femmes/hommes ont été mises en place par le CMFI (avec l’intervention systématique de la Délégation ministérielle à la diversité et à l’égalité professionnelle) et par le SAP.
 
@@ -2774,7 +2678,6 @@ En outre, la DJEPVA a conduit au cours de l’année 2023 une enquête sur le ra
 S’agissant de la prévention du racisme, de l’antisémitisme et de la discrimination liée aux origines, l’enquête fait apparaître un phénomène réel mais qui globalement ne progresse pas pour une majorité des répondants. Lorsqu’est déclarée une progression, elle concerne le racisme à hauteur de 52 %, la haine anti LGBT à 22 % et l’antisémitisme à
 
 <!-- p. 113 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 113 -->
 
 10 %. De nombreux acteurs montrent un intérêt réel pour ces sujets et 74 % des répondants souhaiteraient disposer d’outils utiles pour leurs équipes.
 
@@ -2801,7 +2704,6 @@ En CPO 2022-2024 (et postes FONJEP intégrés dans les conventions pluriannuelle
 Dans le cadre d’un partenariat annuel, la DJEPVA a soutenu deux associations intervenant sur ces thématiques :
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - l’association Pulsart qui a bénéficié d’une CAO de 30 000 € en 2024, pour adresser des problématiques liées au racisme, à la déshumanisation, aux discriminations et à la réalité du racisme et de l’antisémitisme aujourd’hui. Elle a eu pour action de les quantifier, de s’interroger sur les moyens de s’y opposer en particulier pour la jeunesse. Enfin, elle a développé des actions favorisant un accès à d’autres cultures, au travers d’échanges intergénérationnels et entre des populations d’origines diverses ;
 
@@ -2830,7 +2732,6 @@ Les organismes agréés au titre de l’engagement de service civique doivent or
 Elle contribue à l’apprentissage de la citoyenneté et est un temps fort de brassage social et culturel des jeunes d’horizons différents. Son déroulement et sa pédagogie active, centrée sur l’échange d’expérience, le débat et la réflexion collective sur des grands thèmes de société, contribuent à développer la citoyenneté, diffuser les valeurs de la République et consolider le lien social.
 
 <!-- p. 115 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 115 -->
 
 Parmi les thématiques proposées, on retrouve spécifiquement les droits de l’Homme, les libertés individuelles et collectives, l’égalité des droits, l’égalité des chances, les discriminations, le vivre ensemble, la lutte contre le racisme et la xénophobie, etc.
 
@@ -2861,7 +2762,6 @@ L’ASC a par ailleurs organisé des webinaires en direction des structures susc
 Le déploiement du Service National Universel (SNU) s’inscrit dans plusieurs des objectifs du plan de lutte contre le racisme, l’antisémitisme et les discriminations. Par nature, il promeut le modèle républicain d’égalité (axe 1) et les séjours proposés aux jeunes intègrent des actions d’éducation et de formation qui appuient ces objectifs (axe 3). Les éventuelles victimes ou pouvant être victimes de discriminations sont protégées et accompagnées de façon spécifique et dans le cadre des dispositions mises en place au sein du ministère de l’Éducation nationale (axe 5). En effet, le SNU permet à des jeunes volontaires de 15 à 17 ans, au travers des séjours, de vivre des moments de découverte et de cohésion avec d’autres jeunes, reflétant la diversité de notre société. À cet égard, lors d’ateliers répondant à une méthode active (débats, vidéos, ateliers de réflexion, théâtre forum, création d’outils de sensibilisation, etc.), le SNU promeut une réflexion autour des enjeux de la diversité par :
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - la prise en compte de la complexité des identités dans un cadre républicain ;
 
@@ -2884,7 +2784,6 @@ Le SNU est supprimé au PLF 2026. Aucun crédit n’est ainsi prévu.
 [1] Il existe par ailleurs des missions de lutte contre d’autres formes de discriminations : genre, handicap, LBGTQA+, etc.
 
 <!-- p. 117 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 117 -->
 
 ### PROGRAMME P219 – Sport
 
@@ -2931,7 +2830,6 @@ La valorisation financière du programme « Vie de l’élève » prend en compt
 Le programme 230 « Vie de l’élève » regroupe les moyens alloués à l’accompagnement des élèves pendant leur scolarité. Les différentes actions qui composent ce programme visent à faire respecter l’école, à améliorer le climat scolaire, à favoriser l’apprentissage de la responsabilité et de la citoyenneté, et enfin à promouvoir la santé des élèves et à améliorer leur qualité de vie.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
 
@@ -2962,7 +2860,6 @@ Le programme 105 réunit une part majeure des moyens dévolus au MEAE pour condu
 Le ministère propose un certain nombre de formations : Des formations gratuites sont proposées aux agents sur MENTOR :
 
 <!-- p. 119 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 119 -->
 
 - Diversité et lutte contre les discriminations ;
 
@@ -2995,7 +2892,6 @@ La lutte contre le racisme, l’antisémitisme et toutes les discriminations li�
 Depuis 2015, le ministère chargé de l’Enseignement supérieur et de la Recherche a constitué un réseau de référentes et référents « racisme-antisémitisme » dans les établissements d’enseignement supérieur et de recherche. Ces personnes référentes, désignées au sein des établissements publics à caractère scientifique, culturel et professionnel (EPSCP), des établissements publics à caractère scientifique et technologique (EPST) et des grandes écoles, sont les premiers interlocuteurs des présidences, directions, étudiantes, étudiants et personnels en cas d’actes à caractère raciste, antisémite ou discriminatoire. Leur présence est désormais généralisée sur l’ensemble du territoire.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Leur rôle a été précisé en 2024 par une circulaire ministérielle, qui définit leurs missions en matière de prévention, de sensibilisation, de gestion des signalements et de participation aux sections disciplinaires, le cas échéant. Ces personnes référentes contribuent à structurer les politiques internes des établissements, à diffuser une culture du droit et de la responsabilité, et à favoriser la construction de collaborations internes et externes.
 
@@ -3010,7 +2906,6 @@ Le ministère a signé une convention pluriannuelle avec la Ligue internationale
 Ces formations sont complétées par des actions en cours d’élaboration avec l’Institut des hautes études de l’éducation et de la formation (IH2EF), en particulier dans le cadre des modules à destination des cadres dirigeants des établissements, afin de renforcer la sensibilisation de haut niveau à ces enjeux. Le ministère soutient également financièrement le Diplôme Universitaire (DU) « Formation contre le racisme et l’antisémitisme » de l’université Paris 8. Ce DU, unique en son genre, est conduit en milieu universitaire par des spécialistes et combine une approche théorique et pratique pluridisciplinaire, incluant l’analyse de situations professionnelles à risque. Le ministère finance chaque année les frais d’inscription à ce diplôme pour un public de référents, à hauteur de 4 000 € (15 à 20 personnes par an).
 
 <!-- p. 121 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 121 -->
 
 ### PROGRAMME P172 – Recherches scientifiques et technologiques pluridisciplinaires
 
@@ -3041,7 +2936,6 @@ Depuis 2016, le ministère a renforcé la collecte et la publication de données
 Avant même l’accès à l’enseignement supérieur, les inégalités d’orientation et de réussite scolaire selon l’origine sociale ou géographique sont documentées : les élèves issus de milieux modestes ou de territoires prioritaires accèdent moins fréquemment aux filières d’excellence ou aux enseignements scientifiques avancés. À l’entrée dans l’enseignement supérieur, ces disparités se prolongent : la représentation des étudiants issus de la diversité dans les filières sélectives (classes préparatoires, écoles d’ingénieurs, grandes écoles) reste inférieure à la moyenne nationale. Dans les universités, les données montrent que, si la diversité des publics progresse, des écarts persistent dans la réussite aux diplômes et dans l’accès aux niveaux supérieurs de qualification, notamment pour les étudiants issus de l’immigration ou de quartiers prioritaires. Du côté des personnels, les études mettent en lumière l’existence de discriminations à l’embauche (concours), dans les promotions ou l’accès aux responsabilités, en fonction de l’origine réelle ou supposée. Des progrès ont été accomplis grâce à la mise en place de formations des jurys et à la sensibilisation des personnels chargés des recrutements.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le soutien à la Recherche passe également par le soutien financier au milieu associatif. Ainsi, la Fondation du Camp des Milles, engagée dans la transmission de la mémoire de la Shoah, la lutte contre les extrémismes et la formation des professionnels (enseignants, magistrats, policiers), bénéficie d’un soutien financier de l’État depuis octobre 2020. Depuis 2021, le ministère apporte un soutien financier à la Fondation du Camp des Milles, dans le cadre du programme 172. Ce soutien s’est élevé à 50 000 € en 2021, puis à 90 000 € par an depuis 2022. Ce versement annuel fait l’objet d’une convention entre le ministère et la Fondation. L’objectif est de soutenir les actions de formation, de sensibilisation, de prévention et de recherche conduites par la Fondation, dans le prolongement de l’action du ministère en matière de transmission des valeurs de la République et de lutte contre le racisme, l’antisémitisme et les discriminations. En complément, la convention doit également permettre la structuration d’une équipe de chercheurs et d’enseignants-chercheurs associés à la Fondation, afin de l’accompagner dans l’élaboration d’une stratégie de recherche cohérente et mieux articulée avec les priorités de l’enseignement supérieur et de la recherche. C’est dans cette perspective, qu’à cette contribution s’ajoute le financement d’un emploi à hauteur de 60 000 €, correspondant à la mise à disposition d’un enseignant-chercheur à compter de 2025.
 
@@ -3066,7 +2960,6 @@ Le programme 214 contribue de manière transversale et structurée à la lutte c
 - la formation, pilier central de la prévention ;
 
 <!-- p. 123 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 123 -->
 
 - la labellisation AFNOR, gage de reconnaissance externe et de rigueur méthodologique ;
 
@@ -3101,7 +2994,6 @@ En second lieu, la démarche de labellisation AFNOR des ministères sera accompa
 Pour finir, une consultation des agents de l’administration centrale et des académies relevant du périmètre de la labellisation AFNOR sera réalisée pour un montant de 40 000 euros TTC (AP=CP). La plupart des formations organisées dans le cadre du label AFNOR mêlent les deux politiques : diversité et égalité professionnelle femmes hommes.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Annexe au projet de loi de finances : Document de politique transversale -->
 
 D’autres actions sont mises en place mais pour lesquelles il est difficile d’établir un chiffrage :
 
@@ -3130,7 +3022,6 @@ Comme dans l’enseignement public, une attention particulière est portée, dan
 L’éducation contre le racisme et l’antisémitisme se fonde sur les enseignements dont l’enseignement moral et civique (EMC) est un des principaux leviers. Des moyens supplémentaires (75 ETP), dont la prise en charge sur les crédits du titre 2 du programme représente près de 4 M€, ont été alloués aux établissements privés sous contrat à la rentrée 2024 dans le cadre des nouveaux programmes d’EMC publiés en juin 2024.
 
 <!-- p. 125 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 125 -->
 
 D’autres disciplines, comme l’histoire, le français, la philosophie, les langues vivantes, les enseignements scientifiques, l’histoire des arts ou le droit et les enjeux du monde contemporain, permettent également d’aborder ces questions. L’engagement de toutes les disciplines dans la prévention contre le racisme est une priorité également dans l’enseignement privé sous contrat.
 
@@ -3159,7 +3050,6 @@ La valorisation financière du programme « Enseignement scolaire public du prem
 Le programme 140 « Enseignement scolaire public du premier degré » a pour objectif de transmettre aux élèves du premier degré les bases d’une culture commune faite des savoirs fondamentaux, des valeurs et des compétences indispensables à une poursuite d’études réussie, à l’exercice de la citoyenneté et à la vie dans une société démocratique.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
 
@@ -3186,7 +3076,6 @@ Sur la seule année scolaire 2023-2024, plus de 111 000 enseignants du premier d
 ÉVALUATION DES CRÉDITS CONSACRÉS À LA POLITIQUE TRANSVERSALE
 
 <!-- p. 127 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 127 -->
 
 La valorisation financière du programme « Enseignement scolaire public du second degré » prend en compte plusieurs éléments :
 
@@ -3211,7 +3100,6 @@ En histoire, de nombreux chapitres permettent d’aborder ces thématiques : l�
 La formation aux questions de racisme et d’antisémitisme constitue un autre poste de dépenses conséquent. Au-delà des modules proposés dans les programmes académiques de formation (PrAF) sur ces questions, l’essentiel de l’effort de formation passe par le déploiement du dispositif de formation de tous les personnels à la laïcité et aux valeurs de la République. Ce dispositif comptabilise 623 051 personnels formés à la fin de l’année scolaire 2023-2024, ce qui représente 65 % des effectifs du ministère.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Sur la seule année scolaire 2023-2024, plus de 124 000 enseignants du second degré et plus de 12 000 chefs d’établissement ont bénéficié de cette formation.
 
@@ -3222,7 +3110,6 @@ Un sondage auprès des référents formation des équipes académiques valeurs d
 # AXE 5 : Sanctionner les auteurs
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Présentation
 
@@ -3243,7 +3130,6 @@ L’axe 5 présente l’ensemble des programmes qui ont vocation à augmenter le
 Pour 57 % des personnes mises en cause, la plainte les concernant fait l’objet d’un classement sans suite par le parquet « en raison de l’impossibilité d’exercer des poursuites ». Dans 77 % des cas, ce classement s’explique par le fait que l’infraction n’est pas suffisamment caractérisée. Le volume d’affaires classées sans suite demeure donc important en grande partie faute d’éléments susceptibles de caractériser l’infraction raciste. Ce taux de classement sans suite est supérieur au taux de classement sans suite général de 25 %.
 
 <!-- p. 131 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 131 -->
 
 ## Programmes concourant à la politique transversale de cet axe
 
@@ -3272,7 +3158,6 @@ En tant que chef de file au sein du MI pour les enquêtes sur les infractions ha
 Sur la scène européenne, l’OCLCH est un acteur majeur au sein du groupe de haut niveau de la Commission européenne en charge de la lutte contre les crimes et délits haineux. L’office en est un membre à part entière aux côtés de la DILCRAH. L’OCLCH est aujourd’hui engagé dans plusieurs consortiums européens dans le cadre de projets financés par la commission européenne visant à améliorer l’efficacité de la lutte contre les crimes et délits de haine incluant les crimes et délits racistes. L’OCLCH est également membre du groupe des points de contact pour la lutte contre les discours de haine, groupe placé sous la direction du groupe de travail du Conseil de l’UE Law Enforcement Working Party.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P166 – Justice judiciaire
 
@@ -3301,7 +3186,6 @@ Néanmoins, ces éléments devraient être repris lors de l’adoption de propos
 Lors de la réunion des magistrats référents anti-discriminations qui s’est tenue le 3 octobre 2023 à la DACG, il a été rappelé la possibilité pour le ministère public de requérir l’inéligibilité du prévenu et au tribunal de l’ordonner, en cas d’infraction à caractère raciste ou antisémite. La possibilité d’une publication des condamnations pénales sur la plateforme ayant hébergé un contenu illicite (article 131-35 du code pénal) a également été rappelée et encouragée, notamment en réponse aux discours de haine proférés en ligne, afin de donner à l’action de la justice une plus grande visibilité face à ces propos susceptibles de toucher en quelques minutes des centaines de milliers d’internautes.
 
 <!-- p. 133 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 133 -->
 
 Aux termes de la circulaire du 10 octobre 2023 relative à la lutte contre les infractions susceptibles d’être commises en lien avec les attaques terroristes subies par Israël depuis le 7 octobre 2023, il a été rappelé que les propos tendant à porter un jugement favorable sur une infraction qualifiée de terroriste sont constitutifs de l’apologie du terrorisme et que les actes antisémites constituent des comportements intolérables heurtant les fondements de la République et exigeant une réponse pénale ferme et rapide, privilégiant la voie du déferrement. A cet égard, il a été précisé que les atteintes à l’intégrité physique des personnes pour un motif discriminatoire appellent, si elles apparaissent caractérisées, une réponse pénale systématique privilégiant la voie de la comparution immédiate.
 
@@ -3318,7 +3202,6 @@ Des années 2019 à 2024 sont dénombrés entre 30 et 99 stages de citoyenneté 
 La circulaire du garde des Sceaux du 29 avril 2024 précitée, invite les parquets, pour les faits de moindre intensité, à requérir des stages de citoyenneté afin de rappeler les valeurs fondatrices de notre République. Elle appelle de surcroît, les procureurs généraux à veiller à ce que les magistrats référents en matière de lutte contre les discriminations, désignés au sein des parquets généraux soient clairement identifiés par les acteurs locaux. Les procureurs de la République sont par ailleurs invités, sous le contrôle des procureurs généraux, à poursuivre leur pleine implication au sein des CORAH. Les parquets généraux sont enfin invités à s’assurer de l’investissement des parquets dans les instances partenariales que sont les groupes d’évaluation départemental de la radicalisation islamiste (GED), les cellules de prévention de la radicalisation et d’accompagnement des familles (CPRAF), les cellules départementales de lutte contre l’islamisme et le repli communautaire (CLIR), les conseils locaux ou intercommunaux de sécurité et de prévention de la délinquance (CLSPD/CISPD). L’article 20 de la loi n° 2024-449 du 21 mai 2024 visant à sécuriser et à réguler l’espace numérique a complété l’article 131-5-1 du code pénal et créé un stage de sensibilisation au respect des personnes dans l’espace numérique et à la prévention des infractions commises en ligne, dont le cyberharcèlement. Comme le rappelle la circulaire du 19 décembre 2024 de présentation des dispositions de droit pénal issues de la loi n° 2024-449 du 21 mai 2024 visant à sécuriser et à réguler l’espace numérique, ce nouveau stage de « sensibilisation au respect des personnes dans l’espace numérique et à la prévention des infractions commises en ligne, dont le cyberharcèlement », peut être prononcé, à titre de peine complémentaire ou alternative, en précisant qu’il pourra être mis en œuvre avec le concours d’associations locales ou des services de la protection judiciaire de la jeunesse, comme cela se pratique déjà dans certains ressorts pour les stages de citoyenneté thématiques centrés sur la lutte contre la haine en ligne.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P310 – Conduite et pilotage de la politique de la justice
 
@@ -3341,7 +3224,6 @@ Le principe d’une négociation en matière de diversité a été acté par la 
 Toutefois, il convient de relever que dans le cadre du dispositif Allodiscrim, il est d’ores et déjà prévu que le prestataire prononce des préconisations à destination de l’administration lorsqu’une discrimination est constatée.
 
 <!-- p. 135 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 135 -->
 
 ### PROGRAMME P182 – Protection judiciaire de la jeunesse
 
@@ -3374,7 +3256,6 @@ L’exposition « Ma France parlons-en » initie les jeunes à partir de 13 ans 
 Le concours « Photographier la laïcité », organisé annuellement par la DIR Grand-Nord dans le cadre de la journée nationale de la laïcité, permet aux jeunes d’appréhender cette valeur républicaine sous un angle ludique et incarné.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - Explorer la notion de citoyenneté, en lien avec l’exercice de droits et de devoirs : L’exposition « 13·18 Questions de justice » explique le fonctionnement de l’institution judiciaire au civil comme au pénal et ouvre un temps d’échange sur ces thématiques. En lien avec les RLC, l’utilisation du « Quiz laïcité » ou l’animation des « ateliers débats ados » permet d’accompagner la réflexion de groupe, notamment sur la diversité culturelle et religieuse.
 
@@ -3403,7 +3284,6 @@ Le guide de la justice restaurative pour les mineurs, publié par la DPJJ en fé
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 137 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -3432,7 +3312,6 @@ Ainsi, au titre de la prévention et en lien avec la cellule Thémis, chargée d
 Les actions associées à la politique de lutte contre le racisme, l’antisémitisme et les discriminations liées à l’origine sont financées par différents supports de dépenses du programme 143 et ne font pas l’objet de crédits individualisés.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### CONTRIBUTION DU PROGRAMME A LA POLITIQUE TRANSVERSALE
 
@@ -3461,7 +3340,6 @@ L’une des particularités de l’enseignement agricole est la présence quasi-
 L’enseignement agricole a également participé à la labélisation des « Internats d’excellence ». Ces internats sont des lieux d’épanouissement et de réussite scolaire. Ils sont ancrés dans les territoires et se définissent à travers des résidences thématiques (arts et culture, sport, numérique, ouverture internationale, environnement et développement durable ou sciences). Ainsi, les établissements offrent une vie riche en projets et en actions citoyennes, culturelles et sportives, développant un sentiment d’appartenance et de bien-être dans l’établissement.
 
 <!-- p. 139 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 139 -->
 
 ### PROGRAMME P218 – Conduite et pilotage des politiques économiques et financières
 
@@ -3494,7 +3372,6 @@ Ce plan ministériel 2025-2028 est organisé autour de 5 axes :
 Preuve de leur engagement et particularité des Ministères économiques et financiers, le Secrétariat Général dispose d’une délégation ministérielle à la diversité et à l’égalité professionnelle (DDEP) qui assure la définition, la concertation, le pilotage, la coordination et la mise en œuvre des politiques et engagements ministériels en faveur de l’égalité, de la diversité et de la lutte contre les discriminations, dans toutes les directions.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Composée d’une déléguée, d’une cheffe de mission, d’une chargée d’études et d’un chargé de mission, elle mobilise un réseau de près de 120 référentes et référents « diversité et égalité professionnelle » répartis dans l’ensemble des directions d’administration centrale et des directions à réseaux et sur l’ensemble du territoire. Ce réseau constitue le fer de lance de lance de la déclinaison des engagements ministériels ; il permet leur mise en œuvre opérationnelle et adaptée aux enjeux spécifiques des directions et territoires.
 
@@ -3513,7 +3390,6 @@ A la DGDDI, chaque année un rapport annuel de déontologie (RAD) est publié, r
 Dès lors que les faits sont avérés, tout acte raciste ou antisémite fait l’objet d’une sanction disciplinaire. L’inspection des services de la douane doit nécessairement être saisie des faits les plus graves, notamment des cas de discrimination et de harcèlement sexuel, ceci pour permettre un traitement le plus rapide possible des situations sensibles. Par ailleurs, une formation renforcée à l’enquête administrative, pilotée par l’Inspection des services, sera proposée aux cadres chargés de conduire les enquêtes, à partir de septembre 2025. Elle a vocation à être reconduite en 2026.
 
 <!-- p. 141 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 141 -->
 
 ### PROGRAMME P150 – Formations supérieures et recherche universitaire
 
@@ -3532,7 +3408,6 @@ Dès lors que les faits sont avérés, tout acte raciste ou antisémite fait l�
 # AXE 6 : Accompagner les victimes
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Présentation
 
@@ -3557,7 +3432,6 @@ Le plan national de lutte contre le racisme, l’antisémitisme et les discrimin
 Chaque Parquet dispose, en effet, d’un référent « anti-discriminations ». L’existence de ce référent est utile pour améliorer la prise en compte des spécificités attachées à ce type d’actes.
 
 <!-- p. 145 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 145 -->
 
 Depuis le 11 avril 2022, les victimes de discriminations et de toute forme de haine, notamment le cyberharcèlement, sont orientées vers la plateforme numérique de signalement des atteintes aux personnes et d’accompagnement des victimes (PNAV). La possibilité de déposer une pré-plainte en ligne pour des faits de discrimination et remplacée par le service de messagerie instantanée, sous forme de « tchat », adossée aux sites « Moncommissariat.fr » et « Service-public.fr », ainsi que prochainement à l’application « Ma sécurité ». Cet outil permet à une victime de recevoir, de la part d’agents spécifiquement formés et d’un psychologue, 24H/24 et 7J/7, une information précise sur ses droits et d’être rassurée quant à la portée des démarches à engager par l’intermédiaire d’un tchat. La victime peut également bénéficier d’un accueil et d’une prise en charge judiciaire et psychosociale personnalisée au sein du commissariat de police. La loi du 23 mars 2019 dite de programmation de justice a par ailleurs apporté plusieurs modifications procédurales afin de renforcer la lutte contre les discriminations. Elle a notamment facilité la révélation des faits avec l’élargissement de l’enquête sous-pseudonyme, dont les moyens d’action des enquêteurs ont été complétés par la loi d’orientation et de programmation du ministère de l’Intérieur du 24 janvier 2023.
 
@@ -3574,7 +3448,6 @@ L’accord sur l’égalité professionnelle entre les femmes et les hommes de 2
 Désormais inscrite dans le code général de la fonction publique (CGFP), elle implique que tous les employeurs doivent mettre en place des dispositifs ayant pour objet de « recueillir les signalements des agents qui s’estiment victimes d’atteintes volontaires à leur intégrité physique, d’un acte de violence, de discrimination, de harcèlement moral ou sexuel, d’agissements sexistes, de menaces ou de tout autre acte d’intimidation et de les orienter vers les autorités compétentes en matière d’accompagnement, de soutien et de protection des victimes et de traitement des faits signalés. Ce dispositif permet également de recueillir les signalements de témoins de tels agissements » (art. L. 135-6 du CGFP). Initialement prévues pour recueillir la parole de victimes de violences sexuelles et sexistes, les plateformes de signalement permettent donc aujourd’hui de recueillir la parole de victimes d’agissements racistes, antisémites et discriminatoires. A titre d’illustration de ce développement, le ministère de l’Économie et des Finances a recours à un prestataire pour le fonctionnement d’une cellule externe de signalement relative aux discriminations et aux violences sexuelles et sexistes. Une importante campagne de communication a été menée en interne pour faire connaître ce dispositif. La Direction générale des finances publiques (DGFIP) a également développé une plateforme de signalement interne appelé « Signalfip » mise à disposition des agents. La police nationale ainsi que la gendarmerie nationale disposent également de leur propre plateforme de signalement. En 2024, la plateforme d’écoute « SIGNAL-DISCRI », accessible à l’ensemble des agents de la Police nationale a recensé 190 signalements dont 9 faisant état de discriminations portant sur l’origine. S’agissant de la plateforme de signalement interne de la gendarmerie nationale intitulée « STOP DISCRI » a enregistré quant à elle 296 saisines, dont 20 faisant état de potentielles discriminations. Parallèlement, la plateforme de signalements des usagers de l’IGPN a enregistré 4 856 signalements en 2024. Parmi eux, 81 dénonçaient des propos discriminatoires, dont 29 au cours de contrôles d’identité. Les Services du Premier Ministre ont également déployé cinq dispositifs de signalement permettant de traiter les différentes situations de discrimination : deux cellules internes (Vigisexisme et Vigisouffrance) et trois cellules externes de soutien psychologique (Pros Consulte) ou de conseil juridique (Allodiscrim et Allosexism). Ces dispositifs sont complémentaires et articulés dans le cadre d’un travail de réseau. Allodiscrim, dédiée à la lutte contre les discriminations, a fait l’objet de 13 saisines en 2023.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le développement des plateformes internes à chaque ministère est évidemment de nature à accroître l’accompagnement des victimes au sein du service public.
 
@@ -3585,7 +3458,6 @@ Les associations et organisations syndicales de salariés jouent également un r
 #### L’axe 6 présente ainsi l’ensemble des actions et programmes déployés pour améliorer l’accompagnement des victimes et lutter contre le non-recours.
 
 <!-- p. 147 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 147 -->
 
 ## Programmes concourant à la politique transversale de cet axe
 
@@ -3612,7 +3484,6 @@ Le programme 148 « Fonction publique » porte l’ensemble des crédits d’int
 L’accord sur l’égalité professionnelle entre les femmes et les hommes de 2018 prévoit la mise en place de « dispositifs de signalement, de traitement, et de suivi des violences sexuelles et sexistes auprès de chaque employeur public ». Cette obligation a été élargie notamment à l’ensemble des faits de discriminations. Désormais inscrite dans le code général de la fonction publique (CGFP), elle implique que tous les employeurs doivent mettre en place des dispositifs ayant pour objet de « recueillir les signalements des agents qui s’estiment victimes d’atteintes volontaires à leur intégrité physique, d’un acte de violence, de discrimination, de harcèlement moral ou sexuel, d’agissements sexistes, de menaces ou de tout autre acte d’intimidation et de les orienter vers les autorités compétentes en matière d’accompagnement, de soutien et de protection des victimes et de traitement des faits signalés. Ce dispositif permet également de recueillir les signalements de témoins de tels agissements » (art. L. 135-6 du CGFP). Ces dispositifs ont vocation à recueillir les signalements des agents s’estimant victimes ou témoins d’atteintes volontaires à l’intégrité physique, d’actes de violence, de discrimination, de harcèlement moral ou sexuel, d’agissements sexistes, de menaces ou de tout autre acte d’intimidation. Il doit permettre de les orienter vers les autorités compétentes pour accompagner, soutenir et protéger les victimes et traiter des faits signalés.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P166 – Justice judiciaire
 
@@ -3641,7 +3512,6 @@ En cohérence avec les objectifs du PRADO 2023-2026, et notamment le 1er objecti
 En cohérence avec les objectifs du PRADO 2023-2026, et notamment le 13e objectif opérationnel « Veiller à impliquer tous les acteurs de terrain » de l’axe 5 « Accompagner les victimes », la circulaire du 28 mars 2023, relative à la politique pénale en matière de lutte contre les violences faites aux mineurs, a exposé la nécessité d’assurer, dans le cadre des articles 11, 11-2 et 40-2 du code de procédure pénale, des retours aux partenaires institutionnels sur les suites données aux signalements réalisés par leurs soins. Le 5 septembre 2023, la circulaire relative aux infractions commises en milieu scolaire a quant à elle rappelé l’attention particulière devant être accordée à l’information des autorités académiques sur les suites réservées à ces signalements.
 
 <!-- p. 149 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 149 -->
 
 ### PROGRAMME P310 – Conduite et pilotage de la politique de la justice
 
@@ -3674,7 +3544,6 @@ En complément, il existe déjà le numéro vert d’assistance psychologique qu
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -3711,7 +3580,6 @@ Les associations ont également conduit dans les quartiers de la politique de la
 La diversité, l’inclusion et la lutte contre les discriminations constituent une priorité pour les ministères économiques et financiers (MEF) depuis de nombreuses années. Cet engagement s’est traduit par l’attribution du label Diversité, délivré par l’AFNOR dès 2010 faisant du ministère la première administration d’État à avoir obtenu ce label à l’issue d’une démarche collective faisant intervenir l’ensemble des directions et services du ministère.
 
 <!-- p. 151 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 151 -->
 
 Si le récent renouvellement du label Diversité en mars 2024 souligne la maturité des MEF en la matière, ces derniers ont ainsi franchi une nouvelle étape en structurant leur stratégie et sa mise en œuvre opérationnelle à travers leur premier plan ministériel triennal en faveur de la diversité, de l’inclusion et de la lutte contre les discriminations pour la période 2025-2028. Fruit d’ateliers et groupes de travail réguliers sur plusieurs mois, intégrant notamment les thématiques de lutte contre le racisme, l’antisémitisme et les discriminations liées à l’origine, ce plan concerté a été adopté en mai 2025, mois de la diversité, en instance de dialogue social ministériel.
 
@@ -3736,7 +3604,6 @@ Mise en place et renforcement des dispositifs d’écoute, de signalement et de 
 Au niveau Ministériel Le Secrétariat général pilote un marché national de soutien psychologique notifié le 3 octobre 2024 qui vise à développer la prévention précoce de souffrances au travail par des consultations de psychologues sur prescription du médecin du travail et des interventions sur des collectifs dégradés. Ce dispositif, d’un coût annuel estimatif de 200 000 €, est complété depuis le 1er mars 2025, par un nouveau marché d’écoute psychologique accessible directement à tous les agents des MEF (DGFIP, DGDDI, INSEE, DGCCRF, directions centrales) via une plateforme téléphonique (coût estimatif pour les seules directions de centrale de l’ordre de 10 000 € par an). En ce qui concerne les signalements, plusieurs dispositifs ont été mis en place pour permettre aux agents de signaler les situations de violence ou de discrimination auxquels ils pourraient être confrontés. Tout agent peut ainsi recourir à une procédure interne s’il s’estime victime d’une atteinte volontaire à son intégrité physique, d’un acte de violence, de discrimination, de harcèlement moral, de menaces, de violence sexiste et sexuelle, ou de tout autre acte d’intimidation. Il peut faire un signalement via différents circuits : le supérieur hiérarchique, l’assistant de prévention de son service, en ligne via une fiche de signalement, ou encore auprès de la médecine du travail.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Annexe au projet de loi de finances : Document de politique transversale -->
 
 En complément, une cellule externe de signalement, dédiée aux situations de violence sexiste ou sexuelle et de discrimination, est accessible par téléphone ou en ligne 7/7j 24/24h. Un outil dématérialisé confidentiel permet le suivi des signalements reçus par la cellule, par les référents Diversité. Ce dispositif a fait l’objet d’une large campagne de communication auprès des agents, sur les intranets et par l’affichage dans les locaux.
 
@@ -3761,7 +3628,6 @@ Enfin, la DG trésor a lancé une campagne de communication sur la procédure de
 Ces montants correspondent au budget de fonctionnement de la Délégation à la diversité et à l’égalité professionnelle (DDEP), hors frais de personnel. Ils comprennent aussi le coût des actions en matière d’égalité
 
 <!-- p. 153 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 153 -->
 
 <!-- tableau id=p153-t153 pages=153 -->
 - **Titre** : professionnelle. Ces dépenses budgétaires ne tiennent pas compte des dépenses relatives à la formation (formation initiale des élèves stagiaires et professionnelle et formation continue des agents).
@@ -3796,7 +3662,6 @@ La police nationale a pour mission d’assurer la sécurité des personnes, des 
 Des « référents racisme, antisémitisme et discriminations » ont été désignés au sein des directions départementales de la sécurité publique, 703 policiers correspondants « aide aux victimes » ont été déployés dans l’ensemble du territoire français, dont 167 départementaux et 536 locaux. La police travaille également en étroite collaboration avec la LICRA (convention signée le 20 novembre 2023) et la plateforme PHAROS pour développer des actions de prévention et d’accompagnement des victimes, mais également des campagnes de sensibilisation afin d’informer le grand public sur les dangers des crimes de haines.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P105 – Action de la France en Europe et dans le monde
 
@@ -3823,7 +3688,6 @@ La lutte contre les discriminations liées aux origines est une des priorités d
 La lutte contre les discriminations liées aux origines est aussi une des missions dévolues à la Cellule Tolérance Zéro (CTZ). Celle-ci accueille la parole d’agentes et d’agents se présentant comme victimes de violences sexuelles, de harcèlement moral ou de discriminations. Placée auprès de la Secrétaire générale, son indépendance est garantie. Elle évalue les signalements selon leur degré de gravité. Lorsque les faits sont véritablement susceptibles de caractériser un acte de violence, de discrimination, de harcèlement moral ou sexuel ou un agissement sexiste, les autorités compétentes du ministère sont saisies immédiatement. Des enquêtes administratives sont alors diligentées et lorsque les faits sont effectivement constatés et qualifiés juridiquement, les décisions appropriées sont prises selon leur gravité. Elles peuvent aller jusqu’à la fin de mission des personnes responsables, des procédures disciplinaires voire des signalements au titre de l’article 40 du code de procédure pénale.
 
 <!-- p. 155 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 155 -->
 
 ### PROGRAMME P177 – Hébergement, parcours vers le logement et insertion des personnes vulnérables
 
@@ -3848,7 +3712,6 @@ Le périmètre d’action de la Dihal couvre tous les champs contribuant à la l
 La lutte contre l’antitsiganisme est une priorité au sein de la stratégie française 2020-2030 pour l’égalité, l’inclusion et la participation des Roms en réponse à la recommandation du Conseil de l’Union européenne du 12 mars 2021. Elle a été intégrée à l’initiative de la Dihal au nouveau plan national de lutte contre le racisme, l’antisémitisme et les discriminations liées à l’origine (PRADO), au titre duquel elle est responsable de la mise en œuvre d’un projet mémoriel sur le site de l’ancien camp d’internement de nomades de Montreuil-Bellay dont le porteur est la mairie. Pour ce faire, la Dihal a mis en place un comité financier afin de sensibiliser les périmètres ministériels concernés et accompagner au mieux le projet. Un groupe de travail spécifique a également été mis en place au sein de la Commission nationale consultative des gens du voyage pour assurer la co-construction du projet avec les associations. Elle siège également au sein de son comité de pilotage
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Plus globalement, les actions d’accompagnement social et de lutte contre l’exclusion déployées en faveur des personnes vivant en bidonvilles, dites ou se considérant comme Roms, et des gens du voyage contribuent à la lutte contre l’antitsiganisme.
 

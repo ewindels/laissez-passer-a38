@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -74,7 +73,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: LA POLITIQUE TRANSVERSALE -->
 
 # Sécurité civile
 
@@ -83,7 +81,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## SÉCURITÉ CIVILE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Sécurité civile DPT LA POLITIQUE TRANSVERSALE PLF 2020 -->
 
 ## LISTE DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -101,7 +98,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Sécurité civile DPT 9 -->
 
 # PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE
 
@@ -126,7 +122,6 @@ Un opérateur de l’État (Météo-France) et plusieurs autres ministères appo
 L’établissement public Météo-France (programme 159 « Expertise, information géographique et météorologie ») est au centre du dispositif d’alerte en matière de risques d’origine météorologique. Les services du ministère compétents en matière d’écologie (programme 181 « Prévention des risques », programme 205 « Sécurité et affaires maritimes ») tiennent un rôle central dans la prévention des risques naturels et technologiques. Il en est de même du ministère chargé de la santé — pour les urgences sanitaires (programme 204 « Prévention, sécurité sanitaire et offre de soins ») et du ministère chargé de l’agriculture (programme 149 « Forêt ») pour la lutte précoce contre les feux de forêt.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Sécurité civile DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2020 -->
 
 La mise en place du centre national d’alerte aux tsunamis (CENALT – programme 190 « Recherche dans les domaines de l’énergie, du développement et de la mobilité durable »), opérationnel depuis le 1 er juillet 2012, a été confiée au commissariat à l’énergie atomique et aux énergies alternatives (CEA) en liaison avec le service hydrographique et océanographique de la marine (SHOM) et le centre national de la recherche scientifique (CNRS). Ce centre est chargé de l’observation, du suivi des phénomènes, du recueil des données en temps réel, ainsi que de l’émission d’avis vers les autorités de sécurité civile (COGIC) en cas de tsunamis en Méditerranée et Atlantique nord-est.
 
@@ -147,7 +142,6 @@ Dans cet esprit, la direction générale de la sécurité civile et de la gestio
 Enfin, il incombe à la DGSCGC d’assurer le maintien en condition opérationnelle de la cellule interministérielle de crise (CIC) située au centre de crise Beauvau. En cas de crise d’ampleur interministérielle et lorsque son activation est décidée par le Premier ministre, la DGSCGC assure la montée en puissance du centre de crise jusqu’à son activation complète. Afin d’en garantir son fonctionnement interne et ses interactions avec tous les ministères impliqués, elle en assure aussi la fonction de coordination sous l’autorité du ministre de l’intérieur lors de crises relevant de son champ de compétence ou lorsqu’il est désigné par le Premier ministre pour en assurer la conduite opérationnelle.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Sécurité civile DPT 11 -->
 
 ## RÉCAPITULATION DES AXES, SOUS-AXES ET OBJECTIFS DE PERFORMANCE
 
@@ -176,7 +170,6 @@ OBJECTIF DPT-1169 : Améliorer la sécurité maritime
 OBJECTIF DPT-102 : Optimiser la neutralisation des engins explosifs
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Sécurité civile DPT LA PRÉVENTION DES RISQUES PLF 2020 -->
 
 # AXE 1 : LA PRÉVENTION DES RISQUES
 
@@ -203,7 +196,6 @@ Autre innovation, Météo-France met à disposition des services nationaux de la
 Ce nouveau produit renseigne sur la probabilité de survenue de situations pouvant conduire à une mise en vigilance orange ou rouge, ce qui permet de mieux anticiper les situations à risques.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2020 LA PRÉVENTION DES RISQUES Sécurité civile DPT 13 -->
 
 ## INDICATEUR P159-582-14816
 
@@ -253,7 +245,6 @@ La prévision météorologique repose sur une chaîne complète de moyens techni
 Le caractère prévisible de l’atmosphère fluctue selon la période de l’année, mais également d’une année à l’autre. Cette variabilité naturelle s’exerce jusqu’à des échelles de temps de plusieurs mois et se traduit par des niveaux de performance de la prévision numérique qui, à qualité de modèle constant, peut varier fortement d’une saison à l’autre, voire d’une année à l’autre. À ce titre, plus que la valeur absolue atteinte, c’est la comparaison avec les autres modèles et la tendance d’évolution sur le long terme qui permettent d’apprécier les progrès atteints.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Sécurité civile DPT LA PRÉVENTION DES RISQUES PLF 2020 -->
 
 Au-delà de la variabilité naturelle de ces indicateurs, la tendance de fond est le reflet des travaux de recherche qui nourrissent l’amélioration des modèles numériques et des observations atmosphériques et leur assimilation dans les modèles ; l’augmentation des capacités de calcul numérique disponibles, prévue au cours des prochaines années, permettra par ailleurs d’affiner la résolution des modèles mis en œuvre et donc de soutenir cette amélioration continue de performance sur le long terme avec un impact favorable sur cet indicateur à partir de 2021-2022 (mise en place d’un nouveau système de calcul intensif en 2020). D’ici là, une logique de stabilité est retenue pour les valeurs 2019 et 2020.
 
@@ -298,7 +289,6 @@ Dans le cadre plus général de la surveillance des installations, des visites d
 - au moins une fois par an dans les établissements qui présentent le plus de risques pour les personnes, leur santé et l’environnement ;
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2020 LA PRÉVENTION DES RISQUES Sécurité civile DPT 15 -->
 
 - au moins une fois tous les 3 ans dans les établissements qui présentent des enjeux importants en termes de protection des personnes, de leur santé et de l’environnement, en incluant en particulier tous les établissements soumis à la directive IED relative aux émissions industrielles ; tous les autres établissements autorisés ou enregistrés auront été visités depuis moins de 7 ans ;
 
@@ -331,7 +321,6 @@ L’accent est notamment mis sur la poursuite de l’élaboration des plans de p
 Un programme national de prévention du risque sismique (PNPRS) a, par ailleurs, été engagé fin  2005. Ce programme a pour objectif principal de réduire la vulnérabilité au risque sismique. Concernant le volet spécifique du plan séismes Antilles, une première phase (2007-2013) a concentré son action sur des programmes de renforcement parasismique ou reconstruction du bâti public (bâtiments utiles à la gestion de crise, établissements d’enseignement, hôpitaux, logement social). Dans le prolongement des actions réalisées, une seconde phase de travaux sur ces bâtiments publics est en cours sur la période 2016-2020, dans le cadre des contrats de plan.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Sécurité civile DPT LA PRÉVENTION DES RISQUES PLF 2020 -->
 
 La limitation des risques liés aux inondations fait l’objet de politiques intégrées menées à l’échelle des bassins dans le cadre de la mise en œuvre de la directive inondation et de la stratégie nationale de gestion des risques inondation (SNGRI). Ces politiques visent à la fois à renforcer le contrôle de la sécurité des barrages et des digues sur les principaux ouvrages et à mettre en œuvre des actions de prévention des inondations. Les actions portent sur l’information préventive et l’alerte des populations, la réduction de la vulnérabilité par la mise en œuvre de protections et de ralentissement dynamique des crues. Elles permettent d’améliorer la protection localisée des lieux habités contre les crues. Les instruments en sont les programmes d’actions et de prévention des risques liés aux inondations (PAPI) et les plans grands fleuves (Rhône, Loire, Seine, Garonne). Ces politiques sont complétées par un renforcement du contrôle de la sécurité des barrages et des digues. L’information des populations est effectuée, notamment via la carte vigilance-crues, réalisée deux fois par jour par le réseau constitué d’une vingtaine de services de prévision des crues et du service central d’hydrométéorologie et d’appui à la prévision des inondations (SCHAPI), via les atlas des zones inondables dont la réalisation et la mise en ligne se poursuivent progressivement sur toute la France, et via la surveillance des cours d’eau par les services de prévision des crues réparties sur le territoire.
 
@@ -356,7 +345,6 @@ Il couvre les risques de submersions marines, inondations par ruissellement ou c
 \2. l’amélioration des systèmes de surveillance, de prévision, de vigilance et d’alerte ;
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2020 LA PRÉVENTION DES RISQUES Sécurité civile DPT 17 -->
 
 \3. la fiabilité des ouvrages et des systèmes de protection ;
 
@@ -403,7 +391,6 @@ L’indicateur 10622-2814 : fiabilité de la carte vigilance « crues » (é
 Depuis 2006, le service central d’hydrométéorologie et d’appui à la prévision des inondations (SCHAPI) publie, en coordination avec les 19 services de prévision des crues, la carte nationale de vigilance « crues », disponible sur le site www.vigicrues.gouv.fr. Cette carte, au moins biquotidiennes et les informations associées (bulletin national de synthèse et bulletin de chaque SPC avec éventuellement des prévisions, accès aux niveaux et débits des cours d’eau observés sur les stations de mesure hydrométrique), permettent aux gestionnaires des crises d’inondation (au premier rang desquels les préfets et les maires) d’accéder aux données disponibles les plus utiles sur les tronçons de cours d’eau composant le réseau hydrographique surveillé par l’État (près de 22 000 km aujourd’hui répartis en 280 tronçons), aux abords desquels se situent de l’ordre de 65  % des surfaces des zones inondables totales en métropole et 75 % de la population exposée.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Sécurité civile DPT LA PRÉVENTION DES RISQUES PLF 2020 -->
 
 La pertinence d’un passage en vigilance orange ou rouge est évaluée en considérant les informations notamment météorologiques disponibles au moment du passage en vigilance, les incertitudes et les enjeux. L’analyse est réalisée par épisode et non plus pour chaque tronçon.
 
@@ -446,7 +433,6 @@ Ces inspections peuvent prendre différentes formes :
 - les inspections réactives, menées à la suite d’un incident ou d’un évènement particulièrement significatif.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2020 LA PRÉVENTION DES RISQUES Sécurité civile DPT 19 -->
 
 Pour les installations nucléaires de base (INB), elles peuvent également prendre la forme :
 
@@ -496,7 +482,6 @@ L’indicateur de suivi des délais de signature des décisions de l’ASN recou
 En 2018, l’ASN a conduit 2 853 instructions de nature plus ou moins complexe, dont 91 % ont respecté les délais réglementaires. Parmi l’ensemble des dossiers traités, 2 606 représentent des autorisations nouvelles ou renouvelées, les 247 autres conduisant à des refus ou des annulations d’autorisations en fin de vie. Une part importante de ces demandes est instruite en vertu du code de la santé publique (91 %) et concerne le nucléaire de proximité, médical ou industriel. Le nombre de dossiers concernant le nucléaire de proximité industriel représente un peu plus de trois quarts des instructions en 2018.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Sécurité civile DPT LA PRÉVENTION DES RISQUES PLF 2020 -->
 
 La cible de cet indicateur a été diminuée en 2012 à la suite de l’accident de Fukushima du 11 mars 2011 pour prendre en compte les demandes de modifications à venir concernant les Installations Nucléaires de Base (INB) rendues nécessaires par les enseignements de cet accident nucléaire.
 
@@ -525,7 +510,6 @@ Par ailleurs, des modifications réglementaires sont en cours pour transcrire en
 Plusieurs activités vont être amenées à changer de régime et l’impact sur les délais de référence (maintien ou raccourcissement) n’est pas encore connu. Il est vraisemblable que la modification du classement simplifiera le traitement des dossiers permettant d’envisager une modification de la cible à terme. Dans ce contexte, la prévision a été réactualisée à 91 % pour 2019. Elle est revue à la hausse à partir de 2020 (92 %).
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2020 LA GESTION DES RISQUES ET DES CRISES DE SÉCURITÉ CIVILE Sécurité civile DPT 21 -->
 
 # AXE 2 : LA GESTION DES RISQUES ET DES CRISES DE SÉCURITÉ CIVILE
 
@@ -576,7 +560,6 @@ Précisions méthodologiques
 Source des données  : Préfectures/SDAT
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Sécurité civile DPT LA GESTION DES RISQUES ET DES CRISES DE SÉCURITÉ CIVILE PLF 2020 -->
 
 Mode de calcul :
 
@@ -633,7 +616,6 @@ En 2020, l’indicateur a changé de périmètre afin d’être représentatif d
 La valeur cible 2020 est fixée à 96 % pour prendre en compte l’objectif de qualité des visites et les imprévus liés aux crises qui peuvent retarder les commissions de sécurité, ainsi que les difficultés liées au recrutement des pompiers ou autres spécialistes préventionnistes. La direction générale de la sécurité civile et de la gestion des crises (DGSCGC) poursuit son effort de rehaussement de l’attractivité de ce métier en visant à organiser un véritable processus qualifiant.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2020 LA GESTION DES RISQUES ET DES CRISES DE SÉCURITÉ CIVILE Sécurité civile DPT 23 -->
 
 ## OBJECTIF DPT-101
 
@@ -689,7 +671,6 @@ Nombre d’hectares brûlés en fonction de l’intensité de l’aléa climatiq
 La campagne « saison feux » a commencé le 28 juin 2019. Cela ne permet pas une actualisation de la prévision 2019.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Sécurité civile DPT LA GESTION DES RISQUES ET DES CRISES DE SÉCURITÉ CIVILE PLF 2020 -->
 
 ## OBJECTIF DPT-1169
 
@@ -740,7 +721,6 @@ L’objectif 11332 porte sur l’action 12 relative à la neutralisation des e
 - la recherche, l’identification, la collecte et la destruction des munitions explosives et chimiques historiques issues des deux conflits mondiaux. À cet effet, le centre de coordination sur les chargements chimiques (C4) est dédié au stockage des munitions chimiques collectées en vue de leur démantèlement ;
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2020 LA GESTION DES RISQUES ET DES CRISES DE SÉCURITÉ CIVILE Sécurité civile DPT 25 -->
 
 - dans le cadre de la lutte contre le terrorisme, le GID intervient pour neutraliser les objets suspects et les engins explosifs improvisés, participe à la sécurisation des voyages officiels et des grands rassemblements et dispense des actions de sensibilisation aux services spécialisés du ministère de l’intérieur et des douanes.
 
@@ -808,7 +788,6 @@ Nombre d’interventions des équipes prépositionnées dans les délais
 Nombre total d’interventions des équipes prépositionnées
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Sécurité civile DPT LA GESTION DES RISQUES ET DES CRISES DE SÉCURITÉ CIVILE PLF 2020 -->
 
 Second sous-indicateur : Interventions sur objets suspects dans les délais des équipes non prépositionnées :
 
@@ -823,7 +802,6 @@ Nombre total d’interventions des équipes non prépositionnées
 La moitié des interventions sur objets suspects a lieu en dehors des heures d’ouverture des centres de déminage, allongeant le délai d’intervention sur site, de la durée nécessaire aux équipes pour rejoindre leur point de départ. Pour les équipes prépositionnées (aéroports parisiens), une vingtaine d’interventions a dépassé les 15 minutes de délai au 1er semestre 2019. Les travaux de restructuration des aérogares à Orly, les difficultés de circulation en l’absence d’accès privilégié et les pics d’affluence dans les aérogares expliquent la moins bonne performance à ce stade de l’année.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Sécurité civile DPT 27 -->
 
 # PRÉSENTATION DES CRÉDITS PAR PROGRAMME
 
@@ -860,7 +838,6 @@ La moitié des interventions sur objets suspects a lieu en dehors des heures d�
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Sécurité civile DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 ## PRÉSENTATION DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -893,7 +870,6 @@ Parmi les cinq actions du programme, l’action 1 « Coordination de la sécur
 L’action 1 est maintenue sur le programme 354. En revanche, à compter de 2020, les moyens de fonctionnement courant (à l’exception des dépenses immobilières) sont isolés au sein de l’action 5 du programme.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Sécurité civile DPT 29 -->
 
 Selon les échelons territoriaux, la sécurité civile relève de la responsabilité :
 
@@ -928,7 +904,6 @@ Les EMIZ : les décrets du 4 mars 2010 relatifs au renforcement du niveau zonal
 La composition de l’EMIZ a vocation à être interministérielle (article 16 du décret n° 2010-224 du 4 mars 2010), même si elle est aujourd’hui essentiellement issue du ministère de l’intérieur.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Sécurité civile DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 Au sein de l’EMIZ, un centre opérationnel zonal assure de manière permanente une veille de l’activité des départements et assure la liaison avec le niveau central, en l’occurrence le centre opérationnel de gestion interministérielle des crises (COGIC).
 
@@ -958,7 +933,6 @@ Le programme 149 qui s’intitule « Compétitivité et durabilité de l’agr
 En fonction des risques inhérents à la vulnérabilité de certains territoires, la politique forestière, définie par le ministère chargé de la Forêt (ministère de l’agriculture et l’alimentation – MAA), complète la politique de sécurité civile et représente une composante essentielle de la protection durable des territoires contre les risques liés à la neige, à l’eau, à la stabilisation des dunes domaniales et au couvert végétal (notamment feux de forêt).
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Sécurité civile DPT 31 -->
 
 ## ACTIONS SUR LESQUELLES LES CREDITS SONT IMPUTÉS
 
@@ -991,7 +965,6 @@ La directrice générale de la performance économique et environnementale des e
 Les dépenses relatives aux actions d’acquisitions des forêts par l’État ou les collectivités territoriales et de classement en forêt de protection et lutte phytosanitaire, viennent compléter la contribution du programme 149 à cette politique transversale.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Sécurité civile DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 ## SERVICES ET OPERATEURS PARTICIPANT A LA MISE EN ŒUVRE DU PROGRAMME
 
@@ -1022,7 +995,6 @@ L’action 1 « Sécurité et sûreté maritimes » du programme comprend à
 L’action 4 « Action interministérielle de la mer » finance la préparation à la lutte contre les pollutions marines majeures au travers du dispositif ORSEC/POLMAR-TERRE. Le dispositif ORSEC permet l’organisation de la réponse de sécurité civile. Il s’agit d’un programme d’organisation des secours à l’échelle départementale, en cas de catastrophe, qui permet une mise en œuvre rapide et efficace de tous les moyens nécessaires sous l’autorité du préfet de département, ou du préfet de zone en cas d’incident dépassant le cadre départemental. Le dispositif ORSEC/POLMAR-TERRE est une disposition spécifique au dispositif ORSEC pour faire face précisément aux pollutions par hydrocarbure au niveau du littoral. Ainsi, les centres de stockage POLMAR sont à la disposition des préfets de zone de défense, en cas de pollution menaçant ou atteignant le littoral. La direction des affaires maritimes (DAM) anime le réseau national POLMAR terre. Par ailleurs, elle gère et programme l’acquisition d’un stock de linéaire de barrages flottants et d’autres matériels spécialisés (pompes, récupérateurs…), qu’elle répartit dans ses centres de stockage POLMAR. Concernant la préparation des personnels, la direction des affaires maritimes veille à l’organisation d’exercices et de formations par les directions départementales des territoires et de la mer (DDTM) dans les communes littorales, et en assure le financement. Les centres de stockage sont placés sous l’autorité des directions interrégionales de la mer (DIRM) et, outre-mer, des directions de la mer (DM). Le dispositif POLMAR-TERRE est mis en œuvre au sein des DDTM et des DM (directions de la mer, pour les outremers) par les correspondants départementaux au sein des services chargés de POLMAR-TERRE, appuyés par ceux chargés de la gestion de crises, principalement. Le dispositif associe également l’expertise technique du Centre de documentation, de recherche et d’expérimentation sur les pollutions accidentelles des eaux (CEDRE) et du Centre d’études et d’expertise sur les risques, l’environnement, la mobilité et l’aménagement (CEREMA).
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Sécurité civile DPT 33 -->
 
 <!-- tableau id=p033-t329 pages=33 -->
 - **Titre** : P181 PRÉVENTION DES RISQUES
@@ -1054,7 +1026,6 @@ Le programme 181 « Prévention des risques » élabore et met en œuvre les p
 Le programme porte en outre, depuis 2018, le financement de l’Agence de l’Environnement et de la Maîtrise de l’Énergie (ADEME). Ce portage budgétaire remplace les modalités précédentes de financement de l’agence par fiscalité affectée. L’ADEME est en effet un acteur majeur pour la mise en œuvre de la transition écologique et solidaire, avec des interventions importantes pour soutenir :
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Sécurité civile DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 - les économies d’énergie et le développement des énergies renouvelables, notamment par l’intermédiaire du fonds chaleur ;
 
@@ -1093,7 +1064,6 @@ Elle vise la mise en œuvre en particulier :
 - de la préparation du 4e plan national Santé Environnement pour la période 2020-2024 « mon environnement, ma santé » ;
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Sécurité civile DPT 35 -->
 
 - d’actions de prévention et de réduction du bruit (cartographies, plans de prévention du bruit dans l’environnement, résorption des points noirs…), des nuisances lumineuses et de l’exposition aux ondes électromagnétiques ;
 
@@ -1122,7 +1092,6 @@ La politique de prévention des risques naturels et hydrauliques vise à prépar
 Cette politique s’articule autour de plusieurs leviers d’actions complémentaires :
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Sécurité civile DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 - améliorer la connaissance des risques et des enjeux sur le territoire français par des études confiées à des organismes publics ou privés ;
 
@@ -1155,7 +1124,6 @@ Outre-mer, la création d’une délégation interministérielle aux risques maj
 Enfin, l’importance d’une sensibilisation et d’une information adéquate est avérée afin que chaque acteur adopte le bon comportement en cas d’évènements majeurs. Les actions pour le développement de la culture du risque se poursuivent donc. Elles reposent sur la connaissance de l’aléa réalisée par l’État [dossier départemental des risques majeurs, plateforme Géorisques sur internet, information acquéreur-locataire], le relais effectué par les maires pour informer et sensibiliser la population et les actions de communication de l’État et des collectivités. L’État réalise depuis 2016 une campagne spécifique d’information sur les crues cévenoles, particulièrement dangereuses pour les vies humaines, et depuis 2018, une campagne d’information spécifique pour la prévention des incendies de forêt.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Sécurité civile DPT 37 -->
 
 <!-- tableau id=p037-t172 pages=37 -->
 - **Titre** : P204 PRÉVENTION, SÉCURITÉ SANITAIRE ET OFFRE DE SOINS
@@ -1190,7 +1158,6 @@ Au sein de la direction générale de la santé, le Centre opérationnel de rég
 La préparation de la réponse aux situations sanitaires exceptionnelles s’inscrit pleinement dans les objectifs fixés par le livre blanc sur la défense et la sécurité nationale. Il s’agit, dans les cas de menaces graves (catastrophe naturelle, accident technologique de grande ampleur, attentat massif, pandémie, etc.), pour l’État et l’ensemble des pouvoirs publics d’organiser la gestion de la crise et de mettre en œuvre les moyens pour secourir les victimes ou diminuer les risques pour la population. Dans ce cadre, la direction générale de la santé participe, en lien avec l’ensemble des directions du ministère chargé de la santé et des agences de sécurité sanitaire, à l’élaboration et à l’actualisation de plans ou guides ayant pour finalité de faciliter la mise en œuvre la plus rapide possible des organisations et des actions pertinentes en réponse à une situation sanitaire d’urgence ou d’exception. Ils consistent, pour chaque situation déjà identifiée, en des documents détaillant notamment les procédures à respecter, les actions appropriées à mettre en œuvre et les acteurs responsables. Sont incluses dans ces documents la participation à des exercices, ainsi que l’élaboration et l’exploitation des retours d’expérience. Ces plans ou guides sont mis en œuvre au niveau local par les préfets et les agences régionales de santé.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Sécurité civile DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 ## L’Agence nationale de santé publique (ANSP)
 
@@ -1225,7 +1192,6 @@ Les dépenses exécutées ou programmées sur l’action 16 du programme 204 o
 - l’activation, sur décision ministérielle, de plusieurs numéros verts gérés par la plateforme de réponse aux alertes sanitaires d’ampleur nationale ;
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Sécurité civile DPT 39 -->
 
 - la préparation des crises sanitaires via le fonctionnement de la cellule d’intervention biologique d’urgence (CIBU).
 
@@ -1257,7 +1223,6 @@ Le CENALT (Centre national d’alerte aux tsunamis) est opérationnel depuis le 
 Les investissements et crédits nécessaires à la création et à la mise en fonctionnement du CENALT ont été financés à 100 % par l’État, dans le cadre d’une convention regroupant le ministère de l’écologie, le ministère de l’intérieur, le
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Sécurité civile DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 CEA, le SHOM et le CNRS en engageant la participation de l’État sur la période 2009-2013 (montant de 14 M€ environ pris en charge à 100 % à parité par les deux ministères).
 
@@ -1295,7 +1260,6 @@ Ces opérateurs, placés sous la tutelle de la direction de la recherche et de l
 - appui apporté à de nombreuses politiques publiques, nationales et locales, dans une logique de développement durable du territoire et d’adaptation au changement climatique, ainsi que de promotion de modes durables de gestion des territoires ;
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Sécurité civile DPT 41 -->
 
 - développement de l’expertise, de la connaissance, de méthodologies et de modèles d’analyse et de prévision au bénéfice des décideurs politiques et économiques de tout niveau, ainsi que des particuliers ;
 
@@ -1338,7 +1302,6 @@ Cette action couvre différentes activités, décrites ci-après, selon la logiq
 - l’observation vise à surveiller l’atmosphère, l’océan superficiel et le manteau neigeux. Elle nécessite la gestion et la maintenance du réseau d’observation météorologique national. Cette activité comprend la définition, l’acquisition, la mise en place et la maintenance des outils dédiés à l’observation (radars, stations sol, radiosondages), ainsi que la mise en œuvre de l’ensemble de ces outils et leur exploitation opérationnelle. En complément de ces moyens propres à l’établissement, les données des autres services météorologiques sont utilisées dans le cadre de la coopération existant entre ceux-ci au sein de l’Organisation Mondiale de la Météorologie (OMM) dépendant de l’Organisation des Nations unies (ONU). Sont également utilisées les données issues des satellites de météorologie, notamment celles des satellites de l’organisation européenne des satellites de météorologie (EUMETSAT). Il convient de noter à ce niveau les différents projets de modernisation des réseaux d’observation engagés par l’établissement dans le cadre du COP 2017-2021. L’objectif est de pouvoir améliorer les capacités de caractérisation et de suivi des phénomènes météorologiques ;
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Sécurité civile DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 - la prévision des évolutions de l’atmosphère, de l’océan superficiel et du manteau neigeux et si nécessaire l’avertissement (vigilance) des autorités en charge de la sécurité (sécurité civile, transports, prévention des risques naturels majeurs, défense nationale, sécurité nucléaire, santé) et du grand public sur les risques liés aux situations météorologiques dangereuses. Cette activité comprend l’ensemble des travaux de modélisation de l’atmosphère et de ses évolutions ainsi que l’exploitation des modèles, le travail des prévisionnistes et enfin, l’acquisition et la mise en place des outils qui lui sont nécessaires. Elle inclut des prévisions spécialisées, notamment pour le risque d’avalanches, les indices météorologiques de feu de forêt, le transport et la dispersion des pollutions accidentelles. L’activité repose sur un système d’information complet centré sur un supercalculateur et les moyens de stockage associés (le renouvellement de l’ensemble de ces moyens de calcul intensif doit être effectué à l’horizon 2020), une chaîne de production complexe et des compétences « métiers » très spécialisées ;
 
@@ -1365,7 +1328,6 @@ La sous-action 13.2 porte sur la recherche dans le domaine météo climatique. 
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Sécurité civile DPT 43 -->
 
 Le directeur général de la sécurité civile et de la gestion des crises (DGSCGC), sous l’autorité du ministre de l’intérieur est investi d’une double responsabilité à l’égard des risques majeurs et des secours :
 
@@ -1402,7 +1364,6 @@ L’action est structurée en cinq sous-actions représentatives des différente
 La sous-action 1 « Préparation et Intervention des moyens nationaux aériens – Avions » recouvre le périmètre des avions de la base de sécurité civile (12 bombardiers d’eau amphibies Canadair CL415, 11 bombardiers d’eau ravitaillés au sol dont 7 Tracker et 3 avions polyvalents bombardiers d’eau Dash 8 Q 400, et 3 avions d’investigation, de coordination et de liaison Beechcraft King 200). La stratégie consiste à disposer de moyens nationaux pour assurer la détection en vol la plus précoce possible des feux de forêt et de permettre ainsi de les attaquer rapidement avec des moyens adaptés. Cette stratégie s’est révélée efficace. Elle exige cependant une grande réactivité des moyens aériens. Il est donc impératif de disposer de ces moyens dans les meilleurs délais possibles. Les moyens aériens nationaux de lutte contre les feux de forêt sont mis à la disposition des préfets de zone de défense et de sécurité, pour emploi. La direction générale de la sécurité civile et de la gestion des crises (DGSCGC) pourvoit au maintien en condition opérationnelle des équipages et des aéronefs.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Sécurité civile DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 La sous-action 2 « Préparation et Intervention des moyens nationaux terrestres » recouvre l’ensemble du spectre des missions des formations militaires de la sécurité civile (ForMiSC).
 
@@ -1423,7 +1384,6 @@ La sous-action n° 4 « Préparation et intervention des moyens nationaux du 
 La sous-action 5 « Préparation et Intervention des moyens nationaux de soutien » regroupe l’ensemble des personnels et des moyens mis en œuvre, en intervention, par les établissements de soutien opérationnel et logistique. Cette composante essentielle de l’intervention opérationnelle permet ainsi, en sus des autres moyens nationaux d’apporter une réponse adaptée lors du déroulement de crises, tout en maximisant le recours aux synergies internes aux moyens nationaux. Cette sous-action porte notamment les dépenses relatives à l’immobilier et la réserve nationale.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Sécurité civile DPT 45 -->
 
 L’action n° 13 « Soutien aux acteurs de la sécurité civile » correspond aux activités de coordination et  de formation des autres acteurs de sécurité civile (services départementaux d’incendie et de secours — SDIS — et associations de sécurité civile).
 

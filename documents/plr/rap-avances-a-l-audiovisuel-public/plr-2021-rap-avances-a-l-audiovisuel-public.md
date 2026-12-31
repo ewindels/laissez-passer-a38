@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -164,7 +163,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Avances à l'audiovisuel public
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Avances à l'audiovisuel public Mission Présentation du compte PLR 2021 -->
 
 ## Présentation du compte
 
@@ -191,7 +189,6 @@ La mission que constitue le volet « dépenses » du présent compte de concours
 - le programme 847 : « TV5 Monde » retrace les crédits alloués à la société TV5 Monde.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Avances à l'audiovisuel public Mission 9 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -231,7 +228,6 @@ La mission que constitue le volet « dépenses » du présent compte de concours
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Avances à l'audiovisuel public Mission Équilibre du compte et recettes PLR 2021 -->
 
 ## Équilibre du compte et recettes
 
@@ -259,7 +255,6 @@ La mission que constitue le volet « dépenses » du présent compte de concours
 (+: excédent ; - : charge)
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2021 Équilibre du compte et recettes Avances à l'audiovisuel public Mission 11 -->
 
 ##### RECETTES CONSTATÉES ET JUSTIFICATION DES ÉCARTS
 
@@ -271,7 +266,6 @@ La mission que constitue le volet « dépenses » du présent compte de concours
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Avances à l'audiovisuel public Mission Récapitulation des crédits et des emplois PLR 2021 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -319,7 +313,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2021 Récapitulation des crédits et des emplois Avances à l'audiovisuel public Mission 13 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -353,7 +346,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Avances à l'audiovisuel public Mission Récapitulation des crédits et des emplois PLR 2021 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -397,7 +389,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 841 : France Télévisions
 
 <!-- p. 16 -->
-<!-- entete-page: 16 France Télévisions Programme n° 841 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -436,7 +427,6 @@ L’année 2021 a été l’occasion de structurer et approfondir l’action du 
 - à destination des populations les plus touchées par la crise, le lancement, lors de la rentrée 2021, de Lumni Etudiant, plateforme qui vise à accompagner les lycéens et jeunes étudiants.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2021 Bilan stratégique France Télévisions Programme n° 841 17 -->
 
 - L’information
 
@@ -471,7 +461,6 @@ Le numérique est l’un des piliers de la transformation de l’entreprise, qui
 Dans ce contexte d’ambitions réaffirmées dans un cadre économique très contraint, mais qui profite de la reprise d’une conjoncture plus favorable qu’en 2020, le résultat d’exploitation de France Télévisions (avant transformation et Salto) est, pour la sixième année consécutive, à l’équilibre et même positif à 9,5 M€.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 France Télévisions Programme n° 841 Bilan stratégique PLR 2021 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -494,7 +483,6 @@ Dans ce contexte d’ambitions réaffirmées dans un cadre économique très con
 ##### INDICATEUR 3.3 : Résultat net
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance France Télévisions Programme n° 841 19 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -548,7 +536,6 @@ Pour la qualité de l’information, les chiffres sont issus d’une étude annu
 Le chiffre annuel correspond à la moyenne des moyennes des différentes offres d’information testées (Journaux télévisées, Chaînes d’information en continu, Sites et applications d’information, Magazines d’information).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 France Télévisions Programme n° 841 Objectifs et indicateurs de performance PLR 2021 -->
 
 Source des données  : Harris et IFOP.
 
@@ -608,7 +595,6 @@ L’année 2021 s’inscrit dans un contexte de baisse de la contribution à l�
 L’augmentation significative des recettes publicitaires et commerciales et la dotation complémentaire de l’État (22,5  M€ en 2021 au titre du plan de relance) ainsi que les économies réalisées ont permis de financer les impacts négatifs de la crise sanitaire et le renforcement du budget de programmes (notamment dans le cadre de la réorganisation de l’offre de contenus avec la prolongation de France 4 et la diffusion de Culturebox), tout en maintenant les engagements en faveur de la création audiovisuelle et cinématographique aux niveaux prévus au budget.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance France Télévisions Programme n° 841 21 -->
 
 Les dépenses de programmes représentent, cette année encore, le poste essentiel des charges opérationnelles de l’entreprise, en ligne avec les priorités stratégiques de France Télévisions, soit 81,6%, en augmentation de 1,3 point par rapport à 2020 et au niveau de 2019 (81,4%). La hausse constatée entre 2020 et 2021 s’explique par l’effet conjugué :
 
@@ -639,7 +625,6 @@ Les fictions conçues pour une diffusion en ligne (comme Skam, Stalk ou Mental),
 Dans un contexte de multiplication des offres d’information, et notamment face à la montée en puissance des réseaux sociaux qui constituent d’ores et déjà l’une des premières sources d’information pour les nouvelles générations, l’information de service public se doit d’être une référence indiscutable de sérieux, de compétence et d’impartialité. La demande d’une information certifiée, indépendante et de qualité est apparue comme une priorité du public lors de la consultation citoyenne conduite par France Télévisions et Radio France fin 2018 et confirmée avec la nouvelle consultation menée en 2020 avec Radio France, France Médias Monde et l’INA.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 France Télévisions Programme n° 841 Objectifs et indicateurs de performance PLR 2021 -->
 
 Afin d’améliorer la perception de son offre d’information, France Télévisions continue de renforcer ses initiatives pour lutter contre les infox, offrir une large couverture des grands évènements de l’actualité nationale, européenne et internationale et consolider la place de franceinfo comme premier media global d’information en France.
 
@@ -693,7 +678,6 @@ Indicateur de suivi 2-1-1 : Audience 4 écrans
 Unité 2017 2018 2019 2020 2021 Prévision 2021 2021 Cible
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance France Télévisions Programme n° 841 23 -->
 
 <!-- tableau id=p023-t119 pages=23 -->
 |  |  | Réalisation | Réalisation | Réalisation | Réalisation | PAP 2021 | Réalisation |  |
@@ -749,7 +733,6 @@ Dans ce contexte de surconsommation TV :
 - sa couverture hebdomadaire est de 81% en moyenne quel que soit l’écran, soit près de 50 millions de personnes, un niveau stable comparé à 2020, permettant à France Télévisions de rester le premier média des
 
 <!-- p. 24 -->
-<!-- entete-page: 24 France Télévisions Programme n° 841 Objectifs et indicateurs de performance PLR 2021 -->
 
 Français. Cet indicateur de couverture hebdomadaire 4 écrans (télévision, ordinateur, mobile et tablette) est désormais l’indicateur de référence pour mesurer la puissance de France Télévisions. Ce reach hebdomadaire s’élève à 54% chez les 414 ans, à 65% chez les 15-24 ans, à 83% chez les actifs et à 97% chez les jeunes retraités.
 
@@ -790,7 +773,6 @@ En lien avec la transformation des usages numériques, le trafic mobile de Franc
 [3] Source : Médiamétrie – Mesure Internet Global (janvier-novembre 2021)
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance France Télévisions Programme n° 841 25 -->
 
 #### OBJECTIF 3 – Assurer la maîtrise de l'emploi et de la masse salariale et optimiser la gestion
 
@@ -845,7 +827,6 @@ Mode de calcu l : Somme des résultats d’exploitation de France Télévisions 
 Source des données : France Télévisions
 
 <!-- p. 26 -->
-<!-- entete-page: 26 France Télévisions Programme n° 841 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### INDICATEUR
 
@@ -880,7 +861,6 @@ La masse salariale 2021 (hors indemnités de départ en retraite et de licenciem
 ##### Ressources propres
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance France Télévisions Programme n° 841 27 -->
 
 Les ressources propres s’établissent à 460,9 M€, en hausse significative de 64,4 M€ par rapport à 2020 ; hausse due à l’augmentation des recettes publicitaires, liée à une conjoncture plus favorable mais aussi à la stratégie commerciale de la régie, à la bonne tenue des audiences du groupe et à la très bonne performance des événements sportifs diffusés en 2021.
 
@@ -901,7 +881,6 @@ L'augmentation significative des recettes publicitaires et commerciales et la do
 Dans ce contexte, France Télévisions a préservé une exploitation équilibrée pour la sixième année consécutive. Le résultat d’exploitation avant éléments non récurrents s’établit à +9,5 M€. Le résultat net s’élève à -11,8 millions d’euros en 2021 et tient compte des impacts de la transformation de l’entreprise et de sa stratégie de développement (coûts de formation aux nouveaux métiers pour 2,5 millions d’euros, quote part de perte de la plateforme numérique Salto pour 27,8 millions d’euros) ainsi que d’un résultat exceptionnel lié notamment à un ajustement de la provision du plan de départs à hauteur de 8,7 millions d’euros.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 France Télévisions Programme n° 841 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -934,7 +913,6 @@ Dans ce contexte, France Télévisions a préservé une exploitation équilibré
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales France Télévisions Programme n° 841 29 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -974,7 +952,6 @@ Dans ce contexte, France Télévisions a préservé une exploitation équilibré
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 France Télévisions Programme n° 841 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1004,7 +981,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 Il est à noter que les six entités de l'audiovisuel public sont exonérées du paiement de la taxe sur les salaires du fait de l'assujettissement de la contribution à l'audiovisuel public à la taxe sur la valeur ajoutée (taux réduit de 2,1%). Le montant de cette taxe serait d'environ 94 M€ pour l'ensemble du secteur (estimation réalisée sur la base des rémunérations brutes versées en 2020).
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2021 Justification au premier euro France Télévisions Programme n° 841 31 -->
 
 ## Justification au premier euro
 
@@ -1043,7 +1019,6 @@ En parallèle du processus budgétaire 2021, la révision du Contrat d’objecti
 - de la recherche systématique d’économies, de gains de productivité et de synergies dans la gestion de l’entreprise, favorisée par sa transformation entamée depuis plusieurs années, et qui se traduisent aussi bien dans la trajectoire des effectifs que dans les économies réalisées dans l’ensemble des directions, au travers de la baisse de la masse salariale et des dépenses de fonctionnement,
 
 <!-- p. 32 -->
-<!-- entete-page: 32 France Télévisions Programme n° 841 Justification au premier euro PLR 2021 -->
 
 - du maintien d’une priorité donnée à l’offre et aux missions de service public, dans un cadre qui a nécessité des arbitrages stratégiques sur tous les grands genres de programmes.
 
@@ -1080,7 +1055,6 @@ Plus précisément, le chiffre d’affaires diffusion (2 793,8 M€) est légè
 - la contribution à l’audiovisuel public (2 371,7 M€) est en ligne avec le budget (+0,5 M€) et en baisse de 59,6 M€ HT par rapport à 2020. Le plan de relance de 45 M€ a été étalé sur deux ans afin de faire face aux charges liées à la crise sanitaire constatées en 2021 et se poursuivant en 2022 ;
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2021 Justification au premier euro France Télévisions Programme n° 841 33 -->
 
 - les recettes de publicité et parrainage du groupe France Télévisions s’établissent à 380,9 M€, en hausse de 21,7 M€ par rapport au budget à la fois sur les recettes diffuseur (+18,4 M€) et sur les recettes internet (+3,4 M€). Cette hausse est liée à la stratégie commerciale de la régie, à la bonne tenue des audiences du groupe et à la très bonne performance des événements sportifs (Jeux Olympiques, Tour de France, Roland-Garros).
 
@@ -1111,7 +1085,6 @@ Les coûts supports (331,7 M€) affichent une hausse de 11,1 M€ par rapport
 - Les coûts techniques de diffusion (73,1 M€) sont en dépassement de 1,4 M€ par rapport au budget du fait du maintien du canal 14 (France 4) et des coûts de mise en œuvre temporaire de la distribution de Culturebox sur le canal 19 au premier semestre. Ces dépassements sont en partie compensés par des économies obtenues par la renégociation de contrats de diffusion historiques.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 France Télévisions Programme n° 841 Justification au premier euro PLR 2021 -->
 
 Les autres dépenses (137,8 M€) affichent un retrait de 7,8 M€ par rapport au budget :
 
@@ -1158,7 +1131,6 @@ La masse salariale 2021 est quasi conforme au budget à 876,1 M€ (contre 876,
 La trésorerie du groupe (175,8 M€) augmente de 8,7 M€ sur 12 mois contre une diminution de 69,4 M€ prévue au budget. L’écart de 78 M€ s’explique essentiellement par des coûts de transformation inférieurs au budget ainsi que par une évolution favorable du besoin en fonds de roulement et du stock de programmes en diminution sur l’exercice.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2021 Justification au premier euro France Télévisions Programme n° 841 35 -->
 
 ##### Compte de résultat métier de France Télévisions
 
@@ -1173,7 +1145,6 @@ La trésorerie du groupe (175,8 M€) augmente de 8,7 M€ sur 12 mois contre 
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 France Télévisions Programme n° 841 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p036-t164 pages=36 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1207,7 +1178,6 @@ La trésorerie du groupe (175,8 M€) augmente de 8,7 M€ sur 12 mois contre 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 +reports 2020 +mouvements réglementaires +FdC +AdP +fongibilité asymétrique +LFR
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2021 Justification au premier euro France Télévisions Programme n° 841 37 -->
 
 ### Justification par action
 
@@ -1237,7 +1207,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 # PROGRAMME 842 : ARTE France
 
 <!-- p. 40 -->
-<!-- entete-page: 40 ARTE France Programme n° 842 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1272,7 +1241,6 @@ En 2021, les résultats atteints par la société confirment la réussite de sa 
 La dotation publique allouée à ARTE France en 2021 s’élève à 278,3 M€ HT : au versement des ressources de contribution à l’audiovisuel public à hauteur de 273,3 M€ HT, montant conforme à la loi de finances votée pour 2021, est venue s’ajouter une dotation exceptionnelle de 5 M€ issue des crédits budgétaires affectés au plan de relance dans le contexte de crise sanitaire. L’ensemble de la ressource publique, associée à la bonne maîtrise des charges, a permis à ARTE France de maintenir son niveau d’investissements directs dans les programmes à 151,3  M€ et de dégager un bénéfice comptable de 0,78 M€.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2021 Bilan stratégique Programme n° 842 ARTE France 41 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -1291,7 +1259,6 @@ La dotation publique allouée à ARTE France en 2021 s’élève à 278,3 M€ 
 ##### INDICATEUR 3.1 : Maîtrise des charges
 
 <!-- p. 42 -->
-<!-- entete-page: 42 ARTE France Programme n° 842 Objectifs et indicateurs de performance PLR 2021 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1344,7 +1311,6 @@ Total des productions européennes hors acquisitions et productions non europée
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Programme n° 842 ARTE France 43 -->
 
 Commentaires techniques
 
@@ -1369,7 +1335,6 @@ La stratégie d’investissements dans les programmes a également pour objectif
 ARTE France préserve en 2021, grâce au soutien de l’État, la trajectoire des investissements dans les programmes. L’excellence éditoriale d’ARTE, rappelée dans le COM 2020-2022, donne la priorité aux investissements directs dans les programmes, notamment en faveur de la production d’œuvres européennes inédites (cinéma, fiction, documentaire et spectacle). ARTE diffuse très majoritairement des œuvres audiovisuelles et des films produits en Europe.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 ARTE France Programme n° 842 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### OBJECTIF 2 – Diffuser cette offre de programmes au public le plus large, sur tous les supports, partout en Europe
 
@@ -1408,7 +1373,6 @@ S’agissant de l’audience numérique, la chaîne enregistre 153 millions de v
 L’intérêt du public pour des programmes culturels de qualité s’est accentué en 2021 et les bons résultats d’audience (antenne/linéaire et numérique/non linéaire) confortent la pertinence des choix éditoriaux mis en œuvre par la société.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Programme n° 842 ARTE France 45 -->
 
 #### OBJECTIF 3 – Assurer la maîtrise de la masse salariale et optimiser la gestion
 
@@ -1456,7 +1420,6 @@ Les frais généraux 2021 (6,0 M€) sont en augmentation de 0,7 M€ par rapp
 Les charges de personnel d’ARTE France s’établissent à 22,6 M€ en 2021, niveau légèrement supérieur à celui de 2020 (+0,3 M€), mais inférieur au montant convenu dans le cadre du COM 2020-2022. Cette variation de la masse salariale correspond à une légère hausse des effectifs permanents comparativement à l’exercice 2020 (238,8 ETP contre 234,8) et s’explique par un effet de rattrapage des retards de recrutement initialement prévus sur 2020, mais reportés du fait de la crise sanitaire.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 ARTE France Programme n° 842 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ## Présentation des crédits
 
@@ -1489,7 +1452,6 @@ Les charges de personnel d’ARTE France s’établissent à 22,6 M€ en 2021,
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Programme n° 842 ARTE France 47 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1529,7 +1491,6 @@ Les charges de personnel d’ARTE France s’établissent à 22,6 M€ en 2021,
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 ARTE France Programme n° 842 Justification au premier euro PLR 2021 -->
 
 ## Justification au premier euro
 
@@ -1566,7 +1527,6 @@ ARTE, chaîne culturelle au cœur du projet européen, a stabilisé sur 2021 les
 - L’ancrage européen de la chaîne culturelle ARTE se matérialise également par la forte progression de l’audience numérique captée hors de France et d’Allemagne, qui atteint en 2021 en moyenne 31 millions de vidéos vues chaque mois, soit +14 % comparativement à la moyenne de l’année 2020 et +40 % par rapport à 2019.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 842 ARTE France 49 -->
 
 ##### II - Les comptes 2021
 
@@ -1583,7 +1543,6 @@ Ces économies ainsi que la dotation budgétaire allouée dans le cadre du plan 
 Le tableau budgétaire et les comptes sociaux 2021 seront définitivement approuvés par l’Assemblée générale des actionnaires en juin 2022. Ils sont fournis ci-dessous dans leur version provisoire.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 842 ARTE France 53 -->
 
 <!-- tableau id=p053-t436 pages=53 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -1596,7 +1555,6 @@ Le tableau budgétaire et les comptes sociaux 2021 seront définitivement approu
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 ARTE France Programme n° 842 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p054-t164 pages=54 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1630,7 +1588,6 @@ Le tableau budgétaire et les comptes sociaux 2021 seront définitivement approu
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 +reports 2020 +mouvements réglementaires +FdC +AdP +fongibilité asymétrique +LFR
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 842 ARTE France 55 -->
 
 ### Justification par action
 
@@ -1660,7 +1617,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 # PROGRAMME 843 : Radio France
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Radio France Programme n° 843 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1703,7 +1659,6 @@ L’année 2021 a plus généralement été marquée :
 - par une reprise de l’activité de l’entreprise dans toutes ses composantes : l’allégement des restrictions sanitaires et la reprise du marché publicitaire plus importante que prévue ont permis une progression des ressources propres supérieure aux hypothèses inscrites dans le budget initial 2021.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2021 Bilan stratégique Programme n° 843 Radio France 59 -->
 
 - par une nouvelle diminution de la dotation publique allouée à l’entreprise : Radio France a bénéficié d’une dotation de contribution à l’audiovisuel public (CAP) de 579,4 M€ HT (soit une diminution de 8 M€ par rapport à la dotation affectée en 2020), dont 10 M€ de subvention d’investissements. Elle a par ailleurs bénéficié de crédits exceptionnels de 15 M€ dans le cadre du plan de relance, entièrement affectés à ses dépenses d’investissement.
 
@@ -1736,7 +1691,6 @@ Note : les éléments présentés ci-après sont issus des comptes provisoires 2
 ##### INDICATEUR 3.3 : Evolution du résultat net
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Radio France Programme n° 843 Objectifs et indicateurs de performance PLR 2021 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1787,7 +1741,6 @@ Ces données concernent deux saisons successives (saison n de janvier à juin et
 Sources des données : Radio France, Données issues du logiciel de billetterie Ticket’Act.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Programme n° 843 Radio France 61 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -1818,7 +1771,6 @@ Les indicateurs fixés pour 2021 afin d’évaluer la richesse et la qualité de
 Ces résultats illustrent le statut de média public de référence et d’acteur majeur de la musique et de la culture de Radio France, et témoignent de la diversité de son offre radiophonique musicale et culturelle.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Radio France Programme n° 843 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### OBJECTIF 2 – S'adresser au public le plus large dans un environnement numérique
 
@@ -1870,7 +1822,6 @@ Visites : cet indicateur permet de rendre compte du nombre de visites mensuelles
 Sources des données : OJD pour les visites, Médiamétrie pour les podcasts, AT Internet pour les AOD (Audio On Demand)
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Programme n° 843 Radio France 63 -->
 
 #### INDICATEUR
 
@@ -1915,7 +1866,6 @@ L’audience cumulée de France Musique est également en légère diminution, �
 La fréquentation tous supports numériques enregistre une très forte progression en 2021, avec des records atteints par toutes les stations (264,2 millions de visites mensuelles contre 256,7 millions en 2020).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Radio France Programme n° 843 Objectifs et indicateurs de performance PLR 2021 -->
 
 Les écoutes mensuelles à la demande, hors vidéos Franceinfo, ont atteint 139 millions en 2021, contre 149 millions en 2020. Ces résultats s’expliquent par le contexte de crise sanitaire et les périodes de confinement au cours de l‘année 2020 qui ont porté les audiences numériques à des niveaux exceptionnels. L’année 2021, marquée par un allégement progressif des contraintes sanitaires, constitue une forme de retour à la normale.
 
@@ -1954,7 +1904,6 @@ Les charges de personnel comprennent les rémunérations et charges, indemnités
 Source des données  : Radio France, comptes 2019 et 2020, Budget Initial 2021 et comptes 2021.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Programme n° 843 Radio France 65 -->
 
 #### INDICATEUR
 
@@ -2007,7 +1956,6 @@ Le nombre d’ETP CDI est de 4 070 contre 4 134 au BI 2021 soit une baisse de -6
 - des intégrations de CDD-U et CDD prévues dans le cadre de l’accord Emploi 2022 effectives plus tardivement que prévu (-26 ETP) ;
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Radio France Programme n° 843 Objectifs et indicateurs de performance PLR 2021 -->
 
 - des départs intervenus plus tôt que prévu dans le cadre de l’accord Emploi 2022, entraînant un nombre de postes CDI vacants ayant vocation à être supprimés plus élevé que dans le BI (-9 ETP) ;
 
@@ -2044,7 +1992,6 @@ Les recettes commerciales sont en hausse de +6,8 M€ portées par la reprise t
 Les dépenses de fonctionnement (achats et charges externes) sont en économie, en lien avec la persistance de la crise sanitaire au premier semestre 2021 pour -5,1 M€ (baisse du coût des dispositifs de protection sanitaire, frais de déplacement en baisse, locations,...). Enfin, un décalage du calendrier de déploiement du DAB+amène une économie conjoncturelle d’1,7 M€ sur les coûts de diffusion.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Programme n° 843 Radio France 67 -->
 
 ## Présentation des crédits
 
@@ -2077,7 +2024,6 @@ Les dépenses de fonctionnement (achats et charges externes) sont en économie, 
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Radio France Programme n° 843 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2117,7 +2063,6 @@ Les dépenses de fonctionnement (achats et charges externes) sont en économie, 
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 843 Radio France 69 -->
 
 ## Justification au premier euro
 
@@ -2156,7 +2101,6 @@ Les achats et charges externes s’établissent à 174,1 M€ en 2021, en augme
 - la baisse des charges d’exploitation techniques (de 28,1 M€ en 2020 à 26,6 M€ en 2021 soit -1,4 M€) à rapprocher de la hausse des charges d’entretien et de maintenance ; le solde net s’expliquant en grande partie par les coûts exceptionnels supportés en 2020 du fait de la crise sanitaire.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Radio France Programme n° 843 Justification au premier euro PLR 2021 -->
 
 - la stabilité des frais de locations (de 20,2 M€ en 2020 à 20,3 M€ en 2021) ;
 
@@ -2205,7 +2149,6 @@ Les autres charges (Impôts et taxes, Autres charges d’exploitation) s’élè
 Par rapport au BI 2021, on relève une baisse des impôts et taxes par rapport au BI à hauteur de -8 M€ qui s’explique là encore par l’impact de la réforme des impôts de production plus important qu’anticipé.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 843 Radio France 71 -->
 
 Les dotations nettes aux amortissements et provisions s’élèvent à 53 M€ en 2021 et présentent une augmentation de +3,1 M€ par rapport aux comptes 2020. Dans le détail, ceci s’explique par :
 
@@ -2236,7 +2179,6 @@ Les investissements correspondant aux acquisitions d’immobilisations prévues 
 Les principales données financières issues des comptes 2021 (non arrêtés à date) sont présentées ci-après :
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Radio France Programme n° 843 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p072-t624 pages=72 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -2249,7 +2191,6 @@ Les principales données financières issues des comptes 2021 (non arrêtés à 
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 843 Radio France 73 -->
 
 <!-- tableau id=p073-t164 pages=73 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2283,7 +2224,6 @@ Les principales données financières issues des comptes 2021 (non arrêtés à 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 +reports 2020 +mouvements réglementaires +FdC +AdP +fongibilité asymétrique +LFR
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Radio France Programme n° 843 Justification au premier euro PLR 2021 -->
 
 ### Justification par action
 
@@ -2313,7 +2253,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 # PROGRAMME 844 : France Médias Monde
 
 <!-- p. 76 -->
-<!-- entete-page: 76 France Médias Monde Programme n° 844 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -2344,7 +2283,6 @@ En 2021, France Médias Monde a enregistré un repli de ses audiences TV, radio 
 En outre, la société a poursuivi ses développements à travers le renforcement de son offre de contenus en langues africaines, la montée en puissance de la chaîne France 24 en espagnol (passage à 24 heures de diffusion quotidienne à budget constant), la poursuite de sa transformation numérique, le développement de ses coopérations internationales, notamment avec le diffuseur allemand Deutsche Welle ainsi que la poursuite des synergies avec les autres entreprises de l’audiovisuel public.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2021 Bilan stratégique France Médias Monde Programme n° 844 77 -->
 
 L’exercice 2021 est marqué par la poursuite de la diminution de la dotation publique (254,7  M€ HT, niveau en baisse de 0,5 M€ entre 2020 et 2021 sur un effort global de -3,1 M€ sur la période 2018-2021) dans le contexte de contribution du secteur audiovisuel public au redressement des comptes publics, la poursuite des efforts d’économies entrepris par la société ainsi que les effets de la crise sanitaire. FMM a également bénéficié d’une subvention exceptionnelle de 0,5 M€ au titre du soutien à l’audiovisuel public dans le cadre du plan de relance. La société réalise un résultat net excédentaire de 2 M€, plus élevé que son niveau prévisionnel (perte de – 0,7 M€) en raison d’importantes économies générées dans le cadre d’un niveau d’activité encore légèrement inférieur à une année normale du fait de la poursuite de la crise sanitaire.
 
@@ -2375,7 +2313,6 @@ Note : Sont présentées ci-après les données prévisionnelles d’arrêté de
 ##### INDICATEUR 3.3 : Résultat net
 
 <!-- p. 78 -->
-<!-- entete-page: 78 France Médias Monde Programme n° 844 Objectifs et indicateurs de performance PLR 2021 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2435,7 +2372,6 @@ L’indicateur correspond à la moyenne des pourcentages d’opinions favorables
 RFI
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance France Médias Monde Programme n° 844 79 -->
 
 Pour RFI, l’indicateur d’appréciation globale est mesuré pour la catégorie grand public (15 ans et plus), public cible de la radio.
 
@@ -2472,7 +2408,6 @@ En 2021, les résultats d’opinions favorables de France 24, RFI et MCD évalua
 A noter que la partie des données liées au Soudan n’a pu être actualisée en 2021, IPSOS n’ayant pas pu y réaliser d’enquête en 2021 compte tenu de l’instabilité politique locale.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 France Médias Monde Programme n° 844 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### OBJECTIF 2 – Développer la présence française et francophone dans le paysage audiovisuel mondial
 
@@ -2522,7 +2457,6 @@ L’empreinte numérique prend en compte : les visiteurs uniques sur les environ
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance France Médias Monde Programme n° 844 81 -->
 
 <!-- tableau id=p081-t114 pages=81 -->
 | Notoriété totale –Grand public | Unité | Réalisation 2016 | Réalisation 2017 | Réalisation 2018 | Réalisation 2019 | Réalisation 2020 | Réalisation 2021 |
@@ -2583,7 +2517,6 @@ La mesure des performances de FMM sur les environnements numériques s’appuie 
 En 2020, FMM a fait évoluer sa méthodologie en matière de quantification globale, en y intégrant pour la première fois la mesure d’une partie des radios partenaires de RFI sur une zone pilote, l’Amérique latine.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 France Médias Monde Programme n° 844 Objectifs et indicateurs de performance PLR 2021 -->
 
 <!-- tableau id=p082-t134 pages=82 -->
 - **Titre** : Indicateur de suivi 2-2-1 : suivi des audiences linéaires par zone stratégique et par média
@@ -2641,7 +2574,6 @@ La consommation des contenus de la plateforme Infomigrants est intégrée au cum
 Sources des données : At Internet - Analytics d'agrégateurs de contenus.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance France Médias Monde Programme n° 844 83 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -2672,7 +2604,6 @@ Dans la zone Afrique du Nord - Moyen-Orient, l’audience hebdomadaire de France
 En Europe, l’audience hebdomadaire de France 24 s’établit à 9,3 millions de téléspectateurs (en hausse de 1,9 million par rapport à 2020). Cette hausse est liée à l’élargissement des cibles mesurées. Depuis 2019, FMM intègre aux résultats de l’étude Affluent Europe (mesures auprès des leaders d’opinion) des résultats de l’étude Global Web Index (mesure auprès des internautes de 16-64 ans sur leurs habitudes de visionnage de chaînes TV). Cet élargissement de la population mesurée explique l’essentiel du gain enregistré en 2021.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 France Médias Monde Programme n° 844 Objectifs et indicateurs de performance PLR 2021 -->
 
 En Asie, l’audience hebdomadaire de France 24 s’établit à 17,7 millions de téléspectateurs, en baisse de 0,7 million par rapport à 2020, mouvement principalement liée à un recul de la consommation TV en Indonésie.
 
@@ -2705,7 +2636,6 @@ En 2021, l’audience hebdomadaire linéaire de Monte Carlo Doualiya, mesurée d
 En 2021, l’ensemble des chaînes de France Médias Monde réalise des performances moindres qu’en 2020, année marquée par un niveau historique de consultation de ses contenus numériques dans le contexte de la crise sanitaire. Les résultats atteints s’inscrivent toutefois à des niveaux supérieurs à ceux enregistrés en 2019, et ce, en dépit de certaines évolutions algorithmiques défavorables des plateformes sociales sur lesquelles France Médias Monde est présente et des effets liés à la mise en place de la nouvelle réglementation RGPD (réticence de certains internautes à consentir à la transmission de leurs données personnelles).
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance France Médias Monde Programme n° 844 85 -->
 
 Sur ses environnements propres, FMM enregistre une moyenne de 46,8 millions visites mensuelles en 2021 (soit - 29% par rapport à 2020, mais +13% par rapport à 2019). Ce résultat est marqué principalement par les évolutions suivantes :
 
@@ -2748,7 +2678,6 @@ Mode de calcu l :
 Conformément à la présentation adoptée dans le COM 2016-2020, les charges de personnel correspondent au périmètre des comptes comptables 64, hors charges à payer sur litiges et départs négociés. En 2021, les paiements liés à la mise en œuvre du plan de départs volontaires (couverts par reprises de provision) et le coût de départs complémentaires (autofinancés sur accord du conseil d’administration) sont retraités.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 France Médias Monde Programme n° 844 Objectifs et indicateurs de performance PLR 2021 -->
 
 Tout comme pour les effectifs, les charges de personnel prennent en compte I’impact en masse salariale des développements de FMM connus au jour de la signature du COM et dont la pérennité est assurée à travers un financement via la CAP (participation de France 24 à la chaîne Franceinfo, environnements numériques). En revanche, l’impact en masse salariale et en effectif des développements non financés par la CAP et non nécessairement pérennes (à I'image du portail consacré aux migrants) n'est pas pris en compte.
 
@@ -2797,7 +2726,6 @@ Ceci explique l’écart en valeur absolue constatée entre les montants de cet 
 Source des données : France Médias Monde.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance France Médias Monde Programme n° 844 87 -->
 
 #### INDICATEUR
 
@@ -2838,7 +2766,6 @@ Cette évolution résulte des effets suivants :
 - la prise en compte en année pleine du financement par l’Agence Française de Développement (AFD) du projet AfriKibaaru (+2,2 M€)
 
 <!-- p. 88 -->
-<!-- entete-page: 88 France Médias Monde Programme n° 844 Objectifs et indicateurs de performance PLR 2021 -->
 
 Au-delà de ces effets favorables sur 2021, il convient de rappeler que la progression des recettes commerciales de FMM reste structurellement affectée par le morcellement du marché publicitaire international d’ores et déjà dominé par les diffuseurs anglophones, par certaines limitations du champ de commercialisation des espaces publicitaires s’imposant aux médias d’information (à l’instar de l’interdiction de parrainer des journaux ou magazines d’information), par certaines évolutions réglementaires africaines qui affectent les décrochages publicitaires locaux, notamment pour RFI, ainsi que, s’agissant des recettes de publicités digitales, du rapport de force déséquilibré vis-à-vis des grands acteurs du numérique qui captent l’essentiel des revenus.
 
@@ -2851,7 +2778,6 @@ La baisse de 3,3 M€ par rapport à 2020 est à mettre en perspective avec l�
 L’amélioration de 2,7 M€ par rapport à la perte prévue dans le budget pour 2021 s’inscrit dans le cadre d’une d’activité n’ayant pas totalement retrouvé son niveau d’avant-crise.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales France Médias Monde Programme n° 844 89 -->
 
 ## Présentation des crédits
 
@@ -2884,7 +2810,6 @@ L’amélioration de 2,7 M€ par rapport à la perte prévue dans le budget po
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 France Médias Monde Programme n° 844 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2924,7 +2849,6 @@ L’amélioration de 2,7 M€ par rapport à la perte prévue dans le budget po
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2021 Justification au premier euro France Médias Monde Programme n° 844 91 -->
 
 ## Justification au premier euro
 
@@ -2965,7 +2889,6 @@ Au-delà de la crise sanitaire, l’année 2021 est marquée par les principaux 
 - La consolidation d’une offre pluri-media arabophone autour de France 24 en arabe et de MCD permettant d’accélérer les mutualisations éditoriales, notamment dans le cadre d’une reconfiguration de la grille de programmes de MCD ;
 
 <!-- p. 92 -->
-<!-- entete-page: 92 France Médias Monde Programme n° 844 Justification au premier euro PLR 2021 -->
 
 - La poursuite de la transformation numérique, notamment à travers le développement de nouvelles compétences au sein des rédactions afin de produire en même temps pour les antennes linéaires et numériques dans tous les formats (formats écrits, podcasts natifs, vidéos mobiles, formats réseaux sociaux, etc.), ou la bascule de certaines rédactions en langues de RFI en 100% numérique (antennes de RFI en russe, en persan, en anglais) ou partiellement en numérique (antenne de RFI en portugais) ;
 
@@ -2990,7 +2913,6 @@ La société réalise en 2021 un résultat net excédentaire de 2,0 M€, plus 
 Après la perte de – 2,8 M€ réalisée en 2019 (prise en compte du coût du plan de départs volontaires), et dans le prolongement de l’important bénéfice réalisé en 2020 (+5,3 M€), le résultat excédentaire réalisé en 2021 a permis à l’entreprise de conforter ses capitaux propres pour atteindre à fin 2021 un niveau de 8,9  M€ (hors subvention d’investissement) contre 4,5 M€ à fin 2018.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2021 Justification au premier euro France Médias Monde Programme n° 844 93 -->
 
 Dans le détail, le compte de résultat analytique 2021 de France Médias Monde se présente comme suit :
 
@@ -3007,7 +2929,6 @@ Les effets négatifs de la crise sur le plan budgétaire comprennent :
 - des coûts supplémentaires (achats masques et gel hydro-alcoolique, renforcement du nettoyage et de la sécurité du bâtiment, etc.), du fait de l'extension au cours du 2nd semestre 2021 des mesures de protection contre la crise sanitaire pour un surcoût total de 0,5 M€ (le budget 2021 ne prévoyait le maintien de ce dispositif que sur le 1er semestre 2021).
 
 <!-- p. 94 -->
-<!-- entete-page: 94 France Médias Monde Programme n° 844 Justification au premier euro PLR 2021 -->
 
 Ces pertes de recettes et surcoûts ont été plus que compensés par la réalisation d’économies importantes liées au maintien en 2021 d’un niveau d’activité encore légèrement inférieur à une année normale et au report de certains évènements comme la Coupe d’Afrique des Nations (CAN) ou le sommet de la francophonie (3,5 M€).
 
@@ -3038,7 +2959,6 @@ Dans le prolongement du résultat fortement excédentaire dégagé en 2020 par F
 Par rapport à l’exercice 2020, la crise sanitaire se traduit en 2021 par un impact négatif de l’ordre de 2,9 M€, l’augmentation des charges liée à la reprise d’activité (5,8 M€) étant plus importante que les économies suscitées par la crise (2,9 M€).
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2021 Justification au premier euro France Médias Monde Programme n° 844 95 -->
 
 - Les évolutions liées à l’activité de FMM hors crise sanitaire (impact positif de 0,3 M€)
 
@@ -3085,7 +3005,6 @@ Au-delà du résultat opérationnel positif de 2,8 M€ réalisé en 2021, en d
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 France Médias Monde Programme n° 844 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p096-t164 pages=96 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -3119,7 +3038,6 @@ Au-delà du résultat opérationnel positif de 2,8 M€ réalisé en 2021, en d
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 +reports 2020 +mouvements réglementaires +FdC +AdP +fongibilité asymétrique +LFR
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2021 Justification au premier euro France Médias Monde Programme n° 844 97 -->
 
 ### Justification par action
 
@@ -3149,7 +3067,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 # PROGRAMME 845 : Institut national de l'audiovisuel
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Institut national de l'audiovisuel Programme n° 845 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -3182,7 +3099,6 @@ En 2021, l’Institut a poursuivi les objectifs suivants conformément à ce COM
 Au plan financier, après un exercice 2020 au cours duquel le contexte de crise sanitaire avait durement affecté le chiffre d’affaires de l’Institut sur les marchés de la formation professionnelle et de l’édition de programmes audiovisuels, et augmenté ses charges d’exploitation, l’année 2021 est marquée par le redressement du chiffre d’affaires que l’INA tire de ces deux activités. En effet, profitant d’une conjoncture économique favorable et inattendue au dernier quadrimestre, l’INA a bénéficié à la fois d’un excellent niveau d’activité et d’un faible niveau de charges qui lui permet de dégager un résultat net de 365 k€ malgré d’importantes provisions exceptionnelles.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2021 Institut national de l'audiovisuel Bilan stratégique Programme n° 845 101 -->
 
 Note : Sont présentées ci-après les données prévisionnelles d’arrêté des comptes 2021. La clôture des comptes de l’INA n’étant pas définitive à la date de rédaction du présent document, les chiffres présentés ci-dessous n’ont pas encore été certifiés par les commissaires aux comptes, ni approuvés par les instances de gouvernance de l’établissement.
 
@@ -3205,7 +3121,6 @@ Note : Sont présentées ci-après les données prévisionnelles d’arrêté de
 ##### INDICATEUR 3.2 : Ressources propres
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Institut national de l'audiovisuel Programme n° 845 Objectifs et indicateurs de performance PLR 2021 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3262,7 +3177,6 @@ Source des données  : Les différentes sources de données sont :
 - pour les vidéos des plateformes externes : les reporting fournis par chacune de ces plateformes
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Institut national de l'audiovisuel Programme n° 845 103 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -3299,7 +3213,6 @@ Au 31 décembre 2021, le taux de numérisation des archives s’élève à 98,96
 - la numérisation de plus de 500 heures de fonds vidéo ultramarins, reliquat particulièrement difficile à traiter du fait de leur importante dégradation, réalisé dans les « cliniques » internes de l’INA.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Institut national de l'audiovisuel Programme n° 845 Objectifs et indicateurs de performance PLR 2021 -->
 
 Compte tenu de l’apparition de nouveaux reliquats de fonds menacés à sauvegarder, qui ne figuraient donc pas dans le volume pris en référence pour le calcul de l’avancement de l’indicateur, le travail mené par l’INA en 2021 en matière de traitement numérique des archives a également été marqué par la forte mobilisation des chaînes techniques, vidéo et audio en particulier, par la prise en charge de fonds tiers, singulièrement celui de France Télévisions Sports (plus de 14 000 heures), de Thierry Ardisson pour alimenter les nouvelles offres YouTube, de la Fondation Jean Jaurès ou encore de la chaîne locale Yvelines Première. Ces 18 000 heures de fonds tiers numérisées ne sont pas intégrées dans le calcul de l’indicateur 1.1, car ne figurent pas dans le volume pris en référence pour le calcul de l’avancement ;
 
@@ -3318,7 +3231,6 @@ L’augmentation de plus de 33% de l’audience sur Instagram par rapport à 202
 Le développement de la présence des contenus INA sur Facebook (699 millions de vidéos vues en 2021, en augmentation de 12% par rapport à 2020), sur Instagram (118 millions de vidéos vue en 2021, en augmentation de 33% par rapport à 2020) ou encore Dailymotion (4,3 millions de vidéos vues, en augmentation de 53% par rapport à 2020), démontre l’intérêt de tous les publics, en particulier les jeunes, pour les contenus et publications de l’INA provenant d’archives.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Institut national de l'audiovisuel Programme n° 845 105 -->
 
 #### OBJECTIF 2 – Constituer et transmettre les savoirs et les compétences
 
@@ -3361,7 +3273,6 @@ Analyse du résultat de l’objectif n°2 :
 Le taux d’insertion professionnelle pour l’année 2021 atteint 84,1% pour l’ensemble des diplômes d’INAsup, soit un taux nettement supérieur à l’objectif plancher fixé par le COM5 (65%). Il confirme la tendance déjà observée et démontre que les cursus proposés par INA sup répondent aux attentes de la filière en matière de formation initiale.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Institut national de l'audiovisuel Programme n° 845 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### OBJECTIF 3 – Assurer la maîtrise de la masse salariale et optimiser la gestion
 
@@ -3427,7 +3338,6 @@ Mode de calcul : Recettes commerciales totales de l’INA
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Institut national de l'audiovisuel Programme n° 845 107 -->
 
 Précisions méthodologiques
 
@@ -3462,7 +3372,6 @@ Pour l’année 2021, la masse salariale (hors charges d’intermittence) s’é
 Le montant des frais généraux de l’INA s’établit à 2,2 M€ en 2021 soit un niveau en deçà de l’objectif annuel fixé dans le projet annuel de performance pour 2021 (inférieur à 3 M€) et stable par rapport à l’exercice 2020. Rapportée aux dépenses totales, la part des frais généraux s’établit à 2%. Cet indicateur confirme l’efficacité de la démarche de maîtrise des charges engagée depuis 2015 et plus particulièrement sur celles relevant de la catégorie des frais généraux comme la téléphonie, mobile et fixe, les abonnements ou les fournitures administratives.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Institut national de l'audiovisuel Programme n° 845 Objectifs et indicateurs de performance PLR 2021 -->
 
 L’indicateur n° 3.2 relatif au chiffre d’affaires réalisé s’établit à 40,2 M€, un niveau jamais atteint depuis 2012, en hausse de 18% par rapport à 2020 et de 14% par rapport au budget initial 2021 :
 
@@ -3471,7 +3380,6 @@ L’indicateur n° 3.2 relatif au chiffre d’affaires réalisé s’établit à
 - les recettes tirées des conventions encadrant notamment les cessions d’archives à France Télévisions, Radio France, FMM ou encore TF1 atteignent 11,7 M€ (stable par rapport à 2020).
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Institut national de l'audiovisuel Programme n° 845 109 -->
 
 ## Présentation des crédits
 
@@ -3504,7 +3412,6 @@ L’indicateur n° 3.2 relatif au chiffre d’affaires réalisé s’établit à
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Institut national de l'audiovisuel Programme n° 845 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3544,7 +3451,6 @@ L’indicateur n° 3.2 relatif au chiffre d’affaires réalisé s’établit à
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Institut national de l'audiovisuel Programme n° 845 111 -->
 
 ## Justification au premier euro
 
@@ -3583,7 +3489,6 @@ Le nouveau site ina.fr, gratuit et destiné à tous les publics, est en ligne de
 Concernant la présence de l’INA sur les réseaux sociaux, après une année 2020 record pour les activités éditoriales avec 1,13 milliard de vidéos vues toutes plateformes confondues, l’Institut a poursuivi en 2021 le déploiement de ses offres et programmes sur les supports numériques tels que Facebook, YouTube, Instagram, Twitter notamment, ce qui lui a permis de consolider et même de légèrement améliorer le niveau de ses audiences avec 1,2 milliard de vidéos vues.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Institut national de l'audiovisuel Programme n° 845 Justification au premier euro PLR 2021 -->
 
 Les nouvelles offres numériques lancées par l’Institut en 2020 ont continué à se développer en 2021 :
 
@@ -3612,7 +3517,6 @@ Enfin, à travers la Revue des médias , l’INA propose un travail d’analyse 
 L’INA confirme ainsi sa mutation en média patrimonial, un media à destination du grand public.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Institut national de l'audiovisuel Programme n° 845 113 -->
 
 ##### Une mémoire sauvegardée au service des nouvelles offres éditoriales
 
@@ -3639,7 +3543,6 @@ Le schéma directeur immobilier des espaces de conservation des supports physiqu
 A noter enfin que l’INA et Radio France ont renouvelé en mai 2021 leur convention d’archivage, après des premières négociations engagées en 2020.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Institut national de l'audiovisuel Programme n° 845 Justification au premier euro PLR 2021 -->
 
 ###### Valorisation des archives
 
@@ -3664,7 +3567,6 @@ La question de l’inclusion des jeunes, quel que soit leur parcours et leur bes
 Après une année 2020 marquée par de nombreuses annulations et reports de mission, les équipes du service « Conseil, ventes & expertises » ont été mobilisées aux côtés d’experts de l’Institut dans la réalisation de différentes missions d’expertise à l’étranger (au Congo, Burkina Faso, Liban…). La 11ème édition de la formation internationale FRAME s’est tenue à distance. Comme à son habitude, l’atelier FRAME Expert a été organisé dans le cadre de la conférence de la FIAT en octobre, et a traité des questions de coopération entre institutions gérant des archives audiovisuelles.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Institut national de l'audiovisuel Programme n° 845 115 -->
 
 ###### Groupe de Recherches Musicales (INA GRM)
 
@@ -3699,7 +3601,6 @@ L’activité du GRM (0,4 M€) est en légère progression par rapport à l’
 Les charges d’exploitation hors personnel s’élèvent à 37,1 M€, en progression de 0,3 M€ (+1%) par rapport à celles constatées en 2020 et au regard du montant inscrit au budget initial.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Institut national de l'audiovisuel Programme n° 845 Justification au premier euro PLR 2021 -->
 
 Les principaux écarts par rapport à l’exercice précédent correspondent aux charges corrélées à la reprise d’activité et au chiffre d’affaires de la direction Développement marketing & communication (+0,4 M€, soit +12%) et de la Direction Campus (+154 K€, soit +11%) mais aussi de la Direction data & technologie (+0,4 M€ soit +3%). En revanche les charges des directions supports sont en recul de 0,6 M€ (- 3%).
 
@@ -3718,7 +3619,6 @@ Au 31 décembre 2021, la trésorerie de l’établissement s’établit à 10,3�
 ##### Compte de résultat 2021 (arrêté prévisionnel des comptes)
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Institut national de l'audiovisuel Programme n° 845 117 -->
 
 <!-- tableau id=p117-t164 pages=117 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -3731,7 +3631,6 @@ Au 31 décembre 2021, la trésorerie de l’établissement s’établit à 10,3�
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Institut national de l'audiovisuel Programme n° 845 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p118-t164 pages=118 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -3765,7 +3664,6 @@ Au 31 décembre 2021, la trésorerie de l’établissement s’établit à 10,3�
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 +reports 2020 +mouvements réglementaires +FdC +AdP +fongibilité asymétrique +LFR
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Institut national de l'audiovisuel Programme n° 845 119 -->
 
 ### Justification par action
 
@@ -3795,7 +3693,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 # PROGRAMME 847 : TV5 Monde
 
 <!-- p. 122 -->
-<!-- entete-page: 122 TV5 Monde Programme n° 847 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -3816,7 +3713,6 @@ En 2021, TV5 Monde a initié la mise en œuvre de ce plan stratégique dont les 
 En 2019, dans le cadre de la contribution à l’effort de redressement des finances publiques demandée à l’ensemble du secteur de l’audiovisuel public, la dotation allouée à TV5 Monde a baissé de 1,2 M€ par rapport à 2018, à 76,2 M€ HT, en retrait de 1,2 M€ par rapport au niveau de financement théorique attendu de la part de la partie française (en application du système de répartition convenu entre Gouvernements bailleurs de fonds, conformément à la Charte TV5). Cette dotation est restée stable en 2020 et en 2021.
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2021 Bilan stratégique Programme n° 847 TV5 Monde 123 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -3837,7 +3733,6 @@ En 2019, dans le cadre de la contribution à l’effort de redressement des fina
 ##### INDICATEUR 3.2 : Maîtrise des charges
 
 <!-- p. 124 -->
-<!-- entete-page: 124 TV5 Monde Programme n° 847 Objectifs et indicateurs de performance PLR 2021 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3876,7 +3771,6 @@ Dans un contexte d’augmentation du total des charges d’exploitation de l’e
 Par ailleurs, les dépenses techniques de fabrication augmentent de 2,1 M€ par rapport à 2020 en raison de la hausse des prestations d’exploitation après un niveau en baisse constaté en 2020 en raison de l’interruption partielle des productions propres et du fait du renouvellement du dispositif de post-production et de son début d’exploitation en 2021.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Programme n° 847 TV5 Monde 125 -->
 
 ##### Analyse globale des résultats et de la performance de l’objectif n°1
 
@@ -3916,7 +3810,6 @@ Afrique du Nord / PMO – Kantar TNS Maghreboscope ; Ipsos Lebanon
 Asie – BARC
 
 <!-- p. 126 -->
-<!-- entete-page: 126 TV5 Monde Programme n° 847 Objectifs et indicateurs de performance PLR 2021 -->
 
 <!-- tableau id=p126-t134 pages=126 -->
 - **Titre** : Indicateur de suivi 2-1-1 : notoriété totale
@@ -3969,7 +3862,6 @@ Source des données  : AT Internet, Facebook, YouTube et Twitter.
 Le nombre de téléspectateurs uniques s’élève à 59,6 millions par semaine en 2021, soit un niveau supérieur à 2020 (59,2 millions) malgré l’estompement de l’effet positif de la crise sanitaire sur les audiences, et l’évolution du panel de pays mesurés (la mesure de l’audience au Tchad s’est substituée à celle du Vietnam, se traduisant par une réduction de 0,4 million de téléspectateurs mesurés).
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Programme n° 847 TV5 Monde 127 -->
 
 En Afrique francophone, l'audience hebdomadaire s’établit à 49,3 millions de téléspectateurs, en progression par rapport à 2020 (+2,6 millions) en cumul sur 14 pays. Ce résultat agrège les données d’audience de la déclinaison africaine de TV5 Monde et de la chaîne thématique jeunesse TiVi5 ciblant le public âgé de 4 à 14 ans, toutes deux en progression. En pourcentage, la chaîne jeunesse touche plus de la moitié du public cible (52%) chaque semaine, niveau stable par rapport à 2020, et en retrait de 5 points par rapport à 2019 en raison d’une concurrence accrue des acteurs étrangers, notamment Disney.
 
@@ -3990,7 +3882,6 @@ En 2020, TV5 Monde a réalisé des records d’audience sur le numérique notamm
 Au sein de cette mesure, la plateforme TV5MONDEplus comptabilise 1,5 million de visites en 2021 (soit +0,3 million par rapport à 2020) et 0,6 million de vidéos vues par mois (soit +0,3 million par rapport à 2020) pour une durée moyenne de visionnage de 20 minutes (contre 10 minutes en 2020).
 
 <!-- p. 128 -->
-<!-- entete-page: 128 TV5 Monde Programme n° 847 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### OBJECTIF 3 – Assurer la maîtrise de la masse salariale et optimiser la gestion
 
@@ -4052,7 +3943,6 @@ Les frais généraux comprennent les loyers et charges locatives, les frais de g
 Source des données  : TV5 Monde
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Programme n° 847 TV5 Monde 129 -->
 
 <!-- tableau id=p129-t134 pages=129 -->
 - **Titre** : Indicateur de suivi 3-2-1 : Nombre d'ETP permanents et non permanents
@@ -4089,7 +3979,6 @@ Les charges de personnel s’établissent à 33,7 M€ à fin 2021 en augmentat
 ###### Évolution des effectifs
 
 <!-- p. 130 -->
-<!-- entete-page: 130 TV5 Monde Programme n° 847 Objectifs et indicateurs de performance PLR 2021 -->
 
 En 2021, l’effectif total de TV5 Monde s’établit à 396,6 ETP, en augmentation de 10 ETP par rapport à 2020. La croissance porte quasi-entièrement sur les effectifs non permanents (+9,6 ETP), après trois années de baisse. Trois facteurs expliquent cette augmentation :
 
@@ -4108,7 +3997,6 @@ En 2021, les frais généraux de TV5 Monde s’établissent à 11,8 M€, en ha
 D’une manière générale, les efforts de maîtrise des coûts déployés par TV5 Monde ont permis à la société de consacrer des moyens croissants à la réalisation des objectifs prioritaires de son plan stratégique au-delà de la croissance de ses ressources publiques, grâce au redéploiement de ses moyens.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Programme n° 847 TV5 Monde 131 -->
 
 ## Présentation des crédits
 
@@ -4141,7 +4029,6 @@ D’une manière générale, les efforts de maîtrise des coûts déployés par 
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 TV5 Monde Programme n° 847 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4181,7 +4068,6 @@ D’une manière générale, les efforts de maîtrise des coûts déployés par 
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 847 TV5 Monde 133 -->
 
 ## Justification au premier euro
 
@@ -4214,7 +4100,6 @@ Sur le plan éditorial, TV5MONDE s’est attachée à sensibiliser les publics d
 De nouveaux partenariats ont été initiés, avec la FIFA (production de contenus traitant de l’actualité du monde du football pour les journaux télévisés et les offres numériques de TV5 Monde), avec BRUT Afrique (coproduction de sujets d’information) ainsi qu’avec l’UNESCO (mise en valeur de programmes culturels sur la plateforme).
 
 <!-- p. 134 -->
-<!-- entete-page: 134 TV5 Monde Programme n° 847 Justification au premier euro PLR 2021 -->
 
 Enfin, les cinq gouvernements bailleurs de fonds ont validé fin 2021 l’intégration de la Principauté de Monaco au sein des États membres de TV5 à compter de 2022.
 
@@ -4239,7 +4124,6 @@ Les frais de distribution, de marketing et de promotion de la chaîne diminuent 
 En 2021, les frais généraux augmentent de 0,5 M€ (+4,4 %) par rapport à 2020 et retrouvent leur niveau habituel. La baisse de 50% des taux de CFE et CVAE à compter de janvier 2021 génère une économie de 0,42 M€.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 847 TV5 Monde 135 -->
 
 Le budget affecté à TV5MONDEplus (hors dépenses destinées à approvisionner la plateforme en programmes provenant des cinq États bailleurs de fonds – dits frais spécifiques) s’élève à 5,8 M€ en 2021 conformément au budget et reste stable par rapport à 2020 (+0,1 M€). Les frais spécifiques consacrés à l’approvisionnement de la plateforme en programmes s’élèvent à 1,9 M€ contre 1,4 M€ au budget initial.
 
@@ -4260,7 +4144,6 @@ Les comptes sociaux de la SA TV5MONDE dégagent un résultat net comptable posit
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 TV5 Monde Programme n° 847 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p136-t164 pages=136 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -4294,7 +4177,6 @@ Les comptes sociaux de la SA TV5MONDE dégagent un résultat net comptable posit
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 +reports 2020 +mouvements réglementaires +FdC +AdP +fongibilité asymétrique +LFR
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 847 TV5 Monde 137 -->
 
 ### Justification par action
 

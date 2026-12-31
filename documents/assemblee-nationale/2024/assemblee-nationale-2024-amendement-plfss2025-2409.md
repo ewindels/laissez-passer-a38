@@ -64,7 +64,6 @@ L’amendement proposé pour les produits contenant entre 0 et 5 kg de sucre ajo
 1/2
 
 <!-- p. 2 -->
-<!-- entete-page: APRÈS ART. 9 N° 2409 (Rect) -->
 
 Enfin le 3° supprime la règle d’arrondi qui prévoit que la fraction de sucre ajouté égale à 0,5 est comptée pour 1. Cette suppression est inutile dans un barème par pallier comme celui proposé. Cette règle est même incitative pour amener les entreprises à réduire encore un peu la quantité de sucre ajouté pour basculer dans une tranche inférieure du barème.
 

@@ -50,7 +50,6 @@ EVOLUTION DES INFRACTIONS AU CODE DE LA ROUTE Page 3 NOUVELLES DISPOSITIONS REGL
 [^1]: 1 Contrôle-sanction automatisé.
 
 <!-- p. 6 -->
-<!-- entete-page: MIAT/DLPAJ/CSR/BSRR -->
 
 <!-- figure id=p006-f123 pages=6 -->
 - **Titre** : Infractions et mortalité routière
@@ -64,7 +63,6 @@ EVOLUTION DES INFRACTIONS AU CODE DE LA ROUTE Page 3 NOUVELLES DISPOSITIONS REGL
 L’augmentation de la courbe des infractions au code de la route est inversement proportionnelle à celle de la mortalité routière.
 
 <!-- p. 7 -->
-<!-- entete-page: MIAT/DLPAJ/CSR/BSRR -->
 
 ### EVOLUTION DES INFRACTIONS AU CODE DE LA ROUTE
 
@@ -91,7 +89,6 @@ Le tableau ci-dessus démontre l’impact sur le volume des infractions relevée
 [^1]: 1 Initiées en 1990, les écharpes d’or visent à encourager, diffuser et récompenser toutes les initiatives des communes et des collectivités locales en matière de prévention des accidents de la route. 2 Derniers chiffres de l’ETSC (Européan Transport Safety Council).
 
 <!-- p. 8 -->
-<!-- entete-page: MIAT/DLPAJ/CSR/BSRR -->
 
 ### LES NOUVELLES DISPOSITIONS REGLEMENTAIRES EN 2006
 
@@ -104,7 +101,6 @@ I La loi n° 2006-10 du 5 janvier 2006 relative à la sécurité et au développ
 - L’extension du champ du délit d’obstacle à l’immobilisation à l’ensemble des cas d’immobilisation et à la mise en fourrière. L’article L.224-5 du code de la route ne sanctionnait auparavant l’opposition à une mesure d’immobilisation du véhicule que pour le seul cas d’immobilisation consécutif à une rétention immédiate du permis de conduire en l’absence de personne susceptible de prendre en charge le véhicule. Le déplacement des dispositions de cet article dans le chapitre relatif à l’immobilisation et à la mise en fourrière (article L.325-3-1 nouveau du code de la route) étend le champ de ce délit à l’ensemble des cas d’immobilisation du code de la route. Ce délit est désormais constitué chaque fois que le conducteur s’oppose à une mesure d’immobilisation, qu’il s’agisse d’une mesure de sûreté (le véhicule est interdit de circuler en raison de son état) ou d’une décision prise en vue d’une éventuelle confiscation du véhicule.
 
 <!-- p. 9 -->
-<!-- entete-page: MIAT/DLPAJ/CSR/BSRR -->
 
 Celui-ci se distingue de la contravention pour non-respect d’une mesure d’immobilisation (article R.325-2 du code de la route) par la nécessité d’un élément intentionnel. Par exemple, l’opposition délibérée du conducteur à la mise en œuvre de la procédure d’immobilisation. Le nouvel article L.325-3-1 étend également le champ de ce délit à l’opposition par le contrevanant à un ordre de mise en fourrière. Par exemple, est constitutif de ce délit le fait pour un conducteur de se précipiter dans son véhicule alors que la grue a commencé à soulever le véhicule, tout en refusant le paiement des frais qui sont dus. Ce délit étant passible d’une peine d’emprisonnement, et donc d’une mesure de garde à vue, il est possible d’user de la coercition pour présenter la personne mise en cause à l’officier de police judiciaire territorialement compétent.
 
@@ -117,7 +113,6 @@ Celui-ci se distingue de la contravention pour non-respect d’une mesure d’im
 - Le port du casque Afin d’inciter les usagers des deux-roues à porter leur casque, dans des conditions optimales de sécurité, le texte clarifie la réglementation en précisant que tout conducteur ou passager d’un deux roues doit être coiffé d’un casque homologué et que ce casque doit être attaché. Le non-respect de cette obligation est puni d’une amende de 4ème classe d’un montant de 135 €. Et, pour le conducteur, d’un retrait de trois points du permis de conduire. De plus, le véhicule peut être immobilisé. III Le décret n° 2006-1946 du 29 novembre 2006 relatif à l’obligation du port de la ceinture de sécurité et à l’utilisation de dispositifs de retenue pour enfants et modifiant le code de la route sera évoqué dans le chapitre consacré au non-port de la ceinture de sécurité. Rappelons, d’ores et déjà que ce texte impose que chaque enfant transporté dans les véhicules légers soit attaché selon le mode le plus approprié à sa morphologie. Une même place ne pourra plus être partagée. Chaque passager devra occuper seul une place équipée d’une ceinture de sécurité.
 
 <!-- p. 10 -->
-<!-- entete-page: MIAT/DLPAJ/CSR/BSRR -->
 
 ### REPARTITION DES INFRACTIONS (Hors CSA)
 
@@ -132,7 +127,6 @@ Elles se déclinent ainsi par ordre décroissant :
 [^1]: 1 Hors polices municipales. 2 La mise en œuvre prochaine de caméras sur ce type de signalisation peut s’avérer un démenti à cette diminution.
 
 <!-- p. 11 -->
-<!-- entete-page: MIAT/DLPAJ/CSR/BSRR -->
 
 <!-- figure id=p011-f001 pages=11 -->
 - **Titre** : REPARTITION DES INFRACTIONS (hors CSA) en 2006
@@ -159,7 +153,6 @@ Elles se déclinent ainsi par ordre décroissant :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: MIAT/DLPAJ/CSR/BSRR -->
 
 ##### LES DELITS : 494 350
 
@@ -192,7 +185,6 @@ Ces délits se répartissent comme suit :
 - 1 212 conduites d’un véhicule après usage de stupéfiants et sous l’empire d’une état alcoolique, en augmentation de 31 %.
 
 <!-- p. 13 -->
-<!-- entete-page: MIAT/DLPAJ/CSR/BSRR -->
 
 <!-- figure id=p013-f001 pages=13 -->
 - **Titre** : REPARTITION DES DELITS en 2006
@@ -214,7 +206,6 @@ Ces délits se répartissent comme suit :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: MIAT/DLPAJ/CSR/BSRR -->
 
 ### INFRACTIONS A LA VITESSE
 
@@ -225,7 +216,6 @@ Déployés avec succès en Grande-Bretagne, les contrôles par radars automatiqu
 [^1]: 1 Evaluation de l’impact du Contrôle sanction automatisé sur la sécurité routière (ONISR – mars 2006). 2 Institut national de recherche sur les transports et leur sécurité.
 
 <!-- p. 15 -->
-<!-- entete-page: MIAT/DLPAJ/CSR/BSRR -->
 
 <!-- tableau id=p015-t049 pages=15 -->
 | EXCES DE VITESSE | PV automatiques radars fixes | PV automatiques radars embarqués | Total CSA | Activité des forces de l’ordre (traditionnels + mobiles) | TOTAL des PV |
@@ -262,7 +252,6 @@ On constate que les petits excès de vitesse sont relevés en plus grand nombre 
 [^3]: 3 Il s’agit d’excès de vitesse ayant donné lieu à l’envoi d’une amende forfaitaire.
 
 <!-- p. 17 -->
-<!-- entete-page: MIAT/DLPAJ/CSR/BSRR -->
 
 <!-- figure id=p017-f001 pages=17 -->
 - **Titre** : LA PART DE LA VITESSE DANS LA REPARTITION DES INFRACTIONS EN 2006
@@ -293,7 +282,6 @@ On constate que les petits excès de vitesse sont relevés en plus grand nombre 
 <!-- /figure -->
 
 <!-- p. 18 -->
-<!-- entete-page: MIAT/DLPAJ/CSR/BSRR -->
 
 ### INFRACTIONS LIEES A L’ALCOOLEMIE
 
@@ -308,7 +296,6 @@ Les contrôles de l’imprégnation alcoolique . les dépistages effectués suit
 <!-- /figure -->
 
 <!-- p. 19 -->
-<!-- entete-page: MIAT/DLPAJ/CSR/BSRR -->
 
 ###### Les taux de dépistages positifs
 
@@ -332,7 +319,6 @@ En matière d’alcoolémie, ceux-ci ne sont pas indifférents aux circonstances
 <!-- /figure -->
 
 <!-- p. 21 -->
-<!-- entete-page: MIAT/DLPAJ/CSR/BSRR -->
 
 ###### Les délits et les contraventions pour alcoolémie
 
@@ -362,7 +348,6 @@ Les délits de conduite sous l’empire d’un état alcoolique avec 166 128 inf
 [^1]: 1 Conduite de véhicule de transport en commun, infraction créée en 2004.
 
 <!-- p. 22 -->
-<!-- entete-page: MIAT/DLPAJ/CSR/BSRR -->
 
 ### INFRACTIONS LIEES A L’USAGE DE STUPEFIANTS
 
@@ -383,7 +368,6 @@ En outre, la prise d’un médicament susceptible d’altérer l’aptitude à l
 [^1]: 1 Enquête SAM octobre 2005 coordonnée par l’Observatoire français des drogues et des toxicomanies en association avec la Délégation interministérielle à la sécurité routière.
 
 <!-- p. 23 -->
-<!-- entete-page: MIAT/DLPAJ/CSR/BSRR -->
 
 ###### Les contrôles et les délits
 
@@ -403,7 +387,6 @@ La loi n° 2003-87 du 3 février 2003 relative à la conduite sous l’influence
 Le contrôle de l’usage de stupéfiants nécessite une analyse sanguine précédée d’un dépistage urinaire effectué par un médecin en milieu hospitalier ou dans un cabinet médical. Après quelques mois de pratique, la mise en œuvre de ce dispositif s’avère contraignante et coûteuse tant pour les forces de l’ordre que pour le corps médical ou les personnes appelées à subir ces examens. Les techniques employées et les procédures suivies ne favorisent guère les objectifs fixés par le législateur. Les difficultés pour réaliser ces analyses sur le terrain conduiront à un autre mode de dépistage comme les tests salivaires qui sont actuellement en cours d’évaluation. Ces méthodes, après homologation, pourront permettre aux forces de l’ordre de procéder à des dépistages plus nombreux sur le bord des routes sans avoir à requérir un médecin pour leur interprétation. En l’absence de dépistage de masse, les chiffres recueillis doivent être estimés avec prudence par rapport aux statistiques sur l’alcoolémie. En effet, il y a eu 11 millions de dépistages de l’alcoolémie en 2006 pour 21 000 dépistages de stupéfiants. Soit 500 fois moins.
 
 <!-- p. 24 -->
-<!-- entete-page: MIAT/DLPAJ/CSR/BSRR -->
 
 ### DEFAUT DE PORT DE LA CEINTURE DE SECURITE
 
@@ -412,7 +395,6 @@ Il est en France, le troisième facteur de mortalité sur les routes après la v
 [^1]: 1 Source : bilan de l’accidentologie routière 2005, Observatoire national interministériel de la sécurité routière (ONISR).
 
 <!-- p. 25 -->
-<!-- entete-page: MIAT/DLPAJ/CSR/BSRR -->
 
 Les taxis en service sont dispensés d’installer les enfants qu’ils transportent dans un système spécifique de retenue, sauf s’ils exercent dans le cadre d’une convention de transport scolaire. Mais, dans tous les cas, le port de la ceinture demeure obligatoire pour chaque passager, enfant et adulte (sauf si leur morphologie ne le leur permet pas). La réglementation concernant les chauffeurs de taxi en service demeure inchangée. Ils continuent à bénéficier de la dérogation actuelle qui les dispense du port de la ceinture en service (risque d’agression). Il leur est toutefois fortement recommandé de boucler leur ceinture de sécurité. Hors service, elle est rappelons le, obligatoire.
 
@@ -432,7 +414,6 @@ Si l’examen détaillé du tableau ci-dessus montre qu’il reste à faire des 
 [^2]: 2 Sandrine Gaymard, maître de conférence en psychologie sociale à l’université d’Angers : la conditionnalité du respect de la règle (2005). 3 ETSC : conseil européen de la sécurité routière.
 
 <!-- p. 26 -->
-<!-- entete-page: MIAT/DLPAJ/CSR/BSRR -->
 
 ### USAGE DU TELEPHONE MOBILE AU VOLANT
 
@@ -441,7 +422,6 @@ S’il est un domaine pour lequel aucun progrès n’a été enregistré, c’es
 -92 % des Français estiment que l’usage du téléphone mobile au volant pose de gros problèmes de sécurité. - 98 % des Français savent qu’il est interdit de conduire en téléphonant avec le téléphone tenu en main. - 16 % des personnes ayant le permis de conduire déclarent téléphoner en conduisant (avril 2006). Ils étaient 12 % à déclarer le faire en avril 2005 et 11 % en avril 20041. Désormais, l’article R.412-6-1 alinéa 2 du code de la route tel qu’il résulte du décret n° 2003-293 du 31 mars 2003 relatif à la sécurité routière a créé une contravention spécifique d’usage d’un téléphone tenu en main lors de la conduite d’un véhicule terrestre. Antérieurement, cette infraction était sanctionnée sur le fondement des dispositions à caractère général résultant de l’article R.412-6 du code de la route réprimant le fait pour un conducteur de ne pas se tenir en position d’exécuter commodément et sans délai toutes les manœuvres qui lui incombent. De 2002 à 2006, on constate une progression de 126 % du nombre des infractions sous ces deux qualifications. Parallèlement, le pourcentage de l’usage du téléphone mobile dans la population française était de 64 % en 2002 et de 81 % en 2006. 49 millions de français sont titulaires d’un téléphone mobile au 30 juin 20062. Cette contravention spécifique permet de mieux identifier cette infraction. Son nombre s’est multiplié par trois. Elle représente 47 % de la catégorie « infractions aux règles de conduite ». Si la classification de l’infraction demeure inchangée (contravention de 2ème classe), son constat donne lieu, désormais, à un retrait de deux points sur le permis de conduire du contrevenant. Une étude évalue la diminution théorique du nombre d’accidents (si les conducteurs cessaient de téléphoner en conduisant) entre 7% et 8 %3. 1 Sondage TNS/Sofres pour la sécurité routière (juin 2006). 2 Chiffres de l’ARCEP ( autorité de régulation des communications électroniques et des postes). 3 Etude réalisée par l’ONISR mars 2007 – CNSR.
 
 <!-- p. 27 -->
-<!-- entete-page: MIAT/DLPAJ/CSR/BSRR -->
 
 <!-- tableau id=p027-t078 pages=27 -->
 | USAGE DU TELEPHONE MOBILE AU VOLANT | 2002 | 2003 | 2004 | 2005 | 2006 | Ev. 2004/2006 |
@@ -458,14 +438,12 @@ Or plusieurs recherches expérimentales5 ont montré que l’utilisation du tél
 [^4]: 4 Le kit mains-libres est autorisé. Il n’y a pas de verbalisation. 5 INRETS : Evaluation de l’impact des communications orales sur la conduite automobile (juillet 2006) . 6 Enquête baromètre AGF-AFPC 2007.
 
 <!-- p. 28 -->
-<!-- entete-page: MIAT/DLPAJ/CSR/BSRR -->
 
 ### DELIT DE CONDUITE SANS PERMIS
 
 Le délit de conduite sans permis de conduire est un phénomène préoccupant tant par son ampleur que par les différentes formes qu’il peut revêtir. La définition juridique de la conduite sans permis renvoie à une pluralité de situations contrastées. Le code de la route décline une typologie diversifiée des cas de conduite sans permis. Le conducteur non-titulaire du permis de conduire. Il s’agit essentiellement des jeunes dont la conduite sans permis est motivée par une pluralité de motifs : - l’incapacité à attendre avant de conduire, par impatience ; - l’incapacité financière à passer le permis de conduire ; - l’incapacité à obtenir le titre de conduite en raison d’un niveau scolaire faible ; - le refus de principe de passer le permis de conduire ; - on peut également citer le cas de personnes plus âgées notamment en zone rurale qui conduisent depuis longtemps sans s’être préoccupées de ce qu’elles estiment une simple « formalité ». Le cas des permis non-communautaires. Il s’agit du conducteur titulaire d’un permis non-communautaire qui continue à circuler en France sans avoir obtenu un permis de conduire français : soit, par échange ; soit, par réussite aux épreuves dans le délai imparti d’un an. Depuis la loi n° 2004-204 du 9 mars 2004 pré-citée et son décret d’application n° 2005-320 du 30 mars 2005, la sanction est aggravée. La contravention de 4ème classe de l’ancien alinéa 2 de l’article R.222-3 est supprimée et ces conducteurs sont désormais passibles du délit prévu à l’article L.221-2 du code de la route. Cette mesure est de nature à faciliter le contrôle par les forces de l’ordre qui, sur présentation d’un permis de conduire non-communautaire, doivent seulement vérifier si son titulaire est ou non résident en France depuis plus d’un an. Le conducteur non titulaire de la catégorie de permis exigée. Il s’agit de la conduite d’un véhicule d’une catégorie à laquelle on n’est pas autorisé. Par exemple : - le conducteur d’un véhicule de transport de personnes de plus de 9 places, titulaire de la seule catégorie B du permis de conduire ; - le conducteur d’une motocyclette de 125 cm3 titulaire depuis moins de 2 ans d’un permis de conduire de catégorie B. Le conducteur ayant reçu injonction de restituer son permis dont le solde de points est nul. Il s’agit souvent de conducteurs qui continuent à conduire pour des raisons professionnelles ou familiales avec un duplicata acquis antérieurement en prétextant la perte du titre original de conduite. Le conducteur informé d’une décision de suspension, de rétention, d’annulation ou d’interdiction d’obtenir la délivrance du permis de conduire. Il s’agit essentiellement du conducteur en état alcoolique car l’alcool est le principal motif de retrait ou de suspension du permis de conduire.
 
 <!-- p. 29 -->
-<!-- entete-page: MIAT/DLPAJ/CSR/BSRR -->
 
 <!-- tableau id=p029-t079 pages=29 -->
 | DELITS DE CONDUITE SANS PERMIS | 2002 | 2003 | 2004 | 2005 | 2006 | Evolution 2005/2006 |
@@ -499,7 +477,6 @@ Page 28 CONTROLES D’ALCOOLOMIE ET D’USAGE DE STUPEFIANTS Page 29 DELITS Page
 27
 
 <!-- p. 32 -->
-<!-- entete-page: INFRACTIONS AUX REGLES DE VITESSE MIAT/DLPAJ/CSR/BSRR -->
 
 POLICE ET GENDARMERIE NATIONALES
 
@@ -1091,7 +1068,6 @@ REPARTITION PAR TYPES D’INFRACTIONS Page 52
 SUSPENSIONS POUR ALCOOLEMIE Page 54 SUSPENSIONS POUR VITESSE Pages 58
 
 <!-- p. 54 -->
-<!-- entete-page: MIAT/DLPAJ/CSR/BSRR -->
 
 <!-- figure id=p054-f340 pages=54 -->
 - **Titre** : Evolution du nombre de suspensions administratives du permis de conduire depuis 1997
@@ -1102,7 +1078,6 @@ SUSPENSIONS POUR ALCOOLEMIE Page 54 SUSPENSIONS POUR VITESSE Pages 58
 <!-- /figure -->
 
 <!-- p. 55 -->
-<!-- entete-page: MIAT/DLPAJ/CSR/BSRR -->
 
 ### EVOLUTION DE LA PROCEDURE DE
 
@@ -1117,7 +1092,6 @@ La suspension administrative du permis de conduire est une mesure de sûreté de
 [^1]: 1 Article L.224-8 du CR : atteinte à la vie ou à l’intégrité de la personne, susceptible d’entraîner une incapacité totale de travail ; conduite en état d’ivresse ou sous l’empire d’un état alcoolique ; délit de fuite. 2 Exemple : non-respect des sens interdits, feux rouges, stops et autres priorités, demi-tour ou marche arrière sur autoroute, etc..
 
 <!-- p. 56 -->
-<!-- entete-page: MIAT/DLPAJ/CSR/BSRR -->
 
 ### REPARTITION PAR TYPES D’INFRACTIONS
 
@@ -1136,7 +1110,6 @@ La loi n° 2003-495 du 12 juin 2003 renforçant la lutte contre la violence rout
 Rappel pourcentages 2005 : Alcoolémie 80 % ; Vitesse 19 % ; Stupéfiants 1,3 % ; Autres 0,1 %. En 2006, les conduites sous l’empire d’un état alcoolique représentent le motif principal des suspensions administratives du permis de conduire (137 094) avec une augmentation annuelle de 6 %. Les excès de vitesse sont en diminution de 2 %. Cependant,  ils sont à l’origine de 29 789 suspensions administratives du permis de conduire. La conduite sous l’influence de produits stupéfiants a engendré 2 483 suspensions administratives du permis de conduire contre 2 083 en 2005 et 789 en 2004. Les autres infractions au nombre desquelles on recense, notamment : l’inobservation de l’arrêt absolu imposé par le panneau « stop » ; le franchissement d’un feu tricolore au rouge fixe ;  le non-respect des règles de priorité et le délit de fuite ont entraîné 144 mesures de suspension de permis de conduire contre 231 en 2005.
 
 <!-- p. 57 -->
-<!-- entete-page: MIAT/DLPAJ/CSR/BSRR -->
 
 ANNEE Alcoolémie Vitesse TOTAL
 
@@ -1169,7 +1142,6 @@ ANNEE Alcoolémie Vitesse TOTAL
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: MIAT/DLPAJ/CSR/BSRR -->
 
 ### SUSPENSIONS POUR ALCOOLEMIE
 
@@ -1262,7 +1234,8 @@ Pour un nombre plus réduit de dépistages réalisés par rapport aux autres dé
 55 MIAT/DLPAJ/CSR/BSRR
 
 <!-- p. 60 -->
-<!-- entete-page: PROPORTION D'ACCIDENTS MORTELS AVEC ALCOOL -->
+
+#### PROPORTION D'ACCIDENTS MORTELS AVEC ALCOOL
 
 ###### CLASSEMENT 2005
 
@@ -1303,7 +1276,6 @@ Inférieures à la moyenne nationale
 DLPAJ/CSR/BSRR
 
 <!-- p. 62 -->
-<!-- entete-page: MIAT/DLPAJ/CSR/BSRR -->
 
 ### SUSPENSIONS POUR VITESSE
 
@@ -1396,7 +1368,6 @@ La moyenne nationale du nombre de suspensions administratives du permis de condu
 59 MIAT/DLPAJ/CSR/BSRR
 
 <!-- p. 64 -->
-<!-- entete-page: EXCES DE VITESSE -->
 
 ###### CLASSEMENT 2006
 
@@ -1715,7 +1686,6 @@ Page 65 LES SUSPENSIONS ADMINISTRATIVES DU PERMIS DE CONDUIRE Page 67 LES SUSPEN
 <!-- p. 76 -->
 
 <!-- p. 79 -->
-<!-- entete-page: MIAT/DLPAJ/CSR/BSRR -->
 
 ### IV – ASPECTS METHODOLOGIQUES
 

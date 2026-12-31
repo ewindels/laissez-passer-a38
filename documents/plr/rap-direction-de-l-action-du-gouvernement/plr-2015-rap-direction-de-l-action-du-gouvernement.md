@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2015
 
@@ -94,7 +93,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Direction de l'action du Gouvernement
 
@@ -109,7 +107,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Direction de l'action du Gouvernement Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2015 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -142,7 +139,6 @@ Le taux d’application des lois a progressé de 59 % à 87 %. Plusieurs actions
 a le processus de consultation a été modernisé : les commissions consultatives sont recensées et, après expertises certaines sont supprimées ou fusionnées. Dès lors qu’elles sont possibles des consultations publiques sont menées en substitution des consultations obligatoires, b des échanges réguliers avec le Conseil d’État permettent de donner une priorité d’examen aux décrets d’application des lois, c les dispositions relatives au recueil des contreseings ont été sensiblement améliorées. Depuis le 1er janvier 2015, le secrétariat général du Gouvernement assure le pilotage des contreseings des décrets en Conseil d’État. Dans ce cadre, les ministères disposent d’un délai de contreseing impératif de quinze jours ;
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2015 BILAN DE LA PROGRAMMATION PLURIANNUELLE Direction de l'action du Gouvernement Mission 9 -->
 
 - pour renforcer le dispositif de pilotage, depuis janvier 2015 un taux « glissant » mensuel, intégrant les lois de la XIVe législature promulguées depuis plus de six mois, est calculé par loi et par ministère. Une fois par mois ces chiffres font l’objet d’un examen en réunion des directeurs de cabinet, puis d’une communication lors du premier ou deuxième Conseil des ministres de chaque mois ;
 
@@ -179,7 +175,6 @@ L’objectif de déploiement des sondes de supervision est conforme aux prévisi
 Le taux de réalisation du catalogue des produits labellisés par l’ANSSI est resté globalement stable en 2015. Des progrès significatifs ont été réalisés dans le domaine des produits à niveau de sécurité élevé pour des usages régaliens, notamment dans le domaine du chiffrement d’infrastructures. De même, dans le domaine de la téléphonie mobile sécurisée, le catalogue s’est enrichi de nouveaux produits. En revanche, peu de progrès ont été constatés dans le domaine des sondes de supervision maîtrisées, le développement de produits par les industriels nationaux, soutenu par le programme des investissements d’avenir, n’étant pas encore arrivé à son terme. La publication, en 2016, des arrêtés pris en application de l’article 22 de la loi n°2013-1168 du 18 décembre 2013 (loi de programmation militaire 2014-2019), qui imposeront certaines obligations de sécurité aux opérateurs d’importance vitale, devrait permettre de dynamiser le marché des sondes de supervision et ainsi accélérer l’émergence d’une offre nationale.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Direction de l'action du Gouvernement Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2015 -->
 
 ### OBJECTIF MDC.1 (P129.1) : Favoriser l'adoption, dans les meilleurs délais, des décrets d'application des lois et des mesures de transposition des directives européennes
 
@@ -215,7 +210,6 @@ Le taux de réalisation du catalogue des produits labellisés par l’ANSSI est 
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2015 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Direction de l'action du Gouvernement Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -255,7 +249,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Direction de l'action du Gouvernement Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2015 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -311,10 +304,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2015 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Direction de l'action du Gouvernement Mission 13 -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Direction de l'action du Gouvernement Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2015 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -380,10 +371,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2015 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Direction de l'action du Gouvernement Mission 15 -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Direction de l'action du Gouvernement Mission ANALYSE DES COÛTS PLR 2015 -->
 
 ## ANALYSE DES COÛTS
 
@@ -404,7 +393,6 @@ Le programme 129 « Coordination du travail gouvernemental » (action 10) est le
 La principale bénéficiaire de près de 88 % des crédits de soutien est l'action 01 « Coordination du travail gouvernemental » du programme 129 qui regroupe les crédits des différents cabinets, du secrétariat général du Gouvernement, du secrétariat général de la modernisation de l’action publique, du service d'information du
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2015 Direction de l'action du Gouvernement ANALYSE DES COÛTS Mission 17 -->
 
 Gouvernement et des commissions rattachées, ainsi que du comité d'indemnisation des victimes des essais nucléaires (CIVEN).
 
@@ -421,7 +409,6 @@ Les crédits non déversés correspondent à la rémunération des secrétaires 
 L'action 03 du programme 333 bénéficie de 4,9 % des crédits de soutien (programme 129, action 10), au titre de l'activité de la DSAF à son profit.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Direction de l'action du Gouvernement Mission ANALYSE DES COÛTS PLR 2015 -->
 
 ### COMPARAISON PAR ACTION DES DÉPENSES COMPLÈTES ET DES CRÉDITS LFI COMPLETS
 
@@ -440,7 +427,6 @@ En ce qui concerne la méthodologie retenue pour valoriser les déversements du 
 S'agissant des crédits de personnel du programme 333, seule une partie des crédits de titre 2 du programme 333 sont déversés : les crédits relatifs à la rémunération des directeurs et directeurs adjoints des directions départementales interministérielles et la masse salariale des agents de la sous-direction du pilotage des services déconcentrés de la DSAF. Une ventilation des crédits selon des clés constituées par les effectifs hors services interministériels départementaux des systèmes d’information et de communication (plafond d’emplois) a été retenue en concertation avec l’ensemble des ministères.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2015 Direction de l'action du Gouvernement ANALYSE DES COÛTS Mission 19 -->
 
 Les dépenses complètes sont inférieures aux crédits complets LFI pour tous les programmes de la mission : l’écart est de -15,7 % sur le programme 129, -5,9 % sur le programme 308 et -7 % sur le programme 333.
 
@@ -481,7 +467,6 @@ Enfin, s'ajoute pour le programme 333 la prise en compte, par un déversement so
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Direction de l'action du Gouvernement Mission ANALYSE DES COÛTS PLR 2015 -->
 
 <!-- tableau id=p020-t149 pages=20 -->
 - **Unité** : (en milliers d’euros)
@@ -532,7 +517,6 @@ Les événements patrimoniaux sans impact immédiat en caisse, ne sont retracés
 Les dotations aux amortissements comptabilisées en 2015 ont représenté un total de 21,1 M€, dont 11,7 M€ sur le programme 129 et 9 M€ sur le programme 333.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2015 Direction de l'action du Gouvernement ANALYSE DES COÛTS Mission 21 -->
 
 Les dotations aux provisions ont été d’un montant pratiquement identique aux reprises sur provisions (4,7 M€ au niveau de la mission).
 
@@ -547,7 +531,6 @@ Pour la mission DAG, les charges à payer 2015, ont été inférieures de 11,7 M
 Les charges à payer 2015 doivent être ajoutées aux dépenses directes 2015 pour obtenir le montant des coûts directs. Les charges à payer 2014 à l’inverse doivent en être retranchées.
 
 <!-- p. 23 -->
-<!-- entete-page: PROGRAMME 129 -->
 
 # Coordination du travail gouvernemental
 
@@ -566,7 +549,6 @@ Les charges à payer 2015 doivent être ajoutées aux dépenses directes 2015 po
 <!-- /sommaire -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Coordination du travail gouvernemental Programme n° 129 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -599,7 +581,6 @@ Du point de vue du contribuable, la direction des services administratifs et fin
 Enfin, du point de vue de l’usager, le secrétariat général de la défense et de la sécurité nationale (SGDSN) est responsable de l’amélioration de la sécurité des systèmes d’information de l’État. L’indicateur associé mesurant la maturité globale en sécurité des systèmes d’information de l’État présente une légère amélioration par rapport à l'objectif exprimé dans le PAP 2016. Ce progrès peut notamment s'expliquer par la mise en place par les ministères des dispositions organisationnelles prescrites par la politique de sécurité des systèmes d'information, et par l'effet des audits réalisés par l'ANSSI.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2015 RAPPORT ANNUEL DE PERFORMANCES Coordination du travail gouvernemental Programme n° 129 25 -->
 
 Le Commissariat général à la stratégie et à la prospective (CGSP), dont l’objectif est d’éclairer la décision politique en offrant une expertise reconnue, a très largement diffusé aux usagers ses travaux ainsi que ceux des organismes qui lui sont rattachés.
 
@@ -654,7 +635,6 @@ Le Commissariat général à la stratégie et à la prospective (CGSP), dont l�
 INDICATEUR 7.3 Pourcentage des personnels d'encadrement partenaires du SGMAP estimant qu'il apporte un appui efficace dans la mise en oeuvre de la modernisation de l'action publique à travers ses actions
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -704,7 +684,6 @@ Sous-indicateur « Taux d’application des lois de plus de six mois promulguée
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Coordination du travail gouvernemental Programme n° 129 27 -->
 
 Sous-indicateur « Délai d’application inférieur ou égal à 6 mois », « Délai d’application entre 6 mois et 12 mois » et « Délai d’application supérieur à 12 mois » Sources des données : l es données sont fournies par le secrétariat général du Gouvernement. Il s’agit de répartir les mesures ayant reçu application (numérateur du premier sous-indicateur 1.1) en fonction de leur délai de mise en application : inférieur ou égal à 6 mois, entre 6 et 12 mois, supérieur à 12 mois. Mode de calcul : le délai d’application d’une mesure est obtenu par différence entre la date de publication du dernier décret d’application et la date de publication de la loi ou la date d’entrée en vigueur de la mesure si la loi en prévoit une entrée en vigueur différée. Les mesures présentant un caractère « éventuel » (notamment lorsque le texte de loi prévoit une date d’entrée en vigueur par décret et/ou « au plus tard le ») ne sont prises en compte, au dénominateur comme au numérateur, qu’à leur publication. Le délai de publication attaché à ces mesures est par nature égal à zéro.
 
@@ -756,7 +735,6 @@ Mode de calcul : le tableau présente le nombre de directives dont la transposit
 (1) : nombre de directives dont la transposition a été achevée entre le 1 er janvier et le 31 décembre 2015
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -802,7 +780,6 @@ En 2015, la France maintient un déficit de transposition des directives de 0,7 
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Coordination du travail gouvernemental Programme n° 129 29 -->
 
 Commentaires techniques
 
@@ -846,7 +823,6 @@ Le périmètre de l’étude a été élargi afin d’être au plus proche de la
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 Commentaires techniques
 
@@ -893,7 +869,6 @@ Le ratio "entretien lourd / SUB" : Numérateur : dépenses d’investissement re
 Le périmètre correspond aux bâtiments relevant de l’attribution directe de la DSAF en matière de gestion immobilière pour les programmes 129 et 309 (entretien des bâtiments de l’État). Le type de surface ainsi que la nature des dépenses immobilières se déclinent, selon la typologie donnée par le guide méthodologique du SPSI.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Coordination du travail gouvernemental Programme n° 129 31 -->
 
 ### INDICATEUR 3.3 transversal Ratio d'efficience de la gestion des ressources humaines
 
@@ -948,7 +923,6 @@ Modalités de calcul : Inventaire des projets immobiliers et informatiques. Les 
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 Commentaires techniques
 
@@ -991,7 +965,6 @@ Le ratio d’efficience bureautique moyen (pour la DSI et le SGDSN) s'établit �
 Le ratio SUN / SUB donne une indication sur les caractéristiques des bâtiments occupés. La valeur de 54 % n’est pas amenée à varier sensiblement dans le temps sur un même périmètre de bâtiments, sauf en cas de restructurations lourdes. Ce ratio traduit ici la forte proportion de bâtiments protégés au titre des monuments historiques dans le périmètre géré (7 bâtiments), ce qui limite les possibilités d’augmenter la surface de bureaux par rapport à la surface totale sans dénaturer l’architecture des sites.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Coordination du travail gouvernemental Programme n° 129 33 -->
 
 ### Sous-indicateur : « Effectifs administratifs »
 
@@ -1028,7 +1001,6 @@ Le projet de restauration des façades sur jardin de l’hôtel de Cassini a com
 Compte tenu de l’augmentation des effectifs, passant de 2674 à 3281 agents (+22,7 %), liée à l’extension du périmètre des services du Premier ministre bénéficiaires de la politique en faveur des personnes en situation de handicap, le taux de BOE s’établit pour l’année 2015 à 3,20% (-0,25 %). Cependant, il est à noter que, sur la même période, le nombre d’agents BOE est passé de 94 (en 2014) à 105 en 2015, soit une hausse de +11,7 %.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ### GAINS RELATIFS AUX ACHATS MINISTÉRIELS
 
@@ -1075,7 +1047,6 @@ Mode de calcul : ratio exprimé en pourcentage entre le montant des crédits mob
 Le pourcentage de ces crédits additionnels mesure la capacité des chefs de projet à mobiliser et coordonner la politique publique au niveau territorial. C’est un levier d’action dans le cadre du dialogue de gestion, pouvant permettre la modulation des dotations.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Coordination du travail gouvernemental Programme n° 129 35 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1088,7 +1059,6 @@ Le premier indicateur « Niveau de connaissance des citoyens sur le danger des d
 Concernant le second indicateur « Niveau de mobilisation des partenaires locaux dans la lutte contre les drogues », le dispositif territorial constitue un levier essentiel de l’action interministérielle de la MILDECA. Les actions de prévention tant en milieu scolaire, carcéral, sportif que celui du travail, sont menées de façon plus adéquates par des acteurs locaux qui ont la connaissance du terrain et des problématiques inhérentes à la situation géographique du territoire. La mobilisation des partenaires locaux, tels que les agences régionales de santé, les collectivités locales ou les directions départementales de la cohésion sociale par le chef de projet MILDECA est un facteur de réussite essentiel de la politique de lutte contre les drogues et les conduites addictives. La multiplicité des acteurs intervenant dans le champ de la lutte contre les drogues et les conduites addictives demeure, avec la réforme territoriale mise en place début d’année 2016, plus que jamais un enjeu qui implique de la part des chefs de projets la construction de partenariats renforcés, dans une recherche de cohérence des modes d’interventions, des financements et de mutualisation des actions. Dans ce contexte, et dans la poursuite du plan d’actions qu’elle a engagé en lien avec les observations du rapport de modernisation de l'action publique (MAP - Rapport IGAS, IGS, IGSJ, mars 2014), la MILDECA a souhaité élargir son plan de renforcement de l’accompagnement et de la structuration de son réseau territorial pour en faire un axe prioritaire de son plan d’actions 2016-2017. À l’instar du projet de modernisation de l’action publique mené dans les quatre régions pilotes, la mise en œuvre systématique de comités de pilotage interministériels locaux présidés par le chef de projet MILDECA, doit permettre de garantir une atteinte des cibles de l’indicateur de performance sur les deux années à venir. Par ailleurs, de nouvelles actions collaboratives initiées en 2016, comme celle en lien avec le secrétariat général du comité interministériel de prévention de la délinquance (SG-CIPD), sont des illustrations de cette mobilisation interministérielle impulsée par la MILDECA dans un souci d’efficience accrue des actions financées par son dispositif territorial et ainsi de progression du niveau de mobilisation des partenaires locaux dans la lutte contre les drogues.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 Afin de garantir les niveaux de performance indiqués dans cet indicateur 4.2, la MILDECA développe un éventail d’outils à disposition des chefs de projet (rapport national annuel de l’activité des chefs de projet, mallette de bonnes pratiques, ressources et outils méthodologiques…) afin de leur permettre de disposer d’informations utiles, adaptées à leur contexte local, et proposant des modèles de bonnes pratiques, pour solliciter les potentiels partenaires adéquats et mobiliser à juste proportion les crédits d’intervention nécessaires à la réussite des actions Les premières retombées des actions 2015 mettent ainsi en exergue une progression significative du niveau de mobilisation des partenaires locaux dans la lutte contre les drogues et les conduites addictives, allant même au-delà de la prévision actualisée avec une réalisation de 65 %, soit supérieure d’un point par rapport à la prévision.
 
@@ -1125,7 +1095,6 @@ Sous-indicateur « Impact des travaux stratégiques et prospectifs sur les déci
 Compte tenu des difficultés d’estimation quantitatives et des difficultés de constitution d’un panel précisément défini de décideurs publics, France Stratégie a décidé d’abandonner la production d’un troisième sous-indicateur consistant en un « Taux de satisfaction à l’égard des travaux stratégiques et prospectifs », par ailleurs non renseigné au PAP 2015.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Coordination du travail gouvernemental Programme n° 129 37 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1165,7 +1134,6 @@ Source des données : les données sont fournies par l'Agence nationale de la s�
 - le taux de déploiement des systèmes d'information sécurisés par rapport à une cible (notamment le réseau téléphonique sécurisé Rimbaud, avec son terminal TEOREM de cryptophonie de nouvelle génération, et l'intranet gouvernemental ISIS) ;
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 - le pourcentage de produits labellisés par l’ANSSI par rapport à des objectifs pour chaque catégorie de produits (à titre d’exemple, objectif de trois pare-feux qualifiés). De nouvelles catégories peuvent être ajoutées chaque année, pour suivre l’évolution des technologies et de la menace, comme ce fut le cas en 2013 avec l’ajout des sondes de détection d’attaques informatiques.
 
@@ -1218,7 +1186,6 @@ Pour les grands projets interministériels, le principal fait marquant est le d�
 L’objectif de déploiement des sondes de supervision est conforme aux prévisions. Le fait marquant en 2015, et qui se prolongera en 2016, est le déploiement du réseau interministériel de l’État (RIE). Ce réseau va conduire à revoir la cartographie du déploiement des sondes mais aussi leurs capacités, le RIE obligeant l’ANSSI à développer des sondes capables de traiter des flux d’information à très haut débit.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Coordination du travail gouvernemental Programme n° 129 39 -->
 
 Le taux de réalisation du catalogue des produits labellisés par l’ANSSI est resté globalement stable en 2015. Des progrès significatifs ont été réalisés dans le domaine des produits à niveau de sécurité élevé pour des usages régaliens, notamment dans le domaine du chiffrement d’infrastructures. De même, dans le domaine de la téléphonie mobile sécurisée, le catalogue s’est enrichi de nouveaux produits. En revanche, peu de progrès ont été constatés dans le domaine des sondes de supervision maîtrisées, le développement de produits par les industriels nationaux, soutenu par le programme des investissements d’avenir, n’étant pas encore arrivé à son terme. La promulgation, en 2016, des arrêtés pris en application de l’article 22 de la loi n°2013-1168 du 18 décembre 2013 (loi de programmation militaire 2014-2019), qui imposeront certaines obligations de sécurité aux opérateurs d’importance vitale, devrait permettre de dynamiser le marché des sondes de supervision et ainsi accélérer l’émergence d’une offre nationale. A l’horizon 2017-2018, des investissements seront à prévoir dans cette nouvelle catégorie de produits.
 
@@ -1255,7 +1222,6 @@ Le renforcement de la gouvernance des investissements La mise en place de cycle 
 La mise en place par la DINSIC du tableau de bord des projets sensibles pour le gouvernement La DINSIC est chargée par le Premier ministre du suivi trimestriel des projets SI sensibles pour le gouvernement, soit en raison de leur coût, soit du fait de la valeur du service qu’ils permettront de rendre. L’accompagnement de proximité proposé par la DINSIC fin 2015 a permis aux ministères de gagner en maturité sur les pratiques au sein des projets. Par ailleurs, les ministères ont renforcé la gouvernance des projets ne figurant pas dans le tableau de bord des projets sensibles pour le gouvernement en outillant les processus de suivi des projets.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 La généralisation de la méthode d’analyse de la valeur (MAREVA) L’analyse de la valeur largement répandue permet aux ministères de sécuriser les projets en amont de leur démarrage. L’attribution de bonus (Bm) tend à valoriser les travaux de mutualisation et plus particulièrement :
 
@@ -1290,7 +1256,6 @@ Sou rces des données : données d'avancement de projet, littéraires, fournies 
 Mode de calcul : il s'agit du rapport entre le nombre de mesures bénéficiant d'un état d'avancement de niveau 2, 3 ou 4 et le nombre total de mesures décidées. L'indicateur est calculé pour la partie « entreprises », pour la partie « particuliers », et sur l'ensemble pour le dénominateur. Les données sont arrêtées au 31 décembre de chaque année.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Coordination du travail gouvernemental Programme n° 129 41 -->
 
 ### INDICATEUR 7.2 Ouverture et diffusion des données publiques
 
@@ -1335,7 +1300,6 @@ Sources des données : enquête réalisée par le SGMAP auprès de ses réseaux 
 Mode de calcul : total des réponses « oui » et « plutôt oui » à la question « Estimez-vous que le SGMAP apporte globalement un appui efficace à la transformation de l’État à travers ses actions ? ».
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1362,14 +1326,12 @@ Le nombre de ressources en open data a été largement supérieur aux prévision
 Le nombre de contributeurs actifs est nettement supérieur aux prévisions (13 500 de réalisé contre 11 000 de prévus) du fait de l’organisation de nombreux événements dans le courant de l’année dernière dont le déroulement a été directement lié à la plateforme data.gouv.fr. Afin de candidater dans le cadre d’un événement type « hackathon », il a été par exemple impératif de publier la réutilisation réalisée sur la plateforme data.gouv.fr en l’associant au(x) jeu(x) de données source. L’utilisation des mécaniques sociales de la plateforme data.gouv.fr a permis aux utilisateurs d’échanger (module de discussion) autour des données et de publier directement les réutilisations réalisées sur la base des données mises à disposition.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Coordination du travail gouvernemental Programme n° 129 43 -->
 
 #### Nombre de réutilisations (site « data.gouv.fr »)
 
 Le nombre de réutilisations a quant à lui été légèrement inférieur aux prévisions (1 400 réutilisations publiées contre 1 500 prévues) du fait notamment de la non publication automatique des réutilisations associées aux données mises à disposition. La publication de réutilisation est basée sur le volontariat et beaucoup d’innovateurs ne pensent pas toujours à référencer les usages associés aux données.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Coordination du travail gouvernemental Programme n° 129 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1404,7 +1366,6 @@ Le nombre de réutilisations a quant à lui été légèrement inférieur aux pr
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Coordination du travail gouvernemental Programme n° 129 45 -->
 
 <!-- tableau id=p045-t256 pages=45 lignes="Prévision LFI 2015|Consommation 2015" -->
 - **Titre** : 2015 / CRÉDITS DE PAIEMENT
@@ -1435,7 +1396,6 @@ Le nombre de réutilisations a quant à lui été légèrement inférieur aux pr
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Coordination du travail gouvernemental Programme n° 129 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1465,7 +1425,6 @@ Le nombre de réutilisations a quant à lui été légèrement inférieur aux pr
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Coordination du travail gouvernemental Programme n° 129 47 -->
 
 <!-- tableau id=p047-t256 pages=47 lignes="Prévision LFI 2014|Consommation 2014" -->
 - **Titre** : 2014 / CRÉDITS DE PAIEMENT
@@ -1493,7 +1452,6 @@ Le nombre de réutilisations a quant à lui été légèrement inférieur aux pr
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Coordination du travail gouvernemental Programme n° 129 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 <!-- tableau id=p048-t237 pages=48 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1537,7 +1495,6 @@ Le nombre de réutilisations a quant à lui été légèrement inférieur aux pr
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Coordination du travail gouvernemental Programme n° 129 49 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1582,7 +1539,6 @@ Le nombre de réutilisations a quant à lui été légèrement inférieur aux pr
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Coordination du travail gouvernemental Programme n° 129 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 <!-- tableau id=p050-t138 pages=50 -->
 - **Titre** : DÉCRETS D'AVANCE
@@ -1637,7 +1593,6 @@ Le nombre de réutilisations a quant à lui été légèrement inférieur aux pr
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Coordination du travail gouvernemental Programme n° 129 51 -->
 
 <!-- tableau id=p051-t138 pages=51 -->
 - **Titre** : OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
@@ -1676,7 +1631,6 @@ Le nombre de réutilisations a quant à lui été légèrement inférieur aux pr
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Coordination du travail gouvernemental Programme n° 129 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -1699,7 +1653,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^2]: 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2015 ou 2014) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 53 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1754,7 +1707,6 @@ L'amendement n° II-626 voté par l'Assemblée nationale a modifié les crédits
 - une majoration de 2 M€ en AE et CP de crédits hors titre 2 destinés à la DINSIC pour le projet « État plateforme ».
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 L'amendement n° II-6 voté par l'Assemblée nationale a modifié les crédits comme suit :
 
@@ -1803,7 +1755,6 @@ Hors titre 2 Les crédits hors titre 2 votés en LFI 2015 sur le programme 129 s
 - des décrets de transfert sortants pour un montant total 70,7 M€ en AE et 89,4 M€ en CP dont 70,2 M€ en AE et 88,9 M€ en CP de transferts de crédits du secrétariat général de la défense et de la sécurité nationale (SGDSN) ;
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 55 -->
 
 - des rattachements par voie d’attributions de produits et fonds de concours pour un montant total de 26,7 M€ en AE et CP, dont 14,1 M€ pour la MILDECA et 12 M€ pour le fonds de concours VITAM rattaché au BOP « Système d’information de l’État » ;
 
@@ -1836,7 +1787,6 @@ Le montant total des rattachements de crédits par voie de fonds de concours en 
 - attribution de produits n°12-2-3-029 « Produit des cessions, à des tiers situés hors métropole, des études réalisées par le centre d’études prospectives et d’informations internationales » (correspondant au CGSP) : 0,04 M€ sur titre 2 et 0,02 M€ en AE et CP de crédits hors titre 2.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p056-t150 pages=56 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -1889,7 +1839,6 @@ Au cours de la gestion 2015, la réserve de précaution a évolué comme suit :
 - de plus,afin de garantir le respect de la cible d'exécution fixée dans le cadre des arbitrages de fin de gestion, 28 566 187 € en AE et 41 018 447 € en CP hors titre 2 ont été surgelés. Sur ce montant, 8,3 M€ ont été dégelés en décembre au titre des fonds spéciaux.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 57 -->
 
 ### Fongibilité asymétrique
 
@@ -1928,7 +1877,6 @@ Les crédits de titre 2 ont été consommés à hauteur de 195 563 482 €, pour
 + 7 ETPT sont transférés depuis le programme 212 « Soutien de la politique de la défense » vers le programme 129, au titre de la transformation et de l'installation du Comité d’indemnisation des victimes des essais nucléaires (CIVEN) ; + 2 ETPT sont transférés depuis le programme 112 « Impulsion et coordination de la politique d’aménagement du territoire » vers le programme 129, au titre du transfert d’agents exerçant des fonctions support du Commissariat général à l’égalité des territoires (CGET) vers la Direction des services administratifs et financiers (DSAF). Par ailleurs, 4 ETPT ont fait l'objet d'un transfert sortant depuis le programme 129 vers le programme 105 « Action extérieur de l'État » au titre du rattachement de la direction interministérielle à la méditerranée (DIMED) au ministère des affaires étrangères et du développement international.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 La consommation des crédits de titre 2 en 2015 est répartie comme suit :
 
@@ -1951,7 +1899,6 @@ Le schéma d’emplois a été réarbitré au cours de l’exercice 2015 à +69 
 L’exécution du schéma d’emplois, hors transferts d'emplois entre ministères, s’explique principalement par la montée en puissance de l'Agence nationale de la sécurité des systèmes d'informations (ANSSI) (+64 ETP) mais également par le rattachement des emplois de la Délégation interministérielle à la lutte contre le racisme et l'antisémitisme (DILCRA) et de la Mission interministérielle de coordination de la réforme des services déconcentrés de l'État (MICORE).
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 59 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -1987,7 +1934,6 @@ L’exécution du schéma d’emplois, hors transferts d'emplois entre ministèr
 L’effectif comporte une majorité de titulaires (58,4 %). Dans les services concernés, les contractuels exercent leurs fonctions en majorité dans des métiers pour lesquels il n’existe pas de filière organisée au sein de la fonction publique, et notamment les métiers de la communication, de la publication et de l’informatique de haut niveau.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p060-t471 pages=60 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -2012,7 +1958,6 @@ L’effectif comporte une majorité de titulaires (58,4 %). Dans les services co
 Le montant de la contribution de l’employeur au compte d’affectation spéciale des pensions a été de 24,9 M€ au titre des personnels civils, calculé sur la base d'un taux de 74,6 % et de 11,9 M€ au titre des personnels militaires, calculé sur la base d'un taux de 126,07 %.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 61 -->
 
 <!-- tableau id=p061-t138 pages=61 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -2077,7 +2022,6 @@ Les précisions suivantes peuvent être apportées :
 (*) y compris charges sociales hors CAS Pensions.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### MESURES GÉNÉRALES
 
@@ -2137,7 +2081,6 @@ La ligne « Autres » est principalement composée des secours et de l’allocat
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 63 -->
 
 Le montant réalisé de l'action sociale s'élève à 1 166 384 €. La rubrique « Autres » concerne essentiellement la contribution au fonds pour l'insertion des personnes handicapées dans la fonction publique (FIPHFP).
 
@@ -2186,7 +2129,6 @@ L'exécution constatée en 2015 résulte de deux facteurs :
 Les coûts constatés pour le projet France Connect sont conformes aux prévisions.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### VITAM
 
@@ -2233,7 +2175,6 @@ Le réseau interministériel de l'État (RIE) est un élément essentiel de la t
 - générer des économies importantes, par la mise en place et l’exploitation d’une infrastructure interministérielle unifiée.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 65 -->
 
 <!-- tableau id=p065-t130 pages=65 -->
 | Année de lancement du projet | 2013 |
@@ -2280,7 +2221,6 @@ L’ambition de ce projet est de doter les services du Premier ministre d’un o
 La gestion électronique des courriers participe à l'objectif d’exemplarité de l’État en matière de développement durable. En effet, la dématérialisation du courrier permettra de compléter la nouvelle politique d’impression, dont l’un des objectifs est de réduire l’utilisation du papier et des consommables.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p066-t130 pages=66 -->
 | Année de lancement du projet | 2013 |
@@ -2327,7 +2267,6 @@ Les services du Premier ministre sont aujourd’hui hébergés sur plus de trent
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 67 -->
 
 ### COÛT ET DURÉE DU PROJET
 
@@ -2384,7 +2323,6 @@ La mise en place du système d’information pour le suivi et l’évaluation (S
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### COÛT ET DURÉE DU PROJET
 
@@ -2440,7 +2378,6 @@ Depuis son lancement en 2013, le projet de système d'information de suivi des �
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 69 -->
 
 La subvention versée à l’École des hautes études en santé publique correspond à un financement de la MILDECA. Cette dépense d’intervention participe à sa mission d’information sur les effets des drogues et de prévention contre l’usage des stupéfiants.
 
@@ -2455,7 +2392,6 @@ L'écart constaté de 1,4 M€ en AE et 1,6 M€ en CP entre le total des consom
 - sur l'action 15, 0,5 M€ en AE et 0,7 M€ en CP ont été rattachées par erreur à la catégorie 32. Ces dépenses correspondent à des subventions accordées en 2014 et payées en 2015 par la MILDECA à l'office des Nations unies contre la drogue et le crime et au centre hospitalier universitaire de Nantes qui auraient dû être imputées en titre 6 ainsi qu'à des subventions allouées par les ministères régaliens bénéficiaires du fonds de concours de la MILDECA qui auraient dû être imputées sur le titre 6.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p070-t161 pages=70 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -2491,7 +2427,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2015 + reports 2014 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 71 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -2514,7 +2449,6 @@ Les CP consommés sur engagements antérieurs à 2015 relèvent principalement :
 - de la Direction des services administratifs et financiers (13,2 M€ pour le Soutien).
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### Engagements non couverts par des paiements au 31 décembre 2015
 
@@ -2555,7 +2489,6 @@ Les restes à payer de la MILDECA correspondent principalement à des engagement
 Secrétariat général des affaires européennes : 0,1 M€ à payer en 2016.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 73 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2607,7 +2540,6 @@ Les ressources du SGMAP fixées en LFI à 41 M€ en AE et CP ont fait l’objet
 - 1,3 M€ en CP ont été dégelés dans le cadre des arbitrages de fin de gestion ;
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 L'absorption de ces mesures de régulation a été rendue possible par la mobilisation des marges de manœuvre, dégagées notamment sur le service d’appui aux administrations. Ainsi, le recadrage du dispositif de conduite des évaluations de politique publique (EPP) et les retards dans la programmation de nouveaux sujets d’évaluation se sont traduits par un niveau de mobilisation des ressources d’appui du SGMAP en deçà des prévisions initiales de volumes de missions d’accompagnement. D’autre part, l’exercice de revue des missions n’a pas donné lieu à « l’effet levier » escompté permettant aux ministères d’interroger leurs missions, activités et organisations et qui aurait nécessité la mobilisation des marchés de prestations d’appui interministérielles du SGMAP comme initialement prévu.
 
@@ -2638,7 +2570,6 @@ La DINSIC dispose par ailleurs de deux fonds de concours :
 - le fonds de concours consacré au projet VITAM (valeurs immatérielles transférées aux archives pour mémoire), projet interministériel consacré à l’archivage numérique des administrations doté de 12,0 M€ en AE et CP par la voie du Programme d’investissement d’avenir « Transition numérique » en 2015. La consommation s’est établie à 0,2 M€ en AE et 0,1 M€ en CP, en raison notamment de la notification tardive du marché destiné à couvrir la première phase du projet (construction du socle logiciel commun).
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 75 -->
 
 Les 3 600 € de dépenses sur catégorie 32 correspondent à une erreur d'imputation budgétaire. Ces dépenses constituent des dépenses de fonctionnement et auraient dû être rattachées à la catégorie 31.
 
@@ -2685,7 +2616,6 @@ La consommation négative en AE s'explique par le blocage de retraits d'engageme
 La consommation de 4 277 € en CP correspond à des dépenses de sécurité informatique.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### Service d'information du Gouvernement
 
@@ -2719,7 +2649,6 @@ Au-delà des délais rendus nécessaires par l'installation du CIVEN en mars 201
 Les subventions accordées par le SGMAP en 2015 (0,3 M€ en AE et CP) ont contribué à la mise en place de partenariats avec les acteurs de la qualité et de l’innovation publique. Le SGMAP a notamment participé au financement d’un programme de coopération entre l'État et les collectivités sur le développement de l’innovation publique afin de renouveler les visions et les façons de concevoir et de produire les politiques publiques. Le SGMAP a également contribué au financement d’un programme de recherche pour le développement d’un modèle de simulation de feuilles de paie.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 77 -->
 
 <!-- tableau id=p077-t150 pages=77 -->
 - **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
@@ -2769,7 +2698,6 @@ L'écart entre la consommation et la prévision en LFI 2015 pour les fonds spéc
 - par une dotation complémentaire provenant de la réserve de précaution du programme.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2799,7 +2727,6 @@ Support immobilier (4,5 M€ en AE et 7,8 M€ en CP) Il s’agit des baux et d�
 Support informatique et télécommunications (3,4 M€ en AE et 3,1 M€ en CP) Il s'agit de dépenses d'acquisition de logiciels, d'achats de serveurs et d’équipements de réseaux, de dépenses d’entretien des réseaux internes, d'achats d’ordinateurs, de périphériques et de consommables informatiques. Ces dépenses comprennent également les abonnements et frais de télécommunications fixes et mobiles cryptés ainsi que les frais de connexion.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 79 -->
 
 Fonctionnement courant (3,6 M€ en AE et 3,3 M€ en CP) Ce poste regroupe les frais de déplacement, de formation, d’action sociale et de santé, d’équipement mobilier, de documentation et de logistique des agents du SGDSN.
 
@@ -2831,7 +2758,6 @@ Les dépenses de fonctionnement du groupement interministériel de contrôle (GI
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### Secrétariat général de la défense et de la sécurité nationale (SGDSN)
 
@@ -2857,7 +2783,6 @@ Transferts aux entreprises Une dotation de 0,2 M€ était prévue en LFI 2015, 
 Transferts aux autres collectivités 0,4 M€ d’AE ont été engagés au titre du protocole d’accord pluriannuel « concepts, systèmes et outils pour la sécurité globale », établi entre le SGDSN et l’Agence nationale de recherche (ANR), afin de financer de nouveaux projets retenus au titre de 2015. 1,15 M€ de crédits de paiement ont été consommés au titre des appels à projets des années 2014 et 2015. La contribution de 0,2 M€ aux études et travaux du Conseil supérieur de la formation et de la recherche stratégique (CSFRS) a effectivement été versée, ainsi que la subvention à hauteur de 0,05 M€ pour le Haut comité français pour la défense civile (HCFDC), dans le cadre de formations pour la diffusion de la culture de résilience et la réalisation d’études et prestations intellectuelles. Enfin, 0,5 M€ en AE et CP de subventions ont été versés à des associations, parmi lesquelles le soutien à ASFORDAK, dans le cadre du soutien au Forum international de Dakar pour la paix et la sécurité en Afrique, à l’Office national d’études et de recherches aérospatiales (ONERA) en vue de participer au financement d’un programme de recherche dans la lutte contre les drones, ainsi qu’à l’Alliance pour la conférence numérique et l’institut de recherche technologique SystemX.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 81 -->
 
 <!-- tableau id=p081-t162 pages=81 -->
 - **Titre** : ACTION N° 03 Coordination de la politique européenne
@@ -2899,7 +2824,6 @@ Les dépenses principales du secrétariat général aux affaires européennes se
 - des frais de déplacements professionnels et de transports à hauteur de 0,2 M€ en AE et CP, dont 0,1 M€ au titre du fonds de concours issu du Conseil de l’Union européenne.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p082-t162 pages=82 -->
 - **Titre** : ACTION N° 10 Soutien
@@ -2945,7 +2869,6 @@ La consommation des crédits destinés à l’équipement s’élève à 0,6 M�
 Les dépenses de fonctionnement courant recouvrent principalement les dépenses relatives aux abonnements et documentations (0,7 M€ en AE et 0,8 M€ en CP), aux frais de correspondance (0,2 M€ en AE et CP), aux fournitures de bureau (0,2 M€ en AE et CP), aux travaux d’impression (0,1 M€ en AE et 0,2 M€ en CP) et aux dépenses de location-maintenance des copieurs (0,1 M€ en AE et CP). Elles intègrent également des prestations de services : accueil (0,6 M€ en AE et 0,7 M€ en CP), location de matériel et prestations de sonorisation (0,9 M€ en AE et 0,8 M€ en CP), déménagements et transports de biens (0,3 M€ en AE et CP) ainsi que l'entretien de divers matériels (0,2 M€ en AE et CP).
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 83 -->
 
 ### Dépenses immobilières et frais liés aux locaux : 19,4 M€ en AE et 23,2 M€ en CP
 
@@ -2992,7 +2915,6 @@ Les formations ont concerné principalement quatre domaines : la préparation au
 Action sociale : 0,7  M€ en AE et en CP Les dépenses d’action sociale concernent pour l'essentiel la restauration administrative (63 % des crédits). Sont également comptabilisés, le spectacle de Noël offert à l’ensemble des enfants des agents des services du Premier ministre ainsi que diverses prestations d’action sociale (colonies de vacances, prêts, etc.).
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Dépenses financées dans le cadre du FIPHFP : 0,1 M€ en AE et CP Il s'agit principalement de dépenses d'aménagement de postes et d'amélioration des conditions de travail des personnels en situation de handicap.
 
@@ -3036,7 +2958,6 @@ Les dépenses informatiques et de télécommunications se caractérisent princip
 - les dépenses de téléphonie, soit 1,4 M€ en AE et 1,7 M€ en CP, qui regroupent les abonnements et les communications de la téléphonie mobile et fixe, les communications cryptées ainsi que le coût des abonnements à diverses connexions Internet . La hausse constatée sur les infrastructures, les matériels et consommables de téléphonie est due à un élargissement du périmètre des bénéficiaires de smartphones sécurisés mais aussi à des travaux d’extension de la couverture réseau ;
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 85 -->
 
 - le coût des réseaux informatiques, soit 1 M€ en AE et 0,9 M€ en CP, concerne l’acquisition de matériels réseaux ainsi que la maintenance associée ;
 
@@ -3076,7 +2997,6 @@ Ces opérations répondent aux deux objectifs prioritaires du schéma pluriannue
 Dix véhicules automobiles (dont un véhicule blindé) et cinq scooters ont été acquis en 2015. Parmi ces véhicules achetés, quatre sont des véhicules hybrides. Ces achats ont pour finalité le renouvellement du parc automobile conformément au plan de gestion arrêté en accord avec la mission interministérielle parc automobile (MIPA). Le remplacement concerne des véhicules de plus de 7 ans ou dont le nombre de kilomètres est supérieur à 100 000.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 #### Achats de matériels techniques pour un montant de 0,4 M€ en AE et CP
 
@@ -3126,7 +3046,6 @@ Un rétablissement de crédits est intervenu en fin de gestion 2015 au titre du 
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 87 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -3178,7 +3097,6 @@ A contrario, la consommation des postes de dépenses ci-après est supérieure a
 Le montant inscrit au titre des dépenses d'investissement sur l'action 11 correspond à une erreur d'imputation. Ces dépenses doivent être rattachées à la consommation de la MILDECA sur l'action 15.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p088-t150 pages=88 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -3257,7 +3175,6 @@ En outre, des appels à projets de recherche ont fait également l’objet de co
 - CEPREMAP - appel à projet de recherche - programme PIA : 42 000 € en AE et 8 400 € en CP.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 89 -->
 
 <!-- tableau id=p089-t162 pages=89 -->
 - **Titre** : ACTION N° 13 Ordre de la Légion d'honneur
@@ -3306,7 +3223,6 @@ L’action 13 correspond aux crédits versés à la Grande chancellerie de la L�
 L’action 14 correspond aux crédits versés au Conseil national des communes « compagnon de la Libération ». Les éléments de justification figurent dans le lot « opérateurs ».
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p090-t150 pages=90 -->
 - **Titre** : DÉPENSES DE FONCTIONNEMENT
@@ -3352,7 +3268,6 @@ Les crédits ouverts pour la MILDECA au 31 décembre 2015 s'élevaient ainsi à 
 L'action 15 présente une sous-consommation par rapport aux crédits ouverts à hauteur de 1,4 M€ en AE et 2,4 M€ en CP. La sous-consommation en AE porte sur des crédits affectés sur des tranches fonctionnelles par le ministère de l'Intérieur qui n'ont pu être engagés avant la fin de l'exercice 2015, suite aux attentats intervenus en novembre 2015. Les crédits non consommés en CP donneront lieu à paiement quand les matériels techniques commandés par les ministères bénéficiaires sur les crédits de l'attribution de produits seront livrés et vérifiés.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 91 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -3389,7 +3304,6 @@ La consommation constatée sur la catégorie 32 doit être minorée en raison d'
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 La MILDECA ne procède à aucune opération d'investissement en propre au regard de ses ressources attribuées en loi de finances initiale, ce qui explique la prévision de consommation nulle sur les crédits LFI. Les dépenses constatées sont réalisées par les ministères régaliens bénéficiaires du fonds de concours lors de l'acquisition des matériels informatiques ou de véhicules automobiles.
 
@@ -3427,7 +3341,6 @@ Les dépenses comptabilisées dans la rubrique « transferts aux entreprises » 
 La consommation réelle sur titre 6 doit être majorée en raison d'erreurs d'imputation constatées sur les dépenses de fonctionnement(titre 3) effectuées par les ministères régaliens bénéficiaires de l'attribution de produits pour un montant total de0,6  M€ en 2015.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2015 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 93 -->
 
 ## OPÉRATEURS
 
@@ -3479,7 +3392,6 @@ S'agissant de la catégorie 32, les écarts en réalisation 2015 liés aux erreu
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLR 2015 -->
 
 (1) La réalisation 2014 reprend la présentation du RAP 2014. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2015 fait référence aux plafonds votés en Loi de finances initiale 2015 ou, le cas échéant, en Loi de finances rectificative 2015.
 
@@ -3517,7 +3429,6 @@ S'agissant de la catégorie 32, les écarts en réalisation 2015 liés aux erreu
 Rappel du schéma d’emplois 2015 en ETP -6
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2015 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 95 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -3553,7 +3464,6 @@ Le CIFAD est financé principalement par une subvention pour charges de service 
 La subvention pour charges de service public notifiée en début d'exercice pour un montant de 0,40 M€ a été complétée par un complément de subvention alloué sur les crédits de la MILDECA à hauteur de 0,02 M€, afin de permettre la réalisation du programme de travail 2015 de l'opérateur, essentiel à la lutte contre le trafic de drogues en zone Caraïbes.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLR 2015 -->
 
 ### COMPTE FINANCIER 2015 DE L’OPÉRATEUR
 
@@ -3614,7 +3524,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2015 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 97 -->
 
 La prévision 2015 pour les dépenses de fonctionnement présente un écart par rapport à la consommation effective. Comme indiqué supra, cet écart s'explique par le financement complémentaire apporté par la MILDECA en cours d'exercice 2015 et par une erreur de budgétisation.
 
@@ -3659,7 +3568,6 @@ Le musée de l'Ordre de la Libération a été inauguré le 19 novembre 2015 sui
 L'écart entre le montant de subvention pour charges de service public prévu en LFI 2015et la subvention effectivement octroyée représente un montant de 0,03 M€ en AE et CP, correspondant à la quote-part appliquée au CNCCL dans la constitution de la mise en réserve initiale du programme 129.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLR 2015 -->
 
 La dotation en fonds propres versée en 2015 correspond au solde de la dotation notifiée en 2013 pour financer les travaux de rénovation du musée de l'Ordre de la Libération (4 M€ sur un total notifié de 9 M€) et à un complément de dotation notifié en 2015 pour ce même projet (1,5 M€).
 
@@ -3712,7 +3620,6 @@ Les différences constatées entre le budget initial 2015 et le compte financier
 L'écart constaté entre le programmation et la consommation 2015 est lié au retard pris en 2014 dans la réalisation des travaux de rénovation du musée de l'Ordre de la Libération et au report de la charge correspondante en 2015.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2015 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 99 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -3760,7 +3667,6 @@ La Grande chancellerie de la Légion d’honneur (GCLH) a atteint les objectifs 
 - la qualité du service, en améliorant la conservation et la présentation des collections dans le musée de la Légion d’honneur. Le nombre de visiteurs s’est élevé à 50 111en 2015 (contre 58 195 en 2014). Cette baisse de fréquentation s'explique par des travaux de réaménagement qui ont conduit à la fermeture de certaines salles du musée ;
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLR 2015 -->
 
 - la fréquentation du site Internet, avec 44 000 visites en décembre 2015 contre 30 000 en décembre 2014 ;
 
@@ -3802,7 +3708,6 @@ La subvention pour charges de service public versée à la Grande chancellerie d
 (1) voté
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2015 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 101 -->
 
 <!-- tableau id=p101-t130 pages=101 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -3847,7 +3752,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLR 2015 -->
 
 <!-- tableau id=p102-t138 pages=102 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3889,7 +3793,6 @@ L'IHEDN réunit des responsables de haut niveau appartenant aux différents sect
 En outre, des thèmes d’études définis à partir des domaines d’actualité ainsi que des exercices de « mise en situation » de prise de décision dans un environnement stratégique, de rédaction collective et de « notes de position » destinées à de hautes autorités, complètent l’offre pédagogique.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2015 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 103 -->
 
 <!-- tableau id=p103-t157 pages=103 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -3941,7 +3844,6 @@ Le budget initial, adopté en conseil d’administration du 17 novembre 2014, in
 (1) voté
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLR 2015 -->
 
 Les recettes ont été encaissées à hauteur de 9 718 153 €, soit 95 % des ressources prévues au budget initial 2015. Outre la subvention pour charges de service public, l'IHEDN a perçu des ressources propres liées notamment à la vente de prestations et qui se décomposent entre des ventes issues du secteur public pour 1 M€ et des ventes de prestations issues du secteur privé pour 0,8 M€.
 
@@ -4003,7 +3905,6 @@ La lettre-plafond du 24 juillet 2014 a fixé les plafonds et schémas d'emploi s
 - 92 ETPT soit - 2 ETP pour 2017.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2015 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 105 -->
 
 Les dépenses de personnel se sont élevées à 6,7 M€ pour 2015. La consommation a été de 91,65 ETPT pour un plafond d'emplois de 96 ETPT.
 
@@ -4043,7 +3944,6 @@ Un budget rectificatif, vote par le conseil d'administration du 27 novembre 2015
 Un second budget rectificatif d'urgence a été adopté par le conseil d'administration du 11 décembre 2015 afin de diminuer la subvention pour charges de service public à hauteur de 500 000 €. Le montant de la subvention pour charges de service public effectivement versée en 2015 s'élève ainsi à 6 829 112 €.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLR 2015 -->
 
 ### COMPTE FINANCIER 2015 DE L’OPÉRATEUR
 
@@ -4106,7 +4006,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2015 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 107 -->
 
 <!-- tableau id=p107-t150 pages=107 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -4142,7 +4041,6 @@ Les dépenses immobilières demeurent le poste le plus important malgré la ren�
 Des efforts ont été consentis sur le fonctionnement courant de l'opérateur pour maintenir au maximum le périmètre des études, cœur de métier de l'OFDT. Les dépenses de fluide ont notamment été revues à la baisse tout comme les frais de mission.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLR 2015 -->
 
 <!-- tableau id=p108-t157 pages=108 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -4196,7 +4094,6 @@ Cependant, la subvention pour charges de service public a été minorée par arr
 (1) voté
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2015 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 109 -->
 
 ### Compte de résultat
 
@@ -4242,7 +4139,6 @@ Avertissement
 Le plafond d'emploi et le schéma d'emploi 2015 ont été respectés. L'emploi hors plafond correspond au projet REITOX (réseau européen d'information sur les drogues et les toxicomanies). L'ETPT rémunéré par l'État correspond à la mise à disposition de 3 agents internes en santé publique au cours de l'exercice 2015.
 
 <!-- p. 111 -->
-<!-- entete-page: PROGRAMME 308 -->
 
 # Protection des droits et libertés
 
@@ -4260,7 +4156,6 @@ Le plafond d'emploi et le schéma d'emploi 2015 ont été respectés. L'emploi h
 <!-- /sommaire -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Protection des droits et libertés Programme n° 308 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -4297,7 +4192,6 @@ Enfin, la part des bénéficiaires de l’obligation d’emploi prévue par la l
 Du point de vue du contribuable, le Défenseur des droits, la CNIL et le CSA ont porté un objectif d’optimisation de la gestion des fonctions support, composé d’indicateurs relatifs à l’efficience bureautique, à la gestion immobilière ainsi qu’à celle des ressources humaines. Les résultats obtenus témoignent, pour l’ensemble de ces entités, de la recherche d’une meilleure maîtrise des dépenses publiques. Le Défenseur des droits, le CSA et la Commission d’accès aux documents administratifs (CADA) ont rendu compte du nombre de dossiers de réclamation traités annuellement par chaque agent en charge du traitement. Pour l’ensemble de ces autorités les résultats s’apprécient de manière notable par rapport à 2014.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2015 RAPPORT ANNUEL DE PERFORMANCES Protection des droits et libertés Programme n° 308 113 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4336,7 +4230,6 @@ Du point de vue du contribuable, le Défenseur des droits, la CNIL et le CSA ont
 ### INDICATEUR 5.4 Part des bénéficiaires de l'obligation d'emploi prévue par la loi n°87-517 du 10 juillet 1987
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4375,7 +4268,6 @@ Sources des données : les données sont fournies respectivement par le secréta
 Mode de calcul : les résultats sont obtenus à partir du quotient suivant : Numérateur : nombre de dossiers traités par an (5906) Dénominateur : nombre d’ETPT d’agents traitant (7,6 source DSAF)
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 115 -->
 
 ### INDICATEUR 1.2 Délai moyen d'instruction des dossiers
 
@@ -4425,7 +4317,6 @@ Sources des données : les données sont fournies par le service informatique de
 Mode de calcul : les résultats, exprimés en jours calendaires, sont obtenus à partir du quotient suivant : Numérateur : somme des délais d’instruction (différence entre la date d’arrivée de la plainte et sa date de clôture) des plaintes clôturées sur le mois considéré. Dénominateur : nombre de plaintes clôturées sur le mois considéré.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 Contrôle général des lieux de privation de libertés
 
@@ -4478,7 +4369,6 @@ Sources des données : les données sont fournies par le département Recevabili
 Mode de calcul : une requête ciblée sur AGORA permet de recenser tous les dossiers traités au cours de l’année écoulée et dans lesquels soit une atteinte à un droit à une liberté a été établie soit la situation du réclamant a été jugée préoccupante et pour lesquels un règlement amiable a été proposé. On calcule ensuite, parmi ces dossiers, ceux qui ont été suivis d’effet, étant précisé qu’un règlement amiable réussi intervient généralement après des échanges informels avec le mis en cause et le réclamant, mais qu’il peut aussi faire suite à une décision formalisée (c’est le cas pour les recommandations et les demandes de poursuites disciplinaires).
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 117 -->
 
 Sous-indicateur : « Taux de jugements qui confirment les observations en justice du Défenseur des droits »
 
@@ -4517,7 +4407,6 @@ La CADA ne contrôle pas a priori le flux des demandes qui lui sont adressées �
 C’est pourquoi, l'activité de la CADA ne peut être appréciée seulement à travers une logique de plus grande « productivité » des agents dans le traitement des dossiers. La CADA vise avant tout un nombre d’affaires par agent compatible avec la qualité de service attendu par les usagers – particuliers et autorités publiques. L’aide qu’apportent ponctuellement les 3 à 5 stagiaires que la CADA accueille annuellement permet d'atténuer la pression sur les agents rédacteurs.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 Les prévisions de réalisation sont toutefois bien supérieures aux prévisions initiales. En effet, tant sur le traitement des dossiers instruits que non instruits, les saisines de la CADA ont été en très forte augmentation (plus de 20 % sur l’ensemble des entrées) sur l’année 2015. L’indicateur, en amélioration, du nombre de dossiers traités à effectifs constants mérite d’autant plus d’être souligné.
 
@@ -4554,7 +4443,6 @@ Depuis le 3 octobre 2015, la Commission nationale de contrôle des techniques de
 En outre, dans les cas d’urgence absolue, la loi a désormais prévu que le Premier ministre pouvait accorder des autorisations sans consulter la CNCTR (article L. 821-5 du code). Toutefois certaines demandes, signalées comme prioritaires sans atteindre un degré d’urgence absolue, continuent d’être traitées par la CNCTR dans un délai très inférieur au délai légal et semblable à celui de quarante minutes que la CNCIS s’engageait à respecter.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 119 -->
 
 Commission nationale de l'informatique et des libertés
 
@@ -4591,7 +4479,6 @@ Contrôleur général des lieux de privation de liberté
 En 2015, le délai moyen de traitement des saisines a été amélioré par rapport à la cible qui avait été volontairement fixée de manière assez large, compte tenu de la croissance du nombre des saisines à traiter. Ce résultat a été rendu possible par la création de deux postes supplémentaires de contrôleurs en charges des saisines, désormais au nombre de 7. Toutefois, la vacance prolongée de l’emploi de directeur des affaires juridiques en charge du pilotage du pôle saisines a obéré les résultats sur le délai de traitement des saisines.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ### Nombre de lieux contrôlés
 
@@ -4625,7 +4512,6 @@ La réalisation 2015 du taux de résolution amiable des réclamations et du taux
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 121 -->
 
 Commentaires techniques
 
@@ -4687,7 +4573,6 @@ Sources des données :les données sont fournies par la direction juridique du C
 - l’audition du Président et des membres du Conseil par les commissions de chacune des deux chambres du Parlement ;
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 - des interventions publiques régulières ;
 
@@ -4730,7 +4615,6 @@ Ces efforts se poursuivront, à moyens constants, et porteront sur les marges de
 La cible pour les années 2016 et 2017 est raisonnablement fixée à 70 jours (cf. PAP 2016). Il convient en effet de souligner que les délais d’instruction des demandes d’avis ou d’autorisation ne dépendent pas uniquement de la CNIL et sont tributaires de la complétude du dossier reçu, ainsi que des délais et de la qualité des réponses apportées par ses interlocuteurs à ses éventuelles demandes complémentaires.
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 123 -->
 
 ### Contribution aux rapports gouvernementaux, aux projets de loi, et au débat public
 
@@ -4755,7 +4639,6 @@ Conseil supérieur de l'audiovisuel
 La réalisation 2015 est légèrement supérieure à la prévision. Si elle est inférieure à la réalisation 2014 c’est parce que le Conseil a choisi de ne pas proposer dans son rapport d’activité de modifications législatives ou réglementaires. Il est anticipé un maintien de cette tendance pour les années à venir.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ### OBJECTIF N° 3
 
@@ -4828,7 +4711,6 @@ Pour la radio, ce nombre correspond :
 Pour la télévision, il s’agit de la somme des fréquences et des caractéristiques techniques de diffusions modifiées en TNT
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 125 -->
 
 Sous-indicateur 3 : « Nombre d’études de planification de fréquences effectuées »
 
@@ -4875,7 +4757,6 @@ Enfin, le Conseil travaille aussi sur des saisines externes, telles que, par exe
 La différence observée entre la prévision actualisée 2015 (PAP 2016) et la réalisation 2015 concernant le sous-indicateur 2 résulte du nombre important de demandes de modification des normes de diffusion rendues possibles à compter de 2013 et présentées en 2014 par les éditeurs autorisés en radio numérique terrestre (RNT). Ces demandes ont provoqué un effet ponctuel d’augmentation du volume de modifications traitées. S’agissant des nouveaux services, l’actualisation 2015 est fondée sur le constat des déclarations de services sur internet.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ### Télévision
 
@@ -4914,7 +4795,6 @@ Sources des données : les données représentatives sont fournies par le titula
 Mode de calcul : pourcentage cumulé des correspondants se déclarant « très satisfaits » ou « satisfaits » de la qualité de service rendu par la CNIL.
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 127 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -4956,7 +4836,6 @@ En particulier, la CNIL continuera à développer ses actions de communication a
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 Commentaires techniques
 
@@ -5014,7 +4893,6 @@ Sous-indicateur 2 : « ratio d’entretien courant / SUB CSA »
 Sources des don nées : les données sont fournies par la direction administrative, financière et des systèmes d’information du CSA
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 129 -->
 
 Mode de calcul :
 
@@ -5073,7 +4951,6 @@ Modalités de calcul : les résultats sont obtenus à partir du quotient suivant
 - Numérateur : effectif gérant (ETPE) : 11,1 - Dénominateur : effectif géré (personnes physiques) : 324 (sont inclus, en équivalent temps plein, toutes les personnes gérées par le pôle RH : les stagiaires, les délégués, les collaborateurs non permanents ainsi que les personnels mis à disposition)
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 Conseil supérieur de l'audiovisuel
 
@@ -5134,7 +5011,6 @@ Défenseur des droits
 L’acquisition de matériel pour le renouvellement total du parc informatique a été réalisée en 2013 ; en 2015, seuls quelques compléments et renouvellements ont été réalisés, compte tenu de la création d’un nouveau département au sein de l’institution.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 131 -->
 
 Conseil supérieur de l'audiovisuel
 
@@ -5169,7 +5045,6 @@ Commission nationale de l'informatique et des libertés
 La CNIL réalise son objectif de maîtrise du coût d’entretien courant à 100€/m² par une politique de limitation du périmètre de dépense en volume. Hors fluctuation des coûts liés au déménagement, la prévision 2016 est maintenue.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 Toutefois, l’atteinte de la valeur cible ne saurait être garantie au-delà de l’exercice 2015. En effet, le déménagement de la CNIL sur le site Fontenoy courant juillet 2016 modifie substantiellement les déterminants du ratio tant dans la variation de la dépense que dans la superficie des locaux. À ceci s’ajoute l’hypothèse d’une consommation simultanée sur les deux sites, étendant le calcul du ratio 2016 sur plus de 13 mois.
 
@@ -5206,7 +5081,6 @@ Or, les autorités administratives indépendantes ne sont pas soumises actuellem
 Toutefois, il est à noter que l’assujettissement des juridictions, des autorités administratives indépendantes et des groupements d’intérêt public fait l’objet d’une disposition dans le projet de loi relative à la déontologie en cours. Le
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 133 -->
 
 Défenseur des droits est hors champ de ce dispositif dans la mesure où pour l’assujettir il conviendrait de mettre en œuvre une loi organique. Toutefois, la DGAFP considère que le Défenseur des droits pourrait intégrer de sa propre initiative le dispositif FIPHFP, s’il le souhaite, en même temps que les autres autorités administratives indépendantes.
 
@@ -5229,7 +5103,6 @@ La baisse du ratio en 2015 est due à un effet combiné de l’augmentation des 
 Une poursuite des démarches engagées depuis 2011 est prévue en 2016 ainsi que de favoriser l’identification et l’accompagnement d’agents non déclarés, en vue d’obtenir la reconnaissance de la qualité de travailleur handicapé. Le médecin de prévention est associé à la démarche.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Protection des droits et libertés Programme n° 308 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5262,7 +5135,6 @@ Une poursuite des démarches engagées depuis 2011 est prévue en 2016 ainsi que
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Protection des droits et libertés Programme n° 308 135 -->
 
 <!-- tableau id=p135-t232 pages=135 lignes="Prévision LFI 2015|Consommation 2015" -->
 - **Titre** : 2015 / CRÉDITS DE PAIEMENT
@@ -5291,7 +5163,6 @@ Une poursuite des démarches engagées depuis 2011 est prévue en 2016 ainsi que
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Protection des droits et libertés Programme n° 308 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -5342,7 +5213,6 @@ Une poursuite des démarches engagées depuis 2011 est prévue en 2016 ainsi que
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Protection des droits et libertés Programme n° 308 137 -->
 
 <!-- tableau id=p137-t237 pages=137 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -5379,7 +5249,6 @@ Une poursuite des démarches engagées depuis 2011 est prévue en 2016 ainsi que
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Protection des droits et libertés Programme n° 308 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -5421,7 +5290,6 @@ Une poursuite des démarches engagées depuis 2011 est prévue en 2016 ainsi que
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Protection des droits et libertés Programme n° 308 139 -->
 
 <!-- tableau id=p139-t138 pages=139 -->
 - **Titre** : OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
@@ -5443,7 +5311,6 @@ Une poursuite des démarches engagées depuis 2011 est prévue en 2016 ainsi que
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5496,7 +5363,6 @@ Les crédits ont été modifiés par amendements votés par l'Assemblée nationa
 - l'amendement n° 254 a également minoré de 68 314 € en AE et CP les crédits hors titre 2 afin de gager les mesures décidées lors des débats. Le montant total des crédits inscrits en loi de finances initiale pour 2015 s'élève donc à 37 960 097 € en AE et CP sur le titre 2, 59 903 661 € en AE et 60 342 869 € en CP hors titre 2.
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 141 -->
 
 ### MODIFICATIONS DE MAQUETTE
 
@@ -5537,7 +5403,6 @@ Toutefois, des rattachements sont intervenus en cours de gestion 2015 pour un mo
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 #### Réserve de précaution
 
@@ -5588,7 +5453,6 @@ Aucune mesure de fongibilité asymétrique n'a été mise en œuvre lors de la g
 Le montant des dépenses figurant dans la colonne réalisation 2015 du tableau « Dépenses de personnel » ne prend pas en compte les dépenses de CAS Pensions, les dépenses liées aux collaborations (collaborateurs occasionnels ne décomptant pas du plafond d’emplois, pour 1 136 628 €) ainsi que les dépenses hors PSOP (qui ne peuvent pas être ventilées par catégories d’emploi, pour 241 935 € hors contribution au CAS Pensions).
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 143 -->
 
 La consommation des crédits de titre 2 en 2015 est répartie comme suit :
 
@@ -5640,7 +5504,6 @@ Le schéma d'emplois réalisé (28,7 ETP) s'explique notamment par  :
 - la poursuite de la montée en puissance de la Commission nationale informatique et libertés compte tenu de l'augmentation des traitements des données à caractère personnel (+7,2 ETP) ;
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 - la croissance de l’activité de conseil et de contrôle de la Haute autorité pour la transparence de la vie publique (+ 7 ETP) suite à l'adoption de la loi du 11 octobre 2013 relative à la transparence de la vie publique ;
 
@@ -5691,7 +5554,6 @@ Le schéma d'emplois réalisé (28,7 ETP) s'explique notamment par  :
 L’effectif comporte une majorité de contractuels (75 %). Dans les services concernés, les contractuels exercent leurs fonctions en majorité dans des métiers pour lesquels il n’existe pas de filière organisée au sein de la fonction publique et notamment les métiers de la communication, de la publication et de l’informatique de haut niveau.
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 145 -->
 
 La répartition des catégories de titulaires fait ressortir un taux de catégorie A+ et A de 15 % sur l'effectif total et de 59 % sur l'effectif des seuls titulaires. Cette proportion particulièrement forte est observée pour le Contrôleur général des lieux de privation de liberté. Ceci est dû à leur activité de régulation et de médiation, activité porteuse pour les catégories supérieures de la fonction publique. A l’inverse, les actions 06 « Autres autorités indépendantes » et 07 « Sécurité et protection des libertés » présentent un fort taux de catégorie B et C, puisque la majorité des effectifs titulaires est composée de personnel de soutien, les autres membres étant rémunérés au titre de collaborations. La forte proportion de contractuels de la CNIL et du Défenseur des droits est liée aux compétences extrêmement ciblées en rapport avec l’objet des études qui leurs sont confiées.
 
@@ -5741,7 +5603,6 @@ La répartition des catégories de titulaires fait ressortir un taux de catégor
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Le montant de la contribution de l’employeur au compte d’affectation spéciale (CAS) Pensions a été de 2 908 645 € au titre des personnels civils, calculé sur la base d'un taux de 74,6 %, et de 68 979 € au titre des personnels militaires, calculé sur la base d'un taux de 126,07 %. Le montant de la cotisation employeur à la caisse nationale d'allocations familiales (CNAF) du programme « Protection des droits et des libertés » au titre de l'année 2015 est de 1 186 766 €. Le montant de la cotisation employeur au fonds national d'aide au logement (FNAL) est de 113 131 €.
 
@@ -5794,7 +5655,6 @@ S’agissant des principaux facteurs d’évolution de la masse salariale, le d�
 - la somme « Autres » dans les autres variations des dépenses de personnel correspond principalement à la variation des dépenses hors PSOP telles que les mises à disposition contre-remboursement et à la variation des dépenses de collaborations pour un montant de -187 262 €.
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 147 -->
 
 <!-- tableau id=p147-t136 pages=147 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -5848,7 +5708,6 @@ Le GVT positif dont le montant est de 376 717 € représente un taux de 1,12 %.
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 La ligne « Autres » est essentiellement composée des dépenses de secours attribués à certains agents du Défenseur des droits (DDD) et de la Commission nationale de l'informatique et des libertés (CNIL).
 
@@ -5869,7 +5728,6 @@ La ligne « Autres » est essentiellement composée des dépenses de secours att
 La ligne « Autres » est principalement composée des dépenses pour les vœux, l'arbre de Noël, les chèques cadeaux ainsi que les chèques emploi service universel.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 149 -->
 
 <!-- tableau id=p149-t161 pages=149 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -5905,7 +5763,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2015 + reports 2014 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -5951,7 +5808,6 @@ Les structures concernées par des restes à payer significatifs sont les suivan
 L'augmentation de 5,4 M€ des restes à payer entre le 31 décembre 2014 et le 31 décembre 2015 s'explique principalement par le réengagement des baux du Défenseur des droits, de la CNIL et du CGLPL en 2015.
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 151 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5987,7 +5843,6 @@ La consommation sur titre 3 de la CNIL est de 8 684 071 € en AE et 4 454 352 �
 - des projets métiers pour un montant de 0,8 M€ en AE et 0,6 M€ en CP rendu nécessaire par l’augmentation de la charge de travail et l’évolution des missions de la CNIL évoquées ci-dessus. La CNIL a ainsi procédé à la refonte de son schéma directeur des systèmes d’information (0,3 M€ AE et 0,2 M€ en CP), notamment à la refonte de son site internet et la création de l’outil « CNIL direct » décrit ci-dessus, a adapté son logiciel métier et a développé une solution de gestion électronique des documents (0,4 M€ en AE et 0,3 M€ en CP). En sus, dans le cadre de ses missions d’information, de conseil et de proposition, la commission a mené des études sur l’usage du numérique, les data economics ainsi que sur des nouvelles technologies en rapport avec le numérique, notamment les appareils connectés (0,1 M€ en AE et CP) ;
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 - des dépenses liées aux missions de veille au respect de la loi Informatique et libertés pour un montant de 0,2 M€ en AE et CP ;
 
@@ -6031,7 +5886,6 @@ Les dépenses d’intervention retracent les cotisations annuelles versées aux 
 Créé par la loi n° 89-25 du 17 janvier 1989 modifiant la loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication, le Conseil supérieur de l’audiovisuel (CSA) a pour mission de garantir la liberté de communication audiovisuelle en France. La loi du 30 septembre 1986, modifiée à de nombreuses reprises, lui confie de larges responsabilités, parmi lesquelles la protection des mineurs, le respect de l'expression pluraliste des courants d'opinion, l’organisation des campagnes électorales à la radio et à la télévision, la rigueur dans le traitement de l'information, l’attribution des fréquences aux opérateurs, le respect de la dignité de la personne humaine, la protection des consommateurs. De plus, le Conseil est chargé de « veiller à la défense et à l’illustration de la langue et de la culture françaises » sur les antennes. Il a également pour missions de rendre les programmes de la télévision accessibles aux personnes souffrant d'un handicap auditif ou visuel, de veiller à la représentation de la diversité de notre société dans les médias, de contribuer aux actions en faveur de l’environnement et de la protection de la santé de la population, etc.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 153 -->
 
 Plus récemment, les lois organique et ordinaire n° 2013-1026 et n° 2013-1028 du 15 novembre 2013 relatives à l’indépendance de l’audiovisuel public ont accru les missions du Conseil. Ces lois restituent au Conseil le pouvoir de nomination des présidents des sociétés nationales de programme. La loi n° 2013-1028 du 15 novembre 2013 renforce les compétences du Conseil en matière de régulation économique du secteur audiovisuel, par le recours notamment aux études d’impact.
 
@@ -6064,7 +5918,6 @@ La consommation négative en crédits de paiement correspond à un rétablisseme
 La consommation négative en crédits de paiement correspond à un rétablissement de crédits avancés lors de l'exercice 2014 dans le cadre de commandes effectuées auprès de l'UGAP. Cette opération résulte du passage du CSA en autorité publique indépendante, qui a nécessité de procéder à un solde des comptes tiers établis auparavant au bénéfice du BOP, le CSA ayant désormais une gestion budgétaire et comptable en dehors du système comptable de l’État.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p154-t150 pages=154 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -6106,7 +5959,6 @@ La consommation des principaux postes de dépenses s’établit ainsi :
 - frais de communication (0,1 M€ en AE et CP) ;
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 155 -->
 
 - fonctionnement courant (0,2 M€ en AE et CP) : ce poste intègre les dépenses de fluides, les frais de télécommunications, les dépenses informatiques, les dépenses d’entretien courant, les frais de traduction et les gratifications de stagiaires. Du fait de l’extension immobilière et de la croissance des effectifs de l’institution, les dépenses d’équipement et d’informatique ont également présenté une augmentation (en AE et CP). Une remise à niveau de l’architecture informatique du CGLPL a ainsi été amorcée en 2015 avec la réalisation des chantiers suivants : changement du service de messagerie, création d’un espace de travail partagé, extension du réseau sur la nouvelle emprise et achat de nouveaux postes de travail.
 
@@ -6152,7 +6004,6 @@ Les crédits de paiement consommés en 2015 par le CCNE correspondent principale
 - à diverses autres dépenses liées au cœur de métier du CCNE (frais de réceptions, séminaires, dépenses de formations, etc.) pour 98 000 €.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Enfin, une partie des dépenses de fonctionnement courant correspond à des prestations fournies par la DSAF et a fait l'objet en 2015 d'un remboursement par le CCNE pour un montant de 28 494 € en AE et CP.
 
@@ -6204,7 +6055,6 @@ Au titre des subventions relatives aux prix des droits de l'Homme attribués par
 L’année 2015 a constitué une année de transition, ce que reflète l'exécution budgétaire. Elle a en effet été marquée par une réforme législative importante en matière de renseignement : le Parlement a voté deux lois, la loi n°2015-912 du 24 juillet 2015 relative au renseignement et la loi n°2015-1556 du 30 novembre 2015 relative aux mesures de surveillance des communications électroniques internationales.
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 157 -->
 
 En application de la première loi, la Commission nationale de contrôle des interceptions de sécurité (CNCIS) a cédé la place le 3 octobre 2015 à la Commission nationale de contrôle des techniques de renseignement (CNCTR). Composée de neuf membres au lieu de trois, cette autorité administrative indépendante est également dotée par les deux lois de compétences plus larges que la CNCIS, puisqu’elle contrôle l’autorisation et la mise en œuvre de toutes les techniques de renseignement mentionnées au livre VIII du code de la sécurité intérieure, et non plus seulement des interceptions de sécurité et des géolocalisations en temps réel.
 
@@ -6241,7 +6091,6 @@ Ces dépenses correspondent à des frais de fonctionnement courant : frais d'aff
 Une partie des dépenses de fonctionnement courant correspond à des prestations de la direction des services administratifs et financiers du Premier ministre qui ont donné lieu en 2015 à un remboursement par la CCSDN pour un montant de 28 578 €.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p158-t162 pages=158 -->
 - **Titre** : ACTION N° 09 Défenseur des droits
@@ -6287,7 +6136,6 @@ Les principaux postes de cet exercice en crédits de paiement sont relatifs aux 
 - dépenses liées aux études, aux prestations juridiques et intellectuelles : 0,4 M€ ; la diminution de ce poste de dépenses est principalement liée à l’effort réalisé en interne de suppléer la représentation d’avocat dans certaines affaires par des personnels compétents et impliqués dans les dossiers d’instruction dont l’institution a la charge ; par ailleurs, des délais complémentaires aux études engagées précédemment ont été nécessaires, repoussant leur mise en paiement au-delà de 2015.
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 159 -->
 
 <!-- tableau id=p159-t200 pages=159 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -6325,12 +6173,10 @@ Les crédits de fonctionnement de la Haute autorité pour la transparence de la 
 - les dépenses de fonctionnement courant pour un montant de 0,4 M€ en CP regroupant le remboursement des dépenses de fonctionnement de l’année 2014 et le paiement des dépenses 2015, notamment l’achat d’équipement, les fournitures de bureau, les formations, les gratifications des stagiaires, les dépenses d’action sociale ;
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 - les dépenses informatiques et téléphoniques pour un montant de 0,2 M€ en CP correspondant à l’achat de matériel informatique et téléphonique, à des frais d’hébergement et à des prestations d’audit de sécurité pour le site de télédéclaration et d’assistance à maîtrise d’ouvrage pour un outil de veille.
 
 <!-- p. 161 -->
-<!-- entete-page: PROGRAMME 333 -->
 
 # Moyens mutualisés des administrations déconcentrées
 
@@ -6348,7 +6194,6 @@ Les crédits de fonctionnement de la Haute autorité pour la transparence de la 
 <!-- /sommaire -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Moyens mutualisés des administrations déconcentrées Programme n° 333 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -6389,7 +6234,6 @@ Dans ce contexte, la stratégie du programme a été adaptée aux nouveaux enjeu
 ### INDICATEUR 2.1 Taux de féminisation des postes de direction
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2015 Moyens mutualisés des administrations déconcentrées OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 333 163 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6446,7 +6290,6 @@ Mode de calcul :
 - Dénominateur : nombre d’ETPT (équivalent temps plein travaillé) des DDI.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Moyens mutualisés des administrations déconcentrées Programme n° 333 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ### INDICATEUR 1.3 transversal Optimisation de l’occupation de l’immobilier de bureau
 
@@ -6490,7 +6333,6 @@ INDICATEUR 1.1 Ratio d’efficience bureautique L’exécution 2015 révèle un 
 INDICATEUR 1.2 Dépenses de fonctionnement par agent La cible relative aux effectifs est atteinte. En revanche, le ratio par agent a augmenté de 0,5 % par rapport à 2014. Ce coût complet par agent comprend les dépenses réalisées sur le BOP central pour le compte des DDI. Cette part représente 101 €/ETPT en 2015, contre 69 €/ETPT en 2014. Par ailleurs, certaines dépenses ne sont pas corrélées directement au nombre d'agent (nettoyage, gardiennage, frais postaux ou frais liés aux véhicules). L'évolution par poste de dépense est détaillée dans la justification au premier euro de l'action 01.
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2015 Moyens mutualisés des administrations déconcentrées OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 333 165 -->
 
 INDICATEUR 1.3 Optimisation de l’occupation de l’immobilier de bureau Les données relatives à l'occupation de l'immobilier sont issues des éléments déclaratifs des secrétaires généraux pour les affaires régionales dans l'objectif des mises à disposition de crédits. S'agissant du ratio d'optimisation de l'occupation de l'immobilier de bureau, le nombre de mètres carrés par poste est en augmentation de 3,9 % entre 2014 et 2015. En effet, les effectifs n'ont pas diminué de façon proportionnelle. Parallèlement, il apparaît une diminution du ratio d'entretien courant par mètre carré de SUN  de 7,6 % entre 2014 et 2015. Cette baisse est liée notamment à la sous-exécution des fluides. L'évolution par poste de dépense est détaillée dans la justification au premier euro de l'action 02.
 
@@ -6529,7 +6371,6 @@ Il convient de prendre en compte que cet indicateur repose sur des viviers de ca
 Le taux de féminisation global des emplois pris en compte est ainsi passé de 23,6 % en 2014 à 24,7 % en 2015.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Moyens mutualisés des administrations déconcentrées Programme n° 333 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -6572,7 +6413,6 @@ Le taux de féminisation global des emplois pris en compte est ainsi passé de 2
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Moyens mutualisés des administrations déconcentrées Programme n° 333 167 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -6611,7 +6451,6 @@ Consommations sur le titre 4 : 3
 Consommations sur le titre 4 : 3
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Moyens mutualisés des administrations déconcentrées Programme n° 333 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 <!-- tableau id=p168-t237 pages=168 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -6653,7 +6492,6 @@ Consommations sur le titre 4 : 3
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Moyens mutualisés des administrations déconcentrées Programme n° 333 169 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -6702,7 +6540,6 @@ Consommations sur le titre 4 : 3
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Moyens mutualisés des administrations déconcentrées Programme n° 333 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 <!-- tableau id=p170-t150 pages=170 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
@@ -6758,7 +6595,6 @@ Consommations sur le titre 4 : 3
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2015 Moyens mutualisés des administrations déconcentrées JUSTIFICATION AU PREMIER EURO Programme n° 333 171 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6807,7 +6643,6 @@ Le montant des crédits inscrits au projet de loi de finances s'élevait à 493,
 La dotation initiale en crédits de titre 2 d’un montant de 106,5 M€ en AE et en CP est diminuée d'un montant de 2,7 M€ en AE et en CP sous l'effet du décret n°2015-1545 du 27 novembre 2015 portant annulation de crédits à titre d'avance. Au 31 décembre 2015, les crédits ouverts se portent à 103,8 M€ en AE et en CP.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Moyens mutualisés des administrations déconcentrées Programme n° 333 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### Hors titre 2
 
@@ -6850,7 +6685,6 @@ Les crédits ouverts en LFI ont été abondés par le rattachement de fonds de c
 - 3,42 M€ en AE et en CP au titre de l’attribution de produits n° 12-2-2-00132 « Produits de cession de biens mobiliers bénéficiant aux administrations déconcentrées ». Cette ressource provient principalement des cessions de véhicules.
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2015 Moyens mutualisés des administrations déconcentrées JUSTIFICATION AU PREMIER EURO Programme n° 333 173 -->
 
 La consommation de ces ressources s'élève à :
 
@@ -6901,7 +6735,6 @@ Le schéma de fin de gestion a vu s'opérer un surgel en novembre 2015 de 1,5 M�
 Au titre de la fongibilité, un mouvement de 0,5 M€ en CP a été réalisés en provenance de l'action 01 à destination de l'action 02. Ce mouvement entre l'action 01 et l'action 02 a permis la couverture de travaux courants du locataire.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Moyens mutualisés des administrations déconcentrées Programme n° 333 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p174-t145 pages=174 -->
 - **Titre** : EMPLOIS ET DÉPENSES DE PERSONNEL
@@ -6947,7 +6780,6 @@ La consommation des crédits de titre 2 est répartie comme suit :
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2015 Moyens mutualisés des administrations déconcentrées JUSTIFICATION AU PREMIER EURO Programme n° 333 175 -->
 
 <!-- tableau id=p175-t150 pages=175 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -7003,7 +6835,6 @@ La consommation 2015 s'établit à 812 ETPT.
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Moyens mutualisés des administrations déconcentrées Programme n° 333 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p176-t140 pages=176 -->
 Ventilation des emplois - Réalisation 2015 Catégories d'emplois
@@ -7075,7 +6906,6 @@ Le montant de la contribution de l’employeur au compte d’affectation spécia
 <!-- /tableau -->
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2015 Moyens mutualisés des administrations déconcentrées JUSTIFICATION AU PREMIER EURO Programme n° 333 177 -->
 
 Les précisions suivantes peuvent être apportées :
 
@@ -7114,7 +6944,6 @@ Les précisions suivantes peuvent être apportées :
 La mesure indemnitaire de 200 000 € prévue en loi de finances 2015 a été consommée à hauteur de 153 200 €. Ces crédits ont permis de poursuivre la politique d'harmonisation des régimes indemnitaires engagée depuis quelques années.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Moyens mutualisés des administrations déconcentrées Programme n° 333 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p178-t150 pages=178 -->
 - **Titre** : PRESTATIONS SOCIALES
@@ -7149,7 +6978,6 @@ La ligne « Autres » comporte notamment, les dépenses liées à l’allocation
 Les dépenses d'action sociale du programme sont résiduelles. Elles concernent les 498 directeurs et directeurs adjoints de DDI. Celles-ci sont principalement constituées des dépenses de restauration pour un montant de 89 764 €, de dépenses de médecine de prévention pour un montant de 76 576 € et de dépenses liées à des manifestations à caractère social, principalement les arbres de Noël pour 136 379 €.
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2015 Moyens mutualisés des administrations déconcentrées JUSTIFICATION AU PREMIER EURO Programme n° 333 179 -->
 
 <!-- tableau id=p179-t161 pages=179 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -7185,14 +7013,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2015 + reports 2014 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Moyens mutualisés des administrations déconcentrées Programme n° 333 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### ANALYSE DES RÉSULTATS
 
 L'endettement du programme 333 décroît de façon régulière du 31/12/2014 à la prévision au 31/12/2016. Cette situation s'explique par le fait que les engagements du programme résultent essentiellement de baux pluriannuels d'une durée moyenne de 5 ans (hors baux exceptionnels supérieurs à 10 ans).
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2015 Moyens mutualisés des administrations déconcentrées JUSTIFICATION AU PREMIER EURO Programme n° 333 181 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -7244,7 +7070,6 @@ Sources :
 Le mouvement observé ces trois dernières années de diminution du coût moyen de fonctionnement par ETPT des directions départementales de la protection des populations (DDPP) et directions départementales de la cohésion sociale et de la protection des populations (DDCSPP) se poursuit, la baisse entre 2014 et 2015 étant respectivement de -4 % et de -2 %.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Moyens mutualisés des administrations déconcentrées Programme n° 333 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Le coût moyen des directions départementales des territoires (DDT) et directions départementales des territoires et de la mer (DDTM) connaît une stagnation de son évolution entre 2014 et 2015. Quant au coût moyen des directions départementales de la cohésion sociale (DDCS), celui-ci est en hausse de 5 % entre 2014 et 2015. Cela est notamment dû à la volonté de rééquilibrage des dotations et à l'harmonisation des coûts moyens.
 
@@ -7277,7 +7102,6 @@ Il est à noter qu'une partie des crédits de l'action 01 est budgétée en titr
 Les dépenses d'acquisition de véhicules sont essentiellement imputées en titre 5. Des achats de vélos sont imputés en titre 3 à hauteur de 0,03 M€ en AE et en CP. La différence est liée à certains frais engendrés par l'utilisation des véhicules dont l'imputation comptable est erronée (0,04 M€ en AE et 0,02 M€ en CP).
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2015 Moyens mutualisés des administrations déconcentrées JUSTIFICATION AU PREMIER EURO Programme n° 333 183 -->
 
 Les frais liés aux véhicules d'un montant de 10,05 M€ en CP correspondent notamment aux dépenses de carburants (44 %), d'entretien, de réparation et de contrôle technique (39 %), de péages et de frais divers de déplacement (11 %), et d'autres frais (location de véhicules : 4 %). Les crédits consommés sont en sous-exécution de 1,25 M€ par rapport à la LFI 2015. Cette évolution s'explique par la diminution du nombre de véhicules, la jeunesse du parc automobile qui limite les dépenses d’entretien ainsi que par la baisse des frais de carburants liés au faible coût du pétrole tout au long de l'année 2015.
 
@@ -7296,7 +7120,6 @@ Les dépenses de bureautiques, moyens d'impression et informatique, comprennent 
 Les dépenses de téléphonie-Internet d'un montant de8,10 M€ en CP sont sur-exécutées de 1,90 M€ par rapport à la LFI. Il est à noter que 1,0 M€ en AE et CP ont été budgétés sur le titre 5 et que seuls 0,59 M€ ont été exécutés sur ce titre. 0,41 M€ ont par conséquent été exécutés sur le titre 3. La sur-exécution provient également de l'exécution de 0,10 M€ relatifs au report de crédits liés à la fin du déploiement du réseau interministériel de l’État (RIE), ainsi que du renouvellement important des autocommutateurs, pour lequel 1,23 M€ en AE et en CP ont été attribués aux services dans le cadre d'une enveloppe nationale mise en place en 2015.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Moyens mutualisés des administrations déconcentrées Programme n° 333 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Les frais de déplacement de 8,00 M€ en CP sont conformes à la LFI. Ce maintien des dépenses est lié notamment à la rationalisation des déplacements et à l'augmentation du recours à la visioconférence.
 
@@ -7332,7 +7155,6 @@ Catégorie Prévision LFI Consommation Prévision LFI Consommation
 <!-- /tableau -->
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2015 Moyens mutualisés des administrations déconcentrées JUSTIFICATION AU PREMIER EURO Programme n° 333 185 -->
 
 La sous-exécution des crédits de titre 5 s'explique par les faibles imputations sur ce titre des dépenses de bureautique, moyens d'impression et informatique et téléphonie et Internet, pour des raisons comptables.Par conséquent, les montants de consommation doivent être analysés au regard de la sur-consommation en titre 3.
 
@@ -7379,7 +7201,6 @@ Les dépenses et le rétablissement de crédits imputées en titre 6 dans la cat
 Les autres dépenses d'intervention imputées dans les catégories « transferts aux entreprises » et « transferts aux autres collectivités » concernent essentiellement des versements aux associations du personnel ou aux restaurants inter-administratifs. Elles correspondent également à un versement à un office public d'habitation à loyer modéré. Ces dépenses doivent s'imputer en titre 6 pour des raisons comptables.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Moyens mutualisés des administrations déconcentrées Programme n° 333 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p186-t175 pages=186 -->
 - **Titre** : ACTION N° 02 Loyers et charges immobilières des administrations déconcentrées
@@ -7423,7 +7244,6 @@ Le mouvement de fongibilité de crédits entre l'action 01 et l'action 02 a ét�
 NB : Pour une meilleure lecture des informations, les termes génériques « sites » ou « sites immobiliers » sont utilisés dans l'ensemble des données suivantes afin de désigner l'ensemble des baux et des mises à disposition des services.
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2015 Moyens mutualisés des administrations déconcentrées JUSTIFICATION AU PREMIER EURO Programme n° 333 187 -->
 
 <!-- tableau id=p187-t155 pages=187 -->
 - **Titre** : Situation du parc immobilier 2014/2015
@@ -7448,7 +7268,6 @@ La hausse du nombre de sites ne correspond pas à une augmentation des implantat
 La hausse du nombre de sites soumis à loyer budgétaire s'explique également par le changement de ces modalités de comptabilisation. En 2014, les sites ont été comptabilisés par service et par bâtiment. En 2015, un même service peut être comptabilisé plusieurs fois suivant le nombre de conventions de mise à disposition le concernant.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Moyens mutualisés des administrations déconcentrées Programme n° 333 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Ces hausses ne doivent toutefois pas masquer les principaux regroupements immobiliers qui ont été opérés par les services en 2015, et notamment :
 
@@ -7498,7 +7317,6 @@ Ces hausses ne doivent toutefois pas masquer les principaux regroupements immobi
 (1) Source : CHORUS - Exécution des crédits au 31 décembre 2015 et résultats d'enquêtes 2014 et 2015 réalisées auprès des SGAR – données déclaratives (2) Déduction en loyers externes des crédits (2 754 258 €) et des surfaces (2 693 m²) relatifs à un contentieux engendrant le paiement d'un site inoccupé. (3) Déduction en loyers externes des crédits (1 044 314 €) et des surfaces (11 673 m²) relatifs à un contentieux engendrant le paiement d'un site inoccupé.
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2015 Moyens mutualisés des administrations déconcentrées JUSTIFICATION AU PREMIER EURO Programme n° 333 189 -->
 
 Sous réserve de la fiabilité des informations déclarées en terme, d'une part, de surface, et, d'autre part, d’effectifs hébergés sur chacun des sites, les coûts d’occupation reflètent dans les grandes lignes et sauf exception, la situation du marché de l’immobilier de chaque région. Les coûts à l'ETPT et mètre carré ne peuvent être qu'indicatifs. Ils sont hétérogènes, notamment du fait de la prise en compte de parkings et de lieux de stockage par certains services.
 
@@ -7557,7 +7375,6 @@ L'exécution par poste de dépenses est retracée dans le tableau ci-dessous. Il
 - la fongibilité réalisée de l'action 01 vers l'action 02, à hauteur de +0,5 M€ en CP.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Moyens mutualisés des administrations déconcentrées Programme n° 333 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p190-t126 pages=190 -->
 | Titre 3 - En M€ | PLF 2015 | LFI 2015 | Exécuté 2015 | Diff Exé-LFI (€) | Variation Exé/LFI (%) |
@@ -7580,7 +7397,6 @@ Les loyers externes d'un montant de 88,63 M€ en CP sont en sous-exécution par
 - Île-de-France : prise à bail pour la direction des routes d’Île-de-France (DIRIF) à Créteil - engagement de 1,6 M€ sur 6 ans ;
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2015 Moyens mutualisés des administrations déconcentrées JUSTIFICATION AU PREMIER EURO Programme n° 333 191 -->
 
 - Midi-Pyrénées : prise à bail de locaux sur un site unique à Rodez pour la direction départementale des territoires (DDT) et pour la direction départementale de la cohésion sociale et de la protection des populations (DDCSPP) de l'Aveyron - engagement de 10,5 M€ sur 9 ans.
 
@@ -7609,7 +7425,6 @@ Les dépenses de collecte et traitement des déchets s'élèvent à 1,7 M€, ce
 Les dépenses d'assurances des bâtiments s'élèvent à1,56 M€, conformément à la LFI.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Moyens mutualisés des administrations déconcentrées Programme n° 333 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p192-t150 pages=192 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -7653,7 +7468,6 @@ Aucune dépense d'intervention n'était prévue en LFI puisque l'action 02 porte
 Les éléments relatifs à l’action 03 sont traités dans la partie « éléments transversaux au programme ».
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2015 Moyens mutualisés des administrations déconcentrées JUSTIFICATION AU PREMIER EURO Programme n° 333 193 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 

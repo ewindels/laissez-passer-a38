@@ -512,7 +512,6 @@ Aux articles 19 et 20, la commission a fixé l’entrée en vigueur des disposit
 Dans un objectif de simplification également, la commission a supprimé l’article 19 bis afin de faire coïncider l’entrée en vigueur du nouveau dispositif de lutte contre le piratage sportif avec la création de l’ARCOM.
 
 <!-- p. 25 -->
-<!-- entete-page: — 25 — -->
 
 # COMMENTAIRES DES ARTICLES
 
@@ -547,7 +546,6 @@ De nouveaux instruments sont fournis à l’autorité, afin de :
 Le présent article opère également un large travail de réécriture et de coordination des dispositions relatives à la protection de la propriété intellectuelle en ligne au sein du code.
 
 <!-- p. 26 -->
-<!-- entete-page: — 26 — -->
 
 I.  LE DROIT EXISTANT
 
@@ -574,7 +572,6 @@ Il y a pourtant des évolutions récentes notables. En premier lieu, le nombre a
 - une plus grande prise de conscience des risques : ainsi que l’association de lutte contre la piraterie audiovisuelle (ALPA) l’a souligné lors de son audition, la chute de la consommation de produits illicites en ligne tient à la fermeture des sites les plus facilement accessibles, grâce à une action juridique résolue. Ainsi, 83 % des consommateurs de contenus illicites ont changé leurs pratiques en raison (1) CNC, « Les principaux chiffres du cinéma en 2018 », 6 mai 2019.
 
 <!-- p. 27 -->
-<!-- entete-page: — 27 — -->
 
 des risques encourus, et 70 % ont diminué ou arrêté le piratage pour ces mêmes raisons. Cette diminution drastique tient notamment à la réussite des actions judiciaires menées ces dernières années. Le jugement rendu en la forme des référés par le tribunal de grande instance de Paris le 28 novembre 2013 (1) a permis de contraindre les fournisseurs d’accès à internet (FAI) et les moteurs de recherche à mettre en œuvre des mesures de blocage et de déréférencement destinées à assurer la bonne exécution des mesures de justice. Ainsi, selon l’audition du SEVN (Syndicat de l’édition vidéo numérique), l’audience des sites pirates a baissé de 22 % suite à l’application de ce jugement par les FAI et les moteurs de recherche. La validité de cette jurisprudence doit donc être absolument maintenue.
 
@@ -601,7 +598,6 @@ La Hadopi a été chargée de prévenir et de sanctionner les contrevenants par 
 - n° 11/60013. (2) Hadopi. « Accès illicite à des contenus culturels via les réseaux sociaux », rapport final, 17 octobre 2019. (3) Loi n° 2009-669 du 12 juin 2009 favorisant la diffusion et la protection de la création sur internet suspension, constitutive d’une atteinte à liberté d’expression et de communication (1).
 
 <!-- p. 28 -->
-<!-- entete-page: — 28 — -->
 
 Cette réponse graduée est mise en œuvre par une formation spéciale au sein de la Hadopi, à savoir la commission de protection des droits, définie à l’article L. 331-24 du code de propriété intellectuelle. L’autorité peut être saisie, dans la grande majorité des cas par un ayant droit, d’un manquement à l’obligation de surveillance de son poste d’accès afin qu’aucun acte de contrefaçon ne soit effectué depuis ce poste (2). La « réponse » à cette saisine s’effectue en plusieurs temps :
 
@@ -614,7 +610,6 @@ Cette réponse graduée est mise en œuvre par une formation spéciale au sein d
 (1)  Décision n° 2009-580 DC du 10 juin 2009 (2) Qui sont les faits définis à l’article L 336-3 du code de la propriété intellectuelle, doit la reproduction, la représentation, la mise à disposition ou la communication au public d’œuvres ou d’objets protégés par un droit d’auteur ou par un droit voisin sans l’autorisation des titulaires des droits.
 
 <!-- p. 29 -->
-<!-- entete-page: — 29 — -->
 
 Le schéma est donc le suivant :
 
@@ -625,7 +620,6 @@ La phase pédagogique, renforcée en 2015 par la commission de protection des dr
 Il demeure toutefois une grande disproportion entre le nombre de notifications reçues initialement et les transmissions effectives au procureur de la République en vue de l’application des sanctions, ainsi que dans la suite donnée à cette transmission, comme le montre le schéma ci-après.
 
 <!-- p. 30 -->
-<!-- entete-page: — 30 — -->
 
 # b. Les difficultés pour mener à bien une réponse judiciaire
 
@@ -640,7 +634,6 @@ La définition contraventionnelle du piratage est particulièrement délicate. D
 (1) Des compositions pénales (définition d’une amende et, le cas échéant, d’un stage de citoyenneté), 199 rappels à la loi, 36 régularisations à la demande du Parquet.
 
 <!-- p. 31 -->
-<!-- entete-page: — 31 — -->
 
 Par ailleurs, les articles L. 335-7-1 et 335-7-2 du même code assortissent la contravention de négligence caractérisée d’une peine complémentaire de suspension de l’abonnement à internet. Pour limiter la possibilité d’une telle peine complémentaire contraventionnelle, la loi encadre la définition de cette contravention : elle ne peut être prononcée que si des faits de négligence caractérisée sont commis dans l’année qui suit l’envoi d’une recommandation de la commission de protection des droits invitant l’abonné à mettre en œuvre un moyen de sécurisation de son accès à internet. Cette contravention de négligence, en partie due à la censure du dispositif prévu dans la loi « Hadopi 1 » (1) par le Conseil constitutionnel (2), afin d’éviter toute forme de présomption de culpabilité, explique les obstacles auxquels se heurtent les autorités administratives et judiciaires pour lutter contre le piratage et le partage illicite des contenus culturels.
 
@@ -661,7 +654,6 @@ La jurisprudence française récente s’est toutefois adaptée aux problématiq
 (1)  Loi n° 2009-669 du 12 juin 2009 favorisant la diffusion et la protection de la création sur internet. (2)  Décision n° 2009-580 DC du 10 juin 2009. (3)  Hadopi. « Stratégies de lutte contre le piratage des contenus culturels et sportifs. Rapport de veille internationale, 2019. » (4) Tribunal de grande instance de Paris, jugement rendu en la forme des référés, 28 novembre 2013 – n° 11/60013.
 
 <!-- p. 32 -->
-<!-- entete-page: — 32 — -->
 
 les titulaires de droits d’avoir les mêmes possibilités de recours devant le juge judiciaire.
 
@@ -686,7 +678,6 @@ La mise en place d’actions préventives peut s’appuyer sur des dispositions 
 (1) Hadopi. « Stratégies de lutte contre le piratage des contenus culturels et sportifs. Rapport de veille internationale, 2019. »
 
 <!-- p. 33 -->
-<!-- entete-page: — 33 — -->
 
 rendue à l’encontre des intermédiaires dont les services sont utilisés par un tiers pour porter atteinte à un droit d’auteur ou à un droit voisin » (1).
 
@@ -703,7 +694,6 @@ La Commission encourage par ailleurs les plateformes à mettre en place des méc
 (1) Directive 2001/29/CE du Parlement européen et du Conseil du 22 mai 2001 sur l’harmonisation de certains aspects du droit d’auteur et des droits voisins dans la société de l’information (2)  Directive 2004/48/CE du Parlement européen et du Conseil du 29 avril 2004 relative au respect des droits de propriété intellectuelle. (3) Communication de la Commission au Parlement européen, au Conseil et au Comité économique et social européen, « Orientations sur certains aspects de la directive 2004/48/CE du Parlement européen et du Conseil relative au respect des droits de propriété intellectuelle », 29 novembre 2017. (4) droits de la propriété intellectuelle.
 
 <!-- p. 34 -->
-<!-- entete-page: — 34 — -->
 
 Un certain nombre d’États, y compris au sein de l’Union européenne, ont choisi de compléter les ordonnances judiciaires de mesures complémentaires, qui peuvent être de l’ordre du droit souple ou de décisions judiciaires. Ainsi, au Royaume-Uni, l’injonction de blocage prononcée par le juge est suivie d’une actualisation en fonction de l’évolution des sites contrefaisants. Cette actualisation est mise en œuvre par les FAI, en collaboration avec les ayants droits, sans que l’intervention du juge ne soit nécessaire pour autoriser les nouvelles mesures de blocage ou de déréférencement. En termes de coût, les ayants droits prennent à leur charge les actions de suivi de l’évolution des sites, tandis que les FAI supportent les coûts liés aux mesures de blocage. Des systèmes similaires s’observent en Irlande ou au Danemark.
 
@@ -726,7 +716,6 @@ La fusion doit également permettre de remédier aux difficultés de gouvernance
 (1)  http://www.senat.fr/compte-rendu-commissions/20210412/cult.html#toc3 juillet 2015, cette construction bicéphale rend difficile une gestion unifiée et limite le sentiment d’appartenance des personnels à une même institution (1).
 
 <!-- p. 35 -->
-<!-- entete-page: — 35 — -->
 
 Enfin, la création de l’ARCOM répond à un enjeu plus général de rationalisation du paysage des autorités administratives indépendantes, dans un objectif de meilleure lisibilité de l’action publique.
 
@@ -753,7 +742,6 @@ Pour l’exécution de ses missions, l’autorité pourra user de nombreux outil
 (1)  https://www.senat.fr/notice-rapport/2014/r14-600-notice.html (2) Étude Hadopi/CSA, « La multiplication des services de vidéo à la demande par abonnement », 9 mars 2021.
 
 <!-- p. 36 -->
-<!-- entete-page: — 36 — -->
 
 - encourager la signature d’accords volontaires, notamment entre les ayants droits et les FAI, pour remédier aux atteintes à la propriété intellectuelle de contenus culturels et sportifs.
 
@@ -772,7 +760,6 @@ Le 17° du présent article supprime l’obligation pour l’Autorité de rendre
 Le 24° étend à quatre mois le délai dans lequel l’ARCOM pourra rendre une décision, à la demande d’un éditeur de logiciel, d’un fabricant de système technique ou d’un exploitant de service, pour garantir l’interopérabilité des systèmes et des services existants.
 
 <!-- p. 37 -->
-<!-- entete-page: — 37 — -->
 
 \3.  De nouvelles prérogatives destinées à décourager la diffusion de contenus illicites
 
@@ -797,7 +784,6 @@ Une convocation est alors adressée au service de communication au public en lig
 (1) Article 42-7 de la loi du 30 septembre 1986 relative à la liberté de communication.
 
 <!-- p. 38 -->
-<!-- entete-page: — 38 — -->
 
 activité en France (1). À défaut, l’Autorité peut informer le service concerné directement sur son site internet, et, dans tous les cas, avant un délai minimal de quinze jours avant la date de l’audition en séance publique.
 
@@ -820,7 +806,6 @@ Ainsi, lorsqu’une décision judiciaire, passée en force de chose jugée, a or
 2004 pour la confiance dans l’économie numérique.
 
 <!-- p. 39 -->
-<!-- entete-page: — 39 — -->
 
 public en ligne » (1), soit principalement les FAI, ainsi qu’à tout fournisseur de nom de domaine, de bloquer l’accès à toute interface (site, serveur ou procédé électronique) susceptible de permettre aux internautes d’avoir accès à un site reprenant « en totalité ou de manière substantielle » ces contenus illicites.
 
@@ -847,7 +832,6 @@ Outre les prérogatives habituelles dont les agents de l’Autorité peuvent se 
 (1) Article 6 de la loi n° 2004-575 du 21 juin 2004 pour la confiance dans l’économie numérique.
 
 <!-- p. 40 -->
-<!-- entete-page: — 40 — -->
 
 - d’infraction aux droits voisins détenus par un artiste-interprète, un producteur de phonogramme, de vidéogramme ou par une entreprise de communication audiovisuelle, telle que définie à l’article L. 335-4 du même code.
 
@@ -880,7 +864,6 @@ Dans le cadre de leur mission de caractérisation des sites susceptibles d’êt
 Le 13° du présent article modifie les missions antérieurement exercées par la Hadopi et désormais menées par l’ARCOM, quant au développement de l’offre légale. En particulier, l’ARCOM devra développer des outils destinés à renforcer la visibilité de cette offre légale. À l’inverse, la mission de labellisation des services de communication au public destinée à permettre aux usagers d’identifier clairement les offres légales est supprimée. Celle-ci, qui implique de lourdes démarches pour les agents de l’autorité administrative et dispose d’une trop faible notoriété, n’a pas rencontré le succès attendu auprès des prestataires techniques.
 
 <!-- p. 41 -->
-<!-- entete-page: — 41 — -->
 
 Il est par ailleurs confié à l’ARCOM, au 26° du présent article, une mission de facilitation de l’accès des personnes en situation de handicap aux œuvres protégées. Pour ce faire, elle pourra recueillir auprès des éditeurs, de la Bibliothèque nationale de France (BNF) ainsi que des bibliothèques, archives, centres de documentation et espaces culturels multimédia les informations et documents utiles au bon accomplissement de cette mission.
 
@@ -899,7 +882,6 @@ Le 11° réécrit les dispositions permettant à l’ARCOM de constater les fait
 Les 1°, 2°, 3°, 4°, 5°, 6°, 9°, 12°, 13°, 14°, 18°, 19°, 20°, 21°, 23°, 24°, 25°, 29°, et 30° assurent la coordination et la nouvelle codification des dispositions inscrites dans le présent article.
 
 <!-- p. 42 -->
-<!-- entete-page: — 42 — -->
 
 III.  LES MODIFICATIONS APPORTÉES PAR LE SÉNAT
 
@@ -924,7 +906,6 @@ Relevant que 85 % des saisines du procureur sur le fondement de cet article ne d
 - soulager les tribunaux, en permettant à l’internaute d’éteindre en amont le travail de la justice.
 
 <!-- p. 43 -->
-<!-- entete-page: — 43 — -->
 
 B.  DES MISSIONS ET POUVOIRS LÉGÈREMENT MODIFIÉS
 
@@ -951,7 +932,6 @@ La rapporteure se félicite de la fusion tant attendue entre le CSA et la Hadopi
 Cette fusion dotera les pouvoirs publics d’un régulateur plus fort et plus lisible, compétent pour l’ensemble de la chaîne audiovisuelle, des auteurs aux diffuseurs.
 
 <!-- p. 44 -->
-<!-- entete-page: — 44 — -->
 
 Les nouveaux dispositifs de lutte contre le piratage, à savoir la procédure dynamique contre les sites miroirs et l’inscription des sites contrefaisants sur une liste noire, sont également à saluer. Cela permettra à l’ARCOM d’agir en temps utile contre la prolifération des sites de contournement et de tarir à la source les ressources publicitaires qui irriguent encore trop souvent les sites de streaming illégal.
 
@@ -976,7 +956,6 @@ Ce dispositif, codifié aux articles L. 136-1 à L. 136-4 du code de la proprié
 (1)  Hadopi, « Étude de l’impact économique de la consommation illicite en ligne de contenus audiovisuels et de retransmissions d’événements sportifs », décembre 2020.
 
 <!-- p. 45 -->
-<!-- entete-page: — 45 — -->
 
 Toutefois, il est resté ineffectif faute de décret d’application. De fait, le Gouvernement avait émis des doutes quant à la conformité de cette disposition au droit communautaire. Dans l’arrêt Soulier et Doke du 16 novembre 2016, la Cour de justice de l’Union européenne avait en effet censuré un système similaire de gestion collective obligatoire pour l’exploitation des livres indisponibles, le jugeant contraire à la directive du 22 mai 2001 sur l’harmonisation de certains aspects du droit d’auteur et des droits voisins dans la société de l’information.
 
@@ -999,7 +978,6 @@ II.  LES DISPOSITIONS ADOPTÉES PAR LE SÉNAT
 L’adoption de la directive (UE) 2019/790 du Parlement européen et du Conseil du 17 avril 2019 sur le droit d’auteur et les droits voisins dans le marché unique numérique, dont l’article 12 prévoit un mécanisme de licence collective étendue, a rendu possible une évolution législative en la matière.
 
 <!-- p. 46 -->
-<!-- entete-page: — 46 — -->
 
 Article 12 de la directive 2019/790 du 17 avril 2019 sur le droit d’auteur
 
@@ -1024,7 +1002,6 @@ Reprenant les propositions de la mission du Conseil supérieur de la propriété
 (1) https://www.culture.gouv.fr/Sites-thematiques/Propriete-litteraire-et-artistique/Conseil-superieur-de-la- propriete-litteraire-et-artistique/Travaux/Missions/Mission-du-CSPLA-sur-les-services-automatises-de-referencement-d-images-sur-Internet additionnel afin de remédier au système inopérant prévu par la loi LCAP tout en respectant les exigences issues du droit européen.
 
 <!-- p. 47 -->
-<!-- entete-page: — 47 — -->
 
 Le présent article modifie le chapitre VI du titre III du livre premier du code de la propriété intellectuelle, contenant actuellement les dispositions de 2016 relatives à la gestion collective obligatoire, afin de soumettre au régime de la gestion collective étendue l’exploitation des reproductions d’œuvres par des services numériques de référencement d’images.
 
@@ -1051,7 +1028,6 @@ Tranchant définitivement cette question, le présent article tel qu’adopté p
 [^17]: 17 mars 2016 – https://www.assemblee-nationale.fr/14/rapports/r3583.asp
 
 <!-- p. 48 -->
-<!-- entete-page: — 48 — -->
 
 Comme ce mécanisme ne requiert pas le consentement exprès et préalable des titulaires de droit, il est strictement encadré : de fait, l’article L. 136-3 du code de la propriété intellectuelle prévoit, dans sa nouvelle rédaction, que la licence étendue ne peut être mise en œuvre que par un organisme spécialement agréé pour cela, après une publicité suffisante informant les titulaires de droit concernés de ce dispositif, et seulement si ces derniers ne manifestent pas explicitement leur désaccord.
 
@@ -1072,7 +1048,6 @@ Afin de ne pas compromettre les relations contractuelles naissantes entre Google
 *
 
 <!-- p. 49 -->
-<!-- entete-page: — 49 — -->
 
 Article 2 Droit voisin des entreprises de communication audiovisuelle
 
@@ -1101,7 +1076,6 @@ Ce phénomène est d’autant plus préoccupant que l’écoute des podcasts con
 (1) Cour d’appel de Paris, 2 février 2016, n° 14/20444, SAS Playmédia c/ SA France Télévisions.
 
 <!-- p. 50 -->
-<!-- entete-page: — 50 — -->
 
 - De plus, la rédaction actuelle de l’article L. 216-1 ne protège pas explicitement les entreprises audiovisuelles contre la mise en ligne de leurs contenus par des plateformes gratuites tirant leurs ressources de la publicité, comme en témoigne le long contentieux susmentionné entre les sociétés France Télévisions et Playmédia. L’article ne prévoit en effet d’autorisation expresse qu’en cas de « vente, louage ou échange » ou de communication en échange du paiement d’un droit d’entrée, ce que ne recouvre pas nécessairement la mise à disposition des programmes au public sur internet.
 
@@ -1126,7 +1100,6 @@ La rapporteure se félicite de l’inclusion dans le projet de loi et de l’ado
 *
 
 <!-- p. 51 -->
-<!-- entete-page: — 51 — -->
 
 Article 2 bis (supprimé) Droit voisin des éditeurs et agences de presse
 
@@ -1157,7 +1130,6 @@ Les périodiques publiés à des fins scientifiques ou universitaires ne sont pa
 Après plus d’un an de litige et plusieurs décisions provisoires de l’Autorité de la concurrence défavorables à Google, qui avait initialement refusé d’appliquer la loi, un premier accord entre la firme américaine et les éditeurs de presse a été annoncé en janvier 2021 (1). Cet accord ne concerne toutefois que la presse d’information politique et générale (IPG), les éditeurs de presse non-IPG se voyant contraints de négocier sur une base individuelle. Google a également refusé de conclure un accord sur la base d’une gestion collective de leurs droits par les éditeurs de presse, comme les y autorise pourtant l’article L. 218-3 du code de la propriété intellectuelle.
 
 <!-- p. 52 -->
-<!-- entete-page: — 52 — -->
 
 Comme le relève l’exposé sommaire de l’amendement à l’origine de cet article, cette stratégie va à l’encontre de l’intention du législateur, qui souhaitait au contraire encourager une négociation collective du montant des droits afin d’instaurer un rapport de force favorable aux éditeurs de presse (2).
 
@@ -1180,7 +1152,6 @@ Le Gouvernement a déposé un amendement de suppression de cet article en séanc
 (1) https://www.lesechos.fr/tech-medias/medias/droits-voisins-lalliance-de-la-presse-trouve-un-accord-avec- google-1283193 (2) Rapport de M. Patrick Mignola, rapporteur au nom de la commission des affaires culturelles et de l’éducation de l’Assemblée nationale – https://www.assemblee-nationale.fr/dyn/15/rapports/cion-cedu/l15b1912_rapport-fond;Rapport de M. David Assouline, rapporteur au nom de la commission de la culture, de l’éducation et de la communication du Sénat – http://www.senat.fr/rap/l18-243/l18-243.html
 
 <!-- p. 53 -->
-<!-- entete-page: — 53 — -->
 
 III.  LA POSITION DE LA RAPPORTEURE
 
@@ -1211,7 +1182,6 @@ A.  LES DROITS DE DIFFUSION, UN MARCHÉ EN FORTE EXPANSION
 Le marché de la retransmission et de la diffusion des évènements sportifs est en forte croissance depuis plusieurs décennies. Deux pans de l’économie sportive – le marché des émissions sportives de celui des droits de retransmission – peuvent être distingués.
 
 <!-- p. 54 -->
-<!-- entete-page: — 54 — -->
 
 - Le marché des émissions sportives contribue largement à l’audience télévisuelle. Selon le CSA, les émissions sportives ont concentré 23 des 25 plus fortes audiences de la télévision française depuis 1989 (1). Dans ce marché, de nombreuses chaînes payantes s’appuient sur les contenus sportifs pour valoriser leur offre. Ainsi, au Royaume-Uni, 60 % des abonnés à des chaînes de sport considèrent que le championnat anglais de football est une composante essentielle de leur offre (2).
 
@@ -1228,7 +1198,6 @@ La diffusion des contenus sportifs est soumise à un principe de répartition a 
 (1) CSA. Sport et télévision. Contributions croisées, juin 2017. (2) Idem. (3)  CSA. Sport et télévision. Contributions croisées, juin 2017. (4) Étude annuelle du Conseil d’État, « Le sport, quelle politique publique ? », 2019.
 
 <!-- p. 55 -->
-<!-- entete-page: — 55 — -->
 
 Il est décliné ensuite de manière différenciée en fonction des disciplines. Pour ce qui est du football, par exemple, les statuts de la Fédération française de football prévoient une contribution spécifique en faveur du football amateur, avec un minimum garanti et une contribution forfaitaire, établie depuis la saison 2012/2013 à hauteur de 2,5 % de l’assiette constituée des droits d’exploitation audiovisuelle négociés par la Ligue.
 
@@ -1247,7 +1216,6 @@ De plus, les spectateurs doivent avoir accès aussi librement et facilement que 
 [^30]: 30 septembre 1986 relative à la liberté de communication
 
 <!-- p. 56 -->
-<!-- entete-page: — 56 — -->
 
 Enfin, au nom de la liberté d’information, les chaînes gratuites ou payantes peuvent rediffuser gratuitement de « brefs extraits » d’une retransmission de compétition sportive sur son antenne, même si elles n’en détiennent pas les droits (1).
 
@@ -1270,7 +1238,6 @@ Le législateur s’est emparé de la question de la lutte contre le piratage sp
 (1)  Article L. 333-7 du code du sport. (2) « La consommation illicite de programmes TV en direct », rapport d’étude quantitative, mai 2019 manifestations sportives, les opérateurs de plateforme en ligne, les éditeurs de services de communication au public en ligne, les titulaires de droits d’auteur ou de droits voisins sur des contenus audiovisuels et les éditeurs de services de communication audiovisuelle qui disposent, en leur qualité de cessionnaires, de droits d’exploitation sur des contenus audiovisuels, peuvent conclure des accords relatifs aux mesures et bonnes pratiques à prendre pour lutter contre le piratage (1).
 
 <!-- p. 57 -->
-<!-- entete-page: — 57 — -->
 
 Il apparaît toutefois que ces accords, qui n’ont été que très peu mis en œuvre, sont loin d’épuiser les problématiques relatives au piratage des contenus sportifs.
 
@@ -1293,7 +1260,6 @@ La caractérisation de l’infraction (alinéa 4) est issue du constat d’attei
 (1) Article 24 de la loi n° 2017-261 du 1er mars 2017 visant à préserver l’éthique du sport, à renforcer la régulation et la transparence du sport professionnel et à améliorer la compétitivité des clubs.
 
 <!-- p. 58 -->
-<!-- entete-page: — 58 — -->
 
 Les personnes susceptibles d’effectuer cette saisine sont, en premier lieu, les titulaires de ces droits, mais aussi :
 
@@ -1318,7 +1284,6 @@ Cette action, qui vise à prévenir notamment l’accès à des contenus illicit
 Sur la base de cette ordonnance et pendant toute la durée de son exécution, pourront être bloqués à la fois les sites identifiés dans l’ordonnance et ceux non identifiés, dès lors qu’ils diffusent illégalement une manifestation sportive visée par le jugement.
 
 <!-- p. 59 -->
-<!-- entete-page: — 59 — -->
 
 Il s’agit ainsi d’une ordonnance unique dynamique, permettant aux titulaires de droits d’obtenir satisfaction sans qu’un nouveau recours en justice soit nécessaire.
 
@@ -1335,7 +1300,6 @@ L’action répressive instaurée par le présent article est complétée par de
 - mettre en place des instruments d’information réciproque sur les éventuelles violations du droit d’exploitation audiovisuelle protégé ;
 
 <!-- p. 60 -->
-<!-- entete-page: — 60 — -->
 
 - déterminer les mesures que les parties à l’accord s’engagent à prendre pour faire cesser ces atteintes ;
 
@@ -1362,7 +1326,6 @@ S’agissant de la durée d’exécution de l’ordonnance dynamique, le Sénat 
 Le Sénat a également adopté un amendement tendant à inclure expressément les hébergeurs, en mentionnant la possibilité pour le juge judiciaire de demander non seulement le blocage et le déréférencement, mais également le retrait des sites illégaux.
 
 <!-- p. 61 -->
-<!-- entete-page: — 61 — -->
 
 La compétence a été confiée de façon exclusive au tribunal judiciaire de Paris, afin d’unifier le contentieux et permettre à l’autorité judiciaire de constituer un pôle d’expertise en la matière.
 
@@ -1377,7 +1340,6 @@ L’examen en commission dudit texte avait donné lieu à une première version 
 *
 
 <!-- p. 62 -->
-<!-- entete-page: — 62 — -->
 
 Section 2 Dispositions modifiant la loi n° 86-1067 du 30 septembre 1986 relative à
 
@@ -1408,7 +1370,6 @@ De la même manière, la Hadopi doit actuellement remplir les missions suivantes
 - « protection de ces œuvres et objets à l’égard des atteintes à ces droits commises sur les réseaux de communications électroniques utilisés pour la fourniture de services de communication au public en ligne » ;
 
 <!-- p. 63 -->
-<!-- entete-page: — 63 — -->
 
 - « régulation et veille dans le domaine des mesures techniques de protection et d’identification des œuvres et des objets protégés par un droit d’auteur ou par un droit voisin ».
 
@@ -1433,7 +1394,6 @@ La rapporteure prend acte de la nécessaire clarification des nouvelles missions
 *
 
 <!-- p. 64 -->
-<!-- entete-page: — 64 — -->
 
 Article 5 Composition de l’ARCOM
 
@@ -1456,7 +1416,6 @@ En tout état de cause, aucun membre de l’autorité ne pourrait être nommé a
 Le mandat des membres de l’autorité serait, comme c’est actuellement le cas, de six ans ; il ne serait ni renouvelable, ni susceptible d’être interrompu par la limite d’âge qui pourrait être appliquée à ses membres (alinéa 6). Le collège, à l’exception de son président, serait, comme c’est le cas de celui du CSA, renouvelé par tiers tous les deux ans (alinéa 7).
 
 <!-- p. 65 -->
-<!-- entete-page: — 65 — -->
 
 Plusieurs règles sont prévues pour assurer, comme aujourd’hui, la parité au sein du collège de l’autorité (alinéa 8 à 10). À chaque renouvellement, les présidents des assemblées seraient tenus de nommer une femme et un homme ; sauf accord contraire, chacun devra désigner un membre du sexe opposé à celui qu’il a désigné lors du dernier renouvellement. Dans le cas où le mandat d’un membre prenait fin avant son terme normal, alors le président de l’assemblée concernée devrait nommer un membre du même sexe qui, s’il est renouvelé par la suite, contraindrait le président de l’autre assemblée à nommer un membre du sexe opposé. En outre, les magistrats désignés pour siéger au sein de l’autorité devront également être de sexes opposés.
 
@@ -1473,7 +1432,6 @@ En séance, un amendement portant à neuf les membres de l’ARCOM, parmi lesque
 (1)  Avis n° 2021-07 du 22 mars 2021 du Conseil supérieur de l’audiovisuel sur le projet de loi organique relatif à la protection de l’accès du public aux œuvres culturelles à l’ère numérique et le projet de loi relatif à la protection de l’accès du public aux œuvres culturelles à l’ère numérique.
 
 <!-- p. 66 -->
-<!-- entete-page: — 66 — -->
 
 Par ailleurs, la commission de la culture, de l’éducation et de la communication du Sénat a adopté un amendement supprimant de l’actuel article 4 de la loi précitée la limite d’âge empêchant la nomination de membres du CSA au-delà de 65 ans, afin de faciliter le recrutement de ses membres. Toutefois, une limite d’âge existerait toujours s’agissant de la présidence de l’ARCOM du fait de l’article 5 de la loi n° 2017-55 du 20 janvier 2017 portant statut général des autorités administratives indépendantes et des autorités publiques indépendantes, qui dispose que « le président ne peut être âgé de plus de soixante-neuf ans le jour de sa nomination ou de son renouvellement », rendu applicable à la nouvelle autorité par l’article 18 du présent projet de loi.
 
@@ -1496,7 +1454,6 @@ I.  LES DISPOSITIONS DU PROJET DE LOI
 Le présent article modifie le cinquième alinéa de l’article 5 de la loi du 30 septembre 1986, afin de corriger une référence devenue sans objet. L’alinéa modifié porte sur la rémunération des membres du CSA à l’expiration de leur mandat. Ces derniers continuent de percevoir leur rémunération pendant une durée d’un an à compter de cette date, sauf s’ils reprennent une activité rémunérée ou perçoivent une retraite. Le versement de cette rémunération cesse également si le conseil constate que l’ancien membre ne respecte pas les dispositions du deuxième alinéa du même article 5, qui garantissent l’indépendance de ses membres à l’égard du secteur régulé.
 
 <!-- p. 67 -->
-<!-- entete-page: — 67 — -->
 
 Afin de conférer une portée juridique à la dernière phrase du cinquième alinéa de l’article 5 précité, le présent article substitue à une référence, devenue obsolète en 2017, la référence au dernier alinéa de l’article 9 de la loi n° 2017-55 du 20 janvier 2017 portant statut général des autorités administratives indépendantes et des autorités publiques indépendantes, qui dispose que « les membres et anciens membres des autorités administratives indépendantes et des autorités publiques indépendantes sont tenus de respecter le secret des délibérations. Ils sont soumis au secret professionnel, dans les conditions prévues aux articles 226-13 et 226-14 du code pénal. Ils font preuve de discrétion professionnelle pour tous les faits, informations ou documents dont ils ont ou ont eu connaissance dans l’exercice ou à l’occasion de l’exercice de leurs fonctions. »
 
@@ -1527,7 +1484,6 @@ Ce rapport annuel présente :
 1° L’application de ladite loi ;
 
 <!-- p. 68 -->
-<!-- entete-page: — 68 — -->
 
 2° L’impact, notamment économique, de ses décisions d’autorisation d’usage de la ressource radioélectrique ;
 
@@ -1552,7 +1508,6 @@ Le projet de loi complète l’article 18 de la loi du 30 septembre 1986 précit
 - Un bilan de la mise en œuvre des missions prévues à l’article L. 331-12 du code de la propriété intellectuelle (alinéa 2), dont le contenu actuel est remplacé par celui de l’actuel article L. 331-13 du même code, qui définit les missions de la Hadopi, dont le projet de loi prévoit le transfert à l’ARCOM, à savoir :
 
 <!-- p. 69 -->
-<!-- entete-page: — 69 — -->
 
 - Une mission d’encouragement au développement de l’offre légale et d’observation de l’utilisation licite et illicite des œuvres culturelles sur internet, ainsi que, nouveauté du projet de loi, des manifestations sportives faisant l’objet d’une diffusion audiovisuelle ;
 
@@ -1575,7 +1530,6 @@ Par amendement du rapporteur adopté en commission, le Sénat a supprimé la ré
 Il apparaît néanmoins que cette mission figure aujourd’hui bien parmi les missions de la Hadopi depuis l’entrée en vigueur de l’ordonnance n° 2021-580 du
 
 <!-- p. 70 -->
-<!-- entete-page: — 70 — -->
 
 12 mai 2021 portant transposition du 6 de l’article 2 et des articles 17 à 23 de la directive 2019/790 du Parlement européen et du Conseil du 17 avril 2019 sur le droit d’auteur et les droits voisins dans le marché unique numérique et modifiant les directives 96/9/CE et 2001/29/CE, qui a créé un nouvel article L. 331-21-1 dans le code de la propriété intellectuelle.
 
@@ -1602,7 +1556,6 @@ L’article 43-11 de la loi du 30 septembre 1986 fixe les missions générales d
 Insérant un nouvel alinéa à l’article 43-11 précité, le présent article prévoit qu’une chaîne de France Télévisions et une antenne de Radio France seront « services référents en matière de sport » et diffuseront des images, des captures sonores et des commentaires des compétitions, des manifestations et des pratiques sportives et physiques qui se déroulent dans les différentes régions.
 
 <!-- p. 71 -->
-<!-- entete-page: — 71 — -->
 
 Selon l’exposé sommaire de l’amendement de M. David Assouline à l’origine de cet article, ces dispositions visent à consolider une chaîne et une radio du service public comme référentes en matière de sport, en s’appuyant sur les capacités de France 3 et de Radio France à faire remonter des images et des enregistrements des compétitions.
 
@@ -1633,7 +1586,6 @@ I.  LES DISPOSITIONS DU PROJET DE LOI
 Le présent article tire les conséquences de compétences nouvelles qui ont été confiées au CSA au cours des dernières années ainsi que de celles qui seront confiées à l’ARCOM dans le cadre du présent projet de loi en matière de protection de la propriété littéraire et artistique.
 
 <!-- p. 72 -->
-<!-- entete-page: — 72 — -->
 
 En effet, l’article 3-1 de la loi du 30 septembre 1986 précitée dispose aujourd’hui que le CSA a pour mission générale de garantir l’exercice de la « liberté de communication audiovisuelle par tout procédé de communication électronique ».
 
@@ -1656,7 +1608,6 @@ La commission de la culture du Sénat a adopté un amendement complétant l’ar
 Parlement européen et du Conseil du 14 novembre 2018 modifiant la directive 2010/13/UE visant à la coordination de certaines dispositions législatives, réglementaires et administratives des États membres relatives à la fourniture de services de médias audiovisuels, compte tenu de l’évolution des réalités du marché, et modifiant la loi du 30 septembre 1986 relative à la liberté de communication, le code du cinéma et de l’image animée, ainsi que les délais relatifs à l’exploitation des œuvres cinématographiques.
 
 <!-- p. 73 -->
-<!-- entete-page: — 73 — -->
 
 logique des chaînes hertziennes. Trois principes gouverneraient l’attribution des numéros par l’ARCOM : l’intérêt du public, le respect du pluralisme de l’information et l’équité entre les éditeurs. Par ailleurs, serait expressément reconnu à l’ARCOM le droit d’organiser la numérotation par blocs, en fonction de la programmation des chaînes.
 
@@ -1679,7 +1630,6 @@ Le Sénat a toutefois adopté, en séance, un amendement du Gouvernement tempér
 (1) Règlement (UE) 2016/679 du Parlement européen et du Conseil du 27 avril 2016 relatif à la protection des personnes physiques à l’égard du traitement des données à caractère personnel et à la libre circulation de ces données, et abrogeant la directive 95/46/CE.
 
 <!-- p. 74 -->
-<!-- entete-page: — 74 — -->
 
 La commission avait adopté, lors de la première lecture du projet de loi n° 2488 relatif à la communication audiovisuelle et à la souveraineté culturelle à l’ère numérique en mars 2020, un amendement à l’article 37 poursuivant un objectif semblable, dans une rédaction toutefois plus claire.
 
@@ -1708,7 +1658,6 @@ I.  LES DISPOSITIONS DU PROJET DE LOI
 - Le 1° du présent article étend le pouvoir d’information de l’ARCOM auprès des autorités administratives aux informations nécessaires à la réalisation de ses études (alinéa 2).
 
 <!-- p. 75 -->
-<!-- entete-page: — 75 — -->
 
 Le 2° du présent article étend le pouvoir d’information de l’ARCOM, tant en ce qui concerne ses destinataires que ses motivations. En effet, l’ARCOM pourra, d’une part, recueillir des informations auprès de nouveaux acteurs : les sociétés qui, comme TDF, assurent la diffusion, au plan technique, de services de communication audiovisuelle ; elle pourra le faire, d’autre part, non seulement pour s’assurer du respect des obligations imposées par la loi du 30 septembre 1986 précitée, mais au-delà, pour élaborer ses avis et décisions (alinéa 4).
 
@@ -1729,7 +1678,6 @@ Ces agents se verront dotés de pouvoirs importants, bien que moins importants q
 Ils pourront néanmoins, sans que le secret des affaires puisse leur être opposé, obtenir la communication de tous documents nécessaires à leur enquête (alinéa 9), procéder à des auditions donnant lieu à un procès-verbal établi de façon contradictoire (alinéa 10) et recueillir tous les renseignements et justifications nécessaires à l’enquête (alinéa 11).
 
 <!-- p. 76 -->
-<!-- entete-page: — 76 — -->
 
 Par ailleurs, reprenant une faculté offerte à la CNIL (1), ces agents pourront, sans que leur responsabilité pénale puisse être engagée, utiliser un pseudonyme pour obtenir des éléments de preuve aux fins de caractérisation d’une infraction, sans pouvoir toutefois inciter à sa commission (alinéas 12 à 15). Une telle faculté pourra notamment être utilisée dans le cadre de la lutte contre le piratage, lorsque l’identification d’un agent sera rendue nécessaire pour accéder à un site contrefaisant.
 
@@ -1758,7 +1706,6 @@ La diffusion d’un certain nombre d’évènements classés comme « évènemen
 (1) III de l’article 19 de la loi n° 78-17 du 6 janvier 1978 relative à l’informatique, aux fichiers et aux libertés.
 
 <!-- p. 77 -->
-<!-- entete-page: — 77 — -->
 
 peuvent être retransmis en exclusivité d’une manière qui aboutit à priver une partie importante du public de la possibilité de les suivre en direct ou en différé sur un service de télévision à accès libre. Les conditions et la liste des évènements concernés sont fixées dans un décret du 22 décembre 2004 (1). On peut noter que ce décret ne comprend que des évènements de nature sportive, ce qui ne découle pas nécessairement de la rédaction de l’article 20-2 précité.
 
@@ -1807,7 +1754,6 @@ Les évènements sportifs d’importance majeure dans le décret du
 (1)  https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000786247/
 
 <!-- p. 78 -->
-<!-- entete-page: — 78 — -->
 
 - Les finales masculine et féminine du championnat d’Europe de handball lorsque l’équipe de France y participe :
 
@@ -1830,7 +1776,6 @@ L’objectif d’inclusion dans la liste de sports individuels est déjà satisf
 *
 
 <!-- p. 79 -->
-<!-- entete-page: — 79 — -->
 
 Article 9 ter (supprimé) Évènements d’importance majeure : représentation équilibrée des disciplines
 
@@ -1855,7 +1800,6 @@ Afin de renforcer leur diffusion en dépit de cet obstacle, la rapporteure juge 
 *
 
 <!-- p. 80 -->
-<!-- entete-page: — 80 — -->
 
 Article 9 quater (supprimé) Intégrité de la signalisation des services interactifs
 
@@ -1876,7 +1820,6 @@ Source : schéma issu de la présentation de l’AFNUM et du SECIMAVI transmise 
 Parlement européen et du Conseil du 14 novembre 2018 modifiant la directive 2010/13/UE visant à la coordination de certaines dispositions législatives, réglementaires et administratives des États membres relatives à la fourniture de services de médias audiovisuels, compte tenu de l’évolution des réalités du marché, et modifiant la loi du 30 septembre 1986 relative à la liberté de communication, le code du cinéma et de l’image animée, ainsi que les délais relatifs à l’exploitation des œuvres cinématographiques.
 
 <!-- p. 81 -->
-<!-- entete-page: — 81 — -->
 
 Par ailleurs, le 2° du présent article vise à étendre à l’ensemble des services de communication audiovisuelle autres que de radio et de télévision – dont font partie les services interactifs de la TNT –, le champ de l’article 34-4, relatif à l’obligation faite aux distributeurs de faire droit, dans des conditions équitables, raisonnables et non discriminatoires, aux demandes des éditeurs gratuits d’être distribués par leurs terminaux et référencés au sein de leurs offres.
 
@@ -1905,7 +1848,6 @@ La rapporteure est favorable à l’adoption de cet article.
 *
 
 <!-- p. 82 -->
-<!-- entete-page: — 82 — -->
 
 Article 10 bis A Modernisation de la télévision numérique terrestre
 
@@ -1926,7 +1868,6 @@ Dès lors que ces nouveaux standards techniques seront définis, le passage à l
 (1) 21 % des foyers français. Source : CSA – Observatoire de l’équipement audiovisuel des foyers 2020
 
 <!-- p. 83 -->
-<!-- entete-page: — 83 — -->
 
 \1.  Favoriser la diffusion de contenus audiovisuels en format d’images améliorés par les diffuseurs
 
@@ -1943,7 +1884,6 @@ Tirant les conséquences d’une recommandation formulée par le CSA dans son av
 - Afin de favoriser l’amélioration technique des contenus actuellement diffusés et de soutenir la modernisation progressive de la TNT, le 2° du présent article insère un article 30-1-1 à la loi du 30 septembre 1986 précitée qui tend à (1) Disposition, introduite par la loi n° 2007-309 du 5 mars 2007 relative à la modernisation de la diffusion audiovisuelle et à la télévision du futur puis modifiée par la loi n° 2013-1028 du 15 novembre 2013 relative à l’indépendance de l’audiovisuel public.
 
 <!-- p. 84 -->
-<!-- entete-page: — 84 — -->
 
 # confier au régulateur de nouveaux outils pour attribuer, dans un cadre expérimental, de nouvelles autorisations d’usage des fréquences à des diffuseurs déjà présents sur la TNT.
 
@@ -1962,7 +1902,6 @@ Enfin, l’alinéa 11 fixe le cadre temporel dans lequel aura lieu cette expéri
 (1) Ce délai relativement bref est à comparer avec le délai de droit commun des autorisations d’usage de la ressource radioélectrique fixé par l’article 28-1 de la même loi à dix ans, renouvelable deux fois pour cinq ans.
 
 <!-- p. 85 -->
-<!-- entete-page: — 85 — -->
 
 La rapporteure est tout à fait favorable à cette possibilité dérogatoire donnée au régulateur, qui assurera la modernisation progressive de la plateforme TNT dans un calendrier compatible avec l’échéance olympique de 2024, confortant aussi le rôle et la place de la TNT comme meilleur levier d’équité territoriale entre les Français.
 
@@ -1985,7 +1924,6 @@ Ce nouveau dispositif fixe le calendrier de déploiement des obligations de comp
 (1) Selon les caractéristiques précisées par l’application de l’article 12 de la loi du 30 septembre 1986 relative à la liberté de communication précitée, relatif aux spécifications techniques prises par arrêté ministériel après avis du CSA s’agissant des services diffusés par voie hertzienne terrestre ou par satellite.
 
 <!-- p. 86 -->
-<!-- entete-page: — 86 — -->
 
 C’est la future ARCOM qui sera chargée de rendre publique l’information selon laquelle le seuil de 20 % de la population couverte a été atteint (alinéa 18) (1).
 
@@ -2006,7 +1944,6 @@ Pour cette raison, elle propose de relever ce taux de couverture à 25 % de la p
 (1) Aujourd’hui, aucun service ultra-HD n’a été officiellement lancé sur la TNT (soit 0 % de couverture ultra-HD), à l’exception d’expérimentations temporaires dans certaines villes. Ainsi actuellement, dans le cadre du tournoi de Roland-Garros, une diffusion en ultra-HD des matches est assurée en île de France, ainsi qu’à Toulouse et Nantes.
 
 <!-- p. 87 -->
-<!-- entete-page: — 87 — -->
 
 Article 10 bis B Obligations conventionnelles en matière de diffusion de programmes sportifs
 
@@ -2035,7 +1972,6 @@ Le présent article reprenant l’article 42 du projet de loi relatif à la comm
 *
 
 <!-- p. 88 -->
-<!-- entete-page: — 88 — -->
 
 Article 10 ter (supprimé) Reconduction des autorisations des chaînes de la TNT hors appel à
 
@@ -2056,7 +1992,6 @@ L’arrivée à échéance prochaine des autorisations délivrées à plusieurs 
 (1) Loi n° 2000-719 du 1er août 2000 modifiant la loi no 86-1067 du 30 septembre 1986 relative à la liberté de communication.
 
 <!-- p. 89 -->
-<!-- entete-page: — 89 — -->
 
 <!-- tableau id=p089-t088 pages=89 -->
 - **Titre** : ÉCHÉANCE DES AUTORISATIONS DES CHAÎNES PRIVÉES NATIONALES DE LA TNT
@@ -2081,7 +2016,6 @@ Ainsi, si la rapporteure considère que la disposition exigeant du régulateur q
 (1)  Article 48 de la directive (UE) 2018/1972 du Parlement européen et du Conseil du 11 décembre 2018 établissant le code des communications électroniques européen.
 
 <!-- p. 90 -->
-<!-- entete-page: — 90 — -->
 
 Article 10 quater A (nouveau) Respect par les services de médias audiovisuels à la demande de leurs
 
@@ -2110,7 +2044,6 @@ I.  LE DROIT EXISTANT
 L’article 34-2 fait aujourd’hui obligation aux opérateurs de télévision n’utilisant pas la télévision numérique terrestre (TNT) de proposer l’ensemble des chaînes publiques à leurs abonnés, obligation connue sous le nom de « must-carry » (cf. infra, commentaire de l’article 10 quinquies). Cette obligation est déclinée sur le plan local avec l’article 34-5, qui oblige les distributeurs de services diffusés en numérique par câble, satellite ou internet, à fournir l’ensemble des programmes régionaux de France 3, sous réserve d’impossibilités techniques.
 
 <!-- p. 91 -->
-<!-- entete-page: — 91 — -->
 
 Il arrive toutefois que la numérotation logique des décrochages régionaux et locaux ne corresponde pas à la numérotation habituelle de la chaîne. Les obligations légales sont en effet considérées comme respectées dès lors que France 3 est proposée au numéro imposé par le CSA dans n’importe laquelle de ses versions locales ou nationale, et que les programmes régionaux sont accessibles à une autre numérotation.
 
@@ -2133,7 +2066,6 @@ En résumé, le présent article tel qu’adopté par le Sénat :
 (1) https://www.csa.fr/Informer/Collections-du-CSA/Panorama-Toutes-les-etudes-liees-a-l-ecosysteme- audiovisuel/Les-observatoires-de-l-equipement-audiovisuel/L-equipement-audiovisuel-des-foyers-aux-1er-et-2eme-trimestres-2020-pour-la-television
 
 <!-- p. 92 -->
-<!-- entete-page: — 92 — -->
 
 III.  LA POSITION DE LA RAPPORTEURE
 
@@ -2162,7 +2094,6 @@ I.  LE DROIT EXISTANT
 L’article 34-2 de la loi du 30 septembre 1986 oblige les distributeurs de services de télévision à diffuser gratuitement les chaînes du service public auprès de leurs abonnés, qu’il s’agisse des chaînes de France Télévisions, de Arte ou de TV5.
 
 <!-- p. 93 -->
-<!-- entete-page: — 93 — -->
 
 Connu sous l’appellation anglophone de « must-carry » (ou « must-deliver »), ce dispositif issu de la directive européenne « service universel » de 2002 (1) visait initialement à éviter que le monopole de fait dont disposaient les opérateurs de télévision par câble ne donne lieu à des pratiques de marché abusives de leur part, autant à l’encontre de leurs abonnés que des sociétés de l’audiovisuel public.
 
@@ -2193,7 +2124,6 @@ distributeurs de télévision par internet.
 [^11]: 11 décembre 2018 établissant le code des communications électroniques européen. (2) Comme par exemple les applications « Arte.tv », « France.tv » ou « Okoo » proposées par certains
 
 <!-- p. 94 -->
-<!-- entete-page: — 94 — -->
 
 II.  LES DISPOSITIONS ADOPTÉES PAR LE SÉNAT
 
@@ -2222,7 +2152,6 @@ Le présent article, introduit à l’initiative du rapporteur du Sénat avec un
 - d’autre part, lorsqu’il distribue des chaînes nationales gratuites diffusées en HD sur la TNT.
 
 <!-- p. 95 -->
-<!-- entete-page: — 95 — -->
 
 Ainsi, le présent article tend à prévenir toute dégradation du signal d’une chaîne qui pourrait être discriminatoire ou nuire à la visibilité des chaînes de la TNT et au confort d’utilisation du spectateur.
 
@@ -2249,7 +2178,6 @@ Le 2° introduit un mécanisme d’indexation de ce seuil sur l’évolution dé
 (1) La loi n° 2004-669 du 9 juillet 2004 relative aux communications électroniques et aux services de communication audiovisuelle a ajouté au dixième alinéa de ce même article 41 un seuil pour tenir compte des services de radio diffusés en mode numérique : nul ne peut être titulaire d’une ou plusieurs autorisations relatives chacune à un service de radio dont l’audience potentielle cumulée terrestre dépasse 20 % des audiences potentielles cumulées de l’ensemble des services de radio, publics ou autorisés, diffusés par voie hertzienne terrestre.
 
 <!-- p. 96 -->
-<!-- entete-page: — 96 — -->
 
 Cet article reprend en ses deux points l’article (11 quater) qu’avait adopté notre commission à l’initiative de la rapporteure générale, lors de la première lecture du projet de loi n° 2488 relatif à la communication audiovisuelle et à la souveraineté culturelle à l’ère numérique en mars 2020.
 
@@ -2276,7 +2204,6 @@ Le septième alinéa du même article 41 dispose que le seuil de douze millions 
 En commission, le seuil de diffusion en mode analogique avait été relevé à 30 millions d’habitants, soit 2,5 fois plus d’habitants que ce que prévoit le dispositif en vigueur.
 
 <!-- p. 97 -->
-<!-- entete-page: — 97 — -->
 
 En séance, ce seuil a été jugé excessif au regard de l’évolution démographique de la population française et pouvant porter préjudice au développement des réseaux de chaînes locales.
 
@@ -2301,7 +2228,6 @@ I.  LE DROIT EXISTANT
 L’article 34-4 de la loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication impose aux distributeurs de respecter, sur le territoire métropolitain, la numérotation logique des services nationaux de télévision en clair diffusés par voie hertzienne terrestre telle que définie par le CSA. L’article leur donne également la possibilité de proposer au téléspectateur une numérotation alternative, à la double condition que celle-ci soit équitable, transparente, homogène et non discriminatoire, et que la reprise des chaînes respecte l’ordre normal de la numérotation logique, à partir d’un nombre entier suivant immédiatement un multiple de cent.
 
 <!-- p. 98 -->
-<!-- entete-page: — 98 — -->
 
 En adoptant ces dispositions, le législateur entendait encadrer les pratiques de certains distributeurs tendant à réserver la meilleure exposition à leurs propres chaînes au détriment d’une numérotation thématique, plus lisible pour le téléspectateur. La question de la numérotation conditionne en effet largement l’accès des téléspectateurs aux offres de services de télévision.
 
@@ -2320,7 +2246,6 @@ La rapporteure est favorable à l’adoption de cet article.
 *
 
 <!-- p. 99 -->
-<!-- entete-page: — 99 — -->
 
 Article 11 Libre communication d’informations entre l’ARCOM et l’Autorité de la
 
@@ -2351,7 +2276,6 @@ Article L. 151-1 du code de commerce
 3° Elle fait l’objet de la part de son détenteur légitime de mesures de protection raisonnables, compte tenu des circonstances, pour en conserver le caractère secret. »
 
 <!-- p. 100 -->
-<!-- entete-page: — 100 — -->
 
 \2.  La consécration des échanges d’information entre l’ARCOM et l’Autorité de la concurrence
 
@@ -2382,7 +2306,6 @@ En effet, si le Conseil d’État a reconnu, par une décision du 2 février 201
 (1) Conseil d’État, 5e- 4e chambres réunies, 07/02/2017, 388621.
 
 <!-- p. 101 -->
-<!-- entete-page: — 101 — -->
 
 Reconnaître cette capacité aux organismes de gestion collective permet également d’acter le rapprochement de deux champs de la régulation que sont la protection des droits et l’audiovisuel. Aussi la rapporteure est-elle favorable à l’adoption de cette disposition.
 
@@ -2411,7 +2334,6 @@ La publication d’une sanction par une autorité administrative est considéré
 (1) Décision du Conseil constitutionnel n° 2013-329 QPC du 28 juin 2013, Société Garage Dupasquier. (2) Id.
 
 <!-- p. 102 -->
-<!-- entete-page: — 102 — -->
 
 Or, la publication au Journal officiel prévue par l’article 42-7 de la loi précitée n’autorise aujourd’hui aucune modulation permettant d’assurer l’application pleine et entière du principe d’individualisation des peines. Dès lors, la constitutionnalité de cette disposition ne saurait être garantie.
 
@@ -2434,7 +2356,6 @@ Néanmoins, s’agissant spécifiquement de la communication audiovisuelle, le C
 (1) Cette faculté a d’ailleurs été confirmée par le Conseil d’État dans la décision n° 433311 du 4 novembre 2020. (2) Décision n° 88-248 DC du 17 janvier 1989.
 
 <!-- p. 103 -->
-<!-- entete-page: — 103 — -->
 
 Extrait du compte-rendu de la séance du 17 janvier 1989
 
@@ -2455,7 +2376,6 @@ La mise en demeure constitue ainsi, pour le Conseil constitutionnel, le moyen d�
 (1) Décision du Conseil constitutionnel précitée, considérant n° 38. (2) Décision du Conseil constitutionnel n° 2013-359 QPC du 13 décembre 2013, Société Sud Radio Services et autre. (3) CE, Ass., 11 mars 1994, SA La Cinq, n° 115052, Lebon, p. 117.
 
 <!-- p. 104 -->
-<!-- entete-page: — 104 — -->
 
 faits et leur sanction, est appelée à jouer, mutatis mutandis, en matière administrative, le rôle qui serait, en matière répressive, celui d’un article du code pénal – en tant du moins que celui-ci définit l’infraction ».
 
@@ -2474,7 +2394,6 @@ S’agissant de la contribution due par les éditeurs de services audiovisuels a
 (1) Article 5-3 du code des postes et des communications électroniques. (2) Article 20 de la loi n° 78-17 du 6 janvier 1978 relative à l’informatique, aux fichiers et aux libertés.
 
 <!-- p. 105 -->
-<!-- entete-page: — 105 — -->
 
 \3.  Un quantum pécuniaire peu dissuasif
 
@@ -2499,7 +2418,6 @@ Trois évolutions permettent d’assurer le respect de la jurisprudence constitu
 - au-delà du Journal officiel, la publication de la sanction sur le site internet de l’ARCOM serait désormais possible et le régulateur pourra choisir l’une ou l’autre de ces solutions, ou cumuler les deux, cette faculté lui permettant de mieux proportionner cette sanction complémentaire au manquement réprimé ;
 
 <!-- p. 106 -->
-<!-- entete-page: — 106 — -->
 
 - les modalités de cette publication – par exemple, s’agissant d’une publication sur son site internet, de la mise en avant ou du délai de consultation de la page en question –, qui seront prévues dans la décision, devront être proportionnées à la gravité du manquement sanctionné.
 
@@ -2516,7 +2434,6 @@ L’alinéa 3 du présent article prévoit ainsi, pour assurer la séparation de
 (1) « Toute Société dans laquelle la garantie des Droits n’est pas assurée, ni la séparation des Pouvoirs déterminée, n’a point de Constitution. » (2) Conseil constitutionnel, décision n° 2013-331 QPC du 5 juillet 2013, Société Numéricâble SAS et autre.
 
 <!-- p. 107 -->
-<!-- entete-page: — 107 — -->
 
 III.  LES MODIFICATIONS APPORTÉES PAR LE SÉNAT
 
@@ -2537,7 +2454,6 @@ La mise en demeure prévue par le présent article, dont le Conseil d’État a 
 (1) Avis n° 402564 du Conseil d’État sur un projet de loi relatif à la régulation et à la protection de l’accès aux œuvres culturelles à l’ère numérique, 1er avril 2021.
 
 <!-- p. 108 -->
-<!-- entete-page: — 108 — -->
 
 Article 13 Sanction pécuniaire applicable en cas de non-respect, par un éditeur, de son
 
@@ -2564,7 +2480,6 @@ III.  LA POSITION DE LA RAPPORTEURE
 La rapporteure estime souhaitable de redonner du sens à la sanction pécuniaire prévue en cas de non-respect, par les éditeurs de services de télévision et de médias audiovisuels à la demande qui y sont assujettis, de leur obligation de contribution au développement de la production audiovisuelle et cinématographique européenne et d’expression originale française, qui occupe aujourd’hui une place centrale dans le dispositif de soutien à la création française.
 
 <!-- p. 109 -->
-<!-- entete-page: — 109 — -->
 
 Néanmoins, elle s’interroge sur la conformité aux principes de nécessité et de proportionnalité des peines des dispositions initialement présentées par le Gouvernement. En effet, l’application du présent article reviendrait à pouvoir prononcer, dans le cas d’un éditeur soumis à une obligation de contribution au développement de la production audiovisuelle de 15 % de son chiffre d’affaires, une sanction allant jusqu’à 45 % de son chiffre d’affaires en cas de récidive.
 
@@ -2577,7 +2492,6 @@ Si la rapporteure souscrit à la nécessité de prévoir une peine directement l
 (1) Article 20 de la loi n° 78-17 du 6 janvier 1978 relative à l’informatique, aux fichiers et aux libertés. (2) Article L. 36-11 du code des postes et des communications électroniques. (3) Article L. 621-15 du code monétaire et financier. (4) Article L. 464-2 du code de commerce.
 
 <!-- p. 110 -->
-<!-- entete-page: — 110 — -->
 
 Article 13 bis Modifications apportées aux obligations liées à la programmation des chaînes
 
@@ -2604,7 +2518,6 @@ L’article 42-3 de la loi du 30 septembre 1986 précitée permet au régulateur
 (1)  Avis n° 2019-12 du 8 novembre 2019 du Conseil supérieur de l’audiovisuel sur le projet de loi organique modifiant la loi organique n° 2010-837 du 23 juillet 2010 relative à l’application du cinquième alinéa de l’article 13 de la Constitution et le projet de loi relatif à la communication audiovisuelle et à la souveraineté culturelle à l’ère numérique.
 
 <!-- p. 111 -->
-<!-- entete-page: — 111 — -->
 
 direct ou indirect d’une société « dans un délai de cinq ans à compter de [la] délivrance » de l’autorisation, sauf en cas de difficultés économiques menaçant la viabilité de cette société.
 
@@ -2619,7 +2532,6 @@ C’est pourquoi la commission de la culture du Sénat, à l’initiative de son
 (1) Exposé sommaire de l’amendement n° 60 du Gouvernement au projet de loi n° 3542 visant à renforcer la liberté, l’indépendance et le pluralisme des médias. (2) Rapport n° 518 (2015-2016) de Mme Catherine Morin-Desailly, fait au nom de la commission de la culture, de l’éducation et de la communication, déposé le 30 mars 2016.
 
 <!-- p. 112 -->
-<!-- entete-page: — 112 — -->
 
 Article 14 Procédure de sanction de l’ARCOM – Adjoints au rapporteur indépendant et
 
@@ -2644,7 +2556,6 @@ Estimant excessif de réprimer un manquement sur le fondement d’une mise en de
 En conséquence, dès l’entrée en vigueur de la loi, toutes les mises en demeure prononcées il y a plus de cinq ans seront réputées caduques et ne pourront donc servir de fondement à une future sanction sauf, comme le prévoit expressément l’article 19 du présent projet de loi, si des griefs ont déjà été notifiés à la personne mise en demeure.
 
 <!-- p. 113 -->
-<!-- entete-page: — 113 — -->
 
 - Les 3° à 7° du présent article assurent une coordination nécessaire avec l’article 12 du présent projet de loi, en tirant les conséquences, tout au long de la procédure, de l’existence de la formation restreinte de quatre membres du collège de l’ARCOM prévue pour le prononcé d’une sanction à l’encontre d’un éditeur qui n’aurait pas respecté son obligation de contribution au développement de la production (cf. supra).
 
@@ -2673,7 +2584,6 @@ I.  LES DISPOSITIONS DU PROJET DE LOI
 Le présent article tire les conséquences du dernier alinéa de l’article 12 du présent projet de loi et supprime ainsi de l’article 43-7 de la loi du 30 septembre
 
 <!-- p. 114 -->
-<!-- entete-page: — 114 — -->
 
 1986 précitée les dispositions relatives à la sanction des éditeurs étrangers visant la France et manquant à leur obligation de contribution au développement de la production, déplacées à l’article 42-1 et étendues aux éditeurs relevant de la compétence de la France (cf. supra).
 
@@ -2706,7 +2616,6 @@ Il applique également à ces mêmes sociétés la procédure prévue en cas de 
 Il convient de noter que, s’agissant du quantum de la sanction pécuniaire qui leur serait applicable en cas de manquement à cette obligation, l’article 48-2 renvoie aux « limites définies à l’article 42-2 », modifié par l’article 13 du présent projet de loi (cf. supra).
 
 <!-- p. 115 -->
-<!-- entete-page: — 115 — -->
 
 II.  LES MODIFICATIONS APPORTÉES PAR LE SÉNAT
 
@@ -2743,7 +2652,6 @@ Dans un double objectif de protection économique de l’auteur contre toute sou
 (1)  Articles L. 111-3, L. 121-4, L. 121-5, L. 122-1 à L. 122-7, L. 123-7, L. 131-2 à L. 131-7, L. 132-4 et L. 132-7 du code de la propriété intellectuelle.
 
 <!-- p. 116 -->
-<!-- entete-page: — 116 — -->
 
 un aménagement à cette propriété exclusive, avec le régime de l’exploitation suivie aujourd’hui régi par l’article L. 132-27 du code de la propriété intellectuelle. Cet article dispose que le producteur qui a pris l’initiative et la responsabilité de la réalisation d’une œuvre cinématographique ou audiovisuelle est tenu d’en « rechercher une exploitation suivie […], conforme aux usages de la profession ».
 
@@ -2758,7 +2666,6 @@ Comme le relevait le rapporteur à l’Assemblée nationale de la loi du 12 juin
 (1)  Tribunal de grande instance de Créteil (1ère Ch. civ.), 14 janvier 1992. (2)  Cour d’appel de Paris (1ère Ch.), 8 juin 1999. (3) Il est également à noter que les œuvres susceptibles d’intéresser le public font le plus souvent l’objet d’une exploitation pour des raisons tout simplement économiques, satisfaisant autant l’auteur que le producteur. (4)  https://www.assemblee-nationale.fr/13/rapports/r1626.asp (5) « La Hadopi : totem et tabou », rapport de M. Loïc Hervé et Mme Corinne Bouchoux, sénateurs, fait au nom de la commission de la culture, de l’éducation et de la communication du Sénat, 8 juillet 2015
 
 <!-- p. 117 -->
-<!-- entete-page: — 117 — -->
 
 C’est pour remédier à ce dernier problème que la loi du 12 juin 2009 précitée a ajouté un second paragraphe à l’article L. 132-27 du code de la propriété intellectuelle, invitant les organisations professionnelles à établir un recueil des usages de la profession.
 
@@ -2785,7 +2692,6 @@ Enfin, l’accord prévoit que le producteur ne pourra être considéré comme a
 - de difficultés commerciales, notamment en l’absence de demande pour l’œuvre malgré les démarches du producteur auprès des distributeurs et des diffuseurs pour lui trouver un public.
 
 <!-- p. 118 -->
-<!-- entete-page: — 118 — -->
 
 Au-delà, l’accord prévoit également une responsabilité des distributeurs, des diffuseurs et des sociétés d’auteurs pour coopérer avec les producteurs et faciliter l’accomplissement de leurs obligations légales.
 
@@ -2822,7 +2728,6 @@ L’obligation de recherche d’exploitation suivie est une obligation de moyens
 Le producteur veille à la bonne exécution des contrats qu’il noue avec les distributeurs et/ou les diffuseurs.
 
 <!-- p. 119 -->
-<!-- entete-page: — 119 — -->
 
 \4. Information de l’auteur
 
@@ -2855,7 +2760,6 @@ Le producteur fait ses meilleurs efforts pour rendre l’œuvre disponible, dans
 Les producteurs et les auteurs s’engagent à négocier de bonne foi, le cas échéant avec le concours des sociétés d’auteurs signataires du présent accord, afin de favoriser le renouvellement et/ou la renégociation des contrats conclus pour une durée limitée, dans des conditions permettant que les droits d’auteur et les droits voisins du droit d’auteur sur l’œuvre ne soient pas dissociés artificiellement à des fins spéculatives.
 
 <!-- p. 120 -->
-<!-- entete-page: — 120 — -->
 
 B.  UNE PROTECTION INSUFFISANTE DES CATALOGUES CONTRE LES
 
@@ -2882,7 +2786,6 @@ Le présent article insère un nouveau titre dans le livre II du code du cinéma
 Sur la base des éléments qui lui ont été transmis, le ministère de la culture sera chargé d’évaluer la capacité de l’acquéreur de l’œuvre à conserver et exploiter celle-ci dans des conditions analogues à celles prévues par le régime d’exploitation suivie.
 
 <!-- p. 121 -->
-<!-- entete-page: — 121 — -->
 
 Destinée à faire obstacle au départ du territoire et à l’arrêt de l’exploitation d’œuvres constitutives du patrimoine audiovisuel et cinématographique français, la nouvelle procédure devait initialement prendre la forme d’une autorisation préalable. Suite à la notification des cessionnaires, l’administration aurait été habilitée à prendre des mesures conservatoires et aurait pu imposer au bénéficiaire des obligations tenant notamment à la conservation des films et à leur exploitation suivie. Le dispositif était complété de sanctions et d’astreintes particulièrement strictes.
 
@@ -2901,7 +2804,6 @@ Sont donc concernées les œuvres françaises cinématographiques et les œuvres
 (1)  Annexe de l’arrêté du 7 octobre 2016 pris en application de l’article L. 132-27 du code de la propriété intellectuelle et portant extension de l’accord du 3 octobre 2016 sur l’obligation de recherche d’exploitation suivie relative aux œuvres cinématographiques et audiovisuelles.
 
 <!-- p. 122 -->
-<!-- entete-page: — 122 — -->
 
 Les œuvres cinématographiques
 
@@ -2928,7 +2830,6 @@ Le II de l’article L. 261-1 et l’article L. 261-2 précisent le déroulement
 Cette déclaration doit intervenir au moins six mois avant l’opération de cession ou de vente par le producteur. Elle doit être accompagnée de tous documents et informations permettant au ministre chargé de la culture de s’assurer que le bénéficiaire de l’opération est en mesure, au regard des moyens humains, techniques, matériels et financiers dont il dispose, de rechercher l’exploitation suivie des œuvres cédées dans des conditions « équivalentes » à celles résultant de l’accord du 3 octobre 2016. Il s’agirait donc d’une vérification de l’aptitude de l’acquéreur à assurer à la fois la conservation physique des supports de fixation et l’exploitation commerciale des œuvres.
 
 <!-- p. 123 -->
-<!-- entete-page: — 123 — -->
 
 L’opération de vente ou de cession est suspendue jusqu’à la fin de la procédure.
 
@@ -2945,7 +2846,6 @@ S’agissant de l’obligation de déclaration préalable, le ministre chargé d
 Le bénéficiaire de l’opération peut quant à lui faire l’objet d’une procédure en justice selon les mêmes modalités que celles prévues par le régime d’exploitation suivie prévu à l’article L. 132-27 du code de la propriété intellectuelle, en cas de non-respect des obligations qui lui ont été imposées par la commission de protection de l’accès aux œuvres.
 
 <!-- p. 124 -->
-<!-- entete-page: — 124 — -->
 
 III.  LES MODIFICATIONS APPORTÉES PAR LE SÉNAT
 
@@ -2966,7 +2866,6 @@ Elle est toutefois favorable à certaines précisions de nature à renforcer le 
 *
 
 <!-- p. 125 -->
-<!-- entete-page: — 125 — -->
 
 Article 17 bis (supprimé) Chaîne jeunesse de France Télévisions
 
@@ -2989,7 +2888,6 @@ Le débat a pris une vigueur nouvelle au printemps 2020, après la reconfigurati
 (1) Article 3 du décret n° 2009-796 du 23 juin 2009 fixant le cahier des charges de la société nationale de programme France Télévisions. (2)  https://www.francetvinfo.fr/economie/medias/france-televisions/reforme-de-l-audiovisuel-public-francoise- nyssen-devoile-les-premieres-orientations_2785825.html (3) https://sacd.fr/suppression-de-france-4-en-2020-lurgence-dun-moratoire-0 éducative à partir du mois de mars, en partenariat avec le ministère de l’éducation nationale. Cette offre reconfigurée a connu un important succès d’audience, avec 8,8 millions de téléspectateurs de France 4 en avril 2020 dont 2,5 millions d’enfants de 4 à 14 ans et 2,2 millions de parents.
 
 <!-- p. 126 -->
-<!-- entete-page: — 126 — -->
 
 Ce succès a conduit le Gouvernement à accorder un délai supplémentaire à la chaîne, ce délai devant permettre, selon la ministre de la Culture, « de consolider la transition vers les offres numériques Okoo et Lumni, et de poursuivre le travail de conception des futures grilles, notamment de France 5 » (1). D’abord prévu pour le 8 août 2020, l’arrêt de France 4 a ainsi été reporté au 9 août 2021 (2).
 
@@ -3012,7 +2910,6 @@ Televisions (2)  Décret n° 2020-1055 du 14 août 2020 portant modification du 
 +offre+jeunesse_finale.pdf (4) https://www.senat.fr/rap/r20-309/r20-3095.html#toc39
 
 <!-- p. 127 -->
-<!-- entete-page: — 127 — -->
 
 Faisant référence aux dispositions introduites par la loi n° 2016-1771 du 20 décembre 2016 relative à la suppression de la publicité commerciale dans les programmes jeunesse de la télévision publique, dite loi « Gattolin », l’article rappelle également que les programmes diffusés sur cette chaîne et destinés prioritairement aux enfants de moins de douze ans ne peuvent comporter, ni être précédés ou suivis de messages publicitaires.
 
@@ -3033,7 +2930,6 @@ Se félicitant de l’engagement pris par le président de la République, elle 
 *
 
 <!-- p. 128 -->
-<!-- entete-page: — 128 — -->
 
 Article 17 ter Suppression de la limitation de la détention de parts de coproduction et de
 
@@ -3054,7 +2950,6 @@ En supprimant ces dispositions, le présent article entend « redonner de la sou
 (1) Rapport n° 557 (2020-2021) de M. Jean-Raymond HUGONET, fait au nom de la commission de la culture, de l’éducation et de la communication, déposé le 5 mai 2021.
 
 <!-- p. 129 -->
-<!-- entete-page: — 129 — -->
 
 financent, et les éditeurs français, qui financent de plus en plus souvent des programmes ensuite cédés par leurs producteurs à ces mêmes plateformes.
 
@@ -3079,7 +2974,6 @@ La rapporteure ne peut qu’être favorable au présent article, qui donne plus 
 *
 
 <!-- p. 130 -->
-<!-- entete-page: — 130 — -->
 
 CHAPITRE IV Dispositions diverses, transitoires et finales
 
@@ -3108,7 +3002,6 @@ II.  LES MODIFICATIONS APPORTÉES PAR LE SÉNAT
 Le Sénat a adopté un amendement de coordination du Gouvernement et quatre amendements rédactionnels.
 
 <!-- p. 131 -->
-<!-- entete-page: — 131 — -->
 
 III.  LA POSITION DE LA RAPPORTEURE
 
@@ -3137,7 +3030,6 @@ L’article vise ainsi à garantir la présence des noms des auteurs, et non exc
 Le Gouvernement a émis un avis défavorable à l’adoption de l’amendement, au motif que cet objectif était déjà satisfait dans le code de la propriété intellectuelle, et que la seule mention des supports d’exploitation de l’œuvre pourrait laisser entendre que la mention du nom ne s’appliquerait pas quand celle-ci est exploitée de façon dématérialisée.
 
 <!-- p. 132 -->
-<!-- entete-page: — 132 — -->
 
 III.  LA POSITION DE LA RAPPORTEURE
 
@@ -3162,7 +3054,6 @@ Le II prévoit la dissolution de la Hadopi à cette date et le transfert de ses 
 Le III dispose que les procédures en cours devant la Hadopi à l’issue du délai prévu au I sont poursuivies de plein droit devant l’ARCOM, et que les procédures devant la commission de protection des droits de la Hadopi en cours à la même date sont poursuivies de plein droit devant le membre de l’ARCOM chargé d’exercer la mission de protection des œuvres et des objets protégés, désormais mentionné au IV de l’article 4 de la loi n° 86-1067 du 30 septembre 1986. Il s’agit du membre désigné par l’Autorité parmi les deux membres désignés par le vice-président du Conseil d’État et le premier président de la Cour de cassation (cf. supra, commentaire de l’article 5).
 
 <!-- p. 133 -->
-<!-- entete-page: — 133 — -->
 
 Le IV prévoit que la caducité des mises en demeure après cinq ans (cf. supra, commentaire de l’article 14) ne vaut que pour l’avenir, les mises en demeure émises à la date de publication de la loi restant valables.
 
@@ -3195,7 +3086,6 @@ II.  LA POSITION DE LA RAPPORTEURE
 La rapporteure relève certaines difficultés juridiques liées à une entrée en vigueur rapide des dispositions de l’article 3, qui nécessitent l’adoption préalable de textes de nature réglementaire et d’un travail de préparation important des services
 
 <!-- p. 134 -->
-<!-- entete-page: — 134 — -->
 
 # de la Hadopi. Elle n’est par conséquent pas opposée à une suppression de l’article.
 
@@ -3222,7 +3112,6 @@ De la même façon, la formation restreinte statuant sur les sanctions en matiè
 Enfin, afin de tenir compte de la période transitoire et d’assurer le renouvellement biennal par tiers du collège, les magistrats désignés en 2022 le seront pour une durée de sept ans au lieu de six (alinéa 5).
 
 <!-- p. 135 -->
-<!-- entete-page: — 135 — -->
 
 II.  LES MODIFICATIONS APPORTÉES PAR LE SÉNAT
 
@@ -3249,7 +3138,6 @@ Il complète également les pouvoirs de ce dernier, afin qu’il puisse être de
 (1) Décret n° 2020-1102 du 31 août 2020 portant création d'un service à compétence nationale dénommé « Pôle d'expertise de la régulation numérique » (PEReN).
 
 <!-- p. 136 -->
-<!-- entete-page: — 136 — -->
 
 Section 3 Dispositions finales
 
@@ -3274,7 +3162,6 @@ Les dispositions transitoires tirant les conséquences de la fusion entre le CSA
 Enfin, les dispositions transitoires relatives à la création de l’ARCOM, prévues par l’article 20 du présent projet de loi, sont applicables en Nouvelle Calédonie et en Polynésie française (alinéa 7).
 
 <!-- p. 137 -->
-<!-- entete-page: — 137 — -->
 
 II.  LES MODIFICATIONS APPORTÉES PAR LE SÉNAT
 
@@ -3287,7 +3174,6 @@ La rapporteure est favorable à l’adoption du présent article.
 *
 
 <!-- p. 139 -->
-<!-- entete-page: — 139 — -->
 
 # ANNEXES
 
@@ -3318,7 +3204,6 @@ Joutard, présidente, et M. Jérôme Soulet, vice-président
 Witchitz, directeur des affaires publiques du groupe, M. Bruno Rodrigues, directeur de cabinet du président du directoire, et Mme Amélie Meynard, responsable des affaires publiques
 
 <!-- p. 140 -->
-<!-- entete-page: — 140 — -->
 
 - Audition commune :
 
@@ -3349,7 +3234,6 @@ Witchitz, directeur des affaires publiques du groupe, M. Bruno Rodrigues, direct
 - Altice (*) – M. Alain Weill, président, et M. Arthur Dreyfuss, directeur général d’Altice Médias France et secrétaire général d’Altice France, et Mme Joanna Chansel, directrice conseil chez Affaires Publiques Consultants
 
 <!-- p. 141 -->
-<!-- entete-page: — 141 — -->
 
 - Groupe M6 – M. Nicolas de Tavernost, président du directoire, Mme Karine
 
@@ -3384,7 +3268,6 @@ M. Martin Signoux, manager chargé des affaires publiques, et M. Mathieu Fritsch
 - Haute Autorité pour la diffusion des œuvres et la protection des droits sur internet (HADOPI) – Mme Monique Zerbib, présidente par intérim, et Mme Pauline Blassel, secrétaire générale
 
 <!-- p. 142 -->
-<!-- entete-page: — 142 — -->
 
 - Table ronde « cinéma » :
 
@@ -3419,7 +3302,6 @@ M. Martin Signoux, manager chargé des affaires publiques, et M. Mathieu Fritsch
 - Syndicat des producteurs indépendants (SPI) – Mme Nora Melhli, vice-présidente en charge de l’audiovisuel, M. Simon Arnal, membre du bureau audiovisuel, M. Olivier Zegna Rata, délégué général, et Mme Emmanuelle Mauger, déléguée générale adjointe
 
 <!-- p. 143 -->
-<!-- entete-page: — 143 — -->
 
 - Union syndicale de la production audiovisuelle (USPA) – M. Thomas Anargyros, président
 
@@ -3444,7 +3326,6 @@ M. Martin Signoux, manager chargé des affaires publiques, et M. Mathieu Fritsch
 - Société des auteurs dans les arts graphiques et plastiques (ADAGP) (*) – Mme Marie-Anne Ferry-Fall, directrice générale, et M. Thierry Maillard, directeur juridique (*) Ce représentant d’intérêts a procédé à son inscription sur le répertoire de la Haute Autorité de transparence pour la vie publique s’engageant ainsi dans une démarche de transparence et de respect du code de conduite établi par le Bureau de l’Assemblée nationale
 
 <!-- p. 145 -->
-<!-- entete-page: — 145 — -->
 
 <!-- tableau id=p145-t163 pages=145 -->
 - **Titre** : ANNEXE N° 2 : LISTE DES TEXTES SUSCEPTIBLES D’ÊTRE ABROGÉS OU MODIFIÉS À L’OCCASION DE L’EXAMEN DU PROJET DE LOI
@@ -3474,7 +3355,6 @@ M. Martin Signoux, manager chargé des affaires publiques, et M. Mathieu Fritsch
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: — 146 — -->
 
 <!-- tableau id=p146-t071 pages=146 -->
 | 1er | Projet de loi › 1er | Code de la propriété intellectuelle | Dispositions en vigueur modifiées › Code de la propriété intellectuelle | Dispositions en vigueur modifiées › L. 331-30 › L. 331-24 à L. 331-26 [nouveaux] › L. 331-31 › L. 331-32 |
@@ -3500,7 +3380,6 @@ M. Martin Signoux, manager chargé des affaires publiques, et M. Mathieu Fritsch
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: — 147 — -->
 
 <!-- tableau id=p147-t071 pages=147-149 -->
 | Projet de loi | Dispositions en vigueur modifiées | Dispositions en vigueur modifiées |
@@ -3556,10 +3435,8 @@ M. Martin Signoux, manager chargé des affaires publiques, et M. Mathieu Fritsch
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: — 149 — -->
 
 <!-- p. 150 -->
-<!-- entete-page: — 150 — -->
 
 <!-- tableau id=p150-t071 pages=150-151 -->
 |  | Projet de loi |  | Dispositions en vigueur modifiées |
@@ -3588,4 +3465,3 @@ M. Martin Signoux, manager chargé des affaires publiques, et M. Mathieu Fritsch
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: — 151 — -->

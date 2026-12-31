@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -153,7 +152,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Santé
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Santé Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -182,7 +180,6 @@ Le programme 379 a été créé temporairement pour assurer la compensation à l
 Enfin le programme 378 est destiné à la mise en place d’une carte vitale biométrique, en complément des crédits d’assurance maladie dédiés à ce projet. Les crédits d’État ainsi alloués ont été dirigés vers les travaux de mise en œuvre de l’application carte Vitale (ApCV), portés par le GIE Sésam Vitale. L’objectif est la mise en œuvre d’une solution complète de vérification de l’identité à distance, faisant intervenir des contrôles biométriques et répondant aux exigences des cadres de sécurité en l’état de l’art, et permettant un accès aux services numériques en santé.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Mission Santé 9 -->
 
 ##### BILAN DES RÉFORMES
 
@@ -213,7 +210,6 @@ Malgré cette crise, et contrairement au constat effectué ces deux dernières a
 En ce qui concerne spécifiquement les opérateurs et les agences nationales, les travaux partagés avec eux ont progressivement retrouvé leur niveau d’avant crise. L’objectif reste d’améliorer leur pilotage et leur synergie au service de la stratégie nationale de santé.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Santé Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 Le pilotage stratégique des agences nationales s’exerce également via une instance dédiée, dotée d’une base légale, le comité d’animation du système d’agences (CASA), dans la perspective de mieux coordonner les stratégies communes de déploiement des politiques de prévention et de sécurité sanitaires en lien avec l’ensemble des acteurs concernés (agences régionales de santé – ARS –, assurance maladie, autres ministères, etc.) et de veiller à la cohérence des actions mises en œuvre dans ces domaines.
 
@@ -234,7 +230,6 @@ En second lieu et afin de mieux garantir l’accès aux droits des personnes él
 Compte tenu de la crise sanitaire, des mesures exceptionnelles ont été prises en parallèle pour garantir l’accès aux soins des étrangers en situation de précarité, dans la continuité des mesures prises en 2020 et 2021. L’obligation du dépôt physique des primo-demandes d’AME a notamment été une nouvelle fois suspendue en janvier et février 2022 en raison de la vague de contaminations liées au variant Omicron. L’amélioration du contexte sanitaire devrait permettre de ne plus réactiver ce type de mesure exceptionnelle.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Mission Santé 11 -->
 
 ##### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -306,7 +301,6 @@ L’espérance de vie en bonne santé correspond au nombre moyen d’années vé
 Cet indicateur est basé sur des données auto-déclarées et est donc, dans une certaine mesure affecté par la formulation des questions de l’enquête, la perception subjective des répondants, ainsi que par leur origine sociale et culturelle. L’enquête EU-SILC/SRCV ne couvre pas les personnes placées dans des institutions, par exemple, les personnes résidant dans des établissements de soins de santé et de services sociaux qui sont plus susceptibles d’être limitées dans leur activité que les personnes vivant dans des ménages privés. Il est donc probable que, dans une certaine mesure, cette source de données sous-estime le pourcentage de la population limitée dans ses activités.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Santé Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 Les données de l’année N ne sont disponibles qu’en fin d’année de l’année N+1.
 
@@ -325,7 +319,6 @@ En 2020, 68,5 % des 16 ans et plus déclarent être en bonne ou très bonne sant
 En 2020, l’espérance de vie en bonne santé à la naissance est de 65,9 ans pour les femmes et 64,4 ans pour les hommes. Elles sont toutes deux en légère progression par rapport à 2019. On observe également que l’écart entre les femmes et les hommes est nettement moins important qu’en ce qui concerne l’espérance de vie à la naissance. Ce faible écart se retrouve aussi au niveau de l’espérance de vie en bonne santé à 65 ans (pour 2020  : 12,1 ans pour les femmes et 10,6 ans pour les hommes, en légère progression par rapport à 2019, respectivement 11,5 ans et 10,4 ans). En moyenne, une personne ayant la chance d’être en bonne santé à 65 ans, pourra espérer le rester jusqu’à un peu plus de 75 ans. La crise de la Covid-19 pourrait progressivement modifier ces indicateurs.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Mission Santé 13 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -369,7 +362,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Santé Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -411,7 +403,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Mission Santé 15 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -469,7 +460,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 204 : Prévention, sécurité sanitaire et offre de soins
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -498,7 +488,6 @@ La stratégie nationale de santé (SNS) 2018-2022 soulignait la nécessité de p
 Pour 2022, outre le suivi des différents appels à projets de recherche, l’essentiel de l’activité de recherche a consisté à coordonner et suivre les différents projets de recherche en priorité sur les déterminants comportementaux et environnementaux de la santé (Institut pour la recherche en santé publique - IReSP) et les maladies infectieuses émergentes (agence nationale de recherche sur le sida et les hépatites virales – Maladies infectieuses émergentes ANRS-MIE) ; les travaux ont également été ciblés sur la finalisation et la publication du contrat d’objectifs, de moyens et de performance (COMP) de l’Institut national de la santé et de la recherche médicale (INSERM).
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2022 Prévention, sécurité sanitaire et offre de soins Bilan stratégique Programme n° 204 19 -->
 
 L’année 2022 a été aussi l’occasion de proposer des modalités d’organisation de la recherche en temps de crise dans la suite des expériences vécues lors de la gestion de la crise Covid, dans le cadre, par exemple, de la Stratégie d’accélération Maladies infectieuses émergentes (SA MIE) ou au sein de l’ANRS-MIE.
 
@@ -519,7 +508,6 @@ Dans le cadre de la réforme des vigilances sanitaires, le portail des signaleme
 Le système de santé, fragilisé par deux années de crise sanitaire, subit une crise structurelle au regard notamment des difficultés de recrutement de professionnels, mais également de difficultés financières. Les tensions dans les services des urgences ont conduit à l’annonce en novembre 2022, suite aux premières mesures prises à l’été 2022, d’un plan d’actions visant à renforcer le soutien à l’hôpital, notamment dans les services de soins critiques et de pédiatrie, ainsi qu’à permettre le maintien des organisations mises en place, en particulier pour mieux favoriser la coopération entre la ville et l’hôpital. Dans ce cadre, le déploiement du Service d’Accès aux Soins et notamment de sa plateforme numérique (testée grâce à une phase pilote dans 13 régions), est un élément clé du nouveau modèle de prise en charge des patients pour l’accès à des soins non programmés. Cette approche globale et décloisonnée des offreurs de soins doit contribuer à améliorer les parcours de santé par une meilleure réponse aux besoins de santé. Le renforcement et la structuration des soins de ville autour des 700 communautés professionnelles territoriales de santé
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Bilan stratégique PLR 2022 -->
 
 (CPTS) déjà créées et la sécurisation du financement des fédérations nationales agissant dans le champ ambulatoire auprès des structures qui favorisent l’exercice coordonné de professionnels du système de santé répondent également à cet objectif.
 
@@ -548,7 +536,6 @@ Les crédits mobilisés par le fonds de concours « Participations diverses aux
 ##### INDICATEUR 2.2 : Pourcentage de signalements traités en 1h
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Prévention, sécurité sanitaire et offre de soins Programme n° 204 21 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -597,7 +584,6 @@ Commentaires techniques
 Le cahier des charges des programmes de dépistage des cancers fixé par arrêté paru au Journal officiel le 21 décembre 2006 prévoit que les personnes de 50 à 74 ans sont invitées par les centres régionaux de coordination des dépistages des cancers à se faire dépister pour le cancer colorectal tous les deux ans. Les indicateurs sont ainsi calculés sur deux ans, période au cours de laquelle l’ensemble de la population d’un département est invité à participer au dépistage. Les centres régionaux établissent les listes de personnes éligibles à partir des fichiers d’assurance maladie (tous régimes) et reçoivent les identités des personnes dont les tests ont été pratiqués, directement depuis les centres de lecture.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Objectifs et indicateurs de performance PLR 2022 -->
 
 Un changement du test utilisé dans le dépistage organisé en 2015 devait permettre une hausse du taux de participation, notamment car il est d’utilisation plus aisée pour les personnes. L’augmentation de participation à ce dépistage s’avère pourtant assez décevante. L’arrêté du 1 er octobre 2020 a mis en place une nouvelle modalité d’envoi des kits à domicile suite à une commande en ligne pour la population éligible sur invitation. Un site de commande en ligne dédié est lancé depuis le 1er mars 2022.
 
@@ -650,7 +636,6 @@ Mode de calcul de l’indicateur  :
 Nombre de personnes déclarant fumer au moins une fois par jour du tabac (cigarettes, cigares, cigarillos, chichas) / nombre de personnes interrogées. Une probabilité de tirage dépendant de la constitution et du nombre de lignes téléphoniques du ménage est ensuite affectée à l’individu. Les données sont ensuite redressées sur la structure de la population française issue du recensement ou de l’enquête emploi.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Prévention, sécurité sanitaire et offre de soins Programme n° 204 23 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -685,7 +670,6 @@ D’après Santé publique France, un impact de la crise liée à la Covid-19 su
 A l’échelle des régions, les prévalences observées font ressortir deux régions en dessous de la prévalence nationale, huit régions dans la moyenne et deux régions au-dessus de la moyenne nationale.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### OBJECTIF 2 – Prévenir et maîtriser les risques sanitaires
 
@@ -746,7 +730,6 @@ Le périmètre de l’ensemble des signalements est le suivant :
 - via le système d’information sanitaire des alertes et des crises (SISAC).
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Prévention, sécurité sanitaire et offre de soins Programme n° 204 25 -->
 
 La prise en compte (ou traitement) s’entend comme : l’attribution (ou la délégation) du signalement selon les procédures établies dans le cadre de la démarche qualité du Centre opérationnel de réception et de régulation des urgences sanitaires et sociales (Corruss).
 
@@ -777,7 +760,6 @@ Depuis le 27 janvier 2020, le centre de crise sanitaire est activé pour répond
 La gestion de l’épidémie de Covid-19 n’a pas eu d’impact sur la gestion de ces événements. En revanche, les activités connexes, notamment celles visant à évaluer les procédures définies dans la démarche qualité du Corruss ont été suspendues.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -840,7 +822,6 @@ La gestion de l’épidémie de Covid-19 n’a pas eu d’impact sur la gestion 
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Prévention, sécurité sanitaire et offre de soins Programme n° 204 27 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -870,7 +851,6 @@ La gestion de l’épidémie de Covid-19 n’a pas eu d’impact sur la gestion 
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p028-t136 pages=28 lignes="Prévision LFI 2021|Consommation 2021" -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -925,7 +905,6 @@ La gestion de l’épidémie de Covid-19 n’a pas eu d’impact sur la gestion 
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Prévention, sécurité sanitaire et offre de soins Programme n° 204 29 -->
 
 <!-- tableau id=p029-t289 pages=29 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -959,7 +938,6 @@ La gestion de l’épidémie de Covid-19 n’a pas eu d’impact sur la gestion 
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p030-t136 pages=30 -->
 - **Titre** : ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
@@ -1009,7 +987,6 @@ La gestion de l’épidémie de Covid-19 n’a pas eu d’impact sur la gestion 
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Prévention, sécurité sanitaire et offre de soins Programme n° 204 31 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1041,10 +1018,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2022 Prévention, sécurité sanitaire et offre de soins Justification au premier euro Programme n° 204 33 -->
 
 ## Justification au premier euro
 
@@ -1095,7 +1070,6 @@ L’écart entre le montant des crédits du programme inscrit en PLF et celui o
 - L’amendement II-2174 adopté en 1re lecture du texte à l’Assemblée nationale abondant les crédits du programme de 50 000 € en AE/CP afin de développer la recherche sur le dépistage en matière de cancer de la prostate. Cet amendement est imputé sur les crédits de l’action 14 ;
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Justification au premier euro PLR 2022 -->
 
 - L’amendement II-930 adopté en 2e lecture à l’Assemblée nationale minorant les crédits du programme de 135 926 € au titre des gains achats réalisés par l’État. Cet amendement est imputé sur les crédits de l’action 11.
 
@@ -1149,7 +1123,6 @@ Elles concernent principalement :
 - Les outils de prise de rendez-vous pour la vaccination contre la COVID 19 gérés par les sociétés Doctolib (15,03 M€), Keldoc (4,1 M€) et MAIIA (0,23 M€).
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2022 Prévention, sécurité sanitaire et offre de soins Justification au premier euro Programme n° 204 35 -->
 
 - Communication
 
@@ -1196,7 +1169,6 @@ Les autres dépenses exécutées sur le fonds de concours en 2022 ont principale
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p036-t164 pages=36 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1230,7 +1202,6 @@ Les autres dépenses exécutées sur le fonds de concours en 2022 ont principale
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2022 Prévention, sécurité sanitaire et offre de soins Justification au premier euro Programme n° 204 37 -->
 
 ### Justification par action
 
@@ -1270,7 +1241,6 @@ Enfin, l’action 11 supporte l’ensemble des frais liés aux actions juridique
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Justification au premier euro PLR 2022 -->
 
 Actions de pilotage, de soutien et de partenariats pour relayer la politique de santé publique (2,29 M€ en AE et 4,49 M€ en CP)
 
@@ -1297,7 +1267,6 @@ Des crédits ont ainsi été alloués pour des actions de prévention et de prom
 Elles concernent en particulier l’amélioration des dispositifs d’observation et de connaissance des états de santé des populations ultramarines, des déterminants comportementaux ou socio-environnementaux, notamment en matière de lutte contre le surpoids et l’obésité, ainsi que le renforcement et l’appui de la coopération régionale. Protéger notre environnement en privilégiant une production et une consommation alimentaire saine, durable et responsable  ; veiller au maintien de son bon état de santé, de ses capacités physiques et respiratoires, de son bien-être et à la limitation des comportements sédentaires grâce à l’activité physique et sportive (APS) sont des enjeux majeurs pour l’ensemble de la population, en particulier dans les territoires outre-mer.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2022 Prévention, sécurité sanitaire et offre de soins Justification au premier euro Programme n° 204 39 -->
 
 Un effort particulier a également été poursuivi en 2022 pour permettre à l’administration territoriale de santé de Saint-Pierre-et-Miquelon de prolonger ses actions en matière de prévention et tout particulièrement celles consacrées à la santé-environnement, la santé mentale, la santé sexuelle et à la lutte contre les maladies chroniques (cancer, diabète).
 
@@ -1326,7 +1295,6 @@ Ces crédits ont permis de financer :
 - l’observation en santé au niveau régional et local, en soutenant d’une part la mise à disposition sur Internet de la base « Score Santé » qui regroupe au niveau national l’ensemble des indicateurs disponibles au niveau régional ou infra régional, et d’autre part, l’amélioration de la qualité des travaux réalisés par les observatoires régionaux de santé en appui aux ARS et aux collectivités locales (Fédération nationale des observatoires régionaux de santé – FNORS) ;
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Justification au premier euro PLR 2022 -->
 
 - le programme de recherche en santé publique coordonné par l’Institut de recherche en santé publique (IReSP). L’accent est mis sur le développement de la recherche dans le domaine de la prévention et sur les projets pluridisciplinaires portant sur les services de santé mais aussi plus largement sur le système de santé, en priorisant sur la coordination et les parcours de santé, les patients-usagers, les transformations et innovations, l’équité et les inégalités de santé, et l’évaluation ;
 
@@ -1369,7 +1337,6 @@ Ces crédits ont été dédiés au fonctionnement du Haut Conseil de la santé p
 2) La valorisation des travaux scientifiques et techniques produits par le HCSP : Publication de 82 documents validés et mis en ligne en 2022 via le site (http ://www.hcsp.fr). La demande d’expertise sur la Covid-19 a représenté 20 % de ces demandes.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2022 Prévention, sécurité sanitaire et offre de soins Justification au premier euro Programme n° 204 41 -->
 
 3) L’édition d’une revue trimestrielle intitulée « actualité et dossier en santé publique » (ADSP) portant sur des thématiques de santé. Le HCSP conduit plus largement des réflexions prospectives sur les questions de santé publique. Il joue ainsi un rôle important dans l’accompagnement des grands chantiers et le développement de la recherche également portée par le programme 204.
 
@@ -1410,7 +1377,6 @@ D’autres projets de refontes ou d’évolutions majeures en 2022, assurés par
 - Système d’information santé-environnement (établissement recevant du public (Sise-ERP) et Système d’information Ingenierie et conseil en environnement et aménagement (SI ICEA),
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Justification au premier euro PLR 2022 -->
 
 - Système d’information Loi bioEthique (SI LBE accès aux origines),
 
@@ -1447,7 +1413,6 @@ En outre, l’État verse une dotation à l’Office national d’indemnisation 
 - l’indemnisation des victimes de mesures sanitaires d’urgence (MSU) dont notamment l’indemnisation des victimes d’effets indésirables consécutifs à une vaccination contre le Covid-19 ;
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2022 Prévention, sécurité sanitaire et offre de soins Justification au premier euro Programme n° 204 43 -->
 
 - l’indemnisation, pour le compte de l’État ou en substitution d’autres responsables (exploitants et professionnels de santé), des victimes du valproate de sodium et de ses dérivés (Dépakine) et des victimes du benfluorex (Médiator).
 
@@ -1487,7 +1452,6 @@ Les actions menées concourent à la mise en œuvre de la Stratégie nationale d
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Justification au premier euro PLR 2022 -->
 
 ##### Santé des populations en difficulté (0,97 M€ en AE et CP)
 
@@ -1525,7 +1489,6 @@ Des financements ont servi à soutenir des actions en faveur de la lutte contre 
 Cette action rassemble les crédits du programme dédiés aux politiques publiques destinées à améliorer la prévention des maladies chroniques et la qualité de vie des malades et de leurs proches. Cette action concerne donc une très grande diversité de pathologies (maladies neurodégénératives, maladies liées au vieillissement, cancers, santé mentale, santé sexuelle-VIH, IST, hépatites, tuberculose, etc.) et une population de tous âges et leurs déterminants majeurs que sont les addictions.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2022 Prévention, sécurité sanitaire et offre de soins Justification au premier euro Programme n° 204 45 -->
 
 Les orientations des différents plans mis en œuvre dans ce cadre (stratégie nationale de santé sexuelle, stratégie décennale de lutte contre le cancer, programme national de lutte contre le tabac 2018-2022, etc.) s’inscrivent pleinement dans la stratégie nationale de santé (SNS). Ils mettent en avant la priorité donnée à la prévention, la réduction des inégalités sociales et des pertes de chances, ainsi que l’amélioration du dépistage et de l’accès aux soins.
 
@@ -1558,7 +1521,6 @@ Les cancers sont aujourd’hui la première cause de mortalité en France et dem
 La subvention pour charges de service public allouée à l’INCa est définie en fonction de l’évolution des missions et de l’activité de l’opérateur. Cette dotation tient compte d’une part des économies prévues sur les dépenses de fonctionnement et d’autre part du plafond d’emploi fixé à l’opérateur. La subvention pour charge de service public de l’INCa s’est élevée à 31,3 M€, contre 40,8 M€ en LFI, du fait de l’annulation du versement de la dernière tranche de subvention pour charges de service public (SCSP) de l’opérateur, qui s’expliquait effectivement par le niveau élevé de sa trésorerie constatée en fin d’année. En effet, le fonds de roulement de 47 M€ couvrait 23 mois de fonctionnement (le budget de fonctionnement 2022 s’élevant à 25 M€).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Justification au premier euro PLR 2022 -->
 
 La présentation détaillée de l’INCa figure dans la partie « Opérateurs » du présent rapport annuel de performance.
 
@@ -1587,7 +1549,6 @@ Les thématiques qui ont été soutenues sont les suivantes : promotion de la s
 Des actions concernant la prévention du suicide et la prévention et la prise en charge de la souffrance psychique des enfants et des jeunes ont été particulièrement soutenues, notamment dans le contexte lié à l’épidémie de la Covid-19.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2022 Prévention, sécurité sanitaire et offre de soins Justification au premier euro Programme n° 204 47 -->
 
 Autres maladies chroniques (0,91 M€ en AE et 1,01 M€ en CP)
 
@@ -1617,7 +1578,6 @@ L’action n° 15 regroupe les crédits affectés aux mesures de prévention de
 Ces crédits regroupent principalement des dépenses d’intervention sous forme de transferts vers des organismes spécifiques en matière de nutrition et de santé (collectivités territoriales, observatoire de la qualité de l’alimentation, INRAE) et en matière de santé environnement (ANSES, SpF, OMS, INSERM, Réseau national de surveillance aérobiologique et Fredon France, …) pour la mise en œuvre ou la poursuite de plans (plan priorité prévention, plan national santé-environnement, programme national nutrition santé, plan chlordécone) et la production d’expertises scientifiques ou de réalisation de mesures dans le domaine des risques sanitaires liés à l’environnement, à la nutrition, (alimentation et activité physique). Ces crédits ont également vocation à soutenir des politiques européennes et internationales dans ce domaine, l’information du public et des actions de communication.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Justification au premier euro PLR 2022 -->
 
 Ils sont également constitués de dépenses de fonctionnement destinées essentiellement au développement de normes et de référentiels techniques et à la réalisation de mesures ou d’études prévues par certains plans et réglementations (plan national santé environnement, plan radon, plan d’action interministériel amiante, plan interministériel de lutte contre les punaises de lit). La subvention pour charges de service public versée à l’Agence nationale de sécurité sanitaire de l’alimentation, de l’environnement et du travail (Anses) fait également partie de ces dépenses de fonctionnement.
 
@@ -1650,7 +1610,6 @@ Ainsi, le financement d’EAT 3 qui porte sur des questions d’importance pour 
 Pour prévenir la dénutrition, une semaine nationale de la dénutrition est mise en place chaque année (0,2  M€) pour sensibiliser le grand public et les professionnels de santé et du secteur social à cette problématique.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2022 Prévention, sécurité sanitaire et offre de soins Justification au premier euro Programme n° 204 49 -->
 
 Environnement et santé (5,81 M€ en AE et 5,95 M€ en CP, dont 1,53 M€ en gestion COVID)
 
@@ -1695,7 +1654,6 @@ Ces crédits ont permis de financer les actions suivantes :
 - les études pour améliorer les connaissances sur les expositions et les impacts sanitaires des pesticides dont la chlordécone ;
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Justification au premier euro PLR 2022 -->
 
 - les études sur les expositions aux produits chimiques et leur prévention (prévention des expositions et prise en charge médicale des personnes exposées à certains polluants dans les situations de sites et sols pollués) ;
 
@@ -1730,7 +1688,6 @@ Il convient de noter que l’Anses a bénéficié en 2020 d’une augmentation d
 En 2022, les missions de l’Anses conduites pour le ministère chargé de la santé n’ont pas évolué, justifiant d’un niveau de SCSP en 2022 équivalent à celui de 2021.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2022 Prévention, sécurité sanitaire et offre de soins Justification au premier euro Programme n° 204 51 -->
 
 <!-- tableau id=p051-t180 pages=51 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 16 – Veille et sécurité sanitaire
@@ -1767,7 +1724,6 @@ La gestion de l’épidémie de Covid-19 au cours de l’année 2021 a fortement
 Cette action permet essentiellement de financer le recours à la cellule d’intervention biologique d’urgence qui fournit son expertise dans le domaine des urgences biologiques 7j/7 et 24h/24, et dont les missions ont été consolidées pour renforcer les capacités d’anticipation et de développement de capacités de diagnostic biologique mobiles, notamment dans le cadre de la préparation des grands événements.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Justification au premier euro PLR 2022 -->
 
 Prévention des risques infectieux émergents (1,34 M€ en AE et 1,27 M€ en CP, dont 0,1 M€ en AE et en CP hors crise COVID)
 
@@ -1790,7 +1746,6 @@ Une partie de ces crédits a également été dédiée à la mise en œuvre de l
 La présentation des dépenses imputées au fonds de concours dédié à la gestion de crise de la Covid -19 figure dans les éléments transversaux.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2022 Prévention, sécurité sanitaire et offre de soins Justification au premier euro Programme n° 204 53 -->
 
 <!-- tableau id=p053-t180 pages=53 -->
 - **Titre** : ACTION 17 – Politique des produits de santé et de la qualité des pratiques et des soins
@@ -1833,7 +1788,6 @@ Cette action rassemble les crédits dédiés à l’amélioration de la qualité
 Le financement alloué aux comités de protection des personnes (CPP) a permis à ces structures de veiller à la protection des personnes participant aux recherches impliquant la personne humaine en s’assurant du bien-fondé d’un projet de recherche d’un point de vue scientifique et éthique.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Justification au premier euro PLR 2022 -->
 
 L’année 2022 a été marquée par l’entrée en application du règlement européen relatif aux essais cliniques de médicaments et aux études de performance de dispositifs médicaux de diagnostic in vitro, accompagnée par des actions de formation et la poursuite d’un travail important de refonte du système d’information de la recherche clinique. Ainsi, des actions ont été menées afin de consolider la capacité des CPP à mettre en œuvre la réglementation européenne, en particulier la coordination avec l’ANSM (agence nationale de sécurité du médicament et des produits de santé) et le respect des échéances en matière de délai de rendu des avis et d’amélioration de l’organisation et des conditions de leur fonctionnement.
 
@@ -1862,7 +1816,6 @@ Ces crédits ont notamment permis de poursuivre des actions de soutien et de par
 En matière de prévention des infections et de l’antibiorésistance et dans le cadre du partenariat associatif, la DGS a financé quatre projets de la Société Française de Microbiologie (SFM), de la Société de Pathologie Infectieuse de Langue Française (SPILF), du Collège de la Médecine Générale (CMG) et d’Antibioclic.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2022 Prévention, sécurité sanitaire et offre de soins Justification au premier euro Programme n° 204 55 -->
 
 Ces projets ont pour but de participer aux actions de prévention des infections et de lutter contre l’antibiorésistance auprès des professionnels de santé et du grand public. (AE : 95 000 €-CP : 95 000 €).
 
@@ -1899,7 +1852,6 @@ Sur cette thématique, en plus des projets financés via le partenariat associat
 - Mettre en œuvre des études interventionnelles en prévention et contrôle des infections associées aux soins et en bon usage des antibiotiques.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p056-t161 pages=56 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 18 – Projets régionaux de santé
@@ -1940,7 +1892,6 @@ En 2022, 2 M€ ont été consommés dans ce cadre conformément à la conventi
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2022 Prévention, sécurité sanitaire et offre de soins Justification au premier euro Programme n° 204 57 -->
 
 La présente action concourt à l’adéquation de l’offre de soins aux besoins de la population à travers la recherche d’une plus grande efficience et d’une qualité sans cesse améliorée des prestations proposées.
 
@@ -1974,7 +1925,6 @@ Les dépenses de fonctionnement de l’action 19 ont contribué notamment à acc
 Ces crédits concourent également à l’assistance à maîtrise d’ouvrage (AMOA) dans le développement et l’exploitation de différents systèmes d’information (SI) dans le domaine de l’offre de soins compte tenu de l’usage des outils numériques devenu aujourd’hui indispensable pour améliorer leur qualité (gestion des internes en médecine (projet
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Justification au premier euro PLR 2022 -->
 
 Siimop). Par ailleurs, une partie de ces crédits a également dû couvrir des charges de développement, de maintenance et d’exploitation pour des projets liés à des outils de pilotage.
 
@@ -2005,7 +1955,6 @@ L’Agence de santé de Wallis-et-Futuna a bénéficié d’une augmentation de 
 Toutefois, afin de couvrir une partie des surcoûts de dépenses liés à la gestion de la crise sanitaire de la COVID -19, deux délégations spécifiques de crédits d’un montant total de 6 233 571 € ont été effectuées au cours de l’exercice 2022 à l’Agence de santé. Il s’agit de crédits issus du fonds de concours «  Participations diverses aux politiques de prévention, de sécurité sanitaire et d’offre de soins » créé pour financer des dépenses rendues nécessaires par la crise sanitaire de la Covid-19 et alimenté par des crédits de l’assurance maladie versés sur le programme 204 par Santé publique France. Ces crédits supplémentaires ont permis à l’Agence de santé de Wallis-et-Futuna de se doter des moyens nécessaires pour organiser la gestion de la pandémie en particulier par l’organisation de sas hôteliers permettant d’isoler préalablement toute personne souhaitant se rendre sur le territoire des îles Wallis-et-Futuna.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2022 Prévention, sécurité sanitaire et offre de soins Justification au premier euro Programme n° 204 59 -->
 
 ##### Agence du numérique en santé (0,48 M€ en AE et CP)
 
@@ -2030,7 +1979,6 @@ DÉPENSES DE PERSONNEL (0,42 M€ en AE et CP)
 Les dépenses de titre 2 sont destinées à financer la rémunération des membres de jury participant aux activités de certification professionnelle dans le champ sanitaire. Le versement de ces vacations est assuré par l’Agence de Services et de Paiement qui assure la gestion du dispositif pour le compte de l’État.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Justification au premier euro PLR 2022 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2076,7 +2024,6 @@ Les dépenses de titre 2 sont destinées à financer la rémunération des membr
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2022 Prévention, sécurité sanitaire et offre de soins Justification au premier euro Programme n° 204 61 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -2116,7 +2063,6 @@ La trajectoire 2022 passe de 131 ETPT au BI 2022 à 126,8 emplois sous-plafond 
 Les 17,8 emplois hors plafond correspondent à des CDD à objet défini dont le coût est couvert par des recettes spécifiques. La différence avec les 30 ETPT prévus au BI 2022 tient aux difficultés rencontrées par l’INCa pour recruter et pérenniser sur des contrats précaires des profils spécifiques.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Opérateurs PLR 2022 -->
 
 ## Opérateurs
 
@@ -2149,7 +2095,6 @@ Cette stratégie est structurée autour de 4 axes :
 - s’assurer que les progrès bénéficient à tous.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2022 Prévention, sécurité sanitaire et offre de soins Opérateurs Programme n° 204 63 -->
 
 Le contrat d’objectifs et de performance (COP) 2021-2025 de l’Institut National du Cancer a été validé par le CA du 17 décembre 2021. Il prend en compte les objectifs et les priorités fixés par la stratégie décennale de lutte contre les cancers.
 
@@ -2196,7 +2141,6 @@ Avertissement Le compte financier de l’opérateur a été certifié par un com
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p064-t141 pages=64 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -2245,7 +2189,6 @@ Le compte financier de l’opérateur a été voté par son Conseil d’Administ
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2022 Prévention, sécurité sanitaire et offre de soins Opérateurs Programme n° 204 65 -->
 
 <!-- tableau id=p065-t130 pages=65 -->
 - **Unité** : (en milliers d'euros)
@@ -2304,7 +2247,6 @@ Le compte financier de l’opérateur a été voté par son Conseil d’Administ
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p066-t141 pages=66 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -2364,7 +2306,6 @@ Cette hausse de la trésorerie impacte principalement la trésorerie fléchée q
 - Recherche pédiatrie 2019 : 10 495 678 €
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2022 Prévention, sécurité sanitaire et offre de soins Opérateurs Programme n° 204 67 -->
 
 - Recherche pédiatrie 2022 : 16 088 844 €
 
@@ -2404,7 +2345,6 @@ Les 17,8 emplois hors plafond correspondent à des CDD à objet défini dont le 
 # PROGRAMME 183 : Protection maladie
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Protection maladie Programme n° 183 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -2431,7 +2371,6 @@ Concernant l’AME, le délai moyen d’instruction des demandes s’est ainsi �
 Le second indicateur du programme porte sur les actions de contrôle menées sur les dossiers AME. Il a été recentré depuis 2018 sur les contrôles effectués par les services de l’agent comptable, en prenant en compte à la fois le volume de contrôles le plus élevé et les actions ciblées sur le principal « risque » du dispositif que constituerait une attribution à tort des droits. Ainsi, un échantillon significatif de dossiers déjà instruits est soumis à un contrôle aléatoire et approfondi des services de l’agent comptable, portant sur l’ensemble des conditions d’octroi de l’AME. En 2022, le taux de dossiers contrôlés s’établit à 14,4 % et dépasse donc l’objectif fixé à 13 %.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2022 Bilan stratégique Protection maladie Programme n° 183 71 -->
 
 D’autres actions de contrôle des bénéficiaires de l’AME sont également menées. Elles ne relèvent pas de l’indicateur mais sont néanmoins détaillées dans le cadre de ce rapport annuel.
 
@@ -2456,7 +2395,6 @@ De même, ces mesures ont permis au Fonds d’améliorer de façon significative
 ##### INDICATEUR 2.2 : Pourcentage des offres payées dans le délai réglementaire de deux mois
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Protection maladie Programme n° 183 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2511,7 +2449,6 @@ L’indicateur mesure le pourcentage de dossiers de demande d’AME attribués 
 En 2022, 322 176 demandes d’AME ont été traitées par les caisses d’assurance maladie.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Protection maladie Programme n° 183 73 -->
 
 Le délai moyen d’instruction des dossiers de demande d’AME s’établit à 28 jours sur l’ensemble de l’année 2022. Ce résultat, constitue une amélioration par rapport au délai moyen de 33 jours observé en 2021. Bien que la cible était initialement fixée à 24 jours pour l’année 2022, ce résultat correspond également au délai prévisionnel revu en cours d’année 2022 compte tenu des difficultés liées à la montée en charge du nouveau pôle d’instruction des demandes d’AME à la caisse primaire d’assurance maladie de Poitiers, aux absences d’agents en raison du contexte sanitaire et à l’augmentation globale des demandes d’AME.
 
@@ -2538,7 +2475,6 @@ D’autres actions de contrôles sont menées sur l’AME, notamment dans le cad
 Depuis le 1er janvier 2021, le service du contrôle médical de l’assurance maladie peut être sollicité pour accorder la prise en charge de certains soins. En effet, le bénéfice de certaines prestations, programmées et non urgentes est soumis pour les majeurs à une condition d’ancienneté à l’AME, fixée à neuf mois. Dans les cas où un défaut de prise en charge pourrait entraîner, pour le bénéficiaire, des conséquences vitales ou graves et durables, une dérogation à cette condition est possible après accord du service du contrôle médical de l’assurance maladie.  En 2022, les caisses ont reçu 21 demandes d’accord préalable. Sur ce total, 15 demandes ont été considérées comme infondées en raison d’une ancienneté à l’AME supérieure à neuf mois ou parce qu’il s’agissait d’une prestation dont la prise en charge n’est pas soumise à cette procédure.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Protection maladie Programme n° 183 Objectifs et indicateurs de performance PLR 2022 -->
 
 En outre, les bénéficiaires de l’AME sont inclus dans les programmes nationaux de contrôle de la CNAM, menés a posteriori :
 
@@ -2571,7 +2507,6 @@ Mode de calcul : suivi mensuel de l’évolution des délais moyens des offres d
 Les offres « présentées » correspondent aux demandes transmises au FIVA, traitées par le juriste responsable du dossier, validées en pré-visa par l’agence comptable et envoyées à la victime.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Protection maladie Programme n° 183 75 -->
 
 #### INDICATEUR
 
@@ -2614,7 +2549,6 @@ La mise en œuvre en 2020 d’un processus entièrement numérique de prise en c
 Pour un certain nombre de dossiers, le FIVA est dépendant de la transmission par la victime des pièces nécessaires au paiement, élément susceptible d’impacter le délai réglementaire.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Protection maladie Programme n° 183 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -2653,7 +2587,6 @@ Pour un certain nombre de dossiers, le FIVA est dépendant de la transmission pa
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Protection maladie Programme n° 183 77 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2684,7 +2617,6 @@ Pour un certain nombre de dossiers, le FIVA est dépendant de la transmission pa
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Protection maladie Programme n° 183 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p078-t222 pages=78 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2726,7 +2658,6 @@ Pour un certain nombre de dossiers, le FIVA est dépendant de la transmission pa
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Protection maladie Programme n° 183 79 -->
 
 <!-- tableau id=p079-t136 pages=79 -->
 - **Titre** : DÉCRETS DE TRANSFERT
@@ -2756,7 +2687,6 @@ Pour un certain nombre de dossiers, le FIVA est dépendant de la transmission pa
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Protection maladie Programme n° 183 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -2785,7 +2715,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Protection maladie Programme n° 183 81 -->
 
 ## Justification au premier euro
 
@@ -2822,7 +2751,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 Les crédits votés en LFI à hauteur de 1 086 950 000 € sont inférieurs de 50 000 € aux crédits prévus en PLF du fait de l’adoption en cours de discussion parlementaire d’un amendement de minoration des crédits de l’AME de droit commun au profit de l’action « prévention des maladies chroniques et qualité de vie des malades » du programme 204 « prévention, sécurité sanitaire et offre de soins ».
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Protection maladie Programme n° 183 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p082-t161 pages=82 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -2837,7 +2765,6 @@ Les crédits votés en LFI à hauteur de 1 086 950 000 € sont inférieurs 
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Protection maladie Programme n° 183 83 -->
 
 <!-- tableau id=p083-t164 pages=83 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2871,7 +2798,6 @@ Les crédits votés en LFI à hauteur de 1 086 950 000 € sont inférieurs 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Protection maladie Programme n° 183 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -2909,7 +2835,6 @@ En outre, les dépenses d’AME de droit commun et de soins urgents ont été di
 - Les modalités de dépôt des primo-demandes d’AME ont été aménagées compte tenu des mesures de limitation des déplacements prises pour endiguer la propagation de la Covid-19. L’obligation de dépôt physique des primo-demandes en CPAM a été suspendue lors du premier état d’urgence sanitaire par l’article 1er de l’ordonnance n° 2020-312 du 25 mars 2020 relative à la prolongation des droits sociaux. Cette suspension a été reconduite jusqu’au 1er juin 2021 puis de nouveau permise en janvier et février 2022 en raison de la vague de contaminations liée au variant Omicron. Ainsi, les primo-demandes ont pu être déposées selon les mêmes modalités que les demandes de renouvellement, et notamment par voie postale.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Protection maladie Programme n° 183 85 -->
 
 Les soins urgents sont financés pour partie par une dotation forfaitaire de l’État. En 2022, le montant de la dotation forfaitaire a été reconduit à l’identique de 2021, soit 70 M€.
 
@@ -2934,7 +2859,6 @@ La méthode de calcul des prévisions 2022 a été identique à celle mise en pl
 [^1]: [1] Rapport mondial sur la santé des réfugiés et des migrants : résumé [World report on the health of refugees and migrants : summary]. Genève, Organisation mondiale de la Santé, 2019.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Protection maladie Programme n° 183 Justification au premier euro PLR 2022 -->
 
 Il est à noter que certaines inflexions des dépenses d’AME interviennent parfois tardivement dans l’année, et ne peuvent pas être intégrées dans la budgétisation pour l’année suivante ou dans le schéma de fin de gestion. En effet, le montant définitif des dépenses d’AME n’est connu qu’en début d’exercice suivant compte tenu des délais de clôture des comptes de l’assurance-maladie (en mars de l’année N+1), et ne peut dès lors être intégralement pris en compte au moment de la budgétisation initiale. Cela explique notamment l’écart entre l’exécution et la dépense totale supportée par la CNAM, qui peut donner lieu à l’accroissement de la dette entre l’État et la CNAM ou à sa résorption. Les données sur les bénéficiaires au 31 décembre sont quant à elles disponibles au début du mois de mai de l’année suivante.
 
@@ -2965,7 +2889,6 @@ Dans un souci d’efficience de gestion, le traitement des factures de « soins
 - le CNSU de Calais reprend progressivement jusqu’en 2021 l’ensemble des dossiers des autres caisses, y compris dans les DOM.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Protection maladie Programme n° 183 87 -->
 
 Ce dispositif fait ainsi l’objet de mesures de contrôle, aux différentes étapes du processus de demande et de facturation.
 
@@ -2991,7 +2914,6 @@ Les crédits consommés correspondent au remboursement direct et ponctuel de pri
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Protection maladie Programme n° 183 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p088-t152 pages=88 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3043,7 +2965,6 @@ La contribution de la branche AT/MP se monte à 220 M€, à isopérimètre par
 Le résultat au titre de l’exercice 2022 s’élève à -15,14 M€.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Protection maladie Programme n° 183 89 -->
 
 Le fonds de roulement, qui était de 120,9 M€ fin 2021, s’élève à 110,4 M€ fin 2022. Ce niveau, bien qu’en baisse, reste supérieur à la réserve prudentielle de deux mois de dépenses d’indemnisation au rythme actuel (50 M€).
 
@@ -3075,7 +2996,6 @@ Il convient de noter que le stock des dossiers n’ayant donné lieu à aucune o
 # PROGRAMME 378 : Carte vitale biométrique
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Carte vitale biométrique Programme n° 378 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -3096,7 +3016,6 @@ Il est à noter que le terme « carte Vitale » recouvre désormais, réglemen
 Les fonds alloués ont été dirigés vers les travaux de mise en œuvre de cette application, portés par le GIE Sésam Vitale.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Carte vitale biométrique Programme n° 378 93 -->
 
 ## Présentation des crédits
 
@@ -3131,7 +3050,6 @@ Les fonds alloués ont été dirigés vers les travaux de mise en œuvre de cett
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Carte vitale biométrique Programme n° 378 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3166,7 +3084,6 @@ Les fonds alloués ont été dirigés vers les travaux de mise en œuvre de cett
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Carte vitale biométrique Programme n° 378 95 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3188,7 +3105,6 @@ Les fonds alloués ont été dirigés vers les travaux de mise en œuvre de cett
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Carte vitale biométrique Programme n° 378 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -3221,7 +3137,6 @@ Les fonds alloués ont été dirigés vers les travaux de mise en œuvre de cett
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Carte vitale biométrique Programme n° 378 97 -->
 
 <!-- tableau id=p097-t164 pages=97 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -3255,7 +3170,6 @@ Les fonds alloués ont été dirigés vers les travaux de mise en œuvre de cett
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Carte vitale biométrique Programme n° 378 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -3303,7 +3217,6 @@ S’agissant de la mise en œuvre d’une carte vitale biométrique, l’IGF et 
 # des dons de vaccins à des pays tiers et reversement des recettes de la Facilité pour la Relance et la Résilience (FRR) européenne au titre du volet « Ségur investissement » du plan national de relance et de résilience (PNRR)
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Compensation à la Sécurité sociale du coût des dons de vaccins à des pays tiers et reversement des recettes de la Facilité pour la Relance et la Résilience (FRR) européenne au titre du volet « Ségur investissement » du plan national de relance et de résilience (PNRR) PLR 2022 -->
 
 Programme n° 379 Bilan stratégique
 
@@ -3342,7 +3255,6 @@ Concernant la mise en œuvre du plan de relance, le volet investissement en sant
 ##### INDICATEUR 2.1 : Nombre de places construites ou rénovées en établissement d’hébergement pour personnes âgées
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2022 Compensation à la Sécurité sociale du coût des dons de vaccins à des pays Résilience (FRR) européenne au titre du volet « Ségur investissement » du tiers et reversement des recettes de la Facilité pour la Relance et la plan national de relance et de résilience (PNRR) 101 -->
 
 Objectifs et indicateurs de performance Programme n° 379
 
@@ -3391,7 +3303,6 @@ L’enveloppe consacrée aux investissements du quotidien s’élève au total �
 Le soutien aux investissements courants (projets d’équipements pérennes destinés à l’amélioration des services de soins, petites rénovations) doit notamment permettre de réduire les inégalités territoriales en favorisant le renouvellement des équipements et le maintien d’un outil de production de qualité au sein des structures présentant les plus forts besoins.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Compensation à la Sécurité sociale du coût des dons de vaccins à des pays tiers et reversement des recettes de la Facilité pour la Relance et la Résilience (FRR) européenne au titre du volet « Ségur investissement » du plan national de relance et de résilience (PNRR) PLR 2022 -->
 
 Programme n° 379 Objectifs et indicateurs de performance
 
@@ -3432,14 +3343,12 @@ L’enveloppe consacrée au financement de la construction ou rénovation de pla
 Le pilotage opérationnel du dispositif est assuré par la Caisse nationale de solidarité pour l’autonomie (CNSA) au travers du plan annuel d’investissements (PAI). La sélection des investissements et la régulation des projets définis à l’échelle nationale permettront d’assurer leur cohérence avec d’une part, les objectifs du plan national de relance et de résilience et d’autre part, les orientations nationales concernant le grand âge et l’autonomie.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2022 Compensation à la Sécurité sociale du coût des dons de vaccins à des pays Résilience (FRR) européenne au titre du volet « Ségur investissement » du tiers et reversement des recettes de la Facilité pour la Relance et la plan national de relance et de résilience (PNRR) 103 -->
 
 Objectifs et indicateurs de performance Programme n° 379
 
 L’indicateur retenu et les cibles sont cohérents avec ceux communiqués à la Commission européenne dans le cadre du PNRR (36 000 places à horizon 2026), dont l’atteinte conditionne le versement des recettes par la Facilité pour la reprise et la résilience.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Compensation à la Sécurité sociale du coût des dons de vaccins à des pays tiers et reversement des recettes de la Facilité pour la Relance et la Résilience (FRR) européenne au titre du volet « Ségur investissement » du plan national de relance et de résilience (PNRR) PLR 2022 -->
 
 Programme n° 379 Présentation des crédits et des dépenses fiscales
 
@@ -3480,7 +3389,6 @@ Programme n° 379 Présentation des crédits et des dépenses fiscales
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2022 Compensation à la Sécurité sociale du coût des dons de vaccins à des pays Résilience (FRR) européenne au titre du volet « Ségur investissement » du tiers et reversement des recettes de la Facilité pour la Relance et la plan national de relance et de résilience (PNRR) 105 -->
 
 Présentation des crédits et des dépenses fiscales Programme n° 379
 
@@ -3517,7 +3425,6 @@ Présentation des crédits et des dépenses fiscales Programme n° 379
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Compensation à la Sécurité sociale du coût des dons de vaccins à des pays tiers et reversement des recettes de la Facilité pour la Relance et la Résilience (FRR) européenne au titre du volet « Ségur investissement » du plan national de relance et de résilience (PNRR) PLR 2022 -->
 
 Programme n° 379 Présentation des crédits et des dépenses fiscales
 
@@ -3541,7 +3448,6 @@ Programme n° 379 Présentation des crédits et des dépenses fiscales
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2022 Compensation à la Sécurité sociale du coût des dons de vaccins à des pays Résilience (FRR) européenne au titre du volet « Ségur investissement » du tiers et reversement des recettes de la Facilité pour la Relance et la plan national de relance et de résilience (PNRR) 107 -->
 
 Justification au premier euro Programme n° 379
 
@@ -3580,7 +3486,6 @@ Une erreur d’imputation a conduit a consommé l’ensemble des crédits sur l�
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Compensation à la Sécurité sociale du coût des dons de vaccins à des pays tiers et reversement des recettes de la Facilité pour la Relance et la Résilience (FRR) européenne au titre du volet « Ségur investissement » du plan national de relance et de résilience (PNRR) PLR 2022 -->
 
 Programme n° 379 Justification au premier euro
 
@@ -3616,7 +3521,6 @@ Programme n° 379 Justification au premier euro
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2022 Compensation à la Sécurité sociale du coût des dons de vaccins à des pays Résilience (FRR) européenne au titre du volet « Ségur investissement » du tiers et reversement des recettes de la Facilité pour la Relance et la plan national de relance et de résilience (PNRR) 109 -->
 
 Justification au premier euro Programme n° 379
 

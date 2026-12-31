@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -168,7 +167,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Transformation et fonction publiques
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Transformation et fonction publiques Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -187,7 +185,6 @@ Le programme 348 « Rénovation des cités administratives et autres sites doma
 Le programme 349, précédemment « Fonds pour la transformation de l’action publique » est devenu « Transformation publique » en 2022. Placé sous la responsabilité́ du délégué interministériel à la Transformation publique, il finance d’une part l’accompagnement des transformations via les crédits de fonctionnement de la direction interministérielle de la transformation publique (DITP), et d’autre part la transformation de l’action publique au travers du «  fonds pour la transformation de l’action publique » (FTAP) à vocation interministérielle. Ce fonds finance les coûts d’investissement nécessaires à la mise en œuvre de transformations structurelles. Les projets sont sélectionnés sur la base de procédures d’appels à projets et donnent lieu à la signature d’un contrat de transformation permettant notamment de préciser l’objet et le calendrier de réalisation du projet, sa gouvernance, les modalités de financement, les économies attendues ainsi que les indicateurs d’avancement et de résultat. Créé par la loi de finances pour 2018 et doté de 700 M€, ce fonds non pérenne à l’origine entrait dans le cadre du Grand plan d’investissement. Une dotation complémentaire de 80 M€ a été adoptée en loi de finances 2022 et un nouveau schéma d’investissement triennal de 330 M€ dans le cadre du budget 2023.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Transformation et fonction publiques Mission 9 -->
 
 Le programme 352 « Innovation et transformation numériques », piloté par la direction interministérielle du numérique (DINUM), a pour objet de financer l’émergence et le développement de produits et services numériques innovants pour résoudre des problèmes de politiques publiques et permettre à l’État d’accélérer sa transformation numérique. Il cofinance notamment le recrutement d’experts qui participent à la transformation numérique du service public en les intégrant pour quelques mois dans des équipes des administrations sur des projets d’innovation et d’amélioration du service public. Le programme mène des actions pour accélérer la transformation des politiques publiques et des méthodes de travail dans les administrations grâce aux usages et aux technologies numériques.
 
@@ -212,7 +209,6 @@ Au cours de l’année 2022, la DIE (direction de l’immobilier de l’État) a
 Pour l’exercice 2022, il s’est également agi d’affiner les programmes en fonction des réorganisations des futurs services occupants tout en intégrant les effets de l’inflation sur le coût des matières premières.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Transformation et fonction publiques Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 ##### 3. L’accompagnement des projets déjà retenus par le FTAP et la sélection de nouveaux projets de transformation
 
@@ -239,12 +235,10 @@ La transformation numérique de la fonction RH, portée par le centre interminis
 Les ministères de l’économie et des finances (MEF) ont par ailleurs été associés aux réflexions et à la relecture d’un guide du contrôle de gestion et de la comptabilité analytique, dont la rédaction a été assurée par la Direction du Budget. De même, ils ont participé à une réunion de travail organisé au niveau interministériel par la DGFIP, ayant pour but de déterminer un plan d’action destiné à renforcer l’utilisation des données de la comptabilité générale auprès des décideurs et des gestionnaires publics.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Transformation et fonction publiques Mission 11 -->
 
 Les directions des MEF sont en outre invitées à poursuivre le développement de la comptabilité analytique, sur la base notamment de l’expérimentation de l’utilisation des données de Chorus issues de la comptabilité générale, au moyen des restitutions INF-CAN. Cette approche doit ainsi permettre d’améliorer l’efficacité du contrôle de gestion en abordant les coûts sous l’angle analytique et non plus strictement budgétaire.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Transformation et fonction publiques Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -293,7 +287,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Transformation et fonction publiques Mission 13 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -339,7 +332,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Transformation et fonction publiques Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -409,7 +401,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Transformation et fonction publiques Mission 15 -->
 
 <!-- p. 17 -->
 
@@ -418,7 +409,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 348 : Rénovation des cités administratives et autres sites domaniaux multi-occupants
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -452,7 +442,6 @@ L’année 2022 a été marquée par l’avancement des travaux pour les cités 
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2022 Rénovation des cités administratives et autres sites domaniaux multi-occupants Bilan stratégique Programme n° 348 19 -->
 
 Les chantiers sont en cours à Agen, Albi, Alençon, Amiens, Besançon, Bordeaux, Cergy-Pontoise, Charleville-Mézières, Clermont-Ferrand, Colmar, Grenoble, Lille, Lyon, Mâcon, Metz, Mulhouse, Nancy, Nantes, Orléans, Périgueux, Rouen, Strasbourg, Toulouse et Toulon en VEFA.
 
@@ -481,7 +470,6 @@ A titre d’exemples :
 ##### INDICATEUR 2.1 : Efficience énergétique - Coût du kwhep économisé
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -528,7 +516,6 @@ Mode de calcul :  Cet indicateur permet de mesurer et de suivre l'objectif de r�
 Le programme 348 contribue en totalité aux objectifs de transition environnementale et écologique. De même, à partir de 2021 le programme 348 contribue favorablement au budget vert. L’objectif « Assurer la transition énergétique dans le cadre de la PIE », synthétise les deux grandes ambitions du programme 348 : réduire l’empreinte énergétique des services de l’État et optimiser les locaux occupés.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2022 Rénovation des cités administratives et autres sites domaniaux multi-occupants Objectifs et indicateurs de performance Programme n° 348 21 -->
 
 ##### INDICATEUR 1.1
 
@@ -557,7 +544,6 @@ Pour 2022, le résultat de l’estimation est de 243 000 m² SUB optimisés. L
 Les évolutions de l’indicateur mettent en évidence les modifications de périmètre global entre la situation initiale et la situation à la livraison des projets. Depuis la première crise COVID, les objectifs de densification ont été améliorés sur les projets et ont permis d’augmenter les surfaces libérées, surfaces issues essentiellement du parc locatif mais aussi de biens domaniaux appelés à être cédés ou réemployés pour d’autres usages.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### OBJECTIF 2 – S'assurer de l'efficience des projets financés
 
@@ -588,7 +574,6 @@ Cet indicateur ne se prête pas à une mesure annuelle, mais davantage à une es
 Sur la base des remontées des porteurs de projets, l’estimation actualisée du coût du Kilowatt-heure (kWh) économisé est de 7,75 €. La variation s’explique par l’abandon du projet de Melun et de Brest.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2022 Rénovation des cités administratives et autres sites domaniaux multi-occupants Présentation des crédits et des dépenses fiscales Programme n° 348 23 -->
 
 ## Présentation des crédits
 
@@ -631,7 +616,6 @@ Sur la base des remontées des porteurs de projets, l’estimation actualisée d
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -682,7 +666,6 @@ Sur la base des remontées des porteurs de projets, l’estimation actualisée d
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2022 Rénovation des cités administratives et autres sites domaniaux multi-occupants Présentation des crédits et des dépenses fiscales Programme n° 348 25 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -724,7 +707,6 @@ Sur la base des remontées des porteurs de projets, l’estimation actualisée d
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p026-t136 pages=26 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -745,7 +727,6 @@ Sur la base des remontées des porteurs de projets, l’estimation actualisée d
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2022 Rénovation des cités administratives et autres sites domaniaux multi-occupants Justification au premier euro Programme n° 348 27 -->
 
 ## Justification au premier euro
 
@@ -780,7 +761,6 @@ Les engagements constatés en 2022 correspondent à la notification des marchés
 Outre les dépenses relatives aux opérations de rénovation des cités administratives, le programme 348 a engagé et payé par procédure de versement du budget général au compte d’affectation spéciale (CAS) Immobilier le montant de 35 M€. Les crédits avaient au préalable été ouverts sur le P348 par loi de finance rectificative.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p028-t136 pages=28 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -817,7 +797,6 @@ La loi de finances rectificative a ouvert des crédits pour augmenter le solde d
 Une réserve de précaution de 10,7 M€ en CP a été appliquée dès le début de la gestion. Elle a été mobilisée au titre du décret d’avance n° 2022-512 du 7 avril 2022.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2022 Rénovation des cités administratives et autres sites domaniaux multi-occupants Justification au premier euro Programme n° 348 29 -->
 
 <!-- tableau id=p029-t164 pages=29 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -851,7 +830,6 @@ Une réserve de précaution de 10,7 M€ en CP a été appliquée dès le débu
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p030-t152 pages=30 -->
 - **Titre** : Au 31/12/2022, le montant des restes à payer sur le P348 est de 491 M€. Les restes à payer ont diminué au cours de l’année 2022 puisqu’au total ils étaient à 541 M€ en 2021.
@@ -866,7 +844,6 @@ Les restes à payer ont augmenté de manière très rapide entre 2019 et 2021. I
 En 2022, le rythme des paiements est multiplié par trois par rapport à l’année précédente. Le montant total des paiements a dépassé le montant des engagements ce qui conduit mécaniquement à une diminution des restes à payer.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2022 Rénovation des cités administratives et autres sites domaniaux multi-occupants Justification au premier euro Programme n° 348 31 -->
 
 ### Justification par action
 
@@ -907,7 +884,6 @@ Comme il n’y a pas eu d’AE en loi de finances initiale 2022, la consommation
 L’action 12 suit les projets de rénovation sur des sites existants.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 Justification au premier euro PLR 2022 -->
 
 La consommation constatée sur l’action 12 correspond à la notification des marchés suivants en 2022  : Alençon, Aurillac, Avignon, Bar-le-Duc, Clermont-Ferrand, Grenoble, Guéret, la Rochelle, Limoges, Mâcon, Metz, Périgueux, Saint-Lô, Tarbes, Toulouse (près de 80 millions d’euros) et Tulle.
 
@@ -941,7 +917,6 @@ La consommation d’AE constatée correspond à des engagements complémentaires
 Les paiements pour les cités ayant notifié leurs marchés de travaux avant 2022 sont intervenus légèrement plus rapidement que ce qui était prévu ce qui explique que le montant des paiements dépasse légèrement le montant prévu en LFI.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2022 Rénovation des cités administratives et autres sites domaniaux multi-occupants Justification au premier euro Programme n° 348 33 -->
 
 <!-- tableau id=p033-t152 pages=33 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -962,7 +937,6 @@ Les paiements pour les cités ayant notifié leurs marchés de travaux avant 202
 # PROGRAMME 349 : Transformation publique
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Transformation publique Programme n° 349 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -993,7 +967,6 @@ Pour la DITP, l’année 2022 a été marquée par la consolidation de l’outil
 ##### INDICATEUR 2.2 : Mise en œuvre des projets financés par le FTAP
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Transformation publique Programme n° 349 37 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1035,7 +1008,6 @@ En ce qui concerne le délai constaté entre la fin de l’appel à projets et l
 L’allongement du délai constaté en 2022 s’explique par l’application de la réserve en raison des échéances électorales, pendant laquelle aucun comité de sélection n’a été organisé. Ainsi, entre mars et juillet 2022, aucun comité de sélection n’a été tenu.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Transformation publique Programme n° 349 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### Pourcentage de lauréats pour lesquels le contrat est signé au cours de leur année de sélection
 
@@ -1080,7 +1052,6 @@ L’évaluation de l’impact direct se fait sur la base du caractère immédiat
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Transformation publique Programme n° 349 39 -->
 
 Commentaires techniques
 
@@ -1117,7 +1088,6 @@ Au-delà des économies, certains projets ont permis d’augmenter le niveau de 
 - les montants attribués à fin 2022, soit 764 M€.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Transformation publique Programme n° 349 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits
 
@@ -1156,7 +1126,6 @@ Au-delà des économies, certains projets ont permis d’augmenter le niveau de 
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Transformation publique Programme n° 349 41 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1212,7 +1181,6 @@ Au-delà des économies, certains projets ont permis d’augmenter le niveau de 
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Transformation publique Programme n° 349 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1244,7 +1212,6 @@ Au-delà des économies, certains projets ont permis d’augmenter le niveau de 
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Transformation publique Programme n° 349 43 -->
 
 <!-- tableau id=p043-t136 pages=43 -->
 - **Titre** : DÉCRETS DE TRANSFERT
@@ -1284,7 +1251,6 @@ Au-delà des économies, certains projets ont permis d’augmenter le niveau de 
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Transformation publique Programme n° 349 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -1327,7 +1293,6 @@ Dans le cadre de la préparation du PLF 2022 pour la première année, 10 ETP s
 Pour rappel, les emplois de la DITP sont portés sur le programme 368 dont le SG MEFSIN assure la responsabilité.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Transformation publique Programme n° 349 45 -->
 
 ##### MODIFICATIONS DE MAQUETTE
 
@@ -1374,7 +1339,6 @@ Le décret d’avance 2022-512 du 7 avril 2022 portant ouverture et annulation d
 La seconde LFR 2022-1499 du 1er décembre 2022 a enfin eu pour effet d’absorber la réserve du programme.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Transformation publique Programme n° 349 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p046-t164 pages=46 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1408,7 +1372,6 @@ La seconde LFR 2022-1499 du 1er décembre 2022 a enfin eu pour effet d’absorbe
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Transformation publique Programme n° 349 47 -->
 
 ### Justification par action
 
@@ -1442,7 +1405,6 @@ En 2022, un nouveau cahier des charges a été mis en place. Quatre évolutions 
 Le fonctionnement du FTAP demeure semblable aux années précédentes. Les équipes de la DITP sont chargées du pilotage du FTAP. Les candidatures sont déposées sur la plateforme démarches-simplifiées avec une fiche simple permettant de vérifier l’éligibilité du projet. Si le FTAP confirme son intérêt, un rapporteur de la DITP ou de la DINUM est désigné pour accompagner le candidat dans la finalisation de son projet. La DITP et la DINUM peuvent également être sollicités en amont pour mieux orienter la préparation des candidatures. Ne sont toutefois présentés en comité d’investissement que les projets prêts à être engagés, afin d’éviter un allongement des délais d’obtention des premiers résultats tel qu’il a pu être constaté sur certains projets sélectionnés lors des premiers appels à projet. A l’issue de la phase de sélection, un engagement réciproque est signé entre la DITP et le lauréat. Il définit les coûts et le rythme de déploiement du projet, le calendrier prévisionnel de versement des fonds, le montant des économies générées et les objectifs de résultats attendus. Le comité d’investissement a pris deux mesures en 2022 inscrites au cahier des charges de 2023 : si le contrat de transformation n’est pas signé dans le délai de deux mois après l’approbation du comité, celle-ci devient caduque. Les crédits sont mis à disposition des lauréats par tranche selon un rythme défini avec le porteur. Si les crédits ne sont pas engagés dans le délai de six mois, les fonds sont repris. Un suivi de l’avancement du projet est réalisé par la DITP et la DINUM pour s’assurer que les jalons clés sont respectés, qu’aucune difficulté ou blocage ne vient empêcher le bon déploiement du projet. Ces délais de mise en œuvre permette d’éviter un blocage trop long des crédits du Fonds et de garantir ainsi l’opérationalité des crédits mis à disposition.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Transformation publique Programme n° 349 Justification au premier euro PLR 2022 -->
 
 L’utilisation de la plateforme numérique mise en place pour la remontée des enquêtes de terrains a été poursuivie en 2022, avec une accentuation effectuée sur la question du retour sur investissement.
 
@@ -1468,7 +1430,6 @@ L’utilisation de la plateforme numérique mise en place pour la remontée des 
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Transformation publique Programme n° 349 49 -->
 
 <!-- tableau id=p049-t161 pages=49 -->
 - **Titre** : ACTION 02 – Accompagnement du changement de l'action publique
@@ -1513,7 +1474,6 @@ L’année 2022 a été marquée par une dynamique de consommation plus faible q
 Plusieurs facteurs sont à en prendre en compte :
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Transformation publique Programme n° 349 Justification au premier euro PLR 2022 -->
 
 - Des rétablissements de crédits atténuant la dépense intervenus en début d’année 2022 de plus de 2,1 M€ pour le remboursement par le plan de relance (P363) de projets prioritaires et répondant à des commandes politiques ayant fait l’objet d’engagements préalables sur le P218 ;
 
@@ -1540,7 +1500,6 @@ En ce qui concerne les dépenses d’investissement, sur les 3 M€ en AE et en
 La consommation de crédits d’intervention, d’un montant de 0,71 M€ en AE et 0,53 M€ en CP, correspond à des subventions destinées à la mise en place de partenariats avec plusieurs acteurs de la transformation et de l’innovation publique, parmi lesquels des associations (la 27e Région, l’Institut Paul Delouvrier), des établisssements de recherche (le Conservatoire National des Arts et Métiers, l’École Nationale Supérieure de Création Industrielle, la fondation Sciences Po Lyon, l’Université Paris-Dauphine), ou d’organisation internationale (le Partenariat pour un Gouvernement Ouvert, l’Organisation de Coopération et de Développement Économiques). L’exécution supérieure à la prévision en LFI (0,3 M€) s’explique par une politique volontariste en la matière, impulsée pour l’essentiel par la Mission Innovation de la DITP.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Transformation publique Programme n° 349 51 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1603,7 +1562,6 @@ La consommation de crédits d’intervention, d’un montant de 0,71 M€ en AE
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Transformation publique Programme n° 349 Justification au premier euro PLR 2022 -->
 
 Plusieurs opérateurs ont fait l’objet de financement de la part du Fonds pour la Transformation de l’Action publique par le biais de projets soutenus par le Fonds. En 2022, deux projets de l’IRSN (Portail de surveillance de l’exposition des travailleurs aux rayonnements ionisants et Pirex), le projet Cartonaut pour le SHOM, la refonte du SI PAC pour l’ASP, Forêt 4.0 pour l’ONF, le projet Easi Lab pour un conglomérat d’universités mené par l’Université de Bordeau ou encore le projet USER First pour le CNRS ont bénéficié de crédits.
 
@@ -1614,7 +1572,6 @@ Plusieurs opérateurs ont fait l’objet de financement de la part du Fonds pour
 # PROGRAMME 352 : Innovation et transformation numériques
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Innovation et transformation numériques Programme n° 352 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1659,7 +1616,6 @@ Le programme Accélérateur d’initiatives citoyennes (AIC), annoncé par le P
 ##### L’objectif du programme est de favoriser l’émergence d’initiatives citoyennes d’intérêt général et les rendre visibles, de rassembler et faciliter l’accès aux ressources, aux soutiens et à l’expertise que les pouvoirs publics peuvent fournir, de
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2022 Innovation et transformation numériques Bilan stratégique Programme n° 352 55 -->
 
 mettre en place les conditions et leviers nécessaires pour accélérer le changement d’échelle des projets et leur déploiement, de développer les collaborations et synergies entre la société civile et les pouvoirs publics.
 
@@ -1708,7 +1664,6 @@ Les résultats de la performance pour l’exercice 2022 sont les suivants :
 ##### INDICATEUR 2.3 : Nombre d'intrapreneurs formés à la méthode Startup d'État
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Innovation et transformation numériques Programme n° 352 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1775,7 +1730,6 @@ Mode de calcul : Nombre cumulé des produits abandonnés entre le 1er janvier e
 Indicateur supprimé à compter de 2023.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Innovation et transformation numériques Programme n° 352 57 -->
 
 #### INDICATEUR
 
@@ -1818,7 +1772,6 @@ Au total en 2022, 49 startups dʼÉtat ont été lancées après investigations 
 - Tous à bord ! : automatiser l’octroi de la tarification sociale et solidaire des transports partout en France
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Innovation et transformation numériques Programme n° 352 Objectifs et indicateurs de performance PLR 2022 -->
 
 - Maison de l’autisme : aider les personnes autistes et leurs proches à trouver leurs réponses et à mener à bien leurs démarches
 
@@ -1857,7 +1810,6 @@ L’indicateur est donc supprimé à partir de 2023.
 Certaines commandes ministérielles ou idées issues des appels à idées du réseau beta.gouv.fr ont été abandonnées après la phase d’investigation. Au total, en 2022, 22 produits ont été abandonnés. En effet, la phase d’investigation a démontré que le développement d’une nouvelle solution numérique n’était pas nécessaire, soit parce qu’elle ne résoudrait pas le problème visé, soit parce qu’un service numérique qui répond au problème existe déjà
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Innovation et transformation numériques Programme n° 352 59 -->
 
 - L’investigation « qualité de l’eau », qui voulait permettre aux agents ARS de gagner en efficacité dans les actions d’inspection et de prévention a été arrêtée au stade de l’investigation. Le potentiel d’impact lié au supplément de contrôle ne permettait pas de justifier la création d’une Startup d’État. Une réalisation en interne, par la direction du numérique, reste à qualifier.
 
@@ -1890,7 +1842,6 @@ Donne une estimation de notre empreinte carbone de consommation à l’échelle 
 Impact : 906 399 simulations terminées depuis le lancement, 192 réintégrations des simulateurs (avenirclimatique.org, bonpote.com, opsforgood etc.)
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Innovation et transformation numériques Programme n° 352 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### - Rdv solidarités
 
@@ -1944,7 +1895,6 @@ Source des données : Tableau de suivi de l’équipe de pilotage du programme E
 Mode de calcul : Comptage manuel effectué chaque année suite à l’appel à candidatures (EIG).
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Innovation et transformation numériques Programme n° 352 61 -->
 
 #### INDICATEUR
 
@@ -1999,7 +1949,6 @@ La sélection a lieu en deux temps :
 Le nombre de talents du numérique – ou EIG – sélectionnés reflète l’attractivité du programme auprès de l’administration (56 équipes porteuses de projets sur 101 ont participé au programme plus d’une fois), mais aussi auprès des profils du numérique (plus de 470 candidats au programme au printemps 2021, près de 300 en 2022 suite à une diminution de moitié de la période de recrutement – indication d’un taux candidatures/semaine qui augmente légèrement sur la même période). En 2022, l’appel à candidatures de la promotion 6 du programme EIG a permis de sélectionner 32 EIG issus des secteurs publics ou privé, aux expertises diverses dans les métiers de la donnée (data science et data engineering), du développement et du design.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Innovation et transformation numériques Programme n° 352 Objectifs et indicateurs de performance PLR 2022 -->
 
 Les 32 EIG de la promotion 6 du programme ont intégré l’administration pour 10 mois en tant que contractuels, pour concevoir et déployer des outils numériques avec des agents publics. 14 défis sont actuellement relevés, dont 13 autour de 10 politiques prioritaires du gouvernement :
 
@@ -2052,7 +2001,6 @@ Rendre le service public exemplaire notamment en matière de transition écologi
 Par ailleurs, en 2022, 13 talents du numérique ont rejoint la « brigade d’intervention numérique » pour un contrat courant jusqu’au 31/12/2023. Ce programme internalise l’expertise produit au sein de l’équipe interministérielle de beta.gouv pour : conseiller, étudier et accompagner les commandes ministérielles pour concevoir des services numériques selon l’approche beta.gouv ; initier et/ou soutenir la création de communs numériques interministériels. Pendant la crise sanitaire, de nombreux produits ont été accompagnés par ce dispositif comme Santé Psy Étudiant, JeVeuxAider.gouv.fr ou encore Aides-Jeunes. Des communs interministériels ont aussi été construits tels que webinaire.numerique.gouv.fr ou Audioconf.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Innovation et transformation numériques Programme n° 352 63 -->
 
 La proportion des femmes sélectionnées en 2022 parmi les profils rares est de 45 %.
 
@@ -2075,7 +2023,6 @@ En 2022, plusieurs leviers d’actions ont été mis en place par l’équipe du
 En incluant les EIG sortis de leur administration d’accueil mais partis dans une autre administration publique à l’issue de leurs projets, il est possible d’observer que près de 47 % des alumni issus de promotions précédentes ont été pérennisés dans le secteur publique immédiatement après leur passage par le programme – un chiffre qui atteint les 66 % pour la promotion 4.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Innovation et transformation numériques Programme n° 352 Objectifs et indicateurs de performance PLR 2022 -->
 
 ###### Indicateur 2.3 Nombre d’intrapreneurs formés à la méthode startup d’État
 
@@ -2090,7 +2037,6 @@ Le nombre d’intrapreneurs formés à la méthode est sensible au nombre d’in
 À noter qu’en plus de l’intrapreunariat, des agents publics ont pu être initiés aux méthodes beta.gouv par la formation Alpha (maintenant sur demande) ou par l’Académie du numérique, promulguée à l’IRA de Metz et à l’IRA Bastia. Par ailleurs, l’indicateur sur la part des femmes intrapreneures formées à la méthode est presque atteint (47 %).
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Innovation et transformation numériques Programme n° 352 65 -->
 
 ## Présentation des crédits
 
@@ -2129,7 +2075,6 @@ Le nombre d’intrapreneurs formés à la méthode est sensible au nombre d’in
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Innovation et transformation numériques Programme n° 352 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2179,7 +2124,6 @@ Le nombre d’intrapreneurs formés à la méthode est sensible au nombre d’in
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Innovation et transformation numériques Programme n° 352 67 -->
 
 <!-- tableau id=p067-t152 pages=67 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -2223,7 +2167,6 @@ Le nombre d’intrapreneurs formés à la méthode est sensible au nombre d’in
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Innovation et transformation numériques Programme n° 352 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p068-t136 pages=68 -->
 - **Titre** : DÉCRETS D'ANNULATION DE FDC OU DE ADP
@@ -2273,7 +2216,6 @@ Le nombre d’intrapreneurs formés à la méthode est sensible au nombre d’in
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Innovation et transformation numériques Programme n° 352 69 -->
 
 <!-- tableau id=p069-t136 pages=69 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -2284,7 +2226,6 @@ Le nombre d’intrapreneurs formés à la méthode est sensible au nombre d’in
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Innovation et transformation numériques Programme n° 352 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -2329,7 +2270,6 @@ Aucun amendement n’a modifié le projet de loi de finances pour 2022. Ainsi, a
 La dernière modification de la maquette budgétaire date de l’exercice budgétaire 2020 avec la prise en compte de la pérennisation du programme d’entrepreneurs d’intérêt général au sein du programme 352.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Innovation et transformation numériques Programme n° 352 71 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -2374,7 +2314,6 @@ Un montant de 0,14 M€ en AE/CP a été annulé, résultant d’un trop perçu
 - La loi n° 2022-1499 du 1er décembre 2022 de finances rectificative pour 2022 a annulé 0,3 M€ en AE et 1,8 M€ en CP. Cette annulation résulte de la prévision de consommation de fin d’exercice.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Innovation et transformation numériques Programme n° 352 Justification au premier euro PLR 2022 -->
 
 ##### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -2421,7 +2360,6 @@ La réserve de précaution disponible avant mise en place du schéma de fin de g
 La loi n° 2022-1499 du 1er décembre 2022 de finances rectificative pour 2022 a annulé l’intégralité de la réserve de précaution HT2 soit 0,30 M€ en AE et 0,36 M€ en CP.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Innovation et transformation numériques Programme n° 352 73 -->
 
 <!-- tableau id=p073-t164 pages=73 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2455,7 +2393,6 @@ La loi n° 2022-1499 du 1er décembre 2022 de finances rectificative pour 202
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Innovation et transformation numériques Programme n° 352 Justification au premier euro PLR 2022 -->
 
 Le montant des engagements relevés dans Chorus pour la gestion 2022 est de 7,6 M€ dont :
 
@@ -2480,7 +2417,6 @@ Au 31 décembre 2022, le montant des engagements non couverts par des paiements 
 - 0,6 M€ au titre des partenariats public-public.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Innovation et transformation numériques Programme n° 352 75 -->
 
 ### Justification par action
 
@@ -2526,7 +2462,6 @@ En AE, l’écart entre la prévision et la consommation s’explique principal
 En CP, l’écart ente la prévision s’explique notamment par l’élaboration de la nouvelle feuille de route de la DINUM, finalisée qu’en février 2023, qui a requis des engagements importants en fin d’année. Ces engagements n’ont pas donné lieu à paiement.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Innovation et transformation numériques Programme n° 352 Justification au premier euro PLR 2022 -->
 
 ##### Co-financement des services numériques : FAST Appel à candidatures : 2,2 M€ en AE et 1,6 M€
 
@@ -2578,7 +2513,6 @@ Les moyens de cette action sont constitués de crédits de titre 2 et de créd
 Des dépenses prévues au titre de l’accélérateur d’initiatives citoyennes ont été exécutées sur cette action. Ces dépenses étaient initialement prévues sur l’action 01.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Innovation et transformation numériques Programme n° 352 77 -->
 
 <!-- tableau id=p077-t152 pages=77 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2623,7 +2557,6 @@ Des dépenses au titre de l’accélérateur d’initiatives citoyennes ont ét�
 Le programme AIC s’adresse à tous les porteurs de projets d’intérêt général de la société civile  , quel que soit leur statut : individus ou associations, à condition que les initiatives soient en cohérence avec les valeurs du service public et qu’elles contribuent au bien commun.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Innovation et transformation numériques Programme n° 352 Justification au premier euro PLR 2022 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2651,7 +2584,6 @@ La subvention a été payée à moindre coût soit 0,62 M€, ce qui explique l
 # PROGRAMME 148 : Fonction publique
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Fonction publique Programme n° 148 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -2678,7 +2610,6 @@ La DGAFP est à la fois garante de la cohérence statutaire et de l’animation 
 - fournir une expertise et proposer des orientations pour toute la fonction publique, en appui de la transformation des politiques de ressources humaines, en matière statutaire, indemnitaire et en matière de politique salariale. La DGAFP assure l’évolution du statut des fonctionnaires et en garantit l’équité et la cohérence à l’échelle interministérielle. Elle coordonne les travaux liés à la création du code de la Fonction Publique qui est entré en vigueur le 1er mars 2022. Elle pilote également l’action sociale interministérielle.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2022 Bilan stratégique Fonction publique Programme n° 148 81 -->
 
 L’action de la DGAFP couvre donc l’ensemble de la politique conduite en matière des ressources humaines au sein de la fonction publique. Les crédits du programme 148 ne rendent compte que partiellement de cette mission.
 
@@ -2709,7 +2640,6 @@ Enfin, l’action 04, accompagnement interministériel Ressources humaines, port
 Au-delà des crédits alloués au programme 148, les actions prioritaires de la DGAFP en 2022 ont été consacrées notamment à la poursuite de la réforme de la haute fonction publique, au pilotage des élections professionnelles de décembre 2022, à la poursuite du Plan Talents du service public avec le 2 e appel à manifestation d’intérêt 2022/2023 prévoyant l’ouverture de 500 places supplémentaires, au développement de l’apprentissage, aux travaux de codification de la partie réglementaire du code de la fonction publique, à la poursuite de la négociation sur la protection sociale complémentaire
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Fonction publique Programme n° 148 Bilan stratégique PLR 2022 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -2746,7 +2676,6 @@ Au-delà des crédits alloués au programme 148, les actions prioritaires de la 
 ##### INDICATEUR 7.1 : S'assurer de l'efficience des projets co-financés
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Fonction publique Programme n° 148 83 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2787,7 +2716,6 @@ Les mesures prises pour atteindre cet objectif sont les suivantes :
 - le corps des agents des systèmes d’information et de communication du ministère de l’intérieur a été également placé en voie d’extinction en 2022.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Fonction publique Programme n° 148 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### OBJECTIF 2 – Optimiser le recrutement et la formation initiale des fonctionnaires
 
@@ -2837,7 +2765,6 @@ Le même principe s’applique pour les élèves en cycle international long, cy
 Le coût complet, calculé à partir du compte financier de l’opérateur, identifie les charges directement imputables à la formation initiale des élèves auxquelles s’ajoutent une quote-part des charges indirectes afférentes au support. L’INSP distingue le coût employeur regroupant le coût de recrutement et le coût de rémunération, du coût pédagogique comprenant les coûts de formation (scolarité et stage).
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Fonction publique Programme n° 148 85 -->
 
 L’indicateur intègre tous les coûts des actions dispensées aux élèves en formation initiale (scolarité, stages, jurys et intervenants), ceux liés aux concours d’entrée, les coûts de rémunération des élèves (charges sociales incluses), ainsi que les dépenses liées aux personnels de l’INSP assurant ces missions (salaires et charges sociales), et celles de soutien en rapport avec ces actions (quote part).
 
@@ -2876,7 +2803,6 @@ L’ensemble de ces éléments conduisent à une hausse des dépenses totales du
 Sur le dénominateur, le nombre d’élèves formés est passé de 782 en 2021 à 796 en 2022.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Fonction publique Programme n° 148 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### INSP :
 
@@ -2919,7 +2845,6 @@ L’absence de données en 2020 et 2021 s’explique par la création de cet ind
 Le taux de satisfaction (CESU garde d’enfants 0-6 ans) a atteint 95 % en 2022, proche du niveau prévu dans le PAP 2022 même si la cible n’est pas atteinte. En tant qu’indicateur de mesure de la qualité du service rendu aux usagers en matière d’action sociale, ce taux témoigne d’un niveau de satisfaction élevé des bénéficiaires de la prestation CESU garde d’enfant 0-6 ans au regard des besoins en matière de garde d’enfants.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Fonction publique Programme n° 148 87 -->
 
 A travers le suivi des données issues de l’indicateur 3.1 (« taux de satisfaction des bénéficiaires de certaines prestations d’action sociale »), la DGAFP entend exercer une attention particulière à l’amélioration de la qualité du service rendu aux usagers en matière d’action sociale interministérielle et plus particulièrement en matière de politique de garde d’enfants. Les données encourageantes de 2022 résultent des mesures de simplification d’accès à la prestation, des actions de communication et à une collaboration efficace entre la DGAFP et le prestataire chargé d’instruire ce dispositif.
 
@@ -2950,7 +2875,6 @@ L’absence de données en 2020 et 2021 s’explique par la création de cet ind
 L’obligation réglementaire d’élaboration et de mise en œuvre de ces plans et ainsi que des mesures coercitives fortes (pénalités financières pouvant aller jusqu’à 1 % de la rémunération brute annuelle globale de l’ensemble des personnels de l’employeur public concerné) a pour conséquence une réalisation à hauteur de 100  % pour l’année 2022, la cible est ainsi atteinte.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Fonction publique Programme n° 148 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### OBJECTIF 5 – Transformation de la fonction publique - Politique RH
 
@@ -3011,7 +2935,6 @@ Mode de calcul  : nombre d’enregistrements de nouveaux contrats d’apprentis
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Fonction publique Programme n° 148 89 -->
 
 Commentaires techniques
 
@@ -3050,7 +2973,6 @@ Pour favoriser les mobilités, plusieurs actions ont été entreprises tendant 
 [^1]: [1] Augmentation de +0.1 % en 1 an entre le 31/12/2019 et 31/12/2020 par rapport au 31/12/2018 et le 31/12/2019.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Fonction publique Programme n° 148 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### OBJECTIF
 
@@ -3092,7 +3014,6 @@ En effet, sur les treize dossiers reçus en 2022, huit ont fait l’objet d’un
 Le taux de consommation effective est de 91 % en 2022, la cible 2022 est atteinte. Ce taux de consommation s’explique par une attention particulière portée en 2022 sur les prévisions de dépenses indemnitaires et d’accompagnement proposées dans les dossiers présentés par les porteurs de projet.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Fonction publique Programme n° 148 91 -->
 
 #### OBJECTIF 7 – Accompagnement des agents publics
 
@@ -3139,12 +3060,10 @@ En 2022, les porteurs de projet ont indiqué dans le bilan demandé à l’issue
 En 2022, la baisse du nombre total d’agents bénéficiaires des mesures d’accompagnement cofinancées par rapport aux années précédentes peut s’expliquer par un nombre important de projets dont les dispositifs sont cofinancés par le FAIRH depuis plusieurs années. En effet, pour exemple, VNF bénéficie d’un cofinancement dans le cadre du FAIRH depuis sa création en 2019, ce qui explique qu’un nombre important d’agents a déjà été bénéficiaire de différentes actions et dispositifs tout au long de ces années. Ainsi, les besoins d’accompagnement et les agents concernés s’amenuisent au fil du temps.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Fonction publique Programme n° 148 Objectifs et indicateurs de performance PLR 2022 -->
 
 Le FAIRH n’est pas reconduit en LFI 2023.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Fonction publique Programme n° 148 93 -->
 
 ## Présentation des crédits
 
@@ -3191,7 +3110,6 @@ Le FAIRH n’est pas reconduit en LFI 2023.
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Fonction publique Programme n° 148 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3257,7 +3175,6 @@ Le FAIRH n’est pas reconduit en LFI 2023.
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Fonction publique Programme n° 148 95 -->
 
 <!-- tableau id=p095-t432 pages=95 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -3290,7 +3207,6 @@ Le FAIRH n’est pas reconduit en LFI 2023.
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Fonction publique Programme n° 148 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p096-t296 pages=96 -->
 - **Titre** : ARRÊTÉS DE RÉPARTITION POUR MESURES GÉNÉRALES
@@ -3329,7 +3245,6 @@ Le FAIRH n’est pas reconduit en LFI 2023.
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Fonction publique Programme n° 148 97 -->
 
 <!-- tableau id=p097-t136 pages=97 -->
 - **Titre** : DÉCRETS D'AVANCE
@@ -3369,7 +3284,6 @@ Le FAIRH n’est pas reconduit en LFI 2023.
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Fonction publique Programme n° 148 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -3416,7 +3330,6 @@ Les crédits hors titre 2 du programme ont été abondés de 5,67 M€ en AE et
 - -0,08 M€ au titre de la mise en œuvre du plan d’économies sur les achats de l’État et de ses opérateurs.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Fonction publique Programme n° 148 99 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -3455,7 +3368,6 @@ Les crédits du fonds de concours 1-2-00503 sont alimentés par les CAF. Ils con
 Les crédits du fonds 1-2-00051 sont versés par les collectivités territoriales impliquées dans la fréquentation des restaurants. Elles versent une contribution à hauteur de la part représentée par leurs agents parmi les rationnaires. 0,005 M€ ont été rattachés au titre de 2022.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Fonction publique Programme n° 148 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p100-t136 pages=100 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -3476,7 +3388,6 @@ Elle a fait l’objet d’une première annulation par le décret n° 2022-512 
 En fin de gestion, la réserve a été annulée à hauteur de 3,8 M€ en AE et 4 M€ en CP par la loi de finances rectificative du 1er décembre 2022.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Fonction publique Programme n° 148 101 -->
 
 ### Dépenses pluriannuelles
 
@@ -3497,7 +3408,6 @@ Bien que le CISIRH ait organisé chaque mois des tests pour s’assurer qu’il 
 - En revanche, pour les ministères, ces nouveaux processus nécessitent une vraie acculturation aux règles et enjeux du déclaratif social et fiscal de leurs agents. En effet, le déclaratif ne relevait pas de leurs compétences « historiques », dorénavant les gestionnaires sont au cœur et à l’origine de la qualité des procédures et de la complétude des données saisies dans les dossiers des agents. Les difficultés à atteindre tous les objectifs de complétude et de qualité pourront occasionner des conséquences négatives pour les agents dont les déclarations sociales et fiscales ne pourront pas bien être prises en compte par les organismes compétents.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Fonction publique Programme n° 148 Justification au premier euro PLR 2022 -->
 
 A partir de 2023, les millions de données transmises mensuellement au GIP- Mds devront être complétées de données RH qui pour une part d’entre elles restent à saisir dans les SIRH de l’État, par les gestionnaires ministériels et pour une grande part à transmettre au CISIRH en dehors du circuit des données de paye, en vue de leur intégration dans les fichiers DSN formatés selon les critères du GIP.
 
@@ -3538,7 +3448,6 @@ A partir de l’année 2023, le CT-DSN ne génèrera donc plus de « coûts pro
 Les gains associés au projet actuel ne peuvent être évalués à ce stade, et s’ils peuvent être identifiés ce sera par les responsables et acteurs actuels du déclaratif des agents de l’État, la DGFiP et les organismes sociaux (décommissionnement des applications informatiques en charge des anciennes normes déclaratives). En ce qui concerne le CISIRH, le service est dorénavant l’acteur central du dispositif qui permet à l’État employeur de respecter ses obligations légales en matière de déclaratif social et fiscal en assurant à la fois le fonctionnement du concentrateur-traducteur, que ce soit en matière de MOA, de MOE (y compris l’hébergement et l’exploitation de l’application) , de MCO et d’accompagnement des partenaires et en garantissant son évolutivité et la prise en compte des nouvelles obligations de l’État employeur (complétude des données RH, réforme de la protection sociale complémentaire, gestion de l’événementiel etc.) en lien avec les directions décisionnaires que sont la DGAFP, la DGFiP, la DSS ou encore le GIP- Mds.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Fonction publique Programme n° 148 103 -->
 
 <!-- tableau id=p103-t164 pages=103 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -3572,7 +3481,6 @@ Les gains associés au projet actuel ne peuvent être évalués à ce stade, et 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Fonction publique Programme n° 148 Justification au premier euro PLR 2022 -->
 
 Les engagements non couverts par des paiements au 31 décembre 2022 sont évalués à 82  M€ et correspondent principalement à :
 
@@ -3591,7 +3499,6 @@ Les engagements non couverts par des paiements au 31 décembre 2022 sont évalu�
 Enfin, un volume de restes à payer pour un montant de 22 M€ correspond à des engagements antérieurs qui n’ont pu être finalisés/clôturés par l’AIFE.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Fonction publique Programme n° 148 105 -->
 
 ### Justification par action
 
@@ -3615,7 +3522,6 @@ Par ailleurs, dans le cadre de sa mission de pilotage, la DGAFP :
 - assure, au niveau central, le suivi et la coordination des actions de formation continue des ministères, anime le réseau des responsables des politiques de formation des ministères, soutient les démarches de coopération et de mutualisation des actions entre les périmètres ministériels, porte des dispositifs interministériels, favorise le développement des pratiques pédagogiques innovantes et de la formation à distance et accompagne, plus généralement, la modernisation de l’appareil de formation de l’État.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Fonction publique Programme n° 148 Justification au premier euro PLR 2022 -->
 
 - est tête de réseau des plates-formes régionales de gestion des ressources humaines. A ce titre, elle co-anime le réseau des conseillers à la formation interministérielle. Ceux-ci mettent en place au niveau déconcentré un programme annuel de formation continue interministérielle, sur la base des orientations et des priorités du schéma directeur pour la formation professionnelle tout au long de la vie et dans une logique de coopération et de mutualisation entre les services de l’État en région. 6306 sessions de formation ont été organisées représentant 119 097 journées de formation pour 62 246 stagiaires.
 
@@ -3651,7 +3557,6 @@ Enfin, la DGAFP contribue également au financement des actions de préparation 
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Fonction publique Programme n° 148 107 -->
 
 ##### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -3692,7 +3597,6 @@ Outre l’organisation des concours d’entrée aux IRA, la dotation budgétaire
 Ainsi, la dotation consacrée à la formation interministérielle des fonctionnaires a permis de financer en 2022 :
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Fonction publique Programme n° 148 Justification au premier euro PLR 2022 -->
 
 - l’organisation des concours d’accès aux IRA pour 0,5 M€ en AE et en CP ;
 
@@ -3727,7 +3631,6 @@ Les autres étudiants qui préparant les concours de la fonction publique, en de
 Ces bourses constituent une part importante des actions menées en faveur de la promotion de l’égalité des chances dans la fonction publique en apportant une aide aux étudiants et aux demandeurs d’emploi, sous conditions de ressources, pour la préparation des concours de catégorie A ou B de la fonction publique.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Fonction publique Programme n° 148 109 -->
 
 ###### SUBVENTIONS AUX ORGANISATIONS SYNDICALES
 
@@ -3765,7 +3668,6 @@ Les agents de l’État participent à la définition et au suivi des prestation
 Les prestations interministérielles d’action sociale sont de nature soit individuelle (chèques-vacances, CESU garde d’enfant, aide à l’installation des personnels), directement gérées par la DGAFP au niveau central, soit collective (logement, crèche, restauration) qui font l’objet de délégations de crédits vers le niveau déconcentré.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Fonction publique Programme n° 148 Justification au premier euro PLR 2022 -->
 
 L’article 2 du décret 2006-21 du 6 janvier 2006 relatif à l’action sociale au bénéfice des personnels de l’État, dispose que l’action sociale peut bénéficier à l’ensemble des agents, actifs et retraités, rémunérés sur le budget de l’État. Cependant, son article 4-1, introduit par le décret n° 2012-714 du 7 mai 2012, apporte une dérogation à cette règle en permettant aux établissements publics nationaux et aux établissements publics locaux d’enseignement d’intégrer le champ de l’action sociale interministérielle, sous réserve du règlement d’une contribution financière à due concurrence des effectifs bénéficiaires. Ainsi, l’adhésion et le retrait d’établissements publics dans l’action sociale interministérielle a conduit au transfert en PLF 2022 de 596 312 €.
 
@@ -3805,7 +3707,6 @@ Le chèque-vacances est une prestation d’aide aux loisirs ou aux vacances vers
 Par ailleurs, un barème spécifique à destination des agents affectés dans les départements d’outre-mer (DOM), a été mis en place à compter de 2015. Suite au rendez-vous salarial de juillet 2020 avec les organisations syndicales, il a été acté une revalorisation de 5 % du barème des ressources et une simplification des procédures conformément à la circulaire du 22 décembre 2020 entrée en vigueur à compter du 1er avril 2021.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Fonction publique Programme n° 148 111 -->
 
 La dépense 2022 au titre des chèques-vacances est inférieure à la prévision de la LFI 2022 ( -4,6 M€ en AE et -4,6 M€ en CP) en raison de la baisse constatée des ouvertures de plans de chèques-vacances en 2020, liée au contexte de crise sanitaire et à un début de reprise progressive des ouvertures de plans en 2021.
 
@@ -3838,7 +3739,6 @@ De janvier à septembre 2022, le bilan s’établit à 15 600 nouveaux bénéfi
 Le dispositif d’aide à l’installation des personnels est destiné à accompagner l’accès au logement locatif des agents entrant dans la fonction publique de l’État en prenant en charge une partie des dépenses rencontrées lors de la conclusion du bail (premier mois de loyer, frais d’agence, dépôt de garantie et frais de déménagement).
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Fonction publique Programme n° 148 Justification au premier euro PLR 2022 -->
 
 La prestation est attribuée sous conditions de ressources. Elle se voit également appliquer le barème spécifique à destination des agents affectés dans les départements d’outre-mer (DOM) et bénéficier de la revalorisation du barème des ressources de 5 % et d’une simplification des procédures conformément à la circulaire du 22 décembre 2020 entrée en vigueur à compter du 1er avril 2021.
 
@@ -3881,7 +3781,6 @@ La réalisation de ces projets constitue une part importante de la dynamique de 
 ##### Prévision LFI 2022 : 29,5 M€ en AE et 29,1 M€ en CP (dont 6 M€ de fonds de concours)
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Fonction publique Programme n° 148 113 -->
 
 ##### Réalisé : 35,8 M€ en AE et 33,9 M€ en CP
 
@@ -3912,7 +3811,6 @@ Ce dispositif a fait l’objet en 2021 d’une relance des réservations de loge
 Les crédits d’investissement correspondent au financement des travaux de remise aux normes d’hygiène et de sécurité du parc de 87 restaurants inter-administratifs (RIA). L’exécution totale 2022 s’élève à 9,4 M€ en AE et 3,7 M€ en CP compte tenu des deux transferts de crédits d’un montant total de 11,7 M€ en AE et 13,5 M€ en CP destinés au financement des opérations de rénovation des cinq RIA de Lille, Amiens, Avignon, Lyon et Toulouse.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Fonction publique Programme n° 148 Justification au premier euro PLR 2022 -->
 
 Réalisés dans le cadre du programme de rénovation des cités administratives et des sites multi-occupants portée par le programme 348 et sous la responsabilité de la Direction Immobilière de l’État (DIE), ces décrets permettent ainsi une meilleure utilisation des crédits par la DIE, à travers un « pilotage intégré », dans le cadre d’un marché unique englobant l’ensemble des travaux (espaces de bureaux et RIA). Compte tenu de ces transferts, le montant global des crédits destinés au financement des opérations de rénovation des RIA s’élève à 21,1  M€ en AE et 17,2 M€ en CP (dont 11,7 M€ en AE et 13,5 M€ en CP ont été imputés sur le programme 348).
 
@@ -3942,7 +3840,6 @@ Depuis 2021, le projet de mise en place de deux tranches d’aides supplémentai
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Fonction publique Programme n° 148 115 -->
 
 <!-- tableau id=p115-t152 pages=115 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3994,7 +3891,6 @@ La consommation pour l’exercice 2022 représente plus de 90 % de la dotation 
 Le FIRH, créé en 2017, a pour vocation le financement de projets innovants en RH sur la base d’appels à projet nationaux.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Fonction publique Programme n° 148 Justification au premier euro PLR 2022 -->
 
 Parmi les 100 candidatures reçues, le comité de sélection a retenu 47 dossiers. Les projets présentés portaient principalement sur les thématiques suivantes : favoriser l’attractivité et fidéliser les agents et accompagner les démarches de recrutement et de mobilité. Les 47 projets retenus et financés en 2022 ont fait la preuve de leur caractère innovant, multi-partenarial et réplicable.
 
@@ -4031,7 +3927,6 @@ Sur 164 projets déposés pour les 3 versants (74 pour la FPE, 60 pour la FPT et
 Dans un souci de cohérence avec les mesures prévues par l’accord Égalité de 2018 et la loi de transformation de la fonction publique de 2019, les projets sélectionnés portent sur la promotion de l’égalité professionnelle, la lutte contre les violences sexuelles et sexistes, la mixité des métiers, la prévention et la lutte contre les stéréotypes de genre.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Fonction publique Programme n° 148 117 -->
 
 Sont ainsi des lauréats 2022 de la fonction publique de l’État, les projets qui vont mettre en œuvre, outre des vidéos, spectacles de sensibilisation, formations, animation de réseaux, séances de coaching de femmes, des projets innovants tels que des gestes de self-défense, une salle d’allaitement ou encore un concours d’éloquence. Les lauréats de la FPT et de la FPH ont organisé, entre autres, des actions de sensibilisation à la lutte contre les violences sexuelles et sexistes, des formations, ou un hackathon dédié à l’égalité professionnelle.
 
@@ -4072,7 +3967,6 @@ Les principales actions et dispositifs financés ont été les suivants :
 - la participation de la DGAFP à 5 salons professionnels en 2022 pour promouvoir, avec d’autres employeurs publics, les métiers de la fonction publique, l’emploi, les concours, le dispositif des Prépas Talents, l’apprentissage, etc.;
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Fonction publique Programme n° 148 Justification au premier euro PLR 2022 -->
 
 - le financement de sondages : 2 études en 2022 (un premier sondage sur l’attractivité de la fonction publique, auprès d’un échantillon de 1000 jeunes de 18 à 28 ans, et un second sur la rémunération des agents publics) ;
 
@@ -4115,7 +4009,6 @@ Ces dépenses, à hauteur de 1,7 M€ en AE et 0,9 M€ en CP portent principa
 Si le taux de consommation des autorisations d’engagement est proche de 100 % de la ressource, la consommation des crédits de paiement est marquée par une sous exécution importante (14,5 M€ pour une ressource notifiée de 19,4 M€), qui s’explique d’une part par le non-paiement en 2022 de prestations, en raison soit du non dépôt des factures correspondantes (environ 2,8 M€), soit de leur dépôt tardif (0,7 M€). Et d’autre part, pour 1,4 M€ environ, par la surévaluation du besoin en assistance sur les deux plus gros projets du CISIRH (SIRH Interministériel RenoiRH et le CT-DSN), et par le report en 2023 d’opérations dont le paiement avaient été initialement programmées en 2022.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Fonction publique Programme n° 148 119 -->
 
 ##### LES DÉPENSES D’INTERVENTION
 
@@ -4155,14 +4048,12 @@ Le solde a été pris en charge par les programmes suivants dans le cadre du sc
 - Le programme 156 « Gestion fiscale et financière de l’État et du secteur public local » pour un montant de 3,7 M€ (T2) afin de financer l’accompagnement de la transformation de la direction générale des finances publiques (DGFIP).
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Fonction publique Programme n° 148 Justification au premier euro PLR 2022 -->
 
 Le comité de sélection a été particulièrement attentif à la qualité de la prévision de la dépense afin d’avoir un taux de consommation en hausse. Il a fait le choix d’allouer un plafond supérieur à l’enveloppe de 20  M€, pour éviter une sous-consommation des crédits comme les années précédentes et tenir compte des besoins des porteurs de projets.
 
 L’exécution des dépenses a été finalement meilleure que les années précédentes avec une consommation  qui s’élève à 91 % et une moyenne de consommation de 74 %. Pour rappel, ce dispositif n’est pas reconduit en LFI 2023.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Fonction publique Programme n° 148 121 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -4216,7 +4107,6 @@ L’exécution des dépenses a été finalement meilleure que les années préc�
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Fonction publique Programme n° 148 Justification au premier euro PLR 2022 -->
 
 Les crédits alloués aux opérateurs par le programme 148 concernent à plus de 85 % en AE et 90 % en CP les subventions pour charges de service public (SCSP) des IRA (41,4 M€) et de l’INSP (37,9 M€). Ces subventions sont en augmentation en raison notamment :
 
@@ -4257,7 +4147,6 @@ Les autres crédits en provenance du P 148 concernent essentiellement des crédi
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Fonction publique Programme n° 148 123 -->
 
 <!-- tableau id=p123-t114 pages=123 -->
 |  | Prévision ETP | Réalisation ETP |
@@ -4278,7 +4167,6 @@ Celui des IRA a été de+5,37 ETP se décomposant ainsi :
 Autres personnels : -1,05 ETP
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Fonction publique Programme n° 148 Opérateurs PLR 2022 -->
 
 ## Opérateurs
 
@@ -4321,7 +4209,6 @@ Le solde budgétaire est excédentaire de 1,5 M€ (+0,18 M€ par rapport aux
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2022 Opérateurs Fonction publique Programme n° 148 125 -->
 
 Le montant de la subvention pour charges de service public (SCSP) s’élève en exécution à 37,9  M€.Il prend en compte l’amendement qui a doté l’INSP de 5,75 M€ pour lui permettre d’assurer ses nouvelles missions . L’écart par rapport au montant inscrit en LFI 2022 correspond à la réserve de précaution (0,5 M€).
 
@@ -4360,7 +4247,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Fonction publique Programme n° 148 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p126-t141 pages=126 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -4405,7 +4291,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2022 Opérateurs Fonction publique Programme n° 148 127 -->
 
 <!-- tableau id=p127-t130 pages=127 -->
 - **Unité** : (en milliers d'euros)
@@ -4475,7 +4360,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Fonction publique Programme n° 148 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p128-t264 pages=128 -->
 - **Unité** : (en milliers d'euros)
@@ -4519,7 +4403,6 @@ En exécution, Le schéma d’emploi de l’INSP a été de 13,55 ETP se décom
 S’agissant des emplois hors plafond, s’ajoutent aux 2 contrats aidés et aux 4 apprentis, 2 emplois sur conventions de ressources et 1 moniteur étudiant .
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2022 Opérateurs Fonction publique Programme n° 148 129 -->
 
 #### OPÉRATEUR IRA - Instituts régionaux d'administration
 
@@ -4563,7 +4446,6 @@ En 2022, le nombre de postes ouverts aux concours était de 770. Ce chiffre a é
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Fonction publique Programme n° 148 Opérateurs PLR 2022 -->
 
 Le montant de la subvention pour charges de service public (SCSP) s’élève en exécution à 41,4 M€ en hausse de 1,3 M€ (dont -0,4 M€ de réserve de précaution) par rapport à la LFI 2022 :
 
@@ -4598,7 +4480,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2022 Opérateurs Fonction publique Programme n° 148 131 -->
 
 <!-- tableau id=p131-t141 pages=131 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -4645,7 +4526,6 @@ L’atterrissage 2022 conduit à un solde de trésorerie des IRA de 14,7 M€, 
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Fonction publique Programme n° 148 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p132-t130 pages=132 -->
 - **Unité** : (en milliers d'euros)
@@ -4707,7 +4587,6 @@ L’atterrissage 2022 conduit à un solde de trésorerie des IRA de 14,7 M€, 
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2022 Opérateurs Fonction publique Programme n° 148 133 -->
 
 <!-- tableau id=p133-t127 pages=133 -->
 - **Unité** : (en milliers d'euros)
@@ -4761,7 +4640,6 @@ Le plafond d’emploi des IRA a été respecté, avec une sous-exécution de 10 
 # PROGRAMME 368 : Conduite et pilotage de la transformation et de la fonction publiques
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Conduite et pilotage de la transformation et de la fonction publiques Programme n° 368 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -4798,7 +4676,6 @@ En 2022, la DGAFP a ainsi finalisé l’adoption des textes portant réforme de 
 ##### La transformation numérique de la fonction RH, portée par le centre interministériel de services informatiques relatifs aux ressources humaines (CISIRH), constitue l’un des axes majeurs du chantier transverse de rénovation du
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage de la transformation et de la fonction publiques Bilan stratégique Programme n° 368 137 -->
 
 cadre des ressources humaines. Le CISIRH contribue à la modernisation de la fonction « ressources humaines » de l’État dans les domaines fonctionnels et informatiques propres à ce secteur. Son offre mutualisée de construction et d’exploitation d’applications informatiques RH s’adresse à l’ensemble des ministères, des établissements publics et des directions de rattachement (DGAFP, DB et DGFiP).
 
@@ -4827,19 +4704,16 @@ Les équipes de la DITP ont ainsi quatre missions principales :
 La DITP conduit également des projets interministériels innovants en s’appuyant sur une offre de service adaptée et sur les ressources du « Lieu de la transformation publique », dont la vocation est d’incarner la dynamique de transformation publique en se mettant au service des projets interministériels.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Conduite et pilotage de la transformation et de la fonction publiques Programme n° 368 Bilan stratégique PLR 2022 -->
 
 En 2022, les moyens humains dévolus à la DITP ont été renforcés pour, d’une part, constituer une capacité de conseil interne permettant aux administrations de tenir l’engagement de réduction de leurs dépenses de conseil et, d’autre part, accroître la capacité de pilotage des politiques prioritaires du Gouvernement. Celles-ci, au nombre de 60, constituent la feuille de route du Gouvernement dans le domaine de la transition écologique, de l’autonomie stratégique nationale et européenne, de l’accès au plein emploi et de l’égalité des chances. Pour assurer une plus grande efficacité de l’action publique, une nouvelle méthode a été déployée, afin de responsabiliser les administrations publiques sur l’impact réel de leur action dans la vie concrète des français. Animée par la DITP, elle mobilise l’ensemble des parties prenantes avec des objectifs partagés et des résultats mesurés à tous les échelons administratifs. L’avancement dans la mise en œuvre des réformes prioritaires du Gouvernement s’appuie sur un suivi précis et régulier. Les objectifs nationaux sont déclinés en cibles différenciées par département pour les adapter aux enjeux de chaque territoire.
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage de la transformation et de la fonction publiques Objectifs et indicateurs de performance Programme n° 368 139 -->
 
 ## Objectifs et indicateurs de performance
 
 Les indicateurs de performance associés à ces moyens sont ceux des programmes 349 et 148, qui portent les crédits hors titre 2 des directions et services rattachés au programme 368.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Conduite et pilotage de la transformation et de la fonction publiques Programme n° 368 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits
 
@@ -4878,7 +4752,6 @@ Les indicateurs de performance associés à ces moyens sont ceux des programmes 
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage de la transformation et de la fonction publiques Présentation des crédits et des dépenses fiscales Programme n° 368 141 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4915,7 +4788,6 @@ Les indicateurs de performance associés à ces moyens sont ceux des programmes 
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Conduite et pilotage de la transformation et de la fonction publiques Programme n° 368 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4948,7 +4820,6 @@ Les indicateurs de performance associés à ces moyens sont ceux des programmes 
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage de la transformation et de la fonction publiques Justification au premier euro Programme n° 368 143 -->
 
 ## Justification au premier euro
 
@@ -4991,7 +4862,6 @@ Le programme 368 « Conduite et pilotage de la transformation et de la fonction
 - Entrant de 0,07 M€ en AE/CP en titre 2 (décret n° 2022-935 du 27/06/2022 portant virement de crédits), en provenance du programme 349 « Fonds pour la transformation de l’action publique » de la mission « Transformation et fonction publiques » destiné au co-financement du projet « Concentrateur » mené par la Direction Interministérielle de la Transformation Publique (DITP), lauréat de l’appel à projet 3-1 du Fonds pour la Transformation de l’Action Publique.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Conduite et pilotage de la transformation et de la fonction publiques Programme n° 368 Justification au premier euro PLR 2022 -->
 
 - Entrant de 0,02 M€ en AE/CP en titre 2 (décret n° 2022-1517 du 05/12/2022 portant virement de crédits), en provenance du programme 352 « Innovation et transformation numériques » de la mission « Transformation et fonction publiques » destiné au co- financement de recrutement dans le cadre du programme « Entrepreneurs d’Intérêt Général » (EIG).
 
@@ -5032,7 +4902,6 @@ La mise en réserve initiale a fait l’objet d’un dégel total afin de sécur
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage de la transformation et de la fonction publiques Justification au premier euro Programme n° 368 145 -->
 
 <!-- tableau id=p145-t127 pages=145 -->
 - **Unité** : (en ETPT)
@@ -5083,7 +4952,6 @@ Pour l’année 2022, l’évolution des effectifs est retracée dans les tablea
 Les autres départs définitifs comportent les radiations, les décès, les démissions, les licenciements ainsi que les fins de contrat.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Conduite et pilotage de la transformation et de la fonction publiques Programme n° 368 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p146-t140 pages=146 -->
 - **Titre** : ENTRÉES RÉALISÉES EN 2022
@@ -5140,7 +5008,6 @@ Le programme comprend 395 ETPT :
 - les effectifs de l’action n° 02 correspondent à 24,8 % de l’ensemble des ETPT du programme.
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage de la transformation et de la fonction publiques Justification au premier euro Programme n° 368 147 -->
 
 <!-- tableau id=p147-t136 pages=147 -->
 - **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
@@ -5183,7 +5050,6 @@ La masse salariale exécutée en 2022 intègre la prise en compte de l’effet d
 Le montant des prestations sociales relatives aux allocations pour retour à l’emploi s’est élevé à 0,2  M€ et a concerné 14 bénéficiaires.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Conduite et pilotage de la transformation et de la fonction publiques Programme n° 368 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p148-t164 pages=148 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -5237,7 +5103,6 @@ L’exécution des crédits de titre 2 hors CAS Pensions du programme 368 s’es
 - une variation à la hausse (+0,68 M€) des dépenses regroupées sur la ligne « rebasage de dépenses au profil atypique - hors GIPA ». Ce poste se compose du rachat de jours CET (+0,05 M€), des rappels sur exercices antérieurs (+0,63 M€) et de l’indemnité inflation (0,002 M€).
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage de la transformation et de la fonction publiques Justification au premier euro Programme n° 368 149 -->
 
 - une variation à la hausse des « autres variations des dépenses de personnel » de +0,17 M€, incluant :
 
@@ -5278,7 +5143,6 @@ Les coûts liés aux rémunérations d’activité s’entendent hors charges pa
 Les dépenses de mesures catégorielles ont permis le financement, en matière indemnitaire, de l’introduction de la part variable pour les agents contractuels de catégorie A+ et A (pour 0,18 M€, contre 0,07 M€ en LFI, soit +0,11 M€), de la revalorisation du barème indemnitaire des secrétaires/assistantes (0,02 M€), de l’allocation forfaitaire « maître apprentissage  » (0,001 M€) et des bonus des emplois de direction (0,03 M€).
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Conduite et pilotage de la transformation et de la fonction publiques Programme n° 368 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p150-t164 pages=150 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -5312,7 +5176,6 @@ Les dépenses de mesures catégorielles ont permis le financement, en matière i
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage de la transformation et de la fonction publiques Justification au premier euro Programme n° 368 151 -->
 
 ### Justification par action
 
@@ -5360,7 +5223,6 @@ Cette action regroupe les moyens affectés  :
 - à la Direction générale de l’administration et de la fonction publique (DGAFP).
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Conduite et pilotage de la transformation et de la fonction publiques Programme n° 368 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p152-t161 pages=152 -->
 - **Titre** : ACTION 02 – Pilotage des actions de modernisation (DITP)

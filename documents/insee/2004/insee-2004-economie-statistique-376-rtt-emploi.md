@@ -67,7 +67,6 @@ La première variante (cf. encadré 1) concerne l’ampleur effective de la réd
 #### La deuxième (variante 2) correspond à la hausse du salaire horaire, qui intervient au moment de
 
 <!-- p. 3 -->
-<!-- entete-page: Encadré 1 -->
 
 ##### LA RÉDUCTION DU TEMPS DE TRAVAIL COMME COMBINAISON DE VARIANTES ÉLÉMENTAIRES
 
@@ -125,7 +124,6 @@ Ainsi, dans l’élaboration des différents scéna-rios de réduction du temps 
 \1.  Les effets en retour, tant sur la diminution des dépenses de chômage que sur les hausses des ressources fiscales ne sont pas les mêmes selon que la politique menée profite essentiellement à un seul segment ciblé de l’offre de travail, par exemple les non-qualifiés, ou indifféremment, à l’ensemble de l’offre. Les travaux réalisés ex ante se placent dans cette seconde hypothèse.
 
 <!-- p. 5 -->
-<!-- entete-page: Encadré 2 -->
 
 ##### NIVEAU DES SALAIRES ET AIDE D’ÉQUILIBRE EN CAS DE RTT
 
@@ -213,7 +211,6 @@ Le tableau ci-dessous fournit différents équilibres en matière d’aide et de
 <!-- /tableau -->
 
 <!-- p. 7 -->
-<!-- entete-page: Encadré 3 -->
 
 ##### VINGT ANS DE SIMULATIONS DE BAISSE DE LA DURÉE DU TRAVAIL
 
@@ -339,7 +336,6 @@ En 2000, la seconde loi « Aubry » n’affiche plus d’engagement d’emploi d
 L’ampleur de la baisse de la durée du travail est cruciale pour l’estimation des effets sur l’emploi et l’évaluation de la RTT dans son ensemble. Or, globalement, la baisse de la durée du travail a été, en moyenne, de moindre ampleur que les études ex ante ne le supposaient et très disparate selon les dispositifs. Deux rai-sons principales peuvent être distinguées.
 
 <!-- p. 12 -->
-<!-- entete-page: Encadré 4 -->
 
 ##### SOURCES STATISTIQUES UTILISÉES ET MISES EN PLACE POUR L’ÉVALUATION DES 35 HEURES
 
@@ -451,7 +447,6 @@ Heures
 Lecture : selon les enquêtes trimestrielles Acemo, la baisse apparente de la durée collective du travail est de près de 3 heures entre début 1997 et fin 2001. La moitié de cette baisse est attribuable à la baisse de la durée du travail dans les entreprises passées à 35 heures sans aide incitative. Un tiers est attribuable aux entreprises « Aubry 1 ». Source : Dares – enquêtes trimestrielles Acemo rapprochées aux fichiers des conventions « Robien » et « Aubry 1 » et à celui des deman-des d’allégements « Aubry 2 ».
 
 <!-- p. 15 -->
-<!-- entete-page: Encadré 5 -->
 
 ##### DEUX TYPES DE MODÈLES POUR LES ÉVALUATIONS EX POST
 
@@ -652,7 +647,6 @@ D’une part, l’analyse des accords de réduction du temps de travail montre q
 Sous l’hypothèse de neutralité de la production, les gains de productivité horaire imputables à la réduction du temps de travail peuvent être esti-més en comparant, pour chaque dispositif, l’ampleur de la baisse effective de la durée à celle des créations nettes d’emplois. Pour les
 
 <!-- p. 21 -->
-<!-- entete-page: Encadré 6 -->
 
 ##### LES ENTREPRISES « TÉMOINS » RESTÉES À 39 HEURES
 

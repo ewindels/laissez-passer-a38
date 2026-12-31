@@ -46,7 +46,6 @@ Assemblée nationale (14ème législ.) : 402, 414 et T.A. 47
 Sénat : 163 et 168 (2012-2013)
 
 <!-- p. 3 -->
-<!-- entete-page: - 3 - -->
 
 # SOMMAIRE
 
@@ -70,7 +69,6 @@ Sénat : 163 et 168 (2012-2013)
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: - 4 - -->
 
 <!-- sommaire -->
   - III. LA POSITION DE VOTRE COMMISSION — p. 22
@@ -99,7 +97,6 @@ Sénat : 163 et 168 (2012-2013)
 - Article 12 (Article L. 302-9-1-2 [nouveau] du code de la construction et de l’habitation et article L. 111-13 [nouveau] du code de l’urbanisme) Obligation d’une
 
 <!-- p. 5 -->
-<!-- entete-page: - 5 - -->
 
 <!-- sommaire -->
   - part de logements sociaux dans les opérations de construction de logements dans les communes en état de carence — p. 74
@@ -125,7 +122,6 @@ Sénat : 163 et 168 (2012-2013)
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- entete-page: - 6 - -->
 
 <!-- sommaire -->
 - • Titre III DISPOSITIONS RELATIVES AU GRAND PARIS — p. 116
@@ -137,7 +133,6 @@ Sénat : 163 et 168 (2012-2013)
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: - 7 - -->
 
 # INTRODUCTION
 
@@ -162,7 +157,6 @@ Il vise notamment à mettre en œuvre deux engagements forts pris par le Présid
 [^1]: 1 Décision n° 2012-655 DC du 24 octobre 2012. 2 Loi n° 2000-1208 du 13 décembre 2000 relative à la solidarité et au renouvellement urbains.
 
 <!-- p. 8 -->
-<!-- entete-page: - 8 - -->
 
 Il comporte également des dispositions, issues des travaux parlementaires sur le précédent projet de loi, qui illustrent clairement la priorité donnée par le Gouvernement au logement, à l’exemple de la suppression du « prélèvement HLM », prélèvement inique et injuste institué par le Gouvernement précédent.
 
@@ -173,7 +167,6 @@ Votre commission estime indispensable que le présent projet de loi, qui constit
 Au cours de sa réunion du mercredi 28 novembre 2012, la commission des affaires économiques a adopté sans modification le projet de loi relatif à la mobilisation du foncier public en faveur du logement et au renforcement des obligations de production de logement social.
 
 <!-- p. 9 -->
-<!-- entete-page: - 9 - -->
 
 # EXPOSÉ GÉNÉRAL
 
@@ -196,7 +189,6 @@ Les prix des logements ont été multipliés par 2,2 depuis 2000, les prix des a
 [^1]: 1 Loi n° 89-462 du 6 juillet 1989 tendant à améliorer les rapports locatifs et portant modification de la loi n° 86-1290 du 23 décembre 1986. 2 Loi n° 90-449 du 31 mai 1990 visant à la mise en œuvre du droit au logement. 3 Sondage TNS Sofres effectué pour les États généraux du logement, mai 2011. 4 Étude d’impact annexée au présent projet de loi, p. 6.
 
 <!-- p. 10 -->
-<!-- entete-page: - 10 - -->
 
 L’augmentation des prix est légèrement moins forte pour les logements neufs que pour les logements anciens :
 
@@ -211,14 +203,12 @@ Votre rapporteur relève que certaines mesures fiscales votées au cours du dern
 Ces derniers ont progressé de 3,4 % en moyenne par an depuis 1984, soit au même rythme que le revenu disponible mais deux fois plus rapidement que les prix à la consommation5. Comme l’indiquait notre 1 Ibid, p. 4. 2 Ibid., p. 4. 3 Loi n° 2007-1223 du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat. 4 Cité in : « Prélèvements obligatoires 2007-2012 : un quinquennat d’incohérences et d’injustices », Rapport d’information n° 64 (2011-2012) fait au nom de la commission des finances sur les prélèvements obligatoires et leur évolution, Mme Nicole Bricq, p. 92. 5 Étude d’impact annexée au présent projet de loi, p. 4.
 
 <!-- p. 11 -->
-<!-- entete-page: - 11 - -->
 
 collègue Alain Fauconnier dans son rapport sur le projet de loi renforçant les droits, la protection et l’information des consommateurs, cette hausse « s’explique en grande partie par la hausse des loyers à la relocation, qui ne sont plus encadrés depuis 1997 »1, ainsi que l’illustrent les graphiques suivants2.
 
 [^1]: 1 Rapport n° 175 (2011-2012) fait au nom de la commission de l’économie, du développement durable et de l’aménagement du territoire sur le projet de loi renforçant les droits, la protection et l’information des consommateurs, M. Alain Fauconnier, Tome I : Rapport, p. 75. 2 Rapport sur la situation du logement en France, juin 2011, p. 50, cité in : Rapport n° 175 (2011-2012), Ibid., p. 76.
 
 <!-- p. 12 -->
-<!-- entete-page: - 12 - -->
 
 Les loyers de relocation ont ainsi augmenté de près de 50 % en dix ans à Paris et de 43 % en petite couronne1.
 
@@ -245,7 +235,6 @@ D’après les données du Commissariat général au développement durable (CGD
 [^1]: 1 Étude d’impact annexée au présent projet de loi, p. 4. 2 « L’état du mal-logement en France », 17ème rapport annuel, Fondation Abbé Pierre, 2012, p. 33. 3 Étude d’impact annexée au présent projet de loi, p. 4. 4 « La part du logement dans le budget des ménages en 2010 », Commissariat général au développement durable, mars 2012. 5 En incluant loyers, charges, taxes, remboursements d’emprunts, dépenses d’eau et d’énergie.
 
 <!-- p. 13 -->
-<!-- entete-page: - 13 - -->
 
 D’après le CGDD, un locataire du parc privé sur cinq dépense plus de 40 % de ses revenus pour se loger. En 2010, le taux d’effort dépassait 30 % pour un ménage sur cinq et 40 % pour 8 % des ménages1.
 
@@ -274,7 +263,6 @@ Depuis 1997, le nombre moyen de logements construits annuellement est de 368 000
 [^1]: 1 Ibid. 2 « Propriétaires, locataires, une nouvelle ligne de fracture sociale », CREDOC, mai 2012. 3 Étude d’impact annexée au présent projet de loi, p. 4. 4 Ibid., p. 5
 
 <!-- p. 14 -->
-<!-- entete-page: - 14 - -->
 
 La réalité est identique en matière de logement social : on compte aujourd’hui plus de 1,7 million de demandeurs de logements sociaux1.
 
@@ -302,7 +290,6 @@ Pour autant, ces bons résultats ne sont pas à mettre au crédit de l’État, 
 1Étude d’impact annexée au présent projet de loi, p. 9. 2 « Le logement social : les priorités géographiques », in : Rapport annuel de la Cour des Comptes, 2012, p. 487. 3 Étude d’impact annexé au présent projet de loi, p. 55. 4  Prêt locatif aidé d’intégration 5 Prêt locatif à usage social 6 Prêt locatif social
 
 <!-- p. 15 -->
-<!-- entete-page: - 15 - -->
 
 (PLUS) et de 15 000 à 9 600 euros pour un prêt locatif  aidé d’intégration (PLAI) 1.
 
@@ -326,7 +313,6 @@ Votre rapporteur estime par ailleurs que l’évolution de la typologie des loge
 [^1]: 1 Avis n° 111 (2011-2012) fait au nom de la commission de l’économie, du développement durable et de l’aménagement du territoire sur le projet de loi de finances pour 2012, Tome VII : Ville et logement, M. Thierry Repentin, p. 24. 2 Ibid, p. 23. 3 Article 210 de la loi n° 2010-1657 du 29 décembre 2010 de finances pour 2011.
 
 <!-- p. 16 -->
-<!-- entete-page: - 16 - -->
 
 ## Entre 2002 et 2011, on est ainsi passé, hors opérations ANRU, de 56 135 à 116 128 logements sociaux financés ou agréés par an. Pour autant :
 
@@ -382,7 +368,6 @@ Année
 Source : ministère de l’Égalité des territoires et du logement
 
 <!-- p. 17 -->
-<!-- entete-page: - 17 - -->
 
 ## II. LES DISPOSITIONS DU PROJET DE LOI
 
@@ -411,7 +396,6 @@ L’article 5 prévoit l’application d’une décote à la redevance d’un ba
 L’article 6 ouvre, par coordination, la possibilité d’appliquer la décote lors de l’exercice, par les collectivités territoriales, du droit de priorité à l’occasion de la cession de parcelles appartenant à certains établissements publics de l’État.
 
 <!-- p. 18 -->
-<!-- entete-page: - 18 - -->
 
 C. DES DISPOSITIONS VISANT À FACILITER LA RÉQUISITION DES
 
@@ -444,7 +428,6 @@ L’article 10 modifie les règles relatives au taux obligatoire de logements so
 - il maintient le taux de 20 % pour les communes situées dans une agglomération ou membres d’un EPCI à fiscalité propre dont la situation du parc de logements ne justifie pas un effort de construction
 
 <!-- p. 19 -->
-<!-- entete-page: - 19 - -->
 
 supplémentaire. La liste des agglomérations et des EPCI concernés sera établie par décret sur la base de critères inscrits dans la loi ;
 
@@ -469,7 +452,6 @@ L’article 19 institue un Fonds national de développement d’une offre de log
 L’article 20 permet au préfet de déléguer l’exercice du droit de préemption dont il est titulaire sur le territoire des communes faisant l’objet d’un arrêté de carence aux EPCI délégataires des aides à la pierre et aux établissements publics fonciers locaux.
 
 <!-- p. 20 -->
-<!-- entete-page: - 20 - -->
 
 G. DIVERSES DISPOSITIONS EN MATIÈRE D’URBANISME ET DE
 
@@ -498,7 +480,6 @@ L’article 26 prévoit une disposition transitoire permettant que le prélèvem
 L’article 27 maintient la date du 1er janvier 2014 pour le prélèvement sur les ressources fiscales des communes soumises à l’article 55 au titre de leur appartenance à un EPCI à fiscalité propre et fixe à la même date le prélèvement résultant du passage de 20 à 25 %. Il fixe par ailleurs au 1er janvier 2017 le début du prélèvement sur les communes isolées de plus de 15 000 habitants en forte croissance démographique.
 
 <!-- p. 21 -->
-<!-- entete-page: - 21 - -->
 
 L’article 28 prévoit que, jusqu’au 31 décembre 2015 et pour prendre en compte les dispositions de la présente loi, les programmes locaux de l’habitat (PLH) adoptés avant sa promulgation peuvent être adaptés selon la procédure de modification.
 
@@ -521,7 +502,6 @@ J. LA SUPPRESSION DU « PRÉLÈVEMENT HLM » (ARTICLE 33)
 [^1]: 1 Loi n° 2010-597 du 3 juin 2010 relative au Grand Paris. 2 Loi n° 2011-665 du 15 juin 2011 visant à faciliter la mise en chantier des projets des collectivités locales d’Île-de-France.
 
 <!-- p. 22 -->
-<!-- entete-page: - 22 - -->
 
 ## III. LA POSITION DE VOTRE COMMISSION
 
@@ -552,7 +532,6 @@ Avant la fin du mois, un décret encadrant les loyers dans les villes où les te
 Conformément aux engagements pris en faveur du développement durable et pour limiter les dépenses des familles, un plan ambitieux de performance thermique de l’habitat sera engagé, pour les logements neufs comme pour le parc ancien. »
 
 <!-- p. 23 -->
-<!-- entete-page: - 23 - -->
 
 ## Votre rapporteur salue les premières mesures prises par le Gouvernement en matière de logement.
 
@@ -573,7 +552,6 @@ Enfin, aux yeux de votre rapporteur, le projet de loi de finances pour 2013 cons
 [^1]: 1 Décret n° 2012-894 du 20 juillet 2012 relatif à l’évolution de certains loyers, pris en application de l’article 18 de la loi n° 89-462 du 6 juillet 1989. 2 Il s’agit des agglomérations suivantes : Amiens, Annecy, Annemasse, Arles, Beauvais, Bordeaux, Caen, Creil, Douai-Lens, Forbach, Fréjus, Grenoble, La Rochelle, Le Havre, Lille, Lyon, Marseille-Aix, Meaux, Menton, Montpellier, Nantes, Nice, Paris, Rennes, Strasbourg, Toulon et Toulouse. 3 Il s’agit des agglomérations suivantes : Basse-Terre et Pointe-à-Pitre-Les Abymes (Guadeloupe), Cayenne (Guyane), Fort-de-France et Le Robert (Martinique), Mamoudzou (Mayotte), Saint-André, Saint-Denis, Saint-Louis, Saint-Paul et Saint-Pierre (La Réunion). 4 Décret n° 2012-1056 du 18 septembre 2012 portant relèvement du plafond du Livret A
 
 <!-- p. 24 -->
-<!-- entete-page: - 24 - -->
 
 - ce texte comprend également des mesures fiscales volontaristes en matière de logement :
 
@@ -592,7 +570,6 @@ Action Logement devrait accroître son intervention, celle-ci devant atteindre 4
 ## Votre rapporteur salue la mobilisation du Gouvernement en faveur d’un politique ambitieuse en matière de logement qui répond à trois objectifs : plus de logements, des logements accessibles à tous, des logements durables.
 
 <!-- p. 25 -->
-<!-- entete-page: - 25 - -->
 
 B. VOTRE COMMISSION SOUTIENT PLEINEMENT CE TEXTE ESSENTIEL
 
@@ -619,7 +596,6 @@ Votre rapporteur souligne que le présent projet de loi reprend quasiment intég
 [^1]: 1 Engagement n° 22 du candidat François Hollande. 2 Engagement n° 23 du candidat François Hollande.
 
 <!-- p. 26 -->
-<!-- entete-page: - 26 - -->
 
 - à l’article 3, la suspension du délai de réalisation du programme de logements en cas de recours ou de fouilles archéologiques, introduite à l’initiative de votre rapporteur ;
 
@@ -648,7 +624,6 @@ Votre rapporteur note par ailleurs que le projet de loi comprend également de n
 - à l’article 10, l’application d’un taux obligatoire de 20 % de logements sociaux pour les communes isolées de plus de 15 000 habitants en forte croissance démographique.
 
 <!-- p. 27 -->
-<!-- entete-page: - 27 - -->
 
 Votre rapporteur relève ensuite que le présent projet de loi ne comprend que peu de modifications par rapport au précédent projet de loi dans sa rédaction issue des travaux de la CMP. Les principales modifications sont les suivantes :
 
@@ -669,7 +644,6 @@ En septembre dernier, dans la perspective de l’examen du précédent projet de
 La conclusion de votre rapporteur était alors sans ambigüité : « l’ensemble des acteurs du logement salue ce projet de loi. Ce texte apparaît à leurs yeux comme la traduction de la volonté du Gouvernement de faire du logement une priorité nationale. Par ailleurs, les deux principaux volets du projet de loi suscitent une large approbation »1.
 
 <!-- p. 28 -->
-<!-- entete-page: - 28 - -->
 
 Votre rapporteur estime que ce jugement s’applique parfaitement au présent projet de loi.
 
@@ -688,12 +662,10 @@ Enfin, votre commission ne peut que saluer la pertinence des autres dispositions
 [^1]: 1 Rapport n° 757 (2011-2012) fait au nom de la commission des affaires économiques sur le projet de loi relatif à la mobilisation du foncier public en faveur du logement et au renforcement des obligations de production de logement social et sur la proposition de loi de Mme Nicole Borvo Cohen-Seat et plusieurs de ses collègues, pour une stratégie foncière publique en faveur du logement, M. Claude Bérit-Débat, p. 22.
 
 <!-- p. 29 -->
-<!-- entete-page: - 29 - -->
 
 Premier ministre lors du Congrès de l’Union sociale pour l’habitat (USH) de septembre dernier, favorisera la réalisation des objectifs ambitieux du Gouvernement en termes de construction de logements sociaux.
 
 <!-- p. 31 -->
-<!-- entete-page: - 31 - -->
 
 # EXAMEN DES ARTICLES
 
@@ -722,7 +694,6 @@ L’exposé des motifs de cette proposition de loi déplore l’absence de contr
 [^1]: 1 Loi n° 2010-597 du 3 juin 2010 relative au Grand Paris. 2 Proposition de loi n° 725 (2011-2012) pour une stratégie foncière publique en faveur du logement.
 
 <!-- p. 32 -->
-<!-- entete-page: - 32 - -->
 
 Le contenu de l’article 2 précité a été introduit par le Sénat, à l’initiative de notre collègue Mireille Schurch et de nos collègues du groupe CRC, dans le précédent projet de loi relatif à la mobilisation du foncier en faveur du logement et au renforcement des obligations de production de logement social.
 
@@ -743,7 +714,6 @@ Article 2
 ## Commentaire : cet article prévoit la remise d’un rapport au Parlement sur les modalités de mise en œuvre de la règle dite des « trois tiers bâtis »
 
 <!-- p. 33 -->
-<!-- entete-page: - 33 - -->
 
 ## I. Le dispositif du projet de loi
 
@@ -762,7 +732,6 @@ Précisant l’objet du rapport demandé au Gouvernement, elle a rappelé que le
 Le présent article reprend donc la disposition qui figurait dans le précédent projet de loi dans sa rédaction issue des travaux de la commission mixte paritaire (CMP).
 
 <!-- p. 34 -->
-<!-- entete-page: - 34 - -->
 
 Votre commission estime qu’il est particulièrement utile de préfigurer les conditions de mise en œuvre concrète du principe des « trois tiers bâtis » et d’identifier les éventuelles difficultés ou spécificités locales qui méritent d’être prises en compte.
 
@@ -787,7 +756,6 @@ Cet article précise que, pour son application, sont assimilés à des logements
 [^1]: 1 Loi n° 2005-32 du 18 janvier 2005 de programmation pour la cohésion sociale.
 
 <!-- p. 35 -->
-<!-- entete-page: - 35 - -->
 
 - les structures d’hébergement temporaire ou d’urgence bénéficiant d’une aide de l’État ;
 
@@ -814,7 +782,6 @@ L’article R. 3211-17 précise notamment que :
 [^1]: 1 L’extension du dispositif aux structures d’hébergement temporaires ou d’urgence et aux aires permanentes d’accueil des gens du voyage a été effectuée par le IV de l’article 1er de la loi n° 2006-872 du 13 juillet 2006 portant engagement national pour le logement, dite « loi ENL ». 2 L’extension du dispositif à ces logements neufs a été prévue par le V de l’article 52 de la loi n° 2009-323 du 25 mars 2009 de mobilisation pour le logement et la lutte contre l’exclusion, dite « loi MOLLE ».
 
 <!-- p. 36 -->
-<!-- entete-page: - 36 - -->
 
 - l’acte prévoit par ailleurs, en cas de non-réalisation du programme de logements locatifs sociaux dans le délai de cinq ans à compter de l’aliénation, au choix de l’État, soit la résolution de la vente sans indemnité pour l’acquéreur, soit le remboursement de la décote ainsi que le montant des indemnités applicables.
 
@@ -835,7 +802,6 @@ Votre rapporteur note par ailleurs que, suite au Conseil interministériel de l�
 [^1]: 1 Loi n° 2008-1425 du 27 décembre 2008 de finances pour 2009. 2 Deuxième alinéa du I de l’article 67 précité. 3 Le décret n° 2009-829 du 3 juillet 2009 pris pour l'application de l'article 67 de la loi n° 2008-1425 du 27 décembre 2008 de finances pour 2009 et fixant la liste des communes éligibles au dispositif de cession à l'euro symbolique comprend 111 communes situées dans 24 départements et une collectivité d’outre-mer. 4 Loi n° 2010-1657 du 29 décembre 2010 de finances pour 2011.
 
 <!-- p. 37 -->
-<!-- entete-page: - 37 - -->
 
 Ce dispositif concerne l’ensemble des outre-mer, à l’exception de la Guyane1 : il s’applique ainsi en Guadeloupe, en Martinique et à La Réunion2, à Saint-Pierre-et-Miquelon3, à Mayotte4, à Saint-Barthélemy et à Saint-Martin5, en Nouvelle-Calédonie, en Polynésie française et à Wallis-et-Futuna6.
 
@@ -864,7 +830,6 @@ Son 1° a deux objectifs :
 [^1]: 1 Dans ce département, un dispositif de cession gratuite, codifié à l’article L. 5142-1 du CG3P, existe depuis 1971. 2 Le dispositif applicable à ces trois départements est codifié à l’article L. 5151-1 du CG3P. 3 Le dispositif applicable à cette collectivité est codifié à l’article L. 5241-6 du même code. 4 Le dispositif applicable à ce département est codifié à l’article L. 5342-13 du même code. 5 II de l’article 169 de la loi n° 2010-1657 précitée. 6 III de l’article 169 précité. 7 Décret n° 2011-2076 du 29 décembre 2011 pris pour l’application des articles L. 5151-1, L. 5241-6 et L. 5342-13 du code général de la propriété des personnes publiques et du IV de l’article 169 de la loi n° 2010-1657 du 29 décembre 2010 de finances pour 2011.
 
 <!-- p. 38 -->
-<!-- entete-page: - 38 - -->
 
 Son 2° supprime les alinéas 2 à 6 de l’article L. 3211-7 précité et lui substitue trente-deux nouveaux alinéas regroupés en quatre paragraphes.
 
@@ -893,7 +858,6 @@ Son 2° supprime les alinéas 2 à 6 de l’article L. 3211-7 précité et lui s
 Les dispositions de ce II ne s’appliquent aux organismes agréés évoqués précédemment et aux SEM que pour les cessions de terrains en vue de la construction de logements locatifs conventionnés.
 
 <!-- p. 39 -->
-<!-- entete-page: - 39 - -->
 
 Enfin, pour les communes qui ne font pas l’objet d’un constat de carence, une décote est également de droit pour la part du programme de construction de logements sociaux dont l’objet est la construction d’équipements publics destinés en tout ou partie aux occupants de ces logements. La décote consentie est alignée sur la décote allouée pour la part du programme destinée aux logements sociaux. Un décret en Conseil d’État fixera les modalités d’application de cette disposition et la liste des équipements publics concernés.
 
@@ -914,7 +878,6 @@ Le nouveau IV encadre le dispositif en assurant la pérennité de la vocation so
 - les « conventions APL », c’est-à-dire les conventions qui fixent les conditions de location et garantissent le caractère social des logements, sont d’une durée au moins égale à vingt ans. Cette durée ne peut être inférieure à la période restant à courir pour l’amortissement du prêt, le remboursement anticipé du prêt n’ayant par ailleurs aucune incidence sur la durée de la convention (1°) ;
 
 <!-- p. 40 -->
-<!-- entete-page: - 40 - -->
 
 - le délai de 10 ans fixé pour la vente d’un logement par les organismes HLM est porté à 20 ans (2°).
 
@@ -943,7 +906,6 @@ Le nouveau VI porte sur le contrôle du programme de cessions des terrains publi
 - le préfet de région établit chaque année un bilan dressant notamment la liste des terrains disponibles, des terrains cédés au cours de l’année écoulée, des modalités et des prix de cessions, ainsi que des logements sociaux mis en chantier sur les parcelles cédées. Ce bilan est transmis à la commission créée au VII, cette dernière établissant un rapport annuel au Parlement sur la mise en œuvre du dispositif, qui fait l’objet d’un débat devant les commissions permanentes.
 
 <!-- p. 41 -->
-<!-- entete-page: - 41 - -->
 
 Le nouveau VII institue une Commission nationale de l’aménagement, de l’urbanisme et du foncier :
 
@@ -966,7 +928,6 @@ Sont par ailleurs pris en compte pour le calcul de la décote :
 Le nouveau IX indique qu’un décret en Conseil d’État précise les conditions d’application des I à VII du présent article.
 
 <!-- p. 42 -->
-<!-- entete-page: - 42 - -->
 
 ## III. La position de votre commission
 
@@ -997,7 +958,6 @@ Lors des débats à l’Assemblée nationale, le dispositif avait également ét
 - à l’initiative de Mme Annick Lepetit et des membres du groupe socialiste, républicain et citoyen, le bénéfice de la décote de droit avait été étendu aux équipements publics destinés en tout ou partie aux occupants des logements sociaux ;
 
 <!-- p. 43 -->
-<!-- entete-page: - 43 - -->
 
 - à l’initiative de la rapporteure, la « clause anti-spéculative » pour la revente ou la mise en location d’un bien acquis sur un terrain ayant bénéficié de la décote avait été portée de 5 à 12 ans ;
 
@@ -1026,7 +986,6 @@ Le présent article vise à mettre en œuvre un engagement fort du Président de
 Votre rapporteur relève que cette mesure intervient dans un contexte où la problématique du foncier est majeure pour la construction de logements. Toutes les personnes auditionnées par votre rapporteur en septembre dernier, au premier rang desquels les représentants des associations d’élus et les professionnels du secteur du logement, ont souligné l’importance de cette problématique.
 
 <!-- p. 44 -->
-<!-- entete-page: - 44 - -->
 
 Ainsi, dans les « zones tendues », le foncier est trop coûteux et insuffisant. Pour ce qui concerne le logement social, le coût d’acquisition du foncier représente entre 14 et 24 % du coût de revient d’une opération1 :
 
@@ -1057,7 +1016,6 @@ Les résultats obtenus à la fin de l’année 2011 sont relativement décevants
 [^1]: 1 Étude d’impact annexée au présent projet de loi, p. 12. 2 Ibid., p. 13. 3 Ibid., p. 13. 4 Ibid., p. 13.
 
 <!-- p. 45 -->
-<!-- entete-page: - 45 - -->
 
 Le taux de réalisation a atteint des niveaux très différents d’une région à l’autre, le potentiel de réalisation de logements sur du foncier public étant très hétérogène : la région d’Île-de-France avait effectué ainsi près de 60 % des objectifs de réalisation de logements.
 
@@ -1092,7 +1050,6 @@ Le taux de réalisation a atteint des niveaux très différents d’une région 
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: - 46 - -->
 
 Source : « Bilan 2008-2011 et perspectives », Ibid., p. 13
 
@@ -1109,7 +1066,6 @@ La disposition figurant à cet article a été unanimement saluée par l’ensem
 Outre le fait que l’État se montre ainsi exemplaire et participe à la construction de logements sociaux, ce dispositif présente aux yeux de votre rapporteur de nombreux avantages : 1 Étude d’impact annexée au présent projet de loi, p. 18.
 
 <!-- p. 47 -->
-<!-- entete-page: - 47 - -->
 
 - il permet d’accélérer le rythme de réalisation du programme de mobilisation du foncier public ;
 
@@ -1132,7 +1088,6 @@ Votre rapporteur souligne que l’article 3 ne conduit en aucune façon à « br
 [^1]: 1 Étude d’impact annexée au présent projet de loi, p. 25. 2 Le plafonnement à 50 % de la décote au profit des logements construits en PLS et en accession devrait modérer cet impact. 3 Ibid., p. 28. 4 Sur la période 2008-2011, les opérations n’ont compris que 30 % de logements sociaux.
 
 <!-- p. 48 -->
-<!-- entete-page: - 48 - -->
 
 Votre rapporteur est très favorable à la mesure prévue par cet article : elle illustre la mobilisation de l’État face à la crise du logement et peut contribuer à atteindre les objectifs ambitieux fixés par le Président de la République en matière de construction de logements sociaux.
 
@@ -1155,7 +1110,6 @@ de la propriété des personnes publiques)
  L’article L. 2141-15 du même code dispose que les biens immobiliers utilisés par la Société nationale des chemins de fer français (SNCF) pour la poursuite de ses missions peuvent être repris par l’État ou cédés à des collectivités territoriales pour des motifs d’utilité publique, moyennant le versement d’une indemnité égale à la valeur de reconstitution.
 
 <!-- p. 49 -->
-<!-- entete-page: - 49 - -->
 
 L’article L. 2141-16 du code précité précise que les biens immobiliers détenus par la SNCF qui cessent d’être affectés à la poursuite de ses missions peuvent recevoir une autre affectation ou être aliénés par elle et à son profit. Dans le premier cas, l’État ou la collectivité territoriale lui verse une indemnité égale à la valeur vénale.
 
@@ -1186,7 +1140,6 @@ Le II de ce même article L. 3211-13-1 précise que les décrets en
 [^1]: 1 Loi n° 2006-1771 du 30 décembre 2006 de finances rectificative pour 2006.
 
 <!-- p. 50 -->
-<!-- entete-page: - 50 - -->
 
 Conseil d’État mentionnés au I peuvent adapter les modalités de détermination du prix de cession afin de tenir compte de la situation de chaque établissement et du volume des cessions envisagées. Ces décrets déterminent par ailleurs les cas dans lesquels l’établissement public est substitué à l’État pour l’application de cet article.
 
@@ -1211,7 +1164,6 @@ Pour autant, comme l’ont souligné tant les bailleurs sociaux que les associat
 [^1]: 1 D’autres établissements publics de l’État pourraient être concernés par le présent article, tels que la RATP ou les grands ports maritimes.
 
 <!-- p. 51 -->
-<!-- entete-page: - 51 - -->
 
 Cette situation est d’autant plus dommageable que les terrains des établissements publics de l’État présentent, du point de vue de la politique du logement, un intérêt aussi grand que ceux de l’État. D’après les données fournies par le Gouvernement, près de 36 000 logements pourraient être réalisées sur la période 2012-2016 sur les terrains de RFF et de la SNCF.
 
@@ -1236,7 +1188,6 @@ L’article 71 de la loi du 17 février 2009 pour l’accélération des program
 [^1]: 1 Cet article avait été introduit par le Sénat, à l’initiative de notre collègue Jacques Gautier et des membres du groupe UMP. 2 Loi n° 2009-179 du 17 février 2009 pour l’accélération des programmes de construction et d’investissement publics et privés.
 
 <!-- p. 52 -->
-<!-- entete-page: - 52 - -->
 
 Son I dispose qu’un bien immobilier appartenant à l’État ou à ses établissements publics peut faire l’objet d’un bail emphytéotique prévu à l’article L. 451-1 du code rural et de la pêche maritime en vue de la réalisation de logements sociaux. Ce bail est dénommé bail emphytéotique administratif (BEA).
 
@@ -1263,7 +1214,6 @@ Son 1° prévoit qu’un bien immobilier appartenant à l’État ou à ses éta
 Son 2° ajoute un alinéa précisant que le prix du bail est fixé par référence à la valeur vénale du bien bénéficiant, le cas échéant, de la décote prévue aux articles 3 et 4 du présent projet de loi.
 
 <!-- p. 53 -->
-<!-- entete-page: - 53 - -->
 
 ## III. La position de votre commission
 
@@ -1288,7 +1238,6 @@ Votre commission a adopté cet article sans modification.
 [^1]: 1 Rapport n° 757 (2011-2012), Ibid., p. 37. 2 Étude d’impact annexée au présent projet de loi, p. 30.
 
 <!-- p. 54 -->
-<!-- entete-page: - 54 - -->
 
 Article 6 (Article L. 240-3 du code de l’urbanisme)
 
@@ -1305,7 +1254,6 @@ L’article L. 240-3 du même code dispose que l’État, les sociétés et éta
 A défaut d’accord sur le prix, la commune ou l’EPCI peut, dans le même délai ou dans un délai de quinze jours à compter de la notification de la 1 Premier alinéa de l’article L. 300-1 du code de l’urbanisme.
 
 <!-- p. 55 -->
-<!-- entete-page: - 55 - -->
 
 réponse de l’État à sa demande d’une diminution du prix de vente, saisir le juge de l’expropriation en vue de fixer le prix de l’immeuble et en informe le vendeur. Le prix est fixé comme en matière d’expropriation et est exclusif de toute indemnité accessoire.
 
@@ -1328,7 +1276,6 @@ Son 1° précise ainsi que la commune ou l’EPCI peut proposer, en application 
 Son 2° prévoit en conséquence que la commune ou l’EPCI peut saisir le juge de l’expropriation en cas de désaccord sur le prix avec les sociétés et établissements publics visés à la fois à l’article L. 240-1 et à l’article L. 3211-13-1 du CG3P précité.
 
 <!-- p. 56 -->
-<!-- entete-page: - 56 - -->
 
 ## III. La position de votre commission
 
@@ -1361,7 +1308,6 @@ La procédure de réquisition avec attributaire, créée par l’article 52 de l
 [^1]: 1 Loi n° 98-657 du 29 juillet 1988 d’orientation relative à la lutte contre les exclusions.
 
 <!-- p. 57 -->
-<!-- entete-page: - 57 - -->
 
 L’article L. 642-1 dispose ainsi que :
 
@@ -1394,7 +1340,6 @@ L’article L. 642-4 prévoit que les rapports entre l’État et les attributai
 L’article L. 642-5 dispose que les locaux sont donnés à bail aux personnes justifiant de ressources inférieures à un plafond fixé par décret et désignées par le préfet en raison de leurs mauvaises conditions de logement.
 
 <!-- p. 58 -->
-<!-- entete-page: - 58 - -->
 
 L’article L. 642-9 précise par ailleurs que le préfet notifie au titulaire du droit d’usage des locaux son intention de procéder à une réquisition, après avoir sollicité l’avis du maire.
 
@@ -1419,7 +1364,6 @@ Votre commission a adopté cet article sans modification.
 [^1]: 1 Étude d’impact annexée au présent projet de loi, p. 77.
 
 <!-- p. 59 -->
-<!-- entete-page: - 59 - -->
 
 Article 8 (Articles L. 642-10 et L. 642-12 du code de la construction et de l’habitation)
 
@@ -1454,7 +1398,6 @@ L’article L. 642-11 dispose que, à compter de la réponse du titulaire du dro
 - l’abandon de la procédure (3°).
 
 <!-- p. 60 -->
-<!-- entete-page: - 60 - -->
 
 L’article L. 642-12 précise que le titulaire du droit d’usage qui s’est engagé à mettre fin à la vacance justifie de l’exécution de son engagement sur la demande du préfet. En l’absence de justification, le préfet peut notifier l’arrêté de réquisition.
 
@@ -1483,7 +1426,6 @@ Le Conseil constitutionnel a en effet considéré que « si la mise en œuvre de
 [^1]: 1 Décision n° 98-403 DC du 29 juillet 1998, Loi d’orientation relative à la lutte contre les exclusions.
 
 <!-- p. 61 -->
-<!-- entete-page: - 61 - -->
 
 de la disposition qui figurait dans le texte issu des travaux de la CMP : il s’agit, comme pour l’article 7, de rendre plus efficiente la procédure de réquisition en supprimant une imprécision juridique qui permet à un bailleur de déclarer un simple engagement de travaux sans limite de temps et de déclencher une procédure dilatoire pour échapper à la réquisition.
 
@@ -1510,7 +1452,6 @@ Ce même article précise par ailleurs que :
 - la décision d’aliéner est transmise au préfet de département. Ce dernier consulte la commune d’implantation ainsi que les collectivités publiques qui ont accordé leur garantie aux emprunts contractés pour la
 
 <!-- p. 62 -->
-<!-- entete-page: - 62 - -->
 
 construction, l’acquisition ou l’amélioration des logements. À défaut d’opposition motivée du préfet dans un délai de deux mois, la décision est exécutoire. En cas de non respect de l’obligation de transmission au préfet de la décision d’aliéner, lorsqu’il s’agit d’un contrat de vente à une personne morale, le contrat est nul (alinéa 3).
 
@@ -1545,7 +1486,6 @@ A l’initiative de notre collègue Christian Cambon, le Sénat avait introduit 
 Les députés avaient modifié, à l’initiative de la rapporteure, l’article issu des travaux au Sénat.
 
 <!-- p. 63 -->
-<!-- entete-page: - 63 - -->
 
 Le présent projet de loi reprend donc l’article issu des travaux de l’Assemblée nationale, non modifié par les travaux de la commission mixte paritaire (CMP).
 
@@ -1566,7 +1506,6 @@ Article 10 (Article L. 302-5 du code de la construction et de l’habitation)
 [^1]: 1 L’étude d’impact du présent projet de loi indique que « les désaccords entre les préfets de département et les maires peuvent être estimés aujourd’hui à environ 10 % des décisions d’aliéner présentées par les organismes » (p. 72).
 
 <!-- p. 64 -->
-<!-- entete-page: - 64 - -->
 
 ## I. Le droit en vigueur
 
@@ -1589,7 +1528,6 @@ Ces dispositions ne s’appliquent cependant pas :
 [^1]: 1 Loi n° 2000-1208 du 13 décembre 2000 relative à la solidarité et au renouvellement urbains. 2 Cette disposition a été introduite par l’article 11 de la loi n° 2007-290 du 5 mars 2007 instituant le droit au logement opposable et portant diverses mesures en faveur de la cohésion sociale. 3 Il s’agit des servitudes d’utilité publiques existant aux alentours d’installations soumises au régime d’autorisation qui présentent des risques importants, telles que les sites « SEVESO » ou les stockages d’hydrocarbures.
 
 <!-- p. 65 -->
-<!-- entete-page: - 65 - -->
 
 Ce même article L. 302-5 précise ensuite les logements locatifs sociaux retenus pour le décompte des 20 %. Il s’agit des logements suivants :
 
@@ -1622,7 +1560,6 @@ Le b supprime la seconde phrase, c’est-à-dire l’exemption des communes comp
 [^1]: 1 Cet alinéa a été inséré par l’article 64 de la loi n° 2006-872 du 13 juillet 2006 portant engagement national pour le logement. 2 Cet alinéa a été inséré par l’article 8 de la loi n° 2005-158 du 23 février 2005 portant reconnaissance de la Nation et contribution nationale en faveur des Français rapatriés.
 
 <!-- p. 66 -->
-<!-- entete-page: - 66 - -->
 
 Son 2° supprime le deuxième alinéa, dont la première phrase a été fusionnée par le a du 1° avec la première phrase du premier alinéa et concernait les EPCI à fiscalité propre de plus de 50 000 habitants. Sa seconde phrase est renvoyée au I de l’article 27 du présent projet de loi.
 
@@ -1645,7 +1582,6 @@ Son 3° insère six alinéas après le deuxième alinéa, qui disposent que :
 Son 4° modifie le troisième alinéa afin d’étendre les exemptions à l’application de l’article 55 de la « loi SRU » : ces dispositions ne seront désormais pas applicables aux communes dont plus de la moitié du territoire urbanisé est soumis à une inconstructibilité résultant non seulement d’une zone A, B ou C d’un plan d’exposition au bruit approuvé ou d’une servitude de protection, mais aussi de l’application du règlement d’un plan de prévention des risques technologiques (PPRT), d’un plan de prévention des risques naturels (PPRN) ou d’un plan de prévention des risques miniers (PPRM).
 
 <!-- p. 67 -->
-<!-- entete-page: - 67 - -->
 
 Son 5° procède à une modification de coordination.
 
@@ -1682,7 +1618,6 @@ SUR LE PROJET DE LOI RELATIF À LA SOLIDARITÉ ET AU RENOUVELLEMENT URBAINS (SRU
 « Avec la fin des pouvoirs du maire en matière d’urbanisme, pourra-t-on encore parler de démocratie locale dès lors que le suffrage universel ne permettra plus d’élire un maire responsable ni de choisir une politique du logement ? » (M. Christian Demuynck) ;
 
 <!-- p. 68 -->
-<!-- entete-page: - 68 - -->
 
 « Je considère que la disposition qui nous est soumise me paraît dépassée, d’un autre temps. Notre collègue M. Carrez, à l’Assemblée nationale, parlait de retour du Gosplan. Il est à craindre qu’il n’ait été dans le vrai ! » (M. Bernard Fournier) ;
 
@@ -1701,7 +1636,6 @@ Votre rapporteur rappelle également les propos tenus en 2011 par le ministre du
 [^1]: 1 Outre l’amendement de Dominique Braye, rapporteur au nom de la commission des affaires économiques, le groupe socialiste, le groupe Communiste, républicain et citoyen (CRC), le groupe Union centriste (UC) et notre collègue Pierre Jarlier et plusieurs de ses collègues avaient déposé des amendements de suppression. 2 Rapport n° 8 (2008-2009) fait au nom de la commission des affaires économiques sur le projet de loi de mobilisation pour le logement et la lutte contre l’exclusion, M. Dominique Braye, p. 159. 3 Ibid, p. 160.
 
 <!-- p. 69 -->
-<!-- entete-page: - 69 - -->
 
 Votre rapporteur estime lui aussi que le bilan de l’article 55 de la « loi SRU » est très positif, comme l’illustrent les données figurant dans l’étude d’impact annexée au présent projet de loi1 :
 
@@ -1718,7 +1652,6 @@ Ainsi, « la loi a (…) globalement joué son rôle d’inciter les communes à
 [^1]: 1 Étude d’impact annexée au présent projet de loi, p. 43-46. 2 Ibid., p. 44.
 
 <!-- p. 70 -->
-<!-- entete-page: - 70 - -->
 
 S’appuyant sur ce bilan, le titre II du présent projet de loi vise notamment à renforcer le dispositif de l’article 55 de la « loi SRU », conformément aux engagements pris par le Président de la République au cours de sa campagne, confirmés par le Premier ministre à l’occasion de sa déclaration de politique générale.
 
@@ -1743,7 +1676,6 @@ En commission mixte paritaire (CMP), ces deux dernières dispositions ont été 
 - s’agissant des communes en croissance démographique, le seuil de population a été relevé de 3 500 à 15 000 habitants et une période transitoire a été prévue jusqu’au 1er janvier 2017, période pendant laquelle le prélèvement ne serait pas opéré ;
 
 <!-- p. 71 -->
-<!-- entete-page: - 71 - -->
 
 - s’agissant des communes de moins de 3 500 habitants situées hors Île-de-France, l’application du taux de 10 % a été limitée aux communes comprises dans une agglomération ou un EPCI à fiscalité propre de plus de 50 000 habitants comprenant au moins une commune de plus de 15 000 habitants, sauf si cette agglomération ou cet EPCI figure sur la liste fixée par le décret mentionné au troisième alinéa, c’est-à-dire aux communes situées en « zone tendue ». Par ailleurs, une période transitoire a également été prévue, le prélèvement n’étant appliqué qu’à partir du 1er janvier 2017.
 
@@ -1764,7 +1696,6 @@ Ce relèvement devrait conduire, d’après les informations communiquées par l
 - l’application d’un taux de 20 % dans les communes de plus de 15 000 habitants en croissance démographique est pleinement justifiée : 1 Ibid., p. 54. 2 Ibid. 3 L’étude d’impact indique (p. 53) que les « zones tendues » devraient « couvrir les communes situées en zone A du dispositif Scellier, la plupart des communes actuellement situées en zone B1 du dispositif Scellier, et la plupart des communes situées dans une agglomération soumises à l’encadrement des loyers ».
 
 <!-- p. 72 -->
-<!-- entete-page: - 72 - -->
 
 toutes les communes d’une taille significative et en croissance démographique doivent en effet participer à l’effort de mixité sociale. D’après l’étude d’impact du présent projet de loi, 19 communes seraient concernées, avec un objectif de rattrapage sur la période 2014-2016 atteignant 2 500 logements1.
 
@@ -1791,7 +1722,6 @@ La SOGINORPA, qui présente un statut de SAS dont les capitaux, à 100 % publics
 [^1]: 1 Ibid., p. 54.
 
 <!-- p. 73 -->
-<!-- entete-page: - 73 - -->
 
 ## II. Le dispositif du projet de loi
 
@@ -1816,7 +1746,6 @@ Enfin, le cinquième alinéa rend applicable à la SOGINORPA la disposition de l
 La question du statut de la SOGINORPA avait déjà fait l’objet d’un amendement d’appel de notre collègue Valérie Létard lors de l’examen de la proposition de loi visant à abroger la loi n° 2012-376 du 20 mars 2012 relative à la majoration des droits à construire, de notre collègue Thierry Repentin et les membres du groupe socialiste et apparentés. Lors de l’examen du texte en séance publique, le 10 juillet dernier, la ministre de l’Égalité des territoires et du logement, Mme Cécile Duflot, avait pris des engagements sur ce point.
 
 <!-- p. 74 -->
-<!-- entete-page: - 74 - -->
 
 Cette question est très largement consensuelle au sein de notre hémicycle, puisque le présent article avait été introduit dans le précédent projet de loi par trois amendements identiques présentés respectivement par les groupes écologiste, centriste et socialiste. Le présent article reprend donc le texte issu des travaux de la commission mixte paritaire (CMP).
 
@@ -1841,7 +1770,6 @@ et article L. 111-13 [nouveau] du code de l’urbanisme)
 Le I du présent article crée un nouvel article L. 302-9-1-2 au sein du CCH.
 
 <!-- p. 75 -->
-<!-- entete-page: - 75 - -->
 
 Il dispose que, dans les communes faisant l’objet d’un arrêté de carence1, dans toute opération de construction d’immeubles collectifs de plus de douze logements ou de plus de 800 mètres carrés de surface de plancher, au moins 30 % des logements familiaux sont des logements locatifs sociaux, hors logements financés en prêts locatif social (PLS).
 
@@ -1868,7 +1796,6 @@ Votre rapporteur considère que le présent article est pleinement cohérent ave
 [^1]: 1 Le commentaire de l’article 16 du présent projet de loi décrit la procédure du constat de carence.
 
 <!-- p. 76 -->
-<!-- entete-page: - 76 - -->
 
 Votre commission a adopté cet article sans modification.
 
@@ -1891,7 +1818,6 @@ Commentaire : cet article étend aux propriétaires ou gestionnaires de logement
 - après examen de ces observations, le préfet notifie, avant le 31 décembre, le nombre de logements sociaux retenus pour l’application de l’article L. 302-5 (alinéa 4).
 
 <!-- p. 77 -->
-<!-- entete-page: - 77 - -->
 
 ## II. Le dispositif du projet de loi
 
@@ -1922,7 +1848,6 @@ S’agissant du 2° et de la précision du mode de financement des logements mis
 Votre commission a adopté cet article sans modification.
 
 <!-- p. 78 -->
-<!-- entete-page: - 78 - -->
 
 Article 14 (Article L. 302-7 du code de la construction et de l’habitation)
 
@@ -1945,7 +1870,6 @@ Article 14 (Article L. 302-7 du code de la construction et de l’habitation)
 - si le montant des dépenses et moins-values de cession évoquées précédemment est supérieur au prélèvement d’une année, le surplus peut être déduit du prélèvement de l’année suivante. Ces dépenses sont déductibles les années suivantes, dans des conditions définies par décret en Conseil d’État, au prorata du nombre de logements locatifs sociaux qu’elles permettent de réaliser au regard des obligations triennales (alinéa 5).
 
 <!-- p. 79 -->
-<!-- entete-page: - 79 - -->
 
 Ce même article L. 302-7 précise l’affectation du prélèvement :
 
@@ -1972,7 +1896,6 @@ Les 5° et 6° modifient l’affectation du prélèvement prévue aux alinéas 7
 - le prélèvement sera désormais versé à l’EPCI délégataire des aides à la pierre si la commune est membre d’un tel EPCI (5°) ;
 
 <!-- p. 80 -->
-<!-- entete-page: - 80 - -->
 
 - à défaut, il restera versé, hors Île-de-France, à l’établissement public foncier local, si la commune est membre d’un tel établissement ;
 
@@ -1999,14 +1922,12 @@ Votre rapporteur note qu’en 2012, sur 927 communes hexagonales soumises à l�
 Le montant du prélèvement net a, quant à lui, atteint 23,6 millions d’euros en 2012, en diminution de près de 23 % par rapport à 2010. Cette somme a été très majoritairement – à hauteur de 73 % – reversée aux EPCI à fiscalité propre dotés d’un programme local de l’habitat (PLH) et compétents pour effectuer des réserves foncières.
 
 <!-- p. 81 -->
-<!-- entete-page: - 81 - -->
 
 Source : Étude d’impact annexée au présent projet de loi, p. 40
 
 En outre, le présent article conduit à modifier les bénéficiaires du prélèvement opéré sur les ressources fiscales des communes soumises à l’article 55.
 
 <!-- p. 82 -->
-<!-- entete-page: - 82 - -->
 
 MODIFICATION DE L’ORDRE DES BÉNÉFICIAIRES DU PRÉLÈVEMENT SUR LES RESSOURCES FISCALES DES COMMUNES SOUMISES À
 
@@ -2032,7 +1953,6 @@ Le relèvement à 25 % du taux obligatoire de logements sociaux devrait automati
 [^1]: 1 D’après l’Association des établissements publics fonciers locaux, on compte aujourd’hui 21 établissements de ce type.
 
 <!-- p. 83 -->
-<!-- entete-page: - 83 - -->
 
 Source : Étude d’impact annexée au présent projet de loi, p. 61.
 
@@ -2051,7 +1971,6 @@ Commentaire : cet article fixe à 2025 l’échéance pour atteindre le taux obl
 - le conseil municipal définit un objectif de réalisation de logements sociaux qui ne peut être inférieur au nombre de logements nécessaires pour atteindre le seuil de 20 % (alinéa 1er) ;
 
 <!-- p. 84 -->
-<!-- entete-page: - 84 - -->
 
 - quand la commune appartient à un EPCI à fiscalité propre compétent en matière de PLH, l’EPCI fixe, afin d’assurer la mixité sociale en assurant entre les communes qui le composent une répartition équilibrée et diversifiée de l’offre de logements, l’objectif sur le territoire de la commune, de manière à accroître la part des logements sociaux. L’objectif pour l’ensemble des communes de l’EPCI ne peut être inférieur au nombre total de logements sociaux dont la réalisation serait nécessaire pour que le seuil de 20 % soit atteint dans les communes soumises au prélèvement. Ces dernières doivent se rapprocher de ce taux, tandis que les communes non soumises au prélèvement ne peuvent se voir imposer la construction de logements sociaux (alinéa 2) ;
 
@@ -2068,7 +1987,6 @@ Le présent article modifie sensiblement l’article L. 302-8 précité.
 Le 1° propose une nouvelle rédaction du 1er alinéa qui prévoit que le conseil municipal définit un objectif de réalisation de logements sociaux par période triennale qui ne peut être inférieur au nombre de logements locatifs sociaux nécessaires pour atteindre au plus tard à la fin de l’année 2025 le taux obligatoire de logements sociaux applicable à la commune conformément à l’article L. 302-5.
 
 <!-- p. 85 -->
-<!-- entete-page: - 85 - -->
 
 Le 2° modifie le deuxième alinéa par coordination avec les modifications introduites par l’article 10 du présent projet de loi à l’article L. 302-5.
 
@@ -2091,7 +2009,6 @@ Le présent article reprend les dispositions du précédent projet de loi dans s
 - à l’initiative de notre collègue Mireille Schurch et des membres du groupe CRC, le plafond de logements financés en PLS dans les communes non couvertes par un PLH a été abaissé de 50 % à 30 % ;
 
 <!-- p. 86 -->
-<!-- entete-page: - 86 - -->
 
 - à l’initiative de notre collègue le Président Jacques Mézard, a été introduit le plancher de 30 % des logements financés en PLAI dans les communes non couvertes par un PLH ;
 
@@ -2108,7 +2025,6 @@ Prévoir que l’objectif de réalisation de logements locatifs sociaux précise
 Votre commission a adopté cet article sans modification.
 
 <!-- p. 87 -->
-<!-- entete-page: - 87 - -->
 
 Article 16 (Article L. 302-9-1 du code de la construction et de l’habitation)
 
@@ -2131,14 +2047,12 @@ Lorsqu’il a constaté la carence d’une commune, le préfet peut conclure une
 La commune contribue alors au financement de l’opération pour un montant égal à la subvention foncière versée par l’État, cette contribution ne pouvant être supérieure à 13 000 euros par logement construit ou acquis en région d’Île-de-France et 5 000 euros par logement sur le reste du territoire (alinéa 5).
 
 <!-- p. 88 -->
-<!-- entete-page: - 88 - -->
 
 ## SCHÉMA DE LA PROCÉDURE DE L’ÉTAT DE CARENCE
 
 Source : Étude d’impact du présent projet de loi, p. 42
 
 <!-- p. 89 -->
-<!-- entete-page: - 89 - -->
 
 ## II. Le dispositif du projet de loi
 
@@ -2171,7 +2085,6 @@ Cet article figurait dans le projet de loi déposé par le Gouvernement au mois 
 Le texte initial prévoyait, dans le cadre d’une convention conclue par le préfet avec un organisme en vue de la construction ou de l’acquisition de logements sociaux, la suppression de la conditionnalité de la participation financière de la commune au financement de l’opération au versement d’une subvention foncière par l’État. À l’initiative de notre collègue Pierre-Yves Collombat, notre Haute assemblée était revenue sur cette disposition.
 
 <!-- p. 90 -->
-<!-- entete-page: - 90 - -->
 
 Le présent article correspond donc au texte issu des travaux de la commission mixte paritaire (CMP), sous réserve d’une modification : le relèvement du plafond du prélèvement majoré pour les communes à fort potentiel fiscal par habitant a été abaissé de 10 à 7,5 %.
 
@@ -2196,7 +2109,6 @@ Il prévoit que le préfet pourra désormais majorer le prélèvement opéré su
 [^1]: 1 Étude d’impact annexé au présent projet de loi, p. 44. 2 Ibid., p. 46. 3 Pour 8 de ces communes, le taux de réalisation de l’objectif a dépassé 80 %.
 
 <!-- p. 91 -->
-<!-- entete-page: - 91 - -->
 
 L’APPRÉCIATION DU CONSEIL CONSTITUTIONNEL SUR L’ARTICLE 55 DE LA « LOI SRU »
 
@@ -2217,7 +2129,6 @@ Votre commission a adopté cet article sans modification.
 [^1]: 1 Étude d’impact annexée au présent projet de loi, p. 46 2 D’après l’étude d’impact annexée au présent projet de loi (p. 52), 13 communes seraient cependant concernées par un prélèvement brut supérieur à 5 % de leurs dépenses réelles de fonctionnement, soit 6,5 % des communes en état ce carence.
 
 <!-- p. 92 -->
-<!-- entete-page: - 92 - -->
 
 Article 17
 
@@ -2240,7 +2151,6 @@ Plusieurs expériences ont été menées en ce sens. Les dispositifs Solibail, q
 Le droit de priorité locatif s’entend, quant à lui, de la possibilité d’accorder aux maires, dans les communes n’ayant pas atteint les objectifs fixés par la loi en termes d’offre de logements sociaux, un « droit de priorité » sur les logements remis en location. Cela permettrait aux communes invoquant des difficultés dans la mise à disposition de logements publics de trouver des modalités alternatives en vue d’offrir aux personnes concernées du logement en locatif privé.
 
 <!-- p. 93 -->
-<!-- entete-page: - 93 - -->
 
 ## II. La position de votre commission
 
@@ -2269,7 +2179,6 @@ Le I prévoit que, pour ces communes :
 [^1]: 1 Cet article a été créé par l’article 65 de la loi portant engagement national pour le logement.
 
 <!-- p. 94 -->
-<!-- entete-page: - 94 - -->
 
 - cette commission examine les difficultés rencontrées par la commune, analyse les possibilités et les projets de réalisation de logements sociaux sur son territoire et définit des solutions permettant d’atteindre ces objectifs (alinéa 2) ;
 
@@ -2294,7 +2203,6 @@ Le présent article supprime, au troisième alinéa du I de l’article L. 302-9
 [^1]: 1 Nos collègues Claude Dilain et Daniel Dubois siègent au sein de cette commission. 2 C'est-à-dire l’Union sociale pour l’habitat (USH).
 
 <!-- p. 95 -->
-<!-- entete-page: - 95 - -->
 
 ## III. La position de votre commission
 
@@ -2323,7 +2231,6 @@ Le nouvel article L. 302-9-3 institue un Fonds national de développement d’un
 [^1]: 1 Étude d’impact annexée au présent projet de loi, p. 46.
 
 <!-- p. 96 -->
-<!-- entete-page: - 96 - -->
 
 Le nouvel article L. 302-9-4 porte sur les modalités d’administration et de gestion de ce fonds :
 
@@ -2350,7 +2257,6 @@ Votre rapporteur estime que ce fonds permettra d’opérer une forme de péréqu
 [^1]: 1 II de l’article L. 301-1 du CCH. 2 Étude d’impact annexée au présent projet de loi, p. 61. 3 Ibid., p. 51.
 
 <!-- p. 97 -->
-<!-- entete-page: - 97 - -->
 
 Pour autant, votre rapporteur sera très attentif à ce que les moyens de ce fonds soient effectivement affectés à ces objectifs et à ce que sa création n’entraîne pas une diminution corrélative du montant des « aides à la pierre » arrêté chaque année en loi de finances.
 
@@ -2379,7 +2285,6 @@ Son deuxième alinéa dispose que, pendant la durée d’application d’un arr�
 Les biens acquis par exercice du droit de préemption doivent alors être utilisés en vue de la réalisation d’opérations d’aménagement ou de construction permettant la réalisation des objectifs de construction de logements sociaux fixés en application des dispositions de l’article 55 de la « loi SRU ».
 
 <!-- p. 98 -->
-<!-- entete-page: - 98 - -->
 
 ## II. Le dispositif du projet de loi
 
@@ -2410,7 +2315,6 @@ Article 21 (Article L. 5333-2 du code général des collectivités territoriales
 Commentaire : cet article supprime, dans les communes appartenant à un syndicat d’agglomération nouvelle et non couvertes par un schéma de cohérence territoriale, le transfert automatique au syndicat de la compétence en matière d’élaboration des plans locaux d’urbanisme.
 
 <!-- p. 99 -->
-<!-- entete-page: - 99 - -->
 
 ## I. Le droit en vigueur
 
@@ -2435,7 +2339,6 @@ L’article entend résoudre une incohérence relevée entre deux législations.
 [^1]: 1 Base de données BANATIC du ministère de l’Intérieur. 2 Loi n° 2010-788 du 12 juillet 2010 portant engagement national pour l'environnement. Cet article 19 a été modifié par l’article 20 de la loi n° 2011-12 du 5 janvier 2011 portant diverses dispositions d'adaptation de la législation au droit de l'Union européenne.
 
 <!-- p. 100 -->
-<!-- entete-page: - 100 - -->
 
 Or le deuxième alinéa de l’article L. 5333-2 du CGCT prévoit le transfert automatique au SAN de la compétence en matière d’élaboration des plans locaux d’urbanisme, en l’absence de schéma de cohérence territoriale.
 
@@ -2458,7 +2361,6 @@ Article 22 (Article L. 122-1-4 du code de l’urbanisme)
 ## Commentaire : cet article indique que le document d’orientation et d’objectifs assure la cohérence d’ensemble des orientations du SCOT.
 
 <!-- p. 101 -->
-<!-- entete-page: - 101 - -->
 
 ## I. Le droit en vigueur
 
@@ -2487,7 +2389,6 @@ Le SCOT en effet des objectifs variés : développement rural équilibré, prote
 Le DOO pourrait donc, tout en respectant la lettre du code de l’urbanisme, se limiter à un catalogue de mesures sans que soit précisée de manière explicite la manière dont sont conciliés les différents objectifs assignés à ce document.
 
 <!-- p. 102 -->
-<!-- entete-page: - 102 - -->
 
 ## III. La position de votre commission
 
@@ -2514,7 +2415,6 @@ L’article L. 123-1-9 du code de l’urbanisme prévoit que le plan local d’u
 Le programme local de l’habitat (PLH) est défini aux articles L. 302-1 et suivants du code de la construction et de l’habitation. Établi par un établissement public de coopération intercommunale pour l’ensemble de ses communes membres, il définit, pour une durée de six ans, des objectifs et des principes en matière de politique du logement et de l’hébergement, de renouvellement urbain, de mixité sociale et d’accessibilité du cadre bâti aux personnes handicapées, tout en assurant une répartition territoriale équilibrée et diversifiée de l’offre de logements.
 
 <!-- p. 103 -->
-<!-- entete-page: - 103 - -->
 
 Le PLH précise notamment les objectifs d’offre nouvelle de logements. Un programme d’actions détaillé prévoit, pour chaque commune, le nombre et les types de logements à réaliser, ainsi que les moyens, notamment fonciers, à mettre en œuvre pour atteindre les objectifs et principes fixés.
 
@@ -2535,7 +2435,6 @@ Il ne convient en effet pas de considérer les objectifs du programme local de l
 Votre commission a adopté cet article sans modification.
 
 <!-- p. 104 -->
-<!-- entete-page: - 104 - -->
 
 Article 24
 
@@ -2566,7 +2465,6 @@ Sont ainsi autorisées, concernant la construction de logements :
 Une zone D, dans laquelle les constructions sont autorisées si elles font l’objet de mesures d’isolation acoustique, est également définie autour des grands aéroports.
 
 <!-- p. 105 -->
-<!-- entete-page: - 105 - -->
 
 ## II. Le dispositif du projet de loi
 
@@ -2587,7 +2485,6 @@ Il est conscient toutefois que les besoins élevés en logement et en hébergeme
 Votre commission a adopté cet article sans modification.
 
 <!-- p. 106 -->
-<!-- entete-page: - 106 - -->
 
 ## CHAPITRE II
 
@@ -2612,7 +2509,6 @@ Le IV prévoit la mise en place entre l’EPCI à fiscalité propre et les commu
 Le V dispose que l’EPCI verse à chaque commune une attribution de compensation (1°), dont le montant et les conditions de révision peuvent être fixés librement par le conseil communautaire sur la base du rapport de la commission locale d’évaluation des transferts de charges (1° bis) ou dans les conditions précisées aux 2°, 4 ° et 5° de ce V.
 
 <!-- p. 107 -->
-<!-- entete-page: - 107 - -->
 
 Le septième alinéa du 2° de ce V1 indique que l’attribution de compensation est majorée d’une fraction de la contribution d’une commune définie à l’article L. 302-8 du CCH, à condition que l’EPCI ait perçu le prélèvement et que cette somme soit affectée à la réalisation d’opérations de logements locatifs sociaux. Cette fraction est égale à la part du potentiel fiscal de la cotisation foncière des entreprises dans le potentiel fiscal de la commune.
 
@@ -2633,7 +2529,6 @@ Ce mécanisme conduit en effet certaines intercommunalités à reverser aux comm
 [^1]: 1 Cet alinéa est issu de l’article 57 de la « loi SRU », issu lui-même d’un amendement de notre ancien collègue Yves Fréville. 2 « Les aides à la pierre. L’expérience des délégations de l’État aux intercommunalités et aux départements », Cour des Comptes, rapport public thématique, mai 2011, p. 59. 3 Cf. étude d’impact annexée au présent projet de loi, p. 52.
 
 <!-- p. 108 -->
-<!-- entete-page: - 108 - -->
 
 QUELQUES EXEMPLES DE L’APPLICATION DU 7
 
@@ -2656,7 +2551,6 @@ Votre commission a adopté cet article sans modification.
 [^1]: 1 Recommandation n° 6 in : « Les aides à la pierre. L’expérience des délégations de l’État aux intercommunalités et aux départements », Ibid., p. 107.
 
 <!-- p. 109 -->
-<!-- entete-page: - 109 - -->
 
 Article 26
 
@@ -2677,7 +2571,6 @@ Le III dispose que, pour les communes faisant l’objet de l’arrêté de caren
 Le prélèvement majoré ne peut alors excéder 5 % du montant des dépenses réelles de fonctionnement de la commune, ce plafond étant porté à 7,5 % pour les communes dont le potentiel fiscal par habitant est supérieur ou égal à 150 % du potentiel fiscal médian par habitant sur l’ensemble des communes soumises au prélèvement.
 
 <!-- p. 110 -->
-<!-- entete-page: - 110 - -->
 
 ## II. La position de votre commission
 
@@ -2704,7 +2597,6 @@ Article 27
 - à partir du 1er janvier 2017 pour les communes isolées de plus de 15 000 habitants en croissance démographique.
 
 <!-- p. 111 -->
-<!-- entete-page: - 111 - -->
 
 ## I. Le dispositif du projet de loi
 
@@ -2737,7 +2629,6 @@ Article 28
 Commentaire : cet article prévoit que les programmes locaux de l’habitat (PLH) adoptés avant la promulgation de la loi pourront être adaptés jusqu’au 31 décembre 2015 selon la procédure de modification afin de prendre en compte la loi.
 
 <!-- p. 112 -->
-<!-- entete-page: - 112 - -->
 
 ## I. Le droit en vigueur
 
@@ -2766,7 +2657,6 @@ Cette disposition étant transitoire, le Gouvernement a fait le choix de ne pas 
 [^1]: 1 Le deuxième alinéa de l’article L. 302-2 du CCH dispose que l’EPCI associe à l’élaboration du PLH l’État, le cas échéant, l’EPCI ayant élaboré le schéma de cohérence territoriale (SCOT), les communes et les EPCI compétents en matière de plan local d’urbanisme directement concerné, ainsi que toute autre personne moral qu’il juge utile d’associer.
 
 <!-- p. 113 -->
-<!-- entete-page: - 113 - -->
 
 Votre rapporteur juge cette disposition pleinement justifiée. Elle correspond à l’esprit de la procédure de modification des PLH prévue par l’article L. 302-4 du CCH.
 
@@ -2787,7 +2677,6 @@ L’une des principales enquêtes menées par l’INSEE est, depuis 1955, l’en
 Le ministère de l’équipement, des transports et du logement a créé en 1993 un Observatoire national des marchés de l’immobilier (ONMI), qui regroupe l’administration centrale et des principales organisations professionnelles du secteur de l’immobilier. L’ONMI a notamment pour mission de collecter des informations statistiques sur le domaine de l’immobilier, à partir des informations partagées par les adhérents, et de servir de relais aux actions des observatoires régionaux et locaux de l’immobilier. Il publie des tableaux statistiques sur l’état du marché du logement et du tertiaire, à la vente et à la location.
 
 <!-- p. 114 -->
-<!-- entete-page: - 114 - -->
 
 Mme Cécile Duflot, ministre de l’Égalité des territoires et du logement, a également annoncé la mise en œuvre d’observatoire locaux des loyers, avec l’objectif de permettre la modération des loyers dans les cas où ils ont atteint un niveau manifestement excessif.
 
@@ -2810,7 +2699,6 @@ Il souligne que cet outil devra exploiter au mieux les données déjà existante
 Votre commission a adopté cet article sans modification.
 
 <!-- p. 115 -->
-<!-- entete-page: - 115 - -->
 
 Article 30
 
@@ -2837,7 +2725,6 @@ Votre commission a adopté cet article sans modification.
 [^1]: 1 Article 24 de la proposition de loi n° 669 (2010-2011), visant à faire du logement une priorité nationale.
 
 <!-- p. 116 -->
-<!-- entete-page: - 116 - -->
 
 Titre III
 
@@ -2860,7 +2747,6 @@ Les CDT sont conclus entre l’État, les communes et les établissements public
 Ces contrats font l’objet préalablement d’une enquête publique dont la décision d’ouverture doit intervenir pour les communes situées dans le périmètre de l’établissement public Paris-Saclay, dans un délai de dix-huit mois à compter de la publication de la loi et pour les autres communes, dans un délai de dix-huit mois à compter de l’approbation du schéma d’ensemble du réseau de transport public du Grand Paris.
 
 <!-- p. 117 -->
-<!-- entete-page: - 117 - -->
 
 ## II. Le dispositif du projet de loi
 
@@ -2891,7 +2777,6 @@ Il n’est donc plus nécessaire de maintenir la date butoir du 31 décembre 201
 Votre commission a adopté cet article sans modification.
 
 <!-- p. 118 -->
-<!-- entete-page: - 118 - -->
 
 Article 32 (Article 1er de la loi n° 2011-665 du 15 juin 2011 visant à faciliter la mise en
 
@@ -2918,7 +2803,6 @@ Cette disposition résulte d’un amendement déposé par le Président Gérard 
 L’article 32 ne modifie pas le texte issu de la commission mixte paritaire et conforte la sécurisation de tous les documents d’urbanisme – à quelque niveau d’élaboration, révision ou modification où ils se trouvent, dès lors qu’ils sont compatibles avec le projet du SDRIF de 2008 et non contraires à la loi sur le Grand Paris.
 
 <!-- p. 119 -->
-<!-- entete-page: - 119 - -->
 
 C’est sur ce socle juridique actualisé que pourront se décliner les CDT en cours d’élaboration, ce que votre commission des Affaires économiques approuve.
 
@@ -2947,7 +2831,6 @@ A l’initiative de notre collègue le Président Jacques Mézard, le Sénat ava
 [^1]: 1 Loi n° 2010-1657 du 29 décembre 2010 de finances pour 2011.
 
 <!-- p. 120 -->
-<!-- entete-page: - 120 - -->
 
 Votre rapporteur se réjouit que cette disposition figure dans le présent projet de loi.
 
@@ -2964,7 +2847,6 @@ Votre commission a adopté cet article sans modification.
 [^1]: 1 Étude d’impact annexée au présent projet de loi, p. 76.
 
 <!-- p. 121 -->
-<!-- entete-page: - 121 - -->
 
 # EXAMEN EN COMMISSION
 
@@ -2981,7 +2863,6 @@ La cession gratuite, mesure symbolique, permettra d’accélérer des opération
 Quelques modifications ont été apportées par rapport au texte du projet de loi précédent issu de la CMP. Le montant de la décote sur le foncier est désormais limité à 50 % pour les logements en prêts locatifs sociaux (PLS) et en accession sociale à la propriété. Pour les logements sociaux ayant bénéficié d’une décote, l’interdiction de vente est fixée à vingt ans, tout comme la durée des conventions APL qui fixent les conditions de location et garantissent le caractère social des logements. Tout logement construit grâce à la décote demeurera ainsi dans le parc social pendant vingt ans.
 
 <!-- p. 122 -->
-<!-- entete-page: - 122 - -->
 
 L’article 8, introduit dans le précédent projet de loi par les députés, supprimait la possibilité pour un propriétaire d’échapper à la réquisition s’il s’engageait à rénover et louer son logement. Cette disposition pouvait se révéler inconstitutionnelle. La nouvelle rédaction de l’article 8 prévoit donc le renforcement des obligations du propriétaire, de manière à éviter les allégations de travaux purement dilatoires.
 
@@ -3000,7 +2881,6 @@ L’article 12 est issu de propositions de Joël Labbé et de Marie-Noëlle Lien
 À l’initiative de Valérie Létard, l’article 14 permet de déduire du prélèvement sur les ressources fiscales des communes les dépenses liées aux fouilles archéologiques sur des terrains destinés à la construction de logements sociaux. À l’initiative de Philippe Dallier, la période pendant laquelle une commune peut déduire les dépenses de réalisation de logements sociaux est prolongée d’un an.
 
 <!-- p. 123 -->
-<!-- entete-page: - 123 - -->
 
 L’article 15 impose un plafond de 30 % de PLS et un plancher de 30 % de prêts locatifs aidés d’intégration (PLAI) pour les communes soumises à l’article 55 non couvertes par un programme local de l’habitat (PLH), dispositions issues d’amendements de Mireille Schurch et du président Jacques Mézard.
 
@@ -3015,7 +2895,6 @@ Mme Cécile Duflot, ministre de l’égalité des territoires et du logement. �
 Quelques changements sont intervenus depuis la CMP. Le Conseil d’État nous a ainsi invités à préciser le lien entre la décote et l’objet social de la construction. L’avantage financier sera donc répercuté sur le prix de revient des logements locatifs sociaux ou sur le prix de cession des logements en accession à la propriété. Un logement social ayant bénéficié de la décote devra demeurer dans le secteur locatif social pendant vingt ans. Dès lors qu’il y a une perte de recettes pour l’État, les plus-values provenant d’une cession ultérieure ou, pour une opération d’accession sociale, d’une mise en location ultérieure, sont encadrées. Pour les PLS ou l’accession sociale, la décote est limitée à 50 %, afin de privilégier la construction de logements sociaux réservés aux plus modestes.
 
 <!-- p. 124 -->
-<!-- entete-page: - 124 - -->
 
 L’Assemblée nationale avait adopté deux amendements sur les réquisitions d’immeubles appartenant à des personnes morales. Le premier accélérait la procédure en abaissant à douze mois le délai de vacance nécessaire : ce point n’a pas été modifié. Le second visait à faire obstacle aux déclarations de travaux dilatoires. Le Conseil d’État a signalé un risque d’inconstitutionnalité : si le propriétaire compte louer son logement, l’État ne peut le réquisitionner pour un but identique. La rédaction a donc été modifiée – et le dispositif actuel durci.
 
@@ -3036,7 +2915,6 @@ Mme Élisabeth Lamure. – Porter les obligations en matière de logement social
 Je regrette que n’entrent pas dans le décompte des 25 % les logements en accession sociale à la propriété qui font partie du parcours résidentiel, notamment dans les villes moyennes. Nous en avons besoin.
 
 <!-- p. 125 -->
-<!-- entete-page: - 125 - -->
 
 Autre problème, les normes imposées aux centres d’hébergement : 9 mètres carrés pour l’ancien, 12 mètres carrés dans le neuf. On traite l’hébergement comme le logement. Résultat, les organismes ne parviennent pas à répondre à la demande. Hier, à Lyon, 700 personnes n’ont pu être accueillies en foyer pour sans-abri. On annonce l’arrivée d’une vague de froid et le préfet a demandé l’ouverture des gymnases... Ce sujet mérite discussion.
 
@@ -3053,7 +2931,6 @@ M. Claude Dilain. – Nous fêtons cette année le centenaire de la loi de 1912 
 Le logement social souffre d’un manque de moyens mais aussi d’une stigmatisation implicite : on imagine tout de suite des barres et des tours pleines de voyous. Il est temps de corriger cette image : venez à Clichy-sous-
 
 <!-- p. 126 -->
-<!-- entete-page: - 126 - -->
 
 Bois, vous ne saurez distinguer les HLM du logement privé ! J’espère qu’il ne faudra pas attendre encore un siècle pour entendre dire : « le logement social, c’est bien ».
 
@@ -3070,7 +2947,6 @@ Le futur projet de loi logement traitera de l’habitat des propriétaires occup
 M. Marc Daunis. – Dans les Alpes-Maritimes, 60 % de la population est éligible à un logement social. Autant dire que le problème est crucial. Si l’on établissait la fameuse liste réclamée par Elisabeth Lamure, les Alpes-Maritimes y occuperaient un rang peu enviable. Le surcoût lié au PPRI ne me paraît pas être un argument dirimant. La difficulté, pour les communes, est plutôt de modifier ou d’amender les PPRI et les Plans de prévention des risques d’incendie de forêt (PPRIF) existants : Révision générale des politiques publiques (RGPP) oblige, les services préfectoraux s’y refusent. Il faut inciter vigoureusement les préfets à faire évoluer ces documents, en concertation avec les communes, afin de concilier obligations de sécurité et construction de logements.
 
 <!-- p. 127 -->
-<!-- entete-page: - 127 - -->
 
 M. Joël Labbé. – Le groupe écologiste ne déposera pas une nouvelle fois les amendements repoussés lors de la précédente lecture. Le texte issu de la CMP nous convient, nous voulons une application rapide de la loi, en attendant le futur texte sur le logement. Un regret toutefois : le refus de fixer la TVA à 5,5 % pour le logement social. Cela aurait constitué un coup de pouce au secteur et nous aurait donné les moyens des politiques que nous voulons mener. Mais sur cette question, c’est la commission des finances qui a la main...
 
@@ -3091,7 +2967,6 @@ J’indique à Valérie Létard que l’article 55 de la loi SRU permet au préf
 Mme Cécile Duflot, ministre. – Je veux dire à Elisabeth Lamure que je suis favorable au principe d’identification des communes de bonne volonté.
 
 <!-- p. 128 -->
-<!-- entete-page: - 128 - -->
 
 Mais il est difficile à mettre en œuvre. Les choses évoluent ; un même élu peut changer d’avis. C’est pourquoi le dispositif retenu est incitatif, mais en même temps suffisamment coercitif. Un amendement proposait de rendre le mécanisme de sanction automatique. Je m’y suis refusé : le quintuplement des pénalités ne s’applique pas lorsque la bonne foi du maire est démontrée. Je m’en étais expliquée à l’Assemblée nationale avec le maire de Neuilly-sur-Seine Jean-Christophe Fromantin, qui souhaitait voir de tels critères clarifiés. Je reste prête à débattre avec les élus de cette question. Je souligne à cet égard que la bonne foi ne dépend nullement de la couleur politique…
 
@@ -3108,7 +2983,6 @@ La spécificité des PPRI a été prise en compte par une disposition, qui exon�
 Je fais écho aux propos du sénateur Claude Dilain : 2012 est en effet l’année anniversaire de la loi Bonnevay, du nom de son auteur, sénateur centriste injustement méconnu. Ce parlementaire fut aussi l’un de ceux qui refusèrent de voter les pleins pouvoirs à Pétain. Il faut reconnaître à son texte une grande clairvoyance. Dans sa dimension territoriale d’une part, puisqu’il s’appuie largement sur les offices municipaux, principe toujours valable aujourd’hui. Par le lien qu’il fait entre logement, emploi et dignité, d’autre part, car Laurent Bonnevay considérait indispensable que la puissance publique se préoccupe de réaliser des habitations à bon marché – en l’occurrence, ces bâtiments de brique qui ceinturent Paris et qui sont aujourd’hui considérés comme des éléments patrimoniaux d’excellente qualité ! Vous le voyez : le changement est parfois bon, mais il n’en faut pas moins garder à l’esprit la filiation dans laquelle on s’inscrit. Le logement est de plus une matière qui incite à la modestie, puisque les résultats des décisions publiques ne sont visibles qu’après plusieurs années.
 
 <!-- p. 129 -->
-<!-- entete-page: - 129 - -->
 
 Valérie Létard, je ne mésestime pas le rôle des intercommunalités. Mais, dans un souci de cohérence, la responsabilité doit reposer sur celui qui a les moyens d’agir, c'est-à-dire le maire. Car si la compétence d’urbanisme est souvent transférée aux intercommunalités, ce sont les communes qui conservent la délivrance des permis de construire.
 
@@ -3133,7 +3007,6 @@ M. Jean-Claude Merceron. – Mon groupe a déposé des amendements qui avaient d
 M. Claude Bérit-Débat, rapporteur. – L’ensemble des  amendements a été examiné par la commission en juillet. Ils avaient été rejetés, ainsi qu’en séance. Avis défavorable à défaut d’un retrait.
 
 <!-- p. 130 -->
-<!-- entete-page: - 130 - -->
 
 La commission rejette les amendements n° 14, n°15, n° 16, n° 17, n° 19 et n° 5.
 
@@ -3194,7 +3067,6 @@ L’article 16 est adopté sans modification.
 Les articles 17 et 18 sont adoptés sans modification.
 
 <!-- p. 131 -->
-<!-- entete-page: - 131 - -->
 
 ## Article 19
 
@@ -3229,7 +3101,6 @@ Les articles 24, 25, 26, 27, 28, 29, 30, 31, 32 et 33 sont adoptés sans modific
 Le projet de loi est adopté sans modification.
 
 <!-- p. 133 -->
-<!-- entete-page: — — 133 -->
 
 TABLEAU  COMPARATIF
 
@@ -3265,10 +3136,8 @@ TABLEAU  COMPARATIF
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: — — 134 -->
 
 <!-- p. 135 -->
-<!-- entete-page: — — 135 -->
 
 <!-- tableau id=p135-t082 pages=135 -->
 | Texte en vigueur | + | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte de la commission |
@@ -3282,7 +3151,6 @@ TABLEAU  COMPARATIF
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: — — 136 -->
 
 <!-- tableau id=p136-t082 pages=136-145 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte de la commission |
@@ -3353,10 +3221,8 @@ TABLEAU  COMPARATIF
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: — — 145 -->
 
 <!-- p. 146 -->
-<!-- entete-page: — — 146 -->
 
 Texte en vigueur
 
@@ -3381,7 +3247,6 @@ les sociétés et les établissements publics mentionnés à l’article L. 240-
 2° À la troisième phrase, après les mots : « l’État », sont insérés les mots : « ou des sociétés et des établissements publics visés simultanément aux articles L. 240-1 du présent code et L. 3211-13-1 du code général de la propriété des personnes publiques ».
 
 <!-- p. 147 -->
-<!-- entete-page: — — 147 -->
 
 <!-- tableau id=p147-t082 pages=147-148 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte de la commission |
@@ -3414,10 +3279,8 @@ les sociétés et les établissements publics mentionnés à l’article L. 240-
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: — — 148 -->
 
 <!-- p. 149 -->
-<!-- entete-page: — — 149 -->
 
 Texte en vigueur
 
@@ -3450,7 +3313,6 @@ La décision d’aliéner est transmise au représentant de l’État dans le d�
 4°Après la deuxième phrase, sont insérées trois phrases ainsi rédigées : « En cas de désaccord entre la commune et le représentant de l’État dans le département, la décision d’aliéner ne devient exécutoire qu’après autorisation par le ministre chargé du logement. Le représentant de l’État informe la commune et l’organisme propriétaire de la transmission de la décision d’aliéner au ministre. Dans ce cas, le silence du ministre dans un
 
 <!-- p. 150 -->
-<!-- entete-page: — — 150 -->
 
 <!-- tableau id=p150-t082 pages=150-158 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte de la commission |
@@ -3529,10 +3391,8 @@ La décision d’aliéner est transmise au représentant de l’État dans le d�
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: — — 158 -->
 
 <!-- p. 159 -->
-<!-- entete-page: — — 159 -->
 
 Texte en vigueur
 
@@ -3561,7 +3421,6 @@ Le prélèvement est diminué du montant des dépenses exposées par la commune,
 3° À la première phrase du quatrième alinéa, après le mot : « viabilisation », sont insérés les mots : « , de dépollution ou de fouilles archéologiques » ;
 
 <!-- p. 160 -->
-<!-- entete-page: — — 160 -->
 
 Texte en vigueur
 
@@ -3588,7 +3447,6 @@ Si le montant de ces dépenses et moins-values de cession est supérieur au pré
 Le produit de la taxe foncière sur les propriétés bâties, de la taxe foncière sur les propriétés non bâties, de la taxe d'habitation et de la cotisation foncière des entreprises inscrit à la section de fonctionnement du budget des communes soumises au prélèvement institué au présent article est diminué du montant de ce prélèvement. Celui-ci est imputé sur les attributions mentionnées au premier alinéa de l'article L. 2332-2 du code général des collectivités territoriales.
 
 <!-- p. 161 -->
-<!-- entete-page: — — 161 -->
 
 <!-- tableau id=p161-t082 pages=161-169 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte de la commission |
@@ -3684,10 +3542,8 @@ Le produit de la taxe foncière sur les propriétés bâties, de la taxe fonciè
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: — — 169 -->
 
 <!-- p. 170 -->
-<!-- entete-page: — — 170 -->
 
 Texte en vigueur
 
@@ -3714,7 +3570,6 @@ Pendant la durée d'application d'un arrêté préfectoral pris sur le fondement
 2° La référence : « de l’article L. 321-1 » est remplacée par les références : « des articles L. 321-1 ou L. 324-1 ».
 
 <!-- p. 171 -->
-<!-- entete-page: — — 171 -->
 
 <!-- tableau id=p171-t082 pages=171-184 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte de la commission |
@@ -3826,10 +3681,8 @@ Pendant la durée d'application d'un arrêté préfectoral pris sur le fondement
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: — — 184 -->
 
 <!-- p. 185 -->
-<!-- entete-page: — — 185 -->
 
 ANNEXE AU TABLEAU  COMPARATIF
 
@@ -3856,7 +3709,6 @@ Le prélèvement sur le potentiel financier dû pour une année est égal au pro
 La contribution moyenne par logement résulte de l'application, à la moyenne des potentiels financiers par logement des cinq exercices précédents, dans des conditions fixées par arrêté du ministre chargé du logement qui portent le produit total annuel du prélèvement sur l'ensemble des organismes visés au premier alinéa à 175 millions d'euros, du barème progressif par tranche suivant :
 
 <!-- p. 186 -->
-<!-- entete-page: — — 186 -->
 
 <!-- tableau id=p186-t105 pages=186 -->
 | TRANCHES DU POTENTIEL FINANCIER par logement | TAUX de contribution |
@@ -3881,7 +3733,6 @@ Un organisme d'habitations à loyer modéré ou une société d'économie mixte 
 Dans ce cas, le potentiel financier consolidé par logement est obtenu en faisant la somme algébrique des ressources, des emplois et des logements de chaque organisme ou société.
 
 <!-- p. 187 -->
-<!-- entete-page: — — 187 -->
 
 Chaque organisme ou société est alors redevable d'un prélèvement égal au produit du nombre de ses logements au sens des deuxième et troisième alinéas de l'article L. 452-4 du présent code sur lesquels il détient un droit réel au 31 décembre de l'année précédente par la contribution moyenne par logement du groupe.
 

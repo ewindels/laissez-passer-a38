@@ -70,7 +70,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
 - CHAPITRE III LES MOYENS CONSACRÉS PAR L’ÉTAT À LA MISSION ÉCONOMIE — p. 45
@@ -103,7 +102,6 @@ La mission a contribué à hauteur de 303,8 M€ aux annulations de crédits op�
 [^1]: 1 S’y ajoutent des crédits attribués à la DGT (soutien à l’export), les crédits de fonctionnement de l’ARCEP et de l’ADLC (autorités administratives indépendantes) ainsi qu’une dotation pour le CGEIT. Le Secrétariat général dispose également de crédits, notamment pour le transport de presse et les contentieux liés au versement du FDS pendant la crise sanitaire.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ###### Des dépenses très supérieures aux crédits votés en LFI
 
@@ -172,7 +170,6 @@ S’y ajoutent des crédits s’inscrivant dans une logique de projet au sein du
 [^5]: 5 Cour des comptes, Analyse de l’exécution budgétaire 2021 de la mission Économie, avril 2023, p 41. 6 Projet de loi de finance rectificatif 2021 n°1.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ###### Mission Économie
 
@@ -299,7 +296,6 @@ Le montant des crédits de paiement voté en lois de finances initiale (LFI) pou
 Source : Cour des comptes * Fonds de concours, décrets de virements et de transferts
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ### I - La programmation initiale
 
@@ -346,7 +342,6 @@ Les transferts sortants, d’un montant modeste, concernent d’une part le tran
 [^9]: 9 Donnée au 31/12/24, source :www.conseiller-numérique.gouv.fr. 10 Arrêté du 29 décembre 2017 érigeant le commissariat aux communications électroniques de défense en service à compétence nationale
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 #### B - Une budgétisation initiale en forte baisse mais qui se maintient à un niveau élevé
 
@@ -389,7 +384,6 @@ Différents décrets de transfert ont également réduit les crédits de la miss
 [^11]: 11 Projet de loi de finances rectificative n°1 pour 2022, p 98. 12 Essentiellement décret du 26 juin 2024 portant transferts de crédits.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ### III - L’évolution de la dépense et de ses composantes
 
@@ -506,7 +500,6 @@ Il était pourtant possible de proposer une estimation du coût des aides au pai
 [^13]: 13 Rapport économique, sociale et financier annexé au PLF pour 2024, p. 65. Aucun coût prévisionnel n’est indiqué concernant le Guichet d'aide au paiement des factures d'électricité pour les entreprises pour 2024. 14 Décret n° 2023-189 du 20 mars 2023 modifiant le décret n° 2022-967 du 1er juillet 2022 instituant une aide visant à compenser la hausse des coûts d'approvisionnement de gaz naturel et d'électricité des entreprises particulièrement affectées par les conséquences économiques et financières de la guerre en Ukraine
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 2022 et pouvait anticiper la présence en 2024 de dépenses liées aux consommations énergétiques de 2023.
 
@@ -563,7 +556,6 @@ La compensation de la mission d’aménagement du territoire de La Poste, qui lu
 [^22]: 22 Arrêté du 23 décembre 2024 fixant le prix du quota carbone utilisé dans le calcul de l'aide accordée au titre de 2024. 23 Concernant l’accessibilité bancaire, la trajectoire est établie par l’arrêté du 9 août 2021 fixant la rémunération complémentaire de La Banque Postale au titre des obligations qui lui incombent en matière de distribution et de fonctionnement du livret A. Concernant le transport postal de presse, la trajectoire résulte du protocole tripartite État / La Poste / presse signé en février 2022. Cf. Cour de comptes, Exécution budgétaire de la mission Économie en 2021, p 29 et 30. 24 Versement de 10 M€ à partir de 94,5 % des lettres vertes effectivement acheminées en J+3, 20 M€ à partir de 95,5%, prévu dans le cadre du contrat d’entreprise 2023-2027 conclu entre l’État et La Poste.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Services », repose pour sa part sur une dépense fiscale (abattements d’impôts locaux dûs par l’entreprise) et sur une dépense budgétaire (programme 134). Les ressources totales allouées dans ce cadre à La Poste sont plafonnées à 177 M€ par an pour 2023-202525.
 
@@ -602,7 +594,6 @@ Les plafonds d’emplois de la mission sont respectés. La quotité d’emplois 
 [^28]: 28 Hors cabinets du MEFSIN dont la prise en charge des ingénieurs est portée le cas échéant par le P218 - Conduite et pilotage des politiques économiques et financières.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ###### Graphique n° 8 : évolution des emplois et des effectifs de la mission Économie entre 2018 et 2024
 
@@ -703,7 +694,6 @@ Les subventions pour charge de service public (Agence nationale des fréquences,
 [^29]: 29 Convention du 20 décembre 2022 conclue entre l’État, Bpifrance SA et Bpifrance Assurance Export.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 <!-- tableau id=p028-t152 pages=28 -->
 - **Titre** : Tableau n° 3 :  subventions pour charge de service public et rémunérations versées aux opérateurs de la mission Economie de 2019 à 2024 (CP, M€)
@@ -775,7 +765,6 @@ Enfin, le maintien du programme 36734 alimenté par les reports de 2024 fait pes
 [^31]: 31 Amendements n° II-820 et n° II-2187. 32 Mesure prévoyant la diminution des indemnités journalières et l’ajout de deux jours de carence concernant la prise en charge des arrêts de travail des agents publics. 33 Amendement n° II-7 du 5 février 2025. 34 Programme 367 - Financement des opérations patrimoniales envisagées en 2025 sur le compte d’affectation spéciale « Participations financières de l’État ». 35 Régime d’aide SA.104957 — Aide sous forme de compensation à la société Air France, notifié le 16 février 2023 à la Commission européenne.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 #### B - Des dépenses supplémentaires de 1,5 Md€ concernant la décarbonation de l’industrie pour les années à venir
 
@@ -806,7 +795,6 @@ Si la documentation de pistes d’économies a ainsi progressé, aucune mesure d
 [^43]: 43 Mesure n° 520110 : Exonération partielle, sous certaines conditions, de droits de mutation à titre gratuit lors de la transmission d'entreprises exploitées sous la forme individuelle ou détenues sous forme sociale. 44 Mesure n° 320135 : Crédit d’impôt pour les entreprises de création de jeux-vidéo. 45 Mesure n° 190208 : Exonération des plus-values professionnelles en cas de cession à titre onéreux d’une entreprise individuelle ou d’une activité par une société de personnes ou en cas de cessation d’un office d’avoué dans le cadre du départ à la retraite du cédant ou de l’associé de la société cédante. 46 Mesure n° 210326 : Taxation au taux de 10 % des revenus issus de certains actifs de propriété industrielle. 47 Mesures 110228 : réduction d’impôt au titre de la souscription de parts de fonds d’investissement de proximité (FIP), et 110245 concernant la Corse. 48 Mesures n° 820201, 820202, 820203, 820206. 49 Inspection générale des finances, Revue de dépense, rapport précité, annexe III p 32. 50 Idem, annexe II, p 1-20.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ###### ___________________________ RECOMMANDATION ___________________________
 
@@ -842,7 +830,6 @@ Au sein du programme 134, le soutien de l’État aux entreprises grandes consom
 Les périmètres des entreprises concernées par ces aides se recoupent partiellement. L’administration indique qu’elle n’est cependant pas en mesure d’identifier directement les entreprises aidées par les tarifs réduits d’accise sur l’électricité, car les consommations éligibles à cette aide lui sont déclarées par les fournisseurs d’énergie. Le coût cumulé de ces dispositifs a atteint 3,3 Md€ en 2023 et 2024.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Les tarifs réduits d’accise permettent une réduction importante du coût de l’électricité pour les entreprises électro-intensives. Les effets de ces dépenses fiscales sont évalués dans les projets de performance du programme 134 à travers une comparaison entre le prix moyen de l’électricité payé par les entreprises les plus consommatrices en France et le prix moyen en Allemagne et en Norvège par des entreprises ayant une consommation comparable. En 2023, ce prix était inférieur de 51% en France au prix payé en Allemagne51 (mais de 58 % supérieur au prix moyen payé en Norvège).
 
@@ -879,7 +866,6 @@ La création de cette aide, provisoire mais susceptible d’être prolongée, ne
 [^53]: 53 Inspection générale des finances, Revue de dépenses : les aides aux entreprises, fiche n°15, septembre 2024, p. 4. Disponible en ligne 54 Idem, p. 5. 55 Décret n° 2024-761 du 8 juillet 2024 instituant une aide aux entreprises du secteur du bâtiment et des travaux publics utilisant du gazole non routier.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Par ailleurs, deux dépenses fiscales57, rattachées au programme 134, avaient été créées en 2029 pour inciter ces entreprises à recourir à des carburants alternatifs au gazole.
 
@@ -918,7 +904,6 @@ L’Insee est par ailleurs un partenaire majeur du projet de guichet unique éle
 [^60]: 60 Loyers, nettoyage/gardiennage, mobilier, entretien immobilier, fluides, impôts/taxes/charges locatives. 61 Article 30 du décret n° 2003-485 du 5 juin 2003 relatif au recensement de la population. 62 Voir l’audit flash Le guichet unique électronique des formalités des entreprises, un projet à sécuriser. Cour des comptes, audit flash, décembre 2023.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ### III - Programme n° 305 – Stratégies économiques
 
@@ -968,7 +953,6 @@ La Banque Postale est soumise à des obligations spécifiques en matière de dis
 [^66]: 66 Lettre du ministre de l’économie, des finances et de la souveraineté industrielle et numérique et du ministre délégué aux comptes publics au gouverneur de la Banque de France, 6 décembre 2023.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 La Banque Postale perçoit une rémunération dont les montants annuels sont établis pour la période 2021-2026, par un arrêté du 9 août 202167. Fixé à 338 M€ en 2021, ce montant décroît d’environ 5 % par an afin d’inciter à la réalisation de gains d’efficience68. En 2024, il s’est établi à 287 M€. Le coût pour la banque demeure structurellement supérieur à la compensation (71 M€ de coût net après compensation en 2022).
 
@@ -1007,7 +991,6 @@ Le programme porte en effet des dépenses de cofinancement de projets contractua
 [^69]: 69 Les chiffres de ce paragraphe sont repris de l’avenant n° 1 du 9 janvier 2023 à la convention à la convention du 10 décembre 2021 entre l’État et la CDC relative à la gestion des fonds du plan « France très haut débit ». 70 Total des consommations d’AE au 31/12/24.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Le PAP 2025 indique un montant d’AE non couvertes par des CP au 31/12/24 de 750,3 M€, dont 345,7 M€ au-delà de 2027, alors que les projets sont censés toucher à leur fin. De plus, il prévoit 47,7 M€ d’AE nouvelles (finalement 77,5 M€ votés en LFI) pour lesquels les CP sont demandés au-delà de 2027, alors même que 27,9 M€ inscrits en AE=CP au titre de l’action 3 ont visiblement vocation à être décaissés en 2025.
 
@@ -1055,7 +1038,6 @@ Un nouveau report massif de crédit a été opéré de 2024 vers 2025 (1,8 Md€
 [^71]: 71 PAP 2022 de la Mission Économie, p. 152. 72 En 2022, le programme 367 avait été financé par des reports de crédit de 2 Md€, l’ouverture de 0,7 Md€ en LFI et de 12,7 Md€ en LFR, en vue de l’offre publique d’achat de l’État concernant EDF. Sur ce total de 15,4 Md€, 11,4 Md€ ont été versés au CAS PFE en 2023. 73 Cour des comptes, Analyse de l’exécution budgétaire de la mission Économie en 2023, avril 2024.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 <!-- tableau id=p044-t069 pages=44 -->
 |  |
@@ -1082,7 +1064,6 @@ Les données de la DLF estiment pour leur part à 8,7 Md€ le coût des dépens
 [^74]: 74 Détail des retraitements présenté en annexe. 75 Mesures n°120124 (219 M€) et n°150708 (144 M€).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 ###### Graphique n° 11 : évolution des dépenses fiscales de la mission Economie par politique publique depuis 2013
 
@@ -1153,7 +1134,6 @@ Dans certains cas, l’administration ne propose pas d’estimations au PLF, pou
 [^77]: 77 Ces taux s’établissent selon à la Cour à 81 % pour les dépenses 2024 (51 mesures chiffrées sur 63 au total) et 75 % pour 2025 (49/66).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Dans les documents budgétaires, la DLF intègre au total du coût des dépenses fiscales le dernier montant connu de certaines mesures non chiffrées, mais elle n’affiche pas la reconduction de ces montants dans la présentation détaillée des mesures. Cette démarche limite la cohérence de l’information présentée :  dans le Voies et Moyens et dans le PAP Économie au PLF 2024, le coût total des mesures du programme 134 est indiqué à 6,8 Md€, mais la somme des mesures présentées individuellement est de seulement 4,4 Md€, soit un écart de 2,4 Mds€ proche du coût des principales mesures non chiffrées en 2024.
 
@@ -1209,7 +1189,6 @@ Pour faire face à ses missions pendant les JOP de Paris (garantir la disponibil
 [^79]: 79 Article 42 de la loi n° 2009-967 du 3 août 2009 de programmation relative à la mise en œuvre du Grenelle de l’environnement. 80 Décret n° 2013-1162 relatif au dispositif de surveillance et de mesure des ondes électromagnétiques. 81 En 2023, l’ANFr avait perçu une subvention pour charge de service public majorée de 0,35 M€ ; une subvention d’investissement de 3,5 M€ et la possibilité d’augmenter son plafond d’emplois de 10 ETPT supplémentaires. Le programme d’investissement 2021-2024 totalise 14,5 M€.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 #### B - Atout France
 
@@ -1268,7 +1247,6 @@ L’opérateur n’étant destinataire d’aucune subvention budgétaire, ses re
 [^83]: 83 Loi n° 2019-486 du 22 mai 2019 relative à la croissance et à la transformation des entreprises. 84 Arbitrage du Premier ministre du 22 novembre 2024. 85 Ces redevances sont versées par les entreprises à l’occasion de l’accomplissement de ses missions statutaires, telles que le dépôt de marque ou l’enregistrement de brevets, le reste provenant de prestations de services.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ### III - La fiscalité affectée à certains organismes
 
@@ -1316,7 +1294,6 @@ La revue de dépenses consacrée aux aides aux entreprises98, publiée en 2024, 
 [^90]: 90 4,1 M€ versés à l’institut français du textile habillement et 0,4 M€ au centre technique de la teinture et du nettoyage. 91 Il s’agit de l’institut technologique Forêt Cellulose Bois-construction Ameublement (FCBA). 92 Article 9 de la loi du 23 juillet 2010, modifié par l’article 41 de la loi de finances rectificative du 29 décembre 2010. 93 Le premier plafonnement, en 2013, s’élevait à 1,3 Md€. Il a été progressivement abaissé pour atteindre son niveau actuel. 94 Prélèvement effectif en décembre 2024. 95 Données 2023. 96 Un taux unique de 1,12 % s'applique depuis 2024 sur tout le territoire. 97 Cour des comptes, Les chambres de commerce et d’industrie et les chambres de métier et de l’artisanat : des réseaux en mutation, un avenir à mieux définir, rapport public annuel 2021. 98 Revue de dépenses : les aides aux entreprises, Inspection générale des finances, mars 2024.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ###### ___________________________ RECOMMANDATION ___________________________
 
@@ -1329,7 +1306,6 @@ La Cour formule la recommandation suivante :
 ## Annexes
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 <!-- tableau id=p056-t161 pages=56 -->
 - **Titre** : Annexe n° 1 :  suivi des recommandations formulées au titre de l’exécution budgétaire 2023

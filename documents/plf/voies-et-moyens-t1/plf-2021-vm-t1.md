@@ -27,7 +27,6 @@ errata:
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # ANNEXE AU PROJET DE LOI DE FINANCES POUR 2021
 
@@ -84,7 +83,6 @@ errata:
 # Introduction
 
 <!-- p. 6 -->
-<!-- entete-page: 6 Introduction Voies et Moyens I PLF 2021 -->
 
 #### LA POURSUITE DE L‘AMÉLIORATION DE LA PRÉSENTATION
 
@@ -105,7 +103,6 @@ Enfin, une nouvelle ligne (1431) a été créée afin de comptabiliser les recet
 # Évaluation des recettes du budget général
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Évaluation des recettes du budget général Voies et Moyens I PRÉVISION DES RECETTES FISCALES ET NON FISCALES PLF 2021 -->
 
 ## PRÉVISION DES RECETTES FISCALES ET NON FISCALES
 
@@ -147,7 +144,6 @@ Pour chacune des recettes, le document comprend trois éléments : le retour su
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2021 PRÉVISION DES RECETTES FISCALES ET NON FISCALES Évaluation des recettes du budget général Voies et Moyens I 9 -->
 
 L’élasticité des recettes fiscales de l’État, qui correspond à leur évolution à législation constante rapportée à la croissance nominale du PIB, est de 1,4 pour 2020 et 1,5 en 2021. Les recettes fiscales nettes présenteraient donc spontanément une décroissance plus marquée que celle du PIB en 2020, et un rebond plus marqué en 2021, en raison surtout dans les deux cas de la sur-réaction à l’activité de l’impôt sur les sociétés.
 
@@ -188,7 +184,6 @@ Les recettes fiscales pour 2020 ont été révisées à la hausse de 19,6 Md€
 - les recettes de TICPE nette seraient moindres de - 2,9 Md€ en 2020 par rapport à la LFR III ;
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Évaluation des recettes du budget général Voies et Moyens I PRÉVISION DES RECETTES FISCALES ET NON FISCALES PLF 2021 -->
 
 - les autres recettes fiscales resteraient stables par rapport à la LFR III, à 25,1 Md€. Avec toutefois, certaines impositions en plus-value :
 
@@ -219,7 +214,6 @@ Les recettes fiscales nettes pour 2021 s’établiraient à 271,2 Md€, en haus
 En 2021, les recettes non fiscales s’établiraient à 24,9 Md€, soit une hausse de +8,7 Md€ par rapport à 2020, dont 10 Md€ au titre de la première partie du financement du plan de relance par l'Union européenne. Le financement par l’Union européenne du plan de relance fait l’objet d’une première estimation pour un total estimé à 10 Md€. Les recettes non fiscales augmentent également du fait de la perception des recettes perçues au titre du dispositif des « Prêts garantis par l’État » qui s’élèveraient à 2,4 Md€. Cette augmentation est atténuée par un contrecoup en matière d’amendes de la concurrence et de produits des autres amendes et condamnations pécuniaires compte tenu des importants rendements enregistrées en 2020 (- 4,3 Md€). Les dividendes augmenteraient faiblement (0,2 Md€), du fait notamment de la baisse du dividende de la Banque de France et de la Caisse des dépôts et consignations (-1,1 Md€) compensée par la hausse du dividende des entreprises (-1,5 Md€).
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2021 PRÉVISION DES RECETTES FISCALES ET NON FISCALES Évaluation des recettes du budget général Voies et Moyens I 11 -->
 
 ##### Évolution spontanée des recettes
 
@@ -248,7 +242,6 @@ En 2021, ces mesures concernent notamment :
 - la rebudgétisation des primes ou cotisations additionnelles relatives à la garantie contre le risque de catastrophes naturelles affectées au fonds Barnier (+ 0,1 Md€ sur la ligne 1799).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Évaluation des recettes du budget général Voies et Moyens I MESURES DE PÉRIMÈTRE ET DE TRANSFERT PLF 2021 -->
 
 ## TABLEAU RÉCAPITULATIF DES MESURES DE PÉRIMÈTRE ET DE TRANSFERT
 
@@ -288,7 +281,6 @@ En 2021, ces mesures concernent notamment :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2021 MESURES NOUVELLES AU PRÉSENT PLF Évaluation des recettes du budget général Voies et Moyens I 13 -->
 
 ## TABLEAU RÉCAPITULATIF DES MESURES NOUVELLES AU PRÉSENT PLF
 
@@ -342,7 +334,6 @@ En 2021, ces mesures concernent notamment :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Évaluation des recettes du budget général Voies et Moyens I ÉVOLUTION DES RECETTES DU BUDGET GÉNÉRAL PLF 2021 -->
 
 ## ÉVOLUTION DES RECETTES DU BUDGET GÉNÉRAL
 
@@ -430,7 +421,6 @@ La ligne B6 correspond au programme 201.
 # Recettes fiscales
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Recettes fiscales Voies et Moyens I IMPÔT NET SUR LE REVENU PLF 2021 -->
 
 ## IMPÔT NET SUR LE REVENU
 
@@ -480,7 +470,6 @@ L’assiette imposable est considérée au niveau du foyer fiscal et résulte de
 - bénéfices agricoles.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2021 IMPÔT NET SUR LE REVENU Recettes fiscales Voies et Moyens I 17 -->
 
 <!-- tableau id=p017-t167 pages=17 -->
 - **Titre** : Le barème proposé dans le cadre du présent PLF est le suivant (par rapport à 2020, les seuils des tranches sont revalorisés avec l’inflation) :
@@ -527,7 +516,6 @@ De ces recettes brutes sont retranchés les remboursements et dégrèvements (R&
 Pour ce qui concerne les remboursements et dégrèvements, trois sous-actions  du programme 200 "Remboursements et dégrèvements des impôts d’État" ont été créées au 1er janvier 2019.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Recettes fiscales Voies et Moyens I IMPÔT NET SUR LE REVENU PLF 2021 -->
 
 ##### La sous-action 200-11-05
 
@@ -566,7 +554,6 @@ La prévision du montant des émissions effectuées en N au titre des revenus de
 Aux émissions ainsi calculées s’ajoute la prévision de celles effectuées en N au titre de revenus antérieurs à N-1 (notamment liée au contrôle fiscal), afin d’obtenir le total des émissions effectuées sur l’exercice courant.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2021 IMPÔT NET SUR LE REVENU Recettes fiscales Voies et Moyens I 19 -->
 
 ###### 2.3. Taux de recouvrement
 
@@ -589,7 +576,6 @@ Dans le cadre du présent projet de loi de finances, les recettes d’impôt sur
 Par rapport à 2019, le rendement de l’impôt sur le revenu serait en hausse de +0,9 Md€ en 2020 malgré la crise économique et la réforme du barème de l’impôt sur le revenu. D’abord, l’impact de cette réforme qui diminue le montant net de l’impôt de 5 Md€ est masqué par le décalage budgétaire du même montant correspondant à l’encaissement en janvier 2020 de la majorité du PAS prélevée sur les rémunérations du mois de décembre 2019. Par ailleurs, les recettes de PAS sont quasi-stables en raison des dispositifs de soutien public aux salaires et de la contemporanéisation seulement partielle de l’impôt sur le revenu permise par le PAS. En effet, les taux de prélèvement de PAS et le montant des acomptes dus par les indépendants sont calculés à partir des revenus 2018 et 2019. Enfin, la hausse des recettes en 2020 s’explique principalement par le paiement pour la première fois à l’été 2020 par les contribuables du solde d’impôt qui est égal à l’impôt 2020 sur revenu 2019 auquel est soustrait le PAS déjà payé en 2019.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Recettes fiscales Voies et Moyens I IMPÔT NET SUR LE REVENU PLF 2021 -->
 
 #### ÉVALUATION PROPOSÉE POUR 2021
 
@@ -704,10 +690,8 @@ L’évolution spontanée de l’impôt est évaluée à +2,3 % (après -0,5 %
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Recettes fiscales Voies et Moyens I IMPÔT NET SUR LE REVENU PLF 2021 -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2021 AUTRES IMPÔTS DIRECTS PERÇUS PAR VOIE D'ÉMISSION DE RÔLES Recettes fiscales Voies et Moyens I 23 -->
 
 ## AUTRES IMPÔTS DIRECTS PERÇUS PAR VOIE D'ÉMISSION DE RÔLES
 
@@ -755,7 +739,6 @@ La prévision s’établit à 2 944 M€ en 2021, soit une baisse de – 301 M�
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Recettes fiscales Voies et Moyens I IMPÔT NET SUR LES SOCIÉTÉS PLF 2021 -->
 
 ## IMPÔT NET SUR LES SOCIÉTÉS
 
@@ -794,7 +777,6 @@ Une trajectoire de baisse du taux normal d’IS applicable à l’ensemble des r
 L’impôt sur les sociétés est versé par les sociétés selon un système d’acomptes et de solde. L’impôt dû au titre de l’année N (s’appuyant donc sur le bénéfice imposable de l’année N) est liquidé au cours de l’année N+1. Au cours de l’année N, les sociétés versent quatre acomptes en mars, juin, septembre et décembre. Le montant des acomptes est déterminé d’après le bénéfice fiscal du dernier exercice clos.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2021 IMPÔT NET SUR LES SOCIÉTÉS Recettes fiscales Voies et Moyens I 25 -->
 
 La liquidation de l’impôt est faite par la société le 15 mai de l’année N+1 (pour les sociétés clôturant leur exercice au 31 décembre) sans démarche préalable. Le solde éventuel est calculé après déduction des acomptes payés en N et après imputation de créances du report en arrière des déficits et autres réductions ou crédits d’impôt.
 
@@ -828,7 +810,6 @@ Sont par ailleurs restitués aux entreprises les montants suivants :
 - les montants liés à la mécanique de l’impôt lorsque l’impôt dû au titre de 2020 est inférieur aux acomptes versés en 2020. Pour les sociétés clôturant leur exercice au 31 décembre, cette restitution a lieu dans les deux mois environ suivant la date de liquidation (15 mai) ;
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Recettes fiscales Voies et Moyens I IMPÔT NET SUR LES SOCIÉTÉS PLF 2021 -->
 
 - des remboursements et dégrèvements liés à des politiques publiques, notamment composés du crédit d’impôt recherche (CIR) et, à compter de 2014, de remboursements effectués au titre du crédit d’impôt en faveur de la compétitivité et de l’emploi (CICE) ;
 
@@ -863,7 +844,6 @@ Le bénéfice fiscal s’est établi à +17,0 % en 2019 (contre +13,7 % dans l
 Les recettes d’impôt sur les sociétés ont été en 2019 supérieures de +  2,0 Md€ à la prévision de la LFI, du fait de la révision de la hausse du bénéfice fiscal (+17,0 % contre +13,7 % au moment du PLF 2020), mais aussi de plus-values relatives à des contentieux individuels, et du report en cours d’année de la baisse du taux de l’impôt pour les grandes entreprises institué par la loi n° 2019-759 portant création d'une taxe sur les services numériques et modification de la trajectoire de baisse de l'impôt sur les sociétés. Par rapport à la loi de finances rectificative, la plus-value s’élève à + 1,7 Md€ en raison principalement du report à 2020 d’une dépense de contentieux prévue en 2019 au stade de la LFR.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2021 IMPÔT NET SUR LES SOCIÉTÉS Recettes fiscales Voies et Moyens I 27 -->
 
 #### RÉVISION DES ESTIMATIONS DE LA LOI DE FINANCES INITIALE POUR 2020
 
@@ -975,10 +955,8 @@ En 2021, les recettes d’impôt sur les sociétés augmenteraient de 7,9 Md€ 
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Recettes fiscales Voies et Moyens I IMPÔT NET SUR LES SOCIÉTÉS PLF 2021 -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2021 CONTRIBUTION SOCIALE NETTE SUR LES BÉNÉFICES DES SOCIÉTÉS Recettes fiscales Voies et Moyens I 31 -->
 
 ## CONTRIBUTION SOCIALE NETTE SUR LES BÉNÉFICES DES SOCIÉTÉS
 
@@ -1019,7 +997,6 @@ La prévision s’établit à 1 360 M€ en 2021, en baisse par rapport à la pr
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Recettes fiscales Voies et Moyens I CONTRIBUTION DE LA CAISSE DES DÉPÔTS ET CONSIGNATIONS REPRÉSENTATIVE DE L'IMPÔT SUR LES SOCIÉTÉS PLF 2021 -->
 
 ## CONTRIBUTION DE LA CAISSE DES DÉPÔTS ET CONSIGNATIONS REPRÉSENTATIVE DE L'IMPÔT SUR LES SOCIÉTÉS
 
@@ -1055,7 +1032,6 @@ La loi de finances initiale pour 2020 prévoyait un montant de 449 M€. En LFR 
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2021 AUTRES IMPÔTS DIRECTS ET TAXES ASSIMILÉES Recettes fiscales Voies et Moyens I 33 -->
 
 ## AUTRES IMPÔTS DIRECTS ET TAXES ASSIMILÉES
 
@@ -1110,7 +1086,6 @@ La loi de finances initiale pour 2020 prévoyait un montant de 449 M€. En LFR 
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Recettes fiscales Voies et Moyens I AUTRES IMPÔTS DIRECTS ET TAXES ASSIMILÉES PLF 2021 -->
 
 ### Retenues à la source sur certains bénéfices non commerciaux et de l'impôt sur le revenu (ligne 1401)
 
@@ -1155,7 +1130,6 @@ La prévision s’établit à 3 500 M€ en 2020, en moins-value de 710 M€ pa
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2021 AUTRES IMPÔTS DIRECTS ET TAXES ASSIMILÉES Recettes fiscales Voies et Moyens I 35 -->
 
 ### Précompte dû par les sociétés au titre de certains bénéfices distribués (loi n°65-566 du 12 juillet 1965 art 3) (ligne 1404)
 
@@ -1192,7 +1166,6 @@ Les recettes seraient nulles en 2021.
 Les recettes se sont élevées à 2 105 M€ en 2019, contre une prévision à 1 978 M€ dans la LFR. L’exécution se décompose en 1558 M€ de recettes directes d’IFI, 76 M€ de recettes issues du service de traitement des déclarations rectificatives (STDR) et 471 M€ d’autres recettes (principalement des recettes d’impôt de la solidarité sur la fortune sur titres antérieurs et des recettes issues du contrôle fiscal). L’écart à la prévision s’explique tant par des plus-values sur les recettes d’IFI et les autres recettes.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Recettes fiscales Voies et Moyens I AUTRES IMPÔTS DIRECTS ET TAXES ASSIMILÉES PLF 2021 -->
 
 #### LA RÉVISION DES ESTIMATIONS DE LA LOI DE FINANCES INITIALE POUR 2020
 
@@ -1231,7 +1204,6 @@ La prévision s‘établit à 177 M€, en hausse de 12 M€ par rapport à la p
 Évolution spontanée 12 000
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2021 AUTRES IMPÔTS DIRECTS ET TAXES ASSIMILÉES Recettes fiscales Voies et Moyens I 37 -->
 
 ### Cotisation minimale de taxe professionnelle (ligne 1410)
 
@@ -1274,7 +1246,6 @@ La prévision s’établit à 17 M€ en 2021, soit le même niveau que la prév
 Les recettes se sont élevées à 34 M€ en 2019, contre une prévision à 29 M€ dans la LFR.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Recettes fiscales Voies et Moyens I AUTRES IMPÔTS DIRECTS ET TAXES ASSIMILÉES PLF 2021 -->
 
 #### LA RÉVISION DES ESTIMATIONS DE LA LOI DE FINANCES INITIALE POUR 2020
 
@@ -1319,7 +1290,6 @@ La prévision s’établit à 90 M€ en 2020, en baisse de 25 M€ par rapport 
 La taxe sur les surfaces commerciales (TASCOM) a été transférée aux collectivités territoriales en 2011, dans le cadre de la réforme de la taxe professionnelle. L’État perçoit donc des reliquats de TASCOM au titre de l’exercice 2010. Toutefois, depuis 2015, l’État perçoit également le produit de majoration de 50 % de la taxe sur les surfaces commerciales pour les établissements dont la surface de vente excède 2 500 m². Cette majoration due au titre d’une année est payée en deux fois sous forme d’un premier acompte versé l’année précédant l’imposition et régularisée l’année d’imposition.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2021 AUTRES IMPÔTS DIRECTS ET TAXES ASSIMILÉES Recettes fiscales Voies et Moyens I 39 -->
 
 #### RETOUR SUR 2019
 
@@ -1363,7 +1333,6 @@ Les prélèvements de solidarité, affectés à l’État depuis le 1er janvier 
 Les recettes se sont élevées à 10 644 M€ en 2019, contre une prévision à 10 442 M€ dans la LFR et à 10 044 M€ en LFI. Ces recettes se décomposent en 4,9 Md€ de revenus du patrimoine (dont 2,1 Md€ de prélèvements sur rôle et 2,8 Md€ d’acomptes) et 5,7 Md€ de revenus de placement. Cette plus-value de + 0,2 Md€ par rapport à la LFR s’explique par le dynamisme des revenus du patrimoine en 2019.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Recettes fiscales Voies et Moyens I AUTRES IMPÔTS DIRECTS ET TAXES ASSIMILÉES PLF 2021 -->
 
 #### LA RÉVISION DES ESTIMATIONS DE LA LOI DE FINANCES INITIALE POUR 2020
 
@@ -1405,7 +1374,6 @@ La prévision s’établit à 405 M€ en 2020, en hausse de 21 M€ par rapport
 La prévision s’établit à 358 M€ en 2021, en baisse de 47 M€ par rapport à la prévision pour 2020. Cette baisse est cohérente avec une augmentation de l’assiette de 5 % seulement, soit un niveau moindre que celui qui avait été anticipé avant la crise économique (+15 %).
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2021 AUTRES IMPÔTS DIRECTS ET TAXES ASSIMILÉES Recettes fiscales Voies et Moyens I 41 -->
 
 (en milliers d'euros)
 
@@ -1455,7 +1423,6 @@ Les recettes se sont élevées à 798 M€ en 2019, contre une prévision à 891
 - 1 M€ au titre de la contribution additionnelle à l’IS sur les montants de dividendes distribués.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Recettes fiscales Voies et Moyens I AUTRES IMPÔTS DIRECTS ET TAXES ASSIMILÉES PLF 2021 -->
 
 #### LA RÉVISION DES ESTIMATIONS DE LA LOI DE FINANCES INITIALE POUR 2020
 
@@ -1503,7 +1470,6 @@ La prévision s’établit à 1 129 M€ en 2021, en hausse de 424 M€ par rapp
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2021 TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES Recettes fiscales Voies et Moyens I 43 -->
 
 ## TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES
 
@@ -1548,7 +1514,6 @@ Dans le cadre du présent projet de loi de finances, la TICPE revenant au budget
 C’est sur la TICPE totale (avant transferts aux collectivités territoriales) que s’effectue la prévision de TICPE. Cette prévision s’appuie principalement, à tarifs donnés, sur des effets volume purs et des effets de structure :
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Recettes fiscales Voies et Moyens I TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES PLF 2021 -->
 
 - la prévision d’évolution du volume de la consommation de carburants s’appuie sur plusieurs indicateurs économiques comme l’évolution de l’activité et des prix des produits pétroliers ;
 
@@ -1581,7 +1546,6 @@ La prévision de TICPE brute globale s’établit à 29,2 Md€ en 2020, en bais
 La prévision de TICPE nette revenant à l’État s’établit à 7,8 Md€ en 2020, contre une prévision de 10,6 Md€ dans le cadre de la LFR III.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2021 TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES Recettes fiscales Voies et Moyens I 45 -->
 
 #### L’EVALUATION PROPOSEE POUR 2021
 
@@ -1645,10 +1609,8 @@ La prévision de TICPE nette revenant à l’État s’établit à 18,3 Md€. A
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Recettes fiscales Voies et Moyens I TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES PLF 2021 -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2021 TAXE SUR LA VALEUR AJOUTÉE Recettes fiscales Voies et Moyens I 47 -->
 
 ## TAXE SUR LA VALEUR AJOUTÉE
 
@@ -1693,7 +1655,6 @@ Des taux proportionnels s’appliquent à différentes catégories de produits :
 Chaque mois, l’entreprise calcule la TVA encaissée sur les ventes du mois précédent écoulé. Elle impute sur ce montant la TVA acquittée au cours du processus de production, lors de consommations intermédiaires ou d’investissements réalisés, à hauteur notamment d’un éventuel prorata de non- déductibilité (PND). Peuvent également être imputés les crédits de TVA antérieurs n’ayant pas encore fait l’objet de demandes de remboursement. Dans le cas où le solde est créditeur, l’entreprise dispose d’un nouveau crédit de TVA qui, s’il n’est pas imputé par la suite, peut, en règle générale, donner lieu à remboursement.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Recettes fiscales Voies et Moyens I TAXE SUR LA VALEUR AJOUTÉE PLF 2021 -->
 
 ###### 1.4. Composition des recettes de taxe sur la valeur ajoutée
 
@@ -1720,7 +1681,6 @@ Un écart entre comptabilité nationale et comptabilité budgétaire peut ainsi 
 La taxe sur la valeur ajoutée s’établit en 2019 à 129,0 Md€, en légère moins-value de - 0,2 Md€ par rapport à la LFI 2019 et à la LFR. Le surcroît de recettes brutes de TVA (+3,5 Md€) par rapport à la prévision initiale est compensé intégralement par des remboursements et dégrèvements plus importants que prévu (-3,7 Md€).
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2021 TAXE SUR LA VALEUR AJOUTÉE Recettes fiscales Voies et Moyens I 49 -->
 
 L’évolution spontanée de la TVA s’est établie à + 3,9 %, supérieure de 0,7 point à la croissance des emplois taxables (+3,2 %).
 
@@ -1765,10 +1725,8 @@ La prévision de TVA s’établit à 89,0 Md€, en baisse de 22,4 Md€ par ra
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Recettes fiscales Voies et Moyens I TAXE SUR LA VALEUR AJOUTÉE PLF 2021 -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2021 ENREGISTREMENT TIMBRE AUTRES CONTRIBUTIONS ET TAXES INDIRECTES Recettes fiscales Voies et Moyens I 51 -->
 
 ## ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES
 
@@ -1858,7 +1816,6 @@ La prévision de TVA s’établit à 89,0 Md€, en baisse de 22,4 Md€ par ra
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Recettes fiscales Voies et Moyens I ENREGISTREMENT TIMBRE AUTRES CONTRIBUTIONS ET TAXES INDIRECTES PLF 2021 -->
 
 ### Droits de mutations à titre onéreux (lignes 1701 - 1704)
 
@@ -1877,7 +1834,6 @@ Les recettes se sont élevées à 783 M€ en 2019, contre une prévision à 727
 - 17 M€ de mutations à titre onéreux d’immeubles et droits immobiliers.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2021 ENREGISTREMENT TIMBRE AUTRES CONTRIBUTIONS ET TAXES INDIRECTES Recettes fiscales Voies et Moyens I 53 -->
 
 #### LA RÉVISION DES ESTIMATIONS DE LA LOI DE FINANCES INITIALE POUR 2020
 
@@ -1913,7 +1869,6 @@ La prévision s’établit à 2 995 M€ en 2021, en hausse de 321 M€ par rap
 Évolution spontanée 321 000
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Recettes fiscales Voies et Moyens I ENREGISTREMENT TIMBRE AUTRES CONTRIBUTIONS ET TAXES INDIRECTES PLF 2021 -->
 
 ### Mutations à titre gratuit par décès (ligne 1706)
 
@@ -1951,7 +1906,6 @@ Les recettes se sont élevées à 790 M€ en 2019, contre une prévision à 736
 La prévision s’établit à 732 M€, en hausse de 120 M€ par rapport à la prévision de la LFRIII, au regard des encaissements constatés à fin juillet.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2021 ENREGISTREMENT TIMBRE AUTRES CONTRIBUTIONS ET TAXES INDIRECTES Recettes fiscales Voies et Moyens I 55 -->
 
 #### L’ÉVALUATION PROPOSÉE POUR 2021
 
@@ -2000,7 +1954,6 @@ La prévision s’établit à 487 M€ en 2020, en hausse de 67 M€ par rapport
 La prévision s’établit à 536 M€ en 2021, en hausse de 49 M€ par rapport à la prévision pour 2020, en cohérence avec le scénario macroéconomique d’ensemble.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Recettes fiscales Voies et Moyens I ENREGISTREMENT TIMBRE AUTRES CONTRIBUTIONS ET TAXES INDIRECTES PLF 2021 -->
 
 (en milliers d'euros)
 
@@ -2046,7 +1999,6 @@ La prévision s’établit à 187 M€ en 2021, en hausse de 43 M€ par rapport
 Évolution spontanée 43 173
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2021 ENREGISTREMENT TIMBRE AUTRES CONTRIBUTIONS ET TAXES INDIRECTES Recettes fiscales Voies et Moyens I 57 -->
 
 ### Timbre unique (ligne 1721)
 
@@ -2098,7 +2050,6 @@ La prévision s’établit à 933 M€ en 2021, en hausse de 53 M€ par rapport
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Recettes fiscales Voies et Moyens I ENREGISTREMENT TIMBRE AUTRES CONTRIBUTIONS ET TAXES INDIRECTES PLF 2021 -->
 
 ### Autres taxes intérieures (ligne 1753)
 
@@ -2140,7 +2091,6 @@ La prévision s’établit à 9 493 M€ en 2020, soit un niveau identique à ce
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2021 ENREGISTREMENT TIMBRE AUTRES CONTRIBUTIONS ET TAXES INDIRECTES Recettes fiscales Voies et Moyens I 59 -->
 
 ### Autres droits et recettes accessoires (ligne 1754)
 
@@ -2192,7 +2142,6 @@ Les recettes de taxes sur les activités polluantes (TGAP) se sont élevées à 
 La prévision s’établit à 716 M€ 2020, en baisse de 23 M€ par rapport à la prévision de la LFR III.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Recettes fiscales Voies et Moyens I ENREGISTREMENT TIMBRE AUTRES CONTRIBUTIONS ET TAXES INDIRECTES PLF 2021 -->
 
 #### L’ÉVALUATION PROPOSÉE POUR 2021
 
@@ -2237,7 +2186,6 @@ Les recettes de taxe spéciale sur certains véhicules routiers (TSVR) se sont �
 La prévision s’établit à 165 M€ en 2020, en baisse de 18 M€ par rapport à la prévision de la LFR III
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2021 ENREGISTREMENT TIMBRE AUTRES CONTRIBUTIONS ET TAXES INDIRECTES Recettes fiscales Voies et Moyens I 61 -->
 
 #### L’ÉVALUATION PROPOSÉE POUR 2021
 
@@ -2287,7 +2235,6 @@ Les recettes se sont élevées à 47 M€ en 2019, presque en ligne avec la pré
 La prévision s’établit à 10 M€, soit un niveau légèrement inférieur à celui prévu dans le cadre de la LFR III. Ce montant correspondant aux reliquats de versement de cette taxe, qui a été supprimée dans le cadre de la LFI pour 2020.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Recettes fiscales Voies et Moyens I ENREGISTREMENT TIMBRE AUTRES CONTRIBUTIONS ET TAXES INDIRECTES PLF 2021 -->
 
 #### L’ÉVALUATION PROPOSÉE POUR 2021
 
@@ -2342,7 +2289,6 @@ La prévision s’établit à 21 M€ en 2020, soit un niveau quasiment identiqu
 ### Taxe de l'aviation civile (ligne 1780)
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2021 ENREGISTREMENT TIMBRE AUTRES CONTRIBUTIONS ET TAXES INDIRECTES Recettes fiscales Voies et Moyens I 63 -->
 
 ### Taxe sur les installations nucléaires de base (ligne 1781)
 
@@ -2387,7 +2333,6 @@ Les recettes se sont élevées à 2 561 M€ en 2019, contre une prévision à 2
 La prévision s’établit à 2 471 M€ en 2020, soit un niveau identique à celui prévu dans le cadre de la LFR III.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Recettes fiscales Voies et Moyens I ENREGISTREMENT TIMBRE AUTRES CONTRIBUTIONS ET TAXES INDIRECTES PLF 2021 -->
 
 #### L’ÉVALUATION PROPOSÉE POUR 2021
 
@@ -2443,7 +2388,6 @@ La prévision s’établit à 303 M€ en 2020, soit un niveau identique à celu
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2021 ENREGISTREMENT TIMBRE AUTRES CONTRIBUTIONS ET TAXES INDIRECTES Recettes fiscales Voies et Moyens I 65 -->
 
 ### Prélèvement sur les paris sportifs (ligne 1788)
 
@@ -2490,7 +2434,6 @@ La prévision s’établit à 92 M€ en 2020, soit un niveau identique à celui
 ### Redevance sur les paris hippiques en ligne (ligne 1790)
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Recettes fiscales Voies et Moyens I ENREGISTREMENT TIMBRE AUTRES CONTRIBUTIONS ET TAXES INDIRECTES PLF 2021 -->
 
 ### Taxe sur les transactions financières (ligne 1797)
 
@@ -2522,7 +2465,6 @@ La prévision s’établit à 1 217 M€ en 2020, en hausse de 87 M€ par rapp
 Les recettes se sont élevées à 519 M€ en 2019, contre une prévision à 598 M€ dans la LFR. L’écart à la prévision s’explique par une moins-value sur le rendement de l’écrêtement au profit du budget général du mécanisme de plafonnement des taxes affectées mis en place dans le cadre de l’article 46 de la LFI pour 2012.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2021 ENREGISTREMENT TIMBRE AUTRES CONTRIBUTIONS ET TAXES INDIRECTES Recettes fiscales Voies et Moyens I 67 -->
 
 #### LA RÉVISION DES ESTIMATIONS DE LA LOI DE FINANCES INITIALE POUR 2020
 
@@ -2559,7 +2501,6 @@ La prévision s’établit à 587 M€ en 2021, en hausse de 147 M€ par rappor
 # Remboursements et dégrèvements
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Remboursements et dégrèvements Voies et Moyens I RÉCAPITULATION DES REMBOURSEMENTS ET DÉGRÈVEMENTS PLF 2021 -->
 
 ## RÉCAPITULATION DES REMBOURSEMENTS ET DÉGRÈVEMENTS
 
@@ -2612,12 +2553,10 @@ La prévision s’établit à 587 M€ en 2021, en hausse de 147 M€ par rappor
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2021 RÉCAPITULATION DES REMBOURSEMENTS ET DÉGRÈVEMENTS Remboursements et dégrèvements Voies et Moyens I 71 -->
 
 Les variations en LFR sont présentées et votées au programme. L'impact sur les recettes nettes est dans l'évolution des recettes.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Remboursements et dégrèvements Voies et Moyens I REMBOURSEMENTS ET DÉGRÈVEMENTS D'IMPÔTS D'ÉTAT (CRÉDITS ÉVALUATIFS) PLF 2021 -->
 
 ## REMBOURSEMENTS ET DÉGRÈVEMENTS D'IMPÔTS D'ÉTAT (CRÉDITS ÉVALUATIFS)
 
@@ -2646,7 +2585,6 @@ La partie « Remboursements et dégrèvements » de l’évaluation des voies 
 La présentation du programme, des actions, des objectifs et des indicateurs correspondants est effectuée dans le cadre du projet annuel de performances de la mission « Remboursements et dégrèvements».
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2021 REMBOURSEMENTS ET DÉGRÈVEMENTS D'IMPÔTS D'ÉTAT (CRÉDITS Remboursements et dégrèvements ÉVALUATIFS) Voies et Moyens I 73 -->
 
 #### RETOUR SUR 2019
 
@@ -2697,7 +2635,6 @@ Les remboursements et dégrèvements liés à la gestion des produits de l’Ét
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Remboursements et dégrèvements Voies et Moyens I REMBOURSEMENTS ET DÉGRÈVEMENTS D'IMPÔTS D'ÉTAT (CRÉDITS ÉVALUATIFS) PLF 2021 -->
 
 ### Remboursements et dégrèvements liées à des politiques publiques
 
@@ -2737,7 +2674,6 @@ Les remboursements et dégrèvements liés à la gestion des produits de l’Ét
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2021 REMBOURSEMENTS ET DÉGRÈVEMENTS D'IMPÔTS D'ÉTAT (CRÉDITS Remboursements et dégrèvements ÉVALUATIFS) Voies et Moyens I 75 -->
 
 <!-- tableau id=p075-t115 pages=75 -->
 | Prélèvement sur le produit des jeux (200-12-07) (en milliers d'euros) Acomptes de crédits et de réductions d'impôts sur le revenu (200-12-08) (en milliers d'euros) Taxe intérieure sur la consommation finale d'électricité (200-12-09) (en milliers d'euros) | Prélèvement sur le produit des jeux (200-12-07) (en milliers d'euros) Acomptes de crédits et de réductions d'impôts sur le revenu (200-12-08) (en milliers d'euros) Taxe intérieure sur la consommation finale d'électricité (200-12-09) (en milliers d'euros) |
@@ -2771,7 +2707,6 @@ Les remboursements et dégrèvements liés à la gestion des produits de l’Ét
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Remboursements et dégrèvements Voies et Moyens I REMBOURSEMENTS ET DÉGRÈVEMENTS D'IMPÔTS LOCAUX (CRÉDITS ÉVALUATIFS) PLF 2021 -->
 
 ## REMBOURSEMENTS ET DÉGRÈVEMENTS D'IMPÔTS LOCAUX (CRÉDITS ÉVALUATIFS)
 
@@ -2808,7 +2743,6 @@ Dans le cadre du présent PLF, le montant est revu à la baisse à 23,0 Md€ en
 Les remboursements et dégrèvements d’impôts locaux sont estimés pour 2021 à 6,9 Md€, soit une baisse de 16,1 Md€ par rapport à la prévision révisée pour 2020. Cette baisse s’explique principalement par la suppression des remboursements et dégrèvements de taxe d'habitation accordés d'office aux contribuables (-13,7 Md€) ainsi que la baisse du dégrèvement barémique de CVAE dans le cadre de la réforme des impôts de production qui entraîne une réduction de 2,1 Md€ de remboursements et dégrèvements de taxe professionnelle.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2021 REMBOURSEMENTS ET DÉGRÈVEMENTS D'IMPÔTS LOCAUX (CRÉDITS Remboursements et dégrèvements ÉVALUATIFS) Voies et Moyens I 77 -->
 
 ### Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle
 
@@ -2854,7 +2788,6 @@ Admission en non valeur d'impôts locaux (201-04-01)
 # Recettes non fiscales
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Recettes non fiscales Voies et Moyens I REMBOURSEMENTS ET DÉGRÈVEMENTS D'IMPÔTS LOCAUX (CRÉDITS ÉVALUATIFS) PLF 2021 -->
 
 ##### TABLEAU RÉCAPITULATIF
 
@@ -2907,7 +2840,6 @@ Cette hausse se décompose de la manière suivante :
 - Les produits divers sont à un niveau plus élevé que les prévisions de la LFI 2019 (+0,6 Md€) compte tenu des versements exceptionnels (+0,3 Md€), du dynamisme des reversements au titre des procédures de soutien financier au commerce extérieur (+0,2 Md€) et de récupérations (+0,1 Md€).
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2021 REMBOURSEMENTS ET DÉGRÈVEMENTS D'IMPÔTS LOCAUX (CRÉDITS ÉVALUATIFS) Recettes non fiscales Voies et Moyens I 81 -->
 
 <!-- tableau id=p081-t114 pages=81 -->
 |  |  |
@@ -2972,7 +2904,6 @@ Cet écart s’explique principalement par :
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Recettes non fiscales Voies et Moyens I REMBOURSEMENTS ET DÉGRÈVEMENTS D'IMPÔTS LOCAUX (CRÉDITS ÉVALUATIFS) PLF 2021 -->
 
 ##### PRÉVISION POUR 2021
 
@@ -3016,7 +2947,6 @@ Cette évolution s’explique par :
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2021 DIVIDENDES ET RECETTES ASSIMILÉES Recettes non fiscales Voies et Moyens I 83 -->
 
 ## DIVIDENDES ET RECETTES ASSIMILÉES
 
@@ -3061,7 +2991,6 @@ Les lois de finances rectificatives successives pour 2020 ont revu à la baisse 
 S’agissant de la Caisse des dépôts et consignations (CDC), le dividende versé en 2020 comprend le reliquat de 2019 pour 665 M€ versé en juillet. L’autre partie des versements, correspondant à l’acompte du dividende pour 2020, en principe versé en décembre, devrait être nul compte tenu de la prévision de résultats de la CDC .
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Recettes non fiscales Voies et Moyens I DIVIDENDES ET RECETTES ASSIMILÉES PLF 2021 -->
 
 S’agissant de l’Agence française de développement (AFD), il a été décidé ne pas percevoir de dividende en 2020 afin de consolider les fonds propres de l’Agence.
 
@@ -3115,7 +3044,6 @@ Le PLF pour 2021 prévoit 1794 M€ de recettes sur cette ligne, anticipant une 
 L’exécution 2018 s’établissait à 32 M€.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2021 DIVIDENDES ET RECETTES ASSIMILÉES Recettes non fiscales Voies et Moyens I 85 -->
 
 La loi de finances initiale pour 2019 prévoyait un montant de 4 M€, révisé à 32 M€ en LFR pour 2019.
 
@@ -3136,7 +3064,6 @@ Le PLF pour 2021 prévoit 29 M€.
 Évolution spontanée -83 800
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Recettes non fiscales Voies et Moyens I PRODUITS DU DOMAINE DE L'ÉTAT PLF 2021 -->
 
 ## PRODUITS DU DOMAINE DE L'ÉTAT
 
@@ -3180,7 +3107,6 @@ La loi de finances initiale pour 2019 prévoyait un montant de 180 M€, prévis
 La loi de finances initiale pour 2020 prévoyait un rendement de 170 M€.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2021 PRODUITS DU DOMAINE DE L'ÉTAT Recettes non fiscales Voies et Moyens I 87 -->
 
 Ce montant a été révisé à la baisse en loi de finances rectificatives (145 M€ en loi de finances rectificative III). Le PLF pour 2021 prévoit un rendement de 181 M€ pour tenir compte du niveau des encaissements à date et du rythme des encaissements traditionnellement observés sur les derniers mois de l’année.
 
@@ -3223,7 +3149,6 @@ La loi de finances initiale pour 2019 prévoyait un montant de 60 M€, prévisi
 Finalement, l’exécution 2019 s’établit à 278 M€.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Recettes non fiscales Voies et Moyens I PRODUITS DU DOMAINE DE L'ÉTAT PLF 2021 -->
 
 #### Prévision pour 2020
 
@@ -3264,7 +3189,6 @@ La loi de finances pour 2020 prévoyait un montant de 685 M€ pour tenir compte
 Le PLF pour 2021 abaisse cette prévision à 556 M€, soit un niveau très proche de celui prévu dans les dernières LFR.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2021 PRODUITS DU DOMAINE DE L'ÉTAT Recettes non fiscales Voies et Moyens I 89 -->
 
 #### Prévision 2021
 
@@ -3301,7 +3225,6 @@ Ce montant a été revu à la baisse en LFR I en 380 M€. Ce montant correspond
 Le PLF pour 2021 maintient la prévision de 380 M€, le versement en question ayant eu lieu au premier semestre.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Recettes non fiscales Voies et Moyens I PRODUITS DU DOMAINE DE L'ÉTAT PLF 2021 -->
 
 #### Prévision 2021
 
@@ -3340,7 +3263,6 @@ Le PLF pour 2021 prévoit un rendement de 1 M€.
 Évolution spontanée -1 000
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2021 PRODUITS DE LA VENTE DE BIENS ET SERVICES Recettes non fiscales Voies et Moyens I 91 -->
 
 ## PRODUITS DE LA VENTE DE BIENS ET SERVICES
 
@@ -3386,7 +3308,6 @@ La loi de finances pour 2020 prévoyait un rendement de 456 M€, légèrement c
 Le PLF pour 2021 prévoit un rendement de 398 M€ compte tenu du niveau des encaissements à fin juillet.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Recettes non fiscales Voies et Moyens I PRODUITS DE LA VENTE DE BIENS ET SERVICES PLF 2021 -->
 
 #### Prévision pour 2021
 
@@ -3432,7 +3353,6 @@ Le PLF pour 2021 prévoit un montant de 1 126 M€, pour prendre en compte les f
 Les sommes enregistrées sur cette ligne correspondent principalement à la rémunération des prestations assurées par le Trésor public au titre de la collecte de l’épargne (recettes définies principalement par la convention établie avec la Caisse des dépôts et consignations - CDC), aux produits issus de l’activité « commerçant et porteur » du Trésor public et, de manière résiduelle, aux produits versés par Natixis AM au titre des placements effectués en parts ou actions d'organismes de placement collectif en valeur mobilières (OPCVM) et par Natixis CIB.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2021 PRODUITS DE LA VENTE DE BIENS ET SERVICES Recettes non fiscales Voies et Moyens I 93 -->
 
 #### Exécution 2019
 
@@ -3479,7 +3399,6 @@ Cela conduit par exemple les collectivités territoriales à un moindre recours 
 L’exécution 2018 s’établissait à 3 M€.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Recettes non fiscales Voies et Moyens I PRODUITS DE LA VENTE DE BIENS ET SERVICES PLF 2021 -->
 
 La loi de finances initiale pour 2019 prévoyait un montant de 4 M€, prévision révisée à 3 M€ en LFR pour 2019. Finalement, l’exécution 2019 s’établit à 3 M€.
 
@@ -3527,7 +3446,6 @@ Le PLF pour 2021 révise ce montant à 303 M€ pour prendre en compte le fait q
 Le PLF pour 2021 prévoit un montant à 303 M€, identique à celui de 2020.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2021 REMBOURSEMENTS ET INTÉRÊTS DES PRÊTS AVANCES ET AUTRES IMMOBILISATIONS FINANCIÈRES Recettes non fiscales Voies et Moyens I 95 -->
 
 ## REMBOURSEMENTS ET INTÉRÊTS DES PRÊTS, AVANCES ET AUTRES IMMOBILISATIONS FINANCIÈRES
 
@@ -3572,7 +3490,6 @@ Celui-ci comprend :
 Le montant des intérêts des programmes 851 et 853 est relativement stable dans le temps. En revanche, les intérêts liés au programme 852 sont plus volatils car dépendants des calendriers et du résultat de négociations multilatérales relatives aux rééchelonnements de dettes. Les intérêts du programme 854 étant liés aux prêts bilatéraux accordés à la Grèce avant l’instauration du mécanisme européen de stabilité financière, ils fluctuent essentiellement en fonction du taux de l’Euribor.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Recettes non fiscales Voies et Moyens I REMBOURSEMENTS ET INTÉRÊTS DES PRÊTS AVANCES ET AUTRES IMMOBILISATIONS FINANCIÈRES PLF 2021 -->
 
 #### Exécution 2019
 
@@ -3627,7 +3544,6 @@ Le PLF pour 2021 prévoit un montant de 3 M€.
 Évolution spontanée -25 576
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2021 REMBOURSEMENTS ET INTÉRÊTS DES PRÊTS AVANCES ET AUTRES IMMOBILISATIONS FINANCIÈRES Recettes non fiscales Voies et Moyens I 97 -->
 
 ### Intérêts des avances à divers services de l'État ou organismes gérant des services publics (ligne 2403)
 
@@ -3682,7 +3598,6 @@ La loi de finances initiale pour 2020 prévoyait un montant de 45 M€, légère
 Le PLF pour 2021 prévoit un montant de 20 M€.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Recettes non fiscales Voies et Moyens I REMBOURSEMENTS ET INTÉRÊTS DES PRÊTS AVANCES ET AUTRES IMMOBILISATIONS FINANCIÈRES PLF 2021 -->
 
 #### Prévision 2021
 
@@ -3737,7 +3652,6 @@ La loi de finances initiale pour 2019 prévoyait un montant de 1 M€, prévisio
 Finalement, l’exécution 2019 s’établit à 0 M€.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2021 REMBOURSEMENTS ET INTÉRÊTS DES PRÊTS AVANCES ET AUTRES IMMOBILISATIONS FINANCIÈRES Recettes non fiscales Voies et Moyens I 99 -->
 
 #### Prévision 2020
 
@@ -3788,7 +3702,6 @@ Cette ligne enregistre les remboursements en capital relatifs à une très grand
 Il s'agira ainsi (de façon non limitative) de remboursements relatifs aux prêts et avances aux organismes d'HLM (logements de fonctionnaires) relatifs aux constructions ou reconstructions d'immeubles d'habitation à caractère définitif, aux avances consenties par l'ex-Fonds d'aménagements foncier et d'urbanisme, aux prêts et avances à des particuliers (autres que les prêts d'honneur), aux prêts aux villes nouvelles, aux avances consolidées par transformation en prêt antérieurement à 2006, aux remboursements, soit en argent (ex-Fonds forestier national) soit sous forme de travaux de reboisement, relatifs aux prêts pour reboisement consentis, aux avances consenties par l'ex-Fonds national pour le développement du sport, aux prêts d'honneur consentis, aux avances consenties par l'ex-Fonds d'aide à la modernisation de la presse, aux prêts pour éviter le démembrement et les coupes abusives (ex-Fonds forestier national), aux prêts accordés par l'ancien Fonds national de développement des adductions d'eau, aux prêts destinés à faciliter le relogement des rapatriés («restes à recouvrer» sur des prêts à des particuliers) à des dépôts et cautionnements, aux prêts à la modernisation de la presse, aux prêts au développement des services en ligne des entreprises de presse, etc.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Recettes non fiscales Voies et Moyens I REMBOURSEMENTS ET INTÉRÊTS DES PRÊTS AVANCES ET AUTRES IMMOBILISATIONS FINANCIÈRES PLF 2021 -->
 
 #### Exécution 2019
 
@@ -3817,7 +3730,6 @@ Le PLF pour 2021 prévoit un montant de 182 M€ en raison des retours financier
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2021 AMENDES SANCTIONS PÉNALITÉS ET FRAIS DE POURSUITES Recettes non fiscales Voies et Moyens I 101 -->
 
 ## AMENDES, SANCTIONS, PÉNALITÉS ET FRAIS DE POURSUITES
 
@@ -3862,7 +3774,6 @@ La loi de finances initiale pour 2019 prévoyait un montant de 497 M€, prévis
 Finalement, l’exécution 2019 s’établit à 540 M€.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Recettes non fiscales Voies et Moyens I AMENDES SANCTIONS PÉNALITÉS ET FRAIS DE POURSUITES PLF 2021 -->
 
 #### Prévision 2020
 
@@ -3916,7 +3827,6 @@ Le PLF pour 2021 prévoit un montant de 400 M€. Les décisions de l’Autorit�
 La ligne 2503 est complémentaire à la ligne 2502. Elle a, par conséquent, vocation à enregistrer l’ensemble des amendes prononcées par des autorités administratives intervenant dans des domaines « autres » que celui de la concurrence.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2021 AMENDES SANCTIONS PÉNALITÉS ET FRAIS DE POURSUITES Recettes non fiscales Voies et Moyens I 103 -->
 
 #### Exécution 2019
 
@@ -3971,7 +3881,6 @@ Le PLF pour 2021 prévoit un montant de 15 M€.
 Évolution spontanée 388
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Recettes non fiscales Voies et Moyens I AMENDES SANCTIONS PÉNALITÉS ET FRAIS DE POURSUITES PLF 2021 -->
 
 ### Produit des autres amendes et condamnations pécuniaires (ligne 2505)
 
@@ -4027,7 +3936,6 @@ La loi de finances initiale pour 2020 prévoyait un montant de 11 M€, augment�
 Le PLF pour 2021 maintient cette prévision à 12 M€.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2021 AMENDES SANCTIONS PÉNALITÉS ET FRAIS DE POURSUITES Recettes non fiscales Voies et Moyens I 105 -->
 
 #### Prévision 2021
 
@@ -4083,7 +3991,6 @@ Le PLF pour 2021 maintient cette prévision à 0 M€.
 Le PLF pour 2021 prévoit un montant de 0 M€.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Recettes non fiscales Voies et Moyens I AMENDES SANCTIONS PÉNALITÉS ET FRAIS DE POURSUITES PLF 2021 -->
 
 ### Pénalités (ligne 2513)
 
@@ -4110,7 +4017,6 @@ Le PLF pour 2021 prévoit un montant de 4 M€.
 Évolution spontanée 186
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2021 DIVERS Recettes non fiscales Voies et Moyens I 107 -->
 
 ## DIVERS
 
@@ -4163,7 +4069,6 @@ Le PLF pour 2021 prévoit un montant de 4 M€.
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Recettes non fiscales Voies et Moyens I DIVERS PLF 2021 -->
 
 ### Reversements de Natixis (ligne 2601)
 
@@ -4219,7 +4124,6 @@ Le PLF pour 2021 prévoit un montant nul, en cohérence avec la crise économiqu
 Évolution spontanée -192 500
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2021 DIVERS Recettes non fiscales Voies et Moyens I 109 -->
 
 ### Prélèvements sur les fonds d'épargne gérés par la Caisse des Dépôts et Consignations (ligne 2603)
 
@@ -4268,7 +4172,6 @@ Le PLF pour 2021 augmente cette prévision à 709 M€ en raison des primes gén
 Le PLF pour 2021 prévoit un montant de 2 641 M€. Ce montant tient compte de la hausse des primes générées par les prêts garantis par l’État.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Recettes non fiscales Voies et Moyens I DIVERS PLF 2021 -->
 
 <!-- tableau id=p110-t133 pages=110 -->
 - **Unité** : (en milliers d'euros)
@@ -4316,7 +4219,6 @@ L’exécution 2018 s’établissait à 7 M€.
 La loi de finances initiale pour 2019 prévoyait un montant de 8 M€, prévision révisée à 7 M€ en LFR pour 2019. Finalement, l’exécution 2019 s’établit à 7 M€.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2021 DIVERS Recettes non fiscales Voies et Moyens I 111 -->
 
 #### Prévision 2020
 
@@ -4355,7 +4257,6 @@ Le PLF pour 2021 prévoit un montant de 1 M€.
 Le produit retracé sur cette ligne résulte de l’adoption, le 3 juin 2003, par le Conseil de l’Europe, de la directive 2003/48/CE en matière de fiscalité des revenus de l’épargne sous forme de paiements d’intérêts. Cette directive, dite «directive-épargne », est applicable depuis le 1 er juillet 2005 et relative à la fiscalité des revenus de l'épargne des personnes physiques prévoit, dans les cas de paiement transfrontalier, que l'identité du bénéficiaire et le montant des intérêts soient communiqués par l'administration fiscale de l'État de source des intérêts à l'État de résidence du bénéficiaire. Toutefois, une période de transition a été accordée à plusieurs États (Belgique, Luxembourg, Autriche) au cours de laquelle ils ne divulguent pas les intérêts mais prélèvent une retenue à la source, dont les trois quarts sont reversés à l'État de résidence du bénéficiaire. C’est cette retenue à la source qui est retracée sur cette ligne. La montée en puissance du dispositif de retenue à la source prévu dans le cadre de la directive épargne est étalée sur plusieurs années, une éventuelle sortie du dispositif étant néanmoins possible pour un État qui déciderait d'appliquer l'échange de renseignements prévu dans le cadre de la «directive-épargne».
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Recettes non fiscales Voies et Moyens I DIVERS PLF 2021 -->
 
 #### Exécution 2019
 
@@ -4408,7 +4309,6 @@ Le PLF pour 2021 prévoit un montant de 0 M€.
 Cette ligne est notamment alimentée par les reversements provenant des droits d’inscription pour les examens organisés par les différents ministères, les droits de diplômes, les droits de scolarité perçus dans les différentes écoles du Gouvernement. Elle enregistre également les frais d’inscription au registre du commerce s’agissant des tribunaux de grande instance (TGI) à compétence commerciale.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2021 DIVERS Recettes non fiscales Voies et Moyens I 113 -->
 
 #### Exécution 2019
 
@@ -4473,7 +4373,6 @@ Les remboursements de frais de scolarité, de pension et de trousseau, par les a
 L’exécution 2018 s’établissait à 6 M€.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Recettes non fiscales Voies et Moyens I DIVERS PLF 2021 -->
 
 La loi de finances initiale pour 2019 prévoyait un montant de 6 M€, prévision maintenue en LFR pour 2019.
 
@@ -4520,7 +4419,6 @@ Le PLF pour 2021 abaisse cette prévision à 30 M€.
 Le PLF pour 2021 prévoit un montant de 30 M€.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2021 DIVERS Recettes non fiscales Voies et Moyens I 115 -->
 
 ### Recouvrements après admission en non-valeur (ligne 2621)
 
@@ -4568,7 +4466,6 @@ La loi de finances initiale pour 2019 prévoyait un montant de 14 M€, prévisi
 Finalement, l’exécution 2019 s’établit à 0 M€.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Recettes non fiscales Voies et Moyens I DIVERS PLF 2021 -->
 
 #### Prévision 2020
 
@@ -4622,7 +4519,6 @@ Le PLF pour 2021 prévoit un montant de 36 M€.
 Cette ligne accueille le produit des intérêts servis aux comptables de la direction générale des finances publiques et de la direction générale des douanes et des droits indirects. Il s’agit notamment des intérêts servis par diverses banques aux comptables publics, du versement d’intérêts sur obligations cautionnées, ainsi que divers autres intérêts.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2021 DIVERS Recettes non fiscales Voies et Moyens I 117 -->
 
 #### Exécution 2019
 
@@ -4673,7 +4569,6 @@ Le PLF pour 2021 prévoit un montant de 1 M€.
 Évolution spontanée -337
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Recettes non fiscales Voies et Moyens I DIVERS PLF 2021 -->
 
 ### Remboursement de certaines exonérations de taxe foncière sur les propriétés non bâties (art.109 de la loi de finances pour 1992) (ligne 2626)
 
@@ -4721,7 +4616,6 @@ La loi de finances initiale pour 2019 prévoyait un montant de 310 M€, prévis
 Finalement, l’exécution 2019 s’établit à 319 M€.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2021 DIVERS Recettes non fiscales Voies et Moyens I 119 -->
 
 #### Prévision 2020
 
@@ -4779,7 +4673,6 @@ Le PLF pour 2021 prévoit un montant de 376 M€. Cette prévision tient compte 
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Recettes non fiscales Voies et Moyens I DIVERS PLF 2021 -->
 
 ### Autres produits divers (ligne 2699)
 
@@ -4826,7 +4719,6 @@ Le PLF pour 2021 prévoit un montant de 409 M€. Cette prévision tient notamme
 # Prélèvements sur les recettes de l'État
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Prélèvements sur les recettes de l'État Voies et Moyens I PRÉLÈVEMENTS SUR LES RECETTES DE L'ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES PLF 2021 -->
 
 ## PRÉLÈVEMENTS SUR LES RECETTES DE L'ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES
 
@@ -4875,7 +4767,6 @@ Le PLF pour 2021 prévoit un montant de 409 M€. Cette prévision tient notamme
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2021 PRÉLÈVEMENTS SUR LES RECETTES DE L'ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES Prélèvements sur les recettes de l'État Voies et Moyens I 123 -->
 
 ### Prélèvement sur les recettes de l'État au titre de la dotation globale de fonctionnement (ligne 3101)
 
@@ -4896,7 +4787,6 @@ Le montant de la DGF pour 2021 a été évalué comme suit à partir du montant 
 Ainsi, en projet de loi de finances pour 2021, la DGF s’élève à 26 756 M€.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Prélèvements sur les recettes de l'État Voies et Moyens I PRÉLÈVEMENTS SUR LES RECETTES DE L'ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES PLF 2021 -->
 
 <!-- tableau id=p124-t125 pages=124 -->
 - **Unité** : (en milliers d'euros)
@@ -4938,7 +4828,6 @@ L’article 78 de la loi de finances pour 2010 (n° 2009-1673 du 30 décembre 20
 Pour répondre notamment aux conséquences financières de la fermeture programmée de centrales nucléaires ou thermiques pour les collectivités locales, l’article 79 de la loi de finances pour 2019 (n° 2018-1317 du 28 décembre 2018) prévoit trois mesures distinctes : la modernisation du mécanisme existant de perte de bases de CET, la création d’un mécanisme analogue de perte de produit d’imposition forfaitaire sur les entreprises de réseau (IFER) et la création d’un fonds de compensation horizontale entre les communes et les EPCI bénéficiant du produit de l’IFER nucléaire et thermique.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2021 PRÉLÈVEMENTS SUR LES RECETTES DE L'ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES Prélèvements sur les recettes de l'État Voies et Moyens I 125 -->
 
 La dotation en PLF 2021 s’élève à 50 M€, soit la reconduction du montant inscrit en LFI 2020. Cette prévision tient compte des nouvelles mesures introduites en LFI 2019.
 
@@ -4967,7 +4856,6 @@ Le montant prévu en PLF 2021 s’élève à 540 M€, soit une diminution de -2
 Les autres compensations versées via ce PSR en 2021 connaissent une évolution spontanée de +8 M€ par rapport au montant inscrit en LFI 2020.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Prélèvements sur les recettes de l'État Voies et Moyens I PRÉLÈVEMENTS SUR LES RECETTES DE L'ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES PLF 2021 -->
 
 <!-- tableau id=p126-t125 pages=126 -->
 - **Unité** : (en milliers d'euros)
@@ -5002,7 +4890,6 @@ Le montant de ce prélèvement sur recettes est estimé à 63 M€ en PLF 2021, 
 Afin d’accompagner les départements dans leur politique de retour à l’emploi au bénéfice des publics en difficulté et après le transfert du revenu minimum d’insertion (RMI) aux départements, l’article 37 de loi du 30 décembre 2005 de finances pour 2006 a créé un Fonds de mobilisation départementale pour l'insertion, doté de 100 M€ en 2006 et de 80 M€ en 2007. Initialement créé pour deux ans, ce fonds a été prolongé dans son principe par l’article 14 de la loi du 30 décembre 2006 de finances rectificative pour 2006 (LFR 2006).
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2021 PRÉLÈVEMENTS SUR LES RECETTES DE L'ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES Prélèvements sur les recettes de l'État Voies et Moyens I 127 -->
 
 Les crédits du fonds sont répartis en trois parts :
 
@@ -5038,7 +4925,6 @@ En matière d’investissement, le transfert de compétences des lycées est com
 Le PLF 2021 reconduit la dotation de l’exercice 2008 de chaque région pour un montant total de à 661 M€.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Prélèvements sur les recettes de l'État Voies et Moyens I PRÉLÈVEMENTS SUR LES RECETTES DE L'ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES PLF 2021 -->
 
 ### Dotation globale de construction et d'équipement scolaire (ligne 3118)
 
@@ -5071,7 +4957,6 @@ Instauré par l’article 77 de la loi de finances pour 2010 (n° 2009-1673 du 3
 Depuis 2011, seules certaines allocations compensatrices composant la dotation pour transferts de compensations d’exonérations de fiscalité directe locale (DTCE dite « dot² ») des régions et des départements étaient incluses dans le périmètre des variables d’ajustement des concours financiers de l’État, et ainsi soumises à minoration. Depuis la LFI 2018, l’intégralité des allocations compensatrices composant la dot² est soumise à minoration.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2021 PRÉLÈVEMENTS SUR LES RECETTES DE L'ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES Prélèvements sur les recettes de l'État Voies et Moyens I 129 -->
 
 A l’instar de ce qui est pratiqué sur la DCRTP, la dot² se voit minorée dans le cadre du mécanisme des variables d’ajustement à hauteur de 37,5 M€ par rapport à la LFI 2020 (-20 M€ pour les départements et -17,5 M€ pour les régions).
 
@@ -5106,7 +4991,6 @@ Le montant prévu en PLF 2021 reconduit celui inscrit en LFI 2020, soit 107 M€
 À compter du 1er janvier 2000, un fonds de compensation des nuisances aéroportuaires des communes riveraines de l'aéroport de Paris-Charles-de-Gaulle, ainsi qu'un fonds de compensation des nuisances aéroportuaires des communes riveraines de l'aéroport de Paris-Orly ont été créés.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Prélèvements sur les recettes de l'État Voies et Moyens I PRÉLÈVEMENTS SUR LES RECETTES DE L'ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES PLF 2021 -->
 
 Le PLF 2021 est stable par rapport à la LFI 2020, soit 6,8 M€.
 
@@ -5135,7 +5019,6 @@ L’article 141 de la loi n° 2017-256 du 28 février 2017 de programmation rela
 Le PLF 2021 reconduit le montant de ce PSR à hauteur de 27 M€.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2021 PRÉLÈVEMENTS SUR LES RECETTES DE L'ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES Prélèvements sur les recettes de l'État Voies et Moyens I 131 -->
 
 ### Prélèvement sur les recettes de l'État au profit des régions au titre de la neutralisation financière de la réforme de l'apprentissage (ligne 3137)
 
@@ -5166,7 +5049,6 @@ La dotation fait l’objet d’un acompte versé en 2020, sur le fondement d’u
 Le coût total prévu du dispositif s’élève à 1 436,9 M€, dont 1 006,9 M€ pour l’année 2020 et 430 M€ en PLF 2021.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Prélèvements sur les recettes de l'État Voies et Moyens I PRÉLÈVEMENTS SUR LES RECETTES DE L'ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES PLF 2021 -->
 
 (en milliers d'euros)
 
@@ -5207,7 +5089,6 @@ La dotation fait l’objet d’un acompte versé en 2020, sur le fondement d’u
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2021 PRÉLÈVEMENTS SUR LES RECETTES DE L'ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES Prélèvements sur les recettes de l'État Voies et Moyens I 133 -->
 
 ### Soutien exceptionnel de l'État au profit de St-Pierre-et-Miquelon, Saint-Martin, Saint-Barthélémy et Wallis-et-Futuna confrontées à certaines pertes de recettes fiscales spécifiques du fait de la crise sanitaire (ligne 3144)
 
@@ -5238,7 +5119,6 @@ Dynamique, la compensation sera égale au produit obtenu en multipliant, chaque 
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Prélèvements sur les recettes de l'État Voies et Moyens I PRÉLÈVEMENT SUR LES RECETTES DE L'ÉTAT AU PROFIT DE L'UNION EUROPÉENNE PLF 2021 -->
 
 ## PRÉLÈVEMENT SUR LES RECETTES DE L'ÉTAT AU PROFIT DE L'UNION EUROPÉENNE
 
@@ -5266,7 +5146,6 @@ Le prélèvement sur recettes au profit de l’Union européenne (PSR-UE) était
 Au cours de l’exercice 2020, huit projets de budgets rectificatifs ont été présentés par la Commission. Les budgets rectificatifs n° 1 (mobilisation de crédits d’engagement pour le renforcement des politiques d’immigration, les premières mesures en réponse à la crise sanitaire et pour l’aide à l’Albanie), n° 2 (mobilisation de crédits d’engagement dans le cadre du renforcement des mesures en réponse à la crise sanitaire et du déploiement de l’instrument de support à l’urgence), n° 3 (report du solde excédentaire de l’année antérieure) et n° 4 (intervention du Fonds de solidarité de l'Union européenne en Autriche, Italie, Espagne et Portugal), n°5 (support à la résilience aux réfugiés et aux communautés accueillantes en Jordanie et au Liban, support humanitaire d’urgence aux réfugiés en Turquie), n°6 (dépenses de relance passerelle : renforcement du fonds européen de développement durable, support de solvabilité aux investissements stratégiques, cohésion dans le cadre du fonds REACT-EU) ; n°7 (actualisation des bases et clés de contribution des États à la suite du comité consultatif des ressources propres (CCRP) de mai 2020, ainsi que budgétisation d’amendes et diminution du solde reporté) et n°8 (accélération des paiements de l’instrument de support à l’urgence et de la politique de cohésion en raison de l’initiative d’investissement en réponse au Covid-19) conduisent au total à une forte hausse du PSR-UE. Seuls les 5 premiers budgets rectificatifs ont été définitivement adoptés par l’autorité budgétaire. Sur la base de ces différents éléments, ainsi que divers ajustements techniques (corrections sur exercices antérieurs, recettes diverses), la prévision du PSR-UE est augmentée de + 1 873 M€ par rapport à la prévision inscrite en LFI ; elle est ainsi révisée à 23 353 M€.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2021 PRÉLÈVEMENT SUR LES RECETTES DE L'ÉTAT AU PROFIT DE L'UNION Prélèvements sur les recettes de l'État EUROPÉENNE Voies et Moyens I 135 -->
 
 Néanmoins, une incertitude importante pèse encore à ce stade de l’année sur la prévision de PSR-UE pour 2020. Celle-ci est liée au niveau exact d’exécution du budget 2020 de l’Union européenne, qui pourrait le moment venu faire l’objet d’un ajustement par la Commission (à la hausse ou à la baisse) ainsi qu’au produit des droits de douanes collectées aux frontières du marché unique dont la prévision a déjà été revue en forte baisse (- 3650 M€ au niveau UE).
 
@@ -5306,7 +5185,6 @@ Le prélèvement sur recettes au profit de l’Union européenne est évalué à
 # Fonds de concours
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Fonds de concours Voies et Moyens I FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS PLF 2021 -->
 
 ## FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -5487,14 +5365,12 @@ Le prélèvement sur recettes au profit de l’Union européenne est évalué à
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2021 FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS Fonds de concours Voies et Moyens I 141 -->
 
 <!-- p. 143 -->
 
 # Produit des impôts affectés à des personnes morales autres que l’État
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS PLF 2021 -->
 
 L’article 51-1° de la loi organique relative aux lois de finances (LOLF) du 1er août 2001 impose de faire figurer en annexe au projet de loi de finances de l’année la liste et l’évaluation par bénéficiaire ou catégorie de bénéficiaires des impositions de toutes natures affectées à des personnes morales autres que l’État.
 
@@ -5537,7 +5413,6 @@ Les symboles ou abréviations suivants signifient :
 - PLF : projet de loi de finances initiale ;
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2021 Produit des impôts affectés à des personnes morales autres que l’État FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS Voies et Moyens I 145 -->
 
 - LOLF : loi organique relative aux lois de finances ;
 
@@ -5570,7 +5445,6 @@ En loi de finances initiale pour 2012, le principe du plafonnement a été mis e
 À l’occasion de la loi de finances initiale pour 2013, le champ du plafonnement a été élargi à 12 nouvelles taxes affectées bénéficiant à 12 nouveaux bénéficiaires ou groupes de bénéficiaires. Cet élargissement a porté principalement sur les ressources affectées aux organismes consulaires (chambres de commerce et d’industrie, chambres de métiers et de l’artisanat, chambres d’agriculture, dont les ressources représentaient près de 84 % du montant global des nouvelles ressources plafonnées) conduisant à faire passer le périmètre des ressources plafonnées de 3,0 Md€ en 2012 à 5,1 Md€ en 2013. Une mesure complémentaire d’extension de périmètre des ressources affectées plafonnées a également été adoptée en loi du 29 décembre 2012 de finances rectificative pour 2012, portant le périmètre 2013 des ressources plafonnées à 5,2 Md€.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS PLF 2021 -->
 
 Dans la loi de finances initiale pour 2014, le mécanisme de plafonnement concernait 59 dispositifs pour un montant total de 5,6 Md€. Ont notamment été intégrées au champ d’application du mécanisme les ressources affectées à l’Autorité des marchés financiers (AMF) et à l’Autorité de contrôle prudentiel (ACPR). Une taxe supplémentaire, affectée à l’Agence nationale des titres sécurisés (ANTS), a été intégrée à l’occasion de la loi de finances rectificative pour 2014. Enfin quatre taxes supplémentaires, dont deux affectées à France Agrimer, une à l’Agence de services et de paiement (ASP) et une à l’Agence nationale de sécurité sanitaire de l’alimentation, de l’environnement et du travail (ANSES) ont été intégrées à l’occasion de la seconde loi de finances rectificative pour 2014.
 
@@ -5589,7 +5463,6 @@ En loi de finances initiale pour 2020, le principe du plafonnement a été éten
 Par ailleurs, les règles de gouvernance des finances publiques ont également évolué dans un objectif de rationalisation de la fiscalité affectée.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2021 Produit des impôts affectés à des personnes morales autres que l’État FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS Voies et Moyens I 147 -->
 
 Dans le prolongement des orientations de la loi de programmation des finances publiques (LPFP) pour les années 2014 à 2019, l’article 18 de la loi de programmation des finances publiques pour les années 2018 à 2022 prévoit que l'affectation d'une imposition de toutes natures à des tiers autres que les collectivités territoriales, les établissements publics de coopération intercommunale et les organismes de sécurité sociale ne peut être instituée ou maintenue que si elle répond à l'un des critères suivants :
 
@@ -5641,7 +5514,6 @@ Cette évolution s’explique notamment par :
 - la suppression de deux taxes dans le cadre du programme de suppression des taxes à faibles rendements.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS PLF 2021 -->
 
 <!-- tableau id=p148-t133 pages=148 -->
 - **Titre** : Taxes dont le plafond augmente aux termes du PLF 2021
@@ -5679,7 +5551,6 @@ Dans le cadre du PLF pour 2019, le Gouvernement s’est engagé, pour simplifier
 Après la suppression de 26 taxes par la loi de finances initiale pour 2019, 20 taxes par la loi de finances initiale pour 2020, 7 suppressions sont prévues dans le projet de loi de finances pour 2021.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2021 Produit des impôts affectés à des personnes morales autres que l’État FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS Voies et Moyens I 149 -->
 
 <!-- tableau id=p149-t114 pages=149 -->
 |  | Intitulé | Organismes affectataires |
@@ -5712,7 +5583,6 @@ Les principaux écrêtements constatés en 2019 concernent :
 - la fraction des produits de la vente de biens confisqués finançant l’Agence de gestion et de recouvrement des avoirs saisis et confisqués (0,1 Md€).
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS PLF 2021 -->
 
 ## RÉPARTITION PAR CATÉGORIE JURIDIQUE DU BÉNÉFICIAIRE
 
@@ -5760,7 +5630,6 @@ Une case est vide si aucun bénéficiaire n'existe pour la nature juridique en r
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2021 Produit des impôts affectés à des personnes morales autres que l’État TAXES AFFECTÉES PLAFONNÉES Voies et Moyens I 151 -->
 
 ## TAXES AFFECTÉES PLAFONNÉES
 
@@ -5865,10 +5734,8 @@ Le tableau suivant est un extrait de la "Liste des taxes affectées" dématéria
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2021 Produit des impôts affectés à des personnes morales autres que l’État TAXES AFFECTÉES PLAFONNÉES Voies et Moyens I 155 -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I TAXES AFFECTÉES PAR BÉNÉFICIAIRE PLF 2021 -->
 
 ## TAXES AFFECTÉES PAR BÉNÉFICIAIRE
 
@@ -5907,7 +5774,6 @@ Une case est grisée quand la taxe n'existe pas.
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2021 Produit des impôts affectés à des personnes morales autres que l’État TAXES AFFECTÉES PAR BÉNÉFICIAIRE Voies et Moyens I 157 -->
 
 <!-- tableau id=p157-t118 pages=157 -->
 | Description phytopharmaceutiques et à leurs adjuvants Art. 130 de la LFI 2007 - Taxe sur la vente des produits phytopharmaceutiques disposant d’une autorisation de mise sur le marché (AMM) article L. 253-8-2-VI du Code rural - Taxe sur les déclarations et notifications de produit du tabac Décret du 22 aout 2016 | Execution 2019 4 420 1 000 | (recettes nettes en milliers d'euros) Prévision Prévision 2020 2021 4 300 4 300 1 000 | (recettes nettes en milliers d'euros) Prévision Prévision 2020 2021 4 300 4 300 1 000 |
@@ -5925,7 +5791,6 @@ Une case est grisée quand la taxe n'existe pas.
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I TAXES AFFECTÉES PAR BÉNÉFICIAIRE PLF 2021 -->
 
 <!-- tableau id=p158-t118 pages=158 -->
 | Description Art. 1609 G du CGI (créée à compter de 2011) | Execution 2019 | (recettes nettes Prévision 2020 | en milliers d'euros) Prévision 2021 |
@@ -5944,7 +5809,6 @@ Une case est grisée quand la taxe n'existe pas.
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2021 Produit des impôts affectés à des personnes morales autres que l’État TAXES AFFECTÉES PAR BÉNÉFICIAIRE Voies et Moyens I 159 -->
 
 <!-- tableau id=p159-t118 pages=159 -->
 | Description | Execution 2019 | (recettes nettes Prévision 2020 | en milliers d'euros) Prévision 2021 |
@@ -5970,7 +5834,6 @@ Une case est grisée quand la taxe n'existe pas.
 Contribution sociale généralisée (CSG) Art L136-1 à L136-8 du Code de la sécurité sociale et art. 1600-0-C et 1600-0-D du CGI
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I TAXES AFFECTÉES PAR BÉNÉFICIAIRE PLF 2021 -->
 
 <!-- tableau id=p160-t118 pages=160 -->
 | Description | Execution 2019 | (recettes nettes Prévision 2020 | en milliers d'euros) Prévision 2021 |
@@ -6005,7 +5868,6 @@ FCATA (Fonds commun des accidents du travail agricole) jusqu'en 2016; CCMSA en 2
 Contribution forfaitaire des organismes assureurs et contribution forfaitaire des organismes participant à la
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2021 Produit des impôts affectés à des personnes morales autres que l’État TAXES AFFECTÉES PAR BÉNÉFICIAIRE Voies et Moyens I 161 -->
 
 <!-- tableau id=p161-t118 pages=161 -->
 | Description gestion du régime prévu par la loi n° 2001-1128 du 30 novembre 2001 Art. 1622 du CGI › CCMSA - non salariés branche vieillesse - Cotisation spéciale sur les boissons alcooliques Art. L. 245-7 du Code de la sécurité sociale et art. L. 731-3 du Code rural et de la pêche maritime - Droit de circulation sur les vins, cidres, poirés et hydromels Art. L. 438 du CGI et art. L. 731-3 du Code rural et de la pêche maritime - Droit de consommation sur les produits intermédiaires Art. 402 bis du CGI et art. L. 731-3 du Code rural et de la pêche maritime - Droit sur les bières et les boissons non alcoolisées Art. 520 A du CGI et art. L. 731-3 du Code rural et de la pêche maritime › CCMSA (non salariés-maladie) - Taxe sur les boissons sucrées Art. 1613 ter du CGI - Taxe sur les boissons édulcorées Art. 1613 quater du CGI | Execution 2019 › 1 983 572 717 228 113 533 64 811 1 088 000 › 456 689 417 662 39 027 | (recettes Prévision 2020 › 1 822 000 667 000 101 000 56 000 998 000 › 463 996 424 344 39 652 | nettes en milliers d'euros) Prévision 2021 › 1 885 000 699 000 102 000 55 000 1 029 000 › 468 172 428 163 40 009 |
@@ -6021,7 +5883,6 @@ Contribution forfaitaire des organismes assureurs et contribution forfaitaire de
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I TAXES AFFECTÉES PAR BÉNÉFICIAIRE PLF 2021 -->
 
 <!-- tableau id=p162-t118 pages=162 -->
 | (recettes nettes en milliers d'euros) Execution Prévision Prévision Description 2019 2020 2021 Fraction des Prélèvements sociaux sur les jeux prévus aux art. L137-20 à L137-22 du Code de la sécurité sociale Art. L137-24 du Code de la sécurité sociale | (recettes nettes en milliers d'euros) Execution Prévision Prévision Description 2019 2020 2021 Fraction des Prélèvements sociaux sur les jeux prévus aux art. L137-20 à L137-22 du Code de la sécurité sociale Art. L137-24 du Code de la sécurité sociale | (recettes nettes en milliers d'euros) Execution Prévision Prévision Description 2019 2020 2021 Fraction des Prélèvements sociaux sur les jeux prévus aux art. L137-20 à L137-22 du Code de la sécurité sociale Art. L137-24 du Code de la sécurité sociale | (recettes nettes en milliers d'euros) Execution Prévision Prévision Description 2019 2020 2021 Fraction des Prélèvements sociaux sur les jeux prévus aux art. L137-20 à L137-22 du Code de la sécurité sociale Art. L137-24 du Code de la sécurité sociale |
@@ -6038,7 +5899,6 @@ Contribution forfaitaire des organismes assureurs et contribution forfaitaire de
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2021 Produit des impôts affectés à des personnes morales autres que l’État TAXES AFFECTÉES PAR BÉNÉFICIAIRE Voies et Moyens I 163 -->
 
 <!-- tableau id=p163-t118 pages=163 -->
 | Execution Description 2019 Art. L. 723-3 du Code de la sécurité sociale - Contribution équivalente aux droits de plaidoirie 81 000 Art. L. 723-3 du Code de la sécurité sociale › CNAMTS - Contribution due par les laboratoires et les grossistes répartiteurs sur les ventes en gros aux officines pharmaceutiques Art. L. 138-1 à L. 138-9-1 du Code de la sécurité sociale - Contribution due par les laboratoires sur leurs dépenses de publicité Art. L. 245-1 à L. 245-5 du Code de la sécurité sociale - Contribution due par les entreprises fabriquant ou exploitant des dispositifs médicaux sur leurs dépenses de publicité Art. L. 245-5-1 à L. 245-5-5 du Code de la sécurité sociale - Contribution due par les entreprises exploitant des médicaments bénéficiant d'une AMM / Contribution sur le chiffre d'affaires des entreprises exploitant une ou plusieurs spécialités pharmaceutiques Art. L. 245-6 du Code de la sécurité sociale - Taxe sur les premières ventes de dispositifs médicaux Art. L. 245-5-5-1 du Code de la sécurité sociale - Taxe sur les premières ventes de médicaments et produits de santé Art. 1600-0 N du CGI - Taxe sur les boissons énergisantes Art. 1613 bis A du CGI - Fraction de Taxe de solidarité additionnelle (TSA) Art. L. 862-4 du Code de la sécurité sociale - Contribution sociale généralisée (CSG) Art L136-1 à L136-8 du Code de la sécurité sociale et art. 1600-0-C et 1600-0-D du CGI - Droits perçus au profit de la Caisse nationale de l'assurance maladie des travailleurs salariés (CNAMTS) en matière de produits de santé, taxe annuelle due par les laboratoires de biologie médicale Art. 1635 bis AE à AH du CGI, art. 5321-3 du Code de la santé publique et art. 1600-0 R du CGI - Contribution exceptionnelle des organismes complémentaires en santé aux dépenses liées à la gestion de l'épidémie de Covid-19 Art. 3 et 10 du PLFSS 2021 - Droit de licence sur la rémunération des débitants de tabacs Art. L. 568 du CGI et art. L.131-8 du Code de la sécurité sociale | Execution Description 2019 Art. L. 723-3 du Code de la sécurité sociale - Contribution équivalente aux droits de plaidoirie 81 000 Art. L. 723-3 du Code de la sécurité sociale › 75 477 931 252 000 125 000 44 698 408 230 34 000 3 Néant 2 349 000 71 795 000 78 000 392 000 | (recettes nettes en milliers d'euros) Prévision Prévision 2020 2021 81 000 81 000 › 71 985 931 252 000 125 000 44 698 408 230 34 000 3 Néant 2 094 000 67 563 000 78 000 1 000 000 387 000 | (recettes nettes en milliers d'euros) Prévision Prévision 2020 2021 81 000 81 000 › 77 917 931 252 000 125 000 44 698 408 230 34 000 3 Néant 2 308 000 73 794 000 78 000 500 000 374 000 |
@@ -6061,7 +5921,6 @@ Cotisation au profit des caisses d’assurances d’accidents agricoles d’Alsa
 Art. L.2333-92 et suiv. du Code général des collectivités territoriales
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I TAXES AFFECTÉES PAR BÉNÉFICIAIRE PLF 2021 -->
 
 <!-- tableau id=p164-t118 pages=164 -->
 | Execution Description 2019 - Taxe pour non-raccordement à l'égout - Participation pour le financement de l'assainissement collectif (PAC) 979 Art. L.1331-7 du Code de la santé publique - Taxes dans le domaine funéraire 6 150 Art. L.2223-22 du Code général des collectivités territoriales - Taxe locale sur la publicité extérieure 200 625 Art. 171 de la LME (Loi de modernisation de l'économie- Loi 2008-776 du 4 août 2008) | Execution Description 2019 - Taxe pour non-raccordement à l'égout - Participation pour le financement de l'assainissement collectif (PAC) 979 Art. L.1331-7 du Code de la santé publique - Taxes dans le domaine funéraire 6 150 Art. L.2223-22 du Code général des collectivités territoriales - Taxe locale sur la publicité extérieure 200 625 Art. 171 de la LME (Loi de modernisation de l'économie- Loi 2008-776 du 4 août 2008) | (recettes nettes en milliers d'euros) Prévision Prévision 2020 2021 979 979 6 150 6 150 200 625 200 625 | (recettes nettes en milliers d'euros) Prévision Prévision 2020 2021 979 979 6 150 6 150 200 625 200 625 |
@@ -6080,7 +5939,6 @@ Art. L.2333-92 et suiv. du Code général des collectivités territoriales
 Redevances pour prélèvement sur la ressource en eau, pour pollution de l'eau, pour modernisation des réseaux de collecte, pour pollutions diffuses, pour stockage d'eau en période d'étiage, pour obstacle sur les cours
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2021 Produit des impôts affectés à des personnes morales autres que l’État TAXES AFFECTÉES PAR BÉNÉFICIAIRE Voies et Moyens I 165 -->
 
 <!-- tableau id=p165-t118 pages=165 -->
 | Description d'eau et pour protection du milieu aquatique dans les DOM Art L213-13 et L213-14 (§ II) du Code de l'environnement | Execution 2019 | (recettes nettes Prévision 2020 | en milliers d'euros) Prévision 2021 |
@@ -6102,7 +5960,6 @@ Redevances pour prélèvement sur la ressource en eau, pour pollution de l'eau, 
 Redevance proportionnelle sur l'énergie hydraulique
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I TAXES AFFECTÉES PAR BÉNÉFICIAIRE PLF 2021 -->
 
 <!-- tableau id=p166-t118 pages=166 -->
 | Description Loi du 16 octobre 1919 › Départements (part départementale) - Taxe d’aménagement Art L.331-3 du Code de l’urbanisme (créée à/c du 1ermars 2012, art. 28 LFR 2010) - Droits départementaux d'enregistrement sur les mutations à titre onéreux d'immeubles Art 1594 A du CGI - Taxe additionnelle départementale à la taxe de séjour Art. L3333-1 du Code général des collectivités territoriales - Droit départemental de passage sur les ouvrages d'art reliant le continent aux îles maritimes Art. L.173-3 du Code de la voirie routière et art. L.321-11 du Code de l'environnement - Taxe intérieure de consommation sur les produits énergétique (TICPE) - Fractions transférées en compensation du transfert du RMI/RSA et dans le cadre de l'acte II de la décentralisation Art. 59 de la LFI 2004, art. 38 de la LFI 2012 et art. 39 de la LFI 2012 - Taxe sur les conventions d'assurance Art. 1001 du CGI et art. 52 de la LFI 2004 - Taxe départementale de publicité foncière sur les mutations à titres onéreux Art. 1594 A du CGI - Taxe départementale additionnelle à certains droits d'enregistrement Art. 1595 du CGI - Taxe départementale des espaces naturels sensibles Art L.142-2 à L.142-5 du Code de l'urbanisme - substituée à/c du 1er mars 2012 par la part départementale de la TA | Execution 2019 › 27 415 353 553 937 421 916 49 943 45 378 5 826 472 7 520 212 12 850 553 146 943 Néant | (recettes nettes Prévision 2020 › 27 415 353 553 937 421 916 49 943 45 378 5 826 472 7 520 212 12 850 553 146 943 Néant | en milliers d'euros) Prévision 2021 › 27 415 353 553 937 421 916 49 943 45 378 5 826 472 7 520 212 12 850 553 146 943 Néant |
@@ -6117,7 +5974,6 @@ Redevance proportionnelle sur l'énergie hydraulique
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2021 Produit des impôts affectés à des personnes morales autres que l’État TAXES AFFECTÉES PAR BÉNÉFICIAIRE Voies et Moyens I 167 -->
 
 <!-- tableau id=p167-t118 pages=167 -->
 | Description - Taxe annuelle sur les locaux à usage de bureaux, les locaux commerciaux, les locaux de stockage et les surfaces de stationnement annexées à ces catégories de locaux perçue dans la région Ile-de-France Art. 231 ter du CGI (affectation partielle art. L4414-7 du Code général des collectivités locales) - Redevance pour création de bureaux ou de locaux de recherche en région Ile-de-France Art. L.520-1 à L.520-11 du Code de l'urbanisme › Régions de la Guadeloupe, de la Martinique, de la Guyane et de la Réunion - Taxe spéciale de consommation sur les carburants Art. 266 quater du Code des douanes - Taxe due par les entreprises de transport public aérien et maritime sur les passagers embarqués Art. 285 ter du Code des douanes - Droits assimilés au droit d'octroi de mer sur les rhums et spiritueux à base d'alcool de cru Art. L 4434-1 du Code général des collectivités territoriales et lois n° 63-778 du 31/07/63 et n° 72-1147 du 23/12/72 | Execution 2019 Néant Néant › 569 239 558 547 6 600 4 093 | (recettes nettes en milliers d'euros) Prévision Prévision 2020 2021 Néant Néant Néant Néant › 496 262 485 570 6 600 4 093 | (recettes nettes en milliers d'euros) Prévision Prévision 2020 2021 Néant Néant Néant Néant › 560 744 550 052 6 600 4 093 |
@@ -6145,7 +6001,6 @@ Taxe additionnelle à la taxe foncière sur les propriétés non baties, pour fr
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I TAXES AFFECTÉES PAR BÉNÉFICIAIRE PLF 2021 -->
 
 <!-- tableau id=p168-t118 pages=168 -->
 | Execution Description 2019 Art. L. 6331-48 du Code du travail - PEFPC : Participation au financement de la formation des professions non salariées (à l'exception des artisans et des exploitants agricoles et des contributions spéciales) correspondant à 0,15% du montant annuel du 176 893 plafond de la sécurité sociale Art. L. 6331-48 du Code du travail › CFA - Centres de formation des apprentis - Taxe d'apprentissage - Part du quota réservée au financement des CFA Art. L6241-1 et suiv. du Code du travail et art. 1599ter A et suiv. du CGI - Contribution supplémentaire à l'apprentissage - versements aux CFA Article 1609 quinvicies du CGI | Execution Description 2019 Art. L. 6331-48 du Code du travail - PEFPC : Participation au financement de la formation des professions non salariées (à l'exception des artisans et des exploitants agricoles et des contributions spéciales) correspondant à 0,15% du montant annuel du 176 893 plafond de la sécurité sociale Art. L. 6331-48 du Code du travail › 899 993 899 993 Néant | (recettes nettes en milliers d'euros) Prévision Prévision 2020 2021 176 893 176 893 › Néant | (recettes nettes en milliers d'euros) Prévision Prévision 2020 2021 176 893 176 893 › Néant |
@@ -6162,7 +6017,6 @@ Taxe additionnelle à la taxe foncière sur les propriétés non baties, pour fr
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2021 Produit des impôts affectés à des personnes morales autres que l’État TAXES AFFECTÉES PAR BÉNÉFICIAIRE Voies et Moyens I 169 -->
 
 <!-- tableau id=p169-t118 pages=169 -->
 | Description Art. L6241-1 et suiv. du Code du travail et art. 1599ter A et suiv. du CGI | Execution 2019 | (recettes nettes Prévision 2020 | en milliers d'euros) Prévision 2021 |
@@ -6185,7 +6039,6 @@ Taxe additionnelle à la taxe foncière sur les propriétés non baties, pour fr
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I TAXES AFFECTÉES PAR BÉNÉFICIAIRE PLF 2021 -->
 
 <!-- tableau id=p170-t118 pages=170 -->
 | (recettes nettes en milliers d'euros) Execution Prévision Prévision Description 2019 2020 2021 PEFPC : Participation au financement de la formation des professions non salariées (Entreprises du Vivant, agriculture) correspondant à 0,15% du montant annuel du plafond de la SS Art. L. 6331-53 du Code du travail (agrément conjoint travail et peche) | (recettes nettes en milliers d'euros) Execution Prévision Prévision Description 2019 2020 2021 PEFPC : Participation au financement de la formation des professions non salariées (Entreprises du Vivant, agriculture) correspondant à 0,15% du montant annuel du plafond de la SS Art. L. 6331-53 du Code du travail (agrément conjoint travail et peche) | (recettes nettes en milliers d'euros) Execution Prévision Prévision Description 2019 2020 2021 PEFPC : Participation au financement de la formation des professions non salariées (Entreprises du Vivant, agriculture) correspondant à 0,15% du montant annuel du plafond de la SS Art. L. 6331-53 du Code du travail (agrément conjoint travail et peche) | (recettes nettes en milliers d'euros) Execution Prévision Prévision Description 2019 2020 2021 PEFPC : Participation au financement de la formation des professions non salariées (Entreprises du Vivant, agriculture) correspondant à 0,15% du montant annuel du plafond de la SS Art. L. 6331-53 du Code du travail (agrément conjoint travail et peche) |
@@ -6209,7 +6062,6 @@ Taxe additionnelle à la taxe foncière sur les propriétés non baties, pour fr
 Taxe pour le développement des industries des matériaux de construction regroupant les industries du béton,
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2021 Produit des impôts affectés à des personnes morales autres que l’État TAXES AFFECTÉES PAR BÉNÉFICIAIRE Voies et Moyens I 171 -->
 
 <!-- tableau id=p171-t118 pages=171 -->
 | Description de la terre cuite et des roches ornementales et de construction Art. 71 F de la LFR 2003 | Execution 2019 | (recettes nettes Prévision 2020 | en milliers d'euros) Prévision 2021 |
@@ -6233,7 +6085,6 @@ Taxe pour le développement des industries des matériaux de construction regrou
 Etablissement public foncier local des collectivités de Côte-d'Or 3 940 3 600 2 700
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I TAXES AFFECTÉES PAR BÉNÉFICIAIRE PLF 2021 -->
 
 <!-- tableau id=p172-t118 pages=172 -->
 | (recettes nettes en milliers d'euros) Execution Prévision Prévision Description 2019 2020 2021 Taxes spéciales d'équipement Art. 1607 bis,1607 Ter, 1608, 1609, 1609 B, 1609C, 1609D, 1609 F du CGI et art. L321-1 et L324-1 du Code de l'urbanisme | (recettes nettes en milliers d'euros) Execution Prévision Prévision Description 2019 2020 2021 Taxes spéciales d'équipement Art. 1607 bis,1607 Ter, 1608, 1609, 1609 B, 1609C, 1609D, 1609 F du CGI et art. L321-1 et L324-1 du Code de l'urbanisme | (recettes nettes en milliers d'euros) Execution Prévision Prévision Description 2019 2020 2021 Taxes spéciales d'équipement Art. 1607 bis,1607 Ter, 1608, 1609, 1609 B, 1609C, 1609D, 1609 F du CGI et art. L321-1 et L324-1 du Code de l'urbanisme | (recettes nettes en milliers d'euros) Execution Prévision Prévision Description 2019 2020 2021 Taxes spéciales d'équipement Art. 1607 bis,1607 Ter, 1608, 1609, 1609 B, 1609C, 1609D, 1609 F du CGI et art. L321-1 et L324-1 du Code de l'urbanisme |
@@ -6256,7 +6107,6 @@ Etablissement public foncier local des collectivités de Côte-d'Or 3 940 3 60
 Taxes spéciales d'équipement Art. 1607 bis,1607 Ter, 1608, 1609, 1609 B, 1609C, 1609D, 1609 F du CGI et art. L321-1 et L324-1 du Code
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2021 Produit des impôts affectés à des personnes morales autres que l’État TAXES AFFECTÉES PAR BÉNÉFICIAIRE Voies et Moyens I 173 -->
 
 <!-- tableau id=p173-t118 pages=173 -->
 | Description de l'urbanisme | Execution 2019 | (recettes nettes Prévision 2020 | en milliers d'euros) Prévision 2021 |
@@ -6275,7 +6125,6 @@ Taxes spéciales d'équipement Art. 1607 bis,1607 Ter, 1608, 1609, 1609 B, 1609C
 # Mesures fiscales adoptées depuis le dépôt du précédent PLF
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Mesures fiscales adoptées depuis le dépôt du précédent PLF Voies et Moyens I TAXES AFFECTÉES PAR BÉNÉFICIAIRE PLF 2021 -->
 
 <!-- tableau id=p176-t128 pages=176 -->
 | Impôt / Loi /Mesure fiscale | 2020 | 2021 | 2022 | (en 2023 | milliers d'euros) 2024 |

@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2019
 
@@ -88,7 +87,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: LA POLITIQUE TRANSVERSALE -->
 
 # Justice des mineurs
 
@@ -97,7 +95,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### JUSTICE DES MINEURS
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Justice des mineurs DPT LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### LISTE DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -116,7 +113,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 la justice Secrétaire générale du ministère de la justice
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Justice des mineurs DPT 9 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE
 
@@ -141,7 +137,6 @@ Aux termes du décret du 9 juillet 2008 relatif à l’organisation du ministèr
 [^2]: 2 Circulaire du 19 avril 2017 relative à la protection judiciaire de l’enfant.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Justice des mineurs DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Aux termes de l’article L. 112-3 du CASF, la protection de l’enfance « vise à garantir la prise en compte des besoins fondamentaux de l’enfant, à soutenir son développement physique, affectif, intellectuel et social et à préserver sa santé, sa sécurité, sa moralité et son éducation, dans le respect de ses droits ». Elle comprend la protection administrative et la protection judiciaire :
 
@@ -166,7 +161,6 @@ Ils permettent ainsi de réintroduire de la souplesse et de la lisibilité dans 
 [^3]: 3 Les dépenses nettes d’aide sociale à l’enfance sont évaluées à 7,6 milliards d’euros en 2016 par la DREES, soit en moyenne 22 % des dépenses des départements. Source : Études et résultats n° 1049, Faible hausse des dépenses d’aide sociale départementale en 2016, DREES, janvier 2018.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Justice des mineurs DPT 11 -->
 
 Ensuite l’article 33 de la loi sécurité publique du 28 février 2017 a modifié l’article 22 de l’ordonnance du 2 février 1945 afin de mettre cet article en conformité avec la décision du Conseil constitutionnel du 9 décembre 2016 ayant déclaré inconstitutionnelle la possibilité pour les juridictions de jugement de prononcer l’exécution provisoire de peines privatives de liberté4. La possibilité d’une exécution provisoire des sanctions ou des mesures éducatives est ainsi désormais garantie, afin d’assurer la prise en charge éducative d’un mineur sans rupture sans toutefois que le droit de l’exécution applicable soit plus attentatoire aux libertés que celui des majeurs.
 
@@ -189,7 +183,6 @@ Améliorer la qualité et l'efficacité de la justice Optimiser l'emploi des moy
 [^4]: 4 Cf. annexe 1 : principales dispositions relatives à la justice des mineurs.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Justice des mineurs DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### SAUVEGARDER LES INTÉRÊTS DES ENFANTS EN DANGER
 
@@ -212,7 +205,6 @@ Le décret du 26 avril 2016 relatif à l’accès au droit, à l’organisation 
 [^6]: 6 ONPE, douzième rapport au Gouvernement et au Parlement, décembre 2017, p 25.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Justice des mineurs DPT 13 -->
 
 De plus le suivi de l’enfant confié est renforcé, car les services de l’ASE sont tenus d’informer le juge des enfants au moins un mois avant de modifier le lieu de placement de l’enfant (sauf urgence ou pour les placements de moins de 2 ans auprès d’une même personne ou d’un même établissement, d’enfants de deux ans révolus lorsque la modification est prévue dans le projet pour l’enfant, article L.223-3 du CASF). Par ailleurs, la situation des mineurs confiés sera évaluée plus systématiquement au sein de commissions d’examen de la situation et du statut des enfants confiés (article L. 223-1 du CASF) qui examinent chaque année (tous les 6 mois pour les enfants de moins de 2 ans), la situation des enfants en risque de délaissement ou dont le statut ne paraît plus adapté. Du fait de sa composition pluridisciplinaire et interinstitutionnelle (État, direction départementale de la cohésion sociale, ASE, justice (siège ou parquet), médecin, pédopsychiatre, cadre éducatif SAH, association départementale d’entraide des personnes accueillies en protection de l’enfance), elle est le creuset d’une culture commune justice-ASE destinée à faciliter le dialogue. L’ASE sera en effet une force de proposition pour l’évolution du statut. Elle donnera des éléments d’évaluation au juge des enfants qui pourra saisir le parquet d’une proposition de délégation d’autorité parentale, de retrait ou de déclaration judiciaire de délaissement, à charge pour le parquet de saisir ensuite le juge compétent. Enfin, pour favoriser la qualité dans la prise en charge de l’enfance en danger, l’État (DPJJ) accompagne les départements dans la mise en place de l’évaluation de l’activité des structures, par la conduite de contrôles de fonctionnement conjoints. La protection des mineurs non accompagnés (MNA)
 
@@ -229,7 +221,6 @@ En 2017, afin d’engager une réflexion sur des points de difficulté rencontr�
 La DPJJ participe au suivi du plan national de lutte contre la traite des êtres humains, en lien avec la mission interministérielle pour la protection des femmes contre les violences et la lutte contre la traite des êtres humains (MIPROF), ainsi qu’au suivi du dispositif expérimental parisien ; la MMNA concourt à la réflexion sur l’extension de ce dernier à l’échelle nationale.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Justice des mineurs DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Enfin, les modalités d’organisation du comité de suivi du dispositif, présidé par la garde des Sceaux, sont définies par l’arrêté du 23 septembre 2016 : cette instance est composée de départements, des ministères de la justice, de l’intérieur, de la solidarité et de la santé, et de l’outre-mer, ainsi que d’associations impliquées dans la protection de l’enfance.
 
@@ -262,7 +253,6 @@ La contribution des RLC à la prise en charge des mineurs radicalisés se situe 
 La DPJJ a fait le choix de ne pas spécialiser ses établissements et services et de ne pas regrouper les mineurs radicalisés au sein de mêmes lieux de placement. D’une part, parce que l’entre soi comporte un risque de prosélytisme et d’enfermement, d’autre part, parce que la relation au groupe de pairs est perçue comme un véritable levier pour réinsérer ces jeunes dans une dynamique sociale de partage et d’échange. La note du 10 février 2017, relative à la prise en charge des mineurs radicalisés ou en danger de radicalisation est en cours d’actualisation suite à des auditions de différents professionnels en lien avec la problématique de radicalisation.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Justice des mineurs DPT 15 -->
 
 La DPJJ s’inscrit contre les logiques de rupture et veille à prévenir les phénomènes de contagion psychique et de prosélytisme. Ainsi, la spécificité liée au phénomène de radicalisation violente nécessite une vigilance accrue des professionnels qui s’appuie sur les modalités d’interventions suivantes :
 
@@ -297,7 +287,6 @@ Ce dispositif repose sur plusieurs textes :
 - la circulaire DACG-DPJJ du 8 juin 2018 relative au suivi des mineurs de retour de zone d’opérations de groupements terroristes.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Justice des mineurs DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Ces textes s’articulent autour de la déclinaison de la loi du 28 février 2017 relative à la sécurité publique, qui prévoit une expérimentation de trois ans autorisant des prises en charge conjointes par les services de l’ASE et de la PJJ. L’objectif est de soutenir la prise en charge de ce public par une analyse pluridisciplinaire des situations.
 
@@ -331,7 +320,6 @@ Précisions méthodologiques
 Source des données : DGCS - Groupement d’intérêt public enfance en danger (GIPED). Enquête annuelle sur échantillon représentatif. Le pourcentage est calculé au 31 décembre de l’année de référence, sauf pour l’année en cours (actualisation au 15 juillet 2018). Mode de calcul Premier sous-indicateur : nombre d’appels traités par un écoutant du SNATED / nombre d’appels décrochés par le pré-accueil du SNATED. Second sous-indicateur : nombre d’appels transmis aux conseils départementaux / nombre d’appels traités par un écoutant.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Justice des mineurs DPT 17 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -340,7 +328,6 @@ Le sous-indicateur (taux d’appels traités par un écoutant du SNATED pour 100
 Le second sous-indicateur permet de mesurer la proportion d’appels reçus par le SNATED qui peuvent donner lieu à une action des conseils départementaux au titre de leur compétence en matière de protection de l’enfance. Les prévisions ont été ajustées pour le premier à 49 % pour 2018 et 49,5 % pour 2019. La cible 2020 confirme la stabilisation du niveau de ces indicateurs.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Justice des mineurs DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### ADAPTER LA RÉPONSE PÉNALE ET TRAVAILLER À LA RÉINSERTION SOCIALE DES MINEURS DÉLINQUANTS
 
@@ -369,7 +356,6 @@ Parallèlement, la DPJJ a préparé, en concertation avec la direction des affai
 [^7]: 7 Principe fondamental reconnu par les lois de la République, dégagé par le Conseil constitutionnel, décision n° 2002-461 DC du 29 août 2002, saisi sur la constitutionnalité de la loi du 9 septembre 2002 d’orientation et de programmation pour la justice (LOPJ).
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Justice des mineurs DPT 19 -->
 
 Cette circulaire a pour objectif d’assurer une meilleure individualisation des réponses judiciaires à la délinquance des mineurs, de favoriser la continuité et la cohérence des parcours judiciaires des jeunes, de même que le respect des droits des mineurs et des victimes, en articulant les réponses éducatives et judiciaires dès le stade des alternatives aux poursuites et ce, jusqu’à l’exécution des mesures et des peines. Par ailleurs, cette circulaire et son annexe ont vocation à renforcer les références communes des magistrats et des professionnels de la DPJJ. Elles mettent l’accent sur la spécialisation des acteurs de la justice des mineurs (parquetiers et délégués du procureur de la République), l’investissement des acteurs judiciaires dans le cadre des instances partenariales, l’individualisation de la réponse et l’effectivité de l’exécution des peines.
 
@@ -392,7 +378,6 @@ La réinsertion sociale des mineurs délinquants implique une prise en charge co
 Ces préoccupations sont celles de la DPJJ et des acteurs qui travaillent en lien avec elle à l’exécution des mesures ordonnées par les magistrats ; la DPJJ a d’ailleurs rappelé par une note du 24 février 2016 l’engagement de tous les professionnels dans les parcours d’insertion pour les jeunes qui lui sont confiés. Cette préoccupation est centrale à toutes les prises en charge.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Justice des mineurs DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Les publics cibles de cette politique transversale font depuis 2012 l’objet d’une attention renforcée dans les politiques interministérielles d’inclusion sociale, en particulier celles tournées vers la jeunesse. Ils sont notamment priorisés aux côtés d’autres publics fragiles dans les dispositifs d’accompagnement social et d’accès au droit commun. Les jeunes sous protection judiciaire cumulent en effet de nombreuses difficultés familiales et sociales. Leur profil est également marqué par des ruptures scolaires, un manque de qualification et souvent l’absence d’un projet professionnel défini. L’accompagnement proposé dans un cadre pénal vise prioritairement la réinsertion scolaire et professionnelle de ces jeunes et leur inscription dans les dispositifs de droit commun à même de garantir leur insertion sociale (santé, accès aux droits, accès au logement).
 
@@ -427,7 +412,6 @@ Source des données :
 Cadres du parquet.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Justice des mineurs DPT 21 -->
 
 Mode de calcul :
 
@@ -466,7 +450,6 @@ Si la cible 2020 reste atteignable, l’équilibre actuel affiché par les tribu
 Concernant les mineurs, la baisse des affaires poursuivables est de -7 % (-10 500 affaires), avec également un retour à un niveau de traitement plus proche de celui de 2015, après une année 2016 atypique. Le taux de recours aux mesures alternatives redescend à 56 % en 2017, pour 60,5 % en 2016 et 57 % en 2015.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Justice des mineurs DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Pour la trajectoire 2018-2020, la cible fixée pour 2020 reste cohérente, dans la mesure où les alternatives aux poursuites restent une priorité dans les affaires concernant des mineurs. Toutefois, on constate que les poursuites de mineurs devant le juge des enfants ou le tribunal des enfants (49 000 en 2017, 48 000 en 2016, et 47000 en 2015), ainsi que celles devant un juge d’instruction (1 816 en 2017, pour 1 724 en 2015 et 1 664 en 2015), sont en constante augmentation, signe d’une évolution vers des actes plus graves commis par les mineurs, ce qui impacte à la baisse les possibilités de diriger ces mineurs vers des mesures alternatives et qui rend dès lors plus difficile l’atteinte de la cible 2020, sans que cette dernière apparaisse encore inatteignable.
 
@@ -508,7 +491,6 @@ Cet indicateur mesure la réactivité dans la mise en œuvre des décisions judi
 - Le sous-indicateur 1 est relatif à l’ensemble des mesures de milieu ouvert et d’investigation. Il porte sur les délais strictement imputables aux services éducatifs. Ce sous-indicateur est un agrégat qui porte sur une quinzaine de mesures, certaines étant mises en œuvre plus rapidement que d’autres. Les délais de prise en charge sont conformes à la cible pour les mises sous protection judiciaire, liberté surveillée, sursis avec mise à l’épreuve, suivis socio-judiciaires, travaux d’intérêt général, aménagements de peine et mesures d’activité de jour. Ils dépassent la cible pour les libertés surveillées préjudicielles, réparations, sanctions éducatives, contrôles judiciaires et stages.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Justice des mineurs DPT 23 -->
 
 - Le sous-indicateur 2 est relatif à l’ensemble des mesures de milieu ouvert et d’investigation prises dans un cadre pénal et soumises à l’article 12-3 de l’ordonnance du 2 février 1945 relative aux mineurs délinquants. L’objectif de cette nouvelle disposition législative est de renforcer la célérité et la qualité de l’action éducative menée à la suite du prononcé d’une décision de justice. Depuis le 1er janvier 2014, les services éducatifs ont vocation à recevoir et à prendre en charge le jeune et sa famille dans un délai de 5 jours à compter de la délivrance par le greffe d’une convocation au mineur et à sa famille. La mise en œuvre des mesures soumises à l’article 12-3 de l’ordonnance de 1945 n’a pas encore produit tous ses effets : les délais de mise à exécution des décisions des juges des enfants dépendent de la mise à disposition d’outils d’agendas partagés qui ne sont pas généralisés aujourd’hui.
 
@@ -539,7 +521,6 @@ Dans le prolongement de sa note d’orientation du 30 septembre 2014, la DPJJ fa
 Il convient de noter que les données de parcours sont très peu renseignées par les personnels éducatifs dans le logiciel GAME aujourd’hui (scolarité, formation professionnelle, emploi) et quand elles sont renseignées, elles sont peu mises à jour. Le projet de refonte du système d’information de la PJJ, avec l’application PARCOURS devrait permettre une plus grande incitation des personnels éducatifs à s’emparer de l’outil pour le suivi des mineurs dont ils ont la charge grâce notamment à un module d’évaluation de la prise en charge ainsi qu’à un module de rédaction/validation des écrits professionnels.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Justice des mineurs DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### INDICATEUR 3.3 Part des jeunes âgés de moins de 17 ans à la clôture d’une mesure pénale qui n’ont ni récidivé, ni réitéré dans l’année qui a suivi [Programme 182]
 
@@ -574,7 +555,6 @@ La prévention de la récidive et de la réitération est un des objectifs majeu
 L’article 17 de la loi n° 2016-297 du 14 mars 2016 relative à la protection de l’enfant prévoit qu’un protocole est conclu entre le président du conseil départemental, le préfet et l’ensemble des institutions et organismes concernés afin de mieux préparer et mieux accompagner l’accès à l’autonomie des jeunes sortant des dispositifs de l’aide sociale à l’enfance (ASE) ou de la PJJ. Ce protocole organise le partenariat entre les acteurs afin d’offrir aux jeunes de 16 à 21 ans une réponse globale en matière éducative, culturelle, sociale, de santé, de logement, de formation, d’emploi et de ressources. L’objectif est de favoriser au sein de ces territoires et au-delà des dispositifs spécifiques de prises en charge, l’émergence d’une approche globale de l’accompagnement, ainsi que de nouveaux modes de gouvernance et de coopération entre les acteurs locaux afin de favoriser l’accès des jeunes les plus vulnérables aux dispositifs de droit commun pour prévenir les risques de précarisation et de ruptures.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Justice des mineurs DPT 25 -->
 
 Enfin, un effort particulier sera fait en matière de gouvernance institutionnelle : parachèvement de la clarification des cadres hiérarchiques et fonctionnels, poursuite d’un management porteur de sens et centré sur la mise en œuvre de la continuité des parcours des jeunes.
 
@@ -585,7 +565,6 @@ Dans l’attente de la reconstitution du panel des mineurs, la DPJJ travaille su
 L’absence d’interfaçage entre CASSIOPEE et PARCOURS ainsi qu’entre PARCOURS et GENESIS limitera dans un premier temps ces analyses aux seules prises en charge PJJ (alors que les services PJJ ne se voient confier, par exemple, que 12 % des mineurs concernés par une alternative aux poursuites).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Justice des mineurs DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### OPTIMISER LES MOYENS DÉVOLUS À LA JUSTICE DES MINEURS
 
@@ -630,7 +609,6 @@ Pour la Cour de cassation, il s’agit du calcul du délai moyen entre la date d
 Pour les autres juridictions, cet indicateur mesure la moyenne des délais de traitement de toutes les affaires terminées dans l’année, en ne tenant pas compte des procédures courtes (référés, ordonnances sur requêtes, activités civile du juge des libertés et de la détention) par décision au fond ou non.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Justice des mineurs DPT 27 -->
 
 Le délai de traitement correspond à la durée, en nombre de mois, des affaires entre la date de la saisine de la juridiction et la date de la décision la dessaisissant.
 
@@ -667,7 +645,6 @@ Toutefois, la pérennité de ces résultats n'est pas acquise, l'activité de la
 Au premier trimestre 2018, l'effectif des magistrats en maintien d'activité en surnombre affectés aux chambres civiles fléchit de près de 50 % en mars par rapport à l'effectif moyen constaté sur la même période entre 2014 et 2017. En conséquence, de janvier à mars 2018 l'effectif des magistrats du siège a diminué, pour se situer à 211 ETPT, contre 220,1 au 31 décembre 2017. Il s'agit du plus bas niveau depuis 2014.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Justice des mineurs DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Pour 2018, l'effectif en équivalent temps plein des magistrats du siège a baissé de 3 % par rapport à la réalisation 2017 (220,16 ETPT) pour atteindre 213,36 ETPT. Cette baisse résulte en partie d'une diminution annuelle de 24 % du nombre des magistrats en maintien d'activité en surnombre affectés aux chambres civiles.
 
@@ -696,7 +673,6 @@ Ce déstockage a pour effet une augmentation du nombre des affaires nouvelles de
 Dans le cadre de cette réforme, il convient également d’évoquer la situation de la Cour nationale de l'incapacité et de la tarification de l'assurance des accidents du travail (CNITAAT), juridiction unique par sa composition et ses attributions. Alors que la loi du 18 novembre 2016 précitée avait prévu sa suppression au 1 er janvier 2019 au même titre que les TCI dont elle connaît en appel des décisions, le Gouvernement vient, conformément à l'habilitation que le législateur lui avait accordé, d'aménager cette suppression en maintenant cette cour pour une durée de deux années supplémentaires. La CNITAAT continuera ainsi à juger les affaires dont elle aura été saisie avant le 1er janvier 2019. Ce maintien provisoire aura pour effet immédiat d'éviter le transfert aux cours d'appel spécialement désignées d'un stock de près de 20 000 affaires.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Justice des mineurs DPT 29 -->
 
 Si la baisse des affaires nouvelles, constatée pour la première fois en 2017, perdure, les effets sur l’âge moyen du stock devraient être perçus rapidement. Les juridictions bénéficieront de marges de manœuvre qui étaient inexistantes auparavant .Toutefois toute amélioration sensible sur l’âge moyen du stock se traduira par une hausse des délais de traitement.
 
@@ -727,7 +703,6 @@ En termes de traitement des flux, l’année 2017 représente, comme pour les co
 Ainsi, les affaires nouvelles ont diminué de -6 %, atteignant le plus bas niveau de ces six dernières années, essentiellement du fait du transfert des divorces par consentement mutuel devant les notaires (102 000 ruptures d’union en 2017 pour 172 500 en 2016 soit -41 %).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Justice des mineurs DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Les affaires terminées ont également diminué (-2,5 % soit -23 000) mais en moindre proportion, ce qui a permis, pour la première fois depuis 2012, de déstocker un nombre significatif d’affaires (-15 000, soit -2,5 %). Concernant les ruptures d’union, le niveau de traitement a également diminué, mais de façon moins nette, les chambres de la famille ayant profité du transfert aux notaires des divorces par consentement mutuel pour apurer une partie de leur stock.
 
@@ -754,7 +729,6 @@ Projet emblématique à cet égard, Portalis, futur portail d’accès du justic
 Aujourd’hui au vu des échéances à venir, et malgré l’externalisation de certaines activités, il apparaît difficile d’envisager d’ici 2020 une nette amélioration du délai de traitement. C’est pourquoi la trajectoire proposée reste prudente.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Justice des mineurs DPT 31 -->
 
 ### 1.1.4. Juges des enfants
 
@@ -791,7 +765,6 @@ Les juges d’instance risquent d’être un peu moins soutenus par les juges de
 Le transfert vers les juges du tribunal de grande instance de la compétence de juge départiteur, mis en place par la loi pour la croissance, l'activité et l'égalité des chances économiques du 6 août 2015, charge particulièrement lourde dans la mesure où il s’agit d’arbitrer dans des affaires de droit du travail souvent complexe, allège également les juges d’instance.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Justice des mineurs DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 De même, depuis le 1ernovembre 2017, les procédures de PACS sont traitées intégralement par les officiers d’état civil, ce qui est de nature à alléger la charge de travail des fonctionnaires, qui peuvent se reporter sur des activités dont le suivi était jusqu’alors plus difficile, comme le suivi des dossiers de tutelles (contrôle des comptes de gestion, renouvellement des mesures).
 
@@ -822,7 +795,6 @@ Ces mesures devraient prolonger une tendance à la baisse du délai moyen de tra
 Face à la situation particulièrement tendue de la plupart des conseils de prud’hommes (longueur des délais de traitement, importance du volume et de l’âge des stocks), le Gouvernement a engagé une réforme d’ensemble de la justice du travail dans le cadre de la loi n° 2015-990 du 6 août 2015 pour la croissance, l’activité et l’égalité des chances économiques et du décret n° 2016-660 du 20 mai 2016 relatif à la justice prud'homale et au traitement judiciaire du contentieux du travail.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Justice des mineurs DPT 33 -->
 
 Cette réforme a pour objectif d’améliorer le fonctionnement de la juridiction prud’homale en agissant sur plusieurs axes.
 
@@ -855,7 +827,6 @@ Concernant les autres indicateurs, les constats fin 2017 s’inscrivent dans la 
 Le délai de traitement hors référés continue à progresser : il est de 17,3 mois. Cette nouvelle hausse (+0,3 mois) est sensiblement la même que celle de 2016 (+0,4 mois). A l’inverse de 2016, elle concerne les affaires jugées en départage pour lesquelles les délais de traitement augmente fortement (+ 2,8 mois) et passe à 32 mois. A l’inverse le délai moyen de traitement pour les affaires jugées en formation paritaire diminue de 0,9 mois et passe à 16,3 mois.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Justice des mineurs DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 D’une manière générale, les CPH se sont efforcés de traiter prioritairement les affaires anciennes, ce qui n’a pas eu pour effet dans un premier temps de réduire les délais de traitement mais a permis de diminuer le nombre d’affaires en stock de 16 %. Il s’élevait fin 2017 à 146 000 affaires, le plus bas depuis 2010.
 
@@ -904,7 +875,6 @@ Il s’agit, pour les délits, du délai écoulé entre la date de commission de
 Les sources des données n’étant pas homogènes, le point de départ du délai pour les crimes, d’une part, et les délits, d’autre part, ne peuvent être harmonisés. Les données de l’année n sont disponibles fin septembre n+1 en version provisoire et en septembre n+2 en version définitive.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Justice des mineurs DPT 35 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -943,7 +913,6 @@ Les tribunaux correctionnels jugent les affaires les plus complexes. La part des
 Sur les 1,3 millions d’affaires poursuivables, 10 % d’affaires sont classées sans suite pour inopportunité, 45 % sont traitées par le biais d’une mesure alternative aux poursuites, 16 % sont poursuivies devant le tribunal correctionnel par voie de procédures simplifiées (ordonnances pénales et comparutions en reconnaissance préalable de culpabilité) et 8 % sont renvoyées devant d’autres juridictions que le tribunal correctionnel (tribunal de police, juges d’instruction et juges des enfants).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Justice des mineurs DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Depuis plusieurs années, et dans un souci d’efficacité, les parquets des juridictions, en accord avec le siège, n’orientent vers les chambres correctionnelles que le volume d’affaires que ces dernières sont en capacité de juger au regard de leurs effectifs disponibles.
 
@@ -994,7 +963,6 @@ Devant les tribunaux de grande instance, pour le parquet, au numérateur, il s�
 Concernant les données d’activité pénale, la mise en place d’un nouvel outil statistique, avec des modes de comptage légèrement modifiés pour certains types d’affaires, explique la modification de valeurs antérieures à 2015. En effet les nouvelles données statistiques mises à disposition couvrent la période 2013 à 2015. Dans un souci de comparabilité des résultats il est apparu nécessaire de modifier la valeur 2014, aussi bien pour les magistrats du siège, que pour les magistrats du parquet.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Justice des mineurs DPT 37 -->
 
 Pour l’ensemble des juridictions hors Cour de cassation, le dénominateur est constitué des ETPT traitant les activités affichées au numérateur. L'infocentre IRHIS ne peut pas encore fournir une mesure fiable des ETPT. Cet outil est en cours de développement pour traiter les données du système d'information des ressources humaines ministériel Harmonie. Pendant cette période transitoire les ETPT proviennent des déclaratifs demandés aux juridictions du programme dans le cadre des dialogues de gestion annuels. Les ETPT pour l’année N sont disponibles au mois de juin de l’année N+1. Dès lors, la valeur des sous-indicateurs n’est disponible que pour le PAP N+1.
 
@@ -1027,7 +995,6 @@ Les chambres d’application des peines, dont l’activité entre 2012 et 2016 e
 Les trajectoires 2018-2020 doivent tenir compte des difficultés rencontrées par les chambres correctionnelles et de la croissance régulière des appels en matière d’application des peines, mais traduisant également  la capacité d’adaptation et d’organisation des cours d’appel leur permettant de progresser en efficience.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Justice des mineurs DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### 1.5.4. Tribunaux de grande instance (magistrat du siège)
 
@@ -1064,7 +1031,6 @@ Le ratio 2016 avait été fortement impacté par le déstockage de plus de 80 00
 Pour faire face au flux et assurer un traitement fluide, les tribunaux ont massivement utilisé comme leviers d’action les mesures alternatives, les compositions pénales ainsi que le recours aux poursuites simplifiées (ordonnances pénales et comparutions sur reconnaissance préalable de culpabilité).
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Justice des mineurs DPT 39 -->
 
 L’utilisation des mesures alternatives a, de plus, nettement gagné en qualité, grâce à la mise en place de nombreux partenariats avec des associations dispensant des stages ayant une fonction pédagogique et rendant effectif l’accomplissement d’une sanction (stages de sensibilisation aux dangers associés à la consommation de stupéfiants ou d’alcool, actions de prise en charge de conjoints violents). On note aussi un recours accru aux délégués du procureur pour notifier les rappels à la loi, afin de donner un aspect plus solennel à ce type de mesure et obtenir une meilleure prise de conscience de leurs actes par les auteurs, par opposition à l’envoi d’un rappel à la loi par courrier.
 
@@ -1106,7 +1072,6 @@ Les modalités d’hébergement non-collectifs, individualisées ou diversifiée
 NB : le périmètre du sous indicateur 1 a été étendu aux établissements du SAH habilités et tarifés exclusivement par l’État au titre de l’ordonnance du 2 février 1945 (prise en charge des mineurs délinquants).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Justice des mineurs DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1140,7 +1105,6 @@ Méthode de calcul des coûts complets : a – secteur public Le coût complet e
 Sources de données : logiciels GAME 2010 et Chorus pour le secteur public ; IMAGES 7 pour le secteur associatif habilité.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Justice des mineurs DPT 41 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1149,7 +1113,6 @@ La masse salariale représente, de très loin, l’essentiel des dépenses. Pour
 L'évolution du dispositif de prise en charge (création de CEF, transformation des UEHC, remise à niveau du parc immobilier...) à partir de 2019 conduira à faire évoluer la cible pour 2020 qu’il est préférable de ne pas estimer à ce stade de la réforme. Il est par ailleurs envisagé de revoir le mode de calcul de cet indicateur.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Justice des mineurs DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -1189,7 +1152,6 @@ L'évolution du dispositif de prise en charge (création de CEF, transformation 
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Justice des mineurs DPT 43 -->
 
 ### PRÉSENTATION DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -1235,7 +1197,6 @@ Le programme 101 participe à la justice des mineurs :
 - par le soutien d’associations gérant un espace de rencontre et/ou ayant une activité de médiation familiale (action n° 04).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Justice des mineurs DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ### Aide juridictionnelle
 
@@ -1277,7 +1238,6 @@ Par ailleurs, depuis 2016, le ministère de la justice soutient l’association 
 En outre, des mesures ont été pérennisées en région parisienne, tels l’accompagnement protégé en cas d’ordonnance de protection d’enfants mineurs entre le domicile de la mère victime de violences conjugales et celui du père auteur des violences, ou encore le dispositif de prise en charge des enfants mineurs lors d’un meurtre au sein d’un couple mis en place au tribunal de grande instance de Bobigny. Des associations ont également développé des actions spécifiques pour l’accompagnement des enfants exposés aux violences conjugales.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Justice des mineurs DPT 45 -->
 
 De plus, de nombreux mineurs exposés aux violences conjugales ont profité indirectement de l’aide apportée par une association à leur parent quand celui-ci bénéficie du dispositif de téléprotection destiné aux personnes en très grave danger, dit TGD.
 
@@ -1302,7 +1262,6 @@ La convention cadre nationale 2016/2018 relative à la médiation familiale et a
 La loi n°2016-1541 du 18 novembre 2016 de modernisation de la justice dispose que, dans plusieurs tribunaux de grande instance, pour une durée de trois ans et à titre expérimental, toute saisine du juge aux affaires familiales aux fins de modification des modalités de l’exercice de l’autorité parentale, de la contribution à l’entretien de l’enfant ou d’une convention d’accord parental homologuée devra être précédée d’une tentative de médiation familiale. Les tribunaux de grande instance de Bayonne, Bordeaux, Cherbourg-en-Cotentin, Évry, Montpellier, Pontoise, Nantes, Nîmes, Rennes, Saint-Denis de la Réunion et Tours participent à cette expérimentation.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Justice des mineurs DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 En 2017, le ministère de la justice a subventionné au titre de cette politique 276 associations, 105 gérant exclusivement un service de médiation familiale, 69 gérant exclusivement un espace de rencontre parent(s) / enfants et 102 gérant les deux types d’activité. Les espaces de rencontre ont accueilli plus de 31 000 enfants en 2017.
 
@@ -1324,7 +1283,6 @@ L’évaluation des crédits consacrés par l’administration pénitentiaire à
 Sous l’autorité du garde des sceaux, ministre de la justice, et avec le concours des autres services de l’État, des collectivités territoriales, des associations et d’autres personnes publiques ou privées, la direction de l’administration pénitentiaire (DAP) assure le service public pénitentiaire ; à ce titre, elle participe à l’exécution des décisions pénales, contribue à l’insertion ou à la réinsertion des personnes qui lui sont confiées par l’autorité judiciaire, ainsi qu’à la prévention de la récidive et à la sécurité publique dans le respect des intérêts de la société, des droits des victimes et des droits des personnes détenues. Elle est l’une des cinq directions du ministère de la justice. Son budget annuel s’élève à 3,6 milliards d’euros, dont près de 1,3 milliards hors titre 2. Elle emploie 39 200 agents. Outre l’administration centrale, 186 établissements pénitentiaires et une centaine de services pénitentiaires d’insertion et de probation constituent les services déconcentrés, répartis en dix directions interrégionales ; elle compte en outre un service de l'emploi pénitentiaire (SEP-RIEP) et une école de formation (ENAP). Elle prend en charge plus de 250 000 personnes, dont environ 170 000 en milieu ouvert et près de 80 000 sous écrou.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Justice des mineurs DPT 47 -->
 
 Un corpus de textes législatifs et réglementaires, ainsi que des circulaires régissent la détention des mineurs en France :
 
@@ -1373,7 +1331,6 @@ Les filles mineures peuvent être détenues dans une unité dédiée (« unité 
 - l’accès des mineurs détenus à l’enseignement, à la santé, aux activités socio-éducatives, culturelles et sportives.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Justice des mineurs DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 La contribution des personnels de l’administration pénitentiaire s’exerce dans le cadre général du programme 107 et vise :
 
@@ -1419,7 +1376,6 @@ Evolution du nombre de personnes placées sous écrou (flux) au cours de chaque 
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Justice des mineurs DPT 49 -->
 
 Evolution de la durée moyenne sous écrou des mineurs : Champ : France entière Source : 2006-2014 – Structure FND appliquée à la statistique trimestrielle (DAP-Me5)
 
@@ -1473,7 +1429,6 @@ Evolution de la répartition des mineurs condamnés sous écrou selon la nature 
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Justice des mineurs DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 <!-- tableau id=p050-t164 pages=50 -->
 - **Titre** : ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ (141)
@@ -1493,7 +1448,6 @@ La contribution financière du programme « Enseignement scolaire public du seco
 La contribution de ce programme relève de l’obligation d’instruction pour les jeunes de moins de 16 ans ainsi que, conformément à l’article L. 122-2 du code de l’éducation, de l’offre d’un accès à une qualification professionnelle aux jeunes de plus de 16 ans qui en seraient dépourvus. Dans le cadre d’une décision de placement, ces obligations doivent être scrupuleusement respectées. Au-delà de l’obligation générale de scolarisation de tous les mineurs de moins de 16 ans, la loi pénitentiaire de 2009 dispose que les mineurs détenus de 16 ans et plus (90 % des mineurs détenus) ne sont pas soumis à l'obligation scolaire mais sont tenus de suivre des activités à caractère éducatif. La convention signée le 18 décembre 2011 par le ministre de l’éducation nationale et le ministre de la justice prévoit, en son article 2, que l’enseignement en milieu pénitentiaire s’adresse en priorité aux plus jeunes et aux publics qui n’ont ni qualification ni diplôme. La circulaire n°2011-239 du 18 décembre 2011 prévoit une procédure spécifique renforcée d’accueil des mineurs ; elle est complétée par la circulaire du 24 mai 2013 relative au régime de détention des mineurs. Un avenant à la convention liant le ministère de la justice et le ministère de l’éducation nationale pour l’organisation de l’enseignement en milieu pénitentiaire a été signé le 16 décembre 2014. Cet avenant prévoit la création d’un poste de coordonnateur de l’unité pédagogique de la mission Outre-mer, afin d’harmoniser l’organisation de l’enseignement en milieu pénitentiaire en Outre-mer et celle en vigueur en métropole. Tous les mineurs inscrits dans des cursus scolaires avant leur incarcération (20 % des mineurs détenus) doivent pouvoir poursuivre leur scolarité en détention pour éviter une rupture dans leur parcours. Ceux qui étaient déscolarisés (80 % des mineurs détenus, dont 43 % depuis plus d’un an) n’ont, en quasi-totalité, aucune qualification ; c’est pourquoi ils doivent se voir offrir la possibilité de suivre une formation afin d’atteindre un niveau de formation reconnu. L’objectif de l’enseignement est donc de scolariser, sur un mode obligatoire ou incitatif, l’ensemble des mineurs incarcérés : 83,7 % d’entre eux ont été scolarisés lors de la semaine de référence, les autres n’ayant été incarcérés que quelques jours, ou ayant refusé catégoriquement les enseignements proposés. En 2017, sur un effectif moyen de 824 mineurs détenus, 76,6 % étaient prévenus et 23,4 % condamnés, et se répartissaient pour 65 % en quartier mineurs et pour 35 % en établissement pénitentiaire pour mineurs.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Justice des mineurs DPT 51 -->
 
 Cette même année, les mineurs ont représenté 1,2 % de la population pénale, soit un taux en augmentation par rapport aux années précédentes -les filles représentent moins de 5 % des mineurs détenus. En revanche l’ensemble des heures d’enseignement qui est consacré aux mineurs détenus représente plus de 15 % des moyens consacrés à l’enseignement en milieu pénitentiaire, preuve du caractère prioritaire de cet objectif de scolarisation des mineurs détenus. Le nombre moyen d’heures d’enseignement offert aux mineurs est variable suivant le lieu : en règle générale, plus les effectifs des mineurs sont importants et plus les moyens attribués permettent d’étendre le temps de formation. C’est donc en établissement pénitentiaire pour mineurs qu’il est le plus important (16 heures en moyenne) ; il est de 13 heures en moyenne pour l’ensemble des structures qui accueillent des mineurs. Les mineurs placés au sein des centres éducatifs fermés (CEF), en application d’un contrôle judiciaire, d’un sursis avec mise à l’épreuve ou d’une libération conditionnelle, font l’objet de mesures de surveillance et de contrôle permettant d’assurer un suivi éducatif et pédagogique renforcé et adapté à leur personnalité. Ils doivent être mis en situation d’acquérir des savoirs et savoir-faire permettant un développement personnel et une poursuite de formation. L’objectif pour les jeunes de moins de 16 ans placés en CEF est de réintégrer un établissement scolaire et, pour les plus âgés, de s’engager dans une formation professionnelle, sauf à ce qu’une poursuite d’études en lycée général et technologique soit envisageable. En 2017-2018, 49 enseignants relevant de l’éducation nationale exercent en CEF ; ces personnels perçoivent des indemnités d’enseignement identiques à celles perçues dans le milieu pénitentiaire. Des actions de formation sont organisées conjointement par la direction générale de l’enseignement scolaire (DGESCO) et la direction de la protection judiciaire de la jeunesse (DPJJ), à l’intention des personnels intervenant dans la scolarisation et la formation des mineurs placés en CEF, en priorité pour ceux nouvellement nommés ou ceux n’ayant suivi aucune formation. Elle se déroule deux fois par an, sur deux sessions de cinq jours chacune. L’ensemble des partenariats à entretenir entre la DGESCO et la DPJJ a été précisé par une circulaire conjointe du 3 juillet 2015. La prise en charge des élèves par les enseignants est réalisée par groupes de 1 à 3 élèves, les autres participant à des activités encadrées par des éducateurs ou participant à des stages. Un bilan des acquis scolaires et professionnels est réalisé à l’entrée du jeune dans le centre. Des projets personnalisés sont proposés, essentiellement centrés sur la maîtrise de la langue française, les mathématiques, les sciences, la technologie et l’éducation civique.
 
@@ -1510,7 +1464,6 @@ En général, sont également abordés l’éducation à la santé et à la séc
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Justice des mineurs DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ### ÉVALUATION DES CRÉDITS CONSACRÉS A LA POLITIQUE TRANSVERSALE
 
@@ -1539,7 +1492,6 @@ Dans le milieu scolaire, la gendarmerie met spécifiquement en œuvre le disposi
 Au sein des établissements, des actions de prévention ciblées sont menées en s’appuyant notamment sur les 1600 correspondants territoriaux prévention de la délinquance (CTP) présents au sein de chaque unité élémentaire et les BPDJ. Ces sensibilisations portent sur différents thèmes, dont notamment le harcèlement et les risques liés à internet. Des interventions spécifiques sur les risques liés à la toxicomanie sont également menées par les 409 formateurs relais anti-drogues (FRAD).
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Justice des mineurs DPT 53 -->
 
 Au total, en 2017, les différents personnels de la gendarmerie nationale ont sensibilisé de nombreux jeunes : 469 025 en matière de prévention des violences, 266 216 aux risques liés à la toxicomanie. 12 972 élèves ont également été rencontrés dans le cadre des « points écoute gendarmerie » qui sont des lieux d'échange privilégiés avec les gendarmes.
 
@@ -1568,7 +1520,6 @@ Par ailleurs, la gendarmerie a conclu des conventions avec trois associations d�
 Au niveau national, un centre du service central de renseignement criminel (SCRC), le C3N (centre de lutte contre les criminalités numériques), lutte contre l’abus de l’enfance en ligne et contre toutes les formes d’atteintes aux mineurs commises au moyen d’Internet. Les militaires de cette unité reçoivent des enseignements spécifiques à leur domaine, comme l’investigation en ligne sous pseudonyme et l’audition d’agresseurs pédosexuels ou de mineurs victimes. Ce centre dispose également, en commun avec la police nationale, du centre national d’analyse des images de pédopornographie. Plus globalement, la gendarmerie nationale œuvre pour les jeunes, afin de les sensibiliser aux dangers d’internet, notamment grâce au programme « permis Internet ».
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Justice des mineurs DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 S’agissant du traitement des affaires judiciaires, la gendarmerie nationale dispose, dans chaque département, de salles d’audition dédiées à l’audition des mineurs victimes, dite salle « Mélanie ».
 
@@ -1597,7 +1548,6 @@ L’évaluation des moyens budgétaires engagés est réalisée à partir de la 
 L’organisation de la justice des mineurs s’articule autour du juge des enfants, du tribunal pour enfants et de la cour d’assises des mineurs.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Justice des mineurs DPT 55 -->
 
 #### Le juge des enfants
 
@@ -1634,7 +1584,6 @@ Au cours des 10 dernières années, le nombre des emplois localisés de magistra
 Les magistrats du siège chargés des enfants au sein des tribunaux de grande instance représentent 10,45 % des magistrats du siège affectés au sein des TGI.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Justice des mineurs DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Ainsi en 2018, 470 emplois de magistrats du siège chargés des enfants sont localisés au sein des TGI : 19 premiers vice-présidents chargés des fonctions de juges des enfants, 239 au 1er grade et au 2nd grade.
 
@@ -1663,7 +1612,6 @@ La prévision LFI 2018 des dépenses consacrées à la justice des mineurs est e
 Concernant le PLF 2019, le montant consacré à la justice des mineurs s’établit à 188,3 M€ en AE et CP, en hausse de 0,9 % en CP par rapport à la LFI 2018. Cette évolution s’explique notamment par la progression des crédits consacrés aux frais de justice (+6 %), alors que les dépenses de personnel sont stables (+0,1 %). La hausse est de 0,5 % en matière civile et atteint 1,9 % en matière pénale en raison de la progression du nombre des affaires traitées et des décisions en matière pénale qui concernent des mineurs.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Justice des mineurs DPT 57 -->
 
 <!-- tableau id=p057-t151 pages=57 -->
 - **Titre** : POLICE NATIONALE (176)
@@ -1691,7 +1639,6 @@ Cette politique transversale concerne essentiellement les services relevant des 
 Certaines formes de criminalité organisée sont susceptibles d’atteindre plus particulièrement les mineurs et sont traitées notamment par l’office central pour la répression des violences aux personnes (OCRVP) dans le cadre d’enlèvement de mineurs (dispositif « alerte-enlèvement »), de disparitions inquiétantes, de réseaux de pédo-pornographie (groupe central des mineurs victimes) et de dérives sectaires.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Justice des mineurs DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 <!-- tableau id=p058-t152 pages=58 -->
 - **Titre** : Entre 2016 et 2017, la délinquance des mineurs tend plutôt à évoluer en légère hausse (données SSMSI – France métropolitaine) :
@@ -1717,7 +1664,6 @@ Dans l’agglomération parisienne, la brigade de la protection des mineurs (BPM
 Au sein des trois hôpitaux pédiatriques parisiens, neuf cellules de maltraitance chargées du suivi de cas d’enfants ayant fait l’objet d’un signalement se sont tenues en 2017. Ces cellules, animées par la BPM, visent à informer le milieu médical sur le travail de la justice et de la police, ainsi qu’à instaurer un échange et un climat de confiance afin de faciliter les signalements de la part du milieu hospitalier.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Justice des mineurs DPT 59 -->
 
 ### L’accompagnement des mineurs victimes et la prévention
 
@@ -1744,7 +1690,6 @@ Enfin, le volet « formation » des policiers intervenant sur les problématique
 Toutes ces formations concourent à une expertise de la police nationale reconnue, y compris à l’international dans le cadre d’actions de coopération bilatérales ou au bénéfice de programmes Interpol et à une meilleure qualité de l’accueil et de la prise en charge de tous les mineurs et de leurs familles, ainsi que dans l’accomplissement des actes spécifiques d’enquête, telles que les auditions audio-visuelles.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Justice des mineurs DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 <!-- tableau id=p060-t204 pages=60 -->
 - **Titre** : PROTECTION JUDICIAIRE DE LA JEUNESSE (182)
@@ -1780,7 +1725,6 @@ Elle positionne le service intervenant dans l’environnement naturel du mineur 
 [^10]: 10 Note du 22 septembre 2016, dite note « organisation territoriale ».
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Justice des mineurs DPT 61 -->
 
 La DPJJ, afin d’offrir une large palette d’outils de prise en charge favorisant l’accompagnement des jeunes vers les dispositifs de droit commun, diversifie ses partenariats dans les champs culturels, sportifs et d’éducation aux médias. Les manifestations nationales de la PJJ constituent en outre un outil éducatif favorisant le vivre ensemble et la citoyenneté.
 
@@ -1807,7 +1751,6 @@ Les professionnels de ces services doivent par ailleurs structurer leur action p
 [^11]: 11 Il s’agit d’établissements et services sociaux et médico-sociaux (ESSMS) régis par le code de l’action sociale et des familles (CASF) à l’exception des SEEPM et du SECJD.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Justice des mineurs DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 12 services territoriaux éducatifs d’insertion (STEI) du secteur public, qui regroupent plusieurs unités éducatives d’activités de jour (UEAJ) et assurent notamment l’exécution de la mesure d’activité de jour. Elles interviennent également auprès de jeunes ne faisant pas l’objet d’une mesure judiciaire dans le cadre de partenariats avec la prévention spécialisée ou les missions locales.
 
@@ -1856,7 +1799,6 @@ Ils se répartissent de la manière suivante :
 - 142 maisons d’enfants à caractère social (MECS) ;
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Justice des mineurs DPT 63 -->
 
 - 47 centres d’hébergement diversifié (CHD) ;
 
@@ -1893,7 +1835,6 @@ La DPJJ s’inscrit ainsi, aux côtés des départements, dans une dynamique con
 [^13]: 13 Décret du 6 novembre 2007 modifié relatif à la structuration juridique des établissements et services du secteur public
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Justice des mineurs DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 La mise en œuvre de ce programme s’effectue également en inscrivant l’action de la DPJJ au sein des politiques publiques menées par les autorités administratives ou les collectivités locales. La circulaire du 24 novembre 2017 relative aux modalités d’inscription de la DPJJ au sein des politiques publiques précise le rôle et les compétences des échelons territoriaux dans ce domaine. Elle identifie neuf politiques publiques (prévention de la délinquance, lutte contre la radicalisation, protection de l’enfance, promotion de la santé, insertion scolaire et professionnelle, culture, sport, politique de la ville et accès au logement) au sein desquelles la PJJ a vocation à s’inscrire, et définit notamment le niveau de représentation idoine au sein de chaque instance. Elle doit permettre aux services éducatifs de renforcer et de diversifier la palette des supports de l’action d’éducation menée auprès des mineurs et de mieux prendre en compte les besoins spécifiques des publics en difficulté placés sous protection judiciaire. Le programme comporte une action opérationnelle (action n° 01) et deux actions d’appui (actions n° 03 et n° 04) :
 
@@ -1922,7 +1863,6 @@ L’investigation est un acte d’instruction (champ pénal) ou d’information 
 - la MJIEn créée par l’arrêté du 2 février 2011 et la circulaire d’orientation du 31 décembre 2010 et modifiée par la note du 23 mars 2015, qui rénove en profondeur l’exercice de la mission d’investigation. La MJIE s’est substituée à l’enquête sociale et à la mesure d’investigation et d’orientation éducative. La réforme de l’investigation affirme la nécessité de s’appuyer de manière méthodique sur des éléments précis et objectivés concernant le mineur et sa famille. Un recueil d’informations, dans le cadre civil ou pénal, auprès des partenaires, et des suivis antérieurs, le cas échéant, permet d’élaborer des hypothèses de réponses en termes d’action éducative et/ou de protection.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Justice des mineurs DPT 65 -->
 
 Les MJIE conduites par les services de la DPJJ (secteur public et associatif) visent à fournir aux magistrats des éléments d’information et d’analyse afin de prononcer la(es) décision(s) la(es) plus adaptée(s) à la situation des mineurs.
 
@@ -1943,7 +1883,6 @@ Afin d’améliorer la prise en compte de la vulnérabilité sanitaire et social
 [^14]: 14 Ces 5 axes sont : 1- Mettre en place des politiques favorables pour la santé, 2- Créer des environnements favorables, 3- Favoriser la participation, 4-Développer les aptitudes individuelles, 5- Optimiser les recours aux soins et à la prévention.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Justice des mineurs DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Corollaire de cette dynamique,  la DPJJ est liée depuis le 25 avril 2017 à la direction générale de la cohésion sociale (DGS), par une convention de partenariat en santé publique qui soutient la PJJ promotrice de santé comme une action exemplaire, soutien réaffirmé par la DGS par l’inscription de la démarche dans le plan national de santé publique finalisé en 2018. La convention encourage tout particulièrement les collaborations actives avec les ARS et l’inscription de la promotion de la santé des jeunes pris en charge dans les politiques régionales de santé. Dans le cadre de cette convention et en lien avec l’objectif de meilleure connaissance du public de la stratégie interministérielle pour la santé des personnes placées sous main de justice 2017, la DGS finance en 2018, pour un budget de 30 000 €, l’étude de faisabilité d’une nouvelle « enquête épidémiologique santé des jeunes pris en charge par la DPJJ » (la dernière enquête INSERM date de 2004). Cette enquête permettra de cerner plus précisément les déterminants et problématiques de santé dont sont porteurs les jeunes en vue d’adapter au mieux leur prise en charge en lien avec le secteur sanitaire. L’enquête au niveau national devrait être réalisée en 2019 mais à échéance soumise aux recherches de financement.
 
@@ -1958,7 +1897,6 @@ Dans ce cadre, les services déconcentrés jouent un rôle important dans le dom
 [^15]: 15 La participation à l’organisation et à la mise en œuvre d’actions de protection de l’enfance et de prévention de la délinquance fait partie des missions des établissements et services du secteur public de la protection judiciaire de la jeunesse précisées dans le décret n°2007-1573 du 6 novembre 2007 modifié relatif aux établissements et services du secteur public de la PJJ.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Justice des mineurs DPT 67 -->
 
 ### L’action n° 04 : formation
 
@@ -2008,7 +1946,6 @@ Enfin, des formations sont ouvertes à de nombreux agents du service public, dan
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Justice des mineurs DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ### ÉVALUATION DES CRÉDITS CONSACRÉS À LA POLITIQUE TRANSVERSALE
 
@@ -2029,7 +1966,6 @@ Lieux de proximité, inconditionnels et réactifs, les 491 points de contacts pr
 La politique de protection de l’enfance s’appuie sur plusieurs instruments dont le principal, au niveau national, est le Groupement d’intérêt public « Enfance en danger » (GIPED), gestionnaire du service national d’accueil téléphonique de l’enfance en danger (SNATED) et de l’observatoire national de l’enfance en danger (ONED). Son financement est assuré à parité par l’État et par les départements.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Justice des mineurs DPT 69 -->
 
 Afin de mieux articuler les politiques de protection de l’enfance et d’adoption, le Gouvernement a décidé d’engager le rapprochement entre l’Agence Française de l’Adoption (AFA) et le GIPED. Un travail de préfiguration a été initié en 2016 et se poursuit dans une dynamique de recherche et d’élaboration de modalités de coopération plus souples. Un protocole d’accord cadre entre les deux GIP a ainsi été signé en mars 2017. Dans le cadre de la stratégie de lutte contre la pauvreté des enfants et des jeunes, un renforcement du soutien de l’État aux associations de prévention spécialisée accompagnant les 16-25 ans en grande difficulté sociale et d’insertion est également prévu.
 
@@ -2054,12 +1990,10 @@ La valorisation financière correspondait traditionnellement au déversement en 
 Le programme 310 « Conduite et pilotage de la politique de la justice » assure les fonctions d’état-major du ministère de la justice, ainsi que les fonctions logistiques de l’administration centrale. Deux politiques ministérielles prennent également appui sur ce programme : l’informatique et l’action sociale. Ce programme contribue en particulier à l’élaboration et au respect de la norme de droit. Deux directions et un service participent plus particulièrement à l’activité normative : la direction des affaires civiles et du sceau (DACS), la direction des affaires criminelles et des grâces (DACG) et la délégation des affaires européennes et internationales (DAEI). La DACG élabore, anime, coordonne et évalue la politique pénale définie par le garde des sceaux au niveau national et mise en œuvre par les parquets, notamment en matière de délinquance des mineurs. Les moyens humains et matériels du ministère public, ainsi que les objectifs et indicateurs de performance qui lui sont assignés, figurent sur le programme 166 « Justice judiciaire ». La politique pénale des parquets en matière de lutte contre la délinquance des mineurs repose sur le principe d’une réponse pénale individualisée et quasi-systématique, grâce notamment au recours renforcé aux alternatives aux poursuites. Le taux de réponse pénale est en effet élevé, à 92,5 % en 2016 et 93,3 % en 2017, ce qui illustre la volonté d’un traitement judiciaire rapide, gradué et individualisé au regard de la personnalité, de la situation familiale et scolaire, et de l’insertion sociale du mineur et de sa famille.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Justice des mineurs DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Le taux de procédures alternatives, qui rapporte le nombre de personnes mineures dont l’affaire est classée suite à la réussite d’une procédure alternative ou d’une composition pénale au nombre de personnes mineures ayant reçu une réponse pénale, était quant à lui de 63,1 % en 2016 et de 60,8 % en 2017. Les rapports de politique pénale témoignent de la multiplicité des actions conduites par les parquets aux fins de diversification des mesures alternatives aux poursuites concernant les mineurs et d’enrichissement de leur contenu. À ce titre, les mesures de réparation pénale, dont le contenu pédagogique est riche et positif en matière de prévention de la récidive, ont été développées. Ces mesures, qui nécessitent une implication personnelle du mineur et une réflexion sur l’acte, sont par ailleurs adaptées aux faits commis grâce à la création de modules spécifiques pour les délits routiers, le racisme, les infractions sexuelles, les violences ou les stupéfiants. Elles sont principalement utilisées pour les infractions de gravité légère ou moyenne, commises par des mineurs primo-délinquants ou ayant déjà fait l’objet d’une autre mesure alternative. Divers stages sont également mis en œuvre, parfois dans le cadre d’une composition pénale, dont les thématiques sont souvent en lien avec les infractions commises. Les stages de citoyenneté sont notamment ordonnés pour les faits de délinquance dite « urbaine » (dégradations de biens publics, tags, incendies de poubelles…), de violences ou d’outrages à personne chargée d’une mission de service public ou dépositaire de l’autorité publique, ou d’infractions troublant la tranquillité publique (tapages, occupation de parties communes). La politique de lutte contre le phénomène de radicalisation a conduit à la création de modules consacrés à la liberté d’expression, la laïcité et le respect des croyances. Des stages de sensibilisation aux dangers de l’usage des stupéfiants sont également mis en œuvre dans de nombreux parquets, et des stages ayant pour thématique les dangers des réseaux sociaux sont en cours d’élaboration sur certains ressorts. Enfin, les mesures de travail non rémunéré, mises en œuvre dans le cadre d’une composition pénale, sont proposées dans de nombreux ressorts ayant conclu des accords avec certains partenaires comme les bailleurs sociaux. Les infractions de moindre gravité commise par des mineurs primo-délinquants peuvent ainsi se voir proposer ce type de mesure, pour une durée maximale de 40 h, réalisée au profit des bailleurs sociaux (entretien des espaces verts d’une résidence HLM, peinture de certaines parties communes, etc.) et dont la portée pédagogique est saluée par les différents intervenants. Afin de développer notamment les alternatives aux poursuites présentant un contenu pédagogique et orientées vers l’insertion du mineur, la dépêche du 12 mai 2016 relative aux accords nationaux de partenariat pour favoriser la mise en œuvre des actions de prévention, de lutte contre la récidive ou de sortie de la délinquance vise à favoriser la déclinaison locale des neuf accords nationaux signés le 12 janvier 2016. Ces conventions conclues avec des opérateurs économiques, associations ou fondations à rayonnement national permettent en outre d’impliquer davantage la société civile dans la prise en charge des personnes prévenues ou condamnées en vue de leur insertion ou réinsertion sociale. Ces alternatives aux poursuites favorisent la réinsertion sociale des mineurs délinquants en leur permettant de réfléchir à la portée de leurs actes et de prévenir ainsi une réitération des faits. Elles répondent par ailleurs aux exigences de la stratégie nationale de prévention de la délinquance 2013-2017, dont l’actualisation est en cours, qui préconise notamment d’axer les actions de prévention de la récidive des jeunes autour de l’insertion professionnelle, de l’apprentissage de la citoyenneté et de la réalisation de travaux de réparation. Ces orientations trouvent leur fondement d’une part dans l’importance du principe de spécialisation de la justice des mineurs, et dans les exigences impératives d’individualisation et de célérité des réponses judiciaires, de continuité des parcours et de cohérence de la prise en charge des mineurs et de primat de l’éducatif sur le répressif d’autre part, tout en veillant au respect des droits des victimes et des mineurs mis en cause. La circulaire du 13 décembre 2016 de politique pénale et éducative relative à la justice des mineurs, qui présente les dispositions de la loi du 18 novembre 2016 de modernisation de la justice du XXIe siècle relatives à la justice pénale des mineurs réaffirme les principes directeurs de la justice des mineurs et la nécessité d’un dialogue constant entre le judiciaire et l’éducatif, mais également entre les magistrats du siège et du parquet et plus globalement, entre les juridictions et leurs partenaires institutionnels. L’objet de cette circulaire étant de replacer ces principes dans un processus décisionnel global, dans un souci de cohérence, de lisibilité et d’individualisation des réponses judiciaires à la délinquance des mineurs, une déclinaison des orientations de politique pénale et de prise en charge éducative, fruit d’un travail commun de la DACG et de la DPJJ, était également présentée en annexe, articulée autour des thématiques de la spécialisation des acteurs, de l’investissement des acteurs judiciaires dans le cadre des instances partenariales, de l’individualisation de la réponse et de l’effectivité de l’exécution des peines. La spécialisation de la justice des mineurs se concrétise au sein des juridictions par la spécialisation des différents intervenants, tant parmi les magistrats du parquet que parmi les délégués du procureur. En fonction de leurs moyens, les parquets ont organisé une permanence spécialisée afin d’assurer une cohérence dans la réponse pénale apportée à la délinquance des mineurs ainsi qu’une meilleure individualisation de cette réponse par une connaissance approfondie des mineurs délinquants du ressort. La circulaire du 23 décembre 2015 relative au traitement en temps réel et à l’organisation des parquets préconise ainsi la mise en place d’un service de traitement en temps réel spécialisé pour les mineurs dans les juridictions des groupes 1 et 2 afin de garantir un traitement prioritaire de ces procédures par des magistrats appréhendant habituellement ces affaires et portant ainsi un double regard sur la procédure, en termes de réponse pénale et d’assistance éducative. Au-delà des réponses judiciaires, l’implication du ministère public dans le champ de la réinsertion sociale des mineurs se traduit par une participation active aux nombreuses instances partenariales locales consacrées aux mineurs.
 
 <!-- p. 73 -->
-<!-- entete-page: ANNEXES -->
 
 # Justice des mineurs
 
@@ -2068,7 +2002,6 @@ Le taux de procédures alternatives, qui rapporte le nombre de personnes mineure
 ### JUSTICE DES MINEURS
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Justice des mineurs DPT ANNEXES PLF 2019 -->
 
 ### TABLE DE CORRESPONDANCE DES OBJECTIFS DU DPT ET DES OBJECTIFS DES PAP
 
@@ -2085,7 +2018,6 @@ Le taux de procédures alternatives, qui rapporte le nombre de personnes mineure
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2019 Justice des mineurs ANNEXES DPT 75 -->
 
 ### PRINCIPALES DISPOSITIONS RELATIVES À LA JUSTICE DES MINEURS DEPUIS 2002
 
@@ -2120,7 +2052,6 @@ Elle a aussi étendu aux mineurs de moins de 16 ans n’ayant bénéficié d’a
 Par ailleurs, la loi a modifié l’appellation de la procédure de « jugement à délai rapproché » en retenant celle de « présentation immédiate devant la juridiction des mineurs », applicable aux délits flagrants punis d’un an d’emprisonnement et aux délits non flagrants punis de 3 ans et permettant de juger le mineur dans un délai de 10 jours à 1 mois (sauf si le mineur et son avocat consentent à ce qu’il soit jugé dans un délai plus court à la première audience qui suit sa présentation, sous réserve de l’opposition de ses parents).
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Justice des mineurs DPT ANNEXES PLF 2019 -->
 
 Par ailleurs, la liste des sanctions éducatives de l’article 15-1 de l’ordonnance du 2 février 45 relative à l’enfance délinquante est complétée – notamment exécution de travaux scolaires, avertissement solennel et placement dans un établissement scolaire doté d’un internat – et la nouvelle mesure éducative fondée sur l’insertion professionnelle dite « mesure d’activité de jour » (MAJ) est créée.
 
@@ -2161,7 +2092,6 @@ Elle précise notamment que les services de la PJJ sont obligatoirement consult�
 La MJIE rénove en profondeur l’exercice de la mission d’investigation. Il s’agit d’une mesure unique qui vise à cerner le plus complètement possible la situation scolaire, familiale, sanitaire et éducative d’un mineur et de sa famille, selon les besoins d’information exprimés par les magistrats.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2019 Justice des mineurs ANNEXES DPT 77 -->
 
 ### Loi 10 août 2011 sur la participation des citoyens au fonctionnement de la justice pénale et le jugement des mineurs
 
@@ -2202,7 +2132,6 @@ Cette circulaire ambitionne de limiter les disparités et homogénéiser les pri
 L’objectif est de garantir une individualisation de la prise en charge, notamment en matière d’orientation et d’affectation et de faire de l’enseignement l’axe structurant de l’emploi du temps des mineurs. Elle crée notamment 3 modalités de prise en charge différenciées des mineurs et positionne le service éducatif de la PJJ dans toutes les décisions liées à la gestion de la détention (affectation des mineurs, changement de modalité de prise en charge, transfert, procédure disciplinaire…).
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Justice des mineurs DPT ANNEXES PLF 2019 -->
 
 Une attention toute particulière est portée à l’articulation entre les établissements et services de la DPJJ. Ce texte, et plus précisément les fiches techniques en annexe (accueil, projet de sortie…), repositionnent les services de milieu ouvert, les établissements de placement dans l’action d’éducation auprès des mineurs détenus. L’incarcération est abordée de manière à éviter qu’elle devienne pour le mineur un facteur d’aggravation de sa situation et de sa délinquance. Elle doit être un temps éducatif qui lui permet, entre autres objectifs, d’appréhender sa situation pénale et de préparer dans les meilleures conditions sa sortie de détention.
 
@@ -2235,7 +2164,6 @@ Cette loi :
 - ajuste le régime de fixation du point de départ de l’inscription au fichier judiciaire national automatisé des auteurs d’infractions sexuelles ou violentes et limite à 10 ans, concernant les mineurs, la durée de l’inscription.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2019 Justice des mineurs ANNEXES DPT 79 -->
 
 ### Loi du 18 novembre 2016 de modernisation de la justice du XXIe siècle
 
@@ -2272,7 +2200,6 @@ Au titre de l’individualisation de la réponse, les parquets sont invités à 
 Enfin, la mise en place de circuits favorisant l’efficience de l’exécution des peines est encouragée, de même qu’une coordination des acteurs garantissant la continuité du parcours du mineur (désignation d’un magistrat du parquet référent pour l’exécution des peines ; purge des casiers judiciaires ; suivi renforcé par la PJJ du mineur condamné ; anticipation du passage à la majorité avec les SPIP).
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Justice des mineurs DPT ANNEXES PLF 2019 -->
 
 ### Loi du 28 février 2017 Sécurité publique
 
@@ -2301,7 +2228,6 @@ Cette mesure s’exerce également au titre des articles 375 et suivants du code
 La loi du 14 mars 2016 vise à rétablir un équilibre entre les interventions administratives et judiciaires, en œuvrant pour le décloisonnement des échanges entre les acteurs de la protection de l’enfance.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2019 Justice des mineurs ANNEXES DPT 81 -->
 
 Elle poursuit, en outre, trois objectifs principaux :
 
@@ -2340,7 +2266,6 @@ Cette loi a modernisé le régime juridique des établissements et services soci
 Ce texte définit les types d’établissements et services gérés en régie directe par la DPJJ et leurs missions, décline leurs modalités d’organisation et de fonctionnement et prévoit les règles relatives à leur création, transformation, extension et fermeture en application des dispositions du CASF relatives aux ESSMS. Le décret du 30 octobre 2013 a modifié le décret de 2007 en soumettant, notamment, les agents de la DPJJ au secret professionnel.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Justice des mineurs DPT ANNEXES PLF 2019 -->
 
 ### Loi du 21 juillet 2009 portant réforme de l’hôpital et relative aux patients, à la santé et aux territoires (dite loi HPST)
 
@@ -2369,7 +2294,6 @@ Cette loi comporte un chapitre consacré à l’amélioration de l’offre socia
 L’article 67 de la loi permet également de clarifier la question de la situation administrative de certains établissements et services, ouverts alors que le régime de l’autorisation ne leur était pas encore applicable. Les nouvelles dispositions prévoient de réputer autorisées ces structures dans des conditions prévues par la loi à compter de leur date d’ouverture. Cette disposition est rédigée en 2 parties, l’une applicable pour les ESSMS dits de droit commun, et la deuxième, pour les ESSMS mettant en œuvre des mesures ordonnées par l’autorité judiciaire. Pour ces derniers, quand ils ne peuvent fournir une autorisation, la procédure de régularisation est applicable dès lors qu’ils bénéficient ou ont bénéficié d’une habilitation justice.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2019 Justice des mineurs ANNEXES DPT 83 -->
 
 ### PRÉSENTATION DE L’ACTIVITÉ DE LA PROTECTION JUDICIAIRE DE LA JEUNESSE
 

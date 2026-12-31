@@ -106,7 +106,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 # La politique transversale
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Présentation stratégique de la politique transversale
 
@@ -127,7 +126,6 @@ Le 1er janvier 2024, les crédits dédiés à la vidéoprotection, à hauteur de
 #### La mise en œuvre des actions de prévention de la délinquance et de la radicalisation.
 
 <!-- p. 9 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 9 -->
 
 Le cadre de la gestion budgétaire du FIPD a été modifié en 2019 dans le sens d’une plus grande déconcentration au niveau régional. Depuis 2020, le préfet de région a été conforté dans sa fonction de pilotage et de répartition des crédits déconcentrés.
 
@@ -152,7 +150,6 @@ Concernant les autres actions de prévention, l’accent est mis sur la sensibil
 Enfin une relance de l’activité de recherche et d’évaluation a été initiée dans ces domaine en lien avec le Conseil scientifique sur les processus de radicalisation (COSPRAD), organisme dépendant du Premier ministre.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### Prévention de la délinquance
 
@@ -175,7 +172,6 @@ Depuis 2022, deux dispositifs sont venus conforter les orientations de cette pol
 Le plan interministériel de prévention et de lutte contre les violences liées aux bandes et groupes informels marque la volonté d’apporter des réponses en matière de prévention de détection et d’adaptation de la réponse pénale face à des délinquants de plus en plus jeunes. La prévention des situations de harcèlement, en particulier du cyberharcèlement, s’illustre par l’action du « comité des parents contre le harcèlement  », créé en 2021 et donc l’action se poursuit. Réunissant parents ayant été confrontés à cette situation, forces de sécurité intérieure et associations spécialisées, le comité des parents a pour objectif de travailler à des propositions de nature à lutter contre le phénomène du harcèlement, en renforçant le rôle des parents en tant que premier éducateur de leur enfant, mais aussi en les sensibilisant aux dangers représentés par les réseaux sociaux dans un usage inapproprié. Parmi les outils permettant un déploiement local d’une politique de prévention au plus près des citoyens, le dispositif des intervenants sociaux en commissariats et gendarmeries (ISCG) a montré son effet de levier local. Le renforcement du maillage des ISCG, voulu par le Grenelle des Violences conjugales de 2019, permet d’apporter des réponses concrètes aux victimes sur l’ensemble du territoire, y compris outre-mer, et de renforcer le rôle des forces de sécurité dans leur lutte contre les violences intra familiales. Ce renforcement est soutenu par l’État via le FIPD à hauteur de 3,7 M€ pour l’année 2024.En fin d’année 2024, 480 ISCG sont actifs sur le territoire (204 en zone police, 187 en zone gendarmerie et 89 « mixtes »). Parmi ces derniers, 40 interviennent dans les territoires d’Outre-Mer.
 
 <!-- p. 11 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 11 -->
 
 Après évaluation de la stratégie opérée par des représentants des parties prenantes (administrations centrales, préfets et associations d’élus et d’acteurs de terrain) une nouvelle stratégie (2025-2028) est en cours d’élaboration et devrait être adoptée d’ici la fin de l’année par le gouvernement.
 
@@ -196,7 +192,6 @@ Sous le contrôle du CIPDR, le secrétaire général du comité coordonne l’ut
 Contributions à la politique transversale : Le FIPD ne résume pas la totalité du soutien financier de l’État en matière de prévention de la délinquance et de la radicalisation. En effet, l’effort financier consacré par l’État à la politique de prévention de la délinquance suppose de prendre en compte l’ensemble des programmes y concourant. Les différents ministères membres du CIPDR contribuent également à la politique de prévention de la délinquance et de la radicalisation en mobilisant leurs moyens de droit commun. Le présent DPT se veut pragmatique et s’appuie sur les objectifs définis par le Gouvernement dans les différents programmes budgétaires contribuant à la prévention de la délinquance. Se fondant sur les projets annuels de performance (PAP) des programmes contribuant directement ou indirectement à la prévention de la délinquance et de la radicalisation, il offre une présentation la plus cohérente possible de l’ensemble des actions de prévention engagées par les différents services de l’État et se traduisant par une dépense budgétaire. 21 programmes du budget général relevant de 9 missions ont été identifiés comme contributeurs à la politique transversale de prévention de la délinquance et de la radicalisation.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### RECAPITULATION DES AXES, SOUS-AXES ET OBJECTIFS DE PERFORMANCE
 
@@ -251,7 +246,6 @@ toxicomanies
 OBJECTIF DPT-884 : Promouvoir la santé des élèves
 
 <!-- p. 13 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 13 -->
 
 ## Évaluation des crédits consacrés à la politique transversale
 
@@ -319,10 +313,8 @@ OBJECTIF DPT-884 : Promouvoir la santé des élèves
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- p. 15 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 15 -->
 
 #### AUTRES PROGRAMMES CONCOURANT A LA POLITIQUE TRANSVERSALE
 
@@ -337,7 +329,6 @@ P163 Jeunesse et vie associative
 # AXE 1 : Le rôle de la sécurité dans la prévention de la délinquance
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Objectifs concourant à la politique transversale de cet axe
 
@@ -383,7 +374,6 @@ Afin d’orienter à la baisse les atteintes aux biens et les cambriolages, la p
 - la généralisation du recours aux services de la police technique et scientifique (PTS) ;
 
 <!-- p. 19 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 19 -->
 
 - la lutte contre les réseaux et le blanchiment (offices centraux, services locaux et groupes interministériels de recherches – GIR).
 
@@ -441,7 +431,6 @@ Afin de lutter contre les AAB et particulièrement les cambriolages, la gendarme
 - renforce son action de prévention de proximité par l’amplification de sa présence de voie publique ;
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - engage prioritairement les renforts (réservistes ou forces mobiles) dans les zones fortement impactées par la délinquance d’appropriation comme les zones touristiques en période estivale ;
 
@@ -491,7 +480,6 @@ Précisions méthodologiques
 Les atteintes volontaires à l’intégrité physique des personnes, regroupent 31 index de l’état 4001 : les 15 index des violences physiques non crapuleuses et crapuleuses, puis les 16 index violences sexuelles. Les menaces en sont exclues.
 
 <!-- p. 21 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 21 -->
 
 Le nombre de victimes de violences physiques non crapuleuses et violences sexuelles et le taux de criminalité sont «  suivis  », car une partie du travail des forces de police consiste à révéler ce type d’infractions, aujourd’hui non révélé par les victimes.
 
@@ -522,7 +510,6 @@ Le décret n° 2022-337 du 10 mars 2022 a créé la plateforme numérique de sig
 Enfin, le décret n° 2023-829 du 29 août 2023 crée l’Office mineurs (OFMIN), spécifiquement dédié aux mineurs victimes de viols, d’agressions sexuelles y compris incestueux, des faits de harcèlement et de cyber harcèlement scolaires ainsi que toutes formes d’exploitation des mineurs. Rattaché à la direction nationale de la police judiciaire, il vise à améliorer l’efficacité du traitement judiciaire des atteintes faites aux mineurs.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### INDICATEUR P152-2210-12179
 
@@ -574,7 +561,6 @@ Afin de lutter contre les violences physiques crapuleuses, la gendarmerie nation
 - développe les actions de sensibilisation et d’information des personnes ou des professions les plus exposées, comme les victimes de violences intrafamiliales, sexuelles et sexistes, les mineurs, les seniors (plan tranquillité seniors reconduit en 2024), les personnes en situation de handicap (prévention situationnelle), y compris par de nouveaux outils (application GEND ELUS), et appuie les collectivités territoriales dans le déploiement de la vidéo protection ;
 
 <!-- p. 23 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 23 -->
 
 - renforce sa présence de voie publique et concentre l’essentiel des services externes sur les lieux et périodes sensibles pour une action dissuasive, notamment dans les lieux de vie et à l’occasion des mobilités quotidiennes ou saisonnières (dispositif estival de protection des populations (DEPP), dispositif hivernal de protection des populations (DHPP), protections des lieux de cultes, protection des commerces en fin d’année, opération tranquillité entreprises et commerces (OTEC), dispositif de sanctuarisation globale de l’espace scolaire (SAGES), dispositif global de protection des élections (DGPE), etc.) ;
 
@@ -603,7 +589,6 @@ La mesure de l’évolution du nombre de victimes de violences physiques non cra
 # AXE 2 : La politique pénale et la prévention de la récidive
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Objectifs concourant à la politique transversale de cet axe
 
@@ -644,7 +629,6 @@ Plus précisément, les établissements ou les unités locales d’enseignement 
 Fréquence : annuelle
 
 <!-- p. 27 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 27 -->
 
 #### JUSTIFICATION DES CIBLES
 
@@ -684,7 +668,6 @@ Sources de données : données ATIGIP.
 Fréquence : mensuelle
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### JUSTIFICATION DES CIBLES
 
@@ -730,7 +713,6 @@ Mode de calcul :
 - Sous-indicateur 1 : nombre moyen de jours entre la date de réception de la décision nouvelle de milieu ouvert au service (date d’arrivée du courrier au service) et la prise en charge effective par le service (désignation d’un éducateur référent).
 
 <!-- p. 29 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 29 -->
 
 - Sous-indicateur 2 : nombre moyen de jours entre la date de réception de la décision nouvelle de MJIE au service (date d’arrivée du courrier au service) et la prise en charge effective par le service (désignation d’un éducateur référent).
 
@@ -761,7 +743,6 @@ Compte tenu de l’allongement du délai constaté en 2023 et au 1er semestre 20
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Précisions méthodologiques
 
@@ -797,7 +778,6 @@ Néanmoins, même s’il reste transitoire et s’il ne permet pas d’évaluer 
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 31 -->
 
 Précisions méthodologiques
 
@@ -826,7 +806,6 @@ Le plan d’action pluriannuel sur le placement judiciaire aborde de manière tr
 #### LA PRISE EN COMPTE DES VICTIMES
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### OBJECTIF DPT-907 Développer l'efficacité des dispositifs permettant l'accompagnement et l'indemnisation des victimes
 
@@ -865,7 +844,6 @@ Les prévisions du taux de prise en charge des victimes pour 2023 et les années
 # AXE 3 : L'éducation et l'apprentissage des règles de vie en société
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Objectifs concourant à la politique transversale de cet axe
 
@@ -903,7 +881,6 @@ Mode de calcul :
 La mise en cohérence des évaluations triennales avec la mise en œuvre du socle commun de connaissances, de compétences et de culture et la redéfinition des cycles se traduit depuis 2017 par l’indicateur « Proportion d’élèves maîtrisant, en fin de 6e les principales composantes du domaine 1 « les langages pour penser et communiquer » du socle commun ». Cet indicateur s’appuie sur une évaluation standardisée à la fin de chaque cycle, et donc en fin de CE2 (pour le cycle 2, dit cycle des apprentissages fondamentaux), de 6e (pour le cycle 3, dit cycle de consolidation), et de 3e (pour le cycle 4, dit cycle des approfondissements), réalisées tous les trois ans, comme pour PISA.
 
 <!-- p. 35 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 35 -->
 
 Cette évaluation porte sur deux composantes du domaine 1 : « Comprendre, s’exprimer en utilisant la langue française à l’oral et à l’écrit » et « Comprendre, s’exprimer en utilisant les langages mathématiques, scientifiques et informatiques ».
 
@@ -930,7 +907,6 @@ La première évaluation triennale de fin de 6e s’est déroulée en 2018, la s
 Tous ces dispositifs concourent à la consolidation des acquis, tout particulièrement en français et en mathématiques, et permet aux jeunes d’être accompagnés vers la réussite. C’est pourquoi les cibles 2024 sont volontaristes et traduisent l’ambition d’élévation générale du niveau des élèves en fin de cycle 3, mais aussi la réduction des écarts entre les élèves scolarisés en éducation prioritaire et ceux scolarisés hors éducation prioritaire.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### OBJECTIF DPT-867 Accroître la réussite scolaire des élèves en zones difficiles et des élèves à besoins éducatifs particuliers
 
@@ -980,14 +956,12 @@ L’ancienneté des enseignants correspond à la différence entre la date d’o
 Cet indicateur mesure les efforts spécifiques en faveur des écoles de l’éducation prioritaire du fait de l’allègement des effectifs dans les classes et en vue d’une plus grande stabilité des équipes de professeurs, devant permettre une meilleure prise en charge des spécificités en termes d’apprentissages. L’amélioration des résultats scolaires des élèves les plus fragiles réside dans l’apport de moyens supplémentaires, favorisant la transformation et l’adaptation des pratiques pédagogiques, comme l’ont démontré de nombreux travaux de recherche.
 
 <!-- p. 37 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 37 -->
 
 Le sous-indicateur qui mesure les écarts du nombre d’élèves par classe entre EP et hors EP ne rend pas compte de la totalité des efforts consentis en faveur de l’éducation prioritaire : il n’intègre ni les décharges supplémentaires de direction, ni les moyens de remplacement pour les 18 demi-journées dédiées au travail en équipe, à la concertation avec les professeurs du second degré, aux relations avec les parents et à la formation, ni la création de postes de formateurs Rep+ dans le premier degré. Initié dès la rentrée 2017, le dédoublement des classes de CP et de CE1 en éducation prioritaire a été déployé grâce à la création de postes d’enseignants supplémentaires sur la période. Face aux bons résultats du dédoublement sur les conditions d’apprentissage des élèves, il a été décidé d’étendre la mesure en maternelle aux classes de Grande Section en éducation prioritaire : ce déploiement a débuté à la rentrée 2020 et s’est poursuivi en 2021 et 2022.
 
 Dans le prolongement de cette mesure, le Président de la République a annoncé le 25 avril 2019 que les effectifs des classes de grande section de maternelle, de CP et de CE1 hors éducation prioritaire seraient limités à 24 élèves dès la rentrée 2022. Le dédoublement des classes de grande section de maternelle en Rep+ et en Rep a pour effet d’accroître les écarts de taux d’encadrement entre EP et hors EP. La limitation à 24 élèves de l’effectif des classes de grande section de maternelle, de CP et de CE1 hors EP est une mesure dont l’impact est inverse à celui de la précédente et tend à limiter les écarts de taux d’encadrement entre EP et hors EP, comme en témoignent les réalisations 2022 : l’écart entre Rep+ et hors EP s’établit à -5,3, celui entre Rep et hors EP à -4,9. Les cibles des écarts entre Rep+ et hors Rep+/Rep devraient être atteintes et stabilisées à partir de 2023, respectivement à -6 et -5,9. Le sous-indicateur mesurant la « proportion d’enseignants avec 5 ans et plus d’ancienneté dans une école en éducation prioritaire » renseigne sur la stabilité des équipes dans ces réseaux, gage de réussite à long terme des élèves de l’éducation prioritaire. En éducation prioritaire, l’amélioration des conditions d’enseignement des professeurs du fait du dédoublement des classes participe à la hausse progressive de cet indicateur. Aux niveaux national et académique, des actions ont été engagées pour stabiliser ces équipes. Depuis 2017, un nouveau grade a été créé – la classe exceptionnelle – qui est « prioritairement accessible » aux enseignants ayant exercé pendant au moins huit ans en éducation prioritaire. Par ailleurs, une prime supplémentaire de 3 000 euros nets annuels a été déployée progressivement pour les agents des réseaux d’éducation prioritaire renforcés (Rep+) : après un premier complément de 1 000 euros par rapport au régime antérieur perçu en 2018-2019, les personnels exerçant en Rep+ se sont vu octroyer 1 000 euros nets supplémentaires pour l’année 2019-2020. Le décret n° 2021-825 du 28 juin 2021 fixe les modalités du versement de la dernière tranche de cette revalorisation indemnitaire en créant une part fixe et une part modulable sur la base d’objectifs collectifs d’engagement professionnel. Ces différentes mesures portent aujourd’hui leurs fruits puisque la « proportion d’enseignants avec 5 ans et plus d’ancienneté dans une école en éducation prioritaire » s’élève en 2022 à 46,7 % (en hausse de 2,6 points par rapport à 2021) et dépasse la cible fixée pour 2023 dès 2022. Cette progression justifie le maintien de la prévision à 48 % en 2024 et de la fixer à 50 % en 2025 pour atteindre les 52 % en 2026.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### OBJECTIF DPT-868 Accroître la réussite scolaire des élèves en zones difficiles et des élèves à besoins éducatifs particuliers
 
@@ -1037,7 +1011,6 @@ Cet indicateur mesure l’effort consenti au bénéfice des collèges de l’éd
 L’attractivité des postes implantés dans les réseaux Rep+ et Rep et la stabilité des personnels, tout particulièrement des équipes enseignantes, constituent l’un des principaux déterminants de la réussite des élèves. La reconnaissance des fonctions exercées en éducation prioritaire passe ainsi par la prise en compte de l’engagement des équipes pédagogiques. Des primes versées aux enseignants exerçant en Rep (1734 € bruts annuels) et en Rep+ (5114 € bruts annuels, associés à une part modulable d’un montant maximum de 702 € bruts annuel) contribuent ainsi à la stabilité des personnels au bénéfice des apprentissages des élèves. Ainsi la « proportion d’enseignants avec 5 ans et plus d’ancienneté dans un collège en éducation prioritaire » progresse de 1,8 point entre 2021 et 2022 après avoir déjà progressé de 2,5 points entre 2020 et 2021. « La proportion d’enseignants avec 5 ans et plus d’ancienneté dans un collège hors éducation prioritaire » progresse de +1,7 points entre 2021 et 2022.
 
 <!-- p. 39 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 39 -->
 
 Par ailleurs, dans les Rep+, le temps enseignant est organisé différemment grâce à une pondération des heures d’enseignement dans les collèges. Ainsi, en dehors des heures strictes d’enseignement, les personnels peuvent mieux se consacrer aux autres dimensions essentielles de leur métier : travailler collectivement et se former ensemble, concevoir et organiser le suivi des élèves, coopérer davantage avec les parents d’élèves. La pondération des heures d’enseignement en collège en éducation prioritaire renforcée offre un temps de formation équivalent aux 18 demi-journées libérées dans le premier degré.
 
@@ -1078,7 +1051,6 @@ Cet indicateur mesure le taux de réussite au brevet des collèges des élèves 
 En 2015, sont entrées simultanément en vigueur la réforme de la géographie de l’éducation prioritaire (réseaux REP+ et REP), et celle de la géographie prioritaire de la politique de la ville. Les réformes se sont traduites par une convergence des géographies d’intervention des ministères de la ville et de l’éducation nationale, qui doit permettre de cibler plus efficacement les efforts sur les établissements les plus en difficulté. La réforme de la géographie de l’éducation prioritaire s’accompagne de moyens visant notamment à permettre d’alléger les classes et à augmenter les ressources pédagogiques.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Annexe au projet de loi de finances : Document de politique transversale -->
 
 La réalisation 2022 relative au taux de réussite au diplôme national du brevet présente une évolution positive. De 2019 à 2022, la différence de taux de réussite au brevet des collèges des élèves scolarisés en collège REP+, par rapport aux élèves scolarisés hors QPV, est passée de -13,2 points à -11,0 points soit une diminution de l’écart de 2,2 points. Il est prévu pour les années à venir une diminution de cet écart de 6 points, à -5,0 points.
 
@@ -1123,7 +1095,6 @@ Il s’agit de moyennes dont le niveau et l’évolution doivent être interpré
 Au collège, au lycée d’enseignement général et technologique (LEGT) et au lycée professionnel (LP), les cibles de 2024, 2025 et 2026 tiennent compte des réalisations de 2021 et 2022, mesurées en janvier, et des leviers mobilisables par les équipes des établissements pour réduire le taux d’absentéisme des élèves, signe précurseur fréquent d’un décrochage scolaire ultérieur.
 
 <!-- p. 41 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 41 -->
 
 Le dispositif de prévention de l’absentéisme scolaire vise à renforcer l’accompagnement des parents ou représentants légaux, parfois très éloignés du monde de l’école, dans le suivi de la scolarité de leur enfant. Le dialogue est favorisé par la désignation d’un personnel d’éducation référent au sein de l’établissement. L’ensemble de ressources que constitue la « mallette des parents » contribue à instaurer et à entretenir avec eux un dialogue suivi. Le contenu des bilans périodiques et de fin de cycle peut ainsi être mieux compris.
 
@@ -1160,7 +1131,6 @@ L’enquête SIVIS (système d’information et de vigilance sur la sécurité s
 Les critères d’appréciation pour l’enregistrement d’un acte donné dans l’application web, notamment pour les violences entre élèves, limitées aux actes les plus graves, sont précisément définis au regard des circonstances et des conséquences de l’acte (motivation à caractère discriminatoire, situation de harcèlement, etc.). Ils permettent de limiter la part de subjectivité des inspecteurs et responsables d’établissement, qui ne peut être totalement écartée. Par l’atteinte grave qu’ils représentent pour l’institution scolaire, tous les incidents impliquant un personnel de l’école ou de l’établissement sont retenus.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Il s’agit de moyennes dont le niveau et l’évolution doivent être interprétés en tenant compte du fait que les établissements sont très inégalement touchés par les actes de violence grave.
 
@@ -1181,7 +1151,6 @@ Le règlement intérieur est présenté et expliqué par les directeurs d’éco
 L’éducation au respect de l’autre, à la citoyenneté et à la culture civique engage l’ensemble des enseignements dispensés, en particulier l’enseignement moral et civique ; son temps d’enseignement sera également augmenté. Les actions éducatives, inscrites dans le projet d’école ou d’établissement, favorisent une culture de l’engagement et une dynamique d’inclusion de chacun dans le collectif. La labellisation « Classes et lycées engagés » valorisera l’engagement des élèves, notamment dans le cadre des séjours de cohésion du Service national universel.
 
 <!-- p. 43 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 43 -->
 
 Les équipes d’établissement qui s’engagent dans une démarche globale d’amélioration du climat scolaire peuvent fonder leur action sur un diagnostic établi à l’issue d’une enquête locale de climat scolaire. Les équipes académiques dédiées au climat scolaire les accompagnent dans la mise en place de cette enquête. La relation pédagogique et éducative instaurée entre professionnels et élèves contribue à la qualité du climat scolaire, ainsi que les démarches pédagogiques qui permettent d’assurer l’engagement, l’implication et la responsabilisation de l’élève, de donner sens aux apprentissages et de favoriser des interactions positives entre les élèves. Les équipes mobiles de sécurité (EMS) interviennent dans la prévention et la gestion des situations de crise, en appui aux établissements concernés, principalement ceux qui concentrent une part importante des actes de violence grave et dans lesquels sont affectés 500 assistants de prévention et de sécurité (APS). Les chefs d’établissement sont formés à la prévention et à la gestion des crises. Ils peuvent s’appuyer sur une équipe dédiée dans chaque département (DSDEN), mise en place en 2019 dans le cadre d’un plan de lutte contre les violences scolaires.
 
@@ -1190,7 +1159,6 @@ Les équipes d’établissement qui s’engagent dans une démarche globale d’
 # AXE 4 : L'action en matière sanitaire et sociale et de lutte contre les drogues
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Objectifs concourant à la politique transversale de cet axe
 
@@ -1233,7 +1201,6 @@ Les taux de réalisation de 2021 ne sont pas disponibles, en l’absence de remo
 Les personnels de santé de l’éducation nationale réalisent, au titre de leurs missions prioritaires, des visites médicales et des dépistages obligatoires des élèves, selon les modalités précisées par l’arrêté du 3 novembre 2015 modifié par l’arrêté du 20 août 2021.
 
 <!-- p. 47 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 47 -->
 
 Les réalisations de 2018 et 2019 de la visite médicale de la 6e année pour les élèves en REP+ et en REP (indicateur jusqu’au PAP 2022) atteignaient un taux un peu inférieur à 60 %, dans un contexte pré-crise sanitaire, avec un taux élevé d’emplois de médecins pourvus, excepté dans certains territoires.
 
@@ -1268,7 +1235,6 @@ Le pourcentage de ces crédits additionnels mesure la capacité de la MILDECA à
 Les cibles de 2024 à 2026 ont été établies au regard des réalisations antérieures, des crédits que la MILDECA entend déléguer au niveau territorial, ainsi que de l’impact attendu de l’élaboration et de la mise en œuvre des plans d’action départementaux, en déclinaison de la stratégie interministérielle de mobilisation contre les conduites addictives 2023-2027. La MILDECA accompagne les préfectures dans cet exercice par l’organisation de nombreux déplacements et d’échanges avec les chefs de projet ainsi que l’animation de deux sessions annuelles de formation des directeurs de cabinet ayant récemment pris leurs fonctions.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### INDICATEUR P129-264-12878
 
@@ -1299,7 +1265,6 @@ En 2023, la MILDECA diffuse sur les réseaux sociaux une campagne d’informatio
 #### L'ACTION SOCIALE EN FAVEUR DES FAMILLES
 
 <!-- p. 49 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 49 -->
 
 ### OBJECTIF DPT-888 Mieux préparer et mieux prendre en charge les situations de risque pour les enfants relevant de la protection de l'enfance et des personnes accueillies dans les établissements sociaux et médico sociaux
 
@@ -1335,7 +1300,6 @@ C’est le service qui, suite à un appel, qualifie la situation traitée en aid
 # Présentation des crédits par programme
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P216 – Conduite et pilotage des politiques de l'intérieur
 
@@ -1365,7 +1329,6 @@ En 2019, le cadre de la gestion budgétaire du fonds a été modifié dans le se
 La programmation budgétaire de 2024 prévoyait 62,4 M€ en AE et CP pour financer les actions de prévention portées par le SG-CIPDR. En LFI 2025, l’action 10 dispose de 62,4 M€ de crédits en AE et CP.
 
 <!-- p. 53 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 53 -->
 
 Une partie des crédits de l’action 10 sont fléchés pour le fonctionnement de la structure et l’accompagnement d’outils à destination des citoyens : 0,3 M€ en 2024 et 0,37 en 2025, afin de mettre en œuvre la politique de suivi territorialisé des actions de la Miviludes, d’accompagner la transformation du SG-CIPDR en délégation interministérielle et la refonte des sites internet du SG-CIPDR et de la Miviludes.
 
@@ -1400,7 +1363,6 @@ Depuis 2020, les actions de sécurisation des sites sensibles sont portées par 
 Le rattachement en 2020 de la MIVILUDES au ministère de l’Intérieur a symbolisé la renaissance d’une véritable politique publique de lutte contre le phénomène sectaire en collaboration avec les services d’enquête et de renseignement. L’objectif était de réinsérer pleinement la MIVILUDES dans le maillage administratif et de réaffirmer la Mission interministérielle comme une véritable plateforme de coordination de l’action préventive et répressive dans la lutte contre ce phénomène toujours plus prégnant dans la société française. Cette politique s’accompagne d’un appel à projet national depuis 2021 permettant de soutenir les actions portées par les associations. Comme les actions du programme D, une gestion déconcentrée de ces crédits se met progressivement en place, avec l’accompagnement des préfectures par la Miviludes.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Annexe au projet de loi de finances : Document de politique transversale -->
 
 En 2024, une campagne nationale de prévention a été initiée pour donner encore davantage de visibilité aux enjeux de la lutte contre les dérives sectaires, y compris dans des formes nouvelles. Afin de faciliter le suivi de ces dotations, une nouvelle sous-action dédiée aux actions portées par la Miviludes ou financées par les crédits dédiés a été créé dans l’architecture de l’action 10 du programme 216, à la demande du SG-CIPDR.
 
@@ -1432,7 +1394,6 @@ POLITIQUE DE LA VILLE (n° 147)
 Le programme 147 « Politique de la ville » de la mission « Cohésion des territoires » est chargé d’assurer l’égalité entre les territoires, de réduire les écarts de développement entre les quartiers défavorisés et leurs unités urbaines et d’améliorer les conditions de vie de leurs habitants. Depuis le 1er janvier 2020, la Direction générale des collectivités locales (DGCL) assure la responsabilité budgétaire du programme et la tutelle de l’Agence nationale pour la cohésion des territoires (ANCT) qui est en charge de l’animation de cette politique.
 
 <!-- p. 55 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 55 -->
 
 La loi de programmation pour la ville et la cohésion urbaine du 21 février 2014 a eu pour objectifs de revoir en profondeur les instruments de la politique de la ville, de davantage concentrer les moyens sur les territoires où les habitants connaissent le plus de difficultés, notamment sociales, et de mobiliser efficacement les politiques dites « de droit commun » dans les quartiers.
 
@@ -1463,7 +1424,6 @@ La stratégie nationale de prévention de la délinquance (SNPD) élaborée pour
 Le programme « Ville-Vie-Vacances » Le programme « Ville Vie Vacances » (VVV), contribue à la prévention de l’exclusion et à un égal accès aux loisirs éducatifs et aux vacances des enfants et des jeunes sans activité et/ou en difficulté résidant en QPV. Il concourt également à la prévention de la délinquance et à l’éducation à la citoyenneté. Ce programme, qui concerne toutes les périodes de vacances scolaires (dont les vacances d’été pour environ la moitié des actions soutenues) s’adresse prioritairement aux enfants et jeunes, filles et garçons, âgés de 11 à 18 ans. Il est rattaché au volet jeunesse du contrat de ville. Il vise le renforcement de la parité entre les filles et les garçons, le développement des activités organisées en dehors des quartiers pour permettre une plus grande ouverture des jeunes sur le monde extérieur, ainsi que la co-construction des projets avec les jeunes eux-mêmes. En 2023, les crédits de ce programme sur les thématiques de ce DPT ont représenté 739 924 €. Le renforcement des liens police/population
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Annexe au projet de loi de finances : Document de politique transversale -->
 
 La nouvelle stratégie de prévention de la délinquance conforte le rôle des 9 000 médiateurs sociaux actuellement en activité dans les QPV et prévoit qu’ils soient associés aux cellules de concertation (conseil local de sécurité et de prévention de la délinquance (CLSPD)/conseil intercommunal de sécurité et de prévention de la délinquance (CISPD)). En complément, dans le cadre de la mise en œuvre de la police de sécurité du quotidien (PSQ), un rapprochement entre la population, les forces de sécurité de l’État, les polices municipales et les services de secours est recherché, en multipliant des actions de contact et en communiquant sur les opérations « tranquillité vacances », « tranquillité sénior », ainsi que sur la participation citoyenne. 1 738 335 € ont été mobilisés dans ce cadre en 2023. Le programme adultes-relais
 
@@ -1480,7 +1440,6 @@ La gestion urbaine de proximité (GUP) La gestion urbaine de proximité (GUP) vi
 Le programme de réussite éducative et les cités éducatives Le programme de réussite éducative (PRE) repose sur une approche globale des difficultés rencontrées par les enfants et les jeunes, résidant en QPV ou scolarisés dans un établissement relevant de l’éducation prioritaire. Il s’agit d’un complément efficace aux dispositifs d’aide individualisée et d’accompagnement scolaire développés notamment par le ministère de l’Éducation nationale, ainsi qu’à l’offre d’activités périscolaires proposée au niveau local.
 
 <!-- p. 57 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 57 -->
 
 Le PRE contribue à la prévention de l’absentéisme et du décrochage scolaire, grâce à un accompagnement des élèves (soutien psychologique, ateliers permettant d’améliorer la confiance en soi, la méthodologie de travail…). Des actions sont également proposées aux familles (soutien à la parentalité, actions permettant une meilleure compréhension des attendus et codes de l’école et un suivi du travail scolaire des enfants…). En 2023, 6 192 609 € ont été mobilisés sur des thématiques de ce DPT via le programme de réussite éducative.
 
@@ -1499,7 +1458,6 @@ La contribution du programme au plan national de prévention de la radicalisatio
 Au niveau local, le pilotage relève des préfets qui s’appuient, en fonction des territoires concernés, sur les préfets délégués pour l’égalité des chances ou les sous-préfets chargés de la politique de la ville, les sous-préfets d’arrondissement, ainsi que sur les services de l’État et les délégués du préfet. Concernant la prévention de la radicalisation, les préfets peuvent solliciter les crédits du FIPDR pour soutenir des initiatives dans les QPV (prise en charge des personnes en situation de radicalisation, accompagnement des familles…). Les délégués du préfet formés en matière de prévention de la radicalisation doivent jouer un rôle d’interface entre le niveau local et les cellules de suivi des préfectures auxquelles ils ont vocation à participer. Ils sont les interlocuteurs privilégiés du référent désigné par la collectivité territoriale et sont amenés à assurer un rôle d’appui auprès des acteurs locaux.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P129 – Coordination du travail gouvernemental
 
@@ -1539,7 +1497,6 @@ La politique publique de lutte contre les drogues et les conduites addictives se
 - La recherche, d’une part, sur les violences en lien avec les substances psychoactives (enquêtes de victimation) et, d’autre part, sur l’offre illicite de stupéfiants au moyen de l’élaboration et du pilotage d’un programme interministériel de recherche appliquée à la lutte antidrogue (PIRALAD) en lien étroit avec le plan national de lutte contre les stupéfiants.
 
 <!-- p. 59 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 59 -->
 
 #### CONTRIBUTION DU PROGRAMME A LA POLITIQUE TRANSVERSALE
 
@@ -1552,7 +1509,6 @@ Pour la campagne 2024, et dans la poursuite des exercices précédents, afin de 
 Services, associations et opérateurs participant à la mise en œuvre du programme Pour mettre en œuvre sa politique, la MILDECA s’appuie principalement sur des associations et s’assure du concours des différents services de l’État ainsi que des collectivités locales désireuses de se mobiliser pour la prévention des conduites addictives.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P140 – Enseignement scolaire public du premier degré
 
@@ -1592,7 +1548,6 @@ Services, associations et opérateurs participant à la mise en œuvre du progra
 Les programmes 140 « Enseignement scolaire public du premier degré » et 141 « Enseignement scolaire public du second degré » regroupent l’ensemble des moyens affectés aux actions mises en place par l’État au profit des élèves des écoles maternelles et élémentaires publiques pour le programme 140 et des élèves des collèges et des lycées publics pour le programme 141.
 
 <!-- p. 61 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 61 -->
 
 I. PRÉVENIR LA DELINQUANCE EN MILIEU SCOLAIRE
 
@@ -1615,7 +1570,6 @@ La prévention de la délinquance implique de renforcer les relations entre les 
 Le décrochage scolaire conduit chaque année de nombreux jeunes à quitter le système éducatif sans obtenir de qualification équivalente au baccalauréat ou à un diplôme à finalité professionnelle. En croisant les bases de données du MEN et de ses partenaires (ministère de l’Agriculture et de la Souveraineté alimentaire, centres de formation des apprentis), le système interministériel d’échange d’informations (SIEI), permet de repérer les jeunes en situation de décrochage. Les plates-formes de suivi et d’appui aux décrocheurs (PSAD) permettent ensuite de contacter les jeunes repérés pour leur proposer un entretien et une solution personnalisée de retour en formation ou d’insertion. La mission de lutte contre le décrochage scolaire (MLDS) participe à la prévention des ruptures de formation en repérant les signes précurseurs du décrochage en lien avec les référents des établissements et les groupes de prévention du décrochage scolaire (GPDS). Dans chaque collège et lycée, les GPDS organisent des entretiens pour examiner la situation des élèves en risque ou en situation avérée de décrochage scolaire, avec pour objectif de leur proposer des parcours de formation aménagés, combinant des temps de formation avec des activités extra-scolaires (stage en entreprise, service civique, etc.). Les dispositifs relais (classes, ateliers et internats) offrent un accueil temporaire à des élèves en risque de marginalisation scolaire et sociale, afin de les préparer à poursuivre un parcours de formation tout en favorisant leur socialisation et leur éducation à la citoyenneté.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Annexe au projet de loi de finances : Document de politique transversale -->
 
 La mise en place de l’obligation de formation des jeunes de 16 à 18 ans, qui ne sont ni en études, ni en formation, ni en emploi, est contrôlée par les missions locales pour lutter contre le décrochage scolaire.
 
@@ -1638,7 +1592,6 @@ La direction générale de l’enseignement scolaire (DGESCO), en collaboration 
 Le renforcement des valeurs de la République dans les établissements scolaires nécessite une formation adéquate des personnels. La loi du 24 août 2021 impose une formation au principe de laïcité. Un plan de formation à la laïcité et aux valeurs de la République a été établi par un arrêté du 16 juillet 2021 incluant la formation initiale et continue. Pour la formation initiale, les étudiants en master métiers de l’enseignement, de l’éducation et de la formation (MEEF) dans les instituts nationaux supérieurs du professorat et de l’éducation (INSPÉ) suivent un module spécifique de trente-six heures, réparties sur les deux années de formation. Une épreuve orale lors des concours de recrutement vise à évaluer l’aptitude des candidats à s’approprier et partager les valeurs de la République (arrêté du 25 juin 2021). Un référentiel de formation initiale et continue à la laïcité et aux valeurs de la République, co-rédigé par les services du ministère et le réseau des INSPÉ, a été publié en janvier 2023. Pour la formation continue, chaque année, un quart des agents de l’éducation nationale doit suivre trois demi-journées de formation sur la laïcité et les valeurs de la République. Cette formation couvre plusieurs thématiques : définition de la laïcité et des valeurs de la République (cadre juridique, historique et philosophique), laïcité et enseignement, identification des atteintes à la laïcité et aux valeurs de la République, procédures de signalement, et études de situations concrètes. En février 2024, près de 50 % des personnels de l’éducation nationale (515 000 agents) ont reçu cette formation, qui aborde aussi parfois la prévention de la radicalisation et la détection des signaux faibles. Dans le cadre du plan de formation à la laïcité de novembre 2022, des formations spécifiques ont été dispensées à tous les inspecteurs de l’Éducation nationale (1 500). Parallèlement, la DGESCO et le HFDS co-animent le réseau des référents académiques, en améliorant leurs compétences grâce à des interventions d’universitaires et d’experts.
 
 <!-- p. 63 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 63 -->
 
 Un plan de formation spécifique à la laïcité a été mis en place pour tous les personnels de direction (14 000) sur les thématiques de respect de la laïcité et des valeurs de la République.
 
@@ -1677,7 +1630,6 @@ L’amélioration du climat scolaire est mesurée grâce à deux types d’enqu�
 Les procédures disciplinaires ont été simplifiées par trois décrets du 30 août 2019 relatifs au régime disciplinaire applicable aux élèves des établissements d’enseignement du second degré et la circulaire n° 2019-122 du 3 septembre 2019 relative à la prévention et à la prise en charge des violences en milieu scolaire détaille le plan d’actions de lutte contre les violences scolaires, se déclinant en 4 axes :
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - le renforcement des procédures disciplinaires et leur suivi dans les collèges et les lycées ;
 
@@ -1710,7 +1662,6 @@ B. La lutte contre le harcèlement et le cyber harcèlement
 \1. Une législation spécifique
 
 <!-- p. 65 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 65 -->
 
 Le MEN s’est pleinement mobilisé contre le risque de harcèlement qui toucherait près d’un élève sur dix chaque année. La législation s’est renforcée avec la loi du 26 juillet 2019 qui pose le principe du droit à une scolarité sans harcèlement, et la loi du 2 mars 2022 visant à combattre le harcèlement scolaire :
 
@@ -1747,7 +1698,6 @@ Les dispositifs visant à faciliter l’intégration sociale et scolaire des él
 Par ailleurs, les subventions versées aux associations menant des actions dans le champ de la transmission du principe de laïcité contribuent également à cette politique transversale.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P101 – Accès au droit et à la justice
 
@@ -1772,7 +1722,6 @@ Par deux de ses composantes, « développement de l’accès au droit et du rés
 Les 101 conseils départementaux de l’accès au droit (CDAD) et les 4 conseils de l’accès au droit (CAD) situés à Saint-Martin et Saint-Barthélemy, à Saint-Pierre-et-Miquelon, en Polynésie Française et en Nouvelle-Calédonie, sont chargés de mettre en place un système structuré d’information générale des personnes, d’aide dans l’accomplissement de toute démarche, d’assistance à la rédaction et de consultations juridiques, à destination des publics les plus en difficulté (jeunes, personnes âgées, femmes victimes de violences conjugales, étrangers, personnes démunies, etc.), et notamment des habitants des territoires défavorisés objets de la politique de la ville. On dénombre en 2023, 4890 actions d’éducation au droit des CDAD menées envers 163 000 jeunes, contribuant à la prévention de la délinquance (rencontres avec des professionnels du droit, accueil d’élèves en audiences correctionnelles au tribunal judiciaire, organisation de concours d’éloquence et de procès fictifs avec, notamment, l’aide de professionnels du droit etc.). Ces actions favorisent la connaissance par les jeunes de leurs droits et devoirs. Ils sont ainsi sensibilisés à leur responsabilité civique et aux règles de vivre ensemble. Toujours la même année, les CDAD ont reçu 662 059 € de financements de la part des préfectures pour la politique de la ville et 441 290 € de la part du fonds interministériel de prévention de la délinquance pour leurs actions dans ces domaines. Les CDAD/CAD contribuent au fonctionnement et participent au financement des point-justice généralistes et spécialisés (y compris en France services), dont le nombre s’élevait à 3 029 au 31 décembre 2023. Parmi ces point-justice, on dénombrait à la même date 150 maisons de justice et du droit (MJD) qui sont des structures judiciaires de proximité et qui ont des missions plus larges que l’accès au droit. Ainsi, elles assurent une présence judiciaire de proximité en milieu urbain comme en milieu rural. Ces structures permettent d’apporter des réponses de proximité aux habitants des quartiers en difficulté des grandes agglomérations, concourent à la prévention de la délinquance et à l’aide aux victimes, garantissent aux citoyens un accès au droit et favorisent les modes alternatifs de règlement des litiges du quotidien. En 2023, 78 MJD et 290 point-justice se trouvent en quartier prioritaire de la politique de la ville et environ 113 000 personnes ont été reçues en MJD pour une activité judiciaire pénale.
 
 <!-- p. 67 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 67 -->
 
 Il s’agit des audiences d’alternatives aux poursuites tant pour les mineurs que pour les majeurs, des stages d’alternatives aux poursuites, des mesures présentencielles dont les contrôles judiciaires, des suivis par les conseillers d’insertion et de probation et par les éducateurs de la protection judiciaire de la jeunesse. Sur les 150 MJD existantes, 70 MJD sont représentées aux conseils locaux de sécurité et de prévention de la délinquance. Parmi les point-justice, en application de la loi n° 2009-1436 du 24 novembre 2009, 153 d’entre eux sont implantés dans des établissements pénitentiaires et offrent aux détenus un accès au droit contribuant ainsi à l’apaisement des tensions au cours de leur détention, à leur réinsertion et donc à la prévention de la récidive.
 
@@ -1793,7 +1742,6 @@ Prévue par l’article 10-5 du code de procédure pénale « afin de détermine
 - la justice restaurative L’article 10-1 du code de procédure pénale offre « à une victime ainsi qu’à l’auteur d’une infraction [la possibilité] de participer activement à la résolution des difficultés résultant de l’infraction, et notamment à la réparation des préjudices de toute nature résultant de sa commission ». En complément de la réponse juridictionnelle, une mesure de justice restaurative associe un ou des auteurs d’infractions pénales et une ou des victimes afin qu’ils envisagent ensemble les conséquences de l’acte commis et, le cas échéant, trouvent des solutions pour les dépasser, dans un objectif de rétablissement de la paix sociale. Le ministère de la justice préconise des partenariats entre les associations d’aide aux victimes, les services pénitentiaires d’insertion et de probation et les services de la protection judiciaire de la jeunesse. Les mesures de justice restaurative prennent la forme d’échanges entre des auteurs d’infractions et des victimes.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### Précisions sur l’évaluation des crédits consacrés à la politique transversale
 
@@ -1825,7 +1773,6 @@ Le programme 107 est l’un des six programmes de la mission Justice. Sous l’a
 En 2024, le budget annuel s’élève à 5 milliards d’euros, dont près de 1,7 milliards de crédits hors dépenses de personnel regroupé au sein du programme 107. Au 1er janvier 2024, la DAP compte 43 746 agents.
 
 <!-- p. 69 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 69 -->
 
 Outre l’administration centrale, 186 établissements pénitentiaires et 103 services pénitentiaires d’insertion et de probation constituent les services déconcentrés, répartis en dix directions interrégionales ; elle compte également deux services à compétence nationale (service national du renseignement pénitentiaire (SNRP) et l’agence du travail d’intérêt général et de l’insertion professionnelle (ATIGIP), ainsi qu’une école de formation (ENAP). Au 1er janvier 2024, l’administration pénitentiaire a en charge 268 009 personnes, dont 176 362 en milieu ouvert et 91 647 sous écrou (75 897 personnes détenues et 15 750 écroués sous placement à l’extérieur ou sous surveillance électronique). Évaluation des crédits consacrés à la politique transversale
 
@@ -1856,7 +1803,6 @@ Cette évaluation couvre l’ensemble des établissements pénitentiaires, que c
 Pour atteindre cet objectif, les SPIP développent des méthodes spécifiques permettant un accompagnement vers la sortie de délinquance des personnes placées sous-main de justice sur l’ensemble de leur territoire de compétence, c’est-à-dire à l’échelle d’un département. A ce titre, ils mettent en œuvre :
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Annexe au projet de loi de finances : Document de politique transversale -->
 
 \1. une évaluation de la situation des PPSMJ afin d’élaborer un plan d’accompagnement individualisé, permettant de répondre aux besoins spécifiques de la personne, et favorisant ainsi le processus de sortie de délinquance, conformément aux règles européennes relatives à la probation (REP)[1] et au premier référentiel des pratiques opérationnelles (RPO1);
 
@@ -1879,7 +1825,6 @@ A noter que l’administration pénitentiaire s’est engagée, en 2023, dans un
 - Au développement des aménagements de peine, notamment ab initio. La loi de programmation 2018-2022 et de réforme pour la justice (LPJ), dont le volet peine est entré en vigueur le 24 mars 2020, encourage le prononcé des aménagements de peine ab initio par le tribunal correctionnel en faisant de l’aménagement le principe pour les peines inférieures à 1 an d’emprisonnement.
 
 <!-- p. 71 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 71 -->
 
 - A la mise en œuvre de la libération sous contrainte, créée par la loi du 15 août 2014 relative à l’individualisation des peines et à la prévention de la récidive, qui crée un examen obligatoire par le juge de l’application des peines (JAP) des situations des personnes détenues. En effet, il est prévu que la situation de toute personne condamnée exécutant une ou plusieurs peines privatives de liberté d’une durée totale inférieure ou égale à cinq ans est obligatoirement examinée par le juge de l’application des peines afin que soit prononcée une libération sous contrainte lorsque la durée de la peine accomplie est au moins égale au double de la durée de la peine restant à subir. Par ailleurs, l’entrée en vigueur de la loi n° 2021-1729 du 22 décembre 2021 pour la confiance dans l’institution judiciaire a créé la libération sous contrainte de plein droit dont les modalités ont été précisées par le décret du 28 septembre 2022.
 
@@ -1902,7 +1847,6 @@ Dans cette perspective, l’administration pénitentiaire développe et diversif
 - bénéficier de dispositifs d’accompagnement à la sortie (logement, accompagnement social, etc.).
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Annexe au projet de loi de finances : Document de politique transversale -->
 
 En permettant aux personnes placées sous main de justice de retrouver une place au sein du corps social, ces politiques concourent efficacement au processus de sortie de délinquance.
 
@@ -1935,7 +1879,6 @@ La production d’une évaluation de la dangerosité au CNER a pour objet d’é
 La création des QPR s’inscrit donc dans une double optique de cantonnement des personnes détenues radicalisées violentes et de déploiement du désengagement. Ces quartiers ont vocation à accueillir les personnes qui exercent, ou sont en capacité d’exercer, une forme de prosélytisme idéologique en détention ordinaire.
 
 <!-- p. 73 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 73 -->
 
 L’administration pénitentiaire a fortement augmenté ses capacités d’accueil en 2020 et 2021 par la création de de nouveaux QPR. Les QPR en fonctionnement sont les suivants : Paris-la-Santé, Condé-sur-Sarthe, Lille-Annœullin, Aix-en-Provence, Nancy et Bourg-en-Bresse.
 
@@ -1966,7 +1909,6 @@ Les centres PAIRS en fonctionnement sont les suivants :
 En parallèle, la direction de la protection judiciaire de la jeunesse développe un dispositif PAIRS spécifique pour les publics radicalisés mineurs à Paris.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Enfin, le dispositif PAIRS a fait l’objet d’une évaluation conduite par un chercheur indépendant (Mark Hecker, IFRI). L’étude a préconisé des modifications marginales qui ont été prises en compte et atteste de la plus-value de l’initiative.
 
@@ -2003,7 +1945,6 @@ Ces programmes ont pour objectifs de :
 - Prévenir la récidive et d’éventuels passages à l’acte violents qui seraient fondés sur un motif extrémiste religieux ;
 
 <!-- p. 75 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 75 -->
 
 - Désengager ;
 
@@ -2042,7 +1983,6 @@ Ce dispositif de programmes spécifiques en « interculturalité et fait religie
 [^4]: [4] Les sessions QER femmes durent 14 semaines (+1 semaine blanche) réunissant 8 détenues.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P166 – Justice judiciaire
 
@@ -2067,7 +2007,6 @@ La participation de l’autorité judiciaire aux politiques publiques locales tr
 - une meilleure connaissance et compréhension de l’institution judiciaire chez les partenaires extérieurs. En effet, les CLSPD et CISPD constituent des instances privilégiées dans lesquelles les procureurs de la République peuvent notamment rappeler les attributions du ministère public et présenter les priorités en vigueur dans leurs ressorts en matière de politique pénale. A cet égard, la circulaire du 6 novembre 2019, dans le prolongement de la circulaire de politique pénale générale du 21 mars 2018, a rappelé l’importance de l’implication du ministère public dans les politiques partenariales locales, alors que la circulaire du 29 juin 2020 invite à un renforcement du dialogue institutionnel et des échanges d’informations entre les maires et les procureurs de la République. Cette orientation a été confirmée et approfondie par la circulaire du 15 décembre 2020 relative à la mise en œuvre de la justice de proximité soulignant la nécessité de renforcer l’implication des collectivités locales et des maires dans le traitement global des problématiques d’insécurité du quotidien, ainsi que par la circulaire de politique pénale générale du 20 septembre 2022. Les procureurs y sont appelés à encourager l’investissement dans les conseils locaux et intercommunaux de prévention de la délinquance tout comme à inciter le recours, par les maires, aux prérogatives que la loi leur attribue à l’instar du rappel à l’ordre, de la transaction municipale ou encore de la création de conseils pour les droits et devoirs des familles. Enfin, la loi n° 2024-247 du 21 mars 2024 a encore renforcé les liens existants entre les élus locaux et l’institution judiciaire en matière de prévention de la délinquance[1].
 
 <!-- p. 77 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 77 -->
 
 - une complémentarité plus efficace des actions sur le terrain, via notamment une bonne coordination entre l’activité des travailleurs sociaux en commissariats ou brigades de gendarmerie et celle des associations d’aide aux victimes d’infractions. Ainsi, la circulaire générale de politique pénale du 19 septembre 2012 invite les représentants du ministère public à appeler l’attention des préfets sur la nécessité de développer des permanences d’associations d’aide aux victimes en particulier au sein des services de police et unités de gendarmerie afin d’assurer l’accompagnement et l’information des victimes dès le dépôt de plainte. La circulaire du 9 mai 2019 relative à l’amélioration du traitement des violences conjugales et à la protection des victimes encourage l’amélioration de l’accueil des victimes de violences au sein du couple et des dispositifs d’évaluation du danger ; il est notamment demandé aux procureurs de la République de généraliser le dispositif EVVI prévu par l’article 10-5 du code de procédure pénale. Dans ce même esprit, la circulaire du 28 janvier 2020 et celle du 28 septembre 2020 ont invité les parquets à généraliser les dépôts de plainte à l’hôpital ou encore la prise en charge des victimes dans un lieu unique et adapté.
 
@@ -2078,7 +2017,6 @@ Les 80 zones de sécurité prioritaires, créées en 2012 et 2013, sont chacune 
 Par ailleurs, l’institution judiciaire est associée à la mise en place de la police de sécurité du quotidien, particulièrement dans les quartiers de reconquête républicaine (QRR[2]) déterminés par le ministère de l’intérieur où son investissement est essentiel. Au sein de chaque QRR, le procureur de la République co-préside avec le préfet une cellule de lutte contre les trafics (CLCT), instance de pilotage renforcé destinée à faire converger les priorités d’action pénale définies par le procureur de la République et les moyens susceptibles d’y être dédiés par l’autorité administrative, dans le cadre d’une stratégie territoriale globale visant à améliorer la lutte contre la criminalité organisée. Dans le prolongement de la circulaire du Premier ministre du 23 décembre 2020 relative à la mise en œuvre opérationnelle de la stratégie nationale de prévention de la délinquance 2020-2024, une dépêche de présentation de cette stratégie nationale a été diffusée par le ministère de la Justice le 29 décembre 2020.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Annexe au projet de loi de finances : Document de politique transversale -->
 
 La SNDP 2020-2024 s’articulait ainsi autour de 40 mesures regroupées en 4 orientations prioritaires :
 
@@ -2103,7 +2041,6 @@ De même, dans le cadre des deux plans de lutte contre le terrorisme et la radic
 Le ministère public est systématiquement associé aux cellules départementales de suivi pour la prévention de la radicalisation et l’accompagnement des familles (CPRAF), mises en place en 2014, qui visent à accompagner les familles qui signalent un proche au titre de la radicalisation et à prendre en charge les intéressés, dans une perspective préventive et pluridisciplinaire. Depuis la circulaire du ministre de l’intérieur du 14 décembre 2018, les procureurs de la République sont membres permanents des groupes d’évaluation départementaux (GED), créés en 2014 et ayant pour objet d’organiser le décloisonnement de l’information au niveau du département et de s’assurer que chaque individu signalé pour radicalisation fait l’objet d’une évaluation puis, si nécessaire, d’un suivi.
 
 <!-- p. 79 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 79 -->
 
 Par ailleurs, le procureur de la République est membre permanent des cellules départementales de lutte contre l’islamisme et le repli communautaire (CLIR), mises en place à partir de novembre 2019 et ayant pour mission d’établir un diagnostic de l’état de l’islamisme et du repli communautaire dans le département, d’assurer la centralisation et le partage d’informations et de définir une stratégie de lutte contre les actes qui constituent des infractions pénales ou troublent l’ordre public. En application de la dépêche du 19 janvier 2022, présentant la nouvelle doctrine d’emploi des CLIR[5], l’objectif est désormais de poursuivre et d’amplifier la politique de contrôle des structures séparatistes, à l’aide notamment des nouveaux outils juridiques offerts par la loi du 24 août 2021 confortant le respect des principes de la République. De même la dépêche du 25 mai 2022 est venue présenter la circulaire du Premier ministre du 7 avril 2022 révisant la doctrine relative au fonctionnement et aux objectifs des CPRAF. Dans ce cadre, une attention particulière est accordée à l’importance d’articuler au mieux l’action des CPRAF avec celle des GED et des CLIR, importance régulièrement rappelée par la Direction des affaires criminelles et des grâces dans ses diffusions[6].
 
@@ -2120,7 +2057,6 @@ Les crédits de ce programme n’apparaissent pas dans l’annexe financière da
 [1] Ainsi, la loi n° 2024-247 du 21 mars 2024 renforçant la sécurité et la protection des maires et des élus locaux a précisé la liste des membres de droit des CLSPD et des CISPD, dont le procureur de la République fait partie. Désormais, ces instances doivent se réunir au moins une fois par an en présence des membres de droit ou de leurs représentants spécialement désignés à cet effet. Par ailleurs, la même loi dispose que le procureur de la République du ressort de la cour d’appel compétent sur le territoire de la commune peut, dans les conditions prévues au premier alinéa du présent article et dans le respect de l’article 11 du code de procédure pénale, diffuser dans un espace réservé toute communication en lien avec les affaires de la commune.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Arrêté d’habilitation nationale du 21 février 2017 renouvelant l’habilitation nationale de la Croix-Rouge Française, le Secours catholique et La Poste SA et arrêté d’habilitation nationale du même jour habilitant Emmaüs France, les Restaurants du Cœur-Les Relais du Cœur et l’Association nationale pour la formation professionnelle des Adultes (AFPA).
 
@@ -2164,7 +2100,6 @@ La stratégie nationale de prévention de la délinquance (SNPD) 2020–2024 pos
 [^7]: [7] Accords du 12 janvier 2016 : L’association nationale pour la Formation Professionnelle des Adultes (AFPA), la fondation de l’Armée du Salut, l’association EMMAÜS France, l’entreprise Électricité, Réseau de Distribution France (ERDF), la société JC Decaux, le groupe La Poste, l’association Les Restaurants du Cœur – Les Relais du Cœur, le groupe SNCF et l’Union des Transports Publics et ferroviaires (UTP)
 
 <!-- p. 81 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 81 -->
 
 En lien régulier avec le SG-CIPDR, la DPJJ cherche à renforcer son articulation sur les questions de prévention de la délinquance et de la récidive des mineurs. Pour ce faire, un directeur de service sera mis à disposition du SG-CIPDR à compter du 1er septembre 2024 au sein du pôle de prévention de la délinquance. En parallèle des travaux avec le SG-CIPDR, la DPJJ a élaboré un plan d’action dont l’objectif est de renforcer la place de la DPJJ dans la prévention de la délinquance. De manière générale, une volonté des services déconcentrés de s’investir dans la politique publique de prévention de la délinquance est à noter même si cet engagement fluctue en fonction de la charge d’activités du service ou des moyens RH disponibles. Un axe fort de la prévention de la délinquance est relatif à l’insertion sociale, scolaire et professionnelle des jeunes.
 
@@ -2179,7 +2114,6 @@ La DPJJ contribue pleinement la politique publique de prévention de la radicali
 Parallèlement, un partenariat a été mis en place en 2021 avec la mission de lutte contre la radicalisation violente de l’Administration pénitentiaire pour mettre à disposition leurs médiateurs du fait religieux au profit de la DPJJ. En cas d’inquiétude sur le positionnement d’un mineur et de sa potentielle adhésion à une idéologie radicale en lien avec le religieux, il est possible de saisir ces professionnels, afin d’aborder le politico-religieux de manière profane, neutre et académique et de savoir susciter l’esprit critique chez le jeune. En outre, la DPJJ participe à l’évaluation de l’ensemble du dispositif relatif à la prise en charge des mineurs de retour de zone irako-syrienne dans le cadre d’un comité interministériel de suivi copiloté par les ministères de la justice (DPJJ), des solidarités et de la santé (SG) et de l’intérieur (SG-CIPDR), qui se réunit tous les quatre mois. Les partenaires du protocole interministériel ont mis en place en 2024 des groupes de travail sur différentes thématiques afin de répondre à des besoins spécifiques identifiés sur la prise en charge de ces mineurs. La DPJJ est en charge de piloter le groupe thématique sur le passage à la majorité.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Annexe au projet de loi de finances : Document de politique transversale -->
 
 En effet, face à des mineurs qui grandissent, et ceux notamment rentrés sur le territoire adolescents, penser la continuité de leur prise en charge à leur majorité apparaît essentielle, notamment pour ceux dont les problématiques nécessitent la poursuite d’un accompagnement. Aussi, en 2024, la CALPRA a animé deux séances de travail sur la base de cas pratiques afin d’apporter des pistes de réponses dans un livrable qui sera présenté fin 2024 au cours de l’assemblée générale du dispositif de prise en charge des mineurs retour de zones d’opérations de groupements terroristes. Enfin, la CALPRA intervient notamment lors des formations « prévention de la radicalisation » organisées par le SG-CIPDR afin de présenter le dispositif de prise en charge des mineurs de retour de zones d’opérations de groupements terroristes.
 
@@ -2204,7 +2138,6 @@ La promotion des valeurs de la République au premier rang desquelles figure la 
 [^1]: [1] Décret n° 2008-689 du 9 juillet 2008 portant organisation du ministère de la Justice (article 7).
 
 <!-- p. 83 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 83 -->
 
 Le ministère de l’enseignement supérieur et de la recherche, à travers les aides directes et indirectes contribue à donner à tous les étudiants les mêmes chances d’accès et de réussite dans l’enseignement supérieur. Les lieux d’études, sont aussi des lieux de vie où doit se développer le « vivre ensemble » à travers les projets et les initiatives étudiantes dans les domaines artistique et sportif. Le programme 231 est doté de crédits destinés principalement à allouer des bourses aux étudiants inscrits dans des filières relevant du ministère chargé de l’enseignement supérieur et de la recherche. Ce système d’aide sociale a pour objectif de donner à tous les étudiants les mêmes chances d’accès et de réussite dans l’enseignement supérieur.
 
@@ -2219,7 +2152,6 @@ La politique de ce programme s’inscrit dans l’axe stratégique de la préven
 - la valorisation des initiatives étudiantes (aménagement du déroulé des études ou octroi de droits spécifiques) et la reconnaissance (par l’attribution notamment de crédits ECTS ou la dispense de stage) des compétences, connaissances et aptitudes acquises par les étudiants lors d’engagements citoyens en rapport avec la lutte contre les discriminations sont encouragées dans le cadre de la loi n° 2017-86 du 27 janvier 2017 relative à l’égalité et à la citoyenneté par la circulaire du 23 mars 2022 relative à l’engagement, encouragement et soutien aux initiatives étudiantes au sein des établissements d’enseignement supérieur sous tutelle du ministère de l’Enseignement supérieur, de la Recherche et de l’Innovation. Les modalités de valorisation de l’engagement étudiant sont définies par l’établissement d’enseignement supérieur. Les types d’engagement pouvant être reconnus sont une activité bénévole au sein d’une association ; une activité professionnelle, que celle-ci s’exerce ou non au sein de l’établissement ; une activité sportive exercée par une personne ayant le statut d’étudiant sportif de haut niveau ;
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Annexe au projet de loi de finances : Document de politique transversale -->
 
 un engagement de réserviste dans la Garde nationale ou la Réserve civique ; un engagement de sapeur-pompier volontaire ; un volontariat en Service Civique, une activité d’étudiant élu dans les conseils des établissements et des centres régionaux des œuvres universitaires et scolaires.
 
@@ -2252,7 +2184,6 @@ L’action principale de la gendarmerie nationale a pour objet d’assurer la pa
 Les données budgétaires sont exprimées en euros et tous titres confondus (T2, T3, T5 et T6)
 
 <!-- p. 85 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 85 -->
 
 Les crédits dédiés à la politique transversale par le programme 152 correspondent à une partie de l’action 01 « Ordre et sécurité publics » de son projet annuel de performance.
 
@@ -2277,7 +2208,6 @@ A la suite du « Grenelle violences conjugales » qui s’est achevé le 25 nove
 De plus, au 1er juillet 2024, 283 intervenants sociaux travaillent au profit de la gendarmerie dans le cadre de partenariats avec les collectivités territoriales. Ils sont chargés d’accompagner les familles en difficulté signalées par les gendarmes à la suite d’interventions.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Annexe au projet de loi de finances : Document de politique transversale -->
 
 De plus, la plateforme numérique d’accompagnement des victimes (PNAV) créée en 2022 facilite la prise en charge des victimes de violences. Elle permet d’entrer en relation et d’échanger avec un personnel de la police nationale ou un militaire de la gendarmerie nationale et d’effectuer un signalement depuis un réseau de communication électronique. Ce signalement permet aux agents de la plateforme de recueillir la parole des victimes, d’informer le déclarant de ses droits et des démarches possibles, de l’orienter vers les services et associations compétents pour son accompagnement, de l’inciter à déposer plainte auprès du service de police ou de l’unité de gendarmerie locale et de faciliter son accueil et sa prise en charge par les services de police et de gendarmerie, ou encore de recueillir et transmettre des signalements aux services d’enquête territorialement compétents. Les victimes peuvent donc désormais être orientées et accompagnées de chez elles dans leurs premières démarches par des gendarmes spécifiquement formés. Cet outil a été complété par le lancement de l’application « Ma Sécurité » qui facilite une mise en relation directe, par téléphone ou tchat, avec un gendarme, tout en proposant des fiches de conseils aux usagers et victimes. Dans une démarche d’« aller vers », les victimes peuvent également déposer plainte « hors les murs de gendarmerie », comme par exemple dans les locaux d’associations d’aide aux victimes ou au sein d’établissements hospitaliers.
 
@@ -2294,7 +2224,6 @@ L’engagement de la gendarmerie dans les politiques d’amélioration de la tra
 - En outre, près de 317 référents sûreté (RS), compétents en matière de prévention situationnelle, établissent des diagnostics de sûreté et des préconisations auprès des collectivités territoriales, des particuliers comme des professionnels exposés. Ils conseillent les élus en matière de développement de la vidéoprotection. Plus de 5 000 communes situées en zone gendarmerie nationale (ZGN) sont aujourd’hui équipées d’un dispositif de vidéoprotection. Les RS bénéficient de l’appui de près de 4 989 correspondants sûreté affectés dans les brigades.
 
 <!-- p. 87 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 87 -->
 
 Le dispositif de « participation citoyenne », destiné à sensibiliser la population en l’associant à la protection de son propre environnement se fonde sur le lien social et l’échange d’informations avec la population.
 
@@ -2311,7 +2240,6 @@ De manière plus générale depuis novembre 2019, la gendarmerie participe aux c
 S’agissant de la sensibilisation des entreprises, des fédérations de professionnels et des réseaux consulaires, la gendarmerie a participé, en lien avec le CIPD-R et les services de l’État, à la création d’une mallette pédagogique spécifique en vue d’uniformiser l’offre de formation sur le repérage des situations à risques, les modalités de signalements aux pouvoirs publics et les conditions de leur prise en charge dans le fonctionnement de l’entreprise. Après une expérimentation menée sur 5 départements, la mallette pédagogique a été diffusée aux acteurs en charge de ces opérations de sensibilisation auprès des directeurs d’entreprises ou comités de directions d’entreprises implantées sur leur zone de compétence territoriale (TPE, PME, grands groupes) parfois en coordination avec les services partenaires et les acteurs locaux (préfecture, CCI, DIRECCTE). Enfin, dans une perspective similaire et à l’initiative de la DGSI, la DGGN est associée au réseau de conférenciers spécialisés en matière de radicalisation (CS-RAD), armé par des policiers et des gendarmes. Au 1er août 2024, la gendarmerie dispose de 99 conférenciers CS-RAD, couvrant la quasi-totalité du territoire national. Ils ont pour mission d’assurer des interventions auprès d’acteurs publics et privés, délivrant ainsi un message institutionnel harmonisé sur l’ensemble des phénomènes liés à la radicalisation, quels qu’ils soient (mouvements politiques, idéologiques, religieux). Depuis la mise en place de ce réseau en décembre 2022, les conférenciers de la gendarmerie ont sensibilisé 5 161 personnes au cours de 168 conférences. L’action principale de la gendarmerie nationale a pour objet d’assurer la paix et la sécurité publiques sur près de 95 % du territoire national. La prévention de la délinquance est une mission élevée au rang de priorité pour laquelle la gendarmerie a mis en place une organisation spécifique. Son objet vise à empêcher la commission ou la réitération des infractions par la mise en œuvre de mesures actives et dissuasives. L’effet final recherché est la réduction des facteurs de passage à l’acte ainsi que la vulnérabilité des victimes potentielles. Action par nature transversale, la prévention s’opère avec l’ensemble des partenaires locaux ou nationaux de la gendarmerie. Les indicateurs de performance (indicateurs 1.1, 1.2 et 2.5 du PAP de la mission sécurités) permettent un suivi et un pilotage de cette politique transversale. Les crédits dédiés à la politique transversale par le programme 152 correspondent à une partie de l’action 01 « Ordre et sécurité publics » de son projet annuel de performance.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Annexe au projet de loi de finances : Document de politique transversale -->
 
 La valorisation financière est réalisée en coûts moyens complets sur la base des effectifs agissant en faveur de la politique transversale. Ils sont obtenus à partir des dépenses de personnel auxquelles sont ajoutés, sur une base forfaitaire par ETPT, des coûts de fonctionnement et des crédits d’investissement. Les ETPT correspondent principalement :
 
@@ -2334,7 +2262,6 @@ Les effectifs sous plafond, hors opérateurs, de la mission « Solidarité, inse
 Les crédits de rémunération des personnels participant à la politique de prévention de la délinquance et de la radicalisation sont inscrits sur l’action 22 « Personnels transversaux et de soutien » du programme 124.
 
 <!-- p. 89 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 89 -->
 
 Depuis le 1er avril 2021, le programme 124 met deux agents à disposition du comité interministériel de prévention de la délinquance.
 
@@ -2365,7 +2292,6 @@ Les crédits du programme 176 dédiés à la politique transversale de préventi
 La police nationale concourt à la politique de prévention de la délinquance à travers ses missions (prévention et répression des crimes et délits, surveillance et assistance aux populations) et ses fonctions d’accueil des usagers et d’aide aux victimes. Les missions de surveillance générale, les patrouilles, les réponses aux appels téléphoniques de la population (17 police secours) ainsi que les opérations de prévention et de sensibilisation en sont les déclinaisons opérationnelles.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### I – Les actions de prévention ciblent l’ensemble des formes de la délinquance
 
@@ -2386,7 +2312,6 @@ Un effort tout particulier est engagé pour mieux lutter contre les violences in
 Ainsi, les groupes de protection de la famille (GPF) se sont généralisés et au 1er novembre 2023, la police nationale en comptabilisait 149, ce qui représentait 1 624 agents spécialisés (73 enquêteurs affectés en Outre-Mer) et 350 référents de protection de la famille dans les circonscriptions dépourvues de GPF. Ces effectifs sont chargés de la bonne mise en œuvre des mesures du Grenelle des violences conjugales et du suivi des procédures judiciaires diligentées sur le sujet. Dans le cadre du Grenelle, une doctrine relative à l’accueil et à la prise en charge des victimes de violences conjugales par les services de police a été transmise à l’ensemble des services territoriaux. Elle développe précisément l’ensemble des mesures à appliquer. De plus, les policiers bénéficient d’une e-formation spécifique du Grenelle et des formations communes aux policiers et magistrats ont été organisées localement.
 
 <!-- p. 91 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 91 -->
 
 La création, en 2018, du portail de signalement des violences sexuelles et sexistes (PSVSS) entré en service, devenu le 11 avril 2022, la plateforme numérique de signalement des atteintes aux personnes et d’accompagnement des victimes (PNAV) avec un champ de compétence élargi aux victimes de violences conjugales, aux discriminations et au cyber-harcèlement permet à une victime ou un témoin, 24 heures sur 24 et 7 jours sur 7, via le tchat, d’entrer en relation avec un policier ou gendarme et d’effectuer un signalement. Depuis 2020, le dispositif bracelet anti-rapprochement (BAR) a été déployé sur l’ensemble du territoire national. Il consiste à contrôler, par le biais d’un système de surveillance électronique mobile, l’interdiction faite à une personne surveillée de se rapprocher de la victime afin d’éviter la commission ou la réitération de violences conjugales. Au 31 décembre 2023, 1 023 BAR étaient déployés sur le territoire national. Au 1er juin 2024, ils sont au nombre de 936. Par ailleurs, le système de télé-protection baptisé « téléphone grave danger » (TGD) permet de renforcer la protection des victimes de violences conjugales, en mettant à leur disposition des téléphones en cas d’alerte et/ou de réitération de violences de la part des auteurs. Plus de 5 500 TGD ont été déployés en 2023. L’expérimentation de la plainte « hors les murs » mise en place depuis le 15 novembre 2021, visait à recueillir les plaintes de victimes de violences conjugales et de violences sexuelles et sexistes en dehors des services de police au sein de 5 départements (2B, 56, 62, 72, 84) et 7 circonscriptions de sécurité publique. Fin décembre 2022, à l’issue de cette expérimentation, le dispositif a été déployé au niveau national. Dès lors, les victimes de violences conjugales, sexuelles ou encore sexistes se voient proposer la possibilité de déposer plainte en milieu hospitalier, dans les locaux d’associations d’aide aux victimes et dans les maisons des femmes. Une convention-cadre a été signée le 22 mai 2023 par le ministère de l’intérieur et le ministère de la Justice avec la maison des femmes de Saint-Denis. Elle prévoit le développement de permanences de policiers dans ces lieux de prise en charge pluridisciplinaire afin de recueillir la plainte des femmes victimes de violences physiques, sexuelles ou psychologiques par le conjoint ou l’ex-conjoint, ou à caractère intrafamilial. A ce jour, 12 « Maisons des femmes » sont ouvertes sur le territoire métropolitain. Cette convention nationale est en cours de déclinaison sur les 12 territoires concernés.
 
@@ -2399,7 +2324,6 @@ La prise en charge des victimes est elle aussi renforcée au sein de la police n
 Créé en 2014, le renseignement territorial (Service Central du Renseignement Territorial devenu Direction Nationale du Renseignement Territorial (DNRT) au 1er juillet 2023), appartient au second cercle de la communauté du renseignement. Intégrée au dispositif de lutte anti-terroriste (LAT), le renseignement territorial est donc axé principalement sur la détection des signaux faibles, en l’occurrence les phénomènes de radicalisation individuels et collectifs. Il est engagé à hauteur de plus de 25 % de l’ensemble de ses capacités sur la prévention de la radicalisation et du terrorisme. Le haut du spectre (individus présentant un lien supposé avec un projet ou un réseau terroriste ou velléitaires pour rejoindre une terre de jihad ou radicalisés présentant un caractère actuel de dangerosité) relève de la DGSI. Le renseignement territorial a mis en place une méthodologie dans sa mission de prévention du terrorisme avec le suivi des personnes signalées et le suivi des salles de prière radicales/salafistes. En 2023, plus de 500 sites sensibles en matière de communautarisme et/ou de repli identitaire ont fait l’objet d’une attention soutenue. La doctrine sur la radicalisation, diffusée en mars 2015, prévoit que la DNRT contribue à la prévention des actions violentes par la détection, l’identification et l’évaluation des individus radicalisés, sans interférence avec les compétences exclusives de la DGSI, et en parfaite concertation avec cette direction, dans le respect du secret des procédures judiciaires.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le service travaille ainsi sur la détection des individus présentant des signes de radicalisation, au travers des signalements de la plateforme du centre national d’assistance et de prévention de la radicalisation (CNAPAR) ou via les partenaires locaux, et procède à l’évaluation des individus détectés ou signalés. Au 30 juin 2024, environ un millier d’individus fait l’objet d’un suivi au titre du traitement de la radicalisation islamiste par la DNRT. La tendance baissière du nombre d’individus suivis par le service constatée ces dernières années tend à se stabiliser du fait d’un nombre de signalements qui se maintient à un haut niveau (près de 4 800 individus ont fait l’objet d’une première évaluation par la DNRT en 2023). En 2023 la DNRT a été à l’origine de près de 200 mesures d’entrave administrative (mesures individuelles de contrôle administratif et de surveillance actives -MICAS-, visites domiciliaires, interdictions administratives du territoire et arrêtés ministériels d’expulsion).
 
@@ -2418,7 +2342,6 @@ Le renseignement territorial est un acteur central de la politique publique de l
 La DNRT échange très régulièrement avec la MIVILUDES afin d’exploiter et diffuser les renseignements dont elle dispose et de favoriser l’entrave (administrative et judiciaire) aux pratiques constatées.
 
 <!-- p. 93 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 93 -->
 
 En soutien de la stratégie nationale 2024-2027 de lutte contre les dérives sectaires et des dispositions de la loi du 10 mai 2024 visant à renforcer la lutte contre les dérives sectaires et à améliorer l’accompagnement des victimes, la DNRT devra intensifier son travail en matière de prévention et d’anticipation des phénomènes sectaires et complotistes, afin de rendre plus efficiente la mise en œuvre d’entraves, dans une logique de judiciarisation du renseignement. Depuis les attentats de 2015, la Préfecture de police de Paris a mis en place un pôle de suivi des signalements de radicalisation islamiste intégré depuis le 5 juillet 2018 à l’état-major d’agglomération. Il exerce un rôle transversal et assure l’interface avec les directions territoriales de la sécurité de proximité, les services spécialisés (DSGI/DRPP/DRPJ) et le cabinet du Préfet. Leurs missions principales sont :
 
@@ -2445,7 +2368,6 @@ La police nationale participe activement aux conseils locaux de sécurité et de
 Les psychologues interviennent en matière de soutien auprès des victimes, de leurs proches et des auteurs de violences (prévention de la réitération). Au 1er juin 2023, la sécurité publique compte 80 postes de psychologues, dont 12 recrutements en cours. Les services de sécurité publique se sont, par ailleurs, beaucoup investis dans le domaine de la prévention technique de la malveillance. Ainsi, ils comptaient, au 31 décembre 2023, 261 référents sûreté et 688 correspondants sûreté. Ces derniers sont implantés dans les commissariats et sont chargés de dispenser des conseils de sûreté au bénéfice des professions exposées ou des particuliers. Les référents formés aux techniques de la prévention situationnelle agissent, quant à eux, au niveau départemental et réalisent des audits de sûreté à destination de nos partenaires publics ou privés qui subissent des problématiques de délinquance particulièrement graves. Ils conseillent également les élus en matière de vidéo-protection et interviennent dans le processus de validation des études de sûreté et de sécurité publique qui concernent les grands projets d’urbanisme et de construction (zone d’aménagement concerté, opération de rénovation urbaine, construction d’ERP de 1re ou 2e catégorie). La vidéo-protection constitue un outil majeur de prévention, de dissuasion et d’élucidation des faits de délinquance, grâce aux raccordements des dispositifs de vidéo-protection (principalement de voie publique ou des services de transports urbains de voyageurs) aux centres d’informations et de commandement (CIC). La police nationale peut ainsi visionner en temps réel les images qui lui sont transmises. Cela représente une aide opérationnelle non négligeable, notamment lors de troubles à l’ordre public ou de violences urbaines. Au 1er avril 2024, 1 248 communes étaient dotées de dispositifs de vidéo-protection en zone de sécurité publique et parmi elles, 370 disposaient d’un raccordement au CIC.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Créée en 1974, l’opération « tranquillité vacances » (OTV) fait partie intégrante des missions de la sécurité publique dans un souci de prévention, d’anticipation des risques et une volonté constante de proximité renforcée avec les besoins et les attentes de la population. Initialement actif en période estivale, ce dispositif étendu à toute l’année depuis le 1er octobre 2013, pour toute période d’absence prolongée des particuliers, est réalisée en partenariat avec les polices municipales, les assureurs et les bailleurs sociaux, ainsi qu’avec les compagnies républicaines de sécurité en mission de sécurisation. Depuis le 21 juin 2022, l’OTV s’est modernisée et l’inscription en ligne au téléservice OTV par l’usager peut se faire de manière totalement dématérialisée, soit en accédant par le site « masecurite.fr », soit sur le site internet https ://service-public.fr. Les usagers peuvent dorénavant effectuer gratuitement toutes leurs démarches en ligne, 24 h/24 et 7 j/7. Les policiers sur le terrain voient également leur travail facilité, notamment via une consultation directement depuis les terminaux NEO. Cette opération, visant à enrayer le nombre de cambriolages, a bénéficié en 2023 à 66 782 foyers dont 284 en Outre-Mer, sur le ressort de la police nationale. Le taux d’effraction des domiciles mis sous surveillance policière reste infime, (0,016 % en 2023 contre 0,25 % en 2022 soit 11 cambriolages recensés sur les résidences surveillées en 2023, contre 157 en 2022). Outre la lutte contre les cambriolages, cette action de prévention contribue au développement de la relation police-population et diffuse auprès du grand public une image positive de la police nationale.
 
@@ -2458,7 +2380,6 @@ En raison de leur expérience des actions de proximité, les DCPP ont vocation �
 Au cœur du dispositif de la police de sécurité du quotidien (SQ), les groupes de partenariat opérationnel (GPO) ont pour objectif de résoudre les problèmes d’insécurité du quotidien. Ils sont constitués, autour d’un référent policier gradé, chef d’une unité territorialisée, d’acteurs de terrain strictement concernés par le ou les problèmes concrets de sécurité du quotidien identifiés dans tout ou partie d’un quartier, et susceptibles d’être traités sur le court ou le moyen terme avec des résultats perceptibles par la population dans ce laps de temps. Au 31 décembre 2023, la sécurité publique comptabilisait 802 secteurs GPO.
 
 <!-- p. 95 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 95 -->
 
 Enfin, dans le cadre du continuum de sécurité, le développement des partenariats dans les territoires placés en SQ pourrait engendrer de nouvelles signatures de conventions locales de coopérations de sécurité (CLCS) permettant une coopération tripartite entre la police nationale, la police municipale et les sociétés de sécurité privée sur les zones commerciales. Dans ce cas, les CLCS pourraient utilement se substituer aux anciennes conventions avec de grands espaces commerciaux. 4) Le centre de coordination opérationnelle de sécurité (CCOS) dans les transports publics en Île-de-France
 
@@ -2484,7 +2405,6 @@ Les crédits de rémunération des personnels participant à la politique de pr�
 En effet, à compter de 2025, l’ensemble des moyens de fonctionnement et de personnel (crédits et emplois) des administrations relevant du ministère en charge du travail, de la santé et des solidarités est regroupé sur le programme 155 renommé « Soutien des ministères sociaux » (précédemment « Conception, gestion et évaluation des politiques de l’emploi et du travail »). Ce programme est rattaché à la mission « Travail, emploi et administrations des ministères sociaux » (anciennement « Travail et Emploi »). En conséquence, le programme 124 « Conduite et soutien des politiques sanitaires et sociales » de la mission « Solidarité, insertion et égalité des chances » est supprimé en 2025. Les crédits de rémunération des personnels concourant à la politique transversale sont inscrits sur l’action 24 « Personnels transversaux et de soutien » du programme 155.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Trois agents sont mis à disposition de la mission interministérielle de vigilance et de lutte contre les dérives sectaires (MIVILUDES), rattachée au secrétariat général du comité interministériel pour la prévention de la délinquance et de la radicalisation (CIPDR).
 
@@ -2515,7 +2435,6 @@ Les interventions du Secrétariat d’État chargé de l’Égalité entre les f
 La politique menée en matière de lutte contre les violences faites aux femmes (violences au sein du couple, agressions sexuelles, viol, harcèlement sexuel y compris au travail, mariages forcés, cyberharcèlement, prostitution…) s’attache à maintenir et à développer des dispositifs, des dynamiques apportant sur tout le territoire une réponse adaptée et au plus près des besoins des victimes en termes de prévention, de protection et d’accompagnement ou de sanction des auteurs de violences.
 
 <!-- p. 97 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 97 -->
 
 À ce titre, cette politique s’inscrit dans les orientations de la nouvelle stratégie nationale de prévention de la délinquance (2020-2024), qui vise à aller vers les personnes les plus vulnérables pour mieux les protéger, dont les femmes victimes de violences, notamment en dotant davantage les départements d’intervenants sociaux dans les services de police et de gendarmerie. Le service des droits des femmes et de l’égalité (SDFE) de la direction générale de la cohésion sociale (DGCS) participe activement aux travaux de renouvellement de cette stratégie.
 
@@ -2538,7 +2457,6 @@ Le premier axe du Plan interministériel pour l’égalité entre les femmes et 
 - Au niveau national Dans cette perspective, les crédits sont notamment mobilisés en faveur des principales associations impliquées en la matière, comme par exemple la Fédération nationale Solidarité femmes (FNSF), le Collectif féministe contre le viol (CFCV), l’Association européenne contre les Violences faites aux Femmes au Travail (AVFT), ainsi que l’association « ALC-Nice », le Mouvement du nid et l’Amicale du nid sur le champ de la prévention et de la lutte contre la prostitution et la traite des êtres humains à des fins d’exploitation sexuelle.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Ils contribuent à l’amélioration du premier accueil des femmes victimes de violences sexistes et sexuelles, en particulier par le soutien apporté à la Fédération nationale Solidarité femmes (FNSF), tête de réseau de 81 associations membres assurant localement l’accompagnement de femmes victimes de violences conjugales et responsable du fonctionnement du numéro « 3919  ». En 2023, cette plateforme téléphonique a reçu 112 593 appels traitables (contre 122 753 en 2022), dont 97 394 ont été pris en charge (93 005 en 2022). Concrétisant l’engagement pris par le Gouvernement lors du Grenelle des violences conjugales, une convention pluriannuelle d’objectifs (CPO) 2021-2023 a été ainsi conclue le 25 mai 2021 entre la DGCS-SDFE et la FNSF. Celle-ci apporte un concours au projet défini par l’association, dont une extension des horaires en 24h/24 du 3919 et son accessibilité. Les crédits alloués en 2023 à ce dispositif ont été largement renforcés, pour conforter ce numéro.
 
@@ -2559,7 +2477,6 @@ Au 31 décembre 2023 :
 En 2024, les fonds de l’AGRASC (Agence de recouvrement des avoirs saisis et confisqués dans le cadre des affaires criminelles) offrent un financement supplémentaire de 2 M€. Un appel à projets régional relayé par le réseau territorial des droits des femmes et de l’égalité entre les femmes et les hommes et un appel à manifestation d’intérêt auprès des associations nationales têtes de réseau ont ainsi permis de retenir 33 projets locaux à hauteur de 1,8 M€ et de financer des actions d’associations nationales (pour un montant de 200 000 €). Pour réaffirmer sa position abolitionniste et renforcer l’application de la loi du 13 avril 2016, le Gouvernement a lancé en mai 2024 la première stratégie nationale de lutte contre le système prostitutionnel. Cette stratégie a pour but de consolider les acquis de la loi de 2016, d’adapter les mesures aux nouvelles réalités de la prostitution, et d’améliorer l’accompagnement des victimes tout en renforçant la prévention. Élaborée en cohérence avec le 3e plan d’action national de lutte contre la traite des êtres humains, présenté en décembre 2023, cette stratégie comprend un axe spécifiquement dédié à lutte contre l’exploitation sexuelle des mineurs, coconstruit avec le secrétariat d’État chargé de l’Enfance.
 
 <!-- p. 99 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 99 -->
 
 - Au niveau local
 
@@ -2580,7 +2497,6 @@ Dès lors, afin de transformer ces pratiques, il est primordial d’impulser et 
 Elle passe par l’éducation au respect mutuel et à l’égalité entre les filles et les garçons ainsi qu’entre les femmes et les hommes : elle vise à déconstruire et à lutter contre les stéréotypes sexistes présents dans de nombreux domaines
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - à l’école, au travail, dans les médias, le sport, la publicité, etc. – qui induisent et favorisent des comportements discriminatoires, voire des violences à l’encontre de femmes. L’éducation à la vie affective, relationnelle et sexuelle est également un facteur clé de l’égalité entre les filles et les garçons et vise à informer les jeunes sur leur corps et leurs droits, ainsi qu’à favoriser le respect de soi, d’autrui et l’acceptation des différences.
 
@@ -2611,7 +2527,6 @@ De nombreuses autres actions sont financées au niveau territorial par les DRDFE
 Le pilotage du programme est assuré au niveau national par la direction générale de la cohésion sociale (DGCS). Les déclinaisons locales du programme sont réalisées par les directrices et directeurs régionaux et leurs équipes placées auprès des secrétariats généraux aux affaires régionales (SGAR) et les déléguées et délégués départementaux aux droits des femmes et à l’égalité au sein des directions départementales interministérielles, directions départementales de la cohésion sociale et de la protection des populations (DDCSPP) ou directions départementales de la cohésion sociale (DDCS).
 
 <!-- p. 101 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 101 -->
 
 Ce pilotage permet de renforcer les partenariats engagés avec tous les acteurs nationaux, territoriaux et communautaires et de favoriser la convergence des actions, en lien avec les associations œuvrant dans ce champ.
 
@@ -2643,7 +2558,6 @@ Cette action porte notamment les dispositifs suivants :
 Le numéro d’appel 119 « Allo Enfance en Danger » géré par le SNATED peut être composé gratuitement, 24h/24 et 7j/7 depuis n’importe quel téléphone, fixe, mobile ou cabine téléphonique, en France métropolitaine et dans les DOM et COM : Guadeloupe, Guyane, Martinique, Réunion, Mayotte, Saint-Martin, Saint-Barthélemy, Saint-Pierre-et-Miquelon. Il permet de répondre à des appels concernant des situations d’enfants en danger ou en risque de l’être et, si nécessaire, à transmettre ces informations aux départements pour évaluation ainsi qu’à conseiller et orienter les appelants. Depuis le dernier trimestre 2022, le SNATED a élargi les horaires du tchat dédié aux moins de 21 ans mis en service en 2021. En 2022, ce sont 37 217 sollicitations, tout canaux confondus, qui ont été traitées. Depuis avril 2023, le SNATED a constitué en son sein une cellule spécialisée chargée des questions de prostitution des mineurs. Enfin, fin 2023, le SNATED a renforcé sa mission d’appui en direction des professionnels en contact auprès des mineurs afin notamment de leur apporter un appui technique lorsqu’ils sont confrontés à une situation d’enfant en danger ainsi qu’un soutien dans la réalisation de procédure administrative ou juridique.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Annexe au projet de loi de finances : Document de politique transversale -->
 
 L’ONPE pour sa part a pour objectif d’améliorer les connaissances en matière de protection de l’enfance (recensement des pratiques de prévention et de dépistage, recueil et analyse des données et des études concernant la protection de l’enfance …) ainsi que la connaissance des phénomènes de mise en danger des mineurs.
 
@@ -2668,7 +2582,6 @@ En matière de prévention, la stratégie prévoit la sensibilisation globale de
 Dans la continuité des actions déployées dans le cadre du plan de lutte contre la prostitution des mineurs, cette stratégie prévoit également des mesures comme le développement d’un réseau national de lieux d’accueil et de prise en charge des mineurs victimes afin d’assurer leur protection et leur éloignement du lieu d’exploitation (300 000 euros par an), l’intégration explicite de la politique de lutte contre l’exploitation sexuelle des mineurs aux missions des commissions départementales de lutte contre la prostitution et le proxénétisme afin d’assurer un meilleur pilotage de cette politique au niveau local.
 
 <!-- p. 103 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 103 -->
 
 6,3 millions d’euros par an seront ainsi dédiés au financement de ces associations et collectivités territoriales pendant trois ans, de 2024 à 2026. 400 000 euros seront par ailleurs consacrés en 2024 au financement d’une étude sur la prostitution des mineurs dans les territoires ultra-marins.
 
@@ -2697,7 +2610,6 @@ Le champ de l’animation de la jeunesse et de l’éducation populaire peut êt
 - les organismes de formation aux diplômes et brevets ;
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - les organisateurs, directeurs, animateurs d’accueils collectifs de mineurs ;
 
@@ -2746,7 +2658,6 @@ SERVICES, ASSOCIATIONS ET OPÉRATEURS PARTICIPANT À LA MISE EN ŒUVRE DU PROGRA
 - Administrations centrales : services du Premier ministre, ministère de l’Éducation nationale, ministère des Sport, de la Jeunesse et de la Vie associative.
 
 <!-- p. 105 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 105 -->
 
 - Services déconcentrés : Délégations régionales académiques à la jeunesse, à l’engagement et aux sports (DRAJES), Services départementaux à la jeunesse, à l’engagement et aux sports (SDJES).
 
@@ -2763,7 +2674,6 @@ Aussi, le séjour de cohésion comprend systématiquement des actions de sensibi
 Depuis sa création, et sans tenir compte des données 2024, près de 100 000 jeunes ont effectué un séjour de cohésion et ont bénéficié de ce dispositif de formation à la citoyenneté qu’est le SNU. Depuis 2024, les séjours de cohésions sont également proposés sur temps scolaire dans le cadre des « Classes et Lycées Engagés », permettant une pleine continuité des apprentissages autour des valeurs de la République et des actions de prévention entre le SNU et l’enseignement scolaire dans la poursuite d’un objectif de mixité sociale.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P219 – Sport
 
@@ -2793,7 +2703,6 @@ S’agissant de la lutte contre la délinquance, l’action du ministère se tra
 S’agissant de la lutte contre la radicalisation et le séparatisme, le ministère chargé des sports a assuré la continuité de son action engagée en matière de prévention et de contrôle, dans le cadre des 4 mesures du Plan national de prévention de la radicalisation (PNPR) du 23 février 2018 et de la stratégie nationale de lutte contre le séparatisme. Ainsi, en février 2022, un colloque dédié à la prévention de la radicalisation et du séparatisme a été organisé afin de donner suite aux mesures 23 « Développer une culture commune de la vigilance dans le champ sportif » et 26 « Identifier dans chaque fédération sportive nationale un responsable de la citoyenneté » du PNPR.
 
 <!-- p. 107 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 107 -->
 
 Par ailleurs, un décret est en cours d’examen au Conseil d’État pour s’assurer que les organismes de formation délivrant des diplôme « sport » intègrent des enseignements relatifs à la prévention du séparatisme afin de donner corps à la mesure 24 du PNPR « Intégrer la prévention de la radicalisation à la formation interfédérale des éducateurs sportifs et des formateurs de formateurs ».
 
@@ -2818,7 +2727,6 @@ S’agissant de la lutte contre la délinquance, les politiques menées par le M
 [1] Entendue dans un sens large puisque ce terme comprend la prévention des incivilités, des violences et des discriminations dans le sport. Néanmoins, le périmètre étudié dans la présente fiche n’intègre pas la prévention de la corruption et la prévention du dopage.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P354 – Administration territoriale de l'État
 
@@ -2853,7 +2761,6 @@ Les moyens de fonctionnement de l’ensemble des services de l’État, placés 
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 109 -->
 
 Composé de 6 actions, le programme 354 participe à la politique transversale de prévention de la délinquance à travers les actions 01 « Coordination de la sécurité des personnes et des biens », 04 « Pilotage territorial des politiques gouvernementales » et 05 « Fonctionnement courant de l’administration territoriale ».
 

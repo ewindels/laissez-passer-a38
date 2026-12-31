@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2014
 
@@ -81,7 +80,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Aides à l’acquisition de véhicules propres
 
@@ -102,7 +100,6 @@ Le compte retrace :
 - En dépenses : des contributions au financement de l’attribution d’aides à l’acquisition de véhicules propres ou au retrait de véhicules polluants.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Aides à l’acquisition de véhicules propres Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2014 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -122,7 +119,6 @@ Le compte retrace :
 (+ : excédent ;   - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2014 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission Aides à l’acquisition de véhicules propres 9 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
@@ -145,7 +141,6 @@ Les prévisions de recettes pour 2014 prennent en compte le renforcement du bar�
 La prévision de la part des véhicules soumis au malus dans les ventes totales devrait atteindre 16,9 % en 2014.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Aides à l’acquisition de véhicules propres Mission RÉCAPITULATION DES CRÉDITS PLF 2014 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -161,7 +156,6 @@ La prévision de la part des véhicules soumis au malus dans les ventes totales 
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2014 RÉCAPITULATION DES CRÉDITS Mission Aides à l’acquisition de véhicules propres 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -175,7 +169,6 @@ La prévision de la part des véhicules soumis au malus dans les ventes totales 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 791 -->
 
 # Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres
 
@@ -193,7 +186,6 @@ La prévision de la part des véhicules soumis au malus dans les ventes totales 
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres Programme n° 791 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -218,7 +210,6 @@ Le mécanisme incitatif du bonus-malus, décidé dans le cadre du Grenelle de l'
 ### INDICATEUR 1.2 Part des véhicules bénéficiaires du bonus dans les ventes totales
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2014 Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 791 15 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -275,14 +266,12 @@ Mode de calcul : Les ratios indiqués correspondent à la part des voitures part
 - 110 g de CO2/km pour les véhicules hybrides et 105 g de CO2/km pour les autres véhicules pour les années 2012 et 2013
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres Programme n° 791 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
 En 2012 et 2013, les véhicules neufs bénéficiant du bonus émettaient 105 g de CO2/km ou moins (sauf pour les véhicules hybrides, devant émettre 110 g de CO2/km ou moins). Sur la base des immatriculations du premier semestre, la proportion de véhicules bénéficiaires du bonus dans les ventes totales est actualisée à 35,4 %.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2014 Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 791 17 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -307,7 +296,6 @@ En 2012 et 2013, les véhicules neufs bénéficiant du bonus émettaient 105 g d
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres Programme n° 791 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -330,7 +318,6 @@ En 2012 et 2013, les véhicules neufs bénéficiant du bonus émettaient 105 g d
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2014 Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 791 19 -->
 
 <!-- tableau id=p019-t237 pages=19 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -343,7 +330,6 @@ En 2012 et 2013, les véhicules neufs bénéficiant du bonus émettaient 105 g d
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres Programme n° 791 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -359,7 +345,6 @@ En 2012 et 2013, les véhicules neufs bénéficiant du bonus émettaient 105 g d
 La politique du Gouvernement en faveur de la transition écologique repose sur un ensemble de mesures donc celles visant à inciter les particuliers à acquérir des véhicules peu polluants et à stimuler l’innovation technologique des constructeurs. En 2013, le dispositif du bonus-/malus écologique devrait afficher un déficit prévisionnel de près de 100 M€. Le nouveau dispositif proposé pour 2014 devrait contribuer à rétablir son équilibre budgétaire, tout en garantissant l’incitation économique à la baisse des émissions de CO2 des véhicules neufs vendus. La gestion du dispositif de bonus-malus a été confiée à l’Agence de Service et de Paiement (ASP). Elle se charge du versement des bonus en s’appuyant sur le programme 791.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2014 Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres JUSTIFICATION AU PREMIER EURO Programme n° 791 21 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -422,7 +407,6 @@ Totaux 268 300 000 0 0 0
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres Programme n° 791 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -452,7 +436,6 @@ Le déficit cumulé du dispositif de 2008 à 2012 est de 1,45 Md€. Si le bonus
 - diminuer les montants de bonus versés dès la fin de l’année 2013. Cette diminution sera légère pour les véhicules électriques et les véhicules hybrides et plus forte pour les véhicules thermiques. Ainsi la diminution des montants de bonus versés permet d’anticiper, pour 2014, un niveau de dépenses au titre du bonus écologique à 268,3 M€. En effet, à compter du 1er novembre 2013, l’aide en faveur des véhicules thermiques sera recentrée sur les véhicules les plus faiblement émetteurs de CO2 (émissions inférieures à 90 g de CO2/km) tandis que le montant de bonus versé à ces derniers sera ramené à 150 €. Symétriquement, les aides en faveur des véhicules technologiques seront diminuées, dans une moindre ampleur toutefois, compte tenu de leurs meilleures performances environnementales. Ainsi, l’aide maximale en faveur des véhicules hybrides rechargeables s’établira à 4 000 €, contre 4 500 € ou 5 000 € auparavant suivant leur niveau d’émission de CO2. De même, l’aide maximale passera de 4 000 € à 3 300 € pour les véhicules hybrides dont les émissions ne dépassent pas 110 g de CO2/km. Enfin, les véhicules électriques conserveront un bonus maximal très attractif de 6 300 €, contre 7 000 € auparavant.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2014 Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres JUSTIFICATION AU PREMIER EURO Programme n° 791 23 -->
 
 Ces modifications visent :
 
@@ -461,7 +444,6 @@ Ces modifications visent :
 - d’autre part à garantir l’équilibre budgétaire du bonus-malus, tout en préservant un haut niveau de soutien aux véhicules de demain, et notamment au véhicule électrique, dont le Gouvernement a souhaité encourager fortement le développement dans le cadre du Plan automobile de 2012. Les progrès réalisés dans la filière automobile, couplés à l’incitation liée au bonus-malus, ont permis de réduire significativement la moyenne des émissions de CO2 de véhicules neufs en France. Cette moyenne est passée de 149 g de CO2/km en moyenne en 2007 à 124 en 2012. Les émissions moyennes de CO2 des voitures particulières neuves ont chuté de 6 grammes à la mise en place du bonus-malus, et la tendance depuis est une baisse annuelle de l'ordre de 4,1 grammes (contre 1,6 g auparavant). Le renforcement du dispositif dans le cadre du Plan automobile a permis une nouvelle baisse historique de la moyenne des émissions de CO2 des ventes de véhicules neufs. Au premier semestre 2013, cette moyenne a baissé de 6,8 grammes en 6 mois (de 124,3 à 117,5 g de CO2/km, contre 127,5 g de CO2/km en moyenne en Europe). La France se place au 3e rang européen des pays à plus faibles émissions de CO2.
 
 <!-- p. 25 -->
-<!-- entete-page: PROGRAMME 792 -->
 
 # Contribution au financement de l’attribution d’aides au retrait de véhicules polluants
 
@@ -479,7 +461,6 @@ Ces modifications visent :
 <!-- /sommaire -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Contribution au financement de l’attribution d’aides au retrait de véhicules polluants Programme n° 792 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -502,7 +483,6 @@ Le mécanisme incitatif du bonus-malus, décidé dans le cadre du Grenelle de l'
 ### INDICATEUR 1.1 Nombre de véhicules bénéficiaires du super-bonus
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2014 Contribution au financement de l’attribution d’aides au retrait de véhicules polluants OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 792 27 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -531,7 +511,6 @@ Mode de calcul : Somme des véhicules ayant bénéficié du super-bonus.
 Pour 2013, la prévision prend en compte la réévaluation des montants de bonus, censée stimuler le recours au dispositif. Pour 2014, le dispositif ne devrait pas connaître d’évolution notable. La cible de 8 000 bénéficiaires est donc reconduite.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Contribution au financement de l’attribution d’aides au retrait de véhicules polluants Programme n° 792 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -556,7 +535,6 @@ Pour 2013, la prévision prend en compte la réévaluation des montants de bonus
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2014 Contribution au financement de l’attribution d’aides au retrait de véhicules polluants PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 792 29 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -579,7 +557,6 @@ Pour 2013, la prévision prend en compte la réévaluation des montants de bonus
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Contribution au financement de l’attribution d’aides au retrait de véhicules polluants Programme n° 792 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 <!-- tableau id=p030-t237 pages=30 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -592,7 +569,6 @@ Pour 2013, la prévision prend en compte la réévaluation des montants de bonus
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2014 Contribution au financement de l’attribution d’aides au retrait de véhicules polluants JUSTIFICATION AU PREMIER EURO Programme n° 792 31 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -606,7 +582,6 @@ Pour 2013, la prévision prend en compte la réévaluation des montants de bonus
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Contribution au financement de l’attribution d’aides au retrait de véhicules polluants Programme n° 792 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p032-t170 pages=32 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -639,7 +614,6 @@ Pour 2013, la prévision prend en compte la réévaluation des montants de bonus
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2014 Contribution au financement de l’attribution d’aides au retrait de véhicules polluants JUSTIFICATION AU PREMIER EURO Programme n° 792 33 -->
 
 ### JUSTIFICATION PAR ACTION
 

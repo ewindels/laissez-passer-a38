@@ -33,7 +33,6 @@ errata:
 ## La preuve
 
 <!-- p. 2 -->
-<!-- entete-page: SOMMAIRE 2 -->
 
 ÉDITO   p. 3
 
@@ -72,7 +71,6 @@ Nous mobilisons un puissant réseau d’acteurs, partout sur le territoire
 CONSEIL D’ADMINISTRATION   p. 68
 
 <!-- p. 3 -->
-<!-- entete-page: ÉDITO 3 -->
 
 En janvier 2024, nous entamions l'année avec une réforme ambitieuse de nos aides, dans un contexte singulier. Pour garantir cette transition, quelques adaptations ont été nécessaires, pour permettre à l'ensemble des acteurs de se l'approprier : ménages, collectivités, professionnels, accompagnateurs, services déconcentrés.
 
@@ -91,14 +89,12 @@ Pour cette édition 2024 du rapport d'activité, c'est précisément cet engagem
 Les ménages pourront continuer à compter sur France Rénov’ dans le cadre des nouveaux pactes territoriaux qui se stabilisent, afin de les accompagner vers la rénovation la plus ambitieuse possible de leur logement.
 
 <!-- p. 5 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2024 5 -->
 
 Nous facilitons l’adaptation des logements à la perte d’autonomie
 
 ## PREUVE 01
 
 <!-- p. 6 -->
-<!-- entete-page: 6 -->
 
 Depuis 2020 : 137  595 logements adaptés
 
@@ -109,7 +105,6 @@ En 2024 : 37  069 logements adaptés 207,5 M€  d’aides
 Objectif : 680  000 logements à adapter d’ici 2034
 
 <!-- p. 8 -->
-<!-- entete-page: 01 Nous facilitons 8 -->
 
 ## l’adaptation des logements à la perte d’autonomie
 
@@ -128,7 +123,6 @@ L’aide est simple, lisible pour les Français et plus avantageuse que les aide
 Le recours systématique à un assistant à maîtrise d’ouvrage (AMO) est sécurisant pour les ménages. Il les rassure et les soulage dans leurs démarches.
 
 <!-- p. 9 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2024 9 -->
 
 Objectif : maintenir le rythme en 2025
 
@@ -171,7 +165,6 @@ des politiques d’adaptation et de rénovation énergétique à l’Anah
 [^79]: 79 % des bénéficiaires n’auraient pas fait les travaux sans la prime.
 
 <!-- p. 10 -->
-<!-- entete-page: 01 Nous facilitons l’adaptation des logements à la perte d’autonomie 10 -->
 
 LA PREUVE PAR L’EXEMPLE
 
@@ -190,7 +183,6 @@ Comment expliquez-vous une telle augmentation ?
 La vaste campagne de communication nationale qui accompagnait le lancement du dispositif a eu un fort impact. Au Guichet Habitat, les contacts pour l’autonomie sont passés de 113 en 2023 à 318 en 2024, ce qui démontre aussi l’intérêt d’une porte d’entrée unique pour le dispositif. Au niveau local, nous avons transmis à chaque commune un kit de communication pour réaliser des affichages en mairie, dans les espaces France services et dans leurs gazettes. Nous avons également organisé des temps d’information avec les professionnels du soin, en lien avec l’hôpital de Limoges et le Gérontopôle.
 
 <!-- p. 11 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2024 11 -->
 
 ZOOM SUR…
 
@@ -247,14 +239,12 @@ CONTACTEZ-NOUS
 [^0]: 0 808 800 700 france-renov.gouv.fr
 
 <!-- p. 13 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2024 13 -->
 
 Nous poursuivons la dynamique des rénovations d’ampleur avec MaPrimeRénov’
 
 ## PREUVE 02
 
 <!-- p. 14 -->
-<!-- entete-page: 14 -->
 
 En 2024 : 91  374 rénovations d’ampleur réalisées
 
@@ -265,7 +255,6 @@ En 2024 : 91  374 rénovations d’ampleur réalisées
 3  630 Mon Accompagnateur Rénov’ en activité
 
 <!-- p. 16 -->
-<!-- entete-page: 02 Nous poursuivons 16 -->
 
 ## la dynamique des rénovations d’ampleur avec MaPrimeRénov’
 
@@ -294,7 +283,6 @@ Une stabilité réglementaire et budgétaire adoptée en fin d’année pour mai
 +65 % de gain énergétique moyen pour les projets de rénovation d’ampleur
 
 <!-- p. 17 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2024 17 -->
 
 Franc succès pour le comité de suivi des acteurs de l’accompagnement
 
@@ -327,7 +315,6 @@ de l’identité des bénéficiaires en avril.
 Découvrez la vidéo ASMR
 
 <!-- p. 18 -->
-<!-- entete-page: 02 Nous poursuivons la dynamique des rénovations d’ampleur avec MaPrimeRénov’ 18 -->
 
 LA PREUVE PAR L’EXEMPLE
 
@@ -348,7 +335,6 @@ Comment convaincre des ménages aux revenus plus modestes de se lancer dans des 
 On leur explique qu’en faisant plus de travaux, ils paieront finalement moins, grâce à des aides plus importantes. La revalorisation des aides permet à certains ménages d’avoir un reste à charge inférieur lorsqu’ils se lancent dans une rénovation d’ampleur, plutôt qu’une simple rénovation par geste.
 
 <!-- p. 19 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2024 19 -->
 
 ZOOM SUR...
 
@@ -375,7 +361,6 @@ Découvrez son histoire
 3.
 
 <!-- p. 21 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2024 21 -->
 
 Nous agissons auprès de toutes les copropriétés pour accélérer leur transformation
 
@@ -396,7 +381,6 @@ En 2024 :
 d’aides
 
 <!-- p. 24 -->
-<!-- entete-page: 03 Nous agissons auprès 24 -->
 
 ## de toutes les copropriétés pour accélérer leur transformation
 
@@ -425,7 +409,6 @@ Suppression de l’exigence de 35 % de gain énergétique, remplacée par un aud
 Ouverture du dispositif aux opérations déjà engagées, comme les Opah-Ru et Popac.
 
 <!-- p. 25 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2024 25 -->
 
 # «
 
@@ -446,7 +429,6 @@ Avril 2024 : adoption de la loi relative à l’accélération du traitement de 
 Novembre 2024 : signature de l’Orcod du quartier de la Mosson à Montpellier
 
 <!-- p. 26 -->
-<!-- entete-page: 03 Nous agissons auprès de toutes les copropriétés pour accélérer leur transformation 26 -->
 
 LA PREUVE PAR L’EXEMPLE
 
@@ -467,7 +449,6 @@ Quelles avancées ont été réalisées ?
 Dès 2019, nous avons mis en place les premières mesures : stabilisation des impayés, diagnostics multicritères et premiers travaux d’urgence. Avec 114 logements déjà portés sur un objectif de 194, nous progressons. Aujourd’hui, grâce à ce dispositif, les copropriétaires disposent d’une feuille de route claire pour voter des travaux ambitieux, tout en bénéficiant d’un accompagnement renforcé.
 
 <!-- p. 27 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2024 27 -->
 
 ZOOM SUR...
 
@@ -502,21 +483,18 @@ les petites copropriétés.
 - Créer des fiches pratiques pour favoriser la réplicabilité et la projection des futurs projets : adaptation au changement climatique, estimation des coûts.
 
 <!-- p. 29 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2024 2 -->
 
 Nous renforçons les moyens d’action pour résorber l’habitat indigne
 
 ## PREUVE 04
 
 <!-- p. 30 -->
-<!-- entete-page: 30 -->
 
 Depuis 2020 : 71  345 logements rénovés et sortis de l’indignité
 
 En 2024 : 15  501 logements rénovés 249,6 M € d’aides aux ménages 58 opérations RHI financées grâce à 24,7 M € d’aides aux collectivités
 
 <!-- p. 32 -->
-<!-- entete-page: 04 Nous renforçons les 32 -->
 
 ## moyens d’action pour résorber l’habitat indigne
 
@@ -527,7 +505,6 @@ Le repérage, clé d’une action efficace
 Pour mieux cibler l’habitat indigne, l’Anah met à disposition des territoires des données mobilisables en phase d’étude et d’ingénierie. En 2024, elle a notamment développé un nouvel indicateur de pré-repérage qui doit permettre d’affiner l’identification des zones prioritaires en croisant la part du parc privé et le taux de précarité des ménages. Son déploiement est prévu pour 2025.
 
 <!-- p. 33 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2024 33 -->
 
 Lancement de Ma Prime Logement Décent
 
@@ -554,7 +531,6 @@ Les ménages en situation de précarité ne sont généralement pas ceux qui sol
 Simon Corteville  responsable du service politique d’adaptation et de rénovation énergétique à l’Anah
 
 <!-- p. 34 -->
-<!-- entete-page: 04 Nous renforçons les moyens d’action pour résorber l’habitat indigne 34 -->
 
 LA PREUVE PAR L’EXEMPLE
 
@@ -581,7 +557,6 @@ Préservation de l’activité économique : chantier interrompu de fin mai à d
 EN CHIFFRES 324  273 € de subventions Anah pour ce projet
 
 <!-- p. 35 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2024 35 -->
 
 ZOOM SUR…
 
@@ -614,14 +589,12 @@ dépôt du dossier de DUP au printemps 2025.
 - Restitution de l'étude de calibrage de la copropriété Delacroix en mai / juin 2025.
 
 <!-- p. 37 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2024 37 -->
 
 Nous façonnons un service public avec les collectivités locales
 
 ## PREUVE 05
 
 <!-- p. 38 -->
-<!-- entete-page: 38 -->
 
 En 2024 :
 
@@ -630,7 +603,6 @@ En 2024 :
 50 % des aides à la pierre sont distribuées en opérations programmées
 
 <!-- p. 40 -->
-<!-- entete-page: 05 Nous façonnons 40 -->
 
 ## un service public avec les collectivités locales
 
@@ -645,7 +617,6 @@ En 2024, clap de fin pour le programme SARE
 Le programme CEE SARE, lancé en 2019, a été un levier majeur pour structurer le réseau France Rénov’. Arrivé à son terme le 31 décembre 2024, l’enjeu était d’assurer une transition pour les usagers et les territoires. Les pactes France Rénov’ prennent ainsi le relais, en ouvrant la voie à un service public encore plus intégré et accessible.
 
 <!-- p. 41 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2024 41 -->
 
 50 % c’est la part du cofinancement assuré par l’État
 
@@ -670,7 +641,6 @@ Vincent Feuillette  secrétaire général en charge du pilotage
 stratégique à l’Anah
 
 <!-- p. 42 -->
-<!-- entete-page: 05 Nous façonnons un service public avec les collectivités locales 42 -->
 
 LA PREUVE PAR L’EXEMPLE
 
@@ -687,7 +657,6 @@ FRANCE RÉNOV’ SUR LE TERRITOIRE DU GÂTINAIS
 1.
 
 <!-- p. 43 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2024 43 -->
 
 \1.  Maison individuelle rénovée dans le parc naturel régional du Gâtinais
 
@@ -714,14 +683,12 @@ France Rénov’ entre dans une nouvelle dynamique en 2025. Le parc naturel rég
 Valérie Létard  ministre chargée du Logement
 
 <!-- p. 45 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2024 45 -->
 
 ## Nous rapprochons le service public de tous les Français
 
 ## PREUVE 06
 
 <!-- p. 46 -->
-<!-- entete-page: 46 -->
 
 En 2024 : 2  661 Conseillers France Rénov’
 
@@ -734,7 +701,6 @@ En 2024 : 2  661 Conseillers France Rénov’
 96  398 ménages accompagnés par France services
 
 <!-- p. 48 -->
-<!-- entete-page: 06 Nous rapprochons 48 -->
 
 ## le service public de tous les Français
 
@@ -749,7 +715,6 @@ Une démarche d’amélioration continue à l’écoute des usagers
 L’Anah déploie des dispositifs auprès de celles et ceux qui en ont le plus besoin : le partenariat avec France services a permis d’appuyer les usagers éloignés du numérique dans plus de 96 000 démarches (recherche d’informations, dépôt et suivi d’un dossier MaPrimeRénov’ par geste, initialisation d’une demande MaPrimeAdapt’). Par ailleurs, le numéro unique France Rénov’ est désormais accessible aux personnes sourdes et malentendantes, qui peuvent choisir entre une transcription instantanée de la parole, la visio-interprétation en langue des signes française ou un visio-codage en langue française parlée complétée.
 
 <!-- p. 49 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2024 49 -->
 
 Palmarès (Ré)Habiter : des projets exemplaires
 
@@ -776,7 +741,6 @@ Pour relever les défis qui nous sont confiés, nous devons mobiliser le réseau
 Alé Sall directeur du programme France Rénov’ à l’Anah
 
 <!-- p. 50 -->
-<!-- entete-page: 06 Nous rapprochons le service public de tous les Français 50 -->
 
 LA PREUVE PAR L’EXEMPLE
 
@@ -797,7 +761,6 @@ Quels moments forts retenez-vous de cette année 2024 ?
 Je retiendrais deux moments forts : les ateliers « fresques contre la précarité énergétique » que nous avons eu la joie d’animer aux Rencontres nationales de l’habitat privé, et la publication de notre premier ouvrage collectif les « 100 solutions contre la précarité énergétique », créé par et pour les acteurs engagés dans la lutte contre l’exclusion énergétique.
 
 <!-- p. 51 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2024 51 -->
 
 ZOOM SUR...
 
@@ -814,14 +777,12 @@ France Rénov’ fait sensation à la Foire de Paris
 Sur un stand de près de 160 m2, les conseillers France Rénov’ ont conseillé plus de 4 000 ménages, tandis que les experts Rénov’ ont animé 40 conférences thématiques portant sur les aides à la rénovation, les bons gestes pour faire des économies d’énergie ou encore l’adaptation du logement à la perte d’autonomie.
 
 <!-- p. 53 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2024 53 -->
 
 Nous soutenons les collectivités locales dans la transformation de leurs territoires
 
 ## PREUVE 07
 
 <!-- p. 54 -->
-<!-- entete-page: 54 -->
 
 Action Cœur de Ville
 
@@ -836,7 +797,6 @@ Petites villes de demain
 Depuis 2020 : + de 1  600 territoires engagés 353  481 logements rénovés
 
 <!-- p. 56 -->
-<!-- entete-page: 07 Nous soutenons 56 -->
 
 ## les collectivités locales dans la transformation de leurs territoires
 
@@ -855,7 +815,6 @@ Lancé en 2020, le programme est aujourd’hui dans une phase d’accélération
 *  Étude menée par l’institut IPSOS du 10 au 22 mai 2024 pour le compte de l’Association des Petites Villes de France, cofinancée par l’Agence nationale de la cohésion des territoires et la Banque des territoires.
 
 <!-- p. 57 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2024 57 -->
 
 Une nouvelle prime pour les logements vacants
 
@@ -882,7 +841,6 @@ Alexandre Huet  adjoint au chef du service habitat
 digne et durable à l’Anah
 
 <!-- p. 58 -->
-<!-- entete-page: 07 Nous soutenons les collectivités locales dans la transformation de leurs territoires 58 -->
 
 LA PREUVE PAR L’EXEMPLE
 
@@ -915,7 +873,6 @@ Sébastien Eugène  maire et président de l'agglomération
 de Château-Thierry
 
 <!-- p. 59 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2024 59 -->
 
 ZOOM SUR...
 
@@ -940,14 +897,12 @@ EN CHIFFRES 2,8 millions d’euros investis dont 1,4 million d’euros par l’A
 95 places pour héberger femmes, hommes et enfants au nouveau CHU
 
 <!-- p. 61 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2024 61 -->
 
 Nous mobilisons un puissant réseau d’acteurs, partout sur le territoire
 
 ## PREUVE 08
 
 <!-- p. 62 -->
-<!-- entete-page: 62 -->
 
 En 2024 : +  de  150 déplacements en région organisés
 
@@ -958,7 +913,6 @@ En 2024 : +  de  150 déplacements en région organisés
 46 Flash actus France Rénov’
 
 <!-- p. 64 -->
-<!-- entete-page: 08 Nous mobilisons un 64 -->
 
 ## puissant réseau d’acteurs, partout sur le territoire
 
@@ -979,7 +933,6 @@ Toutes les parties prenantes du réseau mobilisées : collectivités, opérateur
 [^24]: 24 ateliers pour traiter l’ensemble des sujets de la rénovation et de l’adaptation des logements.
 
 <!-- p. 65 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2024 65 -->
 
 France Rénov’ sur les ondes
 
@@ -1004,7 +957,6 @@ tout l’écosystème. Pour mettre en place une politique publique qui s’adres
 Émilie Jeannesson-Mange  directrice des stratégies et des relations territoriales à l’Anah
 
 <!-- p. 66 -->
-<!-- entete-page: 08 Nous mobilisons un puissant réseau d’acteurs, partout sur le territoire 66 -->
 
 LA PREUVE PAR L’EXEMPLE
 
@@ -1045,7 +997,6 @@ France Rénov’ à la mobilisation des pros de l’immobilier.
 [^3]: 3 325 participants
 
 <!-- p. 67 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2024 67 -->
 
 ZOOM SUR...
 
@@ -1066,9 +1017,8 @@ L’ensemble du réseau France Rénov’ s’est réuni les 26 et 27 novembre à
 3.
 
 <!-- p. 68 -->
-<!-- entete-page: Composition du Conseil 68 -->
 
-## d’administration
+## Composition du Conseil d’administration
 
 Sa composition est fixée par l’article R. 321-4 du Code de la construction et de l’habitation et ses membres sont nommés par arrêté des ministres de tutelle. Présidé par Thierry Repentin, maire de Chambéry, le Conseil d’administration* comprend trois vice-présidents.
 
@@ -1095,7 +1045,6 @@ Marie REGRETTIER TITULAIRE Cheffe du bureau logement, ville et territoires
 * MEMBRES TITULAIRES ET SUPPLÉANTS À JOUR AU 12 JUIN 2024.
 
 <!-- p. 69 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2024 69 -->
 
 Ministre chargé de l’énergie Direction générale de l’énergie et du climat
 
@@ -1134,7 +1083,6 @@ Laurent ETCHEVERRY TITULAIRE Chef du bureau de la domanialité, de l’urbanisme
 Fabien CHOLLET SUPPLÉANT Adjoint au sous-directeur de l’administration territoriale de l’Etat à la Direction de la modernisation et de l’administration territoriale
 
 <!-- p. 70 -->
-<!-- entete-page: Composition du Conseil d’administration 70 -->
 
 COLLÈGE DES ÉLUS ET DES REPRÉSENTANTS LOCAUX
 
@@ -1187,7 +1135,6 @@ Fanny CHAPPE SUPPLÉANTE Conseillère régionale de la Région Bretagne
 Sébastien MIOSSEC TITULAIRE Président de Quimperlé Communauté Vice Président du CA
 
 <!-- p. 71 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2024 71 -->
 
 COLLÈGE DES PERSONNALITÉS QUALIFIÉES
 
@@ -1246,7 +1193,6 @@ Ann-Gaël BEARD SUPPLÉANTE Vice-présidente de l'Association Consommation Logem
 Mathieu ALAPETITE SUPPLÉANT Directeur général chez France Silver Economie
 
 <!-- p. 73 -->
-<!-- entete-page: Rapport -->
 
 ## de gestion
 
@@ -1275,7 +1221,6 @@ Bilan de l’activité en secteurs programmé et diffus p. 88
 Budget 2024 : un niveau d’activité important avec un effort massif en faveur des rénovations de qualité p. 9
 
 <!-- p. 74 -->
-<!-- entete-page: 01 RAPPORT DE GESTION 74 -->
 
 ## Bilan de la consommation des aides de l’Agence
 
@@ -1290,7 +1235,6 @@ Au total, plus de 3,77 milliards d’euros d’aides ont été distribuées en 2
 Ces aides ont permis de créer ou de préserver 77 040 emplois.
 
 <!-- p. 75 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2024 75 -->
 
 Au total, 403 155 logements ont été rénovés grâce à ces aides :
 
@@ -1303,7 +1247,6 @@ Au total, 403 155 logements ont été rénovés grâce à ces aides :
 14 697 logements de propriétaires bailleurs
 
 <!-- p. 76 -->
-<!-- entete-page: 02 RAPPORT DE GESTION 76 -->
 
 ## Les bénéficiaires : répartition des aides
 
@@ -1329,7 +1272,6 @@ L’Anah a financé en 2024 la rénovation de 4 435 logements de propriétaires 
 attribuée par logement est en légère augmentation par rapport aux années antérieures. 34 % des logements ont été remis sur le marché après rénovation à des niveaux de loyers sociaux ou très sociaux (contre 47 % en 2023), et 41 % à un niveau de loyer intermédiaire (contre 44 % en 2023).
 
 <!-- p. 77 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2024 77 -->
 
 <!-- tableau id=p077-t087 pages=77 -->
 |  |  | Nombre de logements aidés | Montant des aides en M€ | Aide moyenne par logement en € |
@@ -1367,7 +1309,6 @@ portée par la rénovation énergétique qui permet d’accompagner les syndicat
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 02 Les bénéficiaires : répartition des aides 78 -->
 
 Les structures d’hébergement
 
@@ -1393,7 +1334,6 @@ sur une aide à l’ingénierie en phase d’études par un financement des étu
 sur une aide au déficit d’opération en RHI-THIRORI dont les collectivités ont la maîtrise d’ouvrage dès lors où un arrêté de mise en sécurité ou d’insalubrité a été pris sur un immeuble dégradé : cet aspect est développé au point suivant ; sur une aide à la mise en œuvre de travaux d’office.
 
 <!-- p. 79 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2024 79 -->
 
 Les collectivités et opérateurs menant des opérations de RHI-Thirori
 
@@ -1412,7 +1352,6 @@ La simplification du fonctionnement de l’instruction des dossiers RHI-THIRORI 
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 03 RAPPORT DE GESTION 80 -->
 
 ## Les priorités d’action pour l’amélioration du parc privé
 
@@ -1438,7 +1377,6 @@ pour les propriétaires bailleurs est en léger recul. Par ailleurs, le disposit
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2024 81 -->
 
 La rénovation énergétique
 
@@ -1472,7 +1410,6 @@ montant des aides engagées pour la rénovation énergétique. Le doublement de 
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 03 Les priorités d’action pour l’amélioration du parc privé 82 -->
 
 <!-- tableau id=p082-t104 pages=82 -->
 - **Titre** : Les rénovations globales
@@ -1515,7 +1452,6 @@ montant des aides engagées pour la rénovation énergétique. Le doublement de 
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2024 83 -->
 
 Le développement d’un parc à loyer maîtrisé à vocation sociale
 
@@ -1533,7 +1469,6 @@ Enfin, il est à noter que 1 422 logements ont été conventionnés dans le cadr
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 03 Les priorités d’action pour l’amélioration du parc privé 84 -->
 
 L’adaptation des logements à la perte d’autonomie
 
@@ -1555,7 +1490,6 @@ simplification du parcours usager qui en découle. L’aide moyenne a également
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: 04 RAPPORT D’ACTIVITÉ 2024 85 -->
 
 ## La répartition territoriale des aides
 
@@ -1570,7 +1504,6 @@ Département en délégation de type 3
 Département en délégation de type 2
 
 <!-- p. 86 -->
-<!-- entete-page: 04 La répartition territoriale des aides 86 -->
 
 La répartition des aides en milieux rural et urbain
 
@@ -1594,7 +1527,6 @@ milieu urbain. Ce sont maintenant 27% des logements qui sont aidés en milieu es
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2024 87 -->
 
 <!-- tableau id=p087-t104 pages=87 -->
 - **Titre** : Les résultats régionaux
@@ -1637,7 +1569,6 @@ milieu urbain. Ce sont maintenant 27% des logements qui sont aidés en milieu es
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 05 RAPPORT DE GESTION 88 -->
 
 ## Bilan de l’activité en secteurs programmé et diffus
 
@@ -1664,7 +1595,6 @@ milieu urbain. Ce sont maintenant 27% des logements qui sont aidés en milieu es
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2024 89 -->
 
 <!-- tableau id=p089-t223 pages=89 -->
 - **Titre** : Nombre de propriétaires occupants éligibles et nombre de programmes par région en 2024
@@ -1692,7 +1622,6 @@ milieu urbain. Ce sont maintenant 27% des logements qui sont aidés en milieu es
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 05 Bilan de l’activité en secteurs programmé et diffus 90 -->
 
 Les résultats en logements aidés
 
@@ -1733,7 +1662,6 @@ En 2024, 50,5% des logements financés par les aides à la pierre sont situés e
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2024 91 -->
 
 <!-- tableau id=p091-t104 pages=91 -->
 - **Titre** : Nombre et montant des aides par type de programme
@@ -1770,7 +1698,6 @@ En 2024, 50,5% des logements financés par les aides à la pierre sont situés e
 *** Programmes vivants en 2023 enregistrés au 15/01/2024
 
 <!-- p. 92 -->
-<!-- entete-page: 05 Bilan de l’activité en secteurs programmé et diffus 92 -->
 
 Carte des programmes en 2024
 
@@ -1803,7 +1730,6 @@ Opah-RR : Opah revitalisation rurale
 Opah-CB : Opah centres-bourgs
 
 <!-- p. 93 -->
-<!-- entete-page: 06 RAPPORT D’ACTIVITÉ 2024 93 -->
 
 Budget 2024 : un niveau d’activité important avec un effort massif en faveur des rénovations de qualité
 
@@ -1820,7 +1746,6 @@ Ainsi, 3,77 Mds€ de subventions au titre de l’aide à l’habitat privé et 
 La rénovation de l’habitat privé a continué d’atteindre des niveaux élevés, dans tous les champs d’intervention. Les aides aux propriétaires, qui incluent les propriétaires occupants, propriétaires bailleurs et syndicats de copropriétés, ont représenté 3 657 M€ soit 92 % des moyens budgétaires mobilisés en 2024.
 
 <!-- p. 94 -->
-<!-- entete-page: 06 Budget 2024 : un niveau d’activité important avec un effort massif en faveur des rénovations de qualité 94 -->
 
 <!-- tableau id=p094-t109 pages=94 -->
 - **Titre** : Autorisations d’engagement consommées
@@ -1839,7 +1764,6 @@ La rénovation de l’habitat privé a continué d’atteindre des niveaux élev
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2024 95 -->
 
 Autorisations d’engagement consommées par types de bénéficiaires :
 
@@ -1862,7 +1786,6 @@ Les rénovations énergétiques ambitieuses réalisées par les propriétaires o
 Face au défi de la transition démographique, l’Anah poursuit ses efforts pour adapter les logements aux personnes en perte d’autonomie, leur permettant ainsi de vivre en sécurité et d’améliorer leur qualité de vie dans leur logement. L’année a été marquée par le déploiement de MaPrimeAdapt’ qui a largement contribué au financement de 37 069 logements pour un montant total de subventions de 207,5 M€.
 
 <!-- p. 96 -->
-<!-- entete-page: 06 Budget 2024 : un niveau d’activité important avec un effort massif en faveur des rénovations de qualité 96 -->
 
 La consommation des crédits dévolus à l’ingénierie s’est maintenue à un niveau similaire par rapport à l’exercice précédent (116,3 M€). Ce maintien à un niveau élevé témoigne de la stabilité des besoins en ingénierie et de l’importance des moyens mobilisés pour accompagner les collectivités et les bénéficiaires des aides de l’Agence, notamment à travers des prestations d’assistance à maîtrise d’ouvrage. Une partie des dépenses d’ingénierie (42 M€) a permis de financer l’accompagnement des ménages dans leur parcours accompagné de rénovation (27,3 M€) et l’accompagnement des copropriétés (15,6 M€). Ces dépenses ont été couvertes par le programme CEE dévolue au financement de Mon Accompagnateur Rénov’. Le montant des financements en matière de résorption de l’habitat insalubre irrémédiable ou dangereux (RHI) et de restauration immobilière (THIRORI) a légèrement augmenté et représente 24,7 M€ (contre 23,2 en 2023). Ainsi, 58 opérations ont pu être financées dans le cadre de ce programme.
 
@@ -1871,7 +1794,6 @@ La mobilisation des aides dévolues à l’humanisation des structures d’hébe
 Les engagements des partenariats opérationnels atteignent 6,55 M€, dont 5,5 M€ pour la contribution au financement des Maisons France Services, relais de proximité complémentaires aux espaces conseil France Rénov’ permettant aux ménages d’accéder à un premier niveau d’information et d’être accompagnés dans leurs démarches administratives.
 
 <!-- p. 97 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2024 97 -->
 
 Évolution contrastée des crédits de paiement en 2024 : forte baisse des aides par geste, hausse des aides à la pierre
 
@@ -1903,7 +1825,6 @@ TOTAL des dépenses - enveloppe intervention 2 256 097 395 € 2 726 473 576 €
 [^2]: 2 - Expertise,
 
 <!-- p. 98 -->
-<!-- entete-page: 06 Budget 2024 : un niveau d’activité important avec un effort massif en faveur des rénovations de qualité 98 -->
 
 Baisse des recettes en 2024, due à la diminution des financements fléchés, compensée en partie par une augmentation des recettes propres
 
@@ -1922,7 +1843,6 @@ Le produit issu de la mise aux enchères des quotas carbones reste une source de
 L’Agence a perçu des recettes propres liées à la valorisation des certificats d’énergie pour un montant de 44,35 M€. Enfin, les contributions des fournisseurs d’énergie dans le cadre du programme MAR ont apporté des recettes de l’ordre de 75 M€.
 
 <!-- p. 99 -->
-<!-- entete-page: RAPPORT D’ACTIVITÉ 2024 99 -->
 
 <!-- tableau id=p099-t086 pages=99 -->
 - **Titre** : Tableau des recettes encaissées par l’Anah
@@ -1937,7 +1857,6 @@ L’Agence a perçu des recettes propres liées à la valorisation des certifica
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 06 Budget 2024 : un niveau d’activité important avec un effort massif en faveur des rénovations de qualité 100 -->
 
 Les dépenses de fonctionnement se stabilisent tandis que les dépenses d’investissement et de personnel évoluent à la hausse en 2024
 

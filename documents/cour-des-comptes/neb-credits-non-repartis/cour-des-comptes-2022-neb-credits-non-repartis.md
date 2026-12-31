@@ -82,7 +82,6 @@ Cette ouverture correspond au financement de diverses mesures salariales, mentio
 [^1]: 1 Par décret pour les crédits de la dotation pour dépenses accidentelles ou imprévisibles, par arrêté du ministre chargé des finances pour la dotation pour mesures générales en matière de rémunérations.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 La première loi de finances rectificative (LFR 1) pour 20222 a inscrit 2 Md€ de crédits supplémentaires aux fins de financer la revalorisation de 3,5 % du point d’indice de la fonction publique pour tenir compte de l’inflation. L’arrêté du 6 décembre 2022 portant répartition de crédits3 a annulé 1,09 Md€ (en AE et en CP) sur le programme 551, et a ouvert un montant équivalent au profit du titre 2 de 30 programmes de 15 missions du budget général de l’État4, dont 54 % à destination de la mission Enseignement scolaire et 13 % pour la mission Sécurités.
 
@@ -145,7 +144,6 @@ Programme  552 – Dépenses accidentelles et imprévisibles.
 [^5]: 5 La loi organique du 28 décembre 2021 relative à la modernisation de la gestion des finances publiques a cependant introduit une obligation d’information des commissions des finances du Parlement, au moins trois jours avant la publication du décret de répartition, en cas d’utilisation de cette dotation au-delà d’un montant de 100 M€.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ###### Graphique n° 1 : mission Crédits non répartis - exécution 2022 (CP, en M€)
 
@@ -181,7 +179,6 @@ Avec 847,7 M€ en AE et 547,7 M€ en CP en LFI, le montant des crédits de la 
 En conséquence, les montants ouverts en LFI pour 2022 ont atteint des niveaux inédits comme le montre le graphique ci-après.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ###### Graphique n° 2 : mission Crédits non répartis – crédits votés en LFI 2010 - 2022 (M€)
 
@@ -210,7 +207,6 @@ La mise à disposition de crédits pour mesures générales en matière de rému
 De ce fait, l’inscription de crédits plus élevés en LFI sur ce programme à compter de 2019 a permis d’éviter des schémas de fin de gestion serrés nécessitant de recourir à des décrets d’avance, comme c’était le cas auparavant. A cet égard, le montant des crédits de la provision relative aux rémunérations atteint un niveau inédit en 2022 (423,7 M€ en AE et en CP), comme le montre le graphique ci-après.
 
 <!-- p. 15 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 15 -->
 
 ###### Graphique n° 3 : crédits ouverts en LFI sur la dotation pour mesures générales en matière de rémunération, 2006 - 2022 (M€)
 
@@ -253,7 +249,6 @@ Dans le cadre des éléments communiqués à la Cour lors de l’instruction de 
 [^6]: 6 Mesures en faveur de la catégorie C (revalorisation des grilles, bonification d’ancienneté), harmonisation des ratios pro-pro des catégories B et C, convergence indemnitaire des catégories A et B, allocation forfaitaire de télétravail, prime de 500 € des maîtres d’apprentissage. 7 Cf. NEB mission Crédits non répartis 2021. 8 Ces mesures sont l’harmonisation des ratios promus-promouvables des catégories B et C, la convergence indemnitaire des catégories A et B, des mesures en faveur de la catégorie C (revalorisation des grilles, bonification d'ancienneté), l’allocation forfaitaire de télétravail et la prime de 500 € des maîtres d'apprentissage.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 - une marge prudentielle supplémentaire, notamment liée à l’entrée en vigueur, par décret du
 
@@ -274,7 +269,6 @@ Ce niveau conventionnel a depuis été maintenu en LFI, y compris en 2022, malgr
 [^9]: 9 Décret n° 2021-1164 du 8 septembre 2021 relatif au remboursement d’une partie des cotisations de protection sociale complémentaire destinées à couvrir les frais de santé des agents civils et militaires de l’État. 10 La direction du budget ne disposait pas des données idoines sur le nombre et la répartition précise des agents de l’État et de ses opérateurs potentiellement demandeurs de cette prise en charge, de droit à la demande des intéressés s’ils ont souscrit une complémentaire santé. 11 Amendement n° II-253 déposé par le Gouvernement le 2 novembre 2021, adopté à l’Assemblée nationale le 5 novembre 2021. Le décret n° 2021-1623 du 11 décembre 2021 relatif aux modalités de versement de l'aide exceptionnelle prévue à l'article 13 de la loi n° 2021-1549 du 1er décembre 2021 de finances rectificative pour 2021, fixe les modalités de versement de cette aide exceptionnelle de 100 €, sous conditions de ressources, à 38 millions de personnes résidant en France, pour faire face aux hausses de prix.
 
 <!-- p. 17 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 17 -->
 
 ###### Graphique n° 4 : crédits ouverts en LFI sur la dotation pour dépenses accidentelles et imprévisibles, 2006 – 2022 (M€)
 
@@ -333,7 +327,6 @@ Source : Cour des comptes
 En 2016 puis en 2017, la Cour avait recommandé de réduire le niveau des AE pour les prises à bail à un montant proche du maximum exécuté au cours des cinq derniers exercices, afin de responsabiliser les gestionnaires dans leur programmation immobilière. La direction du budget a toujours souhaité garder, sur ce point, une marge prudentielle à hauteur de la dépense imprévue de 2011, le schéma retenu n’affectant pas l’équilibre financier global du budget de l’État en CP. En 2018, la Cour a pris acte de la position de la direction du budget, tout en soulignant que les AE non consommées de la DDAI devaient continuer à faire l’objet d’une annulation sans report12 en loi de règlement, comme cela a été le cas jusqu’à présent, et qu’elle resterait attentive à la réalité du caractère imprévisible des prises à bail qui feraient appel aux crédits de la DDAI. Cette position demeure, depuis lors, inchangée.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ### II - La gestion des crédits et sa régularité
 
@@ -350,7 +343,6 @@ Source : Cour des comptes
 [^12]: 12 Les dotations dérogent aux modalités de gestion ordinaires prévues pour les programmes et les crédits ne peuvent faire l’objet de reports.
 
 <!-- p. 19 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 19 -->
 
 #### A - Une forte augmentation des crédits du programme 551 en cours de gestion pour financer la revalorisation du point d’indice de la fonction publique
 
@@ -369,7 +361,6 @@ L’arrêté du 6 décembre 2022 portant répartition de crédits17 a annulé 1 
 [^13]: 13 Pris en application de l’article 11 de la LOLF « […] Les crédits ouverts sur la dotation pour mesures générales en matière de rémunérations sont, par arrêté du ministre chargé des finances, répartis par programme. Cet arrêté ne peut majorer que des crédits ouverts sur le titre des dépenses de personnel. » 14 Cf. JO du 27 octobre 2022. 15 Aide exceptionnelle versée aux agents de l’État et de ses opérateurs dont le revenu mensuel est inférieur à 2 000€. 16 Convention de formation par la recherche en administration, qui permet à des employeurs publics de recruter des doctorants sur contrats de projet, en leur confiant un projet de recherche objet de leur thèse. 17 Pris en application de l’article 11 de la LOLF. 18 Cf. JO du 7 décembre 2022.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 La direction du budget indique que le choix du financement en gestion via le programme 551 de ces dépenses s’explique par l’impossibilité de répartir initialement les crédits sur les différents programmes et une difficulté à évaluer leur coût effectif. Ceci peut résulter notamment de paramètres fins de la mesure non encore ajustées (par exemple pour la convergence indemnitaire), de décisions tardives dans la procédure (par exemple pour la prime dite « inflation » et pour la hausse du point d’indice) ou encore d’un taux de recours inconnu (par exemple allocation forfaitaire de télétravail).
 
@@ -382,7 +373,6 @@ L’écart de 1 Md€ entre les montants de crédits ouverts par la LFR du 16 ao
 [^19]: 19 Pris en application de l’article 11 de la LOLF. 20 Cf. JO du 15 décembre 2022. La direction du budget indique qu’il s’agissait d’un rétablissement de crédits pour la DGDDI. 21 Il n’y a pas de crédits non consommés en fin d’exercice 2020 sur le programme 551. 22 En 2021, les crédits non consommés en fin d’exercice sur le programme 551 s’élevaient àenviron 13 M€. 23 L’arrêt des chiffres pour la LFR a été effectué avant le bouclage de fin de gestion avec les capacités d’autofinancement des ministères.
 
 <!-- p. 21 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 21 -->
 
 ###### Graphique n° 8 : évolution des crédits du programme 551 pour l’année 2022 (CP, M€)
 
@@ -399,7 +389,6 @@ En fin d’exercice 2022, le programme 552 affiche des crédits non consommés d
 [^24]: 24 Loi n°2022-1157 du 16 août 2022 de finances rectificative pour 2022. 25 Le PLFR prévoyait une augmentation de 2 Md€. 26 Il s’agit en fait de crédits alloués aux fonds spéciaux par décret non publié, 15,6 M€ le 30 mars et 2,3 M€ le 19 juillet.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ###### Graphique n° 9 : évolution des crédits du programme 552 pour l’année 2022 (CP, M€)
 
@@ -422,7 +411,6 @@ Les 80 M€ alloués au programme 551 sont destinés à financer :
 [^27]: 27 Loi n° 2022-1726 du 30 décembre 2022 de finances pour 2023.
 
 <!-- p. 23 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 23 -->
 
 - la poursuite de la réforme de la haute fonction publique, dont les modalités et les coûts effectifs seront précisées dans le cadre de travaux techniques qui doivent aboutir, pour le volet indemnitaire, au cours du premier trimestre 202329, rendant impossible, selon la direction du budget, leur budgétisation par programme dans le cadre du PLF 2023. Il est ainsi indiqué dans l’annexe au PLF pour 2023 que la réforme touche environ 5 600 ETPT et que sa dotation ne peut être déterminée avec précision car les règles de reclassement de la seconde vague d’intégration dans le corps des administrateurs de l’État et le nouveau régime indemnitaire qui en découlerait ne sont pas encore définitivement fixés.
 
@@ -443,7 +431,6 @@ Au sein du premier « Rapport sur l’impact environnemental du budget de l’É
 [^28]: 28 Annexe au PLF pour 2023 29 Les décrets et arrêtés afférents ont été publiés le 23 novembre 2022. 30 Les crédits votés en LFI pour 2023 dédiés aux fonds spéciaux s’élèvent à 76 M€, niveau identique à celui de 2022. 31 Prévu par l’article 179 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Ce choix s’explique :
 
@@ -484,7 +471,6 @@ Ceci étant, comme l’année précédente, la Cour recommande à nouveau en 202
 [^37]: 37 Note d’analyse de l’exécution budgétaire de la mission Crédits non répartis pour l’année 2019, Cour des comptes, avril 2020. 38 L’article 7 créant la dotation n’interdit pas d’y placer des crédits autres que de titre 2 mais l’article 11, qui concerne la ventilation des crédits placés sur la dotation, précise que ces crédits ne peuvent majorer que des crédits de titre 2. 39 Cf. l’article 7-I-2° de la loi organique relative aux lois de finances.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Cet enjeu d’information du Parlement se justifie d’autant plus qu’il est désormais fait un recours régulier au programme 551, contrairement à la pratique de la décennie précédente, pour des montants désormais élevés (près de 200 M€ en 2021, plus de 400 M€ en 2022, 80 M€ en 2023 mais 190 M€ projetés en 2024 et 2025).
 
@@ -505,7 +491,6 @@ La Cour réitère la recommandation de préciser, en annexe du projet de loi de 
 ## Annexes
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 <!-- tableau id=p028-t128 pages=28 -->
 - **Titre** : Annexe n° 1.  suivi des recommandations formulées au titre de l’exécution budgétaire 2021

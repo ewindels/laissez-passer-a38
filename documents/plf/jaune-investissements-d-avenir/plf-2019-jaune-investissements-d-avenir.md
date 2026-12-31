@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # ANNEXE AU PROJET DE LOI DE FINANCES POUR 2019
 
@@ -130,12 +129,10 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir INTRODUCTION GÉNÉRALE 5 -->
 
 # INTRODUCTION GÉNÉRALE
 
 <!-- p. 6 -->
-<!-- entete-page: 6 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir INTRODUCTION GÉNÉRALE PLF 2019 -->
 
 #### Le Programme d’investissements d’avenir
 
@@ -144,12 +141,10 @@ Le Programme d’investissements d’avenir a été engagé par la loi de financ
 -les investissements prévus et en cours de réalisation, en justifiant le choix des projets et en présentant l’état d’avancement des investissements ; - les montants dépensés, les moyens financiers prévus pour les années à venir, les modalités de financement mises en œuvre et, le cas échéant, les modifications apportées à la répartition initiale des fonds ; - les cofinancements publics et privés attendus et obtenus ; - les objectifs poursuivis et les résultats attendus et obtenus ainsi que les méthodes d’évaluation utilisées ; - les retours sur investissements attendus et obtenus ; - le rôle des organismes, le contenu et la mise en œuvre des conventions prévues, ainsi que les résultats du contrôle par l’État de la qualité de la gestion de ces organismes. Une présentation budgétaire par mission, programme et action correspondant à la nomenclature budgétaire d’origine rendrait la présentation des actions difficilement compréhensible. En effet, la mise en œuvre du PIA par le SGPI et les opérateurs s’articule en pratique davantage autour des actions mises en œuvre par les opérateurs. C’est donc cette présentation qui a été retenue pour le présent rapport, tout en fournissant les renvois nécessaires permettant de retracer l’origine budgétaire initiale des crédits. Le suivi des crédits du troisième Programme d’investissements d’avenir (PIA 3) fait l’objet d’une mission dédiée qui comprend les programmes « Soutien des progrès de l’enseignement et de la recherche », « Valorisation de la recherche » et « Accélérations de la modernisation des entreprises » confiés au Premier ministre. Cette mission a été créée par la loi n°2016-1917 du 29 décembre 2016 de finances pour 2017. La description précise des actions du PIA 3 figure donc dans le projet annuel de performance de la mission « Investissements d’avenir ».
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir 7 -->
 
 # PREMIÈRE PARTIE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir PLF 2019 -->
 
 ## 1. 2018, le Programme d’investissements d’avenir poursuit son déploiement
 
@@ -164,7 +159,6 @@ Changement de méthode : le nombre de projets sélectionnés est déterminé dep
 [^1]: 1 Opérations de guichet : prêts aux PME, subventions à la rénovation thermique des logements…
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir 9 -->
 
 #### EVOLUTION DU RYTHME D’ENGAGEMENT2
 
@@ -175,7 +169,6 @@ Les engagements effectués dans le cadre de la mise en œuvre des trois programm
 [^2]: 2 L’engagement au sens du PIA signifie que le Premier ministre ou le Commissaire général à l’investissement par délégation ont donné leur accord sur l’affectation des crédits à un projet donné.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir PLF 2019 -->
 
 #### EVOLUTION DU RYTHME DE CONTRACTUALISATION3
 
@@ -186,14 +179,12 @@ Au deuxième trimestre 2018, les montants contractualisés au titre des trois PI
 [^3]: 3 Montants contractualisés : crédits qui ont fait l’objet de la signature du contrat passé entre l’opérateur et le ou les bénéficiaires.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir 11 -->
 
 #### EVOLUTION DU RYTHME DE DECAISSEMENTS
 
 Le rythme de décaissement, plus étalé dans le temps, traduit d’une part l’ambition du PIA adossée à des procédures de sélection longues et exigeantes visant à ne retenir que les projets les plus prometteurs, et, d’autre part, les cycles de réalisation des projets de R&D soutenus. Ils représentent près de 20,8 Md€ à la fin du premier semestre 2018 et sont presque exclusivement constitués de crédits PIA 1 et 2 (20,7 Md€).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir PLF 2019 -->
 
 <!-- tableau id=p012-t140 pages=12 -->
 - **Titre** : EVOLUTION DE LA RÉPARTITION DES CREDITS PAR ACTIONS DU PIA 1
@@ -251,7 +242,6 @@ Le rythme de décaissement, plus étalé dans le temps, traduit d’une part l�
 * y compris intérêts redéployés en 2012 et 2016
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir 13 -->
 
 <!-- tableau id=p013-t167 pages=13 -->
 - **Titre** : EVOLUTION DE LA RÉPARTITION DES CREDITS PAR ACTIONS DU PIA 2
@@ -295,7 +285,6 @@ Le rythme de décaissement, plus étalé dans le temps, traduit d’une part l�
 * y compris intérêts redéployés en 2012 et 2016
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir PLF 2019 -->
 
 <!-- tableau id=p014-t152 pages=14 -->
 - **Titre** : EVOLUTION DES ENVELOPPES4 DES ACTIONS DU PIA PAR MISSION
@@ -363,7 +352,6 @@ Les programmes qui portent les actions des PIA 1 et 2 ont été créés par la L
 [^4]: 4 Les programmes mentionnés dans ce tableau n’existent plus. Le PIA est en effet géré par des opérateurs, en dehors du budget général. Les programmes indiqués sont ceux qui ont permis de réaliser les versements initiaux aux opérateurs lors du lancement des PIA 1 et 2, respectivement en 2010 et en 2014. 5 Les redéploiements intervenus au 1er semestre 2017 ont été présentés dans le Rapport annexé au PLF 2018. Ils ne sont pas décrits ici.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir 15 -->
 
 1.2.2 Autres redéploiements
 
@@ -380,7 +368,6 @@ Les cofinancements sont enregistrés au moment de la contractualisation des proj
 -31,2 Md€ provenant du secteur privé concernant pour 13,9 Md€ la BPI, pour 1,8 Md€ des projets aéronautiques, pour 4 Md€ des projets ADEME, et enfin pour 9,1 Md€ des projets CDC dont 2 Md€ sont des prêts bancaires aux collectivités territoriales (« Ville de demain ») ; - 3,9 Md€ provenant des opérateurs. Les cofinancements associés à des crédits PIA 3 s’élèvent à 38 M€ au 30 juin et sont majoritairement issus du secteur privé.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir PLF 2019 -->
 
 #### 1.4. Les retours financiers
 
@@ -391,7 +378,6 @@ Les retours ont été définis à la sélection selon les natures des projets et
 À date, il est particulièrement difficile d’établir des prévisions globales de retours financiers par actions. En effet, ces retours dépendent des conditions particulières propres à chaque projet.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir 17 -->
 
 <!-- tableau id=p017-t152 pages=17 -->
 - **Titre** : RETOURS FINANCIERS REALISES ET ESTIMES AU 30 JUIN 2018
@@ -450,7 +436,6 @@ Retours budgétaires (a) + (b)
 * les valeurs ",0" correspondent à des montants non nuls inférieurs à 0,1 M€
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir PLF 2019 -->
 
 La première partie du tableau ci-dessus présente les retours au sens financier du terme, c’est-à-dire qu’il ne retient que la rémunération des actifs alors que l’acception budgétaire de la notion de retours considère l’ensemble des recettes du budget de l’État. Les retours financiers des actions confiées à l’ADEME tiennent compte du risque de sinistralité estimé par projet lors des comités d’évaluation de l’opérateur. La rémunération des avances remboursables a été définie en déterminant, par projet, le taux de répartition rémunération / principal puis en l’appliquant aux remboursements annuels. Pour Bpifrance, une distinction fiable n’étant pas disponible au moment de la publication du présent document, l’ensemble des retours attendus au titre d’interventions réalisées sous forme d’avances remboursables est présenté en seconde partie du tableau. Pour ces deux opérateurs, la présentation sera affinée l’année prochaine. S’agissant des prêts, les retours correspondront aussi au remboursement, par l’EPIC Bpifrance, du solde éventuellement disponible sur les fonds de garantie après extinction des risques en cours sur l’ensemble des prêts.
 
@@ -487,7 +472,6 @@ En comptabilité, une provision est un passif dont l'échéance ou le montant n'
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir 19 -->
 
 #### 1.5. Coûts de gestion des opérateurs
 
@@ -519,7 +503,6 @@ La CDC bénéficie d’un objectif de plafond de frais de gestion qui s’appliq
 *** yc axe 2 de l'action "Ville durable et solidaire"
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir PLF 2019 -->
 
 <!-- tableau id=p020-t113 pages=20 -->
 | Opérateurs | ACTIONS PIA 1 et PIA 2 | Montants des actions (M€) | Frais de gestion réalisés 2016 | Frais de gestion réalisés 2017 | Frais de gestion prévisionnel s 2018 |
@@ -572,7 +555,6 @@ La CDC bénéficie d’un objectif de plafond de frais de gestion qui s’appliq
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir 21 -->
 
 ## 2. Vers des procédures plus simples, plus efficaces, plus rapides
 
@@ -601,7 +583,6 @@ Conformément à l’article 8 de la loi n°2010-237 du 9 mars 2010 tel que modi
 [^6]: 6 Cf. rapport annexé au projet de loi de finances pour 2017 qui décrit la méthode retenue.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir PLF 2019 -->
 
 Par ailleurs le principe d’écoconditionnalité s’applique au PIA 2.
 
@@ -634,14 +615,12 @@ Le tableau ci-dessous s’efforce d’indiquer la part des crédits issus du PIA
 Pour les actions dont les crédits ont été logés au sein d’un fonds d’investissement (SPI, PSIM 2), l’engagement cumulé correspond au montant souscrit au sein du fonds.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 23 -->
 
 # DEUXIÈME PARTIE
 
 ## État d’avancement et enjeux stratégiques des priorités du PIA
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 ## 1. Mission « Recherche et enseignement supérieur »
 
@@ -697,7 +676,6 @@ Le programme Initiatives d’excellence (IDEX) a pour objectif de créer en Fran
 [^7]: 7 Les programmes mentionnés dans ce tableau n’existent plus. Le PIA est en effet géré par des opérateurs, en dehors du budget général. Les programmes indiqués sont ceux qui ont permis de réaliser les versements initiaux aux opératuers lors du lancement des PIA 1 et 2, respectivement en 2010 et en 2014.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 25 -->
 
 -l’arrêt des IDEX de Toulouse (750 M€) et d’Université Sorbonne Paris-Cité (800 M€), au motif qu’elles n’avaient pas atteint les objectifs qu’elles s’étaient fixés dans le cadre du projet initial et qu’elles ne présentaient pas une dynamique d’intégration suffisante. Les acteurs des deux sites avaient alors demandé à pouvoir déposer un nouveau projet en vue de reconquérir le label. Le comité de pilotage avait répondu favorablement à cette demande au printemps 2017. Lors de cette nouvelle session, le jury a évalué les cinq projets en cours ou nouvellement déposés.
 
@@ -733,7 +711,6 @@ A l’issue de cette session, le Premier ministre a décidé, sur proposition du
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 <!-- tableau id=p026-t137 pages=26 -->
 - **Titre** : IDEX en période probatoire
@@ -788,7 +765,6 @@ Il a arrêté le niveau des dotations des douze lauréats IDEX et I-SITE du PIA 
 [^8]: 8 Bordeaux, 700 M€ ; Aix-Marseille, 750 M€ ; PSL, 750 M€ ; Saclay, 950 M€ ; Sorbonne Université, 800 M€ ; 750 M€.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 27 -->
 
 <!-- tableau id=p027-t114 pages=27 -->
 | Nom du projet | Acronyme | Idex/I-Site | Dotation non consommable (en M€) | Financement annuel (en M€) |
@@ -833,7 +809,6 @@ NB. Les intérêts de DNC sont calculés selon la formule suivante : base de DNC
 Cf. infra pour les développements concernant les LABEX
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 ###### 1.1.3. Mesure des indicateurs et atteinte des objectifs
 
@@ -864,7 +839,6 @@ Globalement, le jury avait unanimement été satisfait du programme : les projet
 En 2016, le comité de pilotage, saisi a la demande du jury, a confié à l’ANR la mission d’organiser et d’accompagner la définition d’un plan d’action et de contre mesures permettant de corriger les dysfonctionnements des cinq IDEFI jugées en difficultés, pour les remettre dans une dynamique de développement de nature à ce que les objectifs soient atteints dans les délais. Sur la base du plan d’action soumis en 2016 par l’ANR, le jury considère que trois des cinq IDEFI ont apporté les éclaircissements et les démarches nécessaires à une bonne conduite de leur programme ; deux restent encore problématiques.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 29 -->
 
 - IDEFI-N
 
@@ -894,7 +868,6 @@ L’un des critères de l’action IDEFI était de soutenir des projets ayant le
 Le montant des co-financements obtenus sur la période 2015-2016 est approximativement de 16 M€. Cette somme correspond à une multiplication du montant obtenu en 2014-2015 par un facteur de 2,3, ce qui est très encourageant, et conduit à un montant total de près de 33 M€ depuis le lancement du programme. La majorité de ces co-financements sont de provenance régionale ou nationale (70 % des co-financements totaux). La contribution des entreprises est également significative (24 %). Enfin, la contribution de l’Europe demeure relativement faible (de l’ordre de 5 %).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 <!-- tableau id=p030-t160 pages=30 -->
 - **Titre** : Le tableau suivant récapitule l’ensemble de ces données :
@@ -927,7 +900,6 @@ Le montant total des ressources s’élève à 49 M€, dont 55 % au titre de la
 La croissance du nombre d’apprenants en formation initiale se poursuit avec près de 70 000 étudiants recensés en 2015-2016, ce qui correspond au doublement des effectifs de l’an dernier et représente un peu moins de 3 % du nombre total d’étudiants en France (2,5 millions en 2014-2015). Ce total est suffisamment significatif pour donner sens au rôle de démonstrateur des IDEFI.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 31 -->
 
 <!-- tableau id=p031-t131 pages=31 -->
 | Formation initiale | 2012-2013 | 2013-2014 | 2014-2015 | 2015-2016 |
@@ -967,7 +939,6 @@ Vingt-huit IDEFI ont d’ores et déjà essaimé des modules au niveau local (25
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 L’essaimage au sein du dispositif national a progressé fortement d’une année à l’autre : près de 1 058 « modules IDEFI » de dix neuf IDEFI ont été intégrés au niveau national depuis le début du programme, dont près de la moitié en 2015-2016. Le nombre d’enseignants formés au niveau national progresse également pour atteindre près de 2000, doublant par rapport à 2012-2015.
 
@@ -995,7 +966,6 @@ L’appel à projets DUNE poursuit les objectifs suivants : - accélérer le dé
 Etaient attendus des projets de grande ampleur, innovants et transformants, qui : - visent une transformation profonde et multidimensionnelle des cursus en s'appuyant sur les cinq axes identifiés par le CNNum : lieux d'apprentissage, contenus pédagogiques et données, recherche sur l'éducation, services numériques et modèles économiques ; - s’appuient sur des groupements porteurs de partenariats vertueux entre établissements d’enseignement supérieur et de recherche, acteurs économiques tels que des entreprises innovantes de l’économie numérique ou acteurs du monde associatif. Ils devront également conforter les politiques de site ou les politiques thématiques sectorielles.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 33 -->
 
 Les projets ont été évalués par le jury sur la base des critères suivants : - la démonstration de résultats antérieurs probants ; - le potentiel de transformation systémique du projet à l’échelle de l’établissement, voire du site ; - le lien avec l’innovation pédagogique et l’application directe et rapide dans les cursus ; - la contribution à la capitalisation, à l’essaimage et au partage d’expérience avec la communauté ESR prise au sens large ; - la qualité du dispositif proposé d’observation et d’évaluation de l’impact attendu ; - l’originalité et caractère vertueux des partenariats ; - l’organisation, les moyens consacrés au projet et la capacité à atteindre les objectifs fixés ; - la contribution au rayonnement de l’Université française au niveau européen et international. Les projets devaient avoir une durée comprise entre deux et trois ans et atteindre une taille critique justifiant une demande d’aide d’un minimum de 500 000 €.
 
@@ -1026,7 +996,6 @@ Les projets ont été évalués par le jury sur la base des critères suivants :
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 #### 1.4. « Laboratoires d’excellence » (LABEX)
 
@@ -1041,7 +1010,6 @@ Depuis leur sélection il y a six ans, les 171 LABEX ont développé une activit
 Cette première évaluation a permis d’établir que l’action LABEX était une réussite, « en mettant d’une part le focus sur l’excellence dans la recherche française, et en offrant d’autre part à la communauté scientifique un outil de flexibilité et une liberté d’organisation accrue dans la durée » (synthèse des travaux du jury). Le financement des LABEX s’étendait initialement jusqu’à fin 2019. Pour maintenir la dynamique engagée, il a été décidé de leur permettre de poursuivre leur activité au-delà, en prolongeant, sur la base d’une évaluation de leurs résultats, la dotation non consommable qui leur a été accordée pour dix ans. La décision de prolonger chaque Labex sera prise, pour une première période de cinq ans, à l’issue d’une nouvelle évaluation, complémentaire de celle de 2015 et dont les résultats seront connus fin novembre 2018. Celle-ci mettra l’accent sur la dimension structurante des LABEX pour les sites sur lesquels ils sont implantés (structuration des forces scientifiques, contribution à la stratégie de recherche et de formation, échanges scientifiques, développement de plateformes et d’équipements, etc.), sur leur contribution à une dynamique et à une visibilité nationales dans les domaines de recherche concernés, et sur la nature et la qualité des partenariats mis en œuvre. Cette évaluation, qui ne concernera pas les LABEX intégrés aux quatre IDEX confirmées ni ceux inclus dans une EUR sélectionnée en octobre 2017, portera sur 115 Labex et sera conduite par un jury international, émanant du jury déjà mobilisé lors de la sélection des LABEX puis à l’occasion du point d’étape en 2015. Celui-ci disposera du rapport du Labex et de ses perspectives à cinq ans. En outre – et cela constitue une démarche nouvelle – lui seront communiquées l’appréciation et les préconisations des universités et organismes impliqués dans le LABEX, portant notamment sur son impact sur l’écosystème de recherche et de formation concerné et sur la dynamique de structuration engagée. La décision de prolongation de la dotation non consommable des Labex sera prise par le Premier ministre à l’issue de cette évaluation approfondie, sur proposition du comité de pilotage de l’action Labex et après avis du Secrétaire général pour l'investissement. Cette décision sera prise au plus tard début 2019, pour application fin 2019. Elle pourra être assortie de recommandations et le cas échéant être subordonnée à la mise en œuvre de ces dernières. Par ailleurs, les Labex intégrés à des Ecoles universitaires de recherche (EUR), action du PIA3 initiée en 2017 (voir infra), verront leur dotation non consommable prolongée pour la durée de l’EUR.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 35 -->
 
 #### Financements engagés
 
@@ -1079,7 +1047,6 @@ En 2017, les LABEX ont recruté 518 doctorants (contre 988 en 2016, 828 en 2015 
 Certains Labex ont été au coeur des dix projets d’Instituts Convergences conventionnés en 2017. D’autres, qui ont mené une politique active de formation, devraient contribuer également à la structuration intermédiaire des universités de recherche qu’ils contribuent à façonner par leur activité scientifique en participant aux candidatures pour les appels d’offres du PIA3 (Écoles Universitaires de Recherche vague 2). Il convient de rappeler que 41 Labex sont intégrés à l’une des quatre Idex confirmées et qu’ils constituent des éléments de structuration de ces Idex et que 69 Labex sont dans des Idex-ISite en période probatoire. 46 Labex sont actuellement en dehors d’autres projets PIA. L’évaluation de novembre 2018 sera un point clé déterminant pour l’avenir des Labex. À l’issue de l’évaluation de novembre 2018, les Labex évalués positivement par le jury international auront un financement complémentaire correspondant aux intérêts de leurDNC sur une durée de 5 ans.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 #### 1.5. « Instituts Convergences »
 
@@ -1136,7 +1103,6 @@ Les cinq projets de la première vague ont été contractualisés en janvier 201
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 37 -->
 
 ###### 1.5.3. Mesure des indicateurs et atteinte des objectifs
 
@@ -1157,7 +1123,6 @@ Les SATT sont des sociétés par actions simplifiées (SAS) créées par l’Ét
 14 SATT ont été créées, en trois vagues couvrant l’ensemble des régions métropolitaines à l’exception de la Normandie qui bénéficie du financement d’une nouvelle structure d’innovation complémentaire des SATT. Les Consortium de valorisation thématique (CVT) sont des structures de coordination des actions de valorisation des membres d’une alliance thématique ou d’établissements de recherche publique dont ils dépendent. Les CVT proposent des services de valorisation sur une thématique donnée essentiellement à leurs membres mais aussi aux structures de valorisation de site comme les SATT, les IRT, ITE, les Instituts Carnot, France Brevet, les pôles de compétitivité... Suite à un appel à projet lancé par l’ANR, 6 CVT ont été sélectionnés en 2012. Lors du séminaire du 8 juin 2016, intitulé « Valoriser plus, Valoriser mieux – Nouvelle étape dans la politique française de valorisation, la création en nombre très limité de structures de valorisation dites expérimentations complémentaires des SATT a été annoncée dont Normandie Valorisation et PSL Valorisation font partie.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 ###### 1.6.1. État d'avancement de l’action (volet SATT)
 
@@ -1172,7 +1137,6 @@ Ce plan d’actions s’articule autour de 3 axes :
 -efficacité du système de valorisation en France (resserrer les liens entre les SATT et leurs actionnaires, développer les relations avec les autres acteurs des écosystèmes d’innovation à l’instar de la collaboration entre les SATT et l’association des IRT) ; - efficacité des SATT : pratiques internes et mutualisation ; - efficacité du transfert par l’amélioration des relations avec les entreprises (améliorer la visibilité de l’offre de technologies consolidées notamment autour des filières industrielles d’avenir, accessibilité des offres technologiques des établissements de recherche aux entreprises par la mise en place d’une plateforme commune gérée par les SATT. Les clients industriels, notamment les grands groupes nationaux et internationaux, apprécient cette concertation entre SATT et l’identification pour les grands comptes d’une SATT comme unique interlocuteur du réseau.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 39 -->
 
 Au 31 décembre 2017 :
 
@@ -1201,7 +1165,6 @@ Au 31 décembre 2017 :
 Le suivi de l’action est assuré par le comité de gestion du FNV (COGEST), composé des représentants du SGPI, de la Direction générale de la recherche et de l’innovation (DGRI), de la Direction générale des entreprises (DGE), de Bpifrance, de la CDC et de l’ANR. Le dispositif d’évaluation des SATT et des CVT est prévu contractuellement dans les conventions entre l’État et l’ANR et les conventions attributives de financement conclues entre l’ANR et les bénéficiaires.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 A ce jour et conformément donc aux conventions, un bilan détaillé après trois ans d’activité a été réalisé pour toutes les SATT (évaluation par vague concordante avec les vagues de créations), les deux dernières SATT de la vague C ayant été évaluées en fin d’année 2017. Ces évaluations ont permis ont permis de fixer le montant et les modalités de financement de la deuxième tranche de trois ans pour toutes les SATT, étant entendu que le financement de la SATT Grand Centre ne sera pas poursuivi compte tenu des résultats de l’évaluation et des conclusions la concernant du rapport de la Cour des comptes consacré aux outils de valorisation du PIA. Les objectifs de l’action SATT sont globalement atteints et les résultats sont déjà conséquents sont très encourageants pour la suite. Après seulement quelques années d’existence, les SATT déposent autour de 450 brevets par an, ce qui pour fixer les ordres de grandeurs est déjà comparable aux 389 brevets déposés par le CNRS en 2015, aux 658 déposés par le CEA, aux 189 déposés par l’IFPEN… Les déclarations d’inventions sont passées de 1260 en 2016 à 1421 en 2017.Les licences signées sont en également en hausse de 144 en 2016 à 180 en 2017 et les recettes de transfert ont sensiblement augmenté de 9 M€ à 14 M€ sur la même période. Suite au bilan des SATT, des actions visant à poursuivre l’amélioration de laperformance du système de valorisation ont été engagées :
 
@@ -1210,7 +1173,6 @@ A ce jour et conformément donc aux conventions, un bilan détaillé après troi
 Les indicateurs sont consolidés par l’ANR à partir des restitutions, pour l’ensemble des SATT.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 41 -->
 
 Au 16 octobre 2018 :
 
@@ -1247,7 +1209,6 @@ Au 16 octobre 2018 :
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 #### Les CVT
 
@@ -1279,7 +1240,6 @@ Suite à ce bilan, le 16 septembre 2016, le financement de la deuxième période
 - CVT ALLENVI, poursuivre de son financement.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 43 -->
 
 <!-- tableau id=p043-t154 pages=43 -->
 - **Titre** : INDICATEURS DE RESULTAT ET DE REALISATION DES CVT (HORS CVT VALORISATION SUD) EN 2017
@@ -1315,7 +1275,6 @@ A ce stade, on constate que très peu de SATT seront en mesure d’avoir un comp
 Par ailleurs, pour les SATT les plus performantes et dont le bilan triennal est positif, le contrôle de l’État a été allégé en renonçant à son droit de véto au sein des conseils d’administration en matière de maturation. La nouvelle gouvernance des SATT donnera également une place à des personnalités qualifiées en lieu et place d’un des représentants de l’actionnaire CDC qui porte les parts de l’État. Il s’agit de poursuivre la professionnalisation des conseils d’administration. Par ailleurs, BpiFrance va remplacer la CDC comme opérateur des SATT auprès de l’ANR. Cette orientation va dans le sens d’une plus forte articulation ave les actions Deep Tech dont BpiFrance a la charge du développement.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 Enfin, dans un souci de plus grande concertation pour une plus grande cohérence des approches locales et nationales de la valorisation, et pour favoriser l'émergence d'une politique performante de sites, le CNRS, établissement présent au capital des 14 SATT, et la CPUsont dorénavant invités au comité de gestion national des SATT
 
@@ -1352,7 +1311,6 @@ Le programme NFC, valorisant notamment la propriété intellectuelle développé
 Le financement de France Brevets est assuré en partenariat avec la CDC, qui intervient, pour son propre compte à hauteur de 50 M€.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 45 -->
 
 ###### 1.7.3. Mesures des indicateurs et atteinte des objectifs
 
@@ -1379,7 +1337,6 @@ Le conseil d’administration est informé régulièrement de la mise en œuvre 
 Accords-cadres : Les accords-cadres sont des contrats s’analysant comme des déclarations d’intention de collaboration entre des organismes publics de recherche et France Brevets afin de développer des programmes de licensing. Opportunités : Une opportunité représente une entreprise, un organisme de recherche ou une personne physique dont le portefeuille de brevets a fait l’objet d’une analyse afin d’en mesurer le potentiel. Une opportunité est comptabilisée dès lors qu’elle a fait l’objet d’une inscription dans le logiciel de suivi client de France brevets. Patent Factory : une Patent Factory est un programme basé sur l’accompagnement à long terme d’une entreprise ou d’un organisme de recherche pour le développement de portefeuilles de brevets prometteurs. Cette action doit déboucher dans un horizon de 7 à 10 ans sur l’émergence des premiers revenus associés. Programmes commercialisés : un programme est dit commercialisé dès lors que France Brevets : détient les droits sur les brevets concernés soit en pleine propriété soit via un contrat de licence exclusive ; réalise des actions en vue de les monétiser. Ces actions sont mesurées par l’effort budgétaire alloué. Les programmes commercialisés au 30 juin 2018 sont au nombre de sept.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 <!-- tableau id=p046-t137 pages=46 -->
 - **Titre** : Indicateurs de résultats
@@ -1416,7 +1373,6 @@ Des évaluations, il ressort qu’un IRT est d’autant plus performant que les 
 Ensemble, les 8 IRT constituent une force de frappe de 961 partenaires : 760 industriels leaders dans leurs filières (grands groupes, ETI et PME) et 201 académiques de premier plan. Ils disposent d’un budget de 2,5 milliards d’euros pour la recherche et l’innovation d’ici 2020 et mobilisent près de 1 700 collaborateurs (personnel propre de l’IRT et personnel mis à disposition par les partenaires).
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 47 -->
 
 268 projets ont déjà été lancés au sein des IRT, ce qui constitue une remarquable performance dans des délais aussi brefs. Surtout, les IRT démontrent au quotidien qu’ils sont en mesure de concevoir et d’entreprendre de nouveaux projets collaboratifs en six mois environ. C’est mieux que tout autre dispositif de recherche partenarial bénéficiant d’un soutien public national ou européen. Cette réactivité est plébiscitée par les membres industriels. De surcroît, les industriels saluent la capacité des IRT à réaliser les programmes de R&D dans les temps.
 
@@ -1453,7 +1409,6 @@ Par ailleurs lors de son déplacement à Metz le 21 juin 2018, le Premier minist
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 #### Co-financements
 
@@ -1483,7 +1438,6 @@ Données financières des IRT (fin 2016)
 Estimation selon dossier de candidature déposé en 2010, non actualisée lors de la contractuialisation, donnée à titre indicatif.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 49 -->
 
 <!-- tableau id=p049-t144 pages=49 -->
 - **Titre** : Données financières des IRT (fin 2016) Détail des cofinancements (hors fonds propres et apports en nature)
@@ -1527,7 +1481,6 @@ INDICATEURS DES IRT (fin 2017)
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 <!-- tableau id=p050-t144 pages=50 -->
 - **Titre** : INDICATEURS DES IRT (fin 2016) Activité - Recherche-développement-innovation
@@ -1573,7 +1526,6 @@ INDICATEURS DES IRT (fin 2016)
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 51 -->
 
 INDICATEURS DES IRT (fin 2016)
 
@@ -1621,7 +1573,6 @@ INDICATEURS DES IRT (fin 2016)
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 INDICATEURS DES IRT (fin 2016)
 
@@ -1671,7 +1622,6 @@ INDICATEURS DES IRT (fin 2016)
 Le Premier ministre a décidé de prolonger de façon conditionnée les dotations non consommables des IRT au-delà de 2020. En effet, suite aux évaluations de seconde tranche des 8 IRT en 2019 et en fonction des résultats, le Premier ministre, sur avis du Commissariat général à l'investissement, décidera, avant le 31 décembre 2019, de la réallocation éventuelle de la dotation non consommable initiale (1 500 M€) entre les IRT et de leur prorogation, à hauteur de 80 % maximum de la dotation non consommable attribuée à chaque IRT au 31 décembre 2019, pour couvrir la période du 30 juin 2020 au 30 juin 2025. Cette décision permettra d’accompagner la transition du modèle économique actuel vers le modèle des trois tiers décrit ci-dessous. Le Premier ministre a également annoncé lors de sa visite à Metz de l’IRT M2P la pérennisation du soutien public des IRT de façon récurrente au-delà de 2025.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 53 -->
 
 #### 1.9. « Instituts Carnot »
 
@@ -1712,7 +1662,6 @@ Projet AVENEPME :
 o Détailler à travers un document la suite envisagée pour le projet, o Lancer une étude de mesure de l’impact socio-économique du projet AVENEPME sur la filière des PME de l’industrie énergie et matériaux ;
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 Projet CAPMEUP :
 
@@ -1748,7 +1697,6 @@ Par ailleurs en juillet 2014, le Premier ministre a décidé de financer les tro
 La labellisation « Institut Carnot » des laboratoires de recherche par le ministère chargé de l’enseignement supérieur et de la recherche est arrivé à échéance en 2015. Une nouvelle vague d’Instituts Carnot, a été labellisé et neuf instituts bénéficiant de la phase préparatoire appelée « Tremplin Carnot » ont également été sélectionnés et ont été financés pour un total de 15 M€ en 2016 par une action spécifique du PIA. La contractualisation a été réalisée. Un point d’étape à mi-parcours sera mis en place avec le comité Carnot dans l’année 2018. Cette action spécifique « Tremplin Carnot » est destinée aux entités de recherche (organismes, laboratoires, unités de recherche, instituts, etc.) désireuses d’accroître leurs compétences dans la construction de la relation contractuelle avec les entreprises mais n’étant pas encore aguerries dans ce domaine, afin de permettre à ces entités de satisfaire progressivement, lors d’une phase préparatoire de trois ans, les exigences du label « Carnot ».
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 55 -->
 
 <!-- tableau id=p055-t114 pages=55 -->
 | Acronyme | Aide accordée |
@@ -1841,10 +1789,8 @@ Les indicateurs de suivi contenus dans les documents contractuels sont présent�
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 57 -->
 
 Le tableau ci-dessous détaille les indicateurs de résultat disponibles pour l’action « International »
 
@@ -1905,7 +1851,6 @@ Le tableau ci-dessous détaille les indicateurs de résultat disponibles pour l�
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 * RTO : Research and Technology Organization
 
@@ -1934,7 +1879,6 @@ Le tableau ci-dessous détaille les indicateurs de résultat disponibles pour l�
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 59 -->
 
 <!-- tableau id=p059-t115 pages=59 -->
 |  | Indicateurs |  | Valeur mesurée |  | Cible |
@@ -1977,7 +1921,6 @@ Le tableau ci-dessous détaille les indicateurs d’impact disponibles pour l’
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 Le tableau ci-dessous détaille les indicateurs d’impact disponibles pour l’action International (1 projet).
 
@@ -2016,7 +1959,6 @@ L’objectif de cette action est de financer des pôles d’excellence en matiè
 L’opérateur de cette action est l’ANR.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 61 -->
 
 ###### 1.10.1. État d'avancement de l’action
 
@@ -2032,7 +1974,6 @@ Depuis 2012, l’ensemble des fonds dédiés à l’action IHU dans le cadre du 
 Dans le cadre du PIA 2, l’action IHU a été complétée par le volet « Recherche hospitalo-universitaire en santé » (RHU) qui vise à soutenir des projets de recherche translationnelle ou de recherche clinique de grande ampleur (15 à 30 M€ de coût complet) avec un fort potentiel de transfert rapide vers l’industrie ou vers la société. Les projets RHU doivent induire des bénéfices pour la prise en charge des malades en améliorant la compréhension des maladies, en apportant des traitements plus efficaces et mieux tolérés, ou en améliorant la performance des systèmes de soins.Portés obligatoirement par des équipes hospitalo-universitaires, ces projets doivent également inclure un partenaire industriel (TPE, PME ou grand groupe) au sein du consortium.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 Une enveloppe de 200 M€ a été affectée à cette action. 3 vagues d’appels à projets entre 2015 et 2017 ont permis de sélectionner 24 lauréats pour 185,5 M€. Au total, 138 dossiers ont été déposés, émanant de l’ensemble des sites hospitalo-universitaires. L’exigence collaborative a contribué à renforcer les liens au sein de l’écosystème hospitalo-universitaire (établissements santé, organismes de recherche et universités) non seulement sur un site, mais également sur l’ensemble du territoire, de nombreux projets regroupant des expertises de régions différentes. Cet appel à projets avait également pour ambition de renforcer les collaborations public-privé. Avec en moyenne 6 partenaires publics et 3 entreprises, dont 2 TPE ou PME par dossier, cet objectif est pleinement atteint, y compris sur la mobilisation des investissements privés. Ainsi, ce sont 68 entreprises qui participent aux projets lauréats représentant un investissement privé de 137 M€. Outre la vingtaine de groupes internationaux lauréats, RHU soutient 46 start-ups et PME qui bénéficient de 75% des subventions accordées aux partenaires privés, soit 25 M€.
 
@@ -2069,7 +2010,6 @@ L’utilisation des versements cumulés en 2014 par les IHU, les PHUB et les PHU
 Pour chaque IHU, 20 à 30 indicateurs ont été définis. Les catégories d’indicateurs présentées ci-dessous ne présentent pas un caractère exhaustif mais permettent de rendre compte de la méthode de suivi des projets par l’ANR. Les indicateurs de suivi agrègent l’ensemble des remontées.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 63 -->
 
 - Indicateurs de recherche
 
@@ -2113,7 +2053,6 @@ Les indicateurs de valorisation recensent par exemple le nombre de brevets dépo
 [^9]: 9 WOS : World of Science. Il s’agit d’un service d’information universitaire en ligne produit par le groupe Thomson Reuters. Il donne accès à sept bases de données bibliographiques à partir desquelles le CHRU de Lille établit des analyses bibliométriques pour les 6 IHU.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 - Indicateurs de gestion
 
@@ -2163,7 +2102,6 @@ Les 2 projets PHUC ont débuté en 2013 et sont donc encore dans leur phase de d
 [^10]: 10 CIFRE : Conventions industrielles de formation par la recherche
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 65 -->
 
 #### 1.11. « Recherche hospitalo-universitaire » (RHU)
 
@@ -2190,7 +2128,6 @@ Les conventions de préfinancement des 4 premiers lauréats ont été signées e
 Une enveloppe de 100 M€ de fonds propres, au sein de l’action RHU, est destinée à prendre des participations dans des entreprises du domaine de la santé liées à des projets financés par le PIA. Cette enveloppe a été portée à 340 M€ en décembre 2015. Les interventions de ce fonds permettront d’investir dans des sociétés cherchant des fonds pour accélérer leur développement.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 Elles visent :
 
@@ -2230,7 +2167,6 @@ L’action « Développement scientifique et technologique du plateau de Saclay 
 L’opérateur de cette action est l’ANR.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 67 -->
 
 ###### 1.13.1. État d'avancement de l’action
 
@@ -2277,7 +2213,6 @@ Une attention forte sera portée au renforcement de la cohérence des différent
 Enfin, ces différents projets restent notamment suspendus à la cession des terrains concernés, aux conditions financières et calendaires requises, ainsi qu’à la bonne réalisation des travaux d’aménagement et de desserte du futur Campus.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 #### 1.14. « Santé et biotechnologie »
 
@@ -2313,7 +2248,6 @@ Du point de vue de la sélection, concernant les cohortes, une seule vague d’a
 Du point de vue de l’avancement des projets, la validation des étapes permettant de continuer, ou le cas échéant, d’arrêter le financement des projets, a eu lieu dans les délais prévus. L’ANR a procédé à cette évaluation après consultation d’experts extérieurs et sur la base d’un mini-rapport d’étape. Quatre projets ont passé avec succès leur étape de go/no go. En revanche, un projet de la sous-action « nanobiotechnologies » a été arrêté, sur avis d’experts extérieurs, en raison d’un jalon technique non atteint.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 69 -->
 
 Par ailleurs, le déroulement des travaux menés peut amener à l’évolution du contenu des work packages, voire des partenariats (inclusion ou exclusion de nouveaux partenaires, modification ou abandon de certaines tâches). Dans tous les cas, ces modifications font l’objet d’une analyse par l’ANR et le SGPI afin de déterminer de quelle manière ces changements affectent la réalisation du projet et s’ils remettent en cause les ambitions du projet tel qu’il a été sélectionné. L’objectif est de s’assurer que ces modifications ont un effet neutre voire positif sur le projet et d’en informer rapidement le porteur afin qu’il puisse, le cas échéant, procéder aux modifications. La réactivité est essentielle afin de ne pas pénaliser les travaux scientifiques.
 
@@ -2346,7 +2280,6 @@ Concernant les cohortes, la plupart d’entre elles font l’objet de redevances
 Lorsque le PIA permettra le développement de démonstrateurs industriels, un intéressement de l’État sera demandé sur les succès commerciaux issus du projet aux industriels bénéficiaires.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 ###### 1.14.3. Mesure des indicateurs et atteinte des objectifs
 
@@ -2371,7 +2304,6 @@ L’ANR est l’opérateur de cette action.
 A l’occasion du PIA2, la démarche « botom up » initiée dans le PIA 1 a été complétée par une démarche « top down », visant à identifier les besoins en équipements les plus nécessaires et les plus structurants pour la communauté scientifique nationale, et permettant de soutenir des « équipements structurants ». Les acteurs nationaux de la recherche ont fait part de la forte nécessité pour notre pays de porter un effort particulier d’investissement public en faveur du développement des moyens de stockage pour la gestion des données scientifiques, notamment issues de la simulation numérique. Ce besoin est également particulièrement important pour le positionnement des équipes françaises en matière de simulation climatique. GENCI a ainsi déposé un dossier intitulé « plan d’évolution des moyens de stockage des centres de calcul nationaux » auprès de l’ANR, fin 2016, dossier qui a fait l’objet d’une expertise internationale.En 2017, l’attribution de 30 M€ sur la thématique du stockage de données, dans le cadre d’un plan national de stockage élaboré par GENCI, grand équipement national de calcul intensif, dont les statuts ont été à cette fin modifiés, a ainsi été décidée dans le cadre du volet « Equipements structurants » de cette action du PIA2, dédiée aux équipements d’envergure, fortement mutualisés, et favorisant les dynamiques d’innovation et de transformation explicites.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 71 -->
 
 ###### 1.15.2. Aspects financiers
 
@@ -2410,7 +2342,6 @@ a) Degré de réalisation et d’utilisation
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 <!-- tableau id=p072-t143 pages=72 -->
 - **Titre** : A fin 2015, le taux de réalisation des équipements est largement supérieur à 50 % avec 80 EQUIPEX pour lesquels les équipements sont réalisés à plus de 50 %, et 28 à 100 %.
@@ -2448,7 +2379,6 @@ Une analyse à mi-parcours des Equipex a été conduire par le jury de l’actio
 - Elle irrigue tous les domaines de la recherche – même si les besoins d’équipements varient selon les champs disciplinaires : 36,6 % des EQUIPEX concernent les Sciences de la matière et de l’ingénierie, 26,9 % les Sciences biomédicales, 11,8 %, les Mathématiques et l’informatique, 11,8 % également les SHS, 10,7 % les Sciences de la terre et de l’Univers, 2,2 % l’Agriculture et la bio-économie.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 73 -->
 
 #### 1.16. « Espace »
 
@@ -2486,7 +2416,6 @@ Dans le domaine des satellites :
 #### CO-FINANCEMENTS (EN M€, AU 30 JUIN 2018)
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 #### Retours sur investissement
 
@@ -2509,7 +2438,6 @@ Cette triple mutation nécessite des réactions rapides, qui sont soutenues dans
 Par ailleurs, l’action PIAVE du PIA2 a été mobilisée pour lancer des appels à projets destinés à faire face aux évolutions rapides du secteur : les projets des équipementiers de la filière spatiale désireux d’adapter leurs produits aux exigences des constellations géantes ont ainsi pu être accompagnés. De même, l’opération Booster a permis d’accompagner les entreprises, notamment start-up, désireuses de développer des applications valorisant les données issues du secteur spatial.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 75 -->
 
 #### 1.17. « Instituts pour la transition énergétique » (ITE)
 
@@ -2532,7 +2460,6 @@ L’année 2017 a essentiellement été consacrée à l’évaluation triennale 
 [^11]: 11 Les ITE étaient initialement désignés par l’acronyme IEED, soit « Instituts d’excellence en énergies décarbonées ».
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 En 2015, 43 M€ ont été transférés de l’ANR à la CDC pour une prise de participation sous forme de capitaux propres et comptes courants d’associés au sein de Supergrid12.
 
@@ -2553,7 +2480,6 @@ Les tableaux ci-dessous font état des données disponibles au 31 décembre 2016
 [^12]: 12 Convention du 20 juillet 2015
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 77 -->
 
 <!-- tableau id=p077-t137 pages=77 -->
 - **Titre** : INDICATEURS DE SUIVI DE L’ACTION (2016)
@@ -2594,7 +2520,6 @@ Les deux actions « Aéronautique » du PIA bénéficient d’une enveloppe tota
 La Direction générale de l’aviation civile (DGAC) et la Direction générale de l’armement (DGA) apportent leur support et leurs expertises à l’opérateur.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 ###### 1.18.1.État d'avancement de l’action
 
@@ -2633,7 +2558,6 @@ Les projets se déroulent conformément à ce qui avait été envisagé, à l’
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 79 -->
 
 ###### 1.18.3.Mesure des indicateurs et atteinte des objectifs
 
@@ -2668,7 +2592,6 @@ Le programme bénéficie d’un financement du PIA 1 depuis 2010 et jusqu’en 2
 #### CO-FINANCEMENTS AU 30 JUIN 2018 (EN M€)
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 Le cofinancement par les industriels, tant exploitants qu'équipementiers, du projet ASTRID est un enjeu majeur pour que l'outil développé corresponde effectivement à une demande du marché. Ce cofinancement permet par ailleurs un co-développement dès l'amont des réacteurs de 4e génération et accroît donc les chances, pour les industriels impliqués, d'être à même de tirer parti de l'avantage technologique qu'offrira le démonstrateur ASTRID.
 
@@ -2709,7 +2632,6 @@ Ce projet est financé par un consortium international composé du CEA, d’EDF,
 A moyen terme, dans un paysage européen de réacteurs de recherche vieillissants, le RJH se trouvera en position de fédérer autour de lui une part importante de la R&D nucléaire en Europe et de ses développements futurs. L’opérateur de cette action est le CEA.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 81 -->
 
 ###### 1.20.1.État d'avancement de l’action
 
@@ -2738,7 +2660,6 @@ Le projet RJH a bénéficié d’un financement du PIA 1 de 2010 à 2018.
 Un financement complémentaire du PIA 3 d’un montant de 300 M€ sera octroyé à partir de 2019. Le financement par le PIA du RJH s'inscrit dans le cadre d'une opération conclue avec des partenaires internationaux. Son financement complémentaire par le PIA permet de disposer de capacités accrues de production de radionucléides à usage médical et d'une activité dédiée à cette production. A long terme, les cofinancements déjà acquis pourront être complétés, sur cette production, par des acteurs privés du domaine médical à l'issue de l'affermissement du modèle économique correspondant. Cependant, à court terme, l’enjeu principal demeure le bouclage du plan de financement.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 #### CO-FINANCEMENTS AU 30 JUIN 2018 (EN M€)
 
@@ -2774,7 +2695,6 @@ La quasi-totalité de la réalisation est contractualisée (≥ 97 %). Les trava
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 83 -->
 
 ###### 1.20.4.Perspectives
 
@@ -2805,7 +2725,6 @@ Parmi les 29 projets retenus dans le cadre de l’appel à projets ANDRA, une qu
 L’appel à projets a également permis de soutenir des projets de recherche fondamentale, portés par des organismes de recherche. Le projet CADET propose ainsi de développer un procédé pour dégrader les composés organiques contenus dans les liquides de nettoyage/rinçage des surfaces contaminées par la radioactivité (nettoyage de cuve, de tuyauteries…). Ce procédé utilise pour cela de manière innovante le phénomène de « cavitation » : des « bulles de cavitation » sont formées au sein de fluide à traiter via une variation de pression, créant localement des conditions extrêmes de pression, de température et de turbulences. Celles-ci vont accélérer les réactions chimiques dans leur entourage, et permettre ainsi de dégrader de manière très rapide et efficace les composés organiques. Outre l’application au secteur nucléaire, ce procédé pourrait être mis en œuvre pour le traitement d’effluents industriels contenant des composés organiques réfractaires aux techniques de gestion existantes (pesticides, composés organiques halogénés, molécules pharmaceutiques ou cosmétiques…).
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 ###### 1.21.2. Aspects financiers
 
@@ -2844,7 +2763,6 @@ Les indicateurs renseignés s’appliquent aux projet contractualisé, le projet
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 85 -->
 
 ###### 1.21.4. Perspectives
 
@@ -2877,7 +2795,6 @@ L’opérateur de cette action est l’agence nationale de la recherche (ANR).
 #### CO-FINANCEMENTS AU 30 JUIN 2018 (EN M€)
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 ###### 1.22.3.Mesure des indicateurs et atteinte des objectifs
 
@@ -2909,7 +2826,6 @@ L’opérateur de cette action est l’agence nationale de la recherche (ANR).
 -d’un point de vue de communication, car de nombreux projets sont à la croisée d’enjeux sociaux et techniques. En particulier, pouvoir montrer en 2017 quelles ont été les avancées concrètes de nombreux projets en permettant de présenter des solutions concrètes pour améliorer la sûreté de fonctionnement des centrales, pour assurer la gestion des accidents et remédier aux conséquences de ces accidents.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 87 -->
 
 -sur chacun des projets, profiter des points réguliers pour s’assurer qu’il est bien recherché une valorisation des actifs créés.
 
@@ -2938,7 +2854,6 @@ Compte tenu de ces résultats, la convention État-CEA a été amendée, afin d�
 Sur la période 2013-2017, le montant des cofinancements s’élève à 177 M€, dont 134 M€ de financement propre d’Atos (53 % du budget global), 38 M€ de contribution du CEA issue d’une subvention fléchée versée par les ministères de tutelle en particulier par le ministère des armées, et 5 M€ de participation de la Commission européenne. Suite à la décision de prolonger le programme pour 3 ans, la contribution d’Atos au financement du programme sera accrue pour atteindre 67 % sur la période 2018-2020. Le programme bénéficiera par ailleurs d’un financement complémentaire de 22 M€ au sein du PIA 3 sur les années 2019 et 2020. La subvention versée par l’État (dont PIA 3) et la participation de la Commission européenne s’établiront respectivement à 26 % et 7 %.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 <!-- tableau id=p088-t137 pages=88 -->
 - **Titre** : 1.23.2.Mesure des indicateurs et atteinte des objectifs
@@ -2953,7 +2868,6 @@ Sur la période 2013-2017, le montant des cofinancements s’élève à 177 M€
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 89 -->
 
 ## 2. Mission « Enseignement scolaire »
 
@@ -2984,7 +2898,6 @@ L’action « Internats d’excellence » est aujourd’hui dans une phase de d�
 [^13]: 13 Les programmes mentionnés dans ce tableau n’existent plus. Le PIA est en effet géré par des opérateurs, en dehors du budget général. Les programmes indiqués sont ceux qui ont permis de réaliser les versements initiaux aux opératuers lors du lancement des PIA 1 et 2, respectivement en 2010 et en 2014. 14 Avenant n°3 de la convention État-ANRU
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 Concernant l’action PIA 2 « Internats de la réussite », l’appel à projets national, lancé le 11 mars 2015 afin de soutenir les initiatives les plus exemplaires en matière de projet architectural et d’aménagement spatial au service d’un projet éducatif et pédagogique intégré, s’est clôt le 10 septembre 2016. 9 projets ont été déposés au titre de cet appel à projets, tous les projets ont fait l’objet d’une contractualisation en 2016 et au début de l’année 2017. Cela représente 650 places supplémentaires qui ont été contractualisées.
 
@@ -3021,7 +2934,6 @@ Des indicateurs de suivi et les cibles à atteindre sont fixés dans la conventi
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 91 -->
 
 <!-- tableau id=p091-t114 pages=91 -->
 | Indicateurs de résultat | Valeur mesurée | Valeur cible |
@@ -3066,7 +2978,6 @@ Ce processus qualitatif permet de porter un regard critique régulier sur les pr
 12 projets sont aujourd’hui achevés et soldés et permettent d’appréhender les premiers impacts de l’action.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 ###### 2.2.2. Aspects financiers
 
@@ -3115,7 +3026,6 @@ Ce processus qualitatif permet de porter un regard critique régulier sur les pr
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 93 -->
 
 L’évaluation de l’action est déployée à deux échelles :
 
@@ -3128,7 +3038,6 @@ L’évaluation de l’action est déployée à deux échelles :
 - Un manque de direction donné à l’appel à projet L’un des revers de cette diversité et le sentiment qu’elle donne d’une trop forte hétérogénéité des projets, liée à un manque de direction donné de l’appel à projet. Les objectifs assez larges de l’appel à projet n’orientaient pas réellement l’action des porteurs, que cela soit en matière de structuration que d’innovation ou de rapport au public. Chaque porteur a proposé son modèle de structuration, sa démarche d’innovation. Le comité de pilotage et de suivi n’a pas réellement donné de direction aux porteurs sur ces aspects ; il n’a pas cherché à se positionner comme chef d’orchestre pour construire de cohérence entre ces projets très divers. La problématique du modèle de structuration illustre bien ce point. L’action CSTI a soutenu simultanément deux approches très différentes de la structuration des acteurs, entre d’un côté un modèle de structuration verticale avec ESTIM, et de l’autre des modèles de mise en réseau horizontaux avec InMédiats ou C’est dans l’Aire. Les directions que les porteurs ont proposées en matière d’innovation sont aussi très hétérogènes. On trouve ainsi des projets proposant une innovation « incrémentale », passant par un renouvellement de leurs supports, l’invention de nouvelles manipulations, de nouvelles activités proposées en atelier. D’autres porteurs ont recherché une forme d’innovation plus radicale, que cela soit avec la création de FabLabs ouverts au grand public, l’expérimentation de nouvelles méthodologies d’enseignement des sciences à l’école, ou par l’exploration de nouvelles passerelles thématiques (science et danse, science et sport…). Le CPS n’avait pas de « doctrine » concernant la direction que devait prendre l’innovation et a donc laissé chaque porteur explorer sa voie. Ceci constitue une opportunité potentiellement favorable pour faire émerger des projets effectivement nouveaux, selon une logique expérimentale. Cependant, la cohérence de cette logique d’expérimentation avec les montants engagés et le suivi nécessaires qu’ils engendrent peut poser question. En effet, la liberté laissée aux porteurs de faire émerger des projets potentiellement très novateur nécessite de leur permettre également un droit à l’erreur, ce qui n’est pas toujours compatible avec les montants engagés.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 - Un financement bienvenu pour le secteur, mais la pertinence d’un nouvel appel à projet questionnée L’injection d’un financement considérable dans un secteur qui reste souvent mal identifié par les pouvoirs publics, a été bien évidemment été accueillie positivement par les acteurs de ce secteur. Les structures de CSTI ne sont pas véritablement assimilées comme acteurs de la culture, ni la recherche. Leur accès aux financements en est ainsi souvent rendu complexe. Pour les lauréats, le soutien du PIA leur a donné un confort financier qu’ils ont rarement l’occasion de connaitre (même si les exigences en matière de suivi ont pu poser des difficultés à certains porteurs). Ce confort financier leur a permis « d’investir » dans la mise en réseau, dans la création de supports et d’outils, dans l’exploration de nouvelles approches. A cet égard, la création de FabLabs ouverts au grand public – qui demandait un investissement initial conséquent - est un des apports importants de l’action CSTI. On peut se demander si le lancement d’un nouvel appel à projets en direction de la CSTI est utile à court ou moyen terme. Il reste certain que les porteurs auront encore des besoins de financement dans l’après-PIA, et la pérennité des actions financées n’est pas assurée. Toutefois, il n’est pas certain que la procédure de l’appel à projets soit la plus adaptée, ni que les porteurs aient besoin d’un soutien de cette ampleur. Les lauréats semblent avoir plutôt besoin à ce stade de financements plus « routiniers », qui pourraient éventuellement être de montant moindre, afin de stabiliser leur activité. Cependant, l’absence de relais évident susceptible de fournir des financements de ce type constitue une difficulté majeure à ce stade Les porteurs sont ainsi souvent amenés à aller d’appels à projets en appels à projets pour tenter de pérenniser leurs activités. En cela, ils s’éloignent quelque peu de la logique d’un appel à projets, qui est sensé financer un investissement exceptionnel, ou un effort particulier d’innovation, et non de soutenir l’activité quotidienne des structures. Toutefois, en l’absence d’alternative, il est assez logique que les porteurs adoptent ce type de stratégies.
 
@@ -3145,7 +3054,6 @@ La Caisse des dépôts et consignations est opérateur de cette action.
 Compte tenu des appels à projets lancés de 2015 à 2017, 52 % des collèges publics (43 % de l’ensemble des collèges) disposent d’équipements numériques individuels et collectifs pour les élèves depuis la rentrée 2017, ainsi que 3 770 écoles. Une cinquantaine de « collèges laboratoires » a également été sélectionnée pour conduire des expérimentations plus complexes qui reposent le plus souvent sur la logique « bring your own device ». Une banque de ressources nationale (BRNE) a par ailleurs été constituée afin de mettre gratuitement à disposition des ressources numériques pédagogiques couvrant les programmes des cyles 3 et 4 (du CM1 à la classe de 3e). Cette banque de ressources apporte des contenus multiples et variés, ainsi que des services numériques en complément des manuels scolaires. À mi-2018, la BRNE comptait 28 000 contenus pédagogiques sur les principaux champs disciplinaires et 160 000 enseignants inscrits, soit 65 % de la population cible (245 000 enseignants). Trois nouvelles banques de ressources sont en cours de sélection : Langues et Cultures Antiques (collège et lycée), Français Langue Etrangère/Français Langue Seconde (école, collège et lycée) et Langue Vivante Etrangère (italien et autres langues à plus faible diffusion).
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 95 -->
 
 Dans le cadre de ce volet de l’action s’inscrivent aussi :
 
@@ -3168,7 +3076,6 @@ Le Gestionnaire d’Accès aux Ressources (GAR) est en phase de déploiement, av
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 #### Co-financements
 
@@ -3195,7 +3102,6 @@ Les projets e-FRAN sont cofinancés par les porteurs et leurs partenaires public
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 97 -->
 
 <!-- tableau id=p097-t114 pages=97 -->
 | Indicateurs – volet e-FRAN | Valeur mesurée |
@@ -3220,7 +3126,6 @@ Les projets e-FRAN sont cofinancés par les porteurs et leurs partenaires public
 Les travaux d’évaluation conduits par la direction de l’évaluation, de la prospective et de la performance du ministère de l’éducation nationale permettront d’alimenter le débat public. Les projets e-FRAN entreront en 2017-2018 dans la phase de démarrage opérationnel des projets, et se consacreront en particulier au déploiement en classe des expérimentations et aux développements technologiques. A compter de l’année scolaire 2017-2018, l’expérimentation ProFan, centrée sur l’enseignement professionnel, connaît aussi ses débuts de mise en œuvre dans 200 lycées professionnels environ, de 5 régions académiques.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 ## 3. Mission « Travail et emploi »
 
@@ -3249,7 +3154,6 @@ Au 30 juin 2018, plus de 39 projets ont été livrés et 34 sont en cours de fin
 [^15]: 15 Les programmes mentionnés dans ce tableau n’existent plus. Le PIA est en effet géré par des opérateurs, en dehors du budget général. Les programmes indiqués sont ceux qui ont permis de réaliser les versements initiaux aux opératuers lors du lancement des PIA 1 et 2, respectivement en 2010 et en 2014.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 99 -->
 
 ###### 3.1.2. Aspects financiers
 
@@ -3278,7 +3182,6 @@ Le programme formation en alternance prévoit que les interventions s’effectue
 Chaque convention passée avec un bénéficiaire inclut des indicateurs de réalisation et d'utilisation adaptés au projet, et discutés entre lui et la CDC. Elle précise les formations et les flux visés, ainsi que les actions en direction de populations particulières. Au-delà de cette évaluation, le comité a engagé une réflexion sur la mesure de l'impact territorial, social et économique, du développement de ces formations tant en matière d'insertion professionnelle que de croissance de l'emploi.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 <!-- tableau id=p100-t137 pages=100 -->
 - **Titre** : INDICATEURS DE SUIVI DE L’ACTION
@@ -3316,7 +3219,6 @@ Après une année 2016 comptant 12 engagements pour 40 M€, le Comité d’enga
 Au total, sur les 33 projets sélectionnés pour l’action PFPE, la grande majorité concerne la filière industrielle (19) et numérique (10). Viennent ensuite l’artisanat (restauration, filière du cuir) et le bâtiment avec un projet chacun. Un seul projet est multisecteurs. 42 % des projets ont une dimension nationale. Dans les projets à dimension territoriale (58 %), les régions les plus représentées sont l’Ile-de-France et Auvergne-Rhône-Alpes (5 projets chacune), suivies de la Bretagne (3), des Pays de la Loire (3) et de la Bourgogne-Franche-Comté (2). Dans le prolongement, 53 % des crédits ont été octroyés à la filière industrielle et 45 % au numérique.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 101 -->
 
 ###### 3.2.2. Aspects financiers
 
@@ -3349,7 +3251,6 @@ Au total, sur les 33 projets sélectionnés pour l’action PFPE, la grande majo
 Les travaux d’évaluation devraient être lancés d’ici la fin de l’année 2018 à la suite de la contractualisation des derniers engagements décidés en 2017. Compte tenu de la complémentarité des actions « Formation en alternance » et « Partenariats pour la formation professionnelle et l’emploi », certains critères de résultats et d’impact pourront être communs. Les versements aux bénéficiaires devraient poursuivre leur progression conformément aux calendriers opérationnels des projets.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 ## 4. Mission « Sport, jeunesse et vie associative »
 
@@ -3386,7 +3287,6 @@ L’appel à projets soutient le développement d’initiatives exemplaires ayan
 [^16]: 16 Les programmes mentionnés dans ce tableau n’existent plus. Le PIA est en effet géré par des opérateurs, en dehors du budget général. Les programmes indiqués sont ceux qui ont permis de réaliser les versements initiaux aux opératuers lors du lancement des PIA 1 et 2, respectivement en 2010 et en 2014.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 103 -->
 
 #### Co-financements
 
@@ -3414,7 +3314,6 @@ Il s’agira également de renforcer le réseau des lauréats de l’appel à pr
 Enfin, le lancement effectif de l’évaluation de l’action « Projets innovants en faveur de la jeunesse » constitue le dernier enjeu majeur pour la fin 2018. Un prestataire vient d’être sélectionné.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 ## 5. Mission « Cohésion des territoires »
 
@@ -3454,7 +3353,6 @@ Depuis le début du programme « Habiter Mieux », plus de 230 000 financements 
 [^17]: 17 Les programmes mentionnés dans ce tableau n’existent plus. Le PIA est en effet géré par des opérateurs, en dehors du budget général. Les programmes indiqués sont ceux qui ont permis de réaliser les versements initiaux aux opératuers lors du lancement des PIA 1 et 2, respectivement en 2010 et en 2014.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 105 -->
 
 #### Co-financements
 
@@ -3483,7 +3381,6 @@ Ces résultats sont fondés sur les diagnostics énergétiques effectués obliga
 L’efficacité de l’action en termes d’accompagnement des publics, de mise en œuvre et d’impact environnemental et économique a pu être démontrée par les évaluations menées. La convention État-ANAH, qui prenait fin au 31 décembre 2017, a été prolongée par un avenant jusqu’à fin 2018 afin que le FART accompagne la montée en charge du programme « Habiter Mieux ». Celui-ci vient ainsi compléter pour 2018 le financement additionnel au titre de la rénovation thermique des logements, pris en charge sur le budget de l’ANAH et dans le cadre du Grand Plan d’investissement. Un objectif de 75 000 logements par an est en effet retenu avec la mise en œuvre de mesures de renforcement des campagnes de communication et de partenariats avec acteurs en région (la poste, Procivis) permettant d’accompagner le déploiement de l’offre et la mise en place d’une plateforme permettant la dématerialisation des procédures.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 ## 6. Mission « Écologie, développement et mobilité durables »
 
@@ -3528,7 +3425,6 @@ En ce qui concerne les démonstrateurs dans le domaine de la transition énergé
 [^18]: 18 Les programmes mentionnés dans ce tableau n’existent plus. Le PIA est en effet géré par des opérateurs, en dehors du budget général. Les programmes indiqués sont ceux qui ont permis de réaliser les versements initiaux aux opératuers lors du lancement des PIA 1 et 2, respectivement en 2010 et en 2014.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 107 -->
 
 ###### 6.1.1. État d'avancement de l’action
 
@@ -3543,7 +3439,6 @@ Par ailleurs, les travaux relatifs à la mise en œuvre de deux évaluations ex 
 [^19]: 19 https://www.ipp.eu/wp-content/uploads/2017/10/eval-aides-investiss-avenir-rapport-IPP-sept2017.pdf
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 #### Financements engagés
 
@@ -3607,7 +3502,6 @@ Par ailleurs, les travaux relatifs à la mise en œuvre de deux évaluations ex 
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 109 -->
 
 <!-- tableau id=p109-t136 pages=109 -->
 - **Titre** : Smart grids
@@ -3629,7 +3523,6 @@ Par ailleurs, les travaux relatifs à la mise en œuvre de deux évaluations ex 
 #### Economie circulaire
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 #### Smart grids
 
@@ -3650,7 +3543,6 @@ Dans le cas des prises de participation, l’intervention se réalise dans le ca
 -de dividendes pendant la durée de détention des parts, - de cession de ses parts à terme.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 111 -->
 
 #### RETOUR PREVISIONNEL AU 30 JUIN 2018 (M€)
 
@@ -3703,7 +3595,6 @@ Ces indicateurs ont été définis par l’ADEME avec le concours du SGPI.
 (IA_215) : Effet de levier = coût total des projets contractualisés / financement public des projets contractualisés. Financement public = Aides accordées par l’ADEME + fonds versés par Bpifrance dans le cadre du fonds écotechnologies + fonds apportés par des bénéficiaires ou des partenaires des projets appartenant au secteur public + autres aides de l’Europe et des collectivités territoriales touchées par des partenaires ou des bénéficiaires appartenant au secteur public ou au secteur privé. (IA_218) : Niveau de risque global des actifs suivant le barème ADEME validé par la DGFIP. L’évaluation est effectuée annuellement au 31/12/N (la dépréciation ou la provision est évaluée et inscrite dans les comptes de l’État par la DGFIP).Les barèmes utilisés sont présentés dans le rapport annexé au PLF pour 2017.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 <!-- tableau id=p112-t137 pages=112 -->
 - **Titre** : Par ailleurs, des indicateurs de performance de l’opérateur ont été définis.
@@ -3755,7 +3646,6 @@ L’action a fait l’objet en 2017 de 8 bilans thématiques qui ont été prés
 A l’aune de ces recommandations, l’ADEME a publié en février 2018, 8 appels à projets dans le cadre de l’action DTIGA du PIA3.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 113 -->
 
 Concernant les démarches inititiées d’évaluation :
 
@@ -3803,7 +3693,6 @@ L’action « Ville de demain » (VDD) a vocation à financer des projets innova
 - de logistique de chantiers optimisée pour des projets urbains de grande envergure ;
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 - de gestion des déchets de chantiers ;
 - d’outils de modélisation et de simulation des dynamiques environnementales ;
@@ -3828,7 +3717,6 @@ Aucune demande de prise de participation n’a été déposée par les lauréats
 Concernant les fonds propres, le Fonds « Ville de demain », fonds d’amorçage pour les start-ups de la ville durable, créé fin 2015 et dont la gestion a été confiée à Bpifrance, est opérationnel. Une dizaine de dossiers a fait l’objet de négociations avancéesAu total six prises de participation ont été conclues au 4e trimestre 2017 pour un total de 28.3 millions d’euros. En 2017, le PIA « Ville de demain » a accompagné l’appel à projets « Inventons la Métropole du Grand Paris » organisé par L’État, la Métropole du Grand Paris et la Société du Grand Paris. Ainsi, 100 millions d’euros ont été fléchés sous la forme de prises de participation dans les sociétés de projets à constituer en vue de la réalisation des projets. 24 projets sur 54 sont en cours d’études pour une prise de participation du PIA qui pourra intervenir à partir de 2019.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 115 -->
 
 ###### 6.2.2. Aspects financiers
 
@@ -3869,7 +3757,6 @@ Les projets financés dans le cadre de « Ville de demain » visent des objectif
 - une prise en compte de la nature en ville (biodiversité, agriculture urbaine, etc). L’ensemble de ces objectifs environnementaux et socio-économiques participe à l’amélioration de l’attractivité des agglomérations et de la qualité de vie de leurs habitants.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 Une première phase d’évaluation in itinere, à mi-parcours, a été réalisée en 2014, sur les processus et le fonctionnement de l’action, avec pour objectif de dégager des préconisations d’amélioration à l’occasion du lancement de la seconde tranche en 2015. Les préconisations du cabinet PMP Consultants (cf. 2.3) se sont effectivement traduites par de nouvelles dispositions concrétisées lors du lancement de la tranche 2 en mars 2015. Afin de préparer l’évaluation ex post du Programme, une seconde phase d’évaluation, de nature méthodologique, a été lancée. La mission de définition de la méthodologie d’évaluation ex post a ainsi été confiée fin 2015 à Efficacity. Efficacity a réalisé de nombreux entretiens avec les porteurs de projet. Ces rencontres ont permis de co-construire la méthodologie d'évaluation, en prenant en compte les volontés des acteurs de terrain afin d'assurer la pertinence, la simplicité d'appropriation et la praticité de ce nouveau cadre d'évaluation. La méthode a ensuite été testée sur un échantillon de cinq Ecocités, grâce à des immersions et à un travail d'étiquetage des actions en interne. Afin de piloter les travaux d’évaluation, de capitaliser sur les résultats obtenus et de développer le module évaluation de l’Explorateur Écocités, la Caisse des Dépôts et Efficacity ont conclu le 21 juillet 2017 une convention de partenariat de recherche et développement pour une durée de 3 ans. Cette dernière comporte 3 briques principales :
 
@@ -3886,7 +3773,6 @@ Du point de vue opérationnel, la gestion de l’action « Ville de demain » de
 Le programme « Véhicule du futur » vise à accélérer l'innovation et le déploiement de technologies et usages de mobilité terrestre et maritime sobres. Il contribue au développement de systèmes de transports et de véhicules plus efficaces dont l’impact sur l’environnement sera réduit. Le programme prend en compte l’évolution de la demande et des comportements susceptibles d’intervenir dans les vingt prochaines années. Il s’agit de soutenir des projets innovants de démonstrateurs de recherche associant acteurs publics et privés et mutualisant les moyens et des projets d’expérimentations, faisant ainsi le lien entre la recherche amont et la pré-industrialisation. L’opérateur de cette action est l’ADEME.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 117 -->
 
 ###### 6.3.1. État d'avancement de l’action
 
@@ -3930,7 +3816,6 @@ L’action s’est déployée principalement au travers de 3 AAP thématiques : 
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 #### Co-financements
 
@@ -3968,7 +3853,6 @@ Les indicateurs de suivi du programme ont été définis dans la phase de contra
 (IA_216) : Montant des interventions engagées (au sens de l’indicateur IA_202, hors frais de gestion et d’évaluation) avec retours financiers / Montant total des interventions. Le programme Véhicules et Transports du Futur n’atteint pas son objectif pour l’instant du fait des nombreux projets engagés sur le dossier IRVE (7,0% des engagements), des projets IPME (2,6% des engagements), des anciens projets du Fond Démonstrateur de recherche (2,4% des engagements), du projet EHorizon (2,8% des engagements). L’impact du nouveau périmètre des frais de gestion et d’évaluation n’est également pas négligeable (3,0% des engagements). (IA_217) : Montants effectivement remboursés (payés, y compris les intérêts) / montants décaissés (Avances Remboursables et Prises de participation). Les données sont cumulées à date. Aucun retour n’a été réalisé à date, leur programmation étant prévue lors des semestres suivants.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 119 -->
 
 <!-- tableau id=p119-t114 pages=119 -->
 | Indicateurs | Valeur mesurée au 31/12/2017 | Valeur mesurée au 30/06/2018 | Valeur cible (indiquer l’échéance) |
@@ -4002,7 +3886,6 @@ Près de deux cent projets a été sélectionnée dans le cadre de cette action.
 En cohérence avec le renouveau de la politique de la Ville affirmé par la loi de programmation pour la ville et la cohésion urbaine du 21 février 2014, et les outils conçus pour la mettre en œuvre - géographie prioritaire rénovée, contrats de ville de nouvelle génération et nouveau programme national de renouvellement urbain (NPNRU) - la présente action vise à promouvoir l’innovation et l’excellence environnementale, mais aussi la diversification fonctionnelle et l’attractivité, dans les quartiers prioritaires de la politique de la ville.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 Les fonds du PIA permettent de mettre en œuvre des actions structurantes, inscrites dans des projets de développement intégrés exemplaires, pour accélérer la mutation de la ville en tenant compte des besoins et usages de populations le plus souvent fragiles. L’action est construite autour de deux axes : l’un subventionnel, l’autre en fonds propres.
 
@@ -4011,7 +3894,6 @@ Les fonds du PIA permettent de mettre en œuvre des actions structurantes, inscr
 L’objectif est de cofinancer la réalisation d’une vingtaine de projets urbains innovants et exemplaires, au sein des quelques 200 quartiers d’intérêt national du NPNRU qui font l’objet d’une intervention prioritaire de l’Agence nationale pour la rénovation urbaine (ANRU), opérateur de la présente action du PIA. La ligne directrice retenue est en conséquence d’accompagner les projets qui permettront d’augmenter le reste pour vivre des habitants (diminution des dépenses contraintes des habitants), par la mobilisation intelligente et adaptée de tous les leviers de la ville durable : adaptation (construction, réhabilitation, valorisation) du bâti pour diminuer le coût du logement, maîtrise des consommations en eau et énergie pour abaisser les charges, nouveaux services aux habitants, urbanisme favorable à la santé, agriculture urbaine.... 20 territoires ont été désignés, fin 2015, lauréats de l’appel à manifestation d’intérêt et ont bénéficié en 2016 d’une aide à l’ingénierie technique, juridique, financière et d’un accompagnement mutualisé à l’échelle du programme, qui a pris la forme de séminaires thématiques mobilisant des experts et partenaires. Au terme de cette phase de maturation, les porteurs de projet ont remis en octobre 2016 à l’ANRU des dossiers de demande de financement pour la phase de mise en œuvre des projets. Le comité de pilotage de cet axe (« Viser la très haute performance et l’innovation environnementale du renouvellement urbain ») a validé l’engagement de crédits pour la réalisation de premiers investissements, d’études et missions d’ingénierie complémentaires et pour la rémunération de personnels dédiés à la conduite de l’innovation pour 19 projets. En juin 2017, 15 M€ de subvention ont été engagés pour les phases de maturation et de mise en œuvre des projets. Près de 1 M€ a par ailleurs été dédié à la mobilisation de l’expertise complémentaire sous maîtrise d’ouvrage de l’ANRU. Dans ce cadre, 13 projets ont fait l’objet d’un nouveau passage devant le comité de pilotage de l’action et ont pu bénéficier d’une subvention complémentaire au titre de cette phase (à hauteur de 10 061 181,00 €). Par ailleurs, et à ce titre, les engagements financiers ont été en grande partie réalisés en 2017 (16 décisions du Premier ministre et 10 conventions cadre) et se poursuivent en 2018. Enfin, des autorisations de subvention supplémentaires seront à engager, notamment en 2018 et 2019, pour les actions manquant encore de maturité (articulation nécessaire avec le projet urbain, stabilisation du niveau d’investissement à travers des études complémentaires, etc.) et qui n’ont pas encore pu bénéficier d’une validation par le comité de pilotage de l’action. A l’issue de la phase de maturation et à l’amorce de la phase de mise en œuvre, on note un effort certain d’articulation entre les innovations sociales et de services, et les innovations techniques et technologiques, ainsi qu’une réflexion particulière des porteurs de projet sur l’innovation organisationnelle et méthodologique. Le PRU constitue en effet une opportunité de cohérence de projets d’ensemble qui répondent à des logiques systémiques d’intégration des fonctions urbaines et sociales. Par ailleurs, en 2017, un plan global d’amplification et d’accélération de l’investissement dans les quartiers en renouvellement urbain renforce les moyens alloués au NPNRU (portés à 10 milliards d’euros d’aides de l’ANRU) et mobilise 50 millions d’euros de subvention du PIA issus de l’action « Territoires d’innovation de grande ambition ». Ces crédits du PIA doivent permettre de diversifier et d’amplifier les pratiques innovantes déjà soutenues, dans de nouveaux quartiers. Dans cette dynamique, un appel à manifestation d’intérêt (AMI) intitulé « ANRU+, plus d’innovation, plus d’investissement dans les quartiers » a été publié par l’ANRU le 14 mars 2017, fixant l’échéance de remise des candidatures au 12 mai 2017. Le volet 1 « Innover dans les quartiers » de cet AMI vise à soutenir le déploiement de l’innovation et des pratiques d’excellence dans les quartiers, en articulation avec le NPNRU. Les 15 lauréats de cet AMI ont été annoncés le 6 juillet 2017. Dans un premier temps, la phase de maturation de ces projets est accompagnée par l’ANRU grâce à des subventions de l’action du PIA « VDS », dont l’Agence est opérateur. Ces subventions sont dédiées à la réalisation de prestations intellectuelles (études et missions d’ingénierie). Elle débutera en 2018 suite à la définition du programme d’études et d’ingénierie qui a fait l’objet d’une décision du Directeur général de l’ANRU et d’une autorisation de démarrage anticipé en date du 27 décembre 2017. Pour la phase de mise en œuvre des actions d’innovation, les projets peuvent bénéficier des crédits de l’action « Territoires d’innovation de grande ambition » au titre du volet « quartiers » (subventions allouées pour des investissements, des dépenses de rémunération et des études et missions d’ingénierie complémentaires).
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 121 -->
 
 ###### 6.4.2. État d’avancement et perspectives de l’axe en fonds propres
 
@@ -4040,7 +3922,6 @@ Le comité d’investissement de l’axe 2 a autorisé la prise de participation
 #### CO-FINANCEMENTS AU 30 JUIN 2018 (EN M€)
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 #### 6.5. « Projets territoriaux intégrés pour la transition énergétique »
 
@@ -4077,7 +3958,6 @@ Ce dispositif de prêts a permis d’accompagner plusieurs projets de PME, mais 
 L’investissement dans des procédés consommant moins de matières premières ou d’énergie, générant moins de déchets et conduisant à des produits éco-efficients est un facteur essentiel pour répondre aux objectifs de la transition énergétique et écologique. Il contribue aussi à la compétitivité du tissu industriel, tant par les économies à terme dans les systèmes de production, que par la réponse à l’attente forte des consommateurs et des sociétés en ce domaine. La mise en place d’instruments financiers publics complétant les financements apportés par le marché accélèrera la transition de l’industrie vers l’éco-conception et l’éco-production.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 123 -->
 
 Dans la continuité de l’initiative prêts verts existant dans le PIA 1, une enveloppe de prêts est disponible pour les usines sobres. Comme pour la première enveloppe de prêts verts, les emprunteurs bénéficient d’une bonification de taux d’intérêt. La mise en œuvre de cette action confiée à Bpifrance après avoir démarré assez lentement au premier semestre 2015, a atteint désormais un rythme d’engagement satisfaisant (cf. États généraux de l’industrie). L’enveloppe devrait être entièrement consommée à son échéance du 30 juin 2018.
 
@@ -4086,7 +3966,6 @@ Dans la continuité de l’initiative prêts verts existant dans le PIA 1, une e
 Cette action a pour objectif le soutien des projets des filières qui œuvrent directement en faveur de la transition énergétique et écologique. Ce soutien public permettra de répondre aux défis de la transition, tout en garantissant la pérennité de notre tissu industriel par la consolidation ou le renouvellement de ses activités. Il permettra également de répondre aux besoins du marché national et de conquérir des positions fortes à l’exportation. Cette action pourra notamment contribuer au financement des projets issus des feuilles de route de la Nouvelle France industrielle dans le domaine de la transition énergétique, dans la mesure où ceux-ci répondent aux objectifs de l’action et visent des domaines non couverts par des actions déjà existantes du PIA ou d’autres dispositifs publics. (Cf. PIAVE)
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 ## 7. Mission « Économie »
 
@@ -4140,7 +4019,6 @@ Cette action, dont l’EPIC Bpifrance est à la fois opérateur et bénéficiair
 [^20]: 20 Les programmes mentionnés dans ce tableau n’existent plus. Le PIA est en effet géré par des opérateurs, en dehors du budget général. Les programmes indiqués sont ceux qui ont permis de réaliser les versements initiaux aux opératuers lors du lancement des PIA 1 et 2, respectivement en 2010 et en 2014.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 125 -->
 
 ###### 7.1.1. Aspects financiers
 
@@ -4196,7 +4074,6 @@ Le prêt vert est un prêt bonifié destiné à renforcer la compétitivité des
 L’action a été réabondée dans le cadre du PIA 2 (cf. Usine sobre – prêts verts).
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 ###### 7.3.2. Aspects financiers
 
@@ -4248,7 +4125,6 @@ L’aide à la réindustrialisation (ARI) accompagne depuis 2010 des projets d�
 Au total, le dispositif ARI a accompagné à hauteur de 300 M€ depuis sa création 132 projets représentant 1,9 Md€ d’investissements et des perspectives de plus de 4 000 créations d’emplois industriels. 37,7 M€ d’ARI ont été perdus du fait de la liquidation des bénéficiaires. Par ailleurs, plus de 120 M€ d’ARI décidés ont été « annulés » soit pour cause de changement stratégique de l’entreprise, soit pour difficultés ne la rendant plus éligible. Ces fonds ont pu alors bénéficier à d’autres entreprises.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 127 -->
 
 ###### 7.4.2. Aspects financiers
 
@@ -4283,7 +4159,6 @@ L’ARI intervient sous forme de prêts sans intérêt accordés aux entreprises
 L’action s’apparente à un prêt à taux zéro, l’unique déclencheur du remboursement de l’avance remboursable étant la fin du projet. Hors projets dérogatoires, l’ARI a permis à des PME et ETI de boucler des tours de tables et ainsi de moderniser leur outil de production. La phase de suivi est déjà en marche et les comités annuels de revue de projets se déroulent principalement sur le site de l’entreprise et conformément aux engagements.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 #### 7.5. « États généraux de l’industrie – filières »
 
@@ -4316,7 +4191,6 @@ S’agissant du volet « Filières stratégiques » 37 projets ont été sélect
 Les sommes allouées au titre de l’appel à projets « Filières » le sont principalement sous forme de subventions ne donnant pas systématiquement lieu à un retour direct sur investissement pour l’État. Cependant, des intéressements sont prévus dans la majorité des plates-formes mutualisées financées depuis 2013 dans le cadre de l’action « Filières ». A ce jour, aucun retour n’est attendu.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 129 -->
 
 ###### 7.5.3. Mesure des indicateurs et atteinte des objectifs
 
@@ -4359,7 +4233,6 @@ Le Fonds national d’amorçage (FNA) est opérationnel (règlement signé et so
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 #### Co-financements
 
@@ -4394,7 +4267,6 @@ En tant que souscripteur des parts du FNA, l’État a vocation à recevoir en r
 * pour les fonds dont le rapport de gestion au 30/06/2018 n’est pas encore disponible, les données proviennent de leur dernier rapport au 31/03/2018 ou 31/12/2017
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 131 -->
 
 <!-- tableau id=p131-t125 pages=131 -->
 | Indicateur | Valeur mesurée21 | Valeur cible |
@@ -4423,7 +4295,6 @@ Après six ans d’investissement, la totalité de la capacité du FNA sera sous
 [^21]: 21 Le nombre d’entreprises pour lesquelles l’information disponible varie en fonction des indicateurs. Cette disparité s’explique par le manque d’homogénéité des informations transmises par les gestionnaires. Cette variabilité devrait s’atténuer lors des prochaines remontées périodiques d’information.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 #### 7.7. « Projets structurants pour la compétitivité »
 
@@ -4452,7 +4323,6 @@ Au 30 juin 2018, 67 projets ont été sélectionnés. Le programme « PSPC » a 
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 133 -->
 
 #### Co-financements
 
@@ -4483,7 +4353,6 @@ A ce stade, les domaines de l’énergie, de la santé et du traitement des déc
 En moyenne, les projets PSPC réunissent 7 partenaires avec une assiette de dépenses de 22,4 M€.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 ###### 7.7.4. Perspectives
 
@@ -4516,7 +4385,6 @@ Les prêts PCA sont distribués par Bpifrance depuis 2016.
 #### CO-FINANCEMENTS AU 30 JUIN 2018 (EN M€)
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 135 -->
 
 #### Retours sur investissement
 
@@ -4555,7 +4423,6 @@ Les cofinancements proviennent essentiellement d’acteurs privés pour 46 M€.
 La participation du PIA aux « PFMI » s’effectue sous forme de subventions et sous forme de prises de participation, effectuées selon une logique d’investisseur avisé en économie de marché. L’analyse des dossiers est faite par une équipe d’investisseurs dédiés, qui s’assure que le projet répond aux critères d’un investissement avisé : rentabilité, solidité, liquidité suffisante à moyen terme. À l’issue de la phase d’ingénierie, les porteurs de projets devront donc présenter des documents précis, qui étayent la crédibilité et la solidité de leur plan d’affaires.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 Au cours de la vie du projet, la CDC, qui sera actionnaire des plates-formes, aura accès à l’ensemble des documents financiers permettant de vérifier l’atteinte des objectifs fixés. Le retour sur investissement pour l’État dépendra de la valorisation des participations financières prises dans les « PFMI ». Pour cette action le retour prévisionnel attendu est de 22 k€.
 
@@ -4593,7 +4460,6 @@ L’action PIA a également eu pour effet d’équilibrer et sécuriser les tour
 Le dispositif de mise en œuvre du PIA ESS s’étant appuyé sur l’expertise de partenaires labellisés, l’action a eu un rôle « fédérateur » au niveau national. Il a ainsi donné une légitimité aux partenaires financeurs dont le cœur de métier n’est pas l’ESS, confirmant une expertise sur le financement de l’innovation sociale.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 137 -->
 
 En ce qui concerne les bénéficiaires finaux et sans attendre l’évaluation ex-post en cours, les premiers constats suivants peuvent être établis :
 
@@ -4629,7 +4495,6 @@ L’engagement total représente 80,1 M€ essentiellement engagés sous forme d
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 Les retours prévisionnels sur prêts participatifs ont été calculés à partir des échéanciers de remboursement et sur les contrats d'apports associatifs sont définis à partir des contrats qui prévoient un remboursement des montants sans intérêt, à la date d'échéance du contrat.
 
@@ -4662,7 +4527,6 @@ Un montant de 794 M€ est consacré à l’investissement en capital risque/cap
 -assurer un continuum pour les investissements réalisés par le PIA en amont de l’exploitation commerciale (recherche, maturation, amorçage); - faire face à un besoin de capitaux, constaté et croissant, pour des montants d’investissement substantiels (15 à 80 M€) sur le marché du capital-risque et du capital-développement technologique.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 139 -->
 
 ###### 7.11.1.État d'avancement de l’action
 
@@ -4698,7 +4562,6 @@ Cette action comporte deux volets :
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 ###### 7.11.4.Mesure des indicateurs et atteinte des objectifs
 
@@ -4730,7 +4593,6 @@ Au 30 juin 2018, 96 dossiers de demande de subvention ont été déposés, conce
 Le développement des infrastructures numériques à l’école s’est appuyé sur deux programmes en 2017 : le programme « Ecoles connectées » prolongé jusqu’en juin 2017 et l’appel à projet « Collèges numériques et ruralité » à destination des collèges des départements ruraux nécessitant des travaux pour la mise à niveau de leurs infrastructures internes. L’appel à projet « Collèges numériques et ruralité » était initialement doté de 25 millions d’euros pour contribuer au financement des infrastructures internes des collèges qui auront été sélectionnés dans le cadre de l’AAP « Collèges numériques et innovation pédagogiques » pour 2017. Plus précisément, ces subventions seront accordées pour soutenir l’installation du Wi-Fi dans les collèges et les coûts associés. Sur les vagues 2 et 3 qui ont eu lieu au cours de l’année 2017, 28 départements ont été sélectionnés, pour un montant de 10 176 700 €. Au 30 juin 2018, les 20 Conventions de la vague 2 avaient été signées. Les 8 Conventions de la vague 3 sont en cours de signature.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 141 -->
 
 Le Premier Ministre a annoncé en décembre 2017 la mise en place d’un guichet dit de cohésion numérique, à lancer début 2019, qui offrira aux usagers qui ne devraient pas bénéficier d’un débit au moins égal à 8Mo/s en 2020 une prime d’équipement et d’installation d’un montant maximal de 150€ s’ils décident de souscrire à une solution de connexion fixe hertzienne (4Gfixe, boucle locale radio, satellite). Un appel à projets à destination des opérateurs de communications électroniques a été publié en août 2018.
 
@@ -4759,7 +4621,6 @@ Les projets de réseaux d’initiative publique sont en général cofinancés pa
 #### CO-FINANCEMENTS, AU 30 JUIN 2018 (M€)
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 #### Retours sur investissement
 
@@ -4797,7 +4658,6 @@ Le dernier indicateur permet de suivre l’avancée du Plan France Très Haut D�
 Au 30 juin 2018, 37 projets sont contractualisés et 34 projets ont bénéficié des premiers décaissements de la part de l’État. Les indicateurs de résultats présentés ci-dessus concernent l’ensemble des déploiements dans la zone d’initiative publique qu’ils aient ou non fait l’objet des demandes de décaissements. La progression du très haut débit sur la zone d’initiative publique est illustrée par l’indicateur de réalisation « Part des logements et locaux professionnels de la zone d’initiative publique couverts en très haut débit » dans la section précédente.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 143 -->
 
 ###### 7.12.2.Perspectives
 
@@ -4822,7 +4682,6 @@ L’action vise à favoriser le développement des usages, services et contenus 
 A l’exception de l’axe portant sur le développement des réseaux électriques intelligents (smart grids) doté de 250 M€ et mis en œuvre par l’ADEME (cf. section 6.2.3), les autres axes sont mis en œuvre via le Fonds national pour la société numérique (FSN). L’action est opérée pour son volet « prises de participation et prêts » par la CDC et pour son volet « subventions et avances remboursables » par Bpifrance.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 ###### 7.13.1.État d'avancement de l’action
 
@@ -4835,7 +4694,6 @@ Le FSN projets investit en fonds propres et quasi fonds propres, en dotations et
 Concernant le volet « subventions et avances remboursables », 30 appels à projets thématiques et 2 appels à manifestation d’intérêt ont été menés. Ces appels ont permis de sélectionner 225 projets collaboratifs de R&D ou de démonstrateurs réunissant 1 673 partenaires, dans des domaines relatifs aux technologies (nanoélectronique, logiciel embarqué…) et aux usages (e-Education, e-Santé…) du numérique. Ces projets représentent un investissement total de plus de 1,6 Md€, soutenu à hauteur de 788 M€ par le PIA. Ces projets, d’une durée comprise entre 2 et 4 ans, sont actuellement soit en cours de réalisation soit déjà achevés. Les résultats obtenus entrent en phase d’industrialisation, en vue de leur commercialisation.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 145 -->
 
 #### « Territoire de soins numérique » (TSN)
 
@@ -4871,7 +4729,6 @@ Le programme TSN a ainsi permis la mise en place de nouvelles organisations opé
 Sur la partie confiée à la CDC, les cofinancements proviennent quasiment exclusivement d’acteurs privés et représentent 750 M€.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 #### CO-FINANCEMENTS, AU 30 JUIN 2018 (Bpifrance)
 
@@ -4893,7 +4750,6 @@ A l’opposé, les projets d’investissements avisés ont systématiquement un 
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 147 -->
 
 ###### 7.13.3.Mesure des indicateurs et atteinte des objectifs
 
@@ -4931,7 +4787,6 @@ Au 30/06/2018, les investissements privés générés par les investissements du
 [^22]: 22 Pour une taille cible de 300M€. Montant actuellement souscrit égal à 200M€. 23 Montant cible de 300 M€ incluant les dépenses supportées par le fonds (frais de gestion, dépenses liées aux investissements…) qui viennent réduire le montant total disponible pour les investissements. 24 Le calcul ne prend pas en compte les 119 personnes intégrées via les opérations de croissance externe de 2015.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 <!-- tableau id=p148-t137 pages=148 -->
 - **Titre** : INDICATEURS TSN
@@ -4955,7 +4810,6 @@ Ces premiers résultats illustrent l’impact du programme sur les parcours de p
 La mise en œuvre des fonds propres du fonds ambition numérique et de l’appel à manifestation d’intérêt « culture, patrimoine et numérique » du FSN-Projets se poursuit. La clôture de l’AMI « culture, patrimoine et numérique » ainsi été reportée au 31 décembre 2019. Concernant TSN, le ministère de la santé a souhaité engager, dès 2017, la généralisation des concepts issus de l’action à l’ensemble des régions. Une instruction a ainsi été publiée en date du 24 avril 2017 pour lancer le programme e-parcours, en capitalisant notamment sur le programme TSN. Le programme a pour objectif d’assurer une prise en charge mieux coordonnée du patient en développant des Services Numériques essentiels à la coordination des prises en charge des patients dans les territoires (les SNAC). Il s’agit d’assurer une prise en charge coordonnée du patient, impliquant l’ensemble des professionnels et structures (en ville, hôpital, domicile, Ehpad) pour une prise en charge globale : santé, médico-social, et social en s’appuyant sur des services numériques adaptés : mise en œuvre de véritables plateformes numériques d’échanges sécurisés (messagerie, chat, serveur d’identités) au service du médecin traitant et des acteurs des secteurs sanitaire, médico-social et social. Les ARS se sont mobilisées dès la fin d’année 2017 ; les territoires TSN ont tous engagé une phase d’extension de leurs services numériques à d’autres territoires voire à l’ensemble de la région (Bourgogne Franche Comté,
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 149 -->
 
 Nouvelle Aquitaine). Pour les autres régions, un accompagnement national a été dédié dans un premier temps à la définition d’une stratégie régionale avant tout lancement de territoires pilotes en 2018. Les autres volets de l’action sont aujourd’hui engagés.
 
@@ -4986,7 +4840,6 @@ Ces prêts sont d’un montant compris entre 0,2 M€ et 3 M€ remboursables su
 #### CO-FINANCEMENTS au 30 JUIN 2018 (EN M€)
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 #### 7.15. « Innovation de rupture »
 
@@ -5023,7 +4876,6 @@ Au 30 juin 2018, 7 projets ont en outre bénéficié d’un avis favorable du co
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 151 -->
 
 #### 7.16. « Fonds national d’innovation »
 
@@ -5056,7 +4908,6 @@ Un appel à projets a été lancé le 23 décembre 2014 et clos le 27 février 2
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 #### Cofinancements
 
@@ -5080,7 +4931,6 @@ Un appel à projets a été lancé le 23 décembre 2014 et clos le 27 février 2
 En partenariat avec des établissements scolaires, des universités, des associations, des entreprises et des collectivités territoriales à travers le territoire national, les 18 projets de la sous-action « Culture de l’innovation et de l’entrepreneuriat » permettront, durant les 5 années à venir, de mettre en œuvre des actions pour développer une première approche de la maîtrise des langages de l’informatique, de la production et de la diffusion de contenus numériques et développer l’entrepreneuriat.
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 153 -->
 
 Première année de mise en œuvre des projets, l’année 2016 a permis la mise en place et le démarrage des actions, qui s’est traduit par la création et le développement des concepts, méthodes et outils ; l’année 2017 est une année de consolidation, de passage à l’échelle et de déploiement des actions.
 
@@ -5107,7 +4957,6 @@ Le Fonds d’investissement dans l’innovation sociale (FISO), dont la créatio
 La sélection des projets est assurée, sur proposition de Bpifrance, par le Comité de sélection régional composé d’un représentant de l’État, de la Région et de Bpifrance.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 ###### 6.16.3.1 État d'avancement de l’action
 
@@ -5140,7 +4989,6 @@ En 2015, les appels à projets de l’action FISO ont été ouverts pour 6 régi
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 155 -->
 
 #### 7.17.« Projets industriels d’avenir »
 
@@ -5173,7 +5021,6 @@ L’action « Projets industriels d’avenir » (PIAVE) a vocation à permettre 
 PIAVE SPI : les cofinancements, provenant exclusivement du privé, représentent 273 M€.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 ###### 7.17.2.Perspectives
 
@@ -5202,7 +5049,6 @@ C’est un dispositif apprécié des entreprises et qui a trouvé sa cible avec 
 #### COFINANCEMENTS AU 30 JUIN 2018
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 157 -->
 
 #### Retours sur investissement
 
@@ -5232,7 +5078,6 @@ La proportion indicative des moyens alloués à chacune des deux ambitions est l
 Afin d’encourager les investissements des PME et des ETI dans des projets d’acquisition de robots susceptibles de les rendre plus compétitives et en cohérence avec la démarche du plan « Usine du Futur » de la Nouvelle france industrielle (NFI), il a été décidé de mettre en place, dans le cadre du second Programme d’investissements d’avenir, 300 M€ de prêts bonifiés destinés à financer l’investissement des entreprises engagées dans des projets structurants d’intégration d’équipements de production automatisés comme les robots. La convention avec l’EPIC Bpifrance a été publiée le 30 septembre 2014. Ce dispositif correspond à la mise en place d’une offre de prêts d’un montant compris entre 0,1 M€ et 5 M€ remboursables sur 7 ans dont un différé de remboursement de 2 ans en capital et bonifiés par l’État à hauteur de 200 points de base maximum. Le prêt robotique s’exerce nécessairement avec co-financement privé (1 pour 1).
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 ###### 7.19.1.État d'avancement de l’action et aspects financiers
 
@@ -5271,7 +5116,6 @@ L’action « French Tech » (initialement, « quartiers numériques ») vise à
 -Axe « attractivité » : afin d’assurer la visibilité internationale et l’attractivité des « Quartiers numériques » et de leurs écosystèmes, une enveloppe de subventions (15 M€) soutient des initiatives visant à valoriser la French Tech, afin d’attirer les talents, entrepreneurs et investisseurs étrangers. Cette action permet notamment de soutenir une plate-forme d’attractivité opérée par Business France. Elle a également contribué à renforcer la visibilité de la French Tech dans le cadre d’évènements internationaux de premier plan. En 2016-2017, elle a financé le French tech Ticket, qui cherche à inciter les entrepreneurs étrangers à venir créer leurs start-ups en France. - Axe « accélération » : l’action, dotée de 200 M€ en fonds propres, vise à investir dans des « accélérateurs » de start-up ou des fonds associés. Ces programmes offrent des services à haute valeur ajoutée aux start-ups, leur apportant des moyens « industriels » et parfois financiers pour leur permettre de croître plus vite et de réaliser leur ambition de devenir des champions mondiaux. Cette action est mise en œuvre via le fonds d’investissement « French tech Accélération » (FTA) géré par Bpifrance Investissement. A fin juin 2018, 13 accélérateurs ont bénéficié d’un financement de FTA.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 159 -->
 
 ###### 7.20.1.Aspects financiers
 
@@ -5302,7 +5146,6 @@ La sélectivité du Fonds s’explique en partie par le manque de maturité des 
 -le co-investissement dans les conditions pari-passu avec des acteurs privés sera systématiquement recherché ; - le financement prendra la forme de fonds propres ou quasi-fonds propres selon les conditions de marché ; - le montant d’investissement devra être supérieur à 2 M€ ; - les plans d'affaires des entreprises financées devront comprendre des indications détaillées sur les perspectives de rentabilité ; - des schémas de liquidité permettant un désengagement des fonds compatibles avec leur durée devront être mis en place.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 <!-- tableau id=p160-t131 pages=160 -->
 - **Titre** : Indicateurs de résultat
@@ -5328,7 +5171,6 @@ Concernant le volet de prises de participation ou prêts, un fonds de co-investi
 Ce fonds « Ambition Amorçage Angels » est géré par Bpifrance Investissement. Au 30 juin 2018, le portefeuille du fonds est composé de 18 participations dans des start-up.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 161 -->
 
 ###### 7.21.1.Aspects financiers
 
@@ -5368,7 +5210,6 @@ Le cluster de Crolles - Grenoble, associant notamment le site de STMicroelectron
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 #### 7.23. Fonds de fonds de retournement
 
@@ -5387,7 +5228,6 @@ Le cluster de Crolles - Grenoble, associant notamment le site de STMicroelectron
 #### CO-FINANCEMENTS au 30 JUIN 2018 (EN M€)
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 163 -->
 
 ## 8. Mission « Direction de l’action du gouvernement »
 
@@ -5433,7 +5273,6 @@ En trois ans, l’action a permis de financer 139 projets pour 105 M€, soit au
 [^25]: 25 Les programmes mentionnés dans ce tableau n’existent plus. Le PIA est en effet géré par des opérateurs, en dehors du budget général. Les programmes indiqués sont ceux qui ont permis de réaliser les versements initiaux aux opératuers lors du lancement des PIA 1 et 2, respectivement en 2010 et en 2014.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 <!-- tableau id=p164-t160 pages=164 -->
 - **Titre** : Lors du comité de pilotage d’avril 2018, il a été décidé d’employer les 6 M€ d’euros de reliquat de l’enveloppe aux actions suivantes :
@@ -5466,7 +5305,6 @@ En trois ans, l’action a permis de financer 139 projets pour 105 M€, soit au
 #### CO-FINANCEMENTS au 30 JUIN 2018 (EN M€)
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 165 -->
 
 ###### 8.1.3. Indicateurs
 
@@ -5490,14 +5328,12 @@ En trois ans, l’action a permis de financer 139 projets pour 105 M€, soit au
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 ###### 8.1.4. Perspectives
 
 Les appels à projet et les procédures de gré à gré de l’action « Transition numérique de l’État et modernisation de l’action publique » auront permis de faire émerger près de 140 projets, générant une véritable mobilisation des ministères et de l’administration territoriale de l’État pour l’innovation et la transformation numérique des administrations et démontrant l’effet de levier de l’action. Les premiers décaissements ont eu lieu dès août 2015 et la quasi-totalité des conventions ont été signées entre les porteurs de projet et la Caisse des dépôts.
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 167 -->
 
 ## 9. Mission « Défense »
 
@@ -5538,7 +5374,6 @@ S’agissant du volet « Maîtrise des technologies nucléaires », doté de 1 6
 [^26]: 26 Les programmes mentionnés dans ce tableau n’existent plus. Le PIA est en effet géré par des opérateurs, en dehors du budget général. Les programmes indiqués sont ceux qui ont permis de réaliser les versements initiaux aux opérateurs lors du lancement des PIA 1 et 2, respectivement en 2010 et en 2014.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 #### 9.2. « Maîtrise des technologies spatiales »
 
@@ -5575,7 +5410,6 @@ S’agissant du volet « Maîtrise des technologies duales d’intérêt pour la
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 169 -->
 
 ## 10. Mission « Agriculture »
 
@@ -5613,7 +5447,6 @@ Au 30 juin 2017, dans le cadre des appels à projets lancés depuis 2015 :
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 #### Cofinancements
 
@@ -5648,7 +5481,6 @@ Le programme P3A prévoit que les interventions s’effectuent sous forme de sub
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 171 -->
 
 L’écart entre les 18 projets terminés avec succès mesurés au 30/06/2018 et la valeur cible de 26 à la même date provient de 8 projets dont la date de fin prévue est proche du 30/06/2018 et pour lesquels le rapport final n’était pas rendu avant la rédaction du présent rapport.
 
@@ -5663,7 +5495,6 @@ Les 5 projets en échec à l’issue de la période contractuelle (tous des 2I2A
 L’enveloppe allouée à cette action est virtuellement épuisée. L’attention s’oriente maintenant vers le suivi de la bonne réalisation des projets sélectionnés.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 ## Annexe : Glossaire
 

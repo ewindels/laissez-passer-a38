@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: DBGNORMALMSNPC.doc 30/09/05 09:02 -->
 
 # Projet de loi de finances
 
@@ -72,12 +71,10 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: PLF 2006 Mission : Provisions -->
 
 # Récapitulations des crédits de la mission
 
 <!-- p. 6 -->
-<!-- entete-page: PLF 2006 Mission : Provisions -->
 
 <!-- tableau id=p006-t163 pages=6 -->
 - **Titre** : Crédits ouverts par dotation
@@ -91,7 +88,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2006 Mission : Provisions -->
 
 <!-- tableau id=p007-t163 pages=7 -->
 - **Titre** : Récapitulation des crédits par dotation et action
@@ -107,7 +103,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: PLF 2006 Mission : Provisions -->
 
 <!-- tableau id=p008-t154 pages=8 -->
 - **Titre** : Présentation des crédits par dotation et titre
@@ -127,14 +122,12 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2006 Programme 551 : Provision relative aux rémunérations publiques -->
 
 # Programme 551 :
 
 # Provision relative aux rémunérations publiques
 
 <!-- p. 10 -->
-<!-- entete-page: PLF 2006 Programme 551 : Provision relative aux rémunérations publiques -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
@@ -161,7 +154,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2006 Programme 551 : Provision relative aux rémunérations publiques -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -184,7 +176,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: PLF 2006 Programme 551 : Provision relative aux rémunérations publiques -->
 
 <!-- tableau id=p012-t131 pages=12 -->
 - **Titre** : Présentation des crédits par titre et catégorie
@@ -199,7 +190,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2006 Programme 551 : Provision relative aux rémunérations publiques -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
@@ -219,7 +209,6 @@ Ce programme, créé en application de l’article 7 de la loi organique relativ
 répartition par programme ne peut être déterminée avec précision au moment du vote des crédits.
 
 <!-- p. 14 -->
-<!-- entete-page: PLF 2006 Programme 551 : Provision relative aux rémunérations publiques -->
 
 ## Projet annuel de performances :
 
@@ -235,14 +224,12 @@ répartition par programme ne peut être déterminée avec précision au moment 
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2006 Programme 552 : Dépenses accidentelles et imprévisibles -->
 
 # Programme 552 :
 
 # Dépenses accidentelles et imprévisibles
 
 <!-- p. 16 -->
-<!-- entete-page: PLF 2006 Programme 552 : Dépenses accidentelles et imprévisibles -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
@@ -269,7 +256,6 @@ répartition par programme ne peut être déterminée avec précision au moment 
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2006 Programme 552 : Dépenses accidentelles et imprévisibles -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -292,7 +278,6 @@ répartition par programme ne peut être déterminée avec précision au moment 
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: PLF 2006 Programme 552 : Dépenses accidentelles et imprévisibles -->
 
 <!-- tableau id=p018-t131 pages=18 -->
 - **Titre** : Présentation des crédits par titre et catégorie
@@ -305,7 +290,6 @@ répartition par programme ne peut être déterminée avec précision au moment 
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2006 Programme 552 : Dépenses accidentelles et imprévisibles -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
@@ -325,7 +309,6 @@ Ce programme, créé en application de l’article 7 de la loi organique relativ
 par programme ne peut être déterminée avec précision au moment du vote des crédits.
 
 <!-- p. 20 -->
-<!-- entete-page: PLF 2006 Programme 552 : Dépenses accidentelles et imprévisibles -->
 
 ## Projet annuel de performances :
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE POLITIQUE DES TERRITOIRES 1 -->
 
 ## ANALYSES DE L’EXECUTION DU BUDGET DE
 
@@ -37,7 +36,6 @@ errata: []
 #### MAI 2012
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE POLITIQUE DES TERRITOIRES 3 -->
 
 # Mission interministérielle
 
@@ -48,7 +46,6 @@ errata: []
 ## Programme 162 – Interventions territoriales de l’Etat
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE POLITIQUE DES TERRITOIRES 5 -->
 
 # Sommaire
 
@@ -74,7 +71,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE POLITIQUE DES TERRITOIRES 7 -->
 
 # Synthèse
 
@@ -93,7 +89,6 @@ La délégation interministérielle à l'aménagement du territoire et à l'attr
 [^1]: 1 Hors opérateurs.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Un ou des indicateurs synthétiques devraient être définis et suivis afin de pouvoir évaluer la performance de la politique d’aménagement des territoires au niveau global.
 
@@ -114,7 +109,6 @@ La mission agrège deux programmes de nature différente. Seul le programme 112 
 Comme en 2009 et en 2010, les données en engagement fournies par la DATAR et le MIOMCTI diffèrent fortement de celles de
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE POLITIQUE DES TERRITOIRES 9 -->
 
 CHORUS. Ces difficultés récurrentes rendent difficile la programmation et la connaissance des engagements de l’Etat.
 
@@ -141,7 +135,6 @@ La quasi-totalité des recommandations de la Cour pour les années 2009 et 2010 
 Les programmes de la mission ne posent pas de problème en termes de soutenabilité tant que l’équilibre entre autorisations d’engagement et crédits de paiement est respecté à moyen terme. C’est le cas pour les dispositifs d’intervention. Un effort d’amélioration de l’évaluation de la performance – pertinence des indicateurs – devra être poursuivi.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 #### ___________ PRINCIPALES RECOMMANDATIONS __________
 
@@ -162,7 +155,6 @@ La Cour formule au titre de l’exercice 2011 les principales recommandations su
 \7. Un suivi effectif des emplois doit être mis en place (programme 112).
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE POLITIQUE DES TERRITOIRES 11 -->
 
 # Introduction
 
@@ -183,7 +175,6 @@ Son architecture l’a été : en 2010, le programme 112 était, en effet, ratta
 [^2]: 2 Intérieur et Aménagement du territoire en 2006 et 2007 ; Ecologie, Energie, Développement durable et Aménagement du territoire en 2008 et 2009 ; Espace rural et Aménagement du territoire en 2010, soit un rattachement effectif au périmètre
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 De plus, pour ne pas remettre en cause le travail effectué en vue de l’intégration du programme dans CHORUS, le contrôleur budgétaire et comptable ministériel (CBCM) près le MAAPRAT n’est intervenu que sur la programmation budgétaire initiale du programme 112 laissant le CBCM près les SPM, comptable assignataire, exercer la totalité du contrôle, qu’il s’agisse des reprogrammations, de l’analyse de l’exécution, du visa ou de l’avis sur les actes de gestion au niveau du budget opérationnel de programme (BOP) central.
 
@@ -200,7 +191,6 @@ La mission Politique des territoires est dotée de 988,90 M€ en autorisations 
 Dans le cadre des orientations définies par le Comité interministériel d’aménagement et de développement du territoire et d’attractivité régionale (CIADT), la fonction de coordination de la DATAR est prépondérante. Pourtant l’effort global de l’Etat en matière d’aménagement du territoire ne se réduit pas aux moyens alloués à cette administration de mission à vocation interministérielle. Comme le souligne le document de politique transversale désormais annexé au projet de loi de finances, cet effort s’élève à plus de 5,48 Md€ de crédits répartis sur 35 programmes budgétaires relevant de 16 missions. Les crédits d’intervention et de fonctionnement de la DATAR retracés par le programme 112 représentent plus de 86,4 % des crédits de la mission en loi de finance initiale mais seulement 6,4 % du montant total mentionné ministériel des SPM ;  et, enfin, Agriculture, Alimentation, Pêche, Ruralité et Aménagement du territoire (MAAPRAT) en 2011.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE POLITIQUE DES TERRITOIRES 13 -->
 
 par le document de politique transversale. La politique des territoires manque donc de cohérence d’ensemble et reste une simple juxtaposition de programmes.
 
@@ -243,7 +233,6 @@ Par ailleurs, pour évaluer l’efficience globale de cette politique, la délé
 Enfin, contrairement aux recommandations formulées par la Cour en 2010, les dépenses fiscales rattachées à la mission n’ont pas été réévaluées. Une dépense fiscale a même été ajoutée dans le PLF 2012, ce qui porte à 24 le nombre de dépenses rattachées à la mission Politique des territoires pour un montant global estimé dans le PLF 2011 à 405 M€. Les crédits retracés dans la mission ne sont ainsi qu’une expression partielle des moyens alloués à la politique des territoires.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ### − Des ressources extra-budgétaires multiples dans le cas du
 
@@ -270,7 +259,6 @@ Le PITE, au contraire, est un programme mis en place pour répondre à des situa
 En ce qui concerne le programme 112, les écarts entre les montants des crédits mis en place en loi de finances initiale (LFI) et les montants des crédits disponibles s’expliquent principalement par des reports de crédits non consommés en 2010 (41,59 M€). Des crédits ont par ailleurs été annulés en loi de finances rectificative (LFR) ou par des mesures administratives. Ces annulations étaient destinées à financer d’autres programmes dans et hors le périmètre budgétaire du MAAPRAT.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE POLITIQUE DES TERRITOIRES 15 -->
 
 En ce qui concerne le PITE, les écarts s’expliquent aussi par des reports sur l’exercice 2011 de crédits restés sans emploi en 2010 pour un montant de 16,79 M€ en AE et 22,02 M€ en CP. Les crédits votés en LFI ont, par ailleurs, été abondés par les versements du fonds de concours de l’AFITF (25,00 M€ en AE et 20,00 M€ en CP).
 
@@ -287,7 +275,6 @@ L’élaboration des hypothèses relatives aux principaux déterminants de la d�
 [^3]: 3 A travers l’AFII, opérateur du programme, la DATAR contribue à valoriser les pôles auprès d’entreprises étrangères prêtes à investir en France pour développer le tissu économique et contribuer à la création de croissance et d’emploi, notamment dans les filières relatives aux nouvelles énergies et à la gestion des ressources naturelles.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ### − La qualité et la sincérité de l’exercice
 
@@ -314,7 +301,6 @@ Ces évolutions s'expliquent principalement par celles de la dotation du program
 Les dépenses de personnel ont baissé de 0,6 % en raison de la diminution du nombre d’emploi à la DATAR, le départ des personnels du « Grand Paris » ayant eu un effet décalé sur les dépenses.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE POLITIQUE DES TERRITOIRES 17 -->
 
 La mission Politique des territoires, bénéficie en 2011 de fonds de concours important d'un montant total de 25,20 M€ en AE et 20,20 M€ en CP.
 
@@ -337,7 +323,6 @@ En ce qui concerne le PITE, l’accroissement des crédits, surtout en engagemen
 Les crédits du titre 6 représentent 94 % des dépenses du programme 162 et 90 % des dépenses du programme 112. Ce programme comprend, en effet, des moyens d’interventions à travers, principalement, le fonds national à l’aménagement du territoire (FNADT) et la prime à l’aménagement du territoire (PAT).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Sur la PAT, 38 M€ ont été engagés et 29,5 M€ de CP ont été consommés. 268 M€ ont été engagés et 219,6 M€ ont été consommés sur le FNADT. Sur ce dispositif, 139 M€ en AE ont été utilisés pour financer la 5ème année d’exécution des contrats de plan Etat-Région (CPER) 2007-2013.
 
@@ -350,7 +335,6 @@ Le projet de loi de finance (PLF) 2012 dote le programme 112 de 287 M€ en AE e
 Les crédits demandés pour 2012 au titre du PITE s'élèvent à 46,98 M€ en AE et à 36,06 M€ en CP, soit une augmentation de 1,5 % en AE et une baisse de 3,3 % en CP par rapport à 2011. L'action - PEI en faveur de la Corse continue de représenter la part la plus importante du PITE, correspondant à 60,8 % des AE et plus de la moitié des CP du programme. Cette dernière action est abondée, en outre, par des fonds de concours, à hauteur de 40 M€ en CP, en provenance de l'AFITF. Le projet annuel de performance ne permet pas de tracer les financements de ce programme.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE POLITIQUE DES TERRITOIRES 19 -->
 
 ### − LE PILOTAGE DES MOYENS ALLOUES A LA
 
@@ -377,7 +361,6 @@ Le programme 112 concentre une grande partie de ces reports avec 41,59 M€ d’
 Des crédits du programme 112 ont, par ailleurs, été annulés par le décret d’avance pour 9,69 M€ en AE et 33,96 M€ en CP. Les AE annulées ont été ponctionnées sur la réserve de précaution, tandis que les
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 CP annulés ont été pris en partie sur la réserve (8,90 M€), en partie sur des crédits disponibles (25,10 M€). Les CP annulés hors réserve de précaution concernent trois dispositifs du fonds national à l’aménagement du territoire (FNADT) :
 
@@ -398,7 +381,6 @@ Ainsi, 6,10 M€ d’AE et CP ont été reportés sur 2011 au titre des mesures 
 Dans le volet transport du PEI Corse, 10,20 M€ d’AE et 15,40 M€ de CP sont restés sans emploi et ont été reportés sur 2011 en raison d’un retard lié aux élections de 2010 et au changement d’exécutif de la collectivité territoriale de Corse, principal maître d’ouvrage des opérations, qui en a résulté. 20 M€ de CP correspondant aux fonds de concours du volet transport Corse sont de nouveau restés sans emploi en 2011 et ont été reportés sur 2012.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE POLITIQUE DES TERRITOIRES 21 -->
 
 ### − Des ressources extra-budgétaires multiples dans le cas du
 
@@ -419,7 +401,6 @@ Le PITE était un programme expérimental jusqu’au 31 décembre 2008. Il a ét
 Le MIOMCTI explique que « les différents programmes contribuent au PITE par transferts de crédits en base arrêtés en phase de répartition. Chaque dotation se traduit donc par une minoration pour le même montant des autorisations de dépenses du programme contributeur. A titre complémentaire, lorsque la contribution d’un programme a un caractère temporaire, elle alimente le PITE par transfert de crédits en cours de gestion. Le financement via le PITE est en outre complété par l’intervention directe d’opérateurs de l’État, ou de programmes budgétaires ministériels. »  Selon le MIOMCTI, « le PITE ne créée pas de mesures supplémentaires étant entendu qu’il constitue uniquement un moyen pour financer certaines actions interministérielles. Aussi, même en l’absence de portage par le PITE, la conduite des actions serait assurée par les différents programmes (…)  ».
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 En vue de la prochaine programmation triennale, une réflexion pourrait être menée afin de déterminer la place à donner au PITE au sein de la politique des territoires. S’il était décidé de le reconduire, il faudrait s’assurer que ses mesures ont réellement, pour les territoires, une valeur ajoutée par rapport aux actions habituellement menées au travers des autres programmes par les services déconcentrés. Les projets soumis au comité national du PITE devraient être examinés systématiquement au travers d’une liste de critères précis de façon à ce que le recours au PITE se fasse dans des cas exceptionnels justifiés au titre de l’ensemble des critères. Cette liste de critères devrait être validée par l’instance de pilotage du PITE.
 
@@ -440,7 +421,6 @@ La DATAR ne dispose pas en propre d’un logiciel de rémunération dans la mesu
 Un gain certain en termes de temps passé et de justesse du suivi serait réalisé si cette mise à jour pouvait être réalisée en direct dans une application partagée avec les SPM, compatible et interopérable avec le système d’information des ressources humaines développé par l’opérateur national de paye.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE POLITIQUE DES TERRITOIRES 23 -->
 
 Une application dénommée POEMS existe d’ores et déjà mais n’est pas interfacée avec les autres systèmes d'information de l'Etat (dont Paye). Les données de paye font l'objet d'un chargement direct par l'utilisateur.
 
@@ -463,7 +443,6 @@ Un schéma d'emplois a été introduit par rapport à 2010. Il prévoyait pour 2
 Au titre du « 1 sur 2 », selon les données de la DATAR, une suppression d’emploi peut être comptabilisée. Pour 2009 et 2010 respectivement, il manquait 0,50 et 0,80 suppressions d’ETP ce qui porte pour la période 2009-2011 à 1,30 ETP l’écart avec le « 1 sur 2 » théorique prévu dans le triennal 2009-2011. L’économie réalisée est de 302 398 euros. Il n’y a pas de retour catégoriel.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ### − Une vacance de poste structurelle difficile à résorber
 
@@ -492,7 +471,6 @@ La Cour avait recommandé en 2010 de rechercher un ou des indicateurs pour mieux
 La DATAR indique qu’elle va conduire en début d’année 2012 une réflexion en partenariat avec l’ensemble des ministères contributeurs du document de politique transversale Aménagement du territoire, visant notamment à créer un objectif associé à un indicateur permettant d’évaluer l’intégralité de la politique transversale. Elle souligne que ce travail de réflexion portera sur la présentation et le contenu du document de politique transversale pour améliorer le document qui sera présenté avec le projet de loi de finance 2013. L’exercice vise aussi à améliorer les contributions des ministères impliqués dans le document de politique transversale.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE POLITIQUE DES TERRITOIRES 25 -->
 
 Toutefois, les travaux ont pris du retard. Ils devaient en effet, débuter en janvier 2012 par une évaluation interne et être réalisés par un chargé de mission. Le recrutement de ce dernier a pris du retard.
 
@@ -511,7 +489,6 @@ Ainsi, l’indicateur 3.1 - Taux de suivi dans PRESAGE des crédits de l’Etat 
 L’indicateur 3.2 - Nombre de cartes visualisées et de fichiers de données téléchargés à partir du site de l'observatoire des territoires est peu lisible. Il ne traduit pas de façon claire l’objectif recherché qui est de suivre l’évolution de la fréquentation du site de la DATAR pour s’assurer de l’intérêt de la politique menée pour l’usager. Sa formulation pourrait être clarifiée mais un indicateur plus global pourrait être plus pertinent (comptabilisation du nombre de consultation du site de la DATAR avec répartition par catégorie d’usager, région ; nombre de contacts avec la DATAR – suite à consultation ou non du site - ayant abouti à un résultat concret sur le terrain).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 L’indicateur 1.1 - Taux de réalisation des emplois effectivement créés par les bénéficiaires de la PAT affiche des cibles respectivement de 55,0 %, 55,0 % et 57,0 % pour 2009, 2010 et 2011 et le résultat atteint est justement pour ces années respectives de 55,0 %, 55,0 % et 57,0 %. La méthode de calcul pour cet indicateur a été revue en 2011 : il intègre l’ensemble des projets – achevés ou non – de sorte que les taux indiqués paraissent plus cohérents qu’ils ne l’étaient avant. Néanmoins, la mesure de l’efficacité de la prime se fait toujours a posteriori. Elle aurait du être complétée par un indicateur à court terme (par exemple, effet de levier sur les investissements ou caractère incitatif de l’aide par emploi créé) permettant un pilotage budgétaire du dispositif que n’autorisent pas les indicateurs de long terme.
 
@@ -526,7 +503,6 @@ Concernant les crédits de fonctionnement et les crédits de personnel qui ne so
 Le MIOMCTI souligne un changement entre 2010 et 2011 dans le dispositif de performance du programme concernant l’indicateur 2.1 - Evolution des délais de réalisation des projets. Celui-ci a été complété par un sous-indicateur relatif au taux d’avancement des projets lancés il y a trois ans ou plus. Avant cette évolution, le sous-indicateur s’intéressait aux seuls projets lancés il y a trois ans. Cette évolution permet selon le MIOMCTI d’apprécier l’ensemble des opérations du PEI car cet indicateur pourrait être renseigné dans un délai relativement court, de l’ordre de deux mois au maximum après la fin de chaque exercice budgétaire.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE POLITIQUE DES TERRITOIRES 27 -->
 
 Un effort de définition devrait être apporté aux indicateurs. En effet, certains indicateurs semblent plus relever de l’application directe des normes que de la performance de la politique menée, par exemple les indicateurs Pourcentage de stations de mesure dépassant la limite de 50 mg/l en nitrates, Pourcentage de conformité des prises d'eau concernées par le contentieux européen. Le nouveau sous-indicateur introduit en 2011 semble relever d’un simple suivi de gestion et pourrait être amélioré. Il est à noter qu’il n’est pas renseigné deux mois après la fin de l’exercice 2011. Un effort de suivi de ces indicateurs devrait également être apporté. Les données 2011 sont en effet indisponibles et le statut des chiffres fourni non précisé.
 
@@ -551,7 +527,6 @@ Les montants des crédits ouverts en loi de finance initiale (LFI) 2011 sont con
 Le volume des CP a été réduit en LFI 2011 par rapport à la programmation triennale 2009-2011, justifiée par la résorption de la dette du fonds national à l’aménagement du territoire (FNADT) en 2009 grâce à l’abondement de 70 M€ au titre du plan de relance.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Il n’y a pas eu d’ajustement de la LFI 2012 et de la programmation triennale au vu de l’exécution 2011. Il n’y a pas de risque de dérapage identifié actuellement sur cette programmation triennale
 
@@ -580,7 +555,6 @@ Dans le cadre des arbitrages préalables au budget pluriannuel 2011-2013, le mon
 Contrairement aux recommandations précédentes de la Cour, les dépenses fiscales n’ont pas été réévaluées. Si dans l’ensemble, on constate une diminution de la charge des dépenses fiscales rattachées à la mission Politique des territoires - leur montant global est passé de 934 M€ en 2007 à 406 M€ en 2011 – la comparaison avec le montant de la mission montre que les crédits retracés dans cette mission ne sont qu’une expression partielle des moyens alloués à la politique des territoires. Une réévaluation complète des dépenses fiscales devrait être prévue. Seules les dépenses ayant un impact effectif sur l’aménagement des territoires devraient être rattachées à la mission.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE POLITIQUE DES TERRITOIRES 29 -->
 
 La diminution du montant des dépenses fiscales s’explique par la fin d’incidence budgétaire de plusieurs parmi les plus coûteuses des dépenses. Elle n’est pas la conséquence d’un choix de politique publique : les acteurs institutionnels de l’aménagement du territoire en général et le responsable du programme 112 en particulier n’ont pas prise sur les dépenses fiscales rattachées à cette mission à l’initiative de la direction du budget. Pour procéder à leur évaluation, le MAAPRAT a proposé de mandater en 2012 une mission conjointe Inspection générale des finances (IGF) – Conseil général de l’alimentation, de l’agriculture et des espaces ruraux (CGAAER).
 
@@ -607,7 +581,6 @@ Les crédits du titre 6 financent deux dispositifs sur le programme 112 : la pri
 Les défaillances du système de suivi et d’évaluation de l’efficacité du PAT, la faiblesse des crédits budgétaires qui lui sont consacrés relativement aux objectifs censés justifier son attribution, ainsi que les redondances manifestes avec d’autres mécanismes d’aides mieux dotés financièrement font douter du bien-fondé du maintien de ce dernier dispositif d’aide directe.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Par ailleurs, de trop nombreux exemples illustrent l’inobservation des dispositions réglementaires qui devraient s’appliquer avant toute décision d’octroi.
 
@@ -622,7 +595,6 @@ Le programme 112 compte un seul opérateur, l’Agence française pour les inves
 A 2,1 %, la part des subventions qui sont alloués à l’AFII rapportées au montant global des crédits de la mission est restée constante sur cette période. En revanche, la part des emplois « opérateurs » dans le plafond consolidé de la mission était de 46 % en 2007 et s’élevait en 2011 à 52,36 %.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE POLITIQUE DES TERRITOIRES 31 -->
 
 ### − LES RECOMMANDATIONS DE LA COUR
 
@@ -651,7 +623,6 @@ En ce qui concerne la politique des territoires de façon générale,
 \4. une évaluation des dépenses fiscales rattachées à la politique des territoires devrait être effectuée et les dépenses fiscales de faible portée supprimées (rappel des recommandations de 2009 et 2010) ; un véritable travail d’évaluation doit être initié et mené à son terme en 2013.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 En ce qui concerne le programme 112,
 

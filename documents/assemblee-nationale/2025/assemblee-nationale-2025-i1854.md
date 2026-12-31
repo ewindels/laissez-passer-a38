@@ -46,7 +46,6 @@ PAR MM. IDIR BOUMERTIT et MAXIME MICHELET,
 Députés.
 
 <!-- p. 3 -->
-<!-- entete-page: –– 3 –– -->
 
 <!-- sommaire -->
 - SOMMAIRE ___ Pages INTRODUCTION ........................................................................................................... — p. 13
@@ -67,7 +66,6 @@ Députés.
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: –– 4 –– -->
 
 <!-- sommaire -->
 - B. UNE PRÉFIGURATION LABORIEUSE, SANS DÉBAT AVEC LA REPRÉSENTATION NATIONALE NI RÉELLE VOLONTÉ DE CONCERTATION AVEC LES PARTIES PRENANTES ................................... — p. 42
@@ -97,7 +95,6 @@ Députés.
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: –– 5 –– -->
 
 <!-- sommaire -->
 - II. L’OBSESSION DE LA GÉNÉRALISATION, UNE CHIMÈRE ABSURDE ......... — p. 75
@@ -128,7 +125,6 @@ Députés.
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- entete-page: –– 6 –– -->
 
 <!-- sommaire -->
   - 3. L’implication limitée du ministère des armées dans les séjours de cohésion — p. 108
@@ -158,7 +154,6 @@ Députés.
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: –– 7 –– -->
 
 <!-- sommaire -->
     - 5. L’inclusion dans les séjours de cohésion des jeunes en situation de handicap ou nécessitant un suivi sanitaire spécifique — p. 136
@@ -186,7 +181,6 @@ Députés.
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: –– 8 –– -->
 
 <!-- sommaire -->
       - b. Une architecture en évolution permanente, en dépit de certaines constantes dans les thématiques, et un cadre national de plus en plus strict — p. 152
@@ -220,7 +214,6 @@ Députés.
 <!-- /sommaire -->
 
 <!-- p. 9 -->
-<!-- entete-page: –– 9 –– -->
 
 <!-- sommaire -->
     - 4. La nécessité d’une vigilance accrue face aux dysfonctionnements et aux dérapages — p. 196
@@ -248,7 +241,6 @@ Députés.
 <!-- /sommaire -->
 
 <!-- p. 10 -->
-<!-- entete-page: –– 10 –– -->
 
 <!-- sommaire -->
 - C. LA VALORISATION DES SÉJOURS DE COHÉSION DANS L’ENGAGEMENT DES JEUNES, DANS LEUR PARCOURS SCOLAIRE ET DANS LEUR VIE DE CITOYENS — p. 221
@@ -279,7 +271,6 @@ Députés.
 <!-- /sommaire -->
 
 <!-- p. 11 -->
-<!-- entete-page: –– 11 –– -->
 
 <!-- sommaire -->
 - VI. LA NÉCESSITÉ DE PROPOSER À LA JEUNESSE DES POLITIQUES DE CITOYENNETÉ LISIBLES ET COHÉRENTES — p. 241
@@ -310,7 +301,6 @@ Députés.
 <!-- /sommaire -->
 
 <!-- p. 13 -->
-<!-- entete-page: –– 13 –– -->
 
 # INTRODUCTION
 
@@ -331,7 +321,6 @@ jeunesse et citoyenneté, une culture à réinventer, Sénat, n° 648 (2021-2022
 recensement, la journée défense et citoyenneté et l’appel sous les drapeaux ».
 
 <!-- p. 14 -->
-<!-- entete-page: –– 14 –– -->
 
 Les objectifs assignés au dispositif « SNU » sont multiples et ont évolué au fil du temps. Toutefois, ils sont définis comme suit par le code du service national : « renforcer la cohésion nationale, de favoriser la mixité sociale et territoriale, de développer une culture de l’engagement et de contribuer à l’orientation et à l’accompagnement des jeunes » (1). Depuis 2019, le SNU concerne des jeunes âgés de 15 à 17 ans et comporte, en théorie, trois phases :
 
@@ -350,7 +339,6 @@ Au total, entre 2019 et 2024, près de 150 000 jeunes ont participé aux séjour
 relatives au service national universel. Les MIG revêtent un caractère philanthropique, éducatif, environnemental, scientifique, social, sportif, familial ou culturel, ou concourent à des missions de défense et de sécurité civile ou de prévention ou à la prise de conscience de la citoyenneté française et européenne. À ce stade, les associations cultuelles ou politiques, les organisations syndicales, les congrégations, les fondations d’entreprise ou les comités d’entreprise ne peuvent proposer des missions d’intérêt général.
 
 <!-- p. 15 -->
-<!-- entete-page: –– 15 –– -->
 
 De fait, le nombre de jeunes ayant suivi un séjour de cohésion est non seulement très en deçà des cibles annuelles mais surtout très éloigné des ambitions affichées par les gouvernements successifs jusqu’à l’été 2024, à savoir généraliser les séjours de cohésion à l’ensemble des jeunes des classes d’âge concernées.
 
@@ -369,7 +357,6 @@ Le Service national universel. Un premier bilan, cinq années après son lanceme
 Le Service national universel : le pilotage et l’organisation logistique des séjours de cohésion, février 2024 (non publié).
 
 <!-- p. 16 -->
-<!-- entete-page: –– 16 –– -->
 
 Alors qu’une grande partie des acteurs de l’éducation (enseignants et chefs d’établissement) est au mieux réticente, considérant, pour l’essentiel, qu’il y a d’autres priorités, notamment en période de contraintes budgétaires, et au pire franchement opposée, pour des raisons de principe – en particulier par hostilité à toute forme de lien entre la jeunesse, l’école et l’armée –, on ne peut que relever la large satisfaction des jeunes qui ont participé aux séjours de cohésion, puisque plus de neuf participants sur dix sont contents, voire très contents, de leur expérience, si l’on se fie aux résultats des enquêtes annuelles menées par l’Institut national de la jeunesse et de l’éducation populaire (Injep) (1).
 
@@ -380,7 +367,6 @@ Par ailleurs, les nombreux dysfonctionnements constatés lors des premières ann
 (1) Créé par le décret n° 2015-1771 du 24 décembre 2015, l’Institut national de la jeunesse et de l’éducation populaire (Injep) est un service à compétence nationale rattaché au directeur de la jeunesse, de l’éducation populaire et de la vie associative (Djepva). (2) Alors que dans les colonies de vacances ou les accueils de loisirs, les « professionnels » titulaires d’un brevet d’aptitude aux fonctions d’animateur en accueils collectifs de mineurs (Bafa) ou d’un brevet d’aptitude aux fonctions de directeur en accueils collectifs de mineurs (BAFD), peuvent être accompagnés par 20 % d’autres personnes non titulaires d’un brevet, ce taux est de 40 % dans le cadre des séjours de cohésion (article R. 227- 19 du code de l’action sociale et familiale, CASF).
 
 <!-- p. 17 -->
-<!-- entete-page: –– 17 –– -->
 
 de mineurs (colonies de vacances gérées par les mouvements d’éducation populaire, scoutisme, etc.). C’est encore plus vrai depuis que les autorités de l’État se sont engagées dans une trajectoire de délégation de la gestion de l’organisation des séjours aux associations d’éducation populaire, dont c’est le cœur de métier.
 
@@ -395,7 +381,6 @@ Enfin, lors de l’examen du projet de loi de finances (PLF) pour 2025 (4), le S
 (1) Mission d’information de la commission des affaires culturelles et de l’éducation sur les conditions d’accueil et d’encadrement des séjours de cohésion du service national universel, du 30 avril 2024 au 9 juin 2024, dont les rapporteurs étaient Agnès Firmin Le Bodo et Léo Walter. (2) Le bureau de la commission des affaires culturelles et de l’éducation créa la présente mission d’information le 23 octobre 2024. (3) L’article 145 du Règlement de l’Assemblée nationale prévoit qu’une « mission composée de deux membres doit comprendre un député appartenant à un groupe d’opposition ». (4) On rappellera que l’Assemblée nationale a rejeté le 12 novembre 2024 la première partie du PLF pour 2025 (recettes) en première lecture, ce qui a entraîné l’arrêt de l’examen du texte à ce stade à l’Assemblée nationale et son renvoi au Sénat. (5) Au Sénat, les amendements Amt n° II-3 et Amt n° II-1226 rect. entendaient réduire de 100 millions d’euros les crédits de l’action 06 Service national universel du programme 163 Jeunesse et vie associative, sur un budget suppression pure et simple des séjours de cohésion de l’année 2025, c’est-à-dire avant même la conclusion des travaux de la mission. À cet égard, au début de l’année 2025, le ministère chargé de la jeunesse a procédé à un transfert de crédits au sein du programme 163 afin de porter la dotation du SNU à 66 millions d’euros environ, de manière à financer les séjours de cohésion déjà programmés pour le premier semestre 2025. De fait, aucune campagne d’inscription en vue de nouveaux séjours de cohésion n’a été lancée pour le second semestre de cette année, qu’il s’agisse de séjours HTS ou de séjours CLE.
 
 <!-- p. 18 -->
-<!-- entete-page: –– 18 –– -->
 
 À l’occasion de différentes interventions publiques (voir l’encadré ci-dessous) (1), le président de la République a annoncé une « grande refonte » du SNU « pour qu’il corresponde aux besoins de la nation et aux priorités que nous avons identifiées », sans toutefois acter clairement la suppression du dispositif dans sa forme actuelle ni préciser le cadre et les modalités d’une réforme. Si l’hypothèse d’un rétablissement du service militaire, tel qu’il existait avant sa suspension en 1997, ne paraît pas une option envisagée à ce stade (2), une éventuelle réforme du SNU irait néanmoins, si l’on en juge d’après la tonalité du discours présidentiel, dans le sens d’une participation accrue de la jeunesse aux efforts de défense de la nation (3), par la mobilisation de davantage de jeunes volontaires en renfort des armées, notamment au regard du contexte géopolitique (4).
 
@@ -406,7 +391,6 @@ prévisionnel de 128 millions d’euros. Voir : https://www.senat.fr/amendements
 davantage-de-jeunes-volontaires-en-renfort-des-armees_6507304_823448.html
 
 <!-- p. 19 -->
-<!-- entete-page: –– 19 –– -->
 
 Discours du président de la République lors des vœux aux armées
 
@@ -425,14 +409,12 @@ Cinq années après une mise en place pour le moins chaotique, où la communicat
 Même si ses objectifs sont louables, et alors que les rapporteurs reconnaissent la nécessité de proposer aux jeunes, Français comme étrangers, des outils favorisant et valorisant leur engagement citoyen, le service national universel, dénoncé à l’envi comme un « gadget » né d’un « caprice » présidentiel, ne saurait être le dispositif approprié pour y parvenir. Les rapporteurs sont convaincus que la plus-value des séjours de cohésion par rapport aux autres dispositifs de promotion de l’engagement citoyen à destination de la jeunesse n’est pas suffisante. Plutôt que de continuer à juxtaposer ces différents dispositifs, il convient de faire monter en puissance ceux qui fonctionnent et d’en rénover d’autres. Ainsi, à l’issue de leur mission, les rapporteurs préconisent la suppression du SNU et la mise en place de mesures alternatives, détaillées à la fin du présent rapport, qui, notamment, renforcent le rôle de l’école dans la promotion de l’engagement citoyen.
 
 <!-- p. 20 -->
-<!-- entete-page: –– 20 –– -->
 
 Conformément au périmètre qui lui avait été assigné, la mission d’information s’est limitée aux séjours de cohésion : les phases ultérieures du SNU (mission d’intérêt général et engagement sur le moyen terme) ne sont donc pas évaluées en tant que telles, même si elles sont abordées dans le but d’éclairer les effets des séjours de cohésion sur l’engagement des jeunes.
 
 Après un rappel des conditions de la mise en place du SNU, né d’un projet présidentiel flou (partie I) poursuivant l’objectif chimérique d’une généralisation à court ou moyen terme (partie II), la mission présente l’organisation et les activités des séjours du SNU (préparation et déroulement, parties III et IV), avant de se consacrer à une évaluation des résultats des séjours au regard de leurs objectifs comme de leur coût financier et à une présentation de l’appréhension des séjours par les acteurs concernés (partie V). Une dernière partie présente la pluralité des dispositifs de promotion d’engagement citoyen ainsi que les propositions des rapporteurs pour remplacer les séjours de cohésion.
 
 <!-- p. 21 -->
-<!-- entete-page: –– 21 –– -->
 
 I.  LE SERVICE NATIONAL UNIVERSEL : UN PROJET PRÉSIDENTIEL FLOU
 
@@ -453,7 +435,6 @@ Les bases du projet d’Emmanuel Macron, s’agissant du service national univer
 (1) Loi n° 97-1019 du 28 octobre 1997 portant réforme du service national. (2) Le service national antérieur à 1997 était obligatoire pour tous les hommes à partir de 18 ans. En revanche, il ne se limitait pas au service militaire (encadrement et instruction militaire), qui était la forme principale, la plus identifiable, qui a marqué des générations de Français. Il comprenait également des services alternatifs avec des conditions d’exécution différentes (une durée variable, par exemple), notamment le service de coopération civile ou militaire, pour les jeunes souhaitant effectuer leur service à l’étranger ou encore le service civil (souvent dans des associations, hôpitaux, etc.) pour les objecteurs de conscience.
 
 <!-- p. 22 -->
-<!-- entete-page: –– 22 –– -->
 
 Le futur président de la République présentait le projet dans les termes suivants :
 
@@ -466,7 +447,6 @@ Emmanuel Macron avançait, par ailleurs, un chiffrage du dispositif : « Avec de
 metiers, page consultée en janvier 2025. Les archives du parti En Marche ne sont plus accessibles en ligne, mais le discours du 18 mars peut être consulté à l’adresse suivante : https://storage.googleapis.com/en-marche-fr/ressources/adherents/5.Discours_et_%20interventions/2017-03-18-DE%CC%81FENSE-DISCOURS-EMMANUEL-MACRON.pdf candidat, d’un « projet de société majeur ». En ce qui concernait le déploiement du dispositif, aucune date n’était avancée, mais, de toute évidence, le candidat n’entendait pas tarder.
 
 <!-- p. 23 -->
-<!-- entete-page: –– 23 –– -->
 
 # b. Un projet marqué du sceau des attentats de 2015, dans un contexte international caractérisé par une multiplication des menaces
 
@@ -483,7 +463,6 @@ L’ancienne majorité présidentielle a fréquemment reproché à ses opposants
 (1) Depuis la Révolution française, plusieurs « gardes nationales » ont été instituées. La plus récente a été créée par le décret n° 2016-1364 du 13 octobre 2016.
 
 <!-- p. 24 -->
-<!-- entete-page: –– 24 –– -->
 
 l’ensemble d’une classe d’âge, se déroulant dans les casernes et encadré par des soldats et des gendarmes. Il s’agissait, selon ses propres mots, de permettre aux jeunes de « faire l’expérience de la vie militaire », ce qui était supposé faire naître chez certains l’envie de s’engager dans l’armée ou la garde nationale.
 
@@ -500,7 +479,6 @@ https://www.ipsos.com/fr-fr/les-francais-favorables-un-service-militaire-mais-pa
 forces armées sur le service national universel, Assemblée nationale, n° 667 (XVe législature), février 2018.
 
 <!-- p. 25 -->
-<!-- entete-page: –– 25 –– -->
 
 En outre, l’âge d’incorporation n’avait cessé de reculer, en raison de l’allongement de la durée des études. Dès lors, les jeunes appelés avaient déjà entamé leur vie d’adulte au moment d’« entrer à la caserne ». « Le service militaire n’était donc plus vécu comme un rite d’entrée dans la vie d’adulte mais plutôt comme une perturbation sur le chemin de celle-ci. » Pour ces jeunes hommes, « l’apprentissage des règles de l’autorité n’était que marginal, le temps du service étant plutôt perçu comme une corvée à effectuer sous les ordres d’un adjudant Kronenbourg ».
 
@@ -517,7 +495,6 @@ Au-delà de la nostalgie dont était porteur le projet d’un service national u
 Le Monde, vendredi 12 juillet 2025.
 
 <!-- p. 26 -->
-<!-- entete-page: –– 26 –– -->
 
 rapporteurs ont certaines divergences quant à l’appréciation de cette situation, ils se rejoignent sur un point, comme du reste l’ensemble des personnes qu’ils ont entendues et rencontrées durant la mission d’information, y compris des personnels militaires : le rôle de l’armée n’est ni de ramener la jeunesse française dans le « droit chemin », ni de l’éduquer, ni même de la socialiser.
 
@@ -536,7 +513,6 @@ Durant l’année qui suivit la victoire à l’élection présidentielle d’Em
 (1) Assemblée nationale, séance du mardi 4 juillet 2017. (2) Édouard Philippe est né en 1970 et a effectué son service militaire en 1994.
 
 <!-- p. 27 -->
-<!-- entete-page: –– 27 –– -->
 
 les affaires que lui confie la ministre des armées » (1). Dans le cadre d’une audition devant la commission de la défense et des forces armées de l’Assemblée nationale le 4 octobre 2017, Geneviève Darrieussecq avait indiqué, à titre liminaire, les missions qui lui avaient été confiées par sa ministre de tutelle. Parmi les premières citées figuraient « le lien armée-Nation » et « la jeunesse ». La veille, entendue elle aussi par la même commission, la ministre des armées, interrogée sur le SNU, avait explicitement laissé le soin à sa secrétaire d’État d’exposer l’avancement du dossier aux parlementaires (2). Or celle-ci, entendue le lendemain, avait presque explicitement refusé d’en endosser la responsabilité, renvoyant celle-ci au premier ministre lui-même : « Ce projet est piloté par le Premier ministre » (3), tout en reconnaissant y être « pleinement associée ». Ces déclarations illustrent les incertitudes caractérisant la gouvernance du projet, qui devaient devenir une constante du SNU.
 
@@ -547,7 +523,6 @@ La lettre de mission définissait de la manière suivante les objectifs du futur
 (1) Décret n° 2017-1150 du 10 juillet 2017 relatif aux attributions de la secrétaire d’État auprès de la ministre des armées, article 1er. (2) https://www.assemblee-nationale.fr/dyn/15/comptes-rendus/cion_def/l15cion_def1718001_compte-rendu (3) https://www.assemblee-nationale.fr/dyn/15/comptes-rendus/cion_def/l15cion_def1718003_compte-rendu (4) Cette mission était composée de M. Philippe Sauzey, inspecteur général de l’administration, M. Michel Labbé, général, chargé de mission à l’inspection générale de l’administration, Mme Anne-Chantal Le Noan, contrôleur général des armées, M. Jean-François Verdier, inspecteur général des finances, M. Rémy Gicquel, inspecteur général de l’administration de l’éducation nationale et de la recherche, M. Patrice Blemont, inspecteur général de l’administration de l’éducation nationale et de la recherche, M. Yann Dyevre, inspecteur général de la jeunesse et des sports. (5) Citée par le rapport d’information sur le service national universel précité, n° 667 (XVe législature).
 
 <!-- p. 28 -->
-<!-- entete-page: –– 28 –– -->
 
 Durant son audition du 4 octobre 2017 précitée, Geneviève Darrieussecq avait fait preuve de prudence, soulignant que le gouvernement en était « à une phase de réflexion » et s’attachant à établir une distinction entre « service national » et « service militaire ». Tout en reconnaissant le rôle important du ministère des armées, elle estimait que celui-ci ne serait pas le seul impliqué, même si les contours de la gouvernance future apparaissaient – déjà – étrangement flous : « Les armées ne seront pas les seules impliquées dans cette réflexion. Comme il ne s’agit pas d’un service militaire mais d’un service national, le ministère de l’Éducation nationale sans doute, le ministère de l’Intérieur peut-être, voire d’autres ministères y participeront. » (1)
 
@@ -560,7 +535,6 @@ Plusieurs scénarios y étaient explorés, donnant une idée de l’état des r�
 (1) https://www.assemblee-nationale.fr/dyn/15/comptes-rendus/cion_def/l15cion_def1718003_compte-rendu (2) Lors de la présentation de son rapport sur le service national, le 14 février 2018, Mme Marianne Dubois déplora de ne pas y avoir eu accès, tout en soulignant que le président de la commission l’avait demandé et se l’était vu refuser lui aussi, ce qui la conduisit à déclarer : « Il ne s’agit pas d’un mépris de l’opposition, puisque vous l’aviez vous-même demandé, monsieur le président, sans plus de succès. Il s’agit donc globalement d’un mépris du Parlement. » Le même jour, elle estima également que l’exécutif avait « mis des bâtons dans les roues » à la mission qu’elle-même et sa co-rapporteure Mme Émilie Guerel avaient conduite, confirmant ainsi en partie les informations du journal Les Échos, qui affirmait, le 4 février 2018, qu’à la demande de l’exécutif, la publication d’un rapport « qui voulait flinguer le projet » avait été reportée. (3) Marie-Christine Corbier, « Le rapport qui accable le service national universel », Les Échos, 4 février 2018.
 
 <!-- p. 29 -->
-<!-- entete-page: –– 29 –– -->
 
 selon des modalités combinant les deux formules. Pour la version incluant l’hébergement, les inspecteurs avançaient l’hypothèse d’utiliser les internats des lycées et collèges – 226 000 places –, tout en soulignant la vétusté de nombre d’entre eux, ainsi que les 120 000 places dans les centres régionaux des œuvres universitaires et scolaires (Crous). Cela supposait d’organiser le SNU pendant les vacances scolaires et de mobiliser les personnels des collectivités, les enseignants et les militaires durant cette période, avec les difficultés afférentes.
 
@@ -579,7 +553,6 @@ Le président de la République fut donc obligé de rassurer les militaires le 1
 de programmation militaire fut promulguée le 13 juillet de la même année et publiée au Journal officiel du 14 juillet.
 
 <!-- p. 30 -->
-<!-- entete-page: –– 30 –– -->
 
 sera mené à son terme, il entrera à bon port ; il sera conduit par l’ensemble des ministères concernés, et pas simplement celui des armées ; il aura un financement ad hoc qui ne viendra en rien impacter la loi de programmation militaire. » (1)
 
@@ -596,7 +569,6 @@ Ces réticences envers le SNU étaient appelées à perdurer. Sarah El Haïry, n
 Figaro, 10 février 2022.
 
 <!-- p. 31 -->
-<!-- entete-page: –– 31 –– -->
 
 structurelle dans l’organisation des séjours de cohésion. Et j’en ai pleinement eu conscience lorsque j’ai pris mes fonctions. » Outre les raisons déjà mentionnées, l’ancienne secrétaire d’État a également mentionné « une culture institutionnelle prudente face à un dispositif jugé "hors champ" des missions classiques des armées de métier, qui pouvait susciter des interrogations sur le rôle attendu, le cadre d’intervention, ou les responsabilités juridiques » (1).
 
@@ -613,7 +585,6 @@ Sur la forme, signe de l’attachement réaffirmé du président de la Républiq
 François Hollande, actuellement ministre déléguée chargée de la ville.
 
 <!-- p. 32 -->
-<!-- entete-page: –– 32 –– -->
 
 directrice de la jeunesse, de l’éducation populaire et de la vie associative (Djepva) et déléguée interministérielle à la jeunesse (en mars 2021) (1).
 
@@ -628,7 +599,6 @@ En revanche, pour ce qui est de la répartition des rôles au sommet de l’exé
 (1) Mme Emmanuelle Pérès était alors directrice générale adjointe de la plateforme automobile (organisme chargé de développer et consolider la filière automobile), et depuis 2011 vice-présidente de l’Agence du service civique. Mme Marion Chapulut était présidente de CitizenCorps, une association œuvrant en faveur de la jeunesse. M. Guy Lavocat était consultant en ressources humaines. Le groupe de travail se réunit à l’École militaire (cf. Le Point, 21 février 2018). (2) Daniel Ménaouine, rapporteur du groupe de travail SNU, Rapport relatif à la création d’un service national universel, 26 avril 2018 : https://www.vie-publique.fr/files/rapport/pdf/272534.pdf
 
 <!-- p. 33 -->
-<!-- entete-page: –– 33 –– -->
 
 Le groupe de travail avait-il vraiment vocation à formuler des propositions opérationnelles ? C’était son objet, mais certains doutes étaient formulés au sein même de l’exécutif, comme du reste depuis le début du projet. Quelques jours après la constitution du groupe, une personne proche du dossier formulait dans la presse les observations suivantes : « Le président avait lancé une idée en l’air, qui n’avait jamais atterri […], mais ce n’est pas ce groupe qui y parviendra. » La même personne poursuivait : « Ni Florence Parly ni Jean-Michel Blanquer ne s’étaient emparés du projet, précise un autre expert, et quand il a constaté que ça n’avançait pas, le président a remis tout le monde sur terre, donné un coup de pression. » (1)
 
@@ -645,7 +615,6 @@ La première phase devait concerner les jeunes de 15 ans minimum et 18 ans maxim
 (1) Le Point, 21 février 2018. (2) Parmi les personnes entendues, figuraient sept parlementaires, un président de conseil départemental, des hauts fonctionnaires et directeurs d’administration centrale, des militaires en assez grand nombre, une dizaine de personnalités qualifiées, les représentants d’une vingtaine d’associations ou de têtes de réseau associatives et une quinzaine de « groupes de jeunes » de nature assez hétérogène : outre des élus au Conseil national de la vie lycéenne et au Conseil supérieur de l’éducation, on trouvait des lycéens rencontrés dans leur établissement dans le cadre de visites de terrain. (3) Rapport relatif à la création d’un service national universel, précité.
 
 <!-- p. 34 -->
-<!-- entete-page: –– 34 –– -->
 
 d’année, ce qui garantit une moindre perturbation des apprentissages. » Une « redéfinition des programmes scolaires » était même envisagée pour faciliter l’intégration du SNU durant l’année suivant la troisième.
 
@@ -658,7 +627,6 @@ La fin du « séjour d’intégration » pourrait se conclure par « une cérém
 Ce séjour de quinze jours constituait, pour le groupe de travail, une proposition de repli rendue inévitable par les obstacles matériels et juridiques que supposait la commande présidentielle : « Idéalement, cette phase 1 devrait être continue et durer un mois : une telle durée est suffisante pour l’ensemble des formations et des activités envisagées, et permet une expérience approfondie de la vie en collectivité, en groupe, remplissant complètement les objectifs assignés au service national universel en termes de brassage social et territorial. Il est évident que le fait d’imposer une telle période, pose, par ses caractéristiques, des difficultés non négligeables. » La première d’entre elles tenait à l’hébergement : compte tenu des capacités actuelles, il faudrait « étaler la réalisation par un contingent de cette période d’un mois sur au moins 8 ou 9 mois ». Par ailleurs, le coût serait alors « maximisé, sollicitant des moyens (de déplacement et d’hébergement) ainsi qu’un encadrement (24/24 en enceinte fermée) de manière intense ». Autrement dit, le projet initialement défendu par le candidat Macron était définitivement discrédité et, par là même, quasiment enterré.
 
 <!-- p. 35 -->
-<!-- entete-page: –– 35 –– -->
 
 S’agissant du coût, la solution préconisée par le groupe de travail était évaluée, sans être ni détaillée ni justifiée, à 1,75 milliard d’euros sur sept ans pour les infrastructures et 1,6 milliard d’euros par an en année pleine pour la seule phase des « séjours d’intégration ». Avec le recul, cette estimation paraît singulièrement sous-évaluée, ce qui est d’autant plus étonnant que des chiffres bien plus crédibles avaient d’ores et déjà été avancés à ce stade de la réflexion.
 
@@ -673,7 +641,6 @@ Enfin, le groupe de travail insistait sur la nécessité d’associer les premie
 (1) Ibid. Le rapport Dubois-Guerel, précité, avait défendu la même idée. (2) https://medias.vie-publique.fr/data_storage_s3/rapport/pdf/272534.pdf (3) Rapport relatif à la création d’un service national universel, précité.
 
 <!-- p. 36 -->
-<!-- entete-page: –– 36 –– -->
 
 et avec celles de parents d’élèves, une consultation approfondie, avant toute prise de position officielle des pouvoirs publics et avant d’écrire le projet de loi de programmation. […] Un projet donnant à la jeunesse les clefs de son avenir civique ne peut se construire contre elle ou sans elle. » (1)
 
@@ -692,7 +659,6 @@ Plus étonnant, le premier ministre situait la première phase du SNU « dans le
 (1) Ibid. (2) https://www.vie-publique.fr/discours/206124-conseil-des-ministres-du-27-juin-2018-les-grands-principes-du- service-n notamment parce que les jeunes âgés de plus de 16 ans n’y étaient plus soumis. Le rapport s’orientait plutôt vers un prolongement des obligations imposées aux citoyens sur le fondement du code du service national, à la suite du recensement.
 
 <!-- p. 37 -->
-<!-- entete-page: –– 37 –– -->
 
 Au moment même où les contours du SNU commençaient à se préciser, le Parlement était saisi d’un projet de loi constitutionnelle dont l’objet était de concrétiser une autre promesse faite pendant la campagne présidentielle par Emmanuel Macron (1). Arguant du fait qu’une disposition de nature constitutionnelle était nécessaire pour permettre d’intégrer le SNU dans l’obligation scolaire, Édouard Philippe annonça, à la fin de sa communication au Conseil des ministres, que le gouvernement profiterait de ce véhicule législatif pour procéder à cette modification : « En parallèle, le Gouvernement s’attache à intégrer dans le projet de loi constitutionnelle les amendements rendus nécessaires pour permettre l’instauration de ce service national universel. » (2) De fait, le lendemain de cette communication, les rapporteurs du projet de loi constitutionnelle à l’Assemblée nationale (3) firent adopter en commission un amendement intégrant le service national dans le champ de la loi, tel que le définit l’article 34 de la Constitution (4). Las, cette initiative resta lettre morte : comme on le sait, le projet de révision constitutionnelle s’encalmina durant l’été à l’Assemblée nationale (5). Son examen ne reprit jamais, car entre-temps la crise des gilets jaunes avait fait passer le projet au second plan. Le texte fut ainsi formellement retiré par le gouvernement le 29 août 2019, un autre projet de loi constitutionnelle lui étant substitué (6), lequel ne connut pas davantage de succès. En raison, notamment, de la pandémie de covid-19, il ne fut jamais examiné. Ce texte prévoyait, en son article 4, d’inscrire à l’article 34 de la Constitution, qui définit les matières relevant du domaine de la loi, une référence au service national.
 
@@ -701,7 +667,6 @@ Quoi qu’il en soit, le choix du gouvernement de situer le SNU dans la continui
 (XVe législature).
 
 <!-- p. 38 -->
-<!-- entete-page: –– 38 –– -->
 
 Enfin, le premier ministre semblait donner satisfaction à la demande du groupe de travail en prévoyant « une consultation ambitieuse » fondée sur « un dialogue constructif avec l’ensemble des parties prenantes ». À cette fin, il mandatait de nouveau les sept mêmes personnes (1). Toutefois, le temps pressait car l’objectif était d’entamer le déploiement dès l’année suivante, soit 2019 – sans qu’il soit d’ailleurs question officiellement d’une expérimentation ou d’une « phase pilote » préconisée par le groupe de travail. Autrement dit, quelle que soit l’issue de la consultation, le SNU devait voir le jour pour satisfaire le président de la République.
 
@@ -720,7 +685,6 @@ Le groupe de travail, pour sa part, mena sa mission à marche forcée. En quatre
 audition au Sénat le 5 mars 2019, mais il semble que sa nomination n’ait donné lieu à aucun décret comme on aurait pu s’y attendre. Selon le rapport d’activité 2018 de l’inspection générale de l’éducation nationale (IGEN), il était simplement « chargé de mission service national universel (SNU) auprès du ministre de l’éducation nationale et de la jeunesse ».
 
 <!-- p. 39 -->
-<!-- entete-page: –– 39 –– -->
 
 République en novembre 2018 (1), au terme d’une quarantaine d’auditions, auxquelles s’ajoutèrent « cinq journées de concertation territoriale » et une « consultation de masse » – consistant, en l’espèce, dans une consultation en ligne qui rassembla environ 30 000 contributions et dans un questionnaire distribué à 45 000 participants à la JDC. Toutefois, cette démarche pouvait difficilement prétendre à une véritable représentativité. Par ailleurs, l’absence de chercheurs (sociologues, historiens, etc.) dans la liste des personnes entendues est frappante. En revanche, le gouvernement était représenté au plus haut niveau lors des déplacements dans les territoires : « le Premier ministre, la ministre des Armées, le ministre de l’Éducation nationale et de la Jeunesse, la ministre des Sports ont successivement présidé les quatre premiers déplacements », releva le rapporteur (2). Pour les rapporteurs du présent rapport d’information, les déplacements ministériels de ce type constituent rarement le cadre propice à un travail de fond.
 
@@ -731,7 +695,6 @@ De fait, sans surprise, les conclusions du général Ménaouine étaient assez o
 (1) Daniel Ménaouine, rapporteur du groupe de travail SNU, Rapport relatif à la consultation de la jeunesse sur le service national universel,12 novembre 2018 : https://www.vie-publique.fr/files/rapport/pdf/184000733.pdf (2) Ibid. (3) Ibid.
 
 <!-- p. 40 -->
-<!-- entete-page: –– 40 –– -->
 
 Le récit de certaines rencontres étaye cette analyse : « Très peu informés sur le service national universel, avant le début des ateliers, et, le plus souvent, hostiles, au premier abord, à la mise en place d’un dispositif obligatoire compris par nombre d’entre eux comme un service militaire, [les jeunes] se sont majoritairement impliqués dans l’élaboration d’un système permettant le développement de leur autonomie ; ils ont plébiscité la mise en place de pédagogies actives, différentes de celles pratiquées à l’école, et les rencontres directes avec des professionnels, des experts et des témoins. » Un long travail de pédagogie et de conviction s’annonçait donc, de toute évidence, avant de déployer le dispositif.
 
@@ -746,7 +709,6 @@ La première d’entre elles concerne « le coût budgétaire du projet […]. L
 La deuxième consiste à pointer le risque d’« un effet d’éviction sur les crédits de l’éducation ou de la formation ». Le groupe de travail estimait ainsi qu’il reviendrait « aux pouvoirs publics de procéder aux arbitrages nécessaires tout en soulignant que la création d’une politique d’une telle ampleur n’est pas destinée à réduire l’importance de celles contribuant aux mêmes objectifs, mais à s’y ajouter et s’y combiner ».
 
 <!-- p. 41 -->
-<!-- entete-page: –– 41 –– -->
 
 Outre les raisons « idéologiques » de l’opposition d’une partie du monde associatif, celle-ci s’explique également par les difficultés auxquelles il est déjà confronté, en particulier sur le plan financier : « Le tissu associatif, éprouvé par de constantes rigueurs budgétaires, s’interroge sur la nature d’une collaboration nécessaire qui sera forcément de grande ampleur, alors qu’il peine à faire face aux sollicitations actuelles. Il va de soi que l’implication nécessaire dans des grands réseaux nationaux, notamment de l’éducation populaire et des associations de terrains, devra reposer sur un partenariat humain et financier à la hauteur des ambitions du projet. »
 
@@ -759,7 +721,6 @@ Surtout, il appelait le gouvernement à faire preuve de pédagogie pour en expli
 Par ailleurs, il insistait sur l’importance de concevoir une structure administrative solide, surtout sur le terrain : « une administration de conception de projet doit être entièrement créée. Cet état-major national doit à la fois élaborer les textes nécessaires, réaliser la programmation budgétaire, définir les outils informatiques, préparer l’agenda de déploiement, piloter la formation initiale des premiers cadres, puis le premier déploiement du service. C’est, ensuite, une administration territoriale d’ampleur qui devra progressivement être déployée. »
 
 <!-- p. 42 -->
-<!-- entete-page: –– 42 –– -->
 
 En effet, la mise en place d’un projet d’une ampleur comme celle que supposait un SNU concernant l’ensemble d’une classe d’âge supposait une organisation sans faille incluant de très nombreuses dimensions : « Qu’il s’agisse du repérage, de l’utilisation ou de la construction des lieux de la phase initiale, du fonctionnement des centres (approvisionnement, entretien, santé, sécurité), du recensement et de l’appel des jeunes puis de leur acheminement, du suivi de leur parcours aussi bien au titre de l’engagement que des mesures rendues nécessaires par le diagnostic fait, aucune administration existante n’est en mesure de procéder à la conduite d’une pareille politique. C’est dès maintenant que des choix structurants doivent être faits. »
 
@@ -778,7 +739,6 @@ La conduite du projet par les responsables gouvernementaux ainsi que par les adm
 Alors que, par deux fois, le groupe de travail du général Ménaouine avait formulé des recommandations utiles et des mises en garde claires, le déploiement du SNU a donné lieu à des erreurs d’appréciation manifestes. Jean-Claude Raux, dans son avis budgétaire d’octobre 2023, relevait ainsi : « le gouvernement de l’époque a pris le parti d’ignorer volontairement ces conseils avisés qui dessinaient les conditions d’une possible réussite : il est frappant de constater qu’il s’est engagé dans le chemin exactement inverse de celui qui lui était tracé. » (1) À l’issue de la présente mission, les rapporteurs partagent pleinement cette analyse.
 
 <!-- p. 43 -->
-<!-- entete-page: –– 43 –– -->
 
 De manière significative, le candidat Macron, lorsqu’il avait présenté son projet, n’avait pas fait clairement état de son intention d’associer les organisations représentatives de la jeunesse au processus de réflexion, se contentant d’évoquer « la société civile » (2). Dès le départ, le projet était conçu comme purement vertical, destiné à être imposé à la jeunesse, et non co-construit avec elle. Une fois passé le temps – au demeurant fort bref – de la concertation par le groupe de travail, les mouvements de jeunesse ont été laissés de côté. Dans son rapport précité, Jean-Claude Raux notait à cet égard : « les syndicats d’élèves et d’étudiants que le rapporteur pour avis a reçus ont unanimement regretté le manque d’écoute des secrétaires d’État successifs : ni Gabriel Attal ni Sarah El Haïry n’ont accepté d’entendre leurs réserves et leurs propositions. » Ces organisations étaient particulièrement hostiles à un SNU obligatoire et, par principe, à un dispositif dont le coût budgétaire énorme risquait de peser sur l’ensemble des autres politiques en direction de la jeunesse. Or, soulignaient-elles, un dispositif unique ne saurait englober l’ensemble des aspirations de la jeunesse française, d’autant que celle-ci est extrêmement diverse. Sarah El Haïry a vigoureusement réfuté l’idée selon laquelle elle aurait tenu à l’écart les associations représentant la jeunesse : « Je n’ai jamais partagé totalement cette critique selon laquelle la création et le développement du SNU se seraient faits sans concertation. Au contraire, de nombreux acteurs du monde de la jeunesse ont été associés à différentes étapes du dispositif – pas seulement consultés, mais pleinement impliqués, parfois de manière opérationnelle. » (3) Dont acte ; toutefois, au cours de leurs auditions, les rapporteurs ont recueilli des échos contraires.
 
@@ -787,7 +747,6 @@ Sans doute du fait d’un manque de foi dans la démocratie locale et les corps 
 (1) Jean-Claude Raux, avis précité. (2) https://en-marche.fr/articles/discours/emmanuel-macron-discours-sur-la-defense-programme-hotel-arts-et- metiers (3) Réponses au questionnaire des rapporteurs. (4) Rapport relatif à la création d’un service national universel, précité.
 
 <!-- p. 44 -->
-<!-- entete-page: –– 44 –– -->
 
 S’agissant des infrastructures, les internats des lycées, en particulier, avaient vocation à constituer un élément important du dispositif, justifiant un travail étroit avec les régions. Pour l’accomplissement de la mission d’intérêt général, les municipalités et intercommunalités auraient dû être des partenaires de première importance. Or, de ce point de vue également, l’ensemble des personnes et institutions entendues par les rapporteurs a souligné le caractère extrêmement vertical de la démarche, tout en reconnaissant les retombées positives, pour l’économie de certains territoires, de l’organisation de séjours de cohésion (voir infra).
 
@@ -800,7 +759,6 @@ Les organisations d’éducation populaire ont réservé un accueil mitigé au s
 Cette diversité de points de vue explique que Gabriel Attal ait pu se féliciter, le 4 juin 2019, d’avoir signé des conventions de partenariat avec la Ligue de l’enseignement, la PEP, la Fédération Léo Lagrange, Jeunesse au plein air (JPA), les centres d’entraînement aux méthodes d’éducation active (Ceméa), l’Union nationale des centres sportifs de plein air (UCPA) ou encore l’association Unis Cité (1), aux côtés de France Télévisions, la Croix-Rouge, l’Ordre de Malte, France volontaires, etc. (2).
 
 <!-- p. 45 -->
-<!-- entete-page: –– 45 –– -->
 
 Même parmi les signataires, certains se sont détournés du SNU. C’est le cas, par exemple, de la Ligue de l’enseignement, qui a décidé de se retirer du dispositif, considérant qu’elle n’arrivait ni à influer suffisamment sur le contenu du projet ni à l’orienter vers les valeurs et méthodes de l’éducation populaire, et que les sommes consacrées au SNU permettraient de nourrir des projets plus émancipateurs. Certaines associations locales de la Ligue continuent malgré tout de contribuer à l’encadrement de séjours de cohésion ou à l’animation d’activités, notamment ceux qui concernent la laïcité (3).
 
@@ -815,7 +773,6 @@ D’atermoiements en aléas politiques, les dispositions législatives promises 
 (1) Voir par exemple : https://france-volontaires.org/actualite/mise-en-oeuvre-du-service-national-universel- france-volontaires-est-partenaire-du-ministere-de-leducation-nationale-et-de-la-jeunesse/ (2) La liste de la vingtaine d’associations qui ont signé une convention avec le ministère de l’éducation nationale et de la jeunesse en 2019 et sont regroupées dans un consortium, est mentionnée dans le rapport conjoint du CGA et de l’IGESR précité. La liste des membres est annexée au cahier des charges de déploiement du SNU en 2021. (3) On note dans ce même rapport conjoint que certaines des associations signataires de la convention « se sont réunies au sein du collectif "ENGAJEUNES". Ces associations ont accueilli, selon les chiffres communiqués, 8 100 jeunes et organisé 54 séjours dont 36 dans leurs centres. Elles se sont vues, en outre, confier la formation d’une centaine d’encadrants (chefs de centre, cadres, tuteurs). » (CGA-IGESR, rapport précité). Le réseau « ENGAJEUNES » regroupe les cinq fédérations d’éducation populaire suivantes : Léo Lagrange, Villages Vacances Familles (VVF), l’UCPA, l’Union française des centres de vacances (UFCV) et la PEP. (4) https://en-marche.fr/articles/discours/emmanuel-macron-discours-sur-la-defense-programme-hotel-arts-et- metiers
 
 <!-- p. 46 -->
-<!-- entete-page: –– 46 –– -->
 
 Le groupe de travail sur le SNU, dans son rapport du 26 avril 2018, avait plaidé pour que le dispositif soit obligatoire, tout en précisant au gouvernement qu’un tel choix le contraindrait sans doute à envisager une révision constitutionnelle. En effet, en dehors des sujétions liées la défense nationale, il n’est pas possible d’imposer une contrainte de ce type aux citoyens (1). Par ailleurs, le groupe de travail avait préconisé une loi de programmation, démarche habituelle quand il s’agit de déployer dans le temps un projet d’une telle ampleur. Il avait recommandé de la présenter au Parlement dès l’automne 2018.
 
@@ -828,7 +785,6 @@ En octobre 2021, dans le cadre de la présentation du budget de son ministère p
 (1) C’est aussi la position exprimée par le Conseil d’État dans un avis du 20 juin 2019. Le rapport d’information n° 667 (XVe législature) sur le service national universel, précité, abordait également la question : https://www.assemblee-nationale.fr/dyn/15/rapports/cion_def/l15b0667_rapport-information# (2) Articles L. 131-1 à L. 131-13 du code de l’éducation (CE). (3) Éric Jeansannetas, Rapport d’information fait au nom de la commission des finances sur le Service national universel (SNU), Sénat, n° 406 (2022-2023), mars 2023. (4) Guillaume Kasbarian, Rapport sur le projet de loi, adopté par le Sénat, après engagement de la procédure accélérée, d’accélération et de simplification de l’action publique, Assemblée nationale, n° 3347 (XVe législature), septembre 2020. Il s’agissait de l’article 41 du projet de loi, devenu article 112 de la loi n° 2020-1525 du 7 décembre 2020 d’accélération et de simplification de l’action publique.
 
 <!-- p. 47 -->
-<!-- entete-page: –– 47 –– -->
 
 autres. » Quelques minutes plus tard, elle avait réitéré cet engagement : « il ne sera possible de généraliser le SNU […] que si le projet est entériné à l’issue d’un débat parlementaire. En effet, le SNU ne pourra être étendu à l’ensemble d’une classe d’âge que si l’on dépasse le stade du volontariat. Avant de présenter un texte complet, il nous faudra procéder à une expérimentation touchant 100 000 ou 150 000 jeunes. Cela permettra de recueillir des données relatives à la mixité, aux parcours, aux difficultés rencontrées, mais également d’établir le coût consolidé du projet, étant entendu que le coût par jeune baisse à mesure que le nombre de participants augmente. » (1)
 
@@ -847,7 +803,6 @@ Entendu par la commission des affaires étrangères, de la défense et des force
 \2024. (4) https://www.senat.fr/compte-rendu-commissions/20181203/etr.html#toc2 jeunes avant la fin de l’année 2019 » (1). De même, on s’en souvient, il avait préconisé de poser les bases d’une véritable administration du SNU et de préparer minutieusement la phase pilote – car la grande qualité du contenu des séjours était la seule chose qui pouvait justifier, à terme, la généralisation assortie d’une obligation. Las, le président de la République et son secrétaire d’État, Gabriel Attal, étaient pressés de voir aboutir le projet. À tout le moins, il fallait pouvoir présenter rapidement à l’opinion l’apparence d’un résultat.
 
 <!-- p. 48 -->
-<!-- entete-page: –– 48 –– -->
 
 Ainsi, Laurent Petrynka, nommé coordinateur interministériel du service national universel dès le mois d’octobre 2018, fut placé à la tête d’une équipe de seize personnes représentant douze équivalents temps pleins (ETP), baptisée « mission de préfiguration ». « Son rôle consiste à coordonner l’action des différentes administrations concernées par le dispositif et à organiser la collaboration avec les associations et les collectivités territoriales », détailla Gabriel Attal lors d’une audition au Sénat le 5 mars 2019 (2).
 
@@ -870,7 +825,6 @@ Il importe de signaler que, concomitamment, se préparait une réforme de l’or
 (1) Rapport précité. (2) https://www.senat.fr/compte-rendu-commissions/20190304/etr.html assurée par le ministère de l’éducation nationale et de la jeunesse, qui se voit transférer les missions aujourd’hui exercées au sein des DRJSCS et des DDCS en matière de sport, de jeunesse, éducation populaire et vie associative, avec pour objectif de les revoir et de les positionner notamment au service de la mise en œuvre du SNU. » (1) Cette nouvelle organisation fut effective au début de l’année 2021 (2).
 
 <!-- p. 49 -->
-<!-- entete-page: –– 49 –– -->
 
 # b. Une gouvernance complexe et rigide laissant en pratique une place importante à l’improvisation
 
@@ -885,7 +839,6 @@ Selon le cahier des charges élaboré en janvier 2019 par la mission de préfigu
 Service national universel. Enseignements de l’étude des séjours de cohésion de juin 2019, février 2020.
 
 <!-- p. 50 -->
-<!-- entete-page: –– 50 –– -->
 
 théorie, le comité de pilotage associe également, pour la mise en œuvre du projet, les collectivités, les partenaires institutionnels et associatifs. Il était également prévu que des représentants des jeunes soient intégrés au comité de pilotage par consultation à travers des instances délibératives au sein desquelles ils siégeaient.
 
@@ -896,7 +849,6 @@ Le schéma ci-dessous montre la répartition sur le territoire des treize dépar
 (1) Ibid. (2) Ibid.
 
 <!-- p. 51 -->
-<!-- entete-page: –– 51 –– -->
 
 LOCALISATION DES TREIZE CENTRES AYANT PARTICIPÉ À LA PHASE DE PRÉFIGURATION
 
@@ -909,7 +861,6 @@ Dès cette première expérience, l’identification de sites d’hébergement a
 En définitive, ces premiers séjours de cohésion se déroulèrent majoritairement dans des lycées, à raison de huit sites sur quatorze, ce qui provoqua des problèmes de cohabitation entre élèves et volontaires, car les établissements n’étaient pas encore vides. Les autres lieux de séjour étaient les suivants : trois centres de vacances, une résidence du centre régional des œuvres universitaires et scolaires (Crous), un hôtel et un foyer de jeunes travailleurs.
 
 <!-- p. 52 -->
-<!-- entete-page: –– 52 –– -->
 
 Les activités étaient divisées en deux blocs principaux :
 
@@ -930,7 +881,6 @@ Comme le relatait un quotidien en mars 2019, « pour cette phase de test, les re
 (1) « Service national universel. Phase de cohésion du 16 au 28 juin 2019. Dossier de presse ». (2) https://www.lemonde.fr/societe/article/2019/03/04/snu-le-recrutement-des-volontaires-est- lance_5431037_3224.html
 
 <!-- p. 53 -->
-<!-- entete-page: –– 53 –– -->
 
 Il y a tout lieu de penser que cette sélection n’a pas été opérée avec la rigueur requise, car les résultats de l’évaluation menée par l’Injep furent sans appel : les volontaires de cette phase pilote du SNU n’étaient guère représentatifs de la jeunesse française. Ainsi, on observait parmi eux une surreprésentation des jeunes dont le père était artisan, commerçant ou chef d’entreprise : 19 %, contre 9 % au sein des personnes en emploi. Près d’un tiers des volontaires – 31 % – déclarait que l’un de ses parents travaillait ou avait déjà travaillé dans l’armée, alors que les personnes travaillant dans l’armée ne représentent que 1,3 % de la population en emploi. L’Injep pouvait donc à juste titre en conclure : « Les jeunes qui se sont portés volontaires pour cette première promotion du SNU ont de ce point de vue un profil très spécifique ». Leur famille était plutôt aisée financièrement et plus engagée que la moyenne des Français. Seuls 18 % des volontaires étaient engagés dans la voie professionnelle – certificat d’aptitude professionnelle (CAP) ou seconde professionnelle –, contre 30 % environ de l’ensemble des jeunes en seconde ou en CAP. La filière professionnelle était donc sous-représentée parmi les jeunes volontaires. Les rapporteurs ne peuvent que constater la pérennité de cette donnée statistique : si elle a été légèrement infléchie du fait de la mise en place des séjours « classes et lycées engagés » (CLE), l’objectif initial de mixité sociale des séjours de cohésion (1) est loin d’être atteint (voir infra).
 
@@ -943,7 +893,6 @@ Face à ce constat d’ensemble, la manière dont Gabriel Attal présentait la c
 Édition 2024.
 
 <!-- p. 54 -->
-<!-- entete-page: –– 54 –– -->
 
 urbains et jeunes ruraux). À cet égard, je tiens d’ailleurs à souligner le travail de nos équipes qui ont fait de l’impératif de mixité sociale et territoriale une réalité. »
 
@@ -960,7 +909,6 @@ Quant au temps de formation, il était en principe d’une semaine, mais « pour
 (1) Injep, Évaluation de la phase de préfiguration du Service national universel, rapport précité. (2) Ibid. (3) Direction départementale de la cohésion sociale et de la protection des populations. (4) Brevet d’aptitude aux fonctions d’animateur.
 
 <!-- p. 55 -->
-<!-- entete-page: –– 55 –– -->
 
 témoignage d’un tuteur recueilli dans le cadre de l’évaluation : « La transmission des valeurs sur le SNU lors de la journée de formation des tuteurs, c’était bien, mais j’aurais souhaité qu’on n’y reste pas si longtemps, qu’on soit plus concret, et qu’on s’arrête plus en détail sur le planning afin de travailler ensemble sur chaque activité : on fait quoi ? Comment ? Avec quel matériel ? » (1)
 
@@ -979,7 +927,6 @@ Les personnes chargées de l’évaluation pour le compte de l’Injep constatè
 (1) Injep, Évaluation de la phase de préfiguration du Service national universel. Enseignements de l’étude des séjours de cohésion de juin 2019, février 2020. (2) On retrouve parfois la mention de « directeur de centre » mais c’est celle de « chef de centre » qui est retenue par la réglementation (article R. 227-19 du CASF). (3) Ibid.
 
 <!-- p. 56 -->
-<!-- entete-page: –– 56 –– -->
 
 qui aurait permis à chacun d’y voir plus clair. Par conséquent, certains tuteurs n’avaient pas une vision claire du déroulement de la journée, et auraient apprécié avoir sous les yeux un emploi du temps détaillé, permettant d’expliquer à chacun, de manière homogène, le déroulement des opérations. »
 
@@ -998,7 +945,6 @@ Cette première expérience, pourtant censée constituer la « vitrine » du SNU
 Avant même le début des séjours de cohésion, il avait ainsi prédit leur réussite : « Après plusieurs mois de travail nous sommes prêts pour que cette quinzaine inédite soit un succès ! […] Je n’ai pas la moindre inquiétude concernant la mise en place du Service National Universel. » (1) Il annonçait même d’emblée une montée en puissance considérable du SNU pour l’année 2020. Emporté par son enthousiasme, il allait jusqu’à annoncer « sa généralisation en 2020 », tout en précisant immédiatement après : « Le SNU concernera alors l’ensemble des départements et sera ouvert à 40 000 appelés. » Bien entendu, il n’en fut rien.
 
 <!-- p. 57 -->
-<!-- entete-page: –– 57 –– -->
 
 Le 26 juin, avant même donc la fin de l’expérience, la secrétaire d’État Geneviève Darrieussecq déclarait sur France Bleu : « C’est un bilan très positif. […] Certains vont qualifier d’organisation militaire. Mais c’est une structure où il y a un cadre et des règles à respecter. C’est une organisation de la société qui nous permettrait de vivre bien mieux si tout le monde acceptait toutes ces règles. » (2)
 
@@ -1015,7 +961,6 @@ Quoi qu’il en soit, les projets du gouvernement de l’époque furent percuté
 (1) « Service national universel. Phase de cohésion du 16 au 28 juin 2019. Dossier de presse ». (2) https://www.francebleu.fr/infos/education/snu-la-secretaire-d-etat-genevieve-darrieussecq-tire-un-bilan-tres- positif-de-l-experimentation-1561569798 (3) https://youtu.be/rU_J08LGdmQ?feature=shared (4) Projet annuel de performances annexé au projet de loi de finances pour 2020, mission Sport, jeunesse et vie associative. (5) https://www.leparisien.fr/societe/service-national-universel-les-jeunes-auront-une-experience-concrete- assure-attal-20-10-2019-8176731.php
 
 <!-- p. 58 -->
-<!-- entete-page: –– 58 –– -->
 
 Le premier confinement de la population française fut prononcé le 17 mars 2020. Un premier déconfinement intervint entre le 11 mai et le 22 juin, échelonné en trois phases. Un nouveau confinement eut lieu à compter du 30 octobre. Les conséquences furent directes pour le SNU : en métropole, l’intégralité des séjours, qui avaient été prévus au mois de juin, furent annulés. Seule une petite cohorte de 88 volontaires fut accueillie au sein de l’internat du lycée Dick-Ukeiwe en Nouvelle-Calédonie (1). Compte tenu des engagements déjà pris par l’État, 3,6 millions d’euros furent malgré tout consommés durant cette année sur les 30 millions inscrits en loi de finances.
 
@@ -1030,7 +975,6 @@ Pour l’année 2022, un doublement de l’objectif fixé lors de la précédent
 (1) Et non 73 volontaires comme l’indique le rapport de septembre 2024 de la Cour des comptes sur la base des éléments qui lui avaient été communiqués par le ministère de l’éducation nationale et de la jeunesse : https://www.nouvelle-caledonie.gouv.fr/index.php/Actualites/Archives/2020/Des-lyceens-experimentent-le-premier-sejour-de-cohesion-dans-le-cadre-du-SNU (2) Source : délégation générale au service national universel. (3) En raison du calendrier scolaire, le séjour de février ne concerna pas La Réunion, Mayotte, la Polynésie française, la Nouvelle-Calédonie, Saint-Barthélemy, Saint-Martin, Wallis-et-Futuna et Saint-Pierre-et-Miquelon.
 
 <!-- p. 59 -->
-<!-- entete-page: –– 59 –– -->
 
 Au-delà des difficultés conjoncturelles liées à la pandémie de covid-19, l’analyse de la phase de préfiguration en 2019 puis des séjours des années suivantes (2021-2024) fait apparaître des difficultés récurrentes obérant la capacité à faire monter en puissance le dispositif. Ces difficultés sont directement liées à des défauts de pilotage d’ordres politique et administratif, les deux étant étroitement liés dans la mesure où les seconds découlent très largement des premiers.
 
@@ -1049,7 +993,6 @@ Le format du dispositif lui-même a beaucoup varié : envisagé en une seule ét
 (1) Jean-Claude Raux, avis précité. (2) Décret n° 2020-922 du 29 juillet 2020 portant diverses dispositions relatives au service national universel.
 
 <!-- p. 60 -->
-<!-- entete-page: –– 60 –– -->
 
 s’inscrire dans le cadre du parcours citoyen de l’élève et, en particulier, de l’enseignement moral et civique dispensé dès l’école élémentaire et pleinement convergent avec la finalité du SNU, comme l’a signalé le Conseil supérieur des programmes dans son récent avis publié en juillet 2020. » (1) Le passage à deux phases a certainement visé à simplifier le dispositif pour faciliter sa compréhension pour le public visé.
 
@@ -1064,7 +1007,6 @@ L’idée d’un encadrement strictement militaire par les gendarmes et les forc
 (1) https://www.vie-publique.fr/discours/275550-conseil-des-ministres-29072020-service-national-universel (2) Article R. 113-1 du code du service national.
 
 <!-- p. 61 -->
-<!-- entete-page: –– 61 –– -->
 
 Au lieu de proposer aux jeunes une familiarisation avec la vie militaire, les séjours de cohésion mettent plutôt l’accent sur les enjeux liés à la citoyenneté, tout en proposant des modules et activités très variés, autour de sept thématiques allant des activités sportives à la culture et au patrimoine (voir infra).
 
@@ -1081,7 +1023,6 @@ Au fil du développement du projet, non seulement cet objectif s’est complexif
 Dès les premiers mois du premier quinquennat d’Emmanuel Macron, on l’a vu, sous la pression notamment des autorités militaires, très opposées au projet, la finalité avait déjà évolué vers la notion d’engagement – mais l’engagement citoyen et non plus l’engagement sous les drapeaux. C’est ainsi que le président de la République avait pu déclarer en janvier 2018 : « Le SNU sera ce moment où la République dira à notre jeunesse que la voie de l’engagement pour les autres est la plus sûre manière de se réaliser soi-même. C’est ainsi que nous replacerons l’intérêt (1) https://en-marche.fr/articles/discours/emmanuel-macron-discours-sur-la-defense-programme-hotel-arts-et- metiers (2) Jean-Claude Raux, avis précité.
 
 <!-- p. 62 -->
-<!-- entete-page: –– 62 –– -->
 
 général au cœur de notre République : par l’initiation, par l’encouragement, par l’exemple et surtout par l’action réelle, à laquelle chaque jeune de France sera ainsi confronté » (1).
 
@@ -1096,7 +1037,6 @@ Il n’en demeure pas moins que la communication développée par la DGSNU elle-
 (1) https://www.elysee.fr/emmanuel-macron/2018/01/30/voeux-du-president-de-la-republique-emmanuel-macron (2) « Service national universel. Phase de cohésion du 16 au 28 juin 2019. Dossier de presse ». (3) Réponses au questionnaire des rapporteurs. (4) https://www.snu.gouv.fr/
 
 <!-- p. 63 -->
-<!-- entete-page: –– 63 –– -->
 
 Alors qu’il est censé susciter l’engagement, la présentation du dispositif laisse penser qu’il s’adresse à des jeunes déjà engagés : « Parce que vous êtes une jeunesse profondément engagée, le SNU vous offre l’opportunité de renforcer votre sens de l’action. » (1)
 
@@ -1111,7 +1051,6 @@ Source : site internet du SNU : https://www.snu.gouv.fr/
 (1) Site internet du SNU : https://www.snu.gouv.fr/ (consulté le 10 juin 2025).
 
 <!-- p. 64 -->
-<!-- entete-page: –– 64 –– -->
 
 # c. Des hésitations croissantes autour du caractère obligatoire du dispositif
 
@@ -1130,7 +1069,6 @@ Sa successeure, Prisca Thevenot, déclara quant à elle, le 4 août 2023 sur Fra
 (1) https://www.radiofrance.fr/franceinter/podcasts/l-invite-de-8h20-le-grand-entretien/florence-parly-le- service-national-universel-doit-etre-attractif-pour-les-jeunes-7005186 (2) https://www.senat.fr/compte-rendu-commissions/20220207/mi_cult_citoyenne.html (3) Le Figaro, 15 juin 2023.
 
 <!-- p. 65 -->
-<!-- entete-page: –– 65 –– -->
 
 national universel. Ce serait même contre-productif. » (1) L’affaire semblait donc entendue. Toutefois, le 19 septembre 2023, dans le cadre d’un entretien accordé au média en ligne Brut, elle revint sur ses propos, usant à cette occasion d’une formule maladroite : « une obligation qui sera une généralisation. » Aussitôt contredite par Olivier Véran, à l’époque porte-parole du gouvernement, elle s’abstint par la suite d’aborder de nouveau cette question inflammable. Le député Jean-Claude Raux relevait toutefois dans son avis budgétaire d’octobre 2023 précité que la déléguée générale avait elle aussi réfuté l’idée d’un SNU obligatoire. Gabriel Attal, lors de sa déclaration de politique générale, en janvier 2024, s’était contenté d’annoncer la généralisation du SNU à la rentrée 2026. À défaut d’avoir été clairement tranchée par les responsables politiques, la question de l’obligation l’a été par les circonstances : depuis la dissolution de l’Assemblée nationale de juin 2024, le SNU n’est plus une priorité politique.
 
@@ -1143,7 +1081,6 @@ Outre la proximité sémantique voulue entre le SNU et l’ancien « service nat
 (1) https://www.huffingtonpost.fr/politique/article/pour-prisca-thevenot-rien-de-pire-qu-un-service-national- universel-force-pour-la-jeunesse_221436.html (2) Article L. 112-2 du code du service national : « L’appel sous les drapeaux est suspendu pour tous les Français qui sont nés après le 31 décembre 1978 et ceux qui sont rattachés aux mêmes classes de recensement. » (3) Le service civique a été créé en 2010 par la loi n° 2010-241 du 10 mars 2010 relative au service civique. (4) Ordonnance n° 2021-1159 du 8 septembre 2021 relative aux conditions de recrutement et d’emploi des personnes chargées d’encadrer les volontaires du service national universel, article 1er.
 
 <!-- p. 66 -->
-<!-- entete-page: –– 66 –– -->
 
 Dispositions générales relatives au service national : les articles L. 111-1 et L. 111-2
 
@@ -1172,7 +1109,6 @@ Auditionnée en février 2022 par le Sénat, la directrice de la jeunesse, de l�
 (1) https://www.senat.fr/compte-rendu-commissions/20220207/mi_cult_citoyenne.html peuvent être ratifiées que de manière expresse ». Toutefois, dans le cadre d’une question prioritaire de constitutionnalité (QPC) (1), le Conseil constitutionnel a estimé, le 28 mai 2020, qu’à l’expiration du délai fixé par la loi d’habilitation, les dispositions d’une ordonnance pouvaient être modifiées uniquement par la loi dans les matières relevant du domaine législatif. Dès lors, à compter de cette date, elles doivent être regardées comme ayant une force législative et non réglementaire. Or, le gouvernement de l’époque avait déposé sur le bureau du Sénat un projet de loi portant ratification de l’ordonnance en question (2). Même si le projet de loi n’a jamais été inscrit à l’ordre du jour, il est donc permis de considérer, sur la forme, que le gouvernement a satisfait à ses obligations. En ce qui concerne la méthode employée, les rapporteurs considèrent qu’elle constitue, là encore, un signe de mépris envers le Parlement, car celui-ci n’a pas été appelé à se prononcer sur le texte.
 
 <!-- p. 67 -->
-<!-- entete-page: –– 67 –– -->
 
 \3.  Un pilotage politique et administratif incertain
 
@@ -1187,7 +1123,6 @@ Le SNU fut mentionné pour la première fois dans les attributions du ministre d
 (1) Conseil constitutionnel, 28 mai 2020, décision n° 2020-843 QPC. (2) Projet de loi portant ratification de l’ordonnance n° 2021-1159 du 8 septembre 2021 relative aux conditions de recrutement et d’emploi des personnes chargées d’encadrer les volontaires du service national universel, Sénat, n° 159 (2021-2022). (3) Décret n° 2017-1150 du 10 juillet 2017 relatif aux attributions de la secrétaire d’État auprès de la ministre des armées. (4) Voir annexe n°°2. (5) Décret n° 2018-908 du 24 octobre 2018 relatif aux attributions du ministre de l’éducation nationale et de la jeunesse, qui modifie le décret d’attribution du ministre de mai 2017, dans le premier gouvernement d’Édouard Philippe.
 
 <!-- p. 68 -->
-<!-- entete-page: –– 68 –– -->
 
 de l’éducation nationale et de la jeunesse, mais sans que ses missions soient précisées (1).
 
@@ -1200,7 +1135,6 @@ Cette nouvelle évolution participait d’une volonté nettement affirmée, une 
 (1) Décret n° 2018-909 du 24 octobre 2018 relatif aux attributions du secrétaire d’État auprès du ministre de l’éducation nationale et de la jeunesse. (2) Jean Castex remplaça Édouard Philippe. (3) Décret n° 2020-870 du 15 juillet 2020 relatif aux attributions du ministre de l’éducation nationale, de la jeunesse et des sports. (4) Décret n° 2020-1043 du 14 août 2020 relatif aux attributions de la secrétaire d’État auprès du ministre de l’éducation nationale, de la jeunesse et des sports, chargée de la jeunesse et de l’engagement. Le terme « engagement », apparaissant en tant que libellé ministériel, pour la première fois, dans l’appellation du secrétariat d’État, fait implicitement référence au SNU. (5) Après un court intermède (de juin 2022 à juillet 2022), au lendemain de l’élection présidentielle, au cours duquel le SNU fut de nouveau exclusivement confié au nouveau ministre de l’éducation nationale et de la jeunesse, Pap Ndiaye (cf. le décret n° 2022-833 du 1er juin 2022 relatif aux attributions du ministre de l’éducation nationale et de la jeunesse). (6) Décret n° 2022-1073 du 29 juillet 2022 relatif aux attributions de la secrétaire d’État auprès du ministre des armées et du ministre de l’éducation nationale et de la jeunesse, chargée de la jeunesse et du service national universel. (7) Pap Ndiaye pour l’éducation nationale et la jeunesse (décret n° 2022-1023 du 20 juillet 2022 relatif aux attributions du ministre de l’éducation nationale et de la jeunesse) et Sébastien Lecornu pour les armées (décret n° 2022-1022 du 20 juillet 2022 relatif aux attributions du ministre des armées).
 
 <!-- p. 69 -->
-<!-- entete-page: –– 69 –– -->
 
 # SNU, comme en témoigne l’inscription du dispositif au nombre des politiques prioritaires du gouvernement en septembre 2022 (1).
 
@@ -1215,7 +1149,6 @@ Après la dissolution du 9 juin 2024, le secteur de la jeunesse quitta le giron 
 2024 relatif à la composition du gouvernement). Le décret d’attribution ne mentionnait pas le SNU (décret n° 2024-189 du 6 mars 2024 relatif aux attributions de la ministre déléguée auprès de la ministre du travail, de la santé et des solidarités, de la ministre de l’éducation nationale et de la jeunesse et du garde des sceaux, ministre de la justice, chargée de l’enfance, de la jeunesse et des familles).
 
 <!-- p. 70 -->
-<!-- entete-page: –– 70 –– -->
 
 associative (Gil Avérous (1) dans le gouvernement de Michel Barnier, et Marie Barsacq (2) dans celui de François Bayrou) ne comprennent plus explicitement le SNU ; il en va de même pour le ministre des armées (3). Alors que la perspective d’une généralisation semble plus inatteignable que jamais dans un contexte budgétaire contraint, le SNU ne paraît plus être une politique prioritaire des gouvernements depuis la dissolution de juin 2024. La disparition de la mention du SNU des arrêtés fixant les périmètres ministériels depuis la rentrée 2024 reflète sans ambiguïté la mise au second plan par le gouvernement d’un dispositif auquel le président de la République seul semble encore vouloir accorder du crédit.
 
@@ -1232,7 +1165,6 @@ Sur le plan opérationnel, les rapporteurs n’ont perçu aucune valeur ajoutée
 [^8]: 8 janvier 2025 ne font référence qu’à la politique du gouvernement à l’égard des rapatriés. (4) Rapport précité.
 
 <!-- p. 71 -->
-<!-- entete-page: –– 71 –– -->
 
 De fait, le choix de la double tutelle sur le SNU a eu des conséquences durables sur la lecture du dispositif par les responsables politiques mais également les familles, quand bien même la place des forces armées y a été de moins en moins marquée au fil du temps. C’était vrai dès la conception du dispositif, dont l’orientation était clairement militaire, comme l’ont rappelé précédemment les rapporteurs, preuves à l’appui ; c’est encore le cas dans de très larges pans de l’opinion publique et de la classe politique. Pourtant, les anciennes secrétaires d’État Sarah El Haïry et Prisca Thevenot, que les rapporteurs ont tenu à entendre, ont tendance, encore aujourd’hui, à rejeter la responsabilité du rapprochement entre le SNU et le service militaire sur leurs adversaires politiques.
 
@@ -1243,7 +1175,6 @@ L’approche de Sarah El Haïry, pendant son audition, a été plus nuancée. El
 (1) Réponses au questionnaire des rapporteurs.
 
 <!-- p. 72 -->
-<!-- entete-page: –– 72 –– -->
 
 # à son développement, malgré les réticences de celle-ci, sont les principaux responsables de l’image confuse du SNU dans l’opinion.
 
@@ -1264,7 +1195,6 @@ Le décret du 29 juillet 2020 portant diverses dispositions relatives au service
 (1) Selon la déclaration de Gabriel Attal le 5 mars 2019 lors d’une audition au Sénat : https://www.senat.fr/compte-rendu-commissions/20190304/etr.html (2) Décret du 11 décembre 2019 portant nomination d’un conseiller du Gouvernement – M. Latron (Patrice). (3) Décret n° 2020-922 du 29 juillet 2020 portant diverses dispositions relatives au service national universel.
 
 <!-- p. 73 -->
-<!-- entete-page: –– 73 –– -->
 
 territoriales intéressées et de leurs groupements ainsi que des associations et des organismes d’accueil et d’information des jeunes. La composition et les modalités d’organisation et de fonctionnement du comité sont fixées par arrêté conjoint du recteur de région académique et du préfet de région.
 
@@ -1283,7 +1213,6 @@ Dans la perspective d’une généralisation, une augmentation des effectifs dé
 (1) Bertrand Pancher, rapport précité. (2) Audition de la déléguée générale au service national universel. (3) Décret n° 2023-69 du 6 février 2023 instituant un délégué général au service national universel.
 
 <!-- p. 74 -->
-<!-- entete-page: –– 74 –– -->
 
 budgétaire, les rapporteurs pour avis Jean-Claude Raux et Florence Herouin-Léautey ont appelé successivement à renforcer les effectifs des personnels jeunesse et sport, déjà sous pression du fait de leurs autres missions. Le rapporteur Idir Boumertit se joint à leur demande en soulignant l’urgence. Le rapporteur Maxime Michelet considère pour sa part que les ETP pourraient être redéployés après la suppression du SNU.
 
@@ -1296,7 +1225,6 @@ Tout en se ralliant à l’analyse de la Cour des comptes, les rapporteurs tienn
 (1) Cour des comptes, rapport précité. (2) Ibid. Voir également : Cour des comptes, « L’action en faveur de la jeunesse conduite par la DJEPVA », référé, janvier 2020.
 
 <!-- p. 75 -->
-<!-- entete-page: –– 75 –– -->
 
 II.  L’OBSESSION DE LA GÉNÉRALISATION, UNE CHIMÈRE ABSURDE
 
@@ -1315,7 +1243,6 @@ Lorsqu’il avait présenté son projet en 2017, le futur président de la Répu
 (1) Bertrand Pancher, rapport précité.
 
 <!-- p. 76 -->
-<!-- entete-page: –– 76 –– -->
 
 nombre de jeunes concernés à chaque étape. Or, depuis 2019, aucun des objectifs chiffrés n’a été atteint, et l’horizon n’a cessé de reculer avant de s’obscurcir, sans doute définitivement, scellant ainsi un échec politique patent.
 
@@ -1336,7 +1263,6 @@ Chaque année ou presque, la fixation des objectifs ou la présentation des rés
 (1) Celle-ci avait déclaré, le 26 juin 2019, sur France Bleu : « ils devraient être 40 000 volontaires l’an prochain ».
 
 <!-- p. 77 -->
-<!-- entete-page: –– 77 –– -->
 
 Ainsi, en ce qui concerne l’objectif fixé pour 2022, Sarah El Haïry déclara le 19 octobre 2021 devant la commission des affaires culturelles de l’Assemblée nationale que le SNU accueillerait « au minimum 50 000 jeunes volontaires », alors que l’objectif inscrit dans le PLF pour 2022, assorti des crédits afférents, était bien de 50 000 jeunes maximum.
 
@@ -1355,7 +1281,6 @@ Il paraît illusoire de penser que la progression du SNU puisse se poursuivre en
 Florence Herouin-Léautey, Avis sur le projet de loi de finances pour 2025, tome VIII – Jeunesse et vie associative, Assemblée nationale, n° 472, (XVIIe législature), octobre 2024. (4) Réponses écrites au questionnaire des rapporteurs.
 
 <!-- p. 78 -->
-<!-- entete-page: –– 78 –– -->
 
 généralisation pourraient s’établir à 80 000 jeunes en 2026, 120 000 jeunes en 2027 et 200 000 jeunes en 2028 » (1).
 
@@ -1382,7 +1307,6 @@ Le tableau ci-dessous retrace l’évolution des crédits consacrés au SNU depu
 (1) Florence Herouin-Léautey, avis précité.
 
 <!-- p. 79 -->
-<!-- entete-page: –– 79 –– -->
 
 COMPARAISON ENTRE LES CRÉDITS INSCRITS EN LOI DE FINANCES
 
@@ -1405,7 +1329,6 @@ Quant au niveau des crédits octroyés en 2025 au SNU, si l’on en croit les do
 (1) https://www.budget.gouv.fr/budget-etat/mission?mission=85529&programme=85532 (2) Amendements nos II-3 et II-1226 rectifié : https://www.senat.fr/enseance/2024-2025/143/liste_discussion_106246.html#II-1226%20rect (3) Loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances.
 
 <!-- p. 80 -->
-<!-- entete-page: –– 80 –– -->
 
 89 millions d’euros. Il semble que la Djepva ait décidé de ne diminuer la dotation du SNU que de 63 millions, de façon à honorer les engagements qui étaient déjà pris.
 
@@ -1424,7 +1347,6 @@ Comme indiqué précédemment, quelques mois après l’entrée en fonction de l
 2023.
 
 <!-- p. 81 -->
-<!-- entete-page: –– 81 –– -->
 
 La création des séjours CLE visait également à organiser plus efficacement la montée en charge du SNU, alors même que la progression des effectifs sur la base du volontariat, uniquement pendant les vacances scolaires, marquait le pas. L’idée était simple : où trouver des jeunes de 15 ans en nombre suffisant pour alimenter les centres du SNU, si ce n’est dans les lycées ?
 
@@ -1439,7 +1361,6 @@ La labellisation est définie en fonction de la thématique du projet de classe 
 Comme la plupart des évolutions qu’a connues le SNU, celle-ci eut lieu dans l’urgence : la note de service relative aux classes et lycées engagés fut publiée le 23 juin 2023, et la date limite de réponse à l’appel à projets (AAP) était fixée au 20 octobre. Compte tenu de la charge de travail des proviseurs et de l’ensemble des équipes des établissements liée à la préparation puis à la mise en œuvre de la rentrée scolaire, ce calendrier était parfaitement irréaliste. De fait, le nombre de réponses fut si faible qu’il fallut repousser la date limite de plusieurs semaines. En 2024, l’appel à projets fut publié le 25 avril (1) et est resté ouvert jusqu’au début du mois de juin pour laisser aux établissements scolaires le temps de déposer leur candidature en ligne par le biais d’un formulaire dématérialisé (2), pour chaque classe intéressée (3).
 
 <!-- p. 82 -->
-<!-- entete-page: –– 82 –– -->
 
 L’appel à projets et la labellisation des classes engagées
 
@@ -1456,7 +1377,6 @@ Compte tenu des contraintes matérielles évoquées, le fait est que la clé d�
 technologique et professionnelle et des classes préparant au CAP : https://www.education.gouv.fr/sites/default/files/ensel934_annexe_ok.pdf ont clairement exposé leur opposition au projet (voir infra). La Dgesco elle-même, tout en soulignant qu’une telle décision relevait du pouvoir politique, a fourni aux rapporteurs l’analyse suivante : « La Dgesco considère qu’une généralisation du SNU sur le temps scolaire exercerait une forte contrainte sur les établissements. Le volontariat des équipes pour organiser des classes engagées est un gage de réussite du dispositif. Le rendre obligatoire par une généralisation se heurterait aux réticences de beaucoup de chefs d’établissement et de professeurs qui ne souhaitent pas s’engager actuellement dans ce type de dispositif. » (1)
 
 <!-- p. 83 -->
-<!-- entete-page: –– 83 –– -->
 
 Enfin, on constate que le coup d’arrêt brutal imposé au SNU à la fin de l’année 2024 a touché également les séjours CLE : aucun appel à projets n’a été lancé en 2025 pour l’année scolaire 2025-2026.
 
@@ -1471,7 +1391,6 @@ En octobre 2021, dans le cadre du débat budgétaire à l’Assemblée nationale
 (1) Réponses écrites au questionnaire des rapporteurs. (2) Le général Ménaouine avait déclaré le 5 décembre 2018 au Sénat : « Il est illusoire de vouloir mettre en œuvre un SNU en 2020, voire en 2022. On ne peut parler en même temps d’un projet de société et vouloir faire vite. » ; https://www.senat.fr/compte-rendu-commissions/20181203/etr.html#toc2 (3) Bertrand Pancher, rapport précité.
 
 <!-- p. 84 -->
-<!-- entete-page: –– 84 –– -->
 
 L’année suivante, pourtant, la perspective s’était encore éloignée. Dans son rapport pour avis, la députée Claudia Rouaux relata en octobre 2022 les propos du directeur par intérim de la jeunesse, de l’éducation populaire et de la vie associative, Yves Boero : « le rythme et les modalités de la montée en puissance du dispositif ne sont pas encore déterminés et le coût de celui-ci dépendra des modalités retenues, notamment pour les séjours de cohésion. » (1)
 
@@ -1484,7 +1403,6 @@ Le 13 mai 2023, le président des Jeunes avec Macron, Ambroise Méjean, reconnai
 (1) Claudia Rouaux, Avis présenté au nom de la commission des affaires culturelles et de l’éducation sur le projet de loi de finances pour 2023, t. VII – Sport, jeunesse et vie associative, Assemblée nationale, n° 374 (XVIe législature), octobre 2022. (2) Ibid. (3) Ibid. (4) https://www.leparisien.fr/politique/le-president-des-jeunes-avec-macron-propose-de-transformer-le-snu- enservice-national-ecologique-13-05-2023-QC25YFILRRBZ7BNNU34CNLME6M.php écologique », orienté vers le changement climatique et la transition écologique. Comme le relevait le député Jean-Claude Raux dans son avis budgétaire de l’automne 2023, « l’idée, assez surprenante, il faut bien le dire, ne rencontra guère d’écho » (1).
 
 <!-- p. 85 -->
-<!-- entete-page: –– 85 –– -->
 
 En lien avec les doutes grandissants émis quant au futur caractère obligatoire du SNU, dans le cadre d’un entretien accordé le 19 septembre 2023 au média en ligne Brut, Prisca Thevenot, successeure de Sarah El Haïry, évoqua pour le SNU « une obligation qui sera une généralisation », protégeant ainsi à son tour ce qui ressemblait de plus en plus à un totem pour le camp « macroniste ».
 
@@ -1499,7 +1417,6 @@ Depuis lors, le dispositif est en sursis. Le 12 mars 2025, entendue par la commi
 (1) Rapport précité. (2) Assemblée nationale, 30 janvier 2024. (3) https://www.education.gouv.fr/service-national-universel-des-resultats-tres-satisfaisants-et-des-actions- engagees-pour-une-montee-415377 (4) Florence Herouin-Léautey, avis précité.
 
 <!-- p. 86 -->
-<!-- entete-page: –– 86 –– -->
 
 cette fin, un groupe de travail interministériel sera lancé dans les prochaines semaines. » (1)
 
@@ -1520,7 +1437,6 @@ L’impréparation des séjours a des conséquences sur les partenaires du dispo
 (1) Selon les informations transmises aux rapporteurs par la DGSNU, ce groupe de travail a effectivement été créé. Piloté par Thibaut de Saint-Pol, directeur de la jeunesse, de l’éducation populaire et de la vie associative, délégué interministériel à la jeunesse, il était constitué d’un représentant du secrétariat général du ministère de l’éducation nationale, de l’enseignement supérieur et de la recherche et du ministère de la jeunesse et des sports, d’un représentant de la DSNJ (ministère des armées) et d’un représentant du ministère de l’éducation nationale, de l’enseignement supérieur et de la recherche. Il bénéficiait également de l’appui de la délégation interministérielle de la transformation publique (DITP). Sa mission était d’explorer les pistes de refonte du SNU dans un contexte budgétaire contraint. Ses préconisations ont été soumises au cabinet du Premier ministre François Bayrou.
 
 <!-- p. 87 -->
-<!-- entete-page: –– 87 –– -->
 
 Le défaut d’anticipation explique pour une part les difficultés rencontrées pour le transport des jeunes et des encadrants, particulièrement durant l’année 2023 (voir infra). Comme le relevait quelques mois après les incidents en cause Tristan Dessain-Gelinet, secrétaire général de Travel Planet, lors de son audition par le député Jean-Claude Raux, l’organisation des séjours avait été notifiée à l’entreprise six semaines à l’avance, ce qui n’est pas suffisant pour mettre en place un plan d’organisation des transports robuste : « L’affrètement d’un train se fait entre huit et douze mois avant sa circulation. L’ouverture des ventes aux groupes se fait cinq mois avant la date de départ et les ventes individuelles, trois mois avant. Quand on arrive six semaines avant… » (1).
 
@@ -1535,7 +1451,6 @@ La Cour des comptes, tout en confirmant cet état de fait, a souligné, par aill
 (1) Jean-Claude Raux, avis précité. (2) Bertrand Pancher, avis précité. (3) Injep, Service national universel : la parole aux encadrants. Enquête auprès du personnel encadrant des séjours de cohésion de 2023, mai 2024.
 
 <!-- p. 88 -->
-<!-- entete-page: –– 88 –– -->
 
 fonctionnaires, qui ont pu d’ailleurs se retrouver en situation de cumul d’activité. » (1)
 
@@ -1552,7 +1467,6 @@ Compte tenu du nombre, de la variété et de la répétition des difficultés d�
 (1) Cour des comptes, rapport précité. (2) Communication de la procureure générale de la Cour des comptes au secrétariat général du ministère de l’éducation nationale, 1er avril 2025, référence n° 2025-09 CPG Cour.
 
 <!-- p. 89 -->
-<!-- entete-page: –– 89 –– -->
 
 \2.  Un vivier d’encadrants insuffisant et une incapacité des services de l’État à fidéliser ceux qui participent aux séjours de cohésion
 
@@ -1571,7 +1485,6 @@ Le sénateur Jeansannetas envisageait deux scénarios principaux :
 (1) Rapport précité. (2) Éric Jeansannetas, rapport précité.
 
 <!-- p. 90 -->
-<!-- entete-page: –– 90 –– -->
 
 # b. … alors que le secteur de l’animation connaît déjà une crise profonde…
 
@@ -1592,7 +1505,6 @@ Les difficultés de recrutement que rencontre l’ensemble des domaines faisant 
 (1) Injep, Les diplômés des brevets d’aptitude aux fonctions d’animateur (BAFA) et de directeur (BAFD) en 2023, mai 2024.
 
 <!-- p. 91 -->
-<!-- entete-page: –– 91 –– -->
 
 La question de la pénurie d’encadrants mérite d’autant plus d’être étudiée que, selon les dernières données fournies par la DGSNU, jusqu’à présent, 6 000 encadrants tout au plus ont été recrutés pour les séjours de cohésion (données pour l’année 2023), au prix de difficultés non négligeables dans certains départements.
 
@@ -1609,7 +1521,6 @@ S’agissant justement du type de contrat utilisé pour le recrutement des encad
 (1) Éric Jeansannetas, rapport d’information précité. (2) Injep, Service national universel : la parole aux encadrants, rapport précité. (3) Réponses au questionnaire des rapporteurs.
 
 <!-- p. 92 -->
-<!-- entete-page: –– 92 –– -->
 
 Le CEE, régi par l’article L. 432-1 du code de l’action sociale et des familles, paraît inadapté aux conditions d’exercice durant les séjours de cohésion, surtout dans la perspective de la généralisation du SNU. En effet, comme l’indique son intitulé, le CEE est un dispositif d’engagement, destiné aux personnes exerçant des fonctions d’animation de manière occasionnelle. Il n’a pas été conçu pour employer des personnes de manière régulière, surtout pas des animateurs professionnels.
 
@@ -1622,7 +1533,6 @@ Durant les auditions, plusieurs chefs de centre ont insisté sur la nécessité,
 (1) Décret n° 2024-1151 du 4 décembre 2024 portant modification de l’article D. 432-2 du code de l’action sociale et des familles relatif à la rémunération des personnes titulaires d’un contrat d’engagement éducatif.
 
 <!-- p. 93 -->
-<!-- entete-page: –– 93 –– -->
 
 \3.  Des places d’hébergement en nombre limité
 
@@ -1639,7 +1549,6 @@ Enfin, il convient de relever que la localisation des structures d’accueil fai
 (1) Daniel Ménaouine, rapport précité. (2) Éric Jeansannetas, rapport d’information précité. (3) Dans son avis budgétaire d’octobre 2024 précité, Florence Herouin-Léautey relève que le modèle des colonies de vacances connaît une crise majeure : alors que plus de 1,8 million de départs étaient enregistrés en 2008-2009, ce nombre n’a cessé de diminuer depuis, atteignant un point bas pendant la crise du covid-19 : 670 000. Si la fréquentation s’est redressée au cours des dernières années, elle demeure à un niveau nettement inférieur à son niveau d’il y a quinze ans : environ 1,3 million de séjours.
 
 <!-- p. 94 -->
-<!-- entete-page: –– 94 –– -->
 
 des Pyrénées. À l’inverse, du Nord-Est au Sud-Ouest, en superposition de la "diagonale du vide", on compte peu de lieux de séjour », soulignait Florence Herouin-Léautey dans le même avis. L’insuffisance d’infrastructures disponibles dans certaines régions aurait pour conséquence de contraindre certains jeunes à effectuer leur séjour de cohésion dans une autre région que la leur, ce qui se traduirait par une augmentation du coût du transport.
 
@@ -1654,7 +1563,6 @@ Le premier, remis au ministre de l’éducation nationale et de la jeunesse, Jea
 (1) Jean-Claude Raux, avis précité. (2) Ibid. (3) Non rendus publics.
 
 <!-- p. 95 -->
-<!-- entete-page: –– 95 –– -->
 
 d’accueil en lycée s’est avérée elle-même insuffisante et la disponibilité des centres d’accueil de loisirs limitée par leurs activités ordinaires. » (1)
 
@@ -1667,7 +1575,6 @@ Un autre rapport, remis au ministre des armées et au ministre de l’éducation
 Service national universel (SNU), n° 2022-016, janvier 2022. (2) CGA-IGESR, rapport précité.
 
 <!-- p. 96 -->
-<!-- entete-page: –– 96 –– -->
 
 D.  UNE CHARGE FINANCIÈRE DIFFICILE À ÉVALUER MAIS NÉCESSAIREMENT CONSIDÉRABLE
 
@@ -1682,7 +1589,6 @@ Remis au premier ministre Édouard Philippe au printemps 2018, le rapport dit «
 (1) https://en-marche.fr/articles/discours/emmanuel-macron-discours-sur-la-defense-programme-hotel-arts-et- metiers
 
 <!-- p. 97 -->
-<!-- entete-page: –– 97 –– -->
 
 En novembre 2019, Gabriel Attal, se fondant sans doute sur le format des séjours de cohésion de douze jours déclara : « le budget du SNU généralisé sera inférieur à 1,5 milliard d’euros » (1). Il n’expliquait pas les raisons d’un tel optimisme. À la connaissance des rapporteurs, il s’agit de l’estimation la plus basse qui ait été faite du coût du SNU, quel que soit le format retenu.
 
@@ -1701,7 +1607,6 @@ Il en va de même pour l’hypothétique troisième phase du dispositif, même s
 (1) Le Journal du dimanche, 9 novembre 2019. (2) Éric Jeansannetas, rapport d’information précité.
 
 <!-- p. 98 -->
-<!-- entete-page: –– 98 –– -->
 
 Enfin, comme le souligne la Cour des comptes, il importe de tenir compte, pour l’évaluation du coût global d’un SNU généralisé, des coûts d’administration, qui ne sont pas couverts par les crédits du programme 163 et qui seraient nécessairement amenés à augmenter significativement. En septembre 2024, la Cour évoquait ainsi la probabilité d’« un coût de fonctionnement annuel compris au minimum entre 3,5 et 5 milliards d’euros », auquel il conviendrait d’ajouter un investissement de 6 milliards d’euros au minimum (hors coûts d’acquisition) (1).
 
@@ -1710,7 +1615,6 @@ Comme le soulignait le sénateur Éric Jeansannetas, « il n’y aurait pas de s
 (1) Cour des comptes, rapport précité. (2) Éric Jeansannetas, rapport d’information précité.
 
 <!-- p. 99 -->
-<!-- entete-page: –– 99 –– -->
 
 III.  LA PRÉPARATION DES SÉJOURS DE COHÉSION
 
@@ -1733,7 +1637,6 @@ Pilotes sur leur territoire de l’organisation des séjours de cohésion (voir 
 (1) La sous-direction chargée du SNU au sein de la Djepva a été intégrée à la DGSNU, ce qui représente 17 ETP (données transmises aux rapporteurs par la Djepva).
 
 <!-- p. 100 -->
-<!-- entete-page: –– 100 –– -->
 
 Auprès de la DGSNU, une start-up d’État conçoit, développe et déploie des outils et des services numériques pour le SNU, afin d’accroître la fluidité de la navigation par les usagers et automatiser certaines actions pour faire face à la multiplication des séjours. Elle a pour mission de faciliter les relations entre l’administration et les jeunes et leurs familles, pour le séjour de cohésion et pour la MIG mais également pour les différentes formes d’engagement volontaire (1). À cet effet, elle a développé (et gère) la plateforme numérique de parcours des jeunes volontaires (inscription aux séjours de cohésion, choix des missions d’intérêt général) mais également une plateforme numérique d’outils opérationnels, en particulier pour l’affectation, la convocation et le transport des jeunes vers les centres.
 
@@ -1760,7 +1663,6 @@ Pour la Cour des comptes, cependant, « ce mode de fonctionnement en appui sur u
 Enfin, il importe de signaler que la Djepva a conservé quelques missions. Alors que, jusqu’en 2023, elle assurait entièrement le pilotage du dispositif, elle n’est désormais responsable que de la gestion financière. Elle demeure, en revanche, compétente pour définir le cadre réglementaire des accueils collectifs de mineurs (1) Les plateformes de l’engagement civique ont pour mission de concevoir et de déployer des services numériques en faveur de l’engagement civique. Trois produits ont été imaginés et mis en œuvre : la plateforme du service national universel (snu.gouv.fr), la plateforme JeVeuxAider.gouv.fr de la réserve civique (jeveuxaider.gouv.fr) et l’interface de programmation (API) Engagement (mise en commun des données issues des différents produits et partenaires), https://beta.gouv.fr/incubateurs/engagement_civique (2) Cour des comptes, rapport précité.
 
 <!-- p. 101 -->
-<!-- entete-page: –– 101 –– -->
 
 (ACM), dont dépendent les séjours du SNU, et assure la tutelle de l’Injep, auquel a été confiée l’évaluation du SNU.
 
@@ -1783,7 +1685,6 @@ Le décret du 29 juillet 2020 (2) a modifié les missions des services de l’É
 (1) « Recentrer les missions Sport, Jeunesse et Vie associative, les rapprocher de l’éducation nationale et préparer la mise en œuvre du service national universel (SNU) », https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038599066 (2) Décret n° 2020-922 du 29 juillet 2020 portant diverses dispositions relatives au service national universel.
 
 <!-- p. 102 -->
-<!-- entete-page: –– 102 –– -->
 
 niveau territorial au recteur de région académique (RRA), dans le contexte de la réforme de l’organisation territoriale de l’État en préparation (1).
 
@@ -1812,7 +1713,6 @@ La mise en œuvre du SNU est assurée par le recteur de région académique, agi
 (1) Réforme de l’organisation territoriale de l’État, dite « réforme OTE ».
 
 <!-- p. 103 -->
-<!-- entete-page: –– 103 –– -->
 
 Avec l’appui du préfet de région, le recteur de région académique pilote le déploiement du séjour de cohésion dans le cadre d’une instance de coordination qu’ils co-président – le comité de pilotage régional du service national universel – , sans préjudice des prérogatives du préfet de département, notamment en matière de contrôle des accueils collectifs de mineurs.
 
@@ -1829,7 +1729,6 @@ La délégation régionale académique à la jeunesse, à l’engagement et au s
 associative, à l’engagement civique et aux sports, le recteur de région académique est assisté par un délégué régional académique à la jeunesse, à l’engagement et aux sports qui a autorité sur la délégation régionale académique à la jeunesse, à l’engagement et aux sports. » Le RRA peut déléguer sa signature au Drajes pour les questions relatives à la jeunesse, à la vie associative, à l’engagement civique et aux sports (article R. 222- 17 du CE).
 
 <!-- p. 104 -->
-<!-- entete-page: –– 104 –– -->
 
 Un référent régional académique assure une communication directe avec la déléguée générale au SNU, garantissant ainsi une remontée d’informations et une adaptation aux réalités du terrain.
 
@@ -1852,7 +1751,6 @@ Si le recteur de région académique dispose de la compétence juridique et mobi
 (1) Voir le schéma d’organisation figurant à l’annexe n°°3. (2) Pour les autres services déconcentrés de l’administration de l’État, seuls deux niveaux interviennent : le niveau régional (préfet de région) et le niveau départemental (préfet de département). Les schémas de gouvernance sont plus simples dans les régions dites mono-académiques (lorsque l’académie se confond avec la région académique, en Bretagne, en Normandie, dans le Centre-Val-de-Loire, en Corse, dans les Pays de la Loire et dans les académies d’outre-mer), car le recteur d’académie est aussi le recteur de région académique.
 
 <!-- p. 105 -->
-<!-- entete-page: –– 105 –– -->
 
 départementaux chargés de ces questions, et par délégation du recteur de région académique, il peut prendre les décisions dans les matières entrant dans le champ de compétences des ministres chargés de la jeunesse, de la vie associative et de l’engagement civique à l’échelon de l’académie et des services départementaux de l’éducation nationale (1).
 
@@ -1869,7 +1767,6 @@ Sous la direction du préfet de département et du Dasen, un comité de coordina
 déconcentrés de l’éducation nationale. Initialement, les chefs des SDJES n’avaient le titre (et les rémunérations) de conseiller du Dasen que dans vingt départements (globalement, ceux ayant la population scolaire la plus importante). Un arrêté du 27 juin 2023 est venu modifier l’arrêté du 5 février 2021 fixant la liste des emplois de conseiller de Dasen en matière de jeunesse, d’engagement et de sports en élargissant le titre de conseiller à l’ensemble des chefs de SDJES. L’extension des missions des SDJES liée à la mise en œuvre du SNU a largement contribué à la généralisation en métropole du titre de conseiller jeunesse et engagement. Les académies mono-départementales d’outre-mer (lorsqu’une académie se confond avec le département) sont exclues de cette liste car le recteur d’académie exerce également les fonctions de Dasen, et les fonctions de Drajes et de chef du SDJES sont exercées par la même personne.
 
 <!-- p. 106 -->
-<!-- entete-page: –– 106 –– -->
 
 Au sein des SDJES, chaque département dispose d’un emploi de chef de projet départemental SNU, dédié à la coordination du dispositif. Le chef de projet départemental SNU est le praticien de terrain, en lien direct au quotidien avec les opérateurs et les partenaires lors de chaque phase des séjours. Il coordonne les actions avec les partenaires institutionnels et privés pour garantir la mise en œuvre du projet pédagogique selon les instructions officielles et une organisation fluide du séjour. Son rôle est majeur tant au niveau de la recherche de sites qu’au niveau du recrutement des encadrants, de la rédaction des contrats et des aspects matériels.
 
@@ -1888,7 +1785,6 @@ Toutefois, ainsi que le reconnaissent les responsables de la conférence nationa
 (1) Article 8 du décret n° 2020-1542 du 9 décembre 2020 relatif aux compétences des autorités académiques dans le domaine des politiques de la jeunesse, de l’éducation populaire, de la vie associative, de l’engagement civique et des sports et à l’organisation des services chargés de leur mise en œuvre. (2) La Conférence nationale des inspectrices et inspecteurs d’académie, directrices et directeurs académiques des services de l’Éducation nationale et adjointes et adjoints (IA Dasen et IA Daasen), dénommée « CNIA », est une association loi 1901, chargée de représenter les intérêts des Dasen et des Daasen. (3) CGA-IGESR, rapport précité.
 
 <!-- p. 107 -->
-<!-- entete-page: –– 107 –– -->
 
 Par ailleurs, la place et le rôle des recteurs d’académie varient considérablement d’un territoire à l’autre. Dans les territoires où les relations sont tendues entre l’académie et la région académique, une telle situation a forcément des incidences sur l’organisation locale du SNU.
 
@@ -1905,7 +1801,6 @@ En outre, le temps consacré aux fonctions d’organisateur des séjours restrei
 (1) Cour des comptes, rapport précité.
 
 <!-- p. 108 -->
-<!-- entete-page: –– 108 –– -->
 
 Certaines organisations syndicales ont par ailleurs dénoncé une sorte d’« instrumentalisation politique » des services chargés de la jeunesse, au détriment de leurs missions éducatives historiques.
 
@@ -1932,7 +1827,6 @@ Il a été souligné à plusieurs reprises durant les auditions que les armées 
 Sur le plan matériel, ni les effectifs des armées ni leurs capacités immobilières – en particulier les casernes – ne permettent l’organisation de séjours de cohésion du SNU. Le ministère des armées ne participe pas à l’identification des centres d’accueil ni ne fournit aucun des locaux pour l’accueil des séjours de cohésion, les casernes militaires étant des lieux de vie occupés toute l’année par des personnels militaires. Les autorités militaires « indiquent la quasi-impossibilité de libérer des créneaux d’occupation dans les bâtiments encore sous leur gouverne, déjà soumis à une forte pression pour le logement des soldats » (1). Tant le contrôleur général des armées que les inspecteurs généraux de l’éducation auteurs d’un rapport en 2024 sur le pilotage et l’organisation logistique des séjours de cohésion admettent que « l’option du recours au bâti militaire, souvent évoquée, doit être écartée, et ce pour plusieurs raisons : le caractère sensible de la plupart des sites militaires ; leur inadaptation à l’accueil collectif de mineurs avec hébergement ; l’inexistence de capacités militaires, une grande partie des infrastructures ayant été aliénées à la suite de la suspension du service national ou bien utilisées pour l’hébergement des militaires » (2).
 
 <!-- p. 109 -->
-<!-- entete-page: –– 109 –– -->
 
 En conséquence, le rôle des armées dans l’organisation des séjours de cohésion est aujourd’hui limité. Il tient pour l’essentiel à l’organisation et à la mise en œuvre de la journée défense et mémoire (JDM) ainsi qu’à la participation à certaines actions de formation.
 
@@ -1949,7 +1843,6 @@ Les services de la DSNJ travaillent en partenariat avec les services du ministè
 (1) IGESR, Identification, mobilisation et gestion du bâti, rapport précité. « Une grande partie des casernes et du patrimoine a été aliénée et ce qu’il en reste n’obéit pas aux normes actuelles de l’accueil collectif, spécialement celui de mineurs. » (2) CGA-IGESR, rapport précité. (3) Données transmises par la DGSNU aux rapporteurs.
 
 <!-- p. 110 -->
-<!-- entete-page: –– 110 –– -->
 
 du service national et de la jeunesse travaille en relation avec les chefs de projet SNU départementaux et les chefs de centre SNU pour planifier et organiser les journées défense et mémoire (identifier le lieu, déterminer la date, le volume prévisionnel de jeunes accueillis dans le centre SNU, etc.).
 
@@ -1978,7 +1871,6 @@ Par ailleurs, des chefs de corps (général de corps d’armée) peuvent assiste
 (1) Données transmises aux rapporteurs par le ministère des armées. (2) La nouvelle formule sera déployée dans tous les centres du service national et de la jeunesse (CSNJ) dès le mois de septembre 2025. Cf. https://www.service-public.fr/particuliers/actualites/A18405
 
 <!-- p. 111 -->
-<!-- entete-page: –– 111 –– -->
 
 Les missions de la DSNJ
 
@@ -2007,7 +1899,6 @@ Les dates ne sont pas fixées par un texte réglementaire national ; les périod
 Les périodes des séjours de cohésion du SNU sont déterminées par la DGSNU selon un calendrier annuel national, en coordination avec les administrations concernées (éducation nationale, jeunesse, armées…). Les périodes (1) La question des transports est traitée indépendamment (voir infra).
 
 <!-- p. 112 -->
-<!-- entete-page: –– 112 –– -->
 
 de séjour ont évolué au fil des ans : alors qu’en 2019 et en 2021 les séjours étaient effectués en une seule session, en 2022 furent introduites des sessions multiples, réparties sur plusieurs mois de l’année : février, juin et juillet.
 
@@ -2026,7 +1917,6 @@ Le choix des périodes de séjour doit tenir compte de divers paramètres qui so
 EPLE par ailleurs centres d’examen, la cohabitation pourra à nouveau être délicate entre jeunes volontaires et élèves passant des examens (gestion du bruit, des horaires des activités sportives etc.) »
 
 <!-- p. 113 -->
-<!-- entete-page: –– 113 –– -->
 
 \2.  L’identification et la sélection des sites d’accueil des séjours de cohésion
 
@@ -2045,7 +1935,6 @@ Les régions académiques veillent, par ailleurs, à optimiser l’occupation de
 à proximité d’une structure de soins permettant la réalisation des soins de première urgence pendant le séjour, comme les modalités d’accès à un établissement hospitalier, sont des éléments à vérifier. »
 
 <!-- p. 114 -->
-<!-- entete-page: –– 114 –– -->
 
 l’apparition d’un écosystème local qui contribue à la vitalité de l’économie d’un territoire (voir infra). À cet égard, les Drajes accordent la priorité aux centres situés dans des zones géographiques déficitaires en emplois et disposant d’un patrimoine naturel et culturel conforme aux contenus pédagogiques des séjours de cohésion.
 
@@ -2058,7 +1947,6 @@ S’ajoutent également les contraintes liées à la restauration, laquelle doit
 (1) Ibid. (2) Le même rapport note, par exemple, que la Haute-Savoie, « département à vocation touristique, illustre bien le décalage entre la capacité théorique et la faisabilité : sur environ 300 centres d’hébergement, plus de la moitié seraient dans un état matériel insuffisant ou indisponibles sur les périodes de congés scolaires du fait de la présence systématique de leur clientèle ordinaire ». (3) On appelle « liaison froide » une restauration préparée ailleurs que sur le site d’hébergement et simplement réchauffée sur place. (4) IGESR, Identification, mobilisation et gestion du bâti nécessaire, rapport précité. (5) Ibid.
 
 <!-- p. 115 -->
-<!-- entete-page: –– 115 –– -->
 
 # b. Des choix de site principalement centrés sur les établissements scolaires et les centres de vacances
 
@@ -2075,7 +1963,6 @@ Comme le note un rapport de l’IGESR, « les internats d’établissement scola
 Concernant les structures privées, tels les centres de vacances, l’organisation des séjours de cohésion a fait l’objet d’un appel d’offres pour l’hébergement et la restauration pour la première fois lors des sessions de février 2022. La mise en place de marchés publics n’a été progressive qu’à partir de cette date, sur la base de (1) Ibid. (2) Ibid.
 
 <!-- p. 116 -->
-<!-- entete-page: –– 116 –– -->
 
 modèles de cahier des charges fournis par l’administration centrale. Cependant, ainsi que l’observe la Cour des comptes, « les services achats des régions académiques soulignent le faible nombre de réponses aux appels d’offres. Cette fragilité est la conséquence logique des délais très contraints dans lesquels sont passés ces marchés, ainsi que du manque de lisibilité sur l’avenir du dispositif. Celui-ci empêche les acteurs privés et associatifs de se projeter à moyen terme (ce qui est la condition pour se structurer afin de pouvoir prendre en charge un nombre important de séjours) et fait peser sur eux un risque financier non négligeable en cas d’annulation ou de modification du séjour, en cas d’échec aux appels d’offres ou encore lorsque les désistements de jeunes sont nombreux. » (1)
 
@@ -2090,7 +1977,6 @@ Source : IGESR, Identification, mobilisation et gestion du bâti nécessaire à 
 (1) Cour des comptes, rapport précité.
 
 <!-- p. 117 -->
-<!-- entete-page: –– 117 –– -->
 
 C.  L’ENJEU DES TRANSPORTS : LE PREMIER APERÇU DU SÉJOUR DE
 
@@ -2113,7 +1999,6 @@ La faiblesse structurelle du nombre de centres de séjour en Île-de-France cont
 (1) Par exemple, un jeune de Loire-Atlantique pouvait effectuer son séjour de cohésion dans la région Grand Est.
 
 <!-- p. 118 -->
-<!-- entete-page: –– 118 –– -->
 
 paralympiques en 2024 a conduit les autorités à préciser qu’« aucun séjour n’aura[it] lieu en Île-de-France pendant l’année scolaire 2023-2024 » (1).
 
@@ -2130,7 +2015,6 @@ Alors que le cahier des charges initial prévoyait que les jeunes volontaires ul
 (1) Instruction de la DGSNU aux recteurs du 6 octobre 2023 : Instruction_SNU_2023-2024_20231006.pdf (2) Injep, Enquête sur les séjours de cohésion du SNU de février à juillet 2024, décembre 2024 : https://injep.fr/wp- content/uploads/2024/12/Rapport-Ipsos-Enquete-sejours-cohesion-SNU-2024.pdf (3) Ou pour le Territoire de Belfort. (4) Sous réserve de la présence d’un nombre suffisant de centres dans le département. (5) Audition du 9 février 2022 : https://www.senat.fr/compte-rendu-commissions/20220207/mi_cult_citoyenne.html (6) https://www.karibinfo.com/news/guadeloupe-81-jeunes-en-sejour-de-cohesion-dans-lhexagone
 
 <!-- p. 119 -->
-<!-- entete-page: –– 119 –– -->
 
 L’instruction précitée indique qu’outre-mer, « les volontaires effectuent leur séjour de cohésion dans leur territoire d’origine » mais qu’« une mobilité atlantique est expérimentée entre la Guyane, la Guadeloupe et la Martinique pour la session de juin » 2024.
 
@@ -2149,7 +2033,6 @@ La DGSNU est chargée de la coordination nationale des opérations de transport 
 Unique attributaire du marché public, la société Travel Planet gère l’ensemble des modalités de transport des participants et des encadrants, de la prise en charge sur le point de rassemblement le jour des départs jusqu’à l’arrivée dans les centres d’accueil. De la même façon, elle opère les retours des centres de séjour vers (1) https://support.snu.gouv.fr/base-de-connaissance/comment-se-passe-le-transport (2) Cour des comptes, rapport précité.
 
 <!-- p. 120 -->
-<!-- entete-page: –– 120 –– -->
 
 les points de rassemblement. Elle propose un plan national de transport pour l’ensemble des voyages aller et retour, qui détaille le trajet (itinéraire, horaires) pour chaque groupe, ainsi qu’une proposition tarifaire, dans le souci d’optimiser à la fois le coût du transport, la durée du trajet et le nombre de changements de mode de transport. Elle assure également la réservation des titres de transport.
 
@@ -2170,7 +2053,6 @@ En revanche, la société Travel Planet n’intervient qu’en métropole : dans
 (1) Cour des comptes, rapport précité.
 
 <!-- p. 121 -->
-<!-- entete-page: –– 121 –– -->
 
 Les séjours d’avril et de juin 2023 ont montré de nombreuses défaillances de la part des opérateurs de transport. Si des difficultés ont été observées dès 2022 (1) à propos des séjours de l’année 2021 (2), les sessions du second trimestre 2023, avec l’arrivée d’un nouveau prestataire des transports, ont été marquées par de nombreux dysfonctionnements, au point que le député Jean-Claude Raux (3), citant la déléguée générale elle-même, a évoqué des « tensions » et des « déboires ».
 
@@ -2183,7 +2065,6 @@ Les dysfonctionnements furent parfois tels que des préfets ont écrit à la DGS
 Si l’engagement des agents publics, tant au niveau central que dans les services déconcentrés, a permis de relever ces défis, il en est résulté une situation d’extrême tension pour des équipes de services déconcentrés qui ne sont pas formées (1) Les responsables de la CNIA auditionnés évoquent, pour 2022, des départements où les « trajets perturbés représentaient près de 50 % des lignes organisées pour le SNU » (réponses écrites au questionnaire des rapporteurs). (2) Injep, Déploiement du Service national universel sur l’ensemble du territoire français en 2021. Enseignements de l’évaluation des séjours de cohésion, janvier 2022. L’Injep note que des difficultés ont « été observées, concernant l’acheminement des encadrants vers les lieux de regroupement des jeunes volontaires dans les départements d’origine, et les circuits de ramassage, avec des temps d’attente sous-estimés au fil des tournées » : SNU_2021_Eval_sejours_cohesion.pdf (3) Jean-Claude Raux, avis précité. (4) Cour des comptes, rapport précité. (5) CGA-IGESR, rapport précité.
 
 <!-- p. 122 -->
-<!-- entete-page: –– 122 –– -->
 
 pour faire face à de telles difficultés et dont les effectifs ne sont pas calibrés pour effectuer de telles tâches. Au-delà, l’ampleur de la désorganisation a induit des risques pour la sécurité des jeunes volontaires et des surcoûts de transport significatifs. Elle a également dégradé l’image du SNU auprès des familles, à la fois celles victimes de ces dysfonctionnements mais également d’autres, alertées par les articles dans la presse locale et nationale. Les décalages de jours et d’horaires de départ et les changements de modalités de transport ont suscité incompréhension et colère des jeunes et de leurs parents, accusant l’État de ces défaillances. En définitive, les échecs répétés ont mis à mal la réputation du SNU et l’action de l’État.
 
@@ -2212,7 +2093,6 @@ Source : Courrier du préfet de la région Pays de la Loire à la DGSNU, 19 juin
 Les raisons de ces dysfonctionnements sont multiples et relèvent de la responsabilité tant du voyagiste que de l’État. Selon la DGSNU, le titulaire du marché des transports n’a sans doute pas pris la mesure du dispositif, notamment en raison d’un fichier de contacts autocaristes insuffisant. Mais « la fragilité du nouveau prestataire a été accentuée par les délais très courts dans lesquels l’administration lui a fourni, pour chaque période de séjours, les informations nécessaires à l’élaboration des plans de transport (répartition des jeunes dans chaque centre et points de rassemblement), elles-mêmes dépendant de la date de clôture d’inscription des jeunes » (1). Selon le voyagiste, le problème vient essentiellement de l’insuffisante anticipation de l’organisation des séjours et d’une information qu’il estime trop tardive. Auditionné par les rapporteurs, le responsable de Travel Planet a pointé, pour expliquer les dysfonctionnements constatés, l’incertitude du nombre et de l’affectation des jeunes volontaires dans les différents centres, fluctuant parfois jusqu’à la veille du démarrage du séjour.
 
 <!-- p. 123 -->
-<!-- entete-page: –– 123 –– -->
 
 D’autres éléments organisationnels ont accru les difficultés, notamment des départs le week-end (dimanche), parfois lors du début de vacances ou de « grands » week-ends.
 
@@ -2229,7 +2109,6 @@ Par ailleurs, si les défaillances de 2023 posaient inévitablement la question 
 2027.
 
 <!-- p. 124 -->
-<!-- entete-page: –– 124 –– -->
 
 Les raisons de l’amélioration des transports sont multiples :
 
@@ -2248,7 +2127,6 @@ Les raisons de l’amélioration des transports sont multiples :
 S’agissant du processus décisionnel, la commande de transport est finalisée et passée par la DGSNU. Le plan de transport est construit par les territoires sur la base des cibles de recrutement de volontaires. Il est établi en amont du séjour et au moins six mois avant un départ. La finalisation du plan de transport est effectuée au plus tard deux mois avant le début du séjour. Un groupe de région volontaires (Auvergne-Rhône-Alpes, Occitanie, Nouvelle-Aquitaine et Grand Est) est impliqué dans une expérimentation de régionalisation des transports et, à ce titre, construit les plans de transport sur l’année, en échangeant en permanence avec Travel Planet afin d’optimiser les transports.
 
 <!-- p. 125 -->
-<!-- entete-page: –– 125 –– -->
 
 Une prise en charge des jeunes par l’administration dès le point de rassemblement
 
@@ -2279,7 +2157,6 @@ La participation aux séjours de cohésion repose sur le volontariat des jeunes.
 C’est au niveau national que se décide le nombre total de places offertes chaque année au sein des séjours. La DGSNU fixe les cibles de recrutement des jeunes volontaires, et leur répartition entre les HTS et les CLE. Concernant les séjours HTS, les cibles d’inscription sont régionales ce qui donne toute latitude aux
 
 <!-- p. 126 -->
-<!-- entete-page: –– 126 –– -->
 
 Drajes pour effectuer la ventilation des effectifs entre les départements dotés d’un centre de séjour en prenant en compte les variations entre les listes complémentaires.
 
@@ -2300,7 +2177,6 @@ L’appel aux volontaires répond à des conditions différentes selon la modali
 (1) Réponse à la question écrite n° 9907 de Stéphane Mazars, « Insuffisance des capacités d’accueil des jeunes au séjour de cohésion SNU » (11 juillet 2023), publiée le 24 octobre 2023, Assemblée nationale, XVIe législature : https://questions.assemblee-nationale.fr/q16/16-9907QE.htm (2) Article R. 113-1 du code du service national. (3) Ibid.
 
 <!-- p. 127 -->
-<!-- entete-page: –– 127 –– -->
 
 # a. Pour les séjours HTS, la démarche de volontariat est individuelle
 
@@ -2319,7 +2195,6 @@ Avant 2024, les désistements atteignaient un niveau significatif, puisqu’ils 
 (1) Injep, Enquête sur les séjours de cohésion du SNU de février à juillet 2024, rapport précité. (2) Injep, Les jeunes participant aux séjours de cohésion du SNU en 2023, 1er décembre 2023, https://injep.fr/wp- content/uploads/2023/11/FR_2023-08_SNU.pdf (3) Ce taux était de 10 % en 2021 (cf. Injep, Déploiement du service national universel en 2021. Satisfaction confirmée des jeunes volontaires, octobre 2021, https://injep.fr/wp-content/uploads/2021/10/IAS51_SNU.pdf) et 8 % en 2023 (cf. Injep, Les jeunes participant aux séjours de cohésion du SNU en 2023, décembre 2023, https://injep.fr/wp-content/uploads/2023/11/FR_2023-08_SNU.pdf)
 
 <!-- p. 128 -->
-<!-- entete-page: –– 128 –– -->
 
 TAUX DE DÉSISTEMENT DES SÉJOURS DE COHÉSION ENTRE 2021 ET 2023
 
@@ -2334,7 +2209,6 @@ D’autres causes sont également évoquées : « la concurrence d’autres disp
 National Universel. » (4) CGA-IGESR, rapport précité. (5) Ibid.
 
 <!-- p. 129 -->
-<!-- entete-page: –– 129 –– -->
 
 En 2024, selon la DGSNU, le taux de désistement a considérablement diminué, pour atteindre 11 %. Ce taux a même été plus faible (7 %) au second semestre 2024 grâce à la mise en place d’une rationalisation des candidatures : à défaut d’une confirmation de sa participation, la place du jeune inscrit sur liste principale a pu être attribuée à un autre jeune sur liste complémentaire.
 
@@ -2357,7 +2231,6 @@ L’intégration du séjour de cohésion du service national universel sur le te
 2024, https://www.education.gouv.fr/bo/2024/Hebdo17/MENG2411005N (5) Les labels sont délivrés aux classes ou aux lycées (voir supra).
 
 <!-- p. 130 -->
-<!-- entete-page: –– 130 –– -->
 
 peut en effet soit concerner des élèves du même groupe classe, soit concerner un groupe constitué d’élèves ad hoc issus de plusieurs classes différentes (voir infra) (1).
 
@@ -2382,7 +2255,6 @@ Il ressort des auditions que, pour augmenter le nombre de projets et de volontai
 (1) L’effectif minimal pour la labellisation d’un projet de CLE est fixé à 15 élèves, tout projet proposant un effectif inférieur devant faire l’objet d’une argumentation spécifique concernant le nombre d’élèves impliqués dans la présentation qui peut être déposée via le questionnaire de l’AAP sur « Démarches simplifiées ».
 
 <!-- p. 131 -->
-<!-- entete-page: –– 131 –– -->
 
 Au même titre que les voyages scolaires (1), la participation des élèves au séjour de cohésion CLE demeure volontaire, mais est très fortement encouragée. Ainsi, il est parfois difficile pour un jeune de refuser de participer au séjour proposé en raison de la pression de la classe ou de l’établissement scolaire. Selon l’Injep, 17 % des participants CLE déclarent avoir été obligés de participer au séjour. Pour 90 % de ces élèves, un enseignant ou un membre de l’établissement scolaire était à l’origine de cette « pression à la participation » (2). Par ailleurs, le taux d’interruption du séjour CLE pour abandon ou exclusion est plus élevé que dans les séjours HTS puisqu’il s’établit autour de 6 % (3).
 
@@ -2397,7 +2269,6 @@ D’une part, la décision d’autoriser ou non le jeune étranger et/ou majeur 
 du « coup de fil incitatif d’un Dasen », ID-FO emploie l’expression « pression hiérarchique de la politique des quotas ».
 
 <!-- p. 132 -->
-<!-- entete-page: –– 132 –– -->
 
 responsabilité de l’autorité académique (voire, dans le cadre d’un séjour CLE, du chef d’établissement) qui a autorisé la participation à un séjour de cohésion pour un jeune étranger et/ou un majeur, pourrait être recherchée en cas d’incident. La responsabilité de l’État pourrait en effet être mise en cause dans l’hypothèse où le jeune concerné serait l’auteur d’un acte provoquant, volontairement ou non, un événement grave dont un autre jeune serait la victime. La famille de la victime pourrait légitimement contester la participation du jeune étranger ou majeur au séjour de cohésion, arguant de l’absence de fondement juridique autorisant cette présence. Si le SNU devait perdurer, les rapporteurs estiment indispensable une clarification à cet égard.
 
@@ -2418,7 +2289,6 @@ En février 2022, la directrice de la jeunesse, de l’éducation populaire et d
 Pérès, directrice de la jeunesse, de l’éducation populaire et de la vie associative, 8 février 2022 : https://www.senat.fr/compte-rendu-commissions/20220207/mi_cult_citoyenne.html (4) Éric Jeansannetas, rapport d’information précité.
 
 <!-- p. 133 -->
-<!-- entete-page: –– 133 –– -->
 
 La question de l’intégration des jeunes étrangers ressortissants de pays européens
 
@@ -2435,7 +2305,6 @@ Cette entorse à la réglementation repose sur deux principes « supérieurs » 
 (1) Le syndicat ID-FO n’a « pas connaissance de cas d’élèves de nationalité étrangère qui n’aient pu participer au séjour de cohésion. »
 
 <!-- p. 134 -->
-<!-- entete-page: –– 134 –– -->
 
 # b. La question de la limite d’âge des jeunes participant aux séjours de cohésion
 
@@ -2458,7 +2327,6 @@ Dans le cadre des séjours HTS, cela ne pose pas de difficulté particulière, p
 (1) https://www.snu.gouv.fr/. Le critère de la nationalité française est mentionné dans un second temps.
 
 <!-- p. 135 -->
-<!-- entete-page: –– 135 –– -->
 
 Ainsi, le déplacement qu’ils ont effectué au centre de séjour de Bouvines a permis aux rapporteurs de prendre connaissance, auprès des autorités académiques présentes, du cas de deux jeunes de 18 ans qui devaient initialement participer au séjour de cohésion avec leur classe. Estimant, dans le respect du droit en vigueur, qu’il n’était pas opportun de mélanger des participants majeurs et mineurs dans le cadre du séjour, et contrairement à la position qui prévaut pour les élèves étrangers, l’autorité académique n’a pas autorisé leur participation, en dépit de l’intérêt éducatif de maintenir les jeunes concernés au sein de leur classe.
 
@@ -2479,7 +2347,6 @@ Certains parlementaires (2) regrettent ces freins matériels, alors que le SNU p
 optionnel pourrait avoir son utilité, car j’ai souvent noté le souhait de parents vivant à l’étranger de pouvoir offrir une colonie de vacances à leur enfant afin qu’il découvre un pays dont ils ont la nationalité sans bien le connaître », https://jeanyvesleconte.wordpress.com/2023/03/28/le-service-national-universel-snu-et-les-francais-etablis-hors-de-france/
 
 <!-- p. 136 -->
-<!-- entete-page: –– 136 –– -->
 
 Le vivier des jeunes Français établis à l’étranger
 
@@ -2504,7 +2371,6 @@ Lors de l’inscription, un formulaire précisant les informations médicales à
 dans le SNU », publiée le 10 janvier 2023, Assemblée nationale (XVIe législature) : https://questions.assemblee-nationale.fr/dyn/16/questions/QANR5L16QE2349 l’élève pour faciliter l’accueil et la participation des élèves nécessitant la prise en compte de besoins ou d’aménagements particuliers. La diversité des situations est étudiée au moment de l’inscription, afin que des solutions d’aménagement ou d’accompagnement puissent être proposées lors d’échanges entre l’équipe du séjour de cohésion et la famille du jeune, le jeune lui-même, voire, si nécessaire, les professionnels de santé qui assurent son suivi.
 
 <!-- p. 137 -->
-<!-- entete-page: –– 137 –– -->
 
 Le chef de projet du département de résidence est attentif aux informations mentionnées dans le dossier d’inscription. Dans la mesure où ce dossier en ligne ne comporte aucune donnée confidentielle, le recueil des informations nécessaires, en particulier sur l’existence d’un traitement médical, est effectué lors de la transmission de la fiche sanitaire (1) et surtout lors des échanges en amont du séjour entre le SDJES du département d’accueil et la famille.
 
@@ -2521,7 +2387,6 @@ La réponse aux besoins peut être d’ordre matériel, humain (accompagnement d
 (1) Les fiches sanitaires de liaison du Service national universel sont similaires à celles qui sont exigées dans les autres accueils collectifs de mineurs. (2) Voir la circulaire du 10 février 2021 : https://www.education.gouv.fr/bo/21/Hebdo9/MENE2104832C.htm (3) Article D. 351-5 du CE.
 
 <!-- p. 138 -->
-<!-- entete-page: –– 138 –– -->
 
 Tout volontaire qui présente une pathologie chronique ou qui doit suivre un traitement médical pendant le séjour doit être muni d’une ordonnance médicale pour pouvoir prendre des médicaments.
 
@@ -2540,7 +2405,6 @@ Le même rapport recommande de mieux intégrer les jeunes qui présentent des si
 (1) Rapport CGA-IGESR, rapport précité. (2) Réponse à la question écrite n° 2349 de Vincent Thiébaut, précitée. (3) On relève ainsi dans le rapport CGA-IGESR, précité, l’observation suivante : « Quasiment tous les centres temporaires ont fait état de difficultés liées à la méconnaissance de la situation sanitaire des volontaires, du fait de la non-transmission des fiches médicales et des dossiers de suivi en amont du séjour de cohésion. » (4) Injep, Service national universel : la parole aux encadrants, rapport précité.
 
 <!-- p. 139 -->
-<!-- entete-page: –– 139 –– -->
 
 manque d’anticipation, de transparence et de mesures concrètes pour accueillir les jeunes présentant des besoins spécifiques sur le plan sanitaire. L’arrivée tardive des fiches sanitaires de liaison – parfois le premier jour du séjour – et leur incomplétude sont des situations fréquemment remontées. […] Une appréciation qui se fait au cas par cas dans chacun des centres avec, ici encore, une prise de risques qui a pu être remontée dans les témoignages des répondants à l’enquête. » (1)
 
@@ -2559,7 +2423,6 @@ Les jeunes en situation de handicap ou nécessitant un suivi sanitaire spécifiq
 (1) Ibid. (2) Donnée issue des réponses écrites au questionnaire des rapporteurs : « En 2024, 2 % des participants ont déclaré une situation de handicap ou un besoin d’aménagement spécifique. » (3) Injep, Évaluation, Déploiement du service national universel en 2021. Satisfaction confirmée des jeunes volontaires, octobre 2021 ; 4 % des participants ont indiqué être en situation de handicap lors de l’enquête réalisée par l’Injep par questionnaire auprès des jeunes volontaires de la session de 2021, IAS51_SNU.pdf. Selon Emmanuelle Pérès, directrice de la jeunesse, de l’éducation populaire et de la vie associative, auditionnée par une mission d’information sénatoriale sur la redynamisation de la culture citoyenne (8 février 2022), les chiffres sont similaires pour la session 2022, https://www.senat.fr/compte-rendu-commissions/20220207/mi_cult_citoyenne.html (4) Lors d’une audition au Sénat le 9 février 2022 par la mission d’information sur la redynamisation de la culture citoyenne, la secrétaire d’État chargée de la jeunesse et de l’engagement Sarah El Haïry indique que 3,5 % des participants aux séjours de cohésion sont en situation de handicap, https://www.senat.fr/compte-rendu-commissions/20220207/mi_cult_citoyenne.html. En 2023, l’avis budgétaire précité du député Jean-Claude Raux avançait la proportion de 3 % de participants en situation de handicap aux séjours de 2022.
 
 <!-- p. 140 -->
-<!-- entete-page: –– 140 –– -->
 
 À la rentrée 2023, 232 858 élèves du second degré en milieu ordinaire étaient en situation de handicap, bénéficiant tous d’un projet personnalisé de scolarisation (PPS). Ils représentaient 4,1 % des 5 656 700 élèves du second degré (1). Au premier abord, le taux de représentation des jeunes en situation de handicap dans les séjours de cohésion, autour de 4 %, ne paraît donc guère éloigné de celui constaté dans les établissements scolaires du second degré. Cependant, alors que dans le cadre du SNU, sont comptabilisés tant les PPS que les projets d’accueil individualisé (PAI), seuls les élèves bénéficiant d’un PPS sont recensés dans le cadre du milieu scolaire.
 
@@ -2580,7 +2443,6 @@ par an).
 [^8]: 8 février 2022, https://www.senat.fr/compte-rendu-commissions/20220207/mi_cult_citoyenne.html (4) L’apprenti cumule 2,5 jours ouvrables de congé par mois travaillé (soit 30 jours ouvrables, soit 5 semaines
 
 <!-- p. 141 -->
-<!-- entete-page: –– 141 –– -->
 
 IV.  LE DÉROULEMENT DES SÉJOURS DE COHÉSION
 
@@ -2599,7 +2461,6 @@ Le décret n° 2020-922 du 29 juillet 2020 portant diverses dispositions relativ
 (1) Tout organisateur d’accueil collectif de mineurs à caractère éducatif doit se conformer aux obligations suivantes : la rédaction d’un projet éducatif et d’un projet pédagogique ; la déclaration de l’ACM ; la conformité à des normes quant à l’encadrement des mineurs ; le respect des conditions d’hygiène et de sécurité ; la souscription d’une assurance. (2) Article L. 227-4 du CASF. (3) Voir l’arrêté du 1er août 2006 relatif aux séjours spécifiques mentionnés à l’article R. 227-1 du CASF, modifié par l’arrêté du 14 mars 2019. (4) Article R. 113-1 du code du service national.
 
 <!-- p. 142 -->
-<!-- entete-page: –– 142 –– -->
 
 # À ce titre, les fonctions d’animation dans les séjours de cohésion sont exercées par les mêmes catégories de personnes que celles qui interviennent dans les séjours de vacances et dans les accueils de loisirs. Il s’agit :
 
@@ -2622,7 +2483,6 @@ L’article L. 227-4 du CASF définit les ACM comme des accueils collectifs à c
 (1) Article R. 227-12 du CASF. Le nombre de titulaires du Bafa et d’agents de la fonction publique relevant des corps ou des cadres d’emploi de la jeunesse (liste fixée par arrêté conjoint du ministre chargé de la jeunesse et des ministres dont ils relèvent) ne peut être inférieur à la moitié de l’effectif requis. (2) Article R. 227-19 du CASF. (3) Article R. 227-13 du CASF. (4) Article R. 222-15 du CASF.
 
 <!-- p. 143 -->
-<!-- entete-page: –– 143 –– -->
 
 après la modification de l’article R. 227-1 ne sont pas organisés « à l’occasion des vacances scolaires », ils ne respectent pas les conditions prévues à l’article L. 227-4 du CASF.
 
@@ -2643,7 +2503,6 @@ L’accueil de mineurs exige une adaptation, au moins en matière de sécurité,
 - une procédure de signalement des événements graves : ceux qui se déroulent dans le cadre des séjours sont traités sous l’autorité du Dasen et leur signalement fait l’objet d’une remontée via le dispositif signal-acm@jeunesse-(1) CGA-IGESR, rapport précité. (2) Jusqu’à la fin de l’année 2024, « Prévention et secours civiques de niveau 1 » (PSC1), « Prévention et secours civique de niveau 2 » (PSC2).
 
 <!-- p. 144 -->
-<!-- entete-page: –– 144 –– -->
 
 sports.gouv.fr sous quarante-huit heures. En cas d’alerte transmise par les autorités préfectorales ou par la collectivité territoriale au SDJES, l’ensemble des autorités académiques concernées sont avisées et disposent du même niveau d’information ;
 
@@ -2656,7 +2515,6 @@ Si le même rapport admet que « la prise en charge des enjeux sanitaires a ét�
 (1) CGA-IGESR, rapport précité. (2) Ibid.
 
 <!-- p. 145 -->
-<!-- entete-page: –– 145 –– -->
 
 \3.  Une organisation similaire pour tous les centres de séjour
 
@@ -2679,7 +2537,6 @@ Selon la DGSNU, la capacité moyenne des centres est actuellement de 112 places.
 Chaque centre de séjour comprend une équipe de direction et une équipe de proximité, avec des taux d’encadrement similaires à ceux des autres ACM.
 
 <!-- p. 146 -->
-<!-- entete-page: –– 146 –– -->
 
 i.  L’équipe de direction
 
@@ -2712,7 +2569,6 @@ ii.  L’équipe de proximité
 - de tuteurs de maisonnée qui partagent, nuit et jour, la vie de la maisonnée, laquelle correspond à un groupe de 14 jeunes volontaires au maximum, dont ils ont la charge. Ils sont responsables de la vie quotidienne de leur maisonnée. Ils veillent à développer l’autonomie ainsi que la responsabilité des jeunes volontaires et à créer une ambiance de respect mutuel. Chargé d’animer la maisonnée, le tuteur de maisonnée est l’encadrant de proximité du volontaire.
 
 <!-- p. 147 -->
-<!-- entete-page: –– 147 –– -->
 
 Les jeunes volontaires sont répartis en plusieurs compagnies, elles-mêmes subdivisées en maisonnées, qui sont l’unité de vie quotidienne (1). Le nombre de compagnies et de maisonnées varie en fonction de la taille du centre de cohésion. Le cadre de compagnie est chargé de trois à cinq maisonnées. Il supervise l’action des tuteurs de maisonnée et veille au bon déroulement des activités et à l’application du projet pédagogique. Il résout les éventuelles difficultés rencontrées au sein de la compagnie, notamment disciplinaires.
 
@@ -2729,7 +2585,6 @@ D’après les résultats de l’enquête de l’Injep sur les encadrants, le ta
 (1) Il y a généralement plusieurs « maisonnées » par immeuble de résidence. (2) Les rapporteurs ne disposent pas de données statistiques concernant la présence des enseignants référents sur le site du séjour de cohésion ou la durée de leur participation. Il semble que cela soit très dépendant des enseignants, de leur lien avec la classe, de la période et du lieu du séjour. (3) Injep, Service national universel : la parole aux encadrants, rapport précité.
 
 <!-- p. 148 -->
-<!-- entete-page: –– 148 –– -->
 
 NOMBRE D’ENCADRANTS EN FONCTION DU NOMBRE DE PARTICIPANTS
 
@@ -2748,7 +2603,6 @@ Dans le cadre de la gestion directe, les services déconcentrés académiques as
 C’est pourquoi, selon les propos de la représentante des Dasen auditionnée par les rapporteurs, « la délégation est la solution la plus efficace. Elle offre une souplesse de mise en œuvre que la régie directe, dans l’état actuel de l’organisation des services, ne permet pas ».
 
 <!-- p. 149 -->
-<!-- entete-page: –– 149 –– -->
 
 La délégation consiste à confier à un prestataire « maître d’œuvre », par un marché, tout ou partie de l’organisation et du déroulement du séjour : recrutement des encadrants et des intervenants, hébergement, restauration, activités, etc. Les acteurs de l’éducation populaire répondent à cet effet à des appels d’offres publiés par les régions académiques. Lors de leur visite au centre de séjour de Bouvines, les rapporteurs ont constaté que le professionnalisme de l’association organisatrice a joué un rôle déterminant pour compenser les faiblesses structurelles du SNU et assurer, malgré tout, le bon déroulement du séjour.
 
@@ -2761,7 +2615,6 @@ Si cette augmentation du taux de délégation traduit une prise de conscience pa
 Le recours à la gestion déléguée est d’autant plus intéressant pour l’État que les coûts financiers finaux entre les deux modes de gestion sont assez similaires.
 
 <!-- p. 150 -->
-<!-- entete-page: –– 150 –– -->
 
 COMPARAISON DES COÛTS ENTRE GESTION DÉLÉGUÉE ET GESTION DIRECTE
 
@@ -2774,7 +2627,6 @@ Au niveau de l’encadrement, le coût est certes plus élevé de 8,6 % mais en 
 (1) Il s’agit du programme 214 Soutien de la politique de l’éducation nationale du ministère chargé de l’éducation.
 
 <!-- p. 151 -->
-<!-- entete-page: –– 151 –– -->
 
 B.  LES ACTIVITÉS ORGANISÉES ET LE CONTENU DES MODULES : UN
 
@@ -2799,7 +2651,6 @@ Selon la DGNSU, « ces trois journées offrent plus particulièrement l’occasi
 (1) Service national universel, Les activités du séjour de cohésion. Guide des contenus. Tronc commun d’activités, octobre 2024.
 
 <!-- p. 152 -->
-<!-- entete-page: –– 152 –– -->
 
 de s’engager à l’issue du séjour de cohésion avec les partenaires. Elles donnent aux jeunes des possibilités d’actions et de rencontres hors des espaces scolaires » (1).
 
@@ -2818,7 +2669,6 @@ Afin de limiter les risques d’hétérogénéité dans le programme des séjour
 2023 : https://eduscol.education.fr/
 
 <!-- p. 153 -->
-<!-- entete-page: –– 153 –– -->
 
 Le guide des contenus du « tronc commun » précise d’emblée que le programme qui y est présenté revêt un caractère obligatoire : « Ce programme (tronc commun + coloration) doit être mis en œuvre dans tous les séjours de cohésion : pour les séjours en inscription individuelle ayant lieu hors temps scolaire (HTS), comme pour les séjours des "Classes et lycées engagés" (CLE) se déroulant sur le temps scolaire. » (1)
 
@@ -2833,7 +2683,6 @@ En amont des premiers séjours de cohésion, en juin 2019, les méthodes suivies
 (1) Service national universel, Les activités du séjour de cohésion. Guide des contenus. Tronc commun d’activités, op. cit. (2) Ibid. (3) https://www.reseau-canope.fr/actualites/article/vous-avez-dit-pedagogies-actives (4) Contribution écrite transmise aux rapporteurs. (5) « Service national universel. Phase de cohésion du 16 au 28 juin 2019. Dossier de presse ».
 
 <!-- p. 154 -->
-<!-- entete-page: –– 154 –– -->
 
 En dépit de ces intentions affichées, les participants furent très nombreux, en juin 2019, à souligner le caractère trop « magistral » et scolaire des enseignements dispensés : « les observations réalisées sur l’ensemble des sites font état d’interventions souvent descendantes ressemblant à des cours magistraux, avec des modules "passifs", mobilisant peu les jeunes », avaient jugé les évaluateurs de l’Injep (1). Les mêmes observations ont été formulées en 2021 : l’Injep avait alors relevé « le souhait de modules plus participatifs faisant appel à des pédagogies plus actives » (2), alors même que, dans le cahier des charges du SNU, était réaffirmée l’exigence de méthodes « favorisant la parole, l’écoute et la mise en action concrète » (3). Depuis lors, il semble que les pratiques se soient améliorées année après année, mais de nombreux participants continuent à appeler de leurs vœux une approche moins « scolaire ».
 
@@ -2854,7 +2703,6 @@ Chaque matin a lieu le lever des couleurs, suivi du chant de La Marseillaise. Le
 (1) Injep, Évaluation de la phase de préfiguration du Service national universel, rapport précité. (2) Injep, Déploiement du Service national universel sur l’ensemble du territoire français en 2021. Enseignements de l’évaluation des séjours de cohésion, rapport précité. (3) Ibid. (4) Ibid.
 
 <!-- p. 155 -->
-<!-- entete-page: –– 155 –– -->
 
 Selon les dates du séjour de cohésion et les commémorations locales ou nationales coïncidant avec la présence sur place des volontaires, ces derniers doivent également participer aux cérémonies ayant lieu à proximité du centre.
 
@@ -2875,7 +2723,6 @@ La séquence « jeu décision défense » a pour objectifs d’aider les jeunes 
 (1) Injep, Déploiement du Service national universel sur l’ensemble du territoire français en 2021. Enseignements de l’évaluation des séjours de cohésion, rapport précité. (2) Injep, Enquête d’évaluation des séjours de cohésion du SNU de février à juillet 2023, rapport précité. (3) Injep, Déploiement du Service national universel sur l’ensemble du territoire français en 2021. Enseignements de l’évaluation des séjours de cohésion, rapport précité. (4) Service national universel, Les activités du séjour de cohésion. Guide des contenus. Tronc commun d’activités, op. cit.
 
 <!-- p. 156 -->
-<!-- entete-page: –– 156 –– -->
 
 animant cette séquence, de faire passer certains messages relatifs à la situation internationale et aux orientations de la politique de défense de la France : l’instabilité globale et les menaces auxquelles notre pays est confronté ; les « cinq fonctions stratégiques » développées par les armées : « connaître et anticiper, prévenir, dissuader, protéger, intervenir » (1).
 
@@ -2894,7 +2741,6 @@ Le taux de satisfaction que recueille la JDM est dans l’ensemble très élevé
 précité.
 
 <!-- p. 157 -->
-<!-- entete-page: –– 157 –– -->
 
 Comme lors de la JDC, la JDM est l’occasion d’effectuer un test de détection des difficultés de lecture, opéré pour le compte de la direction de l’évaluation, des performances et de la prospective (Depp), le service statistique du ministère chargé de l’éducation nationale. Cette partie de la JDM – comme de la JDC, du reste – est vivement critiquée par les autorités militaires. Celles-ci considèrent en effet que, contrairement à l’époque du service national où la prise en charge de l’illettrisme par l’armée avait du sens puisque le temps passé par les appelés du contingent sous les drapeaux permettait de mener auprès d’eux de véritables actions de remédiation, le test de détection actuel n’a d’autre effet que de faire perdre du temps aux animateurs de la journée, alors que des tests de positionnement nationaux sont organisés en début d’année pour les lycéens de seconde. Si les rapporteurs partagent cette position, ils tiennent en revanche à souligner, à la suite de la Depp, l’intérêt du test organisé dans le cadre de la JDC, car celui-ci arrive à la toute fin du parcours scolaire des élèves, voire quelque temps après leur sortie du système scolaire. En cela, il permet de disposer d’une idée précise des réussites – et des échecs – de l’ensemble de la scolarité.
 
@@ -2907,7 +2753,6 @@ L’atelier « simulation d’un accident de la circulation » a pour objectifs 
 (1) Service national universel, Les activités du séjour de cohésion. Guide des contenus. Tronc commun d’activités, op. cit. (2) Ibid.
 
 <!-- p. 158 -->
-<!-- entete-page: –– 158 –– -->
 
 L’atelier « sur ma route », conçu par la délégation à la sécurité routière, est animé par des cadres du SNU. Plus qu’une véritable initiation à la sécurité routière, cette séquence vise à faire prendre conscience aux jeunes de l’existence du risque routier, des facteurs qui l’accroissent et des moyens de le limiter : « comprendre ses besoins, ses émotions, ses prises de décision, l’écart entre les besoins des jeunes et la préservation de leur sécurité et de celle des autres ». Elle est également l’occasion de présenter aux volontaires les contreparties à leur engagement dans le SNU, à savoir un accès gratuit à une plateforme d’apprentissage du code de la route en e-learning et une première présentation gratuite à l’épreuve théorique générale (« code ») du permis de conduire.
 
@@ -2924,7 +2769,6 @@ Dès lors que l’un des objectifs affichés du SNU est de conforter le sentimen
 (1) Ibid. (2) Injep, Déploiement du Service national universel sur l’ensemble du territoire français en 2021. Enseignements de l’évaluation des séjours de cohésion, rapport précité.
 
 <!-- p. 159 -->
-<!-- entete-page: –– 159 –– -->
 
 particulier dans le cadre de l’EMC. Toutefois, selon la DGSNU, il doit être un moyen « d’appréhender les valeurs de la République de manière originale » (1).
 
@@ -2941,7 +2785,6 @@ L’enseignement comprend six axes principaux brassant des sujets très hétéro
 (1) Service national universel, Les activités du séjour de cohésion. Guide des contenus. Tronc commun d’activités, op. cit. (2) Ibid. (3) Le rapporteur Idir Boumertit conteste la notion de « séparatisme » telle qu’elle est utilisée ici, et qui s’est imposée dans le débat public avec la loi n° 2021-1109 du 24 août 2021 confortant le respect des principes de la République (parfois dite « loi séparatisme »). Selon lui, ce concept, instrumentalisé par les gouvernements successifs, sert essentiellement à légitimer des politiques stigmatisantes, notamment à l’égard des citoyens de confession musulmane. Le rapporteur Maxime Michelet considère quant à lui que la cohésion nationale est aujourd’hui menacée par des dynamiques communautaristes qui appellent des politiques d’unité autour des valeurs nationales, telles que portées initialement, mais infructueusement et maladroitement, par le SNU. (4) Ibid.
 
 <!-- p. 160 -->
-<!-- entete-page: –– 160 –– -->
 
 - l’égalité et la lutte contre les discriminations, permettant d’aborder les divers sujets touchant aux discriminations, qu’elles soient fondées sur le sexe, l’orientation sexuelle, la religion ou l’origine ;
 
@@ -2956,7 +2799,6 @@ Lors de leur visite à Bouvines, les rapporteurs ont pu constater que certains a
 (1) Ibid. (2) La DGSNU cite comme exemples Simone Veil, Robert Badinter et Gisèle Halimi. (3) Injep, études de 2022 et 2024 précédemment citées.
 
 <!-- p. 161 -->
-<!-- entete-page: –– 161 –– -->
 
 Après avoir notamment assisté à un atelier consacré aux valeurs de la République, à la laïcité et au droit au blasphème, le rapporteur Maxime Michelet considère que des ateliers relatifs à des thématiques aussi importantes devraient être finement préparés et confiés à des professionnels formés car ils ne souffrent pas l’approximation. À cet égard, l’animation d’ateliers sous forme de cours plus ou moins interactifs par des jeunes intervenants tout juste formés sur ces questions interroge forcément quant à la plus-value de ces séquences. Un animateur de colonies de vacances ne s’improvise pas enseignant à l’issue d’une sensibilisation sur ces sujets importants. À tout le moins, le rapporteur Maxime Michelet estime que certaines des séquences les plus fondamentales pour la compréhension de la cohésion nationale auraient dû être placées systématiquement sous la responsabilité de personnes expérimentées, par exemple des enseignants diplômés en histoire ; un encadrant ayant suivi quelques heures de formation n’est pas forcément suffisamment aguerri pour tenir des propos clairs. Le caractère amateur de ces modules, pourtant au cœur de l’ambition politique du SNU, montre bien l’impréparation qui caractérise la création des séjours du SNU et l’impossibilité, pour ceux-ci, de remplacer cet enseignement qui devrait incomber à l’école.
 
@@ -2969,7 +2811,6 @@ L’apprentissage des gestes de premiers secours a figuré au programme de la pl
 (1) CGA-IGESR, rapport précité. (2) Arrêté du 15 juin 2024 relatif à la filière citoyenne de sécurité civile dans le domaine de la formation aux premiers secours. (3) Service national universel, Les activités du séjour de cohésion. Guide des contenus. Tronc commun d’activités, op. cit.
 
 <!-- p. 162 -->
-<!-- entete-page: –– 162 –– -->
 
 Cette formation inclut une « initiation à la réduction des risques » (IRR), d’une durée d’une heure environ, ayant pour objectif « de faire prendre conscience au particulier de sa vulnérabilité face à une catastrophe individuelle ou collective et le faire réfléchir à la mise en place d’un plan familial d’autoprotection » (1).
 
@@ -2990,7 +2831,6 @@ Plusieurs objectifs sont assignés à cette catégorie d’activités :
 (1) Ibid. (2) Instructions interministérielles nos 2006-085 du 24 mai 2006 et 2016-103 du 24 août 2016. (3) Service national universel, Les activités du séjour de cohésion. Guide des contenus. Tronc commun d’activités, op. cit.
 
 <!-- p. 163 -->
-<!-- entete-page: –– 163 –– -->
 
 En dépit du volume important des activités physiques et sportives, de nombreux jeunes volontaires – 42 % – considèrent qu’elles auraient pu constituer une part encore plus importante du séjour (1). Par ailleurs, et sans surprise, les séquences qui y sont consacrées sont plébiscitées de façon constante depuis 2019. À l’issue des séjours de 2023, par exemple, 94 % des volontaires avaient approuvé ces activités, dont 72 % qui les avaient trouvées très intéressantes (2).
 
@@ -3009,7 +2849,6 @@ En 2023, 87 % des participants avaient trouvé ce module intéressant, dont 63 %
 (1) Injep, Service national universel (SNU). Classes et lycées engagés : diversité renforcée, souhaits d’engagement moins marqués, rapport précité. (2) Injep, Enquête d’évaluation des séjours de cohésion du SNU de février à juillet 2023, rapport précité. (3) Service national universel, Les activités du séjour de cohésion. Guide des contenus. Tronc commun d’activités, op. cit. (4) Ibid.
 
 <!-- p. 164 -->
-<!-- entete-page: –– 164 –– -->
 
 ii.  Le développement durable
 
@@ -3028,7 +2867,6 @@ PasseportCompetences-notice.pdf. Le « passeport éco-citoyen », ou « passepor
 op. cit.
 
 <!-- p. 165 -->
-<!-- entete-page: –– 165 –– -->
 
 développement durable intéressants, dont 19 % seulement les avaient jugés très intéressants (1). La même proportion se retrouvait en 2024, que ce soit durant les séjours HTS ou les séjours CLE. Une telle constance révèle un problème de fond. Néanmoins, compte tenu de l’importance du sujet dans le monde contemporain, il ne semble pas envisageable que le SNU fasse l’impasse dessus. Un travail de fond devrait donc être réalisé pour changer radicalement l’approche.
 
@@ -3047,7 +2885,6 @@ Enfin, le séjour de cohésion a pour objectif de contribuer à l’éducation f
 (1) Injep, Enquête d’évaluation des séjours de cohésion du SNU de février à juillet 2023, rapport précité. (2) Ibid.
 
 <!-- p. 166 -->
-<!-- entete-page: –– 166 –– -->
 
 iv.  Le rallye de synthèse
 
@@ -3066,7 +2903,6 @@ L’apport des « colorations », introduites par la DGSNU peu de temps après s
 (1) Service national universel, Les activités du séjour de cohésion. Guide des contenus. Tronc commun d’activités, op. cit. (2) Ibid. (3) Ibid.
 
 <!-- p. 167 -->
-<!-- entete-page: –– 167 –– -->
 
 chargé, puisqu’il occupe trois journées sur les douze (onze, en réalité, compte tenu du fait que la première demi-journée est consacrée à l’installation et la dernière aux préparatifs du départ).
 
@@ -3087,7 +2923,6 @@ Deux autres sont mis en avant : d’une part, explorer les mémoires plurielles 
 des luttes ouvrières.
 
 <!-- p. 168 -->
-<!-- entete-page: –– 168 –– -->
 
 et cerner plus précisément la situation stratégique, l’idée étant de stimuler la volonté d’engagement des jeunes à plus ou moins longue échéance.
 
@@ -3112,7 +2947,6 @@ La première journée est consacrée à la « découverte » : celle du lieu d�
 (1) Entre 1984 et 1993, Pierre Nora coordonna une entreprise éditoriale de grande ampleur intitulée Les Lieux de mémoire, série d’ouvrages ordonnés autour d’un concept défini comme suit : « un lieu de mémoire dans tous les sens du mot va de l’objet le plus matériel et concret, éventuellement géographiquement situé, à l’objet le plus abstrait et intellectuellement construit ». Parmi les lieux de mémoire analysés figurent ainsi des monuments ramenés à leur essence, c’est-à-dire à leur charge symbolique, comme la mairie ou le monument aux morts, des hauts lieux de l’histoire nationale comme Notre-Dame de Paris ou la tour Eiffel, des moments de commémoration comme le 14-Juillet ou les funérailles de Victor Hugo, des institutions symboliques comme la visite au grand écrivain ou encore des « particularités » telles que la galanterie, la vigne et le vin ou le Tour de France. (2) Service national universel, Les activités du séjour de cohésion. Guide des contenus. Coloration « défense et mémoire », octobre 2024.
 
 <!-- p. 169 -->
-<!-- entete-page: –– 169 –– -->
 
 La deuxième journée est destinée à la « préparation » des actions engagées, ce qui passe par une sensibilisation à la médiation historique et mémorielle et à ses techniques. Les jeunes volontaires pourront ensuite, par exemple, construire une visite guidée ou élaborer des ateliers pour les visiteurs en fonction des ressources documentaires et humaines disponibles.
 
@@ -3137,7 +2971,6 @@ La coloration « défense et mémoire » peut également être l’occasion pour
 [^28]: 28 novembre 2019 définissant ses modalités d’évaluation.
 
 <!-- p. 170 -->
-<!-- entete-page: –– 170 –– -->
 
 L’un des objectifs de ce parcours de découverte peut être, in fine, de « mener une action solidaire en faveur des femmes et hommes en uniforme et/ou de leur famille » (1).
 
@@ -3156,7 +2989,6 @@ Durant la première journée, les jeunes sont sensibilisés à l’engagement m�
 mémoire », octobre 2024.
 
 <!-- p. 171 -->
-<!-- entete-page: –– 171 –– -->
 
 Dans le cadre de la deuxième journée, les volontaires, encadrés par les responsables de projet, réalisent les visites et participent aux ateliers nécessaires à la mise en œuvre de leur projet. Pour ce faire, ils peuvent rencontrer, par exemple, des témoins de l’histoire, des agents de l’ONACVG, des associations d’anciens combattants et liées à la mémoire, des élus locaux, des jeunes porte-drapeaux, ou encore des associations de reconstitution historique. Ils élaborent ensuite la production finale visant à faire connaître et valoriser l’histoire et la mémoire du territoire. Cette production peut prendre la forme d’une exposition thématique, d’un parcours de visite guidée entre plusieurs sites grâce à un système de panneaux ou la réalisation d’un audioguide numérique, d’une création artistique et culturelle (lectures, chants, spectacle), d’une soirée ciné-débat animée par les jeunes volontaires, ou encore d’un événement organisé par ces derniers, comme un repas à thème (« la ration du poilu »).
 
@@ -3171,7 +3003,6 @@ Les trois journées de cette coloration sont censées reposer « essentiellement
 (1) Service national universel, Les activités du séjour de cohésion. Guide des contenus. Coloration « résilience et prévention des risques », octobre 2024. (2) Ibid.
 
 <!-- p. 172 -->
-<!-- entete-page: –– 172 –– -->
 
 Les activités organisées sont également l’occasion pour les jeunes d’approfondir leur connaissance du monde de la sécurité civile, dès lors qu’elles consistent, entre autres, en des visites et des rencontres avec les acteurs locaux de la sécurité civile, partenaires du SNU. Ce faisant, l’engagement solidaire au service de l’intérêt général se trouve également valorisé.
 
@@ -3198,7 +3029,6 @@ Ils peuvent également être sensibilisés :
 - aux liens entre les risques et les solidarités, dans l’objectif de savoir réagir individuellement et collectivement en cas de crise, au service des autres et de l’intérêt général, ou de participer à la prévention des risques en direction des publics fragilisés.
 
 <!-- p. 173 -->
-<!-- entete-page: –– 173 –– -->
 
 # c. La coloration « environnement »
 
@@ -3219,7 +3049,6 @@ De même que pour les autres colorations, l’objectif est de conduire les jeune
 « environnement », octobre 2024. (2) Ibid.
 
 <!-- p. 174 -->
-<!-- entete-page: –– 174 –– -->
 
 - organiser et/ou participer à une action solidaire (course solidaire en faveur de populations souffrant des conséquences d’une catastrophe environnementale ou du dérèglement climatique, pour des associations et ONG construisant des puits, ou luttant contre la désertification, etc.) ;
 
@@ -3238,7 +3067,6 @@ La mise en œuvre des trois journées de la coloration est susceptible de s’ap
 - présenter les activités physiques et sportives à la croisée des enjeux de transition écologique, dans l’objectif de la découverte des activités physiques et sportives (APS) de pleine nature en sensibilisant les volontaires aux milieux naturels et à la nécessité de les préserver. Il s’agit de « faire des jeunes volontaires des pratiquants sportifs compétents, responsables et respectueux des lieux de pratique ». Cette démarche permet de leur montrer que la pratique d’APS participe elle aussi des enjeux de développement durable. En outre, cela peut être l’occasion de mener avec eux une réflexion sur le caractère écoresponsable de leurs activités sportives personnelles (y compris en abordant la question de l’origine et des modalités de fabrication de leurs vêtements, des accessoires sportifs, de leur transport, etc.). Enfin, il est conseillé de faire le lien entre le sport, la santé, la mobilité et une alimentation écoresponsable.
 
 <!-- p. 175 -->
-<!-- entete-page: –– 175 –– -->
 
 # d. La coloration « sports et héritage des Jeux »
 
@@ -3255,7 +3083,6 @@ Pour mettre en œuvre ces objectifs, la séquence de trois jours peut s’appuye
 - s’engager pour la mixité, l’inclusion et la lutte contre les discriminations dans et à travers le sport, thématique qui vise à faire découvrir aux volontaires la manière de permettre l’accès de tous à la pratique sportive, de favoriser la place des femmes dans le sport, d’encourager l’accès aux fonctions de direction et d’encadrement des femmes et des jeunes, de combattre les violences sexistes et sexuelles, mais aussi de découvrir le parasport. L’un des enjeux est de (1) Service national universel, Les activités du séjour de cohésion. Guide des contenus. Coloration « sports et héritage des Jeux », octobre 2024.
 
 <!-- p. 176 -->
-<!-- entete-page: –– 176 –– -->
 
 « déconstruire les stéréotypes liés au sport et susciter une attitude positive vis-à-vis de la pratique sportive » (1) ;
 
@@ -3274,7 +3101,6 @@ En ce qui concerne la satisfaction des jeunes, la coloration consacrant une plac
 (1) Ibid. (2) Injep, Enquête sur les séjours de cohésion du SNU de février à juillet 2024, rapport précité.
 
 <!-- p. 177 -->
-<!-- entete-page: –– 177 –– -->
 
 de l’attrait ressenti par ces jeunes pour les APS, les rapporteurs ne sauraient manquer de s’interroger sur la compréhension réelle que les participants ont de la finalité supposée du SNU, à savoir la promotion de l’engagement et le développement du sentiment d’appartenance à nation, au regard de ce résultat… Dans le même temps, la coloration « environnement », pour sa part, n’a totalement convaincu qu’un peu moins d’un tiers des élèves (31 %, pour un taux global de satisfaction – cumulant les jeunes très satisfaits et ceux qui étaient assez satisfaits – de 73 %).
 
@@ -3307,7 +3133,6 @@ Le programme d’une journée type tel qu’il est préconisé par la DGSNU elle
 (1) https://www.snu.gouv.fr/
 
 <!-- p. 178 -->
-<!-- entete-page: –– 178 –– -->
 
 Selon l’étude récente menée par l’Injep sur les élèves des classes et lycées engagés, « 42 % de l’ensemble des jeunes considèrent que les temps de pause sont insuffisants, et 44 % que le temps prévu pour le sommeil l’est également ». Il s’agit là d’un reproche récurrent adressé aux séjours de cohésion depuis la phase de préfiguration en 2019 : les emplois du temps sont trop chargés. À cet égard, l’intervention de la DGSNU n’a pas mis un terme à l’inflation du nombre de thématiques, bien au contraire. Le Syndicat de l’encadrement de la jeunesse et des sports (SEJS-Unsa) déplore, à juste titre, les « velléités à vouloir traiter tous les sujets qui font débat au cœur de la société en seulement 10 jours » (1).
 
@@ -3316,21 +3141,18 @@ Figurent ci-après deux exemples de programme pour des séjours de cohésion : d
 (1) Réponses au questionnaire des rapporteurs.
 
 <!-- p. 179 -->
-<!-- entete-page: –– 179 –– -->
 
 EXEMPLE-TYPE DU DÉROULEMENT D’UN SÉJOUR CLE ÉLABORÉ PAR LA DGSNU
 
 Source : DGSNU.
 
 <!-- p. 180 -->
-<!-- entete-page: –– 180 –– -->
 
 EXEMPLE DE PLANNING D’UN SÉJOUR CLE ORGANISÉ PAR L’UCPA
 
 Source : UCPA.
 
 <!-- p. 181 -->
-<!-- entete-page: –– 181 –– -->
 
 # b. Le sentiment d’une redondance des activités proposées durant les séjours par rapport aux programmes scolaires, mais aussi aux actions menées dans le cadre de l’éducation populaire et des autres dispositifs d’engagement
 
@@ -3345,7 +3167,6 @@ Le chevauchement entre le SNU et l’enseignement scolaire est d’ailleurs au c
 (1) Cet enseignement est également inscrit à l’article L. 312-12 du CE. (2) Article L. 121-8. (3) Service national universel, Les activités du séjour de cohésion. Guide des contenus. Coloration « résilience et prévention des risques », op. cit.
 
 <!-- p. 182 -->
-<!-- entete-page: –– 182 –– -->
 
 De la même manière, dans la présentation de la coloration « environnement », la recommandation suivante est formulée : « Une complémentarité et une continuité sont à rechercher avec l’éducation au développement durable (EDD), dispensée tout au long de l’année et de la scolarité, de la maternelle au lycée. » (1)
 
@@ -3366,7 +3187,6 @@ Ainsi, 48 % des jeunes qui n’ont pas été intéressés par les activités en 
 « environnement », op. cit.
 
 <!-- p. 183 -->
-<!-- entete-page: –– 183 –– -->
 
 des volontaires n’ayant pas aimé le module « prévention et secours civique niveau 1 ». Le manque d’intérêt pour les activités ayant pour objet le développement durable est cité comme cause de l’insatisfaction d’un jeune sur deux parmi ceux qui ne les ont pas appréciées. Même s’il convient de mettre ces proportions en regard des taux de satisfaction globales, lesquels sont élevés, on ne saurait les négliger ni mettre de côté les motifs d’insatisfaction avancés. En l’espèce, pour certaines composantes importantes du SNU, la proximité avec le contenu des enseignements scolaires apparaît comme un frein à l’adhésion.
 
@@ -3387,7 +3207,6 @@ Outre leur participation obligatoire aux rituels républicains du lever des coul
 Pendant le séjour de cohésion, les volontaires et leurs encadrants portent une tenue commune qui symbolise les valeurs de cohésion et d’égalité. Le port de la tenue est obligatoire lors des cérémonies, des temps officiels et de l’ensemble des activités signalées par l’équipe d’encadrement. Cette tenue commune, prêtée aux volontaires, doit désormais être restituée à l’issue des séjours (1).
 
 <!-- p. 184 -->
-<!-- entete-page: –– 184 –– -->
 
 L’équipe encadrante du centre de séjour de Bouvines a rappelé qu’il s’agit non d’un uniforme, lequel pourrait être perçu comme un élément militarisant, mais d’une tenue, comme il en existe déjà dans certains établissements scolaires de métropole et d’outre-mer.
 
@@ -3404,7 +3223,6 @@ Outre leur participation obligatoire aux cérémonies d’ouverture et de clôtu
 [^7]: 7 février 2022. (4) Injep, Enquête sur les séjours de cohésion du SNU de février à juillet 2024, rapport précité.
 
 <!-- p. 185 -->
-<!-- entete-page: –– 185 –– -->
 
 # c. La participation aux tâches quotidiennes
 
@@ -3429,7 +3247,6 @@ Le règlement intérieur commun est porté à la connaissance de chaque volontai
 (1) https://cellar-c2.services.clever-cloud.com/cni-bucket-prod/file/SNU-reglement-interieur-2024.pdf
 
 <!-- p. 186 -->
-<!-- entete-page: –– 186 –– -->
 
 Une vigilance particulière sur certaines interdictions
 
@@ -3448,7 +3265,6 @@ La fonction d’encadrant est principalement orientée vers des missions de surv
 La gestion de la discipline consiste principalement en des rappels à l’ordre pour des bavardages pendant les temps d’activité, des retards aux heures de rendez-vous ou un manquement au port de l’uniforme (casquette non retirée en intérieur, refus de porter un des vêtements…). (1) Injep, Service national universel : la parole aux encadrants, rapport précité.
 
 <!-- p. 187 -->
-<!-- entete-page: –– 187 –– -->
 
 Sans pouvoir en faire une règle générale, les rapporteurs, lors de leur visite au centre d’accueil de Bouvines, ont constaté l’absence de tensions entre les jeunes et les équipes encadrantes ; « 99 % des encadrants estiment d’ailleurs que leur relation avec les jeunes est bonne, voire très bonne pendant le séjour » (1).
 
@@ -3473,7 +3289,6 @@ Comme dans les établissements scolaires, il existe un conseil de discipline, sa
 (1) Ibid.
 
 <!-- p. 188 -->
-<!-- entete-page: –– 188 –– -->
 
 Les sanctions disciplinaires concernent les atteintes aux personnes et aux biens ainsi que des manquements graves ou répétés aux obligations du volontaire. En complément des éventuelles actions disciplinaires, une réflexion autour des faits qui donnent lieu à sanction et du sens des sanctions peut faire l’objet d’une discussion avec les jeunes.
 
@@ -3492,7 +3307,6 @@ L’exclusion, sanction la plus sévère, est prononcée par le chef de centre, 
 En cas d’exclusion, le chef de centre doit organiser, en lien avec la famille du jeune concerné, les modalités de son retour vers son domicile ou vers l’établissement scolaire. L’exclusion donne lieu à une notification écrite du chef de centre.
 
 <!-- p. 189 -->
-<!-- entete-page: –– 189 –– -->
 
 TABLEAU INDICATIF DES SANCTIONS (NON EXHAUSTIF)
 
@@ -3511,7 +3325,6 @@ La décision du chef de centre est notifiée formellement aux représentants lé
 (1) Le conseil de discipline est composé du chef de centre, d’un adjoint du chef de centre, d’un cadre de la compagnie du jeune concerné, du tuteur de maisonnée du jeune concerné et d’un représentant de la compagnie, désigné par un conseil de compagnie, à l’exclusion des volontaires de la maisonnée du jeune mis en cause. Le référent vie collective peut être entendu à titre consultatif et ne prend pas part aux délibérations du conseil.
 
 <!-- p. 190 -->
-<!-- entete-page: –– 190 –– -->
 
 Dans l’attente de la réunion du conseil de discipline, le volontaire peut faire l’objet à titre provisoire d’une mise à pied qui l’exclut de la participation aux activités.
 
@@ -3532,7 +3345,6 @@ Les résultats de l’enquête de l’Injep sur les encadrants des séjours de c
 (1) Injep, Service national universel : la parole aux encadrants, , rapport précité. (2) Ibid. (3) Ibid. (4) Ibid.
 
 <!-- p. 191 -->
-<!-- entete-page: –– 191 –– -->
 
 i.  Le repérage et la gestion des difficultés individuelles chez les jeunes : une « alerte » de l’ensemble des encadrants
 
@@ -3545,7 +3357,6 @@ Ainsi, selon l’enquête de l’Injep, plus de 90 % des encadrants ont repéré
 (1) Cour des comptes, rapport précité. (2) Un autre témoignage d’un encadrant est édifiant : « J’ai été très surpris par mon premier séjour SNU de ce point de vue-là. Une majorité de jeunes sont quand même très perturbés. On a eu des problèmes de racisme, de violence intrafamiliale qui ont émergé, des problèmes scolaires aussi beaucoup. […] Un volontaire en arrivant sur le centre ne parlait tout simplement pas. On a mis plus de 48 heures à lui faire décrocher un mot avant de comprendre ce que ça cachait. » (Cadre spécialisé, H.), Injep, Service national universel : la parole aux encadrants, rapport précité. (3) Ibid.
 
 <!-- p. 192 -->
-<!-- entete-page: –– 192 –– -->
 
 TYPES DE PROBLÉMATIQUES SOCIALES RENCONTRÉES PAR LES ENCADRANTS DANS LE
 
@@ -3564,7 +3375,6 @@ Les retours d’expérience, notamment dans les enquêtes de l’Injep, ont mont
 (1) Conseil d’orientation des politiques de jeunesse (COJ), Avis relatif à la phase de déploiement 2021 du service national universel, adopté le 5 décembre 2022 : snu---avis-sur-la-phase-de-d-ploiement-2021-pdf-1807.pdf (2) Injep, Service national universel : la parole aux encadrants, rapport précité : « À l’infirmerie, on le constate, on n’a aucun lien ni avec les parents ni avec le lycée, donc ils osent davantage parler. »
 
 <!-- p. 193 -->
-<!-- entete-page: –– 193 –– -->
 
 ont également des problèmes. Ils se sentent autorisés à en parler parce que, dans le centre, personne ne les connaît. En second lieu, la figure du tuteur joue un rôle majeur ; sa présence constante, du réveil au coucher, et son implication pendant les temps de vie hors activités (repas, temps de pause, trajets, conseils de maisonnée) créent un sentiment de proximité et de confiance assez fort qui pousse les jeunes à évoquer des situations personnelles délicates. Enfin, certaines activités sont propices à la libération de la parole : c’est notamment le cas d’interventions qui abordent le harcèlement scolaire, les violences sexistes et sexuelles ou encore la santé, notamment s’agissant des addictions. C’est également le cas des créneaux consacrés à la démocratie interne.
 
@@ -3581,7 +3391,6 @@ Des outils adaptés doivent être développés et mis à la disposition des enca
 (1) https://www.vie-publique.fr/discours/290474-sarah-el-hairy-20072023-service-national-universel-snu (2) Réponse à la question écrite n° 1328 de Jérôme Darras, précitée.
 
 <!-- p. 194 -->
-<!-- entete-page: –– 194 –– -->
 
 ou adjoints bénéficient d’un séminaire national de formation, pour garantir le respect du programme pédagogique et la qualité d’un encadrement solide sur le plan éthique, sur les contenus et sur la mise en œuvre logistique. Ce dispositif est complété par des webinaires nationaux, des séquences régionales sous l’autorité des recteurs de région académique et enfin, d’une formation systématique pour l’ensemble des cadres avant le début du séjour » (1).
 
@@ -3594,7 +3403,6 @@ Selon l’enquête de l’Injep, des circuits, impliquant diverses structures in
 (1) Ibid. (2) Injep, Service national universel : la parole aux encadrants, rapport précité. (3) Ibid. (4) Ibid. (5) Ibid. « Mon sujet c’est le sentiment d’abandon qui peut se créer une fois que le jeune s’est livré. Nous, on est présents que dix jours, après chacun rentre chez soi. Comment on anticipe et on gère le retour ? » (témoignage extrait de l’enquête de l’Injep). (6) Ibid.
 
 <!-- p. 195 -->
-<!-- entete-page: –– 195 –– -->
 
 particulièrement les tuteurs de vie collective, « les chefs de centre sont plus nombreux à jouer ce rôle de détection et de prise en charge» (1). En 2023, 82 % des chefs de centre ont estimé avoir repéré pendant le séjour des difficultés sociales chez les volontaires. Leur rôle essentiel « s’explique par leur position hiérarchique au sein du centre et le lien direct qu’ils entretiennent avec l’équipe projet départementale à qui ils réfèrent des situations jugées inquiétantes ». En effet, celles-ci « sont signalées à l’équipe projet départementale et l’appui extérieur d’un professionnel ou d’une structure peut être mobilisé » (des psychologues ou, plus rarement, les services de protection judiciaire de la jeunesse) (2). Le responsable de l’Association régionale des œuvres éducatives et de vacances de l'éducation nationale (Aroeven) auditionné par les rapporteurs considère à cet égard que les services de l’État sont très attentifs dès que des situations de détresse sont signalées, et pour celui de VVF, le SNU a même permis de rapprocher les services de l’État et de créer de la réactivité lorsqu’une situation difficile est identifiée. Cependant, pour la Cour des comptes, « une contrainte importante pèse sur les services départementaux du fait de l’absence d’outils adaptés pour adresser un signalement auprès des autorités du département d’origine du jeune » (3).
 
@@ -3609,7 +3417,6 @@ Un autre point non anticipé par les autorités et qui peut perturber la mise en
 (1) Ibid. (2) Ibid. (3) Cour des comptes, rapport précité. (4) On verra infra que ces jeunes non volontaires restent cependant largement minoritaires.
 
 <!-- p. 196 -->
-<!-- entete-page: –– 196 –– -->
 
 parties prenantes de dynamiques de groupe déjà formées au sein de la classe à laquelle ils appartiennent. Les amitiés, les tensions, les codes partagés peuvent représenter un vrai défi pour des encadrants qui ne sont pas habitués à gérer des groupes déjà constitués ; selon un responsable des Aroeven, ces dynamiques de groupe « compliquent la gestion pour des gens dont ce n’est pas le métier ». Les séjours CLE importent dans le centre des problèmes préexistants au sein de l’école (1), que des animateurs ne sont pas nécessairement qualifiés pour gérer.
 
@@ -3628,7 +3435,6 @@ Dès la phase pilote, en juin 2019, une vingtaine de jeunes volontaires ont ét�
 (1) Ce n’est pas systématiquement le cas, bien entendu, notamment parce qu’il est fréquent que le chef d’établissement constitue un groupe « SNU » à partir des jeunes de plusieurs classes, qui ne se connaissent pas nécessairement. (2) https://actu.fr/normandie/evreux_27229/evreux-apres-malaises-serie-linauguration-vives-reactions-deux- polemiques_25094455.html (3) https://rmc.bfmtv.com/actualites/societe/education/indre-et-loire-13-adolescents-du-snu-font-un-malaise- apres-une-heure-debout-en-plein-soleil_AN-202306190520.html le 11 juillet 2023, dans les Deux-Sèvres (1). Depuis la création de la DGSNU, des consignes claires ont été passées pour éviter la station debout prolongée, en particulier par fortes chaleurs.
 
 <!-- p. 197 -->
-<!-- entete-page: –– 197 –– -->
 
 En juillet 2022, une punition collective aurait été infligée à une centaine de volontaires : en pleine nuit, au lycée Jean-Rostand, à Strasbourg, les jeunes ont été soumis à une séance de pompes (2). L’un des responsables a été suspendu immédiatement et un autre a démissionné.
 
@@ -3645,7 +3451,6 @@ Par ailleurs, sur le plan sanitaire, comme l’a révélé le rapport conjoint d
 (1) https://www.lanouvellerepublique.fr/deux-sevres/deux-sevres-quatorze-jeunes-volontaires-du-snu-pris-de- vomissements-une-intoxication-alimentaire-suspectee (2) https://www.rue89strasbourg.com/service-national-universel-punition-collective-lycee-jean-rostand-240296 (3) https://www.politis.fr/articles/2023/04/harcelement-sexuel-agression-racisme-la-face-cachee-du-snu/ (4) https://www.lunion.fr/id480087/article/2023-04-30/une-enquete-ouverte-pour-agression-sexuelle-dans-le- cadre-du-service-national (5) Proposition de résolution tendant à la création d’une commission d’enquête sur les dérives du service national universel, n° 1113 (XVIe législature), présentée par M. Bastien Lachaud et plusieurs de ses collègues, 25 avril 2023. (6) https://www.corsematin.com/articles/balagne-agressions-vols-et-menaces-de-mort-un-stage-du-snu-tourne- au-vinaigre-dans-un-camping-dalgajola-143622 d’intoxication alimentaire avec pour conséquence l’hospitalisation de plusieurs dizaines de jeunes volontaires SNU, pendant les séjours de cohésion » (1). La presse a notamment affirmé que 17 jeunes, pris de vomissements, d’évanouissements ou de crises de panique, en plein bivouac à 2 500 mètres d’altitude, dans les Hautes-Alpes, avaient été hospitalisés (2).
 
 <!-- p. 198 -->
-<!-- entete-page: –– 198 –– -->
 
 # b. La DGSNU a pris la mesure du problème et a mis en œuvre un protocole de traitement rigoureux
 
@@ -3660,7 +3465,6 @@ En outre, selon la DGSNU, « le nombre d’incidents graves déclarés ne cesse 
 (XVIe législature), restée sans réponse : https://www.assemblee-nationale.fr/dyn/16/questions/QANR5L16QE18572, et la question écrite n° 1328 du sénateur Jérôme Darras, précitée. (4) Les tuteurs concernés ont été sanctionnés. (5) https://www.leparisien.fr/faits-divers/tuteurs-caids-drapeau-siffle-et-ca-part-en-emeute-il-raconte-le-chaos- dun-sejour-de-snu-27-05-2024-VPUW3TY5LNFQJAEQWU32AIVYLI.php. Voir aussi : https://www.ladepeche.fr/2024/05/27/le-snu-le-plus-ghetto-violence-joints-et-emeutes-quand-le-sejour-dun-adolescent-vire-a-lanarchie-dans-le-pas-de-calais-11976641.php ; https://rmc.bfmtv.com/actualites/societe/drogue-violences-manque-d-organisation-quand-un-stage-du-snu-vire-au-cauchemar_AV-202405280448.html. (6) Réponses écrites au questionnaire des rapporteurs. (7) Réponse à la question écrite n° 1328 de Jérôme Darras de Darras, précitée.
 
 <!-- p. 199 -->
-<!-- entete-page: –– 199 –– -->
 
 Les incidents et événements graves qui peuvent survenir durant les séjours de cohésion font l’objet d’une procédure de signalement en temps réel, comme pour tous les ACM, et même de façon plus large selon la DGSNU car elle concerne un nombre plus important de catégories d’événements. La remontée d’informations est effectuée par le chef de centre, le chef de projet départemental ou régional via une messagerie dédiée : signal-ACM (1). Les incidents sont traités immédiatement par la cellule de suivi des séjours de cohésion, mise en place le 12 février 2024 au sein de la délégation générale au service national universel. La responsable de la cellule effectue un compte rendu de ces incidents en lien avec les territoires concernés (cabinet des recteurs, Drajes, SDJES, chefs de centre, etc.) et assure le suivi des mesures prises. Durant son audition, la déléguée générale au SNU a évoqué devant les rapporteurs le cas d’un chef de centre « débarqué » dans les 24 heures, sans préciser le motif qui avait conduit à une telle mesure.
 
@@ -3671,7 +3475,6 @@ La formation et la fidélisation du personnel encadrant sont des leviers d’act
 Par ailleurs, en fonction des situations, la mobilisation de cellules d’urgence médico-psychologique (CUMP) et des assistants sociaux conseillers techniques des Dasen est mise en œuvre. La remontée de ces situations et le lien avec les autorités compétentes sont également systématiques. En cas de besoins spécifiques, notamment en matière d’accompagnement, les jeunes volontaires peuvent également être pris en charge par des associations, notamment Colosse aux pieds d’argile, qui intervient dans les centres SNU. (1) Les signalements sont envoyés à l’adresse mail suivante : signal-acm@jeunesse-sports.gouv.fr (2) Réponse à la question écrite n° 1328 de Jérôme Darras de Darras, précitée.
 
 <!-- p. 200 -->
-<!-- entete-page: –– 200 –– -->
 
 Enfin, il convient de rappeler que les encadrants du SNU sont soumis aux mêmes règles en matière de contrôle d’honorabilité que l’ensemble des animateurs intervenant dans les ACM ou les encadrants sportifs. Selon les termes de l’article L. 111-2-1 du code du service national, résultant de l’ordonnance de septembre 2021 (1), « nul ne peut assurer des fonctions de préparation et d’encadrement des séjours de cohésion du service national universel s’il a fait l’objet d’une condamnation définitive pour crime ou délit dans les cas et conditions prévus à l’article L. 133-6 du code de l’action sociale et des familles ». En amont du séjour, le bulletin n° 2 du casier judiciaire, le fichier judiciaire automatisé des auteurs d’infractions sexuelles ou violentes (FIJAISV) et le fichier ministériel des « cadres interdits » (CADINT) sont consultés pour vérifier les antécédents de chacun des encadrants (2).
 
@@ -3686,7 +3489,6 @@ Enfin, une difficulté structurelle, tenant à la construction du dispositif lui
 (1) Résultant de l’article 1er de l’ordonnance n° 2021-1159 du 8 septembre 2021 relative aux conditions de recrutement et d’emploi des personnes chargées d’encadrer les volontaires du service national universel. (2) Réponse à la question écrite n° 1328 de Jérôme Darras de Darras, précitée.
 
 <!-- p. 201 -->
-<!-- entete-page: –– 201 –– -->
 
 V.  APPRÉCIÉS DES VOLONTAIRES MAIS DÉCRIÉS PAR UNE LARGE PARTIE
 
@@ -3713,7 +3515,6 @@ Cependant, la satisfaction varie selon le caractère véritablement « volontair
 (1) https://injep.fr/service-national-universel-snu/ (2) Injep, Enquête sur les séjours de cohésion du SNU de février à juillet 2024, rapport précité.
 
 <!-- p. 202 -->
-<!-- entete-page: –– 202 –– -->
 
 Les jeunes participant à un séjour de cohésion dans le cadre du dispositif CLE expriment une satisfaction légèrement moindre – 89 % – que leurs pairs en HTS, mais qui reste très élevée, sachant que le taux de « non-volontaires » en CLE est plus élevé qu’en HTS (voir supra).
 
@@ -3732,7 +3533,6 @@ D’autre part, l’information sur l’existence du SNU et des séjours de coh�
 « non volontaires » sont les participants au SNU qui déclarent que leur participation leur a été imposée (voir supra). (4) Ibid. Le premier relais d’information sur le SNU demeure la famille (40 %) devant les amis (37 %) et l’établissement scolaire (35 %). (5) Ibid.
 
 <!-- p. 203 -->
-<!-- entete-page: –– 203 –– -->
 
 # b. Les motifs de satisfaction avancés par les jeunes : le sentiment d’avoir pris part à une initiative citoyenne et à une expérience enrichissante, au milieu de pairs… motivés
 
@@ -3753,7 +3553,6 @@ Aux yeux des rapporteurs, l’un des aspects fondamentaux de la satisfaction gé
 Enfin, il convient de rappeler que l’appréciation individuelle de chacun sur la « qualité » du séjour de cohésion est inévitablement dépendante à la fois des conditions matérielles proposées (hébergement, restauration, etc.) et de l’hétérogénéité des séjours, liée notamment à la personnalité des personnels encadrants. Comme cela a souvent été évoqué lors des auditions, « les retours d’expérience […] témoignent aussi de ce que la réalité du SNU se révèle très différente selon les territoires et les encadrants » (2), conséquence de la volonté initiale d’inscrire les séjours de cohésion dans une « triple culture » armées-éducation nationale-éducation populaire. Un ancien militaire dirigeant un centre de (1) Injep, Le Service national universel un an après : enquêtes auprès des participants de 2021, rapport précité. (2) Cour des comptes, rapport précité séjour n’a pas forcément la même approche ni les mêmes centres d’intérêt qu’un ancien animateur de colonies de vacances ou un enseignant retraité.
 
 <!-- p. 204 -->
-<!-- entete-page: –– 204 –– -->
 
 \2.  Les séjours de cohésion sont rejetés par une large partie de la communauté éducative
 
@@ -3772,7 +3571,6 @@ Bien que les chefs d’établissement soient les relais des services académique
 (1) Voir par exemple l’article de Sud Éducation-Solidaires du 5 décembre 2023 : « "Classes et lycées engagés", cheval de Troie du Service national universel (SNU) » : « Renforcer les liens Armée-Éducation : un objectif affiché du gouvernement. Voilà longtemps que l’École est instrumentalisée pour rabattre les recrues dont l’Armée a cruellement besoin. Il faut dire que le désintérêt, voire le rejet, de la jeunesse à l’encontre des professions militaires et, plus largement, des professions en uniforme, va croissant », https://www.sudeducation.org/classes-et-lycees-engages-cheval-de-troie-du-service-national-universel-snu/ (2) Voir le dossier du magazine syndical SNES-FSU, L’US MAG, n° 832, avril 2023 consacré au SNU : « Mettre la jeunesse au pas ».
 
 <!-- p. 205 -->
-<!-- entete-page: –– 205 –– -->
 
 Toutefois, en l’absence de données statistiques spécifiques, il est difficile de connaître la réalité de la perception des CLE par l’ensemble des chefs d’établissement sur le terrain. D’après la DGSNU, en effet, de nombreux proviseurs se montrent intéressés par les apports positifs du SNU pour les élèves et pour leurs classes (voir infra), puisque 67 % de ceux qui avaient mis en œuvre une CLE en 2024 ont renouvelé leur candidature l’année suivante.
 
@@ -3787,7 +3585,6 @@ En outre, ainsi que cela a été confirmé par le responsable de la Dgesco enten
 (1) Du fait de l’effet cumulé des examens du mois de juin, du stage de seconde, des jours fériés, voire de voyages scolaires, etc. (2) Réponse écrite au questionnaire des rapporteurs.
 
 <!-- p. 206 -->
-<!-- entete-page: –– 206 –– -->
 
 En deuxième lieu, les organisations représentant le personnel de l’éducation nationale critiquent le fait que les séjours CLE mobilisent des personnels au sein des établissements scolaires sur le temps scolaire, puisant « dans les ressources des établissements, sans remplacer les enseignants, et au final perturbant le fonctionnement des établissements ».
 
@@ -3806,7 +3603,6 @@ familles et les collectivités locales. (2) https://www.education.gouv.fr/bo/202
 de Mme  Soumya Bourouaha : https://www.assemblee-nationale.fr/dyn/16/comptes-rendus/cion-cedu/l16cion-cedu2223062_compte-rendu notamment à travers les programmes d’EMC (1), de valoriser la culture de l’engagement, pour tous les élèves et non une petite partie d’entre eux. Les organisations syndicales estiment que l’« outil » SNU – ni colonie de vacances ni service militaire – n’est nullement adapté à ses objectifs, à savoir le renforcement de la cohésion sociale et de l’engagement citoyen. Si l’éducation civique et le civisme sont deux apprentissages nécessaires et pertinents, ils doivent être adossés à l’éducation, ce qui ne peut matériellement se concrétiser durant un stage de douze jours.
 
 <!-- p. 207 -->
-<!-- entete-page: –– 207 –– -->
 
 Enfin, les organisations syndicales critiquent un « volontariat collectif » qui porte atteinte à la réalité de la volonté d’engagement individuel des élèves (2) (voir supra).
 
@@ -3817,7 +3613,6 @@ En définitive, au-delà de quelques professeurs du second degré motivés et co
 volontaires (voir supra). (3) Christophe Blanchet et Martine Étienne, Rapport d’information sur le rôle de l’éducation et de la culture dans la défense nationale, Assemblée nationale, n° 2693 (XVIe législature), novembre 2023. (4) La consultation citoyenne a pris la forme d’un questionnaire à renseigner en ligne qui ne permettait pas de vérifier que les répondants correspondaient effectivement à la catégorie dans laquelle ils s’étaient déclarés (enseignants, élèves, étudiants). En outre, un même répondant pouvait fournir des réponses multiples. Enfin, selon les rapporteurs de la mission d’information, rien ne garantissait « le caractère représentatif des répondants à la consultation. La communication relative à cette consultation a en effet été très largement faite sur les réseaux sociaux. En conséquence, une surreprésentation des répondants militants n’est pas à exclure », d’autant que toutes les personnes auditionnées avaient été invitées à diffuser la consultation citoyenne au sein de leurs réseaux, cela ayant pu contribuer à la surreprésentation de certains profils parmi les répondants. (5) Christophe Blanchet et Martine Étienne, rapport d’information précité.
 
 <!-- p. 208 -->
-<!-- entete-page: –– 208 –– -->
 
 iii.  Un rejet du SNU qui s’inscrit dans une réticence structurelle du corps enseignant à l’égard des questions de défense… en dépit de leur enseignement obligatoire
 
@@ -3830,7 +3625,6 @@ Or, l’enseignement de défense « fait partie intégrante du "parcours de cito
 l’agriculture et de la défense sur le développement des liens entre la jeunesse, la défense et la sécurité nationale ; cf. https://www.education.gouv.fr/bo/16/Hebdo26/MENE1600477X.htm. « Les établissements continuent de bénéficier de l’appui des trinômes académiques composés dans chaque académie de représentants du ministère de la défense, de l’éducation nationale et de l’Union - Institut des hautes études de la défense nationale (U-IHEDN). Ils ont pour mission de faire le lien entre les enseignements des programmes
 
 <!-- p. 209 -->
-<!-- entete-page: –– 209 –– -->
 
 Pour le rapporteur Maxime Michelet, la réticence structurelle des enseignants, y compris de ceux dont c’est la mission (enseignants d’EMC), à aborder les sujets de défense pose une réelle difficulté, alors que l’enseignement de défense est désormais obligatoire depuis plus d’un quart de siècle et que les menaces qui pèsent sur le continent européen se sont particulièrement renforcées depuis le début du XXIe siècle. Le rapporteur estime en effet qu’il revient à l’école de sensibiliser, au quotidien, les jeunes à ces questions et que le rejet de cette mission relève d’un biais idéologique préjudiciable au lien entre l’armée et les citoyens (voir infra) ; au-delà de son coût budgétaire, un dispositif du type « SNU », qui se superpose aux dispositifs déjà existants, ne peut être efficace sur une période inférieure à deux semaines.
 
@@ -3855,7 +3649,6 @@ l’éducation et de la culture dans la défense nationale (2023) En dépit de c
 et la promotion de la culture et de l’esprit de défense, sur la base de la connaissance des questions de défense et du lien défense-société par les élèves et les professeurs, ainsi que par l’organisation de rencontres entre les mondes scolaires et militaires ».
 
 <!-- p. 210 -->
-<!-- entete-page: –– 210 –– -->
 
 # b. Si les organisations de lycéens sont fermement opposées au SNU, la perception de ce dispositif par l’ensemble des lycéens est en revanche insuffisamment documentée
 
@@ -3876,7 +3669,6 @@ Entre les appréciations politiques radicalement opposées au SNU des organisati
 les taux d’abstention sont très élevés lors des élections des représentants des lycéens.
 
 <!-- p. 211 -->
-<!-- entete-page: –– 211 –– -->
 
 directement concernés par le SNU, deux enquêtes récentes peuvent néanmoins être mentionnées, en ce qu’elles livrent des résultats intéressants, quoique non convergents.
 
@@ -3893,7 +3685,6 @@ La FCPE estime le SNU inutile et s’oppose fermement aux CLE en ce qu’elles e
 (1) Pour Le journal du Dimanche. L’enquête a été menée auprès d’un échantillon de 1 002 personnes, représentatif de la population française âgée de 18 ans et plus : https://www.ifop.com/publication/les-francais-et-le-service-national-universel-2/ (2) La question était : « Le SNU s’adresse à tous les jeunes âgés de 15 à 17 ans. Il se compose d’un séjour de cohésion, réunissant ces jeunes pour deux semaines autour d’activités physiques et pédagogiques. Vous personnellement, êtes-vous favorable à ce que le SNU soit obligatoire ? » (3) https://www.ifop.com/wp-content/uploads/2023/03/119869-Rapport.pdf (4) https://data.assemblee-nationale.fr/autres/consultations-citoyennes/le-role-de-l-education-dans-la-defense- nationale. 1 775 jeunes de moins de 18 ans ont participé à la consultation citoyenne, dont 1481 connaissent le SNU. Sur ces 1 481 jeunes, 1 082 n’ont pas participé au SNU. Sur ces 1 082 jeunes, 397 estiment que le SNU est un bon dispositif, 412 un mauvais dispositif et 273 sont sans opinion. (5) Les avis des jeunes de moins de 18 ans ayant effectué le séjour de cohésion ont été neutralisés dans le cadre de cette présentation. Si l’on prend en compte ces avis, on obtient (toujours sur la base de 1 481 jeunes connaissant le SNU) 51 % d’opinions favorables au SNU, 29 % d’opinions défavorables et 20 % de sans opinion.
 
 <!-- p. 212 -->
-<!-- entete-page: –– 212 –– -->
 
 compétences utiles à la collectivité publique » (1). Le troisième acteur auditionné – le représentant de l’Union nationale des associations autonomes de parents d’élèves (Unaape (2)) – est quant à lui favorable au dispositif (3). Selon lui, les séjours de cohésion sont l’occasion pour les jeunes d’aborder concrètement des sujets tels que le respect des principes, les règles de conduite, la vie en société ou les valeurs morales, qui « ne sont pas réservés à la vie militaire. C’est tout simplement un complément de formation de ce qu’est la vie ». C’est également un apprentissage de l’autonomie (4). Les séjours de cohésion peuvent par ailleurs constituer une occasion de découverte professionnelle pour les jeunes.
 
@@ -3910,7 +3701,6 @@ Source : réponses écrites au questionnaire des rapporteurs.
 SNU a permis aux jeunes de se mettre en situation d’assumer leurs actes, d’être décisionnaires et surtout d’exister vis-à-vis des adultes. » (réponse de l’Unaape au questionnaire des rapporteurs).
 
 <!-- p. 213 -->
-<!-- entete-page: –– 213 –– -->
 
 \3.  Les positions contrastées des parties prenantes : initialement réticentes envers les séjours de cohésion, une large partie des associations d’éducation populaire s’y est ralliée
 
@@ -3929,7 +3719,6 @@ D’une part, alors que, du fait de la pénurie d’animateurs au niveau nationa
 (1) Cour des comptes, rapport précité.
 
 <!-- p. 214 -->
-<!-- entete-page: –– 214 –– -->
 
 animateurs » (1). Bien que variant selon la fonction exercée, le niveau de rémunération des encadrants des séjours de cohésion est en effet nettement supérieur à celui d’un animateur recruté par une structure associative ou à but lucratif (2).
 
@@ -3946,7 +3735,6 @@ En matière de gestion des séjours de cohésion, la croissance récente des dé
 (1) Florence Herouin-Léautey, avis précité. (2) Ibid. 68,90 euros brut par jour pour un tuteur de maisonnée et 91,90 euros pour un cadre spécialisé employés en contrat d’engagement éducatif (CEE), alors que la rémunération plancher pour un animateur était de 25,63 euros (données de 2024). (3) Cour des comptes, rapport précité. (4) Le projet annuel de performance annexé au PLF pour 2025 prévoit un recours à des contrats à durée déterminée plutôt qu’à des CEE. La création des contrats en CDD pour les équipes de direction permet de fidéliser les personnels et de s’affranchir de la limite des 80 jours des CEE. Voir également la réponse ministérielle à la question écrite n° 135 de Hugues Saury, précitée. (5) Florence Herouin-Léautey, avis précité. (6) Ibid. (7) Certaines associations continuent de s’opposer publiquement au SNU au niveau national tout en acceptant malgré tout d’y participer dans certains territoires. (8) Interview de Vincent Séguéla, secrétaire général de la Fédération Léo Lagrange, L’Humanité, 31 mars 2021 (9) Voir supra.
 
 <!-- p. 215 -->
-<!-- entete-page: –– 215 –– -->
 
 Depuis sa création en 2023, la DGSNU a en effet souhaité nouer un partenariat de confiance avec un consortium regroupant les sept principaux organismes de l’éducation populaire (1) pour « co-construire le modèle économique de fonctionnement des centres avec une vigilance accrue sur les recrutements et la montée en compétence des encadrants » (2). Des associations d’éducation populaire sont favorables au déploiement du SNU car ce dernier constitue désormais une part d’activité croissante, structurante pour leur réseau, alors que ce secteur associatif souffre de la baisse de fréquentation des colonies de vacances (3).
 
@@ -3967,7 +3755,6 @@ De manière générale, l’offre des associations agréées jeunesse et éducat
 (1) Ligue de l’enseignement, UFCV, VVF, PEP, Léo Lagrange, UCPA et Aroeven. (2) Réponses de la DGSNU au questionnaire des rapporteurs. (3) https://injep.fr/publication/frequentation-des-accueils-collectifs-de-mineurs-accueils-de-loisirs-colonies-de- vacances-scoutisme-en-2023-2024 (4) Réponse de la CNIA au questionnaire des rapporteurs.
 
 <!-- p. 216 -->
-<!-- entete-page: –– 216 –– -->
 
 Au-delà de la dynamique en faveur de l’engagement citoyen pour lequel elles œuvrent (1), des associations d’éducation populaire y trouvent un réel intérêt économique puisque de nombreux centres de vacances, on l’a vu, ont très vite été identifiés comme des lieux adaptés à l’organisation des séjours de cohésion, notamment pendant les périodes « creuses », c’est-à-dire en dehors des périodes scolaires.
 
@@ -3982,7 +3769,6 @@ Enfin, aux côtés des associations d’éducation populaire, les rapporteurs so
 (1) Voir la « Lettre ouverte au Président de la République : pour un véritable Service universel républicain », adressée par la fondation Léo Lagrange, https://www.leolagrange.org/la-federation-leo-lagrange-appelle-a-la-creation-dun-service-universel-republicain/ (2) Réponses écrites de la DGSNU au questionnaire des rapporteurs. (3) Les associations partenaires de l’État font la promotion des séjours de cohésion sur leur site internet. Voir par exemple, Léo Lagrange, https://www.leolagrange.org/?s=SNU (4) Cour des comptes, rapport précité.
 
 <!-- p. 217 -->
-<!-- entete-page: –– 217 –– -->
 
 impliqués dans la construction du dispositif » (1), même si, comme le reconnaît la Cour des comptes, le ministère chargé de l’éducation et de la jeunesse « met en place des actions de conventionnement avec des associations, notamment pour la réalisation d’activités lors des séjours de cohésion » (2).
 
@@ -4003,7 +3789,6 @@ Source : Cour des comptes, rapport précité.
 (1) Ibid. (2) Ibid. (3) Article R. 113-1 du CSN : le séjour de cohésion et la « mission d’intérêt général ont pour objet de renforcer la cohésion nationale, de favoriser la mixité sociale et territoriale, de développer une culture de l’engagement et de contribuer à l’orientation et à l’accompagnement des jeunes. » (4) Injep, Les jeunes participant aux séjours de cohésion du SNU en 2023, rapport précité.
 
 <!-- p. 218 -->
-<!-- entete-page: –– 218 –– -->
 
 \1.  La surreprésentation des jeunes issus de familles disposant d’une culture de l’engagement
 
@@ -4022,7 +3807,6 @@ De même, une proportion importante (46 % pour les séjours de 2023) des jeunes 
 (1) Injep, Les jeunes participant aux séjours de cohésion du SNU en 2023, rapport précité. (2) Voir le cinquième avis du COJ relatif au déploiement du SNU : COJ, Service national universel. Avis sur la phase de déploiement 2021, cinquième avis, adopté le 5 décembre 2022, https://www.jeunes.gouv.fr/sites/default/files/2023-01/snu---avis-sur-la-phase-de-d-ploiement-2021-pdf-1807.pdf
 
 <!-- p. 219 -->
-<!-- entete-page: –– 219 –– -->
 
 \2.  La sous-représentation des jeunes issus de catégories socio-professionnelles modestes
 
@@ -4037,7 +3821,6 @@ Par ailleurs, les enfants d’ouvriers sont également sous-représentés : 17 %
 (1) https://www.juriacm-jpa.fr/wp-content/uploads/2023/10/Instruction_SNU_2023-2024_20231006.pdf (2) Injep, Les jeunes participant aux séjours de cohésion du SNU en 2023, rapport précité. (3) On constate que le taux de participation de jeunes issus de QPV varie selon la période de la session (février, avril, juin), et est fortement lié à la région de recrutement. Par exemple, 14 % des jeunes participants recrutés en Île-de-France résident en QPV (tandis que 13 % de la population de cette région vit dans un QPV) contre 5 % des participants originaires d’Occitanie, où 6 % de la population vit dans un QPV (Ibid.). (4) https://injep.fr/wp-content/uploads/2023/11/FR_2023-08_SNU.pdf (5) Injep, Enquête sur les séjours de cohésion du SNU de février à juillet 2024, rapport précité. (6) Injep, Injep, Les jeunes participant aux séjours de cohésion du SNU en 2023, rapport précité. (7) Florence Herouin-Léautey, avis précité.
 
 <!-- p. 220 -->
-<!-- entete-page: –– 220 –– -->
 
 Pour le rapporteur Idir Boumertit, les séjours de cohésion du SNU représentent un archétype de séparatisme social qui favorise l’entre-soi, en raison de l’exclusion, de fait, d’une grande partie des jeunes des classes populaires.
 
@@ -4062,7 +3845,6 @@ Par rapport aux séjours HTS, les séjours CLE permettent une meilleure représe
 (1) Cour des comptes, rapport précité. (2) Données observées à la rentrée 2021-2022.
 
 <!-- p. 221 -->
-<!-- entete-page: –– 221 –– -->
 
 - cadres supérieurs, ingénieurs, professions libérales, professeurs : 29 % des pères et 25 % des mères pour les HTS ; 24 % des pères et 21 % des mères pour les CLE ;
 
@@ -4085,7 +3867,6 @@ Plusieurs enquêtes menées par l’Injep auprès des jeunes un an après leur p
 2023 : https://injep.fr/publication/quand-la-mission-dinteret-general-prefigure-les-parcours-des-jeunes/ ; Injep, Le Service national universel un an après : enquêtes auprès des participants de 2021, Notes & rapports, INJEPR-2023/01, février 2023, https://injep.fr/wp-content/uploads/2023/02/rapport-2023-01-Le-SNU-un-an-apre%CC%80s.pdf
 
 <!-- p. 222 -->
-<!-- entete-page: –– 222 –– -->
 
 \1.  Le ressenti positif des jeunes participants
 
@@ -4116,7 +3897,6 @@ Sous réserve de recensement et d’éligibilité, les volontaires ayant réalis
 (1) Dès lors que le recensement a été effectué avant le séjour de cohésion, le jeune reçoit automatiquement son certificat individuel de participation (CIP) à la JDC dans les mois qui suivent le séjour. Dans le cas inverse, il doit préalablement effectuer son recensement avant d’être destinataire du CIP.
 
 <!-- p. 223 -->
-<!-- entete-page: –– 223 –– -->
 
 \3.  En dépit des intentions affichées par les participants, les séjours de cohésion peinent à stimuler un engagement effectif de la jeunesse
 
@@ -4135,7 +3915,6 @@ Afin de favoriser ces engagements, le séjour de cohésion permet aux jeunes de 
 (1) En 2023, les principales motivations citées par les jeunes pour participer au SNU étaient la volonté de faire des rencontres (72 %), d’avoir une expérience à valoriser sur leur CV (57 %), d’être dans un cadre militaire (53 %) et de faire du sport (51 %). Cf. Injep, Les jeunes participant aux séjours de cohésion du SNU en 2023, rapport précité. (2) Article 10 du décret n° 2020-922 du 29 juillet 2020 portant diverses dispositions relatives au service national universel. Selon les documents budgétaires, la MIG « correspond à un engagement minimum de 12 jours consécutifs ou 84 heures réparties au cours des douze mois suivant le séjour de cohésion », cf. Projet annuel de performances, annexe au projet de loi de finances pour 2024, mission Sport, jeunesse et vie associative : https://www.budget.gouv.fr/files/files/plf/plf-2024/FR_2024_PLF_BG_PGM_163_PERF_0.html souhait de recevoir des informations complémentaires sur les armées. Ce questionnaire vise à maintenir le lien entre les jeunes ayant participé au SNU et l’institution militaire.
 
 <!-- p. 224 -->
-<!-- entete-page: –– 224 –– -->
 
 En 2023, les participants aux séjours de cohésion ont très majoritairement estimé (87 %) avoir été bien informés sur la phase d’engagement (1). Selon les données transmises aux rapporteurs par la Djepva, 81 % des participants aux séjours hors temps scolaire du premier trimestre 2024 se disaient satisfaits de l’information délivrée.
 
@@ -4152,7 +3931,6 @@ Il convient néanmoins de distinguer entre les participants des HTS et ceux des 
 (HTS) avant la mise en place des CLE (voir infra).
 
 <!-- p. 225 -->
-<!-- entete-page: –– 225 –– -->
 
 existants, comme les classes défense et sécurité globale, les cadets de la défense ou les cadets de la gendarmerie » (1).
 
@@ -4171,7 +3949,6 @@ Selon les données recueillies par la Cour des comptes, les jeunes volontaires s
 (1) Injep, « Classes et lycées engagés » : diversité renforcée, souhaits d’engagement moins marqués, rapport précité. (2) Injep, Les jeunes participant aux séjours de cohésion du SNU en 2023, rapport précité. (3) Sénat, audition du 8 février 2022. (4) Extrait de la Cour des comptes, d’après les PAP et RAP de la mission Sport, jeunesse et vie associative.
 
 <!-- p. 226 -->
-<!-- entete-page: –– 226 –– -->
 
 objectifs fixés en la matière dans les documents budgétaires ont été sensiblement abaissés entre 2021 (55 %) et 2023 (25 %). » (1)
 
@@ -4190,7 +3967,6 @@ Le défaut de participation des jeunes aux MIG ne résulte pas uniquement d’un
 coordonnées soient transmises au préfet de leur département et au maire de leur commune, pour deux raisons : permettre aux élus de les inviter à différentes cérémonies et trouver des MIG.
 
 <!-- p. 227 -->
-<!-- entete-page: –– 227 –– -->
 
 Les difficultés des jeunes à trouver des structures d’accueil pour les MIG
 
@@ -4211,7 +3987,6 @@ Il est donc très difficile, à ce stade, de connaître l’influence de la part
 (1) Article 8 du décret n° 2020-922 du 29 juillet 2020 portant diverses dispositions relatives au service national universel. (2) Florence Herouin-Léautey, avis précité. (3) Environ 15 000 jeunes en 2021, 32 000 en 2022, 40 000 en 2023 et 55 000 en 2024.
 
 <!-- p. 228 -->
-<!-- entete-page: –– 228 –– -->
 
 au SNU. Au-delà des déclarations d’intention, cela permettrait de rendre compte de l’intérêt effectif du SNU dans la vitalité de l’engagement en France. Cependant, sur le plan méthodologique, cela supposerait d’être en mesure de distinguer, parmi les jeunes concernés, ceux ayant choisi de participer au séjour sans intention préalable quant à un possible engagement, pour discerner l’éventuel effet de levier du séjour dans leur décision de s’engager.
 
@@ -4232,7 +4007,6 @@ Par ailleurs, la classe de seconde est la seule, entre la fin du collège et cel
 (1) Injep, Évaluation de la phase de préfiguration du Service national universel, rapport précité.
 
 <!-- p. 229 -->
-<!-- entete-page: –– 229 –– -->
 
 français et mathématiques interviennent en début d’année. L’absence d’examen en fin de seconde rend plus difficile l’évaluation objective des effets éventuels d’un séjour de cohésion sur la scolarité d’un élève : au final, seul le ressenti des enseignants paraît pouvoir être pris en compte.
 
@@ -4249,7 +4023,6 @@ La Dgesco fait valoir que le séjour a été préparé en amont, dans le cadre d
 (1) Réponse au questionnaire des rapporteurs.
 
 <!-- p. 230 -->
-<!-- entete-page: –– 230 –– -->
 
 programmes » (1). La DGSNU, quant à elle, met en avant le fait que les CLE répondent « à une attente de l’éducation nationale d’offrir un cadre pédagogique innovant autour d’une citoyenneté active, concrétisant les apprentissages scolaires autour des valeurs de la République, de l’engagement, de la résilience » (2).
 
@@ -4262,7 +4035,6 @@ D.  LE COÛT DES SÉJOURS DE COHÉSION POUR LA NATION
 Au regard de ses résultats pour le moins limités, le SNU apparaît comme un dispositif coûteux, sans qu’il soit d’ailleurs aisé d’évaluer précisément le coût par jeune – ce qui, en soi, pose problème, en particulier s’agissant d’une politique publique considérée comme prioritaire jusqu’en juin 2024 par les gouvernements successifs sous la présidence d’Emmanuel Macron. Cela dit, il convient également, pour brosser un tableau complet de la situation, de mentionner les retombées (1) Ibid. (2) Ibid. (3) Ibid. (4) Ibid.
 
 <!-- p. 231 -->
-<!-- entete-page: –– 231 –– -->
 
 financières du SNU pour les organisations d’éducation populaires participant à un titre ou un autre à l’organisation des séjours de cohésion et, plus largement, pour les collectivités des territoires où se déroulent les séjours.
 
@@ -4305,7 +4077,6 @@ Dans le même temps, selon les données de la Cour des comptes et de la DGSNU, l
 Ainsi, le montant total des crédits affectés au SNU au titre du programme 163, année 2025 comprise, s’élève à 400 millions d’euros environ, pour des engagements budgétaires de l’ordre de 570 millions d’euros.
 
 <!-- p. 232 -->
-<!-- entete-page: –– 232 –– -->
 
 \2.  Le coût par jeune des séjours de cohésion évalué par la DGSNU et la répartition des dépenses par poste
 
@@ -4322,7 +4093,6 @@ Comme les rapporteurs l’ont indiqué précédemment, si le coût final d’un 
 (1) Voir par exemple : « Service national universel. Phase de cohésion du 16 au 28 juin 2019. Dossier de presse ». (2) Réponses au questionnaire des rapporteurs.
 
 <!-- p. 233 -->
-<!-- entete-page: –– 233 –– -->
 
 COÛT MOYEN PAR JEUNE D’UN SÉJOUR DE COHÉSION EN 2024
 
@@ -4358,7 +4128,6 @@ Pour prendre la mesure du coût d’un séjour de cohésion, il n’est sans dou
 (1) Florence Herouin-Léautey, avis précité.
 
 <!-- p. 234 -->
-<!-- entete-page: –– 234 –– -->
 
 \3.  La question des « coûts cachés » du SNU
 
@@ -4379,7 +4148,6 @@ Il est d’autant plus difficile d’évaluer correctement cette partie du coût
 - 101 ETP pour les chefs de projets SNU départementaux (80 ouverts en loi de finances initiale pour 2022 et 21 supplémentaires en 2024) ; (1) Cour des comptes, rapport précité.
 
 <!-- p. 235 -->
-<!-- entete-page: –– 235 –– -->
 
 - 18 ETP pour les référents en région académique pour le dispositif « classes et lycées engagés » (créations en 2024) ;
 
@@ -4396,7 +4164,6 @@ Il convient toutefois d’ajouter le temps de travail induit, pour les enseignan
 Enfin, il importe de rappeler que, pendant les séjours CLE, l’éducation nationale continue de rémunérer les enseignants dont les élèves ne sont plus en cours. Ainsi, l’encadrement des élèves fait l’objet d’une double charge financière pendant cette période : sous la forme des animateurs et encadrants du SNU et dans le cadre (1) Réponses au questionnaire des rapporteurs.
 
 <!-- p. 236 -->
-<!-- entete-page: –– 236 –– -->
 
 de l’éducation nationale, bien qu’une majeure partie des élèves de la classe soient absents de l’établissement.
 
@@ -4417,7 +4184,6 @@ La DSNJ estime que sa contribution au SNU passe par des dépenses de trois types
 (1) Réponses au questionnaire des rapporteurs.
 
 <!-- p. 237 -->
-<!-- entete-page: –– 237 –– -->
 
 - des « dépenses de soutien courant », imputées sur les programmes 178 et 212. Ces dépenses représentaient un montant résiduel de 0,2 million d’euros en 2023.
 
@@ -4440,7 +4206,6 @@ En effet, l’organisation des séjours de cohésion ne s’est pas inscrite dan
 En outre, surtout depuis la création de la DGSNU, une pression croissante s’est exercée pour faire baisser autant que possible le coût des séjours, au risque parfois de mettre en péril l’équilibre économique de l’opération pour les associations.
 
 <!-- p. 238 -->
-<!-- entete-page: –– 238 –– -->
 
 L’un des interlocuteurs des rapporteurs a ainsi déclaré : « Le financement baisse. On nous a mis devant le fait accompli alors que les dépenses avaient déjà été engagées. » Certaines personnes auditionnées ont ainsi estimé la diminution du prix payé pour certaines prestations effectuées dans le cadre du SNU à plus de 40 % entre 2019 et 2025. Pour certaines associations d’éducation populaire, il est plus difficile que jamais d’être partenaire de l’État.
 
@@ -4457,12 +4222,10 @@ Durant leurs auditions, les rapporteurs ont eu l’occasion de prendre conscienc
 Ainsi, une « économie du SNU » s’est créée dans certains territoires. Pour modeste qu’elle soit, elle n’en est pas moins importante. Néanmoins, pour le rapporteur Idir Boumertit, cet apport, pour réel qu’il soit, demeure marginal et ne constitue qu’une faible compensation aux politiques économiques libérales menées durant les deux derniers quinquennats, qui ont contribué à la désertification de nombreux territoires. Pour le rapporteur Maxime Michelet, cet état de fait est caractéristique d’une logique de dépendance excessive de l’économie aux politiques publiques et à leur subventionnement. Un phénomène de « dépendance au sentier » tend ainsi à pérenniser des dispositifs de dépenses et à placer leurs bénéficiaires dans une situation de dépendance au détriment de l’efficience et de la soutenabilité budgétaire, rendant d’autant plus humainement coûteuses et politiquement délicates les réformes de sortie de dispositifs inopérants qui ont néanmoins, en chemin, structuré une économie. Le rapporteur Maxime Michelet tient à souligner l’irresponsabilité économique et sociale des politiques du président de la République, fondées sur un généreux usage des dépenses publiques.
 
 <!-- p. 239 -->
-<!-- entete-page: –– 239 –– -->
 
 Dans la perspective de l’arrêt annoncé du SNU sous sa forme actuelle, il faudra tenir compte de cette dépendance : les associations d’éducation populaire et les collectivités concernées devront être accompagnées.
 
 <!-- p. 241 -->
-<!-- entete-page: –– 241 –– -->
 
 VI.  LA NÉCESSITÉ DE PROPOSER À LA JEUNESSE DES POLITIQUES DE
 
@@ -4487,7 +4250,6 @@ Dans le cadre de la politique gouvernementale en faveur de la jeunesse et de l�
 - réorganiser les parcours pour la jeunesse proposés par le ministère des armées en les adaptant aux phases du SNU en fonction des tranches d’âge ;
 
 <!-- p. 242 -->
-<!-- entete-page: –– 242 –– -->
 
 - assurer une meilleure représentation et répartition des différents dispositifs sur l’ensemble du territoire national ;
 
@@ -4510,7 +4272,6 @@ Créées en 2005, les classes de défense se sont développées de manière spon
 (1) https://www.defense.gouv.fr/sga/au-service-nation-du-public/jeunesse/plan-ambition-armees-jeunesse recherche, de l’agriculture (1) et de la défense (2), dans la continuité du premier protocole « défense-éducation nationale » signé le 23 septembre 1982 par les ministres Charles Hernu et Alain Savary, chargés respectivement de la défense et de l’éducation nationale (3). Dans ce document, l’éducation était définie comme « un acte global qui n’est pas réductible aux activités scolaires » et l'esprit de défense comme « une attitude civique qui n’est pas limitée aux activités militaires » (4).
 
 <!-- p. 243 -->
-<!-- entete-page: –– 243 –– -->
 
 Les objectifs du protocole interministériel d’accord du 20 mai 2016 sur les liens
 
@@ -4535,7 +4296,6 @@ Les classes de défense et de sécurité globale sont constituées à l’initia
 (1) Pour les lycées agricoles. (2) Protocole d’accord du 20 mai 2016, « Développer les liens entre la jeunesse, la défense et la sécurité nationale », https://www.education.gouv.fr/bo/16/Hebdo26/MENE1600477X.htm. Les signataires du protocole s’accordent sur la nécessité de poursuivre et de renforcer les actions concourant à l’égalité des chances, à l’éducation et à l’insertion professionnelle des jeunes, notamment celles mises en place dans la convention-cadre de 2011 pour le développement de partenariats favorisant l’égalité des chances entre les ministères chargés de la défense et de l’éducation nationale, dont les dispositions sont reconduites. Il actualise le précédent protocole du 31 janvier 2007 et intègre celui du 20 avril 2012 pour le développement et la promotion de l’esprit de défense, signé par le ministère de la défense et le ministère de l’enseignement supérieur et la recherche. (3) https://www.vie-publique.fr/discours/255201-discours-de-m-charles-hernu-ministre-de-la-defense-et-de-m- alain-sav (4) Protocole d’accord du 20 mai 2016, précité.
 
 <!-- p. 244 -->
-<!-- entete-page: –– 244 –– -->
 
 Cette action prend la forme d’un partenariat avec une unité relevant des forces de défense et de sécurité (unité dite marraine) ; l’entité à la base du parrainage peut être une unité militaire (régiment de l’armée de terre, base aérienne ou navale, bâtiment de la marine…), une unité de gendarmerie ou un autre acteur de la sécurité (police, pompiers, sécurité civile, douanes…). Afin de répondre à la demande des établissements scolaires de diversifier le regard porté par les jeunes sur les armées, le dispositif est ouvert à d’autres entités du ministère des armées que les seules unités opérationnelles : ainsi, des classes de défense sont partenaires des musiques de l’armée de terre, du service de santé des armées, du service du commissariat des armées, de la direction interarmées des réseaux d’infrastructure et des systèmes d’information, de la délégation à l’information et à la communication de la défense, de l’établissement de communication et de production audiovisuelle de la défense, du centre national des sports de la défense (CNSD), de sémaphores, etc.
 
@@ -4550,7 +4310,6 @@ Les classes de défense consistent en des temps de rencontres et d’échanges (
 Le dispositif des classes de défense et de sécurité globale est destiné aux classes de collèges (majoritairement les niveaux quatrième et troisième) et de lycées (voie générale et technologique ou professionnelle). Les classes de défense s’adressent en priorité à des établissements situés en réseau d’éducation prioritaire (REP) ou en réseau d’éducation prioritaire renforcée (REP+), aux classes situées dans les quartiers prioritaires de la politique de la ville ou dans les zones rurales isolées.
 
 <!-- p. 245 -->
-<!-- entete-page: –– 245 –– -->
 
 Emblématiques du lien entre les armées et la jeunesse et du partenariat entre l’éducation nationale, l’enseignement agricole et les armées, les classes de défense sont l’un des dispositifs phares de la politique de jeunesse du ministère des armées. Elles répondent à une volonté partagée de transmettre aux jeunes les repères, les savoirs et les valeurs nécessaires à leur capacité d’engagement et de résilience. Levier d’égalité des chances, « elles sont au cœur des objectifs du ministère des armées en matière de cohésion de la Nation, d’éducation à la citoyenneté et d’ouverture sociale » (1). Pour le ministère des armées, les classes de défense constituent « un enjeu de société essentiel : par la transmission des valeurs de la République, la promotion de la culture de l’engagement et la découverte des institutions régaliennes, il s’agit de former les jeunes d’aujourd’hui à être les acteurs de demain, en étant des citoyens responsables et engagés dans un monde complexe et instable » (2).
 
@@ -4563,7 +4322,6 @@ Le déploiement et l’extension du dispositif des classes de défense, jusqu’
 ouvertes dans des lycées français à l’étranger.
 
 <!-- p. 246 -->
-<!-- entete-page: –– 246 –– -->
 
 Enfin, destinés aux classes de défense et de sécurité globale, les rallyes citoyens sont organisés par un trinôme composé du ministère chargé de l’éducation nationale, du ministère des armées et de l’Institut des hautes études de défense nationale (IHEDN), dans le cadre d’un partenariat. Ils sensibilisent les élèves aux questions de défense et plus généralement aux sujets ayant trait à la citoyenneté. Plus de 10 000 jeunes participent chaque année à ces activités (1).
 
@@ -4582,7 +4340,6 @@ Les cadets de la défense accueillent des collégiens ou des lycéens âgés de 
 (1) La promotion des rallyes citoyens se fait notamment au sein des académies. On en trouve un exemple sur la page suivante : https://www.ac-clermont.fr/20-et-22-mai-2025-3-rallyes-citoyens-des-classes-de-defense-128448 (2) Ministère des armées, DSNJ, Vade-mecum 2022, op. cit.
 
 <!-- p. 247 -->
-<!-- entete-page: –– 247 –– -->
 
 Il existe 30 centres « cadets de la défense » et le dispositif touche annuellement environ 1 000 jeunes (1). Pour l’année scolaire 2024-2025, 17 % des élèves concernés sont issus d’établissements situés en REP et REP+.
 
@@ -4595,7 +4352,6 @@ L’objectif est de transmettre aux jeunes une culture de la citoyenneté ainsi 
 (1) https://eduscol.education.fr/3664/classes-de-defense-et-de-securite-globales-cadets (2) Le modèle associatif a été retenu comme forme juridique. (3) Jusqu’en 2006, les activités de l’association se limitaient à une prise en charge les mercredis après-midi des jeunes qui le souhaitaient avec des exposés de présentation et des visites d’unités de gendarmerie, d’institutions ou d’entreprises ayant un caractère environnemental, social, de solidarité, à la mise en valeur de la mémoire collective et à des activités sportives.
 
 <!-- p. 248 -->
-<!-- entete-page: –– 248 –– -->
 
 Exemple de programme d’activités : la promotion 2022-2023 des cadets de la
 
@@ -4620,7 +4376,6 @@ Les classes de cadets de la sécurité civile ont été créées en 2015 en part
 (1) https://www.gendarmerie.interieur.gouv.fr/reserves/jeunesse-engagement-et-citoyennete/snu-mig-2eme- etape-cadets-de-la-gendarmerie (2) Circulaire n° 2016-017 du 8 décembre 2015 relative à la mise en œuvre du programme des cadet-te-s de la sécurité civile au sein des établissements scolaires ; https://www.education.gouv.fr/bo/16/Hebdo9/MENE1604871C.htm?cid_bo=99201
 
 <!-- p. 249 -->
-<!-- entete-page: –– 249 –– -->
 
 Les cadets de la sécurité civile sont l’équivalent, pour le monde des sapeurs-pompiers et de la sécurité civile, des cadets de la gendarmerie. Porté par les services départementaux d’incendie et de secours (Sdis), ce dispositif d’engagement citoyen pour les jeunes est en partie adossé au SNU pour accueillir en MIG d’anciens participants aux séjours de cohésion.
 
@@ -4633,7 +4388,6 @@ Comme pour les autres classes de cadets, il existe également un volet portant s
 créés par la loi d’orientation et de programmation pour la refondation de l’école de la République de 2013 (parcours avenir, parcours d’éducation artistique et culturelle, parcours citoyen, parcours santé). Les fonctionnalités de Folios valorisent les expériences et les compétences scolaires et extrascolaires des élèves. Cette application leur permet de s’approprier leur parcours personnel et d’en garder la mémoire en vue de développer une forme d’autonomie dans leurs apprentissages.
 
 <!-- p. 250 -->
-<!-- entete-page: –– 250 –– -->
 
 Ces classes se sont récemment développées : alors qu’il en existait 18, accueillant 376 élèves, en 2016, on en dénombrait 370, pour plus de 6 000 élèves, en 2020 (1).
 
@@ -4664,7 +4418,6 @@ Le dispositif jeunes sapeurs‑pompiers (JSP) est ouvert aux jeunes entre 11 et 
 (1) Réponse à la question écrite n° 38801 de Christophe Blanchet, précitée. (2) « Les jeunes gens et jeunes filles ayant suivi avec succès une période militaire d’initiation ou de perfectionnement à la défense nationale sont invités par l’autorité militaire à déposer une demande d’agrément pour intégrer la réserve citoyenne. Leurs dossiers sont examinés en priorité » (article 5 de l’arrêté du 10 mars 2008 relatif aux modalités d’accès à la réserve citoyenne).
 
 <!-- p. 251 -->
-<!-- entete-page: –– 251 –– -->
 
 l’année scolaire (1). Il est par ailleurs possible devenir sapeur-pompier volontaire à partir de 16 ans.
 
@@ -4687,7 +4440,6 @@ La réserve militaire (2) est ouverte aux jeunes âgés d’au moins 17 ans. Ell
 La réserve civique, ouverte aux mineurs de 16 ans révolus, sous réserve d’un accord écrit préalable de leurs représentants légaux, est régie par les articles 1 (1) https://www.pompiers.fr/grand-public/devenir-sapeur-pompier/devenir-jeune-sapeur-pompier (2) Voir les articles L. 4211-1 à L. 4271-5 du code de la défense. (3) Articles L. 4211-1 du code de la défense.
 
 <!-- p. 252 -->
-<!-- entete-page: –– 252 –– -->
 
 à 5 de la loi n° 2017-86 du 27 janvier 2017 relative à l’égalité et à la citoyenneté. L’inscription dans la réserve civique vaut pour une durée déterminée, renouvelable sur demande expresse du réserviste.
 
@@ -4704,7 +4456,6 @@ Aux termes de la loi, elle « a pour objet d’entretenir l’esprit de défense
 (1) Une association cultuelle ou politique, une organisation syndicale, une congrégation, une fondation d’entreprise ou un comité d’entreprise ne peut accueillir de réservistes. (2) https://www.jeveuxaider.gouv.fr/charte-reserve-civique (3) On notera que la réserve citoyenne de la police nationale et la réserve citoyenne de l’éducation nationale ne sont ouvertes qu’aux citoyens majeurs. La réserve citoyenne de réinsertion (L. 411-10 du code pénitentiaire) est réservée aux personnes détenues pendant leur période d’incarcération. (4) Voir l’instruction du 16 décembre 2024 n° 511629/ARM/RH-AT/PRH/LEG relative à la réserve citoyenne de défense et de sécurité : https://www.terre.defense.gouv.fr/sites/default/files/reserve-citoyenne/20241216_NP_DRHAT-PRH-LEG_INS-511629-reserve-citoyenne-de-defense-et-de-securite%20%281%29.pdf
 
 <!-- p. 253 -->
-<!-- entete-page: –– 253 –– -->
 
 Régies par les articles L. 724-1 à L. 724-13 du code de la sécurité intérieure, les réserves communales de sécurité civile sont ouvertes aux mineurs âgés de 16 ans révolus. Les réserves de sécurité civile sont composées de personnes ayant les capacités et compétences correspondant aux missions qui leur sont dévolues au sein de la réserve. L’engagement à servir dans la réserve de sécurité civile est souscrit pour une durée d’un à cinq ans, renouvelable.
 
@@ -4723,7 +4474,6 @@ L’engagement de service civique, d’une durée de six à douze mois, est dest
 parentale est exigée.
 
 <!-- p. 254 -->
-<!-- entete-page: –– 254 –– -->
 
 le service civique (1), ce dernier étant par ailleurs ouvert à certains ressortissants étrangers (2). Le service civique donne lieu à une indemnisation prise en charge par l’Agence du service civique.
 
@@ -4740,7 +4490,6 @@ L’Agence du service civique délivre à la personne volontaire, à l’issue d
 (1) Article D. 312-48-1 du CE. (2) Voir l’article L. 120-4 du code du service national. (3) « Au terme de sa formation initiale, le volontaire peut concourir, sous la surveillance d’un sapeur-pompier […], aux activités de protection et de lutte contre les incendies et autres accidents, sinistres et catastrophes, à l’évaluation et à la prévention des risques technologiques ou naturels ainsi qu’aux secours d’urgence, en complément des sapeurs-pompiers » (article L. 120-1 du code du service national). (4) Voir l’article 11 de la loi n° 2009-1437 du 24 novembre 2009 relative à l’orientation et à la formation professionnelle tout au long de la vie. (5) Voir le III de l’article L. 6323-8 du code du travail. (6) Article L. 120-1 du code du service national.
 
 <!-- p. 255 -->
-<!-- entete-page: –– 255 –– -->
 
 B.  METTRE UN TERME AU SERVICE NATIONAL UNIVERSEL ET LE
 
@@ -4763,7 +4512,6 @@ Afin de garantir un niveau de qualification élevé, une formation équilibrée 
 Il convient, par ailleurs, d’étendre les filières de formation professionnelle sur l’ensemble du territoire national et de développer des internats publics gratuits à vocation sociale afin de permettre aux jeunes éloignés de l’offre de formation d’y accéder dans des conditions dignes. Le coût de cette mesure est estimé à 600 millions d’euros.
 
 <!-- p. 256 -->
-<!-- entete-page: –– 256 –– -->
 
 # c. Développer le sport comme service public de proximité
 
@@ -4786,7 +4534,6 @@ Le coût total de l’ensemble de ces mesures est estimé à 11,67 milliards d�
 Le SNU s’est révélé un dispositif coûteux incapable de répondre efficacement à la kyrielle de ses objectifs démultipliés et fluctuants. Écho d’un fantasme de restauration du service militaire, il s’est rapidement transformé en service éducatif confié davantage à l’école qu’aux armées, et particulièrement éloigné des objectifs initiaux qu’on avait voulus lui confier.
 
 <!-- p. 257 -->
-<!-- entete-page: –– 257 –– -->
 
 L’échec du SNU est dès lors riche d’enseignements pour pouvoir mener une politique sincèrement dédiée à la reconstruction de la cohésion nationale et à la consolidation du lien entre l’armée et la jeunesse.
 
@@ -4805,7 +4552,6 @@ Parallèlement, les dispositifs des classes de cadets (cadets de la défense, ca
 (1) Les députés Frédéric Boccaletti et Alexandra Martin ont formulé une recommandation proche de celle-ci dans leur rapport d’information d’avril dernier établi au nom de la commission de la défense nationale et des forces armées : Frédéric Boccaletti et Alexandra Martin, Rapport d’information sur le thème de « la sensibilisation de la jeunesse à l’esprit de défense », Assemblée nationale, n° 1268 (XVIIe législature), avril 2025.
 
 <!-- p. 258 -->
-<!-- entete-page: –– 258 –– -->
 
 Le déploiement du nouveau format de la JDC et sa pérennité doivent être garantis, et la reconnaissance de l’importance de la JDC dans le parcours citoyen des jeunes français confortée.
 
@@ -4822,7 +4568,6 @@ La participation des établissements scolaires est rendue obligatoire aux commé
 (1) Article 3 de la loi n° 2019-791 du 26 juillet 2019 pour une école de la confiance.
 
 <!-- p. 259 -->
-<!-- entete-page: –– 259 –– -->
 
 # TRAVAUX DE LA COMMISSION
 
@@ -4835,7 +4580,6 @@ Cette réunion n’a pas fait l’objet d’un compte rendu écrit ; elle est ac
 À l’issue de sa présentation, en application du 7e alinéa de l’article 145 du Règlement, la commission a autorisé la publication du rapport d’information.
 
 <!-- p. 261 -->
-<!-- entete-page: –– 261 –– -->
 
 # ANNEXE N° 1 LISTE DES PERSONNES ENTENDUES PAR LES RAPPORTEURS
 
@@ -4866,7 +4610,6 @@ Cette réunion n’a pas fait l’objet d’un compte rendu écrit ; elle est ac
 - Union syndicale lycéenne (USL) – M. Manès Nadel, président, et Mme Sofia Tizaoui, secrétaire générale
 
 <!-- p. 262 -->
-<!-- entete-page: –– 262 –– -->
 
 - Mouvement national lycéen (MNL) – Mmes Sasha Passas Youssi, co-secrétaire générale, et Jeanne Halary-Fischer, secrétaire nationale, et M. Alexis Gradassi, trésorier
 
@@ -4895,7 +4638,6 @@ Cette réunion n’a pas fait l’objet d’un compte rendu écrit ; elle est ac
 - Syndicat Solidaires, unitaires, démocratiques (SUD) Éducation – Mmes Nara Cladera, co-secrétaire fédérale, et Berengère Basset, mandatée par le syndicat Solidaires
 
 <!-- p. 263 -->
-<!-- entete-page: –– 263 –– -->
 
 - Audition commune de représentants des services déconcentrés du ministère de l’éducation nationale, de l’enseignement supérieur et de la recherche et du ministère des sports, de la jeunesse et de la vie associative :
 
@@ -4924,7 +4666,6 @@ Cette réunion n’a pas fait l’objet d’un compte rendu écrit ; elle est ac
 - M. Sébastien Jakubowski, sociologue, professeur des universités, directeur de l’institut national supérieur du professorat et de l’éducation (Inspé) de l’académie de Lille
 
 <!-- p. 264 -->
-<!-- entete-page: –– 264 –– -->
 
 - Table ronde des syndicats de personnels de direction des établissements scolaires :
 
@@ -4959,7 +4700,6 @@ Cette réunion n’a pas fait l’objet d’un compte rendu écrit ; elle est ac
 - Mme Sarah El Haïry, haute-commissaire à l’enfance, ancienne secrétaire d’État auprès du ministre des armées et du ministre de l’éducation nationale et de la jeunesse, chargée de la jeunesse et du service national universel, et M. Adrien Baron, conseiller chargé des élus, des collectivités et des politiques territoriales
 
 <!-- p. 265 -->
-<!-- entete-page: –– 265 –– -->
 
 - Table ronde des associations d’éducation populaire (2/2) :
 
@@ -4992,7 +4732,6 @@ DÉPLACEMENT DES RAPPORTEURS AU CENTRE SNU DE BOUVINES
 (1) Outre M. Dhalluin, les rapporteurs tiennent à remercier pour leur accueil et leur disponibilité l’ensemble du personnel encadrant, les intervenants extérieurs (militaires, pompiers), ainsi que les jeunes volontaires avec lesquels ils ont eu la possibilité d’échanger pendant deux jours.
 
 <!-- p. 267 -->
-<!-- entete-page: –– 267 –– -->
 
 <!-- tableau id=p267-t146 pages=267 -->
 - **Titre** : ANNEXE N° 2 LES INCESSANTES ÉVOLUTIONS DU RATTACHEMENT MINISTÉRIEL DU SERVICE NATIONAL UNIVERSEL
@@ -5034,7 +4773,6 @@ DÉPLACEMENT DES RAPPORTEURS AU CENTRE SNU DE BOUVINES
 <!-- /tableau -->
 
 <!-- p. 268 -->
-<!-- entete-page: –– 268 –– -->
 
 <!-- tableau id=p268-t056 pages=268 -->
 | É. Borne | juillet 2023 - janvier |  |  | Décret n° 2022-1022 du 20 juillet 2022 | Préparation de la mise en œuvre du SNU ; il dispose de la Djepva |
@@ -5076,14 +4814,12 @@ DÉPLACEMENT DES RAPPORTEURS AU CENTRE SNU DE BOUVINES
 <!-- /tableau -->
 
 <!-- p. 269 -->
-<!-- entete-page: –– 269 –– -->
 
 # ANNEXE N° 3 UN PILOTAGE ET UNE ORGANISATION COMPLEXES
 
 Source : Réponses de la conférence nationale des inspecteurs d’académie (CNIA) au questionnaire des rapporteurs.
 
 <!-- p. 271 -->
-<!-- entete-page: –– 271 –– -->
 
 # ANNEXE N° 4 L’UN DES SCÉNARIOS D’ÉVOLUTION DU DISPOSITIF ÉLABORÉS PAR FRANCE STRATÉGIE ET LE HAUT-COMMISSARIAT AU PLAN :
 

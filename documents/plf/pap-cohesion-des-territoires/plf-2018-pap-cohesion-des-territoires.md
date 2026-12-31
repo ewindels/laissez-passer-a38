@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2018
 
@@ -113,7 +112,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Cohésion des territoires
 
@@ -128,7 +126,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Cohésion des territoires Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2018 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -153,7 +150,6 @@ En matière de politique de la ville, trois axes d’actions guident l’action 
 - le renforcement du lien social et de la présence de l’État, au moyen de formations aux valeurs de la République, de la prévention de la radicalisation, du déploiement de la police de sécurité dans les quartiers prioritaires, de l’association des nouveaux conseils citoyens à la mise en œuvre des actions des contrats de ville et de la réaffirmation du soutien de l’État aux associations.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Cohésion des territoires Mission 9 -->
 
 La politique en matière d’habitat et de logement  s'articule autour de trois objectifs :
 
@@ -184,7 +180,6 @@ Certaines thématiques cruciales pour le développement des territoires et la r�
 De même, la couverture mobile des territoires constitue une condition nécessaire de la cohésion des territoires et fait l’objet de négociations avec les collectivités partenaires et les opérateurs.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Cohésion des territoires Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2018 -->
 
 Enfin la simplification et l’optimisation des instruments de la politique de cohésion des territoires sont des leviers essentiels des politiques d’aménagement et d’urbanisme et de maîtrise de leurs coûts, car elles génèrent de véritables gains d’efficience. Elles empruntent plusieurs vecteurs :
 
@@ -229,7 +224,6 @@ Conformément à l’objectif présidentiel de faire disparaître les « passoir
 Dans ce cadre, l’État apportera une dotation directe supplémentaire de 110 M€ à l’ANAH en 2018, qui s’ajoute aux autres ressources mobilisées de l’Agence.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Cohésion des territoires Mission 11 -->
 
 Au total, ceci permettra à l’ANAH, via son programme « Habiter Mieux », de financer la rénovation de 75 000 logements par an, soit 375 000 logements sur la durée du quinquennat. Par ailleurs, les demandes d’aides seront entièrement dématérialisées d’ici fin 2018 afin de faciliter l’accès à ce dispositif.
 
@@ -277,7 +271,6 @@ Au total, ceci permettra à l’ANAH, via son programme « Habiter Mieux », de 
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Cohésion des territoires Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2018 -->
 
 ### OBJECTIF MVA.3 (P177.1) : Améliorer la qualité de l'offre de services pour les personnes les plus vulnérables
 
@@ -316,7 +309,6 @@ Au total, ceci permettra à l’ANAH, via son programme « Habiter Mieux », de 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2018 RÉCAPITULATION DES CRÉDITS Cohésion des territoires Mission 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -360,10 +352,8 @@ Au total, ceci permettra à l’ANAH, via son programme « Habiter Mieux », de 
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Cohésion des territoires Mission RÉCAPITULATION DES CRÉDITS PLF 2018 -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2018 RÉCAPITULATION DES CRÉDITS Cohésion des territoires Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -405,7 +395,6 @@ Au total, ceci permettra à l’ANAH, via son programme « Habiter Mieux », de 
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Cohésion des territoires Mission RÉCAPITULATION DES CRÉDITS PLF 2018 -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -419,7 +408,6 @@ Au total, ceci permettra à l’ANAH, via son programme « Habiter Mieux », de 
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2018 ANALYSE DES COÛTS Cohésion des territoires Mission 17 -->
 
 ## ANALYSE DES COÛTS
 
@@ -436,7 +424,6 @@ La comptabilité d’analyse des coûts est destinée à analyser les coûts des
 Ainsi, l’impact de l’analyse des coûts est marginal pour les programmes 109 et 177, les crédits de rémunérations et de soutien déversés ne représentant que 1 % des crédits directs du programme 109 et 2,5 % de ceux du programme 177. Elle ne modifie d’ailleurs pas l’équilibre entre les actions de chacun de ces programmes.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Cohésion des territoires Mission ANALYSE DES COÛTS PLF 2018 -->
 
 Inversement, les déversements nets reçus par le programme 135 représentent l’équivalent de 127 % de ses crédits directs. Les modalités de répartition de ces déversements, basées sur les effectifs, expliquent notamment que l’équilibre entre les actions du programme est bouleversé par l’analyse des coûts. Ainsi, le poids de l’action 01 (parc locatif) passe de 65 % dans les crédits directs à 39 % dans les crédits complets, et celle de l’action 07 (urbanisme et aménagement) de 9 % à 40 %.
 
@@ -465,7 +452,6 @@ S’agissant du programme 147, les déversements extérieurs au bénéfice du pr
 La comptabilité d’analyse des coûts du MCT retient les effectifs comme principal critère de déversement des crédits de personnel et de soutien vers les programmes de politique publique.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2018 ANALYSE DES COÛTS Cohésion des territoires Mission 19 -->
 
 ### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
@@ -520,7 +506,6 @@ La comptabilité d’analyse des coûts du MCT retient les effectifs comme princ
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Cohésion des territoires Mission ANALYSE DES COÛTS PLF 2018 -->
 
 ### COMMENTAIRES MÉTHODOLOGIQUES
 
@@ -571,7 +556,6 @@ Ces déversements sont répartis entre les actions 11, 12 et 14 du programme, au
 Par ailleurs, les programmes 109 et 135 reçoivent des déversements correspondant au soutien piloté par les programmes 217 « Conduite et pilotage des politiques de l’écologie, du développement et de la mobilité durables » (crédits de soutien hors rémunérations) et 333 « Moyens mutualisés des administrations déconcentrées »
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2018 ANALYSE DES COÛTS Cohésion des territoires Mission 21 -->
 
 Sauf mention particulière ci-dessous, les déversements de ces programmes sont répartis dans les programmes 109 et 135 (règle générale) au prorata :
 
@@ -610,7 +594,6 @@ Ces déversements sont le reflet de l’implication des services déconcentrés 
 - la rémunération des agents œuvrant pour la politique de la ville au sein des directions régionales de l’équipement, de l’aménagement et du logement (à partir des programmes 135 et 217). Ces rémunérations concernent intégralement l’action 04 du programme 147.
 
 <!-- p. 23 -->
-<!-- entete-page: PROGRAMME 177 -->
 
 # Hébergement, parcours vers le logement et insertion des personnes vulnérables
 
@@ -628,7 +611,6 @@ Ces déversements sont le reflet de l’implication des services déconcentrés 
 <!-- /sommaire -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Hébergement, parcours vers le logement et insertion des personnes vulnérables Programme n° 177 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -655,7 +637,6 @@ La stratégie « Logement d’abord », présentée par le Président de la Rép
 La mise en place du « logement d’abord » nécessite dans un premier temps des investissements avec la montée en charge progressive du logement social et du logement adapté (intermédiation locative, pensions de famille, etc.) et le maintien d’un parc de places d’hébergement de qualité. Le principal objectif est de faciliter l’accès au logement et d’améliorer la fluidité du passage des dispositifs d’hébergement au logement, en apportant l’accompagnement nécessaire aux personnes aux faibles ressources ou en difficulté sociale en vue de leur maintien pérenne dans le logement. Afin de privilégier des solutions pérennes et de qualité adaptées à la situation des personnes et tout particulièrement des familles avec enfants qui sont hébergées à l’hôtel, le plan triennal relatif à la substitution de dispositifs alternatifs aux nuitées hôtelières et à l’amélioration de la prise en charge à l’hôtel mis en œuvre pour la période 2015-2017 se poursuivra en 2018.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2018 Hébergement, parcours vers le logement et insertion des personnes PROJET ANNUEL DE PERFORMANCES Programme n° 177 vulnérables 25 -->
 
 Concernant plus spécifiquement l’accueil et l’hébergement des migrants, les dispositifs du programme 177 sont particulièrement dépendants de l’insuffisance des capacités du dispositif spécifique de la demande d’asile. Les récentes créations de places en centres d’accueil pour demandeurs d’asile (CADA) inscrites dans le plan « Migrants » devraient tendre à résoudre cette difficulté pour les seuls demandeurs d’asile.
 
@@ -668,7 +649,6 @@ D’autres chantiers permettant de renforcer la connaissance du parc d’héberg
 - Du système d’informations ENC-AHI permettant de réaliser une campagne d’étude des coûts annuelle auprès des établissements du secteur hébergement. Ce système d’informations permet d’apporter des données fiabilisées et des éléments d’appréciation précieux aux dialogues de gestion entre l’État et les opérateurs de l’hébergement, dans une logique de responsabilisation et de contractualisation pluriannuelle : le renseignement par les opérateurs deviendra obligatoire à compter de l’année 2018. La transformation en profondeur du secteur de l’hébergement va également se traduire à partir de 2018 par le passage progressif de l’ensemble des places d’hébergement déclarées financées par subvention représentant près de 50 % du parc d’hébergement sous le régime de l’autorisation et de la tarification. Cette nouvelle orientation permettra d’organiser la recomposition de l’offre par appels à projet et elle sera appuyée par la généralisation de la contractualisation pluriannuelle (CPOM) . Cette réforme a pour objectif d’harmoniser les conditions d’accueil, de garantir un accompagnement global et individualisé aux personnes accueillies tout en apportant l’assurance des financements aux opérateurs, ainsi qu’en facilitant l’adaptation des réponses aux besoins identifiés sur le territoire. Dans cette perspective, les réflexions engagées sur le statut unique se poursuivent. Par ailleurs, la fixation de « tarifs plafonds » établie à partir des groupes homogènes d’activité et de missions (GHAM) identifiés dans l’ENC pour les centres d’hébergement et de réinsertion sociale (CHRS) va être mise en place. Cette mesure permettra de renforcer la convergence tarifaire des établissements déjà en œuvre depuis quelques années en s’appuyant sur l’étude nationale des coûts.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Hébergement, parcours vers le logement et insertion des personnes vulnérables Programme n° 177 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ### Acteurs et pilotage du programme
 
@@ -691,7 +671,6 @@ Le pilotage du programme ainsi que l’animation interministérielle et partenar
 ### INDICATEUR 2.2 Écart type des coûts moyens régionaux d’une place en CHRS
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2018 Hébergement, parcours vers le logement et insertion des personnes OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 177 vulnérables 27 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -727,7 +706,6 @@ Dénominateur : nombre total de personnes de plus de 18 ans sorties de CHRS dans
 Source des données : la remontée d’informations est effectuée au moyen de l’enquête nationale dématérialisée CINODE (collecte d’informations par l’outil décisionnel) réalisée en début d’année pour le rapport annuel de performance de l’année N-1.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Hébergement, parcours vers le logement et insertion des personnes vulnérables Programme n° 177 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -765,7 +743,6 @@ Sous-indicateur 2 : Numérateur : nombre total de réponses positives des SIAO a
 Source des données : les données synthétisées pour la production de l’indicateur sont des données agrégées. La collecte des informations est réalisée par la Direction générale de la cohésion sociale dans le cadre de son enquête nationale sur les données au 31/12 de chaque année. Elle s’appuie sur l’obligation faite aux SIAO de renseigner un certain nombre d’indicateurs fixés au niveau national.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2018 Hébergement, parcours vers le logement et insertion des personnes OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 177 vulnérables 29 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -798,7 +775,6 @@ Source des données : ces données seront fournies par l’enquête nationale de
 La proportion de places en logement adapté par rapport au nombre de places d’hébergement est revue à la baisse compte tenu du niveau de réalisation en 2016. Cet infléchissement des cibles par rapport à l’objectif visé dans le cadre du PAP 2017 s’explique par le fait que malgré les bons résultats sur le volet logement en valeur absolue (+8 % entre 2015 et 2016), la hausse de l’hébergement dans des proportions relativement similaires (+9 %) ne permet pas de valoriser le rapport logement adapté / hébergement. Malgré une augmentation très importante du parc en logement adapté, la progression des places en hébergement continue d’évoluer fortement pour faire face aux demandes de mises à l’abri. Les cibles 2018 à 2020 sont en hausse afin de traduire les objectifs du plan « Logement adapté ».
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Hébergement, parcours vers le logement et insertion des personnes vulnérables Programme n° 177 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ### OBJECTIF N° 2
 
@@ -844,7 +820,6 @@ Dénominateur : montant total des crédits de l’unité budgétaire « CHRS » 
 Sources des données : recensement DGCS auprès des directions départementales de la cohésion sociale (DDCS) et des directions départementales de la cohésion sociale et de la protection des populations (DDCSPP), enquête CINODE pour le RAP de l’année N-1.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2018 Hébergement, parcours vers le logement et insertion des personnes OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 177 vulnérables 31 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -883,7 +858,6 @@ Source des données : arrêté fixant les dotations régionales, exécution des 
 La cible prévisionnelle 2017 a été calculée à partir du réalisé 2016, soit une baisse de 10€. En revanche compte tenu de la fixation de « tarifs plafonds » établie à partir des groupes homogènes d’activité et de missions (GHAM) identifiés dans l’ENC pour les centres d’hébergement et de réinsertion sociale (CHRS) qui sera mise en place dès 2018, les cibles prévisionnelles 2018 à 2020 intègrent une hypothèse de baisse de 8 % et de 6 % sur 2 ans pour atteindre un écart-type à hauteur de 1 700€ en 2020. Cette mesure permettra de renforcer la convergence tarifaire des établissements déjà en œuvre depuis quelques années en s’appuyant sur l’étude nationale des coûts qui sera de facto rendue obligatoire à partir de 2018.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Hébergement, parcours vers le logement et insertion des personnes vulnérables Programme n° 177 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -912,7 +886,6 @@ La cible prévisionnelle 2017 a été calculée à partir du réalisé 2016, soi
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2018 Hébergement, parcours vers le logement et insertion des personnes PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 177 vulnérables 33 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -939,7 +912,6 @@ La cible prévisionnelle 2017 a été calculée à partir du réalisé 2016, soi
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Hébergement, parcours vers le logement et insertion des personnes vulnérables Programme n° 177 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 <!-- tableau id=p034-t237 pages=34 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -955,7 +927,6 @@ La cible prévisionnelle 2017 a été calculée à partir du réalisé 2016, soi
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2018 Hébergement, parcours vers le logement et insertion des personnes PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 177 vulnérables 35 -->
 
 ### DÉPENSES FISCALES1
 
@@ -992,17 +963,14 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Hébergement, parcours vers le logement et insertion des personnes vulnérables Programme n° 177 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2018 Hébergement, parcours vers le logement et insertion des personnes PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 177 vulnérables 35 -->
 
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable.
 
 [^2]: 2 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2017 ou 2016) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2018 Hébergement, parcours vers le logement et insertion des personnes JUSTIFICATION AU PREMIER EURO Programme n° 177 vulnérables 37 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1018,7 +986,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Hébergement, parcours vers le logement et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1044,7 +1011,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2018 Hébergement, parcours vers le logement et insertion des personnes JUSTIFICATION AU PREMIER EURO Programme n° 177 vulnérables 39 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1076,7 +1042,6 @@ Les crédits du programme permettent principalement de financer, en partenariat 
 La loi n° 2013-1278 du 29 décembre 2013 de finances pour 2014 a réformé la tarification du fonctionnement des aires d’accueil des gens du voyage, jusqu’alors forfaitaire. Le décret n°2014-1742 du 30 décembre 2014 et l’arrêté interministériel du 30 décembre 2014 portant application des articles R. 851-2, R.851-5, R.851-6 ont ainsi permis qu’à compter du 1er janvier  2015, le financement des aires tienne compte de leur occupation effective avec l’introduction d’une part variable.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Hébergement, parcours vers le logement et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 <!-- tableau id=p040-t168 pages=40 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1114,7 +1079,6 @@ En 2018, les crédits destinés à cette dépense sont budgétés à hauteur de 
 L’allocation de logement temporaire 2 (« ALT 2 »)est versée aux gestionnaires selon une part modulable, déterminée en fonction du niveau d’occupation de l’aire afin de renforcer l’incitation financière des gestionnaires à développer l’attractivité des aires. L’ALT 2 fait l’objet d’une réforme entrant en vigueur au 1 er janvier 2018, réforme qui vise à ajuster les paramètres de calcul du dispositif. Les dépenses d’ALT 2 sont réparties entre l’État (programme 177) et la sécurité sociale.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2018 Hébergement, parcours vers le logement et insertion des personnes JUSTIFICATION AU PREMIER EURO Programme n° 177 vulnérables 41 -->
 
 L’enveloppe prévue pour couvrir le montant des dépenses à la charge de l’État selon ces nouvelles modalités s’élève ainsi à 15,3 M€.
 
@@ -1150,7 +1114,6 @@ Les dispositifs du secteur dit « Accueil, Hébergement, Insertion » (AHI) sont
 - offrir un accompagnement social individualisé pour permettre une insertion sociale durable à des populations hébergées souvent très marginalisées.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Hébergement, parcours vers le logement et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### CAPACITÉS FINANCÉES
 
@@ -1183,7 +1146,6 @@ Le pilotage de cette politique s’appuie sur l’approfondissement des outils d
 Le renforcement du pilotage de l’État suppose également d’avoir une connaissance objectivée des activités, de la qualité et des coûts de prestations proposées aux personnes. Le référentiel national des prestations et l’étude nationale des coûts (ENC) constitue un socle de référence pour définir au plus près des bénéficiaires les prestations qui sont servies par les associations et déterminer leur coût réel : le renseignement du référentiel sera rendu obligatoire dès 2018.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2018 Hébergement, parcours vers le logement et insertion des personnes JUSTIFICATION AU PREMIER EURO Programme n° 177 vulnérables 43 -->
 
 <!-- tableau id=p043-t156 pages=43 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1226,7 +1188,6 @@ Le dispositif d’hébergement d’urgence et les CHRS feront l’objet en 2018 
 Les crédits financent le fonctionnement du parc d’hébergement pour les personnes sans domicile, dans le respect des principes d’inconditionnalité de l’accueil et de continuité de la prise en charge (article L. 345-2-2 du code de l’action sociale et des familles). Ces places accueillent tous les publics sans condition autre que le fait d’être dans une situation de détresse médicale, psychologique ou sociale (publics en situation de rupture récente, grands exclus, travailleurs pauvres, etc.).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Hébergement, parcours vers le logement et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Les crédits sont répartis entre le financement :
 
@@ -1257,7 +1218,6 @@ Les CHRS constituent des établissements sociaux autorisés au sens de l’artic
 - le soutien et l’accompagnement social dans ou en dehors des murs de l’établissement ;
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2018 Hébergement, parcours vers le logement et insertion des personnes JUSTIFICATION AU PREMIER EURO Programme n° 177 vulnérables 45 -->
 
 - l’adaptation à la vie active et l’insertion sociale et professionnelle.
 
@@ -1294,7 +1254,6 @@ Les crédits 2018 sont en hausse de près de 20,6 % par rapport à ceux prévus 
 Ce dispositif permet d’aider des associations ou des organismes de logement social à prendre à bail des logements du parc privé et à les sous-louer à un tarif social à des ménages défavorisés, notamment des ménages hébergés en capacité d’occuper un logement. La dépense couvre le différentiel entre un loyer social et le prix du marché (en sous-location), ainsi que les charges de fonctionnement des opérateurs (prospection, prise à bail, gestion sociale, équipement des logements) et l’accompagnement social des ménages bénéficiaires, ceux-ci ayant vocation à court terme à occuper un logement autonome.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Hébergement, parcours vers le logement et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 A fin 2016, 28 656 places sont ainsi financées, soit 3 081 places supplémentaires par rapport à fin 2015.
 
@@ -1323,7 +1282,6 @@ Cette enveloppe de crédits est dédié au financement d’actions spécifiques 
 Par ailleurs, cette action financera l’expérimentation visant à la mise en place de plateformes d’accompagnement départementales. Celles-ci auront pour mission de rapprocher les différents acteurs locaux et de mieux coordonner leurs actions d’accompagnement dans le logement des ménages, dans le cadre de la politique du « logement d’abord ». Ces crédits contribuent enfin au financement d’actions telles que l’accompagnement social dans le cadre d’une réadaptation sociale et de formation pour des publics spécifiques (femmes isolées, jeunes en errance ou sortant de prison, travailleurs pauvres) et pour des publics migrants.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2018 Hébergement, parcours vers le logement et insertion des personnes JUSTIFICATION AU PREMIER EURO Programme n° 177 vulnérables 47 -->
 
 ACTION N° 14 0,5 %
 
@@ -1365,7 +1323,6 @@ Enfin, le secteur associatif est un acteur essentiel des politiques de lutte con
 Un montant de 0,2 M€ est inscrit, en dépense de fonctionnement, au titre, notamment, d’une dotation « contentieux » pour le paiement de frais de justice ou de condamnation en lien avec les actions du programme.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Hébergement, parcours vers le logement et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Les dépenses d’intervention se décomposent quant à elle de la façon suivante :
 
@@ -1392,7 +1349,6 @@ Les crédits permettent d’accompagner la démarche, coordonnée par la Fédér
 Onze régions, pourvues de fédérations locales, bénéficient de ces crédits.
 
 <!-- p. 49 -->
-<!-- entete-page: PROGRAMME 109 -->
 
 # Aide à l'accès au logement
 
@@ -1410,7 +1366,6 @@ Onze régions, pourvues de fédérations locales, bénéficient de ces crédits.
 <!-- /sommaire -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Aide à l'accès au logement Programme n° 109 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1437,7 +1392,6 @@ Deux autres mesures relatives aux aides personnelles au logement sont portées d
 ### Le nouveau dispositif de sécurisation Visale, entièrement financé par Action Logement, propose un contrat de cautionnement aux ménages souhaitant entrer dans un logement du parc privé, sous certaines conditions de
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2018 PROJET ANNUEL DE PERFORMANCES Aide à l'accès au logement Programme n° 109 51 -->
 
 solvabilité, malgré une situation considérée par les bailleurs comme fragile. Depuis l’automne 2016, il s’adresse à l’ensemble des jeunes de moins de 30 ans, y compris les étudiants (à l’exception des étudiants non boursiers encore rattachés au foyer fiscal de leurs parents), ainsi qu’à l’ensemble des salariés entrant dans un emploi, sous réserve de contributions financières pour les entreprises hors secteur assujetti à la participation des employeurs à l’effort de construction - PEEC (établissements publics, secteur agricole). Au 30 juin 2017, 15 941 contrats Visale ont été émis pour 45 960 visas certifiés. 73 % des bénéficiaires sont des jeunes de moins de 30 ans et 14 % sont accompagnés dans le cadre de l’intermédiation locative.
 
@@ -1462,7 +1416,6 @@ Ces actions sont menées en coordination avec les outils pilotés par les consei
 Enfin, l’État, garant de la mise en œuvre du droit au logement, veille tout particulièrement à la mobilisation de l’ensemble des contingents de logements sociaux des différents réservataires, afin de faciliter l’accès à un logement aux personnes déclarées prioritaires par les commissions de médiation DALO et aux sortants d’hébergement.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Aide à l'accès au logement Programme n° 109 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 La mise en œuvre des actions spécifiques au programme est assurée par :
 
@@ -1479,7 +1432,6 @@ La mise en œuvre des actions spécifiques au programme est assurée par :
 ### INDICATEUR 1.1 Taux d'effort net médian des ménages en locatif ordinaire ou en accession selon la configuration familiale et le type de parc
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Aide à l'accès au logement Programme n° 109 53 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1535,7 +1487,6 @@ Les charges retenues pour le calcul sont les charges forfaitaires utilisées dan
 - les foyers logement, Crous, maisons de retraite et centres de long séjour qui présentent des caractéristiques particulières.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Aide à l'accès au logement Programme n° 109 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 L‘indicateur ci-dessus permet non seulement de refléter les effets des actualisations des différents facteurs pris en compte dans le calcul des aides personnelles au logement (APL), mais aussi de refléter les évolutions conjuguées des loyers et charges réels ainsi que des ressources réelles des allocataires. Les aides personnelles au logement ont pour finalité de diminuer les dépenses de logement (loyers + charges locatives ou mensualités d’emprunt) des ménages disposant de revenus modestes. Il importe donc, au travers de cet indicateur, de pouvoir mesurer leur impact  en calculant le taux d’effort consenti par les ménages, après versement des aides. Un taux d’effort peu élevé et stable dans le temps (voire en diminution) traduit une efficacité pérenne des aides personnelles.
 
@@ -1554,7 +1505,6 @@ Paradoxalement, le parc public a été impacté par une légère hausse des taux
 Seule une reprise économique durable se traduisant par un retour à l’emploi des allocataires touchés par le chômage serait à même de faire perdurer la baisse des taux d’efforts. L’hypothèse prudente d’un tendanciel de baisse faible mais continue du taux d’effort se base sur les prévisions conjoncturelles de l’INSEE et de la Banque de France.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Aide à l'accès au logement Programme n° 109 55 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1583,7 +1533,6 @@ Seule une reprise économique durable se traduisant par un retour à l’emploi 
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Aide à l'accès au logement Programme n° 109 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1610,7 +1559,6 @@ Seule une reprise économique durable se traduisant par un retour à l’emploi 
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Aide à l'accès au logement Programme n° 109 57 -->
 
 <!-- tableau id=p057-t237 pages=57 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1625,7 +1573,6 @@ Seule une reprise économique durable se traduisant par un retour à l’emploi 
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Aide à l'accès au logement Programme n° 109 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ### DÉPENSES FISCALES3
 
@@ -1659,7 +1606,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^4]: 4 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2017 ou 2016) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Aide à l'accès au logement Programme n° 109 59 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1689,7 +1635,6 @@ Cette prévision pour 2018 tient notamment compte de l’effet des mesures prév
 - la non application de la révision annuelle du barème de calcul des APL et la non réalisation de la révision annuelle des loyers plafonds applicables dans le parc social pour l’année 2018.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Aide à l'accès au logement Programme n° 109 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1715,7 +1660,6 @@ Cette prévision pour 2018 tient notamment compte de l’effet des mesures prév
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Aide à l'accès au logement Programme n° 109 61 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1751,7 +1695,6 @@ L’aide personnalisée au logement (APL), créée par la loi n° 77-1 du 3 janv
 - dans le secteur locatif : les logements ou les logements-foyers conventionnés, financés par des prêts locatifs à usage social (PLUS), des prêts locatifs sociaux (PLS) ou des prêts PAP ou PC locatifs, les logements conventionnés à l’occasion de l’attribution de subventions à l’amélioration (prime à l’amélioration des logements à usage locatif et à occupation sociale – PALULOS – ou subventions de l’Agence nationale de l’habitat) ainsi que les logements existants, conventionnés sans travaux, appartenant à des organismes d’habitation à loyer modéré ou des sociétés d’économie mixte ou appartenant à d’autres bailleurs lorsque les logements ont bénéficié avant 1977 des anciennes aides de l’État.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Aide à l'accès au logement Programme n° 109 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Depuis 2016, le financement de l’ensemble de ces aides est assuré par le Fonds national d’aide au logement (FNAL), principalement financé par l’État sur les crédits du présent programme et par une cotisation des employeurs (cf. Tableau 1 pour la répartition des financements des aides en 2016).
 
@@ -1808,7 +1751,6 @@ Les tableaux ci-dessous présentent, de façon synthétique, les chiffres-clés 
 [^5]: 5 528 M€ de droits 2015 au titre de l’allocation de logement à caractère familial (ALF) ont été versés en 2016. Ce montant correspond à des droits comptabilisés en décembre 2015 payés à terme échu au mois de janvier 2016, ainsi qu’à des indus et des rappels sur des droits 2015 régularisés en cours d’année 2016, et qui sont donc pris en charge par le Fond national des prestations familiales (FNPF)
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Aide à l'accès au logement Programme n° 109 63 -->
 
 ### Contribution de l’État au financement du fonds national d’aide au logement.
 
@@ -1864,7 +1806,6 @@ Modalités de financement du FNAL : Conformément à l’article L. 351-7 du cod
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Aide à l'accès au logement Programme n° 109 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Ainsi, afin d’assurer l’équilibrer le FNAL, la contribution de l’État au fonds s’élève pour 2018 à 13 538 M €, en baisse de 1,9 Md € par rapport au montant de la LFI 2017.
 
@@ -1892,7 +1833,6 @@ En 2016, la part des consultations relatives à la location reste majoritaire m�
 Les collectivités territoriales et leurs établissements publics, qui sont amenés à participer de plus en plus directement à la mise en œuvre de la politique du logement, font également appel aux ADIL pour s’approprier les outils réglementaires et mettre en place des dispositifs locaux (traitement de l'insalubrité, aides à l'accession, contribution aux plans départementaux d'action pour le logement des personnes défavorisées, prévention des expulsions, etc.).
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Aide à l'accès au logement Programme n° 109 65 -->
 
 Les ADIL participent à la mise en œuvre du droit au logement opposable (DALO). Certaines d’entre elles (Hérault, Seine-Saint-Denis, Val-de-Marne entre autres) apportent en effet leur expertise juridique, économique et financière pour l’instruction des dossiers soumis à la commission de médiation, sans toutefois porter atteinte à leur mission première d’information et de conseil.
 
@@ -1930,7 +1870,6 @@ Le premier dispositif, dit « GRL1 », a fait l’objet d’une refonte fin 2009
 La « GRL 2 » est proposée aux bailleurs par les entreprises d’assurances. Le cahier des charges conduit à accepter tout locataire, dès lors qu’il présente un taux d’effort (rapport entre d’une part le montant du loyer, des charges et taxes locatives, et d’autre part le montant des ressources, y compris le cas échéant les aides personnelles au logement) inférieur ou égal à 50 %, indépendamment de sa situation professionnelle et sociale. Le surcroît de risque généré par l’élargissement des locataires couverts par rapport à la norme en matière de taux d’effort est intégralement financé, en fonction du type de public concerné, soit par Action logement (principalement les salariés relevant du secteur assujetti à la PEEC), soit par l’État (notamment les chômeurs de plus de 30 ans, les bénéficiaires de minima sociaux, les retraités et les non-salariés). Ce financement permet d’abaisser de manière significative les critères d’accessibilité financière des candidats locataires et de les dispenser d’apporter des cautions. En outre, les sinistres donnent lieu, si nécessaire, à des modalités de recouvrement adaptées et à un accompagnement social par l’Association pour l'accès aux garanties locatives (APAGL), qui gère le dispositif pour Action logement.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Aide à l'accès au logement Programme n° 109 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Conformément à la convention quinquennale État-UESL-Action Logement du 2 décembre 2014, la GRL a été remplacée début 2016 par un nouveau dispositif de sécurisation entièrement financé par Action Logement, appelé VISALE (Visa pour le Logement et l’Emploi). L’APAGL a mis fin à la GRL en résiliant les conventions partenariales entre les assurances et l’APAGL : depuis le 1er janvier 2016, aucun nouveau contrat GRL ne peut être souscrit. Toutefois par dérogation, un décret a permis en 2016, aux assureurs de renouveler les contrats en cours pour une année supplémentaire.
 
@@ -1957,7 +1896,6 @@ Les crédits de cette action contribuent au financement de la GRL pour les contr
 - un ultime renouvellement possible des contrats GRL en cours courant 2016 pour une année. Les dépenses associées à la GRL devraient diminuer progressivement jusqu’en 2020.
 
 <!-- p. 67 -->
-<!-- entete-page: PROGRAMME 135 -->
 
 # Urbanisme, territoires et amélioration de l'habitat
 
@@ -1976,7 +1914,6 @@ Les crédits de cette action contribuent au financement de la GRL pour les contr
 <!-- /sommaire -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2009,7 +1946,6 @@ Par ailleurs, le programme de logements très sociaux à bas niveau de quittance
 ### Au-delà des aides accordées par le FNAP, des prêts bonifiés à parité par Action logement et le fonds d’épargne de la Caisse des dépôts et consignations (CDC), dit prêts de haut de bilan, pour un montant total de 2 Md€, apporteront des
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2018 Urbanisme, territoires et amélioration de l'habitat PROJET ANNUEL DE PERFORMANCES Programme n° 135 69 -->
 
 ressources supplémentaires aux organismes de logement social pour accélérer les programmes de production et de rénovation de logements sociaux entre 2017 et 2019. Dans le cadre de la réforme des aides personnelles au logement et de la politique des loyers dans le parc social prévue par le projet de loi de finances pour 2018, s’ajouteront également des mesures spécifiques portant sur la stabilisation du taux de livret A, l’allongement de la maturité des prêts en cours et le renforcement des suppléments de loyers de solidarité.
 
@@ -2028,7 +1964,6 @@ Une convention précisant les modalités d’intervention d’Action logement a 
 Les collectivités locales jouent également un rôle très important dans le développement et l’amélioration de l’offre de logement, notamment les établissements publics de coopération intercommunale (EPCI) et les conseils départementaux, auxquels peut être déléguée la délivrance des aides de l’État en faveur du logement locatif social et de l’Agence nationale de l’habitat pour l’amélioration du parc privé. Cette délégation intervient dans le cadre d’une convention conclue avec l’État fixant les objectifs à atteindre et les moyens financiers correspondants. La loi du 27 janvier 2014 et la loi ALUR ont permis aux métropoles et aux autres EPCI délégataires des aides à la pierre d’élargir le champ des compétences de l’État qui peut leur être délégué (hébergement, veille sociale, garantie du droit au logement et gestion du contingent préfectoral, réquisition, aliénation du parc social). Les intercommunalités deviennent ainsi des acteurs centraux pour la mise en œuvre sur leur territoire de leur politique locale de l’habitat fondée sur leur programme local de l’habitat (PLH) qui précise les actions prévues sur 6 ans, depuis l’identification des besoins et l’observation des marchés locaux, jusqu’aux politiques d’attribution et la gestion de la demande de logements sociaux, en passant par le développement de l’offre, la rénovation du parc existant et la lutte contre le logement indigne. Elles doivent ainsi mettre en œuvre sur les territoires des dynamiques ambitieuses susceptibles de répondre aux besoins recensés localement. À cet égard, le PLH a une portée directement opérationnelle mais n’est pas opposable ; son articulation avec le PLU(i), qui fixe les règles du sol, est décisive. La loi relative à l'égalité et à la citoyenneté a facilité cette articulation et renforcé cette intégration en assouplissant la procédure d’élaboration du PLUi tenant lieu de PLH.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ### Plusieurs dispositifs fiscaux permettent par ailleurs de soutenir la construction et l’amélioration de l’habitat
 
@@ -2055,7 +1990,6 @@ Cette lutte contre la précarité énergétique est notamment portée, dans le p
 Le prêt de haut de bilan mis en place en 2016 a été également utilisé pour soutenir les organismes de logement social qui s’engageront à accentuer l’effort de rénovation énergétique et thermique de leur parc de logements sociaux entre 2016 et 2019.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2018 Urbanisme, territoires et amélioration de l'habitat PROJET ANNUEL DE PERFORMANCES Programme n° 135 71 -->
 
 L’ensemble de ces mesures, auxquelles s’ajoutent les actions en matière de recherche et d’innovation, le respect de la réglementation thermique 2012 et la mobilisation des professionnels du bâtiment, participent à la politique de développement durable menée par l’État, tout en contribuant à préserver le pouvoir d’achat des ménages. Les acteurs sont engagés dans des travaux pour définir la performance environnementale des bâtiments et la méthode d’analyse en cycle de vie, prenant en compte les émissions de gaz à effet de serre et les impacts environnementaux des bâtiments, en cohérence avec la loi sur la transition énergétique pour la croissance verte. Enfin, le Gouvernement poursuit l’objectif de la digitalisation du secteur du logement « du terrain au logement habité » grâce à la généralisation de la construction BIM à l’horizon de la fin du quinquennat.
 
@@ -2086,7 +2020,6 @@ L’État continuera, à travers les règles d’urbanisme et les politiques d�
 - de piloter le dispositif de mobilisation du foncier public et en particulier avec le soutien de la Commission Nationale pour l’Aménagement, l’Urbanisme et le Foncier, pour produire des logements et notamment des logements sociaux dans les territoires qui n’en disposent pas suffisamment.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 Si les collectivités locales sont responsables de l’urbanisme et de l’aménagement de leur territoire, l’État les soutient notamment en matière de planification, pour un développement durable des villes et des territoires. Comme évoqué plus haut, l’État a créé sur certains territoires d’importance nationale des établissements publics d’aménagement (EPA), ainsi que des opérations d’intérêt national (OIN) qui doivent contribuer à leur développement.
 
@@ -2118,7 +2051,6 @@ L’Agence nationale de contrôle du logement social (ANCOLS), chargée de contr
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2018 Urbanisme, territoires et amélioration de l'habitat PROJET ANNUEL DE PERFORMANCES Programme n° 135 73 -->
 
 ### OBJECTIF 4 Soutenir l’accession sociale à la propriété
 
@@ -2135,7 +2067,6 @@ L’Agence nationale de contrôle du logement social (ANCOLS), chargée de contr
 ### INDICATEUR 6.2 Développement des pôles urbains d'intérêt national
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2168,7 +2099,6 @@ Les aides accordées par l’État, qu'elles soient ciblées en direction de pop
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Urbanisme, territoires et amélioration de l'habitat Programme n° 135 75 -->
 
 Précisions méthodologiques
 
@@ -2200,7 +2130,6 @@ Précisions méthodologiques
 Source des données : ministère de la cohésion des territoires/DGALN Mode de calcul : chaque sous-indicateur est calculé selon le mode suivant : Numérateur : nombre de logements sociaux financés dans la zone considérée Dénominateur : nombre total de logements sociaux financés. Les logements financés correspondent aux décisions de financement prises dans l’année. Sont comptabilisés, au niveau national, l’ensemble des logements financés au titre du logement locatif social (hors logements financés par l’ANRU) , à savoir : les PLUS (y compris PLUS-CD et PALULOS communales), les PLAI, le produit spécifique hébergement et les PLS (hors PLS de l’Association foncière logement).
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 Les zones A, B1, B2 et C auxquelles l’indicateur fait référence correspondent au zonage du dispositif fiscal en faveur de l’investissement locatif (ar rêté du 19 décembre 2003 modifié par l’arrêté du 1er août 2014) et sont fonction de la tension du marché immobilier. A noter que la mise à jour du zonage peut influer sur l’amélioration, ou la dégradation, des indicateurs de financement du logement social.
 
@@ -2247,7 +2176,6 @@ Le nombre de bénéficiaires logés, ayant refusé l’offre qui leur avait ét�
 La poursuite de la mobilisation des contingents réservés de l’État et des autres réservataires en faveur des publics reconnus PU DALO ainsi que la mise en œuvre de la réforme des attributions prévue dans le cadre de la loi Égalité et Citoyenneté devraient permettre d’augmenter le nombre de relogements et donc le nombre de personnes n’étant plus à reloger ce qui devrait améliorer l’indicateur.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Urbanisme, territoires et amélioration de l'habitat Programme n° 135 77 -->
 
 ### OBJECTIF N° 2
 
@@ -2260,7 +2188,6 @@ C’est pour une mise en œuvre renforcée de ce texte que le gouvernement a adr
 Enfin, la loi relative à l’égalité et à la citoyenneté du 27 janvier 2017 vise à favoriser une application homogène du dispositif SRU, à mieux articuler l’action de l’État vis à vis des communes en retard de développement de l’offre de logements sociaux et à préciser les conditions de mobilisation des outils devant permettre leur production effective. En outre, ces dispositions auront pour effet de recentrer l’application du dispositif SRU sur les territoires où la pression sur la demande de logement social le justifie réellement et d’éviter qu’il ne trouve à s’appliquer dans des communes éloignées des bassins de vie et d’emploi par une desserte insuffisante en transport en commun. Ainsi, en améliorant l’opérationnalité des dispositifs existants, la mise en œuvre de ces dispositions favorisera une meilleure répartition de l’effort national, dans le cadre d’un dispositif SRU cohérent avec les contextes locaux.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ### INDICATEUR 2.1
 
@@ -2294,7 +2221,6 @@ En 2018, le nombre de communes soumises au dispositif SRU devrait subir en sus u
 S’agissant du parc privé, la politique de l’habitat est principalement orientée vers la lutte contre l’habitat indigne, la lutte contre la précarité énergétique, ainsi que vers la prévention et le traitement des copropriétés dégradées ou fragiles. En diminuant le coût des travaux restant à la charge des propriétaires, les aides accordées par l’Agence nationale de l'habitat (ANAH) aux propriétaires occupants, aux bailleurs et aux syndicats de copropriétaires jouent un rôle déterminant dans la décision de réaliser les travaux. Les aides apportées par l’Agence sont prioritairement ciblées vers les axes d’interventions stratégiques précités. L’articulation de ces interventions avec celles des collectivités territoriales est également fondamentale, compte tenu de l’importance de la synergie des actions conduites et des moyens financiers qu’elles apportent en complément de ceux de l’ANAH, ainsi que du rôle joué par leurs services sociaux et/ou de santé.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Urbanisme, territoires et amélioration de l'habitat Programme n° 135 79 -->
 
 La loi n° 2000-1208 du 13 décembre 2000 relative à la solidarité et au renouvellement urbains (loi « SRU ») a défini la notion de logement décent et fait de la lutte contre l’habitat indigne un objectif fort de la politique du logement. La loi n° 2009-323 du 25 mars 2009 de mobilisation pour le logement et de la lutte contre les exclusions a précisé la définition juridique de l'habitat indigne et renforcé les dispositifs d'action de l'Anah. La lutte contre l‘habitat indigne est mise en œuvre grâce à l'articulation de procédures coercitives et d'actions incitatives : traitement de l’habitat insalubre ou dangereux et du risque de saturnisme infantile, mise en sécurité des équipements communs, amélioration de l'habitat très dégradé, lutte contre le surpeuplement accentué et les hôtels meublés vétustes que leurs services effectifs et leurs conditions d’occupation rendent indignes, réalisation de travaux d'office, actions foncières, etc. La prévention et le redressement des copropriétés dégradées constituent également un enjeu majeur de la politique d’amélioration du parc privé et une préoccupation croissante des politiques de l’habitat qui suppose d’agir sur la gouvernance et la santé financière de ces ensembles. C’est notamment l’un des objectifs poursuivi par la loi n° 2014-366 du 24 mars 2014 pour l'accès au logement et un urbanisme rénové (loi « ALUR »). Elle suppose également d’accompagner et d’aider les copropriétaires dans la réalisation des travaux nécessaires pour remédier aux dysfonctionnements et dégradations de leurs immeubles. Parmi les facteurs qui influent fortement sur les conditions de vie, ainsi que sur la facture énergétique globale, la consommation énergétique et le confort thermique des logements sont également des enjeux essentiels pour les ménages, qui peinent parfois à payer leurs factures d’énergie. Pour cette raison, a été instauré en 2010 le programme « Habiter mieux » piloté par l’ANAH dont l’activité essentielle était prioritairement orientée jusque 2016 vers les propriétaires occupants en situation de précarité énergétique et qui a été ouvert depuis le 1 er janvier 2017 à la rénovation thermique des copropriétés fragiles.
 
@@ -2319,7 +2245,6 @@ Sous-indicateur «Taux de logements financés par l’Anah dans le cadre de la l
 Sous-indicateur « Taux de logements financés par l’Anah en copropriété » Source des données : les données sont fournies à la DGALN par l’Anah à partir de l’application OP@L. Classeur statistique sous Infocentre
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 Mode de calcul : l’indicateur est calculé par le ratio suivant : Numérateur : nombre de logements aidés par l’Anah via une subvention accordée au syndicat de copropriété ou aide individuelle aux copropriétaires occupants (PO) ou bailleurs (PB) Dénominateur : nombre total de logements financés par l’Anah la même année.
 
@@ -2350,7 +2275,6 @@ Cet objectif vise à rendre compte de la politique menée en matière d’access
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Urbanisme, territoires et amélioration de l'habitat Programme n° 135 81 -->
 
 Précisions méthodologiques
 
@@ -2377,7 +2301,6 @@ L’objectif ambitieux du Gouvernement est de réduire par deux en cinq ans des 
 Dans le parc social, la Caisse des dépôts et consignations proposera aux organismes de logements sociaux des prêts à taux concessionnels destinés à accélérer la rénovation de ces logements pour un montant total de 3 milliards d’euros supplémentaires sur la durée du quinquennat. Ce dispositif permettrait de rénover 100 000 logements par an, soit 500 000 logements sur la durée du quinquennat.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ### INDICATEUR 5.1 Part des dépenses énergétiques relatives au chauffage dans la consommation énergétique globale des logements
 
@@ -2413,7 +2336,6 @@ Dans le respect des compétences des collectivités territoriales, l’État vei
 - en menant, enfin, les démarches de planification qui sont de sa responsabilité ou auxquelles il est associé.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Urbanisme, territoires et amélioration de l'habitat Programme n° 135 83 -->
 
 La maîtrise du développement urbain repose en premier lieu sur les documents de planification territoriaux. En particulier, l’élaboration des schémas de cohérence territoriale (SCoT) à la bonne échelle territoriale traduit le dynamisme des politiques locales relatives à l’aménagement et au développement durable, et l’engagement soutenu des services de l’État dans ce sens. Elle est un enjeu particulièrement important pour l’État. Cette maîtrise du développement urbain repose également sur la planification opérationnelle à travers l’élaboration de plans locaux d’urbanisme intercommunaux (PLUi). Ce document d’urbanisme, renforcé par la loi ALUR du 24 mars 2014, est le niveau de planification le plus adapté pour élaborer un projet de territoire, susciter et encadrer les aménagements et constructions. Le PLUi permet la complémentarité plutôt que la concurrence et est à ce titre le premier outil de lutte contre la consommation excessive d'espace. Il donne aux collectivités concernées les moyens de s’appuyer sur une ingénierie de qualité et permet des économies dans son élaboration et sa gestion. Il prend mieux en compte les besoins en logements et permet d'y apporter des réponses plus adaptées et opérationnelles. De même, la constitution (ou la reconstitution) de pôles de développement urbain sur des sites stratégiques est un enjeu économique et social pour le rayonnement national et européen ou pour la constitution des grandes métropoles. Grâce à la mobilisation d’établissements publics d’aménagement, l’intervention de l’État, dans un cadre partenarial établi avec les collectivités territoriales concernées, constitue un levier important sur les investissements immobiliers privés. En particulier, cet effet de levier doit se traduire par la création d’emplois et la production significative de logements, facteurs clefs de développement des territoires concernés. Les critères d’évaluation de la performance de la dépense publique sont déclinés, en termes d’objectifs, sur chacun des sites, en les modulant selon les enjeux qui s’y attachent.
 
@@ -2453,7 +2375,6 @@ ou pour lequel un PLUI est en cours d’élaboration, (y compris les PLUI valant
 Dénominateur :     population de la France.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2497,7 +2418,6 @@ Source des données : Ministère de la transition écologique et solidaire / CGD
 - Dénominateur : population INSEE pour l’année n-2 (soit l’année la plus récemment connue), sur le même périmètre divisé par 1000. Le périmètre concerné porte sur les communes relevant en tout ou partie des 11 pôles existant actuellement. Depuis 2017, leur nombre de communes est passé de 200 à 177 suite à la fusion de l’EPA Plaine de France et de Grand Paris Aménagement (retrait de 40 communes) et l’extension du périmètre d’intervention de l’EPA Marne (ajout de 17 communes). En s’étalonnant à 1 000 habitants, ce sous-indicateur permet de comparer le résultat des communes dotées d’un EPA à celui constaté ou visé sur la France entière (soit 500 000 logements rapportés à la population, correspondant à 7,7 logements pour 1000 habitants). Pour les EPA franciliens, il est également possible de prendre en compte le résultat moyen en Île-de-France (soit, pour les 70 000 logements 5,9 logements pour 1000 habitants).
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Urbanisme, territoires et amélioration de l'habitat Programme n° 135 85 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2510,7 +2430,6 @@ Depuis mars, les seules données actualisées par l’INSEE sont celles du recen
 En conclusion, dans l’attente d’un travail de prévision plus élaboré sur cet indicateur,  la prévision 2018 reprend la prévision 2017, mais  demeure donc en retrait par rapport à la cible, S’agissant du logement , les statistiques produites par le MTES/CGDD sur les cinq premiers mois de 2017permettent de constater un maintien du niveau du nombre de logements autorisés au niveau national par rapport à 2016 (soit une moyenne de 38 262 logements par mois contre 38 270 par mois en 2016). Les prévisions pour 2017 pour les communes dotées d’un EPA sont actualisées dans les mêmes conditions et donc maintenues à 8 logements pour 1 000 habitants, demeurant plus ambitieuses que les prévisions nationales qui pourraient, selon la même méthode, atteindre 6,8 logements pour 1 000 habitants. Ce maintien du niveau de la construction conduit à maintenir la prévision 2018 à la même hauteur. La cible établie pour 2020 est maintenue en concordance avec les objectifs annuels assignés au niveau national de 500 000 logements , soit 7,7 logements pour 1 000 habitants. Ce chiffre pourrait être actualisé en fonction de la mise en œuvre de nouvelles politiques publiques en faveur du logement.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2547,7 +2466,6 @@ En conclusion, dans l’attente d’un travail de prévision plus élaboré sur 
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Urbanisme, territoires et amélioration de l'habitat Programme n° 135 87 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2582,7 +2500,6 @@ En conclusion, dans l’attente d’un travail de prévision plus élaboré sur 
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 <!-- tableau id=p088-t237 pages=88 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2604,7 +2521,6 @@ En conclusion, dans l’attente d’un travail de prévision plus élaboré sur 
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Urbanisme, territoires et amélioration de l'habitat Programme n° 135 89 -->
 
 ### DÉPENSES FISCALES6
 
@@ -2671,20 +2587,16 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Urbanisme, territoires et amélioration de l'habitat Programme n° 135 89 -->
 
 [^6]: 6 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 [^7]: 7 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2017 ou 2016) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Urbanisme, territoires et amélioration de l'habitat Programme n° 135 95 -->
 
 <!-- tableau id=p095-t147 pages=95 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT (2)
@@ -2711,7 +2623,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2759,7 +2670,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2018 Urbanisme, territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 97 -->
 
 <!-- tableau id=p097-t168 pages=97 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -2778,7 +2688,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -2818,7 +2727,6 @@ La réalisation des opérations de logements locatifs sociaux s’étalant sur p
 L’échéancier de paiement ici présenté constitue une estimation provisoire, qui pourra être révisée au regard notamment des exécutions à venir, du niveau des financements apportés au Fonds national des aides à la pierre (FNAP) et des budgets qu’adoptera son conseil d’administration.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2018 Urbanisme, territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 99 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2854,7 +2762,6 @@ L’objet, le fonctionnement et les ressources du FNAP sont détaillés dans la 
 Il est précisé que ces aides financières en faveur du développement et de l’amélioration du parc locatif social, dites « aides à la pierre », visent in fine à la modération des loyers, tout comme certaines aides à destination du parc locatif privé, notamment celles financées par l’ANAH et présentées dans la partie « Opérateurs ». Elles sont complétées par les aides personnalisées au logement, qui atténuent la charge de logement pour les locataires les plus modestes. Les aides personnelles sont présentées au sein du programme 109 « Aide à l’accès au logement », qui détaille la participation de l’État à leur financement.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Les crédits d’aides à la pierre financent principalement des subventions destinées aux opérations de développement de l'offre, c'est à dire de construction et d’acquisition / amélioration de logements sociaux, financées à l’aide de prêts locatifs aidés d’intégration (PLAI), de prêts locatifs à usage social (PLUS) ou de prêts locatifs à usage social construction-démolition (PLUS-CD) accordés par le fonds d’épargne géré par la Caisse des dépôts et consignations. En territoires détendus, où les enjeux sont plus orientés vers la démolition et/ou la réhabilitation du parc social ancien que vers le développement d'une offre nouvelle non nécessaire, des crédits d'aides à la pierre du FNAP peuvent être consacrées à cet effet, de façon minoritaire et encadrée. Dans le cas de l’outre-mer et des quartiers visés par la rénovation/le renouvellement urbain, des aides du même type sont accordées respectivement et exclusivement par le programme 123 « Conditions de vie outre-mer » de la mission « Outre-mer » et par l’Agence nationale pour la rénovation urbaine (ANRU).
 
@@ -2875,7 +2782,6 @@ La loi n° 2000-614 du 5 juillet 2000 relative à l’accueil et à l'habitat de
 En complément de ce dispositif, l’État participe également au financement des dépenses de fonctionnement de ces aires d’accueil (aide au logement temporaire) dont les crédits figurent au sein du programme 177 « Prévention de l’exclusion et insertion des personnes vulnérables » de la présente mission.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2018 Urbanisme, territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 101 -->
 
 <!-- tableau id=p101-t156 pages=101 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2903,7 +2809,6 @@ L’objectif de production de ces logements locatifs sociaux est fondé sur les 
 Le fléchage des aides pour la production des logements les plus sociaux (PLAI) à destination des ménages les plus modestes est importantet contribuera notamment au respect des dispositions de la loi relative à l'égalité et à la citoyenneté du 27 janvier 2017, qui impose que 25 % au moins des attributions de logements sociaux hors QPPV se fassent au profit du quart des ménages les plus fragile. C'est également ce fléchage qui permettra d’accompagner la mise en œuvre de la stratégie du logement d’abord dont l’un des axes est de permettre un accès plus large à des logements abordables pour les publics de l’hébergement qui peuvent légalement y accéder.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 L’effort en faveur des ménages aux revenus modestes peut se traduire par la création de résidences sociales, solution de logement intermédiaire entre hébergement et logement autonome. Pour accompagner ces publics, les actions d’accompagnement et d’ingénierie sociale dans le cadre de maîtrises d’œuvre urbaines et sociales (MOUS) permettent une plus grande efficacité dans la prise en charge des personnes.
 
@@ -2922,7 +2827,6 @@ S’agissant du Système national d’Enregistrement de la demande de logement s
 Le financement du développement, de la gestion de ce système et des procédures applicables au dépôt et au renouvellement des demandes est assuré conjointement par la Caisse de Garantie du Logement Locatif Social et par l’État. Le dispositif continue sa montée en puissance avec plus de 2 millions de demandes actives contre 1,8 au 1er janvier 2015, tout en rationalisant ces dépenses, notamment dans la gestion des courriers adressés aux demandeurs.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2018 Urbanisme, territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 103 -->
 
 En 2018, les évolutions informatiques du SNE devront permettre de poursuivre la mise en œuvre et le suivi de la réforme des attributions prévue par la loin° 2017-86 du 27 janvier 2017 relative à l'égalité et à la citoyenneté et notamment de préparer la nationalisation du numéro unique, ce qui permettra la suppression des demandes multi-territoriales en doublon à l’échelle nationale.
 
@@ -2954,7 +2858,6 @@ Cette action retrace les crédits budgétaires relatifs à la politique de souti
 - le prêt social de location-accession (PSLA), qui est dédié au financement des opérations de location-accession (soutenu notamment par une dépense fiscale rattachée à ce même programme) ;
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 - la TVA à taux réduit applicable aux logements en accession sociale à la propriété dans les quartiers en rénovation urbaine et dans les quartiers prioritaires de la politique de la ville (dépense fiscale rattachée au programme 147 « Politique de la ville » de la présente mission)
 
@@ -2992,7 +2895,6 @@ ACTION N° 03 2,3 %
 L’habitat indigne recouvre, selon les termes de la loi n° 2009-323 du 25 mars 2009 de mobilisation pour le logement et la lutte contre l’exclusion, « les locaux et installations utilisés aux fins d’habitation et impropres par nature à cet usage ainsi que les logements dont l’état, ou celui du bâtiment dans lequel ils sont situés, expose les occupants à des risques manifestes pouvant porter atteinte à leur sécurité physique ou à leur santé ». D’un point de vue opérationnel, ce champ englobe notamment toutes les situations dont le traitement relève des pouvoirs de police exercés par les maires (ou présidents d’EPCI en cas de délégation) et les préfets au titre de la salubrité et de la sécurité (toutes les formes d’insalubrité, risque plomb, péril, sécurité des hôtels meublés et des équipements communs, etc.).
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2018 Urbanisme, territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 105 -->
 
 L’ANAH finance l’essentiel des interventions publiques nationales dans ce domaine (voir partie « Opérateurs ») visant, en amont des procédures coercitives, à inciter les propriétaires à réaliser les travaux permettant de sortir les logements d’une situation d’indignité. Toutefois, les activités relatives à l’exercice de la compétence de l’État en matière de mise en œuvre des pouvoirs de police du préfet (lutte contre le saturnisme et l’habitat insalubre essentiellement) sont à la charge de l’État. Ce sont ces dépenses qui sont retracées au sein de la présente action.
 
@@ -3018,7 +2920,6 @@ Les diagnostics préalables et contrôles après travaux réalisés au titre de 
 Les travaux d’office, quelle que soit leur nature, sont effectués aux frais des propriétaires et font donc l’objet d’une procédure de recouvrement. L’estimation de leur coût comprend d’une part, la réalisation d’office en cas de carence du propriétaire des travaux de sortie d’insalubrité et de suppression de l’exposition au plomb prescrits par arrêté préfectoral et, d’autre part, le financement des mesures d’urgence (mesures de police et de sécurisation) et la prise en charge des créances non recouvrées par la commune en cas de réalisation de ces travaux d’office par le maire au nom de l’État. Le coût de ces travaux est estimé en moyenne à 20 000 € par logement mais peut varier du simple au quadruple selon les conditions du logement et de son environnement. S’agissant des travaux de suppression de l'exposition au plomb, le coût moyen peut être estimé à 8 000 € par logement en tenant compte de l'extension des travaux palliatifs aux causes immédiates de la dégradation.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### L’hébergement ou le relogement des occupants en cas de défaillance des propriétaires : 0,5 M€
 
@@ -3056,7 +2957,6 @@ Cette action regroupe les crédits budgétaires relatifs à la politique de qual
 La politique de qualité de la construction s’inscrit dans un cadre interministériel comprenant notamment les ministères chargés de la santé et de l’économie.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2018 Urbanisme, territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 107 -->
 
 <!-- tableau id=p107-t156 pages=107 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3090,7 +2990,6 @@ Pour faire face aux condamnations de l’État dans le cadre des contentieux de 
 La finalité de la politique de qualité de la construction est de faire progresser la qualité du bâti et de contribuer à la relance de la construction, en tenant compte de la multiplicité et de la diversité des acteurs concernés ainsi que des enjeux économiques et de maîtrise des coûts de la construction, tout en relevant le défi du développement durable et en particulier celui de la réduction des émissions de gaz à effet de serre.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Dans le respect de ces grands objectifs, renforcés à travers la loi relative à la transition énergétique pour la croissance verte d’août 2015, la politique de la construction est aujourd’hui tournée vers les principaux enjeux suivants :
 
@@ -3127,7 +3026,6 @@ Ceci permettra en effet de conforter sur la durée un scénario ambitieux de log
 Les objectifs de l’ANAH, son fonctionnement et ses ressources sont détaillés dans la partie opérateurs du programme 135.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2018 Urbanisme, territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 109 -->
 
 ### Observatoires des loyers : 4 M€ en AE = CP
 
@@ -3152,7 +3050,6 @@ L’agrément des observatoires est stable compte tenu des réflexions actuelles
 Dans le même temps, l’animation au niveau national par l’Agence Nationale pour l’Information sur le Logement (ANIL) du réseau des observatoires locaux s’est structurée en 2015, puis consolidé en 2016, favorisant ainsi la formalisation et la rationalisation des procédures de recueil et de traitement des données, l’échange des pratiques, la mutualisation des ressources, la construction d’outils communs et la valorisation des initiatives locales. La production et la publication par les observatoires locaux des premiers résultats fiabilisés sur le portail internet www.observatoires-des-loyers.org favorisent la reconnaissance de leur utilité et construisent progressivement leur statut de référents dans le domaine des loyers. La transmission des informations relatives à la mise en location de logements par les professionnels de l’immobilier reste néanmoins encore partielle.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Les crédits inscrits en 2018 permettent de poursuivre les démarches engagées, en tenant compte de l’amélioration de l’efficacité du réseau d’observation, en particulier la réduction attendue des coûts unitaires de traitement des collectes. Ce budget intègre par ailleurs le lancement de nouveaux observatoires, le traitement des nouvelles sources massives de données obtenues qu’il convient de traiter et analyser (notamment les données de la CNAF et de l’ANAH). Par ailleurs, des projets de recherche ont pu être menés à bien dans le cadre de partenariats avec des équipes de chercheurs dans l’objectif d’améliorer la compréhension des déterminants du marché locatif privé ou de l’impact de l’économie collaborative sur le parc locatif privé. De telles perspectives présentant des applications concrètes en termes de politiques publiques pourront être poursuivies.
 
@@ -3195,7 +3092,6 @@ Cette action regroupe les crédits budgétaires qui concourent globalement à la
 - des activités de formation continue des agents, notamment des agents des services déconcentrés avec les frais de déplacement. L’action regroupe également, les dotations relatives au haut comité pour le logement des personnes défavorisées (HCLPD) et, en partie, à la délégation interministérielle pour l’hébergement et l’accès au logement (DIHAL) des personnes sans abri ou mal logées.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2018 Urbanisme, territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 111 -->
 
 <!-- tableau id=p111-t156 pages=111 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3224,7 +3120,6 @@ Le programme national de formation à destination des services déconcentrés es
 En ce qui concerne le volet logement, l’exercice 2018 se déroulera dans la continuité des exercices précédents, à savoir la poursuite de l’adaptation des compétences des agents aux modifications institutionnelles et réglementaires intervenues dans le domaine du logement et de la rénovation urbaine. Les formations liées à l’amélioration des compétences en matière de contractualisation et de mobilisation pour le logement et la lutte contre l’exclusion (logiciel COMDALO) seront reconduites. Le parcours de professionnalisation « lutte contre le logement indigne » sera poursuivi. Les enjeux du développement durable en matière de construction continueront à être pris en compte. Les parcours de professionnalisation « bâtiment durable » et « contrôle des règles de construction », adaptés aux nouvelles réglementations, seront poursuivis.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Pour le volet relatif à l’aménagement et l’urbanisme, le parcours de formation « planification de l’urbanisme » lancé en 2013 sera enrichi par l’ajout de formations complémentaires issu des autres directions de l’administration centrale. Dans le domaine de l’aménagement durable, les formations relatives aux éco-quartiers, initiées en 2016, vont être développées en lien avec les orientations ministérielles. Le parcours de professionnalisation autour des métiers du conseil aux territoires sera reconduit. Le parcours de professionnalisation conçu en 2014 en direction des agents de la filière ADS, dont les missions sont recentrées (instruction des permis État, fiscalité de l’urbanisme, conseil amont et expertise…), sera poursuivi en 2018.
 
@@ -3251,7 +3146,6 @@ En matière de logement, les systèmes d’information qui nécessiteront des in
 En matière d’urbanisme, les investissements liés aux systèmes d’information relatifs aux autorisations du droit du sol (ADS) et au Géoportail de l’urbanisme (GPU) sont poursuivis, dans la perspective de la conduite du chantier de dématérialisation complète du permis de construire. En ce qui concerne la fiscalité de l’ADS, la mise en jour de l’outil tiendra compte des fonctionnalités nouvelles qui devront être implantées en lien avec les mesures des LFI ou LFR successives et pour répondre à des cas de taxations complexes. Par ailleurs, la réorganisation territoriale de l’État, liée notamment à la création des métropoles et des EPCI est de nature à induire des changements dans le mode de gestion des taxes pour lesquels il convient d’adapter les outils.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2018 Urbanisme, territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 113 -->
 
 En ce qui concerne l’instruction des demandes d’autorisations de construire, la préparation de la dématérialisation du traitement des autorisations d’urbanisme instituée par voie réglementaire nécessite de la part de l’État le développement d’outils partagés avec les collectivités locales (formats et protocoles d’échanges) des outils d’instructions adaptés ; de la même façon l’outil d’instruction doit être articulé avec ceux des collectivités locales de façon à permettre les échanges sans rematérialisation. Le flux des informations comportant les données nécessaires à la taxation devront aussi pouvoir circuler depuis la déclaration dématérialisée jusqu’aux agents en charge du calcul des taxes d’aménagement. Ainsi, dans le cadre du programme d’investissement d’avenir « Dites-le-nous une fois » à destination des particuliers, la DHUP développe pour 2018 une solution en deux étapes :
 
@@ -3275,7 +3169,6 @@ ACTION N° 07 20,9 %
 L’action Urbanisme et aménagement a pour objectif de favoriser un aménagement de l’espace répondant aux attentes des collectivités territoriales et des usagers, dans le respect des politiques de l’État pour ses domaines de compétence (environnement, sécurité et développement durable). Cette action recouvre l’activité d’élaboration et d’évaluation des politiques nationales, se traduisant notamment dans le cadre législatif et réglementaire défini par le code de l’urbanisme. Elle sert également de cadre à l’intervention des services de l’État dans l’élaboration des documents d’urbanisme, qu’ils relèvent d’une initiative de l’État lui-même (directive territoriale d’aménagement – DTA, et directive territoriale d’aménagement et de développement durable – DTADD) ou de celles des collectivités territoriales.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 L’action rend compte, par ailleurs, de l’activité des services déconcentrés pour l’observation des territoires, la conduite de réflexions stratégiques, les études et expertises menées en appui aux missions de l’État, l’aide à l’émergence de projets locaux, l’assistance et le conseil auprès des collectivités territoriales, la contribution à des actions locales interministérielles et la gestion des crédits associés (Fonds européen de développement régional – FEDER –, Fonds national d’aménagement et de développement du territoire – FNADT).
 
@@ -3312,7 +3205,6 @@ Architectes-conseils et paysagistes-conseils de l’État : 1,2 M€ en AE = CP
 La dotation inscrite au PLF correspond aux crédits nécessaires à l’activité des architectes-conseils de l’État (ACE) et paysagistes-conseils de l’État (PCE) mandatés pour apporter un conseil extérieur et spécialisé sur des projets d’architecture, d’urbanisme, d’aménagement ou de construction importants ou complexes. Ces professionnels, exerçant par ailleurs à titre libéral, sont placés sous l’autorité des préfets (selon les cas, auprès des directeurs départementaux des territoires ou des directeurs régionaux de l’environnement, de l’aménagement et du logement) ou sous celle des directeurs d’administration centrale. Les avis qu’ils donnent sur les projets étudiés portent sur la prise en compte du paysage et le niveau de qualité architecturale de ces projets. L’intervention des ACE, actuellement limitée aux DDT(M), sera progressivement étendue aux DREAL, en fonction de leurs demandes dans le cadre de la réforme territoriale de l’État. La dotation inclut, d’une part, les frais de déplacement des ACE-PCE et d’autre part, les indemnités qui leur sont versées lorsqu’ils participent à des jurys de concours, notamment dans le cadre d’une convention conclue entre le ministère chargé de la culture, le ministère chargé du développement durable et la mission interministérielle pour la qualité des constructions publiques (MIQCP). Elle comprend également les indemnités versées à des experts extérieurs pour leur participation aux jurys de recrutement des architectes-conseils de l’État et paysagistes-conseils de l’État ou pour le règlement d’éventuels litiges entre eux et l’administration.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2018 Urbanisme, territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 115 -->
 
 Une contribution de l’Agence nationale pour la rénovation urbaine (ANRU), rattachée au programme par voie de fonds de concours d’un montant prévisionnel de 52320 €  est versée à titre de remboursement des frais engagés pour des missions spécifiques que les ACE-PCE réalisent dans le cadre du programme national de rénovation urbaine. Études locales urbanisme et aménagement : 2 M€ en AE = CP En matière d’aménagement et d’urbanisme, les études menées au niveau local permettent aux services de l’État de contribuer à l’élaboration des documents de planification territoriale et à accompagner les interventions de l’État dans l’élaboration et la révision des documents de planification (SCOT et PLUi) (porter à connaissance, note d’enjeux, avis), avec en perspective la promotion des PLU intercommunaux conformément à la loi ALUR et la réforme des collectivités territoriales. Elles visent prioritairement à promouvoir une montée en qualité des documents d’urbanisme avec une meilleure prise en compte des enjeux contemporains d’aménagement (préservation de l’environnement, mixité fonctionnelle et sociale, création de logement et densification maîtrisée…). Elles visent également, en complémentarité avec les travaux conduits par les établissements publics fonciers ou d’aménagement et les agences d’urbanisme, à définir des stratégies d’intervention territorialisées et à promouvoir des démarches favorisant le développement durable et équilibré des territoires.
 
@@ -3321,7 +3213,6 @@ Accompagnement des collectivités dans l’élaboration des documents de planifi
 Des efforts sont déployés par l’État pour promouvoir une planification stratégique de qualité sur l’ensemble du territoire national et aboutir à une nouvelle génération de documents de planification (Scot et PLUi) qui prennent en compte les enjeux de développement durable à l’échelle la plus pertinente. Des crédits sont nécessaires pour financer ces actions d’accompagnement des collectivités dans leur démarche d’élaboration des documents de planification territoriale, en particulier les PLUi. La DGALN a pris l’initiative de créer un club PLUi au niveau national pour impulser et promouvoir ces démarches et démultiplie son action depuis 2014 en mettant en place des clubs régionaux. Il convient d’amplifier ce mouvement pour entraîner le plus grand nombre possible d’intercommunalités à assumer la compétence PLU  dans les années à venir. De nombreux EPCI ont exercé une minorité de blocage en mars 2017 (échéance prévue par la loi ALUR pour le transfert de cette compétence aux communautés d’agglomération et aux communautés de communes), 45 % des EPCI sont donc compétents en matière d’urbanisme. L’État continue à encourager les démarches volontaires d’EPCI par un appel à projets qui permet de contribuer au financement des PLUi particulièrement innovants et d’intégrer les lauréats au sein du club PLUi. En 2016, le nombre de bénéficiaires, c’est-à-dire les EPCI ayant pris la compétence et délibéré pour lancer leur PLUi a largement augmenté par rapport à 2015 en passant à 579 EPCI, démontrant l’efficacité de cette incitation et de la mise en réseau via le club PLUi. Par ailleurs dans la continuité de l’accompagnement de la réforme du nouveau contenu du PLU entré en vigueur le 1 er janvier 2016, un guide d’application est paru en avril 2017, des formations des services de l’État se sont poursuivies en 2017 et seront programmées en 2018, et une démarche de promotion des orientations d’aménagement et de programmation (OAP) est initiée par la DHUP pour mieux accompagner le développement de l’urbanisme de projet. L’investissement sur les Scot est à poursuivre, non seulement pour revoir leur contenu (intégration d’objectifs d’efficacité énergétique, de préservation de la biodiversité, de lutte contre l’étalement urbain et de consommation économe de l’espace…), leur échelle en promouvant des inter-scot, mais aussi pour poursuivre la couverture du territoire. En effet, depuis le 1er janvier 2017 sur l’ensemble du territoire, l’ouverture à l’urbanisation est largement conditionnée à l’existence d’un Scot. En outre, la démarche « Scot des ruralités », initiée à la suite des assises des ruralités réunies en 2015, se poursuivra en 2018 afin de témoigner de la manière dont les Scot peuvent répondre aux enjeux spécifiques des territoires ruraux, et également périurbains, et consolider leur positionnement dans la nouvelle carte territoriale. Une autre démarche d’accompagnement à l’évolution des Scot vers un repositionnement entre schémas régionaux d’aménagement, de développement durable et d’égalité des territoires (SRADDET) et PLUi, une plus grande opérationnalité et une mise en avant du projet politique, sera initiée en 2017 et poursuivie en 2018 par la DHUP. Elle se fera sous forme de groupes de travail réunissant les services de l’État, les représentants des collectivités locales et des acteurs de l’urbanisme. La DGALN a initié en 2017, plusieurs actions en faveur d’une évolution de l’urbanisme commercial et de l’amélioration de son intégration dans l’aménagement des territoires. L’enjeu principal est de mobiliser et mettre en réseau les acteurs de l’urbanisme commercial  afin qu’ils échangent leurs savoir-faire et développent des actions en faveur d’une redynamisation des centralités existantes, et plus particulièrement des centres-villes, mais également d’une amélioration de la qualité urbaine, environnementale et paysagère des zones d’entrée de ville existantes et projetées. Le réseau « commerce, ville & territoire » réunit un nombre croissant d’acteurs de l’urbanisme et du commerce à travers l’organisation de séminaires, de groupes de travail et de productions écrites. D’ici fin 2017 un appel à projet sera lancé pour accompagner des élus dans leur projet de requalification d’entrée de ville et faire émerger des projets exemplaires. Un soutien financier sera donc apporté aux actions de structuration de ce réseau (organisation de séminaires, réalisation d’études…), en partenariat avec les aménageurs commerciaux.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### Pilotage du plan « ville durable » : 3,8 M€ AE =CP
 
@@ -3346,7 +3237,6 @@ Le plan « ville durable » constitue l’une des priorités du ministère. Glob
 - financer les études de capitalisation et d’analyse sur proposition du comité scientifique EcoQuartier.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2018 Urbanisme, territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 117 -->
 
 - De poursuivre l’animation du club EcoQuartier lancé en décembre 2009, par le biais de journées de formation ou de sensibilisation sur des thèmes prégnants, ainsi que l’animation du comité des partenaires et du comité scientifique. Les crédits alloués permettront le financement des journées d’information et de visites et le financement des formations aux collectivités (plan national de formation). En 2018, les thématiques prioritaires seront la participation des habitants à la conception et à la gestion de leur quartier pour mieux répondre à leur besoin, une réflexion approfondie sur la santé, l’agriculture urbaine, l’économie circulaire avec pour objectif la valorisation des entreprises du territoire. Au titre de cette animation et pour maintenir et renforcer les échanges avec les partenaires et acteurs de l’aménagement, un nouvel événement d’envergure, la semaine de la ville durable, doit être organisée. Par ailleurs, l’animation territoriale est renforcée pour un effet d’entraînement plus large et une meilleure diffusion des principes des EcoQuartiers auprès des maîtres d’ouvrage, via notamment l’organisation d’événements locaux par les DREAL.
 
@@ -3371,7 +3261,6 @@ Par ailleurs, la DGALN soutient plusieurs associations naturalistes (LPO, FNE, W
 - d’assurer les fonctions d’administration générale (ou de ‘‘back office’) et les développements nécessaires à l’amélioration du site internet en fonction des demandes des utilisateurs, mais aussi par le comité de pilotage de l’outil : développement du référentiel des 17 Objectifs du développement durable des Nations Unies – ODD, rapprochement avec le référentiel EcoQuartier;
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 - d’assurer les fonctions de secrétariat européen du RFSC : guichet unique permanent de l’outil en ligne, promotion auprès des collectivités locales et des institutions européennes , événements et manifestations nationales et internationales, animation du site et du comité de pilotage RFSC (comité restreint et comité d’orientation) ;
 
@@ -3396,7 +3285,6 @@ S’adressant à des consortiums d’entreprises en partenariat avec des collect
 Dans le cadre de l’élaboration des schémas régionaux d'aménagement, de développement durable et d'égalité des territoires (SRADDET) par les régions, les services de l’État interviennent en amont (porter à connaissance) et sont associés à son élaboration. Ils interviennent également avant son approbation par le préfet, pour vérifier qu’il n’existe aucun motif justifiant des demandes de modification. Cet exercice de planification intègre différents schémas pré-existants et concerne plusieurs des politiques publiques intéressant directement les ministères en charge de l’énergie, de l’environnement, de l’habitat et de l’aménagement, lesquels avaient jusque-là un rôle moteur dans l’élaboration des schémas correspondants (notamment dans la co-élaboration des schémas régionaux de cohérence écologique et des schémas régionaux du climat, de l’air et de l’énergie). Pour les directions régionales de l’environnement, de l’aménagement et du logement (DREAL), au-delà des missions régaliennes qui leur incombent, il s’agit de décliner les enjeux de l’État à l’échelle régionale, de manière intégrée, en développant une vision stratégique et globale, et de la porter auprès du conseil régional. Pour les directions de régions fusionnées, le chantier SRADDET est aussi une occasion stratégique pour développer de nouvelles modalités de travail et un positionnement renouvelé sur la base du nouveau périmètre régional. Les crédits prévus en 2018 permettront d’appuyer les services dans ce nouvel exercice en facilitant l’organisation de ce travail transversal par le recrutement d’un assistant à maîtrise d’ouvrage national organisant la production d’une doctrine de la planification renouvelée et les contributions des différentes politiques publiques dont le SRADDET va porter la mise en œuvre et par un appui juridique aux DREAL. Ces crédits seront également mobilisés pour la réalisation d’études, la mise en place d’une plate-forme collaborative dédiée à la mission SRADDET et au réseau des DREAL qui permettra le partage des informations et productions et l’organisation de séminaires techniques nationaux sur les sujets des transitions et des grands territoires (littoral notamment).
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2018 Urbanisme, territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 119 -->
 
 Au titre de l’accompagnement des schémas d’aménagement régionaux (SAR), il est prévu de mettre en place un réseau de la planification en Outre-mer pour soutenir les collectivités en charge de l’exercice de planification qui sont souvent en manque d’ingénierie.
 
@@ -3419,7 +3307,6 @@ L’Atelier des territoires est une démarche portée par le ministère depuis 2
 Après l’atelier de 2015 sur le thème de la reconquête des paysages, deux nouvelles sessions sont en cours : “Mieux vivre ensemble dans le périurbain” et "vivre et travailler en montagne à l'heure du défi climatique" et une nouvelle session vient d’être lancée en partenariat avec les agences de l’eau : « faire de l’eau une ressource pour l’aménagement ». En complément de la participation financière des agences de l’eau, les crédits du programme permettront de financer les équipes pluridisciplinaires pilotées par de paysagistes et d’urbanistes qui interviendront sur les 5 sites retenus, d’organiser la mise en réseau des acteurs et de valoriser les travaux au niveau local et national. Dans le cadre de la démultiplication de la démarche, les crédits programmés permettront de financer une session d’expérimentation nationale consacrée aux villes petites et moyennes patrimoniales. Le programme contribue pour 50 % du financement total.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Enfin, pour répondre aux multiples demandes des territoires, seront proposées, des sessions spécifiques pour l’Outre-mer (notamment Mayotte), une action d’accompagnement pour la Corse afin d’accompagner les territoires dans la mise en œuvre des dispositions d’aménagement durable du Plan d’Aménagement et de Développement durable de la Corse (PADDUC) et de la planification locale, et une action de recherche en partenariat avec le PUCA et le programme POPSU (plate-forme d’observation des projets et stratégies urbaines) sur le thème des villes petites et moyennes.
 
@@ -3438,7 +3325,6 @@ Le PUCA est chargé de l’appel à projets visant à la création de sites « l
 Le PUCA pilote et finance la plate-forme d'observation des projets et stratégies urbaines (POPSU), qui met en dialogue l'expertise des acteurs locaux et les savoirs des milieux de la recherche pour mieux comprendre les enjeux et les évolutions de l'espace urbanisé.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2018 Urbanisme, territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 121 -->
 
 Depuis 1998, le PUCA organise et développe pour la France le Concours EUROPAN, concours d’idées d’architecture et d’urbanisme suivi de réalisations de dimension européenne qui rassemble en France plus de 400 compétiteurs tous les deux ans.
 
@@ -3470,7 +3356,6 @@ Une dotation de 31 M€ sera répartie en fonction de l’avancement des projets
 En Île-de-France, l’État apporte son soutien, en cohérence avec le projet du Grand Paris, à la réalisation des grandes opérations d’urbanisme de Seine Amont, de Seine Aval, du Plateau de Saclay et de Marne-la-Vallée. Ces contributions prennent pour partie la forme de subventions d’études stratégiques aux établissements publics d’aménagement (EPA) chargés de mener à bien ces opérations.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 L’essentiel de l’enveloppe budgétaire sera toutefois destiné aux projets structurants cohérents avec le Grand Paris financés par les EPA, notamment les besoins en infrastructures primaires et les EcoQuartiers dont ils sont maîtres d’ouvrage ainsi que le futur cluster scientifique et technique du Plateau de Saclay. Dans les autres régions, l’État intervient sur un nombre restreint de territoires stratégiques faisant l’objet d’une opération d’intérêt national (OIN) : ville de Saint-Étienne, secteur Euro Méditerranée à Marseille, Plaine du Var à Nice, opération Bordeaux – Euratlantique ou encore Alzette-Belval à la frontière luxembourgeoise. Par ailleurs, dans le cadre du programme exceptionnel d’investissements en faveur de la Corse (PEI), le programme soutiendra l’office foncier de Corse. Afin d’aider les collectivités locales dans la mise en œuvre de leurs politiques d’intervention foncière et de planification, ainsi que pour équilibrer les opérations d’aménagement pénalisées par des coûts élevés de mobilisation du foncier (sols pollués, démolitions), des subventions ont été accordées dans le cadre des CPER 2007-2014, ou de protocoles ad hoc. Les crédits de paiement prévus pour 2018 seront prioritairement destinés au paiement des engagements antérieurs pris à ce titre par l’État. Enfin, certaines collectivités de villes nouvelles ont bénéficié de la part de l’État d’avances remboursables avec différé d’amortissement leur permettant de diminuer la charge des emprunts qu’elles souscrivaient pour les investissements liés à leur urbanisation. L’année 2013 a été la dernière année de versement de crédits de paiement par l’État au titre de ces aides. Désormais, les flux financiers s’inversent et correspondent à la perception par l’État de ces remboursements sur son budget général représentant, un reste à percevoir total à fin 2016 de 133,3 M€ jusqu’en 2045.
 
@@ -3485,7 +3370,6 @@ De plus, une enveloppe de 14,9 M€ viendra compléter les subventions relatives
 Ces nouveaux projets viendront ainsi compléter les grandes opérations d’urbanisme développées par les EPA.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2018 Urbanisme, territoires et amélioration de l'habitat OPÉRATEURS Programme n° 135 123 -->
 
 <!-- tableau id=p123-t127 pages=123 -->
 - **Titre** : OPÉRATEURS
@@ -3523,7 +3407,6 @@ Ces nouveaux projets viendront ainsi compléter les grandes opérations d’urba
 (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 OPÉRATEURS PLF 2018 -->
 
 <!-- tableau id=p124-t150 pages=124 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -3544,7 +3427,6 @@ Ces nouveaux projets viendront ainsi compléter les grandes opérations d’urba
 Rappel du schéma d’emplois 2018 en ETP -6
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2018 Urbanisme, territoires et amélioration de l'habitat OPÉRATEURS Programme n° 135 125 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -3561,7 +3443,6 @@ Afin de répondre à ses objectifs principaux, l’Agence attribue aussi des sub
 Dans le cadre des Investissements d’avenir, l’ANAH était chargée de la mise en œuvre du programme « Habiter Mieux » de lutte contre la précarité énergétique et de la gestion du fonds d’aide à la rénovation thermique des logements privés (FART), créé en 2010, qui permet notamment, en sus de la subvention ANAH, de verser une aide à la solidarité énergétique pour les travaux de rénovation thermique. La convention confiant la gestion du FART à l’ANAH arrive à échéance le 31 décembre 2017 et il a été décidé que l’aide à la solidarité énergétique versée à partir de ce fonds serait fusionnée au sein des aides distribuées sur le budget de l’ANAH. À compter de 2018, ce dernier bénéficiera en conséquence d’une contribution versée par l’État à hauteur de 110 M€.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 OPÉRATEURS PLF 2018 -->
 
 Par ses actions, l’ANAH soutient l’emploi local des entreprises artisanales : ainsi pour le seul programme Habiter Mieux, près de 200 000 chantiers ont été réalisés depuis le début du programme, générant un volume de travaux de l’ordre de 4 milliards d’€ et représentant environ 60 000 emplois maintenus ou créés sur l’ensemble du territoire.
 
@@ -3588,7 +3469,6 @@ L’Agence perçoit par ailleurs, pour la période 2015-2017, une contribution d
 Enfin, la Caisse Nationale de Solidarité pour l’Autonomie s’est engagée, à l’occasion de la signature de la convention multi-partite intervenue le 5 juillet 2016 pour favoriser l’adaptation des logements privés et sociaux à l’avancée en âge de la société, à poursuivre son soutien à l’intervention pour l’adaptation des logements à la perte d’autonomie et aux handicaps, étant rappelé que sa contribution au budget de l’ANAH est de 20 M€ au titre de 2016 et 2017.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2018 Urbanisme, territoires et amélioration de l'habitat OPÉRATEURS Programme n° 135 127 -->
 
 ### Axes prioritaires pour 2017 et 2018
 
@@ -3627,7 +3507,6 @@ Depuis la loi du 25 mars 2009 de mobilisation pour le logement et la lutte contr
 Pour 2016 et 2017, l’objectif en matière de lutte contre l’habitat indigne, dégradé et très dégradé s’élève à 14 450 logements traités, la répartition prévisionnelle étant la suivante : 6 000 logements à travers des aides aux syndicats de copropriétés, 5 000 logements à travers des aides aux propriétaires occupants et 3 450 logements à travers des aides aux propriétaires bailleurs.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 OPÉRATEURS PLF 2018 -->
 
 En complément de cette action curative, l'agence poursuit son intervention préventive par ses aides aux propriétaires bailleurs sur les logements présentant un niveau significatif de dégradation. L’action en faveur des propriétaires occupants aux revenus modestes est également un levier pour lutter plus efficacement contre l'habitat indigne, dans la mesure où près de la moitié du parc potentiellement indigne est occupé par des propriétaires impécunieux. Les aides concernées ont été rendues plus incitatives grâce à une revalorisation des plafonds de travaux en 2011. En cas de très forte dégradation du logement, le nouveau régime des aides donne accès à des aides majorées. Dans plus de 90 % des cas, des financements interviennent au titre du programme « Habiter Mieux », qui permettent de mieux solvabiliser les ménages concernés, par les gains énergétiques réalisés. Une articulation plus étroite avec ce programme a été opérée depuis 2013 pour améliorer le repérage des propriétaires vivant en habitat indigne, ainsi que le financement des travaux.
 
@@ -3652,7 +3531,6 @@ Pour 2017, l’objectif de traiter 15 000 logements en copropriétés en difficu
 Le pilotage général de cette action relève de la délégation interministérielle pour l’hébergement et l’accès au logement (DIHAL). L’ANAH assure la programmation des aides aux travaux et met également à disposition des moyens d’assistance et de conseils aux maîtres d’ouvrage. La conduite de telles opérations nécessite en effet des compétences spécifiques et le développement de la technicité des opérateurs-maîtres d’ouvrage apparaît comme un point clé de réussite. 6,2 M€ ont été engagés pour cette action en 2016 et 8 M€ programmés pour 2017.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2018 Urbanisme, territoires et amélioration de l'habitat OPÉRATEURS Programme n° 135 129 -->
 
 #### Ingénierie
 
@@ -3693,7 +3571,6 @@ Conformément aux orientations fixées à l’ensemble des opérateurs de l’É
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 OPÉRATEURS PLF 2018 -->
 
 <!-- tableau id=p130-t130 pages=130 -->
 - **Titre** : Équilibre financier (budget initial 2017) (en milliers d’euros)
@@ -3742,7 +3619,6 @@ Conformément aux orientations fixées à l’ensemble des opérateurs de l’É
 Ces effectifs ne comprennent pas les agents des directions départementales des territoires (DDT) instruisant les dossiers de demande d’aide présentés par les propriétaires et ceux en directions régionales de l’environnement, de l’aménagement et du logement (DREAL) chargés des activités de programmation opérationnelle des crédits de l’Anah. Les effectifs concernés, estimés à près de 650 ETPT, sont rattachés au plafond d’emplois du programme 337 « Conduite et pilotage des politiques de l’égalité des territoires, du logement et de la ville », action 1, qui est l’action miroir portant notamment les effectifs du programme 135 « Urbanisme, territoires et amélioration de l’habitat ».
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2018 Urbanisme, territoires et amélioration de l'habitat OPÉRATEURS Programme n° 135 131 -->
 
 ### CONTRIBUTION À LA RÉALISATION DES DÉPENSES D’AVENIR
 
@@ -3779,7 +3655,6 @@ Les aides à la rénovation thermique sont déclinées au sein du programme « H
 À compter de 2018, le FART n’aura vocation qu’à honorer les engagements pris pour les dossiers engagés avant le 31 décembre 2017. L’ASE sera en effet fusionnée avec les aides du budget de l’ANAH qui sera augmenté par une contribution de l’État à partir du programme 135.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 OPÉRATEURS PLF 2018 -->
 
 ### CGLLS - Caisse de garantie du logement locatif social
 
@@ -3816,7 +3691,6 @@ Les missions de la CGLLS sont principalement financées par deux cotisations ins
 Par ailleurs, elle gère le fonds national d’accompagnement vers et dans le logement (FNAVDL), créé par la loi n°2011-900 du 29 juillet 2011 de finances rectificative pour 2011. Ce fonds, administré par un comité de gestion composé de représentants de l’État, est alimenté par les astreintes résultant des condamnations prononcées contre l’État dans le cadre du droit au logement opposable. Il finance des actions d’accompagnement personnalisé et de gestion locative adaptée, en faveur des publics reconnus prioritaires et auxquels un logement doit être attribué en urgence au sens de la loi sur le droit au logement opposable, ainsi que de toute personne ou famille éprouvant des difficultés particulières en raison, notamment, de l’inadaptation de ses ressources ou de ses conditions d'existence, pour accéder à un logement décent et indépendant ou s’y maintenir.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2018 Urbanisme, territoires et amélioration de l'habitat OPÉRATEURS Programme n° 135 133 -->
 
 Dans le cadre de la réforme de la politique des loyers dans le parc social prévue dans le projet de loi de finances pour 2018, en l’absence de mise en place d’un mécanisme de mutualisation conventionnel au sein du secteur HLM, un outil de péréquation serait mis en place au sein de la CGLLS pour soutenir les organismes dans la mise en œuvre des réductions de loyers de solidarité.
 
@@ -3864,7 +3738,6 @@ Les recettes prévisionnelles de la CGLLS s’établissent à 388 M€ dans son 
 Ses dépenses prévisionnelles pour 2017 s’établissent à 388 M€ de crédits de paiement. Outre son activité d’aide aux organismes de logement social, dont l’enveloppe est estimée à 50 M€ dans le budget initial pour 2017, sont notamment intégrés les concours apportés au Fonds national des aides à la pierre (FNAP), pour 270 M€ et à l’Agence nationale pour la rénovation urbaine (ANRU), pour 30 M€.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 OPÉRATEURS PLF 2018 -->
 
 <!-- tableau id=p134-t148 pages=134 -->
 - **Titre** : DÉPENSES 2017 DE L’OPÉRATEUR PAR DESTINATION
@@ -3907,7 +3780,6 @@ L’ANCOLS a aussi pour compétence d’évaluer, par des études transversales 
 L’agence est par ailleurs chargée de la gestion des suites de ses contrôles, qui peuvent mener à la mise en demeure des organismes contrôlés, voire à l’application d’astreintes en cas d’absence de réponse de l’organisme contrôlé. L’ANCOLS propose au ministre du logement les éventuelles sanctions qui peuvent se matérialiser par des sanctions pécuniaires, par la suspension d’un dirigeant, par l’interdiction d’un membre du conseil d’administration d’exercer en tant que tel ou par le retrait d’agrément des organismes. Le pouvoir de sanction lui-même demeure de la compétence du ministre du logement. Enfin, l’ANCOLS a pour compétence d’assurer la production de données statistiques et financières concernant la PEEC à partir des éléments transmis par ses collecteurs. Organisation de l’ANCOLS
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2018 Urbanisme, territoires et amélioration de l'habitat OPÉRATEURS Programme n° 135 135 -->
 
 L’Agence est placée sous la double tutelle des ministres chargés du logement et de l’économie. Elle emploie à la fois des agents de droit public et des salariés de droit privé. Les personnels qui étaient en poste à l’ANPEEC et à la Miilos y ont été affectés en gardant le bénéfice de leur statut ou de leur contrat. L’ANCOLS est organisée autour des services du siège et de 7 délégations réparties sur le territoire, dont une est hébergée dans les locaux du siège. Financement de l’ANCOLS
 
@@ -3950,7 +3822,6 @@ Enfin, jusqu’en 2016, l’ANCOLS pouvait percevoir le produit des sanctions p�
 Un solde budgétaire déficitaire a été prévu dans le budget initial de l’ANCOLS pour 2017, en tenant compte de niveau de trésorerie qui résulte du transfert lors de sa création de 8 M€ de fonds propres de l’ANPEEC.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 OPÉRATEURS PLF 2018 -->
 
 <!-- tableau id=p136-t130 pages=136 -->
 - **Titre** : Équilibre financier (budget initial 2017) (en milliers d’euros)
@@ -3999,7 +3870,6 @@ Ses dépenses prévisionnelles pour 2017 s’établissent à 21 M€ en crédits
 (2) LFI ou LFR le cas échéant.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2018 Urbanisme, territoires et amélioration de l'habitat OPÉRATEURS Programme n° 135 137 -->
 
 ### FNAP - Fonds national des aides à la pierre
 
@@ -4033,7 +3903,6 @@ Afin d’assurer le financement des opérations d’aides à la pierre (majorita
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 OPÉRATEURS PLF 2018 -->
 
 ### BUDGET INITIAL 2017 DE L’OPÉRATEUR
 
@@ -4071,7 +3940,6 @@ Le niveau des ressources affectées au FNAP pour 2018 permettra à ce dernier de
 Conformément aux dispositions de l’article R.435-8 du code de la construction et de l’habitation, le ministre chargé du logement met à disposition de l'établissement à titre gratuit les moyens humains et matériels nécessaires à son fonctionnement.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2018 Urbanisme, territoires et amélioration de l'habitat OPÉRATEURS Programme n° 135 139 -->
 
 <!-- tableau id=p139-t144 pages=139 -->
 - **Titre** : Équilibre financier (budget initial 2017) (en milliers d’euros)
@@ -4102,7 +3970,6 @@ Conformément aux dispositions de l’article R.435-8 du code de la construction
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PROGRAMME 112 -->
 
 # Impulsion et coordination de la politique d'aménagement du territoire
 
@@ -4120,7 +3987,6 @@ Conformément aux dispositions de l’article R.435-8 du code de la construction
 <!-- /sommaire -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -4139,7 +4005,6 @@ La politique d’aménagement territoriale est désormais construite à plusieur
 L’observatoire des territoires du CGET constitue un lieu de synthèse et de mise en perspective d’informations produites sur les territoires par les services de l’État, les collectivités territoriales et les organismes d’études et de recherche. A ce titre, il élabore des outils d’aide à la décision et est chargé de rassembler, d’analyser et de diffuser les informations relatives aux dynamiques et aux disparités territoriales. La mission de prospective, alimentée par les données de l’observatoire des territoires, est une mission historique du CGET. La prospective territoriale doit permettre d’établir un diagnostic des territoires et d’explorer leurs futurs possibles à moyen et à long termes. Il s’agit d’identifier en fonction de leurs atouts et handicaps spécifiques, les projets les plus mobilisateurs et d’identifier les acteurs et les leviers pouvant jouer un rôle déterminant dans leur développement. Une attention particulière est portée aux espaces à forts enjeux, aux populations les plus susceptibles de pâtir des inégalités.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2018 Impulsion et coordination de la politique d'aménagement du territoire PROJET ANNUEL DE PERFORMANCES Programme n° 112 143 -->
 
 ### 1. Accroître le partenariat avec les collectivités et les partenaires territoriaux
 
@@ -4164,7 +4029,6 @@ La politique de la montagne permet de favoriser, à travers le processus de cont
 Le CGET assure le secrétariat des travaux au conseil national de la montagne. Trente ans après la loi du 9 janvier 1985, le pacte conclu entre l’État et les territoires de montagne a été renouvelé par la loi n° 2016-1888 du 28 décembre 2016 de modernisation, de développement et de protection des territoires de montagne. Quatre priorités ont été réaffirmées : moderniser l’organisation et la gouvernance des territoires de montagne, par la reconnaissance de leurs instances propres ; permettre leur développement, en facilitant par exemple la réhabilitation de l’immobilier de loisir ; développer la qualité de vie dans les territoires de montagne grâce à la mobilisation dans des formes adaptées des politiques d’accès aux services publics engagées ; renforcer les politiques environnementales. Outre, les grands principes qui ont fait l’équilibre et la réussite de la loi de 1985, ce texte traite de nouveaux enjeux que sont le numérique ou le changement climatique.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 Le CGET a poursuivi la mise en œuvre du programme expérimental pour « la revitalisation des centres-bourgs » afin de remédier à la dévitalisation de ces territoires. Deux types de territoires sont visés par le programme. D’une part, les bourgs des bassins de vie ruraux qui ont un rôle de structuration du territoire et d’organisation de centralités de proximité, mais qui sont souvent en perte de vitalité, et sont confrontés à des enjeux de requalification de l’habitat notamment. D’autre part les bourgs dans les troisièmes couronnes périurbaines des grandes agglomérations, qui font face à une arrivée de nouvelles populations, à des demandes fortes en logements et services et à des besoins d’adaptation de l’habitat existant (vieillissement de la population, …). Sur 302 communes ayant une fonction de bourg-centre invitées à candidater à un appel à manifestation d’intérêt national, 54 territoires ont été retenus dans le cadre de l’expérimentation. L’extension à d’autres territoires s’effectue par l’intégration, au sein du volet territorial des CPER, des contrats de revitalisation et d’ingénierie.
 
@@ -4185,7 +4049,6 @@ Pour accompagner les métropoles dans l’exercice de leurs responsabilités et 
 Le pacte État-métropoles a été décliné en 15 pactes métropolitains d’innovation, avec les 15 métropoles existantes au 31 juillet 2016. Les pactes comportent deux volets. Le premier concerne l’innovation et permet de financer des projets innovants de nature à conforter les excellences métropolitaines (ville intelligente, recherche, transition écologique et énergétique par exemple). Le second volet porte sur la coopération, scellant une contractualisation entre chaque métropole et ses espaces proches, dans des domaines divers (développement économique, de la mobilité, du numérique, etc.).
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2018 Impulsion et coordination de la politique d'aménagement du territoire PROJET ANNUEL DE PERFORMANCES Programme n° 112 145 -->
 
 ### 2. Améliorer l’accessibilité et la qualité physique et numérique des services, en milieu rural et urbain, pour les publics
 
@@ -4208,7 +4071,6 @@ La couverture en services mobiles (2G, 3G, 4G et bientôt 5G) doit être atteint
 En matière de numérique, les usages doivent être expertisés et explicités puisqu’ils permettent le développement sur tous les territoires y compris les territoires les plus fragiles. Dans ce domaine, le CGET oriente particulièrement ses actions vers des politiques visant à l’équilibre entre les territoires en soutenant la mutualisation et le partage des ressources. Dès lors, il a notamment été chargé, dans le cadre des comités interministériels aux ruralités, de mettre en œuvre, en concertation avec la direction générale de l’administration et de la fonction publique et avec la direction générale du travail, un plan national de développement du télétravail. Par ailleurs, le désenclavement et l’accroissement de la mobilité des habitants sont encouragés par le déploiement de plateformes de mobilité. Celles-ci proposent aux personnes ayant des difficultés de déplacement un accompagnement individuel et des services pour qu’elles deviennent autonomes.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 Les financements associés au numérique et à ses usages sont notamment adossés au volet numérique des contrats de plan État-région 2015-2020 que le CGET pilote.
 
@@ -4231,7 +4093,6 @@ Ainsi, le CGET est chargé au niveau central de coordonner et de piloter, en lie
 D’autres dispositifs peuvent venir compléter cet accompagnement : le fonds de soutien aux communes (FSCT) mis en œuvre par le ministère de l’intérieur, la cession aux collectivités par le ministère de la défense des emprises libérées (à l’euro symbolique, ou à titre onéreux), le classement en zone de restructuration de défense (ZRD) qui emporte pour les entreprises crédits d’impôts et exonérations fiscales et sociales, l’extension du périmètre de zonage des aides à finalité régionale (AFR), l’appui de l’opérateur sous tutelle du CGET Business France pour favoriser l’implantation d’investissements internationaux, ainsi que des mesures de relocalisation d’emplois publics.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2018 Impulsion et coordination de la politique d'aménagement du territoire PROJET ANNUEL DE PERFORMANCES Programme n° 112 147 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4248,7 +4109,6 @@ D’autres dispositifs peuvent venir compléter cet accompagnement : le fonds de
 ### INDICATEUR 2.2 Réduction du temps d'accès des usagers à une maison de services au public
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4286,7 +4146,6 @@ S’agissant de la prévision 2018, la réalisation complète des conventions si
 [^2]: 2 nd sous indicateur : rapport entre le montant total des investissements réalisés par les entreprises primées (numérateur) et le montant total des engagements effectués par le CGET (dénominateur).
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2018 Impulsion et coordination de la politique d'aménagement du territoire OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 112 149 -->
 
 - aucun emploi créé sur un objectif initial de création de 150 emplois par la société Logifare en région Alsace-Lorraine ;
 
@@ -4323,7 +4182,6 @@ Modalité de calcul: Écart entre le taux de création de nouvelles entreprises 
 L’élaboration de zonages spécifiques constitue un amortisseur économique important pour les zones prioritaires puisqu’ils y favorisent la création d’entreprises là où le tissu économique et social est particulièrement dégradé. Le classement en ZRR permet aux entreprises de ces territoires de bénéficier d’avantages fiscaux conséquents, notamment lors de leur création. Les AFR, quant à elles, sont destinées aux grandes entreprises et PME et permettent de subventionner l’investissement productif ou la création d’emplois liés à l’investissement.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 La réalisation 2016 porte à un écart de -1,2 le taux de création d’entreprises dans les zones prioritaires par rapport à la moyenne nationale. La prévision initiale de -1,1 pour l’année 2016 se confirme, en contexte de légère reprise économique.
 
@@ -4368,7 +4226,6 @@ Dénominateur : nombre d’emplois directs inscrits dans l’objectif de créati
 Ce suivi s’inscrit dans le cadre des dispositions de la circulaire du Premier ministre du 25 juillet 2008 relative à l’accompagnement territorial pour la période 2009 à 2015 des restructurations de la défense, à la suite de la loi de programmation militaire 2008-2013 qui, RGPP incluse, induit la suppression de 54 000 postes au total. Les dispositions de la circulaire du 25 juillet 2008 ne concernent toutefois que les sites restructurés pour lesquels un CRSD (contrat de redynamisation de site de défense) ou un PLR (plan local de redynamisation) a été signé entre l’État et les collectivités intéressées.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2018 Impulsion et coordination de la politique d'aménagement du territoire OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 112 151 -->
 
 Selon la circulaire, le dispositif d’accompagnement doit répondre au « plan ambitieux  de recréer à terme un volume d’emplois et d’activité au moins comparable à celui supprimé par les restructurations » dans ces territoires concernés par un CRSD ou un PLR. L’année 2014 a constitué le premier exercice comparatif entre les prévisions et les réalisations, puisque les premiers contrats signés en 2009 sont arrivés à cette date à leur échéance de 5 ans (3 ans + prolongation de 2 ans). Pour chaque contrat ou PLR, leur mise en œuvre vise au final l’affichage d’un résultat au plus près possible conforme aux objectifs contractuels affichés lors de leur signature. Il convient de souligner que des éléments de contexte économique peuvent sur 5 ans contrarier à la baisse  l’atteinte des objectifs initiaux. Par ailleurs, les opérations dites structurantes incluses dans les CRSD et PLR peuvent ne produire les résultats qui en sont attendus en termes d’emplois que postérieurement à la clôture des contrats : ce différé concerne notamment les projets de réhabilitation de friches, de réaffectation des emprises, de viabilisation et d’aménagement de foncier d’entreprises, de construction d’immobilier d’activités, de dépollution préalable ou de fouilles préventives. Au 31 décembre 2016, cela a permis de récréer 85 % des emplois perdus.
 
@@ -4403,7 +4260,6 @@ Source des données : Logiciel Metric. La chronodistance est une des dimensions 
 Modalité de calcul : Le périmètre retenu porte sur la population des communes de moins de 30 000 habitants, plafond correspondant à la commune la plus peuplée équipée d’une MSAP au 31 décembre 2014. Le périmètre est également indexé sur les départements équipés en MSAP, soit 97 départements au 31 décembre 2016, la dynamique du dispositif se mesurant à cette échelle. Ces 2 paramètres, plafond de la population communale et nombre de départements équipés, sont mis à jour annuellement pour refléter finement les réalités territoriales et préciser l’indicateur. Dès lors, pour la réalisation 2016, la population du périmètre concerne près de 44 millions d'habitants (contre 33 millions d’habitants à fin 2015).
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -4424,7 +4280,6 @@ Dès lors, les prévisions 2018 et 2020 ont été établies à partir d’un pé
 Quant aux nombres d’opérateurs partenaires des MSAP, élément plus qualitatif du dispositif, la prévision pour 2017 reste stable. Ce taux a vocation à se stabiliser à l’horizon 2020. Les Maisons de services au public « postales » proposent une offre de service plus faible que celle proposée par les autres MSAP (en moyenne 3 opérateurs nationaux, contre 5 opérateurs nationaux et 10 opérateurs locaux dans les MSAP portées par des collectivités ou associations).
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2018 Impulsion et coordination de la politique d'aménagement du territoire PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 112 153 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4453,7 +4308,6 @@ Quant aux nombres d’opérateurs partenaires des MSAP, élément plus qualitati
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -4480,7 +4334,6 @@ Quant aux nombres d’opérateurs partenaires des MSAP, élément plus qualitati
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2018 Impulsion et coordination de la politique d'aménagement du territoire PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 112 155 -->
 
 <!-- tableau id=p155-t237 pages=155 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -4505,7 +4358,6 @@ Quant aux nombres d’opérateurs partenaires des MSAP, élément plus qualitati
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ### DÉPENSES FISCALES8
 
@@ -4541,15 +4393,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 [^8]: 8 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 <!-- tableau id=p158-t377 pages=158 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT (3)
@@ -4566,7 +4415,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^9]: 9 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2017 ou 2016) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2018 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 159 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4612,7 +4460,6 @@ Des mesures de transferts de titre 2 :
 - en provenance du programme 307 « Administration territoriale » : 1 ETP et 154 806 € en AE et CP au titre de la création d'une délégation interministérielle au renouveau du bassin minier du Nord et du Pas-de-Calais.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Des mesures de transferts d’emplois :
 
@@ -4667,7 +4514,6 @@ Pour 2018, le schéma d’emplois, solde des entrées et sorties prévues, s’�
 - 3 départs à la retraite : 1 agent de catégorie B, 1 agent de catégorie C et 1 agent contractuel.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2018 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 161 -->
 
 Hypothèses d’entrées à hauteur de 41 ETP :
 
@@ -4724,7 +4570,6 @@ Le programme 112 « Impulsion et coordination de la politique d’aménagement d
 Le bureau des ressources humaines et de la masse salariale intervient à des degrés différents dans la gestion administrative des effectifs. Le suivi administratif des agents titulaires est effectué partiellement par le CGET, en lien avec la direction des services administratifs et financiers du Premier ministre, dans la mesure où les fonctionnaires en poste au CGET et accueillis en détachement, appartiennent aux différents corps de fonctionnaires des services du
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Premier ministre. En revanche, les agents contractuels en poste au CGET sont intégralement gérés par le bureau des ressources humaines.
 
@@ -4786,7 +4631,6 @@ Dans le cadre des prestations sociales, un montant de 140 000 € est prévu au 
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2018 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 163 -->
 
 Les crédits prévus dans le cadre du PLF 2018, d’un montant hors CAS de 17 620 635 € baissent de 300 267 € (soit -1,7 %) par rapport à la prévision d’exécution 2017. Cette variation est ainsi détaillée :
 
@@ -4833,7 +4677,6 @@ Les montants présentés seront susceptibles d’évoluer au regard des décisio
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 <!-- tableau id=p164-t150 pages=164 -->
 - **Titre** : ACTION SOCIALE – HORS TITRE 2
@@ -4882,7 +4725,6 @@ Ces crédits concernent les dépenses estimées au titre de la restauration coll
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2018 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 165 -->
 
 La génération des contrats de projets 2007-2014 n’appelle plus de nouveaux engagements depuis le début de l’année 2015. Sur le programme 112, le taux d’engagement des CPER 2007-2014 atteint presque 87 % du montant contractualisé, tel qu’il est issu de la révision à mi-parcours des CPER (1 234 793 000 € après révision, contre 1 244 580 000 € contractualisés initialement). Les crédits du programme 112 dédiés à cette période de programmation ne concernent donc que les crédits de paiement permettant de couvrir les engagements contractés jusqu’en 2014. A ce titre, il est estimé qu’après 2018 le besoin en crédits de paiement pour assurer le solde intégral des engagements s’élève à 64,5 M€. Ce montant résulte cependant de la différence entre les montants engagés et les montants payés jusqu’à fin 2018, et de ce fait ne prend pas en compte les retraits d’engagements qui interviendront pour les projets soldés à moindre coût. La couverture des engagements des CPER est programmée sur une période de 5 ans. Dès 2018, une enveloppe de 15 168 058 € est réservée à cet effet. S’agissant de la génération de contrats de plan 2015-2020, un montant de 122 099 000 € en AE est envisagé pour l’engagement des dossiers des volets numériques et territoriaux des CPER sur le programme 112. En CP, le montant total de 87 594 707 € est réparti entre 75 067 957 € pour couvrir les engagements antérieurs à 2018 et 12 526 750 € pour les engagements de l’année 2018. Le programme 112 est concerné par le financement de 27 contrats régionaux et 10 contrats interrégionaux, sur un total de 39 contrats. L’ensemble des contrats a été signé en 2015. La maquette intègre la clause de revoyure des CPER conclue en 2016 pour un montant supplémentaire de 15,5 M€. Au total, les crédits affectés aux CPER, toutes générations confondues, représenteront en 2017 69 % en AE et 44 % en CP des crédits du programme 112.
 
@@ -4901,7 +4743,6 @@ La génération des contrats de projets 2007-2014 n’appelle plus de nouveaux e
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -4951,7 +4792,6 @@ La couverture des engagements 2018 nécessite un montant de 44,28 M€ en CP dè
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2018 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 167 -->
 
 La consommation prévisionnelle en 2018 des CP sur engagements antérieurs à 2018 s’élève à 190 688 280 € et relève principalement des dispositifs d’intervention portés par le programme 112, pour lesquels des engagements pluriannuels fermes sont contractés. La couverture, par des CP 2018, des engagements antérieurs à 2018 est plus marginale sur les dépenses de soutien et concerne à titre principal les marchés d’études passés par le CGET, dont l’exécution est à cheval au minimum sur deux exercices budgétaires, ou des engagements pluriannuels sur les dépenses de fonctionnement courant. Les crédits d’assistance technique sont également caractérisés par un reste à payer prévisionnel en fin d’année 2017, couvert en 2018, et s’explique par la mise en place d’un calendrier différencié entre les engagements de subventions et leurs versements effectifs à l’ASP, opérateur auquel le CGET délègue les fonctions de maîtrise d’ouvrage des systèmes d’information de gestion des fonds européens. En effet, les versements de subventions interviennent en plusieurs fois, et leur montant est déterminé en fonction de la trésorerie effectivement disponible dans les comptes de l’opérateur.
 
@@ -4980,7 +4820,6 @@ Le montant de 190 688 280 € de CP mobilisé en 2018 pour couvrir les engagemen
 Dans l’échéancier récapitulatif des CP ci-dessus, le montant de CP programmés en 2018, sur engagements antérieurs à 2018, permet de couvrir plus de 35 % des engagements ouverts en fin d’exercice 2017. Ces engagements devraient par la suite être soldés pour 24 % de leur montant en 2019, 16 % en 2020 et 14 % sur les années suivantes. Cependant, l’évaluation des restes à payer fin 2018, figurant dans le tableau d’échéancier ci-dessus, est obtenue par différence entre le niveau maximal possible des engagements fin 2017, soit la somme des restes à payer en clôture d’exercice 2016 et des AE ouvertes en 2017, et le niveau maximal des CP à consommer en 2017, soit le montant des CP ouverts en 2017. Cette évaluation n’intègre donc pas l’estimation d’un taux de chute moyen d’environ 10 % qui s’applique sur les dispositifs d’intervention adossés au programme 112, qui se matérialise par des clôtures d’engagement avant le solde intégral des subventions d’investissement octroyées, en raison des achèvements de projets pour des coûts inférieurs aux engagements initialement effectués.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5022,7 +4861,6 @@ Les crédits FNADT de l’action 01 s’élèvent à 49,5 M€ en AE et 48,7 M�
 - 12,8 M€ en AE et 18,6 M€ en CP au titre du FNADT hors CPER (pôles de compétitivité, CRSD, section générale libre d’emploi, Business France, subventions aux associations œuvrant pour l’aménagement du territoire).
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2018 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 169 -->
 
 <!-- tableau id=p169-t156 pages=169 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5060,7 +4898,6 @@ Les crédits d’intervention inscrits sur l’action 01 recouvrent les dépense
 Le dispositif de la prime d’aménagement du territoire (PAT) est un des rares dispositifs d’aides directes à l’investissement des entreprises existant au niveau national. Il a été refondu en fin d’année 2014 pour s’adapter au nouveau régime européen des aides à finalité régionale applicable pour la période 2014-2020. Il est désormais encadré par le décret n° 2014 1056 du 16 septembre 2014, qui le recentre sur les PME, pour lesquelles l’action de la ‐ PAT est orientée vers les créations et extensions d’établissements, diversifications des activités, changements fondamentaux des processus de productions ou encore acquisition d’actifs. Les grandes entreprises restent éligibles au dispositif de la PAT, mais dans des conditions restreintes. La PAT constitue donc un outil fondamental d’accompagnement au profit des territoires confrontés à des mutations économiques, notamment dans des bassins d’emplois industriels.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 En CP, les crédits prévus pour la PAT permettront d’une part de verser aux entreprises, sous la forme de paiement intermédiaire ou de liquidation finale, les sommes correspondant à l’avancement des dossiers de PAT attribuées antérieurement à 2018, pour un montant estimé à 19 023 559 €, et d’autre part de verser, conformément aux textes réglementaires en vigueur, une avance aux dossiers primés en 2018, pour les entreprises qui en font la demande, pour un montant estimé à 1 391 000 €.
 
@@ -5099,7 +4936,6 @@ Les AE prévues en 2018 seront intégralement destinées à financer les projets
 - le soutien à des dynamiques de développement local, dans le domaine des coopérations économiques, du patrimoine naturel et culturel, de l’innovation, en particulier dans le cadre de la démarche « territoires catalyseurs d’innovation ». Celle-ci repose sur l’expérimentation et le déploiement d’un bouquet de solutions nouvelles (technologiques, organisationnelles, …), sur les champs du développement, de l’aménagement, de l’énergie et de la mobilité durables, dans les lieux « grandeur nature » ;
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2018 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 171 -->
 
 - l’appui financier ou opérationnel à l’ingénierie territoriale, en particulier dans les territoires les moins dotés. Dans ce cadre, le CGET apporte des financements à certains établissements publics d’aménagements (EPA), plus particulièrement ceux de Saint-Etienne et d’Alzette-Belval.
 
@@ -5128,7 +4964,6 @@ Les CP 2018 serviront uniquement à couvrir les restes à payer des engagements 
 Les dépenses financées au titre des engagements du Gouvernement hors CPER correspondent notamment à la mise en œuvre des dispositifs de soutien aux territoires décidés lors des comités interministériels d’aménagement et de développement du territoire des années précédentes ou de décisions arrêtées par le Gouvernement sur des dispositifs spécifiques.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Pôles de compétitivité : 2 600 000 € en AE et CP Lancée au milieu des années 2000, la politique des pôles de compétitivité s’est poursuivie dans une deuxième phase, mise en œuvre en 2009, qui a notamment permis la labellisation de six nouveaux pôles de compétitivité dans le domaine des écotechnologies en 2010. Une troisième phase des pôles de compétitivité a été lancée en fin d’année 2013 et couvre désormais la période 2013-2018. Les grandes orientations de cette troisième phase consistent à ce que les pôles traduisent les résultats déjà obtenus, dans le domaine de la recherche et développement, en produits, procédés et services innovants mis sur le marché. Dans ce cadre, les crédits prévus sur le programme 112 en 2018 s’élèvent à 2 600 000 € en AE et CP et sont destinés à financer le fonctionnement des structures de gouvernance et d’animation des pôles de compétitivité, ainsi que le soutien aux projets collectifs de développement.
 
@@ -5158,7 +4993,6 @@ L’action 02 « Développement solidaire et équilibré des territoires » regr
 - l’amélioration de l’accès à l’offre de soins, par l’achèvement du financement de 300 maisons de santé pluridisciplinaires, lancées entre 2011 et 2013 ;
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2018 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 173 -->
 
 - la réalisation de projets territoriaux d’envergure : mise en valeur du littoral dans une logique de développement durable et de préservation de son patrimoine naturel, développement durable des massifs en partenariat avec les acteurs locaux ;
 
@@ -5206,7 +5040,6 @@ Les crédits d’intervention inscrits sur l’action 02 recouvrent les dépense
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Au même titre que les crédits inscrits sur l’action 01 au bénéfice des CPER, les AE prévues en 2018 sur l’action 02 serviront intégralement à initier des projets prévus dans le cadre de la génération 2015-2020, lorsque ceux-ci se rattachent à un objectif de cohésion territoriale ou d’équilibre et de développement solidaire des territoires. Ces projets correspondent notamment à la typologie suivante :
 
@@ -5243,7 +5076,6 @@ Selon des modalités identiques aux crédits inscrits sur l’action 01, les cr�
 Pour 2018, les trois quarts des CP relatives aux contrats de ruralité (44 M€) seront consacrées au paiement des actions engagés en 2017 en faveur de l’attractivité économique des territoires. Le programme 112 ne porte plus de nouveaux engagements en 2018 au titre des contrats de ruralité. Les dotations locales d’investissement de la mission « Relation de l’État avec les collectivités territoriales » seront mobilisées afin de poursuivre la politique en faveur des contrats de ruralité pilotée par les préfets. Ainsi, les CP 2018 serviront uniquement à couvrir les restes à payer des engagements pris en 2017.
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2018 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 175 -->
 
 ### Engagements du Gouvernement hors CPER (crédits FNADT) : 14 033 047 € en AE et 20 962 529 € en CP
 
@@ -5270,7 +5102,6 @@ Autres décisions du Gouvernement : 4 660 257 € en CP
 Les crédits prévus au titre des autres décisions du Gouvernement correspondent aux opérations arbitrées avant 2018, dont celles relevant des différents comités interministériels déjà intervenus les années précédentes, et dont le montage des projets qui les constituent conduit à un financement, en CP, sur plusieurs exercices.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Programmations nouvelles : 3 300 000 € en AE et 1 175 000 € en CP
 
@@ -5306,7 +5137,6 @@ Les crédits FNADT de l’action 04 s’élèvent à 5 M€ en AE et CP. Ils con
 Les crédits de fonds de concours et d’attributions de produits attendus en 2018 concernent les r emboursements du FEDER-FSE dans le cadre du Programme national d’assistance technique inter-fonds 2014-2020.
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2018 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 177 -->
 
 <!-- tableau id=p177-t156 pages=177 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5355,7 +5185,6 @@ Ces crédits se rapportent :
 - aux fournitures de bureau et à l’achat de papier : 40 000 € ;
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 - au coût de location des copieurs multifonctions et de reprographie : 50 000 € ;
 
@@ -5394,7 +5223,6 @@ Dépenses diverses : 82 338 €
 Ces crédits permettent de financer toutes les autres dépenses, notamment les locations ponctuelles de mobiliers, les frais  de taxi ou de participations à des colloques,
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2018 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 179 -->
 
 ### Dépenses de fonctionnement des commissariats à l’aménagement des massifs : 450 780 € en AE et CP
 
@@ -5411,7 +5239,6 @@ La gestion du programme opérationnel Europ’act 2014-2020 incombe au CGET dont
 Les crédits d’intervention inscrits sur l’action 04 s’élèvent pour 2018 à un montant de 2 904 000 € en AE et CP. Ils se composent d’une part des contreparties dues par l’État aux programmes interrégionaux de coopération territoriale européenne (CTE), des dépenses d’animation des partenariats entre acteurs français concernés par les programmes CTE, ainsi que des dépenses correspondant aux contrôles effectués sur la certification des dépenses éligibles aux différents programmes CTE. Ces dépenses sont évaluées à  1 104 000 € en AE et CP. D’autre part, ils se composent, pour 1 800 000 €, des crédits versés au titre du développement, de la maintenance corrective et évolutive et de l’hébergement des systèmes d’information de gestion et de suivi des fonds européens (PRESAGE pour la génération 2007-2013 et SYNERGIE pour la génération 2014-2020). À ce titre, ces dépenses intègrent principalement les coûts relatifs au système d’information SYNERGIE, pour l’adapter au contenu de la génération de P.O. 2014-2020.
 
 <!-- p. 181 -->
-<!-- entete-page: PROGRAMME 162 -->
 
 # Interventions territoriales de l'État
 
@@ -5429,7 +5256,6 @@ Les crédits d’intervention inscrits sur l’action 04 s’élèvent pour 2018
 <!-- /sommaire -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Interventions territoriales de l'État Programme n° 162 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -5452,7 +5278,6 @@ L’action 8 « Plan chlordécone en Martinique et en Guadeloupe » verra la pou
 La création de l'action 9 "Plan Littoral 21" traduit la mobilisation de l'État en faveur du développement du territoire littoral de l'Occitanie dans le cadre du "Plan Littoral 21 pour la Méditerranée" dont le premier accord-cadre a été signé en mars 2017 entre l'État, la région Occitanie et la Caisse des dépôts et consignations. Ce plan se décline autour de 3 axes : la résilience écologique (réchauffement climatique, transition énergétique, etc.), l’économie dans toutes ses dimensions sous la double approche de l’innovation et de l’irrigation du territoire en profondeur (agriculture, pêche, conchyliculture, tourisme, éolien flottant, numérique, activités sportives, etc.) et la cohésion sociale (réhabilitation des stations, logement, requalification des espaces urbains, patrimoine naturel et culturel).
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2018 PROJET ANNUEL DE PERFORMANCES Interventions territoriales de l'État Programme n° 162 183 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5473,7 +5298,6 @@ La création de l'action 9 "Plan Littoral 21" traduit la mobilisation de l'État
 ### INDICATEUR 4.1 Exposition des populations de Martinique et de Guadeloupe au chlordécone via les denrées alimentaires consommées ou mises sur le marché
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Interventions territoriales de l'État Programme n° 162 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5512,7 +5336,6 @@ L’atteinte de cet objectif passe par une évolution de l’agriculture vers de
 La cible 2018 retenue est basée sur l’hypothèse d’une poursuite de l'amélioration constatée en vue d’atteindre les objectifs fixés par l’ensemble des projets de territoire dans chacune des 8 baies « algues vertes ».
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Interventions territoriales de l'État Programme n° 162 185 -->
 
 ### OBJECTIF N° 2
 
@@ -5549,7 +5372,6 @@ Trois opérations devraient être mises en service en 2018 et ainsi permettre de
 L’objectif principal de l’action est de favoriser une agriculture conforme aux enjeux environnementaux du Marais. Il s’agit de mettre en place les mesures prévues par le document d’objectifs du site « Natura 2000 » permettant de préserver le caractère de zone humide, la biodiversité et les habitats du Marais poitevin, et en particulier de préserver les prairies existantes voire de parvenir à un accroissement de leur surface.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Interventions territoriales de l'État Programme n° 162 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 Les prairies sont les milieux naturels les plus représentatifs du marais. Préserver leur surface et en reconquérir de nouvelles représente un enjeu majeur de l’action engagée par les services de l’État auprès des acteurs locaux, tant en matière d’animation de filières agricoles qu’en termes de gestion agro-environnementale du territoire.
 
@@ -5583,7 +5405,6 @@ Sous-indicateur 1 : Source des données : Déclaration annuelle de surfaces dans
 - au dénominateur : nombre d’hectares de prairies pouvant faire l’objet d’une contractualisation.
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Interventions territoriales de l'État Programme n° 162 187 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -5614,7 +5435,6 @@ L’objectif principal de l’action 08 du PITE consiste à réduire l’exposit
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Interventions territoriales de l'État Programme n° 162 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 Précisions méthodologiques
 
@@ -5641,7 +5461,6 @@ Les prévisions pour les denrées végétales et animales d’origine terrestre 
 Les résultats observés pour la production halieutique sont plus fluctuants et doivent être interprétés avec prudence, car le très grand nombre et la très forte hétérogénéité des espèces et des zones de pêche rendent les résultats très variables. Les résultats de cet indicateur ne peuvent donc être analysés que sur le long terme. L'objectif pour ces 3 sous-indicateurs est de maintenir une cible constante pour 2018.
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Interventions territoriales de l'État Programme n° 162 189 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5674,7 +5493,6 @@ Les résultats observés pour la production halieutique sont plus fluctuants et 
 <!-- /tableau -->
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Interventions territoriales de l'État Programme n° 162 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -5703,7 +5521,6 @@ Les résultats observés pour la production halieutique sont plus fluctuants et 
 <!-- /tableau -->
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Interventions territoriales de l'État Programme n° 162 191 -->
 
 <!-- tableau id=p191-t237 pages=191 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -5724,7 +5541,6 @@ Les résultats observés pour la production halieutique sont plus fluctuants et 
 <!-- /tableau -->
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5756,7 +5572,6 @@ Les résultats observés pour la production halieutique sont plus fluctuants et 
 <!-- /tableau -->
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 193 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -5802,7 +5617,6 @@ Les engagements non couverts par des crédits de paiement au 31 décembre 2017 s
 Il faut souligner le poids des restes à payer s’agissant du volet « Transport » du PEI, financé par des crédits de l’Agence de financement des infrastructures de transport de France (AFITF), rattachés par voie de fonds de concours à l’action 04 du programme 162. Ainsi, sur les 211,27 M€ de restes à payer constatés au 31 décembre 2017, 152,81 M€ seront couverts par l’AFITF, au titre du solde des opérations relevant du volet « Transport ».
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5828,7 +5642,6 @@ La reconquête de la qualité des eaux constitue un objectif prioritaire de l'ac
 - Axe 4 : Lutter contre la prolifération des algues vertes
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 195 -->
 
 <!-- tableau id=p195-t156 pages=195 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5869,7 +5682,6 @@ Cet axe relève d’une démarche destinée à renforcer la connaissance des mil
 S’agissant du renforcement de l’action réglementaire de l’État, cet axe permet aux services de l’État de veiller au respect et à la mise en œuvre du cadre légal : instruction des procédures administratives et contrôle in situ, en particulier pour satisfaire aux objectifs de contrôle renforcé dans les bassins versants concernés par l’ex contentieux nitrate et le « plan algues vertes ». Dans ces territoires, le taux de contrôle des exploitations soumises au régime des installations classées pour la protection de l’environnement (ICPE) reste au dessus de la moyenne régionale.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Ces crédits sont notamment consacrés :
 
@@ -5917,7 +5729,6 @@ La première convention d’application du PEI, qui a porté sur la période 200
 La deuxième convention d’application du PEI, signée le 4 mai 2007 pour la période 2007 - 2013, prévoit un montant total d’investissements révisé à 922 M€. A la fin de l'année 2013, 100 % des crédits ont été programmés au titre de cette convention, pour un financement État de 545,5 M€ et des paiements réalisés à hauteur de 264,6 M€ (204 M€ fin 2012).
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 197 -->
 
 Une troisième convention d’application, couvrant la période de programmation 2014-2016 a été signée le 4 juin 2013 pour un montant de 536 M€.
 
@@ -5950,7 +5761,6 @@ Les crédits seront  principalement consacrés  au développement urbain (projet
 Les crédits dévolus à cet axe seront principalement consacrés au financement des TPE, qui constitue depuis la 4e convention d'application du PEI une mesure nouvelle, la santé en milieu rural (maisons de santé pluridisciplinaires), la culture, l’enseignement secondaire et l’enseignement supérieur et la recherche.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### Axe 4 : Assistance technique 41 250 € en AE et 25 024 € en CP.
 
@@ -6002,7 +5812,6 @@ Les actions de l’axe 2 sont spécifiques aux services de l’État, celles des
 La programmation 2018 s’inscrit dans la perspective d’une clôture de l’action « Plan gouvernemental pour le Marais poitevin » fin 2018 et de la poursuite des actions de l’État par d’autres moyens financiers.
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 199 -->
 
 <!-- tableau id=p199-t156 pages=199 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6046,7 +5855,6 @@ ACTION N° 08 5,9 %
 La chlordécone est un pesticide qui a été utilisé en Martinique et en Guadeloupe pour lutter contre le charançon du bananier. Cette substance très stable persiste dans les sols et peut contaminer certaines denrées végétales ou animales, terrestres ou marines, ainsi que les eaux de certains captages.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Les risques liés à cette contamination constituent un enjeu sanitaire, environnemental, économique et social inscrit comme l’une des priorités du Plan national santé environnement (PNSE), adopté par le gouvernement en juin 2004.
 
@@ -6081,7 +5889,6 @@ Chartes patrimoniales En Martinique, comme en Guadeloupe, le consortium Mutadis/
 Cartographie de la pollution des sols hors zones agricoles Cette action, menée par le BRGM, a démarré au début de l’année 2016. L'année 2018 sera consacrée à la réalisation des derniers prélèvements et des analyses d'échantillons de sols. Les résultats seront intégrés dans la base de données et dans un système d'information géoréférencé, en inter-opérationnalité avec les outils existants (SIG Chlordécone Martinique-Guadeloupe, DAAF Martinique et outil PRODIGE pour la Guadeloupe).
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 201 -->
 
 Mesures de la pollution dans les sols agricoles Il s'agira de poursuivre l'intégration des résultats d'analyses de sol d'auto-contrôle demandées par les agriculteurs dans les SIG dédiés et la mise à disposition d'une cartographie de la pollution à la population.
 
@@ -6112,7 +5919,6 @@ Dans le secteur agricole, il vise notamment l’accompagnement des agriculteurs 
 L'axe 4 intègre également pour une grande part l'accompagnement et la reconversion des marins-pêcheurs impactés par la pollution à la chlordécone et les interdictions de pêche subséquentes.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ACTION N° 09 2,9 %
 
@@ -6154,7 +5960,6 @@ A ce jour, en Occitanie, le Plan Littoral 21 est articulé autour des 3 axes sui
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 203 -->
 
 ### AXE 1 : Pour une vitrine française de la résilience écologique 250 000 € en AE et 150 000 € en CP.
 
@@ -6177,7 +5982,6 @@ Pour faire du littoral de l’Occitanie un territoire inclusif, il est nécessai
 Des travaux de requalification urbaine des stations par l’aménagement, les liaisons et l’amélioration des services dans les stations seront également menés dès 2018.
 
 <!-- p. 205 -->
-<!-- entete-page: PROGRAMME 147 -->
 
 # Politique de la ville
 
@@ -6196,7 +6000,6 @@ Des travaux de requalification urbaine des stations par l’aménagement, les li
 <!-- /sommaire -->
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Politique de la ville Programme n° 147 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -6231,7 +6034,6 @@ Cette exigence d’action renforcée se traduira dans les autres secteurs priori
 La politique de cohésion des territoires et de renforcement du lien social repose en outre sur la vitalité du tissu associatif et un partenariat étroit entre les pouvoirs publics et la société civile. Les crédits d’intervention de la politique de la ville seront sanctuarisés, afin d’assurer le soutien de l’État à l’action et aux initiatives des acteurs de terrain, associations et collectivités. Le travail de simplification au profit des associations sera relancé (dématérialisation des demandes de subventions, généralisation des conventions pluriannuelles de financement) et les conseillers citoyens accompagnés et formés.
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2018 PROJET ANNUEL DE PERFORMANCES Politique de la ville Programme n° 147 207 -->
 
 La transformation profonde des quartiers et de leur image repose par ailleurs sur une nouvelle impulsion donnée au renouvellement urbain. Conformément aux engagements présidentiels, l’enveloppe du nouveau programme de renouvellement urbain (NPNRU) sera doublée pour atteindre 10 Md€, afin d’améliorer les conditions de vie des habitants des quartiers qui présentent les dysfonctionnements urbains les plus importants (216 quartiers d’intérêt national et 264 quartiers d’intérêt régional). Ce doublement de l’enveloppe de renouvellement urbain s’accompagnera du retour de l’État au financement de l’Agence nationale pour la rénovation urbaine (ANRU), avec une contribution d’un milliard d’euros sur la durée du programme, aux côtés d’Action Logement et des bailleurs sociaux.
 
@@ -6258,7 +6060,6 @@ La mobilisation des fonds structurels européens (FSE et FEDER), à hauteur d’
 Depuis le 1er janvier 2016, la gestion des moyens d’intervention de la politique de la ville a été reprise dans les circuits budgétaires et comptables de l’État, suite à la dissolution de l'agence nationale pour la cohésion sociale et l'égalité des chances (ACSé). La chaîne de paiement des 22 000 subventions « politique de la ville » pour les 13 000 porteurs de projet a été dématérialisée. Les taux historiques d'engagement et de consommation des crédits délégués aux services déconcentrés en charge de la politique de la ville atteints en 2017, attestent de la réussite de cette opération.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Politique de la ville Programme n° 147 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 La régionalisation du programme constitue le deuxième temps de cette réforme. A compter du 1 er janvier 2018, le préfet de région se verra confier la mission de  responsable de budget opérationnel (BOP). Le niveau départemental demeurera l’échelon de référence pour la mise en œuvre de la politique de la ville, dans un lien direct avec les EPCI, les communes et les acteurs de proximité (associations, entreprises, organismes HLM, etc.).
 
@@ -6282,7 +6083,6 @@ En 2018, la simplification des procédures administratives sera poursuivie, nota
 <!-- /tableau -->
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Politique de la ville Programme n° 147 209 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6320,7 +6120,6 @@ Explications sur la construction de l’indicateur :
 L'indicateur 1.1 mesure l’écart entre la densité d’établissements exerçant une activité d’industrie et de commerce dans les territoires zones franches urbaines – territoires entrepreneurs (ZFU-TE) et celle constatée dans les unités urbaines correspondantes. Les données permettant de mesurer cet écart sont fournies par l’Insee, généralement, pendant l'été. Exceptionnellement cette année, la livraison des données de réalisation 2016 est reportée en fin d'année 2017. L’année 2015 présente une légère augmentation de l’écart entre territoires entrepreneurs et unités urbaines correspondantes (évolution de -29,3 à -30,7 entre 2014 et 2015) et une stabilisation de l’écart spécifique aux commerces. Toutefois, ce constat en termes d’écart ne doit pas masquer une augmentation sous-jacente des densités d’établissements, que ce soit dans les territoires entrepreneurs ou dans les unités urbaines avoisinantes, traduisant une dynamique positive.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Politique de la ville Programme n° 147 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 La prévision 2017 et la cible 2020 de réduction de l'écart des densités d'établissement en ZFU-TE et dans les unités urbaines environnantes ont été revues à la baisse, la fin de la possibilité de nouvelles entrées dans le dispositif spécifique d'exonérations sociales réduisant le flux des installations.
 
@@ -6361,7 +6160,6 @@ Concernant l'année scolaire 2015-2016, le taux de réussite au diplôme nationa
 Un des objectifs de la loi Refondation pour l’école est de réduire à moins de 10 % les écarts de réussite scolaire entre les écoles et établissements en éducation prioritaire et les autres.
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Politique de la ville Programme n° 147 211 -->
 
 L’écart entre les établissements REP+ et l’ensemble des établissements demeure toutefois supérieur aux prévisions inscrites initialement au PAP 2017. Ce constat s’explique par le fait que pour que le bénéfice des nouveaux moyens déployés soit maximal, il est nécessaire que les élèves puissent en bénéficier depuis leur entrée en 6 e : ce ne sera donc sans doute pas avant le millésime 2019 du brevet (soit 4 années de collèges) que les effets seront maximaux.
 
@@ -6395,7 +6193,6 @@ Sous-indicateur 2 : Enquêtes Emploi en continue de l'Insee ;
 La source référence pour mesurer l’emploi et la demande d’emploi est l’enquête emploi en continue de l’Insee car elle permet de produire des indicateurs  (taux de chômage notamment) au sens du bureau international du travail. L’écart des taux de chômage entre les quartiers prioritaires et des agglomérations qui les abritent permet de rendre compte de la plus forte demande d’emploi en quartiers prioritaires.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Politique de la ville Programme n° 147 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -6424,7 +6221,6 @@ Pour le PAP 2018, un nouveau sous-indicateur relatif à l'écart entre le taux d
 <!-- /tableau -->
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Politique de la ville Programme n° 147 213 -->
 
 Précisions méthodologiques
 
@@ -6437,7 +6233,6 @@ L’indicateur 4.1 rendant compte du taux de couverture des démolitions au titr
 S’agissant des indicateurs relatifs au NPNRU, dont les premières opérations seront financées en 2017-2018, les cibles sont définies à compter de 2020.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Politique de la ville Programme n° 147 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -6468,7 +6263,6 @@ S’agissant des indicateurs relatifs au NPNRU, dont les premières opérations 
 <!-- /tableau -->
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Politique de la ville Programme n° 147 215 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -6497,7 +6291,6 @@ S’agissant des indicateurs relatifs au NPNRU, dont les premières opérations 
 <!-- /tableau -->
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Politique de la ville Programme n° 147 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 <!-- tableau id=p216-t237 pages=216 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -6524,7 +6317,6 @@ S’agissant des indicateurs relatifs au NPNRU, dont les premières opérations 
 <!-- /tableau -->
 
 <!-- p. 217 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Politique de la ville Programme n° 147 217 -->
 
 ### DÉPENSES FISCALES10
 
@@ -6549,7 +6341,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^11]: 11 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2017 ou 2016) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Politique de la ville Programme n° 147 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 <!-- tableau id=p218-t147 pages=218-219 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT (11)
@@ -6572,10 +6363,8 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 219 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Politique de la ville Programme n° 147 219 -->
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6622,7 +6411,6 @@ Deux  transferts sortants ont été réalisés lors du PLF 2018 :
 <!-- /tableau -->
 
 <!-- p. 221 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 221 -->
 
 <!-- tableau id=p221-t174 pages=221 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -6685,7 +6473,6 @@ Les délégués du préfet sont systématiquement positionnés en préfecture.
 Dans le cadre du PLF 2018, le montant alloué au CAS pension est estimé à 5 361 362 euros.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 <!-- tableau id=p222-t166 pages=222 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -6731,7 +6518,6 @@ La masse salariale portée par le programme correspond au remboursement des rém
 - ou par un remboursement direct de l’employeur après mouvement de fongibilité asymétrique pour les agents ne relevant pas de la fonction publique d’État. Dans le cas d’un agent de la fonction publique d’État, le remboursement est forfaitaire (60 000 € pour un agent de catégorie A, 45 000 € pour un agent de catégorie B, CAS inclus). Dans le cas d’un agent d’une autre fonction publique, le remboursement est effectué sur la base du coût réel. Le CGET veille à ce que cette prise en charge n’induise pas un surcoût important par rapport aux forfaits déterminés. Les délégués du préfet bénéficient également d’une prime spécifique de fonctions, encadrée par le décret n° 2016-1972 du 28 décembre 2016, modifiant le décret n° 2008-1311 du 11 décembre 2008 et l’arrêté du 20 avril 2012, modifié par l’arrêté du 28 décembre 2016, fixant le montant annuel de la prime spécifique de fonctions attribuée aux agents exerçant les fonctions de délégué du préfet dans les quartiers de la politique de la ville.
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 223 -->
 
 Son montant est de 3700 euros brut par an, il peut être modulé par le préfet de plus ou moins 40 % (soit un montant variant de 2 220€ à 5 180€ pour une année pleine). Les montants présentés seront susceptibles d’évoluer au regard des décisions qui seront prises par le Gouvernement à l’issue du rendez-vous salarial prévu à l’automne 2017.
 
@@ -6762,7 +6548,6 @@ Son montant est de 3700 euros brut par an, il peut être modulé par le préfet 
 <!-- /tableau -->
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -6804,7 +6589,6 @@ Sur le périmètre du programme 147, le montant des engagements antérieurs à 2
 Le programme s’exécute principalement en AE=CP donc les engagements non couverts par des paiements sont résiduels au 31 décembre de chaque année.
 
 <!-- p. 225 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 225 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -6834,7 +6618,6 @@ Prévus à l’article 6 de la loi n°2014-173 du 21 février 2014 de programmat
 Les crédits du programme « Politique de la ville » et plus particulièrement ceux inscrits au titre de cette action constituent des crédits spécifiques, intervenant en complément des crédits de droit commun de chacune des politiques sectorielles (éducation, santé, emploi...), qu’elles soient de la compétence des collectivités locales ou de l’État. Conclus pour une durée de 6 ans (2015-2020), les contrats de ville permettent donc de formaliser les engagements réciproques de l'ensemble des partenaires. Plusieurs documents viendront renforcer, en 2017-2018, cette mobilisation du « droit commun » : une annexe d’engagements de service public synthétisant les engagements financiers ou opérationnels de chacun des signataires des contrats ; un pacte financier et fiscal de solidarité adopté au niveau de l’EPCI pour structurer la solidarité intercommunale ; un rapport politique de la ville adopté annuellement au niveau de l’EPCI pour retracer la mobilisation en faveur des quartiers.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Enfin, les contrats de ville comportent une clause de revoyure à mi-parcours. L’évaluation intermédiaire des contrats de ville qui sera réalisée, au premier semestre 2018, permettra de réinterroger les priorités identifiées lors du diagnostic initial, d’apprécier les résultats des actions mises en œuvre et de procéder aux adaptations nécessaires.
 
@@ -6865,7 +6648,6 @@ Les actions d'ingénierie, le co-financement des équipes projets en charge de l
 Ces crédits correspondent à l’ensemble des interventions, hors dispositif « adultes relais », au bénéfice direct des habitants des quartiers. Les interventions qu’ils financent couvrent principalement les trois piliers des contrats de ville. S’y ajoutent d’autres domaines d’intervention transversaux (jeunesse, lutte contre les discriminations, égalité femmes-hommes, soutien à la vie associative, lien social, participation des habitants). Les principaux champs d'intervention sont « l'éducation et l'accès aux savoirs de base », le « lien social, la citoyenneté et la participation des habitants », l'emploi et le développement économique, sur lesquels sont programmés en 2018 respectivement 34 %, 24 % et 21 % des crédits des actions territorialisées des contrats de ville. L’année 2018 permettra de concrétiser plusieurs engagements présidentiels pour « réussir dans nos quartiers ». Ainsi, le dédoublement des classes de CP pour les écoliers scolarisés en REP + est déjà effectif à la rentrée 2017. Il est prévu d’étendre cette mesure aux écoles en REP pour la rentrée 2018. Le programme 147 accompagne cet effort du ministère de l’Éducation nationale en poursuivant le développement des actions menées au titre de la politique de la ville dans les établissements situés dans les QPV (programme de réussite éducative, contrat local d’accompagnement à la scolarité...).
 
 <!-- p. 227 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 227 -->
 
 Le déploiement de la police de sécurité au quotidien permettra de renforcer et d’adapter l’action des services de police et de gendarmerie dans les quartiers. L’enjeu est de restaurer la confiance de la population envers ces services et de lutter contre le sentiment d’insécurité qui règne dans les quartiers. En complément de ces engagements ciblés sur les quartiers et mis en œuvre par les ministères partenaires, le ministère de la cohésion des territoires mobilisera également les moyens qui lui seront confiés en 2018 dans le cadre du projet présidentiel. Ainsi, les orientations principales des programmations financières des contrats de ville seront axées sur :
 
@@ -6898,7 +6680,6 @@ En outre, les ministères s’engagent à déployer des moyens spécifiques conc
 - le déploiement de pôles de stages pour les élèves ne possédant pas un réseau relationnel suffisant, et d’espaces parents au sein des établissements scolaires ;
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 - la mise en place de projets de réussite éducative (PRE) en faveur des collégiens scolarisés en REP+, et la poursuite de la mise en œuvre de dispositifs intégrés aux contrats de ville (les cordées de la réussite et les parcours d’excellence, École ouverte…). Dès la rentrée scolaire 2017, il a été décidé de dédoubler les effectifs des classes de CP en REP+, soit 2 500 classes, afin qu’elles bénéficient d’un taux d’encadrement d’un professeur pour 12 élèves environ.
 
@@ -6937,7 +6718,6 @@ Ce programme favorise un partenariat étroit entres les acteurs locaux (collecti
 La dotation prévue pour 2018, en diminution de 7 M€ par rapport à la LFI 2017, s'ajuste en fait à la réalisation 2016 et à la prévision de réalisation 2017.En effet, depuis 2015, les crédits des contrats de ville et ceux relatifs aux programmes de réussite éducative sont devenus fongibles. Cette globalisation des crédits a permis aux préfets de répondre au mieux aux enjeux des territoires prioritaires inscrits dans les contrats de ville :
 
 <!-- p. 229 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 229 -->
 
 - adaptation à la nouvelle géographie des quartiers prioritaires pour chaque PRE et transition programmée dans les quartiers de veille active ;
 
@@ -6976,7 +6756,6 @@ Les actions financées tendent à soutenir et à valoriser les compétences des 
 - le soutien aux réseaux d’écoute, d’appui et d’accompagnement des parents (REAAP) ciblés sur les quartiers prioritaires ;
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 - le développement des actions innovantes de modes de garde d’enfants, visant à favoriser la disponibilité des parents dans la réalisation de leurs démarches d’insertion sociale et professionnelle, et aux actions d’expérimentation de modes de garde adaptés aux besoins spécifiques non couverts par les modes d’accueil traditionnels, comme les horaires décalés ;
 
@@ -7013,7 +6792,6 @@ Les financements concernent les domaines suivants :
 - le domaine sportif, où l’accent est mis sur la réduction des inégalités d’accès à la pratique et aux équipements. Le développement des diagnostics partagés de l’offre sportive doit permettre notamment de cibler davantage les quartiers prioritaires dans les projets éligibles aux interventions du centre national du développement du sport (CNDS). Ces éléments doivent concourir à l’adaptation des acteurs du sport à la spécificité des quartiers prioritaires. L’accent sur le développement des pratiques multisports, féminines et celles émergentes permet également de rendre compte de cette spécificité des quartiers prioritaires. Un effort particulier est attendu pour améliorer l’accès des jeunes femmes et des femmes aux clubs sportifs et aux sports de haut niveau ;
 
 <!-- p. 231 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 231 -->
 
 - l’accès aux droits et aux services publics. En matière d’accès aux droits, les financements de la politique de la ville concernent les publics peu couverts par des services de droit commun et résidant dans des quartiers prioritaires de la politique de la ville. Il s’agit de soutenir l’orientation des personnes vers des structures plus appropriées pour faire valoir leurs droits, les conseiller et les accompagner éventuellement dans leurs démarches administratives et juridiques, mais aussi de les faire bénéficier de consultations juridiques ou de l’assistance d’un tiers qualifié. Les interventions de la politique de la ville dans ce domaine ne visent pas les structures ou les actions généralistes de droit commun. Sont privilégiées les actions qui facilitent l’accessibilité géographique aux services publics et tendent à améliorer la qualité de l’accueil et de l’information apportée par les agents de ces services. Par ailleurs, des actions sont conduites par des associations spécialisées, pour garantir l’accès aux droits, telles que l’accompagnement des victimes de discriminations ou les actions de communication contre le racisme et le sexisme ;
 
@@ -7028,7 +6806,6 @@ Enfin, cette thématique intègre le programme « Ville Vie Vacances » au titre
 Elle constitue l’un des axes des contrats de ville pour combattre les inégalités. Le combat contre les discriminations, souvent dénoncées par les habitants des quartiers, fait l’objet d’une forte demande sociale. Les actions menées s’attachent à lever le déni des acteurs publics et privés, à mettre des mots sur la réalité vécue et à renforcer l’enjeu fondamental qu’est la citoyenneté. Parmi les critères énoncés par la loi, la prévention des discriminations liées à l’origine, réelle ou supposée et la discrimination territoriale à l’adresse sont éligibles au soutien et aux financements sur les crédits spécifiques de la politique de la ville.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Les actions de prévention et de lutte contre les discriminations dans le cadre de la politique de la ville mobilisent essentiellement des outils d’ingénierie : les diagnostics stratégiques territoriaux, les formations des acteurs territoriaux et les plans territoriaux de prévention des discriminations.
 
@@ -7051,7 +6828,6 @@ Concernant l’emploi, ces financements complémentaires aux dispositifs de droi
 - le renforcement de l’accès des jeunes à la formation notamment dans le cadre du plan « 500 000 formations supplémentaires », de l’accès à l’alternance et aux mises en situation professionnelle. En partenariat avec les conseils régionaux et les chambres consulaires, des actions diverses sont mises en place : promotion de l’alternance (forums, mini-stages…), remise à niveau, mise en relation avec des entreprises… ;
 
 <!-- p. 233 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 233 -->
 
 - les actions permettant de lever les freins à la formation et à l’emploi sont encouragées, notamment celles favorisant la mobilité et le développement des modes de garde mieux adaptés, en particulier aux contraintes des familles monoparentales et aux horaires de travail décalés qui concernent des femmes isolées. La mobilisation en droit commun des caisses d’allocations familiales sur cette thématique est essentielle.
 
@@ -7072,7 +6848,6 @@ Géré au niveau régional, le financement de l’État est conditionné, d’un
 14 338 jeunes dont 32 % issus des quartiers prioritaires y ont été accueillis en 2016. Le taux de sortie en formation qualifiante ou en emploi est de 55 %.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Le soutien au développement de ce dispositif est maintenu en 2018.
 
@@ -7097,7 +6872,6 @@ Ces actions permettent également d’accompagner les sites en sortie de rénova
 Les actions poursuivies et renforcées au titre de ce volet « transport et mobilité » ont pour but de favoriser les déplacements de tous les habitants des quartiers prioritaires et notamment l’accès à l’emploi des publics issus de ces quartiers, en leur permettant l’acquisition d’une mobilité autonome, par l’information et l’apprentissage et en leur proposant une offre matérielle de mobilité. Ces actions visent l’information, l'apprentissage de la mobilité et l’accès à la palette des services de mobilité disponibles : diagnostics de mobilité des habitants, formation à la mobilité, autopartage, covoiturage, location à bas prix, transports à la demande, accès facilité au permis de conduire, auto-écoles sociales, ateliers mobilité, garage solidaire… Dans ce cadre, l'appui à la création et au développement des plates-formes de mobilité, structures coordinatrices de nombreuses actions de mobilité, constitue une réponse adaptée et prioritaire.
 
 <!-- p. 235 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 235 -->
 
 PILOTAGE, INGÉNIERIE DES CONTRATS DE VILLE : 10,1 M€
 
@@ -7138,7 +6912,6 @@ Les frais de gestion prélevés par l’Agence des services et de paiement sont 
 Les adultes-relais assurent des fonctions de médiation en lien avec les thématiques prioritaires de la politique de la ville et les programmes mis en œuvre (programme de réussite éducative, soutien à la parentalité, gestion urbaine de proximité…). Il s’agit également de fournir à terme une solution d’insertion sociale et professionnelle aux bénéficiaires des contrats adultes-relais. Des enquêtes réalisées sur les sortants du dispositif au cours des dernières années montrent que 3 adultes-relais sur 5 trouvent un emploi ou une formation qualifiante à l’issue de leur expérience. Le bilan de leur intervention est très positif : 38 000 personnes sont mises en relation avec les institutions chaque mois grâce aux adultes-relais, plus de 12 000 familles sont suivies dans le cadre de la médiation scolaire, 6 800 dysfonctionnements sont constatés annuellement dans le cadre de la veille technique, 8 200 situations conflictuelles sont traitées chaque mois (enquête SYNOPTIC 2015).
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Le montant annuel de l’aide financière de l’État aux activités des adultes relais a été revalorisé au 1 er juillet 2017, il est désormais de 19 112 €. En effet, l’article D 5134- 160 du code du travail prévoit que le montant annuel de cette aide est revalorisé au 1er juillet de chaque année, proportionnellement à l’évolution du salaire minimum interprofessionnel de croissance (SMIC) Financement du plan de professionnalisation des adultes relais : 1 M€
 
@@ -7176,7 +6949,6 @@ La contribution du ministère en charge de la politique de la ville au fonctionn
 L’EPIDe contribue à l’insertion sociale et professionnelle de jeunes adultes volontaires, de 18 à 25 ans, sans qualification ni emploi et en voie de marginalisation. Une deuxième chance est offerte à des jeunes désireux de consacrer les efforts nécessaires à leur inclusion dans la vie sociale et le marché du travail. L'implantation territoriale de l’EPIDe est nationale et le siège social de l'établissement coordonne les missions des 19 centres qui ont accueilli 3 469 jeunes en 2016, répartis dans 12 régions. Le nombre de places a été porté de 2 085 à  2 715à l’été 2017, suite à une décision du comité interministériel pour l’égalité et la citoyenneté (CIEC) du 6 mars 2015 qui prévoyait une extension des 18 centres existants et la création de deux nouveaux centres. Un « volontaire » reste 8 mois en moyenne dans un centre, d’où le delta entre nombre de places et nombre de jeunes. Actuellement, 29 % des volontaires qui intègrent l’EPIDE résident dans les quartiers prioritaires de la politique de la ville (QPV). Une politique de prospection et d’admission favorisant le recrutement des volontaires issus de ces quartiers a été mise en œuvre pour atteindre l’objectif de 50 % figurant dans le contrat d’objectifs et de performance 2015-2017 de l’établissement.
 
 <!-- p. 237 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 237 -->
 
 En 2016, 52 % des volontaires ont été insérés en emploi ou en formation qualifiante ou diplômante, contre 48 % en 2015. La baisse importante du coût moyen de la place installée (passé de 36,2 K€ à 32,45 K€) et, dans une moindre mesure, du coût moyen du volontaire intégré (24,56 K€ contre 25,5 K€ précédemment) rend compte des efforts de l’établissement en matière de rationalisation des dépenses. La baisse du taux d’occupation observée en 2016 (78 %, contre 90 % en 2015) témoigne des difficultés, pour les centres qui ont connu une extension importante de leur capacité d’accueil, à augmenter de manière rapide leur recrutement.
 
@@ -7210,7 +6982,6 @@ L’action « stratégie, ressources et évaluation » sert de cadre à l’ense
 Enfin, cette action porte également la contribution de la France au Programme européen de coopération territoriale Urbact III. Il s'agit d'un programme européen d'échanges pour un développement urbain durable et intégré, qui contribue à la réalisation des objectifs de la stratégie. Le CGET assure pour le compte de l’ensemble des États membres et des États partenaires (la Norvège et la Suisse), les fonctions d’autorité de gestion de ce programme. Pour l'ensemble du programme (2014-2020), sa contribution financière est de 1,4 M€.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 <!-- tableau id=p238-t168 pages=238 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -7245,7 +7016,6 @@ Ces crédits financent :
 Ces crédits concourent à l’animation des acteurs de la politique de la ville à hauteur de 4,2 M€ en AE=CP. Les 21 centres de ressources de la politique de la ville contribuent à la mise en œuvre de la politique de la ville dans le cadre des missions pour lesquelles ils sont subventionnés par l’État et les collectivités locales. Il s’agit principalement de l’animation technique des réseaux d’acteurs professionnels, de la montée en compétence des acteurs locaux, et de la capitalisation et la diffusion de leur expertise territoriale. Ils s’adressent à tous les acteurs de la politique de la ville : chefs de projet, délégués du préfet, agents des services déconcentrés de l’État et des collectivités locales, agents d’organismes publics, élus locaux et responsables associatifs. Ils participent à l’animation de la politique de la ville dans les régions, pour accompagner la mise en œuvre des contrats de ville. Le cadre de référence  de leur action a fait l’objet d’une actualisation.
 
 <!-- p. 239 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 239 -->
 
 ACTION N° 04 3,5 %
 
@@ -7275,7 +7045,6 @@ La contribution de l'État sera versée sur la toute la période du NPNRU, qui s
 Pour 2018, la contribution de l’État sera de 15 millions d’euros (AE=CP).
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Politique de la ville Programme n° 147 OPÉRATEURS PLF 2018 -->
 
 <!-- tableau id=p240-t127 pages=240 -->
 - **Titre** : OPÉRATEURS
@@ -7328,7 +7097,6 @@ Pour 2018, la contribution de l’État sera de 15 millions d’euros (AE=CP).
 Rappel du schéma d’emplois 2018 en ETP -2
 
 <!-- p. 241 -->
-<!-- entete-page: PLF 2018 OPÉRATEURS Politique de la ville Programme n° 147 241 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -7367,7 +7135,6 @@ Sont identifiés, dans le cadre de ce nouveau programme, 200 quartiers d’inté
 Les premières conventions de renouvellement urbain ont été signées début 2017, après l’établissement des protocoles de préfiguration précisant l’ambition des projets et constituant la feuille de route du futur projet de renouvellement urbain. Les protocoles de préfiguration arrêtent le programme de travail détaillé. Ils peuvent prévoir le financement par l'ANRU d'opérations d'ingénierie inscrites dans le programme de travail (étude, expertise, conduite de projet…), et le cas échéant des opérations d'investissement.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Politique de la ville Programme n° 147 OPÉRATEURS PLF 2018 -->
 
 Les 216 quartiers d’intérêt national et les 264 quartiers d’intérêt régional sont couverts par 236 protocoles de préfiguration. 120 protocoles ne concernent que des projets régionaux, les 116 autres portent sur des quartiers nationaux, et le cas échéant des quartiers régionaux situés dans le même EPCI
 
@@ -7415,7 +7182,6 @@ Conformément à la convention de décembre 2015 entre l’Acsé, l’ANRU et le
 <!-- /tableau -->
 
 <!-- p. 243 -->
-<!-- entete-page: PLF 2018 OPÉRATEURS Politique de la ville Programme n° 147 243 -->
 
 ### BUDGET INITIAL 2017 DE L’OPÉRATEUR
 
@@ -7470,7 +7236,6 @@ Conformément à la convention de décembre 2015 entre l’Acsé, l’ANRU et le
 Les engagements se sont achevés fin 2015. Sur la base des projections effectuées par les directions départementales des territoires, le niveau de crédits de paiement au titre du programme national pour la rénovation urbaine a été fixé à 837 M€ en budget initial 2017.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Politique de la ville Programme n° 147 OPÉRATEURS PLF 2018 -->
 
 ### S’agissant du NPNRU
 
@@ -7529,7 +7294,6 @@ La convention organisant les relations entre l’État et l’ANRU a été sign�
 Un budget annexe a été créé au sein de l’ANRU afin d’assurer l’étanchéité entre les procédures liées aux investissements d’avenir et celles qui relèvent des autres missions de l’ANRU.
 
 <!-- p. 245 -->
-<!-- entete-page: PLF 2018 OPÉRATEURS Politique de la ville Programme n° 147 245 -->
 
 Au budget 2017 :
 

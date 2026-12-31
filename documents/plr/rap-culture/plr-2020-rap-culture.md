@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -157,7 +156,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 ## CULTURE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Culture Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -188,7 +186,6 @@ Pour mémoire, les différents programmes de la mission culture ont les objets s
 Le programme 175 « Patrimoines » finance les politiques publiques destinées à constituer, préserver, enrichir, mettre en valeur et rendre accessible au public le plus large, le patrimoine dans toutes ses composantes : matérielle, immatérielle, muséale, monumentale, urbaine, paysagère, archéologique, architecturale et archivistique.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2020 BILAN DE LA PROGRAMMATION PLURIANNUELLE Culture Mission 9 -->
 
 Le programme 131 « Création » a pour objectif de soutenir la diversité et le renouvellement de l’offre culturelle, à toutes les étapes de la vie d’une œuvre : commande, création, production, diffusion et conservation. Dans ce cadre, l’action de l’État en faveur de la création artistique s’est articulée autour de quatre axes : l’amélioration du soutien à la création et à la diffusion des œuvres, l’accès de tous à la culture et l’irrigation des territoires prioritaires, la conduite de projets d’investissements décisifs et l’accompagnement de la structuration des professions et de la pérennisation de l’emploi.
 
@@ -221,7 +218,6 @@ Pour le programme « Transmission des savoirs et démocratisation de la culture
 Au -delà des mesures d’urgence mises en place tout au long de l’année 2020, le ministère de la Culture a poursuivi son action autour des priorités déclinées par chacun de ses programmes budgétaires, qui sont détaillés dans ce RAP.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Culture Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 ### CONTRIBUTION AU PLAN FRANCE RELANCE
 
@@ -263,7 +259,6 @@ En 2020, un plan de relance pour la culture, doté de 2 milliards d’euros a é
 [^1]: [1] Étude du DEPS sur « L’impact de la crise du Covid-19 sur les secteurs culturels » publiée en juillet 2020
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2020 BILAN DE LA PROGRAMMATION PLURIANNUELLE Culture Mission 11 -->
 
 ### OBJECTIF 3 : Favoriser un accès équitable à la culture notamment grâce au développement de l'éducation artistique et culturelle (P224)
 
@@ -278,7 +273,6 @@ En 2020, un plan de relance pour la culture, doté de 2 milliards d’euros a é
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Culture Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2020 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -318,7 +312,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2020 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Culture Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -362,7 +355,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Culture Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2020 -->
 
 <!-- tableau id=p014-t217 pages=14 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
@@ -428,7 +420,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 ## PATRIMOINES
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Patrimoines Programme n° 175 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -457,7 +448,6 @@ Ces moyens seront complétés par le déploiement du plan de relance pour le sec
 Le ministère a conduit un dialogue constant avec les professionnels des différents secteurs (archéologie, conservation-restauration, musées, architecture…) pour favoriser la reprise rapide d’une activité soutenue dans le respect des exigences sanitaires. Des protocoles sanitaires sectoriels ont été élaborés. Le ministère de la Culture a incité les opérateurs patrimoniaux et leurs réseaux à reprendre, dans les conditions sanitaires nécessaires, les chantiers de conservation et de restauration sur les collections et les monuments, ainsi qu’à maintenir, autant que possible, les budgets dédiés aux opérations de conservation-restauration. Les opérateurs d’archéologie préventive ont été en capacité d’accompagner la reprise progressive de l’aménagement du territoire.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2020 BILAN STRATÉGIQUE Programme n° 175 Patrimoines 17 -->
 
 Le ministère de la Culture a par ailleurs encouragé et soutenu les projets qui ont permis de conserver – voire de renouveler – le lien avec les publics (expositions numériques, découverte de l’histoire de l’art, projets d’éducation artistique et culturelle, etc.). L’utilisation des ressources numériques sur internet a fortement augmenté pendant cette période de crise sanitaire. Dans le domaine des archives, des services ont donné accès à distance à des documents non encore diffusables sur internet et ont développé des offres de numérisation à la demande. Plusieurs services ont appelé à collecter des archives relatives au confinement (mémoires de confinement).
 
@@ -476,7 +466,6 @@ Les travaux de sécurisation-consolidation de la cathédrale, estimés à 165 M
 Le ministère de la Culture a poursuivi le déploiement du plan d’action « sécurité cathédrales », lancé en octobre 2019, après l’incendie de Notre-Dame de Paris, et destiné à renforcer les opérations préventives de mise en sécurité contre les incendies des cathédrales appartenant à l’État. Les outils de gestion partagée (plan de sauvegarde des biens culturels, cahier des charges d’exploitation) sont en cours de généralisation et 4,6 M€ d’étude et de travaux de sécurisation ont été engagés.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Patrimoines Programme n° 175 BILAN STRATÉGIQUE PLR 2020 -->
 
 ### 3. Le ministère a poursuivi son action de mise en valeur des territoires, de transmission du patrimoine aux générations futures et de développement des partenariats avec les différents acteurs
 
@@ -499,7 +488,6 @@ Au-delà de ces dispositifs, les deux tiers du budget ont été cette année enc
 - En outre, le programme « Patrimoines » s’attache à accompagner durablement les collectivités, avec, par exemple, la restauration extérieure de l’hôtel de ville de Châtillon-en-Diois (Drôme, Auvergne-Rhône-Alpes). Il soutient également les propriétaires privés d’édifices protégés au titre des monuments historiques dans leurs projets de restauration et d’entretien, comme c’est le cas pour la restauration des intérieurs du château de
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2020 BILAN STRATÉGIQUE Programme n° 175 Patrimoines 19 -->
 
 Montméry à Ambazac (Haute-Vienne, Nouvelle-Aquitaine) ou celle du mur nord des douves du château de Serrant à Saint-Georges-sur-Loire (Maine-et-Loire, Pays de la Loire).
 
@@ -516,7 +504,6 @@ Dans le domaine des musées, le ministère s’est employé à accompagner les m
 Dans le domaine de l’archéologie, le ministère a accompagné les opérateurs d’archéologie préventive en contribuant à faciliter la reprise de leurs activités de terrain grâce à l’élaboration concertée d’un guide sectoriel détaillant les mesures sanitaires à observer et les bonnes pratiques à mettre en œuvre pour limiter la propagation du virus. En outre, le ministère de la Culture a poursuivi sa politique territoriale. Au sein des centres de conservation et d’étude, l’expérimentation en 2019 de la gestion des biens archéologiques avec l’INRAP, conduite sous le contrôle des services régionaux de l’archéologie des DRAC/DAC a abouti à l’officialisation d’une gestion partagée des données scientifiques de l’archéologie sur sept sites. Après l’expérimentation menée en 2019 vers un élargissement européen des Journées nationales de l’archéologie (JNA), la participation active de 29 pays européens, France comprise, a consacré l’extension des JNA en Journées européennes de l’archéologie (JEA). Le contexte sanitaire a nécessité de basculer cette manifestation sur une édition essentiellement numérique (80 % des activités proposées) intitulée #Archéorama.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Patrimoines Programme n° 175 BILAN STRATÉGIQUE PLR 2020 -->
 
 Dans le domaine du patrimoine culturel immatériel, le ministère contribue au renforcement du réseau des acteurs du patrimoine culturel immatériel sur le territoire national en soutenant les actions pour la mise en œuvre du plan de sauvegarde de l’Équitation de tradition française, inscrite à l’UNESCO. La deuxième édition des Journées du patrimoine culturel immatériel « Antilles-Guyane & Festival lyannaj twass ek sèn » ont bénéficié d’un soutien pour leur organisation et la publication de leurs actes mettant en valeur le riche apport de ces territoires ultramarins au PCI de la France.
 
@@ -529,7 +516,6 @@ La restitution des biens culturels issus de contextes coloniaux a pris une nouve
 Dans ce cadre, la restitution au Bénin de 26 œuvres du trésor royal d’Abomey, conservées par le Musée du quai Branly-Jacques Chirac, à la suite de leur don aux collections nationales par le Général Alfred Dodds et au Sénégal, d’un sabre, avec son fourreau, dit d’El Hadj Omar Tall, conservé par le Musée de l’Armée, à la suite de leur don à ce musée national par le Général Louis Archinard, a été proposée au Parlement sous la forme d’un projet de loi spécifique porté par le Ministère de la culture et représentant le seul moyen de déroger d’une manière très circonscrite au principe d’inaliénabilité des collections publiques. Le transfert de propriété de ces biens a été autorisé par la loi n° 2020-1673 du 24 décembre 2020, qui donne un délai d’un an à la France pour procéder au retour matériel des œuvres concernées.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2020 BILAN STRATÉGIQUE Programme n° 175 Patrimoines 21 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -556,7 +542,6 @@ Dans ce cadre, la restitution au Bénin de 26 œuvres du trésor royal d’Abome
 ### INDICATEUR 3.2 Taux de ressources propres des institutions patrimoniales et architecturales
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Patrimoines Programme n° 175 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -610,7 +595,6 @@ N1 = nombre d’arrêtés de prescription de diagnostics pris par le préfet au 
 N2 = nombre de dossiers d’aménagement reçus dans les DRAC pour instruction archéologique au cours de l’année n +le stock restant à instruire en fin d’année n-1 ;
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 175 Patrimoines 23 -->
 
 2ᵉ ligne : I = N3 / N2, exprimé en %, où :
 
@@ -653,7 +637,6 @@ En matière d’archéologie préventive (indicateur 1.2), les indicateurs relat
 Concernant la qualité de la maîtrise d’ouvrage État (indicateur 1.3), l’indicateur relatif au respect des coûts des opérations conduites par l’Opérateur du patrimoine et des projets immobiliers de la culture (OPPIC) pour les opérations sous convention de mandat de maîtrise d’ouvrage en cours et terminées dans l’année dépasse la cible fixée à 110  % en raison de l’incidence financière d’un avenant qui intègre, pour la convention relative au réaménagement du site Richelieu de la Bibliothèque nationale de France, l’impact de la crise sanitaire et les travaux complémentaires liés au curage de la charpente du bâtiment C4 consécutif à la découverte de la présence de mérule.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Patrimoines Programme n° 175 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### OBJECTIF
 
@@ -696,7 +679,6 @@ I1 = somme des 18-25 ans résidents de l’Union européenne ayant fréquenté l
 I2 = somme des visites (payantes et gratuites) dans l’année des collections permanentes des musées nationaux du programme Patrimoines, des monuments nationaux (monuments nationaux ouverts à la visite et gérés par le CMN et le Domaine national de Chambord) et des collections permanentes de la CAPA.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 175 Patrimoines 25 -->
 
 ### INDICATEUR 2.2 – Accessibilité des collections au public
 
@@ -766,7 +748,6 @@ N2 : nombre de personnes ayant répondu à l'enquête.
 En raison de la pandémie de Covid-19, l’édition 2020 a été décalée à l’automne et l’enquête a été fortement perturbée en raison du deuxième confinement, intervenu début novembre 2020.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Patrimoines Programme n° 175 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -785,7 +766,6 @@ Concernant l’accessibilité physique des collections (indicateur 2.2), les ré
 La part des visiteurs très satisfaits de leur visite atteint 79 % en 2020 dépassant ainsi la cible fixée à 75. Elle s’élève respectivement à 77,7 % et 80,4 % pour les musées nationaux et pour les monuments nationaux. Il convient de relever que les résultats de l’enquête « A l’écoute des visiteurs » sont à prendre avec précaution étant donné les difficultés rencontrées pour mener l’enquête et la baisse historique de la fréquentation des institutions patrimoniales liées au contexte sanitaire. Il s’agit par ailleurs de la première année de mise en place de cet indicateur.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 175 Patrimoines 27 -->
 
 ### OBJECTIF
 
@@ -858,7 +838,6 @@ N1 = autres produits
 N2 = produits calculés (précisés dans l’encart CAF)
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Patrimoines Programme n° 175 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 N3 = autres ressources
 
@@ -879,7 +858,6 @@ Concernant les travaux de restauration des monuments historiques n’appartenant
 concernant le taux de ressources propres des institutions patrimoniales (indicateur 3.2), la crise sanitaire a entraîné la fermeture des établissements sur près de 6 mois. après un niveau de fréquentation 2019 proche des records de 2018, l’année 2020 est marquée par une chute massive de la fréquentation de 70  % en moyenne. la prévision initiale du taux de ressources propres était de 50 % et l’exécution indique un taux moyen de 30 %. derrière ces moyennes se cachent des disparités. les établissements dont le modèle économique repose sur la fréquentation touristique et un niveau élevé de ressources propres ont été plus exposés à la crise. en valeur, le louvre, le cmn, la rmn-gp et versailles représentent à eux seuls 80 % des pertes. les taux de ressources propres de certains établissements sont ainsi en net retrait par rapport à 2019. c’est le cas notamment de l’établissement public de versailles (-54 points), des musées d’orsay et de l’orangerie (-58 points), du musée du louvre (-42 points) et du musée picasso (-52 points). les deux-tiers des pertes de recettes proviennent de la billetterie. les recettes liées à l’activité domaniale (location, événements, tournages…) ont aussi durement pâti de la crise sanitaire tandis que les revenus tirés de l’activité commerciale des boutiques se sont taris. l’année 2021 devrait connaître des taux de ressources propres d’autant plus faibles qu’ils subiront l’effet de moindres recettes tirées d’une activité encore très réduite conjugué au relèvement des financements de l'état dans le cadre du plan de relance.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 175 Patrimoines 29 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -934,7 +912,6 @@ concernant le taux de ressources propres des institutions patrimoniales (indicat
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Patrimoines Programme n° 175 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -981,7 +958,6 @@ concernant le taux de ressources propres des institutions patrimoniales (indicat
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 175 Patrimoines 31 -->
 
 <!-- tableau id=p031-t226 pages=31 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1019,7 +995,6 @@ concernant le taux de ressources propres des institutions patrimoniales (indicat
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Patrimoines Programme n° 175 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1063,7 +1038,6 @@ concernant le taux de ressources propres des institutions patrimoniales (indicat
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 175 Patrimoines 33 -->
 
 <!-- tableau id=p033-t136 pages=33 -->
 - **Titre** : ARRÊTÉS DE REPORT D'AENE
@@ -1113,7 +1087,6 @@ concernant le taux de ressources propres des institutions patrimoniales (indicat
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Patrimoines Programme n° 175 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p034-t136 pages=34 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -1133,7 +1106,6 @@ concernant le taux de ressources propres des institutions patrimoniales (indicat
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 175 Patrimoines 35 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1174,10 +1146,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 175 Patrimoines 37 -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1224,7 +1194,6 @@ Les crédits portés au titre du programme 175 « Patrimoines » au sein du pr
 À l’occasion des débats parlementaires, les crédits du programme ont été strictement maintenus.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 39 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -1267,7 +1236,6 @@ Le budget du programme a été majoré par voie de décrets de transferts et vir
 Les crédits du programme ont également fait l’objet d’une ouverture en LFR à hauteur de 24,70 M€ en AE=CP au titre du soutien de l’État aux opérateurs patrimoniaux dans le contexte de la crise sanitaire.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p040-t136 pages=40 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -1289,7 +1257,6 @@ L’intégralité de la réserve a été levée en cours de gestion au titre des
 - le reliquat, d’un montant de 14,8 M€ en AE et 14,7 M€ en CP, a été par ailleurs provisionné par versement au CMN au titre des opérations de restauration concernant les monuments retenus dans le cadre de la mission confiée à Stéphane Bern « Patrimoine en péril ».
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 41 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1329,7 +1296,6 @@ Cette génération de CPER s’inscrit dans une volonté de renforcer la mise en
 Après une phase de négociation menée au premier semestre 2015, l’ensemble des contrats a été signé en septembre 2015. Le montant initialement contractualisé pour les projets patrimoniaux du programme 175 s’élève à 100,2 M€.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Un premier ajustement est intervenu en 2016 conformément à la circulaire du Premier ministre du 8 mars 2016 adressée aux préfets de région afin d’ajuster le contenu des contrats aux nouvelles priorités avec d’éventuelles modifications de programmation et de répartition des crédits dans un cadre budgétaire global inchangé. Dans le cadre de cette révision, des crédits complémentaires ont été arbitrés par le Premier Ministre en septembre 2016, augmentant ainsi le montant de l’enveloppe contractualisée (11,02 M€).
 
@@ -1360,7 +1326,6 @@ La construction du centre de conservation et de ressources (CCR) du Musée des c
 Le bâtiment du CCR du MuCEM a été livré le 31 août 2012. Le coût du projet a été revu à la hausse à la suite de la livraison du bâtiment et l’échéancier du PPP a été actualisé afin de prendre en compte les dépenses réellement effectuées. Le versement des loyers a débuté en 2012. Le montant du loyer prend en compte le financement de l’investissement et du dédit (34,7 M€ en AE et 29,9 M€ en CP), des frais financiers (21,9 M€) et du fonctionnement pendant les 25 années du contrat (35,6 M€), soit un coût total de 92,2 M€ à l’issue de celui-ci en 2037.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 43 -->
 
 <!-- tableau id=p043-t126 pages=43 lignes=AE|CP -->
 |  |  | 2018 et avant › Prévision | 2018 et avant › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2022 › Prévision | 2023 et après › Prévision |
@@ -1374,7 +1339,6 @@ Le bâtiment du CCR du MuCEM a été livré le 31 août 2012. Le coût du projet
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p044-t157 pages=44 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1409,7 +1373,6 @@ Le bâtiment du CCR du MuCEM a été livré le 31 août 2012. Le coût du projet
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 +reports 2019 +mouvements réglementaires +FdC +AdP +fongibilité asymétrique +LFR
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 45 -->
 
 Le montant des engagements sur années antérieures non soldées au 31 décembre 2019 s’élève à 752,57 M€ (R3).
 
@@ -1444,7 +1407,6 @@ Les restes à payer sur les crédits gérés par les DRAC concernent essentielle
 - des musées territoriaux (17 %), dont notamment la restructuration du musée savoisien de Chambéry en Auvergne-Rhône-Alpes (2,43 M€), la rénovation du musée Dobrée à Nantes (1,97 M€) en Pays-de-la-Loire ou les travaux du musée Inguimbertine de Carpentras (1,54 M€).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1466,7 +1428,6 @@ Au total, l’exécution de l’action 1 s’élève, après correction de l’i
 ### I – CRÉDITS MONUMENTS HISTORIQUES (387,43 M€ en AE et 411,43 M€ en CP)
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 47 -->
 
 ### A/ CRÉDITS MONUMENTS HISTORIQUES « HORS GRANDS PROJETS »
 
@@ -1481,7 +1442,6 @@ Au total, l’exécution de l’action 1 s’élève, après correction de l’i
 - fongibilité pour couvrir les besoins de fonctionnement d’autres secteurs patrimoniaux (soutien à l’investissement pour les bâtiments des archives départementales, fouilles archéologiques et centres de conservation et d’étude des vestiges…).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### 1. Dépenses de fonctionnement : 27,42 M€ en AE et 23,01 M€ en CP
 
@@ -1520,7 +1480,6 @@ A cela peuvent s'ajouter de nombreuses opérations menées par les DRAC, financ�
 Au total ce sont donc 4,57 M€ en AE et 4,03 M€ en CP qui ont été consacrés en 2020 à l'amélioration de la sécurité incendie dans les cathédrales de l'État.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 49 -->
 
 ### 3. Dépenses d’intervention : 151,19 M€ en AE et 129,66 M€ en CP
 
@@ -1545,7 +1504,6 @@ Enfin, ces montants intègrent également les dépenses effectuées au titre de 
 Sur 3 900 sites en péril signalés par la Mission Bern, ce sont au total 509 projets (y compris monuments non inscrits ou classés) qui ont pu être sélectionnés en 2018, 2019 et 2020. Les sites concernés, répartis sur tout le territoire français (outre-mer inclus), relèvent d’une grande diversité de typologies (patrimoine rural et vernaculaire, cultuel, culturel, castral, industriel, paysager) et d’époques (du patrimoine archéologique à celui du XXe siècle). Au-delà de la seule restauration de monuments historiques, le Loto du Patrimoine contribue également à la mise en valeur du patrimoine des territoires, en cohérence avec l’action du ministère de la Culture, contribuant ainsi à soutenir l’économie locale.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 14,99 M€ en AE=CP ont été versés aux opérateurs monuments historiques et assimilés ci-dessous au titre de leur dotation en fonds propres (hors Centre des monuments nationaux et grands projets).
 
@@ -1586,7 +1544,6 @@ L’écart entre la LFI et l’exécution s’explique notamment comme suit :
 - par l’octroi d’une dotation complémentaire d’un montant de 30 M€ pour la restauration du château de Villers-Cotterêts correspondant à la participation du programme des investissements d’avenir III au financement de ce projet.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 51 -->
 
 ### C/ RESTAURATION DE LA CATHÉDRALE NOTRE DAME DE PARIS
 
@@ -1611,7 +1568,6 @@ Le financement de ces travaux de sécurisation a été permis par le rattachemen
 - Les crédits centraux : 2,24 M€ en AE et 2,33 M€ en CP
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les crédits de fonctionnement courant centraux et se décomposent ainsi :
 
@@ -1640,7 +1596,6 @@ Le détail des budgets du CMN et de l’EPV est présenté dans la partie « Op
 - Crédits déconcentrés : 0,01 M€ en CP correspondant à des études menées préalablement à la constitution de sites patrimoniaux remarquables, notamment en Occitanie.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 53 -->
 
 ### 3. Dépenses d’intervention : 6,77 M€ en AE et 6,78 M€ en CP
 
@@ -1676,7 +1631,6 @@ Ces subventions, versées aux associations sur l’ensemble du territoire, visen
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -1724,7 +1678,6 @@ Ces crédits ont permis de financer des études et des prestations de service en
 L’exécution en DRAC correspond notamment à des opérations pluriannuelles d’études relatives aux secteurs sauvegardés, par exemple à Périgueux, Saint-Omer, ou Strasbourg.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 55 -->
 
 ### Subventions pour charges de service public : 17,30 M€ en AE=CP
 
@@ -1777,7 +1730,6 @@ Les crédits alloués aux autres collectivités ont permis de financer :
 - 0,45 M€ en AE et 0,27 M€ en CP ont été affectés à des travaux en espaces protégés.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
@@ -1826,7 +1778,6 @@ Les dépenses de fonctionnement s’élèvent à 346,83 M€ en AE et 331,23 M
 Les dépenses de fonctionnement courant de l’action 03 « Patrimoine des musées de France » correspondent, pour 15,78 M€ en AE et 15,49 M€ en CP, aux moyens de fonctionnement alloués aux musées nationaux et autres institutions disposant du statut de service à compétence nationale relevant du service des musées de France (fonctionnement des services, entretien des bâtiments, conservation et connaissance scientifique des œuvres, accueil du public).
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 57 -->
 
 Ces dépenses sont réparties par structure comme suit :
 
@@ -1855,7 +1806,6 @@ Les crédits de fonctionnement pour charges de service public de ces opérateurs
 Au regard de la LFI 2020, l’exécution présentée ci-dessus intègre des crédits inscrits initialement en investissement et au titre de la restauration des collections nationales, qui sont très majoritairement consommés en fonctionnement par les musées nationaux.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### Par ailleurs, 20,80 M€ en AE et 5,52 M€ en CP ont été exécutés comme suit :
 
@@ -1890,7 +1840,6 @@ L’écart entre la LFI et l’exécution des crédits s’élève à 13,21 M�
 - un complément à hauteur de 1,60 M€ en faveur du château de Fontainebleau au titre du soutien de l’État dans le contexte de la crise sanitaire ;
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 59 -->
 
 - un complément à hauteur de 4,06 M€ en faveur du musée Picasso au titre du transfert de la masse salariale du directeur au titre du soutien de l’État dans le contexte de la crise sanitaire ;
 
@@ -1923,7 +1872,6 @@ L’écart entre la LFI et l’exécution, d’un montant de 2,26 M€ en AE=CP
 - un complément à hauteur de 3,50 M€ en faveur de l’établissement public de la réunion des musées nationaux et du Grand Palais au titre de diverses charges de fonctionnement.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 DÉPENSES D’INVESTISSEMENT
 
@@ -1968,7 +1916,6 @@ Un rétablissement de crédits (0,58 M€ en AE=CP induisant une consommation n
 Centre national du costume de scène et de la scénographie (CNCS) de Moulins.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 61 -->
 
 ### Crédits déconcentrés : 21,58 M€ en AE et 21,53 M€ en CP
 
@@ -2013,7 +1960,6 @@ L’écart entre la LFI et l’exécution constatée s’élève à 4,10 M€ e
 - le fléchage de la dotation en fonds propres hors gel du musée Picasso (0,42 M€ en AE=CP) vers les crédits d’investissements centraux au titre de la participation du musée au financement des travaux relatifs au Centre d’étude picassiennes.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -2064,7 +2010,6 @@ Par ailleurs, 6 325 € CP ont été exécutés en services déconcentrés pou
 Comme chaque année, la subvention pour charges de service public versée à la Cité de l’architecture et du patrimoine à hauteur de 0,16 M€ en AE=CP est destinée au traitement des archives d’architectes, conformément aux missions statutaires relatives à la contribution de cette institution « à la collecte, à la conservation et à la valorisation des archives d’architecture » (Art. R142-1du Code du patrimoine, 2°).
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 63 -->
 
 DÉPENSES D’INVESTISSEMENT
 
@@ -2105,7 +2050,6 @@ Interventions en investissement : 4,76 M€ en AE et 4,11 M€ en CP
 Ces crédits ont principalement contribué au financement de la construction ou la rénovation de bâtiments d’archives départementales, notamment en Auvergne-Rhône-Alpes (0,10 M€ en AE et 1,63 M€ en CP), dans les Hauts-de-France (1,60 M€ en AE et 0,13 M€ en CP), en Bretagne (0,89 M€ en AE et 0,32 M€ en CP) en Normandie (0,80 M€ en AE) et en Occitanie (0,15 M€ en AE et 0,82 M€ en CP).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -2148,7 +2092,6 @@ DÉPENSES D’INVESTISSEMENT
 Les dépenses d’investissement s’élèvent à 2,27 M€ en AE=CP et se décomposent comme suit :
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 65 -->
 
 Conformément à ses missions statutaires, la RMN-GP acquiert, pour le compte de l’État et sur décision de la ministre chargée de la Culture, des biens culturels présentant un intérêt ou une valeur artistique, archéologique, ethnologique ou historique et destinés à faire partie des collections nationales confiées à la garde des musées nationaux.
 
@@ -2191,7 +2134,6 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 Les dotations en fonds propres s’élèvent à 3,75 M€ en AE=CP.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les dotations en fonds propres ont notamment bénéficié au CNAC-GP, au Musée Guimet, au Musée du Quai Branly, au CMN et la CAPA
 
@@ -2229,7 +2171,6 @@ Au total, l’exécution de l’action 9 s’élève à 153,78 M€ en AE et 15
 ### DÉTAIL SUR LE SOUTIEN AUX OPÉRATIONS D’ARCHÉOLOGIE PRÉVENTIVE :
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 67 -->
 
 <!-- tableau id=p067-t145 pages=67 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2282,7 +2223,6 @@ Ces investissements, d’un montant total de 0,95 M€ en AE et 7,19 M€ en C
 - pour 0,15 M€ en AE=CP au titre d’études préalables menées par l’OPPIC en vue de la construction d’un centre de conservation et d’études à La Ciotat ;
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 - pour 0,27 M€ en AE et 0,10 M€ en CP au titre de fouilles programmées en région Nouvelle-Aquitaine ;
 
@@ -2329,7 +2269,6 @@ Les dépenses d’opérations financières s’élèvent à 1,47 M€ en AE=CP 
 L’écart avec la LFI correspond à l’application de la réserve de précaution.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 69 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -2433,7 +2372,6 @@ L’écart avec la LFI correspond à l’application de la réserve de précauti
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 71 -->
 
 ### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -2475,7 +2413,6 @@ L’écart avec la LFI correspond à l’application de la réserve de précauti
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p072-t114 pages=72 -->
 | Opérateur Réalisation 2019 Prévision 2020 Réalisation2020 › Musée du Louvre | ETPT rémunérés par ce programme ou d'autres programmes 0 0 0 | ETPT rémunérés par les opérateurs › sous plafond * › 1 976 1 984 1 898 | ETPT rémunérés par les opérateurs › hors plafond › 46 1 10 40 0 11 36 0 12 | ETPT rémunérés par les opérateurs › dont contrats aidés › 46 1 10 40 0 11 36 0 12 | ETPT rémunérés par les opérateurs › dont apprentis › 46 1 10 40 0 11 36 0 12 | ETPT rémunérés par d'autres collectivités › 0 0 3 |
@@ -2519,7 +2456,6 @@ L’écart avec la LFI correspond à l’application de la réserve de précauti
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 73 -->
 
 <!-- tableau id=p073-t169 pages=73 -->
 - **Titre** : FISCALITÉ AFFECTÉE AUX OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
@@ -2546,7 +2482,6 @@ L’écart avec la LFI correspond à l’application de la réserve de précauti
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Patrimoines Programme n° 175 OPÉRATEURS PLR 2020 -->
 
 ## OPÉRATEURS
 
@@ -2577,7 +2512,6 @@ Le Contrat d’objectifs et de performance 2019-2021 a été approuvé lors de l
 Le travail sur la modernisation du DSA de l’École de Chaillot a été entrepris, avec un conseil pédagogique renouvelé, et une nouvelle offre en matière de formation continue a été créée.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 175 Patrimoines 75 -->
 
 <!-- tableau id=p075-t150 pages=75 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -2616,7 +2550,6 @@ L’établissement a également bénéficié d’un transfert de 16 k€ en prov
 Enfin, l’établissement a bénéficié en gestion d’un transfert de 22 k€ en provenance du programme 224 dont notamment 8 k€ au titre des actions menées dans le cadre du dispositif « Été culturel et apprenant » et 10 k€ en faveur des actions de coopération internationale de l’École de Chaillot.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Patrimoines Programme n° 175 OPÉRATEURS PLR 2020 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -2664,7 +2597,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 Le résultat de l’année 2020 est déficitaire (-366 k€) mais en amélioration de +85 k€ par rapport aux prévisions initiales qui l’établissaient à -451 k€. Cette amélioration du résultat procède principalement de la diminution des charges (-2,35 M€) et principalement des charges de fonctionnement autre que les charges de personnel (-1, 9 M€) du fait de la fermeture de l’établissement pendant plusieurs mois. De plus, la diminution des produits (-2,27  M€) est légèrement inférieure à la diminution des charges ; elle repose principalement sur la diminution des ressources propres (-2,1 M€) qui ont été affectées par la crise sanitaire (-925 k€ de recettes issues de la valorisation du domaine, -781 k€ de recettes de mécénats et parrainage et -350 k€ de recettes de billetterie). Un écart de 187 k€ est constaté en fin d’exercice sur la subvention pour charge de service public, du fait de la non-comptabilisation en fin d’exercice de la compensation de la gratuité pour les personnels de l’éducation nationale (95 k€), qui en altère son montant à la baisse, mais également de l’assimilation à la SCSP de versements de collectivités (72 k€) et au titre de la saison culturelle « Africa 2020 » dans le cadre de Kinshasa Chroniques (30 k€) en budget initial, qui en avait alors altéré son niveau à la hausse. En conséquence, l’insuffisance d’autofinancement initialement prévue (-101 k€) s’améliore et s’établit à -99 k€.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 175 Patrimoines 77 -->
 
 Compte tenu de l’octroi, par le ministère, d’une dotation complémentaire de 500 k€ pour soutenir la poursuite des investissements de l’établissement, et de la hausse des investissements réalisés par rapport aux prévisions (+339 k€, soit un total d’1,1 M€), l’apport au fonds de roulement s’élève à 170 k€ (+163 k€ par rapport aux prévisions initiales). Le niveau du fonds de roulement est ainsi porté à 4,9 M€.
 
@@ -2731,7 +2663,6 @@ Compte tenu de l’octroi, par le ministère, d’une dotation complémentaire d
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Patrimoines Programme n° 175 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p078-t339 pages=78 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -2773,7 +2704,6 @@ Compte tenu de l’octroi, par le ministère, d’une dotation complémentaire d
 Le solde budgétaire s’établit à 515 k€ et est supérieur de 508 k€ aux prévisions initiales. Cette amélioration résulte d’une diminution des dépenses (-2,5 M€) supérieure à la diminution des recettes (-2 M€). La diminution des dépenses (-11 % par rapport à 2019) réside principalement dans la diminution des dépenses de fonctionnement (à hauteur de -2,3 M€, soit -19 % par rapport à 2019) et dans celle des dépenses de personnel (en baisse de -470 k€, soit -5  %) du fait de la fermeture de l’établissement pendant plusieurs mois compte tenu du contexte de crise sanitaire. Les dépenses d’investissement progressent de 38 % (+290 k€) compte tenu de la mise en œuvre du projet du centre des collections et archives d’architecture (2C2A).
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 175 Patrimoines 79 -->
 
 Les recettes diminuent de 9 %, principalement sous l’effet de la baisse des ressources propres (-2,3 M€, soit -51 %) et notamment de la diminution des recettes de valorisation du domaine (-925 k€ soit -51 %), de mécénat et parrainage (-781 k€, soit -62 %) et de billetterie (-350 k€, soit -38 %). Les autres financements publics diminuent de 105 k€ (soit -87 %) du fait de la non-perception des subventions versées par les collectivités territoriales (-72 k€) et de la saison « Africa 2020 » (-30 k€) tandis que les financements de l’État fléchés progressent de 57 % (soit +500 k€) compte tenu du versement d’une dotation complémentaire au titre du soutien aux investissements.
 
@@ -2816,7 +2746,6 @@ Fin 2020, la trésorerie est abondée de 1 M€. Le niveau de trésorerie s’�
 L’écart entre la prévision des emplois rémunérés par l’opérateur, sous plafond, et la réalisation en 2020 est de 7 ETPT, contre 4 en 2019. Compte tenu de la crise sanitaire, qui a empêché la concrétisation de plusieurs recrutements en cours, l’effectif total réalisé tous statuts confondus, en équivalent temps plein travaillé (ETPT) est en diminution par rapport à 2019 et à la projection initiale pour 2020.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Patrimoines Programme n° 175 OPÉRATEURS PLR 2020 -->
 
 ### CMN - CENTRE DES MONUMENTS NATIONAUX
 
@@ -2845,7 +2774,6 @@ Début 2020, l’EPIC du Mont-Saint-Michel a été créé, ce qui a donné lieu 
 La crise est venue bousculer la stratégie de l’établissement et a conduit son président à mettre à jour le projet stratégique présenté précédemment aux tutelles, qui devrait être décliné en contrat d’objectifs et de performance.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 175 Patrimoines 81 -->
 
 Le CMN poursuit parallèlement l’amélioration de son modèle de gestion : dématérialisation des procédures financières et administratives (aujourd’hui quasiment achevée), équipement massif des agents dans le cadre du télétravail, ou encore intégration des marchés publics dans le logiciel financier permettant d’améliorer le suivi de leur exécution. L’exercice 2020 a été la première année d’exécution du nouveau Schéma Directeur du Système d’Information (SDSI), qui prévoit entre autres un meilleur débit pour les monuments et une sécurisation renforcée des systèmes d’information.
 
@@ -2893,7 +2821,6 @@ Sur le programme 175 « Patrimoines », l’écart entre les crédits votés en 
 - le versement d’une subvention complémentaire de 146 k€ au titre de la mise en œuvre de mesures catégorielles ;
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Patrimoines Programme n° 175 OPÉRATEURS PLR 2020 -->
 
 - le versement d’un complément de 100 k€ en AE=CP dédiés au pavoisement ;
 
@@ -2938,7 +2865,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 175 Patrimoines 83 -->
 
 <!-- tableau id=p083-t142 pages=83 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -2970,7 +2896,6 @@ Les emplois augmentent (+0,8 M€) sous l’effet de l’IAF (36,9 M€) et ma
 Au terme de l’exercice, le fonds de roulement de l’établissement s’élève à 103,6  M€ (contre 144,5 M€ en 2019). Il est entièrement fléché au titre de la restauration de Villers-Cotterêts, de l’Hôtel de la Marine et des monuments du réseau.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Patrimoines Programme n° 175 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p084-t144 pages=84 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -3031,7 +2956,6 @@ Au terme de l’exercice, le fonds de roulement de l’établissement s’élèv
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 175 Patrimoines 85 -->
 
 <!-- tableau id=p085-t142 pages=85 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3081,7 +3005,6 @@ En ce qui concerne la ventilation des dépenses par destination, on constate une
 - une hausse des dépenses dévolues au patrimoine de +34 % en AE (+39,4 M€) mais une diminution à hauteur de -33 % des CP (-47 M€). La hausse des AE concerne l’accélération des travaux de restauration du château de Villers-Cotterêts (+20 M€) ainsi que la finalisation du chanter de reconversion de l’Hôtel de la Marine
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Patrimoines Programme n° 175 OPÉRATEURS PLR 2020 -->
 
 (+3,6 M€) dont l’avancée a été fortement impactée par la crise sanitaire. La diminution des CP correspond notamment au décalage de l’ouverture de l’Hôtel de la Marine (-4,3 M€) ainsi qu’au décalage de plusieurs paiements dont celui relatif à l’organisation d’une cérémonie de panthéonisation ;
 
@@ -3119,7 +3042,6 @@ L’écart entre l’exécution 2020 et le plafond relevé (99 ETPT) résulte pr
 La variation observée entre les exécutions 2019 et 2020 provient de l'extension en année pleine de la délégation de gestion (intervenue au 1er juin 2019) au CMN des fonctionnaires qui lui sont affectés.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 175 Patrimoines 87 -->
 
 ### CNAC-GP - CENTRE NATIONAL D'ART ET DE CULTURE - GEORGES POMPIDOU
 
@@ -3158,7 +3080,6 @@ Le schéma pluriannuel de stratégie immobilière (SPSI) de l'établissement, co
 L’établissement a engagé, en 2019, une réflexion en matière de développement durable, tant au plan de ses pratiques de consommation et de dépenses qu’au plan de la programmation scientifique et culturelle. Un plan d’action a été présenté au conseil d’administration du 24 novembre 2020. Le bilan d’achats 2020 a été présenté au conseil d’administration du 9 mars 2020.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Patrimoines Programme n° 175 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p088-t150 pages=88 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -3204,7 +3125,6 @@ De plus, des compléments de subvention ont été versés depuis le programme 22
 En outre, l’établissement a reçu une subvention du programme 131 « Création » dans le cadre des travaux relatifs au désamiantage et à la rénovation de l’espace de projection de l’IRCAM (1 030 k€ en AE et 1 150 k€ en CP).
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 175 Patrimoines 89 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -3254,7 +3174,6 @@ Le résultat de l’année 2020 est bénéficiaire et s’établit à 1,4 M€
 Il en résulte par conséquent une capacité d’autofinancement de 1,5 M€, alors qu’il était initialement prévu une insuffisance d’autofinancement à hauteur de -2,1 M€.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Patrimoines Programme n° 175 OPÉRATEURS PLR 2020 -->
 
 En investissement, une amélioration des ressources de 30,3 M€ est constatée grâce à la hausse du financement de l’actif par des tiers autres que l’État (+32,4 M€), correspondant principalement à la valorisation financière des acquisitions d’œuvres d’art à titre gratuit grâce aux dons, legs, donations et dations (27,3 M€).
 
@@ -3303,7 +3222,6 @@ Il en résulte un abondement du fonds de roulement de 17,4 M€ alors qu’il �
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 175 Patrimoines 91 -->
 
 <!-- tableau id=p091-t142 pages=91 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -3365,7 +3283,6 @@ Il en résulte un abondement du fonds de roulement de 17,4 M€ alors qu’il �
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Patrimoines Programme n° 175 OPÉRATEURS PLR 2020 -->
 
 Le solde budgétaire positif (20,7 M€), était prévu négatif lors de l’élaboration du budget initial (-8,6 M€). Il progresse de 29,2 M€ sous l’effet de la baisse des dépenses (-27,1 M€, soit -20 %), principalement d’investissement (-13,2 M€, soit -58 %) du fait d’un ajustement à la baisse des crédits d’acquisitions, de la déprogrammation des études du schéma directeur dans l’attente de la finalisation du nouveau calendrier du projet et du report des travaux du Canopy.  Des baisses de dépense sont également constatées sur les enveloppes de fonctionnement (-9,9 M€, soit -20 %) et de personnel (-4 M€, soit -6 %) compte tenu des économies réalisées du fait de la crise sanitaire et de la fermeture de l’établissement au public pendant plusieurs mois qu’elle a entraînée. Parallèlement, les recettes enregistrent une hausse de 2,1 M€ par rapport à la prévision initiale (soit +2 %). Cette hausse est portée par le soutien apporté par l’État à l’établissement dans le contexte de la crise sanitaire (+8,99 M€) ainsi que par le versement de la subvention de la région Île-de-France pour le projet de centre de réserves d’œuvres à Massy (10 M€). Ces versements permettent ainsi à l’établissement d’enregistrer une hausse des recettes malgré l’importante baisse des ressources propres enregistrées du fait de la crise sanitaire (-17,9 M€) dont -10,4 M€ de recettes de billetterie, -3,7 M€ de recettes de mécénats et parrainages non fléchées, -3,2 M€ de recettes de valorisation du domaine et -1,9 M€ de recettes de tournée et itinérances d’expositions (décalage d’expositions hors les murs, retard sur le recouvrement de recettes liées à l’implantation d’un centre éphémère à Shanghai).
 
@@ -3401,7 +3318,6 @@ Fin 2020, la trésorerie est abondée de 17,2 M€. Elle s’établit ainsi à
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 175 Patrimoines 93 -->
 
 (1) La réalisation reprend la présentation du RAP 2019.
 
@@ -3434,7 +3350,6 @@ L'exposition Mon nom est personne (Alexandre Périgot) a particulièrement attis
 L’exposition Folklore a été montée en octobre 2020 mais n’a pu être montrée au public en raison du second confinement. L’exposition semi-permanente Le grand Mezzé, a été installée en décembre 2020 sans avoir pu être ouverte au public.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Patrimoines Programme n° 175 OPÉRATEURS PLR 2020 -->
 
 Si plus de 10 000 élèves ont pu être accueillis au musée dans ses périodes d'ouverture, le lien avec les publics a aussi été maintenu pendant les deux périodes de fermeture, notamment dans le cadre de l'Eté culturel et apprenant et par des activités hors les murs dans les Écoles et centres sociaux (2 500 enfants ont participé aux ateliers).
 
@@ -3473,7 +3388,6 @@ Dans le cadre de la démarche transversale pilotée par la direction de l’immo
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 175 Patrimoines 95 -->
 
 L’écart de -634 k€ entre les crédits votés en LFI 2020 et l’exécution 2020 sur le programme "Patrimoines" s’explique en fonctionnement par :
 
@@ -3512,7 +3426,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Patrimoines Programme n° 175 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p096-t165 pages=96 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -3556,7 +3469,6 @@ Il en résulte un apport au fonds de roulement de 1,5 M€, ce qui porte son ni
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 175 Patrimoines 97 -->
 
 <!-- tableau id=p097-t130 pages=97 -->
 - **Unité** : (en milliers d'euros)
@@ -3622,7 +3534,6 @@ Il en résulte un apport au fonds de roulement de 1,5 M€, ce qui porte son ni
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Patrimoines Programme n° 175 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p098-t141 pages=98 -->
 - **Unité** : (en milliers d'euros)
@@ -3665,7 +3576,6 @@ La répartition des dépenses est relativement stable par rapport à l’année 
 Fin 2020, la trésorerie est abondée de 1,8 M€. Elle s’établit ainsi à 30,8 M€.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 175 Patrimoines 99 -->
 
 <!-- tableau id=p099-t136 pages=99 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3719,7 +3629,6 @@ En réponse au contexte sanitaire particulier et afin de s'adapter aux préconis
 - Mise à disposition de visites plus développées dans les jardins permettant également une meilleure répartition des visiteurs dans le domaine.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Patrimoines Programme n° 175 OPÉRATEURS PLR 2020 -->
 
 Un certain nombre d’actions culturelles a pu être initié au cours de l’année 2020, et ce malgré les contraintes rencontrées. De juin à octobre, des groupes d’élèves, de jeunes de centres de loisirs et des groupes associatifs ont été accueillis dans le cadre de plusieurs opérations estivales mais aussi des Journées européennes du patrimoine, de la semaine de la Science ou encore du mois du Handicap. Durant l’été, près de 2 000 enfants des centres aérés de Paris et sa région ont écouté les contes des médiateurs venus jusqu’à eux.
 
@@ -3754,7 +3663,6 @@ Un contrat d’objectifs et de performance, couvrant la période 2018-2022, a é
 Le schéma pluriannuel de stratégie immobilière (SPSI) a été approuvé par le conseil d’administration en avril 2011. Il est en cours de renouvellement dans le cadre de la démarche transversale pilotée par la direction de l’immobilier de l’État (DIE) : la phase diagnostic pour la période 2018-2022 a été présentée au conseil d’administration de juin 2019 et la phase stratégie 2020-2024 a été finalisée fin 2020 et transmise aux ministères de tutelle.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 175 Patrimoines 101 -->
 
 <!-- tableau id=p101-t150 pages=101 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -3803,7 +3711,6 @@ L’établissement a également bénéficié de subventions du programme 224 Tra
 Il a également bénéficié d’un transfert à partir du programme 224 à hauteur de 190 k€ au titre des actions menées dans le cadre du dispositif « Été culturel et apprenant ».
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Patrimoines Programme n° 175 OPÉRATEURS PLR 2020 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -3853,7 +3760,6 @@ Le résultat de l’année 2020 est déficitaire (-30,7 M€) et nettement inf�
 Les charges, qui enregistrent des économies liées à la fermeture de l’établissement pendant plusieurs mois dans le contexte de crise sanitaire, diminuent dans une moindre proportion (-4,8 M€). Cette diminution est principalement liée à la baisse des charges de personnels (-7,6 M€). Les charges de fonctionnement autres que les charges de personnel augmentent de 2,8 M€ sous l’effet de la hausse de la dotation aux amortissements et provisions relatives notamment aux redevances de concessions titrées mais dont le versement est suspendu compte tenu des périodes de fermetures liées à la crise sanitaire. Retraitées de la dotation aux amortissements et provisions, les charges de fonctionnement autres que les charges de personnel diminuent de 2 M€.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 175 Patrimoines 103 -->
 
 En conséquence, l’établissement, qui prévoyait de dégager une capacité d’autofinancement (CAF) de 8,5 M€, se trouve en insuffisance d’autofinancement à hauteur de 19,6 M€.
 
@@ -3902,7 +3808,6 @@ Le niveau d’insuffisance d’autofinancement conduit à un prélèvement sur l
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Patrimoines Programme n° 175 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p104-t142 pages=104 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -3964,7 +3869,6 @@ Le niveau d’insuffisance d’autofinancement conduit à un prélèvement sur l
 Le solde budgétaire de l’établissement est nettement inférieur aux prévisions, passant d’un déficit de 14,3 M€ au budget initial à un déficit de 31,1 M€ en fin d’exercice.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 175 Patrimoines 105 -->
 
 Cette évolution résulte d’une diminution des recettes (de l’ordre de -38 M€, soit -29 %) plus importante que la diminution des dépenses (de l’ordre de -21,2 M€ en CP, soit -15 %). La baisse des recettes résulte de la diminution des recettes propres (-50,4 M€, soit -63 %) fortement impactées par la fermeture de l’établissement aux publics pendant plusieurs mois, et principalement de la baisse des recettes de billetterie (-45,1 M€, soit -16 %) et de celles issues de la valorisation du domaine (-5,9 M€, soit -55 %). Les autres financements publics sont également en diminution (-4,5 M€) compte tenu notamment du report du versement de subventions des conseils départementaux des Yvelines et des Hauts de Seine pour le projet de création d’un « Campus d’excellence » au sein de la Grande Écurie et pour celui de restauration de la grille des « Cents marches », dont les conventions ont été finalisées courant 2020 (-3 M€). Les financements de l’État augmentent (+16,8 M€) traduisant son soutien à l’établissement dans le contexte de crise, tant en fonctionnement (+6 M€) qu’en investissement (+10,7 M€).
 
@@ -3999,7 +3903,6 @@ Fin 2020, la trésorerie est prélevée de 28,8 M€. Elle s’établit ainsi �
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Patrimoines Programme n° 175 OPÉRATEURS PLR 2020 -->
 
 (1) La réalisation reprend la présentation du RAP 2019.
 
@@ -4026,7 +3929,6 @@ Plusieurs évènements ont dû être reportés à 2021, comme le Festival de l�
 Bien que fermé au public, le château de Fontainebleau a néanmoins poursuivi ses autres activités. C’est le cas des chantiers, notamment ceux du schéma directeur et de l’escalier en Fer-à-cheval, qui ont repris dès le 11 mai. C’est le cas aussi pour les collections du château, qui ont continué de s’enrichir en 2020 grâce à trois acquisitions majeures et au retour à Fontainebleau d’un grand nombre de meubles en provenance du château et conservés dans les réserves du Mobilier national. Par ailleurs, après plusieurs années d’études et de consultation, un repreneur a été sélectionné pour redonner vie au quartier des Héronnières, qui accueillera un campus international des arts.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 175 Patrimoines 107 -->
 
 Les mesures sanitaires mises en place pour endiguer l’épidémie de la Covid-19 ont aussi eu un impact sur les conditions de travail des agents du château. L’établissement a ainsi procédé à la mise en place du travail à distance et à l’aménagement de postes nécessaires (distanciation, parois en plexiglass…) ainsi qu’à l’achat de masques, de gel hydro alcoolique et d’équipements spécifiques de protection individuelle.
 
@@ -4073,7 +3975,6 @@ En investissement, l’écart s’explique par :
 - le versement d’une dotation complémentaire de 1 M€ en CP au titre de la poursuite de la mise en œuvre du schéma directeur ;
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Patrimoines Programme n° 175 OPÉRATEURS PLR 2020 -->
 
 - le versement d’une dotation complémentaire de 0,6 M€ en AE=CP au titre du surcoût lié à la crise sanitaire dans la mise en œuvre du schéma directeur.
 
@@ -4125,7 +4026,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 175 Patrimoines 109 -->
 
 Le résultat de l’année 2020 est bénéficiaire et s’établit à 1,1 M€. Il est nettement supérieur (de 1 M€) aux prévisions initiales. Cette amélioration résulte de l’effet combiné d’une importante diminution des charges (-1 M€) qui s’élèvent à 6,8 M€, principalement sous l’effet de la baisse des charges de fonctionnement (-828 k€)  ; et d’une hausse de +311 k€ des produits, qui s’élèvent à 8,3 M€. Cette hausse est liée à la hausse des subventions versées par l’État (+1,6 M€) qui l’emporte sur la diminution des ressources propres de l’établissement.
 
@@ -4176,7 +4076,6 @@ Il en résulte un apport au fonds de roulement de près de 9 M€, ce qui porte
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Patrimoines Programme n° 175 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p110-t165 pages=110 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -4238,7 +4137,6 @@ Il en résulte un apport au fonds de roulement de près de 9 M€, ce qui porte
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 175 Patrimoines 111 -->
 
 Le solde budgétaire de l’année 2020, qui s’élève à près de 10 M€, est nettement supérieur aux prévisions initiales qui l’établissaient déficitaire à -1,8 M€. Cette amélioration du solde budgétaire de 11,8 M€ est principalement liée à la diminution des dépenses, qui s’élèvent à 10,7 M€ (-11,7 M€, soit -52 % par rapport au budget initial). Cela tient principalement à la baisse des dépenses d’investissement compte tenu de l’impact de la crise sanitaire sur l’avancée des chantiers de travaux (-9,6 M€, soit -62 %) et dans une moindre mesure à la diminution des dépenses de fonctionnement (-1,9 M€, soit -31 %) compte tenu de la fermeture de l’établissement aux publics pendant plusieurs mois, et à celle des dépenses de personnel (-174 k€, soit -30 %) pour les mêmes raisons.
 
@@ -4276,7 +4174,6 @@ Fin 2020, la trésorerie est abondée de 10,2 M€. Elle s’établit ainsi à
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2020.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Patrimoines Programme n° 175 OPÉRATEURS PLR 2020 -->
 
 Le plafond des emplois rémunérés par l’opérateur est respecté.
 
@@ -4315,7 +4212,6 @@ L’établissement dispose d’un contrat d’objectifs et de performance pour l
 L’établissement est doté d’un plan d’action achat pour l’année 2020, et a présenté une programmation quadriennale pour la période 2021-2024.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 175 Patrimoines 113 -->
 
 Le schéma pluriannuel de stratégie immobilière 2019-2023 a été approuvé par le conseil d’administration de mars 2019, après l’avoir été par les préfets de Région et la direction de l’immobilier de l’État.
 
@@ -4358,7 +4254,6 @@ Sur le programme 186 « Recherche culturelle et culture scientifique », les act
 L’établissement a également bénéficié d’un transfert du programme 224 « Transmission des savoirs et démocratisation de la culture » à hauteur de 105 k€ en AE=CP, dont 35 k€ pour la mise en œuvre d’actions d’éducation artistique et culturelle et 70 k€ au titre des actions menées dans le cadre du dispositif « Été culturel et apprenant ».
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Patrimoines Programme n° 175 OPÉRATEURS PLR 2020 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -4408,7 +4303,6 @@ Depuis la LFI 2016, la redevance d’archéologie préventive (RAP) n’est plus
 Le résultat de l’année 2020 s’élève à 6,4 M€, en progression de +20,7 M€ par rapport aux prévisions initiales. Cette évolution est principalement portée par la hausse des produits (+28,5 M€) et principalement par celle des subventions de l’État (+16,9 M€) et par l’apport de recettes de fiscalité affectée à hauteur de 274 k€ (décalages d’encaissement de la RAP). Les autres produits augmentent de 11,4 M€ dont 7,8 M€ constituent des reprises sur amortissements et provisions. Les ressources propres augmentent donc de 3,5 M€ sous le double effet de la légère hausse du volume de fouilles par rapport à 2019 et de la hausse du ratio moyen de recettes par jour-homme (513 € en 2020 contre 419 € en 2016 à périmètre équivalent).
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 175 Patrimoines 115 -->
 
 Les charges augmentent mais dans une moindre mesure (+7,8 M€) sous l’effet combiné de la hausse des charges de fonctionnement (+12,3 M€) due à la hausse des dotations aux provisions (+18,7 M€) principalement au titre du crédit d’impôt recherche (CIR) 2019 (3,5 M€) et de la baisse des charges de personnel (-4,5 M€).
 
@@ -4457,7 +4351,6 @@ Le niveau du fonds de roulement s’établit à 110,2 M€ (contre 90,7 M€ 
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Patrimoines Programme n° 175 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p116-t142 pages=116 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -4519,7 +4412,6 @@ Le niveau du fonds de roulement s’établit à 110,2 M€ (contre 90,7 M€ 
 Le solde budgétaire affiche un déficit de 6,2 M€, soit une amélioration de 15,6 M€ par rapport au budget initial. Cette amélioration résulte de l’effet conjugué de la diminution des dépenses (-9,4 M€ en CP, soit -5 %) et de la hausse des recettes (+6,2 M€, soit +4 %).
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 175 Patrimoines 117 -->
 
 La hausse des recettes (+6,2 M€) résulte principalement de la progression des financements de l’État (+14,3 M€) dont une hausse de la subvention pour charges de service public (+14 536 k€) correspondant au soutien apporté dans le contexte de crise sanitaire au secteur non-concurrentiel ainsi qu’à une hausse des autres financements de l’État (+234 k€). La hausse des recettes est également portée par l’augmentation des recettes fiscales de la redevance d’archéologie préventive (+274 k€) et par la très légère hausse des autres financements publics (+16 k€). La hausse des financements publics permet de compenser la perte de recettes propres (-8,4 M€) entièrement due à la baisse des recettes issues de l’activité de fouilles.
 
@@ -4561,7 +4453,6 @@ Le niveau de trésorerie à fin 2020 s’élève à 35,4 M€, avec un abonde
 Le taux de consommation global du plafond des emplois rémunérés par l’opérateur est de 97,4 %, en raison notamment de la forte variation d’activité de l’établissement sur l’année.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Patrimoines Programme n° 175 OPÉRATEURS PLR 2020 -->
 
 Ainsi, par rapport à 2019, la hausse des CDD de 75,44 ETPT compense d’une part la baisse de 44,52 ETPT d'emploi permanent, et d’autre part, a permis, suite au confinement, de faire face à une activité fortement concentrée sur le second semestre 2020.
 
@@ -4590,7 +4481,6 @@ Dans le contexte de crise sanitaire, la fréquence des rendez-vous avec les inst
 La délégation de service public liant l'Association des Arts décoratifs et l'État autour des activités du MAD relevant d'une mission de service public arrive à échéance fin 2021. En conséquence, l’élaboration du projet scientifique et culturel et de celle du contrat d’objectifs et de performance (COP) ont été reportées en attente du résultat de l’attribution de la nouvelle délégation de service public.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 175 Patrimoines 119 -->
 
 <!-- tableau id=p119-t176 pages=119 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -4621,7 +4511,6 @@ L’établissement a également bénéficié d’un transfert de 75 k€ à part
 L’établissement a également bénéficié d’une subvention du programme 224 « Transmission des savoirs et démocratisation de la culture » à hauteur de 214 k€ (en AE=CP) en compensation de la mesure de gratuité en faveur de la communauté éducative (Pass Éducation) ainsi que d’un transfert de 20 k€ au titre des actions menées dans le cadre du dispositif « Été culturel et apprenant ».
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Patrimoines Programme n° 175 OPÉRATEURS PLR 2020 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -4680,7 +4569,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 175 Patrimoines 121 -->
 
 (1) La réalisation reprend la présentation du RAP 2019.
 
@@ -4721,7 +4609,6 @@ L'Orient sonore (22 juillet - 31 octobre 2020) : 54 168 visiteurs (630 par jour)
 L'exposition Mon nom est personne (Alexandre Périgot) a particulièrement attisé la curiosité des publics, avec 41 862 visiteurs du 29 juin au 17 août 2020 (soit 974 par jour).
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Patrimoines Programme n° 175 OPÉRATEURS PLR 2020 -->
 
 L’exposition Folklore a été montée en octobre 2020 mais n’a pu être montrée au public en raison du second confinement. De même, l’exposition semi-permanente Le grand Mezzé a été installée en décembre 2020 sans avoir pu être ouverte au public.
 
@@ -4748,7 +4635,6 @@ Le musée disposait d’un contrat d’objectifs et de performance (COP) portant
 Dans le cadre de la démarche transversale pilotée par la direction de l’immobilier de l’État (DIE), le MuCEM est en cours d’élaboration de son schéma pluriannuel de stratégie immobilière (SPSI).
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 175 Patrimoines 123 -->
 
 <!-- tableau id=p123-t150 pages=123 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -4774,7 +4660,6 @@ De plus, une subvention a été versée depuis le programme 224 "Transmission de
 Enfin, plusieurs transferts d’un total de 133 k€ à partir du programme 224 "Transmission des savoirs et démocratisation de la culture" sont venus compléter la subvention de l’établissement, d’une part au titre de la mise en œuvre d’actions d’éducation artistique et culturelle (8 k€) et d’autre part au titre des actions menées dans le cadre du dispositif « Été culturel et apprenant » (125 k€).
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Patrimoines Programme n° 175 OPÉRATEURS PLR 2020 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -4824,7 +4709,6 @@ Le résultat de l’année 2020 s’établit à 2 M€ et est nettement supéri
 Les charges décaissables diminuent en réalité de 4,7 M€ par rapport aux prévisions initiales (dont une diminution de 797 k€ des charges de personnel) tandis que les produits diminuent de 2 M€.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 175 Patrimoines 125 -->
 
 La capacité d’autofinancement (CAF) s’établit à 3,2 M€, soit une progression de 2,7 M€ par rapport aux prévisions initiales. Cette progression est principalement liée à la diminution des charges décaissables plus importante que la diminution des produits encaissables.
 
@@ -4893,7 +4777,6 @@ Il en résulte un apport au fonds de roulement de 1,4 M€, le niveau du fonds 
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Patrimoines Programme n° 175 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p126-t369 pages=126 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -4935,7 +4818,6 @@ Il en résulte un apport au fonds de roulement de 1,4 M€, le niveau du fonds 
 Le solde budgétaire positif (1,7 M€) était prévu négatif lors de l’élaboration du budget initial (-1,4 M€). Il s’améliore de +3,1 M€ sous l’effet d’une importante baisse des dépenses (-22 %, soit -5,8 M€) et principalement des dépenses de fonctionnement (-26 %, soit -4,4 M€) et dans une moindre mesure des dépenses de d’investissement (-26 %, soit -979 k€) et des dépenses de personnel (-9 %, soit -465 k€). Cette diminution des dépenses est en partie liée aux économies réalisées du fait de la fermeture de l’établissement aux visiteurs.
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 175 Patrimoines 127 -->
 
 L’amélioration du solde budgétaire tient à une diminution des dépenses plus importante que celle des recettes. En effet, les recettes sont également en diminution, à hauteur de 2,7 M€ (soit -11 %) par rapport aux prévisions initiales. Compte tenu de la crise sanitaire et de son impact sur les activités de l’établissement, les recettes propres sont en recul de 2,8 M€ (soit -48 %), dont notamment -1,6 M€ de recettes de billetterie (soit -63 %), -535 k€ de recettes de valorisation du domaine, -242 k€ de recettes liées aux activités commerciales et -158 k€ de recettes de mécénat et parrainage.
 
@@ -4980,7 +4862,6 @@ L’écart entre la prévision des emplois rémunérés par l’établissement s
 L’écart constaté sur le plafond des emplois rémunérés par l’État (4 ETPT) est dû à des vacances de poste liées aux délais de recrutement à la suite, notamment, du départ à la retraite de deux agents en 2020.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Patrimoines Programme n° 175 OPÉRATEURS PLR 2020 -->
 
 ### MUSÉE D'ORSAY ET MUSÉE DE L'ORANGERIE
 
@@ -5009,7 +4890,6 @@ Depuis 2013, un plan d'action achat est présenté chaque année au conseil d'ad
 L’établissement dispose d’un plan pluriannuel d’investissement, annexé au budget initial pour 2021 et présenté au conseil d’administration du 26 novembre 2020.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 175 Patrimoines 129 -->
 
 <!-- tableau id=p129-t176 pages=129 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -5049,7 +4929,6 @@ En outre, une subvention a été versée depuis le programme 224 "Transmission d
 L’établissement a également bénéficié d’un transfert du programme 186 "Recherche culturelle et culture scientifique" à hauteur de 20 k€ en AE=CP pour le financement d’un projet de base de données Salons et expositions de groupes, 1673-1914.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Patrimoines Programme n° 175 OPÉRATEURS PLR 2020 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -5097,7 +4976,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 Le résultat en fin de gestion de l’année 2020 (1,9 M€) est bénéficiaire mais demeure très inférieur par rapport aux prévisions initiales (de -5,6 M€, donc inférieur de 75 % aux prévisions du budget initial 2020). Cette dégradation résulte de la perte de recettes liée aux deux périodes de fermeture de l’établissement dans le contexte de crise sanitaire. La capacité d’autofinancement (CAF), qui s’établit à 4,6 M€, est ainsi inférieure de plus de moitié aux prévisions (10,1 M€ en BI 2020, soit une baisse de -5,5 M€). En effet, la diminution des produits (-16,2 M€) liée à la crise sanitaire est plus importante que la baisse des charges (-10,6 M€) résultant des économies réalisées en dépenses du fait de la fermeture de l’établissement, et ce malgré le soutien apporté par l’État en cours de gestion (+10,5 M€).
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 175 Patrimoines 131 -->
 
 En investissement, les ressources diminuent fortement (-5,5 M€) compte tenu de la baisse de la CAF (-5,5 M€) et du financement de l’actif par d’autres tiers que l’État (-1,6 M€) et ce malgré le soutien exceptionnel apporté par l’État en gestion (+1,5 M€) et la légère hausse des autres ressources (+134 k€). Le niveau des dépenses d’investissement (13,3 M€) diminue de 6,6 M€ par rapport au BI 2020 sous l’effet d’économie générées sur l’investissement courant dans le contexte de pandémie et du décalage des échéanciers d’engagement et de paiement.
 
@@ -5164,7 +5042,6 @@ Il en résulte un prélèvement sur fonds de roulement de 4,8 M€ alors qu’i
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Patrimoines Programme n° 175 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p132-t318 pages=132 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -5206,7 +5083,6 @@ Il en résulte un prélèvement sur fonds de roulement de 4,8 M€ alors qu’i
 Fin 2020, la trésorerie est prélevée de 9,3 M€. Elle s’établit ainsi à 15,3 M€.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 175 Patrimoines 133 -->
 
 <!-- tableau id=p133-t136 pages=133 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -5247,7 +5123,6 @@ Les autres emplois rémunérés par d’autres programmes de l’État correspon
 En 2020, le musée du Louvre a pâti comme tous les établissements de la sphère muséale, de la pandémie de Covid-19 (qui a particulièrement touché l’industrie du tourisme). L’application d’un premier confinement strict sur tout le territoire à partir du 13 mars 2020 a entraîné de facto la fermeture de tous les lieux recevant du public, dont les musées.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Patrimoines Programme n° 175 OPÉRATEURS PLR 2020 -->
 
 A la réouverture du Louvre le 6 juillet, ses nocturnes institutionnelles des mercredis et des vendredis ont par ailleurs été suspendues. Trois nocturnes du 1er samedi du mois ont toutefois pu se tenir en 2020 en janvier, février et octobre. Elles ont permis à plus de 30.000 visiteurs de découvrir ou redécouvrir gratuitement les œuvres du musée. Après plusieurs mois d’interruption, les visiteurs ont manifesté leur engouement pour cet évènement en réservant les 3.000 places de la nocturne d’octobre en 1h30.
 
@@ -5278,7 +5153,6 @@ La poursuite de la mise en ligne des offres du musée a eu lieu en 2020, avec so
 La crise sanitaire a considérablement ralenti les échanges internationaux, et les touristes étrangers se sont faits rares dès le mois de février. Cette absence de visiteurs étrangers a eu un impact direct sur la fréquentation de l’EPML. En effet, 1 million de visiteurs étrangers ont été accueillis en 2020 contre 6,8 millions en 2019 et 7,4 millions en 2018. Leur part dans le total des visiteurs décroît pour ne représenter que 39 % contre 71 % en 2019 et 73 % en 2018. Par conséquent, la part des visiteurs français s’accroit quant à elle fortement en 2020 pour atteindre 62 % du total de la fréquentation du musée contre 29 % en 2019 et 27 % en 2018. Les visiteurs du Louvre originaires de France ont ainsi représenté un volume de 1,7 millions de visiteurs. Ils se répartissent équitablement et de façon assez semblable à 2019, à savoir Paris (31 %), la région parisienne hors Paris (32 %) et le reste de la France (37 %).
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 175 Patrimoines 135 -->
 
 Le Louvre-Lens a quant à lui attiré plus de 210.000 visiteurs en 2020 (533.000 en 2019) autour notamment des expositions temporaires « Pologne », et « Soleils Noirs ». La fréquentation a également été fortement marquée par les deux périodes de fermeture totale du musée, du 16 mars au 2 juin, puis à partir du 30 octobre, ainsi que par de très fortes restrictions des conditions d’accueil des publics et de leur mobilité durant la période de réouverture.
 
@@ -5328,7 +5202,6 @@ Le schéma pluriannuel de stratégie immobilière (SPSI) 2018-2023 a été appro
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Patrimoines Programme n° 175 OPÉRATEURS PLR 2020 -->
 
 Sur le programme 175, l’écart en fonctionnement de -475 k€ entre les crédits votés en LFI 2020 et l’exécution 2020 s’explique par :
 
@@ -5357,7 +5230,6 @@ L’établissement a également bénéficié en cours de gestion de subventions 
 Enfin, l’établissement a bénéficié en cours de gestion d’une dotation en fonds propres de 480 k€ du programme 131 « Création » au titre du projet de création du mémorial en hommage aux victimes de l’esclavage dans le jardin des Tuileries dont le financement est assuré de manière équivalente par le ministère de la Culture et pour partie par le ministère des Outre-mer.
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 175 Patrimoines 137 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -5407,7 +5279,6 @@ Le résultat de l’année 2020, déficitaire à hauteur de 69,4 M€, est dég
 Les produits s’élèvent ainsi à 145,7 M€ et constituent une diminution de -84,5 M€ par rapport aux prévisions initiales résultant principalement de la diminution des ressources propres et malgré la hausse des subventions de l’État (+444 k€) et du versement anticipé, par la région Hauts-de-France, du 3 ème acompte du financement du Centre de conservation du Louvre à Liévin (+750 k€).
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Patrimoines Programme n° 175 OPÉRATEURS PLR 2020 -->
 
 Les charges s’élèvent à 215,2 M€, en diminution de 17,6 M€ par rapport aux prévisions initiales. Cette diminution est principalement liée à celle des charges de personnel (-14,3 M€) compte tenu de la fermeture de l’établissement aux publics pendant plusieurs mois du fait de la crise sanitaire.
 
@@ -5456,7 +5327,6 @@ Il en résulte un prélèvement du fonds de roulement de 83,1 M€, ce qui port
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 175 Patrimoines 139 -->
 
 <!-- tableau id=p139-t142 pages=139 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -5518,7 +5388,6 @@ Il en résulte un prélèvement du fonds de roulement de 83,1 M€, ce qui port
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Patrimoines Programme n° 175 OPÉRATEURS PLR 2020 -->
 
 Le solde budgétaire de l’exécution 2020 est négatif et s’établit à -87,4 M€ alors qu’il était prévu un solde budgétaire négatif de -38,9 M€ au budget initial. Cette dégradation de 48,5 M€ résulte d’une diminution des recettes (-88,9 M€ soit -37 %) représentant plus du double de la diminution des dépenses (-40,4 M€ soit -14 %).
 
@@ -5543,7 +5412,6 @@ En 2020, les dépenses de fonction support représentent 54 % des dépenses de 
 Fin 2019, la trésorerie est prélevée de 87,8 M€. Elle s’établit ainsi à 88 M€.
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 175 Patrimoines 141 -->
 
 <!-- tableau id=p141-t136 pages=141 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -5584,7 +5452,6 @@ Les travaux d’aménagement de la terrasse du musée ont par ailleurs commencé
 Afin de maintenir le lien avec ses visiteurs et d’ouvrir ses collections à la connaissance de tous, l’établissement a renforcé son offre numérique : série de capsules vidéos « Guimet Underground », partage des articles du blog du musée sur les réseaux sociaux, éditorialisation du compte Instagram à travers des séries thématiques de 9 ou 12 images, à raison d’une publication par jour.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Patrimoines Programme n° 175 OPÉRATEURS PLR 2020 -->
 
 ### Gouvernance et pilotage stratégique
 
@@ -5624,7 +5491,6 @@ L’établissement a également bénéficié de versements du programme 224 "Tra
 - un transfert de 25 k€ en AE=CP dont 15 k€ pour accompagner l’établissement dans ses actions d’éducation artistique et culturelle au titre du "Pacte républicain" et 10 k€ au titre des actions menées dans le cadre du dispositif "Été culturel et apprenant".
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 175 Patrimoines 143 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -5670,7 +5536,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Patrimoines Programme n° 175 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p144-t144 pages=144 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -5733,7 +5598,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 175 Patrimoines 145 -->
 
 <!-- tableau id=p145-t161 pages=145 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -5770,7 +5634,6 @@ Cette situation a entraîné le décalage à 2021 de l’exposition consacrée a
 Pendant les périodes de confinement, les deux musées ont poursuivi leur développement en ligne avec notamment la refonte du site internet et l’élaboration d’activités en ligne.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Patrimoines Programme n° 175 OPÉRATEURS PLR 2020 -->
 
 ### Gouvernance et pilotage stratégique
 
@@ -5810,7 +5673,6 @@ En investissement, l’écart de 29 k€ s’explique par le versement compléme
 L’établissement a également bénéficié en gestion d’une subvention du programme 224 « Transmission des savoirs et démocratisation de la culture » à hauteur de 5 k€ en AE=CP afin de compenser la gratuité accordée aux personnels de l’Éducation nationale (Pass Éducation) et d’un transfert de 7 k€ au titre des actions menées dans le cadre du dispositif « Été culturel et apprenant ».
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 175 Patrimoines 147 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -5855,7 +5717,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Patrimoines Programme n° 175 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p148-t144 pages=148 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -5918,7 +5779,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 175 Patrimoines 149 -->
 
 <!-- tableau id=p149-t161 pages=149 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -5950,7 +5810,6 @@ Pendant les périodes d’ouverture au public (150 jours sur 310), l’accès a 
 Concernant l’implantation d’un centre d’études picassiennes (CEP) au sein du Quadrilatère des Archives nationales, décidée dans le cadre du schéma pluriannuel de stratégie immobilière de l’administration centrale du ministère de la Culture validée par la Direction de l’immobilier de l’État le 15 juin 2017, l’établissement a poursuivi tout au long de l’année 2020, malgré le contexte pandémique, le travail avec les archives nationales relatif à l’aménagement de ces espaces (réserves et bureaux des agents de la direction des collections notamment) et aux travaux de préfiguration du CEP.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Patrimoines Programme n° 175 OPÉRATEURS PLR 2020 -->
 
 L’établissement poursuit parallèlement sa politique volontariste de diffusion de l’œuvre de Picasso en France et à travers le monde. Un nombre important d’expositions, programmées en 2020, ont toutefois dû être décalées dans le temps compte tenu de la situation sanitaire. De même, l’inauguration de l’espace 798 Cube Project à Pékin, au sein duquel le Musée prévoit de déployer une programmation d’expositions en partenariat avec la Fondation Giacometti, a dû être annulée et a été reportée à une date ultérieure.
 
@@ -5990,7 +5849,6 @@ En investissement, l’écart s’explique par la participation de l’établiss
 L’établissement a également bénéficié de subventions du programme 224 "Transmission des savoirs et démocratisation de la culture" à hauteur de 28 k€ en AE=CP dont 25 k€ au titre de la compensation de la mesure de gratuité accordée à la communauté éducative (Pass Éducation) et 3 k€ de subvention complémentaire au titre de l’éducation artistique et culturelle.
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 175 Patrimoines 151 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -6036,7 +5894,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Patrimoines Programme n° 175 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p152-t144 pages=152 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -6099,7 +5956,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 175 Patrimoines 153 -->
 
 <!-- tableau id=p153-t161 pages=153 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -6136,7 +5992,6 @@ L’année 2020 a constitué une année de transition pour l’établissement av
 L’activité des expositions a également été profondément bouleversée par le contexte sanitaire. Les limitations de jauges et les mesures de distanciation appliquées entre les deux confinements ont pesé sur la fréquentation. Ce sont donc un peu plus de 600 000 visiteurs qui ont été accueillis sur toute l’année 2020, contre 1,5 million de visiteurs en 2019. Si l’exposition Pompéi a connu un réel succès (200 000 visiteurs, dont 30 % de visites en famille) en dépit du report de son ouverture mais également d’une jauge réduite et d’une fermeture anticipée liées à la crise sanitaire, l’exposition Noir et Blanc, initialement prévue du 8 avril au 6 juillet 2020, reportée une première fois du 12 novembre au 4 janvier 2021 puis une seconde fois du 16 décembre au 1er février 2021, n’a pu ouvrir ses portes.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Patrimoines Programme n° 175 OPÉRATEURS PLR 2020 -->
 
 Face à la crise sanitaire et dans un contexte de fermeture généralisée des institutions culturelles, la Rmn-GP a imaginé de nouvelles propositions artistiques et culturelles permettant de toucher tous les publics avec :
 
@@ -6187,7 +6042,6 @@ Le contrat d’objectifs et de performance (COP) couvrant la période 2017-2020 
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 175 Patrimoines 155 -->
 
 Sur le programme 175 « Patrimoines », l’écart de +2 405 k€ en AE=CP entre les crédits votés en LFI 2020 et l’exécution 2020 en fonctionnement s’explique par :
 
@@ -6216,7 +6070,6 @@ L’établissement a bénéficié́ de 84 k€ de subvention de fonctionnement e
 L’établissement a par ailleurs bénéficié de 625 k€ de transferts depuis le programme 224 « Transmission des savoirs et démocratisation de la culture » dont 570 k€ au titre des actions menées dans le cadre du dispositif «  Été culturel et apprenant », 30 k€ au titre du fonctionnement du site web « L’Histoire par l’image » et 25 k€ pour soutenir des actions d’éducation artistique et culturelle.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Patrimoines Programme n° 175 OPÉRATEURS PLR 2020 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -6266,7 +6119,6 @@ Le résultat net de la Rmn-GP, déficitaire, s’établit à -34,1 M€. Il est
 La diminution du résultat, par rapport aux prévisions inscrites au budget initial, résulte principalement de la très forte diminution des produits (-45,6 M€, soit -32 %) et principalement des autres produits (à hauteur de -48,3 M€) du fait de l’impact de la crise sanitaire sur les activités de l’établissement. Compte tenu de la hausse des reprises sur amortissement et provisions (+2,2 M€) et des produits de cessions d’éléments d’actif (+2,5 M€), la perte de ressources propres s’établit à -54,1 M€ par rapport au budget initial dont -36,8 M€ sur les recettes issues des activités commerciales, -9,9 M€ sur les recettes issues de la valorisation du domaine, -4,3 M€ en recettes de billetterie et -3,1 M€ sur les recettes de coproduction d’expositions. Les subventions de l’État progressent de 2,6  M€. Les autres subventions progressent de 151 k€.
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 175 Patrimoines 157 -->
 
 Les charges diminuent également du fait de la fermeture de l’établissement aux publics pendant plusieurs mois, mais dans une moindre mesure (-15,6 M€, soit -11 %). Les charges de fonctionnement décaissables (hors personnel et hors charges calculées) diminuent de 10,3 M€. Cette diminution s’explique en partie par la baisse des achats de marchandises vendues par les librairies-boutiques, le report de 26 publications (éditions) sur l’année 2021, la baisse des coûts de surveillance, de nettoyage et de gestion des vestiaires compte tenu de la fermeture du Grand Palais aux publics, la diminution des dépenses de communication, ainsi que par les économies décidées par l’établissement pour réduire ses dépenses dans le contexte de crise sanitaire. Les charges de personnel diminuent de 5,2  M€ du fait notamment du ralentissement de l’activité (jours fériés non travaillés, heures supplémentaires non exécutées) et de la diminution des dépenses de formation.
 
@@ -6301,7 +6153,6 @@ Le plafond des emplois rémunérés par l’opérateur pour l'année 2020 (92
 La différence entre les emplois autorisés et réalisés (-142 ETPT) est liée d’une part à la crise sanitaire, qui a imposé la fermeture administrative des musées durant les périodes de confinement et une fréquentation des musées très réduite de juin à mi-octobre, diminuant la nécessité et entraînant l’arrêt du recours à des CDD. D’autre part, elle est due au contexte de fermeture du Grand Palais pour travaux et des mesures prises pour favoriser la mobilité interne. Le départ de 7 CDI a en outre été constaté dans le cadre du dispositif de rupture conventionnelle collective.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Patrimoines Programme n° 175 OPÉRATEURS PLR 2020 -->
 
 ### EPPD - ETABLISSEMENT PUBLIC DU PALAIS DE LA PORTE DORÉE
 
@@ -6326,7 +6177,6 @@ Le conseil d’administration de l’EPPPD est présidé par Mercedes Erra, nomm
 L’établissement s’est doté d’un projet scientifique et culturel (PSC) commun au palais, au Musée national de l’histoire de l’immigration et à l’Aquarium tropical, approuvé par le conseil d’administration du 2 juillet 2020. Il s’agissait d’un préalable à l’élaboration du futur contrat d’objectifs et de performance.
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 175 Patrimoines 159 -->
 
 <!-- tableau id=p159-t176 pages=159 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -6366,7 +6216,6 @@ En investissement, l’écart de +231 k€ s’explique par :
 Depuis le programme 224 "Transmission des savoirs et démocratisation de la culture" une subvention a été versée en gestion à hauteur de 18 k€ en AE=CP au titre de la compensation de la mesure de gratuité en faveur de la communauté éducative (Pass Éducation).
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Patrimoines Programme n° 175 OPÉRATEURS PLR 2020 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -6416,7 +6265,6 @@ Le résultat de l’année 2020 est bénéficiaire (527 k€) alors qu’il éta
 En conséquence, l’établissement dégage une capacité d’autofinancement (CAF), qui s’établit à 931 k€, alors qu’il était prévu une insuffisance d’autofinancement de 221 k€ au budget initial. Les ressources de l’établissement augmentent (+1,1 M€) grâce à la CAF (931 k€) et à la subvention complémentaire versée par l’État au titre des études sur la structure du Palais (+150 k€).
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 175 Patrimoines 161 -->
 
 Le niveau des dépenses d’investissement (3,1 M€) est plus élevé que prévu de 713 k€. En dehors de l’insuffisance d’autofinancement initiale, le volume des investissements augmente de +923 k€. Le périmètre des travaux, conduits sous maîtrise d’ouvrage déléguée, a été étendu dans le cadre de la signature d’un avenant à la convention de mandat pour intégrer le remplacement de deux centrales de traitement d’air et la rénovation des vestiaires du personnel, conduisant à une augmentation du budget de ces travaux de 650 k€.
 
@@ -6485,7 +6333,6 @@ Compte tenu de l’augmentation des ressources, l’établissement ne prélève 
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Patrimoines Programme n° 175 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p162-t361 pages=162 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -6527,7 +6374,6 @@ Compte tenu de l’augmentation des ressources, l’établissement ne prélève 
 Le déficit budgétaire de l’année 2020 (-1,6 M€) est proche des prévisions initiales avec un écart de +31 k€. Cette légère amélioration résulte d’une diminution des dépenses (-258 k€, soit -2 %) légèrement supérieure à la diminution des recettes (-227 k€, soit -2 %). La diminution des dépenses repose sur les économies réalisées sur les dépenses de fonctionnement compte tenu de la fermeture de l’établissement au public pendant plusieurs mois (-1,5€ en CP, soit -24 %) ainsi que sur les dépenses de personnels (-176 k€, soit -3 %) malgré la hausse des dépenses d’investissement
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 175 Patrimoines 163 -->
 
 (+1,5 M€ en CP, soit +67 %). La diminution des recettes (-227 k€) résulte de l’effet combiné de la perte de recettes propres liées à la fermeture de l’établissement (-532 k€ dont notamment -387 k€ de recettes de valorisation du domaine, -43 k€ de recettes de billetterie, -90 k€ de mécénats), de la diminution de certains financements publics fléchés sur des actions et évènements qui ont dû être annulés (-145 k€) et de la hausse des financements de l’État (+450 k€).
 
@@ -6578,7 +6424,6 @@ L’écart entre la prévision des emplois rémunérés par l’État (28 ETPT) 
 ## CRÉATION
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Création Programme n° 131 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -6607,7 +6452,6 @@ Dès le début du premier confinement, le ministère de la culture a ainsi finan
 Afin d’aider financièrement les artistes et techniciens du spectacle vivant exclus de l’année blanche accordée aux intermittents, les moyens du fond de professionnalisation géré par Audiens ont été renforcés de 10 M€, permettant ainsi de soutenir les artistes se trouvant dans une situation de grande précarité car privés de rémunérations et d’allocations chômage. S’agissant des artistes et des auteurs, plusieurs dispositifs ont été mis en œuvre par le ministère pour les accompagner et les soutenir dans le contexte particulier de la crise sanitaire. Près de 5 M€ ont notamment été versés à la SACD et à la SACEM afin d’aider les structures en difficulté à honorer les dettes de droits d’auteurs. Ce dispositif a permis d’accélérer le paiement des droits aux auteurs particulièrement touchés par l’absence de diffusion des spectacles.
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2020 BILAN STRATÉGIQUE Programme n° 131 Création 167 -->
 
 10 M€ ouverts en LFR3 ont permis de financer un fonds de soutien aux festivals dont les manifestations culturelles ont été annulées, reportées, ou ont dû faire face à des mesures de restrictions de jauge. Près de 400 organisateurs de festivals ont ainsi pu bénéficier de ce soutien, sur l’ensemble des disciplines (théâtre, danse, musique, arts de la rue, littérature, cinéma).
 
@@ -6630,7 +6474,6 @@ Une attention particulière a été portée en 2020 par le ministère de la Cult
 Le ministère de la Culture s’est engagé par ailleurs dans une démarche de réflexion globale sur la politique de soutien de l’État en faveur des festivals, avec l’objectif d’une meilleure prise en compte des festivals par les pouvoirs publics, État et collectivités territoriales. Cette démarche s’est notamment concrétisée par la tenue de la première édition des « États généraux des festivals » en octobre 2020 à Avignon et sera suivie d’une deuxième édition en mai 2021 à Bourges, pour aboutir en 2021 à un cadre d’intervention renouvelé et partagé avec les collectivités autour de critères artistiques, d’actions en direction des populations, d’ancrage dans les territoires, de responsabilité sociale et environnementale.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Création Programme n° 131 BILAN STRATÉGIQUE PLR 2020 -->
 
 Dans le champ des arts visuels, le ministère a renforcé l’accompagnement des maîtres d’ouvrages publics soumis à l’obligation réglementaire du dispositif dit du « 1 % artistique » qui vise à soutenir les créateurs tout en favorisant la présence des œuvres dans l’espace public. A ce titre, le ministère a publié en 2020 un guide de la commande artistique, diffusé à plus de 9 000 exemplaires pour appuyer les collectivités dans leurs projets et promouvoir le dispositif. Le ministère a également accompagné les initiatives privées qui rendent possible la présence des œuvres dans l’espace public.
 
@@ -6661,7 +6504,6 @@ Enfin, le ministère a continué d’être mobilisé en 2020 afin de renforcer l
 ### INDICATEUR 4.2 Intensité de représentation et de diffusion des spectacles
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 131 Création 169 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6702,7 +6544,6 @@ Le taux de création dans les structures de production du spectacle vivant dimin
 Le taux de création des trois dernières saisons des institutions dites de répertoire (Comédie française et Opéra national de Paris) est en baisse de 4 points pour atteindre 42 %. À l’exception du Théâtre national de Strasbourg qui connaît une baisse drastique de 17 points de la part de la création dans sa programmation, sous l’effet de la crise sanitaire ayant empêché ses créations d’avoir lieu, l’effort de création demeure constant dans l’ensemble des institutions hors-répertoire.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Création Programme n° 131 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### OBJECTIF
 
@@ -6769,7 +6610,6 @@ N1 = Montant des crédits de paiement inscrits sur l'enveloppe personnel de la d
 N2 = Total des produits issus du tableau situation patrimoniale de la liasse budgétaire GBCP, pour les saisons n-3/n-2, n-2/n-1 et n-1/n.
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 131 Création 171 -->
 
 2e ligne : N1 / N2 en % où :
 
@@ -6796,7 +6636,6 @@ La part des crédits d’acquisitions versés directement à des artistes dans l
 Ces évolutions permettent d’aboutir, pour cet indicateur, à un résultat en augmentation de 3 points par rapport à 2019, supérieur à la cible actualisée pour 2020.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Création Programme n° 131 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 A noter que les chiffres de réalisation 2017 et 2018 ont été retraités afin de prendre en compte le changement de nomenclature GBCP, et de les harmoniser avec les résultats de 2019.
 
@@ -6853,7 +6692,6 @@ N1 = Nombre cumulé de visiteurs en sortie scolaire (classes accompagnées) dans
 N2 = Nombre cumulé de visiteurs dans les murs et hors les murs des lieux de création et de diffusion des arts plastiques subventionnés de l’année civile n.
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 131 Création 173 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -6876,7 +6714,6 @@ La proportion du public scolaire dans la fréquentation payante des lieux de spe
 Quant à la part du public jeune dans le spectacle vivant, elle augmente d’un point de 2019 à 2020. Ce résultat masque des disparités selon les structures. Grâce à une politique volontariste, la part de public jeune est en hausse au Théâtre de la Colline (+2 points) et au Théâtre national de l’Opéra comique (+2 points) par rapport à la saison 2018/2019. Celle-ci s’affiche en revanche en repli à la Cité de la musique-Philarmonie de Paris (- 4 points), ainsi qu’au Théâtre national de l’Odéon (- 6 points).
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Création Programme n° 131 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### OBJECTIF
 
@@ -6942,7 +6779,6 @@ N1 = Nombre total de représentations (toutes salles confondues) au siège dans 
 N2 = Nombre total de spectacles diffusés au siège dans les institutions considérées durant la saison n-1/n pour les opérateurs, durant l’année civile n-1 pour les centres dramatiques nationaux et scènes nationales.
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 131 Création 175 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -6955,7 +6791,6 @@ Le sous indicateur 4.1.2 mesure dans le secteur des arts visuels la proportion d
 Le sous-indicateur 4.2.2 mesure quant à lui la durée d’exploitation moyenne des spectacles sur une saison et dans un même lieu. Il est le reflet d’une politique volontariste du ministère de la Culture cherchant à augmenter le nombre de représentations des spectacles au cours d’une saison, ce qui a une influence positive sur l’économie du secteur et l’élargissement des publics visés. La crise sanitaire ayant également impacté cet indicateur, le nombre de représentations par spectacle en 2020 s’élève à 2,76, en baisse par rapport à 2019 et au-dessous de la cible fixée. Cette diminution s’explique essentiellement par les résultats des scènes nationales (plus de 60 % des représentations du sous-indicateur) dont le nombre de représentations par spectacle passe de 2,3 en 2019 à 2,2 en 2020, tandis que pour les établissements publics nationaux sous tutelle du ministère de la Culture, la moyenne s’élève en 2019 à plus de 4,5 représentations par spectacle et en augmentation par rapport à la saison précédente.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Création Programme n° 131 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -6998,7 +6833,6 @@ Le sous-indicateur 4.2.2 mesure quant à lui la durée d’exploitation moyenne 
 <!-- /tableau -->
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 131 Création 177 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -7033,7 +6867,6 @@ Le sous-indicateur 4.2.2 mesure quant à lui la durée d’exploitation moyenne 
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Création Programme n° 131 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p178-t225 pages=178 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -7071,7 +6904,6 @@ Le sous-indicateur 4.2.2 mesure quant à lui la durée d’exploitation moyenne 
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 131 Création 179 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -7119,7 +6951,6 @@ Le sous-indicateur 4.2.2 mesure quant à lui la durée d’exploitation moyenne 
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Création Programme n° 131 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p180-t164 pages=180 -->
 - **Titre** : DÉCRETS DE DÉPENSES ACCIDENTELLES
@@ -7160,7 +6991,6 @@ Le sous-indicateur 4.2.2 mesure quant à lui la durée d’exploitation moyenne 
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 131 Création 181 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -7196,7 +7026,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Création Programme n° 131 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p182-t584 pages=182-183 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
@@ -7212,10 +7041,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 131 Création 183 -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -7264,7 +7091,6 @@ A l’issue des débats parlementaires, le programme a vu ses crédits ouverts e
 - l’amendement sénatorial n°II-575 est venu majorer les crédits du programme 131 à hauteur de 5 M€.
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 185 -->
 
 Le montant des crédits ouverts en LFI s’élève donc à 852,99 M€ en AE et 825,44 M€ en CP.
 
@@ -7284,7 +7110,6 @@ Le montant des crédits ouverts en LFI s’élève donc à 852,99 M€ en AE et
 Une levée totale des crédits mis en réserve, à hauteur de 28,24 M€ en AE et 27,14 M€ en CP, a été opérée le 28 août 2020.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -7319,7 +7144,6 @@ La totalité des AE des CPER pour la période 2007-2014 a été engagée. Les CP
 - la clôture de l’opération d’investissement de l’auditorium du couvent des Jacobins à Rennes en région Bretagne (0,2 M€).
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 187 -->
 
 ### CPER 2015-2020
 
@@ -7353,7 +7177,6 @@ Les CP ont permis de clôturer les opérations du Centre régional de la Photogr
 Une seule opération a donné lieu à une consommation de crédits en 2020, il s’agit de la rénovation des salles de spectacle en Martinique à hauteur de 0,1 M€ en AE et 0,03 M€ en CP.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p188-t157 pages=188 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -7388,7 +7211,6 @@ Une seule opération a donné lieu à une consommation de crédits en 2020, il s
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 +reports 2019 +mouvements réglementaires +FdC +AdP +fongibilité asymétrique +LFR
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 189 -->
 
 Le montant des engagements sur années antérieures non couverts par des paiements au 31 décembre 2019 (R3) s’élevait à 117 795 475 €. Les engagements non couverts par des paiements au 31 décembre 2020 (R6) s’élèvent désormais à 137 839 532 €.
 
@@ -7435,7 +7257,6 @@ Près de la moitié des restes à payer des services déconcentrés s’inscrit 
 L’estimation des CP sur engagements non couverts au 31 décembre 2020 s’élève désormais à 26 193 175 €
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -7491,7 +7312,6 @@ Au total, le montant des crédits ouverts au titre de l’action 01 pour 2020 s�
 <!-- /tableau -->
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 191 -->
 
 DÉPENSES DE FONCTIONNEMENT
 
@@ -7504,7 +7324,6 @@ Ces dépenses non prévues en LFI et financées par redéploiement correspondent
 Les subventions pour charges de service public versées aux opérateurs s’élèvent à 265,96  M€ en AE et en CP et sont réparties comme suit :
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 274,39 M€ en AE et en CP étaient prévus au titre de la LFI 2020 pour les dotations aux opérateurs, dont 17,9 M€ de subventions pour les caisses de retraite, réimputées en cours de gestion en Titre 6.
 
@@ -7537,7 +7356,6 @@ Les dépenses d’intervention s’élèvent en LFI à 412,25 M€ en AE et 410
 Le niveau de consommation des crédits d’intervention est supérieur de 72,87 M€ en AE et de 70,73 M€ en CP par rapport aux prévisions de la LFI. Il s’explique, en grande partie, par la mise en œuvre de mesures de soutien exceptionnel en faveur du secteur du spectacle vivant touché par la crise sanitaire et financées par l’ouverture de crédits complémentaires en lois de finances rectificatives (40,5 M€), par décrets (21 M€) et par redéploiement interne (19 M€ en AE et 17 M€ en CP).
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 193 -->
 
 Les dépenses d’intervention de l’administration centrale et des services déconcentrés sont réparties en distinguant le fonctionnement et l’investissement de la façon suivante :
 
@@ -7558,7 +7376,6 @@ Ces crédits ont permis de financer :
 - un soutien spécifique pour les artistes-auteurs en contribuant à l’extinction des dettes des droits d’auteur existantes auprès de la SACD et la SACEM ; 5 M€ en AE et 4,85 M€ en CP (ouverts par décret) ont ainsi été alloués à ces deux organismes de gestion collective pour leur permettre de verser les droits d’auteur non acquittés à leurs membres respectifs, soulageant les structures endettées et bénéficiant aux auteurs pendant la crise sanitaire.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 - la politique de commande musicale du ministère, à hauteur de 0,33 M€ en CP seulement ;
 
@@ -7595,7 +7412,6 @@ Des crédits ouverts en LFR3 ont permis la mise en place d’un plan de soutien 
 Les crédits pour les caisses de retraite inscrits en LFI en titre 32 pour un montant de 17,91  M€ ont été consommés sur le titre 6 pour un montant total de 22,41 M€ dont 18,05 M€ pour la caisse de retraite de l’Opéra national de Paris (contre 14,4 M€ prévus en LFI) et 4,36 M€ pour la caisse de retraite de la Comédie française (contre 3,51 M€ prévus en LFI).
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 195 -->
 
 Un soutien complémentaire a été apporté en gestion à ces deux caisses de retraites touchées par la crise sanitaire et se trouvant dans une situation financière déficitaire en raison notamment d’une diminution de leurs ressources propres.
 
@@ -7624,7 +7440,6 @@ L’aide à la création et/ou à la restauration des orgues non protégés s’
 Par ailleurs, 0,1 M€ en AE=CP ont été délégués au Conservatoire national supérieur de Lyon pour l’acquisition d’un orgue d’étude, et imputés en catégorie 72.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### Association pour le soutien du théâtre privé (ASTP)
 
@@ -7643,12 +7458,10 @@ Elles s’élèvent en LFI à 333,25 M€ en AE = CP.
 Ces dépenses ont permis le financement des dispositifs d’intervention gérés par les DRAC en faveur des institutions labellisées ou conventionnées, des artistes, des festivals, des résidences et des lieux structurants de création et de diffusion du spectacle vivant sur l’ensemble des territoires. Elles ont également permis de soutenir la création émergente, de mieux partager les outils de production en faveur des équipes indépendantes, et de favoriser l’irrigation des territoires éloignés de l’offre artistique.
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 197 -->
 
 ### L’ensemble des dépenses est décliné par dispositifs et bénéficiaires dans le tableau ci-dessous :
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les dépenses ont été exécutées en fonctionnement à hauteur de 348,13 M€, pour une prévision en LFI de 333,25 M€.
 
@@ -7689,7 +7502,6 @@ Certaines SMAC éligibles aux subventions de l’État font l’objet d’un ré
 Concernant les scènes conventionnées d’intérêt national (SCIN), l’arrêté du 5 mai 2017 a conduit à revoir scène par scène le maintien d’un financement au titre du soutien aux lieux pluridisciplinaires.
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 199 -->
 
 La variation de 2,71 M€ par rapport à la LFI 2020 s’explique :
 
@@ -7732,7 +7544,6 @@ Pour le soutien aux résidences musicales, l’écart est dû à un effet de pé
 6,75 M€ ont été consommés pour une prévision en LFI de 5,66 M€. L’exécution supérieure de 1,09 M€ s’explique par l’abondement en cours de gestion à partir de l’enveloppe « labellisation en cours, résidences et renforcement des marges artistiques» ainsi que par des crédits du plan théâtre en région.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### Les autres dispositifs
 
@@ -7771,7 +7582,6 @@ L’exécution inférieure à la prévision est due aux interruptions de chantie
 Les crédits de paiement ont notamment bénéficié au règlement de factures concernant des travaux entrepris sur les équipements suivants : la scène des musiques actuelles Au Charbon de Nevers ou le centre d’animation culturelle de Forbach.
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 201 -->
 
 DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
@@ -7801,7 +7611,6 @@ Les dépenses de dotation en fonds propres versées aux opérateurs s’élèven
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 79,73 M€ en AE et 76,29 M€ en CP étaient prévus au PLF pour 2020 au titre de l’action 02. Le montant de la loi de finances initiale est équivalent à celui présenté au projet de la loi de finances.
 
@@ -7849,7 +7658,6 @@ DÉPENSES DE FONCTIONNEMENT
 L’essentiel des dépenses exécutées correspond à la subvention versée au Mobilier national.
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 203 -->
 
 Les dépenses du Mobilier national et des manufactures des Gobelins, de Beauvais et de la Savonnerie (service à compétence nationale) ont représenté 6,64 M€ en AE et 5,22 M€ en CP pour une prévision à 4,99 M€ en AE et 4,30 M€ en CP (hors FDC et ADP).
 
@@ -7884,7 +7692,6 @@ DÉPENSES D’INVESTISSEMENT
 Les crédits consommés au titre des dépenses d’investissement s’élèvent à 19,61 M€ en AE et 5,9 M€ en CP, soit une sur-exécution de 11,74 M€ en AE et une sous-exécution de 1,06 M€ en CP.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Le détail de la consommation des crédits est présenté dans le tableau ci-dessous :
 
@@ -7911,7 +7718,6 @@ DÉPENSES D’INTERVENTION SUR CRÉDITS CENTRAUX
 Les dépenses d’intervention en fonctionnement ont représenté 15,98 M€ en AE et en CP.
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 205 -->
 
 Le tableau ci-dessous retrace la répartition des crédits par domaine d’intervention :
 
@@ -7944,7 +7750,6 @@ Par redéploiement, des crédits ont pu être exécutés dans ce dispositif pour
 Les crédits d’investissement courant du Palais de Tokyo initialement prévus en titre 6 ont été exécutés en titre 7 (dépenses de participations financières). Les seuls crédits exécutés en titre 6 correspondent aux crédits versés à Paris Musées pour le financement des travaux d’éclairage sur le parvis du Palais de Tokyo.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les autres crédits exécutés en 2020 au titre des dépenses d’intervention en investissement sur crédits centraux correspondent au versement d’une subvention d’équipement courant pour le Jeu de Paume (0,42 M€ en AE) pour la mise en œuvre de travaux pendant la fermeture.
 
@@ -7969,7 +7774,6 @@ L’ensemble des dépenses est décliné par dispositifs et bénéficiaires dans
 Il est à noter au préalable que les crédits inscrits en LFI pour l’atelier Médicis (1,6  M€) ont été consommés dans leur totalité sur l’action 1.
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 207 -->
 
 Une fois cette ligne neutralisée, on note une exécution supérieure à la LFI de 5,54 M€ qui a été possible grâce à des redéploiements de crédits au sein de l’action 2 ou en provenance de l’action 1 et correspond aux efforts importants faits par les DRAC pour soutenir au plus près les artistes. Ces mouvements intervenus en gestion ont permis de financer notamment :
 
@@ -8010,7 +7814,6 @@ Les AE ont été engagées pour le centre régional de la photographie de Douchy
 La consommation de ces crédits s’est élevée à 4,03 M€ en AE et 3,64 M€ en CP contre une prévision en LFI de 3,67 M€ en AE et en CP.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 La consommation des crédits hors CPER et hors acquisitions FRAC s’est élevée à 1,91  M€ en AE et 1,52 M€ en CP, contre une prévision de 1,46 M€ en AE et en CP.
 
@@ -8043,7 +7846,6 @@ Cette exécution s’explique par des dotations complémentaires :
 - à l’École d’art de Dijon de 0,04 M€ en AE et en CP pour le financement de la réhabilitation de la ferme du Hameau.
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 209 -->
 
 ### Dépenses de participations financières
 
@@ -8083,7 +7885,6 @@ Par ailleurs, 6,92 M€ en AE et 6,77 M€ en CP ont été redéployés de l�
 <!-- /tableau -->
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 DÉPENSES DE FONCTIONNEMENT
 
@@ -8132,7 +7933,6 @@ L’ASP gère le traitement et le paiement de trois mesures d’aide du disposit
 ### 3. Dispositif de soutien à l’emploi dans le secteur de l’édition phonographique (ADEP)
 
 <!-- p. 211 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 211 -->
 
 Les dépenses effectuées par l’ASP en nombre d’aides et en montants depuis 2017 sont les suivantes :
 
@@ -8161,7 +7961,6 @@ Les dépenses se répartissent ainsi :
 - 2,04 M€ en AE et en CP pour les associations professionnelles et structures ressources du secteur des arts visuels
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -8246,10 +8045,8 @@ Les dépenses se répartissent ainsi :
 <!-- /tableau -->
 
 <!-- p. 213 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 213 -->
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -8321,7 +8118,6 @@ Les dépenses se répartissent ainsi :
 <!-- /tableau -->
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 131 Création 215 -->
 
 ## OPÉRATEURS
 
@@ -8348,7 +8144,6 @@ L’activité du CND en tant que pôle de ressources pour la médiation et l’�
 Catherine Tsekenis a été nommée directrice générale de l’établissement par décret du président de la République en date du 11 juin 2019 pour un premier mandat de trois ans et a pris ses fonctions le 1 er juillet 2019. Une lettre de mission lui a été adressée le 31 octobre 2019. L’établissement reste placé sous la présidence de Rémi Babinet.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Création Programme n° 131 OPÉRATEURS PLR 2020 -->
 
 L’action du CND s’est inscrite dans le contrat de performance conclu pour la période 2018-2020. Le travail de rédaction du contrat de performance 2021-2023 a débuté à l’automne 2020.
 
@@ -8392,7 +8187,6 @@ En investissement sur ce même programme l’écart de 46 k€ entre les crédit
 Par ailleurs, sur le programme 186 « Recherche culturelle et culture scientifique », l’établissement a bénéficié du versement d’une subvention exceptionnelle pour renforcer le dispositif d’aide à la recherche et au patrimoine en danse (+27 k€ en AE=CP).
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 131 Création 217 -->
 
 Enfin, sur le programme 224 « Transmission des savoirs et démocratisation de la culture » l’établissement a bénéficié de transferts de crédits en soutien à son action d’éducation artistique et culturelle pour 144 k€ au total. Ceux-ci visent à assurer la poursuite des projets Constellation et Caravane Kids (+74 k€ en AE=CP) et la mise en œuvre de l’été culturel et apprenant (70 k€ en AE=CP).
 
@@ -8436,7 +8230,6 @@ La crise sanitaire a entraîné plusieurs séquences de fermetures et d’ouvert
 A partir de juillet, l’établissement s’est investi dans le projet de « l’Eté culturel et apprenant » en organisant 57 ateliers, concerts et manifestations, pour la plupart hors les murs, représentants plus de 170 heures d’interventions. Au regard des conditions sanitaires, la Cité de la Musique – Philharmonie de Paris (CMPP) a fait le choix de proposer des formes de spectacle pour le plein air et de petites jauges de publics, avec l’objectif de rendre accessibles à des publics peu habitués des salles de concerts de grandes œuvres du répertoire, jouées en temps normal dans des salles de concerts (par exemple création d’une version jeune public de La Flûte enchantée de Mozart, pour petit effectif et façon théâtre de rue). Les musiciens de l’Orchestre de Paris se sont engagés dans ce programme, notamment via des "consultations musicales" avec le Théâtre de la Ville, un conte musical participatif en plein air ou des contes musicaux dans les centres de loisirs de la Ville de Paris. Au total, presqu’un millier de personnes ont été touchées à travers 24 actions réalisées par la présence de 78 musiciens pendant les mois de juillet et août.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Création Programme n° 131 OPÉRATEURS PLR 2020 -->
 
 En septembre et octobre, les activités de l'établissement ont été rythmées par des conditions de plus en plus restrictives (limitation de jauge à 1 000 personnes, couvre-feu), avant de fermer à nouveau ses portes au public en novembre et jusqu’à la fin de l’année. Au cours de ces deux mois d’ouverture, sur les 80 concerts programmés, un tiers des concerts a été annulé ou reporté, un tiers a été maintenu tel que prévu initialement et un tiers a été modifié (principalement pour limiter les effectifs sur scène, supprimer les entractes, etc.). Dans le cadre du festival Jazz à la Villette, 17 concerts ont pu être programmés contre 35 les années précédentes.
 
@@ -8475,7 +8268,6 @@ Le contrat d’objectifs et de performance de l’établissement couvre la péri
 <!-- /tableau -->
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 131 Création 219 -->
 
 En fonctionnement sur le programme 131 « Création », l’écart de 6,108 M€ (AE=CP) entre la LFI 2020 et l’exécution s’explique par :
 
@@ -8504,7 +8296,6 @@ Par ailleurs, l’établissement a bénéficié de subventions de fonctionnement
 Enfin, un transfert de crédits d’intervention pour 28 k€ en AE=CP a par ailleurs été effectué au titre de l’action de l’établissement dans les territoires d’Outre-mer.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Création Programme n° 131 OPÉRATEURS PLR 2020 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -8554,7 +8345,6 @@ Le résultat de l’année 2020 s’établit à 2,336 M€. Malgré la crise sa
 Cet excédent s’explique essentiellement par le versement d’une subvention exceptionnelle de +6,1 M€, au titre de la troisième LFR, pour garantir une trésorerie d’au moins 45 jours à l’établissement. En effet le modèle économique de la CMPP est basé sur la couverture tendancielle à 100 % des coûts variables par les recettes d’activités. L’arrêt brutal de l’établissement au moins de mars combiné à un faible fonds de roulement structurel ont mis la trésorerie sous tension dès le mois de juin.
 
 <!-- p. 221 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 131 Création 221 -->
 
 L’intervention de l’État a permis d’absorber le déficit d’exploitation prévisionnel évalué à 3,5  M€ au BR3. Le reste de cette subvention est provisionné pour risque de pertes de recettes des prochains mois (1,8  M€) et pour soutenir l’investissement, notamment numérique (700 k€).
 
@@ -8605,7 +8395,6 @@ Il est à noter que l’écart entre les données figurant dans la section « F
 <!-- /tableau -->
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Création Programme n° 131 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p222-t142 pages=222 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -8669,7 +8458,6 @@ Il est à noter que l’écart entre les données figurant dans la section « F
 <!-- /tableau -->
 
 <!-- p. 223 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 131 Création 223 -->
 
 Les dépenses ont été exécutées à hauteur de 77 % en AE et 82 % en CP. On note ainsi :
 
@@ -8715,7 +8503,6 @@ L’écart entre les données figurant dans la section « Financement de l’É
 L’établissement rémunère 527,54 ETPT, dont 51,3 hors plafond au titre du projet DEMOS. Le plafond d’emploi de l’établissement, fixé à 482 ETPT, connaît une sous-exécution conjoncturelle de -5,78 ETPT. Ce niveau est lié à la crise sanitaire et aux annulations de spectacles qui ont entraîné un moindre recours à des CDD.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Création Programme n° 131 OPÉRATEURS PLR 2020 -->
 
 ### CNAP - CENTRE NATIONAL DES ARTS PLASTIQUES
 
@@ -8756,7 +8543,6 @@ Béatrice Salmon a été nommée directrice de l’établissement par arrêté d
 Le conseil d’administration du Cnap a également été renouvelé par arrêté du 7 mars 2019. Il est désormais présidé par Nathalie Talec.
 
 <!-- p. 225 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 131 Création 225 -->
 
 Un quatrième contrat d’objectifs et de performance a été adopté par le conseil d’administration le 28 juin 2019. Il décline les nouvelles orientations du Centre, fixées par le décret statutaire du 23 avril 2015. La période couverte (2019-2022) en fait néanmoins un contrat de transition qui vise à l’installation de l’ensemble des bureaux et réserves d’œuvres de l’établissement sur le futur site de Pantin (93).
 
@@ -8809,7 +8595,6 @@ En investissement sur ce même programme, l’écart de +2 281 k€ en AE=CP s�
 - Le versement d’une subvention exceptionnelle d’acquisitions (+200 k€ en AE=CP) ;
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Création Programme n° 131 OPÉRATEURS PLR 2020 -->
 
 - Le versement d’une subvention exceptionnelle en soutien à la session extraordinaire d’une commission d’acquisition et de commande au profit des artistes de la scène française mise en œuvre dans le contexte sanitaire (+1 200 k€).
 
@@ -8850,7 +8635,6 @@ Dans le droit fil de l’année 2019, l’activité de la Comédie-Française a 
 La crise sanitaire et le confinement ont brutalement interrompu cette dynamique. L’activité de diffusion, prévue à Marigny du fait des travaux de la Salle Richelieu, n’a en effet repris qu’en septembre-octobre, selon des modalités dégradées. L’établissement a pu y représenter deux spectacles uniquement, François le Saint Jongleur (Studio Marigny) et Du coté de Guermantes (grande salle), pour 22 représentations et une répétition générale.
 
 <!-- p. 227 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 131 Création 227 -->
 
 En raison de la forte mobilisation de la troupe et des équipes techniques dans quatre salles au lieu de trois salles habituellement, le programme des tournées avait dû être quelque peu allégé sur 2020. En définitive, mis à part quelques « Singulis », aucune des tournées n’a pu avoir lieu comme prévu. Les tournées de Hors la loi, Construire un feu ont toutes été annulées. S’agissant de 20 000 lieues sous les mers, quelques représentations ont pu être jouées en Espagne. Malgré cela, la rentabilité de cette activité n’a pas été remise en cause. Un résultat positif a pu être dégagé grâce aux représentations qui ont été données : la série des « seul-en-scène ou Singulis » - La seule certitude que j’ai c’est d’être dans le doute (Desproges) à Castelnaudary, Hamlet à part à Bastia, Les Forçats de la route à Monaco et L’Evénement à Beyrouth.
 
@@ -8888,7 +8672,6 @@ En investissement sur ce même programme, l’écart de +850 k€ entre les cré
 - Le versement d’une subvention exceptionnelle d’investissement comprenant +660 k€ pour le SSI et +264 k€ pour les travaux du Théâtre du Vieux-Colombier (soit +864 k€ en AE=CP).
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Création Programme n° 131 OPÉRATEURS PLR 2020 -->
 
 Par ailleurs, sur le programme 224 « Transmission des savoirs et démocratisation de la culture », l’établissement a bénéficié du versement de deux subventions exceptionnelles au titre de « l’Eté culturel et apprenant » (200 k€ en AE=CP).
 
@@ -8938,7 +8721,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 229 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 131 Création 229 -->
 
 Comptant parmi les opérateurs de spectacle vivant les plus durement touchés par la crise du Covid-19, la Comédie-Française enregistre néanmoins un excédent comptable de +333 k€ sous l’effet de différentes écritures.
 
@@ -8981,7 +8763,6 @@ Il est à noter que l’écart entre les données de financements figurant dans 
 <!-- /tableau -->
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Création Programme n° 131 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p230-t130 pages=230 -->
 - **Unité** : (en milliers d'euros)
@@ -9047,7 +8828,6 @@ Il est à noter que l’écart entre les données de financements figurant dans 
 <!-- /tableau -->
 
 <!-- p. 231 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 131 Création 231 -->
 
 <!-- tableau id=p231-t128 pages=231 -->
 - **Unité** : (en milliers d'euros)
@@ -9097,7 +8877,6 @@ Avec un solde -4,538 M€ malgré les efforts de l’ensemble du théâtre, la 
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2020.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Création Programme n° 131 OPÉRATEURS PLR 2020 -->
 
 L’établissement rémunère 423 ETPT, dont 35 Contrats à Durée Déterminée d'Usage. Son plafond d’emploi, fixé à 398 ETPT, est sous-consommé à hauteur de 10 ETPT résultant des effets d’entrée et de sortie dans la troupe (8 ETPT) et de vacances dans un contexte de procédures de recrutement rallongées (2 ETPT).
 
@@ -9140,7 +8919,6 @@ Le quatrième contrat de performance de l’ensemble a été signé le 3 juin 20
 <!-- /tableau -->
 
 <!-- p. 233 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 131 Création 233 -->
 
 En fonctionnement sur le programme 131 « Création », l’établissement a bénéficié de la levée de la mise en réserve de précaution (70 k€).
 
@@ -9170,7 +8948,6 @@ En 2020, l’établissement rémunère 44 ETPT, dont 1 hors plafond correspondan
 Son plafond d’emploi, qui s’établit à 47 ETPT, est sous-consommé à hauteur de 4 ETPT. Cela s’explique par le départ à la retraite de deux musiciens, en plus d’un poste vacant, et l’impossibilité d’organiser les concours de recrutement nécessaires en 2020 en raison du contexte sanitaire (un concours est déjà planifié en 2021).
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Création Programme n° 131 OPÉRATEURS PLR 2020 -->
 
 ### EPPGHV - ETABLISSEMENT PUBLIC DU PARC ET DE LA GRANDE HALLE DE LA VILLETTE
 
@@ -9193,7 +8970,6 @@ Il n’en reste pas moins que le modèle économique de l’établissement, qui 
 Didier Fusillier, nommé président de l’EPPGHV en juin 2015, a été renouvelé pour un second mandat de cinq ans par décret du président de la République le 3 août 2020.
 
 <!-- p. 235 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 131 Création 235 -->
 
 En parallèle du processus de renouvellement, un nouveau contrat d’objectifs et de performance (COP) couvrant la période 2020-2024 a été élaboré, approuvé par le conseil d’administration du 2 décembre 2020. En lien, un nouvel accord d’intéressement couvrant la période 2020-2022 a été signé le 3 septembre 2020.
 
@@ -9237,7 +9013,6 @@ Par ailleurs, sur le programme 224 « Transmission des savoirs et démocratisat
 - Une subvention exceptionnelle au titre de « l’été culturel et apprenant » (638 k€ en AE=CP).
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Création Programme n° 131 OPÉRATEURS PLR 2020 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -9287,7 +9062,6 @@ Le résultat de l’année 2020 s’établit à +334 k€. Il s’avère, contre
 En raison de la nature de son activité, l’EPPGHV a été fortement impacté par la crise sanitaire qui a conduit à un effondrement de ses recettes d’activité (-10,81 M€). Si l’équilibre a pu être maintenu au global, c’est grâce à une importante contraction des charges de fonctionnement qui diminuent de 19 % sur l’exercice (-6,539 M€), comme à un fort soutien de l’État, notamment la levée intégrale de la réserve de précaution sur les crédits de fonctionnement du programme 131.
 
 <!-- p. 237 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 131 Création 237 -->
 
 Par conséquent, le budget 2020 se clôt avec une CAF positive de 686 k€, soit une amélioration de +876 k€. Associée à des financements publics plus élevés que prévus, elle permet de couvrir la programmation d’investissements de l’année 2020 dans un calendrier maintenu malgré les reports d’amorce de certaines opérations durant le premier confinement (3,124 M€ par rapport à la prévision initiale). Il est à noter à ce titre que les investissements de l’exercice s’établissent en réalité à un niveau important : 8,8 M€ de dépenses en comptabilité budgétaire (4,6 M€ d’AE et 3,8 M€ de CP). Ce niveau correspond principalement à la réalisation des opérations courantes de maintien à niveau et d’aménagement du parc et de ses équipements, à la fin des paiements sur les travaux acoustiques du Zénith ainsi qu’au paiement d’une première phase du projet de construction du bâtiment d’exploitation.
 
@@ -9338,7 +9112,6 @@ Il est à noter que l’écart entre le tableau des financements consentis par l
 <!-- /tableau -->
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Création Programme n° 131 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p238-t176 pages=238 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -9400,7 +9173,6 @@ Il est à noter que l’écart entre le tableau des financements consentis par l
 <!-- /tableau -->
 
 <!-- p. 239 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 131 Création 239 -->
 
 Les dépenses ont été exécutées à hauteur de 75 % en AE et 72 % en CP. On note ainsi :
 
@@ -9442,7 +9214,6 @@ Il est à noter que l’écart entre le tableau des financements consentis par l
 L’établissement rémunère 207 ETPT correspondant au plafond maximal prévu en LFI.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Création Programme n° 131 OPÉRATEURS PLR 2020 -->
 
 ### ETABLISSEMENT PUBLIC CITÉ DE LA CÉRAMIQUE - SÈVRES ET LIMOGES
 
@@ -9481,7 +9252,6 @@ Le COP de l’établissement, qui couvre la période 2019-2021, a été validé 
 <!-- /tableau -->
 
 <!-- p. 241 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 131 Création 241 -->
 
 En fonctionnement sur le programme 131 « Création », l’écart de +403 k€ entre les crédits votés en LFI 2020 et l’exécution 2020 s’explique par :
 
@@ -9526,7 +9296,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Création Programme n° 131 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p242-t142 pages=242 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -9574,7 +9343,6 @@ Il est à noter que l’écart entre les données de financements figurant dans 
 <!-- /tableau -->
 
 <!-- p. 243 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 131 Création 243 -->
 
 <!-- tableau id=p243-t130 pages=243 -->
 - **Unité** : (en milliers d'euros)
@@ -9642,7 +9410,6 @@ Il est à noter que l’écart entre les données de financements figurant dans 
 <!-- /tableau -->
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Création Programme n° 131 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p244-t141 pages=244 -->
 - **Unité** : (en milliers d'euros)
@@ -9699,7 +9466,6 @@ Il est à noter que l’écart entre les données de financements figurant dans 
 <!-- /tableau -->
 
 <!-- p. 245 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 131 Création 245 -->
 
 (1) La réalisation reprend la présentation du RAP 2019.
 
@@ -9726,7 +9492,6 @@ Dans ce contexte, l’établissement a néanmoins su inventer des solutions pour
 Très présent dans l’offre de « l’été culturel et apprenant », l’établissement a proposé des actions pédagogiques ciblées à destination des publics scolaires et jeunes via la production de supports numériques d’apprentissage ou la tenue de projets in situ. Son action en faveur de la jeunesse a également été menée à l’appui de la Maîtrise Populaire dont le développement s’est poursuivi. Cette dernière a notamment nourri le projet porté par l’établissement au titre de «  École ouverte », visant à faire découvrir la pratique du chant choral et de la danse contemporaine à travers les méthodes pluridisciplinaires et intuitives issues de l’enseignement de la Maîtrise.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Création Programme n° 131 OPÉRATEURS PLR 2020 -->
 
 ### Gouvernance et pilotage stratégique
 
@@ -9776,7 +9541,6 @@ Par ailleurs, l’établissement a bénéficié de subventions de fonctionnement
 - La mise en œuvre d’un dispositif de formation des formateurs (60 k€ en AE=CP).
 
 <!-- p. 247 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 131 Création 247 -->
 
 Des transferts de crédits d’intervention (pour 295 k€ en AE=CP) permettront de poursuivre ces différentes actions en 2021.
 
@@ -9828,7 +9592,6 @@ Le résultat de l’année 2020 s’établit à 1,229 M€. Malgré la crise sa
 Le résultat net comptable excédentaire s’explique essentiellement par le bénéfice des mesures issues de la troisième LFR, soit le versement d’une subvention exceptionnelle de +1,6 M€ pour garantir une trésorerie d’un mois et demi et l’éligibilité de l’établissement au dispositif d’exonération de charges patronales. En effet, la baisse des charges hors mesure d’exonération (-4,2 M€) n’aurait pas permis de couvrir la perte de 64 % des ressources propres (-5 M€), dont 2,44 M€ de produits issus des coproductions et 2,10 M€ de recettes de billetterie.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Création Programme n° 131 OPÉRATEURS PLR 2020 -->
 
 Ce résultat, ainsi que les provisions réalisées pour couvrir des créances douteuses notamment, génèrent une CAF de 1,64 M€, soit une amélioration nette de +1,973 M€. L’effet cumulé de cette amélioration et du financement consenti par l’État pour couvrir les travaux sur les réseaux, reportés en 2021, permet d’abonder le fonds de roulement à hauteur de +2,1 M€.
 
@@ -9875,7 +9638,6 @@ Il est à noter que l’écart entre les données de financement figurant dans l
 <!-- /tableau -->
 
 <!-- p. 249 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 131 Création 249 -->
 
 <!-- tableau id=p249-t142 pages=249 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -9937,7 +9699,6 @@ Il est à noter que l’écart entre les données de financement figurant dans l
 <!-- /tableau -->
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Création Programme n° 131 OPÉRATEURS PLR 2020 -->
 
 Les dépenses ont été exécutées à hauteur de 77 % en AE et 75 % en CP. On note ainsi :
 
@@ -9983,7 +9744,6 @@ Il est à noter que l’écart entre les données de financement figurant dans l
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2020.
 
 <!-- p. 251 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 131 Création 251 -->
 
 L’établissement rémunère 98 ETPT, dont 4 contrats aidés hors plafond.
 
@@ -10012,7 +9772,6 @@ Le conseil d’administration est présidé par Jean-Pierre Clamadieu. Celui-ci 
 Un contrat de performance couvrant la période 2019-2021 a été présenté et adopté au cours du Conseil d’administration du 17 juin 2019.
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Création Programme n° 131 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p252-t150 pages=252 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -10046,7 +9805,6 @@ Sur programme 175 « Patrimoine », l’écart de +2,8 M€ (AE=CP) entre la 
 Enfin, l’établissement a bénéficié de crédits exceptionnels d’intervention du programme 224 «  Transmission des savoirs et démocratisation de la culture » pour un montant global de 130 k€. Ceux-ci ont été octroyés au titre du projet d’Académie Digitale (30 k€ en AE=CP) et de « l’Été culturel et apprenant » (100 k€ en AE=CP).
 
 <!-- p. 253 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 131 Création 253 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -10098,7 +9856,6 @@ En effet, la mise à l’arrêt de l’établissement sur la quasi-totalité de 
 Ce manque à gagner n’a pu être absorbé par une baisse des charges à due concurrence, l’établissement étant confronté à un accroissement exceptionnel du montant et de la nature de certaines charges liées à la mise en place des mesures sanitaires sur un quadruple site et pour un volume extrêmement significatif de salariés. Il a en outre dû provisionner 2,738 M€ de créances douteuses détenues auprès de différents concessionnaires ou partenaires dont la situation paraissait fragile.
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Création Programme n° 131 OPÉRATEURS PLR 2020 -->
 
 Il en ressort une CAF de 6,198 M€ qui contribue à assurer le financement d’une programmation d’investissement plus modeste que prévue (-16 M€) suite à une revue précise de l’ensemble des opérations et au maintien des seuls besoins vitaux pour le fonctionnement courant de l’établissement.
 
@@ -10145,7 +9902,6 @@ Il est à noter que l’écart entre les données de financements figurant dans 
 <!-- /tableau -->
 
 <!-- p. 255 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 131 Création 255 -->
 
 <!-- tableau id=p255-t142 pages=255 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -10209,7 +9965,6 @@ Au plan budgétaire, les dépenses ont été exécutées à hauteur de 70 % en 
 - Une sous-exécution des dépenses artistiques (-31,408 M€ soit -54 %) qui s’explique par l’annulation de 334 représentations, induisant une baisse des dépenses de production, en particulier salariales (-21,038 M€ soit -56 %) ;
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Création Programme n° 131 OPÉRATEURS PLR 2020 -->
 
 - Une sous-exécution plus modérée des dépenses liées à l’EAC et aux publics (-1,417 M€, soit -34 %), l’établissement ayant consacré un effort important pour maintenir la relation avec ces derniers, en capitalisant notamment sur l’Académie dont l’activité s’est poursuivie ;
 
@@ -10247,7 +10002,6 @@ L’établissement rémunère 1 482 ETPT, dont 60 hors plafond, correspondant po
 Son plafond d’emploi, fixé à 1509 ETPT, connaît une sous-exécution conjoncturelle de -87 ETPT. Ce niveau, bien inférieur à la réalisation 2020, est lié à la crise sanitaire et aux annulations de spectacles qui ont entraîné de nombreux décalages d’embauche de titulaires et un recours à des CDD de remplacement en très nette diminution.
 
 <!-- p. 257 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 131 Création 257 -->
 
 ### THÉÂTRE NATIONAL DE CHAILLOT
 
@@ -10274,7 +10028,6 @@ Le directeur de Chaillot est Didier Deschamps depuis le 7 juillet 2011. Son mand
 En vue du renouvellement de la direction en 2021, différentes actions ont été conduites en 2020. Le ministère de la Culture a engagé, à l’été, une réflexion plus large intitulée « Chaillot, quel Théâtre national de la Danse pour demain? ». Quatre réunions se sont tenues entre le 25 juin et le 17 juillet 2020. Elles ont réuni au total 60 participants issus pour la plupart du champ chorégraphique ou en qualité de spécialistes d’autres domaines. En parallèle, une inspection de l’IGAC a été menée durant l’été.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Création Programme n° 131 OPÉRATEURS PLR 2020 -->
 
 Enfin, après trois années de travail entre l’établissement et le ministère de la Culture, un nouveau décret statutaire a été pris en Conseil d’État le 10 novembre 2020. Les apports principaux de ce nouveau décret statutaire sont les suivants : il priorise désormais la mission de soutien à la création chorégraphique et entérine le nom de l’établissement, appelé Chaillot – Théâtre national de la Danse.
 
@@ -10324,7 +10077,6 @@ Enfin, l’établissement a bénéficié d’une subvention exceptionnelle du pr
 <!-- /tableau -->
 
 <!-- p. 259 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 131 Création 259 -->
 
 (1) La réalisation reprend la présentation du RAP 2019.
 
@@ -10361,7 +10113,6 @@ L’établissement est dirigé par Wajdi Mouawad, nommé par décret du préside
 Il inscrit par ailleurs son action dans le cadre d’un contrat d’objectifs et de performance 2017-2020, approuvé en avril 2017.
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Création Programme n° 131 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p260-t176 pages=260 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -10410,7 +10161,6 @@ L’établissement a par ailleurs bénéficié de transferts de crédits d’int
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2020.
 
 <!-- p. 261 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 131 Création 261 -->
 
 L’établissement rémunère 113 ETPT, dont 26 hors plafond (8 au titre des dispositifs d’insertion - contrats aidés et d’apprentissage). Son plafond d’emplois, fixé à 95 ETPT est néanmoins sous-exécuté de 8 ETPT en raison :
 
@@ -10439,7 +10189,6 @@ Le directeur du Théâtre national de l’Odéon est Stéphane Braunschweig, nom
 Le contrat d’objectifs et de performance (COP) couvre la période 2017-2020, correspondant au mandat du directeur (fin de mandat en janvier 2020). Il a été présenté pour approbation au conseil d'administration le 26 mars 2017. Un nouveau COP (2021-2023) sera élaboré en 2021.
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Création Programme n° 131 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p262-t150 pages=262 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -10489,7 +10238,6 @@ L’établissement rémunère 134 ETPT, dont 4 hors plafond au titre des emplois
 Son plafond d’emploi, fixé à 131 ETPT, est presque intégralement consommé, l’écart observé (0,7 ETPT) résultant d’une vacance frictionnelle.
 
 <!-- p. 263 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 131 Création 263 -->
 
 ### TNS - THÉÂTRE NATIONAL DE STRASBOURG
 
@@ -10529,7 +10277,6 @@ Enfin, l’établissement inscrivait son action dans le cadre d’un contrat d�
 <!-- /tableau -->
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Création Programme n° 131 OPÉRATEURS PLR 2020 -->
 
 En fonctionnement sur le programme 131 « Création », l’écart de 122 k€ entre les crédits votés en LFI 2020 et l’exécution 2020 s’explique par :
 
@@ -10589,7 +10336,6 @@ Son plafond d’emploi, fixé à 97 ETPT, est sous-exécuté d’1 ETPT. Celui-c
 ## TRANSMISSION DES SAVOIRS ET DÉMOCRATISATION DE LA CULTURE
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Transmission des savoirs et démocratisation de la culture Programme n° 224 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -10626,7 +10372,6 @@ En 2020, la coopération des établissements de l’enseignement supérieur Cult
 La loi n°2016-925 du 7 juillet 2016 relative à la liberté de la création, à l’architecture et au patrimoine (LCAP) a créé le Conseil national de l'enseignement supérieur et de la recherche artistiques et culturels (CNESERAC), conçu comme un lieu d’échange et de dialogue avec les professionnels et les acteurs de la formation et de la recherche, ainsi qu’une instance stratégique et opérationnelle instruisant les questions sectorielles. Le Conseil est consulté sur les orientations générales de la politique du ministère de la Culture en matière d’enseignement supérieur et de recherche (ESR) dans les domaines de la création artistique, de l’architecture et du patrimoine.
 
 <!-- p. 267 -->
-<!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture BILAN STRATÉGIQUE Programme n° 224 267 -->
 
 Il donne également son avis sur les projets de textes législatifs ou réglementaires relatifs à l’ESR et sur le rapport annuel présentant l’État de l’ESC. Il est consulté sur l’accréditation des Écoles de la création artistique. Malgré la crise sanitaire, il s’est réuni à cinq reprises en 2020, une fois en format plénier, notamment pour donner son avis sur le projet de Loi de programmation pluriannuelle de la recherche (LPPR) et quatre fois en section permanente, ces dernières consacrées à l’accréditation des établissements de l’enseignement supérieur artistique.
 
@@ -10649,7 +10394,6 @@ La démocratisation culturelle et l’accès de tous à la culture, particulièr
 En 2020, les crédits exécutés sur l’action 2 ont atteint 198,3 M€ en AE et 198,7 M€ en CP pour l’ensemble des politiques culturelles en faveur de l’accès à la culture, dont 115,8 M€ en AE et 113,4 M€ en CP pour l’éducation artistique et culturelle (hors pass Culture).
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Transmission des savoirs et démocratisation de la culture Programme n° 224 BILAN STRATÉGIQUE PLR 2020 -->
 
 Les ministres de la Culture et de l’Éducation nationale ont travaillé conjointement à mettre en œuvre deux priorités : le développement de la pratique artistique à l’École (notamment le chant choral) et le renforcement de la place du livre et de la lecture. Dans le contexte de crise sanitaire les deux ministères ont travaillé conjointement pour proposer des activités pendant les vacances d’été en développant Vacances apprenantes et été culturel.
 
@@ -10674,7 +10418,6 @@ Le ministère a renforcé ses actions concernant le développement culturel des 
 L’adoption d’une stratégie numérique ministérielle a permis au ministère de s’organiser pour accompagner au mieux la transition numérique des politiques et des métiers culturels. Il a également poursuivi son soutien à la diffusion des ressources et données culturelles numériques, en priorisant les usages collaboratifs et leur réutilisation, au travers notamment de la plateforme de mise à disposition des données publiques culturelles (data.culturecommunication.gouv.fr).
 
 <!-- p. 269 -->
-<!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture BILAN STRATÉGIQUE Programme n° 224 269 -->
 
 La mise en œuvre de la plateforme #Culturecheznous a permis de mettre à disposition de tous des ressources culturelles en ligne pendant la période du confinement.
 
@@ -10699,7 +10442,6 @@ Le ministère a poursuivi ses actions dédiées aux professionnels pour les aide
 L’accueil et la formation de professionnels culturels et d’artistes étrangers n’ont pu être en revanche assurés en raison de la crise sanitaire. Afin de prendre en compte cet aléa, le ministère envisage de proposer des programmes déclinés en version numérique pour permettre de poursuivre les actions engagées malgré le contexte sanitaire.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Transmission des savoirs et démocratisation de la culture Programme n° 224 BILAN STRATÉGIQUE PLR 2020 -->
 
 En termes de coopération internationale, le ministère a veillé, notamment en liaison avec les établissements publics culturels dont il assure la tutelle, à engager et accompagner des projets pérennes.
 
@@ -10732,7 +10474,6 @@ Chaque axe porte 4 objectifs qui se déclinent en actions concrètes. Dans le ca
 Du fait de la crise sanitaire, l’accent a été principalement mis en 2020 sur l’environnement numérique de travail des agents avec le déploiement d’un plan d’équipement massif en ordinateurs portables et matériel pour le télétravail, la mise en place de solutions pour le partage de documents et les réunions à distance et la modernisation des infrastructures techniques pour permettre leur administration à distance et la montée en qualité de service pour les agents en télétravail. Ce travail sera prolongé et accéléré en 2021 pour construire une véritable offre de services complète, au standard technologique actuel et permettant de répondre aux deux besoins centraux identifié que sont la mobilité et le travail en collectif mixte.
 
 <!-- p. 271 -->
-<!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture BILAN STRATÉGIQUE Programme n° 224 271 -->
 
 La seconde priorité a porté sur le programme de dématérialisation des démarches et procédures, (100 % DEMAT) lancé à l’été 2018 et en cours jusqu’à 2022. L’échéance du 1er janvier 2022 est maintenue, mais la priorité a été redéfinie sur deux projets principaux : l’instruction des demandes patrimoniales en lien avec la dématérialisation des droits des sols et l’harmonisation des instructions des subventions et des appels à projets.
 
@@ -10757,7 +10498,6 @@ Enfin, le ministère a accompagné la mobilisation de la société civile sur la
 En matière de respect de la diversité et de l’égalité, le ministère de la Culture a poursuivi en 2020 son accompagnement en faveur des établissements publics afin de leur permettre d’obtenir les labels « Diversité » et « Égalité professionnelle » délivrés par l’Agence française de normalisation (AFNOR). Au 1er janvier 2021, 17 établissements publics placés sous la tutelle du ministère de la Culture ont d’ores et déjà obtenu le label Diversité et 12 d’entre eux ont également reçu le label Égalité professionnelle ; une dizaine d’établissements supplémentaires préparent leur double candidature en 2020-2021. En 2019-2020, des audits de mi-parcours ont confirmé les labellisations du Ministère et de 10 des établissements publics ; les autres audits suivront également en 2021.
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Transmission des savoirs et démocratisation de la culture Programme n° 224 BILAN STRATÉGIQUE PLR 2020 -->
 
 Le protocole d’accord relatif à l’égalité professionnelle entre les femmes et les hommes au ministère de la Culture, signé en 2018, est suivi régulièrement par un comité spécifique réunissant les directions et les organisations syndicales.
 
@@ -10778,7 +10518,6 @@ Dans tous les secteurs culturels, le Ministère rencontre des organisations prof
 Le CNC met en œuvre depuis 2020 la conditionnalité de ses aides au respect, par les employeurs du cinéma, de l’audiovisuel, du jeu vidéo et de la création numérique, de leurs obligations légales en matière de prévention des violences et du harcèlement sexuel et sexiste. Pour assister les entreprises dans cette démarche, le CNC organise les formations des employeurs sur ces sujets. De plus, les 3èmes Assises de l’égalité et de la diversité dans le cinéma et l’audiovisuel, en novembre 2020, ont notamment porté sur la parution d’un « livre blanc  », regroupant des bonnes pratiques en matière de lutte et de prévention contre les violences.
 
 <!-- p. 273 -->
-<!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture BILAN STRATÉGIQUE Programme n° 224 273 -->
 
 Dans le secteur de la musique, un travail d’alerte, de prévention et d’accompagnement des structures de formation, de production et de diffusion a été organisé dans le cadre du Comité stratégique Égalité  du Centre national de la musique (CNM). Conformément aux demandes de la ministre, a été élaboré un protocole à destination des entreprises de toutes tailles et de tous statuts, rappelant les obligations légales en matière de lutte contre les violences et les harcèlements sexuels et sexistes, et qui conditionne, là encore, l’accès aux aides publiques versées par le CNM.
 
@@ -10813,7 +10552,6 @@ Enfin, le ministère de la Culture mène par ailleurs des actions concrètes en 
 ### INDICATEUR 3.6 Indicateur transversal d'efficience de la fonction achats
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Transmission des savoirs et démocratisation de la culture Programme n° 224 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -10861,7 +10599,6 @@ Source des données  : enquête ESC menée par le ministère entre le 20 novemb
 Le taux d’insertion est calculé sur la base des entrants sur le marché du travail. Sont exclus les diplômés qui ont poursuivi leurs études après leur premier diplôme ou qui sont encore en formation au moment de l’enquête. L’insertion dans le champ est déterminée à partir de l’activité principale exercée.
 
 <!-- p. 275 -->
-<!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 224 275 -->
 
 84 % des diplômés sont en activité professionnelle 3 ans après leur entrée sur le marché du travail, la plupart dans le champ de leur diplôme (76 %). 10 % sont en recherche d’emploi, 6 % sont dans une autre situation. Cette répartition diffère cependant selon la filière.
 
@@ -10904,7 +10641,6 @@ Source des données  :
 Le mode de calcul de cet indicateur s'appuie sur l'enquête nationale quantitative annuelle menée par les deux services statistiques du ministère de la Culture et du ministère de l'Education nationale et de la jeunesse.
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Transmission des savoirs et démocratisation de la culture Programme n° 224 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### INDICATEUR 2.2 – Effort de développement de l'éducation artistique et culturelle dans les territoires prioritaires
 
@@ -10957,7 +10693,6 @@ La nécessaire prise en compte des effets de la crise sanitaire a conduit à une
 Dans le contexte de la crise sanitaire, la mesure de cet indicateur pour l’année 2020, sa première année de mise en œuvre, permet de relever un taux de 22,32 %. Ce résultat a été obtenu à partir des montants de la consommation des crédits 2020 de l’action 2 du programme 224, valorisée par les axes analytiques du système informatique ministériel Arpège. Celui-ci permet en effet d’identifier les actions déployées vers les territoires prioritaires (politique de la ville et territoires ruraux) sur l’ensemble des crédits dédiés à l’éducation artistique et culturelle et à l’accès à la culture.
 
 <!-- p. 277 -->
-<!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 224 277 -->
 
 ### OBJECTIF
 
@@ -11015,7 +10750,6 @@ Il est à noter que, conformément aux règles arrêtées par la direction du bu
 Sources des données : service des ressources humaines
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Transmission des savoirs et démocratisation de la culture Programme n° 224 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### INDICATEUR 3.3 – Ratio d'efficience bureautique
 
@@ -11075,7 +10809,6 @@ Les ratios « entretien courant / SUB » et « entretien lourd / SUB » rapp
 En 2018 et 2019, le ratio est calculé sur la base des dépenses d’entretien à la charge du propriétaire porté par le programme 723 « Opérations immobilières et entretien des bâtiments de l'État ». Un changement de périmètre est opéré à compter de 2020, le ratio prenant désormais en compte les dépenses d’entretien à la charge de l’occupant réalisées sur le programme 224 « Transmission des savoirs et démocratisation de la culture ».
 
 <!-- p. 279 -->
-<!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 224 279 -->
 
 ### INDICATEUR 3.5 – Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
@@ -11124,7 +10857,6 @@ Les gains recensés dans le plan d'action permettent de distinguer :
 Source des données :  APPACH
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Transmission des savoirs et démocratisation de la culture Programme n° 224 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -11157,7 +10889,6 @@ Part des bénéficiaires de l’obligation d’emploi de personnes handicapées 
 En 2018, le ministère de la Culture a atteint son obligation d’emploi de 6 % de travailleurs handicapés, passant de 5,69 % en 2017 à 6,01 % en 2018. En 2019, le taux d’emploi a diminué compte tenu de la parution récente de nouveaux textes qui modifient les modalités de calcul de l’indicateur.
 
 <!-- p. 281 -->
-<!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 224 281 -->
 
 En 2020, la baisse du taux d’emploi s’accentue pour deux raisons principales :
 
@@ -11170,7 +10901,6 @@ Indicateur transversal d’efficience de la fonction achats (indicateur 3.6)
 Compte tenu des circonstances particulières liées de la crise sanitaire, la DAE a fixé un objectif global de 400 millions sans répartition aux ministères pour l’année 2020. Il s'agira aussi de les revoir à l'aune des actions du Plan achats de l’État (pilotage DAE/DB/DITP) portées durant le dernier trimestre 2020 et jusqu’en 2023.
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Transmission des savoirs et démocratisation de la culture Programme n° 224 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -11221,7 +10951,6 @@ Compte tenu des circonstances particulières liées de la crise sanitaire, la DA
 <!-- /tableau -->
 
 <!-- p. 283 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Transmission des savoirs et démocratisation de la culture Programme n° 224 283 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -11264,7 +10993,6 @@ Compte tenu des circonstances particulières liées de la crise sanitaire, la DA
 <!-- /tableau -->
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Transmission des savoirs et démocratisation de la culture Programme n° 224 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p284-t225 pages=284 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -11307,7 +11035,6 @@ Compte tenu des circonstances particulières liées de la crise sanitaire, la DA
 <!-- /tableau -->
 
 <!-- p. 285 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Transmission des savoirs et démocratisation de la culture Programme n° 224 285 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -11347,7 +11074,6 @@ Compte tenu des circonstances particulières liées de la crise sanitaire, la DA
 <!-- /tableau -->
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Transmission des savoirs et démocratisation de la culture Programme n° 224 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p286-t136 pages=286 -->
 - **Titre** : ARRÊTÉS DE REPORT D'AENE
@@ -11397,7 +11123,6 @@ Compte tenu des circonstances particulières liées de la crise sanitaire, la DA
 <!-- /tableau -->
 
 <!-- p. 287 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Transmission des savoirs et démocratisation de la culture Programme n° 224 287 -->
 
 <!-- tableau id=p287-t136 pages=287 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -11418,7 +11143,6 @@ Compte tenu des circonstances particulières liées de la crise sanitaire, la DA
 <!-- /tableau -->
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -11461,7 +11185,6 @@ Total des autorisations de fongibilité asymétrique délivrées au programme : 
 <!-- /tableau -->
 
 <!-- p. 289 -->
-<!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 289 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -11520,7 +11243,6 @@ Les mouvements suivants ont impacté les crédits ouverts en gestion 2020 :
 - -125 590 € en AE et en CP au titre de la prime Covid pour les opérateurs du programme 175 ;
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 - -62 700 € en AE et en CP au titre de la prime Covid pour les opérateurs du programme 334 ;
 
@@ -11575,7 +11297,6 @@ La loi de finances rectificative n° 2020-1473 du 30 novembre 2020 de finances r
 <!-- /tableau -->
 
 <!-- p. 291 -->
-<!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 291 -->
 
 <!-- tableau id=p291-t128 pages=291 -->
 - **Unité** : (en ETPT)
@@ -11623,7 +11344,6 @@ Cette sur-exécution est essentiellement liée au contexte de la crise sanitaire
 <!-- /tableau -->
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 La ventilation par type de structure inscrite aux projets annuels de performance ces dernières années a souffert de la complexité de la structure d’emploi du ministère et d’imputations variables d’une année sur l’autre des emplois atypiques (élèves fonctionnaires, mises à disposition, domaines présidentiels etc.), ce qui explique les différences constatées entre les prévisions LFI 2020 et la réalisation 2020 en ETPT. Un travail de fiabilisation des périmètres a été mené en 2019 et donne la ventilation suivante :
 
@@ -11669,7 +11389,6 @@ Ce travail de fiabilisation a débouché sur une rectification pérenne des empl
 Nombre d’apprentis pour l’année scolaire 2019-2020 :  158
 
 <!-- p. 293 -->
-<!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 293 -->
 
 <!-- tableau id=p293-t136 pages=293 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -11727,7 +11446,6 @@ Nombre d’apprentis pour l’année scolaire 2019-2020 :  158
 <!-- /tableau -->
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Partant d’une exécution 2019 de 499 223 378 €, le socle d’exécution de l’année 2020 s’élevait à 457 948 364 € après prise en compte de l’impact des mesures de transfert (44 401 412 €) et du débasage des dépenses non reconductibles et des recettes exceptionnelles de l’année 2019 :
 
@@ -11782,7 +11500,6 @@ Les coûts moyens d'entrée et de sortie indiqués ci-dessus correspondent aux c
 <!-- /tableau -->
 
 <!-- p. 295 -->
-<!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 295 -->
 
 L’enveloppe de crédits catégoriels de 8,37 M€ demandée en LFI 2020 a été intégralement dépensée. La plus grande partie des crédits (6,9 M€) a été consacrée au plan de rattrapage indemnitaire, dans l’objectif de réduire les écarts de rémunération constatés avec les autres départements ministériels.
 
@@ -11810,7 +11527,6 @@ L’offre de logements du ministère s’étend désormais aux logements dits «
 La ligne « Prévention, secours » comprend les honoraires médicaux et les dépenses liées à la médecine de prévention. Ces activités se partagent entre le bureau de l’action sociale (BAS) et le bureau de sûreté et de sécurité au travail et de prévention des risques psychosociaux (BSSTPRP)
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -11838,7 +11554,6 @@ Les achats de prestations hors T2 destinés à compléter l’infrastructure ont
 <!-- /tableau -->
 
 <!-- p. 297 -->
-<!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 297 -->
 
 ### COÛT ET DURÉE DU PROJET
 
@@ -11891,7 +11606,6 @@ Des gains sont attendus sur ce projet à partir de 2021. L’évaluation des gai
 <!-- /tableau -->
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 En 2020, les crédits exécutés au titre des CPER 2015-2020 sur le programme 224 ont notamment permis de financer des travaux d’investissement en faveur de l’enseignement supérieur Culture et de l’éducation artistique et culturelle et de l’accès de tous à la culture.
 
@@ -11935,7 +11649,6 @@ En 2020, plusieurs opérations au titre des contrats de convergence et de transf
 - En Guyane, 122 000 € en AE et 97 500 € en CP sur l’action 2 du programme 224 ont permis de poursuivre la mise en œuvre du projet de compagnonnage du fleuve, afin de valoriser les savoir-faire et l’exploitation des ressources naturelles liées aux savoir-faire encore vivants sur les fleuves. Ces crédits ont également contribué à développer le projet « e-culture consistant à développer une offre culturelle propre à la Guyane, en format numérique, accessible par les populations des communes éloignées à travers le réseau des cyber-bases localisées dans les médiathèques, bibliothèques et points-lecture.
 
 <!-- p. 299 -->
-<!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 299 -->
 
 <!-- tableau id=p299-t157 pages=299 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -11970,7 +11683,6 @@ En 2020, plusieurs opérations au titre des contrats de convergence et de transf
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 +reports 2019 +mouvements réglementaires +FdC +AdP +fongibilité asymétrique +LFR
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Le montant des engagements sur années antérieures non soldés par des paiements au 31 décembre 2019 s’élève à 110,61 M€ (R3).
 
@@ -11999,7 +11711,6 @@ Les restes à payer s’élèvent à 108,41 M€. A titre d’exemples, les res
 - maintenance applicatifs métier (2,42 M€).
 
 <!-- p. 301 -->
-<!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 301 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -12047,7 +11758,6 @@ Ces dépenses concernent pour :
 - 0,06 M€ en AE et 0,05 M€ en CP le schéma directeur des ENSA ;
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 - 0,03 M€ en AE et 0,06 M€ en CP le marché du portail documentaire des Écoles nationales supérieures d’architecture avec la Société BibLibre (hébergement, exploitation, maintenance corrective et évolutive ainsi que le support aux utilisateurs de quatre systèmes d’exploitation) ;
 
@@ -12092,7 +11802,6 @@ Le ministère a subventionné une partie des frais d’adhésion des Écoles aux
 L’exécution de la subvention pour charges de service public par établissement est retracée dans la partie « opérateurs » du RAP.
 
 <!-- p. 303 -->
-<!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 303 -->
 
 ### DÉPENSES D’INVESTISSEMENT
 
@@ -12141,7 +11850,6 @@ Enfin, dans le cadre des travaux de fin de gestion, on note :
 - -0,15 M€ en AE de clôture de tranche fonctionnelle (TF) ;
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES D’INTERVENTION
 
@@ -12176,7 +11884,6 @@ La sur-exécution sur cette brique s’explique par le versement en fin de gesti
 En 2020, 29,17 M€ en AE et en CP ont ainsi été versés au CNOUS au titre des bourses sur critères sociaux (BCS) et de l’aide au mérite pour les étudiants boursiers ayant obtenu la mention « très bien » au baccalauréat. Sont concernés les étudiants des Écoles nationales d’art et Écoles territoriales devenus des établissements publics de coopération culturelle, les étudiants des Écoles nationales supérieures d’architecture, de l’École du Louvre, des Conservatoires nationaux supérieurs de musique et de danse de Paris et de Lyon, du Conservatoire national supérieur d’art dramatique, des établissements d’enseignement supérieure du spectacle vivant, habilités à délivrer les diplômes d’interprètes et d’enseignants (pôles supérieurs, le centre de formation des enseignants de musique et de dance - CEFEDEM -, de l’École nationale supérieure de l’image et du son (ENSMIS/La Fémis), de l’Institut National de l’Audiovisuel et de l’Institut National du Patrimoine.
 
 <!-- p. 305 -->
-<!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 305 -->
 
 Outre les BCS, on note après ré-imputations 4,63 M€ en AE et 4,64 M€ en CP de bourses et d’aides spécifiques versés aux étudiants comme suit :
 
@@ -12221,7 +11928,6 @@ Par ailleurs, -6,49 M€ en AE et en CP ont été exécutés par erreur en dép
 <!-- /tableau -->
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### Crédits d’intervention déconcentrés en fonctionnement : 44,72 M€ en AE et 44,70 M€ en CP
 
@@ -12252,7 +11958,6 @@ Ces crédits ont également contribué au financement de la formation continue d
 En administration centrale, les dépenses d’intervention en investissement ont permis de financer  les travaux de réimplantation de l’École d’art de Cergy à hauteur de 0,24 M€ en AE.
 
 <!-- p. 307 -->
-<!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 307 -->
 
 A l’échelle déconcentrée, le ministère de la Culture soutient les opérations d’investissement des Écoles territoriales adossées à des pôles d’enseignement supérieur du spectacle vivant et des Écoles territoriales d’arts plastiques ayant le statut d’EPCC. Ont été subventionnés à titre d’exemples :
 
@@ -12295,7 +12000,6 @@ A l’échelle déconcentrée, le ministère de la Culture soutient les opérati
 <!-- /tableau -->
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -12343,7 +12047,6 @@ Les dépenses liées aux pratiques culturelles de proximité et aux achats de bi
 Par ailleurs, 0,16 M€ en AE et en CP ont été exécutés par erreur en dépenses d’intervention alors qu’il s’agissait de dépenses de catégorie 32.
 
 <!-- p. 309 -->
-<!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 309 -->
 
 Le montant réel des dépenses de catégorie 32 s’élève ainsi à 3,82 M€ en AE et en CP, correspondant à la compensation de la gratuité d’accès des enseignants aux établissements culturels patrimoniaux.
 
@@ -12389,7 +12092,6 @@ Le soutien à des actions autour des pratiques artistiques et culturelles s’es
 - 24,3 M€ en AE et 24,13 M€ en CP au titre de pratiques artistiques et culturelles en milieu scolaire. La crise sanitaire a appelé des réponses innovantes pour assurer une continuité des pratiques en temps scolaire :
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 développement d’outils pour une pratique en distanciel lors de la fermeture des établissements, reports et aménagements de projets dans le cadre notamment des dispositifs « 2S2C » et « Vacances apprenantes ».
 
@@ -12416,7 +12118,6 @@ Le développement de la politique d’EAC nécessite des ressources humaines for
 Le soutien aux instituts nationaux supérieurs de professorat et de l’éducation (INSPE) qui forment les futurs enseignants aux projets d’EAC a été poursuivi, ainsi que le soutien à la Fédération des associations de musique et de danse traditionnelles, à Orchestre à l’École, à Scènes d’enfance et d’ailleurs/ Assitej-France, aux universités, ainsi qu’au réseau Canopé.
 
 <!-- p. 311 -->
-<!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 311 -->
 
 ### En termes de diversification des partenariats : 12,79 M€ en AE et 12,77 M€ en CP
 
@@ -12445,7 +12146,6 @@ En 2020, l’effort vers les personnes en situations spécifiques a été renfor
 Au niveau national, cette politique s’appuie sur des protocoles interministériels signés entre le ministère de la Culture et le ministère de la Cohésion des territoires et des Relations avec les collectivités territoriales. Les crédits centraux
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 (9,82 M€ en AE et 9,79 M€ en CP) ont permis d’accompagner les associations nationales qui fédèrent les acteurs culturels des territoires ruraux et politique de la ville ainsi que les têtes de réseaux des fédérations d’éducation populaire et de la solidarité dont les conventions pluriannuelles d’objectifs ont été renouvelées en 2020. Ces crédits ont également servi à la mise en réseau de ces acteurs, à l’organisation de formations et séminaires. Les fédérations d’éducation populaire et associations de solidarité ont également bénéficié d’aides à l’emploi (référents culture) par le Fonds de coopération de la jeunesse et de l’éducation populaire (FONJEP).
 
@@ -12470,7 +12170,6 @@ En 2020, les projets de numérisation et de valorisation des patrimoines ont ét
 En termes de soutien à l’innovation numérique (1,86 M€ en AE, 1,93 M€ en CP), les dispositifs mis en place sont variés. Services centraux et déconcentrés soutiennent par exemples des projets de recherche et développement conduits en partenariat entre le Ministère et l’Institut national de recherche en informatique et en automatique (INRIA), l’émergence de services numériques innovants avec des appels à projets à destination des PME, laboratoires de recherche ou associations, ou encore l’action de lieux de ressources tels que des espaces culture multimédias qui concourent à l’émergence et au développement de pratiques innovantes et numériques.
 
 <!-- p. 313 -->
-<!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 313 -->
 
 Le ministère a également poursuivi son engagement en faveur de l’ouverture et de la réutilisation des données publiques (0,95 M€ en AE et 0,92 M€ en CP), dans l’objectif réaffirmé de soutenir le développement d’une économie numérique de la culture et d’améliorer la visibilité des œuvres et institutions culturelles sur internet, notamment dans le champ patrimonial.
 
@@ -12502,7 +12201,6 @@ Il a également défendu l’accroissement du budget dédié à la culture dans 
 Dans l’esprit de dialogue et d’échanges auquel il est attaché, le ministère de la Culture a poursuivi son soutien aux actions permettant tant de faire rayonner la culture et la langue françaises à l’étranger que de promouvoir les cultures étrangères en France. A ce titre, il a continué en particulier d’apporter un financement important à l’organisation des saisons, manifestations emblématiques de la coopération culturelle avec des pays étrangers. Il a travaillé en étroite liaison avec le ministère de l’Europe et des Affaires étrangères et l’opérateur dédié, l’Institut français, à la préparation de la saison Africa 2020 dont l’essentiel des manifestations se dérouleront en 2021 en raison de la crise sanitaire. Le ministère s’est également mobilisé pour la préparation de la saison française au Japon qui aura lieu d’octobre 2021 à mars 2022 et pour la saison croisée France-Portugal qui sera organisée de février à octobre 2022.
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Le ministère a également poursuivi, avec le ministère de l’Europe et des Affaires étrangères, ses efforts de développement et de promotion des industries culturelles et créatives françaises à l’étranger, en particulier en direction de 37 pays identifiés comme prioritaires.
 
@@ -12533,7 +12231,6 @@ Parmi les sujets transversaux qu’il est amené à suivre, la francophonie et l
 <!-- /tableau -->
 
 <!-- p. 315 -->
-<!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 315 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -12564,7 +12261,6 @@ Ces crédits permettent de mener des actions contribuant au rayonnement de la cu
 Ont été soutenus à ce titre des organisations internationales de renom œuvrant en faveur de la coopération culturelle entre les États membres. Le ministère a ainsi poursuivi ses efforts au sein de l’UNESCO, notamment en faveur de la réaffirmation des principes de la convention de 2005 relative à la promotion et à la protection de la diversité des expressions culturelles. C’est dans cette optique que l’UNESCO a reçu 0,11 M€ en 2020 pour sa participation au développement des industries culturelles des pays émergents. La commission nationale française pour l’UNESCO qui représente la France dans les grands domaines de compétences de l’UNESCO a, quant à elle, reçu 0,06  M€. Le Conseil de l’Europe qui encourage un espace culturel entre ses États membres, à travers notamment ses itinéraires culturels européens, a été soutenu à hauteur de 0,06 M€. Dans le cadre du programme « Culture » de l’Union européenne, le ministère a financé l’accompagnement des porteurs de projets culturels à la recherche de financements communautaires. L’association « Relais Culture Europe » a perçu 0,44 M€ pour ses activités de conseil et d’orientation auprès des professionnels français candidats aux appels à projets de l’Union européenne. Ont également été soutenus l’Institut français et son réseau à l’étranger (0,21 M€), l’Association des centres culturels de rencontre (0,12 M€) ainsi que le Conseil international des monuments et des sites (ICOMOS) (0,02 M€) qui se consacre à la conservation et à la protection des monuments et des sites patrimoniaux dans le monde. Au niveau déconcentré, ont été soutenues des actions de coopération transfrontalière entre pays voisins dont l’outre-mer et l’espace caribéen et du Pacifique. D’autres associations ou établissements publics nationaux ont reçu des crédits spécifiques tels que la Bibliothèque nationale de France (0,07 M€), l’Institut français (0,05 M€) ou encore l’Association des centres culturels de rencontre (0,05 M€) pour apporter leur soutien aux artistes et au secteur culturel du Liban après la catastrophe de l’explosion du port de Beyrouth le 4 août 2020.
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### Diffusion des cultures étrangères en France et accueil des professionnels de la culture et des artistes étrangers en France : 3,09 M€ en AE et 3,10 M€ en CP
 
@@ -12598,7 +12294,6 @@ Hors titre 2, la sous-exécution en AE s’explique notamment par :
 - une correction d’imputation de -23,63 M€ en AE concernant l’opération IMVT Marseille. Ces AE imputées à tort sur l’action 7 ont été remises sur l’action 1 du programme 224. Ce mouvement s’est avéré nécessaire afin de permettre la bascule de l’EJ sur le nouveau programme 361.
 
 <!-- p. 317 -->
-<!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 317 -->
 
 <!-- tableau id=p317-t168 pages=317 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -12657,7 +12352,6 @@ Par ailleurs, 0,23 M€ en AE et CP ont été exécutés en dépenses de catég
 <!-- /tableau -->
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 L’exécution est supérieure aux prévisions de la LFI : 48,71 M€ en AE et 46,98 M€ en CP contre 41,31 M€ en AE et 39,44 M€ en CP, soit un écart de plus de 17 % en AE et de plus de 19 % en CP (+7,4 M€ de plus en AE et +7,54 M€ de plus en CP). La sur-exécution s’explique notamment par la hausse des dépenses informatiques liée à une accélération de la mise en œuvre du plan de transformation numérique rendue indispensable du fait de la crise sanitaire (voir infra).
 
@@ -12678,7 +12372,6 @@ Il s’agit principalement de crédits centraux pour 3,65 M€ en AE et 7,33 M
 Cette catégorie de dépenses couvre les taxes et charges immobilières de l’État occupant (hors entretien lourd relevant du propriétaire et géré sur d’autres programmes budgétaires). Il s’agit des loyers et charges connexes : loyers et charges locatives, taxes sur bâtiments (1,09 M€ en AE et 2,67 M€ en CP), maintenance et installation technique, travaux et entretien courant, remise en État et rénovation (y compris espaces extérieurs) : 1,8 M€ en AE et 3,08 M€ en CP, énergie et les fluides (0,79 M€ en AE et 1,59 M€ en CP).
 
 <!-- p. 319 -->
-<!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 319 -->
 
 Crédits de fonctionnement courant : 45,03 M€ en AE et 39,63 M€ en CP
 
@@ -12721,7 +12414,6 @@ Après ré-imputations, les dépenses d’action sociale et prévention s’éta
 Sont répertoriées au titre de l’action sociale et de la prévention : les actions dites collectives (médecine de prévention, restauration collective, logement social) pour 4,5 M€ en AE et 4,45 M€ en CP ; ainsi que les actions en faveur de l’insertion des personnes handicapées (aménagement et ergonomie des postes de travail des agents en situation de handicap, accompagnement et intégration de ces agents) pour 0,39 M€ en AE et 0,35 M€ en CP.
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Par ailleurs, le taux d’emploi des personnes handicapées au ministère de la Culture est de 5,46  % en 2020 (cf. volet performance). De ce fait, le ministère a été assujetti à la contribution au fonds pour l’insertion des personnes handicapées dans la fonction publique (FIPHFP) à hauteur de 0,35 M€ en AE et en CP.
 
@@ -12744,7 +12436,6 @@ Ces dépenses, après ré-imputations, s’élèvent à 3,47 M€ en AE et 3,42
 Signalons que des crédits en provenance du mécénat viennent soutenir les manifestations nationales du ministère : Nuit européenne des musées, Journée européennes du Patrimoine, Rendez-vous jardins, Fête de la musique, Semaine de la langue Française, etc. Ces mécénats financiers sont encadrés par des conventions qui fixent les modalités d’utilisation des fonds de concours qui n’ont pas été rendues possibles en 2020. Ces fonds de concours ont été intégralement reportés de 2020 à 2021.
 
 <!-- p. 321 -->
-<!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 321 -->
 
 Les moyens en communication permettent également de financer les opérations de communication du ministre de la Culture (campagnes de relations presse-relations publiques) à l’occasion de ses déplacements, rencontres et audiences. Les actions de communication englobent également l’amélioration de sites Web, les frais de création, production et montage, graphisme et impression, frais de vidéo et frais de veille.
 
@@ -12771,7 +12462,6 @@ De même, 0,84 M€ en AE et en CP exécutés en dépenses d’opérations fina
 Après retraitements, ces dépenses s’élèvent en réalité, après neutralisation des montants en négatif à 2,7  M€ en AE et 1,25 M€ en CP. En tenant compte des montants en négatif, le solde s’établit à -21,93 M€ en AE et 1,25 M€ en CP.
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -12826,7 +12516,6 @@ Après ré-imputations, le montant des dépenses d’intervention au titre des m
 <!-- /tableau -->
 
 <!-- p. 323 -->
-<!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 323 -->
 
 - Crédits centraux : 2,16 M€ en AE et 2,19 M€ en CP
 
@@ -12851,7 +12540,6 @@ L’action conduite à partir des crédits centraux est indissociable d’un eff
 Plusieurs régions sont concernées, par exemple Nouvelle Aquitaine (0,3 M€), la Bretagne (0,18 M€) ou encore l’Occitanie (0,17 M€).
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -13038,10 +12726,8 @@ Plusieurs régions sont concernées, par exemple Nouvelle Aquitaine (0,3 M€),
 <!-- /tableau -->
 
 <!-- p. 327 -->
-<!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 327 -->
 
 <!-- p. 328 -->
-<!-- entete-page: 328 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -13100,7 +12786,6 @@ Plusieurs régions sont concernées, par exemple Nouvelle Aquitaine (0,3 M€),
 <!-- /tableau -->
 
 <!-- p. 329 -->
-<!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 329 -->
 
 <!-- tableau id=p329-t136 pages=329 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -13141,7 +12826,6 @@ Plusieurs régions sont concernées, par exemple Nouvelle Aquitaine (0,3 M€),
 <!-- /tableau -->
 
 <!-- p. 330 -->
-<!-- entete-page: 330 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2020 -->
 
 ## OPÉRATEURS
 
@@ -13176,7 +12860,6 @@ Au terme d’un mandat de neuf ans, Thierry Tuot a quitté ses fonctions de pré
 Enfin, l’année 2020 a marqué l’ultime année de mise en œuvre du contrat d’objectifs et de performance conclu entre l’établissement et le ministère de la Culture pour la période 2017-2020.
 
 <!-- p. 331 -->
-<!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 331 -->
 
 <!-- tableau id=p331-t150 pages=331 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -13228,7 +12911,6 @@ En investissement, l’écart de +131 k€ en AE=CP s’explique par :
 L’opérateur a rémunéré 44,4 ETPT en en 2020. Son plafond d’emplois, qui s’élève à 47 ETPT, n’a pas été saturé en 2020, en partie du fait de la situation d’intérim de la direction.
 
 <!-- p. 332 -->
-<!-- entete-page: 332 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2020 -->
 
 ### CENTRE NATIONAL DES ARTS DU CIRQUE
 
@@ -13265,7 +12947,6 @@ Un contrat d’objectifs et de performance a été signé le 2 décembre 2020 po
 <!-- /tableau -->
 
 <!-- p. 333 -->
-<!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 333 -->
 
 L’écart de -12,3 k€ entre les crédits votés en LFI 2020 et l’exécution 2020 sur le programme 224 «  Transmission des savoirs et démocratisation de la culture » s’explique en fonctionnement par :
 
@@ -13309,7 +12990,6 @@ Enfin, l’établissement a bénéficié de transferts de crédits provenant du 
 Les emplois rémunérés par l’établissement s’établissent à 39 ETPT, dont 1,7 hors plafond liés à la Chaire Icima et financés sur fonds fléchés. Le plafond de l’emploi, qui s’établit à 37 ETPT, est presque intégralement consommé. La légère sous-consommation (0,3 ETPT) correspond à une vacance frictionnelle liée à la crise sanitaire  : arrêts de travail de professeurs permanents non remplacés, annulation d’interventions pédagogiques, formations tout au long de la vie annulées, etc.
 
 <!-- p. 334 -->
-<!-- entete-page: 334 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2020 -->
 
 ### CNSAD - CONSERVATOIRE NATIONAL SUPÉRIEUR D'ART DRAMATIQUE
 
@@ -13351,7 +13031,6 @@ L’établissement disposait d’un contrat de performance pour la période 2017
 <!-- /tableau -->
 
 <!-- p. 335 -->
-<!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 335 -->
 
 L’écart de -49 k€ entre les crédits votés en LFI 2020 et l’exécution 2020 sur le programme 224 « Transmission des savoirs et démocratisation de la culture » s’explique en fonctionnement par :
 
@@ -13394,7 +13073,6 @@ L’établissement rémunère 43 ETPT, dont un CDD hors plafond lié à un proje
 En outre, 18 ETPT dont la rémunération est assurée par le ministère sont en fonction dans l’établissement, soit un niveau conforme au prévisionnel.
 
 <!-- p. 336 -->
-<!-- entete-page: 336 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2020 -->
 
 ### CNSMD LYON - CONSERVATOIRE NATIONAL SUPÉRIEUR DE MUSIQUE ET DE DANSE DE LYON
 
@@ -13434,7 +13112,6 @@ Le contrat d’objectifs et de performance a fait l’objet d’un dialogue rég
 <!-- /tableau -->
 
 <!-- p. 337 -->
-<!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 337 -->
 
 L’écart total de -62 k€ entre les crédits votés en LFI 2020 et l’exécution 2020 s’explique notamment, sur le programme 224 « Transmission des savoirs et démocratisation de la culture » en fonctionnement, par :
 
@@ -13491,7 +13168,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 338 -->
-<!-- entete-page: 338 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p338-t142 pages=338 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -13537,7 +13213,6 @@ Le report de différentes opérations d’investissement conduit en outre à ré
 <!-- /tableau -->
 
 <!-- p. 339 -->
-<!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 339 -->
 
 <!-- tableau id=p339-t130 pages=339 -->
 - **Unité** : (en milliers d'euros)
@@ -13601,7 +13276,6 @@ Le report de différentes opérations d’investissement conduit en outre à ré
 <!-- /tableau -->
 
 <!-- p. 340 -->
-<!-- entete-page: 340 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p340-t141 pages=340 -->
 - **Unité** : (en milliers d'euros)
@@ -13653,7 +13327,6 @@ La trésorerie s’établit ainsi à 14,192 M€ suite à un abondement de +2 
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2020.
 
 <!-- p. 341 -->
-<!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 341 -->
 
 En 2020, l’opérateur a rémunéré 203 ETPT, dont 1,25 hors plafond. Son plafond d’emploi, qui s’élève à 206 ETPT, est sous-consommé à hauteur de 4 ETPT liés à l’aménagement de l’activité dans le contexte de crise sanitaire.
 
@@ -13690,7 +13363,6 @@ La présidence du conseil d’administration est assurée par Stéphane Pallez, 
 Le projet d’établissement a été présenté au conseil d’administration du 3 décembre 2020. Le renouvellement du contrat de performance arrivé à échéance fin 2018, qui devait aboutir en 2020, a été retardé par le contexte de crise sanitaire.
 
 <!-- p. 342 -->
-<!-- entete-page: 342 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p342-t150 pages=342 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -13732,7 +13404,6 @@ Par ailleurs, l’établissement a bénéficié de transferts pour un montant gl
 Enfin, sur le programme 186 « Recherche », l’établissement a bénéficié d’une subvention au titre de l’appel à projet « La bonne cause » (7 k€ en AE=CP).
 
 <!-- p. 343 -->
-<!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 343 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -13782,7 +13453,6 @@ Le résultat de l’année 2020 s’établit à +3,434 M€, soit une améliora
 Le résultat bénéficiaire génère par conséquent une capacité d’autofinancement de +1,152 M€, soit un niveau très supérieur au BI qui prévoyait une insuffisance de -646 k€, alors même qu’une programmation d’investissement extrêmement ambitieuse était prévue.
 
 <!-- p. 344 -->
-<!-- entete-page: 344 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2020 -->
 
 Bien que cette dernière atteigne un niveau très important en raison de la poursuite de la rénovation des façades et des efforts de l’établissement afin d’assurer le déploiement du travail à distance (équipement des salles et des étudiants), l’annulation ou le report d’opérations conduit à une sous-exécution très en-deçà du prévisionnel (-5,285 M€).
 
@@ -13829,7 +13499,6 @@ Il est à noter que l’écart entre le compte financier de l’établissement e
 <!-- /tableau -->
 
 <!-- p. 345 -->
-<!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 345 -->
 
 <!-- tableau id=p345-t142 pages=345 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -13889,7 +13558,6 @@ Il est à noter que l’écart entre le compte financier de l’établissement e
 <!-- /tableau -->
 
 <!-- p. 346 -->
-<!-- entete-page: 346 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2020 -->
 
 Les dépenses ont été exécutées à hauteur de 84 % en AE et 80 % en CP. On note ainsi :
 
@@ -13934,7 +13602,6 @@ L’opérateur rémunère 341 ETPT, dont 8 hors plafond au titre des dispositifs
 86 ETPT ont par ailleurs été rémunérés par l’État, soit un niveau sensiblement inférieur aux prévisions (-7 ETPT) qui s’explique par des procédures de recrutement longues afin de pourvoir des postes vacants.
 
 <!-- p. 347 -->
-<!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 347 -->
 
 ### ÉCOLE DU LOUVRE
 
@@ -13979,7 +13646,6 @@ L’établissement est doté d’un contrat d’objectif et de performance (COP)
 Le schéma pluriannuel de stratégie immobilière (SPSI) 2018-2022 a été approuvé par le conseil d’administration du 30 juin 2020, après l’avoir été par le préfet de la région Île-de-France et par la Direction de l’immobilier de l’État.
 
 <!-- p. 348 -->
-<!-- entete-page: 348 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p348-t150 pages=348 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -14035,7 +13701,6 @@ Par ailleurs, l’établissement a bénéficié de plusieurs transferts d’un m
 La consommation des emplois rémunérés sur le budget de l’École du Louvre sous plafond LFI s’établit pour 2020 à 28 ETPT. Cette légère sous-consommation est liée aux mouvements et vacances de poste de certains emplois permanents ainsi que par la diminution du recours à des vacations compte tenu du contexte de crise sanitaire.
 
 <!-- p. 349 -->
-<!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 349 -->
 
 Les emplois hors plafonds comprennent 4 contrats d’apprentissage, un emploi lié au programme Égalité des chances, un poste consacré à la gestion du master dispensé avec l’Université Paris IV Panthéon-Sorbonne à Abou Dhabi ainsi qu’un emploi de responsable de la collecte de fonds financé par mécénat.
 
@@ -14066,7 +13731,6 @@ Enfin, le recrutement des enseignants-chercheurs, qui devait initialement avoir 
 En 2020, quatre contrats pluriannuels ont été signés avec les ENSA de Normandie, Strasbourg, Toulouse et de Paris-La Villette, et deux ont été lancés (ENSA Versailles et Paris-Malaquais).
 
 <!-- p. 350 -->
-<!-- entete-page: 350 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2020 -->
 
 Quatre Écoles de la vague E, les ENSA de Paris-Belleville, de Paris-Malaquais, de Paris-Est et de Versailles, ont été accréditées pour une durée de 5 ans à délivrer les formations conduisant au diplôme d’études en architecture conférant grade de licence, et au diplôme d’État d’architecte conférant le grade de master.
 
@@ -14135,7 +13799,6 @@ S’agissant de la politique immobilière, les trois principaux projets de l’a
 <!-- /tableau -->
 
 <!-- p. 351 -->
-<!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 351 -->
 
 Sur le programme 224 « Transmission des savoirs et démocratisation de la culture », l’écart de +  1133 k€ en AE=CP entre les crédits votés en LFI 2020 et l’exécution 2020 en fonctionnement s’explique par :
 
@@ -14158,7 +13821,6 @@ En investissement, l’écart de +1154 k€ s’explique notamment par :
 - un apport de +2 638 k€ de rétablissement de crédits induits par des clôtures d’opérations réalisées par l’OPPIC ;
 
 <!-- p. 352 -->
-<!-- entete-page: 352 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2020 -->
 
 - un redéploiement à hauteur de -1 416 k€ pour l’acquisition du terrain de l’Institut Méditerranéen de la Ville et des Territoires (IMVT) ;
 
@@ -14205,7 +13867,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 353 -->
-<!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 353 -->
 
 <!-- tableau id=p353-t142 pages=353 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -14249,7 +13910,6 @@ Il en résulte un prélèvement du fonds de roulement de -4 M€, ce qui amène
 <!-- /tableau -->
 
 <!-- p. 354 -->
-<!-- entete-page: 354 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p354-t130 pages=354 -->
 - **Unité** : (en milliers d'euros)
@@ -14307,7 +13967,6 @@ Il en résulte un prélèvement du fonds de roulement de -4 M€, ce qui amène
 <!-- /tableau -->
 
 <!-- p. 355 -->
-<!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 355 -->
 
 <!-- tableau id=p355-t128 pages=355 -->
 - **Unité** : (en milliers d'euros)
@@ -14364,7 +14023,6 @@ Le plafond des emplois rémunérés par les ENSA (titre 3) voté en LFI 2020 est
 Ceci porte le plafond d'emploi sur titre 3 à 864 ETPT en fin de gestion. La réalisation 2020 est de 861 ETPT, soit une très faible vacance de 3 ETPT.
 
 <!-- p. 356 -->
-<!-- entete-page: 356 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2020 -->
 
 Le plafond des emplois rémunérés par l’État (titre 2) voté en LFI 2020 a intégré l’impact des mesures décrites ci-dessus pour passer de 1804 ETPT à 1812 ETPT, ce qui porte la vacance à 20 ETPT, soit 1 % du plafond. Ceci s’explique notamment par un moindre vivier en régions d’enseignants titulaires aptes à intervenir dans les différents établissements d’enseignement supérieur et de recherche disséminés sur le territoire.
 
@@ -14395,7 +14053,6 @@ Depuis le 1er septembre 2014, la direction de l’École nationale supérieure d
 L’École nationale supérieure d’art de Limoges-Aubusson est dirigée par Jeanne Gailhoustet, nommée le 1 er octobre 2013 et effectuant son troisième mandat. La gouvernance du conseil d’administration s’inscrit dans cette même stabilité puisque Michel Menu, président depuis le 29 mars 2010, a été renouvelé dans ses fonctions le 30 août 2019.
 
 <!-- p. 357 -->
-<!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 357 -->
 
 L’École nationale supérieure d’art et de design de Nancy est dirigée par Christelle Kirschstetter depuis le 1 er septembre 2019. Le conseil d’administration est placé sous la présidence de Marie Cozette depuis le 26 février 2019.
 
@@ -14449,7 +14106,6 @@ L’écart de +632 k€ entre les crédits votés en LFI 2020 et l’exécution 
 - Le versement de trois compléments exceptionnels de fonctionnement (+430 k€ en AE=CP).
 
 <!-- p. 358 -->
-<!-- entete-page: 358 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2020 -->
 
 En investissement, l’écart de -306 k€ en AE et -468 k€ en CP s’explique par :
 
@@ -14508,7 +14164,6 @@ Ces opérateurs rémunèrent 106 ETPT, dont 7 hors plafond. Leur plafond d’emp
 261 ETPT ont par ailleurs été rémunérés par l’État, soit un niveau inférieur aux prévisions (-11 ETPT) qui s’explique par des procédures de recrutement longues afin de pourvoir des postes vacants, et des transferts en cours.
 
 <!-- p. 359 -->
-<!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 359 -->
 
 ### ENSAD - ÉCOLE NATIONALE SUPÉRIEURE DES ARTS DÉCORATIFS
 
@@ -14541,7 +14196,6 @@ La composition des deux instances statutaires de l’établissement a été reno
 - Le Conseil des études et de la recherche, avec la poursuite du mandat de Bénédicte Alliot, le remplacement de Pierre di Sciullio, Erwan Bouroullec et Valérie Pihet par Jean-Max Collard, Stéphane Villard et Ariane Michel.
 
 <!-- p. 360 -->
-<!-- entete-page: 360 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p360-t150 pages=360 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -14607,7 +14261,6 @@ Des transferts pour un montant global de 85 k€ ont par ailleurs été effectu�
 <!-- /tableau -->
 
 <!-- p. 361 -->
-<!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 361 -->
 
 (1) La réalisation reprend la présentation du RAP 2019.
 
@@ -14632,7 +14285,6 @@ L’établissement a par ailleurs mené d’importants efforts pour adapter sa p
 Le projet Théâtre des expositions entièrement conçu et piloté par la filière « Artistes & Métiers de l’exposition » a naturellement dû être reporté à l’année 2021. Il aurait été composé d’une succession ininterrompue d’expositions, regroupant œuvres des collections et œuvres des étudiants et des professeurs, les étudiants de la filière étant associés à toutes les étapes de conception des projets (écriture, plans de scénographie, montage, médiation, etc.). Il est néanmoins à noter qu’il a pu tirer parti du numérique afin de maintenir une programmation culturelle ambitieuse, accessible largement sur les réseaux sociaux et le site des Beaux-Arts, totalisant plus de 47 000 vues.
 
 <!-- p. 362 -->
-<!-- entete-page: 362 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2020 -->
 
 ### Gouvernance et pilotage stratégique
 
@@ -14680,7 +14332,6 @@ Des transferts de crédits d’intervention pour un montant total de 65 k€ ont
 Enfin, l’établissement a bénéficié d’une dotation en fonds propres de +75 k€ du programme 175 «  Patrimoine » au titre de l’acquisition d’un dessin de Victor Hugo dans le cadre du fonds du patrimoine.
 
 <!-- p. 363 -->
-<!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 363 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -14732,7 +14383,6 @@ Le résultat bénéficiaire génère une capacité d’autofinancement de 0,386�
 Il s’établit donc à 3,961 M€, soit une amélioration de +1,668 M€ par rapport au budget initial, qu’il convient néanmoins de mettre au regard des besoins de l’établissement en 2021.
 
 <!-- p. 364 -->
-<!-- entete-page: 364 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2020 -->
 
 Il est à noter que l’écart entre le tableau des financements consentis par l’État et le compte financier de l’établissement s’explique par l’inscription de la seule subvention pérenne sur la ligne dédiée à la SCSP.
 
@@ -14795,7 +14445,6 @@ Il est à noter que l’écart entre le tableau des financements consentis par l
 <!-- /tableau -->
 
 <!-- p. 365 -->
-<!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 365 -->
 
 <!-- tableau id=p365-t142 pages=365 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -14851,7 +14500,6 @@ Ces économies et le financement exceptionnel octroyé par l’État ramènent l
 Il est à noter que les financements de l’État dédiés au monitorat, à la mobilité, à la prime Covid et au FNAUAC relèvent d’opérations gérées au titre et pour le compte de tiers.
 
 <!-- p. 366 -->
-<!-- entete-page: 366 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p366-t136 pages=366 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -14894,7 +14542,6 @@ Il est en outre à noter que ces événements sont intervenus dans un contexte d
 Du point de vue de la consolidation de l’action de l’établissement, notamment en matière recherche, l’établissement a soutenu l’habilitation à diriger des recherches de James Auger, designer, Docteur en design et enseignant-chercheur au Centre de recherche sur le design ENSCI-ENS Saclay.
 
 <!-- p. 367 -->
-<!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 367 -->
 
 ### Gouvernance et pilotage stratégique
 
@@ -14944,7 +14591,6 @@ Des transferts, ont par ailleurs été effectués sur ce programme au titre :
 - Du monitorat (15,4 k€ en AE=CP).
 
 <!-- p. 368 -->
-<!-- entete-page: 368 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p368-t161 pages=368 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -14984,7 +14630,6 @@ Les efforts se sont concentrés sur la continuité pédagogique. Les travaux pra
 Le rallongement de la scolarité jusqu’en décembre pour une partie des étudiants a nécessité la mise en place de fonds d’urgence pour accompagner financièrement la communauté étudiante, déjà affectée psychologiquement par les effets de la pandémie.
 
 <!-- p. 369 -->
-<!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 369 -->
 
 L’École a également dû adapter le concours d’entrée : la dernière épreuve du jury du concours principal s’est tenue sur site en septembre à l’École avec les candidats sélectionnés à l’issue du premier et deuxième tour, entièrement dématérialisés.
 
@@ -15015,7 +14660,6 @@ L’École a poursuivi par ailleurs ses réflexions sur la réforme pédagogique
 <!-- /tableau -->
 
 <!-- p. 370 -->
-<!-- entete-page: 370 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2020 -->
 
 L’écart entre les crédits votés en LFI 2020 et l’exécution 2020 sur le programme 224 « Transmission des savoirs et démocratisation de la culture » (+70 k€) s’explique principalement par :
 
@@ -15061,7 +14705,6 @@ Face à la crise sanitaire, l’INP s’est efforcé de continuer à fonctionner
 Concernant la classe préparatoire intégrée (CPI), la promotion 2020-2021 comprenait 15 élèves. Cinq élèves ont été admissibles et une admise à la session 2020 des concours de conservateur du patrimoine. La mise en œuvre du programme Égalité des chances s'est poursuivie pour la préparation au concours de restaurateur du patrimoine, en partenariat avec la Fondation Culture et Diversité. Six élèves ont ainsi été admis à intégrer ce programme. Deux candidats ayant suivi ce programme ont été admis au concours 2020.
 
 <!-- p. 371 -->
-<!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 371 -->
 
 En 2020, 33 lauréats ont été admis aux concours de conservateur et 18 au concours d’admission en première année au département des restaurateurs. En 2020-2021, 90 élèves restaurateurs et 40 élèves conservateurs ont suivi la formation initiale. L’INP a intégré l’accès en première année de la formation initiale des restaurateurs du patrimoine dans la plateforme Parcoursup.
 
@@ -15090,7 +14733,6 @@ L’INP a présenté au conseil d’administration du 12 mars 2020 sa stratégie
 L’INP a poursuivi la mise en œuvre de sa stratégie numérique 2020-2022 (développement accéléré pour la digitalisation en raison de la crise sanitaire) et de sa stratégie internationale 2020-2022, présentées au conseil d’administration du 14 novembre 2019.
 
 <!-- p. 372 -->
-<!-- entete-page: 372 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p372-t176 pages=372 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -15130,7 +14772,6 @@ L’établissement a également bénéficié de 5 k€ de transferts depuis le p
 L’établissement a également bénéficié en cours de gestion de transferts à hauteur de 15 k€ en AE=CP du programme 175 "Patrimoines" en soutien au développement de ses actions internationales.
 
 <!-- p. 373 -->
-<!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 373 -->
 
 <!-- tableau id=p373-t161 pages=373 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -15166,7 +14807,6 @@ L’Oppic a été amené à prolonger la majeure partie de ses consultations en 
 Malgré le confinement, le niveau des mandatements est resté important jusqu’à fin avril traduisant la capacité de l’Oppic à payer les situations de début d’année en télétravail. Les arrêts de chantiers ont commencé à impacter les mandatements à partir de mai avec une reprise très progressive à partir de juillet sans toutefois atteindre les niveaux de 2019.
 
 <!-- p. 374 -->
-<!-- entete-page: 374 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2020 -->
 
 ### Gouvernance et pilotage stratégique
 
@@ -15204,7 +14844,6 @@ Sur le programme 224, L’écart entre le montant des crédits votés en LFI 202
 Sur le programme 212, les 8,478 M€  en AE=CP  correspondent au versement du ministère des Armées au titre des opérations dont la maîtrise d’ouvrage a été confiée à l’opérateur pour l’année 2020 dans le cadre du protocole Culture/ Défense.
 
 <!-- p. 375 -->
-<!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 375 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -15254,7 +14893,6 @@ Le résultat patrimonial de l’année 2020 s’établit à 1,493 M€, supéri
 Grâce à ce résultat excédentaire, l’exercice 2020 permet de dégager une capacité d’autofinancement qui s’élève à 1,649 M€. Compte tenu du faible niveau d’investissement, le fonds de roulement est abondé à hauteur de 1,593  M€. La tendance à la hausse du fonds de roulement se poursuit donc et se constate également sur le niveau de la trésorerie, tant pour la trésorerie liée aux comptes de tiers que pour celle concernant le budget propre de l’OPPIC.
 
 <!-- p. 376 -->
-<!-- entete-page: 376 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2020 -->
 
 Le niveau de la trésorerie liée aux comptes de tiers s’explique en grande partie par les versements anticipés sur les prévisions de décaissement, du décalage opérationnel de certaines opérations ainsi que des versements très concentrés en fin d’année. Par ailleurs, l’année 2020 a vu un ralentissement du rythme d’engagements et de mandatements en conséquence de la crise sanitaire et de l’arrêt des chantiers durant la période de confinement puis de leur reprise à un rythme moins soutenu compte tenu des nécessaires ajustements sanitaires.
 
@@ -15317,7 +14955,6 @@ Le niveau de la trésorerie liée aux comptes de tiers s’explique en grande pa
 <!-- /tableau -->
 
 <!-- p. 377 -->
-<!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 377 -->
 
 <!-- tableau id=p377-t165 pages=377 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -15363,7 +15000,6 @@ Au compte financier 2020, la trésorerie au titre des comptes de tiers (compte d
 Le haut niveau de trésorerie s’explique par la déconnexion observée entre le calendrier des décisions des maîtres d’ouvrage sur les enveloppes dévolues aux investissements et le déroulement des opérations qui conditionne le rythme des décaissements, ainsi que par des encaissements très concentrés en fin d’année tant pour ce qui concerne les crédits destinés aux conventions de mandat que pour la convention cadre.
 
 <!-- p. 378 -->
-<!-- entete-page: 378 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p378-t175 pages=378 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR

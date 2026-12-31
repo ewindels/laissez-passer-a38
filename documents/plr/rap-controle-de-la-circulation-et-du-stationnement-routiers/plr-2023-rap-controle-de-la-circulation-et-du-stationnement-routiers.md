@@ -131,7 +131,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Contrôle de la circulation et du stationnement routiers
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation du compte
 
@@ -150,7 +149,6 @@ Loi n° 2019-1317 du 28 décembre 2018 de finances pour 2019, article 89. Loi n�
 Loi n° 2021-1549 du 1er décembre 2021 de finances rectificative pour 2021, article 2.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 9 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -171,7 +169,6 @@ Le programme 753 « Contrôle et modernisation de la politique de la circulation
 Après avoir été généralisée dans les services de l’État, la verbalisation électronique poursuit sa progression dans les collectivités territoriales volontaires.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Fin 2023, plus de 4 700 communes utilisaient une solution de verbalisation électronique, dont la totalité des villes supérieures à 50 000 habitants. Les communes équipées du PVe ont ainsi généré 7,9 millions d’avis de contravention initiaux contre 7,8 millions en 2022.
 
@@ -182,7 +179,6 @@ L’application PVe permet également la verbalisation du délit d’usage de st
 En 2023, l’ANTAI a ainsi procédé à l’envoi de 360 000 amendes forfaitaires délictuelles (AFD), soit +24,5 % par rapport à 2022. Les recettes engendrées contribuent à l’amélioration de la prévention à travers le financement par les collectivités territoriales, sur le programme 754 « contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières », d’opérations destinées à rendre plus sûrs la circulation et les transports en commun. Enfin le CAS contribue au désendettement de l’État, une partie du produit des amendes étant reversée au budget général (programme 755).
 
 <!-- p. 11 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 11 -->
 
 ## Équilibre du compte et recettes
 
@@ -226,7 +222,6 @@ En 2023, l’ANTAI a ainsi procédé à l’envoi de 360 000 amendes forfaitaire
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -269,7 +264,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 13 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -301,7 +295,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -352,7 +345,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 751 : Structures et dispositifs de sécurité routière
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -391,7 +383,6 @@ Au 31 décembre 2023, le parc des radars est composé de 4 661 équipements de t
 Le taux de disponibilité des équipements de contrôle automatisé des vitesses s’est établi à 90,59 % en moyenne en 2023, soit 3 points de plus qu’en 2022.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 17 -->
 
 Le programme 751 est également dédié à la gestion des droits à conduire (restrictions, suspensions, annulations et invalidations liées à la perte totale des points du permis), ainsi qu’à la modernisation du système national du permis de conduire qui a été décommissionné en 2023 et remplacé par le nouveau SI de gestion nationale des droits à conduire.
 
@@ -410,7 +401,6 @@ Le code de la route prévoit l’envoi de différents types de courriers destin�
 ##### INDICATEUR 1.3 : Disponibilité des radars
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Objectifs et indicateurs de performance
 
@@ -453,7 +443,6 @@ Comme chaque année, il n’est pas possible de fournir des données provisoires
 En 2022, la moyenne des vitesses pratiquées a baissé sur l’ensemble des réseaux, mis à part sur les artères en centre-ville d’agglomération moyenne pour lesquelles la vitesse est restée en moyenne identique par rapport à 2021.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 19 -->
 
 #### INDICATEUR
 
@@ -495,7 +484,6 @@ Les pays partenaires sont ceux échangeant les données d’immatriculation avec
 Ils étaient au nombre de 3 en 2013 (Belgique, Suisse et Luxembourg), de 5 en 2014 (nouveaux pays : Allemagne et Pays-Bas), de 8 en 2015 (nouveaux pays : Espagne, Pologne et Roumanie), de 10 en 2016 (nouveaux pays : Italie et Autriche) de 13 en 2017 (nouveaux pays : la Hongrie, la Slovaquie et la
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 République tchèque) de 17 en 2018 (nouveaux pays : le Portugal, la Lituanie, la Lettonie et l’Estonie), de 20 en 2019 (nouveaux pays : Royaume-Uni, Irlande et Suède) et de 21 en 2020 (nouveau pays : Danemark).
 
@@ -536,7 +524,6 @@ Mode de calcul : il s’agit du ratio moyen annuel entre le nombre d’équipeme
 La moyenne annuelle du taux de disponibilité en 2023 est de 90,59 %, soit une hausse de 3,22 points par rapport à 2022 (87,27 %). Cette forte hausse est essentiellement due à la forte hausse du taux de disponibilité des radars vitesse, passé de 88,82 % en 2022 à 92,03 % en 2023. Un plafond du taux de disponibilité moyen a été observé en septembre 2023 à 91,11 %.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 21 -->
 
 ## Présentation des crédits
 
@@ -582,7 +569,6 @@ La moyenne annuelle du taux de disponibilité en 2023 est de 90,59 %, soit une h
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -621,7 +607,6 @@ La moyenne annuelle du taux de disponibilité en 2023 est de 90,59 %, soit une h
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 23 -->
 
 <!-- tableau id=p023-t223 pages=23 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -649,7 +634,6 @@ La moyenne annuelle du taux de disponibilité en 2023 est de 90,59 %, soit une h
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -671,7 +655,6 @@ La moyenne annuelle du taux de disponibilité en 2023 est de 90,59 %, soit une h
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 25 -->
 
 ## Justification au premier euro
 
@@ -716,7 +699,6 @@ Le programme 751 n’a fait l’objet d’aucun amendement à l’occasion de l�
 Un seul mouvement budgétaire a modifié l’enveloppe ouverte sur le programme 751, il s’agit de l’arrêté de reports du 23 février 2023 qui a ouvert 29 169 096 € en CP uniquement.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -757,7 +739,6 @@ La modernisation comporte aussi des enjeux techniques : l’urbanisation du syst
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 27 -->
 
 <!-- tableau id=p027-t171 pages=27 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -791,12 +772,10 @@ La modernisation comporte aussi des enjeux techniques : l’urbanisation du syst
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Les engagements non couverts par des paiements fin 2023 sont essentiellement des restes à payer relevant de l’action 01 « Dispositifs de contrôle ». En effet, les travaux de déploiement et de maintenance des radars s’effectuent sur plusieurs mois. Il est fréquent que la fin des prestations et le paiement interviennent au cours des années suivant celle de la commande. De plus, des commandes ont été passées en fin d’année 2023 afin d’assurer une couverture des premiers mois de l’année 2024 de manière à éviter toute rupture d’activité.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 29 -->
 
 ### Justification par action
 
@@ -847,7 +826,6 @@ Au 31 décembre 2023, 4 661 appareils étaient déployés :
 - 1333 radars tourelles, soit 140 équipements en plus par rapport à 2022.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p030-t140 pages=30 -->
 - **Titre** : La composition du parc de radars est détaillée ci-dessous :
@@ -894,7 +872,6 @@ Le pilotage du déploiement et du maintien en condition opérationnelle se décl
 Après correction des erreurs d’imputation comptable et de l’impact des retraits d’AE opérés après clôture d’engagements juridiques antérieurs à 2023, les dépenses de fonctionnement relevant, en 2023, de l’action 01 s’élèvent à 160,76 M€ en AE et à 179,77 M€ en CP.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 31 -->
 
 ##### Maintien en condition opérationnelle des dispositifs de contrôle : 89,63 M€ en AE et 102,90 M€ en CP
 
@@ -945,7 +922,6 @@ Le montant total de la dépense tous titres confondus est de 52,33 M€ en AE et
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### Pilotage : 43,58 M€ en AE et 44,78 M€ en CP
 
@@ -997,7 +973,6 @@ Ces dépenses concernent intégralement les dépenses de déploiement. Déploiem
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 33 -->
 
 S’agissant des radars mobiles et embarquables-débarquables, le coût indiqué comprend l’achat du dispositif et du véhicule porteur.
 
@@ -1035,7 +1010,6 @@ Le programme 751 a versé à l’Agence 89,81 M€ conformément à la LFI 2023 
 Ce poste de dépenses porte la subvention pour charges de service public versée à l’ANTAI au titre des charges liées à l’exploitation du centre national de traitement (CNT) basé à Rennes qui a été versée à hauteur de 74,81 M€ conformément à la prévision initiale.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Ces crédits permettent de financer le fonctionnement courant du CNT, ainsi que l’exploitation informatique, l’éditique et l’affranchissement des différents documents issus de la chaîne du contrôle automatisé. Ils permettent également de financer les dépenses liées au traitement des courriers adressés au CNT.
 
@@ -1081,7 +1055,6 @@ Les données ci-dessus ne tiennent pas compte des erreurs d’imputation et de l
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 35 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -1121,7 +1094,6 @@ Les montants ci-dessus ne tiennent pas compte de l’impact des retraits d’AE 
 Après correction, le montant des dépenses exécutées sur l’action 04 est de 57,63 M€ en AE et 57,54 M€ en CP.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p036-t128 pages=36 -->
 |  | Autorisations d’engagement | Crédits de paiement |
@@ -1158,7 +1130,6 @@ Le montant des dépenses liées à l’éditique et l’affranchissement des let
 Les dépenses de fonctionnement liées au maintien en condition opérationnelle et à la tierce maintenance applicative du SNPC/SI ERPC et des téléprocédures issues du Plan Préfectures Nouvelle Génération, ainsi qu’à l’assistance à maîtrise d’ouvrage pour la conception d’un nouveau système d’information se sont élevées à 11,94 M€ en AE et 11,83 M€ en CP.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 37 -->
 
 ##### DÉPENSES D’INVESTISSEMENT
 
@@ -1177,7 +1148,6 @@ Enfin, les premiers travaux du livret numérique intégré à RdvPermis ont ét�
 Gestion des droits à conduire Le chantier d’investissement le plus important sur 2023 a consisté en la poursuite du développement de l’outil GNDC qui a remplacé le SNPC « brique historique » en novembre. Les développements assurés de manière incrémentale, dans le cadre d’une démarche agile, ont permis de basculer vers la nouvelle base de données. Les développements se sont poursuivis en 2023 avec un élargissement du périmètre fonctionnel et du nombre de ses utilisateurs. Le SNPC a été décommissionné avec succès le 20 novembre 2023.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1214,7 +1184,6 @@ Le financement du LNE est dédié à la certification de la métrologie des rada
 # PROGRAMME 753 : Contrôle et modernisation de la politique de la circulation et du stationnement routiers
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1237,7 +1206,6 @@ Fin 2023, plus de 4 700 communes utilisaient ainsi une solution de verbalisation
 Depuis novembre 2018, l’application PVe permet la verbalisation non plus seulement de contraventions mais également de certains délits routiers (conduite sans assurance, conduite sans permis, conduite avec permis non adapté). Cette application permet également la verbalisation du délit d’usage de stupéfiants (loi du 23 mars 2019 de programmation 2018-2022 et de réforme pour la justice) depuis mi 2020, des délits d’occupations et installations illicites (sur certains ressorts) depuis octobre 2021, des délits relatifs au vol simple et vente à la sauvette depuis mars 2023, des délits relatifs aux fusées ou artifices dans les enceintes sportives et l’abandon ou le dépôt de déchets (sur certains ressorts) depuis juillet 2023. En 2023, l’ANTAI a ainsi procédé à l’envoi de près de 360 000 amendes forfaitaires délictuelles (AFD) soit +24,5 % par rapport à 2022. Au total, 13,4 millions d’ACO initiaux PVe – y compris les ACO de non désignations mais hors délits forfaitisés – ont été envoyés en 2023 (forces de sécurité intérieure et collectivités territoriales et autres services), chiffre stable par rapport à 2022.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 41 -->
 
 Au 31 décembre 2023, 617 collectivités ont passé une convention avec l’ANTAI et 98 % de ces collectivités ont choisi de recourir à la prestation de l’ANTAI pour l’édition et l’envoi des avis de paiement de FPS. À ce titre, l’Agence a envoyé 13,6 millions d’avis de paiement en 2023, en hausse de 6,6 % par rapport à 2022. Cette augmentation s’explique par une activité très soutenue due en particulier à la mise en place du tarif minoré par huit nouvelles collectivités en 2023, soit 17 au total mais aussi à l’intégration des véhicules deux-roues dans le dispositif dans certaines communes importantes, notamment à Paris depuis septembre 2022 ainsi qu’à une augmentation de recours aux véhicules équipés d’un système LAPI (lecteur automatique de plaque d’immatriculation) par les collectivités. Les 2 % de collectivités restantes ont décidé d’assurer elles-mêmes ou par l’intermédiaire d’un prestataire privé la notification des avis de paiement de FPS. L’ANTAI intervient alors pour émettre les titres exécutoires et traiter les FPS majorés.
 
@@ -1250,7 +1218,6 @@ Enfin, le recours aux services en ligne a continué à progresser. Le taux de co
 ##### INDICATEUR 1.1 : Taux de transformation des infractions relevées par les dispositifs de verbalisation électronique de l’Etat en avis de contravention
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1293,14 +1260,12 @@ En 2023, les services de l’État ont relevé près de 5,1 millions d’infract
 Le ratio ACO/DIF 2023 pour les services de l’État (97,7 %) est supérieur à la cible de 96 %. Ce ratio est également supérieur de 0,8 point au ratio de 2022.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 43 -->
 
 Le taux de transformation en ACO des dossiers d’infraction relatifs au périmètre de la crise sanitaire était plus élevé que celui des dossiers relatifs aux natures d’infractions relevées sans interception du contrevenant (stationnement gênant par exemple). La volumétrie importante d’infractions relevées pour les natures d’infractions Covid-19 en 2021 et 2020 a contribué au résultat élevé du ratio ACO/DIF Pve sur ces deux années précédentes.
 
 Depuis fin 2017, les outils de verbalisation ont été remplacés progressivement par des équipements plus performants dans le cadre du projet de mobilité NEO (nouvel équipement opérationnel) visant à mettre à disposition des policiers et des gendarmes des terminaux connectés (smartphones et tablettes) pour accéder aux applications métiers et aux fichiers de la sécurité intérieure. Ces nouveaux dispositifs multi-applicatifs intègrent le logiciel PVe en lieu et place des anciens PDA et favorisent l’exécution du service en tout temps et en tout lieu, en offrant plus de mobilité aux agents et davantage de proximité avec les citoyens. Fin décembre 2023, on comptait 111 237 terminaux NEO opérationnels et utilisant l’application PVe (ayant adressé au moins un message d’infraction en 2023).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation des crédits
 
@@ -1333,7 +1298,6 @@ Depuis fin 2017, les outils de verbalisation ont été remplacés progressivemen
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 45 -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1377,7 +1341,6 @@ Depuis fin 2017, les outils de verbalisation ont été remplacés progressivemen
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Justification au premier euro
 
@@ -1412,7 +1375,6 @@ Depuis fin 2017, les outils de verbalisation ont été remplacés progressivemen
 La dotation prévue dans le projet de loi de finances initiale pour 2023 (26,2 M€) n’a pas été modifiée au cours du débat parlementaire.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 47 -->
 
 <!-- tableau id=p047-t171 pages=47 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1446,12 +1408,10 @@ La dotation prévue dans le projet de loi de finances initiale pour 2023 (26,2 M
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 La dépense correspond au versement d’une subvention pour charges de service public à l’Agence nationale de traitement automatisé des infractions, opérateur de l’État. Elle s’exécute en AE = CP. Le programme ne présente donc pas de restes à payer en fin d’année.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 49 -->
 
 ### Justification par action
 
@@ -1491,7 +1451,6 @@ Ces crédits ont permis à l’ANTAI de financer l’ensemble des dépenses de f
 Le fait qu’une dotation en fonds propres (DFP) apparaisse dans ce tableau dans le prévisionnel à destination de l’ANTAI tient à la création récente de la catégorie de dépense 53 (subvention pour charges d’investissement).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1532,7 +1491,6 @@ Le fait qu’une dotation en fonds propres (DFP) apparaisse dans ce tableau dans
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 51 -->
 
 <!-- tableau id=p051-t136 pages=51 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -1557,7 +1515,6 @@ Par ailleurs, 2 ETPT supplémentaires hors plafond d’emplois ont été autoris
 Au 31 décembre 2023, l’exécution du plafond d’emplois législatif de l’ANTAI s’établit à 47,9 ETPT et celle des emplois hors plafond à 11,5 ETPT. En 2023, le schéma d’emplois réalisé a permis de recruter le renfort qui n’avaient pu l’être dès 2022 pour engager les travaux préparatoires à la production des nouvelles amendes forfaitaires délictuelles, ainsi que les effectifs supplémentaires prévus en LFI 2023.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Opérateurs
 
@@ -1590,7 +1547,6 @@ S’agissant du PVe (13,4 millions d’ACO envoyés y compris les ACO de non dé
 S’agissant du forfait post-stationnement (FPS), 13,6 millions d’avis de paiement ont été envoyés, soit une augmentation de 6,6 % par rapport à 2022 qui s’explique par la mise en place du tarif minoré par huit nouvelles collectivités en 2023 mais aussi par la mise en place du stationnement payant pour les deux-roues motorisés (hors deux-roues électriques) dans certaines communes importantes, notamment à Paris depuis septembre 2022 ainsi que par une augmentation de recours aux véhicules équipés d’un système LAPI (lecteur automatique de plaque d’immatriculation) par les collectivités.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 53 -->
 
 Enfin, s’agissant des délits forfaitisés, près de 360 000 amendes forfaitaires délictuelles (AFD) ont été envoyées, soit +24,5 % par rapport à 2022, en raison principalement de la hausse de la constatation du délit relatif à l’usage de stupéfiants.
 
@@ -1630,7 +1586,6 @@ Conformément aux règles applicables aux opérateurs de l’État en matière d
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2023. Leur réalisation 2022 est sans objet.
 
@@ -1665,7 +1620,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 55 -->
 
 <!-- tableau id=p055-t141 pages=55 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -1712,7 +1666,6 @@ Le niveau du fonds de roulement et de la trésorerie au 31/12/2023 est en baisse
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p056-t130 pages=56 -->
 - **Unité** : (en milliers d'euros)
@@ -1780,7 +1733,6 @@ Le niveau du fonds de roulement et de la trésorerie au 31/12/2023 est en baisse
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 57 -->
 
 <!-- tableau id=p057-t127 pages=57 -->
 - **Unité** : (en milliers d'euros)
@@ -1825,7 +1777,6 @@ Les recettes 2023 se décomposent comme suit :
 - 3,1 M€ pour les autres recettes propres qui comprennent 0,371 M€ de refacturation au titre des prestations SNCF (0,114 M€) et au titre des prestations TRANSDEV (0,257 M€) ainsi que 0,944 M€ au titre de la remise postale et 1,8 M€ de recettes diverses.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -1865,7 +1816,6 @@ Les dépenses 2023, qui s’élèvent à un total de 148,6 M€ en CP, se répar
 # des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1890,12 +1840,10 @@ Les sommes ainsi allouées doivent être utilisées pour financer des opération
 Les produits destinés aux conseils départementaux, aux communes de plus de 10 000 habitants et aux groupements éligibles leur sont versés directement. S’ils doivent être affectés au financement des opérations énumérées à l’article R. 2334-12 du code général des collectivités territoriales (pour les communes et groupements) ou à l’article 1er du décret n° 2009-115 du 30 janvier 2009 (pour les départements et métropoles), leur versement direct ne permet pas d’assurer un suivi fiable et précis de leur utilisation. En revanche, les produits destinés aux communes de moins de 10 000 habitants sont attribués par les conseils départementaux qui arrêtent la liste des bénéficiaires et le montant des attributions à leur verser en fonction de l’urgence et du coût des opérations à réaliser.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 61 -->
 
 Les dernières données disponibles à cet égard concernent l’exercice 2021, réparti en 2022, au titre duquel plus de 5 450 opérations ont été financées par des communes et groupements de moins de 10 000 habitants. Celles-ci concernent notamment l’installation de radars pédagogiques (près de 500 opérations), l’aménagement de carrefours (320 opérations), les travaux d’aménagement en zone scolaire (280 opérations), les opérations d’installation et de développement de signaux (590 opérations) ou encore l’aménagement de cheminement piétonniers (850 opérations), et 375 opérations d’aménagement de parcs de stationnement. 56 % de ces opérations correspondent à des travaux divers commandés par les exigences de la sécurité routière (travaux d’aménagement de routes départementales ou de voirie communale, implantation de ralentisseurs, création de pistes cyclables protégées, etc.). Il s’agit de multiples opérations de sécurisation quotidienne décidées au niveau local, d’ampleur financière parfois modeste mais qui contribuent à la sécurité routière. Les niveaux communaux et départementaux sont les plus à même de déterminer les besoins les plus prégnants en raison de leur connaissance des réseaux acquise en tant que gestionnaires de voirie.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation des crédits
 
@@ -1930,7 +1878,6 @@ Les dernières données disponibles à cet égard concernent l’exercice 2021, 
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 63 -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1971,7 +1918,6 @@ Les dernières données disponibles à cet égard concernent l’exercice 2021, 
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2002,7 +1948,6 @@ Les dernières données disponibles à cet égard concernent l’exercice 2021, 
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 65 -->
 
 ## Justification au premier euro
 
@@ -2041,7 +1986,6 @@ Il n’y a eu aucun mouvement de crédits dans le cadre du passage du PLF à la 
 La particularité du programme 754 réside dans le fait que le produit des amendes est versé selon des échéances qui ne correspondent pas au calendrier budgétaire. D’une part, les sommes mises en répartition au titre des amendes de police et versées annuellement aux collectivités locales correspondent au produit effectivement recouvré au cours de chaque exercice. Aussi, un crédit d’un montant prévisionnel est-il inscrit en loi de finances initiale, calculé à partir d’une estimation du produit des amendes à recouvrer. Un premier ajustement est effectué en loi de finances rectificative de l’année n. Un ajustement définitif est réalisé dans la loi de règlement.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 D’autre part, plusieurs répartitions sont effectuées au cours d’un même exercice :
 
@@ -2052,7 +1996,6 @@ Les crédits non utilisés en 2023 s’élèvent à 537 490 152 € en AE et 537
 Ces crédits ont été demandés en report sur 2024 afin d’être versés aux communes et groupements de communes pour la répartition du produit des amendes de police qui aura lieu au deuxième trimestre 2024.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 67 -->
 
 <!-- tableau id=p067-t171 pages=67 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2088,7 +2031,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 Au 31 décembre 2023, 397 380 € de CP à payer pour des AE engagés en 2023.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Justification par action
 
@@ -2118,7 +2060,6 @@ Par ailleurs, en application de l’article L. 2334-25 du CGCT, un décret en co
 - Pour la circulation routière : a) étude et mise en œuvre de plans de circulation ; b) création de parcs de stationnement ; c) installation et développement de signaux lumineux et de la signalisation horizontale ; d) aménagement de carrefours; e) différenciation du trafic; f) travaux commandés par les exigences de la sécurité routière; g) Études et mise en œuvre d’expérimentations de zones d’actions prioritaires pour l’air prévues à l’article L. 228-3 du code de l’environnement ; h) Réalisation, aménagement, rénovation et sécurisation d’itinéraires cyclables ou piétons.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 69 -->
 
 Selon les dispositions de l’article 1er du décret 2009-115 du 30 janvier 2009, les crédits reversés aux départements, aux métropoles, aux régions d’outre-mer et à plusieurs collectivités territoriales uniques peuvent être utilisés au financement des investissements suivants :
 
@@ -2141,7 +2082,6 @@ c) Équipements assurant l’information des usagers et la gestion du trafic.
 # PROGRAMME 755 : Désendettement de l'État
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -2162,7 +2102,6 @@ Les recettes affectées au programme 755, puis reversées au budget général, s
 Au regard des recettes réellement encaissés, l’exécution 2023 du P755 s’établit à 690 M€.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 73 -->
 
 ## Présentation des crédits
 
@@ -2197,7 +2136,6 @@ Au regard des recettes réellement encaissés, l’exécution 2023 du P755 s’�
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2238,7 +2176,6 @@ Au regard des recettes réellement encaissés, l’exécution 2023 du P755 s’�
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 75 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2260,7 +2197,6 @@ Au regard des recettes réellement encaissés, l’exécution 2023 du P755 s’�
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Justification au premier euro
 
@@ -2297,7 +2233,6 @@ Au regard des recettes réellement encaissés, l’exécution 2023 du P755 s’�
 Afin de tirer les conséquences de l’ajustement à la hausse de la prévision de recettes issues du produit des amendes, et en application des clés de répartition du CAS, la loi du 30 novembre 2023 de finances de fin de gestion 2023 a porté le plafond de dépenses du programme 755 à 695 M€ pour 2023.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 77 -->
 
 <!-- tableau id=p077-t171 pages=77 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2331,7 +2266,6 @@ Afin de tirer les conséquences de l’ajustement à la hausse de la prévision 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Justification par action
 

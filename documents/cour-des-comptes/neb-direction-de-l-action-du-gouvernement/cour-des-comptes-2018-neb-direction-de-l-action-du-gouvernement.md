@@ -30,7 +30,6 @@ errata: []
 # 2018
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Direction de l’action du Gouvernement
 
@@ -43,7 +42,6 @@ errata: []
 ##### Mission Direction de l’action du gouvernement - exécution 2018 (CP, en M€)
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 3 -->
 
 ## Synthèse
 
@@ -62,7 +60,6 @@ La réserve du programme 129 a été utilisée en partie pour couvrir des besoin
 L’exercice 2018 se caractérise par une consommation de 1 337,2 M€ en AE et 1 386,3 M€ en CP, contre 1 436,7 M€ en AE et 1 365,4 M€ en CP en 2017 à périmètre courant. L’augmentation de la consommation en CP résulte d’une part de la hausse des dépenses de titre 2 (6,3 M€) découlant d’une part de l’augmentation des effectifs des programmes 308 et 333 (50 ETPT) et de l’impact des mesures générales et diverses notamment sur la masse salariale  du programme 129; et d’autre part des dépenses de titre 6 consécutives à des crédits attribués dans le cadre du programme d’investissements d’avenir (11 M€) à la direction interministérielle du numérique et du système d'information et de communication de l'État (DINSIC) et à l’accroissement des indemnisations versées par le comité d’indemnisation des victimes des essais nucléaires (CIVEN) (4 M€) suite à la loi n° 2017-256 du 28 février 2017 de programmation relative à l'égalité réelle outre-mer et portant autres dispositions en matière sociale et économique dite « EROM ».
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 L’exécution des crédits en AE et CP est inférieure à la prévision en LFI de 270 M€ en AE (17 %) et de 94,1 M€ en CP (6 %).
 
@@ -73,7 +70,6 @@ La trajectoire budgétaire de la mission apparaît soutenable. À terme, il a é
 Enfin, la démarche de performance, tout en restant perfectible, est intégrée par l’ensemble des structures de la mission, qu’il s’agisse des services administratifs ou des autorités administratives indépendantes (AAI). Si les résultats sont globalement satisfaisants, ils ne sont pas liés à l’exercice annuel de prévision budgétaire.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 5 -->
 
 ## Sommaire
 
@@ -88,7 +84,6 @@ Introduction ...................................................................
 2.1 Les dépenses fiscales ............................................................ 46 2.2 Les opérateurs ...................................................................... 46 2.3 Les programmes d’investissement d’avenir (PIA) ............... 50 2.4 L’évolution de la dépense totale sur moyenne période ........ 51 2.5 L’analyse de performance .................................................... 52
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ## Introduction
 
@@ -105,7 +100,6 @@ La stratégie de la mission en 2018 est orientée autour de cinq priorités :
 [^1]: 1 Il s’agit de la commission nationale de l’informatique et des libertés (CNIL), du contrôleur général des lieux de privation de liberté (CGLPL), de la commission d’accès aux documents administratifs (CADA), de la commission nationale de contrôle des techniques de renseignement (CNCTR), de la commission du secret de la défense nationale (CSDN), de la haute autorité pour la transparence de la vie publique (HATVP) et l’autorité de régulation de la distribution de la presse (ARDP). S’y ajoutent le Comité consultatif national d’éthique pour les sciences de la vie et de la santé (CCNE) et la commission nationale consultative des droits de l’homme (CNCDH).
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 7 -->
 
 - exploiter l'ensemble immobilier Ségur-Fontenoy ;
 
@@ -120,7 +114,6 @@ Trois points particuliers ont marqué la gestion 2018 : l’absence de mesures d
 2 Ils correspondent à l’hôtel de Broglie au 35 rue saint Dominique, l’hôtel Bestegui au 19 rue de Constantine, l’hôtel de Martignac au 16 rue de Martignac et l’implantation immobilière du 113 rue de Grenelle.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 # 1 L’ANALYSE DE L’EXECUTION BUDGETAIRE
 
@@ -159,7 +152,6 @@ La construction du budget 2018 intègre en premier lieu les transferts entre mis
 En second lieu, le tendanciel c’est-à-dire l’augmentation spontanée des dépenses à politique constante d’une année à l’autre est évalué principalement à travers la méthode dite « normative » qui applique aux dépenses de l’exercice précédent des évolutions annoncées par la programmation pluriannuelle et les lettres de cadrage adressées à chaque ministère3. Par exception, certaines briques budgétaires ont évolué de manière plus conséquente en raison de la non reconduction des AE nécessaires à un marché pluriannuel l’année précédente (Ségur) ou répondre aux besoins exprimés des services.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 9 -->
 
 Le programme 129 a fait l’objet de plusieurs mesures de transfert et de périmètre hors titre 2 dans le cadre du PLF 2018 de -5,4 M€ en AE et 1,3 M€ en CP qui se décomposent comme suit :
 
@@ -178,7 +170,6 @@ o 1,3 M€ en AE et CP au titre du transfert des subventions à l’institut fra
 [^3]: 3 La DSAF indique que le tendanciel peut être également évalué grâce à des méthodes complémentaires : la méthode déterministe, principalement appliquée aux dépenses de guichet, qui prévoit l’évolution spontanée des dépenses sous l’effet de déterminants socio-économiques ; celle historique qui déduit l’évolution tendancielle de la croissance moyenne de la dépense considérée sur une période donnée, et enfin celle dite des « coups partis » (appliquée à certaines dépenses discrétionnaires) qui consiste à ne retenir que le socle minimal des dépenses correspondant à la fraction des restes à payer en début d’année qui sera facturée au cours de la gestion, estimée dans le cadre d‘échéanciers fixés par des instruments juridiques ou à partir de « clefs » moyennes de transformation des AE en CP).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 - 0,23 M€ en AE et CP de crédits en provenance du fonds d’investigation, de recherche, de protection ou d’intervention (FIRPI) à destination des fonds spéciaux ;
 
@@ -197,7 +188,6 @@ Concernant le programme 308, les crédits de titre 2 du programme font l'objet d
 Les crédits de titre 2 font également l'objet de transferts sortants de de 270 371 € de crédits hors CAS « Pensions » (-5 ETPT), à destination du programme 129 – Coordination du travail gouvernemental au titre de la mutualisation des fonctions support dans le cadre du projet. Le solde des transferts impactant le programme 308 en 2018 est de -130 371 € hors CAS « Pensions » et 80 000 € de CAS « Pensions » (-2 ETPT).
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 11 -->
 
 L’évolution de la masse salariale se détermine notamment à travers l’impact du schéma d’emplois de (0,8 M€), le glissement vieillesse technicité (GVT) positif (0,5 M€). Ainsi, hors CAS « Pensions », le titre 2 croit de 1 M€ en LFI 2018.
 
@@ -222,7 +212,6 @@ Les transferts entrants s’élèvent à 4,6 M€ en AE et CP. Ils se décompose
 - 3 007 896 € en AE en provenance du programme 124 – Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative. Il correspond à 47 ETPT au titre des fonctions de soutien informatique et bureautique des directions régionales et départementales de la jeunesse, des sports, et de la cohésion sociale (DRDJSCS) qui seront complètement assurées à partir de 2018 par les services interministériels départementaux des systèmes d'information et de communication (SIDSIC).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Les transferts sortants s’élèvent à 0,2 M€ en AE et CP et se répartissent comme suit :
 
@@ -241,7 +230,6 @@ Le titre 2 hors CAS « pensions » augmente de 3,9 M€ en comparaison de la LFI
 Dans ces conditions, le 22 mars 2018, le contrôleur budgétaire et comptable ministériel des services du Premier ministre (CBCM) a donné un avis favorable sur la programmation initiale des crédits hors titre 2 du programme 129 avec deux réserves, l’une au regard des risques liés aux nouvelles dispositions concernant le CIVEN et l’autre relative aux dépenses de fonds spéciaux dont l’exécution 2017 dépasse de 18,7 M€ la prévision 2018. Le même jour, il a émis également un avis favorable avec réserve pour la programmation initiale du programme 333 hors titre 2 en raison des loyers budgétaires et externes. Pour le programme 308 hors titre 2, il a prononcé un avis favorable.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 13 -->
 
 S’agissant des crédits de titre 2, le CBCM a visé le document prévisionnel de gestion des emplois et des crédits de personnel (DPGECP) du programme 129 le 28 mars 2018. Il a estimé que la programmation initiale apparaissait soutenable sous réserve de validation formelle du schéma d’emplois. Il a visé le DPGECP du programme 333 le 21 mars 2018, tandis que le programme 308 n’est pas soumis au contrôle budgétaire selon la loi.
 
@@ -252,7 +240,6 @@ La budgétisation initiale apparaît de qualité pour le programme 308, les hypo
 En comparaison de la LFI 2017, la mission dispose d’une augmentation de crédits de paiement de 15,42 M€ pour la LFI 2018 notamment en raison de mesures nouvelles et de l’évolution de la masse salariale.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 <!-- tableau id=p014-t205 pages=14 -->
 - **Titre** : Passage de la LFI 2017 à la LFI 2018 (en M€)
@@ -276,7 +263,6 @@ Pour les programmes 129, 308 et 333, la budgétisation est faite en AE ≠ CP po
 -Les marchés forfaitaires, dont l’exécution s’étale sur plusieurs années pour diminuer les coûts.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 15 -->
 
 Pour les autres dépenses, la mission a réalisé ses hypothèses de budgétisation en AE=CP.
 
@@ -295,7 +281,6 @@ Pour le programme 129, la mise en réserve initiale était ainsi de 1,1 M€ en 
 Au cours de la gestion 2018, les mouvements suivants sont intervenus sur la réserve de précaution hors titre 2 :
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 - 13 908 € en AE et CP ont été remis à disposition au titre du financement du volet « formation » du grand plan d’investissement ;
 
@@ -328,7 +313,6 @@ La régulation budgétaire a été sans commune mesure avec les deux années pr�
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 17 -->
 
 Pour le programme 308, la réserve de précaution initiale des crédits s’est élevée à 223 280 € pour les crédits de titre et à 1,6 M€ en AE et CP de crédits hors titre 2.
 
@@ -359,7 +343,6 @@ Une remise à disposition intégrale de la réserve hors titre 2 de précaution 
 Pour le programme 333, la réserve initiale de précaution s'est élevée à 912 499 € en AE et CP en crédits de titre 2, 19 316 345 € en AE et 14 650 113 € en CP de crédits hors titre 2. Un « surgel » de 3,8 M€ en AE et CP a été opéré sur les crédits de titre 2, correspondant à 2,6 M€ de crédits hors CAS « Pensions » et à 1,2 M€ de crédits CAS « Pensions ».
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 L’intégralité de la réserve hors crédits de titre 2 a été annulée par la loi n° 2018-1104 du 10 décembre 2018 de finances rectificative pour 2018. La loi de finances rectificative n° 2018-1104 du 10 décembre 2018 a annulé 21,7 M€ d’AE et 17 M€ de CP. Dès lors que le montant de la réserve de précaution était moins élevé que l’année précédente et que la prévision budgétaire s’est avérée plus fiable, le programme n’a pas connu de tension en 2018.
 
@@ -388,7 +371,6 @@ Comme chaque année, le programme 129 a connu de très nombreux mouvements en 20
 Le programme 129 a été affecté par des reports de crédits. Le montant total des reports de l’exercice 2017 vers l’exercice 2018 s’est élevé à 31,4 M€ en AE et 43,8 M€ en CP. Ces reports résultent d’un arrêté de report d’AENE du 9 février 2018 pour un montant de 1,2 M€ en AE, d’un arrêté du 6 mars 2018 portant report de crédits de 21 M€ en AE et 31,5 M€ en CP issus de fonds de concours et d’un arrêté de report de crédits généraux et d’attributions de produits du 30 mars 2018 pour un montant de 9,2 M€ en AE et 12,3 M€ en CP.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 19 -->
 
 Les transferts de crédits intervenus en cours de gestion 2018 pour le programme 129 s’élèvent au total à -9,2 M€ de titre 2 et, hors titre 2, à - 84,8 M€ en AE et -91,3 M€ en CP. Aucun virement n’est intervenu. Deux transferts (l’un dans le cadre du titre 2, l’autre hors titre 2) correspondent à un changement de périmètre consécutif au décret n° 2017-1584 du 20 novembre 2017 qui place la direction interministérielle de la transformation publique (DITP) sous l’autorité du ministre de l’action et des comptes publics.
 
@@ -409,7 +391,6 @@ Les mouvements sur le titre 2 résultent des opérations suivantes :
 Les transferts de crédits hors titre 2 ont été effectués en 2018 selon les modalités suivantes :
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 - le décret de transfert n° 2018-641 du 22 juillet 2018 relatif à la facturation de prestations de services informatiques interministérielles à hauteur de 2,1 M€ en AE et CP à destination du programme 129 ;
 
@@ -430,7 +411,6 @@ Les transferts de crédits hors titre 2 ont été effectués en 2018 selon les m
 - le décret n° 2018-1093 du 5 décembre 2018 portant transfert de crédits du programme 129 vers plusieurs programmes (mission Défense et Sécurités) à hauteur de 10 M€ en AE et 10,5 M€ en CP ;
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 21 -->
 
 - le décret n° 2018-1106 du 10 décembre 2018 portant transfert de crédits du programme 129 vers plusieurs programmes (mission Défense et Sécurités) d’un montant de 1,2 M€ en AE et CP.
 
@@ -445,7 +425,6 @@ Concernant le programme 333, le report de crédits de 2017 à 2018 s’élevait 
 [^4]: 4 Ce chiffre résulte d’une ouverture de 11 M€ en AE et CP au titre du redéploiement des crédits du programme d’investissement d’avenir des programmes vers le programme 129 (action n° 16 « Modernisation de l'action publique ») et d’une annulation de 3,3 M€ en AE et 7,8 M€ en CP sur la réserve de précaution de crédits devenus sans objet. 5 Il s’agit de crédits en provenance de l’organisation internationale du travail afin de réaliser un baromètre social sur le thème du harcèlement sexuel au travail.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 En loi de finances rectificative n° 2018-1104 du 10 décembre 2018, 21,7 M€ en AE et 17 M€ en CP ont été annulés.
 
@@ -464,7 +443,6 @@ Les charges à payer se chiffrent à 14,4 M€ à fin 2018. Elles atteignaient 1
 Pour le programme 308, les crédits disponibles non consommés en fin d’exercice se sont élevés à 8,3 M€ en AE (8,3 %) et à 2,8 M€ en CP
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 23 -->
 
 (2,9 %). Le reliquat d’AE disponibles correspond principalement à des crédits de la HATVP budgétisés initialement en LFI 2017 en vue d’un déménagement de cette autorité mais qui n’ont pu être consommés en 2018 en l’absence de la prise d’un nouveau bail. L’administration précise qu’une demande de report a été présentée à hauteur de 5,4 M€ pour couvrir le déménagement prévu de la HATVP en 2019.
 
@@ -483,7 +461,6 @@ Dans ce cadre, les reports envisagés sur la gestion 2019 s’élèvent à 46,6 
 -6,6 M€ en AE et CP pour le programme 333.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ##### De la LFI à l’exécution (CP, en M€)
 
@@ -496,7 +473,6 @@ L’exercice 2018 ne présente pas d’irrégularités.
 Comme évoqué dans l’analyse de la programmation initiale (cf. supra), plusieurs points d’attention peuvent toutefois être relevés en ce qui concerne le programme 129. Premièrement, celui-ci fait l’objet de nombreux mouvements entrants et sortants. Parmi ces modifications, des transferts importants sortants du SGDSN au profit d’autres missions sont réalisés chaque année. Si cette procédure vise à traduire le rôle de financeur de projets liés à la sécurité de l’Etat que réalise le SGDSN dans le cadre de sa mission de coordination de ces projets, la gestion de ces crédits échappe au RPROG du programme 129 qui peut éprouver des difficultés pour les estimer en LFI et pour apprécier leur exécution en cours d’année. En principe, ces crédits devraient figurer directement dans les missions bénéficiaires. La direction du budget considère que cet ajustement remettrait en partie en cause le rôle de coordination du SGDSN. En tout état de cause, ce mécanisme revient à majorer les crédits du SGDSN sans que les avantages que celui-ci tire de l’exercice de sa mission de coordination apparaissent clairement.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 25 -->
 
 Deuxièmement, la méthode d’estimation des crédits des fonds spéciaux en LFI n’apparaît pas satisfaisante. Il serait utile de redéfinir son socle notamment à partir des exécutions précédentes c’est-à-dire en recourant à une méthode historique qui déduit le montant à prévoir des dépenses passées sur une période donnée. Cette anomalie est également relevée dans la note de l’analyse de l’exécution budgétaire 2018 de la mission Crédits non répartis.
 
@@ -511,7 +487,6 @@ Enfin, à titre accessoire et s’agissant du programme 333, une dépense de loy
 Source : Cour des comptes
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ##### LFI et exécution 2018 (en M€)
 
@@ -526,7 +501,6 @@ Les écarts entre les crédits en LFI et la consommation pour le programme 129 s
 [^6]: 6 Au total, 93,94 M€ en AE et 100,50 M€ en CP ont fait l’objet de transferts sortants.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 27 -->
 
 Le programme 333 a connu une sous-consommation considérable des crédits d’AE prévus en LFI (-269,8 M€)7, ce qui impacte le faible taux constaté pour la mission. La consommation des crédits de CP prévus en LFI du programme est de 98,1 %.
 
@@ -545,7 +519,6 @@ Entre 2017 et 2018, la consommation en AE et CP du programme 333 enregistre une 
 [^7]: 7 Cette situation s’explique en partie par une sous-exécution des AE du programme 133 en raison de la nature des opérations liées aux loyers externes. Difficilement prévisible, le budget en LFI 2018 a retenu une estimation trop prudente. 8 Il s’agit en particulier d’une augmentation des dépenses du comité d'indemnisation des victimes des essais nucléaires (4,8 M€ en AE et CP) et de communication (3,3 M€ en AE et 2,7 M€ en CP). 9 Toutes les dépenses ont augmenté : le SGDSN de 15 M€ en AE et 9,3 M€ en CP, les fonds spéciaux de 2,3 M€ en AE et CP et le GIC de 1,5 M€ en AE et 6,5 M€ en CP.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ##### Les dépenses de la mission par titre (% des CP)
 
@@ -556,7 +529,6 @@ Source : Cour des Comptes
 Source : Cour des Comptes
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 29 -->
 
 #### 1.3.3 Les emplois et les dépenses de personnel
 
@@ -586,7 +558,6 @@ Pour le programme 129, le plafond d’emplois s’élève à 2 991 ETPT, soit un
 Pour 2018, la consommation est de 2 763 ETPT (chiffre issu de CHORUS retraité pour le SGDSN) pour un plafond d’emplois fixé à 2 910 ETPT. L’écart entre le plafond d’emplois autorisé et exécuté (147 ETPT)
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 est en légère augmentation (100 ETPT en 2017, 52 ETPT en 2016). Cette différence résulte d’une part de l’augmentation du nombre de vacances frictionnelles et, d’autre part, la sous-exécution du schéma d’emplois.
 
@@ -607,7 +578,6 @@ L’exécution du plafond d’emplois en 2018 est de 2 763 ETPT contre 2 762 ETP
 [^10]: 10 Il se décompose ainsi : - la création de 25 ETP au titre du renforcement des moyens de l'agence nationale de la sécurité des systèmes d'information (ANSSI) ;
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 31 -->
 
 de performances de 52 ETPT, le solde des transferts intervenus en cours de gestion de -61 ETPT11, l’effet en 2018 du schéma d’emplois 2017 de 33 ETPT et enfin de l’effet en 2018 du schéma d’emplois 2018 de - 23 ETPT.
 
@@ -624,7 +594,6 @@ Pour le programme 308, le plafond d’emplois est de 561 ETPT en 2018. Il s’é
 [^11]: 11 Les transferts en gestion réalisés pour un solde - 61 ETPT sur le programme 129 se décomposent de la manière suivante :
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Pour l’année 2018, la consommation du plafond d’emplois constatée est de 538 ETPT. La sous-consommation s’explique principalement par des vacances frictionnelles réparties sur l’ensemble des structures du programme.
 
@@ -637,7 +606,6 @@ Pour l’année 2018, les effectifs représentent 1 957 ETPT pour un plafond d�
 Le schéma d’emplois est de -13,4 ETP. Il est conforme à l’objectif fixé en LFI de 10 suppressions de poste.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 33 -->
 
 ###### 1.3.3.2 La gestion des crédits de titre 2
 
@@ -668,7 +636,6 @@ Pour le programme 129, en 2018, la consommation de crédits de titre 2 s’élè
 Pour le programme 308, la consommation du titre 2 est passée de 40,9 M€ en 2017 à 42,3 M€, soit une hausse de 1,4 M€ (3,4 %). Hors CAS « Pensions », 38,6 M€ ont été consommés en 2018, contre 37,4 M€ en 2017. L’augmentation découle de l’impact du schéma d’emplois 2018 sur 2018 à hauteur de 0,77 M€ et du GVT positif (0,5 M€).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Pour le programme 333, les dépenses de personnel se sont élevées à 177,6 M€, contre 176,2 M€ en 2017, soit un accroissement de 1,4 M€ (0,8 %). L’évolution hors CAS « pensions » est faible (0,25 M€). Elle s’explique d’une part par une augmentation due aux mesures générales (0,9 M€), individuelles (1 M€) et diverses (0,5 M€) et d’autre part par une diminution de l’impact du schéma d’emplois (-1,2 M€) et du GVT négatif (-1 M€).
 
@@ -677,7 +644,6 @@ Pour le programme 333, les dépenses de personnel se sont élevées à 177,6 M�
 Source : Cour des comptes à partir de données DSAF
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 35 -->
 
 #### 1.3.4 Les dépenses de fonctionnement
 
@@ -707,7 +673,6 @@ Le programme 129 a consommé 305 M€ en AE et 329,1 M€ en CP à fin 2018. Cel
 L’analyse des écarts entre l’exécution 2018 et l’exécution 2017 fait apparaître également une baisse de 10 M€ en AE et une augmentation de 0,9 M€ en CP. La diminution des engagements est principalement portée par l’action n° 10 « Soutien » liée à la fin du projet Ségur-Fontenoy. S’il n’y a pas de variation substantielle de la consommation de CP entre 2017 et 2018, il ressort que des dépenses de fonds spéciaux ont augmenté de 2,3 M€ tandis que les dépenses de fonctionnement de la sous-action « Centre d’analyse stratégique » ont baissé de 2,1 M€ en CP.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Pour le programme 308, les dépenses de fonctionnement en CP s’élèvent à 12,3 M€ en AE et 13,3 M€ en CP. Le taux d’exécution de la LFI est de 86 % en AE et 88 % en CP. Par rapport à l’année précédente, la consommation en CP a augmenté de 1,4 M€. Cette hausse a bénéficié en particulier à la CNIL (0,6 M€) et au comité consultatif national de l’éthique (0,5 M€).
 
@@ -722,7 +687,6 @@ En ce qui concerne la consommation des CP, elle est équivalente à celle de 201
 En 2018, la consommation des crédits d’intervention est de 93,2 M€ en AE et 92,2 M€ en CP, soit respectivement 7 % en AE et 6,7 % en CP des crédits consommés par la mission. Les dépenses d’intervention de la mission proviennent faiblement du programme 333 (0,7 M€ en AE et CP), du programme 129 pour 55,5 M€ en AE et 37,1 M€ en CP et du programme 308 pour 37,1 M€ en AE et CP qui sont attribués quasi-exclusivement au CSA.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 37 -->
 
 À périmètre constant, entre 2017 et 2018, elles ont augmenté de 18,1 M€ en CP (24 %) et de 12,5 M€ en CP (16 %). Elles excèdent le montant alloué en LFI respectivement de 12 M€ en AE (15 %) et de 10,8 M€ en CP (15 %).
 
@@ -746,7 +710,6 @@ Sur le programme 129, les dépenses de titre 6 s’élèvent à 55,5 M€ en AE 
 La programmation et le montant des dépenses d’intervention respectent les conditions fixées par la lettre de cadrage du Premier ministre. Pour les subventions relevant de la MILDECA (13,2 M€ en AE et 12,3 M€ en CP), une programmation par département est faite sur la base des projets déposés localement et de la ressource globale disponible. La MILDECA s’emploie à disposer de l’ensemble des bilans financiers annuels transmis par les partenaires et bénéficiaires des crédits, ce qui permet de réattribuer les éventuelles inexécutions partielles de crédits alloués à l’exercice budgétaire précédent et à réaménager, en année de gestion, les conditions de versement afin de les ajuster aux besoins réels du prestataire ou cocontractant, et ainsi de reverser les crédits rendus disponibles à d’autres bénéficiaires en charge d’actions complémentaires.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 De l’analyse des écarts entre l’exécution 2018 et les crédits ouverts en LFI ressort une surconsommation de 11,8 M€ en AE et 10,6 M€ en CP. Elle se justifie par les 11 M€ en AE et CP de crédits en provenance du PIA 3.
 
@@ -755,7 +718,6 @@ Le programme 308 possède des dépenses d’intervention importantes, dès lors 
 Les dépenses d’intervention du programme 333 s’élèvent à 0,7 M€ en AE et CP. Il s’agit en particulier de remboursements effectués entre services déconcentrés et collectivités territoriales dans le cadre des projets d’investissements d’avenir (0,4 M€ en AE et CP). Le solde des autres dépenses de titre 6 constatées a pour objet le remboursement par l’UO Gironde d’autres dépenses immobilières avancées par le GIP MDPH de Haute-Vienne (0,08 M€ en AE et CP), le remboursement par l’UO mutualisée de la région Hauts-de-France de dépenses de loyers externes avancées par le GIP MDPH du Nord (0,13 M€ en AE et CP) et le versement de subventions aux associations du personnel ou aux restaurants inter-administratifs.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 39 -->
 
 #### 1.3.6 Les dépenses d’investissement et d’opérations financières
 
@@ -781,7 +743,6 @@ Pour le programme 129, l’exécution 2018 des crédits d’investissement s’�
 En comparaison de 2018, la consommation de titre 5 a augmenté de de 12,6 M€ en AE (71 %) et 10,8 M€ en CP (65 %). Cette différence s’explique principalement au sein de l’action n° 2 « Coordination de la sécurité et de la défense » par la montée en puissance :
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 - des investissements en matière de réseaux sécurisés (3,2 M€ en CP de dépenses immobilières dédiées au câblage du centre de données de haute sécurité sur le site de Rosny-sous-Bois, 1,6 M€ en CP d’achats de matériels destinés au développement des réseaux sécurisés, 0,7 M€ supplémentaires en CP affectés aux liaisons sécurisées des hautes autorités de l’État et aux liaisons internationales);
 
@@ -796,7 +757,6 @@ Pour le programme 333, la consommation en titre 5 s’est montée à 12 M€ en 
 La ressource LFI pour les investissements se répartissait en 12 M€ d’AE et de CP au titre du fonctionnement courant et de 3,7 M€ en AE et CP au titre des autres dépenses immobilières. En matière de fonctionnement courant, 8,3 M€ ont été mis en paiement, dont 8 M€ en ce qui concerne les véhicules. La DSAF indique que les changements de comptables assignataires au niveau déconcentré ont eu des impacts sur les mises en paiement des factures, ce qui explique la sous-consommation constatée (3,7 M€ en AE et CP, soit 31 %)
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 41 -->
 
 Les autres dépenses immobilières ont également été sous-exécutées en CP (-1,1 M€ soit 30 %). La DSAF précise ne pas être en mesure de fiabiliser ses prévisions budgétaires entre des travaux de titre 3 ou de titre 5 et leur exécution dès lors que de telles dépenses peuvent être imputées, selon elle, sur un titre ou l’autre au regard des obligations comptables.
 
@@ -815,7 +775,6 @@ Les autres restes à payer correspondent à des engagements pluriannuels dans le
 [^12]: 12 Les restes à payer correspondent aux engagements juridiques souscrits sur l’exercice 2018 et les exercices passés qui n’ont pas été couverts par des paiements au 31 décembre 2018. 13 369,8 M€ ont été engagés en 2013 et doivent être décaissés jusqu’en 2029.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Contrairement à 2017, aucune tranche fonctionnelle présentant plus de 0,5 M€ d’AE affectées ne demeure en 2018. La tranche fonctionnelle la plus importante est de 365 483 € d’AE portant sur l’hôtel de Montalivet sur l’action n° 10 « Soutien ».
 
@@ -844,7 +803,6 @@ Enfin, pour le programme 333, en 2018, les restes à payer ont baissé et s’é
 [^14]: 14 En 2016, les restes à payer se montaient à 395,3 M€.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 43 -->
 
 #### 1.4.2 La soutenabilité à long terme
 
@@ -853,14 +811,12 @@ Les principaux déterminants de la dépense du programme 129 sont les changement
 Le programme 308 porte essentiellement sur les dépenses de personnel et de fonctionnement courant des autorités administratives indépendantes. En raison de son statut d’autorité publique indépendante (API), le CSA perçoit une dotation globale pour ses dépenses de personnel et de fonctionnement imputée sur le titre 6 du programme. Le programme 308 ne porte pas de dépenses de guichet. La fin des baux privés de deux AAI (le Défenseur des droits et la CNIL) se traduit par une diminution du décalage entre les AE et les CP budgétisés pour ce programme. La rationalisation des dépenses de fonctionnement est entreprise depuis 2011 via l’adhésion croissante des entités du programme 308 aux marchés interministériels. De plus, depuis le déménagement du Défenseur des droits et de la CNIL sur le site de Ségur-Fontenoy au cours du second semestre 2016, les deux entités participent à la mutualisation des dépenses de fonctionnement des services du Premier ministre installés dans l’ensemble immobilier Ségur-Fontenoy. Les dépenses de titre 2 représentent 45,5 % des CP, dont 3,9 % au profit du CAS Pensions en 2018.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Pour le programme 333, les dépenses de nature incompressible à court terme, que sont les loyers budgétaires et externes, les charges connexes à la location, les taxes et les impôts, représentent plus de 60 % des dépenses du programme hors titre 2. L’abandon des loyers budgétaires à partir de 2019 conduit à diminuer les dépenses de l’action n° 2 « Loyers et charges immobilières des administrations déconcentrées » de 41 % soit 136 M€. Une partie des dépenses restantes est soumise à des aléas externes, comme l’indice ILAT pour les loyers ou le coût des matières premières pour les fluides. Enfin, le montant des restes à payer est important (476,7 M€). Les décaissements prévus selon le projet annuel de performances 2019 sont de 75 M€ par an soit plus de six années pour épuiser le stock. En 2019, une délégation de gestion au profit du ministère de l’intérieur a été conclu, le programme devant être transféré à partir de 2020.
 
 La LFI 2018 et son exécution ont respecté la norme de la dépense définie dans la loi n° 2018-32 du 22 janvier 2018 de programmation des finances publiques pour les années 2018 à 2022. Les objectifs fixés, 1,39 M€ hors CAS pensions en 2019 puis 1,4 M€ hors CAS « pensions » en 2020, apparaissent atteignables.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 45 -->
 
 # 2 AUTRES ELEMENTS EN VUE DE L’EVALUATION BUDGETAIRE D’ENSEMBLE
 
@@ -873,7 +829,6 @@ Source : Cour des comptes
 Source : Cour des comptes
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 ### 2.1 Les dépenses fiscales
 
@@ -886,7 +841,6 @@ Seul le programme 129 finance des opérateurs. Aucun opérateur n’est rattach�
 Le secrétariat général de la défense et de la sécurité nationale (SGDSN) assure la tutelle de l’institut des hautes études de défense nationale (IHEDN) et de l’institut national des hautes études de la sécurité et de la justice (INHESJ). Deux opérateurs sont rattachés à la mission interministérielle de lutte contre la drogue et les conduites addictives (MILDECA) relevant de l’action n° 15 : le centre interministériel de formation antidrogue (CIFAD) et l’observatoire français des drogues et des toxicomanies (OFDT). Le CIFAD a été créé le 30 septembre 1992 en Martinique à Fort-de-France pour « combattre le trafic de drogue dans les Antilles, la Guyane et dans les Caraïbes avec le souci de former les hommes et de les conduire à une coopération internationale active dans ce domaine ». Groupement d’intérêt public (GIP) depuis 2003, le CIFAD est un organisme de formation et de coopération internationale participant à la lutte contre le trafic de stupéfiants à destination de la France et de l’Europe. L’OFDT est également un GIP qui a été créé en 1993. L’observation de l’OFDT porte sur les substances psychoactives licites et illicites. L'Ordre de la Légion d'honneur, personne morale de droit public sui generis qui bénéficie de la qualité d'opérateur de l'État, est rattaché depuis le 1er janvier 2008 au programme 129.
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 47 -->
 
 Les opérateurs soumis au contrôle budgétaire établissent deux fois par an un compte-rendu de gestion et un document prévisionnel de gestion des emplois et des crédits de personnel (DPGECP) actualisés. Ils sont examinés par la tutelle et le contrôleur budgétaire. La mise en œuvre du décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique a été l’occasion de construire ou améliorer la nomenclature par destination utilisée par chaque opérateur soumis à ces dispositions (OFDT, INHESJ et IHEDN).
 
@@ -912,7 +866,6 @@ Les opérateurs ont élaboré des indicateurs internes de suivi de la performanc
 Les subventions notifiées aux opérateurs sont nettes de la mise en réserve. Celle-ci fait l’objet d’un calcul de réduction pour chaque opérateur, conformément aux modalités décrites dans la circulaire annuelle de la direction du budget relative au cadre budgétaire et comptable des opérateurs de l’État et des établissements publics nationaux et selon la maquette du document de répartition initiale des crédits et des emplois. Les subventions pour charges de service public, versées aux opérateurs sur le titre 3, catégorie de dépense 32, se voient ainsi appliquer un taux de mise en réserve réduit par rapport au taux de mise en réserve applicable aux crédits hors titre 2. Le montant total versé en 2018 a été de 41,1 M€ (40,1 M€ en 2017).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 S’agissant des opérateurs de la MILDECA, la subvention pour charges de service public de l’OFDT s’élevait en LFI 2018 à 2,8 M€. Le montant notifié par la MILDECA après déduction de la réserve de précaution est de 2,8 M€. Pour le CIFAD, la subvention brute pour charges de service public s’élevait en LFI 2017 à 0,4 M€. Le montant notifié après déduction de la réserve de précaution est de 0,3 M€.
 
@@ -940,7 +893,6 @@ Sur le programme 129, les dépenses de fonctionnement évoluent comme suit de 20
 Entre 2016 et 2017, les dépenses de personnel ont augmenté de 0,7 M€ (2 %) tandis que les dépenses de fonctionnement ont très légèrement baissé (-1 %).
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 49 -->
 
 #### 2.2.2 La gestion des emplois
 
@@ -963,7 +915,6 @@ Pour ce qui est de la maîtrise de leurs dépenses, les opérateurs de la missio
 [^15]: 15 6 ETP en 2018.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 ### 2.3 Les programmes d’investissement d’avenir (PIA)
 
@@ -988,7 +939,6 @@ En ce qui concerne le fonds de concours 1-2-00336, les crédits disponibles éta
 Enfin, le fonds de concours attribué à France stratégie a consommé 90 % (225 000 €) des crédits disponibles.
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 51 -->
 
 ### 2.4 L’évolution de la dépense totale sur moyenne période
 
@@ -1024,7 +974,6 @@ Tableau n° 7 : Évolution des dépenses annuelles pour un agent en moyenne
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 S’agissant des crédits hors titre 2, à périmètre constant, les dépenses ont augmenté entre 2014 et 2018 de 163,9 M€ (21 %).
 
@@ -1073,7 +1022,6 @@ Source : Cour des comptes à partir de CHORUS et des NEB des exercices 2014 à 2
 La mission Direction de l’action du Gouvernement regroupe des entités très différentes rattachées au Premier ministre dans un ensemble budgétaire commun. Outre le programme 129, elle comprend les autorités administratives indépendantes relevant du programme 308 – Protection des droits et libertés et le programme 333 – Moyens mutualisés des administrations déconcentrées dévolu à la gestion des moyens de fonctionnement courant des directions départementales interministérielles et des crédits immobiliers de ces directions, des préfectures, des secrétariats généraux aux affaires régionales et de la quasi-totalité des directions régionales. La diversité des missions des organismes composant ces trois programmes a conduit, en accord avec la direction du budget, à limiter le nombre d’objectifs et d’indicateurs les plus représentatifs de la mission. En effet, la direction du budget souligne que la démarche de performance s'inscrit dans le cadre d'une rationalisation et d'une simplification des documents budgétaires afin de les rendre plus lisibles.
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 53 -->
 
 Dans le projet annuel de performances (PAP) pour 2017, les trois objectifs les plus représentatifs de la mission sont celui porté par le secrétariat général du Gouvernement (SGG) relatif au taux d’application des lois, celui du secrétariat général des affaires européennes (SGAE) portant sur le taux de déficit de transposition des directives européennes et enfin celui porté par le secrétariat général de la défense et de la sécurité nationale (SGDSN) mesurant le niveau de sécurité des systèmes d’information de l’État.
 
@@ -1084,7 +1032,6 @@ Pour 2018, les objectifs et indicateurs principaux de la mission, retenus dans l
 Le programme 129 dispose d’un grand nombre d’indicateurs (13 pour 7 objectifs). Pour autant, certaines sous actions qui génèrent des dépenses importantes ne sont pas couvertes par des indicateurs. Tel est le cas des sous actions « Cabinet du Premier ministre et ministres rattachés » (30,4 M€ de CP consommés en 2018), « commissions rattachées aux services centraux » (12 M€ de CP consommés en 2018), « Comité d'indemnisation des victimes des essais nucléaires (CIVEN) » (9,5 M€ de CP consommés en 2018) ou « groupement interministériel de contrôle (GIC) » (28,8 M€ de CP consommés en 2018). Le champ de certaines actions ou sous actions n’est que très partiellement couvert par certains indicateurs. À titre d’exemple, l’indicateur pour le SGAE, « Taux de déficit de transposition des directives européennes » ne rend compte que d’une des sept missions confiées à ce service par le décret n° 2005-1283 du 17 octobre 2005 relatif au comité interministériel sur l'Europe et au secrétariat général des affaires européennes (le SGAE a consommé 17,3 M€ de CP en 2018). La sous action SGDSN (146,4 M€ de CP consommés en 2018) n’est mesurée qu’à travers deux indicateurs de performances des systèmes d’information.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Par ailleurs, si l’on adopte une approche par titre, hormis la MILDECA, les dépenses d’intervention discrétionnaires (42,2 M€ de CP consommés en 2018) ne sont pas non plus assorties d’indicateurs.
 
@@ -1101,7 +1048,6 @@ Dans le cas des trois indicateurs principaux de la mission, le premier, le taux 
 [^16]: 16 À ce titre, dans ses observations définitives relatives au contrôle de France stratégie du 16 février 2018, la Cour recommandait d’adopter deux nouveaux sous-indicateurs, l’un permettant de mesurer l’apport des travaux de France stratégie et de son réseau au processus de réformes et à la décision politique, l’autre permettant de mesurer le travail de concertation de France stratégie avec les partenaires sociaux et la société civile.
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 55 -->
 
 En outre, le secrétaire d’Etat chargé des relations avec le Parlement, en lien avec le secrétaire général du Gouvernement, réunit régulièrement le comité interministériel de l’application des lois. Sous leur égide, les directeurs de cabinet des ministres sont invités à faire un point de situation global sur les mesures d’application des lois en attente de décret, et à échanger sur les éventuels blocages et identifier les solutions permettant d’y remédier. Grâce à ce mécanisme, le suivi de l’application des lois est assuré.
 
@@ -1110,7 +1056,6 @@ Pour le second indicateur, les résultats en matière de transposition des direc
 Enfin, s’agissant du niveau de sécurité des systèmes d’information (SI), le troisième indicateur relatif au SGDSN se décline en deux sous-indicateurs. Le premier rend compte de la maturité globale en sécurité des systèmes d’information de l’État, à travers une note de 0 à 5. Pour 2017, le résultat s’établit à 2,7/5, en augmentation par rapport à 2016 (2,5) et 2015 (2,3). Le second sous-indicateur permet d’apprécier le niveau d’avancement des grands projets interministériels en matière de sécurité des systèmes d’information. Ce sous-indicateur progresse en 2017 pour s’établir à 89 % contre 84,7 % en 2016 et 83 % en 2015.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 <!-- tableau id=p056-t195 pages=56 -->
 - **Titre** : Tableau n° 8 :  Résultats du programme 129
@@ -1147,7 +1092,6 @@ Enfin, s’agissant du niveau de sécurité des systèmes d’information (SI), 
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 57 -->
 
 <!-- tableau id=p057-t206 pages=57 -->
 - **Titre** : Tableau n° 9 :  Résultats du programme 308
@@ -1182,7 +1126,6 @@ Enfin, s’agissant du niveau de sécurité des systèmes d’information (SI), 
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 <!-- tableau id=p058-t195 pages=58 -->
 - **Titre** : Tableau n° 10 :  Résultats du programme 333
@@ -1199,7 +1142,6 @@ Enfin, s’agissant du niveau de sécurité des systèmes d’information (SI), 
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 59 -->
 
 #### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 

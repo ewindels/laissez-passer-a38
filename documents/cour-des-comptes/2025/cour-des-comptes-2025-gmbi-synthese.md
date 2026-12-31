@@ -92,7 +92,6 @@ Enfin, lors de l’élaboration de l’outil, les exigences en matière de sécu
 En conséquence, l’outil mis en production en janvier 2023 n’était dans les faits pas finalisé à l’approche de son lancement pour les usagers, alors que la contrainte calendaire empêchait tout report. Certains modules de gestion du contentieux ou de la taxation n’étaient en particulier toujours pas disponibles ; d’autres avaient été peu testés, avaient soulevé des difficultés d’exploitation ou étaient peu ergonomiques pour les agents, avec une vision de l’outil différente de celle des usagers complexifiant le rôle d’accompagnement des services.
 
 <!-- p. 8 -->
-<!-- entete-page: Un projet ambitieux de modernisation dont -->
 
 ## le pilotage défaillant a entraîné un triplement du coût initial
 
@@ -117,7 +116,6 @@ Synthèse du Rapport public thématique de la Cour des comptes
 Pour faire face à cette situation de crise, la DGFiP a été conduite à mettre en œuvre des mesures d’urgence coûteuses : mise en place d’une équipe spéciale pour accompagner certains publics comme les multi-propriétaires, recrutement en grand nombre de vacataires ou de contractuels ou encore octroi d’une « prime GMBI » à une partie des agents à la fin de l’année 2023. L’ensemble de ces mesures a représenté un coût de 20 M€, s’ajoutant au coût direct de développement de
 
 <!-- p. 10 -->
-<!-- entete-page: Une première campagne déclarative -->
 
 ## chaotique et aux très lourdes conséquences financières pour l’État
 

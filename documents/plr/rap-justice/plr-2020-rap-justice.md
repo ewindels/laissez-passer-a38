@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -205,7 +204,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 ## JUSTICE
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Justice Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -232,7 +230,6 @@ Le schéma d’emplois arbitré à hauteur de +1 520 ETP en LFI a été augment�
 Le schéma d’emplois a finalement été réalisé à hauteur de +2 419 ETP soit une sur-exécution de 49 ETP, liée notamment à des changements de comportements en période de crise sanitaire, avec de moindres départs dans la dernière partie de l’année.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2020 BILAN DE LA PROGRAMMATION PLURIANNUELLE Justice Mission 11 -->
 
 ### BILAN DES RÉFORMES
 
@@ -267,7 +264,6 @@ Enfin, sur le 3e axe (soutien aux utilisateurs), l’année 2020 a été caract�
 L’impact de la crise sanitaire sur les établissements pénitentiaires et les SPIP a été principalement observé sur la population pénale qui a connu une profonde évolution : sous l’effet conjugué de la baisse du nombre d’écrous et de l’application des dispositifs de libération exceptionnelle des détenus condamnés prévus par l’ordonnance du 25 mars 2020 portant adaptation de règles de procédure pénale dans le contexte de crise sanitaire, le nombre de personnes détenues a connu une baisse de 13 082 détenus durant le premier confinement et jusqu’à la mi-mai avec un point bas historique à 58 886 détenus. Le rythme des flux de sorties a retrouvé un niveau comparable à 2019 à la fin du mois de mai, tandis que les flux d’entrée ont repris un niveau habituel à partir du mois de septembre. Ainsi, au 1 er janvier 2021, la population carcérale s’est établie à 62 673 détenus contre 70 739 au 1er janvier 2020, correspondant à une baisse moyenne de -11,4 % sur l’année 2020.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Justice Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 Cette évolution de la densité carcérale en France crée une situation inédite dans un contexte où la politique de développement des alternatives à la détention, notamment aux peines inférieures à 1 an, portée par la loi de programmation 2018-2022 et de réforme pour la Justice, entrée en vigueur dans l’ensemble de ces dispositions depuis le 24 mars 2020.
 
@@ -296,7 +292,6 @@ Les maisons de justice et du droit (MJD), en 2019, ont reçu plus de 1 048 000
 Par ailleurs, en 2020, les CDAD ont pris toute leur place au sein du programme France Services créé à l’initiative du président de la République en juillet 2019. Les structures France Services, fixes ou mobiles, sont pilotées par les préfectures et facilitent l’accès de tous les citoyens à plusieurs services publics et démarches de la vie quotidienne. Ce dispositif, doté de 856 structures au 31 décembre 2020, s'étendra progressivement de sorte que, d’ici 2022, tout citoyen puisse disposer de ce service à moins de trente minutes de son domicile.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2020 BILAN DE LA PROGRAMMATION PLURIANNUELLE Justice Mission 13 -->
 
 Enfin, les crédits ouverts en LFI pour 2020 en ce qui concerne l'aide aux victimes d'infractions pénales étaient supérieurs de 1,7 % à 2019. En dépit de la crise sanitaire, les crédits consommés en 2020 ont légèrement dépassé les crédits ouverts en LFI. Les paiements ont progressé de 6,9 % en un an et l’essentiel des objectifs visés ont été atteints.
 
@@ -328,7 +323,6 @@ L’écart en CP constaté entre la prévision en LFI et le niveau de réalisati
 La mise en œuvre du plan de transformation numérique du ministère (PTN) visant principalement à l’amélioration des outils de travail des juridictions au quotidien et à la dématérialisation des procédures, s’articule autour de trois axes  : l’adaptation du socle technique et des outils de travail (axe 1), les évolutions applicatives (axe 2) et le soutien aux utilisateurs (axe 3).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Justice Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 Sur l’axe 1, en 2020, la vague 1 de déploiement est achevée : 973 agents ont vu leur débit augmenter. Un passage important vers la fibre optique a été réalisé.
 
@@ -363,7 +357,6 @@ Sur L’axe 3, en 2020, le programme de transformation de la chaîne de soutien 
 - la signature d'une convention avec le GIP Pix et la mise en place de parcours de formation à la culture numérique dans le cadre de la formation initiale délivrée par les écoles du ministère.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2020 BILAN DE LA PROGRAMMATION PLURIANNUELLE Justice Mission 15 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -404,7 +397,6 @@ Sur L’axe 3, en 2020, le programme de transformation de la chaîne de soutien 
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Justice Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 ### OBJECTIF 3 : Améliorer les conditions de détention des personnes sous main de justice ainsi que les conditions de travail des personnels pénitentiaires (P107)
 
@@ -422,7 +414,6 @@ Sur L’axe 3, en 2020, le programme de transformation de la chaîne de soutien 
 ### OBJECTIF 4 : Garantir une aide à la décision efficace et améliorer la qualité des prises en charge éducatives (P182)
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2020 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Justice Mission 17 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -480,10 +471,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Justice Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2020 -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2020 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Justice Mission 19 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -553,10 +542,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Justice Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2020 -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2020 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Justice Mission 21 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -654,7 +641,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Justice Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2020 -->
 
 <!-- p. 23 -->
 
@@ -665,7 +651,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 ## JUSTICE JUDICIAIRE
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Justice judiciaire Programme n° 166 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -700,7 +685,6 @@ De même, dans un souci premier de proximité, tous les lieux de justice ont ét
 La LPRJ a favorisé, durant l’année écoulée, la mise en place d’une nouvelle approche des ressorts judiciaires en permettant de répartir les contentieux différemment selon les spécificités et les besoins des territoires.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2020 BILAN STRATÉGIQUE Justice judiciaire Programme n° 166 25 -->
 
 Ainsi, l’offre de proximité, assurée par le maintien du maillage judiciaire existant, a parfois tantôt été renforcée par l’ajout de compétences supplémentaires aux chambres de proximité tantôt, dans un sens inverse mais complémentaire, été l’occasion, dans les départements comportant plusieurs tribunaux judiciaires, d’une spécialisation de l’un d’eux pour connaître des contentieux les plus techniques.
 
@@ -731,7 +715,6 @@ De même, afin à la fois de garantir une justice qui juge mieux, d’assurer un
 Aussi, la réforme supprime la procédure d’instruction devant le juge des enfants au profit d’un jugement plus rapide devant le juge des enfants ou le tribunal pour enfants. La nouvelle procédure doit faciliter un jugement à bref délai sur la culpabilité suivi d’une phase de mise à l’épreuve éducative de 6 à 9 mois avant le jugement sur la sanction qui interviendra en 12 mois maximum. Elle permettra alors de confronter le mineur rapidement à la réponse judiciaire pour une meilleure compréhension de la portée de ses actes, de garantir un jugement pour réparer le préjudice subi par la victime, tout en prenant mieux en compte l’évolution du mineur dans le jugement sur la sanction. La décision sur la sanction est prononcée à l’issue de la mise à l’épreuve éducative : elle prend en considération l’évolution du mineur, sa personnalité, les efforts accomplis et/ou les incidents survenus.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Justice judiciaire Programme n° 166 BILAN STRATÉGIQUE PLR 2020 -->
 
 La crise sanitaire de 2020, en particulier par son impact sur l’organisation et le fonctionnement des juridictions, a conduit à l’obtention d’un délai supplémentaire, notamment pour permettre le traitement du stock des affaires en cours. Cette situation particulière et inédite a en effet accentué, de manière encore plus prégnante, les enjeux liés à la préparation de la réforme dont l’entrée en vigueur était initialement prévue le 1er janvier 2021. Il est alors apparu essentiel de limiter la phase transitoire qui suivra l’entrée en vigueur du code de la justice pénale des mineurs et qui se matérialisera par la coexistence des procédures initiées sous le régime des dispositions actuelles de l’ordonnance n°45-174 du 2 février 1945 et de celles relevant du code nouvellement créé.
 
@@ -760,7 +743,6 @@ Les crédits de titre 2 ont permis de financer la création de 1 001 emplois, do
 Nonobstant ce qui précède, l’année 2020 a été marquée par le contexte sanitaire qui a impacté l’exécution des crédits dans la mesure où des redéploiements ont dû être effectués relativement tôt pour permettre de couvrir les dépenses induites par cette situation. D’une manière générale, l’impact de la crise sanitaire a pu être absorbé en gestion. Il faut en outre souligner que les dépenses de frais de justice ont connu une évolution dynamique malgré le contexte.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2020 BILAN STRATÉGIQUE Justice judiciaire Programme n° 166 27 -->
 
 ### 2.2 Rénovation de l’allocation des moyens aux juridictions
 
@@ -791,7 +773,6 @@ Le vaste plan de transformation numérique du ministère de la justice est au c�
 Ainsi, en matière pénale, dans le cadre du programme Procédure Pénale Numérique (PPN) qui constitue l’une des priorités du plan de transformation numérique, les ministères de l’intérieur et de la justice ont poursuivi de concert, en 2020, les travaux de transition numérique de la procédure pénale. L’enjeu majeur de cette démarche est de rendre la justice pénale plus efficace en la modernisant grâce à l’abandon du papier et de la signature manuscrite, depuis l’acte d’enquête initial jusqu’à l’exécution de la peine.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Justice judiciaire Programme n° 166 BILAN STRATÉGIQUE PLR 2020 -->
 
 La fin de l’année 2020 a été marquée par le lancement de la première vague de déploiement PPN, le traitement des 1er « Petits X » nativement numériques, au sein de 4 tribunaux judiciaires. A horizon 2022, les procédures pénales seront intégralement transmises de façon numérique, permettant leur exploitation et leur consultation en temps réel.
 
@@ -844,7 +825,6 @@ Les échanges ont eu pour objectif, tout au long de l’année 2020, de définir
 ### INDICATEUR 3.4 Satisfaction sur la qualité de l'accueil dans les tribunaux
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 29 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -893,7 +873,6 @@ Pour les délais 2020, Tribunaux judiciaires/ Contentieux de la protection / Div
 Il est à préciser que les délais antérieurs à 2020, pour lesquels les tribunaux judiciaires n’existaient pas, ont été calculés à partir de la moyenne des délais antérieurs des tribunaux de grande instance et des tribunaux d’instance.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### INDICATEUR 1.2 – Pourcentage des juridictions dépassant de 15 % le délai moyen de traitement (cible) des procédures civiles
 
@@ -963,7 +942,6 @@ Pour les convocations par officier de police judiciaire devant le tribunal corre
 La part des COPJ traitées dans un délai inférieur à 6 mois correspond au rapport entre les COPJ traitées dans un délai inférieur à 6 mois dans l’année N sur l’ensemble des COPJ traitées sur l’année N.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 31 -->
 
 Juges des enfants et tribunaux pour enfants : délai calculé entre la saisine de la juridiction (arrivée au Parquet) et le jugement. Crimes des mineurs de 15 ans et moins (jugés par le tribunal pour enfants), délits et contraventions de 5e classe. Les cours d'assises des mineurs ne sont pas intégrées dans cet indicateur.
 
@@ -1014,7 +992,6 @@ Aussi, la forte baisse des affaires traitées par les juridictions induit de fai
 Ainsi on verra que dans certaines situations les stocks ont diminué mais le délai théorique augmente fortement ce qui n’est pas totalement cohérent.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### INDICATEUR 1.5 – Nombre d'affaires civiles traitées par magistrat du siège
 
@@ -1080,7 +1057,6 @@ Cours d’appel : activité issue des cadres des parquets (numérateur) et ETPT
 Pour les tribunaux judiciaires : Données d’activité issues de l’infocentre SID Pharos, ETPT issus de l’enquête déclarative annuelle disponible seulement en juin de N+1 (dénominateur).
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 33 -->
 
 Mode de de calcul :
 
@@ -1145,7 +1121,6 @@ Pour les tribunaux judiciaires : Avant 2020, calcul par agrégation des activit
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Commentaires techniques
 
@@ -1182,7 +1157,6 @@ On notera que le nombre des pourvois en cours au 31 décembre baisse pour la tro
 Comme indiqué lors du rapport annuel de performance 2019, malgré la baisse importante de l’effectif des magistrats du siège observé depuis 2018, corrélée à un important turn-over des magistrats, les efforts consentis, dans un contexte particulièrement difficile ont permis de limiter la dégradation pressentie de cet indicateur.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 35 -->
 
 Dans le détail, l’allongement du délai de traitement de plus d’un mois constaté en 2020, outre la situation sanitaire, est aussi lié à plusieurs facteurs déterminants exposés ci-après :
 
@@ -1213,7 +1187,6 @@ Ainsi, malgré une nouvelle baisse intéressante, la structure du stock reste ma
 Deux contentieux affichent des situations préoccupantes. Le stock en matière de droit social (42 % du stock global) voit son âge moyen croître de +3,2 mois (19,1 mois c/ 15,9 mois), et représente désormais 8 mois de l’âge moyen du stock global (17 mois), pour 6,7 mois en 2019 soit une augmentation de +1,3 mois de ce contentieux dans l’âge moyen du stock des cours d’appel. La part des affaires de plus de 12 mois atteint 65 % pour 55 % les années précédentes.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Le droit des contrats (3,6 mois de l’âge moyen du stock soit +0.5 mois), voit également la part des affaires de plus de 12 mois augmenter significativement (59 % /+12 points).
 
@@ -1242,7 +1215,6 @@ Et plus récemment le décret n° 2017-891 du 6 mai 2017 relatif aux exceptions
 Ces évolutions procédurales ne produisent pas encore l’ensemble des effets attendus en termes de réduction des délais de traitement. Les situations des cours d’appel se sont détériorées sur les trois dernières années, notamment les stocks et leur âge sans cesse croissants, et demandent des efforts sur plusieurs années pour améliorer la situation
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 37 -->
 
 ### 1.1.3 Tribunaux judiciaires
 
@@ -1281,7 +1253,6 @@ Ainsi, la rationalisation du traitement des affaires, induit par la loi de progr
 Le plan de recrutement, en fin d’année 2020, de plus de 600 contractuels de catégories A et B, et de 151 juristes assistants, dans le cadre du renforcement de la justice de proximité en matière pénale, va permettre de recentrer les greffiers sur les activités essentielles au bon traitement des affaires (audiencement, participation aux audiences, mise en forme des jugements, transmission des jugements, etc.) et participer ainsi à un retour vers un fonctionnement amélioré du traitement des affaires en 2021.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Dans le même ordre d’idée, courant février 2021, le garde des Sceaux a mis en place un groupe de travail ayant pour objectif de réfléchir à des modes de traitement innovants des affaires, civiles et pénales, afin de pouvoir résorber les stocks issus de la période de crise sanitaire.
 
@@ -1316,7 +1287,6 @@ Le contentieux de la protection est désormais une activité clairement identifi
 Auparavant, cette activité était de la compétence des tribunaux d’instance. Désormais, cette activité relève de la compétence conjointe des tribunaux judiciaires et des tribunaux de proximité, et elle est confiée aux juges du contentieux et de la protection, qui se substituent aux juges d’instance.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 39 -->
 
 Comme pour l’ensemble des contentieux, le délai affiché en 2020 est en forte augmentation, passant de 6,3 mois à 7,9 mois.
 
@@ -1349,7 +1319,6 @@ Pour autant, il convient d’être vigilant sur cette activité car les constats
 Données non disponibles. La mesure de l’indicateur étant annuelle, celle-ci n'est consolidée et disponible qu'au mois de juin de l'année n+1.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### 1.2 Pourcentage des juridictions dépassant de 15 % le délai moyen de traitement (cible) des procédures civiles
 
@@ -1390,7 +1359,6 @@ Pour mémoire, de nombreuses dispositions de la loi n° 2016-731 du 3 juin 2016 
 La loi précitée a aussi donné compétence aux premiers présidents de cours d’appel en matière de désignation de cours d’assises d’appel et non plus à la chambre criminelle. Le nombre d’arrêts rendus en cette matière a donc été divisé par deux depuis 2016 alors que ces affaires étaient jugées en un mois en moyenne. Ces nouvelles dispositions ont ainsi un effet sur le délai moyen de traitement des affaires terminées par un arrêt.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 41 -->
 
 En 2020, le délai moyen existant entre la date d’enregistrement du pourvoi et la date de décision mettant fin à l’instance, pour toutes les affaires audiencées devant la chambre criminelle et terminées par un arrêt dans l’année (ne sont donc pas comptabilisées, les affaires terminées par une ordonnance du président de la chambre criminelle) s’allonge de 20 jours par rapport à la réalisation 2019 (251) pour atteindre 271 jours, situation à laquelle la crise sanitaire n’est pas étrangère, malgré les mesures prises dans le cadre du plan de continuité d’activité, pour traiter les urgences. A titre indicatif, si l’on prend en compte l’intégralité des pourvois, le délai moyen de traitement s’élève à un peu plus de 5 mois (175 jours).
 
@@ -1421,7 +1389,6 @@ Si la crise sanitaire a privé les juridictions d’une partie importante de leu
 Pour autant, à la date d’entrée en vigueur de la réforme, la situation des stocks sera moins favorable qu’elle n’aurait dû l’être, ce qui obligera à gérer pendant une période plus longue, et donc plus pénalisante pour les tribunaux, les procédures sous deux régimes distincts.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Quoi qu’il en soit, la réforme porte en elle les conditions d’un traitement plus rapide des dossiers, dans l’intérêt du mineur, avec, notamment, la suppression de la procédure d’instruction devant le juge des enfants au profit d’un jugement plus rapide devant le juge des enfants ou le tribunal pour enfants.
 
@@ -1468,7 +1435,6 @@ Le délai théorique d’écoulement affiche une hausse de +9,7 mois.
 Si les conseils des prud’hommes avaient pu traiter un nombre d’affaires équivalent à celui de 2019, ce délai théorique afficherait une hausse plus modérée, soit 17,3 mois (+1,6 mois).
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 43 -->
 
 ### 1.4.4 Cour d’assises
 
@@ -1501,7 +1467,6 @@ Comme il a déjà été indiqué dans les rapports précédents, l’indicateur 
 La diminution des pourvois sur l’année 2020 impacte cet indicateur également. Cette baisse des dossiers pour le pénal est de moins 3,5 % contre 20 % pour le civil.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Il convient de souligner que les enregistrements des dossiers par le greffe ont été perturbés par le contexte de la crise sanitaire comme évoqué précédemment. La dématérialisation de la procédure civile a permis, avec les dotations progressives d’équipements informatiques des greffiers des chambres civiles, d’assurer la continuité des procédures urgentes pendant le premier confinement puis de reprendre une activité quasi-normale à partir du mois de juillet et de combler les retards d’enregistrement des pourvois en septembre. Les prévisions annoncées lors de la remise du rapport annuel de performance de 2019 qui ont tenu compte du contexte sanitaire sont confirmées dans leur réalisation en 2020.
 
@@ -1551,7 +1516,6 @@ Taux de rappels à la loi par délégué du procureur de la république  : nomb
 La mesure de l’indicateur est annuelle : une mesure provisoire en février n+1 et une mesure définitive en juin n+1.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 45 -->
 
 ### INDICATEUR 2.2 – Taux de peines alternatives à l'emprisonnement ferme
 
@@ -1603,7 +1567,6 @@ Dénominateur à 6 mois année N : Nombre de peines devenues exécutoires entre
 Numérateur à 1 an année N : Nombre de peines devenues exécutoires en N-1, mises à exécution dans les 12 premiers mois suivant la date à laquelle la peine est devenue exécutoire.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Dénominateur à 1 an année N : Nombre de peines devenues exécutoires en N-1.
 
@@ -1655,7 +1618,6 @@ Lorsque c’était possible, ce classement s’est orienté vers une procédure 
 L’année 2020 marque ainsi une très forte baisse des poursuites (-17 %) mais une baisse moins importante des procédures alternatives (-11 %) et, parmi elles, une baisse plus importante des mesures dites qualitatives (-27 % pour les stages, -29 % pour les médiations ou orientations vers des structures sanitaires ou sociales).
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 47 -->
 
 A l’inverse, la part des rappels à la loi par OPJ s’est fortement accrue au détriment des autres mesures ou des rappels à la loi par délégué du procureur pour les motifs, notamment sanitaires, précités.
 
@@ -1686,7 +1648,6 @@ Le ministère de la justice a souhaité en 2020 que des mesures soient prises po
 Des renforts en postes de délégué du procureur, juristes assistants et contractuels de catégorie B sont mis à disposition des parquets, et les crédits pour les vacations des délégués du procureur ont été augmentés. Outre un recours accru aux alternatives, ces moyens renforcés vont permettre d’augmenter dans celles-ci la part des rappels à la loi par délégués et des mesures alternatives les plus qualitatives (composition pénale, médiation, réparations-mineurs, stage de prévention ou de sensibilisation, injonctions thérapeutiques, etc.).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### 2.1.6 Taux de rappels à la loi par délégué du procureur de la république
 
@@ -1717,7 +1678,6 @@ Cependant, la baisse de l’activité, ainsi que les efforts produits pour rédu
 Par ailleurs, la mise en place des travaux d’intérêt général a été fortement perturbée par la crise sanitaire. A partir du mois de mars 2020 les services pénitentiaires d’insertion et de probation ainsi que les centres accueillant les condamnés n’ont pas pu fonctionner. Cette situation a globalement réduit le recours à cette mesure sur tout le premier semestre 2020, avant d’être remise en œuvre progressivement sur le second semestre. L’agence nationale pour le travail d’intérêt général créé en 2019 doit permettre d’augmenter le nombre de centres dédiés à cette mesure et favoriser le travail de placement par tous les acteurs qui auront connaissance, en temps réel, des places disponibles dans les centres d’accueil.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 49 -->
 
 En outre, la détention à domicile sous surveillance électronique (en tant que peine ou aménagement de peine) n’a pas pu être pleinement mise en place au regard des règles sanitaires limitant significativement les possibilités de poses des bracelets électroniques, En définitive, le taux de peines alternatives a perdu 0,5 point cette année. La diminution de ce taux, dans des proportions très modérées, est donc relativement positive.
 
@@ -1742,7 +1702,6 @@ En matière de peines d’emprisonnement ferme contradictoire à signifier (ou i
 Si d’une manière générale l’exécution des peines a été ralentie sur le premier semestre 2020, la trajectoire 2020-2023 poursuit l’objectif d’amélioration des taux de mise à exécution des peines.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### 2.4 Délai de mise à exécution des peines d'emprisonnement ferme ou en partie ferme
 
@@ -1779,7 +1738,6 @@ Source des données :
 Logiciel de suivi budgétaire et données d’activité issues du Système d’Information Décisionnel (SID).
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 51 -->
 
 Mode de calcul :
 
@@ -1836,7 +1794,6 @@ Mode de calcul :
 Nombre d’affaires conciliées rapporté au nombre de saisines des conciliateurs.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### INDICATEUR 3.4 – Satisfaction sur la qualité de l'accueil dans les tribunaux
 
@@ -1879,7 +1836,6 @@ Les résultats de l’enquête réalisée auprès des conciliateurs sont attendu
 Les résultats de l’enquête de satisfaction ne sont pas disponibles à ce stade.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Justice judiciaire Programme n° 166 53 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -1912,7 +1868,6 @@ Les résultats de l’enquête de satisfaction ne sont pas disponibles à ce sta
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Justice judiciaire Programme n° 166 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p054-t192 pages=54 lignes="Prévision LFI 2020|Consommation 2020" -->
 - **Titre** : 2020 / CRÉDITS DE PAIEMENT
@@ -1941,7 +1896,6 @@ Les résultats de l’enquête de satisfaction ne sont pas disponibles à ce sta
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Justice judiciaire Programme n° 166 55 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1992,7 +1946,6 @@ Les résultats de l’enquête de satisfaction ne sont pas disponibles à ce sta
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Justice judiciaire Programme n° 166 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p056-t226 pages=56 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2032,7 +1985,6 @@ Les résultats de l’enquête de satisfaction ne sont pas disponibles à ce sta
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Justice judiciaire Programme n° 166 57 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2077,7 +2029,6 @@ Les résultats de l’enquête de satisfaction ne sont pas disponibles à ce sta
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Justice judiciaire Programme n° 166 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p058-t136 pages=58 -->
 - **Titre** : ARRÊTÉS DE REPORT D'AENE
@@ -2126,7 +2077,6 @@ Les résultats de l’enquête de satisfaction ne sont pas disponibles à ce sta
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Justice judiciaire Programme n° 166 59 -->
 
 <!-- tableau id=p059-t136 pages=59 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -2146,7 +2096,6 @@ Les résultats de l’enquête de satisfaction ne sont pas disponibles à ce sta
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2199,7 +2148,6 @@ Après prise en compte des mouvements réglementaires (report de 0,14 M€, tra
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 61 -->
 
 ### ÉLÉMENTS NOTABLES
 
@@ -2238,7 +2186,6 @@ Les AE affectées en 2020, représentent, au titre des opérations les plus sign
 - 69,2 M€ consacrés à la poursuite de travaux ou d’études en cours afférents aux opérations suivies en services déconcentrés par les départements immobiliers.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 La consommation en CP s'inscrit en baisse de 6 % par rapport à 2019. L'exécution des CP s'est opérée de la manière suivante :
 
@@ -2285,7 +2232,6 @@ La loi n°2020-1473 du 30 novembre 2020 de finances rectificative pour 2020 a an
 - 0,4 M€ en AE et en CP au titre de la brique de budgétisation "ENM".
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 63 -->
 
 ### DÉCRETS DE TRANSFERT
 
@@ -2335,7 +2281,6 @@ Le tableau suivant présente les rattachements prévus dans le projet annuel de 
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p064-t422 pages=64 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -2361,7 +2306,6 @@ Le montant de la réserve de précaution initiale s’élevait à 48,3 M€ en 
 La modification de la réserve de précaution initiale résulte du mouvement de dégel intervenu le 18 novembre 2020 pour un montant de 13,9 M€ en AE et 22,1 M€ en CP, au profit des frais de justice.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 65 -->
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -2413,7 +2357,6 @@ Les mesures de périmètre et de transfert s'élèvent au total à 124 ETPT, don
 - -4 ETPT de catégorie B (2 greffiers et 2 administratifs) au profit du programme 310 dans le cadre de régularisations administratives. Deux emplois de catégorie B ont ainsi été créés pour la cellule "distinctions honorifiques" dans le cadre de la réorganisation du secrétariat général.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 - -2 ETPT de catégorie A au profit du programme 176 "Police nationale" dans le cadre de la montée en puissance du service technique de captation judiciaire.
 
@@ -2464,7 +2407,6 @@ La consommation du plafond d'autorisation d'emplois est également en deçà des
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 67 -->
 
 Le schéma d'emplois de la LFI était initialement fixé à 384 ETP, dont 100 emplois de greffiers recrutés par anticipation en 2019. 764 ETP ont été obtenus en gestion au titre du renforcement de la justice de proximité, portant le schéma d'emplois de référence pour 2020 à 1 048 ETP.
 
@@ -2509,7 +2451,6 @@ La catégorie "opérateurs" correspond aux auditeurs de justice de l'école nati
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### RECENSEMENT DU NOMBRE D'APPRENTIS
 
@@ -2547,7 +2488,6 @@ Le calcul en ETP de l’effectif gérant exclut le temps passé par les opérati
 Concernant la formation, 73 fonctionnaires ont été recensés dans les services locaux, il s’agit des responsables de la gestion de la formation ainsi que de leurs adjoints et des personnels du secrétariat. De même, les gestionnaires ministériels (2) et les magistrats délégués à la formation (38) ont été comptabilisés. Leur temps de travail consacré à l’organisation de la formation a été retenu à hauteur de 100 % pour les coordonnateurs régionaux et de 40 % pour les magistrats délégués à la formation.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 69 -->
 
 ### EFFECTIFS GÉRÉS
 
@@ -2621,7 +2561,6 @@ Parmi les dépenses de prestations sociales (9,9 M€), le versement de l'alloc
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Le socle d’exécution est supérieur de 2,76 M€ aux prévisions en raison notamment d’une exécution 2019 des dépenses CPH supérieure de 7,3 M€ aux prévisions, augmentation compensée partiellement par une moindre dépense au titre des agents non titulaires, apprentis et interprètes.
 
@@ -2646,7 +2585,6 @@ L’écart de – 2,51 M€ se décline :
 - en un impact du schéma d’emploi 2020 de + 11,39 M€ correspondant à 1 001 créations d’emplois (212 + 789 au titre de la justice de proximité), soit un écart de + 4,67 M€ par rapport à la LFI. Ce différentiel s’explique par la mise en œuvre des recrutements au titre de la justice de proximité mais également par des sorties plus tardives sur la plupart des catégories.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 71 -->
 
 ### Les mesures générales (0,06 M€) correspondent :
 
@@ -2701,7 +2639,6 @@ Le taux de GVT sur lequel était fondée la LFI 2020 était estimé à 2,54 %. 
 - le remboursement de la rémunération des agents du service de la protection pour un montant de 0,48 M€, à socler (non prévu en LFI).
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p072-t136 pages=72 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -2745,7 +2682,6 @@ La mesure prime antiterroriste, non prévue en LFI, correspond à l'extension de
 L'action sociale de la mission "Justice" est entièrement financée par le programme 310 " Conduite et pilotage de la politique de la justice".
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 73 -->
 
 ### COÛTS SYNTHÉTIQUES
 
@@ -2796,7 +2732,6 @@ L’augmentation de la SUN globale par rapport à 2019 (+ 9 235 m²) découle de
 L'entretien courant intègre les petits travaux de réparation conduits au niveau déconcentré. En 2020 son coût s'établit à 46 M€ en AE et 46,9 M€ en CP. Il est en légère baisse par rapport à 2019 (48,9 M€ en AE et 49,6 M€ en CP) en raison de la révision des enjeux immobiliers en période de crise sanitaire.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### Entretien lourd
 
@@ -2816,7 +2751,6 @@ La valeur du parc immobilier des services judiciaires est inscrite à l’actif 
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 75 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -2844,7 +2778,6 @@ En 2020, un montant de 1,86 M€ en AE a été engagé au titre de la part fina
 S’agissant des travaux complémentaires menés dans le cadre de fiches modificatives (FM) au contrat de partenariat, une première enveloppe de 0,6 M€ a été ouverte en 2020 en complément du compte de réserve prévu à cet effet dans le contrat.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p076-t150 pages=76 lignes=AE|CP -->
 - **Titre** : MARCHÉ DE PARTENARIAT / CONSTRUCTION DU NOUVEAU PALAIS DE JUSTICE DE PARIS
@@ -2874,7 +2807,6 @@ S’agissant des crédits de paiements, les redevances du contrat de partenariat
 Dans le cadre du contrat de partenariat du tribunal de Paris, des travaux complémentaires sont apparus nécessaires, en particulier relatifs au renforcement des dispositifs de sûreté et de sécurité ainsi qu’à des adaptations fonctionnelles des juridictions. L’ampleur de ces modifications induit un coût supérieur au montant du compte de réserve prévu à cet effet dans le cadre du contrat (9 M€). En conséquence, une première enveloppe budgétaire de 25 M€ a été ouverte, dès 2016, en complément du compte de réserve. Cette enveloppe a été abondée d’un montant supplémentaire de 3 M€ en 2019 et de 2,57 M€ en 2020. Ces travaux complémentaires font l’objet de fiches modificatives (FM) au contrat de partenariat et les paiements correspondants sont effectués mensuellement en fonction de l’avancement des travaux. En 2020, le montant des CP consommés au titre des fiches modificatives s’élève à 2,60 M€.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 77 -->
 
 <!-- tableau id=p077-t190 pages=77 -->
 |  |  | Exécution 2018 | Exécution 2019 | Exécution 2020 |
@@ -2884,7 +2816,6 @@ Dans le cadre du contrat de partenariat du tribunal de Paris, des travaux compl�
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p078-t157 pages=78 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2923,7 +2854,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 Un montant de 276,8 M€ de crédits de paiement 2020 a permis de couvrir des engagements juridiques, des années antérieures. Cela représente 25,2 % des crédits hors-titre 2 consommés sur le programme166. Cette part est en baisse par rapport au taux constaté en 2019 (22 %) et retrouve un niveau identique à 2018.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 79 -->
 
 ### Frais de justice
 
@@ -2972,7 +2902,6 @@ Le montant des restes à payer est évalué à 160,8 M€, en diminution de 11�
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### Immobilier propriétaire
 
@@ -2993,7 +2922,6 @@ Dans le cadre de l’exécution des contrats de partenariat, la personne publiqu
 Il convient de souligner qu’une partie de ces AE, évaluée à 229 M€ (4 M€ pour le contrat de partenariat du palais de justice de Caen, 225 M€ pour celui du tribunal de Paris) n’ont pas vocation, en principe, à faire l’objet d’une couverture effective en CP. En effet, en raison des caractéristiques spécifiques des contrats de partenariat, l’engagement ferme initial en AE comprend une indemnité de dédit qui diminue au fur et à mesure de l’exécution du contrat. S’agissant du palais de justice de Caen, la prise de possession est intervenue le 15 juillet 2015. Dans le cadre de ce contrat de partenariat, les retraitements effectués annuellement, au titre de l’indemnité de dédit, depuis la prise de possession représentent un montant cumulé de -0,67 M€ en AE, portant le solde engagé au titre de la part « investissement » à 39,4 M€. S’agissant du contrat de partenariat du Tribunal de Paris, dont la prise de possession est intervenue le 11 août 2017, le retraitement au titre de l’indemnité de dédit, actualisée dans le cadre du refinancement du contrat réalisé en 2019, sera mis en œuvre à compter de l’année 2021.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 81 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3035,7 +2963,6 @@ Concernant les affaires terminées, suivant de très près la courbe des affaire
 Les frais de justice commerciale concernent essentiellement les frais avancés par le Trésor dans le cadre des procédures collectives en cas d’impécuniosité du débiteur. Il s’agit des frais des greffiers de commerce, d’huissiers de justice, d’avocats, de publication et de techniciens.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 La dépense en frais de justice commerciale s’avère fluctuante, faisant suite à une nette diminution de 21,5 % entre 2017 (37 M€) et 2018 (29 M€) puis d’une augmentation de 8,1 % en 2019 (31,4 M€), elle s’inscrit en baisse de 4,2 % en 2020 et s’établit à 30 M€. L'évolution porte principalement sur les taxes, redevances et émoluments des greffiers de commerce qui représentent 69 % de la dépense de frais de justice commerciale et s’inscrit en baisse de 5,5  % (20,7 M€, contre 21,9 M€ en 2019). L'impact des restrictions sanitaires se fait ici sentir sur la justice commerciale.
 
@@ -3077,7 +3004,6 @@ Par ailleurs, le montant des honoraires d’enquêtes sociales au civil diminue 
 La dépense afférente aux frais de justice en matière pénale est en hausse de 3,2 % et s’établit à 495,8 M€ contre à 480,2 M€ en 2019, elle demeure prédominante et représente 91,1 % de la dépense totale en frais de justice.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 83 -->
 
 Si l’impact de la crise sanitaire, entraînant un ralentissement de l’activité pénale (baisse du nombre d’affaires poursuivables évaluée à -12 % sur les 9 premiers mois de l’année 2020) a pu être perçu au niveau des frais de procédure (-17 %), des frais d’intermédiaires (-5 %) et rétributions des auxiliaires de justice (-0,5 M€ enregistré sur les services d'un huissier soit une baisse de 17 %), l’essentiel de la dépense a suivi un rythme soutenu.
 
@@ -3112,7 +3038,6 @@ La dépense évolue de 25,2 M€ en 2019 à 27,5 M€ en 2020, soit une hausse
 Sur ce segment, un effet conjoncturel du contexte sanitaire peut se lire sur la structure de la dépense. En effet, les dépenses relatives à la troisième voie ont diminué de 1,4 M€ (-15 %) alors que celles en matière de contrôle judiciaire ont connu une hausse de 3,6 M€ (+23 %).
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### S'agissant des interceptions judiciaires
 
@@ -3150,7 +3075,6 @@ Ses moyens en fonctionnement courant sont inscrits sur l'action support du progr
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 85 -->
 
 ### ACTION
 
@@ -3199,7 +3123,6 @@ Sont imputés à ce titre les moyens qui ne se rattachent directement à aucune 
 - Les crédits d’investissement pour la réalisation et l’entretien des bâtiments judiciaires supportés par le BOP immobilier dont le secrétariat général du ministère est responsable ;
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 - Les dépenses d’intervention relatives aux subventions allouées au Conseil national des barreaux (CNB) et à la Fédération des conciliateurs de France.
 
@@ -3246,7 +3169,6 @@ Le retrait de la consommation porte particulièrement sur les dépenses d’affr
 S'agissant des dépenses de pilotage, les réparations civiles payées par le BOP central sont en diminution de 2,3  M€ par rapport à l'exercice précédent. La gestion 2020 a ici été moins impactée par des décisions de justice impliquant réparations. Par ailleurs, les frais de représentation ont subi une inflexion (-0,4 M€) qu’il est possible de rattacher au contexte sanitaire au vu des restrictions entravant les actions de communication.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 87 -->
 
 En revanche, la dépense informatique, en forte hausse (+40 % par rapport à 2019), a été marquée par l’acquisition massive d’ultra-portables afin de permettre la continuité de service dans un contexte sanitaire de crise, dans lequel le télétravail doit être privilégié.
 
@@ -3288,7 +3210,6 @@ Les dépenses d'investissement portent sur les investissements autres qu'immobil
 Les dépenses de l'occupant concernent également les investissements, autres qu'immobiliers au profit du propriétaire, réalisés par les cours d'appel comme les rénovations de locaux par exemple.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### Immobilier propriétaire
 
@@ -3313,7 +3234,6 @@ S’agissant des opérations menées par l’APIJ, un montant de 362,5 M€ a �
 S’agissant des opérations déconcentrées, la consommation d’AE en titre 5 s’est élevée à 93,8  M€. Peuvent être cités, parmi les engagements réalisés les plus importants ceux portant sur la rénovation des façades de Dijon, la restructuration du tribunal judiciaire de Vienne, l’opération de regroupement des juridictions de Pau sur un site unique, la réfection du clos et couvert du tribunal judiciaire de Bobigny et la construction du tribunal de Manosque.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 89 -->
 
 Enfin, en ce qui concerne les contrats de partenariat, la consommation d’AE s’est élevée à 3,5  M€, répartie comme suit :
 
@@ -3350,7 +3270,6 @@ Les dépenses d'intervention (1,7 M€) correspondent aux subventions attribué
 Par ailleurs, un transfert de 0,025 M€ aux collectivités territoriales a été opéré en 2020. Il correspond au solde, initialement prévu en 2019, de la participation aux travaux de construction du palais de justice de Martigues suite à un appel de fonds d'Aix-Marseille Métropole.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -3401,7 +3320,6 @@ Cette dépense correspond au paiement de la subvention pour charges de service p
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 91 -->
 
 ### ACTION
 
@@ -3431,7 +3349,6 @@ L'action porte sur la mise en œuvre de la politique de l'accès au droit et à 
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -3484,7 +3401,6 @@ L’exécution 2020 s’est portée à 31,56 M€ suite à une minoration de 1,
 La sous-consommation des emplois sous plafond est liée pour partie au cumul des temps partiels mais d'un manière générale les recrutements prévus ont été décalés dans le temps en raison de la crise sanitaire.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Justice judiciaire Programme n° 166 93 -->
 
 ## OPÉRATEURS
 
@@ -3519,7 +3435,6 @@ Le total des recettes s’élève à 33,1 M€, La subvention pour charges de s
 Le solde budgétaire, différence entre les recettes et les crédits de paiement, s’élève en 2020 à 2,4 M€ (il était déficitaire de -0,7 M€ en 2019). Ce solde budgétaire excédentaire s’explique par la baisse des dépenses induites par la crise sanitaire, malgré les reprogrammations en BR2 et la minoration du versement de la subvention de 1,2  M€. Ce solde excédentaire est très différent des prévisions en budget initial et rectificatifs qui prévoyaient respectivement un solde déficitaire de -3,5 M€ et de -0,2 M€.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Justice judiciaire Programme n° 166 OPÉRATEURS PLR 2020 -->
 
 ### ANALYSE PAR ACTIONS
 
@@ -3563,7 +3478,6 @@ En 2018 et 2019, la subvention pour charges de service public a été notifiée
 Pour 2020, la subvention a été portée à 32 763 380 € pour prendre en compte la création de deux emplois supplémentaires au département international et la revalorisation des indemnités versées aux directeurs de centres de stages. En fonction du niveau de consommation et de l’impact de la crise sanitaire, une minoration de 1  200 000 € a été effectuée sur le sur le solde de la subvention suite à un dialogue budgétaire avec l'établissement.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Justice judiciaire Programme n° 166 95 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -3617,7 +3531,6 @@ D'autre part, la crise sanitaire a fortement impacté les dépenses de l’étab
 Le fonds de roulement a ainsi été abondé de 1,8 M€, alors qu'initialement il était prévu une diminution de l'ordre de 3,5 M€. In fine, le fonds de roulement de l'école s'établit à 9,3 M€ représentant 3,5 mois de fonctionnement et sa trésorerie à 11,6 M€.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Justice judiciaire Programme n° 166 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p096-t177 pages=96 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -3682,7 +3595,6 @@ Le fonds de roulement a ainsi été abondé de 1,8 M€, alors qu'initialement 
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Justice judiciaire Programme n° 166 97 -->
 
 <!-- tableau id=p097-t334 pages=97 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3724,7 +3636,6 @@ Le fonds de roulement a ainsi été abondé de 1,8 M€, alors qu'initialement 
 Le solde budgétaire  excédentaire s’explique par la baisse des dépenses induites par la crise sanitaire, malgré les reprogrammations du BR2 et la minoration du versement de la subvention de 1,2 M€.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Justice judiciaire Programme n° 166 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p098-t136 pages=98 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3757,7 +3668,6 @@ La sous-consommation des emplois sous plafond est liée pour partie au cumul des
 ## ADMINISTRATION PÉNITENTIAIRE
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Administration pénitentiaire Programme n° 107 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3786,7 +3696,6 @@ En effet, depuis que l’épidémie de covid-19 a pris de l’ampleur en France 
 Ainsi, au 1er janvier 2021, 62 673 personnes étaient détenues en France contre 70 739 au 1 er janvier 2020, soit une densité carcérale globale de 103,4 % pour l’ensemble des établissements et de 119,4 % pour les maisons d’arrêt. Entre la mi-mars et la mi-mai 2020, la population pénale a diminué de 13 082 détenus, soit 4 614 prévenus et 8 468 condamnés, passant d’un point haut de 72 575 détenus au 16 mars à un point bas historique à 58 886 détenus au 21 mai 2020.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2020 BILAN STRATÉGIQUE Administration pénitentiaire Programme n° 107 101 -->
 
 Cette évolution de la densité carcérale en France crée une situation inédite dans un contexte où la politique de développement des alternatives à la détention, notamment aux peines inférieures à 1 an, portée par la loi n° 2019-222 du 23 mars 2019 de programmation 2018-2022 et de réforme pour la Justice est entrée en vigueur dans l’ensemble de ces dispositions depuis le 24 mars 2020.
 
@@ -3813,7 +3722,6 @@ La DAP disposera ainsi de 486 places dédiées à ces profils au printemps 2021.
 Par ailleurs, conformément au plan national de prévention de la radicalisation du 23 février 2018, des centres de prise en charge individualisée pour personnes radicalisées sous main de justice (PAIRS) ont ouvert à Paris et Marseille en 2018 et à Lyon et Lille en 2019. Ces dispositifs offrent une prise en charge supplémentaire, en milieu ouvert, pour le désengagement de la radicalisation violente, en permettant un accompagnement global et individuel vers la sortie du désengagement de l’idéologie violente par l’identification des facteurs ayant conduit au basculement ainsi que des points de rupture. Le dispositif offre un suivi global, grâce à une prise en charge pluridisciplinaire (psycho-sociale, psychologique, socio-professionnelle, interculturelle et religieuse), et individualisée, permettant un accompagnement modulé en fonction de la personne (de 3h à 20h par semaine avec possibilité d’hébergement en diffus) et évolutif au cours du suivi. La coordination mise en œuvre dans le cadre de ces centres de jour mobilise l’ensemble des acteurs au bénéfice de la réaffiliation des personnes suivies. Avec 4 centres, le dispositif offre une capacité d’accueil de 125 places. Le périmètre d’intervention initialement prévu dans un rayon de 100 km du centre et/ou 1h30 de transport en commun a été élargi en octobre 2020 à 300 km et/ou 3h de transport par voie d’avenant au marché public. Ce dispositif a fait l’objet d’une première évaluation indépendante par l’IFRI, dont les conclusions ont été rendues publiques début 2021.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Administration pénitentiaire Programme n° 107 BILAN STRATÉGIQUE PLR 2020 -->
 
 Depuis le 15 juin 2019, le renseignement pénitentiaire est structuré sous la forme d’un service à compétence nationale, le service national du renseignement pénitentiaire (SNRP), placé sous l’autorité directe du directeur de l’administration pénitentiaire. Il est désormais organisé sur trois niveaux : un échelon central, dix cellules interrégionales du renseignement pénitentiaire (CIRP) et des délégations locales du renseignement pénitentiaire (DLRP) en établissement. Au 1er février 2021, le SNRP compte 330 emplois, incluant deux officiers de liaison issus de services partenaires du ministère de l’Intérieur. Des correspondants locaux du renseignement pénitentiaire (CLRP), au nombre de 154 en établissements et 79 en services pénitentiaires d’insertion et de probation, contribuent également aux missions du SNRP.
 
@@ -3828,7 +3736,6 @@ Au-delà des priorités données à la lutte contre le terrorisme et au conforte
 Les nouveaux systèmes de détection et de neutralisation des communications illicites sont actuellement déployés dans 6 établissements : maisons d’arrêt de Paris-la-Santé et Osny, centre de détention de Montmédy, maisons centrales de Vendin-Le-Vieil et Condé-sur-Sarthe et centre pénitentiaire de Moulins. 7 établissements sont actuellement en cours de déploiement : centre de détention de Villenauxe-la-Grande, centres pénitentiaires de Toulouse-Seysses, Marseille-Baumettes, Orléans-Saran, Lille-Sequedin, Rennes-Vezin et Toulon. L’installation du brouillage débutera prochainement dans 6 nouveaux établissements : maison d’arrêt de Draguignan, centre de détention de Tarascon, maison centrale de Saint-Maur, centres pénitentiaires de Bourg-en-Bresse, Aiton et Baie-Mahault. En raison de la crise sanitaire, les chantiers ont été suspendus jusqu’à l’été 2020.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2020 BILAN STRATÉGIQUE Administration pénitentiaire Programme n° 107 103 -->
 
 Concernant l’offre de téléphonie légale, l’administration pénitentiaire permet aux détenus, depuis 2019, l’accès à un service de téléphonie fixe et légale depuis leur cellule, à un coût tarifaire plus avantageux par rapport à l’ancienne délégation de service public (-35 % du prix pour les appels vers des fixes et -40 % pour des appels vers les mobiles), mais également à ceux pratiqués par les abonnements grand public de téléphonie fixe des opérateurs. L’objectif était d’équiper l’ensemble des établissements pénitentiaires (soit environ 53 000 cellules) pour 2021. A ce jour, 145 établissements pour près de 44 800 cellules bénéficient de la téléphonie en cellule. Le déploiement se poursuit actuellement à un rythme de croisière d’environ 3 000 cellules par mois, avec une fin prévisionnelle du déploiement au deuxième trimestre 2021, une fois résorbé le retard dû à la crise sanitaire.
 
@@ -3843,7 +3750,6 @@ S’agissant des moyens de communication internes aux établissements, l’admin
 Parallèlement, l’administration pénitentiaire continue d’œuvrer pour la lutte contre les violences. L’année 2019 a vu la refonte du régime disciplinaire pour réprimer plus sévèrement les auteurs de violences, mais aussi la mise en service des unités pour détenus violents (UDV) afin de créer un nouveau régime de détention au service d’une prise en charge spécifique des auteurs de violence : ces unités offrent les conditions d’une gestion sécurisée des publics difficiles, soit parce qu’ils sont susceptibles d’effectuer un passage à l’acte, soit parce qu’ils en ont déjà commis. La prise en charge, qui repose sur les principes d’individualisation et de progressivité, tant au regard des mesures de sécurité que du contenu du programme, se donne pour objectif de travailler sur le désengagement de la violence. Le déploiement de ces unités s’inscrit plus largement dans la politique globale de lutte contre les violences en détention, renforcée depuis 2017.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Administration pénitentiaire Programme n° 107 BILAN STRATÉGIQUE PLR 2020 -->
 
 Le décret n°2019-1504 du 30 décembre 2019 leur a donné un cadre réglementaire ; 7 unités ont été créées à ce jour à Lille-Sequedin, Strasbourg, Marseille, Châteaudun, Fleury-Mérogis, Rennes-Vezin et Toulouse-Seysses, pour un total de 59 places. 3 nouvelles UDV ouvriront en 2021 à Baie-Mahault, Lyon-Corbas et Uzerche.
 
@@ -3862,7 +3768,6 @@ La mise en œuvre de la réforme des peines mobilise fortement l’administratio
 La circulaire ministérielle du 20 mai 2020 relative à la mise en œuvre des dispositions relatives aux peines de la loi de programmation 2018-2022 préconise une politique volontariste de régulation carcérale. Elle invite à se saisir de la baisse inédite du nombre de détenus pour donner plein et entier effet aux dispositions de cette loi, dont le volet relatif aux peines est entré en vigueur le 24 mars 2020. Elle met ainsi l’accent sur le choix des peines pour leur redonner sens et efficacité et promeut les alternatives à la détention lorsqu’elles sont envisageables.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2020 BILAN STRATÉGIQUE Administration pénitentiaire Programme n° 107 105 -->
 
 En matière de prévention de la récidive et de promotion de la réinsertion, l’action des SPIP auprès des personnes détenues, dès leur entrée en détention avec l’élaboration de parcours d’exécution de peine construits, individualisés et progressifs jusqu’à une prise en charge en milieu ouvert, est essentielle. Les outils mis à disposition des SPIP ont été renforcés avec le déploiement du référentiel des pratiques opérationnelles (RPO), qui a débuté en 2018 dans l’ensemble des services par la formation des cadres. Cette doctrine, qui clarifie les modalités d’intervention notamment sur le plan de l’évaluation du public, s’appuie sur les règles européennes de probation, qui garantissent les obligations et droits fondamentaux de la personne prise en charge. L’année 2019 a été celle de l’accompagnement dans l’appropriation du référentiel de l’ensemble des professionnels en SPIP et de la sensibilisation des autorités judiciaires et chefs d’établissements. En raison de la crise sanitaire, les rencontres du comité national de suivi en charge de la bonne administration de ce déploiement n’ont pas pu se poursuivre en 2020.
 
@@ -3873,7 +3778,6 @@ Les activités sont fondamentales dans un parcours de détention pour préparer 
 Depuis la décentralisation de la formation professionnelle, cette compétence a été reprise par les régions. Par ailleurs, la création de l’Agence du travail d'intérêt général et de l'insertion professionnelle des personnes placées sous main de justice (ATIGIP) par le décret n°2018-1098 du 7 décembre 2018, vise, en complément des autres missions assignées, au développement de la formation professionnelle et de l’apprentissage. Par ailleurs, la direction de l’administration pénitentiaire maintient son action spécifique d’accompagnement à travers la mise en œuvre du programme personnalisé d’accompagnement à l’insertion professionnelle (PPAIP), une action d’orientation préalable à la construction de tout parcours de formation professionnelle. En 2020, le nombre d’heures de formation dispensées s’élève à 1 221 816 (89,03 % par les régions, 9,72 % par les partenaires privés et 1,25 % par le service de l’emploi pénitentiaire) dont 91,28 % sont rémunérées. Au total, environ 8,10 % des publics confiés au service public de la justice bénéficient d’une action de formation professionnelle en 2020 du fait du contexte. La situation sanitaire a fortement réduit le nombre de personnes détenues pouvant accéder à un dispositif de formation professionnelle. Lors des confinements du printemps et de l’automne 2020, les dispositifs de formation professionnelle en détention ont été stoppés et n’ont pu reprendre que partiellement, du fait des restrictions sanitaires et de la non reprise des enseignements de l’Éducation nationale.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Administration pénitentiaire Programme n° 107 BILAN STRATÉGIQUE PLR 2020 -->
 
 Malgré ce contexte peu favorable au développement de la formation, plusieurs chantiers ont été engagés, dont les effets pourront être mesurés en 2021 :
 
@@ -3900,7 +3804,6 @@ L’agence a déployé un réseau de référents territoriaux en charge, notamme
 Le service d’emploi pénitentiaire (SEP), rattaché à l’ATIGIP lors de sa création et dont il constitue un des trois services, a fait l’objet d’une profonde réorganisation. Un pôle d’organisation industrielle a notamment été créé et le service commercial repensé pour être davantage en capacité de se projeter vers les marchés et métiers porteurs en termes de réinsertion. 3 nouveaux ateliers ont été créés en 2020 et 5 autres le seront en 2021, portant la capacité annuelle moyenne d’emploi du SEP de 1 200 à 1 350 opérateurs.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2020 BILAN STRATÉGIQUE Administration pénitentiaire Programme n° 107 107 -->
 
 Par ailleurs, l’agence est dotée d’un outil numérique dédié au développement de la mesure de travail d’intérêt général. Cette plateforme numérique, dénommée TIG 360°, a pour objectifs de faciliter :
 
@@ -3925,7 +3828,6 @@ Concernant les portails détenu et agent, l'année 2020 a permis de finaliser le
 Le Président de la République a pris l’engagement de créer 7 000 places supplémentaires d’ici 2022 et 15 000 places à l’horizon 2027 afin d’atteindre notamment l’objectif de l’encellulement individuel dans les maisons d’arrêt, où la forte surpopulation dégrade la prise en charge des détenus et les conditions de travail des personnels pénitentiaires.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Administration pénitentiaire Programme n° 107 BILAN STRATÉGIQUE PLR 2020 -->
 
 Le programme immobilier, adossé à la loi de programmation pour la Justice, prévoit la construction de 49 établissements ; ces structures seront construites sur les territoires où les besoins sont les plus importants au regard du nombre actuel de places de détention et de la projection à dix ans de la population pénale. Il a également été tenu compte de l’impact de la réforme pénale, qui promeut les alternatives à l’incarcération pour les peines de moins d’un an en particulier.
 
@@ -3952,7 +3854,6 @@ Parallèlement, l’ATIGIP est porteur avec la DAP du projet InSERRE (innover p
 L’administration pénitentiaire s’est engagée il y a plus de 10 ans dans une démarche qualité visant à la labellisation des établissements. A ce titre, l’année 2020 a été marquée par la suspension des audits de mars à juin 2020 du fait du contexte sanitaire. Néanmoins, la démarche qualité a pu se poursuivre, avec une reprise des audits à compter du deuxième semestre 2020 et la réalisation de 57 audits sur l’ensemble de l’année 2020. Au 31 décembre 2020, 168 établissements étaient labellisés pour leur processus d’accueil des personnes détenues, parmi lesquels certains ont aussi obtenu le label pour un des trois nouveaux processus labellisés depuis 2015 : 57 établissements pour la prise en charge des personnes détenues sortantes, 130 établissements pour les personnes détenues placées au quartier disciplinaire et 76 établissements pour les personnes détenues placées au quartier d’isolement.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2020 BILAN STRATÉGIQUE Administration pénitentiaire Programme n° 107 109 -->
 
 L’administration pénitentiaire a également maintenu son engagement dans la lutte contre le suicide en milieu carcéral. Dans la continuité de l’expérimentation initiée en 2010, l’administration pénitentiaire a poursuivi le déploiement du dispositif de codétenus de soutien, formés dans 25 sites, afin de repérer et de soutenir les personnes détenues en situation de difficulté ou de souffrance, par leur écoute et leur proposition éventuelle de mise en relation avec les différents personnels et bénévoles. En outre, la généralisation de la dotation en coupe-liens pour les personnels de surveillance s’est progressivement mise en œuvre depuis la fin 2019, permettant aux agents d’intervenir plus efficacement lors d’une tentative de suicide. Par ailleurs, les modalités d’utilisation des cellules de protection d’urgence et de la dotation de protection d’urgence ont été redéfinies, tout comme un guide de référence permettant de rassembler l’ensemble des textes jusque-là épars dans le champ de la prévention du suicide.
 
@@ -3969,7 +3870,6 @@ La territorialisation des modes de recrutement apparaît comme un levier utile d
 Enfin, les travaux relatifs aux réformes statutaires concernant les corps propres de l’administration pénitentiaire se sont poursuivis. Suite à la réforme statutaire intervenue début 2019 pour la filière insertion et probation, l’organisation des concours de recrutement des CPIP et DPIP a été revue avec la publication des deux arrêtés du 2 octobre 2020 : les concours externe et interne de DPIP voient leur nombre d’épreuves d’admissibilité augmenter et deux nouveaux concours sont créés pour recruter des CPIP, à savoir le concours externe sur titres et le troisième concours permettant d’étendre le vivier de recrutement des personnes issues du secteur privé ou d’agents contractuels ayant une expérience professionnelle importante dans les secteurs éducatif et social. Pour prendre en compte des nouveaux publics, la formation statutaire des CPIP a fait l’objet d’une mise à jour par arrêté du 18 janvier 2021.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Administration pénitentiaire Programme n° 107 BILAN STRATÉGIQUE PLR 2020 -->
 
 La réforme de la filière de surveillance (corps d’encadrement et d’application, corps de commandement et nouveau corps des chefs de services pénitentiaires (CSP)) a permis la mise en place, par plusieurs arrêtés du 2 octobre 2020, des examens professionnels de requalification dans les corps de commandement et de CSP ; par arrêté daté du même jour, un examen professionnel pérenne pour l’accès au corps de commandement a également été créé. Ces examens professionnels pour les années 2020, 2021 et 2022 se dérouleront en 2021. Par ailleurs, deux arrêtés du 18 janvier 2021 ont modifié les formations statutaires et d’adaptation des lieutenants pénitentiaires, pour mieux organiser l’année de stage et prendre en compte les nouveaux publics recrutés au titre des examens professionnels.
 
@@ -4001,7 +3901,6 @@ Enfin, la réforme de la filière technique initiée par le décret du 18 mai 20
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration pénitentiaire Programme n° 107 111 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4042,7 +3941,6 @@ PSE : placement sous surveillance électronique
 PE : placement extérieur
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Administration pénitentiaire Programme n° 107 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 SL : semi-liberté
 
@@ -4099,7 +3997,6 @@ Les résultats de cet indicateur sont calculés avec une année de décalage, su
 Sursis probatoire : sursis avec mise à l’épreuve
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration pénitentiaire Programme n° 107 113 -->
 
 Sursis probatoire « peine mixte » : peine composée pour partie d’une peine d’emprisonnement ferme et pour partie d’une peine d’emprisonnement accompagnée d’un sursis avec mise à l’épreuve
 
@@ -4142,7 +4039,6 @@ Plus précisément, les établissements ou les unités locales d’enseignement 
 Fréquence : annuelle
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Administration pénitentiaire Programme n° 107 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### INDICATEUR 1.5 – Pourcentage de personnes détenues travaillant à l'intérieur des établissements pénitentiaires
 
@@ -4196,7 +4092,6 @@ Source des données : les données sont extraites de l’application APPI
 Fréquence : annuelle
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration pénitentiaire Programme n° 107 115 -->
 
 ### INDICATEUR 1.7 – Impact sur la population carcérale du développement des peines courtes alternatives à l'incarcération
 
@@ -4235,7 +4130,6 @@ Les personnes condamnées à un TIG ont 27 ans en moyenne tandis que la moitié 
 Le nombre de postes pour l’accueil de « Tigistes » s’établissait, avant l’épidémie de Covid-19, à environ 21 000, contre 18 000 au moment de la création de l’Agence. La situation s’est sensiblement dégradée depuis la crise sanitaire, une majorité de structures d’accueil n’ayant pas repris normalement leur activité ou suspendant au moins temporairement l’accueil de personnes condamnées à un TIG. L’atteinte de l’objectif fixé de 30 000 postes de TIG au terme de la période d’expérimentation de 3 années ouverte par la LPJ n’est, pour autant, pas remise en cause.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Administration pénitentiaire Programme n° 107 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 La cible intermédiaire, qui consistait à avoir 24 000 postes au cours de 2020, n’a pu se réaliser, en dépit des actions mises en œuvre.
 
@@ -4260,7 +4154,6 @@ En tout état de cause, l’administration pénitentiaire a poursuivi ses action
 Le pourcentage de PPSMJ ayant bénéficié d’une prise en charge collective n’a pu atteindre la cible fixée en 2020 du fait de la crise sanitaire. Pour des raisons évidentes de respect des gestes barrière, ces prises en charge n'ont en effet été autorisées par les recommandations sanitaires établies par la direction de l'administration pénitentiaire à destination de ses services que de janvier à mi-mars, puis de juin à octobre, période peu propice dans les services à la mise en œuvre de dispositifs de prise en charge collective. Cette impossibilité se poursuit sur le premier trimestre 2021 et impacte ainsi les cibles. Pour autant, le dynamisme des services sur cette thématique est bien réel et un projet de programme à destination des courtes peines est en cours de déploiement au niveau national.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration pénitentiaire Programme n° 107 117 -->
 
 ### INDICATEUR 1.4 : POURCENTAGE DE DÉTENUS BÉNÉFICIANT D’UNE FORMATION GÉNÉRALE OU PROFESSIONNELLE
 
@@ -4293,7 +4186,6 @@ Ce nouvel applicatif, ouvert à tous les acteurs et partenaires de l’insertion
 En 2020,  29 % de la population carcérale a travaillé. Ce pourcentage se situe dans la continuité de la tendance haussière constatée ces deux dernières années, après vingt années de déclin de la part des détenus-travailleurs (49,7 % en 2000).
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Administration pénitentiaire Programme n° 107 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Ce déclin résultait de facteurs divers, dont les principaux sont :
 
@@ -4332,7 +4224,6 @@ Dans ce contexte particulier, l’Agence a néanmoins poursuivi ses missions et 
 De même que pour la formation, le développement d’une plateforme numérique, dénommée IPRO 360° est engagé. Ce nouvel applicatif permettra dès 2021, de recenser l’offre d’activité socio-professionnelle à destination des personnes placées sous main de justice et de mettre à disposition de ces dernières, en 2022, un dossier professionnel unique tout au long du parcours judiciaire. Il intégrera en outre un outil de pilotage permettant d’automatiser et compléter le système de reporting manuel mis en place en 2020 pour le travail pénitentiaire et la formation professionnelle.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration pénitentiaire Programme n° 107 119 -->
 
 ### INDICATEUR 1.6 : PART DE PRÉVENUS EN ATTENTE DE JUGEMENT SUR L’ENSEMBLE DE LA POPULATION PÉNALE
 
@@ -4370,7 +4261,6 @@ Source des données : agrégation de données mensuelles du bureau de la donnée
 Fréquence : mensuelle
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Administration pénitentiaire Programme n° 107 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### INDICATEUR 2.2 – Taux de personnes détenues benéficiant d'une cellule individuelle
 
@@ -4428,7 +4318,6 @@ Mode de calcul : le taux d’occupation des unités de vie familiale (UVF) compt
 Le taux d’utilisation des parloirs familiaux est calculé avec au numérateur le nombre de ½ journées où le parloir est occupé au cours de l’année et au dénominateur le nombre de ½ journées où le parloir est accessible au cours de l’année (nombre de ½ journées d’ouverture).
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration pénitentiaire Programme n° 107 121 -->
 
 Sources de données : agrégation de données de la sous-direction de l’insertion et de la probation
 
@@ -4473,7 +4362,6 @@ L’indicateur est par définition corrélé au calendrier des programmes immobi
 Le contexte sanitaire a eu un impact significatif sur l’évolution de ce taux en 2020.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Administration pénitentiaire Programme n° 107 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### INDICATEUR 2.3 : TAUX D’ÉTABLISSEMENTS PÉNITENTIAIRES LABELLISÉS DANS LE PROCESSUS DE "PRISE EN CHARGE ET ACCOMPAGNEMENT DES PERSONNES DÉTENUES"
 
@@ -4514,7 +4402,6 @@ De même, en avril 2020, ils y ont recouru 4 128 fois, soit une hausse de 146 %
 Cependant, une baisse du recours à la visioconférence a été amorcée dès le mois de juillet (de 6 064 en juin à 3 604 en juillet), avec une chute du recours à ce dispositif au mois d’août passant à 1 357 (vacances judiciaires). Les données du mois de septembre n’ont pas permis de conclure à un retour de la visioconférence dans les pratiques entre les établissements pénitentiaires et les autorités judiciaires. Avec seulement 2 739 usages recensés, ces résultats se rapprochent des chiffres du début de l’année.
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration pénitentiaire Programme n° 107 123 -->
 
 Enfin, l’ensemble des directions interrégionales continue d’encourager systématiquement les établissements et les juridictions à recourir à la visioconférence, notamment en cas d’impossibilité de faire, de missions longues, d’extraction judiciaire avec ambulance ou encore pour certains profils sensibles.
 
@@ -4556,7 +4443,6 @@ Lecture : En 2020, 319 évasions s/s garde pénitentiaire directe et 22 évasio
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Administration pénitentiaire Programme n° 107 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Commentaires techniques
 
@@ -4597,7 +4483,6 @@ En 2019, l’administration centrale a fait l’objet d’une réorganisation av
 Par ailleurs, plusieurs dispositifs ont été déployés au niveau national afin de compléter les actions menées en 2018. C’est notamment le cas de la pose de nouveaux filins anti-hélicoptères sur les zones non couvertes, de l’installation de deux dispositifs de lutte anti drones et du déploiement de la solution dédiée à la détection et la neutralisation des communications illicites (brouillage).
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration pénitentiaire Programme n° 107 125 -->
 
 ### INDICATEUR 3.2 : NOMBRE D’ACTES DE VIOLENCE POUR 1000 PERSONNES DÉTENUES
 
@@ -4624,7 +4509,6 @@ L’écart constaté entre le résultat et le prévisionnel est lié au périmè
 [^2]: [2] Une liste de 25 items est proposée.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Administration pénitentiaire Programme n° 107 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -4667,7 +4551,6 @@ L’écart constaté entre le résultat et le prévisionnel est lié au périmè
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Administration pénitentiaire Programme n° 107 127 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4702,7 +4585,6 @@ L’écart constaté entre le résultat et le prévisionnel est lié au périmè
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Administration pénitentiaire Programme n° 107 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p128-t226 pages=128 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4747,7 +4629,6 @@ L’écart constaté entre le résultat et le prévisionnel est lié au périmè
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Administration pénitentiaire Programme n° 107 129 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4792,7 +4673,6 @@ L’écart constaté entre le résultat et le prévisionnel est lié au périmè
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Administration pénitentiaire Programme n° 107 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p130-t136 pages=130 -->
 - **Titre** : ARRÊTÉS DE REPORT D'AENE
@@ -4841,7 +4721,6 @@ L’écart constaté entre le résultat et le prévisionnel est lié au périmè
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Administration pénitentiaire Programme n° 107 131 -->
 
 <!-- tableau id=p131-t136 pages=131 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -4861,7 +4740,6 @@ L’écart constaté entre le résultat et le prévisionnel est lié au périmè
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4902,7 +4780,6 @@ L’exécution 2020 en crédits de paiements hors titre 2 du programme s’élè
 Le programme 107 a fait l’objet d’un amendement à l’occasion de l’examen du PLF 2020 d’un montant de 0,2  M€. Cet amendement concerne la revalorisation du barème de remboursement des frais de repas pour les agents publics en formation ou en mission, avec un rehaussement de la prise en charge de 15,25 € par repas à 17,50 €.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 133 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -4956,7 +4833,6 @@ Les attributions de produits ont concerné :
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 En titre 2, la réserve de précaution a été intégralement dégelée dans le cadre de la loi n° 2020-1473 du 30 novembre 2020 de finances rectificative pour 2020.
 
@@ -5000,7 +4876,6 @@ Ce résultat est notamment la conséquence d’une réalisation partielle du sch
 Par ailleurs, la crise sanitaire a entraîné le décalage de plusieurs campagnes de recrutements en cours de gestion 2020. Les promotions correspondant au premier concours de surveillants pénitentiaires 2020 auraient dû entrer à l’École nationale d’administration pénitentiaire en août et septembre, mais ont été fusionnées en une seule promotion entrée courant octobre. La rentrée de la promotion 2020 de lieutenants pénitentiaires a en outre été décalée de juillet à novembre 2020. L’ensemble de ces ajustements se traduit par une économie de 133 ETPT.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 135 -->
 
 Plus marginalement, certains concours ont donné lieu à moins de recrutements que prévu. Les recrutements de contractuels mis en œuvre en contrepartie sont intervenus plus tardivement au cours de l’exercice, avec un impact moindre sur le plafond d’emplois.
 
@@ -5039,7 +4914,6 @@ A ces transferts, s’ajoutent des transferts en gestion pour 9 ETPT corresponda
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Le schéma d'emplois autorisé pour le programme 107 était de 1 000 ETP au titre de la LFI 2020, soit 400 ETP permettant le renforcement des SPIP, 300 ETP au titre du comblement des vacances de postes des personnels de surveillance, 155 ETP affectés à des missions spécifiques de sécurité et 145 ETP dans le cadre de l’ouverture de nouveaux établissements. Toutefois, il a été porté en gestion à 1 100 ETP pour tenir compte de l'autorisation de recrutement de 100 conseillers pénitentiaires d'insertion et de probation contractuels accordée en fin d'année 2020 au titre du renforcement de la justice de proximité.
 
@@ -5076,7 +4950,6 @@ Les services déconcentrés regroupent les sièges des directions interrégional
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 137 -->
 
 ### RECENSEMENT DU NOMBRE D'APPRENTIS
 
@@ -5122,7 +4995,6 @@ En 2020 et en dépit de la crise sanitaire qui a pesé sur l’ambition initiale
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Le coût de l'allocation d'aide au retour à l'emploi pour l'administration pénitentiaire s’est élevé à 4,5  M€ (contre 3,3 M€ en LFI), soit une augmentation de 29 % par rapport à 2019. L'exercice 2020 confirme la dynamique de cette dépense, accentuée cette année par la mesure de prolongation des droits mise en œuvre durant le premier état d'urgence sanitaire, pour un montant de 63 701 €.
 
@@ -5174,7 +5046,6 @@ La ligne "Autres" de la rubrique "Rebasage de dépenses au profil atypique - hor
 - au remboursement des mises à disposition au profit de l’emploi pénitentiaire et des délégations interrégionales du secrétariat général (DIR-SG) ainsi qu’à des récupérations d’indus de paie : -3,3 M€ ;
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 139 -->
 
 - au retraitement des accomptes (neutralisation du coût des contractuels recrutés en fin d'année 2020 ayant un impact budgétaire en 2021) : -0,7 M€ ;
 
@@ -5229,7 +5100,6 @@ Les coûts d'entrée et de sortie sont issus de l'infocentre INDIA-Remu et ne pr
 Le coût de sortie inférieur au coût d'entrée s'agissant des magistrats peut s'expliquer par la faiblesse des effectifs.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p140-t136 pages=140 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -5260,7 +5130,6 @@ Les principaux écarts avec la LFI résident dans le retard dans la mise en œuv
 L'action sociale de la mission Justice est financée par le programme 310 « Conduite et pilotage de la politique de la justice » .
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 141 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -5309,7 +5178,6 @@ Les établissements du NPI ont atteint leur rythme normal de consommation en 201
 La direction de l'administration pénitentiaire (DAP) a engagé une démarche volontariste pour profiter des conditions favorables proposées par les marchés financiers afin de refinancer les emprunts bancaires privés initiaux adossés à deux contrats de partenariat (PPP), dont les maturités sont alignées sur la durée de la phase d’exploitation des sites (25 ans, soit jusqu’en 2040). Le principal enjeu de ces opérations consiste à optimiser les loyers « investissement-financement » payés par l’État, en réduisant les marges bancaires. Le refinancement permet également d’améliorer la structure financière issue de la période de construction. Les négociations menées par la DAP ont permis d’augmenter significativement les réductions de loyers revenant à l’État, ainsi de porter à plus de 30 M€ les économies cumulées entre 2019 et 2040.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 La consommation des crédits en AE à hauteur de 97 M€ sur le titre 5, pour les dépenses d’investissements, est inférieure en 2020 de 66 M€ par rapport à 2019. Concernant 2019, ces consommations tenaient compte du réengagement pluriannuel observé sur les lots A et B. S’agissant de 2020, la bascule des engagements juridiques (EJ) a modifié la consommation de crédit, en raison d'un changement de comptable assignataire en cours d’année pour la DISP de Lyon (Lot A) et au refinancement du CP Beauvais (Lot B).
 
@@ -5363,7 +5231,6 @@ Le lot 3, réalisé dans le cadre d'un contrat de partenariat conclu en applicat
 - maison d’arrêt de 510 places à Nantes (site du Bel), livré en décembre 2011 et quartier courtes peines de 60 places.
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 143 -->
 
 Ce dernier lot inclut dans le contrat de partenariat, outre l’exploitation et la maintenance immobilière des bâtiments, les services à la personne pour une durée de 27 ans (contrat conclu en « full » PPP).
 
@@ -5397,7 +5264,6 @@ En 2020, la consommation des crédits en AE sur le titre 5, pour les dépenses d
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p144-t157 pages=144 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -5436,7 +5302,6 @@ Le montant prévisionnel des AE qui restent à couvrir par des CP au 31 décembr
 Les restes à payer ont augmenté de 495 M€ entre 2019 et 2020. Cette différence s’explique principalement par des engagements importants au titre des opérations immobilières lancées en fin d'année 2020 (AE > CP) et des consommations d’AE au niveau des contrats de partenariat liés à la bascule des EJ, compensés par les marchés de gestion déléguée qui ont fortement diminué les restes à payer (AE < CP).
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 145 -->
 
 La prévision du solde des engagements non couverts par des CP au 31 décembre 2020 intègre :
 
@@ -5469,7 +5334,6 @@ Les autres AE immobilières non couvertes par des CP au 31 décembre 2020 ont é
 Enfin, il convient d'ajouter à ces montants 78 M€ d'AE sur la gestion publique de titre 3 (charges à payer, marchés pluriannuels notamment de maintenance ou de fluides) et 130 M€ sur les autres moyens de fonctionnement (charges à payer ou baux pluriannuels des SPIP).
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5514,7 +5378,6 @@ DÉPENSES DE FONCTIONNEMENT
 #### CONTRÔLE DES PERSONNES PLACÉES SOUS MAIN DE JUSTICE : LES AMÉNAGEMENTS DE PEINE, ALTERNATIVES À L’INCARCÉRATION (21,6 M€ EN AE ET 26,5 M€ EN CP)
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 147 -->
 
 Le développement des aménagements de peine et des mesures alternatives à l’incarcération est une priorité de l’administration pénitentiaire, dans l’esprit notamment des orientations définies par la loi du 15 août 2014 relative à l’individualisation des peines et renforçant l’efficacité des sanctions pénales.
 
@@ -5543,7 +5406,6 @@ Le besoin actuel porte sur la diversification des modalités d’accueil, de con
 La consommation au titre du placement extérieur s’est élevée à 8,8 M€ en AE et 8,4 M€ en CP. Le nombre de placements à l’extérieur (hors LSC) s’est élevé à 968 en moyenne sur l’année 2020. II est passé de 882 à 927 entre le 1er janvier 2020 et le 1er décembre 2020, avec un pic à 1 121 en mai 2020. Ce niveau de consommation est maintenu à hauteur de 2019 notamment par l’utilisation de ces mesures alternatives à l’incarcération pendant les périodes de confinement de la crise sanitaire.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 #### SÉCURISATION DES SITES (80,4 M€ EN AE ET 74,5 M€ EN CP)
 
@@ -5576,7 +5438,6 @@ S’agissant des mesures de sécurisation, les crédits ont permis de financer 
 A 33,2 M€ en AE et 30,6 M€ en CP, les dépenses de maintenance et d'entretien ont subi la crise sanitaire, pour un surcoût de 3,5 M€, avec le renforcement des exigences sanitaires de nettoyage et de désinfection entraînant une augmentation de la fréquence des prestations de nettoyage et d’entretien.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 149 -->
 
 Au-delà des mesures nouvelles prévues par la LFI, les crédits de sécurisation ont également permis de couvrir les dépenses liées au relevé de conclusion du 29 janvier 2018 réalisé en concertation avec les partenaires sociaux, ce qui a conduit la DAP à prévoir l’acquisition de nombreux matériels de sécurité au profit des agents (vêtements de protection, boucliers, gants, gilets pare-balle, émetteurs-récepteurs) et des établissements pénitentiaires (mise en place de passes-menottes et de quartiers étanches).
 
@@ -5623,7 +5484,6 @@ Le budget d’investissement immobilier pénitentiaire comprend trois composante
 - les opérations menées par les services déconcentrés (directions interrégionales des services pénitentiaires) : il s’agit de la conduite des opérations dédiées au maintien en condition opérationnelle des établissements pénitentiaires, à leur sécurisation, leur pérennisation, leur mise aux normes ainsi qu’à la prise en compte des évolutions réglementaires et doctrinales de prise en charge de la population pénale (règles pénitentiaires européennes, réforme pénale, reprise de missions, prévention des suicides, des violences en détention…) à hauteur de 203,1 M€ en AE et 149,5 M€ en CP ;
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 - les opérations conduites par l’Agence publique pour l’immobilier de la justice (APIJ) : il s’agit de la construction de nouveaux établissements, de la rénovation lourde de structures existantes, des contrats d’assistance aux PPP et des acquisitions foncières à hauteur de 910,3 M€ en AE et 118,7 M€ en CP ;
 
@@ -5662,7 +5522,6 @@ Ce programme comportera des établissements diversifiés pour mieux adapter les 
 Outre la poursuite des opérations en cours, l’exercice 2020 a notamment permis de progresser dans le lancement des opérations.
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 151 -->
 
 Ainsi, 910,3 M€ d’AE ont été engagées au titre de l’année 2020, réparties comme suit :
 
@@ -5722,7 +5581,6 @@ Les établissements pénitentiaires sont évalués au coût de remplacement dép
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 #### INVESTISSEMENTS IMMOBILIERS EN MAÎTRISE D’OUVRAGE PRIVÉE : LES LOYERS DES ÉTABLISSEMENTS PPP ET AOT-LOA (-1,7 M€ EN AE ET 62,7 M€ EN CP)
 
@@ -5765,7 +5623,6 @@ La consommation de crédits de paiement des subventions d’équipement et d’i
 - d'investissement (catégorie 5) pour 0,03 M€ en AE et 0,06 M€ en CP.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 153 -->
 
 ### ACTION
 
@@ -5821,7 +5678,6 @@ La consommation en gestion déléguée s’élève à 29,7 M€ en AE et 300,4�
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 - 1,8 M€ en AE et 274,7 M€ en CP ont été consommés sur les marchés en gestion déléguée (MGD) ;
 
@@ -5878,7 +5734,6 @@ Ce marché a été conclu pour couvrir les prestations de services d’exploitat
 La consommation 2020 s’élève à 3,8 M€ en CP pour une budgétisation 3,9 M€.
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 155 -->
 
 #### Les marchés de gestion déléguée dits MGD-2017 (2018-2024)
 
@@ -5923,7 +5778,6 @@ Le montant des crédits consommés pour l’hébergement et la restauration s’
 Les dépenses relatives au transport des personnes détenues sont de 7,3 M€ en AE et 8,9 M€ en CP pour une budgétisation de 2,9 M€ en AE et en CP. La sur-exécution provient des dépenses liées aux renouvellements indispensables de véhicules pour réduire la vétusté du parc. Ces dépenses intègrent également le renouvellement périodique du parc et les acquisitions de véhicules indispensables à la montée en charge des extractions judiciaires. Ces dépenses d’équipement sont budgétées en LFI sur les moyens de fonctionnements inscrites dans l’action 4 mais sont imputées sur cette ligne de l’action 2 en gestion.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 #### Le pilotage des établissements (61, 3 M€ en AE et 88,1 M€ en CP)
 
@@ -5958,7 +5812,6 @@ En 2020, cela représente une masse salariale de 33,4 M€ pour 13 563 735 he
 Les dépenses de service général permettent de couvrir la rémunération des détenus travaillant au fonctionnement et à l’entretien de l’établissement (buanderie, cuisines, entretien, bibliothèque, etc.). Elles permettent de développer le travail en détention et sont nécessaires au bon fonctionnement des établissements pénitentiaires.
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 157 -->
 
 Ainsi, le service général représente 61,2 % des activités de travail pénitentiaire, la concession 33,4 % et le SEP-RIEP 5,4 %.
 
@@ -5993,7 +5846,6 @@ Plusieurs chantiers ont été initiés en 2020, dont les effets ne peuvent encor
 - Rédaction des textes réglementaires permettant l’implantation d’entreprises adaptées au sein des établissements pénitentiaires, en lien avec la DGEFP, conformément à l’article 77 de la loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel ;
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 - Lancement des travaux relatifs à la réforme du statut du travail détenu permettant de créer un lien contractuel entre l’employeur et la personne détenue et l’ouverture de droits sociaux utiles à la réinsertion de cette dernière ;
 
@@ -6028,7 +5880,6 @@ L’indigence se caractérise par une situation, temporaire ou durable, d’insu
 Au-delà de la priorité accordée aux personnes identifiées comme sans ressources suffisantes pour l’accès aux activités rémunérées, la loi pénitentiaire du 24 novembre 2009, complétée par l’article D.347-1 du code de procédure pénale, consacre le principe d’une aide matérielle et financière au bénéfice de ces personnes détenues. Pour permettre la réalisation effective de ce principe, l’administration pénitentiaire a créé en 2011 une dotation budgétaire spécifique. Ce montant recouvre les aides en nature (kit hygiène, kit entretien...) et les aides numéraires correspondent à 20  € mensuels par personne éligible.
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 159 -->
 
 Les aides versées en 2020 se sont élevées à 6,8 M€ en AE et 6,9 M€ en CP pour une budgétisation de 3,7 M€ en AE et CP. La crise sanitaire a conduit la DAP à distribuer une aide en numéraire à un panel plus large de personnes détenues en raison de la fermeture des parloirs et de la fermeture des ateliers sur la période de mars à juillet 2020.
 
@@ -6078,7 +5929,6 @@ Le montant global des subventions versées aux associations en 2020 s’élève 
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 DÉPENSES HORS TITRE 2
 
@@ -6107,7 +5957,6 @@ Les dépenses de fonctionnement de l’administration centrale s’élèvent à 
 La crise sanitaire a généré des dépenses pour l’acquisition de protections sanitaires, dont notamment des masques lavables pour le personnel de l’administration pénitentiaire. L’ensemble de ces dépenses représente 1,9  M€ en AE et 1,8 M€ en CP.
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 161 -->
 
 Concernant le dispositif du BAR, 0,6 M€ en AE et 0,4 M€ en CP ont été consommés pour la mise en place des moyens informatiques et du serveur.
 
@@ -6134,7 +5983,6 @@ Comme pour l’action 2, la part des dépenses immobilisables imputable sur l’
 Ces dépenses correspondent aux subventions nationales versées au niveau central à des associations. Les dépenses s’élèvent à 0,5 M€ en AE et en CP qui correspondent en partie à une convention passée avec Emmaüs pour l'ouverture de deux structures de placement à l'extérieur.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -6177,7 +6025,6 @@ En sus de la subvention pour charges de service public versée à l’École nat
 - aux agences régionales de santé (ARS) et à la mission de recherche « droit et justice » dans le cadre de projets d’études.
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 163 -->
 
 ### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -6217,7 +6064,6 @@ La plafond d’emploi été fixé en LFI 2020 à 264 ETPT, en hausse de 1 ETPT p
 La sous exécution des emplois hors plafond est liée aux difficultés de recrutement de titulaires dans le cadre des campagnes de mobilités, notamment des personnels administratifs, d’autant plus accentué avec la crise sanitaire.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Administration pénitentiaire Programme n° 107 OPÉRATEURS PLR 2020 -->
 
 ## OPÉRATEURS
 
@@ -6264,7 +6110,6 @@ En 2020, l’école a pris en charge (retour de stage et arrivées de nouvelles 
 Concernant le contrat d'objectifs et de performance (COP) signé en 2019, il a été poursuivi en 2020. La première orientation « utiliser le numérique comme premier levier de la transformation de l’ENAP et de son appareil de formation » a été particulièrement investie devant la nécessité de développer dans des délais contraints des formations à distance. L’effectif de l’atelier pédagogique numérique est actuellement de 4 personnes mais une externalisation est envisagée par l’école.
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Administration pénitentiaire Programme n° 107 165 -->
 
 Parallèlement, à la suite de la réforme de la formation des surveillants, l’ENAP a engagé un travail de refonte de plusieurs formations initiales (CPIP, Lieutenant) autour de l’approche par compétences.
 
@@ -6295,7 +6140,6 @@ L’écart de 2,4 M€ entre les crédits ouverts en LFI et l’exécution s’
 Par ailleurs, l’ENAP a reçu un complément de subvention de 0,1 M€ dédié à la mise en conformité des locaux du département de formation du renseignement pénitentiaire (DFRP) aux exigences de sécurité requises.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Administration pénitentiaire Programme n° 107 OPÉRATEURS PLR 2020 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -6343,7 +6187,6 @@ Avertissement Le compte financier de l’opérateur a été certifié par un com
 Les ressources de l’ENAP affichent une hausse de 2,7 M€ par rapport au BI 2020. Cette évolution s’explique par l’augmentation de la capacité d’autofinancement de 2,5 M€ lié au résultat bénéficiaire en 2020. L’ENAP affiche un bénéfice de 1,4 M€ au 31 décembre 2020. Il était prévu une perte de 1,5 M€ entraînant une insuffisance d’autofinancement de 539 K€. S’agissant des emplois, l’année 2020 se traduit par une baisse de 1,7  M€ des emplois par rapport au BI 2020. Cette baisse s’explique par un retrait d’investissement de 1,2 M€ en raison de la crise sanitaire.
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Administration pénitentiaire Programme n° 107 167 -->
 
 <!-- tableau id=p167-t144 pages=167 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -6404,7 +6247,6 @@ Les ressources de l’ENAP affichent une hausse de 2,7 M€ par rapport au BI 2
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Administration pénitentiaire Programme n° 107 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p168-t142 pages=168 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -6452,7 +6294,6 @@ L’abondement de la trésorerie non fléchée de 2,1 M€ s’explique par des
 Le prélèvement de la trésorerie fléchée de 3,9 M€ provient de l’achèvement des travaux sur le stand de tir pour lequel une dotation en fonds propres avait été versée à l’ENAP, entraînant un abondement de la trésorerie. Ce dernier a été mobilisé pour financer le projet.
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Administration pénitentiaire Programme n° 107 169 -->
 
 <!-- tableau id=p169-t161 pages=169 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -6488,7 +6329,6 @@ Le plafond d’emplois a été exécuté à hauteur de 262 ETPT sous plafond et
 ## PROTECTION JUDICIAIRE DE LA JEUNESSE
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Protection judiciaire de la jeunesse Programme n° 182 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -6525,7 +6365,6 @@ Depuis mars 2020, le pays fait face à une crise sanitaire sans précédent. La 
 Aussi, si la déclinaison de la stratégie nationale 2019 / 2022 a pris du retard sur certaines actions, les priorités de la direction pour 2020, à savoir l’entrée en vigueur du code de justice pénale des mineurs (CJPM) et la construction du nouvel applicatif métier « PARCOURS » ont été tenues. Le chantier des états généraux du placement a, pour ce qui le concerne, connu un décalage dans le temps.
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2020 Protection judiciaire de la jeunesse BILAN STRATÉGIQUE Programme n° 182 173 -->
 
 Par ailleurs, de nouvelles priorités gouvernementales et ministérielles ont été fixées à compter de l’été 2020, telle que la justice de proximité. La stratégie de la DPJJ et les programmes de travail ont donc été actualisés et les allocations de moyens ajustées.
 
@@ -6560,7 +6399,6 @@ Concernant le placement judiciaire, le programme de création des 20 centres éd
 Concernant la mission d’insertion et d’accueil de jour, l’expérimentation de la mesure éducative d’accueil de jour (MEAJ) s’est déroulée sur toute l’année 2020 et s’intègre dans la préparation à l’entrée en vigueur du code de justice pénale des mineurs dans le cadre du module "insertion" de la mesure judiciaire unique.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Protection judiciaire de la jeunesse Programme n° 182 BILAN STRATÉGIQUE PLR 2020 -->
 
 ### 4. Des méthodes éducatives portées par l’institution : la mise en œuvre d’une politique de ressources humaines au soutien des missions
 
@@ -6594,7 +6432,6 @@ Enfin, consciente de la nécessité de valoriser l’action de la PJJ et d’acc
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection judiciaire de la jeunesse Programme n° 182 175 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6644,7 +6481,6 @@ TIG : travaux d’intérêt général
 Source des données  : GAME 2010.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Protection judiciaire de la jeunesse Programme n° 182 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### INDICATEUR 1.3 – Durée de placement
 
@@ -6684,7 +6520,6 @@ Le délai moyen de prise en charge des mesures nouvelles s’allonge entre 2018 
 Dans le détail, le sous-indicateur du délai moyen en milieu ouvert est un agrégat qui porte sur une quinzaine de mesures dont certaines sont mises en œuvre plus rapidement que d’autres. Les délais de prise en charge sont conformes à la cible pour les mises sous protection judiciaire, les suivis des jeunes majeurs, les libertés surveillées, les sursis avec mise à l’épreuve, travaux d’intérêt général et aménagements de peine. Ils dépassent la cible pour les contrôles judiciaires, libertés surveillées préjudicielle, les libertés conditionnelles, les suivis socio-judiciaires, les réparations, sanctions éducatives, stages et mesures d’activité de jour.
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection judiciaire de la jeunesse Programme n° 182 177 -->
 
 L’indicateur 1.2 vise à évaluer l’objectif d’amélioration de la qualité des prises en charge par le biais des activités de formation scolaire et professionnelle. Ces activités, inscrites dans un parcours éducatif individualisé, ont pour objectif le maintien ou la réinscription du jeune dans les dispositifs de droit commun de formation et d’insertion professionnelle.
 
@@ -6705,7 +6540,6 @@ Le sous-indicateur 1 relatif à la durée des mesures terminées de placement en
 Le sous-indicateur 2 relatif à la durée des mesures terminées de placement en unité éducative d’hébergement collectif (UEHC) est spécifique au secteur public. La durée moyenne de placement en UEHC est de 4,3 mois en 2020 contre 4 mois en 2019. La part des placements terminés de 3 mois et plus en UEHC est en hausse en 2020 par rapport à 2019  : 52 % contre 48 %.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Protection judiciaire de la jeunesse Programme n° 182 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### OBJECTIF
 
@@ -6751,7 +6585,6 @@ Il traduit le niveau de présence des jeunes (en journées réalisées, incluant
 La présentation et le mode de calcul de cet indicateur pourront être revus dans le cadre de la mise en œuvre du placement séquentiel et à la suite des travaux réalisés dans le cadre des états généraux du placement.
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection judiciaire de la jeunesse Programme n° 182 179 -->
 
 En 2020, compte tenu de la crise sanitaire, les taux d’occupation et de prescription des unités éducatives d’hébergement collectif (UEHC) et des centres éducatifs fermés (CEF) sont en baisse par rapport à 2019 et aux prévisions actualisées de l’année. Ils sont en deçà des objectifs fixés.
 
@@ -6764,7 +6597,6 @@ Concernant plus particulièrement les centres éducatifs fermés (CEF), la DPJJ,
 Face aux difficultés récurrentes qui pèsent fortement sur la performance globale des dispositifs de placement, la DPJJ a engagé en 2020 les états généraux du placement qui se tiendront sur une durée d'un an et demi. Cette démarche impliquant les niveaux de pilotage et opérationnels associe l’ensemble des acteurs (secteur public, secteur associatif habilité, magistrats et partenaires) aux évolutions qualitatives attendues. À partir d’un diagnostic partagé, la réflexion sur le placement judiciaire sera conduite dans le cadre posé par la loi de programmation pour la justice et la réforme de l’ordonnance de 1945. Elle associera largement les professionnels de terrain, et abordera de manière transversale tous les aspects de cette problématique : recrutement et formation, méthodes éducatives et diversification des modes d’accueil, organisation du temps de travail, management et pilotage, politique de contrôle, aspects immobiliers, critères d’allocation des moyens. La réflexion menée permettra de dégager des pistes d’amélioration du dispositif de placement, notamment en termes de continuité des parcours et de durée des placements.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Protection judiciaire de la jeunesse Programme n° 182 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -6807,7 +6639,6 @@ Face aux difficultés récurrentes qui pèsent fortement sur la performance glob
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Protection judiciaire de la jeunesse Programme n° 182 181 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -6842,7 +6673,6 @@ Face aux difficultés récurrentes qui pèsent fortement sur la performance glob
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Protection judiciaire de la jeunesse Programme n° 182 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p182-t226 pages=182 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -6885,7 +6715,6 @@ Face aux difficultés récurrentes qui pèsent fortement sur la performance glob
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Protection judiciaire de la jeunesse Programme n° 182 183 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -6926,7 +6755,6 @@ Face aux difficultés récurrentes qui pèsent fortement sur la performance glob
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Protection judiciaire de la jeunesse Programme n° 182 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p184-t136 pages=184 -->
 - **Titre** : ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
@@ -6965,7 +6793,6 @@ Face aux difficultés récurrentes qui pèsent fortement sur la performance glob
 <!-- /tableau -->
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 185 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -7004,7 +6831,6 @@ La répartition par nature de dépenses du HT2 correspond aux dépenses constat�
 26,5 ETP dont 1 directeur, 2 responsables d'unité éducative, 1 adjoint administratif, 16 éducateurs, 1 psychologue, 4 adjoints techniques et 1,5 personnels de santé sont affectés à chacun des 17 CEF. En 2020, les dépenses de titre 2 devraient s’élever à 23,6 M€ soit 89 % du coût budgétaire total, correspondant à 500 ETPT. Les dépenses du hors titre 2 devraient s’élever à 2,9 M€ dont 34 % au titre des dépenses éducatives.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p186-t166 pages=186 -->
 - **Titre** : Un CEF nécessite donc une dépense budgétaire annuelle d’environ 0,17 M€ euros en HT2 et de 1,4 M€ euros en T2, soit au total 1,6 M€.
@@ -7053,7 +6879,6 @@ La répartition par nature de dépenses du HT2 correspond aux dépenses constat�
 Un CER coûte donc en moyenne 0,08 M€ en HT2 et 0,5 M€ en T2, soit 0,6 M€ au total.
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 187 -->
 
 <!-- tableau id=p187-t114 pages=187 -->
 | LFI 2020 | + | CER › 2020 | CER › Part en % |
@@ -7100,7 +6925,6 @@ Un CER coûte donc en moyenne 0,08 M€ en HT2 et 0,5 M€ en T2, soit 0,6 M�
 Une UEHC coûte donc en moyenne 0,15 M€ en HT2 et 1,2 M€ en T2, soit 1,3 M€ au total.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p188-t120 pages=188 -->
 | LFI 2020 | + | UEHC › 2020 | UEHC › Part en % |
@@ -7144,7 +6968,6 @@ Le coût budgétaire des places par jour en hébergement est dorénavant intégr
 Un centre éducatif fermé comporte 12 places soit 204 places au total, un centre éducatif renforcé 6 places soit 24 places au total et une unité éducative d’hébergement collectif 12 places soit 816 places au total. La méthode de calcul consiste à obtenir le prix d’une place par jour en divisant le coût budgétaire total (titre 2 et hors titre 2 en excluant les dépenses d’investissement immobilier) par le nombre total de journées sur une année (nombre de places multiplié par 365 jours).
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 189 -->
 
 <!-- tableau id=p189-t133 pages=189 -->
 | LFI 2020 | Unité | Volume | Prix* | Coût budgétaire** |
@@ -7192,7 +7015,6 @@ Les reports de crédits 2019 sur 2020 ouverts par les arrêtés des 24 janvier 2
 Par décrets n° 2020-1015 du 7 août 2020 et n° 2020-1448 du 24 novembre 2020, la somme de 1 675 000 € de crédits du titre 2 a été transférée sur le programme 182 au titre du remboursement par le ministère chargé de la cohésion des territoires des agents mis à disposition pour la mise en œuvre de la politique de la ville, dans le cadre du dispositif des délégués du préfet.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### LOI DE FINANCES RECTIFICATIVE :
 
@@ -7226,7 +7048,6 @@ En titre 2, la réserve de précaution a été intégralement dégelée dans le 
 Sur les crédits hors titre 2, des fongibilités internes entre budgets opérationnels du programme ont été opérées par les directions interrégionales et par transferts entre opérations budgétaires.
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 191 -->
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -7278,7 +7099,6 @@ La répartition des agents contractuels selon les catégories d'emplois est la s
 - 96 pour la catégorie B administratifs et techniques (26 %) ;
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 - 282 pour la catégorie C administratifs et techniques (23 %).
 
@@ -7317,7 +7137,6 @@ L’année 2020 a été marquée par la crise sanitaire qui a eu de lourdes cons
 Par rapport au PAP 2020, le programme 182 a réalisé 70 sorties et 154 entrées de plus (respectivement 1517 et 1587 prévus).
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 193 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -7367,7 +7186,6 @@ Ces apprentis, dont l’âge moyen est de 22 ans, préparent pour une majorité 
 <!-- /tableau -->
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les ETP dédiés à la gestion des ressources humaines ont été identifiés pour 2020 et répartis selon les différents items des "effectifs gérants" en fonction des informations communiquées par les directions interrégionales et directions territoriales.
 
@@ -7425,7 +7243,6 @@ La consommation de la masse salariale s'élève à 527 M€ dont :
 - 147,04 M€ de CAS pensions, soit une sous-consommation de 9,9 M€ par rapport à la LFI.
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 195 -->
 
 La consommation des crédits hors CAS pensions au-delà de la prévision sous-jacente à la loi de finances initiale s’explique principalement par la crise sanitaire avec notamment le versement de la prime COVID à hauteur de 2,8  M€ pour les agents ayant assuré la continuité du service public dans les établissements de la PJJ. Elle s'explique également par le recrutement exceptionnel d’éducateurs au titre de la justice de proximité.
 
@@ -7479,7 +7296,6 @@ Le « débasage des dépenses au profil atypique » intègre le coût de la GIPA
 Le taux de GVT positif (ou effet de carrière) s’établit à 1,68 % (contre 1,77 % en LFI), ce qui représente une progression de la masse salariale de 3,7 M€, soit 1 %.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Le GVT négatif (ou effet de noria) représente une économie sur la dépense de personnel de 4,1 M€, soit 1,1 %.
 
@@ -7524,7 +7340,6 @@ La consommation de crédits pour les mesures catégorielles est de 0,84 M€ :
 Outre ce transfert, l’écart à la LFI résulte dans le retard dans la mise en œuvre de la création du corps des cadres éducatifs.
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 197 -->
 
 ### ACTION SOCIALE - HORS TITRE 2
 
@@ -7572,7 +7387,6 @@ Compte tenu du public accueilli, du caractère contraignant des séjours et d’
 La DPJJ consacre une part importante de sa ressource à la mise aux normes, aussi bien techniques qu’éducatives, de ses bâtiments en particulier des établissements de placement. Par ailleurs, l’entretien lourd contribue aussi à prévenir la dégradation du parc ou à y remédier.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 La mission de la DPJJ nécessite des moyens immobiliers de natures très variées : immeubles de bureau pour les directions déconcentrées ; bureaux et salles utilisés pour recevoir, aider et orienter les mineurs et leurs familles dans les services de milieu ouvert (accueil, attente, entretien) ; ateliers et salles de classe pour les activités de jour et d’insertion ; locaux à sommeil, salles d’activité et de restauration pour les établissements de placement ; salles de cours pour l’École nationale de protection judiciaire de la jeunesse. Hormis pour les directions déconcentrées (Action 3), il s’agit d’établissements recevant du public (ERP) pour lesquels il est peu pertinent d’appliquer les ratios théoriques fixés par la direction de l’immobilier de l’État. Ainsi, le ratio théorique SUN/SUB peut-il difficilement s’appliquer à un établissement de placement dans lequel l’essentiel des surfaces ne sert pas à des bureaux d’agents de l’État mais à accueillir les mineurs placés (chambres, salles à manger, salles d’activités, sanitaires…) ou des personnes extérieures comme les familles. Les unités éducatives comprenant des surfaces dédiées aux mineurs pris en charge ou aux stagiaires, telles que les chambres, ateliers ou salles de cours, n’ont pas vocation à respecter les 20 m² par poste de travail.
 
@@ -7596,7 +7410,6 @@ La valeur du parc immobilier de la protection judiciaire de la jeunesse est insc
 <!-- /tableau -->
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 199 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -7633,7 +7446,6 @@ La valeur du parc immobilier de la protection judiciaire de la jeunesse est insc
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les engagements non couverts par des paiements au 31 décembre 2020 s'élèvent à 122,9 M€ qui devraient être couverts à hauteur de :
 
@@ -7652,7 +7464,6 @@ Les 79,2 M€ de restes à payer qui devraient être couverts par des CP au-del
 - 54,1 M€ sur la brique immobilier dépenses de l'occupant.
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 201 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -7694,7 +7505,6 @@ Les dépenses imputées sur cette action concernent la mise en œuvre des mesure
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### TITRE 3 : DÉPENSES DE FONCTIONNEMENT (60,3 M€ EN AE ET 51,3 M€ EN CP)
 
@@ -7729,7 +7539,6 @@ Programmées à hauteur de 32,8 M€ de CP, les dépenses relevant du secteur p
 - Autres dépenses : 0,5 M€ en AE et CP. Ces montants ont été imputés à tort sur le titre 3 alors qu’ils relèvent de la brique budgétaire « secteur public – intervention Titre 6.
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 203 -->
 
 - IMMOBILIER - DÉPENSES DE L'OCCUPANT : 34,2 M€ EN AE ET 26,1 M€ EN CP
 
@@ -7750,7 +7559,6 @@ Des ordres de suspension ont été émis dans certains cas mais les montants cor
 En ce qui concerne les dépenses de nettoyage et de gardiennage (4,3 M€ en AE et 3,9 M€ en CP), elles connaissent la plus forte augmentation par rapport à 2019 (+1,5 M€ en A€ et 1,1 M€ en CP et +2 M€ pour l’ensemble de la consommation sur cette opération budgétaire), en raison des prestations complémentaires de nettoyage qui ont été demandées du fait de la crise sanitaire (nettoyage renforcé en termes de fréquence et de qualité, nettoyage journalier des points de contact).
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 - IMMOBILIER - DÉPENSES DU PROPRIÉTAIRE : 2,9 M€ EN AE ET 2,6 M€ EN CP
 
@@ -7781,7 +7589,6 @@ Parmi les opérations livrées en 2020, il convient de citer, en particulier, la
 Sur les BOP des DIR PJJ, compte tenu des remarques précédentes sur les erreurs d’imputations, ces dépenses (0,8 M€ en AE et 0,3 M€ en CP) concernent essentiellement des travaux d’aménagement d’un bien domanial ou de petits travaux de réhabilitation.
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 205 -->
 
 ### TITRE 6 : DÉPENSES D’INTERVENTION (231,4 M€ EN AE ET 234,4 M€ EN CP)
 
@@ -7836,7 +7643,6 @@ Afin de rendre compte de façon objective de la dépense relative au SAH, les ta
 <!-- /tableau -->
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -7861,7 +7667,6 @@ Enfin, dans le cadre du programme de construction des nouveaux CEF, quatre subve
 La crise sanitaire a, par ailleurs, ralenti les démarches administratives et les travaux immobiliers en cours. Le rallongement des délais de réalisation des projets a donc conduit à une révision de la trajectoire pluriannuelle du programme et de la montée en puissance des dépenses de fonctionnement initialement prévues pour ces quinze nouvelles structures.
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 207 -->
 
 En conclusion, en dépit d’un contexte de gestion 2020 hors norme, la mobilisation des professionnels du secteur associatif habilité tout comme ceux du secteur public a permis la continuité des prises en charge des jeunes concernés. Une solidarité ponctuelle entre les professionnels des deux secteurs a également été observée, allant dans le sens du principe de complémentarité.
 
@@ -7888,7 +7693,6 @@ La consommation globale 2020 n'a pas été aussi dynamique que prévue en raison
 1 207 jeunes stagiaires PJJ ont pu bénéficier de ce dispositif. Le nombre de bénéficiaires est en baisse par rapport à l'exercice précédent (-344) mais le coût moyen de la rémunération d’un stagiaire estimé à 1 203 € a augmenté (+106 €) pour les motifs évoqués supra.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -7936,7 +7740,6 @@ Les principales dépenses de fonctionnement du secteur public hors immobilier co
 - les frais liés à l'entretien et au fonctionnement du parc automobile : 2,2 M€ (+0,7 M€ par rapport au PLF 2020) ; cette hausse résulte de la mutualisation des dépenses effectuées par les établissements et services au sein des directions interrégionales ; elle aurait dû être imputée sur l'action 1 ;
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 209 -->
 
 - les frais postaux et télécommunications : 0,8 M€ ; ce poste de dépenses connaît une baisse de 0,2 M€ par rapport au PLF 2020 ;
 
@@ -7967,7 +7770,6 @@ Les dépenses de gardiennage s’expliquent par la nécessité de protéger cert
 Elles correspondent à des dépenses d’assistance à maîtrise d’ouvrage et sur les BOP des DIR PJJ à des opérations d’entretien lourd imputées par erreur sur le titre 3.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### TITRE 5 : DÉPENSES D’INVESTISSEMENT (2,5 M€ EN AE ET 1,7 M€ EN CP)
 
@@ -8015,7 +7817,6 @@ Cette action regroupe les dépenses liées à la formation assurée par l'École
 <!-- /tableau -->
 
 <!-- p. 211 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 211 -->
 
 ### TITRE 3 : DÉPENSES DE FONCTIONNEMENT (7,5 M€ EN AE ET 8,7 M€ EN CP)
 
@@ -8052,7 +7853,6 @@ Ces dépenses correspondent à des travaux d’aménagement du pôle territorial
 Cette dépense correspond à la subvention dédiée au financement du festival du film de l’éducation.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -8076,7 +7876,6 @@ Cette dépense correspond à la subvention dédiée au financement du festival d
 ## ACCÈS AU DROIT ET À LA JUSTICE
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Accès au droit et à la justice Programme n° 101 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -8099,7 +7898,6 @@ En 2020, afin d’améliorer la qualité de la défense des bénéficiaires de l
 Enfin, l’année 2020 a vu aboutir une refonte complète du décret n°91-1266 du 19 décembre 1991 portant application de la loi relative à l'aide juridique, à l’issue d’un travail de concertation avec les représentants des juridictions et les représentants de la profession d’avocat. Si sa publication a dû être retardée en raison de la crise sanitaire, le nouveau décret n° 2020-1717 du 28 décembre 2020 relatif à l'aide juridictionnelle et à l'aide à l'intervention de l'avocat dans les procédures non juridictionnelles est néanmoins entré en vigueur le 1er janvier 2021. Il consacre un nouveau régime d’éligibilité à l’aide juridictionnelle, fondé sur le revenu fiscal de référence. Il ouvre également la voie à une dématérialisation du traitement des demandes d’aide puisque les travaux portant sur le nouveau système d’information pour l’aide juridictionnelle (SIAJ) ont été poursuivis tout au long de l’année 2020 de sorte que le déploiement du système commencera en 2021 pour s’achever en 2022.
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2020 BILAN STRATÉGIQUE Accès au droit et à la justice Programme n° 101 215 -->
 
 L’accès à la connaissance de ses droits, élément fondamental du pacte social, est mis en œuvre par le réseau judiciaire de proximité constitué par les maisons de justice et du droit (MJD), qui, en 2019, ont reçu plus de 1  048 000 personnes, convoquées ou visiteuses, et par les conseils départementaux de l’accès au droit (CDAD). Les crédits ouverts par la LFI 2020, en hausse annuelle de 4,2 %, ont été consommés à 96,3 %.
 
@@ -8134,7 +7932,6 @@ Concernant la justice restaurative, le comité national a produit un guide à de
 Le programme 101 a également financé les actions innovantes que des associations d’aide aux victimes ont menées lors des confinements successifs pour faire face aux situations les plus graves et venir en aide aux victimes les plus vulnérables dans un souci de proximité (permanences dans les supermarchés, téléconsultations, mise à disposition de tablette pour des visio-conférences en gendarmerie avec les victimes, etc.).
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Accès au droit et à la justice Programme n° 101 BILAN STRATÉGIQUE PLR 2020 -->
 
 De manière globale, après plusieurs années de forte croissance, les subventions versées par les cours d’appel aux 192 organismes (dont 189 associations) intervenant auprès des victimes d’infractions pénales ont continué de progresser (+ 0,7 %) de 2019 à 2020.
 
@@ -8165,7 +7962,6 @@ Après une augmentation de 1 M€ entre 2018 et 2019, les subventions versées 
 ### INDICATEUR 3.1 Taux de fréquentation des bureaux d'aide aux victimes (BAV) par les victimes d'infractions pénales
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accès au droit et à la justice Programme n° 101 217 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -8223,7 +8019,6 @@ Ministère de la justice, secrétariat général, sous-direction de la statistiq
 Ministère de la justice, secrétariat général, service de l'accès au droit et à la justice et de l'aide aux victimes pour la localisation des LAD.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Accès au droit et à la justice Programme n° 101 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Mode de calcul :
 
@@ -8256,7 +8051,6 @@ Actuellement, environ 1 700 structures partenariales et pluridisciplinaires (don
 Le contexte sanitaire a retardé la remontée des données utiles au calcul de la valeur de l'indicateur pour 2020, qui sera connue en mai 2021. Il est très probable que le taux aura progressé en 2020 en raison de la mise en place de nouvelles permanences dans les structures France Services.
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accès au droit et à la justice Programme n° 101 219 -->
 
 ### OBJECTIF
 
@@ -8319,7 +8113,6 @@ Cet indicateur met en rapport les deux grandeurs suivantes :
 - de la rétribution des auxiliaires de justice prêtant leur concours au bénéficiaire de l’aide juridictionnelle, témoin assisté, mis en examen, prévenu, accusé, condamné, ou ayant fait l'objet d'une procédure de comparution sur reconnaissance préalable de culpabilité (article 47 de la loi précitée).
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Accès au droit et à la justice Programme n° 101 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -8357,7 +8150,6 @@ Ministère de la justice, secrétariat général - service de l'expertise et de 
 - des questionnaires statistiques d’activité pour l’année N – 1, renseignés par les associations d’aide aux victimes et permettant de connaître le nombre de victimes reçues au sein de chaque BAV ;
 
 <!-- p. 221 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accès au droit et à la justice Programme n° 101 221 -->
 
 - de l’application Système d’Information décisionnel pénal – SID – alimentée hebdomadairement par l’application de gestion Cassiopée et permettant de connaître par tribunal judiciaire le nombre de jugements rendus en matière pénale au cours de l’année N – 1.
 
@@ -8376,7 +8168,6 @@ Ces structures ont pour mission d’offrir aux victimes un accueil personnalisé
 Afin de s'assurer que les BAV jouent effectivement leur rôle central, le ministère de la justice suit leur fréquentation par les victimes d’infractions pénales grâce à deux sous-indicateurs. Les résultats disponibles au moment de la rédaction du RAP ne sont pas suffisamment consolidés et statistiquement significatifs pour être communiqués. Les réalisations précises et définitives des deux sous-indicateurs, en amélioration constante les dernières années, seront connues en mai 2021 pour ce qui concerne l'année 2020.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Accès au droit et à la justice Programme n° 101 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -8427,7 +8218,6 @@ Afin de s'assurer que les BAV jouent effectivement leur rôle central, le minist
 <!-- /tableau -->
 
 <!-- p. 223 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Accès au droit et à la justice Programme n° 101 223 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -8462,7 +8252,6 @@ Afin de s'assurer que les BAV jouent effectivement leur rôle central, le minist
 <!-- /tableau -->
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Accès au droit et à la justice Programme n° 101 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p224-t196 pages=224 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -8506,7 +8295,6 @@ Afin de s'assurer que les BAV jouent effectivement leur rôle central, le minist
 <!-- /tableau -->
 
 <!-- p. 225 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Accès au droit et à la justice Programme n° 101 225 -->
 
 <!-- tableau id=p225-t136 pages=225 -->
 - **Titre** : ARRÊTÉS DE REPORT DE FDC
@@ -8544,7 +8332,6 @@ Afin de s'assurer que les BAV jouent effectivement leur rôle central, le minist
 <!-- /tableau -->
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Accès au droit et à la justice Programme n° 101 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -8574,7 +8361,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 227 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Accès au droit et à la justice Programme n° 101 227 -->
 
 <!-- tableau id=p227-t150 pages=227 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
@@ -8597,7 +8383,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -8642,7 +8427,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 En 2019, les rétributions versées par les CARPA aux avocats prêtant leur concours aux personnes bénéficiant de l'aide juridictionnelle ont été financées par des crédits budgétaires et par deux ressources extra-budgétaires affectées au Conseil national des barreaux (CNB) et prélevées l'une sur la taxe spéciale sur les contrats d’assurance (TSCA)
 
 <!-- p. 229 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Accès au droit et à la justice Programme n° 101 229 -->
 
 appliquée aux contrats d'assurance de protection juridique, l'autre sur le produit de certaines amendes pénales. La première ressource était plafonnée à 45 M€, la seconde à 38 M€.
 
@@ -8691,7 +8475,6 @@ La totalité de crédits reportés et ouverts ont été alloués à l'action 03 
 <!-- /tableau -->
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -8728,12 +8511,10 @@ La totalité de crédits reportés et ouverts ont été alloués à l'action 03 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 231 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Accès au droit et à la justice Programme n° 101 231 -->
 
 Les CP 2021 sur des engagements antérieurs à l'année 2021 concernent le numéro d'appel téléphonique «  116 006 » ouvert aux victimes et le dispositif de téléassistance grave danger (TGD).
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -8784,7 +8565,6 @@ et, d’autre part, les rétributions versées pour leurs interventions :
 - en matière d’assistance aux détenus ;
 
 <!-- p. 233 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Accès au droit et à la justice Programme n° 101 233 -->
 
 2 – les autres auxiliaires de justice rétribués pour leurs interventions au titre de l'aide juridictionnelle au sens strict ;
 
@@ -8832,7 +8612,6 @@ Ressource budgétaire finale (392,49 M€)
 En 2020, 392 492 514 € de CP ont été consommés contre 381 470 449 € en 2019, soit une augmentation de 2,9 %.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Recette extra-budgétaire
 
@@ -8877,7 +8656,6 @@ Selon les données de l’UNCA, en 2020, le montant total des règlements défin
 <!-- /tableau -->
 
 <!-- p. 235 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Accès au droit et à la justice Programme n° 101 235 -->
 
 L'augmentation du coût moyen d'une mission observée depuis 2015 résulte des effets cumulés :
 
@@ -8918,7 +8696,6 @@ Après une augmentation sensible du nombre d’interventions rétribuées entre 
 En 2020, le montant total des rétributions reçues par les avocats de Nouvelle-Calédonie a été de 339  192 € contre 360 358 € en 2019.
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les avocats ont ainsi reçu 56 535 556 € (= 56 196 364 + 339 192) pour rétribution de leurs interventions lors de gardes à vue, de rétentions ou d'auditions libres.
 
@@ -8965,7 +8742,6 @@ L’année 2020 a connu une fort recul du nombre d’interventions en raison d�
 Le montant des rétributions reçues par les avocats de Nouvelle-Calédonie a été de 26 040 €.
 
 <!-- p. 237 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Accès au droit et à la justice Programme n° 101 237 -->
 
 Ainsi, en 2019, les avocats ont reçu 3 050 431 € (= 3 024 391 + 26 040) pour rétribution de leurs interventions d’assistance à des détenus.
 
@@ -9004,7 +8780,6 @@ Jusqu'en 2019, la contractualisation a reposé sur deux dispositifs :
 Les discussions menées à partir de 2018 entre le ministère de la justice, les représentants de la profession d’avocat et les représentants des chefs de cour et de juridiction ont ouvert la voie à la fusion, à partir du 1 er janvier 2020, des deux dispositifs existants en un instrument unique, la convention locale relative à l’aide juridique, qui repose sur des critères de qualité plus pertinents et plus homogènes. Instaurées par le décret n° 2019-1505 du 30 décembre 2019, les conventions locales rendent plus efficace la défense des bénéficiaires de l'aide juridictionnelle grâce à l'organisation de permanences d'avocats. Elles permettent d'étendre la couverture territoriale de la contractualisation. En effet, le nouveau dispositif a suscité l’intérêt de barreaux et des juridictions puisque, au cours de sa première année d’existence, 106 conventions ont été conclues. Pour 97 d’entre elles, la dotation afférente a pu être versée sur des crédits 2020 pour un montant total de 10 446 443 €.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### 5 – SUBVENTION VERSÉE À L'UNCA (0,07 M€)
 
@@ -9045,7 +8820,6 @@ Pour sa contribution à la remontée d'information sur le coût et la nature des
 <!-- /tableau -->
 
 <!-- p. 239 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Accès au droit et à la justice Programme n° 101 239 -->
 
 ### ACTION
 
@@ -9098,7 +8872,6 @@ Sur les 8 615 000 € de crédits en AE et CP ouverts en loi de finances initia
 Afin que les CDAD contribuent au développement des France Services, les crédits ouverts par la LFI pour 2020 étaient supérieurs de 4 % à ceux ouverts l’année précédente.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### Bilan 2020
 
@@ -9145,7 +8918,6 @@ Soutien des associations nationales d’accès au droit spécialisées (0,11 M�
 En 2020, 112 500 € (contre 135 500 € en 2019) ont été dépensés en AE et en CP pour subventionner 9 associations spécialisées (contre 11 en 2019) réalisant des actions d’envergure nationale, le cas échéant dans le cadre de la charte nationale de l'accès au droit, qui excédent le champ de compétence local des CDAD, notamment en direction de publics fragiles (jeunes, population issue de l’immigration, personnes incarcérées, gens du voyage, personnes en situation de pauvreté et d’exclusion, personnes en situation de handicap, etc.).
 
 <!-- p. 241 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Accès au droit et à la justice Programme n° 101 241 -->
 
 ### ACTION
 
@@ -9198,7 +8970,6 @@ En 2020, ont été consommés 3 406 679 € en AE et 2 350 531 € en CP, 
 - 2 844 761 € en AE (progression annuelle de 167 %) et 1 755 245 € en CP (progression annuelle de 62 %) pour le dispositif TGD. La croissance de ce type de dépense résulte de celle du nombre de téléphones déployés, qui est passé de 1 216 en fin d’année 2019 à 1 716 en fin d’année 2020, au-delà des objectifs initiaux. Elle traduit la volonté gouvernementale de lutter contre les violences conjugales et a été facilitée par l’assouplissement des règles d’octroi des TGD par les procureurs de la République ;
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 - 8 097 € en AE (recul annuel de 49 %) et 7 274 € en CP (recul annuel de 54 %) pour le renouvellement de mobilier et de matériel informatique de BAV ;
 
@@ -9245,7 +9016,6 @@ En 2020, 24 399 773 € en AE et en CP ont été consommés après un rétablis
 - 19 042 845 € ont été versés pour les interventions en dehors des BAV de 189 associations, de 2 communes et d'un établissement public de santé.
 
 <!-- p. 243 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Accès au droit et à la justice Programme n° 101 243 -->
 
 <!-- tableau id=p243-t159 pages=243 -->
 - **Titre** : L'évolution des subventions versées pour des actions menées localement en matière d'aide aux victimes est la suivante :
@@ -9300,7 +9070,6 @@ En 2020, ont été consommés 2 198 080 € en AE et en CP. Les subventions v
 - 611 080 €, soit une progression de 0,8 %, pour subventionner une fédération, 21 associations d’aide aux victimes et associations de victimes et un groupement d’intérêt public (contre une fédération et 18 associations en 2019). Ces structures interviennent dans un domaine spécifique : justice restaurative ; lutte contre la violence routière, les violences familiales, le racisme et les discriminations, l'esclavage domestique, la traite des êtres humains, les agressions et crimes sexuels, les violences sexuelles et/ou autres maltraitances concernant les mineurs victimes ; accompagnement de victimes d'acte de terrorisme ;
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 - 200 000 € représentant la contribution, inchangée en 2020, du ministère de la justice, qui, au côté de cinq autres ministères, soutient le Centre national de ressources et résilience (CN2R), dont l'objectif est d'améliorer la connaissance et l'harmonisation des pratiques en matière de prise en charge du stress post-traumatique subi par une victime d'attentat.
 
@@ -9349,7 +9118,6 @@ Sur le total versé, 270 750 € (contre 373 500 € en 2019, soit une dimin
 <!-- /tableau -->
 
 <!-- p. 245 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Accès au droit et à la justice Programme n° 101 245 -->
 
 ### DÉPENSES D’INTERVENTION
 
@@ -9392,7 +9160,6 @@ L'évolution des subventions versées en 2020 à 290 associations locales (contr
 <!-- /tableau -->
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Sur les 299 organismes subventionnés en 2020, 121 ont œuvré uniquement dans le domaine de la médiation, 79 uniquement au titre d’un espace de rencontre et 99 ont exercé une activité mixte.
 
@@ -9412,7 +9179,6 @@ En 2020, 133 000 € en AE et en CP (contre 148 500 € en 2019) ont été d�
 <!-- /tableau -->
 
 <!-- p. 247 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Accès au droit et à la justice Programme n° 101 247 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -9442,7 +9208,6 @@ La mission de recherche « droit et justice » a reçu :
 ## CONDUITE ET PILOTAGE DE LA POLITIQUE DE LA JUSTICE
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Conduite et pilotage de la politique de la justice Programme n° 310 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -9469,7 +9234,6 @@ L’exécution 2020 est de 182,5 M€, dont 143,9 M€ HCAS, à comparer aux 1
 Concernant les dépenses-hors titre 2, les engagements réalisés s’élèvent à 307,3 M€ et les crédits de paiement ont été consommés à hauteur de 293,2 M€ soit 92 % des ressources ouvertes en LFI (318 M€). Les ressources prévues en LFI ont notamment fait l’objet d’une mesure d’annulation de crédits à hauteur de 8,3  M€ en AE et 25,0 M€ en CP au titre des arbitrages de fin de gestion, prenant en compte l’impact de la situation sanitaire sur le calendrier et la trajectoire financière des opérations d’investissement en 2020.
 
 <!-- p. 251 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage de la politique de la justice BILAN STRATÉGIQUE Programme n° 310 251 -->
 
 S’agissant de l’informatique ministérielle, l’année 2020 est la troisième année consécutive de mise en œuvre du PTN, initié en 2018 et inscrit dans le grand plan d’investissement (GPI). La consommation des crédits de paiement s’élève à 196,4 M€, soit un montant en progression de 2 % par rapport à 2019. Cette situation est principalement liée à l’impact de la crise sanitaire qui s’est traduit par :
 
@@ -9500,7 +9264,6 @@ janvier 2021 en raison du départ retardé de l’Agence Régionale Santé d’
 Les dépenses de fonctionnement courant ont significativement augmenté avec la mise en œuvre du protocole sanitaire sur l’ensemble des sites de l’administration centrale (coût estimé à 3,3  M€) et s’élèvent à 16,8 M€ en CP, soit un dépassement de 11 % des ressources initiales ouvertes en LFI. L'achat d'un stock important de 9 millions de masques par l’intermédiaire de la cellule interministérielle de crise a permis de réaliser des économies d'échelle et donc de minimiser l’impact financier. L’impact de la crise sanitaire s’est traduit parallèlement par une diminution des dépenses sur les frais de déplacement de l’administration centrale et les activités d’études, d’évaluations et de recherches.
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Conduite et pilotage de la politique de la justice Programme n° 310 BILAN STRATÉGIQUE PLR 2020 -->
 
 Concernant l’action sociale, la santé au travail et le handicap, des efforts importants continuent d’être réalisés, avec une progression des crédits de 8,4 % qui porte à 29,7 M€ le niveau de ressources ouvertes en LFI pour permettre de financer les dispositifs idoines.
 
@@ -9535,7 +9298,6 @@ Au global, les dépenses de l’action sociale ministérielle s’élèvent à 2
 ### INDICATEUR 1.6 Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
 <!-- p. 253 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage de la politique de la justice Programme n° 310 253 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -9583,7 +9345,6 @@ Calcul du taux d'écart budgétaire :
 Sources des données : APIJ et service immobilier ministériel du secrétariat général.
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Conduite et pilotage de la politique de la justice Programme n° 310 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### INDICATEUR 1.2 – Efficience de la fonction achat
 
@@ -9625,7 +9386,6 @@ Les indicateurs rendent compte des dépassements (respectivement de coûts et de
 Source des données : secrétariat général, service des systèmes d'information et de communication (SSIC).
 
 <!-- p. 255 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage de la politique de la justice Programme n° 310 255 -->
 
 ### INDICATEUR 1.4 – Performance des SIC
 
@@ -9681,7 +9441,6 @@ Mode de calcul : L’indicateur correspond au ratio du nombre de sites dont le d
 Source des données : secrétariat général, service du Numérique (SNum)
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Conduite et pilotage de la politique de la justice Programme n° 310 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### INDICATEUR 1.5 – Ratio d'efficience de la gestion des ressources humaines
 
@@ -9738,7 +9497,6 @@ Sont considérées comme bénéficiaires de l’obligation d’emploi, les perso
 - Titulaire d’une reconnaissance de travailleur handicapé,
 
 <!-- p. 257 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage de la politique de la justice Programme n° 310 257 -->
 
 - Victimes d'accidents du travail ayant entraîné une incapacité permanente au moins égale à 10 % ou de maladies professionnelles et titulaires d’une rente attribuée au titre d’un régime de sécurité sociale
 
@@ -9787,7 +9545,6 @@ Des retards sont constatés sur certaines opérations : SEVESO à Lille-Loos, �
 Ainsi, l’intégration des nouvelles opérations dans le périmètre de calcul a pour une conséquence une hausse, au global, du taux par rapport au réalisé 2019. Le taux d’écart calendaire constaté à 11,31 % devient supérieur à la cible fixée initialement au PAP 2020 (9,24 %).
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Conduite et pilotage de la politique de la justice Programme n° 310 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### INDICATEUR 1.2 Efficience de la fonction achat
 
@@ -9830,7 +9587,6 @@ La poursuite de ces actions en 2021 ainsi que les évolutions applicatives progr
 La part de sollicitations résolues au niveau 1 s’élève à 40 %, la baisse par rapport à l’année précédente reflétant les difficultés quotidiennes liées à la montée en puissance de cette entité qui déploie son offre de services auprès des utilisateurs lorsqu’ils rencontrent une difficulté dans le recours à l’informatique dans toutes ses composantes. Cette montée en puissance se concrétise par l’augmentation du périmètre au sens fonctionnel, technique et organisationnel.
 
 <!-- p. 259 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage de la politique de la justice Programme n° 310 259 -->
 
 Plusieurs actions de communication, d’outillage ou d’organisation augmentent progressivement la visibilité du CSI vis à vis des agents et la capacité de la structure à monter en puissance sur les actions de niveau 1 pour la totalité du système d’informations.
 
@@ -9859,7 +9615,6 @@ Les prévisions annuelles varient à la hausse ou à la baisse selon les program
 Le ministère passe ainsi son taux d’emploi direct sur l’effectif global rémunérée au 1er janvier 2020 à 6,57 % alors qu’il correspondait à 6,17 % au 1er janvier 2019. Ainsi, le taux d’emploi de travailleurs en situation de handicap, pour l’ensemble du ministère, est en progression constante.
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Conduite et pilotage de la politique de la justice Programme n° 310 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -9890,7 +9645,6 @@ Le ministère passe ainsi son taux d’emploi direct sur l’effectif global ré
 <!-- /tableau -->
 
 <!-- p. 261 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conduite et pilotage de la politique de la justice Programme n° 310 261 -->
 
 <!-- tableau id=p261-t192 pages=261 lignes="Prévision LFI 2020|Consommation 2020" -->
 - **Titre** : 2020 / CRÉDITS DE PAIEMENT
@@ -9917,7 +9671,6 @@ Le ministère passe ainsi son taux d’emploi direct sur l’effectif global ré
 <!-- /tableau -->
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Conduite et pilotage de la politique de la justice Programme n° 310 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -9964,7 +9717,6 @@ Le ministère passe ainsi son taux d’emploi direct sur l’effectif global ré
 <!-- /tableau -->
 
 <!-- p. 263 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conduite et pilotage de la politique de la justice Programme n° 310 263 -->
 
 <!-- tableau id=p263-t226 pages=263 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -10004,7 +9756,6 @@ Le ministère passe ainsi son taux d’emploi direct sur l’effectif global ré
 <!-- /tableau -->
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Conduite et pilotage de la politique de la justice Programme n° 310 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -10046,7 +9797,6 @@ Le ministère passe ainsi son taux d’emploi direct sur l’effectif global ré
 <!-- /tableau -->
 
 <!-- p. 265 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conduite et pilotage de la politique de la justice Programme n° 310 265 -->
 
 <!-- tableau id=p265-t136 pages=265 -->
 - **Titre** : ARRÊTÉS DE REPORT D'AENE
@@ -10094,7 +9844,6 @@ Le ministère passe ainsi son taux d’emploi direct sur l’effectif global ré
 <!-- /tableau -->
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Conduite et pilotage de la politique de la justice Programme n° 310 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p266-t136 pages=266 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -10114,7 +9863,6 @@ Le ministère passe ainsi son taux d’emploi direct sur l’effectif global ré
 <!-- /tableau -->
 
 <!-- p. 267 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 267 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -10157,7 +9905,6 @@ Les enjeux de la loi de programmation de la justice concernant le plan de transf
 Par ailleurs, les dépenses au titre des prestations sociales principalement les factures réglées à pôle emploi ont été en hausse par rapport à 2019 (+6 %), conséquence même de la crise sanitaire.
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### Les crédits hors-titre 2
 
@@ -10214,7 +9961,6 @@ Le P310 a bénéficié en 2020 de ressources en provenance de quatre fonds de co
 - 0,23 M€ au titre des fonds de l’Agence de recouvrement des avoirs et saisis confisqués (AGRASC).
 
 <!-- p. 269 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 269 -->
 
 Le programme 310 a bénéficié également de 77,3 K€ d'attributions de produits essentiellement composé de recettes issues de la revente de véhicules dans le cadre de la politique de renouvellement du parc automobile de l'administration centrale.
 
@@ -10263,7 +10009,6 @@ Le montant de la réserve de précaution hors titre 2 s'élève à 8,28 M€ en
 <!-- /tableau -->
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Le plafond d’autorisation d’emplois (PAE) est de 2 467 ETPT (après retraitements de +20 ETPT sur le PAE constaté dans Chorus de 2 447 ETPT), soit un dépassement de 35 ETPT par rapport au plafond du programme.
 
@@ -10302,7 +10047,6 @@ Au 31 décembre 2020, le solde des transferts en gestion réalisés en 2020 s’
 - - 1 ETPT (en catégorie personnels d'encadrement), pour un montant de – 0,09 M€, dans le cadre de la constitution de l'équipe projet du réseau interministériel de l’État (RIE).
 
 <!-- p. 271 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 271 -->
 
 <!-- tableau id=p271-t189 pages=271 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -10340,7 +10084,6 @@ Le schéma d'emplois 2020 se répartit comme suit :
 - + 9 ETP (8 en personnels d'encadrement et 1 en catégorie A métiers du social, de l'insertion et de l'éducatif) pour le renforcement de la qualité de vie au travail au sein du ministère avec le recrutement de référents hygiène, sécurité, conditions de travail et handicap dans les délégations interrégionales du secrétariat général. Ces créations d’emplois visent notamment à développer les actions en faveur de la santé, de la sécurité au travail et de l’emploi des personnes en situation de handicap.
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les enjeux de la Loi de programmation pour la Justice (LPJ) pour les emplois du programme 310 reposent essentiellement sur la poursuite du plan de transformation numérique (PTN). En 2021, le schéma d'emplois du programme, initialement établi en LFI à + 50 ETP sera ramené à + 33 créations, les recrutements programmés au titre du PTN (50 ETP) étant préservés au prix d’une réduction des emplois sur les autres fonctions du programme (-17 ETP).
 
@@ -10392,7 +10135,6 @@ Les effectifs des 9 délégations interrégionales du secrétariat général son
 La répartition du PAE à hauteur de 2467 ETPT prend en compte les créations et transferts réalisés en 2020.
 
 <!-- p. 273 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 273 -->
 
 Le PAE exécuté en 2020 s'établit comme suit :
 
@@ -10442,7 +10184,6 @@ Le ratio 2,78 % est en hausse par rapport à celui de 2019 (2,48 %) s'expliqua
 Effectifs gérés: Les effectifs sont conformes au plafond d'autorisation d'emplois. 97,82 % des agents sont intégralement gérés par le P310 et 2,18 % sont des agents gérés hors plafond d'emplois.
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p274-t136 pages=274 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -10504,7 +10245,6 @@ Parmi les dépenses de prestations sociales (3,26 M€), l'allocation d'aide au
 <!-- /tableau -->
 
 <!-- p. 275 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 275 -->
 
 La ligne « Autres » de la rubrique « débasage de dépenses au profil atypique » (-0,26 M€) intègre principalement les rétablissements de crédits (0,70 M€), les remboursements des agents mis à disposition (-0,49 M€) et les crédits d'apprentissage (-0,47 M€).
 
@@ -10536,7 +10276,6 @@ Le coût moyen chargé HCAS est valorisé à 62 262 € pour les entrées dont 
 Le coût de sortie inférieur au coût d'entrée s'agissant de la catégorie B greffe peut s'expliquer par la faiblesse des effectifs.
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p276-t136 pages=276 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -10582,7 +10321,6 @@ La ligne "autres" intègre les crédits pour l'action en faveur du personnel en 
 Enfin, le poste de dépense "famille, vacances" comprend les dépenses liées aux séjours familles et enfants ainsi que celles liées à la politique en faveur de la petite enfance (CESU et places en crèches).
 
 <!-- p. 277 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 277 -->
 
 ### COÛTS SYNTHÉTIQUES
 
@@ -10633,7 +10371,6 @@ Le dénominateur du ratio est valorisé en nombre de postes.
 Source des données : secrétariat général, service du numérique (SNUM)
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Le ratio d’efficience bureautique 2020 est estimé à 955,97 €, en nette augmentation relativement à l’année précédente (769,68 €). L'année 2020 est caractérisée par l’impératif d’adapter les habitudes de travail aux conditions de la crise sanitaire. La conséquence est un investissement massif en outils bureautiques de mobilité. Ainsi, le ministère a connu une forte accélération de la généralisation de la dotation en ultraportables des agents des services centraux et déconcentrés.
 
@@ -10642,7 +10379,6 @@ Au-delà des ultraportables, l’exigence de mobilité des agents a requis un ef
 Des investissements ont été également consentis sur la téléphonie mobile et sur la téléphonie IP, ceci tout à la fois pour renforcer la sécurité, pour résoudre les problèmes liés à l’obsolescence et pour améliorer le service aux utilisateurs et aux justiciables par une plus grande disponibilité des agents.
 
 <!-- p. 279 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 279 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -10678,7 +10414,6 @@ La dématérialisation du bulletin n°3 a effectivement été mise en service fi
 <!-- /tableau -->
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p280-t130 pages=280 -->
 - **Titre** : Évolution du coût et de la durée
@@ -10722,7 +10457,6 @@ Le projet CASSIOPEE V2 de déploiement de Cassiopée aux cours d’appel, chambr
 Par ailleurs, sont en cours de développement l’interface entre CASSIOPEE et l’outil de gestion des scellés du tribunal de Paris (SPARK) et la transmission de données de CASSIOPEE vers GENESIS. Ces évolutions de périmètre conduisent à réévaluer les délais à 85 mois et le coût du projet au lancement de 4,4  M€ à 20,6 M€ en intégrant ces éléments. L’application Cassiopée V2 a été  achevée au cours de l’année 2020. Toutefois, les priorités politiques et législatives ont orienté les efforts de développement sur d’autres actions entrainant un décalage de l’achèvement du déploiement de Cassiopée V2 pour la version Cour d’appel.
 
 <!-- p. 281 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 281 -->
 
 Les évolutions dans le cadre de la maintenance de CASSIOPEE en sus du périmètre du projet « Cour d’appel v2 » comprennent le « module scellés » dédié à la gestion des saisies et biens confisqués (déploiement réalisé sur 154 juridictions), le « Bloc peines LPJ », le raccordement au portail du justiciable, les évolutions de la procédure pénale numérique (PPN) et la forfaitisation des délits de stupéfiants.
 
@@ -10771,7 +10505,6 @@ Les objectifs sont désormais d'intégrer la pré-liquidation de la paye (en rem
 - l’intégration des conseillers prud’hommes (15 000) dans le SIRH en vue de les prendre en compte en pré-liquidation de paye est en cours en coordination avec les vagues de la DSJ.
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Fin décembre 2020, 98 092 agents ont été payés par le SIRH avec objectif d’atteindre l’ensemble des agents, à savoir, 108 000 pour la fin de l’année 2021.
 
@@ -10822,7 +10555,6 @@ Le déroulement du projet était conforme aux plannings prévisionnels révisés
 <!-- /tableau -->
 
 <!-- p. 283 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 283 -->
 
 Les coûts et délais de la colonne « Actualisation » intègrent des modifications de périmètre expliquant les écarts avec les données de la colonne « Au lancement »: intégration de la pré-liquidation de la paie, élargissement aux conseillers prud’homaux (+ 15 000) et aux collaborateurs occasionnels du service public de la justice – COSP (+ 15 000).
 
@@ -10856,7 +10588,6 @@ La crise sanitaire a eu pour conséquence une re priorisation politique sur le S
 <!-- /tableau -->
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### COÛT ET DURÉE DU PROJET
 
@@ -10898,7 +10629,6 @@ L’archivage de ces données numériques doit aller au-delà de leur seule cons
 Ce très grand nombre de données est également soumis à une gestion fine de la confidentialité tout en proposant un point d'accès unique aux données et documents numériques et physiques archivés.
 
 <!-- p. 285 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 285 -->
 
 PROJAE (PROgramme de la Justice pour l’Archivage Électronique), a débuté en juin 2017 et a été validé début juillet 2018 par la DINUM (Art. 3). C’est donc la troisième année que ce projet est pris en compte dans le calcul de l’indicateur 1.4. La notification du marché a eu lieu en juin 2020. Le déploiement est prévu de novembre 2021 à novembre 2023. Le retard initial s’explique par le temps supplémentaire nécessaire pour la réalisation de la procédure concurrentielle négociée.
 
@@ -10943,7 +10673,6 @@ Au-delà de la mise en œuvre technique des infrastructures, trois cas d’usage
 En 2020 a également été validé le plan d’action stratégique « Convergences 2024 ». Autour des trois objectifs que constituent la confiance dans les services offerts par l’agence, la souveraineté de l’État et la maîtrise par la puissance publique, il trace les grands axes de travail de l’agence notamment pour la construction de son futur système d’information. Les travaux évoqués précédemment en constituent une première déclinaison visant à compléter les services offerts historiquement par la PNIJ.
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p286-t130 pages=286 -->
 | Année de lancement du projet | 2018 |
@@ -10989,7 +10718,6 @@ En 2020, des améliorations ont été apportées concernant le sous-système de 
 <!-- /tableau -->
 
 <!-- p. 287 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 287 -->
 
 ### COÛT ET DURÉE DU PROJET
 
@@ -11036,7 +10764,6 @@ Cette acquisition a permis la mise en œuvre du projet de regroupement des servi
 La valeur du Parc immobilier du Secrétariat Général est inscrite à l’actif du bilan de l’État. Elle comprend des immobilisations en cours (travaux et constructions non encore achevées) et des immobilisations en service (terrains et bâtiments) contrôlés par le Ministère de la Justice.
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 On y trouve notamment l’immeuble « le Millénaire » hébergeant les services centraux du ministère, acquis en crédit-bail et les bâtiments de la place Vendôme, ces derniers étant entrés comptablement dans la catégorie des bâtiments en 2019.
 
@@ -11050,7 +10777,6 @@ On y trouve notamment l’immeuble « le Millénaire » hébergeant les servic
 <!-- /tableau -->
 
 <!-- p. 289 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 289 -->
 
 <!-- tableau id=p289-t157 pages=289 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -11095,7 +10821,6 @@ Les engagements restant à payer au 31/12/2020 s'élèvent à 419 243 599 € e
 - le fonctionnement interne hors-immobilier (1 %).
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -11137,7 +10862,6 @@ En 2020, les dépenses globales de fonctionnement réalisées sont bien inférie
 Concernant les dépenses d’intervention, l’activité de soutien du garde des sceaux aux associations est également impactée par la situation sanitaire qui a perturbé, notamment pendant le confinement, le calendrier des demandes de subventions et les délais d’instruction des dossiers.
 
 <!-- p. 291 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 291 -->
 
 ### ACTION
 
@@ -11182,7 +10906,6 @@ Cette action regroupe les fonctions d’inspection générale et d’évaluation
 Les personnels de l'action n°03 représentent 164 ETPT.
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p292-t158 pages=292 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -11216,7 +10939,6 @@ Pour le titre 6, ce poste de dépenses correspond aux crédits alloués aux orga
 Le montant des dépenses d’intervention réalisées dépasse de 0,2 M€, soit environ 12 %, les prévisions de la LFI. Cet écart est justifié par la nécessité d’augmenter la part de financement du programme au plan de coopération européen et international.
 
 <!-- p. 293 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 293 -->
 
 ### ACTION
 
@@ -11259,7 +10981,6 @@ Les personnels de cette action se répartissent entre les agents du secrétariat
 Ces crédits recouvrent les dépenses de fonctionnement courant et les dépenses immobilières (hors travaux lourds) des services de l’administration centrale et des délégations interrégionales du secrétariat général. La subvention pour charges de service public (SCSP) versée à l'Agence publique pour l'immobilier de la justice (APIJ) relève également de ces dépenses.
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### 1. Les dépenses de fonctionnement courant hors dépenses immobilières (15,1 M€ en AE et 14 M€ en CP)
 
@@ -11292,7 +11013,6 @@ Ces dépenses couvrent principalement des opérations de travaux ainsi que l’a
 En 2020, les dépenses d’investissement de l’action 4 s’élèvent à 1,8 M€ en AE et 4,0 M€ en CP pour l’exercice 2020 pour une prévision inscrite en LFI de 1,4 M€ en AE et 6,2 M€ en CP.
 
 <!-- p. 295 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 295 -->
 
 En effet, le ministère avait prévu en 2020 d’engager plusieurs opérations de travaux structurants sur les sites de l’administration centrale et des délégations interrégionales. Toutefois, la pandémie a fortement affecté et retardé les chantiers et par voie de conséquence, entraîné un décalage de deux à trois mois pour l’ensemble des travaux lourds des sites de l’administration centrale.
 
@@ -11335,7 +11055,6 @@ Les personnels de l'action 09 exercent leur activité au sein du service de l'in
 <!-- /tableau -->
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 La consommation des crédits de paiement de l'informatique (hors dépenses de personnel) s’élève à 227,3  M€ en AE et 196,4 M€ en CP. Outre la répartition par nature comptable des dépenses (titre 3 et titre 5), les dépenses de l'informatique ministérielle par finalité/destination se décompose comme suit :
 
@@ -11362,7 +11081,6 @@ En conséquence, le niveau de réalisation des dépenses de titre 3 (202,6 M€
 Les dépenses de fonctionnement portent sur le maintien en condition opérationnelle du système d’information du ministère de la justice (matériels et logiciels) mais également sur les télécommunications (réseau, visioconférence, une partie des dépenses de téléphonie). Elles sont au cœur même du service rendu au quotidien par le Service du numérique de la justice (SNUM) à l’ensemble des agents du ministère. Ces dépenses se décomposent comme suit.
 
 <!-- p. 297 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 297 -->
 
 <!-- tableau id=p297-t120 pages=297 -->
 | Libellé de l'activité | Consommation en AE | Consommation en CP |
@@ -11406,7 +11124,6 @@ Les projets de modernisation de la téléphonie des directions métier, notammen
 Concernant la téléphonie mobile, au 31 décembre 2020, le parc de téléphones sécurisé Hermès déployés au cours de l’année était de 3 829 matériels contre 629 en 2019, pour un parc total d’environ 26 000 téléphones mobiles.
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 En ce qui concerne le renouvellement et l’extension du parc de visioconférence, le parc est en croissance constante au minimum +20 % chaque année.
 
@@ -11443,7 +11160,6 @@ Les chantiers de sécurité des systèmes d'information (SSI) visent à augmente
 En liaison avec le fonctionnaire de sécurité des systèmes d'information (FSSI), le SNum doit se doter d’un outillage permettant d’assurer la veille des bulletins de sécurité, la gestion des incidents et leur remédiation, le pilotage des plans d’action SSI et les études de sécurité.
 
 <!-- p. 299 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 299 -->
 
 Pour améliorer la protection des données métier, les travaux consisteront à renforcer le contrôle du cycle de vie des comptes d’accès applicatif, à offrir des capacités d’anonymisation et de chiffrement pour les informations issues des systèmes métier.
 
@@ -11490,7 +11206,6 @@ Le budget du P310, supporte les frais de développement et de maintien en condit
 L’importante montée en charge de la PNIJ depuis 2016 a permis tout frais compris de produire une interception judiciaire pour un coût journalier 50 % moins élevé que chez un prestataire, les économies ainsi générées s’élèvent à 50 M€ annuellement.
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### B. Les crédits du Plan de transformation numérique
 
@@ -11537,7 +11252,6 @@ De nombreux projets visent à moderniser les applications ou à fournir de nouve
 Ainsi, le chantier du numérique en détention (NED) s’est poursuivi en 2020. Ce projet consiste à créer un portail numérique composé de divers services à destination de différents publics de l’administration pénitentiaire (personnel pénitentiaire, personnes détenues et leurs familles).
 
 <!-- p. 301 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 301 -->
 
 ### b) le domaine de la justice civile
 
@@ -11582,7 +11296,6 @@ L’application ORIGINE permet la planification et l’optimisation de l'organis
 La justice des mineurs est de plus en plus globalisante et caractérisée par son caractère transverse. La mise en œuvre des décisions de justice des mineurs est confiée à une multitude d’intervenants dont les domaines se recouvrent partiellement (SP DPJJ, SAH) et où les conseils départementaux interviennent également (ASE). Les acteurs associatifs et les conseils départementaux sont techniquement indépendants : ils disposent de leurs propres systèmes d’information couvrant partiellement les besoins sur des périmètres métier différents, non urbanisés, non partagés, n’échangeant pas entre eux et dont les données sont structurées différemment. Ils ne disposent pas d’accès au RIE.
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Le projet PARCOURS vise à refondre GAME, dans une approche individus et non plus dans une approche mesures, et à fusionner GAME et IMAGES, utile aux professionnels, approprié par les professionnels.
 
@@ -11631,7 +11344,6 @@ Dans le cadre de la stratégie de transformation des centres informatiques condu
 (Assistance à maîtrise d'ouvrage, Assistance à maîtrise d’œuvre)
 
 <!-- p. 303 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 303 -->
 
 <!-- tableau id=p303-t168 pages=303 -->
 - **Titre** : CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
@@ -11669,7 +11381,6 @@ Sur l’axe 2, des étapes importantes ont été franchies en 2020 :
 - Quant au projet SIAJ, en 2020, les développements réalisés en vue du lancement prochain de l’expérimentation, permettront pour le justiciable de déposer et de suivre l’instruction d’une demande en ligne jusqu’à sa décision tout en maintenant le circuit papier.
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 - Le premier palier du TIG est réalisé en 2020. Il permet la visualisation des offres de postes TIG de manière géo localisée
 
@@ -11711,7 +11422,6 @@ Les immobilisations incorporelles du Secrétariat Général sont également insc
 <!-- /tableau -->
 
 <!-- p. 305 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 305 -->
 
 ### ACTION
 
@@ -11757,7 +11467,6 @@ Hors dépenses de personnel, le budget de l’action sociale ministérielle est 
 L’activité affiche un niveau de réalisation en baisse de 19 % et 23 % en AE et CP (5,25 M€ en AE et de 5 M€ en CP) par rapport aux prévisions LFI. Cet écart significatif s’explique exclusivement par la mise en place d’un confinement au mois de mars 2020 en réponse à la crise sanitaire. Durant cette période, les agents en télétravail n’ont donc pas fréquenté les lieux de restauration administrative. Malgré un retour progressif des agents sur site opéré en mai 2020, le télétravail a perduré pour beaucoup d’entre deux.
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Le détail de la consommation est constitué par une majorité de crédits de titre 3 et pour une faible partie par des crédits de Titre 6 (dépense d’intervention) correspondant à des dépenses liées à l’amélioration de l’offre de restauration à destination des agents situés en Outre-Mer.
 
@@ -11794,7 +11503,6 @@ Pour permettre, au regard de la crise sanitaire, la gestion anticipée des aides
 Les crédits de dépenses de l’activité du « soutien-socio-culturelle » comportent du titre 3 pour un montant de 1,35 M€ en AE et 1,34 M€ en CP, et de titre 6 pour un montant de 45 000 € en AE et 200 000 € en CP.
 
 <!-- p. 307 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 307 -->
 
 ### La petite enfance
 
@@ -11831,14 +11539,12 @@ A compter de 2020, le ministère a pour objectif d’harmoniser l’ensemble des
 La pérennisation des actions en faveur de la politique d’insertion du ministère de la justice se confirme par les efforts importants réalisés en terme de recrutement des personnes en situation de handicap : le taux d’emploi est passé de 4.84 % à 6.57 % entre 2012 et 2020.
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Composé exclusivement de Titre 3, l’activité « des actions en faveur du personnel handicapé » est dotée en LFI 2020 d’un budget de 2,64 M€ en AE/CP. Le réalisé est de  2,43 M€ en AE et  2,29 M€ en CP, soit une consommation respective par rapport à la LFI en AE/CP de 92 % et 86 %.
 
 Cet écart à la LFI se justifie par l’impact de la Covid-19 sur la conduite de l’activité « action en faveur du personnel handicapé ». En effet, les personnes en situation de handicap ont d’une part été amenée à télé-travailler davantage et, d’autre part, ces personnes ont eu moins recours à l’auxiliariat en milieu professionnel et aux prestations de transport.
 
 <!-- p. 309 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 309 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -11867,7 +11573,6 @@ Concernant l'APIJ, le montant de la SCSP au titre de la LFI 2020 s'élevait à 1
 Concernant le GIP MRDJ, le montant de la SCSP au titre de la LFI 2020 s'élevait à 100 k€. auquel il faut ajouter 530 k€ en AE et 670 k€ en CP au titre des crédits d'intervention (transfert) destinés au financement des conventions de recherche. Il est à noter que la réserve de précaution n'a été appliquée qu'aux seuls crédits d'intervention. Les crédits versés au GIP MRDJ représentent donc 100 k€ au titre de la SCSP et 505 k€ d'AE pour 647 k€ de CP pour les crédits d'intervention.
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -11906,7 +11611,6 @@ Concernant le GIP MRDJ, le montant de la SCSP au titre de la LFI 2020 s'élevait
 <!-- /tableau -->
 
 <!-- p. 311 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage de la politique de la justice OPÉRATEURS Programme n° 310 311 -->
 
 ## OPÉRATEURS
 
@@ -11961,7 +11665,6 @@ Soit 7 000 nouvelles places de détention livrées ou en chantier d’ici à la 
 L’Agence a intégré cette commande hors norme à son plan de charge en mobilisant ses équipes opérationnelles, ses services experts et en déployant un pilotage managérial adapté. Son organisation lui a permis de mener concomitamment les opérations de maîtrise foncière, les procédures relatives à la réglementation environnementale et la conduite des projets de bâtiments, tout en s’inscrivant dans une approche renouvelée des programmes pénitentiaires.
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Conduite et pilotage de la politique de la justice Programme n° 310 OPÉRATEURS PLR 2020 -->
 
 A la fin de l’année 2020 :
 
@@ -12002,7 +11705,6 @@ L’opération de rénovation du palais historique de l’Île de la Cité a fra
 - la poursuite des études de restructuration du palais de justice historique de l’Île de la Cité, ayant abouti à la validation du phasage de travaux envisagé dans le cadre des instances interministérielles. Ce phasage de travaux ainsi que le financement de nouvelles phases d’études ont été entérinés par la signature d’un avenant à la convention interministérielle en novembre 2020.
 
 <!-- p. 313 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage de la politique de la justice OPÉRATEURS Programme n° 310 313 -->
 
 L’ensemble de ces accomplissements se sont déroulés parallèlement à l’opération de construction de la salle d’audience provisoire « Grand procès », dont la commande et la livraison auraient eu lieu dans les bornes calendaires 2018-2020 si la crise sanitaire et l’interruption de chantier associée n’étaient pas intervenues (commande passée en novembre 2018, livraison de la salle, du circuit sécurisé et d’opérations annexes prévue en mai 2021).
 
@@ -12028,7 +11730,6 @@ Concernant la gestion 2020, la crise sanitaire a eu comme principale conséquenc
 En gestion 2020, la différence entre la programmation en LFI de la SCSP de l'APIJ, à hauteur de 13,413  M€ et son exécution, à hauteur de 13,200 M€ ,s'explique par l'application de la réserve de précaution pour un montant de 213 k€.
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Conduite et pilotage de la politique de la justice Programme n° 310 OPÉRATEURS PLR 2020 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -12080,7 +11781,6 @@ Parallèlement, les dépenses de fonctionnement sont marquées par une baisse en
 Enfin, concernant les dépenses d'investissement, les dépenses réalisées dans le cadre du renouvellement du parc informatique par l'achat notamment de PC portables ont facilité le déploiement du télétravail.
 
 <!-- p. 315 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage de la politique de la justice OPÉRATEURS Programme n° 310 315 -->
 
 <!-- tableau id=p315-t144 pages=315 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -12139,7 +11839,6 @@ Enfin, concernant les dépenses d'investissement, les dépenses réalisées dans
 <!-- /tableau -->
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Conduite et pilotage de la politique de la justice Programme n° 310 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p316-t142 pages=316 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -12200,7 +11899,6 @@ Dans le tableau d'équilibre financier, ces opérations pour compte de tiers rep
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2020.
 
 <!-- p. 317 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage de la politique de la justice OPÉRATEURS Programme n° 310 317 -->
 
 En dépit d'une consommation en hausse, la gestion 2020 reste marquée par une sous-consommation du plafond de l'organisme en raison d'un contexte de forte mobilité dans un marché du travail très concurrentiel.
 
@@ -12233,7 +11931,6 @@ Les financements apportés au GIP MRDJ par le programme 310 correspondent, dans 
 Concernant les montants inscrits pour les programmes 101, pour 2 k€ en AE/CP, et 107, pour 11 k€ en AE/CP, ces derniers correspondent à un co-financement versé dans le cadre de la convention de recherche n°20-09 « les effets de la justice restaurative en France » pilotée par Mesdames GRIVEAUD et LEFRANC.
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Conduite et pilotage de la politique de la justice Programme n° 310 OPÉRATEURS PLR 2020 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -12286,7 +11983,6 @@ Enfin, concernant les crédits d'intervention, il est habituel que les conventio
 Concernant les recettes, les crédits d'intervention versés au GIP MRDJ durant l'exercice 2020 proviennent principalement du P310.
 
 <!-- p. 319 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage de la politique de la justice OPÉRATEURS Programme n° 310 319 -->
 
 <!-- tableau id=p319-t176 pages=319 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -12340,7 +12036,6 @@ La gestion 2020 a été marquée par un transfert en gestion de 0,88 ETPT du min
 ## CONSEIL SUPÉRIEUR DE LA MAGISTRATURE
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Conseil supérieur de la magistrature Programme n° 335 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -12375,7 +12070,6 @@ La formation compétente à l’égard des magistrats du siège dispose, en ce d
 Le Conseil peut être saisi d’une procédure par le garde des sceaux ou par un chef de cour. Dans certains cas, la saisine peut avoir été précédée d’une mesure d’interdiction temporaire d'exercice frappant le magistrat poursuivi.
 
 <!-- p. 323 -->
-<!-- entete-page: PLR 2020 Conseil supérieur de la magistrature BILAN STRATÉGIQUE Programme n° 335 323 -->
 
 En 2020, le Conseil supérieur de la magistrature a rendu cinq décisions au fond concernant des magistrats du siège. Il a également fait droit à deux demandes d’interdictions temporaires d’exercice à l’encontre de magistrats du siège.
 
@@ -12402,7 +12096,6 @@ Pour mener à bien l’ensemble de ses missions, le Conseil supérieur de la mag
 Le Conseil poursuit par ailleurs une intense activité internationale. Il participe aux réseaux européen et francophone des conseils de justice, reçoit régulièrement de hautes autorités judiciaires étrangères et envoie des délégations auprès de ses homologues étrangers, dans une logique d'échanges et de coopération. Ces actions contribuent au rayonnement de l’autorité judiciaire française, en même temps qu’elles procurent au Conseil de précieuses informations pour nourrir sa réflexion et enrichir la conduite de ses actions.
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Conseil supérieur de la magistrature Programme n° 335 BILAN STRATÉGIQUE PLR 2020 -->
 
 La mandature qui a pris ses fonctions en février 2019 entend mener une véritable politique européenne et internationale, fondée sur deux piliers : sa contribution au dialogue des juges, notamment relatif à l’indépendance de la justice, et sa présence institutionnelle en Europe et dans le monde. Après un précédent mandat assuré de 2015 à 2017, le Conseil fait de nouveau partie des membres du bureau exécutif du Réseau Européen des Conseils de Justice, nouvellement élus pour deux ans par l’Assemblée générale qui s’est tenue, à distance, les 10 et 11 juin 2020.
 
@@ -12421,7 +12114,6 @@ Le plafond d’emplois autorisé en loi de finances s’élevait à 22 équivale
 ### INDICATEUR 1.1 Délai utile d'examen des propositions de nomination du garde des Sceaux
 
 <!-- p. 325 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conseil supérieur de la magistrature Programme n° 335 325 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -12457,14 +12149,12 @@ A cet égard, la mise en œuvre de la réforme de l'article 65 de la Constitutio
 Des contraintes demeurent cependant, tenant à la gestion du calendrier des nominations, dont le Conseil supérieur n'a pas l'initiative, ainsi qu'aux moyens dont il dispose pour l'examen des propositions soumises à son appréciation, le caractère incomplet en raison du manque d’une évaluation actualisée notamment de certains des dossiers qui lui sont communiqués pouvant justifier un temps d'instruction plus long.
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Conseil supérieur de la magistrature Programme n° 335 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Pour la formation compétente à l’égard des magistrats du siège, les chiffres pour 2020 connaissent une légère hausse de six points. Pour la formation compétente à l’égard des magistrats du parquet, la hausse est de trois points. Cette hausse conjoncturelle est liée à la crise sanitaire qui a conduit à deux confinements en 2020 et a inévitablement percuté le calendrier de travail du Conseil. Même si toutes les mesures ont été prises pour que l’activité du Conseil ne ralentisse pas, avec notamment le développement des moyens de communication à distance, il a été nécessaire d’attendre la fin du confinement pour restituer à la Direction des services judiciaires puis aux magistrats les avis relatifs à la transparence de février 2020.
 
 Cela posé, que ce soit la formation compétente à l’égard des magistrats du siège ou celle compétente à l’égard des magistrats du parquet, la réalisation reste sensiblement inférieure au seuil de prévision. Le délai utile d’examen par le Conseil supérieur des propositions de nomination de magistrats formulées par le garde des sceaux s’est ainsi maintenu, en 2020, à un niveau particulièrement attractif, en dépit de l’épidémie de Covid-19. Ces résultats trouvent leur explication dans la forte mobilisation des membres et du secrétariat général du Conseil.
 
 <!-- p. 327 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conseil supérieur de la magistrature Programme n° 335 327 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -12499,7 +12189,6 @@ Cela posé, que ce soit la formation compétente à l’égard des magistrats du
 <!-- /tableau -->
 
 <!-- p. 328 -->
-<!-- entete-page: 328 Conseil supérieur de la magistrature Programme n° 335 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -12526,7 +12215,6 @@ Cela posé, que ce soit la formation compétente à l’égard des magistrats du
 <!-- /tableau -->
 
 <!-- p. 329 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conseil supérieur de la magistrature Programme n° 335 329 -->
 
 <!-- tableau id=p329-t226 pages=329 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -12548,7 +12236,6 @@ Cela posé, que ce soit la formation compétente à l’égard des magistrats du
 <!-- /tableau -->
 
 <!-- p. 330 -->
-<!-- entete-page: 330 Conseil supérieur de la magistrature Programme n° 335 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -12588,7 +12275,6 @@ Cela posé, que ce soit la formation compétente à l’égard des magistrats du
 <!-- /tableau -->
 
 <!-- p. 331 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Conseil supérieur de la magistrature Programme n° 335 331 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -12629,7 +12315,6 @@ Traditionnellement en effet, le programme 335 bénéficie d’un mécanisme de r
 Ces attributions contribuent à garantir la soutenabilité d’un budget de taille modeste, particulièrement sensible aux événements imprévus, et permettent en outre d’assurer le financement de projets d’ampleur, conduits sur le long-terme.
 
 <!-- p. 332 -->
-<!-- entete-page: 332 Conseil supérieur de la magistrature Programme n° 335 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les crédits de report alloués en 2020 visaient particulièrement à poursuivre les évolutions informatiques, maintenir une politique de coopération internationale active, relancer les opérations d’archivage dans l’hypothèse d’un transfert du siège du Conseil à l’issue du bail, et financer les autres projets de la nouvelle mandature.
 
@@ -12673,7 +12358,6 @@ La prise en compte de ces erreurs a nécessité, le 8 décembre 2020, un abondem
 <!-- /tableau -->
 
 <!-- p. 333 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Conseil supérieur de la magistrature Programme n° 335 333 -->
 
 <!-- tableau id=p333-t153 pages=333 -->
 - **Unité** : (en ETPT)
@@ -12719,7 +12403,6 @@ Par catégories d’emplois, les écarts entre la LFI/LFR et la réalisation 202
 La réalisation supérieure de +1 ETP sur la catégorie personnel d’encadrement provient du recrutement sur un poste qui était vacant depuis mars 2019.
 
 <!-- p. 334 -->
-<!-- entete-page: 334 Conseil supérieur de la magistrature Programme n° 335 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -12769,7 +12452,6 @@ L’exécution 2020 a été de 2 161 674 euros hors CAS pensions et 455 896 eur
 Au regard de la LFI 2020, et hors réserve de précaution, la consommation 2020 présente un écart de -223 574 euros hors CAS pensions et de + 50 621 euros au titre du CAS pensions, soit un total de -172 953 euros.
 
 <!-- p. 335 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Conseil supérieur de la magistrature Programme n° 335 335 -->
 
 Concernant les dépenses HCAS, l'écart s’explique essentiellement par les éléments suivants :
 
@@ -12825,7 +12507,6 @@ Concernant le CAS, la prévision ne prenait pas en compte quelques mouvements de
 <!-- /tableau -->
 
 <!-- p. 336 -->
-<!-- entete-page: 336 Conseil supérieur de la magistrature Programme n° 335 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p336-t164 pages=336 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -12842,7 +12523,6 @@ Concernant le CAS, la prévision ne prenait pas en compte quelques mouvements de
 L'action sociale de la mission "Justice" est entièrement financée par le programme 310 " Conduite et pilotage de la politique de la justice".
 
 <!-- p. 337 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Conseil supérieur de la magistrature Programme n° 335 337 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -12879,7 +12559,6 @@ L'action sociale de la mission "Justice" est entièrement financée par le progr
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 338 -->
-<!-- entete-page: 338 Conseil supérieur de la magistrature Programme n° 335 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les restes à payer au 31 décembre 2020 s’élèvent à 1 381 638 €.
 
@@ -12934,7 +12613,6 @@ La couverture du solde des restes à payer, par des crédits de paiements posté
 - au marché de gestion/entretien de la flotte de véhicules pour un montant de 175 €.
 
 <!-- p. 339 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Conseil supérieur de la magistrature Programme n° 335 339 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -12974,7 +12652,6 @@ L’action couvre les moyens humains et budgétaires permettant au Conseil supé
 <!-- /tableau -->
 
 <!-- p. 340 -->
-<!-- entete-page: 340 Conseil supérieur de la magistrature Programme n° 335 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 S'agissant des dépenses de fonctionnement, l’écart constaté entre les crédits alloués en LFI et l’exécution est de : -649 108 € en AE et de -527 319 € en CP. Cet écart s’explique principalement par la crise sanitaire et divers évènements intervenus sur les marchés publics.
 

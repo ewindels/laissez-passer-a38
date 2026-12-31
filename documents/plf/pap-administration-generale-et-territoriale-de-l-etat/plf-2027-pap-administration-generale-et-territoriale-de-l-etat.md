@@ -141,7 +141,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Administration générale et territoriale de l'État
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique de la mission
 
@@ -166,7 +165,6 @@ En période électorale, le ministère est chargé de l’organisation des scrut
 ##### Outre l’organisation des élections, le ministère participe également au financement de la vie politique française, en répartissant et attribuant l’aide publique aux partis politiques. Chaque année, le ministère de l’Intérieur établit et
 
 <!-- p. 9 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 9 -->
 
 verse le montant de l’aide publique aux partis et groupements politiques. Pour l’année 2027, ce montant s’élève à 68,7 M€. Il procède également au remboursement des dépenses de campagne des candidats.
 
@@ -183,7 +181,6 @@ La stratégie immobilière du ministère est fondée sur quatre priorités : la 
 En conformité avec la circulaire du Premier ministre sur la « Transformation écologique de l’État » et du plan ministériel « Climat et Biodiversité », le ministère est mobilisé afin d’atteindre l’objectif de réduction de 22 % d’émission carbone d’ici 2027. L’élaboration du bilan d’émissions de gaz à effet de serre (BEGES) 2026 sur les données 2024 a permis la mise en place d’un plan d’action ciblant les activités les plus émettrices. Les mobilités apparaissent ainsi comme le premier poste d’émissions carbone et un plan de mobilités ministériel dédié devrait être publié avant la fin de l’année. Le ministère s’attache également à faire progresser les dépenses favorables à l’environnement avec le Fonds ARTEMI (1 M€ par an) et l’Appel à projet Biodiversité (200 k€ par an) qui soutiennent sur le terrain des projets de transition écologique. Enfin, le ministère travaille à l’élaboration d’un outil d’automatisation de l’évaluation environnementale de la dépense selon la méthodologie « Budget Vert ».
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLF – PAP – Budget général / Budget annexe -->
 
 ##### OBJECTIFS ET INDICATEURS DE LA MISSION
 
@@ -229,12 +226,10 @@ Le calcul de la parité est réalisé en tenant compte du nombre de femmes nomm�
 Cette cible est conforme à l’objectif légal résultant de la loi du 19 juillet 2023 visant à renforcer l’accès des femmes aux responsabilités dans la fonction publique.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 11 -->
 
 ## Récapitulation des crédits et des emplois
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLF – PAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION POUR 2026 ET 2027
 
@@ -291,7 +286,6 @@ Cette cible est conforme à l’objectif légal résultant de la loi du 19 juill
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 13 -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2026, 2027, 2028 ET 2029
 
@@ -361,15 +355,12 @@ Cette cible est conforme à l’objectif légal résultant de la loi du 19 juill
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 15 -->
 
 ##### CONTRIBUTION AU FINANCEMENT DES PENSIONS DE RETRAITE DES FONCTIONNAIRES DE L’ÉTAT
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2026
 
@@ -408,7 +399,6 @@ Cette cible est conforme à l’objectif légal résultant de la loi du 19 juill
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 17 -->
 
 ## Budget européen
 
@@ -423,7 +413,6 @@ Cette cible est conforme à l’objectif légal résultant de la loi du 19 juill
 # PROGRAMME 354 : Administration territoriale de l'État
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -448,7 +437,6 @@ Les dépenses numériques seront réhaussées en 2027, de +8,5 M€ d’AE et CP
 Le rôle des préfets, acteurs essentiels du « dernier kilomètre » de l’action publique, nécessite des moyens adaptés pour leur permettre de mettre en œuvre les politiques publiques prioritaires du Gouvernement. En parallèle, la multiplication des crises et la situation internationale placent l’État territorial en première ligne. Tout en prenant part à l’effort de redressement des finances publiques par une stabilisation en valeur de ses dépenses de fonctionnement, l’ATE ainsi poursuit sa modernisation pour répondre à ces nombreux défis.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 21 -->
 
 ##### RECAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -501,7 +489,6 @@ Le rôle des préfets, acteurs essentiels du « dernier kilomètre » de l’act
 ##### INDICATEUR 6.1 : Taux de sites labellisés sur le référentiel qualité de l'administration territoriale de l’État (ATE)
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLF – PAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -555,7 +542,6 @@ Cet indicateur ne retranscrit pas une performance liée au service rendu mais pe
 Les postes vacants recensés dans cet indicateur sont les postes pérennes non pourvus au 31 décembre de l’année N.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 23 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -574,7 +560,6 @@ Enfin, la prévention des risques d’incendie dans les établissements recevant
 - le contrôle des établissements exerçant une activité définie par l’article L313-2 du CSI (armureries notamment) : Les préfectures organisent chaque année les contrôle des professionnels des armes et les infrastructures de pratique de tir. Cette vérification porte principalement sur les mesures de sûreté des locaux et les conditions de conservation des armes et des munitions, le nature des activités qui s’y déroulent, la tenue du livre de police numérique, ainsi que les modalités de contrôles des personnes utilisant ou venant acquérir les armes.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -621,7 +606,6 @@ Mode de calcul : cet indicateur permet de mesurer si tous les plans particuliers
 Sont comptabilisés au numérateur : le nombre de PPI pour lesquels l’exercice a été effectivement réalisé.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 25 -->
 
 Sont comptabilisés au dénominateur : les PPI devant faire l’objet d’un exercice avant le 31 décembre.
 
@@ -658,7 +642,6 @@ Mode de calcul : cet indicateur mesure le respect de la programmation annuelle d
 Les ERP soumis à obligation de contrôle sont les ERP de 1re, 2e, 3e et 4e catégories, ainsi que les locaux à sommeil de 5e catégorie.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLF – PAP – Budget général / Budget annexe -->
 
 Sont comptabilisés au numérateur les ERP et les IGH soumis à obligation de contrôle ayant fait l’objet d’une visite périodique obligatoire au cours de l’année.
 
@@ -705,7 +688,6 @@ Ainsi en 2026, le périmètre évolue pour ajouter les stands de ball-trap (ouve
 La mission de délivrance des titres a significativement évolué grâce à la modernisation. Elle concerne la généralisation du passeport biométrique, le permis de conduire au format « carte de crédit » et la nouvelle carte nationale d’identité (CNI). Elle s’est aussi traduite par le renforcement de la sécurité avec des technologies sophistiquées pour renforcer la lutte contre la fraude documentaire et à l’identité, et la sensibilisation des agents.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 27 -->
 
 L’instruction des titres (passeports, CNI, permis de conduire, certificats d’immatriculation des véhicules) est réalisée au sein des centres d’expertise et de ressources titres (CERT) rattachés aux préfectures, avec pour objectifs : fiabilité des titres, amélioration des délais et service de qualité.
 
@@ -760,7 +742,6 @@ Mode de calcul : cet indicateur permet de mesurer la performance imputable aux C
 Les deux premiers sous-indicateurs permettent de mesurer le délai de traitement d’une demande de titre d’identité imputable aux CERT. Ils excluent les délais non imputables aux CERT (délai de rendez-vous auprès de la mairie, délai de fabrication, délai d’acheminement). De la même façon, le sous-indicateur relatif aux demandes de permis de conduire ne comprend pas la fabrication et l’acheminement du titre.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLF – PAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -809,7 +790,6 @@ Source des données : préfectures/SDATE
 Mode de calcul : l’indicateur mesure la capacité des centres d’expertise et de ressources titres (CERT) et des services en charge de la délivrance de droits ou titres à détecter les demandes frauduleuses de titre déposées par des usagers. Il correspond au nombre de dossiers qui, après une primo-détection permettant de soupçonner une fraude et des vérifications approfondies, sont reconnus, de manière avérée, comme effectivement frauduleux.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 29 -->
 
 Une demande de titre est qualifiée de frauduleuse dès lors que le CERT ou la préfecture, après analyse des pièces constitutives du dossier remis par le demandeur, confirme une fausse déclaration ou établit que l’une au moins des pièces du dossier est contrefaite, falsifiée ou comporte de fausses informations.
 
@@ -854,7 +834,6 @@ Les actions engagées par l’État depuis plusieurs années, aux niveaux centra
 En matière d’actes budgétaires, la télétransmission a été rendue obligatoire à compter de l’exercice 2026 par le biais de l’ordonnance n° 2025-526 du 12 juin 2025 relative à la généralisation du compte financier unique. Les collectivités ont été encouragées à ne pas attendre 2026 pour mettre en place le nouveau processus de dématérialisation et de télétransmission des documents budgétaires. Dès lors que le processus technique de télétransmission des actes budgétaires permet également la télétransmission des actes relevant du contrôle de légalité, les collectivités locales qui sont entrées dans le dispositif de télétransmission pour se conformer à cette nouvelle obligation juridique ont pu trouver avantage à étendre la télétransmission à l’ensemble des actes qu’elles adressent au préfet au titre du contrôle de légalité et y ont été également encouragées.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLF – PAP – Budget général / Budget annexe -->
 
 Au vu de la dynamique affichée, la cible fixée à 90 % d’actes télétransmis pourrait être dépassée. Pour autant, une refonte du système d’information est en cours et ce n’est qu’à l’issue de son déploiement qu’il sera possible d’apprécier la pertinence de rehausser la cible.
 
@@ -900,7 +879,6 @@ Dans ce contexte d’augmentation continue du nombre d’actes reçus, même si 
 Le cadre réglementaire des actes budgétaires a connu une modernisation majeure suite à l’entrée en vigueur de l’ordonnance n° 2025-528 du 12 juin 2025 portant généralisation du compte financier unique qui introduit une unification des nomenclatures applicables aux collectivités. La nomenclature M57 devient la nomenclature de droit commun, le compte administration et le compte de gestion sont désormais remplacés par un document unique : le compte financier unique. Ce contexte nécessite un suivi particulier des préfectures et un accompagnement spécifique auprès des collectivités. Ce travail de conseil doit être réalisé concomitamment à l’appropriation par les préfectures des nouvelles modalités de contrôle et à leur adaptation aux outils rénovés mis à leur disposition.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 31 -->
 
 Ces évolutions, et particulièrement la généralisation du compte financier unique (CFU), doivent apporter sur le moyen et long terme une amélioration de l’efficacité du contrôle budgétaire.
 
@@ -944,7 +922,6 @@ Le délai minimum est de 1 jour : lorsqu’une première demande d’admission a
 En matière de délai de traitement des primo-demandes d’admission au séjour, la cible de 95 jours, appelée à se stabiliser dans les années à venir, est considérée comme un standard raisonnable, tant pour l’usager que pour l’administration.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -996,7 +973,6 @@ L’autonomisation complète, à l’horizon fin 2026, du système d’informati
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 33 -->
 
 Précisions méthodologiques
 
@@ -1051,7 +1027,6 @@ Le Pacte européen sur les migrations et l’asile, en particulier l’article 2
 Au-delà de cette réalité normative, la conservation d’une cible inférieure au délai plafond fixé par APR constitue un objectif : en effet, les dispositions de l’article 19 de la directive (UE) 2024/1346 « Accueil » prévoient que les demandeurs d’asile doivent désormais bénéficier des conditions matérielles d’accueil (dont l’allocation pour demandeur d’asile- ADA) dès la date de présentation de leur demande de protection internationale. Ainsi, plus le délai entre cette date et l’enregistrement effectif de leur demande sera long, plus les montants d’allocation versés seront élevés. Au regard de ces éléments, la cible demeure fixée à 3 jours ouvrés au plan national.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLF – PAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 5 – Améliorer l'efficience de l'administration territoriale de l'Etat
 
@@ -1084,7 +1059,6 @@ Mode de calcul : les résultats sont obtenus à partir du quotient suivant :
 Dans sa doctrine de septembre 2025, la DAE ré affirme le principe de la mutualisation des parcs automobiles comme règle entre les services d’une même administration et entre administrations, localisées sur un site commun ou dans des sites de proximité. Sur le périmètre ATE, le ratio de mutualisation des véhicules est étroitement lié au nombre de sites multi-occupés et à la proximité géographique des services. Depuis 2023, le taux de mutualisation a fortement augmenté au sein des services de l’ATE (de 24 % à 38 % en 2025), renforcé par la création des SGCD et l’appui aux mesures de convergence entre les services supports. La cible 2026 est estimée à 40 % de mutualisation (+2 % par rapport à 2025) alors que la cible 2027 s’engage vers une relative stabilisation du parc mutualisable au sein de l’ATE 41 %.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 35 -->
 
 #### INDICATEUR transversal *
 
@@ -1123,7 +1097,6 @@ Les préfectures sont engagées depuis désormais plus de dix-sept ans dans une 
 Une attention toute particulière a été portée à ceux qui ne disposent pas ou maîtrisent mal les techniques de communication numérique. Un important effort de médiation a été mis en place avec un accompagnement à la réalisation des démarches au sein des préfectures et des sous-préfectures au travers du dispositif des points d’accueil numériques (mise à disposition d’un ordinateur et présence d’un médiateur numérique) et des espaces France services en préfecture et sous-préfecture. Depuis 2023, un point d’attention a également été apporté quant à la résolution des situations de blocages techniques dans la réalisation des démarches via une solution de substitution, conformément aux attentes du Conseil d’État.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLF – PAP – Budget général / Budget annexe -->
 
 Ces dispositifs garantissent l’écoute, l’orientation et le soutien personnalisé de l’usager et s’accompagnent de réflexions sur la politique d’accueil et de la relation usager (agencement de l’espace d’accueil, multicanal, renforcement de la professionnalisation du métier de la relation usager).
 
@@ -1158,7 +1131,6 @@ Cet indicateur est calculé au niveau de l’administration centrale (par la DMA
 Les cibles ont été fixées afin de traduire l’attention portée par le ministère de l’Intérieur à la relation à l’usager au sein des services de l’administration territoriale de l’État. Ainsi, tous les sites avaient pour objectif d’être labellisés au titre de QualiATE au 31 décembre 2025 et doivent maintenir leur engagements les années suivantes. Ce point sera contrôlé à l’occasion d’audits de suivi et de renouvellement réalisés par un organisme certificateur.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 37 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -1207,7 +1179,6 @@ Les cibles ont été fixées afin de traduire l’attention portée par le minis
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p038-t236 pages=38 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -1266,10 +1237,8 @@ Les cibles ont été fixées afin de traduire l’attention portée par le minis
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 39 -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p040-t236 pages=40 -->
 - **Titre** : TAXES AFFECTEES PLAFONNEES
@@ -1286,7 +1255,6 @@ Les cibles ont été fixées afin de traduire l’attention portée par le minis
 La perception d’une part des taxes affectées par l’ANTS est liée à sa mission de production et de délivrance des titres. Elle est prévue par le décret 2007-240 du 22 février 2007 portant création de l’Agence nationale des titres sécurisés. Le plafond 2027 est stable par rapport à celui de 2026.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 41 -->
 
 ## Justification au premier euro
 
@@ -1313,7 +1281,6 @@ En ce qui concerne les dépenses HT2, les crédits de fonctionnement ont vocatio
 La stratégie pour le PLF 2027 vise notamment à réhausser les dépenses d’investissement en faveur du numérique, dans un contexte de menace cyber et en faveur de l’immobilier, afin de stabiliser les dépenses de fonctionnement. Le financement d’investissement en matière d’entretien des sites domaniaux de l’ATE, de rénovation énergétique ou de densification des locaux devrait permettre de réduire les dépenses de fonctionnement (fluides, loyers, etc...) à moyen et long terme. Conformément au principe de spécialité des crédits, les dépenses de fonctionnement et d’investissement n’ont a contrario pas pour objet de couvrir les dépenses consécutives aux crises de toute nature qui peuvent survenir sur le territoire et qui, compte tenu de l’ampleur des moyens à mobiliser localement et dans des délais courts, se traduisent le plus souvent par des ordres de réquisition préfectorale. Ces derniers relèvent d’un autre mode de financement.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉVOLUTION DU PERIMETRE DU PROGRAMME
 
@@ -1362,7 +1329,6 @@ Les transferts entrants pour un total de +43 ETPT et +2,9 M€ concernent :
 - Le transfert d’emplois de la cité administrative de Saint-Sever à hauteur de 3 ETPT et 155 k€ depuis le programme 156 ;
 
 <!-- p. 43 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 43 -->
 
 - La mutualisation de fonctions entre la DREETS Provence-Alpes-Côte-D’azur et le SGCD des Bouches-du-Rhône à hauteur de 6 ETPT et 379 k€ depuis le programme 155 ;
 
@@ -1409,7 +1375,6 @@ Cette hausse de 103,92 ETPT s’explique par :
 - l’impact en 2027 en ETPT du schéma d’emplois pour 2027 à hauteur de 37,92 ETPT ;
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLF – PAP – Budget général / Budget annexe -->
 
 - l’extension en année pleine sur 2027 du schéma d’emplois arbitré en loi de finances initiales pour 2026 à hauteur de 23,4 ETPT ;
 
@@ -1461,7 +1426,6 @@ Pour l’année 2027, le programme 354 bénéficie d’un schéma d’emplois po
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 45 -->
 
 Les emplois du programme 354 sont essentiellement dédiés aux services déconcentrés de l’État en région et en département. Les emplois du Conseil supérieur de l’appui et de l’évaluation (CSATE), organisme à caractère national, sont portés par le programme depuis 2023. Les services départementaux regroupent les membres du corps préfectoral, les directeurs départementaux interministériels et leurs adjoints, les effectifs des préfectures, sous-préfectures et secrétariats généraux communs ainsi que les représentations de l’État dans les collectivités d’outre-mer. Ces effectifs représentent 96,3 % des moyens humains du programme. Cette répartition demeure stable eu égard à la structure historique du programme et répond à l’objectif de sanctuarisation de l’échelon départemental fixé par le Gouvernement.
 
@@ -1498,7 +1462,6 @@ Les emplois en administration centrale représentent 0,1 % des moyens humains du
 Les emplois dédiés à la sécurité, à l’ordre public et à la gestion de crises se concentrent sur l’action 1. L’action 2 regroupe l’ensemble des moyens dédiés à la délivrance des titres comprenant ceux des services étrangers et de naturalisation et ceux liés aux titres d’identité nationaux et aux droits à conduire (instruits par les centres d’expertise et de ressource titres). L’action 3 rassemble les moyens déployés au sein des services des préfectures au profit du conseil aux collectivités et du contrôle de légalité.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLF – PAP – Budget général / Budget annexe -->
 
 L’action 4, consacrée au pilotage territorial des politiques gouvernementales, supporte l’ensemble des emplois des hauts-fonctionnaires, des membres du corps préfectoral, des directeurs de l’administration territoriale de l’État (DATE), des agents des SGAR ainsi que des experts de haut niveau. Sont également recensés dans cette action, les agents des préfectures et des sous-préfectures concourant à la coordination des services de l’État territorial et à la mise en œuvre des politiques publiques interministérielles telles que la politique de la ville, l’emploi, le développement économique, l’environnement et le logement. L’action 5 regroupe l’ensemble des fonctions supports dont la composante principale relève des secrétariats généraux communs départementaux (SGC-D), services déconcentrés de l’État à vocation interministérielle relevant du ministère de l’Intérieur. Elle englobe également des services à vocation régionale comme les plateformes régionales d’appui interministériel à la gestion des ressources humaines (PFRH), les plateformes Chorus, ou encore les plateformes régionales d’achats de l’État (PFRA).
 
@@ -1539,7 +1502,6 @@ Les taux de CAS au 1er janvier 2027 restent inchangés par rapport à l’exerci
 La ligne « Prestations sociales et allocations diverses » intègre une prévision de dépense de 14 M€ au titre du versement de l’allocation d’aide au retour à l’emploi pour 2 000 bénéficiaires.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 47 -->
 
 <!-- tableau id=p047-t156 pages=47 -->
 - **Titre** : ÉLEMENTS SALARIAUX
@@ -1595,7 +1557,6 @@ Au titre de l’évolution des emplois du programme :
 - Un GVT positif qui atteint 16,7 M€ et estimé à 1,1 % de la masse salariale hors CAS Pensions en 2027. Il comprend une part indiciaire (1,6 % de la masse salariale) et une part indemnitaire (5 % du GVT positif indiciaire). Le GVT positif est déterminé par la comparaison de la masse salariale des personnels indicés sur une période définie, corrigée des mesures de budgétisation liées à l’évolution de la valeur du point d’indice et aux mesures catégorielles. Le GVT négatif (ou effet de noria) est la conséquence de l’effet de la rémunération des sortants par rapport aux entrants. Il est estimé à -8 M€ en 2027, soit -0,5 % de la masse salariale hors CAS Pensions. Ainsi le GVT solde atteint 8,7 M€, soit 0,6 % de la masse salariale hors CAS Pensions.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLF – PAP – Budget général / Budget annexe -->
 
 Au titre des dépenses non liées à l’évolution des emplois :
 
@@ -1649,7 +1610,6 @@ Les coûts moyens d’entrée et de sortie suivent dans l’ensemble une traject
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 49 -->
 
 Les mesures nouvelles portées par le ministère de l’intérieur visent à renforcer l’attractivité des emplois du programme :
 
@@ -1682,7 +1642,6 @@ Les mesures nouvelles portées par le ministère de l’intérieur visent à ren
 Les éléments présentés pour le ministère sont à retrouver dans la JPE du P216.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -1732,7 +1691,6 @@ Le SIV a vocation à répondre aux objectifs poursuivis par l’État :
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 51 -->
 
 <!-- tableau id=p051-t130 pages=51 -->
 - **Titre** : Évolution du coût et de la durée
@@ -1750,7 +1708,6 @@ La mise en service du moteur de taxes (avec les données issues de la LFI 2023) 
 En 2026, des mises en service majeures ont eu lieu : gestion des habilitations des professionnels et de leurs agréments, gestion des paiements carte bancaire et prélèvement. Six briques fonctionnelles sont en production sur les dix-neuf briques prévues en cible.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉCHEANCIER DES CREDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -1784,7 +1741,6 @@ La plupart des engagements non couverts en fin de gestion sur les crédits HT2 c
 Pour les opérations immobilières, le rythme des décaissements pluriannuels, est strictement lié à l’état d’avancement des travaux. En revanche, les décaissements en crédits de paiements au titre des prises à bail ou des marchés dépendent de la durée contractualisée par l’État. Le volume des restes à payer peut sensiblement varier selon le cadencement des renouvellements et des engagements liés aux opérations d’investissement structurantes.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 53 -->
 
 ### Justification par action
 
@@ -1826,7 +1782,6 @@ Les dépenses prévisionnelles de personnel ventilées sur l’action 1 sont dir
 Dans le cadre du renforcement des moyens humains à la frontière franco-britannique prévu par le traité Sandhurst, le Royaume-Uni procède aux remboursements du programme 354 par voie de fonds de concours des contractuels recrutés sur ces postes. Le fonds de concours dédié a été créé en 2025. Un montant prévisionnel de 252 k€ est attendu en 2027.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (17,5 %)
 
@@ -1871,7 +1826,6 @@ Cette action couvre les domaines suivants :
 Les dépenses prévisionnelles de personnel ventilées sur l’action 02 sont directement corrélées aux 7 816 ETPT qui ont vocation à être affectés dans les services déconcentrés des préfectures et sous-préfectures, dans des fonctions relevant de la réglementation générale, de la garantie apportée à l’identité des personnes physiques et à la nationalité, et celles afférentes à la délivrance des titres.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 55 -->
 
 Sur cette action, s’ajoutent au PLF 2027 les prévisions de rattachement de fonds de concours et d’attributions de produits au programme, dont 32 M€ au titre de :
 
@@ -1899,7 +1853,6 @@ Cette action recouvre les missions des préfectures en matière de contrôle de 
 Les dépenses de personnel envisagées sur l’action 03 reposent sur la prévision que 2 124 ETPT seront affectés aux relations avec les collectivités locales.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (29,0 %)
 
@@ -1931,7 +1884,6 @@ A cette fin, l’action 04 regroupe les emplois :
 L’action 04 regroupe les emplois dédiés au management stratégique ainsi qu’à la coordination interministérielle, soit 9 696 ETPT. Le regroupement de l’ensemble des hauts fonctionnaires sur cette action explique que le coût moyen de cette action est supérieur au coût moyen des autres actions.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 57 -->
 
 #### ACTION (25,3 %)
 
@@ -1980,7 +1932,6 @@ Sur cette action, s’ajoutent au PLF 2027 les prévisions de rattachement de fo
 - « Rémunération des prestations fournies par l’administration territoriale » : 100 k€ ;
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLF – PAP – Budget général / Budget annexe -->
 
 - « Produits des cessions de biens mobiliers - outre-mer et étranger » : 100 k€ ;
 
@@ -2018,7 +1969,6 @@ Les dépenses immobilières de fonctionnement du programme sont notamment consti
 Avec 352 M€ en AE et 266,2 M€ en CP, les dépenses immobilières de fonctionnement représentent 75 % des crédits affectés à cette action (en CP). Le montant des autorisations d’engagement sollicité en 2027 est en augmentation par rapport à celui obtenu en LFI 2026, notamment pour procéder au réengagement des marchés de fluides pour des périodes de 2 ou 4 ans. Le montant des crédits de paiement sollicités en 2027 diminue légèrement par rapport à celui obtenu en LFI 2026, notamment à la suite d’une diminution attendue des loyers consécutive au non renouvellement de certains baux.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 59 -->
 
 ##### 2. Les dépenses immobilières d’investissement
 
@@ -2071,7 +2021,6 @@ Cet effort d’investissement permet de poursuivre la stratégie de rénovation 
 - Réfection des toitures et huisseries de la préfecture de Charleville-Mézières (1,1 M€ AE/CP)
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLF – PAP – Budget général / Budget annexe -->
 
 - Poursuite de la reconstruction de la résidence du sous-préfet des Andelys (1,5 M€ CP)
 
@@ -2086,7 +2035,6 @@ Cet effort d’investissement permet de poursuivre la stratégie de rénovation 
 Sur cette action, s’ajoutent au PLF 2027 les prévisions de rattachement de fonds de concours et d’attributions de produits au programme, dont 640 k€ au titre du rattachement 09.1.2.197 « Participation des agences de rénovation urbaine et de cohésion sociale aux frais engagés par le ministère dans le concours apporté à leur action ».
 
 <!-- p. 61 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 61 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2132,7 +2080,6 @@ Sur cette action, s’ajoutent au PLF 2027 les prévisions de rattachement de fo
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLF – PAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -2173,7 +2120,6 @@ Le contrat d’objectifs et de performance couvrant la période 2024-2026 s’ar
 - garantir les conditions de réussite du programme de travail destiné à renforcer l’efficience de l’Agence.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 63 -->
 
 \2. Du rapport annuel d’activité. 3. De la lettre de mission du directeur général et de la lettre d’objectifs annuelle, notifiées après avis du CBCM.
 
@@ -2200,7 +2146,6 @@ Refonte du système d’immatriculation des véhicules (SIV) : Le vieillissement
 Outre les recettes fiscales (pour l’État et les régions) auxquelles il contribue, en lien avec les 11 millions de certificats d’immatriculation produits chaque année et les infractions au code de la route, le SIV participe ainsi à d’importants processus. Par exemple, la mise à disposition de données du SIV permet à des millions d’usagers d’acheter des pièces de rechange avec la certitude de cibler les bonnes références. Le secteur économique de l’automobile dépend fortement du bon fonctionnement de ce système d’information.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLF – PAP – Budget général / Budget annexe -->
 
 En outre, un fort enjeu de lutte anti-fraude a resurgi de façon marquée à la fin de l’année 2024. Cet enjeu s’est concrétisé de manière encore plus prégnante en 2025. Il est appelé à s’accroître.
 
@@ -2235,7 +2180,6 @@ L’émergence des titres numériques ouvre la voie à une diminution à terme d
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 65 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
@@ -2259,7 +2203,6 @@ L’émergence des titres numériques ouvre la voie à une diminution à terme d
 # PROGRAMME 232 : Vie politique
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -2294,7 +2237,6 @@ La Commission nationale des comptes de campagne et des financements politiques (
 ##### INDICATEUR 3.2 : Délai moyen du remboursement forfaitaire des dépenses de campagne
 
 <!-- p. 69 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 69 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2333,7 +2275,6 @@ L’indicateur retenu est le coût moyen de l’élection par électeur inscrit 
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLF – PAP – Budget général / Budget annexe -->
 
 Précisions méthodologiques
 
@@ -2364,7 +2305,6 @@ Par rapport aux prévisions inscrites dans le PAP 2026 (5,87 € par électeurs,
 La hausse du coût de cette élection législative anticipée par rapport au réalisé 2024 s’explique par la hausse des tarifs négociés avec La Poste dans le cadre du nouveau marché conclu en 2025, ainsi que par la prise en compte, en prévision, d’un nombre de candidats plus proche de celui constaté en 2022 (6 290 candidats) qu’en 2024 (4 009 candidats) et d’une campagne plus coûteuse du fait d’une plus grande préparation des partis politiques à cette échéance électorale. Ces hausses conduisent à une hausse du coût de la propagande malgré la suppression précitée de l’envoi du bulletin de vote à l’électeur.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 71 -->
 
 #### OBJECTIF 2 – Améliorer l'information des citoyens
 
@@ -2402,7 +2342,6 @@ L’objectif d’améliorer l’information des citoyens a été formalisé dans
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLF – PAP – Budget général / Budget annexe -->
 
 Précisions méthodologiques
 
@@ -2443,7 +2382,6 @@ Le taux de plis sous contrat de réexpédition et n’ayant pu être distribués
 Pour chaque élection politique, l’État prend en charge le remboursement forfaitaire des dépenses électorales des candidats, ainsi que de la propagande officielle (affiches, bulletins et professions de foi) à partir d’un certain pourcentage de suffrages exprimés. L’objectif d’optimisation du délai de remboursement des candidats est formalisé dans la loi de finances initiale pour 2023 et assorti de deux indicateurs.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 73 -->
 
 L’indicateur « délai moyen du remboursement de la propagande électorale » vise à mesurer, par élection, le délai moyen de paiement de cette dépense (impression des bulletins de vote, circulaires et des affiches le cas échéant) aux candidats ou à leurs imprimeurs subrogés.
 
@@ -2497,7 +2435,6 @@ Le délai moyen présenté dans ce document est prévisionnel pour les scrutins 
 Le délai moyen définitif de l’élection donnée est connu une à deux années après l’élection, le temps que l’ensemble des dossiers soit traité et que les données soient disponibles pour déterminer le délai moyen.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLF – PAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -2529,7 +2466,6 @@ Précisions méthodologiques
 Source des données : Bureau des élections politiques (ministère de l’intérieur)
 
 <!-- p. 75 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 75 -->
 
 Commentaires : Le délai moyen du remboursement forfaitaire des dépenses de campagne vise à mesurer, par élection, le délai de paiement de cette dépense. Il reflète les délais d’instruction imputables à la Commission nationale des comptes de campagne et des financements politiques (CNCCFP), puis aux services du ministère de l’intérieur responsables du remboursement (les services centraux ou les préfectures selon les élections et les circonscriptions électorales), minorés de l’attente des pièces manquantes nécessaires au traitement du dossier.
 
@@ -2564,7 +2500,6 @@ En raison de la pluralité des acteurs mobilisés et du nombre de candidats conc
 Ainsi, à l’inverse des élections européennes ou présidentielle, pour lesquelles le remboursement est réalisé par la seule administration centrale sur un nombre plus resserré de candidats, permettant donc de retraiter plus facilement les données extraites de Chorus, le délai de remboursement forfaitaire pour des élections législatives, municipales, sénatoriales, départementales et régionales peut être allongé par des facteurs non imputables à l’administration (incomplétude des dossiers adressés à la préfecture, retard dans l’envoi de certains documents indispensables à la mise en paiement, notamment de relevés d’identité bancaire).
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -2601,7 +2536,6 @@ Ainsi, à l’inverse des élections européennes ou présidentielle, pour lesqu
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 77 -->
 
 <!-- tableau id=p077-t236 pages=77 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -2654,10 +2588,8 @@ Ainsi, à l’inverse des élections européennes ou présidentielle, pour lesqu
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 79 -->
 
 ## Justification au premier euro
 
@@ -2698,7 +2630,6 @@ L’année 2027 intègre par ailleurs le coût d’élections partielles.
 Les emplois rémunérés par le programme sont rattachés à l’activité de la Commission nationale des comptes de campagne et des financements politiques (CNCCFP), autorité administrative indépendante en charge du contrôle des comptes de campagne des candidats aux élections et de la vérification du respect des obligations comptables des partis politiques au titre de la loi de 1988 sur la transparence financière de la vie politique. La double nature de l’activité de la CNCCFP, à la fois permanente et cyclique, fonde la gestion de ses ressources humaines, constituées d’un socle d’agents permanents renforcé en période de contrôle par des recrutements temporaires.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLF – PAP – Budget général / Budget annexe -->
 
 Le programme « Vie politique » prévoit pour 2027 un plafond d’emplois de 61 ETPT. Ce chiffre intègre les renforts prévus pour l’instruction des comptes de l’élection présidentielle, ainsi que d’éventuelles élections législatives qui se tiendraient en 2027.
 
@@ -2739,7 +2670,6 @@ Le programme « Vie politique » n’est pas soumis à un schéma d’emplois.
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 81 -->
 
 Les emplois du programme, rattachés à la CNCCFP, relèvent de l’action 03. Pour les autres actions du programme, les personnels sont rattachés aux programmes 354 « Administration territoriale de l’État » et 216 « Conduite et pilotage des politiques de l’intérieur ».
 
@@ -2801,7 +2731,6 @@ La ligne « Prestations sociales et allocations diverses » intègre une prévis
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLF – PAP – Budget général / Budget annexe -->
 
 Les montants inscrits dans la ligne « autres » de la rubrique « débasage de dépenses au profil atypique » portent principalement sur les indemnités électorales, les indemnités de séance ainsi que les vacations des rapporteurs et rapporteurs généraux de la CNCCFP. Les montants inscrits dans la ligne « Autres » de la rubrique « rebasage de dépenses au profil atypique » portent principalement sur les indemnités électorales, les indemnités de séance ainsi que les vacations aux rapporteurs et rapporteurs généraux de la CNCCFP.
 
@@ -2822,7 +2751,6 @@ Les montants inscrits dans la ligne « autres » de la rubrique « débasage de 
 Les dépenses d’action sociale comprennent la restauration, la formation des agents et l’externalisation de la gestion des dossiers de chômage. Les dépenses d’action sociale sont à destination des agents permanents et temporaires de la CNCCFP.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 83 -->
 
 ### Dépenses pluriannuelles
 
@@ -2866,7 +2794,6 @@ Les restes à payer prévisionnels au 31 décembre 2026 concernent essentielleme
 - 1,35 M€ au titre des crédits numériques et le développement des SI électoraux.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -2899,7 +2826,6 @@ La seconde fraction de l’aide publique est réservée aux partis et groupement
 En 2027, le montant des crédits dédiés à l’aide publique s’élèvera à 68,7 M€. Cette enveloppe est stable pour la quatorzième année consécutive.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 85 -->
 
 #### ACTION (86,8 %)
 
@@ -2937,7 +2863,6 @@ L’action 02 « Organisation des élections » ne compte pas d’effectifs, la 
 L’État prend en charge les frais relatifs à l’organisation matérielle du scrutin, le remboursement forfaitaire des dépenses électorales des candidats, ainsi que la propagande officielle (affiches, bulletins et professions de foi) à partir d’un certain pourcentage de suffrages exprimés et, le cas échéant, le coût de la campagne audiovisuelle sur les antennes publiques. L’acheminement de la propagande électorale est pris en charge par l’État et délégué à un opérateur postal aux termes d’une procédure d’appel d’offres. Il finance également les applications informatiques de la sphère électorale.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (1,5 %)
 
@@ -2974,7 +2899,6 @@ Ces crédits permettront de financer :
 - La poursuite des projets structurants de modernisation du système d’information de la Commission, notamment en matière de gestion électronique des documents, la poursuite des travaux d’archivage électronique ;
 
 <!-- p. 87 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 87 -->
 
 - Le renforcement de la sécurité des systèmes d’information, afin d’accompagner le déploiement de POLARIS, de garantir la résilience des infrastructures numériques et de répondre au renforcement des exigences en matière de cybersécurité.
 
@@ -2983,7 +2907,6 @@ Ces crédits permettront de financer :
 # PROGRAMME 216 : Conduite et pilotage des politiques de l'intérieur
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -3012,7 +2935,6 @@ La progression des dépenses de contentieux constitue un enjeu financier croissa
 L’action du SG-CIPDR s’inscrira dans le cadre de la nouvelle Stratégie nationale de prévention de la délinquance (2026-2030) du Plan national de prévention de la radicalisation de 2018 et sa feuille de route actualisée. Par ailleurs, la Stratégie nationale de lutte contre les dérives sectaires (2024-2027) définie les orientations de la Miviludes, renforcées par la loi du 10 mai 2024 sur la lutte contre les dérives sectaires. Le SG-CIPDR poursuivra l’animation des services déconcentrés de l’État et la coordination des grands réseaux associatifs. S’agissant de la prévention de la délinquance, son action s’articule autour de trois priorités structurantes : l’adaptation aux nouvelles formes de délinquance (narcotrafic, port d’armes blanches par les jeunes et violences numériques) ; le renforcement du continuum de prévention de l’enfance à l’âge adulte (soutien à la parentalité, repérage précoce des ruptures de parcours, prévention de la récidive); l’amélioration de la coordination et l’outillage des politiques de prévention par une gouvernance territoriale renforcée via la création d’une Académie numérique de la prévention de la délinquance.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 91 -->
 
 En ce qui concerne la prévention de la radicalisation, le SG-CIPDR assurera la coordination du dispositif interministériel de suivi des mineurs de retour de zone de groupement à caractère terroriste, avec un effort particulier sur leur prise en charge et sur l’accompagnement des cellules de prévention de la radicalisation et d’accompagnement des familles (CPRAF).
 
@@ -3033,7 +2955,6 @@ Enfin, la consolidation de la gouvernance numérique ministérielle se poursuit,
 La gestion des ressources humaines L’action de la direction des ressources humaines s’inscrit dans la modernisation et la simplification de la gestion RH via la dématérialisation des actes et l’accompagnement des territoires dans leurs politiques d’attractivité et de fidélisation du personnel. En matière indemnitaire, deux mesures permettront de maintenir l’attractivité du ministère : hausse du niveau de l’IFSE de certains agents techniques et numériques et augmentation du niveau du complément indemnitaire annuel de certains agents.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLF – PAP – Budget général / Budget annexe -->
 
 En matière d’action sociale, le programme 216 finance les politiques sociales du ministère (restauration collective, aides aux séjours, politique du handicap, etc.). L’amélioration de la qualité de vie au travail des agents demeure une priorité avec une hausse de 10 M€ des crédits en 2027. Concernant la formation, les priorités métiers seront reconduites et renforcées, notamment dans les domaines du droit des étrangers, de la lutte contre la fraude, des élections, du contrôle de légalité, et de la gestion de crise.
 
@@ -3062,7 +2983,6 @@ La stratégie immobilière du ministère est fondée sur quatre priorités : la 
 ##### INDICATEUR 3.1 : Efficience numérique
 
 <!-- p. 93 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 93 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3100,7 +3020,6 @@ Ces deux sous-indicateurs couvrent l’ensemble des services déconcentrés et d
 Les cibles retenues pour le taux de réussite de l’État devant les juridictions administratives et judiciaires, que ce soit pour le sous-indicateur relatif au contentieux de l’entrée et du séjour des étrangers ou pour le sous-indicateur relatif aux autres contentieux, sont fixées à 80 % pour les années 2027, 2028 et 2029. Il est ambitieux de maintenir ces cibles de réussite, constantes depuis 2020, alors que le volume des contentieux progresse de manière significative. Le contentieux de l’entrée et du séjour des étrangers est un contentieux de masse qui continue de croître. Le nombre des recours a augmenté de +18,8 % entre les années 2024 et 2025, entre 2021 et 2025 la progression atteint +55 %.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLF – PAP – Budget général / Budget annexe -->
 
 Les autres contentieux, hors contentieux de l’entrée et du séjour des étrangers, sont également en progression. Si le nombre de recours a légèrement diminué devant les services déconcentrés en 2025 au regard du nombre de recours formés en 2024 (-6 %), entre 2021 et 2025 la progression atteint +40 %.
 
@@ -3153,7 +3072,6 @@ Il s’agit de mesurer le coût moyen des RCFP (y compris les coûts de gestion 
 ##### COÛT MOYEN DU LITIGE AU CONTENTIEUX DES ÉTRANGERS
 
 <!-- p. 95 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 95 -->
 
 La prévision actualisée 2026, ainsi que les cibles 2027, 2028 et 2029, est portée à 480 €. Cette augmentation, au regard de la cible à 420 €, reconduite depuis 2023, tient compte des dépenses réalisées sur les dernières années et des premières projections de l’année 2026. Elle tient également compte de l’augmentation de ce contentieux observée mais également des mesures mises en œuvre par la DLPAJ pour sécuriser les décisions adoptées, pour rendre plus efficace la défense de l’État et augmenter le taux de réussite des préfectures au contentieux. Le contentieux de l’entrée et du séjour des étrangers est le premier contentieux du ministère de l’intérieur par le nombre de recours comme par le montant des condamnations pécuniaires. La DLPAJ est particulièrement attentive à son évolution afin de pouvoir maîtriser cette dépense.
 
@@ -3189,7 +3107,6 @@ Les différents indicateurs transversaux présentés permettent de veiller à la
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 PLF – PAP – Budget général / Budget annexe -->
 
 Précisions méthodologiques
 
@@ -3238,7 +3155,6 @@ Son calcul repose sur la rémunération brute mensuelle moyenne des agents. Au n
 La prévision actualisée du taux de couverture des besoins de formation à la prise de poste est maintenue à 90 % pour 2026. Les cibles fixées pour 2027, 2028 et 2029 sont déterminées à l’identique.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 97 -->
 
 #### INDICATEUR transversal *
 
@@ -3301,7 +3217,6 @@ L’évolution de cet indicateur dépendra du niveau des budgets qui seront allo
 L’attention soutenue du ministère à la maîtrise des coûts a permis de limiter l’évolution à la hausse de cet indicateur. Dans un contexte marqué par des reports et des périodes de latence qui entraînent des surcoûts mécaniques liés aux révisions de prix, il parait prudent de maintenir la cible afférente à 20 sur les prochains exercices.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 PLF – PAP – Budget général / Budget annexe -->
 
 En 2026 ce sont 21 opérations sur les 35 en cours qui présentent un dépassement de budget. Les principales causes relèvent d’aléas de chantier ou de résultats de diagnostics complémentaires, de prestations complémentaires à la demande du maître d’ouvrage, qu’il s’agisse d’évolutions des besoins du fait de reports de financements ou de l’intégration de prestations apparues pertinentes dans le cadre de marchés de conception-réalisation.
 
@@ -3342,7 +3257,6 @@ La mesure des économies achats est un des indicateurs de la performance économ
 Le comité ministériel des achats a fixé au SAILMI l’objectif de réaliser 250 millions d’euros d’économies d’achat sur la période 2023-2027, sur une assiette de 2,5 milliards d’euros (hors UGAP et marchés interministériels) en incluant les marchés de défense et de sécurité ; soit un objectif annuel de 50 millions d’euros. Seules les économies achats qui seront valorisées dans APPACH seront prises en compte par la DAE.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 99 -->
 
 #### OBJECTIF 3 – Engager une transformation du numérique
 
@@ -3399,14 +3313,12 @@ L’objectif est atteint puisque dans ses engagements, le Cloud garantit une dis
 L’objectif est dépassé. Cette évolution favorable s’explique par le nombre limité de projet en cours sur le P216 : à la suite de la rétrocession des crédits effectuée en 2023, les projets numériques majeurs du ministère sont désormais financés par les programmes métiers. Cet indicateur établi sur le seul projet RRF fait l’objet d’un suivi trimestriel dans un cadre de gouvernance défini.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Taux d’écart budgétaire agrégé
 
 L’objectif est dépassé. Cette évolution favorable s’explique par le nombre limité de projet en cours sur le P216 : à la suite de la rétrocession des crédits effectuée en 2023, les projets numériques majeurs du ministère sont désormais financés par les programmes métiers. Cet indicateur établi sur le seul projet RRF fait l’objet d’un suivi trimestriel dans un cadre de gouvernance défini.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 101 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -3471,10 +3383,8 @@ L’objectif est dépassé. Cette évolution favorable s’explique par le nombr
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 103 -->
 
 <!-- tableau id=p103-t236 pages=103 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -3541,10 +3451,8 @@ L’objectif est dépassé. Cette évolution favorable s’explique par le nombr
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 105 -->
 
 ## Justification au premier euro
 
@@ -3594,7 +3502,6 @@ L’objectif est dépassé. Cette évolution favorable s’explique par le nombr
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p106-t371 pages=106 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -3618,7 +3525,6 @@ L’objectif est dépassé. Cette évolution favorable s’explique par le nombr
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 107 -->
 
 ##### EMPLOIS ET DEPENSES DE PERSONNEL
 
@@ -3671,7 +3577,6 @@ Le plafond d’emplois du programme 216 s’établit en 2027 à 11 085,4 ETPT co
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 PLF – PAP – Budget général / Budget annexe -->
 
 Les primo-recrutements comprennent les recrutements par voie de concours ainsi que les recrutements de personnels contractuels dont le contrat est supérieur à un an. Le schéma d’emplois 2027 est de +77 ETP pour le programme. Il correspond à +10 ETP pour les inspecteurs du permis de conduire, +60 ETP en vue de réinternaliser des compétences clés notamment au sein de la filière numérique, de la médecine de prévention et des compétences automobiles et immobilières et +7 ETP pour la force d’action rapide des services du Ministère. La force d’action rapide du service du haut fonctionnaire de défense est mise en place à compter de 2027 et intervient rapidement en cas de crise : sécurisation des personnes et des biens, mise en œuvre du plan de continuité, coordination avec les services de secours, gestion des moyens techniques, formation du personnel et retour d’expérience pour améliorer les procédures.
 
@@ -3703,7 +3608,6 @@ Les primo-recrutements comprennent les recrutements par voie de concours ainsi q
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 109 -->
 
 Les effectifs des services régionaux correspondent aux agents de la sécurité routière (DSR) affectés au sein des directions de l’environnement, de l’aménagement et du logement pour les départements d’outre-mer (DEAL) et de la direction régionale et interdépartementale de l’équipement et de l’aménagement d’Île-de-France (DRIEA), ainsi qu’aux effectifs des secrétariats généraux pour l’administration du ministère de l’intérieur, de la filière sociale et de la médecine de prévention affectés en préfecture. Les effectifs des services départementaux comprennent la majorité des inspecteurs et délégués du permis de conduire et des effectifs déconcentrés dédiés à la sécurité routière. La ligne « Autres » correspond aux personnels des cultes d’Alsace-Moselle.
 
@@ -3756,7 +3660,6 @@ Il est prévu le recrutement de 401 apprentis au titre de l’année scolaire 20
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 PLF – PAP – Budget général / Budget annexe -->
 
 Le taux de CAS pour le personnel civil (y compris la contribution ATI pour les civils) reste inchangé en 2027 et s’établit à 82,60 %, de même que le taux pour les militaires qui se maintient à 126,07 %.
 
@@ -3800,7 +3703,6 @@ La ligne « Prestations sociales et allocations diverses » intègre une prévis
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 111 -->
 
 Les montants inscrits dans la ligne « autres » de la rubrique « débasage de dépenses au profil atypique » portent principalement sur :
 
@@ -3842,7 +3744,6 @@ Le montant inscrit dans la ligne « autres » de la rubrique « rebasage de dép
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p112-t274 pages=112 -->
 - **Titre** : MESURES CATEGORIELLES
@@ -3871,7 +3772,6 @@ Le montant inscrit dans la ligne « autres » de la rubrique « rebasage de dép
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 113 -->
 
 Les mesures nouvelles portées par le ministère de l’intérieur portent sur l’attractivité de certaines filières :
 
@@ -3920,7 +3820,6 @@ Concernant le programme 216, les crédits relevant du titre 3 sont consacrés à
 Des subventions sont également accordées aux opérateurs sociaux à hauteur de 13,2 M€ (associations et fondations) œuvrant pour le compte du ministère dans différents domaines de l’action sociale. Cette dernière enveloppe augmente de 0,8 M€ par rapport à la LFI 2026 pour tenir compte de la gestion de la restauration sociale de l’administration centrale par la Fondation Jean Moulin à partir de janvier 2027.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 PLF – PAP – Budget général / Budget annexe -->
 
 Le décompte des effectifs concernés recense l’ensemble des agents couverts par l’action sociale ministérielle et comprend donc des effectifs qui sont rémunérés sur d’autres programmes que le programme 216.
 
@@ -3929,7 +3828,6 @@ Les crédits relevant de la rubrique « Famille, loisirs » reprennent les actio
 Les crédits identifiés dans la rubrique « Prévention, secours » concernent les frais de fonctionnement des réseaux des professionnels de soutien, y compris les coûts des conventions de médecine de prévention passées avec des centres de santé et de sécurité au travail. La rubrique « Autres » reprend les crédits consacrés à l’insertion des personnes handicapées et aux actions d’information et de prévention, qui concernent l’ensemble des agents du ministère et parfois les retraités.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 115 -->
 
 ### Dépenses pluriannuelles
 
@@ -3971,7 +3869,6 @@ A compter de 2027, dans le cadre de la convergence des assistants IA dans l’É
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 PLF – PAP – Budget général / Budget annexe -->
 
 ##### RESEAU RADIO DU FUTUR
 
@@ -4001,7 +3898,6 @@ L’année 2027 sera donc dédiée à la poursuite du déploiement du RRF à gra
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 117 -->
 
 ##### COUT ET DUREE DU PROJET
 
@@ -4033,7 +3929,6 @@ Le programme RRF prévoit, en cible, d’équiper avec un même système de comm
 A partir de novembre 2025, date de la réception de la solution, les autorisations d’engagements de dépenses ont porté progressivement sur les prestations permettant d’assurer la maintenance et l’exploitation du service, qui constitueront la majorité de la composition des dépenses jusqu’en 2030. L’année 2027 devrait être exceptionnelle sur le plan des montants engagés : les dépenses autorisées devront permettre de soutenir les coûts fixes de l’exploitation tout en déployant le service à grande échelle via l’équipement de milliers d’utilisateurs.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉCHEANCIER DES CREDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -4073,7 +3968,6 @@ Le solde des engagements non couverts par des paiements au 31 décembre 2026 est
 -14,4 M€ de dépenses d’action sociale (conventions de restauration) et de formation (apprentissage) ; -2,2 M€ de dépenses de contentieux (restes à payer frictionnel).
 
 <!-- p. 119 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 119 -->
 
 ### Justification par action
 
@@ -4132,7 +4026,6 @@ L’action 1 « État-major et services centraux » porte les emplois des servic
 - la direction de la transformation numérique ;
 
 <!-- p. 120 -->
-<!-- entete-page: 120 PLF – PAP – Budget général / Budget annexe -->
 
 - la direction générale des outre-mer ;
 
@@ -4187,7 +4080,6 @@ Sur l’action 1, des crédits d’investissement ont été alloués à hauteur 
 - la subvention pour charges d’investissement versée au Conseil national des activités privées de sécurité (CNAPS), d’un montant de 0,3 M€.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 121 -->
 
 #### ACTION (21,7 %)
 
@@ -4232,7 +4124,6 @@ Les dépenses numériques s’établissent à 383,3 M€ en AE et 390,0 M€ en 
 Les moyens alloués à ce poste sont dédiés aux infrastructures réseaux (réseau interministériel de l’État…), au WIFI sécurisé, à leur maintenance et à leur sécurité (abonnements, sécurisation, maintien en condition opérationnelle), à la sécurisation des accès aux réseaux (y compris les réseaux informatiques locaux), à la sécurisation des bâtiments, et à la gestion de l’authentification des agents. Ils permettent de financer la téléphonie, les infrastructures de communication (téléphonie, nomadisme…), visioconférences et web conférences. Ils contribuent enfin à la mise en œuvre de la stratégie d’hébergement pluriannuelle de la DTNUM destinée à répondre à la croissance des besoins numériques souverains du ministère, et aux besoins d’hébergement interministériels. Cette stratégie repose sur des travaux de mise en conformité et sur la construction de centres de données, parfois partagés avec d’autres partenaires, internes au ministère.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 PLF – PAP – Budget général / Budget annexe -->
 
 ##### 2. Postes de travail et licences (24,1 M€ en AE et 18,5 M€ en CP)
 
@@ -4264,7 +4155,6 @@ Cette rubrique vise à financer des prestations d’accompagnement des fonctions
 Les crédits de l’action 4 « Action sociale et formation » (100,6 M€ en AE et 101,4 M€ en CP) recouvrent, d’une part, les dépenses relatives aux politiques sociales et, d’autre part, les actions de formation réalisées au bénéfice des personnels du ministère de l’Intérieur.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 123 -->
 
 ##### 1. Action sociale (92,6 M€ en AE et 93,4 M€ en CP)
 
@@ -4293,7 +4183,6 @@ La restauration, principal poste de dépenses (70 % des crédits alloués), prog
 Les budgets d’initiative locale (BIL) bénéficient d’une enveloppe de 3,5 M€ en CP, comme en 2026. Ces budgets sont destinés aux commissions locales d’action sociale qui décident ensuite des services offerts aux agents qu’ils couvrent. Concernant les professionnels de soutien (médecine de prévention, service social et service ISST), le niveau des crédits alloués est stable par rapport à la LFI 2026, soit 11,15 M€. Les crédits en médecine de prévention (10,7 M€) permettent de couvrir les dépenses relatives aux conventions avec des centres publics et privés de médecine du travail, afin de répondre à un contexte de pénurie de la ressource médicale. Il est noté que le coût de ces conventions devrait voir leur évolution maîtrisée du fait du recrutement de médecins et d’infirmières supplémentaires (en titre 2).
 
 <!-- p. 124 -->
-<!-- entete-page: 124 PLF – PAP – Budget général / Budget annexe -->
 
 Les crédits relatifs à l’insertion des personnes handicapées demeurent stables par rapport à 2026, compte tenu de la prévision de versement de la subvention du Fond d’Insertion des Personnes Handicapées de la Fonction Publique.
 
@@ -4324,7 +4213,6 @@ Les actions de formation réalisées au bénéfice des personnels du ministère 
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 125 -->
 
 La politique de formation s’inscrit dans un cadre stratégique défini par trois documents que sont :
 
@@ -4359,7 +4247,6 @@ S’agissant des recrutements, le principal pôle de dépenses dans ce domaine r
 Enfin, la communication demeure un enjeu majeur pour favoriser l’attractivité du ministère et s’inscrira dans la cadre de la circulaire du 4 octobre 2025 relative à la politique de communication de l’État invitant les services à une réduction des dépenses de communication.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (9,2 %)
 
@@ -4409,7 +4296,6 @@ Les crédits d’investissement (titre 5) de l’action 5 « Affaires immobiliè
 - 0,62 M€ en AE et 2,24 M€ en CP pour la réhabilitation du patrimoine immobilier relatif à l’action sociale ;
 
 <!-- p. 127 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 127 -->
 
 - 15,44 M€ en AE et 22,03 M€ en CP pour financer les réhabilitations des sites des SGAMI ;
 
@@ -4451,7 +4337,6 @@ En 2027, la dotation allouée aux crédits du contentieux fait l’objet d’une
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 PLF – PAP – Budget général / Budget annexe -->
 
 Pour l’ensemble des litiges, la direction des libertés publiques et des affaires juridiques (DLPAJ) du ministère de l’Intérieur veille à l’exécution des condamnations pécuniaires en raison des conséquences financières qui pourraient résulter de retards de paiement (intérêts majorés, astreintes, procédures de paiement direct). La priorité est, par ailleurs, lorsque la responsabilité de l’État n’est objectivement pas contestable, donnée au règlement amiable par transaction afin d’éteindre le contentieux potentiel pour éviter à l’État des frais de procédure et les intérêts afférents. La DLPAJ s’attache depuis plusieurs années à renforcer le pilotage de la dépense contentieuse et à maîtriser le volume de cette dépense. Dans ce cadre, elle met en œuvre des démarches, qui ne sont pas seulement budgétaires mais visent plus globalement à améliorer la performance juridique du ministère de l’Intérieur dans son ensemble et ont été introduites dans le cadre de la feuille de route du contrôle interne et de la maîtrise des risques financiers.
 
@@ -4470,7 +4355,6 @@ Les conséquences financières des mesures exceptionnelles de restriction de l�
 La dotation dédiée à ce type de contentieux a été ramenée à 5 M€, contre 11,5 M€ en 2026, pour couvrir les besoins statistiquement prévisibles. Les crédits précédemment inscrits à cette ligne budgétaire sont réorientés vers d’autres catégories de dépenses récurrentes prévisibles et chiffrables, telle que celle relative aux contentieux de l’entrée et du séjour des étrangers. En effet, les dépenses d’indemnisation des dommages d’attroupements sont fortement tributaires de l’actualité et des délais de procédure. Elles peuvent risquer d’augmenter en raison de l’ampleur des dommages liés à ces évènements comme à des évolutions de jurisprudence plus favorables aux requérants. Il existe des risques de condamnation importants de l’État dans les contentieux d’attroupements liés au mouvement des « gilets jaunes », et des éventuelles suites qui seront réservées aux dommages intervenus dans le cadre des violences urbaines notamment. Les émeutes de 2024 intervenues en Nouvelle-Calédonie ont occasionné en 2025 de nombreux recours. Le 11 décembre 2025, une série de 14 jugements du tribunal de Nouvelle-Calédonie a condamné l’État à indemniser pour un montant total 31,8 M€ un assureur au titre des dédommagements qu’il avait été amené à verser à ses clients ayant subi des dommages causés par les émeutes survenues en 2024 en Nouvelle-Calédonie. Par un arrêt n° 26PA00914 du 3 juillet 2026, la cour administrative de Paris a annulé les 14 jugements. L’assureur a remboursé l’État. La maîtrise du risque sur ce type de contentieux reste ainsi une priorité pour l’année 2027 au vu des contentieux à très fort enjeux budgétaires en cours d’instruction. L’assistance conjointe aux préfectures de la DLPAJ et des PAJ « Responsabilité et Concours de la force publique » permet de limiter les dépenses aux seules obligations de l’État et de disposer d’informations fiables et consolidées sur le risque financier afférent.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 129 -->
 
 ##### C. Autres mises en cause de l’État (9,1 M€) :
 
@@ -4491,7 +4375,6 @@ En 2027, l’enveloppe budgétaire consacrée à ce poste de dépense a été ma
 F. Dépenses de protection des fonctionnaires (0,2 M€) : En 2025, la compétence d’attribution de la protection fonctionnelle à l’ensemble des agents de la police nationale, qui relevait de la DLPAJ, a été transférée à la direction générale de la police nationale (DGPN) ainsi que les crédits afférents y compris ceux nécessaires au remboursement du FGTI subrogé dans les droits des agents victimes qu’il a indemnisé de la réparation des dommages que l’État aurait accordée s’il les avait indemnisés directement au titre de la protection fonctionnelle.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 PLF – PAP – Budget général / Budget annexe -->
 
 De la même manière, les crédits relatifs à cette politique ont également été rattachés à la direction générale de la gendarmerie nationale (DGGN), qui assurait déjà la protection fonctionnelle de ses personnels, mais dont le financement du coût était assuré par les crédits du programme 216. Ainsi, 18,2 M€ ont été transférés au programme 176 (16 M€) ainsi qu’au programme 152 (2,2 M€) en LFI 2025.
 
@@ -4522,7 +4405,6 @@ DĖPENSES D’INTERVENTION
 - actions relatives à la laïcité : depuis juin 2021, le ministère de l’Intérieur assure le secrétariat du Comité interministériel de la laïcité (CIL). Cette mission est assurée par un bureau dédié, le bureau de la laïcité, qui a été créé au sein de la sous-direction des cultes et de la laïcité. Les crédits sont consacrés à la promotion et à la diffusion des savoirs en matière de laïcité (formation, communication sur le site gouvernemental, pédagogie sur la laïcité, baromètre annuel) ainsi qu’à la promotion du principe de laïcité avec notamment l’organisation et la remise annuelle du Prix de la laïcité de la République française. Par ailleurs, le ministère de l’intérieur finance, depuis 2008, des diplômes d’universités sur le fait religieux et la laïcité.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 131 -->
 
 - actions visant à favoriser la recherche universitaire en matière d’islamologie et en sciences humaines et sociales sur l’islam de France : le Bureau central des cultes gère depuis 2015 l’appel à projets « Islam et société », qui répond à la fois au besoin de connaissance de l’administration et à la nécessité de conforter cette discipline.
 
@@ -4567,7 +4449,6 @@ L’action 08 « Immigration, asile et intégration » regroupe les effectifs de
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 PLF – PAP – Budget général / Budget annexe -->
 
 L’action 09 « Sécurité et éducation routières » regroupe notamment les effectifs de la délégation à la sécurité routière (DSR). Elle compte 2 090 ETPT ainsi répartis :
 
@@ -4610,7 +4491,6 @@ Au 1er janvier 2026, les programmes K et S (prévention situationnelle) ont ét�
 Les missions confiées au SG-CIPDR se concentrent dorénavant sur les politiques publiques de prévention de la délinquance, de la radicalisation, la promotion des valeurs de la République, ainsi que la lutte contre les dérives sectaires pilotées par la Miviludes.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 133 -->
 
 Les dépenses de l’action 10 « Fonds interministériel de prévention de la délinquance », soit 44 M€ en AE et en CP pour 2027, couvrent majoritairement des dépenses d’intervention dédiés aux politiques publiques pilotées par le SG-CIPDR. Dans la grande majorité, ces crédits sont engagés et consommés en services déconcentrés, au plus près des acteurs de la prévention.
 
@@ -4651,7 +4531,6 @@ La répartition financière entre les programmes d’actions de prévention de l
 ##### Soit un total de 32,8 M€ en AE et en CP.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 PLF – PAP – Budget général / Budget annexe -->
 
 Les crédits nationaux et les crédits déployés au plan départemental, seront prévus à la même proportion qu’en 2026.
 
@@ -4674,7 +4553,6 @@ Ces crédits permettent aux préfectures de soutenir des actions locales en fave
 Le financement de ces actions s’élève à 1,1 M€ en AE et en CP pour 2027.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 135 -->
 
 #### ACTION (0,8 %)
 
@@ -4710,7 +4588,6 @@ Les crédits de paiement à hauteur de 26,1 M€ seront consacrés à hauteur de
 - 12 M€ en CP en vue de résorber les restes à payer des années antérieures principalement générées sur l’activité de vidéoprotection.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 PLF – PAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -4749,7 +4626,6 @@ S’agissant de l’ACMOSS, le montant de la subvention pour charges de service 
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 137 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 137 -->
 
 <!-- tableau id=p137-t151 pages=137 -->
 - **Titre** : SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
@@ -4773,7 +4649,6 @@ Le plafond d’emplois du CNAPS est fixé à 217 ETPT et est inchangé par rappo
 Le plafond d’emplois de l’ACMOSS fixé à 98 ETPT en LFI 2026 est majoré de 2 ETPT (schéma d’emplois de +2 ETP) au PLF 2027, pour s’établir à 100 ETPT.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 PLF – PAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -4816,7 +4691,6 @@ L’agence des communications mobiles opérationnelles de sécurité et de secou
 S’agissant du pilotage stratégique, des comités stratégiques de suivi sont mobilisés à intervalles réguliers jusqu’à ce que la nouvelle agence développe ses outils propres :
 
 <!-- p. 139 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 139 -->
 
 - un comité bimestriel interministériel piloté par la DINUM
 
@@ -4861,7 +4735,6 @@ Les priorités de l’ACMOSS pour 2027 sont :
 L’ACMOSS est financée par le P216 via une subvention pour charges de service public (SCSP) et une subvention pour charge d’investissement. L’établissement a vocation, à terme, à être financé par les recettes des abonnements des utilisateurs du RRF.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 PLF – PAP – Budget général / Budget annexe -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
@@ -4897,7 +4770,6 @@ Le CNAPS exerce trois grandes missions :
 ##### Gouvernance et pilotage stratégique
 
 <!-- p. 141 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 141 -->
 
 La gouvernance de l’établissement a fortement évolué avec l’ordonnance n° 2022-448 et le décret n° 2022-449 relatifs aux modalités d’organisation, de fonctionnement et d’exercice des missions du Conseil national des activités privées de sécurité du 30 mars 2022. Cette réforme a transformé de manière significative les instances dirigeantes de l’établissement, permettant ainsi au CNAPS de se rapprocher du fonctionnement des autres établissements publics de l’État.
 
@@ -4930,7 +4802,6 @@ Le siège du CNAPS et la délégation territoriale d’Île-de-France (DT IDF) s
 Le CNAPS est financé par une subvention pour charges de service public (SCSP) et, depuis 2023, par une subvention pour charges d’investissement (SCI) issue du budget de l’État, inscrites sur le programme 216 « Conduite et pilotage des politiques de l’intérieur » de la mission « Administration générale et territoriale de l’État ». La dotation annuelle du CNAPS permet de financer l’activité de l’établissement. En 2025, le montant global de dotation au CNAPS a été revu à la hausse du fait de mesures générales de revalorisation des rémunérations au sein de la fonction publique. Il s’élève ainsi à 18,3 M€, répartis entre 18 M€ de SCSP et 0,3 M€ de SCI.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 PLF – PAP – Budget général / Budget annexe -->
 
 Le montant global de la dotation au CNAPS reste stable pour 2027. Le besoin de SCSP est estimé à 18,07 M€ pour la SCSP et à 0,3 M€ pour la SCI, soit un total de 18,37 M€.
 

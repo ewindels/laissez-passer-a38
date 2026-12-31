@@ -74,7 +74,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
   - B - Des taxes affectées en légère diminution — p. 42
@@ -106,7 +105,6 @@ L’exécution du programme 149 s’est établie à 3,28 Md€ en CP, en hausse 
 Plusieurs mesures du programme « Écologie » de la mission Plan de relance (92 M€ en AE et CP) ont renforcé les moyens de la mission au titre du plan de lutte contre les captures accidentelles des cétacés (5,3 M€ en AE et CP) et du bien-être animal (20,3 M€ en AE et 13,1 M€ en CP). En complément, des transferts ont été effectués depuis le programme « Financement des investissements stratégiques » de la mission Investir pour la France de 2030 au titre du financement des « agroéquipements » (20 M€ en AE et CP), du renouvellement forestier (50 M€ en AE et CP) et de mesures « aléas climatiques » (20 M€ en AE et CP).
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 La sous-consommation représente 8,5 % des crédits. En valeur, le montant reste élevé avec 307 M€ de CP mais inférieur à celui de la gestion 2021 (377 M€ de CP).
 
@@ -173,7 +171,6 @@ La mission AAFAR relève du plafond d’emplois global du MASA, qu’elle partag
 L’exécution 2022 a été perturbée par les effets de crises agricoles, principalement sanitaires d’ampleur exceptionnelle, et climatiques.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ###### Mission agriculture, alimentation, foret et affaires rurales
 
@@ -259,7 +256,6 @@ Les crédits ouverts pour chaque programme de la mission ont évolué comme suit
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Les rares évolutions découlent principalement de l’évolution tendancielle des différents dispositifs. Les hausses sont notamment liées aux mesures agroenvironnementales et climatiques (MAEC) et aux aides à l’agriculture biologique (qui a bénéficié de moyens complémentaires à hauteur de 22 M€ en AE et 5 M€ en CP) ainsi qu’à la dotation à l’ONF en augmentation de 21 M€ en AE et CP. Cette programmation complémentaire a été plus que compensée par les baisses tendancielles, notamment sur le dispositif d’exonération des charges sociales (80 M€ en AE et CP) ainsi que sur la dotation allouée aux mesures visant la compétitivité et la modernisation des exploitations agricoles (10 M€ en AE et CP).
 
@@ -278,7 +274,6 @@ Les budgets dédiés aux actions prévues dans le cadre du programme 149 ont ét
 -l'action n°25 relative à la protection sociale, avec une diminution de 77 M€ en AE et CP. La compensation du régime provisoire d’allègement de charges, prolongé en 2022 (130 M€ en 2022), est ramenée à son niveau préalable à 2021, année où le régime avait été abondé pour couvrir l’exonération exceptionnelle des professionnels du secteur de la culture de la vigne ;
 
 <!-- p. 15 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 15 -->
 
 -l’action n°23 relative à l’appui au renouvellement et à la modernisation des exploitations agricoles en diminution de 14 M€ en AE et 23 M€ en CP.
 
@@ -299,7 +294,6 @@ Cette revalorisation porte essentiellement sur :
 Compte tenu de l’ampleur de la crise de l’Influenza aviaire hautement pathogène (IA-HP) 2021-2022, le CBCM a considéré que le financement était insuffisant, hors fonds de concours. Il a ainsi rendu un avis défavorable sur le caractère soutenable des dépenses du programme 206, relevant le caractère subi de cette insoutenabilité.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ###### 3 - Une légère augmentation des crédits du programme 215 du fait de la politique immobilière
 
@@ -326,7 +320,6 @@ La tendance constatée pour la gestion 2021 est encore accentuée en 2022. En ef
 [^1]: 1 4 909 ETPT pour le programme 206 et 6 805 ETPT pour le programme 215.
 
 <!-- p. 17 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 17 -->
 
 ###### Graphique n° 3 : comparaison des autorisations d’engagement initiales et exécutées (en Md€)
 
@@ -369,7 +362,6 @@ Les autorisations d’engagement et les crédits de paiement exécutés sont sup
 [^2]: 2 En 2017, l’exécution avait été supérieure de 40 % à la programmation et de 20 % en 2021.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ###### Graphique n° 5 : de la LFI à l’exécution en 2022 (en CP, en M€)
 
@@ -390,7 +382,6 @@ Dans un contexte de croissance des dépenses de crise, la réserve de précautio
 Les mouvements d’ouverture de crédits infra-annuels ont principalement concerné le programme 149 (1,78 Md€ en AE et 1,82 Md€ en CP).
 
 <!-- p. 19 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 19 -->
 
 <!-- tableau id=p019-t138 pages=19 -->
 - **Titre** : Tableau n° 2 : de la LFI à l’exécution par programme en 2022 (en M€)
@@ -421,7 +412,6 @@ Les reports de l’année 2021 sur l’année 2022 ont été d’une ampleur in�
 Les ouvertures de fonds de concours et d’attributions de produits se sont établies à 45 M€ en AE et en CP, réparties entre le programme 149 (33 M€), le programme 215 (7 M€) et le programme 206 (6 M€). Concernant le programme 149, 29 M€ en AE et CP relèvent de la contribution de l'Union européenne aux dépenses engagées en réponse aux effets du Brexit (Réserve d’Ajustement Brexit – RAB), finançant les aides exceptionnelles relatives aux arrêts temporaires versés par l'ASP et aux indemnités de perte de chiffre d'affaires versées par FAM. Le reste relevant comme l’année dernière de l’appui et de l’assistance technique pour les financements de l’Union européenne ou de la lutte contre les maladies des animaux et des organismes nuisibles aux végétaux.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Les transferts ont atteint des niveaux supérieurs à l’année précédente3 : 112 M€ en AE et 105 M€ en CP. Ils proviennent majoritairement du programme 424 « Financement des investissements stratégiques » de la mission Investir pour la France de 2030 (90 M€ en AE et CP)4 et sont destinés au financement des dispositifs de guichet dans le domaine des « agroéquipements », du renouvellement forestier et du soutien aux filières. Comme en 2021, un transfert en provenance du programme 362 « Écologie » de la mission Plan de relance (20,3 M€ en AE et 13 M€ en CP)5 a été effectué : il est destiné au financement des dispositifs relatifs à la biosécurité et au bien-être en élevage.
 
@@ -482,7 +472,6 @@ L’augmentation de la consommation provient, en premier lieu, du programme 149 
 [^3]: 3 En 2021, les transferts avaient représenté 66 M€ en AE et 13 M€ en CP, principalement en provenance de la mission Plan de relance. 4 Décret 2022-934 du 27 juin 2022 portant transfert de crédits. 5 Décret 2022-415 du 23 mars 2022 portant transfert de crédits.
 
 <!-- p. 21 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 21 -->
 
 #### A - Une mise sous tension du programme 149 par les aléas sanitaires et économiques
 
@@ -519,7 +508,6 @@ Le report significatif de crédits se poursuit ainsi que la mobilisation de la r
 L’action 1 présente une consommation proche des moyens programmés en LFI. La seule sous-exécution notable relève de la mise en place reportée à 2023 d’une aide à la filière sucre à La Réunion (14 M€).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Le Gouvernement a poursuivi la mise en œuvre de plusieurs mesures de soutien d’urgence conduisant à des ouvertures de crédits importantes pour les actions 2 et 5. Ce qui a conduit au financement :
 
@@ -538,7 +526,6 @@ La consommation des AE s’est améliorée à 91,8 % (86 % en 2021) et à 91,4 %
 [^6]: 6 Décret 2022-1512 du 2 décembre 2022 portant transfert de crédits.
 
 <!-- p. 23 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 23 -->
 
 #### B - Une saturation des capacités de réponse sanitaire aux crises
 
@@ -577,7 +564,6 @@ Les dépenses relatives au volet sanitaire de la crise aviaire ont été importa
 Cependant, les crédits disponibles augmentés en gestion n’ont pas été consommés en totalité. La sous-consommation représente  9,3 % des AE, soit 49 M€ en intégrant les moindres consommations correspondant aux REJB et 39 M€ en neutralisant les moindres consommations liées aux REJB non recyclables. Elle est de 7 % en CP, soit 34 M€.  Les sous-consommations sont principalement dues aux fonds de concours ouverts tardivement et dont le report a été demandé par le MASA (6 M€ en AE et CP) ainsi qu’aux reports généraux destinés à couvrir une partie des dépenses liées aux épisodes d'influenza aviaire de 2021-2022 et 2022-2023 (32,9 M€ en AE et 29 M€ en CP).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 #### C - Les dépenses des fonctions supports maitrisées malgré l’inflation
 
@@ -610,7 +596,6 @@ Les crédits du programme ont été annulés en lois de finances rectificatives 
 Hors titre 2, les crédits consommés ont été de 82 M€ en AE et 75 M€ en CP. La sous-consommation au regard des crédits disponibles a été de respectivement de 23 % en AE et 13 % en CP, soit 24 M€ (22 M€ en neutralisant les moindres consommations liées aux REJB non recyclables) et 11 M€.
 
 <!-- p. 25 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 25 -->
 
 #### D - Une exécution des emplois et de la masse salariale influencée par le report de certains projets
 
@@ -629,7 +614,6 @@ Les dépenses d’intervention connaissent une croissance forte représentant 55
 Les dépenses de personnel restent stables.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ###### Graphique n° 7 : exécution des crédits de paiement par titre entre 2017 et 2022 (en M€)
 
@@ -682,7 +666,6 @@ Pour autant, une sous-consommation de plus de 10 % des CP ouverts est imputable 
 [^7]: 7 Cf. supra 1.3.1 et 1.3.2.
 
 <!-- p. 27 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 27 -->
 
 Les mesures du plan de relance accusent également une sous-exécution supérieure à 80 %. 85 M€ en CP correspondent aux reliquats de crédits issus du transfert de 90 M€ en AE et CP en provenance du PGM 424 « Financement des investissement stratégiques », dont 20 M€ en AE et CP au titre de la mesure relative à l’hydraulique collectif, 0,6 M€ en AE et 50 M€ en CP au titre de la mesure « renouvellement forestier » et 15 M€ en CP au titre de la mesure « agroéquipements ».
 
@@ -703,7 +686,6 @@ Cela conduit à une exécution des crédits du titre 2 de la mission qui s’est
 [^8]: 8 4 860 ETPT sur le programme 206 et 6 725 ETPT sur le programme 215.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 #### C - Des moyens de fonctionnement en hausse de 10 %
 
@@ -726,7 +708,6 @@ Concernant le programme 215, l’exécution a conduit à une consommation de 98 
 [^9]: 9 448,34 M€ sur le programme 149, 66,69 M€ sur le programme 206 et 1,49 M€ sur le programme 215. 10 À l’exception de l’année 2019 marquée par une surconsommation des enveloppes d’investissement en AE et CP sur le programme 206 induite par la construction en urgence d’une clôture dans le Nord-Est de la France visant à empêcher l’entrée de sangliers porteurs de la peste porcine africaine depuis la Belgique.
 
 <!-- p. 29 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 29 -->
 
 ### V - Des perspectives budgétaires préoccupantes
 
@@ -749,7 +730,6 @@ L’exécution budgétaire de 2022 permet d’identifier un montant de 412 M€ 
 [^11]: 11 Questionnaire transmis le 29 novembre 2022 au MASA, dernière relance le 7 février. 12 La réponse du CBCM au 23 janvier 2023 sur cette question : « Le paiement de cette dette n’a pas été intégré en 2022 dans les différents documents de programmation, pas plus qu’en budgétisation ».
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ###### Graphique n° 8 : crédits non-consommés en année N et reportés sur année N+1 (en M€)
 
@@ -797,7 +777,6 @@ La légère diminution des restes à payer sur le programme 149 est compensée p
 Les restes à payer sont donc en hausse d’un peu moins de 66 M€ une fois retraités des REJB, principalement du fait de la mise en œuvre des mesures du Plan de relance relatives au renouvellement forestier (49,4 M€) et des agroéquipements du plan France 2030 (15 M€).
 
 <!-- p. 31 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 31 -->
 
 ###### Graphique n° 9 : restes à payer budgétaires sur la période 2014 à 2022 (en M€)
 
@@ -834,7 +813,6 @@ Comme pour la majorité des autres missions couvertes par le rapport sur l’imp
 Comme pour le budget 2022, 30 % des crédits et dépenses fiscales de la mission AAFAR sont considérés comme ayant un impact positif sur l’environnement, taux s’élevant à 37 % hors dépenses fiscales. La contribution positive varie selon les différents domaines environnementaux considérés, comme le montre le tableau suivant. L’atténuation au changement climatique et la lutte contre les pollutions bénéficient le plus des contributions de la mission, 26 % des crédits et dépenses fiscales contribuant à chacun des deux domaines.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 <!-- tableau id=p032-t138 pages=32 -->
 - **Titre** : Tableau n° 6 : part des dépenses contribuant aux six axes du budget vert
@@ -855,7 +833,6 @@ La classification positive de certaines dépenses peut cependant poser question.
 [^13]: 13 Il existe néanmoins une différence de chiffrage de l’action 6, mise en œuvre de la politique de sécurité et de qualité sanitaires de l’alimentation, qui porte les dépenses de titre II du programme, entre le rapport sur « l’impact environnemental du budget de l’État » qui chiffre l’action à 266 M€ et le PAP 2023 qui la chiffre à 362 M€. 14 IGF, IGEDD, Le financement de la stratégie nationale pour la biodiversité pour 2030, novembre 2022.
 
 <!-- p. 33 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 33 -->
 
 Les seules dépenses considérées comme défavorables sont les dépenses fiscales liées aux hydrocarbures (1,36 Md€) et, comme mixtes, la réduction du taux de TVA à 10 % pour la livraison de bois de chauffage et produits de bois (182 M€). La majeure partie des crédits budgétaires de la mission (54 %) est cotée neutre. Ces dépenses neutres représentent jusqu’à 71 % des crédits du programme 149, soit l’ensemble des actions à l’exception des actions 24 et 26. Néanmoins, comme déjà souligné dans la note sur l’exécution du budget 2021, nombre d’activités soutenues par la mission produisent des externalités négatives sur l’environnement. Toute forme de soutien sans conditionnalité environnementale à l’activité agricole est dès lors susceptible d’avoir un impact négatif sur l’un ou l’autre des six domaines environnementaux considérés par le rapport. Le rapport IGF/IGEDD estime ainsi à 250 M€ les dépenses du programme 149 défavorables à la biodiversité, à savoir les aides à l’amélioration de l’organisation économique des filières, les soutiens à la filière canne à sucre en outre-mer et les aides à la modernisation des exploitations hors part théoriquement attribuée à l’agriculture biologique.
 
@@ -864,7 +841,6 @@ Pour rendre compte avec exactitude des efforts des services de l’État en fave
 Cette cotation plus fine exige que le ministère y affecte les ressources, informatiques et humaines, nécessaires.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 <!-- tableau id=p034-t069 pages=34 -->
 |  |
@@ -887,7 +863,6 @@ L’année 2022 a été marquée par un second épisode consécutif d’épizoot
 L’action sanitaire du ministère a évolué pour s’adapter à l’ampleur de la crise. En septembre 2021, des mesures de prévention ont été mises en place : appel au strict respect des mesures de biosécurité et à la surveillance accrue de la part des acteurs professionnels, des particuliers détenteurs d’oiseaux et des chasseurs. Le risque ayant été relevé au niveau « élevé » en novembre 2021, de nouvelles mesures de prévention ont été appliquées qui ont concerné les élevages commerciaux, les particuliers, la chasse, et les activités de loisir. En outre, des mesures de police sanitaire ont été prises à chaque fois qu’un foyer était détecté afin de limiter la propagation du virus : abattage des foyers, abattage préventif des animaux dans un périmètre défini par arrêté préfectoral, nettoyage et désinfection des foyers, interdiction des mouvements de volailles dans des zones de protection (ZP) et de surveillance (ZS). En mars 2022, les mesures de protection ont été renforcées avec notamment l’augmentation des capacités d’élimination des animaux et des mesures de dépeuplements.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 En conséquence, alors que la gestion sanitaire de la crise de grippe aviaire de 2020-2021 avait représenté un coût budgétaire de 47 M€ pour le programme 206, celle de 2021-2022 a entraîné un coût de 221 M€ en AE et 242 M€ en CP, principalement au travers des activités 20.01 gestion des maladies animales (226 M€ en AE et 218 M€ en CP) et 24.01 plans d’urgence contre les épizooties et visites sanitaires (65 M€ en AE et 66 M€ en CP). Comme le montre le graphique suivant, l’évolution des dépenses du programme 206 est étroitement corrélée à celle des dépenses consacrées aux épidémies épizootiques, ce qui constitue un élément de fragilité du programme sur le long terme.
 
@@ -953,7 +928,6 @@ Au total en 2022, 1,35 Md€ ont été dépensés en CP pour répondre à la cri
 Les dispositifs de crise ont principalement été portés par l’action « Gestion de crise » du programme 149 (929 M€), les dispositifs de PEC étant couverts par l’action « Protection sociale ». Les dépenses de cette action ont progressé de 59 % entre 2021 et 2022, en raison de l’intensification des crises de 2022 et de la répercussion budgétaire de celles de 2021 en exécution 2022. Mais, comme le montre le graphique suivant, cette augmentation prolonge une tendance à l’œuvre depuis 2019, les dépenses de « gestion de crise » ayant augmenté de 105 % entre 2019 et 2020 et de 312 % entre 2020 et 2021. Alors que cette action ne représentait que 4 % des dépenses du programme 149 en 2017, ce ratio s’est établi à 31 % en 2021 et 36 % en 2022.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ###### Graphique n° 11 : évolutions comparées des dépenses de l’action « Gestion de crises »
 
@@ -1004,7 +978,6 @@ Source : Cour des comptes
 L’augmentation des dépenses fiscales s’explique principalement par la progression des dispositifs encourageant l’amélioration environnementale des pratiques. D’une part, 2022 est la première année où les crédits d’impôts encourageant la substitution au glyphosate (45 M€) et les exploitations disposant d’une certification haute valeur environnementale (30 M€) ont un effet budgétaire. D’autre part, le crédit d’impôt en faveur de l’agriculture biologique augmente de 16 % à 89 M€ et le coût de l’abaissement à 10 % du taux de TVA sur les livraisons de bois progresse de 10 % à 173 M€.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Néanmoins, même en baisse de 5 %, les dépenses fiscales défavorables à l’environnement, dont la principale est la réduction du taux de TICPE15 pour usages agricoles, représentent toujours plus de la majorité du coût des dépenses fiscales du programme, à 1 359 M€ (56 % du total).
 
@@ -1043,7 +1016,6 @@ Le montant de l’appui au fonctionnement des opérateurs, comprenant les SCSP, 
 -la SCSP et la dotation attribuées à l’ASP ont progressé de 10 % en LFI et de 13 % en exécution, à 146 M€. Cette hausse couvre, d’une part, le financement de la revalorisation des rémunérations et la hausse des frais de fonctionnement informatique consécutifs à la ré-internalisation de certaines fonctions recommandée par un audit de la DINUM (hausse de 7 M€ de la SCSP). D’autre part, elle permet de compenser les coûts d’investissement informatique pour la mise en œuvre de la nouvelle PAC au 1er janvier 2023 (hausse de 6 M€ de la dotation). Le système informatique de gestion des aides sera en effet amélioré par le recours à l’intelligence artificielle pour l’instruction et le contrôle des aides ; - de LFI à LFI, les versements à l’ONF ont progressé de 12 % à 203 M€, en raison de l’attribution d’une subvention exceptionnelle de 20 M€ dans le cadre du contrat État-ONF 2021-2025 et la progression du transfert pour mission d’intérêt général de 1,3 M€ pour financer le réseau de suivi des écosystèmes forestiers. En exécution, en revanche, les versements sont restés stables. En effet, l’ONF avait déjà bénéficié fin 2021 d’une subvention exceptionnelle de 20 M€, non prévue en LFI 2021, dans le cadre du nouveau contrat avec l’État ; - la SCSP attribuée à l’Agence Bio a connu une augmentation de 11 % à 2,9 M€ en LFI 2022 pour couvrir le coût de la mise en place d’un système d’information géographique (cartobio) et l’amplification de la communication (#BioRéflexe et Du Bio Chef). En cours de gestion, pour répondre à la crise de la demande en produits bio, la subvention a été augmentée de 957 000 € pour financer des campagnes de communication. Au total, la SCSP accordée à l’Agence Bio a progressé de 36 % entre 2021 et 2022, à 3,7 M€ ; - en conformité avec son contrat d’objectifs et de performance (COP) 2018-2022, la SCSP attribuée à l’institut français du cheval et de l’équitation a été réduite de 2 M€, atteignant 35 M€ en exécution 2022 ;
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 -les crédits versés à l’ANSES au titre de la SCSP sont en hausse de 1,9 % entre 2021 et 2022. Cette hausse de 1,2 M€ permet de financer les missions transférées du Haut Conseil des Biotechnologies ainsi que la mise en place, à compter du 1er janvier 2022, d’une activité d’analyse socio-économique.
 
@@ -1108,7 +1080,6 @@ En dépenses, l’année a été marquée par la compensation des calamités agr
 En conséquence, le résultat et le solde de trésorerie ont respectivement progressé de 41 % à 69 M€ et 77 % à 158 M€ par rapport à 2021, atteignant leur plus haut niveau en six ans. Toutefois, une grande partie des paiements liés aux événements climatiques de 2022 se feront dès le début de l’année 2023, c’est pourquoi le fonds a été abondé de 250 M€ en fin de gestion 2022.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ### IV - Les programmes d’investissements d’avenir
 
@@ -1175,7 +1146,6 @@ Le sous indicateur « Part des surfaces des forêts de collectivité aménagées
 Le niveau des indicateurs les plus représentatifs a évolué différemment. La part des superficies cultivées en agriculture biologique dans la superficie agricole utile (SAU), est estimée en hausse à 12 % en 2022 mais inférieure à la cible qui était fixée pour 2023 à 18 % par le PAP 2021 abaissée à 14 % dans le PAP 2022.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 En revanche, l’indicateur mesurant la part des concours publics à l’agriculture dans l’excédent brut des entreprises agricoles, qui était estimé à 27,58 % pour 2021 par le PLF 2022, s’est en fait établi à 23 %. Cet indicateur, qui mesure la part des aides publiques dans la richesse créée par les entreprises, a ainsi atteint un meilleur niveau que la cible fixée à 25 %, grâce aux fortes hausses de la production agricole (+7,5 %) et du résultat de branche (+14,5 %). En raison des crises agricoles de 2022, il est prévu que cet indicateur retrouve le niveau de 2020, à 27,6 %.
 
@@ -1214,7 +1184,6 @@ La Cour formule la recommandation suivante :
 ## ANNEXES
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB0
 
@@ -1259,7 +1228,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 <!-- tableau id=p052-t161 pages=52 -->
 - **Titre** : taxes affectées relevant des politiques publiques financées par la mission –2021 et 2022 (en M€)

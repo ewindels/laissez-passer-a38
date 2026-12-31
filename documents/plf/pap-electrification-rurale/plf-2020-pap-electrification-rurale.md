@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -84,7 +83,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Financement des aides aux collectivités pour l'électrification rurale
 
@@ -100,7 +98,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Financement des aides aux collectivités pour l'électrification rurale Mission PRÉSENTATION DU COMPTE PLF 2020 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -121,7 +118,6 @@ a) les aides liées au financement d'une partie du coût des travaux de dévelo
 b) les frais liés à la gestion de ces aides
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2020 Financement des aides aux collectivités pour l'électrification rurale PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission 9 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -157,7 +153,6 @@ Données issues de CHORUS pour le montant des restes à payer établis au 31 dé
 Le stock est rapporté à la dotation moyenne sur les 4 années antérieures (N-1 à N-4) considérant que l’année N de programmation est réservée à l’engagement des travaux (établissement du programme prévisionnel) et présente peu de consommation de CP.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Financement des aides aux collectivités pour l'électrification rurale Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -166,7 +161,6 @@ Le nombre d’année de restes à payer, c’est-à-dire de crédits engagés à
 La part des départements disposant d’un stock de subventions non décaissées représentant plus de 2 années de dotation moyenne devrait s’établir à 17 % en 2019. Il est prévu de réduire cette part à 15 % en 2020, avec l’objectif d’atteindre 11 % en 2022. A cette fin, un dispositif réglementaire est en cours d'élaboration tendant à prévoir une pénalité applicable aux départements dont le stock de subventions non décaissées excéderait un seuil déterminé.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2020 Financement des aides aux collectivités pour l'électrification rurale ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission 11 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -184,7 +178,6 @@ La part des départements disposant d’un stock de subventions non décaissées
 (+ : excédent ; - : charge)
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Financement des aides aux collectivités pour l'électrification rurale Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2020 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES
 
@@ -203,7 +196,6 @@ Afin d'assurer le financement des restes à payer, dont le montant à fin 2019 n
 Le montant des dépenses du CAS étant estimé à 360 M€ pour l’exercice 2020, cette mesure est à l'origine d'un solde positif de 17 M€ sur l’exercice.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2020 Financement des aides aux collectivités pour l'électrification rurale RÉCAPITULATION DES CRÉDITS Mission 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -252,10 +244,8 @@ Le montant des dépenses du CAS étant estimé à 360 M€ pour l’exercice 202
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Financement des aides aux collectivités pour l'électrification rurale Mission RÉCAPITULATION DES CRÉDITS PLF 2020 -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2020 Financement des aides aux collectivités pour l'électrification rurale RÉCAPITULATION DES CRÉDITS Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -286,7 +276,6 @@ Le montant des dépenses du CAS étant estimé à 360 M€ pour l’exercice 202
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PROGRAMME 793 -->
 
 # Électrification rurale
 
@@ -304,7 +293,6 @@ Le montant des dépenses du CAS étant estimé à 360 M€ pour l’exercice 202
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Électrification rurale Programme n° 793 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -331,7 +319,6 @@ Le décret n° 2013-46 du 14 janvier 2013 fixe les règles de gestion des aides 
 ### INDICATEUR Résorption des départs mal alimentés (DMA)
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Électrification rurale Programme n° 793 19 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -376,7 +363,6 @@ L'indicateur devrait être à la cible en 2020 et en progression de 0,1 point de
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Électrification rurale Programme n° 793 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Précisions méthodologiques
 
@@ -391,7 +377,6 @@ L'indicateur vise à mesurer sur un rythme annuel la baisse en pourcentage du st
 Il est prévu en 2020 que 27 % des DMA soient résorbés grâce aux subventions du CAS, soit un niveau légèrement inférieur à la cible mais qui reste très important en comparaison avec les DMA résorbés sans co-financement du CAS.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Électrification rurale Programme n° 793 21 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -430,7 +415,6 @@ Il est prévu en 2020 que 27 % des DMA soient résorbés grâce aux subventions 
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Électrification rurale Programme n° 793 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -467,7 +451,6 @@ Il est prévu en 2020 que 27 % des DMA soient résorbés grâce aux subventions 
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Électrification rurale Programme n° 793 23 -->
 
 <!-- tableau id=p023-t226 pages=23 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -482,7 +465,6 @@ Il est prévu en 2020 que 27 % des DMA soient résorbés grâce aux subventions 
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Électrification rurale Programme n° 793 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -503,7 +485,6 @@ Il est prévu en 2020 que 27 % des DMA soient résorbés grâce aux subventions 
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Électrification rurale Programme n° 793 25 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -543,7 +524,6 @@ Les restes à payer au 31 décembre 2019 sont estimés à 656 M€ et prennent e
 La répartition des CP afférents aux AE 2020 se base sur les rythmes de consommation des CP observés depuis la création du CAS : 7,6 % en année N de dotation, 44,8 % en année N+1, 23,5 % en N+2, 15,7 % en N+3 et enfin 8,3 % en N+4.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Électrification rurale Programme n° 793 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -588,7 +568,6 @@ Les travaux relatifs à la résorption des départs mal alimentés concernent le
 Les aides relevant de cette action ont pour objet d’aider à l’extension des réseaux, hormis le cas où ceux-ci ne sont pas à la charge du maître d’ouvrage.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Électrification rurale Programme n° 793 27 -->
 
 <!-- tableau id=p027-t152 pages=27 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -641,7 +620,6 @@ La dotation 2020 est stable par rapport à la LFI 2019.
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Électrification rurale Programme n° 793 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Les aides relevant de cette action visent à la sécurisation des départs de réseau basse tension en fils nus, hors fils nus de faible section. Ces fils nus particulièrement vulnérables aux intempéries (vent, neige) et occasionnent d’importants incidents (coupures de courant) en cas d’événement atmosphérique exceptionnel. Leur résorption participe donc à l’amélioration globale de la qualité de la distribution électrique dans les zones rurales.
 
@@ -687,7 +665,6 @@ La dotation 2020 est stable par rapport à la LFI 2019.
 Sont éligibles aux aides relevant de cette action, les travaux portant sur des départs dont le linéaire de la portion sur laquelle ils s’effectuent comporte plus de 50 % de fils nus faible section.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Électrification rurale Programme n° 793 29 -->
 
 ### ACTION n° 08 0,1%
 
@@ -730,7 +707,6 @@ La dotation est stable en 2020.
 Cette action, financée jusqu’en 2013 par le programme 794, a pour objet d’aider à l’enfouissement de réseaux sous maîtrise d’ouvrage d’autorités organisatrices de la distribution d’électricité et situés sur le territoire de communes traversées par des lignes à très haute tension nouvellement créées, en contrepartie des contraintes qui s’imposent à ces dernières.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Électrification rurale Programme n° 793 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p030-t152 pages=30 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -774,12 +750,10 @@ L’aide porte sur le coût relatif au renforcement ou à l'enfouissement des po
 Les demandes d’aides doivent faire l’objet d’un dossier établi par l’autorité organisatrice de la distribution d’électricité, cosigné par le gestionnaire de réseau de distribution concerné, et être présentées dans un délai maximum de six mois suivant la survenance des intempéries. L’avis du gestionnaire de réseaux concerné doit être sollicité  ; en cas d’avis défavorable, l’avis du Conseil à l’électrification rurale mentionné au 9e alinéa du I de l’article L. 2224-31 du code général des collectivités territoriales est également sollicité.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Électrification rurale Programme n° 793 31 -->
 
 La dotation 2020 est stable par rapport à 2019. Il peut être rappelé qu’une aide exceptionnelle de 16,1 M€ a été accordée en 2018 pour la reconstruction des réseaux électriques des îles de Saint-martin et Saint-Barthélémy suite à l’ouragan Irma pour une première tranche de travaux. Les collectivités ont déposé leurs demandes de financement pour la seconde tranche de travaux, d’un montant de 9,2 M€ (dont 3,6 M€ pour St Barthélémy et 5,6 M€ pour St Martin), ces demandes devant être présentés au Conseil de l’électrification rurale d'octobre 2019. En termes de consommation de CP, un montant de 2 M€ est prévu en 2019, le reliquat devant être versé sur les exercices 2020 et ultérieurs.
 
 <!-- p. 33 -->
-<!-- entete-page: PROGRAMME 794 -->
 
 # Opérations de maîtrise de la demande d’électricité de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées
 
@@ -796,7 +770,6 @@ La dotation 2020 est stable par rapport à 2019. Il peut être rappelé qu’une
 <!-- /sommaire -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Opérations de maîtrise de la demande d’électricité de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées Programme n° 794 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -815,7 +788,6 @@ Le montant des aides du programme est arrêté annuellement par le ministre char
 Les aides sont attribuées au cas par cas, par décision du ministre chargé de l’énergie après analyse d'un comité restreint, conformément aux dispositions du décret n° 2013-46 du 14 janvier 2013 relatif aux aides pour l’électrification rurale et à son arrêté d’application du 27 mars 2013.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2020 d’électricité par des énergies renouvelables ou de production de proximité Opérations de maîtrise de la demande d’électricité de production PRÉSENTATION STRATÉGIQUE dans les zones non interconnectées Programme n° 794 35 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -848,7 +820,6 @@ Les aides sont attribuées au cas par cas, par décision du ministre chargé de 
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Opérations de maîtrise de la demande d’électricité de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées Programme n° 794 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -875,7 +846,6 @@ Les aides sont attribuées au cas par cas, par décision du ministre chargé de 
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2020 d’électricité par des énergies renouvelables ou de production de proximité Opérations de maîtrise de la demande d’électricité de production PRÉSENTATION STRATÉGIQUE dans les zones non interconnectées Programme n° 794 37 -->
 
 <!-- tableau id=p037-t226 pages=37 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -888,7 +858,6 @@ Les aides sont attribuées au cas par cas, par décision du ministre chargé de 
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Opérations de maîtrise de la demande d’électricité de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées Programme n° 794 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -906,7 +875,6 @@ Les aides sont attribuées au cas par cas, par décision du ministre chargé de 
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2020 d’électricité par des énergies renouvelables ou de production de proximité Opérations de maîtrise de la demande d’électricité de production JUSTIFICATION AU PREMIER EURO dans les zones non interconnectées Programme n° 794 39 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -946,7 +914,6 @@ Les restes à payer au 31 décembre 2019 sont estimés à 4,6 M€ et prennent e
 La répartition des CP afférents aux AE 2019 prend pour hypothèse que la consommation de CP se concentre traditionnellement sur les années N+2 et N+3.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Opérations de maîtrise de la demande d’électricité de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées Programme n° 794 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -984,7 +951,6 @@ Le bénéficiaire de l’installation verse au gestionnaire du réseau de distri
 La justification économique de chaque opération de production décentralisée envisagée est appréciée à partir des éléments fournis au moyen d’un dossier-type, qui inclut notamment un plan de financement du projet, un devis détaillé des travaux, un engagement de prise en concession de l’installation par le gestionnaire du réseau de distribution concerné, un engagement du propriétaire des lieux sur les conditions d’installation des équipements et un engagement du bénéficiaire de l’électricité produite sur les conditions de fonctionnement et de participation aux frais de l’installation.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2020 d’électricité par des énergies renouvelables ou de production de proximité Opérations de maîtrise de la demande d’électricité de production JUSTIFICATION AU PREMIER EURO dans les zones non interconnectées Programme n° 794 41 -->
 
 ### ACTION n° 03 62,5%
 
@@ -1029,7 +995,6 @@ Cette action a vocation à contribuer en 2020 au financement d'une opération d�
 Cette action a pour objet d’aider à la réalisation d’opérations de maîtrise de la demande en énergie, susceptibles, dans de bonnes conditions économiques, d’éviter ou de différer durablement le renforcement du réseau public de distribution.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Opérations de maîtrise de la demande d’électricité de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées Programme n° 794 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p042-t152 pages=42 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE

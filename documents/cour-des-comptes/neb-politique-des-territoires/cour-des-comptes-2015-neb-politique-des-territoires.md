@@ -30,7 +30,6 @@ errata: []
 # 2015
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 # Politique des territoires
 
@@ -75,7 +74,6 @@ AE CP
 0,75
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 3 -->
 
 ###### Les dépenses de la mission par nature (en % des CP) :
 
@@ -132,7 +130,6 @@ des opérateurs
 opérateurs exécutés
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ### Synthèse
 
@@ -151,7 +148,6 @@ Le programme 147 a bénéficié quant à lui d’un dégel de sa mise en réserv
 À l’échelle de la mission, la consommation représente la quasi-totalité des crédits disponibles. Toutefois, s’agissant du programme 162, le caractère très tardif de certains mouvements explique la sous-consommation des crédits ouverts.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 5 -->
 
 ###### Des dépenses d’intervention prépondérantes qui sont en diminution
 
@@ -168,7 +164,6 @@ Les dépenses de fonctionnement du CGET, à périmètre constant, semblent en ba
 Les dépenses fiscales, rattachées aux programmes 112 et 147, représentent un coût supérieur aux crédits budgétaires de la mission (822 M€), qui évoluent peu. L’Agence nationale pour la rénovation urbaine (ANRU) bénéficie de ressources en provenance d’Action logement (contribution de 850 M€ en 2015) et de la CGLLS (30 M€). Les crédits du programme 162 sont, eux, complétés de crédits de fonds de concours en provenance de l’Agence de financement des infrastructures de transport de France (AFITF) (25 M€ AE et 18 M€ CP en 2015).
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 <!-- tableau id=p006-t145 pages=6 -->
 |  |
@@ -184,7 +179,6 @@ Les dépenses fiscales, rattachées aux programmes 112 et 147, représentent un 
 La Cour avait formulé en 2014 quatre recommandations pour la mission Politique des territoires, concernant le seul programme 112. Les recommandations n° 2 et 3, consistant à mener à terme le cadre de gestion commun aux contractuels du CGET et un outil de suivi automatique et fiabilisé pour la gestion du personnel, n’ont pas été mises en œuvre, conduisant, pour la seconde, à des difficultés dans la programmation des emplois. À l’inverse, la recommandation n° 1, relative aux dépenses fiscales, a été partiellement mise en œuvre avec la révision des dépenses fiscales en faveur des zones de revitalisation rurale, et la recommandation n° 4 était en cours de mise en œuvre – les tests pour l’interfaçage avec Chorus étant en cours au 1er trimestre 2016.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 7 -->
 
 ###### Les recommandations formulées au titre de la gestion 2015
 
@@ -203,7 +197,6 @@ Pour les programmes 112 – Impulsion et coordination de la politique d’aména
 \4. Améliorer la qualité des documents de programmation initiale.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ### Sommaire
 
@@ -229,7 +222,6 @@ Pour les programmes 112 – Impulsion et coordination de la politique d’aména
 <!-- /sommaire -->
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 9 -->
 
 ### Introduction
 
@@ -244,7 +236,6 @@ Le CGET est également responsable du programme 147 – Politique de la ville. L
 Enfin, le programme 162 – Interventions territoriales de l’État (PITE), dont le responsable est le secrétaire général du ministère de l’intérieur en application d’une convention de délégation de gestion conclue pour la période 2013-2015, soutient quatre plans gouvernementaux sur des territoires spécifiques, qui constituent les quatre actions du programme : l’amélioration de la qualité de l’eau en Bretagne, la mise en œuvre du « programme exceptionnel d’investissements en faveur de la Corse » (PEI Corse), la préservation du Marais poitevin et la réduction de l’exposition des populations de Martinique et de Guadeloupe à un pesticide, le chlordécone. Mis en place pour répondre à des situations jugées exceptionnelles, ce programme est dérogatoire à la loi organique du 1er août 2001 relative aux lois de finances (LOLF) : il regroupe quatre actions de nature différente, financées par un prélèvement « en base » sur les programmes contributeurs d’autres ministères et qui ne font l’objet d’aucune fongibilité.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Les crédits de la mission et de chacun des programmes, sont constitués essentiellement de dépenses d’intervention (titre 6) (environ 90 % des AE et CP).
 
@@ -263,7 +254,6 @@ En 2015, le contrôleur budgétaire et comptable ministériel (CBCM) près les s
 La mission Politique des territoires était dotée en loi de finances initiale (LFI) pour 2015 de 694 M€ en AE et 746 M€ en CP, dont environ
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 11 -->
 
 60 % ouverts pour le programme 147 et 35 % pour le programme 112. Les crédits exécutés se sont élevés à 653 M€ AE et 703 M€ CP.
 
@@ -280,7 +270,6 @@ Par ailleurs, l’effort de l’État en matière d’aménagement du territoire
 L’intégration du programme 147 à la mission accroît la part des crédits du DPT qui y sont logés. Le rôle du CGET, comme auparavant la
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 DATAR, est présenté comme central dans la mise en œuvre de la politique d’aménagement du territoire : il « accompagne le Gouvernement pour coordonner et mettre en œuvre la politique d’égalité et de développement des territoires visant à lutter contre le creusement des inégalités territoriales et de destin entre citoyens. »
 
@@ -289,7 +278,6 @@ DATAR, est présenté comme central dans la mise en œuvre de la politique d’a
 Source : Cour des comptes
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 13 -->
 
 ## 1 Les dépenses de 2015 et la gestion des crédits
 
@@ -320,7 +308,6 @@ Les crédits consommés de la mission s’élèvent à 625,89 M€ en AE et 702,
 L’écart entre les crédits ouverts en LFI et les crédits effectivement disponibles s’explique principalement : d’une part, par des reports importants sur les programmes 112 et 162 et des ouvertures de fonds de concours sur le programme 162 (représentant au total environ 7 % des crédits ouverts en AE/CP sur le programme 112 et la totalité des crédits ouverts sur le programme 162), et, d’autre part, par des annulations représentant environ 7 % des AE/CP ouvertes sur l’ensemble de la mission et un transfert sortant issu du programme 147, portant sur des dépenses de titre 2.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Les crédits consommés de la mission sont en diminution de 7 % en AE et 6 % en CP par rapport à 2014 – soit la poursuite de la baisse observée entre 2013 et 2014. Cette diminution est toutefois inférieure à celle des crédits ouverts en LFI (- 15 % en AE et - 8 % en CP), ceci s’expliquant par une baisse moins marquée des crédits disponibles, qui ont été consommés, à l’échelle de la mission, à hauteur d’environ 96 %.
 
@@ -348,7 +335,6 @@ Les crédits consommés de la mission sont en diminution de 7 % en AE et 6 % en 
 Ces crédits budgétaires sont complétés de dépenses fiscales d’un montant supérieur aux CP ouverts et consommés (822 M€ prévus pour 2015), dont le coût évolue peu.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 15 -->
 
 #### 1.2 La programmation des crédits : des crédits ouverts en nette diminution
 
@@ -369,7 +355,6 @@ La LFI 2015 a ouvert 693,66 M€ AE et 746,38 M€ CP, soit une baisse respectiv
 La dotation prévue pour le programme 147 est en recul de 11 % par rapport à 2014, en AE (449 M€ contre 505 M€) et de 9,3 % en CP (450 M€ contre 496 M€). Cette baisse des crédits s’explique par l’arrêt du dispositif expérimental des emplois francs qui n’a pas rencontré le succès escompté (23 M€ d’AE en LFI 2014) ; la réduction progressive des crédits destinés au remboursement des exonérations de charges sociales en ZFU, du fait de l’arrêt de nouvelles entrées dans le dispositif au 31 décembre 2014 (61 M€ en 2015, contre 85 M€ encore inscrits en LFI 2014) et enfin, par la diminution de la subvention pour charges de service public de l’ACSé, du fait de l’intégration de ses agents au sein du CGET (2,3 M€ en LFI 2015 contre 9,8 M€ en 2014). En revanche, les crédits d’intervention dédiés aux actions territorialisées et aux dispositifs spécifiques de la politique de la ville ont été globalement stabilisés par rapport à 2014 (325 M€).
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 S’agissant du programme 112, la baisse des crédits s’explique en premier lieu par l’évolution des crédits d’intervention, et notamment en faveur des CPER (aucun engagement nouveau pour la génération 2007-2013 et signature prévue des contrats 2015-2020). Au total, 91 M€ AE et 103 M€ CP étaient prévus initialement pour les CPER, pour une consommation 2014 de 119 M€ AE et CP. La diminution des AE programmées s’explique également par l’absence de réouverture d’AE sur deux dispositifs ayant fait l’objet d’appels à projet lancés en 2014 (revitalisation des centre-bourgs et pôles territoriaux de coopération économique). À l’inverse, les effets de la modification du régime de la prime d’aménagement du territoire (PAT) à l’automne 2014 n’ont pas été pris en compte lors de la préparation du PLF, qui prévoyait dès lors des dotations élevées. Enfin, la diminution de la subvention pour charges de service public du programme 147 en raison du transfert de l’essentiel de l’ACSé s’est traduite parallèlement par l’augmentation des crédits (titres 2 et catégorie 31) du programme 112.
 
@@ -382,7 +367,6 @@ Sur ces deux programmes, qui financent des dispositifs d’intervention avec des
 Contrairement à 2013 et 2014, années pour lesquelles il avait émis un avis défavorable sur la programmation initiale du programme 112, qui préemptait la levée d’une partie de la réserve, le CBCM a donné un avis favorable à la programmation initiale du programme.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 17 -->
 
 La qualité des documents de programmation initiale des programmes 112 et 162 pourrait toutefois être améliorée. Le document prévisionnel de gestion des emplois et des crédits de personnel (DPGECP) du programme 112 présentait des incohérences et était difficilement lisible, notamment s’agissant de la prise en compte des CDD occasionnels. Ni ce document, ni la programmation initiale des crédits hors titre 2 du programme ne comportaient de prévision pour 2016, contrairement à ce que prévoit l’arrêté du 26 décembre 2013 relatif au cadre de la gestion budgétaire et au contrôle budgétaire des services du Premier ministre. Enfin, s’agissant du programme 162, le CBCM relevait l’absence de « doctrine unique » de programmation pour les quatre actions (concernant notamment la répartition des dépenses entre dépenses obligatoires, dépenses inéluctables et autres dépenses).
 
@@ -397,7 +381,6 @@ Les différents mouvements de crédit intervenus en cours d’année ont réduit
 Le programme 147 a bénéficié d’un dégel de 31,7 M€ de sa réserve initiale, afin de financer la mise en œuvre des mesures validées par le Comité interministériel égalité citoyenneté (CIEC) du 6 mars 2015. 19,2 M€ en AE et 20,6 M€ en CP ont été annulés à l’occasion du décret d’avance du mois de novembre 2015. Cette annulation a essentiellement porté sur des crédits ACSé (15,57 M€), en particulier sur les dispositifs « adultes relais » (10 M€) et « réussite éducative » (3,6 M€). L’exercice 2015 a par ailleurs été caractérisé par la préparation de la dissolution de l’ACSé au 31 décembre 2015 et son intégration au sein du CGET. Dans ce cadre, la clôture des comptes de l’agence a permis de dégager un fonds de roulement net global de 25,69 M€ ayant contribué au règlement de l’essentiel de la dette 2015 due à l’ACOSS au titre du remboursement des exonérations de charges en ZFU.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ###### 1.3.2 La gestion infra-annuelle des programmes 112 et 162
 
@@ -422,7 +405,6 @@ Les annulations par décrets d’avance, décret d’annulation et loi de financ
 Réalisées dès le premier semestre (annulations par décret d’avance d’avril et décret d’annulation de juin), ces annulations ont porté, pour le programme 112, sur des dispositifs dont l’exécution était inférieure aux prévisions (CPER et PAT notamment) et sur des crédits de titre 2, et, sur le programme 162, ont été répartis au prorata du poids de chaque action. Dans les deux cas, elles n’ont pas posé de difficulté significative dans l’exécution (même si elles ont pu conduire à des réallocations au sein du programme 112), traduisant autant des constats de sous-exécution que des mesures de restriction budgétaire.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 19 -->
 
 ###### 1.3.2.2 Des reports et fonds de concours qui en atténuent les effets
 
@@ -437,7 +419,6 @@ Les reports sur le programme 112 avaient pour objet de financer, en AE, le dispo
 [^1]: 1 L’article 58 de la LFI 2015 exonérait les deux programmes du respect de la limite de 3 % de reports de CP.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 <!-- tableau id=p020-t194 pages=20 -->
 - **Titre** : Tableau n° 4 : évolution des reports des programmes 112 et 162
@@ -465,7 +446,6 @@ Dans le cadre de la fin de gestion, une grande partie des crédits non consommé
 [^2]: 2 En ce qui concerne le PITE, 1,5 M€ d’AE de fonds de concours reportés l’ont été par arrêté du 26 mars 2015 en tant que reports généraux, car issus d’un recyclage d’AE autorisé mais non utilisé, et ainsi non identifiés dans Chorus comme fonds de concours. Ces crédits ont toutefois bien été affectés au financement du volet transport du PEI Corse, conformément à l’intention initiale. 3 Rétablissement de crédit qui a fait l’objet d’une dérogation du secrétaire d’État chargé du budget conformément à l’arrêté du 19 juillet 2013 (car intervenant au-delà la fin de la gestion suivant celle de la dépense initiale).
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 21 -->
 
 ###### 1.3.2.4 Des écarts entre la consommation réelle et les données retracées dans Chorus
 
@@ -476,7 +456,6 @@ Ces écarts proviennent, notamment, des retraits d’AE d’années antérieures
 Par ailleurs, les programmes 112 et 162 demeurent marqués par des erreurs d’imputation significatives, relevées auparavant par la Cour et qui sont de nature à altérer le suivi de l’exécution et l’analyse des résultats. Le responsable de programme du programme 112 relève des erreurs d’imputation entre le titre 6 et le titre 3 (catégories 31 et 32) et au sein du titre 6. En particulier, les dépenses de la catégorie 32 (subventions pour charges de service public) s’élèvent dans Chorus à 9,68 M€ AE et 7,73 M€ CP, soit un niveau supérieur de 2,41 M€ AE et 1,13 M€ CP à la subvention octroyée à Business France. Des erreurs analogues existent s’agissant du programme 162. Sur ce programme, on peut relever que le responsable de programme ne tient pas de tableau de suivi de l’exécution des crédits, mais uniquement des crédits disponibles et délégués aux BOP régionaux (un compte-rendu d’exécution à fin avril et fin août, et en fin de gestion, est demandé aux responsables de BOP et des suivis d’exécution sont réalisés sans formalisation particulière).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ## 2 Les grandes composantes de la dépense
 
@@ -518,7 +497,6 @@ Le plafond d’emploi du programme 112 demandé en PLF 2015 avait été construi
 [^4]: 4 Les dépenses d’investissement de la mission sont d’un montant marginal et ne font pas l’objet d’un développement spécifique. En 2015, elles se sont élevées à 0,27 M€ AE et 0,24 M€ CP, exclusivement sur le programme 112.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 23 -->
 
 2 ETPT transférés au programme 129 – Coordination du travail gouvernemental au titre de la mutualisation des fonctions ressources humaines et 3 ETPT en application du schéma d’emploi, soit au total 306 ETPT. La reconstitution de l’ACSé a conduit à restituer par amendement 12 ETPT au programme 147, pour un plafond du programme 112 s’élevant en LFI à 294 ETPT.
 
@@ -552,7 +530,6 @@ En ce qui concerne la masse salariale, les crédits demandés en PLF corresponda
 La consommation est inférieure aux crédits disponibles, qui ont été annulés, par décret d’annulation de juin, de 0,75 M€ puis, par décret d’avance de novembre, de 0,11 M€ (soit la quasi-totalité de la réserve), ainsi qu’à la programmation de début d’année (qui s’élevait à 22,80 M€). Les incohérences des documents prévisionnels compliquent l’analyse de cette sous-exécution. Le CGET continue à bénéficier de nombreuses mises à disposition gratuites, comme relevé auparavant par la Cour : elles s’élevaient, fin 2015, à 27 ETP, représentant 10 % de l’effectif rémunéré.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ###### 2.1.2 Des chantiers non aboutis
 
@@ -569,7 +546,6 @@ Le plafond d’emploi ouvert en LFI sur le programme 147 était de 325 ETPT. L�
 [^5]: 5 Si le plafond d’emploi a ainsi été respecté, le solde entrée / sortie s’établit en revanche à + 2 ETP, supérieur à la prévision en LFI 2015 de - 6 ETP.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 25 -->
 
 #### 2.2 Les autres dépenses de fonctionnement : une diminution à périmètre constant
 
@@ -594,7 +570,6 @@ Ces crédits regroupent plusieurs types de dépenses.
 Il s’agit d’une part des dépenses de fonctionnement du CGET et, à titre plus marginal, des commissariats de massif, qui sont en baisse par rapport à 2014 et 2013 à périmètre constant (périmètre 2015). Le CGET identifie deux sources à ces économies. La première réside dans le recours aux marchés mutualisés des services du Premier ministre – le CGET n’en a toutefois pas, à ce stade, mesuré précisément les gains. Les économies proviennent également de l’immobilier (avec le regroupement du CGET à Saint-Denis) et de la mutualisation des prestations logistiques. Par rapport aux implantations antérieures des trois entités, le gain était estimé à 0,47 M€ en 2015 et 0,79 M€ en 2016. En 2015, le CGET a en outre bénéficié d’une franchise d’un trimestre de loyer, qui n’était pas prévue au stade de la programmation et qui ne sera pas renouvelée. Les économies devront se confirmer en 2016 et 2017, et le retour prévu en
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 2017 à Paris intramuros devra être préparé pour que cette tendance perdure à long terme.
 
@@ -624,7 +599,6 @@ L’essentiel des dépenses de titre 3 du programme 147 est composé de la subve
 Les crédits de titre 6 représentent la part prépondérante des crédits de la mission (près de 90 % des AE et CP consommés en 2015) et de chacun des trois programmes. Il s’agit en grande majorité de dépenses discrétionnaires (80 % des CP en 2015).
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 27 -->
 
 <!-- tableau id=p027-t233 pages=27 -->
 - **Titre** : Tableau n° 11 : répartition des dépenses par catégorie
@@ -654,7 +628,6 @@ Au total, les crédits d’intervention (CP 2015) de la mission se répartissent
 Les dépenses d’intervention de la mission sont en baisse en 2015, de manière plus prononcée qu’en 2014 (baisse de 12 % sur un an et 15 % sur deux ans). Cette évolution est principalement le résultat de l’arrivée à échéance de certains dispositifs (dispositif d’exonération de cotisations en ZFU) et de la phase transitoire entre deux générations de CPER.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ###### Tableau n° 12 : évolution des dépenses d’intervention (CP, titre 6)
 
@@ -698,7 +671,6 @@ Cette baisse régulière des dépenses d’intervention s’explique essentielle
 [^6]: 6 Celui-ci arrivera à extinction en 2028. Par ailleurs, le programme 147 porte la dépense fiscale n° 220102 qui prévoit une exonération plafonnée à 100 000 € (50 000 € dans le PLF 2016) du bénéfice réalisé par les entreprises qui exercent une activité dans une ZFU. La LFR de décembre 2014 l’a prorogée jusqu’au 31 décembre 2020.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 29 -->
 
 Contrairement à 2014, année pendant laquelle seuls les engagements avaient reculé, les AE et les CP sont en baisse marquée en 2015 sur le programme 112. Cette évolution s’explique principalement par les dépenses au titre des CPER, qui représentent environ la moitié des crédits d’intervention du programme, et qui sont en baisse de 23 % en AE et 15 % en CP par rapport à 2014. L’année 2015 représentait en effet à nouveau une année de transition, entre les contrats 2007-2014 (plus aucun engagement nouveau en 2015 mais des restes à payer) et les contrats 2015-2020, dont la signature est intervenue tardivement dans l’année. Après un début d’année de faible consommation, celle-ci s’est accélérée et le niveau atteint correspond à la programmation initiale.
 
@@ -723,7 +695,6 @@ Contrairement à 2014, année pendant laquelle seuls les engagements avaient rec
 La baisse des AE et CP finançant la PAT, par rapport à 2013 et 2014, et par rapport à la programmation initiale, s’explique également partiellement par une situation de transition. L’évolution des conditions d’éligibilité à la PAT à la suite d’un décret de septembre 2014 a en effet conduit à une baisse transitoire des demandes. Elle ne se traduira en revanche pas nécessairement par une baisse plus pérenne de la dépense, cette subvention étant octroyée sous enveloppe. D’autres dispositifs, en premier lieu celui des pôles d’excellence rurale, ont vocation à s’éteindre et ne génèrent plus de nouveaux engagements.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 À l’inverse, les crédits d’assistance technique ont fortement augmenté en 2015, pour le financement du programme Synergie (nouveau système d’information pour la gestion des crédits européens, qui doit être également utilisé pour le suivi des CPER). Ce système, qui devait être opérationnel au 1er janvier 2016, a pris du retard, pour un coût qui a également fortement augmenté : la convention-cadre de décembre 2013 prévoyait le paiement par le FNADT d’un montant maximum de 3,8 M€, sommes versées entre 2013 et mars 2015. Un avenant à la convention-cadre, conclu en octobre 2015, arrête un versement complémentaire en 2015 et 2016 de 4,95 M€. Au total, le CGET (auparavant la DATAR) aura versé 8,75 M€ (dont 5,35 M€ en 2015), plus du double de ce qui était prévu initialement.
 
@@ -742,7 +713,6 @@ Le programme 162 a vu la poursuite des quatre actions de 2014. Les CP sont en ba
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 31 -->
 
 #### 2.4 Le financement des opérateurs
 
@@ -759,7 +729,6 @@ Au terme de cette période de transition, les 15 personnels de l’ACSé qui n�
 [^7]: 7 Programme européen d’échange d’expériences entre villes souhaitant partager leur savoir-faire en matière de développement et d’enjeux urbains.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Au plan budgétaire, l’ACSé a achevé l’exercice 2015 avec un niveau d’exécution de 305,5 M€, inférieur de 33,8 M€ à la LFI. La clôture des comptes de l’ACSé (selon les données provisoires transmises à la Cour) a dégagé un fonds de roulement net global de 25,69 M€, qui a permis de couvrir les reports d’engagements juridiques (14,11 M€) et toutes les charges à payer constatées fin 2015 (4,37 M€), sur le programme 147 et le FIPD9.
 
@@ -774,7 +743,6 @@ Concernant le financement du NPNRU et son articulation avec celui du PNRU, des p
 [^8]: 8 Seule la rémunération du directeur du secrétariat URBACT est prise en charge par le CGET. 9 Un report de CP sur crédits ACSé de 1,17 M€ a été demandé pour 2016, au titre de charges à payer ACSé + programme 147, sur les exercices 2015 et antérieurs. 10 La subvention totale de l’État sur 2010-2105 est de 19 M€. 11 Les CP votés au budget 2016 pour le PNRU s’élèvent à 872 M€.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 33 -->
 
 En 2015, les dépenses d’intervention de l’ANRU ont baissé de 186,6 M€ par rapport à 2014, pour atteindre 1 110,6 M€. Comme en 2014, le financement de l’ANRU requiert un prélèvement sur son fonds de roulement, à hauteur de 240,5 M€ en 2015 (247,2 M€ en 2014). La trésorerie de l’agence est établie à 188,2 M€ au 31 décembre 2015 et le solde à fin 2016 estimé à 125 M€.
 
@@ -789,7 +757,6 @@ L’agence Business France, créée au 1er janvier 2015 et issue de la fusion de
 Business France, dont la mission est de « favoriser le développement international des entreprises implantées en France et de promouvoir l'attractivité du territoire national et les exportations françaises », demeure principalement financée par le programme 134 – Développement des entreprises et du tourisme (108,77 M€ AE=CP de subventions pour charges de service public prévus en LFI 2015, contre 6,47 M€ AE=CP pour le programme 112), qui porte les emplois de l’opérateur. L’agence est sous la triple tutelle des ministres chargés de l'économie (représenté par la direction générale du Trésor), des affaires étrangères et de l’aménagement du territoire (représenté par la DATAR puis par le CGET).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Les subventions pour charges de service public versées à l’opérateur en provenance du programme 112 sont en hausse de 13,4 % en AE et 3,1 % en CP par rapport à 2014. Elles ont en effet été en 2015 la somme de deux composantes :
 
@@ -812,7 +779,6 @@ Les subventions pour charges de service public versées à l’opérateur en pro
 La question du maintien d’une subvention pour charges de service public en provenance du programme 112 peut être posée, son montant représentant une fraction désormais limitée des ressources de l’opérateur et n’étant pas fixé en fonction de ses besoins, mais en appliquant une diminution chaque année. L’ensemble des crédits pourraient utilement être regroupés sur le programme 134, pour une unité de programmation et de suivi.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 35 -->
 
 #### 2.5 Des dépenses fiscales d’un coût élevé, qui évoluent peu en 2015
 
@@ -853,7 +819,6 @@ Tableau n° 18 : les principales dépenses fiscales du programme 147 en 2015 (en
 En 2015, deux mesures fiscales impactant le programme 147 ont été prises en faveur du développement économique des quartiers prioritaires de la politique de la ville (QPV) et deux en faveur de la mixité sociale et de l’amélioration des conditions de vie des habitants dans ces quartiers :
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 -Exonération de la cotisation foncière des entreprises et de la taxe foncière sur les propriétés bâties, en faveur des établissements existants au 1er janvier 2015 dans un QPV : réservée aux TPE, cette exonération est mise en œuvre du 1er janvier 2015 au 31 décembre 2020. Cette dépense fiscale est identifiée dans le PLF 2016 sous le n° 090109, pour un montant de 1 M€ en 2015 et de 2 M€ pour 2016. - DF n° 220102 : Le dispositif d’exonération d’impôt sur les bénéfices est renouvelé et ouvert aux entreprises qui se créent ou s’implantent dans les 100 ZFU-Territoires entrepreneurs pendant toute la durée des contrats de ville, soit jusqu’au 31 décembre 202012. À compter du 1er janvier 2016, le bénéfice de ces exonérations est subordonné à la signature des contrats de ville. Le PLF 2016 estime cette dépense fiscale à 200 M€. - DF n° 730216 : la loi de finances pour 2015 a étendu le régime de la TVA à taux réduit13 pour l’accession sociale à la propriété, existant depuis 2006 dans les quartiers ANRU14, à l’ensemble des nouveaux QPV. Le PLF 2016 estime cette dépense fiscale à 105 M€. - DF n° 050106 : la loi de de finances pour 2015 a étendu aux 1 500 QPV de métropole et d’outre-mer, l’abattement de 30 % sur la base d’imposition à la TPFB, dont bénéficiaient les bailleurs pour leur patrimoine situé en ZUS.
 
@@ -866,7 +831,6 @@ Les 22 dépenses fiscales du programme 112 sont constituées de mesures dérogat
 [^12]: 12 Accordée à taux plein durant 5 ans, puis à taux dégressif. 13 5,5 % en métropole et 2,1 % dans les DOM où s’applique la TVA. 14 Ou dans un périmètre de 300 m autour de ces zones.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 37 -->
 
 <!-- tableau id=p037-t206 pages=37 -->
 - **Titre** : Tableau n° 19 :  répartition des dépenses fiscales rattachées au programme 112 par objet
@@ -888,7 +852,6 @@ L’exonération d’impôt sur les bénéfices des entreprises nouvelles dans l
 Le dispositif est reconduit à l’identique, à l’exception d’une mesure « anti-abus », et de la révision du zonage à compter de 2017, ainsi que l’extension du dispositif dans les DOM. L’évaluation préalable prévoit un coût générationnel inchangé. Par ailleurs, dans le cadre de la réforme, seules deux autres mesures marginales bénéficiant aux ZRR ne sont pas reconduites : l’une dont le coût était de 0,5 M€, l’autre ne figurant pas dans la liste des dépenses fiscales. D’autres dépenses au coût limité ont été prorogées ou maintenues.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ## 3 Régularité, soutenabilité et performance budgétaires
 
@@ -920,7 +883,6 @@ Les restes à payer se concentrent sur les programmes 112 et 162 (fin 2015, ils 
 Les restes à payer sur le programme 147 représentent au 31 décembre 2015 5,81 M€.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 39 -->
 
 <!-- tableau id=p039-t206 pages=39 -->
 - **Titre** : Tableau n° 21 : évolution des restes à payer sur les principaux dispositifs concernés
@@ -948,7 +910,6 @@ S’agissant du PITE, le risque pesait en 2014 sur la pérennité des financemen
 En ce qui concerne le programme 147, la baisse de 20 M€ de la dotation 2016 du programme 147, par rapport à la LFI 2015, ne constitue pas en soi un sujet en termes de soutenabilité budgétaire. Cette évolution récurrente correspond en effet à la réduction progressive des dépenses relatives aux exonérations de cotisations sociales en ZFU. Par ailleurs, cette dotation 2016 se situe 20 M€ au-dessus du niveau des crédits consommés en 2015 en AE et en CP.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Les questions de soutenabilité budgétaire relatives au programme 147 sont en réalité essentiellement liées au règlement de la dette de l’État vis-à-vis de l’ACOSS, en remboursement des exonérations de cotisations sociales en ZFU. En effet, la volatilité des prévisions des caisses de sécurité sociale perturbe considérablement la programmation des crédits, ces aléas ne pouvant réellement être traités qu’en gestion en cours d’année. Ainsi, grâce à un redéploiement de crédits en 2014, rendu possible par une sous-consommation de certaines lignes budgétaires, la dette de 12,8 M€ constatée fin 2013 avait pu être apurée en fin d’année 2014. De même, la dette ACOSS 2014 avait généré un report de charges sur 2015 de 18,8 M€, qui n’a pu être comblé qu’à l’occasion de l’arrêté du 29 décembre 2015, répartissant les montants au titre de l’apurement des dettes de l’État envers les régimes obligatoires de sécurité sociale effectué dans le cadre de la LFR du 29 décembre 2015 (règlement de 645,9 M€).
 
@@ -961,7 +922,6 @@ Il convient néanmoins de souligner que le quasi équilibre qui a pu être trouv
 Le seul indicateur présenté comme indicateur stratégique de la mission par le PAP porte sur la politique de la ville (rapport entre le revenu fiscal moyen par unité de consommation des QPV et celui de leurs agglomérations) – il ne rend compte ainsi que des politiques menées via le programme 147.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 41 -->
 
 Sur demande de la direction du budget, s’inscrivant dans un souci de ciblage des indicateurs sur les critères de performance, deux indicateurs de ce programme ont été supprimés en 2015 :
 
@@ -974,14 +934,12 @@ La mise en œuvre de la circulaire de la DB du 1er avril 2014 a également condu
 [^15]: 15 Le CGET indique ne pas limiter son analyse de la performance aux indicateurs des documents budgétaires. Ainsi, en matière de crédits dédiés aux associations, chaque convention de subvention comporte des objectifs et le compte rendu financier permet d’en attester la réalisation. Par ailleurs, l’Observatoire national de la politique de la ville remet chaque année un rapport au Parlement en matière d’évaluation de la politique publique.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Le dispositif de performance du programme 162 n’a pas fait l’objet de modifications significatives : il comporte pour 2015 quatre indicateurs pour quatre objectifs se rapportant chacun à l’une des actions du programme. Seul un indicateur concerne le PEI Corse, et il ne porte que sur une fraction de la politique menée (mise aux normes des stations d’épuration) – qui en outre ne fait plus l’objet d’AE nouvelles en provenance du programme 162 depuis 2008 et n’a pas fait l’objet de dépenses en 2015 (assainissement). Il est complété, à compter du PAP 2016, par un nouvel indicateur relatif au secteur routier. À l’inverse, le domaine des transports ou de la culture et du patrimoine, qui représentent des dépenses importantes, ne sont pas suivis. Par ailleurs, la fréquente modification des indicateurs peut en altérer le suivi : c’est le cas de l’indicateur de l’action Eau en Bretagne qui a évolué à chaque PAP 2013, 2014 et 2015.
 
 Le dispositif de performance paraît ne constituer un instrument de pilotage sur aucun de ces deux programmes, que ce soit au stade de la programmation ou de l’exécution, ni dans le cadre de la procédure interne, ni en externe dans le cadre des échanges avec la DB. Aucune mesure de redressement n’a été prise sur le fondement des résultats.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 43 -->
 
 ## 4 Les recommandations de la Cour
 
@@ -1004,7 +962,6 @@ Au titre de 2015, la Cour réitère les recommandations relatives au programme 1
 \3. Évaluer la pertinence des dépenses fiscales en faveur de la Corse (recommandation partiellement réitérée).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Par ailleurs, elle formule la recommandation suivante, pour les programmes 112 et 162 :
 

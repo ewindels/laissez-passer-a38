@@ -63,7 +63,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 -->
 
 <!-- sommaire -->
 - COUR DES COMPTES SUIVI DES RECOMMANDATIONS 2022 — p. 45
@@ -85,7 +84,6 @@ Ce choix est critiquable car l’État demeure l’autorité prescriptrice en ma
 Selon la nouvelle convention, le coût des dépenses fiscales en 2023 serait inférieur de 4,30 Md€ à leur coût en 2022 selon le PLF pour 2024 (-2,9 Md€ selon l’ancienne convention). Cette diminution est essentiellement imputable à l’extinction du crédit d’impôt pour la compétitivité et l’emploi (CICE), dont le coût diminue de 4,35 Md€ en 2023 par rapport à 2022, passant de 5,52 Md€ à 1,17 Md€.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 -->
 
 COUR DES COMPTES
 
@@ -152,7 +150,6 @@ Les 467 dispositions fiscales dérogatoires recensées dans l’annexe au PLF po
 [^1]: 1 À l’exception de celles jugées non chiffrables.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ###### Les dépenses fiscales
 
@@ -191,7 +188,6 @@ Ce choix est critiquable à plusieurs titres. D’abord, l’État demeure l’a
 Il est toutefois possible, à l’inverse, de reconstituer les chiffrages du PLF 2024 pour les années 2022 et 2023 en adoptant l’ancienne convention sur des dépenses fiscales relatives à la TVA. En effet, selon les données du Gouvernement relatives au PLF 2024, le coût des dépenses fiscales relatives à la TVA aurait été ramené par le changement de convention de 20,5 Md€ à 10,5 Md€ pour 2022 et de 21,4 Md€ à 10,0 Md€ pour 20232.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Au total, en adoptant l’ancienne convention relative aux dispositifs liés à la TVA, le coût de l’ensemble des dépense fiscales évalué dans le PLF pour 2024 serait réhaussé de 85,6 Md€ à 95,3 Md€ pour 2022 et de 81,3 Md€ à 92,4 Md€ pour 20233.
 
@@ -219,7 +215,6 @@ Le coût estimé des dépenses fiscales s’établit à 3,3 % du PIB en 2023, le
 [^2]: 2 L’écart introduit par le changement de convention a augmenté en 2023 en raison d’un surcroît de transferts de recettes de TVA prévu par la LFI pour 2023 (notamment la majoration de la fraction de TVA affectée par l’État à la sécurité sociale). 3 Pour reconstituer les chiffrages du PLF 2024 avec l’ancienne convention, il est par conséquent nécessaire de réintégrer l’ensemble des montants des dépenses fiscales assises sur la TVA (20,5 Md€ pour 2022 et 21,4 Md€ pour 2023). Il convient également de majorer l’impact des révisions des chiffrages des dispositifs liés à la TVA (évolution spontanée, mesures nouvelles…) – introduites dans le PLF pour 2024 par rapport au PLF pour 2023 – au prorata de l’écart relatif de coût des dépenses fiscales relatives à la TVA entre l’ancienne et la nouvelle convention (cf. tableau 1 infra). 4 La nouvelle convention conduit à une diminution plus marquée en 2023 car les transferts de TVA de l’État vers les autres administrations publiques ont augmenté en 2023 et viennent réduire d’autant le coût des dépenses fiscales. 5 Chiffrage PLF pour 2024 (recalculé pour correspondre à l’ancienne convention sur les dispositifs relatifs à la TVA) déflaté par l’indice des prix à la consommation.
 
 <!-- p. 15 -->
-<!-- entete-page: UNE BAISSE MOINDRE QUE PRÉVU DU COÛT DES DÉPENSES FISCALES EN 2023 15 -->
 
 <!-- tableau id=p015-t156 pages=15 -->
 - **Titre** : Tableau n° 3 :  coût des dépenses fiscales depuis 2013
@@ -246,7 +241,6 @@ Entre 2013 et 2019, le déploiement de ce crédit d’impôt destiné aux entrep
 [^6]: 6 Article 86 de la loi n° 2017-1837 du 30 décembre 2017 de finances pour 2018 7 Ce chiffrage, qui figure dans le Voies et moyens tome II annexé au PLF 2024, repose sur des données actualisées du suivi budgétaire mensuel du dispositif. Il se distingue du chiffrage de la mesure nouvelle « suppression du CICE » (+5,6 Md€ de recettes en 2023), plus ancien mais affiché dans les documents annexés au PLF 2024 (Voies et moyens tome I et RESF). Le chiffrage définitif sera publié dans le PLF 2025. 8 En comptabilité nationale, ce contrecoup est toutefois neutre sur le solde public, puisque c’est la créance acquise chaque année qui est prise en compte et que cette dernière est quasi-nulle depuis la suppression du CICE en 2019.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Le CICE a fait l’objet d’évaluations régulières, dont la dernière a été réalisée en 2020 par France stratégie. Les résultats de ces études ont été présentés par la Cour dans la note d’analyse budgétaire Dépenses fiscales de l’exercice 2020. La transformation du CICE quant à elle fait l’objet d’une évaluation par l’Institut des politiques publiques (IPP) en septembre 2022, qui conclut à une absence d’impact macroéconomique (emploi, valeur ajoutée, investissement) de la bascule entre crédit d’impôt et baisse des cotisations sociales patronales.
 
@@ -259,7 +253,6 @@ Source : PLF pour 2010 à 2024, DLF, retraitement Cour des comptes, en Md€ cou
 Après une relative stabilité en 2014 et 2015, le coût des dépenses fiscales hors CICE a eu tendance à accélérer en 2016 et 2017, avant de ralentir en 2018 et en 2019 (+1,4 % entre 2018 et 2019) et d’accélérer à nouveau en 2020 (+4,2 %). Cette évolution par à-coup s’accentue en 2021 (-1,7 %), en 2022 (+8,6 %) et en 2023 (+1,6 %). L’exercice 2023 enregistre ainsi une nouvelle croissance du coût des dépenses fiscales hors CICE, quoique sur un rythme moindre (+1,4 Md€ hors CICE, contre +7,1 Md€ en 2022). Selon la nouvelle convention relative à la
 
 <!-- p. 17 -->
-<!-- entete-page: UNE BAISSE MOINDRE QUE PRÉVU DU COÛT DES DÉPENSES FISCALES EN 2023 17 -->
 
 TVA, ce coût global hors CICE serait quasiment stable (+0,1 Md€) en passant de 80,1 Md€ en 2022 à 80,2 Md€ en 20239.
 
@@ -293,7 +286,6 @@ Les évolutions à la baisse s’expliquent pour les deux tiers par celles de de
 [^9]: 9 En effet, les transferts de TVA de l’État vers les autres administrations publiques ont augmenté en 2023 – notamment du fait de la majoration de la fraction de TVA affectée par l’État à la sécurité sociale par la LFI 2023 – et viennent réduire d’autant le coût des dépenses fiscales. 10 Cette variation ne tient pas compte des absences de chiffrage ou des éventuels effets de périmètre.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 - le coût du crédit d'impôt pour frais de garde des enfants âgés de moins de 6 ans (n° 110203) et celui du crédit d'impôt au titre de l'emploi d'un salarié à domicile (n° 110246) ont respectivement augmenté de 274 M€ et 250 M€ en 2023, s’établissant respectivement à 1 534 M€ et 5 920 M€. Cette hausse résulte, pour le premier dispositif, de l’augmentation du plafond de dépenses retenues (porté de 2 300 € par enfant à charge à 3 500 € à partir du 1er janvier 2023) et, pour le second, par la montée en charge du mécanisme de l'avance immédiate du crédit d’impôt ;
 
@@ -322,7 +314,6 @@ Le PLF pour 2023 estimait à 77,7 Md€ (89,1 Md€ selon l’ancienne conventio
 Pour l’année 2023, le chiffrage du coût en PLF pour 2024 a augmenté (que ce soit avec ou sans la nouvelle convention de TVA) comparé à l’estimation en PLF 2023, de +3,1 Md€ dans l’ancienne convention TVA et de +3,7Md€ avec la nouvelle convention TVA.
 
 <!-- p. 19 -->
-<!-- entete-page: UNE BAISSE MOINDRE QUE PRÉVU DU COÛT DES DÉPENSES FISCALES EN 2023 19 -->
 
 <!-- tableau id=p019-t123 pages=19 -->
 - **Titre** : Tableau n° 6 :  le chiffrage du coût des dépenses fiscales d’un PLF à l’autre entre 2018 et 2024
@@ -346,7 +337,6 @@ En PLF pour 2024, 44 dépenses fiscales concernent la TVA, dont 36 ont un coût 
 [^11]: 11 La dépense fiscale la plus élevée concerne le taux de 10 % pour les travaux d’amélioration, de transformation, d’aménagement et d’entretien, autres que les travaux de rénovation énergétiques soumis au taux de 5,5 % en application de l’article 278-0 bis A, portant sur les logements achevés depuis plus de deux ans (n°730213), en 2022 pour un montant de 4,3 Md€ (contre 2,1 Md€ en 2023). 12 Il s’agit des dépenses fiscales n°730227 (taux de 5,5 % dans le secteur social et médico-social) ,n°730228 (Taux de 5,5 % applicable aux importations d’œuvres d’art, d’objets de collection, y compris en provenance d’autre État-membre de l’Union européenne et pour les livraisons d’œuvres d’art effectuées par leur auteur ou ses ayants droits – taux de 10 % applicable aux livraisons d’œuvres d’art effectuées à titre occasionnel par les personnes qui les ont utilisées pour les besoins de leurs exploitations et chez qui elles ont ouvert droit à déduction de la TVA), n°730210 (taux de 10 % dans le secteur du logement locatif social pour les opérations qui ne sont pas éligibles au taux réduit de 5,5 %) et n° 730216 (Taux de 5,5 % dans le secteur de l’accession sociale à la propriété et dans le secteur du logement locatif social pour les logements financés par un prêt locatif aidé d’intégration (PLAI), pour les logements financés par un prêt locatif à usage social (PLUS) lorsqu’ils relèvent de la politique de renouvellement urbain, ainsi que pour certains travaux portant sur ces logements ou participant au renouvellement urbain). 13 Il s’agit des dépenses fiscales n°710101 (exonération de transports maritimes de personnes et de marchandises en Guadeloupe, en Martinique et à La Réunion), n°710107 (Exonération de TVA des ventes et importations de riz à La Réunion), n° 710108 (Exonération des livraisons de biens dans certaines communes de Guadeloupe ou de Martinique réalisées auprès des touristes effectuant une croisière) et n°720203 (Exonération des publications des collectivités publiques et des organismes à but non lucratif).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 La prévision de coût des dépenses fiscales en 2023, effectuée au titre du PLF 2023, atteignait 89,1 Md€. La DLF n’est pas en mesure d’isoler les facteurs qui concourent à l’évolution du montant des dépenses fiscales en 2023 : effets de l’inflation, évolutions spécifiques à chaque dispositif ou encore impact induit par les mesures de soutien aux ménages et aux entreprises.
 
@@ -361,7 +351,6 @@ Dans un contexte d’inflation importante, deux mesures nouvelles inscrites au P
 - l’augmentation du plafond du crédit d’impôt pour frais de garde des enfants âgés de moins de 6 ans (dépense fiscale n°110203).
 
 <!-- p. 21 -->
-<!-- entete-page: UNE BAISSE MOINDRE QUE PRÉVU DU COÛT DES DÉPENSES FISCALES EN 2023 21 -->
 
 #### B - Une augmentation du montant des dépenses fiscales tirée par leur évolution spontanée davantage que par les mesures nouvelles
 
@@ -384,7 +373,6 @@ Le nombre de dépenses fiscales ayant eu un impact budgétaire15 en exécution 2
 [^14]: 14 Dépense fiscale n°730228 : en l’absence de données déclaratives, cette dépense fiscale était jusqu’à présent non chiffrée. Au titre du PLF 2024, la communication en mai 2023 par le Comité professionnel des galeries d’art (CPGA) d’une étude d’impact de la directive TVA du 5 avril 2022 sur le marché de l’art a permis d’estimer le coût 2022 du taux à 5,5 %. L’impact du taux à 10 % demeure non chiffrable. 15 Sont considérées comme n’ayant pas d’impact budgétaire les dépenses fiscales dont le coût est nul (notées « 0 ») ou n’ayant pas d’incidence (notées « - »).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 <!-- tableau id=p022-t109 pages=22 -->
 - **Titre** : Tableau n° 7 :  évolution du nombre de dépenses fiscales recensées en PLF
@@ -429,7 +417,6 @@ Le coût des dépenses fiscales est particulièrement concentré : les 15 premie
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: UNE BAISSE MOINDRE QUE PRÉVU DU COÛT DES DÉPENSES FISCALES EN 2023 23 -->
 
 Source : PLF pour 2024
 
@@ -482,7 +469,6 @@ Source : PLF pour 2024, retraitement Cour des comptes Lecture : les 19 dépenses
 [^16]: 16 Les 15 principaux dispositifs sont recensés dans le tableau n°7. Les 4 dispositifs suivants en montant sont recensés en annexe 3.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 L’essentiel des dépenses fiscales se concentre par ailleurs sur quelques missions budgétaires à forts enjeux financiers17. Quatre missions représentent 43 Md€ en 2023, soit plus de la moitié du montant total des dépenses fiscales.
 
@@ -516,15 +502,12 @@ Plusieurs missions connaissent sur longue période une augmentation continue de 
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: UNE BAISSE MOINDRE QUE PRÉVU DU COÛT DES DÉPENSES FISCALES EN 2023 25 -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 [^17]: 17 À l’inverse, certaines missions ne comportent aucune mesure. D’autres un nombre réduit, au coût faible. Ainsi, la seule dépense fiscale de la mission Aide publique au développement est celle du programme 110, qui prévoit un prélèvement libératoire à taux réduit sur les produits de placement à revenus fixes abandonnés dans le cadre d'un mécanisme d'épargne solidaire (n° 140308). Elle est estimée à 2 M€ en 2022.
 
 <!-- p. 25 -->
-<!-- entete-page: UNE BAISSE MOINDRE QUE PRÉVU DU COÛT DES DÉPENSES FISCALES EN 2023 25 -->
 
 Source : PLF pour 2024, DLF
 
@@ -541,7 +524,6 @@ La concentration des dépenses fiscales sur certains impôts affecte fortement l
 [^18]: 18 En retenant l’ancienne convention relative aux dépenses fiscales assises sur la TVA, la part de la TVA serait plus importante (22,5 % au lieu de 11,89 % avec la nouvelle convention) et la part de l’IR et l’IS serait abaissée (66,8 % au lieu de 75,9 %).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 <!-- tableau id=p026-t184 pages=26 -->
 - **Titre** : Tableau n° 10 :  poids des dépenses fiscales par rapport au rendement net des différents impôts (2023)
@@ -571,7 +553,6 @@ La concentration du coût des dépenses fiscales ne doit donc pas occulter la mu
 [^19]: 19 Dans le contexte de hausse des taux d’intérêts, le coût de ce dispositif dépasse toutefois légèrement 50 M€ en 2023 (53 M€ dans le PLF 2024).
 
 <!-- p. 27 -->
-<!-- entete-page: UNE BAISSE MOINDRE QUE PRÉVU DU COÛT DES DÉPENSES FISCALES EN 2023 27 -->
 
 Des efforts de rationalisation des dépenses fiscales sont néanmoins conduits depuis plusieurs années. Ainsi, le PLF pour 2024 prévoyait la suppression de 21 dépenses fiscales, dont 22 sans incidence budgétaire (après six suppressions en PLF pour 2023, deux postérieures au PLF au PLF pour 2023, six suppressions en PLF pour 2022, deux postérieures au PLF pour 2022, deux suppressions en PLF pour 2021, deux postérieures au PLF pour 2021 et cinq en PLF pour 2020, en plus de la limitation de certains dispositifs dans le temps). Ces efforts de rationalisation doivent être poursuivis, en examinant plus systématiquement l’opportunité de supprimer les petites dépenses fiscales.
 
@@ -594,7 +575,6 @@ Dans la pratique, ces démarches ont eu peu d’effets. Depuis leur création, e
 Les dépenses fiscales souffrent ainsi d’un défaut de pilotage et d’appropriation. Par ailleurs, la Cour relève un constant défaut d’évaluation et l’insuffisante articulation des dispositifs avec les objectifs des politiques publiques auxquelles ils sont rattachés, même si elle note que des travaux d’évaluation confiés à l’IGF permettent d’envisager pour l’avenir une meilleure prise en compte de ces impératifs. À ce jour, les conditions permettant de s’assurer de leur efficience ne sont donc pas réunies.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ### I - Des mesures de plafonnement et un chiffrage des dépenses fiscales défaillants
 
@@ -621,7 +601,6 @@ Au titre de l’année 2022, le coût définitif des dépenses fiscales étant �
 [^21]: 21 Article 19 : I. Le montant annuel des dépenses fiscales ne peut excéder 80,6 milliards d'euros en 2015, 81,8 milliards d'euros en 2016 et 86 milliards d'euros en 2017. En vue de l'appréciation du respect de cette orientation pluriannuelle, le calcul de la variation de ce montant d'une année sur l'autre comprend exclusivement l'incidence de la croissance spontanée et des créations, modifications et suppressions des dépenses mentionnées au premier alinéa du présent I. 22 Le tome I du Voies et Moyens annexé au PLF définit ainsi la prévision des recettes fiscales nettes : elle « consiste à définir le comportement de l’assiette de l’impôt au regard des indicateurs macroéconomiques pertinents, à calculer les droits qui en découlent (barèmes, taux) en tenant compte de la législation fiscale et enfin à reproduire la mécanique du recouvrement (taux de recouvrement courant, éventuels effets de bord entre exercices, etc.) ». Les recettes fiscales nettes comprennent : l’impôt net sur le revenu, l’impôt net sur les sociétés, la taxe intérieure de consommation sur les produits énergétiques nette, la taxe sur la valeur ajoutée nette, les autres recettes fiscales nettes.
 
 <!-- p. 31 -->
-<!-- entete-page: DES DÉPENSES FISCALES NON PILOTÉES ET INSUFFISAMMENT ÉVALUÉES 31 -->
 
 Cet indicateur est quasi inopérant pour un pilotage des dépenses fiscales. En effet, le plafond, fixé à un pourcentage trop élevé, n’est pas contraignant23.
 
@@ -642,7 +621,6 @@ Les prévisions de coût des dépenses fiscales sont fragiles et elles ont souve
 [^23]: 23 Pour rappel, en valeur absolue, le montant annuel des dépenses fiscales prévu en LPFP 2014-2019 ne pouvait excéder 80,6 Md€ en 2015, 81,8 Md€ en 2016 et 86 Md€ en 2017. Les montants des dépenses fiscales ont été, dans le cadre de l’actuelle LPFP, bien supérieurs : 99 Md€ en 2018, 99,9 Md€ en 2019, 92,7 Md€ en 2020 et 89,6 Md€ en 2021, la baisse étant principalement due à l’extinction du CICE.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Un bureau des chiffrages et études statistiques a été créé au sein de la direction de la législation fiscale (DLF), en septembre 2019, afin de renforcer la fonction de chiffrage. En PLF pour 2024, le nombre de dépenses fiscales ayant une fiabilité « très bonne » est une nouvelle fois en augmentation par rapport au PLF pour 2023 (de 181 à 185).
 
@@ -661,7 +639,6 @@ La DLF détermine la qualité du chiffrage au moyen de l’indicateur de fiabili
 Malgré ces précisions méthodologiques, le caractère approximatif du chiffrage de certaines dépenses fiscales nuit à la qualité de l’information délivrée. En outre, le coût total des dépenses fiscales recensées dans les annexes des projets de loi de finances ne tient pas compte des dispositifs qui, notés « ε », sont supposés ne pas excéder 0,5 M€ par an - pour un coût pour les finances publiques non déterminé. Le PLF pour 2024 en identifie 53 pour 2022, 53 pour 2023 et 48 pour 2024. Comme l’illustre le graphique suivant, entre le PLF pour 2014 et le PLF pour 2023, la proportion de dépenses fiscales non chiffrées est passé de 10,4 % à 13,7 % du total des dispositifs recensés.
 
 <!-- p. 33 -->
-<!-- entete-page: DES DÉPENSES FISCALES NON PILOTÉES ET INSUFFISAMMENT ÉVALUÉES 33 -->
 
 ###### Graphique n° 6 : évolution du pourcentage des dépenses fiscales non chiffrées depuis le PLF 2014
 
@@ -676,7 +653,6 @@ Outre les difficultés liées au chiffrage, le nombre de bénéficiaires n’est
 [^24]: 24 Le rapport publié par la Cour en novembre 2023 « La détection de la fraude fiscale des particuliers » signale l’émergence de nouveaux schémas de fraude aux crédits et réductions d’impôt.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ###### Graphique n° 7 : nombre de bénéficiaires par dépense fiscale
 
@@ -693,7 +669,6 @@ Outre les 23 dépenses fiscales ne comptant aucun bénéficiaire, un nombre sign
 Dix conférences fiscales (dont deux pour le seul ministère de la transition écologique et de la cohésion des territoires) se sont tenues en 2023 (soit deux de moins qu’en 2022).
 
 <!-- p. 35 -->
-<!-- entete-page: DES DÉPENSES FISCALES NON PILOTÉES ET INSUFFISAMMENT ÉVALUÉES 35 -->
 
 Les conférences fiscales
 
@@ -722,7 +697,6 @@ L’article 110 de la LFI pour 2024 a supprimé ou a limité les effets dans le 
 [^25]: 25 Conformément à l’article 7 de la LOLF, le dialogue de performance vise à déterminer, pour chaque programme, « des objectifs précis, définis en fonction de finalités d'intérêt général, ainsi que des résultats attendus et faisant l'objet d'une évaluation ».
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Malgré les efforts de concertation entre les différentes directions du ministère de l’économie, des finances et de la souveraineté industrielle et numérique, le pilotage des dépenses fiscales souffre d’un défaut récurrent d’appropriation, entre des ministères responsables de programmes qui affirment ne pas détenir la compétence et les informations nécessaires pour en évaluer l’impact, et le ministère en charge du budget qui voit son action limitée à un rôle d’observateur et de conseil juridique sur les risques d’invalidation constitutionnelle ou européenne de telle ou telle mesure envisagée. S’ensuit une dilution des responsabilités en ce qui concerne le pilotage des dépenses fiscales.
 
@@ -741,7 +715,6 @@ Alors que la LPFP 2012-2017 prévoyait une évaluation par cinquième chaque ann
 La LPFP 2018-2022 a abrogé l’ensemble de ces dispositions (article 36) et ne prévoyait plus aucun objectif relatif aux revues de dépenses. Une limitation dans le temps des nouvelles dépenses fiscales a toutefois été fixée, mais plus souple qu’auparavant. L’article 20 de la LPFP 2018-2022 prévoyait ainsi que les créations ou extensions de dépenses fiscales instaurées par un texte promulgué à compter du 1er janvier 2018 ne soient applicables que pour une durée maximale de quatre ans (contre trois ans auparavant). Comme le précise le rapport annexé à la LPFP 2018-2022, « une telle disposition permet de fixer une échéance d’évaluation, à l’approche de la date d’extinction du dispositif, afin de justifier sa pertinence avant d’en proposer la reconduction au Parlement ».  L'application de cette disposition était examinée à l'occasion des conférences fiscales. Or, sur les 82 dépenses fiscales créées sur la période de programmation, 44 n’étaient pas bornées, ce qui contrevenait à l’article 20 de la LPFP 2018-2022. S’agissant des « anciennes » dépenses fiscales, leur contrôle était très limité26.
 
 <!-- p. 37 -->
-<!-- entete-page: DES DÉPENSES FISCALES NON PILOTÉES ET INSUFFISAMMENT ÉVALUÉES 37 -->
 
 La LPFP 2023-2027, adoptée en décembre 2023, ne reprend pas le principe de plafonnement des dépenses fiscales (conservé pour les niches sociales) mais durcit la limitation dans le temps des nouvelles dépenses fiscales à trois ans et subordonne leur prorogation (qui ne peut excéder trois ans) à une évaluation « présentée par le Gouvernement au Parlement, des principales caractéristiques des bénéficiaires des mesures, qui précise l'efficacité et le coût de celles-ci ». La LPFP 2023-2027 prévoit par ailleurs la réalisation « d’évaluations de la qualité de l’action publique dont les conclusions sont transmises au Parlement au plus tard le 1er avril de chaque année. ». Ces évaluations portent notamment sur les dépenses fiscales et devraient identifier des mesures d’amélioration de l’efficacité, de l’efficience et des coûts des politiques et des structures évaluées.
 
@@ -760,7 +733,6 @@ Le programme d’évaluation 2020-2023 a été peu suivi : une seule évaluation
 [^26]: 26 L’article 34 de la LPFP prévoit que chaque année, le Gouvernement transmet au Parlement, avant le dépôt du projet de loi de finances de l'année, la liste des huit dépenses fiscales les plus coûteuses parmi celles relatives à l'impôt sur le revenu et qui ne sont pas communes avec celles relatives à l'impôt sur les sociétés. Cette liste précise, pour chacune de ces dépenses, la distribution par décile de revenu du nombre de contribuables concernés pour les trois années précédentes. Cette liste est rendue publique dans un format permettant sa réutilisation. 27 Il s’agit d’un travail de l’Inspection générale des finances (IGF) évaluant la réduction d’impôt sur le revenu au titre des investissements locatifs réalisés dans le secteur de la location meublée non professionnelle (dépense n°
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 En 2023, une seule évaluation a été menée, initialement programmée pour 2021, portant sur le dispositif dit « Denormandie » (réduction d'impôt en faveur de l'investissement locatif intermédiaire rénové, dépense n° 110265) dans le cadre d’un rapport de l’IGF (« Les réduction d’impôt « Malraux » et « Denormandie dans l’ancien ») publié en janvier 2024 et peu conclusif.
 
@@ -787,7 +759,6 @@ L’IGF a en outre consacré un rapport à l’adaptation de la fiscalité aux e
 110250 dite « RI Censi-Bouvard ») publié en juin 2022 et remis au Parlement fin octobre 2022, qui concluait à un manque d’efficience du dispositif et recommandait de ne pas le reconduire au-delà du 31 décembre 2022. Cette recommandation est satisfaite, le dispositif n’ayant pas été prorogé.
 
 <!-- p. 39 -->
-<!-- entete-page: DES DÉPENSES FISCALES NON PILOTÉES ET INSUFFISAMMENT ÉVALUÉES 39 -->
 
 dont la suppression du tarif réduit sur le gazole non routier, l’alignement progressif de la fiscalité du gazole sur celle de l’essence et la limitation du zonage du prêt à taux zéro – l’inspection précisant qu’elle s’est retreinte à une évaluation de l’impact de ce dispositif sur l’artificialisation des sols – qui ont été inscrites dans le PLF pour 2024. Tel n’est en revanche pas le cas de la proposition du rapport de relever au taux normal le taux de TVA de 10 % applicable aux travaux autres que de rénovation énergétique. L’IGF a également publié un rapport en avril 2023, dans le cadre de la revue des dépenses, sur la revue des aides à la transition écologique qui dresse un constat sévère sur le taux de TVA réduit à 5,5 % sur les travaux de rénovation énergétique – considéré comme coûteux, anti-redistributif et source de complexité – mais sans proposition à la clé.
 
@@ -814,7 +785,6 @@ et des retraites (n° 120401), estimé à 4,5 Md€ en 2023 ;
 L’absence d’évaluation peut parfois résulter d’un classement récent parmi les dépenses fiscales, ainsi du taux de TVA de 5,5 % applicable aux théâtres, cirques, concerts, spectacles de variété, sur les droits d’entrée dans les salles de cinéma et des parcs zoologiques, inscrit en tant que dépense fiscale depuis le PLF pour 2020 (n° 730231), qui est chiffré à 0,3 Md€ en 2023.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Certaines missions ou politiques n’ont été concernées par aucun travail d’évaluation sur la période récente. C’est notamment le cas de la mission Agriculture, alimentation, forêt et affaires rurales, pour laquelle la dernière évaluation de dépense fiscale remonte à 2017 (il s’agissait du crédit d'impôt en faveur des entreprises agricoles utilisant le mode de production biologique, n° 210316). S’agissant des dépenses fiscales de la mission Défense, la Cour demande depuis 2014 à ce qu’elles fassent l’objet d’une évaluation, mais cette recommandation n’a jamais été mise en œuvre.
 
@@ -829,7 +799,6 @@ Il est indispensable de relancer un programme d’évaluation des dépenses fisc
 [^28]: 28 Cour des comptes, NEB 2018, mission Cohésion des territoires 29 Cour des comptes, L’efficience des dépenses fiscales relatives au développement durable, septembre 2016.
 
 <!-- p. 41 -->
-<!-- entete-page: DES DÉPENSES FISCALES NON PILOTÉES ET INSUFFISAMMENT ÉVALUÉES 41 -->
 
 Cette programmation devrait être pluriannuelle et définie en fonction de priorités explicites, que ce soit en termes de coût budgétaire (concentration sur certains dispositifs coûteux) ou en termes de thématiques stratégiques (impact sur l’environnement par exemple). Les évaluations devraient en outre tenir compte du cadre plus large des politiques publiques auxquelles sont rattachées les dépenses fiscales et apprécier la valeur ajoutée de celles-ci par rapport à d’autres modes d’intervention (subventions, réglementation…) servant les mêmes objectifs.
 
@@ -848,7 +817,6 @@ Un tel décalage entre les objectifs affichés et le contenu réel du dispositif
 Ainsi, un grand nombre de dépenses fiscales associées au programme 134 - Développement des entreprises et régulation n’ont aucun lien avec les quatre objectifs de ce programme : « renforcer l’efficacité des aides aux entreprises », qui porte sur le soutien offert par Bpifrance, « améliorer l’efficacité du soutien public à l’internationalisation des entreprises », « assurer le fonctionnement loyal et sécurisé des marchés » et « développer l’attractivité touristique de la France ». Il s’agit entre autres de la taxation au taux de 10 % des revenus issus de certains actifs de propriété industrielle (n° 210326), estimée à 0,9 Md€ en 2023, ou encore de la pratique des amortissements dérogatoires, via la déduction exceptionnelle de 40 % du prix de revient de certains biens limitativement énumérés, pratiquée sur la durée normale d'utilisation du bien (n° 200401), estimée à 0,4 Md€ en 2023.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Des constats similaires se retrouvent dans la mission Écologie, développement et mobilité durables. Cette dernière recense 69 dépenses fiscales en 2023, relatives essentiellement à l’énergie, au climat, aux transports mais également au logement ou à la préservation des ressources naturelles. Or, faute de vision d’ensemble quant à leur impact, une part significative de ces dispositifs s’avère inefficace voire génère des effets contraires aux objectifs de la mission.
 
@@ -867,7 +835,6 @@ Depuis leur création, les outils de pilotage des dépenses fiscales n’ont pas
 Si le programme annuel d’évaluation pour 2023 inscrit dans le PLF pour 2023 a été mieux suivi que les années précédentes, il est indispensable de procéder à la revue de l’ensemble des dépenses fiscales d’ici 2027 et de s’assurer que les résultats des évaluations donnent bien lieu, le cas échéant, à une rationalisation des dispositifs.
 
 <!-- p. 43 -->
-<!-- entete-page: DES DÉPENSES FISCALES NON PILOTÉES ET INSUFFISAMMENT ÉVALUÉES 43 -->
 
 ###### ___________________________ RECOMMANDATIONS ___________________________
 
@@ -899,17 +866,14 @@ La Cour formule les recommandations suivantes :
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 ## Annexes
 
 <!-- p. 47 -->
-<!-- entete-page: ANNEXES -->
 
 ##### Annexe n° 1 : chiffrage des changements de méthode PLF 2024 (coût 2023)
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 <!-- tableau id=p048-t097 pages=48 -->
 | Dépense fiscale › Numéro | Dépense fiscale › Impôt › Impôt sur le | Dépense fiscale › Libellé législatif › Exonération de l'aide personnalisée au logement, | Coût 2023 › Prévision initiale 2023 – PLF 2023 | Coût 2023 › Prévision 2023 – PLF 2023 au FORMAT PLF 2024 | Coût 2023 › Prévision actualisée 2023-PLF 2024 | Coût 2023 › Prévision 2023 recalculée – PLF 2024 | Coût 2023 › Changement de méthode |
@@ -925,7 +889,6 @@ La Cour formule les recommandations suivantes :
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: ANNEXES 49 -->
 
 <!-- tableau id=p049-t075 pages=49 -->
 | Dépense fiscale |  | Report d'imposition de l'indemnité destinée à | Coût 2023 |  |  |  |  |
@@ -944,7 +907,6 @@ La Cour formule les recommandations suivantes :
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 <!-- tableau id=p050-t071 pages=50 -->
 | Dépense fiscale | Dépense fiscale › Taxe sur la | Dépense fiscale › de la santé publique et assurant l'accueil des enfants de moins de trois ans. › Taux de 5,5 % applicable aux importations d’œuvres d’art, d’objets de collection, y compris en provenance d’autre État-membre de l’Union européenne et pour les livraisons d’œuvres d’art | Coût 2023 | Coût 2023 | Coût 2023 | Coût 2023 | Coût 2023 |
@@ -959,7 +921,6 @@ La Cour formule les recommandations suivantes :
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: ANNEXES 51 -->
 
 <!-- tableau id=p051-t075 pages=51 -->
 | Dépense fiscale | + | Dépense fiscale › Tarif réduit pour l’électricité consommée par les | Coût 2023 | Coût 2023 | Coût 2023 | Coût 2023 | Coût 2023 |
@@ -971,7 +932,6 @@ La Cour formule les recommandations suivantes :
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 -->
 
 COUR DES COMPTES
 
@@ -1021,7 +981,6 @@ ANNEXES
 - n° 730207 anciennement relative aux taux de 10 % pour les recettes provenant de la fourniture des repas par les cantines d'entreprises ou d'administrations, et de 5,5 % pour la fourniture de repas par des prestataires dans les établissements publics ou privés
 
 <!-- p. 54 -->
-<!-- entete-page: 54 -->
 
 COUR DES COMPTES
 
@@ -1055,7 +1014,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 -->
 
 COUR DES COMPTES
 

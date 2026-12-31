@@ -68,7 +68,6 @@ Le présent document présente les orientations stratégiques de la politique na
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations 7 -->
 
 ## Orientations stratégiques
 
@@ -87,7 +86,6 @@ La deuxième série d’axes de travail du Gouvernement portera sur le développ
 Favoriser l’engagement passe enfin par le fait de faciliter le quotidien des associations en permettant la tenue d’instances et de consultations par voie électronique, d’étendre le mécénat de compétence aux entreprises de moins de 5 000 salariés et de le développer dans la fonction publique dans le cadre expérimental fixé par la loi relative à la différenciation, la décentralisation, la déconcentration et portant diverses mesures de simplification de l’action publique locale.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations -->
 
 ### Analyse statistique de l’effort financier de l’État en faveur des associations
 
@@ -118,7 +116,6 @@ Le fonds pour le développement de la vie associative (FDVA) accompagne financi�
 - depuis 2018, au plan local, le FDVA apporte des financements au fonctionnement général d’une association ou à la mise en œuvre de projets ou d’activités qu’elle a créés dans le cadre du développement de nouveaux services à la population (volet « fonctionnement – nouveaux projets » du FDVA).
 
 <!-- p. 9 -->
-<!-- entete-page: Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations 9 -->
 
 ### Liste des dépenses fiscales relatives aux associations
 
@@ -157,10 +154,8 @@ Les dépenses fiscales relatives aux associations sont celles qui peuvent concer
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations 11 -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations -->
 
 ## Politiques ministérielles de subventionnement
 
@@ -183,7 +178,6 @@ Les subventions versées depuis le programme 162 « Interventions territoriales 
 Le programme 165 « Conseil d’État et autres juridictions administratives » accorde, dans le cadre de ses missions de soutien et d’accompagnement des agents, des subventions à des associations de restauration collective et des associations promouvant les activités culturelles, sociales et sportives au profit des personnels des juridictions administratives.
 
 <!-- p. 13 -->
-<!-- entete-page: Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations 13 -->
 
 Enfin, les subventions octroyées par les programmes 623 « Édition et diffusion » et 624 « Pilotage des ressources humaines » (Direction de l’information légale et administrative - DILA) se répartissent en trois grandes catégories :
 
@@ -206,7 +200,6 @@ Programme 101 « Accès au droit et à la justice » : le service de l’accès 
 Programme 166 « Justice judiciaire » : la direction des services judiciaires (DSJ) verse notamment des subventions au Conseil national des barreaux (CNB) et à la Fédération des conciliateurs de France. Programme 182 « Protection judiciaire de la jeunesse » : la direction de la protection judiciaire de la jeunesse (DPJJ) contribue au soutien d’associations qui réalisent des actions visant à enrichir le contenu des mesures éducatives et favoriser l’éducation et/ou l’insertion des mineurs sous protection judiciaire, dans les domaines de la citoyenneté, du sport, de l’insertion, de la culture, de la santé, ou de la protection de l’enfance. L’éducation aux médias et à l’information ainsi que l’accès à la santé sont des domaines faisant l’objet d’une attention particulière du ministère de la justice. Programme 310 « Conduite et pilotage politique de la justice »  : ce programme participe à la politique du gouvernement en faveur du développement de la vie associative et de l’engagement citoyen, via le versement de subventions, la commande de prestations et plus rarement le règlement des cotisations auprès des associations dont le ministère de la Justice est membre.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations -->
 
 ### Intérieur
 
@@ -237,7 +230,6 @@ La politique de prévention conduite par la sécurité routière est marquée pa
 Au niveau national, la délégation à la sécurité routière (DSR) travaille avec une quarantaine d’associations nationales engagées dans la lutte contre l’insécurité routière. Au niveau local, la DSR accompagne les associations nationales en région et soutient des associations locales au travers d’actions financées par les plans départementaux d’actions de sécurité routière (PDASR) qui sont établis chaque année dans les préfectures.
 
 <!-- p. 15 -->
-<!-- entete-page: Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations 15 -->
 
 ### Éducation nationale
 
@@ -278,7 +270,6 @@ Le fond de développement de la vie associative (FDVA) permet à l’État d’�
 En outre, l’État contribue fortement au développement de la vie associative à l’aide de différents dispositifs fiscaux. Le total de ces mesures, rattachées au programme 163, est estimé à plus de 2,3 Md€ en 2022.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations -->
 
 Dans le domaine des sports, le ministère des Sport des Jeux Olympiques et Paralympiques a versé, en 2022, 70,03 M€ de subventions aux associations. Ces subventions sont constituées des dispositifs suivants : les subventions pour l’organisation des grands événements sportifs internationaux, et les subventions de fonctionnement au Comité d’organisation des Jeux Olympiques et Paralympiques (COJO) pour un montant de 25,83 M€, au Comité national olympique et sportif français (CNOSF) et au Comité paralympique et sportif français (CPSF), pour un montant de 13,60 M€. Le solde (de 31,60 M€) correspond à des subventions versées à des associations œuvrant dans le domaine sportif. Par ailleurs, l’Agence nationale du sport (ANS), alloue, tant au plan national que territorial, des subventions aux associations sportives dans le but de développer la pratique sportive avec un objectif de réduction des inégalités d’accès.
 
@@ -295,7 +286,6 @@ Pour le reste, les subventions versées relèvent principalement des domaines su
 Les associations constituent des partenaires essentiels pour la mise en œuvre des politiques publiques incombant au ministère de la Culture. La souplesse de la loi de 1901 se prête particulièrement à la multiplicité des missions d’intérêt général dont le ministère a la charge : démocratisation, médiation, promotion de la culture de proximité, mise en valeur des patrimoines sous toutes leurs formes, spectacle vivant, promotion des arts plastiques, vitalité du pluralisme, en particulier radiophonique, autant de domaines dans lesquels l’association est une forme répandue, voire majoritaire, d’organisation. L’effort financier du ministère envers les associations se déploie donc sur deux axes complémentaires : aide structurelle de celles qui concourent de manière pérenne aux missions du ministère, aide ponctuelle sur projet à celles qui sont les plus innovantes.
 
 <!-- p. 17 -->
-<!-- entete-page: Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations 17 -->
 
 ### Armées et anciens combattants
 
@@ -332,7 +322,6 @@ Le programme 146 subventionne principalement des associations professionnelles a
 En 2022, l’effort consacré aux associations s’est élevé à 0,94 M€. L’écart constaté par rapport à la gestion 2021 (1,44 M€) s’explique par la diminution de versement de subventions à des associations œuvrant dans le domaine de la normalisation.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations -->
 
 ##### Programme 178 « Emploi et préparation des forces »
 
@@ -361,7 +350,6 @@ Les subventions attribuées par le ministère couvrent l'ensemble de ses mission
 - l'économie et le développement durable des entreprises agricoles et forestières : actions en faveur du développement local et des dynamiques territoriales ; de recherche et d'innovation pour l'adaptation au changement climatique, l'amélioration de la compétitivité de la filière et l'introduction de nouveaux produits adaptés aux marchés de la construction et de l'ameublement ;
 
 <!-- p. 19 -->
-<!-- entete-page: Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations 19 -->
 
 - la sécurité et la qualité sanitaires de l'alimentation : actions de normalisation, d'amélioration de la traçabilité, de veille sanitaire et de promotion d'une alimentation de qualité ;
 
@@ -384,7 +372,6 @@ Il soutient aussi des associations au service de la coopération internationale 
 Aux termes de l’article L811-3 du code de l’éducation, les premières siègent au CNESER ou au conseil d'administration du CNOUS. Les autres relèvent de la qualification d’association étudiante car leurs responsables et gestionnaires sont étudiants, leurs objectifs visent à animer la vie étudiante, leur action est destinée aux étudiants (réalisation de projets civiques, culturels ou de solidarité). Les relations partenariales entre le MESRI et ces associations s’appuient en général sur des conventions annuelles ou des conventions pluriannuelles d’objectifs. Même si le dispositif de recherche s’appuie principalement sur le financement de ses opérateurs au travers de subventions pour charges de service public, un certain nombre d’opérations sont exécutées par des associations sur l'action Pilotage de la recherche et de l’innovation du programme 172 avec des objectifs divers dont les principaux sont la promotion de la science à tous les âges et à chaque niveau de la société, l’accompagnement des projets de création d’entreprises (incubateurs) ou la mise en œuvre du dispositif des conventions industrielles de formation par la recherche (Cifre).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations -->
 
 ### Fonction publique, simplification et transformation de l'action publique
 
@@ -417,7 +404,6 @@ Les associations nationales (et, par extension, les réseaux associatifs qu’el
 - 4 associations spécialisées : la Fédération nationale des associations d’usagers des transports (FNAUT), la Confédération nationale du logement (CNL), la Confédération générale du logement (CGL) et Foodwatch – France.
 
 <!-- p. 21 -->
-<!-- entete-page: Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations 21 -->
 
 L’AFOC, la CLCV, la CSF, FR et l’INDECOSA-CGT bénéficient, en plus de l’agrément, de la reconnaissance spécifique prévue par les articles R. 812-1 et suivants du code de la consommation.
 
@@ -442,7 +428,6 @@ Les subventions ont été versées à des associations concourant à des actions
 La subvention la plus importante, en 2021, a été versée au dispositif CAP’TRONIC pour un montant de 960 k€ de CP. Mis en œuvre par l’association Jessica, il constitue une action structurante de diffusion des technologies du numérique, permettant aux TPE et PME de l’ensemble des secteurs industriels d’augmenter la valeur ajoutée de leur produits et d’améliorer leur compétitivité. 2021 était la dernière année de subvention de ce dispositif sur le P 192 (paiement des derniers restes à payer). Les autres subventions les plus importantes versées au titre du programme 192 concernent les associations intervenant sur deux dispositifs du FCE : EUREKA et NANO 2022.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations -->
 
 #### III/ Mission « Gestion des finances publiques et des ressources humaines »
 
@@ -455,7 +440,6 @@ Celles allouées par la DGDDI (P302) concernent essentiellement les domaines de 
 Au sein du programme 148, la DGAFP contribue au soutien d’associations et d’organismes œuvrant dans le champ de ses activités : financement d’organismes dispensant des formations, réservation de salles pour l’organisation des concours d’accès aux IRA et démarches innovantes en matière de gestion de ressources humaines. En outre, elle soutient les associations concourant à l’action sociale interministérielle (versement de subventions permettant la création et la rénovation des restaurants inter administratifs, la réservation de berceaux, ou encore le logement d’urgence et les centres de loisirs). Au sein du programme 349, la DITP subventionne des associations en lien avec la dématérialisation et l’innovation publique ayant des sphères d’actions différentes (enseignement supérieur, action publique, protection de l’environnement, handicap).
 
 <!-- p. 23 -->
-<!-- entete-page: Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations 23 -->
 
 ## Description de la liste des crédits attribués
 
@@ -472,7 +456,6 @@ Le document est authentifié par une signature numérique. Sa présence garantit
 La liste des crédits attribués est fondée à partir des paiements effectués, quel que soit leur objet, par les ministères au cours de l'année précédente. Elle contient des subventions, des prestations de services et des paiements d’autres natures, l’association pouvant dans certains cas, ne pas être le bénéficiaire final. La liste ne contient pas les paiements couverts par un secret protégé par la loi. La liste comprend des versements effectués par l’État et, pour le programme 163, par un organisme qui verse des subventions pour le compte de l’État. L’administration utilise le service public des données de référence prévu par l’article R321-5 du code des relations entre le public et l'administration pour identifier les associations. Il s’agit du numéro SIRET (Système d'identification du répertoire des établissements), pour des associations qui disposent d’une immatriculation au répertoire des entreprises et de leurs établissements, mentionné à l'article R.123-220 du code de commerce, produit par l'Institut national de la statistique et des études économiques. Les établissements situés dans les collectivités d'outre-mer et à l’étranger ne sont pas immatriculés avec un SIRET. Il peut toutefois exister des exceptions.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations -->
 
 <!-- tableau id=p024-t140 pages=24-25 -->
 - **Titre** : Interprétation des colonnes dans leur ordre d’apparition de gauche à droite
@@ -502,4 +485,3 @@ La liste des crédits attribués est fondée à partir des paiements effectués,
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations 25 -->

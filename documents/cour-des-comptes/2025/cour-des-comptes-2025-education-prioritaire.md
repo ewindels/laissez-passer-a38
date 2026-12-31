@@ -68,7 +68,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
 - CHAPITRE III DES IMPACTS LIMITÉS SUR LA RÉUSSITE DES ÉLÈVES — p. 65
@@ -109,7 +108,6 @@ Les ministères de l’éducation nationale, de l’économie et des finances et
 [^1]: 1 La Cour comprend aussi une chambre contentieuse, dont les arrêts sont rendus publics.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Analyse qualitative dans trois départements
 
@@ -156,7 +154,6 @@ La présente enquête vise à analyser les effets de la dernière relance de l�
 [^2]: 2 OCDE, Résultats de l’enquête PISA (Programme international pour le suivi des acquis des élèves) 2022, décembre 2023 : PISA 2022 Results (Volume I) | OECD. 3 Loi sur la refondation de l’école du 8 juillet 2013 ; article L.111.1 du code de l’éducation. 4 « Il serait peu souhaitable d’envisager une assistance permanente qui risquerait d’aboutir à la constitution de ghettos scolaires » (circulaire n°81-536 du 28 décembre 1981). 5 Cet indice agrégeait le taux d’élèves appartenant aux catégories sociales défavorisées, le taux de boursiers (taux 3), le taux d’élèves résidant dans (ou à moins de 300 mètres) d’une « zone urbaine sensible » (rebaptisée depuis « quartier prioritaire de la politique de la ville »), le taux d’élèves en retard à l’entrée en classe de sixième.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Réalisé à la demande de la commission des finances du Sénat, ce rapport s’inscrit dans le prolongement de l’évaluation de l’éducation prioritaire conduite par la Cour des comptes en 20186. Cette évaluation, couvrant la période 2006-2016, montrait la faiblesse des résultats de l’éducation prioritaire jusqu’à la refondation. Elle soulignait l’usage mal ciblé des leviers d’action, la difficulté de stabiliser les équipes en REP et REP+ ainsi que le manque d’outils d’évaluation. La Cour recommandait alors de concentrer les moyens sur les premières années de l’enseignement primaire et sur les REP+, d’adapter la gestion des enseignants et de fortifier l’autonomie, la responsabilité et l’évaluation des réseaux.
 
@@ -191,7 +188,6 @@ Toute politique de zonage ou de labellisation comporte des effets de seuil et ex
 Réviser la carte de l’éducation prioritaire est devenu d’autant plus délicat que cette carte s’est figée sous l’effet des dédoublements mis en place (ayant souvent occasionné des travaux de réaménagement dans les écoles) et des avantages indemnitaires associés à l’exercice l’enseignement en REP+.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 En effet, la prise en compte des seules caractéristiques du collège pour la labellisation des écoles du même secteur a conduit à laisser de côté environ 500 écoles au public plus fragile que leur collège de secteur, ou au contraire à intégrer à l’éducation prioritaire des écoles qui ne le nécessitaient pas. La carte des REP+, assez stable, recoupe à 93 % celle des quartiers prioritaires de la politique de la ville ou de leur immédiate proximité7, mais celle des REP, plus mouvante et prenant mal en compte la dispersion sociale, apparaît aujourd’hui en décalage avec les réalités territoriales : des écoles et collèges aux indicateurs désormais dégradés figurent en dehors de la carte quand d’autres, situés dans des quartiers gentrifiés, bénéficient de moyens superflus.
 
@@ -228,7 +224,6 @@ Pourtant, la France mène sans discontinuité depuis 1981, sous l’impulsion pr
 [^8]: 8 OCDE, Résultats de l’enquête PISA (Programme international pour le suivi des acquis des élèves) 2022, décembre 2023 : PISA 2022 Results (Volume I) | OECD. 9 Conseil d’État, rapport public Sur le principe d’égalité, 1996.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 L’éducation prioritaire vise à « corriger l’inégalité par le renforcement sélectif de l’action éducative dans les zones et les milieux sociaux où le taux d’échec scolaire est le plus élevé » et à « subordonner l’augmentation des moyens à leur rendement escompté en termes de démocratisation de la formation scolaire »10. Pour compenser les difficultés sociales et scolaires sur-représentées dans certaines zones et améliorer les résultats des élèves concernés, le « sur-encadrement » administratif et pédagogique des élèves a été privilégié jusqu’à ce jour. L’ambition initiale était que les établissements de l’éducation prioritaire deviennent un laboratoire d’innovation pédagogique et s’ouvrent sur la cité en renforçant leur collaboration avec les familles, les associations et les collectivités territoriales.
 
@@ -275,7 +270,6 @@ Dans la période récente, l’éducation prioritaire a fait l’objet de plusie
 [^15]: 15 À la suite notamment du rapport du SGMAP et du MENJ, La refondation de l’éducation prioritaire, mai 2014 : 154000329.pdf (vie-publique.fr). 16 Notamment le rapport d’information de l’Assemblée nationale, n°1524, déposé le 12 juillet 2023.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 #### A - Les limites déjà constatées d’une politique, ayant conduit à sa refondation
 
@@ -312,7 +306,6 @@ Depuis 2017, le programme budgétaire de la mission interministérielle Enseigne
 [^21]: 21 Article L-111-1 du code de l’éducation modifié par la loi n°2013-595 du 8 juillet 2013, dite d’orientation et de programmation pour la refondation de l'école de la République. 22 Cour des comptes, rapport d’évaluation L’éducation prioritaire, 2018 : Rapport thématique L'éducation prioritaire. 23 Projet annuel de performance de la mission Enseignement scolaire, annexé au projet de loi de finances pour 2018.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ###### 2 - Une amélioration de la rémunération et des conditions d’exercice en REP+
 
@@ -347,7 +340,6 @@ Lors de sa mise en place, le dédoublement s’est accompagné d’actions de fo
 En complément de ces mesures, les dix dernières années ont été marquées par l’extension des dispositifs d’excellence, comme les cordées de la réussite et internats d’excellence, qui ciblent les élèves scolarisés en éducation prioritaire.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 L’élargissement des « cordées de la réussite » et des « internats d’excellence »
 
@@ -390,7 +382,6 @@ En 2015-2016, les indemnités spécifiques versées aux réseaux de l’éducati
 - 34 M€ sur le programme 230 (vie scolaire) notamment au titre des personnels médicaux sociaux et des accompagnants des élèves en situation de handicap et des assistants d’éducation qui interviennent en éducation prioritaire.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Cette progression s’explique par l’extension et la revalorisation de l’indemnité REP+. Le nombre de bénéficiaires a été multiplié par 2,7 entre 2015 et 2023. Les revalorisations des taux intervenues en septembre 2018, 2019 et 2021 et la création de parts modulables en juillet 2021 expliquent une augmentation de la dépense plus dynamique que l’évolution des effectifs éligibles. En 2023, le montant total des primes versées aux personnels affectés ou exerçant dans les réseaux d’éducation prioritaire renforcés s’élève à 291 M€ pour 49 000 ETP concernés, dont 45 000 enseignants.
 
@@ -435,7 +426,6 @@ Aux dépenses de l’État s’ajoutent celles des collectivités territoriales,
 [^28]: 28 DEPP, Alexia Stefanou, Synthèse n°6, juillet 2022, mise à jour avril 2024 : L'éducation prioritaire | Ministère de l'Éducation Nationale et de la Jeunesse.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 La refondation de 2015 s’était caractérisée par une démarche participative, par un cadrage national fort et par l’implication de tous les niveaux hiérarchiques. En 2024 le pilotage national se concentre essentiellement sur l’allocation et la gestion des moyens (financiers, ressources humaines, formation), puis sur l’animation de réseaux. Les dimensions stratégique, pédagogique et évaluative, visant à mesurer l’efficacité, l’efficience de la politique d’éducation prioritaire et son articulation avec le reste du système éducatif, sont réduites.
 
@@ -470,7 +460,6 @@ Les effectifs de l’éducation prioritaire sont répartis sur le territoire mé
 [^30]: 30 SGMAP, Refondation de la politique de l’éducation prioritaire, Rapport final de l’évaluation, mai 2014. 31 Ariane Azéma et Pierre Mathiot, rapport de la mission « Territoires et réussite » remis au ministre de l’éducation, novembre 2019 : Rapport Mission Territoires et réussite | Ministère de l'Éducation Nationale.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ###### Carte n° 1 : part de collégiens et nombre de collèges du secteur public en REP+, en 2022
 
@@ -501,7 +490,6 @@ Par ailleurs, entre 2004 et 2019, la ségrégation spatiale, c’est-à-dire la 
 [^32]: 32 https://www.insee.fr/fr/statistiques/8216285 33 Le seuil de pauvreté est fixé par convention à 60 % du niveau de vie médian de la population. En 2022, il correspond à un revenu disponible mensuel de 1 216 € pour une personne seule, de 1 824 € pour un couple sans enfant, auxquels il faut ajouter 365 € pour chaque enfant de moins de 14 ans et 608 € pour les autres personnes (Insee). 34 Entre 2015 et 2021, la croissance démographique est deux fois plus élevée dans l’espace urbain que dans le rural- Insee Focus - 316 35 Ariane Azéma et Pierre Mathiot, rapport de la mission Territoires et réussites, 2019. 36 DEPP/ Cereq, L’Atlas académique des risques sociaux d’échec scolaire, 2016 : https://www.education.gouv.fr/sites/default/files/imported_files/document/Depp-cereq-2016-Atlas-academique-risques-sociaux-echec-scolaire-introduction_625101.pdf. 37 En 15 ans, les disparités entre quartiers, mesurées selon le revenu, se sont accentuées dans la plupart des grandes villes - Insee Analyses - 79
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ###### Carte n° 2 : degré de ségrégation spatiale des 53 plus grandes villes françaises
 
@@ -536,7 +524,6 @@ La mixité sociale est mentionnée une seconde fois dans le code de l’éducati
 [^40]: 40 Rapport thématique L'éducation prioritaire, précité : orientation n° 6, favoriser la mixité scolaire en renouvelant les mécanismes d’affectation des élèves. 41 Choukri Ben Hayed, La mixité sociale contre l’éducation prioritaire : la fabrique d’une fausse opposition, Administration & Éducation 2019/4 (n° 164), pages 105 à 110, Association française des acteurs de l'éducation. 42 L’article 58 de la loi du 24 août 2021 complète l’article L. 111-1 du code de l’éducation par cet alinéa.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Le programme mixité dans le département de la Haute-Garonne
 
@@ -571,7 +558,6 @@ Malgré ces initiatives intéressantes, la politique de mixité scolaire conduit
 [^46]: 46 https://eduscol.education.fr/4075/accueil-elargi-8h-18h 47 DEPP, Alexia Stefanou, Synthèse n° 6, juillet 2022, mise à jour avril 2024.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 #### A - Les contrats locaux d’accompagnement : vers une allocation progressive des moyens
 
@@ -608,7 +594,6 @@ La démarche partenariale, incluant la coordination de l’ensemble des acteurs 
 [^50]: 50 Le ministère de l’éducation nationale indique que l’accompagnement à l’orientation est une mesure générale qui s’inscrit dans l’organisation des enseignements de tous les élèves, de la cinquième à la terminale, dans le cadre du parcours Avenir. Au collège, 12 heures annuelles en quatrième et 36 heures annuelles en troisième consacrées à l’orientation sont prévues dans les emplois du temps, auxquelles s’ajoute le programme de découverte des métiers qui se met en place depuis 2022. 51 IGÉSR Mission ruralité. Adapter l'organisation et le pilotage du système éducatif aux évolutions et défis des territoires ruraux | Ministère de l'Éducation Nationale et de la Jeunesse, juillet 2021 52 En réponse à une question du Parlement au gouvernement, 13 décembre 2023 : https://www.nosdeputes.fr/16/question/QE/11282
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 La création des cités éducatives en 2018, issue du rapport sur le vivre-ensemble remis au Premier ministre par Jean-Louis Borloo en 201853, réactive le principe du partenariat et l’institutionnalise.
 
@@ -633,7 +618,6 @@ Les lacunes encore identifiées sur le terrain sont : un possible déséquilibre
 En conclusion, si ces trois nouvelles modalités de pilotage (cités éducatives, contrats locaux d’accompagnement et territoires éducatifs ruraux) répondent à des besoins non couverts, elles se surajoutent néanmoins au dispositif d’éducation prioritaire, donnant l’impression d’un patchwork plutôt que d’une politique d’éducation territorialisée concertée. De plus, contrats locaux d’accompagnement et territoires éducatifs ruraux ont été déployés sans évaluation publique des expérimentations préalables.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ###### _______________________________ CONCLUSION ______________________________
 
@@ -664,7 +648,6 @@ En complément des mesures avantageuses mises en place à l’échelle nationale
 [^56]: 56 Impulsé par la circulaire de 2014 relative à la refondation de l'éducation prioritaire, ce pilotage a ensuite été détaillé et précisé par une nouvelle circulaire en 2017.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 #### A - Un pilotage local davantage structuré mais toujours limité dans sa dimension stratégique
 
@@ -707,7 +690,6 @@ Dans le cadre du mouvement intra-académique, des systèmes de bonification édu
 [^60]: 60 La commission d’entretien est composée d’un chef d’établissement de REP ou de REP+ et d’un inspecteur pédagogique régional (IA-IPR) référent. Depuis 2023, la bonification a été majorée à 700 points pour un vœu en REP et 900 pour un vœu en REP+.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Dans l’académie d’Amiens, depuis 2015, seules les affectations dans les établissements situés en éducation prioritaire ou relevant de la politique de la ville sont valorisées. Les candidats intéressés par des postes en REP+ doivent formuler des vœux précis d’établissements et déposer un dossier comprenant notamment un curriculum vitae et une lettre de motivation portant sur le poste sollicité et le projet de l’établissement. Les pièces déposées par le candidat sont transmises ensuite au chef d’établissement concerné ainsi qu’à l’inspecteur pédagogique référent pour avis. Le nombre de points obtenu dépend de la nature de l’avis (très favorable, favorable ou défavorable). Le système de bonification existe également à la sortie, c’est-à-dire lorsque l’enseignant demande à être muté dans un autre établissement.
 
@@ -738,7 +720,6 @@ Si le poste à profil apparait comme un levier davantage mobilisé par les acad�
 [^62]: 62 Dépêche AEF n° 710049, 3 avril 2024 : « En application des lignes directrices ministérielles de gestion, le directeur académique a obtenu la compétence de développer les postes spécifiques tendant à répondre aux besoins particuliers d’adéquation poste/enseignant et de s’assurer ainsi de la qualité de l’enseignement dispensé aux élèves pour certains emplois notamment ceux relevant de contextes locaux. Il a dans ce cadre normatif rangé dans la catégorie des postes à exigence particulière, les emplois du dispositif "classe redoublée" en réseau d’éducation prioritaire ou en REP+ pour les classes de CP ou de CE1 ». 63 Note de service n° 2017-168 du 6 novembre 2017 du directeur général de l’éducation nationale adressée notamment aux rectrices et recteurs d’académie et intitulée « Mobilité des personnes enseignants du premier degré - rentrée scolaire 2018 ». 64 La mobilité des personnels de direction est gérée à l’échelle nationale, y compris sur poste profilé dont les modalités sont différentes de celles du mouvement général, tout en respectant un calendrier identique. Les IA-DASEN participent à la « sélection » des équipes de direction des collèges implantés en éducation prioritaire renforcée (REP+), ces postes correspondant à des postes à profil.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Les postes à profil constituent une expérimentation intéressante en tant qu’alternative au mouvement fondé sur le barème de points, système plus rigide et impersonnel. Les spécificités de l’éducation prioritaire (besoins des élèves, priorité donnée à l’innovation pédagogique et au travail collectif) constituent un contexte particulièrement favorable à l’élargissement de ces modalités d’affectation. Comme déjà évoqué lors de précédents rapports de la Cour66, cette liste pourrait être étendue à d’autres postes spécifiques de façon à favoriser le volontariat et à laisser davantage d’autonomie aux académies, en lien avec les chefs d’établissement, pour attirer des profils intéressés par des projets particuliers mis en place localement.
 
@@ -773,7 +754,6 @@ Source : Cour des comptes, à partir des données fournies par la DSDEN 93
 [^68]: 68 En complément, a été instaurée en 2020 une prime de fidélisation versée à l’ensemble des agents publics qui auront exercé, durant cinq années consécutives, leurs fonctions dans le ressort du département de la Seine-Saint-Denis. D’un montant de 10 000 € versé en une seule fois au terme de ces cinq années de service, cette prime vise à accompagner la transformation de ce département dans les dix ans qui viennent par un renforcement des capacités du service public. Près de 40 000 emplois sont concernés par ce dispositif.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ###### Graphique n° 4 : évolution de l’ancienneté moyenne des enseignants du premier degré, Seine-Saint-Denis, 2017-2023 (en année)
 
@@ -806,7 +786,6 @@ Dans le second degré, la moyenne d’âge académique pour l’éducation prior
 Au global, le profil des équipes enseignantes en éducation prioritaire dans l’académie de Montpellier tend à se rapprocher de celui des équipes travaillant dans les établissements non- labellisés. Cette évolution peut être imputée, du moins en partie, à l’augmentation des indemnités REP. L’impact apparait particulièrement important en REP+, comme le montre une note d’analyse de l’Insee parue en 202369. Celle-ci met en lumière que, depuis la mise en place du doublement de l’indemnité, la part des établissements en REP+ placés en premier choix parmi les vœux des candidats à la mobilité a nettement augmenté, passant de 3,7 % en 2017 à 6,2 % en 2018 et 9,3 % en 2019.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 ###### Graphique n° 6 : évolution de la part des établissements du second degré classés en éducation prioritaire et placés en premier vœu, Académie de Montpellier, 2015 – 2019 (en %)
 
@@ -841,7 +820,6 @@ Des systèmes de bonification pour zone difficile sont mis en place72, et peuven
 [^71]: 71 Les établissements publics locaux d’enseignement (EPLE) sont répartis en cinq catégories : de la première catégorie à la quatrième catégorie exceptionnelle. Les critères pris en compte sont les effectifs des élèves en fonction du type d'établissement et des critères qualitatifs liés à l'offre de formation, à l'environnement de l'EPLE et à la complexité de l'organisation pédagogique. 72 Affectation à bonification valorisée sur des postes situés dans des écoles présentant des difficultés particulières de pourvoi de postes vacants dans le cadre du mouvement intra-départemental mise en place pour la rentrée scolaire 2022 avec un effet rétroactif pour les enseignants en poste à la rentrée scolaire 2021. En Seine-saint-Denis, les zones concernées par cette bonification sont tous les établissements dans les circonscriptions suivantes : Pierrefitte, Stains et Villetaneuse.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Compte tenu des difficultés répertoriées à l’échelon local, une stratégie nationale s’avère nécessaire afin, notamment, de disposer d’une vision consolidée de cette problématique et renforcer l’identification précise des postes ou établissements non attractifs.
 
@@ -888,7 +866,6 @@ En complément des formations académiques, conçues localement, peuvent venir s
 Afin de permettre la tenue de ces formations, des brigades départementales de remplacement ont été créées. Idéalement ces brigades sont affectées aux mêmes établissements tout au long de l’année, ce qui permet une stabilité et un suivi des élèves. Toutefois, les fonctions habituelles de la brigade REP+ peuvent être suspendues afin de répondre à des nécessités de service ponctuelles, du fait notamment d’un contexte sanitaire particulier ou d’une situation de tension liée au remplacement. Ainsi, les personnels des brigades REP+ peuvent être affectés à des remplacements dans des établissements hors éducation prioritaire. Cela a pour conséquence de limiter, voire de stopper, la dynamique de formation à destination des équipes REP+, faute de personnel pouvant prendre en charge les classes.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 #### B - Un effet mobilisateur à géométrie variable
 
@@ -943,7 +920,6 @@ Les thématiques de ces projets portent essentiellement sur :
 À l’échelle nationale, il est constaté une progression globale du volume des formations consacrées à l’éducation prioritaire à la suite de la refondation. Toutefois, cette dynamique, forte dans les premières années (de 2015 à 2019 environ), marque un ralentissement ensuite. Dans le premier degré, l’évolution la plus importante, matérialisée par le nombre de modules mis en place et le nombre de stagiaires présents, se situe entre 2015 et 2019. Dans le second degré, le nouveau cadre d’action a également permis d’augmenter de manière significative le nombre de formations en direction des personnels de l’éducation prioritaire.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 Le maximum est atteint en 2016-2017 avec 1 268 modules mis en œuvre. Le nombre de stagiaires formés marque également une courbe similaire, avec une nette augmentation des effectifs sur la période 2015-2019 puis un ralentissement ensuite, notamment dans le premier degré (cf. graphique n° 8).
 
@@ -984,7 +960,6 @@ Dans le second degré, de nombreux chefs d’établissement expriment leurs diff
 [^76]: 76 La pondération s’applique dans la limite des obligations de service, soit 18 heures pour un enseignant certifié et 15 heures pour un enseignant agrégé.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Dans certains cas, cette mesure d’aménagement du service peut être perçue comme une compensation des conditions particulières d’exercice, au même titre que l’indemnité versée aux personnels exerçant en éducation prioritaire.
 
@@ -1029,7 +1004,6 @@ Depuis 2019, une typologie des communes a été établie par la DEPP77 pour déc
 [^77]: 77 DEPP, Note d’information n°19.35, octobre 2019 Une typologie des communes pour décrire le système éducatif. 78 Sont ainsi définis quatre types de communes rurales (rurale éloignée très peu dense, rurale éloignée peu dense, rurale périphérique très peu dense, rurale périphérique peu dense) et cinq types de communes urbaines (bourg, petite ville, urbaine périphérique peu dense, urbaine dense et urbaine très dense). Suite à une révision de la définition des communes rurales par l’Insee, une nouvelle version de la typologie des communes rurales et urbaines a été construite en 2021. La principale évolution réside dans un changement de périmètre de la ruralité faisant passer la proportion de communes rurales en France de 78,3 % à 88 % et la part de la population rurale de 20,8 % à 32,7 %. Toutefois, cette nouvelle catégorisation n’est pas encore répercutée dans les analyses menées (il est donc proposé de présenter les analyses selon l’ancienne typologie).
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 Des disparités territoriales existent également en matière de performances scolaires et d’orientation des élèves. Un article publié en juin 2021 dans la revue Éducation et Formation79 met ainsi à jour que les différences de performances scolaires entre types de communes sont peu marquées, sans être négligeables.
 
@@ -1064,7 +1038,6 @@ L’identification des bénéficiaires a reposé en 2014 sur l’application d�
 Cette modalité de labellisation a entrainé des situations d’écoles dites « orphelines » qui ne bénéficient pas du classement en éducation prioritaire alors même que la réalité sociologique de leur public le justifierait. Ce choix revient donc à exclure du système des élèves qui en auraient besoin. Le rapport de la mission « Territoires et réussites » estimait, en 2019, qu’« en retenant un IPS équivalent ou inférieur à 78 (soit la médiane des écoles de l’éducation prioritaire REP+ et REP), on décompte en France métropolitaine et départements d’outre-mer 471 écoles scolarisant 55 126 élèves non labellisées éducation prioritaire. Parmi celles-ci, la majorité est en commune urbaine, principalement en QPV mais 20 % appartiennent à l’espace rural, principalement en rural éloigné. Par ailleurs, 20 % de ces écoles sont situées dans les départements d’outre-mer. »
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 A l’inverse, ce système de rattachement a également pu créer des situations d’écoles « embarquées », c’est-à-dire classées en éducation prioritaire alors que les élèves scolarisés sont issus d’un milieu socio-économique davantage favorisé, comme le montre une note de France stratégie publiée en avril 201980.
 
@@ -1091,7 +1064,6 @@ Il apparait alors nécessaire de repenser les modes de récolte des informations
 [^82]: 82 L’ensemble des collèges a été analysé à partir de quatre paramètres de difficulté sociale dont on sait qu’ils impactent la réussite scolaire : les taux d’élèves appartenant aux catégories sociales défavorisées, de boursiers, d’élèves résidant dans – ou à moins de 300 mètres – d’une zone urbaine sensible (confirmant ainsi le critère urbain de cette politique), et d’élèves en retard à l’entrée en classe de sixième.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 L’indice de position sociale (IPS)
 
@@ -1142,7 +1114,6 @@ Le département de la Somme avait mis en place un système de classement des col
 [^84]: 84 Projet de loi de finance 2023, présentation stratégique, programme 140. 85 « L’allocation des moyens dans le premier degré public - Mise en œuvre d'un nouveau modèle », Education et formations n°94, septembre 2017. 86 « La rénovation du modèle d’allocation des moyens d’enseignement dans le second degré public », Education et formations n°102, juin 2021. 87 Cour des comptes, Rapport public thématique, Mobiliser la communauté éducative autour du projet d’établissement, janvier 2023.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 In fine, c’est bien aux académies que revient cette tâche de répartition des moyens, sans qu’aucune obligation de mise en œuvre n’existe. Ce modèle n’est pas systématiquement déployé localement et reste optionnel. Le contexte territorial, l’enchainement rapide de reformes, et les fluctuations de moyens disponibles à l’échelle académique, peuvent ainsi constituer des freins.
 
@@ -1183,7 +1154,6 @@ En outre, les mécanismes de prise en compte des établissements aujourd’hui l
 Ce système renouvelé pourrait reposer sur un principe de répartition des établissements, par tranches ou catégories, prenant en compte de manière graduelle la situation socio-économique des familles, ainsi que d’éventuels autres critères (géographiques, etc.) laissés à l’appréciation des recteurs. Déjà expérimenté dans certaines académies, ce principe d’allocation progressive des moyens permettrait une couverture des besoins au plus près des réalités de terrain. Ce processus plus souple aurait vocation à être révisé plus fréquemment, afin de prendre en compte les mutations sociales et territoriales. Pour donner à cette évolution toute sa portée, il conviendrait que les modalités de gestion des ressources humaines (primes, mobilité, etc.), jusqu’ici adossés aux labels de l’éducation prioritaire, prennent désormais appui sur la catégorie de rattachement de l’établissement.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 ###### _______________________________ CONCLUSION ______________________________
 
@@ -1216,7 +1186,6 @@ Il existe une hétérogénéité de situations au sein des réseaux d’éducati
 [^88]: 88 Stéfanou, Éducation prioritaire. Scolarité des élèves au collège de 2007 à 2012, Éducation & formations, 2017, n°95, p. 87-106.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 #### A - Un renfort pertinent de la vie scolaire mais un manque pénalisant de personnels médicaux, paramédicaux et d’accompagnement
 
@@ -1264,7 +1233,6 @@ Le climat scolaire peut être appréhendé par différents moyens, notamment via
 [^89]: 89 Ce sont des faits qui portent atteinte : – aux valeurs de la République (laïcité, racisme, etc.) ; – aux personnes, enfants comme adultes telles que les violences verbales ou physiques, les violences à caractère sexuel, le harcèlement ou le cyber-harcèlement ; – à la sérénéité, à la sécurité, et au climat scolaire (intrusion, port et/ou usage d’arme, drogue, perturbations, etc.) ; – aux biens (incendie, destructions ou détériorations graves, dégradations, vols, etc.).
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 Il est néanmoins apparu au cours de l’instruction que l’étude des « faits établissement » ne parait pas pertinente pour l’analyse de cette problématique. En effet, les établissements, selon les positions et pratiques du chef d’établissement et de la communauté éducative, ne font pas remonter aux niveaux académique et central les mêmes informations sur les évènements survenus au sein de l’établissement. Face à ce qui constitue un de leurs critères d’évaluation, il peut exister, de façon variable selon les chefs d’établissement des stratégies hétérogènes face aux évènements survenus.
 
@@ -1301,7 +1269,6 @@ Cette analyse est corroborée par la comparaison, lors de la phase provisoire de
 De manière similaire entre les différentes populations, il existe un rapprochement des choix des familles et des décisions du chef d’établissement à l’issue du dialogue du troisième trimestre. Toutefois, les demandes d’orientation des familles pour la seconde générale et technologique sont plus élevées que les décisions d’orientation vers cette voie en éducation prioritaire, ce qui peut révéler soit un déficit d’information, soit une estimation erronée des compétences de l’élèves pour intégrer la voie générale et technologique.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 En effet, il existe certes une différence de demande d’orientation initiale entre voies générale et technologique et professionnelle à hauteur de de 5,6 points au second trimestre et de 9,4 points entre les avis des conseils de classe de ces deux populations entre les deux populations. Mais les équipes des établissements REP et REP+ donnent cependant moins souvent un avis favorable pour l’orientation en seconde générale et technologique (-14,9 points par rapport aux intentions des familles) que les collèges hors REP (-11,1 points).
 
@@ -1344,7 +1311,6 @@ Rapporté à la différence de taille de classe, correspondant à 7 élèves ent
 [^90]: 90 DEPP, Document de travail - série études, n°2021.E04, septembre 2021.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 En outre, l’impact positif de la réduction de la taille des classes en éducation prioritaire renforcée est surtout visible en CP. En CE1, il ne semble pas y avoir d’effet supplémentaire. La progression complémentaire entre REP+ et proche REP+ est faible et non signifiant, tant en français qu’en mathématiques.
 
@@ -1387,7 +1353,6 @@ Source : Cour des comptes d’après données DEPP. Note de lecture : La ligne c
 [^92]: 92 CP12 est un échantillon des résultats des évaluations, en français, et en maths, en début, milieu et fin d’année sur trois populations.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 #### C - Des performances inférieures en fin de collège
 
@@ -1416,7 +1381,6 @@ Lorsque l’on s’intéresse aux 500 meilleurs collèges selon la valeur ajout�
 [^94]: 94 L’analyse de la valeur ajoutée combine des facteurs individuels des élèves (âge et sexe, score obtenu aux évaluations à l’entrée en sixième, profil social) et des facteurs liés à la structure de l’établissement (pourcentage de filles, part d'élèves en retard scolaire, profil social et score moyen obtenu aux évaluations de sixième) : Indicateurs de valeur ajoutée des collèges - data.gouv.fr. 95 « Ivac 2023 : les collèges de REP+ plus « performants » que les autres établissements du secteur public », AEF Info, dépêche n° 709618, 29 mars 2024.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 #### D - Des freins à l’efficacité des mesures mises en œuvre
 
@@ -1465,7 +1429,6 @@ Le dédoublement des classes s’est matérialisé par deux approches : le co-en
 La pertinence du dédoublement pour certaines disciplines (sport …) a également été mise en doute par certains professeurs rencontrés par la Cour. L’effet taille de classes doit être remis en question afin d’optimiser l’impact de cette politique publique. Le dédoublement en tant que tel, appliqué à l’ensemble des matières traitées en classe avec un plafond d’élèves, devrait être réexaminé, au profit d’une réflexion plus globale sur les effectifs et les pratiques professionnelles les plus adaptés à un contexte de baisse démographique (-231 000 élèves entre 2017 et 2024 ; prévision de -400 000 élèves d’ici 2028). En outre, il serait pertinent d’évaluer l’impact du chef d’établissement, de l’équipe enseignante, du travail en réseau qui constitue le principe de fonctionnement de la politique d’éducation prioritaire.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 ###### _______________________________ CONCLUSION ______________________________
 
@@ -1504,7 +1467,6 @@ Annexe n° 1 : lettre de réponse du Premier président ........................
 fréquentés en CM2 et sixième ......................................................................................... 90
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : lettre de réponse du Premier président
 
@@ -1515,7 +1477,6 @@ ANNEXES
 85
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 ##### Annexe n° 2 : frise chronologique de l’éducation prioritaire
 
@@ -1548,7 +1509,6 @@ Il apparaît que la loi No Child Left Behind a eu des conséquences non souhait�
 En 2015, cette loi est remplacée par l’Every Student Succeeds Act. Si cette nouvelle loi préserve l’objectif de l’excellence pour tous et le principe d’évaluations obligatoires en lecture et en mathématiques, elle laisse chaque état libre de ses standards et de ses méthodes et surtout elle supprime les sanctions pour les états ou les districts scolaires qui n’atteignent pas les objectifs. Même pour les écoles dont la situation difficile continue de justifier un « regard »
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 attentif de l’État, la loi de 2015 veut laisser l’initiative de la solution non plus à l’État mais à « la salle de classe ».
 
@@ -1583,7 +1543,6 @@ Pour ajuster les moyens humains aux nécessités horaires des disciplines, le ch
 En complément de la DHG, les établissements peuvent également recevoir des moyens de la part du ministère ou de leur académie pour mettre en œuvre des projets pédagogiques.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 ##### Annexe n° 5 : analyse des résultats des évaluations de sixième en fonction des établissements fréquentés en CM2 et sixième
 
@@ -1602,7 +1561,6 @@ ANNEXES
 Source : Cour des comptes d’après données DEPP. Note de lecture : la ligne centrale correspond à la médiane, le point à la moyenne. Le carré regroupe 50 % des observations (de 25 % à 75 % des observations) et les autres points correspondent aux autres observations.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 ###### Graphique n° 16 : distribution des notes obtenues aux évaluations de sixième des élèves issus des établissements hors éducation prioritaire au primaire en fonction du type d’établissements en sixième en 2023
 

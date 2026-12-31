@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2019
 
@@ -116,7 +115,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 La cooperation régionale outre-mer 482
 
 <!-- p. 7 -->
-<!-- entete-page: LA POLITIQUE TRANSVERSALE -->
 
 # Outre-mer
 
@@ -125,7 +123,6 @@ La cooperation régionale outre-mer 482
 #### OUTRE-MER
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Outre-mer DPT LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 #### LISTE DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -223,10 +220,8 @@ La cooperation régionale outre-mer 482
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2019 LA POLITIQUE TRANSVERSALE Outre-mer DPT 11 -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE
 
@@ -253,7 +248,6 @@ Ce document tente de présenter la quasi-totalité de l’effort budgétaire et 
 L’effort financier consacré par l’État aux territoires ultramarins s'élève à 18,72 Md€ en AE et 18,41 Md€ en CP en PLF 2019 (contre respectivement  17,98 Md€ en AE et 17,83 Md€ CP en LFI 2018 et 17,74 Md€ en AE  et 17,64 Md€ CP en exécution 2017, dont 2,06 Md€ en AE et et 2,03Md€ en CP pour la mission Outre-mer. Les dépenses fiscales étant estimées à 4,3 Md€ en PLF 2019, l’effort total de l’État devrait s’élever à 23,02 Md€ en AE et 22,71 Md€ en CP en 2019.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer DPT 13 -->
 
 Ce récapitulatif, qui présente de manière détaillée l’effort financier consacré par l’État aux territoires ultramarins, a comme objectif de mettre en exergue à quelle hauteur l’État participe au développement des territoires ultramarins. Le DPT Outre-mer met également en exergue l’effort de l’État par titres de crédits (personnel T2, fonctionnement T3, investissement T5, intervention T6, et l’ensemble hors T2).
 
@@ -288,7 +282,6 @@ La politique de soutien à l’emploi constitue la priorité de l’action publi
 Les Outre-mer sont caractérisés par la jeunesse de leur population, dont le tiers a moins de 20 ans. A ce titre, l’éducation, la formation, l’insertion professionnelle, ou encore les sports demeurent des enjeux majeurs et essentiels pour l’épanouissement de la jeunesse. Aussi, quatorze programmes relevant de 5 missions contribuent à ce deuxième axe : Outre-mer ; Enseignement scolaire ; Recherche et enseignement supérieur ; Sport, jeunesse et vie associative ; Anciens combattants, mémoire et liens avec la nation.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 #### L’axe 2 mobilise ainsi six objectifs assortis de six indicateurs.
 
@@ -309,7 +302,6 @@ En vue d’inscrire les Outre-mer dans une perspective de développement et d’
 De par leurs positions géographiques, les Outre-mer français bénéficient d’atouts exceptionnels qu’il convient de valoriser. Trois secteurs font l’objet d’une attention particulière : la recherche et l’innovation, dont les enjeux sont liés aux problématiques locales ; la culture, par des actions en faveur de l’accès à la culture mais aussi en faveur du développement et de la diffusion des pratiques culturelles ; et la protection de l’environnement et de la biodiversité. Aussi, quatorze programmes relevant de neuf missions contribuent à ce sixième et dernier axe : Outre-mer ; Culture ; Médias, livre et industries culturelles ; Agriculture, pêche, alimentation, forêt et affaires rurales ; Recherche et enseignement supérieur ; Développement agricole et rural ; Économie ; Écologie, développement et mobilités durables ; Aide publique au développement. L’axe 6 mobilise ainsi 3 objectifs assortis de 3 indicateurs.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer DPT 15 -->
 
 #### RÉCAPITULATION DES AXES, SOUS-AXES ET OBJECTIFS DE PERFORMANCE
 
@@ -338,7 +330,6 @@ Accompagner les collectivités d'outre-mer dans leur action en faveur de l'amén
 Améliorer la connaissance et la conservation des patrimoines Donner des bases économiques et professionnelles solides à la création Augmenter la fréquentation du public dans les lieux culturels sur l'ensemble du territoire
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 #### AXE 1 : DÉVELOPPER L’EMPLOI, LA PRODUCTION ET L’INVESTISSEMENT OUTRE-MER
 
@@ -389,7 +380,6 @@ L’amélioration de la compétitivité des entreprises et le renforcement de la
 2 Caisse nationale des allocations familiales (CNAF) / Mutualité Sociale Agricole (MSA)
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer DPT 17 -->
 
 - Le renforcement de la compétitivité des entreprises passe, en premier lieu, par des dispositifs adaptés de réduction des cotisations sociales afférentes aux salaires et aux revenus tirés d’activités indépendantes. Profondément reformées par la loi pour le développement des outre-mer de 2009, concentrées par réformes successives (2014, 2016 et 2017) sur des secteurs prioritaires, les très petites entreprises (TPE) qui forment 96 % des entreprises des DOM et les bas salaires, elles connaissent une importante modification de périmètre en 2019. En effet, elles voient la disparition du crédit d’impôt pour la compétitivité et l’emploi (CICE) et sa transformation en allègement de charges sociales,
 
@@ -416,7 +406,6 @@ Ainsi, vingt programmes relevant de neuf missions contribuent à ce premier axe 
 - Économie ;
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 - Cohésion des territoires ;
 
@@ -467,7 +456,6 @@ Ce programme, dont le responsable est le directeur général des outre-mer (DGOM
 L'action n°02 « Aménagement du territoire » vise à contribuer au développement économique et social des territoires ultramarins en cofinançant les projets d’investissements structurants portés par les collectivités territoriales d’outre-mer, au moyen, principalement, des contrats de projets et des contrats de développement.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer DPT 19 -->
 
 Cette action se concrétise par le financement :
 
@@ -496,7 +484,6 @@ En 2019, a la suite des Assises des outre-mer organisées entre octobre 2017 et 
 En 2019,  l’action 2 du programme 123 « Conditions de vie outre-mer » bénéficie de 26 M€ en AE et 16 M€ en CP issus des ressources nouvelles dégagées par les réformes fiscales (financement par la suppression de la TVA non perçue récupérable (NPR) et de la réforme de l’impôt sur revenu.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 #### SERVICES ET OPÉRATEURS PARTICIPANT À LA MISE EN ŒUVRE DU PROGRAMME
 
@@ -542,7 +529,6 @@ L’accès à l’emploi est également facilité par une qualification professi
 4 Source : Eurostat
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer DPT 21 -->
 
 - Les jeunes ultramarins souhaitant accéder a une offre de formation diversifiée et en adéquation avec leur projet professionnel, en dépit de l’éloignement géographique, peuvent séjourner dans l’hexagone pour améliorer leur employabilité. Le ministère des outre-mer s’appuie a cet effet sur son opérateur unique, l’Agence de l’outre-mer pour la mobilité (LADOM), qui contribue pleinement a la mise en œuvre de cette politique en permettant ainsi aux jeunes ultramarins de bénéficier d’une qualification professionnelle adaptée et reconnue.
 
@@ -561,7 +547,6 @@ Ces mesures spécifiques de soutien aux entreprises et associations ultra-marine
 5 Sur l’action 1  du programme 138 sont désormais imputés exclusivement les dispositif d’allègement et d’exonération de cotisations patronales de sécurité sociale
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 - Prêt de développement outre-mer (PDOM) Bpifrance : élargissement des bénéficiaires et des critères d’attribution ;
 
@@ -603,7 +588,6 @@ Trois des quatre actions du programme 138 contribuent à l’axe 1 « Développe
 - L’Agence de l’Outre-mer pour la mobilité (LADOM) : établissement public à caractère administratif depuis le 1er janvier 2016, il a pour mission première de favoriser l’inclusion dans l’emploi des jeunes ultramarins. A ce titre, il facilite, organise et accompagne des projets de formation qualifiante en mobilité dans une perspective d’intégration du marché du travail au profit des jeunes ultramarins. Il prend également en charge des déplacements liés à l’accomplissement de stages pratiques en entreprise ou effectués pour passer dans l’Hexagone des oraux d’examens et de concours. Enfin, LADOM assure, dans les territoires d’outre-mer où elle a un mandat, la gestion des dispositifs de continuité territoriale.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer DPT 23 -->
 
 - Les collectivités d’Outre-mer.
 
@@ -631,7 +615,6 @@ Dans un contexte économique plus favorable, la politique de l’emploi doit amp
 Les données budgétaires sont exprimées en euros et tous titres confondus (T2, T3, T5 et T6)
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Animation du service public de l’emploi Le programme 102 structure l’aide aux demandeurs d’emploi, notamment de longue durée, pour leur permettre de retrouver un emploi de qualité. Il permet ainsi de proposer une offre de service adaptée à la fois aux demandeurs d’emploi et aux entreprises en fonction de leurs caractéristiques spécifiques. L’action du ministère s’appuie sur un service public de l’emploi constitué d’acteurs aux offres de services diverses et complémentaires, présents sur l’ensemble du territoire et travaillant à développer des synergies locales pour atteindre les objectifs communs du programme (pôle emploi, missions locales et cap emploi). Le cadre conventionnel de l’intervention tant de pôle emploi que des missions locales et des Cap emploi est en renouvellement pour poser un nouveau cadre pluriannuel d’action de chacun des réseaux pour la période 2019-2022. Amélioration et territorialisation des dispositifs en faveur de l’emploi des personnes les plus éloignées du marché du travail Fonds d’inclusion dans l’emploi L’année 2019 confortera la mise en place du Fonds d’inclusion dans l’emploi regroupant au niveau régional les moyens d’intervention relatifs aux Parcours Emploi Compétences et à l’Insertion par l’Activité Économique. Il permet de donner aux préfets de région de nouvelles marges de manœuvre pour favoriser une meilleure articulation des outils de parcours individualisés d’accès à l’emploi et s’adapter au plus près aux problématiques territoriales.
 
@@ -648,7 +631,6 @@ En contribuant à l’accès à l’emploi de personnes les plus vulnérables, l
 Depuis le début de l’année 2018, il est possible de mobiliser des moyens au bénéfice du soutien d’initiatives territoriales à caractère innovant en matière de création ou d’accès à l’emploi dans le cadre du fonds d’inclusion dans l’emploi. Cette possibilité est maintenue pour 2019 afin de consolider la territorialisation des politiques d’insertion permise par la globalisation des moyens au sein du fonds d’inclusion dans l’emploi. Pour l’ensemble de l’outre-mer, cette possibilité a été mobilisée à hauteur 514 000€.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer DPT 25 -->
 
 #### Les mesures en faveur des jeunes
 
@@ -676,7 +658,6 @@ Cette année, le Gouvernement a poursuivi l’action engagée avec la réforme d
 Les données budgétaires sont exprimées en euros et tous titres confondus (T2, T3, T5 et T6)
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 #### Accompagner les actifs et les entreprises dans leurs phases de transition et dans leur montée en compétence
 
@@ -701,7 +682,6 @@ A ce titre, le programme 103 porte notamment le soutien de l’État au titre de
 - Simplifier les exonérations L’entrée en vigueur, en 2019, de l’accroissement des allègements généraux de cotisations sociales porté par la loi de financement de la sécurité sociale pour 2018, a conduit à une revue générale de l’ensemble des dispositifs d’exonérations spécifiques, qui seraient devenus pour certains moins favorables que le nouveau droit commun.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer DPT 27 -->
 
 Ainsi, les dispositifs spécifiques à l’insertion et à l’alternance sont supprimés (à l’exception de ceux qui concernent les employeurs publics) afin de permettre à leurs bénéficiaires de profiter du nouveau droit commun. L’exonération relative aux aides à domicile employées par une association ou une entreprise est quant à elle aménagée au regard du nouveau droit commun. Les autres exonérations, pas ou peu concernées par la réforme des allègements généraux, sont maintenues.
 
@@ -741,7 +721,6 @@ S'appuyant sur les effets d'un travail en réseau, au centre duquel se trouvent 
 Les données budgétaires sont exprimées en euros et tous titres confondus (T2, T3, T5 et T6)
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 #### LES DISPOSITIFS D’INTERVENTION DU PROGRAMME OUTRE-MER
 
@@ -778,7 +757,6 @@ SERVICES ET OPÉRATEURS PARTICIPANT À LA MISE EN ŒUVRE DU PROGRAMME Les servic
 - Cinq directions des entreprises, de la concurrence, de la consommation, du travail et de l’emploi (DIECCTE) intervenant aux Antilles-Guyane et dans l’Océan indien (La Réunion et Mayotte) ;
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer DPT 29 -->
 
 - Une direction de la cohésion sociale, du travail, de l'emploi et de la population (DCSTEP) à Saint-Pierre et Miquelon.
 
@@ -820,7 +798,6 @@ Au sein du programme 134, la direction générale de la concurrence, de la conso
 - les règles de concurrence, afin de favoriser le développement d’un marché ouvert et loyal en luttant contre les pratiques restrictives de concurrence et les pratiques anticoncurrentielles ;
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 - les règles relatives à l’information des consommateurs et à la loyauté des pratiques commerciales vis-à-vis des consommateurs ;
 
@@ -847,7 +824,6 @@ Enfin les pôles C des DIECCTE mesurent l’impact des listes de produits du BQP
 - Enfin les services de la DGCCRF, en lien avec la délégation à la reconstruction de St-Martin et St-Barthélemy, effectuent un suivi des prix depuis le passage de l’ouragan Irma, et, pour ce faire, ont pérennisé la présence d’un agent à temps plein à St-Martin.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer DPT 31 -->
 
 ##### Les carburants
 
@@ -872,7 +848,6 @@ La direction générale du Trésor (DG Trésor) contribue également à la polit
 L’action 20 « Financement des entreprises » contribue au développement des entreprises en facilitant leur accès au financement et en ciblant prioritairement les entreprises qui ne peuvent se financer auprès de banques commerciales. Les entreprises des départements d’Outre-Mer (DOM) sont éligibles à tous les produits distribués par Bpifrance.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Ces dispositifs permettent de :
 
@@ -905,7 +880,6 @@ Les établissements des Antilles-Guyane, de La Réunion et de Mayotte effectuent
 Ils participent à la réalisation d’enquêtes pérennes, comme l’enquête statistique annuelle sur les entreprises (ESANE), l’enquête emploi, l’enquête sur les loyers et les charges, ainsi que des enquêtes ponctuelles. Pour la réalisation de ces travaux, les établissements des outre-mer répondent aux mêmes critères de performance que ceux de la métropole.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer DPT 33 -->
 
 #### LES DISPOSITIFS D’INTERVENTION DU PROGRAMME OUTRE-MER
 
@@ -936,7 +910,6 @@ Il est mis en œuvre par les services du Commissariat général à l’égalité
 Les créditsdu programme 112 rattachés à l’axe 1 de la politique transversale correspondent aux dotations des BOP régionaux d’Outre-mer du programme, destinées à renforcer l’attractivitééconomique et la compétitivité des territoireset à favoriser un développementsolidaire et équilibré des territoires.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 <!-- tableau id=p034-t114 pages=34 -->
 | Numéro et intitulé du programme ou de l’action | Exécution Autorisations d’engagement | 2017 Crédits de paiement | LFI Autorisations d’engagement | 2018 Crédits de paiement | PLF Autorisations d’engagement | 2019 Crédits de paiement |
@@ -971,7 +944,6 @@ Enfin, les contrats de ruralité, dont les crédits sont rattachés à l’axe 1
 Le programme 112 participe à la politique interministérielle de l’État en faveur de l’Outre-mer à travers le fonds national d’aménagement et de développement du territoire (FNADT). Les dossiers sont suivis par le CGET qui délègue ensuite les crédits aux préfets de région.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer DPT 35 -->
 
 Plus précisément, la direction du développement des capacités des territoires est en charge des dispositifs cités précédemment.
 
@@ -1026,7 +998,6 @@ La stratégie retenue porte essentiellement sur les points suivants :
 - la création de valeur ajoutée locale par des activités de transformation fermières, artisanales ou industrielles.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Ces orientations stratégiques s'appuient également sur les interventions du Fonds européen agricole de garantie (FEAGA) (Programme d'options spécifiques pour l’éloignement et les spécificités de l’Outre-mer – POSEI).
 
@@ -1067,7 +1038,6 @@ Les rhums traditionnels des DOM bénéficient d'un dispositif fiscal dérogatoir
 - la décision de la Commission européenne, en date du 16 septembre 2014, qui valide la compatibilité de l’aide avec le TFUE.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer DPT 37 -->
 
 Ces politiques sont complétées par celles mises en œuvre au titre du deuxième pilier de la Politique agricole commune (PAC) (FEADER), par les programmes de développement rural spécifiques à chacun des départements d’Outre-mer. A ce titre, les crédits du BOP 149 sont également en partie délégués aux directions de l’alimentation, de l’agriculture et de la forêt (DAAF).
 
@@ -1100,7 +1070,6 @@ Les données budgétaires sont exprimées en M€ et tous titres confondus (T2, 
 Concernant Mayotte, les locaux actuels de la DAAF, mis à disposition par le Conseil départemental (sur deux sites distincts), présentent des risques d’utilisation pour les agents par leur vétusté, le déficit de mise aux normes de sécurité et l’impossibilité de sécuriser les bâtiments en l’état alors que des cambriolages ont déjà eu lieu. Le Conseil départemental, propriétaire des bâtiments, ne souhaitait pas mener les travaux lourds de remise à niveau nécessaires mais souhaitait, par ailleurs, implanter sur ces terrains des logements sociaux. Le projet consiste dans le déménagement de ses services ainsi que d’autres services de l’État (DR ASP, Parc Marin, direction de la Mer Sud Océan Indien (DMSOI), etc.), au sein de la direction de l’environnement de l’aménagement et du logement (DEAL) à M'TSAPERE (commune de Mamoudzou). Ce projet nécessite d’importants travaux pour l’extension de la DEAL.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 A ce stade, le projet est en phase d’étude. Le MAA a délégué en 2017 des crédits à la DAAF de Mayotte afin que cette dernière participe à la phase d’étude menée par la DEAL. L'étude (définition du programme pour la DAAF) n'a pas encore démarré faute d'avoir d'obtenu l’accord de lancement de la part de la DEAL. Concernant l’opération d’extension de la DEAL, des crédits MAA pourraient être mobilisés sur les prochaines années pour participer à la réalisation de ce projet.
 
@@ -1148,7 +1117,6 @@ Le programme 775 permet ainsi aux différents acteurs du développement agricole
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer DPT 39 -->
 
 De manière générale, ce programme vise à conduire des actions de conseil technique auprès de collectifs d'exploitants agricoles pour promouvoir la double performance économique et écologique des exploitations agricoles, ou d'actions thématiques innovantes permettant de lancer des actions rapides de diffusion de l'innovation, ou des   campagnes d'information pour répondre à des situations d'urgence. Ce type d'actions peut être particulièrement utile   sur des thématiques d'actualité nécessitant la mise en place de réponses rapides.
 
@@ -1187,7 +1155,6 @@ Les chambres régionales et territoriales des comptes ultramarines sont dotées 
 Les principales dépenses financées en 2017 concernent l’immobilier (baux et maintenance des bâtiments) ainsi que les transports et déplacements (missions effectuées par les personnels de contrôle et frais de changement de résidence des agents mutés). Il n’y a pas eu de dépense sur les titres 5 et 6.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 #### CONSEIL ECONOMIQUE, SOCIAL ET ENVIRONNEMENTAL (126)
 
@@ -1236,7 +1203,6 @@ Axe 1 : Développer l’emploi, la production et l’investissement outre-mer
 La douane joue un rôle essentiel dans la collecte des recettes des collectivités d’outre-mer. Ainsi, elle perçoit l’octroi de mer dont le produit, qui s’élève à 1,3 milliard d’euros en 2017, abonde le budget des collectivités territoriales des départements d’outre-mer (DOM).La nature même de l’imposition de l’octroi de mer est de favoriser la production locale dans la mesure où elle repose sur un système de différentiel de taxation entre les importations et la production locale de produits équivalents.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer DPT 41 -->
 
 La nouvelle application informatique dédiée à la gestion de l’octroi de mer interne (DOMINO), qui vise à moderniser le processus déclaratif pour les opérateurs et à sécuriser la recette, devrait permettre la télédéclaration par les opérateurs à partir de 2019.
 
@@ -1277,7 +1243,6 @@ Les effectifs déployés en outre-mer par la DGDDI ont été maintenus en 2017 p
 Le programme « Gestion fiscale et financière de l’État et du secteur public local » regroupe les moyens consacrés aux opérations de recette (assiette, recouvrement et contrôle) de l’État et des collectivités territoriales, au paiement des dépenses publiques et à la tenue des comptes publics.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 La mise en œuvre de ce programme relève de la direction générale des finances publiques (DGFiP), dont le réseau est un des plus denses des administrations civiles de l’État. Ses missions poursuivent trois objectifs :
 
@@ -1318,7 +1283,6 @@ Pour 2018, l’enveloppe allouée aux directions locales d’outre-mer reste à 
 6S’agissant de la répartition des crédits de titre 2 par action, la méthodologie employée pour le DPT 2019 permet désormais d’afficher une ventilation plus affinée par rapport aux exercices précédents. Il en résulte une baisse du poids de l’action n°09 au profit des actions n°02, n°03 et n°07.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer DPT 43 -->
 
 #### LES INVESTISSEMENTS OUTRE-MER
 
@@ -1359,7 +1323,6 @@ Les prestations fournies par les instituts sont les suivantes :
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 #### EPARGNE (145)
 
@@ -1398,7 +1361,6 @@ Les données budgétaires sont exprimées en euros et tous titres confondus (T2,
 Depuis 2010, les nouveaux engagements au titre de la présente ligne relèvent du programme 123 « Conditions de vie Outre-mer ». Seuls les CP correspondant à des engagements antérieurs à 2010 sont couverts par le programme 110. Ainsi la consommation de CP en 2017 s’est établie à  10,2 M€. La prévision d’exécution 2018 s’établit à 7,8 M€ de CP au titre du programme 110. Pour l’exercice 2019, le besoin de CP à ce titre s’établit à 6,9 M€.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer DPT 45 -->
 
 #### SOLIDARITE A L’EGARD DES PAYS EN DEVELOPPEMENT (209)
 
@@ -1432,7 +1394,6 @@ Précisions méthodologiques
 L'écart entre le taux de croissance de l'effectif salarié des entreprises bénéficiant des exonérations de cotisations sociales patronales spécifiques aux départements d'outre-mer et celui de l'ensemble des entreprises implantées dans ces départements, c'est-a-dire y compris celles ne bénéficiant pas de ces exonérations du fait d'une exposition moindre aux handicaps structurels de ces départements, s'est accentué en 2017 (-0,5) par rapport à 2016 (-0,3), arrêtant la dynamiquepositive initiée à partir de 2014. Au vu de cette réalité et tout en maintenant un objectif de progression régulière, les cibles ont été revues à la baisse, avec une cible actualisée à 0,2 point pour 2018 et 0,4 point en 2019.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 S'agissant du second indicateur, on observe une diminution de l'écart entre le taux de croissance de l'effectif des entreprises bénéficiant des exonérations des cotisations patronales spécifiques aux départements d'outre-mer et celui des entreprises analogues de métropole, passant de 2,3 points en 2016 à 0,5 point en 2017. Face à la baisse du taux de croissance, les cibles ont été réviséeset fixées à 1 point en 2018 et 2 points pour 2019.
 
@@ -1472,7 +1433,6 @@ L’indicateur 2.1 (qui est également indicateur de la mission) mesure l’inse
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer DPT 47 -->
 
 Précisions méthodologiques
 
@@ -1495,7 +1455,6 @@ Considérant les résultats des dernières années, la prévision du taux d'inse
 Concernant le taux de sorties anticipées (sous-indicateur 2.1.2), il atteint pour la première fois en 2017 un niveau inférieur à 12% avec un résultat de 11,3% qui s'avère très satisfaisant. L'attrition négative reste contenue mais sous forte tension, dans un contexte de concurrence des dispositifs proposés aux jeunes dans les départements d'outre-mer, mais également en raison d'un taux d'encadrement qui s'est encore affaibli en 2017. L'indicateur atteint ainsi un palier etla cible vise désormais la stabilité. Elle est maintenue à 12 %.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 #### INDICATEUR 2.2 Taux d'insertion professionnelle des jeunes ayant bénéficié d'une mesure de formation professionnelle en mobilité, 6 mois après la sortie de la mesure [Programme 138]
 
@@ -1528,7 +1487,6 @@ LADOM doit dès lors poursuivre sa stratégie, développée autourdes quatre axe
 - un suivi accru des situations au terme du parcours en mobilité.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer DPT 49 -->
 
 #### OBJECTIF N° 3
 
@@ -1563,7 +1521,6 @@ Précisions méthodologiques
 Source des données :   ASP/DARES (enquête effectuée par voie postale auprès de tous les salariés sortant de contrats aidés au cours de l’année, 6 mois après leur sortie). Pour tenir compte du taux de non-réponse à l’enquête de l’ASP, la DARES procède à un traitement statistique de la non- réponse.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Mode de calcul :
 
@@ -1598,7 +1555,6 @@ La formation professionnelle par la voie de l’alternance présente des statist
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer DPT 51 -->
 
 <!-- tableau id=p051-t114 pages=51 -->
 | Taux d’insertion dans l’emploi des salariés ayant bénéficié d'un contrat d’apprentissage - Mayotte | Unité › % | 2016 Réalisation | 2017 Réalisation | 2018 Prévision DPT 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
@@ -1627,7 +1583,6 @@ La loi « pour la liberté de choisir son avenir professionnel » comprend des m
 Ces mesures permettent d’envisager des prévisions plus favorables de la réalisation des indicateurs.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 #### INDICATEUR 4.2 Taux d'insertion dans l'emploi des salariés ayant bénéficié d'un contrat de professionnalisation (par tranche d'âge de : -26 ans, 26-45 ans, +45 ans) [Programme 103]
 
@@ -1661,7 +1616,6 @@ L’indicateur relatif à l’année n concerne les sortants de l’année n. À
 La loi du 5 septembre 2018 pour la liberté de choisir son avenir professionnel prévoit la mise en place d’une expérimentation relative aux contrats de professionnalisation qui doit permettre aux entreprises et aux opérateurs de compétences (les financeurs du contrat) de définir ensemble et en lien avec le salarié, les compétences à acquérir dans le cadre du contrat de professionnalisation. Cette expérimentation doit permettre de créer des parcours en alternance plus individualisés et au plus près des besoins réels et propres de l’entreprise. Dans cette optique, il peut être envisagé que les entreprises recrutant des personnes en contrat de professionnalisation expérimental embauchent davantage les personnes une fois le contrat de professionnalisation terminé. Par ailleurs, le projet de loi prévoit de porter à trois ans, eu lieu de 24 mois, la possibilité d’allongement du contrat de professionnalisation pour certains publics éloignés de l’emploi tels que les jeunes qui sortent de l’enseignement secondaire sans qualification, les demandeurs d’emploi longue durée, ou les bénéficiaires du RSA. Cet allongement devrait permettre d’ouvrir le contrat de professionnalisation à des qualifications supérieures à 24 mois qui jusqu’alors ne pouvaient pas être réalisées en contrat de professionnalisation. Cette mesure devrait avoir un effet positif sur l’insertion dans l’emploi. Cependant, les effets de la réforme devraient se ressentir au cours de l’année 2020. C’est pour cette raison que la prévision du taux d’insertion, déjà élevé, reste stable sur l’année 2019.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer DPT 53 -->
 
 #### AXE 2 : OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER
 
@@ -1708,7 +1662,6 @@ L’enseignement universitaire relève de la compétence de l’État pour l’e
 \1. l’université des Antilles ; 2. l’université de Guyane ; 3. l’université de la Réunion ; 4. l’université de Nouvelle-Calédonie ; 5. l’université de Polynésie française.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Mayotte dispose d’un Centre universitaire de formation et de recherche.
 
@@ -1735,7 +1688,6 @@ Aussi,  contribuent à ce deuxième axe quatorze programmes relevant de 5 missio
 #### L’axe 2 mobilise ainsi 6 objectifs assortis de 6 indicateurs.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer DPT 55 -->
 
 #### CONDITIONS DE VIE OUTRE-MER (123)
 
@@ -1783,7 +1735,6 @@ Trois des huit actions du programme 123 contribuent à l'axe 2 « offrir une vé
 - Le fonds de continuité territoriale finance, sous condition de ressources, les aides de continuité territoriale de l’État et en particulier les aides destinées aux personnes en formation initiale et en formation professionnelle en mobilité.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 L’aide a la continuité territoriale (ACT) finance une partie des titres de transport des personnes résidant outre-mer entre leur collectivité de résidence et le territoire métropolitain. Elle comporte également un volet funéraire permettant la contribution au financement du transport du corps et de certains proches du défunt. Enfin, elle peut également venir abonder les aides régionalesversées aux particuliers pour les déplacementsaériensintérieurs en raison de difficultés particulièresd’accès comme en Guyane.
 
@@ -1816,7 +1767,6 @@ Les fonds d’échanges à but éducatif, culturel et sportif: à destination de
 Concernant l’action n°04 « Sanitaire, social, culture, jeunesse et sports », le ministère  des outre-mer apporte son soutien aux associations œuvrant dans les champs de la prévention sanitaire et de la lutte contre les discriminations liées au genre. Il participe également au financement du Plan national de lutte contre le VIH/SIDA et autres maladies sexuellement transmissibles. En outre, il contribue au financement de grandes manifestations sportives ultramarines ou s’inscrivant dans l’environnement géographique des collectivités d’outre-mer et à des actions éducatives favorisant l’autonomie, la citoyenneté et l’insertion des jeunes, pour des actions structurantes.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer DPT 57 -->
 
 Ainsi, en 2017,  64 projets ont été soutenus dans le champ de la jeunesse et des sports pour un montant de  560 500 € versés aux associations ultra-marines sur ces thématiques. A titre d’exemple, dans le secteur du sport :
 
@@ -1851,7 +1801,6 @@ Enfin, s’agissant de l’action n°06 «  Collectivités territoriales », au 
 [^7]: 7 Accord de Guyane du 21 avril 2017 - Protocole « Pou Lagwiyann dékolé » paru au journal officiel du 2 mai 2017.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 #### EMPLOI OUTRE-MER (138)
 
@@ -1889,7 +1838,6 @@ Précisions méthodologiques :Les données budgétaires sont exprimés en euros 
 [^9]: 9 Source : Eurostat
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer DPT 59 -->
 
 #### ACTIONS SUR LESQUELLES LES CRÉDITS SONT IMPUTÉS
 
@@ -1924,7 +1872,6 @@ Parmi les dispositifs en faveur de l’inclusion sociale des jeunes ultramarins,
 [^10]: 10 Unique opérateur du ministère des Outre-mer, LADOM est un établissement public administratif depuis le 1 er janvier 2016,
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Le Service militaire adapté (SMA) est un dispositif militaire d’insertion socioprofessionnelle au profit des jeunes femmes (27%) et hommes de 18 à 25 ans éloignés de l’emploi et résidant dans les outre-mer. Sa mission prioritaire vise à développer l’employabilité de 6000 jeunes volontaires par an en leur faisant acquérir des compétences professionnelles, des compétences sociales et en leur offrant un accompagnement socio-éducatif complet, en régime d’internat. Ainsi, le SMA assure la délicate adéquation entre l’accomplissement personnel des jeunes volontaires et les besoins des entreprises d’outre-mer et de l’hexagone. Le SMA constitue, de part son héritage et son engagement au profit des jeunes et de l’emploi, une composante unique et majeure du dispositif d’insertion dans les départements et collectivités d’outre-mer. Il est aussi de part son action dans le suivi médical, psychologique, social et physique des jeunes, un acteur dimensionnant de la santé publique dans les territoires. Dans ce contexte, les sept unités du SMA accueillent, forment et accompagnent les volontaires dans un cadre militaire structurant centré sur l’acquisition d’une autonomie et d’une responsabilité citoyennes concrétisées par un emploi ou une sortie positive. Cette formation globale, d’une durée moyenne de 10 mois, repose sur les règles de vie et de discipline militaires, renforcées par un accompagnement socio-éducatif permanent et un suivi individualisé de chaque volontaire. Dans ce domaine, la lutte pour sortir les jeunes de l’illettrisme (38% d’illettrés en 2016) est une absolue priorité. En 2017, 6010 volontaires de 18 à 25 ans auront été accueillis par le SMA, concrétisant ainsi le doublement de ses effectifs décidé en 2010, soit 3 000 jeunes de plus. Pour cela, plusieurs modes d’action ont été simultanément mis en œuvre :
 
@@ -1953,7 +1900,6 @@ Le programme « Enseignement privé du premier et du second degré » (139) regr
 Le programme 139 contribue  à l’axe 2 « offrir une véritable égalité des chances à la jeunesse d’outre-mer ».
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer DPT 61 -->
 
 <!-- tableau id=p061-t147 pages=61 -->
 - **Titre** : CONTRIBUTION DU PROGRAMME A LA POLITIQUE TRANSVERSALE D’OUTRE-MER
@@ -1986,7 +1932,6 @@ La mise en œuvre du programme, placé sous la responsabilité du directeur des 
 Ce programme regroupe l’ensemble des moyens affectés aux actions mises en place par l’État au profit des élèves des écoles maternelles et primaires publiques, qui relèvent de sa responsabilité dans le cadre décentralisé de la République. Le programme 140 participe à la mise en œuvre de l’axe 2 du document de politique transversale « Offrir une véritable égalité des chances à la jeunesse Outre-mer ».
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 <!-- tableau id=p062-t149 pages=62 -->
 - **Titre** : CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE OUTRE-MER
@@ -2011,7 +1956,6 @@ En éducation prioritaire, le dédoublement des classes engagé à la rentrée s
 Afin de renforcer les compétences professionnelles des enseignants du premier degré, un concours de recrutement de professeurs des écoles a été mis en place en 2017, avec succès pour le recrutement de mahorais. Des mesures de revalorisation de la carrière des instituteurs d’État recrutés à Mayotte (IERM) ont, en outre, été prises pour la période 2017-2019 (promotions dans le corps des professeurs des écoles par liste d’aptitude et au titre du concours interne).
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer DPT 63 -->
 
 #### LE PLAN D'URGENCE EN FAVEUR DE LA GUYANE
 
@@ -2042,7 +1986,6 @@ Cette organisation déconcentrée se retrouve dans chacune des collectivités d�
 Ce programme regroupe l’ensemble des moyens affectés par l’État à l’exercice des compétences maintenues à sa charge en matière d’équipement et de fonctionnement des collèges et des lycées publics implantés outre-mer depuis l’intervention de la décentralisation. A ce titre, il contribue à l’axe 2 du document de politique transversale «Offrir une véritable égalité des chances à la jeunesse outre-mer ».
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 <!-- tableau id=p064-t149 pages=64 -->
 - **Titre** : CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE OUTRE-MER
@@ -2067,7 +2010,6 @@ Le fonctionnement du système éducatif dans le second degré est identique dans
 A Mayotte, les moyens ont été renforcés pour assurer un service de qualité, notamment par le renforcement des moyens destinés à la formation, et pour affermir l’attractivité du territoire (mouvement spécifique pour les enseignants détenant la certification Français Langue Seconde, droit au retour dans le département ou l’académie d’origine). La Polynésie française et la Nouvelle-Calédonie ont fait le choix d’adapter les principes d’une réforme du collège. Elle s’est concrétisée dans la Charte de l’éducation en Polynésie française avec une mise en place dès 2016. En Nouvelle-Calédonie, cette réforme est déployée à la rentrée scolaire de février 2018 et fait l’objet d’un soutien de l’État à hauteur de 28 000 € par an sur trois ans (2017-2019) destinés à la formation continue des personnels enseignants. L’accompagnement par l’État du projet éducatif de la Nouvelle-Calédonie a également fait l’objet de l’attribution d’emplois (5 postes en 2017, 5 postes en 2018) destinés au développement de l’identité de l’école calédonienne par l’apport d’un enseignement des fondamentaux de la culture et de la langue kanak. Par ailleurs, un certificat d’aptitude au professorat du second degré (CAPES) de langues kanak sera créé en 2020.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer DPT 65 -->
 
 Pour la première fois à la session 2017, les épreuves écrites des baccalauréats général et technologique passées par les candidats de Nouvelle-Calédonie ont été corrigées en Nouvelle-Calédonie permettant ainsi une reconquête du temps scolaire du mois de décembre pour les élèves.
 
@@ -2102,7 +2044,6 @@ Les conditions de vie de l’élève à l’école ont une importance majeure po
 Depuis la rentrée des vacances d’automne 2017, l’aide aux devoirs (« devoirs faits ») a permis aux collégiens qui le souhaitaient ou qui ont été identifiés par les équipes éducatives de bénéficier d’études accompagnées après la classe.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Les internats de la réussite ont pour objectif d’offrir les conditions nécessaires à la réussite éducative de tous les internes. Leurs actions reposent sur un projet pédagogique et éducatif de qualité. Une circulaire n° 2016-076 du 18 mai 2016 avec son annexe (et le référentiel des internats) rappelle les orientations nationales. La mobilisation des équipes autour du projet pédagogique et éducatif de l’internat, l’organisation des activités, ainsi que la qualité des relations entre les acteurs concernés apparaissent ainsi essentielles pour favoriser la réussite scolaire et la socialisation des élèves. Les orientations nationales devraient être renforcées en septembre 2018 avec la remise d’un rapport conjoint (inspection générale et président d’un conseil départemental) et de ses conclusions. Pour mettre en œuvre cette politique, deux programmes d’investissement d’avenir (programme 324 et programme 408), dits « PIA1 » et « PIA 2 » ont permis de financer la création ou la réhabilitation lourdes d’internats dans les territoires ultramarins, lesquels ont été définis comme prioritaires par l’appel à projets publié le 11 mars 2015 au Journal officiel. A ce titre, les académies de Martinique et de  Guadeloupe ont bénéficié du financement de 154 places pour la première et de 400 places pour la seconde.  Afin de prendre en compte les besoins particulièrement importants recensés à Mayotte, les deux projets de Kaweni et Longoni sont financés à hauteur de 100 %, au lieu des 50 % habituels, pour un total de 300 places. Un troisième projet d’internat dulycée agricole de Coconi a pu également bénéficier d’une subvention 100 % État après la décision favorable des membres du comité de pilotage du 11 juin 2018 (5 M€).
 
@@ -2115,7 +2056,6 @@ Enfin, l’ouverture des établissements scolaires sur leur environnement géogr
 L’outre-mer a été définie comme priorité territoriale en termes de contrats aidés. Les collectivités d’outre-mer (Guadeloupe, Guyane, La Réunion, Martinique, Mayotte) ont ainsi bénéficié d’un traitement particulier. En 2018, après LA transformation de contrats aidés en AESH (accompagnants d'élèves en situation de handicap) comme dans les autres académies, le contingent Éducation nationale de contrats aidés destinés à la vie scolaire a été maintenu à 1 500 comme en 2017.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer DPT 67 -->
 
 #### LE PLAN D'ACTION EN FAVEUR DE MAYOTTE
 
@@ -2154,7 +2094,6 @@ Le programme comptait 1 565,50 ETP (dont 19 mis à disposition par l’Etat dans
 Des actions spécifiques aux départements et collectivités d'outre-mer relèvent de ce programme et concernent l'action n°08 « logistique, système d'information, immobilier » - sous-action 2 « logistique et systèmes d’information », sous-action 3 « immobilier (services administratifs) » et sous-action 4 « immobilier (établissements scolaires) » - et l'action n°10 « transports scolaires ».
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 #### LES INVESTISSEMENTS STRUCTURANTS DU PROGRAMME OUTRE-MER
 
@@ -2187,7 +2126,6 @@ Des modifications de programmation sont susceptibles d’intervenir en lien avec
 Le transfert de compétences au profit de la Nouvelle-Calédonie a pris effet le 1er janvier 2012. Les investissements à réaliser dans les lycées existants sont désormais assurés par le territoire. En revanche, dans le cadre de la loi organique du 3 août 2009, l'État doit assurer le financement des opérations de construction des lycées de Pouembout (province nord) et de Mont-Dore (province sud) dont le coût est estimé à 95 M€ pour les deux lycées, y compris le premier équipement et l’équipement pédagogique. Les crédits 2016, 2017, 2018 et 2019 sont donc consacrés à ces deux opérations. Les deux établissements ont été livrés à la rentrée 2018 après des ouvertures par tranches successives.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer DPT 69 -->
 
 #### Saint-Pierre-et-Miquelon :
 
@@ -2231,7 +2169,6 @@ Dans le cadre du plan d’urgence en faveur de la Guyane 6 emplois ont été dé
 - aux services administratifs en EPLE.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 #### ACTIONS EN FAVEUR DES ÎLES DE SAINT-BARTHÉLEMY ET SAINT-MARTIN APRÈS LE PASSAGE DE L'OURAGAN IRMA
 
@@ -2258,7 +2195,6 @@ Sur l’ensemble des opérateurs relevant de l’enseignement scolaire, 4 interv
 Ainsi, le réseau CANOPE regroupe le Centre national de documentation pédagogique (CNDP) et les 30 Centres régionaux de documentation pédagogique (CRDP), dont 4 CRDP implantés en Outre-mer. Ces établissements publics sont situés en Guadeloupe, Guyane, Martinique et Réunion. Ils assurent, au niveau académique, les missions prévues par l’article D 314-70 et suivants du Code de l’éducation notamment dans le domaine de l’édition, de la production et du développement des ressources éducatives, dans tous les domaines de l’éducation. Ils sont chargés d’en favoriser l’usage, en France et à l’étranger. Ils contribuent également au développement et à la promotion des technologies de l’information et de la communication en matière éducative (TICE) et de l’éducation artistique et de l’action culturelle.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer DPT 71 -->
 
 Par ailleurs, l’Office national d’information sur les enseignements et les professions (ONISEP) comporte 4 délégations régionales (DRONISEP), placées auprès des académies de la Guadeloupe (4 ETP), de la Guyane (2 ETP), de la Martinique (6 ETP) et de la Réunion (5,5 ETP) dont les emplois sont sous plafond de l’opérateur et les agents sont rémunérés par l’établissement. Les DRONISEP sont chargées, outre de diffuser l’information sur les enseignements et les professions, en partenariat avec les centres chargés de l’information et de l’orientation, d’élaborer la documentation propre à chaque académie d’Outre-mer.
 
@@ -2288,7 +2224,6 @@ PRÉSENTATION DU PROGRAMME CONCOURANT A LA POLITIQUE TRANSVERSALE
 Les 18 écoles supérieures publiques et privées de l’Hexagone accueillent chaque année des étudiants originaires des départements et collectivités d’outre-mer. Les établissements publics d'enseignement supérieur agricole ont ainsi accueilli, en 2016-2017, 111 étudiants ultramarins (dont 2 futurs paysagistes, 36 futurs vétérinaires et 73 futurs ingénieurs), ce qui représente 1% des effectifs des écoles. Ces étudiants sont originaires de l'océan Indien (67 étudiants), de l'arc Antilles-Guyane (28 étudiants), de Nouvelle-Calédonie (9 étudiants) et de Polynésie (6 étudiants). Compte tenu des coûts unitaires de formation calculés pour la part État de chaque formation, la contribution globale 2017 du programme 142 s’est élevée à 1 665 470 € (en baisse de 150 000 €, en raison de 23 étudiant en moins).
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 D’autres écoles proposent également des modules de formation en lien avec les spécificités des territoires ultramarins. Une antenne d’« Agroparistech » fonctionne à Kourou, en Guyane, et accueille des doctorants sur la thématique de la forêt tropicale, ainsi que des ingénieurs en formation pour un module d’initiation à la biologie tropicale.
 
@@ -2323,7 +2258,6 @@ Les établissements d’enseignement technique agricole dispensent des formation
 Des options spécifiques existent, en particulier au niveau du brevet de technicien supérieur agricole (BTSA) avec l’option « Développement de l’agriculture en régions chaudes (DARC) » et au niveau du certificat d’aptitude professionnelle agricole (CAPA) « Agricultures des régions chaudes (ARC) », rénovés avec la prise en compte de l’agro-écologie respectivement en 2014 et 2015.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer DPT 73 -->
 
 Pour le baccalauréat professionnel, l’adaptation de la formation se fait au travers des enseignements d’initiative locale (EIL) et des modules d’approfondissement professionnel (MAP).
 
@@ -2379,7 +2313,6 @@ Enfin, dans le secteur pacifique les collectivités d'outre-mer (Polynésie fran
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 <!-- tableau id=p074-t153 pages=74 -->
 - **Titre** : Effectifs de boursiers du secondaire (année scolaire 2017-2018) :
@@ -2414,7 +2347,6 @@ Le programme 150 rassemble l’intégralité des moyens (crédits et emplois) co
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer DPT 75 -->
 
 ##### A) PLAN D’URGENCE EN FAVEUR DE LA GUYANE
 
@@ -2441,7 +2373,6 @@ L’attractivité de l’UA repose sur un accroissement de ses interactions avec
 Le centre universitaire de formation et de recherche de Mayotte (CUFR) a pour fonction de dispenser en formation initiale un enseignement supérieur généraliste et professionnel adapté aux spécificités locales et d’assurer des missions de formation continue. Les diplômes nationaux auxquels il prépare sont délivrés par des universités partenaires dans des conditions fixées par convention. Le CUFR de Mayotte est aujourd’hui lié à quatre universités métropolitaines : Aix-Marseille, Montpellier, Nîmes et Rouen.  A la rentrée 2017, cet établissement a accueilli 1 171 étudiants. La question de la formation des enseignants se pose avec une acuité particulière dans un département où 43,1% de la population totale est scolarisée. Dans ce contexte, l’université de La Réunion et le CUFR de Mayotte se sont engagés dans une logique partenariale afin de répondre à cet enjeu crucial. Ce partenariat s’est matérialisé par l’ouverture à Mayotte d’une antenne de l’École supérieure du professorat et de l’éducation (ESPE) de La Réunion à la rentrée 2017. Elle a accueilli, lors de cette rentrée 129 étudiants (119 étudiants en master 1 et 10 étudiants en DU). Cette formation sera complétée à la rentrée 2018 par l’ouverture d’un master 2. En 2017, 8 emplois nouveaux ont été attribués par le ministère de l’enseignement supérieur, de la recherche et de l’innovation (MESRI) au CUFR de Mayotte au titre du rééquilibrage des dotations, Par ailleurs, 6 emplois ont été créés à l’université de La Réunion à destination de l’antenne mahoraise de son ESPE afin d’accompagner son ouverture. Pour l’année 2018, Il a été décidé d’accorder à l’établissement 14 nouvelles créations d’emplois : 6 postes afin de répondre aux besoins exprimés dans les licences de droit, sciences de la vie et administration économique et sociale (AES), ainsi que 8 postes permettant la poursuite du développement de l’antenne de l’ESPÉ et l’accueil des étudiants en master 2 lors de la rentrée prochaine. Enfin, un support d’administrateur de l’éducation nationale, de l’enseignement supérieur et de la recherche (AENESR) a été accordé pour la rentrée 2018 afin de faciliter le recrutement d’un directeur général des services (DGS).
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ##### LES INVESTISSEMENTS STRUCTURANTS DU PROGRAMME OUTRE-MER
 
@@ -2491,7 +2422,6 @@ Les universités ultra-marines sont partenaires des actions ci-dessus souvent pa
 Les principaux opérateurs du programme « Formations supérieures et recherche universitaire » sont les établissements publics à caractère scientifique, culturel et professionnel (EPSCP). Il existe 5 universités françaises d’Outre-Mer, opérateurs du programme 150 : l’université des Antilles, l’université de Guyane, l’université de Nouvelle-
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer DPT 77 -->
 
 Calédonie, l’université de Polynésie française et l’université de la Réunion. Mayotte dispose d’un Centre universitaire de formation et de recherche. L’outil principal de pilotage des opérateurs est le contrat pluriannuel passé avec l’État. Il précise les objectifs et les engagements des parties. Des indicateurs associés et des jalons permettent d’en suivre la réalisation.
 
@@ -2543,7 +2473,6 @@ Explication méthodologique de la valeur ajoutée : Chaque université possède 
 - sexe
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 - âge au baccalauréat (4 modalités: à l’heure ou en avance, en retard d’un an, en retard de plus d’un an, non bachelier)
 
@@ -2579,7 +2508,6 @@ Les étudiants ultramarins bénéficient de l’ensemble des aides accordées au
 - ou indirectes : logement et restauration, compétences assurées par le réseau des œuvres universitaires (Centre National des Œuvres Universitaires et Scolaires (CNOUS) et Centres Régionaux des Œuvres Universitaires et Scolaires (CROUS)).
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer DPT 79 -->
 
 #### LES INVESTISSEMENTS STRUCTURANTS DU PROGRAMME OUTRE-MER
 
@@ -2608,7 +2536,6 @@ Les bourses sont essentiellement gérées par les CROUS. Pour les Antilles et la
 Le programme Sport intervient sur l'axe 2 « Offrir une véritable égalité des chances à la Jeunesse Outre-mer » et l'axe 4 « Améliorer les conditions de vie des citoyens Outre-mer ». Sa présentation est détaillée dans l'axe 4.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 #### JEUNESSE ET VIE ASSOCIATIVE (163)
 
@@ -2642,7 +2569,6 @@ Les politiques de jeunesse ont vocation à être co-construites avec les jeunes 
 Le conseil d’orientation des politiques de jeunesse (COJ) a été installé en janvier 2017. Cette instance est consultée sur les politiques de jeunesse afin de les évaluer et de les faire évoluer en fonction des difficultés et des aspirations des jeunes. Par ailleurs, le gouvernement a créé, au sein du Programme investissements d'avenir (PIA), une action intitulée : « Projets innovants en faveur de la jeunesse ». L’agence nationale pour la rénovation urbaine (ANRU) en est l’opérateur par la convention et la direction de la jeunesse de l’éducation populaire et de la vie associative (DJEPVA)
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer DPT 81 -->
 
 assure la présidence du comité de pilotage de l’action. 54 M€ ont été dédiés au développement de projets par le biais d’un appel à projets publié entre février 2015 et juillet 2016.
 
@@ -2679,7 +2605,6 @@ Ce dernier appel à projets, d’un montant global de 3 M€ (dont 20 % maximum 
 Enfin les territoires ultramarins sont également éligibles à tous les autres appels à projets lancés par le FEJ et certains des projets retenus y ont été mis en œuvre : aide à l’obtention du permis de conduire, revenu contractualisé d’autonomie et plates-formes d’appui aux décrocheurs notamment. Ce sont ainsi 59 autres projets ultramarins qui ont pu être financés grâce au FEJ.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Le FEJ s’investit dans la production de publications capitalisant les enseignements issus des expérimentations notamment un numéro de l’institut national de la jeunesse et de l’éducation populaire, analyses et synthèses de juin 2018, portant sur les leviers pour lutter contre l’illettrisme des jeunes ultramarins.
 
@@ -2714,7 +2639,6 @@ Les objectifs de la JDC sont la promotion de l’esprit de défense et de citoye
 [^11]: 11 La donnée a évolué par rapport à 2015. Sont comptabilisés ici l’ensemble des volontaires ayant débuté une mission de service civique dans les territoires d’Outre-mer entre 1er janvier et le 31 décembre 2017. La donnée 2015 prenait uniquement en compte les volontaires dont l’organisme financé se situait sur ces territoires, excluant ainsi une partie des volontaires.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer DPT 83 -->
 
 La JDC contribue également à la lutte contre l’illettrisme (par le biais de tests de maîtrise de la langue française) ainsi qu’à l’orientation des jeunes en difficulté vers les dispositifs d’insertion des missions locales, de l’éducation nationale et du service militaire adapté (SMA12). En 2017, 14 766 jeunes ultramarins (c’est-à-dire 35,6% des jeunes ultramarins ayant réalisé leur JDC) ont ainsi été détectés en difficulté de lecture. Grâce à un partenariat de la direction du service national et de la jeunesse (DSNJ) avec l’éducation nationale, ces jeunes font l’objet d’un suivi spécifique au sein des établissements scolaires dont ils relèvent.
 
@@ -2739,7 +2663,6 @@ Les activités langagières en langues vivantes étrangères et régionales en C
 12Le service militaire adapté relève du programme 138 « Emploi outre-mer » de la mission outre-mer.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Pour favoriser la mise en œuvre d'un enseignement explicite, structuré et progressif, les programmes de français, de mathématiques et d’éducation morale et civique, ont été ajustés et des repères de progressivité annuels, ainsi que des recommandations pédagogiques, ont été mis à disposition des enseignants. Les évaluations en français et en mathématiques que tous les élèves de CP et de CE1 passent en début d'année scolaire, dans le cadre d'un protocole national ainsi que le bilan intermédiaire à mi-parcours du CP, permettent aux enseignants de ces classes de mettre en place les dispositifs et méthodes pédagogiques les plus efficaces pour amener chacun de leurs élèves, selon leurs besoins, à progresser.
 
@@ -2777,7 +2700,6 @@ Champ : enseignement public, France métropolitaine + DOM. Mode de calcul :
 L’application du décret n° 2014-1377 du 18 novembre 2014 relatif au suivi et à l’accompagnement pédagogique des élèves a entraîné une accélération de la diminution du taux de redoublement du CP au CM2, conduisant de manière mécanique à une réduction de « la proportion d’élèves entrant en sixième avec au moins un an de retard ». Cette baisse tendancielle est confortée par la mise en œuvre du décret n° 2018-119 du 20 février 2018 relatif au redoublement qui prévoit le renforcement des dispositifs d’accompagnement pédagogique au sein de la classe pour les élèves rencontrant des difficultés importantes d’apprentissage.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer DPT 85 -->
 
 Par ailleurs, le développement des stages de réussite (en particulier pour les élèves de CM2), la redéfinition des cycles, notamment le cycle 3 « CM1-CM2-sixième », et le renforcement du conseil école-collège constituent de puissants leviers pour favoriser la continuité des apprentissages et renforcer la cohérence éducative entre l’école et le collège. Ces leviers  produisent progressivement leurs effets.
 
@@ -2792,7 +2714,6 @@ Améliorer les résultats en veillant à faire progresser tous les élèves, en 
 La réduction des inégalités passe par un renforcement de l’autonomie des établissements dans l’organisation des enseignements, afin que les équipes pédagogiques puissent tenir compte des besoins des élèves. L’arrêté du 16 juin 2017 a assoupli la réforme du collège, entrée en vigueur à la rentrée 2016. Pour favoriser l’acquisition dessavoirs fondamentaux, lesprogrammes de français, de mathématiques et d’éducation morale et civique ont été ajustés et des repères de progressivité annuels, ainsi que des recommandations pédagogiques, ont été mis à disposition des enseignants. Les évaluations en français et en mathématiques que les élèves de 6e passent en début d'année scolaire, dans le cadre d'un protocole national, permettent aux enseignants d’anticiper sur les attendus de fin de cycle 3 (CM1, CM2, 6e) et de mettre en place les dispositifs et méthodes pédagogiques les plus efficaces pour amener chacun de leurs élèves, selon leurs besoins, à progresser jusqu’à la fin du cycle 4 (5e, 4e, 3e). La maîtrise des savoirs fondamentaux du socle commun de la scolarité obligatoire est attestée par le diplôme national du brevet (DNB). Depuis la session 2018, l’obtention du diplôme est basée à parts égales sur le contrôle continu et sur les cinq épreuves finales (dont quatre écrites). Le travail personnel est important pour la réussite de la scolarité, mais les devoirs peuvent être une source d'inégalités entre les enfants. Gratuit pour les familles, le programme « devoirs faits », engagé à l'automne 2017 au collège, propose aux élèves volontaires, après la classe, un temps d'étude accompagné par des enseignants, des assistants d'éducation, des volontaires du service civique ou des bénévoles associatifs. A partir de la rentrée 2018, à l’entrée en seconde, un test de positionnement permet de faire le point sur les acquis et les difficultés des élèves en langue française et en mathématiques et de proposer des accompagnements personnalisés adaptés aux besoins de chacun. Au lycée, la réforme des enseignements dans la voie générale, à partir de la rentrée 2019, en vue de la réforme du baccalauréat applicable dès la session 2021, permettra de mieux accompagner les lycéens dans la construction de leur parcours et leur choix d’études supérieures, correspondant à leurs appétences et à leurs compétences. A partir de la rentrée 2019, la voie professionnelle sera transformée pour renforcer son attractivité. Elle répond aux besoins de nombreux élèves (un lycéen sur trois est dans un lycée professionnel) d’acquérir des connaissances et compétences dans un cadre concret et participatif, qui les prépare à réussir leur future insertion professionnelle dans des métiers d’avenir et des filières d’excellence. Ces formations seront notamment développées sur des campus des métiers et des qualifications, pour mieux intégrer les évolutions technologiques du monde professionnel.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 La prévention des sorties précoces de formation initiale, encore importantes dans la voie professionnelle, constitue un enjeu majeur pour la cohésion sociale et l'équité du système éducatif. L’institution scolaire et ses partenaires sont mobilisés afin de réduire la proportion de jeunes de 18 à 24 ans sortant de formation initiale sans avoir obtenu au moins un diplôme de niveau V.  Un ensemble de mesures y contribue, notamment :
 
@@ -2821,7 +2742,6 @@ L'enseignement scolaire et l'enseignement supérieur portent conjointement l'obj
 Le troisième alinéa de l'article L.612-3 du Code de l’éducation prévoit, dans une proportion définie au niveau académique, l'accueil de bacheliers technologiques en IUT et celui de bacheliers professionnels dans les sections de techniciens supérieurs.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer DPT 87 -->
 
 La politique d’orientation des lycéens vers l’enseignement supérieur est en outre renforcée par le dispositif qui permet, depuis 2014, à 10 % des bacheliers obtenant les meilleurs résultats dans leur lycée et leur série ou spécialité de baccalauréat général, technologique ou professionnel de pouvoir accéder à une formation de l’enseignement supérieur public où une sélection peut être opérée (STS, IUT, CPGE). Le décret n°2018-563 du 29 juin 2018 précise les modalités de ce dispositif, inscrit dans la loi n° 2018-166 du 8 mars 2018 relative à l'orientation et à la réussite des étudiants.
 
@@ -2862,7 +2782,6 @@ Précisions méthodologiques
 - Systèmes d’information : SISE, SCOLARITÉ et SI OCEAN – examens et concours.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 - Numérateur : 100 x bacheliers de la session N inscrits en formation initiale dans un établissement d’enseignement supérieur public et privé, dans une des quatre filières que sont l’université, l’IUT, une STS ou une CPGE, l'année scolaire N / N+1 ;
 
@@ -2887,7 +2806,6 @@ Les « parcours Avenir » dès le collège, le stage professionnel de cinq jours
 En 2017, un très léger progrès est observé concernant le taux de poursuite dans les 4 filières de l'enseignement supérieur des nouveaux bacheliers issus de familles appartenant à des PCS défavorisées. Pour lutter contre les déterminismes sociaux et l’autocensure, les cordées de la réussite et les parcours d'excellence, qui permettent d'informer les élèves des milieux modestes sur des univers dont ils n'avaient pas connaissance et de mettre en place des systèmes de tutorat par des étudiants, encouragent les élèves des milieux défavorisés à faire des choix de poursuite d'études en fonction de leurs appétences et de leur potentiel. Par ailleurs, le « dispositif pour les meilleurs bacheliers » , mis en œuvre depuis 2014, permet aux meilleurs bacheliers de disposer d’opportunités de poursuite d’études dans une filière de formation sélective de l’enseignement supérieur (article 3 de la loi n° 2018-166 du 8 mars 2018 relative à l'orientation et à la réussite des étudiants). À cet égard, le décret n° 2018-563 du 29 juin 2018 relatif aux modalités d'accès prioritaire dans les formations initiales de l'enseignement supérieur public des meilleurs bacheliers dans chaque série et spécialité de l'examen, dispose que les élèves titulaires d'une mention très bien, bien ou assez-bien qui ont obtenu les meilleurs résultats dans chaque série ou spécialité du baccalauréat bénéficient de ce dispositif dans la limite de 10 % des élèves admis au premier groupe d'épreuves. Ces élèves bénéficient d'un droit d'accès dans les formations de l'enseignement supérieur public où une sélection peut être opérée.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer DPT 89 -->
 
 Le taux de poursuite des bacheliers professionnels vers un BTS connaît une amélioration significative : + 3 points en 2017. L'ouverture de places supplémentaires en BTS et l'accompagnement renforcé des élèves de la voie professionnelle ont pu avoir un impact positif sur cet indicateur. Avec de nouvelles créations de places en BTS au bénéfice des élèves de la voie professionnelle, la progression de cet indicateur devrait se poursuivre à un rythme soutenu d'ici 2020.
 
@@ -2910,7 +2828,6 @@ La mise en place du parcours « santé-accueil-éducation », prévue par le pro
 L'indicateur retenu mesure la « proportion d’élèves des écoles en éducation prioritaire ayant bénéficié d’une visite médicale dans leur 6e année », car le repérage précoce par un médecin des troubles de la santé susceptibles d’entraver la scolarité de l’élève dans les classes élémentaires est particulièrement nécessaire en éducation prioritaire. Les familles sont aussitôt informées des constatations médicales dont il est nécessaire qu’elles aient connaissance pour la préservation de la santé de leurs enfants.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ATTENTION : L'intitulé de l'indicateur et des sous indicateurs ont changé au PAP 2018 (signalé en 2017) « Proportion d'élèves des écoles en éducation prioritaire ayant bénéficié d'une visite médicale dans leur 6ème année » a) élèves des écoles en REP+ b) élèves des écoles en REP
 
@@ -2959,7 +2876,6 @@ Les prévisions actualisées pour 2018 et les prévisions de 2019 sont fixées a
 La première mission de la politique éducative de santé est de participer à la réussite scolaire des élèves, en cherchant à développer leurs compétences psychosociales, ce que le domaine 3 du socle commun, qui concerne la formation de la personne et du citoyen, et la mise en place du parcours éducatif de santé doivent favoriser. La promotion de la santé contribue au bien-être des élèves et à la réduction des inégalités de santé par le développement des démarches de prévention. La visite médicale dans la 6e année de l’enfant, qui permet notamment de repérer les troubles spécifiques des apprentissages, revêt une importance particulière avant l’entrée dans les classes élémentaires.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer DPT 91 -->
 
 La gouvernance de la politique éducative sociale et de santé, à tous les échelons du système éducatif, les missions et les moyens des personnels de santé alloués aux académies, le travail partagé à construire avec les personnels de la protection maternelle et infantile et les professionnels de santé libéraux, dans le cadre de la mise en place du parcours « santé-accueil-éducation » s'inscrivent dans l'objectif gouvernemental de 100 % de visites médicales dans la 6e année de l’enfant.
 
@@ -2995,7 +2911,6 @@ Mode de calcul : le taux de réussite aux examens est le rapport entre le nombre
 L’enseignement technique agricole a présenté au total 1247 élèves aux quatre niveaux d’examen en 2017 sur l’ensemble des collectivités d’outre-mer. Le contexte socio-économique de ces collectivités, qui se révèle par un taux de boursiers très important (près des 2/3 des élèves), se traduit sur les taux de réussite aux examens, tandis que le relatif faible nombre d’élèves engendre des variations interannuelles importantes des taux de réussite. Dans ce contexte, l’écart avec l’ensemble de la France est maintenu à un faible niveau, de 0 à 5 points selon les années et les niveaux de diplôme (à l’exception du BTSA, qui présente un écart de 23 points avec l’examen national, mais pour une population réduite, moins de 200 élèves). La combinaison de ces deux éléments justifie une cible de deux points inférieure à la cible nationale, soit 82%.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 #### OBJECTIF N° 10
 
@@ -3043,7 +2958,6 @@ Le taux de licenciation par rapport à la population de ces départements d’ou
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer DPT 93 -->
 
 Précisions méthodologiques
 
@@ -3070,7 +2984,6 @@ o    du changement d’items pour le statut des territoires – en effet, l’it
 o    de l’appropriation par les délégués territoriaux et leurs équipes de la nouvelle application informatique OSIRIS – en effet de nombreuses anomalies et erreurs de saisie ont été corrigées entre décembre 2017 et mars 2018.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 #### AXE 3 : GARANTIR LA SÉCURITÉ DES CITOYENS OUTRE-MER
 
@@ -3097,7 +3010,6 @@ La majorité des départements et collectivités d’outre-mer sont soumis à un
 - aide à l’installation de marégraphes et de sismographes.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer DPT 95 -->
 
 L’engagement des moyens de secours intervient le plus souvent dans un cadre zonal ou de coopération régionale, notamment dans le Pacifique ou en Guyane.
 
@@ -3138,7 +3050,6 @@ Aussi, contribuent à ce troisième axe vingt programmes relevant de :
 13Décret n° 2018-241 du 4 avril 2018 portant publication de l’accord entre le Gouvernement de la République française et le Gouvernement de la République fédérative du Brésil relatif à la coopération transfrontalière en matière de secours d’urgence, signé à Paris le 11 décembre 2012.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 \9. Écologie, développement et mobilité  durables ; 10. immigration. 11. Contrôle de la circulation et du stationnement routier.
 
@@ -3179,7 +3090,6 @@ Par ailleurs, le Gouvernement s'est engagé à lutter contre le trafic des stup�
 Enfin, le programme 123 a contribué au déploiement d’un réseau radio numérique aux Antilles, dans le cadre du programme infrastructure nationale partageable des transmissions (INPT), A ce titre, 110 000 € en AE et 510 000 € en CP ont été transférés au profit du programme 152 « Gendarmerie nationale ».
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer DPT 97 -->
 
 L’action n°06 «  Collectivités territoriales », en finançant les actions de défense et de sécurité civile suivantes :
 
@@ -3215,7 +3125,6 @@ Ce programme est composé de 5 actions qui concourent en totalité au DPT Outre-
 Les données budgétaires sont exprimées en euros et tous titres confondus (T2, T3, T5 et T6)
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Les actions 1 et 2 du programme participent à la réalisation de l’axe stratégique n°3 du DPT visant à garantir la sécurité des citoyens outre-mer.
 
@@ -3248,7 +3157,6 @@ Les principales opérations portées par le programme 307 concernent essentielle
 - Assurer la sécurité des personnes et garantir la continuité de service En 2017, la Guadeloupe a bénéficié d’une dotation exceptionnelle de fonctionnement de 400 000€ afin de contribuer à la prise en charge des dépenses engagées par la préfecture pour assurer la sécurité des personnes et garantir la continuité de service. Cette dotation a été consacrée aux frais de transport et de déplacement des renforts, à certaines dépenses d’entretien des bâtiments administratifs et des résidences ainsi qu’à la prise en charge de dépenses de fonctionnement visant à remettre en service les services de la préfecture (mobilier, matériel informatique, fournitures notamment). En 2018, malgré les contraintes de schéma d’emplois pesant sur le programme 307, la Guadeloupe n’a pas été mise à contribution pour réduire ses effectifs. Parallèlement, des hauts fonctionnaires ont été mobilisés en vue d’animer et de coordonner les actions du plan de reconstruction dans les îles de Saint-Barthélémy et de Saint-Martin, mettant en exergue la capacité de coordination ainsi que la réactivité du programme 307 en matière de gestion de crise.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer DPT 99 -->
 
 - Reloger de manière provisoire la préfecture déléguée de Saint-Barthélemy/Saint-Martin Fortement endommagés par l’ouragan Irma, les bâtiments initiaux de la préfecture sont devenus inutilisables, obligeant les services à se replier dans des installations provisoires. À ce jour, les agents de la préfecture déléguée de Saint-Barthélemy/Saint-Martin et des services déconcentrés sont hébergés sur trois sites, dans des conditions précaires d'installation qui ne permettent pas un fonctionnement normal des services. Un relogement est nécessaire dans l'attente de la réalisation d'un projet de reconstruction définitif. Ce relogement provisoire, pour une durée de 2 à 4 ans, doit permettre à l'ensemble des services d’être en capacité de travailler dans des conditions correctes le plus rapidement possible, en particulier avant la prochaine saison cyclonique. Il s’articulera autour de deux sites présentant toutes les garanties de sécurité en cas de cyclone : le bâtiment de l’ex-pôle emploi et la cité administrative 2 composée de 60 modulaires. Le coût global de l’opération est estimé à 3,2 M€ dont 1,15 M€ à la charge du P307 en 2018.
 
@@ -3281,7 +3189,6 @@ Un dispositif territorial adapté à l’outre-mer
 Responsable de l’emploi opérationnel des unités de gendarmerie d’outre-mer, le Commandement de la gendarmerie d’outre-mer (CGOM) incarne la cohérence de la politique nationale de sécurité au-delà des fortes spécificités de chaque territoire. Présente dans tous les départements (DOM) et collectivités d’outre-mer (COM), la gendarmerie s’appuie sur une organisation qui lui permet d’être visible et active sur chacun d'entre eux.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Les neuf commandements de gendarmerie outre-mer (COMGEND - création du Comgend de Wallis et Futuna le 1er juillet 2017) s’articulent en 19 compagnies, 113 brigades territoriales autonomes, 17 communautés de brigades, et diverses unités spécialisées, au sein desquels sont affectés 3 888 personnels militaires et civils (situation au 31 décembre 2017). Le maillage territorial est complété par le renfort permanent de 21 EGM (1 537 militaires), soit le niveau d’engagement leplus élevé depuis plus de 20 ans, comprenant un peloton d’intervention de la garde républicaine (à Saint Martin) et des renforts ponctuels en provenance de métropole (officiers de police judiciaire, mécaniciens, etc.), et de1 273 réservistes.
 
@@ -3304,7 +3211,6 @@ L'année 2017 a été marquée, en zone gendarmerie, par une stabilité des viol
 - la lutte contre la mortalité sur les routes constitue un enjeu. Deux fois plus d’accidents mortels se produisent en outre-mer (4 fois plus en Nouvelle-Calédonie). En 2017, le nombre des accidents corporels a augmenté de 26,4 % (+246 accidents). Certaines règles de comportement sont plus difficiles à faire respecter en outre-mer (le port du casque, le port de la ceinture), les conduites addictives (sous l’emprise de drogue et/ou alcool). Ces comportements sont générateurs de la moitié des accidents mortels. La prévention et la répression contre les facteurs les plus accidentogènes sont au cœur de l’action des gendarmes ultramarins afin que le fort taux de mortalité de ces territoires ne soit pas une fatalité.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 101 DPT -->
 
 Enfin, la gendarmerie poursuit son action afin de limiter les flux criminels susceptibles de déstabiliser l'équilibre social des DOM- COM en intensifiant la lutte contre :
 
@@ -3345,7 +3251,6 @@ En 2017, l’effort porté sur la sécurisation des casernes et la poursuite des
 Pour ces deux plans, les dépenses ont été suivies mais n'ont pas fait l'objet d'une évaluation complète T2 et HT2.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 #### POLICE NATIONALE (P176)
 
@@ -3380,7 +3285,6 @@ Les données budgétaires sont exprimées en euros et tous titres confondus (T2,
 Au 31 décembre 2017 on dénombrait 5 279 effectifs affectés au sein des services de la police nationale en outre-mer. La sécurité publique représente la majeure partie de ces effectifs, avec 3 380 personnels affectés au 1er juin 2018. La police aux frontières regroupait, pour sa part, 1 201 effectifs ultramarins à cette même date.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 103 DPT -->
 
 #### Une action ajustée et coordonnée des services de police, au plus près des populations
 
@@ -3405,7 +3309,6 @@ La « PSQ » implique également de parachever l'adaptation des stratégies de s
 Étant donnée l'importance des synergies opérationnelles pour assurer l'efficacité de l'action policière sur les territoires d'outre-mer, une étude est en cours afin de créer des directions départementales de la police nationale (DDPN) dans trois territoires d'expérimentation. Si l'étude est validée, la mise en œuvre débutera en 2019. Cette structure de commandement inédite vise à donner davantage de cohérence à l'échelon territorial en lui donnant les moyens de mettre en œuvre une politique unique de sécurité, qui puisse répondre à l'ensemble des enjeux des territoires, sous l'autorité du préfet.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 #### Une réponse résolue aux défis soulevés par la criminalité ultramarine
 
@@ -3430,7 +3333,6 @@ En 2017 l'activité des services de la police judiciaire dans la zone Antilles-G
 - DIPJ de Pointe-à-Pitre – antenne de Fort-de-France (Martinique) : 85 affaires, 106 mis en cause dont 28 ont été écroués ; 1 648 324€ d'avoirs criminels ont été saisis ;
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 105 DPT -->
 
 - DIPJ de pointe-à-Pitre – antenne de Cayenne (Guyane) : 347 affaires (+42%), mettant en cause 403 personnes dont 241 ont été écrouées (+31%) ; 125 733€ d'avoirs criminels ont été saisis;
 
@@ -3455,7 +3357,6 @@ Les principaux investissements engagés par le programme 176 police nationale en
 - En Martinique : les travaux de construction d'un nouvel hôtel de police à Fort-de-France, qui ont démarré en janvier 2016. Le coût de l'opération est estimé à 32,9 M€, pour une livraison prévue pour la fin de l'année 2020. Par ailleurs, 82 K€ ont été délégués en 2018 au titre du plan zonal de maintenance immobilière (PZMI) au service administratif et technique de la police nationale (SATPN) de la Martinique. Divers travaux sont également prévus au sein de l'hôtel de police du Lamentin pour accueillir l'OCRTIS et la DZPAF ; le montant estimé de ce projet de réorganisation s'élève actuellement à 280 K€.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 - En Guadeloupe : le relogement du groupe d'intervention régional (GIR) est estimé à 168 K€. La phase d'achèvement des travaux, à hauteur de 39 K€, débutera en septembre 2018 pour une durée d'un mois. La sécurisation de l'hôtel de police Morne Vergain-Les Abymes est également en cours de réalisation, pour un montant de 1,099 M€ et une livraison prévue en 2019. 66 K€ ont été délégués en 2018 au SATPN de la Guadeloupe dans le cadre du PZMI.
 
@@ -3490,7 +3391,6 @@ Le programme 161 « Sécurité civile » porte, au sein de la mission « Sécuri
 Les données budgétaires sont exprimées en euros et tous titres confondus (T2, T3, T5 et T6)
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 107 DPT -->
 
 LES DEPENSES DES MOYENS NATIONAUX DE LA SECURITE CIVILE EN OUTRE-MER.
 
@@ -3513,7 +3413,6 @@ Le ministère des outre-mer contribue à la mise en œuvre de ces actions, en é
 Les principaux investissements programmés concernent la participation du programme 161 aux travaux de complément de l'infrastructure nationale partagée des transmissions. Les projets ANTARES (adaptation nationale des transmissions aux risques et aux secours) et QUARTZ (réseau de communication commun police-gendarmerie) visent une mutualisation et une meilleure interopérabilité des systèmes de communication des forces de sécurité – police, gendarmerie, sécurité civile, services d’aide médicale d’urgence (SAMU) – en donnant accès au même système de communication au sein d’une même zone géographique. Des travaux d’optimisation de la couverture sont en cours dans les Antilles.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 En 2017, le programme de déploiement à Mayotte a été lancé. La contribution du programme 161 est prévue à hauteur de 823 000 € en AE et en CP, qui feront l’objet d’un virement vers le programme 152 au cours de l’année 2018.
 
@@ -3546,7 +3445,6 @@ Des crédits d’extrême urgence ont été versés au bénéfice des victimes d
 Le P161 a donc supporté une large part du coût du déploiement du dispositif de secours et de prise en charge des victimes déployé par l’État.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 109 DPT -->
 
 La dépense directe du P161, évaluée à 34 M€ s’étale sur les années 2017 et 2018.
 
@@ -3579,7 +3477,6 @@ L’insécurité routière dans les DOM diffère de la métropole en raison de c
 La part des usagers vulnérables dans la mortalité routière sur la période 2012-2016 est plus forte qu’en métropole (41 %). Elle varie de 59 % en Guyane à 72 % à La Réunion. Les deux-roues motorisés représentent 37,1 % de la mortalité dans les DOM, contre 22 % en métropole ; les cyclomotoristes y représentent 15 % de la mortalité contre 3,8 % en métropole. La part des motocyclistes parmi les personnes tuées est particulièrement élevée en Martinique (41 %), celle des cyclomotoristes est plus forte en Guyane (22 %). La moitié des deux-roues motorisés (2RM) tués ne portait pas de casque contre seulement 11 % en métropole. Les piétons représentent 23,5 % de la mortalité dans les DOM contre 14,5 % en métropole. Cette part atteint 32,4 % à la Réunion et 34,8 % à Mayotte.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 En outre-mer, les jeunes sont particulièrement touchés par l’insécurité routière. Une des raisons est liée à la démographie. Un tiers de la population des DOM est âgée de moins de 20 ans contre seulement un quart en métropole. La moitié de la population des DOM est âgée de moins de 35 ans, alors qu’en métropole, l’âge médian est proche de 40 ans.
 
@@ -3622,7 +3519,6 @@ Parallèlement aux actions nationales menées sur l’ensemble du territoire (Fr
 - Halte à la prise de risques sur les routes, action portée par l’association des auto-écoles de Polynésie française avec le soutien de la gendarmerie nationale ;
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 111 DPT -->
 
 - Éducation en milieu scolaire ;
 
@@ -3667,7 +3563,6 @@ Le programme « Facilitation et sécurisation des échanges » regroupe l’ense
 - le redressement des comptes publics grâce à un dispositif de recouvrement sécurisé et à la lutte contre les fraudes fiscale et financière.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 La DGDDI contribue à l’action de l’État outre-mer selon deux orientations :
 
@@ -3704,7 +3599,6 @@ La DGDDI investit dans le renouvellement de sa flotte de navires pour conserver 
 À l’issue de la crise qui a touché cette région, la DGDDI a fortement accompagné les entreprises guyanaises lors de la reprise d’activité, en accordant des facilités de paiement des droits et taxes. Ces facilités en faveur de l’économie locale ont consisté en reports de paiement complétés, si nécessaire, par la mise en place de plans de paiement échelonnés.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 113 DPT -->
 
 #### ACTIONS EN FAVEUR DES ÎLES DE SAINT-BARTHÉLEMY ET SAINT-MARTIN APRÈS LE PASSAGE DE L'OURAGAN IRMA
 
@@ -3745,7 +3639,6 @@ Une part des crédits de ce programme porte ainsi sur des immeubles situés Outr
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Les crédits consacrés à la réalisation des contrôles réglementaires (action n° 12) visent à garantir la mise en sécurité des occupants et des visiteurs des immeubles domaniaux.
 
@@ -3778,7 +3671,6 @@ Les services de la mer en outre-mer :
 - une autre direction de la mer Sud Océan Indien (DMSOI) regroupe la Réunion et l’unité territoriale (UT) de Mayotte ;
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 115 DPT -->
 
 - une direction des territoires, de l'alimentation et de la mer (DTAM) a son siège à Saint-Pierre-et-Miquelon ;
 
@@ -3817,7 +3709,6 @@ Le volet enseignement de l’action n°02 « Gens de mer et enseignement maritim
 Acquisition du remplaçant de l’OSIRIS (3,26M€), patrouilleur dans les eaux australes françaises. AE engagées en 2017, les CP sont prévus en 2019.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 #### LES DISPOSITIFS D’INTERVENTION DU PROGRAMME OUTRE-MER
 
@@ -3852,7 +3743,6 @@ A l’interface d’enjeux divers, la particularité du programme réside dans s
 Le programme 181 contribue ainsi à l’axe 3 de la politique transversale, qui vise à garantir la sécurité des citoyens outre-mer. Outre les engagements internationaux et communautaires (directive inondation) qu’il décline, le programme inclut la réalisation d’une série de plans d’action gouvernementaux dont le Plan climat, le Plan séisme Antilles et les plans de prévention des risques technologiques (PPRT). L’élaboration des plans de prévention des risques naturels (PPRN) et les actions réalisées dans les DOM par son opérateur, l’Agence de l’environnement et de la maîtrise de l’énergie (ADEME), participent également de la prévention et de la réduction des risques.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 117 DPT -->
 
 <!-- tableau id=p117-t149 pages=117 -->
 - **Titre** : CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE OUTRE-MER
@@ -3892,7 +3782,6 @@ Pour ce qui concerne le budget de l'ADEME, la mobilisation des crédits dans l'e
 - le « rattrapage structurel déchets » avec en particulier la fin du programme de transfert et de stockage de déchets non dangereux en Guyane dans le cadre de la mise en conformité imposée par l'Union européenne (UE) ;
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 - Le projet CSR (Combustible Solide de Récupération) du Sud de la Réunion ;
 
@@ -3931,7 +3820,6 @@ Les dispositifs d’intervention de l’ADEME en outre-mer sont constitués des 
 - Aide à la réalisation : spécificités outre-mer et Corse pour la thématique « économie circulaire et déchets » ;
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 119 DPT -->
 
 - Fonds chaleur – solaire thermique ;
 
@@ -3958,7 +3846,6 @@ En matière de lutte contre l’immigration irrégulière, l’évolution statut
 Certaines adaptations nécessaires sont réalisées, soit en alignant Mayotte sur le régime appliqué à d’autres collectivités d’outre-mer, soit en instituant des adaptations spécifiques. Par exemple, le dispositif des aides au retour de droit commun (article L. 512-5) n’est pas applicable à Mayotte, tandis que les procédures de recours contre l’obligation de quitter le territoire français sont adaptées du droit commun du CESEDA.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 La loi n° 2016-274 du 7 mars 2016 relative au droit des étrangers en France, publiée le 8 mars 2016, a apporté quelques nouvelles adaptations au cadre légal en vigueur en outre-mer en matière de lutte contre l’immigration irrégulière :
 
@@ -3986,7 +3873,6 @@ S’agissant des crédits dédiés à la garantie de l’exercice du droit d’a
 En ce qui concerne les crédits affectés à la lutte contre l’immigration irrégulière, ils sont destinés non seulement au fonctionnement hôtelier des centres de rétention administrative (CRA), mais aussi à l’accompagnement social et sanitaire des retenus dans ces centres et à la location de moyens de déplacement terrestre, maritime ou aériens locaux.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 121 DPT -->
 
 SERVICES ET OPÉRATEURS PARTICIPANT À LA MISE EN ŒUVRE DU PROGRAMME
 
@@ -4027,7 +3913,6 @@ Dans l’exercice de ses missions, l’administration pénitentiaire participe e
 Les données budgétaires sont exprimées en euros et tous titres confondus (T2, T3, T5 et T6)
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Les crédits contribuant à la politique transversale outre-mer sont imputés sur trois actions :
 
@@ -4054,7 +3939,6 @@ En 2017, les opérations immobilières menées au titre de la mission « Outre-M
 Pour l’année 2019, le budget consacré à la poursuite des opérations menées par l’APIJ et aux opérations de maintenance des  établissements menées par les services déconcentrés est estimé à 8,65 M€.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 123 DPT -->
 
 Enfin, compte tenu de la vétusté des locaux et des problématiques territoriales, il a été décidé de mettre en place en 2012 un contrat de maintenance pour les établissements des Antilles et de la Guyane afin de les maintenir en état de fonctionnement optimal. Ce contrat a été renouvelé en février 2017 avec le nouveau marché MGD-2016, pour une durée de 7 ans. Le montant annuel de ce nouveau marché est de 3,7 M€ TTC.
 
@@ -4083,7 +3967,6 @@ Avec la création au 1er janvier 2012 de la cour d’appel de Cayenne, les DOM c
 France, Basse-Terre, Saint-Denis, Cayenne) et une chambre d’appel à Mamoudzou (depuis le 1er avril 2011). Les COM comptent deux cours d’appel (Papeete et Nouméa) et un tribunal supérieur d’appel (Saint-Pierre-et-Miquelon), le tribunal supérieur d’appel de Mamoudzou ayant été supprimé le 1er avril 2011 à la suite de la départementalisation de ce territoire. Au total, 73 juridictions rendent la justice dans les DOM-COM. Sur le plan budgétaire, six BOP sur les vingt-et-un que compte le programme 166 sont consacrés aux départements et collectivités d’outre-mer. Jusqu’à fin 2013, le BOP Atlantique regroupait les cours d’appels de Fort-de-France, de Basse-Terre, de Cayenne ainsi que le tribunal supérieur d’appel de Saint-Pierre-et-Miquelon. Compte tenu des spécificités géographiques et culturelles des ressorts de chacune de ces cours d’appel et de leur éloignement les unes par rapport aux autres, l’organisation budgétaire s’est heurtée à diverses difficultés pratiques et a généré un certain nombre de dysfonctionnements.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 En conséquence, depuis le 1er janvier 2014, un BOP a été créé pour chacune des cours d’appel de Basse-Terre et de Cayenne tandis que le BOP Atlantique conserve les UO de la cour d’appel de Fort-de-France et du Tribunal supérieur d’appel de Saint-Pierre-et-Miquelon. Dans la mesure où les autres cours d’appel ultramarines (Nouméa, Papeete, Saint-Denis de la Réunion) sont déjà constituées en BOP, cette décision permet de retrouver une unité de traitement de l’Outre-mer, excepté le maintien de Saint-Pierre-et-Miquelon en UO compte tenu de la modestie de son budget. La procédure d’allocation des ressources aux BOP d’outre-mer s’inscrit dans les processus budgétaires résultant de la mise en œuvre de la LOLF, en tenant compte toutefois des spécificités géographiques, démographiques, législatives et réglementaires propres aux départements et collectivités d’outre-mer. Les BOP concourent d’une part aux actions à vocation opérationnelle :
 
@@ -4104,7 +3987,6 @@ Pour les opérations immobilières gérées en mode déconcentré, les opératio
 - Polynésie française En 2017, 206 K€ complémentaires en AE ont été affectés pour la création du tribunal foncier de Papeete (CFE : 1,71M€) et 505,46 K€ ont été délégués en CP. 165,95 K€ de CP ont été consommés pour l'opération de mise en sûreté de la cour d’appel de Papeete. Par ailleurs, 41,47 K€ en CP ont été consommés pour l'opération de réhabilitation de la section détachée à Uturoa. En 2018, il est prévu d'affecter 211,29 K€ d'AE pour l'opération de réhabilitation de la section détachée à Uturoa (CFE : 315 K€), 164 K€ d'AE complémentaires pour l'opération de création du tribunal foncier de Papeete (CFE : 1,71M€). Enfin, Il est prévu d'affecter 100 K€ d'AE pour financer l’étude de faisabilité du regroupement dans un nouveau bâtiment de services actuellement logés en locations onéreuses (servie administratif régional - SAR, protection judiciaire de la jeunesse - PJJ, service pénitentiaire d’insertion et de probation - SPIP) sur le site de Vaiami à Papeete. Il est prévu de déléguer sur cette UO, 650 K€ de CP pour les opérations mentionnées ci-dessus. En 2019, il est prévu de déléguer 470 K€ de CP afin d’assurer la poursuite des opérations en cours. Il est également prévu d’allouer 17,73 M€ en AE et 0,1 M€ en CP pour l’opération de regroupement dans un nouveau bâtimentde services actuellement logés en locations onéreuses (SAR, PJJ, SPIP) sur le site de Vaiami à Papeete. Cette opération pourrait éventuellement être confiée à l’APIJ,
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 125 DPT -->
 
 - Nouvelle Calédonie En 2017, 1,85M€ en AE ont été affectés pour l'opération de mise en sûreté unique de la cour d’appel de Nouméa. En 2018, Il est prévu de déléguer 100 K€ pour financer l’opération de mise en sûreté mentionnée ci-dessus. Par ailleurs, 1,15M€ d'AE ont été affectés et 283 K€ de CP ont été délégués pour financer la construction du tribunal mixte de commerce pour Nouméa. En 2019, il est prévu de déléguer 1,1 M€ de CP afin d’assurer les derniers paiements de l'opération de mise en sûreté unique de la cour d’appel et la poursuite de la construction du tribunal mixte de commerce de Nouméa.
 
@@ -4117,7 +3999,6 @@ Les principales opérations sont :
 - Palais de Justice de Cayenne L’opération de restructuration et de réhabilitation du TGI de Cayenne a été initiée en 2014. Elle vise à redéployer le TGI dans le palais de justice et à remédier aux désordres mis en évidence par l’étude préalable qui compromettent la pérennité et la sécurité du palais de justice. Ces désordres ont fait l’objet de mesures d’urgence prises dans le cadre de l’opération en 2014 qui ont permis de lever l’avis défavorable de la commission de sécurité incendie. Cette opération importante comprend également des travaux de grosses réparations et intègre une réorganisation. Les travaux de grosses réparations se sont terminés fin 2016. Les travaux relatifs à la réorganisation ont démarré en mars 2017 avec une interruption du 22 mars au 24 avril compte tenu des mouvements sociaux. Leur réception est programmée début 2019. Le CFE est actuellement de 5,43 M€. Il est prévu de le porter à 7,11 M€ (projet de délibération présenté au conseil d’administration (CA) de l’APIJ de septembre 2018) compte tenu des difficultés rencontrées et de travaux complémentaires rendus nécessaires. Il a été délégué en 2017, 1,2 M€ de CP sur cette opération. En 2018, 0,63 M€ d'AE ont été affectés et il est prévu de déléguer 0,99 M€ de CP. Par ailleurs, 0,1 M€ d’AE et 1,78 M€ de CP sont programmés en 2019.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 - Extension du Palais de Justice de Basse-TerreCette opération visait initialement à permettre la réorganisation fonctionnelle de la juridiction par la création de surfaces supplémentaires et à sécuriser les salles d’assises. Du fait de la protection du site au titre des monuments historiques, cette opération a dû être scindée en 2 (extension et interventions sur le palais historique). Un marché de maîtrise d’œuvre avait été notifié en octobre 2017 pour l’extension, l’intervention sur le palais historique relevant de l’architecte en chef des monuments historiques (ACMH). A la suite d’un appel d’offre infructueux pour l’extension (avril 2018), cette opération a fait l’objet de nouvelles orientations afin d’actualiser la réflexion sur les évolutions de l’organisation judiciaire et les effectifs. Le champ de ces études portera sur le confortement sismique, la rénovation des bâtiments qui seraient conservés, l’enlèvement des bâtiments provisoires existants et une extension neuve optimisant la constructibilité des parcelles disponibles. A ce stade, le budget de cette nouvelle opération est évalué à 15 M€ dans le cadre de la programmation budgétaire. Plusieurs diagnostics complémentaires sont en cours, notamment pour finaliser le programme des travaux de confortement parasismique du palais historique. Pour financer les travaux d’urgence, 2 M€ d’AE ont été affectés au début de l’exercice 2016. 50,8 K€ de CP ont été délégués à l’agence en 2017 et il est prévu de déléguer 140 K€ de CP en 2018 et 1,16 M€ de CP en 2019. S’agissant de la deuxième phase prenant en compte les évolutions de l’organisation judiciaire et des effectifs, il est prévu d’allouer à l’opérateur pour l’exercice 2019, la somme de 15,18 M€ en AE et 0,1 M€ en CP dans le cadre de la loi de programmation 2018-2022 et de réforme de la Justice.
 
@@ -4128,7 +4009,6 @@ Les principales opérations sont :
 - CSP Atlantique Cette opération, initiée en 2016, consiste à mettre en place un centre de service partagé (CSP) à Ducos au bénéfice de la direction des services judiciaires, la direction de la protection judiciaire de la jeunesse et la direction de l’administration pénitentiaire (DAP) pour l’ensemble des collectivités d’outre-mer de la zone atlantique. Les CSP ont pour mission de mutualiser un certain nombre de services comptables. L’opération est exécutée sur le BOP 166-CIMM (BOP immobilier). La DAP met à disposition les locaux. La DPJJ a versé sa participation (50 K€) au programme 166 en 2018. La notification des marchés prévue en 2017 a été décalée compte tenu d’un appel d’offre infructueux et reportée en juin 2018. En 2017, 50 K€ complémentaires d'AE ont été affectés à cette opération (CFE 290 K€) et 50 K€ de CP ont été délégués. Il est prévu de déléguer à cette opération 214 K€ de CP en 2018 et 44 K€ de CP en 2019.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 127 DPT -->
 
 - Mission assistance Antilles – Guyane Cette mission confiée à l’APIJ regroupe l’ensemble des opérations d’investissement immobilier judiciaire concernant ces territoires et d’un montant global supérieur ou égal à 60 K€ HT et inférieur à 800 K€ HT. L’opération de création du CSP Atlantique fait exception à cette règle, car elle concerne plusieurs directions. S’agissant des opérations relatives à la mission d’assistance de la Guadeloupe, 264 K€ d'AE ont été affectés en 2017. Les opérations concernent des diagnostics techniques et accessibilité ainsi que la rénovation du palais de justice historique de St Martin. S’agissant des opérations relatives à la mission d’assistance de la Martinique, 430 K€ d'AE ont été affectés en 2017 pour financer en particulier la sécurisation des abords du Palais de Justice de Fort-de-France. 296,71 K€ de CP ont été délégués. S’agissant des opérations relatives à la mission d’assistance de la Guyane, 220 K€ d'AE ont été affectés et 29,78 K€ de CP ont été délégués en 2017. les opérations concernent principalement des travaux de remises en état sur le site Lalouette (TI CPH) et de mise en accessibilité (site Lalouette et chambre détachée de St Laurent du Maroni). Il est prévu de déléguer 0,48 M€ de CP en 2018 et 0,2 M€ en 2019 sur cette mission.
 
@@ -4155,7 +4035,6 @@ Elle aide aux décisions de l’autorité judiciaire en matière civile et péna
 [^15]: 15 Il s’agit d’établissements et services sociaux et médico-sociaux (ESSMS) régis par le code de l’action sociale et des familles (CASF), à l’exception des SEAT, des SEEPM et du SECJD.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Les moyens alloués à la DPJJ sont employés dans un souci d’amélioration continue de la qualité de l’action menée en veillant notamment à la prévention de la récidive et de la réitération ainsi qu’à l’insertion sociale des jeunes confiés par l’autorité judiciaire.
 
@@ -4190,7 +4069,6 @@ En Outre-mer, la DPJJ a pris  en charge 6 849 jeunes en 2017, dont 5 442 dans le
 [^17]: 17 Note du 22 septembre 2016 dite note « organisation territoriale ».
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 129 DPT -->
 
 #### OBJECTIFS POURSUIVIS EN 2018
 
@@ -4231,7 +4109,6 @@ Cette mise à niveau s’est poursuivie en 2018, notamment par :
 - le renforcement en cours de l’action d’éducative auprès des mineurs incarcérés et le développement dans ce cadre d’un ensemble d’activités socialisantes et de formation. La mise en place d’actions en lien avec le service pénitentiaire d'insertion et de probation (SPIP) et la direction des affaires culturelles (DAC) est développée dans tous les territoires. La note relative à l’accompagnement des jeunes détenus par les services de milieu ouvert du 24 août 2017 préconise également des articulations de travail soutenues entre les services de milieu ouvert et les professionnels intervenant en détention. Le quartier mineur de 30 places ouvert en octobre 2015 à Mayotte a été renforcé de 2 postes d’éducateur. En Polynésie il n’existe cependant pas de quartier adapté aux mineurs,ce qui rend les conditions d’incarcération problématiques. Un protocole de coopération entre les services pénitentiaires d’Outre-mer et la DIR IDF-OM a été conclu fin 2017 afin de mieux définir les bonnes pratiques de coordination entre les deux administrations ;
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 - le développement des aménagements de peine et l’adaptation aux mineurs des dispositifs comme le placement sous bracelet électronique (Mayotte) se poursuivent ;
 
@@ -4256,7 +4133,6 @@ La mise en œuvre du dispositif citoyenneté – laïcité : Dans le cadre du pl
 La MNVI est composée d’un réseau de 70 référents laïcité et citoyenneté répartis dans l’ensemble des territoires hexagonal et ultramarin notamment à la Réunion, à Mayotte, en Guadeloupe, en Martinique et en Guyane.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 131 DPT -->
 
 Les actions d’éducation, en matière de citoyenneté et de laïcité, à décliner auprès des jeunes dans les régions ultramarines, recouvrent principalement et de manière massive : la relation des jeunes ultramarins à la République,  la question prégnante de l’appartenance à des gangs, la place de la religion et le nécessaire travail à mener entre reconnaissance d’une histoire singulière et l’appartenance à la communauté française.
 
@@ -4279,7 +4155,6 @@ Sur la zone océan Indien, des projets de participation aux manifestations natio
 Le programme 178 « préparation et emploi des forces » regroupe l’ensemble des ressources nécessaires à la préparation, à la mise sur pied et à l'emploi opérationnel des armées, directions et services interarmées. Il contribue à l’axe « garantir la sécurité des citoyens outre-mer » de la politique transversale. La réforme du ministère des armées entraîne une évolution importante des forces de souveraineté dans les départements et collectivités d’outre-mer. La rationalisation des structures de soutien et les redéploiements entamés depuis plusieurs années sont aujourd’hui globalement stabilisés.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 <!-- tableau id=p132-t164 pages=132 -->
 | Numéro et intitulé de l’action | Exécution 2017 Autorisations Crédits d’engagement de paiement | Exécution 2017 Autorisations Crédits d’engagement de paiement | LFI 2018 Autorisations Crédits d’engagement de paiement | LFI 2018 Autorisations Crédits d’engagement de paiement | PLF 2019 Autorisations Crédits d’engagement de paiement | PLF 2019 Autorisations Crédits d’engagement de paiement |
@@ -4310,7 +4185,6 @@ Dans les situations d’urgence, les forces armées complètent d’autres moyen
 [^18]: 18 Antilles, Guyane, St Pierre-et-Miquelon, Mayotte, La Réunion, Nouvelle-Calédonie, Tahiti.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 133 DPT -->
 
 Enfin, par leur implantation dans tous les DOM et COM, les forces de souveraineté contribuent à la cohésion nationale, et concourent à l'activité économique et à la politique de l'emploi outre-mer par le recrutement, par le recours aux ressources locales et par les activités économiques qu’elles génèrent.
 
@@ -4349,7 +4223,6 @@ Le programme « Navigation aérienne » regroupe les activités du service à co
 19Le servi militaire adapté est un dispositif relevant du Programme 138 « Emploi Outre-mer ».
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 L’objectif majeur de la direction des services de la Navigation aérienne est d’assurer la sécurité de la circulation aérienne quelles que soient les évolutions du trafic. Sa position de premier rang en Europe en termes de trafic contrôlé doit être assortie d’une performance dans tous les domaines stratégiques pour la navigation aérienne, la sécurité, la contribution au développement durable, la qualité de service et l'efficacité économique ainsi que la prise en compte de l'aviation générale.
 
@@ -4400,7 +4273,6 @@ La politique d’investissement portée par la DSNA en outre-mer repose sur cinq
 [^10]: 10 398 293 10 116 685 10 239 079 11 173 079 11 960 000 11 960 000 Les données budgétaires sont exprimées en euros et tous titres confondus (T2, T3, T5 et T6)
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 135 DPT -->
 
 - mettre en place une organisation CDM (Collaborative Decision Making) pour la gestion des crises ;
 
@@ -4444,7 +4316,6 @@ La réduction des coûts et des délais en rendant un service de qualité optima
 L’action 4 du programme 613 regroupe les crédits de personnel, de fonctionnement et d’investissement versés à l’ENAC. Ces crédits, concourent à financer aussi bien la formation destinée aux métiers de la DGAC, que les formations destinées aux acteurs du transport aérien et de l’aviation générale, ainsi qu’à financer les activités de recherche, d’expertise et de soutien assurées par l’école nationale de l’aviation civile (ENAC).
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Depuis le 1er janvier 2011, l'ENAC a intégré les activités du Service d'Exploitation et de la Formation Aéronautique (SEFA) de la Direction Générale de l'Aviation Civile. Ce rapprochement a permis de proposer au sein d'une même structure une gamme complète de formations sur les trois piliers du transport aérien : l’ingénierie des systèmes, le contrôle aérien et le pilotage.
 
@@ -4481,7 +4352,6 @@ La consommation 2017 par les services Outre-mer de la direction de la sécurité
 La programmation LFI pour 2018 est de 3,59 M€ en AE et de 4,12 M€ en CP dont une dotation initiale de 1,90 M€ en AE et de 1,91 M€ en CP sur les dépenses de fonctionnement.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 137 DPT -->
 
 La variation positive enregistrée sur 2018 en CP provient notamment de la poursuite du projet d’investissement lancé en 2017 relatif à la réhabilitation d’un ancien bâtiment destiné à la relocalisation du siège de la direction interrégionale Antilles-Guyane à la Martinique, de l’aménagement de locaux et logements à la Réunion et de la phase d’études et de contrôles liée au projet immobilier de construction pour le regroupement des personnels du service d’État et de l’aviation civile (SEAC) de Polynésie française sur la zone Nord de l’aéroport de Tahiti Faa’a.
 
@@ -4523,7 +4393,6 @@ Le programme 105 « Action de la France en Europe et dans le monde » rassemble 
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Le programme 105 contribue à l’intégration régionale des territoires d’outre-mer, comme vecteur de la défense et de la promotion des intérêts économiques de la France dans les régions concernées. Il est en effet le support des contributions financières que la France verse  à plusieurs organisations régionales dont elle est membre, telles que l’Association des États de la Caraïbe (AEC), l’Institut pour le développement de la radiodiffusion en Asie et dans le Pacifique (AIBD), le Conseil de coopération économique du Pacifique (PECC), la Commission de l’océan Indien (COI), la Communauté du Pacifique (CPS) ou encore la Convention de Carthagène pour la protection et la mise en valeur du milieu marin de la région des Caraïbes (fonds 790 du PNUE).
 
@@ -4548,7 +4417,6 @@ Le programme 105 comprend les services d’état-major du ministère et les dire
 Le programme 751 « Structures et dispositifs de sécurité routière » (CAS contrôle de la circulation et du stationnement routiers), a pour objectif de lutter contre l’insécurité routière afin de réduire le nombre de personnes tuées ou blessées sur les routes en France. Ce programme porte notamment l’action et les moyens mis en œuvre par l’État dans le cadre du système de contrôle automatisé, à l’exception des moyens humains nécessaires à la mise en œuvre des dispositifs mobiles ou alloués au traitement automatisé des infractions.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 139 DPT -->
 
 <!-- tableau id=p139-t135 pages=139 -->
 - **Titre** : CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE OUTRE-MER
@@ -4617,7 +4485,6 @@ Pour 2017, les moyens budgétaires mobilisés pour le parc de radars fixes et mo
 L’action 01 « Dispositifs de contrôle » porte sur les moyens nécessaires au déploiement des dispositifs de contrôle, à leur maintien en condition opérationnelle et à leur pilotage.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 #### OBJECTIFS CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -4646,7 +4513,6 @@ L’indicateur est donc constitué de deux sous-indicateurs :
 - l’autre mesurant le taux de préfecture ayant activéleurcentre opérationnel départementalplus de quatre jours dans l’année pour des exercices. Cet indicateur a été modifié à l’occasion du PLF 2015 afin d’être recentré sur la mesure des exercices en excluant les activations pour motif de crises réelles. Celles-ci pouvaient conduire à un pilotage de la gestion de crise sous-estimant l’intérêt et le recul que donnent les exercices. Pour valoriser une approche programmée, la cible a été fixée à 4 jours.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 141 DPT -->
 
 #### INDICATEUR 11.1 Taux d'établissements recevant du public soumis à obligation de contrôle visités par la commission de sécurité [Programme 307]
 
@@ -4696,7 +4562,6 @@ Préfectures / SDAT
 La valeur cible 2019 est fixée à 95,5 % pour prendre en compte l’objectif de qualité des visites et les imprévus liés aux crises qui peuvent retarder les commissions de sécurité, ainsi que les difficultés liées au recrutement des pompiers ou autres spécialistes préventionnistes. La direction générale de la sécurité civile et de la gestion des crises (DGSCGC) poursuit son effort de rehaussement de l’attractivité de ce métier en visant à organiser un véritable processus qualifiant.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 #### INDICATEUR 11.2 Niveau de préparation aux crises - taux d'exercices de sécurité civile réalisés dans les délais règlementaires sur les sites soumis à PPI [Programme 307]
 
@@ -4746,7 +4611,6 @@ S’agissant des PPI, la prévision est fixée à 80% pour 2019, afin de tenir c
 L’objectif cible de 2019 et 2021 de 80 % est cohérent au regard des résultats obtenus les années précédentes et des résultats réalisables. Cet objectif est celui applicable au niveau du programme.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 143 DPT -->
 
 #### INDICATEUR 11.3 Taux de préfectures ayant réalisé au moins 4 exercices dans l'année [Programme 307]
 
@@ -4800,7 +4664,6 @@ Programme 181 : Prévention des risques
 La politique de prévention des risques naturels repose sur les composantes  suivantes : la connaissance des risques, la surveillance, l’information du public, la prise en compte du risque dans l’aménagement, les travaux de réduction de la vulnérabilité, le contrôle des ouvrages, la préparation à la gestion de crise et le retour d’expérience. Tous ces axes de travail concourent à un même et seul objectif : la réduction de la vulnérabilité.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Dans les DOM la prévention des risques naturels constitue une des priorités du ministère de la transition écologique et solidaire. Les territoires d’Outre-Mer sont très fortement exposés à de multiples aléas naturels et  vulnérables compte tenu de l’intensité des aléas (séisme notamment), de la qualité du bâti, de la préparation des populations à réagir face aux aléas.
 
@@ -4827,7 +4690,6 @@ Par ailleurs, la réalisation de PPRN est un autre axe fort de la politique de p
 A Saint Pierre et Miquelon, les premières études de connaissance pour l’élaboration des PPRL ont été initiées en 2016. Les prescriptions devraient intervenir en 2018 ou 2019.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 145 DPT -->
 
 #### INDICATEUR 12.1 Nombre de communes couvertes par un PPR [Programme 181]
 
@@ -4858,7 +4720,6 @@ Source des données : Les préfectures saisissent les dates d’approbation des 
 Le processus d’élaboration d’un PPRN dure en moyenne trois ans. Le nombre de PPRN nécessaires sur l’ensemble du territoire a été estimé en 2009 à 12 500, dont 800 sur des communes de plus de 10 000 habitants. Ces chiffres sont pris comme référence pluriannuelle pour évaluer l’avancement du programme d’élaboration des PPRN. Sur la base des résultats obtenus ces dernières années et dans un contexte de révision des PPRN approuvés (qui ne sont pas pris en compte dans l’indicateur), de forts contentieux entraînant des annulations des PPRN approuvés ainsi qu’un allongement des délais de concertation avec les collectivités territoriales, une évolution annuelle de l’ordre d’un point de l’indicateur est retenue pour 2017 à 2020.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 #### OBJECTIF N° 13
 
@@ -4906,7 +4767,6 @@ Commentaires :
 Les forces de sécurité enregistrent, dans l’ensemble, plus d’infractions violentes dans les territoires d’outre-mer qu’en métropole, alors que les vols non violents sont moins nombreux et en diminution.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 147 DPT -->
 
 L’action des services de la sécurité publique a néanmoins permis d’enregistrer une baisse importante des vols violents en 2017 sur plusieurs territoires
 
@@ -4966,7 +4826,6 @@ Le suivi de l’évolution du nombre de victimes de violences physiques non crap
 - la démarche de réponse systématique pour chaque violence intrafamiliale déclarée.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 #### INDICATEUR 13.3 Évolution du nombre de crimes, de délits et de victimes en matière d'atteintes aux biens (AAB) constatés en zone police (DOM-COM) [Programme 176]
 
@@ -5010,7 +4869,6 @@ Commentaires :
 En 2017 les cambriolages sont restésrelativement nombreux à la Réunion (1 653), en Guadeloupe (1 357), en Guyane (633) et à Mayotte (495), malgré une baisse importante enregistrée sur ce département par les services de sécurité publique  (-41,2%).
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 149 DPT -->
 
 #### INDICATEUR 13.4 Evolution du nombre de crimes et délits en matière d’atteintes aux biens (AAB) constatés en zone Gendarmerie [Programme 152]
 
@@ -5072,7 +4930,6 @@ Afin d’orienter à la baisse les AAB et particulièrement les cambriolages et 
 - concourt à la lutte contre la réitération des infractions par l’amélioration du suivi des détenus libérés et la mise à exécution rapide des extraits de jugement.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 #### OBJECTIF N° 14
 
@@ -5123,7 +4980,6 @@ Afin de poursuivre les efforts concernant les taux d'élucidation des vols avec 
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 151 DPT -->
 
 Précisions méthodologiques
 
@@ -5192,7 +5048,6 @@ Mode de calcul
 - Indicateur 14.3.3 « Valeur des avoirs criminels » : somme des avoirs criminels saisis sur l'année N.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Source des données DCPJ – SSMSI
 
@@ -5239,7 +5094,6 @@ Mode de calcul
 Sous-indicateur 2.21 = nombre annuel de personnes mises en cause, par la gendarmerie, pour les index de l’état 4001 relatifs aux trafics et reventes de produits stupéfiants (index 55 et 56).
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 153 DPT -->
 
 Sous-indicateur 2.22 = nombre annuel de procédures réalisées par la gendarmerie, pour l’index 70 de l’état 4001 relatif à l’aide à l’entrée, à la circulation et au séjour irrégulier d’un étranger.
 
@@ -5304,7 +5158,6 @@ Source des données DCPJ – SSMSI
 Afin de faire progresser le taux de présence en dehors des locaux, gage de qualité du service rendu à la population, la police nationale poursuit ses efforts visant à réduire ses charges de soutien et d’administration, grâce notamment à la dématérialisation de procédures et à l'utilisation de logiciels spécifiques.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 #### INDICATEUR 14.6 Taux d’engagement des effectifs sur le terrain [Programme 152]
 
@@ -5363,7 +5216,6 @@ Précisions méthodologiques
 Tout accident corporel ou mortel de la circulation routière doit faire l'objet d'une fiche BAAC (bulletin d'analyse d'accident corporel de la circulation), remplie par le service de police compétent géographiquement. Les BAAC sont centralisés puis envoyés à l'observatoire national interministériel de la sécurité routière (ONISR) pour enrichissement et exploitation.
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 155 DPT -->
 
 Les consolidations effectuées par l'ONISR parfois 2 ans après la remontée de données, ainsi que la requalification de procédures entraînent des modifications de données entre RAP et PAP. Le délai de 30 jours permet de déterminer si la cause du décès est liée à un accident de la route.
 
@@ -5428,7 +5280,6 @@ Source des données
 Direction générale de la gendarmerie nationale (DGGN), mission du pilotage et de la performance (MPP).
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 #### OBJECTIF N° 16
 
@@ -5472,7 +5323,6 @@ Après deux années de hausse, puis une stabilisation initiée en 2016, 3 448 pe
 Entre 2016 et 2017, la mortalité diminue de 15 % dans les départements d’outre-mer. Cette baisse est liée à l’évolution de la mortalité en Guadeloupe (de 57 tués en 2016 à 41 en 2017) et en Guyane (de 37 tués en 2016 à 26 en 2017). En outre-mer, notamment pour des raisons liées à la démographie, les jeunes sont particulièrement touchés par l’insécurité routière : sur la période 2012-2016, le taux de mortalité dans les DOM est 1,5 fois plus élevé qu’en métropole.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 157 DPT -->
 
 Afin de réduire l’accidentalité routière, les efforts se poursuivent pour cibler les catégories d’usagers les plus à risque, les jeunes et les seniors, les deux-roues motorisées, ainsi que les facteurs premiers de mortalité : la vitesse, l’alcool et les stupéfiants. Lors du Comité interministériel de la sécurité routière (CISR) réuni le 9 janvier 2018, le Gouvernement a confirmé son engagement pour sauver plus de vies sur nos routes en retenant trois axes majeurs pour la politique de sécurité routière : - l’engagement de chaque citoyen en faveur de la sécurité routière ; - la protection de l’ensemble des usagers de la route ; - l’anticipation pour mettre les nouvelles technologies au service de la sécurité routière.
 
@@ -5501,7 +5351,6 @@ L’indicateur permet de mesurer le rythme de développement des mesures de sort
 Afin de prévenir la récidive en favorisant la réinsertion et de réduire la surpopulation carcérale, l’administration pénitentiaire est fortement mobilisée pour favoriser le développement des aménagements de peine ; l’existence d’efforts sérieux de réadaptation sociale, résultant d’une implication durable dans tout projet caractérisé d’insertion, de nature à prévenir les risques de récidive, peut permettre l’octroi d’un aménagement de peine (la recherche d’un emploi en partenariat avec Pôle emploi ou encore le travail en intérim).
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 #### INDICATEUR 17.1 Pourcentage de personnes placées sous écrou et condamnées bénéficiant d'un aménagement de peine ou d'une libération sous contrainte [Programme 107]
 
@@ -5526,14 +5375,12 @@ Afin de prévenir la récidive en favorisant la réinsertion et de réduire la s
 Concernant le pourcentage de personnes placées sous écrou et condamnées bénéficiant d’un aménagement de peine, les prévisions 2017 ont été adaptées, les résultats sur le 1 er semestre 2017 étant inférieurs aux prévisions initiales: entre janvier et juillet 2017, 16,50 % des personnes condamnées à la MOM ont bénéficié d’un aménagement de peine sous écrou bien que le nombre d’aménagements soit en hausse. Ainsi, au 1 er janvier 2017, 15,46% des personnes condamnées bénéficiaient d’un aménagement de peine sous écrou contre 13,24 % en janvier 2016. Au 1 er juillet 2017, 17,12 % des personnes condamnées bénéficiaient d’un aménagement de peine sous écrou.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 159 DPT -->
 
 Dans le cadre du PAP 2017, deux nouveaux indicateurs de contexte ont été créés, afin de mesurer, comme cela était déjà le cas pour le PSE, la part de PE et la part de SL dans le nombre total d’aménagements de peine sous écrou. Les trois indicateurs de contexte (PSE, PE et SL) permettront de refléter le niveau de diversification des aménagements de peine, en faveur de laquelle l’administration pénitentiaire est engagée, afin d’offrir une réponse individualisée aux besoins des personnes placées sous main de justice, identifiés dans le cadre de l’évaluation réalisée par le service pénitentiaire d’insertion et de probation. Les prévisions 2018 concernant le PSE et les premières estimations concernant le PE et la SL ont été  réalisées au vu des résultats obtenus entre janvier et juillet 2017 (68,92 % de PSE, 20,74 % de PE, 10,34 % de SL). Pour 2018 et 2020, ces évaluations tiennent compte de l’objectif visant à renforcer davantage la diversification des aménagements de peine et des travaux menés par la direction de l’administration pénitentiaire pour créer les conditions nécessaires au prononcé de telles mesures par les autorités judiciaires (renforcement des méthodes d’intervention, diversification du partenariat, renforcement des contenus d’aménagement de peine…). S’agissant plus précisément du placement à l’extérieur, cette évaluation tient compte du réalisé particulièrement élevé pendant les 6 premiers mois de l’année 2017 qui correspond à l’objectif de diversification, le taux étant toutefois légèrement minoré pour prendre en considération l’éventualité d’un contexte exceptionnellement favorable à cette mesure sur la période de référence
 
 Le quatrième indicateur de contexte couvre un périmètre plus large en prenant en compte l’ensemble des aménagements de peines (libération conditionnelle comprise), la surveillance électronique de fin de peine -SEFIP-jusqu’en 2015, et la libération sous contrainte à compter de 2015 et porte exclusivement sur les personnes détenues libérées. Il traduit la part des personnes détenues ne faisant pas l’objet d’une « sortie sèche ». Le réalisé 2015 n’a pas pu être calculé car la fiabilisation des informations ne permettait pas une exploitation optimale des données.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 #### AXE 4 : AMÉLIORER LES CONDITIONS DE VIE DES CITOYENS OUTRE-MER
 
@@ -5586,7 +5433,6 @@ Cette politique de construction de nouveaux logements s’accompagne d’un effo
 - la mise en place de dispositifs innovants.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 161 DPT -->
 
 - Les questions de santé publique en outre-mer présentent par ailleurs des spécificités fortes. En effet, les pathologies rencontrées peuvent être liées :
 
@@ -5623,7 +5469,6 @@ L’amélioration des conditions de vie se traduit aussi par la définition d'un
 - culturel valorisé.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 L’offre de logements outre-mer demeure insuffisante au regard des besoins croissants. De même, l’éloignement représente un handicap structurel qui peut restreindre l’accès aux services publics, aux échanges éducatifs, sportifs et culturels. Les mesures en faveur de la continuité territoriale répondent dans ce contexte à une attente forte des populations. Ce programme, dont le responsable est le directeur général des outre-mer, est géré au travers de 11 budgets opérationnels de programme (BOP) dont 1 BOP central et 10 BOP territoriaux.
 
@@ -5659,7 +5504,6 @@ Le présent programme se décline en huit actions dont trois contribuent à la r
 - Action n°03 « Continuité territoriale » : cette action a pour finalité de faciliter les déplacements entre les collectivités d’outre-mer et la métropole pour les populations ultramarines. Aussi, le fonds de continuité territoriale finance, sous condition de ressources, les aides de continuité territoriale de l’État et, en particulier, les aides destinées aux personnes en formation initiale et en formation professionnelle en mobilité. 1.Aide à la continuité territoriale (ACT) finance une partie des titres de transport des personnes résidant outre-mer entre leur collectivité de résidence et le territoire métropolitain. Elle comporte également un volet funéraire permettant la contribution au financement du transport du corps et de certains proches du défunt. Enfin, elle peut également venir abonder les aides régionalesversées aux particuliers pour les déplacementsaériensintérieurs en raison de difficultés particulièresd’accès comme en Guyane.
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 163 DPT -->
 
 2.Le passeport pour la mobilité des études (PME) finance une partie du déplacement des étudiants de l’enseignement supérieur inscrits en dehors de leur collectivité de résidence, lorsque l’inscription dans cet établissement est justifiée par l’impossibilité de suivre localement un cursus universitaire dans la filière d’étude choisie. Le taux de prise en charge est différent selon que le bénéficiaire est ou non titulaire d’une bourse d’État sur critères sociaux. Les lycéens de Saint-Pierre-et-Miquelon et de Saint-Barthélemy ont égalementaccès a cette aide, dans les mêmes conditions.
 
@@ -5692,7 +5536,6 @@ Enfin, cette action contribue à faciliter les liaisons régionales et, pour les
 - Par ailleurs, par décret n°2018-433 du 1er juin 2018, au titre de la participation financière du MOM à la desserte aérienne de Saint-Pierre et Miquelon, permettant d'assurer la continuité territoriale avec la métropole, il a ete procédé en gestion 2018 au transfert de 1 500 000 € en AE et de 200 000 € en CP au profit du P 203. De fait, un transfert en base en PLF 2019 permet de poursuivre la phase d'abondement en CP qui s'achèvera en 2023.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 - Action n°04 « Sanitaire, social, culture, jeunesse et sports » : cette action vise à améliorer la cohésion sociale et à favoriser l’égalité des chances outre-mer à travers le financement d’associations. Elle regroupe plusieurs interventions dans le domaine sanitaire et social d’une part, en matière culturelle, sportive et en faveur de la jeunesse d’autre part.
 
@@ -5726,7 +5569,6 @@ Les aides personnelles au logement (APL)  constituent le principal poste budgét
 Concernant le département de Mayotte, il est à noter que le barème des allocations de logement applicable à Mayotte va être aligné de façon progressive sur le barème des allocations de logement actuellement applicable aux autres départements d'Outre-Mer (DOM). Cet alignement se fera via une revalorisation annuelle , de 2017 à 2022 inclus, au 1er octobre en 2017, puis au 1er janvier les années suivantes, pour parevenir en 2022 à un barème identique aux autres DOM.
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 165 DPT -->
 
 L’État apporte également son soutien au fonctionnement des associations qui, principalement au niveau local, accompagnent les ménages dans leurs démarches relatives au logement. L’accès à une information neutre et gratuite est ainsi assuré pour tous (objectif 2 : veiller à une bonne information du public dans le domaine du logement).
 
@@ -5753,7 +5595,6 @@ Les commissions de coordination des actions de prévention des expulsions locati
 Le programme « Urbanisme, territoires et amélioration de l’habitat » contribue à l’axe 4 de la politique transversale « Améliorer les conditions de vie des citoyens outre-mer ».
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 <!-- tableau id=p166-t140 pages=166 -->
 - **Titre** : CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE OUTRE-MER
@@ -5787,7 +5628,6 @@ Par ailleurs, le ministère chargé du logement et de l’habitat durable a enga
 - un appel à projet dédié aux thématiques ultra-marines visant, outre l’amélioration de la qualité et l’accompagnement des professionnels, à soutenir le développement de nouvelles filières de matériaux et de procédés constructifs et d’adapter les règles techniques au contexte des outre-mer et de favoriser ainsi l’émergence d’un bâtiment tropical performant ;
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 167 DPT -->
 
 - un appel à manifestation d’intérêt « actualiser et compléter les règles de l’art adaptées aux territoires ultramarins » s’adressant aux experts et aux organismes techniques désireux de mettre en commun leurs recherches en termes de référentiels techniques spécifiques aux outre-mer.
 
@@ -5816,7 +5656,6 @@ L’État s’est attaché à accompagner tout particulièrement les territoires
 Destinée à permettre à la Guyane de rattraper son retard dans le domaine du logement et de contribuer a son développement économique et à son équipement, cette Opération d’intérêt national (O.I.N.) est prévue sur plusieurs sites. Les études techniques ont été engagées en 2016 parallèlement a sa création juridique par décret en conseil d’État.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Le plan d’urgence pour Mayotte, d’avril 2018, prévoit aussi la définition d’opérations d’intérêt national à Mayotte, organisés autour de périmètres stratégiques en matière de développement,
 
@@ -5839,7 +5678,6 @@ Le programme 147 « Politique de la ville » de la mission « Cohésion des terr
 La loi n° 2014-173 du 21 février 2014 de programmation pour la ville et la cohésion urbaine a eu pour objectifs de revoir en profondeur les instruments de la politique de la ville, de davantage concentrer les moyens sur les territoires les plus en difficulté et de mobiliser efficacement les politiques dites « de droit commun » dans les quartiers. La loi a notamment créé les contrats de ville, cadre unique de la mise en œuvre de la politique de la ville, s’appuyant sur tous les acteurs territoriaux, notamment les régions et les départements, et mobilisant les politiques de droit commun dans le cadre d’un projet de territoire partagé.
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 169 DPT -->
 
 Le programme 147 vise principalement, au travers des contrats de ville :
 
@@ -5878,7 +5716,6 @@ Un des enjeux de gouvernance dans les territoires ultra-marins est celui du lien
 Comme dans l'Hexagone, les actions menées dans le cadre de la politique de la ville relèvent des nouveaux contrats de villes. Cependant, dans le cadre ultra-marin, la contractualisation peut être portée par le niveau communal et non pas obligatoirement par celui de l’établissement public de coopération intercommunale (EPCI).
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Ces actions doivent bénéficier aux quartiers de la politique de la ville (QPV)Outre-mer, à la différence de l'Hexagone :
 
@@ -5915,7 +5752,6 @@ Le Commissariat général a l’égalité des territoires, et plus particulière
 Au niveau local, le pilotage relève des préfets qui s’appuient, en fonction des territoires concernés, sur les préfets délégués pour l’égalité des chances ou les sous-préfets chargés de la politique de la ville, sur les services de l’État concernés et sur les 299 délégués du préfet, dont 17 en Outre-mer. De plus, le dispositif Adultes-relais a été étendu à Mayotte par le décret  n°2016-591 du 11 mai 2016. Créé par le Comité interministériel des villes du 14 décembre 1999, ce dispositif a pour objectif d’offrir un cadre stable aux nombreuses initiatives locales visant à améliorer les relations habitants / services publics, et à l’établissement du lien social par des actions de médiation dans les quartiers relevant de la politique de la ville. Il doit également favoriser l’insertion professionnelle des publics habitant ces quartiers, notamment les femmes. Les territoires d’Outre-mer bénéficiaient de 517 conventions en 2018.
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 171 DPT -->
 
 Les préfets, représentants de l’État, sont également les délégués territoriaux de l’Agence nationale pour la rénovation urbaine (ANRU), qui pilote les programmes de renouvellement urbain. Le programme national de rénovation urbaine (PNRU) a été lancé par la loi du 1er août 2003 de programmation pour la ville et la rénovation urbaine. Le PNRU porte sur 399 conventions pluriannuelles signées entre l’ANRU et les différents porteurs de projet, villes ou EPCI. En Outre-mer, on recense 13 conventions de rénovation urbaine, pour un investissement de 1,465 milliards d'euros de travaux, dont 397 millions d'euros de subvention de l'ANRU.La loi  du 21 février 2014 a lancé le Nouveau programme national de renouvellement urbain (NPNRU). Ce programme concerne 216 quartiers d'intérêt national et environ 274 quartiers d'intérêt régional. En outre-mer, 34 quartiers prioritaires de la politique de la ville d'intérêt national ont été identifiés pour bénéficier du NPNRU.
 
@@ -5949,7 +5785,6 @@ Les dépenses afférentes à ces prêts sont constituées :
 - d’autre part, d’une commission de gestion de 0,84 % due au titre des prêts DOM (commission de gestion versée sur certaines catégories de prêts (immeubles à loyer modéré DOM) et reversée à l’Agence française de développement). Au titre de cette dépense, il est prévu une dotation budgétaire de 334 000 € en AE et CP en 2019 contre 434 000 € en AE et CP en 2018.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 #### PRÉVENTION, SÉCURITÉ SANITAIRE ET OFFRE DE SOINS (204)
 
@@ -5991,7 +5826,6 @@ Les données budgétaires sont exprimées en euros et tous titres confondus L’
 L’état de la santé de la population est très dégradé et les données en matière de morbidité sont éparses. Les prévalences de l’obésité, du diabète et des pathologies associées sont importantes et en augmentation avec des données inquiétantes pour l’avenir. Le nombre des dialysés a plus que doublé en cinq ans. Les raisons sont communes à tous les peuples du Pacifique et liées à l’adoption du mode de vie occidental. Un développement de pathologies lourdes nécessitant des soins importants et coûteux est à prévoir. L’alcoolisme et le tabagisme se développent également, surtout chez les jeunes avec un accroissement significatif du nombre de cancers digestifs et respiratoires et chez la femme. La prévention et l’éducation sanitaire nécessitent une politique de santé publique et de prévention à la hauteur des enjeux en vue d’inverser une situation qui se dégrade.
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 173 DPT -->
 
 La gestion financière de l’agence relève du programme 204 depuis 2013. Auparavant, cette agence était financée à partir du programme 123 « Conditions de vie outre-mer ». En 2018, les crédits issus du programme 204 prévus en LFI pour permettre à l’Agence de santé de Wallis et Futuna de remplir ses missions s’élève à 33,0 M€ en AE et 34,3 M€ en CP. Pour 2019, la dotation est portée à hauteur de 35,5 M€ en AE et de 36,8 M€ en CP.
 
@@ -6024,7 +5858,6 @@ La stratégie nationale de santé de 2018 comporte en sus des mesures communes, 
 - plandrépanocytose. Des mesures spécifiques aux outre-mer figurent également dans le Plan cancer 3 et dans le Plan national santé et environnement (PNSE3). Ces actions prennent par exemple toute leur importance en Martinique ou à la Guadeloupe, avec la lutte contre le chlordécone (Plan chlordécone 3), et tout particulièrement à Mayotte et en Guyane où les efforts d’adaptation de la réponse à la demande de soins englobant la prévention sont constamment confrontés à l’afflux massif et quotidien de population originaire des pays voisins en situation irrégulière et dont l’état de santé est très dégradé. L’analyse des plans de lutte contre les arboviroses, l’amélioration de la couverture vaccinale, la lutte contre le diabète, dont le taux est dans certains territoires d'outre-mer le double de celui de l’Hexagone, figurent au sein des actions soutenues. Un plan ORSAN départements d’outre-mer est en cours d’élaboration. Le développement des risques pour la santé de la population (pandémie grippale, maladies infectieuses émergentes, risques en milieu de soins), les attentes de la population à l’égard des autorités publiques et l’expérience tirée des crisessanitairesontconduitcesdernièresannéesàrenforcerlaveilleetlasurveillancedesrisquessanitaires.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 En matière de connaissance de l’état de santé des populations ultramarines, 20 k€en 2018 ont été délégués à la Fédération nationale des observatoires de santé pour la poursuite du recueil des données socio-sanitaires existantes dans les collectivités ultramarines et à Mayotte.
 
@@ -6045,7 +5878,6 @@ Cette pollution par le chlordécone constitue, par son ampleur et sa persistance
 Il comporte des actions réparties en quatre axes visant à élaborer localement une stratégie de développement durable (axe 1), favoriser une approche de prévention du risque sanitaire et de protection des populations (axe 2), poursuivre les actions de recherche (axe 3) et prendre en compte les enjeux socio-économiques (axe 4).
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 175 DPT -->
 
 Un budget global de plus de 30 M€ était prévu sur le premier triennal (2014-2016), toutefois la consommation effective pour ces trois années s’élève à 12,2 millions d’euros. Le ministère chargé de la santé participe directement ou indirectement au financement de plusieurs actions de ce plan (budget propre, agences sous tutelle et programme des interventions territoriales de l'État - PITE). Les financements sont les suivants :
 
@@ -6079,7 +5911,6 @@ La déclinaison spécifique aux départements d’outre-mer (Martinique, Guadelo
 - Les agences régionales ultramarines poursuivront également la mise en œuvre de la déclinaison outre- mer du PNNS, ainsi que la déclinaison régionale du « Plan Sport, Santé, Bien-être».
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Le PNNS 4, pour la période de 2019 à 2023, en cours de préparation s’applique sur l’ensemble du territoire français, métropole et outre-mer. Il déclinera un volet spécifique à l’outre-mer dans un second temps à l’issue des résultats d’une expertise collective nutrition en outre-mer qui va être lancée en 2018.
 
@@ -6104,7 +5935,6 @@ Pour soutenir ce dispositif, le ministère des solidarités et de la santé allo
 Une nouvelle stratégie de santé sexuelle a été établie en 2017. Son axe 6 prend spécifiquement en compte les outre-mer.
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 177 DPT -->
 
 La population dans les outre-mer est plus jeune qu’en métropole (45,8 % de moins de 30 ans versus 36,3 % en métropole). Elle connaît également les taux les plus élevés de nouvelles infections à VIH et des taux très élevés de personnes ignorant leur séropositivité, en particulier dans les départements français d’Amérique. La prévalence du papillomavirus humain (HPV) est élevée et le risque du cancer du col et de mortalité est trois fois plus élevé qu’en métropole. Le nombre élevé de grossesses non prévues ou non désirées se traduit par un taux d’interruption volontaire de grossesse (IVG) chez les 15-19 ans deux fois supérieur à celui de l’hexagone.
 
@@ -6137,7 +5967,6 @@ Le dépistage organisé du cancer colorectal consiste à inviter les hommes et l
 A l’exception de Wallis et Futuna, la Polynésie française et la Nouvelle-Calédonie (ces deux dernières étant compétentes en matière de santé en lieu et place de l’État), cet arrêté s’applique à l’ensemble des collectivités ultramarines. A Saint-Pierre-et-Miquelon, les modalités d’application de l’arrêté sont en cours d’expertise. Dans les
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 DOM, quelques difficultés persistent et sont liées à l’éloignement géographique, notamment concernant la réception tardive de certains prélèvements ou la mise en œuvre opérationnelle d’un dépistage organisé. Des aménagements spécifiques sont recherchés.
 
@@ -6158,7 +5987,6 @@ Guyane : Les couvertures vaccinales estimées à partir des données issues des 
 Antilles : De manière générale, les couvertures vaccinales (CV) estimées à partir des données issues des certificats de santé du 24ème mois pour l‘année 2015 apparaissent suffisantes pour la majorité des vaccinations aux Antilles par rapport aux objectifs préconisés par la loi de santé publique d’août 2004 (au moins 95 % pour toutes les vaccinations, exceptée la grippe : 75 %) pour les antigènes DTP, coqueluche et Haemophilus influenza (Hib). Néanmoins, la vaccination ROR n’atteint pas les objectifs fixés dans le cadre de l’élimination mondiale de la rougeole et de la rubéole (95 % pour 1 dose). Pour les résultats de 2016 issus du DCIR, les CV contre les infections à méningocoques de type C ne dépassent pas les 69 % (72 % pour la France entière). Néanmoins, cette vaccination augmente à mesure que l’âge diminue indiquant une amélioration de la couverture vaccinale au fil des générations. Enfin, les données actualisées de CV pour les HPV indiquent de faibles niveaux de couverture dans les populations cibles. Le taux de couverture grippe en 2016 des personnes à risque est respectivement de 14,8% en Martinique et de 19,7 % en Guadeloupe.
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 179 DPT -->
 
 Mayotte : Une campagne de rattrapage vaccinal a été effectuée à Mayotte en mai et juin 2018. Elle a permis de mettre à jour les vaccinations de 24 000 enfants. Le budget est évalué à 3,88 M€.
 
@@ -6206,7 +6034,6 @@ L’action du programme contribuant a l’action transversale outre-mer est l’
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Les données budgétaires sont exprimées en euros et tous titres confondus (T2, T3, T5 et T6)  et correspondent à une estimation calculée à partir des données financières de la CNAM (facturation par départements), recoupées avec les crédits budgétaires.
 
@@ -6247,7 +6074,6 @@ La dépense d’AME de droit commun dans ces départements représente quant à 
 Soins urgents : les dépenses au titre des soins urgents dans ces 4 départements représentent 29 % de la dépense France entière, dont 28 % pour la seule Guyane.
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 181 DPT -->
 
 #### PROGRAMME « CONDUITE ET SOUTIEN DES POLITIQUES SANITAIRES, SOCIALES, DU SPORT, DE LA JEUNESSE ET DE LA VIE ASSOCIATIVE » (N° 124)
 
@@ -6281,7 +6107,6 @@ Les services déconcentrés de l’État participant à la mise en œuvre du pro
 - Trois services jeunesse et sport en Nouvelle-Calédonie, Wallis-et-Futuna et en Polynésie Française.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Pour 2018, l’expérimentation de mutualisation des moyens de fonctionnement courant, de formations transverses et des dépenses immobilières de la DJSCS de Martinique initiée en 2017 est reconduite. Cette année, des crédits font à nouveau l’objet d’un transfert en gestion au programme 333 « moyens mutualisés des administrations déconcentrées » pour un montant de 576 911 € en AE et  1 091 913 € en CP. Restent inscrites sur le P 124, les dépenses dites « métiers » telles que l'action sociale, études et les statistiques.
 
@@ -6318,7 +6143,6 @@ Pour le financement des dépenses d’intervention, les ARS bénéficient de cr�
 En 2018, toutes les ARS ont mis en œuvre les orientations de la loi de modernisation du système de santé. Enfin, elles ont présenté leur budget de fonctionnement, comme leur budget annexe dédié au FIR, selon les dispositions du décret relatif à la gestion budgétaire et comptable publique.
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 183 DPT -->
 
 #### PROGRAMME « PRÉVENTION DE L’EXCLUSION ET INSERTION DES PERSONNES VULNÉRABLES » (177)
 
@@ -6357,7 +6181,6 @@ Concernant les personnes âgées, le dispositif est constitué :
 - d’une allocation simple d’aide à domicile dont le montant est égal, à taux plein, au montant de l’allocation de solidarité aux personnes âgées, versée à des personnes sans droit à une pension ou à un avantage de retraite. Au 1er avril 2018, le montant de cette allocation est de 9 998,40 euros par an pour une personne seule et 15 522,48 euros pour un couple. Le nombre de bénéficiaires de cette allocation au 1er janvier 2017 est de 67 bénéficiaires en Guadeloupe, 10 en Martinique, 15 en Guyane. Les données de La Réunion ne sont pas disponibles.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Concernant les personnes handicapées, le dispositif est constitué :
 
@@ -6388,7 +6211,6 @@ Action 14 Les crédits d’intervention pour le financement de la conduite et an
 20 AHI : Accueil Hébergement Insertion
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 185 DPT -->
 
 Ces crédits permettent d’accompagner les acteurs de terrain (services déconcentrés en charge de la cohésion sociale et structures associatives) dans des actions d’expertise, d’observation sociale de publics vulnérables et de développer les outils informatiques performants associés à la réforme du secteur AHI, notamment le SI-SIAO  et le SI-ENC afin d’améliorer le pilotage et la régulation du dispositif aux différents niveaux territoriaux.
 
@@ -6420,7 +6242,6 @@ Ainsi le programme 157 « Handicap et dépendance » finance :
 Source : Extranet ESAT de l’Agence de services et de paiement (consommation 2017)
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 - l’allocation aux adultes handicapés (AAH)des bénéficiaires résidant en outre-mer (action 12) – Versements effectifs des caisses d’allocations familiales 2017 :
 
@@ -6441,7 +6262,6 @@ Les données relatives à l’ASI n’ont pas pu être reconstituées compte ten
 La répartition des crédits délégués aux différents territoires est précisée dans le tableau ci-dessous :
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 187 DPT -->
 
 #### - la lutte contre la maltraitance des personnes âgées et handicapées
 
@@ -6462,7 +6282,6 @@ Les dispositifs du P157 ont vocation à intervenir dans l’ensemble des DOM et 
 Le programme 304 se décline en 7 actions qui s’articulent autour des priorités suivantes : réduire la pauvreté ; encourager l’activité et renforcer le pouvoir d’achat des travailleurs modestes ; soutenir les appels à projets lancés sur les thématiques de l’innovation et de la cohésion sociale sur les territoires ; fournir des denrées alimentaires à une population en situation de précarité ou de pauvreté ; développer les ressources pédagogiques et d’appui en matière de qualification en travail social, protéger les personnes vulnérables, majeures ou mineures, en accompagnement, en complément ou en substitution de l’aide familiale et permettre l’autonomisation des jeunes, par un soutien à des dispositifs d’information et d’accompagnement. En cela, le programme 304 se rattache à l’axe « améliorer les conditions de vie des citoyens Outre-mer ».
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 <!-- tableau id=p188-t149 pages=188 -->
 - **Titre** : CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE OUTRE-MER
@@ -6492,7 +6311,6 @@ Le RSA jeunes en outre-mer Le montant des dépenses pour l’année 2017 du RSA 
 Prime de noël Par mesure de solidarité à l’égard des ménages les plus modestes, le versement d’une aide exceptionnelle de fin d’année, dite « prime de Noël », a été instauré en 1998. Cette aide a été depuis reconduite chaque année, par voie réglementaire. Depuis 2013, le financement de ces aides est inscrit en projet de loi de finances initiale. Cette aide est versée par les CAF et par Pôle emploi.
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 189 DPT -->
 
 ##### Le RSA en Guyane et à Mayotte
 
@@ -6515,7 +6333,6 @@ Source : Données issues de Chorus
 Les mesures de protection juridique des majeurs (MPJM), prononcées par le juge des tutelles, concernent les personnes qui ne sont pas en mesure de pourvoir à leurs intérêts en raison d’une altération médicalement constatée de leurs facultés mentales ou corporelles de nature à empêcher l’expression de leur volonté. La personne chargée d’exécuter la mesure de protection peut être un membre de la famille de la personne protégée ou un mandataire judiciaire à la protection des majeurs (MJPM).
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Le décret n° 2015-1864 du 30 décembre 2015 a permis de simplifier le financement des mandataires judiciaires à la protection des majeurs au niveau national par un transfert de l’ensemble des financements du dispositif à l’État chargé de son pilotage. En outre, afin d’ajuster la couverture financière entre fonds publics et privés tout en garantissant aux bénéficiaires les plus fragiles une exonération de leur participation, une réforme du barème de participation des personnes protégées a été conduite en 2018. Parallèlement, il a été décidé de lancer, avec l’appui de l’Inspection générale des affaires sociales, une étude des coûts des mesures de protection juridique. Deux volets seront plus particulièrement étudiés : la détermination du coût horaire des mesures de protection à partir de la charge de travail liée aux missions de MJPM et ce, quel que soit le mode d’exercice de la protection des majeurs – structures ou personnes physique- et la détermination du coût des mesures de protection à partir de leur charges. Le rapport final de l’étude est attendu pour courant 2019. Enfin depuis 2017, le dispositif d’information et de soutien aux tuteurs familiaux bénéficie d’un financement dans l’objectif de développer l'information et le soutien aux tuteurs familiaux afin d’encourager la gestion familiale des mesures de protection et de limiter le nombre de mesures confiées aux professionnels.
 
@@ -6538,7 +6355,6 @@ Pour répondre à ces besoins spécifiques, différents dispositifs de proximit�
 Les 491 points de contacts proposés par les PAEJ, représentent un outil essentiel des politiques de cohésion sociale. Ils permettent le repérage et la prise en charge d’adolescents et de jeunes adultes confrontés à des vulnérabilités spécifiques qui fragilisent leur avenir. Ils apportent un soutien aux familles et en particulier à celles qui peuvent être en désarroi face aux troubles de la jeunesse et de l’adolescence vécus par leurs enfants. Ils appuient également les professions sociales et médico-sociales et en particulier les professionnels qui sont en questionnement et en difficulté de réponse vis-à-vis de ces familles et de ces jeunes. Enfin, ils développent un partenariat local important notamment avec les maisons des adolescents (MDA) et surtout avec l’Éducation nationale (90 % des PAEJ).
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 191 DPT -->
 
 En 2017, il a été procédé à une rénovation du cahier des charges des PAEJ (Instruction  N° DGCS/2B/2017/118  du 4 avril 2017)  dont :
 
@@ -6563,7 +6379,6 @@ L'AFA a des correspondants en Guadeloupe, Martinique, Guyane, la Réunion, Mayot
 Depuis 2013, un dispositif national de mise à l’abri, d’évaluation, d’orientation des mineurs non accompagnés (MNA) a été mis en place (circulaire Justice et protocole État / ADF du 31 mai 2013). La loi du 14 mars 2016 relative à la protection de l’enfant a donné une base légale à ce dispositif. Ses textes d’application définissent les conditions d’évaluation de la situation de ces jeunes par les départements quant à leur minorité et leur isolement et précisent les modalités de calcul de la clé de répartition de ces mineurs entre les départements.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Les modalités de remboursement aux départements des dépenses de mise à l’abri et d’évaluation de la situation des personnes se déclarant mineures non accompagnées seront modifiées dès le 1er janvier 2019. Cette réforme fait suite au rapport de la mission conjointe entre l’État et l’Association des départements de France (ADF) remis en février 2018. Une aide de 500 euros par jeune évalué sera désormais apportée aux départements. Un remboursement forfaitaire de l’hébergement des jeunes est également prévu, dans la limite de 90 € par jour pendant les 14 premiers jours puis de 20 € les 9 jours suivants. Ces financements devront aussi permettre de proposer un bilan de santé et une prise en charge sanitaire de premier recours aux jeunes concernés.
 
@@ -6598,7 +6413,6 @@ En cela, le programme 177 se rattache à l’axe « améliorer les conditions de
 Les données budgétaires sont exprimées en euros et tous titres confondus (T2, T3, T5 et T6)
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 193 DPT -->
 
 #### LES DISPOSITIFS D’INTERVENTION DU PROGRAMME OUTRE-MER
 
@@ -6631,7 +6445,6 @@ Les crédits prévus pour 2019 sur l’action 12 sont ainsi en hausse compte ten
 La transformation du secteur de l’hébergement se poursuivra également à travers l’approfondissement des outils de programmation territoriale pour favoriser le développement de solutions alternatives permettant de mieux répondre aux besoins des ménages avec enfants qui représentent une part croissante du public hébergé. Une attention particulière sera portée en 2019 à l’amélioration de la fluidité des dispositifs d’hébergement, à l’effectivité et la qualité de la prise en charge à travers le renforcement du rôle des services intégrés d’accueil et d’orientation (SIAO).
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Le référentiel national des prestations (RNP) et l’étude nationale des coûts (ENC) constituent un socle de référence pour définir au plus près des bénéficiaires les prestations servies par les associations et de déterminer leur coût. Le déploiement depuis 2014 sur l’ensemble du territoire du système d’information de l’ENC (SI ENC-AHI 21) permet désormais de disposer chaque année de données de comparaison des coûts par mission et activité dans le secteur de l’hébergement. L’objectif consiste à enrichir les dialogues de gestion entre l’État et les opérateurs de l’hébergement dans une logique de responsabilisation et de contractualisation pluriannuelle.
 
@@ -6652,7 +6465,6 @@ Le programme 137 « Égalité entre les femmes et les hommes » vise à impulser
 21 AHI : Accueil Hébergement Insertion
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 195 DPT -->
 
 <!-- tableau id=p195-t149 pages=195 -->
 - **Titre** : CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE OUTRE-MER
@@ -6681,7 +6493,6 @@ Concernant l'axe culture, des animations sont régulièrement entreprises par l'
 Plus nombreuses dans la population, les femmes demeurent surreprésentées dans les emplois moins bien rémunérés et à temps partiel. Seule la moitié des femmes travaillent à temps complet contre les deux-tiers, des hommes. Par ailleurs, elles sont sous-représentées dans les postes à hautes responsabilités et dans les sphères décisionnelles (30 % de femmes ). Majoritairement employées, elles sont concentrées sur certains métiers de service, de l'éducation et de l’action sanitaire et sociale. La moitié des emplois occupés le sont majoritairement dans le secteur non marchand. La pratique culturelle et sportive révèle les mêmes stéréotypes de genre, parmi les pratiquants sportifs 68 % sont des garçons.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Autre caractéristique, les familles monoparentales sont surreprésentées (près de 110 000 familles: 42%) en Martinique et le taux de chômage des femmes seules avec enfants est de 34 % contre 21 % pour celles sans enfants. Leur entrée dans la vie professionnelle est retardée par rapport aux jeunes hommes.
 
@@ -6720,7 +6531,6 @@ Enfin en 2018 est créé l'observatoire territorial des violences faites aux fem
 . La campagne annuelle pour l'élimination des violences faites aux femmes à la suite de la déclinaison du thème « La violence Psychologique » traitera du thème « Les Harcèlements ». En effet les acteurs en charge des victimes dénoncent une plus grande augmentation des violences non physiques qui sont tout autant destructrices de l’intégrité de la victime.
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 197 DPT -->
 
 Les femmes en situation de prostitution de rue restent majoritairement d'origine étrangère. Elles sont prises en charge par la  Croix rouge  dans le cadre du Service d'accompagnement et d'Insertion des Personnes immigrées. 67 femmes ont bénéficié de suivi psychologique et accompagnement social. Un agrément fut accordé à la Croix rouge  dans le cadre du dispositif de parcours de sortie de la prostitution.
 
@@ -6747,7 +6557,6 @@ L’accueil de jour, géré par la fédération féminine d’organisation et de
 Pour la mise en œuvre du dispositif de sortie de la prostitution, deux associations interviennent sur le sujet aux côtés du planning familial « Aide Guadeloupe »’’ et de « Gwada-Uni-Vers »’’ qui assurent des maraudes et accompagnent les femmes prostituées dans leurs démarches avec le soutien financier du Conseil départemental.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 GUYANE
 
@@ -6780,7 +6589,6 @@ Les accords locaux impliquant plusieurs partenaires au bénéfice de la promotio
 Des actions ont été menées en lien avec des établissements scolaires axés sur l’audiovisuel et des entreprises pour promouvoir la mixité des métiers. Une opération qui va se poursuivre en 2019 pour créer un lien plus étroit entre professionnels et jeunes en formation afin de renforcer la mixité.
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 199 DPT -->
 
 Le Plan régional de l’entreprenariat (PAR) au féminin  a fait l’objet d’un renouvellement le 20 juin 2018. La dynamique pour l’entreprenariat féminin se poursuit dans la continuité du dernier accord cadre national du 6 octobre 2018. Pour cette deuxième génération du PAR 2018-2020, les six signataires du programme (CDC, État, Région Réunion, Caisse d’épargneet BNP Paribas), se sont associés à une vingtaine de partenaires signataires d’une charte d’engagement et investis pour assurer la mise en œuvre opérationnelle du second PAR;
 
@@ -6803,7 +6611,6 @@ Une des priorités du territoire est l’égalité professionnelle. L’applicat
 Les acteurs de la création d’entreprise se sont également fortement mobilisés autour de l’entrepreneuriat au féminin (pour rappel à Mayotte 56 % des créateurs sont des femmes) à travers l’organisation de plusieurs manifestations au cours de l’année tel que le salon de l’entrepreneuriat au féminin ou la semaine de l’entrepreneuriat au féminin. La signature du plan d’action régionale pour l’entrepreneuriat au féminin est prévue pour la fin de l’année et portera essentiellement sur l’accompagnement post-création, la formation et le mentoring des porteuses de projet.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 La convention pour le respect et l’égalité entre les filles et les garçons est également en cours de renouvellement et sera signé au plus tard au premier semestre 2019.Les collectivités commencent à se mobiliser autour des questions sur l’égalité filles-garçons face notamment à certains comportements violents qui ont lieu sur le territoire de leurs communes. Des partenariats ont été établis avec les établissements scolaires pour des actions communes.
 
@@ -6842,7 +6649,6 @@ En matière de lutte contre les stéréotypes sexistes et sexuels,  une réflexi
 Aussi, l’État s’engage à poursuivre ses engagements avec l’association Le CLEF et signera prochainement la nouvelle convention (2018-2020), en confortant cette structure qui poursuivra la dynamique engagée à la suite de sa réorganisation, mais également en ce qui concerne la consolidation du réseau et la formation des professionnels. Cette structure est depuis 2016, structure référente « violences conjugales » sur l’archipel.
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 201 DPT -->
 
 La DDF SPM assure le soutien aux associations sensibles aux violences faites aux femmes afin de les accompagner dans leurs initiatives nouvelles, mais également pour le maintien des dispositifs existants. A titre d’illustration, un soutien a été apporté à une nouvelle association locale « femmes de tous horizons » lors de l’organisation d’ateliers pour la journée du 8 mars (échanges et informations sur la condition féminine en France et dans le monde, atelier self défense…).
 
@@ -6877,7 +6683,6 @@ Le programme 137 ne dispose pas de crédits d’investissement.
 La politique publique en matière d’accès au droit et à la justice doit permettre à toute personne qui le souhaite d’avoir connaissance de ses droits et de les faire valoir quels que soient sa situation sociale et son domicile. Elle concerne tous les domaines de la vie quotidienne (travail, logement, consommation, famille, etc.) que l’usager soit demandeur d’information, de diagnostic juridique ou d’aide aux démarches ou encore concerné par une action en justice ou un contentieux familial. Elle associe les professionnels du droit, le milieu associatif, les collectivités territoriales et est orientée prioritairement vers les personnes pour lesquelles l’accès au droit et à la justice est le moins aisé. À ce titre le programme se rattache à l’axe transversal « améliorer les conditions de vie des citoyens outre-mer ».
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 <!-- tableau id=p202-t136 pages=202 -->
 - **Titre** : CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE OUTRE-MER
@@ -6902,7 +6707,6 @@ L’accès à la connaissance de ses droits est mis en œuvre par les conseils d
 Le programme 101 subventionne 17 associations outre-mer. À la Guadeloupe, une association propose un service de médiation familiale et un espace de rencontre. À la Martinique, deux associations gèrent un service de médiation familiale, et deux autres  un espace de rencontre. En Guyane, une association gère un service mixte de médiation familiale et d’espace de rencontre. À la Réunion, quatre associations gèrent un service de médiation familiale, une cinquième  propose un service mixte médiation familiale et espace de rencontre. À Mayotte, une association gère un service de médiation familiale et deux autres proposent un service mixte médiation familiale et espace de rencontre.
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 203 DPT -->
 
 En Nouvelle-Calédonie, une association gère un espace de rencontre. À Saint-Pierre-et-Miquelon, une association propose un service de médiation. Enfin en Polynésie Française une association gère un espace de rencontre. A noter également que, comme 10 autres tribunaux de grande instance, celui de Saint-Denis de la Réunion expérimente la tentative de médiation familiale obligatoire préalable à la saisine en modification du juge aux affaires familiales ; trois associations de médiation familiale sont subventionnées à cette fin.
 
@@ -6927,7 +6731,6 @@ Le programme 310 contribue à la politique transversale en faveur des outre-mer 
 Les crédits concourant à la politique transversale de l’État en outre-mer demeurent généralement stables d’une année à l’autre et sont répartis entre les dépenses de personnel (titre 2) et les dépenses de fonctionnement (titre 3).
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 <!-- tableau id=p204-t114 pages=204 -->
 | Numéro et intitulé du programme ou de l’action | Exécution 2017 Autorisations Crédits d’engagement de paiement | Exécution 2017 Autorisations Crédits d’engagement de paiement | LFI 2018 Autorisations Crédits d’engagement de paiement | LFI 2018 Autorisations Crédits d’engagement de paiement | PLF 2019 Autorisations Crédits d’engagement de paiement | PLF 2019 Autorisations Crédits d’engagement de paiement |
@@ -6962,7 +6765,6 @@ Les personnels en poste à Saint-Martin, victimes de l’ouragan IRMA, ont fait 
 Le programme 165 « Conseil d’État et autres juridictions administratives » regroupe les moyens affectés au Conseil d’État, aux cours administratives d’appel, aux tribunaux administratifs et à la Cour nationale du droit d’asile (CNDA).
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 205 DPT -->
 
 Le programme a pour finalité de garantir le respect du droit par l’administration. Cette mission générale inclut : le jugement des différends opposant l’administration et les administrés, le conseil aux autorités publiques dans l’élaboration des projets de loi et d’ordonnance ainsi que des principaux décrets, la réalisation d’études et d’expertises juridiques au profit des administrations. Par sa double fonction, juridictionnelle et consultative, le programme assure la soumission de l’administration française au droit : il est ainsi un des rouages essentiels de l’État de droit dans notre pays.
 
@@ -6991,7 +6793,6 @@ Des configurations spécifiques ont été définies pour permettre une installat
 S’agissant du patrimoine, le principal projet immobilier concerne le relogement du tribunal administratif de Guadeloupe, prévu pour 2019-2020. Plusieurs autres opérations sont envisagées (sécurisation des locaux de La Réunion, accessibilité en Nouvelle-Calédonie notamment).
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 #### -Tribunal administratif de la Guadeloupe :
 
@@ -7026,7 +6827,6 @@ La stratégie pour 2019 reste structurée autour de trois axes :
 S’agissant de la politique transversale outre-mer, le programme CPPI contribue plus particulièrement à son axe 4 « Améliorer les conditions de vie des citoyens outre-mer ».
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 207 DPT -->
 
 <!-- tableau id=p207-t149 pages=207 -->
 - **Titre** : CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE OUTRE-MER
@@ -7058,7 +6858,6 @@ La contribution du programme CPPI à l’outre-mer couvre les domaines suivants 
 - Les dépenses du fonds interministériel de prévention de la délinquance (FIPD) exécutées en outre-mer (action 10). L’ensemble des actions du FIPD sont développées sur la totalité du territoire.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 #### LES INVESTISSEMENTS STRUCTURANTS DU PROGRAMME OUTRE-MER
 
@@ -7097,7 +6896,6 @@ En lien avec la Direction générale des Outre-mer (DGOM), la Martinique avait �
 Au titre de l'action 01 «Fonctionnement courant des administrations déconcentrées » le périmètre des services soutenus par le programme 333 est celui des directions suivantes : direction de la jeunesse, des sports et de la cohésion sociale (DJSCS), direction de l’environnement, de l’aménagement et du logement (DEAL), direction des affaires culturelles (DAC), direction des entreprises, de la concurrence, de la consommation, du travail et de l'emploi
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 209 DPT -->
 
 (DIECCTE). De plus, cette extension intègre également les crédits de fonctionnement courant de la délégation régionale à la recherche et à la technologie (DRRT) ainsi que de la délégation régionale aux droits des femmes et à l'égalité (DRDFE).
 
@@ -7133,7 +6931,6 @@ Les données budgétaires sont exprimées en euros et tous titres confondus (T2,
 Alors que les deux premiers plans d’action (2008-2010 et 2011-2013) ont permis d’améliorer les connaissances sur l’impact sanitaire de la chlordécone, le troisième (2014-2020) vise non seulement à poursuivre les actions engagées pour protéger la population (recherche et surveillance des denrées) et à accompagner les professionnels fortement concernés (ex : pêcheurs), mais également à créer les conditions d’un développement durable de la qualité de vie sur le plan économique, sanitaire, social et culturel. L’année 2015 a vu la première année de plein exercice du plan Chlordécone III.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 En plus des crédits votés dans le cadre dela LFI sont transférés, en gestion, des crédits issus du programme 149 « Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture » destinés à l’aide sociale pour les populations maritimes de Guadeloupe et de Martinique touchées par la Chlordécone. Ce dispositif d’accompagnement des pêcheurs dans l'adaptation structurelle de la pêche à la pollution par la chlordécone s’élève à 1.9 M€ au titre de 2017 (dont 1.5 M€ transférés trop tardivement en 2016 et ayant par conséquent donné lieu à un report sur 2017), 0.2 M€ en 2018 puis 0.1 M€ en 2019.
 
@@ -7158,7 +6955,6 @@ CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE OUTRE-MER
 Les actions du programme 206 qui contribuent à la politique transversale de l’outre-mer relèvent de l’axe 4  qui vise à améliorer les conditions de vie des citoyens outre-mer, à savoir la prévention et la gestion des  risques inhérents à la production végétale (action n°01) pour un montant de 1,2 M€  en 2019, la lutte contre les maladies animales et la protection  des animaux (action n°02) à hauteur de 1,7 M€  en 2019, la prévention et la gestion des risques sanitaires liés aux denrées alimentaires  (action n°03) pour un montant de 332 k€, la mise en œuvre de la politique de sécurité et de qualité sanitaires de l’alimentation (action n°06) qui représente la majorité des crédits consacrés à l’outre-mer avec 12,7 M€ en PLF 2019 et enfin la qualité de l’alimentation et l’offre alimentaire (action n°08) à hauteur de 0,5M€.
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 211 DPT -->
 
 <!-- tableau id=p211-t114 pages=211 -->
 | Numéro et intitulé du programme ou de l’action | Exécution Autorisations d’engagement | 2017 Crédits de paiement | LFI Autorisations d’engagement | 2018 Crédits de paiement | PLF Autorisations d’engagement | 2019 Crédits de paiement |
@@ -7187,7 +6983,6 @@ Le programme 203 « Infrastructures et services de transports » porte à la foi
 Ce programme participe à la politique transversale en faveur des Outre-mer à travers le développement et la modernisation des différentes infrastructures et services de transports (aéroports, ports, voies routières ou fluviales, transports collectifs urbains) visant à améliorer les conditions de vie des citoyens d’Outre-mer notamment par le désenclavement de leurs territoires (axe n°4).
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 #### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE OUTRE-MER
 
@@ -7229,7 +7024,6 @@ S’agissant des crédits LFI 2018 hors infrastructures et transports aériens (
 Il est précisé que la nomenclature du programme 203 a changé au 1 er janvier 2018 au profit d’une présentation par modes de transport et non plus sur une logique infrastructures / services. Les nouveaux domaines fonctionnels sont donc précisés ci-dessous pour les crédits LFI 2018.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 LES INVESTISSEMENTS STRUCTURANTS ET DISPOSITIFS D’INTERVENTION EN OUTRE-MER
 
@@ -7264,7 +7058,6 @@ ACTIONS EN FAVEUR DES ÎLES DE SAINT-BARTHÉLEMY ET SAINT-MARTIN APRÈS LE PASSA
 Pas de crédits spécifiques alloués relevant du P203.
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 215 DPT -->
 
 LE PLAN D'ACTION EN FAVEUR DE MAYOTTE
 
@@ -7306,7 +7099,6 @@ Les données budgétaires sont exprimées en euros et tous titres confondus (T2,
 Le programme 232 « Vie politique, cultuelle et associative » participe au financement public des partis et groupements politiques d’outre-mer qui, en application des dispositions de l’article 9 de la loi du 11 mars 1988 relative à la transparence financière de la vie politique, bénéficient d’un régime dérogatoire par rapport à celui applicable pour les partis politiques de l’Hexagone. Ainsi, 17 partis politiques ultra-marins sont éligibles à l’aide publique en 2018.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Par ailleurs, le programme 232 porte également tous les crédits relatifs à l’organisation matérielle des consultations et des scrutins en outre-mer. En 2018, les départements et collectivités d’outre-mer sont concernés par les élections territoriales en Polynésie française et la consultation sur l’accession de la Nouvelle-Calédonie à la pleine souveraineté le 4 novembre prochain. Plusieurs élections législatives partielles ont été organisées en Guyane, à Mayotte, et à Wallis-et-Futuna ; une élection législative partielle est également prévue le 23 septembre à La Réunion. D’éventuelles élections partielles pourraient également s’ajouter au présent calendrier électoral.
 
@@ -7351,7 +7143,6 @@ Depuis la fin de l’année 2017, à la suite de la concertation et des audition
 - Pour une France en pleine forme : développer le sport-santé-bien-être.
 
 <!-- p. 217 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 217 DPT -->
 
 Aussi, ils constituent naturellement les grands axes de travail des directions régionales de la jeunesse, des sports et de la cohésion sociale, les services déconcentrés du ministère des sports, présents sur l’ensemble du territoire national, en métropole et dans les outremers. Les directions de la jeunesse, des sports et de la cohésion sociale (DJSCS) ultramarines, ainsi que les services de l’État présents dans les collectivités ultramarines à statuts particuliers (la Direction de la jeunesse et des sports de Nouvelle-Calédonie (DJSNC), la Direction de la cohésion sociale, du travail, de l’emploi et de la population (DCSTEP) à Saint-Pierre et Miquelon, la Mission d’aide et d’assistance technique (MAAT) en Polynésie Française et le Service territorial de la jeunesse et des sports (STJS) à Wallis-et-Futuna) sont destinataires des crédits régionaux du BOP 219 et, de même qu’en métropole, travaillent de concert avec les collectivités territoriales, en cohérence avec le cadre juridique qui est le leur, pour déployer des actions et dispositifs qui répondent aux axes précédemment cités. En parallèle, l’appréhension des territoires ultramarins par le ministère des sports s’inscrit dans le cadre d’une démarche de réduction des inégalités, en réponse à l’objectif législatif porté par la loi d u 28 février 2017 relative à l'égalité réelle outre-mer, dite loi EROM.
 
@@ -7373,7 +7164,6 @@ Les contributions du centre national de développement du sport (CNDS), qui fina
 Le BOP 219, dont la programmation revient aux services déconcentrés notamment compétents dans les champs de l’égalité des chances et de la jeunesse, est essentiellement mobilisé pour financer les mesures et dispositifs opérationnels qui répondent au deuxième axe stratégique parmi les 6 qui concourent à la politique transversale Outre- mer : Offrir une véritable égalité des chances à la jeunesse Outre-mer, que ce soit en termes de promotion du sport pour tous, de développement du sport de haut niveau, ou encore de soutien à la formation aux métiers du sport. À titre d’exemple et pour son exemplarité, citons le dispositif « Jeunes talents Mahorais » à Mayotte, qui bénéficie aux jeunes sportifs Mahorais talentueux et leur permet de rejoindre le CREPS de La Réunion.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Par ailleurs, dans une approche relevant de la cohésion sociale et de la convergence avec les conditions de vie en métropole, le BOP 219 couvre l’ensemble des axes stratégiques à la politique transversale Outre-mer. Concernant l’axe 1 : chaque DJSCS abrite en son sein un pôle « Emploi et formation » dont les missions principales consistent à conseiller, accompagner et contrôler les organismes en charge des formations du secteur sport et animation. Les DJSCS habilitent ou agréent les formations et délivrent également les diplômes. En termes d’architecture du BOP 219, ces missions sont portées par l’action 2 « Promotion des métiers du sport ». En 2017, 150 858 € ont été engagés par les DJSCS en faveur de cette action.
 
@@ -7404,7 +7194,6 @@ L’objectif de ce document est de répondre aux enjeux suivants :
 - La modernisation des équipements sportifs en vue de leur accessibilité aux personnes à mobilité réduite ;
 
 <!-- p. 219 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 219 DPT -->
 
 - L’installation d’espaces à caractère sportif de type Plaines sportives, Dojos ;
 
@@ -7441,7 +7230,6 @@ Le plan d’action gouvernemental en faveur de Mayotte mentionne deux mesures «
 Les ETPT et les dépenses de titre 2 « dépenses de personnel » correspondant sont imputés sur le P124 « Conduite et soutien des politiques sanitaires, sociales, de la jeunesse et des sports ». Les données relatives aux ETPT sont transmises à l’administration centrale dans le cadre de l’enquête annuelle, dite enquête activité. Les données complètes disponibles actuellement s’étendent jusqu’à l’année 2016, l’ensemble des territoires n’ayant pas encore renseigné l’enquête 2017. Les domaines et sous-domaines d’activités dans lesquels les ETPT sont mobilisés sont les suivants : emploi-formation-certification ; animation territoriale ; pilotage ; organisation et fonctionnement ; financement ; qualité et sécurité.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 <!-- tableau id=p220-t150 pages=220 -->
 - **Titre** : On peut observer l’évolution suivante, soit une diminution de 6,98 % entre 2013 et 2016 :
@@ -7473,7 +7261,6 @@ Afin de tenir compte des spécificités ultramarines, le règlement général du
 Ce plan propose une approche pragmatique et adaptée aux spécificités de ces territoires. Tous les projets sont susceptibles d’être accompagnés dès lors qu’ils répondent à un diagnostic territorial concerté associant toutes les parties prenantes (État, collectivités territoriales, mouvement sportif, etc.).
 
 <!-- p. 221 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 221 DPT -->
 
 Ainsi, pour l’année 2017 (et hors fonds exceptionnel d’investissement- FEI financé par le ministère de l’Outre-mer), 56 projets ont été soutenus pour un montant global de 10 944 600 €. Un seul projet a été aidé à 100 % : le projet du parcours sportif de santé d’Uvéa, porté par l’Assemblée territoriale des îles Wallis et Futuna.
 
@@ -7490,7 +7277,6 @@ L’équipement envisagé devait figurer dans une de ces trois catégories : éq
 Enfin, pour 2018, le Conseil d’administration du CNDS a voté une enveloppe de 7 M€ pour le plan Outre-mer et Corse permettant de respecter ainsi l’engagement pris de 20 M€ sur deux ans compte tenu des 13 M€ d’ores et déjà financés sur 2017.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 #### Concernant les subventions attribuées au plan local
 
@@ -7513,7 +7299,6 @@ Ainsi, s’agissant du dispositif d’aide à l’organisation des grands évén
 [^22]: 22 La répartition de la part territoriale actée à l’occasion de la réforme en 2014 par les membres du CA du CNDS est la suivante : métropole 90,3% / DOM 7,4% et COM 2,3%.
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 223 DPT -->
 
 Concernant, le fonds d’aide à la production audiovisuelle, aucun soutien n’a été accordé en 2017 à un bénéficiaire ultramarin. Néanmoins, pour l’exercice 2018, 4 bénéficiaires ont d’ores et déjà été soutenus, pour un montant cumulé de 144,5 K€ (soit 14% de l’enveloppe globale en cours de répartition), pour un projet audiovisuel assurant la promotion de la pratique en outre-mer :
 
@@ -7553,7 +7338,6 @@ Le programme 212 « Soutien de la politique de la défense », sous la responsab
 Il est rattaché à l’axe 4 de la politique transversale outre-mer (« améliorer les conditions de vie des citoyens outre-mer »), à travers l’action immobilière et sociale du ministère des armées.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 <!-- tableau id=p224-t136 pages=224 -->
 - **Titre** : CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE OUTRE-MER
@@ -7586,7 +7370,6 @@ L'action sociale outre-mer est mise en œuvre au niveau local par cinq échelons
 Les personnels du ministère des armées mutés avec leur famille dans les départements, territoires ou collectivités territoriales d’outre-mer bénéficient, dans un cadre interarmées, d’un logement, soit appartenant à l’État, soit loué et mis à leur disposition. La gestion qualitative et quantitative du parc de logements est assurée par le bureau du logement (BIL) de la base de défense locale, chargé de rechercher des logements et de proposer l’affectation de ces logements. La décision d'attribution d'un logement, prise par le commandement militaire, permet la venue sur le territoire de la famille du militaire. En contrepartie, une retenue est réalisée sur le traitement du personnel concerné.
 
 <!-- p. 225 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 225 DPT -->
 
 Les loyers versés aux bailleurs insulaires ont représenté 53 M€ en 2017.
 
@@ -7609,7 +7392,6 @@ Entre 1966 et 1996, des essais nucléaires ont été conduits à Mururoa et Fang
 Chaque année, environ 105 000 étrangers issus des pays tiers à l’Union européenne arrivent régulièrement et souhaitent s’installer durablement en France. Le ministère de l’intérieur porte le pilotage de la politique d’accueil et d’intégration des étrangers primo-arrivants, seule politique spécifique en faveur des étrangers. La loi du 7 mars 2016 relative au droit des étrangers en France a posé les principes de cette politique qui s’appuie sur la construction d’un parcours d’intégration républicaine destiné à créer les conditions d’une intégration réussie. Ce parcours a pour première étape le contrat d’intégration républicaine (CIR) qui, outre un entretien d’orientation, comprend des cours de langue française et une formation civique. Le comité interministériel à l’intégration du 5 juin 2018 a arrêté une série de mesures en faveur de l’intégration comprenant notamment le doublement des cours de langue et de formation civique. La loi pour une immigration maîtrisée, un droit d’asile effectif et une intégration réussie adoptée le 1 er août 2018 a pris acte de ces décisions en complétant le contenu du contrat d’intégration républicaine par un accompagnement vers l’orientation professionnelle.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Après l’accomplissement du CIR, le parcours d’intégration se poursuit par des actions organisées sur les territoires.
 
@@ -7639,7 +7421,6 @@ C’est par l’accueil des primo-arrivants en France que débute leur parcours 
 L’individualisation de l’accueil des étrangers primo-arrivants est assurée par un entretien personnalisé en début et à la fin du contrat permettant une évaluation des besoins et une orientation vers les services appropriés.
 
 <!-- p. 227 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 227 DPT -->
 
 Par la signature du CIR, l’étranger primo-arrivant s’engage à respecter les principes et valeurs de la société française et de la République et à suivre avec sérieux et assiduité les formations qui lui sont prescrites.
 
@@ -7676,7 +7457,6 @@ Le programme 345 « service public de l’énergie » est rattaché à la missio
 La péréquation tarifaire concerne en 2019 1,59 Md€ sur les 3,2 Mds€ inscrits au PLF (1,34 Md€ pour les Outre-Mer et 0,25 Md€ pour la Corse et les îles bretonnes). Ces crédits seront versés aux fournisseurs d’électricité supportant des surcoûts de production d’électricité ainsi que des surcoûts d’achat d’électricité dans le cadre de contrats conclus entre les producteurs tiers et les fournisseurs historiques.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 <!-- tableau id=p228-t114 pages=228 -->
 | Numéro et intitulé du programme ou de l’action | Exécution Autorisations d’engagement | 2017 Crédits de paiement | LFI Autorisations d’engagement | 2018 Crédits de paiement | PLF Autorisations d’engagement | 2019 Crédits de paiement |
@@ -7710,7 +7490,6 @@ Il n’y a pas d’opérateurs de l’État rattachés au programme au sens de l
 Le programme 217 « Conduite et pilotage des politiques de l’écologie, du développement et de la mobilité durables » a pour vocation d’être au service des politiques publiques mises en œuvre par le ministère de la transition écologique et solidaire (MTES) et du ministère de la cohésion des territoires (MCT).
 
 <!-- p. 229 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 229 DPT -->
 
 A ce titre, le programme 217 s’inscrit particulièrement dans l’axe 4 « Améliorer les conditions de vie des citoyens d’outre-mer » et dans l’axe 5 « Favoriser le développement durable des territoires en partenariat avec les collectivités » du document de politique transversale où il est décrit plus amplement.
 
@@ -7750,7 +7529,6 @@ L’objectif stratégique du programme 793 « électrification rurale » est de 
 Le programme 794 porte quant à lui des dépenses visant à financer des unités de production décentralisées d’électricité notamment dans les départements et régions d’outre-mer (DROM).
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ELECTRIFICATION DU CIRQUE DE MAFATE A LA REUNION
 
@@ -7775,7 +7553,6 @@ Par ailleurs, un budget complémentaire exceptionnel de 6 M€ a d'ores et déj�
 Il n’y a pas d’opérateurs de l’État rattachés au compte d’affectation spéciale au sens de la Lolf.
 
 <!-- p. 231 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 231 DPT -->
 
 #### OBJECTIF TRANSVERSAL
 
@@ -7829,7 +7606,6 @@ N1 = Somme des emménagements dans les logements locatifs proposés à la locati
 N2 = Somme des logements locatifs loués ou proposés à la location depuis au moins un an. Les premières mises en location ne sont pas comptabilisées.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 #### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -7876,7 +7652,6 @@ Le ministère chargé de l’outre-mer fait de la lutte contre l’habitat indig
 <!-- /tableau -->
 
 <!-- p. 233 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 233 DPT -->
 
 Précisions méthodologiques
 
@@ -7902,7 +7677,6 @@ Les prévisions tiennent compte des tendances observées les années précédent
 <!-- /tableau -->
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Précisions méthodologiques
 
@@ -7939,7 +7713,6 @@ Source des données : Agence nationale de santé publique (ANSP) pour le traitem
 Mode de calcul de l’indicateur : Le taux de participation est le rapport entre le nombre de personnes dépistées et la population cible du dépistage (hommes et femmes de 50 à 74 ans) dont sont extraites les personnes exclues du dépistage pour raisons médicales. Il est défini par le rapport : Nombre de personnes ayant réalisé un test de dépistage sur la période N-1 / N Population moyenne éligible (Insee de 50 à 74 ans) sur la période N-1 / N La population moyenne éligible est obtenue en faisant la moyenne arithmétique de la population cible Insee des personnes de 50 – 74 ans des années civiles N-1 et N, à laquelle il faut soustraire le nombre moyen (moyenne arithmétique) des personnes de 50 – 74 ans exclues du programme pour des raisons médicales au cours de ces deux années civiles. La standardisation permet, en appliquant une même structure d’âge et de sexe (celle de la population française 2009, projection Insee 2007-2042) aux unités géographiques, de comparer les résultats entre ces unités (départements ou régions) et d’étudier les évolutions dans le temps de l’indicateur.
 
 <!-- p. 235 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 235 DPT -->
 
 #### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -7990,7 +7763,6 @@ Périmètre
 Outre-mer.
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Mode de calcul
 
@@ -8037,7 +7809,6 @@ Bien que l’ensemble des actions du plan « chlordécone » concourent à rédu
 <!-- /tableau -->
 
 <!-- p. 237 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 237 DPT -->
 
 Précisions méthodologiques
 
@@ -8070,7 +7841,6 @@ Les prévisions pour les denrées végétales et animales d'origine terrestre so
 Les résultats observés pour la production halieutique sont plus fluctuants et doivent être interprétés avec prudence, car le très grand nombre et la très forte hétérogénéité des espèces et des zones de pêche rendent les résultats très variables, Les résultats de cet indicateur ne peuvent donc être analysés que sur le long terme. Les cibles ont été fixées sur la base d'un tendanciel à la baisse, traduisant l'impact positif des  mesures de prévention mises en œuvre par le Plan pour éviter l’arrivée sur le marché de denrées dépassant les limites maximales de résidus en chlordécone. L’objectif pour ce sous-indicateur est d’enregistrer une amélioration progressive en 2019, notamment grâce aux mesures prises pour lutter contre la pêche informelle et pour identifier et sanctionner les produits non conformes issus de la pêche de plaisance.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 #### OBJECTIF N° 22
 
@@ -8108,14 +7878,12 @@ Source des données
 Source des données : Base de données de l’Office français de l’immigration et de l’intégration (OFII).
 
 <!-- p. 239 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 239 DPT -->
 
 #### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
 La maîtrise de la langue niveau A1 est déterminante pour permettre à l’étranger de réussir son intégration. Les prévisions et objectifs sont établis à partir des premières évaluations réalisées depuis 2016 à la suite de la mise en place du contrat d’intégration républicaine. L’allongement de la durée de la formation devrait permettre une progression du pourcentage des bénéficiaires qui atteindront ce niveau. Le coût moyen horaire de gestion de la formation linguistique a vocation à baisser du fait des économies d’échelle liées à l’intégration des formations de niveau A2.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 #### AXE 5 : FAVORISER LA TRANSITION ÉNERGÉTIQUE DES TERRITOIRES EN PARTENARIAT AVEC LES COLLECTIVITÉS
 
@@ -8150,7 +7918,6 @@ Aussi, des prélèvements sur recettes (PSR) et sept programmes relevant de cinq
 \1. Outre-mer ; 2. Écologie, développement et mobilité durables ;
 
 <!-- p. 241 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 241 DPT -->
 
 \3. Relations avec les collectivités territoriales ; 4. Cohésion des territoires ; 5. Transition énergétique.
 
@@ -8202,7 +7969,6 @@ ACTIONS SUR LESQUELLES SONT IMPUTÉS LES CRÉDITS
 L'action n°02 « Aménagement du territoire » vise à contribuer au développement économique et social des territoires ultramarins en participant financièrement aux projets d’investissements structurants portés par les DOM-COM, par le biais des Contrats de plan État-Région (CPER) 2015/2020 dans les 5 DOM et les contrats de développement dans les collectivités d’outre-mer.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Cette intervention se concrétise par :
 
@@ -8229,7 +7995,6 @@ L'action n°06 « Collectivités territoriales » répond à une triple vocation
 L'action n°08 « Fonds exceptionnel d’investissement » (FEI) : le but du FEI est d’apporter une aide financière de l’État aux personnes publiques qui réalisent dans les départements et collectivités d’outre-mer des investissements portant sur des équipements publics collectifs, lorsque ces investissements participent de manière déterminante au développement économique, social, environnemental et énergétique local en complément des opérations arrêtées dans le cadre des contrats de projets et de développement.
 
 <!-- p. 243 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 243 DPT -->
 
 Les investissements concernent notamment les domaines suivants :
 
@@ -8276,7 +8041,6 @@ Depuis le 1er janvier 2017, la bonification des prêts aux collectivités territ
 - et d'autre part, une sur-bonification permettant de soutenir les projets ayant un impact en faveur du climat. Cette dernière enveloppe complétée par une ligne d'assistance à maîtrise d'ouvrage constitue l'« équivalent fonds vert », réservé en 2017 aux PTOM du Pacifique, puis accessible depuis 2018 à l'ensemble des outre-mer.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Pour 2019, les créditsdévolus a cette action sont de 39,3M€ en AE et 32,4M€ en CP, dont un abondement de 15 M€ en AE et 12 M€ en CP, permis par la rebudgétisation de la TVA «  non perçue récupérable »  et du dispositif d’abattement d’impôt sur le revenu dont bénéficient les contribuables domiciliés dans les départements et régions d’outre-mer.
 
@@ -8311,7 +8075,6 @@ Les crédits du programme 112 rattachés à l’axe 5 de la politique transversa
 Les données budgétaires sont exprimées en euros et tous titres confondus (T2, T3, T5 et T6)
 
 <!-- p. 245 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 245 DPT -->
 
 Les crédits consacrés à l’axe 5 de la politique transversale Outre-mer correspondent à trois dispositifs gérés par le CGET :
 
@@ -8346,7 +8109,6 @@ Le programme 112 participe à la politique interministérielle de l’État en f
 Plus précisément, les études et les CPER  sont respectivement gérés par la direction des stratégies territoriales et la mission « contractualisation et partenariats territoriaux ».
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 #### CONDUITE ET PILOTAGE DES POLITIQUES DE L’ECOLOGIE, DU DEVELOPPEMENT ET DE LA MOBILITE DURABLE (217)
 
@@ -8385,7 +8147,6 @@ Les crédits participant à la politique de l’Outre-mer sont imputés hors tit
 A la suite de l'ouragan Irma, la DEAL a participé au centre opérationnel mis en place par la préfecture de Guadeloupe. A ce titre, elle a affecté deux agents en appui sur place auprès de la préfecture déléguée et de son service technique. Lors de cette phase de traitement de l’urgence, la DEAL a pris en charge l’installation de locaux provisoires sur Saint-Martin ainsi que l’équipement des postes de travail. Une dotation de 85 000 € a été attribuée à la DEAL Guadeloupe en 2017 pour faire face à ces dépenses d’urgence.
 
 <!-- p. 247 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 247 DPT -->
 
 La seconde phase d’intervention des services du MTES et du MCT porte sur l'organisation territoriale de l’État avec la création d'une unité territoriale de la DEAL à Saint-Martin. Un budget de 61 500 € a été prévu en 2018 pour le fonctionnement courant de cette nouvelle unité territoriale.
 
@@ -8428,7 +8189,6 @@ Afin de protéger ce patrimoine naturel, des mesures de conservation et de resta
 - l’élaboration d'ici2020 de plans nationaux d’actions multi-espèces ou habitats pour les espèces les plus en danger (action 42 du plan), en particulier dans les territoires d’outre-mer. Ces plans d’actions permettent de faire la synthèse des connaissances disponibles et des menaces et d’identifier les priorités qui seront portées par les partenaires du plan. L’intérêt de ces plans est de pouvoir identifier les actions qui contribuent à la préservation de plusieurs espèces, simultanément, et ainsi de démultiplier l’action.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 - Un partenariat établi dès la rentrée 2018 entre le ministère de l’éducation nationale et le ministère de la Transition écologique et solidaire pour ancrer la biodiversité aucœur du système éducatif (action 75 du plan) qui passera, concernant spécifiquement les outre-mer, par la mise en place, en lien avec le ministère des outre-mer et l’Agence française pour la biodiversité, d'un réseau d’aires marines et terrestres éducatives.
 
@@ -8464,7 +8224,6 @@ La politique des sites comporte plusieurs volets :
 Certains de ces sites sont reconnus au niveau international avec l’inscription sur la Liste du patrimoine mondial (Pitons, cirques et remparts de l’Île de la Réunion et lagons de Nouvelle-Calédonie).
 
 <!-- p. 249 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 249 DPT -->
 
 Une part importante des sites à potentiel d’inscription sur la Liste du patrimoine mondial de l’UNESCO sont situés en outre-mer. Ils sont présents sur la liste indicative de la France et font l’objet, au-delà d’une candidature, d’un projet de territoire mobilisant la population locale. Il s’agit, à ce stade, de la Martinique et des Marquises. La Guadeloupe, la Guyane, Mayotte et les Terres australes et antarctiques françaises disposent également de caractéristiques justifiant de leur valeur universelle et exceptionnelle.
 
@@ -8501,7 +8260,6 @@ Au regard des enjeux forts des territoires ultramarins en termes de biodiversit�
 Le ministère finance également depuis 15 ans l’IFRECOR (initiative française pour les récifs coralliens) qui est une plate-forme de mise en réseau des acteurs pour la mise en œuvre d’un programme d’actions pour la gestion durable des récifs coralliens (10% des récifs coralliens mondiaux) et de leurs écosystèmes associés (mangroves, herbiers).
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 L’action de l’IFRECOR se structure autour de plans quinquennaux. Le plan actuellement en vigueur couvre la période 2016/2021.
 
@@ -8528,7 +8286,6 @@ Le pilotage du programme 113 relève de la compétence du directeur général de
 - les établissements publics sous tutelle ou cotutelle du programme 113 intervenant en Outre-mer : l’agence française pour la biodiversité (AFB), les 3 parcs nationaux outre-mer (Guadeloupe, Guyane et Réunion), le conservatoire de l’espace littoral et des rivages lacustres (CELRL) et l’office national de la chasse et de la faune sauvage (ONCFS).
 
 <!-- p. 251 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 251 DPT -->
 
 - l’Agence de financement des infrastructures de transport de France (AFITF) qui apporte des concours financiers dans le cadre de la politique de défense contre la mer et de gestion du trait de côte et le réseau scientifique et technique du MTES, notamment le CEREMA et l’IGN;
 
@@ -8549,7 +8306,6 @@ Il est par ailleurs à souligner que ce programme de solidarité a vocation à s
 Concernant les actions en faveur des îles de Guadeloupe, Saint-Barthélemy et Saint-Martin après le passage des cyclones et ouragans Irma et Maria en septembre 2017, un dispositif d’interventions concernant ces territoires et la Martinique a été mis en place par l’AFB afin de contribuer à la restauration des infrastructures, équipements et milieux naturels dégradés ou détruits, pour un montant d’environ 5 M€ en 2017 dont 80% ciblés sur les opérations indispensables au rétablissement de l’eau potable et de la salubrité. Le cofinancement important de l’AFB, venant en appui des maîtres d’ouvrage (parfois jusqu’à 60% ou 80%) concerne essentiellement les travaux d’urgence de reconstruction et de remise en état, les systèmes d’alimentation en eau potable et d’assainissement et la restauration des milieux naturels dégradés. La majorité des dossiers concernent Saint-Martin, et dans une moindre mesure la Guadeloupe.
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 L’AFB a maintenu son action dans les Outre-Mers sur plusieurs autres volets : portage de projets dans le cadre du programme européen BEST (ex : projet COPRA bénéficiant de fonds BEST dans le Parc naturel marin des Glorieuses entre 2017 et 2019) et préparation de son implication financière pour la période 2018-2020 du programme (LIFE4BEST), centre de ressources TeMeUM à destination des gestionnaires d’espaces naturels, appui aux collectivités d’outre-mer pour le déploiement d’aires marines protégées, domaine relevant de leur compétence.
 
@@ -8570,7 +8326,6 @@ En Guyane, afin de pouvoir s’assurer du caractère durable de l’utilisation 
 L’ONCFS/BNOI contribue également à la mise en œuvre de plusieurs des cinq plans nationaux d’action en faveur de la faune menacée de La Réunion actuellement en cours. Les actions menées vont de la participation aux comités de suivi à la mise en œuvre d’actions sur le terrain, que ce soit des missions techniques ou des missions de police. En 2017, l’ONCFS/BNOI a ainsi poursuivi son engagement dans le projet Life + Pétrels 2014-2020 visant à enrayer le déclin des pétrels endémiques de La Réunion. Déclinaison du Plan national d’action en faveur des tortues marines de Guyane, le nouveau projet FEDER PProToMag financé par l’Union européenne et la DEAL de Guyane a été lancé en 2017. L’ONCFS intervient notamment pour lutter contre le braconnage des tortues dans le cadre de missions de police sur terre comme en mer. La cellule technique assure par ailleurs la conduite et la coordination des opérations de comptage et de marquage en lien avec les autres partenaires et mène de nombreuses opérations de sensibilisation, d’éducation à l’environnement et de communication via un site Internet dédié et une newsletter semestrielle. De même à La Réunion, l’ONCFS participe à la mise en œuvre du PNA Tortues marines du sud-ouest de l’Océan Indien – volet Réunion. L’ONCFS/BNOI apporte également un appui auprès des DEAL Réunion et Mayotte sur la thématique des espèces exotiques envahissantes et participe à ce titre aux groupes de travail locaux.
 
 <!-- p. 253 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 253 DPT -->
 
 Le Conservatoire du littoral (CELRL) dispose d’une délégation dédiée à l’Outre-mer représentée dans les départements et collectivités d’Outre-mer par 6 antennes (Guadeloupe, Martinique, Guyane, St Martin, La Réunion et Mayotte). Chaque antenne compte de 1 à 6 postes permanents. Une équipe de 3 personnes localisée à Paris, assure la coordination de l’activité de la délégation. Deux délégués adjoints l’un pour les rivages français d’Amérique, l’autre pour les rivages français de l’Océan Indien assurent une coordination intermédiaire.
 
@@ -8581,7 +8336,6 @@ De manière plus transversale, des moyens importants sont consacrés à la recon
 Au-delà de la mise en œuvre de leur charte, les trois parcs nationaux d’outre contribuent également aux politiques régionales et européennes (partenariats avec les acteurs locaux et les services de l’État, participation aux programmes européens : fonds européens structurels d’investissement, programme LIFE). Leur activité s’articule autour des trois actions suivantes : 1. Produire et diffuser les connaissances sur le patrimoine du parc national :   Les parcs nationaux contribuent à des programmes d’acquisition et de diffusion des connaissances des patrimoines naturels, culturels et paysagers et participent à des programmes de recherche (mise en place d'observatoires, d'inventaires, de suivis, de comptages, de cartographies et facilitation de la recherche scientifique et du partage des connaissances entre les acteurs de territoire). Le parc national de la Guyane a notamment lancé des inventaires de la biodiversité, celui de la Guadeloupe lancé des protocoles de suivi des espèces et des espaces protégés  et celui de la Réunion a abondé la plateforme régionale du système d’information sur la nature et les paysages « Borbonica » sur les espèces rares, 2. Protéger et restaurer un patrimoine naturel, culturel et paysager exceptionnel, soit les actions de surveillance du territoire (au titre de la police de l’environnement), de protection et de restauration du patrimoine naturel, culturel et paysager. La parc national de la Guyane participe notamment à lutte contre l’orpaillage illégal, celui de la Guadeloupe a notamment œuvré pour la dératisation des îlets Pigeon et la restauration de leurs coraux, la réhabilitation des plages, et la réintroduction du lamantin dans les eaux du Grand Cul-de-Sac marin. Et celui de la Réunion a contribué à la lutte contre les espèces exotiques envahissantes (dératisation, capture des chats, préservation de plantes rares) et le renforcement de la protection des espèces endémiques (pétrels de Barau et pétrels noirs). 3. Accompagner les acteurs dans une logique de développement durable : Les parcs nationaux contribuent aux politiques de planification, d’aménagement des territoires et de développement durable local. Avec la mise en œuvre des chartes, ils multiplient les missions d’appui aux porteurs de projet (expertises, avis écrits, demandes d’autorisation), et de conseil auprès des collectivités et socioprofessionnels dans de nombreux domaines d’activités. Le parc national de la Guyane a notamment mené des actions de soutien à la structuration des filières locales (actions de formation pour la filière bois,,,), réalisé des évènements culturels et économiques (opérations villages propres sur le Haut-Maroni,..), participé à l’électrification de villages isolés, notamment de Trois-Sauts, et lancé en 2017 le projet européen LEADER sur les communes de Saül, de Papaïchton et de Maripa-Soula regroupant plusieurs acteurs pour définir et mettre en œuvre une stratégie de développement local. Le parc national de la Guadeloupe a notamment accompagné des acteurs dans les domaines de l’agriculture (création d’un partenariat  avec l’INRA et le Syndicat des producteurs de la vanille de la Guadeloupe pour un développement rural de cette exploitation), de la sylviculture, du tourisme et des loisirs, de l’aménagement, du cadre de vie et de l’urbanisme (réparation des dégâts causés par l’ouragan Maria), développement de la marque Esprit Parc national (accueil des nouveaux bénéficiaires et installation de la marque. La parc national de la Réunion a notamment conduit des actions de  promotion de l’exemplarité environnementale dans la pratique des activités sportives, développé la marque Esprit Parc national, soutenu et développé des pratiques agro-écologiques. 4. Faire connaître le patrimoine et accueillir les visiteurs : l es cœurs de parcs accueillent 7 millions de visiteurs par an dans des espaces aménagés et adaptés pour la découverte des patrimoines naturels, culturels et paysagers. Cet item regroupe les missions de sensibilisation de publics cibles (public scolaire, grand public). Le parc national de la Guyane a notamment aménagé des sentiers et co-constructruit avec les équipes municipales de Camopi d’un plan de développement touristique afin d’identifier les potentiels naturels à valoriser. Le parc de la Guadeloupe a notamment conduit des opérations de sensibilisation et d’éducation du public scolaire et fait construire et gère des infrastructures d’accueil du public . La parc de la Réunion conduit notamment des actions de promotion des missions du parc national, développe des actions et outils pédagogiques pour le public scolaire et participe à de grands évènements internationaux (Nuits sans Lumière, Fête de la Nature, Journées européennes du patrimoine, Rendez-vous du Parc sur des sites remarquables).
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 #### CONCOURS FINANCIERS AUX COMMUNES ET GROUPEMENTS DE COMMUNES (119)
 
@@ -8602,7 +8356,6 @@ Le programme 119 contribue à l’axe « Favoriser le développement durable des
 En 2018, les crédits du programme « Concours financiers aux collectivités territoriales et à leurs groupements »  en faveur des communes d’outre-mer et de leurs groupements représentent un montant total de 270,6 M€ en autorisations d’engagement, se répartissant entre les six actions du programme.
 
 <!-- p. 255 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 255 DPT -->
 
 #### LES DISPOSITIFS D’INTERVENTION OUTRE-MER
 
@@ -8617,7 +8370,6 @@ Afin de soutenir l’investissement public local, a été créée par l’articl
 − La dotation forfaitaire « titres sécurisés » bénéficie enfin aux départements et territoires d’outre-mer à hauteur de 1,9 M€ en 2018 contre 1,1 M€ en 2017, à la suite de la majoration du montant de la dotation décidée en LFI 2018 et maintenue en PLF 2019 ; − Le montant des crédits de la sous-action « Remboursement par l’État des indemnités dues aux régisseurs de police municipale » destinés aux départements d’outre-mer n’est pas encore disponible, la délégation de ces crédits intervenant en fin d’année.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Au titre de l’action n°02 « Dotation générale de décentralisation des communes », les montants qui seront alloués aux communes et groupements de communes d’outre-mer en 2018 ne sont pas encore pleinement connus, eu égard aux modalités de répartition de certains concours particuliers de la dotation générale de décentralisation - DGD (pour information, le montant des crédits alloués au titre de cette action aux communes et groupements de communes d’outre-mer en 2017 s’est élevé à 3,9 M€). Les communes et groupements de communes de Mayotte ont par ailleurs été rendus éligibles au concours particulier de la DGD pour l’établissement et la mise en œuvre des documents d’urbanisme par le décret n°2012-330 du 6 mars 2012.
 
@@ -8642,7 +8394,6 @@ Rattachée au programme 119 depuis le 1er janvier 2015, l’action 6 « Dotation
 - L’action n°4 « Dotation générale de décentralisation des départements » regroupe une partie de la participation de l’État à la compensation des charges globales de fonctionnement des départements, en particulier celles résultant d’un transfert, d’une création ou d’une extension de compétences.
 
 <!-- p. 257 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 257 DPT -->
 
 - L’action n°5 « Dotation générale de décentralisation des régions » retrace une partie de la participation de l’État à la compensation des charges globales de fonctionnement des régions, en particulier celles résultant d’un transfert, d’une création ou d’une extension de compétences.
 
@@ -8684,7 +8435,6 @@ En 2018, le total des dotations outre-mer de l’action 04 du programme 122 insc
 La dotation globale de construction et d’équipement des collèges en Nouvelle-Calédonie (12,35 M€ en 2016) a été transférée du programme 122 sur le programme 123 « conditions de vie outre-mer », à compter du 1er janvier 2016.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 #### PRELEVEMENTS SUR RECETTES
 
@@ -8709,7 +8459,6 @@ Le CAS Transition énergétique se compose de deux programmes : le programme 764
 [^23]: 23 Permettant à l’ensemble des communes des DOM et des COM de bénéficier de la péréquation, ce qui n’est pas le cas pour les communes de métropole.
 
 <!-- p. 259 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 259 DPT -->
 
 Le programme 764 regroupe les charges de soutien aux Énergies renouvelables (ENR) en métropole continentale et dans les Zones non interconnectées (ZNI) (contrats d’obligation d’achat, complément de rémunération ou appels d’offres), à l’effacement de consommation et au bio méthane injecté dans le réseau de gaz.
 
@@ -8745,7 +8494,6 @@ Les fournisseurs historiques sont tenus de conclure des contrats d’achat de l�
 Il n’y a pas d’opérateurs de l’Etat rattachés au programme au sens de la Lolf. Les services impliqués dans la mise en œuvre du programme 764 sont les fournisseurs d’électricité historiques : EDF SEI, EDM (Électricité de Mayotte) et EEWF (Électricité et Eau de Wallis et Futuna).
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 #### OBJECTIF TRANSVERSAL
 
@@ -8782,7 +8530,6 @@ Action 08 - Fonds exceptionnel d’investissement (FEI) Source des données : pr
 Dénominateur : montant de la subvention FEI du programme 123
 
 <!-- p. 261 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 261 DPT -->
 
 #### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -8793,7 +8540,6 @@ Le ministère des outre-mer souhaite poursuivre sa démarche d’optimisation de
 Eu égard au démarrage relativement faible des contrats et de leur poids relatif dans le calcul de l’indicateur, la prévision actualisée est maintenue à 2,1 € pour 2018 et à 2,2 € pour 2019.
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 #### AXE 6 : VALORISER LES ATOUTS DES OUTRE-MER
 
@@ -8834,7 +8580,6 @@ Face à ces risques, l’État et les collectivités mettent à disposition leur
 - biotechnologies terrestres et marines ;
 
 <!-- p. 263 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 263 DPT -->
 
 - géothermie ;
 
@@ -8859,7 +8604,6 @@ Aussi, quatorze programmes relevant de neuf missions contribuent à ce sixième 
 #### L’axe 6 mobilise 3 objectifs assortis de 3 indicateurs.
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 #### CONDITIONS DE VIE OUTRE-MER (123)
 
@@ -8908,7 +8652,6 @@ Le présent programme se décline en huit actions dont deux contribuent à la r�
 L’objectif est de privilégier les axes de recherche spécifiques à l’outre-mer qui nécessitent un soutien financier particulier. Ces actions de recherche permettent de mieux appréhender les problématiques propres à l’outre-mer dans les domaines de l’environnement, de la biodiversité (financement en partenariat avec le ministère chargé de l’écologie, de l’initiative française pour la protection des récifs coralliens), des pathologies médicales ou en matière économique et sociale. Elles participent également, au travers des projets de recherche appliquée et d’expérimentations, à l’amélioration de la compétitivité des territoires ultramarins.
 
 <!-- p. 265 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 265 DPT -->
 
 - Les actions dans le domaine de l'environnement relèvent principalement de :
 
@@ -8943,7 +8686,6 @@ Ces partenariats répondent à plusieurs objectifs:
 Ponctuellement, des actions d'appui pour une destination spécifique peuvent être menées. Ainsi,  en Guyane à la suite de l’Accord de Guyane du 21 avril 2017 - Protocole « Pou Lagwiyann dékolé », a été conclue avec Atout France une convention relative à la campagne de communication exceptionnelle pour la promotion touristique de la Guyane et dont le terme a été fixé au 30 juin 2018. 500 000 € ont été engagés en 2017. Ce partenariat a fait suite aux mouvements sociaux du début d’avril 2017 en Guyane. Menée sur le marché national, cette campagne exceptionnelle était destinée à relancer les activités de l’ensemble de la filière touristique guyanaise.
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Le Livre bleu des outre-mer accorde également une place de premier ordre à ce secteur.
 
@@ -8985,7 +8727,6 @@ Trois types d’aides, non cumulables, pouvaient être accordés sous forme de s
 - une aide d'un montant de 10 000 euros, versée en deux tranches, était accordée aux entreprises qui garantissaient le maintien dans l'emploi de leurs salariés grâce au dispositif d’activité partielle. La deuxième partie de l’aide était versée sur présentation de factures acquittées liées au redémarrage de l'activité de l’entreprise et dont la somme correspondait à un montant minimum de 5 000 €.
 
 <!-- p. 267 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 267 DPT -->
 
 Le versement de l’aide a été réalisé par l’Agence de Services et de Paiement (ASP) pour un montant total de 2,7 M€ pour 556 entreprises bénéficiaires.
 
@@ -9026,7 +8767,6 @@ La convention signée entre Business France et le Ministère des Outre-mer compo
 - la présence des entreprises sur des pavillons français dans des salons internationaux ;
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 - la sélection de volontaires internationaux en entreprise (VIE), éventuellement à temps partagé pour capitaliser sur les complémentarités entre entreprises pour pénétrer les marchés retenus.
 
@@ -9063,7 +8803,6 @@ En matière de conservation patrimoniale, le ministère de la culture vise à as
 En Outre-mer, encore davantage que sur le reste du territoire en raison des conditions climatiques et des risques sismiques, l’entretien du patrimoine bâti est une priorité. S’agissant des monuments historiques, le ministère de la culture participe à la restauration et à la mise en valeur d’anciennes habitations coloniales et de leurs cases d’esclaves (habitation La Grivelière en Guadeloupe), de forts (conjointement avec le ministère des armées comme le fort Saint-Louis en Martinique, le fort Delgrès en Guadeloupe), de maisons créoles (expertises de maisons créoles en Guyane), d’édifices religieux (église de Saint-André à Morne-à-l’eau et cathédrale Notre-Dame en Guadeloupe, cathédrale de Saint-Denis de la Réunion, mosquée Tsingoni à Mayotte, église Notre-Dame des Ardilliers à Saint-Pierre-et-Miquelon, église du Mouillage à Saint-Pierre et église Sainte-Thérèse à Fort-de-France en Martinique), de patrimoine maritime ou industriel, du bâti vernaculaire (habitation l’Enclos à La Case Pilote en Martinique).
 
 <!-- p. 269 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 269 DPT -->
 
 Parallèlement à la restauration des monuments historiques, le ministère poursuit un objectif d’encouragement des opérations de conservation préventive afin de réduire les interventions curatives souvent plus coûteuses. Le ministère s’engage à fixer à 15 % ou plus la part des crédits des monuments historiques alloués à la conservation préventive par rapport aux crédits alloués à la restauration. Les directions des affaires culturelles (DAC) d’Outre-mer sont concernées par cette problématique au titre des 100 monuments historiques classés et inscrits qui se trouvent en Guadeloupe, 77 en Guyane, 107 en Martinique, 7 à Mayotte et 186 à la Réunion. Par ailleurs, 12 monuments historiques sont protégés à Saint-Pierre-et-Miquelon.
 
@@ -9078,7 +8817,6 @@ Dans le domaine des archives, l’État soutient des projets de numérisation, d
 Sur le plan archéologique, le ministère soutient aussi bien des recherches relatives au patrimoine des populations autochtones (patrimoine amérindien, mélanésien, polynésien, etc.) qu’au patrimoine colonial, artistique et historique (vestiges d’habitations, objets, etc.). Ces travaux ont pour enjeu la reconnaissance de l’identité multiple des populations d’Outre-mer et contribuent à améliorer la connaissance historique des territoires. À ce titre, au-delà de leur importance scientifique, esthétique et historique, ils permettent également un travail de mémoire sur le rôle de l’esclavage dans l’histoire de la plupart des sociétés ultramarines. Cette amélioration de la connaissance des patrimoines repose sur des collaborations (l’État peut préconiser et accompagner des opérations de connaissance par le biais d’expertises ou d’avis en matière scientifique et technique) avec les services de l’inventaire qui se développent ou se mettent en place progressivement au sein des collectivités régionales. Ces services, en lien avec l’Université des Antilles, ont élargi leur champ de compétences et prennent en compte de nouveaux enjeux et de nouveaux territoires (périurbain, patrimoines culturels immatériels, architecture moderne).
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 #### LES INVESTISSEMENTS STRUCTURANTS DU PROGRAMME OUTRE-MER
 
@@ -9109,7 +8847,6 @@ Au titre du programme 131 « Création », le ministère de la Culture soutient 
 La Direction Générale de la Création Artistique (DGCA) soutient la modernisation et l’aménagement d’équipements culturels dotés de projets artistiques et culturels de qualité clairement définis. Elle agit également en appui des lieux non labellisés, en soutenant l’acquisition de matériels scéniques ou techniques. Enfin, elle favorise les dispositifs itinérants et mobiles dans des territoires où l’offre est souvent éloignée des publics.
 
 <!-- p. 271 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 271 DPT -->
 
 En 2017 et 2018 la DGCA a principalement financé les investissements suivants:
 
@@ -9128,7 +8865,6 @@ Le programme 131 poursuit son soutien au développement des territoires ultra-ma
 \1. Soutien aux équipes artistiques (compagnies dramatiques, chorégraphiques, ensembles musicaux et vocaux) et artistes plasticiens. Il convient de soutenir les résidences d’artistes et, lorsque les critères sont réunis, la politique de conventionnement des équipes ; 2. Soutien à la professionnalisation des différents acteurs du secteur de la création artistique, qui exercent leur activité dans les départements et régions d’Outre-Mer et dans les collectivités d’Outre-Mer (identification des besoins de formations, conseils divers en ingénierie…) ; 3. Favoriser la mise en place de dispositifs permettant de développer la mobilité des artistes et des techniciens du spectacle, ainsi que la circulation des œuvres ultramarines dans les pays voisins, en métropole, entre territoires d’Outre-Mer et, dans la mesure du possible, dans les zones géographiques environnantes. La mise en place d’échanges et de résidences d’artistes est encouragée, car elle enrichit la confrontation et les parcours artistiques ; 4. Développement de politiques des publics : le ministère conditionne son aide aux structures culturelles au fait qu’elles mettent en œuvre une politique de connaissance et de développement des publics ambitieuse, visant à accroître la fréquentation globale, à élargir leur audience et à diversifier leurs publics, notamment dans des zones éloignées de toute offre. Cela concerne notamment les actions en faveur des jeunes, des publics scolaires, des personnes hospitalisées, des zones rurales ou encore, des quartiers prioritaires de la ville, etc ; 5. Développement d’actions interdisciplinaires : l’histoire de ces territoires nécessite que soit prise en compte la valorisation du patrimoine culturel immatériel, des arts traditionnels et métiers d'art, en articulation, avec la création contemporaine. Aussi, le ministère soutient également la diffusion des savoir-faire traditionnels et leur transmission (céramiques, vanneries, textiles, etc.), ainsi que les danses et musiques traditionnelles, qui s’expriment également dans les festivals ; 6. Valorisation du patrimoine matériel et immatériel dans ses déclinaisons contemporaines : organisation de collectes orales et numérisation de fonds sonores, dans le respect des différentes identités des populations concernées. Ces actions ont pour but de favoriser la prise en compte de ces identités dans les festivals de musique, de danse et de théâtre. Ces actions prennent également en considération le conte, marqué par une forte tradition orale. 7. Réflexions sur l’évolution du soutien à la création artistique dans les Outre-Mer : à la suitedes travaux entrepris dans le cadre d’ungroupe de travail dédié, la DGCA a mis en œuvre un plan d’action quadriennal (2018-2021) en faveur de la circulation des œuvres et des artistes ultramarins, qui permet aussi de mieux prendre en compte la qualification des différents acteurs, le soutien à des actions de formation et de professionnalisation, notamment en lien avec des établissements métropolitains, ainsi que le développement de l’itinérance. A cet effet, les dotations en faveur des Directions des Affaires Culturelles (DAC) d’Outre-Mer ont pu sensiblement augmenter en 2018.
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 #### LE PLAN D'URGENCE EN FAVEUR DE LA GUYANE
 
@@ -9162,7 +8898,6 @@ Les données budgétaires sont exprimées en euros et tous titres confondus (T2,
 Les différentes actions portées par le programme 224 et qui contribuent à l’axe 6 « valoriser les atouts de l’Outre-mer » s’articulent autour du développement de l’enseignement supérieur culture, de la généralisation de l’éducation artistique et culturelle ainsi que du renforcement de l’action culturelle internationale. C’est sur ce programme que sont positionnés les crédits de personnel de la mission Culture, qui comptait à ce titre 124 ETP à fin 2017 dans les départements et collectivités d’outre-mer.
 
 <!-- p. 273 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 273 DPT -->
 
 Le ministère de la culture accorde un intérêt tout particulier au patrimoine linguistique d’Outre-mer. La délégation générale à la langue française et aux langues de France (DGLFLF) met en œuvre une politique des langues spécifique aux Outre-mer qui prend en compte la diversité et la vitalité linguistique de ces territoires. Cette politique s’appuie sur un document d’orientation, intitulé « Éléments pour une politique linguistique dans les Outre-mer », élaboré pour synthétiser l’ensemble des quatre-vingt-dix-neuf recommandations de la Déclaration de Cayenne en dix préconisations et trente-cinq mesures, et fondé sur les savoirs scientifiques et sur les retours d’expériences des représentants de la société civile, tels qu’ils se sont exprimés aux États généraux du multilinguisme dans les Outre-mer en 2011.
 
@@ -9195,7 +8930,6 @@ Cette offre culturelle est constituée par :
 - La captation et la diffusion des créations présentées par les scènes conventionnées (Macouria et Saint-Laurent du Maroni) ;
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 - La numérisation de l’offre culturelle existante. A terme, l’intégration progressive au réseau de la Maison des cultures et des mémoires de Guyane (MCMG) avec la captation des manifestations temporaires qui seront présentées.
 
@@ -9222,7 +8956,6 @@ Le dispositif « Passeur d’images » est utilisé en Guyane, en Martinique et 
 Le développement de la culture dans les universités peut se faire par le biais de conventions passées entre les universités et les DAC ou par le soutien des actions culturelles menées par l‘université (Réunion, Guadeloupe, Mayotte, Martinique).
 
 <!-- p. 275 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 275 DPT -->
 
 #### Les actions en faveur des publics spécifiques
 
@@ -9253,7 +8986,6 @@ L’insertion des territoires ultramarins dans leur environnement régional pass
 #### Néant
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 #### LIVRE ET INDUSTRIES CULTURELLES (334)
 
@@ -9285,7 +9017,6 @@ Le programme 149 contribue à la « Compétitivité et à la durabilité de l'ag
 Ces secteurs constituent ensemble un pan stratégique de l'économie française, pourvoyeur d'emplois et d'activité économique dans les territoires, contribuant positivement à la balance commerciale de la France. Ils sont par nature soumis aux aléas climatiques ou sanitaires et sont également confrontés à des défis majeurs tant sur les plans économique et social que dans le domaine environnemental.
 
 <!-- p. 277 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 277 DPT -->
 
 Le programme 149 se décline selon les actions suivantes : Action 21 : adaptation des filières à l'évolution des marchés Action 22 : gestion des crises et des aléas Action 23 : appui au renouvellement  et à la modernisation des exploitations agricoles Action 24 : gestion durable et équilibrée des territoires Action 26 : gestion durable de la forêt et développement des filières bois Action 27 : moyens de mise en œuvre des politiques publiques et gestion des interventions Action 28 : pêche et aquaculture
 
@@ -9319,7 +9050,6 @@ Chaque année, des crédits du programme 149 sont délégués aux Directions de 
 => Une biodiversité exceptionnelle
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 - plusieurs « hot spots » mondiaux,
 
@@ -9394,7 +9124,6 @@ Le programme 150 rassemble l’intégralité des moyens (crédits et emplois) co
 La politique publique financée sur ce programme a pour premiers objectifs de répondre aux besoins de qualification supérieure et d’améliorer la réussite des étudiants, avec, à ce titre, deux enjeux majeurs : amener 50% d’une classe d’âge à un diplôme de l’enseignement supérieur et renforcer l’insertion professionnelle des diplômés.
 
 <!-- p. 279 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 279 DPT -->
 
 La réforme engagée dans le cadre de la loi relative à l’orientation et la réussite des étudiants vise à améliorer les modalités d’accès au premier cycle des études supérieures, tout en garantissant un droit d’accès à l’enseignement supérieur pour tous les bacheliers souhaitant poursuivre des études. Elle favorisera la réussite des étudiants, notamment par un accompagnement personnalisé des plus exposés d’entre eux au risque d’échec.
 
@@ -9426,7 +9155,6 @@ Le centre universitaire de formation et de recherche de Mayotte (CUFR) a pour fo
 Le CUFR de Mayotte est aujourd’hui lié à quatre universités métropolitaines : Aix-Marseille, Montpellier, Nîmes et Rouen. A la rentrée 2017, cet établissement a accueilli 1 171 étudiants.
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 La question de la formation des enseignants se pose avec une acuité particulière dans un département où 43,1% de la population totale est scolarisée. Dans ce contexte, l’université de La Réunion et le CUFR de Mayotte se sont engagés dans une logique partenariale afin de répondre à cet enjeu crucial. Ce partenariat s’est matérialisé par l’ouverture à Mayotte d’une antenne de l’Ecole supérieure du professorat et de l’éducation (ESPE) de La Réunion à la rentrée 2017. Elle a accueilli, lors de cette rentrée 129 étudiants (119 étudiants en master 1 et 10 étudiants en DU). Cette formation sera complétée à la rentrée 2018 par l’ouverture d’un master 2.
 
@@ -9457,7 +9185,6 @@ Le programme 150 participe à l’investissement en Outre-mer, essentiellement �
 <!-- /tableau -->
 
 <!-- p. 281 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 281 DPT -->
 
 <!-- tableau id=p281-t152 pages=281 -->
 - **Titre** : Par ailleurs dans les contrats État-collectivités qui ont été signés en Nouvelle-Calédonie et Polynésie Française, le MESRI participe financièrement sur le programme 150 comme suit :
@@ -9501,7 +9228,6 @@ Les principaux opérateurs du programme « Formations supérieures et recherche 
 L’outil principal de pilotage des opérateurs est le contrat pluriannuel passé avec l’État. Il précise les objectifs et les engagements des parties. Des indicateurs associés et des jalons permettent d’en suivre la réalisation.
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 <!-- tableau id=p282-t114 pages=282 -->
 |  | Année | Valeur (%) | Année | Valeur (%) | Année | Valeur (%) | Année | Valeur (%) |
@@ -9545,7 +9271,6 @@ L’outil principal de pilotage des opérateurs est le contrat pluriannuel pass�
 <!-- /tableau -->
 
 <!-- p. 283 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 283 DPT -->
 
 Tableau : indicateurs quantitatifs disponibles pour les universités ultra-marines
 
@@ -9590,7 +9315,6 @@ Le programme « Recherche spatiale » a pour finalité d’assurer à la France 
 Le programme 193 finance également la contribution française à l’Organisation européenne pour l’exploitation des satellites météorologiques (Eumetsat), qui développe et opère une flotte de satellites météorologiques européens en orbite géostationnaire (Meteosat) et en orbite polaire (Meteorological . Operational - Metop et Eumetsat Polar System -
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 EPS), les exploite et en diffuse les résultats. Par ailleurs, les techniques spatiales étant fortement duales, la coopération avec le ministère de la défense est particulièrement importante ; le CNES est ainsi également subventionné par le programme 191 en étroite coordination avec le 193.
 
@@ -9607,7 +9331,6 @@ Les programmes engagés dans le cadre de l’Agence spatiale européenne (ESA) e
 L’État suit également avec attention le développement des projets de constellations notamment destinées à Internet, l’industrie française étant impliquée dans les constellations Iridium, Globalstar, OneWeb, Leosat. Compte tenu de la multiplication de ces projets et de la pression de plus en plus forte des opérateurs terrestres mobiles, l’État veillera particulièrement à protéger les fréquences déjà utilisées par le secteur spatial lors de la Conférence mondiale des radiofréquences, qui aura lieu en 2019.
 
 <!-- p. 285 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 285 DPT -->
 
 C’est à l’échelle européenne que peut être définie une politique spatiale d’envergure. Historiquement, la maîtrise d’ouvrage est assurée par l’Agence spatiale européenne (ESA) ou Eumetsat. L’Union européenne (UE), qui finance Copernicus, Galileo et « Horizon 2020 », avec l’appui de l’ESA pour le développement, joue désormais un rôle majeur dans ce domaine. La stratégie spatiale française en Europe est définie en cohérence avec les résolutions prises par les ministres européens lors des différentes réunions du Conseil espace conjoint entre l’UE et l’ESA, de la stratégie spatiale de l’UE publiée en 2016 et à l’occasion des Conseils ministériels de l’ESA (décembre 2014 et décembre 2016) dont le prochain aura lieu en 2019. L’année 2019 verra la poursuite de la montée en puissance des programmes financés par l’Union européenne Copernicus qui compte 7 satellites en orbite mi 2018 et sera complété en 2019 par Sentinel 4 (instrument en passager sur Meteosat Third Generation) et Galileo, avec 22 satellites en orbite depuis décembre 2017 (4 satellites supplémentaires seront lancés en 2018) et la mise en place des premiers services opérationnels depuis fin 2016. Désormais, l’UE prépare un règlement spatial européen qui s’imposera à tous les États membres à partir de 2019 et la France s’implique dans la rédaction de ce texte pour y défendre ses intérêts.
 
@@ -9629,7 +9352,6 @@ CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE OUTRE-MER
 <!-- /tableau -->
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 MANIÈRE DONT LE PROGRAMME PARTICIPE A LA POLITIQUE TRANSVERSALE
 
@@ -9663,7 +9385,6 @@ Le programme 172 constitue un instrument majeur pour le pilotage du système fra
 <!-- /tableau -->
 
 <!-- p. 287 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 287 DPT -->
 
 Les données budgétaires sont exprimées en euros et tous titres confondus (T2, T3, T5 et T6)
 
@@ -9684,7 +9405,6 @@ Deux types d’opérations contribuent à structurer le territoire et à dévelo
 Le programme « Enseignement supérieur et recherche agricoles » regroupe les moyens destinés, d’une part, à assurer la formation d’ingénieurs, de vétérinaires et de paysagistes dans les métiers de l’agriculture et de l’agroalimentaire et, d’autre part, à favoriser la cohérence et la valorisation de la recherche, du développement et du transfert de technologie dans les domaines agricole, agroalimentaire, forestier, halieutique et rural. L’Enseignement supérieur agricole comprend 12 établissements publics dont l’un, AgroParisTech, a un centre en Guyane. Il comprend par ailleurs 6 établissements privés.
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 #### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE OUTRE-MER
 
@@ -9722,7 +9442,6 @@ D’autre part, deux écoles d’enseignement supérieur agricole, AgroParisTech
 La Direction Générale de l’Enseignement et de la Recherche est responsable de la gestion du programme 776 et de la coordination de l’ensemble du Compte d’Affectation Spécial de Développement Agricole et Rural (CASDAR). Ce compte, alimenté par une taxe sur le chiffre d’affaires des exploitations agricoles, constitue un financement mutualisé de projets de recherche agricole appliquée.
 
 <!-- p. 289 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 289 DPT -->
 
 Indispensable à la diffusion des innovations, cet outil est placé sous la gestion directe du ministère pour orienter la recherche vers une agriculture durable et ainsi valoriser les atouts des Outre-mer, contribuant de ce fait à l’axe 6 du DPT.
 
@@ -9763,7 +9482,6 @@ Le CIRAD (Centre de coopération Internationale en Recherche Agronomique pour le
 Le Ministère chargé de l'agriculture a renouvelé au CIRAD et à l'ACTA le mandat d’animation de la phase 2 des RITA ainsi que l’ingénierie financière de l’opération.
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 #### EXPERTISE, INFORMATION GÉOGRAPHIQUE ET MÉTÉOROLOGIE ( 159)
 
@@ -9813,7 +9531,6 @@ En 2017, l’IGN a poursuivi sa mission de mise à jour des bases de données to
 [^24]: 24 GNSS : Global navigation satellite system
 
 <!-- p. 291 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 291 DPT -->
 
 2017 a également été marquée par l’ouragan Irma qui a durement frappé les îles de Saint Martin et Saint Barthélémy. Dans ce contexte de catastrophe naturelle, l’IGN a su mobiliser ses ressources en urgence, en fournissant des images récentes grâce à la réalisation de campagnes de photographies aériennes organisées les mois précédant le passage de l’ouragan. Dans le cadre de la Charte internationale « espace et catastrophes majeurs » cofondée par le centre national des études spatiales (CNES), le CNES a activé les satellites pléiades pour acquérir au plus tôt des images de la catastrophe. Après retraitement par les services de l’IGN (pour rendre ces acquisitions superposables aux vues aériennes réalisées par les équipes de l’IGN), ces images ont été intégrées au Géoportail qui offre la possibilité d’observer l’évolution du territoire par la comparaison de cartes ou photos anciennes. La comparaison des photographies prises avant/après le passage de l’ouragan Irma sur des secteurs déterminés des deux îles, a permis d’identifier très précisément avec des données géo référencées les dégâts causés par le cyclone, qu’ils concernent les destructions de bâtiments ou de routes ou la dégradation du littoral. Ainsi, très rapidement après la catastrophe, les acteurs publics nationaux et locaux ont disposé d’une application permettant de visualiser l’ampleur des dégâts causés par l’ouragan et d’organiser la gestion de crise post-ouragan en dressant un état des lieux des besoins du territoire dans l’aide immédiate aux victimes ainsi qu’en matière de reconstruction.
 
@@ -9832,7 +9549,6 @@ A la suite des images aériennes acquises en 2016, 2017 et 2018, et de la struct
 Le programme 209 participe à la mise en œuvre de la politique d’aide publique au développement et participe au financement tant de l’aide multilatérale que bilatérale.
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Le concours du programme 209 à la politique transversale Outre-mer repose sur le Fonds de coopération économique, sociale et culturelle pour le Pacifique, dit « Fonds Pacifique ».
 
@@ -9865,7 +9581,6 @@ Conformément au décret du 24 mars 2004, le SPP assure le secrétariat du Fonds
 Le programme 209 contribue à la politique transversale Outre-Mer au titre d’une partie de l’action 02 « coopération bilatérale ».
 
 <!-- p. 293 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 293 DPT -->
 
 Concrètement, le Fonds Pacifique soutient les actions de coopération régionales et apporte également un appui à certaines actions menées par les organisations régionales océaniennes dans la mesure où toutes ces opérations contribuent « à l’insertion régionale de la Nouvelle-Calédonie, de la Polynésie française et des Îles Wallis-et-Futuna » (Cf. décret 2004-268). Il cofinancera en 2018 plus de 50 opérations, dans trois domaines prioritaires : la sécurité sanitaire et alimentaire, la lutte contre le changement climatique et la prévention des risques de catastrophe, les projets économiques et de développement durables.
 
@@ -9906,7 +9621,6 @@ Programme 175 : Patrimoines
 <!-- /tableau -->
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Précisions méthodologiques
 
@@ -9937,7 +9651,6 @@ Programme 131 : Création
 <!-- /tableau -->
 
 <!-- p. 295 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 295 DPT -->
 
 Précisions méthodologiques
 
@@ -9968,7 +9681,6 @@ Programme 131 : Création
 L’indicateur du programme 131 “Création” renseigné pour le document de politique transversale (DPT) Outre-mer porte sur la fréquentation des lieux subventionnés dans le domaine du spectacle vivant et des arts visuels. Cet indicateur est adapté au DPT Outre-mer : il porte uniquement sur les réseaux présents dans les DOM afin de permettre des comparaisons.
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Outre-mer DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 L'analyse du tableau ci-dessous fournit des indications sur la fréquentation des centres dramatiques nationaux et des scènes nationales
 
@@ -10005,12 +9717,10 @@ Mode de calcul : 1ère ligne : N1 = Nombre de places vendues au siège pour l’
 Dans le domaine du spectacle vivant, le niveau de fréquentation fournit un premier élément d’évaluation de l’attractivité des établissements, résultant à la fois de leur ambition artistique, de leur rayonnement local et de leur politique tarifaire. La progression de cet indicateur doit être recherchée par la mise en place de dispositifs, notamment tarifaires, visant à mieux répondre aux attentes du public, sans limiter toutefois la capacité des établissements à prendre des risques artistiques en matière de création contemporaine. Les évolutions parfois irrégulières de cet indicateur traduisent le fait que les établissements qui concourent au résultat sont tributaires, d’une saison à l’autre, de variations éventuelles dans le succès des spectacles auprès du public, et d’événements exogènes, comme la réalisation de travaux dans leurs salles de spectacles. La prévision actualisée
 
 <!-- p. 297 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Outre-mer 297 DPT -->
 
 2018 et la prévision 2019 intègrent désormais les données de fréquentation en année pleine de l’Opéra Comique. Elles ont ainsi respectivement été fixées à 5 850 000 spectateurs et 6 000 000 à partir de 2019. Enfin, le ministère a décidé de maintenir la cible 2020 à 6 000 000 spectateurs, pour maintenir sa politique volontariste. Grâce aux très bons résultats de fréquentation des arts visuels en 2017, le ministère de la Culture souhaite, via la contractualisation prévue dans le cadre de la labellisation des FRAC et centres d'arts, maintenir une politique ambitieuse et conserver le seuil des 3 200 000 visiteurs. L’accueil du public scolaire constitue une part importante de l’effort des établissements de spectacle vivant et des arts visuels pour renouveler le public et sensibiliser les jeunes spectateurs et visiteurs. Le développement des politiques d’éducation artistique conduites en lien avec le ministère de l’Éducation nationale doit permettre d’élever progressivement le nombre de bénéficiaires. La part du public en sorties scolaires ne mesure cependant qu’une partie du travail conduit par les établissements en direction du public scolaire, qui inclut également l’accueil du jeune public hors temps scolaire et les opérations d’éducation artistique conduites en collaboration avec les établissements d’enseignement scolaire. Un sous-indicateur spectacle vivant a donc été créé : « part des jeunes dans la fréquentation totale des opérateurs ». Il regroupe les données des opérateurs, en ayant vocation à terme à être élargi aux labels. Pour les établissements du spectacle vivant, les prévisions relatives à la part du public scolaire dans la fréquentation totale est fixée à 16,5 % pour 2019, et ce malgré le contexte induit par le maintien du niveau d’alerte Vigipirate (et notamment son impact sur l’organisation de sorties scolaires). La cible 2020 s’établit à 18 %, dans la continuité des politiques mises en place en direction de ce public. Dans le secteur des arts visuels, la prévision actualisée 2018 ainsi que la prévision 2019 sont maintenues à 15 % au regard des résultats 2017. Malgré les conséquences du contexte sécuritaire sur la fréquentation, la cible à horizon 2020 est fixée à 16 %. Concernant la part des jeunes dans la fréquentation des opérateurs, s’agissant d’un nouveau sous-indicateur, les prévisions 2018 et 2019 ont été établies à respectivement 10 et 12 % en adéquation avec les résultats 2016 et 2017. Le ministère souhaite mener une politique volontariste et fixe à horizon 2020, une cible à 15 %.
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Outre-mer DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -10139,10 +9849,8 @@ Dans le domaine du spectacle vivant, le niveau de fréquentation fournit un prem
 <!-- /tableau -->
 
 <!-- p. 301 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Outre-mer 301 DPT -->
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Outre-mer DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 #### PRÉSENTATION DES PRINCIPALES DÉPENSES FISCALES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -10170,10 +9878,8 @@ Dans le domaine du spectacle vivant, le niveau de fréquentation fournit un prem
 <!-- /tableau -->
 
 <!-- p. 303 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Outre-mer 303 DPT -->
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Outre-mer DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 #### PRÉSENTATION DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -10206,7 +9912,6 @@ L'estimation 2019 repose sur les hypothèses d'évolution des crédits du P307 (
 <!-- /tableau -->
 
 <!-- p. 305 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Outre-mer 305 DPT -->
 
 Les crédits inscrits sur le programme 232 « Vie politique, cultuelle et associative », dédiés à l’organisation des élections, varient d’une année sur l’autre en fonction du calendrier électoral. Les crédits concernés par l'Outre-mer se retrouvent aux actions n°1 et 2 du programme « financement des partis politiques »et « organisation des élections ».
 
@@ -10241,7 +9946,6 @@ S’agissant de l’aide publique aux partis et groupements politiques d’outre
 <!-- /tableau -->
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Outre-mer DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Hors dépenses de personnels (titre 2), l'essentiel des crédits (71%) concerne la gestion de la santé animale et des végétaux (action 1 et 2) en dépenses de fonctionnement. La politique de l'alimentation (action 8) représente une part significative (13%) des crédits hors titre 2.
 
@@ -10280,7 +9984,6 @@ Le Fonds pacifique soutient des actions de coopération contribuant "à l'insert
 <!-- /tableau -->
 
 <!-- p. 307 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Outre-mer 307 DPT -->
 
 Depuis le 01/01/2015, les crédits relatifs au T2 sont regroupés au sein du programme 212.
 
@@ -10324,7 +10027,6 @@ Les variations concernant les crédits hors titre 2 sont principalement dues :
 <!-- /tableau -->
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Outre-mer DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Les crédits HT2 exécutés en 2017 font suite à la mise en place de l'expérimentation en Martinique d'un BOP 333. Ces crédits ont fait l'objet en 2017 d'un transfert en gestion des ministères contributeurs. La reconduite de cette expérimentation n'a pas permis de socler en LFI/PLF les crédits. A ce titre, il ne peut être présenté d'éléments chiffrés pour la LFI 2018 et le PLF 2019 au titre du programme 333.
 
@@ -10349,7 +10051,6 @@ Les dotations prises en compte pour la LFI 2018 concernent les crédits d’inte
 Les conférences avec les DRAC pour la répartition des crédits n'ayant pas pas encore eu lieu, les crédits PLF 2019 ne seront pas disponibles par territoire.
 
 <!-- p. 309 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Outre-mer 309 DPT -->
 
 <!-- tableau id=p309-t164 pages=309 -->
 - **Titre** : PATRIMOINES (175)
@@ -10386,7 +10087,6 @@ Les méthodologies de chiffrage pour les données LFI et PLF ont été révisée
 Les crédits du P334 sont en baisse en raison d'une mesure de périmètre opérée dans le cadre du PLF 2018, en lien avec la structuration du plan ministériel en faveur de l'éducation artistique et culturelle « plan EAC » dont les moyens ont été rassemblés sur le P224. A ce titre, les crédits d'intervention en faveur du développement de la lecture relevant de l'EAC, précédemment inscrits au P334, action 1, ont été transférés vers le P224. Par ailleurs, à compter de 2018 les crédits d'intervention en faveur du cinéma, précédemment inscrits au P334 action 2, sont pris en charge par le Centre national du cinéma et de l'image animée (CNC).
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Outre-mer DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 <!-- tableau id=p310-t164 pages=310 -->
 - **Titre** : PRÉPARATION ET EMPLOI DES FORCES (178)
@@ -10427,7 +10127,6 @@ Les crédits du programme sont stables en outre-mer, ce qui témoigne d’une pr
 En 2017, les crédits d’investissement ont principalement concerné l’acquisition d’un nouveau patrouilleur pour les TAAF (3,255M€). Les AE ont été engagées en 2017, les CP sont prévus en 2018-2019.
 
 <!-- p. 311 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Outre-mer 311 DPT -->
 
 <!-- tableau id=p311-t164 pages=311 -->
 - **Titre** : PAYSAGES, EAU ET BIODIVERSITÉ (113)
@@ -10468,7 +10167,6 @@ A ce stade, la prévision 2019de l'ADEME ne peut être précisée pour chaque si
 Les crédits de titre 2 sont en légère augmentation. C'est lié au processus habituel de revalorisation des salaires.
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Outre-mer DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 \2. En matière de titre 3
 
@@ -10501,7 +10199,6 @@ Les AE 2018 de l'ADEME connaissent une baisse par rapport à l'exécution 2017. 
 Les effectifs de l’ADEME sont stables.
 
 <!-- p. 313 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Outre-mer 313 DPT -->
 
 <!-- tableau id=p313-t176 pages=313 -->
 - **Titre** : CONDUITE ET PILOTAGE DES POLITIQUES DE L'ÉCOLOGIE, DU DÉVELOPPEMENT ET DE LA MOBILITÉ DURABLES (217)
@@ -10538,7 +10235,6 @@ Les crédits participant à la politique de l’Outre-mer sont imputés hors tit
 - l’action 6 (partenariat associatif).
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Outre-mer DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 #### Cinq points à aborder en priorité (ces focus doivent apparaître clairement) :
 
@@ -10579,7 +10275,6 @@ La grande majorité des crédits que le programme 217 mobilise pour l’outre-me
 25Accord de Guyane du 21 avril 2017 - Protocole Pou Lagwiyann dekole publie au journal officiel de la République française du 2 mai 2017. ≪ ≫
 
 <!-- p. 315 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Outre-mer 315 DPT -->
 
 <!-- tableau id=p315-t164 pages=315 -->
 - **Titre** : DÉVELOPPEMENT DES ENTREPRISES ET RÉGULATIONS (134)
@@ -10608,7 +10303,6 @@ Les variations de programmation du titre 3 sont essentiellement dues aux renouve
 Les dépenses de titre 6 correspondent à la dotation forfaitaire de recensement versée chaque année aux communes recensées. Les évolutions des dépenses sur la période 2017-2019 concernent le recensement quinquennal en Polynésie et à Saint Barthélémy réalisé en 2017, à Wallis et Futuna en 2018 et celui de Nouvelle-Calédonie qui aura lieu en 2019.
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Outre-mer DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 <!-- tableau id=p316-t164 pages=316 -->
 - **Titre** : STRATÉGIE ÉCONOMIQUE ET FISCALE (305)
@@ -10645,7 +10339,6 @@ Le montant des crédits de paiement en 2017 (10,69 M€) s'explique par le repor
 <!-- /tableau -->
 
 <!-- p. 317 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Outre-mer 317 DPT -->
 
 <!-- tableau id=p317-t164 pages=317 -->
 - **Titre** : POLITIQUE DE LA VILLE (147)
@@ -10682,7 +10375,6 @@ Les données 2019 ne sont pas encore arbitrées définitivement, les dotations s
 <!-- /tableau -->
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Outre-mer DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 <!-- tableau id=p318-t164 pages=318 -->
 - **Titre** : VIE DE L'ÉLÈVE (230)
@@ -10717,7 +10409,6 @@ ONISEP :
 Les autorisations d'engagement et crédits de paiement ne concernent que les enveloppes de fonctionnement et d'investissement dans la mesure où les dépenses de personnel sont centralisées au niveau des SCX (paie centralisée à compter de 2017). Le site de la Martinique doit déménager en juillet 2018 dans les locaux avec un bail privé (30 k€) ce qui engendre des dépenses de déménagement estimés à 13,4 k€ et des investissements (achat de mobilier, travaux de climatisation, onduleur, signalétique ...) pour un montant de 23,6 k€. Le déménagement de la délégation régionale de la Martinique, toute enveloppe confondue, conduit à des dépenses de 73 k€ par rapport à 2017. Le projet de loi pour la liberté de choisir son avenir professionnel en cours de discussion devrait avoir un impact sur le périmètre d'intervention de nos délégations régionales. C'est pour cela que pour le PLF 2019 les données indiquées sont à périmètre constant mais les montants pourraient être inférieurs.
 
 <!-- p. 319 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Outre-mer 319 DPT -->
 
 CIEP :
 
@@ -10754,7 +10445,6 @@ En hors-titre 2, les prévisions 2018 des directions d'Outre-Mer sont alimentée
 <!-- /tableau -->
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Outre-mer DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ##### 1. En matière de titre 2
 
@@ -10795,7 +10485,6 @@ En matière de titre 6 : Pour 2019, il est prévu d’augmenter les crédits par
 Jusqu’à l’exercice 2016, l’OFII bénéficiait du rendement des taxes affectées issues des timbres (anciennement timbres OMI), de la taxe employeur et de la contribution spéciale et forfaitaire. La subvention pour charge de service public rattachée au programme 104 représentait 9.6 % du total des recettes de l’OFII au compte financier 2016. Ainsi, avait été fait le choix d’axer les DPT sur la seule activité de l’intégration.
 
 <!-- p. 321 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Outre-mer 321 DPT -->
 
 Aujourd’hui, la suppression du régime des taxes affectées à l’OFII à l’exercice 2017 conduit à un budget de recettes constitué à 90% de subventions au BI 2018, dont 78% pour la seule subvention pour charge de service public issue du programme 104.
 
@@ -10830,7 +10519,6 @@ L’écart en AE et en CP entre l’exercice 2017 et 2018 provient de 3 facteurs
 - les chiffres de 2017 prennent en compte le dégel obtenu fin novembre et mi-décembre 2017 (réduction du volume des charges à payer).
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Outre-mer DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 #### 3. En matière de titre 5
 
@@ -10863,7 +10551,6 @@ Les dépenses T6 intègrent à Mayotte l’ouverture d’un Centre éducatif ren
 Globalement, l'augmentation entre l'exécuté 2017, la LFI 2018 et le PLF 2019 tient à l'effet progressif du relèvement du plafond d'admission à l'aide juridictionnelle et de la revalorisation de l'unité de valeur servant à calculer la rétribution des avocats intervenant à l'aide juridictionnelle. Le pic des dépenses d'intervention au bénéfice de la collectivité de Saint-Martin que l'on observe en 2017 traduit l'aide apportée cette année-là aux personnes sinistrées par le passage de l'ouragan Irma
 
 <!-- p. 323 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Outre-mer 323 DPT -->
 
 <!-- tableau id=p323-t164 pages=323 -->
 - **Titre** : CONDUITE ET PILOTAGE DE LA POLITIQUE DE LA JUSTICE (310)
@@ -10901,7 +10588,6 @@ Globalement, l'augmentation entre l'exécuté 2017, la LFI 2018 et le PLF 2019 t
 <!-- /tableau -->
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Outre-mer DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 <!-- tableau id=p324-t164 pages=324 -->
 - **Titre** : INTERVENTIONS TERRITORIALES DE L'ÉTAT (162)
@@ -10934,7 +10620,6 @@ La dotation de l'action 08 "plan chlordécone" du P162 est conforme à la maquet
 L'évolution pluri-annuelle des crédits est due principalement à une progression des crédits d'intervention qui regroupent les crédits de bourses sur critères sociaux. Entre juin 2017 et juin 2018, dans les Outre-Mer, les effectifs d'étudiants boursiers ont augmenté de 0,77% et 59 % d'entre eux se répartissent dans les échelons  les plus élevés (5 à 7). Pour 2018 et 2019, il a été tenu compte de l'augmentation prévisionnelle des effectifs dans l'enseignement supérieur ainsi que de l'augmentation des taux de bourses à la rentrée 2019.
 
 <!-- p. 325 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Outre-mer 325 DPT -->
 
 <!-- tableau id=p325-t164 pages=325 -->
 - **Titre** : RECHERCHES SCIENTIFIQUES ET TECHNOLOGIQUES PLURIDISCIPLINAIRES (172)
@@ -10971,7 +10656,6 @@ Le plafond d'emplois du BRGM n'est pas autorisé par territoire, mais globalemen
 Les données transmises au titre du P 193 correspondent aux crédits du CNES dédiés à l’outre-mer.
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Outre-mer DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 <!-- tableau id=p326-t164 pages=326 -->
 - **Titre** : ENSEIGNEMENT SUPÉRIEUR ET RECHERCHE AGRICOLES (142)
@@ -11000,7 +10684,6 @@ Les montants attribués à chaque département et collectivité en PLF 2019 ne s
 La baisse des AE entre 2017 et 2018 est principalement liée à la fin de l'abondement du fonds de soutien exceptionnel relatif au développement économique des régions.
 
 <!-- p. 327 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Outre-mer 327 DPT -->
 
 <!-- tableau id=p327-t164 pages=327 -->
 - **Titre** : PROTECTION MALADIE (183)
@@ -11039,7 +10722,6 @@ Le fonds d'urgence pour les départements n'est plus abondé à partir de la LFI
 Les données d'exécution 2017 peuvent être déclinées par département pour ce qui concerne les prestations servies au titre de la prime d'activité et du RSA jeunes (action 11), de l'aide alimentaire (action 14), de la qualification en travail social (action 15) de la protection juridique des majeurs (action 16) ainsi que de la protection et de l'accompagnement des enfants, des jeunes et des familles vulnérables (action 17).
 
 <!-- p. 328 -->
-<!-- entete-page: 328 Outre-mer DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 En revanche il n'est pas possible de distinguer par département les crédits LFI 2018 au titre de la Prime d'activité : les crédits de ce dispositif étant inscrits pour un montant global annuel pour l'ensemble du territoire (France entière). Aucun crédit n'a pu être inscrit à ce stade pour le PLF 2019 : la répartition dédiée à l'outre mer pour chaque enveloppe de dispositif s'effectue en début de gestion d'autre part.
 
@@ -11074,7 +10756,6 @@ En 2018, l’expérimentation de mutualisation des dépenses de moyens de foncti
 Cette démarche a vocation être pérennisée et élargie aux DJSCS de Guyane et de la Réunion en 2019.
 
 <!-- p. 329 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Outre-mer 329 DPT -->
 
 <!-- tableau id=p329-t164 pages=329 -->
 - **Titre** : SPORT (219)
@@ -11111,7 +10792,6 @@ S'agissant des crédits d'investissement en 2018, l'écart significatif entre le
 - la fiabilisation du montant relatif aux opérations sur l'hôtel de police de Cayenne (8M€) - la prise en compte de l'acquisition du mobilier pour l'hôtel de police de Fort-de-France (3M€)
 
 <!-- p. 330 -->
-<!-- entete-page: 330 Outre-mer DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Par ailleurs, le relogement du commissariat de police de Basse Terre en Guadeloupe, initialement envisagé pour 2018, a été reporté à la programmation triennale 2019.
 
@@ -11148,7 +10828,6 @@ La prévision 2019 du Titre 2 est basée sur l'exécution 2017 à laquelle a ét
 L’essentiel des dépenses 2018 porte sur IRMA et n’étaient pas prévues en LFI. C’est pourquoi, pour l’année 2018, les montants qui figurent dans les tableaux sont basés sur une prévision de dépense et non sur les crédits LFI stricto sensu.
 
 <!-- p. 331 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Outre-mer 331 DPT -->
 
 <!-- tableau id=p331-t164 pages=331 -->
 - **Titre** : ACCÈS ET RETOUR À L'EMPLOI (102)
@@ -11181,7 +10860,6 @@ Le programme 103 de la mission travail et emploi est inscrit dans l’axe 1 du D
 Dans ses actions et objectifs, le programme 103 vise prioritairement à accompagner les actifs et les entreprises dans leurs phases de transition et dans leur montée en compétence, accompagner les restructurations sur les territoires, stimuler l’emploi et la compétitivité et financer les opérateurs nationaux de la formation professionnelle.
 
 <!-- p. 332 -->
-<!-- entete-page: 332 Outre-mer DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Cette année, le Gouvernement a poursuivi l’action engagée avec la réforme du droit du travail intervenue par ordonnances en 2017. La loi « pour la liberté de choisir son avenir professionnel », promulguée le 5 septembre 2018, traduit sa volonté continue de réforme du modèle social. Ainsi, cette loi modifie en profondeur les règles de gouvernance et de financement des politiques de la formation professionnelle, de l’alternance, de l’apprentissage, Elle place les personnes au cœur du système, notamment en simplifiant l’accès à la formation par une plateforme numérique et en monétisant le compte personnel de formation des actifs. Elle élargit également la couverture de l’assurance chômage pour faciliter les transitions professionnelles.
 
@@ -11221,7 +10899,6 @@ En parallèle, l’Etat a engagé, dès 2018, des actions nouvelles et des expé
 Outre la poursuite des dispositifs d’accompagnement généraux (Engagements de développement de l’emploi et des compétences (EDEC) nationaux ou territoriaux, plates-formes d’appui aux mutations économiques) – lesquels seront renforcés dans le cadre du PIC, le programme conforte les TPE/PME dans leur processus de recrutement via notamment  le « conseil en ressources humaines des TPE/PME », cofinancé par l’État.
 
 <!-- p. 333 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Outre-mer 333 DPT -->
 
 Plus largement, « l’ offre TPE » vise à faire évoluer les relations entre l’État et les entreprises, y compris pour mieux les associer aux politiques d’inclusion dans l’emploi (favoriser le développement de la relation entre les entreprises et les jeunes, engagement formation des Parcours Emploi Compétences…).
 
@@ -11252,7 +10929,6 @@ En outre, la loi pour la liberté de choisir son avenir professionnel simplifie 
 <!-- /tableau -->
 
 <!-- p. 334 -->
-<!-- entete-page: 334 Outre-mer DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 <!-- tableau id=p334-t164 pages=334 -->
 - **Titre** : CONCEPTION, GESTION ET ÉVALUATION DES POLITIQUES DE L'EMPLOI ET DU TRAVAIL (155)
@@ -11285,7 +10961,6 @@ Concernant l'Ecole nationale de l'aviation civile, les dépenses correspondent �
 Les dépenses d'investissement de Wallis et Futuna ont été exécutées à titre exceptionnel en dépenses de fonctionnement. Les budgets en gras italique T3 et T5 de l'UO Océan Indien (Réunion et Mayotte) sont indiqués dans leur globalité. Il en est de même pour le budget T5 de l'UO Antilles-Guyane (Guadeloupe, Martinique et Guyane).
 
 <!-- p. 335 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Outre-mer 335 DPT -->
 
 <!-- tableau id=p335-t164 pages=335 -->
 - **Titre** : TRANSPORTS AÉRIENS, SURVEILLANCE ET CERTIFICATION (614)
@@ -11326,7 +11001,6 @@ Des crédits spécifiques sont également délégués pour le financement des pl
 <!-- /tableau -->
 
 <!-- p. 336 -->
-<!-- entete-page: 336 Outre-mer DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 En remarque préalable, le programme 764 n'a pas d'action spécifique Outre-mer mais une action relative au soutien des ENR en métropole et dans les zones non interconnectées au réseau métropolitain. Ainsi cette action concerne également la métropole mais aussi la Corse et les îles bretonnes. Le montant total de l'action indiqué dans la LFI ne correspond donc pas au total indiqué ici qui ne concerne que l'Outre-mer.
 
@@ -11355,7 +11029,6 @@ Les montants sont ceux des délibérations de la Commission de régulation de l'
 <!-- /tableau -->
 
 <!-- p. 337 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Outre-mer 337 DPT -->
 
 <!-- tableau id=p337-t164 pages=337 -->
 - **Titre** : OPÉRATIONS IMMOBILIÈRES ET ENTRETIEN DES BÂTIMENTS DE L'ÉTAT (723)
@@ -11396,7 +11069,6 @@ Les montants sont ceux des délibérations de la Commission de régulation de l'
 <!-- /tableau -->
 
 <!-- p. 339 -->
-<!-- entete-page: ANNEXES -->
 
 # Outre-mer
 
@@ -11405,7 +11077,6 @@ Les montants sont ceux des délibérations de la Commission de régulation de l'
 #### OUTRE-MER
 
 <!-- p. 340 -->
-<!-- entete-page: 340 Outre-mer DPT ANNEXES PLF 2019 -->
 
 #### TABLE DE CORRESPONDANCE DES OBJECTIFS DU DPT ET DES OBJECTIFS DES PAP
 
@@ -11450,7 +11121,6 @@ Les montants sont ceux des délibérations de la Commission de régulation de l'
 <!-- /tableau -->
 
 <!-- p. 341 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 341 DPT -->
 
 #### LES EFFECTIFS DE FONCTIONNAIRES D’ETAT EN OUTRE-MER – LES EFFECTIFS DES OPÉRATEURS
 
@@ -11461,22 +11131,18 @@ Au 31 décembre 2017, on dénombre  103 269 fonctionnaires de l’État en poste
 Les autres missions rassemblent les missions : Action extérieure de l'Etat ; Agriculture, alimentation, forêt et affaires rurales ; Aide publique au développement ; Anciens combattants, mémoire et liens avec la Nation ; Conseil et contrôle de l'Etat ; Contrôle et exploitation aériens ; Culture et communication ; Economie ; Immigration, asile et intégration ; Cohésion des territoires ; Recherche et enseignement supérieur ;Relations avec les collectivités territoriales ; Santé ; Solidarité, insertion et égalité des chances ; Sport, jeunesse et vie associative ; Travail et emploi ; Engagement financier de l’Etat ; Transition énergétique ; Contrôle de la circulation et du stationnement routier  et Direction de l’action du Gouvernement.
 
 <!-- p. 342 -->
-<!-- entete-page: 342 Outre-mer DPT ANNEXES PLF 2019 -->
 
 Concernant la répartition des effectifs par territoires, les agents de Saint-Martin et Saint-Barthélemy sont regroupés avec ceux de la Guadeloupe, car la plupart des programmes ne permettent pas une répartition plus détaillée. En Nouvelle-Calédonie, le programme eEnseignement scolaire public du premiere degré rattaché à la mission eEnseignement scolairee ne compte presque pas d’agents. En effet, l’enseignement primaire relève de la compétence du territoire.
 
 <!-- p. 343 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 343 DPT -->
 
 #### Etat récapitulatif des effectifs de la fonction publique de l’Étatintervenant outre-mer au 31 décembre 2017
 
 <!-- p. 344 -->
-<!-- entete-page: 344 Outre-mer DPT ANNEXES PLF 2019 -->
 
 #### Etat récapitulatif des effectifs des opérateurs intervenant outre-mer au 31 décembre 2017
 
 <!-- p. 345 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 345 DPT -->
 
 #### Note méthodologique :
 
@@ -11501,7 +11167,6 @@ Il est à noter que les effectifs de ces opérateurs  s’ajoutent à ceux de la
 - Métropole : 80,2 ETPT dont le siège.
 
 <!-- p. 346 -->
-<!-- entete-page: 346 Outre-mer DPT ANNEXES PLF 2019 -->
 
 #### ANALYSE DE L’EFFORT BUDGÉTAIRE ET FINANCIER CONSACRÉ ÀUX OUTRE-MER
 
@@ -11520,7 +11185,6 @@ Par ailleurs, deux nouveaux programmes, à savoir les programmes 793 « Électri
 Pour ces raisons, l’effort budgétaire et financier total de l’État pour l’année 2019 est susceptible de connaître une variation substantielle.
 
 <!-- p. 347 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 347 DPT -->
 
 #### ANALYSE DE L’EFFORT BUDGÉTAIRE ET FINANCIER TOTAL
 
@@ -11531,7 +11195,6 @@ Les missions « Enseignement scolaire » ( 28,8 %) ; « Outre-mer » (13,8%) ; �
 La mission « Agriculture, Alimentation et Forêt connaiî quant à elle la plus importante diminution des crédits en valeur absolue (- 49Les missions « Outre-mer» et «  Contrôle de la circulation et du stationnement routier » connaissent les hausses les plus importantes en termes de variation (respectivement + 22,5% et 20,2%).  La mission « Outre-mer  » connait également la plus forte hausse en valeur absolue (+ 473,7 M€ entre 2018 et 2019), suivie par la mission « Justice »  (+95,8 M€).
 
 <!-- p. 348 -->
-<!-- entete-page: 348 Outre-mer DPT ANNEXES PLF 2019 -->
 
 La progression de la mission outre-mer, tant en variation qu’en valeur absolue, s’explique notamment par :
 
@@ -11552,7 +11215,6 @@ Sources : Ministères
 27 Ces réformes sont dévéloppées dans les annexes « Dispositifs et mesures d’aides fiscales spécifiques aux DOM » et « Evaluation du coût net des divers dispositifs d’exonérations de cotisations sociales en vigueur outre-mer.
 
 <!-- p. 349 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 349 DPT -->
 
 LA STRUCTURE DES AUTORISATIONS D’ENGAGEMENT (AE) (PAR TITRES)
 
@@ -11569,7 +11231,6 @@ Sources : Ministères
 Sources : Ministères
 
 <!-- p. 350 -->
-<!-- entete-page: 350 Outre-mer DPT ANNEXES PLF 2019 -->
 
 #### ANALYSE DE L’EFFORT BUDGÉTAIRE ET FINANCIER (HORS PERSONNEL)
 
@@ -11580,19 +11241,16 @@ La mission qui enregistre la plus forte hausse relative en PLF 2019 est la missi
 Les missions qui enregistrent le plus fort repli hors T2 en PLF 2018 sont la mission « Travail, Emploi » (-49,9 M€) et la mission « Cohésion des territoires» (29,3 M€).
 
 <!-- p. 351 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 351 DPT -->
 
 Sources : Ministères Les autres missions rassemblent les missions  : Action extérieure de l'Etat ; Administration générale et territoriale de l'Etat ; Agriculture, alimentation, forêt et affaires rurales ; Aide publique au développement ; Anciens combattants, mémoire et liens avec la Nation ; Conseil et contrôle de l'Etat ; Contrôle et exploitation aériens ; Culture ; Défense ; Economie ; Gestion des finances publiques et des ressources humaines ; Immigration, asile et intégration ; Justice ; Cohésion des territoires; Santé ;Sécurités ; Sport, jeunesse et vie associative ; Engagements financiers de l’Etat ; Transition énergétique ; Contrôle de la circulation et du stationnement routiers et Direction de l’action du Gouvernement.
 
 <!-- p. 352 -->
-<!-- entete-page: 352 Outre-mer DPT ANNEXES PLF 2019 -->
 
 #### ANALYSE DE L’EFFORT BUDGÉTAIRE ET FINANCIER (DÉPENSES DE PERSONNEL)
 
 La collecte des données permet d’identifier les dépenses relevant du titre 2 qui concernent les rémunérations et sur-rémunérations des fonctionnaires des administrations de l’Etat ainsi que certains effectifs détachés de leur programme d’origine auprès d’opérateurs. Le montant de ces crédits (en AE=CP) toutes missions confondues s’élève à 8,2 milliards d’euros en PLF 2019, en hausse de 1,8 % par rapport à la LFI 2018. Cette hausse du T2 est continue par rapport à l’exécution 2017.
 
 <!-- p. 353 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 353 DPT -->
 
 La mission la plus consommatrice de crédits de personnel outre-mer est la mission « Enseignement scolaire » avec 4,97 milliards d’euros de prévus en PLF 2019 : soit 60,7% du T2 global pour 59,7 % des effectifs de la fonction publique d’Etat en outre-mer (au 31 décembre 2017). Elle est suivie de la mission « Sécurités » (11,9 % de la masse T2 pour environ 11 % des effectifs) et « Défense » (7,9% de la masse T2 pour près de 7,7 % des effectifs).
 
@@ -11601,7 +11259,6 @@ La mission qui enregistre la plus forte variation en % entre 2017 et 2018 est la
 En variation absolue, entre 2018 et 2019 les missions « Enseignement scolaire » et « Défense » sont les deux missions qui enregistrent la plus forte progression puisqu’elles augmentent respectivement de 91,6 M€ et de 35,5 M€.
 
 <!-- p. 354 -->
-<!-- entete-page: 354 Outre-mer DPT ANNEXES PLF 2019 -->
 
 #### Effort budgétaire et financier de l'Etat PLF 2019 (T2)
 
@@ -11610,7 +11267,6 @@ Sources : Ministères
 Les autres missions rassemblent les missions : Action extérieure de l’Etat ; Agriculture, alimentation, forêt et affaires rurales ; Aide publique au développement ; Anciens combattants, mémoire et liens avec la Nation ; Conseil et contrôle de l'Etat ; Contrôle et exploitation aériens ; Culture;  Ecologie, développement et aménagement durables ; Economie ; Immigration, asile et intégration ; Cohésion des territoires ; Recherche et enseignement supérieur ; Relations avec les collectivités territoriales ; Santé ; Solidarité, insertion et égalité des chances ; Sport, jeunesse et vie associative ; Travail et emploi ; Engagements financiers de l’Etat ; Contrôle de la circulation et du stationnement routiers ; Transition énergétique et Direction de l’action du Gouvernement.
 
 <!-- p. 355 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 355 DPT -->
 
 #### ANALYSE DE L’EFFORT BUDGÉTAIRE ET FINANCIER DES OPERATEURS DE L’ÉTAT CONSACRÉ ÀUX OUTRE-MER
 
@@ -11623,7 +11279,6 @@ Il convient de noter que l’agence française de la biodiversité, créée par 
 L’effort budgétaire et financier total des opérateurs de l’Etat intervenant outre-mer s’élève à 1,5 milliard d’euros en AE et 1,6 milliard d’euros en CP en exécution 2017. Les montants pour la partie renseignée représentent 1,6 Mds d’euros en AE et 1,8 Mds d’euros en CP en LFI 2018 et 1,5 Mds d’euros en AE et 1,3 Mds d’euros en CP en PLF 2019. Ils restent donc relativement stables à périmètre constant, certains opérateurs n'ayant pas renseigné les crédits inscrits en PLF 2019. Pöle emploi est l’opérateur le plus doté avec 368 M€ en AE/CP en PLF 2019. Il est suivi de l’Agence de services et de paiement (295,9 M€ en AE/CP au titre des programmes 102 « Accès et retour à l’emploi »et 149 « Compétitivité et durabilité de l’agriculture, de l’agroalimentaire, de la forêt, de la p^che et de l’aquaculture ») et de l’Université Antilles-Guyane avec 107,1 M€ en AE/CP. Suivent enfin l’Université de la Réunion avec 99,68 M€ en AE/CP et le Centre national d'études spatiales (CNES) avec 95,8 M€ en AE/CP.
 
 <!-- p. 357 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 357 DPT -->
 
 #### ANALYSE DE L’EFFORT BUDGÉTAIRE ET FINANCIER CONSACRÉ AUX OUTRE-MER
 
@@ -11646,7 +11301,6 @@ Pour ces raisons, l’effort budgétaire et financier total de l’État pour l�
 Le montant des autorisations d’engagement (AE) qui mesure l’effort budgétaire et financier total (dépenses de personnel, de fonctionnement, d’investissement et d’intervention) consacré par l’État (toutes missions confondues) aux territoires d’outre-mer s’élève à 18,7 milliards d’euros en PLF 2019, soit 740,8 millions d’euros de plus qu’en LFI 2018.
 
 <!-- p. 358 -->
-<!-- entete-page: 358 Outre-mer DPT ANNEXES PLF 2019 -->
 
 Les missions « Enseignement scolaire » ( 28,8 %) ; « Outre-mer » (13,8%) ; « Relations avec les Collectivités territoriales » (11,1 %) ; « Ecologie, développement et aménagement durables » ( 8,2 %)  représentent à elles seules 61,9 % de l’effort de l’État en outre-mer.
 
@@ -11659,7 +11313,6 @@ La mission « Agriculture, Alimentation et Forêt connaiî quant à elle la plus
 28Ces réformes sont développées plus largement aux annexes « Dispositifs et mesures d’aides fiscales spécifiques aux DOM » et « Evaluation du coût net des divers dispositifs d’eonérations de cotisations sociales en vigueur outre-mer »
 
 <!-- p. 359 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 359 DPT -->
 
 Sources : Ministères
 
@@ -11672,7 +11325,6 @@ Sources : Ministères
 [^29]: 29 Ces réformes sont dévéloppées dans les annexes « Dispositifs et mesures d’aides fiscales spécifiques aux DOM » et « Evaluation du coût net des divers dispositifs d’exonérations de cotisations sociales en vigueur outre-mer.
 
 <!-- p. 360 -->
-<!-- entete-page: 360 Outre-mer DPT ANNEXES PLF 2019 -->
 
 LA STRUCTURE DES AUTORISATIONS D’ENGAGEMENT (AE) (PAR TITRES)
 
@@ -11689,7 +11341,6 @@ Sources : Ministères
 Sources : Ministères
 
 <!-- p. 361 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 361 DPT -->
 
 #### ANALYSE DE L’EFFORT BUDGÉTAIRE ET FINANCIER (HORS PERSONNEL)
 
@@ -11700,12 +11351,10 @@ La mission qui enregistre la plus forte hausse relative en PLF 2019 est la missi
 Les missions qui enregistrent le plus fort repli hors T2 en PLF 2018 sont la mission « Travail, Emploi » (-49,9 M€) et la mission « Cohésion des territoires» (29,3 M€).
 
 <!-- p. 362 -->
-<!-- entete-page: 362 Outre-mer DPT ANNEXES PLF 2019 -->
 
 Sources : Ministères Les autres missions rassemblent les missions  : Action extérieure de l'Etat ; Administration générale et territoriale de l'Etat ; Agriculture, alimentation, forêt et affaires rurales ; Aide publique au développement ; Anciens combattants, mémoire et liens avec la Nation ; Conseil et contrôle de l'Etat ; Contrôle et exploitation aériens ; Culture ; Défense ; Economie ; Gestion des finances publiques et des ressources humaines ; Immigration, asile et intégration ; Justice ; Cohésion des territoires; Santé ;Sécurités ; Sport, jeunesse et vie associative ; Engagements financiers de l’Etat ; Transition énergétique ; Contrôle de la circulation et du stationnement routiers et Direction de l’action du Gouvernement.
 
 <!-- p. 363 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 363 DPT -->
 
 #### ANALYSE DE L’EFFORT BUDGÉTAIRE ET FINANCIER (DÉPENSES DE PERSONNEL)
 
@@ -11718,7 +11367,6 @@ La mission qui enregistre la plus forte variation en % entre 2017 et 2018 est la
 En variation absolue, entre 2018 et 2019 les missions « Enseignement scolaire » et « Défense » sont les deux missions qui enregistrent la plus forte progression puisqu’elles augmentent respectivement de 91,6 M€ et de 35,5 M€.
 
 <!-- p. 364 -->
-<!-- entete-page: 364 Outre-mer DPT ANNEXES PLF 2019 -->
 
 #### Effort budgétaire et financier de l'Etat PLF 2019 (T2)
 
@@ -11727,7 +11375,6 @@ Sources : Ministères
 Les autres missions rassemblent les missions : Action extérieure de l’Etat ; Agriculture, alimentation, forêt et affaires rurales ; Aide publique au développement ; Anciens combattants, mémoire et liens avec la Nation ; Conseil et contrôle de l'Etat ; Contrôle et exploitation aériens ; Culture;  Ecologie, développement et aménagement durables ; Economie ; Immigration, asile et intégration ; Cohésion des territoires ; Recherche et enseignement supérieur ; Relations avec les collectivités territoriales ; Santé ; Solidarité, insertion et égalité des chances ; Sport, jeunesse et vie associative ; Travail et emploi ; Engagements financiers de l’Etat ; Contrôle de la circulation et du stationnement routiers ; Transition énergétique et Direction de l’action du Gouvernement.
 
 <!-- p. 365 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 365 DPT -->
 
 #### ANALYSE DE L’EFFORT BUDGÉTAIRE ET FINANCIER DES OPERATEURS DE L’ÉTAT CONSACRÉ AUX OUTRE-MER
 
@@ -11740,7 +11387,6 @@ Il convient de noter que l’agence française de la biodiversité, créée par 
 L’effort budgétaire et financier total des opérateurs de l’Etat intervenant outre-mer s’élève à 1,5 milliard d’euros en AE et 1,6 milliard d’euros en CP en exécution 2017. Les montants pour la partie renseignée représentent 1,6 Mds d’euros en AE et 1,8 Mds d’euros en CP en LFI 2018 et 1,5 Mds d’euros en AE et 1,3 Mds d’euros en CP en PLF 2019. Ils restent donc relativement stables à périmètre constant, certains opérateurs n'ayant pas renseigné les crédits inscrits en PLF 2019. Pöle emploi est l’opérateur le plus doté avec 368 M€ en AE/CP en PLF 2019. Il est suivi de l’Agence de services et de paiement (295,9 M€ en AE/CP au titre des programmes 102 « Accès et retour à l’emploi »et 149 « Compétitivité et durabilité de l’agriculture, de l’agroalimentaire, de la forêt, de la p^che et de l’aquaculture ») et de l’Université Antilles-Guyane avec 107,1 M€ en AE/CP. Suivent enfin l’Université de la Réunion avec 99,68 M€ en AE/CP et le Centre national d'études spatiales (CNES) avec 95,8 M€ en AE/CP.
 
 <!-- p. 367 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 367 DPT -->
 
 <!-- tableau id=p367-t156 pages=367-368 -->
 - **Titre** : ÉTAT RÉCAPITULATIF DE L’EFFORT BUDGÉTARE ET FINANCIER CONSACRÉ AUX OUTRE-MER – HORS TITRE 2
@@ -11873,14 +11519,12 @@ L’effort budgétaire et financier total des opérateurs de l’Etat intervenan
 <!-- /tableau -->
 
 <!-- p. 368 -->
-<!-- entete-page: 368 Outre-mer DPT ANNEXES PLF 2019 -->
 
 (*) certains instituts de recherche n'ont pas ventilé leurs crédits par titres, tous a été mis sur le hors T2
 
 Les données en italiquesignifient que les données sont provisoires et susceptibles de connaitre une évolution.
 
 <!-- p. 369 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 369 DPT -->
 
 <!-- tableau id=p369-t142 pages=369-370 -->
 - **Titre** : ÉTAT RÉCAPITULATIF DE L’EFFORT BUDGÉTAIRE ET FINANCIER CONSACRÉ OUTRE-MER – TITRE 2 - PERSONNEL
@@ -12008,12 +11652,10 @@ Les données en italiquesignifient que les données sont provisoires et suscepti
 <!-- /tableau -->
 
 <!-- p. 370 -->
-<!-- entete-page: 370 Outre-mer DPT ANNEXES PLF 2019 -->
 
 (*) certains instituts de recherche n'ont pas ventilé leurs crédits par titres, tous a été mis sur le hors T2 Les données en italiquesignifient que les données sont provisoires et susceptibles de connaitre une évolution.
 
 <!-- p. 371 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 371 DPT -->
 
 <!-- tableau id=p371-t199 pages=371-372 -->
 - **Titre** : ÉTAT RÉCAPITULATIF DE L’EFFORT BUDGÉTAIRE ET FINANCIER CONSACRÉ AUX OUTRE-MER – TITRE 3 - FONCTIONNEMENT
@@ -12146,10 +11788,8 @@ Les données en italiquesignifient que les données sont provisoires et suscepti
 <!-- /tableau -->
 
 <!-- p. 372 -->
-<!-- entete-page: 372 Outre-mer DPT ANNEXES PLF 2019 -->
 
 <!-- p. 373 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 373 DPT -->
 
 #### ÉTAT RÉCAPITULATIF DE L’EFFORT BUDGÉTAIRE ET FINANCIER CONSACRÉ AUX OUTRE-MER – TITRE 5 - INVESTISSEMENT
 
@@ -12281,12 +11921,10 @@ Les données en italiquesignifient que les données sont provisoires et suscepti
 <!-- /tableau -->
 
 <!-- p. 374 -->
-<!-- entete-page: 374 Outre-mer DPT ANNEXES PLF 2019 -->
 
 (*) certains instituts de recherche n'ont pas ventilé leurs crédits par titres, tous a été mis sur le hors T2 Les données en italiquesignifient que les données sont provisoires et susceptibles de connaitre une évolution.
 
 <!-- p. 375 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 375 DPT -->
 
 #### ÉTAT RÉCAPITULATIF DE L’EFFORT BUDGÉTAIRE ET FINANCIER CONSACRÉ AUX OUTRE-MER – TITRE 6 – INTERVENTION
 
@@ -12418,14 +12056,12 @@ Les données en italiquesignifient que les données sont provisoires et suscepti
 <!-- /tableau -->
 
 <!-- p. 376 -->
-<!-- entete-page: 376 Outre-mer DPT ANNEXES PLF 2019 -->
 
 (*) certains instituts de recherche n'ont pas ventilé leurs crédits par titres, tous a été mis sur le hors T2
 
 Les données en italiquesignifient que les données sont provisoires et susceptibles de connaitre une évolution.
 
 <!-- p. 377 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 377 DPT -->
 
 <!-- tableau id=p377-t170 pages=377 -->
 - **Titre** : ÉTAT RÉCAPITULATIF DE L’EFFORT BUDGÉTAIRE ET FINANCIER CONSACRÉ AUX OUTRE-MER – TITRE 7 – DOTATION EN FONDS PROPRES
@@ -12464,7 +12100,6 @@ Les données en italiquesignifient que les données sont provisoires et suscepti
 <!-- /tableau -->
 
 <!-- p. 378 -->
-<!-- entete-page: 378 Outre-mer DPT ANNEXES PLF 2019 -->
 
 <!-- tableau id=p378-t116 pages=378 -->
 | Mission Justice 166 - Justice judiciaire 107 - Administration pénitentiaire 182 - Protection judiciaire de la jeunesse 101 - Accès au droit et à la justice 310 - Conduite et pilotage de la politique de la justice |  |  |  |  |  |  |
@@ -12490,7 +12125,6 @@ Les données en italiquesignifient que les données sont provisoires et suscepti
 <!-- /tableau -->
 
 <!-- p. 379 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 379 DPT -->
 
 <!-- tableau id=p379-t160 pages=379-380 -->
 - **Titre** : ÉTAT RÉCAPITULATIF DE L’EFFORT BUDGÉTAIRE ET FINANCIER CONSACRÉ À LA GUADELOUPE
@@ -12623,14 +12257,12 @@ Les données en italiquesignifient que les données sont provisoires et suscepti
 <!-- /tableau -->
 
 <!-- p. 380 -->
-<!-- entete-page: 380 Outre-mer DPT ANNEXES PLF 2019 -->
 
 Sources : Ministères, instituts, opérateurs
 
 (*) certains instituts de recherche n'ont pas ventilé leurs crédits par titres, tous a été mis sur le hors T2 Les données en italique signifient que les données sont provisoires et susceptibles de connaitre une évolution.
 
 <!-- p. 381 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 381 DPT -->
 
 <!-- tableau id=p381-t150 pages=381-382 -->
 - **Titre** : ÉTAT RÉCAPITULATIF DE L’EFFORT BUDGÉTAIRE ET FINANCIER CONSACRÉ À LA GUYANE
@@ -12762,12 +12394,10 @@ Sources : Ministères, instituts, opérateurs
 <!-- /tableau -->
 
 <!-- p. 382 -->
-<!-- entete-page: 382 Outre-mer DPT ANNEXES PLF 2019 -->
 
 Les données en italiquesignifient que les données sont provisoires et susceptibles de connaitre une évolution.
 
 <!-- p. 383 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 383 DPT -->
 
 <!-- tableau id=p383-t153 pages=383-384 -->
 - **Titre** : ÉTAT RÉCAPITULATIF DE L’EFFORT BUDGÉTAIRE ET FINANCIER CONSACRÉ À LA MARTINIQUE
@@ -12900,12 +12530,10 @@ Les données en italiquesignifient que les données sont provisoires et suscepti
 <!-- /tableau -->
 
 <!-- p. 384 -->
-<!-- entete-page: 384 Outre-mer DPT ANNEXES PLF 2019 -->
 
 Les données en italiquesignifient que les données sont provisoires et susceptibles de connaitre une évolution.
 
 <!-- p. 385 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 385 DPT -->
 
 <!-- tableau id=p385-t152 pages=385-386 -->
 - **Titre** : ÉTAT RÉCAPITULATIF DE L’EFFORT BUDGÉTAIRE ET FINANCIER CONSACRÉ À MAYOTTE
@@ -13039,10 +12667,8 @@ Les données en italiquesignifient que les données sont provisoires et suscepti
 <!-- /tableau -->
 
 <!-- p. 386 -->
-<!-- entete-page: 386 Outre-mer DPT ANNEXES PLF 2019 -->
 
 <!-- p. 387 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 387 DPT -->
 
 <!-- tableau id=p387-t141 pages=387-388 -->
 - **Titre** : ÉTAT RÉCAPITULATIF DE L’EFFORT BUDGÉTAIRE ET FINANCIER CONSACRÉ À LA NOUVELLE-CALÉDONIE
@@ -13174,12 +12800,10 @@ Les données en italiquesignifient que les données sont provisoires et suscepti
 <!-- /tableau -->
 
 <!-- p. 388 -->
-<!-- entete-page: 388 Outre-mer DPT ANNEXES PLF 2019 -->
 
 Les données en italiquesignifient que les données sont provisoires et susceptibles de connaitre une évolution.
 
 <!-- p. 389 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 389 DPT -->
 
 <!-- tableau id=p389-t165 pages=389-390 -->
 - **Titre** : ÉTAT RÉCAPITULATIF DE L’EFFORT BUDGÉTAIRE ET FINANCIER CONSACRÉ À L’OUTRE-MER (CRÉDITS NON RÉPARTIS)
@@ -13312,10 +12936,8 @@ Les données en italiquesignifient que les données sont provisoires et suscepti
 <!-- /tableau -->
 
 <!-- p. 390 -->
-<!-- entete-page: 390 Outre-mer DPT ANNEXES PLF 2019 -->
 
 <!-- p. 391 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 391 DPT -->
 
 <!-- tableau id=p391-t159 pages=391-392 -->
 - **Titre** : ÉTAT RÉCAPITULATIF DE L’EFFORT BUDGÉTAIRE ET FINANCIER CONSACRÉ À LA POLYNÉSIE FRANÇAISE
@@ -13446,12 +13068,10 @@ Les données en italiquesignifient que les données sont provisoires et suscepti
 <!-- /tableau -->
 
 <!-- p. 392 -->
-<!-- entete-page: 392 Outre-mer DPT ANNEXES PLF 2019 -->
 
 Les données en italiquesignifient que les données sont provisoires et susceptibles de connaitre une évolution.
 
 <!-- p. 393 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 393 DPT -->
 
 <!-- tableau id=p393-t147 pages=393-394 -->
 - **Titre** : ÉTAT RÉCAPITULATIF DE L’EFFORT BUDGETAIRE ET FINANCIER CONSACRÉ A LA RÉUNION
@@ -13584,10 +13204,8 @@ Les données en italiquesignifient que les données sont provisoires et suscepti
 <!-- /tableau -->
 
 <!-- p. 394 -->
-<!-- entete-page: 394 Outre-mer DPT ANNEXES PLF 2019 -->
 
 <!-- p. 395 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 395 DPT -->
 
 #### ÉTAT RÉCAPITULATIF DE L’EFFORT BUDGÉTAIRE ET FINANCIER CONSACRÉ À SAINT-BARTHÉLEMY
 
@@ -13720,12 +13338,10 @@ Les données en italiquesignifient que les données sont provisoires et suscepti
 <!-- /tableau -->
 
 <!-- p. 396 -->
-<!-- entete-page: 396 Outre-mer DPT ANNEXES PLF 2019 -->
 
 Les données en italiquesignifient que les données sont provisoires et susceptibles de connaitre une évolution.
 
 <!-- p. 397 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 397 DPT -->
 
 #### ÉTAT RÉCAPITULATIF DE L’EFFORT BUDGÉTAIRE ET FINANCIER CONSACRÉ À SAINT-MARTIN
 
@@ -13858,12 +13474,10 @@ Les données en italiquesignifient que les données sont provisoires et suscepti
 <!-- /tableau -->
 
 <!-- p. 398 -->
-<!-- entete-page: 398 Outre-mer DPT ANNEXES PLF 2019 -->
 
 Les données en italiquesignifient que les données sont provisoires et susceptibles de connaitre une évolution.
 
 <!-- p. 399 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 399 DPT -->
 
 #### ÉTAT RÉCAPITULATIF DE L’EFFORT BUDGÉTAIRE ET FINANCIER CONSACRÉ À SAINT-PIERRE-ET-MIQUELON
 
@@ -13996,12 +13610,10 @@ Les données en italiquesignifient que les données sont provisoires et suscepti
 <!-- /tableau -->
 
 <!-- p. 400 -->
-<!-- entete-page: 400 Outre-mer DPT ANNEXES PLF 2019 -->
 
 Les données en italiquesignifient que les données sont provisoires et susceptibles de connaitre une évolution.
 
 <!-- p. 401 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 401 DPT -->
 
 <!-- tableau id=p401-t166 pages=401-402 -->
 - **Titre** : ÉTAT RÉCAPITULATIF DE L’EFFORT BUDGÉTAIRE ET FINANCIER CONSACRÉ AUX TERRES AUSTRALES ET ANTARCTIQUES FRANÇAISES
@@ -14133,12 +13745,10 @@ Les données en italiquesignifient que les données sont provisoires et suscepti
 <!-- /tableau -->
 
 <!-- p. 402 -->
-<!-- entete-page: 402 Outre-mer DPT ANNEXES PLF 2019 -->
 
 Les données en italiquesignifient que les données sont provisoires et susceptibles de connaitre une évolution.
 
 <!-- p. 403 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 403 DPT -->
 
 <!-- tableau id=p403-t195 pages=403-404 -->
 - **Titre** : ÉTAT RÉCAPITULATIF DE L’EFFORT BUDGÉTAIRE ET FINANCIER CONSACRÉ AUX OUTRE-MER
@@ -14271,14 +13881,12 @@ Les données en italiquesignifient que les données sont provisoires et suscepti
 <!-- /tableau -->
 
 <!-- p. 404 -->
-<!-- entete-page: 404 Outre-mer DPT ANNEXES PLF 2019 -->
 
 Sources : Ministères, instituts, opérateurs
 
 Les données en italiquesignifient que les données sont provisoires et susceptibles de connaitre une évolution.
 
 <!-- p. 405 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 405 DPT -->
 
 <!-- tableau id=p405-t163 pages=405-406 -->
 - **Titre** : ÉTAT RÉCAPITULATIF DE L’EFFORT BUDGÉTAIRE ET FINANCIER CONSACRÉ À WALLIS-ET-FUTUNA
@@ -14410,12 +14018,10 @@ Les données en italiquesignifient que les données sont provisoires et suscepti
 <!-- /tableau -->
 
 <!-- p. 406 -->
-<!-- entete-page: 406 Outre-mer DPT ANNEXES PLF 2019 -->
 
 Les données en italiquesignifient que les données sont provisoires et susceptibles de connaitre une évolution.
 
 <!-- p. 407 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 407 DPT -->
 
 #### LES DEPENSES FISCALES OUTRE-MER
 
@@ -14440,15 +14046,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 408 -->
-<!-- entete-page: 408 Outre-mer DPT ANNEXES PLF 2019 -->
 
 <!-- p. 407 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 407 DPT -->
 
 [^30]: 30 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable.
 
 <!-- p. 408 -->
-<!-- entete-page: 408 Outre-mer DPT ANNEXES PLF 2019 -->
 
 #### DÉPENSES FISCALES RELEVANT DU PROGRAMME 12332
 
@@ -14479,17 +14082,14 @@ Avertissement Le niveau de fiabilité des chiffrages de dépenses fiscales dépe
 <!-- /tableau -->
 
 <!-- p. 411 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 411 DPT -->
 
 <!-- p. 408 -->
-<!-- entete-page: 408 Outre-mer DPT ANNEXES PLF 2019 -->
 
 [^31]: 31 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2016 ou 2017) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 [^32]: 32 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable.
 
 <!-- p. 412 -->
-<!-- entete-page: 412 Outre-mer DPT ANNEXES PLF 2019 -->
 
 <!-- tableau id=p412-t185 pages=412 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT (5)
@@ -14510,7 +14110,6 @@ Coût total des dépenses fiscales relevant de la mission Outre-mer(programme 12
 [^33]: 33 1 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nec »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2016 ou 2017) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 413 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 413 DPT -->
 
 #### LES DEPENSES SOCIALES OUTRE-MER
 
@@ -14535,7 +14134,6 @@ Note : Les bénéficiaires de l'ACTP (Allocation compensatrice pour tierce perso
 Au 31 décembre 2016, près de 218 000 mesures d’aide au titre de l’insertion étaient prises en charge par les départements et régions d’outre-mer (hors Mayotte) , soit une baisse de 4 % par rapport à l’année précédente. Il s'agit de la première diminution du nombre de bénéficiaires de cette prestation depuis sa création. Les allocations du Revenu de solidarité active (RSA), du Revenu de solidarité outre-mer (RSO) et les contrats aidés constituent 76 % des mesures d’aide sociale départementale, une baisse de 2 points en un an après quatre années consécutives de stabilité.
 
 <!-- p. 414 -->
-<!-- entete-page: 414 Outre-mer DPT ANNEXES PLF 2019 -->
 
 L’aide sociale à l’enfance (ASE), placée sous l’autorité des présidents des conseils départementaux, a enregistré plus de 12 600 mesures à la fin de l’année 2016 dans les DROM , soit une hausse de 6 % en un an. Un peu moins de la moitié des mesures (49 %) concernent des enfants placés hors du milieu familial, l’autre moitié relève d’actions éducatives en milieu ouvert ou à domicile (51 %). Après plusieurs années consécutives de baisse, la part des enfants placés hors du milieu familial dans les mesures d’ASE devient inférieure à celle des actions éducatives. Parmi les 6 200 enfants accueillis à l’Aide sociale à l’enfance (ASE), près de 19 % ont été placés directement par le juge, l’ASE assurant seulement le financement du placement. Les autres enfants, spécifiquement confiés à l’ASE, sont hébergés, majoritairement, en famille d’accueil (73 %), 19 % en établissement et les 8 % restants en appartement indépendant avec des visites régulières d’instructeurs (pour les adolescents) ou en internats scolaires.
 
@@ -14566,12 +14164,10 @@ L’ensemble des dépenses nettes d’aide sociale aux personnes âgées s’él
 [^36]: 36 Hors Allocation personnalisée d'autonomie (APA).
 
 <!-- p. 415 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 415 DPT -->
 
 Enfin, les dépenses nettes d’aide sociale aux personnes handicapées s’élèvent à 177 millions d’euros, soit une hausse de 11 % en euros constants entre 2015 et 2016. Les dépenses d’aide à l’accueil et d’aide à domicile ont augmenté respectivement de 7 % et 12 % sur la période. Les dépenses d’Allocation compensatrice pour tierce personne (ACTP) et de Prestation de compensation du handicap (PCH) représentent près de la moitié du total des dépenses aux personnes handicapées (48 %).
 
 <!-- p. 416 -->
-<!-- entete-page: 416 Outre-mer DPT ANNEXES PLF 2019 -->
 
 #### DISPOSITIFS ET MESURES D’AIDES FISCALES SPÉCIFIQUES AUX DOM
 
@@ -14598,7 +14194,6 @@ Plusieurs autres mesures assurant une meilleure maîtrise de la défiscalisation
 Dans le cadre du PLF 2019, il est prévu de supprimer le dispositif de défiscalisation pour le logement social codifié à l’article 199 undecies C.  En effet, ce dispositif n’est plus utilisé par les organismes de logements sociaux (OLS). Les OLS ont recours à présent majoritairement au crédit d’impôt en faveur du développement du logement social en outre-mer (article 244 quater X)
 
 <!-- p. 417 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 417 DPT -->
 
 2) La réduction de la taxe sur les salaires pour les entreprises constitue un dispositif favorisant la diminution du coût du travail et venant conforter les exonérations de charges sociales introduites en 1995.
 
@@ -14625,7 +14220,6 @@ Le PLF 2019 procède à un abaissement du plafonnement de l’avantage fiscal. C
 [^38]: 38 Contre 18 000 F soit 2 744 € en 1980 lors de son instauration.
 
 <!-- p. 418 -->
-<!-- entete-page: 418 Outre-mer DPT ANNEXES PLF 2019 -->
 
 #### LA MISE EN ŒUVRE DE LA LODEOM : LES ZONES FRANCHES D’ACTIVITE (ZFA)
 
@@ -14654,7 +14248,6 @@ L’exonération de taxe professionnelle est remplacée à compter de 2010 par u
 L’exonération de taxe foncière sur les propriétés bâties s’applique par immeuble ou partie d’immeuble rattaché à un établissement réunissant les conditions pour bénéficier de l’abattement de taxe professionnelle. Le taux d’exonération de 40% ou de 70% s’applique à l’ensemble des entreprises éligibles pour la période 2016 à 2020.
 
 <!-- p. 419 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 419 DPT -->
 
 Enfin, l’exonération de taxe foncière sur les propriétés non bâties porte sur les parts reçues au profit des communes et des établissements publics de coopération intercommunale. Elle s’applique aux terres agricoles. Le taux d’exonération de 70% s’applique à l’ensemble des propriétés éligibles pour la période 2016 à 2020.
 
@@ -14683,7 +14276,6 @@ Cet article a prévu également la suppression du dispositif du CICE à compter 
 La compensation  du CICE outre-mer en exonération de charges patronales renforcées se traduit par une réforme du dispositif d’exonérations spécifiques dont bénéficient les entreprises ultramarines, dans le cadre du PLFSS pour 2019. Cette réforme résulte des nouvelles modalités de financement des exonérations liées à la réforme nationale qui vise à renforcer le niveau des exonérations pour les bas salaires, pour lesquels le coût du travail diminuera, même en tenant compte de la suppression du CICE. Le dispositif sera ainsi simplifié et recentré, conformément aux orientations du Livre Bleu des outre-mer.
 
 <!-- p. 420 -->
-<!-- entete-page: 420 Outre-mer DPT ANNEXES PLF 2019 -->
 
 Par contre, le Département de Mayotte se dissocie du droit commun au niveau des taux de cotisations sociales qui s’avèrent bien en dessous (23,48 % pour les cotisations patronales et 8,16 % pour les cotisations salariales). Une montée en charge progressive du niveau des cotisations a été définie afin d’arriver à horizon 2036, à un alignement sur le droit commun.
 
@@ -14698,7 +14290,6 @@ Pour les dépenses de recherche exposées à compter du 1er janvier 2015 dans de
 L’instauration d’un taux majoré pour le CIR doit permettre de dynamiser la R&D en outre-mer et renforcer la l’attractivité des projets de recherche susceptibles de s’y implanter.
 
 <!-- p. 421 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 421 DPT -->
 
 #### LA PÉRÉQUATION HORIZONTALE DANS LES COLLECTIVITÉS TERRITORIALES D’OUTRE-MER
 
@@ -14729,7 +14320,6 @@ L’article 144 de la loi de finances pour 2012 (articles L.2336-1 et suivants d
 Le fonds est alimenté par un prélèvement sur les ressources des ensembles intercommunaux et des communes isolées dont le potentiel financier agrégé (PFIA) par habitant est supérieur à 90% du PFIA par habitant moyen au niveau national.
 
 <!-- p. 422 -->
-<!-- entete-page: 422 Outre-mer DPT ANNEXES PLF 2019 -->
 
 Sont bénéficiaires du Fonds national de péréquation des ressources intercommunales et communales (FPIC) 60% des ensembles intercommunaux classés selon un indice synthétique composé de trois critères (le revenu, le PFIA par habitant et l’effort fiscal agrégé). Sont également éligibles les communes isolées dont l’indice synthétique est supérieur à l’indice médian.
 
@@ -14767,7 +14357,6 @@ Les ensembles intercommunaux et communes isolées des COM et de Mayotte sont exe
 La quote-part destinée aux COM est répartie entre la Nouvelle-Calédonie, la Polynésie française, Saint-Pierre-et-Miquelon, Wallis-et-Futuna et Mayotte proportionnellement à leurs populations INSEE.
 
 <!-- p. 423 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 423 DPT -->
 
 Ensuite, chaque collectivité dispose de modalités spécifiques de répartition :
 
@@ -14806,7 +14395,6 @@ Le fonds est ensuite réparti entre les départements dont le potentiel financie
 \1. en fonction de leur revenu par habitant multiplié par la population ; 2. en fonction de leur potentiel financier par habitant multiplié par la population ; 3. en fonction de leur montant par habitant de DMTO.
 
 <!-- p. 424 -->
-<!-- entete-page: 424 Outre-mer DPT ANNEXES PLF 2019 -->
 
 Un département peut ainsi être contributeur et bénéficiaire. En 2018, 772,3 M€ ont été prélevés au titre du fonds de péréquation des Droits de mutation à titre onéreux (DMTO). Le comité des finances locales ayant décidé de procéder à une mise en réserve de 120 M€, 652,1 M€ ont, in fine, été reversés aux départements en 2018.
 
@@ -14839,7 +14427,6 @@ Le fonds national de péréquation de la Cotisation sur la valeur ajoutée des e
 Le fonds de péréquation de la cotisation sur la valeur ajoutée des entreprises (CVAE) perçue par les départements a été doté de 62,6 M€ en 2017. Les cinq départements d’outre-mer y sont éligibles, mais pas les collectivités d’outre-mer. Une quote-part destinée aux départements d’outre-mer est calculé en appliquant au montant des ressources du fonds le double du rapport, majoré de 10 %, entre la population des départements d'outre-mer et la population de l'ensemble des départements.
 
 <!-- p. 425 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 425 DPT -->
 
 Au titre de la répartition 2018, les DOM n’ont pas été prélevés, mais ont perçu un reversement d’un montant total de 4 799 407 €, soit 8 % des ressources du fonds. Les attributions de chacun des départements d’outre-mer sont les suivantes :
 
@@ -14887,7 +14474,6 @@ Le fonds de péréquation des ressources perçues par les régions et la collect
 Les quatre régions d’outre-mer ne sont pas prélevées au titre de ce fonds mais bénéficient d’un reversement. A cet effet, une quote-part est calculée en appliquant au montant des ressources du fonds le triple du rapport entre la population des départements d'outre-mer et la population de l'ensemble des régions et de la collectivité territoriale de Corse. La quote-part est répartie entre les régions d'outre-mer en fonction de leur population.
 
 <!-- p. 426 -->
-<!-- entete-page: 426 Outre-mer DPT ANNEXES PLF 2019 -->
 
 En 2018, le fonds de péréquation des ressources des régions et de la collectivité territoriale de Corse a été doté de 124 663 154 €, montant en hausse par rapport à 2017. Les régions d’outre-mer ont bénéficié d’un reversement d’un montant total de 10 675 854 € (contre 7 887 369 € en 2016), soit 8,56 % des ressources du fonds, réparties entre les quatre régions d’outre-mer de la manière suivante :
 
@@ -14901,7 +14487,6 @@ En 2018, le fonds de péréquation des ressources des régions et de la collecti
 <!-- /tableau -->
 
 <!-- p. 427 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 427 DPT -->
 
 #### LA MISE EN ŒUVRE DU PRINCIPE DE CONTINUITÉ TERRITORIALE
 
@@ -14932,7 +14517,6 @@ Le fonds de continuité territoriale finance ainsi, sous condition de ressources
 [^39]: 39 La loi du 28 février 2017 de programmation relative à l'égalité réelle outre-mer et portant autres dispositions en matière sociale et économique a créé le programme « Cadres de Mayotte », défini par les articles L.1803-17 et L.1803-18 du code des transports, et qui vise à soutenir la formation de cadres moyens et supérieurs exerçant dans le département de Mayotte. Il a pour objectif d’assurer une meilleure adéquation entre les formations supérieures suivies par les étudiants mahorais et les besoins prioritaires de Mayotte en matière d’emplois dans les secteurs déficitaires ou porteurs en termes de développement économique.
 
 <!-- p. 428 -->
-<!-- entete-page: 428 Outre-mer DPT ANNEXES PLF 2019 -->
 
 - l'attribution d'une aide financière versée au début de l'action de formation et destinée à couvrir forfaitairement les premiers frais liés à l'installation du stagiaire dans le lieu où se déroule la formation ;
 
@@ -14965,7 +14549,6 @@ A fin décembre 2017, les crédits mis a disposition de LADOM, pour le périmèt
 Les crédits engagés et mandatés, au titre des COM, à 4 724 861 € en AE et 4 723 125 en CP, soit une consommation totale de 29 562 540 € en AE et 29 560 804 € en CP.
 
 <!-- p. 429 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 429 DPT -->
 
 L’année 2017 (tous périmètres confondus) est marquée par une augmentation du nombre de mesures pris en charge 43 873, soit + 2,1 %par rapport à l’exercice 2016  (42 978). Cependant, s’il est observé un accroissement  des dispositifs  (PMFP et ACT) avec, néanmoins, certaines disparités suivant le contexte démographique et/ou sociologique du territoire, le dispositif PME connaît, notamment sur le périmètre DOM, un fléchissement important malgré le très bon déroulement technique de la campagne PME 2017.
 
@@ -14988,7 +14571,6 @@ L’année 2017 (tous périmètres confondus) est marquée par une augmentation 
 <!-- /tableau -->
 
 <!-- p. 430 -->
-<!-- entete-page: 430 Outre-mer DPT ANNEXES PLF 2019 -->
 
 <!-- tableau id=p430-t156 pages=430 -->
 - **Titre** : Tableau récapitulatif de l’évolution du fonds de continuité depuis 2010
@@ -15045,7 +14627,6 @@ En LFI 2018, l’enveloppe budgétaire consacrée aux trois dispositifs de conti
 L’année 2018 est marquée par la mise en œuvre de la loi n° 2017-256 du 28 février 2017 de programmation relative à l'égalité réelle outre-mer et portant autres dispositions en matière sociale et économique qui prévoit une aide à la continuité funéraire, également financée par le fonds de continuité territoriale. Cette aide nouvelle vise à faciliter le rapatriement du corps entre l’outre-mer et la France hexagonale, en l'absence de prise en charge par les différents dispositifs d'assurance existants. Son attribution est soumise à conditions de ressources du défunt et de ses héritiers et ses modalités de mise en œuvre sont déterminées par le décret n° 2018-155 du 1er mars 2018 pris pour l’application des articles L. 1803-1 à L. 1803-9 du code des transports et  l’arrêté du 1er mars 2018 pris pour l’application des articles L. 1803-1 à L. 1803-18 et D. 1803-1 à D. 1803-35 du code des transports.
 
 <!-- p. 431 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 431 DPT -->
 
 Dans le cadre du PLF 2019, la répartition indicative des dépenses entre les quatre dispositifs est la suivante :
 
@@ -15074,7 +14655,6 @@ Dans le cadre du PLF 2019, le montant total de l’enveloppe budgétaire prévu 
 C) S’agissant du volet aéien, le ministère des outre-mer a contribué en gestion 2018 à la desserte aérienne de Saint-Pierre-et-Miquelon, permettant d'assurer la continuité territoriale avec la métropole, via un decret de transfert au programme 203 « Infrastructures de transport » (1,5 M€ en AE, soit la totalité des AE de la DSP jusqu’en 2023, et les CP correspondants pour 2018). En 2019, le transfert est prévu dès la phase PLF avec un mouvement sortant de 300 000 € de CP vers le programme 203.
 
 <!-- p. 432 -->
-<!-- entete-page: 432 Outre-mer DPT ANNEXES PLF 2019 -->
 
 #### L’AGENCE DE L’OUTER-MER POUR LA MOBILITÉ (LADOM)
 
@@ -15107,7 +14687,6 @@ Opérateur de l’État placé sous la tutelle du ministre des outre-mer et du m
 [^40]: 40 Décret n° 2015-1925 du 30 décembre 2015 portant statut de l’établissement public administratif dénommé « l’Agence de l’Outre-mer pour la mobilité » (LADOM) 41 Les critères d’éligibilité des aides au transport du Fonds de continuité territoriale sont précisés dans le PAP Outre-mer 2018, dans la partie justification au premier euro,du programme 123 « Conditions de vie Outre-mer », Action n°3 « Continuité territoriale ».
 
 <!-- p. 433 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 433 DPT -->
 
 Conformément aux dispositions de l’article L.1803-18 du code des transports, le passeport pour la mobilité des études (PME), contribue, sous conditions de ressources, au financement des frais d’installation des étudiants relevant du programme « Cadres de Mayotte » (montant maximal de 800 euros) et permet l’attribution d’une indemnité mensuelle pendant une durée maximale de cinq ans dont le montant est fixé par le décret n° 2018-780 du 10 septembre 2018 relatif à la politique de formation des cadres exerçant dans le département de Mayotte ;
 
@@ -15140,7 +14719,6 @@ Sur cette période, notamment en 2018, quatre objectifs structurent la stratégi
 - la rédaction du prochain contrat d’objectifs et de performance 2018- 2020 ;
 
 <!-- p. 434 -->
-<!-- entete-page: 434 Outre-mer DPT ANNEXES PLF 2019 -->
 
 - la mise en œuvre d’une gestion comptable et budgétaire permettant de garantir la fiabilité des données restituées et la fluidité du processus d’exécution budgétaire (création d’une interface entre le logiciel métier et le logiciel comptable) ;
 
@@ -15189,7 +14767,6 @@ Le passeport mobilité études (PME) répond au besoin de mobilité des jeunes u
 [^42]: 42 L’Agence est basée sur un réseau de 5 unités territoriales en outre-mer et 6 en France hexagonale auxquelles sont rattachées cinq antennes (Cf. infra).
 
 <!-- p. 435 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 435 DPT -->
 
 À cet effet, LADOM consolide des partenariats avec les services déconcentrés de l’éducation nationale et de l’enseignement supérieur ainsi qu’avec les centres d’information et d’orientation (CIO) afin de permettre aux jeunes étudiants ou lycéens de définir suffisamment en amont leur projet de formation. L’Agence renforce également ses liens avec les universités d’outre-mer.
 
@@ -15231,7 +14808,6 @@ Le ministère des outre-mer a inscrit en PLF 2019 une enveloppe d’un montant d
 - programme 138 « Emploi outre-mer » :
 
 <!-- p. 436 -->
-<!-- entete-page: 436 Outre-mer DPT ANNEXES PLF 2019 -->
 
 - une dotation de 25 240 000 € en AE et de 26 002 063 € en CP est prévue sur l’action n°02 « Aide à l’insertion et à la qualification professionnelle » ;
 
@@ -15258,7 +14834,6 @@ Source des données Les dépenses immobilières proviennent des restitutions de 
 Méthodes de calcul S’agissant de l’opérateur LADOM, ses crédits consacrés à la politique transversale de l’Etat en matière de politique immobilière sont portés sur le programme 138, action 2 « aide à l’insertion et à la qualification professionnelle ». Ils sont fléchés sur des crédits de titre 3 « fonctionnement » et correspondent à des loyers du secteur privé, LADOM étant locataire de la plupart de ses locaux d’activité. Il convient en effet de noter qu’en France hexagonale, le siège de l’établissement et trois unités ou antennes (Ile-de-France Centre Val-de-Loire / Limoges et Lyon) occupent des locaux à titre gratuit et que neuf unités ou antennes occupent des locaux conclus avec un bail commercial. En Outre-mer, les unités ou antennes occupent des locaux conclus avec un bail commercial. Par ailleurs, LADOM a vendu en septembre 2017 son ancien siège parisien, situé rue de Brissac, à son précédent locataire Airparif.
 
 <!-- p. 437 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 437 DPT -->
 
 #### Analyse de l’évolution des crédits
 
@@ -15273,7 +14848,6 @@ Etat des lieux des projets inscrits sur la période 2017-2018 : Lla communauté 
 - Par ailleurs, LADOM continuera à demander des locaux administratifs aux préfectures mais adoptera une stratégie différente. En lien avec les directeurs territoriaux concernés, une étude de marché sera réalisée dès le début de la sollicitation auprès des préfectures afin de pouvoir faire un comparatif avec les locaux occupés et procéder à une recherche de nouveaux locaux huit à six mois avant la dénonciation du bail. Durant l’année 2017, les réponses tardives des préfectures n’ont pas permis à l’Agence de faire ces démarches. Dans le cadre du renouvellement de son COP pour la période 2018-2020, l’Agence aura pour objectif de mettre à jour son Schéma Pluriannuel de stratégie immobilière (SPSI). L’actuel SPSI établi en 2015 reste incomplet et doit être réactualisé, dans la mesure où l’Agence ne dispose que d’une vue partielle du coût global de son parc immobilier. Afin de pouvoir respecter les instructions de la circulaire n° 5888/SG du 19 septembre 2016 relative aux schémas pluriannuels de stratégie immobilière (SPSI) des opérateurs de l’État mais également permettre la rationalisation de son parc, l’Agence va lancer, à la fin du 2nd semestre 2018, un marché public ayant pour objet de se doter d’un prestataire ayant des compétences métiers d’architecte et d’économiste de la construction pour l’aider à l’élaboration de son SPSI, à l’instar de la chancellerie des universités de Paris qui a déjà entrepris cette démarche, approuvée par la DIE.
 
 <!-- p. 438 -->
-<!-- entete-page: 438 Outre-mer DPT ANNEXES PLF 2019 -->
 
 <!-- tableau id=p438-t138 pages=438 -->
 - **Titre** : LES EMPLOIS DE L’OPÉRATEUR
@@ -15306,7 +14880,6 @@ Ce dépassement s’explique notamment par :
 En LFI 2018 et en PLF 2019, conformément à l’objectif de redressement des comptes publics et à la norme d’évolution des effectifs et de la masse salariale de l’Etat, auxquels tous les opérateurs sont associés, le schéma d’emploi de LADOM prévoit une reconduction du plafond d’emplois, soit un effectif sous plafond stabilisé à 127 ETPT, et un hors plafond de 15 ETPT, correspondant aux contrats aidés.
 
 <!-- p. 439 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 439 DPT -->
 
 #### LE DÉTAIL ET LE COÛT DES COMPLÉMENTS DE RÉMUNÉRATIONS, DE PENSIONS, ET D’INDEMNITÉS TEMPORAIRES DES FONCTIONNAIRES EN POSTE OUTRE-MER
 
@@ -15346,7 +14919,6 @@ Les fonctionnaires civils et militaires de l'État en poste dans les départemen
 45 Un tableau récapitulatif des bases juridiques des différents régimes de rémunération des fonctionnaires de l’Etat outre-mer est en annexe de cette synthèse.
 
 <!-- p. 440 -->
-<!-- entete-page: 440 Outre-mer DPT ANNEXES PLF 2019 -->
 
 #### 2 - Le versement d'une indemnité de sujétion géographique en Guyane, dans les îles du nord de la Guadeloupe et à Saint-Pierre-et-Miquelon ; d'une prime spécifique d'installation en métropole ; et d’une indemnité d’éloignement dans les autres collectivités d'outre-mer
 
@@ -15374,7 +14946,6 @@ Dans les Terres Australes et Antarctiques Françaises (T.A.A.F.) les chefs de di
 46 Les personnels de la police nationale bénéficiaient d’un régime d’affectation particulier à Mayotte avec une affectation d’une durée maximale de 2 années. Afin qu’ils puissent bénéficier de l’ISG dans les mêmes conditions que les autres fonctionnaires, l’arrêté du 20 octobre 1995 pris pour l'application de l'article 28 du décret n° 95-654 du 9 mai 1995 fixant les dispositions communes applicables aux fonctionnaires actifs des services de la police nationale a été modifié à compter du 1er septembre 2015 (arrêté du 1er juillet 2015) afin de permettre une durée de séjour de 4 ans. A compter de la même date, le régime indemnitaire perçu jusqu’alors par les policiers (indemnité spéciale d’éloignement régie par l’article 6 du décret n°78-1159 du 12 décembre 1978) a été  abrogé.
 
 <!-- p. 441 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 441 DPT -->
 
 Les agents du siège qui accomplissent une « mission » ou une « tournée » dans les différents districts perçoivent une indemnité interdistricts sur la base de 14/12e calculée au prorata du nombre de jours réellement passés sur place et l’indexation de leur traitement en fonction du ou des districts où ils ont séjourné. (Loi n°50-772 du 30 juin 1950, décret N°51-511 du 5 mai 1951 – personnels civils, décret n°51-1185 du 11 octobre 1951 – personnels militaires, décret n°52-1122 du 6 octobre 1952).
 
@@ -15401,22 +14972,18 @@ Il faut noter que les dispositions du décret de 1996 ne s’appliqu ent pas aux
 Selon les situations (article 41 du décret n°98-844 du 22 septembre 1998), notamment s’il s’accompagne d’un changement de résidence administrative, le déplacement résultant du congé administratif ouvre droit à la prise en charge par l’Etat des frais de transport des agents et de leur famille.
 
 <!-- p. 442 -->
-<!-- entete-page: 442 Outre-mer DPT ANNEXES PLF 2019 -->
 
 Tableau A – Compléments de rémunération 2017 dans les DOM par missions et programmes :
 
 <!-- p. 443 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 443 DPT -->
 
 Commentaires de la Direction du Budget: les crédits non-répartis correspondent aux montants payés par les TG de métropole, soit en raison d’une gestion centralisée de la paye (par exemple au ministère de l’Agriculture), soit pour des agents effectivement affectés en métropole (congés bonifiés, PSI, majorations et indemnités versées avec retard, etc.).
 
 <!-- p. 444 -->
-<!-- entete-page: 444 Outre-mer DPT ANNEXES PLF 2019 -->
 
 #### Tableau B – Compléments de rémunération 2017 dans les COM par missions et programmes
 
 <!-- p. 445 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 445 DPT -->
 
 <!-- tableau id=p445-t140 pages=445 -->
 - **Titre** : Tableau C –Compléments de rémunération 2017 dans les DOM/COM par nature :
@@ -15451,7 +15018,6 @@ Commentaires de la Direction du Budget: les crédits non-répartis correspondent
 #### Tableau E – Evolution des compléments de rémunération versés entre 2012 et 2017 par territoire :
 
 <!-- p. 446 -->
-<!-- entete-page: 446 Outre-mer DPT ANNEXES PLF 2019 -->
 
 <!-- tableau id=p446-t123 pages=446 -->
 | en euros | Exécution 2014 | Exécution 2015 | Exécution 2016 | Exécution 2017 |
@@ -15500,7 +15066,6 @@ Evolution 2015/2014 Evolution 2016/2015 Evolution 2017/2016
 4,17% -1,11% 5,03%
 
 <!-- p. 447 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 447 DPT -->
 
 #### ANNEXE 1 - tableau récapitulatif des bases juridiques des sur rémunérations des fonctionnaires de l’Etat outre-mer:
 
@@ -15533,7 +15098,6 @@ décret n°50-1258 du 6 octobre 1950.
 Base juridique : décret n° 49-90 du 20 janvier 1949.
 
 <!-- p. 448 -->
-<!-- entete-page: 448 Outre-mer DPT ANNEXES PLF 2019 -->
 
 #### 2 - Le personnel militaire affecté dans les collectivités d’outre-mer bénéficie :
 
@@ -15542,7 +15106,6 @@ Base juridique : décret n° 49-90 du 20 janvier 1949.
 -90 % de la solde de base nette mensuelle déduction faite des retenues pour pensions à Mayotte ; - 60 % de la solde de base nette mensuelle déduction faite des retenues pour pensions à Saint Pierre et Miquelon ; - 71 % ou 92 % (selon les communes) de base nette mensuelle déduction faite des retenues pour pensions en Nouvelle-Calédonie ; - 81 % ou 105 % (selon les communes) de base nette mensuelle déduction faite des retenues pour pensions en Polynésie française ; - 100 % de base nette mensuelle déduction faite des retenues pour pensions pour les Iles de Wallis et Futuna.
 
 <!-- p. 449 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 449 DPT -->
 
 Bases juridiques : décret n° 77-1061 du 23 septembre 1977 ; instruction n° 200847/DEF/SGA/DFP/FM/1 du 06 mai 1998.
 
@@ -15573,7 +15136,6 @@ Sources des données : Ministère de la défense *Exécution Chorus Programme 17
 Le compte d'affectation spéciale "Pensions" prévu par l’article 21 de la LOLF a été créé par l’article 51 de la Loi de Finances pour 2006 et comprend trois programmes dont deux sont placés sous la responsabilité du Chef du Service des Retraites de l’État.
 
 <!-- p. 450 -->
-<!-- entete-page: 450 Outre-mer DPT ANNEXES PLF 2019 -->
 
 Le programme 741 "Pensions civiles et militaires de retraite et allocations temporaires d’invalidité ", qui représente 90 % des enjeux financiers du compte d’affectation spéciale pensions, retrace l’intégralité des dépenses et recettes afférentes aux pensions des personnels civils et militaires relevant du code des pensions civiles et militaires de retraite (PCMR) et aux allocations temporaires d’invalidité.
 
@@ -15596,7 +15158,6 @@ Le régime de l’indemnité temporaire de retraite (ITR) a été modifié par l
 Au 31 juillet 2018, 33 869 personnes bénéficiaient d’une indemnité temporaire de retraite contre 34 016 à fin décembre 2017.
 
 <!-- p. 452 -->
-<!-- entete-page: 452 Outre-mer DPT ANNEXES PLF 2019 -->
 
 #### Tableau J : Évolution des montants de l’indemnité temporaire de retraite (ITR)
 
@@ -15639,12 +15200,10 @@ Au 31 juillet 2018, 33 869 personnes bénéficiaient d’une indemnité temporai
 <!-- /tableau -->
 
 <!-- p. 453 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 453 DPT -->
 
 #### Tableaux K et L : Evolution du nombre de bénéficiaires de l'ITR entre 2009 et juillet 2017
 
 <!-- p. 454 -->
-<!-- entete-page: 454 Outre-mer DPT ANNEXES PLF 2019 -->
 
 #### DÉPARTEMENTALISATION DE MAYOTTE
 
@@ -15675,7 +15234,6 @@ Entre le 1er novembre 2011 et le 8 juin 2012, 23 ordonnances et de nombreux déc
 L’allocation de logement social a été créée et l’allocation de logement familiale améliorée, à partir du 1 er janvier 2013, permettant de promouvoir la politique de logement social indispensable à Mayotte. Le code de la construction et de l’habitat, le code du commerce, le code rural, le code forestier, et le code de l’urbanisme ont été également étendus à
 
 <!-- p. 455 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 455 DPT -->
 
 Mayotte par ordonnances. S’agissant du fonctionnement interne des institutions locales, la départementalisation a entraîné la mise en place d’un conseil général le 31 mars 2011, qui exerce progressivement la totalité des compétences identiques à celles des autres départements d’outre-mer et de l’hexagone et partiellement les compétences identiques à celles des autres régions.
 
@@ -15698,7 +15256,6 @@ Enfin, la prime d’activité a été créée à Mayotte le 1er juillet 2016, av
 [^49]: 49 Cf. Ord. n° 2012-788 du 31/05/12, art. 5)
 
 <!-- p. 456 -->
-<!-- entete-page: 456 Outre-mer DPT ANNEXES PLF 2019 -->
 
 Le développement économique et social doit être associé étroitement à la prise en compte des droits et devoirs des citoyens. C’est l’essentiel de l’enjeu de la départementalisation qui sera poursuivie afin de parvenir progressivement à l’extension complète du droit national dans tous les domaines.
 
@@ -15747,7 +15304,6 @@ Plusieurs autres habilitations ont autorisé le gouvernement à poursuivre en 20
 - Ordonnance n° 2017-1177 du 19 juillet 2017 portant extension et adaptation des compléments de l'allocation aux adultes handicapés à Mayotte ;
 
 <!-- p. 457 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 457 DPT -->
 
 - Ordonnance n° 2017-1178 du 19 juillet 2017 relative à l'adaptation du code de la santé publique à Mayotte ;
 
@@ -15784,7 +15340,6 @@ D’autres dispositifs législatifs et réglementaires nouveaux en matière soci
 La création effective en 2017 (création dans la loi ADOM de 2015, suivi par le décret du 15 mars 2017) de l’établissement public foncier et d’aménagement de Mayotte facilite le développement de Mayotte. Doté d’un budget propre, cet établissement acquiert du foncier, pour le compte de l’État et des collectivités territoriales, afin de permettre la réalisation de logements et d’équipements publics (scolaires notamment), ainsi que le développement de l’agriculture.
 
 <!-- p. 458 -->
-<!-- entete-page: 458 Outre-mer DPT ANNEXES PLF 2019 -->
 
 La loi n°2017-41 du 28 février 2017 précitée(loi EROM) a proposé plusieurs mesures dans le domaine social. Elle prévoit de parvenir progressivement jusqu’en 2021 à la convergence des montants des allocations familiales pour deux enfants et à une amélioration significative des allocations familiales pour trois enfants, d’étendre à Mayotte le complément familial selon les mêmes règles que celui qui est versé dans les autres collectivités des outre-mer. La loi prévoit aussi  de mettre en œuvre un minimum contributif adapté pour les retraites les moins élevées et l’entrée en vigueur simultanée des retraites complémentaires des secteurs public et privé. Cette loi a habilité le gouvernement à publier l’ordonnance du 19 juillet 2017 portant extension et adaptation des compléments de l'allocation aux adultes handicapés et a prévu la création des compléments de l’allocation d’éducation pour enfant handicapé.
 
@@ -15801,7 +15356,6 @@ Enfin le gouvernement a achevé le processus des assises des outre-mer, par la p
 #### Récapitulatif des crédits dédiés à Mayotte depuis 2010, année précédant l’officialisation de la départementalisation
 
 <!-- p. 459 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 459 DPT -->
 
 #### En 2019, Mayotte représente 7 % des AE et 6,8% des CP de l’effort budgétaire de l’État outre-mer :
 
@@ -15840,7 +15394,6 @@ Mission Ecologie, développement et aménagement durables: 419, dont
 - Programme 205 - Affaires maritimes : 20
 
 <!-- p. 460 -->
-<!-- entete-page: 460 Outre-mer DPT ANNEXES PLF 2019 -->
 
 La répartition des ETP affectés à la mission enseignement scolaire traduit ainsi la spécificité démographique du département et donc les efforts réalisés par l’Etat pour en tenir compte, d’où la concentration des ETP sur les programmes 140 et 141 . En effet, l’estimation de la population au 1er janvier 2018, réalisée par l’insee50, donne les indications suivantes :
 
@@ -15851,7 +15404,6 @@ La répartition des ETP affectés à la mission enseignement scolaire traduit ai
 [^50]: 50 https://www.insee.fr/fr/statistiques/1893198
 
 <!-- p. 461 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 461 DPT -->
 
 #### LES TRANSFERTS DE COMPÉTENCES DE SERVICES ET D'ÉTABLISSEMENTS PUBLICS DE L'ÉTAT VERS LES INSTITUTIONS CALÉDONIENNES
 
@@ -15878,7 +15430,6 @@ Les compétences à transférer et l’échéancier desdits transferts doivent f
 En 2009 une modification de la loi organique a fixé les délais d’intervention des lois de pays pendant la mandature du congrès commençant en 2009 en fonction des domaines de compétence : au plus tard le dernier jour du sixième mois suivant le début du mandat pour l'enseignement du second degré public, la santé scolaire, l’enseignement du second degré privé, l’enseignement primaire privé, la police et sécurité en matière de circulation aérienne intérieure et de circulation maritime dans les eaux territoriales. Pour ce qui concerne le droit civil et les règles concernant l'état civil et le droit commercial ainsi que la sécurité civile, l’adoption de la loi de pays devait intervenir au plus tard le dernier jour de la deuxième année suivant le début du mandat du congrès.
 
 <!-- p. 462 -->
-<!-- entete-page: 462 Outre-mer DPT ANNEXES PLF 2019 -->
 
 #### II - LA MISE EN ŒUVRE DES TRANSFERTS DE COMPÉTENCES PRÉVUS PAR L’ARTICLE 26 DE LA LOI ORGANIQUE
 
@@ -15903,7 +15454,6 @@ Quatre conventions organisant ce transfert ont été signées entre l’Etat et 
 Les modalités du transfert des établissements d’enseignement public du second degré ont fait l’objet de deux décrets du 22 novembre 2013.
 
 <!-- p. 463 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 463 DPT -->
 
 #### POLICE ET SÉCURITÉ DE LA CIRCULATION AÉRIENNE INTÉRIEURE ET DES EXPLOITANTS ÉTABLIS EN NOUVELLE-CALÉDONIE DONT L’ACTIVITÉ PRINCIPALE N’EST PAS LE TRANSPORT AÉRIEN INTERNATIONAL (TRANSFERT AU 1ER JANVIER 2013)
 
@@ -15930,7 +15480,6 @@ De plus, la modification de la loi organique intervenue en novembre 2013 autoris
 Le transfert des services chargés de la tenue du registre du commerce et des sociétés, du duplicata du registre de l’état civil et des tutelles et curatelles a été réalisé fin 2014 - début 2015, en prenant en compte  les  compensations liées.
 
 <!-- p. 464 -->
-<!-- entete-page: 464 Outre-mer DPT ANNEXES PLF 2019 -->
 
 #### III – LE TRANSFERT DES ÉTABLISSEMENTS PUBLICS
 
@@ -15961,12 +15510,10 @@ En ce qui concerne les provinces, le Conseil d’Etat considère que ne peuvent 
 Dans son avis, le Conseil d’Etat souligne également le caractère limité du transfert « enseignement supérieur », dès lors que la recherche est indissociablement liée à l’enseignement supérieur dans le dispositif français, et que le transfert de la recherche n’est pas prévu par la loi organique. L’université de Nouvelle-Calédonie, notamment, ne pourrait plus garder cette dénomination après le transfert, sauf à rechercher une forme d’association avec un établissement ayant cette qualité.
 
 <!-- p. 465 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 465 DPT -->
 
 Enfin, s’agissant de la « communication audiovisuelle », le Conseil d’Etat a rappelé que l’exercice effectif par la Nouvelle-Calédonie de sa compétence nouvelle en la matière devra prendre en compte, d’une part, l’appartenance des fréquences radioélectriques au domaine public de l’Etat sur lequel il ne lui appartient pas de légiférer, et d’autre part, la compétence exclusive de l’Etat pour règlementer ces fréquences.Sur la base de cet avis, une phase d’information politique des élus aux Congrès et aux provinces a été réalisée, afin de permettre au Congrès de délibérer sur le transfert de tout ou partie des compétences mentionnées à l’article 27 LO.
 
 <!-- p. 466 -->
-<!-- entete-page: 466 Outre-mer DPT ANNEXES PLF 2019 -->
 
 #### FONDS EXCEPTIONNEL D’INVESTISSEMENT (FEI) OUTRE–MER
 
@@ -16009,7 +15556,6 @@ Pour 2017 le coût total des projets s’élève à 118,3 M€, le montant des s
 [^51]: 51 Programmation 2018
 
 <!-- p. 467 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 467 DPT -->
 
 L’effet levier généré par ce dispositif est de 2,44 pour 2016, de 2,4 pour 2017 et de  2,51 € en 2018. En d’autres termes, un euro investi par le ministère des outre-mer dans ce dispositif a généré 2,44 € de commande publique pour 2016,2,4 € en 2017 et 2,51 € en 2018.
 
@@ -16036,7 +15582,6 @@ A titre d’exemple, En 2017 le FEI a permis la mise en chantier des opérations
 - un programme de protection des zones côtières habitées et d’infrastructures publiques (Wallis et Futuna).
 
 <!-- p. 468 -->
-<!-- entete-page: 468 Outre-mer DPT ANNEXES PLF 2019 -->
 
 Pour l’exercice 2018, la programmation a notamment inscrit les projets suivants :
 
@@ -16065,7 +15610,6 @@ Pour l’exercice 2018, la programmation a notamment inscrit les projets suivant
 - Modernisation du système de communication par satellite des districts austraux (Crozet, Kerguelen, Amsterdam) (TAAF).
 
 <!-- p. 469 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 469 DPT -->
 
 #### ÉVALUATION DU COÛT NET DES DIVERS DISPOSITIFS D’EXONÉRATIONS DE COTISATIONS SOCIALES EN VIGUEUR OUTRE-MER
 
@@ -16102,7 +15646,6 @@ Cette démarche a concerné tout d’abord les exonérations de cotisations patr
 - une première réforme a été réalisée par la LFI pour 2014, en lien avec l’instauration du Crédit d’Impôt pour la Compétitivité et l’Emploi, le CICE, mis en œuvre par la LFR pour 2012 (codifié à l’article 244 quater C du code général des impôts) et qui s’adresse à toutes les entreprises qui sont imposées à l’impôt sur les sociétés (IS) ou à l’impôt sur le revenu (IR) d’après leur bénéfice réel. Outre-mer, le taux du CICE a été porté à 9 % au 1er janvier 2016 contre 6 % dans l’hexagone. L’intensité de l’aide apportée aux entreprises ultramarines au titre des exonérations, a été modulée en fonction de leur éligibilité ou non au CICE. De ce fait, le dispositif d’exonérations spécifique aux outre-mer est passé de trois catégories d’entreprises à six catégories.
 
 <!-- p. 470 -->
-<!-- entete-page: 470 Outre-mer DPT ANNEXES PLF 2019 -->
 
 - une seconde réforme a été menée par la LFSS pour 2016, toujours dans un souci de rationalisation de la dépense se rapportant à cette action. A cet effet, les modifications apportées au dispositif ont porté sur une nouvelle réduction des niveaux de salaires concernés par une mesure d’exonération afin de recentrer l’application de celles-ci sur les bas et moyens salaires, compte tenu de l’importance plus grande que joue, à ce niveau, le facteur du coût du travail sur l’emploi. L’équilibre entre les différentes catégories d’entreprises a cependant été préservé. Au contraire, les entreprises des secteurs dits « renforcés », tels qu’ils ont été identifiés par la LODEOM, (recherche et développement, technologies de l’information et de la communication, tourisme, environnement, agro-nutrition et énergies renouvelables) ont bénéficié d’une mesure de renforcement des exonérations destinée à mettre en œuvre l’engagement pris en ce sens par le Gouvernement lors de la préparation du PLF pour 2015, en remplacement de l’augmentation du CICE à 12 %.
 
@@ -16117,7 +15660,6 @@ D’autre part, afin de maintenir un dispositif renforcé en outre-mer, l’inte
 L’ensemble de ces modifications vise à améliorer son efficacité en renforçant le niveau des exonérations pour les plus bas salaires, pour lesquels le coût du travail diminuera, même en tenant compte de la suppression du CICE. Le dispositif actuel est en ainsi simplifié et recentré, conformément aux orientations du Livre bleu des outre-mer. Au final, l’ensemble des mécanismes d’allègement du coût du travail outre-mer (spécifiques et du droit commun) sont renforcés .
 
 <!-- p. 471 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 471 DPT -->
 
 #### 1) Point sur l’activité 2017
 
@@ -16156,7 +15698,6 @@ Par ailleurs, une nouvelle réforme a été définie par la LFSS pour 201752, en
 [^52]: 52 La réforme n’est toujours pas entrée en vigueur.
 
 <!-- p. 472 -->
-<!-- entete-page: 472 Outre-mer DPT ANNEXES PLF 2019 -->
 
 Les modifications apportées à ce dispositif ont porté sur un recentrage des exonérations en faveur de revenus peu élevés. A cet effet, il a été introduit, à partir de seuils de revenus définis par référence au plafond annuel de sécurité sociale (PASS), une dégressivité et une sortie du dispositif, tout en maintenant l’équilibre général.
 
@@ -16175,7 +15716,6 @@ Le PLFSS pour 2019 prévoit comme indiqué précédemment une réforme du dispos
 Les crédits ouverts sur le programme 138 pour assurer en PLF 2019 le financement de l’ensemble des dispositifs d’exonération de charges sociales applicables en outre-mer s’élèvent à 1 375 447 963 € en AE et en CP.
 
 <!-- p. 473 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 473 DPT -->
 
 #### LA LOI DU 20 NOVEMBRE 2012 RELATIVE À LA RÉGULATION ÉCONOMIQUE OUTRE-MER (LREOM) ET PORTANT DIVERSES DISPOSITIONS RELATIVES AUX OUTRE-MER
 
@@ -16204,7 +15744,6 @@ L’article 61 de la loi n° 2017-256 du 28 février 2017 de programmation relat
 La loi prévoit également des dispositions devant permettre d’améliorer la connaissance des mécanismes de formation des prix outre-mer, parmi lesquels le renforcement du rôle des observatoires des prix, des marges et des revenus OPMR présents dans les DOM-COM. Ces instances collégiales réunissant des parlementaires élus dans les circonscriptions concernées, d’élus locaux, de représentants de l’État (les préfets pour les DOM et les hauts commissaires pour les COM), de représentants des chambres consulaires, des représentants d’organisations syndicales des salariés des secteurs public et privé, de représentants d’associations de consommateurs et du conseil économique, social et environnemental régional, de personnalités qualifiées en raison de leur compétence ou de leur connaissance en matière de formation des prix et des revenus ainsi que du directeur de l’institut d’émission des départements et territoires d’outre-mer. Elles ont pour principales missions d’analyser le niveau et la structure des prix, des marges et des revenus, et de fournir aux pouvoirs publics une information régulière sur leur évolution. La loi a également rendu obligatoire leur avis sur la liste des produits « Bouclier qualité prix » (BQP), en préalable à l’ouverture des négociations menées par le préfet.
 
 <!-- p. 474 -->
-<!-- entete-page: 474 Outre-mer DPT ANNEXES PLF 2019 -->
 
 #### Les Observatoires des prix des marges et des revenus (OPMR) ont diligenté plusieurs études dont :
 
@@ -16233,7 +15772,6 @@ Sur la base des études menées par les OPMR à Mayotte et à La Réunion sur le
 Parallèlement, les enveloppes budgétaires annuelles pour le fonctionnement des OPMR dont le Président ne réside pas sur le territoire ont été adaptées et deux nouveaux OPMR ont été créés à Saint-Barthélemy et à Saint-Martin par la loi d’actualisation du droit des outre-mer (LADOM).
 
 <!-- p. 475 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 475 DPT -->
 
 #### ANALYSE DÉMOGRAPHIQUE OUTRE-MER – JUILLET 2018
 
@@ -16308,7 +15846,6 @@ e
 Sources : Insee - Estimation au 01/01/18 pour les DOM, Isee - estimation 2017, Ispf-RP2012, Stsee-RP2013
 
 <!-- p. 476 -->
-<!-- entete-page: 476 Outre-mer DPT ANNEXES PLF 2019 -->
 
 <!-- tableau id=p476-t140 pages=476 -->
 |  | POP TOTALE | Moins de 15 ans | 15-29 ans | 30-44 ans | 45-59 ans | 60-74 ans | 75-89 ans | Plus de 90 ans | 0-29 ans | 15-59 ans | 30-74 ans | 75 ans et plus |
@@ -16352,7 +15889,6 @@ Suivant le dernier recensement de la population disponible en 2015, la populatio
 53Définition sur la population légale : https://www.insee.fr/fr/metadonnees/definition/c1999 un taux de croissance moyen annuel de 2,6 % entre 2010 et 2015. Si l’on s’appuie sur les estimations de 2018, il serait de 2,7 % entre 2015 et 2018. La Guyane demeure l’une des régions françaises les plus dynamiques en termes de croissance démographique. Le solde migratoire étant quasi nul (+ 0,2 %), l'excédent des naissances sur les décès explique principalement l'accroissement de la population. La Guyane présente plusieurs spécificités :
 
 <!-- p. 477 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 477 DPT -->
 
 - le plus grand département français par sa superficie ;
 
@@ -16365,7 +15901,6 @@ Après avoir connu une période d’embellie des naissances (1998-2007), puis un
 Martinique Selon le dernier recensement de la population disponible en 2015, la population municipale est de 380 877 habitants et la population totale 386 875 habitants. Cette population martiniquaise est estimée à 371 246 habitants au 1er janvier 2018 par l’INSEE. La population martiniquaise compte 13 296 personnes de moins entre 2010 et 2015, soit une baisse moyenne annuelle de - 0,7 % sur ces cinq années. Si l’on s’appuie sur les estimations de 2018, la décroissance moyenne annuelle serait de - 0,85 % entre 2015 et 2018. La Martinique est la région française qui perd le plus d’habitants. La croissance démographique des années 1980 s’est atténuée au fil des décennies pour laisser place aujourd’hui à une diminution de la population. Le solde naturel (excédent des naissances sur les décès), toujours positif mais en baisse (+ 7 700 personnes), ne compense plus le solde apparent des entrées-sorties (perte de 21 000 personnes).
 
 <!-- p. 478 -->
-<!-- entete-page: 478 Outre-mer DPT ANNEXES PLF 2019 -->
 
 Les communes du Centre et du Nord sont les plus touchées par ce manque de dynamisme. Bien que Fort-de-France soit la commune la plus peuplée, elle est également celle qui perd le plus d’habitants (– 4 714 habitants). En 2014, les migrations résidentielles avec les autres régions françaises sont défavorables à la Martinique. En effet, 6 770 personnes quittent la région, tandis que seulement 5 378 personnes s’installent sur le territoire martiniquais. Une migration sur quatre concerne l'Île-de-France. Des flux d'échanges sont aussi notables avec l'Occitanie, Provence-Alpes-Côte d’Azur et la Nouvelle Aquitaine. Peu de mouvements migratoires ont lieu avec les autres départements ultramarins. L'absence de nombreux cursus de l'enseignement supérieur sur le territoire oblige de nombreux jeunes à changer de région afin de poursuivre leurs études. Les départs des jeunes Martiniquais, souvent les plus diplômés, à l’origine du déficit migratoire, contribuent au vieillissement de la population et au déséquilibre hommes/femmes. Le vieillissement a un effet structurel sur le solde naturel :
 
@@ -16378,7 +15913,6 @@ Si la part des moins de 30 ans est inférieure de 2,8 points à celle de la mét
 La croissance de la population est atténuée par un solde migratoire négatif, les départs étant désormais nettement plus nombreux que les arrivées. La population de La Réunion croît ainsi moins vite que par le passé. La dynamique de croissance s’atténue dans la majorité des communes tandis que la population baisse dans quatre d'entre elles. L’Est reste la zone la plus dynamique (+ 1,3 % par an), suivie du Sud (+ 0,9 % par an). Chaque année, entre 2012 et 2016, 11 400 personnes en moyenne partent de La Réunion pour s’installer en métropole et 10 300 personnes font le chemin inverse et arrivent sur l’île. Parmi ces nouveaux arrivants, 3 000 sont nés à La Réunion et y reviennent. Ces flux migratoires font partie des plus faibles des régions françaises, à l’exception des étudiants. Leur propension au départ se situe dans la moyenne nationale, mais à un rang inférieur à celui des Antilles. Chaque année, 2 200 étudiants, majeurs et titulaires d’un baccalauréat au moins, partent pour la métropole. Les migrations entrantes et sortantes sont faibles. Rapportés à la population de l’île, ces flux figurent parmi les plus faibles des régions françaises. Avec 14 départs pour 1 000 personnes résidant sur l’île, les Réunionnais se montrent peu mobiles comparativement aux autres régions. Les flux migratoires des actifs sont de faible ampleur à La Réunion. Chaque année, seulement 5 100 actifs quittent le territoire et 5 900 y arrivent. Les actifs qui arrivent sur l’île ont un niveau de formation élevé et occupent souvent des emplois qualifiés. Toutefois, la proportion de cadres à La Réunion reste inférieure au niveau national. La moitié des actifs qui partent pour la métropole choisissent une région du sud de la France, là où l’insertion sur le marché du travail est la plus difficile. Même si la part des moins de 30 ans baisse entre 2014 (45 %) et 2018 (43 %), elle reste nettement supérieure à celle de la métropole (36%). La part des 30-44 ans est similaire à la métropole (18 %), alors qu’elle est légèrement plus élevée pour les 45-59 ans (21,2% contre 19,9%). En revanche, la part des plus de 60 ans est beaucoup plus faible qu’en métropole (16,8 % contre 25,9 %), même si celle-ci a tendance à augmenter (14,4 % en 2014). Au 1er janvier 2050, 1,071 million de personnes habiteraient à La Réunion si les tendances démographiques récentes se prolongeaient. La population de La Réunion dépasserait le million d’habitants dès 2037. La croissance démographique diminuerait au fil des années du fait d’un solde naturel de moins en moins excédentaire : le nombre de décès doublerait entre 2013 et 2050, tandis que les naissances seraient stables. Le vieillissement de la population serait prononcé, en lien avec l’allongement de la durée de vie des Réunionnais. Un quart des habitants auraient 60 ans ou plus en 2050, une proportion deux fois supérieure à celle de 2013. Le nombre de seniors rattraperait même pour la première fois celui des jeunes de moins de 20 ans. L’effectif des personnes âgées de 75 ans ou plus, encore très faible actuellement à La Réunion, serait multiplié par quatre. Cette augmentation du nombre de personnes âgées soulève de nouveaux défis pour répondre aux besoins liés notamment à la perte d’autonomie. Dans l’hypothèse où les comportements de changement de résidence principale observés actuellement se prolongeraient jusqu’en 2050, la population augmenterait dans toutes les microrégions, à des rythmes différents. Saint-Barthélemy, Saint-Martin et Saint-Pierre-et-Miquelon Selon le dernier recensement de population disponible, la population de Saint-Barthélemy a connu un taux d’accroissement moyen annuel de + 1,6 % depuis 2007 pour atteindre en 2015 9 625 habitants en population municipale et 9743 habitants en population totale. Celle de Saint-Martin est stable (taux d’évolution moyen annuel de - 0,08 % depuis 2007) avec 35 684 habitants en population municipale et 36509 habitants en population totale en 2015, alors que celle de Saint-Pierre-et-Miquelon est en léger recul (- 0,1 %) avec 6 021 habitants en population municipale et 6 260 habitants en population totale en 2015. Wallis-et-Futuna et Nouvelle-Calédonie En 2003, les îles de Wallis et Futuna comptaient 14 944 habitants. Depuis la population ne cesse de diminuer : le dernier recensement de 2013 a permis de dénombrer 12 197 habitants, soit une évolution moyenne annuelle de - 2 %. Suivant le dernier recensement de la population disponible, 268 767 habitants résident en Nouvelle-Calédonie en 2014. La population calédonienne est estimée à 278 500 habitants au 1er janvier 2017 par l’ISEE, soit une croissance annuelle moyenne de 1,19 %.
 
 <!-- p. 479 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 479 DPT -->
 
 Evolution démographique jusqu’en 2050 selon un scénario central
 
@@ -16389,7 +15923,6 @@ Evolution démographique jusqu’en 2050 selon un scénario central
 Ainsi, en 2050, la Guyane et Mayotte compteraient respectivement 45 et 20 seniors pour 100 jeunes (122 seniors pour 100 jeunes en métropole). La Réunion compterait 82 seniors pour 100 jeunes en 2050 contre 29 en 2013, alors qu’en Guadeloupe et Martinique ces ratios passeraient respectivement à 197 et 251 en 2050, contre 54 et 66 seniors pour 100 jeunes en 2013.
 
 <!-- p. 480 -->
-<!-- entete-page: 480 Outre-mer DPT ANNEXES PLF 2019 -->
 
 ##### 2. Prévisions démographiques de l’ONU
 
@@ -16434,14 +15967,12 @@ L’ensemble des crédits relatifs aux aides directes accordées aux étudiants 
 54https://esa.un.org/unpd/wpp/Publications/Files/WPP2017_KeyFindings.pdf
 
 <!-- p. 481 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 481 DPT -->
 
 - Polynésie française : 1 711 Pour un total de 25 156
 
 Conclusion Les profils démographiques des territoires outre-mer sont très différenciés les uns des autres. Leur évolution est dans l’ensemble assujettie aux mouvements migratoires vers les autres territoires français et en provenance des pays voisins. Le point commun entre les différents profils démographiques est la mobilité des 20-29 ans. Tout comme en France métropolitaine, cette mobilité est motivée par la nécessité de se former et de trouver un emploi. Néanmoins le délai de retour dans le territoire de naissance dépend, entre autres facteurs, de l’offre de travail, de l’offre de services à la personne et d’infrastructures que les territoires d’outre-mer, de par leur éloignement et leur isolement, ne peuvent pas toujours proposer. La durée de cette mobilité est beaucoup plus élevée et de longue durée en Guadeloupe, en Martinique et à Wallis-et-Futuna. En Nouvelle-Calédonie, en Polynésie française et à La Réunion, la mobilité des jeunes adultes est plus modérée et de plus courte durée. À Saint-Barthélemy ce départ est comblé par l’immigration. Avec un décalage dans le temps, tous les territoires outre-mer vont tendre vers une part des moins de 20 ans équivalente au quart de leur population (en se basant sur un taux de fécondité autour de deux enfants par femme). En vieillissant, une partie de cette génération de moins de 20 ans quittera le territoire et ne reviendra qu’en deuxième partie de carrière voire à la retraite.
 
 <!-- p. 482 -->
-<!-- entete-page: 482 Outre-mer DPT ANNEXES PLF 2019 -->
 
 #### LA COOPERATION RÉGIONALE OUTRE-MER
 
@@ -16484,7 +16015,6 @@ En dépenses d’intervention (411 805 M€ en AE et 526 448 M€ en CP), les cr
 - un colloque international de l’audit (sensibilisation des acteurs économiques sur la sécurisation de leurs échanges commerciaux et financiers, échange avec des auditeurs anglophones et hispanophones sur les pratiques en matière de fraude fiscale, etc.), porté par la Chambre régionale des commissaires aux comptes ;
 
 <!-- p. 483 -->
-<!-- entete-page: PLF 2019 ANNEXES Outre-mer 483 DPT -->
 
 - un festival international d’Art performance, en partenariat avec les villes de New-York et Miami (États-Unis) ;
 

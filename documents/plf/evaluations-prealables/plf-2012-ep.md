@@ -124,7 +124,6 @@ Ces différentes catégories ont été renseignées avec pour but d’éclairer 
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ### Article 1er : Autorisation de percevoir les impôts existants
 
@@ -141,7 +140,6 @@ II. – Sous réserve de dispositions contraires, la présente loi s’applique 
 Évaluation préalable de l’article : Le présent article constitue une disposition obligatoire du projet de loi de finances de l’année, aux termes de l’article 34 (I 1°) de la loi organique n° 2001-692 du 1er août 2011 relative aux lois de finances.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 9 -->
 
 ### Article 2 : Barème applicable pour le calcul de l’impôt sur le revenu de l’année 2012 (imposition des revenus de l’année 2011)
 
@@ -168,7 +166,6 @@ I. – Le I de l’article 197 du code général des impôts est ainsi modifié 
 Ce barème s’applique par part de quotient familial, l’avantage fiscal retiré des majorations de quotient familial étant plafonné (article 197.I 2. du CGI). Les contribuables modestes bénéficient d’une décote applicable aux droits issus du barème et après plafonnement des effets du quotient familial (article 197.I 4. du CGI). Par ailleurs, un enfant marié ou chargé de famille rattaché ouvre droit pour le foyer fiscal auquel il se rattache à un abattement sur le revenu global au lieu d’une demi-part supplémentaire de quotient familial. Cet abattement procure au maximum un allégement d’impôt équivalent au plafond de l’avantage en quotient familial (article 196 B. du CGI).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 En l’absence de rattachement, la pension alimentaire versée par le contribuable à ses enfants majeurs ouvre droit à une déduction du revenu global plafonnée à un montant d’avantage fiscal équivalent à celui résultant du rattachement (article 156.II 2° du CGI).
 
@@ -197,7 +194,6 @@ L’avantage maximum en impôt résultant de l’application du quotient familia
 2 Il n’est pas tenu compte de la revalorisation des montants résultant de l’indexation annuelle du barème votée en loi de finances.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 11 -->
 
 - des titulaires de la carte du combattant ou d’une pension servie en vertu des dispositions du code des pensions militaires d’invalidité et des victimes de guerre âgés de plus de 75 ans (f du 1 et 6 dudit article). Pour l’imposition des revenus de 2010, le montant maximal de la réduction d’impôt complémentaire est fixé à 661 €. Le montant de la réduction d’impôt est égal, dans la limite du plafond fixé pour chaque demi ou quart de part supplémentaire, à la différence entre le montant de l’impôt calculé en fonction du quotient familial du contribuable avant plafonnement de ses effets et le montant de la cotisation d’impôt résultant de l’application du plafonnement. Il est nul et la réduction d’impôt ne s’applique donc pas, si le contribuable ne subit pas les effets du plafonnement. Le dispositif, applicable à compter de l’imposition des revenus de 19983, n’a subi aucune modification depuis lors4.
 
@@ -250,7 +246,6 @@ Seule l’option législative est envisageable.
 3 La création de cette réduction complémentaire résulte de l’article 3 de la loi de finances pour 1999 (n°  98-1266 du 30 décembre 1998). 4 Il n’est pas tenu compte de la revalorisation des montants résultant de l’indexation annuelle du barème votée en loi de finances.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 L’absence de revalorisation du barème de l’impôt sur le revenu, et des montants qui y sont associés, aboutirait à une hausse du poids de cet impôt, notamment pour les contribuables les plus modestes qui pourraient subir les effets de seuil en matière d’exonération de taxe habitation ou d’assujettissement à la contribution sociale généralisée.
 
@@ -325,7 +320,6 @@ b) Dans d’autres domaines fiscaux, modification des articles :
 - 302 septies A (seuil de chiffre d’affaires pour le régime simplifié d’imposition en TVA) ;
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 13 -->
 
 - 293 B (seuil de chiffre d’affaires pour la franchise en base) ;
 
@@ -392,7 +386,6 @@ Sans objet.
 5 Le I de l’article 11 de la loi n° 2010-1487 du 7 décembre 2010 relative au département de Mayotte prévoit que le code général des impôts et les autres dispositions de nature fiscale en vigueur dans les départements et régions d'outre-mer sont applicables à Mayotte à compter du 1er janvier 2014.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ###### 4.2 Evaluation des conséquences pour les administrations publiques concernées
 
@@ -455,14 +448,12 @@ Sans objet.
 Mesure annuelle applicable pour l’imposition des revenus de 2011.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 15 -->
 
 ### Article 3 : Taxation des hauts revenus – contribution exceptionnelle de 3% sur le revenu fiscal de référence
 
 I. – La section 0I du chapitre III du titre premier de la première partie du livre premier du code général des impôts est intitulée : « Contribution exceptionnelle sur les hauts revenus » et il est rétabli un article 223 sexies ainsi rédigé : « Art. 223 sexies.– I. – 1° Il est institué à la charge des contribuables passibles de l’impôt sur le revenu, une contribution de 3 % sur la fraction du revenu fiscal de référence du foyer fiscal, tel que défini au 1° du IV de l’article 1417 sans qu’il soit fait application des règles de quotient définies à l’article 163-0 A, qui excède les limites suivantes : « - 500 000 euros pour les contribuables célibataires, veufs, séparés ou divorcés ; « - 1 000 000 euros pour les contribuables soumis à imposition commune. « 2° La contribution est déclarée, contrôlée et recouvrée selon les mêmes règles et sous les mêmes garanties et sanctions qu’en matière d’impôt sur le revenu. « II. – 1° Les contribuables qui remplissent les conditions mentionnées au 1° du I ne sont toutefois pas redevables de la contribution lorsque la moyenne des revenus fiscaux de référence du foyer fiscal de l’année d’imposition et des deux années précédentes est inférieure à 500 000 euros pour les contribuables célibataires, veufs, séparés ou divorcés et 1 000 000 euros pour les contribuables soumis à imposition commune. « Cette disposition est applicable aux contribuables qui ont été passibles de l’impôt sur le revenu au titre des deux années antérieures à celle de l’imposition. « 2° En cas de modification de la situation de famille du contribuable au cours de la période de référence, la moyenne mentionnée au 1° est établie selon les modalités suivantes : « a) En cas d’union, à partir des revenus fiscaux de référence du couple et de la somme des revenus fiscaux de référence des foyers fiscaux auxquels les conjoints ont appartenus. « Toutefois, en cas d’option au titre de l’année d’établissement de la contribution pour l’imposition séparée définie au second alinéa du 5 de l’article 6, les dispositions du présent 2° ne sont pas applicables ; « b) En cas de divorce, séparation ou décès, à partir des revenus fiscaux de référence du foyer fiscal auquel le contribuable passible de la contribution a appartenu au cours de cette période. « Le bénéfice des dispositions du présent 2° est subordonné au dépôt d’une réclamation comprenant les informations nécessaires au calcul de la moyenne calculée selon les modalités ainsi précisées. « Les réclamations sont adressées au service des impôts dans le délai prévu aux articles R. 196-1 et R. 196-3 du livre des procédures fiscales. Elles sont présentées, instruites et jugées selon les règles de procédure applicables en matière d'impôt sur le revenu ; « 3° Pour le calcul de la moyenne mentionnée au présent II, le revenu fiscal de référence déterminé au titre des années 2009 et 2010 s’entend de celui défini au 1° du IV de l’article 1417. Il s’entend de celui défini au 1° du I du présent article pour les revenus fiscaux de référence déterminés à compter de 2011. » II. – La fin du dernier alinéa du 1 de l’article 170 du même code est ainsi modifiée : « 1° Après la référence : « 163 quinquies C bis », le mot : « et » est remplacé par le signe : « , » ; « 2° Après la référence : « 7 du III de l’article 150-0 A », sont insérés les mots : « et le montant net imposable des plus-values mentionnées aux articles 150 U à 150 UD. » III. – 1° Le I est applicable à compter de l’imposition des revenus de l’année 2011 et jusqu’à l’imposition des revenus de l’année 2013 ; 2° Le II s’applique aux plus-values réalisées au titre des cessions intervenues à compter du 1er janvier 2011.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 #### Évaluation préalable de l’article :
 
@@ -479,7 +470,6 @@ Le 1° du IV de l’article 1417 du code général des impôts énumère les dif
 Conformément au 1 du I de l’article 197 du code général des impôts, le calcul de l’impôt sur le revenu s’effectue par l’application au revenu imposable d’un barème, dont les taux sont progressifs, par tranches, jusqu’à 41 % (article 6 de la loi n° 2010-1657 de finances pour 2011). Le taux de la première tranche d’imposition (hors tranche à taux zéro) est de 5,5 %, celui de la dernière de 41 %. La première tranche d’imposition à 5,5 % s’applique en 2011 aux contribuables qui ont perçu en 2010 un revenu par part de quotient familial compris entre 5 963 € et 11 896 € et la dernière tranche à 41 % aux contribuables qui ont perçu en 2010 un revenu par part de quotient familial supérieur à 70 830 €. Le revenu fiscal de référence est fixé au IV de l’article 1417 du code général des impôts. Il s’entend du montant du revenu net imposable pour l’établissement de l’impôt sur le revenu, soit un revenu net des charges déductibles du revenu global (à l’exception des cas de réintégration), augmenté du montant des plus-values et profits taxés à un taux proportionnel. Les revenus exceptionnels ou différés soumis à un  système de quotient ou d’étalement, tels que ceux prévus à l’article 163-0 A et au II de l’article 163 bis, ne sont retenus que pour leur montant imposable après division par le quotient ou étalement. Le montant obtenu est majoré, le cas échéant, du montant de certaines charges déductibles, notamment les cotisations versées sur un Perp ou un régime assimilé, du montant de l'abattement de 40 % applicable sur les revenus distribués, pour sa fraction excédant l'abattement fixe, ainsi que de l’abattement pour durée de détention prévu pour les dirigeants partant à la retraite, du montant de certains revenus et profits exonérés, tels que notamment la rémunération des salariés détachés à l'étranger ou des salariés impatriés, les bénéfices professionnels réalisés dans certaines zones du territoire, les rémunérations des heures supplémentaires ou complémentaires ou encore certains revenus de capitaux mobiliers et plus-values de cession de valeurs mobilières (FCPR, SUIR, SCR, JEI, groupements familiaux…). Il est également majoré du montant des revenus mobiliers soumis aux prélèvements libératoires, des revenus réalisés par les contribuables relevant du régime des micro-entreprises soumis au versement libératoire, retenus pour leur montant diminué de l'abattement forfaitaire prévu en faveur de ces contribuables, des sommes correspondant aux droits constitués par les salariés sur leur compte épargne-temps, non issus d'un abondement de l'employeur et utilisés en vue de l'épargne-retraite.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 17 -->
 
 La dernière modification apportée à cet article a été opérée par l’article 41 de la loi n° 2011-900 du 29 juillet 2011 de finances rectificative pour 2011 qui procède à l’intégration dans le revenu fiscal de référence, à compter du 1er janvier 2011, des prestations de retraite versées sous forme de capital.
 
@@ -512,7 +502,6 @@ Le revenu fiscal de référence permet d’appréhender la plupart des ressource
 L’article 34 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances précise que la loi de finances de l’année peut comporter « des dispositions relatives à l’assiette, au taux et aux modalités de recouvrement des impositions de toute nature qui n’affectent pas l’équilibre budgétaire ». Or, la mesure proposée crée une contribution additionnelle à l’impôt sur le revenu  ; elle doit donc être rattachée au domaine de la loi de finances.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ###### 3.2 Liste des dispositions (législatives et réglementaires) à créer, à modifier ou à abroger
 
@@ -571,7 +560,6 @@ La mesure proposée n’a pas d’incidence sur l’environnement.
 6 Le I de l’article 11 de la loi n° 2010-1487 du 7 décembre 2010 relative au département de Mayotte prévoit que le code général des impôts et les autres dispositions de nature fiscale en vigueur dans les départements et régions d'outre-mer sont applicables à Mayotte à compter du 1er  janvier 2014.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 19 -->
 
 ###### 4.2 Evaluation des conséquences pour les administrations publiques concernées
 
@@ -628,7 +616,6 @@ Aucune consultation facultative n’a été menée.
 7 est considéré comme revenu dominant, le ou l’ensemble des revenus qui est le plus important et dont le montant est supérieur ou égal au tiers de l’ensemble des revenus du foyer fiscal. Seuls les revenus catégoriels positifs sont pris en compte. 8 Activités non professionnelles (BIC, BNC), rentes viagères, gains de levée d’option et plus-values
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ##### 6. Mise en œuvre de la disposition
 
@@ -645,7 +632,6 @@ Néant.
 S’agissant de la contribution exceptionnelle, celle-ci serait applicable à compter de l’imposition des revenus de l’année 2011 et jusqu’à l’imposition des revenus de l’année 2013.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 21 -->
 
 ### Article 4 : Suppression du dispositif d’abattement d’un tiers sur le résultat des exploitations situées dans les départements d’outre-mer (article 217 bis du CGI)
 
@@ -664,7 +650,6 @@ Les exploitations soumises à l’impôt sur les sociétés situées dans les d�
 - d’autres régimes d’exonération ou d’abattement des bénéfices dits « zonés » prévus aux articles 44 sexies (abattement en faveur des entreprises nouvelles, applicable dans les seules zones à finalité régionale à compter du 1er janvier 2011), 44 octies et 44 octies A (abattement en faveur des entreprises implantées en zone franche urbaine) du CGI.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ###### 1.2 Description des dispositifs juridiques en vigueur et date de leur dernière modification
 
@@ -697,7 +682,6 @@ Option 1 : cette solution aboutirait à maintenir un avantage fiscal qui ne para
 L’option 2 s’inscrit pleinement dans une démarche de rationalisation des dépenses fiscales. Il est souligné qu’en pratique, la suppression de l’article 217 bis du CGI ne devrait pas avoir d’effets économiques importants, compte tenu du constat opéré sur les entreprises bénéficiaires de l’avantage (cf. 1.3 ci-dessus).
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 23 -->
 
 ##### 3. Dispositif juridique
 
@@ -762,7 +746,6 @@ Néant.
 9 Le I de l’article 11 de la loi n° 2010-1487 du 7 décembre 2010 relative au département de Mayotte prévoit que le code général des impôts et les autres dispositions de nature fiscale en vigueur dans les départements et régions d'outre-mer sont applicables à Mayotte à compter du 1er janvier 2014.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ###### 4.1.4 Incidences environnementales
 
@@ -813,7 +796,6 @@ Le gain de la suppression de l’article 217 bis du code général des impôts a
 1°) Pour les entreprises dont la liasse est déposée dans les DOM : Le gain de la mesure correspond à l’impôt sur les sociétés supplémentaire qui aurait été versé par les entreprises en l’absence de l’abattement d’un tiers prévu à l’article 217 bis du CGI. L’IS total versé (425 M€) est composé à 26 % de l’IS versé par les entreprises des secteurs éligibles et à 74 % de l’IS versé par les entreprises des secteurs non éligibles. L’IS qui aurait été versé en l’absence d’abattement s’établit alors à 465,3 M€. Le coût de la mesure pour les sociétés déposant dans les DOM est donc de 40,3 M€ (465,3-425). 2°) Pour les entreprises dont la liasse est déposée en métropole mais exploitant des établissements dans les DOM : Faute d’information disponible et en application de la méthode retenue par le comité d’évaluation des niches fiscales dans son rapport, le gain de la suppression de l’abattement sur ces entreprises ne peut être déterminé que par extrapolation sur la base de l’hypothèse que ces entreprises réalisent 128 % du versement d’IS des entreprises déposant dans les DOM, soit 51,7 M€. Le coût total de la mesure est donc de 92 M€ (40,3 + 51,7). Afin de tenir compte de la dynamique de la dépense (+ 9% sur la période 2000-2009), le coût a été arrondi à 100 M€.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 25 -->
 
 3°) Coût total de la mesure Le gain total de la mesure pour l’année 2012 s’élève donc à 100 M€ .
 
@@ -842,7 +824,6 @@ Néant.
 Néant.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ### Article 5 : Mise en conformité communautaire du financement des attributions de quotas de CO2 pour les nouveaux entrants
 
@@ -857,7 +838,6 @@ I. – Il est institué au titre de 2012 une taxe due par les personnes qui expl
 Les Etats membres sont tenus d’allouer gratuitement des quotas d’émissions selon un plan transmis à la Commission européenne en 2007 pour la période 2008-2012. L’article 10 de la directive 2003/87/CE du Parlement européen et du Conseil du 13 octobre 2003 établissant un système d’échange de quotas d’émissions de gaz à effet de serre dans la Communauté indique en effet que chaque Etat membre doit allouer au moins 90 % des quotas à titre gratuit. Après approbation par la Commission européenne, le plan national d’allocation des quotas, a fait l’objet du décret 2007-979 du 15 mai 2007. Le plan national d’allocation des quotas français prévoit d’allouer 100 % des quotas à titre gratuit. Chaque plan national prévoit une réserve nouveaux entrants pour les installations industrielles créées en cours de période ou les extensions de sites existants. Les quotas non alloués par ce plan sont acquis par les entreprises sur le marché. La réserve nouveaux entrants du plan français, confrontée au recensement des projets industriels, s’est révélée insuffisamment dotée, à hauteur d’un volume estimé à environ 26 millions de tonnes pour la période 2008-2012.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 27 -->
 
 ###### 1.2 Description des dispositifs juridiques existants
 
@@ -900,7 +880,6 @@ Le présent article crée des dispositions nouvelles, non codifiées eu égard �
 La mise en place d’une taxe sur le chiffre d’affaires des entreprises exploitant au moins une installation soumise à quotas d’émissions de gaz à effet de serre est conforme à la directive 2003/87/CE du Parlement européen et du Conseil du 13 octobre 2003 précitée, ainsi qu’à l’interprétation donnée par la Commission dans son courrier du 26 avril 2010.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ###### 3.3 Modalités d’application dans le temps (mesures transitoires éventuelles), et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
@@ -957,7 +936,6 @@ Ce dispositif destiné à financer la réserve des nouveaux entrants sur le marc
 10 Le I de l’article 11 de la loi n° 2010-1487 du 7 décembre 2010 relative au département de Mayotte prévoit que le code général des impôts et les autres dispositions de nature fiscale en vigueur dans les départements et régions d'outre-mer sont applicables à Mayotte à compter du 1er janvier 2014.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 29 -->
 
 De plus, ce dispositif induit un bénéfice pour les entreprises qui procèdent à des investissements en France (créations d’installations ou extensions d’installations déjà existantes) et qui bénéficieront des permis d’émissions de gaz à effet de serre, qu’ils auraient dû acheter sur le marché en l’absence d’abondement de la réserve des nouveaux entrants.
 
@@ -1017,7 +995,6 @@ Aucun.
 Aucune (dispositif limité à un an).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ### Article 6 : Évolution de la dotation globale de fonctionnement (DGF)
 
@@ -1044,7 +1021,6 @@ Depuis l’adoption de la loi de finances pour 2011, l’article L. 1613-1 du CG
 L’article L. 3334-1 du CGCT dispose que la DGF des départements évolue « comme la dotation globale de fonctionnement mise en répartition ». En 2011, une dérogation a été apportée à ce dispositif pour permettre à la DGF des départements de croître alors que la DGF n’était plus indexée. Le dernier alinéa de l’article L. 3334-1 du CGCT dispose ainsi que la DGF des départements progresse de 67 M€ en 2011. Cette augmentation de la DGF des départements s’est accompagnée du gel de la dotation forfaitaire et de la dotation de compensation afin que les crédits disponibles ne financent que l’augmentation de la population et le solde disponible pour la péréquation.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 31 -->
 
 La DGF des régions est régie par les articles L. 4332-4 à L. 4332-8 du code général des collectivités territoriales (CGCT) et est composée d’une part forfaitaire et d’une part péréquation, qui se sont élevées respectivement à 5 265 M€ et 183 M€ en 2011.
 
@@ -1083,7 +1059,6 @@ Afin d’assurer le respect de l’objectif de stabilisation des concours de l�
 - les mesures internes à la DGF : gel, voire écrêtement des dotations forfaitaires des communes, départements et régions ; gel du montant moyen par habitant des dotations d’intercommunalité ; écrêtement de la part « compensations » de la dotation forfaitaire des communes et de la dotation de compensation des groupements ; gel des dotations d’investissement et de fonctionnement comprises dans « l’enveloppe normée ».
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ##### 3. Dispositif juridique
 
@@ -1146,7 +1121,6 @@ La disposition proposée n’a pas d’incidence sociale.
 La disposition proposée n’a pas d’incidence sur l’environnement.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 33 -->
 
 ###### 4.2 Évaluation des conséquences pour les administrations publiques concernées
 
@@ -1189,14 +1163,12 @@ Le dispositif proposé ne requiert pas de moyens particuliers pour sa mise en œ
 Cette disposition a un impact sur le montant des dotations versées au titre de l’année 2012.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ### Article 7 : Non indexation du montant de certaines dotations de fonctionnement et d’investissement
 
 Le code général des collectivités territoriales est ainsi modifié : 1° Au second alinéa de l'article L. 1614-1, les mots : « et au 1° du II de l'article L. 6173-9 » sont supprimés et les mots : « en 2009, 2010 et 2011 » sont remplacés par les mots : « à compter de 2009 » ; 2° La deuxième phrase du deuxième alinéa de l’article L. 2334-26 est remplacée par une phrase ainsi rédigée : « A compter de 2011, cette évolution ne s’applique pas. » ; 3° Les deux dernières phrases de l’article L. 2334-32 sont supprimées ; 4° La dernière phrase du deuxième alinéa de l’article L. 2335-1 est remplacée par une phrase ainsi rédigée : « A compter de 2011, cette évolution ne s’applique pas. » ; 5° La dernière phrase de l’article L. 3334-12 est remplacée par la phrase suivante : « Cette évolution ne s’applique pas à compter de 2009 » ; 6° Les articles L. 3334-16 et L. 4332-3 sont ainsi modifiés : a) Au troisième alinéa, les mots : « De 2009 à 2011 » sont remplacés par les mots : « A compter de 2009, » ; b) Le quatrième alinéa est supprimé. 7° A la dernière phrase du dernier alinéa de l’article L. 4425-2 et à la dernière phrase du premier alinéa de l'article L. 4425-4, les mots : « A titre dérogatoire, cette » sont remplacées par les mots : « Cette » et les mots : « en 2009, en 2010 et en 2011 » sont remplacés par les mots : « à compter de 2009 ». 8° L’article L. 6364-5 est ainsi modifié : a) Au début du cinquième alinéa, les mots : « En 2011, » sont remplacés par les mots : « A compter de 2011, » ; b) Le sixième alinéa est supprimé. II. - A la dernière phrase du dernier alinéa du I de l'article 98 de la loi n° 83-8 du 7 janvier 1983 relative à la répartition de compétences entre les communes, les départements, les régions et l'État, les mots : « A titre dérogatoire, cette» sont remplacés par les mots : « Cette » et les mots : « en 2009, en 2010 et en 2011. » sont remplacés par les mots : « à compter de 2009. ». III. - Au premier alinéa du II de l'article 134 de la loi de finances pour 2003 (n° 2002-1575 du 30 décembre 2002), les mots « L. 118-7 du code du travail « sont remplacés par les mots « L. 6243-1 du code du travail » et au dernier alinéa, les mots : « A titre dérogatoire, l’évolution » sont remplacés par les mots : « L’évolution » et les mots : « en 2009, en 2010 et en 2011. » sont remplacés par les mots : « à compter de 2009. ».
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 35 -->
 
 #### Évaluation préalable de l’article :
 
@@ -1247,7 +1219,6 @@ La norme d’évolution définie pour l’année 2012 des concours de l’État 
 Or, en 2012, la DGF fera l’objet d’une légère augmentation en valeur par rapport à son niveau de 2011 du fait de l’accroissement de la population, des évolutions des périmètres des établissements publics de coopération intercommunale et de la progression des dotations de péréquation.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 Aussi, compte tenu des règles d’indexation sur la DGF des dotations de fonctionnement, ces dernières, en l’absence de disposition modificative, augmenteraient en 2012 dans une proportion non compatible avec l’évolution globale des concours de l’État aux collectivités territoriales.
 
@@ -1290,7 +1261,6 @@ Les dispositions suivantes doivent être modifiées :
 - article L. 1614-1 du CGCT (DGD) ;
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 37 -->
 
 - article L. 2334-26 du CGCT (DSI) ;
 
@@ -1363,7 +1333,6 @@ La disposition proposée n’a pas d’incidence sociale.
 La disposition n’a pas d’incidence sur l’environnement.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ###### 4.2 Évaluation des conséquences pour les administrations publiques concernées
 
@@ -1404,14 +1373,12 @@ Le dispositif proposé ne requiert pas de moyens particuliers pour sa mise en œ
 Le dispositif prévu par cet article s’applique à compter de 2012. Son évolution pourra s’inscrire notamment dans le cadre de la prochaine loi de programmation des finances publiques et des lois finances concernées.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 39 -->
 
 ### Article 8 : Reconduction du fonds de mobilisation départemental pour l’insertion (FMDI)
 
 L’article L. 3334-16-2 du code général des collectivités territoriales est ainsi modifié : 1° A la première phrase du premier alinéa, après les mots : « les départements », sont insérés les mots : « , à l’exception de celui de Mayotte », et à la seconde phrase, ainsi qu’aux 1°, 2° et 3° du I, l’année : « 2011 » est remplacée par l’année : « 2012 » ; 2° Le II est ainsi modifié : a) Les mots : « du transfert de compétence » sont remplacés par les mots : « des transferts de compétences » ; b) Les mots : « et, le cas échéant, de l’extension de compétences résultant » sont remplacés par le signe de ponctuation « , » ; c) Après les mots : « politiques d’insertion » sont ajoutés les mots : « et de l’ordonnance n° 2010-686 du 24 juin 2010 portant extension et adaptation dans les départements d’outre-mer, à Saint-Barthélemy, Saint-Martin et Saint-Pierre-et-Miquelon de la loi n° 2008-1249 du 1er décembre 2008 généralisant le revenu de solidarité active et réformant les politiques d’insertion » ; 3° Le III est ainsi modifié : a) A la première phrase du deuxième alinéa, les mots : « revenu minimum d'insertion dans les départements d'outre-mer et le nombre cumulé au niveau national de bénéficiaires du revenu minimum d'insertion et de bénéficiaires du montant forfaitaire mentionné au 2° de l'article L. 262-2 du code de l'action sociale et des familles diminué du nombre total de bénéficiaires du montant forfaitaire majoré mentionné à l'article L. 262-9 du même code » sont remplacés par les mots : « montant forfaitaire mentionné au 2° de l'article L. 262-2 du code de l'action sociale et des familles dans les départements d'outre-mer et le nombre total de bénéficiaires de ce même montant forfaitaire » ; b) A la seconde phrase du deuxième alinéa, après les mots : « revenu minimum d’activité » sont insérés les mots : « , d’une part, et du transfert de compétence résultant de la loi du 1er décembre 2008 et de l’ordonnance du 24 juin 2010 mentionnées ci-dessus, d’autre part » ; c) Au troisième alinéa, les mots : « du transfert de compétence » sont remplacés par les mots : « des transferts de compétences », les mots : « précitée et de l’extension de compétence résultant » sont remplacés par le mot : « et », et après les mots : « 1er décembre 2008 », le mot : « précitée » est remplacé par le mot : « mentionnées ci-dessus » ; 4° Le IV est ainsi modifié : a) Le deuxième alinéa est ainsi rédigé : « Le montant de cette quote-part est égal au montant cumulé des crédits attribués à chaque département d’outre-mer en 2011 au titre de la répartition de la troisième part réalisée cette même année. Cette quote-part est répartie entre les départements d’outre-mer par application du rapport entre le nombre total des contrats d’insertion par l’activité mentionnés à l’article L. 522-8 du code de l’action sociale et des familles, des contrats d’accompagnement dans l’emploi mentionnés à l’article 5134-20 du code du travail et des contrats d’accès à l’emploi mentionnés à l’article L. 5522-5 du même code, constaté dans chaque département d’outre-mer, au 31 décembre de l’année qui précède l’année au titre de laquelle le versement est réalisé, et le même nombre total constaté à la même date pour l’ensemble des départements d’outre-mer. Ces nombres de contrats sont constatés par le ministre chargé du travail. » ; b) Au troisième alinéa les mots : « constatés au 31 décembre de l’année qui précède l’année au titre de laquelle le versement est opéré par le ministre chargé de l’action sociale dans chaque département de métropole » sont remplacés par les mots : « constaté par le ministre chargé du travail, dans chaque département de métropole, au 31 décembre de l’année qui précède l’année au titre de laquelle le versement est réalisé » ; 5° Aux premier et troisième alinéas du V, les mots : « du transfert de compétence réalisé » sont remplacés par les mots : « des transferts de compétences réalisés », les mots : « précitée et de l’extension de compétence opérée » sont remplacés par le signe de ponctuation : « , » et, après les mots : « 1er décembre 2008 », le mot : « précitée » est remplacé par les mots : « et par l’ordonnance du 24 juin 2010 mentionnées ci-dessus » ; 6° Il est ajouté un VI ainsi rédigé : « VI. - Il est procédé aux éventuelles régularisations à réaliser sur le montant d’une ou plusieurs des parts prévues aux II, III et IV, attribué à un ou plusieurs départements au titre d’un précédent exercice, lorsque les données prises en compte pour répartir les crédits de cet exercice sont ultérieurement rectifiées, notamment en application d’une décision juridictionnelle passée en force de chose jugée. « Les sommes nécessaires aux régularisations sont prélevées sur les crédits de l’exercice en cours affectés aux parts auxquelles se rapportent ces régularisations, avant leur répartition entre les départements bénéficiaires ».
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 #### Évaluation préalable de l’article :
 
@@ -1446,7 +1413,6 @@ La troisième part, visant à accompagner les politiques de retour à l’emploi
 Par ailleurs, depuis 2010, ce fonds comprend un mécanisme d’écrêtement qui est appliqué aux départements qui reçoivent un montant de ressources, constitué du droit à compensation et de la dotation FMDI, supérieur au montant de leur dépense. L’écrêtement intervient sur la dotation FMDI allouée à ces départements (part insertion) sans affecter leur droit à compensation, qui est constitutionnellement garanti, même si ce dernier montant est à lui seul plus élevé que celui de la dépense. Les sommes prélevées sont ensuite réparties entre les départements supportant une dépense nette à leur charge au prorata du montant de cette dépense.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 41 -->
 
 ###### 1.2 Description des dispositifs juridiques en vigueur et date de leur dernière modification
 
@@ -1485,7 +1451,6 @@ Elle prend en compte l’entrée en vigueur, au 1er janvier 2011, dans les dépa
 S’agissant d’une disposition relative à un prélèvement sur les recettes de l’État, cet article se rattache au domaine de la loi de finances, aux termes de l’article 34 (I 2° et 4°) de la loi organique n° 001-692 du 1er août 2001 relative aux lois de finances.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ###### 3.2 Liste des dispositions (législatives et réglementaires) à créer, à modifier ou à abroger
 
@@ -1542,7 +1507,6 @@ La disposition proposée n’a pas d’incidence sur l’environnement.
 Le FMDI constitue une charge pour l’État de 500 M€ (moindre recette, intégrée aux prélèvements sur recettes au profit des collectivités territoriales) et une recette pour les départements du même montant.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 43 -->
 
 ###### 4.2.2 Incidences sur l’emploi public et la charge administrative
 
@@ -1577,7 +1541,6 @@ Le dispositif proposé ne requiert pas de moyens particuliers pour sa mise en œ
 La mesure n’ayant pas un caractère pérenne, il n’est pas prévu de dispositif d’évaluation prévu autre que les indicateurs relatifs à la politique d’insertion dans les programmes budgétaires concernés.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ### Article 9 : Évolution des compensations d’exonérations de fiscalité directe locale
 
@@ -1586,14 +1549,12 @@ I. - Le 2.1.2 et le III du 5.3.2 de l’article 2 de la loi n° 2009-1673 du 30 
 - décembre 2011 de finances pour 2012. » ; C. Le dernier alinéa du IV de l'article 42 de la loi de finances pour 2001 (n° 2000-1352 du 30 décembre 2000) est complété par une phrase ainsi rédigée : « Au titre de 2012, la même compensation, à laquelle sont appliqués les taux d’évolution fixés au titre de 2009, 2010 et 2011, est minorée par application du taux prévu pour 2012 au III de l'article □□ de la loi n° 2011-□□□ du □□ décembre 2011 de finances pour 2012. » ; D. Le cinquième alinéa du II de l'article 21 de la loi de finances pour 1992 (n° 91-1322 du 30 décembre 1991) est complété par une phrase ainsi rédigée : « Au titre de 2012, la même compensation, à laquelle sont appliqués les taux d’évolution fixés au titre de 2009, 2010 et 2011, est minorée par application du taux prévu pour 2012 au III de l'article □□ de la loi n° 2011-□□□ du □□ décembre 2011 de finances pour 2012. » ; E. 1° Le dernier alinéa du A du IV de l'article 29 de la loi n° 2006-396 du 31 mars 2006 pour l'égalité des chances et du A du III de l'article 27 de la loi n° 2003-710 du 1er août 2003 d'orientation et de programmation pour la ville et la rénovation urbaine sont complétés par une phrase ainsi rédigée : « Au titre de 2012, la même compensation, à laquelle sont appliqués les taux d’évolution fixés au titre de 2009, 2010 et 2011, est minorée par application du taux prévu pour 2012 au III de l'article □□ de la loi n° 2011-□□□ du □□ décembre 2011 de finances pour 2012. » ; 2° Le cinquième alinéa du III de l'article 7 de la loi n° 96-987 du 14 novembre 1996 relative à la mise en œuvre du pacte de relance pour la ville est complété par une phrase ainsi rédigée : « Au titre de 2012, les mêmes compensations, auxquelles sont appliqués les taux d’évolution fixés au titre de 2009, 2010 et 2011, sont minorées par application du taux prévu pour 2012 au III de l'article □□ de la loi n° 2011-□□□ du
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 45 -->
 
 - décembre 2011 de finances pour 2012. » ; F. Le dernier alinéa du IV de l'article 6 de la loi n° 2001-602 du 9 juillet 2001 d'orientation sur la forêt ainsi que le dernier alinéa du II de l'article 137 et du B de l'article 146 de la loi n° 2005-157 du 23 février 2005 relative au développement des territoires ruraux sont complétés par une phrase ainsi rédigée : « Au titre de 2012, la même compensation, à laquelle sont appliqués les taux d’évolution fixés au titre de 2009, 2010 et 2011, est minorée par application du taux prévu pour 2012 au III de l'article □□ de la loi n° 2011-□□□ du □□ décembre 2011 de finances pour 2012. » ; G. Le dernier alinéa du IV bis de l'article 6 de la loi de finances pour 1987 (n° 86-1317 du 30 décembre 1986) est complété par une phrase ainsi rédigée : « Au titre de 2012, la même compensation, à laquelle sont appliqués les taux d’évolution fixés au titre de 2008, 2009, 2010 et 2011, est minorée par application du taux prévu pour 2012 au III de l'article □□ de la loi n° 2011-□□□ du □□ décembre 2011 de finances pour 2012. » ; H. Le dernier alinéa du B de l’article 4 de la loi du 14 novembre 1996 mentionnée ci-dessus, du III de l'article 52 de la loi n° 95-115 du 4 février 1995 d'orientation pour l'aménagement et le développement du territoire et du B du III de l'article 27 de la loi du 1er août 2003 mentionnée ci-dessus, ainsi que le huitième alinéa du III de l'article 95 de la loi de finances pour 1998 (n° 97-1269 du 30 décembre 1997) et le neuvième alinéa du B du IV de l'article 29 de la loi n° 2006-396 du 31 mars 2006 mentionnée ci-dessus sont complétés par une phrase ainsi rédigée : « Au titre de 2012, les mêmes compensations, auxquelles sont appliqués les taux d’évolution fixés au titre de 2009, 2010 et 2011, sont minorées par application du taux prévu pour 2012 au III de l'article □□ de la loi n° 2011-
 
 - □□ du □□ décembre 2011 de finances pour 2012. » ; I. Le dernier alinéa du I du III de l’article 51 de la loi de finances n° 2010-1657 du 29 décembre 2010 pour 2011 est complété par une phrase ainsi rédigée : « Au titre de 2012, le montant de la même dotation, à laquelle est appliqué le taux d’évolution fixé pour 2011, est minoré par application du taux prévu pour 2012 au III de l'article □□ de la loi n° 2011-□□□ du □□ décembre 2011 de finances pour 2012. » ; J. Le 8 de l'article 77 de la loi n° 2009-1673 du 30 décembre 2009 mentionnée ci-dessus est ainsi modifié : 1° Le dernier alinéa du XVIII est complété par une phrase ainsi rédigée : « Au titre de 2012, cette minoration s’effectue par application à chacun de ces éléments, avant leur agrégation pour former la dotation au profit des départements, du taux d’évolution fixé pour 2011 et du taux prévu pour 2012 au III de l'article □□ de la loi n° 2011-□□□ du □□ décembre 2011 de finances pour 2012. » ; 2° Le dernier alinéa du XIX est complété par une phrase ainsi rédigée : « Au titre de 2012, cette minoration s’effectue par application à chacun de ces éléments avant leur agrégation pour former la dotation au profit des régions et de la collectivité territoriale de Corse, du taux d’évolution fixé pour 2011 et du taux prévu pour 2012 au III de l'article □□ de la loi n° 2011-□□□ du □□ décembre 2011 de finances pour 2012. » ; K. Le II de l'article 154 de la loi n° 2004-809 du 13 août 2004 relative aux libertés et responsabilités locales est complété par un G ainsi rédigé : « G. Au titre de 2012, les compensations calculées selon les A, B et C, auxquelles sont appliqués les taux d'évolution fixés par le D au titre de 2009, le E au titre de 2010 et le F au titre de 2011, sont minorées par application du taux prévu pour 2012 au III de l'article □□ de la loi n° 2011-□□□ du □□ décembre 2011 de finances pour 2012. ». III. - A. Le taux d’évolution en 2012 des compensations mentionnées au troisième alinéa du I et au II correspond au ratio entre un montant total à retenir pour 2012 et le montant total à verser au titre de l’année 2011 pour l'ensemble de ces compensations en application des dispositions susmentionnées. B. Le montant total, à retenir pour 2012 en application du A, est de 1 237 142 087 €, et il en résulte un taux de 14,5 %.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 #### Évaluation préalable de l’article :
 
@@ -1652,7 +1613,6 @@ Sont concernées en 2011 :
 - celles afférentes aux dispositifs évoqués dans les trois points détaillés ci-avant ;
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 47 -->
 
 - ainsi que les allocations compensatrices d’exonérations de taxes foncières sur les propriétés non bâties afférentes aux terrains agricoles dont le taux d’évolution était lié en 2008 au contrat de stabilité défini par l’article 36 de la loi de finances pour 2008.
 
@@ -1697,7 +1657,6 @@ Lorsque les exonérations sont compensées, la compensation s’effectue au moye
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 Comme en 2011, les minorations ne concernent pas en 2012 :
 
@@ -1710,7 +1669,6 @@ Comme en 2011, les minorations ne concernent pas en 2012 :
 - pour la TH : la compensation de l’exonération des personnes de conditions modestes.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 49 -->
 
 ###### 1.3 Problème à résoudre (et raisons pour lesquelles les moyens existants sont insuffisants)
 
@@ -1747,7 +1705,6 @@ Les exonérations de CVAE engendrant des pertes de recettes pour les collectivit
 Le présent article vise ainsi, après explicitation du calcul des allocations compensatrices de CVAE mises en œuvre à compter de 2012, à uniformiser au niveau de la CET les règles d’appartenance au périmètre des variables d’ajustement. Les allocations de CVAE, concomitantes aux allocations de CFE soumises à minoration conformément à la LFI 2011, sont ainsi incluses dans le champ des compensations d’exonérations soumises à minoration, ce qui permet de conserver sous forme de compensations de CET le champ existant en matière de TP constaté en LFI 2010. Cela revient à intégrer dans le périmètre des compensations d’exonérations soumises à minoration les dispositions concernant la CVAE, qui ne sont applicables qu’en ZRR, ZFU et ZRU (uniquement pour 2012 dans ce dernier cas), tout en préservant les dispositifs spécifiques à certains territoires (outre-mer, Corse).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ##### 2. Options possibles et nécessité de légiférer
 
@@ -1790,7 +1747,6 @@ Le présent projet de loi de finances propose un compromis équilibré entre ré
 La minoration des compensations d’exonérations touche inégalement les collectivités et doit donc être modérée afin de limiter les effets de telles minorations sur les principales collectivités bénéficiaires. C’est également ce principe qui a prévalu pour intégrer les allocations compensatrices d’exonération de CVAE en ZRR et ZFU (et pour 2012, en ZRU), afin de stabiliser le périmètre, en uniformisant aux deux composantes de la CET les règles applicables en matière de variable d’ajustement.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 51 -->
 
 Par ailleurs, l’intégration dans les compensations d’exonérations soumises à minoration d’une partie des allocations compensatrices de CVAE en vue d’harmonisation de traitement des deux composantes de la CET apparaît l’option la plus cohérente et le niveau à même de garantir un effort partagé entre collectivités territoriales. Au final, l’intégration partielle de ces versements permet de rétablir une situation proche de celle ayant cours avant la réforme.
 
@@ -1827,7 +1783,6 @@ Les compensations d’exonérations représentent des modalités de financement 
 Le dispositif proposé vise à mieux associer les collectivités locales à l’objectif de redressement des finances publiques, qui bénéficiera à l’ensemble des citoyens.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ###### 4.1.3 Incidences sociales (impact sur l’emploi et le marché du travail en particulier)
 
@@ -1872,7 +1827,6 @@ En l’absence de mesure particulière aux collectivités d’outre-mer, la cons
 Avant le dépôt du projet de loi de finances, une présentation est faite au comité des finances locales par les ministres de l'intérieur, de l'outre-mer et des collectivités territoriales, et du budget, des comptes publics, et de la réforme de l'État.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 53 -->
 
 ##### 6. Mise en œuvre de la disposition
 
@@ -1893,7 +1847,6 @@ La mesure consiste à diminuer le montant des concours de l’État aux collecti
 Cette disposition ne nécessite pas de dispositif particulier de suivi.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ### Article 10 : Compensation des transferts de compétences aux régions par attribution d’une part du produit de la taxe intérieure de consommation sur les produits pétroliers (TIPP)
 
@@ -1939,7 +1892,6 @@ Cette disposition ne nécessite pas de dispositif particulier de suivi.
 Aux termes de l’article 72-2 de la Constitution, les transferts de compétences vers les collectivités territoriales doivent s’accompagner des ressources consacrées par l’État à l’exercice des compétences transférées. La compensation des charges résultant des transferts de compétences inscrits dans la loi n° 2004-809 du 13 août 2004 relative aux libertés et responsabilités locales répond ainsi à plusieurs principes tendant à assurer la neutralité financière de ces transferts, tant sur le budget de l’État que sur celui des collectivités territoriales concernées. Dans ce cadre, la compensation doit être intégrale, concomitante et conforme à l’objectif d’autonomie financière. Les transferts de compétences aux régions au titre de la loi du
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 55 -->
 
 13 août 2004 sont désormais achevés, mais ce n’est pas le cas des transferts de services afférents, qui donnent lieu chaque année à de nouvelles compensations.
 
@@ -1970,7 +1922,6 @@ A cet effet il convient, comme chaque année, d’actualiser les fractions régi
 L’objectif poursuivi est de compenser les transferts de charges résultant de la modification par l’État des règles d’exercice des compétences transférées. Ainsi, au titre de 2012, il s’agit de compenser les charges résultant pour cet exercice de la modification par l'État, par voie réglementaire, des règles relatives au diplôme d’État d’infirmier et au diplôme d’État d’ergothérapeute, dans la mesure où ces réformes modifient l'exercice par les régions de la compétence, transférée par l’article 73 de loi du 13 août 2004, relative au financement du fonctionnement et de l’équipement des écoles et instituts de formation des sages femmes et des professionnels paramédicaux.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ##### 2. Options possibles et nécessité de légiférer
 
@@ -2009,7 +1960,6 @@ Cet article n’appelle pas de mesure transitoire ; il s’appliquera intégrale
 La mesure proposée ne nécessite pas d’adaptation outre-mer. En effet, du fait de l’inexistence de la TIPP dans les régions d’outre-mer, les transferts de compétences à ces régions sont compensés, depuis 2006, par la majoration à due concurrence de leur DGD, ainsi que le prévoit le II de l’article 40 de la loi de finances pour 2006. Les régions d’outre-mer ne sont donc pas concernées par le présent article.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 57 -->
 
 Pour les mêmes raisons (non application de la TIPP), les collectivités d’outre-mer régies par l’article 74 de la Constitution ne sont pas concernées par le présent article. Ces collectivités se voient compenser les transferts de compétences via des modalités qui leur sont propres.
 
@@ -2052,7 +2002,6 @@ D’autre part, il s’agit de compenser aux sept régions participant au financ
 Enfin, dans la mesure où les charges nouvelles résultant pour les régions des réformes des diplômes d’infirmier et d’ergothérapeute découlent de l’activité normative de l’État et ne correspondent pas à une charge antérieurement supportée par ce dernier, leur compensation ne donne pas lieu à une diminution des crédits des missions concernées du budget général.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ##### Disposition fiscale :
 
@@ -2093,7 +2042,6 @@ La commission consultative sur l’évaluation des charges (CCEC) a par ailleurs
 Les mesures prévues dans le présent article font l’objet d’une présentation aux représentants des élus à l’occasion du comité des finances locales.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 59 -->
 
 ##### 6. Mise en œuvre de la disposition
 
@@ -2112,7 +2060,6 @@ Le présent article prévoit un ajustement pérenne de la compensation allouée 
 A cet égard, la CCEC est chargée de contrôler les compensations financières allouées en contrepartie des transferts de compétences et des charges nouvelles imposées par voie réglementaire. Elle veille au strict respect des règles de compensation, notamment sur la question de l’adéquation entre les charges et les ressources transférées.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ### Article 11 : Compensation des transferts de compétences aux départements par attribution d’une part du produit de la taxe intérieure de consommation sur les produits pétroliers (TIPP)
 
@@ -2226,7 +2173,6 @@ Le III de l’article 52 de la loi n° 2004-1484 du 30 décembre 2004 de finance
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 »
 
@@ -2245,7 +2191,6 @@ L’article 52 de la loi n° 2004-1484 du 30 décembre 2004 de finances pour 200
 En 2005, le financement de ces transferts s’est effectué par l’attribution à l’ensemble des départements d’une fraction de taux de la TSCA afférente aux contrats automobiles, calculée en rapportant le montant total des charges transférées à l’assiette nationale de la taxe en 2004. Chaque département s’est ensuite vu attribuer une part de cette fraction, sous la forme d’un pourcentage obtenu en rapportant le montant des compétences transférées à chaque département en 2005 au montant total des compétences transférées au titre de cette même année.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 63 -->
 
 En 2006 et 2007, la fraction de taux de TSCA a été majorée afin de tenir compte des nouvelles compétences transférées aux départements.
 
@@ -2276,7 +2221,6 @@ Afin de garantir une compensation intégrale et concomitante des compétences tr
 Dans le respect de la logique des compensations financières prévue par la loi du 13 août 2004 et conformément à l’article 72-2 de la Constitution, l’option proposée, retenue dans les précédentes lois de finances, consiste à assurer la compensation des transferts de compétences aux départements par l’attribution d’une fraction supplémentaire de TIPP.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ##### 3. Dispositif juridique
 
@@ -2323,7 +2267,6 @@ Elle permet de compenser financièrement le transfert de personnels de la foncti
 La procédure de transfert des TOS de l’éducation nationale est aujourd’hui achevée et définitivement compensée (publication des derniers arrêtés de compensation aux JO des 4 et 5 juin 2010), de même que celle des personnels de l’équipement relevant des services transférés en 2007 (routes départementales, routes nationales, fonds de solidarité pour le logement et des ports départementaux), ces deux transferts constituant les principaux transferts de la loi du 13 août 2004 (publication des derniers arrêtés de compensation aux JO des 12 et 13 mai 2011).
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 65 -->
 
 ###### 4.1.4 Incidences environnementales
 
@@ -2377,7 +2320,6 @@ La méthode d’évaluation utilisée repose sur :
 - les méthodes de calcul retenues par la commission consultative sur l’évaluation des charges (CCEC) : la loi du 13 août 2004 n’ayant pas défini de manière exhaustive les modalités de calcul de la compensation des services transférés, la CCEC a ainsi été conduite à élaborer une doctrine et à arrêter, à l’issue de débats généraux organisés en 2005, 2006 et 2007, les grands principes applicables qui doivent permettre d’assurer une compensation concomitante et intégrale des charges transférées au titre de chaque vague d’option. Ainsi, à titre d’exemple, la compensation des emplois disparus (le nombre d’emplois à transférer par compétence est la photographie des emplois pourvus au 31 décembre de l’année précédant le transfert de compétences, sous réserve que leur nombre ne soit pas inférieur à celui constaté le 31 décembre 2002) est calculée sur la base du coût correspondant à l’indice de départ du corps des agents dont l’emploi a disparu (CCEC du 14 novembre 2006).
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ##### 5. Consultations menées
 
@@ -2408,14 +2350,12 @@ Le présent article est relatif à des transferts pérennes de personnels de l�
 A cet égard, la CCEC est chargée de contrôler les compensations financières allouées en contrepartie des transferts de compétences et de veiller au strict respect des règles de compensation et notamment à l’adéquation entre les charges et les ressources transférées.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 67 -->
 
 ### Article 12 : Compensation aux départements des charges résultant de la mise en oeuvre du revenu de solidarité active (RSA)
 
 I. - L’article 51 de la loi n° 2008-1425 du 27 décembre 2008 de finances pour 2009 est ainsi modifié : A. Le I est ainsi modifié : 1° Au premier alinéa, les mots : « de l’extension » sont remplacés par les mots : « du transfert » ; 2° Les troisième et quatrième alinéas sont remplacés par l’alinéa suivant : « 1° Du montant correspondant aux sommes enregistrées dans les comptes des caisses d’allocations familiales et des caisses de la mutualité sociale agricole pour les mois de décembre 2009 à novembre 2010 au titre du montant forfaitaire majoré mentionné à l’article L. 262-9 du code de l'action sociale et des familles et décaissés par les départements métropolitains entre janvier et décembre 2010, diminué des dépenses ayant incombé aux départements métropolitains en 2008 au titre de l’intéressement proportionnel et forfaitaire prévu à l’article L. 262-11 du même code, dans sa rédaction antérieure à l’entrée en vigueur de la loi du 1er décembre 2008 mentionnée ci-dessus ; » 3° Au cinquième alinéa, le 3° devient un 2° ; 4° Au sixième alinéa, le 4°devient un 3°, l’année : « 2011 » est remplacée par l’année : « 2012 » et les mots : « de l’extension de compétences réalisée » sont remplacés par les mots : « du transfert de compétence réalisé » ; 5° Au huitième alinéa, le montant : « 2,14 € » est remplacé par le montant : « 2,255 € » ; 6° Au neuvième alinéa, le montant : « 1,52 € » est remplacé par le montant : « 1,596 € » ; 7° Les onzième et douzième alinéas sont remplacés par l’alinéa suivant : « a) Pour chaque département métropolitain, au montant correspondant aux sommes enregistrées dans les comptes des caisses d’allocations familiales et des caisses de la mutualité sociale agricole pour les mois de décembre 2009 à novembre 2010 au titre du montant forfaitaire majoré mentionné à l’article L. 262-9 du code de l'action sociale et des familles et décaissés par les départements métropolitains entre janvier et décembre 2010, diminué des dépenses ayant incombé aux mêmes départements en 2008 au titre de l’intéressement proportionnel et forfaitaire prévu à l’article L. 262-11 du même code, dans sa rédaction antérieure à l’entrée en vigueur de la loi du 1er décembre 2008 mentionnée ci-dessus, rapporté à la somme des montants mentionnés aux 1° à 3° ; » 8° Aux treizième et quatorzième alinéas, les c et d deviennent les b et c et la référence au : « 4° » est remplacée par la référence au : « 3° » ; 9° Il est inséré après le quatorzième alinéa un alinéa ainsi rédigé : « Pour le calcul du montant mentionné au 1° et du pourcentage mentionné au a, les sommes enregistrées pour chaque département métropolitain dans les comptes des caisses d’allocations familiales et des caisses de la mutualité sociale agricole pour les mois de décembre 2009 à novembre 2010 au titre du montant forfaitaire majoré mentionné à l’article L. 262-9 du code de l'action sociale et des familles et décaissés par les départements entre janvier et décembre 2010 ne sont prises en compte que si elles ne sont pas inférieures au montant des dépenses exposées par l'État en 2008 au titre de l'allocation de parent isolé, nettes des sommes exposées au titre de l'intéressement proportionnel et forfaitaire prévu à l'article L. 524-5 du code de la sécurité sociale dans sa rédaction applicable avant l'entrée en vigueur de la loi du 1er décembre 2008 mentionnée ci-dessus, constatées au 31 décembre 2008 pour chaque département métropolitain par le ministre chargé de l'action sociale. A défaut, est pris en compte pour le calcul du montant mentionné au 1° et du pourcentage mentionné au a, le montant des dépenses exposées par l'État en 2008 au titre de l'allocation de parent isolé, nettes des sommes exposées au titre de l'intéressement proportionnel et forfaitaire prévu à l'article L. 524-5 du code de la sécurité sociale dans sa rédaction applicable avant l'entrée en vigueur de la loi du 1er décembre 2008 mentionnée ci-dessus, constatées au 31 décembre 2008 pour chaque département métropolitain par le ministre chargé de l'action sociale. » ;
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 <!-- tableau id=p068-t142 pages=68-70 -->
 - **Titre** : 10° Le quinzième alinéa et le tableau sont ainsi rédigés : « A compter du 1er janvier 2012, ces pourcentages sont fixés comme suit :
@@ -2527,14 +2467,12 @@ I. - L’article 51 de la loi n° 2008-1425 du 27 décembre 2008 de finances pou
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 »
 
 11° Au dernier alinéa, après les mots : « aux départements », sont insérés les mots : « et à Saint-Pierre-et-Miquelon » et après les mots : « de l’article 7 » sont insérés les mots : « et du I de l’article 35 ». B. Le III est ainsi rédigé : « III. - 1° La compensation des charges résultant pour les départements métropolitains du transfert de compétence réalisé par la loi du 1er décembre 2008 mentionnée ci-dessus fait l’objet des ajustements mentionnés ci-dessous, calculés, au titre de l’année 2009, au vu des sommes enregistrées pour chaque département métropolitain dans les comptes des caisses d’allocations familiales et des caisses de la mutualité sociale agricole pour les mois de juin 2009 à novembre 2009 au titre du montant forfaitaire majoré mentionné à l’article L. 262-9 du code de l'action sociale et des familles et décaissés par les départements entre juillet et décembre 2009, diminuées de la moitié des sommes exposées en 2008 au titre de l’intéressement proportionnel et forfaitaire alors prévu à l’article L. 262-11 du même code, dans sa rédaction antérieure à l’entrée en vigueur de la loi du 1er décembre 2008 mentionnée ci-dessus : « a) Il est versé en 2012 aux départements métropolitains figurant dans la colonne A du tableau ci-après un montant de 12 283 633 euros au titre de l’ajustement de la compensation de l’année 2009 ; « b) Il est prélevé en 2012 aux départements métropolitains figurant dans la colonne B du tableau ci-après un montant de 20 270 992 euros au titre de l’ajustement de la compensation de l’année 2009 ; « 2° Les compensations des charges résultant pour les départements métropolitains du transfert de compétence réalisé par la loi du 1erdécembre 2008 mentionnée ci-dessus font l’objet des ajustements mentionnés ci-dessous, calculés, au titre des années 2010 et 2011, au vu des sommes enregistrées pour chaque département métropolitain dans les comptes des caisses d’allocations familiales et des caisses de la mutualité sociale agricole pour les mois de décembre 2009 à novembre 2010 au titre du montant forfaitaire majoré mentionné à l’article L. 262-9 du code de l'action sociale et des familles et décaissés par les départements entre janvier et décembre 2010, diminuées des sommes exposées en 2008 au titre de l’intéressement proportionnel et forfaitaire prévu à l’article L. 262-11 du code de l’action sociale et des familles, dans sa rédaction antérieure à l’entrée en vigueur de la loi du 1er décembre 2008 mentionnée ci-dessus : « a) Il est versé en 2012, au titre de l’ajustement des compensations des années 2010 et 2011, un montant de 120 402 281 euros aux départements métropolitains figurant dans la colonne C du tableau ci-après ; « b) Il est prélevé en 2012, au titre de l’ajustement des compensations des années 2010 et 2011, un montant de 1 753 550 euros aux départements métropolitains figurant dans la colonne D du tableau ci-après, pour lesquels la somme des ajustements négatifs de leur droit à compensation au titre des années 2009, 2010 et 2011, prévus au 1° et au présent 2°, n’excède pas, en 2012, après déduction des éventuels ajustements positifs, 5 % du montant total de leur droit à compensation résultant des transferts de compétences réalisés par les lois du 18 décembre 2003 et du 1er décembre 2008 mentionnées ci-dessus. Le montant ainsi prélevé à ces départements correspond au montant total de l’ajustement de leur droit à compensation au titre des années 2010 et 2011 ; « c) Il est prélevé en 2012, au titre de l’ajustement de la compensation des années 2010 et 2011, un montant de 20 433 277 euros aux départements métropolitains figurant dans la colonne E du tableau ci-après, pour lesquels la somme des ajustements négatifs de leur droit à compensation au titre des années 2009, 2010 et 2011, prévus au 1° et au présent 2°, excède, en 2012, après déduction des éventuels ajustements positifs, 5 % du montant total de leur droit à compensation résultant des transferts de compétences réalisés par les lois du 18 décembre 2003 et du 1er décembre 2008 mentionnées ci-dessus. Le solde de l’ajustement de la compensation au titre des années 2010 et 2011, d’un montant égal à 34 613 873 euros, sera prélevé chaque année jusqu’à son apurement total selon des modalités définies par la loi de finances ; « 3° La compensation des charges résultant pour les départements d’outre-mer du transfert de compétence réalisé par l’ordonnance du 24 juin 2010 mentionnée ci-dessus fait l’objet des ajustements mentionnés ci-dessous, calculés, au titre de l’année 2011, au vu du montant définitif des dépenses exécutées en 2010 par l’État dans ces départements au titre de l’allocation de parent isolé, diminué des sommes exposées au 31 décembre 2009 au titre de l’intéressement proportionnel et forfaitaire prévu à l’article L. 524-5 du code de la sécurité sociale ainsi que de l’intéressement proportionnel et forfaitaire prévu à l’article L. 262-11 du code de l’action sociale et des familles, dans leur rédaction antérieure à l’entrée en vigueur de la loi du 1er décembre 2008 mentionnée ci-dessus : « a) Il est versé en 2012 aux départements d’outre-mer figurant dans la colonne F du tableau ci-après, un montant de 5 341 265 euros au titre de l’ajustement de la compensation de l’année 2011 ; « b) Il est prélevé en 2012 au département d’outre-mer figurant dans la colonne G du tableau ci-après, un montant de 3 702 544 euros au titre de l’ajustement de la compensation de l’année 2011 et représentant 5 % du montant total de son droit à compensation résultant des transferts de compétences opérés par la loi du 18 décembre 2003 mentionnée ci-dessus et par l’ordonnance du 24 juin 2010 mentionnée ci-dessus. Le solde de cet ajustement, d’un montant égal à 987 989 euros, sera prélevé en 2013 selon des modalités définies par la loi de finances ; « 4° Les montants correspondant aux versements prévus au a du 1°, au a du 2° et au a du 3° sont prélevés sur la part du produit de la taxe intérieure de consommation sur les produits pétroliers revenant à l'État. Ils font l'objet d'un versement du compte de concours financiers régi par le II de l'article 46 de la loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006. Ils sont répartis, respectivement, conformément aux colonnes A, C et F du tableau ci-dessous. « Les diminutions réalisées en application du b du 1°, du b et du c du 2° et du b du 3° sont imputées sur le produit de la taxe intérieure de consommation sur les produits pétroliers attribué aux départements concernés en application du I du présent article. Elles sont réparties, respectivement, conformément aux colonnes B, D, E et G du tableau suivant :
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 71 -->
 
 <!-- tableau id=p071-t461 pages=71-73 -->
 - **Unité** : (En euros)
@@ -2645,19 +2583,16 @@ I. - L’article 51 de la loi n° 2008-1425 du 27 décembre 2008 de finances pou
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 73 -->
 
 »
 
 C. Au IV, les mots : « de l’extension » sont remplacés par les mots : « du transfert ». II. - La loi n° 2008-1249 du 1er décembre 2008 généralisant le revenu de solidarité active et réformant les politiques d'insertion est ainsi modifiée : A. Le II de l’article 7 est ainsi modifié : 1° Le premier alinéa ainsi rédigé : « Les charges nettes supplémentaires qui résultent pour les départements du transfert de compétence mis en œuvre par la présente loi sont intégralement compensées par l'État dans les conditions fixées par la loi de finances. » ; 2° La première phrase du sixième alinéa est ainsi rédigée : « Cette compensation est ajustée au vu des sommes enregistrées pour chaque département métropolitain dans les comptes des caisses d’allocations familiales et des caisses de la mutualité sociale agricole pour les mois de juin 2009 à novembre 2009 au titre du montant forfaitaire majoré mentionné à l’article L. 262-9 du code de l'action sociale et des familles dans sa rédaction issue de la présente loi, et décaissés par les départements entre juillet et décembre 2009, sous réserve que, pour chaque département, ces sommes ne soient pas inférieures au montant de la moitié des dépenses exposées par l'État en 2008 au titre de l'allocation de parent isolé, nettes des sommes exposées au titre de l'intéressement proportionnel et forfaitaire relevant de l'article L. 524-5 du code de la sécurité sociale dans sa rédaction applicable avant l'entrée en vigueur de la présente loi, constatées au 31 décembre 2008 par le ministre chargé de l'action sociale. » ;
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 3° La première phrase du septième alinéa est ainsi rédigée : « Au titre des années suivantes, la compensation est ajustée de manière définitive au vu des sommes enregistrées pour chaque département dans les comptes des caisses d’allocations familiales et des caisses de la mutualité sociale agricole pour les mois de décembre 2009 à novembre 2010 au titre du montant forfaitaire majoré mentionné à l’article L. 262-9 du code de l'action sociale et des familles dans sa rédaction issue de la présente loi, et décaissés par les départements entre janvier et décembre 2010, sous réserve que, pour chaque département, ces sommes ne soient pas inférieures au montant des dépenses exposées par l'État en 2008 au titre de l'allocation de parent isolé, nettes des sommes exposées au titre de l'intéressement proportionnel et forfaitaire relevant de l'article L. 524-5 du code de la sécurité sociale dans sa rédaction applicable avant l'entrée en vigueur de la présente loi, constatées au 31 décembre 2008 par le ministre chargé de l'action sociale. ». B. Aux troisième et quatrième alinéas du III de l’article 7, les mots : « de l’extension de compétences visée » sont remplacés par les mots : « du transfert de compétence visé ». C. L’article 35 est ainsi modifié : 1° Les cinquième et sixième alinéas du I sont remplacés par quatre alinéas ainsi rédigés : « 3° Le huitième alinéa est ainsi rédigé : « Cette compensation est ajustée au vu des sommes enregistrées pour chaque département d’outre-mer, pour Saint-Barthélemy et pour Saint-Martin, dans les comptes des caisses d’allocations familiales pour les mois de décembre 2010 à novembre 2011 au titre du montant forfaitaire majoré mentionné à l’article L. 262-9 du code de l'action sociale et des familles dans sa rédaction issue de la présente loi, et décaissés par ces mêmes collectivités entre janvier et décembre 2011, sous réserve que, pour chacune de ces collectivités, ces sommes ne soient pas inférieures au montant des dépenses exposées par l'État en 2010 au titre de l'allocation de parent isolé, nettes des sommes exposées au titre de l'intéressement proportionnel et forfaitaire relevant de l'article L. 524-5 du code de la sécurité sociale dans sa rédaction applicable avant l'entrée en vigueur de la présente loi, constatées au 31 décembre 2010 par le ministre chargé de l'action sociale. » ; « 4° Le neuvième alinéa est ainsi rédigé : « Au titre des années suivantes, la compensation est ajustée au vu des sommes enregistrées pour chaque département d’outre-mer, pour Saint-Barthélemy et pour Saint-Martin, dans les comptes des caisses d’allocations familiales pour les mois de décembre 2011 à novembre 2012 au titre du montant forfaitaire majoré mentionné à l’article L. 262-9 du code de l'action sociale et des familles dans sa rédaction issue de la présente loi, et décaissés par ces mêmes collectivités entre janvier et décembre 2012, sous réserve que, pour chacune de ces collectivités, ces sommes ne soient pas inférieures au montant des dépenses exposées par l'État en 2010 au titre de l'allocation de parent isolé, nettes des sommes exposées au titre de l'intéressement proportionnel et forfaitaire relevant de l'article L. 524-5 du code de la sécurité sociale dans sa rédaction applicable avant l'entrée en vigueur de la présente loi, constatées au 31 décembre 2010 par le ministre chargé de l'action sociale. » » ; 2° Les seizième et dix-septième alinéas du I sont remplacés par trois alinéas ainsi rédigés : « c) Les huitième et neuvième alinéas sont ainsi rédigés : « Cette compensation est ajustée au vu des sommes enregistrées pour Saint-Pierre-et-Miquelon dans les comptes de la caisse de prévoyance sociale pour les mois de décembre 2010 à novembre 2011 au titre du montant forfaitaire majoré mentionné à l’article L. 262-9 du code de l'action sociale et des familles dans sa rédaction issue de la présente loi, et décaissés par cette collectivité entre janvier et décembre 2011. « Au titre des années suivantes, la compensation est ajustée au vu des sommes enregistrées pour Saint-Pierre-et-Miquelon dans les comptes de la caisse de prévoyance sociale pour les mois de décembre 2011 à novembre 2012 au titre du montant forfaitaire majoré mentionné à l’article L. 262-9 du code de l'action sociale et des familles dans sa rédaction issue de la présente loi, et décaissés par cette collectivité entre janvier et décembre 2012. » ».
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 75 -->
 
 #### Évaluation préalable de l’article :
 
@@ -2692,7 +2627,6 @@ Les DOM et Saint-Pierre-et-Miquelon se sont quant à eux vus attribuer en LFI 20
 [^11]: 11 Avant l’entrée en vigueur du RSA, les allocataires du RMI et de l’API qui trouvaient un emploi bénéficiaient de dispositifs d’intéressement dont la nature (proportionnelle ou forfaitaire) dépendait de leur temps de travail. Tandis que l’État supportait les dépenses d’intéressement des allocataires de l’API, les départements supportaient les dépenses d’intéressement des allocataires du RMI. Depuis la mise en œuvre du RSA, le fonds national des solidarités actives (FNSA), dont l’État assure l’équilibre financier, supporte la charge de l’ensemble de ces dispositifs d’intéressement sous la forme du RSA « activité ». Par conséquent, la compensation du transfert de l’API aux départements est réalisée après déduction des sommes correspondant à l’ancien intéressement des bénéficiaires de l’API (que les départements continuent à ne pas supporter) ainsi que des sommes correspondant à l’ancien intéressement des bénéficiaire du RMI (charges compensées dans le cadre du transfert du RMI mais que les départements ne supportent plus du fait de la reprise par le FNSA de l’ensemble des dispositifs d’intéressement sous la forme du RSA « activité »).
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ###### 1.3 Problème à résoudre, raisons pour lesquelles les moyens existants sont insuffisants et le cas échéant nécessité de procéder à une nouvelle modification des dispositifs existants
 
@@ -2725,7 +2659,6 @@ Compte tenu de ces dispositions, il est proposé de poursuivre le transfert d’
 Ce faisant, les charges résultant pour les départements et Saint-Pierre-et-Miquelon de ce transfert de compétence sont compensées dans les mêmes conditions que le transfert du RMI.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 77 -->
 
 Cette solution est conforme au principe constitutionnel d’autonomie financière inscrit à l’article 72-2 de la Constitution, qui dispose que « les recettes fiscales et les autres ressources propres des collectivités territoriales représentent, pour chaque catégorie de collectivités, une part déterminante de l’ensemble de leurs ressources ».
 
@@ -2764,7 +2697,6 @@ Il est nécessaire de modifier :
 - l’article 51 de la loi n° 2008-1425 du 27 décembre 2008 de finances pour 2009 ;
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 - les articles 7 et 35 de la loi n° 2008-1249 du 1er décembre 2008 généralisant le revenu de solidarité active et réformant les politiques d’insertion.
 
@@ -2827,7 +2759,6 @@ Toutefois, elle s’inscrit dans le cadre de la mise en œuvre du RSA, qui perme
 La disposition proposée n’a pas d’incidence sur l’environnement.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 79 -->
 
 ###### 4.2 Évaluation des conséquences pour les administrations publiques concernées
 
@@ -2862,7 +2793,6 @@ Le coût pour l’État sera moindre pour 2013 et les années suivantes, puisqu�
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ##### Disposition fiscale :
 
@@ -2903,7 +2833,6 @@ Dans l’attente des données exécutées pour 2012 (outre-mer), le présent art
 - reconduit le droit à compensation de Saint-Pierre-et-Miquelon sur la base d’un montant prévisionnel de dépenses au titre du montant forfaitaire majoré.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 81 -->
 
 ##### 5. Consultations menées
 
@@ -2934,14 +2863,12 @@ Le dispositif proposé ne requiert pas de moyens particuliers pour sa mise en œ
 La compensation des charges résultant de la généralisation du RSA dans les DOM, à Saint-Pierre-et-Miquelon, à Saint-Barthélemy et à Saint-Martin sera réexaminée en 2012 et 2013, sur la base des dépenses exécutées en 2011 et 2012, sous le contrôle de la CCEC, afin d’assurer la meilleure adéquation entre les charges et les ressources transférées, à l’instar du mécanisme de rendez-vous triennal mis en œuvre pour les départements métropolitains.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ### Article 13 : Compensation au département de Mayotte des charges résultant de la mise en oeuvre du revenu de solidarité active (RSA)
 
 I. - Les ressources attribuées au Département de Mayotte à titre de compensation des charges résultant de la création de compétence consécutive à la mise en œuvre progressive, dans ce département, du titre Ier de la loi n° 2008-1249 du 1er décembre 2008 généralisant le revenu de solidarité active et réformant les politiques d'insertion, sont composées d’une part du produit de la taxe intérieure de consommation sur les produits pétroliers. Cette part est obtenue par application d’une fraction de tarif de cette dernière taxe aux quantités de carburants vendues sur l’ensemble du territoire national. Si le produit de la taxe intérieure de consommation sur les produits pétroliers affecté annuellement au département, en application des fractions de tarif qui lui sont attribuées par la loi de finances, représente un montant inférieur à son droit à compensation pour l’année considérée, la différence fait l'objet d'une attribution à due concurrence d'une part du produit de la taxe intérieure de consommation sur les produits pétroliers revenant à l'État. II. - Pour la période comprise entre la date mentionnée au IV et la fin de l’exercice correspondant, la fraction de tarif est calculée de sorte que, appliquée aux quantités de carburants vendues sur l’ensemble du territoire en 2011, elle conduise à un produit égal au montant prévisionnel des dépenses incombant au Département de Mayotte, au titre du montant forfaitaire mentionné au 2° de l’article L. 262-2 du code de l’action sociale et des familles, calculé selon les modalités applicables pendant cette période sur le territoire du Département de Mayotte. Au titre de cette période, la fraction de tarif mentionnée au premier alinéa est fixée par arrêté conjoint du ministre de l’intérieur et du ministre chargé du budget. Elle ne peut être : 1° Inférieure à 0,030 € par hectolitre s’agissant des supercarburants sans plomb et à 0,021 € par hectolitre s’agissant du gazole présentant un point éclair inférieur à 120°C ; 2° Supérieure à 0,041 € par hectolitre s’agissant des supercarburants sans plomb et à 0,029 € par hectolitre s’agissant du gazole présentant un point éclair inférieur à 120°C. Un arrêté est pris en application des dispositions qui précèdent au plus tard deux mois après la date mentionnée au IV. III. - Le II de l’article 46 de la loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006 est ainsi modifié : 1° Au sixième alinéa, les mots : « et des I et III de l'article 51 de la loi n° 2008-1425 du 27 décembre 2008 de finances pour 2009 » sont remplacés par les mots : « , des I et III de l'article 51 de la loi n° 2008-1425 du 27 décembre 2008 de finances pour 2009 et du I de l’article □□ de la loi n° 2011-□□□ du □□ décembre 2011 de finances pour 2012 » ; 2° Au huitième alinéa, après les mots : « revenu de solidarité active » est inséré le mot : « , déterminé ». IV. - Les dispositions des I et II entrent en vigueur dès l’entrée en vigueur des dispositions prises pour l’application à Mayotte du titre Ier de la loi n° 2008-1249 du 1er décembre 2008 généralisant le revenu de solidarité active et réformant les politiques d'insertion.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 83 -->
 
 #### Évaluation préalable de l’article :
 
@@ -2984,7 +2911,6 @@ Le projet d’ordonnance prévoit que la compensation des charges résultant de 
 Cette solution est conforme au principe constitutionnel d’autonomie financière inscrit à l’article 72-2 de la Constitution, qui dispose que « les recettes fiscales et les autres ressources propres des collectivités territoriales représentent, pour chaque catégorie de collectivités, une part déterminante de l’ensemble de leurs ressources ».
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 La compensation par le transfert d’une part du produit de la TIPP a déjà été retenue lors du transfert aux départements du RMI à compter du 1er janvier 2004, puis pour l’ex-API à compter du 1er juin 2009 en métropole et du 1er janvier 2011 dans les DOM.
 
@@ -3025,7 +2951,6 @@ Il est par ailleurs compatible avec le droit européen en vigueur ou en cours d�
 Cet article n’appelle pas de mesure transitoire ; il s’appliquera à Mayotte intégralement dès l’entrée en vigueur de la loi de finances.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 85 -->
 
 ##### 4. Impact de la disposition envisagée
 
@@ -3088,7 +3013,6 @@ Le nombre de foyers potentiellement éligibles se fondent sur deux scénarios :
 - l’hypothèse haute prend comme point de départ les données de l’INSEE pour 2007 : à ces données, après avoir enlevé la population non éligible au RSA en 2007 (dernière année connue), un effet volume a été appliqué afin de déterminer l’évolution démographique entre 2007 et 2012. Il a ensuite fallu soustraire la population étrangère en situation irrégulière vivant sur l’île, exclue a priori de tout bénéfice du RSA. Un critère de ressources a ensuite été appliqué pour déterminer le nombre de foyers potentiellement éligibles. Afin de tenir compte du traitement des épouses de second rang et de leurs enfants, un majorant a été appliqué. Toutes ces hypothèses ont permis d’aboutir dans ce scénario « INSEE » à 18 400 foyers ;
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 - l’hypothèse basse prend comme point de départ le nombre de bénéficiaires des prestations familiales à Mayotte, par définition des foyers avec au moins un enfant. Ainsi, selon la CNAF, 17 273 foyers mahorais percevaient une prestation en décembre 2010. Afin de déterminer le nombre de foyers avec enfants susceptibles d’avoir droit au RSA, il a fallu également appliquer un critère de ressources. Ensuite, le nombre de foyers sans enfant potentiellement éligibles a été ajouté. Dans ce scénario, le nombre de foyers bénéficiaires du RSA s’élève au final à 13 600 foyers.
 
@@ -3125,14 +3049,12 @@ De 2012 à 2015, les modalités de compensation des charges attribuées à Mayot
 A compter de 2015, les modalités de compensation des charges résultant pour Mayotte de la mise en œuvre du revenu de solidarité active seront définies en loi de finances au vu de ses conditions de mise en œuvre. Ces modalités de compensation seront également mises en œuvre sous le contrôle de la CCEC, après avis du comité local.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 87 -->
 
 ### Article 14 : Ajustement de la dotation de compensation de la réforme de la taxe professionnelle (DCRTP) 2012 et 2013 au vu des données définitives de cotisation sur la valeur ajoutée des entreprises (CVAE) liquidée en 2010
 
 I. - En 2012 et 2013, le montant des dotations de compensation de la réforme de la taxe professionnelle, définies au 1 de l’article 78 de la loi n° 2009-1673 du 30 décembre 2009 de finances pour 2010, ainsi que le montant du prélèvement ou du reversement des fonds nationaux de garantie individuelle de ressources, définis au 2 du même article, sont ajustés à hauteur de la fraction de produit de cotisation sur la valeur ajoutée des entreprises déclarée par les entreprises au 30 juin 2011 au titre de 2010 et reversée aux collectivités territoriales et leurs groupements dotés d’une fiscalité propre en 2012 et en 2013. A compter de 2014, les montants de la dotation ainsi que du prélèvement ou du reversement mentionnés à l’alinéa précédent correspondent aux montants perçus ou versés en 2013. II. - Les ajustements des montants de la dotation, du prélèvement ou du reversement mentionnés au I sont notifiés aux collectivités territoriales et à leurs groupements dotés d’une fiscalité propre concomitamment aux éléments notifiés au titre des bases prévisionnelles des impôts directs locaux sur rôles et des produits définitifs de cotisation sur la valeur ajoutée des entreprises en application de l’article 1639 A du code général des impôts. III. - 1° Le montant de l’ajustement mentionné au I, relatif au prélèvement au profit du fonds national de garantie individuelle de ressources, est réparti sur chacun des prélèvements mensuels à opérer sur les avances de fiscalité prévues au II de l’article 46 de la loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006 et restant à verser à la collectivité territoriale ou au groupement doté d’une fiscalité propre, au titre de 2012 et 2013, postérieurement à la notification mentionnée au II ; 2° Le montant des ajustements mentionnés au I, relatifs à la dotation de compensation de la réforme de la taxe professionnelle et au reversement du fonds national de garantie individuelle de ressources, est réparti sur chacune des attributions mensuelles restant à verser à la collectivité territoriale ou au groupement doté d’une fiscalité propre, au titre de 2012 et 2013, postérieurement à la notification mentionnée au II. Si les ajustements prévus au premier alinéa du présent 2° rendent la collectivité territoriale ou le groupement doté d’une fiscalité propre contributeur au fonds national de garantie individuelle de ressources, les avances de fiscalité prévues au II de l’article 46 de la loi du 30 décembre 2005 mentionnée ci-dessus, restant à lui verser postérieurement à la notification du prélèvement au profit de ce fonds, sont ajustées conformément au 1°. Ces avances sont également ajustées à hauteur du montant global des attributions mensuelles versées antérieurement à cette notification.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 #### Évaluation préalable de l’article :
 
@@ -3177,7 +3099,6 @@ En cas d’erreur de déclaration, de dysfonctionnement ou d’incohérence, l�
 Toutefois, en phase d’initialisation du reversement de l’impôt, ce processus de régularisation ne pourra être lancé pour l’échéance de calcul définitif DCRTP/FNGIR programmé pour l’automne 2011. Ainsi, les montants de CVAE 2010 déclarés au 30 juin 2011, mais non territorialisés à cette date, ne seront pas pris en compte dans le calcul individuel de DCRTP/FNGIR des collectivités, alors que leur régularisation postérieure au 1er juillet 2011 ou au 1er janvier 2012 entraînera une territorialisation des produits bruts revenant aux collectivités bénéficiaires respectivement au titre de 2012 et de 2013.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 89 -->
 
 ###### 1.4 Objectifs poursuivis par la réforme (présentation de la logique de l’intervention)
 
@@ -3224,7 +3145,6 @@ L’article comporte des dispositions relatives aux ressources de l’État qui 
 L’article précise les modalités de détermination des montants DCRTP/FNGIR exposées au 1.4 de l’article 78 de la LFI pour 2010.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ###### 3.3. Articulation avec le droit européen en vigueur ou en cours d’élaboration (traités, droit dérivé, jurisprudence, aides d’État)
 
@@ -3279,7 +3199,6 @@ A ce stade, la CVAE 2010, payée au 30 juin 2011 et non territorialisée s’él
 Par ailleurs, d’autres déclarations 2010 pourraient être prochainement exploitées, contribuant ainsi à majorer cette première évaluation.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 91 -->
 
 ##### 5. Consultations menées
 
@@ -3306,7 +3225,6 @@ Le dispositif proposé ne requiert pas de moyens particuliers pour sa mise en œ
 Cette disposition s’applique à la répartition des dotations à compter de 2012.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ### Article 17 : Modification de la quotité du produit de la taxe de l’aviation civile (TAC) affectée au budget annexe « Contrôle et exploitation aériens » (BACEA)
 
@@ -3335,7 +3253,6 @@ La TAC, créée à compter du 1er janvier 1999, est codifiée à l’article 302
 L’article 58 de la loi de finances pour 2009 et l’article 60 de la loi de finances pour 2011, modifiant l’article 45 de la loi de finances pour 2008, ont fixé la répartition des quotités du produit de cette taxe pour les années 2009, 2010, 2011 et suivantes. La répartition suivante est actuellement prévue : 80,32 % pour le BACEA et 19,68 % pour le budget général.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 93 -->
 
 ###### 1.3 Problème à résoudre, raisons pour lesquelles les moyens existants sont insuffisants et le cas échéant nécessité de procéder à une nouvelle modification des dispositifs existants
 
@@ -3386,7 +3303,6 @@ Figurant au nombre des dispositions relatives aux affectations de recettes au se
 Il est nécessaire de modifier l’article 45 de la loi n° 2007-1822 du 24 décembre 2007 de finances pour 2008.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ###### 3.3 Articulation avec le droit européen en vigueur ou en cours d’élaboration (traités, droit dérivé, jurisprudence, aides d’État)
 
@@ -3437,7 +3353,6 @@ Le montant des crédits de personnels correspondant au transfert de 40 ETPT en 2
 La modification de l’article 45 de la loi n° 2007-1822 du 24 décembre 2007 de finances pour 2008 ne requiert pas de consultation obligatoire.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 95 -->
 
 ###### 5.2 Consultations facultatives
 
@@ -3458,7 +3373,6 @@ Le dispositif proposé ne requiert pas de moyens particuliers pour sa mise en œ
 Le dispositif proposé ne requiert pas de moyens particuliers pour son suivi.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ### Article 18 : Financement de nouveaux radars de sécurité routière
 
@@ -3487,7 +3401,6 @@ Ce projet d’article a pour objet d’abonder le programme 751 « Radars » de 
 Ce projet d’article conduit à majorer exceptionnellement pour l’année 2012 le plafond de la section 1 du CAS « Contrôle de la circulation et du stationnement routiers  », de 172 M€ à 192 M€, à condition que les recettes totales des amendes de radars dépassent 457 M€ d’au moins 40 M€. Dans ces conditions, le programme 751, financé par la section 1 du CAS, verrait son niveau de ressources passer de 156 M€ par an à 176 M€ en 2012.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 97 -->
 
 ##### 2. Options possibles et nécessité de légiférer
 
@@ -3528,7 +3441,6 @@ Cette réforme est compatible avec le droit européen en vigueur ou en cours d�
 La réforme s’appliquera à l’entrée en vigueur de la loi de finances. Ne concernant que le circuit budgétaire d’une recette, sans modification des règles de répartition entre les différentes collectivités locales, elle n’a pas d’incidence territoriale.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ##### 4. Impact de la disposition envisagée
 
@@ -3583,14 +3495,12 @@ Cette mesure ne nécessite pas de texte d’application.
 Aucun autre moyen n’est nécessaire à la mise en œuvre de la réforme.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 99 -->
 
 ###### 6.3 Modalités de suivi de la disposition (durée d’application, évaluation)
 
 Aucune modalité spécifique de suivi n’est prévue. Néanmoins, le dispositif sera évalué dans le cadre des documents budgétaires annuels.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ### Article 19 : Aménagement du compte d’affectation spéciale « Services nationaux de transport conventionnés de voyageurs »
 
@@ -3613,7 +3523,6 @@ Le compte d’affectation spéciale (CAS) « Services nationaux de transport con
 - le produit de deux taxes auxquelles sont assujetties les entreprises de transport ferroviaire, la contribution de solidarité territoriale (CST) assise sur le chiffre d’affaires des activités de transport ferroviaire de voyageurs non conventionnées effectuées entre deux gares du réseau ferré national, et la taxe sur le résultat des entreprises ferroviaires (TREF) acquittée par les seules entreprises redevables de la CST pour autant que celle-ci soit assise sur un montant supérieur à 300 M€.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 101 -->
 
 En 2011, l’équilibre en emplois et ressources du compte d’affectation spéciale devrait s’élever à 210 M€, les ressources se répartissant de la façon suivante : 35 M€ de TAT, 100 M€ de CST et 75 M€ de TREF. Le taux de la CST en 2011 a été fixé à 2,279 % par arrêté en date du 13 avril 2011. Le taux de la TREF en 2011 a été fixé à 13 % par arrêté en date du 29 juillet 2011.
 
@@ -3642,7 +3551,6 @@ Il s’agit par ailleurs d’élargir le champ des dépenses pouvant être finan
 - s’agissant de l'exploitation des services nationaux de transport de voyageurs conventionnés par l'État, il s’agit de s’assurer de la qualité de service perçue par les passagers par le biais d’enquêtes complémentaires à celles réalisées par la SNCF, de pouvoir préciser les besoins de transport et enfin d’appuyer l’État dans la conduite des négociations financières des avenants à la convention signée le 14 décembre 2010 ;
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 - concernant le financement du matériel roulant des services nationaux de transport de voyageurs conventionnés par l'État, des compétences spécifiques doivent permettre à l’État de retenir les choix industriels, juridiques et budgétaires propres à protéger au mieux ses intérêts sur le long terme.
 
@@ -3689,7 +3597,6 @@ La deuxième option consisterait à augmenter le produit de la CST, celui-ci pas
 La troisième option nécessite également une modification de la loi :
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 103 -->
 
 - soit pour modifier la clé de répartition de la TAT à produit constant, ce qui conduirait dans ce cas à grever les sources de financement de l’Agence de financement des infrastructures de transport de France (AFITF), affectataire du solde du produit de la TAT ;
 
@@ -3724,7 +3631,6 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 Il est compatible avec le droit européen en vigueur ou en cours d’élaboration. Il est en particulier conforme au règlement (CE) n° 1370/2007 du 23 octobre 2007 relatif aux services publics de transport de voyageurs par chemin de fer et par route (règlement dit « Obligations de service public »).
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ###### 3.4 Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
@@ -3759,7 +3665,6 @@ L’attractivité des trains d’équilibre du territoire est déterminante pour
 En confortant le financement des TET et l’exercice par l’État de ses nouvelles responsabilités d’autorité organisatrice, les mesures proposées participent donc à la politique de report modal menée par le Gouvernement dans le but de réduire les émissions de gaz à effet de serre.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 105 -->
 
 ###### 4.2 Évaluation des conséquences pour les administrations publiques concernées
 
@@ -3813,7 +3718,6 @@ Le coût unitaire des redevances de circulation fixées par RFF évolue de 1,88 
 Sur la base du volume annuel actuellement réalisé par les TET (42 millions de trains kilomètres), l’augmentation du barème de redevance de circulation se traduit par une augmentation de charges de 69,72 M€.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ##### 5. Consultations menées
 
@@ -3840,7 +3744,6 @@ Un avenant à la convention relative à l’exploitation des trains d’équilib
 L’évaluation du dispositif interviendra dans le cadre des objectifs et indicateurs de performance associés au CAS « Services nationaux de transport conventionnés de voyageurs ».
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 107 -->
 
 ### Article 20 : Création du compte de commerce « Renouvellement des concessions hydroélectriques »
 
@@ -3859,7 +3762,6 @@ Le décret n° 2008-1009 du 26 septembre 2008, en modifiant le décret n° 94-89
 Le 22 avril 2010, le ministre d'État, ministre de l'écologie, de l'énergie, du développement durable et de la mer, en charge des technologies vertes et des négociations sur le climat, a annoncé le périmètre précis de la mise en concurrence à venir d'une cinquantaine d'installations hydroélectriques de pointe. En tout, dix nouvelles concessions (5 300 MW) seront ainsi attribuées d’ici 2015, soit 20 % de la puissance hydroélectrique installée en France.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 Ce renouvellement des concessions hydroélectriques par mise en concurrence représente un enjeu important pour l’État, qui recourt à des conseils notamment dans les domaines technique, juridique et financier. En outre, pour optimiser le contour et améliorer la cohérence géographique des concessions soumises à renouvellement, la décision a été prise, moyennant le versement d’indemnités aux concessionnaires sortants, d’anticiper l'échéance de certains contrats de concession.
 
@@ -3894,7 +3796,6 @@ Deux orientations de principe sont possibles :
 Les dépenses mentionnées à l’article L. 521-17 du code de l’énergie (remboursements aux concessionnaires sortants et frais de procédure) sont indissociables des opérations de renouvellement des concessions hydroélectriques et visent ainsi à optimiser la valorisation du domaine de l’État, ce qui leur confère un caractère industriel et commercial. Par ailleurs, ces opérations de valorisation sont menées à titre accessoire par les services du ministère de l’énergie. Il en résulte que la seconde option est bien ouverte aux termes de l’article 22 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 109 -->
 
 ###### 2.2 Description des avantages/inconvénients des différentes options
 
@@ -3933,7 +3834,6 @@ Cet article n’appelle pas de modalités particulières d’application dans le
 La mise en concurrence des concessions hydroélectriques permettra de dynamiser la concurrence dans le secteur de l’électricité, tout en valorisant le patrimoine de l’État que constituent les ouvrages hydroélectriques concédés. La disposition envisagée contribue au lancement de cette procédure.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ###### 4.1.2 Coûts et bénéfices financiers pour chaque catégorie de personnes physiques et morales concernée
 
@@ -3984,7 +3884,6 @@ Aucune consultation facultative n’a été menée.
 Il n’est prévu aucun texte d’application de cette disposition.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 111 -->
 
 ###### 6.2 Le cas échéant, moyens autres que budgétaires et juridiques nécessaires à la mise en place du dispositif proposé (formalités administratives, évolution de l’organisation administrative, …)
 
@@ -3995,7 +3894,6 @@ La mise en place du dispositif ne nécessite pas de moyens autres que budgétair
 Le dispositif prévu par cet article entrera en vigueur pour une durée indéterminée.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ### Article 21 : Suppression de deux dispositifs d’avances du compte de concours financiers « Prêts et avances à des particuliers ou à des organismes privés »
 
@@ -4026,7 +3924,6 @@ Ce dernier regroupe deux sections :
 Les dispositifs juridiques qui fondent les avances pour l’acquisition de moyens de transport sont :
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 113 -->
 
 - l’article 79 de la loi n° 47-1465 du 4 août 1947 relative à certaines dispositions d’ordre financier ;
 
@@ -4073,7 +3970,6 @@ La suppression de l’ensemble des avances portées par le programme 861 ne peut
 Ainsi, la troisième option apparaît comme la solution la plus opérante.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ###### 2.3 Raisons ayant présidé au choix de l’option proposée
 
@@ -4126,7 +4022,6 @@ Cet article n’appelle pas de mesure transitoire ; il s’appliquera intégrale
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 115 -->
 
 ##### 4. Impact de la disposition envisagée
 
@@ -4183,7 +4078,6 @@ Aucun autre moyen ne sera mobilisé.
 Le dispositif prévu par cet article entrera en vigueur définitivement et n’implique pas de mesures de suivi ou d’évaluation.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ### Article 22 : Mesures relatives au compte de concours financiers « Avances à l’audiovisuel public »
 
@@ -4218,7 +4112,6 @@ Les dispositions relatives à la contribution à l’audiovisuel public figurent
 Chaque année, un article de loi de finances doit être adopté afin d’une part d’actualiser le VI de l’article 46 de la loi de finances pour 2006 et, d’autre part, de préciser les montants prévisionnels d’encaissements de contribution à l’audiovisuel public et de prise en charge des dégrèvements par le budget de l’État.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 117 -->
 
 ###### 1.4 Objectifs poursuivis par la réforme (présentation de la logique de l’intervention)
 
@@ -4267,7 +4160,6 @@ Il est par ailleurs compatible avec le droit européen en vigueur ou en cours d�
 Cet article n’appelle pas de mesure transitoire ; il s’appliquera intégralement dès l’entrée en vigueur de la loi de finances.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 Compte tenu de sa nature, la mesure proposée ne nécessite pas d’adaptation outre-mer.
 
@@ -4332,7 +4224,6 @@ La disposition proposée n’a pas d’incidence sur l’emploi public et la cha
 La prévision des encaissements nets de la contribution à l’audiovisuel public prend en compte :
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 119 -->
 
 - une progression du nombre de foyers assujettis de 1,3 %, soit une progression de 343 715 foyers ;
 
@@ -4369,7 +4260,6 @@ Le dispositif proposé ne requiert pas de moyens particuliers pour sa mise en œ
 Le dispositif prévu par cet article s’applique à la seule année 2012.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ### Article 23 : Prorogation de dégrèvement de contribution à l’audiovisuel public
 
@@ -4404,7 +4294,6 @@ L’article 58 de la loi n° 2009-1673 du 30 décembre 2009 de finances pour 201
 Enfin, l’article 69 de la loi n° 2010-1657 du 29 décembre 2010 de finances pour 2011 a prorogé pour la seule année 2011 ce dégrèvement total pour cette catégorie de population.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 121 -->
 
 ###### 1.3 Problème à résoudre, raisons pour lesquelles les moyens existants sont insuffisants et le cas échéant nécessité de procéder à une nouvelle modification des dispositifs existants
 
@@ -4451,7 +4340,6 @@ Il est par ailleurs compatible avec le droit européen.
 Cet article n’appelle pas de mesure transitoire ; il s’appliquera intégralement dès l’entrée en vigueur de la loi de finances.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 Les mesures proposées ne nécessitent pas d’adaptation dans les départements d’outre-mer. Elles ne s’appliquent pas dans les collectivités régies par l'article 74 de la Constitution et en Nouvelle-Calédonie, qui continueront à fixer les dispositions applicables à leur territoire.
 
@@ -4502,7 +4390,6 @@ Le nombre de bénéficiaires de la disposition est évalué à 425 000 foyers po
 La disposition proposée n’a pas d’incidence sur l’environnement.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 123 -->
 
 ###### 4.2 Évaluation des conséquences pour les administrations publiques concernées
 
@@ -4558,7 +4445,6 @@ Aucune consultation spécifique n’a été menée.
 Aucun texte réglementaire d’application n’est nécessaire.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ###### 6.2 Le cas échéant, moyens autres que budgétaires et juridiques nécessaires à la mise en place du dispositif proposé (formalités administratives, évolution de l’organisation administrative, …)
 
@@ -4569,7 +4455,6 @@ La direction générale des finances publiques émettra une instruction fiscale 
 La disposition est valable pour la seule année 2012.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 125 -->
 
 ### Article 24 : Redevance relative aux contrôles renforcés à l’importation des denrées alimentaires d’origine non animale
 
@@ -4594,7 +4479,6 @@ Les contrôles sont réalisés en application :
 Le coût des contrôles est pris en charge par le budget de l’État.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ###### 1.3 Problème à résoudre, raisons pour lesquelles les moyens existants sont insuffisants et le cas échéant nécessité de procéder à une nouvelle modification des dispositifs existants
 
@@ -4637,7 +4521,6 @@ Il est nécessaire de créer un article 285 octies dans le code des douanes.
 Cet article découle de la mise en application de l’article 14 du règlement (CE) n° 669/2009.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 127 -->
 
 ###### 3.4 Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
@@ -4696,7 +4579,6 @@ Pour 2011, les coûts liés à ces contrôles sont estimés à 240 k€, du fait
 Le montant de la redevance sera fixé par arrêté à un niveau permettant de couvrir l’intégralité des coûts des contrôles. Son produit final dépendra néanmoins de la dynamique des importations et de l’évolution des priorités de contrôle, la liste des denrées concernées et la nature des contrôles étant revues tous les trimestres.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ###### 4.2.2 Incidences sur l’emploi public et la charge administrative
 
@@ -4727,14 +4609,12 @@ Le dispositif proposé ne requiert pas de moyens particuliers pour sa mise en œ
 Les actions correctives mises en œuvre feront l’objet d’un suivi particulier par l’OAV.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 129 -->
 
 ### Article 25 : Perception de redevances sanitaires liées à la certification des animaux et des végétaux
 
 I. - L’article L. 236-2 du code rural et de la pêche maritime est ainsi modifié : 1° Au quatrième alinéa, les mots : « du contrôle nécessaire à l’établissement » sont remplacés par les mots : « des opérations nécessaires à la délivrance » ; 2° Les cinquième et sixième alinéas sont ainsi rédigés : « La redevance équivaut au coût des opérations de contrôles nécessaires à la délivrance des certificats et autres documents émis par les vétérinaires mentionnés à l’article L. 236-2-1 ainsi qu'au coût d'établissement et de délivrance de ces certificats et documents, sur la base d’un prix fondé sur un forfait visite (V), et modéré en fonction du nombre de certificats émis et du nombre d’animaux ou de lots inspectés. Elle correspond à la formule suivante : « R = V + x * nombre de certificats + y * nombre d’animaux ou de lots. 3° Après le sixième alinéa, il est inséré un septième alinéa ainsi rédigé : « Le montant de V ne peut excéder 60 euros. » ; 4° Au neuvième alinéa, le mot : « délivrance » est remplacé par les mots : « réalisation des contrôles nécessaires à l’établissement » ; 5° Après le dixième alinéa, il est inséré un alinéa ainsi rédigé : « Le produit de la redevance est affecté à l’Établissement national des produits de l’agriculture et de la mer mentionné à l’article L. 621-1 du code.  » 6° Au dernier alinéa, la seconde phrase est ainsi rédigée : « Un arrêté conjoint des ministres chargés de l'agriculture et du budget fixe les tarifs de la redevance en fonction de la nature des marchandises mentionnées au deuxième alinéa du présent article et, le cas échéant, en fonction des espèces animales. » II. - Après l’article L. 251-17 du même code, il est inséré un article L. 251-17-1 ainsi rédigé : « Art. L. 251-17-1. - La délivrance de documents administratifs et la mise en œuvre des contrôles liés à la circulation intracommunautaire et à l’exportation vers des pays extérieurs à l’Union européenne des végétaux, produits végétaux et autres objets mentionnés à l’article L. 201-2, et réalisés par les agents mentionnés à l’article L. 250-2 ou par les groupements de défense contre les organismes nuisibles mentionnés aux articles L. 252-1 à L. 252-5, donnent lieu au paiement à l’État d'une redevance. « La redevance est calculée à partir d’un montant de base N de 15 euros. « Toute délivrance d’un document administratif en vue de l’exportation vers des pays extérieurs à l’Union européenne des produits mentionnés au premier alinéa donne lieu au paiement d'une redevance équivalente à N. La délivrance des documents administratifs aux fins d’introduction de ces produits dans la circulation intracommunautaire donne lieu au paiement d'une redevance annuelle équivalente à N. « Toute opération de contrôle physique au lieu de production ou de détention de végétaux, produits végétaux et autres objets donne lieu au paiement d’une redevance calculée sur la base du montant de base N, affecté d’un coefficient variant de 1 à 5 en fonction de la nature et de l’importance des contrôles selon la nature des végétaux, produits végétaux et autres objets contrôlés. Le montant de redevance ainsi obtenu varie lui-même en fonction du volume et des quantités de produits mis en circulation ou expédiés, dans la limite d’un plafond global, par contrôle, de 100 N. « Le montant de la redevance applicable dans chaque cas est déterminé par une grille de tarification fixée par arrêté du ministre chargé de l’agriculture. Cette grille peut inclure, le cas échéant, des modalités de tarification dégressives lorsque sont réalisés des contrôles en grand nombre, portant sur des quantités ou volumes importants de produits.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 « Le cas échéant, une redevance forfaitaire équivalente à trois N est due afin de couvrir les frais d’examens ou d’analyses de laboratoire réalisés dans le cadre de ces contrôles par le laboratoire national de référence ou par un laboratoire agréé, conformément à l’article L. 202-1 du code, dans le domaine de la santé des végétaux. « La redevance est due par l’opérateur en charge des végétaux, produits végétaux et autres objets mis en circulation ou expédiés. Elle est solidairement due par son représentant lorsque celui-ci agit dans le cadre d'un mandat de représentation indirecte. « La redevance est constatée, recouvrée et contrôlée suivant les mêmes règles, sous les mêmes garanties, privilèges et sanctions qu’en matière de taxe sur la valeur ajoutée. Les réclamations sont présentées, instruites et jugées selon les règles applicables à cette même taxe. « Un décret fixe les conditions d’acquittement de la redevance. » III. - Après le premier alinéa de l’article L. 236-4 du même code, il est inséré un alinéa ainsi rédigé : « Dans le cas où, en application de dispositions réglementaires ou de mesures prises par le ministre chargé de l'agriculture, les contrôles mentionnés au premier alinéa ne peuvent être réalisés en poste d'inspection frontalier, des contrôles de même nature sont réalisés au lieu de destination finale des marchandises aux frais des importateurs. ». IV. - Le présent article entre en vigueur au 1er janvier 2012.
 
@@ -4763,7 +4643,6 @@ Le produit de la redevance phytosanitaire relative à la circulation intracommun
 Les dispositions actuelles du code rural et de la pêche maritime font peser sur l’importateur le coût du contrôle à l’importation réalisé au moment de l’entrée de la marchandise sur le territoire national (article L. 236-4 du code rural et de la pêche maritime). De même, les frais inhérents à des mesures sanctionnant une non-conformité aux conditions d’importation sont à la charge de l’importateur, en application des articles L. 236-9 et L. 236-10 du même code.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 131 -->
 
 Ces dispositions et l’acquittement par les importateurs des frais induits par les opérations d’importation ne valent toutefois pas pour les mesures spécifiques à destination, justifiées par une obligation réglementaire. En conséquence, le financement de ces mesures spécifiques à destination (prélèvements et analyses en laboratoire), nécessaires à la mise en libre pratique vétérinaire des marchandises, est supporté par l’État. A titre d’exemple, les essaims d’abeilles doivent faire l’objet, en application de la réglementation européenne en vigueur (article 13 du règlement (UE) n° 206/2010 du 12 mars 2010), de contrôles sur le lieu de destination finale, lesquels sont actuellement pris en charge par les services de l’État.
 
@@ -4798,7 +4677,6 @@ En outre, la rédaction actuelle de l'article L. 236-2 du code rural et de la p�
 Il convient de déterminer un nouveau cadre légal et réglementaire prévoyant le champ, le montant et les modalités d’acquittement de ces redevances. La déclinaison d’un cadre normatif doit nécessairement intervenir au niveau national, dans la mesure où la réglementation de l’Union européenne ne prévoit pas à ce jour d’encadrement particulier pour ces « redevances », à l’inverse des dispositions européennes (transposées en droit français) relatives aux contrôles phytosanitaires réalisés à l’import (la directive 2000/29/CE et l’article L. 251-17 du code rural et de la pêche maritime encadrent juridiquement la perception d’une redevance phytosanitaire à l’importation de végétaux, produits et matières susceptibles d’introduire en France des organismes nuisibles).
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ###### 1.3.3 Imputation des frais liés aux mesures spécifiques à destination
 
@@ -4845,7 +4723,6 @@ Une première question concernait le périmètre de la mesure, avec deux options
 La seule alternative à la création d’une base législative consisterait à supprimer la redevance, ce qui ferait peser la totalité du coût des contrôles à la charge de l’État.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 133 -->
 
 ###### 2.1.3 Imputation des frais liés aux mesures spécifiques à destination
 
@@ -4886,7 +4763,6 @@ Le choix d’un périmètre large est la solution qui répond le mieux au double
 La proposition d’une affectation du produit de la redevance à FranceAgriMer permet de garantir un financement pérenne de la réforme. Le choix de cet opérateur a été fait sur la base des arguments suivants :
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 - parmi les missions de l’établissement, telles que définies à l’article L. 621-3 du code rural et de la pêche maritime, figure celle de renforcer l’efficacité économique des filières, en contribuant notamment à la mise en place d’une politique de développement durable et de qualité. Dans le cadre de cette activité, l’établissement peut concourir à la mise en œuvre de missions tendant à prévenir les maladies des animaux et des végétaux et à assurer la qualité sanitaire des aliments. La certification sanitaire des animaux et de leurs produits participe de cet objectif ;
 
@@ -4931,7 +4807,6 @@ La réglementation de l’Union européenne ne prévoit à ce jour aucun encadre
 La prise en charge par les importateurs des frais des mesures spécifiques à destination ne fait pas l’objet d’une réglementation communautaire transversale. En revanche, elle est inscrite dans certaines réglementations sectorielles (par exemple sur les oiseaux de volière).
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 135 -->
 
 ###### 3.4 Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
@@ -4990,7 +4865,6 @@ S’agissant des échanges intracommunautaires, l’application de la redevance 
 - la participation des vétérinaires certificateurs dans les opérations de certification (visites sanitaires et établissement des certificats) dans 80 % des cas dans la filière bovine et 50 % dans les autres filières (ovine/caprine, porcine,…), ainsi que la réalisation par ces mêmes vétérinaires de 20 % des visites sanitaires dans la filière bovine et de 50 % dans les autres filières.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 Le produit de la redevance perçue auprès des opérateurs est affecté à FranceAgriMer, opérateur sous tutelle du ministère chargé de l’agriculture.
 
@@ -5045,7 +4919,6 @@ Le transfert de prise en charge des frais des mesures spécifiques à destinatio
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 137 -->
 
 ###### 4.2.2 Incidences sur l’emploi public et la charge administrative
 
@@ -5096,7 +4969,6 @@ Les textes d’application suivants seront nécessaires à l’entrée en vigueu
 La mise en place du dispositif ne nécessitera pas de textes réglementaires.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ###### 6.2 Le cas échéant, moyens autres que budgétaires et juridiques nécessaires à la mise en place du dispositif proposé (formalités administratives, évolution de l’organisation administrative, …)
 
@@ -5119,7 +4991,6 @@ Le dispositif proposé devrait faire l’objet d’une communication auprès des
 Aucune évaluation spécifique n’est prévue à ce stade.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 139 -->
 
 ### Article 26 : Affectation à l’État d’une partie de la taxe sur la valeur ajoutée brute collectée par les fabricants de lunettes, dans le cadre de la budgétisation du financement de l’Agence française de sécurité sanitaire des produits de santé (AFSSAPS)
 
@@ -5162,7 +5033,6 @@ Le Centre de gestion des essais de produits de santé, constitué en GIP (CENGEP
 Les comités de protection des personnes mentionnés à l’article L. 1123-1 du code de la santé publique sont financés par l’affectation d’une partie du rendement de trois taxes recouvrées par l’AFSSAPS : la taxe annuelle sur les médicaments, la taxe annuelle sur les dispositifs médicaux et la taxe annuelle sur les dispositifs médicaux de diagnostic in vitro, prévue respectivement aux articles, L. 5121-17, L. 5211-5-2 et L. 5221-7 du code de la santé publique.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 Les fractions de TVA affectées à la CNAMTS sont mentionnées à l’article L. 241-2 du code de la sécurité sociale.
 
@@ -5209,7 +5079,6 @@ Il convient également d’abroger l’article 23 de la LFR pour 2005.
 Enfin, il convient de prévoir le remplacement du financement actuel des CPP par une dotation de l’Etat. L’abrogation des dispositions régissant actuellement le financement de ces structures sera réalisée en PLFSS pour 2012 dans le cadre de la refonte du système des taxes et redevances actuellement affectées à l’AFSSAPS.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 141 -->
 
 ###### 3.3 Articulation avec le droit européen en vigueur ou en cours d’élaboration (traités, droit dérivé, jurisprudence, aides d’État)
 
@@ -5264,7 +5133,6 @@ Le montant de la TVA sectorielle a été estimé sur la base des données de la 
 Les modifications proposées ne requièrent pas de consultation obligatoire.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ###### 5.2 Consultations facultatives
 
@@ -5285,7 +5153,6 @@ Une instruction de la direction générale des finances publiques sera publiée 
 Cette disposition est pérenne.  Les SCSP de l’AFSSAPS, des CPP et du CENGEPS seront retracées dans les documents budgétaires annuels.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 143 -->
 
 ### Article 27 : Transfert à Pôle Emploi de la gestion des indus des allocations de solidarité
 
@@ -5300,7 +5167,6 @@ Le code du travail est ainsi modifié : 1° La section 4 du chapitre VI du titre
 Les prestations versées par Pôle emploi donnent régulièrement lieu à des « trop-perçus », dont il est nécessaire d’obtenir le remboursement de la part des bénéficiaires.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 Or, les mécanismes de recouvrement des indus relatifs aux prestations de Pôle emploi ne sont pas satisfaisants :
 
@@ -5331,7 +5197,6 @@ Les objectifs de la réforme sont de simplifier et de rendre plus efficace globa
 Elle permettra à Pôle emploi d’organiser de façon plus homogène et plus rationnelle ses procédures de recouvrement.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 145 -->
 
 Elle permettra en outre aux services de l’État de ne plus intervenir dans le cadre de mécanismes auxquels ils n’apportent qu’une valeur ajoutée très limitée.
 
@@ -5378,7 +5243,6 @@ Plusieurs modifications sont à apporter au code du travail :
 - modification de l’article L. 5412-2 : pas de disposition réglementaire d’application.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ###### 3.3 Articulation avec le droit européen en vigueur ou en cours d’élaboration (traités, droit dérivé, jurisprudence, aides d’État)
 
@@ -5429,7 +5293,6 @@ La mesure permet en outre d’alléger les coûts de gestion du recouvrement des
 La mesure n’a pas d’incidence sociale directe, à l’exception de l’impact sur le marché du travail que pourrait avoir la mise en œuvre de la possibilité nouvellement introduite à l’article L. 5412-2 du code du travail.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 147 -->
 
 ###### 4.1.4 Incidences environnementales
 
@@ -5483,7 +5346,6 @@ Pôle emploi, l’Unédic et le Fonds de solidarité ont été consultés.
 La mise en œuvre des articles L. 5312-12-2 à L. 5312-12-4 nécessitera un décret en Conseil d’Etat, notamment afin de fixer les modalités de délivrance de la contrainte (mises en demeure, mentions sur la contrainte, etc.) et de l'opposition formée à la contrainte, ainsi que les conditions de récupération des indus par retenues sur les allocations à échoir et les conditions de remise de dette ou d’abandon de créance par Pôle emploi (seuils, proportion...).
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ###### 6.2 Le cas échéant, moyens autres que budgétaires et juridiques nécessaires à la mise en place du dispositif proposé (formalités administratives, évolution de l’organisation administrative, …)
 
@@ -5498,14 +5360,12 @@ Le dispositif prévu par cet article entrera en vigueur pour une durée indéter
 L’évaluation du dispositif interviendra dans le cadre des objectifs et indicateurs de performance de Pôle emploi.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 149 -->
 
 ### Article 28 : Modification des taxes perçues par l’Office français de l’immigration et de l’intégration (OFII)
 
 I. - L’article L. 311-13 du code de l’entrée et du séjour des étrangers et du droit d’asile est ainsi modifié : A. Le A est modifié comme suit : 1° A la première phrase du premier alinéa les mots : « , au profit de l’Office français de l’immigration et de l’intégration, » sont supprimés ; 2° A la fin de la deuxième phrase du premier alinéa : a) Les mots : « , du 3° de l’article L. 314-11, » sont remplacés par les mots : « et du 3° de l’article L. 314-11. » ; b) Les mots : « , ainsi que la carte de séjour portant la mention « salarié » ou « salarié en mission » prévue aux 1° et 5° de l'article L. 313-10. » sont supprimés ; 3° A la deuxième phrase du second alinéa : a) Le mot : « délivrance » est remplacé par le mot : « demande » ; b) Les mots : « , au profit de l'Agence nationale de l'accueil des étrangers et des migrations ou de l'établissement public appelé à lui succéder, » sont supprimés ; 4° Le second alinéa est complété par cette phrase : « La taxe ainsi perçue n’est pas remboursée en cas de rejet de la demande d'un visa de long séjour. » B. Le B est modifié comme suit : 1° Les mots : « , au profit de l’Office français de l’immigration et de l’intégration, » sont supprimés ; 2° Il est complété par un nouvel alinéa ainsi rédigé : « L’étranger titulaire de la carte de séjour portant la mention « étudiant » ou « stagiaire » qui se voit délivrer une carte de séjour à un autre titre acquitte le montant de la taxe prévue pour la délivrance d’un premier titre de séjour, prévue au A. » C. Au C, les mots : « , au profit de l’Office français de l’immigration et de l’intégration, » sont supprimés. D. Le premier alinéa du D est ainsi modifié : 1° Les mots : « , au profit de l’Office français de l’immigration et de l’intégration, » sont supprimés ; 2° Les mots : « 220 euros. » sont remplacés par les mots : « 340 euros, dont 110 euros, non remboursables, sont perçus lors de la demande de titre. » ; E. Le E est ainsi modifié : 1° Les mots : « d'un modèle spécial à l'Office français de l'immigration et de l'intégration » sont supprimés ; 2° Il est ajouté une seconde phrase ainsi rédigée : « Le produit de ces taxes est affecté à l’Office français de l’immigration et de l’intégration dans la limite de 122 millions d’euros. » II. - A l’article L. 311-14 du même code, après le mot : « applicable » sont insérés les mots : « , selon les cas, à la demande, ». III. - Au deuxième alinéa de l'article L. 626-1 du même code, les mots : « l'article L. 364-3 » et « l'article L. 364-10 » sont remplacés respectivement par les mots : « l'article L. 8256-2 » et « les articles L. 8256-7 et L. 8256-8 ». IV. - Le code du travail est ainsi modifié : A. Après l’article L. 8271-1-2, il est inséré un article L. 8271-1-3 ainsi rédigé :
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 « Art. L. 8271-1-3. - Pour la mise en œuvre des dispositions de l’article L. 8272-1, le représentant de l'État dans le département reçoit copie des procès-verbaux relevant les infractions constitutives de travail illégal constatées par les agents de contrôle mentionnés à l’article L. 8271-1-2. » B. L'article L. 8271-17 est complété par un alinéa ainsi rédigé : « Afin de permettre la liquidation de la contribution spéciale mentionnée à l'article L. 8253-1 et de la contribution mentionnée à l'article L. 626-1 du code de l'entrée et du séjour des étrangers et du droit d'asile, le directeur général de l’Office français de l’immigration et de l’intégration reçoit des agents mentionnés au premier alinéa, une copie des procès-verbaux relatifs à ces infractions. » V. - Un décret fixe les modalités d'application du 3° et du 4° du A du I. VI. - Les I à III sont applicables à Saint-Barthélemy et Saint-Martin.
 
@@ -5549,7 +5409,6 @@ I. - L’article L. 311-13 du code de l’entrée et du séjour des étrangers e
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 151 -->
 
 ###### 1.2 Description des dispositifs juridiques en vigueur et date de leur dernière modification
 
@@ -5572,7 +5431,6 @@ Le régime fiscal mis en place par les articles L. 311-13 et suivants du CESEDA 
 - les salariés et salariés en mission acquittent au titre de la délivrance de leur premier titre de séjour une taxe de 70 €, contre 340 € dans le droit commun. Cette incitation à l’immigration professionnelle n’est pas cohérente dès lors que, étant salariés, ces demandeurs disposent en principe de ressources leur permettant d’acquitter un droit de timbre plus élevé ;
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 - les taxes sur les titres de séjour sont exclusivement assises sur la délivrance, et non sur la demande initiale. Il en est de même du droit de visa de régularisation de 220 € acquitté en préfecture en cas de délivrance de titre après une entrée ou un séjour irréguliers ;
 
@@ -5613,7 +5471,6 @@ Les mesures proposées vont dans le sens d’une responsabilisation accrue des d
 Les différentes mesures proposées forment un ensemble cohérent, de nature à responsabiliser les demandeurs. Ces mesures s’inscrivent dans la lignée de celles mises en œuvre par d’autres pays comparables en termes de flux migratoires.
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 153 -->
 
 ##### 3. Dispositif juridique
 
@@ -5662,7 +5519,6 @@ L’absence d’application dans certaines collectivités d’outre-mer tient au
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 <!-- tableau id=p154-t142 pages=154 -->
 - **Titre** : Application éventuelle dans les collectivités d’outre-mer :
@@ -5725,7 +5581,6 @@ Les mesures proposées se traduiront par des recettes supplémentaires évaluée
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 155 -->
 
 ###### Total recettes supplémentaires 16 605 861 13 532 815
 
@@ -5782,7 +5637,6 @@ Les mesures proposées nécessiteront :
 - l’adaptation de l’application informatique des visas qui traite des taxes ;
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 - une information générale des demandeurs de titre, sur les sites internet et dans les lieux de réception, sur le fait que la taxe est désormais acquittée lors de la primo-demande de titre et n’est pas remboursée en cas de refus ;
 
@@ -5793,7 +5647,6 @@ Les mesures proposées nécessiteront :
 L’effet des réformes sur le taux de refus de VLS-TS et de régularisation sera suivi dans les consulats et les préfectures.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 157 -->
 
 ### Article 29 : Affectation d’une partie du produit de la vente des biens confisqués à l’Agence de gestion et de recouvrement des avoirs saisis et confisqués (AGRASC)
 
@@ -5824,7 +5677,6 @@ Ses ressources sont les suivantes :
 - le produit des dons et legs.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ###### 1.2 Description des dispositifs juridiques en vigueur et date de leur dernière modification
 
@@ -5867,7 +5719,6 @@ Le produit du placement des sommes saisies ou acquises par la gestion des avoirs
 L’affectation d’une partie du produit de la vente des biens confisqués permet en revanche d’en financer le besoin en 2012. En outre, ce dispositif d’autofinancement constitue une incitation à la mise en place d’une gestion efficace des biens saisis et confisqués, ce qui présente un avantage par rapport au versement de subventions.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 159 -->
 
 A titre de comparaison, ce dispositif de financement par prélèvement d’une partie du produit des ventes est déjà en place au Canada, dans le cadre de la Direction de la gestion des biens saisis (DGBS), modèle ayant inspiré une partie de la loi du 9 juillet 2010.
 
@@ -5912,7 +5763,6 @@ L’article 18 prévoit que la loi du 9 juillet 2010 est applicable dans les îl
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 <!-- tableau id=p160-t125 pages=160 -->
 - **Titre** : Application éventuelle dans les collectivités d’outre-mer :
@@ -5977,7 +5827,6 @@ Le besoin de financement de 1,8 M€ correspond à :
 - des charges liées à l’activité de l’agence (frais inhérents à la gestion des biens confiés à l’Agence) de 0,3 M€.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 161 -->
 
 ##### 5. Consultations menées
 
@@ -6006,7 +5855,6 @@ La disposition est valable pour la seule année 2012. Le montant de l’affectat
 Le suivi de la mesure sera réalisé dans le cadre de la représentation de l’État au conseil d’administration de l’agence.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ### Article 37 : Plafonds des emplois des opérateurs de l’État
 
@@ -6105,7 +5953,6 @@ Le suivi de la mesure sera réalisé dans le cadre de la représentation de l’
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 163 -->
 
 #### Évaluation préalable de l’article :
 
@@ -6124,7 +5971,6 @@ Le plafond des autorisations couvre l’ensemble des emplois rémunérés par le
 - un financement intégral par des ressources propres résultant d’un acte contractuel entre le financeur et l’opérateur (contrats de recherche ou de développement, conventions de projets, commandes particulières…). Lorsque les ressources propres issues de cet acte contractuel sont d’origine publique, seules celles obtenues après appel d’offres ou appel à projets peuvent être prises en compte à ce titre.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ###### 1.2 Description des dispositifs juridiques en vigueur et date de leur dernière modification
 
@@ -6171,7 +6017,6 @@ L’article proposé ne nécessite pas de modifier ou d’abroger des dispositio
 Cet article ne vise pas à transposer en droit français des normes juridiques européennes.
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 165 -->
 
 Il est par ailleurs compatible avec le droit européen en vigueur ou en cours d’élaboration.
 
@@ -6226,7 +6071,6 @@ La mise en œuvre de l’article 64 de la loi n° 2007-1822 du 24 décembre 2007
 Aucune consultation spécifique n’a été menée.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ##### 6. Mise en œuvre de la disposition
 
@@ -6243,7 +6087,6 @@ La déclinaison du plafond des autorisations d’emplois par programme dans le t
 Le plafond d’emplois fixé par cet article est valable pour l’année 2012.
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 167 -->
 
 ### Article 38 : Plafonds des emplois des établissements à autonomie financière
 
@@ -6278,7 +6121,6 @@ Pour 2011, le plafond d’emplois des établissements à autonomie financière a
 A la différence de l’État et des opérateurs de l’État, les établissements à autonomie financière n'étaient soumis à aucun plafond d’emplois, pour leurs agents de droit local, jusqu’en 2010. De ce fait, le Parlement ne disposait pas d'informations suffisamment précises sur ces personnels.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ###### 1.4 Objectifs poursuivis par la réforme (présentation de la logique de l’intervention)
 
@@ -6323,7 +6165,6 @@ Enfin, cette disposition découle directement de la volonté du législateur, te
 L’article proposé ne nécessite pas de modifier ou d’abroger des dispositions en vigueur. Il se limite à actualiser le plafond qui avait été fixé pour l’année 2011.
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 169 -->
 
 ###### 3.3 Articulation avec le droit européen en vigueur ou en cours d’élaboration (traités, droit dérivé, jurisprudence, aides d’État)
 
@@ -6378,7 +6219,6 @@ La mise en œuvre de l’article 76 de la loi n° 2008-1425 du 27 décembre 2008
 Aucune consultation spécifique n’a été menée.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ##### 6. Mise en œuvre de la disposition
 
@@ -6397,14 +6237,12 @@ Pour mettre en place le dispositif proposé et assurer un suivi optimal du respe
 Le plafond d’emplois fixé par cet article est valable pour l’année 2012.
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 171 -->
 
 ### Article 40 : Aménagement de la réduction d’impôt sur le revenu en faveur de l’investissement locatif (« avantage Scellier »)
 
 I. – L’article 199 septvicies du code général des impôts est ainsi modifié : A. Le I est ainsi modifié : 1° Au premier alinéa, dont les dispositions sont regroupées sous un 1, l’année : « 2012 » est remplacée par l’année : « 2015 » ; 2° Le deuxième alinéa est remplacé par six alinéas ainsi rédigés : « 2. La réduction d'impôt s'applique dans les mêmes conditions : « a) Au logement que le contribuable fait construire et qui fait l'objet d'un dépôt de demande de permis de construire entre le 1er janvier 2009 et le 31 décembre 2015 ; « b) Au logement que le contribuable acquiert entre le 1er janvier 2009 et le 31 décembre 2015 et qui fait ou qui a fait l'objet, entre ces mêmes dates, de travaux concourant à la production ou à la livraison d’un immeuble neuf au sens du 2° du 2 du I de l’article 257 ; « c) Au logement qui ne satisfait pas aux caractéristiques de décence prévues à l'article 6 de la loi n° 89-462 du 6 juillet 1989 tendant à améliorer les rapports locatifs et portant modification de la loi n° 86-1290 du 23 décembre 1986, que le contribuable acquiert entre le 1er janvier 2009 et le 31 décembre 2015 et qui fait l’objet, entre ces mêmes dates, de travaux de réhabilitation définis par décret permettant au logement d'acquérir des performances techniques voisines de celles d’un logement neuf ou que le contribuable acquiert entre le 1er janvier 2012 et le 31 décembre 2015 et qui a fait l’objet, entre ces mêmes dates, de tels travaux ; « d) Au local affecté à un usage autre que l'habitation que le contribuable acquiert entre le 1er janvier 2009 et le 31 décembre 2015 et qui fait l’objet, entre ces mêmes dates, de travaux de transformation en logement ou que le contribuable acquiert entre le 1er janvier 2012 et le 31 décembre 2015 et qui a fait l’objet, entre ces mêmes dates, de tels travaux. « 3. Pour les logements acquis en l’état futur d’achèvement ou que le contribuable fait construire, l’achèvement du logement doit intervenir au plus tard le 31 décembre de la deuxième année qui suit celle du dépôt de la demande de permis de construire. L'achèvement des travaux mentionnés aux b, c et d du 2 doit intervenir au plus tard le 31 décembre de la deuxième année qui suit celle de l'acquisition du local ou du logement concerné. » ; 3° Les dispositions des troisième à sixième alinéas sont regroupées sous un 4 ; 4° Au cinquième alinéa, les mots : « quatrième alinéa » sont remplacés par les mots : « deuxième alinéa du présent 4 » ; B. Le II est complété par un alinéa ainsi rédigé : « Toutefois, pour les logements acquis neufs ou en l’état futur d’achèvement par le contribuable ou que celui-ci fait construire, qui font l’objet d’un dépôt de demande de permis de construire du 1er janvier au 31 décembre 2012, et pour les autres logements, qui font l’objet d’un dépôt de demande de permis de construire du 1er janvier 2012 au 31 décembre 2015, la réduction d’impôt s’applique à la condition que le contribuable justifie du respect d’un niveau de performance énergétique globale supérieur à un seuil fixé par décret en fonction du type de logement concerné. » C. Le IV est ainsi modifié : 1° Au premier alinéa, les mots : « pour sa fraction inférieure à » sont remplacés par les mots : « dans la limite de plafonds par mètre carré de surface habitable fixés par décret en fonction de la localisation du logement et sans pouvoir dépasser » ; 2° Le cinquième alinéa est supprimé ; 3° Après les mots : « logement neuf », la fin du sixième alinéa est ainsi rédigée : « à raison duquel il justifie du niveau de performance énergétique globale mentionné au dernier alinéa du II, ce taux est porté à 22 % » ; 4° Après le sixième alinéa, il est inséré trois alinéas ainsi rédigés :
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 « - 16 % pour les logements acquis du 1er janvier 2012 au 31 décembre 2015 qui font l’objet d’un dépôt de demande de permis de construire au plus tard le 31 décembre 2011 et pour lesquels le contribuable justifie du niveau de performance énergétique globale mentionné au dernier alinéa du II. « Toutefois, pour les logements qui font l’objet d’un dépôt de permis de construire au plus tard le 31 décembre 2011 pour lesquels le contribuable ne justifie pas d’un tel niveau de performance énergétique globale, la réduction d’impôt s’applique, au taux de 8 %, à la condition que l’acquisition intervienne au plus tard le 31 décembre 2012 ; lorsque les logements sont acquis après cette date, la réduction d’impôt ne s’applique pas ; « - 16 % pour les logements acquis ou construits du 1er janvier 2012 au 31 décembre 2015 qui font l’objet d’un dépôt de demande de permis de construire à compter du 1er janvier 2012. » ; 5° Au douzième alinéa : a) Après les mots : « transforme en logement », le mot : « ou » est remplacé par le signe : « , » ; b) Après les mots : « logements neufs », sont insérés les mots : « ou d’un logement qui fait l’objet de travaux concourant à la production ou à la livraison d’un immeuble neuf au sens du 2° du 2 du I de l’article 257 » ; c) Après les mots : « du montant des travaux », les mots : « de transformation ou de réhabilitation » sont supprimés. D. Le VIII est ainsi modifié : 1° Le cinquième alinéa est supprimé ; 2° Au sixième alinéa, le mot : « sixième » est remplacé par le mot : « cinquième » et après les mots : « du IV, », la fin de l’alinéa est ainsi rédigée : « ce taux est porté à 22 % » ; 3° Après le sixième alinéa, il est inséré trois alinéas ainsi rédigés : « - 16 % pour les souscriptions réalisées du 1er janvier 2012 au 31 décembre 2015 à la condition que 95 % de la souscription serve exclusivement à financer des logements qui font l’objet d’un dépôt de demande de permis de construire au plus tard le 31 décembre 2011 et qui respectent le niveau de performance énergétique globale mentionné au dernier alinéa du II. « Toutefois, pour les souscriptions réalisées en 2012 autres que celles mentionnées à l’alinéa précédent qui servent à financer des logements qui ont fait l’objet d’un dépôt de demande de permis de construire au plus tard le 31 décembre 2011, la réduction d’impôt s’applique au taux de 8 % ; « - 16 % pour les souscriptions réalisées du 1er janvier 2012 au 31 décembre 2015 qui servent à financer des logements faisant l’objet d’un dépôt de demande de permis de construire à compter du 1er janvier 2012. » ; 4° A la dernière phrase du septième alinéa, après le mot : « souscription », est inséré le mot : « annuelle ». E. Le XI est ainsi modifié : 1° Aux 2° et 3° du b, le mot : « dixième » est remplacé par le mot : « douzième » ; 2° Après le 3° du b, il est inséré un alinéa ainsi rédigé : « Les dispositions du dernier alinéa du II ne sont pas applicables au présent XI. » II. – 1° Pour les logements qui ont fait l’objet de travaux avant leur acquisition par le contribuable, les dispositions des quatrième à septième alinéas du 2° du A du I s’appliquent à ceux pour lesquels une demande de permis de construire est déposée à compter du 1er janvier 2012 ; 2° Les dispositions du 1° du C et du 4° du D du I s’appliquent aux investissements réalisés à compter du 1er janvier 2012.
 
@@ -6415,7 +6253,6 @@ I. – L’article 199 septvicies du code général des impôts est ainsi modifi
 ###### 1.1 Situation actuelle
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 173 -->
 
 La réduction d’impôt sur le revenu au titre de l’investissement locatif dite « Scellier », créée dans le cadre du plan de relance de l’économie, notamment de la construction et du marché immobilier locatif, est un dispositif initialement très avantageux. En 2009 et 2010, il ouvrait droit à une réduction d’impôt de 25 % du prix du logement neuf acquis ou construit, dans la limite de 300 000 €, en contrepartie de l’engagement de location du bien sous plafond de loyers pendant une durée minimale de neuf ans. En 2011, les investisseurs peuvent encore bénéficier d’une réduction d’impôt de 22 %, si le logement acquis ou construit est labellisé « bâtiment basse consommation, BBC 2005 », et de 13 % pour les autres logements ; ces taux sont diminués de 4 points à compter de 2012, soit 18 %, si le logement acquis ou construit est labellisé « bâtiment basse consommation, BBC 2005 », et de 9 % pour les autres logements. Le champ d’application de la réduction d’impôt comprend :
 
@@ -6436,7 +6273,6 @@ Le dispositif « Scellier » est codifié sous l’article 199 septvicies du cod
 a) La dépense publique associée à ce régime demeure élevée (31 000 € en 2011 et 25 000 € en 2012 pour un logement labellisé « bâtiment basse consommation, BBC 2005 » en 2011 et 2012, contre 16 000 € dans le cadre du dispositif précédent dit « Robien ») et ce dispositif génère pour l’investisseur une rentabilité parfois importante, de l’ordre de 6 à 10 %. Il paraît donc aujourd’hui possible de diminuer la dépense fiscale tout en maintenant une incitation suffisamment forte au développement d’une offre locative nouvelle. Cette amélioration de l’efficience de l’aide publique peut être atteinte par un recentrage de l’avantage fiscal accordé à l’investisseur. b) Le champ d’application de l’avantage fiscal présente certaines incohérences. En effet, les opérations de réhabilitation de logements non décents pour lesquelles les travaux sont réalisés avant l’acquisition du logement sont exclues de la réduction d’impôt alors que ces opérations ouvrent droit au bénéfice de l’avantage lorsque les travaux de réhabilitation sont réalisés après l’acquisition. Il en va de même pour les opérations de transformation de locaux en logements pour lesquelles les travaux, lorsqu’ils ne concourent pas à la production d’un immeuble neuf au sens de la TVA immobilière, sont réalisés avant l’acquisition du bien : ces logements ne sont en effet éligibles qu’en cas de travaux réalisés postérieurement à l’acquisition du local. Cette asymétrie qui ne procède d’aucune logique est, à juste titre, mal comprise par les opérateurs. c) La notion de logement neuf au sens du régime « Scellier » diffère de celle applicable aux logements ouvrant droit au prêt à taux zéro renforcé et aux logements considérés comme neufs au sens de la TVA. Cette distinction, qui entraîne l’application de deux notions différentes s’agissant de biens situés dans le même immeuble, est également mal comprise des opérateurs. Un aménagement du champ d’application de la réduction d’impôt en vue, d’une part, d’harmoniser les conditions d’éligibilité des opérations de réhabilitation et de transformation selon que les travaux sont réalisés avant ou après l’acquisition du bien et, d’autre part, d’harmoniser la notion d’immeuble neuf devraient améliorer l’efficience et la lisibilité de l’aide publique. d) S’agissant de la souscription de parts de SCPI, aucune disposition législative ne borne dans le temps la période relative aux campagnes des souscriptions. Or, l’éligibilité des souscriptions de parts de SCPI est notamment subordonnée à la condition que 95 % du montant de la souscription soit affecté dans les dix-huit mois qui suivent sa clôture à la réalisation d’un investissement éligible. Cette absence de précision législative, pourtant existante dans le dispositif « Robien SCPI » duquel est issu le « Scellier SCPI », a pour conséquence de permettre à certains contribuables de bénéficier de la réduction d’impôt (le fait générateur étant la réalisation de la souscription) sans même que les sommes relatives à ces souscriptions soient effectivement affectées à la réalisation d’un investissement éligible. Il paraît en conséquence nécessaire de combler cette lacune en indiquant dans la loi que les souscriptions ne doivent pas, à l’instar des autres dispositifs similaires (« Robien SCPI » ou même « Malraux SCPI »), excéder une période de douze mois.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ###### 1.4 Objectifs poursuivis par la réforme (présentation de la logique de l’intervention)
 
@@ -6481,7 +6317,6 @@ Afin de concilier les objectifs de réduction des déficits publics et de soutie
 La seconde partie de la loi de finances peut comporter des dispositions relatives à l’assiette, au taux et aux modalités de recouvrement des impositions de toute nature qui n’affectent pas l’équilibre budgétaire de l’année (7° du II de l’article 34 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, LOLF).
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 175 -->
 
 ###### 3.2 Liste des dispositions (législatives et réglementaires) à créer, à modifier ou à abroger
 
@@ -6530,7 +6365,6 @@ La généralisation dès 2012 du label BBC permettra d’accélérer l’augment
 12 Le I de l’article 11 de la loi n° 2010-1487 du 7 décembre 2010 relative au département de Mayotte prévoit que le code général des impôts et les autres dispositions de nature fiscale en vigueur dans les départements et régions d'outre-mer sont applicables à Mayotte à compter du 1er janvier 2014.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ###### 4.2 Evaluation des conséquences pour les administrations publiques concernées
 
@@ -6584,7 +6418,6 @@ Néant.
 Le dispositif « Scellier » ainsi modifié est reconduit pour trois années supplémentaires (initialement, le « Scellier » devait s’éteindre fin 2012, échéance portée à fin 2015). Il peut faire l’objet d’un suivi par l’analyse des déclarations de revenus (déclarations n° 2042) souscrites par les investisseurs auprès de l’administration fiscale.
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 177 -->
 
 ### Article 41 : Diminution du taux de la réduction d’impôt sur le revenu en faveur des investissements immobiliers réalisés dans le secteur de la location meublée non professionnelle
 
@@ -6611,7 +6444,6 @@ L’article 199 sexvicies du code général des impôts, issu de V et VI de l’
 - résidence avec services pour personnes âgées ou handicapées ayant obtenu l'agrément « qualité » visé à l'article L. 7232-3 du code du travail ;
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 - ensemble de logements géré par un groupement de coopération social ou médico-social et affecté à l’accueil familial salarié de personnes âgées ou handicapées (CASF, articles L. 444-1 à L. 444-9) ;
 
@@ -6656,7 +6488,6 @@ Modification de l’article 199 sexvicies du code général des impôts.
 Cet article ne vise pas à transposer en droit français des normes juridiques européennes. Il est par ailleurs déjà compatible avec le droit européen en vigueur ou en cours d’élaboration.
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 179 -->
 
 ###### 3.4 Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
@@ -6724,7 +6555,6 @@ Disposition fiscale :
 La mesure proposée n’a pas d’incidence sur l’emploi public et la charge administrative. 13 Le I de l’article 11 de la loi n° 2010-1487 du 7 décembre 2010 relative au département de Mayotte prévoit que le code général des impôts et les autres dispositions de nature fiscale en vigueur dans les départements et régions d'outre-mer sont applicables à Mayotte à compter du 1er janvier 2014.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ###### 4.3 Description synthétique de la méthode d’évaluation utilisée
 
@@ -6755,14 +6585,12 @@ S’agissant de la prorogation et la diminution du taux d’un dispositif exista
 Le dispositif « Censi-Bouvard » peut faire l’objet d’un suivi par l’analyse des déclarations d’ensemble de leurs revenus (déclarations n° 2042) souscrites par les investisseurs auprès de l’administration fiscale.
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 181 -->
 
 ### Article 42 : Taxe sur les loyers élevés des micrologements
 
 I. – Après la section XX du chapitre III du titre premier de la première partie du livre premier du code général des impôts, il est ajouté une section XXI ainsi rédigée : « Section XXI : Taxe sur les loyers élevés des logements de petite surface « Art. 235 ter ZG.– I. – Il est institué une taxe annuelle due à raison des loyers perçus au titre de logements, situés dans des communes classées dans des zones géographiques se caractérisant par un déséquilibre particulièrement important entre l'offre et la demande de logements, donnés en location nue ou meublée pour une durée de neuf mois minimum et dont la surface habitable au sens du code de la construction et de l’habitation est inférieure ou égale à 13 mètres carrés, lorsque le montant du loyer mensuel charges non comprises des logements concernés excède un montant, fixé par décret, compris entre 30 et 45 euros par mètre carré de surface habitable. « Le montant mentionné au premier alinéa peut être majoré par le décret mentionné au même alinéa au maximum de 10 % pour les locations meublées. Il peut par le même décret être modulé selon la tension du marché locatif au sein des zones géographiques concernées. « Le montant mentionné au premier alinéa, éventuellement majoré ou modulé dans les conditions prévues par le deuxième alinéa, ainsi que les limites de 30 et 45 euros mentionnées au premier alinéa sont révisés au 1er janvier de chaque année selon les modalités prévues au premier alinéa de l'article L. 353-9-2 du code de la construction et de l'habitation, et arrondies au centime d'euro le plus proche. « Un arrêté des ministres chargés du budget et du logement, révisé au moins tous les trois ans, établit le classement des communes par zone. « La taxe s’applique exclusivement aux loyers perçus au titre des logements donnés en location nue ou meublée et exonérés de la taxe sur la valeur ajoutée conformément aux 2° et 4° de l’article 261 D. « II. – La taxe, due par le bailleur, est assise sur le montant des loyers perçus au cours de l’année civile considérée au titre des logements imposables définis au I. « III. – Le taux de la taxe est fixé à : « a. 10 % si l’écart entre le montant du loyer mensuel charges non comprises et la valeur du loyer mensuel de référence est inférieur à 15 % de cette valeur ; « b. 18 % si l’écart entre le montant du loyer mensuel charges non comprises et la valeur du loyer mensuel de référence est supérieur ou égal à 15 % et inférieur à 30 % de cette valeur ; « c. 25 % si l’écart entre le montant du loyer mensuel charges non comprises et la valeur du loyer mensuel de référence est supérieur ou égal à 30 % et inférieur à 55 % de cette valeur ; « d. 33 % si l’écart entre le montant du loyer mensuel charges non comprises et la valeur du loyer mensuel de référence est supérieur ou égal à 55 % et inférieur à 90 % de cette valeur ; « e. 40 % si l’écart entre le montant du loyer mensuel charges non comprises et la valeur du loyer mensuel de référence est supérieur ou égal à 90 % de la valeur du loyer mensuel de référence. « IV. – 1° Pour les personnes physiques, la taxe est établie, contrôlée et recouvrée comme en matière d’impôt sur le revenu et sous les mêmes garanties et sanctions. Le seuil de mise en recouvrement mentionné au 1 bis de l’article 1657 s’applique à la somme de la taxe et de la cotisation initiale d’impôt sur le revenu. « 2° Pour les personnes soumises à l’impôt sur les sociétés, la taxe est déclarée, contrôlée et recouvrée selon les mêmes règles d'assiette, d'exigibilité, de liquidation, de recouvrement et de contrôle que l’impôt sur les sociétés et sous les mêmes garanties et sanctions. « 3° Pour les personnes relevant du régime défini à l’article 8, la taxe est déclarée, contrôlée et recouvrée, respectivement selon les mêmes règles d'assiette, d'exigibilité, de liquidation, de recouvrement et de contrôle, et sous les mêmes garanties et sanctions, que l’impôt sur le revenu au prorata des droits des associés personnes physiques, et selon les mêmes règles d'assiette, d'exigibilité, de liquidation, de recouvrement et de contrôle, et sous les mêmes garanties et sanctions, que l’impôt sur les sociétés au prorata des droits des associés soumis à cet impôt.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 #### « V. – La taxe n’est pas déductible des revenus soumis à l’impôt sur le revenu ou du résultat imposable à l’impôt sur les sociétés. » II. – Les dispositions du I s'appliquent aux loyers perçus à compter du 1er janvier 2012.
 
@@ -6783,7 +6611,6 @@ Encadrement qualitatif des logements de petite surface : La location de logement
 - une majoration du loyer annuel égale à 15% du coût réel des travaux TTC dans le cas où le bailleur a réalisé des travaux d’amélioration d’un montant au moins égal à la dernière année de loyer.
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 183 -->
 
 ###### 1.3 Problème à résoudre, raisons pour lesquelles les moyens existants sont insuffisants et le cas échéant nécessité de procéder à une nouvelle modification des dispositifs existants
 
@@ -6812,7 +6639,6 @@ Une mesure d’encadrement des loyers présente l’inconvénient, d’une part,
 Il résulte de ce qui précède que la voie fiscale est préférable en ce qu’elle permet d’inciter les bailleurs pratiquant un loyer manifestement excessif à réduire son montant. Modalités de taxation (seuils) et type de logements taxés Pour atteindre cet objectif, il convient d’instituer une taxe dont l’assiette est constituée par la totalité du montant du loyer dès lors qu’il atteint un niveau manifestement excessif et dont le taux varie en fonction du niveau de loyer pratiqué. Un tel dispositif permet au bailleur d’obtenir une augmentation de ses recettes nettes dès lors qu’il procède à une diminution du loyer en deçà des seuils. A l’inverse, un barème progressif par tranche ayant pour assiette la seule part du loyer excédant le seuil retenu ne permettrait pas d’atteindre cet objectif dans la mesure où le bailleur n’aurait aucun intérêt à diminuer le loyer pratiqué. Par ailleurs, cette taxe doit être applicable à l’ensemble des bailleurs concernés, quel que soit leur régime fiscal. Pour cette raison, il est proposé d’inclure dans le champ d’application de la taxe aussi bien les personnes physiques que les personnes morales soumises à l’impôt sur les sociétés, ainsi que les structures fiscalement « translucides » telles que les sociétés civiles immobilières n’ayant pas opté pour leur assujettissement à l’impôt sur les sociétés, et cela quels que soient les associés de ces structures. Cela étant et quelle que soit la qualité du bailleur, la taxe ne s’applique qu’aux logements donnés en location nue ou meublée exonérés de taxe sur la valeur ajoutée et, partant, n’offrant pas des prestations de services dont le coût serait intégré aux loyers. Dès lors, les résidences avec services (notamment les résidences pour personnes âgées ou handicapées, les résidences pour étudiants ou encore les résidences de tourisme) ne sont pas dans le champ de la taxe. En effet, cette taxe, qui ne vise que les loyers manifestement abusifs, ne peut s’apprécier que sur le montant du loyer mensuel pratiqué par le bailleur hors charges et hors prestations rendues aux locataires. Or, le modèle économique des résidences avec services intègre nécessairement dans le loyer mensuel les services offerts aux locataires. Périmètre d’application de la taxe De plus, ces résidences, de par les prestations offertes et les populations ciblées, se situent sur des marchés distincts du marché des logements de petite surface ciblé par la mesure. Une étude réalisée par le ministère chargé du logement au printemps 2011, sur la base des offres de locations à Paris, a abouti au constat que 92% des logements dont la surface est comprise entre 9 et 13 m2 et 55% des logements dont la surface est comprise 14 et 19 m2 présentent des loyers supérieurs à 40€/m2, ce pourcentage chutant en-dessous de la barre des 35% pour les superficies plus importantes. Sur la base de ce constat, il a été décidé de retenir les logements inférieurs ou égaux à 13m2 de surface habitable mentionnée dans les baux, au sens du code de la construction et de l’habitation.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 En outre, les risques de loyers élevés étant susceptibles de survenir uniquement quand la tension sur le marché locatif est particulièrement forte, il a été choisi d’appliquer la taxe uniquement aux logements situés dans des communes classées dans des zones géographiques se caractérisant par un déséquilibre particulièrement important entre l'offre et la demande de logements (définition de la zone A). La fourchette prévue dans le texte pour les locations nues a été déterminée d’après la connaissance des loyers dans ces zones. Un critère géographique est également ajouté de manière à pouvoir moduler la taxe selon la localisation du logement, les seuils pour la taxe devant être fixés en tenant compte des différences de marché suivant la localisation. Impact de la mesure sur les comportements des bailleurs Une réflexion a par ailleurs été menée sur les modifications de comportements susceptibles d’être constatées chez certains bailleurs, en réaction à l’introduction de la taxe. Ainsi, l’un des effets négatifs de la taxe pourrait être le retrait de certains biens sur le marché locatif. Ce risque doit être toutefois relativisé dès lors que ces logements de très petite surface ont vocation à être loués, et non à être occupés par les propriétaires eux-mêmes. De plus, la mise en location de ces biens devrait conserver une rentabilité importante, même après la mise en place de la taxe. Un deuxième type de risque pourrait être la transformation de ces micro-logements en location saisonnière. Toutefois, il convient de rappeler à cet égard que la location saisonnière, définie par la loi du 2 janvier 1970, ne peut excéder une durée maximale et non renouvelable de quatre-vingt-dix jours consécutifs. Parmi les locations saisonnières, les meublés de tourisme, destinés à des personnes de passage qui les occupent exclusivement à des fins de tourisme ou de villégiature, sont par ailleurs soumis à l’obligation d’une déclaration préalable auprès du maire de la commune. Enfin, dans les communes de plus de 200 000 habitants et dans les départements des Hauts-de-Seine, de Seine-Saint-Denis et du Val-de-Marne, les biens destinés à l’habitation mais non affectés à la résidence principale du locataire comme les locations meublées de courte durée doivent faire l’objet d’une procédure administrative de changement d’usage. Dès lors, ces contraintes limitent le risque de voir cette transformation s’opérer. Un autre type de risque pourrait être la tentation pour certains propriétaires bailleurs de déclarer une surface supérieure à 13 m2, voire de réunir des chambres existantes, afin d’échapper à la taxe. Cette dernière hypothèse apparaît très marginale. Toutefois, dans l’hypothèse où des surestimations de surface venaient à se produire, il convient de signaler qu’une disposition du projet de loi renforçant les droits, la protection et l’information des consommateurs, prévoit la possibilité pour le locataire, sous certaines conditions, de demander au bailleur une diminution du loyer à due proportion. Par ailleurs, s’agissant du système déclaratif, il appartient d’une manière générale, à chaque contribuable, et sous sa responsabilité, de déclarer les revenus dont il dispose. La contrepartie de ce système est la possibilité, pour l’administration fiscale, de procéder à des contrôles ultérieurs. Enfin, la probabilité d’une augmentation des loyers, pour absorber le coût de la taxe, est très faible. En effet, compte-tenu du mécanisme mis en place, un propriétaire louant par exemple aujourd’hui un logement au prix de 52 €/m2 devrait augmenter son loyer de 67% pour obtenir un niveau de recettes du même ordre, après application de la taxe.
 
@@ -6831,7 +6657,6 @@ Création d’un article 235 ter ZG dans le code général des impôts.
 Cet article ne vise pas à transposer en droit français des normes juridiques européennes. Il est par ailleurs déjà compatible avec le droit européen en vigueur ou en cours d’élaboration.
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 185 -->
 
 ###### 3.4 Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
@@ -6882,7 +6707,6 @@ Aucune incidence environnementale.
 14 Le I de l’article 11 de la loi n° 2010-1487 du 7 décembre 2010 relative au département de Mayotte prévoit que le code général des impôts et les autres dispositions de nature fiscale en vigueur dans les départements et régions d'outre-mer sont applicables à Mayotte à compter du 1er janvier 2014. 15 S’agissant des revenus fonciers, la non-déduction de cette taxe est déjà assurée par le c du 1° du I de l’article  31 du CGI qui définit de manière limitative les impositions déductibles des revenus de l’espèce.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ###### 4.2 Evaluation des conséquences pour les administrations publiques concernées
 
@@ -6932,7 +6756,6 @@ Modification de la déclaration de revenus s’agissant des revenus retirés d�
 Disposition applicable sans limite de temps (mesure pérenne). Compte tenu du caractère assez innovant de la taxe, une évaluation à un an du dispositif sera effectuée pour vérifier si les objectifs poursuivis ont bien été respectés et pour détecter les éventuelles difficultés rencontrées dans sa mise en oeuvre.
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 187 -->
 
 ### Article 43 : Révision des aides à l’amélioration de la performance énergétique
 
@@ -6959,12 +6782,10 @@ I. – L’article 200 quater du code général des impôts est ainsi modifié :
 #### 2° Il est inséré un g ainsi rédigé :
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 « g. 25 % du montant des équipements mentionnés au g du 1. » E. Après le 5, il est inséré un 5 bis ainsi rédigé : « 5 bis. Les taux mentionnés au 5 sont majorés de dix points si, pour un même logement achevé depuis plus de deux ans et au titre d’une même année, le contribuable réalise des dépenses relevant d’au moins deux des catégories suivantes : « a) Dépenses d’acquisition de matériaux d’isolation thermique des parois vitrées, mentionnées au 2° du b du 1 ; « b) Dépenses d'acquisition et de pose de matériaux d'isolation thermique des parois opaques, en vue de l’isolation des murs, mentionnées au 3° du b du 1 ; « c) Dépenses d'acquisition et de pose de matériaux d'isolation thermique des parois opaques, en vue de l’isolation des toitures, mentionnées au 3° du b du 1 ; « d) Dépenses, au titre de l’acquisition de chaudières ou d’équipements de chauffage ou de production d'eau chaude fonctionnant au bois ou autres biomasses, mentionnées au c du 1 ; « e) Dépenses, au titre de l’acquisition d’équipements de production d’eau chaude sanitaire utilisant une source d’énergie renouvelable, mentionnées au c du 1 ; « f) Dépenses d’acquisition de chaudières à condensation mentionnées au 1° du b du 1, de chaudières à micro-cogénération gaz mentionnées au g du 1 et d’équipements de production d’énergie utilisant une source d’énergie renouvelable ou de pompes à chaleur mentionnées au c du 1, à l’exception de celles visées au d et e du présent 5 bis et des dépenses d’acquisition d’équipements de production d’électricité utilisant l’énergie radiative du soleil. « Ces majorations s’appliquent dans la limite d’un taux de 50 % pour un même matériau, équipement ou appareil. » F. Le 6 est ainsi modifié : 1° Les dispositions du premier alinéa sont regroupées sous un a ; 2° Le second alinéa est remplacé par neuf alinéas ainsi rédigés : « b) Le crédit d'impôt est accordé sur présentation de l'attestation du vendeur ou du constructeur du logement ou de la facture, autre que des factures d'acompte, de l’entreprise qui a procédé à la fourniture et à l’installation des équipements, matériaux et appareils ou de la personne qui a réalisé le diagnostic de performance énergétique. « Cette facture comporte, outre les mentions prévues à l'article 289 : « 1° Le lieu de réalisation des travaux ou du diagnostic de performance énergétique ; « 2° La nature de ces travaux ainsi que la désignation, le montant et, le cas échéant, les caractéristiques et les critères de performance mentionnés à la deuxième phrase du 2 des équipements, matériaux et appareils ; « 3° Dans le cas de l’acquisition et de la pose de matériaux d’isolation thermique des parois opaques, la surface en mètres carrés des parois opaques isolées en distinguant ce qui relève de l'isolation par l'extérieur de ce qui relève de l'isolation par l'intérieur ; « 4° Dans le cas de l’acquisition d’équipements de production d’énergie utilisant une source d’énergie renouvelable, la puissance en kilowatt-crête des équipements de production d’électricité utilisant l’énergie radiative du soleil et la surface en mètres carrés des équipements de production d’énergie utilisant l’énergie solaire thermique ; « 5° Lorsque les travaux d’installation des équipements, matériaux et appareils y sont soumis, les critères de qualification de l’entreprise ou de qualité de l’installation ; « 6° Dans le cas du remplacement d'une chaudière à bois ou autres biomasses ou d'un équipement de chauffage ou de production d'eau chaude indépendant fonctionnant au bois ou autres biomasses, et pour le bénéfice du taux de 36 % mentionné au d du 5, outre les mentions précitées, la mention de la reprise, par l'entreprise qui a réalisé les travaux, de l'ancien matériel et des coordonnées de l'entreprise qui procède à sa destruction ; « c) Lorsque le bénéficiaire du crédit d'impôt n'est pas en mesure de produire une facture ou une attestation comportant les mentions prévues au b du présent 6 selon la nature des travaux, équipements, matériaux et appareils concernés, il fait l'objet, au titre de l'année d'imputation et dans la limite du crédit d'impôt obtenu, d'une reprise égale au montant de l’avantage fiscal accordé à raison de la dépense non justifiée. » G. Au second alinéa du 7, après les mots : « d’une reprise égale », la fin de la première phrase est ainsi rédigée : « au montant de l’avantage fiscal accordé à raison de la somme qui a été remboursée ». II. – L’article 244 quater U du code général des impôts est ainsi modifié :
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 189 -->
 
 1° Le 7 du I est remplacé par les dispositions suivantes : « 7. Les dépenses de travaux financées par une avance remboursable peuvent ouvrir droit au crédit d'impôt sur le revenu prévu à l'article 200 quater lorsque le montant des revenus du foyer fiscal tel que défini au IV de l'article 1417 n'excède pas un plafond, fixé par décret dans une limite de 30 000 €, l'avant-dernière année précédant celle de l'offre de l'avance. » ; 2° Le I est complété par un 9 ainsi rédigé : « 9. La durée de remboursement de l'avance remboursable sans intérêt ne peut excéder cent vingt mois. Cette durée est portée à cent quatre-vingt mois pour les travaux comportant au moins trois des six actions prévues au 1° du 2 du I et pour les travaux prévus au 2° du 2 du I. » ; 3° Le premier alinéa du II est remplacé par les dispositions suivantes : « Le montant du crédit d'impôt est égal à l'écart entre la somme actualisée des mensualités dues au titre de l'avance remboursable sans intérêt et la somme actualisée des montants perçus au titre d'un prêt de mêmes montant et durée de remboursement, consenti à des conditions normales de taux à la date d'émission de l'offre de prêt ne portant pas intérêt. » III. – Le I s’applique aux dépenses payées à compter du 1er janvier 2012 ; le 1° du II s’applique aux offres de prêt émises à compter du 1er janvier 2012 ; le 2° et le 3° du II s’appliquent aux offres de prêt émises à compter du 1er avril 2012.
 
@@ -6989,7 +6810,6 @@ a) Le CIDD est défini à l’article 200 quater du code général des impôts. 
 Les rénovations lourdes présentent des temps de retour considérables, parfois supérieurs à 30 ans ; ces rénovations sont donc peu attractives financièrement alors même qu’elles sont indispensables à l’atteinte de l’objectif de réduction de 38 % des consommations du parc actuel et du « facteur 4 » (division par 4 des émissions de gaz à effet de serre à l’horizon 2020). En outre, le travail d’évaluation interministériel du CIDD a montré la possibilité d’accroître l’efficience de la dépense fiscale liée au CIDD par l’introduction de plusieurs modifications du dispositif. Il apparaît donc aujourd’hui nécessaire d’accélérer le rythme des rénovations lourdes pour atteindre les objectifs du Grenelle, et pour ce faire de mieux coordonner les aides existantes en les recalibrant en faveur de ces rénovations tout en maintenant une incitation attractive à la réalisation de rénovations intermédiaires également nécessaires à l’atteinte de ces objectifs.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ###### 1.4 Objectifs poursuivis par la réforme (présentation de la logique de l’intervention)
 
@@ -7032,7 +6852,6 @@ La présente réforme vise à accroître le soutien aux rénovations lourdes :
 S’agissant d’une mesure d’ordre fiscal, elle pourrait figurer soit dans une loi de finances, soit dans une loi ordinaire. Conformément à la circulaire du Premier ministre du 4 juin 2010, elle a cependant vocation à être adoptée en loi de finances.
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 191 -->
 
 ###### 3.2 Liste des dispositions (législatives et réglementaires) à créer, à modifier ou à abroger
 
@@ -7091,7 +6910,6 @@ Impact positif sur l’emploi dans le secteur du bâtiment, porteur de nombreux 
 16 Les dispositions de nature fiscale s’appliquent dans les conditions définies à l’article 11 de la loi n°2010-1487 du 7 décembre 2010 relative au département de Mayotte.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ###### 4.1.4 Incidences environnementales
 
@@ -7135,7 +6953,6 @@ Aucune consultation obligatoire.
 Un  rapport  sur l'efficacité des aides à la performance énergétique des logements privés, rendu en mai 2011, a été réalisé par Philippe Pelletier à la demande du ministère de l'écologie, du développement durable, des transports et du logement. La mesure reprend pour l’essentiel les conclusions du rapport. Les professionnels ont été consultés dans le cadre de l’élaboration de ce rapport.
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 193 -->
 
 ##### 6. Mise en œuvre de la disposition
 
@@ -7152,7 +6969,6 @@ Sont à prévoir des modifications du système d’information de la société d
 L’éco-prêt à taux zéro fait l’objet d’un suivi exhaustif par le biais des déclarations des établissements de crédit à la société de gestion du dispositif (SGFGAS). Le crédit d’impôt développement durable peut être suivi par le biais des données fiscales. Dans le cadre de la RGPP, il fait également l’objet d’un groupe de travail interministériel chargé de son suivi.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ### Article 44 : Prorogation du crédit d’impôt sur le revenu en faveur de l’aide aux personnes notamment âgées ou handicapées au titre de l’habitation principale
 
@@ -7177,7 +6993,6 @@ Un certain nombre de dépenses d’amélioration, notamment en matière d’acce
 Le crédit d'impôt sur le revenu en faveur de l'aide aux personnes prévu à l'article 200 quater A du code général des impôts (CGI) s'applique aux dépenses payées entre le 1er janvier 2005 et le 31 décembre 2011, dans la limite d'un plafond global pluriannuel apprécié sur cinq ans, de 5 000 € pour une personne seule et de 10 000 € pour un couple marié soumis à imposition commune ou pour les partenaires d'un pacte civil de solidarité (PACS), étant précisé que ces montants sont majorés de 400 € par personne à charge du foyer fiscal au sens des articles 196 à 196 B du CGI. La liste des équipements spécialement conçus pour les personnes âgées ou handicapées éligibles à cet avantage fiscal a été précisée par l'arrêté ministériel du 9 février 2005, publié au Journal officiel du 15 février 2005. Cette liste est codifiée sous l'article 18 ter de l'annexe IV au CGI. Ce dispositif, initialement prévu pour s'appliquer jusqu'au 31 décembre 2009, a été prorogé jusqu'au 31 décembre 2010 par l'article 80 de la loi de finances pour 2010 (n° 2009-1673 du 30 décembre 2009) puis jusqu’au 31 décembre 2011 par l’article 99 de la loi de finances pour 2011 (n° 2010-1657 du 29 décembre 2010). L’article 99 précité de la loi de finances pour 2011 a en outre rétabli l’application du crédit d’impôt aux dépenses prévues dans le cadre d’un plan de prévention des risques technologiques, rendu autonome par l’article 215 par la loi n° 2010-788 du 12 juillet 2010 portant engagement national pour l'environnement (création d’un article 200 quater C au CGI) et que l’article 99 de la loi de finances pour 2011 a corrélativement abrogé. Cet article a fixé le taux du crédit d’impôt pour ces dépenses, originellement fixé à 15 % et porté à 40 % dans le cadre du crédit d’impôt autonome, à 30 % (le taux du crédit pour les dépenses d’équipements spécialement conçus pour les personnes âgées ou handicapées et d’acquisition dans les immeubles collectifs d'ascenseurs électriques à traction possédant un contrôle avec variation de fréquence demeurant respectivement fixé à 25 % et 15 %).
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 195 -->
 
 ###### 1.3 Problème à résoudre, raisons pour lesquelles les moyens existants sont insuffisants et le cas échéant nécessité de procéder à une nouvelle modification des dispositifs existants
 
@@ -7216,7 +7031,6 @@ Disposition législative : Modification de l’article 200 quater A du CGI. Disp
 Cet article ne vise pas à transposer en droit français des normes juridiques européennes. Il est par ailleurs compatible avec le droit européen en vigueur ou en cours d'élaboration.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ###### 3.4 Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
@@ -7265,7 +7079,6 @@ L'élargissement du crédit d'impôt devrait contribuer au maintien des personne
 Absence d’incidence environnementale.
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 197 -->
 
 ###### 4.2 Evaluation des conséquences pour les administrations publiques concernées
 
@@ -7319,14 +7132,12 @@ S’agissant de la prorogation d’un dispositif existant, les moyens de traitem
 L'évaluation de ce dispositif interviendra dans les trois ans de son entrée en vigueur, conformément aux dispositions générales relatives à la gouvernance et l'évaluation des dépenses fiscales.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ### Article 45 : Réduction homothétique de l’avantage en impôt procuré par certains avantages fiscaux à l’impôt sur le revenu
 
 I. – L’avantage en impôt résultant des réductions et crédits d'impôt retenus au b du 2 de l’article 200-0 A du code général des impôts pour l’application du 1 de cet article, à l’exception de ceux mentionnés aux articles 199 sexdecies, 199 undecies C et 200 quater B du même code, fait l’objet d’une diminution de 10 %, calculée selon les modalités suivantes : 1° Les taux des réductions et crédits d’impôt, les plafonds d’imputation annuelle de réduction ou de crédit d’impôt et les plafonds de réduction ou de crédit d’impôt admis en imputation, exprimés en euros ou en pourcentage d’un revenu, tels qu’ils sont prévus dans le code général des impôts pour l’imposition des revenus de l’année 2012, sont multipliés par 0,9. Pour l’application de la phrase précédente, les taux et plafonds d’imputation s’entendent après prise en compte de leurs majorations éventuelles ; 2° Les résultats des opérations mentionnées au 1° sont arrondis à l’unité inférieure ; 3° Lorsque plusieurs avantages fiscaux sont soumis à un plafond commun, autre que celui prévu par l’article 200-0 A du code général des impôts, celui-ci est diminué dans les conditions prévues aux 1° et 2°, à l’exception des plafonds mentionnés aux premier et deuxième alinéas du I et aux premier et troisième alinéas du III de l’article 199 undecies D ; 4° Le taux utilisé pour le calcul de la reprise éventuelle des crédits et réductions d’impôt est le taux qui a été appliqué pour le calcul des mêmes crédits et réductions d’impôt. II. – La traduction mathématique des taux et des montants qui résultent de l’application des 1° à 4° du I est introduite dans le code général des impôts par décret en Conseil d’Etat, avant le 30 avril 2012. Le droit pris pour référence pour ce calcul est celui en vigueur au 1er janvier 2012. III. – L'article 199 undecies B du même code est ainsi modifié : 1° Au I : a) Au dix-septième alinéa, le taux : « 45 % », mentionné deux fois, est remplacé par le taux : « 40,5 % », le taux : « 54 % », mentionné quatre fois, est remplacé par le taux : « 48,6 % » et le taux : « 63 % » est remplacé par le taux : « 56,7 % » ; b) Au dix-huitième alinéa, le taux : « 63 % » est remplacé par le taux : « 56,7 % » ; c) A la première phrase du vingt-sixième alinéa, le taux : « 62,5 % » est remplacé par le taux : « 64,94 % » et, à la deuxième phrase du même alinéa, le taux : « 52,63 % » est remplacé par le taux : « 55,25 % » ; d) A la première phrase du 2°, le taux : « 62,5 % » est remplacé par le taux : « 64,94 % » ; e) Le trente-quatrième alinéa est ainsi rédigé : « Lorsque la réduction d'impôt mentionnée au présent I est acquise dans les conditions prévues aux vingt-sixième et vingt-neuvième alinéas et que la fraction de la réduction d'impôt rétrocédée à l'entreprise locataire est de 64,94 %, les taux de 40,5 % et 48,6 % mentionnés au dix-septième alinéa sont respectivement portés à 46,2 % et 55,44 % et les taux de 48,6 % et 56,7 % mentionnés à la cinquième phrase du même alinéa sont respectivement portés à 55,44 % et 64,68 %. Dans les mêmes conditions, le taux de 56,7 % mentionné au dix-huitième alinéa est porté à 64,68 %. » ; f) Le trente-cinquième alinéa est ainsi rédigé : « Lorsque la réduction d'impôt mentionnée au présent I est acquise dans les conditions prévues aux vingt-sixième et vingt-neuvième alinéas et que la fraction de la réduction d'impôt rétrocédée à l'entreprise locataire est de 55,25 %, les taux de 40,5 % et 48,6 % mentionnés au dix-septième alinéa sont respectivement portés à 45,25 % et 54,3 % et les taux de 48,6 % et 56,7 % mentionnés à la cinquième phrase du même alinéa sont respectivement portés à 54,3 % et 63,65 %. Dans les mêmes conditions, le taux de 56,7 % mentionné au dix-huitième alinéa est porté à 63,35 %. » ; 2° Au 2 du I bis, le taux : « 62,5 % » est remplacé par le taux : « 64,94 % ». IV. – Le I de l'article 199 undecies D du même code est ainsi modifié :
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 199 -->
 
 1° Au 2, le taux : « 37,5 % » est remplacé par le taux : « 35,06 % » ; 2° Au 3, le taux : « 47,37 % » est remplacé par le taux : « 44,75 % » ; 3° Le 4 est ainsi modifié : a) Au deuxième alinéa, les mots : « de cinq fois le tiers » sont remplacés par les mots : « de cinquante fois le vingt-septième » ; b) Au quatrième alinéa, les mots : « de dix fois le neuvième » sont remplacés par les mots : « de cent fois le quatre-vingt-unième ». V. – A la première phrase du 3 de l'article 200-0 A du même code, le taux : « 37,5 % » est remplacé par le taux : « 35,06 % » et, à la deuxième phrase du même 3, le taux : « 47,37 % » est remplacé par le taux : « 44,75 % ». VI. – Les I à V sont applicables à compter de l'imposition des revenus de l'année 2012 pour les dépenses payées à compter du 1er janvier 2012, à l'exception de celles pour lesquelles le contribuable justifie qu'il a pris, au plus tard le 31 décembre 2011, l'engagement de réaliser un investissement immobilier. A titre transitoire, l'engagement de réaliser un investissement immobilier peut prendre la forme d'une réservation, à condition qu'elle soit enregistrée chez un notaire ou au service des impôts au plus tard le 31 décembre 2011 et que l'acte authentique soit passé au plus tard le 31 mars 2012. Lorsque le bénéfice de la réduction d'impôt est subordonné à l'agrément préalable du ministre chargé du budget prévu au II de l'article 199 undecies B du code général des impôts, les I à V du présent article ne s'appliquent ni aux investissements agréés avant le 28 septembre 2011, ni aux investissements ayant fait l’objet d’une demande d’agrément avant cette date, agréés avant le 31 décembre 2011 et qui ouvrent droit à la réduction d'impôt sur les revenus de l'année 2011.
 
@@ -7347,7 +7158,6 @@ L’article 105 de la loi de finances pour 2011 (n° 2010-1657 du 29 décembre 2
 - le dispositif d’incitation fiscale en faveur du logement social ultra-marin codifié à l’article 199 undecies C du code général des impôts. La réduction homothétique s’applique aux taux, y compris leurs majorations éventuelles, et aux plafonds d’imputation des réductions ou crédits d’impôt concernés. Les résultats obtenus sont arrondis à l’unité inférieure. Le décret n° 2011-520 du 13 mai 2011 a procédé à la traduction mathématique de cette réduction. Par ailleurs, le supplément d’impôt sur le revenu résultant de l’application de la réduction homothétique n’est pas pris en compte pour la détermination du droit à restitution des impôts directs en fonction du revenu (« bouclier fiscal »). Enfin, des modalités particulières d’entrée en vigueur ont été retenues afin de ne pas pénaliser les investissements dont la réalisation effective intervient au cours de l’année 2011, mais pour lesquels la décision d’investissement a été prise avant le 1er janvier 2011. Les avantages fiscaux compris dans le champ d’application de la réduction homothétique sont les suivants :
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 <!-- tableau id=p200-t114 pages=200 -->
 | Réductions d’impôt | Réductions d’impôt |
@@ -7383,7 +7193,6 @@ Dans le cadre de la réduction des déficits publics, le Gouvernement s’est en
 L’objet de la réforme est de diminuer le coût des dépenses fiscales. Il est proposé de réduire d’un pourcentage identique chacune des dépenses fiscales retenues (réduction homothétique) ; cette réduction globale serait de 10 % pour les réductions et crédits d’impôt compris dans le champ du plafonnement global prévu à l’article 200-0 A du code général des impôts et viendrait s’ajouter à la réduction globale de 10 % déjà adoptée dans le cadre de la loi de finances pour 2011. Cela étant, la réduction globale de 10 % ne serait pas appliquée à l’aide fiscale (réduction ou crédit d’impôt) pour l’emploi d’un salarié à domicile, ainsi qu’au crédit d’impôt au titre des frais de garde des jeunes enfants, afin de préserver l’emploi. Elle ne serait pas non plus appliquée à l’investissement locatif dans le logement social outre-mer. En outre, afin de garantir le financement des investissements outre-mer, le taux légal de rétrocession de la réduction d’impôt à l’exploitant ultra-marin serait relevé, selon le cas, de 62,5 % à 64,94 % ou de 52,63 % à 55,25 %, de façon à ce que seul l’investisseur supporte les effets de la réduction d’avantages. Ces dispositions seraient applicables à compter de l’imposition des revenus de l’année 2012 pour des dépenses payées à compter du 1er janvier 2012. Ainsi, les reports et étalements de réductions d'impôt acquises pour la première fois au titre d’années antérieures ne seraient pas concernés par le « rabot ». Par ailleurs, il est proposé d’exclure les avantages fiscaux acquis à compter de l’imposition des revenus de l’année 2012 mais qui trouvent leur fondement dans une décision d’investissement immobilier antérieure. En revanche, les opérations réalisées à compter du 1er janvier 2012 qui ouvriraient droit à un avantage fiscal seraient concernées par la réduction globale de 10 %.
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 201 -->
 
 S’agissant du « bouclier fiscal », celui-ci s’appliquant pour la dernière fois en 2012 pour la détermination du plafonnement des impositions afférentes aux revenus réalisés en 201017, soit en tenant compte notamment de l’impôt sur le revenu portant sur les revenus de l’année 2010, il n’y a pas lieu de neutraliser les effets du rabot prévu par le présent article qui s’appliquera à compter des revenus de 2012, alors que le « bouclier fiscal » aura été abrogé. Les avantages fiscaux compris dans le champ d’application de la réduction homothétique figurent dans le tableau présenté au point 1.2. Les dépenses fiscales entrant dans le champ d’application de la réduction homothétique sont au nombre de 19 et leur incidence budgétaire totale en 2011 est évaluée à 3,378 Mds€.
 
@@ -7414,7 +7223,6 @@ La mesure de réduction homothétique de 10 % ne serait pas codifiée.
 17 Article 30 de la première loi de finances rectificative pour 2011 (n° 2011-900 du 29 juillet 2011).
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 Les modifications des paramètres des avantages fiscaux résultant de l’application du « rabot » (I du projet d’article) seraient intégrées dans le code général des impôts par voie de décret en Conseil d’Etat (II du projet d’article).
 
@@ -7467,7 +7275,6 @@ La réforme proposée est neutre pour l’emploi ou le marché du travail, dès 
 18 Le I d l’article 11 de la loi n° 2010-1487 du 7 décembre 2010 relative au département de Mayotte prévoit que le code général des impôts et les autres dispositions de nature fiscale en vigueur dans les départements et région d’outre-mer sont applicables à Mayotte à compter du 1er janvier 2014.
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 203 -->
 
 ###### 4.1.4 Incidences environnementales
 
@@ -7521,14 +7328,12 @@ La mesure envisagée ne nécessite pas de moyens supplémentaires.
 Le dispositif entre en vigueur pour une durée indéterminée.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ### Article 46 : Instauration d’une contribution sur les boissons contenant des sucres ajoutés
 
 I. – A l’intitulé de la section III du chapitre II du titre III de la deuxième partie du livre premier du code général des impôts, les mots : « Contribution perçue » sont remplacés par les mots : « Contributions perçues ». II. – Cette section est complétée par un article ainsi rédigé : « Art. 1613 ter.– Il est institué au profit de la Caisse nationale de l’assurance maladie des travailleurs salariés une contribution perçue sur les boissons et préparations liquides pour boissons destinées à la consommation humaine : « 1° Relevant des codes NC 2009 et NC 2202 du tarif des douanes ; « 2° Contenant des sucres ajoutés ; « 3° Conditionnées dans des récipients destinés à la vente au détail, soit directement, soit par l’intermédiaire d’un professionnel ; « 4° Dont le titre alcoométrique n’excède pas 1,2 % vol. ou 0,5 % vol. dans le cas des bières au sens de l’article 520 A. « II. – Le taux de la contribution est fixé à 3,58 € par hectolitre. Ce tarif est relevé au 1er janvier de chaque année à compter du 1er janvier 2013, dans une proportion égale au taux de croissance de l’indice des prix à la consommation hors tabac de l’avant-dernière année. Il est exprimé avec deux chiffres significatifs après la virgule, le deuxième chiffre étant augmenté d’une unité si le chiffre suivant est égal ou supérieur à cinq. Il est constaté par arrêté du ministre chargé du budget, publié au Journal officiel. « III. – 1° La contribution est due à raison des boissons mentionnées au I par leurs fabricants établis en France, leurs importateurs et les personnes qui en réalisent en France des acquisitions intracommunautaires, sur toutes les quantités livrées à titre onéreux ou gratuit. « 2° Sont également redevables de la contribution les personnes qui, dans le cadre de leur activité commerciale, fournissent à titre onéreux ou gratuit à leurs clients des boissons consommables en l’état mentionnées au I, dont elles ont préalablement assemblé les différents composants présentés dans des récipients non destinés à la vente au détail. « IV. – Les expéditions vers un autre Etat membre de l’Union européenne ou un autre Etat partie à l’accord sur l’Espace économique européen ainsi que les exportations vers un pays tiers sont exonérées de la contribution lorsqu’elles sont réalisées directement par les personnes mentionnées au 1° du III. « Les personnes qui acquièrent auprès d’un redevable de la contribution, qui reçoivent en provenance d’un autre Etat membre de l’Union européenne ou d’un autre Etat partie à l’accord sur l’Espace économique européen, ou qui importent en provenance de pays tiers des boissons mentionnées au I qu’elles destinent à une livraison vers un autre Etat membre de l’Union européenne ou un autre Etat partie à l’accord sur l’Espace économique européen, ou à une exportation vers un pays tiers, acquièrent, reçoivent ou importent ces boissons en franchise de la contribution. « Pour bénéficier des dispositions du précédent alinéa, les intéressés doivent adresser au fournisseur, lorsqu’il est situé en France, et dans tous les cas au service des douanes dont ils dépendent, une attestation certifiant que les boissons sont destinées à faire l’objet d’une livraison ou d’une exportation mentionnée au précédent alinéa. Cette attestation comporte l’engagement d’acquitter la contribution au cas où la boisson ne recevrait pas la destination qui a motivé la franchise. Une copie de l’attestation est conservée à l’appui de la comptabilité des intéressés. « V. – La contribution mentionnée au I est acquittée auprès de l’administration des douanes. Elle est recouvrée et contrôlée selon les règles, sanctions, garanties et privilèges applicables au droit spécifique mentionné au II de l’article 520 A. Le droit de reprise de l’administration s’exerce dans les mêmes délais. »
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 205 -->
 
 #### Évaluation préalable de l’article :
 
@@ -7579,7 +7384,6 @@ La mise en place d’une contribution perçue en fonction du volume de produit (
 19 Depuis le 1er mars 2007, les publicités pour les boissons sucrées et les aliments riches en sucre, en sel ou en graisses doivent désormais comporter un message de cet ordre. A défaut, une taxe de 1,5 % du montant des investissements publicitaires des industriels est prélevée au profit de l'Institut national pour la prévention et l'éducation à la santé (INPES).
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 Le principe d’une taxation au poids ou pourcentage de sucres ajoutés contenus dans le produit n’a pu être retenu dès lors qu’il n’existe aucune obligation au plan communautaire (non plus qu’au plan national) pour les opérateurs d’indiquer sur leurs produits le poids ou la part de sucres ajoutés.
 
@@ -7638,7 +7442,6 @@ Le volume de boissons sucrées consommées annuellement en France par le biais d
 20 Le I de l’article 11 de la loi n° 2010-1487 du 7 décembre 2010 relative au département de Mayotte prévoit que le code général des impôts et les autres dispositions de nature fiscale en vigueur dans les départements et régions d'outre-mer sont applicables à Mayotte à compter du 1er janvier 2014.
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 207 -->
 
 Sans objet.
 
@@ -7692,7 +7495,6 @@ Aucun.
 Sans objet.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ### Article 47 : Financement du recueil et du traitement des réclamations des téléspectateurs relatives aux brouillages causés par les réseaux de la bande 800 MHz
 
@@ -7709,7 +7511,6 @@ Les autorisations d’utilisation des bandes de fréquences par les opérateurs 
 Lorsque les opérateurs sont responsables des brouillages, il leur appartient de prendre les mesures nécessaires permettant de rétablir la réception des services de télévision diffusés par des stations d’émission prévues dans des autorisations d’usage de la ressource radioélectrique délivrées par le Conseil supérieur de l’audiovisuel antérieurement à la mise en service de leur station par tout moyen approprié.
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 209 -->
 
 ###### 1.2 Description des dispositifs juridiques en vigueur et date de leur dernière modification
 
@@ -7750,7 +7551,6 @@ Par ailleurs, quelle que soit la proximité du bloc de fréquences avec les cana
 La mutualisation des coûts et la définition d’une clef de répartition ont précisément pour objet d’éviter de faire peser tous les coûts liés au recueil et au traitement des réclamations sur le premier opérateur qui déploie son réseau. Les opérateurs ne sont ainsi pas incités à attendre que les brouillages soient réglés par un autre opérateur avant de déployer leur réseau.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ###### 2.3 Raisons ayant présidé au choix de l’option proposée
 
@@ -7805,7 +7605,6 @@ La création du dispositif proposé est compatible avec l’article 12 de la dir
 21 Décision de la Commission européenne 2010/267/UE en date du 6 mai 2010 sur l’harmonisation des conditions techniques d’utilisation de la bande de fréquences 790- 862 MHz pour les systèmes de Terre permettant de fournir des services de communications électroniques dans l’Union européenne.
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 211 -->
 
 De fait, la disposition est sans objet à ce stade dans les départements et collectivités d’outre-mer car les autorisations d’utilisation des fréquences qui seront délivrées dans la bande 800 MHz ne concernent que la France métropolitaine.
 
@@ -7854,7 +7653,6 @@ L’ARCEP et le CSA ont été consultés sur le dispositif prévu dans le cadre 
 Le Conseil national du numérique a été consulté le 23 mai 2011 et une consultation publique a eu lieu entre le 3 et 20 mai 2011.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ##### 6. Mise en œuvre de la disposition
 
@@ -7871,7 +7669,6 @@ L’ANFR et le CSA se partagent les responsabilités de la protection de la réc
 Le dispositif devra être mis en place pour la durée de déploiement des stations mobiles terrestres des opérateurs qui seront sélectionnés à l’issue de l’appel d’offres sur les licences 4G lancé en juin 2011.
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 213 -->
 
 ### Article 48 : Création d’une contribution à la surface aux frais de garderie de l’Office national des forêts (ONF)
 
@@ -7896,7 +7693,6 @@ Le montant actuel des frais de garderie (contribution des collectivités et pers
 L'État, à travers le programme 149 « Forêt » du ministère de l’agriculture, de l’alimentation, de la pêche, de la ruralité et de l’aménagement du territoire finance une grande partie de la gestion des forêts des communes par un versement compensateur (VC), subvention du budget général prévue à l'article L. 123-1 du code forestier. Le montant du VC inscrit au contrat d'objectifs 2007-2011 entre l’État et l’ONF est de 144 M€ TTC par an, soit 120,4 M€ HT, correspondant à 43 % des crédits de paiement du programme « Forêt » en 2010.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ###### 1.2 Description des dispositifs juridiques en vigueur et date de leur dernière modification
 
@@ -7943,7 +7739,6 @@ L’introduction d’une nouvelle contribution à l’hectare doit permettre de 
 Le choix de la seconde option permet de décorréler les droits de garderie de la seule vente de bois. En élargissant l’assiette à l’ensemble des forêts relevant du régime forestier, la mesure garantit une contribution aux frais de garderie mieux répartie entre les communes.
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 215 -->
 
 ##### 3. Dispositif juridique
 
@@ -8002,7 +7797,6 @@ La mesure proposée accroît la contribution des communes dans le financement du
 Afin d’accompagner l’action de l’ONF en faveur de la gestion durable de la forêt publique, les collectivités propriétaires de forêts sont appelées à contribuer de façon supplémentaire au financement du régime forestier. L’objectif est de permettre une meilleure correspondance entre les coûts de gestion des forêts communales et les produits issus de ces forêts.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ###### 4.1.3 Incidences sociales (impact sur l’emploi et le marché du travail en particulier)
 
@@ -8053,7 +7847,6 @@ Les instructions prises par l’ONF afin d’expliciter les dispositions de l’
 Aucune modalité spécifique de suivi n’est prévue.
 
 <!-- p. 217 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 217 -->
 
 ### Article 49 : Revalorisation de la retraite du combattant
 
@@ -8086,7 +7879,6 @@ Le présent article a pour objectif de finaliser la revalorisation progressive d
 La mesure proposée a pour objectif d'achever l'évolution engagée depuis 2006 en portant l'indice à 48 points au 1 er juillet 2012.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ##### 2. Options possibles et nécessité de légiférer
 
@@ -8135,7 +7927,6 @@ Cet article s'appliquera à compter du 1 er juillet 2012.
 <!-- /tableau -->
 
 <!-- p. 219 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 219 -->
 
 <!-- tableau id=p219-t127 pages=219 -->
 - **Titre** : Application éventuelle dans les collectivités d’outre-mer :
@@ -8188,7 +7979,6 @@ La dépense sera financée à partir du programme 169 « Reconnaissance et répa
 [^22]: 22 Arrêté du 19 avril 2011 fixant la valeur du point d’indice de pension militaire d’invalidité au 1 er octobre 2010 en application de l’article R.1 du code des pensions militaires d’invalidité et des victimes de guerre.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ##### Incidence budgétaire ou financière de la disposition prévue :
 
@@ -8238,7 +8028,6 @@ Aucune consultation facultative n’a été menée.
 Cette mesure ne nécessite l’adoption d’aucun texte complémentaire.
 
 <!-- p. 221 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 221 -->
 
 ###### 6.2 Le cas échéant, moyens autres que budgétaires et juridiques nécessaires à la mise en place du dispositif proposé (formalités administratives, évolution de l’organisation administrative, …)
 
@@ -8249,7 +8038,6 @@ Une révision du programme informatique de paiement des retraites du combattant 
 Aucun suivi spécifique ne sera mis en œuvre. Le dispositif est présenté dans le cadre des documents budgétaires annuels.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ### Article 50 : Modification de la taxe hydraulique affectée à Voies navigables de France (VNF)
 
@@ -8274,7 +8062,6 @@ La taxe hydraulique a été instituée par l'article 124 de la loi de finances p
 - ouvrages hydrauliques : le calcul comprend une part relative à l'emprise en euros par mètre-carré et une part relative aux volumes prélevables et rejetables par les usagers en euros par mètre-cube. Un tarif unique applicable à tous les usages, agricoles ou industriels, est prévu pour la part relative aux volumes ; un coefficient d'abattement varie en fonction des usages ;
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 223 -->
 
 - ouvrages hydroélectriques : le calcul de la taxe comprend une part relative à l'emprise en euros par mètre-carré et une part relative à la puissance en euros par kW.
 
@@ -8323,7 +8110,6 @@ S’agissant du c, la hausse de subvention de l’État n’apparaît pas comme 
 Il a été jugé préférable de conserver un abattement dans un souci d’homogénéité de définition des différents taxes et redevances applicables aux transferts d’eau, ainsi que de faire porter le coût des dépenses de dragage directement aux utilisateurs liés aux rejets de sédiments.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ##### 3. Dispositif juridique
 
@@ -8368,7 +8154,6 @@ La disposition proposée n’a pas d’incidence sociale.
 L’amélioration de la perception de la taxe aura un impact indirect mais positif sur l'environnement, celle-ci étant affectée à l'amélioration de la gestion des voies d'eau et à l’amélioration de la qualité environnementale des ouvrages. En particulier, les dispositions proposées sont de nature à contribuer à l’amélioration de la gestion de la ressource en eau et au maintien du bon état écologique de l’eau.
 
 <!-- p. 225 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 225 -->
 
 ###### 4.2 Évaluation des conséquences pour les administrations publiques concernées
 
@@ -8415,7 +8200,6 @@ Le dispositif proposé ne requiert pas de moyens particuliers pour sa mise en œ
 Le dispositif prévu par cet article entrera en vigueur pour une durée indéterminée.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ### Article 51 : Définition des ressources financières de l’Établissement public du Marais Poitevin
 
@@ -8444,7 +8228,6 @@ Un complément législatif est donc nécessaire sur 3 points :
 L’établissement public du Marais poitevin est constitué en application de l’article L. 213-12-1 du code de l’environnement introduit par l’article 158 de loi n° 2010-788 du 12 juillet 2010 portant engagement national pour l’environnement (loi « Grenelle II »). Ses éléments constitutifs ont été précisés par le décret n° 2011-912 du 29 juillet 2011.
 
 <!-- p. 227 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 227 -->
 
 ###### 1.3 Problème à résoudre, raisons pour lesquelles les moyens existants sont insuffisants et le cas échéant nécessité de procéder à une nouvelle modification des dispositifs existants
 
@@ -8489,7 +8272,6 @@ L’article L. 212-13-1 du code de l’environnement doit être modifié.
 Cet article ne vise pas à transposer en droit français des normes juridiques européennes. Il est par ailleurs compatible avec le droit européen en vigueur ou en cours d’élaboration.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ###### 3.4 Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
@@ -8538,7 +8320,6 @@ La disposition proposée permettrait donc à l’établissement de bénéficier 
 Hors transfert de crédits en provenance de l’action 6 « Plan gouvernemental sur le Marais poitevin – Poitou Charentes » du programme 162 « Interventions territoriales de l’État » (PITE), le budget prévisionnel de l’établissement est évalué à environ 1 M€/an.
 
 <!-- p. 229 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 229 -->
 
 ###### 4.2.2 Incidences sur l’emploi public et la charge administrative
 
@@ -8569,7 +8350,6 @@ Le dispositif proposé ne requiert pas de moyens particuliers pour sa mise en œ
 La mise en œuvre des dispositions proposées sera retranscrite dans les comptes de l’EPMP ainsi que ceux de l’agence de l’eau Loire-Bretagne, ce qui en permettra un suivi régulier.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ### Article 52 : Prorogation de deux années de la taxe finançant le fonds d’indemnisation des avoués
 
@@ -8606,7 +8386,6 @@ Le droit de 150 € dû par les parties à l’instance d’appel a été instit
 Ce droit s’applique aux appels interjetés entre le 1er janvier 2011 et le 31 décembre 2018 à la condition que le fonds d’indemnisation de la profession d’avoués près les cours d’appel ait été créé.
 
 <!-- p. 231 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 231 -->
 
 Ce fonds a été créé par l’article 19 de la loi n° 2011-94 du 25 janvier 2011 portant réforme de la représentation devant les cours d’appel. Le droit de 150 € s’appliquera ainsi à compter du 1er janvier 2012. Les modalités de fonctionnement du fonds ont été déterminées par le décret n° 2011-419 du 18 avril 2011. Celui-ci prévoit que :
 
@@ -8670,7 +8449,6 @@ Une augmentation de deux années de la durée de perception de ce droit, mainten
 Avantages : le financement de la réforme est achevé dès la fin 2018.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 Obstacles : la réforme de la profession d’avoués ayant notamment pour objectif la diminution du coût de l’appel pour les justiciables, un droit à 150 € est apparu comme le montant maximal perceptible sur les affaires présentées en appel.
 
@@ -8721,7 +8499,6 @@ La disposition n’a pas d’incidence de nature macro-économique. Elle a revan
 Pour les justiciables, le coût unitaire de l’appel majoré est fixé à 150 € pendant deux années supplémentaires. Ce coût est à mettre en rapport avec le montant de l’émolument moyen alloué aujourd’hui aux avoués qui s‘élève à 981 € par affaire. Le montant de ce droit sera donc plus que compensé par la suppression des émoluments d’avoués et la mise en concurrence des honoraires des avocats. Les justiciables devraient donc bénéficier de la réforme.
 
 <!-- p. 233 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 233 -->
 
 Pour les avoués, la prorogation de la durée de perception de la taxe n’a pas d’incidence directe.
 
@@ -8776,21 +8553,18 @@ Un décret en Conseil d’État est nécessaire afin de prévoir les modalités 
 Aucun autre moyen n’est nécessaire pour la mise en place du dispositif.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ###### 6.3 Modalités de suivi de la disposition (durée d’application, évaluation)
 
 La perception de ce droit doit cesser lorsque le fonds d’indemnisation des avoués sera intégralement remboursé de l’ensemble des dépenses engagées.
 
 <!-- p. 235 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 235 -->
 
 ### Article 53 : Réforme des modalités de calcul du potentiel fiscal des départements, de la dotation globale d’équipement des départements et du Fonds national de péréquation des droits de mutation à titre onéreux des départements
 
 I. - L’article L. 3334-2 du code général des collectivités territoriales est ainsi rédigé : « Art. L. 3334-2. - La population à prendre en compte pour l'application de la présente section est la population municipale du département telle qu’elle résulte du recensement de la population. Cette population est majorée d’un habitant par résidence secondaire. » II. - Aux troisième, cinquième et sixième alinéas de l’article L. 3334-3 du même code, les mots : « En 2011 » sont remplacés par les mots : « A compter de 2011 » et le quatrième alinéa est complété par la phrase suivante : « Cette garantie peut être minorée selon un taux fixé par le Comité des finances locales afin d’abonder la dotation prévue à l’article L. 3334-4. » III. - L’article L. 3334-4 du même code est ainsi modifié : 1° Le deuxième alinéa est complété par une phrase ainsi rédigée : « Dans les conditions prévues au quatrième alinéa de l’article L. 3334-3, le Comité des finances locales peut majorer les montants consacrés à l’augmentation de la dotation de péréquation urbaine et de la dotation de fonctionnement minimale d'un montant ne pouvant excéder 5 % des ressources affectées l'année précédente au titre de chacune des deux dotations. » ; 2° Le sixième alinéa est remplacé par deux alinéas ainsi rédigés : « Lorsqu'un département remplit pour la première année les conditions démographiques prévues au premier alinéa de l'article L. 3334-6-1 pour être considéré comme urbain, le montant total de la dotation de péréquation urbaine est majoré du montant qu'il a perçu l'année précédente au titre de la dotation de fonctionnement minimale, le montant total de celle-ci étant diminué à due concurrence. La dotation de péréquation urbaine perçue par ce département ne peut être inférieure à 95 % du montant de dotation de fonctionnement minimale perçu l’année précédente. « A l'inverse, la première année où un département ne remplit plus les conditions prévues au premier alinéa de l'article L. 3334-6-1, le montant total de la dotation de péréquation urbaine est minoré du montant qu'il a perçu l'année précédente à ce titre, la dotation de fonctionnement minimale étant majorée à due concurrence. La dotation de fonctionnement minimale perçue par ce département ne peut être inférieure au montant de dotation de péréquation urbaine perçu l’année précédente. » IV. - L’article L. 3334-6 du même code est ainsi rédigé : « Art. L. 3334-6. - Le potentiel fiscal d’un département est déterminé en additionnant les montants suivants : « 1° le produit déterminé par application aux bases départementales de taxe foncière sur les propriétés bâties du taux moyen national d’imposition de cette imposition ; « 2° la somme des produits départementaux perçus au titre de la cotisation sur la valeur ajoutée des entreprises et des impositions forfaitaires sur les entreprises de réseaux prévus à l’article 1586 du code général des impôts ; « 3° la somme des montants positifs ou négatifs résultant de l’application des 1.2 et 2.2 de l’article 78 de la loi n° 2009-1673 du 30 décembre 2009 de finances pour 2010 perçus ou supportés l’année précédente par le département ; « 4° la somme de la moyenne des produits perçus par le département pour les cinq derniers exercices connus au titre des impositions prévues à l'article 1594 A du code général des impôts et des produits perçus l’année précédente par le département au titre des impositions prévues à l’article L. 3332-2-1 en référence à l’article 1001 du code général des impôts dans sa rédaction antérieure à la loi n° 2010-1657 du 29 décembre 2010 de finances pour 2011 ; « 5° le montant perçu l'année précédente au titre de la part de la dotation forfaitaire prévue à l'article L. 3334-3 correspondant à la compensation prévue au I du D de l'article 44 de la loi de finances pour 1999 (n° 98-1266 du 30 décembre 1998). « Les bases et les produits retenus sont ceux bruts de la dernière année dont les résultats sont connus servant à l'assiette des impositions départementales. Le taux moyen national d'imposition retenu est celui constaté lors de la dernière année dont les résultats sont connus. « Le potentiel financier d'un département est égal à son potentiel fiscal majoré des montants perçus l'année précédente au titre de la dotation de compensation prévue à l'article L. 3334-7-1 et de la dotation forfaitaire prévue à l'article L. 3334-3, hors les montants antérieurement perçus au titre de la compensation prévue au I du D de l'article 44 de la loi de finances pour 1999 mentionnée ci-dessus. « Le potentiel fiscal par habitant et le potentiel financier par habitant sont égaux, respectivement, au potentiel fiscal et au potentiel financier du département divisés par le nombre d'habitants constituant la population de ce département, telle que définie à l'article L. 3334-2. » V. - L’article L. 3334-6-1 du même code est ainsi modifié : 1° Au deuxième alinéa, après les mots : « des départements urbains », sont ajoutés les mots : « et dont le revenu par habitant est inférieur à 1,4 fois le revenu moyen par habitant des départements urbains » ; 2° Aux 3° et 4°, les mots : « à l’article L. 3334-2 » sont remplacés par les mots : « au premier alinéa de l’article L. 3334-2 » ; 3° Après le dernier alinéa, il est inséré un alinéa ainsi rédigé : « A compter de 2012, les départements éligibles ne peuvent percevoir une dotation de péréquation urbaine inférieure à 95 % du montant de dotation de péréquation urbaine perçu l’année précédente. » VI. - Au dernier alinéa de l’article L. 3334-7-1 du même code, les mots : « En 2011 » sont remplacés par les mots : « A compter de 2011 ». VII. - Le c de l’article L. 3334-10 du même code est ainsi modifié : 1° Les mots : « d’au moins 60 p. 100 » sont remplacés par les mots : « d’au moins 50 p. 100 » ; 2° Il est ajouté une phrase ainsi rédigée : « A compter de 2012, l’attribution perçue au titre de cette majoration par un département éligible ne peut être inférieure à 90 p. 100 du montant perçu l’année précédente. » VIII. - L’article L. 3334-18 du même code est ainsi modifié : 1° Le I est complété par un alinéa ainsi rédigé : « Lorsque le montant total des deux prélèvements est supérieur à 300 millions d’euros, le Comité des finances locales peut décider de mettre en réserve tout ou partie du montant excédant ce niveau. Sur décision de ce comité, tout ou partie des sommes ainsi mises en réserve vient abonder les ressources mises en répartition au titre des années suivantes lorsque les prélèvements alimentant le fonds sont inférieurs à 250 millions d’euros. » ; 2° Au début du premier alinéa du V sont ajoutés les mots : « Après prélèvement d’un montant égal aux régularisations effectuées l’année précédente, » ; 3° Après le dernier alinéa du V est inséré un alinéa ainsi rédigé : « En 2012, le potentiel financier utilisé pour l’application des 1° et 2° est celui calculé pour l’année 2011. » IX. - Au titre III du livre III de la troisième partie du même code, le chapitre IV bis « Péréquation des recettes fiscales » est abrogé et son article L. 3334-18 devient l’article L. 3335-2 du chapitre V « Péréquation des recettes fiscales ».
 
 <!-- p. 237 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 237 -->
 
 #### Évaluation préalable de l’article :
 
@@ -8843,7 +8617,6 @@ g) Adaptation du mécanisme de répartition du Fonds national de péréquation d
 Le Fonds DMTO est alimenté par deux prélèvements, l’un assis sur l’augmentation des DMTO, l’autre sur la comparaison des écarts de DMTO par habitant entre département. Le premier prélèvement (243 M€ sur un total de 440 M€ en 2011) est susceptible de connaître de très fortes variations : en période de ralentissement du marché immobilier, il peut être ramené à zéro. Il apparaît donc nécessaire de pouvoir limiter ces fluctuations pour assurer une capacité de reversement qui reste significative dans les périodes moins favorables.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 Le calcul du potentiel fiscal et du potentiel financier des départements ne concerne que le reversement du Fonds de péréquation des DMTO des départements puisque, en application de l’article L. 3334-18 du CGCT, sont susceptibles d’être bénéficiaires du fonds les départements ayant un potentiel financier par habitant inférieur au potentiel financier par habitant moyen de l’ensemble des départements.
 
@@ -8892,7 +8665,6 @@ b) Gel des dotations forfaitaire et de compensation
 Pour 2012, dans la mesure où l’intensification de l’effort en faveur de la péréquation des départements reste une priorité dans un contexte de hausse modérée de la DGF, il est nécessaire de proroger le mode d’évolution de la DGF des départements mis en œuvre en 2011, tout en reconduisant le gel de la dotation forfaitaire et de la dotation de compensation. L’effort en faveur de la péréquation pourra, le cas échéant, être accentué par le Comité des finances locales, qui pourra opter pour un écrêtement de la garantie de la dotation forfaitaire des départements afin de le renforcer.
 
 <!-- p. 239 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 239 -->
 
 c) Instauration d’un régime de garantie pour les départements changeant de catégorie
 
@@ -8933,7 +8705,6 @@ S’agissant des autres dotations et mécanismes, cet article vise à rehausser 
 Enfin, s’agissant du fonds national de péréquation des droits de mutation à titre onéreux, il est proposé à titre transitoire, et dans la perspective d’une réflexion plus large sur la péréquation des départements à l’horizon 2013 avec l’entrée en vigueur du Fonds de péréquation de la CVAE des départements, d’utiliser pour la répartition du fonds en 2012 le potentiel financier calculé pour 2011.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ##### 2. Options possibles et nécessité de légiférer
 
@@ -9004,7 +8775,6 @@ a) Définition de la population des départements pour la répartition de la DGF
 La seule modification des 3° et 4° de l’article L. 3334-6-1 du CGCT risque d’entrer en contradiction avec la rédaction actuelle de l’article L. 3334-2 du CGCT qui dispose que la population, au sens de la DGF, doit être prise en compte pour l’application de la section concernée du code général des collectivités territoriales. Ainsi, il est recommandé de procéder également à une modification de la rédaction de l’article L. 3334-2 du CGCT.
 
 <!-- p. 241 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 241 -->
 
 b) Gel des dotations forfaitaire et de compensation
 
@@ -9053,7 +8823,6 @@ c) Instauration d’un régime de garantie pour les départements changeant de c
 Les raisons ayant présidé au choix de l’option sont exposées au 1.3 c) de la présente étude d’impact.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 d) Actualisation du mode de calcul du potentiel fiscal des départements
 
@@ -9110,7 +8879,6 @@ Modalités d’application dans les départements et régions d’outre-mer pour
 <!-- /tableau -->
 
 <!-- p. 243 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 243 -->
 
 <!-- tableau id=p243-t125 pages=243 -->
 - **Titre** : Application éventuelle dans les collectivités d’outre-mer :
@@ -9169,7 +8937,6 @@ La disposition proposée concernant une dotation de fonctionnement aux collectiv
 En l’absence de mesure particulière aux collectivités d’outre-mer dans le dispositif proposé, la consultation de leurs organes délibérants n’a pas été requise.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ###### 5.2 Consultations facultatives
 
@@ -9190,14 +8957,12 @@ Le dispositif proposé ne requiert pas de moyens particuliers pour sa mise en œ
 Cette disposition a un impact sur le montant des dotations versées au titre de l’année 2012.
 
 <!-- p. 245 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 245 -->
 
 ### Article 54 : Évolution des modalités de calcul des composantes de la dotation globale de fonctionnement (DGF) du secteur communal
 
 I. - Au deuxième alinéa de l’article L. 1211-3 du code général des collectivités territoriales, les mots : « à l’article L. 2334-7 » sont remplacés par les mots : « aux articles L. 2334-7 et L. 2334-7-1 » et les mots : « et L. 2334-13 » sont remplacés par les mots : «, L. 2334-13, L. 3334-4 et L. 4332-8 ainsi que les sommes mises en réserve et les abondements mentionnés à l’article L. 3335-2 ». II. - A l’article L. 2334-3 du même code, après la référence « L. 2334-5, » est insérée la référence : « L. 2334-7, ». III. - L’article L. 2334-7 du même code est ainsi modifié : 1° Au troisième alinéa, les mots : « Pour 2011 » sont remplacés par les mots : « A compter de 2011 » ; 2° Au quatrième alinéa, les mots : « en 2011 » sont remplacés par les mots : « à compter de 2011 » ; 3° Après le premier alinéa du 3° est inséré un alinéa ainsi rédigé : « A compter de 2012, ces mêmes montants peuvent être diminués selon un pourcentage identique pour l’ensemble des communes, dans les conditions prévues à l’article L. 2334-7-1. » ; 4° Le quatrième alinéa du 4° est ainsi rédigé : « A compter de 2012, les communes dont le potentiel fiscal par habitant est inférieur à 0,9 fois le potentiel fiscal moyen par habitant constaté pour l’ensemble des communes appartenant au même groupe démographique tel que défini à l’article L. 2334-3 bénéficient d’une attribution au titre de la garantie égale à celle perçue l’année précédente. Pour les communes dont le potentiel fiscal par habitant est supérieur ou égal à 0,9 fois le potentiel fiscal moyen par habitant constaté pour l’ensemble des communes appartenant au même groupe démographique, ce montant est diminué, dans les conditions prévues à l’article L. 2334-7-1, en proportion de leur population et de l’écart relatif entre le potentiel fiscal par habitant de la commune et le potentiel fiscal moyen par habitant constaté pour l’ensemble des communes appartenant au même groupe démographique. Cette minoration ne peut être supérieure à 6 % de la garantie perçue l’année précédente. » ; 5° Le onzième alinéa est ainsi rédigé : « 5° Une dotation en faveur des communes des parcs nationaux et des parcs naturels marins. Cette dotation comprend une première fraction dont le montant est réparti entre les communes dont le territoire est en tout ou partie compris dans le cœur d’un parc national mentionné à l’article L. 331-1 du code de l’environnement. L’attribution individuelle est déterminée en fonction de la superficie de chaque commune comprise dans le cœur de parc, cette superficie étant doublée pour le calcul de la dotation lorsqu’elle dépasse les 5 000 kilomètres carrés. Cette dotation comprend une seconde fraction dont le montant est réparti entre les communes insulaires dont le territoire est situé au sein d’un parc naturel marin mentionné à l’article L. 334-3 du code de l’environnement, en proportion de la superficie de chaque commune. A compter de 2011, ces montants sont respectivement fixés à 3,2 millions d’euros pour la première fraction et à 150 000 euros pour la seconde. » ; 6° Les seizième et dix-septième alinéas sont supprimés. IV. - Il est inséré au même code un article L. 2334-7-1 ainsi rédigé : « Art. L. 2334-7-1. - Afin de financer l’accroissement de la dotation de base mentionnée au 1° de l’article L. 2334-7, de la dotation d’intercommunalité mentionnée à l’article L. 5211-28 et, le cas échéant, du solde de la dotation d’aménagement prévu au troisième alinéa de l’article L. 2334-13, le comité des finances locales fixe, pour chaque exercice, le montant global des minorations appliquées à la garantie conformément au 4° de l’article L. 2334-7 et, en tant que de besoin, détermine un pourcentage de minoration appliqué aux montants correspondant aux montants antérieurement perçus au titre du I du D de l'article 44 de la loi de finances pour 1999 (n° 98-1266 du 30 décembre 1998) conformément au 3° de l’article L. 2334-7 et au deuxième alinéa de l’article L. 5211-28-1. « En cas d’insuffisance de ces mesures, le montant global des minorations prévu au 4° de l’article L. 2334-7 et le cas échéant, le pourcentage de minoration prévu au 3° du même article sont relevés à due concurrence. ». V. - Après le premier alinéa de l’article L. 5211-28-1 du même code, il est inséré un alinéa ainsi rédigé : « A compter de 2012, les montants correspondant aux montants antérieurement perçus au titre du I du D de l'article 44 de la loi de finances pour 1999 (n° 98-1266 du 30 décembre 1998) peuvent être diminués d’un pourcentage identique pour l’ensemble des établissements publics de coopération intercommunale à fiscalité propre, dans les conditions prévues à l’article L. 2334-7-1 ».
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 #### Évaluation préalable de l’article :
 
@@ -9228,7 +8993,6 @@ Alors qu’auparavant le Comité des finances locales (CFL) fixait la norme d’
 En outre, en 2011, les montant affectés à la dotation de solidarité urbaine et à la dotation de solidarité rurale ont été fixés dans la loi de finances, ainsi que le montant de l’écrêtement du complément de garantie, sans qu’aucune marge de manœuvre ne soit laissée au CFL.
 
 <!-- p. 247 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 247 -->
 
 ###### 1.3 Problème à résoudre, raisons pour lesquelles les moyens existants sont insuffisants et le cas échéant nécessité de procéder à une nouvelle modification des dispositifs existants
 
@@ -9259,7 +9023,6 @@ Le respect de la norme de stabilisation des concours de l’État aux collectivi
 En l’absence de la mesure proposée, le volume des dotations de péréquation communales diminuerait en 2012 et la progression de l’intercommunalité et de la population ne pourrait être financée.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ##### 3. Dispositif juridique
 
@@ -9322,7 +9085,6 @@ La disposition proposée, qui porte sur des relations entre administrations publ
 En favorisant la péréquation entre collectivités territoriales, la mesure proposée contribue à l’objectif de réduction des inégalités territoriales.
 
 <!-- p. 249 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 249 -->
 
 ###### 4.1.4 Incidences environnementales
 
@@ -9367,24 +9129,20 @@ Le dispositif proposé ne requiert pas de moyens particuliers pour sa mise en œ
 La disposition proposée s’applique pour une durée indéterminée à compter de 2012.
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ### Article 55 : Réforme des modalités de calcul des indicateurs de ressources des communes et des établissements publics de coopération intercommunale
 
 I. - L’article L. 2334-4 du code général des collectivités territoriales est ainsi rédigé : « Art.  L. 2334-4. - I. - Le potentiel fiscal d’une commune est déterminé en additionnant les montants suivants : « 1° Le produit déterminé par l’application aux bases communales d’imposition de taxe d'habitation, de taxe foncière sur les propriétés bâties et de taxe foncière sur les propriétés non bâties, du taux moyen national d’imposition de chacune de ces taxes ; « 2° La somme : « a) Du produit déterminé par l’application aux bases communales d’imposition de cotisation foncière des entreprises du taux moyen national d’imposition de cette taxe ; « b) Et des produits communaux et intercommunaux perçus au titre de la cotisation sur la valeur ajoutée des entreprises, de la taxe additionnelle à la taxe foncière sur les propriétés non bâties et des impositions forfaitaires sur les entreprises de réseaux prévus à l’article 1379 du code général des impôts ainsi que de la taxe sur les surfaces commerciales prévue au 6° de l’article L. 2331-3, dont les recettes ont été établies sur le territoire de la commune, sous réserve des dispositions du II du présent article ; « 3° La somme des montants positifs ou négatifs résultant de l’application des 1.1 et 2.1 de l’article 78 de la loi n° 2009-1673 du 30 décembre 2009 de finances pour 2010 perçus ou supportés l’année précédente par la commune ainsi que, pour les communes membres d’un groupement à fiscalité propre, une fraction des montants perçus ou supportés à ce titre par le groupement calculée au prorata de la population au 1er janvier de l’année de répartition. Pour les communes créées en application des dispositions de l’article L. 2113-2, les montants retenus la première année correspondent à la somme des montants perçus ou supportés par les communes préexistantes l’année précédente ; « 4° La somme des produits perçus par la commune au titre du prélèvement sur le produit des jeux prévu aux articles L. 2333-54 à L. 2333-57, de la taxe communale sur les entreprises exploitant des engins de remontées mécaniques prévue aux articles L. 2333-49 à L. 2333-53, de la surtaxe sur les eaux minérales prévue à l’article 1582 du code général des impôts et de la redevance des mines prévue à l’article 1519 du même code ; « 5° Le montant perçu l'année précédente au titre de la part de la dotation forfaitaire définie au 3° de l’article L. 2334-7, hors le montant correspondant à la compensation prévue au 2° bis du II de l'article 1648 B du code général des impôts dans sa rédaction antérieure à la loi de finances pour 2004 (n° 2003-1311 du 30 décembre 2003). « Les bases retenues sont les bases brutes de la dernière année dont les résultats sont connus servant à l’assiette des impositions communales. Les taux moyens nationaux retenus sont ceux constatés lors de la dernière année dont les résultats sont connus. Toutefois, pour les communes membres de groupements faisant application des dispositions de l’article 1609 nonies C du code général des impôts, un taux moyen national d’imposition spécifique à la taxe d’habitation est calculé pour l’application du 1° en fonction du produit perçu par ces seules communes. Les ressources et produits retenus sont ceux bruts de la dernière année dont les résultats sont connus. « II. - 1° Le potentiel fiscal d’une commune membre d’un groupement à fiscalité propre faisant application du régime fiscal défini à l’article 1609 nonies C du code général des impôts ou de celui défini à l’article 1609 quinquies C du même code est majoré de l’attribution de compensation perçue par la commune l’année précédente. « 2° Pour les communes membres d’un tel groupement, le potentiel fiscal est majoré de la différence, répartie entre elles au prorata de leur population, entre : « a) La somme des montants suivants :
 
 <!-- p. 251 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 251 -->
 
 « - Le produit perçu par le groupement au titre de la cotisation sur la valeur ajoutée des entreprises, des impositions forfaitaires sur les entreprises de réseaux, de la taxe additionnelle à la taxe foncière sur les propriétés non bâties, et de la taxe sur les surfaces commerciales ; « - Le produit déterminé par l’application aux bases intercommunales d’imposition de cotisation foncière des entreprises du taux moyen national d’imposition à cette taxe ; « - Le produit déterminé par l’application aux bases intercommunales d’imposition de taxe d’habitation du groupement appliquant l’article 1609 nonies C du code général des impôts du taux moyen national à cette taxe ; « - Le montant perçu par le groupement l’année précédente au titre de la part de la dotation de compensation prévue à l'article L. 5211-28-1 du présent code, hors le montant correspondant à la compensation prévue au 2° bis du II de l'article 1648 B du code général des impôts dans sa rédaction antérieure à la loi de finances pour 2004 précitée. « b) La somme des attributions de compensation mentionnées au 1° de l’ensemble des communes membres du groupement. « 3° Pour le calcul de la différence mentionnée au 2°, les bases retenues sont les bases brutes de la dernière année dont les résultats sont connus servant à l’assiette des impositions intercommunales. Le taux moyen national de cotisation foncière des entreprises est celui prévu au I du présent article. Pour les groupements faisant application du régime fiscal défini à l’article 1609 nonies C du code général des impôts, le taux moyen national à la taxe d’habitation retenu est celui constaté lors de la dernière année dont les résultats sont connus et calculé à partir des produits perçus par ces seuls groupements. Les produits retenus sont les produits bruts de la dernière année dont les résultats sont connus. Pour les communes membres d’un groupement faisant application de l’article 1609 quinquies C du code général des impôts, les produits retenus au a du 2° s’entendent uniquement de ceux relatifs à sa zone d’activité économique, les autres produits étant pris en compte conformément au I du présent article. « 4° Les attributions de compensation mentionnées au 1° et 2° sont celles définies aux V de l’article 1609 nonies C du code général des impôts, ainsi qu’aux 3 et 4 du III de l’article 1609 quinquies C du même code. « 5° Les dispositions des 1° et 2° ne s'appliquent pas aux communes auxquelles il est fait pour la première année application, par le groupement dont elles sont membres, des dispositions de l’article 1609 nonies C et du II de l’article 1609 quinquies C du code général des impôts. « III. - Lorsque l'institution du régime fiscal prévu à l'article 1609 nonies C du code général des impôts entraîne pour des communes membres de l'établissement public de coopération intercommunale faisant application de ce régime la cessation de l'application des dispositions de l'article 11 de la loi n° 80-10 du 10 janvier 1980 portant aménagement de la fiscalité directe locale, les bases ou les produits retenus pour déterminer leur potentiel fiscal tiennent compte de la correction de potentiel fiscal appliquée la dernière année précédant l'institution de ce régime. « Lorsque l'institution du régime fiscal prévu à l'article 1609 quinquies C du code général des impôts entraîne, pour des communes membres de l'établissement public de coopération intercommunale faisant application de ce régime, la cessation de l'application des dispositions de l'article 11 de la loi du 10 janvier 1980 mentionnée ci-dessus, les bases ou les produits retenus pour déterminer leur potentiel fiscal tiennent compte de la correction de potentiel fiscal appliquée la dernière année précédant l'institution de ce régime. « IV. - Le potentiel financier d'une commune est égal à son potentiel fiscal majoré du montant perçu par la commune l'année précédente au titre de la dotation forfaitaire définie à l'article L. 2334-7 hors la part mentionnée au 3° du même article. Il est minoré, le cas échéant, des prélèvements sur le produit des impôts directs locaux mentionnés au dernier alinéa de l'article L. 2334-7 et au III de l’article L. 2334-7-2 subis l'année précédente. Pour la commune de Paris, il est minoré du montant de sa participation obligatoire aux dépenses d’aide et de santé du département constaté dans le dernier compte administratif, dans la limite du montant constaté dans le compte administratif de 2007. « V. - Le potentiel fiscal par habitant et le potentiel financier par habitant sont égaux, respectivement, au potentiel fiscal et au potentiel financier de la commune divisés par le nombre d'habitants constituant la population de cette commune, telle que définie à l'article L. 2334-2. » II. - Le troisième alinéa de l’article L. 2334-5 du même code est ainsi rédigé : « - d’autre part, la fraction de son potentiel fiscal défini à l’article L. 2334-4 relative à la taxe d’habitation, la taxe foncière sur les propriétés bâties, la taxe foncière sur les propriétés non-bâties, et la taxe additionnelle à la taxe foncière sur les propriétés non-bâties. »
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 III. – Au b de l’article L. 2334-6 du même code, après les mots : « non bâties » sont insérés les mots : « et la taxe additionnelle à la taxe foncière sur les propriétés non bâties ». IV. - L’article L. 5211-30 du même code est ainsi modifié : 1° Le II est ainsi rédigé : « II. - Le potentiel fiscal des établissements publics de coopération intercommunale à fiscalité propre est déterminé en additionnant les montants suivants : « 1° Le produit déterminé par l’application aux bases intercommunales d’imposition de taxe d'habitation, de taxe foncière sur les propriétés bâties et de taxe foncière sur les propriétés non bâties, du taux moyen national d’imposition à chacune de ces taxes ; « 2° La somme : « a) Du produit déterminé par l’application aux bases intercommunales d’imposition de cotisation foncière des entreprises du taux moyen national d’imposition à cette taxe ; « b) Et des produits intercommunaux perçus au titre de la cotisation sur la valeur ajoutée des entreprises, de la taxe additionnelle à la taxe foncière sur les propriétés non bâties et des impositions forfaitaires sur les entreprises de réseaux prévus à l’article 1379-0 bis du code général des impôts ainsi que de la taxe sur les surfaces commerciales prévue au 6° de l’article L. 2331-3 du présent code ; « 3° La somme des montants positifs ou négatifs résultant de l’application des 1.1 et 2.1 de l’article 78 de la loi n° 2009-1673 du 30 décembre 2009 de finances pour 2010 perçus ou supportés par le groupement l’année précédente. Pour les groupements faisant application pour la première année des dispositions de l’article L. 5211-41-3, les montants correspondent à la somme des montants perçus ou supportés par les groupements préexistants l’année précédente ; « 4° Le montant perçu par le groupement l’année précédente au titre de la dotation de compensation prévue à l'article L. 5211-28-1, hors le montant correspondant à la compensation prévue au 2° bis du II de l’article 1648 B du code général des impôts dans sa rédaction antérieure à la loi de finances pour 2004 (n° 2003-1311 du 30 décembre 2003). « Par dérogation, le potentiel fiscal des communautés d'agglomération issues de la transformation de syndicats d'agglomération nouvelle est pondéré par le rapport entre les bases brutes par habitant de cotisation foncière des entreprises des communautés d’agglomération et la somme des bases brutes par habitant de cotisation foncière des entreprises des syndicats d'agglomération nouvelle et de ceux d'entre eux qui se sont transformés en communautés d'agglomération, sous réserve que ce rapport soit inférieur à 1. « Les bases retenues sont les bases brutes de la dernière année dont les résultats sont connus servant à l’assiette des impositions intercommunales. Les taux moyens nationaux sont calculés pour chaque catégorie de groupement telle que définie à l’article L. 5211-29 et correspondent au rapport entre les produits perçus par les groupements au titre de chacune de ces taxes et la somme des bases des groupements. Les ressources et produits retenus sont ceux bruts de la dernière année dont les résultats sont connus. » 2° Le III est ainsi modifié : a) aux deuxième, troisième, sixième et septième alinéas, les mots : « Les recettes provenant des quatre taxes directes locales» sont remplacés par les mots : « Les recettes provenant de la taxe d'habitation, de la taxe foncière sur les propriétés bâties, de la taxe foncière sur les propriétés non bâties, de la taxe additionnelle à la taxe foncière sur les propriétés non bâties, de la cotisation sur la valeur ajoutée des entreprises, de la cotisation foncière des entreprises, des impositions forfaitaires sur les entreprises de réseaux, de la taxe sur les surfaces commerciales » ; b) aux deuxième, troisième, sixième et septième alinéas, le mot : « perçues » est remplacé par les mots : « ainsi que les montants positifs ou négatifs résultant de l’application des 1.1 et 2.1 de l’article 78 de la loi de finances pour 2010 mentionnée ci-dessus perçus ou supportés » ; c) aux quatrième et huitième alinéas, les mots : « de taxe professionnelle » sont supprimés. V. - L’article L. 5334-16 du même code est ainsi rédigé : « Art. L. 5334-16. - Le potentiel fiscal des communes membres d’un syndicat d’agglomération nouvelle est calculé conformément aux dispositions de l’article L. 2334-4. Toutefois pour l’application de cet article, en lieu et place de l’attribution de compensation mentionnée au III de cet article, sont prises en compte les ressources de la commune mentionnées aux articles L. 5334-8 et L. 5334-9. »
 
 <!-- p. 253 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 253 -->
 
 #### Évaluation préalable de l’article :
 
@@ -9417,7 +9175,6 @@ Jusqu’en 2011, le potentiel fiscal des communes était calculé en appliquant 
 Les modalités de calcul de l’effort fiscal, qui correspond au rapport entre le produit fiscal perçu par la commune et les EPCI auxquels elle appartient et qui concerne les « impôts ménages », sont inchangées depuis 1999. De même, les modalités de calcul du potentiel fiscal « 3 taxes » (potentiel fiscal calculé sans la taxe professionnelle) n’ont pas évolué depuis lors.
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ###### 1.2.2 Les EPCI
 
@@ -9454,7 +9211,6 @@ Les II à V de l’article répondent à la même logique d’adaptation des ind
 L’objectif visé est de conserver une certaine stabilité des modalités de calcul des indicateurs de ressources en maintenant la logique qui prévalait antérieurement (notamment en ce qui concerne les modalités de prise en compte des ressources de l’EPCI auquel la commune appartient au sein du calcul de son potentiel fiscal).
 
 <!-- p. 255 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 255 -->
 
 En effet, les différents indicateurs de ressources doivent continuer à remplir leurs objectifs respectifs :
 
@@ -9511,7 +9267,6 @@ Il est nécessaire de modifier les dispositions suivantes :
 - l’article L. 2334-5 du CGCT ;
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 - l’article L. 5211-30 du CGCT ;
 
@@ -9564,7 +9319,6 @@ La disposition proposée n’a pas d’incidence sur l’emploi public et la cha
 En l’absence de mesure particulière propre aux collectivités d’outre-mer, la consultation de leurs organes délibérants n’a pas été requise.
 
 <!-- p. 257 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 257 -->
 
 ###### 5.2 Consultations facultatives
 
@@ -9585,14 +9339,12 @@ Le dispositif proposé ne requiert pas de moyens particuliers pour sa mise en œ
 Cette disposition s’applique à la répartition des dotations à compter de 2012.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ### Article 56 : Mesures relatives à la dotation de solidarité urbaine (DSU), à la dotation de solidarité rurale (DSR), à la dotation nationale de péréquation (DNP), à la dotation d’intercommunalité (DI), à la dotation de développement urbain (DDU), à la dotation d’équipement des territoires ruraux (DETR) et à la dotation particulière élu local (DPEL)
 
 I. - Le code général des collectivités territoriales est ainsi modifié : 1° Au deuxième alinéa de l’article L. 2113-22, les mots : « chacune des deux fractions » sont remplacés par les mots : « chacune des trois fractions » ; 2° L’article L. 2334-13 est complété par deux alinéas ainsi rédigés : « En 2012, les montants mis en répartition au titre de la dotation de solidarité urbaine et de cohésion sociale et de la dotation de solidarité rurale augmentent au moins, respectivement, de 60 millions d'euros et de 39 millions d’euros par rapport aux montants mis en répartition en 2011. Le montant mis en répartition au titre de la dotation nationale de péréquation est au moins égal à celui mis en répartition l’année précédente. Le comité des finances locales peut majorer le montant de ces dotations, en compensant les majorations correspondantes dans les conditions prévues à l’article L. 2334-7-1. » ; 3° L’article L. 2334-14-1 est ainsi modifié : a) Au quatrième alinéa du III, les mots : « taxe professionnelle » sont remplacés par les mots : « cotisation foncière des entreprises » ; b) Au premier alinéa du V, les mots : « de la seule taxe professionnelle » sont remplacés par les mots : « des seuls produits mentionnés au 2° du I de l’article L. 2334-4 » ; c) Aux premier et deuxième alinéas du V, les mots : « potentiel financier » sont remplacés par les mots : « potentiel fiscal » ; d) Le VI est ainsi rédigé : « VI. - A compter de 2012, l’attribution au titre de la part principale ou de la part majoration de la dotation nationale de péréquation revenant à une commune éligible ne peut être ni inférieure à 90 % ni supérieure à 120 % du montant perçu l’année précédente. « Lorsqu’une commune cesse en 2012 d’être éligible à la part principale ou à la part majoration de la dotation nationale de péréquation, elle perçoit, à titre de garantie, une attribution égale à 90 % en 2012, 75 % en 2013 et 50 % en 2014, du montant perçu en 2011 au titre de la part de dotation à laquelle elle n’a plus droit. » ; 4° L’article L. 2334-18-1 est ainsi modifié : a) Au début du second alinéa, les mots : « A compter de 2006 » sont remplacés par les mots : « Pour les années 2006, 2007 et 2008, » ; b) La deuxième phrase du second alinéa est ainsi rédigée : « Le présent alinéa ne s’applique pas à compter de 2009 » ; 5° Après le troisième alinéa de l’article L. 2334-18-3, il est inséré un alinéa ainsi rédigé : « A titre dérogatoire en 2012, lorsqu’une commune cesse d’être éligible à la dotation de solidarité urbaine et de cohésion sociale, elle perçoit, à titre de garantie, une dotation égale à 90 % en 2012, 75 % en 2013 et 50 % en 2014 du montant perçu en 2011. » ; 6° Au premier alinéa de l’article L. 2334-18-4, les mots : « En 2010 et en 2011, » sont remplacés par les mots : « A compter de 2010, » ; 7° Les deux derniers alinéas de l’article L. 2334-21 sont ainsi rédigés : « Lorsqu'une commune cesse d'être éligible en 2012 à cette fraction de la dotation de solidarité rurale, elle perçoit, à titre de garantie, une attribution égale à 90 % en 2012, 75 % en 2013 et 50 % en 2014 du montant perçu en 2011.
 
 <!-- p. 259 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 259 -->
 
 « A compter de 2012, l’attribution d’une commune éligible ne peut être ni inférieure à 90 % ni supérieure à 120 % du montant perçu l’année précédente. » ; 8° Les deux derniers alinéas de l’article L. 2334-22 sont ainsi rédigés : « Lorsqu'une commune cesse d'être éligible en 2012 à cette fraction de la dotation de solidarité rurale, elle perçoit, à titre de garantie, une attribution égale à 90 % en 2012, 75 % en 2013 et 50 % en 2014 du montant perçu en 2011. « A compter de 2012, l’attribution au titre de cette fraction d’une commune éligible ne peut être ni inférieure à 90 % ni supérieure à 120 % du montant perçu l’année précédente. » ; 9° Après le c du 2°de l’article L. 2334-33, il est inséré un alinéa ainsi rédigé : «d) Les communes nouvelles issues de la transformation d’établissements publics de coopération intercommunale éligibles à la dotation d’équipement des territoires ruraux l’année précédant leur transformation sont réputées remplir, pendant les trois premiers exercices à compter de leur création, les conditions de population mentionnées aux a et b. » ; 10° Au premier alinéa de l’article L. 2334-41, les mots : « à l’article L. 2334-41 » sont remplacés par les mots : « à l’article L. 2334-40 » ; 11° Après le troisième alinéa de l’article L. 2335-1, il est inséré un alinéa ainsi rédigé : « Lorsqu'une commune cesse d'être éligible en 2012 à cette dotation, elle perçoit en 2012, à titre de garantie non renouvelable, une attribution égale à la moitié de celle qu’elle a perçue en 2011. » ; 12° L’article L. 5211-33 est ainsi modifié : a) Au premier alinéa du I, les mots : « à 80 % » sont remplacés par les mots : « à 90 % » ; b) Le I est complété par un alinéa ainsi rédigé : « A compter de 2012, une communauté de communes ou une communauté d'agglomération qui ne change pas de catégorie de groupement après le premier janvier de l’année précédant celle au titre de laquelle la dotation d’intercommunalité est perçue ne peut bénéficier d’une attribution par habitant au titre de la dotation d’intercommunalité supérieure à 120 % du montant perçu au titre de l’année précédente. ». II. - En 2012, le montant de la dotation de développement urbain prévue à l’article L. 2334-40 du code général des collectivités territoriales est fixé à 50 millions d'euros.
 
@@ -9613,7 +9365,6 @@ Après prélèvement de la dotation d'intercommunalité et de la quote-part dest
 La loi de finances pour 2009 a amorcé la réforme de la DSU en prévoyant pour 2009 un dispositif de répartition à trois niveaux :
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 - la première moitié des communes de 10 000 habitants et plus, classées selon l’indice synthétique de ressources et de charges défini à l’article L. 2334-17 du CGCT, a perçu une attribution égale à celle de 2008 majorée de 2 % ;
 
@@ -9664,7 +9415,6 @@ La DDU est une dotation budgétaire (versée à partir du programme 119 « Conco
 Pour contribuer à la démocratisation des mandats locaux, les petites communes rurales reçoivent une dotation particulière (66 M€ en 2011) prélevée sur les recettes de l'État et déterminée, chaque année, en fonction de la population totale de ces communes ainsi que de leur potentiel financier. Aucune garantie de sortie n’est aujourd’hui prévue pour cette dotation pour les collectivités cessant d’être éligibles.
 
 <!-- p. 261 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 261 -->
 
 ###### 1.2 Description des dispositifs juridiques en vigueur et date de leur dernière modification
 
@@ -9701,7 +9451,6 @@ Ainsi, afin d’assurer une certaine stabilité des ressources des collectivité
 Enfin, deux mesures (le 1° et le 9° du I) sont des mesures d’ajustement pour assurer le fonctionnement de dispositions concernant les communes nouvelles prévues par la loi du 16 décembre 2010 de réforme des collectivités territoriales. Sans ces dispositions, les garanties prévues pour les communes nouvelles au titre de la DSR et de la DETR seraient inopérantes.
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ###### 1.4 Objectifs poursuivis par la réforme (présentation de la logique de l’intervention)
 
@@ -9740,7 +9489,6 @@ L’abondement de la DSU, de la DSR et de la DDU permet de mettre en œuvre la p
 La mise en place de garanties spécifiques pour 2012 permettra d’amortir les grandes variations de dotations induites par la réforme de la fiscalité directe locale. En 2012, le nombre de collectivités devenant inéligibles ou qui voient leur attribution « spontanée » baisser sera nettement plus important qu’habituellement, ce qui plaide pour la mise en place de mécanismes spécifiques. Inversement, certaines collectivités pouvaient  voir leur montant de dotation augmenter considérablement, il convient dès lors d’encadrer la progression des dotations afin de dégager des marges de manœuvre.
 
 <!-- p. 263 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 263 -->
 
 ##### 3. Dispositif juridique
 
@@ -9805,7 +9553,6 @@ Les dispositions proposées, qui portent sur des relations entre administrations
 Les dispositions proposées n’ont pas d’incidence sociale.
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ###### 4.1.4 Incidences environnementales
 
@@ -9850,14 +9597,12 @@ Le dispositif proposé ne requiert pas de moyens particuliers pour sa mise en œ
 Cette disposition a un impact sur les dotations versées (répartition de la DSU et de la DSR, montant de la DDU) au titre de l’année 2012.
 
 <!-- p. 265 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 265 -->
 
 ### Article 57 : Modalités de répartition de la dotation de péréquation des régions
 
 I. - L’article L. 4332-5 du code général des collectivités territoriales est ainsi rédigé : « Art. L. 4332-5. - L’indicateur de ressources fiscales de chaque région et de la collectivité territoriale de Corse pris en compte pour l’application de l’article L. 4332-8 est égal à la somme : « a) Des produits perçus par la collectivité au titre des impositions prévues aux articles 1599 bis et 1599 quindecies du code général des impôts ; « b) Et des produits de taxe intérieure de consommation sur les produits pétroliers résultant de la réfaction prévue au troisième alinéa du 2 de l’article 265 du code des douanes perçus par la collectivité. « Cette somme est minorée, le cas échéant, du prélèvement prévu au III du 2.3 de l’article 78 de la loi n° 2009-1673 du 30 décembre 2009 de finances pour 2010. « Les ressources et produits retenus sont ceux bruts de la dernière année dont les résultats sont connus. » II. - L’article L. 4332-6 du même code est abrogé. III. - L’article L. 4332-7 du même code est complété par un alinéa ainsi rédigé : « A compter de 2012, le montant de la dotation forfaitaire de chaque région et de la collectivité territoriale de Corse est égal au montant perçu l’année précédente, minoré le cas échéant selon un taux fixé par le Comité des finances locales afin d’abonder la dotation prévue à l’article L. 4332-8. » IV. - L’article L. 4332-8 du même code est ainsi modifié : 1° Le premier alinéa est remplacé par trois alinéas ainsi rédigés : « Bénéficient d'une dotation de péréquation : « 1° Les régions métropolitaines et la collectivité territoriale de Corse dont l'indicateur de ressources fiscales par habitant est inférieur à l'indicateur de ressources fiscales moyen par habitant de l'ensemble des régions métropolitaines et de la collectivité territoriale de Corse et dont le produit intérieur brut par habitant est inférieur à 1,3 fois le produit intérieur brut moyen par habitant de l'ensemble des régions métropolitaines et de la collectivité territoriale de Corse ; « 2° Et les régions d'outre-mer. » 2° Le deuxième alinéa est complété par une phrase ainsi rédigée : « Dans les conditions prévues au dernier alinéa de l’article L. 4332-7, le Comité des finances locales peut majorer les montants consacrés à l’augmentation de la dotation de péréquation d'un montant ne pouvant excéder 5 % des ressources affectées à cette dotation l'année précédente. ». 3° Les cinquième et sixième alinéas sont remplacés par trois alinéas ainsi rédigés : « 1° Pour moitié, proportionnellement à l'écart relatif entre l’indicateur de ressources fiscales moyen par habitant de l'ensemble des régions métropolitaines et de la collectivité territoriale de Corse et l’indicateur de ressources fiscales par habitant de chaque collectivité, pondéré par sa population. « 2° Pour moitié, proportionnellement au rapport entre l’indicateur de ressources fiscales moyen par kilomètre carré de l'ensemble des régions métropolitaines et de la collectivité territoriale de Corse et l’indicateur de ressources fiscales par kilomètre carré de chaque collectivité bénéficiaire. « Pour les années 2012 à 2014, les collectivités éligibles à la dotation de péréquation des régions qui l’étaient en 2011 ne peuvent percevoir une attribution inférieure à 90 % du montant perçu l’année précédente au titre de la dotation de péréquation. A compter de 2015, les collectivités qui n’ont pas cessé d’être éligibles depuis 2011 ne peuvent percevoir une attribution inférieure à 70 % du montant perçu en 2011 au titre de la dotation de péréquation. Les sommes nécessaires à cette garantie sont prélevées sur les crédits affectés à la dotation de péréquation, après prélèvement de la quote-part consacrée aux régions d'outre-mer. » 4° Le dernier alinéa est remplacé par deux alinéas ainsi rédigés : « Lorsqu’une collectivité éligible à la dotation de péréquation des régions en 2011 cesse de remplir les conditions requises pour bénéficier de la dotation de péréquation en 2012, 2013 ou 2014, cette collectivité perçoit, à titre de garantie sur trois ans, deux ans ou un an selon qu’elle a cessé d’être éligible respectivement en 2012, 2013 ou 2014, une attribution égale à 90 % en 2012, 75 % en 2013 et 50 % en 2014 de l’attribution perçue en 2011. Les sommes nécessaires à cette garantie sont prélevées sur les crédits affectés à la dotation de péréquation, après prélèvement de la quote-part consacrée aux régions d'outre-mer. « Le produit intérieur brut pris en compte pour l'application du présent article est le dernier produit intérieur brut connu au 1er janvier de l’année de répartition dont le montant est fixé de manière définitive par l'institut national de la statistique et des études économiques. » V. - L’article L. 4434-9 du même code est ainsi modifié : 1° Le premier alinéa est complété par une phrase ainsi rédigée : « Le montant de cette quote-part ne peut toutefois progresser de plus de 2,5 % par rapport au montant de l’année précédente. » 2° Le troisième alinéa est remplacé par un alinéa ainsi rédigé : « 1° Pour moitié, proportionnellement à l'écart relatif entre l’indicateur de ressources fiscales moyen par habitant de l'ensemble des régions et de la collectivité territoriale de Corse et l’indicateur de ressources fiscales par habitant de chaque collectivité, pondéré par sa population. »
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 #### Évaluation préalable de l’article :
 
@@ -9876,7 +9621,6 @@ L’article 183 de la loi n°2010-1657 du 29 décembre 2010 de finances initiale
 Enfin, les modalités de répartition outre-mer de la quote-part de péréquation sont régies par l’article L. 4434-9 du CGCT.
 
 <!-- p. 267 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 267 -->
 
 ###### 1.3 Problème à résoudre, raisons pour lesquelles les moyens existants sont insuffisants et le cas échéant nécessité de procéder à une nouvelle modification des dispositifs existants
 
@@ -9921,7 +9665,6 @@ d) Le cas des régions devenant inéligibles
 L’article L. 2334-8 du CGCT prévoit qu’en cas de perte d’éligibilité à la dotation de péréquation, les régions bénéficient l’année de sortie d’une attribution non renouvelable correspondant à 50 % de l’attribution perçue l’année précédente.
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 Cette disposition semble devoir être complétée par une garantie de sortie dégressive sur plusieurs années afin d’éviter une sortie brutale de régions qui étaient éligibles avant la réforme.
 
@@ -9962,7 +9705,6 @@ Ces propositions de réforme sont le résultat d’un travail réalisé en commu
 Afin d’accroître les masses consacrées au financement de la péréquation, il est prévu que le CFL puisse décider de procéder à un écrêtement de la dotation forfaitaire des régions. Cette disposition permet donc d’offrir des marges de manœuvre supplémentaires pour renforcer la péréquation à enveloppe fermée.
 
 <!-- p. 269 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 269 -->
 
 Il est proposé de définir à compter de 2012 un nouvel indicateur de ressources (l’IRRF) pour les régions et d’adapter à ce dernier les modalités de la répartition des dotations de péréquation verticale régionale. Les attributions des régions éligibles à la part péréquation demeurent organisées autour de deux parts : la première part est calculée en fonction de l’indice de ressources par habitant, la seconde en fonction de l’indice de ressources rapporté à la superficie pour les régions métropolitaines et en fonction des dépenses totales pour les régions ultramarines. L’effort fiscal, qui était pris en compte pour le calcul de la première part, est toutefois supprimé, aucune ressource n’étant potentialisée au sein de l’IRRF.
 
@@ -10021,7 +9763,6 @@ Il est par ailleurs compatible avec le droit européen en vigueur ou en cours d�
 <!-- /tableau -->
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ##### 4. Impact de la disposition envisagée
 
@@ -10074,7 +9815,6 @@ Les mesures prévues dans le présent article font l’objet d’une présentati
 Aucun texte d’application n’est nécessaire.
 
 <!-- p. 271 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 271 -->
 
 ###### 6.2 Le cas échéant, moyens autres que budgétaires et juridiques nécessaires à la mise en place du dispositif proposé (formalités administratives, évolution de l’organisation administrative, …)
 
@@ -10085,19 +9825,16 @@ Le dispositif proposé ne requiert pas de moyens particuliers pour sa mise en œ
 Cette disposition a un impact sur le montant des dotations versées au titre de l’année 2012. Les nouvelles modalités de répartition de la part péréquation de la DGF des régions entrent en vigueur pour une durée indéterminée.
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ### Article 58 : Création du Fonds national de péréquation des recettes fiscales intercommunales et communales (FPIC)
 
 I. - Au titre III du livre III de la deuxième partie du code général des collectivités territoriales, le chapitre VI devient le chapitre VII et comprend les articles L. 2336-1, L. 2336-2 et L. 2336-3, qui deviennent respectivement les articles L. 2337-1, L. 2337-2 et L. 2337-3. Il est rétabli dans ce titre un chapitre VI ainsi rédigé : « Chapitre VI : Péréquation des recettes fiscales « Art. L. 2336-1. - I. - A compter de 2012, il est créé, à destination des communes et établissements publics de coopération intercommunale à fiscalité propre, un fonds national de péréquation des recettes fiscales intercommunales et communales. « II. - 1° Les ressources de ce fonds de péréquation en 2012, 2013 et 2014 sont fixées respectivement à 250, 500 et 750 millions d’euros. A compter de 2015, les ressources du fonds sont fixées à 2 % des recettes fiscales des communes et leurs groupements dotés d’une fiscalité propre. « 2° Les ressources fiscales mentionnées au 1° correspondent pour les communes à celles mentionnées au 1° du a de l’article L. 2331-3 et, pour les établissements publics de coopération intercommunale dotés d’une fiscalité propre, à celles définies au premier alinéa du 1° de l’article L. 5214-23 s’agissant des communautés de communes, au 1° de l’article L. 5215-32 s’agissant des communautés urbaines et des métropoles et au premier alinéa du 1° de l’article L. 5216-8 s’agissant des communautés d’agglomération. « Les ressources retenues sont les ressources brutes de la dernière année dont les résultats sont connus. « III. - Pour la mise en œuvre de ce fonds de péréquation, un ensemble intercommunal est constitué d’un établissement public de coopération intercommunale à fiscalité propre et de ses communes membres au 1er janvier de l’année de répartition des ressources du présent fonds. « IV. - Pour la mise en œuvre de ce fonds de péréquation, sont définis des groupes démographiques communs aux ensembles intercommunaux et aux communes n’appartenant à aucun groupement à fiscalité propre en fonction de l'importance de leur population. Ces groupes démographiques sont définis comme suit : « a) De 0 à 9 999 habitants ; « b) De 10 000 à 19 999 habitants ; « c) De 20 000 à 49 999 habitants ; « d) De 50 000 à 99 999 habitants ; « e) De 100 000 à 199 999 habitants ; « f) De 200 000 habitants et plus ; « Art. L. 2336-2. - I. - A compter de 2012, le potentiel fiscal agrégé d’un ensemble intercommunal est déterminé en additionnant les montants suivants : « 1° Le produit déterminé par l’application aux bases d’imposition communales de taxe d'habitation, de taxe foncière sur les propriétés bâties et de taxe foncière sur les propriétés non bâties, du taux moyen national d’imposition à chacune de ces taxes ; « 2° La somme : « a) Du produit déterminé par l’application aux bases communales d’imposition de cotisation foncière des entreprises du taux moyen national d’imposition à cette taxe ; « b) Et des produits de la cotisation sur la valeur ajoutée des entreprises, des impositions forfaitaires sur les entreprises de réseaux et de la taxe additionnelle à la taxe foncière sur les propriétés non bâties prévus à l’article 1379 et 1379-0 bis du code général des impôts ainsi que de la taxe sur les surfaces commerciales prévue au 6° de l’article L. 2331-3 perçus par le groupement et ses communes membres ; « 3° La somme des montants positifs ou négatifs résultant de l’application des 1.1 et 2.1 de l’article 78 de la loi n° 2009-1673 du 30 décembre 2009 de finances pour 2010 perçus ou supportés par le groupement et ses communes membres l’année précédente ;
 
 <!-- p. 273 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 273 -->
 
 « 4° La somme des produits perçus par le groupement et ses communes membres au titre du prélèvement sur le produit des jeux prévu aux articles L. 2333-54 à L. 2333-57, de la taxe communale sur les entreprises exploitant des engins de remontées mécaniques prévue aux articles L. 2333-49 à L. 2333-53, de la surtaxe sur les eaux minérales prévue à l’article 1582 du code général des impôts et de la redevance communale des mines prévue à l’article 1519 du même code ; « 5° Les montants perçus l'année précédente par les communes appartenant au groupement au titre de leur part de la dotation forfaitaire définie au 3° de l’article L. 2334-7, hors le montant correspondant à la compensation prévue au 2° bis du II de l'article 1648 B du code général des impôts dans sa rédaction antérieure à la loi de finances pour 2004 (n° 2003-1311 du 30 décembre 2003) et par le groupement au titre de la dotation de compensation prévue à l'article L. 5211-28-1 hors le montant correspondant à la compensation prévue au 2° bis du II de l’article 1648 B du code général des impôts dans sa rédaction antérieure à la loi de finances pour 2004 mentionnée ci-dessus. « Les bases retenues sont les bases brutes de la dernière année dont les résultats sont connus servant à l’assiette des impositions communales. Les produits retenus sont les produits bruts de la dernière année dont les résultats sont connus. Les taux moyens nationaux retenus sont ceux constatés lors de la dernière année dont les résultats sont connus. « Le potentiel financier agrégé d’un ensemble intercommunal est égal à son potentiel fiscal agrégé, majoré de la somme des dotations forfaitaires définies à l’article L. 2334-7 perçues par les communes membres l'année précédente, hors la part mentionnée au 3° du même article. Il est minoré le cas échéant des prélèvements sur le produit des impôts directs locaux mentionnés au dernier alinéa de l'article L. 2334-7 et au III de l’article L. 2334-7-2 et réalisés l'année précédente sur le groupement et ses communes membres. « Le potentiel fiscal et le potentiel financier des communes n’appartenant à aucun établissement public de coopération intercommunale à fiscalité propre sont calculés selon les modalités définies à l’article L. 2334-4. « II. - Pour les ensembles intercommunaux et les communes n’appartenant à aucun groupement à fiscalité propre de la région Île-de-France, le potentiel financier agrégé ou le potentiel financier est minoré ou majoré respectivement de la somme des montants prélevés ou perçus l’année précédente en application des articles L. 2531-13 et L. 2531-14. « III. - Le potentiel financier agrégé par habitant est égal au potentiel financier agrégé de l’ensemble intercommunal divisé par le nombre d'habitants constituant la population de cet ensemble. « IV. - Le potentiel financier agrégé moyen par habitant d’un groupe démographique tel que défini au IV de l’article L. 2336-1 est égal à la somme des potentiels financiers agrégés des ensembles intercommunaux et des potentiels financiers des communes n’appartenant à aucun groupement à fiscalité propre du groupe démographique rapportée à la population de l’ensemble des communes du groupe démographique. » « Art. L. 2336-3. - I. - Le fonds national de péréquation des recettes fiscales intercommunales et communales est alimenté par un prélèvement sur les ressources fiscales des ensembles intercommunaux et des communes n’appartenant à aucun groupement à fiscalité propre de métropole et des départements d’outre-mer à l’exception du Département de Mayotte, selon les modalités suivantes : « 1° Sont contributeurs au fonds : « a) Les ensembles intercommunaux dont le potentiel financier agrégé par habitant tel que défini à l’article L. 2336-2 est supérieur à 90 % du potentiel financier agrégé moyen par habitant de leur groupe démographique tel que défini au même article ; « b) Les communes n’appartenant à aucun groupement à fiscalité propre dont le potentiel financier par habitant, tel que défini à l’article L. 2336-2, est supérieur à 90 % du potentiel financier agrégé moyen par habitant de leur groupe démographique tel que défini au même article. « 2° Le prélèvement calculé afin d’atteindre chaque année le montant prévu au II de l’article L. 2336-1, est réparti entre les ensembles intercommunaux et les communes n’appartenant à aucun groupement à fiscalité propre mentionnés au 1° en fonction de l'écart relatif entre le potentiel financier agrégé par habitant de l’ensemble intercommunal ou le potentiel financier par habitant de la commune, d’une part, et le potentiel financier agrégé moyen par habitant de leur groupe démographique, d’autre part, multiplié par la population de l’ensemble intercommunal ou de la commune. « 3° Le prélèvement calculé pour chaque ensemble intercommunal conformément au 2° est réparti entre l’établissement public de coopération intercommunale et ses communes membres au prorata des produits qu’ils ont perçus chacun au titre des ressources mentionnées aux 1° à 5° du I de l’article L. 2336-2, minorées pour les établissements publics de coopération intercommunale de la somme des attributions de compensation versées à chacune de ses communes membres. Toutefois, les modalités de répartition interne de ce prélèvement peuvent être fixées librement par délibération, prise avant le 30 juin de l’année de répartition, du conseil de l’établissement public de coopération intercommunale statuant à l’unanimité. « 4° La somme des prélèvements opérés en application du 2° du présent article et de ceux effectués en application de l’article L. 2531-13 au titre de l’année précédente ne peuvent excéder, pour chaque ensemble intercommunal ou chaque commune mentionnés au 1°, 15 % du produit qu’ils ont perçu au titre des ressources mentionnées aux 1° à 5° du I de l’article L. 2336-2 l’année de répartition. « II. - Le prélèvement individuel calculé pour chaque commune et chaque établissement public de coopération intercommunale conformément au 2° et 3° du I est effectué sur les douzièmes, prévus par l'article L. 2332-2 et le II de l’article 46 de la loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006, de la collectivité concernée. « Art. L. 2336-4. - I. - Il est prélevé sur les ressources du fonds national de péréquation des recettes fiscales intercommunales et communales une quote-part destinée aux communes et établissements publics de coopération intercommunale à fiscalité propre des départements d’outre-mer, de la Nouvelle-Calédonie, de la Polynésie française, de la collectivité territoriale de Saint-Pierre-et-Miquelon et des circonscriptions territoriales de Wallis-et-Futuna. Cette quote-part est calculée en appliquant au montant des ressources du fonds national de péréquation des recettes fiscales intercommunales et communales le rapport, majoré de 33 %, existant d'après le dernier recensement de population entre la population des départements d’outre-mer, de la Nouvelle-Calédonie, de la Polynésie française, de la collectivité territoriale de Saint-Pierre-et-Miquelon et des circonscriptions territoriales de Wallis-et-Futuna et celle des communes de métropole et des départements d'outre-mer, de la Nouvelle-Calédonie, de la Polynésie française, de la collectivité territoriale de Saint-Pierre-et-Miquelon et des circonscriptions territoriales de Wallis-et-Futuna. Cette quote-part est répartie en deux enveloppes destinées respectivement à l’ensemble des départements d’outre-mer à l’exception de Mayotte, et à la Nouvelle-Calédonie, la Polynésie française, la collectivité territoriale de Saint-Pierre-et-Miquelon, les circonscriptions territoriales de Wallis-et-Futuna et au Département de Mayotte, calculées proportionnellement à la population issue du dernier recensement de population. « II. - L’enveloppe revenant aux communes et établissements publics de coopération intercommunale des départements d’outre-mer à l’exception de Mayotte est répartie dans les conditions prévues à l’article L. 2336-5. « Pour l’application de cet article, un potentiel financier agrégé de référence et un revenu par habitant de référence sont calculés pour l’ensemble des ensembles intercommunaux et des communes n’appartenant à aucun groupement à fiscalité propre des départements d’outre-mer à l’exception de Mayotte. « Art. L. 2336-5. - I. - Après prélèvement de la quote-part prévue à l’article L. 2336-4, les ressources du fonds national de péréquation des recettes fiscales intercommunales et communales sont réparties entre les communes et les établissements publics à fiscalité propre de métropole selon les modalités suivantes : « 1° Bénéficient d’une attribution au titre du fonds, la première moitié des ensembles intercommunaux et des communes n’appartenant à aucun groupement à fiscalité propre classés en fonction décroissante d'un indice synthétique de ressources et de charges. « 2° Pour chaque ensemble intercommunal et chaque commune n’appartenant à aucun groupement à fiscalité propre, l'indice synthétique de ressources et de charges mentionné au 1° est fonction : « a) Du rapport entre le potentiel financier agrégé moyen par habitant de son groupe démographique défini à l’article L. 2336-2 et le potentiel financier agrégé par habitant de l’ensemble intercommunal ou le potentiel financier par habitant de la commune n’appartenant à aucun groupement à fiscalité propre définis au même article ; « b) Et du rapport entre le revenu moyen par habitant des collectivités de métropole et le revenu par habitant de l’ensemble intercommunal ou de la commune n’appartenant à aucun groupement à fiscalité propre. « Le revenu pris en compte est le dernier revenu fiscal de référence connu. La population prise en compte est celle issue du dernier recensement de population. « L'indice synthétique de ressources et de charges est obtenu par addition des rapports définis aux a et b en pondérant le premier par 50 % et le second par 50 %. « 3° L'attribution revenant à chaque ensemble intercommunal et chaque commune n’appartenant à aucun groupement à fiscalité propre mentionnés au 1° est calculé en fonction du produit de sa population telle que définie à l’article L. 2334-2 par son indice synthétique défini au 2°. « 4° L’attribution revenant à chaque ensemble intercommunal mentionné au 3° est répartie entre l’établissement public de coopération intercommunale et ses communes membres au prorata des produits qu’ils ont perçus chacun l’année précédente au titre des ressources mentionnées au I de l’article L. 2336-2. « II. - Toutefois, il peut être dérogé aux modalités de répartition définies au I dans les conditions suivantes :
 
 <!-- p. 275 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 275 -->
 
 « 1° Les établissements publics de coopération intercommunale et les conseils municipaux de leurs communes membres peuvent procéder, par délibérations concordantes prises avant le 30 juin de l’année de répartition à la majorité qualifiée telle que mentionnée au premier alinéa du II de l’article L. 5211-5, à une répartition du reversement mentionné au 3° du I entre le groupement et ses communes membres en fonction du coefficient d’intégration fiscale défini au III de l’article L. 5211-30. La répartition du reversement entre communes membres est ensuite opérée au prorata des produits qu’elles ont perçus chacune l’année précédente au titre des ressources mentionnées au I de l’article L. 2336-2. « 2° Le conseil de l’établissement public de coopération intercommunale peut procéder par délibération à l’unanimité prise avant le 30 juin de l’année de répartition à une répartition du reversement mentionné au 3° du I selon des modalités librement fixées par le conseil. « III. - Les reversements individuels déterminés pour chaque commune et chaque établissement public de coopération intercommunale conformément aux 3° et 4° du I sont opérés par voie de douzième. « Art. L. 2336-6. - A compter de 2013, les ensembles intercommunaux et les communes n’appartenant à aucun groupement à fiscalité propre qui cessent d'être éligibles au reversement des ressources du fonds national de péréquation des recettes fiscales intercommunales et communales perçoivent la première année au titre de laquelle ils ont cessé d’être éligibles, à titre de garantie non renouvelable, une attribution égale à la moitié de celle perçue l'année précédente. Les sommes nécessaires sont prélevées sur les ressources du fonds avant application des dispositions du I de l’article L. 2336-5. « Art. L. 2336-7. - Sauf mention contraire, la population à prendre en compte pour l'application des articles L. 2336-1 à L. 2336-6 est celle définie à l'article L. 2334-2. II. - Aux articles L. 2564-69, L. 2573-56, L. 3336-1 et L. 4333-1 du même code, les références aux articles L. 2336-1 à 2336-3 sont remplacées par des références aux articles L. 2337-1 à L. 2337-3. A l’article L. 331-26 du code de l’urbanisme, la référence aux articles L. 2336-1 et suivants du code général des collectivités territoriales est remplacée par une référence aux articles L. 2337-1 et suivants de ce code. III. - Les I à VII et le IX de l’article 125 de la loi n° 2010-657 du 29 décembre 2010 de finances pour 2011 sont abrogés. IV. - Un décret en Conseil d’État fixe les modalités d’application du présent article.
 
@@ -10116,7 +9853,6 @@ Bien que ne fixant pas de règles précises pour la mise en place du fonds de p�
 - d’une part, que le rapport d’inspections remis en juin 2010 présente les évolutions nécessaires au fonctionnement du FSRIF (Fonds de solidarité des communes de la région d’Île-de-France) et des fonds départementaux de péréquation de la taxe professionnelle ;
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 - d’autre part, qu’une loi précise les mécanismes de péréquation des ressources fiscales devant être mises en place à l’échelon communal afin de réduire les inégalités fiscales entre les collectivités.
 
@@ -10161,7 +9897,6 @@ L’instauration du FPIC vise en outre à accompagner la réforme de la fiscalit
 Enfin, la mise en place du FPIC se place dans le contexte de l’achèvement de la carte intercommunale prévu par la loi de réforme des collectivités locales, en faisant du territoire intercommunal l’échelle de mesure de la richesse consolidée du groupement et de ses communes membres.
 
 <!-- p. 277 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 277 -->
 
 ##### 2. Options possibles et nécessité de légiférer
 
@@ -10212,7 +9947,6 @@ Sur chacun de ces points, le bilan avantages/inconvénients est le suivant :
 - nombre de collectivités contributrices et bénéficiaires : un fonds trop large ne permettrait pas de concentrer les prélèvements comme le bénéfice des attributions. Un fonds très resserré pourrait au contraire faire peser une contrainte trop forte sur les collectivités contributrices, surtout lorsque le fonds aura atteint son rythme de croisière ;
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 - échelle de mesure de la richesse : la mesure de la richesse au niveau communal n’obéit pas à un des objectifs du fonds, qui est d’accompagner la réforme des collectivités territoriales et de faire du territoire intercommunal l’échelle principale de solidarité ;
 
@@ -10259,7 +9993,6 @@ L’ensemble des règles du fonds ont été élaborées, en lien avec les élus 
 - articulation du FSRIF avec le FPIC : le dispositif francilien doit être articulé avec le FPIC afin d’aménager la contribution ou le bénéfice des collectivités franciliennes au mécanisme de solidarité nationale. Le calcul du potentiel financier agrégé des communes et EPCI de la région Ile-de-France pourra être minoré de leur contribution au FSRIF ou majoré de leur attribution au titre du dispositif francilien. Le calcul de leur contribution ou attribution au titre du FPIC prendra donc en compte l’existence du FSRIF. De plus, un mécanisme de plafonnement des contributions au titre des deux dispositifs est également mis en place ;
 
 <!-- p. 279 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 279 -->
 
 - traitement spécifique de l’outre-mer (départements et collectivités d’outre-mer) : il est proposé d’instaurer une quote-part pour l’outre-mer calculée sur la base d’un ratio démographique majoré. Cette quote-part est divisé en une quote-part spécifique pour les communes et établissements publics de coopération intercommunale à fiscalité propre des départements d’outre-mer d’une part et la Nouvelle-Calédonie, la Polynésie française, la collectivité territoriale de Saint-Pierre-et-Miquelon, le département de Mayotte et les circonscriptions territoriales de Wallis-et-Futuna d’autre part. Dans le détail :
 
@@ -10306,7 +10039,6 @@ Les incidences sociales sont globalement neutres au sein des collectivités.
 La disposition proposée n’a pas d’incidence sur l’environnement.
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ###### 4.2 Évaluation des conséquences pour les administrations publiques concernées
 
@@ -10345,14 +10077,12 @@ Le dispositif proposé ne requiert pas de moyens particuliers pour sa mise en œ
 Cette disposition s’applique de manière pérenne à la répartition du fonds à compter de 2012.
 
 <!-- p. 281 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 281 -->
 
 ### Article 59 : Adaptation du fonds de solidarité des communes de la région Île-de-France (FSRIF) à la réforme de la fiscalité locale
 
 I. - L’article L. 2531-13 du code général des collectivités territoriales est ainsi rédigé : « Art. L. 2531-13. - I. - Les ressources du fonds de solidarité des communes de la région Île-de-France en 2012, 2013 et 2014 sont respectivement fixées à 210, 230 et 250 millions d’euros. A compter de 2015, les ressources du fonds sont fixées à 270 millions d’euros. « II. - Le fonds de solidarité des communes de la région d'Île-de-France est alimenté par des prélèvements sur les ressources des communes de la région d'Île-de-France selon les modalités suivantes : « 1° Sont contributrices au fonds les communes de la région d'Île-de-France dont le potentiel financier par habitant est supérieur au potentiel financier moyen par habitant des communes de la région d'Île-de-France. Ce dernier est égal à la somme des potentiels financiers des communes de la région d'Île-de-France rapportée à la population de l'ensemble de ces communes. « Les communes dont l’indice synthétique tel que défini à l’article L. 2531-14 est supérieur à 1,2 ne peuvent pas être contributrices. « 2° Le prélèvement, calculé afin d’atteindre chaque année le montant fixé au I, est réparti entre les communes contributrices en proportion de leur écart relatif au carré entre le potentiel financier par habitant de la commune et le potentiel financier moyen par habitant des communes de la région Île-de-France, multiplié par la population de la commune telle que définie à l’article L. 2334-2. Ce prélèvement respecte les conditions suivantes : « a) Il ne peut excéder 10 % du montant des dépenses réelles de fonctionnement de la commune constatées dans le compte administratif afférent au pénultième exercice ; « b) Il ne peut excéder 150 % du montant du prélèvement opéré au titre de l’année 2009 conformément à l’article L. 2531-13 dans sa rédaction en vigueur au 31 décembre 2009 ; « c) Le prélèvement sur les communes qui contribuent au fonds pour la première fois fait l'objet d'un abattement de 50 %. » « III. - Le prélèvement est effectué sur les douzièmes prévus par l'article L. 2332-2 et le II de l’article 46 de la loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006 de la commune concernée. » II. - L’article L. 2531-14 du même code est ainsi rédigé : « Art. L. 2531-14. - I. - Les ressources du fonds de solidarité des communes de la région Île-de-France sont réparties entre les communes de cette région de plus de 5 000 habitants dont la valeur de l’indice synthétique de ressources et de charges mentionné au II est supérieure à 1,2. « II. - L'indice synthétique de ressources et de charges est constitué à partir des rapports suivants : « 1° Rapport entre le potentiel financier moyen par habitant des communes de la région d’Île-de-France et le potentiel financier par habitant de la commune défini à l'article L. 2334-4 ; « 2° Rapport entre le revenu moyen par habitant des communes de la région d'Île-de-France et le revenu par habitant de la commune. Le revenu pris en compte est le dernier revenu fiscal de référence connu ; « 3° Rapport entre la proportion de logements sociaux tels qu'ils sont définis à l'article L. 2334-17, dans le total des logements de la commune et la proportion de logements sociaux dans le total des logements des communes de 10 000 habitants et plus de la région Île-de-France. « L'indice synthétique de ressources et de charges est obtenu par addition des rapports visés aux 1°, 2° et 3° en pondérant le premier à hauteur de 50 %, le deuxième à hauteur de 25 % et le troisième à hauteur de 25 %. « III. - L'attribution revenant à chaque commune éligible est calculée en fonction du produit de sa population par son indice synthétique défini au II. Ce produit est pondéré par un coefficient variant uniformément de 2 à 0,5, dans l'ordre croissant du rang de classement des communes éligibles.
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 « IV. - Une commune bénéficiaire d’un reversement du fonds de solidarité des communes de la région Île-de-France conformément aux dispositions du II ne peut percevoir une attribution inférieure à 50 % de l’attribution perçue au titre de l’exercice précédent. « V. - Les communes qui cessent d'être éligibles au reversement des ressources du fonds de solidarité des communes de la région Île-de-France perçoivent la première année au titre de laquelle elles ont cessé d’être éligibles, à titre de garantie non renouvelable, une attribution égale à la moitié de celle perçue l'année précédente. Les sommes nécessaires sont prélevées sur les ressources du fonds avant application des dispositions du I. « VI. - La population à prendre en compte pour l'application du présent article à l’exception du 2° du II est celle définie à l'article L. 2334-2. » III. - La dernière phrase du premier alinéa de l’article L. 2531-15 du même code est supprimée. IV. - L’article L. 2531-16 du même code est abrogé.
 
@@ -10383,7 +10113,6 @@ Le dispositif a été modifié à plusieurs reprises depuis la création du fond
 - la loi n° 96-241 du 26 mars 1996 portant diverses dispositions relatives aux concours de l'État aux collectivités territoriales et aux mécanismes de solidarité financière entre collectivités territoriales a modifié, d’une part, les modalités de détermination des communes contributives et, d'autre part, les mécanismes de répartition du fonds en lui transposant le dispositif existant pour la dotation de solidarité urbaine et de cohésion sociale (DSU) ;
 
 <!-- p. 283 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 283 -->
 
 - la loi n° 99-586 du 12 juillet 1999 relative au renforcement et à la simplification de la coopération intercommunale a instauré un second prélèvement sur la fiscalité des communes et des établissements publics de coopération intercommunale appliquant une taxe professionnelle de zone ;
 
@@ -10428,7 +10157,6 @@ Trois options sont possibles :
 Le statu quo présente l’inconvénient principal de ne pas garantir le rendement du fonds à compter de 2012. En effet, l’intégration du nouveau potentiel financier, tel que défini dans la loi de finances pour 2011 et le projet de loi de finances pour 2012, notamment l’intégration de nouvelles impositions en lieu et place des anciennes bases de taxe professionnelle, réduit les écarts aux seuils de contribution des premier et second prélèvements et, par conséquent, le montant de ces prélèvements. D’après les simulations réalisées, la masse prélevée passerait de 190 M€ en 2011 à 120 M€ en 2012, soit une diminution de 36 % du fonds. L’objectif de montée en puissance à horizon 2015 est donc incompatible avec le maintien des règles actuelles de calcul du premier et du second prélèvement.
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 Une modification à la marge serait possible : il s’agirait d’assurer l’alimentation du fonds en modifiant le seuil de potentiel financier définissant l’assujettissement à la contribution et les taux s’appliquant à l’assiette de prélèvement. Ces modifications pourraient s’accompagner d’une diminution des exonérations actuelles (éligibilité à la DSU et au FSRIF notamment). Néanmoins, ces modifications ne permettraient pas de garantir ex ante le rendement du fonds, désormais fixé par la loi. De surcroît, la modification nécessaire du mécanisme francilien offre l’opportunité d’une refonte structurelle afin d’améliorer le fonctionnement du dispositif.
 
@@ -10475,7 +10203,6 @@ La refonte d’un mécanisme de péréquation des ressources fiscales des collec
 Le FSRIF sera réparti selon les nouvelles modalités dès 2012. Le dispositif ne concerne que l’Île-de-France.
 
 <!-- p. 285 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 285 -->
 
 ##### 4. Impact de la disposition envisagée
 
@@ -10528,14 +10255,12 @@ Aucun texte d’application n’est nécessaire.
 Le dispositif proposé ne requiert pas de moyens particuliers pour sa mise en œuvre.
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ###### 6.3 Modalités de suivi de la disposition (durée d’application, évaluation)
 
 Cette disposition s’applique à la répartition des dotations et mécanismes de péréquation horizontale à compter de 2012.
 
 <!-- p. 287 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 287 -->
 
 ### Article 60 : Création d’un dispositif de couverture mutualisé des risques exceptionnels de responsabilité civile des professionnels de santé exerçant à titre libéral
 
@@ -10546,7 +10271,6 @@ I. - Le titre II du livre IV du code des assurances est complété par un chapit
 « Fonds de garantie des dommages consécutifs à des actes de prévention, de diagnostic ou de soins dispensés par des professionnels de santé « Art. L. 426-1. - I. - Un fonds de garantie des dommages consécutifs à des actes de prévention, de diagnostic ou de soins dispensés par les professionnels de santé exerçant à titre libéral et mentionnés à l'article L. 1142-1 du code de la santé publique, lorsque ces dommages engagent leur responsabilité civile professionnelle, est chargé de régler, pour la part de leur montant excédant le montant minimal du plafond fixé par le décret mentionné au troisième alinéa de l’article L. 1142-2 du même code ou, s’il est supérieur, le plafond de garantie prévu par le contrat d’assurance, les indemnisations fixées au titre de la réparation des préjudices subis par les victimes et, en cas de décès, par leurs ayants droit. « La gestion comptable, financière et administrative du fonds est assurée par la caisse centrale de réassurance mentionnée au chapitre I du titre III du présent code dans un compte distinct de ceux retraçant les autres opérations qu'elle effectue. Les frais qu'elle expose pour cette gestion sont imputés sur le fonds. « II. - Une contribution forfaitaire annuelle à la charge des professionnels de santé mentionnés au I couvre l’intégralité des charges résultant, pour le fonds, des deux alinéas précédents. Son montant est fixé par arrêté des ministres chargés de la santé et de l’économie entre 15 et 25 euros par an. Ce montant peut être modulé en fonction de la profession exercée. « Cette contribution est perçue par les organismes d'assurance et reversée au fonds dans des conditions fixées par décret en Conseil d'État. « Elle est recouvrée suivant les mêmes règles, sous les mêmes garanties et les mêmes sanctions que la taxe sur les conventions d’assurance prévue aux articles 991 et suivants du code général des impôts. « III. - Les transactions conclues par les organismes d'assurance auxquelles le fonds n'est pas partie ne lui sont pas opposables. « IV. - Un décret en Conseil d'État fixe les conditions d'application du présent article. » II. - Avant le 31 décembre 2016, le Gouvernement présente au Parlement un bilan de l’application des dispositions de l’article L. 426-1 du code des assurances analysant en particulier l’adéquation du montant de la contribution affectée au fonds pour couvrir les indemnisations dont il est susceptible d’avoir la charge. III. - Le chapitre II du titre IV du livre Ier de la première partie du code de la santé publique est ainsi modifié : 1° Au troisième alinéa de l’article L. 1142-2 du code de la santé publique, après les mots : « professionnels de santé exerçant à titre libéral » sont insérés les mots : « , notamment le montant minimal de ce plafond, » ; 2° Après le premier alinéa de l'article L. 1142-2, il est inséré un alinéa ainsi rédigé : « Les professionnels de santé exerçant à titre libéral sont également tenus au paiement de la contribution mentionnée à l'article L. 426-1 du code des assurances. » ; 3° À la fin de l'avant-dernier alinéa de l'article L. 1142-14, les mots : « ainsi que l'office institué à l'article L. 1142-22 » sont remplacés par les mots : « , l'office institué à l'article L. 1142-22 du présent code et, si la personne considérée comme responsable est un professionnel de santé exerçant à titre libéral, le fonds institué par l’article L. 426-1 du code des assurances »; 4° L’article L. 1142-15 est ainsi modifié : a) Le troisième alinéa est complété par les mots : « ou du fonds institué à l’article L. 426-1 du code des assurances » ;
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 b) Au quatrième alinéa, après les mots : « son assureur », sont insérés les mots : « ou le fonds institué à l’article L. 426-1 du code des assurances » ; c) Au dernier alinéa, après les mots : « ou, le cas échéant, », sont insérés les mots : « au fonds institué à l’article L. 426-1 du code des assurances ou » ; 5° À la première phrase de l'article L. 1142-16, les mots : « de l’assureur, ou de l'office qui est substitué à celui-ci, » sont remplacés par les mots : « de l’assureur, du fonds institué à l'article L. 426-1 du code des assurances ou de l’office qui est substitué à ceux-ci » ; 6° L'article L. 1142-21 est ainsi modifié : a) Il est inséré un « I. » au début du premier alinéa ; b) Il est inséré un « II. » au début du troisième alinéa ; c) Il est ajouté un « III. » ainsi rédigé : « III. - Lorsque la juridiction compétente, saisie d'une demande d'indemnisation des conséquences dommageables d'actes de prévention, de diagnostic ou de soins dans un établissement de santé, estime que les dommages sont imputables à un professionnel de santé libéral au titre du I de l'article L. 1142-1 du présent code et que l'indemnisation dépasse les plafonds de garantie des contrats d'assurance de ce professionnel, le fonds institué à l'article L. 426-1 du code des assurances est appelé en la cause s'il ne l'avait pas été initialement. Il devient défendeur en la procédure. » ; 7° L'article L. 1142-21-1 est ainsi modifié : a) A la première phrase, les mots : « que la couverture d’assurance prévue à l'article L. 1142-2 du présent code est épuisée » sont remplacés par les mots : « que le délai de validité de la couverture d'assurance garantie par les dispositions du cinquième alinéa de l’article L. 251-2 du code des assurances est expiré » ; b) La seconde phrase est supprimée. IV. - Les dispositions des I et III sont applicables à tous les accidents médicaux consécutifs à des actes de prévention, de diagnostic ou de soins faisant l'objet d'une réclamation, au sens de l'article L. 251-2 du code des assurances, déposée à compter du 1er janvier 2012, quelle que soit la date du fait générateur du dommage.
 
@@ -10563,7 +10287,6 @@ Les garanties accordées par les polices d’assurance existantes sont limitées
 Selon l’Autorité de contrôle prudentiel (ACP), les primes RCM émises en 2009 s’élèvent à 478 M€, soit 0,75 % des primes émises en assurance non vie. Le marché de la RCM n’a donc rien d’incontournable pour les assureurs généralistes, qui s’en sont d’ailleurs détournés pour l’essentiel, ni pour les autorités de surveillance ou de tutelle, ce qui peut expliquer les carences voire les contradictions affectant le cheminement législatif et réglementaire suivi depuis 2002 pour en rationaliser le fonctionnement. De même, le nombre réduit d’établissements et de professionnels assurés limite la mutualisation du risque, fondement de l’approche assurantielle, ce qui distingue l’assurance RCM, par exemple, de l’assurance automobile, couvrant également des dommages corporels, reposant sur une large mutualisation du risque.
 
 <!-- p. 289 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 289 -->
 
 Selon l’ACP, il existe 15 opérateurs sur le marché. Toutefois, le rapport précise que les deux premiers opérateurs représentent 68 % des primes pour la gynécologie obstétrique, 78 % pour l’anesthésie réanimation et 83 % pour la chirurgie. Le marché est donc oligopolistique, comme le précise le rapport. Une ventilation plus fine conduit à constater une segmentation significative de la couverture du risque qui paraît aller croissant avec le niveau des risques : 7 000 des 11 000 professionnels libéraux relevant des disciplines à risque sont assurés par un seul opérateur, lequel apporterait sa garantie à 60 des 80 neurochirurgiens libéraux en exercice.
 
@@ -10592,7 +10315,6 @@ En cas de silence ou refus de la part de l’assureur, ou lorsque la couverture 
 Dans ces hypothèses, l’ONIAM dispose alors d’une action subrogatoire contre le professionnel responsable du dommage (ou son assureur), lui permettant de récupérer les sommes versées au titre de l’indemnisation de la victime. Toutefois, l’article
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 L. 1142-15 du code de la santé publique exclut l’exercice de ce recours par l’ONIAM dans le cas où le délai de validité de la couverture d’assurance est épuisé.
 
@@ -10623,7 +10345,6 @@ Plus particulièrement, concernant l’offre assurantielle actuelle en France, s
 En second lieu, il convient de préciser que ce marché est fortement réassuré, les assureurs n’ayant pas la capacité financière pour faire face à des montants de sinistres trop élevés. En conséquence, c’est le réassureur qui détermine l’augmentation de la prime résultant du relèvement du plafond réglementaire. Pour ces raisons, la position des réassureurs sera déterminante en cas de création d’un « pool ».
 
 <!-- p. 291 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 291 -->
 
 Enfin, le montant du seuil réglementaire (3 M€) et le plafond proposés par le marché (8 M€) sont à mettre en regard du montant des sinistres jusqu’alors connus : aucun sinistre n’a dépassé 8 M€ et seuls 55 sinistres en cours (provisionnés) dépassent le seuil de 3 M€.
 
@@ -10656,7 +10377,6 @@ Le texte crée une imposition de toute nature qui est affecté au fonds nouvelle
 Il convient de modifier le titre II du livre IV du code des assurances ainsi que le chapitre II du titre IV du livre Ier de la première partie du code de la santé publique.
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ###### 3.3 Articulation avec le droit européen en vigueur ou en cours d’élaboration (traités, droit dérivé, jurisprudence, aides d’État)
 
@@ -10707,7 +10427,6 @@ Les modifications proposées ne requièrent pas de consultation obligatoire.
 Aucune consultation spécifique n’a été menée. Des concertations avec les assureurs et les professionnels de santé ont néanmoins été menées.
 
 <!-- p. 293 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 293 -->
 
 ##### 6. Mise en œuvre de la disposition
 
@@ -10726,7 +10445,6 @@ Cette disposition est pérenne.
 Une évaluation du dispositif et, notamment, de l’adéquation du niveau du prélèvement obligatoire avec les charges à financer sera remise par le Gouvernement au Parlement à l’issue d’un délai de 5 ans.
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ### Article 61 : Financement du revenu de solidarité active (RSA) en faveur des jeunes actifs
 
@@ -10759,7 +10477,6 @@ L’article 195 de la loi de finances pour 2011 a reconduit pour l’année 2011
 Le caractère encore progressif de la montée en charge du RSA jeunes ne permet pas de déterminer de manière suffisamment fiable et précise la part respective des dépenses relevant de la partie « socle » et de la partie « activité » de ce dispositif. L’application au 1er janvier 2012 du mode de financement de droit commun du RSA poserait dès lors de sérieuses difficultés.
 
 <!-- p. 295 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 295 -->
 
 En effet, la prise en charge par les départements d’une partie du financement du RSA jeunes (au titre du RSA « socle ») dès 2012 supposerait de pouvoir déterminer le montant correspondant à une année de dépense, une fois le régime de croisière atteint, en vertu du principe de compensation. Or, compte tenu de la mise en place récente du dispositif ainsi que de ses spécificités, les dépenses des 15 premiers mois ne reflèteront que de façon partielle la réalité de la dépense dont les départements auront la charge. Le montant de la compensation ne peut donc être déterminé de manière fiable au stade de la préparation du projet de loi de finances pour 2012, faute d’un recul suffisant et d’une prévision statistique robuste.
 
@@ -10798,7 +10515,6 @@ En élargissant temporairement la charge du FNSA, fonds financé par des recette
 L’article proposé ne nécessite pas de modifier ou d’abroger des dispositions législatives en vigueur.
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ###### 3.3 Articulation avec le droit européen en vigueur ou en cours d’élaboration (traités, droit dérivé, jurisprudence, aides d’État)
 
@@ -10855,7 +10571,6 @@ De ce fait, la dépense supplémentaire induite pour le FNSA du fait de la prise
 La dépense totale liée à l’extension du RSA aux jeunes actifs est estimée pour 2012 à 69 M€, dont 32,4 M€ au titre du RSA « socle ». Les modalités de financement de droit commun, qui s’appliqueraient en l’absence de la présente disposition, supposeraient donc que le FNSA prenne à sa charge 36,6 M€ et les départements 32,4 M€. La disposition proposée engendre une charge supplémentaire de 32,4 M€ en 2012 pour le FNSA, qui se répercute à due concurrence sur la subvention budgétaire versée par l’État au fonds.
 
 <!-- p. 297 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 297 -->
 
 Toutefois, il convient de préciser que la mise à la charge des départements de 32,4 M€ au titre de la partie « socle » du RSA aurait justifié une compensation financière concomitante, conformément aux dispositions constitutionnelles régissant le financement des transferts de compétences.
 
@@ -10896,12 +10611,10 @@ La disposition proposée s’applique à la seule année 2012 pour le RSA jeunes
 Les modalités de financement à retenir pour les années suivantes en ce qui concerne le RSA jeunes seront fixées dans le cadre des lois de finances ultérieures. Toutefois, la programmation budgétaire triennale retient à titre conventionnel la reconduction de cette modalité de financement pour l’année 2013.
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 Le suivi de la dépense publique en matière de RSA, mis en œuvre dans le cadre des travaux du conseil de gestion du FNSA, permettra d’évaluer le montant de la dépense pris en charge par l’Etat au titre du RSA jeunes actifs en 2012.
 
 <!-- p. 299 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 299 -->
 
 ### Article 62 : Adaptation des dispositions relatives au financement du contrat unique d’insertion (CUI) pour les ateliers et chantiers d’insertion
 
@@ -10934,7 +10647,6 @@ Les caractéristiques propres au secteur de l’insertion par l’activité éco
 L’objectif visé est de maintenir les taux de prise en charge majorés pour les ACI qui recrutent des salariés en contrats aidés. La majoration de l’aide de l’État se justifie par les charges spécifiques qui pèsent sur ces structures pour l’accompagnement de publics très éloignés de l’emploi.
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ##### 2. Options possibles et nécessité de légiférer
 
@@ -10981,7 +10693,6 @@ L’article 29 de la loi n° 2008-1249 du 1er décembre 2008 généralisant le r
 Cet article doit donc s’appliquer aux départements d’outre-mer ainsi qu’à Saint-Barthélemy, Saint-Martin et Saint-Pierre-et-Miquelon. Il ne s’applique pas en revanche dans les autres collectivités d’outre-mer.
 
 <!-- p. 301 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 301 -->
 
 ##### 4. Impact de la disposition envisagée
 
@@ -11049,7 +10760,6 @@ ou économie pérenne (-)
 La disposition proposée n’a pas d’incidence sur l’emploi public et la charge administrative.
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ###### 4.3 Description synthétique de la méthode d’évaluation utilisée
 
@@ -11088,7 +10798,6 @@ Une circulaire d’information sur le nouveau plafond de majoration de l’aide 
 Le dispositif proposé est pérenne. Son évaluation sera menée dans le cadre des documents budgétaires annuels.
 
 <!-- p. 303 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 303 -->
 
 ### Article 63 : Prélèvement sur le Fonds paritaire de sécurisation des parcours professionnels (FPSPP)
 
@@ -11107,7 +10816,6 @@ Le système français de formation professionnelle repose sur le principe de l�
 Si les entreprises sont les premiers financeurs de la formation professionnelle à destination de leurs salariés, l’État contribue aussi à la politique de formation professionnelle, principalement à l’égard des demandeurs d’emploi. Ainsi, il prend en charge la rémunération des demandeurs d'emploi, qui ne relèvent plus du régime d'assurance chômage dès lors qu’ils suivent une formation dans le cadre d’un stage qu’il a agréé, ainsi que celle  des publics dits spécifiques23.
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 L’AFPA, en vertu de l’article L. 5311-2 du code du travail, participe au service public de l’emploi, aux côtés des services de l’État, de Pôle emploi et de l’Unédic. Dans le cadre de la mission qui lui est ainsi dévolue, l’AFPA assure, sur l‘ensemble du territoire national, la formation et l’accompagnement des demandeurs d’emploi éloignés de l’insertion professionnelle, ainsi que des salariés tout au long de leur vie professionnelle. L’État ayant fait le choix de maintenir un outil national et universel de formation, qui permet de conserver un accès équitable à la formation sur tout le territoire, l’AFPA bénéficie à ce titre d’une subvention pour charges de service public.
 
@@ -11132,7 +10840,6 @@ L’Agence de Services et de Paiement (ASP), établissement public administratif
 [^24]: 24 L’AFPA qualifie plus de 50 000 personnes par an, en majorité des publics de faible niveau de qualification, des demandeurs d’emploi ou d’autres publics prioritaires de la politique de l’emploi.
 
 <!-- p. 305 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 305 -->
 
 Pôle emploi est compétent, en application du 4° de l’article L. 5312-1 du code du travail, pour  « assurer (…), pour le compte de l'État (…), le service de (…) toute autre allocation ou aide dont l'État lui confierait le versement par convention ». Cet organisme est chargé de l’allocation en faveur des demandeurs d’emploi en formation instituée par le décret n° 2009-458 du 22 avril 2009 et reconduite en 2010 par le décret n° 2010-574 du 31 mai 2010, allocation versée aux demandeurs d’emploi indemnisés par le régime d’assurance chômage ayant entrepris en 2009 ou en 2010 une action de formation sur prescription de Pôle emploi.
 
@@ -11167,7 +10874,6 @@ La mesure proposée s’inscrit pleinement dans le cadre de la réforme de la fo
 Une contribution ponctuelle de 300 M€ permet d’atteindre cet objectif de rééquilibrage de la dépense et de ciblage à destination des publics prioritaires, tout en laissant pour les autres dépenses du FPSPP des ressources supérieures à celles que collectait le précédent fonds.
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ##### 3. Dispositif juridique
 
@@ -11212,7 +10918,6 @@ La mesure proposée ne se traduit pas par une réduction des moyens des OPCA. Un
 Par ailleurs, le prélèvement proposé ne remet pas en cause les actions de formation professionnelle à destination des autres publics. L’effort de formation des entreprises est en effet aujourd'hui bien supérieur à leur obligation légale (celles de 1 à 9 salariés contribuent en moyenne à hauteur de 1,3 % de leur masse salariale pour une obligation légale de 1,05 %, et celles de 20 salariés et plus à près de 4 % pour une obligation légale de 1,6 %).
 
 <!-- p. 307 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 307 -->
 
 Enfin, la contribution ponctuelle du FPSPP ne compromet pas la continuité de son action et de ses engagements au titre des conventions antérieures, compte tenu du niveau de sa trésorerie et d’une montée en charge modérée de ses dépenses la première année de son fonctionnement.
 
@@ -11259,14 +10964,12 @@ Le dispositif proposé ne requiert pas de moyens particuliers pour sa mise en œ
 Le prélèvement proposé porte sur la seule année 2012.
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ### Article 64 : Prorogation et amélioration du dispositif d’exonérations fiscales et sociales accordées aux employeurs situés en zone franche urbaine (ZFU)
 
 I. - A. L’article 44 octies A du code général des impôts est ainsi modifié : 1° Au premier alinéa du I, la première occurrence des mots : « 31 décembre 2011 » est remplacée par les mots : « 31 décembre 2014 » ; 2° Après le huitième alinéa du II, il est inséré un alinéa ainsi rédigé : « Pour les contribuables qui créent des activités dans une zone franche urbaine à compter du 1er janvier 2012 et employant au moins un salarié au cours de l’exercice ou de la période d’imposition au titre duquel ou de laquelle l’exonération s’applique, le bénéfice de l’exonération est subordonné à la condition que l’entreprise ait bénéficié de l’exonération prévue à l’article 12 de la loi n° 96-987 du 14 novembre 1996 relative à la mise en œuvre du pacte de relance pour la ville. Cette condition est appréciée à la clôture de l'exercice ou de la période d'imposition au titre duquel ou de laquelle l'exonération s'applique. Lorsque le contribuable n’a pas bénéficié de l’exonération prévue à l’article 12 susmentionné de façon permanente au cours d’un exercice ou d’une période d’imposition, le bénéfice exonéré est corrigé proportionnellement à la période au cours de laquelle l’exonération mentionnée à l’article 12 précité s’est appliquée. Lorsque le bénéfice est exonéré partiellement, les montants de 100 000 € et de 5 000 € mentionnés au huitième alinéa sont ajustés dans les mêmes proportions que le bénéfice exonéré. » 3° Dans la première phrase du neuvième alinéa du II, après les mots : « la loi n° 95-115 du 4 février 1995 précitée » sont ajoutés les mots : « , ainsi que pour ceux qui, à compter du 1er janvier 2012, créent des activités dans les zones franches urbaines définies au B du 3 de l’article 42 de la même loi, ». B. L’article 1383 C bis du code général des impôts est ainsi modifié : 1° Dans la deuxième phrase du premier alinéa, après les mots : « de la même loi » sont insérés les mot : « , et de celles prenant effet à compter de 2013 dans les zones franches urbaines définies au B du 3 de l’article 42 de la même loi, » 2° Au deuxième alinéa, les mots : « 31 décembre 2011 » sont remplacés par les mots : « 31 décembre 2014 » ; C. Le I sexies de l’article 1466 A  du code général des impôts est ainsi modifié : 1° Au premier alinéa, les mots : « 31 décembre 2011 » sont remplacés par les mots : « 31 décembre 2014 » ; 2° Dans la deuxième phrase du sixième alinéa, après les mots : « la loi n° 95-115 du 4 février 1995 précitée » sont insérés les mots : «, et de celles prenant effet à compter de 2013 dans les zones franches urbaines définies au B du 3 de l’article 42 de la même loi, » II. - La loi n° 96-987 du 14 novembre 1996 relative à la mise en œuvre du pacte de relance pour la ville est modifiée comme suit : 1° Aux II bis, II ter, V ter, V quater et V quinquies de l’article 12 ainsi qu’aux III, IV et V de l’article 14, les mots : « 31 décembre 2011 » sont remplacés par les mots : « 31 décembre 2014 » ; 2° Au deuxième alinéa du II ter de l’article 12, les mots : « n° 69/2001 de la Commission du 12 janvier 2001 » sont remplacés par les mots : « n° 1998/2006 de la Commission du 15 décembre 2006 » ; 3° Au deuxième et troisième alinéa de l’article 12-1, les mots : « avant le 1er janvier 2012 » sont remplacés par les mots : « avant le  1er janvier 2015 » ; 4° L'article 13 est complété par un III ainsi rédigé : « III. - Pour les entreprises créées ou implantées dans une zone franche urbaine à compter du 1er janvier 2012, le bénéfice de l'exonération prévue au I de l'article 12 est subordonné, lors de toute nouvelle embauche, à la condition qu'à la date d'effet de cette embauche : « - le nombre de salariés remplissant les conditions fixées au IV de l'article 12, dont l’horaire prévu au contrat de travail est au moins égal à une durée minimale fixée par décret, et résidant dans l’une des zones franches urbaines ou dans l'une des zones urbaines sensibles, définies au 3 de l'article 42 de la loi n° 95-115 du 4 février 1995, de l'unité urbaine dans laquelle est située la zone franche urbaine, soit égal au moins à la moitié du total des salariés employés dans les mêmes conditions ; « - ou que le nombre de salariés, embauchés à compter de la création ou de l'implantation de l’entreprise et remplissant les conditions décrites dans l’alinéa précédent, soit égal à la moitié du total des salariés embauchés dans les mêmes conditions, au cours de la même période. « Ces dispositions s'appliquent pendant une période de cinq ans à compter de la création ou de l'implantation de l'entreprise dans une zone franche urbaine. « En cas de non-respect de la proportion mentionnée aux deuxième et troisième alinéas, constaté à l'expiration d'un délai de trois mois à compter de la date d'effet de l'embauche, l'exonération n'est pas applicable aux gains et rémunérations versés jusqu'à la date d'effet des embauches nécessaires au respect de cette proportion. « Le maire peut fournir à l'employeur, à sa demande, des éléments d'information relatifs à la qualité de résident dans la zone nécessaires à la détermination de la proportion mentionnée aux deuxième et troisième alinéas. »
 
 <!-- p. 309 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 309 -->
 
 #### Évaluation préalable de l’article :
 
@@ -11296,7 +10999,6 @@ Les entreprises de moins de 50 salariés exerçant une activité économique de 
 - Volet social : l’entreprise bénéficie d’une exonération des cotisations sociales patronales de sécurité sociale (maternité, invalidité, décès et vieillesse) lorsque la rémunération du salarié employé en CDI et CDD d’au moins douze mois est inférieure ou égale à 1,4 SMIC. Au-delà de ce seuil, le montant de l’exonération régresse jusqu’à s’annuler lorsque la rémunération atteint 2 SMIC. Les artisans, commerçants et chefs d’entreprise ayant la qualité de travailleur indépendant pour les activités existantes en ZFU bénéficient sous certaines conditions d’une exonération de cotisations sociales personnelles maladie-maternité. Ce régime d’exonérations sociales s’applique également aux associations, mais exclusivement pour les salariés qui résident dans la ZFU ou une ZUS de l’agglomération dans laquelle la ZFU est implantée et dans la limite de 15 salariés. A partir de la troisième embauche, il est par ailleurs fait obligation à ces entreprises d’embaucher ou d’employer au moins un tiers de leurs salariés parmi les habitants des ZUS. A l’issue des cinq années d’exonération à taux plein, l’entreprise choisit de bénéficier soit d’une exonération ZFU dégressive pendant 3 ou 9 ans suivant la taille de l’entreprise, soit du dispositif d’allégement général des charges (« dispositif Fillon »). Pour les entreprises de plus de 5 salariés, l’exonération est dégressive sur 3 ans (60 % la première année ; 40 % la seconde ; 20 % la troisième) ; pour les entreprises de moins de 5 salariés, l’exonération est dégressive sur 9 ans (60 % les 5 premières années, 40 % les deux années suivantes ; et 20 % les deux dernières années) ;
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 - Volet fiscal : l’entreprise bénéficie d’une exonération de la taxe professionnelle, remplacée depuis le 1er janvier 2010 par la contribution économique territoriale (CET), d’une exonération de la taxe foncière sur les propriétés bâties, d’une exonération des cotisations au fonds national d’aide au logement et de versement transport et d’une exonération d’impôts sur les bénéfices (impôt sur les sociétés, impôt sur le revenu). A l’issue des cinq années d’exonération à taux plein, les entreprises bénéficient d’une exonération partielle de l’impôt sur les bénéfices, à taux dégressif pendant neuf années supplémentaires (60 % pendant les cinq années suivantes, 40 % les sixième et septième années et 20 % les deux dernières années) ainsi que d’un abattement dégressif de la CET pendant trois à neuf ans (selon que l’entreprise emploie plus de cinq salariés ou pas).
 
@@ -11337,7 +11039,6 @@ Ces dispositions ont par ailleurs fait l’objet de décrets d’application :
 - décret n° 2004-565 du 17 juin 2004 portant application des articles 12 à 14 de la loi n° 96-987 du 14 novembre 1996 modifiée relative à la mise en œuvre du pacte de relance pour la ville et de l'article 46 modifié de la loi de finances pour 2002 (n° 2001-1275 du 28 décembre 2001) afférents aux exonérations sociales en faveur des zones franches urbaines et des zones de redynamisation urbaine et abrogeant les décrets n° 97-125 et n° 97-126 du 12 février 1997 ;
 
 <!-- p. 311 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 311 -->
 
 - décret n° 97-94 du 29 janvier 1997 fixant les obligations déclaratives des bénéficiaires des exonérations accordées en vertu de l'article 1383 B, des I ter et I quater de l'article 1466 A du code général des impôts et modifiant l'annexe III à ce code.
 
@@ -11380,7 +11081,6 @@ De plus, cette option permet d’intégrer, en matière d’impôts sur les bén
 La troisième option permet à la fois de prolonger un dispositif destiné à favoriser l’insertion sociale et professionnelle dans les quartiers sensibles et de mieux cibler les aides sur les entreprises faisant un effort particulier en matière de recrutement local.  Elle requiert une disposition législative.
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ##### 3. Dispositif juridique
 
@@ -11435,7 +11135,6 @@ Le nouveau dispositif favorisera l’embauche de salariés résidant dans les qu
 L’impact sur l’emploi et sur le marché du travail sera positif. Selon le rapport de l’Observatoire national des zones urbaines sensibles de 2010, plus de 11 000 salariés ont été embauchés en 2009 par des entreprises bénéficiant de l’exonération des charges sociales. Au total, les entreprises implantées en ZFU représentent une moyenne de 300 000 emplois par an sur la période 2006-2008.
 
 <!-- p. 313 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 313 -->
 
 En renforçant la clause d’embauche, le ministre de la ville entend faciliter l’accès à l’emploi des habitants des quartiers de la politique de la ville.
 
@@ -11486,7 +11185,6 @@ Concernant le volet fiscal, les prévisions reposent sur l'estimation du coût m
 L’exonération de CVAE, prévue à l’article 1466-I-sexies du code général des impôts, est estimé quant à elle à 20 M€ en 2011 (prévision). Ces évaluations ne tiennent cependant pas compte de l’effet du durcissement de la conditionnalité mis en œuvre par le présent article.
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ##### 5. Consultations menées
 
@@ -11519,14 +11217,12 @@ La mise en place du dispositif proposé ne requiert pas la mise en œuvre d’au
 Ce régime fait l’objet d’un suivi dans le cadre de l’Observatoire national des zones urbaines sensibles.
 
 <!-- p. 315 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 315 -->
 
 ### Article 65 : Modalités de répartition de la pension de réversion entre ayants droit
 
 I. - Le code des pensions civiles et militaires de retraite est ainsi modifié : 1° L’article L. 40 est ainsi modifié : a) Au premier alinéa, les mots : « au conjoint survivant » sont remplacés par les mots : « aux conjoints survivants ou divorcés » ; b) Le deuxième et le sixième alinéa sont supprimés ; 2° L’article L. 43 est ainsi rédigé : « Art. L. 43. - La pension définie à l’article L. 38 est répartie comme suit : « a) A la date du décès du fonctionnaire, les conjoints survivants ou divorcés ayant droit à pension se partagent la part de la pension de réversion correspondant au rapport entre le nombre de conjoints survivants ou divorcés et le nombre total de lits représentés. Cette part est répartie entre les conjoints au prorata de la durée respective de chaque mariage. « Un lit est représenté soit par le conjoint survivant ou divorcé, soit par les orphelins de fonctionnaires dont l’autre parent n’a pas ou plus droit à pension ; « b) La différence entre la fraction de la pension prévue à l’article L. 38 et les pensions versées aux conjoints survivant ou divorcés du fonctionnaire en application du a est répartie également entre les orphelins ayant droit à la pension prévue à l’article L. 40 qui représentent un lit. » ; 3° L’article L. 45 est abrogé ; 4° Le deuxième alinéa de l’article L. 46 est supprimé ; 5° Au premier alinéa de l’article L. 55, avant les mots : « la pension et la rente viagère d’invalidité », sont insérés les mots : « Sous réserve des dispositions prévues au b de l’article L. 43, ». II. - Les dispositions du présent article sont applicables aux fonctionnaires relevant de la caisse nationale de retraites des agents des collectivités locales ainsi qu’aux personnels relevant du régime des pensions des ouvriers des établissements industriels de l’État, dans les conditions prévues par décret en Conseil d’État. III. - Les dispositions du I du présent article sont applicables à compter du 1er janvier 2012. Dans les cas où leur application conduit à une révision et à une liquidation d’une pension  inférieure à ce que percevait l’ayant cause du fonctionnaire avant le 1er janvier 2012, cet ayant cause conserve le bénéfice de l’ancienne pension jusqu’à la notification par l’administration du nouveau montant calculé conformément à l’article L. 43 du code des pensions civiles et militaires de retraite dans sa rédaction issue de la présente loi. Le trop-perçu ne peut faire l’objet d’aucune demande de l’administration tendant à la répétition des sommes indûment versées.
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 #### Évaluation préalable de l’article :
 
@@ -11567,7 +11263,6 @@ Enfin, l’article L. 55 du code encadre les conditions dans lesquelles la pensi
 Le Conseil constitutionnel, dans sa décision n° 2010-108 QPC du 25 mars 2011, a estimé que la répartition de la pension de réversion entre lits, prévue à l’article L. 43 du code, entraînait une inégalité de traitement entre les enfants dans le cas où plusieurs lits sont représentés par des orphelins. En effet, la part revenant à chaque enfant varie en fonction du nombre d’orphelins présents par lit. Les orphelins issus de lits où le nombre d’enfants est élevé sont donc désavantagés.
 
 <!-- p. 317 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 317 -->
 
 Le Conseil constitutionnel a donc décidé l’abrogation, à compter du 1er janvier 2012, de l’article L. 43 du code des pensions civiles et militaires de retraite, qui prévoit les modalités de répartition de la pension de réversion lorsqu’il y a une pluralité d’ayants cause.
 
@@ -11608,7 +11303,6 @@ Option 3 : conserver le principe d’un droit à pension de réversion au béné
 Les avantages et inconvénients des différentes options sont appréciées au regard de plusieurs critères :
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 Principe d’égalité : les trois options assurent un traitement équitable des orphelins. Il convient de souligner que l’option 1, qui est la moins favorable pour les orphelins de fonctionnaires, va dans le sens d’une convergence avec les règles en vigueur par le régime général.
 
@@ -11645,7 +11339,6 @@ Les dispositions du présent article sont applicables aux ayants cause des fonct
 Dans les cas où les nouvelles modalités de calcul aboutissent à une pension inférieure à ce que percevait l’ayant cause du fonctionnaire avant le 1er janvier 2012, ce dernier conservera le bénéfice de l’ancienne pension jusqu’à la notification par l’administration du nouveau montant calculé : le trop-perçu ne pourra faire l’objet d’aucune demande en indu.
 
 <!-- p. 319 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 319 -->
 
 <!-- tableau id=p319-t127 pages=319 -->
 - **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
@@ -11702,7 +11395,6 @@ Par rapport au droit existant avant le 1er janvier 2012, les nouvelles dispositi
 Le nouvel article L. 43 proposé par le présent article a pour effet, au contraire, que cette part sera récupérée par le ou les orphelins concernés : en effet la disposition prévoit qu’à tout instant la pension de réversion est répartie dans son intégralité si au moins un lit est représenté par un orphelin. Pour les cas concernés existant dans le stock d’orphelins ayant droit à pension, l’application au 1er janvier 2012 aura donc pour effet immédiat d’augmenter leur droit à pension.
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 A l’inverse, il ne peut exister aucun cas dans lequel les nouvelles dispositions conduisent à répartir, au sein d’une fratrie, un montant total de pension de réversion inférieur à celui constaté fin décembre 2011. Ainsi, pour chaque fratrie, les pensions de réversion versées aux orphelins représentant un lit seront soit augmentées, soit de nouveau réparties.
 
@@ -11745,14 +11437,12 @@ Aucun moyen spécifique n’est nécessaire, en-dehors de la prise en compte de 
 Le dispositif prévu par cet article entrera en vigueur pour une durée indéterminée.
 
 <!-- p. 321 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 321 -->
 
 ### Article 66 : Déplafonnement de la majoration pour enfants pour les pensionnés bénéficiaires d’une rente viagère d’invalidité (RVI)
 
 I. - Le code des pensions civiles et militaires est ainsi modifié : 1° Au V de l’article L. 18, les mots : « des émoluments de base déterminé à l’article L. 15. » sont remplacés par les mots : « du traitement ou de la solde mentionné à l'article L. 15 et revalorisé dans les conditions prévues à l'article L. 16. En cas de dépassement, les montants de la pension et de la majoration sont réduits à due proportion. » 2° L’article L. 28 est modifié comme suit : a) Au premier alinéa, après les mots : « rente viagère d’invalidité cumulable » sont insérés les mots : « , selon les modalités définies à l’article L. 30 ter, » ; b) Au cinquième alinéa, le mot : « Elle » est remplacé par les mots : « La rente d’invalidité » ; c) Au sixième alinéa, les mots : « au montant de la pension basée sur quarante annuités liquidables » sont remplacés par les mots : « au produit du pourcentage maximum prévu à l'article L. 13 par le traitement mentionné à l'article L. 15 et revalorisé dans les conditions prévues à l'article L. 16 ». 3° L’article L. 30 est ainsi rédigé : « Art. L. 30. - Lorsque le fonctionnaire est atteint d'une invalidité d'un taux au moins égal à 60 %, le montant de la pension prévue aux articles L. 28 et L. 29 ne peut être inférieur à 50 % du traitement mentionné à l'article L. 15 et revalorisé dans les conditions prévues à l'article L. 16. » 4° Après l’article L. 30, il est inséré deux articles L. 30 bis et L. 30 ter ainsi rédigés : « Art. L. 30 bis. - Lorsque le fonctionnaire est dans l'obligation d'avoir recours d'une manière constante à l'assistance d'une tierce personne pour accomplir les actes ordinaires de la vie, il a droit à une majoration spéciale d'un montant correspondant à la valeur de l'indice majoré 227 au 1er janvier 2004, revalorisé dans les conditions prévues à l'article L. 16. Le droit à cette majoration est également ouvert au fonctionnaire relevant du deuxième alinéa de l'article L. 28. » « Art. L. 30 ter. - Sans préjudice du plafond fixé au V de l'article L. 18, le montant total des prestations accordées au fonctionnaire invalide, à l'exclusion des majorations prévues aux articles L. 18 et L. 30 bis, ne peut excéder le montant du traitement mentionné à l'article L. 15 et revalorisé dans les conditions prévues à l'article L. 16. En cas de dépassement, le montant de chaque prestation est réduit à due proportion. » II. - Les dispositions du I sont applicables aux fonctionnaires relevant de la caisse nationale de retraites des agents des collectivités locales ainsi qu’aux ouvriers relevant du régime de retraite des ouvriers des établissements industriels de l’Etat, dans les conditions prévues par décret en Conseil d’État. III. - Le présent article est applicable aux instances en cours à la date du 13 janvier 2011, la révision des pensions prenant effet à compter de la date de réception par l'administration de la demande qui est à l'origine de ces instances. IV. - Sous réserve des dispositions du III, les dispositions du présent article entreront en vigueur le 1er janvier 2012.
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 #### Évaluation préalable de l’article :
 
@@ -11789,7 +11479,6 @@ Cette abrogation rend nécessaire une intervention législative afin de mettre e
 L’objectif est d’instaurer des modalités de cumul de la pension de retraite et de la RVI qui n’entraînent pas d’inégalité de traitement et soient ainsi conformes à la Constitution.
 
 <!-- p. 323 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 323 -->
 
 ##### 2. Options possibles et nécessité de légiférer
 
@@ -11834,7 +11523,6 @@ Il convient de modifier les articles L. 18, L. 28 et L. 30 du code. Dans un souc
 Cet article ne vise pas à transposer en droit français des normes juridiques européennes. Il est par ailleurs compatible avec le droit européen en vigueur ou en cours d’élaboration.
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ###### 3.4 Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
@@ -11895,7 +11583,6 @@ La disposition proposée n’a pas d’incidence sur l’environnement.
 La mesure proposée engendre une charge supplémentaire sur les dépenses de pensions prises en charge par l’État, retracées sur le compte d’affectation spéciale « Pensions ».
 
 <!-- p. 325 -->
-<!-- entete-page: PLF 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances 325 -->
 
 ##### Incidence budgétaire ou financière de la disposition prévue:
 
@@ -11946,7 +11633,6 @@ La mesure proposée ne requiert pas de consultation obligatoire.
 Aucune consultation spécifique n’a été menée.
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2012 -->
 
 ##### 6. Mise en œuvre de la disposition
 

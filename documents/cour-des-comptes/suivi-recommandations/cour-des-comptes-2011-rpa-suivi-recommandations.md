@@ -249,7 +249,6 @@ Sept ans plus tard, l’enquête de suivi conduite par la Cour et les chambres r
 ###### 4 Données publiées en mars 2010 par le BIPE, en collaboration avec la fédération professionnelle des entreprises de l’eau (FP2E).
 
 <!-- p. 18 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Selon l’office national de l’eau et des milieux aquatiques (ONEMA), pas moins de 35.000 services5 sont, en France, chargés de l’eau et de l’assainissement. Ce nombre excessif de services, source de surcoûts pour le consommateur, est sans équivalent dans les autres pays européens : par comparaison, l’Angleterre et le Pays de Galles ne comptent que 22 services, les Pays Bas 40, le Portugal 600, et l’Allemagne un peu plus de 13.000. Il s’explique avant tout par le nombre très élevé de communes en France ; sa réduction est, dans ce contexte, directement liée aux progrès de l’intercommunalité.
 
@@ -298,7 +297,6 @@ Il a fallu attendre dix ans pour que le décret du 14 mars 2005 précise les don
 La fixation du tarif de l’eau est également précisée : elle comprend une part fixe, plafonnée afin d’éviter que les services publics d’eau et d’assainissement ne facturent un montant trop élevé de part fixe, et une part proportionnelle. La structure des charges des services est cependant constituée à 80 % ou 90 % de charges fixes.
 
 <!-- p. 20 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Le montant de la facture d’eau, calculé en fonction du volume réellement consommé, doit être établi soit sur la base d’un tarif uniforme au mètre cube, soit sur la base d’un tarif progressif. A compter du 1er janvier 2010, et sauf exception, les tarifs dégressifs sont prohibés.
 
@@ -339,7 +337,6 @@ Un nouvel établissement public créé par la loi précitée de décembre 2006, 
 Ce système d’information national est alimenté en grande partie par les indicateurs de performance figurant dans le rapport annuel sur le prix et la qualité du service (RPQS), présenté par chaque autorité organisatrice, maire ou président d’un établissement public de coopération intercommunale, à son assemblée délibérante dans les six mois qui suivent la clôture de l'exercice. Un décret et un arrêté du 2 mai 2007 précisent les indicateurs de performance et les données qui doivent figurer dans le RPQS.
 
 <!-- p. 22 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ###### 3 - Les dispositions législatives incitent au développement de la coopération intercommunale
 
@@ -384,7 +381,6 @@ Certains contrats ont, toutefois, encore des durées excessives. Un syndicat des
 La Cour souligne que les contrats de longue durée conclus antérieurement à la loi du 29 janvier 1993 relative à la prévention de la corruption et à la transparence de la vie économique et des procédures publiques sont, faute de prévoir une révision des conditions économiques, parfois trop favorables au délégataire, seul à bénéficier des gains de productivité. Dans une collectivité contrôlée par la Cour, un service
 
 <!-- p. 24 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ###### exploité en gérance dans le cadre d’un contrat d’une durée de 38 ans parvenait à générer, au cours des dernières années, une marge nette de 13,19 %.
 
@@ -433,7 +429,6 @@ Ainsi, dans une commune, sur 11 millions d’euros de dette inscrits au budget a
 Pour que la trésorerie des services d’eau et d’assainissement délégués ne soit pas affectée à d’autres usages, il serait préférable d’étendre aux services en gestion déléguée la règle de séparation de trésorerie applicable aux régies.
 
 <!-- p. 26 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ###### 2 - Mettre en œuvre effectivement les améliorations budgétaires et comptables
 
@@ -472,7 +467,6 @@ Le niveau des redevances contractuelles fixées antérieurement à la promulgati
 Par ailleurs, toujours en application de la LEMA, toute fourniture d’eau, y compris aux services publics, doit faire l’objet d’une facturation. Or, la Cour a constaté que des livraisons gratuites d’eau sont encore effectuées, en contradiction avec les dispositions législatives. A titre d’exemple, dans une communauté urbaine, le volume total de ces livraisons gratuites à certaines des communes membres a été évalué, selon les années, entre 500.000 et 1 000 000 m3, principalement pour nettoyer les rues et arroser les espaces verts.
 
 <!-- p. 28 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ###### 4 - Compléter les comptes rendus financiers
 
@@ -515,7 +509,6 @@ Enfin, il est difficile pour les collectivités de contrôler la réalité des f
 ###### Dans le cas où le service de l'eau ou de l’assainissement est exploité en affermage, une surtaxe ou une redevance est perçue par la société fermière, et reversée à la collectivité délégante qui finance les investissements.
 
 <!-- p. 30 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Les collectivités délégantes ne font pas toujours preuve de diligence quant au suivi de ce reversement. Par exemple, un syndicat n’avait pas connaissance des dates de reversement de la redevance par le fermier, les lettres-chèques étant directement adressées au comptable, sans information de l’ordonnateur.
 
@@ -566,7 +559,6 @@ non pertinents. Comme le précise le site Internet « Eaufrance.fr », qui perme
 ###### difficilement compatible avec le morcellement des structures existantes.
 
 <!-- p. 32 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ###### Afin que ce système d’information devienne un véritable instrument d’information et de pilotage des services publics d’eau et d’assainissement, plusieurs améliorations devraient être apportées :
 
@@ -621,7 +613,6 @@ difficultés, par exemple si les zones de captage de l’eau sont situées hors 
 ###### l’intercommunalité est souvent très hétérogène. Le coût de leur modernisation devrait, dans l’éventualité d’un passage à l’intercommunalité, être mutualisé sur l’ensemble des usagers, au détriment des habitants des communes disposant déjà d’installations performantes ;
 
 <!-- p. 34 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 - des arguments d’ordre économique :
 
@@ -664,7 +655,6 @@ Enfin, le nombre élevé de collectivités de ces services  publics est un obsta
 La Cour a constaté que, dans certains syndicats, l’emprise du délégataire était telle que ses représentants assistaient presque systématiquement aux réunions du comité syndical, y compris lorsqu’étaient abordées des questions les concernant directement. Autre
 
 <!-- p. 36 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ###### exemple : dans une collectivité, il n’existait, à l’exception du président, aucun agent affecté au service de l’eau, ce qui laissait carte blanche au délégataire.
 
@@ -705,7 +695,6 @@ LES SERVICES PUBLICS D’EAU ET D’ASSAINISSEMENT : DES EVOLUTIONS ENCOURAGEANT
 - afin de disposer d’une base de données sur l’eau pertinente sur l’ensemble de la France, d’améliorer le fonctionnement du système d’information sur les services publics d’eau et d’assainissement (SISPEA), en instaurant une obligation de transmission de l’ensemble des indicateurs de performance pour les services publics les plus significatifs au plan national, et en complétant cette base de données avec les indicateurs de performances de services sélectionnés selon un échantillonnage représentatif de la diversité des structures et des territoires.
 
 <!-- p. 38 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ###### REPONSE DE LA MINISTRE DE L’ECOLOGIE, DE L’ENERGIE, DU
 
@@ -742,7 +731,6 @@ En ce qui concerne la connaissance des réseaux, la loi du 12 juillet 2010 porta
 La Cour souligne à plusieurs reprises les impacts du nombre très élevé de collectivités organisatrices, tant sur la lisibilité de l’organisation et de la facture d’eau, que sur le pilotage des contrats de délégation. La loi de réforme des collectivités territoriales demande à cet égard un effort de rationalisation des intercommunalités existantes, l’année 2011 devant permettre aux préfets d’élaborer, en liaison avec les commissions départementales de la coopération intercommunale, un schéma départemental de coopération intercommunale permettant notamment d’assurer une couverture totale du territoire par des établissements publics de coopération intercommunale à fiscalité propre.
 
 <!-- p. 40 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 La loi de réforme donne ainsi les outils nécessaires pour une rationalisation de l’organisation des services. Les dispositions de la loi sur l’eau et les milieux aquatiques mais également de l’article 51 de la loi relative à la mise en œuvre du Grenelle de l’environnement facilitent la constitution de syndicats mixtes permettant de répondre aux contraintes géographiques d’organisation notamment liées à la localisation des ressources. S’il reste à préciser les possibilités d’incitations à ces regroupements afin de faciliter la modernisation des équipements les plus anciens repris par ces intercommunalités, la question de l’harmonisation des échéances des contrats de délégation de service me paraît pouvoir être gérée dans le contexte réglementaire actuel et la diffusion de retours d’expériences serait en ce domaine utile.
 
@@ -777,7 +765,6 @@ En ce qui concerne la durée excessive de certains contrats de délégation, il 
 Ainsi l'article  75 de la loi du 2 février 1995, dite « loi Barnier », interdit de conclure, dans le domaine de l'eau  et de l'assainissement, des contrats d'une durée supérieure à  20 ans. D'autre part,  la récente  jurisprudence du Conseil d'Etat « commune d'Olivet» (CE, Ass., 8 avril  2009, Compagnie générale des eaux, commune d'Olivet) étend cette obligation aux contrats conclus avant l'entrée en vigueur de la loi précitée. Une circulaire sera adressée aux préfets au début de l'année 2011 afin de les sensibiliser à cette jurisprudence et de
 
 <!-- p. 42 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ###### leur permettre de jouer un rôle de conseil, aux côtés des TPG, auprès des collectivités territoriales concernées.
 
@@ -820,7 +807,6 @@ Enfin, la mutualisation des trésoreries ne signifie pas une mutualisation des d
 La loi organique relative aux lois de finances du 1er août 2001 admet la possibilité de dérogations à l'obligation de dépôt des fonds au Trésor à condition qu'elles soient  prévues par la loi. L'article 116 de  la loi de finances pour 2004 définit un tel  régime dérogatoire, codifié aux articles L.1618-l  et suivants du CGCT, complété par le décret  n° 2004-628 du  28 juin 2004 portant application de l1article 116 de la loi de finances pour  2004. Les régies chargées de la gestion d'un SPIC ont également la possibilité de placer leur excédent de trésorerie auprès d'un établissement bancaire.
 
 <!-- p. 44 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Comme le souligne la Cour, la loi du 30 décembre 2006 sur l'eau et les milieux aquatiques a  ouvert la  possibilité aux SPIC de voter un budget en excédent  d'investissement, dont l'utilisation (reprise  en recettes de fonctionnement) est autorisée lorsque les excédents sont issus de l'exploitation de l'exercice en cours.
 
@@ -859,7 +845,6 @@ On  pourra observer que les services publics de l'eau et de l'assainissement  fo
 Ainsi, le CGCT  a inscrit, depuis 1966, cette compétence au rang des compétences obligatoires des communautés urbaines (CU). Les 16 CU existantes à ce jour constituent ainsi une autorité organisatrice unique sur le territoire qu'elles recouvrent. La  loi  no 2010-1563 du 16  décembre 2010 de réforme des collectivités territoriales (RCT) a conforté cette  obligation en prévoyant que les compétences « eau  et assainissement »  seront également, à titre obligatoire, dévolues au nouveau type d'EPCI à fiscalité propre, « les métropoles », appelé à être créé. C'est dire que ces services sont considérés, par nature, comme d'essence intercommunale pour qu'en soit facilitée la gestion à une échelle pertinente et mutualisés les services et les coûts afférents.
 
 <!-- p. 46 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 S'agissant des communautés d'agglomération, créées par la loi n° 99-586 du 12 juillet 1999 relative au renforcement et à la simplification de la coopération intercommunale, l'eau et l'assainissement sont inscrits au rang des six compétences optionnelles de ces structures dont  trois au moins doivent être choisies.
 
@@ -896,7 +881,6 @@ S'agissant du cas évoqué relatif à une communauté urbaine, les immeubles et 
 ###### Lorsque la compétence était exercée par un syndicat, sa dissolution ou le retrait des communes adhérentes pouvait donner lieu à
 
 <!-- p. 48 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 des délais plus longs, en raison de la répartition des biens propres du syndicat et du solde de l'encours de la dette auquel il convenait de procéder. La loi du 16 décembre 2010 a modifié l'article L. 5211-25-1 qui désormais prévoit que l'arrêté du préfet fixant cette répartition, en cas de désaccord entre les parties, est pris dans un délai de six mois suivant la saisine du ou des représentants de l'Etat dans le ou les départements concernés par l'organe délibérant de l'EPCI ou de l'une des communes concernées.
 
@@ -939,7 +923,6 @@ S'agissant des EPCI très intégrés, le retrait est une condition nécessaire p
 L'article 76 de la loi du 16 décembre 2010 a, dans un souci de maîtrise de la dépense publique locale, procédé à la définition d'un nouveau régime des compétences accompagnée par un dispositif d'encadrement des cofinancements dont l'entrée en vigueur, selon les dispositions, est étalée de la promulgation de la loi au 1er janvier 2015.
 
 <!-- p. 50 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Au-delà de ces concours financiers, c'est bien par la recherche d'une taille  critique en matière de groupements que pourront se réaliser les économies  d'échelle nécessaires à la mutualisation des moyens des compétences et des coûts. C'est un objectif majeur de la loi assigné aux acteurs locaux.
 
@@ -982,7 +965,6 @@ Je partage globalement l’avis de la Cour sur ces questions. En effet, la ratio
 \3. La Cour recommande enfin d'autoriser le placement des excédents d’investissement constitués par la mise en œuvre de l'article L.2224-11-1 du code général des collectivités territoriales (CGCT) en dérogeant à l'obligation de dépôts des fonds au Trésor.
 
 <!-- p. 52 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Je tiens à rappeler que cette obligation de dépôt des fonds au Trésor s'interprète dans le cadre plus général des relations financières entre les collectivités  territoriales et l'État. La LOLF prévoit à cet égard la possibilité de déroger par la loi à cette obligation. L'article 116 de la loi de finances de 2004 définit un tel régime dérogatoire codifié aux articles L. 1618-1 et L. 1618-2 du CGCT précisés par le décret n° 2004-628 du 28 juin 2004. Ainsi, les régies chargées d'un service public local industriel ou commercial dotées de la personnalité morale et de l'autonomie financière peuvent ouvrir un compte de dépôt dans un établissement de crédit agréé après  autorisation expresse du directeur départemental des finances publiques de leur ressort.
 
@@ -1023,7 +1005,6 @@ La disposition de la loi sur l’eau et les milieux aquatiques prohibant la modu
 La législation issue de la suppression de la taxe professionnelle n’a hélas par permis de mettre un terme à cette importante source de distorsion de traitement, les régies étant exonérées de la Contribution Economique Territoriale.
 
 <!-- p. 54 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Par ailleurs, la liberté de choix de durée d’amortissement des investissements laissée aux régies par rapport à un système plus contraignant pour les exploitants en gestion déléguée nuit aux possibilités de comparaison de prix.
 
@@ -1072,7 +1053,6 @@ De plus, le fait qu’à l’inverse des délégations de services publics, les 
 L’appréciation de cette valeur moyenne ne doit cependant pas faire oublier que la fixation d’une durée optimale doit s’apprécier conformément à la loi Sapin au regard de différents critères, tels que le niveau des performances attendues (amélioration des rendements des réseaux par exemple), la taille du service (la durée renforce l’attractivité de la mise en concurrence des plus petits services), l’étalement suffisant de la courbe d’apprentissage de l’opérateur ou, naturellement, les amortissements d’investissements concessifs matériels ou immatériels. Ce dernier point est du reste important dès lors que les collectivités ont la volonté de pouvoir bénéficier d’outils permettant de solliciter les capacités de financement des opérateurs privés pour répondre, dans un cadre concessif, aux obligations
 
 <!-- p. 56 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ###### européennes qui s’imposent à elles (Directive eaux résiduaires urbaines imposant la mise à niveau des stations d’épuration, par exemple).
 
@@ -1117,7 +1097,6 @@ Sans revenir dans le détail sur l’important travail de concertation alors men
 Pour ce qui est des règles d’enregistrement, il convient d’abord de souligner que la totalité des produits et la quasi-totalité des charges (à l’exclusion pour l’essentiel des charges calculées) des CARE, présentées par les entreprises de l’eau peuvent, certes, transiter et être reclassées par la comptabilité analytique, mais sont enregistrées à l’origine selon les règles de la comptabilité générale. Les principes d’enregistrement sont alors connus.
 
 <!-- p. 58 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 ###### La concertation évoquée ci-dessus avait mis en évidence la nécessité de s’appuyer sur un certain nombre de spécificités de la comptabilité analytique des entreprises, comptabilité qui n’est pas normée par nature.10
 
@@ -1154,7 +1133,6 @@ Enfin, il nous semble utile de rappeler que le CARE, s’il doit être établi a
 La Cour souligne que « les délais de reversement des parts collectivités prévus par les contrats sont parfois longs procurant aux délégataires un avantage de trésorerie d’autant plus conséquent que les sommes dues par les usagers font de plus en plus souvent l’objet d’un prélèvement mensuel. ».
 
 <!-- p. 60 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 En premier lieu, il convient de souligner combien les collectivités, comme les Agences de l’eau, sont attentives aux délais de reversement de leurs parts. Ces délais sont inscrits dans les contrats et ont été sensiblement restreints au cours de la dernière décennie, faisant alors parfois apparaitre des rémunérations des opérateurs en deçà des coûts de collecte.
 
@@ -1213,7 +1191,6 @@ Le législateur a souhaité, en 1991, que la Cour puisse « exercer un contrôle
 ###### 12 Voir les rapports publics thématiques, de décembre 2006 et de janvier 2011, présentant l’emploi des fonds « tsunami » par 32 organismes. 13 Voir rapports publics annuels 1998, 2002, 2004, 2006, 2008.
 
 <!-- p. 64 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ###### place par l’organisme et ses modalités de gestion, dans la mesure où ces contrôles permettent de s’assurer du respect, par l’association, de la volonté du donateur.
 
@@ -1268,7 +1245,6 @@ La Cour, au-delà de la transmission de ses observations aux présidents des org
 14 A effet des exercices comptables ouverts à compter du 1er janvier 2006. 15 A effet des exercices comptables ouverts à compter du 1er janvier 2009. 16 Transmission que lui impose la loi (cf. article L.135-2 du code des juridictions financières).
 
 <!-- p. 66 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ###### avaient révélé de sérieuses anomalies, justifiant qu’un deuxième contrôle intervînt quelques années plus tard.
 
@@ -1319,7 +1295,6 @@ L’enquête de suivi réalisée par la Cour en 2009-2010 auprès des organismes
 18 Voir rapport public daté de décembre 2010 sur « l’emploi des fonds collectés par les associations en faveur des victimes du tsunami du 26 décembre 2004 – Situation au 31 décembre 2008 » et rapport public thématique daté de décembre 2006 sur « l’aide française aux victimes du tsunami du 26 décembre 2004 ».
 
 <!-- p. 68 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 ###### − la nécessité d’affecter au compte d’emploi « tsunami » les
 
@@ -1374,7 +1349,6 @@ Le législateur n’a prévu aucune sanction si un organisme contrôlé par la C
 20 En pratique il a étendu aux contrôles du 3ème alinéa de l’article L.111-8 les conditions qui valaient pour les contrôles effectués au titre du 1er alinéa (loi du 7 août 1991). 21 La non-déclaration ne fait cependant pas obstacle à l’exercice de sa compétence par la Cour. 22 Le commissaire aux comptes d’une association ou fondation faisant appel à la générosité publique ne peut toutefois pas certifier des comptes annuels qui ne l’incluent pas. 23 C’est l’une des raisons pour lesquelles la Cour a systématiquement choisi de publier le résultat de ses contrôles en la matière.
 
 <!-- p. 70 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 Toutefois, la loi de finances rectificative pour 200924 a introduit, pour la première fois, une sanction en cas de non-respect constaté par la Cour de la principale obligation qui pèse sur les organismes visés par la loi du 7 août 1991 : employer les fonds collectés conformément aux objectifs poursuivis par l'appel à la générosité publique.
 
@@ -1443,7 +1417,6 @@ Elle recommandait, d’autre part, au titre des 32 000 pensions militaires et ci
 ###### A la suite de la décision du 28 mai 2010 du Conseil constitutionnel, saisi par le Conseil d’Etat d’une question prioritaire de constitutionnalité et de l’adoption de la loi de finances pour 2011, la recommandation relative à l’alignement des pensions militaires et civiles de retraite a été suivie d’effets, même si la mise en œuvre des nouvelles dispositions doit encore être précisée.
 
 <!-- p. 76 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 Le Conseil constitutionnel, dans sa première décision au titre de la procédure des questions prioritaires de constitutionnalité, a estimé que le dispositif de cristallisation n’était pas conforme au principe d’égalité. Il a jugé inconstitutionnelles l’ensemble des dispositions législatives conduisant à la cristallisation des pensions, avec effet au 1er  janvier 2011.
 
@@ -1484,7 +1457,6 @@ Ce décret dispose que les missions diplomatiques et consulaires, les services p
 ###### Ces services ont été retenus parce qu’ils sont les plus à même d’apporter une information de proximité aux intéressés.
 
 <!-- p. 78 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 Il est précisé que tous les moyens à leur disposition devront être mobilisés, notamment la presse, l’affichage, afin de toucher les ayants droit et les ayants cause dont les droits ont été concédés mais aussi ceux, qui, potentiellement ont des droits qu’ils n’ont pas fait valoir.
 
@@ -1537,7 +1509,6 @@ Dans le souci de répondre aux observations de la Cour concernant la nécessité
 ###### 27 Sous-cycle 5.1 « Charges de personnel et engagements de retraite »
 
 <!-- p. 80 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 ###### en vue de préparer les textes d'application de l'article 211 de la loi de finances pour 2011.
 
@@ -1578,7 +1549,6 @@ protection de l’épargne financière, à l’information des investisseurs et 
 Dans son rapport public annuel de février 2009, la Cour a procédé à une évaluation comparée de ces autorités. Elle y a souligné notamment que le dispositif français de contrôle et de régulation financière devait être rationalisé, coordonné et renforcé et a présenté dix recommandations. Ces recommandations, comme les observations qu’elle a formulées aux différents stades de ses contrôles, se sont révélées particulièrement adaptées aux problèmes que le développement de la crise bancaire mondiale à partir de l’automne 2008 a mis en lumière, et ont bien anticipé les réponses à apporter aux critiques générales qui se sont exprimées sur la responsabilité des régulateurs financiers. Cette crise a favorisé la prise de conscience de la nécessité de réformer le système de régulation financière et la prise en compte des recommandations formulées par la Cour.
 
 <!-- p. 82 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 Lors de la publication de ses deux rapports sur les concours publics aux établissements de crédit en juin 2009 et mai 2010, la Cour a réitéré certaines de ses observations sur la supervision prudentielle et insisté plus particulièrement sur la nécessité de renforcer leurs moyens d’investigation et de sanction.
 
@@ -1613,7 +1583,6 @@ La loi de régulation prévoit que l’ACP pourra, comme le faisait déjà l’A
 30 A la différence de l’AMF qui est une autorité publique indépendante. 31 En revanche, le contrôle des organismes relevant du livre III du code de la mutualité, qui gèrent des œuvres sanitaires et sociales et ne sont pas des organismes d’assurance, est désormais de la compétence de l’Etat. Il est confié, sur alerte de l'ARS ou d’une DRJSCS, à la Mission nationale de contrôle. 32 Le contrôle de ces mutuelles était déconcentré et exercé en pratique par les DRASS, le préfet de région ayant le pouvoir de saisir l’ACAM s’il estimait que des sanctions devaient être prises. 33 Le nombre des changeurs manuels assujettis a été ramené de 461 à 194.
 
 <!-- p. 84 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 ### II - Les réponses aux lacunes de la coordination
 
@@ -1656,7 +1625,6 @@ Le pouvoir de recommandation que préconisait la Cour n’a pas été traduit da
 ###### En effet, l’ACP participe à l’exercice de la mission de protection des épargnants, puisqu’elle est chargée de veiller « à la protection des clients, assurés, adhérents et bénéficiaires des personnes soumises à son
 
 <!-- p. 86 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 contrôle »37. La loi a créé un pôle commun entre l’ACP et l’AMF, destiné à coordonner les actions des deux autorités pour le contrôle des pratiques commerciales en matière de services bancaires et de produits financiers. Le pôle commun ne dispose pas de services propres et n’ajoute ni ne retranche aucune compétence aux deux autorités.
 
@@ -1699,7 +1667,6 @@ La Cour était également favorable à ce que l’AMF conserve son pouvoir d’e
 38 Arrêt de la CEDH « DUBUS » du 11 juin 2009, à propos de la Commission bancaire. 39 La « composition administrative » conduit à un accord de transaction pécuniaire. La loi exclut certains cas (abus de marché, diffusion de fausse information) et certaines professions (infrastructures de marché).
 
 <!-- p. 88 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 des propositions concrètes, de nature à répondre aux exigences d’impartialité et de rigueur procédurales (introduction avant la notification des griefs d’une phase de droit de réponse pour les personnes susceptibles d'être mises en cause, mise en place d’une charte de l'enquête, notamment). La collaboration avec les autorités judiciaires en matière d’enquête sur les abus de marché n’en est pas moins essentielle, dans la mesure où ces abus gardent leur double qualification de manquement administratif et de délit.
 
@@ -1732,7 +1699,6 @@ La loi de finances initiale pour 2011 prévoit de nouvelles recettes substantiel
 41 En 2009, les recettes n’ont couvert que 72 % des charges générant un déficit de près de 17 M€ qui, en 2010, est prévu à hauteur de 24 M€. 42 Cette redevance ne concerne que les sociétés dont la capitalisation boursière excède 1 Md€. 43 Sont visés les établissements de crédit et les entreprises d’investissement dont l’exigence minimale en fonds propres excède 12 milliards d’euros.
 
 <!-- p. 90 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 ###### REPONSE DE LA MINISTRE DE L’ECONOMIE, DES FINANCES ET
 
@@ -1767,7 +1733,6 @@ L'article 128 de Ia loi de finances initiale pour 2011 sur les ressources de l�
 44 Je remarque que la présence de l’autorité de poursuite était déjà d’ores et déjà possible devant la commission des sanctions (page 7) : la loi de régulation bancaire et financière permet désormais le dépôt par l’autorité de poursuite d’observations écrites sur l’ensemble des éléments produits par le rapporteur ou la défense.
 
 <!-- p. 92 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 ###### REPONSE DU MINISTRE DU BUDGET, DES COMPTES PUBLICS,
 
@@ -1818,7 +1783,6 @@ mission, capable d’exercer une coordination interministérielle et d’assurer
 - 2 collectivités sui generis : la Nouvelle-Calédonie et les Terres australes et antarctiques françaises (TAAF).
 
 <!-- p. 94 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 ### I - La création de la délégation générale à l’outre-
 
@@ -1871,7 +1835,6 @@ l’Etat. Les fonctions support, tant pour l’administration centrale que pour 
 Elle conserve, notamment, la gestion de la mission budgétaire Outre-mer. Cette mission comporte deux programmes, 123 Conditions de vie outre-mer et 138 Emploi outre-mer, qui financent des dispositifs complexes, comme les actions en faveur de la continuité territoriale ou du logement social. Le programme 123 est désormais augmenté des crédits dédiés à la politique contractuelle outre-mer, crédits issus d’autres missions budgétaires50, et du fonds exceptionnel d’investissement, créé par la loi pour le développement économique de l’outre-mer (LODEOM). 49 Cette direction a été intégrée au ministère de l’intérieur, de l’outre-mer et des collectivités territoriales, par le l’article 2 du décret n°2010-973 du 27 août 2010. 50 Depuis 2009, les crédits des contrats de développement des collectivités d’outre-mer, issus de divers programmes, sont regroupés sur le programme 123. Cette fonction de gestion directe est appelée à s’étendre. En effet, le projet de loi de finances initial pour 2011 prévoit l’ouverture, sur le programme 123, de près de 18 M€ d’autorisations d’engagement pour les contrats de projet Etat-région, qui étaient auparavant ouvertes sur d’autres programmes.
 
 <!-- p. 96 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 La DéGéOM gère également de nombreux dossiers de subvention, abrite le service de l’état civil de l’outre-mer51 ainsi que l’état-major du « service militaire adapté ». Cette permanence d’attributions de gestion, dans des domaines particuliers propres à l’outre mer, n’appelle pas, dans son principe, de critique.
 
@@ -1906,7 +1869,6 @@ Le délégué général est rarement présent aux très nombreuses réunions int
 54 Effectif physique au 1er juillet 2010, selon le « jaune » personnel affecté dans les cabinets ministériels, annexé au projet de loi de finances pour 2011. 55 Les délais de saisine de la DéGéOM, sur les textes préparés par les ministères et pouvant avoir une incidence outre-mer, sont cruciaux, compte tenu à la fois de la complexité du droit applicable, et des délais de consultation des collectivités d’outre-mer. En effet, toute loi ou décret qui modifie une règle spécifique à un département (DOM) ou une collectivité d’outre-mer (COM), doit faire l’objet d’une consultation du DOM ou du COM en question. En outre, sauf exceptions, les textes généraux pris par l’État ne sont pas applicables dans les COM, du simple fait de leur publication
 
 <!-- p. 98 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 ###### pourtant précisés par la circulaire du Premier ministre du 10 décembre 2008 ; d’autres n’ont pas encore désigné en leur sein de correspondant identifié pour les affaires d’outre-mer.
 
@@ -1945,7 +1907,6 @@ Tout d'abord, je constate avec satisfaction que la Cour prend acte de ce que la 
 La principale observation de la Cour porte sur le rôle interministériel - selon elle encore insuffisamment affirmé- de la Délégation, qu'elle illustre par quatre constatations: le maintien d'une fonction de gestionnaire de crédits ; la persistance de certaines fonctions d'instruction et de production ; l'absence de réunions de la Commission interministérielle de coordination des investissements publics dans les départements d'outre-mer (CICIPOOM) et l'articulation jugée encore mal définie entre la Délégation générale à l'outre-mer (DéGéOM) et la DATAR.
 
 <!-- p. 100 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 Sur le premier point, il importe de souligner que, dans la loi de finances pour 2011, les crédits des programmes 123 <<  Conditions de vie outre-mer >> et 138 << Emploi outre-mer >>, gérés par la DéGéOM ne représentent que 2,16 milliards d'euros en AE sur les 13 milliards d'euros qui constituent, hors dépenses fiscales, l'effort financier consacré par l'Etat aux départements et collectivités d'outre-mer, soit moins de 17 % de celui-ci. L'ensemble des crédits de fonctionnement des préfectures et hauts-commissariats outre-mer sont quant à eux gérés au sein du programme 307 du MIOMCTI.
 
@@ -1984,7 +1945,6 @@ Au total, il me paraît donc qu'une typologie trop stricte entre administration 
 ###### Avec la contractualisation Etat-régions (contrats de plan puis contrats de projet), cette commission a certes continué à se réunir une à
 
 <!-- p. 102 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 deux fois par an dans les années 2000 en concentrant son rôle sur la préparation et le suivi des contrats de projet Elle s'est réunie pour la dernière fois le 13 mars 2008, en vue de dresser un bilan définitif des CPER 2000-2006 et d'examiner avec les ministères techniques la programmation de leurs interventions pour 2008.
 
@@ -2041,7 +2001,6 @@ l’engagement du BRGM dans la construction d’une usine de traitement de nicke
 Le décret du 20 septembre 2004, modifiant le décret du 23 octobre 1959 relatif à l’organisation administrative et financière du BRGM, a défini ses nouvelles missions, tirant les conséquences de la mutation profonde qu’a connue l’établissement avec la cession de la quasi-totalité de ses actifs miniers. Il recentre les activités du BRGM autour de trois missions principales : la recherche dans le domaine des géosciences,
 
 <!-- p. 106 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 ###### l’expertise en appui aux politiques publiques et les activités internationales. Le décret du 4 avril 2006 a, par ailleurs, confié au BRGM les activités de gestion de « l’après mines ».
 
@@ -2082,7 +2041,6 @@ Les actions de service public du BRGM répondent aux besoins d’expertise des a
 ###### 56 Programme 187 « Recherche dans le domaine de la gestion des milieux et des ressources ».
 
 <!-- p. 108 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 ###### Toutefois, le financement des projets demeure complexe, faute de règles précisant la répartition du financement, entre la subvention et les ressources contractuelles.
 
@@ -2125,7 +2083,6 @@ En matière juridique, le secrétariat général n’est pas à même, faute d�
 L’établissement ne dispose pas d’une structure chargée de l’audit ou de l’évaluation. Les procédures de contrôle interne au sein du BRGM devraient être renforcées et faire l’objet d’une étude d’ensemble reposant sur une analyse des risques.
 
 <!-- p. 110 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 ###### Pour l’agence comptable, la mise en œuvre d’un contrôle hiérarchisé reposant sur une analyse des risques est très souhaitable.
 
@@ -2176,7 +2133,6 @@ clôture des comptes, de nombreuses écritures issues de la comptabilité analyt
 La Cour souligne, par ailleurs, que, compte tenu des institutions existantes, l’intérêt de la création de l’école nationale d’application des géosciences, qui entraînera des coûts de structure supplémentaires, est très incertain.
 
 <!-- p. 112 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 ###### REPONSE DE LA MINISTRE DE LA MINISTRE DE L’ECOLOGIE, DU
 
@@ -2215,7 +2171,6 @@ La Cour s'interroge également sur l’intérêt de l’Ecole nationale d'applic
 ###### Ainsi, l’ENAG a vocation à devenir l'un des instruments de la stratégie du BRGM, notamment à l’international, dans un contexte de forte tension sur les marchés de matières minérales rares.
 
 <!-- p. 114 -->
-<!-- entete-page: 102 COUR DES COMPTES -->
 
 La complémentarité avec l’offre de formation existante doit notamment être évaluée à l’aune des partenariats que l’ENAG devra nouer. A titre d'illustration, les interactions avec le pôle nancéen de géosciences sont déjà réelles. Ainsi, le directeur de l’Ecole supérieure de géologie de Nancy est l’un des membres du comité d'enseignement de l’ENAG, tandis que plusieurs enseignants du pôle nancéien participent à l’enseignement.
 
@@ -2256,7 +2211,6 @@ ii. Le BRGM est un acteur reconnu et apprécié dans le monde pour sa contributi
 ###### a) D'abord, parce beaucoup de formations aux métiers de Ia mine o nt disparu, y compris dans les écoles éponymes. Ce phénomène touche aussi d'autres pays ; il est particulièrement criant dans le cas de Ia France.
 
 <!-- p. 116 -->
-<!-- entete-page: 104 COUR DES COMPTES -->
 
 b) Ensuite, parce que de nouvelles approches de ces métiers doivent être promues- incluant le contact avec Ia science du meilleur niveau, Ia technologie Ia plus innovante et de nouvelles approches de Ia gouvernance adaptées aux contextes étrangers - pour les rendre attractifs auprès des jeunes générations.
 
@@ -2303,7 +2257,6 @@ Le secrétariat général subsiste pour se consacrer essentiellement au suivi de
 \3. Une meilleure cohérence entre les filiales et l'établissement public : les compétences des grandes directions « transversales » de I'Epic, comme Ia DRH ou Ia direction internationale, sont élargies aux activités des filiales. De même, le suivi opérationnel de celles-ci est désormais Ia tâche essentielle du secrétariat général reconfiguré.
 
 <!-- p. 118 -->
-<!-- entete-page: 106 COUR DES COMPTES -->
 
 ###### 4. Les remarques de Ia Cour sur certains aspects comptables :
 
@@ -2338,7 +2291,6 @@ de régimes indemnitaires irréguliers. Examinant, en 2006, les suites données 
 A l’issue de ce contrôle, la Cour a adressé un référé au ministre de l’écologie, de l’énergie, du développement durable et de la mer et à son homologue chargé du budget, des comptes publics, de la fonction publique et de la réforme de l’Etat. Elle demandait, notamment, aux ministres de régulariser sans délai des régimes indemnitaires qui demeuraient irréguliers.
 
 <!-- p. 120 -->
-<!-- entete-page: 108 COUR DES COMPTES -->
 
 ###### Dans son rapport public annuel de 2010, la Cour dressait également un constat sévère portant principalement sur les points suivants :
 
@@ -2379,7 +2331,6 @@ La Cour avait constaté, à l’occasion du contrôle mené en 2009, que le syst
 Depuis 2007, l’administration s’est efforcée d’utiliser ces primes pour répondre à des difficultés de management, notamment pour attirer les agents vers certains postes et les y maintenir. Cette nouvelle pratique devrait être étendue, en réservant le versement de primes liées à l’exercice de fonctions spécifiques à la résolution de ces difficultés.
 
 <!-- p. 122 -->
-<!-- entete-page: 110 COUR DES COMPTES -->
 
 ###### La Cour demandait de mettre fin à la pratique des « clairances ».
 
@@ -2414,7 +2365,6 @@ La Cour considère que la négociation d’un « nouveau système global aussi p
 La Cour avait analysé le protocole social conclu entre l’administration et les organisations syndicales de la DGAC. Elle avait considéré que cette méthode de négociation sociale avait conduit à une augmentation continue des avantages statutaires et indemnitaires et que les contreparties demeuraient insuffisantes.
 
 <!-- p. 124 -->
-<!-- entete-page: 112 COUR DES COMPTES -->
 
 ###### Un projet de protocole a été négocié par la DGAC au 1er semestre 2010. Il a été signé par six syndicats représentatifs et par le secrétaire d’Etat aux transports le 24 septembre 2010.
 
@@ -2453,7 +2403,6 @@ Si le protocole devait être appliqué, la Cour serait attentive à ce que les m
 La mise en œuvre du contrôle de présence permet désormais de vérifier a posteriori la présence des contrôleurs sur leur lieu de travail grâce à l'exploitation des données relatives aux badges d'accès sécurisé.  Certaines difficultés de mise  en œuvre de ce type de contrôle ont été relevées au sein de deux services, mais leur fonctionnement fait alors l'objet d'une analyse systématique des cas observés. La situation, qui est liée au fait que l'accès à certains sites ne recourt pas à une validation électronique du badge puisque le  contrôle d'accès est  encore effectué par vérification visuelle du badge, est en cours de finalisation, avec des taux de validation électronique des badges atteignant d'ores et déjà près de 99%.
 
 <!-- p. 126 -->
-<!-- entete-page: 114 COUR DES COMPTES -->
 
 S'agissant  de l'amélioration  du suivi individualisé des heures de contrôle effectuées par les contrôleurs.  et comme prévu par le  texte protocolaire, un groupe de travail  va prochainement commencer ses travaux. Ses conclusions doivent permettre la mise en œuvre d'un dispositif revu dans les meilleurs délais.
 
@@ -2498,7 +2447,6 @@ Le protocole 2010-2012 prévoit une refonte du régime indemnitaire des personne
 L'existence d'une procédure de contrôle de l'aptitude professionnelle des contrôleurs aériens constitue effectivement un point  essentiel pour  assurer une plus grande sécurité du transport aérien.  Le protocole social  2010-2012 comprend la mise en oeuvre
 
 <!-- p. 128 -->
-<!-- entete-page: 116 COUR DES COMPTES -->
 
 ###### d'un groupe de travail au sein de la DGAC ayant pour objet la mise en oeuvre d'un mode opératoire permettant de vérifier les aptitudes des contrôleurs aériens.
 
@@ -2537,7 +2485,6 @@ Trois ans après, la Cour a souhaité faire le bilan de la mise en œuvre des re
 Dans ce contexte, les observations qui suivent portent successivement sur la stratégie de repositionnement que le centre doit concrétiser avec les universités (I), la modernisation du cadre de gestion comptable et budgétaire qui doit être poursuivie (II) et la nécessaire mise en réseau des modes de fonctionnement ainsi que des personnels (III).
 
 <!-- p. 134 -->
-<!-- entete-page: 122 COUR DES COMPTES -->
 
 ###### Les recommandations de la Cour de 2007 et leurs suites
 
@@ -2574,7 +2521,6 @@ Aussi le décret du 29 octobre 2009 a-t-il de nouveau modifié la gouvernance du
 ###### En application de ces dispositions, un président directeur général du CNRS été nommé le 20 janvier 2010. Il s’est entouré de deux directeurs généraux délégués, l’un à la science, l’autre aux ressources.
 
 <!-- p. 136 -->
-<!-- entete-page: 124 COUR DES COMPTES -->
 
 #### B - Un contrat d’objectifs à enrichir
 
@@ -2611,7 +2557,6 @@ La Cour avait fait le constat en 2007 que le contrat d’actions pluriannuel 200
 Le contrat d’objectifs signé le 19 octobre 2009 a, quant à lui, été mis en œuvre de façon accélérée s’agissant de l’organisation. Le décret du 29 octobre 2009 portant organisation du CNRS a été mis en œuvre par une décision du président en janvier 2010. Dix instituts ont été créés en lieu et place des anciens départements scientifiques58. Chargés d’organiser un réseau d’unités de recherche dans leur champ disciplinaire, ils peuvent, sur décision du ministre chargé de la recherche, se voir confier des missions nationales d’animation et de coordination dans un domaine scientifique ; c’est le cas pour trois d’entre eux.
 
 <!-- p. 138 -->
-<!-- entete-page: 126 COUR DES COMPTES -->
 
 ###### a) Il est assorti d’indicateurs permettant de mesurer sa réalisation
 
@@ -2656,7 +2601,6 @@ l’année d’un entretien « stratégie moyen » avec leurs tutelles et se tro
 consolidée du budget des UMR, l’objectif pour 2013 est que le CNRS ait transmis à ses partenaires, en mars de l’année n+1 l’exécution du budget de l’année n-1 pour 90 % des UMR, la valeur initiale étant fixée à 0 % au début du contrat. Or, c’est là un élément de pilotage a minima sans lequel il est difficile de comprendre comment pourraient se mettre en place des délégations globales de gestion.
 
 <!-- p. 140 -->
-<!-- entete-page: 128 COUR DES COMPTES -->
 
 #### C - Une nouvelle stratégie pour le CNRS
 
@@ -2691,7 +2635,6 @@ Enfin, la comptabilisation des projets financés par l’ANR et par le PCRD mér
 ###### 60 Portant sur le rattachement des charges à l’exercice, les dettes et créances avec le GANIL, la justification du bilan d’ouverture, un contentieux avec l’union européenne et la comptabilisation des contrats à l’avancement.
 
 <!-- p. 142 -->
-<!-- entete-page: 130 COUR DES COMPTES -->
 
 ###### La certification des comptes du CNRS n’épuise donc pas les marges de progrès qui peuvent demeurer en matière comptable.
 
@@ -2732,7 +2675,6 @@ La direction de l’établissement s’était engagée, en 2007, à remédier à
 En effet, entre 2000 et 2006, le gouvernement avait pu afficher une augmentation des crédits du CNRS en maintenant un niveau élevé d’autorisations de programme (AP). Le CNRS avait, dans ce cadre, fait le choix de continuer à déléguer des autorisations de programme aux unités de recherche, alors même que la couverture financière de ces engagements n’était pas assurée par des crédits de paiement suffisants. Une telle situation ne pouvait perdurer ; afin d’apurer le solde existant, le CNRS avait prévu, avec ses tutelles, de résorber sur 20 ans le stock d’AP, en annulant, chaque année 12 M€ de crédits libres d’emploi.
 
 <!-- p. 144 -->
-<!-- entete-page: 132 COUR DES COMPTES -->
 
 La Cour avait estimé que cette solution pèserait à long terme sur les budgets du Centre, et avait invité l’établissement à régler cette question plus rapidement. Or, la Cour a constaté, en décembre 2010, que l’écart s’élevait encore à 203 M€. La réduction de 37 M€ en 3 ans correspond à l’engagement minimal que le CNRS avait pris auprès de ses tutelles, mais est très en dessous de ce que la Cour escomptait.
 
@@ -2769,7 +2711,6 @@ En effet, il n’existe pas à ce jour de système d’information partagé entr
 La Cour se félicite que cet objectif soit mentionné comme une priorité dans le contrat pluriannuel. Toutefois, la démarche initiée par le CNRS repose sur le principe du volontariat, cohérent avec l’autonomie des universités. Si cette logique de coopération volontaire ne devait pas déboucher sur des réalisations concrètes, il appartiendrait au ministère de l’enseignement supérieur et de la recherche, qui exerce la tutelle sur l’ensemble des établissements concernés, d’inciter les partenaires à remplir l’objectif.
 
 <!-- p. 146 -->
-<!-- entete-page: 134 COUR DES COMPTES -->
 
 ###### 3 - Une politique de partenariat à mettre en œuvre
 
@@ -2806,7 +2747,6 @@ Les concours de recrutement du CNRS sont ouverts au personnel de l’enseignemen
 Tel n’est pas le cas : sur 755 recrutements de chercheurs au CNRS en 2007 et 2008, on recense 27 maîtres de conférences et 2 professeurs des universités. Le corps des enseignants chercheurs fournit un peu moins de 4 % des lauréats du concours de recrutement du CNRS. De fait, une fois entré dans le corps des enseignants chercheurs ou dans celui des chercheurs, les carrières se poursuivent dans la quasi-totalité des cas de manière parallèle. C’est seulement dans certaines disciplines où l’école française obtient d’ailleurs des résultats mondialement reconnus, comme les mathématiques, que les carrières sont mixtes, le chargé de recherche recruté par le CNRS devenant par la suite professeur des universités.
 
 <!-- p. 148 -->
-<!-- entete-page: 136 COUR DES COMPTES -->
 
 Mais il s’agit là d’un exemple isolé, dont ni les indicateurs associés aux lois de finances successives, ni le contrat d’objectifs ne font un axe à développer. Consciente de ce constat, la nouvelle équipe dirigeante du CNRS prévoit d’augmenter la proportion des postes ouverts à des candidats externes, avec le souhait de voir le concours de directeur de recherche de deuxième classe devenir un véritable concours externe. Elle n’exclut pas la mise en œuvre d’indicateurs sur la mobilité croisée, avec, par exemple, un objectif de 40 accueils par an d’enseignants chercheurs dans le cadre des concours, à combiner avec le départ de 40 chercheurs vers l’enseignement supérieur. 10 % des recrutements seraient ainsi concernés par ces mesures.
 
@@ -2845,7 +2785,6 @@ Malgré cette priorité affichée, les réalisations obtenues à ce jour sont pa
 ###### 62 Rapport public annuel de 2002, rapport public thématique de 2005, rapport public annuel de 2007.
 
 <!-- p. 150 -->
-<!-- entete-page: 138 COUR DES COMPTES -->
 
 La situation s’est toutefois améliorée au premier semestre 2010 : entre décembre 2009 et mars 2010, le CNRS a signé quatre conventions de gestion avec des universités, faisant passer le nombre d’UMR en délégation globale de gestion depuis le 1er janvier 2010 à 15, dont 6 auprès du CNRS et 9 auprès d’une université. Il était prévu que 40 unités supplémentaires soient concernées à la fin 2010, de sorte à tendre vers la valeur cible fixée par le contrat d’objectif de 50 % d’unités mixtes en délégation globale de gestion en 2013. Enfin, le CNRS met en avant la création d’une plate-forme expérimentale de services partagés avec l’université de Strasbourg qui rapprochera, courant 2011, les services de gestion de l’université, la délégation régionale du CNRS et des UMR, initiative qui devrait être étendue à d’autres universités.
 
@@ -2884,7 +2823,6 @@ Or, le CNRS continue, comme les autres partenaires d’ailleurs, à ne disposer 
 Si la démarche engagée par le CNRS et la conférence des présidents d’universités sur une base de volontariat ne devait pas aboutir dans un horizon très rapproché à des réalisations d’ampleur, le ministère devrait ainsi s’employer à utiliser les dotations associées aux contrats quadriennaux des universités et aux contrats d’objectifs des établissements pour accélérer le processus et obtenir enfin des conditions de gestion satisfaisantes dans le système français de recherche.
 
 <!-- p. 152 -->
-<!-- entete-page: 140 COUR DES COMPTES -->
 
 ###### ***
 
@@ -2919,7 +2857,6 @@ Par ailleurs la Cour regrette que le contrat d'objectifs soit privé de « toute
 Le ministère n'était pas favorable à ce que le contrat d'objectifs conclu avec le CNRS comporte des engagements financiers, au-delà de l’engagement pluriannuel prévu dans l a loi de finances désormais triennale.
 
 <!-- p. 154 -->
-<!-- entete-page: 142 COUR DES COMPTES -->
 
 Par ailleurs, s'agissant des contrats avec les universités, les engagements pluriannuels du CNRS devront tenir compte des résultats aux appels à projets des investissements d'avenir au cours de l’année 2011. Enfin, le pilotage pluriannuel des très grandes infrastructures est réalisé par le ministère de façon transversale sur l a base de l a feuille de route nationale, coordonnée avec la feuille de route européenne, dont la mise à jour doit intervenir en 2011.
 
@@ -2956,7 +2893,6 @@ Cette réduction de l'écart AE/CP devrait mettre fin au risque d'engagement, pa
 La Cour appelle par ailleurs à la création d'un partenariat effectif du CNRS avec les universités. I l faut saluer et encourager la volonté du CNRS de contribuer à l’émergence de grandes universités de recherche sur quelques sites de rang mondial Ce travail est en cours, en interaction forte avec la préparation des réponses aux appels à projets des investissements d'avenir, notamment ceux sur les équipements, laboratoires et initiatives d'excellence. Il est important à c e s tade de laisser le processus aller à son terme en s'appuyant sur l es acteurs de terrain et sur les jurys internationaux.
 
 <!-- p. 156 -->
-<!-- entete-page: 144 COUR DES COMPTES -->
 
 ###### Dans le domaine de la gestion des personnels, la Cour regrette la faiblesse des progrès observés dans la construction de « parcours jalonnés » de périodes de recherche et d'enseignement tout au long d'une carrière.
 
@@ -3003,7 +2939,6 @@ Sur ce point, je constate que la nouvelle direction de l'établissement a impuls
 ###### Dans ce cadre, comme le souligne la Cour, des chantiers sont plus particulièrement prioritaires, notamment la mise en cohérence des systèmes d'information et de l'évaluation entre universités et opérateurs de recherche, ainsi que la mise en place de processus budgétaires et financiers clarifiés dans les unités mixtes de recherche.
 
 <!-- p. 158 -->
-<!-- entete-page: 146 COUR DES COMPTES -->
 
 Par ailleurs, s'agissant du fonctionnement comptable et financier du CNRS, la Cour rappelle l'écart important qui subsiste depuis 2003 entre les dotations notifiées aux laboratoires et les crédits de paiement effectivement disponibles.
 
@@ -3046,7 +2981,6 @@ En réalité, les contrats d'objectifs doivent rester des outils ciblés. En out
 Au contraire, il me semble que la programmation triennale des finances publiques donne une visibilité suffisante aux établissements qui ne remplissent pas les critères énoncés dans la circulaire du 26 mars 2010 relative au pilotage stratégique des opérateurs de l'Etat, sans pour autant obérer la capacité de répartition annuelle du responsable de programme.
 
 <!-- p. 160 -->
-<!-- entete-page: 148 COUR DES COMPTES -->
 
 ###### REPONSE DU PRESIDENT DU CNRS
 
@@ -3089,7 +3023,6 @@ Le CNRS s'engage à mettre en place avec ses partenaires de site les dispositifs
 De manière générale, le CNRS promeut Ia mobilité des carrières et le développement des passerelles, tout en soulignant qu'il implique I'engagement de t o u s les partenaires. Aussi, des objectifs chiffrés d'échanges ne peuvent être fixés que de manière parallèle et équilibrée avec les Universités et les organismes de recherche.
 
 <!-- p. 162 -->
-<!-- entete-page: 150 COUR DES COMPTES -->
 
 Pour ce qui concerne les difficultés liées au recrutement d'enseignants-chercheurs, leur persistance est en partie liée à l’inquiétude des personnels concernés sur le déroulement de leur carrière. L'effort à réaliser concerne aussi le CNRS qui, comme vous l'avez signalé dans votre insertion, prévoit d'augmenter Ia proportion des postes ouverts à des candidats externes, notamment pour ce qui concerne le concours des Directeurs de recherche 2ème classe en passant cette année de moins de 10 postes à plus de 25.
 
@@ -3172,7 +3105,6 @@ Dans chacun de ces rapports, la Cour établit un diagnostic sur la situation du 
 ###### 63 L’année indiquée entre parenthèses est celle de la publication du rapport sur les résultats et la gestion budgétaire de l’Etat.
 
 <!-- p. 168 -->
-<!-- entete-page: 156 COUR DES COMPTES -->
 
 ### I - Plusieurs recommandations ont été assez
 
@@ -3225,7 +3157,6 @@ La loi de finances pour 2011 a pris en compte la nécessité d’améliorer la b
 Toutefois, les ouvertures de crédits effectuées par la loi de finances initiale et en cours d’année n’ont pas suffi à couvrir la totalité des besoins de l’exercice. La Cour a estimé ces reports de charges sur 2010 à plus de 2,6 Md€.
 
 <!-- p. 170 -->
-<!-- entete-page: 158 COUR DES COMPTES -->
 
 Les premiers travaux effectués par la Cour sur l’exécution de l’année 2010, pour préparer son rapport sur les décrets d’avance intervenus sur cet exercice, laissent prévoir une diminution des reports sur 2011.
 
@@ -3268,7 +3199,6 @@ En application de la loi de programmation pour les années 2009 à 2012, les cr�
 La Cour avait recommandé que les informations permettant le suivi de cette règle depuis l’entrée en vigueur de la loi de programmation soient complétées. Les indications fournies par le projet de loi de finances pour 2011 ont constitué à cet égard une amélioration.
 
 <!-- p. 172 -->
-<!-- entete-page: 160 COUR DES COMPTES -->
 
 La règle a été supprimée par la loi de programmation des finances publiques pour 2011-2014 au profit d’un autre mécanisme qui comprend une règle générale concernant l’ensemble des prélèvements obligatoires et une règle spécifique s’appliquant aux dépenses fiscales. La Cour a analysé ces nouvelles règles et formule une nouvelle recommandation dans le présent rapport. (cf. Tome I du présent rapport, chapitre x).
 
@@ -3313,7 +3243,6 @@ Ce raccourcissement doit également permettre de renforcer l’analyse par missi
 ###### 66 Chorus ne permet pas le maintien d’une période complémentaire. (voir ci-après le chapitre I de la 3ème partie du présent tome)
 
 <!-- p. 174 -->
-<!-- entete-page: 162 COUR DES COMPTES -->
 
 ###### Recommandation n° 13 : le champ des dépenses pour lesquelles la budgétisation en autorisations d’engagement n’est pas simplement alignée sur les crédits de paiement prévus mais prend en compte la réalité des engagements doit être élargi (2008).
 
@@ -3356,7 +3285,6 @@ Recommandation n° 17 : le tableau de financement tenu en gestion par l’Agence
 Le solde de ce tableau demeure établi sans raccordement avec les systèmes d’information budgétaire et comptable et sans référentiel comptable approprié. Un rapprochement est simplement opéré a posteriori et manuellement entre le solde du tableau de financement et celui de l’exécution budgétaire calculé à partir du tableau des flux de trésorerie, celui-ci étant déterminé à partir de la comptabilité générale.
 
 <!-- p. 176 -->
-<!-- entete-page: 164 COUR DES COMPTES -->
 
 ###### La détermination extracomptable du solde du tableau de financement nuit à son interprétation ; ce solde n’est pas rigoureusement accordé avec les soldes budgétaires en gestion et en caisse.
 
@@ -3393,7 +3321,6 @@ Tout d'abord, comme le rappelle la Cour, un référentiel de comptabilité budg�
 ###### 67 Le montant exact est en cours d’expertise.
 
 <!-- p. 178 -->
-<!-- entete-page: 166 COUR DES COMPTES -->
 
 - une expérimentation majeure est en cours sur les contrats aidés pour réaliser dorénavant l a budgétisation et la gestion en AE≠CP, permettant de suivre la réalité des engagements de 1'Etat. Elle devrait aboutir en 2011 ;
 
@@ -3420,7 +3347,6 @@ C'est notamment le cas de l ’ allocation adulte handicapé (AAH), dont le dép
 Je note par ailleurs que pour plusieurs des missions citées par la Cour, l’exécution plus importante que le montant des crédits ouverts en LFI correspond, non pas à une sous-estimation initiale, mais à la réalisation d'opérations exceptionnelles qui permettent l'apurement de dettes issues des gestions passées : apurement du découvert de l'Etat contracté auprès du Crédit foncier de France au cours des exercices passés pour la mission « Engagements financiers de l'Etat » et solde de l'indemnisation des compagnies pétrolières pour la mesure d'administration des prix du carburants dans les DOM pour la mission « Economie ». S'agissant de la mission «Plan de relance de l'économie », les ouvertures pratiquées sur le programme « Soutien exceptionnel à l'activité économique et à l'emploi » ont été intégralement gagées au sein de la mission sur le programme « Effort exceptionnel en faveur du logement et de la solidarité ». Aucune ouverture nette de crédits sur la mission n'a donc été effectuée au cours de la gestion 2010. L'objectif de ces mouvements était au contraire d'assurer un meilleur taux d'exécution des crédits du Plan de relance.
 
 <!-- p. 180 -->
-<!-- entete-page: 168 COUR DES COMPTES -->
 
 1.5. La Cour formule par ailleurs plusieurs recommandations sur les dépenses fiscales, notamment en matière de gouvernance de ces dispositifs. Sur ce sujet, j'invite la Cour à consulter m a réponse au projet d'insertion au rapport annuel « les dépenses fiscales : un enjeu budgétaire majeur ».
 
@@ -3455,7 +3381,6 @@ Sur le second point, j'ajoute que, conformément à la recommandation de la Cour
 ###### 72 Les taux à 3 mois sous-jacents à la prévision marquent respectivement en 2011, 2012 et 2013, une marche de 0,7%, 1,1% et 1,4% pour s'établir à 1,0%, 2,1% et 3,5%.
 
 <!-- p. 182 -->
-<!-- entete-page: 170 COUR DES COMPTES -->
 
 tableau de financement et des données de la comptabilité générale ne me semble pas compatible avec les dispositions de la LOLF. D'une part, le tableau de financement doit présenter, selon les termes de l’article 34 de la LOLF, une  évaluation des ressources et des charges annuelles de trésorerie. Un rapprochement n'a donc de sens qu'annuellement en exécution. D'autre part, le tableau de financement se borne à retracer les ressources et les charges de trésorerie de l’année ; il est de ce fait sans lien organique avec le référentiel comptable de la comptabilité générale73 visé à l'article 30 de la LOLF. En outre, il est produit pour information une matrice de passage entre les deux tableaux qui a permis, pour l'exercice 2009, de croiser intégralement les montants figurant dans le tableau de financement avec ceux de la comptabilité générale.
 
@@ -3502,7 +3427,6 @@ Chaque année depuis le 1er janvier 2006, la Cour a la responsabilité, dans le 
 La comptabilité générale, seule concernée par cette certification, a une portée plus large que l’information budgétaire. Le compte de résultat retrace des événements dont certains ne donnent pas lieu à un mouvement de caisse. L’inventaire et la valorisation des actifs de l’Etat permettent d’apprécier l’étendue de ses droits vis-à-vis des tiers et les avantages futurs qu’il peut attendre des ressources qu’il contrôle. Le recensement de ses passifs éclaire l’Etat sur l’étendue de ses obligations, de ses risques, de certaines charges à venir.
 
 <!-- p. 186 -->
-<!-- entete-page: 174 COUR DES COMPTES -->
 
 La correcte tenue de cette comptabilité est essentielle. Elle doit garantir une information fiable du Parlement, des administrations et des citoyens. La crise économique et financière n’a fait qu’accroître la nécessité d’une pleine transparence des comptes.
 
@@ -3557,7 +3481,6 @@ des cofinancements d’immobilisations (principalement les fonds de concours rel
 triennale de fiabilisation comptable, dont les acquis (formalisation des procédures comptables, méthode de valorisation des encours, extension du périmètre de recensement des immobilisations et stocks) ont été soulignés par la Cour ; Ces résultats témoignent des efforts consentis par l’administration pour résoudre un certain nombre de difficultés, souvent au terme d’un travail en commun avec la Cour.
 
 <!-- p. 188 -->
-<!-- entete-page: 176 COUR DES COMPTES -->
 
 L’enrichissement de l’information permis par ces avancées constitue un progrès essentiel pour l’appréciation de la situation financière et patrimoniale de l’Etat, dans un contexte de crise où l’exigence de transparence est devenue encore plus fondamentale.
 
@@ -3626,7 +3549,6 @@ d’information financière et comptable de l’Etat en matière de tenue de la 
 74 la promulgation de la loi organique n° 2010-1380 du 13 novembre 2010 relative à la gestion de la dette sociale et de nouvelles dispositions relatives à la gouvernance de la CADES tendent à l’ancrer de manière plus claire dans le champ des administrations de sécurité sociale.
 
 <!-- p. 190 -->
-<!-- entete-page: 178 COUR DES COMPTES -->
 
 ###### − la réserve n°7 résulte principalement des limitations auxquelles
 
@@ -3679,7 +3601,6 @@ Néanmoins, quelles que soient encore les limites de la mise en place de la comp
 ###### 75 Le chiffre de 418 n’est pas celui qui figure dans l’insertion de l’an dernier (480), car quelques regroupements ont été opérés parmi les recommandations de 2009 pour faciliter les comparaisons avec celles de 2010.
 
 <!-- p. 192 -->
-<!-- entete-page: 180 COUR DES COMPTES -->
 
 Dans le même temps, fixer aux ordonnateurs et responsables de programme des objectifs en termes de coût n’a d’intérêt que s’ils sont en mesure de les connaître et de les maîtriser. Aussi la nécessité de mieux faire communiquer comptabilité et gestion implique-t-elle à la fois d’organiser l’information à un niveau pertinent pour les responsables opérationnels, mais aussi de définir leurs marges de manœuvre et de décision.
 
@@ -3694,7 +3615,6 @@ LES EFFETS DE LA CERTIFICATION DES COMPTES DE L’ETAT 181
 ###### Les réserves figurant en grisé ont été levées
 
 <!-- p. 194 -->
-<!-- entete-page: 182 COUR DES COMPTES -->
 
 ###### REPONSE DU MINISTRE DU BUDGET, DES COMPTES PUBLICS,
 
@@ -3729,7 +3649,6 @@ Par ailleurs, certains chantiers mobilisant fortement mes équipes me semblent d
 Au titre du patrimoine immobilier de l'État, d'importantes actions de fiabilisation de la bascule dans Chorus réalisée en 2009 ont été menées cette année au plan comptable. La question de la comptabilisation  des provisions pour  désamiantage a été traitée avec volontarisme puisque les travaux  de diagnostics techniques amiante, leur recensement ainsi que leur valorisation sont en voie d'achèvement. Le chantier de clarification  normative engagé au sein du Conseil de normalisation des comptes publics (CNoCP) devrait également permettre d’avancer sur l e traitement comptable du parc immobilier non  spécifique.  Mes services vont  également travailler étroitement avec la Cour des comptes  afin de traiter  les points significatifs lors de la clôture des comptes 201 0 et d'envisager un plan de fiabilisation complémentaire à compter de 201 L ainsi que des améliorations du système d'information.
 
 <!-- p. 196 -->
-<!-- entete-page: 184 COUR DES COMPTES -->
 
 Concernant la réserve relative aux systèmes d'information financière et comptable de 1' État, l'année 2010 a été marquée par l'intensité du dé ploiement de Chorus. Après la période de démarrage, l'ensemble des demandes de  paiement dans Chorus a pu être  traité normalement. Le progiciel de gestion intégré couvre désormais un périmètre étendu. Sans  attendre  la bascule de  la comptabilité dans Chorus, les actifs de l 'État sont  intégrés au fil des différentes  vagues de Chorus.  Après la bascule du  parc  immobilier en  2009, la bascule des actifs militaires dan s Chorus constitue  une nouvelle étape qui sera réalisée  au  titre de l 'exercice 2010. Les immobilisations financières basculeront en 2011.
 
@@ -3752,7 +3671,6 @@ J'évoquerai  également    ici   le   sujet   de   l'annexe  au   compte géné
 Je n'oublie  pas l a question des passifs d'intervention qui mobilise fortement  mes équipes a u titre de la  fiabilisation  de  leur  périmètre  et de  l 'analyse du  traitement  comptable  qu'il convient  de  leur appliquer. Les travaux d'ordre  doctrinal actuellement  menés au sein du  Conseil   de normalisation des comptes publics devront permettre d'aboutir à une position consensuelle, conforme aux principes généraux de la comptabilité et compatible avec les règles comptables applicables aux autres entités publiques  sur  des  dispositifs  analogues.  Aussi,  j'aimerais   souligne r la  nécessité  d 'étudier  très précisément les différents scénarii  possibles et leurs impacts, en gardant à l 'esprit  l'acquis des quatre dernières    an nées de   mise   en    œuvre   de   la   réforme   comptable,    ainsi   que   l 'importance d'une  information de qualité en annexe du point de vue de la transparence  et de la bonne lisibilité des comptes  de  l 'État.  J'espère que  l'exercice  2010  permettra  de  progresser  vers  une situation équilibrée en ce sens dans le cadre d'un dialogue que je souhaite constructif.
 
 <!-- p. 198 -->
-<!-- entete-page: 186 COUR DES COMPTES -->
 
 Je souhaite enfin souligner  à nouveau la qualité des échanges et de la collaboration  entre  l a Cour des comptes  et  l'administration qui  a permis de  réaliser  de n ombreuses  avancées depuis l e début du processus de  certification  des  comptes  de  l 'État.  C'est   par  la  poursuite  de cette  démarche partenariale,  constructive et d 'accompagnement  de  l a réforme que  nous réaliserons  notre objectif commun,  celui  de  faire  de
 
@@ -3777,7 +3695,6 @@ Certaines recommandations de la Cour sont réitérées, lorsqu’elles portent s
 76) Dans les rapports sur l’application des lois de financement (RALFSS) successifs, depuis celui de 2008, la Cour  examine également le suivi de ses recommandations, en partant d’un pointage systématique des recommandations faites dans les précédents rapports. Dans le RALFSS de 2010, les pages 85 à 87 y sont consacrées. Un tel suivi est d’ailleurs facilité par l’obligation faite par la loi au Gouvernement de transmettre chaque année au Parlement un rapport sur les suites données aux recommandations des précédents RALFSS. Les difficultés méthodologiques, exposées dans l’insertion du RALFSS de 2008 (aux pages 398 et 399), notamment pour apprécier le degré de correspondance entre une recommandation et une mesure, restent bien entendu valables ici.
 
 <!-- p. 200 -->
-<!-- entete-page: 188 COUR DES COMPTES -->
 
 #### A - Le financement des déficits
 
@@ -3814,7 +3731,6 @@ La Cour avait demandé, dans le RALFSS de 2007, que soient « réexaminés les d
 Les lois de financement de la sécurité sociale successives pour 2008, 2009 et 2010 ont répondu à cette préoccupation, mais d’une manière trop partielle, d’autant que de nouveaux dispositifs d’exonération étaient décidés, créant une perte de recettes supérieure aux gains, comme l’a montré le RALFSS de 2010.
 
 <!-- p. 202 -->
-<!-- entete-page: 190 COUR DES COMPTES -->
 
 ###### La loi de financement de 2011 comporte plusieurs mesures qui vont dans le sens d’une réduction accrue des niches sociales :
 
@@ -3875,7 +3791,6 @@ L’article 4 de la loi prévoit que le Conseil d’orientation des retraites (C
 Le RALFSS de 2010 a mis en évidence les incohérences dues à des évolutions divergentes entre le régime de l’invalidité, celui de l’inaptitude et les prestations versées au titre du handicap. La Cour signalait, notamment, les écarts dans les barèmes de reconnaissance
 
 <!-- p. 204 -->
-<!-- entete-page: 192 COUR DES COMPTES -->
 
 ###### des taux d’invalidité d’une législation à l’autre et demandait que « l’invalidité et le handicap soient évalués à partir d’un référentiel commun ».
 
@@ -3916,7 +3831,6 @@ Dans le rapport de 2003, en outre, la Cour soulignait, en particulier, le caract
 ###### 79 RPA de février 2007, 2ème tome, insertion de suivi sur les « pensions des fonctionnaires de l’Etat », p. 265 et 266. 80 ibid., p.270 à 272.
 
 <!-- p. 206 -->
-<!-- entete-page: 194 COUR DES COMPTES -->
 
 Deux articles de la loi répondent à ces préoccupations de la Cour. L’article 48, en premier lieu, prévoit que soit rendu avant le 31 mars 2011 un rapport sur les bonifications inscrites au titre de l’article 12 du code des pensions.
 
@@ -3951,7 +3865,6 @@ La LFSS pour 2011 répond à une préoccupation récurrente de la Cour: le sché
 Dans ce contexte,  nous ne partageons pas la réserve formulée par la Cour sur 1'absence de réponse apportée à la gestion des déficits de l'assurance maladie pour les exercices 2012 et suivants.  Nous tenons en effet à rappeler que te schéma retenu innove précisément en ce qu'il assure, par anticipation, le financement de J 'amortissement de la dette vieillesse sur la période 2011-2018. Mais c'est bien dans la mesure où une réforme ambitieuse a été menée en amont pour assurer un retour à l'équilibre de la branche à l'horizon 2018, qu'il convient de prévoir d'ores et déjà les modalités de gestion de la dette vieillesse résiduelle sur la période de montée en charge des mesures de redressement. Prévoir une telle opération pour la branche maladie ferait moins sens toutes choses égales par ailleurs, et pourrait même affaiblir la nécessité, pourtant impérieuse, de poursuivre l'effort de redressement.
 
 <!-- p. 208 -->
-<!-- entete-page: 196 COUR DES COMPTES -->
 
 En outre, la Cour porte une attention particulière aux modalités de financement du transfert de dette sociale prévu à hauteur de 130 Md€ dans la LFSS pour 2011 en direction de la Caisse d'amortissement de la dette sociale (Cades). Nous tenons sur ce point à appeler l'attention de la Cour sur le fait que les dispositions de la loi de financement sont celles qui ont été adoptées à l'issue d'un débat dense au sein des Assemblées, lequel a conduit à une modification substantielle du  projet initial du Gouvernement. En  particulier, le caractère pérenne  des ressources affectées à la Cades a compté parmi les préoccupations des parlementaires. Ces dernières se sont traduites par l'introduction au rang organique d'une nouvelle règle relative à la gestion de la dette sociale : l'assiette des impositions de toute nature affectées à la Cades doit désormais porter sur l'ensemble des revenus des personnes physiques. Pour cette raison et afin de garantir la lisibilité du financement de l’amortissement de la dette sociale, la LFSS pour2011 prévoit d'affecter 0,28 point de CSG supplémentaire à la Cades.
 
@@ -3980,7 +3893,6 @@ l'ONDAM vis-à- vis de l'ensemble des acteurs ; rénover la gouvernance de l'OND
 - Enfin, et en réponse à la remarque de la Cour relative au nécessaire rapprochement entre l'ONDAM et les agrégats comptables, il est important de souligner que, sur ce point égaiement, des progrès sont en cours puisque cet objectif compte parmi les nouvelles missions du groupe de suivi statistique mentionné plus haut. Celui-ci est en effet chargé, en fin d'exercice, du rapprochement des données comptables et des prévisions statistiques d 'exécution de l'ONDAM. Il s'est réuni afin d'identifier et de faire disparaître les différents écueils pouvant entraîner des erreurs de provisions dues à la mauvaise affectation des décaissements à leur année de rattachement. Ce point devrait être résolu par un meilleur partage de rinformation entre les différents acteurs producteurs de données d 'exécution de l'ONDAM.
 
 <!-- p. 210 -->
-<!-- entete-page: 198 COUR DES COMPTES -->
 
 Ces différents éléments montrent à quel point le pilotage de 1'équilibre financier de la branche maladie a fait l'objet  d'évolutions tout à fait structurantes. D'une part, les différents vecteurs juridiques (loi organique, loi de programmation, LFSS) ont été mobilisés en ce sens. D'autre part, les pratiques administratives, évoquées par la Cour et qui s'inscrivent désormais dans un cadre fortement rénové, ont d'ores et déjà été significativement  améliorées.
 
@@ -4019,7 +3931,6 @@ Il convient sur ce sujet de rappeler tout d'abord qu'avec la suppression à éch
 Les évolutions sont  plus délicates  concernant  la compensation généralisée entre  régimes de retraite, dont le principe n·est pas remis en cause. Aussi, le rapport qui sera remis par le COR, en application de l'article 4 de la loi portant réforme des retraites, constituera une base de
 
 <!-- p. 212 -->
-<!-- entete-page: 200 COUR DES COMPTES -->
 
 ###### travail utile à la détermination des évolutions nécessaires au respect de la solidarité démographique entre ces régimes.
 
@@ -4068,7 +3979,6 @@ Le président de la commission des finances du Sénat avait demandé à la Cour,
 81 Rapport de MM. Jean-Pierre Fourcade, Michel Charasse et Edmond Hervé, sénateurs, déposé le 18 novembre 2008.
 
 <!-- p. 216 -->
-<!-- entete-page: 204 COUR DES COMPTES -->
 
 Depuis cette publication, sous les effets de la crise économique, le contexte dans lequel intervient la gestion par la COFACE des garanties à l’exportation a profondément évolué. Les procédures qu’elle gère ont été mobilisées massivement pour soutenir les entreprises à l’exportation, dans un objectif contra-cyclique.
 
@@ -4109,7 +4019,6 @@ Lors de son enquête précédente, la Cour avait souligné le résultat financie
 La question de la pérennité de cette procédure demeure posée. L’intérêt de la procédure publique – au demeurant faiblement commercialisée – doit être mis en rapport avec les coûts de gestion des opérations de couverture. En l’absence de progrès dans la commercialisation du produit permettant d’atteindre une masse critique susceptible d’amortir ces coûts, la Cour recommande de transférer cette 82 La procédure de garantie de change vise à garantir les entreprises exportatrices françaises contre le risque de variation du taux de change en devises entre le moment où les entreprises soumissionnent à l'étranger pour un contrat et celui où elles encaissent les recettes commerciales afférentes à ce contrat.
 
 <!-- p. 218 -->
-<!-- entete-page: 206 COUR DES COMPTES -->
 
 ###### procédure, au moins partiellement pour la gestion des couvertures, à un opérateur bancaire.
 
@@ -4152,7 +4061,6 @@ La nouvelle enquête a fait apparaître que l’augmentation de la demande des e
 La COFACE fait, toutefois, valoir que l’allongement des délais a été contenu grâce à la réalisation de gains de productivité de 15 % (204 tâches par agents en 2009 contre 178 en 2008). Les délais restent, par ailleurs, en ligne avec les objectifs de gestion interne de la COFACE pour l’assurance crédit et la plupart des autres procédures.
 
 <!-- p. 220 -->
-<!-- entete-page: 208 COUR DES COMPTES -->
 
 La situation de l’assurance prospection appelle des remarques spécifiques : le raccourcissement des délais souhaité par l’Etat pour mieux répondre aux demandes des PME et des entreprises de taille intermédiaire n’a pas pu être tenu dans les proportions fixées. Le nouvel objectif, fixé par l’Etat en juin 2009, d’un traitement accéléré de 50 % des demandes en deux jours pour les dossiers inférieurs à 50 000 euros était atteint par la COFACE en 2010.
 
@@ -4193,7 +4101,6 @@ Le correct niveau de ces provisions constitue un enjeu majeur pour l’État, qu
 ###### De plus, les modes de passation des provisions pourraient encore faire l’objet d’amélioration sur un autre point.
 
 <!-- p. 222 -->
-<!-- entete-page: 210 COUR DES COMPTES -->
 
 Les provisions pour risques futurs de l’assurance crédit s’établissent à 1 256,1 M€ en 2009. En principe, ces provisions sont calculées en fonction du taux de prime appliqué au contrat d’assurance. Or, tel n’est pas le cas pour l’aéronautique, qui représente 20 % des risques souscrits. Les provisions sont calculées, dans ce cas, par référence à l’ancien taux de prime, forfaitaire, de 3 %, qui s’appliquait avant le nouvel accord de l’OCDE de 2007 relatif aux crédits à l’exportation alloués à l’aéronautique, et non en fonction de la qualité du risque, qui constitue désormais le mode d’établissement des primes. En conséquence, en raison de ce mode de calcul forfaitaire, l’encours aéronautique fait l’objet d’un taux moyen de provision de 2 %, alors qu’il est de l’ordre de 3,5 % pour l’encours total, et n’est pas correctement provisionné.
 
@@ -4232,7 +4139,6 @@ En conséquence, il apparaît nécessaire à la Cour que la direction générale
 - définir le niveau de capital notionnel (et le quantile) que l’État souhaite couvrir avec les capitaux propres du compte des procédures publiques et en déduire les prélèvements annuels sur la trésorerie du compte.
 
 <!-- p. 224 -->
-<!-- entete-page: 212 COUR DES COMPTES -->
 
 ###### REPONSE DU MINISTRE DE L’ECONOMIE, DES FINANCES ET DE
 
@@ -4279,7 +4185,6 @@ S'il est vrai que le nombre d'entreprises bénéficiaires de la garantie de chan
 ###### 2. Sur les recommandations relatives à la gestion des procédures publiques par la Coface
 
 <!-- p. 226 -->
-<!-- entete-page: 214 COUR DES COMPTES -->
 
 ###### La Cour a constaté que les objectifs en matière de délai d'instruction pour l'assurance prospection n'étaient pas atteints.
 
@@ -4326,7 +4231,6 @@ Par ailleurs, s'il est exact que les banques de marché utilisent des systèmes 
 - la Coface joue un rôle de conseil aux entreprises dans un domaine qui est à la fois technique et risqué. Elle évite en particulier que ces entreprises ne se voient appliquer des marges trop importantes par les banques, marges souvent camouflées dans le taux de change offert ;
 
 <!-- p. 228 -->
-<!-- entete-page: 216 COUR DES COMPTES -->
 
 - certaines entreprises, de par leur taille ou leur situation bilancielle, n'ont pas accès au marché car elles présentent un risque de contrepartie important ou génèrent des coûts de gestion trop élevés pour les banques ;
 
@@ -4373,7 +4277,6 @@ Effectuer des calculs de provisions pour l'assurance crédit, comme le souhaite 
 ###### De telles provisions ne tiennent pas non plus compte de notre exposition relative, élément qui, comme d'ailleurs l'a noté la Cour pour 2009 en ce qui concerne le Brésil et l'aéronautique, est aussi d'importance.
 
 <!-- p. 230 -->
-<!-- entete-page: 218 COUR DES COMPTES -->
 
 La Cour recommande la mise en place d'un « capital notionnel » à l'intérieur du compte retraçant les procédures de la Coface bénéficiant de la garantie de l'Etat, destiné à pallier des pertes inattendues et, après fixation d'un  quantile de risque couvert, à déterminer ainsi un plafond des prélèvements annuels.
 
@@ -4416,7 +4319,6 @@ Cette situation apparaissait d’autant plus préoccupante que les autorités de
 ###### Deux ans après l’envoi de ce référé, la Cour a effectué, comme elle l’avait annoncé, un contrôle de suivi visant à s’assurer qu’il avait été mis fin aux dérives constatées, conformément aux engagements conjoints pris par les ministres de tutelle dans les réponses qu’ils avaient adressées à la Cour fin 2008.
 
 <!-- p. 232 -->
-<!-- entete-page: 220 COUR DES COMPTES -->
 
 Le bilan apparaît contrasté : en effet, si plusieurs des recommandations de la Cour ont été mises en œuvre par les organismes de collecte de la taxe d’apprentissage, certaines de ces évolutions apparaissent purement optiques. De son côté, l’exercice de la tutelle reste marqué par les mêmes faiblesses que celles identifiées en 2008.
 
@@ -4453,7 +4355,6 @@ Par ailleurs, le nombre d’entités à l’intérieur du groupe AFT-IFTIM a ét
 ###### Les ministères de tutelle avaient invité l’AFT, comme l’avait préconisé la Cour, à se dessaisir des participations détenues dans deux sociétés à objet commercial. L’AFT a bien procédé à cette opération,
 
 <!-- p. 234 -->
-<!-- entete-page: 222 COUR DES COMPTES -->
 
 mais les deux sociétés sont restées à l’intérieur du groupe et ont été cédées à titre gratuit à une filiale spécialisée dans les activités de prestation de services de formation, rendant largement formelle cette réorganisation.
 
@@ -4484,7 +4385,6 @@ Les pouvoirs publics ont, comme l’avait souhaité la Cour, mis à profit l’a
 La moindre mobilisation des autorités de tutelle au cours de la période récente risque de laisser cette réforme inaboutie. Leur vigilance demeure donc indispensable pour que la réorganisation ne soit pas formelle mais réelle.
 
 <!-- p. 236 -->
-<!-- entete-page: 224 COUR DES COMPTES -->
 
 ###### REPONSE DE LA MINISTRE DE L’ECOLOGIE, DU DEVELOPPEMENT DURABLE, DES TRANSPORTS ET DU
 
@@ -4527,7 +4427,6 @@ Le projet d'insertion au rapport public mentionne que le comité d'engagement et
 ###### La mise en place de ce comité supposait au préalable la réorganisation de l'AFT. Elle apparaît maintenant possible. Par conséquent, j'ai demandé à mes services de mettre en place ce comité, en concertation avec les autres administrations compétentes, pour renforcer la coordination administrative de tous les contrôles exercés par l'Etat sur l'AFT, et de préparer les textes nécessaires pour préciser le rôle du commissaire du Gouvernement auprès du conseil d'administration de l'AFT.
 
 <!-- p. 238 -->
-<!-- entete-page: 226 COUR DES COMPTES -->
 
 ###### REPONSE DU MINISTRE DE L’EDUCATION NATIONALE, DE LA
 
@@ -4570,7 +4469,6 @@ La participation des autorités de tutelle au comité des rémunérations et l'e
 La signature de la convention de gestion pour 2010, qui a permis de clarifier la nature, le montant et 1'affectation des dépenses financées par la taxe fiscale et de plafonner les frais de gestion s'inscrit pleinement dans le cadre de la mise en œuvre des recommandations de la
 
 <!-- p. 240 -->
-<!-- entete-page: 228 COUR DES COMPTES -->
 
 ###### Cour sur les règles de gestion des fonds et sur le renforcement du contrôle des autorités de tutelle.
 
@@ -4607,7 +4505,6 @@ Le problème est à peu près de la même nature pour la taxe affectée à l'AFT
 \1. Comme demandé par la Cour, les rémunérations des dirigeants sont désormais versées par une même institution, en l'espèce l’association AFT Services. Cette dernière, créée précédemment pour répartir différentes dépenses communes aux diverses associations du groupe (informatique, service central du matériel, services généraux du siège, etc.) a été naturellement choisie dès lors que les rémunérations des dirigeants devaient ê tre regroupées en une seule institution. Le règlement intérieur du Conseil d'Administration de l'AFT, aujourd'hui officiellement approuvé, prévoit très précisément le rôle du Comité des
 
 <!-- p. 242 -->
-<!-- entete-page: 230 COUR DES COMPTES -->
 
 Rémunérations et précise que celui-ci intervient « dans le respect des prérogatives du Contrôleur g énéral économique et financier placé auprès de l'AFT ». Ce dernier est donc bien en mesure d'effectuer normalement sa mission de contrôle.
 
@@ -4656,7 +4553,6 @@ Ainsi, l'AFT ne possède plus aucune participation, ni directement, ni indirecte
 Telles sont les observations qu'il nous semblait nécessaire d'apporter au projet de texte joint à votre courrier du 14 décembre dernier. Je reste bien entendu, avec les services de l'AFT, à votre disposition pour toute précision complémentaire.
 
 <!-- p. 244 -->
-<!-- entete-page: 232 COUR DES COMPTES -->
 
 ###### REPONSE DU PRESIDENT DU GROUPE PROMOTRANS
 
@@ -4699,7 +4595,6 @@ L’AFT est devenu le seul collecteur de la branche. Nous percevons mal en quoi 
 Le fait de réduire le collecteur à la seule AFT néglige totalement cet aspect et nous oblige à rendre compte de l’ensemble des  informations concernant l’éventail de nos clients à notre principal concurrent ce qui constitue une mesure anti concurrentielle et va renforcer l’AFT dans une situation de monopole puisqu’elle à la double casquette de financeur et d’opérateur.
 
 <!-- p. 246 -->
-<!-- entete-page: 234 COUR DES COMPTES -->
 
 ###### La taxe fiscale :
 
@@ -4738,7 +4633,6 @@ Le changement des règles met en péril notre mission sur ce point. En effet, no
 Votre volonté de concentration conduit donc à une montée en puissance de l’hégémonie d’une association au détriment de l’autre. A terme, faute de pouvoir financer de nouveaux centres, de pouvoir acquérir des matériels pédagogiques, de pouvoir adapter les formations existantes et en développer de nouvelles, notre offre deviendra obsolète. C’est pourquoi nous
 
 <!-- p. 248 -->
-<!-- entete-page: 236 COUR DES COMPTES -->
 
 ###### disions plus haut que le résultat de votre premier rapport est que la disparition de Promotrans est programmée.
 
@@ -4803,7 +4697,6 @@ Finalement reconduit en 2003 avec un recentrage et une clarification de ses miss
 ###### La Cour avait souligné, dans son rapport de 1999, que le champ d’activité du GIP était ambigu. Les missions du GIP paraissent désormais mieux encadrées mais restent encore assez larges.
 
 <!-- p. 252 -->
-<!-- entete-page: 240 COUR DES COMPTES -->
 
 Une disposition ajoutée en 2007 à la convention constitutive permet ainsi au GIP de concourir « aux missions particulières de relogement qui lui sont confiées par les pouvoirs publics et leurs partenaires », ce qui recouvre une grande variété de missions.
 
@@ -4852,7 +4745,6 @@ Il est satisfaisant qu’il ne soit pas envisagé à ce stade de recourir au GIP
 ###### Afin d’apporter une réponse durable aux campements installés rue de la Banque à Paris (2ème) à l’automne 2007, l’Etat a confié au GIP le relogement de 244 ménages, suivant des critères de priorité définis par les
 
 <!-- p. 254 -->
-<!-- entete-page: 242 COUR DES COMPTES -->
 
 associations. Fin 2008, 71 relogements étaient effectifs et 185 avaient été proposés, dont 31 avaient fait l’objet d’un refus injustifié des familles, qui revendiquaient un relogement à Paris. La Cour note qu’il est désormais entendu que la mission du GIP prend fin dès qu’une proposition de logement adapté a été faite, et qu’une mission est achevée lorsque 80% de l’objectif global de relogement a été atteint.
 
@@ -4885,7 +4777,6 @@ Pour autant, le recours systématique au bail glissant qui permet de sécuriser 
 Le décret n° 2010-1564 du 15 décembre 2010 relatif aux conditions d’examen périodique contradictoire de la situation des sous-locataires pris en application de l’article 98 de la loi n° 2009-323 du 25 mars 2009 de mobilisation pour le logement et la lutte contre l’exclusion permet de mieux encadrer la sortie des ménages bénéficiaires de ce dispositif après évaluation de leur capacité à assumer les obligations résultant d’un bail à leur nom. L’examen contradictoire sous la forme d’un entretien entre le bailleur, le GIP HIS et le ménage bénéficiaire de la mesure du bail glissant doit avoir lieu tous les six mois afin de faciliter la sortie de ce dispositif.
 
 <!-- p. 256 -->
-<!-- entete-page: 244 COUR DES COMPTES -->
 
 De surcroît, l’arrêté du 18 décembre 2009 approuvant la modification de la convention constitutive du GIP a prévu que son conseil d'administration fixe, chaque année, le plafond du nombre de baux glissants gérés par le groupement.
 
@@ -4936,7 +4827,6 @@ L'instruction des dossiers examinés par la commission de médiation instaurée 
 L'action du GIP en matière d'attribution des logements mis à disposition par les collecteurs du 1 % pour le relogement des publics DALO doit être précisée. Conformément à la loi du 25 mars 2009, les collecteurs mettent à disposition des préfets de la région le quart de leurs logements vacants. Les services de l'Etat proposent l'attribution de ces logements aux familles reconnues prioritaires par les commissions de méditation. Seuls les logements qui pour différentes raisons (niveaux de loyers, localisations, par exemple) ne peuvent être adaptés aux familles bénéficiant du droit au logement opposable, sont confiés au
 
 <!-- p. 258 -->
-<!-- entete-page: 246 COUR DES COMPTES -->
 
 ###### GIP pour lui permettre de réaliser ses objectifs en matière de fluidité des structures d'hébergement (prolongement au PARSA). Le GIP ne participe donc pas aux missions de relogement lié au DALO.
 
@@ -4967,7 +4857,6 @@ Cela étant, une première convention d'objectifs et de performance vient d'êtr
 Ainsi, concernant la question des baux glissants, loin que la situation se soit dégradée, ont récemment été obtenues des avancées significatives afin de limiter, autant qu'il est raisonnable et possible, le recours à ce dispositif. En 2008, 38 % des relogements ne pouvaient être acquis que par ce moyen. Ce pourcentage est tombé à 35% en 2009 et à 21 %en 2010. Nous nous sommes employés à négocier la consolidation d'un plus grand nombre de baux, et si nous avons déjà obtenu - dans un contexte accru de fragilité économique particulièrement pénalisant pour les publics suivis par le GIP HIS - 94 glissements en 2009, ce sont au 31/12/2010, 125 ménages supplémentaires qui seront devenus locataires en titre. La conjugaison de ces deux actions aura permis de contenir la progression du nombre de familles bénéficiaires de baux glissants puis d'en amorcer la décrue :+ 69 % en 2007, + 61 % en 2008, + 18 % en 2009 et 0 % en 2010. Il y a donc renversement de tendance et non amplification du recours aux baux glissants, ces progrès trouvent leur fondement dans la qualité du partenariat instauré de longue date entre le GIP, les bailleurs sociaux et action logement ; ceci gagnerait à être mis en exergue, sachant que le mouvement engagé ne peut revêtir une ampleur telle qu'il compromettrait l'entrée dans le logement de publics que les bailleurs ne consentent, même dûment sensibilisés, à accueillir qu'avec des garanties à leurs yeux suffisantes.
 
 <!-- p. 260 -->
-<!-- entete-page: 248 COUR DES COMPTES -->
 
 S'agissant de l’accompagnement social, dont on a déjà observé que le coût unitaire avait été divisé par deux, on ne saurait utilement déplorer que sa durée reste stable dès lors que sa nécessité va croissant avec l'alourdissement des difficultés rencontrées par les populations prises en charge.
 
@@ -5000,7 +4889,6 @@ L’ENVSN a mis en place des formations de niveau II85, débouchant sur le dipl�
 L’école a par ailleurs mis en extinction les formations débouchant, au niveau IV87, sur les anciens brevets d’Etat d’éducateur sportif. Elle est, cependant, toujours reconnue comme le seul organisme habilité à délivrer, à ce niveau, un brevet professionnel de la jeunesse, de 85 Baccalauréat + 3 années 86 Baccalauréat + 2 années 87 Baccalauréat
 
 <!-- p. 262 -->
-<!-- entete-page: 250 COUR DES COMPTES -->
 
 ###### l’éducation populaire et du sport (BP JEPS) dans le domaine du « kite surf » ; elle a, de même, conservé une des trois formations générales de niveau IV, dispensées en France dans le domaine du surf.
 
@@ -5035,7 +4923,6 @@ Amorcée au début des années 2000, la décrue de la fréquentation des install
 Par ailleurs, l’école ne dispose toujours pas d’une comptabilité analytique, qui lui permettrait de disposer d’un référentiel pour établir ses tarifs. Cette situation est d’autant plus préjudiciable, que l’ENVSN se verra transférer, à compter de l’exercice 2011, la gestion de ses personnels et de la masse salariale correspondante. C’est, au contraire, une raison supplémentaire pour qu’elle s’attache à mieux appréhender ses coûts complets : l’élaboration d’une comptabilité analytique constitue un chantier prioritaire que l’Ecole s’est engagé à mener à bien d’ici deux ans.
 
 <!-- p. 264 -->
-<!-- entete-page: 252 COUR DES COMPTES -->
 
 ###### La Cour souligne la nécessité d’engager une réflexion sur les perspectives de l’activité d’hébergement et de restauration, et sur les moyens d’en préciser et d’en réduire les coûts.
 
@@ -5076,7 +4963,6 @@ L'ENVSN, qui dispose, comme vous le soulignez, d'infrastructures de qualité, do
 Ces nouveaux défis doivent faire l'objet d'un  suivi et d'indicateurs partagés entre  la tutelle ministérielle et l'établissement dans le cadre de la rénovation de son pilotage. Je serai donc attentif à ce que des progrès soient réalisés sur ces points, en m'appuyant sur la révision générale des politiques publiques. En effet, le pilotage des écoles du sport fait l'objet d'un suivi particulier dans le cadre de cet exercice.
 
 <!-- p. 266 -->
-<!-- entete-page: 254 COUR DES COMPTES -->
 
 ###### REPONSE DE LA MINISTRE DES SPORTS
 
@@ -5121,7 +5007,6 @@ Comme pour  les autres établissements relevant de la tutelle du ministère des 
 Le contrat de performance entre le ministère des sports et l’ENVSN a été signé le 16 novembre 2010, à l’issue du conseil d’administration au cours duquel il a été débattu. Ce document présente les missions et les activités de l’établissement, et met en valeur les missions prioritaires relatives au sport de haut niveau et aux formations ; il fait un état des forces et faiblesses de l’établissement pour conduire ces missions (le « diagnostic »).
 
 <!-- p. 268 -->
-<!-- entete-page: 256 COUR DES COMPTES -->
 
 ###### Il établit quatre objectifs :
 
@@ -5174,7 +5059,6 @@ Je souhaite vous apporter les précisions ou compléments d’information suivan
 Une partie de ses é l é ments seront intégrés à la réflexion que j'engagerai prochainement, compte tenu de vos observations, pour définir un projet d'établissement qui réponde aux exigences que vous formulez en matière de « mise en perspective de l ’ é cole dans son environnement » et « d'orientations stratégiques à moyen et long terme ».
 
 <!-- p. 270 -->
-<!-- entete-page: 258 COUR DES COMPTES -->
 
 ###### Je me fixe comme calendrier de soumettre au ministère des Sports, en vue de sa discussion et de sa validation, le projet de l’ENVSN, avant l a fin de l'année 2011.
 
@@ -5217,7 +5101,6 @@ En tout état de cause, la réflexion se poursuit pour utiliser plus largement, 
 ###### Pour les dépenses, une comptabilité analytique conforme à l a réglementation en vigueur, a été mise en place.
 
 <!-- p. 272 -->
-<!-- entete-page: 260 COUR DES COMPTES -->
 
 ###### Les recettes se voient attribuer un code prestation.
 
@@ -5266,7 +5149,6 @@ Les enjeux de ce projet sont loin d’être uniquement comptables et techniques.
 ###### 88 117 applications se connecteront à Chorus en cible.
 
 <!-- p. 278 -->
-<!-- entete-page: 266 COUR DES COMPTES -->
 
 ###### Compte tenu de son caractère stratégique, la Cour a examiné ce projet à plusieurs reprises dans le cadre :
 
@@ -5305,7 +5187,6 @@ Les doubles ou triples saisies sont nombreuses, avec les risques d’erreurs qui
 Le projet Accord (application coordonnée de comptabilisation, d’ordonnancement et de paiement de la dépense) avait été lancé en 1996 avec l’objectif de doter les 7 000 utilisateurs (ordonnateurs et comptables) des administrations centrales de l’Etat d’une application unique pour 89 Le déploiement complet de Chorus devrait faire disparaître 83 applications dont 67 applications ministérielles. 90 C’est en particulier le cas de l’application MEDOC qui gère les impôts professionnels et de l’application PAY qui gère les rémunérations de 2,5 millions de fonctionnaires et assimilés. 91 Entendue dans un sens large, la comptabilité patrimoniale permet de recenser les actifs et les passifs d’une entité, c’est-à-dire essentiellement ses créances, ses dettes, son patrimoine matériel (immeubles, véhicules, etc.), immatériel (brevets, licences, droits d’exploitation, etc.) et financier (les participations de l’Etat contrôlées et non contrôlées, prêts et avances) ainsi que ses engagements hors bilan.
 
 <!-- p. 280 -->
-<!-- entete-page: 268 COUR DES COMPTES -->
 
 l’ensemble de la « chaîne » de la dépense. Il devait donner lieu, sous le nom d’Accord II, à une généralisation à l’ensemble des administrations déconcentrées de l’Etat, mais l’appel d’offres correspondant a été abandonné en 2004.
 
@@ -5362,7 +5243,6 @@ Les moyens d’urgence mis en place pour résorber ces difficultés, selon le m�
 Le choix stratégique fait en 2006 était de recourir à un progiciel de gestion intégrée « structurant » qui devait permettre la mise en œuvre complète des dispositions de la LOLF, tout en évitant des développements informatiques spécifiques à l’Etat, dont la gestion se serait révélée coûteuse. Ce choix fondamental a conduit l’administration à 92 Source : « La situation du budget de l’Etat au 31 mai 2010 », Ministère du budget, juillet 2010. Dans sa réponse à la présente insertion, le ministre du budget évalue finalement ces retards à 4,3 Md€.
 
 <!-- p. 282 -->
-<!-- entete-page: 270 COUR DES COMPTES -->
 
 ###### développer le projet Chorus sur la base d’un progiciel commercialisé par la société allemande SAP.
 
@@ -5407,7 +5287,6 @@ La distinction des responsabilités entre l’ordonnateur, qui prescrit l’exé
 ###### 94 Décret n° 62-1587 du 29 décembre 1962 portant règlement général sur la comptabilité publique.
 
 <!-- p. 284 -->
-<!-- entete-page: 272 COUR DES COMPTES -->
 
 ###### désormais une vision des engagements et que les services facturiers lui sont rattachés.
 
@@ -5450,7 +5329,6 @@ Cette approche reflète les principes de fonctionnement et de contrôle du progi
 En premier lieu, certains services prescripteurs ont besoin d’un accès aux données budgétaires. Or, sans accès à Chorus ni restitutions, ils sont obligés de mettre en place des échanges d’information en dehors du nouveau système.
 
 <!-- p. 286 -->
-<!-- entete-page: 274 COUR DES COMPTES -->
 
 ###### Ensuite, les « services faits » doivent être certifiés dans Chorus alors
 
@@ -5495,7 +5373,6 @@ L’acquisition d’un progiciel de gestion intégrée implique, pour toutes les
 Pour minimiser les risques liés au changement de système d’information financière, le ministère du budget a fait le choix de ne pas bouleverser son organisation comptable, et de privilégier dans Chorus 97 Ainsi, en choisissant SAP, un grand groupe énergétique du secteur public a pu réduire les délais des arrêtés des comptes trimestriels et semestriels à moins de 30 jours, bénéficier d’informations financières enrichies (avec des possibilités d’analyse par métier, de reporting transverse, etc.) et améliorer la capacité de prévision et d’actualisation des prévisions.
 
 <!-- p. 288 -->
-<!-- entete-page: 276 COUR DES COMPTES -->
 
 l’organisation par comptable public, dont chacun établit un compte de gestion, plutôt que par ensemble de services ordonnateurs ou par missions/programmes/actions au sens de la LOLF. Ce choix, qui était orienté vers une sécurisation de la gestion de la dépense, comporte des risques au regard de la comptabilité de l’Etat, la gestion de la dépense et la tenue de la comptabilité devant répondre à des référentiels complémentaires mais différents. C’est d’ailleurs une des raisons qui explique le peu d’empressement de la direction générale des finances publiques à refondre le RGCP.
 
@@ -5532,7 +5409,6 @@ Enfin, un an après la bascule complète du parc immobilier de l’Etat dans Cho
 101 L’analyse des coûts vise à mettre en évidence les éléments nécessaires à la mesure de la performance et à la justification des crédits. La comptabilité analytique ou comptabilité de gestion est un outil dérivé de la comptabilité générale qui consiste à classer les dépenses d’une entité selon des familles homogènes de destination et à analyser le total de ces dépenses selon différents axes.
 
 <!-- p. 290 -->
-<!-- entete-page: 278 COUR DES COMPTES -->
 
 représentés et qui se réunit dans différentes configurations administratives, y compris au niveau des secrétaires généraux quand il est saisi des questions relatives à la réorganisation des services.
 
@@ -5585,7 +5461,6 @@ Par rapport à la prévision initiale, l’économie escomptée atteindrait ains
 103 La réingénierie des processus consiste à adapter les organisations existantes à partir des processus de gestion (les processus étant par exemple le paiement des dépenses, la gestion du parc immobilier, la gestion des stocks, etc.) ; une étude dé réingénierie des processus de gestion de l’Etat avait été menée avant le lancement du projet Chorus.
 
 <!-- p. 292 -->
-<!-- entete-page: 280 COUR DES COMPTES -->
 
 disponibles sur la période 2006-2010 : 68 M€ ont été consommés sur ce poste, alors que 192 M€ étaient prévus. Cependant, la fenêtre initiale de prévision s’étalait sur la période 2006-2015 et se fondait sur un déploiement rapide de Chorus, en quatre ans. Or, deux années supplémentaires ont été nécessaires pour déployer complètement le projet. Les dépenses de maintenance ne peuvent être cernées avec précision, puisque le fonctionnement de Chorus n’a pas encore atteint son régime de croisière.
 
@@ -5636,7 +5511,6 @@ Enfin, l’investissement porté par les ministères est évalué par l’AIFE �
 ###### Le coût de la réingénierie des processus n’a pas été mesuré jusqu’ici, même si l’étude de 2006 prenait en compte, dans le calcul de la valeur actuelle nette du projet, une absence de gains de productivité la première année d’application du nouveau système.
 
 <!-- p. 294 -->
-<!-- entete-page: 282 COUR DES COMPTES -->
 
 Aucune évaluation de ce coût n’a été effectuée à ce stade, le projet n’étant pas encore entièrement déployé. L’estimation effectuée en 2006 dans le calcul initial du retour sur investissement prévisible de Chorus était cependant de 120 M€.
 
@@ -5669,7 +5543,6 @@ Des carences stratégiques notables dans la conduite du projet et dans les choix
 Le manque de transparence et de maîtrise des coûts relevé par la Cour est largement une conséquence de l’absence de cadrage préalable et de pilotage stratégique affectant les décisions d’investissement les plus décisives, celles qui conditionnent l’obtention d’une performance satisfaisante et garantiront l’amortissement de ce très lourd investissement.
 
 <!-- p. 296 -->
-<!-- entete-page: 284 COUR DES COMPTES -->
 
 ###### La Cour formule en conséquence sept recommandations :
 
@@ -5712,7 +5585,6 @@ Ce travail d'explication et d'adaptation  des pratiques doit s'inscrire dans le 
 ###### Je tiens également à souligner que Chorus n'a pas vocation à devenir l'« ossature 11 des systèmes d'information financière de l'Etat sur laquelle se brancheraient les applications de gestion financière des ministères car les Applications Ministérielles Financières qui gèrent des processus financiers budgétaires et comptables ont vocation à disparaître avec l'arrivée de Chorus.
 
 <!-- p. 298 -->
-<!-- entete-page: 286 COUR DES COMPTES -->
 
 Considéré comme difficile par la Cour, le déploiement des programmes de dépense s'achève  avec la vague du  ]er janvier 2011, conformément aux engagements pris par mon prédécesseur. Si des retards de paiement de la dépense ont pu être constatés en 2010, mes services se sont efforcés dès le premier semestre de les  résorber  au  plus tôt,  avec une attention toute particulière à la situation des PME au moyen d'une cellule dédiée. Ces retards ont ainsi atteint un maximum de 4,3 milliards d'euros à fin juin (et non les 6 milliards d'euros évoqués dans le projet de rapport qui m'a été transmis), pour diminuer progressivement et être résorbés aujourd'hui. La Cour relève d'ailleurs elle-même les efforts importants mis en place par l'ensemble de l'administration, gestionnaires et comptables, pour traiter l'ensemble des paiements en 2010, et je lui en sais gré.
 
@@ -5743,7 +5615,6 @@ S'agissant  d'éventuels contrôles qui n'auraient pas été activés en amont d
 L'organisation  de la chaîne de la dépense est considérée  comme « loin d'être  efficace » par la Cour. Elle regrette en premier lieu l'absence  de modification  du  règlement  général  sur  la  comptabilité publique.  La direction du budget et la direction générale des finances publiques  ont cependant entrepris conjointement la révision complète de ce règlement. Elle  a  pour  objectif  de  prendre  en  compte  les  éléments de  gestion budgétaire  et  comptable introduits  pour  1'Etat  par  la  loi organique relative  aux  lois  de  finances  ainsi  que  les  nouvelles procédures   et organisations   financières  traduisant  la  rationalisation des   fonctions supports des administrations. Ces travaux de révision menés au cours de 1'année  2010  ont conduit à  clarifier  le  rôle  des ordonnateurs  et  des comptables et à préciser les fonctions et les responsabilités des nouveaux acteurs   (responsables  de   programme,  de budget   opérationnels   de programme  et  d'unités  opérationnelles, centres  de  services  partagés, services facturiers, ...). Le nouveau texte permettra de donner une assise juridique aux nouvelles modalités d'exécution des dépenses et recettes, de redéfinir  certaines phases de la dépense et  de  sécuriser  les  nouvelles modalités  de  maîtrise des procédures, notamment  le  contrôle  interne budgétaire et comptable. Ce projet de texte relatif à la gestion budgétaire et  comptable publique a été transmis à la Cour des comptes en janvier 2011  et  ses  observations seront naturellement examinées  avec  le  plus grand soin.
 
 <!-- p. 300 -->
-<!-- entete-page: 288 COUR DES COMPTES -->
 
 En second lieu, la Cour fait état de la limitation à 25.000 du nombre de postes de travail Chorus, en évoquant une absence d'analyse  de fond sur l'organisation  de la gestion financière et comptable de l'Etat.  Je ne peux partager cette analyse, compte tenu des travaux de réingénierie sur les macro-processus financiers menés avec 1'ensemble  des  ministères et de ceux   de   1'inspection   générale   des   finances,   dont   la   Cour   a eu connaissance,  qui  ont  conduit  à  la  création  des  centres  de services partagés (CSP) et ont, en cible, la généralisation des services facturiers.
 
@@ -5770,7 +5641,6 @@ Comme le relève toutefois la Cour, le progiciel Chorus n'intègrera pas dans so
 Le choix de ne pas bouleverser 1'organisation comptable a été, comme l'a déjà noté la Cour, lié notamment à la volonté de sécuriser la mise en place du nouveau système d'information financière. De fait, l'appui du réseau comptable de  la direction générale des finances publiques a été déterminant pour la  mise en œuvre opérationnelle de Chorus et son implication particulière dans la résorption des retards liés au déploiement de la V4 doit être soulignée. Il faut en outre rappeler que l'organisation comptable a été profondément revue, avec une réduction très sensible, au 1er janvier 2011, du nombre de comptables assignataires de la dépense, qui sont passés de 100 en 2010 à 58, une concentration des assignations et une spécialisation progressive pour certains ministères (défense en particulier). De nouvelles organisations ont été déployées comme les cellules régionales de supervision des tiers et les services facturiers placés auprès des comptables.
 
 <!-- p. 302 -->
-<!-- entete-page: 290 COUR DES COMPTES -->
 
 La Cour préconise, par ailleurs, de ramener le nombre de comptes de gestion à une quarantaine. Je ne partage pas cette proposition qui n'est ni pertinente,  ni  opportune. Elle  n'aurait  qu'une  incidence limitée  sur l'objectif que je partage avec la Cour de réduction des écritures internes que je compte mettre en œuvre par d'autres moyens au travers d'une réduction significative des écritures infra-départementales.  La solution envisagée par  la  Cour  pourrait  augmenter par  ailleurs le  nombre d'écritures de centralisation. Elle contredirait surtout le choix structurant d'organisation de la direction générale des finances publiques au niveau du département. Les directeurs  des  finances publiques, qui  sont  des comptables, doivent être  responsables de  leurs  opérations dans  leur périmètre départemental et donc rendre chacun un compte de gestion. La préconisation de  la  Cour  aurait  pour  conséquence d'instaurer  une hiérarchie entre  les  directeurs  de  niveau régional et  départemental, instaurant ainsi une gestion de ce réseau plus complexe, alors même que la fluidité des relations entre l'administration centrale et l'administration déconcentrée est nécessaire. J'observe enfin que Chorus, bâti à partir du progiciel SAP, est conçu pour de grandes organisations et n'implique aucune limitation du nombre de services comptables. Ce point d’organisation  administrative, lié  aux  choix  de   la  circonscription départementale d'action de l'État, ne trouve en tout état de cause pas sa place dans  un  chapitre  du  rapport  public  concernant un  système d'information financière.
 
@@ -5797,7 +5667,6 @@ S'agissant  de la consolidation des comptes de 1'Etat,  sa mise en œuvre dans C
 Quant aux données du parc immobilier, et comme cela avait été prévu, après une reprise de celles-ci dans Chorus, elles ont donné lieu à une mise en qualité dans le cadre d'un  processus toujours  en vigueur. D'ores et déjà, un investissement important a permis de contrôler et fiabiliser les données  intégrées  et assurer  une  gestion  comptable  et financière  de qualité. En outre, lors de la clôture des comptes 2010, une série de contrôles, destinée à sécuriser au maximum la cohérence des données et des traitements, sera mise en œuvre. Les traitements des opérations d'inventaire en 2010 seront améliorés pour prendre en compte le retour d'expérience  de  la  clôture  précédente. L 'implémentation de contrôles automatiques dans Chorus sera bien évidemment poursuivie dans le cadre des modifications induites par  la réingénierie du processus immobilier.
 
 <!-- p. 304 -->
-<!-- entete-page: 292 COUR DES COMPTES -->
 
 ###### La Cour estime enfin que la gouvernance du projet est « toujours en question », restant purement technique.
 
@@ -5826,7 +5695,6 @@ La Cour formule sept recommandations qui ont recueilli toute mon attention.  Qua
 ###### Je reste bien entendu vigilant et attentif aux modalités de déploiement de Chorus. Je rappelle qu'il s'agit d'un projet de très grande
 
 <!-- p. 306 -->
-<!-- entete-page: 294 COUR DES COMPTES -->
 
 ampleur, sans précédent au sein des systèmes informatiques de 1'Etat. La préparation de la bascule comptable dans Chorus constitue pour 2011 une priorité de mes services, afin qu'elle puisse répondre de manière optimale aux attentes de la Cour des comptes dans le cadre de la certification des comptes.
 
@@ -5845,7 +5713,6 @@ Le CNFPT a alors arrêté un « plan de redressement » dont la Cour a examiné 
 Les observations qui suivent résultent d’un nouveau contrôle des exercices 2004 à 2008, intégrant quelques données plus récentes de 2009 et 2010, a porté sur les services du siège parisien, cinq délégations de métropole et trois écoles. La Cour s’est particulièrement attachée à
 
 <!-- p. 308 -->
-<!-- entete-page: 296 COUR DES COMPTES -->
 
 ###### examiner les suites réservées à ses précédentes recommandations et à la mise en œuvre de la réforme issue de la loi du 19 février 2007.
 
@@ -5892,7 +5759,6 @@ L’établissement, confronté à une demande de retour sur cotisation de la par
 Sous le double effet de la loi de février 2007 et des nouvelles technologies, une offre de formation sous forme d’un catalogue de prestations standardisées, modifiées à la marge chaque année, n’est plus adaptée à ce qui devient une logique non plus d’offre mais de demande, territorialisée et individualisée.
 
 <!-- p. 310 -->
-<!-- entete-page: 298 COUR DES COMPTES -->
 
 Le CNFPT, qui a infléchi ses pratiques au cours des dernières années, doit rénover plus profondément son ingénierie et donner plus de cohérence à l’organisation de ses travaux sur la formation à distance. Cette rénovation est, au demeurant, la seule façon d’accompagner dans des conditions économiquement acceptables la généralisation des parcours individuels de formation.
 
@@ -5935,7 +5801,6 @@ Les dépenses ont crû de 27,7 % au cours de la même période. Les deux princip
 ###### 107 Et de 1 030 450 à 1 268 900 pour les seules collectivités territoriales, soit + 23 % (source : rapport annuel sur l’état de la fonction publique – faites et chiffres 2009-2010 - DGAFP)
 
 <!-- p. 312 -->
-<!-- entete-page: 300 COUR DES COMPTES -->
 
 ##### Evolution des dépenses et des recettes
 
@@ -5992,7 +5857,6 @@ formations pour mieux répondre aux besoins des collectivités. Par ailleurs, qu
 ###### Le CNFPT diversifie ses interventions avec des formations payantes. Elles ont augmenté moins rapidement que les formations non payantes et toujours moins que ce qui était prévu. Les recettes inscrites aux budgets n’ont jamais été atteintes.
 
 <!-- p. 314 -->
-<!-- entete-page: 302 COUR DES COMPTES -->
 
 La grille de tarification, arrêtée par une délibération du conseil d’administration du 11 février 2004, inclut des frais de gestion calculés au taux de 22  %, récemment porté à 25 %, sur le total des « dépenses pédagogiques ». Toutefois, l’absence de comptabilité analytique ne permet pas d’appréhender l’ensemble des coûts. La justification des tarifs appliqués est, par conséquent, mal comprise des collectivités clientes.
 
@@ -6027,7 +5891,6 @@ Dans un établissement où la responsabilité a été peu reconnue et peu sancti
 Les interventions du siège dans la gestion sont perçues comme excessivement pesantes ; le « projet national de développement », qui comprend des projets de direction et la création d’indicateurs de suivi et d’évaluation des structures, devrait contribuer à un pilotage plus efficace, alliant responsabilité et sanction.
 
 <!-- p. 316 -->
-<!-- entete-page: 304 COUR DES COMPTES -->
 
 ###### La mutualisation des fonctions logistiques et administratives entre délégations régionales de petite taille, que le CNFPT se refuse à envisager, pourrait conforter cette recherche d’efficience.
 
@@ -6064,7 +5927,6 @@ L’établissement vient d’engager un audit de ses marchés de formation. Cet 
 Tel est notamment le cas à la délégation du Limousin qui ne s’est conformée à ces règles qu’en 2009  : des conventions y sont apparues à partir de 2006, mais, jusqu’en 2008, il n’y avait ni analyse des offres, en dehors de fiches de notation souvent incohérentes et raturées, ni commission d’appel d’offres, ni marché en bonne et due forme, la superposition de lettres de commande successives étant la pratique dominante.
 
 <!-- p. 318 -->
-<!-- entete-page: 306 COUR DES COMPTES -->
 
 Parmi d’autres irrégularités, la Cour a relevé, à l’INET, une convention de formation s’élevant à 169 600 € qui, en raison de son montant, aurait dû être signée par le directeur général du CNFPT. Avant signature, elle a commencé à être exécutée en application d’une simple « lettre de commande ». Dans une note interne du 13 décembre 2007, la responsable de l’administration générale admettait d’ailleurs, un mois après l’appel d’offres : « le service des marchés n’a pas eu le temps d’instruire le dossier ; il vous propose donc de passer la première session sur lettre de commande en attendant l’attribution du marché ». Dans le même établissement, la Cour a relevé une irrégularité semblable en 2009, pour un montant de 20 502 € au profit d’un intervenant important de l’école.
 
@@ -6101,7 +5963,6 @@ La Cour avait précédemment mis en garde le CNFPT contre le risque d’une requ
 On ne peut que s’interroger sur la manière dont certains de ces fonctionnaires, territoriaux pour la plupart, s’acquittent de leurs obligations de service vis-à-vis de leur employeur principal. En région Provence-Alpes-Côte d’Azur, quinze d’entre eux sont intervenus en 2009
 
 <!-- p. 320 -->
-<!-- entete-page: 308 COUR DES COMPTES -->
 
 ###### plus de 300 heures, un agent d’une commune de Vaucluse ayant même dispensé 719 heures de formation.
 
@@ -6140,7 +6001,6 @@ La Cour estimait, lors de ses précédentes interventions, que la maîtrise de c
 L’attention portée à la gestion de ces dépenses reste insuffisante, comme en témoignent, entre autres, les exemples relevés à l’occasion de la gestion des intervenants extérieurs. Les ordres de mission, souvent incomplets, autorisent, en effet, de manière quasi systématique, l’usage du véhicule personnel, y compris lorsqu’il y a des liaisons ferroviaires plus rapides et moins coûteuses. Le CNFPT n’apporte en outre pas une
 
 <!-- p. 322 -->
-<!-- entete-page: 310 COUR DES COMPTES -->
 
 ###### attention suffisante à l’intérêt d’un recours à des intervenants locaux, dont les frais de déplacements sont en principe moindres.
 
@@ -6173,7 +6033,6 @@ Le nombre total des emplois permanents, y compris ceux vacants (80 en 2008), s�
 Le CNFPT ne manque pas de personnel, mais il ne se met pas en situation de les former, de les faire changer d’affectation, de leur assurer un parcours de carrière. Il s’estime dès lors contraint de recruter des contractuels, y compris dans des domaines non techniques et pour lesquels les agents statutaires ne manquent pas. Si la situation en matière de formation interne s’est améliorée au cours de la décennie, par rapport au constat fait par la Cour en 2002, elle n’est pas encore, pour les agents de l’établissement public, à la mesure de sa vocation même. Ce n’est qu’en 2009 qu’ont été décidés un schéma pluriannuel de formation, un plan de formation et un centre de formation interne. Ce centre, chargé de définir la politique de formation et de veiller à son application, est délocalisé à Angers.
 
 <!-- p. 324 -->
-<!-- entete-page: 312 COUR DES COMPTES -->
 
 ###### b) Les agents des centres départementaux de gestion
 
@@ -6214,7 +6073,6 @@ Le CNFPT n’a tiré aucune conséquence du passage de la notation à l’évalu
 Par ailleurs, le président du conseil d’administration, ainsi que les délégués régionaux et interdépartementaux, perçoivent des indemnités dont le total annuel est passé, au fil des revalorisations, de 392 271 € en 2004 à 509 468 € en 2009, soit + 30 %. En outre, l’ensemble des frais de déplacement et de séjour liés à ces différentes fonctions donne droit à un remboursement sur la base des frais réels. La « dotation » du président du
 
 <!-- p. 326 -->
-<!-- entete-page: 314 COUR DES COMPTES -->
 
 ###### conseil d’administration, pour ses frais de représentation, était de 101 000 € en 2004 ; elle a été progressivement réduite depuis ; elle s’élève à 72 000 € en 2009.
 
@@ -6261,7 +6119,6 @@ ces organisations. Au lieu d’évoluer au même rythme que les cotisations per�
 ###### ***
 
 <!-- p. 328 -->
-<!-- entete-page: 316 COUR DES COMPTES -->
 
 Le caractère captif des recettes que constitue la cotisation assise sur les traitements des fonctionnaires territoriaux a garanti au CNFPT une grande abondance de moyens matériels et humains. Il a accumulé de substantielles réserves financières, car la progression des ses recettes a excédé celles de ses activités de formation. Il en a été d’autant moins incité à contenir ses coûts.
 
@@ -6318,7 +6175,6 @@ efficience et de rendre pratiquement et économiquement soutenables les objectif
 d’impact et d’opportunité préalable ; S’agissant du financement : 6. Réduire, fût-ce à titre temporaire, le plafond du taux de la cotisation versée par les collectivités locales au CNFPT.
 
 <!-- p. 330 -->
-<!-- entete-page: 318 COUR DES COMPTES -->
 
 ###### REPONSE DU MINISTRE DE L’INTERIEUR, DE L’OUTRE-MER, DES COLLECTIVITES TERRITORIALES ET DE L’IMMIGRATION
 
@@ -6353,7 +6209,6 @@ Le CNFPT a vu ses ressources augmenter du fait de l'accroissement de la masse sa
 Si l’écart devait être considéré comme durable, la question d'un ajustement des ressources à l'activité serait légitime. Toutefois, il conviendra de considérer aussi l’impact des récents transferts de missions opérés du CNFPT vers les centres de gestion et de la nécessaire montée en charge des nouvelles missions de l'établissement ainsi  que les effets espérés du tout récent projet national de développement.
 
 <!-- p. 332 -->
-<!-- entete-page: 320 COUR DES COMPTES -->
 
 ###### REPONSE DU MINISTRE DU BUDGET, DES COMPTES PUBLICS, DE LA FONCTION PUBLIQUE ET DE LA REFORME
 
@@ -6386,7 +6241,6 @@ La mise en œuvre des nouvelles obligations de formation des fonctionnaires terr
 ###### Ces circonstances conjuguées au renouvellement des instances dirigeantes de l'établissement en mars 2009 expliquent largement le délai de latence entre la publication de la loi du 19 février 2007 et le processus de réorganisation qui trouve sa concrétisation dans le projet national de développement adopté par le Conseil d'administration le 15 septembre 2010.
 
 <!-- p. 334 -->
-<!-- entete-page: 322 COUR DES COMPTES -->
 
 Ce projet apporte les réponses souhaitées par la Cour sur les trois axes de réforme qui lui semblent mériter une attention particulière : le développement des relations avec les partenaires, le renouvellement de l'ingénierie de formation et la redéfinition d'une stratégie pour les écoles.
 
@@ -6432,7 +6286,6 @@ Les ressources cumulées du CNFPT doivent être appréciées sur une longue pér
 Les perspectives d’évolution annuelle de la masse salariale des collectivités territoriales, et donc de la cotisation, n'excéderont vraisemblablement pas 1,5 % au cours des prochaines années. Les marges de manœuvre constituées au cours de la décennie 2000 seront donc précieuses pour permettre au CNFPT de répondre aux besoins de formation des collectivités territoriales tels qu'ils résulteront de l a mise en œuvre complète de la loi du 19 février 2007, du renouvellement des cadres et du développement de la formation des personnels transférés.
 
 <!-- p. 336 -->
-<!-- entete-page: 324 COUR DES COMPTES -->
 
 En résumé la situation financière du CNFPT ne saurait être appréciée de manière statique; elle doit s'interpréter à l’aune de l’évolution de la fonction publique territoriale et des contraintes financières auxquelles les collectivités sont aujourd'hui exposées. L’établissement joue ainsi pleinement son rôle mutualisateur, entre les collectivités d'une part, et dans l e temps, d'autre part.
 
@@ -6461,7 +6314,6 @@ Les années 1990 et 2000 ont été marquées par une nécessaire mise à niveau 
 ###### Le regroupement du siège obéit d'abord au souci d'améliorer la performance des services centraux du CNFPT qui pâtit de l'éclatement
 
 <!-- p. 338 -->
-<!-- entete-page: 326 COUR DES COMPTES -->
 
 de ses implantations parisiennes. Il vise également à dégager des marges de manœuvre pour les budgets à venir en mettant un terme à des locations dont l a charge s'élevait, en 2009, à 2,8 M€ dans un quartier où le renouvellement des baux expose l’établissement à des risques certains de hausses des loyers.
 
@@ -6490,7 +6342,6 @@ La situation dominante de certains prestataires retient toute l’attention du C
 Les risques liés au recours aux intervenants individuels sont connus. Le CNFPT ne peut toutefois se dispenser de leur concours comme le remarque justement la Cour en rappelant que ce type d'intervention s'est notablement accru depuis 2006. Parmi les risques connus figurent celui d'une éventuelle requalification d'intervenants en salariés permanents. La surveillance exercée par les services a permis d'éviter toute requalification depuis 2002. Cette surveillance porte notamment sur le contrôle du seuil de 720 heures même s'il y a lieu de déplorer qu'un nombre encore trop élevé d'intervenants délivrent des prestations entre 700 et 720 heures. La recherche active d'une diversification du vivier des intervenants devrait réduire ces situations. II convient toutefois de noter que, si cette situation résulte des prescriptions des cadres de l’établissement, elle repose également sur l’appréciation des stagiaires qui plébiscitent certains intervenants dans leurs fiches d'évaluation.
 
 <!-- p. 340 -->
-<!-- entete-page: 328 COUR DES COMPTES -->
 
 S’agissant des intervenants des fonctions publiques, la suppression du seuil de 300 heures en 2009 résulte de l’évolution de la législation et notamment de la loi du 2 février 2007 de modernisation de la fonction publique concernant le cumul d'activité des agents publics. Sur le quantum d'intervention, le CNFPT partage le point de vue de la Cour sur la nécessaire combinaison, dans un cadre raisonnable, des interventions pour le compte de l’établissement et de l’activité au service de la collectivité employeuse. Il ne lui appartient pas de se substituer aux employeurs pour assurer cette conciliation. Toutefois plusieurs contrats d'objectifs passés avec des collectivités territoriales définissent le cadre d'intervention de leurs agents pour le compte du CNFPT. C'est un dispositif que l'établissement entend généraliser progressivement avec la signature de contrats avec ses principaux partenaires.
 
@@ -6519,7 +6370,6 @@ Le régime d'indemnisation des frais de déplacement des élèves de l'INET a é
 La Cour souligne l es efforts déployés par le CNFPT pour renforcer sa politique de formation interne. Ces efforts vont s'intensifier dans les prochaines années comme l'attestent les dispositions prises en 2009. On ne saurait toutefois imputer le recours aux agents contractuels à l'insuffisance de l a formation interne. Ce recours n'intervient que lorsque les procédures de recrutement interne, d'une part, et de mobilité d'agents titulaires, d'autre part, n'ont pas été couronnées de succès. Si la formation interne et la gestion des carrières sont susceptibles de remédier pour une part à cette situation, elles n'expliquent pas le recours aux contractuels ; celui-ci doit être recherché dans les caractéristiques des métiers de la formation dont l’équivalent dans l es collectivités territoriales est limité, dans la faiblesse des mobilités géographiques et dans le niveau de rémunération de certains emplois qui, pour des métiers étrangers à la formation, n'incitent pas les agents territoriaux à engager une mutation au CNFPT.
 
 <!-- p. 342 -->
-<!-- entete-page: 330 COUR DES COMPTES -->
 
 Le recours aux personnels mis à disposition par les centres de gestion ne constitue en aucune manière une embauche par le CNFPT. II s'agit d'une prestation de service, ce qui explique que ces emplois ne figurent pas au tableau des effectifs de l’établissement. Ces prestations sont mises en œuvre sur la base des articles 3 et 25 de la loi n° 84-53 du 26 janvier 1984. Le renfort de 110 agents souligne par la Cour doit être relativisé : il ne représente que 5 % des effectifs du CNFPT dans un contexte où l’éclatement de l'activité sur l’ensemble du territoire national ne permet pas toujours de mutualiser certaines tâches. II convient enfin de souligner que l’article 21 de la loi n° 2009-972 du 3 août 2009 relative à la mobilité et aux parcours professionnels dans la fonction publique autorise le recours des collectivités territoriales aux entreprises d’intérim sous réserve des missions exercées par les centres de gestion. Quoiqu'il en soit, le CNFPT ayant constaté que ces dispositions temporaires avaient tendance à se pérenniser, a engagé en 2009 une politique de résorption qui s'est traduite par la création de 59 emplois au budget primitif 2010 afin de faire face aux missions remplies de manière pérenne par des agents temporaires.
 
@@ -6542,7 +6392,6 @@ La Cour relève que des logements de fonction sont accordés en application de d
 ###### Le CNFPT a mis à disposition de la Cour un projet de protocole négocié en 1990 avec les organisations syndicales. Il est vrai que le CNFPT a cherché à actualiser ce protocole en 2000 sans recueillir
 
 <!-- p. 344 -->
-<!-- entete-page: 332 COUR DES COMPTES -->
 
 l’assentiment des organisations syndicales représentatives. Les moyens mis à disposition de ces organisations relèvent donc en conséquence de deux ordres : les moyens spécifiques dévolus à chaque organisation syndicale (locaux, autorisations d'absences...) et l es moyens de fonctionnement courants tels que les frais de déplacement pris en charge dans les budgets de fonctionnement des structures. L'établissement sollicitera à nouveau les organisations syndicales en vue de l’actualisation du protocole de 1990 et mettra en œuvre parallèlement une comptabilité permettant de retracer le coût financier des facilités données aux représentants syndicaux.
 
@@ -6579,7 +6428,6 @@ Les conflits sociaux, qui minent le port, dégradent sa fiabilité, indicateur e
 Bien que la réforme portuaire de 2008 apparaisse, pour le port de Marseille, comme la réforme de la « dernière chance », le volontarisme du directoire de l'établissement public ne suffit toujours pas à  rompre avec la spirale du déclin.
 
 <!-- p. 348 -->
-<!-- entete-page: 336 COUR DES COMPTES -->
 
 ### I - Un recul inquiétant dans la compétition
 
@@ -6618,7 +6466,6 @@ En 2008,  avant la crise, le trafic du GPMM était, avec 96 millions de tonnes, 
 ###### En 2009, dans un contexte de crise économique et de reprise des conflits sociaux, le trafic du port de Marseille a reculé de 13 % pour s’établir à 83 Mt.
 
 <!-- p. 350 -->
-<!-- entete-page: 338 COUR DES COMPTES -->
 
 <!-- tableau id=p350-t193 pages=350 -->
 - **Titre** : Trafic des principaux ports européens
@@ -6663,7 +6510,6 @@ par 5 à Valence, par 4 à Zeebrugge, par plus de 3 à Barcelone, Anvers et Hamb
 Au total, le bilan du GPMM est très médiocre : le port a échoué à s’inscrire, contrairement à ses concurrents, dans l’exceptionnel dynamisme du marché des conteneurs. Il a accru encore sa dépendance à l’égard de la rente pétrolière, tout en cédant également des positions dans ce créneau. Dans quatre secteurs sur les sept pris en compte dans son projet stratégique d’avril 2009, sa part de marché est en recul (vracs liquides, conteneurs, passagers des lignes internationales, passagers vers la Corse) ; dans l’un (le roulier) elle reste stable ; elle ne progresse légèrement que dans deux domaines (vracs solides et croisières). Dans le contexte actuel de crise économique, le GPMM ne semble pas en mesure de reprendre l’avantage sur ses concurrents.
 
 <!-- p. 352 -->
-<!-- entete-page: 340 COUR DES COMPTES -->
 
 ### II - Les principaux handicaps
 
@@ -6704,7 +6550,6 @@ traduisait le souci de mieux prendre en compte la question sociale, mais ses tra
 ###### très tendue, le gouvernement a cessé de soutenir le directeur général, alors qu’il l’avait précédemment encouragé à conduire à bien les réformes ;
 
 <!-- p. 354 -->
-<!-- entete-page: 342 COUR DES COMPTES -->
 
 ###### − malgré de timides et récentes évolutions en la matière, les
 
@@ -6739,7 +6584,6 @@ Cette organisation du travail s’écarte de celle des autres grands ports europ
 ###### 111 Règle selon laquelle, quand le travail sur un navire est fini lors d’un « shift », le portiqueur s’en va.
 
 <!-- p. 356 -->
-<!-- entete-page: 344 COUR DES COMPTES -->
 
 Enfin, la Cour souligne les irrégularités de la rémunération : alors que les conducteurs d’engins appartiennent au personnel du port et sont payés par lui, ils perçoivent, par ailleurs, des rémunérations additionnelles des entreprises de manutention, pour adapter leur travail aux besoins de celles-ci. Les manutentionnaires parlent de « gratifications », « primes de rendement » ou « de productivité » ; dans le langage des quais, ce sont, plus trivialement, des « bakchichs ».
 
@@ -6772,7 +6616,6 @@ Tout en prenant en compte la sensibilité du sujet, dans le délicat contexte so
 Au total, 898 agents comptabilisent près de 133 000 heures de récupération, pour un montant de 1,9 M€ (hors cotisations sociales). Les sommes à payer s’élèvent, selon les agents, de 5,10 € à 71.616 € (équivalents à plus de 2.682 heures de récupération). A trente agents est due une somme supérieure à 10.000 €. Manifestement, le dispositif des heures de récupération n’a pas été géré : il est particulièrement étonnant que ces heures aient ainsi pu s’accumuler, sans mécanisme permettant « d’arrêter le compteur », sans système organisant le contrôle de leur réalité et de leur comptabilisation, enfin sans dispositif assurant leur récupération effective dans un délai raisonnable. L’évolution de l’activité du port de Marseille dans la période récente aurait pourtant pu permettre les récupérations nécessaires.
 
 <!-- p. 358 -->
-<!-- entete-page: 346 COUR DES COMPTES -->
 
 ###### La Cour recommande à la direction générale du port d’apurer définitivement le passé et d’établir un système assurant une véritable gestion, avec les contrôles adéquats.
 
@@ -6805,7 +6648,6 @@ La direction générale du GPMM s’est engagée de façon volontaire dans l’a
 ###### Le transfert des personnels de conduite et de maintenance des outillages était, également en septembre 2010, bloqué au plan national, dans l’attente de l’aboutissement des négociations relatives à la nouvelle
 
 <!-- p. 360 -->
-<!-- entete-page: 348 COUR DES COMPTES -->
 
 convention collective unifiée « ports et manutention », qui achoppaient – et achoppent toujours - sur la question de la pénibilité. Si cet obstacle est surmonté, des accords locaux devront encore être adoptés, dans un contexte marqué par un syndicalisme très contestataire dans les bassins marseillais et sur les quais pétroliers de Fos-Lavera. La récente crise d’octobre 2010, qui s’est notamment cristallisée autour des exigences syndicales vis-à-vis de la création de la filiale Vracs liquides, en témoigne.
 
@@ -6840,7 +6682,6 @@ LE GRAND PORT MARITIME DE MARSEILLE : BLOCAGE SOCIAL ET DECLIN 349
 La Cour insiste, auprès des dirigeants du GPMM, mais aussi des tutelles ministérielles et des représentants locaux de l’Etat, pour qu’ils sanctionnent, ou fassent sanctionner, les dérives accompagnées de violences, notamment en portant plainte systématiquement. De façon générale, l’autorité de l’Etat doit s’exercer pleinement et avec constance, à tous les niveaux, notamment pour que les réformes voulues par le législateur soient effectivement mises en œuvre, au GPPM comme ailleurs.
 
 <!-- p. 362 -->
-<!-- entete-page: 350 COUR DES COMPTES -->
 
 ###### REPONSE DE LA MINISTRE DE L’ECOLOGIE, DU DEVELOPPEMENT DURABLE, DES TRANSPORTS ET DU
 
@@ -6873,7 +6714,6 @@ De façon plus générale, les observations de la Cour sur la situation sociale 
 ###### La Cour peut être assurée de la ferme volonté du Gouvernement de mettre en œuvre, dans le dialogue et la concertation, la dernière étape d'une réforme vitale pour l'avenir de nos grands ports maritimes, dans le
 
 <!-- p. 364 -->
-<!-- entete-page: 352 COUR DES COMPTES -->
 
 contexte d'une concurrence de plus en plus sévère entre les grands ports européens qui cherchent à tirer profit d'un trafic maritime  en croissance exponentielle au cours des dernières décennies. Outre la restauration de la stabilité sociale et de la fiabilité  économique  et commerciale et  le renforcement indispensable  de  sa  productivité,  le  GPMM, sans négliger ses marchés traditionnels,  doit chercher à diversifier  ses prestations  et ses clients a f i n de  réduire  sa dépendance, relevée par la Cour, à ses segments de marché historiquement dominants, en particulier les produits pétroliers.
 
@@ -6910,7 +6750,6 @@ Dans ce cadre et conformément à la loi du 4 juillet 2008 portant réforme port
 Par ailleurs, il convient de souligner que l'État reste aujourd'hui un partenaire financier privilégié du port au travers par exemple des crédits inscrits au titre du plan de relance de l'économie (7,5M€) et du plan de relance portuaire (5OM€), qui viennent s'ajouter à la contractualisation déjà inscrite dans les contrats de projet État-régions 2007-2013.
 
 <!-- p. 366 -->
-<!-- entete-page: 354 COUR DES COMPTES -->
 
 ###### REPONSE DU PRESIDENT DU DIRECTOIRE DU GRAND PORT
 
@@ -6985,7 +6824,6 @@ La Cour avait constaté une mauvaise tenue des comptabilités des EPLE en raison
 La Cour avait également relevé que les périmètres des agences comptables étaient très inégaux : à la rentrée 2006, 403 agences ne comptaient qu’un établissement, et environ 2000 ne réunissaient que deux à quatre EPLE. La Cour observait en outre que les équipes des agences n’atteignaient pas toujours un effectif garantissant une bonne maîtrise des techniques comptables. Elle notait que les agents comptables étaient souvent recrutés à la sortie des instituts régionaux d’administration (IRA) sans formation approfondie, ni même parfois de vocation comptable. Enfin, l’appui technique des services rectoraux apparaissait souvent tardif ou insuffisant, et les contrôles administratifs  restaient très limités. Au total, la Cour estimait que l’organisation d’ensemble de la fonction comptable  des EPLE devait être rebâtie. 112 En 2005, le budget moyen des EPLE de l’Ile-de-France s’élevait par exemple à 892 000 €.
 
 <!-- p. 372 -->
-<!-- entete-page: 360 COUR DES COMPTES -->
 
 La Cour avait par ailleurs observé que la réglementation comptable était obsolète : elle reposait sur un décret du 30 août 1985 antérieur à la décentralisation, ainsi que sur une circulaire de 1988 valant instruction comptable. Dans ce cadre, la comptabilité des EPLE ne prenait pas en compte les principes du plan comptable général, et ne produisait pas des données permettant la mise en place d’indicateurs de performance.
 
@@ -7022,7 +6860,6 @@ Ce projet de réforme prévoit une simplification du cadre budgétaire, afin de 
 113 Cette instruction devrait remplacer la circulaire n°88-079 du 28 mars 1988 relative à l’organisation économique et financière des établissements publics locaux d’enseignement, ainsi que son annexe technique constituée par la circulaire n°91-132 du 10 juin 1991.
 
 <!-- p. 374 -->
-<!-- entete-page: 362 COUR DES COMPTES -->
 
 Par ailleurs, le budget sera désormais élaboré en tenant compte du projet d’établissement de l’EPLE et du contrat d’objectifs qu’il a conclu avec l’autorité académique. Il comprendra trois services généraux distinguant clairement les activités pédagogiques, la vie de l’élève, et l’administration et la logistique : les deux premiers correspondent aux programmes budgétaires de l’Etat « Enseignement public du second degré » et « Vie de l’élève », et le troisième en partie aux compétences transférées aux collectivités territoriales par la loi du 13 août 2004. En outre, un état annexé au budget donnera des indications sur les emplois et la masse salariale des personnels rémunérés par l’Etat et les collectivités territoriales : ces informations permettront de déterminer le coût complet de fonctionnement des EPLE, qui figurera dans les comptes rendus de gestion des contrats d’objectifs.
 
@@ -7057,7 +6894,6 @@ La politique engagée par le ministère de transformation des emplois de CASU, a
 ###### Ainsi, les emplois d'AENESR implantés à ce jour en EPLE représentent près de 43 % des 333 emplois localises dans l’ensemble des services académiques.
 
 <!-- p. 376 -->
-<!-- entete-page: 364 COUR DES COMPTES -->
 
 Par ailleurs, en termes de recrutement, le statut  d'emploi d'AENESR permet, grâce à une procédure de publication des postes faite sur le site de la bourse interministérielle de l'emploi public, d'assurer une réelle possibilité de choix des autorités académiques en fonction des compétences attendues.
 
@@ -7108,7 +6944,6 @@ Je partage le souci de la Cour de poursuivre la réorganisation du réseau des a
 ###### En effet, même si de nombreuses recommandations de la Cour établies dans le cadre du rapport public annuel de 2008 ont été suivies d'effet, une attention particulière doit être maintenue.
 
 <!-- p. 378 -->
-<!-- entete-page: 366 COUR DES COMPTES -->
 
 La réorganisation des agences comptables est en cours mais elle n'a pas encore abouti et pourrait conduire à des regroupements relativement modestes. Un regroupement  plus important, tel que la Cour le recommandait  en 2008, permettrait une plus grande séparation fonctionnelle entre les ordonnateurs et les comptables des EPLE.
 
@@ -7135,7 +6970,6 @@ Après plusieurs années de dysfonctionnement, l’EPIDe a entrepris, dans la p�
 ###### En dépit de ces difficultés initiales de gestion, le législateur a confié à l’EPIDe la tâche d’assumer, de décembre 2006 à la fin 2010, le recrutement et la gestion administrative et financière d’un total cumulé de 746 personnes en contrat d’accompagnement dans l’emploi pour le compte du ministère de la défense.
 
 <!-- p. 380 -->
-<!-- entete-page: 368 COUR DES COMPTES -->
 
 ### II - Les hésitations des pouvoirs publics sur les
 
@@ -7170,7 +7004,6 @@ Alors que l’écart entre les taux de sortie n’apparaît pas déterminant, la
 La justification de telles différences de coûts ne peut se concevoir que si l’EPIDe s’adresse effectivement aux jeunes qui en ont le plus besoin et si son efficacité en termes d’insertion est réelle. Des travaux d’évaluation sociale par le suivi de deux groupes de jeunes comparables, l’un passé par l’EPIDe, l’autre non, ont été prévus à cet égard par le contrat d’objectifs et de moyens, mais leur démarrage a été retardé jusqu’en février 2011. Les résultats définitifs n’en sont désormais attendus qu’à l’automne 2013, trop tardivement pour être pris en compte dans la préparation du prochain contrat d’objectifs et de moyens, si le calendrier prévu pour celui-ci était maintenu.
 
 <!-- p. 382 -->
-<!-- entete-page: 370 COUR DES COMPTES -->
 
 ### IV - Des implantations majoritairement rurales
 
@@ -7209,7 +7042,6 @@ Or, à ce jour, les pouvoirs publics ne disposent pas des éléments permettant 
 La Cour estime donc qu’il est prudent de geler les dispositions du contrat d’objectifs et de moyens en cours – et en particulier toutes celles qui ont un caractère budgétaire et financier – et de le proroger en l’état jusqu’à ce que les ministères de tutelle disposent des résultats de cette évaluation, de façon à pouvoir alors décider en connaissance de cause du devenir de l’EPIDe.
 
 <!-- p. 384 -->
-<!-- entete-page: 372 COUR DES COMPTES -->
 
 ###### REPONSE DU MINISTRE D’ETAT, DE LA DEFENSE ET DES
 
@@ -7262,7 +7094,6 @@ Le ministère chargé de l'emploi s'est attaché à consolider le métier et l'o
 Ce taux a baissé entre 2007  et 2008, passant de 25 à 22 %. Le ministère chargé de l'emploi a fait du taux d'abandon un indicateur important du contrat d'objectif et de moyen (objectif de limiter à 15 % les abandons dans la première période de contrat d'un jeune à l'EPIDe). Ce taux tient compte des difficultés importantes rencontrées par le public visé et de la spécificité de 1'internat.
 
 <!-- p. 386 -->
-<!-- entete-page: 374 COUR DES COMPTES -->
 
 - La Cour souligne que l'écart relativement faible en termes de résultats d'accès à l'emploi durable de l'EPIDe (24,6% à 12 mois en 2009) et du CIVIS (18%), pose un réel problème au regard des coûts comparés des deux dispositifs.
 
@@ -7303,7 +7134,6 @@ Si les objectifs initiaux fixés à l'établissement en termes de déploiement o
 Les différences de coûts avec d'autres dispositifs similaires ne peuvent se concevoir que si l'EPIDe s'adresse aux jeunes qui en ont le plus besoin et si son efficacité en termes d'insertion est réelle. Il convient à cet effet de veiller à ce que l'EPIDe se concentre sur les jeunes pour lesquels cette formule est la plus adaptée, notamment ceux qui sont en voie de marginalisation et améliore ses résultats en termes de taux de sorties en emploi durable. Les résultats de l’insertion demeurent en effet en deçà des objectifs fixés et les taux de départs prématurés de volontaires restent élevés. Je veillerai à ce que ces deux points demeurent les axes d'efforts prioritaires de progrès pour l'année 2011.
 
 <!-- p. 388 -->
-<!-- entete-page: 376 COUR DES COMPTES -->
 
 Enfin, comme le recommande la Cour, il est désormais nécessaire, avant d'engager la signature du prochain contrat d'objectifs et de performance, et dans l’attente des résultats de l’expérimentation sociale du dispositif, de déterminer la cible de l'établissement pour les années à venir compte tenu des résultats attendus en matière d'insertion des jeunes, de maîtrise de ses coûts et de son positionnement parmi les autres dispositifs similaires. Une telle approche fait partie intégrante de la bonne utilisation des fonds publics affectés aux dispositifs d'accompagnement et d'insertion des jeunes dans l'emploi. Je souhaite donc que la préparation du prochain contrat d'objectifs, de moyens et de performance soit l’occasion de mener une réflexion sur le rôle de l'EPIDe en matière d'insertion des jeunes dans l'emploi durable, mission première de l'établissement.
 
@@ -7342,7 +7172,6 @@ Le rapport de performance 2009 remis aux tutelles au 2ème semestre 2010 montre 
 Il convient de souligner toutefois des résultats encourageants en 2009 avec l'augmentation du taux de jeunes issus des quartiers sensibles (33,5% contre 30% en 2008), le taux d'occupation des centres (98%) et la baisse du coût annuel par volontaire (39400 € en 2009 contre 41400 € en 2008 selon le rapport de performance 2009).
 
 <!-- p. 390 -->
-<!-- entete-page: 378 COUR DES COMPTES -->
 
 Concernant les éléments de comparaison de l'EPIDe avec d'autres dispositifs, les caractéristiques des jeunes bénéficiant de ces dispositifs, les modalités d'accompagnement et la qualification des sorties positives incitent à considérer ces éléments avec prudence.
 
@@ -7383,7 +7212,6 @@ Les suites données à ce référé ont conduit à reconsidérer, dès 2008, les
 A la date de publication du présent rapport, la quasi-totalité des faiblesses relevées par la Cour, au titre de son contrôle de la gestion pour la période 2005-2008, doivent être regardées comme corrigées, celles qui éventuellement demeurent, comme résiduelles et marginales. En tout état de cause, l’établissement poursuit dans la voie dans laquelle il s’est engagé
 
 <!-- p. 392 -->
-<!-- entete-page: 380 COUR DES COMPTES -->
 
 ###### d’amélioration de sa performance opérationnelle, administrative, financière et juridique.
 
@@ -7416,7 +7244,6 @@ La Cour a estimé nécessaire de revenir sur le sujet en 2007. Ses observations,
 ###### Trois ans après, la Cour constate non seulement que la situation n’a guère évolué, sauf sur le premier point, mais que les perspectives d’amélioration sont plus que limitées.
 
 <!-- p. 394 -->
-<!-- entete-page: 382 COUR DES COMPTES -->
 
 ###### La France participe à huit corps militaires européens de nature et d’importance variables.
 
@@ -7465,7 +7292,6 @@ Le traité de Strasbourg mettait un terme à la prépondérance de la France dan
 Un premier contentieux concernait des coûts annexes de construction, soit 2 M€ de 1991 à 1998, que l’Allemagne estimait être à la charge de la France : ces coûts ont été compensés par un remboursement de la TVA perçue à tort par l’Allemagne sur les financements français ; le solde, soit 400 000 €, a été acquitté par la France le 6 juillet 2005. Pour la période
 
 <!-- p. 396 -->
-<!-- entete-page: 384 COUR DES COMPTES -->
 
 ###### 2003 à 2006, le montant des coûts annexes, soit 1 297 888 €, a été versé le 30 septembre 2008.
 
@@ -7510,7 +7336,6 @@ La Cour s’interrogeait aussi sur le devenir de EUROFOR, force non permanente, 
 ###### La situation de la Force maritime européenne (EUROMARFOR), équivalent maritime de l’EUROFOR n’a pas non plus évolué.
 
 <!-- p. 398 -->
-<!-- entete-page: 386 COUR DES COMPTES -->
 
 ###### Enfin, la création de EUROGENDFOR, qui a, depuis, accueilli deux
 
@@ -7559,7 +7384,6 @@ En effet, le modèle retenu lors de la création, échelonnée dans le temps, de
 Il convient donc d’engager rapidement cette réflexion structurelle déjà souhaitée par la Cour et promise par les ministères concernés, afin de revoir l’ensemble de ces dispositifs, dans une perspective de refonte et de réorganisation, voire de suppression.
 
 <!-- p. 400 -->
-<!-- entete-page: 388 COUR DES COMPTES -->
 
 ###### REPONSE DU MINISTRE DU BUDGET DES COMPTES PUBLICS DE
 
@@ -7612,7 +7436,6 @@ Les procédures de contrôle et d’enquête étant systématiquement contradict
 <!-- /tableau -->
 
 <!-- p. 404 -->
-<!-- entete-page: 392 COUR DES COMPTES -->
 
 ###### b) – Les communications
 
@@ -7676,7 +7499,6 @@ RAPPORT PUBLIC ANNUEL 2011 393
 <!-- /tableau -->
 
 <!-- p. 406 -->
-<!-- entete-page: 394 COUR DES COMPTES -->
 
 ###### c) – Le jugement des comptes
 
@@ -7720,7 +7542,6 @@ Instituée par la loi n° 48-1484 du 25 septembre 1948 modifiée, la CDBF peut �
 ###### Le rapport 2011 de la Cour de discipline budgétaire et financière est annexé au présent rapport.
 
 <!-- p. 408 -->
-<!-- entete-page: 396 COUR DES COMPTES -->
 
 <!-- tableau id=p408-t191 pages=408 -->
 - **Titre** : Tableau n° 5 - Déférés en Cour de discipline budgétaire et financière (CDBF)
@@ -7767,7 +7588,6 @@ Outre les communications qu’elles adressent directement aux collectivités et 
 Les chambres régionales et territoriales des comptes adressent également des communications administratives à d’autres autorités que les responsables des collectivités et des organismes contrôlés. Elles peuvent saisir l’autorité judiciaire de faits susceptibles de constituer une
 
 <!-- p. 410 -->
-<!-- entete-page: 398 COUR DES COMPTES -->
 
 ###### infraction pénale, ainsi que la Cour de discipline budgétaire et financière lorsqu’elles constatent des irrégularités financières ou de gestion.
 
@@ -7808,7 +7628,6 @@ Dans le cas contraire, le procureur financier enclenche, par un réquisitoire, l
 Les chambres régionales et territoriales des comptes prononcent également des amendes, notamment pour sanctionner les comptables publics qui tardent à produire leurs comptes. Elles peuvent aussi déclarer comptable de fait, d’une collectivité ou d’un établissement public relevant de leur compétence, toute personne ayant manié des deniers publics sans y avoir été habilitée. En 2010, quatorze jugements relatifs à des gestions de fait ont été prononcés par les chambres régionales et territoriales des comptes.
 
 <!-- p. 412 -->
-<!-- entete-page: 400 COUR DES COMPTES -->
 
 <!-- tableau id=p412-t191 pages=412 -->
 - **Titre** : Tableau n° 8 - Jugement des comptes
@@ -7879,7 +7698,6 @@ Les chambres régionales et territoriales des comptes examinent la gestion des c
 <!-- /tableau -->
 
 <!-- p. 414 -->
-<!-- entete-page: 402 COUR DES COMPTES -->
 
 ###### d) – Les autres communications administratives
 
@@ -7960,7 +7778,6 @@ RAPPORT PUBLIC ANNUEL 2011 403
 ###### (*) y compris pour Saint-Pierre et Miquelon, dont la chambre territoriale des comptes est regroupée avec la chambre régionale d’Ile-de-France
 
 <!-- p. 416 -->
-<!-- entete-page: 404 COUR DES COMPTES -->
 
 #### B - Le personnel des juridictions financières
 
@@ -8040,7 +7857,6 @@ RAPPORT PUBLIC ANNUEL 2011 405
 ###### * dont 250 magistrats de CRTC, 1 magistrat non affecté et 57 fonctionnaires détachés dans le corps.
 
 <!-- p. 418 -->
-<!-- entete-page: 406 COUR DES COMPTES -->
 
 ###### Tableau n° 16 - Répartition des magistrats des
 
@@ -8120,7 +7936,6 @@ RAPPORT PUBLIC ANNUEL 2011 407
 <!-- /tableau -->
 
 <!-- p. 420 -->
-<!-- entete-page: 408 COUR DES COMPTES -->
 
 #### C - Les moyens financiers des juridictions financières
 
@@ -8159,7 +7974,6 @@ RAPPORT PUBLIC ANNUEL 2011 407
 Agriculture, pêche, alimentation, forêt et affaires rurales La politique de soutien à l’agriculture des départements d’outre-mer Anciens combattants La décristallisation des pensions des ressortissants des territoires sous souveraineté française Collectivités territoriales La continuité territoriale avec la Corse La gestion du domaine skiable en Rhône-Alpes Le C.N.F.P.T Contrôle et exploitation aériens Le personnel de contrôle de la navigation aérienne Défense La participation de la France aux corps militaires européens permanents Le quart de place des militaires Les particularités des rémunérations des réservistes militaires Un premier bilan des externalisations au ministère de la défense
 
 <!-- p. 424 -->
-<!-- entete-page: 412 COUR DES COMPTES -->
 
 ##### Ecologie, développement et aménagement durables
 
@@ -8174,7 +7988,6 @@ RAPPORT PUBLIC ANNUEL 2011 413
 Les flux migratoires irréguliers en Guyane, à Mayotte et à Saint-Martin Outre-mer Les services centraux chargés de l’Outre-mer Recherche et enseignement supérieur L’agence nationale de la recherche : premiers constats et perspectives Les pôles de recherche et d’enseignement supérieur (PRES) : un second souffle nécessaire Le CNRS dans le nouveau paysage de la recherche Retraites Le Fonds de réserve des retraites : une ambition abandonnée, une réorientation risquée Santé La campagne de lutte contre la grippe A(H1N1) : bilan et enseignements Le système de santé en Polynésie française et son financement Sécurité civile La gestion des risques naturels dans les départements d’outre-mer Sport, jeunesse et vie associative L’école nationale de la voile et des sports nautiques Le musée national du sport : un projet mal suivi Les exonérations des indemnités versées aux arbitres et juges sportifs : un instrument inadapté
 
 <!-- p. 426 -->
-<!-- entete-page: 414 COUR DES COMPTES -->
 
 ##### Travail et emploi
 

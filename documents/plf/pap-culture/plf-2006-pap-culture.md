@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: DBGNORMALMSNCB.doc 30/09/05 08:54 -->
 
 # Projet de loi de finances
 
@@ -106,12 +105,10 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: PLF 2006 Mission : Culture -->
 
 # Récapitulations des crédits et des emplois de la mission
 
 <!-- p. 6 -->
-<!-- entete-page: PLF 2006 Mission : Culture -->
 
 <!-- tableau id=p006-t163 pages=6 -->
 - **Titre** : Récapitulation des crédits et des emplois par programme
@@ -126,7 +123,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2006 Mission : Culture -->
 
 <!-- tableau id=p007-t153 pages=7 -->
 - **Titre** : Récapitulation des crédits par programme et action
@@ -160,7 +156,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: PLF 2006 Mission : Culture -->
 
 <!-- tableau id=p008-t154 pages=8 -->
 - **Titre** : Présentation des crédits par programme et titre
@@ -197,14 +192,12 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2006 Programme 175 : Patrimoines -->
 
 # Programme 175 :
 
 # Patrimoines
 
 <!-- p. 10 -->
-<!-- entete-page: PLF 2006 Programme 175 : Patrimoines -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
@@ -243,7 +236,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2006 Programme 175 : Patrimoines -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -280,7 +272,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: PLF 2006 Programme 175 : Patrimoines -->
 
 <!-- tableau id=p012-t131 pages=12 -->
 - **Titre** : Présentation des crédits par titre et catégorie
@@ -310,7 +301,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2006 Programme 175 : Patrimoines -->
 
 #### Évaluation des dépenses fiscales1
 
@@ -335,7 +325,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 [^1]: 1 Les dépenses fiscales sont décrites dans le tome II de l’annexe au projet de loi de finances intitulée « Évaluation des voies et moyens ». Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier et précisées dans le projet annuel de performances. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure, la lettre « ε »signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de cette annexe, mais figure en revanche dans le tome II de l’annexe « Évaluation des voies et moyens ».
 
 <!-- p. 14 -->
-<!-- entete-page: PLF 2006 Programme 175 : Patrimoines -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
@@ -374,7 +363,6 @@ Action n°07 (0,32%)
 Action n°08 (2,14%)
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2006 Programme 175 : Patrimoines -->
 
 ### Présentation du programme
 
@@ -435,7 +423,6 @@ Le programme se décompose de la façon suivante :
 - Action 8 : Acquisitions et enrichissement des collections publiques
 
 <!-- p. 16 -->
-<!-- entete-page: PLF 2006 Programme 175 : Patrimoines -->
 
 ### Présentation des actions
 
@@ -480,7 +467,6 @@ Les travaux de restauration sur les monuments historiques n’appartenant pas à
 La protection passe également par la création et la gestion des espaces protégés. Le ministère de la culture et de la communication participe à la mise en œuvre de la loi de 1930 sur les sites. Il intervient directement sur les trois autres grandes familles d’espaces protégés distinguées par la réglementation :
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2006 Programme 175 : Patrimoines -->
 
 - les abords des monuments historiques : la loi impose un droit de regard de l’architecte des bâtiments de France sur toute intervention envisagée à l’intérieur d’un périmètre de protection de 500 mètres de rayon autour des monuments historiques. Depuis la loi du 13 décembre 2000 dite « solidarité et renouvellement urbain » (SRU), le périmètre de 500 mètres a été modifié pour l’adapter aux enjeux réels du monument protégé et du territoire qui l’environne, après accord de la commune et enquête publique ;
 
@@ -527,7 +513,6 @@ Les orientations poursuivies constitutives d’un contrat pour la qualité archi
 - instaurer un dialogue régulier avec les professionnels.
 
 <!-- p. 18 -->
-<!-- entete-page: PLF 2006 Programme 175 : Patrimoines -->
 
 Dans ce cadre, l’État s’engagera en particulier sur la qualité de ses réalisations architecturales et de ses aménagements urbains et paysagers, au travers d’une charte en cours de préparation.
 
@@ -578,7 +563,6 @@ L’étude et la connaissance des collections sont le socle de leur bonne gestio
 La conservation et la restauration des collections visent à assurer l’intégrité des collections en veillant à leur état sanitaire. Si les opérations de restauration et de conservation curative sont pratiquées depuis longtemps dans les musées, la conservation préventive est une notion relativement récente. Le ministère de la culture et de la communication a choisi d’en faire une priorité pour tous les musées, afin d’assurer aux collections les conditions optimales de conservation. Cette politique de développement durable suppose des actions sur l’environnement, dans les salles comme dans les réserves (climat, éclairement, surveillance des infestations, aménagements mobiliers, conditionnement). Elle s’appuie sur une approche systémique et inclut la sensibilisation et la formation des personnels, l’acquisition de matériels de contrôle, la mise en œuvre de procédures (surveillance, régie des œuvres, sécurité…) ainsi qu’un rééquilibrage entre crédits de conservation préventive et crédits de restauration.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2006 Programme 175 : Patrimoines -->
 
 Toute une chaîne d’activités est nécessaire à la bonne conservation des collections et fait appel à des métiers différents qu’il faut développer dans les musées (notamment la régie des œuvres et la documentation).
 
@@ -617,7 +601,6 @@ Ce dispositif est fondé sur des outils réglementaires (tableaux d’archivage)
 Les centres des Archives nationales sont pour l’instant au nombre de 5, chacun spécialisé dans un domaine : le centre historique des Archives nationales à Paris ; le centre des Archives contemporaines de Fontainebleau ; le centre des Archives d’Outre-Mer d’Aix-en-Provence ; le centre des archives du monde du travail de Roubaix ; le centre national du microfilm, installé dans le château d’Espeyran (commune de Saint-Gilles-du-Gard, dans le Gard).
 
 <!-- p. 20 -->
-<!-- entete-page: PLF 2006 Programme 175 : Patrimoines -->
 
 Afin de répondre à l’enjeu de stockage, la construction en région parisienne d’un nouveau centre national d’archives, conforme aux normes de conservation et d’accessibilité aux publics, a été décidée en mars 2004. Il permettra une gestion optimisée des archives grâce aux apports des nouvelles technologies. Un autre enjeu majeur consiste à développer l’archivage électronique.
 
@@ -650,7 +633,6 @@ L’action patrimoniale de la BnF s’exerce d’abord sur ses propres collectio
 L’action de la BnF passe aussi par une politique de réseau développée depuis plusieurs années en direction des autres bibliothèques françaises, municipales mais également universitaires ou spécialisées. Cette politique de réseau, soutenue à hauteur de 3 millions d’euros par an par le ministère, se décline à travers un éventail élargi d’actions de coopération en matière de conservation partagée (exercice conjoint du dépôt légal imprimeur, partage documentaire entre les pôles associés de la BnF), de signalement (Bibliographie nationale française, Catalogue collectif de France avec 15 millions de notices bibliographiques consultables en ligne dont 2,5 millions de notices provenant des fonds anciens et locaux des bibliothèques municipales), ou encore de numérisation et de mise en valeur des fonds (expositions partagées, développement de la bibliothèque numérique Gallica ouverte en 1997 et proposant à ce jour environ 80 000 documents en ligne, pour la plupart en mode image).
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2006 Programme 175 : Patrimoines -->
 
 ###### Préservation, conservation et promotion du patrimoine écrit en région
 
@@ -675,7 +657,6 @@ L'Etat conserve aux Archives françaises du film 100 000 films représentant un 
 Mais le simple transfert ne suffit pas et de nombreuses restaurations, dont certaines seront beaucoup plus délicates que d'autres, doivent encore être réalisées au moyen de nouvelles technologies, analogiques ou numériques, en interne ou par les soins des industries techniques attributaires des marchés pluriannuels mis en place par le CNC.
 
 <!-- p. 22 -->
-<!-- entete-page: PLF 2006 Programme 175 : Patrimoines -->
 
 Par ailleurs, compte tenu du désengagement exponentiel des laboratoires cinématographiques en matière de conservation des films, il est vraisemblable que 500 000 bobines au moins seront transférées au CNC dans les dix prochaines années. Cela implique que le rythme de restauration soit compatible avec celui de l'accroissement du fonds à restaurer, de manière à ne pas se laisser submerger par l'afflux de bobines. La mise aux normes et l’adaptation des capacités de stockage reste en outre une priorité du ministère de la culture et de la communication. Connaissance, valorisation et promotion du patrimoine
 
@@ -710,7 +691,6 @@ Du fait de sa compétence en matière de langue, le ministère affirme sa positi
 L’inscription de l’enrichissement de la langue française dans la politique du ministère rappelle que la langue est le vecteur indispensable de la diversité culturelle.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2006 Programme 175 : Patrimoines -->
 
 ##### Action n° 08 : Acquisition et enrichissement des collections publiques
 
@@ -753,7 +733,6 @@ En matière de patrimoines, l’action de ce programme s’articule autour de tr
 La préservation du patrimoine nécessite des mesures de protection adaptées, souvent longues et complexes à mettre en œuvre. Un des enjeux de la qualité du service rendu par l’Etat consiste à améliorer les procédures de protection, par des mesures de simplification et de réduction des délais de traitement.
 
 <!-- p. 24 -->
-<!-- entete-page: PLF 2006 Programme 175 : Patrimoines -->
 
 Ainsi, le ministère s’engage, d’une part, à agir sur ses délais de traitement des demandes de protection d’édifices et de création de zones de protection du patrimoine architectural urbain et paysager et, d’autre part, à agir de façon proportionnée et efficace en matière de protection des trésors nationaux. Par ailleurs, pour la première fois, en 2002, la loi - relative aux musées de France - codifie les procédures de protection des collections des musées disposant du label en instaurant une obligation de récolement décennal que le ministère s’engage à faire respecter, en assurant le principe de la collégialité scientifique en matière d’acquisition et de restauration d’œuvres, en exigeant des qualifications de la part de personnels en charge des collections et de l’ensemble des activités scientifiques et enfin en affirmant le principe d’inaliénabilité des collections.
 
@@ -798,7 +777,6 @@ Avertissement : plusieurs objectifs stratégiques du ministère de la culture et
 ###### 1. Protéger le patrimoine et prévenir les risques de dégradation
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2006 Programme 175 : Patrimoines -->
 
 En matière de classement et d’inscription pour la protection des immeubles au titre de la loi de 1913, le ministère de la culture et de la communication rendra un meilleur service aux propriétaires par l’amélioration de sa capacité de traitement des demandes de protection d’édifices. A cette fin, les délégations permanentes et les commissions régionales du patrimoine et des sites (CRPS) se tiendront plus régulièrement, la planification de leurs travaux sera améliorée et le processus de sélection préalable effectué par les délégations permanentes sera optimisé.
 
@@ -843,7 +821,6 @@ Précisions méthodologiques :
 ###### 2ème ligne : tableau de bord DAPA
 
 <!-- p. 26 -->
-<!-- entete-page: PLF 2006 Programme 175 : Patrimoines -->
 
 ###### 3ème ligne : Inspection générale des musées pour 2005, Muséofile ensuite
 
@@ -905,7 +882,6 @@ Précisions méthodologiques :
 1ère ligne : N2/N1 exprimé en % où :
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2006 Programme 175 : Patrimoines -->
 
 ###### N1 = coût des travaux prévu à l’APD pour les opérations terminées dans l’année
 
@@ -952,7 +928,6 @@ Mais l’œuvre doit également être physiquement accessible au public. Le taux
 Le ministère de la culture s’engage résolument dans le développement d’une politique des publics visant à comprendre les attentes et rechercher la satisfaction des visiteurs. Si l’évolution globale de la fréquentation dépend tout autant de la communication et de l’accueil du public que du contenu qualitatif de l’offre proposée, des actions concrètes sont menées pour adapter l’offre à la demande grâce à une réflexion par catégorie de publics, au développement de la médiation culturelle et  à l’organisation d’événements. Le public jeune représente une des catégories privilégiées par le ministère. L’augmentation de sa fréquentation passe par le développement d’actions éducatives adaptées nécessitant la professionnalisation des personnels, le développement d’outils d’information auprès des enseignants (publications, sites Internet…). La fréquentation des sites Internet dépend de la richesse et de la qualité de l’information disponible, du délai et de la régularité de leur mise à jour, du référencement auprès d’éditeurs, de l’adaptation des sites à la variété des publics.
 
 <!-- p. 28 -->
-<!-- entete-page: PLF 2006 Programme 175 : Patrimoines -->
 
 ###### 3. Améliorer la satisfaction du public accueillis dans les sites patrimoniaux
 
@@ -989,7 +964,6 @@ Précisions méthodologiques :
 4ème ligne : système d’information de la Bibliothèque nationale de France. L’estimation du stock de notices BMR (Bibliothèques Municipales Rétro-converties) sera connue à l’automne 2005 après la remontée des résultats d’une enquête actuellement en cours. La cible correspondra à une estimation du rythme de production qu’il faudrait atteindre si l’on veut informatiser l’ensemble des catalogues imprimés des bibliothèques françaises, en particulier les fonds anciens et spécialisés, dans des délais inférieurs à vingt ans.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2006 Programme 175 : Patrimoines -->
 
 5ème ligne : base de données LISE du CNC. L’indicateur rapporte le nombre de films inventoriés et catalogués dont les fiches sont mises en ligne dans l’année au stock total de films catalogués et inventoriés.
 
@@ -1043,7 +1017,6 @@ Précisions méthodologiques :
 2ème ligne : l’indicateur augmente de 1 €/m² entre 2005 et 2006 sous l’effet conjugué de la fermeture du musée des arts et traditions populaires et de l’ouverture des musées du Quai Branly et de l’Orangerie.
 
 <!-- p. 30 -->
-<!-- entete-page: PLF 2006 Programme 175 : Patrimoines -->
 
 <!-- tableau id=p030-t107 pages=30 -->
 - **Titre** : Indicateur n° 3 : Fréquentation physique payante et gratuite des institutions patrimoniales et architecturales (grands événements compris)
@@ -1099,7 +1072,6 @@ Pour les musées, le chiffrage repose sur des estimations, la gratuité étant l
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2006 Programme 175 : Patrimoines -->
 
 ###### Précisions méthodologiques :
 
@@ -1146,7 +1118,6 @@ Le ministère souhaite notamment favoriser par le mécénat l’acquisition de t
 Le développement des ressources propres des établissements publics patrimoniaux (droits d’entrée, mécénat…) comme la maîtrise des dépenses de fonctionnement a pour objet d’améliorer le fonds de roulement des opérateurs de l’Etat et de leur permettre de financer des actions nouvelles. Les leviers d’action pour y parvenir sont une politique tarifaire adaptée, une promotion active, la recherche de mécénat, le développement de la fréquentation, notamment par une action culturelle diversifiée et des activités annexes (concessions, location d’espaces, éditions, diffusions…), ainsi que la professionnalisation des personnels des services des publics.
 
 <!-- p. 32 -->
-<!-- entete-page: PLF 2006 Programme 175 : Patrimoines -->
 
 <!-- tableau id=p032-t107 pages=32 -->
 - **Titre** : Indicateur n° 1 : Effet de levier de la participation financière de l’Etat dans les travaux de restauration des monuments historiques et du patrimoine immobilier muséal
@@ -1203,7 +1174,6 @@ Précisions méthodologiques :
 ###### Sources de données : Comptes financiers (périmètre retenu pour les musées nationaux : Versailles, musées du Louvre, Rodin, Moreau, Henner ; s’y ajoutent à compter de 2004 : musée d’Orsay et musée Guimet et à compter de 2006 : musée du quai Branly)
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2006 Programme 175 : Patrimoines -->
 
 ###### Mode de calcul de l’indicateur : l’indicateur tient compte des personnels Etat affectés dans le budget total
 
@@ -1212,7 +1182,6 @@ Précisions méthodologiques :
 3ème ligne : Compte tenu de la décentralisation, la fixation de la cible est reporté au PAP annexé au PLF 2007. En effet, les équilibres financiers du CMN, notamment le poids de ses ressources propres, résultent d'un système de péréquation entre les monuments gérés. La décentralisation aura un impact non négligeable sur la structure de ses ressources, la part des ressources propres de l'établissement étant appelée à diminuer si des monuments excédentaires sortent de son périmètre. Afin de pouvoir comparer les années, un retraitement des données afférentes aux années antérieures à celle du ou des transferts devra être effectué. Le taux affiché en 2005 s’entend hors Domaine national des Tuileries et Domaine national de Chambord, ce qui explique sa baisse. Un retraitement, qui n’a pu être effectué à ce stade, devra être effectué à cet égard pour les années 2003 et 2004.
 
 <!-- p. 34 -->
-<!-- entete-page: PLF 2006 Programme 175 : Patrimoines -->
 
 ## Projet annuel de performances :
 
@@ -1257,7 +1226,6 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 La ventilation des crédits par catégorie d’emploi, telle que figurant au tableau ci-dessus, inclut les dépenses correspondant aux prestations sociales et allocations diverses.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2006 Programme 175 : Patrimoines -->
 
 Le programme comprend 4 094 agents, soit 3 968 ETPT, dont 914 de catégorie A, 724 de catégorie B, 2 130 de catégorie C et 201 agents non titulaires.
 
@@ -1298,7 +1266,6 @@ Enfin, ces flux ne concernent pas les contractuels recrutés sur la base de l’
 30 entrées sont prévues pour la filière scientifique, à la date moyenne du 1er juillet. Le coût moyen indiciaire et indemnitaire hors charges sociales des entrants est de 29 462 €.
 
 <!-- p. 36 -->
-<!-- entete-page: PLF 2006 Programme 175 : Patrimoines -->
 
 ##### AUTRES EFFETS DE STRUCTURE
 
@@ -1339,7 +1306,6 @@ Une enveloppe pour les mesures catégorielles de 0,5 M€ a été prévue pour l
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2006 Programme 175 : Patrimoines -->
 
 <!-- tableau id=p037-t078 pages=37 -->
 | Autres éléments |
@@ -1390,7 +1356,6 @@ Enfin, les crédits prévus financent les moyens de fonctionnement de deux servi
 Le montant total des subventions pour charge de service public est de 8 995 005 € en AE=CP. Ces crédits bénéficient à divers opérateurs :
 
 <!-- p. 38 -->
-<!-- entete-page: PLF 2006 Programme 175 : Patrimoines -->
 
 <!-- tableau id=p038-t078 pages=38 -->
 | en M€ | AE | CP |
@@ -1458,7 +1423,6 @@ Il s’agit de la restructuration de l’aile de Paris du Palais de Chaillot des
 Coût total prévisionnel du projet : 68,8 M€
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2006 Programme 175 : Patrimoines -->
 
 <!-- tableau id=p039-t091 pages=39 -->
 - **Titre** : Échéancier prévisionnel :
@@ -1518,7 +1482,6 @@ TRANSFERTS AUX COLLECTIVITÉS LOCALES
 Les transferts aux collectivités locales, qui s’élèvent à 84 812 003 € en AE et 91 302 217 € en CP en 2006, concernent :
 
 <!-- p. 40 -->
-<!-- entete-page: PLF 2006 Programme 175 : Patrimoines -->
 
 - des travaux de restauration des monuments historiques appartenant à des collectivités locales, travaux pour lesquels l’Etat assure la maîtrise d’ouvrage : 23,1 M€ en AE et 32,3 M€ en CP ;
 
@@ -1576,7 +1539,6 @@ Les crédits d’investissement s’élèvent à 2 740 207 € en AE et 3 378 87
 -des crédits destinés aux marchés de secteurs sauvegardés : 1 031 647 € en AE et 1 491 495 € en CP (catégorie 52).
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2006 Programme 175 : Patrimoines -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -1631,7 +1593,6 @@ Au niveau déconcentré, les subventions concernent des associations qui œuvren
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: PLF 2006 Programme 175 : Patrimoines -->
 
 ##### DÉPENSES DE FONCTIONNEMENT COURANT
 
@@ -1685,7 +1646,6 @@ La première phase, qui a été lancée en 2003 et s’étendra sur 7 ans (jusqu
 Part État (MCC) dans le coût total prévisionnel du projet (1ère phase) : 96,2 M€
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2006 Programme 175 : Patrimoines -->
 
 <!-- tableau id=p043-t091 pages=43 -->
 - **Titre** : Échéancier prévisionnel (part État) :
@@ -1754,7 +1714,6 @@ Les dépenses d’investissement destinées aux projets immobiliers s’élève 
 Ces crédits sont notamment destinés à la restauration des collections et aux travaux des musées nationaux.
 
 <!-- p. 44 -->
-<!-- entete-page: PLF 2006 Programme 175 : Patrimoines -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -1816,7 +1775,6 @@ Ces transferts s’élèvent à 10 763 701 € en AE=CP. Ils se composent :
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2006 Programme 175 : Patrimoines -->
 
 ##### DÉPENSES DE FONCTIONNEMENT COURANT
 
@@ -1881,7 +1839,6 @@ Coût total prévisionnel du projet : 119 M€
 Le chantier relatif au système d’information des archives a été lancé. Ce système d’information, qui viendra s’articuler avec celui du ministère de la culture, sera d’abord commun aux trois sites franciliens (Pierrefitte-sur-Seine, Paris et Fontainebleau) puis sera déployé, dans un second temps, pour le Centre des archives d’Outre-mer d’Aix-en-Provence et le Centre des archives du monde du travail de Roubaix. Il devra gérer l’ensemble de la chaîne archivistique (collecte, récolement et gestion de l’espace, traitement des archives, communication des documents, gestion de la bibliothèque), disposer d’une plate-forme Internet, intégrer un système d’information documentaire, en liaison avec une plate-forme d’archivage électronique.
 
 <!-- p. 46 -->
-<!-- entete-page: PLF 2006 Programme 175 : Patrimoines -->
 
 Le coût global de ce programme est évalué à 15 M€ étalés jusqu’en 2010.
 
@@ -1944,7 +1901,6 @@ Ces subventions, qui bénéficient à des associations, s’élèvent à 1 564 5
 Parmi ces crédits, 976 310 € en AE=CP financent la politique des archives des DRAC.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2006 Programme 175 : Patrimoines -->
 
 Le solde, soit 588 253 € en AE=CP, est destiné à la politique des archives en centrale, qui peut être décomposée en 3 types d’actions :
 
@@ -1996,7 +1952,6 @@ En 2006 sont financées des études complémentaires.
 Les crédits d’intervention en faveur de la politique de la conservation du livre s’élèvent à 2 741 862 € en AE=CP.
 
 <!-- p. 48 -->
-<!-- entete-page: PLF 2006 Programme 175 : Patrimoines -->
 
 Ils sont constitués, au niveau central, d’aides à projet et d’aides à structures (Fédération française pour la coopération des bibliothèques, Centre de recherche Elsa Triolet, Maison des écrivains).
 
@@ -2052,7 +2007,6 @@ Par ailleurs, la poursuite du plan de restauration des films anciens est prévue
 Les crédits d’intervention s’élèvent à 7 626 308 € en AE=CP.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2006 Programme 175 : Patrimoines -->
 
 Ces crédits sont notamment destinés à financer des subventions au profit des associations qui contribuent à favoriser la diffusion du patrimoine cinématographique auprès des publics les plus larges, et en particulier à la Bibliothèque du Film (BIFI), établissement exclusivement consacré à la documentation sur le cinéma s'adressant à tous les publics, amateurs de cinéma, professionnels ou chercheurs.
 
@@ -2111,7 +2065,6 @@ L’action de la Délégation générale à la langue française et aux langues 
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: PLF 2006 Programme 175 : Patrimoines -->
 
 ##### Action n° 08 : Acquisition et enrichissement des collections publiques
 
@@ -2165,7 +2118,6 @@ En 2005, les crédits d’acquisition de l’action 1.8 s’élevaient à 31,2 M
 En 2005, 16,8 M€ ont été affectés au fonds du patrimoine, permettant l’acquisition d’œuvres qui ont une grande importance patrimoniale, en particulier les trésors nationaux.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2006 Programme 175 : Patrimoines -->
 
 Le montant moyen de la participation du ministère sur le Fonds du patrimoine pour une opération d’acquisition s’élève à 558 039 € en 2005 (subvention totale / nombre total d’acquisitions par opération). Ce ratio est en diminution depuis 2003.
 
@@ -2202,7 +2154,6 @@ Pour le patrimoine écrit, 275 k€ sont consacrés aux Fonds régionaux d’acq
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: PLF 2006 Programme 175 : Patrimoines -->
 
 ## Projet annuel de performances :
 
@@ -2254,7 +2205,6 @@ Pour le patrimoine écrit, 275 k€ sont consacrés aux Fonds régionaux d’acq
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2006 Programme 175 : Patrimoines -->
 
 ### Présentation des principaux opérateurs
 
@@ -2291,7 +2241,6 @@ En 2004, le total des entrées dans les salles de lecture de l’ensemble des si
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: PLF 2006 Programme 175 : Patrimoines -->
 
 * en LFI 2005, dont 150 000 € de réserve parlementaire pour le plan pluriannuel de numérisation de la presse quotidienne nationale
 
@@ -2357,7 +2306,6 @@ Au sein de l'établissement, le musée national d'art moderne-centre de créatio
 Le département du développement culturel du Centre Pompidou a pour mission :
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2006 Programme 175 : Patrimoines -->
 
 -de participer, par  tous moyens, à l'enrichissement et à la diffusion de la réflexion sur les questions touchant à la société et à la culture contemporaines ;
 
@@ -2416,7 +2364,6 @@ Budget prévisionnel 2005
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: PLF 2006 Programme 175 : Patrimoines -->
 
 <!-- tableau id=p056-t102 pages=56 -->
 - **Titre** : Consolidation des emplois de l’opérateur
@@ -2463,7 +2410,6 @@ Cette démarche a été poursuivie : un nouveau contrat dit de performance, couv
 Le Louvre, y compris l’auditorium et le musée Delacroix, a accueilli 6,894 millions de visiteurs en 2004, dont 6,515 pour les collections permanentes et 0,261 pour les expositions temporaires du hall Napoléon. La fréquentation 2004 témoigne ainsi d’un dynamisme remarquable (+17% par rapport à l’année précédente) et confirme la place du Louvre parmi les établissements culturels les plus visités au monde.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2006 Programme 175 : Patrimoines -->
 
 <!-- tableau id=p057-t103 pages=57 -->
 - **Titre** : Financements de l’État
@@ -2521,7 +2467,6 @@ En 2006, 8 emplois (ETPT) seront créés pour le nouveau département des Arts d
 La finalisation du transfert du domaine des Tuileries pourra, par ailleurs, se traduire par la création d’un emploi (ETPT) supplémentaire.
 
 <!-- p. 58 -->
-<!-- entete-page: PLF 2006 Programme 175 : Patrimoines -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -2576,7 +2521,6 @@ Acquisition et enrichissement des collections publiques
 Acquisition et enrichissement des collections publiques
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2006 Programme 175 : Patrimoines -->
 
 <!-- tableau id=p059-t130 pages=59 -->
 - **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
@@ -2625,7 +2569,6 @@ L’action de soutien comprend  les crédits ne pouvant être directement inscri
 [^2]: 2 Les crédits correspondant à la rémunération des agents des directions autres que la direction de l’administration générale et qui exercent une fonction soutien sont affectés selon un principe majoritaire (exemple : rattachement du secrétariat général de la
 
 <!-- p. 60 -->
-<!-- entete-page: PLF 2006 Programme 175 : Patrimoines -->
 
 - des crédits d’action sociale, des frais de justice et de réparations civiles, des crédits de formation, des crédits informatiques, des crédits d’études, des crédits d’information et de communication, des crédits de fonctionnement et d’entretien de l’administration centrale, des DRAC et des SDAP, des crédits de fonctionnement des établissements constructeurs (Établissement de maîtrise d’ouvrage des travaux culturels et Service national des travaux), de crédits de travaux sur bâtiments administratifs.
 
@@ -2674,7 +2617,6 @@ Les actions du programme supportent en outre une partie des dépenses de communi
 Les actions du programme se voient ré-affecter une partie des crédits de fonctionnement et d’entretien de l’administration centrale et des DRAC au prorata des effectifs « administration centrale » et « DRAC (hors agents des fonctions supports) » de chacune de ces actions.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2006 Programme 175 : Patrimoines -->
 
 L’intégralité des dépenses de fonctionnement des SDAP est rattachée à l’action « Architecture ».
 
@@ -2689,14 +2631,12 @@ Les crédits de fonctionnement des établissements constructeurs sont ventilés 
 Le programme Patrimoines se voit ré-affecter 73 % des crédits de l’action « Fonctions soutien communes aux trois programmes » de la mission Culture (soit 29,2 % des crédits directs du programme), dont 39% au profit de l’action « Patrimoine monumental et archéologique » et 15% au profit de l’action « Architecture ». Ces résultats s’expliquent essentiellement par la ré-imputation sur ces actions des crédits de rémunération des personnels des services patrimoniaux des DRAC et par ceux des agents des SDAP.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2006 Programme 131 : Création -->
 
 # Programme 131 :
 
 # Création
 
 <!-- p. 64 -->
-<!-- entete-page: PLF 2006 Programme 131 : Création -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
@@ -2727,7 +2667,6 @@ Le programme Patrimoines se voit ré-affecter 73 % des crédits de l’action «
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2006 Programme 131 : Création -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -2756,7 +2695,6 @@ Le programme Patrimoines se voit ré-affecter 73 % des crédits de l’action «
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: PLF 2006 Programme 131 : Création -->
 
 <!-- tableau id=p066-t131 pages=66 -->
 - **Titre** : Présentation des crédits par titre et catégorie
@@ -2784,7 +2722,6 @@ Le programme Patrimoines se voit ré-affecter 73 % des crédits de l’action «
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2006 Programme 131 : Création -->
 
 #### Évaluation des dépenses fiscales3
 
@@ -2816,7 +2753,6 @@ Le programme Patrimoines se voit ré-affecter 73 % des crédits de l’action «
 [^3]: 3 Les dépenses fiscales sont décrites dans le tome II de l’annexe au projet de loi de finances intitulée « Évaluation des voies et moyens ». Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier et précisées dans le projet annuel de performances. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure, la lettre « ε »signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de cette annexe, mais figure en revanche dans le tome II de l’annexe « Évaluation des voies et moyens ».
 
 <!-- p. 68 -->
-<!-- entete-page: PLF 2006 Programme 131 : Création -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
@@ -2843,7 +2779,6 @@ Action n°03 (20,62%)
 Action n°04 (4,53%)
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2006 Programme 131 : Création -->
 
 ### Présentation du programme
 
@@ -2890,7 +2825,6 @@ Selon cette logique sectorielle, le programme se décompose de la façon suivant
 - Action 4 : Economie des professions et des industries culturelles.
 
 <!-- p. 70 -->
-<!-- entete-page: PLF 2006 Programme 131 : Création -->
 
 ### Présentation des actions
 
@@ -2939,7 +2873,6 @@ Dans le domaine des arts plastiques, l’action de l'Etat se structure autour de
 L’enrichissement du patrimoine public d’œuvres contemporaines se fait, d’une part à travers la politique d'acquisition du Fonds National d’Art Contemporain (70 000 œuvres acquises) et des Fonds Régionaux d’Art Contemporain (18 000 œuvres) auprès des galeries comme des artistes, et d’autre part par le développement d’une politique de commandes d’œuvres à travers les procédures de la commande publique et du 1% artistique (84 projets recensés fin 2004 pour le 1%).
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2006 Programme 131 : Création -->
 
 Expression d’une volonté politique d’enrichissement du patrimoine dans l’espace public, la commande publique est aussi la manifestation d’une volonté de l’État d’une mise à disposition des artistes d’un outil leur permettant de réaliser des projets dont l’ampleur, l’originalité et le caractère parfois expérimental nécessitent un soutien de la part de la collectivité. Le soutien à la création repose sur l’attribution de trois types d’aides individuelles aux artistes et sur des actions contribuant à leur professionnalisation. Il vise à encourager la plus grande diversité des formes d’expression, à soutenir la scène artistique émergeante et à accompagner les projets innovants notamment au travers des résidences d’artistes. Il s’opère en veillant à développer la qualité de l'environnement de travail, souvent précaire, des artistes. Ainsi, on peut constater que le nombre de cotisants à la Maison des Artistes a plus que doublé en 12 ans, on dénombre 20 473 artistes affiliés fin 2004 auxquels doivent être ajoutés 1 059 illustrateurs et 2 837 photographes affiliés à l’AGESSA (Association pour la Gestion de la Sécurité Sociale des Auteurs).
 
@@ -2978,7 +2911,6 @@ marchand (l'économie du livre) et non marchand (le service public des biblioth�
 C’est cependant de l’harmonie de ces relations interprofessionnelles que dépendent pour une large part à la fois la santé économique du secteur de l’édition, la vitalité de la création littéraire et le renouvellement du lectorat. En effet, l’objectif final visé est bien de favoriser, à travers un soutien à la diffusion du livre, la diversité artistique et éditoriale et de contribuer à l’élargissement de l’audience des livres.
 
 <!-- p. 72 -->
-<!-- entete-page: PLF 2006 Programme 131 : Création -->
 
 S’agissant de la diffusion publique des livres à travers le réseau de service public des bibliothèques, l’action du ministère de la culture et de la communication a pour but, à côté d’une dimension patrimoniale - cf. action Patrimoine écrit et documentaire du programme Patrimoines - de soutenir l’action des collectivités territoriales (essentiellement les communes et les départements), avec les bibliothèques municipales (environ 4 000 établissements) et les bibliothèques départementales de prêt (97 établissements) mais aussi celle de divers organismes associatifs œuvrant dans le domaine de la lecture. Le ministère peut intervenir de façon directe ou à travers ses établissements publics ; c’est le cas avec la Bibliothèque publique d’information (BPI) - bibliothèque de lecture publique de référence appelée à jouer un rôle de tête de réseau pour l’ensemble des bibliothèques publiques françaises. La BPI offre 2 000 places de lecture, 400 000 ouvrages en consultation ainsi que des services multimédias profondément renouvelés depuis sa réouverture en 2000. Son budget primitif 2004 s’est élevé à 7,5M€, sa subvention de fonctionnement (hors valorisation des personnels Etat affectés) était de 5,5M€. C’est le cas aussi avec l’action fédératrice du Centre national du livre (CNL) pour l’organisation de manifestations telles que « Lire en Fête », « Printemps des Poètes », « Festival international de la BD à Angoulême ». Pour l’essentiel cependant, le soutien à la lecture publique et à son développement passe par des aides aux collectivités territoriales et à des associations.
 
@@ -3005,7 +2937,6 @@ L’action de l’Etat en faveur des industries culturelles s’attache à l’e
 Le ministère de la culture œuvre à préserver et renforcer les équilibres économiques des chaînes de production en s’attachant à améliorer la situation de l’édition et de la distribution indépendantes du livre comme du disque et des films, notamment en région. Un accent particulier est mis sur le soutien aux secteurs de l’édition les plus exigeants sur le plan culturel mais dont la rentabilité économique est aléatoire ou ne peut intervenir que sur le long terme. Pour ce faire, le développement des librairies et des commerces de biens culturels est fondamental car il conditionne la diffusion d’une offre diversifiée et la possibilité du public d’y accéder. La politique d’aide à la librairie s’appuie sur le CNL, les DRAC et les subventions à l’Association pour le développement de librairie de création (ADELC). Elle s’est élevée à un total de 4M€ en 2004. L’Etat intervient à travers le Centre National du Livre dont les ressources proviennent de deux taxes (taxe sur la reprographie 16,227M€ et taxe sur l’édition 4,715M€ en 2004) et sont utilisées pour soutenir l’ensemble des acteurs de la chaîne du livre (aides aux auteurs, aides à l’édition - de la fabrication, la traduction à la publication et à la diffusion. Les aides du CNL en 2004 ont été réparties entre les éditeurs (34%), les bibliothèques et autres structures de diffusion (34%), les auteurs (13%), la vie littéraire (15%) et les librairies (4%). Par ailleurs un dispositif de soutien commun au ministère de la culture et de la communication et au ministère délégué aux PME et à l’artisanat permet, par l’intermédiaire du Fonds d’Intervention pour les Services, l’Artisanat et le Commerce (FISAC), de soutenir la création et l’aménagement de commerces ou de points de vente de biens culturels (disquaires, libraires, …).
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2006 Programme 131 : Création -->
 
 Le ministère de la culture favorise également l’exportation de livres par le biais du dispositif d’aides au transport de livres français. Ce dispositif est géré par la Centrale de l’édition et repose sur le principe de groupage des commandes des libraires étrangers en favorisant leurs conditions d’approvisionnement. Le ministère a contribué à hauteur de 1,3M€ à cette action dont ont bénéficié plus de 1500 libraires répartis à travers le monde. Plusieurs programmes de bonification de prix (programme pour la vente de livres universitaires en Afrique subsaharienne, programmes à l’Est de l’Europe, programme « poche » en Algérie) permettent, pour leur part, d’adapter les prix de vente de livres français à l’étranger au pouvoir d’achat des lecteurs locaux, et ainsi de garantir la promotion de la langue française. Cette action dans le domaine de l’exportation concerne aussi le disque puisque des moyens sont alloués à des structures collectives telles que le Bureau export de la musique et le Fonds pour la Création Musicale (FCM).
 
@@ -3038,7 +2969,6 @@ Dans les domaines de la création et de la production, les acteurs du programme 
 Mais cette diversité de l’offre culturelle serait vaine sans la rencontre du public. La fréquentation de lieux culturels subventionnés au cours d'une année reste minoritaire au sein de la population française de 15 ans et plus, mais elle varie très sensiblement selon les disciplines. D’après l’enquête sur les pratiques culturelles des français, entre 2% et 11% des français fréquentent chaque année des concerts ou spectacles d'opéra, entre 8% et 13% fréquentent des spectacles de danse, entre 13 et 16% fréquentent des spectacles de théâtre ou de cirque. Les spectacles de rue (entendus au sens large) toucheraient chaque année 29% de la population française de 15 ans et plus. Environ 31% de la population française de 15 ans et plus fréquentent les bibliothèques et 15% les galeries d’art et/ou différents lieux d’exposition en arts plastiques. Par son action, le ministère de la culture et de la communication favorise la diffusion des œuvres auprès du public le plus large. Au-delà de l’augmentation de la fréquentation des équipements culturels, le ministère porte une attention toute particulière au jeune public. L’initiation des plus jeunes aux arts de la scène et aux arts visuels est primordiale pour la fréquentation future des structures de création.
 
 <!-- p. 74 -->
-<!-- entete-page: PLF 2006 Programme 131 : Création -->
 
 Enfin le soutien à l’emploi et à la professionnalisation des secteurs de la création constitue un enjeu majeur de ce programme notamment dans le cadre des propositions pour l’avenir du spectacle vivant, suite à la crise du régime de l’intermittence.
 
@@ -3077,7 +3007,6 @@ L'Etat missionne contractuellement les grandes unités de production sur le main
 Dans la perspective du maintien de la diversité de l’offre culturelle, les dispositifs législatifs sur la régulation du marché du livre (loi sur le prix du livre notamment) constituent, aux côtés des aides à la publication du Centre National du Livre (CNL), les principaux leviers d’action de la DLL. En France, la production de nouveautés, en hausse depuis plusieurs années, s’est établie à 52 231 titres en 2004 (contre 44 145 en 2003). L’objectif est qu’au sein de ces nouveautés, la place des secteurs dits de vente lente (par opposition à la nouveauté en littérature, au secteur des guides pratiques, de la bande dessinée ou de la littérature jeunesse) demeure significative et traduise le dynamisme et la créativité du secteur de l'édition et sa capacité à maintenir une offre diversifiée.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2006 Programme 131 : Création -->
 
 <!-- tableau id=p075-t107 pages=75 -->
 - **Titre** : Indicateur n° 1 : Part des artistes ayant bénéficié pour la première fois de commandes, d’acquisitions et d’aides à la création par l’État.
@@ -3137,7 +3066,6 @@ Pour une meilleure lecture de la performance dans ce domaine, ce double indicate
 Le taux de sortie devra augmenter et le taux d’entrée se réduire. La réalité contrastée du taux d’équipes conventionnées dans les trois grandes disciplines (théâtre, musique et danse), ainsi que la politique volontaire d’extension du conventionnement des équipes, rendent toutefois encore nécessaire la supériorité du taux d’entrée sur le taux de sortie.
 
 <!-- p. 76 -->
-<!-- entete-page: PLF 2006 Programme 131 : Création -->
 
 <!-- tableau id=p076-t097 pages=76 -->
 - **Titre** : Indicateur n° 3 : Taux de la création par rapport au nombre de fauteuils mis en vente.
@@ -3184,7 +3112,6 @@ Le rapport charges fixes sur le budget total des établissements se dégrade ré
 L’action de l’Etat s’appuie également sur un effort volontariste des structures subventionnées en matière de résidence artistique (charte des engagements réciproques entre les équipes artistiques et les structures) dans tous les domaines de la création. D'une façon générale, les résidences peuvent être définies comme des actions qui conduisent des artistes ou des professionnels de la culture d'une part, et des structures culturelles d'autre part, à croiser pour un temps donné, leurs projets respectifs, dans l'objectif partagé d'une rencontre avec le public.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2006 Programme 131 : Création -->
 
 <!-- tableau id=p077-t097 pages=77 -->
 - **Titre** : Indicateur n° 1 : Recette moyenne par place offerte.
@@ -3248,7 +3175,6 @@ Le ministère de la culture et de la communication entend développer la fréque
 ###### L’évolution de la fréquentation mesure l’impact des établissements auprès du public, au croisement de leur ambition artistique, de leur rayonnement local et de leur politique tarifaire. Dans le domaine du spectacle vivant, sa progression doit être recherchée sans
 
 <!-- p. 78 -->
-<!-- entete-page: PLF 2006 Programme 131 : Création -->
 
 limiter toutefois la capacité des établissements à prendre des risques artistiques en matière de création contemporaine. Dans le secteur des arts plastiques, la fréquentation est d’ores et déjà significative en raison de la gratuité et de l’existence de services des publics dans la majorité des structures.
 
@@ -3293,7 +3219,6 @@ DLL : la fréquentation des bibliothèques par la population desservie est mesur
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2006 Programme 131 : Création -->
 
 ###### Précisions méthodologiques :
 
@@ -3356,7 +3281,6 @@ N2 = Nombre total de m² de bibliothèques construits ou aménagés hors équipe
 ###### Les données relatives aux exercices 2004 et 2005 ainsi que la cible seront disponibles dans le PAP annexé au PLF 2007
 
 <!-- p. 80 -->
-<!-- entete-page: PLF 2006 Programme 131 : Création -->
 
 ###### Objectif n° 4 (du point de vue du citoyen et du contribuable) : Diffuser davantage les oeuvres et les productions culturelles en France et à l’étranger.
 
@@ -3389,7 +3313,6 @@ N1/N2 en % où :
 N1 = Nombre de représentations des spectacles (dans ou en dehors de la région d’origine) hors ville siège (en France et à l’étranger) au cours de la saison étudiée par les structures labellisées ; N2 = Nombre total de représentations des spectacles offertes par les mêmes structures dans la saison considérée.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2006 Programme 131 : Création -->
 
 <!-- tableau id=p081-t097 pages=81 -->
 - **Titre** : Indicateur n° 2 : Efficacité du soutien à l’exportation des industries culturelles (livres et disques).
@@ -3434,7 +3357,6 @@ N1 = Masse salariale des artistes interprètes employés (hors directeur de l’
 N2 = Budget total des structures.
 
 <!-- p. 82 -->
-<!-- entete-page: PLF 2006 Programme 131 : Création -->
 
 Dans le PAP annexé au PLF 2007, les données seront disponibles pour tous les établissements publics de création et centres chorégraphiques nationaux ; la valeur cible sera adaptée en conséquence.
 
@@ -3470,7 +3392,6 @@ Sources des données : pour la DLL : enquête annuelle TN-Sofres sur les achats 
 Commerce culturel indépendant : tout ce qui ne relève pas des grandes surfaces spécialisées (GSS) et de la grande distribution (grande surface alimentaire). Pour les libraires, sont également exclus les clubs, la vente directe, les maisons de la presse et les points de vente spécialisés (solde et occasion). Pour les disquaires, ne sont pas comptabilisés dans les commerces indépendants, ceux qui vendent majoritairement des biens d’occasion.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2006 Programme 131 : Création -->
 
 <!-- tableau id=p083-t097 pages=83 -->
 - **Titre** : Indicateur n° 2 : Diversité des répertoires aidés dans les dispositifs d’aide à la production phonographique.
@@ -3513,7 +3434,6 @@ N1 = Nombre de projets aidés en n-3 et aboutis entre n-3 et n ;
 Un projet abouti est un projet qui débouche soit sur de nouveaux développements, soit sur une phase de production industrielle en année N+1, N+2 ou N+3. La valeur de l’indicateur devient significative en année N+2 et est stabilisée en année N+3.
 
 <!-- p. 84 -->
-<!-- entete-page: PLF 2006 Programme 131 : Création -->
 
 ## Projet annuel de performances :
 
@@ -3556,7 +3476,6 @@ La ventilation des crédits par catégorie d’emploi, telle que figurant au tab
 Le programme comprend 1 009 agents, soit 978 ETPT, dont 240 de catégorie A, 354 de catégorie B, 255 de catégorie C et 129 agents non titulaires.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2006 Programme 131 : Création -->
 
 Le coût moyen indiciaire et indemnitaire hors charges sociales d’un agent de la filière administrative est de 49 724  €.
 
@@ -3599,7 +3518,6 @@ Enfin, ces flux ne concernent pas les contractuels recrutés sur la base de l’
 Le GVT positif est estimé à 2,2% (le taux moyen du ministère a été utilisé pour tous les programmes), ce qui représente une progression de la masse salariale de 0,7 M€.
 
 <!-- p. 86 -->
-<!-- entete-page: PLF 2006 Programme 131 : Création -->
 
 ##### Éléments salariaux
 
@@ -3636,7 +3554,6 @@ Une enveloppe pour les mesures catégorielles de 0,15 M€ a été prévue pour 
 Pour 2006, un montant de 0,2 M€ est prévu au titre des prestations sociales hors famille, qui recouvrent notamment les indemnités de chômage, les congés de longue durée et les congés de fin d’activité.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2006 Programme 131 : Création -->
 
 ### Justification par action
 
@@ -3694,7 +3611,6 @@ La reprise de la salle Favart et des façades de l’Opéra comique a fait l’o
 Coût total prévisionnel du projet : 17,1 M€
 
 <!-- p. 88 -->
-<!-- entete-page: PLF 2006 Programme 131 : Création -->
 
 <!-- tableau id=p088-t091 pages=88 -->
 - **Titre** : Échéancier prévisionnel :
@@ -3731,7 +3647,6 @@ Certains projets artistiques,  institutions, compagnies, festivals, de portée n
 L’enveloppe des crédits centraux se monte à 49,1 M€ en AE=CP. 70 % de ces crédits sont répartis de la manière suivante :
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2006 Programme 131 : Création -->
 
 <!-- tableau id=p089-t078 pages=89 -->
 | Typologie des bénéficiaires | Nombre | Subvention moyenne | Montant Global |
@@ -3785,7 +3700,6 @@ Celle des crédits déconcentrés se monte à 254,4 M€ en AE et 264,5 M€ en 
 [^4]: 4 centre national des écritures du spectacle (lieu de recherche et de création pour les auteurs dramatiques) 5 Théâtre des Bouffes du Nord, Théâtre des Traiteaux de France, Théâtre du Soleil, Théâtre de l’Athénée, Théâtre de l’Est Parisien, Théâtre du Rond Point des Champs Elysées 6 écart-type 7 Festival lyrique d’Aix en Provence, Festival d’Avignon, Festival d’Automne 8 écart-type 9 Office national de diffusion artistique (ONDA)
 
 <!-- p. 90 -->
-<!-- entete-page: PLF 2006 Programme 131 : Création -->
 
 Les principales mesures pour l’année 2006 visent à renforcer en priorité le soutien aux équipes artistiques indépendantes (2,5 M€ en AE/CP), qu’il s’agisse des équipes dramatiques, des équipes chorégraphiques, ou de la poursuite de l’année des arts de la rue.
 
@@ -3835,7 +3749,6 @@ Le montant total des dépenses de fonctionnement est de 11 368 544 en AE et 11 5
 ##### DÉPENSES DE FONCTIONNEMENT COURANT
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2006 Programme 131 : Création -->
 
 Le total des dépenses de fonctionnement courant s’élève à 3 907 775 € en AE=CP.
 
@@ -3899,7 +3812,6 @@ Le total des dépenses d’investissement s’élève à 11 388 116 en AE et 13 
 [^10]: 10 nombre de pièces livrées au service commercial, magasin de blanc pour être décorées et aux attributions 11 nombre de pièces livrées ou vendues pour la diffusion 1 er et 2
 
 <!-- p. 92 -->
-<!-- entete-page: PLF 2006 Programme 131 : Création -->
 
 ##### GRANDS PROJETS D’INVESTISSEMENT
 
@@ -3946,7 +3858,6 @@ La politique d'intervention de la Délégation aux arts plastiques (DAP) se trad
 La DAP apporte également son soutien à la structuration des professions auprès des organismes représentatifs des artistes (structures “ ressources ”) et des autres professionnels du domaine (directeurs d'institutions, enseignants, médiateurs, critiques d'art, régisseurs, conservateurs, restaurateurs, diffuseurs) ; elle permet à l'ensemble de ces structures de jouer pleinement un rôle de relais d'information, de conseil et de formation.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2006 Programme 131 : Création -->
 
 <!-- tableau id=p093-t078 pages=93 -->
 | Typologie des bénéficiaires | Nombre | Subvention moyenne | Montant Global |
@@ -4014,7 +3925,6 @@ Les crédits déconcentrés atteignent pour 2006 un montant total de 3,7 M€ en
 Elle bénéficie à la Bibliothèque publique d’information (BPI), seul opérateur de cette action.
 
 <!-- p. 94 -->
-<!-- entete-page: PLF 2006 Programme 131 : Création -->
 
 ##### DÉPENSES D’INVESTISSEMENT
 
@@ -4070,7 +3980,6 @@ Le PLF prévoit de fusionner le concours particulier des bibliothèques municipa
 ###### Les dépenses d’investissement déconcentrées : 938 634 € en AE et 1 396 433 € en CP pour 2006
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2006 Programme 131 : Création -->
 
 Ces crédits concernent essentiellement deux projets : celui des actions de coopération régionale entre les bibliothèques, mises en œuvre par les grandes bibliothèques municipales (projet en cours d’expérimentation dans 8 DRAC) et celui du programme des médiathèques de proximité, les “ Ruches ”. Ce projet vise à renforcer le maillage territorial notamment dans les zones rurales et les quartiers urbains périphériques. Plus d’une centaine de municipalités ont manifesté leur intérêt par des délibérations voire l’engagement de projets (jury de concours d’architecture, démarrage de chantiers,…) pour ce programme.
 
@@ -4125,7 +4034,6 @@ Le total des transferts aux autres collectivités s’élève à 40 642 717 en A
 L’un des principaux dispositifs de cette action en faveur de l’économie du livre est le droit de prêt en bibliothèque. La loi relative à la rémunération au titre du prêt en bibliothèques et renforçant la protection sociale des auteurs met en place une rémunération des auteurs et des éditeurs pour le prêt de leurs livres en bibliothèque. Cette rémunération est alimentée par l’Etat sur la base d’un forfait par lecteur inscrit (1,5€  par usager et par an), et par les collectivités responsables des bibliothèques de prêt, sous la forme d’un versement de 6% du prix des livres achetés par ces dernières. En 2005, le montant de cette rémunération à redistribuer s’élève à 10,7 M€ = 7 167 756 inscrits en 2003 x 1,5 €.
 
 <!-- p. 96 -->
-<!-- entete-page: PLF 2006 Programme 131 : Création -->
 
 En matière de théâtre, l’un des principaux leviers d’action du ministère est assuré par le fonds de soutien au théâtre privé. Compte tenu des effets conjugués de la baisse de la fréquentation et de l’augmentation des coûts de production, il est à craindre que les théâtres privés, dont l'équilibre financier est plus fragile, renoncent à une politique de création pour se cantonner dans une fonction d'accueil. Dans ce contexte, le soutien de l'Etat contribue à maintenir la diversité et la qualité de l'offre théâtrale.
 
@@ -4163,7 +4071,6 @@ Enfin, des crédits déconcentrés s’élèvent à 8,9 M€ en AE=CP
 [^12]: 12 Les manifestations de l’action 2.4 sont le Salon du livre et la Fête du cinéma
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2006 Programme 131 : Création -->
 
 ## Projet annuel de performances :
 
@@ -4217,7 +4124,6 @@ Enfin, des crédits déconcentrés s’élèvent à 8,9 M€ en AE=CP
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: PLF 2006 Programme 131 : Création -->
 
 ### Présentation des principaux opérateurs
 
@@ -4264,7 +4170,6 @@ Les spectacles présentés au cours de la saison 2003/2004 ont rassemblé, toute
 .
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2006 Programme 131 : Création -->
 
 <!-- tableau id=p099-t103 pages=99 -->
 - **Titre** : Financements de l’État
@@ -4323,7 +4228,6 @@ Le nombre d’emplois indiqué correspond aux emplois permanents en équivalent 
 -Décret n°68-906 du 21 octobre 1968 modifié notamment par le décret n°2002-109 du 24 janvier 2002 portant statut du Théâtre national de Chaillot ;
 
 <!-- p. 100 -->
-<!-- entete-page: PLF 2006 Programme 131 : Création -->
 
 -Décret du 15 octobre 1812 modifié relatif à la surveillance, l'organisation, l'administration, la comptabilité, la police et la discipline du Théâtre-Français ; décret n°95-356 du 1er avril 1995 conférant à la Comédie-Française le statut d’établissement public à caractère industriel et commercial ;
 
@@ -4373,7 +4277,6 @@ La fréquentation des Théâtres nationaux de la saison 2003-2004 s’est établ
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2006 Programme 131 : Création -->
 
 #### Budget prévisionnel 2005
 
@@ -4432,7 +4335,6 @@ Le projet artistique de la salle Pleyel repose sur trois activités :
 -l’ouverture à d’autres concerts organisés par des opérateurs privés ;
 
 <!-- p. 102 -->
-<!-- entete-page: PLF 2006 Programme 131 : Création -->
 
 -l’organisation, enfin, d’activités culturelles diversifiées, proposant notamment au public de proximité un minimum de rendez-vous qui accompagneraient les concerts dans la grande salle, notamment en journée (foyer, mini concerts et rencontres à l’heure du déjeuner…).
 
@@ -4495,7 +4397,6 @@ La subvention de l’État s’entend en excluant le financement de la médiath�
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2006 Programme 131 : Création -->
 
 Le nombre d’emplois indiqué correspond aux emplois permanents en équivalent temps plein.
 
@@ -4552,7 +4453,6 @@ L’Établissement public du parc et de la grande halle de la Villette est ratta
 En 2004, la fréquentation des espaces gérés par l’EPPGHV s’est établie à plus de 4 millions de visiteurs dont 3,3 millions de visiteurs estimés pour les espaces de plein air, 500 117 visiteurs ou spectateurs pour les manifestations culturelles et 213 122 pour les manifestations commerciales.
 
 <!-- p. 104 -->
-<!-- entete-page: PLF 2006 Programme 131 : Création -->
 
 <!-- tableau id=p104-t131 pages=104 -->
 - **Titre** : Financements de l’État
@@ -4617,7 +4517,6 @@ Les missions principales du Centre national de la cinématographie sont :
 -soutenir l’économie du cinéma, de l’audiovisuel et du multimédia par l’attribution d’aides à la production (de films et de programmes audiovisuels destinés à l’ensemble des réseaux télévisuels), à la distribution de films, à la création et à la modernisation des salles, aux industries techniques, à la promotion des films et des programmes audiovisuels tant en France qu’à l’étranger, à l’édition de vidéogrammes et à l’innovation technologique ;
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2006 Programme 131 : Création -->
 
 -assurer la réglementation du secteur de l’industrie cinématographique et de l’industrie des programmes audiovisuels ;
 
@@ -4671,7 +4570,6 @@ Pour l’action 1.6 « patrimoine cinématographique », les dotations et transf
 Les moyens de fonctionnement du CNC sont retracés dans l’action 2.4 « économie des professions et industries culturelles », au titre des charges de mission de service public.
 
 <!-- p. 106 -->
-<!-- entete-page: PLF 2006 Programme 131 : Création -->
 
 Les transferts et dotation des actions 2.4 « économie des professions et industries culturelles », 3-2 « soutien à l’éducation artistique et culturelle », et action 3.6 « action culturelle internationale » correspondent à des programmes spécifiques gérés directement par le CNC ou pour lesquels il verse des subventions à d’autres acteurs.
 
@@ -4715,7 +4613,6 @@ Le montant de la subvention de l’État correspond aux subventions inscrites au
 Le nombre d’emplois indiqué correspond aux emplois permanents en équivalent temps plein.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2006 Programme 131 : Création -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -4754,7 +4651,6 @@ Soutien à la création, à la production, à la diffusion et à la valorisation
 Économie des professions et des industries culturelles
 
 <!-- p. 108 -->
-<!-- entete-page: PLF 2006 Programme 131 : Création -->
 
 <!-- tableau id=p108-t136 pages=108 -->
 - **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
@@ -4802,7 +4698,6 @@ Le choix d’imputation de l’ensemble des agents des DRAC sur l’action « Fo
 [^13]: 13 Les crédits correspondant à la rémunération des agents des directions autres que la direction de l’administration générale et qui exercent une fonction soutien sont affectés selon un principe majoritaire (exemple : rattachement du secrétariat général de la direction de la musique, de la danse, du théâtre et des spectacles à l’action « Soutien à la création, à la production et à la diffusion du spectacle vivant»).
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2006 Programme 131 : Création -->
 
 En revanche, une clé de répartition fondée sur les effectifs directs par action est utilisée pour la ventilation des crédits de rémunération des agents exerçant une véritable fonction soutien au sein du ministère (personnels de la direction de l’administration générale, des « secrétariats généraux » des DRAC , de l’inspection générale de l’administration des affaires culturelles, du département de l’information et de la communication, du contrôle financier central, du cabinet ministériel et du Service national des travaux).
 
@@ -4851,14 +4746,12 @@ Les crédits de fonctionnement des établissements constructeurs sont ventilés 
 Le programme Création se voit ré-affecter 15% des crédits de l’action « Fonctions soutien communes aux trois programme» de la mission Culture. Les crédits indirects ré-imputés représentent 6,25 % des crédits directs du programme.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2006 Programme 224 : Transmission des savoirs et démocratisation de la culture -->
 
 # Programme 224 :
 
 # Transmission des savoirs et démocratisation de la culture
 
 <!-- p. 112 -->
-<!-- entete-page: PLF 2006 Programme 224 : Transmission des savoirs et démocratisation de la culture -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
@@ -4895,7 +4788,6 @@ Le programme Création se voit ré-affecter 15% des crédits de l’action « Fo
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2006 Programme 224 : Transmission des savoirs et démocratisation de la culture -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -4930,7 +4822,6 @@ Le programme Création se voit ré-affecter 15% des crédits de l’action « Fo
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: PLF 2006 Programme 224 : Transmission des savoirs et démocratisation de la culture -->
 
 <!-- tableau id=p114-t131 pages=114 -->
 - **Titre** : Présentation des crédits par titre et catégorie
@@ -4960,7 +4851,6 @@ Le programme Création se voit ré-affecter 15% des crédits de l’action « Fo
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2006 Programme 224 : Transmission des savoirs et démocratisation de la culture -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
@@ -4996,7 +4886,6 @@ Action n°06 (2,30%)
 Action n°07 (44,51%)
 
 <!-- p. 116 -->
-<!-- entete-page: PLF 2006 Programme 224 : Transmission des savoirs et démocratisation de la culture -->
 
 ### Présentation du programme
 
@@ -5055,7 +4944,6 @@ Le programme se décompose en 7 actions :
 - Action 7 : fonctions de soutien.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2006 Programme 224 : Transmission des savoirs et démocratisation de la culture -->
 
 ### Présentation des actions
 
@@ -5084,7 +4972,6 @@ L'éducation artistique et culturelle est une composante essentielle de la forma
 L’objectif du ministère est de toucher un nombre toujours croissant de jeunes d’âge scolaire, grâce notamment à des actions d’initiation de grande qualité. A cette fin, le ministère de la culture et de la communication met en place une politique volontariste : chaque structure culturelle, dès lors qu’elle est financée par le ministère, doit avoir une action éducative. Cette action se traduit par l’ouverture aux publics d’enfants et de jeunes pendant et en dehors du temps scolaire et par l’intégration de programmations « jeune public ». Cela implique la mise en œuvre de projets en partenariat avec les écoles, les établissements scolaires et les autres structures, notamment de proximité, ayant une mission éducative. Sont concernées les institutions subventionnées par le ministère pour leur activité de création, de diffusion artistique et culturelle et de valorisation des patrimoines. Dans le cadre de cette action, il s’agit notamment de renforcer la mission éducative des structures culturelles. Il s’agit également de suivre et évaluer les différents dispositifs et programmes de sensibilisation qui s'élaborent principalement avec le ministère chargé de l'éducation nationale mais aussi avec les ministères chargés de la jeunesse et de l'agriculture ainsi qu'avec les collectivités locales. Parmi celles-ci, les départements s'affirment de plus en plus comme des partenaires majeurs (19 conventions généralistes et 15 conventions thématiques conclues avec les départements en 2004). Mais l'action en faveur de l’éducation artistique et culturelle consiste également :
 
 <!-- p. 118 -->
-<!-- entete-page: PLF 2006 Programme 224 : Transmission des savoirs et démocratisation de la culture -->
 
 -à suivre et évaluer les protocoles interministériels et les différents modes de  conventionnement avec les collectivités locales,
 
@@ -5115,7 +5002,6 @@ Le ministère développe un programme de numérisation des ressources culturelle
 Dans un même souci de diversification des publics, des conventions sont signées avec des structures associatives telles que les fédérations d'éducation populaire pour développer les pratiques en amateur, développer des actions en milieu rural et faciliter l'accès de tous à la culture.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2006 Programme 224 : Transmission des savoirs et démocratisation de la culture -->
 
 Au moment où la diversification des modes d’accès à la culture apparaît comme une des mutations majeures des dernières décennies, il devient nécessaire de prendre en compte la diversité des pratiques culturelles : pratiques en amateur, élargissement du champ d'intervention au-delà des thèmes traditionnels couverts par les politiques culturelles sectorielles, accès à la culture grâce aux nouvelles technologies. L'action du ministère de la culture et de la communication en faveur des pratiques artistiques des amateurs s'attache à contribuer à offrir un encadrement formé et à veiller à l’équilibre, sur le territoire, des ressources et des services contribuant à l'épanouissement et au renouvellement de ces pratiques. Dans cette perspective, les DRAC doivent poursuivre, en relation étroite avec les collectivités territoriales et les autres départements ministériels (le ministère de la Jeunesse et des Sports en particulier), l'observation de ces pratiques, veiller à l’accès des praticiens amateurs aux champs artistiques et  compléter la cartographie des lieux ressources dans les domaines artistiques et culturels et les zones géographiques qui ne sont pas encore couverts.
 
@@ -5136,7 +5022,6 @@ A ce titre, le ministère s’est, dès 2005, engagé très activement dans les 
 En matière d’accueil des professionnels de la culture étrangers, il développera des programmes proposant des stages de longue durée dans les établissements publics culturels ou des stages courts. Ces programmes sont notamment axés sur les industries culturelles, et prioritairement vers les pays entrants dans l’Union Européenne, afin de constituer des réseaux susceptibles de contribuer à l’influence des conceptions françaises de la culture, et de la culture française à l’étranger.
 
 <!-- p. 120 -->
-<!-- entete-page: PLF 2006 Programme 224 : Transmission des savoirs et démocratisation de la culture -->
 
 ##### Action n° 07 : Fonctions soutien communes aux trois programmes
 
@@ -5191,7 +5076,6 @@ Un schéma directeur de la qualité identifie les actions à conduire pour amél
 Renforcement de l’évaluation et de l’analyse prospective et statistique Les études sociologiques, économiques, statistiques, etc. dans les domaines de la culture contribuent à la formation des politiques publiques, à l’aide à la décision et à l’amélioration des connaissances. Les études concernent tous les domaines et s’appuient sur la recherche ainsi que sur des compétences spécifiques en matière statistique par délégation de l’Insee, le ministère disposant d’un SSM (service statistique ministériel). Elles sont menées en étroite collaboration avec la communauté scientifique (universités, CNRS, …) et les principales institutions nationales (INSEE, INED…), internationales (EUROSTAT,…) ou bien par une mobilisation de compétences externes.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2006 Programme 224 : Transmission des savoirs et démocratisation de la culture -->
 
 ##### Objectifs et indicateurs
 
@@ -5232,7 +5116,6 @@ En matière d’accès à la culture, un plan de relance de l’éducation artis
 En matière de préservation et de promotion de la diversité culturelle, le ministère est très engagé dans les négociations européennes et internationales visant à reconnaître le caractère spécifique des biens et services culturels, et à garantir le droit des Etats et des collectivités publiques à poursuivre des politiques de soutien à l’expression de leur culture, en particulier dans le domaine des industries culturelles.
 
 <!-- p. 122 -->
-<!-- entete-page: PLF 2006 Programme 224 : Transmission des savoirs et démocratisation de la culture -->
 
 La concertation avec nos partenaires européens et la Commission européenne en vue de faire reconnaître toute sa place à la culture au sein de l’Union et donner un nouvel élan à la construction d’une Europe de la culture fondée sur la diversité des cultures qui la constituent, est un vecteur privilégié de cette politique.
 
@@ -5268,7 +5151,6 @@ En ce qui concerne les écoles d’architecture notamment, mais également les �
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2006 Programme 224 : Transmission des savoirs et démocratisation de la culture -->
 
 Précisions méthodologiques : pour les écoles d’architecture, le chiffre indiqué correspond aux personnes exerçant une activité de maîtrise d'œuvre architecturale (d’autres activités architecturales seront prises en compte ultérieurement, lorsque les données seront disponibles).
 
@@ -5307,7 +5189,6 @@ Le dénominateur décompte le nombre d'enfants et de jeunes scolarisés dans les
 Cet indicateur est fondé sur la seule prise en compte du nombre d'enfants, dont certains (en petit nombre) bénéficient d'actions lourdes (options, classes culturelles, ateliers…) et dont d'autres (plus nombreux) d'actions plus légères de sensibilisation (écoles, collèges et lycéens au cinéma par exemple). L’interprétation permise est donc qu’environ 12% des enfants et des jeunes scolarisés dans les établissements scolaires publics et privés sous contrat en France ont bénéficié d'une action éducative artistique et culturelle de quelque nature que ce soit.
 
 <!-- p. 124 -->
-<!-- entete-page: PLF 2006 Programme 224 : Transmission des savoirs et démocratisation de la culture -->
 
 Sources des données : l’outil de collecte et d’analyse OPUS permet progressivement de remonter les informations des DRAC. Un dispositif de collecte des informations doit être mis en place auprès des structures détentrices des données élémentaires : Rectorats, DRJS.
 
@@ -5358,7 +5239,6 @@ On entend par « pôle  ressource » dans une discipline artistique donnée, un 
 ###### Offre de pratiques
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2006 Programme 224 : Transmission des savoirs et démocratisation de la culture -->
 
 ###### Mise à disposition de lieux de travail et de répétition pour des groupes autonomes
 
@@ -5402,7 +5282,6 @@ Il est à noter que les établissements labellisés (hors CMN) sont le Louvre, l
 Pour le CMN, n’ont pas été pris en compte : le Haut-Koenigsbourg bien qu‘ayant un dispositif d’accueil (la propriété de ce monument sera transférée au Conseil général du Bas-Rhin dans le cadre des mesures de décentralisation), Chaumont (la propriété de Chaumont sera transférée au Conseil régional du Centre) ou Chambord (en cours de transformation en établissement public).
 
 <!-- p. 126 -->
-<!-- entete-page: PLF 2006 Programme 224 : Transmission des savoirs et démocratisation de la culture -->
 
 Les sites du CMN bénéficiant du label Tourisme / Handicap sont  Aigues-Mortes, Saint-Denis, le Panthéon, la Chapelle expiatoire et l’Arc de Triomphe, et représentent, en 2004, 3% des sites CMN. Au-delà, 38 sites du CMN ont adapté leur offre culturelle aux publics handicapés.
 
@@ -5447,7 +5326,6 @@ L’application OPUS du ministère de la Culture et de la Communication permet l
 Les crédits concernés sont regroupés dans le titre 6. La remontée de ces données suppose au préalable d’une part une définition précise des zones urbaines et rurales sensibles et d’autre part le fléchage des crédits, en cours d’organisation dans les services déconcentrés.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2006 Programme 224 : Transmission des savoirs et démocratisation de la culture -->
 
 Les chiffres obtenus se répartissent de part et d’autre de 1, ainsi, un résultat supérieur à 1 montre que l’effort fait en direction des zones prioritaires est plus important que l’effort général, en revanche, un résultat inférieur à 1 dénotera que l’effort en direction des zones prioritaires est moins important que l’effort moyen en la matière sur l’ensemble du territoire. Autrement dit, pour 1 EUR investi sur l’ensemble du territoire, 0,25 EUR sera investi dans les ZUS et les ZRS.
 
@@ -5485,7 +5363,6 @@ Le périmètre recouvre cette année tous les établissements publics d’enseig
 S’agissant des artistes et des professionnels, la construction d’une base de données a été engagée fin 2004 et devrait pouvoir être exploitable dès novembre 2005.
 
 <!-- p. 128 -->
-<!-- entete-page: PLF 2006 Programme 224 : Transmission des savoirs et démocratisation de la culture -->
 
 Sources des données : base de données partagées entre les directions concernées en cours de construction ; remontée d’information des établissements publics à leurs Directions de tutelle ; Département des études, des statistiques et de la prospective du ministère.
 
@@ -5527,7 +5404,6 @@ L’effectif global utilisé pour le calcul est le réel au 30 septembre 2004. I
 Sources des données : sous-direction du personnel et des affaires sociales du ministère.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2006 Programme 224 : Transmission des savoirs et démocratisation de la culture -->
 
 ## Projet annuel de performances :
 
@@ -5571,7 +5447,6 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 La ventilation des crédits par catégorie d’emploi, telle que figurant au tableau ci-dessus, inclut les dépenses correspondant aux prestations sociales et allocations diverses.
 
 <!-- p. 130 -->
-<!-- entete-page: PLF 2006 Programme 224 : Transmission des savoirs et démocratisation de la culture -->
 
 Le programme comprend 8 671 agents, soit 8 404 ETPT, dont 3 102 de catégorie A, 1 200 de catégorie B, 3 531 de catégorie C et 572 agents non titulaires.
 
@@ -5612,7 +5487,6 @@ Enfin, ces flux ne concernent pas les contractuels recrutés sur la base de l’
 133 entrées sont prévues pour la filière scientifique, à la date moyenne du 1er juillet. Le coût moyen indiciaire et indemnitaire hors charges sociales des entrants est de 29 462 €.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2006 Programme 224 : Transmission des savoirs et démocratisation de la culture -->
 
 ##### AUTRES EFFETS DE STRUCTURE
 
@@ -5657,7 +5531,6 @@ Les régimes indemnitaires des personnels du ministère seront revalorisés, aus
 Les mesures décrites ci-dessus s’appliqueront transversalement à l’ensemble des programmes. Toutefois, le montant indiqué de 1,3 M€ ne concerne que le programme 224 « Transmission des savoirs et démocratisation de la culture ».
 
 <!-- p. 132 -->
-<!-- entete-page: PLF 2006 Programme 224 : Transmission des savoirs et démocratisation de la culture -->
 
 <!-- tableau id=p132-t122 pages=132 -->
 - **Titre** : Effectifs et activité des services
@@ -5704,7 +5577,6 @@ Pour 2006, un montant global de 4 M€ est prévu au titre des prestations socia
 Le total des subventions pour charge de service public s’élève à 129 079 320 € en AE et 130 543 264 € en CP.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2006 Programme 224 : Transmission des savoirs et démocratisation de la culture -->
 
 <!-- tableau id=p133-t078 pages=133 -->
 |  | AE en M€ | CP en M€ |
@@ -5777,7 +5649,6 @@ Il s’agit de la reconstruction de l’école d’architecture en centre ville.
 Le coût global de ce projet, qui doit s'achever en juin 2007, est de 26,8 M€, dont 21,5 M€ en AE et CP sont à la charge du ministère de la culture et de la communication. Le solde est pris en charge par les collectivités locales.
 
 <!-- p. 134 -->
-<!-- entete-page: PLF 2006 Programme 224 : Transmission des savoirs et démocratisation de la culture -->
 
 Coût total prévisionnel du projet (part MCC) : 21,5 M€.
 
@@ -5850,7 +5721,6 @@ Les transferts aux ménages représentent 13 021 180 € en AE=CP. Il s’agit d
 ##### TRANSFERTS AUX AUTRES COLLECTIVITÉS
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2006 Programme 224 : Transmission des savoirs et démocratisation de la culture -->
 
 Les transferts aux autres collectivités s’élèvent à 54 118 423 € en AE et 53 754 543 € en CP.
 
@@ -5909,7 +5779,6 @@ En 2006, l’action3.1 bénéficiera dans le domaine du spectacle vivant d’une
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: PLF 2006 Programme 224 : Transmission des savoirs et démocratisation de la culture -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -5952,7 +5821,6 @@ L’action du ministère de la culture en matière d’éducation artistique pas
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2006 Programme 224 : Transmission des savoirs et démocratisation de la culture -->
 
 <!-- tableau id=p137-t091 pages=137 -->
 - **Titre** : Quelques ratios sur les crédits d’intervention :
@@ -6013,7 +5881,6 @@ Ces subventions ont vocation à être décentralisées aux régions et aux dépa
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: PLF 2006 Programme 224 : Transmission des savoirs et démocratisation de la culture -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -6066,7 +5933,6 @@ Les crédits d’intervention en faveur des publics financent plusieurs types d�
 - une action de recherche sur les pratiques culturelles qui passe par exemple par des aides au développement des nouvelles technologies et le financement des plans de numérisation.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2006 Programme 224 : Transmission des savoirs et démocratisation de la culture -->
 
 <!-- tableau id=p139-t078 pages=139 -->
 |  | Nombre de bénéficiaires | Coût moyen | Montant global en € |
@@ -6124,7 +5990,6 @@ En proportion, la part des crédits réservés à cette action est très variabl
 Dans ce domaine le ministère mène deux types de politiques, en lien avec les collectivités territoriales  :
 
 <!-- p. 140 -->
-<!-- entete-page: PLF 2006 Programme 224 : Transmission des savoirs et démocratisation de la culture -->
 
 -une politique en faveur d'une meilleure connaissance des territoires (par des démarches d'observation : enquêtes, études, cartographies sur les pratiques, l'action des structures culturelles, les publics, les financements, l'emploi ….) en vue d'une action mieux concertée et coordonnée des acteurs publics ;
 
@@ -6174,7 +6039,6 @@ Les territoires d'outre-mer bénéficient d'un appui particulier à hauteur de 0
 Les crédits de fonctionnement de cette action s’élèvent à 70.000 euros en AP et CP. Il s’agit de subventions pour charges de service public, versées notamment à la BnF (60.000 €) pour son action internationale.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2006 Programme 224 : Transmission des savoirs et démocratisation de la culture -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -6231,7 +6095,6 @@ Les dépenses de fonctionnement s’élèvent à 77 632 361 € en AE=CP.
 Le total de la subvention pour charge de service public de l’EMOC s’élève à 9 133 995 € en AE=CP.
 
 <!-- p. 142 -->
-<!-- entete-page: PLF 2006 Programme 224 : Transmission des savoirs et démocratisation de la culture -->
 
 ##### DÉPENSES DE FONCTIONNEMENT COURANT
 
@@ -6298,7 +6161,6 @@ En 2005, le coût total de la formation s’est élevé à 2960 196 € pour 2 7
 En 2006, ces crédits sont en reconduction.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2006 Programme 224 : Transmission des savoirs et démocratisation de la culture -->
 
 Les crédits d’action sociale s’élèvent à 3,4 M€ en AE et CP en 2006
 
@@ -6359,7 +6221,6 @@ En CP:
 -895.676€ pour les travaux d’aménagement effectués sur le Palais Royal
 
 <!-- p. 144 -->
-<!-- entete-page: PLF 2006 Programme 224 : Transmission des savoirs et démocratisation de la culture -->
 
 Par ailleurs, 4 M€ en AE et 8 518 877 € en CP sont destinés aux investissements dans les DRAC.
 
@@ -6387,7 +6248,6 @@ Par ailleurs 1,9M€ en AE et 2,4 M€ en CP sont affectés aux opérations de c
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2006 Programme 224 : Transmission des savoirs et démocratisation de la culture -->
 
 ## Projet annuel de performances :
 
@@ -6435,7 +6295,6 @@ Par ailleurs 1,9M€ en AE et 2,4 M€ en CP sont affectés aux opérations de c
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: PLF 2006 Programme 224 : Transmission des savoirs et démocratisation de la culture -->
 
 ### Présentation des principaux opérateurs
 
@@ -6483,7 +6342,6 @@ Comme les autres établissements publics du ministère, les CNSMD devront établ
 Les transferts ou dotations correspondent aux bourses des étudiants.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2006 Programme 224 : Transmission des savoirs et démocratisation de la culture -->
 
 <!-- tableau id=p147-t113 pages=147 -->
 - **Titre** : Budget prévisionnel 2005
@@ -6548,7 +6406,6 @@ Les 10 Écoles nationales supérieures d’art et de design sont des établissem
 L'École nationale supérieure des beaux-arts (ENSBA) concourt en outre à l'approfondissement et au progrès de l'histoire des arts plastiques et de l'architecture, ainsi que des connaissances relatives à la création dans les mêmes domaines. Elle assure la conservation, l'enrichissement et la présentation de ses collections ainsi que l'organisation d'expositions, de colloques et de toutes manifestations entrant dans le cadre de ses activités.
 
 <!-- p. 148 -->
-<!-- entete-page: PLF 2006 Programme 224 : Transmission des savoirs et démocratisation de la culture -->
 
 L'École nationale supérieure des arts décoratifs (ENSAD) a pour mission la formation artistique, scientifique et technique de créateurs aptes à concevoir et développer toute réalisation dans les diverses disciplines des arts décoratifs, et la conduite et la valorisation de recherches dans ces disciplines.
 
@@ -6598,7 +6455,6 @@ Au-delà des 10 Écoles nationales supérieures d’art et de design, on dénomb
 Les transferts ou dotations représentent les bourses aux étudiants.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2006 Programme 224 : Transmission des savoirs et démocratisation de la culture -->
 
 <!-- tableau id=p149-t113 pages=149 -->
 - **Titre** : Budget prévisionnel 2005
@@ -6673,7 +6529,6 @@ Les études d’architecture sont désormais, dans le cadre de l’harmonisation
 - Un premier cycle d’études générales d’une durée de 3 ans conduisant au diplôme d’études en architecture conférant le grade de licence ;
 
 <!-- p. 150 -->
-<!-- entete-page: PLF 2006 Programme 224 : Transmission des savoirs et démocratisation de la culture -->
 
 - Un deuxième cycle d’études générales d’une durée de
 
@@ -6721,7 +6576,6 @@ Comme les autres établissements publics du ministère, les Écoles d’architec
 Les transferts ou dotations concernent les bourses sociales aux étudiants. La répartition fine des subventions pour le financement de ces bourses s’effectue une fois le nombre de boursiers connu dans chaque école.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2006 Programme 224 : Transmission des savoirs et démocratisation de la culture -->
 
 #### Budget prévisionnel 2005
 
@@ -6761,7 +6615,6 @@ La différence entre les subventions de l’État inscrites dans les budgets pri
 Le nombre d’emplois indiqué correspond aux emplois permanents en équivalent temps plein.
 
 <!-- p. 152 -->
-<!-- entete-page: PLF 2006 Programme 224 : Transmission des savoirs et démocratisation de la culture -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -6822,7 +6675,6 @@ Fonctions soutien communes aux trois programmes
 Fonctions soutien communes aux trois programmes
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2006 Programme 224 : Transmission des savoirs et démocratisation de la culture -->
 
 <!-- tableau id=p153-t136 pages=153 -->
 - **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
@@ -6864,7 +6716,6 @@ L’action de soutien comprend  les crédits ne pouvant être directement inscri
 [^14]: 14 Les crédits correspondant à la rémunération des agents des directions autres que la direction de l’administration générale et qui exercent une fonction soutien sont affectés selon un principe majoritaire (exemple : rattachement du secrétariat général de la direction du développement et des affaires internationales à l’action « Soutien à l’éducation artistique »).
 
 <!-- p. 154 -->
-<!-- entete-page: PLF 2006 Programme 224 : Transmission des savoirs et démocratisation de la culture -->
 
 Pour permettre la mesure du coût global des politiques du programme incluant, non seulement le coût direct, mais également le coût « administratif » de leur mise en œuvre, les crédits inscrits sur l’action « Fonctions soutien communes aux trois programmes » de la mission Culture sont réintroduits dans les actions de politique selon une méthodologie dépendant de la nature des crédits à ventiler.
 

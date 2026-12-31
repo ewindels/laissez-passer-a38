@@ -306,7 +306,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 # Présentation générale
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Opérateurs de l’État Notion d'opérateur de l’État PLF 2024 -->
 
 ## Notion d'opérateur de l’État
 
@@ -331,7 +330,6 @@ La notion d’opérateur de l’État structure le cadre de gouvernance budgéta
 - un contrôle direct par l’État qui ne se limite pas à un contrôle budgétaire ou économique et financier mais doit relever de l’exercice d’une tutelle ayant capacité à orienter les décisions stratégiques, que cette faculté s’accompagne ou non de la participation au conseil d’administration.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2024 Notion d'opérateur de l’État Opérateurs de l’État 13 -->
 
 #### Il est également possible de qualifier d’opérateur de l’État un organisme ne répondant pas à tous les critères ci-dessus, mais considéré comme porteur d’enjeux importants pour l’État. Ainsi, d’autres critères peuvent être pris en compte, tels que :
 
@@ -364,7 +362,6 @@ Une information dédiée sur les opérateurs de l’État est fournie au Parleme
 - les emplois des opérateurs présentés dans deux tableaux : un tableau de synthèse au niveau du programme et un tableau identifiant les emplois de chaque opérateur au sein du programme concerné. Ces tableaux distinguent clairement les emplois rémunérés par le programme (qui entrent dans le plafond d’emplois de l’État) et les emplois rémunérés par les opérateurs.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Opérateurs de l’État Notion d'opérateur de l’État PLF 2024 -->
 
 #### NOTIONS D'ODAC ET D'ORGANISME
 
@@ -379,7 +376,6 @@ Si les notions d’opérateur de l’État et d’ODAC sont proches, tous les op
 Le décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique (« décret GBCP ») a créé la notion d’ « organismes ». Entités relevant du champ d’application des titres I et III de ce décret, les « organismes » ont été l’objet d’une refonte de leur régime budgétaire et comptable, avec pour objectif de garantir une meilleure maîtrise de leurs dépenses et la modernisation de leur gestion. Le champ du décret GBCP est adossé à la notion d’APU, mettant ainsi en œuvre les principes de régularité et de sincérité des comptes des APU posé à l’article 47-2 de la Constitution et permettant la mise en œuvre de la stratégie pluriannuelle des finances publiques portant sur ce même périmètre.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2024 Paysage des opérateurs de l’État Opérateurs de l’État 15 -->
 
 ## Paysage des opérateurs de l’État
 
@@ -412,7 +408,6 @@ En 2024, le périmètre des opérateurs de l’État s’établit à 438 entité
 Le champ des opérateurs se caractérise par une diversité de statuts juridiques. Le statut d’une entité ne constitue pas un critère de qualification pour intégrer le périmètre des opérateurs de l’État et le périmètre actuel comporte neuf statuts juridiques différents qui se répartissent de la manière suivante :
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Opérateurs de l’État Paysage des opérateurs de l’État PLF 2024 -->
 
 Sources : PAP 2024.
 
@@ -450,7 +445,6 @@ Le champ des opérateurs se caractérise par une grande hétérogénéité quant
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2024 Paysage des opérateurs de l’État Opérateurs de l’État 17 -->
 
 #### UNE DIVERSITÉ QUANT AU POIDS DES SUBVENTIONS DE L’ÉTAT
 
@@ -474,7 +468,6 @@ Le champ des opérateurs se caractérise par une grande hétérogénéité quant
 Le champ des opérateurs de l’État se caractérise également par une grande variété de politiques publiques mises en œuvre, couvrant la quasi-totalité du périmètre d’intervention de l’État. Les 438 opérateurs de l’État du PLF 2024 sont rattachés à 56 programmes relevant de 25 missions différentes du budget général.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Opérateurs de l’État Paysage des opérateurs de l’État PLF 2024 -->
 
 #### Certaines politiques publiques sont exclusivement mises en œuvre par des opérateurs
 
@@ -522,7 +515,6 @@ Source : PAP 2024 (somme des CP issus du tableau « Récapitulation des crédi
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Opérateurs de l’État Paysage des opérateurs de l’État PLF 2024 -->
 
 #### DES FINANCEMENTS RÉVÉLATEURS DE LA DIVERSITÉ DES MISSIONS DES OPÉRATEURS
 
@@ -552,7 +544,6 @@ La diversité des missions confiées aux opérateurs est illustrée par la multi
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2024 Démarches de rationalisation du paysage des opérateurs Opérateurs de l’État 21 -->
 
 ## Démarches de rationalisation du paysage des opérateurs
 
@@ -573,7 +564,6 @@ Enfin, la création de l’établissement public chargé de la conservation et d
 En PLF 2024, le nombre d’opérateurs reste stable à 438 opérateurs. Les trois entrées dans le périmètre prennent acte de la création d’organismes par voie législative (ACMOSS, GIP France enfance protégée) et de l’accès de l’École d’économie de Toulouse au statut d’EPSCP. Dans le même temps, un organisme est ré-internalisé au sein de l’État sous forme de service à compétence nationale (IHEST) et deux entités ne correspondant plus aux critères de qualification sortent du périmètre.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2024 Financements de l’État et emplois des opérateurs Opérateurs de l’État 23 -->
 
 ## Financements de l’État et emplois des opérateurs
 
@@ -604,7 +594,6 @@ Par rapport à la LFI 2023, les subventions pour charges de service public (SCSP
 Par rapport à la LFI 2023, les crédits d’intervention (transferts) augmentent de 519  M€ en CP (+2,3 %) et représentent, en PLF 2024, 29 % de l’effort financier de l’État en faveur des opérateurs. Cette hausse concerne notamment l’agence nationale de l’habitat (ANAH) qui assure la gestion du dispositif MaPrimeRénov’ et Pôle emploi dans le cadre de la mise en place de France Travail mais aussi les crédits de paiement en provenance du programme 424 « Investir pour la France de 2030 » à destination de l’agence nationale de la recherche.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Opérateurs de l’État Financements de l’État et emplois des opérateurs PLF 2024 -->
 
 #### Les taxes affectées aux opérateurs
 
@@ -639,7 +628,6 @@ Le tableau relatif aux taxes affectées présenté en annexe ne présente qu’u
 La création, à compter du PLF 2023, d’une nouvelle catégorie de dépenses -les subventions pour charges d’investissement- pour retracer les subventions accordées par l’État à ses opérateurs pour le financement de leurs investissements, a entraîné une diminution mécanique des dotations en fonds propres, remplacées par cette nouvelle catégorie de subvention. Les subventions pour charges d’investissement s’établissent quant à elles à 903 M€, en hausse de 347 M€ par rapport à la LFI 2023, soit 1,1 % de l’effort financier en faveur des opérateurs.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2024 Financements de l’État et emplois des opérateurs Opérateurs de l’État 25 -->
 
 #### FINANCEMENT DE L’ÉTAT AUX OPÉRATEURS DE L’ÉTAT À PÉRIMÈTRE CONSTANT
 
@@ -673,7 +661,6 @@ La création, à compter du PLF 2023, d’une nouvelle catégorie de dépenses -
 En Euros. Sources : PAP 2024 et Annexe Du PLF 2024 « Évaluations Des Voies Et Moyens » - Tome 1 – Les évaluations de recettes
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Opérateurs de l’État Financements de l’État et emplois des opérateurs PLF 2024 -->
 
 <!-- tableau id=p026-t151 pages=26 -->
 - **Titre** : ÉVOLUTION DES FINANCEMENTS DE L’ÉTAT À SES OPÉRATEURS EN PLF 2024 À CHAMP CONSTANT
@@ -725,7 +712,6 @@ En Euros. Sources : PAP 2023 et annexe du PLF 2023 « Évaluations des voies e
 - l’effet en année pleine du schéma d’emplois de l’année 2023 (-36 ETPT).
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2024 Financements de l’État et emplois des opérateurs Opérateurs de l’État 27 -->
 
 <!-- tableau id=p027-t114 pages=27 -->
 - **Titre** : Structure des emplois des opérateurs de l’État
@@ -752,7 +738,6 @@ A noter que l’effectif 2024 hors plafond fait l’objet d’un retraitement de
 # Annexes
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Opérateurs de l’État Liste des opérateurs ou catégories d'opérateurs PLF 2024 -->
 
 ## Liste des opérateurs ou catégories d'opérateurs de l’État
 
@@ -958,7 +943,6 @@ Pour faciliter la lecture de cette liste, les 438 opérateurs figurant au PLF 20
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Opérateurs de l’État Liste des opérateurs ou catégories d'opérateurs PLF 2024 -->
 
 #### DÉTAIL DES CATÉGORIES D'OPÉRATEURS
 
@@ -978,7 +962,6 @@ Pour faciliter la lecture de cette liste, les 438 opérateurs figurant au PLF 20
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2024 Liste des opérateurs ou catégories d'opérateurs Opérateurs de l’État 39 -->
 
 #### CATÉGORIE : ARS - Agences régionales de santé
 
@@ -1065,7 +1048,6 @@ Pour faciliter la lecture de cette liste, les 438 opérateurs figurant au PLF 20
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Opérateurs de l’État Liste des opérateurs ou catégories d'opérateurs PLF 2024 -->
 
 #### CATÉGORIE : Communautés d'universités et d'établissements
 
@@ -1085,7 +1067,6 @@ Pour faciliter la lecture de cette liste, les 438 opérateurs figurant au PLF 20
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2024 Liste des opérateurs ou catégories d'opérateurs Opérateurs de l’État 41 -->
 
 #### CATÉGORIE : Ecoles d'architecture - Ecoles nationales supérieures d'architecture
 
@@ -1133,7 +1114,6 @@ Pour faciliter la lecture de cette liste, les 438 opérateurs figurant au PLF 20
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Opérateurs de l’État Liste des opérateurs ou catégories d'opérateurs PLF 2024 -->
 
 #### CATÉGORIE : Écoles d'enseignement supérieur agricole et vétérinaire
 
@@ -1197,7 +1177,6 @@ Pour faciliter la lecture de cette liste, les 438 opérateurs figurant au PLF 20
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2024 Liste des opérateurs ou catégories d'opérateurs Opérateurs de l’État 43 -->
 
 #### CATÉGORIE : Écoles nationales des sports
 
@@ -1236,7 +1215,6 @@ Pour faciliter la lecture de cette liste, les 438 opérateurs figurant au PLF 20
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Opérateurs de l’État Liste des opérateurs ou catégories d'opérateurs PLF 2024 -->
 
 #### CATÉGORIE : Opérateurs de soutien à l'enseignement supérieur et à la recherche
 
@@ -1315,7 +1293,6 @@ Pour faciliter la lecture de cette liste, les 438 opérateurs figurant au PLF 20
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2024 Liste des opérateurs ou catégories d'opérateurs Opérateurs de l’État 45 -->
 
 #### CATÉGORIE : Universités et assimilés
 
@@ -1398,10 +1375,8 @@ Pour faciliter la lecture de cette liste, les 438 opérateurs figurant au PLF 20
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Opérateurs de l’État Liste des opérateurs ou catégories d'opérateurs PLF 2024 -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2024 Financement 2023/2024 des opérateurs par le budget de l'État Opérateurs de l’État 47 -->
 
 ## Financement 2023/2024 des opérateurs par le budget de l'État
 
@@ -1440,7 +1415,6 @@ Les financements prévisionnels apportés par le budget de l’État aux opérat
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Opérateurs de l’État Financement 2023/2024 des opérateurs par le budget de l'État PLF 2024 -->
 
 <!-- tableau id=p048-t119 pages=48 -->
 | LFI 2023 › Opérateurs ou catégorie d'opérateurs Autorisations Programmes budgétaires financeurs d'engagement Titres et catégories de financement | Crédits de paiement | PLF 2024 | PLF 2024 › Autorisations d'engagement | (en milliers d'euros) › Crédits de paiement |
@@ -1491,7 +1465,6 @@ Les financements prévisionnels apportés par le budget de l’État aux opérat
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2024 Financement 2023/2024 des opérateurs par le budget de l'État Opérateurs de l’État 49 -->
 
 <!-- tableau id=p049-t119 pages=49 -->
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs Titres et catégories de financement | LFI 2023 › Autorisations d'engagement | LFI 2023 › Crédits de paiement | (en milliers d'euros) PLF 2024 › Autorisations d'engagement | (en milliers d'euros) PLF 2024 › Crédits de paiement |
@@ -1542,7 +1515,6 @@ Les financements prévisionnels apportés par le budget de l’État aux opérat
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Opérateurs de l’État Financement 2023/2024 des opérateurs par le budget de l'État PLF 2024 -->
 
 <!-- tableau id=p050-t119 pages=50 -->
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs Titres et catégories de financement | LFI 2023 › Autorisations d'engagement | Crédits de paiement | PLF 2024 › Autorisations d'engagement | Autorisations d'engagement | (en milliers d'euros) › Crédits de paiement |
@@ -1592,7 +1564,6 @@ Les financements prévisionnels apportés par le budget de l’État aux opérat
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2024 Financement 2023/2024 des opérateurs par le budget de l'État Opérateurs de l’État 51 -->
 
 <!-- tableau id=p051-t132 pages=51 -->
 - **Unité** : (en milliers d'euros)
@@ -1646,7 +1617,6 @@ Les financements prévisionnels apportés par le budget de l’État aux opérat
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Opérateurs de l’État Financement 2023/2024 des opérateurs par le budget de l'État PLF 2024 -->
 
 <!-- tableau id=p052-t119 pages=52 -->
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs Titres et catégories de financement › P113 - Paysages, eau et biodiversité \| P123 - Conditions de vie outre-mer \| P150 - Formations supérieures et recherche universitaire \| scientifiques et technologiques pluridisciplinaires | LFI 2023 › Autorisations d'engagement › P113 - Paysages, eau et biodiversité \| P123 - Conditions de vie outre-mer \| P150 - Formations supérieures et recherche universitaire \| scientifiques et technologiques pluridisciplinaires | Crédits de paiement › P113 - Paysages, eau et biodiversité \| P123 - Conditions de vie outre-mer \| P150 - Formations supérieures et recherche universitaire \| scientifiques et technologiques pluridisciplinaires | PLF 2024 › Autorisations d'engagement › P113 - Paysages, eau et biodiversité \| P123 - Conditions de vie outre-mer \| P150 - Formations supérieures et recherche universitaire \| scientifiques et technologiques pluridisciplinaires | (en milliers d'euros) › Crédits de paiement › P172 - Recherches |
@@ -1698,7 +1668,6 @@ Les financements prévisionnels apportés par le budget de l’État aux opérat
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2024 Financement 2023/2024 des opérateurs par le budget de l'État Opérateurs de l’État 53 -->
 
 <!-- tableau id=p053-t119 pages=53-55 -->
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs › Titres et catégories de financement | LFI 2023 › Autorisations d'engagement | LFI 2023 › Crédits de paiement | (en milliers d'euros) PLF 2024 › Autorisations d'engagement | (en milliers d'euros) PLF 2024 › Crédits de paiement |
@@ -1840,10 +1809,8 @@ Les financements prévisionnels apportés par le budget de l’État aux opérat
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2024 Financement 2023/2024 des opérateurs par le budget de l'État Opérateurs de l’État 55 -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Opérateurs de l’État Financement 2023/2024 des opérateurs par le budget de l'État PLF 2024 -->
 
 <!-- tableau id=p056-t119 pages=56 -->
 | LFI 2023 › Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs | Autorisations d'engagement | LFI 2023 › Crédits de paiement | (en milliers d'euros) PLF 2024 › Autorisations d'engagement | (en milliers d'euros) PLF 2024 › Crédits de paiement |
@@ -1898,7 +1865,6 @@ Les financements prévisionnels apportés par le budget de l’État aux opérat
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2024 Financement 2023/2024 des opérateurs par le budget de l'État Opérateurs de l’État 57 -->
 
 <!-- tableau id=p057-t119 pages=57 -->
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs Titres et catégories de financement | LFI 2023 › Autorisations d'engagement | Autorisations d'engagement | Crédits de paiement | PLF 2024 › Autorisations d'engagement | (en milliers d'euros) › Crédits de paiement |
@@ -1950,7 +1916,6 @@ Les financements prévisionnels apportés par le budget de l’État aux opérat
 P113 - Paysages, eau et biodiversité | P142 - Enseignement supérieur et recherche agricoles | P172 - Recherches scientifiques et technologiques pluridisciplinaires | P181 - Prévention des risques | P206 - Sécurité et qualité sanitaires de l'alimentation
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Opérateurs de l’État Financement 2023/2024 des opérateurs par le budget de l'État PLF 2024 -->
 
 <!-- tableau id=p058-t119 pages=58-62 -->
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs › Titres et catégories de financement | LFI 2023 › Autorisations d'engagement | LFI 2023 › Crédits de paiement | (en milliers d'euros) PLF 2024 › Autorisations d'engagement | (en milliers d'euros) PLF 2024 › Crédits de paiement |
@@ -2172,10 +2137,8 @@ P113 - Paysages, eau et biodiversité | P142 - Enseignement supérieur et recher
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Opérateurs de l’État Financement 2023/2024 des opérateurs par le budget de l'État PLF 2024 -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2024 Financement 2023/2024 des opérateurs par les taxes affectées Opérateurs de l’État 63 -->
 
 ## Financement 2023/2024 des opérateurs par les taxes affectées
 
@@ -2212,7 +2175,6 @@ Depuis le PLF 2022 du jaune opérateurs de l’État, les modalités de prise en
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Opérateurs de l’État Emplois 2023/2024 des opérateurs de l'État PLF 2024 -->
 
 ## Emplois 2023/2024 des opérateurs de l'État
 
@@ -2409,12 +2371,10 @@ Depuis le PLF 2022 du jaune opérateurs de l’État, les modalités de prise en
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Opérateurs de l’État Emplois 2023/2024 des opérateurs de l'État PLF 2024 -->
 
 (1) Emplois pris en compte dans le T2 du ministère de rattachement (ce programme) ou sur la T2 d’un autre ministère (d’autres programmes). Concrètement, il s’agit du personnel mis à disposition (avec ou sans remboursement) de l’opérateur par un ministère.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2024 Dettes et engagements hors bilan des opérateurs Opérateurs de l’État 71 -->
 
 ## Dettes et engagements hors bilan des opérateurs de l'État (au 31/12/2022)
 
@@ -2441,7 +2401,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Opérateurs de l’État Dettes et engagements hors bilan des opérateurs PLF 2024 -->
 
 #### AEFE - Agence pour l'enseignement français à l'étranger
 
@@ -2476,7 +2435,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2024 Dettes et engagements hors bilan des opérateurs Opérateurs de l’État 73 -->
 
 #### AFITF - Agence de financement des infrastructures de transport de France
 
@@ -2522,7 +2480,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Opérateurs de l’État Dettes et engagements hors bilan des opérateurs PLF 2024 -->
 
 <!-- tableau id=p074-t130 pages=74 -->
 - **Titre** : Engagements hors bilan (en milliers d'euros)
@@ -2566,7 +2523,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2024 Dettes et engagements hors bilan des opérateurs Opérateurs de l’État 75 -->
 
 #### ANCOLS - Agence nationale de contrôle du logement social
 
@@ -2609,7 +2565,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Opérateurs de l’État Dettes et engagements hors bilan des opérateurs PLF 2024 -->
 
 #### ANDRA - Agence nationale pour la gestion des déchets radioactifs
 
@@ -2655,7 +2610,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2024 Dettes et engagements hors bilan des opérateurs Opérateurs de l’État 77 -->
 
 #### ANR - Agence nationale de la recherche
 
@@ -2702,7 +2656,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Opérateurs de l’État Dettes et engagements hors bilan des opérateurs PLF 2024 -->
 
 #### ANSC - Agence nationale du numérique de la sécurité civile
 
@@ -2752,7 +2705,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2024 Dettes et engagements hors bilan des opérateurs Opérateurs de l’État 79 -->
 
 <!-- tableau id=p079-t130 pages=79 -->
 - **Titre** : Engagements hors bilan (en milliers d'euros)
@@ -2808,7 +2760,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Opérateurs de l’État Dettes et engagements hors bilan des opérateurs PLF 2024 -->
 
 #### Autres opérateurs d'enseignement supérieur et de recherche
 
@@ -2856,7 +2807,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2024 Dettes et engagements hors bilan des opérateurs Opérateurs de l’État 81 -->
 
 #### Business France
 
@@ -2893,7 +2843,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Opérateurs de l’État Dettes et engagements hors bilan des opérateurs PLF 2024 -->
 
 <!-- tableau id=p082-t130 pages=82 -->
 - **Titre** : Engagements hors bilan (en milliers d'euros)
@@ -2940,7 +2889,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2024 Dettes et engagements hors bilan des opérateurs Opérateurs de l’État 83 -->
 
 #### CIRAD - Centre de coopération internationale en recherche agronomique pour le développement
 
@@ -2987,7 +2935,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Opérateurs de l’État Dettes et engagements hors bilan des opérateurs PLF 2024 -->
 
 #### CNES - Centre national d'études spatiales
 
@@ -3037,7 +2984,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2024 Dettes et engagements hors bilan des opérateurs Opérateurs de l’État 85 -->
 
 #### Communautés d'universités et d'établissements
 
@@ -3090,7 +3036,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Opérateurs de l’État Dettes et engagements hors bilan des opérateurs PLF 2024 -->
 
 #### ENIM - Établissement national des invalides de la marine
 
@@ -3141,7 +3086,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2024 Dettes et engagements hors bilan des opérateurs Opérateurs de l’État 87 -->
 
 #### ENSTA Bretagne - Ecole nationale supérieure de techniques avancées Bretagne
 
@@ -3190,7 +3134,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Opérateurs de l’État Dettes et engagements hors bilan des opérateurs PLF 2024 -->
 
 #### FranceAgriMer
 
@@ -3243,7 +3186,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2024 Dettes et engagements hors bilan des opérateurs Opérateurs de l’État 89 -->
 
 #### GENES - Groupe des écoles nationales d'économie et statistique
 
@@ -3286,7 +3228,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Opérateurs de l’État Dettes et engagements hors bilan des opérateurs PLF 2024 -->
 
 <!-- tableau id=p090-t143 pages=90 -->
 - **Titre** : Engagements hors bilan (en milliers d'euros)
@@ -3341,7 +3282,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2024 Dettes et engagements hors bilan des opérateurs Opérateurs de l’État 91 -->
 
 #### INED - Institut national d'études démographiques
 
@@ -3398,7 +3338,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Opérateurs de l’État Dettes et engagements hors bilan des opérateurs PLF 2024 -->
 
 #### INRAE - Institut national pour la recherche en agriculture, alimentation et environnement
 
@@ -3440,7 +3379,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2024 Dettes et engagements hors bilan des opérateurs Opérateurs de l’État 93 -->
 
 <!-- tableau id=p093-t142 pages=93 -->
 - **Titre** : Engagements hors bilan (en milliers d'euros)
@@ -3476,7 +3414,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Opérateurs de l’État Dettes et engagements hors bilan des opérateurs PLF 2024 -->
 
 #### IRSN - Institut de radioprotection et de sûreté nucléaire
 
@@ -3522,7 +3459,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2024 Dettes et engagements hors bilan des opérateurs Opérateurs de l’État 95 -->
 
 #### LNE - Laboratoire national de métrologie et d'essais
 
@@ -3568,7 +3504,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Opérateurs de l’État Dettes et engagements hors bilan des opérateurs PLF 2024 -->
 
 #### OFB - Office français de la biodiversité
 
@@ -3597,7 +3532,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2024 Dettes et engagements hors bilan des opérateurs Opérateurs de l’État 97 -->
 
 #### ONERA - Office national d'études et de recherches aérospatiales
 
@@ -3632,7 +3566,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Opérateurs de l’État Dettes et engagements hors bilan des opérateurs PLF 2024 -->
 
 #### ONF - Office national des forêts
 
@@ -3671,7 +3604,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2024 Dettes et engagements hors bilan des opérateurs Opérateurs de l’État 99 -->
 
 #### ONISEP - Office national d'information sur les enseignements et les professions
 
@@ -3719,7 +3651,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Opérateurs de l’État Dettes et engagements hors bilan des opérateurs PLF 2024 -->
 
 #### Réseau Canopé
 
@@ -3760,7 +3691,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2024 Dettes et engagements hors bilan des opérateurs Opérateurs de l’État 101 -->
 
 <!-- tableau id=p101-t130 pages=101 -->
 - **Titre** : Engagements hors bilan (en milliers d'euros)
@@ -3792,7 +3722,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Opérateurs de l’État Dettes et engagements hors bilan des opérateurs PLF 2024 -->
 
 #### Universités et assimilés
 
@@ -3842,7 +3771,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2024 Dettes et engagements hors bilan des opérateurs Opérateurs de l’État 103 -->
 
 #### X - Ecole polytechnique
 
@@ -3859,7 +3787,6 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Opérateurs de l’État Financement 2020/2022 des opérateurs par le budget de l'État PLF 2024 -->
 
 ## Financement 2020/2022 des opérateurs par le budget de l'État
 
@@ -3890,7 +3817,6 @@ Les financements apportés par le budget de l’État aux opérateurs de l’Ét
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2024 Financement 2020/2022 des opérateurs par le budget de l'État Opérateurs de l’État 105 -->
 
 <!-- tableau id=p105-t132 pages=105 -->
 - **Unité** : (en milliers d'euros)
@@ -3934,7 +3860,6 @@ Les financements apportés par le budget de l’État aux opérateurs de l’Ét
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Opérateurs de l’État Financement 2020/2022 des opérateurs par le budget de l'État PLF 2024 -->
 
 <!-- tableau id=p106-t119 pages=106 -->
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs Titres et catégories de financement | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | Exécution 2021 › Autorisations d'engagement | Exécution 2021 › Crédits de paiement | (en milliers d'euros) Exécution 2022 › Autorisations d'engagement | (en milliers d'euros) Exécution 2022 › Crédits de paiement |
@@ -3992,7 +3917,6 @@ P181 - Prévention des risques | P203 - Infrastructures et services de transport
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2024 Financement 2020/2022 des opérateurs par le budget de l'État Opérateurs de l’État 107 -->
 
 (en milliers d'euros)
 
@@ -4047,7 +3971,6 @@ P102 - Accès et retour à l'emploi | P103 - Accompagnement des mutations écono
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Opérateurs de l’État Financement 2020/2022 des opérateurs par le budget de l'État PLF 2024 -->
 
 <!-- tableau id=p108-t128 pages=108 -->
 - **Unité** : (en milliers d'euros)
@@ -4111,7 +4034,6 @@ Dotations en fonds propres
 (titre 7 – catégorie 72)
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2024 Financement 2020/2022 des opérateurs par le budget de l'État Opérateurs de l’État 109 -->
 
 <!-- tableau id=p109-t128 pages=109 -->
 - **Unité** : (en milliers d'euros)
@@ -4218,7 +4140,6 @@ Transferts
 (titre 6)
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Opérateurs de l’État Financement 2020/2022 des opérateurs par le budget de l'État PLF 2024 -->
 
 <!-- tableau id=p110-t119 pages=110-112 -->
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs Titres et catégories de financement | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | Exécution 2021 › Autorisations d'engagement | Exécution 2021 › Crédits de paiement | (en milliers d'euros) Exécution 2022 › Autorisations d'engagement | (en milliers d'euros) Exécution 2022 › Crédits de paiement |
@@ -4302,7 +4223,6 @@ Transferts
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Opérateurs de l’État Financement 2020/2022 des opérateurs par le budget de l'État PLF 2024 -->
 
 P112 - Impulsion et coordination de la politique d'aménagement du territoire | P113 - Paysages, eau et biodiversité | P149 - Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt | P174 - Énergie, climat et après-mines | P181 - Prévention des risques | P190 - Recherche dans les domaines de l'énergie, du développement et de la mobilité durables | P206 - Sécurité et qualité sanitaires de l'alimentation | P363 - Compétitivité
 
@@ -4331,7 +4251,6 @@ P107 - Administration pénitentiaire | P111 - Amélioration de la qualité de l'
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2024 Financement 2020/2022 des opérateurs par le budget de l'État Opérateurs de l’État 113 -->
 
 <!-- tableau id=p113-t119 pages=113-114 -->
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs Titres et catégories de financement | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | Exécution 2021 › Autorisations d'engagement | Exécution 2021 › Crédits de paiement | (en milliers d'euros) Exécution 2022 › Autorisations d'engagement | (en milliers d'euros) Exécution 2022 › Crédits de paiement |
@@ -4379,7 +4298,6 @@ P107 - Administration pénitentiaire | P111 - Amélioration de la qualité de l'
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Opérateurs de l’État Financement 2020/2022 des opérateurs par le budget de l'État PLF 2024 -->
 
 P107 - Administration pénitentiaire | P112 - Impulsion et coordination de la politique d'aménagement du territoire | P113 - Paysages, eau et biodiversité | P131 - Création | P135 - Urbanisme, territoires et amélioration de l'habitat | P140 - Enseignement scolaire public du premier degré | P141 - Enseignement scolaire public du second degré | P147 - Politique de la ville | P150 - Formations supérieures et recherche universitaire | P175 - Patrimoines | P181 - Prévention des risques | P185 - Diplomatie culturelle et d'influence | P224 - Soutien aux politiques du ministère de la culture | P230 - Vie de l'élève | P231 - Vie étudiante | P361 - Transmission des savoirs et démocratisation de la culture | P362 - Écologie | P363 - Compétitivité | P723 - Opérations immobilières et entretien des bâtiments de l'État
 
@@ -4426,7 +4344,6 @@ P112 - Impulsion et coordination de la politique d'aménagement du territoire | 
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2024 Financement 2020/2022 des opérateurs par le budget de l'État Opérateurs de l’État 115 -->
 
 (en milliers d'euros)
 
@@ -4486,7 +4403,6 @@ P112 - Impulsion et coordination de la politique d'aménagement du territoire | 
 P105 - Action de la France en Europe et dans le monde | P129 - Coordination du travail gouvernemental | P148 - Fonction publique | P166 - Justice judiciaire | P209 - Solidarité à l'égard des pays en développement | P231 - Vie étudiante | P310 - Conduite et pilotage de la politique de la justice | P363 - Compétitivité
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Opérateurs de l’État Financement 2020/2022 des opérateurs par le budget de l'État PLF 2024 -->
 
 <!-- tableau id=p116-t119 pages=116-119 -->
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs › Titres et catégories de financement | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | Exécution 2021 › Autorisations d'engagement | Exécution 2021 › Crédits de paiement | (en milliers d'euros) Exécution 2022 › Autorisations d'engagement | (en milliers d'euros) Exécution 2022 › Crédits de paiement |
@@ -4620,7 +4536,6 @@ P105 - Action de la France en Europe et dans le monde | P129 - Coordination du t
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2024 Financement 2020/2022 des opérateurs par le budget de l'État Opérateurs de l’État 119 -->
 
 P142 - Enseignement supérieur et recherche agricoles | P143 - Enseignement technique agricole | P149 - Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt | P185 - Diplomatie culturelle et d'influence | P206 - Sécurité et qualité sanitaires de l'alimentation | P215 - Conduite et pilotage des politiques de l'agriculture | P304 - Inclusion sociale et protection des personnes | P362 - Écologie | P775 - Développement et transfert en agriculture | P776 - Recherche appliquée et innovation en agriculture
 
@@ -4631,7 +4546,6 @@ Subventions pour charges de service public
 (titre 3 – catégorie 32)
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Opérateurs de l’État Financement 2020/2022 des opérateurs par le budget de l'État PLF 2024 -->
 
 <!-- tableau id=p120-t119 pages=120 -->
 - **Unité** : (en milliers d'euros)
@@ -4682,7 +4596,6 @@ P119 - Concours financiers aux collectivités territoriales et à leurs groupeme
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2024 Financement 2020/2022 des opérateurs par le budget de l'État Opérateurs de l’État 121 -->
 
 <!-- tableau id=p121-t119 pages=121 -->
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs Titres et catégories de financement | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | Exécution 2021 › Autorisations d'engagement | Exécution 2021 › Crédits de paiement | (en milliers d'euros) Exécution 2022 › Autorisations d'engagement | (en milliers d'euros) Exécution 2022 › Crédits de paiement |
@@ -4720,7 +4633,6 @@ P119 - Concours financiers aux collectivités territoriales et à leurs groupeme
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Opérateurs de l’État Financement 2020/2022 des opérateurs par le budget de l'État PLF 2024 -->
 
 <!-- tableau id=p122-t119 pages=122 -->
 | Exécution 2020 › Opérateurs ou catégorie d'opérateurs Autorisations Crédits Programmes budgétaires financeurs d'engagement de paiement Titres et catégories de financement Transferts 0 0 (titre 6) | Exécution 2021 › Autorisations Crédits d'engagement de paiement 1 5 | (en milliers d'euros) Exécution 2022 › Autorisations d'engagement 1 | (en milliers d'euros) Exécution 2022 › Crédits de paiement 1 |
@@ -4747,7 +4659,6 @@ P119 - Concours financiers aux collectivités territoriales et à leurs groupeme
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2024 Financement 2020/2022 des opérateurs par le budget de l'État Opérateurs de l’État 123 -->
 
 (en milliers d'euros)
 
@@ -4834,7 +4745,6 @@ P124 - Conduite et soutien des politiques sanitaires et sociales | P129 - Coordi
 P141 - Enseignement scolaire public du second degré | P147 - Politique de la ville | P148 - Fonction publique | P185 - Diplomatie culturelle et d'influence | P209 - Solidarité à l'égard des pays en développement | P231 - Vie étudiante | P363 - Compétitivité
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Opérateurs de l’État Financement 2020/2022 des opérateurs par le budget de l'État PLF 2024 -->
 
 <!-- tableau id=p124-t119 pages=124 -->
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs | Exécution 2020 › Autorisations d'engagement | Crédits de paiement | Exécution 2021 › Autorisations d'engagement | Crédits de paiement | (en milliers d'euros) Exécution 2022 › Autorisations d'engagement | Crédits de paiement |
@@ -4880,7 +4790,6 @@ P113 - Paysages, eau et biodiversité | P123 - Conditions de vie outre-mer | P14
 P144 - Environnement et prospective de la politique de défense | P172 - Recherches scientifiques et technologiques pluridisciplinaires | P190 - Recherche dans les domaines de l'énergie, du développement et de la mobilité durables | P206 - Sécurité et qualité sanitaires de l'alimentation | P212 - Soutien de la politique de la défense | P349 - Transformation publique | P363 - Compétitivité
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2024 Financement 2020/2022 des opérateurs par le budget de l'État Opérateurs de l’État 125 -->
 
 <!-- tableau id=p125-t119 pages=125 -->
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs | Exécution 2020 › Autorisations d'engagement | Crédits de paiement | Exécution 2021 › Autorisations d'engagement | Crédits de paiement | (en milliers d'euros) Exécution 2022 › Autorisations d'engagement | Crédits de paiement |
@@ -4954,7 +4863,6 @@ MuCEM - Musée des civilisations de l'Europe et de la Méditerranée
 P175 - Patrimoines | P224 - Soutien aux politiques du ministère de la culture | P361 - Transmission des savoirs et démocratisation de la culture | P363 - Compétitivité
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Opérateurs de l’État Financement 2020/2022 des opérateurs par le budget de l'État PLF 2024 -->
 
 <!-- tableau id=p126-t119 pages=126 -->
 - **Unité** : (en milliers d'euros)
@@ -4997,7 +4905,6 @@ P175 - Patrimoines | P224 - Soutien aux politiques du ministère de la culture |
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2024 Financement 2020/2022 des opérateurs par le budget de l'État Opérateurs de l’État 127 -->
 
 <!-- tableau id=p127-t119 pages=127-128 -->
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs Titres et catégories de financement | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | Exécution 2021 › Autorisations d'engagement | Exécution 2021 › Crédits de paiement | (en milliers d'euros) Exécution 2022 › Autorisations d'engagement | (en milliers d'euros) Exécution 2022 › Crédits de paiement |
@@ -5050,7 +4957,6 @@ P175 - Patrimoines | P224 - Soutien aux politiques du ministère de la culture |
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Opérateurs de l’État Financement 2020/2022 des opérateurs par le budget de l'État PLF 2024 -->
 
 ONF - Office national des forêts
 
@@ -5077,7 +4983,6 @@ P112 - Impulsion et coordination de la politique d'aménagement du territoire | 
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2024 Financement 2020/2022 des opérateurs par le budget de l'État Opérateurs de l’État 129 -->
 
 <!-- tableau id=p129-t132 pages=129 -->
 - **Unité** : (en milliers d'euros)
@@ -5133,7 +5038,6 @@ P137 - Égalité entre les femmes et les hommes | P140 - Enseignement scolaire p
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Opérateurs de l’État Financement 2020/2022 des opérateurs par le budget de l'État PLF 2024 -->
 
 <!-- tableau id=p130-t119 pages=130 -->
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs Titres et catégories de financement | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | Exécution 2021 › Autorisations d'engagement | Exécution 2021 › Crédits de paiement | (en milliers d'euros) Exécution 2022 › Autorisations d'engagement | (en milliers d'euros) Exécution 2022 › Crédits de paiement |
@@ -5173,7 +5077,6 @@ P137 - Égalité entre les femmes et les hommes | P140 - Enseignement scolaire p
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2024 Financement 2020/2022 des opérateurs par le budget de l'État Opérateurs de l’État 131 -->
 
 <!-- tableau id=p131-t132 pages=131 -->
 - **Unité** : (en milliers d'euros)
@@ -5233,7 +5136,6 @@ Transferts
 (titre 6)
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Opérateurs de l’État Financement 2020/2022 des opérateurs par les taxes affectées PLF 2024 -->
 
 ## Financement 2020/2022 des opérateurs par les taxes affectées
 
@@ -5270,7 +5172,6 @@ Transferts
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2024 Ressources propres 2020/2022 des opérateurs de l'État Opérateurs de l’État 133 -->
 
 ## Ressources propres 2020/2022 des opérateurs de l'État
 
@@ -5464,10 +5365,8 @@ Les tableaux qui figurent ci-dessous sont extraits des comptes financiers en com
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2024 Ressources propres 2020/2022 des opérateurs de l'État Opérateurs de l’État 137 -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Opérateurs de l’État Emplois 2020/2022 des opérateurs de l'État PLF 2024 -->
 
 ## Emplois 2020/2022 des opérateurs de l'État
 
@@ -5658,10 +5557,8 @@ Les tableaux qui figurent ci-dessous sont extraits des comptes financiers en com
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Opérateurs de l’État Emplois 2020/2022 des opérateurs de l'État PLF 2024 -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2024 Masse salariale 2020/2022 des opérateurs de l'État Opérateurs de l’État 143 -->
 
 ## Masse salariale 2020/2022 des opérateurs de l'État
 
@@ -5853,10 +5750,8 @@ Les tableaux qui figurent ci-dessous sont extraits des comptes financiers en com
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Opérateurs de l’État Masse salariale 2020/2022 des opérateurs de l'État PLF 2024 -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2024 Trésorerie 2020/2022 des opérateurs de l’État Opérateurs de l’État 147 -->
 
 ## Trésorerie 2020/2022 des opérateurs de l'État
 
@@ -6055,10 +5950,8 @@ Les tableaux qui figurent ci-dessous sont extraits des comptes financiers en com
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2024 Trésorerie 2020/2022 des opérateurs de l’État Opérateurs de l’État 151 -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Opérateurs de l’État Données immobilières relatives aux opérateurs de l'État PLF 2024 -->
 
 ## Données immobilières relatives aux opérateurs de l'État
 
@@ -6126,10 +6019,8 @@ Les tableaux qui figurent ci-dessous sont extraits des comptes financiers en com
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2024 Données immobilières relatives aux opérateurs de l'État Opérateurs de l’État 153 -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Opérateurs de l’État Somme des dix plus importantes rémunérations PLF 2024 -->
 
 ## Somme des dix plus importantes rémunérations brutes totales
 
@@ -7785,10 +7676,8 @@ Les tableaux qui figurent ci-dessous sont extraits des comptes financiers en com
 <!-- /tableau -->
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2024 Somme des dix plus importantes rémunérations Opérateurs de l’État 189 -->
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Opérateurs de l’État Liste des opérateurs de l'État / ODAC PLF 2024 -->
 
 ## Liste des opérateurs de l'État / ODAC
 
@@ -8237,10 +8126,8 @@ Les tableaux qui figurent ci-dessous sont extraits des comptes financiers en com
 <!-- /tableau -->
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2024 Liste des opérateurs de l'État / ODAC Opérateurs de l’État 199 -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ## Budget initiaux 2023 des opérateurs de l'État
 
@@ -8270,7 +8157,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 201 -->
 
 <!-- tableau id=p201-t151 pages=201 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -8320,7 +8206,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -8356,7 +8241,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 203 -->
 
 <!-- tableau id=p203-t151 pages=203 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -8406,7 +8290,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -8448,7 +8331,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 205 -->
 
 <!-- tableau id=p205-t151 pages=205 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -8502,7 +8384,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -8539,7 +8420,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 207 -->
 
 ### OPÉRATEUR AEFE - Agence pour l'enseignement français à l'étranger
 
@@ -8581,7 +8461,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 208 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 208 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p208-t151 pages=208 -->
 - **Unité** : en milliers d'euros
@@ -8630,7 +8509,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 209 -->
 
 ### OPÉRATEUR AFITF - Agence de financement des infrastructures de transport de France
 
@@ -8668,7 +8546,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 210 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 210 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p210-t151 pages=210 -->
 - **Unité** : en milliers d'euros
@@ -8715,7 +8592,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 211 -->
 
 ### OPÉRATEUR AFPA - Agence nationale pour la formation professionnelle des adultes
 
@@ -8769,7 +8645,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR AFR - Académie de France à Rome
 
@@ -8811,7 +8686,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 213 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 213 -->
 
 <!-- tableau id=p213-t151 pages=213 -->
 - **Unité** : en milliers d'euros
@@ -8861,7 +8735,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR Agences de l'eau
 
@@ -8900,7 +8773,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 215 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 215 -->
 
 <!-- tableau id=p215-t151 pages=215 -->
 - **Unité** : en milliers d'euros
@@ -8955,7 +8827,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR AGRASC - Agence de gestion et de recouvrement des avoirs saisis et confisqués
 
@@ -8981,7 +8852,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 217 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 217 -->
 
 <!-- tableau id=p217-t151 pages=217 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -9032,7 +8902,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -9073,7 +8942,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 219 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 219 -->
 
 <!-- tableau id=p219-t151 pages=219 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -9123,7 +8991,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -9167,7 +9034,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 221 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 221 -->
 
 <!-- tableau id=p221-t151 pages=221 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -9218,7 +9084,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -9256,7 +9121,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 223 -->
 
 <!-- tableau id=p223-t151 pages=223 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -9307,7 +9171,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -9348,7 +9211,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 225 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 225 -->
 
 <!-- tableau id=p225-t151 pages=225 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -9400,7 +9262,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -9446,7 +9307,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 227 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 227 -->
 
 <!-- tableau id=p227-t151 pages=227 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -9480,7 +9340,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR ANFr - Agence nationale des fréquences
 
@@ -9522,7 +9381,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 229 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 229 -->
 
 <!-- tableau id=p229-t151 pages=229 -->
 - **Unité** : en milliers d'euros
@@ -9574,7 +9432,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR ANGDM - Agence nationale pour la garantie des droits des mineurs
 
@@ -9616,7 +9473,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 231 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 231 -->
 
 <!-- tableau id=p231-t151 pages=231 -->
 - **Unité** : en milliers d'euros
@@ -9671,7 +9527,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR ANR - Agence nationale de la recherche
 
@@ -9712,7 +9567,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 233 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 233 -->
 
 <!-- tableau id=p233-t151 pages=233 -->
 - **Unité** : en milliers d'euros
@@ -9766,7 +9620,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR ANS - Agence nationale du sport
 
@@ -9806,7 +9659,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 235 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 235 -->
 
 <!-- tableau id=p235-t151 pages=235 -->
 - **Unité** : en milliers d'euros
@@ -9858,7 +9710,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR ANSC - Agence nationale du numérique de la sécurité civile
 
@@ -9899,7 +9750,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 237 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 237 -->
 
 <!-- tableau id=p237-t151 pages=237 -->
 - **Unité** : en milliers d'euros
@@ -9950,7 +9800,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR ANSéS - Agence nationale de sécurité sanitaire, de l'alimentation, de l'environnement et du travail
 
@@ -9992,7 +9841,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 239 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 239 -->
 
 <!-- tableau id=p239-t151 pages=239 -->
 - **Unité** : en milliers d'euros
@@ -10042,7 +9890,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR ANTAI - Agence nationale de traitement automatisé des infractions
 
@@ -10083,7 +9930,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 241 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 241 -->
 
 <!-- tableau id=p241-t151 pages=241 -->
 - **Unité** : en milliers d'euros
@@ -10136,7 +9982,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR ANTS - Agence nationale des titres sécurisés
 
@@ -10176,7 +10021,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 243 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 243 -->
 
 <!-- tableau id=p243-t151 pages=243 -->
 - **Unité** : en milliers d'euros
@@ -10236,7 +10080,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR APIJ - Agence publique pour l'immobilier de la Justice
 
@@ -10262,7 +10105,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 245 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 245 -->
 
 <!-- tableau id=p245-t151 pages=245 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -10313,7 +10155,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -10354,7 +10195,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 247 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 247 -->
 
 <!-- tableau id=p247-t151 pages=247 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -10409,7 +10249,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -10447,7 +10286,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 249 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 249 -->
 
 <!-- tableau id=p249-t151 pages=249 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -10501,7 +10339,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -10549,7 +10386,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 251 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 251 -->
 
 <!-- tableau id=p251-t151 pages=251 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -10604,7 +10440,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -10650,7 +10485,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 253 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 253 -->
 
 <!-- tableau id=p253-t151 pages=253 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -10702,7 +10536,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 <!-- tableau id=p254-t178 pages=254 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -10738,7 +10571,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 255 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 255 -->
 
 ### OPÉRATEUR Autres opérateurs d'enseignement supérieur et de recherche
 
@@ -10780,7 +10612,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 256 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 256 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p256-t151 pages=256 -->
 - **Unité** : en milliers d'euros
@@ -10819,7 +10650,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 257 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 257 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -10849,7 +10679,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR BnF - Bibliothèque nationale de France
 
@@ -10891,7 +10720,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 259 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 259 -->
 
 <!-- tableau id=p259-t151 pages=259 -->
 - **Unité** : en milliers d'euros
@@ -10945,7 +10773,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR BPI - Bibliothèque publique d'information
 
@@ -10987,7 +10814,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 261 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 261 -->
 
 <!-- tableau id=p261-t151 pages=261 -->
 - **Unité** : en milliers d'euros
@@ -11038,7 +10864,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR BRGM - Bureau de recherches géologiques et minières
 
@@ -11080,7 +10905,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 263 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 263 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -11123,7 +10947,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 <!-- tableau id=p264-t151 pages=264 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -11174,7 +10997,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 265 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 265 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -11215,7 +11037,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 <!-- tableau id=p266-t151 pages=266 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -11268,7 +11089,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 267 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 267 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -11311,7 +11131,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 <!-- tableau id=p268-t151 pages=268 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -11363,7 +11182,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 269 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 269 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -11406,7 +11224,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 <!-- tableau id=p270-t151 pages=270 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -11448,7 +11265,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 271 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 271 -->
 
 ### OPÉRATEUR CELRL - Conservatoire de l'espace littoral et des rivages lacustres
 
@@ -11490,7 +11306,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 272 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 272 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p272-t151 pages=272 -->
 - **Unité** : en milliers d'euros
@@ -11543,7 +11358,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 273 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 273 -->
 
 ### OPÉRATEUR Centre info - Centre pour le développement de l'information sur la formation permanente
 
@@ -11597,7 +11411,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR CEREMA - Centre d'études et d'expertise sur les risques, l'environnement, la mobilité et l'aménagement
 
@@ -11639,7 +11452,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 275 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 275 -->
 
 <!-- tableau id=p275-t151 pages=275 -->
 - **Unité** : en milliers d'euros
@@ -11698,7 +11510,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR CEREQ - Centre d'Etudes et de Recherches sur les Qualifications
 
@@ -11724,7 +11535,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 277 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 277 -->
 
 <!-- tableau id=p277-t151 pages=277 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -11776,7 +11586,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -11815,7 +11624,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 279 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 279 -->
 
 <!-- tableau id=p279-t151 pages=279 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -11866,7 +11674,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -11910,7 +11717,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 281 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 281 -->
 
 <!-- tableau id=p281-t151 pages=281 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -11962,7 +11768,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -11997,7 +11802,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 283 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 283 -->
 
 <!-- tableau id=p283-t151 pages=283 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -12049,7 +11853,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 <!-- tableau id=p284-t151 pages=284 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -12083,7 +11886,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 285 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 285 -->
 
 ### OPÉRATEUR CITEPA - Centre interprofessionnel technique d'études de la pollution atmosphérique
 
@@ -12140,7 +11942,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR CMN - Centre des monuments nationaux
 
@@ -12182,7 +11983,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 287 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 287 -->
 
 <!-- tableau id=p287-t151 pages=287 -->
 - **Unité** : en milliers d'euros
@@ -12233,7 +12033,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR CNAC - Centre national des arts du cirque
 
@@ -12267,7 +12066,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 289 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 289 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -12305,7 +12103,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 <!-- tableau id=p290-t151 pages=290 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -12359,7 +12156,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 291 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 291 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -12402,7 +12198,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 <!-- tableau id=p292-t151 pages=292 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -12454,7 +12249,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 293 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 293 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -12496,7 +12290,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 <!-- tableau id=p294-t151 pages=294 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -12547,7 +12340,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 295 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 295 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -12589,7 +12381,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 <!-- tableau id=p296-t151 pages=296 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -12644,7 +12435,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 297 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 297 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -12689,7 +12479,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 <!-- tableau id=p298-t151 pages=298 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -12744,7 +12533,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 299 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 299 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -12788,7 +12576,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 <!-- tableau id=p300-t151 pages=300 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -12839,7 +12626,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 301 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 301 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -12883,7 +12669,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 <!-- tableau id=p302-t151 pages=302 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -12935,7 +12720,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 303 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 303 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -12981,7 +12765,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 <!-- tableau id=p304-t151 pages=304 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -13032,7 +12815,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 305 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 305 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -13073,7 +12855,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 <!-- tableau id=p306-t151 pages=306 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -13126,7 +12907,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 307 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 307 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -13169,7 +12949,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 <!-- tableau id=p308-t151 pages=308 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -13220,7 +12999,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 309 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 309 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -13262,7 +13040,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 <!-- tableau id=p310-t151 pages=310 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -13319,7 +13096,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 311 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 311 -->
 
 <!-- tableau id=p311-t151 pages=311 -->
 - **Titre** : RECETTES DE L'EPST
@@ -13359,7 +13135,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 <!-- tableau id=p312-t151 pages=312 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -13414,7 +13189,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 313 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 313 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -13456,7 +13230,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 <!-- tableau id=p314-t151 pages=314 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -13511,7 +13284,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 315 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 315 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -13553,7 +13325,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 <!-- tableau id=p316-t151 pages=316 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -13608,7 +13379,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 317 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 317 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -13650,7 +13420,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 <!-- tableau id=p318-t151 pages=318 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -13705,7 +13474,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 319 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 319 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -13747,7 +13515,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 <!-- tableau id=p320-t151 pages=320 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -13802,7 +13569,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 321 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 321 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -13832,7 +13598,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR Conseil national des communes « Compagnon de la Libération »
 
@@ -13874,7 +13639,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 323 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 323 -->
 
 <!-- tableau id=p323-t151 pages=323 -->
 - **Unité** : en milliers d'euros
@@ -13922,7 +13686,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR Ecole de l'air et de l'espace
 
@@ -13963,7 +13726,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 325 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 325 -->
 
 <!-- tableau id=p325-t151 pages=325 -->
 - **Unité** : en milliers d'euros
@@ -14017,7 +13779,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR Ecole du Louvre
 
@@ -14059,7 +13820,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 327 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 327 -->
 
 <!-- tableau id=p327-t151 pages=327 -->
 - **Unité** : en milliers d'euros
@@ -14112,7 +13872,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 328 -->
-<!-- entete-page: 328 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR Ecole navale
 
@@ -14154,7 +13913,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 329 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 329 -->
 
 <!-- tableau id=p329-t151 pages=329 -->
 - **Unité** : en milliers d'euros
@@ -14208,7 +13966,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 330 -->
-<!-- entete-page: 330 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR Ecoles d'architecture - Ecoles nationales supérieures d'architecture
 
@@ -14250,7 +14007,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 331 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 331 -->
 
 <!-- tableau id=p331-t151 pages=331 -->
 - **Unité** : en milliers d'euros
@@ -14301,7 +14057,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 332 -->
-<!-- entete-page: 332 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR Ecoles d'art en Région
 
@@ -14343,7 +14098,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 333 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 333 -->
 
 <!-- tableau id=p333-t151 pages=333 -->
 - **Unité** : en milliers d'euros
@@ -14393,7 +14147,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 334 -->
-<!-- entete-page: 334 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR Ecoles d'enseignement supérieur agricole et vétérinaire
 
@@ -14435,7 +14188,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 335 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 335 -->
 
 <!-- tableau id=p335-t151 pages=335 -->
 - **Unité** : en milliers d'euros
@@ -14493,7 +14245,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 336 -->
-<!-- entete-page: 336 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR Ecoles et formations d'ingénieurs
 
@@ -14535,7 +14286,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 337 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 337 -->
 
 <!-- tableau id=p337-t151 pages=337 -->
 - **Unité** : en milliers d'euros
@@ -14602,10 +14352,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 338 -->
-<!-- entete-page: 338 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 <!-- p. 339 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 339 -->
 
 ### OPÉRATEUR Ecoles nationales des sports
 
@@ -14647,7 +14395,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 340 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 340 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p340-t151 pages=340 -->
 - **Unité** : en milliers d'euros
@@ -14694,7 +14441,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 341 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 341 -->
 
 ### OPÉRATEUR ECPAD - Etablissement de communication et de production audiovisuelle de la défense
 
@@ -14736,7 +14482,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 342 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 342 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p342-t151 pages=342 -->
 - **Unité** : en milliers d'euros
@@ -14787,7 +14532,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 343 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 343 -->
 
 ### OPÉRATEUR ENAC - Ecole nationale de l'aviation civile
 
@@ -14829,7 +14573,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 344 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 344 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p344-t151 pages=344 -->
 - **Unité** : en milliers d'euros
@@ -14879,7 +14622,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 345 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 345 -->
 
 ### OPÉRATEUR ENAP - Ecole nationale de l'administration pénitentiaire
 
@@ -14921,7 +14663,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 346 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 346 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p346-t151 pages=346 -->
 - **Unité** : en milliers d'euros
@@ -14971,7 +14712,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 347 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 347 -->
 
 ### OPÉRATEUR ENIM - Etablissement national des invalides de la marine
 
@@ -15012,7 +14752,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 348 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 348 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p348-t151 pages=348 -->
 - **Unité** : en milliers d'euros
@@ -15064,7 +14803,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 349 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 349 -->
 
 ### OPÉRATEUR ENM - Ecole nationale de la magistrature
 
@@ -15106,7 +14844,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 350 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 350 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p350-t151 pages=350 -->
 - **Unité** : en milliers d'euros
@@ -15161,7 +14898,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 351 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 351 -->
 
 ### OPÉRATEUR ENPC - Ecole nationale des Ponts et Chaussées
 
@@ -15203,7 +14939,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 352 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 352 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p352-t151 pages=352 -->
 - **Unité** : en milliers d'euros
@@ -15256,7 +14991,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 353 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 353 -->
 
 ### OPÉRATEUR ENSAD - Ecole nationale supérieure des arts décoratifs
 
@@ -15298,7 +15032,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 354 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 354 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p354-t151 pages=354 -->
 - **Unité** : en milliers d'euros
@@ -15352,7 +15085,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 355 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 355 -->
 
 ### OPÉRATEUR ENSBA - Ecole nationale supérieure des beaux-arts
 
@@ -15394,7 +15126,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 356 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 356 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p356-t151 pages=356 -->
 - **Unité** : en milliers d'euros
@@ -15448,7 +15179,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 357 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 357 -->
 
 ### OPÉRATEUR ENSCI - Ecole nationale supérieure de création industrielle
 
@@ -15490,7 +15220,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 358 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 358 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p358-t151 pages=358 -->
 - **Unité** : en milliers d'euros
@@ -15543,7 +15272,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 359 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 359 -->
 
 ### OPÉRATEUR Ensemble intercontemporain
 
@@ -15588,7 +15316,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 360 -->
-<!-- entete-page: 360 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR ENSM - Ecole nationale supérieure maritime
 
@@ -15630,7 +15357,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 361 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 361 -->
 
 <!-- tableau id=p361-t151 pages=361 -->
 - **Unité** : en milliers d'euros
@@ -15681,7 +15407,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 362 -->
-<!-- entete-page: 362 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR ENSMIS - Ecole nationale supérieure des métiers de l'image et du son
 
@@ -15723,7 +15448,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 363 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 363 -->
 
 <!-- tableau id=p363-t151 pages=363 -->
 - **Unité** : en milliers d'euros
@@ -15773,7 +15497,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 364 -->
-<!-- entete-page: 364 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR ENSPolice - Ecole nationale supérieure de la police
 
@@ -15815,7 +15538,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 365 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 365 -->
 
 <!-- tableau id=p365-t151 pages=365 -->
 - **Unité** : en milliers d'euros
@@ -15868,7 +15590,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 366 -->
-<!-- entete-page: 366 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR ENSTA Bretagne - Ecole nationale supérieure de techniques avancées Bretagne
 
@@ -15910,7 +15631,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 367 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 367 -->
 
 <!-- tableau id=p367-t151 pages=367 -->
 - **Unité** : en milliers d'euros
@@ -15963,7 +15683,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 368 -->
-<!-- entete-page: 368 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR ENSTA Paris - Ecole nationale supérieure de techniques avancées
 
@@ -16005,7 +15724,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 369 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 369 -->
 
 <!-- tableau id=p369-t151 pages=369 -->
 - **Unité** : en milliers d'euros
@@ -16059,7 +15777,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 370 -->
-<!-- entete-page: 370 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR ENTPE - Ecole nationale des travaux publics de l'Etat
 
@@ -16101,7 +15818,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 371 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 371 -->
 
 <!-- tableau id=p371-t151 pages=371 -->
 - **Unité** : en milliers d'euros
@@ -16151,7 +15867,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 372 -->
-<!-- entete-page: 372 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR EPAURIF - Etablissement public d'aménagement universitaire de la région Ile-de-France
 
@@ -16191,7 +15906,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 373 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 373 -->
 
 <!-- tableau id=p373-t151 pages=373 -->
 - **Unité** : en milliers d'euros
@@ -16241,7 +15955,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 374 -->
-<!-- entete-page: 374 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR EPCCSL - Etablissement public Cité de la céramique - Sèvres et Limoges
 
@@ -16283,7 +15996,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 375 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 375 -->
 
 <!-- tableau id=p375-t151 pages=375 -->
 - **Unité** : en milliers d'euros
@@ -16336,7 +16048,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 376 -->
-<!-- entete-page: 376 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR EPCMPP - Etablissement public de la Cité de la musique - Philharmonie de Paris
 
@@ -16378,7 +16089,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 377 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 377 -->
 
 <!-- tableau id=p377-t151 pages=377 -->
 - **Unité** : en milliers d'euros
@@ -16434,7 +16144,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 378 -->
-<!-- entete-page: 378 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR EPIDE - Etablissement pour l'insertion dans l'emploi
 
@@ -16476,7 +16185,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 379 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 379 -->
 
 <!-- tableau id=p379-t151 pages=379 -->
 - **Unité** : en milliers d'euros
@@ -16527,7 +16235,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 380 -->
-<!-- entete-page: 380 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR EPMQB - Etablissement public du musée du quai Branly
 
@@ -16569,7 +16276,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 381 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 381 -->
 
 <!-- tableau id=p381-t151 pages=381 -->
 - **Unité** : en milliers d'euros
@@ -16625,7 +16331,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 382 -->
-<!-- entete-page: 382 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR EPMSM - Etablissement public du Mont-Saint-Michel
 
@@ -16667,7 +16372,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 383 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 383 -->
 
 <!-- tableau id=p383-t151 pages=383 -->
 - **Unité** : en milliers d'euros
@@ -16717,7 +16421,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 384 -->
-<!-- entete-page: 384 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR EPPD - Etablissement public du palais de la porte Dorée
 
@@ -16759,7 +16462,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 385 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 385 -->
 
 <!-- tableau id=p385-t151 pages=385 -->
 - **Unité** : en milliers d'euros
@@ -16811,7 +16513,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 386 -->
-<!-- entete-page: 386 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR EPPGHV - Etablissement public du parc et de la grande halle de la Villette
 
@@ -16853,7 +16554,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 387 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 387 -->
 
 <!-- tableau id=p387-t151 pages=387 -->
 - **Unité** : en milliers d'euros
@@ -16905,7 +16605,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 388 -->
-<!-- entete-page: 388 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR
 
@@ -16949,7 +16648,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 389 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 389 -->
 
 <!-- tableau id=p389-t151 pages=389 -->
 - **Unité** : en milliers d'euros
@@ -16998,7 +16696,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 390 -->
-<!-- entete-page: 390 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR EPSF - Etablissement public de sécurité ferroviaire
 
@@ -17038,7 +16735,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 391 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 391 -->
 
 <!-- tableau id=p391-t151 pages=391 -->
 - **Unité** : en milliers d'euros
@@ -17089,7 +16785,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 392 -->
-<!-- entete-page: 392 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR EPV - Etablissement public du musée et du domaine national de Versailles
 
@@ -17131,7 +16826,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 393 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 393 -->
 
 <!-- tableau id=p393-t151 pages=393 -->
 - **Unité** : en milliers d'euros
@@ -17184,7 +16878,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 394 -->
-<!-- entete-page: 394 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR Etablissement public du château de Fontainebleau
 
@@ -17226,7 +16919,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 395 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 395 -->
 
 <!-- tableau id=p395-t151 pages=395 -->
 - **Unité** : en milliers d'euros
@@ -17280,7 +16972,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 396 -->
-<!-- entete-page: 396 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR Etablissement public du Marais poitevin
 
@@ -17320,7 +17011,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 397 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 397 -->
 
 <!-- tableau id=p397-t151 pages=397 -->
 - **Unité** : en milliers d'euros
@@ -17370,7 +17060,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 398 -->
-<!-- entete-page: 398 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR Etablissement public du Mobilier National
 
@@ -17407,7 +17096,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 399 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 399 -->
 
 <!-- tableau id=p399-t151 pages=399 -->
 - **Unité** : en milliers d'euros
@@ -17454,7 +17142,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 400 -->
-<!-- entete-page: 400 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR FEI – France éducation international
 
@@ -17496,7 +17183,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 401 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 401 -->
 
 <!-- tableau id=p401-t151 pages=401 -->
 - **Unité** : en milliers d'euros
@@ -17547,7 +17233,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 402 -->
-<!-- entete-page: 402 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR FNAP - Fonds national des aides à la pierre
 
@@ -17582,7 +17267,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 403 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 403 -->
 
 <!-- tableau id=p403-t151 pages=403 -->
 - **Unité** : en milliers d'euros
@@ -17637,7 +17321,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 404 -->
-<!-- entete-page: 404 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR France Compétences
 
@@ -17663,7 +17346,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 405 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 405 -->
 
 <!-- tableau id=p405-t151 pages=405 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -17692,7 +17374,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 406 -->
-<!-- entete-page: 406 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR FranceAgriMer
 
@@ -17733,7 +17414,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 407 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 407 -->
 
 <!-- tableau id=p407-t151 pages=407 -->
 - **Unité** : en milliers d'euros
@@ -17805,10 +17485,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 408 -->
-<!-- entete-page: 408 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 <!-- p. 409 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 409 -->
 
 ### OPÉRATEUR GENES - Groupe des écoles nationales d'économie et statistique
 
@@ -17850,7 +17528,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 410 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 410 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p410-t151 pages=410 -->
 - **Unité** : en milliers d'euros
@@ -17904,7 +17581,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 411 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 411 -->
 
 ### OPÉRATEUR Génopole
 
@@ -17943,7 +17619,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 412 -->
-<!-- entete-page: 412 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -17988,7 +17663,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 413 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 413 -->
 
 <!-- tableau id=p413-t151 pages=413 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -18017,7 +17691,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 414 -->
-<!-- entete-page: 414 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR GIP - BIO - Agence française pour le développement et la promotion de l'agriculture biologique
 
@@ -18057,7 +17730,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 415 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 415 -->
 
 <!-- tableau id=p415-t151 pages=415 -->
 - **Unité** : en milliers d'euros
@@ -18112,7 +17784,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 416 -->
-<!-- entete-page: 416 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR GIP France enfance protégée
 
@@ -18146,7 +17817,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 417 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 417 -->
 
 <!-- tableau id=p417-t151 pages=417 -->
 - **Unité** : en milliers d'euros
@@ -18186,7 +17856,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 418 -->
-<!-- entete-page: 418 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR GIP Les entreprises s’engagent
 
@@ -18241,7 +17910,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 419 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 419 -->
 
 ### OPÉRATEUR GIP Plateforme de l’inclusion
 
@@ -18267,7 +17935,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 420 -->
-<!-- entete-page: 420 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 <!-- tableau id=p420-t151 pages=420 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -18298,7 +17965,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 421 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 421 -->
 
 ### OPÉRATEUR Grande Chancellerie de la Légion d'Honneur
 
@@ -18340,7 +18006,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 422 -->
-<!-- entete-page: 422 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -18382,7 +18047,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 423 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 423 -->
 
 <!-- tableau id=p423-t151 pages=423 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -18437,7 +18101,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 424 -->
-<!-- entete-page: 424 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -18478,7 +18141,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 425 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 425 -->
 
 <!-- tableau id=p425-t151 pages=425 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -18515,7 +18177,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 426 -->
-<!-- entete-page: 426 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR IFCE - Institut français du cheval et de l'équitation
 
@@ -18557,7 +18218,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 427 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 427 -->
 
 <!-- tableau id=p427-t151 pages=427 -->
 - **Unité** : en milliers d'euros
@@ -18616,7 +18276,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 428 -->
-<!-- entete-page: 428 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR IFPEN - IFP Energies Nouvelles
 
@@ -18642,7 +18301,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 429 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 429 -->
 
 <!-- tableau id=p429-t151 pages=429 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -18679,7 +18337,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 430 -->
-<!-- entete-page: 430 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR IFREMER - Institut français de recherche pour l'exploitation de la mer
 
@@ -18721,7 +18378,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 431 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 431 -->
 
 <!-- tableau id=p431-t151 pages=431 -->
 - **Unité** : en milliers d'euros
@@ -18771,7 +18427,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 432 -->
-<!-- entete-page: 432 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR IGN - Institut national de l'information géographique et forestière
 
@@ -18813,7 +18468,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 433 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 433 -->
 
 <!-- tableau id=p433-t151 pages=433 -->
 - **Unité** : en milliers d'euros
@@ -18868,7 +18522,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 434 -->
-<!-- entete-page: 434 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR IHEDN - Institut des hautes études de Défense nationale
 
@@ -18909,7 +18562,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 435 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 435 -->
 
 <!-- tableau id=p435-t151 pages=435 -->
 - **Unité** : en milliers d'euros
@@ -18959,7 +18611,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 436 -->
-<!-- entete-page: 436 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR IHEST - Institut des Hautes Etudes pour la Science et la Technologie
 
@@ -18999,7 +18650,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 437 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 437 -->
 
 <!-- tableau id=p437-t151 pages=437 -->
 - **Unité** : en milliers d'euros
@@ -19048,7 +18698,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 438 -->
-<!-- entete-page: 438 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR INAO - Institut national de l'origine et de la qualité
 
@@ -19089,7 +18738,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 439 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 439 -->
 
 <!-- tableau id=p439-t151 pages=439 -->
 - **Unité** : en milliers d'euros
@@ -19148,7 +18796,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 440 -->
-<!-- entete-page: 440 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR INCa - Institut National du Cancer
 
@@ -19174,7 +18821,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 441 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 441 -->
 
 <!-- tableau id=p441-t151 pages=441 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -19228,7 +18874,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 442 -->
-<!-- entete-page: 442 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -19277,7 +18922,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 443 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 443 -->
 
 <!-- tableau id=p443-t151 pages=443 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -19333,7 +18977,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 444 -->
-<!-- entete-page: 444 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 <!-- tableau id=p444-t151 pages=444 -->
 - **Titre** : RECETTES DE L'EPST
@@ -19373,7 +19016,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 445 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 445 -->
 
 <!-- tableau id=p445-t151 pages=445 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -19424,7 +19066,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 446 -->
-<!-- entete-page: 446 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -19468,7 +19109,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 447 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 447 -->
 
 <!-- tableau id=p447-t151 pages=447 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -19519,7 +19159,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 448 -->
-<!-- entete-page: 448 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -19561,7 +19200,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 449 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 449 -->
 
 <!-- tableau id=p449-t151 pages=449 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -19612,7 +19250,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 450 -->
-<!-- entete-page: 450 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -19654,7 +19291,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 451 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 451 -->
 
 <!-- tableau id=p451-t151 pages=451 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -19709,7 +19345,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 452 -->
-<!-- entete-page: 452 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -19751,7 +19386,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 453 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 453 -->
 
 <!-- tableau id=p453-t151 pages=453 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -19802,7 +19436,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 454 -->
-<!-- entete-page: 454 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -19844,7 +19477,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 455 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 455 -->
 
 <!-- tableau id=p455-t151 pages=455 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -19900,7 +19532,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 456 -->
-<!-- entete-page: 456 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 <!-- tableau id=p456-t151 pages=456 -->
 - **Titre** : RECETTES DE L'EPST
@@ -19940,7 +19571,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 457 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 457 -->
 
 <!-- tableau id=p457-t151 pages=457 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -19991,7 +19621,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 458 -->
-<!-- entete-page: 458 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -20034,7 +19663,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 459 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 459 -->
 
 <!-- tableau id=p459-t151 pages=459 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -20092,7 +19720,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 460 -->
-<!-- entete-page: 460 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 <!-- tableau id=p460-t151 pages=460 -->
 - **Titre** : RECETTES DE L'EPST
@@ -20132,7 +19759,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 461 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 461 -->
 
 <!-- tableau id=p461-t151 pages=461 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -20186,7 +19812,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 462 -->
-<!-- entete-page: 462 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -20213,7 +19838,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 463 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 463 -->
 
 ### OPÉRATEUR INSERM - Institut national de la santé et de la recherche médicale
 
@@ -20255,7 +19879,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 464 -->
-<!-- entete-page: 464 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 <!-- tableau id=p464-t151 pages=464 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -20309,7 +19932,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 465 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 465 -->
 
 ### OPÉRATEUR INSP - Institut national du service public
 
@@ -20350,7 +19972,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 466 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 466 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p466-t151 pages=466 -->
 - **Unité** : en milliers d'euros
@@ -20403,7 +20024,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 467 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 467 -->
 
 ### OPÉRATEUR Institut Français
 
@@ -20444,7 +20064,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 468 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 468 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p468-t151 pages=468 -->
 - **Unité** : en milliers d'euros
@@ -20497,7 +20116,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 469 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 469 -->
 
 ### OPÉRATEUR INTEFP - Institut national du travail, de l'emploi et de la formation professionnelle
 
@@ -20539,7 +20157,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 470 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 470 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p470-t151 pages=470 -->
 - **Unité** : en milliers d'euros
@@ -20587,7 +20204,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 471 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 471 -->
 
 ### OPÉRATEUR IPEV - Institut polaire français Paul-Emile Victor
 
@@ -20629,7 +20245,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 472 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 472 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p472-t151 pages=472 -->
 - **Unité** : en milliers d'euros
@@ -20680,7 +20295,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 473 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 473 -->
 
 ### OPÉRATEUR IPP - Institut Polytechnique de Paris
 
@@ -20721,7 +20335,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 474 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 474 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p474-t151 pages=474 -->
 - **Unité** : en milliers d'euros
@@ -20771,7 +20384,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 475 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 475 -->
 
 ### OPÉRATEUR IRA - Instituts régionaux d'administration
 
@@ -20813,7 +20425,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 476 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 476 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p476-t151 pages=476 -->
 - **Unité** : en milliers d'euros
@@ -20862,7 +20473,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 477 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 477 -->
 
 ### OPÉRATEUR IRD - Institut de recherche pour le développement
 
@@ -20903,7 +20513,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 478 -->
-<!-- entete-page: 478 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 <!-- tableau id=p478-t151 pages=478 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -20960,7 +20569,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 479 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 479 -->
 
 ### OPÉRATEUR IRSN - Institut de radioprotection et de sûreté nucléaire
 
@@ -21002,7 +20610,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 480 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 480 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p480-t151 pages=480 -->
 - **Unité** : en milliers d'euros
@@ -21060,7 +20667,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 481 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 481 -->
 
 ### OPÉRATEUR ISAE - Institut supérieur de l'aéronautique et de l'espace
 
@@ -21087,7 +20693,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 482 -->
-<!-- entete-page: 482 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 <!-- tableau id=p482-t151 pages=482 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -21142,7 +20747,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 483 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 483 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -21183,7 +20787,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 484 -->
-<!-- entete-page: 484 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 <!-- tableau id=p484-t151 pages=484 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -21234,7 +20837,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 485 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 485 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -21275,7 +20877,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 486 -->
-<!-- entete-page: 486 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 <!-- tableau id=p486-t151 pages=486 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -21305,7 +20906,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 487 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 487 -->
 
 ### OPÉRATEUR Météo-France
 
@@ -21347,7 +20947,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 488 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 488 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p488-t151 pages=488 -->
 - **Unité** : en milliers d'euros
@@ -21402,7 +21001,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 489 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 489 -->
 
 ### OPÉRATEUR MNS - Musée national du sport
 
@@ -21444,7 +21042,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 490 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 490 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p490-t151 pages=490 -->
 - **Unité** : en milliers d'euros
@@ -21494,7 +21091,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 491 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 491 -->
 
 ### OPÉRATEUR MuCEM - Musée des civilisations de l'Europe et de la Méditerranée
 
@@ -21536,7 +21132,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 492 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 492 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p492-t151 pages=492 -->
 - **Unité** : en milliers d'euros
@@ -21590,7 +21185,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 493 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 493 -->
 
 ### OPÉRATEUR Musée d'Orsay et musée de l'Orangerie
 
@@ -21632,7 +21226,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 494 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 494 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p494-t151 pages=494 -->
 - **Unité** : en milliers d'euros
@@ -21683,7 +21276,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 495 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 495 -->
 
 ### OPÉRATEUR Musée de l'air et de l'espace
 
@@ -21725,7 +21317,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 496 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 496 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p496-t151 pages=496 -->
 - **Unité** : en milliers d'euros
@@ -21779,7 +21370,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 497 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 497 -->
 
 ### OPÉRATEUR Musée de l'armée
 
@@ -21821,7 +21411,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 498 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 498 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p498-t151 pages=498 -->
 - **Unité** : en milliers d'euros
@@ -21860,7 +21449,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 499 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 499 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -21895,7 +21483,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 500 -->
-<!-- entete-page: 500 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR Musée des arts décoratifs
 
@@ -21941,7 +21528,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 501 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 501 -->
 
 ### OPÉRATEUR Musée du Louvre
 
@@ -21983,7 +21569,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 502 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 502 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p502-t151 pages=502 -->
 - **Unité** : en milliers d'euros
@@ -22037,7 +21622,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 503 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 503 -->
 
 ### OPÉRATEUR Musée Guimet
 
@@ -22079,7 +21663,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 504 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 504 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p504-t151 pages=504 -->
 - **Unité** : en milliers d'euros
@@ -22131,7 +21714,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 505 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 505 -->
 
 ### OPÉRATEUR Musée Henner-Moreau
 
@@ -22173,7 +21755,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 506 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 506 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p506-t151 pages=506 -->
 - **Unité** : en milliers d'euros
@@ -22224,7 +21805,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 507 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 507 -->
 
 ### OPÉRATEUR Musée national de la marine
 
@@ -22266,7 +21846,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 508 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 508 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p508-t151 pages=508 -->
 - **Unité** : en milliers d'euros
@@ -22326,7 +21905,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 509 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 509 -->
 
 ### OPÉRATEUR Musée Picasso
 
@@ -22353,7 +21931,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 510 -->
-<!-- entete-page: 510 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 <!-- tableau id=p510-t151 pages=510 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -22404,7 +21981,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 511 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 511 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -22446,7 +22022,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 512 -->
-<!-- entete-page: 512 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 <!-- tableau id=p512-t151 pages=512 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -22497,7 +22072,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 513 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 513 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -22540,7 +22114,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 514 -->
-<!-- entete-page: 514 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 <!-- tableau id=p514-t151 pages=514 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -22594,7 +22167,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 515 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 515 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -22637,7 +22209,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 516 -->
-<!-- entete-page: 516 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 <!-- tableau id=p516-t151 pages=516 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -22689,7 +22260,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 517 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 517 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -22730,7 +22300,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 518 -->
-<!-- entete-page: 518 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 <!-- tableau id=p518-t151 pages=518 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -22782,7 +22351,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 519 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 519 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -22825,7 +22393,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 520 -->
-<!-- entete-page: 520 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 <!-- tableau id=p520-t151 pages=520 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -22876,7 +22443,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 521 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 521 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -22917,7 +22483,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 522 -->
-<!-- entete-page: 522 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 <!-- tableau id=p522-t151 pages=522 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -22972,7 +22537,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 523 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 523 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -23017,7 +22581,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 524 -->
-<!-- entete-page: 524 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 <!-- tableau id=p524-t151 pages=524 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -23068,7 +22631,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 525 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 525 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -23109,7 +22671,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 526 -->
-<!-- entete-page: 526 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 <!-- tableau id=p526-t151 pages=526 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -23162,7 +22723,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 527 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 527 -->
 
 <!-- tableau id=p527-t151 pages=527 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -23213,7 +22773,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 528 -->
-<!-- entete-page: 528 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -23256,7 +22815,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 529 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 529 -->
 
 <!-- tableau id=p529-t151 pages=529 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -23308,7 +22866,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 530 -->
-<!-- entete-page: 530 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -23351,7 +22908,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 531 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 531 -->
 
 <!-- tableau id=p531-t151 pages=531 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -23403,7 +22959,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 532 -->
-<!-- entete-page: 532 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -23446,7 +23001,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 533 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 533 -->
 
 <!-- tableau id=p533-t151 pages=533 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -23501,7 +23055,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 534 -->
-<!-- entete-page: 534 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -23544,7 +23097,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 535 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 535 -->
 
 <!-- tableau id=p535-t151 pages=535 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -23594,7 +23146,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 536 -->
-<!-- entete-page: 536 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -23636,7 +23187,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 537 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 537 -->
 
 <!-- tableau id=p537-t151 pages=537 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -23690,7 +23240,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 538 -->
-<!-- entete-page: 538 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -23731,7 +23280,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 539 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 539 -->
 
 <!-- tableau id=p539-t151 pages=539 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -23783,7 +23331,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 540 -->
-<!-- entete-page: 540 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 <!-- tableau id=p540-t178 pages=540 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -23837,7 +23384,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 541 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 541 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -23879,7 +23425,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 542 -->
-<!-- entete-page: 542 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 <!-- tableau id=p542-t151 pages=542 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -23933,7 +23478,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 543 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 543 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -23975,7 +23519,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 544 -->
-<!-- entete-page: 544 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 <!-- tableau id=p544-t151 pages=544 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -24027,7 +23570,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 545 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 545 -->
 
 <!-- tableau id=p545-t178 pages=545 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -24082,7 +23624,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 546 -->
-<!-- entete-page: 546 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 #### DÉPENSES PAR DESTINATION
 
@@ -24105,7 +23646,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 547 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 547 -->
 
 ### OPÉRATEUR SHOM - Service hydrographique et océanographique de la marine
 
@@ -24147,7 +23687,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 548 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 548 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p548-t151 pages=548 -->
 - **Unité** : en milliers d'euros
@@ -24200,7 +23739,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 549 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 549 -->
 
 ### OPÉRATEUR SOLIDEO - Société de livraison des équipements olympiques et paralympiques
 
@@ -24224,7 +23762,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 550 -->
-<!-- entete-page: 550 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 <!-- tableau id=p550-t151 pages=550 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -24256,7 +23793,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 551 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 551 -->
 
 ### OPÉRATEUR TNC - Théâtre national de la Colline
 
@@ -24298,7 +23834,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 552 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 552 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p552-t151 pages=552 -->
 - **Unité** : en milliers d'euros
@@ -24348,7 +23883,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 553 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 553 -->
 
 ### OPÉRATEUR TNO - Théâtre national de l'Odéon
 
@@ -24390,7 +23924,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 554 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 554 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p554-t151 pages=554 -->
 - **Unité** : en milliers d'euros
@@ -24441,7 +23974,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 555 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 555 -->
 
 ### OPÉRATEUR TNS - Théâtre national de Strasbourg
 
@@ -24483,7 +24015,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 556 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 556 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p556-t151 pages=556 -->
 - **Unité** : en milliers d'euros
@@ -24536,7 +24067,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 557 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 557 -->
 
 ### OPÉRATEUR Universcience
 
@@ -24578,7 +24108,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 558 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 558 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p558-t151 pages=558 -->
 - **Unité** : en milliers d'euros
@@ -24630,7 +24159,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 559 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 559 -->
 
 ### OPÉRATEUR Universités et assimilés
 
@@ -24672,7 +24200,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 560 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES 560 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p560-t151 pages=560 -->
 - **Unité** : en milliers d'euros
@@ -24739,10 +24266,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 561 -->
-<!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 561 -->
 
 <!-- p. 562 -->
-<!-- entete-page: 562 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR VNF - Voies navigables de France
 
@@ -24784,7 +24309,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 563 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 563 -->
 
 <!-- tableau id=p563-t151 pages=563 -->
 - **Unité** : en milliers d'euros
@@ -24837,7 +24361,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 564 -->
-<!-- entete-page: 564 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
 ### OPÉRATEUR X - Ecole polytechnique
 
@@ -24879,7 +24402,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 565 -->
-<!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 565 -->
 
 <!-- tableau id=p565-t151 pages=565 -->
 - **Unité** : en milliers d'euros
@@ -24933,7 +24455,6 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 566 -->
-<!-- entete-page: 566 Opérateurs de l’État Gouvernance PLF 2024 -->
 
 ## Gouvernance
 
@@ -25309,4 +24830,3 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- /tableau -->
 
 <!-- p. 579 -->
-<!-- entete-page: PLF 2024 Gouvernance Opérateurs de l’État 579 -->

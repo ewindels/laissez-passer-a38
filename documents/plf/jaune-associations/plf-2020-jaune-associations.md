@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # ANNEXE AU PROJET DE LOI DE FINANCES POUR 2020
 
@@ -67,7 +66,6 @@ errata: []
 # Présentation générale
 
 <!-- p. 5 -->
-<!-- entete-page: PLF 2020 Effort financier de l’État en faveur des associations PRÉSENTATION GÉNÉRALE 5 -->
 
 En application de de l’article 186 de la loi de finances pour 2009, le récapitulatif des crédits attribués aux associations régies par la loi du 1er juillet 1901 relative au contrat d'association est annexé au projet de loi de finances. Ces crédits sont ceux attribués au cours de l'année précédente.
 
@@ -86,7 +84,6 @@ D’autre part, la liste des crédits attribués diffusée dans un format élect
 # Orientations stratégiques
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2020 Effort financier de l’État en faveur des associations ORIENTATIONS STRATÉGIQUES 7 -->
 
 ### POLITIQUE NATIONALE EN FAVEUR DU SECTEUR ASSOCIATIF
 
@@ -111,7 +108,6 @@ Les futures décisions, priorisées et programmées, qui seront mises en œuvre 
 - Enfin, libérer les énergies associatives à travers des propositions facilitant la mission et les activités des associations tant par la simplification que par de nouveaux leviers.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Effort financier de l’État en faveur des associations ORIENTATIONS STRATÉGIQUES PLF 2020 -->
 
 ### ANALYSE STATISTIQUE DE L’EFFORT FINANCIER DE L’ÉTAT EN FAVEUR DES ASSOCIATIONS
 
@@ -141,7 +137,6 @@ Plus de 60 % des versements aux associations au niveau des programmes sont des s
 [^1]: 1 Voir la colonne « montant » du tableau en 4ème partie pour le sens donné au mot versements. 2 Cette statistique est étable sur la nature de la catégorie d’imputation budgétaire ou « catégorie LOLF » utilisée par les ministères.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2020 Effort financier de l’État en faveur des associations ORIENTATIONS STRATÉGIQUES 9 -->
 
 <!-- tableau id=p009-t158 pages=9 -->
 - **Titre** : RÉPARTITION DES VERSEMENTS DES PROGRAMMES AUX SIÈGES DES ASSOCIATIONS OU À LEURS ÉTABLISSEMENTS PAR TRANCHE DE MONTANT VERSÉ
@@ -198,7 +193,6 @@ Montants versés
 [^3]: 3 000
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Effort financier de l’État en faveur des associations ORIENTATIONS STRATÉGIQUES PLF 2020 -->
 
 Répartition
 
@@ -268,7 +262,6 @@ Montants versés Répartition des montants versés par politique publique
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2020 Effort financier de l’État en faveur des associations ORIENTATIONS STRATÉGIQUES 11 -->
 
 La segmentation des versements par mission du budget de l’État, ainsi qu’aux programmes budgétaires correspondants, témoigne de leur articulation avec les politiques publiques mises en œuvre. Leur classement par ministère n’a pas été retenu dans la mesure où les changements de périmètres ministériels compliquent la lecture des données.
 
@@ -291,7 +284,6 @@ Toutefois, ces résultats doivent être relativisés car la localisation des sub
 [^3]: 3 L’aide juridictionnelle constituée d’honoraires d’avocats doit obligatoirement transiter par des « caisses autonomes de règlements pécuniaires des avocats » qui sont des associations. 4 Les dispositifs de CPA cofinancés par l’État institué par les accords nationaux professionnels des 28 mars 1997 et 2 avril 1998, repris dans la convention collective des transporteurs routiers, et l’accord du 30 mai 2011 modifiant le dispositif, sont gérés par des associations.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Effort financier de l’État en faveur des associations ORIENTATIONS STRATÉGIQUES PLF 2020 -->
 
 ### LISTE DES DÉPENSES FISCALES RELATIVES AUX ASSOCIATIONS
 
@@ -326,7 +318,6 @@ Les dépenses fiscales relatives aux associations sont celles qui peuvent concer
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2020 Effort financier de l’État en faveur des associations ORIENTATIONS STRATÉGIQUES 13 -->
 
 <!-- p. 14 -->
 
@@ -335,7 +326,6 @@ Les dépenses fiscales relatives aux associations sont celles qui peuvent concer
 # Politiques ministérielles de subventionnement
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2020 Effort financier de l’État en faveur des associations POLITIQUES MINISTÉRIELLES DE SUBVENTIONNEMENT 15 -->
 
 ### TOUS MINISTÈRES : ACTION SOCIALE EN FAVEUR DES PERSONNELS
 
@@ -374,7 +364,6 @@ Les programmes 167 et 169, relevant de la mission « Anciens combattants, mémoi
 La direction des patrimoines, de la mémoire et des archives (DPMA) verse des subventions aux associations dans le cadre de la politique de mémoire pour la mise en œuvre d’actions culturelles, pédagogiques et mémorielles. Le programme a ainsi versé 2,1 M€ de subventions en 2018.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Effort financier de l’État en faveur des associations POLITIQUES MINISTÉRIELLES DE SUBVENTIONNEMENT PLF 2020 -->
 
 Dans le cadre d’un cycle mémoriel toujours soutenu en raison du Centenaire de la Grande Guerre, les projets financés ont été de natures très diverses : cérémonies commémoratives, représentations théâtrales, expositions, projets pédagogiques, création ou rénovation d’espaces mémoriels.
 
@@ -413,7 +402,6 @@ En 2018, 42 subventions ont été versées pour un montant total de 3,6 M€.
 Le programme 178 contribue au financement de diverses associations dont le centre école de parachutisme de l’Ariège à hauteur de 0,6 M€, l’école d’infirmière et d’assistant social pour 1,2 M€, l’association française de médecine de prévention pour 1,6 M€. Au total les versements du programme aux associations en 2018 s’élèvent à 16,1 M€. Ce montant regroupe les subventions versées aux associations ainsi que les prestations réalisées par des associations et facturées au programme.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2020 Effort financier de l’État en faveur des associations POLITIQUES MINISTÉRIELLES DE SUBVENTIONNEMENT 17 -->
 
 ### MINISTÈRE DE LA COHÉSION DES TERRITOIRES ET DES RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES
 
@@ -448,7 +436,6 @@ Dans le cadre de la gestion des crédits d’intervention « spécifiques », re
 Ce portail Dauphin est un espace usagers pour chaque porteur de projet et un espace agents dédié aux services déconcentrés de l’État, collectivités territoriales, caisses d’allocations familiales, etc. Cet outil propose un module de co-instruction et de programmation partagée avec l’ensemble des financeurs des contrats de ville.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Effort financier de l’État en faveur des associations POLITIQUES MINISTÉRIELLES DE SUBVENTIONNEMENT PLF 2020 -->
 
 #### Le Fonds de coopération de la jeunesse et de l'éducation populaire (FONJEP)
 
@@ -483,7 +470,6 @@ L’enquête que réalise annuellement le Commissariat général à l’égalit�
 Dans un rapport  de novembre 2016, la commission des finances du Sénat met en évidence l’intérêt et l’efficacité du dispositif, particulièrement sur le plan de la cohésion sociale qui est au cœur de nos préoccupations pour les quartiers de la politique de la ville. Elle propose notamment de maintenir un montant significatif d’aide pour préserver l’attractivité du dispositif pour les employeurs et de garantir aux adultes-relais un vrai parcours de formation.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2020 Effort financier de l’État en faveur des associations POLITIQUES MINISTÉRIELLES DE SUBVENTIONNEMENT 19 -->
 
 ### MINISTÈRE DE LA CULTURE
 
@@ -512,7 +498,6 @@ Les associations nationales (et, par extension, les réseaux associatifs qu’el
 - 4 associations spécialisées : la Fédération nationale des associations d’usagers des transports (FNAUT), la Confédération nationale du logement (CNL), la Confédération générale du logement (CGL) et l’Association Léo Lagrange pour la défense des consommateurs (ALLDC), spécialisée, pour sa part, dans le domaine de l’éducation du jeune consommateur.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Effort financier de l’État en faveur des associations POLITIQUES MINISTÉRIELLES DE SUBVENTIONNEMENT PLF 2020 -->
 
 Plusieurs associations nationales de consommateurs agréées (ADEIC, AFOC, ALLDC, CNAFAL, CNL, FNAUT et INDECOSA-CGT) sont regroupées dans une coordination nommée ConsoFrance.
 
@@ -539,7 +524,6 @@ Enfin, les subventions allouées par la DGAFP (P148), qui porte l’action socia
 Le subventionnement de ces associations s’accompagne de conventions d’objectifs et de moyens définissant pour chaque association les objectifs et les indicateurs ainsi que les moyens financiers humains et matériels qui leur sont accordés.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2020 Effort financier de l’État en faveur des associations POLITIQUES MINISTÉRIELLES DE SUBVENTIONNEMENT 21 -->
 
 ### MINISTÈRE DE L'ÉDUCATION NATIONALE ET DE LA JEUNESSE
 
@@ -562,7 +546,6 @@ technique privés reconnus par l’État) réunis en fédérations ou en unions 
 Il soutient aussi des associations au service de la coopération internationale en matière d’ESR, des associations dans le domaine de la gouvernance, du pilotage et de la gestion. Le développement de la vie associative constitue aussi un axe central des politiques de vie étudiante des établissements : les associations représentatives et les associations diverses (culturelles, sportives, ...). Aux termes de l’article L811-3 du code de l’éducation, les premières siègent au CNESER ou au conseil d'administration du CNOUS. Les autres relèvent de la qualification d’association étudiante car leurs responsables et gestionnaires sont étudiants, leurs objectifs visent à animer la vie étudiante, leur action est destinée aux étudiants (réalisation de projets civiques, culturels ou de solidarité).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Effort financier de l’État en faveur des associations POLITIQUES MINISTÉRIELLES DE SUBVENTIONNEMENT PLF 2020 -->
 
 Les relations partenariales entre le MESRI et ces associations s’appuient en général sur des conventions annuelles ou des conventions pluriannuelles d’objectifs. Même si le dispositif de recherche s’appuie principalement sur le financement de ses opérateurs au travers de subventions pour charges de service public, un certain nombre d’opérations sont exécutées par des associations sur l'action 01 du programme 172 avec des objectifs divers dont les principaux sont la promotion de la science à tous les âges et à chaque niveau de la société, l’accompagnement des projets de création d’entreprises (incubateurs) ou la mise en œuvre du dispositif des conventions industrielles de formation par la recherche (Cifre).
 
@@ -585,7 +568,6 @@ Pour le BOP-CAJC, les règlements à des avocats dans le cadre de l'exécution d
 Dans le cadre de ses missions de soutien et d'accompagnement des agents du ministère de l'intérieur et de leurs familles et conformément au titre 1er du décret n° 2006-21 du 6 janvier 2006 relatif à l'action sociale au bénéfice des personnels de l'État, il incombe à l'État-employeur d'organiser, dans la limite des crédits prévus à cet effet, l'action sociale au profit de ses agents. A cette fin, la SDASAP-DRH a notamment accordé des subventions soit directement soit par l’intermédiaire des préfectures aux associations suivantes : Fondation Jean Moulin, Fondation Louis Lépine, ANAS, AGH, ADASP 77, ADASP 78, ADASP 91, ADASP 95, Colonie Drôme 26 et à l’association Tigre blanc (69) dont la vocation est d'améliorer la qualité de vie des agents et de leurs familles notamment dans les domaines de la restauration, des loisirs et du handicap et du conseil lié aux problématiques de logement (9,8 M€).
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2020 Effort financier de l’État en faveur des associations POLITIQUES MINISTÉRIELLES DE SUBVENTIONNEMENT 23 -->
 
 Le fonds interministériel de prévention de la délinquance permet de financer par l’intermédiaire d’associations des actions de prévention de la délinquance (en faveur des jeunes, des actions de prévention des violences faites aux femmes, des violences intrafamiliales et de l’aide aux victimes, des actions pour améliorer la tranquillité publique et d’autres actions de prévention de la délinquance) ainsi que des actions de prévention de la radicalisation et de sécurisation des sites (36,4 M€).
 
@@ -610,7 +592,6 @@ Programme 182 « Protection judiciaire de la jeunesse » : la Direction de la pr
 Programme 310 « Conduite et pilotage politique de la justice » : ce programme participe à la politique du gouvernement en faveur du développement de la vie associative et de l’engagement citoyen par le versement de subventions et la commande de prestations. Il soutient les associations socioculturelles et sportives dans le cadre de l’action sociale du ministère, ainsi que les associations poursuivant un but d’intérêt général et en accord avec la politique publique de la justice.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Effort financier de l’État en faveur des associations POLITIQUES MINISTÉRIELLES DE SUBVENTIONNEMENT PLF 2020 -->
 
 ### MINISTÈRE DES OUTRE-MER
 
@@ -635,7 +616,6 @@ Le programme 304 subventionne des associations et fédérations œuvrant dans le
 En 2018, la DGCS à subventionné 65 associations ou fédérations pour un montant total de 18,7 M€.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2020 Effort financier de l’État en faveur des associations POLITIQUES MINISTÉRIELLES DE SUBVENTIONNEMENT 25 -->
 
 ### MINISTÈRE DES SPORTS
 
@@ -658,7 +638,6 @@ Nombre de ces associations sont présentes au sein d’instances consultatives n
 Les crédits sont également attribués aux associations de la société civile qui, par le contact qu’elles sont en mesure d’établir avec les citoyens, présentent un intérêt avéré pour le ministère, en ce qu’elles contribuent efficacement à un débat public ouvert et de qualité dans le domaine de l’environnement et de la transition écologique. Enfin, des subventions sont accordées afin de consolider les fédérations et associations qui contribuent à une meilleure coordination du tissu associatif environnemental et à la formation des bénévoles.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Effort financier de l’État en faveur des associations POLITIQUES MINISTÉRIELLES DE SUBVENTIONNEMENT PLF 2020 -->
 
 ### SERVICES DU PREMIER MINISTRE
 
@@ -675,7 +654,6 @@ De la même manière, des subventions sont aussi accordées par la Direction de 
 # Description de la liste des crédits attribués
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2020 DESCRIPTION DE LA LISTE DES ASSOCIATIONS SUBVENTIONNÉES Effort financier de l’État en faveur des associations 29 -->
 
 ### DIFFUSION DE LA LISTE DES CRÉDITS ATTRIBUÉS
 
@@ -698,7 +676,6 @@ L’administration utilise le service public des données de référence prévu 
 [^5]: 5 Les établissements situés dans les collectivités des outre-mer et à l’étranger ne sont pas immatriculés.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Effort financier de l’État en faveur des associations DESCRIPTION DE LA LISTE DES ASSOCIATIONS SUBVENTIONNÉES PLF 2020 -->
 
 #### DESCRIPTION DES INFORMATIONS
 
@@ -726,4 +703,3 @@ L’administration utilise le service public des données de référence prévu 
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2020 DESCRIPTION DE LA LISTE DES ASSOCIATIONS SUBVENTIONNÉES Effort financier de l’État en faveur des associations 31 -->

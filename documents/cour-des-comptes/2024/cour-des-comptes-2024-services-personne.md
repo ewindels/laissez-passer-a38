@@ -61,7 +61,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
 - III - Un empilement de dispositifs compensé par une simplification efficace des démarches — p. 55
@@ -113,7 +112,6 @@ Sauf pour les rapports réalisés à la demande du Parlement ou du Gouvernement,
 [^1]: 1 La Cour comprend aussi une chambre contentieuse, dont les arrêts sont rendus publics.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Le présent rapport est issu d’une enquête conduite par la cinquième chambre de la Cour des comptes sur le fondement de l’article L.143-6 du code des juridictions financières qui permet à la Cour de mener des enquêtes thématiques.
 
@@ -154,7 +152,6 @@ Les services à la personne regroupent 26 activités de nature très diverse, re
 Source : Cour des comptes (données 2022, ou 2021 en cas de données 2022 non disponibles)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Dans un contexte de tension croissante sur le niveau global des dépenses publiques, la Cour a examiné les soutiens de l’État aux services à la personne sous l’angle de la qualité de la dépense publique et propose des perspectives d’évolution qui, sans dégrader la réalisation des principaux objectifs de ces soutiens, sont porteuses d’économies.
 
@@ -191,7 +188,6 @@ Les défauts inhérents à la conception de cette politique se reflètent logiqu
 La hausse non maîtrisée de la dépense publique (8,8 Md€ en 2022, en hausse de plus de 40 % par rapport à 2012, dont 37 % sur les cinq dernières années) en est la principale illustration. Portée principalement par le crédit d’impôt pour l’emploi d’un salarié à domicile, qui constitue le principal outil de soutien aux services à la personne, elle contraste avec la stagnation de l’activité. Sans même tenir compte des dispositifs de droit commun dont les services à la personne bénéficient, le coût des aides spécifiques s’élevait en moyenne en 2021, selon l’estimation de la Cour, à 9,38 € par heure travaillée, soit un montant proche de celui du Smic horaire brut, soutien en hausse de 29 % en euros constants sur dix ans.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Cette hausse s’explique à la fois par le renforcement de certains dispositifs de soutien, par l’augmentation du coût horaire de ces activités, liée à la hausse du Smic, et à la montée en puissance des prestataires dont les tarifs sont plus élevés que le coût pour un particulier de l’emploi direct d’un salarié à son domicile.
 
@@ -222,7 +218,6 @@ En dépit de ces limites méthodologiques, l’analyse de l’évolution du sect
 Au demeurant, les données et outils disponibles ne permettent pas de distinguer les emplois réellement créés des emplois informels régularisés, probablement majoritaires. Le recul du travail dissimulé est certainement à mettre au crédit des dispositifs de soutien ; les moyens financiers engagés paraissent cependant disproportionnés par rapport aux résultats obtenus. En effet, l’État subventionne aujourd’hui très largement le respect de la loi et la déclaration du travail : pour un salaire net donné, le coût restant à la charge du particulier employeur qui déclare le salaire versé est inférieur, selon les activités, de 14 % à 19 % au coût du travail dissimulé.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Le secteur s’est transformé et l’offre s’est diversifiée, principalement du fait de la montée en puissance du secteur privé à but lucratif, sans que cette mutation puisse être mise au crédit des dispositifs de soutien, faute de stratégie claire en la matière. Enfin, la contribution du secteur aux objectifs sociaux (autonomie des personnes âgées ou handicapées, garde d’enfant, emploi féminin) est difficilement mesurable et l’articulation entre les soutiens aux services à la personne et les prestations sociales reste mal assurée.
 
@@ -283,7 +278,6 @@ d’ici la fin de l’année 2025 :
 \6. objectiver l’impact des incitations financières sur le recours aux services à la personne et sur le travail dissimulé (ministère de l'économie, des finances et de la souveraineté industrielle et numérique, ministère du travail, de la santé et des solidarités ).**
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Concernant la modification des soutiens au secteur, dans le cadre
 
@@ -318,7 +312,6 @@ Dans sa précédente enquête sur le sujet en 20144, la Cour des comptes avait s
 [^3]: 3 Loi du 26 juillet 2005 relative au développement des services à la personne. 4 Cour des comptes, Le développement des services à la personne et le maintien à domicile des personnes âgées en perte d’autonomie, communication adressée au comité d’évaluation et de contrôle des politiques publiques de l’Assemblée nationale, juillet 2014.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Le soutien public se distingue à la fois par son intensité, plus marquée que dans la plupart des pays comparables, et par sa complexité, liée à la multiplicité des mécanismes fiscaux et sociaux, qui interviennent à plusieurs niveaux distincts et qui diffèrent selon les activités concernées et les modalités d’emploi. La simplification des démarches facilite le recours des particuliers aux services à la personne et l’accès aux aides dont ils peuvent bénéficier, mais elle ne réduit pas la complexité pour les administrations, entravant le pilotage partagé entre une multiplicité d’acteurs. Celle-ci est le corollaire de la diversité des objectifs poursuivis et de l’hétérogénéité du secteur, au point de se demander s’il constitue un objet pertinent pour la construction d’une politique publique cohérente.
 
@@ -347,7 +340,6 @@ Les services à la personne englobent une grande diversité d’activités, de m
 Selon le code du travail, les services à la personne regroupent les tâches ménagères ou familiales, la garde d'enfant et l'assistance aux personnes âgées et handicapées.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ###### Schéma n° 2 : des activités diverses visant des publics variés
 
@@ -382,7 +374,6 @@ D’autre part, les prestataires sont très divers : entreprises privées de for
 Enfin, à la frontière du mode mandataire et du mode prestataire, le code du travail prévoit la possibilité pour l’organisme de mettre ses salariés à la disposition du particulier bénéficiaire ; le particulier exerce alors, par délégation, certaines responsabilités de l’employeur (définition des tâches, fixation des horaires, etc.). Cette forme demeure très minoritaire et concerne essentiellement les associations intermédiaires employant des personnes en parcours d’insertion.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ###### Schéma n° 3 : les modalités du recours aux services à la personne
 
@@ -409,7 +400,6 @@ L’emploi direct par un particulier en mode gré à gré n’est soumis à aucu
 Depuis 2011, les organismes prestataires et mandataires doivent déclarer leur activité auprès des services de l’État pour pouvoir bénéficier des avantages fiscaux et sociaux.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Ils doivent développer exclusivement leur activité dans le champ des services à la personne6. Cette condition d’activité exclusive vise à prévenir la fraude et à empêcher que les soutiens bénéficient à d’autres activités que celles énumérées dans la définition réglementaire.
 
@@ -462,7 +452,6 @@ Les lignes de partage entre les trois branches professionnelles ne contribuent p
 D’autre part, deux de ces trois conventions collectives couvrent un champ plus large que celui des services à la personne, ce qui ne facilite pas la conduite d’un dialogue social transversal.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ## II - Une stagnation de l’activité qui masque des tendances contradictoires
 
@@ -491,7 +480,6 @@ De même, les limites de l’appareil statistique ne permettent pas de suivre l�
 [^8]: 8 Source : Dares, Les services à la personne en 2018, février 2020. 9 Source : Urssaf, Les particuliers employeurs au quatrième trimestre 2022, avril 2023.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 #### B - Des acteurs en mutation
 
@@ -530,7 +518,6 @@ Cette montée en puissance du secteur privé à but lucratif n’est pas une ten
 [^11]: 11 Ces chiffres incluent les entrepreneurs individuels et les micro-entrepreneurs, dont les deux tiers ne déclarent aucune activité ; en les excluant, le nombre d’entreprises déclarées est passé de moins de 8 000 en 2012 à plus de 14 000 en 2021. 12 Hélène Garner, Noël Leuthereau-Morel, Gouvernance et organisation des services à la personne, France Stratégie, décembre 2014. L’étude porte sur six pays européens : Allemagne, Angleterre, Belgique, Espagne, Finlande, Suède.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 La situation reste contrastée selon le type d’activités considéré : le secteur privé à but lucratif représente plus de 90 % des organismes relevant d’un simple régime déclaratif, mais moins de la moitié des organismes agréés, qui restent majoritairement associatifs ou publics. Cependant, la part de l’activité des entreprises consacrée à l’assistance aux personnes âgées ou en situation de handicap progresse (49 % en 2020 contre 32 % en 2010).
 
@@ -569,7 +556,6 @@ Les soutiens financiers de l’État spécifiquement dirigés vers les services 
 Le soutien financier de l’État spécifiquement ciblé vers les services à la personne repose sur la combinaison de dépenses fiscales et d’exonérations de cotisations sociales (cf. annexe n°1), qui représentaient une dépense totale d’environ 8,8 Md€ en 2022.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ###### Graphique n° 4 : dépenses fiscales et sociales en faveur des services à la personne de 2012 à 2023
 
@@ -600,7 +586,6 @@ L’évolution de la dépense de l’État est largement déterminée par celle 
 L’augmentation du coût du crédit d’impôt pour l’emploi d’un salarié à domicile, qui représentait en 2022 les deux tiers du soutien total et qui est l’une des principales dépenses fiscales13, explique à elle seule la majeure partie de la hausse de la dépense de l’État.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Les deux hausses les plus significatives intervenues ces dix dernières années s’expliquent ainsi par la généralisation du crédit d’impôt (2018)14 et la mise en place de l’avance immédiate du crédit d’impôt (2022)15.
 
@@ -641,7 +626,6 @@ On distingue en Europe quatre grands modèles concernant les services à la pers
 [^16]: 16 À cette occasion, les pouvoirs publics ont étendu temporairement le dispositif d’activité partielle aux salariés du particulier employeur. Cette mesure a permis à ces derniers de percevoir 80 % du salaire net afférent aux heures non effectuées entre le 12 mars 2020 et le 31 octobre 2021. Le montant total des indemnités de chômage partiel est estimé à 445 M€ en 2020 et 12,4 M€ en 2021 (source : Urssaf).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Parmi ces différents modèles, les politiques mises en place dans les pays nordiques et en Belgique sont celles qui offrent le plus de points de similitude avec la France.
 
@@ -664,7 +648,6 @@ Source : Cour des comptes ; EK : couronne suédoise ; DKK : couronne danoise
 Le système mis en place en Belgique (cf. schéma ci-dessous) est centré sur l’utilisation de « titres-services » qui servent à rémunérer les employés des services à la personne ; ils sont subventionnés par les régions et ouvrent droit à une réduction d’impôt. La liste des activités est plus restreinte qu’en France : il s’agit uniquement des activités d’entretien de la maison (hors bricolage), le repassage, les courses ménagères et le transport des personnes à mobilité réduite.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ###### Schéma n° 5 : les titres-services belges
 
@@ -703,7 +686,6 @@ Les nombreux objectifs du soutien public au secteur, particulièrement nombreux 
 Le soutien aux services à la personne poursuit deux séries d’objectifs : les premiers, tournés vers les bénéficiaires, répondent à une logique de solidarité et de prise en compte de besoins sociaux ; les seconds, tournés vers le secteur, visent le développement économique, le soutien à l’emploi et la lutte contre le travail dissimulé.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 La direction générale de entreprises (DGE), à l’occasion de la contradiction avec la Cour, a par ailleurs évoqué un objectif de solvabilisation de la demande, permettant de garantir un accès pour tous à cette offre de service. Le caractère réaliste de cet objectif, tant au regard des caractéristiques actuelles des foyers qui recourent aux services à la personne (très majoritairement les foyers les plus aisés), que du niveau de dépenses qui serait nécessaire pour permettre à l’ensemble des ménages d’y recourir, n’a pas été évalué. En tout état de cause, il ne figure aujourd’hui dans aucun texte de référence. Le présent rapport se concentre donc sur les objectifs sociaux et économiques classiques et officiellement affichés.
 
@@ -748,7 +730,6 @@ L’objectif de création d’emploi est indissociable de l’objectif de lutte 
 [^17]: 17 L’insertion professionnelle de personnes éloignées de l’emploi justifie par exemple que les associations intermédiaires, qui sont des structures d’insertion par l’activité économique, bénéficient d’aides au poste financées par le ministère chargé de l’emploi.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 La régularisation du travail dissimulé est encouragée par des dispositifs permettant d’alléger le coût du travail comme le reste à charge et par des mesures de simplification ciblées notamment vers les particuliers employeurs. Elle vise à la fois à garantir les droits des travailleurs et à accroître les recettes sociales et fiscales, ce deuxième objectif devant toutefois être mis en regard du coût des incitations.
 
@@ -797,7 +778,6 @@ L’ensemble des dispositifs de soutien sont ainsi rattachés, à de rares excep
 [^20]: 20 La compensation de la déduction forfaitaire outre-mer a été transférée en 2017 au programme 138 « Emploi outre-mer ».
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Le tome II « voies et moyens » du projet de loi de finances (PLF) se borne à indiquer que le crédit d’impôt et les régimes de TVA visent à « développer les emplois de service à la personne ». Les niches sociales poursuivent, quant à elles, selon l’annexe 4 du projet de loi de financement de la sécurité sociale (PLFSS), deux objectifs : « favoriser le maintien à leur domicile des personnes en situation de dépendance » et « développer l’emploi [déclaré]21 dans le secteur des services à la personne » ; la déduction forfaitaire a, quant à elle, pour objectif de « diminuer le coût du travail pour développer l’emploi dans le secteur des services à la personne et lutter contre l’emploi dissimulé ».
 
@@ -836,7 +816,6 @@ Mais la DGE doit compter avec de nombreuses administrations exerçant des compé
 [^26]: 26 Article 2 du décret n° 2009-37 du 12 janvier 2009 relatif à la direction générale des entreprises.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 <!-- tableau id=p050-t295 pages=50 -->
 - **Titre** : Tableau n° 4 : administrations compétentes en matière de services à la personne
@@ -882,7 +861,6 @@ La présentation budgétaire des dépenses de soutien, aujourd’hui intégralem
 [^28]: 28 D’une part, elle met en œuvre les exonérations de cotisations sociales dont les prestataires bénéficient également ; d’autre part, elle s’est vue confier la mise en œuvre de l’avance immédiate du crédit d’impôt ; enfin, elle participe à la politique de lutte contre le travail dissimulé.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 Par ailleurs, le rôle de chef de file dévolu à la DGE est susceptible d’influer sur la priorisation des objectifs. Même si elle revendique une attitude neutre à l’égard des différentes modalités d’emploi, elle est par construction plus sensible aux enjeux du secteur privé à but lucratif qu’à ceux des associations ou des particuliers employeurs. Le transfert du pilotage à la DGE a été concomitant à la montée en puissance du secteur privé à but lucratif, sans qu’on puisse démontrer de lien entre les deux. Au demeurant, l’outil statistique sur lequel elle s’appuie ne couvre que les prestataires et mandataires, l’obligeant, pour les particuliers employeurs, à s’appuyer sur des sources externes qu’elle exploite peu.
 
@@ -923,7 +901,6 @@ En 2012, un groupe de travail du Conseil national de l’information statistique
 [^29]: 29 Depuis 2012, 5 000 décisions de retrait ont été prononcées, dont 80 % pour non-transmission du bilan, alors que 10 000 déclarations sont enregistrées chaque année.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Commission « Emploi, qualifications et revenus du travail » du CNIS prévoit la réalisation d’un bilan de ces préconisations et invite la coordination des acteurs pour répertorier les sources mises à disposition par la statistique publique sur ce secteur. À terme, la Dares et la DGE souhaitent s’appuyer sur les données collectées par l’Urssaf – caisse nationale dans le cadre du déploiement de l’avance immédiate pour améliorer la connaissance des coûts horaires par activité.
 
@@ -968,7 +945,6 @@ Le soutien aux services à la personne repose sur la combinaison de dispositifs 
 [^31]: 31 Art. 18 de la loi de finances pour 2023, applicable aux déclarations des revenus 2022.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 <!-- tableau id=p056-t198 pages=56 -->
 - **Titre** : Tableau n° 5 : ciblage des principaux dispositifs de soutien
@@ -1012,7 +988,6 @@ b) Les taux de TVA : un arbitrage plus réglementaire que stratégique
 De 1999 à 2010, l’ensemble des services à la personne bénéficiaient d’un taux de 5,5 %. À partir de 2011, sous l’effet d’un effort de recentrage de la dépense fiscale sur les services essentiels et d’une volonté de mise en conformité au regard du droit européen, ce taux unique a été abandonné au profit de trois taux différents.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 ###### Schéma n° 6 : taux de TVA applicables aux services à la personne
 
@@ -1041,7 +1016,6 @@ Contrairement à la déduction forfaitaire, les exonérations de cotisations soc
 [^32]: 32 Décret n° 2013-510 du 17 juin 2013 fixant la liste des activités de services à la personne éligibles aux taux réduits de taxe sur la valeur ajoutée. 33 Annexe III de la directive TVA, qui mentionne : - 10) ter « le lavage de vitres et le nettoyage de logements privés » ; - 20) « les services de soins à domicile, tels que l’aide à domicile et les soins destinés aux enfants, personnes âgées, personnes malades ou personnes handicapées ». 34 La Commission a considéré que les « soins à domicile » visent uniquement les services de nature non-médicale qui ont pour objet la satisfaction des besoins de la vie courante étroitement liés à la santé et au bien-être des personnes, ainsi que les services qui visent à répondre à des besoins spécifiques des personnes dépendantes ou fragiles. 35 Sauf à le rattacher à « la rénovation et la réparation de logements privés » (point 10 bis de l’annexe III de la directive TVA). 36 La directive TVA ne mentionne pas cette activité dans son annexe III, mais oblige les États membres à exonérer les seules « leçons données, à titre personnel, par des enseignants et portant sur l'enseignement scolaire ou universitaire » (article 132).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 Cependant, ni les textes ni le bulletin officiel de la sécurité sociale n’indiquent clairement, parmi les 26 activités de services à la personne, celles qui sont éligibles à ces exonérations. Afin d’améliorer la lisibilité du dispositif et de sécuriser les pratiques, une clarification de la notion d’aide à domicile, mieux articulée avec la liste réglementaire des services à la personne, serait souhaitable.
 
@@ -1087,7 +1061,6 @@ Quatre régimes de cotisations, dont trois sont propres aux services à la perso
 Globalement, le régime des prestataires est plus favorable que celui des particuliers employeurs ; au sein de chaque catégorie, les publics fragiles sont avantagés. L’ampleur des écarts dépend toutefois fortement du niveau de salaire considéré : plus le salaire est proche du Smic, plus les prestataires sont avantagés par rapport aux particuliers employeurs. Le régime des particuliers employeurs devient plus favorable que celui des prestataires à partir de 1,5 Smic (cas général) ou 1,3 Smic (publics fragiles).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 ##### 3 - Les critères tenant aux caractéristiques des bénéficiaires
 
@@ -1128,7 +1101,6 @@ Prenant acte de la multiplicité et de la complexité des dispositifs de soutien
 [^41]: 41 GIR : les groupes iso-ressources correspondent aux niveaux de perte d’autonomie. 42 L’article 79 du projet de loi de finances prévoyait la suppression de l’exonération automatique du fait de l’âge, mais son exposé des motifs indiquait qu’il serait retiré lors de la discussion parlementaire, conformément à une annonce faite par le Premier ministre le 24 septembre 2019, trois jours avant la présentation du projet de loi de finances en Conseil des ministres. Il était précisé que des « mesures d’économies alternatives » seraient proposées par la ministre du travail et concertées ; ces annonces n’ont trouvé aucune traduction dans le champ des services à la personne.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 ##### 1 - Le Cesu, Pajemploi et le déploiement des « services + »
 
@@ -1169,7 +1141,6 @@ Toutefois, le retard concerne principalement les clients d’organismes prestata
 [^43]: 43 227 549 clients inscrits (soit 57 % de la cible), contre 245 654 particuliers employeurs (soit 82 % de la cible).
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 c) … mais différé pour les bénéficiaires de prestations sociales
 
@@ -1206,7 +1177,6 @@ Le crédit d’impôt concentre les enjeux financiers les plus significatifs, ma
 [^44]: 44 Cf. le discours du ministre des solidarités lors de l’examen du PLF 2022 au Sénat, le 8 novembre 2021 : « Cette réforme simplifiera la vie de millions de nos concitoyens qui doivent aujourd’hui avancer le montant de leur crédit d’impôt. Elle contribuera à accompagner le virage domiciliaire et l’essor du secteur des services à la personne et de l’aide à domicile. Elle simplifiera le développement du travail déclaré et favorisera ainsi l’ouverture des droits sociaux associés aux salariés concernés. ».
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 ##### 1 - Des redressements en hausse mais encore peu nombreux
 
@@ -1249,7 +1219,6 @@ Le déploiement de l’avance immédiate expose l’Urssaf à de nouveaux risque
 [^46]: 46 Cour des comptes, La détection de la fraude fiscale des particuliers, rapport public thématique, novembre 2023 47 Les dispositions de la loi du 23 octobre 2018 relative à la lutte contre la fraude ont permis d’engager la généralisation des accès croisés aux données individuelles. Ainsi, la DGFiP a signé avec différents partenaires des conventions ouvrant l’accès à ses applications. En parallèle, des travaux ont été engagés en vue d’ouvrir aux agents de la DGFIP un accès au répertoire national commun de la protection sociale (RNCPS).
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 De nouveaux travaux ont été lancés en 2023 pour améliorer la détection à partir d’indices et mettre en place des verrous permettant de limiter les risques. La loi de financement de la sécurité sociale pour 2024 prévoit ainsi de renforcer les critères d’éligibilité et de mettre en place un dépôt de garantie.
 
@@ -1276,7 +1245,6 @@ La Cour formule donc les recommandations suivantes :
 \3. mettre à jour de manière régulière et automatisée l’outil de suivi des flux financiers et en systématiser l’exploitation (ministère de l'économie, des finances et de la souveraineté industrielle et numérique, ministère du travail, de la santé et des solidarités).
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 \4. documenter les risques d’irrégularités et de fraudes afférents au crédit d’impôt pour l’emploi d’un salarié à domicile, et renforcer les actions de prévention dans ce domaine (ministère de l'économie, des finances et de la souveraineté industrielle et numérique, ministère du travail, de la santé et des solidarités).
 
@@ -1297,7 +1265,6 @@ La régulation des services à la personne s’insère dans un cadre très diff�
 Dans le contexte de la crise sanitaire, mais aussi des défaillances relevées dans certains établissements d’hébergement pour personnes âgées dépendantes (Ehpad), le débat sur la qualité de l’offre de services prodigués aux personnes en situation de fragilité prend une importance croissante. Mais la capacité à réguler, en amont, et les possibilités concrètes de contrôle, en aval, restent limitées.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 #### A - En amont de l’activité, une régulation formelle
 
@@ -1334,7 +1301,6 @@ Ces anomalies, parfois formelles, donnent lieu à un nombre réduit de suites50.
 [^48]: 48 L’enquête a permis de relever dans le département du Loiret une augmentation des « évènements indésirables graves » suivis par le département, qui sont passés de 9 en 2020 à 27 en 2021 et 36 en 2022. 49 75 % pour la campagne d’enquête de 2015-2016 sur 396 établissements, 70 % sur l’enquête de 2020 sur 308 établissements, 50 % sur 36 plateformes ou professionnels travaillant avec une structure de travaux à domicile en 2020. 50 239 avertissements et 7 suites contentieuses sur les contrôles de 2016, 133 avertissements et 11 suites contentieuses en 2020.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 ##### 2 - Une intervention qui s’arrête à l’entrée du domicile
 
@@ -1375,7 +1341,6 @@ Les difficultés de recrutement ont fortement augmenté depuis 2019. L’indicat
 [^54]: 54 Qui ne concerne pas les salariés des particuliers employeurs.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 Dans l’enquête Besoin en main-d’œuvre 2023 (Pôle emploi) les employeurs établissaient à 84,5 % la part des projets de recrutements jugés difficiles pour le métier d’aide à domicile et d’aide-ménagère. Selon les projections de France Stratégie et de la Dares56, les tensions de recrutement pourraient s’aggraver d’ici 2030 : le vivier de recrutement semble insuffisant pour compenser les départs des seniors. Ces métiers représentent surtout des professions de seconde partie de carrière.
 
@@ -1410,7 +1375,6 @@ Pour ce qui concerne les Saad non habilités, la loi de financement de la sécur
 [^59]: 59 L’arrêté du 23 décembre 2022 fixe à un plafond de 7,36 % à l’augmentation des prix des services d’aide et d’accompagnement à domicile pour 2023. 60 Fedesap, Observatoire national du domicile, Étude sur les réalités départementales de prise en charge de l’APA et la PCH, novembre 2021.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 b) Des métiers peu rémunérateurs malgré des augmentations récentes
 
@@ -1445,7 +1409,6 @@ Compte tenu de leurs caractéristiques, les emplois de services à la personne c
 [^64]: 64 Sarah Memmi, Elodie Rosankis, Marion Duval : Quels risques psychosociaux chez les salariées de l’aide à domicile ? Dares Analyses, 2021. 65 Cour des comptes, Les enjeux de la maîtrise des risques professionnels dans les établissements et services pour personnes âgées et personnes en situation de handicap, rapport sur l’application des lois de financement de la sécurité sociale, 2022. 66 Risques professionnels dans le secteur de l’aide et des soins à la personne : chiffres clés, ameli.fr, 2020. 67 D’après la Dares, sur 2021-2022, environ 79 % des aides à domicile et auxiliaires de vie sont employés en CDI tandis que l’emploi en CDD ne représente que 9 %.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 Selon Pôle emploi, peu de demandeurs d’emploi envisagent une reconversion professionnelle dans les métiers du secteur. Les entrées en formation des demandeurs d’emploi dans l’une des professions du secteur des services à la personne augmentent, passant de 10 524 entrées en formation en 2015 à 20 288 en 2022. Mais le taux de retour à l’emploi après une formation est encore faible, passant de 49 % en 2015 à 56 % en 2022.
 
@@ -1482,7 +1445,6 @@ De fait, les différentes modalités ne sont ni soumises aux mêmes règles ni �
 Ce besoin de clarification concerne d’abord l’arbitrage entre l’emploi direct et le mode prestataire et, au sein de ce dernier, l’équilibre entre les différentes catégories d’organismes. Enfin, deux régimes intermédiaires, l’auto-entrepreneuriat et le mode mandataire, devraient être davantage pris en compte dans la stratégie des pouvoirs publics.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 ##### 1 - Clarifier l’approche du mode prestataire
 
@@ -1525,7 +1487,6 @@ S’agissant des conditions de travail, il peut être difficile, pour les salari
 Enfin, le mode prestataire constitue en principe un atout en termes de professionnalisation, tandis que les particuliers employeurs continuent à se heurter à des obstacles de nature structurelle, en dépit des efforts consentis par la branche professionnelle. L’accès à la formation des salariés des particuliers reste entravé par une difficulté à obtenir l’accord du ou des employeurs pour planifier un départ en formation. La situation est un peu meilleure chez les prestataires, même si le cas des salariés à temps partiel et la prise en compte des qualifications obtenues dans la carrière restent des défis importants.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 Sur tous ces points, la neutralité passive des pouvoirs publics est à l’origine de coûts supplémentaires, sans amélioration significative de l’attractivité du secteur. Un positionnement clair des pouvoirs publics à l’égard du mode prestataire, assorti d’exigences sur la formation et les conditions de travail permettrait de sortir de ce statu quo insatisfaisant.
 
@@ -1562,7 +1523,6 @@ Le recours au micro-entrepreneur, non prévu explicitement par le code du travai
 La condition d’activité exclusive en fournit un exemple : s’il est aisé pour un organisme ou une entreprise de grande taille de s’y conformer, au besoin en filialisant ses différentes activités, cette exigence pénalise les très petites entreprises et les micro-entrepreneurs en les empêchant de compléter leurs revenus grâce à d’autres activités non salariées. Une modification législative récente69 permettra, à compter du 1er janvier 2025, de les dispenser de la condition d’activité exclusive, tout en plafonnant à 30 % la part du chiffre d’affaires réalisée hors du champ des services à la personne.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 En outre, peu de plateformes sont agréées pour exercer dans le domaine de la garde d’enfants ou (en mode mandataire) de l’aide à domicile pour les personnes âgées ou handicapées. La réforme du cahier des charges de l’agrément70, qui supprime l’existence d’un local d’accueil et prévoit la possibilité d’un accueil en ligne, vise à mieux prendre en compte les spécificités des plateformes numériques et à faciliter leur insertion dans le cadre réglementaire des services à la personne.
 
@@ -1603,7 +1563,6 @@ L’efficacité des soutiens aux services à la personne, dont le coût augmente
 L’évaluation de l’efficacité des soutiens suppose une formalisation des objectifs poursuivis et une approche globale de la combinaison des différents mécanismes. Or ces deux éléments font aujourd’hui défaut. Cela contribue à expliquer l’absence de suivi de l’impact des soutiens sur l’emploi, pourtant affiché comme le principal objectif, et l’insuffisante utilisation des données disponibles. Dans leurs réponses aux observations provisoires de la Cour, les administrations n’ont pas contesté la faiblesse de l’évaluation et n’ont fourni aucune donnée nouvelle susceptible de contredire les constats qui suivent.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 #### A - Une absence de suivi de la création d’emplois
 
@@ -1636,7 +1595,6 @@ Ces travaux mesurent l’effet de réformes ponctuelles, qui permettent d’effe
 [^73]: 73 Clément Carbonnier, Nathalie Morel, Étude sur les politiques d’exemptions fiscales et sociales pour les services à la personne, LIEPP Policy Brief, n° 38, octobre 2018. 74 Claire Marbot, Thèse, Les services à la personne en France : étude descriptive de trois évaluations de politiques publiques, avril 2013. 75 Claire Marbot, Delphine Roy, Insee, Direction des études et synthèses économiques, document de travail, Évaluation de la transformation de la réduction d’impôt en crédit d’impôt pour l’emploi de salariés à domicile en 2007, juillet 2011.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 #### B - Des outils internes de suivi peu utilisés
 
@@ -1683,7 +1641,6 @@ Il est donc regrettable que la maquette n’ait pas été actualisée depuis sa 
 [^77]: 77 L’écart entre ce chiffre et celui fourni supra s’explique principalement par la prise en compte des aides de la Sécurité sociale et des collectivités territoriales. 78 Ce constat s’explique notamment par le fait que les retraités et inactifs n’étaient alors pas éligibles au crédit d’impôt mais uniquement à la réduction d’impôt.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 ## II - Des résultats modestes au regard des objectifs affichés et des moyens mobilisés
 
@@ -1710,7 +1667,6 @@ La corrélation étroite entre niveau de revenus et recours aux services à la p
 Elle suggère, surtout, que l’effet incitatif des soutiens financiers est plus fort à l’égard des personnes aux revenus intermédiaires qu’à l’égard des foyers très modestes (qui ne sont pas en mesure de supporter le reste à charge, aussi réduit soit-il) ou très aisés (moins sensibles à la contrainte financière). Une réflexion quant à un ciblage de la dépense, fondée sur une analyse économétrique de la sensibilité au prix, gagnerait à être conduite, notamment pour mesurer l’effet d’aubaine et, le cas échéant, ajuster les modalités de soutien.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 #### B - Un impact réel sur le travail dissimulé mais quasi-nul sur la création d’emplois
 
@@ -1751,7 +1707,6 @@ Un tel dispositif annule les gains pour les finances publiques de la déclaratio
 [^80]: 80 Dares, Services à la personne, baisse du travail non déclaré en 2017, Dares résultats n° 70, décembre 2021, 81 Voir en ce sens : Claire Marbot, Thèse, Les services à la personne en France : étude descriptive de trois évaluations de politiques publiques, avril 2013. 82 Selon les données Urssaf, le salaire net pour une heure de ménage (particulier employeur) était de 11,38 € en 2021. Le coût brut pour l’employeur (public non fragile), compte-tenu des exonérations de charges, était de 18,69 €, soit 9,35 € après crédit d’impôt.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 Ce constat doit conduire à s’interroger sur l’utilité de maintenir les aides au niveau actuel. Cette réflexion gagnerait à s’appuyer sur une analyse mieux documentée du lien entre incitation financière et progression du travail déclaré. En effet, les données Eurostat83 ne montrent pas de corrélation évidente entre le niveau de soutien et le taux de travail informel : en 2020, la France affichait un taux de travail informel plus bas que la moyenne européenne pour le ménage (10 % contre 16 %), mais plus élevé pour le jardinage (27 % contre 13 %). Il semble exister, dans la plupart des pays européens d’une part incompressible de travail informel (20 % à 25 %) peu dépendante du niveau de soutien de l’État.
 
@@ -1788,7 +1743,6 @@ En outre, le recours aux services à la personne qui augmente nettement avec l�
 Source : Cour des comptes, à partir des données fiscales (déclarations d’impôts 2021)
 
 <!-- p. 102 -->
-<!-- entete-page: 102 COUR DES COMPTES -->
 
 b) L’aide au maintien à domicile appelle une réflexion globale
 
@@ -1823,7 +1777,6 @@ Le présent rapport n’a pas pour objet d’étudier la pertinence respective d
 [^84]: 84 La garde à domicile est souvent un choix par défaut lié au manque de places en crèches ou auprès d’assistantes maternelles : seuls 46 % des parents déclarent que cette solution était leur premier choix.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 COUR DES COMPTES -->
 
 La Cour rappelle donc aux pouvoirs publics la nécessité d’inclure la question de la garde à domicile et de son financement dans la réflexion sur la création d’un service public de la petite enfance, dans le prolongement des recommandations du rapport sur l’application des lois de financement de la sécurité sociale de 202285, qui recommandait une refonte du dispositif d’aides à l’accueil et à la garde du jeune enfant, en veillant à éviter tout surcroît de dépense pour la branche famille.
 
@@ -1856,7 +1809,6 @@ Elle suppose en outre une clarification des objectifs poursuivis, qui relève du
 Afin de préserver les activités qui relèvent des politiques sociales et qui correspondent le plus souvent à des dépenses contraintes, dans un contexte marqué par le vieillissement de la population et par le manque de solutions d’accueil en établissement, les pistes de réforme suggérées par la Cour font porter l’effort prioritairement sur les « activités de la vie quotidienne ».
 
 <!-- p. 106 -->
-<!-- entete-page: 106 COUR DES COMPTES -->
 
 Comme la direction générale des entreprises et la directrion générale de la cohésion sociale le soulignent, ces activités peuvent aussi bénéficier aux personnes confrontées à une perte d’autonomie et contribuer ainsi à la stratégie dite du « virage domiciliaire ». Toute réforme doit donc être précédée d’une analyse fine de l’impact sur les différentes catégories de consommateurs. Les effets sur les publics les plus fragiles pourraient, le cas échéant, être compensés par une révision des prestations sociales (règles d’éligibilité, nature des dépenses prises en compte, taux de prise en charge), voire par une différenciation des soutiens au profit des personnes concernées.
 
@@ -1897,7 +1849,6 @@ La direction de la législation fiscale, tout en soulignant la conformité du r�
 La remise à plat du dispositif d’exonérations de cotisations sociales, complexe et peu lisible, suppose :
 
 <!-- p. 108 -->
-<!-- entete-page: 108 COUR DES COMPTES -->
 
 - d’abord de clarifier les intentions des pouvoirs publics à l’égard des modalités de recours aux services à la personne (cf. chapitre III) : la lutte contre le travail dissimulé, qui constitue la raison d’être principale de ces exonérations, pourrait inciter à les recentrer sur les particuliers employeurs ; à l’inverse, octroyer un avantage comparatif aux prestataires peut être justifié au nom de la professionnalisation du secteur et de la garantie de qualité des prestations ;
 
@@ -1936,7 +1887,6 @@ On pourrait donc envisager de substituer au crédit d’impôt un mécanisme d�
 Cette réforme radicale se traduirait par une économie significative : le montant total des cotisations sociales perçues s’élevait en 2021 à 4,6 Md€, soit un montant inférieur à celui de la dépense fiscale afférente aux dépenses 2021 (5,5 Md€ hors avance immédiate).
 
 <!-- p. 110 -->
-<!-- entete-page: 110 COUR DES COMPTES -->
 
 Les inconvénients d’une telle réforme ne doivent toutefois pas être
 
@@ -1977,7 +1927,6 @@ Ce scénario a la préférence de la direction générale du Trésor, qui relèv
 À défaut et dans l’hypothèse où les activités relevant de l’autonomie et de la garde d’enfant seraient maintenues dans le champ du crédit d’impôt, une modulation de l’avantage fiscal, préservant les activités répondant à des besoins sociaux, permettrait une diminution équivalente de la dépense publique en concentrant l’effort sur les activités de la vie quotidienne. Ce scénario repose sur :
 
 <!-- p. 112 -->
-<!-- entete-page: 112 COUR DES COMPTES -->
 
 - une modulation du taux du crédit d’impôt, relevé à 60 % pour certaines activités (assistance aux personnes âgées, dépendantes ou en situation de handicap, garde d’enfants) ou pour certains contribuables (en fonction de critères d’âge, de dépendance ou de composition du foyer), et abaissé à 40 % dans les autres cas ; le taux majoré permettrait de compenser l’impact sur les publics fragiles des modifications proposées en matière de TVA et de cotisations, en complément du rôle joué par les prestations sociales ;
 
@@ -2016,7 +1965,6 @@ Quel que soit le scénario retenu, le crédit d’impôt pourrait ainsi être mo
 Une telle différenciation, qui existe déjà pour la garde d’enfants dans les barèmes du complément de libre choix du mode de garde (CMG), peut également s’appuyer sur des exemples étrangers, comme en Finlande (cf. supra). Elle permettrait de traduire, dans les dispositifs de soutien, l’objectif de professionnalisation et de structuration affiché par les pouvoirs publics.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 COUR DES COMPTES -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -2055,7 +2003,6 @@ relever le seuil, et clarifier le périmètre des activités éligibles (minist�
 Acoss ............ Agence centrale des organismes de sécurité sociale ACTP ........... Allocation compensatrice pour tierce personne AEEH ........... Complément d’allocation et d’éducation pour l’enfant handicapé ANSP ........... Agence nationale des services à la personne APA .............. Allocation personnalisée d’autonomie APNI ............ Association paritaire nationale interbranche ASV .............. Loi d’adaptation au vieillissement CAF .............. Caisse d’allocations familiales CAS .............. Centre d’analyses stratégiques CCMSA ........ Caisse centrale de la mutualité sociale agricole Cesu .............. Chèque emploi service universel CGI ............... Code général des impôts CMG ............ Complément du libre choix du mode de garde Cnaf .............. Caisse nationale des allocations familiales Cnam ............ Caisse nationale d’assurance maladie Cnav ............. Caisse nationale d’assurance vieillesse CNSA ........... Caisse nationale de solidarité pour l’autonomie Dares ............ Direction de l’animation, de la recherche, des études et des statistiques DDETS ......... Direction départementale de l’emploi, du travail et des solidarités DGCS ........... Direction générale de la cohésion sociale DGE ............. Direction générale des entreprises DGEFP ......... Délégation générale à l’emploi et à la formation professionnelle DGFIP .......... Direction générale des finances publiques DLF .............. Direction de la législation fiscale Drees ............ Direction de la recherche, des études, de l’évaluation et des statistiques DSN .............. Déclaration sociale nominative Ehpad ........... Établissement d’hébergement pour personnes âgées dépendantes ETP .............. Équivalent temps plein Fedesap......... Fédération française des services à la personne
 
 <!-- p. 118 -->
-<!-- entete-page: 118 COUR DES COMPTES -->
 
 Fepem ........... Fédération des particuliers employeurs de France Fesp .............. Fédération du service au particulier Insee ............. Institut national de la statistique et des études IAE ............... Insertion par l’activité économique Igas ............... Inspection générale des affaires sociales Ircem ............ Institution de prévoyance et retraite collective des employés de maison IGF ............... Inspection générale des finances Liepp ............ Laboratoire interdisciplinaire des politiques publiques MDSAP ........ Maison des services à la personne Paje ............... Prestation d’accueil du jeune enfant PCH .............. Prestation de compensation du handicap OCDE ........... Organisation de coopération et de développement économique Saad .............. Services d’aide et d’accompagnement à domicile Smic ............. Salaire minimum de croissance Spasad .......... Services polyvalents d'aide et de soins à domicile Ssiad ............. Services de soins infirmiers à domicile TVA ............. Taxe sur la valeur ajoutée Urssaf ........... Union de recouvrement des cotisations de sécurité sociale
 
@@ -2075,7 +2022,6 @@ et d’allocations familiales
 <!-- /sommaire -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 COUR DES COMPTES -->
 
 ### Annexe n° 1 : présentation des dispositifs de soutien aux services à la personne
 
@@ -2142,7 +2088,6 @@ De 1999 à 2010, tous les services à la personne bénéficiaient d’un taux r�
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 COUR DES COMPTES -->
 
 TVA : taux de 5,5 %
 
@@ -2226,7 +2171,6 @@ Les associations de services aux personnes agréées ou autorisées ne sont pas 
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 COUR DES COMPTES -->
 
 TVA : exonération des services rendus par les associations agréées
 
@@ -2299,7 +2243,6 @@ Les exonérations de cotisations sociales, réservées aux particuliers employeu
 [^90]: 90 Par ailleurs, entre 2006 et 2011, les employeurs qui optaient pour la déclaration du salaire réel plutôt que pour l’assiette forfaitaire bénéficiaient d’un abattement de 15 points de cotisations patronales ; cet abattement, qui correspondait à une diminution de près de 50 % du taux des cotisations patronales de sécurité sociale, était dans la plupart des cas plus avantageux que l’assiette forfaitaire. Il a été supprimé le 1er janvier 2011.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 COUR DES COMPTES -->
 
 Elles bénéficient uniquement aux activités relevant de « l’aide à domicile » (art. L.241-10 CSS, qui ne définit pas cette notion91), exercées auprès de « publics fragiles » (cf. encadré). Depuis 2019, les modalités de calcul de l’exonération diffèrent selon le mode de recours aux services à la personne.
 
@@ -2358,7 +2301,6 @@ S’y ajoutent, lorsque l’activité est assurée par un organisme prestataire 
 [^93]: 93 Article L. 241-10 du code de la sécurité sociale. 94 Il s’agit en pratique des personnes relevant des « groupes iso-ressources » (GIR) 1 à 4 de la grille Aggir (Autonomie Gérontologie Groupes Iso Ressources). 95 Personnes relevant des GIR 5 et 6.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 COUR DES COMPTES -->
 
 <!-- tableau id=p128-t195 pages=128 -->
 - **Titre** : Principales évolutions des dispositifs de soutien depuis 2005
@@ -2411,7 +2353,6 @@ La délégation générale à l’emploi et à la formation professionnelle esti
 [^96]: 96 Dares, L’insertion par l’activité économique en 2021, février 2023. 97 En dehors aides au poste, les associations intermédiaires bénéficient également d'aides des conseils départementaux et d'une exonération de TVA. L’effort public total est évalué à 8000 € par ETP, dont 1 500 € au titre de l’aide au poste.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 COUR DES COMPTES -->
 
 Les services à la personne sont par ailleurs concernés par l’expérimentation en cours du statut d’entreprise d’insertion par le travail indépendant (EITI), promu notamment par l’association « Lulu dans ma rue ». Ce statut expérimental, qui ouvre droit à des aides au poste d’environ 5 500 € par poste, est aujourd’hui reconnu à une dizaine de structures.
 
@@ -2454,7 +2395,6 @@ La part de ces dépenses fiscales et sociales bénéficiant aux services à la p
 En 2021, la mission d’évaluation du crédit d’impôt famille soulignait la difficulté à ventiler la dépense fiscale entre les catégories de dépenses éligibles. Sur la base d’estimations, elle concluait que les dépenses associées à la réservation de places en crèche représentaient 90 % de l’ensemble, ce qui signifie que 10 % au plus de la dépense fiscale (soit 15 M€) bénéficie aux services à la personne.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 COUR DES COMPTES -->
 
 ### Annexe n° 2 : la dépense de l’État en faveur des services à la personne
 
@@ -2497,7 +2437,6 @@ Ainsi, la part de l’exonération en faveur des prestataires d’aide à domici
 [^103]: 103 D’abord à travers l’affectation d’une fraction de TVA et, depuis 2016, sur crédits budgétaires (programme 103). 104 Fin 2022, l’État était débiteur au titre des exonérations en faveur des publics fragiles (- 132,5 M€) mais créancier au titre de la déduction forfaitaire de cotisations patronales (+ 283 M€). 105 essentiellement la TVA (branche maladie) et dans une moindre mesure la taxe sur les salaires (branches famille et vieillesse). 106 principalement par les missions Travail et emploi et Outre-mer.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 COUR DES COMPTES -->
 
 Ce changement de présentation, globalement neutre du point de vue du solde budgétaire, est bienvenu : il évite en effet de comptabiliser au titre du dispositif sectoriel un « coût » purement théorique qui ne correspond pas à un avantage spécifique accordé au secteur.
 
@@ -2528,7 +2467,6 @@ En 2014, le coût global de la prise en charge de la perte d’autonomie des per
 [^108]: 108 Groupe iso-ressources (GIR) estimé, indicateur de Katz (capacité à réaliser 6 activités de la vie quotidienne) ou de Colvez (perte de mobilité). 109 Source : Direction de la recherche, des études, de l'évaluation et des statistiques (Drees), L’aide et l’action sociale en France, édition 2022. 110 Cf. Cour des comptes, Les services de soins à domicile, décembre 2021. 111 La Cour rappelle toutefois que « le constat d’un coût deux fois moindre pour les dépenses publiques de l’accompagnement à domicile par rapport à la prise en charge en établissement doit être relativisé. En effet, il n’est établi que lorsque l’on compare l’ensemble de l’offre d’aide à domicile, délivrée essentiellement par des services d’aide et d’accompagnement à domicile (Saad) qui assurent des prestations de ménage et d’aide à la vie quotidienne, à des institutions médicalisées, dotées de médecins et de personnels soignants qualifiés. En revanche, les coûts publics sont commensurables si l’on restreint la comparaison aux soins techniques, comme le démontre la Cour en comparant les dépenses publiques moyennes par place entre Ssiad et établissements d’hébergement pour personnes âgées dépendantes (Ehpad). ».
 
 <!-- p. 136 -->
-<!-- entete-page: 136 COUR DES COMPTES -->
 
 ##### L’allocation personnalisée d’autonomie (APA)
 
@@ -2573,7 +2511,6 @@ D’une part, la dépense effective moyenne des allocataires de l’APA (483 €
 [^115]: 115 Source : Drees, L’aide et l’action sociales en France, édition 2022.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 COUR DES COMPTES -->
 
 <!-- tableau id=p138-t246 pages=138 -->
 - **Titre** : Tableau n° 10 : dépenses liées à la dépendance à domicile en 2017 (en M€)
@@ -2623,7 +2560,6 @@ La garde des enfants de moins de trois ans reste majoritairement assurée par le
 [^118]: 118 Drees, Études et résultats n° 1257, février 2023.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 COUR DES COMPTES -->
 
 ###### Graphique n° 9 : évolution du mode de garde ou d'accueil principal des enfants de moins de trois ans en semaine, entre 2002 et 2021
 
@@ -2652,7 +2588,6 @@ Selon le rapport de l’Igas et de l’IGF précité, les études tendent à pro
 [^120]: 120 Source : Enquête annuelle Aide sociale réalisée par la Drees.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 COUR DES COMPTES -->
 
 <!-- tableau id=p144-t210 pages=144 -->
 - **Titre** : Tableau n° 11 : mode de garde ou d’accueil principal des enfants de moins de trois ans, en journée et en semaine, en 2021
@@ -2713,7 +2648,6 @@ En deuxième lieu, elle est davantage aidée en valeur absolue, mais moins en te
 [^121]: 121 L’ensemble des chiffres ci-dessous sont tirés du rapport sur L’accueil du jeune enfant en 2020, publié par l’Observatoire national de la petite enfance (Cnaf).
 
 <!-- p. 146 -->
-<!-- entete-page: 146 COUR DES COMPTES -->
 
 ###### Graphique n° 10 : reste à charge mensuel en 2021 pour une famille biactive, selon le mode d’accueil (en €)
 
@@ -2738,7 +2672,6 @@ Estimé par l’Observatoire national de la petite enfance de la Cnaf, l’effor
 Ce montant se répartirait de la façon suivante : 4,6 Md€ pour l’accueil individuel (assistantes maternelles et garde à domicile), 6,6 Md€ pour l’accueil en établissement, 0,5 Md€ pour la scolarisation, 1,3 Md€ pour l’accueil par les familles, auxquelles s’ajouteraient 1,7 Md € de dépenses fiscales. Cela représente un peu plus d’un quart du coût total de la politique familiale.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 COUR DES COMPTES -->
 
 Au sein de cet ensemble, la dépense publique spécifiquement consacrée à la garde à domicile peut être estimée à 490 M€, soit environ 3 % de l’effort total consacré à l’accueil des enfants de moins de trois ans (et 758 M€, soit 2 % du total de la dépense en faveur de l’accueil des enfants de moins de six ans).
 
@@ -2781,7 +2714,6 @@ Au total, et sous réserve de ces limites méthodologiques :
 [^125]: 125 Tableau figurant en page 6 du rapport, auquel est joint le commentaire suivant : « La dépense fiscale n’étant pas réservée à la garde d’enfants, il n’est pas possible d’isoler la quote-part liée à la garde d’enfants à domicile. Le montant affiché correspond à l’estimation réalisée par la direction de la législation fiscale de la quote-part du coût de ce crédit d’impôt sur la population des foyers fiscaux susceptibles d’être concernés par la garde d’enfants à domicile. Cette estimation est certainement un majorant de la part de ce crédit d’impôt dédié à la garde d’enfant à domicile ». 126 Coût total (125 M€ en 2020) x 4 % (part de la garde d’enfants dans l’activité des prestataires du secteur privé à but lucratif).
 
 <!-- p. 150 -->
-<!-- entete-page: 150 COUR DES COMPTES -->
 
 ### Annexe n° 5 : régimes de cotisations sociales applicables aux particulier employeur et le prestataire
 
@@ -2831,7 +2763,6 @@ Comparés aux régimes applicables aux publics non fragiles, ces régimes dérog
 Au total, le régime des prestataires est plus avantageux que celui des particuliers-employeurs jusqu’à 1,3 Smic environ, ce qui correspond à la majorité des cas (d’après les données Dares, le salaire médian est proche de 1,2 Smic).
 
 <!-- p. 152 -->
-<!-- entete-page: 152 COUR DES COMPTES -->
 
 <!-- tableau id=p152-t210 pages=152 -->
 - **Titre** : Tableau n° 14 : montant des cotisations patronales en fonction du salaire horaire et des modalités d’emploi
@@ -2869,7 +2800,6 @@ Les recommandations de la Cour sont présentées sous forme de scénarios :
 - une modulation des taux et des plafonds du crédit d’impôt, distinguant les activités répondant à des besoins sociaux et les autres activités de la vie quotidienne (scénario 2).
 
 <!-- p. 154 -->
-<!-- entete-page: 154 COUR DES COMPTES -->
 
 <!-- tableau id=p154-t198 pages=154 -->
 - **Titre** : Tableau n° 15 :  scénarios de réforme du crédit d’impôt
@@ -2905,7 +2835,6 @@ L’Urssaf-caisse nationale a publié en décembre 2022 un bilan statistique sur
 [^127]: 127 Stat’ur bilan n°355.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 COUR DES COMPTES -->
 
 La Dares a fourni à la Cour les heures prestées en 2021, réparties entre modes prestataires et mandataires, et distinguant entreprises, micro-entrepreneurs, organismes publics et secteur non lucratif. La ventilation des heures entre les familles d’activités a été construite en appliquant au nombre d’heures total de 2021 la ventilation de 2020, en l’absence de données plus récentes. La Dares souligne toutefois que l’année 2020 n’est pas pleinement représentative compte tenu de l’impact de la crise sanitaire qui a pu modifier la structure de la consommation, au détriment des activités de la « vie quotidienne ».
 
@@ -2948,7 +2877,6 @@ Les montants de revenus disponibles estimés sont ceux de contribuables aisés �
 Les montants des prestations sociales perçues par certains des profils (cas n° 1 et cas n° 3) ont été estimés par référence aux moyennes constatées pour ce type de foyer.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 COUR DES COMPTES -->
 
 Cas n° 1 – personne âgée dépendante
 
@@ -2981,7 +2909,6 @@ Les utilisateurs qui n’ont recours qu’à des services de la vie quotidienne 
 Cette augmentation est légèrement accrue sous l’effet de la réforme du crédit d’impôt, quel que soit le scénario retenu, du fait de la baisse du taux du crédit d’impôt sur les services de la vie quotidienne, et de la suppression de la majoration pour enfant à charge. Au total, le reste à charge augmente d’environ 30 %.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 COUR DES COMPTES -->
 
 Cas n° 3 – couple avec enfant gardé à domicile
 

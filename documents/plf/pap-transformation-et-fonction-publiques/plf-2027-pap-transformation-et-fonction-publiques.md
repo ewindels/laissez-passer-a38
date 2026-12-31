@@ -130,7 +130,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Transformation et fonction publiques
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique de la mission
 
@@ -153,7 +152,6 @@ La DGAFP continuera en 2027 de déployer son projet stratégique « DGAFP 2030 �
 L’année 2027 sera notamment marquée par la montée en puissance du Groupe des instituts du service public (G-ISP), créé en janvier 2026 et issu de la fusion, au 1er janvier 2027, des instituts régionaux d’administration, afin de consolider l’outil de formation des cadres intermédiaires de l’État et améliorer son adaptation aux nouveaux enjeux de l’administration. La DGAFP poursuivra également les chantiers engagés en matière d’égalité professionnelle, de protection des agents, de lutte contre les violences sexistes et sexuelles, de protection sociale complémentaire et de logement des agents publics.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 9 -->
 
 Elle accompagnera parallèlement la mobilité et les reconversions, le renforcement de l’attractivité à travers la marque employeur « Choisir le service public », la formation tout au long de la vie, le pilotage des ressources humaines par la donnée et la réflexion sur l’utilisation de l’intelligence artificielle. Les négociations engagées en 2026 sur l’égalité professionnelle et le déploiement de l’intelligence artificielle contribueront à structurer ces évolutions. 2/ Accélérer la rénovation, la rationalisation et l’adaptation du parc immobilier de l’État
 
@@ -164,12 +162,10 @@ En 2027, la DITP accompagnera une nouvelle étape de la transformation de l’ac
 Le plan « Notre IA » doit passer de l’expérimentation à une diffusion maîtrisée des usages de l’intelligence artificielle dans les administrations, avec le développement de solutions interministérielles, l’accompagnement des agents et l’évaluation des gains d’efficience, dans le respect des exigences de cybersécurité, de protection des données et de maîtrise des risques. La DITP poursuivra également l’internalisation des compétences de transformation grâce à l’Agence de conseil interne de l’État, afin de limiter le recours au conseil externe, ainsi que l’action du pôle interministériel d’achat de prestations intellectuelles de conseil. Le réseau des laboratoires interministériels d’innovation territoriale continuera d’accompagner les administrations déconcentrées et de diffuser les innovations au plus près des territoires. Enfin, l’arrêt des nouveaux investissements du FTAP marque l’achèvement d’un cycle : les bénéficiaires poursuivront en 2027 la documentation des économies réalisées. Le programme continuera également à soutenir la participation citoyenne à travers le Centre interministériel de la participation citoyenne et la plateforme « Agora », devenue l’outil de référence pour les consultations citoyennes en ligne de l’État.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 11 -->
 
 ## Récapitulation des crédits et des emplois
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLF – PAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION POUR 2026 ET 2027
 
@@ -212,7 +208,6 @@ Le plan « Notre IA » doit passer de l’expérimentation à une diffusion maî
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 13 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2026, 2027, 2028 ET 2029
 
@@ -282,15 +277,12 @@ Le plan « Notre IA » doit passer de l’expérimentation à une diffusion maî
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 15 -->
 
 ##### CONTRIBUTION AU FINANCEMENT DES PENSIONS DE RETRAITE DES FONCTIONNAIRES DE L’ÉTAT
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2026
 
@@ -327,7 +319,6 @@ Le plan « Notre IA » doit passer de l’expérimentation à une diffusion maî
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 17 -->
 
 ## Budget européen
 
@@ -343,7 +334,6 @@ Le plan « Notre IA » doit passer de l’expérimentation à une diffusion maî
 # PROGRAMME 348 : Performance et résilience des bâtiments de l'État et de ses opérateurs
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -360,7 +350,6 @@ L’exercice 2027 s’inscrit dans ce contexte général. Si aucune opération n
 Il s’agit en premier lieu de l’adaptation au changement climatique. Sur le fondement de la doctrine d’orientation stratégique pour la prise en compte des épisodes de chaleur dans la conception, la réhabilitation et l’exploitation-maintenance des bâtiments de l’État, diffusée par la DIE en juillet 2026, la feuille de route consacrée à la transition écologique sera actualisée. La gestion de l’eau sur le parc immobilier de l’État est également un enjeu majeur. Plus largement, les travaux porteront sur la question de la résilience du parc immobilier de l’État.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 21 -->
 
 En s’appuyant sur les schémas immobiliers stratégiques des ministères, des préfets de région et des opérateurs, ces orientations s’inscrivent naturellement dans les études portées par le programme 348.
 
@@ -385,7 +374,6 @@ En découle ainsi une évolution de la maquette du présent projet annuel de per
 ##### INDICATEUR 2.1 : Efficience énergétique - Coût du kwhep économisé - Cités administratives
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLF – PAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -422,7 +410,6 @@ Mode de calcul : L’indicateur, répondant pleinement à l’objectif de transi
 La rénovation ou, dans un nombre de cas limité, la reconstruction (sans artificialisation des sols) de 36 cités administratives ont permis de réduire la consommation énergétique de ces bâtiments emblématiques de la présence de l’État sur le territoire, en luttant contre leur obsolescence, en adéquation avec les orientations de la politique immobilière de l’État et les schémas directeurs immobiliers régionaux. En outre, la densification des locaux des cités lauréates, par l’intégration de nouveaux services, ont également contribué à réduire les dépenses énergétiques de l’État, ainsi qu’à limiter la contribution du parc à l’artificialisation, dès lors que des biens locatifs ou domaniaux actuellement occupés par ces services sont libérés.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 23 -->
 
 La cible reste identique à celle annoncée en PAP 2026.
 
@@ -457,7 +444,6 @@ Le P348 contribuant aujourd’hui essentiellement au financement de projets de r
 La cible affiche un montant de gains énergétiques attendus de 54 885 735 kWhef/an. Sa construction s’attache à ne prendre en compte que les gains énergétiques attendus à l’issue des projets dont les travaux ont déjà été notifiés. L’indicateur est ainsi constitué à date à partir d’un panel de 31 opérations, dont 11 cumulent à elles seules 88 % des gains d’énergie et 86 % des gains surfaciques. Il s’agit des travaux de la cité administrative de Nanterre, des deux bâtiments de l’administration centrale de l’Écologie à la Défense, de la rénovation du bâtiment du Corps Central Nord du château de Versailles, de la caserne de la gendarmerie mobile Moyne à Orange, du bâtiment AB du Campus Lettres et Sciences Humaines de Nancy - Université de Lorraine, du bâtiment « T » du campus de Valrose de l’université côte d’Azur, du site de l’office français de la biodiversité à Saint-Mandé, du centre des finances publiques de St Charles à Marseille, du datacenter interministériel de la direction nationale des statistiques et du commerce extérieur à Toulouse, du site Paganini du centre des finances publiques à Paris et de la résidence étudiante de Jean-Zay à Lille.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLF – PAP – Budget général / Budget annexe -->
 
 L’atteinte de la cible associée à cet indicateur est suivie par la DIE qui est associée à la gouvernance des projets immobiliers. Elle s’assure dans ce cadre du maintien des objectifs initialement annoncés par les porteurs de projet en matière de gains énergétiques.
 
@@ -504,7 +490,6 @@ L’ensemble des cités administratives intégrées à ce programme de rénovati
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 25 -->
 
 Précisions méthodologiques
 
@@ -537,7 +522,6 @@ La rénovation des cités administratives prévoyait un objectif de rationalisat
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLF – PAP – Budget général / Budget annexe -->
 
 Précisions méthodologiques
 
@@ -558,7 +542,6 @@ La cible reste identique à celle annoncée en PAP 2026.
 L’ensemble des cités administratives intégrées à ce programme de rénovation étant par ailleurs aujourd’hui réceptionnées (à l’exception d’une partie de la cité de Bordeaux et de celle de Strasbourg), les cibles ci-dessus correspondent aux données qui ont été révisées et fiabilisées en fonction, d’une part, des données actualisées au gré des livraisons successives des cités rénovées et en fonction, d’autre part, des objectifs mis à jour dans le cadre de la réception à venir des deux dernières cités. Les indicateurs « cités administratives », qui n’auront plus lieu d’être à partir de l’exercice 2028, seront clôturés.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 27 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -599,7 +582,6 @@ L’ensemble des cités administratives intégrées à ce programme de rénovati
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p028-t236 pages=28 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -640,7 +622,6 @@ L’ensemble des cités administratives intégrées à ce programme de rénovati
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -659,7 +640,6 @@ L’ensemble des cités administratives intégrées à ce programme de rénovati
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 31 -->
 
 ### Dépenses pluriannuelles
 
@@ -691,7 +671,6 @@ L’ensemble des cités administratives intégrées à ce programme de rénovati
 L’écoulement des CP sur AE antérieures à 2027 représente une part significative (soit 90 %) dans le montant des CP demandés sur 2027, le volume des restes à payer étant significativement plus important que celui des AE ouvertes pour 2027.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -729,7 +708,6 @@ Les 8 M€ en AE positionnés sur l’action 11 « Études » doivent financer d
 Les 48,4 M€ en AE associés à l’action 12 « Travaux et gros entretien à la charge du propriétaire » sont majoritairement dédiés à la poursuite des opérations de rénovation lourde actuellement déjà en cours de réalisation ou devant être lancées d’ici le 31 décembre 2026, notamment les travaux de la cité administrative de Nanterre ou le site Vaillant à Dijon (Côte-d’Or). D’autres opérations sont d’une ampleur plus réduite comme la rénovation des sites des directions départementales des territoires de la Loire (Roanne/Waldeck-Rousseau) et de l’Aude (Carcassonne) ou de la direction régionale des finances publiques des Bouches-du-Rhône (Marseille/Saint-Charles). Il convient de souligner que le plan de rénovation des cités administratives, lancé en 2019, s’achève en 2026, hors le cas particulier de la cité de Strasbourg.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 33 -->
 
 #### ACTION (1,3 %)
 
@@ -755,7 +733,6 @@ Il est prévu que l’action 13 « Acquisitions, construction » soit uniquement
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLF – PAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -799,7 +776,6 @@ Il est prévu que l’action 13 « Acquisitions, construction » soit uniquement
 # PROGRAMME 349 : Accès, qualité et transformation des services publics
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -826,7 +802,6 @@ La DITP poursuivra également la démarche « France Simplification », qui perm
 \2. Accélération de la transformation numérique et du déploiement de l’intelligence artificielle, dans le respect des exigences de sécurité et de protection des données La transformation numérique constitue un levier essentiel de simplification des démarches, d’amélioration de la qualité du service rendu et de maîtrise des coûts. Le renforcement du suivi des démarches administratives devra permettre d’assurer leur qualité, leur disponibilité, leur accessibilité et leur sécurité, dans un contexte marqué par un renforcement légitime des exigences en matière de cybersécurité.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 37 -->
 
 La poursuite du déploiement interministériel du plan « Notre IA » constituera un axe majeur en 2027. Il s’agit de passer de l’expérimentation à une diffusion maîtrisée des usages de l’intelligence artificielle dans les administrations, au bénéfice des agents et des usagers. Le développement de solutions interministérielles, l’accompagnement des agents, la diffusion des compétences et l’évaluation des usages devront permettre de dégager des gains d’efficience afin d’améliorer le service rendu à l’usager et de simplifier le quotidien des agents, tout en garantissant la sécurité, la protection des données et la maîtrise des risques. La DITP pilote le déploiement de l’intelligence artificielle sur le volet métiers ; la DINUM conserve les aspects techniques, notamment la fourniture du socle interministériel d’IA générative.
 
@@ -855,7 +830,6 @@ Dans ce contexte, les bénéficiaires du fonds poursuivront la documentation des
 Sous l’autorité du ministre en charge des relations avec le Parlement, le programme 349 continuera à soutenir les actions interministérielles en matière de participation citoyenne, notamment à travers le Centre interministériel de la participation citoyenne (CIPC), qui accompagne les administrations dans la conception, la conduite et l’évaluation des démarches participatives et assure le point de contact national du Partenariat pour un Gouvernement Ouvert (PGO).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLF – PAP – Budget général / Budget annexe -->
 
 Les crédits prévus en 2027 permettront de financer la maintenance de la plateforme « Agora », entièrement internalisée depuis 2024, et qui permet aux administrations de concevoir et conduire des consultations citoyennes en ligne puis d’en analyser les résultats. La circulaire n° 6540/SG du Premier ministre, datée du 23 juin 2026, en a rendu l’utilisation obligatoire pour les consultations citoyennes en ligne conduites par les ministères, administrations, préfets et opérateurs de l’État, hors démarches réglementaires.
 
@@ -896,7 +870,6 @@ Ainsi, en 2027, le programme 349 accompagnera une transformation publique fondé
 ##### INDICATEUR 5.1 : Note d’appréciation des interventions mises en œuvre par les consultants internes de la DITP auprès des autres administrations
 
 <!-- p. 39 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 39 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -927,7 +900,6 @@ Les nouveaux objectifs de la DITP, son organisation et ses attributions seront p
 L’arrêt des investissements nouveaux du Fonds pour la transformation de l’action publique (FTAP) marque l’achèvement d’un cycle d’investissement engagé pour accélérer les transformations structurelles de l’État. Aucun comité d’investissement du FTAP ne s’est tenu depuis novembre 2023 pour sélectionner de nouveaux projets, ce qui ne justifie pas de conserver l’indicateur relatif aux délais d’instruction des candidatures de projets et de signature des contrats de transformation.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLF – PAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 2 – S'assurer de l'efficacité des projets financés
 
@@ -971,7 +943,6 @@ La cible de retour sur investissement demeure de x 1,4 jusqu’en 2029, date de 
 Le retour sur investissement constaté devrait progresser avec le déploiement des économies attendues de la part des projets achevés les années précédentes. Le suivi d’impact étant prévu jusque 3 ans après la fin du contrat, la matérialisation des économies interviendra au moins jusqu’en 2029.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 41 -->
 
 #### INDICATEUR
 
@@ -1036,7 +1007,6 @@ Source des données : tableau de suivi de l’incubateur des services numérique
 Mode de calcul : Cet indicateur suit le nombre de services publics numériques ayant un impact national conçus à la DINUM ou dans le programme beta.gouv.fr.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLF – PAP – Budget général / Budget annexe -->
 
 En année N, sont qualifiés de « produits devenus services publics numériques à impact national majeur » les services qui répondent aux trois critères suivants :
 
@@ -1079,7 +1049,6 @@ Mode de calcul : nombre de champs synthèse et météo complétés par les terri
 Compte tenu des contraintes opérationnelles et de la nécessité de garantir une collecte rigoureuse et qualitative des données, il est proposé d’ajuster la cible de complétude des éléments d’appréciation qualitative dans l’outil interne de pilotage territorialisé de l’État (PILOTE) à 95 %. Ce seuil reste exigeant et n’altère en rien les efforts d’accompagnement et de conduite du changement menés pour assurer la complétude des éléments d’appréciation qualitative.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 43 -->
 
 #### OBJECTIF 4 – Assurer la transparence auprès des citoyens et usagers des résultats des services publics
 
@@ -1126,7 +1095,6 @@ Sources des données  : Les données sont importées automatiquement (via API) a
 Modalités de calcul : Pourcentage de démarches munies du bouton « Je donne mon avis » pour lesquelles le taux de satisfaction des usagers est supérieur à 8/10 (à partir de 2023 ; 7/10 avant). Les données sont en open data et n’ont aucun caractère personnel. Elles sont donc conservées dans la durée sur le site data.gouv.fr
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLF – PAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1167,7 +1135,6 @@ Le % de démarches 100 % conformes est obtenu par le ratio entre :
 L’objectif de 100 % des démarches 100 % conformes au référentiel d’accessibilité RGAA a été fixé dans le cadre de la CNH (Conférence Nationale du Handicap) sous l’égide du Président de la République. L’indicateur est notamment suivi dans le cadre du comité de pilotage de la CNH. Cet objectif est également repris comme une exigence gouvernementale dans la Circulaire du premier ministre en date du 7 juillet 2023.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 45 -->
 
 #### OBJECTIF 5 – Proposer une offre de service de conseil interne à l’État adaptée aux besoins des administrations
 
@@ -1194,7 +1161,6 @@ Mode de calcul : Moyenne des notes (sur 5) attribuées en fin de mission par les
 Une note maximale de satisfaction des administrations accompagnées directement par les experts de la DITP ou en équipe intégrée dans la durée est recherchée pour répondre à l’enjeu d’internalisation du conseil.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -1231,7 +1197,6 @@ Une note maximale de satisfaction des administrations accompagnées directement 
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 47 -->
 
 <!-- tableau id=p047-t236 pages=47 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -1292,10 +1257,8 @@ Une note maximale de satisfaction des administrations accompagnées directement 
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 49 -->
 
 ## Justification au premier euro
 
@@ -1323,7 +1286,6 @@ La DITP conservera l’ensemble de ses missions et verra son périmètre renforc
 À compter du PLF 2027, les dépenses de masse salariale (T2) de la DITP sont inscrites au programme 349. Les crédits de titre 2 proposés pour 2027 permettent de financer la masse salariale de la direction interministérielle de la transformation publique (DITP). Ces crédits proviennent des programmes 368 pour 187 ETPT et 129 pour 58 ETPT. Cela représente au total 245 ETPT, 21,5 M€ de T2 HCAS et 1,4 M€ de T2 CAS. Par ailleurs, le schéma d’emplois 2027 de la direction, notifié dans la lettre plafond du 6 août 2026, est de -10 ETP.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p050-t136 pages=50 -->
 - **Titre** : TRANSFERTS EN CRÉDITS
@@ -1358,7 +1320,6 @@ Ces ETPT et crédits de personnels sont rattachés au programme 349 suite à la 
 Cette évolution permet d’intégrer au sein du même programme les moyens humains directement mobilisés pour la conduite des politiques qu’il finance.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 51 -->
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -1411,7 +1372,6 @@ Il est construit sur les hypothèses suivantes :
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p052-t142 pages=52 -->
 - **Unité** : (en ETP)
@@ -1455,7 +1415,6 @@ Il est construit sur les hypothèses suivantes :
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 53 -->
 
 <!-- tableau id=p053-t156 pages=53 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -1504,14 +1463,12 @@ Il est construit sur les hypothèses suivantes :
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ACTION SOCIALE - HORS TITRE 2
 
 L’action sociale ministérielle (aide aux familles, logement, restauration, secours, etc.) est portée par le secrétariat général des ministères économiques et financiers. Les principaux dispositifs, montants et bénéficiaires, sont présentés dans la JPE du programme 218 « Conduite et pilotage des politiques économiques et financières »
 
 <!-- p. 55 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 55 -->
 
 ### Dépenses pluriannuelles
 
@@ -1551,7 +1508,6 @@ Les restes à payer fin 2026 devraient s’établir autour de 10 M€ sur le pro
 Ces éléments ne prennent pas en compte la bascule des dossiers en cours fin 2026 au programme 129 et qui arriveront en 2027 au programme 349, notamment dans le cadre du transfert de plusieurs services et des ressources associées en crédits métier sur le budget général et des fonds de concours relatifs à l’accessibilité, au FIPHFP et à la création de services publics innovants.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 57 -->
 
 ### Justification par action
 
@@ -1579,7 +1535,6 @@ Comme 2026, l’année 2027 sera donc largement consacrée à la poursuite des t
 Les économies annuelles pérennes prévues par les ministères sont de 818 M€, dont 584 M€ réalisées en 2024 contre 339 M€ en 2023, comme mentionné dans les notes d’exécution budgétaire de la Cour des comptes. Le retour sur investissement constaté fin 2025 devrait progresser avec le déploiement des économies attendues de la part des projets achevés les années précédentes.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (98,9 %)
 
@@ -1616,7 +1571,6 @@ Cette évolution permet d’intégrer au sein du même programme les moyens huma
 Les crédits hors titre 2 financent les missions de la DITP et accompagnent le renforcement de son rôle dans le pilotage de la transformation et de la qualité des services publics, avec l’accueil d’équipes nouvelles chargées de la relation usagers, des démarches administratives et de l’accueil du public. En 2027, ils couvrent principalement les dispositifs suivants.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 59 -->
 
 ##### Pilotage des engagements du Gouvernement et territorialisation de l’action publique
 
@@ -1645,7 +1599,6 @@ Le label Services Publics+ accompagne les services publics dans une démarche d�
 La DITP poursuit sa démarche d’écoute des usagers autour des moments de vie et de la simplification des parcours usagers, afin de mesurer la satisfaction, la complexité administrative et la confiance des usagers, notamment dans le cadre du partenariat avec le Baromètre de l’Institut Paul Delouvrier. Le dispositif « Je donne mon avis » sur la plateforme Services Publics + permet de recueillir et d’exploiter l’expérience des usagers.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Cartographie des services publics
 
@@ -1668,7 +1621,6 @@ Le fonds d’incubation général soutient l’émergence de nouveaux services r
 Le programme de transformation numérique des territoires renforce la coopération entre l’État et les collectivités territoriales et favorise l’identification, la mutualisation et la diffusion de solutions répondant à des besoins communs. Les crédits financent notamment l’animation de ce partenariat, la production de ressources communes et l’accompagnement du passage à l’échelle des solutions ayant démontré leur intérêt.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 61 -->
 
 L’ensemble de ces dispositifs constitue une chaîne cohérente d’intervention associant écoute des usagers, simplification, innovation, conception et expérimentation, amélioration de la qualité et de l’accessibilité, pilotage par les résultats et déploiement territorial. Leur regroupement au sein du programme 349 vise à renforcer la cohérence et l’efficience des moyens consacrés à la transformation des services publics.
 
@@ -1700,7 +1652,6 @@ Agora constitue la plateforme numérique souveraine permettant aux citoyens de p
 Les crédits ouverts pour 0,27 M€ AE/CP financent les dépenses nécessaires à l’hébergement, à la maintenance et au maintien en conditions opérationnelles de la plateforme, ainsi qu’aux prestations associées à son exploitation et à son adaptation aux besoins interministériels.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLF – PAP – Budget général / Budget annexe -->
 
 Le recours à Agora permet d’internaliser la capacité à mener des consultations en ligne de bout en bout (mise en ligne et paramétrage des consultations, recueil et administration des contributions, modération et exploitation des résultats), et doit donc être obligatoirement mobilisé par les membres du Gouvernement, les préfets, les administrations et les opérateurs de l’État, dès lors qu’ils envisagent de mener un projet de cette nature, conformément et dans la suite de l’objectif d’internalisation des compétences définie par la circulaire n° 6329/SG du Premier ministre du 19 janvier 2022 relative à l’encadrement du recours par les administrations et les établissements publics de l’État aux prestations intellectuelles. Cette mutualisation dans un outil souverain permet ainsi de limiter le recours à des prestations externes et de réduire le coût unitaire des démarches de participation citoyenne.
 
@@ -1719,7 +1670,6 @@ Un montant de 0,23 M€ AE/CP est consacré à la contribution annuelle de la Fr
 # PROGRAMME 148 : Fonction publique
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1752,7 +1702,6 @@ Pour garantir l’ensemble de ses missions à l’égard des agents publics, l�
 - Fournir une expertise et proposer des orientations pour l’ensemble de la fonction publique, en appui à la transformation des politiques de ressources humaines, en matière statutaire et de politique salariale. À ce titre, la DGAFP œuvre à la maîtrise de la masse salariale de l’État et mène des réflexions sur des sujets structurants tels que la gestion prévisionnelle des emplois et des compétences, les parcours professionnels des contractuels ou encore l’utilisation de l’intelligence artificielle. Elle met en place, à travers son expertise statistique, une politique de pilotage des ressources humaines par la donnée. Elle assure l’évolution du statut des fonctionnaires et en garantit la cohérence à l’échelle interministérielle. Elle coordonne les travaux de création du code général de la fonction publique (CGFP) dont la partie législative est entrée en vigueur le 1er mars 2022 et dont la partie réglementaire est en cours de rédaction avec la publication du livre IV en mai 2026. Elle est chargée d’assurer la coordination des actions en matière de déontologie et de prévention des conflits d’intérêts dans la fonction publique. Elle veille au respect des droits et des obligations de l’ensemble des agents publics, tels que la liberté d’opinion et les obligations de laïcité et de neutralité.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 65 -->
 
 - Animer un dialogue social de qualité et équilibré : la DGAFP élabore l’agenda social national avec les organisations syndicales représentatives des 5,7 millions d’agents publics. L’année 2026 a vu se poursuivre les chantiers tels que l’égalité professionnelle, la protection des agents publics, la lutte contre les violences sexistes et sexuelles, le suivi du déploiement de la protection sociale complémentaire en santé et en prévoyance, et le logement des agents publics. Elle a également permis de mener avec les organisations syndicales des travaux relatifs à l’intégration de l’adaptation de la fonction publique au changement climatique ou encore au déploiement de l’intelligence artificielle. Enfin, 2026 s’achèvera avec la tenue des élections professionnelles début décembre, dont la préparation a lieu dans le cadre d’un dialogue social renforcé.
 
@@ -1793,7 +1742,6 @@ Les moyens financiers alloués portent, en effet, uniquement sur les trois actio
 ##### INDICATEUR 5.1 : Recrutement dans la fonction publique
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLF – PAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1832,7 +1780,6 @@ Source des données : DGAFP, département des carrières et des rémunérations.
 Mode de calcul : Le nombre de corps actifs est obtenu par soustraction du nombre de corps supprimés (cumul du nombre de corps de fonctionnaires ayant fait l’objet de mesures de fusion, d’intégration ou de mise en extinction) au nombre de corps comptabilisés au 1er janvier 2005.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 67 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1861,7 +1808,6 @@ Depuis la création du plan Talents, plus de 7 000 élèves ont été formés, d
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLF – PAP – Budget général / Budget annexe -->
 
 Précisions méthodologiques
 
@@ -1918,7 +1864,6 @@ Mode de calcul : Somme du nombre d’élèves inscrits lors de la rentrée scola
 Pour l’année 2026, le nombre de places offertes est de 1 746, dont 50 en Parcours Talents. Il reflète avec précision les cibles à atteindre au sein de chaque classe, avec lesquelles un travail est mené en amont par la DGAFP afin de déterminer les besoins locaux pour l’année scolaire à venir, en tenant compte à la fois des cibles atteintes l’année précédente – les classes n’ayant pas atteint leurs objectifs se voient allouer un nombre moindre de places – mais également de l’enveloppe budgétaire globale allouée au plan Talents. Par ailleurs, ce nombre intègre la création de trois classes pour 2026, en lien avec les priorités fixées par le gouvernement en termes de diversification dans l’accès aux concours. Ainsi, parmi les trois projets retenus pour cette rentrée, deux classes prépareront aux concours de catégorie B, en adéquation avec l’objectif de rendre la fonction publique plus accessible aux étudiants post-bac ou issus de quartiers prioritaires. Pour les années 2027, 2028 et 2029, les cibles à atteindre sont identiques à l’objectif 2026. Elles devront permettre de répondre à plusieurs impératifs pour la DGAFP : disposer d’un nombre suffisant de places, offrant un maillage territorial et une offre de concours pertinents, atteindre un taux de remplissage proche de 100 % et assurer le respect d’une enveloppe budgétaire constante.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 69 -->
 
 #### OBJECTIF 3 – Optimiser la réponse aux besoins des agents en matière d'action sociale
 
@@ -1949,7 +1894,6 @@ Mode de calcul : Le taux de satisfaction résulte du nombre de bénéficiaires d
 La prévision 2027 du taux de satisfaction des bénéficiaires tient compte du fort niveau de satisfaction exprimé antérieurement par les bénéficiaires de la prestation. Cette prévision repose sur la mise en œuvre de la campagne de communication, de la simplification des procédures d’accès à la prestation CESU et de l’étroite collaboration existante entre la DGAFP et le prestataire chargé de l’instruction des demandes. L’ambition affichée dans la perspective du triennal 2025-2027 est de maintenir cet indicateur à ce niveau.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLF – PAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 4 – Egalite professionnelle
 
@@ -1962,7 +1906,6 @@ Afin de prolonger cette dynamique et de donner un nouvel élan à la politique d
 Parallèlement, la transposition de la directive (UE) 2023/970 relative à la transparence des rémunérations constitue un nouveau levier de réduction des écarts de rémunération entre les femmes et les hommes. Elle vise notamment à renforcer la transparence des rémunérations, le droit à l’information des agents et le suivi des écarts de rémunération et, lorsque ceux-ci ne peuvent être justifiés par des critères objectifs et non sexistes, à favoriser leur correction. Ces nouvelles obligations complèteront les outils déjà déployés dans la fonction publique et contribueront à mieux objectiver et traiter les inégalités salariales persistantes.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 71 -->
 
 #### INDICATEUR
 
@@ -1987,7 +1930,6 @@ Les cibles retenues traduisent un rehaussement de l’ambition en matière de r�
 Cette ambition renforcée s’appuie sur la poursuite de la mise en œuvre de l’accord du 30 novembre 2018 et sur les nouveaux leviers en cours de déploiement. Les travaux engagés en matière d’égalité professionnelle ainsi que la transposition de la directive européenne relative à la transparence des rémunérations doivent notamment permettre de mieux objectiver les écarts, d’en identifier les causes et de renforcer les mesures permettant leur résorption. La cible de 8 % à l’horizon 2028 traduit ainsi la volonté d’accélérer progressivement la réduction des inégalités salariales.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLF – PAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 5 – Transformation de la fonction publique - Politique RH
 
@@ -2024,7 +1966,6 @@ Mode de calcul : Les cibles sont une moyenne des résultats des 3 versants de la
 Une augmentation du trafic de la plateforme est attendue compte tenu du regroupement avec les concours, l’apprentissage et les stages.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 73 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -2061,7 +2002,6 @@ Une augmentation du trafic de la plateforme est attendue compte tenu du regroupe
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p074-t236 pages=74 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -2124,10 +2064,8 @@ Une augmentation du trafic de la plateforme est attendue compte tenu du regroupe
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 75 -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -2176,7 +2114,6 @@ La dotation du titre 2 prévue au PLF 2027 sur l’action 1 « Formation des fon
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 77 -->
 
 L’adhésion d’établissements publics à l’action sociale interministérielle au titre de l’article 4-1 du décret n° 2006-21 du 6 janvier 2006 a conduit à des transferts entrants et sortants pour un montant total de 35 628 €.
 
@@ -2214,7 +2151,6 @@ L’adhésion d’établissements publics à l’action sociale interministérie
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p078-t113 pages=78 -->
 | Catégorie – Militaires – Ouvriers de l'État (subvention d'équilibre au FSPOEIE) – Autres (Cultes et subvention exceptionnelle au CAS Pensions) Cotisation employeur au FSPOEIE Autres cotisations | LFI 2026 14 210 | PLF 2027 14 210 |
@@ -2263,7 +2199,6 @@ Les rémunérations d’activités correspondent à des rémunérations accessoi
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -2292,7 +2227,6 @@ Au-delà de ces engagements déjà confirmés, le projet s’inscrit dans une dy
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 81 -->
 
 ##### COÛT ET DURÉE DU PROJET
 
@@ -2318,7 +2252,6 @@ Au-delà de ces engagements déjà confirmés, le projet s’inscrit dans une dy
 Pour information, les dépenses en titre 2, estimées à 26 M€, sont portées par le programme 218.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -2360,7 +2293,6 @@ Les engagements prévisionnels non couverts par des paiements au 31 décembre 20
 - 5 M€ au titre des charges à payer.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 83 -->
 
 ### Justification par action
 
@@ -2400,7 +2332,6 @@ Le schéma directeur défini pour la période 2024-2027 reprend les objectifs de
 La DGAFP est également tête de réseau des plateformes régionales de gestion des ressources humaines (PFRH). À ce titre, elle coanime le réseau des conseillers à la formation interministérielle. Ceux-ci mettent en place au niveau déconcentré un programme annuel de formation continue interministérielle, sur la base des orientations et des priorités du schéma directeur pour la formation professionnelle tout au long de la vie et dans une logique de coopération et de mutualisation entre les services de l’État en région.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLF – PAP – Budget général / Budget annexe -->
 
 Elle assure également la tutelle administrative, juridique et financière du Groupe des instituts du service public (G-ISP).
 
@@ -2427,7 +2358,6 @@ Au niveau central, la dotation s’élève à 0,7 M€ en AE et CP pour financer
 La subvention pour charges de service public pour 2027 s’élève à 52,3 M€, en hausse de 2 M€ par rapport à la LFI 2026.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 85 -->
 
 ##### DÉPENSES D’INTERVENTIONS : 22,7 M€ en AE et en CP 1. Les Prépa Talents : 12,2 M€ en AE et en CP et bourses talents : 8,3 M€ en AE et en CP
 
@@ -2463,7 +2393,6 @@ L’action sociale interministérielle finance des prestations visant à amélio
 Les agents de l’État participent à la définition et au suivi des prestations interministérielles d’action sociale, par l’intermédiaire de leurs représentants siégeant au comité interministériel d’action sociale (CIAS) des administrations de l’État. Celui-ci propose les orientations de l’action sociale, conformément à l’article L.731-2 du Code général de la fonction publique. L’action du CIAS est relayée dans les régions par les sections régionales interministérielles d’action sociale (SRIAS).
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLF – PAP – Budget général / Budget annexe -->
 
 Les prestations interministérielles d’action sociale sont de nature soit individuelle, directement gérées par la DGAFP au niveau central, soit collective qui font l’objet de délégations de crédits vers le niveau déconcentré.
 
@@ -2490,7 +2419,6 @@ Pour aider les agents à concilier travail et vie familiale, l’État a mis en 
 Le dispositif d’aide à l’installation des personnels est destiné à accompagner l’accès au logement locatif des agents entrant dans la fonction publique de l’État en prenant en charge une partie des dépenses rencontrées lors de la conclusion du bail (premier mois de loyer, frais d’agence, dépôt de garantie et frais de déménagement).
 
 <!-- p. 87 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 87 -->
 
 La prestation est attribuée sous conditions de ressources et les agents affectés dans les départements et régions d’outre-mer (DROM) bénéficient d’un barème spécifique.
 
@@ -2515,7 +2443,6 @@ Plus précisément, l’arrêté du 8 avril 2026 relatif au barème de l’aide 
 - Les rentes temporaires d’éducation (RTE) et les rentes viagères pour handicap (RVH)
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLF – PAP – Budget général / Budget annexe -->
 
 Le décret n° 2024-555 du 17 juin 2024 relatif aux garanties en matière de risque décès des agents publics de l’État, des militaires et des ouvriers de l’État précise les nouvelles garanties dont disposeront les ayants droit des agents de l’État décédés avec notamment la création de rentes « éducation » (application rétroactive au 1er janvier 2024). Les enfants qui peuvent prétendre au bénéfice des rentes sont les suivants :
 
@@ -2556,7 +2483,6 @@ Le décret n° 2016-1804 du 22 décembre 2016, modifié notamment par le décret
 La DGAFP, en tant que DRH de l’État, joue un rôle central dans la transformation et la modernisation de la fonction publique. Elle accompagne les évolutions des administrations en développant des politiques et des outils RH dans les domaines du recrutement, de la mobilité, des reconversions, des parcours professionnels, du mentorat et de la formation.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 89 -->
 
 Elle contribue ainsi à renforcer l’attractivité de la fonction publique, notamment grâce à la marque employeur « Choisir le service public », et favorise la formation tout au long de la vie via la gestion de la plateforme interministérielle Mentor et le financement du compte personnel de formation (FSIRH). Elle agit aussi en faveur de l’égalité entre les femmes et les hommes grâce aux versements de subventions au titre du Fonds en faveur de l’égalité professionnelle (FEP).
 
@@ -2585,7 +2511,6 @@ Créé par une circulaire du 22 février 2019, dans le cadre de l’accord major
 Ses thématiques sont les suivantes : appui à la mise en place d’une politique de promotion de l’égalité professionnelle, dispositifs favorisant la mixité des métiers et la constitution de viviers mixtes, organisation de sensibilisations ou formations à l’égalité professionnelle, amélioration de l’articulation entre vie professionnelle et vie personnelle, actions de prévention et de lutte contre les violences sexuelles, le harcèlement et les agissements sexistes, ainsi que des études et travaux de recherche sur les inégalités de traitement entre les femmes et les hommes.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLF – PAP – Budget général / Budget annexe -->
 
 ##### 3. Les études et la communication : 1,3 M€ en AE et en CP
 
@@ -2620,7 +2545,6 @@ Le programme interministériel MENTOR vise à engager, à travers le numérique,
 L’ensemble des ministères, le Conseil d’État, les services du Premier Ministre, la Présidence de la République, la Cour des comptes, la Caisse des dépôts et consignations, la CNIL et le CESE déploient l’offre de formation Mentor auprès de leurs agents. À cela s’ajoutent les écoles de service public comme le Groupe des instituts du service public et l’INSP. Avec plus de 500 000 comptes utilisateurs et 2,4 millions de visiteurs en 2025, Mentor est durablement installé dans l’appareil de formation de l’État.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 91 -->
 
 ##### 6. Le centre interministériel de services informatiques relatifs aux ressources humaines (CISIRH) : 22,9 M€ en AE et en CP
 
@@ -2647,7 +2571,6 @@ Les moyens attribués en 2027 doivent permettre la mise en œuvre de cette feuil
 Ils vont servir à : 1. Déployer le SIRH interministériel RenoiRH auprès de nouveaux partenaires et renforcer le service rendu : 9,8 M€ en AE et en CP. Les crédits vont permettre au CISIRH de lancer le déploiement de l’ensemble des populations civiles et militaires du ministère des Armées ainsi que la troisième vague d’agents du ministère de l’Éducation nationale (environ 180 000 agents rassemblant les AESH, les ITRF et les bibliothécaires). Au terme de ces chantiers qui s’étaleront sur plusieurs années, le nombre d’agents gérés dans le SIRH RenoiRH aura plus que doublé. Les chantiers porteront sur la conception et la mise en production des fonctionnalités attendues par les partenaires et la mise en œuvre des évolutions réglementaires. L’objectif est d’alléger la charge pesant sur les gestionnaires et d’augmenter le service rendu aux agents publics. Des études sont également en cours pour préciser les conditions de déploiements futurs (encore non arbitrés à date), notamment celui des agents du MEAE et les assistants d’éducation du MEN.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLF – PAP – Budget général / Budget annexe -->
 
 Ces décisions auront un impact important sur la fonction publique d’État. Elles visent à rassembler, à terme, plus de 1,2 million d’agents publics dans un même SIRH interministériel. Elles faciliteront la mise en œuvre des futures réformes, la convergence des pratiques et la déclinaison opérationnelle des chantiers de simplification et de déconcentration, tout en assurant à l’État des économies substantielles sur le coût de possession d’un SIRH.
 
@@ -2668,7 +2591,6 @@ Les travaux liés à ces applications nécessiteront 3,7 M€ en AE et en CP.
 \5. Permettre l’exploitation en interne des applications, toutes à vocation interministérielle, construites et opérées par le CISIRH. Elles sont de plus hébergées dans deux datacenters de l’État. Les dépenses d’infrastructure, d’hébergement, de réseaux, de sécurité informatique, ainsi que de maintien d’outils techniques servant de supports transverses sont estimées à 7 M€ en AE et en CP. 6. L’appui aux projets du CISIRH, ainsi que les activités support des missions du service (formations techniques, frais de publication des marchés, communication, assistance juridique, outils de pilotage) entraîneront une prévision de 0,2 M€ en AE et en CP.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLF – PAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2703,7 +2625,6 @@ Le montant des transferts à hauteur de 2,9 M€ correspond aux versements prév
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 95 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 95 -->
 
 <!-- tableau id=p095-t151 pages=95 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -2724,7 +2645,6 @@ Le montant des transferts à hauteur de 2,9 M€ correspond aux versements prév
 Le plafond d’emploi autorisé en PLF 2027 est de 749 ETPT correspondant à 944 élèves présents du 1er janvier au 31 mai 2027 et du 1er octobre au 31 décembre 2027, ainsi que 120 personnels permanents, pour un schéma d’emplois nul.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 PLF – PAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -2761,7 +2681,6 @@ La directrice ou le directeur du G-ISP est nommé(e) par décret pour une pério
 Un conseil pédagogique est placé auprès du directeur. Il est consulté sur le projet pédagogique, le programme de la formation initiale des élèves et le programme de l’offre de formation continue des instituts. Un comité des partenariats territoriaux est placé auprès de chacun des instituts. Il a pour missions de structurer et développer des relations avec les administrations et institutions du ressort territorial de l’institut.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 97 -->
 
 La DGAFP assure la tutelle du G-ISP et fixe les orientations et objectifs stratégiques à travers notamment le contrat d’objectifs et de performance.
 
@@ -2790,7 +2709,6 @@ La fusion des IRA au sein d’un établissement unique est l’aboutissement d�
 Dans le cadre du PLF 2027, le montant de la subvention pour charges de service public (SCSP) s’élève à 52,3 M€, en hausse de 2 M€ par rapport à la LFI 2026. Le montant des transferts à hauteur de 2,9 M€ correspond aux versements prévus en 2027 sur la base d’une convention de financement par la Caisse des dépôts et consignations (1,1 M€) et du financement des Classes Prépas Talents (1,8 M€).
 
 <!-- p. 98 -->
-<!-- entete-page: 98 PLF – PAP – Budget général / Budget annexe -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 

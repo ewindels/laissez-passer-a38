@@ -114,7 +114,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Plan de relance
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique de la mission
 
@@ -133,7 +132,6 @@ Au sein de la mission « Plan de relance », la ventilation des moyens entre des
 À compter du PLF 2025, la mission est restructurée autour de deux programmes, dont la direction du budget reste responsable sous l’autorité du ministre chargé du budget et des comptes publics. Le programme 362 « Écologie » retrace les crédits qui contribuent à la transition écologique de l’économie pour générer une croissance durable et juste. À ce titre, il porte un grand plan de rénovation énergétique des bâtiments, ciblant tant le bâti public que les logements privés, le logement social ou les locaux de TPE et PME. L’évolution des modes de transport constitue également un enjeu central, qui se traduit par des moyens sans précédent au sein des actions relatives aux infrastructures et mobilités vertes, ainsi qu’aux technologies vertes, avec des mesures d’investissement en infrastructures, de soutien à la transformation des filières ferroviaires, automobile et aéronautique, et à la demande en véhicules propres. Ce programme porte une ambition renouvelée pour limiter l’impact écologique de l’activité humaine, qu’il s’agisse de la mer, de la biodiversité et de l’artificialisation des sols, de la décarbonation de l’industrie, ou de l’accélération de la transition agricole.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 9 -->
 
 Le programme 363 « Compétitivité » a pour ambition de servir la reconquête de la compétitivité et de la résilience économique et technologique de la France. Cela passe en particulier par le renforcement de la compétitivité des entreprises : au-delà des baisses d’impôt de production, sont déployées des mesures de financement des entreprises et de soutien au développement d’activités industrielles, notamment dans des secteurs stratégiques, sur l’ensemble du territoire français, avec un impact direct attendu sur l’emploi ; le soutien à l’export a par ailleurs été amplifié, en particulier auprès des PME et des ETI. Cette compétitivité a également été renforcée par la préservation d’emplois de recherche et développement, ainsi que par le soutien des secteurs clés tels que le spatial ou la culture. La modernisation de l’État et la mise à niveau numérique de ses services, centraux et déconcentrés, autant que des services des collectivités constitue un autre axe fort d’intervention. Le programme 364 « Cohésion », dont l’objectif était de garantir l’équité sociale et territoriale, est clôturé à compter du PLF 2025, en raison de l’extinction de l’essentiel de ses dispositifs et conformément au caractère par essence temporaire de la mission. Les quelques dispositifs spécifiques du programme présentant des besoins à couvrir au-delà de 2024 (sous forme notamment de restes à payer) feront l’objet, le cas échéant, d’une bascule vers un programme du budget général partageant leur spécialité.
 
@@ -144,7 +142,6 @@ Désormais entrée dans une phase de mise en extinction progressive, la mission 
 Les ouvertures de crédits de paiement, ciblées sur quelques dispositifs spécifiques dont la nature même, notamment d’investissement, justifie des décaissements sur plusieurs années. La construction de ces besoins d’ouverture repose sur l’hypothèse d’une mobilisation prioritaire des crédits déjà ouverts et qui seraient reportés sur 2025, dans la continuité des modalités de fonctionnement spécifiques exposées au Parlement à la création de la mission, avec un resserrer progressif du pilotage annuel dans un contexte d’extinction de la mission. Les besoins d’ouvertures pour 2026 et 2027, actuellement évalués, selon la même logique, à 100 M€ de crédits de paiement pour le programme 362 « Écologie », pourront être actualisés au regard des décaissements effectifs et de la constatation des taux de chute sur l’ensemble des dispositifs à mesure de leur avancement, a fortiori de leur clôture. Le programme 363 « Compétitivité », qui présente pour la seule année 2025 des ouvertures de crédits de 69 M€, fonctionnera majoritairement par reports de crédits jusqu’à son extinction définitive.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLF – PAP – Budget général / Budget annexe -->
 
 ##### OBJECTIFS ET INDICATEURS LES PLUS REPRESENTATIFS DE LA MISSION
 
@@ -190,7 +187,6 @@ L’évaluation ex ante de l’impact macroéconomique du plan de relance, réal
 Les résultats de cette évaluation ex ante sont confirmés par l’évaluation ex post de l’impact macroéconomique du plan publiée dans le rapport final du comité d’évaluation du plan France relance le 16 janvier 2024. Réalisée par l’observatoire français des conjonctures économiques (OFCE) avec le modèle multisectoriel threeme[1], l’évaluation conclut que l’ensemble des mesures du plan France relance sur la période 2020-2025 conduirait à un multiplicateur cumulé de 1,05, c’est-à-dire qu’un euro décaissé aurait généré un surplus d’activité de 1,05 euros, traduit par la production de près de 98 milliards d’euros de PIB sur cinq ans, et la création d’environ 1,11 million d’emplois.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 11 -->
 
 Le plan France relance aurait contribué à une reprise plus rapide de l’emploi en france en période post-covid, avec un effet concentré sur 2022-2023 qui s’estomperait progressivement à l’horizon 2027 : les créations d’emplois auraient atteint un pic en 2022, avec 350 000 emplois créés, avant de redescendre à 250 000 emplois créés en 2023.
 
@@ -229,12 +225,10 @@ Le rapport final souligne que des effets significatifs sur les émissions de CO2
 - S’agissant des soutiens à la décarbonation de l’industrie, une évaluation ex post des appels à projets de soutien à l’investissement en facteur de la chaleur renouvelable (BCIAT) montre que, sur la période 2009-2019 (où BCIAT existait déjà), les projets soutenus auraient effectivement mené à des investissements et les émissions des entreprises bénéficiaires auraient diminué (de 0,015 MtCO2eq par an et par établissement concerné).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLF – PAP – Budget général / Budget annexe -->
 
 Ces différents résultats devraient être complétés à l’automne par une évaluation de l’impact du plan sur les émissions de gaz à effet de serre.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 13 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -279,7 +273,6 @@ Ces différents résultats devraient être complétés à l’automne par une é
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLF – PAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2024, 2025, 2026 ET 2027
 
@@ -321,7 +314,6 @@ Ces différents résultats devraient être complétés à l’automne par une é
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 15 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2024
 
@@ -343,7 +335,6 @@ Ces différents résultats devraient être complétés à l’automne par une é
 ##### MINISTRE CONCERNE : LAURENT SAINT-MARTIN, MINISTRE AUPRES DU PREMIER MINISTRE, CHARGE DU BUDGET ET DES COMPTES PUBLICS
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -360,7 +351,6 @@ La relance de l’investissement dans les infrastructures et mobilités vertes c
 Dans un contexte où les enjeux environnementaux et climatiques sont majeurs pour notre agriculture, il importe également d’accélérer la transition de notre modèle agricole vers des systèmes plus résilients : l’importance de notre souveraineté alimentaire, qui se traduit notamment par le plan protéines, ou encore les demandes pour des produits locaux, qui se retrouvent dans le développement d’une alimentation saine, sûre, durable, de qualité et locale dans les cantines scolaires des petites communes, ou encore au travers des projets alimentaires territoriaux (PAT), n’ont fait que confirmer ce besoin. L’effort d’investissement dans le renouvellement des agro-équipements ainsi que sur le secteur forestier vise à contribuer à une modernisation et une transformation durable du secteur ainsi qu’à la réduction de la pollution. Une attention particulière est enfin portée sur l’élevage et le bien-être animal.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 19 -->
 
 Le renforcement de la performance environnementale et sociale du secteur agricole s’étend aux activités de pêche et de culture marine, avec des mesures spécifiques intégrées à une action dédiée à la mer. Celle-ci vise également à soutenir le développement de solutions vertueuses dans l’ensemble des dimensions du développement durable, par une action ciblée sur la modernisation d’infrastructures et d’équipements portuaires ainsi que la flotte de navires des affaires maritimes. Enfin, les moyens déployés par ce programme ont pour objectif d’appuyer le développement d’énergies et de technologies vertes : la stratégie hydrogène incarne cet investissement dans les énergies de demain ; cet appui se traduit aussi par le soutien apporté à des filières stratégiques telles que le nucléaire, l’aéronautique et l’automobile. L’accompagnement des entreprises dans la transition écologique passe aussi par la décarbonation de l’industrie, avec un accompagnement dans l’électrification et la transition vers l’utilisation de procédés moins énergivores par le biais d’appels à projets, ou encore le soutien à l’économie circulaire et aux circuits courts.
 
@@ -385,7 +375,6 @@ Le PLF 2025 prévoit l’ouverture de 100 M€ de crédits de paiement, réparti
 ##### INDICATEUR 4.1 : Émissions moyennes de CO2 des véhicules neufs
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLF – PAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -419,7 +408,6 @@ L’objectif présenté ci-dessous permet de suivre l’un des axes forts du Pro
 La rénovation thermique des bâtiments publics financée par le plan de relance permettra de réduire la consommation énergétique de bâtiments de l’État sur le territoire, en luttant contre leur obsolescence, le tout en adéquation avec les orientations de la politique immobilière de l’État, les schémas directeurs immobiliers régionaux et les schémas pluriannuels de stratégie immobilière (SPSI) des administrations centrales et déconcentrées.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 21 -->
 
 #### INDICATEUR
 
@@ -451,7 +439,6 @@ Rénovation thermique des bâtiments publics : Dans le cadre du volet écologiqu
 Au 1er juillet 2024, près de 95 % des projets de rénovation énergétique ont achevé leurs travaux (soit près de 4 000 projets). Ils représentent une économie de près de 460 GWhef/an, qui se traduit par des réductions de la facture énergétique des bâtiments et, ainsi, un allègement de ces postes de dépenses pour les ministères et opérateurs concernés. L’objectif initial pourrait être dépassé et viser une économie finale de 600 GWhef/an, qui équivaudrait à économiser chaque année l’énergie dépensée par une ville de 150 000 habitants en termes de consommation domestique (chauffage, ventilation, climatisation, eau chaude, éclairage et électroménager).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLF – PAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 3 – Développer la part des modes alternatifs à la route
 
@@ -506,7 +493,6 @@ Le bilan des transports de l’année N étant publié à l’automne de l’ann
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 23 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -533,7 +519,6 @@ La France s’est fixée pour objectif de réduire ses émissions de gaz à effe
 - la limitation à 5 % maximum de la proportion de voitures particulières neuves vendues en 2030 émettant plus de 123 gCO2/km selon la « Worldwide Harmonized Light-Duty Vehicles Test Procedure » (WLTP), fixée par la loi « Climat et Résilience » du 22 août 2021 ;
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLF – PAP – Budget général / Budget annexe -->
 
 Au niveau communautaire, le règlement 2019/631 fixe des objectifs assignés aux constructeurs automobiles avec des cibles contraignantes d’émissions de CO2/km à respecter sur la moyenne de leurs véhicules légers neufs immatriculés dans l’Union européenne. Ce règlement, dont la révision a été adoptée en mars 2023 dans le cadre du paquet « Ajustement à l’objectif 55 », introduit un objectif de fin de vente des véhicules légers neufs émettant du CO2 à l’échappement à compter du 1er janvier 2035. La politique française d’aides à l’acquisition de véhicules peu polluants s’intègre dans cette réglementation communautaire en orientant les choix des consommateurs vers les véhicules à faibles émissions de CO2 et, corrélativement, en incitant les constructeurs automobiles à cibler leur offre sur des véhicules plus propres et moins coûteux à l’usage. Elle s’attache également à assurer un ciblage social fort, en prévoyant des conditions d’éligibilité plus favorables et des montants d’aide renforcés pour les ménages les plus modestes.
 
@@ -570,14 +555,12 @@ Alors que la tendance était plutôt à la stagnation voire à la remontée lég
 - Le contexte de crise sanitaire et de tension sur les chaînes d’approvisionnement qui ont conduit à une forte baisse des ventes de véhicules neufs et à un arbitrage opéré par les constructeurs automobiles en faveur de l’approvisionnement en priorité des véhicules électrifiés pour garantir l’atteinte de leurs objectifs européens.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 25 -->
 
 En 2022 et 2023, les émissions moyennes de CO2 des voitures particulières ont baissé de l’ordre de 5-6 gCO2/km, sans que la réglementation européenne ou la procédure de mesure des émissions aient évolué. Cette tendance s’observe également sur les 5 premiers mois de l’année 2024 avec une baisse d’environ 2,5 gCO2/km.
 
 La valeur non révisée jusqu’à fin 2024 de l’objectif d’émission fixé au niveau européen et la suppression du bonus écologique pour les acquisitions de voitures électriques neuves par les personnes morales depuis la mi-février 2024 pourraient avoir un impact sur l’offre et la demande du marché des véhicules neufs et ainsi modérer la réduction des émissions de CO2/km des voitures particulières neuves.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -634,7 +617,6 @@ La valeur non révisée jusqu’à fin 2024 de l’objectif d’émission fixé 
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 27 -->
 
 <!-- tableau id=p027-t157 pages=27 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
@@ -674,7 +656,6 @@ La valeur non révisée jusqu’à fin 2024 de l’objectif d’émission fixé 
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -698,7 +679,6 @@ La valeur non révisée jusqu’à fin 2024 de l’objectif d’émission fixé 
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 29 -->
 
 ### Dépenses pluriannuelles
 
@@ -736,7 +716,6 @@ Totaux 100 000 000 100 000 000 100 000 000 0
 La prévision des engagements non couverts par des paiements est fondée sur une hypothèse de travail correspondant à une consommation partielle des crédits de paiement, y compris reports de 2023 sur 2024, ouverts en 2024, dont le montant sera affiné dans le cadre de la fin de gestion. En tant que de besoin, les crédits de paiement non consommés seront reportés. Ils compléteront la chronique de CP ici présentée, qui correspond à la chronique de crédits dont l’ouverture serait sollicitée dans les PLF successifs.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -775,7 +754,6 @@ Rénovation énergétique et transition écologique de TPE/PME : Accompagnement 
 À mi-exercice 2024, seuls 2 dossiers issus du volet « Offre » ne sont pas clos, et pourraient faire l’objet de demandes de reports pour 2025.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 31 -->
 
 Aides forfaitaires pour les actions d’écoconception des PME :
 
@@ -804,7 +782,6 @@ Au regard du mode de financement des ressources du programme en 2025, qui dépen
 Ce dispositif, sous la responsabilité de l’ADEME, vise à la dépollution des sites pollués, tels que les sites industriels et miniers. France Relance permet de réduire le rythme d’artificialisation des sols et de concilier développement économique et protection de l’environnement. Les 79 projets financés permettront d’éviter l’artificialisation d’une surface équivalente à 784 terrains de football, d’espaces agricoles, naturels ou forestiers. Ils amélioreront l’attractivité de nombreux territoires locaux en y réhabilitant et/ou dépolluant 272 hectares de friches et rendront possible la réalisation de projets économiques : 537 866 m² de logements, 866 541 m² d’activités économiques tels que des activités artisanales et industrielles
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLF – PAP – Budget général / Budget annexe -->
 
 (41 %), de logistique (25 %) ou encore commerciales et tertiaires, ainsi que plus de 91 676 de m² d’équipements publics. 28 % des terrains reconvertis seront dédiés à des espaces verts publics et 36 % à d’autres espaces publics, afin d’améliorer le cadre de vie et la place de la nature en ville.
 
@@ -825,7 +802,6 @@ Au total, avec les dernières aides versées aux communes de Mayotte, ce sont pl
 ###### Biodiversité sur les territoires :
 
 <!-- p. 33 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 33 -->
 
 Cet axe contribue directement à la valorisation des territoires, à l’amélioration du cadre de vie des citoyens dans un contexte d’adaptation et de résilience face au changement climatique et à la création d’emplois non délocalisables puisque rattachés à des actions de territoires donnés. Les crédits correspondants sont mis en œuvre par les opérateurs et services déconcentrés de l’État, dans un but de territorialisation renforcée de l’action. La prévision de dépenses 2025 est estimée à 30 M€ de CP. Restaurations écologiques  :
 
@@ -856,7 +832,6 @@ Protection du littoral : Les crédits ouverts sur cette mesure étaient à desti
 - des services déconcentrés pour des travaux de recomposition des territoires littoraux soumis à l’érosion du trait de côte. Ceux-ci sont soutenus dans le cadre de projets partenariaux d’aménagement (PPA). 3 sites sont concernés : la Communauté de communes de Coûtances mer et bocage, la communauté de communes du Haut Médoc (site de Lacanau Océan) et la communauté d’agglomération du Pays Basque (site de Saint-Jean-de-Luz). Ces projets sont les premiers à bénéficier des outils juridiques mis en place par la loi « Climat et Résilience ». Après une phase de montage des projets puis le lancement des études préalables, la phase opérationnelle de réalisation des travaux de relocalisation (stratégie foncière, plan-guide pour la recomposition spatiale est lancée pour le PPA de Lacanau.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLF – PAP – Budget général / Budget annexe -->
 
 La prévision de consommation de CP en 2025 s’établit à 2,7 M€.
 
@@ -885,7 +860,6 @@ Dans le cadre du plan « Eau Outre-mer », les financements du plan de relance s
 Alors que les activités industrielles représentent près de 20 % des émissions de gaz à effet de serre en France, les mesures portées par cette action visent à faire évoluer les modes de production vers un modèle bas carbone compatible avec l’objectif national et européen de neutralité carbone en 2050. Elles doivent permettre de faire de la transition énergétique un levier de performance de l’industrie française à moyen terme par l’investissement, tout en renforçant la sécurité de l’approvisionnement énergétique de la France. Au regard du mode de financement des ressources du programme en 2025, qui dépendra pour l’essentiel de reports entrants, les montants de décaissements affichés constituent une prévision et seront susceptibles d’évoluer en fonction des besoins en crédits recensés au global sur les autres dispositifs du programme. Ces prévisions de décaissements pourront également évoluer en fonction des consommations effectives de 2024 et du niveau des reports 2024 sur 2025.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 35 -->
 
 Éléments de la dépense par nature :
 
@@ -914,7 +888,6 @@ Au regard du mode de financement des ressources du programme en 2025, qui dépen
 ##### Investissement dans le recyclage et le réemploi (dont accompagnement filière plastique)
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLF – PAP – Budget général / Budget annexe -->
 
 214 M€ ont été investis pour accélérer le réemploi, la réutilisation et la réduction de l’utilisation du plastique en favorisant la régénération et l’incorporation de matières plastiques recyclées dans de nouveaux produits ainsi que la substitution de plastiques à usage unique et en soutenant les actions de réemploi et de réutilisation.
 
@@ -961,7 +934,6 @@ L’action Transition agricole du plan de relance vise à accélérer la transfo
 - accélérer la transition agro-écologique pour disposer d’un système agricole et alimentaire durable ;
 
 <!-- p. 37 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 37 -->
 
 - accompagner l’adaptation de l’agriculture et de la forêt françaises aux conséquences du changement climatique.
 
@@ -990,7 +962,6 @@ Verdissement des ports et de la flotte : Verdissement des grands ports maritimes
 Ces actions continueront à être déployées en 2025, au regard de la durée usuelle de tels travaux d’investissement. Verdissement de la flotte des affaires maritimes :
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLF – PAP – Budget général / Budget annexe -->
 
 L’action compte une enveloppe de 25 M€ sur 2021-2022 destinée au renouvellement de la flotte de contrôle ou de balisage de l’État, afin d’améliorer ses performances environnementales.
 
@@ -1027,7 +998,6 @@ Cette action sera financée par reports de crédits 2024 sur 2025. En 2025, il e
 En 2025, il est prévu de dépenser 250 M€ de CP sur l’ensemble de cette mesure « Mobilité du quotidien » sur la base des crédits ouverts et reportés du programme 362.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 39 -->
 
 ###### Transports en commun :
 
@@ -1058,7 +1028,6 @@ Les financements prévus au titre de l’année 2021 ont permis de déployer les
 Les 50 M€ de crédits dédiés à la résilience des réseaux électriques gérés par la DGEC ont été répartis entre les projets candidats dans le cadre de l’arrêté du 17 avril 2021 et de celui du 15 mars 2022 entre les thématiques de transition énergétique et solutions innovantes, sécurisation intempéries et sécurisation fils nus. Les bénéficiaires sont des autorités organisatrices de la distribution d’électricité, acteurs de l’investissement sur la distribution d’électricité au même titre que leurs gestionnaires de réseaux de distribution. Les projets sont exclusivement localisés en zone rurale au sens de l’électrification rurale (décret du 10 décembre 2020 relatif aux aides à l’électrification rurale). Le bilan des engagements et les prévisions de réalisation sont les suivants :
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLF – PAP – Budget général / Budget annexe -->
 
 Sur les 18,5 M€ de restes à payer prévus à l’issue de 2024, 9 M€ de CP sont prévus en 2025 et seront financés par les reports de crédits de 2024.
 
@@ -1083,7 +1052,6 @@ Le dispositif Projet Important d’Intérêt Européen Commun (PIIEC) sur l’hy
 - la production d’électrolyseurs ;
 
 <!-- p. 41 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 41 -->
 
 - la production d’équipements pour la mobilité intensive hydrogène ;
 
@@ -1110,7 +1078,6 @@ Soutien à la modernisation industrielle et renforcement des compétences de la 
 - 450 bourses d’études au mérite pour des jeunes en formation initiale (BTS, BAC Pro et CAP) déployées par l’association de la filière nucléaire appelée « Université des métiers du nucléaire (UMN) ».
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLF – PAP – Budget général / Budget annexe -->
 
 En 2025, aucune ouverture de crédits n’est à prévoir pour la modernisation industrielle et renforcement des compétences dans la filière : le financement de ces projets sera assuré par les reports de crédits 2024 sur 2025.
 
@@ -1139,7 +1106,6 @@ En 2025, aucune ouverture nouvelle de crédits n’est prévue sur l’action n�
 ##### MINISTRE CONCERNE : LAURENT SAINT-MARTIN, MINISTRE AUPRES DU PREMIER MINISTRE, CHARGE DU BUDGET ET DES COMPTES PUBLICS
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1156,7 +1122,6 @@ En outre, les crédits du plan de relance pour le financement de fonds d’étud
 La mise à niveau numérique de l’État, des territoires et des entreprises (action n° 4), ainsi que la modernisation des administrations régaliennes, constituent un enjeu central de modernisation au service de l’objectif de compétitivité porté par le programme. Un grand plan d’action pour moderniser les infrastructures numériques de L’État, des territoires et des entreprises a ainsi été financé, notamment par le biais d’appels à projets, avec deux objectifs distincts : monter en gamme pour les TPE, PME et ETI, grâce à un accompagnement vers les technologies de l’industrie du futur ou encore les solutions d’intelligence artificielle ; améliorer le service public pour L’État et les collectivités, à la fois par la qualité de vie au travail, par l’efficacité de l’action publique et par l’amélioration de la relation entre les usagers et ces services, par le biais d’un effort sans précédent en faveur des infrastructures et des équipements sur tous les territoires pour le confort des agents et des usagers.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 45 -->
 
 Enfin, le secteur culturel fait l’objet de mesures spécifiques de soutien et d’investissement à la hauteur de l’impact de la crise et de l’enjeu que représente le secteur pour l’économie et l’attractivité de la France. Les aides au secteur culturel comprennent des mesures de soutien aux opérateurs culturels, au secteur du cinéma, de la presse et du livre, de la musique et du patrimoine, notamment sur le chantier de restauration de Villers-Cotterêts et en faveur des cathédrales.
 
@@ -1189,7 +1154,6 @@ Le programme 363 « Compétitivité » présente, pour la seule année 2025, des
 ##### INDICATEUR 5.1 : Rang de la France au sein de l’UE en matière d’intégration des technologies dans les entreprises
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLF – PAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1225,7 +1189,6 @@ Cet objectif permet de mesurer l’efficacité des dispositifs de soutien aux en
 Ces interventions ont vocation à combler les défaillances du marché qui peuvent exister dans certains cas, notamment pour le financement des TPE, PME ou ETI, sans pour autant se substituer à l’intervention des acteurs privés. Les indicateurs de performance doivent permettre d’apprécier si les soutiens financiers apportés par Bpifrance sont ciblés sur les entreprises dont la croissance est limitée par leur capacité de financement et de mesurer l’effet des garanties sur le volume d’investissement déployé par les fonds dans les entreprises. Ils illustrent la capacité de Bpifrance à être un facteur de croissance pour les entreprises financées et un facteur d’accélération de déploiement des capitaux dans l’économie pour les fonds soutenus.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 47 -->
 
 #### INDICATEUR
 
@@ -1264,7 +1227,6 @@ Le résultat 2022 actualisé indique que le taux de survie à trois ans des entr
 La cible fixée pour 2024 et au-delà correspond à une stabilité de l’indicateur d’impact. Il convient en effet de noter que l’évolution de cet indicateur est soumise à de nombreuses inconnues indépendantes de l’action de Bpifrance. Ces aléas incluent notamment le comportement de la demande de financement émanant des entreprises sur les différents segments de marché couverts par la garantie, cette demande étant susceptible de varier en fonction de la conjoncture. D’autre part, le recours ou non à la garantie pour servir cette demande dépend du comportement des banques partenaires (politique commerciale, stratégie de gestion du risque, perception de ce niveau de risque en lien avec la conjoncture, etc…). Enfin, les performances des entreprises bénéficiaires ainsi que celles du contrefactuel dépendent également de nombreux facteurs indépendants de l’action de Bpifrance, et notamment de l’évolution de la conjoncture.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -1307,7 +1269,6 @@ Compte tenu des incertitudes conjoncturelles, la cible est révisée à 250 M€
 Sécuriser nos approvisionnements nécessite de soutenir les investissements qui permettront de renforcer notre résilience et notre souveraineté industrielle. La crise sanitaire a en effet été l’occasion de mettre en évidence des difficultés d’approvisionnement lorsque les entreprises françaises dépendaient de fournisseurs issus de pays tiers.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 49 -->
 
 L’objet est de se focaliser sur certaines filières et chaînes de valeur particulièrement stratégiques afin d’accompagner les acteurs de ces chaînes de valeur dans leur démarche de sécurisation de leurs approvisionnements, de création d’activité et donc d’emplois sur le territoire français.
 
@@ -1341,7 +1302,6 @@ Modalités de calcul : Sondage auprès des entreprises bénéficiaires par Bpifr
 Les mesures du volet Export du Plan de relance ont visé à renforcer la force de frappe des entreprises françaises à l’international dans le contexte de reprise de l’activité et de concurrence étrangère accrue. Les mesures portées par Business France, notamment les chèques VIE et les chèques Relance Export, ont apporté un soutien financier aux PME et aux ETI dans leurs démarches de prospection à l’export et d’envoi de VIE en mission.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -1392,7 +1352,6 @@ Modalités de calcul : Nombre d’entreprises ayant bénéficié d’un CRE et d
 Aucune cible n’est prévue pour les années 2023 et suivantes, la mesure ayant été déployée de 2020 à 2022.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 51 -->
 
 #### OBJECTIF 5 – Accompagner les entreprises dans la transition numérique et moderniser l’Etat
 
@@ -1421,7 +1380,6 @@ Mode de calcul  : l’indicateur 5.1 est alimenté à partir du rapport DESI, l�
 Limites et biais : cet indicateur concerne majoritairement les PME, et exclut les TPE. Il ne peut pas représenter de manière pertinente l’action de France Num, donc le cœur de cible se concentre sur les TPE.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -1462,7 +1420,6 @@ Limites et biais : cet indicateur concerne majoritairement les PME, et exclut le
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 53 -->
 
 <!-- tableau id=p053-t152 pages=53 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
@@ -1505,7 +1462,6 @@ Limites et biais : cet indicateur concerne majoritairement les PME, et exclut le
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -1526,7 +1482,6 @@ Limites et biais : cet indicateur concerne majoritairement les PME, et exclut le
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 55 -->
 
 ### Dépenses pluriannuelles
 
@@ -1564,7 +1519,6 @@ Totaux 69 000 000 0 0 0
 La prévision des engagements non couverts par des paiements est fondée sur une hypothèse de travail correspondant à une consommation partielle des crédits de paiement, y compris reports de 2023 sur 2024, ouverts en 2024, dont le montant sera affiné dans le cadre de la fin de gestion. En tant que de besoin, les crédits de paiement non consommés seront reportés. Ils compléteront la chronique de CP ici présentée, qui correspond à la chronique de crédits dont l’ouverture serait sollicitée dans les PLF successifs.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -1607,7 +1561,6 @@ Le Plan de relance comprend un axe relatif à la souveraineté technologique et 
 ##### Relocalisation : sécurisation des approvisionnements critiques et soutien aux projets industriels dans les territoires (13,5 M€ de CP ouverts en 2025)
 
 <!-- p. 57 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 57 -->
 
 Le Plan de relance comprend un axe relatif à la souveraineté technologique et industrielle, qui se matérialise notamment par un soutien à l’innovation ainsi qu’à la relocalisation, afin d’assurer l’indépendance et la résilience de l’économie française.
 
@@ -1630,7 +1583,6 @@ Spatial : Le dispositif devrait être soldé en 2025 (34,4 M€ de CP prévus en
 Le Plan de relance apporte un soutien financier aux entreprises, en particulier aux PME et aux ETI, dans leur démarche de prospection à l’export. Après la mise en place en avril 2020 d’un plan d’urgence de soutien aux entreprises exportatrices, les crédits ouverts entre 2021 et 2024 ont participé au repositionnement des PME et les ETI françaises à l’export dans un contexte de reprise de l’activité sur certains marchés internationaux, de concurrence étrangère accrue et de moindre appétit au risque des acteurs financiers privés. Les dépenses pour 2025 seront financées par le report des crédits précédemment ouverts en lois de finances, et concerneront le fonds d’études et d’aide au secteur privé (FASEP) pour 12,5 M€ de CP. Au regard du mode de financement des ressources du programme en 2025, qui dépendra pour l’essentiel de reports entrants, les montants de décaissements affichés constituent une prévision et seront susceptibles d’évoluer en fonction des besoins en crédits recensés au global sur les autres dispositifs du programme. Ces prévisions de décaissements pourront également évoluer en fonction des consommations effectives de 2024 et du niveau des reports 2024 sur 2025.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p058-t186 pages=58 -->
 - **Titre** : ACTION 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation des administrations régaliennes
@@ -1671,7 +1623,6 @@ De la même manière, des opérations de construction et de maintenance immobili
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 59 -->
 
 L’action n° 05 « Culture » regroupe les crédits destinés au secteur de la culture et visent à soutenir le patrimoine dans les territoires, favoriser la reprise du spectacle vivant et la reconquête de notre modèle de création, ainsi qu’à consolider nos grandes filières économiques culturelles.
 
@@ -1704,7 +1655,6 @@ Le fonds stratégique pour le développement de la presse permet, au moyen d’a
 Grâce aux crédits du plan France Relance, le FSDP aura accompagné 180 projets, pour un montant total engagé de 42 M €. Les subventions se sont concrétisées par la signature d’une convention pluriannuelle entre l’État et chaque bénéficiaire. Les subventions accordées et engagées au titre du FSDP ne sont effectivement payées par tranches qu’à réception des factures correspondantes attestant de la réalisation des investissements aidés. Les opérations de paiement s’étendent donc sur plusieurs mois, voire plusieurs années en fonction du rythme d’investissement des entreprises. Au 1er septembre 2024, la consommation cumulée des CP s’élevait à 25,4 M€. Le reliquat de CP sera demandé en report en 2025. La consommation de ces CP pourrait s’étendre jusqu’en 2027. Selon les conventions signées, les bénéficiaires disposent en effet de quatre ans pour réaliser leur projet et d’un an pour présenter les justificatifs.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Fonds pour la transition écologique (FTE)
 
@@ -1719,7 +1669,6 @@ Grâce aux crédits du plan France Relance, les actions suivantes ont pu être m
 - Réalisation d’un MOOC franco-québecois sur la découvrabilité (18H de formation), dans le cadre d’un marché attribué à l’Institut national de l’audiovisuel (INA) pour un montant de 147 840 € engagé en 2022, visant à donner aux professionnels de la culture des clés pratiques pour améliorer leur visibilité, leur référencement et plus largement leur découvrabilité en ligne. Ce marché prévoit notamment des prestations d’actualisation de contenus, de mise à jour et de maintenance qui pourront donner lieu à des versements jusqu’en 2025. Le reliquat de CP non consommé en 2024 et évalué en août 2024 à 24 640 € fera l’objet d’une demande de report en 2025.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 61 -->
 
 <!-- tableau id=p061-t172 pages=61 -->
 - **Titre** : ACTION 06 – Commandes militaires

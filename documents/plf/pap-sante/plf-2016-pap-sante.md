@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2016
 
@@ -85,7 +84,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Santé
 
@@ -100,7 +98,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Santé Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2016 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -109,7 +106,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 Le Gouvernement mène une politique globale de santé dont les objectifs sont de développer la politique de prévention, d’assurer la sécurité sanitaire et d’organiser une offre de soins de qualité de façon égale et adaptée entre nos concitoyens et entre les territoires. Si les résultats obtenus par la France dans le domaine sanitaire la placent dans le peloton de tête des pays développés, ils masquent cependant d’importantes disparités tant sociales que territoriales. Le système de santé doit aussi faire face aux mutations que représentent l’augmentation des maladies chroniques, le vieillissement de la population, l’évolution des attentes des patients et les progrès scientifiques. Pour préserver l’efficacité de notre système de santé, le Gouvernement est déterminé, dans le cadre de la stratégie nationale de santé, à mobiliser tous les acteurs pour réduire ces inégalités et sauvegarder le système de prise en charge solidaire, sur la base d’une vision coordonnée du système de santé et dans le cadre d’une logique de parcours intégrant la question des déterminants de santé. Face au contexte économique actuel, une refondation est donc nécessaire. À ce titre, plusieurs chantiers ont été mis en place. Dès septembre 2013, la réflexion collective menée dans le cadre de la stratégie nationale de santé (SNS) a abouti notamment au projet de loi de modernisation de notre système de santé afin de le rendre plus juste et plus efficace et qu’il réponde au mieux aux besoins et aux attentes de la population française. Le projet de loi de modernisation de notre système de santé porté par la ministre chargée de la Santé, Marisol Touraine, engage la modernisation tout en renforçant la prévention, en recentrant les systèmes de soins sur le principe de proximité avec le médecin traitant référent et en développant les droits pour les patients. Le projet de modernisation de notre système de santé a été adopté le 14 avril 2015 en première lecture par l’Assemblée Nationale. Également, la création d’une agence nationale de santé publique est l’une des mesures fortes s’inscrivant dans le projet de loi de modernisation de notre système de santé. Ce projet prévoit ainsi la création d’une nouvelle agence réunissant l’Institut national de veille sanitaire (InVS), l’Institut national de prévention et d’éducation pour la santé (INPES) et l’Établissement de préparation et de réponse aux urgences (EPRUS), et ce dans le but de doter la France d’un établissement d’excellence regroupant l’ensemble des missions de santé publique au service de la population sur l’ensemble du champ sanitaire (prévention, promotion, veille, surveillance et intervention en situation de crise). Cette création s’inscrit de fait dans une perspective d’innovation pour garantir la pérennité du système de santé. La mission « Santé » se compose de deux programmes placés sous l’autorité de la ministre des affaires sociales, de la santé et des droits des femmes. Il s’agit, d’une part, du programme 204, relatif à la prévention, à la sécurité sanitaire et à l’offre de soins, sous la responsabilité de Monsieur Benoît Vallet, directeur général de la santé et, d’autre part, du programme 183, qui traite de la protection maladie, sous la responsabilité de Monsieur Thomas Fatome, directeur de la sécurité sociale. Le programme 204 « Prévention, sécurité sanitaire et offre de soins » contribue à réduire les inégalités sociales et territoriales de santé, avec la mise en place de plans et de programmes de santé pilotés au niveau national par la direction générale de la santé (DGS) et la direction générale de l’offre de soins (DGOS). Un réseau d’opérateurs, parmi lesquels figurent les agences sanitaires, apporte son concours à la réalisation des objectifs de santé publique ; c’est à ce titre que le programme 204 leur verse une subvention pour charges de service public. Au niveau régional, les agences régionales de santé (ARS) assurent le pilotage global des dépenses médico-sociales et de santé. Elles ont été créées par la loi n°2009-879 du 21 juillet 2009 portant réforme de l’hôpital et relative aux patients à la santé et aux territoires (HPST) et ont pour finalité d’améliorer l’organisation sanitaire du pays.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Santé 9 -->
 
 Chaque agence a élaboré un projet régional de santé (PRS) en tenant compte des priorités nationales et des objectifs fixés par son contrat pluriannuel d’objectifs et de moyens (CPOM). Les ARS conduisent notamment la politique de prévention au niveau régional via le Fonds d’intervention régional (FIR). Le programme 204 contribue aussi au financement de la politique de sécurité sanitaire puisqu’il garantit une réponse adaptée face aux événements sanitaires de grande ampleur. Le programme 183 « Protection maladie » vise à financer principalement l’aide médicale de l’État (AME) pour les étrangers en situation irrégulière, dont la gestion est assurée par la Caisse nationale d’assurance maladie des travailleurs salariés, et à contribuer au financement l’indemnisation des victimes de l’amiante grâce au Fonds d’indemnisation des victimes de l’amiante (FIVA). L’évolution de la dotation du programme pour 2016 est liée à l’augmentation des dépenses d’aide médicale de l’État (+ 68 M€), compte tenu de la progression tendancielle des effectifs (+5 % en moyenne sur les derniers exercices).
 
@@ -139,7 +135,6 @@ Du point de vue de l’architecture budgétaire, le programme 204 a mis en place
 Le nouveau mode de facturation des séjours hospitaliers pour les bénéficiaires de l’AME en médecine, chirurgie et obstétrique a été généralisé en 2013 ;  dans le cadre de la convergence tarifaire, les coefficients de majoration des tarifs liés à l’activité (tarification dite « T2A ») ont été supprimés au 1 er janvier 2015. Cette évolution entraînera une diminution de 55 M€ en 2015 sur la dépense tendancielle de l’AME de droit commun, qui permettra de contenir en partie l'augmentation en volume de la dépense. Des économies sont également attendues en 2015 au titre de la fin de la prise en charge des médicaments dont le service médical rendu est faible (5 M€) et de la réduction des effectifs liée à la mise en œuvre de la réforme du droit d’asile.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Santé Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2016 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -168,7 +163,6 @@ Il s’agit d’une auto-évaluation de la santé qui permet de construire un in
 Comme il s’agit de la première année de prise en compte de cet indicateur, l’estimation de l’objectif est à la hausse mais sans valeur définitive pour 2016 et 2017.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2016 RÉCAPITULATION DES CRÉDITS Mission Santé 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -193,7 +187,6 @@ Comme il s’agit de la première année de prise en compte de cet indicateur, l
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Santé Mission RÉCAPITULATION DES CRÉDITS PLF 2016 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -211,7 +204,6 @@ Comme il s’agit de la première année de prise en compte de cet indicateur, l
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2016 RÉCAPITULATION DES CRÉDITS Mission Santé 13 -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -223,7 +215,6 @@ Comme il s’agit de la première année de prise en compte de cet indicateur, l
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Santé Mission ANALYSE DES COÛTS PLF 2016 -->
 
 ## ANALYSE DES COÛTS
 
@@ -236,7 +227,6 @@ La comptabilité d’analyse des coûts (CAC) permet de reconstituer les crédit
 Les crédits complets de la mission « Santé » s’élèvent à 1 359,4 M€  : 44% (603,9 M€) sont consacrés aux politiques de prévention, de sécurité sanitaire et d’offre de soins (programme 204) et 56 % (755,5 M€) à la protection maladie (programme 183).
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2016 ANALYSE DES COÛTS Mission Santé 15 -->
 
 Les programmes 204 et 183 bénéficient principalement des crédits de soutien du programme 124 « Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative » de la mission « Solidarité, insertion et égalité des chances » :11,1 % des crédits déversés par le programme 124 bénéficient au programme 204 (82,8 M€) et 0,1% au programme 183 (1 M€).
 
@@ -278,7 +268,6 @@ La variation observée, entre les crédits directs et les crédits complets, du 
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Santé Mission ANALYSE DES COÛTS PLF 2016 -->
 
 ### COMMENTAIRES MÉTHODOLOGIQUES
 
@@ -301,7 +290,6 @@ Les actions 12 (« Affaires immobilières ») et 23 (« Autres dépenses de pers
 L’action 15 (« Affaires européennes et internationales ») du programme 124 a fait l’objet de deux déversements directs sur le programme 204. Il s’agit de la subvention à Expertise France (2 508 465 €) qui a été déversée sur l’action 13 « Prévention des risques infectieux et des risques liés aux soins » du programme 204 et de la subvention à l’Organisation mondiale de la santé (365 000 €) qui a été déversée sur l’action 11 « Pilotage de la politique de santé publique » du programme 204.
 
 <!-- p. 17 -->
-<!-- entete-page: PROGRAMME 204 -->
 
 # Prévention, sécurité sanitaire et offre de soins
 
@@ -320,7 +308,6 @@ L’action 15 (« Affaires européennes et internationales ») du programme 124 
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prévention, sécurité sanitaire et offre de soins Programme n° 204 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -363,7 +350,6 @@ Les projets régionaux de santé (PRS) ont développé un pilotage stratégique 
 La réorganisation des agences sanitaires a été initiée pour gagner en efficacité, en réactivité et rendre plus cohérentes et plus lisibles leurs missions pour les professionnels de santé et le grand public. Cette rationalisation permet ainsi de renforcer l’efficacité de l’État dans la définition et la mise en œuvre de ses politiques.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2016 Prévention, sécurité sanitaire et offre de soins PROJET ANNUEL DE PERFORMANCES Programme n° 204 19 -->
 
 La création d’une agence nationale de santé publique reprenant les missions actuellement assurées par l’Institut national de prévention et d’éducation pour la santé (INPES), l’Institut de veille sanitaire (InVS) et l’Établissement de préparation et de réponse aux urgences (EPRUS) a pour objectif de mener des missions de santé publique sur la base d’un large éventail de compétences et d’un continuum depuis la production de connaissances jusqu’à l’action, en disposant d’une taille critique suffisante pour consolider le système national de veille et de surveillance. Il s’agit de renforcer l’expertise en matière de santé publique.
 
@@ -380,7 +366,6 @@ Pour  prévenir les risques pour la santé des plus jeunes, l’action publique 
 Le champ des déclarations des infections et événements indésirables graves associés aux soins sera étendu quel qu’en soit le secteur : ville, médico-social et établissements de santé, en incluant notamment les actes à visée esthétique, qui ne sont pas considérés comme des actes thérapeutiques. Le système de vigilances sanitaires sera renforcé avec notamment la création d'un portail commun de déclaration ou de signalements d’événements indésirables pour faciliter et promouvoir ces déclarations, la mise en place d’une stratégie de promotion de la déclaration, le renforcement du rôle des ARS comme pilotes de la veille et de la sécurité sanitaire sur leur territoire pour coordonner l'action des structures de vigilances sanitaires et d’appui organisées en réseaux régionaux de vigilance et d’appui (RREVA), la mise en œuvre de la réforme territoriale en garantissant la couverture de l’ensemble des territoires et le renforcement du pilotage global au niveau national (avec notamment la création d’un comité de direction des vigilances et de la sécurité sanitaire, l’optimisation de la répartition des vigilances entre agences sanitaires et la préparation d’un schéma directeur des systèmes d’information en veille et sécurité sanitaire).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prévention, sécurité sanitaire et offre de soins Programme n° 204 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
 
 ### 4. Modernisation de l’offre de soins
 
@@ -400,7 +385,6 @@ Le projet de loi de modernisation du système de santé prévoit des restructura
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Prévention, sécurité sanitaire et offre de soins Programme n° 204 21 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -437,7 +421,6 @@ Deux nouveaux indicateurs sont introduits, car ils traduisent davantage les prio
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 Précisions méthodologiques
 
@@ -480,7 +463,6 @@ Nombre de personnes ayant réalisé un test de dépistage sur la période 2013-2
 La population moyenne éligible est obtenue en faisant la moyenne arithmétique de la population cible Insee des personnes de 50 – 74 ans des années civiles 2013 et 2014, à laquelle il faut soustraire le nombre moyen (moyenne arithmétique) des personnes de 50 – 74 ans exclues du programme pour des raisons médicales au cours des deux années civiles (2013 et 2014).  La standardisation permet, en appliquant une même structure d’âge et de sexe (celle de la population française 2009, projection Insee 2007-2042) aux unités géographiques, de comparer les résultats entre ces unités (départements ou régions) et d’étudier les évolutions dans le temps de l’indicateur.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Prévention, sécurité sanitaire et offre de soins Programme n° 204 23 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -517,7 +499,6 @@ Source des données : Institut national de prévention et d’éducation pour la
 En 2014, on observe une très légère diminution de la prévalence du tabagisme quotidien par rapport à 2010, essentiellement imputable aux femmes. Les prévisions et cible ont été calculées sur la base du premier objectif du programme national de réduction du tabagisme 2014-2019, à savoir une diminution de 10 % des fumeurs quotidiens en 2019.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 Le programme national de réduction du tabagisme comprend des mesures articulées autour de trois axes d’intervention prioritaires et de dix mesures phares :
 
@@ -576,7 +557,6 @@ Sources des données : base nationale de données « SISE-Eaux » du ministère 
 Mode de calcul de l’indicateur : nombre d’unités de distribution (UDI) d’eau potable présentant des dépassements des limites de qualité, divisé par le nombre total d’unités de distribution d’eau potable en France
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Prévention, sécurité sanitaire et offre de soins Programme n° 204 25 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -611,7 +591,6 @@ L’indicateur doit passer de 90 % en 2015 à 97 % en 2017.
 Le suivi de cet  indicateur et la cible fixée à fin 2017 sont fondés sur la nécessaire mesure de la réactivité dans la prise en compte des signalements émis par les ARS à destination du Centre opérationnel de réception et de régulation des urgences sanitaires et sociales (CORRUSS), conformément aux missions du département des urgences sanitaires (DUS) de la Direction générale de la santé.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 Les cibles retenues pour la période triennale 2015/2017 ont été établies en tenant compte des enjeux tant sanitaires que juridiques qui pèsent sur cette activité. Dès lors la Direction générale de la santé, et plus particulièrement le département des urgences sanitaires, s’est lancée dans une démarche ambitieuse permettant de sécuriser durablement les processus de réception et d’analyse des signalements réceptionnés au point focal national, (CORRUSS), qui s’intègre à la maîtrise des risques engagée par la DGS concernant ses domaines de compétences. Ces cibles permettent de tenir compte de la montée en charge progressive de la démarche qualité mise en place pour encadrer ces activités avec un objectif de certification d’ici à 2017. Cette démarche intègre également le déploiement progressif du système d’information d’alerte et crises qui permet de sécuriser la gestion des signalements et leur traçabilité. À ces orientations générales est associé un dispositif d’évaluation intégrant différents leviers d’actions permettant de mesurer l’efficacité des actions d’amélioration mises en œuvre, avec notamment la mise en place d’indicateurs et un contrôle interne réalisé de façon hebdomadaire.
 
@@ -643,7 +622,6 @@ En effet, cet indicateur n’a pas été repris sous la forme dans le contrat d�
 L’ANSM s’engage à mettre en place les référentiels d’instruction et de rédaction des rapports d’évaluation relatifs aux AMM en procédure centralisée, tout en veillant à respecter les délais réglementaires en vigueur dans l’objectif de renforcer la place de la France au niveau européen. Cette action concerne non seulement les rapports d’évaluation d’AMM initiales, mais aussi les procédures annexées à ces AMM.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prévention, sécurité sanitaire et offre de soins Programme n° 204 27 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -667,7 +645,6 @@ L’ANSM s’engage à mettre en place les référentiels d’instruction et de 
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Prévention, sécurité sanitaire et offre de soins Programme n° 204 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 <!-- tableau id=p028-t256 pages=28 -->
 - **Titre** : 2016 / CRÉDITS DE PAIEMENT
@@ -687,7 +664,6 @@ L’ANSM s’engage à mettre en place les référentiels d’instruction et de 
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prévention, sécurité sanitaire et offre de soins Programme n° 204 29 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -709,7 +685,6 @@ L’ANSM s’engage à mettre en place les référentiels d’instruction et de 
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Prévention, sécurité sanitaire et offre de soins Programme n° 204 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 <!-- tableau id=p030-t256 pages=30 -->
 - **Titre** : 2015 / CRÉDITS DE PAIEMENT
@@ -729,7 +704,6 @@ L’ANSM s’engage à mettre en place les référentiels d’instruction et de 
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prévention, sécurité sanitaire et offre de soins Programme n° 204 31 -->
 
 <!-- tableau id=p031-t237 pages=31 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -748,7 +722,6 @@ L’ANSM s’engage à mettre en place les référentiels d’instruction et de 
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Prévention, sécurité sanitaire et offre de soins Programme n° 204 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 ### DÉPENSES FISCALES1
 
@@ -773,20 +746,16 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prévention, sécurité sanitaire et offre de soins Programme n° 204 33 -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Prévention, sécurité sanitaire et offre de soins Programme n° 204 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prévention, sécurité sanitaire et offre de soins Programme n° 204 33 -->
 
 [^2]: 2 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2015 ou 2014) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -836,10 +805,8 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2016 Prévention, sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 35 -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -875,7 +842,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 Le montant des CP à ouvrir sur des AE antérieures à 2016 est supérieur d’1,3 M€ au montant des restes à payer au 31 décembre 2015 car il est prévu une ouverture d’AE en fin de gestion 2015 au titre de l’agence de santé de Wallis-et-Futuna.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2016 Prévention, sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 37 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -907,7 +873,6 @@ La coordination de la programmation de la recherche en santé a été confiée p
 La mise en œuvre par la direction générale de la santé (DGS) des orientations ainsi définies se traduit dans sa participation à l’exercice de la tutelle de l’Inserm et de l’École des hautes études en santé publique (EHESP), dans sa contribution à la programmation de l’Agence Nationale de la Recherche (ANR), et au niveau européen dans sa participation au Comité de Programme « Santé, Bien-être et Vieillissement » du programme cadre « Horizon 2020 », dans l’élaboration concertée des programmes d’études et de recherche pilotés ou financés par les différentes directions du ministère et par l’Assurance Maladie, et dans l’élaboration des volets recherche des plans et programmes de santé publique.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Elle se traduit aussi dans le soutien apporté aux programmes de l’Institut de recherche en santé publique (IReSP), ainsi que dans le développement et à l’accompagnement des grandes études en santé : suivi et accompagnement des cohortes financées dans le cadre des « investissements d’Avenir », notamment des grandes cohortes en population générale; renouvellement à intervalles réguliers de grandes études transversales (enquête nationale périnatale, enquête nationale nutrition santé, programme de bio-surveillance (enquête ESTEBAN), enquête nationale santé, et).
 
@@ -942,7 +907,6 @@ Les crédits dévolus à cette action sont destinés notamment à :
 - la refonte du système d’information de gestion du comité médical supérieur, instance consultative d'appel des avis émis par le Comité Médical départemental pour la prise en charge des maladies ouvrant droit au congé de longue maladie et de longue durée des fonctionnaires (0,15 M€) afin de réduire les délais administratifs de gestion des dossiers et d’assurer une transmission sécurisée des données médicales entre les comités médicaux territoriaux de première instance et l’administration centrale ;
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2016 Prévention, sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 39 -->
 
 - le déploiement d’outils numériques collaboratifs au sein de la direction générale de la santé(0,04 M€) .
 
@@ -981,7 +945,6 @@ DÉPENSES D’INTERVENTION
 4,2 M€ en AE et en CP sont destinés à des indemnisations suite à des décisions de justice.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 TRANSFERTS AUX AUTRES COLLECTIVITES
 
@@ -1002,7 +965,6 @@ Des actions pour l’implication des villes dans les politiques de santé sont �
 - les travaux nécessaires au développement et à la mise en œuvre de la méthodologie d’évaluation de l’impact des politiques publiques sur la santé, en appui aux travaux du Comité interministériel pour la santé créé par le décret N° 2014-629 du 18 juin 2014 ;
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2016 Prévention, sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 41 -->
 
 - la poursuite des actions de soutien aux grandes études en santé, notamment par l’exploitation de données recueillies par les grandes études de cohorte en population générale pour répondre à des besoins de connaissances utiles à l’élaboration des politiques de santé.
 
@@ -1032,7 +994,6 @@ Il s’agit de mettre les populations les plus précaires au cœur des politique
 Si l’état de santé des enfants demeure globalement satisfaisant, des inégalités sociales et/ou territoriales d’accès à la prévention et aux soins, aggravées par les problèmes de démographie médicale, persistent. La France développe des campagnes de prévention ciblées pour prendre en charge dès le plus jeune âge l’ensemble de la population et la sensibiliser aux enjeux de santé. La santé des jeunes est une priorité en termes de prévention et de promotion de la santé. Une politique active en lien avec les autres départements ministériels (éducation nationale, enseignement supérieur, sport et jeunesse) sera poursuivie. L’objectif est de prévenir des comportements à risque ou de réduire leurs conséquences en termes de morbidité et de mortalité. Ces actions constituent des axes d’intervention prioritaires. Dans ce cadre, la réglementation de l’offre de boissons alcooliques destinée aux adolescents et jeunes adultes a été renforcée et la lutte contre le tabagisme va s’inscrire dans un ambitieux programme global : le programme national de réduction du tabagisme, dont le premier axe est destiné à éviter l’entrée dans le tabagisme des jeunes.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### Santé de la mère et de l’enfant L’accès de toutes les femmes à la contraception
 
@@ -1069,7 +1030,6 @@ Concernant les violences faites aux femmes et la lutte contre les mutilations se
 Dans le cadre du PLF 2016, un transfert du P204 vers le P137 a été validé en vue de la constitution d’un fonds pour la prévention de la prostitution et l’accompagnement social et professionnel des personnes prostituées , pour un montant de 1 000 000 €. Ce fonds est également alimenté par des crédits du P137 ainsi que par des contributions en provenance d’autres ministères (Justice, Intérieur). La dotation de l'action 12 a donc été diminuée de 0,5M€ pour le PLF 2016.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2016 Prévention, sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 43 -->
 
 SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -1092,7 +1052,6 @@ Santé de la mère et de l’enfant :    0,36 M€ en AE et en CP. En matière d
 Ces crédits sont prévus pour soutenir des associations nationales œuvrant à l’information du public et des professionnels pour favoriser le repérage des situations de violence, améliorer la prise en charge et le suivi des cas et organiser la prévention. Des financements s’inscrivent dans le cadre du programme d’actions gouvernemental contre les violences et les discriminations commises à raison de l’orientation sexuelle ou de l'identité de genre et du plan interministériel de prévention et de lutte contre les violences faites aux femmes (2014-2016).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ACTION N° 13 1,4 %
 
@@ -1118,7 +1077,6 @@ La lutte anti-vectorielle (LAV) est un aspect de la lutte contre les maladies hu
 Vaccinations et maladies à prévention vaccinales - Lutte contre la tuberculose : La lutte contre la tuberculose est engagée en France depuis des décennies. Le programme national de lutte contre la tuberculose (PNLT) a défini un cadre opérationnel qui s’applique aux nombreux acteurs de la lutte contre la tuberculose au-delà du terme formel du programme. Ce cadre technique accompagne la recommandation forte de vaccination par le BCG des enfants à risque élevé de contracter la maladie ou vivant dans les territoires les plus touchés. Cette stratégie a été confirmée par le Haut conseil de la santé publique (HCSP) qui conseille dans son rapport d’évaluation de juin 2010 la poursuite des actions engagées tant au niveau national que régional par les ARS afin de réduire les inégalités de santé.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2016 Prévention, sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 45 -->
 
 - La politique vaccinale Le programme national d’amélioration de la politique vaccinale 2012-2017 s’est appuyé sur les enseignements tirés des dernières campagnes de vaccination (grippe A, infection invasives à méningocoques en Seine Maritime et dans la Somme, départements particulièrement touchés depuis plusieurs années par des épidémies de méningite, etc). Il s’est concrétisé notamment par la simplification du calendrier des vaccinations en 2013. Il vise à faciliter l’accès de tous à la vaccination, ce qui se traduit par des dispositions dans le projet de loi de modernisation de notre système de santé (vaccination en centre d’examen de santé de l’assurance maladie, vaccination par les sages femmes…). Dans un contexte de défiance d’une partie de la population vis-à-vis de la vaccination et de son rôle de protection individuel et collectif d’une part, de tensions d’approvisionnement en vaccins rencontrées au niveau mondial d’autre part, la Ministre chargé de la santé a confié une mission de réflexion à la députée Sandrine Hurel. Elle a annoncé l’organisation d’un débat national sur la vaccination pour 2016. L’action des centres publics de vaccination gratuite, qu’ils relèvent de l’État ou des conseils départementaux, suivant que les départements ont choisi d’exercer ou non cette compétence, est consolidée par la prise en charge du coût des vaccins administrés par ces centres, votée dans la loi de financement de la sécurité sociale pour 2015.
 
@@ -1143,7 +1101,6 @@ La prévention des infections associées aux soins se conçoit sur le champ larg
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 DEPENSES DE FONCTIONNEMENT COURANT
 
@@ -1172,7 +1129,6 @@ Les prévisions de dépenses s’élèvent à :
 - 0,46 M€ en AE et en CP pour la lutte contre les hépatites B et C Ces crédits contribuent à renforcer les actions déjà lancées dans le cadre du plan de lutte contre les hépatites B et C 2009-2012 et celles recommandées par le rapport de 2014 relatif à la prise en charge des personnes infectées par les virus des hépatites B et C, notamment le partenariat avec les associations.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2016 Prévention, sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 47 -->
 
 Ils servent :
 
@@ -1224,7 +1180,6 @@ Les cancers sont devenus la première cause de mortalité en France et demeurent
 - la prise en compte de l’ensemble des situations individuelles et spécifiques en personnalisant les prises en charge quel que soit le parcours de la personne.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### La santé mentale
 
@@ -1243,7 +1198,6 @@ En France, près de 3 millions de personnes sont concernées par l'une des 7000 
 Tabac 78 000 décès sont chaque année liés au tabac avec un coût pour la société estimé à 47 Mds d’euros. Les actions menées visent d’une part à éviter que les plus jeunes ne s’engagent dans une consommation régulière de tabac et d’autre part à aider les personnes dépendantes à se sevrer le plus précocement possible. Pour cela, le Programme national de réduction du tabagisme 2014-2019 (PNRT), annoncé par la ministre en charge de la santé le 25 septembre 2014, développe plusieurs actions qui s’articulent autour des trois axes suivants : protéger les jeunes et éviter l’entrée dans le tabac ; aider les fumeurs à s’arrêter ; agir sur l’économie du tabac. Ces mesures s’inscrivent notamment dans les recommandations de la convention cadre internationale de lutte antitabac de l’OMS (CCLAT),ratifiée par la France en 2004 et concernant, entre autres, l’étiquetage des produits du tabac, la publicité, mais aussi les relations des pouvoirs publics avec l’industrie du tabac. Plusieurs des mesures du PNRT sont insérées au projet de loi de modernisation de notre système de santé et notamment l’instauration du paquet neutre et de l’obligation de transparence des industriels du tabac sur leur action de lobbying.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2016 Prévention, sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 49 -->
 
 Alcool Malgré une diminution régulière de la consommation moyenne d’alcool pur par français de 15 ans et plus, celle-ci reste particulièrement élevée avec deux unités et demie d’alcool (25 grammes par jour) par personne. De ce fait, l’alcool est une source majeure de dommages sociaux et sanitaires. Sa part dans la mortalité évitable est majeure et on estime à 49 000 le nombre annuel de décès liés à l’usage d’alcool. La politique de lutte contre les usages nocifs d’alcool doit s’articuler autour de la prévention et de la prise en charge, avec une attention particulière à la politique de zéro alcool au cours de la grossesse compte tenu des conséquences possibles sur le foetus. Pour les mineurs, du fait de conséquences importantes sur le développement cérébral, il faut retarder au plus les usages précoces et viser une réduction des alcoolisations ponctuelles importantes. De manière générale, il faut renforcer les dispositifs de réduction des risques lors d’alcoolisations importantes et sanctionner l’incitation au « binge drinking » (mesure prévue dans le projet de loi de modernisation de notre système de santé). La prise en charge des personnes en difficulté avec leur consommation d’alcool est également prioritaire et relève tant des professionnels de première ligne que des dispositifs spécialisés (médico-sociaux et hospitaliers). Les mouvements d’entraide sont un dispositif associatif de proximité qui vient en appui des dispositifs professionnels pour l’accompagnement des personnes en difficultés et de leurs proches.
 
@@ -1269,7 +1223,6 @@ DEPENSES DE FONCTIONNEMENT COURANT
 Ces crédits financeront, pour un montant globalement stable depuis plusieurs années, l’appui à la mise sur le marché de trousses d’injection stérile pour les usagers de drogues, conformément au décret n°96-494 du 7 juin 1996 instituant une aide de l’État à la mise sur le marché de matériels destinés à la prévention de la contamination par les virus du sida et des hépatites. Selon l’arrêté du premier avril 2002, l’aide est fixée à 0,42€ par trousse.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Ils permettront également  la cotisation de la France à la  convention cadre de lutte antitabac (CCLAT) qu’elle a ratifiée en 2004  afin d’appuyer la poursuite de l’élaboration d’un cadre international sur les modalités de lutte contre le tabac. Santé mentale: 0,05 M€ en AE et en CP.
 
@@ -1304,7 +1257,6 @@ L’utilisation des crédits 2016 permettra la mise en œuvre du programme natio
 - en matière de lutte contre l’alcool, les subventions attribuées visent à appuyer une coordination associative des mouvements d’entraide menant des actions de prévention et d’accompagnement en direction d’anciens buveurs (CAMERUP), plusieurs associations œuvrant dans la lutte contre les usages nocifs de l’alcool notamment envers les jeunes et en milieu festif, et des associations veillant au respect des normes publicitaires pour les boissons alcooliques ;
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2016 Prévention, sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 51 -->
 
 - en matière de lutte contre les drogues illicites, de subventionner plusieurs associations nationales en matière de réduction des risques auprès des usagers de drogues, notamment pour disposer de matériels de formation pour les professionnels et bénévoles, appuyer des interventions et disposer d’une connaissance de l’état des automates distributeurs/récupérateurs de trousses de prévention ;
 
@@ -1344,7 +1296,6 @@ L’action n° 15 regroupe les crédits affectés aux mesures de prévention des
 Ces crédits regroupent également des dépenses d’intervention sous forme de transferts vers des organismes spécifiques en matière de nutrition et santé (collectivités territoriales, observatoire de la qualité de l’alimentation, INSERM) et en matière de santé environnement (Agence national de sécurité sanitaire de l’alimentation, de l’environnement et du travail, réseau national de surveillance aérobiologique, Institut national de veille sanitaire,
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Organisation mondiale de la santé, Institut national de la recherche agronomique,…) pour la mise en œuvre ou la poursuite de plans (plan chlordécone, plan national santé-environnement, plan 2014-2018 sur les micro-polluants dans l’eau intégrant un volet sur les résidus médicamenteux dans l’eau, plan 2014-2018 d’actions nationales sur l’assainissement non collectif) et la production d’expertises scientifiques ou de réalisation de mesures dans le domaine des risques sanitaires liés à l’environnement, à l’alimentation et la nutrition, au soutien des politiques européennes et internationales dans ce domaine, à l’information du public et à la communication.
 
@@ -1382,7 +1333,6 @@ DEPENSES DE FONCTIONNEMENT COURANT
 L’évolution des systèmes d’information nationaux sera poursuivie par le développement d’un système d’information amiante, la poursuite du développement de l’outil Ariane Habitat et de l’application SISE-ERP (gestion des procédures de contrôle et d’inspection dans les établissements recevant du public avec intégration de nouveaux risques). Les systèmes d’information nationaux SISE-eaux d’alimentation et SISE-eaux de baignade, constituent la plus grande base de données du ministère, colligent chaque année plus de 12 millions de résultats d’analyses officielles, et nécessitent des évolutions fonctionnelles qui seront poursuivies, dans l’objectif d’une part d’une meilleure opérationnalité pour les Agences régionales de santé (ARS) et les laboratoires agréés par le ministère pour le contrôle sanitaire des eaux, et d’autre part pour proposer des fonctionnalités nouvelles en matière de système d’information géographique sur l’eau intéressant notamment les collectivités et faciliter le rapportage périodique de la France à la Commission européenne. Une contribution au financement pluriannuel de la mise en œuvre des nouveaux systèmes d’information de la toxicovigilance, dont la maîtrise d'ouvrage est confiée à l’ASIP Santéest prévue dès 2016 (0,64 M€ financée par l'action 15 et 0,70 M€ par l'action 11).Les crédits correspondants seront délégués à l'ANSES, le projet de loi de modernisation de notre système de santé prévoyant de lui transférer la coordination de la toxicovigilance. Le développement de normes et de référentiels d’accréditation pour la réalisation de contrôles continuera à faire l’objet des travaux nécessaires notamment pour la réalisation des contrôles et des inspections des établissements recevant du public, pour les risques amiante, radon et bruit ainsi que les déchets d’activité de soins et les pratiques funéraires. Un soutien sera apporté à ce titre à l’association française de normalisation (AFNOR), au comité français d’accréditation (COFRAC) et à l’Institut national de l’environnement industriel et des risques (INERIS).
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2016 Prévention, sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 53 -->
 
 Concernant l’exposition au radon, la mise en œuvre du 3e plan national d’actions pour la gestion du risque lié au radon va permettre la déclinaison d’actions améliorant la prise en compte de ce risque dans l’habitat individuel et les établissements recevant du public (ERP). La prévention des allergies inscrite dans le Plan national santé environnement 3, sera poursuivie notamment par le financement sur le Réseau National de Surveillance Aérobiologique (RNSA) qui délivre des messages d’alerte permettant aux patients allergiques de prévenir certaines expositions et d’ajuster leur traitement. SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -1403,7 +1353,6 @@ Ces crédits financeront par ailleurs l’observatoire de la qualité de l’ali
 Dans le cadre de la déclinaison outre-mer du programme national nutrition santé (PNNS), les actions  concernant  la distribution de compléments nutritionnels pour les nourrissons à Mayotte ainsi que l’enquête de consommation alimentaire en Guyane seront poursuivies.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Par ailleurs, une présence française a été assurée au pavillon français de l’exposition universelle de MILAN en 2015, dont le thème était l'alimentation, France AgriMer ayant été désigné comme opérateur. Sur décision du Premier ministre, le ministère cofinance avec plusieurs autres ministères la mise en œuvre de cette présence.
 
@@ -1414,7 +1363,6 @@ Dans le domaine de l’alimentation, le troisième plan chlordécone (2014- 2020
 Le financement de l’organisation de la toxicovigilance (SICAP géré par les centres anti-poisons de Nancy et de Paris) sera, en 2016, réalisé via une subvention spécifique versée à l’Anses dans le cadre de la réforme des vigilances.  Le SI SEPIA restera géré par l’Institut national de recherche et de sécurité pour la prévention des accidents du travail et des maladies professionnelles (INRS). Le PNSE3 (2015-2019), adoptéen Conseil des ministres en novembre 2014, a été élaboré, en concertation avec les collectivités, les associations, les partenaires sociaux et les entreprises réunies au sein du groupe santé environnement (GSE), sous la responsabilité du ministère chargé de la santé et du ministère chargé de l’écologie en lien avec les autres départements ministériels concernés (ministère de l’enseignement supérieur et de la recherche, ministère du travail, ministère de l’agriculture,…). Ce co-pilotage implique des financements répartis entre tous les acteurs. La déclinaison du PNSE3 au niveau des régions en plans régionaux santé environnement (PRSE) est prévue entre fin 2015 et début 2016. Renforcer la dynamique en santé environnement dans les territoires ainsi que la communication auprès des citoyens constitue l’un des axes forts du plan. La mise en place opérationnelle d’une plate-forme collaborative pour l'élaboration, la mise en œuvre et le suivi du plan au niveau régional en lien avec le national est attendue dès 2016. Les travaux pour la création d’un site internet Grand public ("méta-portail") consacré aux PNSE/PRSE (action 107 du plan) seront lancés cette même année La réalisation d’expertises techniques et économiques nécessaires à l’élaboration de référentiels, notamment dans le domaine des eaux d’alimentation est également prévue. Des crédits seront versés à l’AFNOR en application d’une convention établie sur plusieurs années. Dans le domaine des déchets d’activité de soins à risque infectieux, le Laboratoire national de métrologie et d’essais (LNE) se verra confier la réalisation des référentiels d’homologation des appareils de pré-traitement de ces déchets. L’acquisition de connaissances en matière d’exposition de la population aux fibres d’amiante, suite notamment aux rapports du Sénat en 2014 et du Haut Conseil de santé publique (HCSP) sera poursuivie. La prévention et l’amélioration des connaissances des risques liés au bruit, notamment en direction des jeunes pour lutter contre les atteintes auditives et les traumatismes sonores aigus liés notamment à l’écoute de la musique amplifiée feront l’objet d’actions mieux ciblées. Les conséquences des nuisances sonores aéroportuaires sur la santé de la population environnante et l’évaluation de la multi-exposition au bruit des Français continueront à faire l’objet d’études pluriannuelles et de suivi de cohorte. Concernant l’habitat, la lutte contre les expositions au monoxyde de carbone reste indispensable (communication, information, études) et des expertises notamment dans le cadre du plan de la qualité de l’air intérieur doivent être poursuivies ; le Centre scientifique et technique du bâtiment (CSTB) continuera d’être financé à cet effet. La lutte contre le saturnisme infantile et les impacts sanitaires des plombémies modérées resteront des actions importantes à mener. L’acquisition de connaissance concernant la fiabilité ou l’évolution des outils de mesure et de détection des polluants fera l’objet d’études dans les domaines du plomb.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2016 Prévention, sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 55 -->
 
 L’acquisition de connaissances sur les accidents de la vie courante sera également améliorée avec le lancement d’une étude sur ce sujet. Des études de bio-surveillance sont en cours depuis plusieurs années. Esteban est une étude nationale, qui porte sur plusieurs aspects de la santé : l’exposition à certaines substances de l'environnement, l’alimentation, l’activité physique et certaines maladies chroniques ou facteurs de risque (diabète, allergies, maladies respiratoires, hypertension artérielle, hypercholestérolémie…). Portée par le ministère des Affaires sociales et de la Santé et le ministère de l’Écologie, du Développement durable et de l’Énergie, elle est réalisée par l'Institut de veille sanitaire (InVS). Elle permettra de mieux connaître notre santé, ses facteurs de risque et de protection, et d’orienter les actions de prévention et de santé publique. En cohérence avec l’objectif de prévention de l’allergie prévu par le PNSE3, des financements sont prévus pour l’observatoire de l’ambroisie créé en 2011 avec le soutien de l’Institut national de la recherche agronomique (INRA). Cet organisme est chargé de soutenir, coordonner et renforcer les actions de surveillance, de prévention et de lutte contre cette plante envahissante et allergisante ainsi que de la réalisation d’une étude sur l’évaluation des messages sanitaires en cas de pics de pollution atmosphérique (Recommandations HSCP, IGAS/CGEDD/IGA) et l’élaboration de messages adaptés à des publics spécifiques. La maîtrise de la qualité sanitaire de l’eau distribuée au robinet du consommateur, quels que soient le territoire et le service des eaux, doit permettre une amélioration progressive des bilans de conformité des 27 000 unités de distribution française alimentés à partir de 33 000 captages. A cet effet, plusieurs actions seront engagées sous la coordination des Agences régionales de santé (ARS) en charge du contrôle sanitaire réglementaire de l’eau et de la valorisation de l’expertise de la France en ce domaine en lien avec l’Anses. La sécurité des Français vis-à-vis des risques de contamination intentionnelle des réseaux de distribution d’eau potable doit être assurée avec la mise à niveau constante du réseau des laboratoires Biotox-eau notamment en termes de capacité d’intervention, grâce à la coordination du réseau confiée à l’Anses. Le plan sur les micro polluants dans l’eau inscrit dans le PNSE3 et intégrant le plan national sur les résidus de médicaments dans l’eau (PNRM), et le plan d’actions nationales sur l’assainissement non collectif (PANANC) mis en place en lien avec le MEDDE pour la période 2014-2018 et proposent diverses actions pour répondre aux attentes des Français en ces domaines. La concertation avec les très nombreux acteurs de l’eau, notamment scientifiques et techniques, sera poursuivie sur des sujets émergents et d’intérêt commun, au travers d’actions spécifiques confiées à des organismes fédérateurs et reconnus au niveau national (ASTEE). La participation à de nombreux travaux nationaux, européens et internationaux sera soutenue notamment dans le domaine de la qualité des eaux d’alimentation. Ainsi, le financement d’activités internationales dans le cadre de l’engagement de la France auprès de l’OMS-Europe et de l’ONU (UNECE) au titre du Protocole sur l’eau et la santé, dont le programme 2014-2016 a été validé en novembre 2013 à Oslo par la 3ème réunion des Parties.
 
@@ -1432,7 +1380,6 @@ ACTION N° 16 2,3 %
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 La réponse aux alertes et aux situations sanitaires exceptionnelles est une mission importante de la Direction générale de la santé qui s’inscrit dans le renforcement de la sécurité sanitaire. Cette action intègre notamment l’élaboration des plans de prévention et de lutte contre les menaces sanitaires d’origine naturelle ou terroriste. L’accent est mis sur le renforcement des dispositifs et outils permettant d’améliorer la gestion des situations sanitaires exceptionnelles, sur l’élaboration et l’appropriation par les acteurs du volet sanitaire des plans gouvernementaux, ainsi que sur l’animation des réseaux (veille, laboratoires,…). Cette action supporte également les crédits destinés à l’établissement public de préparation et de réponse aux urgences sanitaires (EPRUS) sous la forme d’une subvention pour charges de service public. Ces financements permettent notamment de mettre en œuvre la politique d’acquisition et de renouvellement des stocks stratégiques nationaux associés aux plans de réponse et la gestion de la réserve sanitaire.
 
@@ -1468,7 +1415,6 @@ SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 Les crédits de subvention pour charges de service public destinés à l’Établissement de Préparation et de Réponse aux Urgences Sanitaires (EPRUS) pour un montant de 10,6 M€. Cette dotation est destinée à couvrir les charges de service public de l’opérateur. Elle est définie en fonction de l’évolution des missions et de l’activité de l’opérateur dans le cadre de l’effort d’optimisation des dépenses de fonctionnement et d’intervention au sein du budget pluriannuel 2015 2017. La présentation détaillée de l’EPRUS figure dans la partie « Opérateurs » du présent projet annuel de performance.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2016 Prévention, sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 57 -->
 
 DÉPENSES D’INTERVENTION
 
@@ -1519,7 +1465,6 @@ DÉPENSES  DE FONCTIONNEMENT COURANT
 ### Actions relatives à la politique des pratiques et des produits de santé : 0,42 M€ en AE et CP.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 209 889 € en AE et en CP permettront de poursuivre les actions suivantes :
 
@@ -1558,7 +1503,6 @@ TRANSFERTS AUX AUTRES COLLECTIVITES
 CPP ;
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2016 Prévention, sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 59 -->
 
 ACTION N° 18 24,8 %
 
@@ -1584,7 +1528,6 @@ L’action 18 intègre l’ensemble des crédits de prévention, promotion de la
 - la prévention, la promotion de la santé, la veille et la sécurité sanitaires. Il permet aux ARS d’optimiser leur dépense, l’objectif étant de passer d’une logique de moyens sur des lignes fléchées à une logique d’objectifs et de résultats vérifiés dans le cadre d’un « reporting » organisé. Le FIR vise à donner aux ARS une plus grande souplesse dans la gestion de certains de leurs crédits. Conformément à l’article L. 1434-6 du Code de la santé publique, les moyens financiers attribués à l’ARS pour le financement des actions de promotion de la santé, d’éducation à la santé, de prévention des maladies, des handicaps et de la perte d’autonomie ne peuvent être affectés au financement d’activités de soins ou de prise en charge et d’accompagnement médico-social. Dans le cadre du FIR, ces crédits ne peuvent pas, selon ce principe, être affectés à une autre finalité et font l’objet d’un suivi spécifique. Par ailleurs, en application de ce même principe de fongibilité asymétrique, les ARS peuvent mobiliser des crédits supplémentaires à ceux qui leur ont été alloués au titre de la prévention, de la promotion de la santé et de la veille et de la sécurité sanitaires pour financer des actions dans ce domaine, dans le respect de l’enveloppe globale allouée à l’ARS au titre du FIR, en effectuant des redéploiements depuis les autres enveloppes du FIR. L’article 56 de la loi de financement de la sécurité sociale pour 2015 a réorganisé les missions du FIR en cinq axes stratégiques qui s’inscrivent dans le cadre de la stratégie nationale de la santé et de la recherche d’efficience de l’offre de soins et en les élargissant à la démocratie sanitaire et a transféré la gestion complète du FIR aux agences au 1er janvier 2016, ainsi que le recommandait la Mission d’évaluation et de contrôle des lois de financement de la sécurité sociale de l’Assemblée Nationale (MECSS). Les ARS se voient donc dotées d'un budget annexe retraçant la gestion des crédits du FIR. Les crédits versés au FIR au titre de la prévention ont vocation à permettre la programmation et la mise en œuvre annuelle des schémas régionaux de prévention (SRP) de façon à financer les programmes et actions définis dans les projets régionaux de santé (PRS). Dans ce contexte, un contrat pluriannuel d’objectifs et de moyens (CPOM) est conclu entre les ARS et le ministère des affaires sociales et de la santé. La deuxième génération de CPOM couvre la période 2015-2018. Cette nouvelle génération a pour ambition, d’une part, de resserrer les priorités et d’objectifs, en cohérence avec ceux assignés aux directeurs généraux des ARS dans leurs lettres de mission, et d’autre part de mieux articuler les priorités régionales avec les priorités nationales. Ces contrats ont ainsi vocation à constituerun document de référence tant dans la relation entre le conseil national de pilotage des ARS que pour le management interne des agences. Les objectifs opérationnels suivants du CPOM 2015-2018 sont dans le champ de compétence de la Direction générale de la santé :
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 - prévenir et traiter les risques sanitaires ;
 
@@ -1623,7 +1566,6 @@ En application de l’article L. 1435-9 du code de la santé publique, les créd
 - les actions de santé publique et de prévention menées dans le cadre de la mise en œuvre régionale des plans nationaux de Santé publique ; ces actions concernent l’ensemble des champs abordés par ces plans, en complémentarité avec les actions menées au sein des structures assurant la gestion des compétences sanitaires recentralisées ;
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2016 Prévention, sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 61 -->
 
 - les actions de santé environnementale (mises en œuvre dans le cadre des volets régionaux du PNSE) et les actions visant à améliorer les déterminants de santé, la prévention des maladies chroniques et des risques infectieux, et plus généralement, la prévention des maladies, des handicaps et de la perte d’autonomie sont intégrées dans ce champ ;
 
@@ -1657,7 +1599,6 @@ Pour répondre à l’objectif de rationalisation de l’organisation et du fonc
 Cette agence a pour mission de favoriser le développement des systèmes d'information partagés dans les domaines de la santé et du secteur médico-social.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 <!-- tableau id=p062-t151 pages=62 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1692,12 +1633,10 @@ Le système de santé à Wallis et Futuna repose exclusivement sur l'agence de S
 Le GIP ASIP santé est principalement financé par des crédits de l'assurance maladie. Les crédits au titre du programme 204 qui lui sont alloués, d'un montant de 0,7 M€ contribuent au financement du répertoire partagé des professionnels de santé (RPPS).
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2016 Prévention, sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 63 -->
 
 Les frais de jury de certification des diplômes sanitaires : 3,95 M€ en AE et CP. Il s’agit de crédits d’intervention destinés à la prise en charge des frais de jury de l’ensemble des diplômes du champ sanitaire (VAE ou certification classique). De 2006 à 2014, ces crédits d’intervention étaient portés par l'action 13 du programme 124. Toutefois, Depuis 2015 leur prise en charge est assurée pour le champ sanitaire par l'action 19 du programme 204.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLF 2016 -->
 
 ## OPÉRATEURS
 
@@ -1747,7 +1686,6 @@ Les frais de jury de certification des diplômes sanitaires : 3,95 M€ en AE et
 (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2016 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 65 -->
 
 <!-- tableau id=p065-t168 pages=65 -->
 - **Titre** : EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
@@ -1787,7 +1725,6 @@ Le plafond d’emploi des opérateurs du programme 124 s’établit à 2295 ETPT
 - une mesure de périmètre de 226 ETPT permet de sortir l’agence technique de l’hospitalisation (ATIH) et le centre national de gestion (CNG) du périmètre des opérateurs de l’État car ces deux établissements ne sont plus financés par des crédits budgétaires depuis 2015. Les plafonds d’emploi des organismes transférés s’élèvent respectivement à 110 ETPT pour l’ATIH et 116 ETPT pour le CNG.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLF 2016 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -1818,7 +1755,6 @@ Enfin la lettre de mission du 27 mai 2015 de la nouvelle directrice générale d
 - l’association étroite à la concertation relative au nouvel encadrement des modalités d’expression de l’opposition au don de ses organes et la proposition à la ministre de la santé de règles de bonnes pratiques pour le dialogue avec les proches,
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2016 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 67 -->
 
 ### Activité de l’établissement, perspectives 2016
 
@@ -1863,7 +1799,6 @@ Les travaux vont se poursuivre en 2016 plus particulièrement autour de 5 axes :
 - l’amélioration de la maîtrise des risques, qu’il s’agisse des risques liés à l’activité ou aux opérations comptables et financières, voire à la gestion des situations de crise ou de conflits d’intérêt, ainsi qu’aux systèmes d’information (PSSI);
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLF 2016 -->
 
 - la professionnalisation des achats tant sur le plan économique que sur celui du développement durable et de l’insertion ;
 
@@ -1906,7 +1841,6 @@ Sur le plan immobilier, l’Agence de la biomédecine est locataire de l’ensem
 (1) voté
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2016 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 69 -->
 
 <!-- tableau id=p069-t130 pages=69 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -1961,7 +1895,6 @@ Avertissement : les dépenses 2015 présentées par destination n’incluent pas
 En 2016,le durcissement du schéma d’emplois des opérateurs implique une réduction de 50 ETP ayant un impact de – 25 ETPT en 2016. La répartition de l’effort sur les ETPT des opérateurs a été faite au prorata, après stabilisation des plafonds d’emploi des établissements dont la fusion est prévue pour le 1 er janvier 2016 (il s’agit de l’EPRUS, l’INPES et l’InVS). Compte tenu de ces données, le plafond d’emploi de l’ABM est fixé à 247 ETPT, soit une diminution de 4
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLF 2016 -->
 
 ETPT, au regard du plafond inscrit en LFI 2015. Ce plafond tient compte des gains attendus de l’optimisation de sa gestion par établissement,
 
@@ -2003,7 +1936,6 @@ Le GIP Adalis assure le service public d'aide à distance (téléphone et intern
 (1) voté
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2016 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 71 -->
 
 <!-- tableau id=p071-t130 pages=71 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -2055,7 +1987,6 @@ En 2016, le plafond d’emploi du GIP ADALIS reste inchangé au regard du plafon
 L’Agence nationale de sécurité du médicament et des produits de santé (ANSM) est un établissement public de l'État placé sous la tutelle du ministre chargé de la santé, qui s’est substitué à l’Agence française de sécurité sanitaire des produits de santé (AFSSAPS) en 2012 afin de répondre aux enjeux étudiés dans le cadre des assises du médicament de 2011 suite à la crise du Médiator®. Aux missions déjà importantes et diversifiées reprises de l’AFSSAPS se sont ajoutées de nouvelles responsabilités définies d’une part par la loi du 29 décembre 2011 et d’autre part par la transposition de nouvelles directives relatives à la pharmacovigilance et à la contrefaçon des médicaments. L’ANSM a pour principal objectif de garantir la sécurité du médicament et des autres produits de santé. Elle est chargée d’évaluer les bénéfices et les risques liés à l’utilisation des produits de santé tout au long de leur vie et d’exercer la surveillance des marchés sur l’ensemble des produits de santé destinés à l’homme. Elle a reçu pour nouvelle mission d’informer, d’encourager la recherche publique et de piloter ou coordonner les études de suivi de patients ou de recueil de données d’efficacité et de tolérance. Son pouvoir de sanction a été renforcé et assorti d’amendes financières. L’agence est non seulement une agence d’évaluation et d’expertise mais aussi une agence investie d’une large délégation de puissance publique qui prend, au nom de l’État, plus de 80 000 décisions par an (notamment dans le cadre des procédures d’autorisation et d’interdiction qu’elle met en œuvre). Elle exerce des missions propres d’évaluation avant et après la mise sur le marché, de contrôle des produits en laboratoires, d’inspection sur les sites de production, de distribution en gros ou d’essais cliniques. En outre, elle élabore et diffuse auprès des professionnels de santé et des patients des informations destinées à favoriser le bon usage des produits de santé. Dans le respect de la réglementation et des objectifs précisés par la lettre de mission donnée par la ministre des affaires sociales et de la santé au directeur général le 3 mars 2015 et sous l’autorité de son conseil d’administration, l’ANSM s’est engagée dans un programme de travail ambitieux s’articulant autour de cinq axes :
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLF 2016 -->
 
 - favoriser un accès rapide, sécurisé et large à l’innovation et à l’ensemble des produits de santé pour les patients ;
 
@@ -2084,7 +2015,6 @@ Après la profonde réforme organisationnelle de l’établissement et sa néces
 - installer une procédure de contrôle interne, après avoir conduit une analyse des risques auxquels l’établissement est exposé;
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2016 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 73 -->
 
 - piloter les projets prioritaires de transformation tournés vers l’amélioration de la performance de l’établissement, qu’ils concernent les aspects organisationnels ou les processus métiers.
 
@@ -2119,7 +2049,6 @@ Compte tenu des priorités fixées dans le COP, l’ANSM doit poursuivre sa mode
 - amélioration des locaux dédiés à la gestion des flux et travaux de génie climatique sur le site de Vendargues.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLF 2016 -->
 
 <!-- tableau id=p074-t158 pages=74 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -2176,7 +2105,6 @@ Les autres ressources de l’Agence sont constituées principalement par des pro
 Le positionnement de l’Agence au niveau européen est un enjeu très fort puisqu’il s’agit pour la France, via l’Agence, d’une part d’augmenter le poids de la présence française dans les discussions et décisions européennes et d’autre part d’augmenter sa crédibilité dans le cadre de l’évaluation des produits de santé.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2016 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 75 -->
 
 Pour ces activités, l’Agence perçoit des redevances (les plus récentes étant celles liées au comité européen pour l’évaluation des risques en matière de pharmacovigilance-PRAC) versées par l’EMA.
 
@@ -2228,7 +2156,6 @@ La détermination de la SCSP et du plafond d’emploi de l’ANSM n’intègre p
 L'ordonnance n°2010-18 du 7 janvier et le décret n°2010-719 du 28 juin 2010 relatifs à l’Agence nationale chargée de la sécurité sanitaire de l’alimentation, de l’environnement et du travail, sont les textes fondateurs de l'ANSES. Celle-ci a pour mission principale de réaliser et de fournir aux autorités compétentes une expertise scientifique indépendante et pluridisciplinaire, ainsi que l'appui scientifique et technique, nécessaires à l'élaboration des politiques de protection de la santé, liées à des expositions environnementales, professionnelles ou alimentaires, et à la mise en œuvre des mesures de gestion des risques dans ses domaines de compétence.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLF 2016 -->
 
 Le Gouvernement dispose ainsi d’une expertise globale des risques sanitaires qu’ils soient liés aux milieux de vie et de travail, à des produits (qu’il s’agisse de produits phytosanitaires ou de produits chimiques) ou à l’alimentation. La création de l’ANSES conjugue la garantie d’une expertise en santé publique indépendante et l’ouverture sur les préoccupations de la société civile face aux risques auxquels l’individu est exposé dans sa vie quotidienne.
 
@@ -2265,7 +2192,6 @@ L’Agence sera également engagée sur des missions nouvelles, dont certaines r
 Pour 2016, le montant de la SCSP versée à l’ANSèS est fixé à 13,43 M€ soit une diminution de 0,30 M€ au regard de la SCSP inscrite en LFI 2015. Ce montant tient compte des économies attendues de l’ANSèS sur les dépenses hors rémunération (-1%) et de l’impact sur la masse salariale du schéma d’emploi de l’agence. Il tient compte également d’une mise à contribution du fonds de roulement, à hauteur de 0,25 M€. Il intègre la valorisation de 131 K€ au titre du transfert du financement de 2 ETPT du programme 204 vers le programme 206 dans le cadre du transfert de l’InVS à l’ANSES de la toxicovigilance. En revanche, la SCSP n’intègre pas à ce stade d’autres transferts de ressources associées aux transferts de compétences prévus par le projet de loi de modernisation de notre système de santé en discussion au Parlement. Cette question sera traitée en gestion 2016.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2016 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 77 -->
 
 Enfin, l’ANSES bénéficie également d’autres financements sur ce programme au titre de ses missions spécifiques en matière notamment d’animation de réseau et de surveillance des eaux et qui lui seront versés par arrêtés complémentaires en cours d’année. Au-delà du programme 204, l’ANSES reçoit également des crédits :
 
@@ -2297,7 +2223,6 @@ L’Ecole des Hautes Etudes en Santé Publique a été créée par la loi n° 20
 L’IGAS a été mobilisée par le directeur de l’école dans le cadre d’un audit portant sur l’évolution de son organisation et une optimisation de son fonctionnement. Cette mission a donné lieu à la production d’un rapport, présenté aux instances, mettant en avant des pistes souhaitables quant à l’évolution de l’organisation de l’institution. Ce rapport a donné lieu à la mise en œuvre d’un plan d’efficience, visant à optimiser le fonctionnement interne de l’école.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLF 2016 -->
 
 Par ailleurs, un travail conjoint a été initié avec les ministères de tutelle visant à déterminer un modèle de fonctionnement soutenable économiquement pour l’EHESP.
 
@@ -2344,7 +2269,6 @@ L’année 2016 sera marquée par l’aboutissement de plusieurs projets particu
 - Définition d’un schéma directeur immobilier pluriannuel. Il est important de souligner que, grâce à la forte mobilisation des personnels de l’EHESP, le calendrier des réflexions engagées dans le cadre du plan pluriannuel d’efficience et d’amélioration de la performance est respecté, et que leur aboutissement fera l’objet d’un débat régulièrement suivi devant les instances.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2016 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 79 -->
 
 \> L'EHESP s'est également engagée dans un processus d'accréditation par un organisme européen (APHEA). Les conclusions de ce processus seront connues à l'automne 2015, permettant très probablement à l'EHESP d'être accréditée sur le plan européen dès 2016. Enfin, une attention toute particulière est aujourd’hui portée à l’organisation possible d’une rentrée unique des élèves fonctionnaires des filières Etat et hospitalière à compter du 1er janvier 2017. Les impacts de cette évolution sont en cours d’évaluation, et elle sera particulièrement structurante pour l’ensemble des activités de l’EHESP, tout en répondant mieux aux futures missions croisées de ces professions.
 
@@ -2384,7 +2308,6 @@ L’année 2016 sera marquée par l’aboutissement de plusieurs projets particu
 (1) voté
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLF 2016 -->
 
 <!-- tableau id=p080-t130 pages=80 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -2441,7 +2364,6 @@ Avertissement : les dépenses 2015 présentées par destination n’incluent pas
 En 2016, le durcissement du schéma d’emplois des opérateurs implique une réduction de 50 ETP ayant un impact de – 25 ETPT en 2016. La répartition de l’effort sur les ETPT des opérateurs a été faite au prorata, après stabilisation des plafonds d’emploi des établissements dont la fusion est prévue pour le 1 er janvier 2016 (il s’agit de l’EPRUS, de l’INPES et de l’InVS). Compte tenu de ces données, le plafond d’emploi de l’EHESP est fixé à 325 ETPT, soit une diminution de 4 ETPT, au regard du plafond inscrit en LFI 2015. Ce plafond tient compte également des gains attendus de l’optimisation de sa gestion par l’école.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2016 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 81 -->
 
 L’EHESP compte également des emplois dans le cadre du P.150 «formations supérieures et recherche universitaire» du ministère de l’enseignement supérieur et de la recherche.
 
@@ -2474,7 +2396,6 @@ L’année 2015 se caractérise par la montée en capacité de la plateforme cen
 Les capacités de stockage outre-mer, par conventionnement, continuent de s’accroître. Les stocks stratégiques sont pré-positionnés sur ces territoires particulièrement sensibles aux crises sanitaires. Par ailleurs, au titre des plans d’urgence sanitaire, l’EPRUS continue d’entretenir, en liaison avec le département des urgences sanitaires (DUS) de la Direction générale de la santé (DGS), des stocks en quantité correspondant à la nature de la menace et à la proportion de la population potentiellement exposée sur le territoire national. Ces stocks concernent des médicaments (antiviraux, antidotes, vaccins…), des dispositifs médicaux, du petit matériel, des équipements de protection individuelle, des consommables, etc. Leur renouvellement se poursuit sur instruction du département des urgences sanitaires (DUS) de la Direction générale de la santé (DGS). Des marchés de réservation et d’acquisition de vaccins pandémiques sont en cours de passation (deux marchés sont en phase de réception des offres, le troisième est infructueux, en raison d’absence de candidature). Pour ce qui est de la réserve sanitaire, elle a vu sa charge de travail s’accroître de façon très significative, au cours du second semestre 2014 et en 2015. Cette augmentation est le résultat à la fois d’une forte augmentation de réservistes sanitaires à gérer (2078 en janvier 2015 contre 979 en janvier 2013) et d’un accroissement du recours à ce dispositif pour la gestion des crises sanitaires tant en France qu’à l’étranger. Depuis le début 2015, ce sont déjà 8 opérations qui ont été initiées et qui s’ajoutent aux 5 missions de 2014 se poursuivant en 2015. Par ailleurs, la formation des réservistes se développe. Le rythme des formations a été renforcé pour prendre en compte les nouvelles menaces (Ebola en particulier). Les exercices de terrain sont également en augmentation (3 exercices pour le premier semestre 2015 contre 2 exercices par an les années précédentes). Cet accroissement global d’activité nécessite également de développer les achats, en particulier en raison d’une rotation des stocks beaucoup plus importante. En outre, les deux commissions spécialisées, installées auprès du Directeur général de l’EPRUS, élaborent des recommandations et spécifications qui sont prises en compte dans l’exécution des missions de l’EPRUS.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLF 2016 -->
 
 - la commission «Conduite et moyens sanitaires opérationnels» étudie l’optimisation et la modernisation des moyens tactiques mis en place dans les établissements de santé,
 
@@ -2498,7 +2419,6 @@ En ce qui concerne son domaine d’expertise, l’EPRUS continuera d’apporter 
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2016 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 83 -->
 
 ### BUDGET INITIAL 2015 DE L’OPÉRATEUR
 
@@ -2561,7 +2481,6 @@ Avertissement : les dépenses 2015 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLF 2016 -->
 
 <!-- tableau id=p084-t150 pages=84 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2607,7 +2526,6 @@ L’Institut national du cancer pilote le troisième plan cancer qui comporte 17
 Un contrat d’objectifs et de performance (COP) a été signé en 2015 entre l’INCa et ses deux ministères de tutelle. Il détermine les objectifs de l’Institut pour la période 2015-2018 en assurant une articulation avec le troisième plan cancer. Il est organisé autour de 4 axes stratégiques, 7 objectifs stratégiques, 21 objectifs opérationnels et 15 indicateurs : Axe stratégique 1 : Consolider une approche intégrée de la lutte contre le cancer
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2016 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 85 -->
 
 - Conforter l’articulation des actions de recherche, de prévention, de dépistage et d’organisation des soins, et contribuer à la lutte contre les inégalités face à la maladie ;
 
@@ -2648,7 +2566,6 @@ L’année 2016 sera la deuxième année pleine de mise en œuvre du troisième 
 - renforcer les connaissances sur les cancers des enfants et adolescents, et leur assurer une prise en charge de qualité égale notamment en leur facilitant l’accès aux innovations.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLF 2016 -->
 
 L’année 2016 sera aussi l’occasion de conforter l’action de l’INCa en faveur de la médecine personnalisée qui concerne aussi bien la prévention, les dépistages, l’accès aux soins, les traitements médicamenteux guidés par la biologie que l’information des publics.
 
@@ -2690,7 +2607,6 @@ Les missions de l’INCa seront également impactées par la recherche d’écon
 (1) voté
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2016 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 87 -->
 
 <!-- tableau id=p087-t130 pages=87 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -2752,7 +2668,6 @@ Avertissement : les dépenses 2015 présentées par destination n’incluent pas
 (2) LFI ou LFR le cas échéant.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLF 2016 -->
 
 En 2016, le durcissement du schéma d’emplois des opérateurs implique une réduction de 50 ETP ayant un impact de – 25 ETPT en 2016. La répartition de l’effort sur les ETPT des opérateurs a été faite au prorata, après stabilisation des plafonds d’emploi des établissements dont la fusion est prévue pour le 1 er janvier 2016 (il s’agit de l’EPRUS, de l’INPES et de l’InVS). Compte tenu de ces données, le plafond d’emploi de l’INCa est fixé à 149 ETPT, soit une diminution de 2 ETPT, au regard de celui inscrit en LFI 2015. Ce plafond tient compte également des gains attendus de l’optimisation de sa gestion par établissement.
 
@@ -2777,7 +2692,6 @@ Dans la perspective de la fusion INPES, InVS, EPRUS au sein de l’ANSP, le Cont
 - le renforcement de l’efficience de l’établissement et l’optimisation de son fonctionnement pour l’adapter aux choix stratégiques et aux enjeux futurs.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2016 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 89 -->
 
 <!-- tableau id=p089-t158 pages=89 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -2830,7 +2744,6 @@ En 2016, le montant de la SCSP versée à l’INPES est fixé à 23,79 M€, soi
 La SCSP de l’INPES relève de l’action n°12 «Accès à la santé et éducation à la santé» du programme 204 «Prévention, sécurité sanitaire et offre de soins».
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLF 2016 -->
 
 ### DÉPENSES 2015 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -2885,7 +2798,6 @@ Il peut également assurer des fonctions de veille sanitaire pour l’Union euro
 - une contribution à la gestion des situations de crise sanitaire.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2016 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 91 -->
 
 L’Institut participe, dans le cadre de ses missions, à l’action européenne et internationale de la France, et notamment à des réseaux de santé publique.
 
@@ -2914,7 +2826,6 @@ Enfin, l’InVS met en œuvre l’ensemble des mesures transversales applicables
 L'InVS s'est doté depuis plusieurs années d'un schéma pluriannuel de stratégie immobilière, lui ayant permis de regrouper ses personnels sur un seul site tout en réduisant ses dépenses de fonctionnement. Les travaux conduits dans ce cadre seront repris et poursuivis par la nouvelle agence qui devrait s'installer sur le site de l'InVS à Saint-Maurice.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLF 2016 -->
 
 <!-- tableau id=p092-t158 pages=92 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -2972,7 +2883,6 @@ L'InVS s'est doté depuis plusieurs années d'un schéma pluriannuel de stratég
 En 2016, le montant de la SCSP versée à l’InVS est fixé à 55,65 M€ soit une diminution de 0,25M€ au regard de la SCSP inscrite en LFI 2015. Ce montant tient compte des économies attendues de l’InVS sur ses dépenses hors rémunération (1%). Il intègre également les transferts sortant et entrant prévus en LFI 2016, soit – 0,131M€ de valorisation de masse salariale correspondant au transfert sortant de 2 ETPT liés au transfert prévu de la toxicovigilance à l’ANSèS, et de + 1,73M€ de valorisation de masse salariale correspondant au transfert des personnels des CIRE en provenance des ARS (Programme 124).
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2016 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 93 -->
 
 En revanche, la SCSP n’intègre pas à ce stade d’autres transferts de ressources associés aux transferts de compétences prévus par le projet de loi de modernisation de notre système de santé en discussion au parlement. Cette question sera traitée en gestion 2016.
 
@@ -3025,12 +2935,10 @@ A ce stade, le nombre des ETPT hors plafond inscrit dans le PAP 2015 est recondu
 - 3 CDD sur convention pour le projet Evalexpo Matphyto, - 1 CDD pour le projet Coset MSA Ecophyto, - 1 CDD pour l'étude coquelicot, - 1 CDD pour le projet coqueluche,
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLF 2016 -->
 
 - 2 CDD pour le programme EPIET - 0,8 correspondant à 4 cumuls d'emploi.
 
 <!-- p. 95 -->
-<!-- entete-page: PROGRAMME 183 -->
 
 # Protection maladie
 
@@ -3048,7 +2956,6 @@ A ce stade, le nombre des ETPT hors plafond inscrit dans le PAP 2015 est recondu
 <!-- /sommaire -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Protection maladie Programme n° 183 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3079,7 +2986,6 @@ Pour mesurer les efforts accomplis, les objectifs et indicateurs de performance 
 ### INDICATEUR 2.2 Pourcentage des offres payées dans le délai réglementaire de deux mois
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection maladie Programme n° 183 97 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3127,7 +3033,6 @@ Source des données : CNAMTS (enquête annuelle réalisée auprès des 106 CPAM 
 Mode de calcul :
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Protection maladie Programme n° 183 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 Pourcentage des dossiers présentant des ressources nulles contrôlés par entretien : il mesure le nombre de dossiers déclarés à zéro et faisant l’objet d’un contrôle approfondi des moyens d’existence, avec convocation du demandeur au guichet de la CPAM ou de la CGSS sur le nombre total de dossiers déclarés à zéro. Le calcul devra, à terme, correspondre au total du nombre de dossiers de demandes avec des déclarations de ressources égales à zéro ayant donné lieu à un entretien sur le total du nombre de dossiers de demandes d’AME.
 
@@ -3162,7 +3067,6 @@ Mode de calcul : suivi mensuel de l’évolution des délais moyens des offres d
 Les mesures engagées dès 2012 (notamment la dématérialisation des documents et le circuit allégé), ainsi que celles contenues dans le projet de contrat de performance du fonds pour la période 2014-2016 devraient permettre au fonds de continuer à améliorer ses délais. Le contrat d’objectif et de performance conclu entre l’Etat et le FIVA pour la période 2014-2016 prévoit en effet de poursuivre la dématérialisation des procédures et d’optimiser les opérations préalables au chiffrage des dossiers (création du dossier, transmission au service médical, fiabilisation des éléments ayant une incidence sur le chiffrage). La prévision de réalisation 2016 est fixée à 85 % en cohérence avec la progression triennale proposée dans le cadre du contrat de performance conclu entre l’Etat et le FIVA. La cible de 90 % est retenue pour 2017. Ces objectifs sont ambitieux, le délai de présentation des offres intégrant des délais de traitement sur lesquels le fonds n’a pas de prise (délais de communication des pièces par les organismes de sécurité sociale, rythme d’examen des dossiers par la commission d'examen des circonstances de l'exposition à l'amiante, délai de production des rapports d’expertise) et qui réduisent donc le temps dont disposent les services du FIVA pour préparer et présenter l’offre.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection maladie Programme n° 183 99 -->
 
 En outre, la poursuite de la réduction des stocks de dossiers dans l’attente d’une offre pourra également ralentir l’amélioration des délais, puisqu’elle conduira le FIVA à présenter des offres sur des dossiers anciens.
 
@@ -3188,7 +3092,6 @@ Mode de calcul : suivi mensuel de l'évolution des délais de paiement en mois. 
 Les mesures initiées en 2012 (dématérialisation des documents et circuit allégé de validation) et celles prévues dans le contrat d’objectif et de performance 2014-2016 conclu entre l’Etat et le FIVA (amélioration du circuit de transmission et de l’interopérabilité des systèmes d’information entre le service indemnisation et l’agence comptable) devront conduire à une stabilisation des délais de paiement, après une phase de forte progression, puisque le pourcentage de paiement dans le délai de deux mois est passé de 70% en 2012 à 97% en 2013. Aussi, il est prévu pour 2015 que la quasi-totalité des offres (95%) soit payée dans le délai de deux mois, ce taux restant stable en 2016 et en 2017. Le FIVA consolide ainsi les améliorations de son processus de paiement des offres.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Protection maladie Programme n° 183 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3215,7 +3118,6 @@ Les mesures initiées en 2012 (dématérialisation des documents et circuit all�
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Protection maladie Programme n° 183 101 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3240,7 +3142,6 @@ Les mesures initiées en 2012 (dématérialisation des documents et circuit all�
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Protection maladie Programme n° 183 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 <!-- tableau id=p102-t237 pages=102 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3253,7 +3154,6 @@ Les mesures initiées en 2012 (dématérialisation des documents et circuit all�
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Protection maladie Programme n° 183 103 -->
 
 ### DÉPENSES FISCALES3
 
@@ -3279,7 +3179,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^4]: 4 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2015 ou 2014) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Protection maladie Programme n° 183 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3294,7 +3193,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Protection maladie Programme n° 183 105 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -3328,7 +3226,6 @@ Totaux 754 530 028 0 0 0
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Protection maladie Programme n° 183 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3364,7 +3261,6 @@ Ces trois derniers dispositifs donnent lieu à des délégations de crédits aux
 La direction de la sécurité sociale (DSS) et la direction générale de la cohésion sociale (DGCS) sont les gestionnaires administratifs des dispositifs de l’action « Aide médicale de l'État ». La DSS en assure le pilotage stratégique, sa mise en œuvre législative et réglementaire ainsi que son suivi financier et budgétaire.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Protection maladie Programme n° 183 107 -->
 
 Les dispositifs de l’AME de droit commun et des soins urgents impliquent en outre :
 
@@ -3409,7 +3305,6 @@ Sur 106 caisses primaires d’assurance maladie ou caisses générales de sécur
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Protection maladie Programme n° 183 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### Actions conduites pour améliorer le pilotage et la mise en œuvre des dispositifs AME et soins urgents
 
@@ -3440,7 +3335,6 @@ Pour 2016, la prévision de dépenses d’AME de droit commun s’élève à 700
 -une évolution moyenne annuelle des effectifs de bénéficiaires de l’AME conforme à celle observée entre 2008 et 2014, soit +4,9 % par an ;
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Protection maladie Programme n° 183 109 -->
 
 -un coût moyen des dépenses de santé prises en charge tenant notamment compte de l’impact d’une part, de la fin de la prise en charge des médicaments à service médical rendu faible, d’autre part, de la suppression des coefficients de majoration de certains tarifs hospitaliers appliqués de 2012 à 2014 5. Par ailleurs, des économies sont réalisées du fait de la mise en œuvre de la réforme du droit d’asile. Celle-ci devrait en effet permettre de réduire le nombre de bénéficiaires de l’aide médicale de l’État.
 
@@ -3474,7 +3368,6 @@ Les personnes affiliées au régime général et aux régimes soumis à l’appl
 5Le passage d’un coefficient de 1,3 à 1,15 au 1er janvier 2014 puis à 1,0 au 1er janvier 2015 résultant des dispositions de l’arrêté du 13 décembre 2013 modifiant l'arrêté du 14 décembre 2011 fixant le mode de calcul des ressources des établissements de santé pour la prise en charge des patients bénéficiant de l'aide médicale de l’État, entraîne une réduction de la dépense tendancielle de 26 M€ en 2014, 55 M€ en 2015 et 60 M€ en 2016.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Protection maladie Programme n° 183 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Ce fonds est chargé d’assurer la réparation des préjudices subis par les victimes de l’amiante. Aussi apparaît-il comme un organisme d’indemnisation complémentaire pour les victimes reconnues atteintes d’une maladie professionnelle, et comme l’unique organisme d’indemnisation pour les personnes ne bénéficiant pas d’une couverture contre les risques accidents du travail et maladies professionnelles, notamment les personnes atteintes de pathologies causées par l’amiante du fait de leur exposition à un titre autre que professionnel.
 
@@ -3501,7 +3394,6 @@ Le Fonds est administré par un conseil d’administration composé de 22 membre
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Protection maladie Programme n° 183 111 -->
 
 <!-- tableau id=p111-t140 pages=111 -->
 - **Titre** : Tableau des charges et des produits du FIVA de 2012 à 2016 :
@@ -3534,7 +3426,6 @@ L’estimation des dépenses d’indemnisation est établie en s’appuyant sur 
 - Les délais de présentation et de paiement des offres s’améliorent. 20 000 offres seraient ainsi formulées en 2015 et 21 000 en 2016. Compte tenu de ces hypothèses d’évolution, les dépenses d’indemnisation s’établiraient à 446 M€ pour l’année 2015 et 466 M€ pour l’année 2016. Les hypothèses de dépenses d’indemnisation étant supérieures aux crédits inscrits au budget pour 2015 et 2016, le vote d’un budget rectificatif en cours d’exercice et le recours à un prélèvement sur le fonds de roulement seront nécessaires. Aux dépenses d’indemnisations s’ajoutent les dotations aux provisions, d’un montant d’environ 70 M€ en 2015 et 50 M€ en 2016, et les dépenses de gestion administrative, qui restent stables en 2016 (environ 10 M€ chaque année). Le montant total des dépenses est ainsi estimé à 525 M€ pour 2015 et pour 2016.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Protection maladie Programme n° 183 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### Evolution des recettes
 

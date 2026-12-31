@@ -58,7 +58,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
 - Chapitre III La Cour alerte — p. 269
@@ -89,7 +88,6 @@ Les douze cas présentés dans les chapitres I à III viennent illustrer cet exe
 - l’orange, pour les situations intermédiaires où des améliorations ont été engagées, mais sans que les changements apparaissent suffisants, en signalant soit des avancées à amplifier, soit des cas où les réformes sont insuffisantes ;
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 - le rouge, lorsqu’à l'inverse, la situation n’a pas ou a peu évolué à la suite des recommandations formulées, voire s’est détériorée.
 
@@ -150,7 +148,6 @@ L’examen, par la Cour, des suites données aux interventions des juridictions 
 - une obligation, pour les destinataires des observations définitives de la Cour rendues publiques, de fournir des comptes rendus des suites qu’ils leur ont données.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Ces principes respectent également les dispositions des normes adoptées par les institutions supérieures de contrôle au niveau international.
 
@@ -207,7 +204,6 @@ Après avoir constaté en 20154 que les dispositions de la loi précitée avaien
 [^2]: 2 Seuls l’article 5 (plafonnement annuel des frais mis à la charge des souscripteurs des contrats d’assurance-vie ou de capitalisation) et les II et III de l’article 8 (renforcement des moyens de recherche et d’information des assureurs) sont entrés en vigueur dès le 1er janvier 2015. 3 Cour des comptes, Communication à la commission des finances de l’économie générale et du contrôle budgétaire de l’Assemblée nationale : Les avoirs bancaires et les contrats d’assurance-vie en déshérence, juin 2013, 213 p., disponible sur www.ccomptes.fr. 4 Cour des comptes, Rapport public annuel 2015, Tome II. Les avoirs bancaires et les contrats d’assurance-vie en déshérence : une protection renforcée des épargnants, p. 123-152. La Documentation française, février 2015, 435 p., disponible sur www.ccomptes.fr.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 La mobilisation des administrations et des acteurs professionnels a été notable et des effets positifs sont déjà tangibles pour les épargnants (I). L’application de la loi révèle cependant un phénomène de déshérence de grande ampleur, qui n’est pas appelé à se résorber rapidement (II). Les processus de traitement demeurent perfectibles et des mesures complémentaires sont nécessaires pour mieux gérer la déshérence, mais aussi la prévenir (III).
 
@@ -236,7 +232,6 @@ D’autre part, les sociétés d’assurance ont conduit d’importantes transfo
 [^5]: 5 La loi a fait l’objet du décret unique n° 2015-1092 du 28 août 2015, complété par trois arrêtés : l’arrêté du 21 septembre 2015 fixe le plafond des frais applicables aux comptes inactifs ; celui du 24 juin 2016 précise la liste des informations relatives au nombre et à l’encours des contrats non réglés devant être publiées annuellement par les assureurs ; l’arrêté du 4 juillet 2017 fixe, pour les cas d’ouverture de coffres-forts inactifs, le seuil en-dessous duquel les banques sont dispensées d’organiser une vente judiciaire. 6 Le RNIPP est le fichier tenu par l’Insee depuis 1947, qui répertorie l’ensemble des personnes nées en France et des personnes nées à l’étranger ayant besoin d’un numéro d’inscription au répertoire (NIR, également appelé « numéro de sécurité sociale »), ainsi que leurs données d’état-civil.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ###### Une illustration de la démarche à CNP Assurances
 
@@ -269,7 +264,6 @@ Enfin, la Caisse des dépôts a mis en service son système de réception des d�
 [^10]: 10 À la demande du Parlement, l’ACPR a publié deux rapports d’information, l’un sur Les contrats d’assurance-vie en déshérence (28 avril 2016), et l’autre sur Les contrats d’assurance-vie dont les prestations sont liées à la cessation d’activité professionnelle (24 mai 2018). 11 https://ciclade.caissedesdepots.fr. 12 Dont 1,7 M€ au titre de l’amortissement sur sept ans de l’investissement initial et 3,3 M€ de refacturation interne pour le centre d’appel téléphonique.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 #### B - De premiers effets positifs pour les épargnants
 
@@ -310,7 +304,6 @@ Les restitutions effectuées restent en revanche limitées : elles représentent
 [^15]: 15 Sur le périmètre de sept groupes bancaires représentant 92 % de l’épargne collectée sur le marché français. 16 Avoirs dont la recherche n’est pas possible par Ciclade ou demandeurs ne disposant pas d’un accès à Internet.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Les restitutions sont pour la plupart de faible montant unitaire, la médiane se situant à 58 € pour les comptes bancaires et 382 € pour les contrats d’assurance-vie. Moins d’une sur cinq concerne un cas de succession, la plupart des sommes étant reversées au souscripteur du contrat ou titulaire du compte.
 
@@ -361,7 +354,6 @@ Les stocks de contrats non réglés détenus par les professionnels de l’assur
 [^17]: 17 Entre 2014 et 2015, la commission des sanctions de l’ACPR a prononcé des sanctions à l’encontre de quatre assureurs pour un montant cumulé de 103 M€.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 La visibilité sur le stock est bien moindre. Selon l’ACPR, les établissements bancaires détenaient, au 1er janvier 2016, 17,7 millions de comptes répondant aux critères d’inactivité établis par la loi, pour un encours de 18,9 Md€. À fin 2016, après réactivation de la moitié de l’encours et transfert des avoirs les plus anciens à l’État et à la Caisse des dépôts, les comptes et avoirs bancaires inactifs encore conservés par les banques s’élevaient à 6,2 Md€18.
 
@@ -398,7 +390,6 @@ Le stock des contrats d’assurance-vie non réglés décroît très lentement, 
 Source : ACPR 20 Depuis 2016, le comptable spécialisé du domaine (CSDom) est le comptable unique pour l’encaissement des prescriptions trentenaires. 21 La Caisse des dépôts devait être l’interlocuteur unique du comptable à compter de 2017.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 En revanche, tant dans le secteur bancaire qu’à la Caisse des dépôts, un mouvement inverse peut être constaté.
 
@@ -429,7 +420,6 @@ Le bilan quantitatif à fin 2018 est nuancé. Il tend à montrer que les stocks 
 [^24]: 24 Jusqu’à 27 ans pour les avoirs bancaires inactifs dans le cas du décès de leur titulaire.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ### III - Un traitement de la déshérence encore perfectible et une prévention nécessaire
 
@@ -464,7 +454,6 @@ En novembre 2018, à la suite d’une recommandation formulée par la Cour lors 
 [^29]: 29 Une information est envoyée au demandeur dans le cas où sa demande n’a fait l’objet d’aucun traitement 90 jours après son dépôt.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 #### C - Des ajustements nécessaires pour le traitement de certains produits d’épargne
 
@@ -499,7 +488,6 @@ En outre, la question de l’accès des banques et des assureurs au numéro d’
 [^32]: 32 En particulier les bons de caisse, les parts sociales des entreprises, les titres nominatifs détenus par les émetteurs et les contrats de prévoyance incluant des garanties hors assurance-vie. 33 Aussi appelé « numéro de sécurité sociale ».
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 La Cour a déjà souligné en 2013 que l’accès au NIR, sous certaines conditions de confidentialité et de sécurité à imposer aux organismes utilisateurs, pourrait entraîner des progrès dans la prévention de la déshérence. Il constitue le moyen le plus fiable pour lever les doutes sur l’identification des clients en cas d’homonymie, de modification du nom d’usage ou de changement de prénom. Pour autant, son utilisation ne règlerait pas les difficultés de traitement des stocks de contrats anciens, pour lesquels l’assureur n’a jamais collecté le NIR, ni l’identification des décès non enregistrés dans le RNIPP34.
 
@@ -534,7 +522,6 @@ La loi devait s’appliquer à l’ensemble des produits d’assurance-vie et de
 [^38]: 38 L’Union Retraite, GIP qui réunit les organismes de retraite obligatoire, de base et complémentaire, est notamment chargée de la mise en œuvre du droit à l’information retraite.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 En outre, une réflexion a été ouverte sur le traitement de la déshérence de produits financiers qui n’avaient pas été envisagés au moment de l’élaboration de la loi. Ainsi, des décisions devront traiter le cas des contrats de retraite supplémentaire, qui représentent un volume significatif de déshérence potentielle. Plus globalement, l’innovation constante en matière de produits d’épargne financière appelle la vigilance de l’État. Celui-ci devra veiller à ce que tout texte créant de nouveaux produits inscrive dès l’origine les dispositions relatives à leur déshérence pour ne pas avoir à réaménager périodiquement les dispositions de la loi de 2014.
 
@@ -566,7 +553,6 @@ En conséquence, la Cour formule les recommandations suivantes :
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ###### RÉPONSE DU MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
@@ -595,7 +581,6 @@ L’extrait que vous m’avez communiqué mentionne que la Caisse des dépôts e
 Je peux vous indiquer que les services de la direction générale des finances publiques en charge de l’instruction des demandes d’accès à FICOBA n’ont fait l’objet d’aucune saisine de la part de la Caisse des dépôts et consignations sur ce point et, par suite, n’ont pas, à ce stade, engagé d’étude à ce titre.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ###### RÉPONSE DU GOUVERNEUR DE LA BANQUE DE FRANCE, PRÉSIDENT DE L’AUTORITÉ DE CONTRÔLE PRUDENTIEL ET DE RÉSOLUTION
 
@@ -640,7 +625,6 @@ S’agissant des procédures de traitement et de contrôle, elles ont été adap
 En outre, la Caisse des dépôts échange régulièrement avec la Direction générale du Trésor sur des demandes d’évolutions législatives et réglementaires qui permettraient aussi de simplifier la gestion et réduire les délais de traitement.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ###### La protection de l’épargne et le taux de rémunération des dépôts
 
@@ -683,7 +667,6 @@ Le SMA a pour mission de dispenser aux volontaires une formation militaire, civi
 À l’issue de son précédent contrôle, pour les exercices 2006 à 2010, la Cour avait recommandé en 2012 : de veiller à ce que la réduction de la durée des stages et du taux d’encadrement ne nuise pas à la qualité de la formation et aux taux d’insertion ; de s’assurer de la programmation de la construction et de l’entretien des bâtiments ; de développer les partenariats ; de distinguer dans le calcul de l’insertion à six mois des volontaires, les situations d’emploi, de formation et d’insertion sociale. Elle demandait une révision des textes régissant le SMA, obsolètes depuis la loi du 28 décembre 1997. Cette dernière recommandation est restée sans suite mais d’autres ont été suivies d’effet.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Si le SMA a réussi à doubler le nombre des volontaires formés tout en maintenant un taux élevé d’insertion dans l’activité (I), son organisation et sa gestion demandent à être confortées (II) et un rééquilibrage au profit des formations longues et diplômantes ainsi qu’un meilleur suivi de l’insertion sociale doivent être assurés (III).
 
@@ -724,7 +707,6 @@ Le commandement du SMA (COMSMA) est placé pour emploi auprès de la ministre de
 Le commandement du SMA dispose d’une relative autonomie de pilotage du budget. Il conduit la programmation budgétaire, anime le réseau par des dialogues de gestion. Il délègue une partie des crédits de fonctionnement et d’investissement aux régiments. Ceux dont les effectifs sont les plus étoffés, à La Réunion, en Guadeloupe et en Martinique, ont également les budgets les plus importants. Un rééquilibrage en direction des autres unités a commencé ces dernières années. Il devra être poursuivi au vu des enjeux respectifs des territoires, de l’évolution de leur population et de besoins à identifier de façon prospective.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ###### Graphique n° 1 : crédits des RSMA 2011-2017 (CP en LFI)
 
@@ -771,7 +753,6 @@ En ETPT, l’encadrement comprend en 2017, 1 021 militaires, 59 fonctionnaires c
 [^39]: 39 CAP ou BEP, conformément à la nomenclature des diplômes par niveau du ministère de l’éducation nationale.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 <!-- tableau id=p046-t198 pages=46 -->
 - **Titre** : Tableau n° 3 : les effectifs du SMA en  ETPT40 réalisés
@@ -827,7 +808,6 @@ L’arrêté interministériel du 30 septembre 1991 qui régit le SMA n’a pas 
 [^42]: 42 Dispositif mis en place par le ministère du travail et de l’emploi, s’adressant aux jeunes de 16 à moins de 26 ans, en situation de précarité qui ne sont ni en emploi, ni en formation, ni en étude.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Deux instances de gouvernance du dispositif ont été créées. Le comité interministériel de coordination du SMA (CICSMA) traite des sujets de gestion communs du ministère des outre-mer et du ministère des armées. Le conseil du SMA, instance interministérielle consultative créée en 2011 par le ministère des outre-mer, est chargé de fonctions d’étude et d’aide à la stratégie. Il réunit une majorité des acteurs du dispositif (représentants des ministères de tutelle, de la délégation générale à l’emploi et à la formation professionnelle – DGEFP – et du commissariat général à l’égalité des territoires – CGET –, parlementaires, élus et personnalités qualifiées). Or cette instance ne s’est plus réunie depuis 2012, ce qui nuit au pilotage d’ensemble et à une meilleure connaissance des données nationales et des dispositifs relatifs à la formation et à l’insertion.
 
@@ -868,7 +848,6 @@ Une formation militaire initiale d’un mois comprend, outre l’accueil et l’
 [^43]: 43 Pour les volontaires techniciens, elle se prolonge par une formation militaire adaptée d’une semaine comprenant notamment l’apprentissage de l’exercice de l’autorité.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 La formation générale est adaptée au degré d’illettrisme du volontaire. Pour les non-diplômés, elle est sanctionnée par la délivrance d’un certificat de formation générale (CFG) qu’attribue l’inspecteur d’académie. Joint à une attestation de formation citoyenne, à une attestation de formation professionnelle (AFP), à un certificat de sauveteur et de secouriste du travail et au permis de conduire, il mène à la délivrance d’un certificat d’aptitude personnelle à l’insertion (CAPI) par le général commandant le SMA ou, par délégation, par le colonel commandant le régiment.
 
@@ -901,7 +880,6 @@ Si dans l’ensemble, le SMA a relevé le défi du nombre en accueillant chaque 
 [^45]: 45 Le taux de sorties anticipées du dispositif, ou taux d’attrition négative, est le rapport entre le nombre de volontaires non-insérés et n’ayant pas fait la totalité de leur parcours et le nombre de stagiaires incorporés dans l’année. 46 CDI, CDD d’un minimum d’un mois ou contrat en alternance. 47 Au minimum de titre V.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 #### B - Une efficacité à maintenir, des coûts à maîtriser
 
@@ -936,7 +914,6 @@ Un suivi de l’insertion durable des volontaires devrait être assuré au-delà
 [^50]: 50 Jaune budgétaire PLF 2018 consacré à la formation professionnelle. 51 Établissement pour l’insertion dans l’emploi.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 #### C - Des relations partenariales à renforcer
 
@@ -988,7 +965,6 @@ LE SERVICE MILITAIRE ADAPTÉ :  DE BON RÉSULTATS D’INSERTION, DES COÛTS À M
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 ###### RÉPONSE DE LA MINISTRE DES ARMÉES
 
@@ -1027,7 +1003,6 @@ Dans votre recommandation n° 5, vous proposez la construction d’un nouvel ind
 Néanmoins, je partage le souhait de la Cour de mieux mesurer l’efficacité du SMA. Je propose ainsi d’harmoniser la méthodologie de calcul de l’indicateur existant (« taux d’insertion des volontaires du SMA en fin de contrat ») sur celle de l’indicateur de l’agence de l’outre-mer pour la mobilité (« taux d’insertion professionnelle des jeunes ayant bénéficié d’une mesure de formation professionnelle en mobilité, 6 mois après la sortie de la mesure »). Outre le fait qu’une telle harmonisation permettrait des comparaisons entre les dispositifs, elle serait de nature à sortir de l’assiette des jeunes considérés comme insérés, ceux qui n’ont obtenu qu’un contrat à durée déterminée de moins de 6 mois.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 Si le titre de la première sous-partie de la troisième partie de votre projet d’insertion s’intitule « un rééquilibrage à assurer au profit des formations longues et diplômantes », je note que vous précisez dans cette même partie que les taux d’insertion sont similaires entre 2009 et 2017, ce qui prouve que « le SMA est parvenu à relever le défi du nombre ». Ces données relevées par la Cour montrent que si les efforts en matière de formation doivent être maintenus, l’accroissement de la durée des formations dispensées n’est pas une réforme à mettre en œuvre à court terme et, en tout état de cause, sans une étude détaillée des impacts humains, logistiques et budgétaires.
 
@@ -1062,7 +1037,6 @@ Le projet SMA 2025, dont les orientations politiques ont été validées officie
 Si les efforts consentis pour accueillir, former et accompagner 6000 jeunes, tout en maintenant un taux d’insertion entre 75 et 80 %, ont mobilisé toutes les énergies et toutes les capacités, les fondations du SMA, comme le souligne la Cour, ont été mises à rude épreuve. Le modèle actuel de SMA nécessitait donc d’être aménagé et renforcé, et à ce titre, il a été décidé d’investir pour une employabilité durable au service des jeunes et des entreprises des outre-mer. Cette évolution poursuit quatre finalités :
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 - Développer l’employabilité initiale des jeunes par le renforcement de leurs compétences individuelles (acquises à l’entrée et attendues en fin de parcours) qui en constituent le levier principal. Elles doivent donc être placées au cœur de la formation SMA, dans une démarche globale et davantage individualisée dans le cadre de la conception et la conduite d’une approche par compétences – sociales et professionnelles – associées au renforcement de l’accompagnement socioprofessionnel de chaque jeune.
 
@@ -1095,7 +1069,6 @@ Enfin, s’agissant de la révision des textes régissant le SMA, un travail lé
 Les fortes contraintes ayant pesé sur la réalisation du plan SMA 6000 ont nécessité une hausse rapide des capacités d’accueil des régiments du SMA. Cette montée en puissance étant désormais achevée, l’effort du SMA en matière de crédits d'infrastructure portera, au-delà de l’amélioration de l’environnement de vie, sur la maintenance des bâtiments et l'amélioration qualitative du bâti.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 Une programmation physico-financière des investissements immobiliers a déjà été présentée en conférence de budgétisation pour l’exercice 2018-2022. Cette programmation s’appuie sur une première étape d’analyse de l’existant et des besoins restants à satisfaire. Sur cette base, le schéma directeur immobilier (SDI) 2018-2023 du SMA sera officialisé en janvier 2019 et permettra de répondre efficacement aux directives de la politique immobilière de l'État.
 
@@ -1158,7 +1131,6 @@ En 2017, l’APD mondiale a représenté 126,2 Md€53 (+3,5 % par rapport à 20
 [^53]: 53 121,8 Md€ en 2016 (+7,7 %) ; 112,4 Md€ en 2015 (-3,8 %) ; 116,7 Md€ en 2014. 54 0,51 % du RNB de l’UE était consacré à l’aide internationale en 2016, incluant le Fonds européen de développement (FED) doté pour 2014-2020 de 30,5 Md€ ; contre 0,18 % du RNB des États-Unis ou 0,20 % pour le Japon. 55 Quatre premiers pays pourvoyeurs d’APD en 2017 : États-Unis, Allemagne, Royaume-Uni et Japon. 56 Progression constante depuis 2015 : 8,7 Md€ octroyés en 2016 contre 8,15 M€ en 2015 (+7 %), soit 0,38 % du RNB (+0,01 % par rapport à 2015). 57 L’aide multilatérale finance des organisations ou programmes internationaux et représente 40 % de l’APD française : fonds européens (Fonds européen de développement – FED) ou fonds verticaux (Fonds vert pour le climat) ; banques multilatérales de développement comme la Banque mondiale (BM) ou la Banque africaine de développement (BaD) ; agences et programmes des Nations-Unies (Organisation mondiale de la santé).
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 Depuis plus de 75 ans maintenant, l’Agence poursuit sa mission de soutien financier au développement. Son intervention historique dans les outre-mer, confirmée lors de la dernière réunion du comité interministériel de la coopération internationale et du développement (CICID)58, s’est d’abord étendue aux pays de la zone d’influence de la France, notamment en Afrique francophone, puis à des catégories de pays successivement élargies. Sous l’effet de la globalisation des enjeux de développement, l'Agence a accru son champ d’action et élargi ses gammes d’intervention au cours des deux dernières décennies. Elle est présente sur quatre continents et accompagne des pays à revenus intermédiaires et des projets ciblés dans des pays émergents aussi bien que des PMA.
 
@@ -1193,7 +1165,6 @@ Dans les années 2000, la plus grande partie des crédits budgétaires de l’ai
 Alors que les ministères peinaient à assurer pleinement leur rôle de tutelle, l'AFD a tiré parti de la concentration des ressources publiques à son profit et de l’extension en 2009 de l’aide au développement au soutien à la croissance mondiale « verte et solidaire », pour développer un nouveau modèle économique. Elle a pris l’initiative, toujours in fine validée par l’État, de diversifier les secteurs et les pays bénéficiaires de ses financements. Cela lui a permis de redynamiser ses perspectives d’activité, dans un contexte mondial de surendettement des pays les plus pauvres, qui avait immobilisé ses actifs et limité fortement ses possibilités d'intervention.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 Le financement public de l’aide bilatérale et la capacité d’allocation de dons se réduisant en conséquence, l’AFD a développé son activité de banque de développement. Elle s'est majoritairement financée par des ressources de marché61 et a assuré ses équilibres par l’octroi de prêts, parfois proches des conditions de marché, à des partenaires dont la solvabilité présentait un risque mesuré. Cette réorientation lui a permis d’intervenir bien au-delà de la sphère d’influence historique de la France.
 
@@ -1228,7 +1199,6 @@ L’AFD est la maison mère72 d’un groupe73, dont la principale filiale est la
 [^67]: 67 En 2016, le soutien à la croissance (21 %) et à l’éducation et la formation professionnelle (15 %) étaient les deux premiers secteurs financés. 68 Bénin, Burkina-Faso, Burundi, Comores, Djibouti, Éthiopie, Gambie, Guinée, Haïti, Libéria, Madagascar, Mali, Mauritanie, Niger, République centrafricaine, République démocratique du Congo, Sénégal, Tchad et Togo. 69 En 2016, l’Afrique était le premier bénéficiaire de l’APD française (41 %). 70 Principalement les petits pays de l’océan indien. 71 Affirmant la priorité de l’Afrique, en soulignant les enjeux en Amérique, en Orients et Outre-mer, l’AFD s’engage à appliquer systématiquement l’accord de Paris et l’objectif de réduction des inégalités à tous ses financements, à associer développement durable et recherche de paix et de stabilité des territoires et des populations, à soutenir l’ensemble des acteurs engagés dans le développement durable et à développer les projets partenariaux. 72 L’AFD en 2017 : bilan de 40,9 Md€ et résultat net de 214,6 M€ ; groupe en 2017 : bilan de 39,7 Md€ et résultat net de 332,4 M€. 73 Autres filiales : Sogefom, Fisea, Propasia, Simar, Sic, Soderag, Socredo.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 L’Agence intervient principalement sous la forme de prêts (91 % de ses financements), mais aussi de dons et dans une moindre mesure de garanties. Proparco privilégie les prêts (71 %) et des prises de participation.
 
@@ -1257,7 +1227,6 @@ Source : AFD
 [^79]: 79 Plan de transition énergétique de l’Indonésie, politique publique au Pakistan, appui à la réforme des retraites en Géorgie. 80 Accompagnement du processus de paix en Colombie, projets relatifs à l’eau et l’assainissement en Argentine, prêts de politique publique en Bolivie et au Mexique, projets agricoles et de bioénergies à Cuba. 81 Le financement qui est consacré en 2017 à chacune des deux zones s’élève à 1 Md€. 82 Accompagnement des sorties de crise en Égypte ou en Irak, transition énergétique et développement des transports collectifs au Maroc, accès à l’eau, traitement des déchets et développement agricole en Jordanie, en Palestine, au Liban et en Tunisie.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 Par ailleurs, l’activité de l’AFD en outre-mer se stabilise autour de 1,5 Md€. Les deux tiers résultent de prêts, en léger recul en 2017 à 981 M€, toujours très largement accordés au secteur public (86 % en 2017) et en particulier aux collectivités locales.
 
@@ -1292,7 +1261,6 @@ Cette croissance résulte principalement de celle des encours nets de prêts oct
 [^83]: 83 L’ouverture de l’agence de la Havane en 2016 pour financer un projet d’optimisation agricole semble avoir été motivée par le souci que la France se positionne à Cuba au moment du rétablissement de ses relations avec les États-Unis. Pour autant, le risque financier pris s’avère très élevé. 84 Entre 10 % en 2010 et un maximum de 19 % en 2012, en diminution depuis. 85 S’il a baissé depuis 2010, le risque sur les prêts ultramarins restait provisionné à 33 % en 2017. 86 Mécanisme institué en 2015 pour préciser les modalités d’exercice de la couverture du risque souverain par l’État. Compte de provision pour risques et charges ouvert au passif de l’AFD et principalement alimenté par prélèvement sur les bonifications allouées chaque année par l’État. Le risque souverain est couvert pour l’AFD et l’effort financier est lissé dans le temps pour l’État.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 Dans ce contexte, même si l’État a affirmé début 2018 sa volonté d’accroître à l’avenir ses contributions financières 87, les objectifs élevés qui sont déjà assignés à l’AFD nécessiteront qu’elle augmente encore son financement sur les marchés. L’effet de levier dont l’État bénéficie dans ce modèle de financement non budgétaire s’appuie sur l’expansion du périmètre d’intervention de l’AFD. Il requiert une vigilance permanente sur la maîtrise du risque financier.
 
@@ -1323,7 +1291,6 @@ Plus que jamais, l’AFD doit être très attentive aux ressorts de la dégradat
 [^92]: 92 Agence française d’expertise technique internationale, Expertise France est un établissement public industriel et commercial, créé par la loi du 7 juillet 2014, placé sous la double tutelle des ministères des affaires étrangères et de l’économie, qui emploie 270 salariés et agit dans 50 pays. 93 Décision du CICID de 2018. 94 Le rapport frais de personnel / PNB a augmenté de 6 points entre 2010 et 2012 (46,9 %), puis baissé à 36,4 % en 2015 et rebondit jusqu'à 41,5 % en 2017. 95 Variation du rapport frais généraux / PNB : 62,2 % en 2010 ; 73,8 % en 2012 ; 55,3 % en 2015 ; 64,8 % en 2017. 96 Le coefficient de rentabilité (rapport bénéfice net / dotations et réserves) est passé de 6,1 % en 2010 à 4,7 % en 2017, avec une forte chute en 2016. 97 Le coefficient de rendement (rapport bénéfice net / total du bilan), est passé de 0,6 % en 2010 à 0,52 % en 2017, avec un résultat au plus bas en 2013 à 0,3 %. 98 La part de prêts non souverains du groupe dont la cotation de risque est passable ou sensible (C+ et C-) a progressé de plus de 10 points entre 2010 (38 %) et 2017 (49 %) et avoisine la moitié du portefeuille.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 ### II - Une gouvernance et une gestion à consolider
 
@@ -1366,7 +1333,6 @@ Dans ce contexte, la réunion régulière du CICID, sous la présidence du Premi
 [^100]: 100 Participent également les ministres des affaires étrangères, de l’économie, des affaires sociales, de l’agriculture, des armées, de l’écologie, de l’éducation, de l’enseignement supérieur et de la recherche, et de la santé.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 La réactivation en 2017 du conseil d’orientation stratégique de l’AFD, présidé par le ministre des affaires étrangères et réuni le 25 juillet 2018, contribue aussi à assurer le pilotage par l’État de son Agence. Sa réunion au moins annuelle doit permettre de définir les objectifs sectoriels, géographiques et financiers de l’AFD, d’évaluer ses résultats et d’apprécier la qualité de son fonctionnement.
 
@@ -1405,7 +1371,6 @@ L’AFD doit être en mesure d’évaluer les résultats de chaque projet qu'ell
 Les études de prospection préalables et les rapports d’achèvement des projets financés sont nombreux et rigoureux. Si les évaluations appréciant la qualité et les résultats des interventions se sont développées, elles devraient contribuer à l'évaluation plus globale de l’action de l’AFD, permettant à celle-ci de rendre mieux compte de son action aux instances de gouvernance et de tutelle, ce qui fait largement défaut aujourd’hui.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 Les perspectives de croissance qui lui sont assignées exigent que l’évaluation prenne une toute autre dimension : au sein de l’Agence, par la responsabilisation accrue de son réseau ; vis-à-vis du conseil d’administration qui ne bénéficie pour l’instant que de peu de comptes rendus des projets qu’il a validés ; au niveau interministériel, comme le prévoit la loi102, qui évoque la nécessité « d’une évaluation indépendante continue », et le CICID, qui a annoncé une revue stratégique annuelle entre l’AFD et ses tutelles et un rapport annuel d’évaluation de l’aide au développement.
 
@@ -1444,7 +1409,6 @@ La disparition du ministère de la coopération et la réduction progressive des
 [^105]: 105 Pacifique sud en Nouvelle-Calédonie ; Sud-ouest de l'océan indien à La Réunion ; Atlantique aux Antilles.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 Néanmoins, ce modèle comporte des risques. Ils doivent être en permanence maîtrisés par l’Agence et surveillés par l’État. Au-delà du respect nécessaire des règles prudentielles, l’AFD doit assurer la qualité de son portefeuille et concilier le souci de son équilibre et de sa solidité financière avec les priorités que lui assigne l’État et qui la conduisent à conserver l’Afrique comme principal champ d’intervention.
 
@@ -1480,7 +1444,6 @@ En conséquence, la Cour formule les recommandations suivantes à l’attention 
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 ###### RÉPONSE DU MINISTRE DE L’EUROPE ET DES AFFAIRES ÉTRANGÈRES
 
@@ -1523,7 +1486,6 @@ LE GROUPE AGENCE FRANÇAISE DE DÉVELOPPEMENT : MUTATIONS ET NOUVELLE AMBITION
 Afin de répondre au besoin de financement à long terme des objectifs de croissance d’activité assignés à l’AFD d’ici 2020, une garantie de l’État de 750 M€ (amendement LFI 2019) a été apportée à l’Agence pour dé-risquer une partie de son encours de prêts souverains et lui redonner temporairement une marge de manœuvre sur des géographies stratégiques.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 À plus long terme, les tutelles examinent en lien avec l’Agence des solutions plus pérennes, à la fois concernant le nécessaire renforcement de ses fonds propres (recapitalisation, conversion de dette subordonnée) et la ré-interrogation de son modèle de croissance (renforcement du don, diversification du risque grâce à la « priorité non-souveraine », redéploiement partiel de l’encours souverain sur des géographiques moins tendues, etc.).
 
@@ -1572,7 +1534,6 @@ Cette réforme d’ampleur a été approuvée par les CA de l’AFD et de Propar
 Enfin, les tutelles veillent systématiquement à ce que les cadres d’intervention de l’AFD présentent une analyse des synergies et des collaborations possibles entre l’Agence et sa filiale. Dans la perspective de l’intégration d’Expertise France au Groupe AFD à l’horizon 2019, la logique du prochain COM (2020 – 2022) sera celle d’un groupe intégré et élargi, avec des principes et objectifs les plus transversaux possibles.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 \4. Renforcer et systématiser la politique d’évaluation de l’AFD.
 
@@ -1601,7 +1562,6 @@ Une étude d’opportunité de la révision du statut du personnel de l’AFD a 
 La question d’une plus grande discrimination de la politique salariale (basée non plus sur un principe d’égalité mais sur un souci d’équité et de juste rémunération de la performance) sera à ce titre une question majeure, a fortiori du fait de l’intégration prochaine d’Expertise France dont la politique salariale est sensiblement différente de celle de l’AFD. En l’absence de révision des statuts du personnel, les analyses formulées par la CIASSP et la Cour des comptes l’année dernière restent aujourd’hui d’actualité : éléments de rémunération généreux et déconnectés de la performance, clause de sauvegarde permettant à l’AFD de bénéficier des revalorisations de la fonction publique en plus des multiples leviers de revalorisation internes, présence d’un grand nombre de primes non modulables et d’avantages hors salaire, risque juridique du fait de l’obsolescence des statuts, etc.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 ###### RÉPONSE COMMUNE DU MINISTRE DE L’ÉCONOMIE ET DES FINANCES ET DU MINISTRE DE L’ACTION ET DES COMPTES PUBLICS
 
@@ -1628,7 +1588,6 @@ S’agissant enfin du réseau de l’agence, nous partageons votre recommandatio
 Sur plusieurs points, notre opinion diverge cependant par rapport aux analyses présentées par la Cour. À plusieurs reprises dans ce projet d’insertion, la Cour des comptes semble suggérer des défaillances dans l’exercice par l’État de sa tutelle sur l’AFD, en indiquant en particulier que l’agence adopterait ses propres stratégies sans influence de l’État, ou qu’elle aurait décidé unilatéralement d’élargir son périmètre et ses thématiques d’intervention par simple souci d’équilibrer son modèle financier. Ces appréciations ne nous semblent pas refléter la réalité. L’État est en effet présent et impliqué dans son rôle de tutelle à tous les niveaux. C’est d’abord bien l’État qui définit le cadre général d’intervention de l’agence, et en particulier ses thématiques et géographies d’intervention, notamment par la tenue des comités interministériels de la coopération internationale et du développement (CIC1D). Ainsi, la décision de permettre à l’AFD d’intervenir dans des géographies nouvelles ne résulte pas d’un choix unilatéral de l’agence mais bien de la définition, par les CICID successifs, d’une stratégie de partenariats différenciés selon les zones d’intervention et le niveau de développement des pays bénéficiaires, qui s’accompagne par ailleurs de la concentration des moyens publics sur le cœur de cible de l’aide publique au développement française, à savoir les pays pauvres prioritaires et l’Afrique. Par ailleurs, les décisions d’autoriser l’AFD à intervenir dans des pays nouveaux sont bien prises par l’État. Elles sont prises avec parcimonie, dans un souci de respect de
 
 <!-- p. 96 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 <!-- tableau id=p096-t154 pages=96 -->
 |  |
@@ -1668,7 +1627,6 @@ L’augmentation de la masse salariale sur la période contrôlée s’explique 
 Le groupe AFD a dû recruter principalement sous statut cadre entre 2010 et 2017 pour mettre en œuvre la hausse de ses engagements décidée par le Gouvernement. Ces recrutements ont essentiellement concerné les filières dont la valorisation salariale sur le marché de l’emploi est importante : opérations de financements de projets, finance, contrôle et risques, fonctions juridiques, etc. La recherche de ces profils spécifiques et de haut niveau est nécessaire pour renforcer l’expertise du Groupe et la maîtrise de ses risques, comme le recommande la Cour.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 <!-- tableau id=p098-t176 pages=98 -->
 |  | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
@@ -1716,7 +1674,6 @@ Dans son insertion au rapport public annuel de 2015 « les trains Intercités : 
 [^106]: 106 Cour des comptes, Rapport public annuel 2015, Tome I. Les trains Intercités : sortir de l’indécision. La Documentation française, février 2015, 571 p., disponible sur www.ccomptes.fr.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 Enfin, elle critiquait le mode de financement du déficit par un compte d’affectation spéciale « services nationaux de transport conventionné de voyageurs » (CAS SNTCV), qui conduisait la SNCF à financer elle-même l’essentiel du déficit d’exploitation des TET par les excédents générés par la grande vitesse. Ce système « en trompe l’œil », à la fois non incitatif pour l’exploitant et déresponsabilisant pour l’autorité organisatrice, ne fournissait pas à cette activité un financement pérenne.
 
@@ -1762,7 +1719,6 @@ Ces protocoles prévoient également, selon les cas, des engagements de l’Éta
 Assises sur les montants des déficits d’exploitation constatés en 2015, les modalités de compensation financière varient selon les régions, certains protocoles prévoyant une compensation dégressive et limitée dans le temps, d’autres le maintien d’un financement de l’État sans limitation de durée. Cette hétérogénéité tient à des logiques de négociation différentes entre régions, mais également aux paramètres économiques propres à chaque réseau transféré.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 COUR DES COMPTES -->
 
 Les régions se déclarent pour la plupart satisfaites par le résultat de ces négociations, les conditions financières des transferts leur étant de fait globalement favorables et le risque qu’elles assument limité : l’État s’engage ainsi à une compensation des déficits d’exploitation à hauteur de 238 M€ sur la période 2016-2020109, laissant un effort de 150 à 200 M€ à charge des régions sur la période à offre inchangée. Toutefois, cet effort devrait être fortement réduit en raison des marges d’optimisation de l’offre existantes et de l’amélioration de la trajectoire financière des lignes transférées (cf. infra). Au-delà de 2020, la compensation par l’État des déficits d’exploitation diminuera légèrement pour s’établir à 52,5 M€ par an à compter de 2023.
 
@@ -1816,7 +1772,6 @@ L’activité Intercités, déjà réduite au sein de SNCF Mobilités, deviendra
 [^110]: 110 Le tronçon Toulouse-Luchon a été supprimé en 2014 ; celui entre Toulouse et Cerbère a été supprimé fin 2016, puis rouvert à partir de juillet 2017 jusqu’en juillet 2019 à la demande de la région Occitanie, qui assume la moitié du déficit sur la période. Des négociations sont en cours en vue d’une prolongation jusqu’à fin 2020.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 COUR DES COMPTES -->
 
 ###### Réseau Intercités résiduel en 2020
 
@@ -1851,7 +1806,6 @@ La « feuille de route » du 7 juillet 2015 estimait à 3,5 Md€ l’ensemble d
 [^111]: 111 Loi n° 2015-991 du 7 août 2015 portant nouvelle organisation territoriale de la République.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 COUR DES COMPTES -->
 
 Pour remplacer les matériels les plus vétustes et accompagner les premiers transferts de lignes, l’État a procédé à deux commandes successives, en 2013 et 2017, pour un total de 64 rames, dont le coût total devrait être légèrement inférieur à 800 M€. 34 rames ont immédiatement été affectées à des lignes du réseau Intercités, portant à 11 %, fin 2017, la proportion en matériels modernes du parc affecté à ces lignes. Sur les 30 rames suivantes, 21 sont destinées aux lignes transférées aux régions.
 
@@ -1886,7 +1840,6 @@ La maintenance des matériels roulants génèrera également des besoins de fina
 Ces efforts conjugués d’optimisation des dessertes et de renouvellement du matériel doivent permettre, à terme, une amélioration de la qualité de service, dont le caractère dégradé nuit encore fortement à l’attractivité de l’offre Intercités. Les résultats observés en la matière sont en effet peu satisfaisants, la qualité et la fiabilité de l’offre Intercités demeurant affectées par la vétusté du matériel roulant, responsable à elle seule d’un tiers des annulations de trains en 2017. Les taux de retard moyens constatés en 2017 par l’Autorité de la qualité de service dans les transports, soit près de 15 % pour les lignes de jour et plus de 20 % pour les trains de nuit, sont, par ailleurs, très supérieurs à ceux constatés pour les TER sur la même période (9,1 %).
 
 <!-- p. 108 -->
-<!-- entete-page: 108 COUR DES COMPTES -->
 
 ### II - De nombreuses incertitudes à lever
 
@@ -1923,7 +1876,6 @@ Le financement de la subvention d’exploitation des trains Intercités versée 
 [^114]: 114 Direction générale des infrastructures, des transports et de la mer. 115 Loi n° 2018-515 du 27 juin 2018 pour un nouveau pacte ferroviaire (art. 18). Le ministère chargé des transports a ainsi annoncé le 9 janvier 2019 son intention d’ouvrir à la concurrence les lignes Nantes-Bordeaux et Nantes-Lyon, qui pourraient faire l’objet dès 2022 d’un contrat de service public attribué par appel d’offres dont les modalités restent encore à préciser. 116 Les CAS permettent de retracer les opérations budgétaires financées au moyen de recettes particulières qui sont en relation directe avec les dépenses concernées. Ils imposent toutefois des contraintes de gestion supplémentaires et ne permettent pas d’apporter de visibilité sur les financements disponibles au-delà de l’exercice en cours.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 COUR DES COMPTES -->
 
 Le mode de financement de ce compte a évolué depuis 2015. La dégradation du modèle économique des TGV a ainsi conduit à réduire la part des taxes ferroviaires dans son financement117, et donc la charge supportée par la SNCF. La hausse des besoins de financement du CAS SNTCV a donc été reportée sur la taxe d’aménagement du territoire (TAT), acquittée par les sociétés concessionnaires d’autoroutes, dont la part augmente fortement (passant de 6 % en 2015 à 37 % en 2018).
 
@@ -1958,7 +1910,6 @@ La charge financière du réseau Intercités comprend trois composantes :
 - les compensations versées par l’État aux régions pour 189 M€ prévues dans la convention 2016-2020. Elles ont été portées à 238 M€ à la suite de la reprise anticipée des lignes par la région Centre-Val de Loire, venant ainsi peser sur le CAS SNTCV et réduire d’autant la compensation du déficit d’exploitation des Intercités par la SNCF. Alors que l’AOT justifie le montant versé par une diminution du déficit d’exploitation par rapport à la trajectoire définie dans la convention, SNCF Mobilités estime qu’il conduit à préempter le résultat des négociations dans le cadre de la clause de rendez-vous, en limitant à 308 M€ sa compensation au titre de 2018 au lieu des 330,7 M€ prévus.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 COUR DES COMPTES -->
 
 Le bilan des années 2016 et 2017 fait bien apparaître une amélioration de la trajectoire financière par rapport à la convention (les recettes sont proches des objectifs fixés et l’évolution des charges paraît inférieure de 5 % en 2016 et 3 % en 2017). L’AOT serait donc fondée à demander une révision à la baisse de la compensation du déficit d’exploitation dans le cadre de la clause de rendez-vous prévue par la convention.
 
@@ -1991,7 +1942,6 @@ La troisième fragilité tient à sa gouvernance. Le rôle d’AOT nécessite de
 Ces constats plaident pour une poursuite des évolutions engagées, qui verraient l’État abandonner sa fonction d’AOT, transférer le conventionnement des lignes d’aménagement du territoire aux AOT régionales et déconventionner les lignes structurantes et les lignes de nuit, reprises en gestion commerciale par la SNCF ou ses futurs concurrents.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 COUR DES COMPTES -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -2020,7 +1970,6 @@ Néanmoins, au vu des incertitudes qui demeurent, la Cour formule les recommanda
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 COUR DES COMPTES -->
 
 ###### RÉPONSE COMMUNE DU MINISTRE D’ÉTAT, MINISTRE
 
@@ -2049,7 +1998,6 @@ La deuxième recommandation concerne la révision du mode de financement de l'ac
 Nous tenons tout d'abord à souligner que les constats effectués par la Cour, qui juge en particulier le dispositif de compte d'affectation spéciale (CAS SNTCV) inadapté au motif que SNCF Mobilités constituerait toujours le principal financeur de l’activité TET, méritent d'être nuancés. Si SNCF Mobilités a effectivement contribué au financement du déficit d’exploitation de TET à hauteur de 242 M€ en 2018, l’État a fortement augmenté la contribution de la taxe d’aménagement du territoire (TAT) aux recettes du CAS SNTCV ces dernières années, passant de 19,0 M€ en 2014 à 141,2 M€ en 2018. La contribution du mode routier au financement du déficit d’exploitation des lignes TET représente ainsi près de 40 % des ressources du CAS SNTCV en 2018 contre seulement 6 % en 2014. L'État finance par ailleurs directement à SNCF Réseau le coût de la redevance d'accès des TET au réseau ferré national, pour un montant de près 528 M€, et supporte intégralement, à travers l’Agence de financement des infrastructures de transport de France (AFITF), les dépenses mentionnées relatives au renouvellement du matériel roulant.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 COUR DES COMPTES -->
 
 Ensuite, sans nier les inconvénients que peut représenter le CAS SNTCV, notamment dans la complexité des circuits budgétaires mis en place, il faut souligner que celui-ci permet d’assurer la transparence des coûts d’exploitation des TET et des choix effectués par l'État pour la gestion de ces services conventionnés. Pour autant, en réponse à la recommandation de la Cour, une réflexion sera bien engagée sur l’avenir de ce dispositif dans la perspective d'ouverture progressive à la concurrence de l’exploitation des TET prévue par la loi portant nouveau pacte ferroviaire. Il conviendra en effet de s’assurer, dans ce contexte, que SNCF Mobilités ne soit pas pénalisée par les taxes qui alimentent aujourd’hui le CAS SNTCV et qui pèsent aujourd'hui exclusivement sur cette entreprise.
 
@@ -2079,7 +2027,6 @@ En 2016, grâce aux protocoles d'accord passés entre l’État et les régions,
 Parallèlement à cette redéfinition du périmètre du réseau TET, une véritable dynamique de renouvellement du matériel roulant de ces huit lignes est engagée. Comme vous l’avez très justement mentionné, le matériel roulant très ancien et hétérogène a contribué largement à dégrader la qualité de service TET. L’acquisition de rames Régiolis neuves, financées par l’AFITF et déployées depuis septembre 2017 sur les relations TET (y compris celles reprises par les Régions), a permis de remplacer les rames les plus obsolètes. La rénovation des trains de nuit, annoncée par la Ministre chargée des transports en septembre 2018, et les engagements pris par l’État de renouveler le matériel des trois lignes structurantes d’ici 2025 permettront à toutes les lignes TET de bénéficier de nouveaux matériels roulants et ainsi d’améliorer la performance et la qualité de service.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 COUR DES COMPTES -->
 
 La seconde partie de votre rapport décrit très justement les « incertitudes et les fragilités » pesant encore sur l’activité Intercités.
 
@@ -2112,7 +2059,6 @@ En avril 2015, la Cour a publié un rapport public thématique (RPT) intitulé �
 En 2015, un nouveau contrat d’objectifs et de moyens (COM) a été signé avec l’État pour la période 2015 à 2019 ; par ailleurs, Radio France a connu au printemps 2015 une longue grève, remettant en cause les réformes envisagées par le président, M. Mathieu Gallet, nommé par le CSA en 2014. L’entreprise a néanmoins amélioré sa gestion et l’audience de ses antennes s’est renforcée. Pour autant, la masse salariale a repris sa croissance, tandis que le chantier de réhabilitation a connu de nouveaux retards et que ses coûts ont encore augmenté. La situation financière de Radio France à la fin de l’exercice 2018 s’avère donc à nouveau fragile. Ces circonstances amènent, une fois encore, à constater que seule une rénovation du cadre social permettra à l’entreprise de dégager les marges de manœuvre lui permettant d’améliorer significativement son efficience s’agissant de la mise en œuvre et des développements à venir de sa mission de service public. 119 Cour des comptes, Rapport public thématique : Radio France, les raisons d’une crise, les pistes d’une réforme. La Documentation française, avril 2015, disponible sur www.ccomptes.fr.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 COUR DES COMPTES -->
 
 ### I - Une réorganisation réussie des antennes, une amélioration partielle de la gestion
 
@@ -2163,7 +2109,6 @@ Relancée en 2014 autour du concept de cultures urbaines, la radio Mouv’ n’a
 Enfin, l’audience de France Bleu, en baisse continue depuis 2013, est passée en dessous de 7 % en 2016. À moyens constants, France Bleu devait étendre sa diffusion dans les deux régions où sa présence était la plus faible : le Sud-Ouest et la région lyonnaise. L’implantation en Occitanie s’est de fait renforcée avec dix fréquences supplémentaires. En revanche, malgré une réorganisation possible des fréquences, France Bleu Lyon n’existe toujours pas. Les ETP nécessaires n’ont pu être dégagés alors que l’effectif des CDI de France Bleu est resté stable. Cette situation est révélatrice de la rigidité du cadre social.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 COUR DES COMPTES -->
 
 ##### 2 - Un développement du numérique
 
@@ -2196,7 +2141,6 @@ Chaque émission radio fait l’objet d’un suivi spécifique par la comptabili
 En 2016, la carte des risques a été refondue. Elle permet désormais la déclinaison du plan d’audit. Mais le rythme des audits, pourtant très utiles, a été réduit au profit de la construction progressive d’outils de contrôle interne.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 COUR DES COMPTES -->
 
 ###### Les frais de déplacements, missions et réceptions
 
@@ -2246,7 +2190,6 @@ La diminution prévue des effectifs, qui sous-tendait l’engagement de baisse d
 [^121]: 121 Effectif de 4 510 ETP contre 4 397 prévus dans le COM.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 COUR DES COMPTES -->
 
 ##### 2 - Les incertitudes de l’intermittence
 
@@ -2283,7 +2226,6 @@ En 2017, un rapport sur l’organisation du travail et les congés a été comma
 [^122]: 122 Le code du travail fixe la durée du forfait légal entre 218 et 235 jours par an.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 COUR DES COMPTES -->
 
 Compte tenu de la situation financière de Radio France et de la nécessité pour l’entreprise d’augmenter sa productivité, l’ouverture rapide d’une renégociation de l’accord de 2000 relatif au temps de travail est un chantier prioritaire.
 
@@ -2322,7 +2264,6 @@ Depuis 2014, ces formations se produisent principalement dans l’auditorium de 
 [^124]: 124 Effectifs au 31 décembre 2017 : Orchestre national de France : 109 ETP ; Orchestre philharmonique : 124 ETP ; Chœur : 92 ETP. Les enfants de la maîtrise ne sont pas comptabilisés dans les effectifs.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 COUR DES COMPTES -->
 
 Le nouvel accord collectif (qui comporte une revalorisation des rémunérations des musiciens) autorise les remplacements entre musiciens des deux orchestres, mais cette faculté n’a jamais été utilisée. Des avancées ont néanmoins eu lieu sur le rappel de musiciens en cas d’absence, lequel s’apparente à un système d’astreinte.
 
@@ -2357,7 +2298,6 @@ La réforme n’est pas envisagée de manière sereine au sein de Radio France. 
 Débuté depuis 2005, le chantier de réhabilitation de la Maison de la Radio, dont la Cour avait souligné les défauts initiaux de conception, n’en finit pas de connaître des allongements de calendrier et des augmentations de dépenses. Le COM avait fixé l’objectif d’un achèvement fin 2018 : il est loin d’avoir été atteint.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 COUR DES COMPTES -->
 
 #### A - De nouveaux retards dans la conduite des travaux
 
@@ -2388,7 +2328,6 @@ En 2015, la Cour signalait la crise financière de Radio France. Malgré des eff
 Le contrat d’objectifs et de moyens 2015-2019 (COM) a revu à la hausse le montant des dotations versées par l’État. En 2017, il a été complété par un avenant rendu nécessaire par la décision tardive de rénover les studios moyens de la Maison de la Radio. Pour mener ces travaux, l’entreprise aura besoin de 67,5 M€, dont 32,5 M€ sur la période 2015-2019.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 COUR DES COMPTES -->
 
 <!-- tableau id=p136-t198 pages=136 -->
 - **Titre** : Tableau n° 3 : versements de l’État à Radio France (en M€)
@@ -2451,7 +2390,6 @@ Les charges de personnel, qui représentent 57 % des charges d’exploitation, o
 Au total, la baisse des charges de diffusion (- 19 M€) a déjà presque été absorbée par la seule hausse de la masse salariale. Les recettes publicitaires supplémentaires (+ 9,1 M€) ont elles aussi été consommées par l’augmentation générale des charges. Le calendrier des réformes annoncées paraît ainsi en décalage avec l’urgence que présente la situation financière.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 COUR DES COMPTES -->
 
 ##### 2 - Un bilan financier marqué par le coût du chantier
 
@@ -2504,7 +2442,6 @@ En conséquence, la Cour formule ou réitère les recommandations suivantes :
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 COUR DES COMPTES -->
 
 ###### RÉPONSE COMMUNE DU MINISTRE DE L’ÉCONOMIE ET DES FINANCES ET DU MINISTRE DE L’ACTION ET DES COMPTES PUBLICS
 
@@ -2539,7 +2476,6 @@ En préambule, je ne peux que partager le constat de la Cour sur les bons résul
 Je note avec satisfaction que la gouvernance de la société a été nettement renforcée depuis 2015, avec notamment la mise en place de comités spécialisés sur lesquels le conseil d’administration peut s’appuyer, la refonte du règlement intérieur du conseil, ou encore l’abaissement du seuil d’examen des marchés par les instances de gouvernance de la société.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 COUR DES COMPTES -->
 
 Concernant la gestion de la société, je partage l’avis de la Cour sur les avancées réalisées par Radio France en termes d’outils de gestion financière, ainsi que le renforcement du contrôle et de l’audit internes ; il en va de même de ses préoccupations concernant les nombreux chantiers à engager, notamment pour améliorer le suivi de la trésorerie, mais également pour déployer des outils de gestion des ressources humaines (recommandation n° 2).
 
@@ -2572,7 +2508,6 @@ Enfin, la Cour formule des recommandations sur la conduite du chantier de la Mai
 À la suite de l'annonce, lors du conseil d'administration de juin 2017, de nouveaux surcoûts et de nouveaux reports de date de fin des travaux de la Maison de la Radio par rapport à l’avenant au COM signé quelques mois plus tôt, les représentants de l’État ont décidé de confier à M. Jean-Pierre Weiss une mission d’expertise visant à mettre en évidence les raisons ayant conduit à cette situation insatisfaisante, proposer un cadre de gouvernance renforcé et permettre de choisir le scénario de poursuite des travaux à privilégier. À la suite à cette mission, la gouvernance et le pilotage du chantier ont été réformés et un nouveau cadre a été acté en février 2018. À l’occasion d’un conseil d'administration dédié au chantier de réhabilitation.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 COUR DES COMPTES -->
 
 M. Weiss a été à nouveau missionné par l’État en juillet 2018 et s’est vu confier le suivi de la bonne application de ses recommandations et un rôle d’alerte sur tout nouveau risque de dérapage du chantier en termes de coûts et de délais.
 
@@ -2601,7 +2536,6 @@ Dans le même temps, et à contre-courant du media radio dans son ensemble, Radi
 La transition numérique, au cœur de la stratégie de Radio France pour les années à venir, est portée par un ambitieux projet de transformation visant à développer un media global. Il s’accompagne d’un redéploiement progressif des moyens vers la production de contenus numériques. La lecture des indicateurs de progression du budget de la direction du numérique, y compris le doublement des investissements de cette direction entre 2015 et 2017, ne traduit pas à elle seule les efforts faits ces trois dernières années pour remettre à niveau les sites et applications du groupe. S’y ajoutent des offres spécifiques comme la plateforme de concerts francemusique.fr, les webradios de France Musique et de Fip, les podcasts natifs de France Inter et France Culture, la géolocalisation du site de France Bleu, etc.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 COUR DES COMPTES -->
 
 ###### La gestion
 
@@ -2636,7 +2570,6 @@ La production par Radio France de l’intégralité de ses programmes en interne
 En ce qui concerne la grille des emplois, la Cour rappelle les évolutions introduites par l’accord de transition multimédia signé avec les partenaires sociaux à l’été 2017, dont elle considère qu’elles ne seront pas suffisantes au regard des enjeux de mutation de l’entreprise. Radio France s’est d’ores et déjà engagée dans une démarche permettant de déterminer les évolutions souhaitables et nécessaires des métiers afin de répondre à l’ensemble des missions de l’entreprise dans le cadre de sa stratégie de transformation numérique. À partir de juin 2018 une concertation interne a été organisée via un questionnaire adressé à l’ensemble des collaborateurs, questionnaire qui a recueilli près de 1400 réponses. Sur la base des résultats de cette concertation, des ateliers réunissant 120 collaborateurs volontaires ont permis d’ouvrir 5 chantiers (programmes, information, musique, proximité, fonctions supports) afin notamment de réfléchir sur l’évolution des offres, des métiers, des lieux et des outils de production. Cette démarche débouchera sur un plan d’actions, incluant notamment un volet formation, et fera l’objet d’un dialogue avec les partenaires sociaux, au sein des conseils sociaux et économiques mis en place après les élections professionnelles organisées en début d’année 2019.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 COUR DES COMPTES -->
 
 ###### L’organisation
 
@@ -2659,7 +2592,6 @@ La Cour formule une recommandation n°5 centrée sur les objectifs et le pilotag
 Radio France a diligenté deux audits externes, le premier en 2016 sur le processus d’engagement des dépenses du chantier et le second en 2017 sur la coordination opérationnelle entre les différentes directions impliquées dans l’entreprise. Elle a ainsi pu définir une organisation répondant aux préconisations formulées par la Cour en 2015, tant en matière de contrôle interne que de conduite du chantier. En outre, Radio France s’est attachée en 2017 avant le lancement de la dernière phase du chantier à résoudre les difficultés juridiques induites par les marchés de travaux tels que conclus en 2008. Dès lors, Radio France s’est engagée pleinement et sans attendre dans la mise en œuvre des recommandations du rapport de l’expert, Monsieur Jean-Pierre Weiss, démarche dont la Cour confirme l’intérêt dans sa recommandation n° 4.  L’entreprise a construit un plan d’actions de nature à répondre à l’ensemble des préconisations du rapport, plan d’actions adopté par le conseil d’administration du 16 février 2018. L’entreprise a renforcé les modalités de pilotage du chantier et s’attache à l’actualisation pour les phases à venir du coût final estimé, du coût complet prévisionnel et du calendrier. Ce travail d’actualisation est en cours de finalisation. À cet égard, Radio France tient à souligner que le chiffrage opéré par l’IGF et mentionné par la Cour concernait un périmètre de réhabilitation a minima, très éloigné du projet adopté par le Conseil d’administration de décembre 2008, ensuite enrichi en 2012 pour intégrer les évolutions technologiques intervenues depuis la conception et mis en œuvre aujourd’hui, dont les montants ne sont pas comparables.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 COUR DES COMPTES -->
 
 Par ailleurs, la Cour indique qu’il serait utile de conditionner le versement des subventions d’investissement par l’État au strict avancement réel des travaux. L’avancée réelle des travaux est d’ores et déjà prise en compte par l’État, puisque le versement de subventions d’investissement a été réduit en 2018 et 2019 et que le versement de la deuxième partie de la dotation en capital a été différé à deux reprises, et ce afin de rester au plus près des besoins de l’entreprise. Aller au-delà paraît peu compatible avec le fonctionnement du chantier qui nécessite le paiement d’acomptes réguliers aux entreprises, les mises en service n’intervenant qu’à chaque fin de phase. Ce positionnement affaiblirait encore la trésorerie de l’entreprise, que la Cour juge déjà préoccupante.
 
@@ -2700,7 +2632,6 @@ Dans son insertion au rapport public annuel de 2013 relative aux rémunérations
 [^127]: 127 La loi n° 2004-803 du 9 août 2004 transforme EDF et GDF en sociétés anonymes dont l’État détient plus de 70 % du capital (article 24). 128 Cour des comptes, Rapport public annuel 2013, Tome I, volume 2. Les rémunérations à EDF SA : une progression rapide, une accumulation d’avantages, peu de liens avec les performances. La Documentation française, février 2013, 547 p., disponible sur www.ccomptes.fr.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 COUR DES COMPTES -->
 
 La Cour avait recommandé de mettre à plat ces avantages afin de les rendre compatibles avec les exigences d’une maîtrise plus rigoureuse de la masse salariale. Elle avait aussi invité l’entreprise à poursuivre l’effort de modernisation de sa gestion des ressources humaines en renforçant notamment les éléments de rémunération variable à la performance.
 
@@ -2735,7 +2666,6 @@ L’effondrement des recrutements (passés de 4 000 par an en moyenne entre 2012
 [^129]: 129 Le nombre de personnels non statutaires en contrat à durée indéterminée a toutefois augmenté de 14 % de 2012 à 2017, mais leur nombre (486 en 2017) reste marginal.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 COUR DES COMPTES -->
 
 #### B - Un système rigide qui favorise le maintien de rémunérations élevées
 
@@ -2788,7 +2718,6 @@ Le marché de l’électricité a connu, depuis le 1er janvier 2016, une étape 
 [^132]: 132 Le changement d’échelon intervient tous les quatre à cinq ans selon les échelons. 133 Les tarifs jaunes concernent les professionnels dont les compteurs électriques ont une puissance comprise entre 36 et 250 kVA (kilovoltampère). Les tarifs verts s’appliquent aux compteurs électriques d’une puissance supérieure à 250 kVA.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 COUR DES COMPTES -->
 
 La situation financière du groupe s’en ressent : après une
 
@@ -2844,7 +2773,6 @@ Entre 2006 et 2011, la progression des salaires à l’ancienneté et les diffé
 Entre 2012 et 2017, l’évolution de la rémunération moyenne des personnes en place (RMPP) a été moins rapide. La progression du salaire national de base a fléchi de façon continue jusqu’en 2016 et a été nulle en 2017. De même, l’augmentation des mesures individuelles a été moindre que sur la période 2006-2011 où elle variait entre + 2,05 % et + 3,60 % selon les années. En revanche, les mesures accordées aux cadres (cf. infra) ont pesé fortement sur la progression des salaires en 2016.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 COUR DES COMPTES -->
 
 <!-- tableau id=p162-t210 pages=162 -->
 - **Titre** : Tableau n° 2 : évolution de la rémunération moyenne des personnes en place (RMPP), en %
@@ -2907,7 +2835,6 @@ L’entreprise estime également que la réforme permettra une augmentation de l
 [^138]: 138 Le coût financier des infractions avait été estimé par l’entreprise à 2,3 M€ et celui du paiement des heures supplémentaires des cadres entre 100 et 200 M€ par an.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 COUR DES COMPTES -->
 
 ##### 3 - Une rémunération de la performance individuelle qui reste insuffisante
 
@@ -2952,7 +2879,6 @@ Les salariés d’EDF ont accès à un dispositif d’intéressement qui repose 
 [^139]: 139 DARES résultats, Participation, intéressement et épargne salariale en 2016, Les sommes distribuées aux salariés progressent pour la troisième année consécutive, n° 040, août 2018.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 COUR DES COMPTES -->
 
 ###### Graphique n° 3 : évolution du montant moyen des primes d’intéressement
 
@@ -2995,7 +2921,6 @@ Cet avantage se caractérise par les éléments suivants :
 [^140]: 140 Ayant conduit à la publication d’un référé : Les temps de travail dans les principales entreprises du groupe EDF. 16 septembre 2013, 4 p., disponible sur www.ccomptes.fr. 141 Le décompte des heures supplémentaires est effectué au-delà de l’horaire programmé pour la journée et non au-delà de la durée hebdomadaire ou du cycle de travail. Un salarié ayant effectué 35 heures de travail hebdomadaire peut donc percevoir des heures supplémentaires si certaines heures ont été réalisées en dehors de l’horaire habituel de travail. Par ailleurs, le statut prévoit des taux de majoration (entre 50 % et 125 %) supérieurs à ceux de droit commun prévus par le code du travail.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 COUR DES COMPTES -->
 
 L’avantage est ouvert pour la résidence principale comme pour les autres résidences (résidences secondaires, voire résidences à caractère occasionnel). Il s’applique de façon déplafonnée sans prendre en compte le niveau effectif de la consommation d’électricité.
 
@@ -3040,7 +2965,6 @@ L’âge minimal de départ pour les « sédentaires »144 atteindra 62 ans en 2
 [^142]: 142 Les institutions sociales du personnel gèrent pour le personnel et les pensionnés de la branche des industries électriques et gazières les activités sociales habituellement gerées par les comités d’entreprise ainsi que des prestations complémentaires en matière d’action sanitaire et sociale. 143 Décret n° 2008-1514 du 30 décembre 2008 relatif à certains régimes spéciaux de sécurité sociale et au régime de retraites complémentaire des assurances sociales en faveur des agents non titulaires de l'État et des collectivités publiques. 144 Les emplois des salariés sont classés en services actifs ou sédentaires en fonction de leur pénibilité.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 COUR DES COMPTES -->
 
 Demeurent cependant certaines spécificités. Les agents d’EDF conservent la possibilité de partir de manière anticipée à la retraite, et ce jusqu’à cinq ans avant l’âge de départ des « sédentaires », à condition d’avoir accumulé 17 années de services actifs. La retraite est par ailleurs calculée, comme pour la fonction publique, à un taux de 75 % s’appliquant à la moyenne des six derniers mois de salaire, treizième mois inclus mais primes exclues.
 
@@ -3085,7 +3009,6 @@ Au total, les avantages liés au logement représentent pour EDF une charge de 2
 [^147]: 147 L’indemnité de mariage qui existait précédemment était de deux mois de salaire et pouvait être versée plusieurs fois dans la carrière. 148 Elles étaient d’un mois et demi pour les deuxième et troisième enfants et deux mois à partir du quatrième enfant.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 COUR DES COMPTES -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -3124,7 +3047,6 @@ Insérée désormais pleinement dans un environnement concurrentiel et confront�
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 COUR DES COMPTES -->
 
 ###### RÉPONSE DU MINISTRE D’ÉTAT, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET SOLIDAIRE
 
@@ -3163,7 +3085,6 @@ Plus spécifiquement, les recommandations émises par la Cour appellent les obse
 Enfin, plusieurs observations de la Cour appellent le commentaire suivant :
 
 <!-- p. 176 -->
-<!-- entete-page: 176 COUR DES COMPTES -->
 
 <!-- tableau id=p176-t154 pages=176 -->
 |  |
@@ -3217,7 +3138,6 @@ La mise en œuvre de la politique des transports en commun qu’il définit a é
 En 2013151, la Cour avait souligné les insuffisances de la politique de mobilité de la quatrième aire urbaine de France, où moins de 18 % des 3,8 millions de déplacements quotidiens se font en transport en commun, et seulement 8 % des flux domicile-travail, quand ce taux est compris entre 11 % et 15 % à Bordeaux, Nantes et Strasbourg et dépasse 15 % à Grenoble, Lille et Lyon. Elle avait notamment relevé les faiblesses de l’organisation institutionnelle des transports publics, caractérisée par l’incohérence des périmètres d’intervention des personnes publiques, la 149 Communauté d’agglomération du sud-est Toulousain rassemblant 36 communes. 150 Syndicat intercommunal des transports publics de la région toulousaine regroupant 10 communes. 151 Cour des comptes, Rapport public annuel 2013, Tome I, volume 1. Le syndicat mixte des transports de l’agglomération toulousaine : une nécessaire adaptation à la croissance du réseau. La Documentation française, février 2013, 657 p., disponible sur www.ccomptes.fr.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 COUR DES COMPTES -->
 
 coordination insuffisante des politiques d’aménagement et de transport et l’inadaptation des statuts. Elle avait également souligné le poids des contraintes financières sur les investissements à venir.
 
@@ -3254,7 +3174,6 @@ Source : Tisseo
 En choisissant en 2017 de construire une troisième ligne de métro, Tisséo Collectivités a écarté les solutions alternatives, et notamment celle dite de l’« étoile ferroviaire » consistant à accroître l’offre ferroviaire entre Toulouse et sa grande banlieue.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 COUR DES COMPTES -->
 
 #### A - Le choix de la troisième ligne de métro
 
@@ -3287,7 +3206,6 @@ Le projet « mobilités », en particulier la ligne TAE, a été conçu comme un
 [^154]: 154 Ils visent à favoriser un développement urbain dense, en priorité le long des grandes infrastructures de transport existantes ou en projet, dans la lignée du schéma de cohérence territoriale (SCoT) de l’agglomération toulousaine.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 COUR DES COMPTES -->
 
 Un périmètre des transports urbains étendu
 
@@ -3324,7 +3242,6 @@ Si le projet « mobilités » est ambitieux dans son principe, un certain nombre
 Cette question n’est pas sans lien avec l’amélioration de la desserte de la ceinture sud-ouest, pour laquelle le projet « mobilités » prévoit l’installation d’un téléphérique urbain sud assorti d’hypothèses d’extensions ultérieures, sans garanties de mise en œuvre. Il s’agit pourtant d’un enjeu de desserte important, puisqu’un tiers des emplois du périmètre de transport urbain (PTU), soit 165 000 emplois, sont localisés dans un corridor allant des zones économiques de Saint-Martin du Touch/Basso Cambo à celles de Montaudran/Rangueil, en passant par l’Oncopole (Institut universitaire du cancer).
 
 <!-- p. 186 -->
-<!-- entete-page: 186 COUR DES COMPTES -->
 
 Elle n’est pas non plus sans lien avec l’insuffisante coordination à l’échelle urbaine de l’offre ferroviaire : à de rares exceptions près, la région et la métropole n’ont pas su dynamiser la desserte ferroviaire de Toulouse et sa grande banlieue, ce qui pénalise les déplacements domicile-travail en deuxième couronne. Selon la région, il conviendrait d’expérimenter, à l’échelle de l’aire urbaine toulousaine, un nouveau modèle de gouvernance inspiré par celui en vigueur en Île-de-France.
 
@@ -3359,7 +3276,6 @@ Le plan de financement prévisionnel fait appel à deux autres ressources. Il s�
 [^157]: 157 Qui atteindrait alors 20 % contre 13 % aujourd’hui. 158 Station devant desservir l’Institut national polytechnique de Toulouse. 159 Ce département, dans un courrier du 24 juin 2016, fait dépendre son engagement financier de la réalisation de sept conditions.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 COUR DES COMPTES -->
 
 Tel qu’il se présente, ce plan de financement prévisionnel n’est pas dénué de risques. Il doit être stabilisé.
 
@@ -3396,7 +3312,6 @@ De 2012 à 2016, la contribution de Tisséo Collectivités à l’exploitation d
 [^160]: 160 Le premier contrat couvrait la période 2010-2016, le second la période 2017 2021. 161 Le métro représente toujours le mode prépondérant de déplacement avec 61 % des validations. La part des déplacements en autobus augmente sur la période pour atteindre 32 % en 2016. Elle est de 6 % pour le tramway la même année.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 COUR DES COMPTES -->
 
 Le réseau toulousain souffre également d’une insuffisance de recettes : comparé avec les quatre autres principaux réseaux de province pour l’exercice 2014, il génère la plus faible recette commerciale par déplacement.
 
@@ -3452,7 +3367,6 @@ Le produit du versement transport a connu une progression de 10,3 % entre 2012 e
 [^164]: 164 Le versement transport (VT) est une contribution due par les employeurs privés ou publics qui emploient au moins onze salariés dans le ressort territorial de l’autorité organisatrice des mobilités. Avant le 31 décembre 2015, le seuil d’assujettissement au VT était de neuf salariés.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 COUR DES COMPTES -->
 
 #### C - Des modalités de financement problématiques
 
@@ -3485,7 +3399,6 @@ Dans ces conditions, le choix de la construction d’une troisième ligne de mé
 [^165]: 165 La prospective financière établie par Tisséo Collectivités en juin 2017 fait apparaître que les dotations aux amortissements (hors neutralisation), devraient être, dès 2021, inférieures à l’annuité en capital de la dette à financer.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 COUR DES COMPTES -->
 
 La Cour formule les recommandations suivantes :
 
@@ -3527,7 +3440,6 @@ La Cour formule les recommandations suivantes :
 <!-- /tableau -->
 
 <!-- p. 196 -->
-<!-- entete-page: 196 COUR DES COMPTES -->
 
 ###### RÉPONSE COMMUNE DU MINISTRE D’ÉTAT, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET SOLIDAIRE ET DE LA MINISTRE, AUPRÈS DU MINISTRE D’ÉTAT, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET SOLIDAIRE CHARGÉE DES TRANSPORTS
 
@@ -3562,7 +3474,6 @@ Dès lors, la direction générale des Finances publiques et la direction géné
 Tout en relevant l'intérêt de l’expertise conduite par la Cour, ces recommandations n’appellent pas d'observations particulières au titre des compétences des collectivités territoriales.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 COUR DES COMPTES -->
 
 Nous serons néanmoins particulièrement attentifs quant au devenir de ce projet structurant en matière de mobilités pour Toulouse et son agglomération.
 
@@ -3611,7 +3522,6 @@ Cette coordination sera confortée dans le cadre de l’élaboration concertée 
 Le ferroviaire constitue très probablement une opportunité pour décongestionner la métropole toulousaine et la Région a ainsi souhaité approfondir l’étude des potentialités du réseau ferroviaire dans le périmètre de la métropole, en inscrivant, au CPER dans le chapitre des études multimodales une étude spécifique sur « l’étoile ferroviaire »
 
 <!-- p. 200 -->
-<!-- entete-page: 200 COUR DES COMPTES -->
 
 toulousaine en complémentarité des études portant sur les autres modes de transport : modes doux, routiers et co-voiturage.
 
@@ -3658,7 +3568,6 @@ Elle a fait l’objet de recommandations de la part de la commission d’enquêt
 Est sont en cours. L’horizon cible est 2020. Elle assurera un maillage global entre les Linéo 2, 3, 4, 5, entre la ligne A et la ligne B, entre les territoires économiques du Sud-Est et ceux du Nord-Ouest.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 COUR DES COMPTES -->
 
 L’enjeu de desserte de ces territoires économiques est dans la cible de Tisséo Collectivités, en réponse à l’objectif affiché dans le Projet Mobilités d’amélioration de la desserte et de l’accessibilité aux zones d’emplois.
 
@@ -3701,7 +3610,6 @@ Tisséo Collectivités confirme que les études visant à affiner les coûts du 
 Plus précisément, l’estimation des coûts a été établie en intégrant une somme à valoir sur les postes de travaux, d’un taux moyen de 11 %. De plus, une provision pour risques et aléas a été confirmée au taux de 15 %, conformément aux recommandations de la Cour des comptes faites au projet du Grand Paris. Cette estimation intègre notamment l’expérience du maître d’ouvrage pour de tels travaux et sa parfaite connaissance de la géologie locale. À titre d’exemple, l’écart entre le coût final du projet de la ligne B de métro et le coût estimé dans le dossier d’enquête publique était inférieur à 7 %.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 COUR DES COMPTES -->
 
 Elle apparaît donc suffisante à ce stade d’étude du projet, et sera consolidée au fur et à mesure des études techniques d’une part, et d’autre part, en prenant en compte les conclusions de l’enquête publique.
 
@@ -3756,7 +3664,6 @@ Une hausse des contributions pourrait être envisagée mais constitue à ce stad
 Dans cette perspective, Tisséo Collectivités rejoint l’analyse de la chambre régionale des comptes d’Occitanie, considérant que l’enjeu réside dans la maîtrise des dépenses d’exploitation, et plus précisément du couple Dépenses - Recettes d’exploitation, tout en suivant l’évolution du versement transport afin d’ajuster le plan de financement selon les leviers à disposition.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 COUR DES COMPTES -->
 
 ###### S’agissant de la neutralisation partielle des dotations aux amortissements
 
@@ -3801,7 +3708,6 @@ Le ferroviaire constitue très probablement une opportunité pour décongestionn
 Par ailleurs, cette coordination pourrait être renforcée par la réflexion commune sur la gouvernance de la desserte ferroviaire dans l’aire urbaine toulousaine.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 COUR DES COMPTES -->
 
 À Tisséo Collectivités
 
@@ -3866,7 +3772,6 @@ Dans ce contexte, la Cour appelait à une redéfinition du rôle des services d�
 [^166]: 166 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2014, chapitre XII Les urgences hospitalières : une fréquentation croissante, une articulation avec la médecine de ville à repenser, p. 349-378, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 COUR DES COMPTES -->
 
 À la suite d’une nouvelle enquête sur ce sujet, la Cour constate que les améliorations organisationnelles mises en œuvre depuis 2014 à l’hôpital n’ont pas porté tous leurs effets, faute d’un partage des tâches avec la ville permettant de réaliser un véritable virage ambulatoire167. Malgré des avancées en termes de recueil des données et d’organisation des services, les urgences demeurent trop sollicitées, entraînant de fréquentes situations de tension dans les établissements (I). La tarification est demeurée complexe et peu propice à un report des prises en charge hospitalières vers une médecine de ville insuffisamment outillée pour les accueillir (II). Désengorger les urgences nécessite de développer les alternatives aux urgences hospitalières en ville, de réorganiser les services d’urgence à l’hôpital et de réformer leurs modalités de financement (III).
 
@@ -3903,7 +3808,6 @@ Les temps de passage sont enfin souvent longs en CHU (durée d’attente médian
 [^169]: 169 Les 1 % restants relèvent du service de santé des armées (SSA). 170 Ces données sont cohérentes avec celles de l’enquête nationale auprès des structures des urgences hospitalières, menée le 11 juin 2013 par la Direction de la recherche des études de l’évaluation et des statistiques (DREES) : http://drees.solidarites-sante.gouv.fr/etudes-et-statistiques/open-data/etablissements-de-sante-sociaux-et-medico-sociaux/article/enquete-nationale-sur-les-structures-des-urgences-hospitalieres-juin- 2013.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 COUR DES COMPTES -->
 
 ##### 2 - Une fréquentation qui recouvre une part importante de passages évitables
 
@@ -3930,7 +3834,6 @@ En se fondant sur la classification clinique des malades aux urgences (CCMU), re
 [^172]: 172 Une partie de ces patients était néanmoins susceptible de présenter des symptômes qui, avant la consultation par l’urgentiste, pouvaient laisser craindre une affection nécessitant des actes ou examens complémentaires. Réalisée a posteriori, la CCMU ne constitue pas un outil de « triage » des patients par les professionnels, et la fiabilité de son codage est très variable d’un établissement à l’autre. 173 La plupart des médecins généralistes ne pratiquent plus d’actes de petite chirurgie ou ne le font que très peu : seuls un tiers des médecins installés en ville ont réalisé en 2017 au moins un acte de suture ou de petite traumatologie, et, parmi eux, près de 60 % a réalisé moins de 5 actes (source : données CNAM 2017). 174 Ce qui correspondrait approximativement à 15 % de patients en CCMU 1 (pourcentage intermédiaire entre les bornes basse et haute de l’estimation actuelle) + 5 % de patients en CCMU 2 (soit une petite partie des 60 à 70 % de patients actuellement dans cette catégorie).
 
 <!-- p. 216 -->
-<!-- entete-page: 216 COUR DES COMPTES -->
 
 #### B - Des avancées notables en termes de recueil de données et d’organisation
 
@@ -3973,7 +3876,6 @@ Au 31 décembre 2016, environ 9 500 médecins travaillaient au sein de services 
 [^177]: 177 Depuis 2015, pour se mettre en conformité avec la réglementation européenne, la France a dû limiter les obligations de service liées au travail clinique posté à 39 heures par semaine en moyenne sur quatre mois. Les obligations de service liées aux activités non postées sont forfaitisées et contractualisées entre le praticien et le chef de service de l’établissement.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 COUR DES COMPTES -->
 
 Dans ce contexte, le centre national de gestion (CNG) des praticiens hospitaliers et des personnels de direction de la fonction publique hospitalière et les Agences régionales de santé (ARS) font état de nombreux postes vacants ou occupés par des personnels à statut précaire. Les données transmises par le CNG au 1er janvier 2017 font apparaître un taux de vacance statutaire des praticiens hospitaliers (PH) exerçant en médecine d’urgence de 25 % pour les PH à temps plein et 45 % pour les PH à temps partiel.
 
@@ -4010,7 +3912,6 @@ En 2016, les dépenses liées aux passages dans les services d’urgence se sont
 [^179]: 179 La réserve sanitaire est constituée de professionnels de santé mobilisables à tout moment par le ministère de la santé ou les agences régionales de santé. 180 Définie dans le cadre de la permanence des soins ambulatoires comme correspondant à la période de minuit à 8 h. 181 Ce montant comprend les forfaits d’accueil des urgences (FAU), d’accueil et traitement des urgences (ATU), les actes et consultations externes, les missions d’intérêt général et d’aide à la contractualisation (MIGAC) et l’ensemble des hospitalisations provenant des urgences, qu’elles aient entrainé ou non un passage en unité d’hospitalisation de courte durée (UHCD). 182 C’est-à-dire le périmètre des dépenses correspondant aux passages et aux hospitalisations exclusives en UHCD (FAU + ATU + ACE + AC + UHCD exclusives).
 
 <!-- p. 220 -->
-<!-- entete-page: 220 COUR DES COMPTES -->
 
 ###### Le financement des structures d’urgence
 
@@ -4045,7 +3946,6 @@ Dans le cadre actuel du financement des structures d’urgence, la croissance du
 En complément de consultations déjà assurées dans ses locaux par des médecins libéraux au sein des urgences hospitalières, l’hôpital universitaire Robert Debré à Paris, précédemment cité, souhaiterait réorienter une partie des patients non urgents vers une maison de santé pluridisciplinaire partenaire. Il évalue à 2,3 M€ la diminution de ses ressources liées au transfert vers la médecine de ville de 20 000 passages annuels, alors qu’il devra toujours assurer la prise en charge des cas lourds, que les forfaits et consultations correspondants ne suffiront pas à financer.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 COUR DES COMPTES -->
 
 #### B - Une offre de soins non programmés toujours insuffisante du côté de la médecine de ville
 
@@ -4074,7 +3974,6 @@ La mise en place d’un numéro national spécifiquement consacré à la PDSA, l
 [^192]: 192 Rapport de M. Thomas MESNIER, député de la Charente, à la ministre des solidarités et de la santé : Assurer le premier accès aux soins : organiser les soins non programmés dans les territoires, mai 2018.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 COUR DES COMPTES -->
 
 ### III - Accélérer les réformes pour favoriser la variété des réponses aux soins urgents sur les territoires
 
@@ -4113,7 +4012,6 @@ Lorsque la remise en cause de l’autorisation d’activité du service d’urge
 [^194]: 194 Les médecins correspondants du SAMU (MCS) sont des médecins volontaires formés à l’urgence qui interviennent en avant-poste des SMUR dans des territoires identifiés sur demande de la régulation médicale du SAMU-Centre 15. Leur nombre n’a cessé d’augmenter depuis 2012 (150 en 2012, 580 fin 2016), au regard d’une cible aujourd’hui fixée à 700. Si son bilan est contrasté selon les régions, ce dispositif a fait ses preuves dans les territoires isolés, notamment en Corse, PACA, Bourgogne-Franche-Comté et Auvergne-Rhône-Alpes.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 COUR DES COMPTES -->
 
 ##### 2 - Développer la prise en charge des soins non programmés en ville
 
@@ -4148,7 +4046,6 @@ Ce mode d’organisation a des effets favorables198 : le nombre de patients pris
 [^198]: 198 Emergency Department: The Maastricht Integrated Out-of-Hours Service; Caro J.T. van Uden, MSc, et al. J GEN INTERN MED 2005; 20:612–617.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 COUR DES COMPTES -->
 
 #### B - Réorganiser les prises en charge hospitalières
 
@@ -4189,7 +4086,6 @@ Dans de nombreux services d’urgence, la dispensation d’antalgiques par un(e)
 Les services d’urgence constituent un cadre favorable à la mise en place de délégations de tâches, en raison de la possibilité de recourir en permanence à un médecin en cas de difficulté. La définition récente du cadre juridique des pratiques avancées des infirmier(e)s203 devrait permettre de progresser dans ce domaine, pour autant que leur champ de compétence soit élargi204 et adapté au contexte spécifique des urgences.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 COUR DES COMPTES -->
 
 ##### 3 - Réformer la tarification pour en faire un levier de rééquilibrage entre l’hôpital et la ville
 
@@ -4224,7 +4120,6 @@ Au terme de cette enquête, la Cour formule les recommandations suivantes pour l
 \2. (SGMAS et DGOS) développer des alternatives aux passages aux urgences à l’hôpital en soutenant la mise en place de centres de soins non programmés dotés d’un plateau technique léger (recommandation réitérée) ;
 
 <!-- p. 232 -->
-<!-- entete-page: 232 COUR DES COMPTES -->
 
 \3. (SGMAS, DGOS et DGCS) développer des filières d’admission directe pour les personnes âgées, que ce soit en MCO ou en SSR (recommandation nouvelle) ;
 
@@ -4247,7 +4142,6 @@ Au terme de cette enquête, la Cour formule les recommandations suivantes pour l
 <!-- /tableau -->
 
 <!-- p. 234 -->
-<!-- entete-page: 234 COUR DES COMPTES -->
 
 ###### RÉPONSE DE LA MINISTRE DES SOLIDARITÉS ET DE LA SANTÉ
 
@@ -4284,7 +4178,6 @@ Enfin, dans le cadre de la réforme des autorisations des activités de soins, l
 - Concernant la 3ème recommandation, bien que déjà mise en œuvre dans plusieurs organisations sur le territoire, cette recommandation nouvelle de la Cour, que je partage, a vocation à prendre encore plus d’ampleur. La prévention des hospitalisations évitables, et du passage par le service des urgences des personnes âgées fait partie des objectifs de la STSS et de la feuille de route Grand âge et autonomie de mai 2018. À cet effet, le développement des interventions des équipes mobiles de gériatrie sur les lieux de vie des personnes âgées (à domicile ou en établissement d’hébergement médico-social), qui bénéficie d’un financement de 16 M€ sur 4 ans, contribuera à prévenir ces hospitalisations en apportant à domicile ou en EHPAD, à la demande du médecin traitant ou du médecin coordonnateur de l’établissement, leur expertise gériatrique, en mettant en œuvre leur rôle d’interface avec les établissements de la filière gériatrique afin d’éviter un passage par le service des urgences. En effet, lorsqu'une hospitalisation s’avère nécessaire, l’accès direct en service de spécialité (qu’il soit gériatrique pour les personnes âgées polypathologiques ou autre service de médecine ou chirurgie pour des prises en charge spécifiques) dans le cadre d'une filière organisée doit en effet être privilégié. La recommandation de la Cour rejoint les travaux de l’atelier « Hôpital et personnes âgées » de la mission Grand âge et autonomie confiée à Monsieur Dominique Libault par le premier Ministre afin de transformer la prise en charge du risque de perte d’autonomie des personnes âgées, qui rendra son rapport début 2019. L’enjeu est la mise en place d’une organisation adéquate et valorisée anticipant la venue d’une personne âgée et donnant accès au plateau technique dans les mêmes conditions que le service d’urgences afin de ne pas alourdir le séjour.
 
 <!-- p. 236 -->
-<!-- entete-page: 236 COUR DES COMPTES -->
 
 Le développement de filières d’admission directe pour des personnes âgées venant du domicile, d’EHPAD ou des services d’urgence, en polyvalents ou gériatriques (affections de la personne âgée polypathologique, dépendante ou à risque de dépendance - PAPD) est une orientation travaillée par la DGOS. Les travaux menés au 1er semestre 2018 tendant à définir les « orientations stratégiques des SSR pour les 10 prochaines années » ont en effet identifié la capacité de ces SSR à accueillir des patients non programmés. Le développement de ces admissions directes en SSR peut contribuer à la réduction de la dépendance iatrogène, en évitant des passages aux urgences, ou des successions de transferts entre services dont on connaît les risques en terme de perte d’autonomie.
 
@@ -4309,7 +4202,6 @@ soins différenciée et complémentaire, selon l'orientation donnée par la STSS
 Vous soulignez que des améliorations organisationnelles ont été mises en œuvre depuis 2014 dans le secteur hospitalier mais que celles-ci n'ont pas porté tous leurs effets, faute d'une meilleure coordination avec les soins de ville, seule à même d'opérer un virage ambulatoire significatif. Vous précisez que, malgré des avancées en matière de recueil des données et d'organisation des services, les urgences fonctionnent à flux tendus, générant des situations de tension. La filière des urgences représente en effet un enjeu majeur de maîtrise de l'objectif national des dépenses d'assurance maladie (ONDAM) et doit, comme vous le précisez dans votre rapport, faire l'objet de réformes tant organisationnelles que financières. D'importantes économies sur l'ONDAM pourraient être dégagées de la réduction des passages aux urgences, étant considéré que près d’un tiers des passages aux urgences sont évitables.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 COUR DES COMPTES -->
 
 Vous appelez en conséquence à de nouvelles évolutions par le renforcement de la permanence des soins ambulatoires, par le développement de centres de soins non programmés et de filières d'admission directe pour les personnes âgées, par la fermeture des services d'urgence à faible activité, par la réforme de la tarification, enfin par l'accélération de la délégation d’actes.
 
@@ -4354,7 +4246,6 @@ Après un premier contrôle, en 2013, de la politique de sécurité sanitaire de
 [^207]: 207 Cour des comptes, Rapport public annuel 2014, Tome I. La sécurité sanitaire de l’alimentation : l’insuffisance des contrôles du ministère de l’agriculture, p. 65-89. La Documentation française, février 2014, 1397 p., disponible sur www.ccomptes.fr.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 COUR DES COMPTES -->
 
 La Cour relève que des progrès ont été réalisés dans la programmation, le ciblage et les suites données aux inspections (I), mais que des faiblesses persistent dans la chaîne de contrôle (II) et que la gouvernance de cette politique publique doit être clarifiée et son financement optimisé (III).
 
@@ -4391,7 +4282,6 @@ En 2014, la Cour avait relevé les limites de l’analyse de risques par la DGAL
 [^209]: 209 Règlement CE 178/2002 du Parlement européen et du Conseil du 28 janvier 2002 établissant les principes généraux et les prescriptions générales de la législation alimentaire, instituant l’Autorité européenne de sécurité des aliments et fixant des procédures relatives à la sécurité des denrées alimentaires. 210 Règlement CE 853/2004 du Parlement européen et du Conseil du 29 avril 2004 fixant des règles spécifiques d'hygiène applicables aux denrées alimentaires d'origine animale. La note de risque est attribuée à tous les établissements agréés en vertu de ce règlement, hormis les abattoirs de boucherie et ceux de volailles et de lapins qui font l’objet d’un dispositif d’inspection spécifique, ainsi que les salles d’abattage agréées à la ferme, les établissements de traitement de gibiers et les navires expéditeurs de coquillages de pêche.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 COUR DES COMPTES -->
 
 L’action de surveillance des administrations en matière de sécurité alimentaire a également été renforcée. Outre les contrôles officiels rendus obligatoires par la réglementation européenne et les contrôles ponctuels portant sur des sujets particulièrement sensibles (comme par exemple les contrôles sur les résidus de pesticides dans les denrées végétales), les administrations exercent sur la chaîne alimentaire une veille dans le but d’améliorer la prévention. Chaque année, les plans de contrôle et de surveillance élaborés et mis en œuvre par la DGAL comprennent ainsi un important volet consacré à la surveillance, qui permet d’obtenir une estimation de la contamination dans une production définie (comme par exemple de la contamination des fromages au lait cru par la bactérie Listeria monocytogenes) et, ce faisant, d’évaluer le niveau d’exposition potentielle du consommateur à ce danger.
 
@@ -4420,7 +4310,6 @@ La Cour avait relevé en 2014 que les suites données par le ministère de l’a
 [^213]: 213 Le niveau élevé de ce taux d’anomalies doit, par ailleurs, être relativisé, puisqu’il recouvre à la fois les non-conformités mineures, moyennes et majeures. En 2016 et 2017, seuls 12 à 14 % de l’ensemble des anomalies constatées par les services de la DGAL lors des contrôles diligentés correspondent à des manquements d’une gravité moyenne ou majeure. 214 Les suites contraignantes recouvrent les suites, administratives ou pénales, autres que le simple avertissement. Les suites administratives contraignantes correspondaient à des mesures de police administrative comme par exemple la fermeture totale ou partielle de l’établissement. Les suites pénales prennent, quant à elles, la forme de procès-verbaux transmis au procureur de la République.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 COUR DES COMPTES -->
 
 ###### Graphique n° 1 : évolution des avertissements et suites contraignantes issus des contrôles effectués par la DGAL entre 2013 et 2017
 
@@ -4459,7 +4348,6 @@ En décembre 2017, les services centraux de la DGCCRF sont alertés par Santé p
 [^216]: 216 Article L. 201-7 du code rural et de la pêche maritime. 217 Article D. 201-6 du code rural et le la pêche maritime.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 COUR DES COMPTES -->
 
 Le ministre de l’économie et des finances décide alors d’ordonner la
 
@@ -4504,7 +4392,6 @@ La France a mené un projet pilote visant à s’affranchir de la présence perm
 Les personnels réalisant des contrôles sanitaires sur les aliments sont rattachés au ministère de l’agriculture et de l’alimentation (DGAL), au ministère de l’économie et des finances (DGCCRF) et au ministère des solidarités et de la santé (DGS). En 2016, les emplois concernés s’élevaient au total à 4 705 ETPT218, en légère progression par rapport à 2013 (4 593 ETPT). Plus de 80 % de ces effectifs sont rattachés au ministère de l’agriculture (DGAL).
 
 <!-- p. 250 -->
-<!-- entete-page: 250 COUR DES COMPTES -->
 
 Ces moyens humains ne permettent pas de couvrir, par un contrôle de premier niveau, une part significative des établissements de certains secteurs. Tel est le cas de la remise directe au consommateur219, secteur où les établissements sont nombreux et dispersés. En 2017, le taux de couverture de ce secteur d’activité atteint par les services de contrôle atteignait 9 % pour la DGAL et 4 % pour la DGCCRF. Au titre de la sécurité sanitaire de l’alimentation, un établissement de restauration est donc contrôlé en moyenne tous les quinze ans par les services de l’État.
 
@@ -4539,7 +4426,6 @@ En revanche, les services de la DGCCRF, qui partagent avec la DGAL les contrôle
 [^221]: 221 La mise en œuvre de cette proposition se heurte toutefois au fait que les codes-barres des produits alimentaires sont aujourd’hui insuffisamment détaillés pour permettre une identification allant jusqu’au niveau du lot de fabrication, comme c’est le cas pour les médicaments.
 
 <!-- p. 252 -->
-<!-- entete-page: 252 COUR DES COMPTES -->
 
 Quelle qu’en soit la justification, cette situation est anormale : le décret vise tous les contrôles rendus obligatoires par la règlementation européenne, sans distinction entre les administrations chargées d’effectuer les vérifications, qui sont donc toutes tenues de l’appliquer.
 
@@ -4622,7 +4508,6 @@ Le regroupement de l’ensemble des responsabilités au sein d’une seule admin
 [^222]: 222 Au stade de la production primaire animale, dans le cadre du plan national de contrôles annuels, la DGS dispose de données qu’elle sollicite auprès des agences régionales de santé, sur la délivrance des médicaments vétérinaires par les pharmacies d’officine . 223 Mission interministérielle de novembre 2013 sur la politique de sécurité sanitaire des aliments ; rapports d’information n° 403 et n° 442 du Sénat ; commission d’enquête parlementaire de l’Assemblée nationale chargée de tirer les enseignements de l’affaire Lactalis.
 
 <!-- p. 254 -->
-<!-- entete-page: 254 COUR DES COMPTES -->
 
 À ce stade, il est pour le moins indispensable de clarifier la gouvernance, en désignant un chef de file de l’ensemble du dispositif.
 
@@ -4661,7 +4546,6 @@ Dans le domaine de la sécurité sanitaire de l’alimentation, plusieurs résea
 [^226]: 226 Instruction de la DGAL du 8 juillet 2015 prévoyant les modalités de mutualisation des compétences entre directions départementales de la cohésion sociale et/ou de la protection des populations en matière d'inspection, dans les champs de la pharmacie vétérinaire, de l'expérimentation animale, de l'alimentation animale et des sous-produits animaux ; circulaires aux préfets de février 2014 et avril 2016 sur la mutualisation des contrôles de la DGCCRF. 227 Bordeaux, Île-de-France, Le Havre, Lille, Lyon-Oullins, Marseille, Montpellier, Rennes, Strasbourg-Illkirch, Guadeloupe, La Réunion.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 COUR DES COMPTES -->
 
 L’excellence des laboratoires de référence ne doit pas masquer les difficultés des réseaux de laboratoires liées à la dispersion des moyens, à des capacités d’analyse insuffisantes et à des délais trop longs228.
 
@@ -4698,7 +4582,6 @@ Le coût de la politique de sécurité sanitaire de l’alimentation est égalem
 [^232]: 232 La DGCCRF n’a pas été en mesure de chiffrer les dépenses de personnel. Celles-ci ont donc fait l’objet d’une estimation sur la base du nombre d’ETPT rattachés au programme 134 qui réalisent les contrôles de sécurité sanitaire de l’alimentation. 233 Rapport d’information n° 442 – Pour une politique de sécurité sanitaire des aliments « zéro défaut ».
 
 <!-- p. 258 -->
-<!-- entete-page: 258 COUR DES COMPTES -->
 
 ###### Graphique n° 2 : couverture par les professionnels des dépenses de sécurité sanitaire de l’alimentation entre 2013 et 2016 (en M€)
 
@@ -4737,7 +4620,6 @@ D’ores et déjà, le rapport rendu en juin 2018 par le Comité Action Publique
 [^237]: 237 La modulation de la redevance sanitaire ne prend plus en compte le classement sanitaire, mais la note globale de l’inspection complète des chaînes d’abattage. 238 Rapport n° 2013-M-095-02.2014.
 
 <!-- p. 260 -->
-<!-- entete-page: 260 COUR DES COMPTES -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -4773,7 +4655,6 @@ Ces constats conduisent la Cour à formuler les recommandations suivantes :
 <!-- /tableau -->
 
 <!-- p. 262 -->
-<!-- entete-page: 262 COUR DES COMPTES -->
 
 ###### RÉPONSE DE LA MINISTRE DES SOLIDARITÉS ET DE LA SANTÉ
 
@@ -4812,7 +4693,6 @@ Il pourrait, de plus, permettre de donner une pleine légitimité au dispositif 
 Le modèle actuel du service commun des laboratoires (SCL), c’est-à-dire d’un réseau de laboratoires « intégrés » à ses services, est indispensable pour apporter à la DGCCRF des capacités d’analyse fiables avec des garanties d’indépendance évidentes et une réactivité suffisante, notamment en cas de crise. Il apporte en outre une expertise et un appui technique régulier à la conduite des missions de la DGCCRF : appui à l’interprétation des résultats, construction des plans de contrôle, développement de méthodes d’analyses, en particulier en matière de risques émergents.
 
 <!-- p. 264 -->
-<!-- entete-page: 264 COUR DES COMPTES -->
 
 L’insuffisance des capacités d’analyse évoquée par la Cour est théorique. Le SCL recourt en effet à la sous-traitance lorsque l’investissement pour un traitement en interne ne serait pas efficient, et a conclu des partenariats avec d’autres laboratoires publics, notamment ceux de l’ANSES.
 
@@ -4851,7 +4731,6 @@ Au-delà de ces nécessaires clarifications, comme le souligne la Cour, différe
 La Cour estime, par ailleurs, que la fonction de pilotage doit être confortée au niveau régional et indique que le recours à l’interdépartementalité doit être encouragé. À cet égard, je souhaite que la DGCCRF s’inscrive pleinement dans les orientations données par le Premier Ministre dans sa circulaire du 24 juillet relative à l’organisation territoriale de l’État. La DGCCRF s’attachera ainsi à tirer profit de toutes les opportunités d’amélioration de la gestion des compétences rares ouvertes par la circulaire, notamment la mutualisation interdépartementale de celles-ci.
 
 <!-- p. 266 -->
-<!-- entete-page: 266 COUR DES COMPTES -->
 
 Recommandation n° 5 : associer davantage les professionnels au financement des contrôles sanitaires en améliorant le rendement des redevances sanitaires actuellement établies par le code général des impôts, qui pourraient être regroupées sous la forme d’une seule taxe sanitaire.
 
@@ -4910,7 +4789,6 @@ Dans le cadre d’une nouvelle enquête, la Cour a examiné la mise en œuvre de
 L’organisation de la filière du sang en France, restée quasiment inchangée depuis 2000, est confrontée aujourd’hui à des difficultés qui fragilisent son modèle économique (I). Des pistes pour assurer sa viabilité existent, mais nécessitent une action rapide et concertée des pouvoirs publics (II).
 
 <!-- p. 272 -->
-<!-- entete-page: 272 COUR DES COMPTES -->
 
 ### I - Une filière menacée, une pérennité incertaine
 
@@ -4945,7 +4823,6 @@ Le LFB a pour activité principale la fabrication de médicaments obtenus par fr
 [^244]: 244 À la suite d’un arrêt du Conseil d’État du 23 juillet 2014 qui a requalifié en médicament dérivé du sang le plasma sécurisé par solvant détergent, à la demande de la société Octapharma, ouvrant ainsi à la concurrence l’ensemble du marché des plasmas cédés à des fins thérapeutiques. La société Octapharma est aujourd’hui l’unique concurrent de l’EFS sur le marché français. 245 Source : rapport d’activité 2017. 246 Dont environ 10 % relatifs aux activités hors monopole. 247 Au 1er janvier 2018, le périmètre des établissements régionaux a été aligné sur les nouvelles régions administratives. 248 Article L. 5124-14 du code de la santé publique.
 
 <!-- p. 274 -->
-<!-- entete-page: 274 COUR DES COMPTES -->
 
 ###### Le fractionnement du plasma
 
@@ -4982,7 +4859,6 @@ L’INTS exerce des activités de recherche au sein d’unités mixtes associant
 [^249]: 249 Comme Haema racheté par le groupe Grifols en mars 2018.
 
 <!-- p. 276 -->
-<!-- entete-page: 276 COUR DES COMPTES -->
 
 L’INTS emploie près de deux cents collaborateurs, dont seulement deux tiers sont des salariés directs. Principalement financé par une dotation de l’assurance maladie, qui représente 65 % de ses recettes, il dispose d’un budget annuel de fonctionnement d’environ 14 M€.
 
@@ -5017,7 +4893,6 @@ Pour autant, le chiffre d’affaires de l’établissement est resté stable, gr
 [^250]: 250 Chirurgie moins invasive, baisse des prescriptions de produits sanguins en obstétrique et pour les personnes âgées.
 
 <!-- p. 278 -->
-<!-- entete-page: 278 COUR DES COMPTES -->
 
 Les efforts de maîtrise des dépenses d’approvisionnement déployés par l’EFS au cours de ces dernières années n’ont pas suffi à compenser le dynamisme de ses dépenses de personnel252 lié notamment au recours croissant à du personnel intérimaire. En raison de coûts de production non couverts par les tarifs administrés, plusieurs segments d’activité sont déficitaires, comme le prélèvement du plasma par aphérèse vendu au LFB et les activités hors monopole253.
 
@@ -5056,7 +4931,6 @@ L’année 2017 et le premier semestre 2018 ont été marqués par une forte bai
 [^256]: 256 Les médicaments dérivés du sang sont soumis à une procédure spécifique de libération des lots, qui consiste en une revue complète par l’ANSM du processus de fabrication du lot et en un contrôle de sa qualité virale. Si le résultat du contrôle est conforme, un certificat de libération est émis permettant ainsi la commercialisation du lot dans l’ensemble des États membres de l’Union européenne.
 
 <!-- p. 280 -->
-<!-- entete-page: 280 COUR DES COMPTES -->
 
 b) La responsabilité de l’État actionnaire dans les choix stratégiques
 
@@ -5093,7 +4967,6 @@ Les bonnes pratiques européennes applicables à l’EFS ont été modifiées pa
 [^260]: 260 À la suite de l’arrêt du Conseil d’État du 23 juillet 2014 précité. 261 Les marchés passés avec les hôpitaux ont des durées courtes, comprises entre un et deux ans. 262 En Allemagne, tous les PSL sont considérés comme des médicaments et sont soumis à la double réglementation des produits sanguins et des médicaments. 263 Directive UE 2016/1214.
 
 <!-- p. 282 -->
-<!-- entete-page: 282 COUR DES COMPTES -->
 
 Bien qu’ayant participé à son élaboration, l’EFS a tardé à prendre la mesure de ce changement et doit encore déployer un plan d’action qui devrait s’étendre jusqu’à 2022, dont le coût reste à évaluer.
 
@@ -5128,7 +5001,6 @@ L’EFS a commencé à déployer en 2018 un outil de gestion des temps de travai
 Un pilotage plus affirmé par la direction de l’EFS est également nécessaire pour améliorer l’efficience de la collecte (élaboration d’indicateurs nationaux de performance des équipes de prélèvement, mise en place d’une comptabilité analytique par centre fixe de collecte, formalisation de procédures par métier opposables aux établissements régionaux…). L’homogénéisation des pratiques est enfin indispensable en vue de la mise en place à venir des nouvelles bonnes pratiques européennes.
 
 <!-- p. 284 -->
-<!-- entete-page: 284 COUR DES COMPTES -->
 
 ##### 2 - Assurer la transformation numérique et l’automatisation des processus
 
@@ -5173,7 +5045,6 @@ Enfin le recentrage des activités de recherche de l’EFS sur son cœur de mét
 [^268]: 268 Manipulations effectuées dans des chambres froides pouvant aller de -30 degrés à 4 degrés.
 
 <!-- p. 286 -->
-<!-- entete-page: 286 COUR DES COMPTES -->
 
 ##### 4 - Alléger les contraintes pesant sur la qualification des personnels de collecte
 
@@ -5210,7 +5081,6 @@ L’INTS joue un rôle reconnu en matière de formation et de recherche dans le 
 [^270]: 270 Qui communiquent encore par fax.
 
 <!-- p. 288 -->
-<!-- entete-page: 288 COUR DES COMPTES -->
 
 Comme le recommande le rapport récent de l’IGAENR272, dans le cadre de la fusion des universités Paris-Descartes et Paris-Diderot au 1er janvier 2019, pourrait être créé un pôle hospitalo-universitaire de recherche, d’expertise et de formation sur la transfusion sanguine.
 
@@ -5245,7 +5115,6 @@ Aux termes de la directive « sang » de 2002277, « les États membres prennent
 [^275]: 275 D’après la comptabilité analytique de l’EFS, le coût de prélèvement par aphérèse serait en 2017 de l’ordre de 190 €/l pour un prix de cession au LFB de 105 €/l, proche du prix de marché européen du plasma d’aphérèse – estimé entre 105 € et 112 €/l –, tandis que le coût de prélèvement du plasma issu de sang total serait de l’ordre de 72 €/l, pour un prix de cession au LFB de 71 €/l, et un prix de cession estimé en Europe entre 95 € et 107 €/l. 276 Principes sur le don et la gestion du sang, de ses constituants et des autres produits médicaux d’origine humaine, OMS, rapport du secrétariat, 70ème assemblée générale, 3 avril 2017. 277 Article 20 de la directive 2002/98/CE.
 
 <!-- p. 290 -->
-<!-- entete-page: 290 COUR DES COMPTES -->
 
 En Italie, un salarié a la faculté de ne pas se rendre à son travail le
 
@@ -5290,7 +5159,6 @@ La Cour formule ainsi les recommandations suivantes :
 [^280]: 280 Article 190 de la loi n° 2015-990 du 6 août 2015 pour la croissance, l'activité et l'égalité des chances économiques.
 
 <!-- p. 292 -->
-<!-- entete-page: 292 COUR DES COMPTES -->
 
 - (EFS, DGS) placer la transformation numérique et l’automatisation des processus de production de l’EFS au cœur du prochain COP 2019-2022 ;
 
@@ -5327,7 +5195,6 @@ La Cour formule ainsi les recommandations suivantes :
 <!-- /tableau -->
 
 <!-- p. 294 -->
-<!-- entete-page: 294 COUR DES COMPTES -->
 
 ###### RÉPONSE DE LA MINISTRE DES SOLIDARITÉS ET DE LA SANTÉ
 
@@ -5374,7 +5241,6 @@ L’impact pour l’EFS est une perte de 76,5 M€ par an : 52,6 M€ liés à u
 La décision relative à la fiscalité des produits sanguins labiles en droit fiscal français est applicable dès le 1er janvier 2019.
 
 <!-- p. 296 -->
-<!-- entete-page: 296 COUR DES COMPTES -->
 
 Il a été décidé que l’État compensera l’EFS à hauteur de 40 M€ pour 2019. Cette compensation prendra la forme d’une dotation de l’Assurance maladie qui sera ensuite compensée par une modification de la clef de TVA État/sécurité sociale du même montant, régularisée dans la loi de financement de la sécurité sociale pour 2020 (partie rectificative). Cette dotation exceptionnelle ne concernera que l’année 2019 : l’EFS devra avoir élaboré et mis en œuvre les actions d’efficience adéquates afin de pouvoir équilibrer ses comptes pour les années ultérieures, sans report de charge vers les hôpitaux. Le plan pluriannuel d’actions d’amélioration de l’efficience, en cours de mise en œuvre, doit être renforcé pour faire face au choc fiscal.
 
@@ -5415,7 +5281,6 @@ Une ouverture du capital du LFB à un ou des acteur(s) privé(s) est nécessaire
 L’ouverture du capital doit aussi s’accompagner de la définition d’une stratégie de développement. Le LFB doit prioriser ses investissements pour retrouver une capacité de production de MDS, et non se diversifier. Le LFB ne devrait développer de la recherche que sur son portefeuille actuel de produits. La poursuite de la recherche sur les médicaments de thérapie innovante doit être interrogée. Le LFB pourrait l’abandonner, à tout le moins créer des alliances sur des projets de développement. C’est dans ce cadre que le LFB a récemment cédé sa filiale CELLforCURE, spécialisée dans les thérapies cellulaires et géniques. Le Ministre de l’économie et des finances ainsi que le Vice-président du Conseil national de l’industrie viennent de lancer une mission sur la bioproduction en France. Si cette mission est plus vaste que le seul secteur de la santé, elle n’en est pas moins importante pour ce secteur. C’est l’occasion de délivrer une vision de l’avenir et, sans doute de réviser certaines stratégies. Lors du dernier Conseil stratégique des industries de santé, l’une des critiques visibles sur la bioproduction en France était sa faiblesse et l’éclatement des moyens publics déployés. Le LFB doit pour opérer ses choix s’inscrire dans ce cadre.
 
 <!-- p. 298 -->
-<!-- entete-page: 298 COUR DES COMPTES -->
 
 ###### 5. Conformément aux décisions du Premier Ministre, la DGS a lancé et pilote un plan de transformation de l’INTS, en lien avec les parties prenantes.
 
@@ -5452,7 +5317,6 @@ En ce qui concerne l’EFS, nous souhaitons attirer votre attention sur plusieur
 Tout d’abord, la modernisation, que vous soutenez, du cadre d’activité de l’EFS, fragilisé par un résultat d’exploitation structurellement déficitaire ainsi que par l’alignement du régime fiscal de TVA sur la réglementation européenne, doit nécessairement s’accompagner d’une trajectoire pluriannuelle d’efficience sur la durée du prochain contrat d’objectif et de performance (COP) ainsi que d’une réflexion concernant le modèle économique de la structure. Le prochain COP 2019-2023 fournit l’occasion, tout comme le projet de budget 2019, de mettre en place des mesures d’efficience, de réorganisation et de transformation numérique de l’établissement.
 
 <!-- p. 300 -->
-<!-- entete-page: 300 COUR DES COMPTES -->
 
 Cela passe en particulier par l’amélioration de la performance des activités transfusionnelles, support et administratives. Ainsi, le simple alignement des coûts sur la région métropolitaine la plus performante révèle un gisement d’économies de 79 M€ pour les activités transfusionnelles et de 22,7 M€ pour les fonctions support et administratives. Un changement d’organisation et l’utilisation plus grande du numérique doivent être mis en œuvre. La masse salariale de l’EFS doit par ailleurs faire l’objet d’un pilotage renforcé qui pourrait s’accompagner dans le cadre du prochain COP d’une cible d’emplois et d’évolution de la masse salariale.
 
@@ -5483,7 +5347,6 @@ En revanche, nous ne partageons pas certaines des critiques formulées par la Co
 -S’agissant de la prise en compte insuffisante des risques industriels et technologiques, l’État actionnaire a alors suivi les orientations proposées par le management du LFB en concertation avec les services de l’État disposant d’une expertise spécifique sur ces sujets et en s’appuyant par ailleurs sur des expertises externes.
 
 <!-- p. 302 -->
-<!-- entete-page: 302 COUR DES COMPTES -->
 
 -S’agissant de la pertinence du rôle de l’État comme actionnaire à 100 % d’une entreprise assumant le risque de développement de produits de biotechnologies, et de la recommandation de la Cour sur le désengagement total ou partiel de ces activités de biotechnologies, la Cour ne semble pas prendre en compte les synergies de ces activités avec les produits plasmatiques et le fait que le LFB peut valoriser certains des investissements déjà faits en la matière : la nouvelle stratégie du LFB doit en revanche être beaucoup plus ciblée, à la fois en termes géographiques et en termes de produits, en assurant en particulier une complémentarité forte avec son cœur de métier.
 
@@ -5512,7 +5375,6 @@ Compte tenu de la future organisation des activités de l’INTS, et en accord a
 La Cnam suit avec attention la mise en œuvre en cours de définition de ces orientations dont le pilotage est assuré par la Direction générale de la santé.
 
 <!-- p. 304 -->
-<!-- entete-page: 304 COUR DES COMPTES -->
 
 ###### RÉPONSE DU PRÉSIDENT DE L’ÉTABLISSEMENT FRANÇAIS DU SANG (EFS)
 
@@ -5549,7 +5411,6 @@ Concernant enfin les considérations du point II-B-2 visant à « Pérenniser le
 Il est mentionné que le fonctionnement interfacé mais non informatisé du CNRGS et de l’EFS autour des activités de la BNSPR génère des risques d’erreurs. L’INTS convient qu’une optimisation d’échanges informatiques des données immuno-hématologiques optimiserait les flux et sécuriseraient cette interface mais tient à souligner qu’aucune erreur n’a été rapportée ni à l’institut ni à l’ANSM par l’opérateur EFS et que l’EFS n’a jamais diligenté de mission spécifique sur ce sujet, ce qu’il eût dû faire si cette interface avait été identifiée comme critique dans la cartographie des risques de l’établissement.
 
 <!-- p. 306 -->
-<!-- entete-page: 306 COUR DES COMPTES -->
 
 La totale gestion des sangs rares par l’EFS induirait aussi ipso facto une centralisation des expertises (disparition d’une expertise nationale indépendante).
 
@@ -5580,7 +5441,6 @@ Membre du service public de l’emploi et opérateur de l’État, l’Afpa exer
 Avec une moyenne de 145 000 stagiaires accueillis chaque année, un effectif de 8 227 équivalents temps plein en 2017 tous statuts confondus, et un chiffre d’affaires annuel d’environ 700 M€ qui représente 5 % de celui de son secteur économique, l’Afpa est un organisme de formation professionnelle de premier rang281.
 
 <!-- p. 308 -->
-<!-- entete-page: 308 COUR DES COMPTES -->
 
 Dans son rapport sur l’Afpa remis au Sénat en décembre 2013 en application de l’article 58-2° de la loi organique relative aux lois de finances282, la Cour avait relevé des perspectives financières défavorables, trouvant leur origine dans l’inadaptation de l’Afpa à un contexte bouleversé à partir de 2009. Ce dernier avait été, en effet, marqué par la décentralisation de la commande publique283 et l’entrée dans le champ concurrentiel de la formation professionnelle, à la suite d’un avis rendu en juin 2008 par le Conseil de la concurrence.
 
@@ -5611,7 +5471,6 @@ L’offre de services de l’Afpa a connu d’importantes évolutions avec la mi
 [^284]: 284 L’Afpa, au nom du ministère du travail, organise des sessions d’examens afin de délivrer des certifications professionnelles (ou titres professionnels) attestant que leurs titulaires maîtrisent les compétences permettant l’exercice d’un métier. 285 Cour des comptes, Communication à la commission des finances, de l’économie générale et du contrôle budgétaire de l’Assemblée nationale, la formation des demandeurs d’emploi, juillet 2018, 183 p., disponible sur www.ccomptes.fr.
 
 <!-- p. 310 -->
-<!-- entete-page: 310 COUR DES COMPTES -->
 
 Enfin, l’Afpa joue un rôle important dans la formation des moins qualifiés. En 2017, 66,2 % de ses stagiaires ont accédé à une formation correspondant à un premier niveau de qualification et 31,5 % des stagiaires de moins de 26 ans sont entrés en formation à l’Afpa sans détenir de qualification préalable. Récemment l’Afpa a développé de nouvelles offres de services, notamment en direction des jeunes en quête de projet professionnel, mais aussi des réfugiés.
 
@@ -5658,7 +5517,6 @@ Deux tiers de cette réduction s’expliquent par la diminution du chiffre d’a
 [^287]: 287 Marchés publics, services économiques d’intérêt général, subventions ponctuelles pour financer les activités d’hébergement et de restauration.
 
 <!-- p. 312 -->
-<!-- entete-page: 312 COUR DES COMPTES -->
 
 ###### Graphique n° 1 : recettes d’exploitation de l’Afpa issues de la commande régionale et chiffre d’affaires total (en M€)
 
@@ -5718,7 +5576,6 @@ En outre, l’État a comblé, à plusieurs reprises, le déficit de trésorerie
 Ainsi, le versement en 2016 d’une subvention exceptionnelle de 50 M€, dont l’objet était d’accompagner la transformation de l’Afpa en EPIC, a nécessité une réquisition du contrôleur budgétaire et comptable ministériel, car ces crédits ne s’inscrivaient pas dans le cadre du financement du programme d’activités de service public prévu en loi de finances. De plus, des interrogations se posent sur la compatibilité de ces aides récurrentes avec le droit de la concurrence.
 
 <!-- p. 314 -->
-<!-- entete-page: 314 COUR DES COMPTES -->
 
 ### II - Un pilotage déficient et une gestion défaillante
 
@@ -5770,7 +5627,6 @@ La double implantation du siège de l’Afpa a pris fin en septembre 2016. Les e
 [^291]: 291 Audit réalisé par l’inspection générale des affaires sociales (IGAS) et l’inspection générale des finances (IGF), septembre 2017.
 
 <!-- p. 316 -->
-<!-- entete-page: 316 COUR DES COMPTES -->
 
 Le coût des loyers (hors taxes et hors charges) de la Tour T9 est de
 
@@ -5817,7 +5673,6 @@ Entre fin 2015 et fin 2016, le surplus d’activité suscité par les commandes 
 [^292]: 292 En équivalents temps plein. 293 Ce plan s’est inscrit dans le plan d’urgence pour l’emploi annoncé par le Président de la République le 18 janvier 2016. Il a été prolongé en 2017 pour un volume complémentaire de 180 000 formations. À ce sujet, voir la communication de la Cour à la commission des finances, de l’économie générale et du contrôle budgétaire de l’Assemblée nationale sur la formation des demandeurs d’emploi, en juillet 2018, disponible sur www.ccomptes.fr. 294 Audit réalisé par l’inspection générale des affaires sociales (IGAS) et l’inspection générale des finances (IGF).
 
 <!-- p. 318 -->
-<!-- entete-page: 318 COUR DES COMPTES -->
 
 Ce surplus de dépenses s’explique par une diminution des effectifs
 
@@ -5856,7 +5711,6 @@ Une procédure informelle de pré-notification a été engagée par les autorit�
 [^295]: 295 Code du commerce, articles L.631-2 et L.640-2.
 
 <!-- p. 320 -->
-<!-- entete-page: 320 COUR DES COMPTES -->
 
 En 2016, la Cour soulignait que « la transformation de l’Afpa en EPIC n’est pas de nature à résoudre les difficultés financières auxquelles cet organisme est confronté depuis plusieurs années, à défaut d’une véritable réflexion sur son modèle économique »296.
 
@@ -5925,7 +5779,6 @@ Or, dans la situation actuelle, il n’existe aucune perspective de croissance s
 [^299]: 299 Malgré la prolongation du plan « 500 000 », les ressources en provenance des régions ont encore diminué de 20 M€ en 2017.
 
 <!-- p. 322 -->
-<!-- entete-page: 322 COUR DES COMPTES -->
 
 Ainsi, l’activité de formation des salariés des entreprises dégage-t-elle un chiffre d’affaires deux fois inférieur à celui des régions et qui a diminué de 13,6 % depuis 2013. Si des efforts ont été déployés par l’Afpa pour mieux répondre aux besoins des entreprises, notamment en leur proposant des formations de plus courte durée, les perspectives de développement restent étroites dans ce domaine.
 
@@ -5960,7 +5813,6 @@ L’Afpa mise sur 600 départs à la retraite d’ici 2020 qui ne seraient pas r
 [^303]: 303 Dont 13 sites principaux sur les 112 existants à ce jour et 25 implantations secondaires appelées centres associés sur les 94 existants à ce jour.
 
 <!-- p. 324 -->
-<!-- entete-page: 324 COUR DES COMPTES -->
 
 ###### Graphique n° 4 : pyramide des âges à fin 2017
 
@@ -6029,7 +5881,6 @@ Ce dispositif consiste à définir la stratégie de l’Afpa en fonction des att
 Enfin, si les dettes sociales et fiscales ont fait l’objet d’un plan d’étalement, il reste à traiter la dette patrimoniale créée par le non-paiement des titres d’occupation du domaine public par l’association jusqu’à sa transformation statutaire et à la dévolution du patrimoine de l’État le 1er janvier 2017.
 
 <!-- p. 326 -->
-<!-- entete-page: 326 COUR DES COMPTES -->
 
 ###### __________CONCLUSION ET RECOMMANDATIONS ___________
 
@@ -6062,7 +5913,6 @@ Aussi, une restructuration de grande ampleur, à mener sans délai, est-elle ind
 <!-- /tableau -->
 
 <!-- p. 328 -->
-<!-- entete-page: 328 COUR DES COMPTES -->
 
 ###### RÉPONSE DU MINISTRE DE L’ACTION ET DES COMPTES PUBLICS
 
@@ -6093,7 +5943,6 @@ Cette situation de grande difficulté ne peut être maintenue durablement puisqu
 Pour répondre à ces enjeux, l’AFPA doit se réinventer dans un contexte de profonde mutation du secteur de la formation professionnelle ; les orientations stratégiques votées par son conseil d’administration le 4 avril 2018 ont permis de poser un cadre de nature à sauvegarder sa compétitivité et à assurer sa pérennité. J’en rappelle ci-après les principaux éléments :
 
 <!-- p. 330 -->
-<!-- entete-page: 330 COUR DES COMPTES -->
 
 - S’appuyer sur sa mission d’utilité sociale pour accompagner les politiques publiques d’inclusion sociale et d’émancipation par le travail : ainsi que le recommande la Cour, l’AFPA se recentre sur sa mission de formation et d’accompagnement des actifs fragiles vulnérabilisés par l’absence de compétences qualifiées, qu’ils soient demandeurs d’emploi ou salariés faiblement qualifiés.
 
@@ -6142,7 +5991,6 @@ Dans ce contexte, la commune s’est appuyée sur le rapport de la chambre régi
 La persistance durable de défaillances dans la gestion des ressources humaines de Bobigny (I) rend impérieuse, conformément aux recommandations de la chambre régionale des comptes, la mise en œuvre de mesures correctives structurelles (II). 305 Cour des comptes, Rapport sur la situation financière et la gestion des collectivités territoriales et de leurs établissements publics. La Documentation française, octobre 2017, 510 p., disponible sur www.ccomptes.fr.
 
 <!-- p. 334 -->
-<!-- entete-page: 334 COUR DES COMPTES -->
 
 ### I - Une gestion des ressources humaines durablement défaillante
 
@@ -6185,7 +6033,6 @@ La commune de Bobigny n’a jamais tenu compte de la manière de servir de ses a
 Mis en place pour l’essentiel entre 1991 et 2004, le régime indemnitaire n’a guère évolué depuis. Plutôt que de le réformer en profondeur, la commune a parfois dévoyé certains dispositifs, comme les indemnités horaires pour travaux supplémentaires, les astreintes ou la nouvelle bonification indiciaire, afin d’attribuer des compléments de rémunération. La prime annuelle servie à ses agents reste versée sans base juridique valide.
 
 <!-- p. 336 -->
-<!-- entete-page: 336 COUR DES COMPTES -->
 
 En matière de rémunération, la commune s’est concentrée sur la transposition de réformes nationales telles que la réforme « parcours professionnels, carrières et rémunérations » (PPCR).
 
@@ -6228,7 +6075,6 @@ Le droit applicable aux agents contractuels n’est pas respecté, qu’il s’a
 [^307]: 307 Il est réservé aux cas particuliers énumérés à l’article 3 de la loi n° 84-53 du 26 janvier 1984 portant dispositions statutaires relatives à la fonction publique territoriale.
 
 <!-- p. 338 -->
-<!-- entete-page: 338 COUR DES COMPTES -->
 
 Les irrégularités ont pu prendre la forme d’un cumul d’activités de certains agents au titre de la commune et de ses satellites. Ainsi, au cours de la période 2011-2014, trois agents communaux, dont deux cadres, ont été parallèlement salariés par la société d’économie mixte communale, la SEMECO. Parmi ceux-ci figuraient l’ancien directeur général de la société et son successeur pressenti. Plus récemment, un directeur général cumulait son emploi dans la commune avec des fonctions rémunérées auprès du centre communal d’action sociale.
 
@@ -6265,7 +6111,6 @@ Une part de cet écart s’explique par la forte demande de services induite par
 [^308]: 308 Source : direction générale des finances publiques, strate des communes de 50 000 à 99 999 habitants. Un écart du même ordre était constaté, en 2002, avec les communes de la strate de 20 000 à 49 999 habitants, qui s’est creusé jusqu’en 2015. La commune a changé de strate en 2016.
 
 <!-- p. 340 -->
-<!-- entete-page: 340 COUR DES COMPTES -->
 
 Ainsi, afin de compenser l’important déficit en soins de premier recours309, la commune intervient dans le domaine de la santé. Les actions de prévention et la gestion du centre de santé, qui réalise 100 000 actes par an et emploie près de 40 médecins et 10 infirmiers et manipulateurs radio, expliquent 9,3 % des dépenses de personnel de la commune. Cependant, la gestion de centres de santé se retrouve dans de nombreuses communes franciliennes confrontées à des difficultés similaires.
 
@@ -6302,7 +6147,6 @@ Toutefois, pour dégager de telles recettes, la commune a fortement mobilisé so
 [^310]: 310 Source : direction générale des collectivités locales (DGCL), en équivalent temps plein travaillés, en 2016.
 
 <!-- p. 342 -->
-<!-- entete-page: 342 COUR DES COMPTES -->
 
 Par la suite, alors que les recettes de fonctionnement se stabilisaient, la masse salariale a continué d’augmenter au rythme moyen de 1,7 % par an. Son poids dans les dépenses de fonctionnement est passé de 48,5 % en 2007 à 64,2 % en 2016, rigidifiant le budget communal.
 
@@ -6341,7 +6185,6 @@ Le contrôle mené par la chambre régionale en 2017 a permis de réaliser un di
 [^312]: 312 Sur les 26 adressées à la commune.
 
 <!-- p. 344 -->
-<!-- entete-page: 344 COUR DES COMPTES -->
 
 ###### Schéma n° 1 : synthèse des rappels aux droits et recommandations formulées dans le rapport de 2018
 
@@ -6391,7 +6234,6 @@ Au regard de l’ampleur des dysfonctionnements mis en lumière par le dernier c
 <!-- /tableau -->
 
 <!-- p. 348 -->
-<!-- entete-page: 348 COUR DES COMPTES -->
 
 ###### RÉPONSE DU MINISTRE DE L’ACTION ET DES COMPTES PUBLICS
 
@@ -6442,7 +6284,6 @@ Il eût par exemple été éclairant de mettre en relation le chiffre relatif à
 31,1 % à l’échelle nationale, une proportion de 40,1 % des ménages imposés contre 58,1 % à l’échelle nationale ;
 
 <!-- p. 350 -->
-<!-- entete-page: 350 COUR DES COMPTES -->
 
 - une proportion de 27,2 % de ménages bénéficiaires des minimas sociaux contre 13,6 % à l’échelle nationale ;
 
@@ -6477,7 +6318,6 @@ De même, « des irrégularités dans les cumuls d’activités d’agents commu
 Il est en outre conforme aux faits que la masse salariale des agents de la commune de Bobigny a effectivement augmenté de 54,9 % depuis 2002 pour s'établir, en 2017, à 57,55 M€, avec une progression particulièrement soutenue entre 2002 et 2007, au rythme moyen de 4,2 % par an, au prix de hausses significatives des taux de la fiscalité locale, avec une augmentation du produit fiscal par habitant de 39,0 %, soit un rythme plus de deux fois supérieur à la moyenne départementale (17,7 %). Elle a globalement cru de 2004 à 2013 de 3,3 % en moyenne, contre 2,3 % depuis 2014.
 
 <!-- p. 352 -->
-<!-- entete-page: 352 COUR DES COMPTES -->
 
 ##### Des évolutions importantes depuis 2018
 
@@ -6504,7 +6344,6 @@ La ville est dotée d’un organigramme global et par direction à jour, prenant
 La ville a adopté un règlement intérieur, présenté en comité technique le 21 juin et approuvé en conseil municipal le 26 juin 2018. Il réduit les dérogations non règlementaires au temps de travail. Si la ville reste néanmoins en contravention sur plusieurs points avec la durée règlementaire du temps de travail, dans un contexte où les agents rendent à Bobigny un service public de qualité dans un contexte plus dur qu’ailleurs, et qu’un dialogue à ce sujet doit être poursuivi, présenter l’attribution d’heures éparses comme « un manque à gagner estimé à 3 M€, soit 63 agents décomptés en équivalent temps plein », participe d’un raisonnement qui agrège les temps de travail de l’ingénieur avec celui de l’agent technique ou de l’agent d'accueil.
 
 <!-- p. 354 -->
-<!-- entete-page: 354 COUR DES COMPTES -->
 
 En outre, à partir des enseignements des limites du logiciel implanté en 2011, aujourd’hui obsolète, et de son suivi, un groupe projet a engagé depuis mars 2018 une démarche transversale aux fins de déployer, à partir de janvier 2019, un dispositif complet de suivi du temps de travail et des absences, avec en outre contrôle d’accès et carte professionnelle, pour l’ensemble du personnel communal et sur la totalité des sites. De plus, relativement à la question du niveau d’absentéisme, la ville a engagé un travail de fond autour d’une démarche de bien-être au travail et de prévention des risques psycho-sociaux, qui va par ailleurs déboucher sur la finalisation début 2019 du document unique, aujourd’hui manquant. Il s’agit d'une démarche de long terme, qui portera ses fruits dans la durée, dans un contexte particulièrement dur, où l’absentéisme des agents de l’État est, là encore, nettement supérieur aux moyennes nationales.
 
@@ -6555,7 +6394,6 @@ Cette politique n’était cependant pas laxiste.
 Comme la Cour l’indique, j’ai mis en place, en 2011, un système de badgeuses, permettant de contrôler les horaires des agents et de connaître les heures supplémentaires effectuées.
 
 <!-- p. 356 -->
-<!-- entete-page: 356 COUR DES COMPTES -->
 
 Sept ans plus tard, moins d’un agent sur sept « badge », ce qui peut autoriser des abus que j’avais voulu combattre, la Cour estimant à 3 millions d’euros le surcoût généré par l’abandon des contrôles que j’avais mis en place.
 
@@ -6614,7 +6452,6 @@ Ce cumul d’emplois mérite d’être resitué dans son contexte :
 En octobre 2011, il m'est apparu que la directrice de la SEMECO gérait cette société de manière très anormale. Les premiers éléments portés à ma connaissance m'ont conduit à procéder à son licenciement immédiat et à porter plainte pour des faits qui établissaient un enrichissement personnel illicite.
 
 <!-- p. 358 -->
-<!-- entete-page: 358 COUR DES COMPTES -->
 
 Je ne pouvais tolérer qu'une société créée pour être au service des habitants de la ville puisse être détournée à des fins personnelles. J'ai donc considéré indispensable de repenser en totalité l'organisation et la gestion de la SEMECO.
 
@@ -6657,7 +6494,6 @@ En l’espèce, Madame le Maire de la commune de Bobigny alors en exercice a ét
 « Chers collègues, je tiens à vous dire quelques mots concernant une affaire grave au sujet de la SEMECO. Il s’agit de questions engendrées par une gestion pour le moins aventureuse de la société d'économie mixte dont la Ville est actionnaire majoritaire.
 
 <!-- p. 360 -->
-<!-- entete-page: 360 COUR DES COMPTES -->
 
 Inquiète des difficultés de travailler ensemble avec les services de la Ville et alertée par une lettre anonyme très argumentée, j'ai demandé que des contrôles soient effectués au sein de la société, avec l'accord du Président et des membres du conseil d’administration.
 
@@ -6694,7 +6530,6 @@ La Cour s’adresse principalement aux secrétaires généraux des ministères, 
 Les recommandations concernées par le suivi 2018, au nombre de 1 571, sont celles qui ont été formulées dans les communications définitives rendues publiques entre le 1er mars 2015 et le 28 février 2018, le rapport public 2018 étant inclus.
 
 <!-- p. 362 -->
-<!-- entete-page: 362 COUR DES COMPTES -->
 
 ### I - L’évolution de l’indicateur de suivi
 
@@ -6737,7 +6572,6 @@ Après une augmentation significative du nombre de recommandations formulées et
 L’indicateur de suivi des recommandations connaît, lui aussi, une légère baisse en 2018 : 72,4 % des recommandations sont totalement ou partiellement mises en œuvre (72,7 % en 2017) ; il reste en revanche supérieur au niveau constaté en 2016 (72 %). Ainsi, sur 1 571 recommandations suivies en 2018, 1 138 ont été partiellement ou totalement mises en œuvre.
 
 <!-- p. 364 -->
-<!-- entete-page: 364 COUR DES COMPTES -->
 
 <!-- tableau id=p364-t193 pages=364 -->
 - **Titre** : Tableau n° 2 : cotation des recommandations suivies en 2018
@@ -6791,7 +6625,6 @@ Cette recommandation visait à clarifier les responsabilités respectives du RSI
 [^313]: 313 Cour des comptes, Rapport public thématique, Simplifier la collecte des prélèvements sociaux, juillet 2016, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 366 -->
-<!-- entete-page: 366 COUR DES COMPTES -->
 
 Dix ans après la création mal préparée du dispositif de l’ISU, les désordres qui affectent la collecte des prélèvements sociaux des travailleurs indépendants connaissent, en effet, une lente résorption. Chaque année, les rapports de certification des comptes du régime général de la sécurité sociale, établis par la Cour314, fournissent un inventaire détaillé de ces désordres qui, passé la rupture des fonctions normales du recouvrement en 2008, perdurent au détriment de la sécurité sociale, voire des cotisants eux-mêmes : volumes des appels de prélèvements correspondant à des taxations d’office (1,3 Md€ sur 20,2 Md€ en 2017, dont 0,5 Md€ pour les cotisants taxés d’office sur plusieurs années successives) et des créances correspondant à des taxations d’office non régularisées (4,5 Md€ sur 12,4 Md€ de créances au total fin 2017, dont 1,5 Md€ au titre de plusieurs années successives), modalités erronées de calcul d’une partie des taxations d’office en stock, créances dues par des cotisants dont l’adresse est inconnue (0,6 Md€ en 2017), blocage des actions automatisées de recouvrement amiable et forcé d’une partie des créances, etc.
 
@@ -6826,7 +6659,6 @@ La Cour recommandait de ne plus admettre de nouveau dossier, à compter de la cl
 [^316]: 316 Cour des comptes, Rapport public thématique : Les régularisations d’avoirs à l’étranger gérées par le service de traitement des déclarations rectificatives (STDR), novembre 2017, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 368 -->
-<!-- entete-page: 368 COUR DES COMPTES -->
 
 La Cour recommandait ensuite de prévoir, corrélativement, un schéma de mise en extinction du STDR, en tenant compte de sa charge résiduelle de travail. L’administration a confirmé ne plus admettre de nouveaux dossiers depuis le 1er janvier 2018 ; le stock de 7 500 dossiers, restant à traiter, a été réparti entre le service central et les pôles de régularisation déconcentrés.
 
@@ -6863,7 +6695,6 @@ Les onze recommandations, qui en découlaient, ont suscité l’élaboration d�
 [^318]: 318 Cour des comptes, Enquête demandée par le Comité d’évaluation et de contrôle des politiques publiques de l’Assemblée nationale, L’éducation nationale : organiser son évaluation pour améliorer sa performance, décembre 2017, La Documentation française, 111 p., disponible sur www.ccomptes.fr.
 
 <!-- p. 370 -->
-<!-- entete-page: 370 COUR DES COMPTES -->
 
 ##### 2 - L’efficacité des politiques publiques
 
@@ -6902,7 +6733,6 @@ Les quatre autres recommandations totalement mises en œuvre revêtent un caract
 [^320]: 320 Cour des comptes, Rapport public thématique : Les réseaux fixes de haut et très haut débit : un premier bilan, janvier 2017, La Documentation française, 196 p., disponible sur www.ccomptes.fr
 
 <!-- p. 372 -->
-<!-- entete-page: 372 COUR DES COMPTES -->
 
 - Prévoir une audition des opérateurs privés par les membres du comité national de concertation France très haut débit, ayant une fonction de forum de tous les acteurs du déploiement du très haut débit en France : les opérateurs privés ont effectivement été auditionnés par le comité ;
 
@@ -6947,7 +6777,6 @@ Afin de desserrer la contrainte budgétaire, tout en préservant la qualité de 
 [^323]: 323 Cour des comptes, Enquête à la demande de la commission des finances du Sénat, L’enseignement français à l’étranger, octobre 2016, La Documentation française, 172 p., disponible sur www.ccomptes.fr.
 
 <!-- p. 374 -->
-<!-- entete-page: 374 COUR DES COMPTES -->
 
 Dans les deux cas, ces recommandations peuvent être considérées comme mises en œuvre. En effet, pour les résidents recrutés à compter du 1er janvier 2019, une clause de mobilité sera appliquée, conformément à la note de service du ministère de l’Éducation nationale du 13 septembre 2018. Par ailleurs, les suppressions de postes engagées sur les années scolaires 2017 et 2018 ont davantage concerné les postes d'expatriés (13,2 % du nombre d’expatriés) que ceux des enseignants résidents (3,7 % du nombre de résidents). Ces suppressions visent ainsi à réduire la part des enseignants expatriés dans l’EFE, en raison de leur coût budgétaire plus élevé que pour les deux autres catégories d’enseignants dans le réseau, tandis que les clauses de mobilité visent à favoriser le maintien des enseignants résidents.
 
@@ -6980,7 +6809,6 @@ Dans le cadre notamment des groupements hospitaliers de territoire, pour ce qui 
 [^325]: 325 Ce qui est le cas des maternités des centres hospitaliers de Die (26), de Lourdes (65), d’Apt (84) et de Decazeville (12). Un centre périnatal de proximité assure des consultations pré et post-natales, des cours de préparation à la naissance ou de soins aux nouveau-nés, ainsi que des consultations de planification familiale. 326 Maternités des centres hospitaliers de Bourg Saint Maurice (73), de Saint Palais (64) et de Saint Afrique (12). 327 Maternités de la clinique Saint-Louis (34), du centre hospitalier d’Ussel (19) et de celui de Carhaix-Plouguer (29), lequel a fusionné avec le CHU de Brest. 328 Maternités des centres hospitaliers de Privas (07) et de Couserans (09) et de la polyclinique de Porto-Vecchio (2A).
 
 <!-- p. 376 -->
-<!-- entete-page: 376 COUR DES COMPTES -->
 
 Néanmoins, le nombre de maternités dérogeant au seuil de 300 accouchements annuels a parallèlement augmenté, sous l’effet de la baisse de la natalité329, amplifiée parfois par des phénomènes locaux de désaffection du public et des difficultés de recrutement de médecins330. En 2017, vingt maternités ont ainsi effectué moins de 300 accouchements, en ayant perdu 33 % de leur activité en moyenne. D’autres établissements, publics et privés, aujourd’hui situés à la lisière du seuil de 300 accouchements, risquent de voir leur activité s’inscrire prochainement en deçà de ce dernier, les parturientes s’orientant de plus en plus vers les maternités de niveau III, en principe réservées aux grossesses pathologiques, qui disposent d'un service de réanimation néonatale.
 
@@ -7013,7 +6841,6 @@ Sur la gouvernance, la Cour souhaitait que le conseil d’administration soit mi
 [^332]: 332 Cour des comptes, Rapport public thématique, France Télévisions, mieux gérer l’entreprise, accélérer les réformes, octobre 2016, 224 p., disponible sur www.ccomptes.fr.
 
 <!-- p. 378 -->
-<!-- entete-page: 378 COUR DES COMPTES -->
 
 Concernant les programmes, il s’agissait à la fois de revoir le cadre général de la production audiovisuelle et de réviser les procédures d’achats. France Télévisions a commencé une réflexion sur le retour sur investissement des œuvres qu’elle finance (1,2 M€ de droits sur 3 Mds € investis entre 2009 et 2017) et veut lancer le débat sur la notion de producteur indépendant, dans un contexte d’intégration verticale du secteur. Pour la déontologie des achats de programmes, des procédures ont été créées, dont l’application méritera une vérification. Une nouvelle stratégie d’audit a été définie, afin de réaménager sa filière de moyens internes de production.
 
@@ -7052,7 +6879,6 @@ Dans son insertion au rapport public annuel de 2018334, la Cour constatait que l
 [^334]: 334 Cour des comptes, Rapport public annuel 2018, Tome 1. Les activités privées de sécurité : une contribution croissante à la sécurité publique, une régulation insuffisante, p. 171-196. La Documentation française, février 2018, 624p., disponible sur www.ccomptes.fr.
 
 <!-- p. 380 -->
-<!-- entete-page: 380 COUR DES COMPTES -->
 
 Par ailleurs, observant que le conseil national des activités privées de sécurité (CNAPS) ne parvenait pas encore à moraliser et professionnaliser le secteur des activités privées de sécurité, les résultats obtenus n’étant pas à la hauteur des attentes, la Cour concluait à la nécessité pour l’État, à tout le moins, de renforcer sa place au sein du CNAPS, en vue d’un effort accentué de régulation.
 
@@ -7083,7 +6909,6 @@ En outre, plusieurs préalables techniques et juridiques au développement de la
 [^337]: 337 Signé le 14 juin 2018 et approuvé par arrêté ministériel du 1er août 2018. 338 Sous certaines exceptions au parcours coordonné générales (patient de moins de 16 ans, accès direct au médecin spécialiste pour certaines spécialités) ou propres à la téléconsultation (patients sans médecin traitant désigné ou dont le médecin traitant n’était pas disponible dans le délai compatible avec leur état de santé). 339 Sous réserve des exceptions spécifiques précitées.
 
 <!-- p. 382 -->
-<!-- entete-page: 382 COUR DES COMPTES -->
 
 En revanche, les périmètres, modalités et calendriers précis de mise en œuvre d’autres innovations restent à définir. Ainsi, la télésurveillance doit encore donner lieu à des expérimentations nationales, jusqu’en 2022 au plus tard, ce qui constitue une échéance tardive. Ces expérimentations, qui concernent des dispositifs médicaux connectés pour le suivi de pathologies chroniques (l’insuffisance cardiaque, l’apnée du sommeil) doivent apporter la preuve médicale et économique de ces outils afin de permettre, par la suite, leur évaluation par la Haute autorité de santé et leur tarification par le comité économique des produits de santé. De même, la prescription électronique par les médecins conserve, à ce stade, un caractère expérimental ; le plan « Ma Santé 2022 », annoncé par le Gouvernement en septembre 2018, prévoit sa généralisation en 2021-2022, selon des modalités restant à préciser.
 
@@ -7116,7 +6941,6 @@ Sans avoir pour objectif déclaré d’harmoniser les efforts contributifs entre
 [^342]: 342 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2015, chapitre IV Les cotisations sociales : une place prépondérante mais en déclin dans le financement de la sécurité sociale, une cohérence et une lisibilité à rétablir », p. 143-180, disponible sur www.ccomptes.fr. 343 Calculé comme le montant des cotisations sociales acquittées rapporté au montant de la rémunération nette.
 
 <!-- p. 384 -->
-<!-- entete-page: 384 COUR DES COMPTES -->
 
 Néanmoins, elles ont de facto réduit les écarts de profils de taux de cotisations maladie entre salariés et non-salariés, en généralisant notamment une progressivité des taux pour les rémunérations les plus faibles. Les efforts contributifs moyens de ces catégories d’assurés, pour le financement des prestations en nature de l’assurance maladie, ont ainsi été rapprochés, sans aller cependant jusqu’à l’harmonisation préconisée par la Cour.
 
@@ -7153,7 +6977,6 @@ En revanche, la recommandation préconisant de faire viser, par les commissaires
 [^346]: 346 Modifié par le règlement n° 2008-12 qui traite spécifiquement du compte d’emploi des ressources.
 
 <!-- p. 386 -->
-<!-- entete-page: 386 COUR DES COMPTES -->
 
 ##### 2 - L’efficacité des politiques publiques
 
@@ -7192,7 +7015,6 @@ Afin de donner une nouvelle impulsion à l’accompagnement des personnes attein
 [^348]: 348 Cour des comptes, Communication au Comité d’évaluation et de contrôle des politiques publiques de l’Assemblée nationale, Évaluation de la politique en direction des personnes présentant des troubles du spectre de l’autisme, décembre 2017, 170 p., disponible sur www.ccomptes.fr.
 
 <!-- p. 388 -->
-<!-- entete-page: 388 COUR DES COMPTES -->
 
 La « stratégie pour l’autisme au sein des troubles du neuro-développement pour la période 2018-2022 », annoncée par le Gouvernement en avril 2018, répond à plusieurs recommandations de la Cour. Il en va notamment ainsi des mesures visant à :
 
@@ -7235,7 +7057,6 @@ Le fonctionnement des conseils d’administration doit notamment être amélior�
 [^349]: 349 Cour des comptes, Rapport à la commission des finances du Sénat, L’autonomie financière des universités : une réforme à poursuivre, 30 septembre 2015, disponible sur www.ccomptes.fr.
 
 <!-- p. 390 -->
-<!-- entete-page: 390 COUR DES COMPTES -->
 
 Pour autant, les universités ne disposent pas de tous les leviers utiles, la Cour soulignant que les statuts des personnels sont encore trop nombreux et appelant à poursuivre le mouvement de simplification. Enfin, en matière immobilière, si la connaissance du patrimoine immobilier des universités s’est nettement améliorée, l’exercice de définition des orientations stratégiques et de programmation des opérations est resté largement virtuel, faute de maîtrise, par les établissements, de leurs conditions de financement à long terme et de valorisation des capacités d’ingénierie des directions de l’immobilier.
 
@@ -7272,7 +7093,6 @@ Toutefois, les deux autres recommandations sont toujours sans effet, plus de deu
 [^350]: 350 Cour de comptes, Référé, Le dispositif de remplacement des enseignants des premier et second degrés, décembre 2016, 6 p., disponible sur www.ccomptes.fr.
 
 <!-- p. 392 -->
-<!-- entete-page: 392 COUR DES COMPTES -->
 
 c) Les services déconcentrés de l’État
 
@@ -7307,7 +7127,6 @@ Enfin, le débat prend une résonnance particulière dans l’île du fait, d’
 [^353]: 353 Cour des comptes, Référé, La gestion de l’impôt et les régimes fiscaux dérogatoires en Corse, septembre 2016, La Documentation française, 8 p., disponible sur www.ccomptes.fr.
 
 <!-- p. 394 -->
-<!-- entete-page: 394 COUR DES COMPTES -->
 
 Les deux dernières recommandations ont fait l’objet d’une mise en œuvre incomplète pour la première, en cours pour la seconde :
 
@@ -7350,7 +7169,6 @@ La Cour avait notamment recommandé de confier la régulation de l’ensemble de
 [^355]: 355 Cour des comptes, Enquête demandée par le Comité d’évaluation et de contrôle des politiques publiques de l’Assemblée nationale, La régulation des jeux d’argent et de hasard, octobre 2016, 188 p., disponible sur www.ccomptes.fr.
 
 <!-- p. 396 -->
-<!-- entete-page: 396 COUR DES COMPTES -->
 
 Cette recommandation n’a pas été mise en œuvre, le ministère de l'intérieur étant très défavorable à ce qu’une autorité unique, qui plus est une autorité administrative indépendante, soit chargée de la régulation de l'ensemble du secteur des jeux d'argent et de hasard. Inévitablement, cet ensemble intégrerait la police administrative des casinos et des cercles de jeux, ressortant d'un bloc traditionnel de compétence du ministère de l'intérieur en raison des spécificités de ce secteur. Le ministère défend, en lieu et place, une coordination interministérielle renforcée, s'appuyant sur une structure permanente.
 
@@ -7389,7 +7207,6 @@ Ni l’une, ni l’autre des options retenues par la Cour n’ont finalement ét
 [^356]: 356 Cour des comptes, Rapport public annuel 2016, Tome 1. L’institut français du cheval et de l’équitation : une réforme mal conduite, une extinction à programmer, p. 581-605. La Documentation française, février 2016, 696 p., disponible sur www.ccomptes.fr. 357 Cour des comptes, Référé, L’avenir de l’École nationale de voile et des sports nautiques (ENVSN). 12 juillet 2017, 5p., disponible sur www.ccomptes.fr.
 
 <!-- p. 398 -->
-<!-- entete-page: 398 COUR DES COMPTES -->
 
 ### III - Le chiffrage des économies potentielles
 
@@ -7426,7 +7243,6 @@ La diffusion des médicaments génériques en France continue à reposer sur la 
 Ce dernier montant intègre non seulement la rémunération réglementée des officines, mais aussi les rétributions complémentaires connues qui leur sont accordées par les entreprises pharmaceutiques et par les distributeurs en gros. Il justifierait d’augmenter très significativement le taux de la décote du prix des génériques par rapport aux princeps, fixé à 60 % par l’accord-cadre entre le comité économique des produits de santé (CEPS), qui négocie le prix des médicaments pour le compte des pouvoirs publics, et les représentants des entreprises pharmaceutiques (LEEM), qui est arrivé à échéance à fin 2017 et a été prorogé d’une année.
 
 <!-- p. 400 -->
-<!-- entete-page: 400 COUR DES COMPTES -->
 
 De manière générale, les nombreux leviers identifiés par la Cour, afin de rééquilibrer le cadre de négociation du prix des médicaments entre l’État et les entreprises pharmaceutiques et d’accommoder les coûts du progrès thérapeutique, demeurent tributaires d’évolutions réglementaires et des résultats de la négociation du nouvel accord-cadre précité. Nonobstant l’indication, par le ministère des solidarités et de la santé, d’une réalisation en 2017 des objectifs d’économies sur le médicament du plan ONDAM 2015-2017, ce même poste de dépenses a contribué au dépassement de l’enveloppe prévisionnelle de soins de ville en 2017. Ce constat nouveau par rapport aux années précédentes, souligne l’enjeu de mobiliser activement les différents leviers d’économies identifiés par la Cour dans son rapport annuel 2017 sur l’application des LFSS.
 
@@ -7457,7 +7273,6 @@ Dans une communication de 2016 à la commission des affaires sociales du Sénat 
 Le plan ONDAM 2015-2017 avait prévu près de 200 M€ d’économies au titre de baisses de tarifs en ville. En 2015, seules 27 M€ d’économies ont été réalisées en application d’un protocole d’accord entre l’assurance maladie et les représentants des radiologues. Aucune économie supplémentaire n’est intervenue en 2016. La LFSS pour 2017 a amplifié la démarche d’économies en habilitant le directeur général de l’union nationale des caisses d’assurance maladie (UNCAM), à défaut d’un accord dans un délai déterminé entre l’assurance maladie et les représentants des radiologues, à actualiser les tarifs sous réserve de l’accord tacite des ministres concernés. Début 2017, les forfaits techniques d’imagerie scanner, d’IRM et de tomographie par émission de positons (TEP) ont été réduits de 2 % et les modificateurs de coefficients ont été supprimés, ce qui devait permettre à l’assurance maladie d’économiser 50 M€ en 2017, soit les deux-tiers de la cible fixée par le plan ONDAM pour cette même année. Selon le ministère de la santé et des solidarités, 60 M€ d’économies auraient été réalisées en 2017. Une part prépondérante du potentiel d’économies estimé par la Cour reste ainsi à mobiliser.
 
 <!-- p. 402 -->
-<!-- entete-page: 402 COUR DES COMPTES -->
 
 Un nouveau protocole d’accord d’avril 2018 a fixé un objectif de 207 M€ d’économies sur la période 2018-2020, dont 61 M€ en 2018. Priorité est donnée aux actions de pertinence des actes et de maîtrise médicalisée, par nature difficiles à suivre. Les mesures tarifaires, soit 56 M€ sur la période, sont, quant à elles, très inférieures aux réalisations des années passées et au potentiel d’économies souligné par la Cour. Ainsi, la première décision sur les forfaits techniques des scanners et IRM (mai 2018) engendrerait une économie annuelle limitée à 7 M€. Une part prépondérante du potentiel d’économies estimé par la Cour reste ainsi à mobiliser.
 
@@ -7486,7 +7301,6 @@ Dans son rapport public thématique sur l’avenir de l’assurance maladie de n
 Cette dotation financée par redéploiement interne au sous-objectif de l’ONDAM « établissements de santé » permettrait, selon l’étude d’impact du PLFSS, d’engendrer une moindre dépense de 6 M€ pour 2019, à laquelle s’ajouteraient des économies indirectes liées à la qualité des soins, non chiffrées. En revanche, la suppression par la LFSS pour 2018 de la dégressivité des tarifs des séjours hospitaliers lorsque l’activité relative à certaines interventions, connues pour être souvent non pertinentes, dépasse un certain seuil prive les pouvoirs publics d’un important levier d’économies, alors que la Cour recommandait d’approfondir ce mécanisme, en jugulant les pratiques de contournement de ce dernier et en reconnaissant aux ARS une autonomie accrue pour fixer les seuils.
 
 <!-- p. 404 -->
-<!-- entete-page: 404 COUR DES COMPTES -->
 
 La LFSS pour 2019 comporte d’autres mesures visant à diversifier les modes de financement des établissements de santé pour les orienter davantage vers la qualité et la pertinence des soins, qui s’inspirent des recommandations récurrentes de la Cour sur le financement au parcours de certaines pathologies. Ainsi, elle prévoit de substituer aux modalités de rémunération en vigueur, fonction du nombre de séjours, des forfaits annuels pour la prise en charge en établissement de santé des patients souffrant du diabète ou d’une insuffisance rénale chronique. Ces forfaits, financés par redéploiement, permettraient à l’assurance maladie de réaliser une économie de l’ordre de 7 M€ en année pleine, liée au ralentissement de la progression des dépenses (soit 10 % de leur augmentation annuelle). Selon le plan « Ma Santé 2022 », ils seraient ensuite étendus à d’autres pathologies chroniques, ainsi qu’aux actes effectués en ville. Le périmètre, le calendrier et la forme de ces extensions restent aujourd’hui à définir.
 
@@ -7517,7 +7331,6 @@ Dans son rapport sur l’application des LFSS de 2015, la Cour a souligné le fa
 Dans son rapport sur l’application des LFSS de 2016, la Cour a par ailleurs souligné que les écarts entre la durée effective moyenne du travail à temps plein (1 540 heures estimées par la Cour) et la durée légale annuelle (1 607 heures) étaient imputables, notamment, à des usages dérogatoires à la convention nationale dans un grand nombre d’organismes de base, d’une part, et à l’écart entre le taux d’absentéisme moyen (8,9 % en 2014) et celui des organismes qui présentent la situation la meilleure (6 %), d’autre part. Ces écarts représentaient un potentiel de travail non mobilisé de l’ordre de 10 000 équivalents temps plein, soit près de 7 % des effectifs en fonction. La Cour a dès lors recommandé de mobiliser les gains de productivité correspondants, qui permettraient une économie de l’ordre de 0,4 Md€, en faisant converger la durée effective du travail vers sa durée légale et en luttant plus efficacement contre l’absentéisme.
 
 <!-- p. 406 -->
-<!-- entete-page: 406 COUR DES COMPTES -->
 
 Les organismes nationaux du régime général mettent en œuvre ces recommandations de manière partielle, en mutualisant une part croissante des fonctions de production et support au sein et entre organismes locaux sur des périmètres plus ou moins étendus, ainsi qu’en modulant plus fortement les autorisations annuelles d’emplois de ces organismes en fonction de leurs marges de productivité par rapport aux plus efficients.
 
@@ -7556,7 +7369,6 @@ Cette recommandation a été suivie d’effet, puisque le décret n° 2017-1823 
 [^360]: 360 Cour des comptes, Rapport public annuel 2017, Tome I. Les chambres d’agriculture : façonner un réseau efficace, p. 709-733. La Documentation française, février 2017, 760p., disponible sur www.ccomptes.fr.
 
 <!-- p. 408 -->
-<!-- entete-page: 408 COUR DES COMPTES -->
 
 d) La stratégie immobilière de l’agence de l’environnement
 
@@ -7593,7 +7405,6 @@ En 2017, la Cour avait assimilé à un refus de mettre en œuvre cette recommand
 [^363]: 363 Cour des comptes, Rapport public annuel 2017, Tome II. L’action sociale de la direction générale de l’aviation civile : un immobilisme persistant pour un coût élevé, p. 457-468. La Documentation française, février 2017, 525 p., disponible sur www.ccomptes.fr.
 
 <!-- p. 410 -->
-<!-- entete-page: 410 COUR DES COMPTES -->
 
 g) Le regroupement immobilier des services centraux des ministères chargés de l’équipement, de l’environnement et du logement
 
@@ -7624,7 +7435,6 @@ Destinataire de ces rapports, la CRTC en adresse une synthèse à la Cour, dont 
 Ces nouvelles dispositions garantissent la documentation et la traçabilité des mesures prises par les entités contrôlées, en réponse aux recommandations des CRTC. Elles rendent le suivi des recommandations plus efficace, aussi bien pour les ordonnateurs des collectivités locales, qui doivent dorénavant consigner, dans un rapport, les mesures qu’ils ont prises (I), que pour les juridictions financières, qui peuvent ainsi suivre le degré de mise en œuvre de leurs observations et recommandations et mesurer l’efficacité relative de leurs travaux auprès des collectivités et EPCI concernés (II).
 
 <!-- p. 412 -->
-<!-- entete-page: 412 COUR DES COMPTES -->
 
 ### I - Les rapports de suivi des recommandations des CRTC
 
@@ -7676,7 +7486,6 @@ Durant la période retenue, 348 rapports d’observations définitives (ROD), re
 En réponse, les CRTC ont reçu 328 rapports de suivi, qui fondent la présente synthèse, laquelle porte au total sur 1 951 recommandations, 20 ordonnateurs n’ayant pas satisfait à l’obligation légale. L’absence de réponse de 6 % des ordonnateurs met en évidence l’appréhension partielle du dispositif de suivi des recommandations par les collectivités : le suivi de 154 recommandations, soit 7 % de celles formulées par les chambres entre le 1er octobre 2016 et le 30 septembre 2017, n’a pu être retracé faute de réponse, ce qui conduira les CRTC à accentuer, à chacun de leurs contrôles, le rappel à cette nouvelle obligation légale.
 
 <!-- p. 414 -->
-<!-- entete-page: 414 COUR DES COMPTES -->
 
 Parmi les grandes collectivités n’ayant pas envoyé de rapport de suivi, se trouvent les départements du Calvados (14) et des Deux-Sèvres (79) et la commune d’Avignon (84). La collectivité territoriale de Corse a transmis son rapport in extremis puisque son courrier au président de la chambre n’a été enregistré au greffe que le 3 octobre 2018.
 
@@ -7717,7 +7526,6 @@ La détermination du degré de mise en œuvre est apparue aux chambres régional
 La CRC Bretagne met en avant les efforts de pédagogie du département du Morbihan (56), dont le rapport de suites rappelle les évolutions législatives et les accompagne de commentaires sur les intentions du législateur.
 
 <!-- p. 416 -->
-<!-- entete-page: 416 COUR DES COMPTES -->
 
 La CRC Bourgogne-Franche-Comté souligne, quant à elle, la qualité des rapports de la communauté de communes du Haut-Jura Saint-Claude (39), de la communauté de communes du Grand Pontarlier et de la commune de Pontarlier (25), ces trois organismes ayant réalisé une véritable revue d’audit ex post.
 
@@ -7770,7 +7578,6 @@ En matière de régularité, ressortent deux catégories de recommandations réc
 Une plus grande diversité caractérise les recommandations relevant de la performance, mais deux catégories tendent à ressortir des synthèses : celles relatives à la gouvernance et à l’organisation, d’une part (renforcement du contrôle interne, mise en place d’un règlement de service, conventionnement etc.) ; celles visant à accroître la qualité de la prévision et de l’exécution budgétaire, d’autre part (en fonctionnement comme en investissement).
 
 <!-- p. 418 -->
-<!-- entete-page: 418 COUR DES COMPTES -->
 
 ##### 2 - Le classement des recommandations par domaine
 
@@ -7830,7 +7637,6 @@ Un mécanisme de cotation rend compte des suites apportées par les organismes c
 Parmi les recommandations suivies cette année par les chambres, près de quatre sur cinq ont été totalement mises en œuvre ou sont en cours de mise en œuvre. Toutefois, avant d’en venir à une appréciation d’ensemble, il convient d’insister sur certaines réussites locales ou 366 Une recommandation devient sans objet lorsque des circonstances de fait ou de droit ont pour conséquence que la recommandation est désormais inopérante et n’a donc pas à faire l’objet d’un suivi. Il s’agit, le plus souvent, des effets de l’intervention de mesures réglementaires, de la modification des périmètres institutionnels ou de transferts de compétences.
 
 <!-- p. 420 -->
-<!-- entete-page: 420 COUR DES COMPTES -->
 
 régionale : la CRC Pays de la Loire constate ainsi, dans sa synthèse, la mise en œuvre (totale, partielle ou incomplète) de l’ensemble de ses recommandations, par 14 organismes sur 26.
 
@@ -7887,7 +7693,6 @@ Dans sa synthèse, la CRC Occitanie regrette ainsi d’avoir formulé des recomm
 Seuls les futurs contrôles, par les CRTC, des organismes soumis en 2016-2017 aux dispositions de la loi NOTRé permettront de s’assurer de la portée réelle des recommandations et de leurs effets sur la qualité de la gestion publique locale. Il n’en demeure pas moins que l’analyse des rapports de suites met en lumière des améliorations significatives de gestion réalisées par les collectivités et organismes contrôlés, dans des délais brefs.
 
 <!-- p. 422 -->
-<!-- entete-page: 422 COUR DES COMPTES -->
 
 Plus dans le détail, en effet, le suivi fait apparaître que des évolutions interviennent parfois dans un temps relativement court, à la suite de la formulation des recommandations des CRTC. Certaines d’entre elles concernent, en pratique, des domaines tels que la comptabilité dans lesquels il est possible d’agir rapidement pour obtenir des résultats tangibles.
 
@@ -7926,7 +7731,6 @@ Au bénéfice de la fiabilité de l’information budgétaire dispensée au cons
 S’agissant, enfin, de l’amélioration de la tenue des documents financiers, peut être cité le cas de la commune du Kremlin-Bicêtre (93) qui, sur la base d’une recommandation de la CRC Île-de-France, a régularisé, en février 2018, avec les services de la trésorerie, un écart sensible, de
 
 <!-- p. 424 -->
-<!-- entete-page: 424 COUR DES COMPTES -->
 
 3,4 M€, entre la dette inscrite au compte de gestion et celle figurant au compte administratif.
 
@@ -7961,7 +7765,6 @@ Après la constatation par la CRC d’un fort taux d’absentéisme, de 13,9 % e
 La mise en œuvre de l’ensemble de ces mesures, préconisées par les CRTC, permet ainsi de renforcer la qualité des services rendus par les collectivités locales, d’améliorer les conditions de travail des agents et la gestion des ressources humaines.
 
 <!-- p. 426 -->
-<!-- entete-page: 426 COUR DES COMPTES -->
 
 ##### 3 - Dans les autres domaines
 
@@ -8004,7 +7807,6 @@ Des efforts notables ont été réalisés dans la gestion des délégations de s
 À Trèbes (11), en Occitanie, la ville a régularisé la gestion de son port fluvial. La chambre rappelait, dans son ROD, qu’aucun lien contractuel ne liait, depuis 2006, la commune à son délégataire. Celui-ci occupait ainsi, sans titre, le domaine public pour y exercer une activité strictement privée. La commune, en 2017, a mis fin, de manière anticipée, à cette délégation de service public et c’est désormais Voies navigables de France (VNF) qui gère l’occupation privative du port.
 
 <!-- p. 428 -->
-<!-- entete-page: 428 COUR DES COMPTES -->
 
 Dans cette même région, la mise en œuvre des recommandations de la CRC a permis à la commune de Laudrun-l’Ardoise (30) d’obtenir des produits non négligeables : le règlement final des opérations de transfert d’un parc d’activité a permis à la collectivité d’obtenir le remboursement de 356 000 € d’équipements publics réalisés pour le compte du parc régional d’activités économiques.
 
@@ -8043,7 +7845,6 @@ De manière générale, lorsque le processus de mise en œuvre était engagé ma
 Tel est le cas de celles de la chambre Pays de la Loire relatives à la fiabilité des comptes des communes d’Allonnes (49) et de Saint-Jean-de-Linières (49) : ces deux collectivités travaillaient encore, au stade du rapport de suivi, à l’ajustement de l’inventaire et de l’état de l’actif, à la suite des recommandations de la chambre.
 
 <!-- p. 430 -->
-<!-- entete-page: 430 COUR DES COMPTES -->
 
 S’agissant des recommandations relatives à la gestion financière et administrative, plusieurs communes ont présenté les actions concrètes mises en place, comme la réduction de certaines dépenses de fonctionnement ou la rationalisation de la gestion de services publics. Ces efforts, plus ou moins documentés, ont été considérés comme des mises en œuvre progressives.
 
@@ -8082,7 +7883,6 @@ La chambre d’Île-de-France avait, quant à elle, recommandé à la région de
 Peut, enfin, être mentionné le cas de la commune de Hyères-les-Palmiers (83), qui a estimé, dans son rapport de suivi, que la nouvelle organisation du temps de travail recommandée par la chambre Provence-Alpes-Côte d’Azur devait plutôt être mise en place à l’occasion de la création de la métropole de Toulon.
 
 <!-- p. 432 -->
-<!-- entete-page: 432 COUR DES COMPTES -->
 
 ##### 2 - Des recommandations qui font l’objet de refus de mise en œuvre
 

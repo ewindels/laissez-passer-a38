@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2013
 
@@ -108,7 +107,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Contrôle de la circulation et du stationnement routiers
 
@@ -117,7 +115,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Contrôle de la circulation et du stationnement routiers Mission PRÉSENTATION DU COMPTE PLR 2013 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -134,7 +131,6 @@ Les recettes engendrées grâce aux nouveaux équipements contribuent à l’am�
 Enfin, le CAS contribue au désendettement de l’État, une partie du produit des amendes étant reversée au budget général (programme 755).
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2013 Contrôle de la circulation et du stationnement routiers ÉQUILIBRE DU COMPTE ET RECETTES Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -164,7 +160,6 @@ Enfin, le CAS contribue au désendettement de l’État, une partie du produit d
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Contrôle de la circulation et du stationnement routiers Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2013 -->
 
 ### RECETTES CONSTATÉES PAR SECTION ET LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -182,7 +177,6 @@ Enfin, le CAS contribue au désendettement de l’État, une partie du produit d
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2013 Contrôle de la circulation et du stationnement routiers RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -220,7 +214,6 @@ Enfin, le CAS contribue au désendettement de l’État, une partie du produit d
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Contrôle de la circulation et du stationnement routiers Mission RÉCAPITULATION DES CRÉDITS PLR 2013 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
 
@@ -244,7 +237,6 @@ Enfin, le CAS contribue au désendettement de l’État, une partie du produit d
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2013 Contrôle de la circulation et du stationnement routiers RÉCAPITULATION DES CRÉDITS Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
@@ -272,7 +264,6 @@ Enfin, le CAS contribue au désendettement de l’État, une partie du produit d
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 751 -->
 
 # Radars
 
@@ -290,7 +281,6 @@ Enfin, le CAS contribue au désendettement de l’État, une partie du produit d
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Radars Programme n° 751 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -319,7 +309,6 @@ En aval de la chaîne du contrôle automatisé, l’ANTAI a procédé à l’am�
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 751 Radars 17 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -367,7 +356,6 @@ Source des données : ONISR
 Mode de calcul : Cf. explications données pour l’indicateur 1.1.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Radars Programme n° 751 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 ### INDICATEUR 1.3 : Pourcentage d’avis de contravention envoyés par rapport au nombre d’infractions relevées par les flashes des dispositifs de contrôle des vitesses
 
@@ -420,12 +408,10 @@ Mode de calcul : Il s’agit du rapport moyen annuel entre le nombre d’équipe
 - des perturbations ont été générées par le changement, en 2013, de prestataire chargé de la maintenance de 80 % du parc. Il convient de noter que, fin janvier 2014, le taux de disponibilité du parc couvert par ce marché était de près de 90 %, traduisant un retour progressif à la normale.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 751 Radars 19 -->
 
 - le parc a fait l’objet de nombreux actes de vandalisme au cours des mois de novembre et de décembre 2013. Les équipements endommagés n’ont pas pu être immédiatement remplacés, des actes de sur-vandalisme ayant été constatés dans plusieurs départements. L’objectif est de maintenir ce taux de disponibilité à 93 %, eu égard à la nécessité de maintenir également un juste équilibre entre taux de disponibilité et coûts de maintenance pour obtenir ce résultat.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Radars Programme n° 751 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -468,7 +454,6 @@ Mode de calcul : Il s’agit du rapport moyen annuel entre le nombre d’équipe
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 751 Radars 21 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -503,7 +488,6 @@ Mode de calcul : Il s’agit du rapport moyen annuel entre le nombre d’équipe
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Radars Programme n° 751 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 <!-- tableau id=p022-t236 pages=22 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -529,7 +513,6 @@ Mode de calcul : Il s’agit du rapport moyen annuel entre le nombre d’équipe
 (*) y.c. FDC et ADP
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 751 Radars 23 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -552,7 +535,6 @@ Mode de calcul : Il s’agit du rapport moyen annuel entre le nombre d’équipe
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -589,7 +571,6 @@ En gestion 2013, le programme 751 a fait l’objet de deux mouvements règlement
 - celui réalisé par l’arrêté du 28 mars 2013 portant report sur l’exercice 2013 du solde de crédits qui n’avaient pas été consommés en 2012, soit 1,38 M€ d’AE et de 48,1 M€ en CP. Ces mouvements réglementaires, dont la totalité (4,08 M€ d’AE et 72,1 M€) a bénéficié à l’action 01, ont porté les crédits ouverts en gestion 2013 à 215 075 001 € en AE et 283 097 324 € en CP.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 25 -->
 
 ### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
@@ -622,7 +603,6 @@ Le montant des engagements s’élève à 214,86 M€ pour un montant d’AE dis
 Le montant des mandatements s’élève à 218,66 M€ pour un montant de CP disponibles de 283,1 M€, soit un taux de consommation de 78 %.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -741,7 +721,6 @@ maximal des CP nécessaires après 2014 pour couvrir les engagements non couvert
 [^3]: 3 779 416
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 27 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -752,7 +731,6 @@ En effet, les travaux de déploiement et de maintenance des radars s’effectuen
 Le montant des charges à payer constatées en fin de gestion 2013 est de  6,28 M€.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -784,7 +762,6 @@ Les données ci-dessus ne tiennent pas compte de l’impact des retraits d’AE 
 - 867 radars mobiles, dont 79 radars mobiles-mobiles dits de « nouvelle génération » déployés en 2013. Ces radars permettent de contrôler la vitesse depuis des véhicules en circulation. L’objectif de ces équipements est de lutter contre les grands excès de vitesse en incitant les usagers à respecter les limitations tout au long de leur parcours. 141 radars mobiles d’ancienne génération ont par ailleurs été déposés en 2013 ;
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 29 -->
 
 - 67 radars vitesses moyennes, soit 34 équipements supplémentaires par rapport à 2012 ;
 
@@ -823,7 +800,6 @@ La répartition des dépenses par type d’équipement est la suivante :
 - radars fixes : 35,62 M€ en AE et 36,47 M€ en CP, - radars fixes discriminants : 3,67 M€ en AE et 2,07 M€ en CP, - radars mobiles et mobiles-mobiles (dont véhicules) : 4,51 M€ en AE et 5,47 M€ en CP, - radars feux rouges : 5,54 M€ en AE et 10,01 M€ en CP, - radars passages à niveau : 0,26 M€ en AE et 0,23 M€ en CP,
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 - radars vitesse moyenne : 1,11 M€ en AE et 0,74 M€ en CP, - radars pédagogiques : 3,2 M€ en AE et 2,33 M€ en CP, - abonnement et consommation téléphoniques : 4,86 M€ en AE et 4,00 M€ en CP correspondant au coût des transmissions téléphoniques (abonnement et consommation) utilisées par les radars lors de l’émission de messages d’infractions vers le Centre national de traitement de Rennes. 2. Déploiement des nouveaux dispositifs de contrôle : 5,25 M€ en AE et 4,88 M€ en CP
 
@@ -874,7 +850,6 @@ La répartition des dépenses de pilotage par type d’équipement est la suivan
 - radars passages à niveau : 0,32 M€ en AE et 0,36 M€ en CP ;
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 31 -->
 
 - radars vitesse moyenne : 0,31 M€ en AE et 0,51 M€ en CP ;
 
@@ -927,7 +902,6 @@ Cette présentation distingue les coûts rattachés, tous titres confondus, au m
 Les dépenses de maintien en condition opérationnelle sont corrélées au nombre d’équipements mis en service. Sont considérés comme effectivement mis en service les radars installés qui ont satisfait aux vérifications de bon fonctionnement et qui sont en état de relever des infractions. Les dépenses de déploiement sont déterminées par le nombre d’équipements commandés dans l’année.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 Les dépenses de pilotage sont, pour leur part, liées au nombre de dispositifs installés. Sont considérés comme installés les radars qui sont physiquement posés sur le bord de la route, qu’ils soient en fonctionnement ou non.
 
@@ -976,7 +950,6 @@ Le nombre d’équipements installés et le nombre d’équipements mis en servi
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 33 -->
 
 ### 1. Maintien en condition opérationnelle des dispositifs de contrôle : 63,86 M€ en AE et 67,32 M€ en CP
 
@@ -1028,7 +1001,6 @@ Compte tenu de la nature de la dépense, les ratios par type d’équipement se 
 - radars pédagogiques : le coût indiqué comprend le dispositif ainsi que les achats et installations de matériel spécifique. Par exemple si une glissière de sécurité ne peut pas être installée, il est nécessaire de poser le radar sur un « mât fragilisé » pour limiter la gravité du choc en cas d’accident.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### 3. Pilotage du déploiement et du maintien en condition opérationnelle : 19,47 M€ en AE et 19,49 M€ en CP
 
@@ -1073,7 +1045,6 @@ Il est à noter que certains projets d’investissement programmés pour 2013 on
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 35 -->
 
 Ce poste de dépenses porte la subvention pour charges de service public versée à l’Agence de traitement automatisé des infractions (ANTAI) au titre des charges liées à l’exploitation du centre national de traitement (CNT) de Rennes. Ces crédits permettent de financer le fonctionnement courant du Centre, ainsi que l’éditique et l’affranchissement des différents documents issus de la chaîne du contrôle automatisé. Sont également financées les dépenses liées au traitement des courriers adressés au CNT. Ces dépenses avaient été estimées, dans le budget initial pour 2013 de l’Agence, à 77,03 M€, appelant, compte tenu des autres ressources dont dispose l’ANTAI, le versement d’une subvention pour charges de service public de 76,39 M€.
 
@@ -1121,7 +1092,6 @@ Ce programme d’investissements a été légèrement revu à la baisse en cours
 Fixée initialement à 2,72 M€ en AE et en CP dans le PLF, la dotation de cette action a été augmentée, au cours du débat budgétaire, de 4,15 M€ afin de financer une partie des dépenses de fonctionnement de la trésorerie du contrôle automatisé (TCA) de Rennes. Les crédits ouverts en LFI s’établissent ainsi à 6,87 M€ en AE et en CP. Cette action a par ailleurs bénéficié en gestion de mouvements de crédits en provenance de l’action 01 afin de financer des dépenses de communication supplémentaires.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 Par ailleurs, il convient de noter que les données indiquées dans le tableau ci-dessus ne tiennent pas compte de l’impact des retraits d’AE opérés après clôture d’engagements juridiques antérieurs à 2013 (-0,15 M€). Aussi, le montant réel de la dépense de cette action est, tous titres confondus, de 8,07 M€ en AE et 7,73 M€ en CP. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1160,7 +1130,6 @@ Ces dépenses ont concerné, en 2013 :
 - des frais d’huissiers (1,4 M€ en AE et 1,39 M€ en CP).
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 37 -->
 
 <!-- tableau id=p037-t150 pages=37 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -1192,7 +1161,6 @@ Ont été financées, pour un montant total de 459 833 € en AE et de 178 007 �
 - conventions d’étude avec l’IFFSTAR sur l’estimation du nombre de blessés de la route MAIS3+, d’une part, et portant investigations sur les vitesses dans les études détaillées d’accidents, d’autre part.
 
 <!-- p. 39 -->
-<!-- entete-page: PROGRAMME 752 -->
 
 # Fichier national du permis de conduire
 
@@ -1210,7 +1178,6 @@ Ont été financées, pour un montant total de 459 833 € en AE et de 178 007 �
 <!-- /sommaire -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Fichier national du permis de conduire Programme n° 752 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1227,7 +1194,6 @@ Le programme 752 est dédié à la gestion des droits à conduire (retraits et r
 ### INDICATEUR 1.1 Evolution du nombre total de lettres de restitution et de retrait de points
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 752 Fichier national du permis de conduire 41 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1263,7 +1229,6 @@ Elles sont comptabilisées sur la base des lettres effectivement expédiées par
 L’indicateur retenu permet de mesurer les évolutions du comportement des conducteurs contrevenants en matière de sécurité routière. Celles-ci se traduisent notamment par le nombre de retraits et des restitutions de points opérés dans les dossiers des titulaires de permis de conduire et sont matérialisées par les lettres correspondantes adressées à ces conducteurs. Ainsi, le nombre de lettres de retrait de points n’a augmenté que de 5,38 % entre 2012 et 2013, alors qu’il avait connu une hausse de 12,54 % entre 2011 et 2012. L'amélioration du comportement des automobilistes explique au moins en partie cette évolution. La ventilation en deux sous-indicateurs (depuis 2013) doit permettre d’effectuer des corrélations entre les retraits et les restitutions de points, autrement dit entre le volet « sanction » et le volet « prévention » de la politique de sécurité routière. Une mesure de restitution d'un point au terme d'une période de 6 mois contre 1 an auparavant est entrée en vigueur le 1er juillet 2011. Cette modification de la règlementation rend difficile l’analyse de l’évolution de ce sous-indicateur dans la mesure où le réalisé 2012 prend en compte les seules lettres 46. Le nombre total de lettres de restitution (46 et 46D) a été de 7,07 M en 2012. Seule une comparaison entre 2013 et 2014 permettra de tirer des enseignements.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Fichier national du permis de conduire Programme n° 752 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1298,7 +1263,6 @@ L’indicateur retenu permet de mesurer les évolutions du comportement des cond
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 752 Fichier national du permis de conduire 43 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1325,7 +1289,6 @@ L’indicateur retenu permet de mesurer les évolutions du comportement des cond
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Fichier national du permis de conduire Programme n° 752 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 <!-- tableau id=p044-t236 pages=44 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1345,7 +1308,6 @@ L’indicateur retenu permet de mesurer les évolutions du comportement des cond
 (*) y.c. FDC et ADP
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 752 Fichier national du permis de conduire 45 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1366,7 +1328,6 @@ L’indicateur retenu permet de mesurer les évolutions du comportement des cond
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Fichier national du permis de conduire Programme n° 752 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1399,7 +1360,6 @@ En gestion 2013, le programme 752 n’a connu qu’un seul mouvement règlementa
 Le programme 752, à l’instar des autres programmes du compte d’affectation spéciale, n’est pas soumis à mise en réserve de précaution.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 752 Fichier national du permis de conduire 47 -->
 
 <!-- tableau id=p047-t170 pages=47 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1435,14 +1395,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2013 + reports 2012 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Fichier national du permis de conduire Programme n° 752 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Les restes à payer du programme 752 correspondent à des prestations du marché d’assistance à maîtrise d’ouvrage au titre du projet FAETON, aux commandes de matériels et de logiciels, ainsi qu’à la tierce maintenance applicative du SNPC dont le service fait n’a pu être constaté avant la clôture de la gestion.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 752 Fichier national du permis de conduire 49 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1478,7 +1436,6 @@ Ont été prises en charge :
 - les dépenses liées à la tierce maintenance applicative du système national du permis de conduire (SNPC) Les dépenses de fonctionnement liées à la maintenance du SNPC se sont élevées à 0,41 M€ en AE et 0,38 M€ en CP. Elles font l’objet d’une présentation détaillée dans la rubrique « coûts synthétiques » ci-dessous.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Fichier national du permis de conduire Programme n° 752 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 - les dépenses liées à la conduite et à la mise en œuvre du projet FAETON Les dépenses de fonctionnement liées à la conduite et à la mise en œuvre du projet FAETON se sont élevées à 1,62 M€ en AE et 2,6 M€ en CP. Elles font l’objet d’une présentation détaillée dans la rubrique « coûts synthétiques » ci-dessous.
 
@@ -1510,7 +1467,6 @@ Ces dépenses recouvrent notamment l’assistance à maîtrise d’ouvrage du pr
 La constitution de la plate-forme de secours de cette application programmée en 2013 a été reportée en raison du retard rencontré dans le déploiement de FAETON. De ce fait, le montant des dépenses liées à la conduite et mise en œuvre de ce projet au titre de 2013 est nettement inférieur aux prévisions initiales qui s’élevaient à 13,06 M€ en AE et en CP.
 
 <!-- p. 51 -->
-<!-- entete-page: PROGRAMME 753 -->
 
 # Contrôle et modernisation de la politique de la circulation et du stationnement routiers
 
@@ -1529,7 +1485,6 @@ La constitution de la plate-forme de secours de cette application programmée en
 <!-- /sommaire -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1558,7 +1513,6 @@ Le responsable de programme dispose des services de la délégation à la sécur
 ### INDICATEUR 1.1 Part des procès-verbaux électroniques dans les contraventions de police de la circulation dressés par les services de l’Etat
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2013 Contrôle et modernisation de la politique de la circulation et du stationnement routiers OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 753 53 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1589,7 +1543,6 @@ Mode de calcul :
 Le déploiement auprès des forces de l’ordre est achevé depuis 2012. Fin 2013, étaient à la disposition de la police et de la gendarmerie nationales 15 600 outils nomades de verbalisation (PDA et TIE). Le nombre de PVé qu’elles ont émis en 2013 s’élève à 5,55 millions, à rapporter à un nombre total d’avis de contravention (PVé et timbres-amendes) de 8,95 millions (valeur 2012). Il convient de noter que même si toutes les forces de l’ordre sont désormais équipées, ce ratio ne pourra jamais être de 100 % car une partie seulement des contraventions de police de la circulation (amendes de stationnement) peut faire l’objet d’une verbalisation électronique à ce jour.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1624,7 +1577,6 @@ Le déploiement auprès des forces de l’ordre est achevé depuis 2012. Fin 201
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2013 Contrôle et modernisation de la politique de la circulation et du stationnement routiers PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 753 55 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1651,7 +1603,6 @@ Le déploiement auprès des forces de l’ordre est achevé depuis 2012. Fin 201
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 <!-- tableau id=p056-t236 pages=56 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1672,7 +1623,6 @@ Le déploiement auprès des forces de l’ordre est achevé depuis 2012. Fin 201
 (*) y.c. FDC et ADP
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2013 Contrôle et modernisation de la politique de la circulation et du stationnement routiers PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 753 57 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1701,7 +1651,6 @@ Le déploiement auprès des forces de l’ordre est achevé depuis 2012. Fin 201
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1734,7 +1683,6 @@ La dotation prévue dans le projet de loi de finances pour 2013 (32,8 M€) n’
 Les crédits du programme 753 ne font pas l’objet de mise en réserve de précaution.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2013 Contrôle et modernisation de la politique de la circulation et du stationnement routiers JUSTIFICATION AU PREMIER EURO Programme n° 753 59 -->
 
 <!-- tableau id=p059-t170 pages=59 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1770,14 +1718,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2013 + reports 2012 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### ANALYSE DES RÉSULTATS
 
 La dépense correspond au versement de fonds (sous forme de subvention pour charges de service public et de dotation en fonds propres) à l’Agence nationale de traitement automatisé des infractions, opérateur de l’Etat. Elle s’exécute en AE=CP. Le programme ne présente donc pas de restes à payer en fin d’année.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2013 Contrôle et modernisation de la politique de la circulation et du stationnement routiers JUSTIFICATION AU PREMIER EURO Programme n° 753 61 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1817,7 +1763,6 @@ Le détail de ces dépenses est donné dans la partie « opérateurs » du prés
 Une autre partie des fonds versés à l’ANTAI l’a été sous forme de dotation en fonds propres, dépense d’opérations financières imputée sur du titre 7. Ces crédits ont permis à l’Agence de financer son programme d’investissements en lien avec le déploiement du PVé. Le détail de ces dépenses est donné dans la partie « opérateurs » du présent document (cf. infra).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 OPÉRATEURS PLR 2013 -->
 
 ## OPÉRATEURS
 
@@ -1850,7 +1795,6 @@ Le programme 753 a versé à l’ANTAI 29 M€ en 2013. L’écart à la prévis
 (1) La réalisation 2012 reprend la présentation du RAP 2012. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2013 fait référence aux plafonds votés en Loi de finances initiale 2013 ou, le cas échéant, en Loi de finances rectificative 2013.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2013 Contrôle et modernisation de la politique de la circulation et du stationnement routiers OPÉRATEURS Programme n° 753 63 -->
 
 <!-- tableau id=p063-t150 pages=63 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -1864,7 +1808,6 @@ Le programme 753 a versé à l’ANTAI 29 M€ en 2013. L’écart à la prévis
 (*) Source : plafond voté en LFI 2012 ou le cas échéant en LFR pour la prévision et RAP 2012 pour la réalisation L’effectif de l’ANTAI s’élève au 31 décembre 2013 à 23 ETP pour un plafond fixé à 26 ETP. Sur ces 23 ETP, 6 sont directement rémunérés par l’ANTAI et 17 le sont par le ministère de l’intérieur contre remboursement. Ces derniers émargent sur le plafond d’emplois de ce ministère et non pas sur celui de l’opérateur. Néanmoins, l’intégralité de la dépense (2,18 M€ en 2013) est à la charge de l’opérateur.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 OPÉRATEURS PLR 2013 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -1904,7 +1847,6 @@ Ces fonds lui ont permis de financer les dépenses liées à la chaîne de trait
 - Les dépenses d’investissement (1,59 M€) La dotation en fonds propres a été consacrée à l’achat, pour les forces de l’ordre, de 250 PDA classiques mais surtout de 1 350 nouveaux modèles dits « communicants » qui permettent le paiement immédiat par le contrevenant lors de son interpellation.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2013 Contrôle et modernisation de la politique de la circulation et du stationnement routiers OPÉRATEURS Programme n° 753 65 -->
 
 - Les dépenses de fonctionnement (22,04 M€) L’éditique et l’affranchissement de 17 154 000 avis de contravention, ainsi que le traitement du retour courrier constituent les principaux postes de fonctionnement avec près de 74 % des dépenses pour un montant de 16,26 M€. Les autres dépenses relèvent principalement de l’exploitation et de l’hébergement des systèmes d’information (2,38 M€), de la maintenance de l’ensemble des PDA de la Police et de la Gendarmerie nationales (2,66 M€) et enfin des accessoires des PDA, de la formation et du support aux utilisateurs (0,74 M€). 2. Les dépenses du Contrôle Automatisé (CA)
 
@@ -1934,7 +1876,6 @@ Elles se sont élevées à 2,18 M€. Elles sont prises en charge pour 2/3 par l
 (1) soumis à l’approbation du conseil d’administration
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 OPÉRATEURS PLR 2013 -->
 
 <!-- tableau id=p066-t131 pages=66 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -1985,12 +1926,10 @@ Avertissement
 (1) La réalisation 2012 reprend la présentation du RAP 2012. (2) La prévision 2013 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2013 ou, le cas échéant, en Loi de finances rectificatives 2013.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2013 Contrôle et modernisation de la politique de la circulation et du stationnement routiers OPÉRATEURS Programme n° 753 67 -->
 
 Fin 2013, les effectifs de l’ANTAI étaient, en ETP, au nombre de 23 pour un plafond d’emplois de 26. 17 de ces agents sont mis à la disposition de l’Agence par le ministère de l’intérieur, contre remboursement aux programmes 176 « Police Nationale », 152 « Gendarmerie Nationale » et  216 « Conduite et pilotage des politiques de l’intérieur ».
 
 <!-- p. 69 -->
-<!-- entete-page: PROGRAMME 754 -->
 
 # Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières
 
@@ -2007,7 +1946,6 @@ Fin 2013, les effectifs de l’ANTAI étaient, en ETP, au nombre de 23 pour un p
 <!-- /sommaire -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2020,7 +1958,6 @@ Fin 2013, les effectifs de l’ANTAI étaient, en ETP, au nombre de 23 pour un p
 Le programme 754 « Contribution à l'équipement des collectivités territoriales pour l’amélioration des transports en commun de la sécurité et de la circulation routières » concerne le reversement des recettes encaissées par l’État au titre des amendes de police relatives à la circulation routière au profit des collectivités territoriales. Le produit des amendes de police qui faisait l’objet d’un prélèvement sur les recettes de l’État est, depuis 2011, affecté au compte d’affectation spéciale (CAS) « Contrôle de la circulation et du stationnement routiers ». L’ancien CAS « Contrôle et sanction automatisés des infractions au code de la route » a en effet été élargi afin qu’y soit intégré la plus grande partie du produit des amendes de la police de la circulation. Il permet de disposer d’une architecture plus simple et plus lisible et devrait améliorer la compréhension que peut en avoir le Parlement. La création d’un CAS traduit également une volonté politique de renforcement de la sécurité routière. La création de ce programme assure une stabilisation de la répartition des ressources entre l’État et les collectivités territoriales et permet un partage équitable des éventuels surplus de recettes engendrées par la généralisation du procès-verbal électronique à compter de 2011 et de la hausse du montant de l’amende forfaitaire de stationnement. Le comité des finances locales a procédé à la répartition du produit des amendes entre les collectivités territoriales. Les modalités de répartition mises en place permettent d’assurer une redistribution équitable et une mutualisation entre collectivités de niveaux différents et aux ressources inégales, notamment au regard des moyens pouvant être consacrés au contrôle du stationnement. La liste des opérations susceptibles d’être financées par le produit des amendes de la circulation n’est pas modifiée par la mise en place de ce compte d’affectation spéciale élargi. Cette liste a été définie de manière relativement large, afin de laisser aux communes, aux établissements publics de coopération intercommunale et aux départements une plus grande latitude dans le choix des opérations à financer en matière de sécurité routière, de circulation routière et de transports en commun. Les collectivités territoriales sont en effet les mieux à même d’identifier les besoins prioritaires au plan local. La mise en place d’une politique efficiente en matière de sécurité routière est ainsi obtenue grâce aux projets innovants liés aux infrastructures routières et aux modes de transport financés par un grand nombre de collectivités territoriales.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2013 Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES la circulation routières Programme n° 754 71 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2055,7 +1992,6 @@ Le programme 754 « Contribution à l'équipement des collectivités territorial
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2082,7 +2018,6 @@ Le programme 754 « Contribution à l'équipement des collectivités territorial
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2013 Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES la circulation routières Programme n° 754 73 -->
 
 <!-- tableau id=p073-t236 pages=73 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2099,7 +2034,6 @@ Le programme 754 « Contribution à l'équipement des collectivités territorial
 (*) y.c. FDC et ADP
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLR 2013 -->
 
 <!-- tableau id=p074-t053 pages=74 -->
 | Contribution à l’équipement | des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et |
@@ -2127,7 +2061,6 @@ Le programme 754 « Contribution à l'équipement des collectivités territorial
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2013 Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de JUSTIFICATION AU PREMIER EURO la circulation routières Programme n° 754 75 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2164,14 +2097,12 @@ D’autre part, plusieurs répartitions sont effectuées au cours d’un même e
 - en novembre 2013 pour la part des amendes radars attribuée aux départements au titre de l’année 2013 (64 M€ fixés par l’article 47 de la loi de finances initiale 2013).
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 Le montant des recettes réellement encaissées en 2013 a été stabilisé à la fin du mois de janvier 2014. Au lieu des 687,02 M€ prévus en LFI 2013, le montant réellement constaté du produit des amendes s’est élevé à 670 500 246 € (−16 524 299 €). Cet ajustement sera pris en compte dans la loi de règlement pour 2013.
 
 Dans le cadre du RAP 2012, le montant des recettes réalisées en 2012 a été définitivement fixé à 944 083 335 €, alors que les répartitions des amendes de police avaient été réalisées sur la base d’un montant de 940 473 256 €. Un montant supplémentaire de 1 913 342 € correspondant à la fraction de 53 % revenant aux collectivités territoriales, est donc venu majorer les recettes 2013 du programme 754. Les crédits non utilisés en 2013 s’élèvent à 610 362 630 € en AE et en CP. Ces crédits ont été demandés en report sur 2014 afin d’être versés aux communes et groupements de communes pour la répartition du produit des amendes de police de février 2014.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2013 Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de JUSTIFICATION AU PREMIER EURO la circulation routières Programme n° 754 77 -->
 
 <!-- tableau id=p077-t170 pages=77 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -2207,7 +2138,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2013 + reports 2012 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2245,12 +2175,10 @@ Par ailleurs, en application de l’article L 2334-25 du CGCT, un décret en con
 - Pour les transports en commun : a) aménagements et équipements améliorant la sécurité des usagers, l'accueil du public, l'accès aux réseaux, les liaisons entre réseaux et avec les autres modes de transport ; b) aménagements de voirie, équipements destinés à une meilleure exploitation des réseaux ; c) équipements assurant l'information des usagers, l'évaluation du trafic et le contrôle des titres de transport.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2013 Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de JUSTIFICATION AU PREMIER EURO la circulation routières Programme n° 754 79 -->
 
 - Pour la circulation routière : a) étude et mise en œuvre de plans de circulation ; b) création de parcs de stationnement ; c) installation et développement de signaux lumineux et de la signalisation horizontale ; d) aménagement de carrefours; e) différenciation du trafic ; f) travaux commandés par les exigences de la sécurité routière; g) Études et mise en œuvre d'expérimentations de zones d'actions prioritaires pour l'air prévues à l'article L. 228-3 du code de l'environnement .
 
 <!-- p. 81 -->
-<!-- entete-page: PROGRAMME 755 -->
 
 # Désendettement de l’État
 
@@ -2267,7 +2195,6 @@ Par ailleurs, en application de l’article L 2334-25 du CGCT, un décret en con
 <!-- /sommaire -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Désendettement de l’État Programme n° 755 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2280,7 +2207,6 @@ Par ailleurs, en application de l’article L 2334-25 du CGCT, un décret en con
 Le présent compte d’affectation spéciale a été créé par l’article 49 de la loi de finances pour 2006. La création de ce compte puis son extension en 2011 avec la création d’une seconde section a permis d’améliorer la lisibilité de la politique de sanction aux infractions au code de la route tout en modernisant cette politique. La réforme a ainsi permis de clarifier la gestion budgétaire des amendes de police en les rassemblant au sein du présent compte d’affectation spéciale et de porter la modernisation de l’action publique au travers du développement du procès-verbal électronique (financé via le programme 753) qui permet la dématérialisation des amendes de police de la circulation à l’instar de celles issues du contrôle-sanction automatisé (programme 751). La création du programme 755 « Désendettement de l’État » au sein de la 2e section du compte d’affectation spéciale s’inscrit donc dans le cadre de cette réforme. Le présent programme retrace ainsi le produit des amendes revenant à l’État sous forme de recettes non fiscales du budget général (ligne 2501 : « Produits des amendes de la police de la circulation et du stationnement routiers »), conformément aux dispositions du c du 2° du B du I de l’article 62 de la loi du 29 décembre 2010 de finances pour 2011. Les recettes affectées au programme 755 puis reversées au budget général sont calculées selon la clef de répartition du produit des amendes entre l’État et les collectivités territoriales, arrêtées respectivement à 47 % et 53 % du produit des amendes forfaitaires (hors radars) et des amendes forfaitaires majorées après prélèvement au profit du FIPD et du programme 753 (ANTAI). Pour mémoire, cette clef a été calculée sur la base de la répartition moyenne du produit des amendes hors radars forfaitaires et forfaitaires majorées entre l’État et les collectivités territoriales observée sur les années 2006 à 2009 et a donc été stabilisée à l’occasion de la réforme. Les recettes réellement encaissées en 2013 revenant au P 755 se sont élevées à 444 M€, soit un montant inférieur de 14 M€ par rapport à la LFI (458 M€)
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 755 Désendettement de l’État 83 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2313,7 +2239,6 @@ Le présent compte d’affectation spéciale a été créé par l’article 49 d
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Désendettement de l’État Programme n° 755 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2340,7 +2265,6 @@ Le présent compte d’affectation spéciale a été créé par l’article 49 d
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 755 Désendettement de l’État 85 -->
 
 <!-- tableau id=p085-t236 pages=85 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2358,7 +2282,6 @@ Le présent compte d’affectation spéciale a été créé par l’article 49 d
 (*) y.c. FDC et ADP
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Désendettement de l’État Programme n° 755 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2373,7 +2296,6 @@ Le présent compte d’affectation spéciale a été créé par l’article 49 d
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 755 Désendettement de l’État 87 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2402,7 +2324,6 @@ Le passage du PLF (463,2 M€) à la LFI (458,5 M€) s’est traduit par une mi
 Le programme 755 n’a pas bénéficié de reports de crédits en 2013. Compte tenu des ouvertures de crédits jugées suffisantes en LFI pour permettre le versement au Budget Général des recettes des dix premiers mois de l’année 2013 ainsi que les recettes des deux derniers mois de l’année 2012 conformément au mécanisme en vigueur, aucun report de crédit n’a été demandé en 2013. Le programme 755 n’a pas été affecté par la loi de finances rectificative de 2013. Il a tout de même bénéficié d’un redéploiement de recettes de 1,8 M€ faisant suite à la minoration des recettes affectées au P 753 (subvention à l’ANTAI). Néanmoins, le niveau des recettes du P 755 n’a pas été majoré en loi de finances rectificative car le niveau des ressources de la LFI 2013 était suffisant pour permettre un versement complémentaire de ce niveau-là au budget général.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Désendettement de l’État Programme n° 755 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -2517,7 +2438,6 @@ maximal des CP nécessaires après 2014 pour couvrir les engagements non couvert
 [^446]: 446 569 348 446 569 348 0
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 755 Désendettement de l’État 89 -->
 
 ### JUSTIFICATION PAR ACTION
 

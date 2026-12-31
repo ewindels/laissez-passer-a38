@@ -46,7 +46,6 @@ L’Assemblée nationale a adopté le projet de loi dont la teneur suit :
 Voir les numéros : 19 et 144. .............................................................................................................................................
 
 <!-- p. 3 -->
-<!-- entete-page: – 3 – -->
 
 TITRE IER
 
@@ -83,7 +82,6 @@ III. – L’exonération prévue au V du présent article est applicable à la 
 1° Elle bénéficie aux salariés liés à l’entreprise par un contrat de travail, aux intérimaires mis à disposition de l’entreprise utilisatrice, aux agents publics relevant de l’établissement public ou aux travailleurs handicapés liés à un établissement ou service d’aide par le travail mentionné à l’article L. 344-2 du code de l’action sociale et des familles par un contrat de soutien et d’aide par le travail mentionné à l’article L. 311-4 du même code à la date de versement de cette prime, à la date de dépôt de l’accord mentionné au IV du présent article auprès de l’autorité compétente ou à la date de la signature de la décision unilatérale mentionnée au même IV ;
 
 <!-- p. 4 -->
-<!-- entete-page: – 4 – -->
 
 # 7
 
@@ -110,7 +108,6 @@ V. – La prime de partage de la valeur attribuée dans les conditions prévues 
 La prime de partage de la valeur est assimilée, pour l’assujettissement à la contribution prévue à l’article L. 137-15 du code de la sécurité sociale, aux sommes versées au titre de l’intéressement mentionné au titre Ier du livre III de la troisième partie du code du travail.
 
 <!-- p. 5 -->
-<!-- entete-page: – 5 – -->
 
 # 13
 
@@ -141,7 +138,6 @@ La prime exonérée en application du premier alinéa du présent VI est incluse
 En cas de cumul de la prime exonérée en application du premier alinéa du présent VI avec celle prévue à l’article 4 de la loi n° 2021-953 du 19 juillet 2021 de finances rectificative pour 2021, le montant total exonéré d’impôt sur le revenu au titre des revenus de l’année 2022 ne peut excéder 6 000 euros.
 
 <!-- p. 6 -->
-<!-- entete-page: – 6 – -->
 
 # 20
 
@@ -190,7 +186,6 @@ b) La première phrase du second alinéa du II est ainsi modifiée :
 - après le mot : « impôts », la fin est ainsi rédigée : « , de 50 % lorsqu’elles relèvent du 2° du même 1 et de 34 % lorsqu’elles relèvent de l’article 102 ter du même code. » ;
 
 <!-- p. 7 -->
-<!-- entete-page: – 7 – -->
 
 # 9
 
@@ -245,7 +240,6 @@ b) La première phrase est ainsi modifiée :
 - au début, le mot : « Le » est remplacé par le mot : « Les » ;
 
 <!-- p. 8 -->
-<!-- entete-page: – 8 – -->
 
 # 22
 
@@ -300,7 +294,6 @@ b) Le cinquième alinéa est remplacé par trois alinéas ainsi rédigés :
 « b) Des taux applicables aux assurés dont ils sont les conjoints, en application des 1° et 2° de l’article L. 621-1 et de l’article L. 621-3. »
 
 <!-- p. 9 -->
-<!-- entete-page: – 9 – -->
 
 # 35
 
@@ -349,7 +342,6 @@ b) Le dernier alinéa est complété par une phrase ainsi rédigée : « Le reno
 « 2° L’employeur d’une entreprise de moins de cinquante salariés si, au terme d’une négociation engagée sur le fondement des 1° ou 3° du I, aucun accord n’a été conclu. Dans ce cas, un procès-verbal de désaccord est établi et consigne en leur dernier état les propositions respectives des parties. Le comité social et économique est consulté sur le projet de régime d’intéressement au moins quinze jours avant son dépôt auprès de l’autorité administrative.
 
 <!-- p. 10 -->
-<!-- entete-page: – 10 – -->
 
 # 10
 
@@ -398,7 +390,6 @@ VI. – Les IV et V du présent article sont applicables aux accords et règleme
 Le code du travail est ainsi modifié :
 
 <!-- p. 11 -->
-<!-- entete-page: – 11 – -->
 
 # 2
 
@@ -427,7 +418,6 @@ Le coût de la revalorisation opérée, en application du premier alinéa du pr�
 II. – Par dérogation au premier alinéa du IV de l’article L. 732-63 du code rural et de la pêche maritime, le montant du salaire minimum de croissance retenu pour le calcul du complément différentiel de points de retraite complémentaire obligatoire dont bénéficient les personnes non salariées des professions agricoles au titre des périodes comprises entre le 1er juillet 2022 et le 31 décembre 2022 est celui en vigueur le 1er juillet 2022.
 
 <!-- p. 12 -->
-<!-- entete-page: – 12 – -->
 
 ## Article 5 bis (nouveau)
 
@@ -470,7 +460,6 @@ Nonobstant les dispositions de l’article L. 161-22-1 A du code de la sécurit�
 I. – A. – Pour 2022, par anticipation et en remplacement de la révision annuelle prévue à l’article L. 823-4 du code de la construction et de l’habitation, les paramètres mentionnés aux 1° à 5° du même article L. 823-4 sont revalorisés de 3,5 % le 1er juillet 2022.
 
 <!-- p. 13 -->
-<!-- entete-page: – 13 – -->
 
 # 2
 
@@ -521,7 +510,6 @@ II ter (nouveau). – Par dérogation au II, dans les collectivités régies par
 II quater (nouveau). – Pour la collectivité de Corse, pour la fixation des indices de référence des loyers entre le troisième trimestre de l’année 2022 et le deuxième trimestre de l’année 2023, le représentant de l’État peut, par arrêté, moduler, dans la limite de 1,5 %, la variation mentionnée au II du présent article.
 
 <!-- p. 14 -->
-<!-- entete-page: – 14 – -->
 
 # 14
 
@@ -572,7 +560,6 @@ III. – Les II, II ter et II quater sont applicables à la fixation de l’indi
 5° Les dixième et dernier alinéas du VI de l’article 140 de la loi n° 2018-1021 du 23 novembre 2018 portant évolution du logement, de l’aménagement et du numérique ;
 
 <!-- p. 15 -->
-<!-- entete-page: – 15 – -->
 
 # 26
 
@@ -627,7 +614,6 @@ I. – Le livre II du code de la consommation est ainsi modifié :
 a) Au début du premier alinéa, est ajoutée la mention : « I. – » ;
 
 <!-- p. 16 -->
-<!-- entete-page: – 16 – -->
 
 # 4
 
@@ -662,7 +648,6 @@ b) Sont ajoutés des II à IV ainsi rédigés :
 « En application du premier alinéa du présent article, ne peuvent être imputées au consommateur aucune indemnité correspondant aux montants dus au titre de la fraction non échue de la période courant jusqu’à la fin de l’engagement contractuel, ni les sommes dues au titre de la résiliation anticipée. Les dettes éventuellement contractées auprès des fournisseurs d’accès à l’internet ou à un service de communications vocales font partie de plein droit du passif dressé par la commission de surendettement des particuliers dans les conditions fixées aux articles L. 723-1 à L. 723-4.
 
 <!-- p. 17 -->
-<!-- entete-page: – 17 – -->
 
 # 12
 
@@ -697,7 +682,6 @@ II. – Le I entre en vigueur à une date fixée par décret, qui ne peut être 
 I. – Le premier alinéa de l’article L. 112-10 du code des assurances est ainsi modifié :
 
 <!-- p. 18 -->
-<!-- entete-page: – 18 – -->
 
 # 2
 
@@ -754,7 +738,6 @@ a) Le I est complété par un alinéa ainsi rédigé :
 « L’injonction mentionnée au premier alinéa du présent I peut faire l’objet d’une mesure de publicité, dans des conditions fixées par décret en Conseil d’État. Dans ce cas, le professionnel est informé, lors de la procédure contradictoire préalable au prononcé de l’injonction, de la nature et des modalités de la publicité envisagée. La publicité est effectuée aux frais du professionnel qui fait l’objet de l’injonction. » ;
 
 <!-- p. 19 -->
-<!-- entete-page: – 19 – -->
 
 # 9
 
@@ -805,7 +788,6 @@ I. – Le code de la consommation est ainsi modifié :
 a) Après le mot : « habilités », sont insérés les mots : « et les officiers et agents de police judiciaire » ;
 
 <!-- p. 20 -->
-<!-- entete-page: – 20 – -->
 
 # 21
 
@@ -864,7 +846,6 @@ b) Les a et b du 2° sont ainsi rédigés :
 « b) Ordonner aux opérateurs et personnes mentionnés au 1° du présent article ou au 2 du I de l’article 6 de la loi n° 2004-575 du 21 juin 2004 précitée, en leur notifiant les adresses électroniques des interfaces en ligne dont les contenus sont manifestement illicites, de prendre toute mesure utile destinée à en limiter l’accès ; »
 
 <!-- p. 21 -->
-<!-- entete-page: – 21 – -->
 
 # 35
 
@@ -917,7 +898,6 @@ CHAPITRE IER
 Le code de l’énergie est ainsi modifié :
 
 <!-- p. 22 -->
-<!-- entete-page: – 22 – -->
 
 # 2
 
@@ -952,7 +932,6 @@ Le code de l’énergie est ainsi modifié :
 « Les opérateurs des infrastructures de stockage ne sont pas autorisés à utiliser les stocks de sécurité en dehors des conditions fixées par le décret prévu au quatrième alinéa du présent article et des modalités définies par la Commission de régulation de l’énergie.
 
 <!-- p. 23 -->
-<!-- entete-page: – 23 – -->
 
 # 10
 
@@ -979,7 +958,6 @@ Le code de l’énergie est ainsi modifié :
 Le premier alinéa de l’article L. 431-6-2 du code de l’énergie est complété par les mots : « ou demande à un gestionnaire de réseau de distribution alimenté par le réseau de transport de procéder à l’interruption nécessaire de la consommation des consommateurs finals agréés raccordés à ce réseau de distribution ».
 
 <!-- p. 24 -->
-<!-- entete-page: – 24 – -->
 
 ## Article 11 bis (nouveau)
 
@@ -1014,7 +992,6 @@ I. – La section 2 du chapitre III du titre IV du livre Ier du code de l’éne
 « Les mesures prévues aux 1° et 2° s’appliquent pendant la durée strictement nécessaire au maintien de la sécurité de l’approvisionnement. Elles sont proportionnées à la gravité de la menace pesant sur la sécurité d’approvisionnement en gaz naturel ou en électricité. Elles sont appliquées en priorité, compte tenu des contraintes liées à la sécurité d’approvisionnement, aux installations qui ne produisent pas en cogénération de l’électricité et de la chaleur valorisée. Les mesures prévues aux 1° et 2° ne s’appliquent pas aux installations de cogénération pour lesquelles un contrat d’obligation d’achat de l’électricité est en vigueur ou qui alimentent en énergie thermique un réseau de distribution de chaleur ou de froid répondant à la qualification de service public industriel et commercial au sens de l’article L. 2224-38 du code général des collectivités territoriales.
 
 <!-- p. 25 -->
-<!-- entete-page: – 25 – -->
 
 # 6
 
@@ -1047,7 +1024,6 @@ III (nouveau). – L’article L. 143-6-1 du code de l’énergie est abrogé ci
 I A. – S’il est nécessaire d’augmenter les capacités nationales de traitement de gaz naturel liquéfié afin d’assurer la sécurité d’approvisionnement, le ministre chargé de l’énergie peut décider de soumettre un terminal méthanier flottant ou un projet d’installation d’un tel terminal, qu’il désigne par arrêté, au régime défini au présent article.
 
 <!-- p. 26 -->
-<!-- entete-page: – 26 – -->
 
 # 2
 
@@ -1082,7 +1058,6 @@ Les gestionnaires de réseaux de transport de gaz naturel reversent à l’opér
 Lorsque les recettes issues de l’exploitation du terminal méthanier sont supérieures aux coûts associés à l’obligation de maintien en exploitation, l’excédent de recettes est reversé par l’opérateur aux gestionnaires de réseaux de transport de gaz naturel, selon des modalités fixées par la Commission de régulation de l’énergie.
 
 <!-- p. 27 -->
-<!-- entete-page: – 27 – -->
 
 # 10
 
@@ -1115,7 +1090,6 @@ La durée d’exploitation du terminal méthanier flottant mentionné au même p
 L’instruction des demandes préalables aux travaux et aménagements portuaires nécessaires à la réalisation du projet, notamment la demande de l’autorisation de construction et d’exploitation d’une canalisation de transport de gaz naturel prévue à l’article L. 555-1 du code de l’environnement, peut être conduite selon tout ou partie des règles dérogatoires prévues au présent article lorsque l’application des règles de droit commun est incompatible avec la finalité poursuivie par le projet, en particulier avec sa date de mise en service.
 
 <!-- p. 28 -->
-<!-- entete-page: – 28 – -->
 
 # 5
 
@@ -1154,7 +1128,6 @@ III. – Pour les seuls travaux et aménagements portuaires mentionnés au I du 
 1° La dérogation prescrit, avant l’engagement des travaux, les mesures d’évitement et de réduction des atteintes imposées au pétitionnaire ;
 
 <!-- p. 29 -->
-<!-- entete-page: – 29 – -->
 
 # 14
 
@@ -1181,7 +1154,6 @@ V. – Pour l’application de l’article L. 555-10 du code de l’environnemen
 2° Si les caractéristiques de la canalisation de transport ou des travaux ou aménagements liés à sa construction dépassent les seuils fixés en application de l’article L. 214-2 dudit code, un document indiquant les incidences des travaux de construction et d’exploitation de la canalisation sur la ressource en eau et décrivant, le cas échéant, les mesures envisagées afin d’assurer la compatibilité du projet avec le schéma directeur d’aménagement et de gestion des eaux et le schéma d’aménagement et de gestion des eaux.
 
 <!-- p. 30 -->
-<!-- entete-page: – 30 – -->
 
 # 20
 
@@ -1208,7 +1180,6 @@ VIII. – La dispense de procédure de sélection prévue à l’article L. 2122
 IX (nouveau). – (Supprimé)
 
 <!-- p. 31 -->
-<!-- entete-page: – 31 – -->
 
 CHAPITRE II
 
@@ -1237,7 +1208,6 @@ Le chapitre VI du titre Ier de l’ordonnance n° 2020-921 du 29 juillet 2020 po
 « II. – Lorsqu’il est conclu avec un salarié mentionné au 1° du I du présent article, et par dérogation aux articles L. 1242-8-1 et L. 1251-12-1 du code du travail, la durée totale du contrat de travail à durée déterminée ou du contrat de mission peut aller jusqu’à trente-six mois, compte tenu, le cas échéant, du ou des renouvellements intervenant dans les conditions prévues aux articles L. 1243-13-1 et L. 1251-35-1 du même code.
 
 <!-- p. 32 -->
-<!-- entete-page: – 32 – -->
 
 # 6
 
@@ -1270,7 +1240,6 @@ La section 2 du chapitre Ier du titre II du livre III du code de l’énergie es
 « Lors des périodes de forte tension sur le système électrique mentionnées au premier alinéa, la totalité des capacités d’effacement de consommation, de production et de stockage valorisées par des opérateurs d’ajustement sur le mécanisme d’ajustement mentionné à l’article L. 321-10, techniquement disponibles et non utilisées doit être mise à la disposition du gestionnaire du réseau public de transport par ces opérateurs, par l’intermédiaire du mécanisme d’ajustement. De même, la totalité des capacités d’effacement de consommation valorisées sur les marchés de l’énergie par des opérateurs d’effacement, techniquement disponibles et non utilisées doit être offerte à la vente sur ces marchés par ces opérateurs.
 
 <!-- p. 33 -->
-<!-- entete-page: – 33 – -->
 
 # 6
 
@@ -1307,7 +1276,6 @@ La section 2 du chapitre Ier du titre II du livre III du code de l’énergie es
 « Les exploitants des installations de production et de stockage concernées, le cas échéant, ne peuvent refuser cette mise à disposition. Les sites de consommation titulaires des contrats mentionnés au II de l’article L. 111-91 peuvent leur déléguer sa mise en œuvre.
 
 <!-- p. 34 -->
-<!-- entete-page: – 34 – -->
 
 # 8
 
@@ -1346,7 +1314,6 @@ Le code de l’énergie est ainsi modifié :
 « Un arrêté du ministre chargé de l’énergie, pris sur proposition de la Commission de régulation de l’énergie, détermine les conditions et précise les modalités selon lesquelles sont réattribués au fournisseur de secours les volumes d’électricité réservés, au titre de l’accès régulé à l’électricité nucléaire historique prévu à l’article L. 336-1, par un fournisseur défaillant ou par un fournisseur dont l’autorisation a été suspendue ou retirée. »
 
 <!-- p. 35 -->
-<!-- entete-page: – 35 – -->
 
 ## Article 18
 
@@ -1373,7 +1340,6 @@ TITRE IV
 I. – Le chapitre II du titre II du livre II de la troisième partie du code des transports est ainsi modifié : 1
 
 <!-- p. 36 -->
-<!-- entete-page: – 36 – -->
 
 # 2
 
@@ -1436,7 +1402,6 @@ b) La deuxième phrase du même I est ainsi modifiée :
 - à la fin, les mots : « de la commande de l’opération de transport à sa date de réalisation » sont remplacés par les mots : « du contrat à la date de réalisation de l’opération de transport » ;
 
 <!-- p. 37 -->
-<!-- entete-page: – 37 – -->
 
 # 17
 
@@ -1491,7 +1456,6 @@ II. – Les articles L. 3222-1 et L. 3222-2 du code des transports, dans leur r�
 III. – Le VIII bis de l’article 60 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020 est abrogé.
 
 <!-- p. 38 -->
-<!-- entete-page: – 38 – -->
 
 TITRE V
 
@@ -1528,7 +1492,6 @@ L’article 265 ter du code des douanes est complété par des 5 et 6 ainsi réd
 Après le mot : « conséquences », la fin de l’article 76 de la loi n° 2022-217 du 21 février 2022 relative à la différenciation, la décentralisation, la déconcentration et portant diverses mesures de simplification de l’action publique locale est ainsi rédigée : « des classements pris en application de l’arrêté du 17 mars 1978 relatif au classement des communes par zones géographiques et de l’article R. 304-1 du code de la construction et de l’habitation, dans leur rédaction en vigueur à la date de publication de la loi n°     du      portant mesures d’urgence pour la protection du pouvoir d'achat. Ce rapport évalue :
 
 <!-- p. 39 -->
-<!-- entete-page: – 39 – -->
 
 # 2
 

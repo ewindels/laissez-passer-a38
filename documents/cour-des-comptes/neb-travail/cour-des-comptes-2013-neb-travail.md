@@ -103,7 +103,6 @@ L’exercice 2013 a été marqué à la fois par des mesures nouvelles en direct
 [^13]: 13 rue Cambon – 75100 PARIS 01 – Téléphone : + 33.1.42.98.98.28 – Télécopie : + 33.1.42.98.59.82
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 5 -->
 
 L’exécution budgétaire a été correctement maîtrisée, mais il a fallu des  ouvertures de crédits en cours de gestion pour financer les contrats aidés, couvrir les besoins du Fonds de solidarité et supporter les nouveaux contrats de génération, créés par la loi du 1er mars 2013, par un recours aux crédits mis en réserve et au décret d’avance. Au total, les crédits non consommés ont été de 281 M€ en AE et 273 M€ en CP sur l’ensemble de la mission. Le plafond d’emplois a augmenté en LFI du fait du rattachement de la délégation générale à l’emploi et à la formation professionnelle (DGEFP : + 262 ETPT).
 
@@ -116,7 +115,6 @@ En matière d’évaluation de la performance, la refonte des indicateurs n’es
 En conclusion, si aucune irrégularité n’a été notée sur l’exercice 2013 (notamment au regard de la mise en réserve des crédits et des faibles reports sur 2014), la Cour souligne les marges de progrès existantes en matière de prise en compte de la performance pour l’allocation des crédits et, surtout, les risques de soutenabilité budgétaire au regard de la programmation des finances publiques.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ##### ___________ PRINCIPALES RECOMMANDATIONS __________
 
@@ -129,7 +127,6 @@ En conclusion, si aucune irrégularité n’a été notée sur l’exercice 2013
 \4. Présenter de manière précise la distinction entre dépenses obligatoires, inéluctables et autres, telles qu’elles sont définies à l’article 95 du décret n°2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 7 -->
 
 ## Introduction et présentation
 
@@ -148,7 +145,6 @@ Quatre programmes, dont le périmètre a évolué par rapport à 2012, constitue
 [^1]: 1 Le solde est principalement financé par la contribution exceptionnelle de solidarité (1 385 M€).
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Plus des trois-quarts des crédits de la mission sont affectés à des dépenses d’intervention. Les crédits d’investissement sont quasi-inexistants (0,04%). Les dépenses de fonctionnement représentent 15,2% et les dépenses de personnel 5 % des crédits.
 
@@ -161,7 +157,6 @@ Les programmes 111 (0,6 % des crédits) et 155 (6,6 %) ont pour responsables, re
 L’essentiel des crédits de la mission est géré au niveau national. Au niveau déconcentré, la mise en œuvre des quatre programmes ressort du champ de compétence des directions régionales des entreprises, de la concurrence, de la consommation, du travail et de l’emploi (DIRECCTE), créées en 2011 sous la double autorité des ministres chargés du travail et de l’emploi, d’une part, et de l’économie, d’autre part.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 9 -->
 
 ## I - Les dépenses de l’exercice et la gestion des crédits
 
@@ -182,7 +177,6 @@ En revanche, la « garantie jeunes », expérimentée à partir du 1er octobre  
 [^2]: 2 Transférée aux régions depuis la loi du 27 février 2002, cette indemnité fait l’objet d’un versement compensatoire aux régions à partir des crédits du programme 103.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ### A - L’exécution des crédits de la mission en 2013
 
@@ -217,7 +211,6 @@ Les crédits non consommés s'élèvent à 281 M€ en AE (dont 27 %  au titre d
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 11 -->
 
 Les crédits non consommés dépassent les ouvertures de crédits en décret d'avance de fin d’année 2013, pour les CP (268,55  M€ pour 225,1 M€) comme pour les AE (276,66 M€ pour 209,5 M€).
 
@@ -248,7 +241,6 @@ L’augmentation de la dépense en AE a bénéficié aux dépenses d’intervent
 La LFI 2013 marque une priorité en faveur de l’augmentation des aides à l’emploi. Les crédits  sur le programme 102, le plus important de la mission, augmentent de 44 % en AE et de 6,4 % en CP :
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 <!-- tableau id=p012-t191 pages=12 -->
 - **Titre** : Crédits inscrits en LFI au titre des programmes 102 et 103
@@ -272,7 +264,6 @@ Le CBCM a effectué un certain nombre de remarques sur la présentation des prog
 Le CBCM a souligné notamment la nécessité de présenter de manière plus précise dans les travaux budgétaires intermédiaires (document prévisionnel de gestion des emplois et des crédits et document de répartition initiale des crédits et des emplois)3 les hypothèses de financement des nouveaux dispositifs intervenant en cours d’année (comme la création des contrats de génération par la loi du 1er mars 2013), et le changement de périmètre des contrats aidés (allongement de la durée, intégration de nouveaux bénéficiaires).
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 13 -->
 
 La DGEFP, dans sa réponse, indique qu’elle présente déjà de manière exhaustive au CBCM les évolutions à venir et leur traduction financière, à l’occasion des comptes rendus de gestion (CRG) des mois de mai et septembre. De plus, elle présente également les risques financiers induits par les projets de réforme, même si ceux-ci  ne sont pas encore définitivement arbitrés. L’information au CBCM lui apparaît donc complète et sincère. La DGEFP précise néanmoins que la programmation initiale a pu, dans le passé, présenter une insuffisance pour l’état des restes à payer dus au titre du stock de contrats aidés de l’année antérieure. Depuis 2013, elle s’efforce donc de présenter une programmation intégrant précisément les restes à payer.
 
@@ -285,7 +276,6 @@ En ce qui concerne le programme 103, le CBCM a émis un avis favorable tout en r
 Le CBCM a observé que l’essentiel des économies sur le programme 103 était réalisé sur deux postes principaux : les dépenses de compensation d’exonérations de cotisations sociales pour lesquelles la programmation est fondée sur les échéanciers en cours de discussion, et la subvention à l’AFPA au titre de la participation au service public de la formation professionnelle, qui ne figure plus sur ce programme mais sur 3 Ces documents sont élaborés en janvier, mai et septembre.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 le CAS « participation financière de l’État ». Il a souligné  également les dégradations de prévisions de dépenses sur les dépenses de guichet (activité partielle + 25 M€, contrat de sécurisation professionnelle + 20M€).
 
@@ -328,7 +318,6 @@ le CAS « participation financière de l’État ». Il a souligné  également 
 Une réserve de droit commun de 6 % a été appliquée sur les quatre programmes, conformément à la circulaire du ministère du budget du 29 novembre 2012 relative à la mise en œuvre des mesures visant à assurer le respect en gestion du plafond de dépense global de la loi de finances initiale pour 2013. Sur les programmes 102 et 103, cette  réserve a été appliquée de façon homogène sur l’ensemble des lignes budgétaires.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 15 -->
 
 Conformément à la circulaire du ministère du budget du 9 août 2012 relative au cadre budgétaire et comptable des opérateurs de l’Etat et des établissements publics nationaux pour 2013, les mises en réserve de crédits à appliquer aux subventions pour charges de service public ont été minorées afin de tenir compte de la part des dépenses de personnel dans les budgets des opérateurs (0,5 % sur la part des dépenses de personnel, 6 % sur les autres dépenses). Ces gels ont représenté entre 2 % (ASP, Pôle emploi, Centre INFFO, ANSES, CEE, CEREQ) et 4 % (ANACT, INTEFP) des crédits inscrits en LFI 2013.
 
@@ -345,7 +334,6 @@ Enfin, s’agissant des crédits gelés sur le titre 2, ils ont été annulés p
 La majoration des crédits disponibles provient des reports de 2012 (149 M€ en AE et 274,7 M€ en CP) et des crédits ouverts par le décret d'avance du 28 novembre 2013. Les reports de 2011 sur 2012 s’étaient élevés à 486 M€ en AE (+ 88 % par rapport à 2011) et à 332 M€ en CP (+ 137 % par rapport à 2011). Ils avaient principalement concerné les allocations de solidarité pour les demandeurs d’emploi et l’aide aux TPE.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Les lois de finances rectificatives ont très peu modifié les crédits votés en loi de finances initiale (annulation de 50 M€ sur le programme 103 en AE et CP), contrairement au décret d'avance de fin novembre.
 
@@ -366,7 +354,6 @@ Le Fonds de solidarité a vu ses besoins augmenter (+ 209 M€ par rapport à la
 [^4]: 4 Les AE sont différentes des CP, car elles sont engagées en totalité lors de la signature du contrat, tandis que le versement se fait chaque mois en CP.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 17 -->
 
 Le décret d’avance a répondu à l’urgence des paiements destinés aux bénéficiaires de contrats aidés par l’agence des services de paiement (ASP) et aux besoins en trésorerie du Fonds de solidarité pour le versement de l’ASS. Ces paiements ne pouvaient pas attendre les derniers jours de décembre et la publication de la loi de finances rectificative.
 
@@ -389,7 +376,6 @@ Sur le programme 111, aucune charge à payer n’est recensée fin 2013, mais un
 Sur les programmes 102 et 103, aucune opération n’a été différée ou annulée, les réserves ayant été levées au moment adéquat, ce qui a permis de ne pas peser sur les trésoreries des opérateurs qui auraient pu être mis en difficulté pour payer les allocations et autres prestations aux bénéficiaires finaux (ménages ou entreprises). Il en est de même pour les programmes 111 et 155.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 #### 6 - Le recours à la fongibilité
 
@@ -408,7 +394,6 @@ Les dépenses de personnel de la mission sont intégralement retracées en créd
 Le plafond d’emplois de la mission est fixé en LFI à 10 072 en 2013 (contre 9 899 ETPT en 2012), en hausse de 173 ETPT. Ces effectifs représentent environ un cinquième des 46 038 ETP des opérateurs (sous plafond), dont 44 742 pour Pôle emploi sous plafond en LFI 20135.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 19 -->
 
 Les économies enregistrées sur les emplois de la mission sont réelles en 2013 comme en 2012, mais il faut compter avec le transfert des personnels entrants (+314 ETPT dont +262 pour la DGEFP). Elles pèsent néanmoins peu en comparaison des variations touchant le plafond d’ETP de Pôle emploi qui a obtenu 2 000 embauches en CDI supplémentaires pour faire face à la hausse continue du chômage.
 
@@ -431,7 +416,6 @@ Au total, entre 2010 et 2013, le plafond d’emplois de la mission Travail et em
 [^5]: 5 Le plafond d’emploi des opérateurs est exprimé en ETP (effectifs présents à une date donnée), alors que celui des services de l’Etat est exprimé en ETPT (effectifs présents sur l’année). Pôle emploi a 44 742 emplois sous plafond et 2 680 emplois hors plafond opérateurs, soit 47 422.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 <!-- tableau id=p020-t201 pages=20 -->
 - **Titre** : Evolution du plafond d’emplois de la mission
@@ -486,7 +470,6 @@ importants constatés sur le premier semestre dans le contexte de réorganisatio
 [^6]: 6 Compte d’affectation spéciale.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 21 -->
 
 - les mesures catégorielles mises en œuvre en faveur des agents du programme (2,9 M€), - l’impact du glissement vieillesse-technicité GVT (3,2 M€).
 
@@ -509,7 +492,6 @@ Les dépenses d'intervention, d'un montant d’environ 8 Md€ en CP en  LFI 201
 - dépenses dites de guichet (4,84 Md€ en CP : allocations du régime de solidarité chômage, dotation générale de décentralisation (finançant notamment le versement des primes aux apprentis par les régions), aides à l'alternance (y compris la compensation d'exonération de charges sociales).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 - dépenses dites discrétionnaires (3,15 Md€ en CP) : principalement financement des contrats aidés, mais aussi des maisons de l'emploi, par exemple.
 
@@ -538,7 +520,6 @@ L’exécution 2013, quant à elle, est stable par rapport à 2012. Cette évolu
 Les programmes 102 et 103 ne comportent aucune dépense d'investissement.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 23 -->
 
 Les dépenses d’investissement des programmes 111 et 155  sont, selon les gestionnaires de  4,8 M€ en AE et 4,7 M€ en CP en exécution 2013. Pour le programme 155, ces dépenses regroupent les dépenses informatiques gérées en immobilisations corporelles (matériels) et incorporelles (logiciels) et les dépenses d’immobilier et d’équipement (achat de véhicules).
 
@@ -553,7 +534,6 @@ En ce qui concerne les dépenses fiscales rattachées au programme 103, elles n�
 [^7]: 7 Le plan de lutte contre la pauvreté annoncé en janvier 2013 comporte une mesure visant à fusionner la PPE et le RSA activité. 8 Dégageant 340 M€ d'économies sur ce poste.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 <!-- tableau id=p024-t171 pages=24 -->
 | Principales dépenses fiscales sur impôts (d'un montant supérieur à 100 M€) | Chiffrage pour 2013 |
@@ -581,7 +561,6 @@ En ce qui concerne les dépenses fiscales rattachées au programme 103, elles n�
 La DLF  a annoncé l’an passé différentes mesures pour améliorer le pilotage des dépenses fiscales. D’une part, la loi de programmation des finances publiques pour les années 2012 à 2017 a tracé une trajectoire en recettes et en dépenses qui « nécessite une maîtrise accrue des dépenses fiscales », dont le montant total doit être stabilisé en valeur absolue.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 25 -->
 
 D’autre part, des conférences fiscales, inspirées des conférences budgétaires, devaient être mises en place au printemps 2013 pour l’élaboration du budget 2014. La DGFIP indiquait : « Les responsables de programme seront amenés à proposer dans ce cadre des réductions ou suppressions de dépenses fiscales sur la base des évaluations disponibles ou qu’ils auront eux-mêmes effectuées. Les conférences fiscales devraient permettre de faire le point sur les suites données au rapport d’évaluation des dépenses fiscales et des niches sociales publié en 2011. Une telle démarche serait de nature à améliorer effectivement le pilotage des dépenses fiscales, en associant les responsables de programme et la DLF, comme le recommande la Cour. »
 
@@ -598,7 +577,6 @@ Dix opérateurs sont rattachés à la mission Travail et emploi, comme en 2012 :
 -au titre du programme 102 : tutelle principale : Pôle emploi, Fonds de solidarité, Établissement public d’insertion de la défense (EPIDe) - tutelle secondaire : Agence de services et de paiement (ASP) ;
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 - au titre du programme 103 : Centre Inffo ;
 
@@ -617,7 +595,6 @@ Dans le prolongement des évolutions antérieures (diminution des dépenses de f
 [^9]: 9 Circulaire du Premier ministre du 11 mai 2010.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 27 -->
 
 Les opérateurs des programmes 155 et 111 ont appliqué ces dispositions. De 2010 à 2013, l’impact de la diminution de leur subvention est de 8 M€, soit -18 %, les plus fortes baisses relatives concernant le CEREQ (- 61 %) et le CEE (- 25 %).
 
@@ -645,7 +622,6 @@ S’agissant de Centre Inffo, la dotation a augmenté de 29% conformément au co
 La DGEFP est attentive à verser les montants prévus aux opérateurs en temps opportun pour leur éviter des problèmes de trésorerie. La seule difficulté de trésorerie évoquée par Pôle emploi provient du versement tardif (solde sur janvier 2014) des montants dus par le ministère de l'intérieur au titre du financement de l'allocation temporaire d'attente pour les demandeurs d'asile, ce qui constitue une difficulté récurrente.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ## III - Régularité, performance, soutenabilité
 
@@ -664,7 +640,6 @@ Pour autant, la NEB 2012 soulignait que des progrès ont été réalisés et que
 Par ailleurs, la DGEFP veille à la cohérence entre les indicateurs présentés dans les projets annuels de performance et ceux qui sont inscrits dans les conventions signées avec les opérateurs. La convention tripartite signée entre l'Etat, l'Unédic et Pôle emploi en janvier 2012 a ainsi donné 10 Sur les 13 indicateurs du programme 102, sept sont alimentés par Pôle emploi, les autres le sont par les missions locales, l'EPIDe et enfin les structures d'insertion par l'activité économique. 11 Nouvel accompagnement pour la création et la reprise d’entreprise.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 29 -->
 
 lieu à une modification de certains indicateurs accompagnant le projet de loi de finances pour 2013 (par exemple le taux de retour à l’emploi durable).
 
@@ -696,7 +671,6 @@ La mission Travail et emploi est très sensible à la conjoncture économique. L
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 <!-- tableau id=p030-t173 pages=30 -->
 | Total – en M€ | 2012 › AE | 2012 › CP | 2013 › AE | 2013 › CP | 2014 › AE | 2014 › CP |
@@ -719,7 +693,6 @@ La LFI 2013 s’est écartée de la trajectoire prévue au titre de l’exercice
 Selon les gestionnaires, l’année 2013 doit être appréhendée comme le point de départ d’un nouveau budget triennal. La Cour ne peut que souligner le risque en termes de soutenabilité, au sens de l’article 66 du décret du 7 novembre 2012, de cet écart par rapport à la loi de programmation pluriannuelle.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 31 -->
 
 ## IV - Les recommandations de la Cour
 
@@ -740,7 +713,6 @@ Selon le ministère, la démarche de performance et les choix budgétaires n’a
 Sans contester la nécessité de disposer d’analyses plus fines et actualisées en vue de présenter les prévisions d’exécution les plus fiables possibles, la DGEFP reconnaît ne pas disposer des moyens suffisants pour établir un modèle économétrique très précis sur l’ASS. Elle se fonde sur les prévisions de Pôle emploi ainsi que sur les informations du Fonds de solidarité qui gère le dispositif pour établir ses prévisions. Enfin, elle précise que le versement au Fonds de solidarité s’effectue sous la forme d’une subvention d’équilibre, en fonction des recettes propres de l’opérateur (1 % solidarité, prélèvement de solidarité sur les revenus du patrimoine et les produits de placement) qui rendent plus complexe le décaissement à prévoir.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 \4. Inclure dans le PAP des éléments d’évaluation des dépenses fiscales rattachées à la mission et permettant de justifier leur maintien.
 
@@ -757,6 +729,5 @@ Cette recommandation n’a pas été suivie : le ministère reconnaît  que les 
 2) Mettre en œuvre, dès le projet annuel de performance (PAP) pour les programmes 102 et 103, un lien entre les indicateurs de performance constatés et l’allocation des ressources en fonction des résultats relevés; 3) Poursuivre l’amélioration des documents budgétaires intermédiaires, en précisant les ajustements intervenus en cours de gestion sur les dotations d’aides à l’emploi, en fonction de la conjoncture économique, des décisions gouvernementales et des hypothèses de financement ;
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 33 -->
 
 4) Présenter de manière précise la distinction entre dépenses obligatoires, inéluctables et autres, telles qu’elles sont définies à l’article 95 du décret n°2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique

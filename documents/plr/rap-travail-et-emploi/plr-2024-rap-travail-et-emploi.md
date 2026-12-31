@@ -183,7 +183,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Travail et emploi
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -210,7 +209,6 @@ La voie de l’apprentissage a poursuivi sa dynamique en 2024 en s’inscrivant 
 Le programme 111 « Amélioration de la qualité de l’emploi et des relations du travail » concourt à l’amélioration des conditions d’emploi et de travail des salariés du secteur concurrentiel (20,27 millions de personnes au deuxième trimestre 2024). Il s’appuie sur plusieurs leviers : la qualité du droit, sa diffusion, le contrôle de sa mise en œuvre, le conseil et le soutien au dialogue social.
 
 <!-- p. 9 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 9 -->
 
 En matière prud’homale, après l’instauration du nouveau cycle conventionnel de formation continue des conseillers prud’hommes, l’année 2024 a été dédiée à un suivi renforcé de ces nouvelles conventions et au développement d’actions d’animation des réseaux avec les organismes de formation.
 
@@ -229,7 +227,6 @@ L’année 2024 a également été marquée par la transformation de Pôle emplo
 Dans ce contexte, le Réseau pour l’emploi (RPE), nouvelle gouvernance du service public pour l’emploi émanant de la réforme pour le plein emploi, s’est constitué en 2024 ; il renforce la coordination et la coopération entre les acteurs de l’emploi et de l’insertion, notamment France Travail, les missions locales, les Cap emploi et les conseils départementaux. Il s’est déployé progressivement en fin d’année 2024, au niveau local, avec l’installation de comités territoriaux pour l’emploi aux niveaux régional, départemental et local.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLRG – RAP – Budget général / Budget annexe -->
 
 Les moyens déployés par l’État auprès des structures de l’insertion par l’emploi (en particulier les structures de l’insertion par l’activité économique/IAE) ont permis de poursuivre la consolidation du secteur. Un travail de concertation a été conduit avec le secteur et l’ensemble de ses partenaires au cours de la première partie de l’année 2024 pour améliorer en particulier le ciblage des publics les plus éloignés du marché du travail avec notamment des ateliers plus spécifiques axés sur la place des bénéficiaires du RSA dans l’IAE.
 
@@ -254,7 +251,6 @@ S’agissant du programme 155, conformément aux engagements gouvernementaux, le
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 11 -->
 
 ##### OBJECTIFS ET INDICATEURS LES PLUS REPRESENTATIFS DE LA MISSION
 
@@ -310,14 +306,12 @@ Les résultats sont issus de l’enquête ACEMO de l’année N qui interroge le
 ##### La place de la négociation d’entreprise a été renforcée par les ordonnances de septembre 2017 qui réaffirment l’importance de la négociation au niveau de la branche dans la construction de l’ordre social en prévoyant sa
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLRG – RAP – Budget général / Budget annexe -->
 
 primauté dans treize domaines. Elles consacrent en particulier son rôle dans les domaines présentant des enjeux de régulation de la concurrence, tout en veillant à la prise en compte des spécificités et des besoins des petites entreprises. Dans ce cadre, la procédure d’extension connaît deux évolutions majeures introduites par les ordonnances n° 2018-1385 et 2018-1388 du 22 septembre 2017 relatives au renforcement de la négociation collective : d’une part la Ministre ne peut étendre que les accords qui contiennent des clauses relatives aux TPE, et d’autre part, est instauré un groupe d’experts chargé d’apprécier les impacts sociaux-économiques de l’extension des accords. C’est dans ce contexte qu’il convient de lire les résultats des indicateurs présentés ci-dessus.
 
 Les ordonnances Travail de 2017 sont venues renforcer la place de la négociation d’entreprise dans les plus petites entreprises. L’ordonnance n° 2017-1385 du 22 septembre 2017 a en effet rendu possible la conclusion d’un accord dans les entreprises de moins de 11 salariés et a élargi les possibilités de négocier un accord dans les entreprises de 11 à 49 salariés en agissant sur les modalités de négociation et en la rendant possible sur tous les thèmes ouverts à la négociation collective d’entreprise par le code du travail. La dernière enquête sur le dialogue social en entreprise fait apparaître une baisse de la part des entreprises ayant négocié une fois dans l’année ainsi que de la part des salariés concernés par la négociation d’un accord dans l’année ; la baisse reste toutefois relativement contenue, y compris par rapport à 2022. Elle traduit la volonté des partenaires sociaux de maintenir un dialogue social dynamique, notamment dans les plus petites entreprises.
 
 <!-- p. 13 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 13 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -362,7 +356,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION
 
@@ -432,10 +425,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 15 -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE
 
@@ -497,14 +488,12 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 17 -->
 
 <!-- p. 19 -->
 
 # PROGRAMME 102 : Accès et retour à l'emploi
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -523,7 +512,6 @@ La loi pour le plein emploi permet également un renforcement des actions d’ac
 En parallèle, l’expérimentation de l’accompagnement rénové des bénéficiaires du RSA s’est poursuivie en 2024. Dans le cadre de la réforme, le lancement de pilotes visant à coconstruire, sur un bassin cible, une offre rénovée concernant l’accompagnement des bénéficiaires du RSA a été proposé aux départements. Ils visent notamment la fluidification de l’entrée dans le parcours, un accompagnement socio-professionnel individualisé et intensif (15h minimum d’activités par semaine en cible) et la mobilisation d’outils numériques communs. En 2024, 31 départements sont devenus pilotes aux côtés de 18 départements ayant démarré en 2023. Au total, ce sont près de 80 000 allocataires qui ont bénéficié de ce nouvel accompagnement. Enfin, afin d’améliorer l’adéquation entre les besoins des entreprises et les compétences des demandeurs d’emploi, l’État a poursuivi le financement sur le programme 103 « Accompagnement des mutations économiques et développement de l’emploi » et dans le cadre du plan d’investissement dans les compétences (PIC), des formations d’adaptation aux postes déployées par l’opérateur France Travail : les préparations opérationnelles à l’emploi individuelles (PŒI) et l’action de formation préalable au recrutement (AFPR), lorsque l’entreprise a déposé une offre d’emploi et les préparations opérationnelles à l’emploi collectives (POEC), lorsque des besoins ont été identifiés par les opérateurs de compétences (OPCO) sur un métier et dans un territoire donné.
 
 <!-- p. 21 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 21 -->
 
 ##### 2. Amélioration et territorialisation des dispositifs en faveur de l’emploi des personnes les plus éloignées du marché du travail
 
@@ -538,7 +526,6 @@ Le soutien aux entreprises adaptées s’est également poursuivi en 2024 : les 
 Les expérimentations du CDD Tremplin et de l’entreprise adaptée de travail temporaire (EATT) ont été pérennisées par la loi du 18 décembre 2023 à compter du 1er janvier 2024. Pour 2024, sur les 339 entreprises adaptées ayant conclu des CDD tremplin, on décompte 1 175 ETP soit 2 583 salariés. Les 30 EATT en activité ont accompagné près de 286 ETP soit 1 695 personnes. Enfin, l’implantation des entreprises adaptées en établissement pénitentiaire s’est poursuivie, 9 structures disposant d’un contrat d’implantation. S’agissant de l’accompagnement des jeunes les plus éloignés du marché du travail vers l’emploi durable, le contrat d’engagement jeune (CEJ) a été mis en œuvre par France Travail et les missions locales. En 2024, 285 793 jeunes sont entrés en CEJ, dont 200 354 en missions locales et 85 439 à France Travail (données au 26 mars 2025). Parmi ces jeunes, 68,7 % étaient âgés de moins de 22 ans et 89,3 % non diplômés ou diplômés niveau bac. Une feuille de route nationale a été mise en place pour l’année 2024 en lien avec les opérateurs et déclinée territorialement. Celle-ci vise notamment à renforcer les contacts avec le monde de l’entreprise le plus tôt possible dans le parcours, améliorer le partage de l’offre de service existante et le recours aux solutions structurantes et à renforcer l’accompagnement des publics les plus fragiles. Par ailleurs, 242 667 jeunes sont entrés en parcours contractualisé d’accompagnement vers l’emploi et l’autonomie (PACEA). L’enveloppe consacrée à l’allocation ponctuelle mobilisable au cours d’un PACEA a permis de verser au moins une allocation à 108 466 jeunes.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLRG – RAP – Budget général / Budget annexe -->
 
 Les actions dédiées au repérage et à la remobilisation des publics très éloignés de l’emploi se sont également poursuivies dans le cadre du volet « jeunes en rupture » du CEJ, dispositif créé en 2022 sous forme d’appel à projets pour repérer et remobiliser les jeunes les plus en difficulté. Sans qu’une nouvelle vague d’appel à projets ne soit lancée en 2024, cette année a été marquée par la poursuite des actions engagées par les porteurs de projet sélectionnés en 2022 et 2023. A la fin de 2024, 26 058 jeunes ont été repérés et remobilisés depuis le lancement des projets, dont près de la moitié sont déclarés comme décrocheurs scolaires par les porteurs de projet et 85 % comme peu ou pas qualifiés. Parmi les bénéficiaires, plus de la moitié a trouvé une solution d’accompagnement (dont 8 542 en CEJ) ou un emploi ou une formation. Enfin, en 2024, le nombre de jeunes accueillis à l’EPIDE est en augmentation et l’établissement affiche un taux d’occupation à 89,3 %. Les Écoles de la deuxième chance ont accueilli 17 161 stagiaires, dont 12 263 nouveaux entrants.
 
@@ -573,7 +560,6 @@ Enfin, la DGEFP porte des actions de soutien à l’entrepreneuriat dans le cadr
 ##### INDICATEUR 3.5 : Part des travailleurs handicapés éligibles aux aides dans les entreprises adaptées hors expérimentation sortis en emploi durable
 
 <!-- p. 23 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 23 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -633,7 +619,6 @@ L’accès à des CDI, CDD de 6 mois ou plus ou missions d’intérim de 6 mois 
 Les emplois salariés parmi les employeurs non couverts par la DSN (notamment les particuliers employeurs) ne sont pas pris en compte. L’indicateur ne prend pas en compte non plus les retours à l’emploi dans la fonction publique.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLRG – RAP – Budget général / Budget annexe -->
 
 Biais et limites :
 
@@ -668,7 +653,6 @@ En 2023, le nombre de retours à l’emploi a diminué (-6 %) dans des proportio
 En 2024, le nombre de retours à l’emploi continue de baisser (-1 %) alors que le nombre de demandeurs d’emploi augmente sur la période (+0,6 %), conduisant à une réduction de 0,1 point du taux de retour à l’emploi des demandeurs d’emploi (à 8,8 %). Concernant le nombre de retours à l’emploi durable, la valeur provisoire pour l’année 2023 a bien évolué. Il est passé de 2 866 988 à 3 141 844. Pour 2024, nous estimons à date le nombre de retours à l’emploi durable à 3 186 214. Ce chiffre est susceptible d’évoluer en cours de l’année 2025.
 
 <!-- p. 25 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 25 -->
 
 #### INDICATEUR
 
@@ -723,7 +707,6 @@ Mode de calcul : le taux de personnes accédant à l’emploi durable est calcul
 Numérateur : nombre de personnes ayant accédé à un emploi durable dans les 6 mois qui suivent l’inscription,
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLRG – RAP – Budget général / Budget annexe -->
 
 Dénominateur  : nombre de personnes inscrites sans être présentes le mois précédent l’inscription,
 
@@ -764,7 +747,6 @@ Champ :
 Ensemble des formations suivies par les demandeurs d’emploi inscrits à France Travail, à l’exclusion des formations de remise à niveau/savoirs de base et remobilisation, qu’elles soient financées par France Travail ou par une autre structure, et quelle que soit la rémunération perçue par le demandeur d’emploi. Les formations de « Remise à niveau » et « (Re)mobilisation » sont identifiées à partir d’une nomenclature CNEFOP / CARIF-OREF (les modalités 4 et 5 de la variable relative à l’objectif du plan de formation sont exclues du champ de cet indicateur).
 
 <!-- p. 27 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 27 -->
 
 Calcul de la donnée mensuelle :
 
@@ -807,7 +789,6 @@ Cette augmentation s’explique par une attention accrue portée à l’accompag
 Il convient de souligner une différence de 4,6 points, en baisse par rapport à 2023 (5 points en 2023) entre le taux d’accès à l’emploi 6 mois après la fin d’une formation prescrite par France Travail pour les hommes (60,5 %) et pour les femmes (55,9 %).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLRG – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -881,7 +862,6 @@ Taux de réponse à l’enquête : 7,5 % en moyenne en 2024
 Calcul :
 
 <!-- p. 29 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 29 -->
 
 - Numérateur : nombre de répondants se déclarant « très satisfaits » et « assez satisfaits » à l’enquête.
 
@@ -940,7 +920,6 @@ Hors offres clôturées pour motif disparition du besoin (ces offres ne pouvant 
 Une offre d’emploi est considérée comme pourvue si on peut y associer un recrutement objectivé par la DSN, la DPAE ou un bulletin de salaire. La mesure s’appuie aussi également sur les informations recueillies auprès de l’employeurs sur l’issue de l’offre d’emploi.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLRG – RAP – Budget général / Budget annexe -->
 
 Numérateur : nombre d’offres pourvues (hors particulier employeur, offres détectées non conformes ou frauduleuses, contrat de moins de 30 jours, offres clôturées pour motif disparition du besoin)
 
@@ -959,7 +938,6 @@ Ce nouvel indicateur est issu du pilotage des chantiers des politiques prioritai
 La performance continue de l’indicateur depuis 2018, passant de 78,6 % à 81,5 % d’offres pourvues parmi celles déposées sur le site de France Travail, s’explique notamment par l’attention particulière accordée au pilotage des offres non pourvues.
 
 <!-- p. 31 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 31 -->
 
 #### OBJECTIF 3 – Mobiliser au mieux les outils d'insertion professionnelle au bénéfice des personnes les plus éloignées du marché du travail
 
@@ -1002,7 +980,6 @@ Emploi : nombre de personnes en emploi durable, en contrat aidé, en intérim / 
 Dénominateur :
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLRG – RAP – Budget général / Budget annexe -->
 
 Nombre total de sortants de contrats aidés interrogés au cours de l’année.
 
@@ -1048,7 +1025,6 @@ Numérateur :
 Dénominateur : nombre de sorties observées au cours de l’année ou du semestre de l’année N, hors sorties caractérisées comme « transfert d’employeur ».
 
 <!-- p. 33 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 33 -->
 
 Définition des sortants :
 
@@ -1103,7 +1079,6 @@ Commentaires :
 Les travailleurs handicapés désignent les bénéficiaires d’une reconnaissance administrative du handicap ouvrant potentiellement droit à l’OETH tels que listés à l’article L.5212-13 du Code du travail (titulaires d’une RQTH, pensionnés d’invalidité, titulaires d’une rente pour accident du travail ou maladie professionnelle, militaires de guerre et assimilés, titulaires de la carte d’invalidité ou de l’allocation aux adultes handicapés (AAH)). Le repérage des travailleurs handicapés dans les données de la Statistique du Marché du Travail (STMT) est imparfait, ce qui est susceptible de biaiser le taux de reprise d’emploi estimé.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -1147,7 +1122,6 @@ Numérateur : nombre de jeunes en PACEA en sortie emploi ou alternance.
 Dénominateur : nombre de jeunes sortis de PACEA, c’est-à-dire le nombre de jeunes sortis de PACEA dans la période. Ces jeunes ont une situation de catégorie « Emploi » ou « Contrat en Alternance » (contrat d’apprentissage et contrat de professionnalisation) le jour de la sortie du PACEA ou dans les 30 jours suivant la sortie.
 
 <!-- p. 35 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 35 -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -1186,7 +1160,6 @@ L’objectif de cet indicateur est de mettre en avant le « turn over » et la m
 Parmi les travailleurs handicapés éligibles aux aides en entreprise adaptée (EA), hors dispositifs de transition professionnelle, la part de ceux qui sont sortis en emploi durable s’élève à 1,1 % en 2024 contre 1,5 % en 2023 et
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLRG – RAP – Budget général / Budget annexe -->
 
 1,9 % en 2022. Ce résultat en baisse par rapport aux années précédentes peut s’analyser à l’aune de deux facteurs principaux :
 
@@ -1195,7 +1168,6 @@ Parmi les travailleurs handicapés éligibles aux aides en entreprise adaptée (
 - D’autre part, si en 2024, le marché du travail affiche des signes de stabilité, une contraction de l’activité est observée au dernier trimestre. La remontée des défaillances y compris parmi les entreprises adaptées et celle du nombre de demandeurs d’emploi, se traduit par une hausse du nombre de demandeurs d’emploi tout public, favorisent une position d’attente des EA. Elles démontrent une préférence pour le maintien des salariés dans les structures : Il est constaté une augmentation de 2,03 % des sorties en emploi durable vers l’entreprise adaptée avec ou sans aide au poste entre 2023 et 2024 (taux de sorties en emploi durable vers les entreprises adaptées : 20,84 % en 2023 et 22,87 % en 2024).
 
 <!-- p. 37 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 37 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1242,7 +1214,6 @@ Parmi les travailleurs handicapés éligibles aux aides en entreprise adaptée (
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p038-t136 pages=38 lignes="Prévision LFI 2024|Consommation 2024" -->
 - **Titre** : 2024 / CREDITS DE PAIEMENT
@@ -1285,7 +1256,6 @@ Parmi les travailleurs handicapés éligibles aux aides en entreprise adaptée (
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 39 -->
 
 ##### 2023 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -1327,7 +1297,6 @@ Parmi les travailleurs handicapés éligibles aux aides en entreprise adaptée (
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p040-t136 pages=40 lignes="Prévision LFI 2023|Consommation 2023" -->
 - **Titre** : 2023 / CREDITS DE PAIEMENT
@@ -1367,7 +1336,6 @@ Parmi les travailleurs handicapés éligibles aux aides en entreprise adaptée (
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 41 -->
 
 <!-- tableau id=p041-t152 pages=41 -->
 - **Titre** : PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
@@ -1404,7 +1372,6 @@ Parmi les travailleurs handicapés éligibles aux aides en entreprise adaptée (
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES MOUVEMENTS DE CREDITS
 
@@ -1455,7 +1422,6 @@ Parmi les travailleurs handicapés éligibles aux aides en entreprise adaptée (
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 43 -->
 
 <!-- tableau id=p043-t136 pages=43 -->
 - **Titre** : LOI DE FINANCES DE FIN DE GESTION
@@ -1499,7 +1465,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -1550,7 +1515,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 45 -->
 
 La sous-exécution par rapport à la LFI 2024 correspond principalement aux mesures d’économies prises à la suite des annulations de crédits intervenues par décret du 21 février 2024 portant annulation de crédits (-228 M€ en AE et en CP) ainsi qu’à l’annulation de réserve de précaution (-210 M€ en AE et -277 M€ en CP).
 
@@ -1593,7 +1557,6 @@ Le décret n° 2024-124 du 21 février 2024 a annulé un montant de 228 M€ en 
 La loi de finances de fin de gestion a annulé les crédits mis en réserve.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -1617,7 +1580,6 @@ Divers mouvements de surgel et de dégel sont intervenus dans le cadre des opér
 Il apparaît ainsi que 109 M€ ont été surgelés en AE et en CP, puis 228 M€ en AE et en CP ont été dégelés en début d’année avant d’être annulés par le décret d’annulation. La réserve de précaution, au moment du dépôt du projet de loi de finances de fin de gestion, s’élevait à 242,9 M€ en AE et 243,4 M€ en CP. Cette réserve de précaution a été annulée par la loi n° 2024-1167 du 6 décembre 2024 de finances de fin de gestion pour 2024 à hauteur de 209,7 M€ en AE et 277,2 M€ en AE.
 
 <!-- p. 47 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 47 -->
 
 ### Dépenses pluriannuelles
 
@@ -1673,7 +1635,6 @@ Le nouveau SI Emploi intègrera dès sa conception les principes suivants :
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p048-t130 pages=48 -->
 - **Titre** : Évolution du coût et de la durée
@@ -1685,7 +1646,6 @@ Le nouveau SI Emploi intègrera dès sa conception les principes suivants :
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 49 -->
 
 <!-- tableau id=p049-t171 pages=49 -->
 - **Titre** : SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1719,7 +1679,6 @@ Le nouveau SI Emploi intègrera dès sa conception les principes suivants :
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2024 + reports 2023 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -1755,7 +1714,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 51 -->
 
 <!-- tableau id=p051-t141 pages=51 -->
 - **Titre** : Participation de l’État au financement du régime de solidarité du chômage
@@ -1801,7 +1759,6 @@ L’exécution 2024 est assez proche des montants inscrits en LFI, le taux d’e
 Les dépenses, dont le détail est présenté ci-dessous, ont été engagées afin de couvrir les soldes de paiement au titre des cohortes 2009 et 2010 (rétablissement exceptionnel du dispositif, les cohortes antérieures à cette période sont retracées dans les dépenses du Fonds de solidarité), les entrées dans le dispositif étant clôturées depuis le 1er janvier 2011. Les crédits inscrits en LFI 2024 s’élevaient à 1,0 M€ en autorisations d’engagement et en crédits de paiement pour couvrir le coût du stock des entrées antérieures à 2011.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLRG – RAP – Budget général / Budget annexe -->
 
 En 2024, l’État a effectivement versé à France Travail 0,15 M€ en autorisations d’engagement et en crédits de paiement.
 
@@ -1839,7 +1796,6 @@ Cette dépense constitue un transfert aux ménages.
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 53 -->
 
 <!-- tableau id=p053-t157 pages=53 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -1884,7 +1840,6 @@ Des éléments détaillés sur la gestion de France Travail sont disponibles dan
 Les maisons de l’emploi (MDE) sont des structures ayant une double mission :
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLRG – RAP – Budget général / Budget annexe -->
 
 - la participation au développement de l’anticipation des mutations économiques à travers notamment la gestion prévisionnelle des emplois et des compétences (GPEC) et l’ingénierie de développement de l’emploi ;
 
@@ -1913,7 +1868,6 @@ L’exécution 2024 s’élève à 609,6 M€ en AE et 599,9 M€ en CP. En AE, 
 Cette dépense constitue un transfert aux autres collectivités.
 
 <!-- p. 55 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 55 -->
 
 ##### Contractualisation avec les départements pour l’insertion et l’emploi et expérimentations de l’accompagnement rénové des bénéficiaires du RSA
 
@@ -1938,7 +1892,6 @@ Enfin, le solde de la convention État-France Travail 2023 relative à l’expé
 Les problèmes de mobilité constituent un frein majeur à l’insertion, en particulier dans de nombreux territoires ruraux. On estime que 20 % de la population active rencontre des difficultés à se déplacer en France et que 28 % des personnes en insertion professionnelle abandonnent leur emploi ou leur formation pour des raisons de mobilité : elles n’ont pas accès aux moyens de transport, n’ont pas de véhicules ou n’ont pas le permis de conduire.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLRG – RAP – Budget général / Budget annexe -->
 
 3,15 M€ ont été ouverts en CP en LFI 2024 afin de financer les restes à payer de conventions antérieures. La consommation des crédits s’est élevée à – 0,3 M€ en AE et 2,5 M€ en CP. En AE, cette exécution intègre 0,5 M€ de retraits d’engagements juridiques, dont 14 084 € ont été recyclés. Retraitée de ces éléments, l’exécution est de 0,2 M€ en AE.
 
@@ -1959,7 +1912,6 @@ Un deuxième appel à projets « Augmentation du nombre de facilitateurs et de c
 La LFI 2024 prévoyait 5,7 M€ en AE et en CP. La consommation des crédits s’est élevée à 4,49 M€ en AE et 4,57 M€ en CP. En AE, cette exécution intègre 84 k€ de retraits d’engagements juridiques. Retraitée de ces éléments, l’exécution est de 4,57 M€ en AE. En nomenclature, cette dépense constitue un transfert aux autres collectivités.
 
 <!-- p. 57 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 57 -->
 
 #### SOUS-ACTION
 
@@ -1994,7 +1946,6 @@ Des précisions complémentaires sont apportées dans la partie « Opérateurs �
 ##### DÉPENSES D’INVESTISSEMENT Agence de services et de paiement (ASP)
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLRG – RAP – Budget général / Budget annexe -->
 
 18,92 M€ de subvention d’investissement, en autorisations d’engagement et en crédits de paiement, étaient inscrits en LFI 2024 afin de permettre à l’ASP de moderniser ses systèmes d’information dans un contexte où le volume de paiements à réaliser se maintient à un niveau très élevé.
 
@@ -2030,7 +1981,6 @@ En LFI 2024, la dotation investissement du GIP Plateforme de l’inclusion s’�
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 59 -->
 
 <!-- tableau id=p059-t157 pages=59 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -2084,7 +2034,6 @@ L’exécution est ainsi décomposée :
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLRG – RAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -2111,7 +2060,6 @@ Le financement apporté par l’État à chaque contrat est déterminé par :
 - la durée totale de la prise en charge par l’État : la circulaire du 7 février 2024 préconisait une durée moyenne de 9,9 mois pour les PEC et de 8,3 mois pour les CIE jeunes.
 
 <!-- p. 61 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 61 -->
 
 ##### Les modalités de gestion du dispositif
 
@@ -2146,7 +2094,6 @@ C’est cette exécution qui constitue la référence Chorus justifiée dans les
 L’exécution 2024 pour les PEC s’élève à 292,5 M€ en AE et 139,2 M€ en CP. Ces dépenses ont couvert le règlement des factures à l’ASP au titre des prescriptions de décembre 2023 à novembre 2024.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLRG – RAP – Budget général / Budget annexe -->
 
 A fin 2024, on recense au total 54 688 PEC prescrits sur l’année (données arrêtées au 22er mars 2025) financés avec un taux de prise en charge de 51,2 % du SMIC horaire brut, une quotité horaire hebdomadaire de 23,5 heures et une durée moyenne de 9,9 mois. En 2024, environ 16,7 % des PEC ont fait l’objet d’un cofinancement des conseils départementaux, soit une baisse par rapport à l’exécution 2023 (le taux de cofinancement y était alors de 17,7 %). Dans le même temps, la part de bénéficiaires du RSA a augmenté, entre 2023 et 2024 de 31 % à 32 % des titulaires d’un PEC.
 
@@ -2181,7 +2128,6 @@ En LFI 2024, les crédits prévus pour le coût du stock des contrats aidés pre
 En nomenclature, les dépenses relatives aux PEC constituent un transfert aux autres collectivités et les dépenses afférentes aux CIE jeunes constituent un transfert aux entreprises.
 
 <!-- p. 63 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 63 -->
 
 #### SOUS-ACTION
 
@@ -2200,7 +2146,6 @@ L’exécution Chorus 2024 se répartit de la manière suivante :
 L’écart à la LFI 2024 correspond donc à une sous-exécution de 133,1 M€ en autorisations d’engagement et à une sous-exécution de 133,2 M€ en crédits de paiement. Il convient de noter que les crédits relatifs aux CDI inclusion et aux contrats passerelles sont exécutés sur les différentes lignes afférentes aux aides au poste classiques des cinq catégories de SIAE.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLRG – RAP – Budget général / Budget annexe -->
 
 Concernant les contrats de professionnalisation IAE, l’exécution réelle de Pôle emploi est à hauteur de 183 847 €. Cependant, en raison de la non-consommation à date de l’avance initiale versée (2,4 M€ hors frais de SI), aucun paiement n’a été effectué par l’État en 2024.
 
@@ -2225,7 +2170,6 @@ La LFI 2024 prévoyait le financement par l’État de 100 237 ETP financés par
 La répartition effective de ces ETP entre les différents types de structures de l’IAE diffère de celle initialement affichée dans le PAP pour 2024, en raison principalement du financement d’un nombre plus important d’ETP en ACI : les ACI représentent ainsi 45 % des aides au poste financées contre 42 % initialement inscrits en PAP 2024. L’aide au poste en ACI étant plus élevée que dans les autres types de structures de l’IAE, cette répartition conduit à ce que, à enveloppe budgétaire constante, le nombre total d’ETP réalisés soit inférieur à celui initialement programmé. Cette situation est rendue possible par le fait que la ventilation des financements entre catégories de SIAE relève d’une décision au niveau des services déconcentrés de l’État. Une telle marge de manœuvre permet à l’État d’adapter localement l’allocation des ressources en fonction de la réalité du tissu économique et associatif, de la dynamique de projets des structures, et de la performance de ces dernières.
 
 <!-- p. 65 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 65 -->
 
 ##### 1.1 - Associations intermédiaires (AI)
 
@@ -2260,7 +2204,6 @@ En nomenclature, cette dépense représente un transfert aux entreprises.
 Les crédits prévus en LFI pour 2024 étaient de 12,96 M€ en autorisations d’engagement et en crédits de paiement. La dépense sur l’exercice 2024 s’élève à 11,24 M€ en autorisations d’engagement et en crédits de paiement.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLRG – RAP – Budget général / Budget annexe -->
 
 Au 10 mars 2025, on recense 1 520 ETP réalisés dans les EITI en 2024. Le sous-jacent en LFI 2024 était de 1 988 ETP financés par l’État.
 
@@ -2281,7 +2224,6 @@ Ce dispositif, créé par la loi n° 2020-1577 du 14 décembre 2020 relative au 
 La LFI pour 2024 prévoyait 0,02 M€ en autorisations d’engagement et en crédits de paiement. L’exécution sur ces lignes est 0,02 M€ en autorisations d’engagement et en crédits de paiement.
 
 <!-- p. 67 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 67 -->
 
 ##### 2. Fonds de développement de l’inclusion (FDI)
 
@@ -2300,7 +2242,6 @@ En 2024, l’association Convergence a perçu des financements à hauteur de 8,4
 - SEVE Emploi Il s’agit d’un dispositif qui vise à renforcer le retour à l’emploi durable de salariés en insertion en passant par la formation-action de SIAE aux techniques de médiation active. La médiation active repose sur des mises en situation professionnelle dans une entreprise de droit commun afin de valoriser in situ la qualité du travail et faire émerger des besoins réciproques d’emploi. En 2024, 91 SIAE ont bénéficié du programme SEVE 1 (délivrance d’une formation-action d’un an à la médiation active pour l’emploi à destination de l’ensemble des équipes permanentes des SIAE) et 39 SIAE du programme SEVE 2 (mise en place d’un service d’accompagnement dans l’emploi par des SIAE volontaires ayant suivi le programme SEVE 1). En 2024 , l’expérimentation a proposé une troisième année d’accompagnement, le programme SEVE 3, qui a pour but de consolider la médiation interne dans les structures afin de favoriser leur mise en autonomie. Le programme SEVE 3 a bénéficié à 42 SIAE en 2024.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLRG – RAP – Budget général / Budget annexe -->
 
 En 2024, SEVE Emploi a perçu des financements à hauteur de 4,5 M€ en AE et de 4,5 M€ en CP.
 
@@ -2327,7 +2268,6 @@ Les publics éligibles à la prime sont les jeunes en insertion de la tranche d�
 La création du fonds d’inclusion dans l’emploi (FIE) en 2018, et plus précisément la circulaire FIE du 7 février 2024, permet la mobilisation d’une partie des crédits alloués à l’insertion par l’activité économique en faveur de projets territoriaux innovants, dans la limite de 0,44 % des autorisations d’engagement attachées à l’enveloppe notifiée pour l’IAE. Les initiatives territoriales permettent de soutenir des projets créateurs d’emplois ou favorisant l’insertion mais qui n’entreraient pas dans le cadre spécifique précis des dispositifs existants. Sont soutenus des projets s’orientant principalement vers des actions de coordination des acteurs pour la mobilisation des clauses sociales, l’accompagnement des employeurs de PEC dans la mise en œuvre d’une démarche de qualité et de renforcement du tutorat.
 
 <!-- p. 69 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 69 -->
 
 7,3 M€ en autorisations d’engagement et 7,2 M€ en crédits de paiement ont été utilisés dans le cadre de ce dispositif. Les projets soutenus dans le cadre des initiatives territoriales couvrent des thématiques très diversifiées. Certaines sont néanmoins récurrentes, bien que proposées sous différentes formes :
 
@@ -2362,7 +2302,6 @@ La dépense sur l’exercice 2024 s’élève à 15,03 M€ en AE et CP. L’éc
 Cette dépense constitue en nomenclature un transfert aux autres collectivités.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLRG – RAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -2385,7 +2324,6 @@ L’exécution des dépenses s’élève en crédits budgétaires à 425,0 M€ 
 Par ailleurs, alors que la LFI 2024 prévoyait une contribution de l’Agefiph à hauteur de 50 M€, celle-ci ne s’est finalement élevée qu’à 15 M€. En prenant en compte le report vers 2024 du versement de 25 M€ réalisé par l’Agefiph à la fin de l’année 2023, la contribution de l’association au financement des entreprises adaptées a atteint 40 M€ en 2024. A noter en outre que le Conseil d’administration de l’Agefiph a décidé, en février 2025, de compléter sa contribution au titre de l’année 2024 par un versement additionnel de 16,6 M€, lequel sera rattaché à l’exercice 2025.
 
 <!-- p. 71 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 71 -->
 
 Fin 2024, on recense la réalisation de 24 947 ETP en aides au poste classiques, 286 ETP en EATT, 36 ETP en mises à disposition, 1 175 ETP en CDD Tremplin et 18 ETP en établissement pénitentiaire, soit un total 26 462 ETP réalisés sur l’année.
 
@@ -2406,7 +2344,6 @@ Les crédits prévus en LFI 2024 s’élevaient à 4,0 M€ en autorisations d�
 Cette dépense de titre 6 constitue un transfert aux autres collectivités.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLRG – RAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -2447,7 +2384,6 @@ L’écart entre la LFI 2024 et l’exécution 2024 s’explique par un nombre d
 Au 31 décembre 2024, les ETP effectivement pris en charge au titre du financement de la CDE étaient de 2 562. Les ETP moyens pris en charge au titre du financement de la CDE étaient de 2 254 en 2024.
 
 <!-- p. 73 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 73 -->
 
 #### SOUS-ACTION
 
@@ -2487,7 +2423,6 @@ Cette dépense constitue en nomenclature un transfert aux autres collectivités.
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p074-t157 pages=74 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -2522,7 +2457,6 @@ Cette dépense constitue en nomenclature un transfert aux autres collectivités.
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 75 -->
 
 #### SOUS-ACTION
 
@@ -2547,7 +2481,6 @@ Pour les jeunes accompagnés par France Travail, aucun versement n’a été eff
 Cette dépense constitue un transfert aux ménages. Contrat d’engagement jeune
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLRG – RAP – Budget général / Budget annexe -->
 
 Le Contrat d’engagement jeune (CEJ), créé par la loi n° 2021-1900 du 30 décembre 2021 de finances pour 2022, constitue une modalité distincte du parcours contractualisé d’accompagnement vers l’emploi et l’autonomie (PACEA), avec lequel il coexiste.
 
@@ -2580,7 +2513,6 @@ Le montant de l’allocation est revalorisé le 1er avril de chaque année, par 
 Un montant de 787,38 M€ en autorisations d’engagement et en crédits de paiement a été ouvert en LFI 2024 au titre de l’allocation CEJ, dont 159,33 M€ en autorisations d’engagement et en crédits de paiement pour les jeunes suivis par France Travail, et 628,05 M€ en autorisations d’engagement et en crédits de paiement pour les jeunes accompagnés en mission locale.
 
 <!-- p. 77 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 77 -->
 
 En application du décret n° 2024-124 du 21 février 2024 portant annulation de crédits, 29,52 M€ d’économies ont été arbitrées en autorisations d’engagement et en crédits de paiement, réparties entre 18,52 M€ sur le financement de l’allocation pour les jeunes suivis en mission locale (ces économies correspondant à l’effet de la limitation du nombre d’entrées en CEJ à 200 000 contre 215 000 anticipés) et 11,0 M€ sur le financement de l’allocation pour les jeunes accompagnés par France Travail (correspondant à la baisse de 15 000 entrées sur le périmètre France Travail). L’exécution 2024 s’élève à 793,0 M€ en autorisations d’engagement et en crédits de paiement, dont 151,04 M€ en autorisations d’engagement et crédits de paiement pour les jeunes accompagnés par France Travail et 641,96 M€ en autorisations d’engagement et crédits de paiement pour les jeunes accompagnés en mission locale.
 
@@ -2601,7 +2533,6 @@ En LFI 2024, 34,63 M€ en autorisations d’engagement et en crédits de paieme
 CEJ - Logement
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLRG – RAP – Budget général / Budget annexe -->
 
 Il est également à noter qu’un montant de 8 M€ en autorisations d’engagement et en crédits de paiement initialement prévu sur le programme 102 pour la prise en charge du volet logement de l’appel à projets « Jeunes en rupture » a également été annulé au titre du décret n° 2024-124 du 21 février 2024 portant annulation de crédits.
 
@@ -2628,7 +2559,6 @@ En 2024, l’établissement a admis environ 4 192 jeunes dans ses 20 centres (ta
 La subvention de fonctionnement de l’État votée en LFI pour 2024 s’élevait pour le programme 102 à 69,99 M€ en autorisations d’engagement et en crédits de paiement.
 
 <!-- p. 79 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 79 -->
 
 Le total des crédits disponibles, à la suite de la loi n° 2024-1167 du 6 décembre 2024 de finances de fin de gestion pour 2024, était de 66,96 M€ en autorisations d’engagement et en crédits de paiement.
 
@@ -2665,7 +2595,6 @@ Une convention pluriannuelle pour la période 2024-2026 conclue avec le collecti
 - L’animation, la gestion, l’évolution et la promotion de la plate-forme 1jeune1mentor.fr.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLRG – RAP – Budget général / Budget annexe -->
 
 En LFI 2024, 1,38 M€ sont ouverts en autorisations d’engagement et en crédits de paiement sur ce dispositif. L’exécution 2024 s’élève à 0,95 M€ en autorisations d’engagement et 1,11 M€ en crédits de paiement. L’exécution en crédits de paiement correspond au solde de l’avenant 2023 à la convention pluriannuelle 2021-2023 et au versement des 2/3 de la subvention due au titre de l’année 2024. Cette dépense constitue un transfert aux autres collectivités. EPIDE - Allocations
 
@@ -2684,7 +2613,6 @@ En 2024, environ 17 161 jeunes ont été accueillis, dont 12 263 nouveaux entran
 Le tableau ci-dessous reprend, hors produits comptables, les ressources agrégées des écoles de la deuxième chance en 2022 et 2023, dernières données disponibles à date, l’année 2024 n’étant pas encore consolidée.
 
 <!-- p. 81 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 81 -->
 
 La dotation inscrite en LFI pour 2024 était de 29,5 M€ en autorisations d’engagement et en crédits de paiement. Le total des crédits disponibles, à la suite de loi n° 2024-1167 du 6 décembre 2024 de finances de fin de gestion pour 2024, était de 27,19 M€ en autorisations d’engagement et 27,83 M€ en crédits de paiement.
 
@@ -2693,7 +2621,6 @@ Les dépenses 2024 s’élèvent à 27,06 M€ en autorisations d’engagement e
 ##### DÉPENSES D’INVESTISSEMENT
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### EPIDE-Investissement
 
@@ -2718,7 +2645,6 @@ Lancé en septembre 2021, le volet « emploi-insertion » du plan Marseille en G
 La consommation des crédits s’est élevée à 1,44 M€ en autorisations d’engagement et 4,61 M€ en crédits de paiement pour lancer ces différentes actions qui se poursuivront en 2025. En autorisations d’engagement, cette exécution intègre 66 750 € de REJB n’ayant pas donné lieu à recyclage. Retraitée de ces éléments, l’exécution s’élève à 1,50 M€ en AE.
 
 <!-- p. 83 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 83 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2767,7 +2693,6 @@ La consommation des crédits s’est élevée à 1,44 M€ en autorisations d’
 Réalisation 2024
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p084-t114 pages=84 -->
 | Opérateur financé (Programme chef de file) › Nature de la dépense | Autorisations d’engagement | Crédits de paiement |
@@ -2805,7 +2730,6 @@ Réalisation 2024
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 85 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPERATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -2847,7 +2771,6 @@ Réalisation 2024
 Le schéma d’emplois de France Travail en 2024 est de -652 ETP correspondant à 6 301 entrées et 6 953 sorties s’agissant des emplois sous plafond. Hors plafond, les entrées s’élèvent à 2 140 entrées et 2 394 sorties en 2024.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -2872,7 +2795,6 @@ Il en résulte un solde budgétaire positif de 9 160 901 € pour un niveau glob
 L’année 2024 est marquée par une légère hausse du taux d’occupation des centres à hauteur de 89,35 %, contre 88,25 % en 2023.
 
 <!-- p. 87 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 87 -->
 
 L’établissement a accueilli 4 192 volontaires à l’insertion sur l’année 2024. La hausse de l’activité de l’établissement s’accompagne du déploiement de plusieurs mesures en année pleine dont l’organisation de séjours de remobilisation et de stages d’immersion en direction des jeunes résidant dans les quartiers prioritaires de la politique de la ville. En 2024, l’EPIDE a ainsi accentué son action en faveur des quartiers prioritaires de la politique de la ville, pour atteindre un taux de jeunes résidant en QPV de 35 % (+3 points par rapport à l’année précédente).
 
@@ -2918,7 +2840,6 @@ Les recettes perçues en 2024 par l’EPIDE sont composées :
 - De ressources fléchées PIC à hauteur de 5,9 M€. A noter qu’un versement de 8,2 M€ issu du plan d’investissement dans les compétences (PIC) a été effectué à la fin de l’année 2024, sans que cette recette ne soit toutefois titrée dans le cadre du compte financier.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2024
 
@@ -2964,7 +2885,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 89 -->
 
 <!-- tableau id=p089-t151 pages=89 -->
 - **Titre** : TRESORERIE
@@ -3024,7 +2944,6 @@ Le niveau de trésorerie non fléchée représente, à fin 2024, 99 jours de fon
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p090-t151 pages=90 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DEPENSES PAR DESTINATION
@@ -3086,7 +3005,6 @@ Le niveau de trésorerie non fléchée représente, à fin 2024, 99 jours de fon
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 91 -->
 
 <!-- tableau id=p091-t151 pages=91 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPERATEUR
@@ -3118,7 +3036,6 @@ Le GIP a ainsi pour objet de :
 - mettre en œuvre des actions en matière numérique pour d’une part diminuer le nombre de personnes invisibles ou NEETs et, d’autre part, fluidifier les parcours dans une logique « sans couture ». L’objectif est donc d’augmenter la part des publics identifiés qui ont effectivement accès à une solution satisfaisante pour avancer dans leur parcours vers l’emploi ;
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLRG – RAP – Budget général / Budget annexe -->
 
 - participer, dans le cadre du pilotage national assuré par la Délégation générale à l’emploi et la formation professionnelle (DGEFP), à la fourniture des éléments statistiques offrant une vue réelle et consolidée des politiques d’inclusion dans l’emploi ;
 
@@ -3139,7 +3056,6 @@ Chaque membre du Groupement contribue sous la forme de :
 - locaux ou d’équipements.
 
 <!-- p. 93 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 93 -->
 
 <!-- tableau id=p093-t165 pages=93 -->
 - **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
@@ -3170,7 +3086,6 @@ Les crédits de la subvention de 8,39 M€ ont été fléchés de la manière su
 - 4,77 M€ pour des dépenses d’investissement.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2024
 
@@ -3224,7 +3139,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 - Les autres produits atteignent 564 383 €.
 
 <!-- p. 95 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 95 -->
 
 Les charges enregistrées sur l’exercice sont de 8 773 514 € (4 157 680 € en 2023), dont 3 214 277 € de masse salariale (2 998 687 € en 2023) et 5 559 237 € de charges de fonctionnement (dont 2,5 M€ d’amortissement).
 
@@ -3275,7 +3189,6 @@ Le niveau de trésorerie est de 3,4 M€ fin 2024 contre 2,7 M€ fin 2023, soit
 (1) La réalisation reprend la présentation du RAP 2023. (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2024.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 PLRG – RAP – Budget général / Budget annexe -->
 
 En 2024, la masse salariale représente 3 214 277 €, soit une consommation des crédits disponibles après le vote du budget rectificatif (3,23 M€) à hauteur de 99,4 %.
 
@@ -3314,7 +3227,6 @@ En 2024, année de création de l’opérateur, l’activité de France Travail 
 - une coordination renforcée avec les acteurs du réseau pour l’emploi pour l’accompagnement au recrutement des entreprises ;
 
 <!-- p. 97 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 97 -->
 
 - la simplification et le renouvellement des instances de gouvernance entre les différents acteurs du réseau pour l’emploi à chaque échelon territorial.
 
@@ -3383,12 +3295,10 @@ Au total, le financement des formations et dispositifs supplémentaires dans le 
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 PLRG – RAP – Budget général / Budget annexe -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2024. Leur réalisation 2023 est sans objet. En LFI 2024, la subvention pour charges de service public de France Travail au titre du programme 102 s’élevait à 1 350,0 M€ en AE et en CP. La dépense s’élève en 2024 à 1 316,9 M€ en AE et en CP. L’écart de 33,1 M€ par rapport à la LFI s’explique par l’application d’une réserve de précaution sur la subvention pour charges de service public de France Travail.
 
 <!-- p. 99 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 99 -->
 
 ##### COMPTE FINANCIER 2024
 
@@ -3440,7 +3350,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 France Travail a également inscrit dans ses produits 2024 d’autres subventions à hauteur de 5 385,7 M€ dont 4 820 M€ au titre de la contribution de l’assurance chômage et d’autres produits à hauteur de 565,7 M€ dont 147,2 M€ au titre de financement européens (FSE), 73,8 M€ au titre de l’accompagnement CSP (contrats de sécurisation professionnelle) et 246,9 M€ d’autres produits divers.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 PLRG – RAP – Budget général / Budget annexe -->
 
 L’écart entre les ressources indiquées dans le budget initial et l’exécution finale s’explique principalement par la non prise en compte dans le budget initial 2024 de certains financements au titre du plan d’investissement dans les compétences (essentiellement les pactes régionaux d’investissement dans les compétences). Il convient de noter que cela n’a pas d’incidence sur le résultat net, étant donné que ces ressources viennent strictement compenser les charges associées à ces plans.
 
@@ -3476,7 +3385,6 @@ La trésorerie disponible en fin d’année s’établit à 564,5 M€ soit une 
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 101 -->
 
 <!-- tableau id=p101-t151 pages=101 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPERATEUR
@@ -3502,7 +3410,6 @@ Les 1 461 ETPT rémunérés par d’autres collectivités ou organismes correspo
 # PROGRAMME 103 : Accompagnement des mutations économiques et développement de l'emploi
 
 <!-- p. 104 -->
-<!-- entete-page: 104 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -3529,7 +3436,6 @@ Le programme 103 finance l’accompagnement des branches professionnelles et des
 Construire une société de compétences Le premier plan d’investissement dans les compétences (PIC), qui ciblait notamment le financement de la formation des demandeurs d’emploi, a pris fin en 2023. Le nouveau cycle pluriannuel 2024-2027 de pactes régionaux s’est traduit par la signature en 2024 d’un Protocole cadre pluriannuel entre les régions et l’État ; il vise à renforcer l’effort financier des régions en matière de formation professionnelle, à prendre en compte les spécificités des situations régionales, à favoriser l’accès à la formation des personnes les plus éloignées de l’emploi et à apporter une réponse renforcée aux besoins des secteurs en tension.
 
 <!-- p. 105 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 105 -->
 
 En 2024, plus de la moitié des bénéficiaires (52 %) sont des personnes peu diplômées, dont une majorité est constituée de jeunes (56 %). Bien que les investissements (tous financeurs confondus) aient été majoritairement orientés vers les formations certifiantes, la part des entrées en formation certifiante a reculé ces dernières années, passant de 43 % en 2022 à 41 % pour l’ensemble du public en 2024. Ce recul a été particulièrement marqué pour les jeunes de moins de 26 ans entre 2023 (45 %) et 2024 (41 %), ainsi que pour les demandeurs d’emploi de longue durée.
 
@@ -3548,7 +3454,6 @@ En 2024, le dispositif emplois francs destiné aux habitants des quartiers prior
 Soutenir la dynamique de l’alternance au service de l’emploi L’alternance a continué d’être une priorité en 2024 en raison de ses résultats positifs en matière d’insertion professionnelle. En janvier 2024, 66 % des apprentis de niveau CAP à BTS étaient en emploi salarié six mois après leur sortie d’études. 27 % des sortants travaillent chez l’employeur où ils ont effectué leur apprentissage.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 PLRG – RAP – Budget général / Budget annexe -->
 
 L’aide à l’embauche d’apprentis a été maintenue en 2024 pour tous les nouveaux contrats, avec un montant de 6 000 € par contrat signé.
 
@@ -3575,7 +3480,6 @@ L’Agence pour la formation professionnelle des adultes (Afpa) Depuis 2023, les
 Centre inffo Opérateur du ministère du Travail, Centre Inffo constitue l’échelon national de l’information et de la documentation dans le domaine de la formation professionnelle. Il élabore, capitalise et diffuse l’information et la documentation d’intérêt national, plus particulièrement, aux pouvoirs publics, partenaires sociaux et professionnels de l’orientation et de la formation. En 2024, Centre Inffo a poursuivi ses actions pour promouvoir les innovations, observer le secteur de la formation, faciliter les échanges entre les acteurs et les professionnaliser. Le corner de l’innovation a accueilli 17 start-ups actives, avec la création d’un nouveau site dédié.
 
 <!-- p. 107 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 107 -->
 
 ##### RECAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -3614,7 +3518,6 @@ Centre inffo Opérateur du ministère du Travail, Centre Inffo constitue l’éc
 ##### INDICATEUR 5.1 : Nombre d'emplois francs signés au 31 décembre de l'année considérée
 
 <!-- p. 108 -->
-<!-- entete-page: 108 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3659,7 +3562,6 @@ L’instruction de février 2024 précitée fixe comme axes prioritaires de cont
 A ces priorités de contrôle, l’instruction d’octobre 2024 précise la nécessité, dans le cadre des plans de contrôle validés localement, de porter une attention particulière aux formations réalisées en tout ou partie à distance. Les priorités depuis 2020 prennent en compte le recentrage des activités de contrôle administratif et financier des dispensateurs de formation. Il convient de préciser que ces contrôles sont longs et complexes au regard des vérifications effectuées (d’un point de vue comptable et administratif) et des procédures exigées par le code du travail :
 
 <!-- p. 109 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 109 -->
 
 - Des vérifications sur place et sur pièces de la réalisation des actions, du rattachement des actions au droit de la formation professionnelle et de l’utilité des dépenses effectuées par l’organisme pour l’accomplissement de l’action ;
 
@@ -3684,7 +3586,6 @@ Cette baisse du nombre de contrôles et de la part d’organismes contrôlés es
 Ainsi, le nombre d’organismes ayant eu une activité est passé de près de 80.000 en 2021 à près de 95.000 en 2024 (90 000 en 2023) et quelques 46 000 demandes d’enregistrement ont été effectuées (34 000 en 2023) par les nouveaux organismes de formation générant l’enregistrement de 32 000 organismes et le refus d’enregistrement à la suite des contrôles sur pièces de 15 000 organismes. Cette forte activité de contrôles sur pièces des déclarations d’activités obère la capacité des services à réaliser des contrôles administratifs et financiers a posteriori. De plus, le nombre plus important d’organismes intervenant sur le marché a rehaussé l’objectif chiffré du nombre de contrôles administratifs et financiers à mener, alors même que les effectifs des services tendent à légèrement décroître.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 PLRG – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 2 – Sécuriser l'emploi par l'anticipation des mutations économiques
 
@@ -3713,7 +3614,6 @@ L’indicateur 2.1 évolue et intègre tous les accords d’anticipation des mut
 En 2024, 399 EDEC ou accords assimilés étaient en cours aux niveaux national et territorial : 379 EDEC ou accords territoriaux et 20 EDEC nationaux (contre 26 accords nationaux en 2023 et 40 en 2022). Ces conventions visent à apporter un soutien technique et financier pour développer des démarches de gestion prévisionnelle des emplois et des compétences (GPEC). Ils visent à mieux anticiper l’impact des mutations économiques sur l’emploi et les métiers et à adapter les compétences des salariés aux grandes transitions, en particulier les transitions numérique et écologique. A noter qu’en 2024, 11 EDEC nationaux ont été prolongés et un nouvel EDEC national a été signé dans le secteur du commerce sur l’emploi des seniors : l’EDEC Génération S. Cet EDEC s’articule autour de trois axes : (i) anticiper, objectiver et mesurer les impacts de la transition démographique sur le secteur du commerce ; (ii) créer des outils à destination des TPE-PME afin de valoriser les profils seniors et favoriser leur recrutement ; (iii) expérimenter pour sécuriser le développement des compétences des seniors, le partage des connaissances et les reconversions professionnelles.
 
 <!-- p. 111 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 111 -->
 
 #### INDICATEUR
 
@@ -3763,7 +3663,6 @@ Commentaires techniques
 Sources des données : Les données proviennent des différents systèmes d’informations des 11 OPCO.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 PLRG – RAP – Budget général / Budget annexe -->
 
 Mode de calcul : Somme (consolidation des données inter OPCO) des actions de formations ayant obtenu l’accord de prise en charge du financement par l’OPCO dans l’année correspondant à la convention État-OPCO. Une action de formation est comptée dès lors qu’un stagiaire y participe, ce qui signifie qu’une action à laquelle plusieurs stagiaires participent sera comptée autant de fois que de stagiaires. Également, si un même stagiaire participe à plusieurs actions de formation distinctes, les actions seront comptées autant de fois.
 
@@ -3797,7 +3696,6 @@ Pour le flux de nouveaux contrats d’apprentissage enregistrés en 2024 :
 Source des données : Les données sont issues du système de dépôts des contrats d’apprentissage, DECA, alimenté par les Opérateurs de compétences (OPCO) et les Directions régionales de l’économie, de l’emploi, du travail et des solidarités (DREETS). Pour pallier les délais de remontée de l’information dans Deca, les effectifs des nouveaux contrats d’apprentissage publiés pour les mois les plus récents sont estimés. Ces estimations reposent notamment, pour les contrats privés, sur la Déclaration sociale nominative (DSN).
 
 <!-- p. 113 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 113 -->
 
 Pour la part des contrats, parmi les nouveaux contrats 2024, qui permettent de préparer un diplôme de niveau 3 ou 4 :
 
@@ -3830,7 +3728,6 @@ En 2024, le nombre de contrats d’apprentissage conclus poursuit sa progression
 Si l’apprentissage doit demeurer une solution privilégiée de formation pour les plus jeunes et les premiers niveaux de qualifications, le développement attendu pour ces derniers n’a pas été atteint, et certains obstacles demeurent, tant pour les potentiels candidats à l’apprentissage que pour les employeurs. Les jeunes les moins qualifiés restent confrontés à des difficultés sociales et financières qui peuvent freiner leur accès à l’apprentissage. Les pouvoirs publics et les acteurs territoriaux restent mobilisés pour lever ces freins, notamment à travers les cellules régionales interministérielles d’accompagnement vers l’apprentissage et des actions renforcées en matière d’orientation dès la fin du premier cycle de l’enseignement secondaire.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 PLRG – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -3863,7 +3760,6 @@ Note : l’emploi mesuré par InserJeunes inclut en janvier 2023 l’emploi sala
 Le taux d’insertion dans l’emploi des salariés ayant bénéficié d’un contrat d’apprentissage s’établit à 65,5 %, atteignant ainsi la cible fixée pour 2024. Ce taux correspond à la cible établie ce qui conforte l’impact positif de l’apprentissage sur l’insertion professionnelle des jeunes aux niveaux de qualification les plus faibles et renforce son positionnement comme une voie reconnue par les employeurs. Grâce à une formation alliant théorie et pratique, les apprentis acquièrent des compétences immédiatement mobilisables en entreprise, leur permettant une intégration plus rapide et efficace sur le marché du travail, notamment en comparaison avec les sortants de la vie scolaire.
 
 <!-- p. 115 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 115 -->
 
 #### INDICATEUR
 
@@ -3904,7 +3800,6 @@ Malgré un contexte de tensions persistantes sur le marché du travail, marqué 
 Lancé en 2018, le premier plan d’investissement dans les compétences (PIC) appuyant notamment le financement de formation des demandeurs a pris fin en 2023. Le PIC, durant ce premier cycle, s’est ainsi donné pour objectif de former les peu diplômés et les jeunes décrocheurs, mais aussi d’autres populations vulnérables. Les efforts réalisés sur la période ont permis de former en cinq ans plus d’1,5 millions de personnes distinctes ayant un niveau de diplôme inférieur au baccalauréat, dont 450 000 jeunes peu diplômés.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 PLRG – RAP – Budget général / Budget annexe -->
 
 L’État a donc lancé en 2023 les négociations d’un nouveau cycle pluriannuel de pactes régionaux pour la période 2024-2027 pour renforcer l’effort financier des Régions ; il s’est traduit par la signature en 2024 d’un Protocole cadre pluriannuel entre les régions et l’État qui vise à prendre en compte les spécificités des situations régionales tout en apportant une réponse renforcée aux besoins des secteurs en tension et à favoriser l’accès à la formation des publics les plus éloignés de l’emploi. Les principes directeurs suivants ont été posés :
 
@@ -3956,7 +3851,6 @@ Dénominateur : Nombre de formations au bénéfice des personnes en recherche d�
 L’effet levier des pactes régionaux d’investissement dans les compétences est visible ; les pactes ont systématisé les abondements pour atteindre les objectifs additionnels fixés dans les Pactes par rapport à un socle de dépenses. Ce cycle de conventionnement entre l’État et les régions qui est renouvelé pour la période 2024-2027 permet de déployer des stratégies d’achat de formations de manière à améliorer la couverture géographique des formations proposées (pour mieux répondre aux besoins des territoires et faciliter l’accès des publics à une offre de formation à proximité) et prendre en compte le plus finement possible les besoins des entreprises en tension.
 
 <!-- p. 117 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 117 -->
 
 Ainsi si la part des demandeurs d’emploi de longue durée ayant bénéficié d’une formation est en baisse de 2 points, elle est en hausse de 1 point pour les personnes en recherche d’emploi de moins de 26 ans par rapport à 2023.
 
@@ -4012,7 +3906,6 @@ Dénominateur : Nombre de personnes en recherche d’emploi de 45 ans ou plus ay
 Note : Depuis 2018, la base BREST comporte des données identifiantes permettant d’établir des statistiques sur les personnes formées, et plus seulement sur les formations.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -4072,7 +3965,6 @@ Dénominateur : Nombre de formations au bénéfice des demandeurs d’emploi lon
 Compte tenu des efforts de formation déployés au cours des cinq dernières années, les demandeurs d’emploi ont désormais davantage de chances d’accéder à une formation qu’en 2017. Les taux d’accès à la formation des demandeurs d’emploi ont progressé sur l’ensemble de la période, hors crise sanitaire, avant de se stabiliser ces dernières années.
 
 <!-- p. 119 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 119 -->
 
 Par ailleurs, bien que les investissements (tous financeurs confondus) aient été majoritairement orientés vers les formations certifiantes, la part des entrées en formation certifiante a reculé ces dernières années, passant de 43 % en 2022 à 41 % pour l’ensemble du public en 2024.
 
@@ -4101,7 +3993,6 @@ La complexité d’un tel dispositif a entrainé des retards dans son développe
 Cet indicateur repose sur le dispositif FORCE mis en place par la DARES et France Travail dans le cadre de l’évaluation du PIC. Il s’agit d’un dispositif permanent de croisement des données administratives (individuelles) sur la FORmation, le Chômage et l’Emploi. Il permet de reconstruire les trajectoires professionnelles de tous les individus ayant eu un contact avec le Service Public de l’Emploi (France Travail ou les missions locales) ou ayant suivi une formation professionnelle prise en charge totalement ou partiellement par les pouvoirs publics. La complexité du dispositif a entrainé des retards dans son développement et pour cette raison, il n’est pas possible de fournir de résultats pour cet indicateur en 2024.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 PLRG – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 5 – Favoriser l'accès à l'emploi des résidents dans les quartiers prioritaires
 
@@ -4135,7 +4026,6 @@ Entre 2022 et 2023, les objectifs fixés pour les emplois francs ont diminué de
 Dans la continuité de l’évaluation réalisée par la DARES en 2023 pointant l’effet d’aubaine de ce dispositif, il n’a pas été reconduit en 2025.
 
 <!-- p. 121 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 121 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -4204,7 +4094,6 @@ Dans la continuité de l’évaluation réalisée par la DARES en 2023 pointant 
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p122-t380 pages=122-123 lignes="Prévision LFI 2024|Consommation 2024" -->
 - **Titre** : 2024 / CREDITS DE PAIEMENT
@@ -4267,10 +4156,8 @@ Dans la continuité de l’évaluation réalisée par la DARES en 2023 pointant 
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 123 -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 2023 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -4334,7 +4221,6 @@ Dans la continuité de l’évaluation réalisée par la DARES en 2023 pointant 
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 125 -->
 
 <!-- tableau id=p125-t266 pages=125-126 lignes="Prévision LFI 2023|Consommation 2023" -->
 - **Titre** : 2023 / CREDITS DE PAIEMENT
@@ -4396,7 +4282,6 @@ Dans la continuité de l’évaluation réalisée par la DARES en 2023 pointant 
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p126-t432 pages=126 -->
 - **Titre** : PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
@@ -4424,7 +4309,6 @@ Dans la continuité de l’évaluation réalisée par la DARES en 2023 pointant 
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 127 -->
 
 <!-- tableau id=p127-t157 pages=127 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -4466,7 +4350,6 @@ Dans la continuité de l’évaluation réalisée par la DARES en 2023 pointant 
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p128-t136 pages=128 -->
 - **Titre** : ARRETES DE REPORT DE FDC
@@ -4515,7 +4398,6 @@ Dans la continuité de l’évaluation réalisée par la DARES en 2023 pointant 
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 129 -->
 
 <!-- tableau id=p129-t136 pages=129 -->
 - **Titre** : DECRETS DE VIREMENT
@@ -4560,7 +4442,6 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p130-t150 pages=130-131 -->
 - **Titre** : DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (12)
@@ -4585,10 +4466,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 131 -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -4659,7 +4538,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 133 -->
 
 L’exécution des dépenses du programme 103 a été marquée par les annulations de crédits intervenues en cours d’exercice, à hauteur de 1 113,6 M€ en AE et en CP, dont 863,6 M€ en AE et CP de crédits budgétaires et 250 M€ d’annulation de fonds de concours du plan d’investissement dans les compétences. Ces annulations de crédits et la réserve de précaution (en AE) expliquent l’écart par rapport aux crédits ouverts en LFI 2024.
 
@@ -4676,7 +4554,6 @@ L’exécution des dépenses du programme 103 a été marquée par les annulatio
 Un amendement de -11 M€ en AE et CP a été voté au Parlement pour diminuer les crédits finançant le dispositif Aides à l’embauche pour un contrat d’apprentissage (AECA), de manière à gager la hausse de crédits affectés à l’expérimentation territoriale de lutte contre le chômage de longue durée (ETCLD) sur le programme 102.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES MOUVEMENTS REGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES / DE FIN DE GESTION
 
@@ -4713,7 +4590,6 @@ Les décrets de transferts publiés en 2024 comprennent les mouvements suivants 
 - Un transfert de crédits hors titre 2 d’un montant de 218 391 € en AE et CP en provenance du programme 146 « Équipement des forces » de la mission « Défense » ;
 
 <!-- p. 135 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 135 -->
 
 - Un transfert de crédits hors titre 2 d’un montant de 321 839 € en AE et CP en provenance du programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur » ;
 
@@ -4744,7 +4620,6 @@ L’ouverture de 350,2 M€ en CP, dans le cadre de la loi n° 2024-1167 du 6 d�
 L’annulation de 334,9 M€ en AE s’explique par la révision à la baisse des prévisions de compensations d’exonérations de cotisations sociales et l’annulation de la réserve de précaution.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -4770,7 +4645,6 @@ Le principe d’une réserve initiale uniforme de 5,5 % des crédits a été app
 246,4 M€ en AE et 259,4 M€ en CP ont été surgelés, puis 863,6 M€ en AE et en CP ont été dégelés en début d’année puis annulés par le décret d’annulation. Le solde de réserve en fin de gestion était ainsi de 179,6 M€ en AE et en CP. Cette réserve a été portée à 1 034,90 M€ en AE et 700 M€ en CP puis a été annulée à hauteur de 334,9 M€ en AE dans le cadre de la loi n° 2024-1167 du 6 décembre 2024 de finances de fin de gestion pour 2024.
 
 <!-- p. 137 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 137 -->
 
 ### Dépenses pluriannuelles
 
@@ -4822,7 +4696,6 @@ Le principe d’une réserve initiale uniforme de 5,5 % des crédits a été app
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p138-t293 pages=138 -->
 |  | RAP (CCT 2024-2027) | Rappel du montant contractualisé* | Prévision 2024 (Crédits notifiés) › Autorisations d’engagement | Prévision 2024 (Crédits notifiés) › Crédits de | Consommation 2024 › Autorisations d’engagement | Consommation 2024 › Crédits de paiement | Consommation cumulée jusqu’en 2024 › Autorisations › D’engagemen | Consommation cumulée jusqu’en 2024 › Crédits de paiement |
@@ -4854,7 +4727,6 @@ Le principe d’une réserve initiale uniforme de 5,5 % des crédits a été app
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 139 -->
 
 <!-- tableau id=p139-t171 pages=139 -->
 - **Titre** : SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -4888,7 +4760,6 @@ Le principe d’une réserve initiale uniforme de 5,5 % des crédits a été app
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2024 + reports 2023 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 140 -->
-<!-- entete-page: 140 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -4945,7 +4816,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 141 -->
 
 #### SOUS-ACTION
 
@@ -4966,7 +4836,6 @@ Des crédits correspondant à des restes à payer sur ce dispositif ont été fi
 En 2024, aucun crédit n’a été consommé en autorisations d’engagement et 5,3 M€ ont été consommés en crédits de paiement.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Échange franco-allemand
 
@@ -5011,7 +4880,6 @@ Le GIP agence Erasmus+ France / Éducation Formation a été prorogé pour une d
 - L’Agence Erasmus+ est également désignée par la Commission européenne comme coordinatrice nationale de l’Agenda européen pour l’éducation et la formation des adultes (AEFA) et du service national d’assistance de la plateforme électronique pour l’éducation et la formation des adultes (EPALE). Elle coordonne l’équipe nationale des experts Erasmus+ de la formation professionnelle. Elle est enfin Centre national Europass et Euroguidance et centre de ressources SALTO sur la transition écologique.
 
 <!-- p. 143 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 143 -->
 
 En loi de finances initiale 2024, le montant dédié au financement du GIP Erasmus était de 373 951 € en autorisations d’engagement et en crédits de paiement.
 
@@ -5040,7 +4908,6 @@ L’exécution 2024 concernant cette ligne s’est élevée à 3,7 M€ en autor
 Les crédits prévus à ce titre en LFI 2024 s’élevaient à 0,89 M€ en AE et 1,13 M€ en CP.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 PLRG – RAP – Budget général / Budget annexe -->
 
 La consommation des crédits s’est élevée à 0,68 M€ en autorisations d’engagement et 0,72 M€ en crédits de paiement. En autorisations d’engagement, cette exécution intègre 6 696 € de REJB n’ayant pas fait l’objet d’un recyclage. Retraitée de ces éléments, l’exécution est de 0,69 M€ en AE.
 
@@ -5065,7 +4932,6 @@ Dans le cadre du plan de Relance, et afin de lutter contre les effets de la cris
 Depuis le 1er janvier 2023, et sur la base du décret n° 2022-1714 du 29 décembre 2022 relatif à l’aide unique aux employeurs d’apprentis et à l’aide exceptionnelle aux employeurs d’apprentis et de salariés en contrat de professionnalisation, l’aide à l’embauche d’apprentis a été adaptée : une aide financière de 6 000 € maximum au titre de la première année du contrat d’apprentissage a succédé à l’aide exceptionnelle mise en place dans le cadre du plan « 1 jeune, 1 solution » et se substitue à l’aide unique aux employeurs d’apprentis (AUEA). Cette nouvelle aide est versée aux employeurs d’apprentis préparant un diplôme ou un titre à finalité professionnelle jusqu’au niveau 7 du cadre national des certifications professionnelles, c’est-à-dire jusqu’au niveau master. Les entreprises éligibles sont celles de moins de 250 salariés sans condition, ou comptant 250 salariés et plus respectant un taux minimal de contrats favorisant l’insertion. En 2023, l’aide a ainsi été revalorisée pour les apprentis mineurs, qui constituent une cible prioritaire de la politique gouvernementale, passant de 5 000 à 6 000 €. Elle est cumulable avec les aides spécifiques pour les apprentis en situation de handicap. Cette aide a été reconduite dans les mêmes conditions pour l’année 2024 par le décret n° 2023-1354 du 29 décembre 2023 portant prolongation de l’aide aux employeurs d’apprentis et de salariés en contrat de professionnalisation.
 
 <!-- p. 145 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 145 -->
 
 Le nombre prévisionnel d’entrées en contrat d’apprentissage pour 2024 s’élève environ à 855 594 contrats contrats dans le secteur privé (données DARES mars 2025).
 
@@ -5090,7 +4956,6 @@ Par ailleurs, les rémunérations des apprentis n’étaient pas assujetties à 
 La loi de finances pour 2024 prévoyait 1 696,85 M€ en autorisations d’engagement et en crédits de paiement au titre de la compensation de l’exonération de cotisations patronales des employeurs publics d’apprentis et de l’exonération de cotisations salariales des apprentis.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 PLRG – RAP – Budget général / Budget annexe -->
 
 La consommation des crédits s’est élevée à 1 546,65 M€ en autorisations d’engagement et en crédits de paiement. L’écart entre la LFI et la consommation découle de l’actualisation des prévisions des organismes de sécurité sociale.
 
@@ -5117,7 +4982,6 @@ Cette aide a initialement été prolongée sur l’année 2024 par le décret n�
 La loi de finances initiale 2024 prévoyait 299,03 M€ en autorisations d’engagement et 269,13 M€ en crédits de paiement.
 
 <!-- p. 147 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 147 -->
 
 Le total des crédits disponibles, à la suite de la loi n° 2024-1167 du 6 décembre 2024 de finances de fin de gestion pour 2024, s’élève 66,62 M€ en AE et 186,28 M€ en CP, en raison de la suppression de l’aide.
 
@@ -5151,7 +5015,6 @@ Le nombre d’entrées en contrat de professionnalisation seniors est de 3 437 (
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p148-t157 pages=148 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -5205,7 +5068,6 @@ L’exécution est ainsi décomposée :
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 149 -->
 
 #### SOUS-ACTION
 
@@ -5238,7 +5100,6 @@ L’Afpa a également contribué aux objectifs fixés par le Plan d’investisse
 Une subvention pour charges de service public de 110 M€ en autorisations d’engagement et en crédits de paiement était prévue en LFI 2024 pour financer ces missions, portés en gestion à 115 M€. En 2024, l’État a versé 111,9 M€ en autorisations d’engagement et en crédits de paiement, après application de la réserve de précaution. Afin de combler les déficits liés à son exploitation et éviter la rupture de trésorerie, des versements complémentaires exceptionnels ont été réalisés pour un montant de 210 M€.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 PLRG – RAP – Budget général / Budget annexe -->
 
 Au total, la consommation 2024 s’établit à 333,8 M€ en autorisations d’engagement et 321,9 M€ en crédits de paiement.
 
@@ -5279,7 +5140,6 @@ Le PIC regroupe plusieurs programmes nationaux de formations, d’ingénierie de
 - La formation dans les entreprises adaptées (11,6 M€ en crédits de paiement).
 
 <!-- p. 151 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 151 -->
 
 - PIC – Expérimentation / Innovation / Prospective
 
@@ -5324,7 +5184,6 @@ La loi de finances initiale 2024 prévoyait 1 200,00 M€ de crédits en autoris
 - 400 M€ en autorisations d’engagement et 632,8 M€ en crédits de paiement budgétaires ;
 
 <!-- p. 152 -->
-<!-- entete-page: 152 PLRG – RAP – Budget général / Budget annexe -->
 
 - 800 M€ en autorisations d’engagement et 450 M€ en crédits de paiement issus de versements prévisionnels de France Compétences sur le fonds de concours.
 
@@ -5357,7 +5216,6 @@ En autorisations d’engagement, cette exécution intègre 34,99 M€ de retrait
 La loi de finances initiale 2024 prévoyait 42 M€ en crédits de paiement. La consommation des crédits s’est élevée à -14,4 M€ en autorisations d’engagement et 34 M€ en crédits de paiement.
 
 <!-- p. 153 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 153 -->
 
 En autorisations d’engagement, cette exécution intègre 21,54 M€ de retraits d’engagement juridiques basculés, dont 14,39 M€ ont été bloqués et 7,15 M€ ont été recyclés. Retraitée de ces éléments, l’exécution est de 0 M€ en AE.
 
@@ -5386,7 +5244,6 @@ La consommation des crédits s’est élevée à 154,50 M€ en autorisations d�
 - Formations Ouvertes et A Distance (FOAD) La Formation ouverte et à distance (FOAD) est un dispositif de formation inscrit dans la loi, qui repose sur des modalités de mise en œuvre à distance, pour tout ou partie de la formation. L’État soutient l’offre de ces formations à travers France Travail, dans un contexte de demandes croissantes depuis la crise sanitaire mais aussi de développement d’outils digitaux d’apprentissage.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 PLRG – RAP – Budget général / Budget annexe -->
 
 La loi de finances initiale 2024 prévoyait 50 M€ de crédits en autorisations d’engagement et 105 M€ en crédits de paiement.
 
@@ -5417,7 +5274,6 @@ La loi de finances initiale 2024 prévoyait 25 M€ en autorisations d’engagem
 L’exécution 2024 s’élève à 13,6 M€ en AE et à 5,4 M€ en CP. En ajoutant la consommation sur la ligne « PIC – Programmes nationaux – formation » (11,6 M€ en crédits de paiement, cf. plus haut), l’exécution totale sur le dispositif s’élève à 17,0 M€ en crédits de paiement.
 
 <!-- p. 155 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 155 -->
 
 #### SOUS-ACTION
 
@@ -5462,7 +5318,6 @@ La consommation des crédits s’est élevée à 0,50 M€ en autorisations d’
 Depuis 2018, France Travail a mis en place la prestation « Valoriser son image pro » (VSI) pour permettre aux demandeurs d’emploi d’identifier et de renforcer leurs savoirs-être professionnels. La prestation est réservée à tout demandeur d’emploi pour lequel est identifié le besoin de travailler les savoir-être professionnels. Il s’agit d’un parcours de 2 à 3 semaines alternant temps individuels et séquences collectives.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 PLRG – RAP – Budget général / Budget annexe -->
 
 La loi de finances initiale 2024 prévoyait 49 M€ de crédits en autorisations d’engagement et 55,60 M€ en crédits de paiement.
 
@@ -5491,7 +5346,6 @@ La loi de finances initiale 2024 prévoyait 47 M € de crédits en autorisation
 ##### La consommation des crédits s’est élevée à 41,7 M€ en autorisations d’engagement et 40,5 M€ en crédits de paiement. Agence nationale de lutte contre l’illettrisme
 
 <!-- p. 157 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 157 -->
 
 L’Agence Nationale de Lutte contre l’Illettrisme (ANLCI) a été créée en 2000, sous la forme d’un groupement d’intérêt public. L’ANLCI a pour objet la prévention et la lutte contre l’illettrisme et l’accès de tous aux compétences de base (aptitude à lire et écrire en français, aptitude au calcul et compétences numériques de base) dans une visée d’insertion professionnelle, sociale et culturelle.
 
@@ -5515,7 +5369,6 @@ En 2024, l’exécution des crédits s’est élevée à 1,2 M€ en autorisatio
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p158-t157 pages=158 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -5567,7 +5420,6 @@ L’exécution est ainsi décomposée :
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 159 -->
 
 <!-- tableau id=p159-t113 pages=159 -->
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation 1 314 990 2 450 34 415 |
@@ -5604,7 +5456,6 @@ Le taux d’allocation d’activité partielle versée à l’employeur est éga
 En 2024, les planchers d’indemnisation et d’allocation ont été revalorisés à deux reprises à la suite des revalorisations du SMIC. La loi de finances pour 2024 prévoyait 67,76 M€ en autorisations d’engagement et en crédits de paiement.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 PLRG – RAP – Budget général / Budget annexe -->
 
 La consommation des crédits État s’est élevée à 60,38 M€ en autorisations d’engagement et crédits de paiement (dont 40 % dans le secteur de l’industrie manufacturière).
 
@@ -5631,7 +5482,6 @@ La consommation des crédits s’est élevée à 102,05 M€ en autorisations d�
 Les cellules d’appui à la sécurisation professionnelle (CASP) complètent l’offre de services du contrat de sécurisation professionnelle (CSP) et interviennent en amont des licenciements économiques. Elles sont réservées aux entreprises de plus de 20 salariés en redressement ou en liquidation judiciaire qui envisagent le licenciement d’au moins 20 salariés.
 
 <!-- p. 161 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 161 -->
 
 Ce dispositif est géré par France Travail, à qui l’État rembourse le montant de la rémunération forfaitaire fixé par le prestataire.
 
@@ -5664,7 +5514,6 @@ La dépense totale au titre de l’exercice 2024 s’est élevée à 0 en autori
 ##### L’aide au conseil, à la gestion prévisionnelle des emplois et des compétences (GPEC) et les engagements de développement de l’emploi et des compétences (EDEC) dans le cadre des CPER
 
 <!-- p. 162 -->
-<!-- entete-page: 162 PLRG – RAP – Budget général / Budget annexe -->
 
 Une partie des crédits des contrats de plan État-région (CPER) permet de financer des actions de gestion prévisionnelle des emplois et des compétences. Les crédits prévus en LFI pour 2024 s’élevaient à 14,1 M€ en autorisations d’engagement et 14,4 M€ en crédits de paiement. Ces crédits ont fait l’objet d’une annulation de crédits en fin de gestion pour un montant de 7,84 M€ en AE et 8,07 M€ en CP.
 
@@ -5689,7 +5538,6 @@ Le partenariat a induit une consommation de 0,3 M€ de crédits en autorisation
 En nomenclature, ces dépenses constituent des transferts aux autres collectivités. Les prestations de conseil en ressources humaines (PCRH)
 
 <!-- p. 163 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 163 -->
 
 Le dispositif de PCRH est ouvert aux entreprises TPE/PME qui ne sont pas dans le champ de la négociation obligatoire sur la gestion prévisionnelle de l’emploi et des compétences (GPEC), afin de faciliter l’élaboration et la mise en œuvre par ces entreprises d’une politique RH adaptée à leurs besoins.
 
@@ -5722,7 +5570,6 @@ Le socle de connaissances et de compétences professionnelles comprend :
 \2. l’utilisation des règles de base de calcul et du raisonnement mathématique ;
 
 <!-- p. 164 -->
-<!-- entete-page: 164 PLRG – RAP – Budget général / Budget annexe -->
 
 \3. l’utilisation des techniques usuelles de l’information et de la communication numérique ;
 
@@ -5751,7 +5598,6 @@ Dans l’attente de la création du GIP, la start-up d’État en charge de la p
 Depuis la création du portail, 49 727 candidatures ont été enregistrées sur le portail (à octobre 2024), 33 951 en 2024 parmi lesquelles 29 636 ont été déclarées recevables. La mise en place d’un accompagnement en amont de la recevabilité a permis d’augmenter le taux de recevabilité des candidatures à 97,46 % en moyenne depuis la création du portail, avec un délai de recevabilité de 20,7 jours en octobre 2024. Le taux d’abandon est d’environ 7,88 % (91 abandons dans la phase de pré-recevabilité et 2 308 abandons dans la phase post-recevabilité soit un taux de 8 % en 2024), en nette amélioration en comparaison avec le processus pré-réforme.
 
 <!-- p. 165 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 165 -->
 
 Depuis le lancement de la plateforme, 9 005 dossiers de validation ont été déposés, dont 8 326 en 2024, 936 dates de jury ont été renseignées, 562 jurys ont été organisés. La taux moyen de réussite est de 67,64 % (sur 380 jurys). Sur les 774 candidats qui ont passé l’étape du jury de validation en 2024, le taux d’échec est de 9 %.
 
@@ -5776,7 +5622,6 @@ Ces parcours ont été financés dans un cadre conventionnel (modalités, durée
 La consommation des crédits s’est élevée à 84,79 M€ en autorisations d’engagement et 16,69 M€ en crédits de paiement. En autorisations d’engagement, cette exécution intègre 38 959,08 € de REJB, sans aucun recyclage. Retraitée de ces éléments, l’exécution est de 84,83 M€ en autorisations d’engagement.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 PLRG – RAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -5805,7 +5650,6 @@ En nomenclature, ces crédits constituent un transfert aux entreprises. Transiti
 Les mutations économiques et technologiques vont concerner de nombreuses entreprises en lien, notamment, avec la transition écologique, la transition numérique, les enjeux de résilience ou d’indépendance économique. Elles auront un impact sur le volume et la structure des emplois, amenant des entreprises à abandonner progressivement tout ou partie de leurs activités et d’autres à rechercher de nouvelles compétences pour répondre à des besoins émergents ou croissants.
 
 <!-- p. 167 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 167 -->
 
 Le dispositif Transitions collectives, déployé depuis le 15 janvier 2021, a pour ambition d’anticiper l’impact de ces mutations pour permettre :
 
@@ -5837,7 +5681,6 @@ Cette dépense constitue, en nomenclature, un transfert aux entreprises.
 ##### Les CARIF-OREF et le Réseau des Carif-Oref (RCO)
 
 <!-- p. 168 -->
-<!-- entete-page: 168 PLRG – RAP – Budget général / Budget annexe -->
 
 L’État finance au sein des CARIF-OREF un ETP par région pour l’animation du réseau « La Place ».
 
@@ -5876,7 +5719,6 @@ Les crédits prévus à ce titre en LFI 2024 s’élevaient à 14,91 M€ en AE 
 La consommation des crédits s’est élevée à 14,72 M€ en autorisations d’engagement et 14,40 M€ en crédits de paiement. En autorisations d’engagement, cette exécution intègre 1 495 € de REJB n’ayant pas fait l’objet d’un recyclage. Retraitée de ces éléments, l’exécution est de 14,72 M€ en AE. Ces dépenses constituent, en nomenclature, un transfert aux autres collectivités.
 
 <!-- p. 169 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 169 -->
 
 ##### Contrat de plan État-Région – ANACT-ARACT
 
@@ -5911,7 +5753,6 @@ La loi de finances initiale 2024 prévoyait 3 M€ de crédits en autorisations 
 La consommation des crédits s’est élevée à 0,13 M€ de crédits en autorisations d’engagement et 0,01 M€ en crédits de paiement. Des restes à payer correspondant à ce dispositif ont été financés sur d’autres codes d’activité au titre d’anciennes conventions. Ainsi, une consommation de 1,03 M€ en crédits de paiement a été imputée sur un ancien code activité du PIC (cf. plus haut).
 
 <!-- p. 170 -->
-<!-- entete-page: 170 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### AAP Tiers Lieux
 
@@ -5948,7 +5789,6 @@ La loi de finances initiale 2024 prévoyait 0,10 M€ en crédits d’autorisati
 ##### La consommation des crédits s’est élevée à 0,05 M€ en crédits de paiement. L’offre de repérage et de remobilisation
 
 <!-- p. 171 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 171 -->
 
 L’offre de repérage et de remobilisation (O2R) est un nouveau dispositif issu de la loi pour le plein emploi (art. 7) qui permet de répondre aux enjeux de «  l’aller vers  ». Il donne également un cadre pérenne aux expérimentations menées dans le cadre du PIC, pour aller vers et accompagner les personnes les plus vulnérables, et qui ont démontré leur efficacité (AAP 100 % inclusion, intégration professionnelle des réfugiés-IPR, prépa apprentissage, repérer les invisibles, AAP CEJ jeunes en rupture). L’article 7 de la loi pour le plein emploi dispose que des opérateurs publics ou privés peuvent être chargés du repérage des personnes les plus éloignées de l’emploi ou qui ne sont pas inscrites dans un parcours d’insertion suivi par un autre membre du réseau des acteurs de l’insertion et de l’emploi ainsi que de la remobilisation et de l’accompagnement socio-professionnel de ces personnes. Ainsi, l’offre doit être complémentaire de celle de ces acteurs. Les missions dont ils auront la charge auprès de ces publics permettront  :
 
@@ -5973,7 +5813,6 @@ La loi de finances initiale 2024 prévoyait 86 M€ en autorisations d’engagem
 ##### Diag’Oriente
 
 <!-- p. 172 -->
-<!-- entete-page: 172 PLRG – RAP – Budget général / Budget annexe -->
 
 Diag’oriente est une start’up d’État portant une plateforme numérique gratuite et ouverte à tous pour valoriser ses compétences et trouver des métiers correspondant à ses centres d’intérêts.
 
@@ -6004,7 +5843,6 @@ Du stade vers l’emploi « Du Stade Vers l’Emploi » (DSVE) est une méthode 
 - 100 opérations financées nationalement en 2022 ;
 
 <!-- p. 173 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 173 -->
 
 - 200 opérations financées nationalement en 2023 dont plus de 150 faisant l’objet de financement locaux ;
 
@@ -6031,7 +5869,6 @@ En loi de finances initiale, les crédits attribués aux écoles de production s
 L’opérateur France compétences intervenant dans le champ de la formation professionnelle a été créé par la loi n° 2018 771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel et a été mis en place le 1er janvier
 
 <!-- p. 174 -->
-<!-- entete-page: 174 PLRG – RAP – Budget général / Budget annexe -->
 
 \2019. Il gère, notamment en lien avec les opérateurs de compétences (OPCO), la Caisse des dépôts et consignations (CDC) ou les associations Transitions Pro (AT-Pro), un montant prévisionnel de 14,2 Mds€ en 2024 de dépenses publiques dédiées à l’alternance et à la formation professionnelle (montant prévisionnel présenté en budget rectificatif par l’opérateur au conseil d’administration de novembre 2023).
 
@@ -6068,7 +5905,6 @@ L’exécution 2024 concernant France compétences s’élève ainsi à 1 350 M�
 La situation financière de l’opérateur fait l’objet d’une présentation complète dans la partie « Opérateurs ».
 
 <!-- p. 175 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 175 -->
 
 ##### Centre INFFO
 
@@ -6089,7 +5925,6 @@ L’événement s’est tenu à Lyon du 10 au 15 septembre 2024 et a rassemblé 
 La loi de finances initiale 2024 ouvrait 16,55 M€ en autorisations d’engagement et 23,16 M€ en crédits de paiement pour le financement de Worldskills.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 PLRG – RAP – Budget général / Budget annexe -->
 
 En complément, des décrets de transferts d’un montant de 16,75 M€ en autorisations d’engagement et en crédits de paiement ont également été effectués depuis différents ministères vers le programme 103 pour appuyer le financement de l’organisation de l’évènement Worldskills Lyon 2024.
 
@@ -6119,7 +5954,6 @@ Cette dépense constitue un transfert aux entreprises et un transfert aux collec
 L’exécution correspond aux reliquats de l’AAP Tiers lieux.
 
 <!-- p. 177 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 177 -->
 
 <!-- tableau id=p177-t157 pages=177 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -6151,7 +5985,6 @@ L’exécution correspond aux reliquats de l’AAP Tiers lieux.
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p178-t157 pages=178 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -6198,7 +6031,6 @@ L’exécution est ainsi décomposée :
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 179 -->
 
 #### SOUS-ACTION
 
@@ -6227,7 +6059,6 @@ La loi de finances initiale 2024 prévoyait 0 € en autorisations d’engagemen
 Un appel à projets nommé « Insertion Professionnelle pour les Réfugiés » a été lancé en 2018 avec pour objectif le déploiement de parcours d’accompagnement, la reconnaissance des compétences, le développement des connaissances et la multiplication des passerelles avec des acteurs économiques des territoires au profit des bénéficiaires d’une protection internationale et des demandeurs d’asile de plus de 6 mois.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 PLRG – RAP – Budget général / Budget annexe -->
 
 Le dispositif n’a pas bénéficié de nouveaux engagements en 2024 et les crédits prévus en loi de finances initiale 2024 ont été mobilisés pour le financement de la nouvelle offre de repérage et de remobilisation (O2R).
 
@@ -6260,7 +6091,6 @@ Cet accompagnement est proposé pendant 24 mois maximum et permet de faciliter l
 La loi de finances initiale 2024 prévoyait 9,5 M€ de crédits en autorisations d’engagement et 8,24 M€ en crédits de paiement.
 
 <!-- p. 181 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 181 -->
 
 A la suite des annulations de crédits de février 2024, le ministère du travail a décidé d’abaisser sa contribution au programme AGIR (-3 M€ de crédits en autorisations d’engagements et -1,2 M€ en crédits de paiement).
 
@@ -6289,7 +6119,6 @@ Cette exonération, créée par l’article 130 de la loi de finances rectificat
 L’avantage social consiste en une exonération des cotisations patronales de sécurité sociale, de la contribution au fonds national d’aide au logement (FNAL) et du versement transport. Elle est totale jusqu’à 1,4 SMIC et, au-delà, elle se limite à l’avantage accordé à ce niveau de rémunération.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 PLRG – RAP – Budget général / Budget annexe -->
 
 Pour les entreprises implantées à compter du 1er janvier 2014, elle est accordée pendant cinq ans à compter de l’implantation, ou à compter de la date d’effet du contrat pour les salariés embauchés au cours de ces cinq années. Pour les entreprises implantées avant le 31 décembre 2013, cette durée est de 7 ans. Depuis le 1er janvier 2022 il a été mis fin à la compensation par crédits budgétaires de la baisse de 6 points des cotisations employeurs au titre de la maladie pour les rémunérations inférieures à 2,5 SMIC introduite au 1er janvier 2019 dans le cadre de la transformation du CICE, le « bandeau maladie », et la prise en charge par une fraction de TVA affectée aux caisses de sécurité sociale pour solde de tout compte s’y est substituée.
 
@@ -6316,7 +6145,6 @@ Instituée par la loi n° 96-987 du 14 novembre 1996, cette exonération a pour 
 Depuis le 1er janvier 2022 il a été mis fin à la compensation par crédits budgétaires de la baisse de 6 points des cotisations employeurs au titre de la maladie pour les rémunérations inférieures à 2,5 SMIC introduite au 1er janvier
 
 <!-- p. 183 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 183 -->
 
 2019 dans le cadre de la transformation du CICE, le « bandeau maladie », et la prise en charge par une fraction de TVA affectée aux caisses de sécurité sociale pour solde de tout compte s’y est substituée.
 
@@ -6347,7 +6175,6 @@ Ainsi, une entreprise ou une association, quel que soit l’endroit où elle est
 Consistant initialement en une expérimentation locale courant du 1er avril 2018 au 31 décembre 2019, le dispositif des emplois francs a vu son périmètre géographique progressivement étendu. A l’issue de cette phase d’expérimentation, le décret n° 2019-1471 du 26 décembre 2019 a étendu le dispositif à l’ensemble du territoire national au 1er janvier 2020. Il a ensuite été prolongé chaque année par décret, le dernier en date est le décret n° 2023-1353 du 29 décembre 2023 pour l’année 2024. Le dispositif n’a pas été renouvelé pour l’année 2025.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 PLRG – RAP – Budget général / Budget annexe -->
 
 L’objectif d’entrées en emplois francs en 2024 à atteindre au niveau national est de 25 000. En 2024, 21 857 demandes ont été acceptées sur un objectif de 25 000. Depuis le début du dispositif, plus de 140 000 entrées ont été constatées, dont environ 80 % l’ont été sous forme de CDI.
 
@@ -6378,7 +6205,6 @@ Le dispositif du PIJ création bénéficie aux jeunes âgés de dix-huit à tren
 Cette aide comporte également un volet d’aide en accompagnement, dont le versement est assuré par les services de l’État dans les départements et territoires concernées. 3,5 M€ en autorisations d’engagement et en crédits de paiement ont été ouverts en loi de finances initiale pour 2024 pour financer ce dispositif.
 
 <!-- p. 185 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 185 -->
 
 La consommation des crédits s’est établie à 4,08 M€ en autorisations d’engagement et 4,10 M€ en crédits de paiement. En autorisations d’engagement, cette exécution intègre 1 875,60 € de REJB (retraits d’engagements juridiques basculés), dont 1 875,60 € ont été recyclés. La consommation, retraitée de ces éléments est de 4,09 M€ en autorisations d’engagement.
 
@@ -6411,7 +6237,6 @@ L’aide aux créateurs ou repreneurs d’entreprise (ACRE) consiste en une exon
 Cette exonération concerne les cotisations d’assurance maladie et maternité, d’assurance invalidité et décès, d’allocations familiales et d’assurance vieillesse, à l’exception de la retraite complémentaire. Ces cotisations sont exonérées lorsque le revenu ou la rémunération est inférieur ou égal à 75 % du plafond annuel de la Sécurité sociale
 
 <!-- p. 186 -->
-<!-- entete-page: 186 PLRG – RAP – Budget général / Budget annexe -->
 
 (PASS). Au-delà de ce seuil de revenu ou de rémunération, le montant de l’exonération décroît linéairement pour devenir nul lorsque le revenu ou la rémunération atteint 100 % du PASS.
 
@@ -6442,7 +6267,6 @@ La dépense au titre de l’exercice 2024 s’est élevée à 383,21 M€ en aut
 Cette dépense constitue en nomenclature un transfert aux ménages.
 
 <!-- p. 187 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 187 -->
 
 ##### Les exonérations en faveur des services d’aide à domicile employée par un particulier « fragile » (emploi direct ou mandataire)
 
@@ -6477,7 +6301,6 @@ Les employeurs doivent être des personnes morales de droit public ou de droit p
 Les salariés concernés sont ceux d’une structure déclarée assurant une activité d’aide à domicile ou de services à la personne auprès d’une personne remplissant les conditions d’âge ou de dépendance fixées au I ou III de l’article L. 241-10 du code de la sécurité sociale, ainsi que :
 
 <!-- p. 188 -->
-<!-- entete-page: 188 PLRG – RAP – Budget général / Budget annexe -->
 
 - les personnes bénéficiaires de prestations d’aide ménagère aux personnes âgées ou handicapées au titre de l’aide sociale légale ou dans le cadre d’une convention conclue entre ces associations ou organismes et un organisme de sécurité sociale (GIR 5 et 6) ;
 
@@ -6494,7 +6317,6 @@ La dépense au titre de l’exercice 2024 s’est élevée à 1 033,5 M€ en au
 Cette dépense constitue en nomenclature un transfert aux entreprises.
 
 <!-- p. 189 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 189 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -6544,7 +6366,6 @@ Cette dépense constitue en nomenclature un transfert aux entreprises.
 <!-- /tableau -->
 
 <!-- p. 190 -->
-<!-- entete-page: 190 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p190-t153 pages=190-191 -->
 - **Titre** : Après prise en compte des retraits d’engagements antérieurs et des écritures correctives intervenues après paiement, les données à prendre en compte sont les suivantes :
@@ -6590,7 +6411,6 @@ Cette dépense constitue en nomenclature un transfert aux entreprises.
 <!-- /tableau -->
 
 <!-- p. 191 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 191 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPERATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -6637,7 +6457,6 @@ Cette dépense constitue en nomenclature un transfert aux entreprises.
 L’Agence nationale de formation professionnelle des adultes (AFPA) n’a pas été en mesure de transmettre les données d’exécution de son schéma d’emplois au stade de l’élaboration du présent RAP.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p192-t157 pages=192 -->
 - **Titre** : FISCALITE AFFECTEE AUX OPERATEURS DONT LE PROGRAMME EST CHEF DE FILE
@@ -6652,7 +6471,6 @@ L’Agence nationale de formation professionnelle des adultes (AFPA) n’a pas �
 <!-- /tableau -->
 
 <!-- p. 193 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 193 -->
 
 ## Opérateurs
 
@@ -6685,7 +6503,6 @@ Au total, ces trois dispositifs ont conduit à la consommation de 101,1 M€ en 
 L’année 2024 a constitué une année de transition, entre le premier COP de l’Agence (2020-2023) et le second (2024-2028), dont les travaux sont en cours. Dans un contexte de réduction des marchés publics de la formation des demandeurs d’emploi des Conseils régionaux, l’Afpa a poursuivi ses actions en matière d’optimisation de ses charges et de développement sur le marché privé. L’opérateur a poursuivi la mise en œuvre de son plan de transformation à travers différents chantiers structurants, tels que la modernisation de ses systèmes d’information (SI commercial/CRM, SI finances et achats, SI immobilier), la poursuite du programme de cession découlant de son schéma pluriannuel de stratégie immobilière (SPSI) ou encore le déploiement de sa nouvelle politique HSSE (hygiène/santé, sécurité incendie, sûreté, environnement).
 
 <!-- p. 194 -->
-<!-- entete-page: 194 PLRG – RAP – Budget général / Budget annexe -->
 
 Une subvention de 110 M€ en autorisations d’engagement et en crédits de paiement était prévue en LFI 2024 au titre de ses missions nationales de service public. En gestion, la subvention versée s’est établie à 111,9 M€ après application de la réserve de précaution. Afin de combler les déficits liés à son exploitation et éviter la rupture de trésorerie, des versements complémentaires exceptionnels ont été réalisés pour un montant de 210 M€.
 
@@ -6741,14 +6558,12 @@ Au total, l’exécution 2024 s’est élevée à hauteur de 333,8 M€ en autor
 <!-- /tableau -->
 
 <!-- p. 195 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 195 -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2024. Leur réalisation 2023 est sans objet. En dehors de la subvention pour charges de service publique (SCSP) portée par le programme 103, les éléments retracés dans le tableau relèvent principalement de transferts dont l’opérateur a bénéficié dans le cadre de programmes portés par d’autres ministères que celui de l’emploi, notamment le programme « Hébergement Orientation Parcours vers l’Emploi » (HOPE) d’intégration des réfugiés.
 
 Les dotations en fonds propres versées par le programme 348 correspondent aux financements accordés dans le cadre de l’appel à projet « rénovation énergétique des bâtiments publics » du plan de relance.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2024
 
@@ -6794,7 +6609,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 197 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 197 -->
 
 <!-- tableau id=p197-t151 pages=197 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DEPENSES PAR DESTINATION
@@ -6832,7 +6646,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 Le Centre pour le développement de l’information permanente (Centre INFFO) est un opérateur du ministère du travail, créé par le décret n° 76-203 du 1er mars 1976 sous la forme d’une association loi 1901 à but non lucratif. Il constitue l’échelon national de l’information et de la documentation dans le domaine de la formation professionnelle. Il élabore, capitalise et diffuse l’information et la documentation d’intérêt national aux pouvoirs publics, partenaires sociaux et professionnels de l’orientation et de la formation. Il réalise cette mission en liaison avec les dispositifs régionaux d’information, en particulier les CARIF-OREF. L’État est présent au conseil d’administration de l’association au sein d’un collège des pouvoirs publics qui représente 25 % des voix. Cette représentation de l’État associe, en plus du ministère chargé de la formation professionnelle, ceux chargés de l’enseignement supérieur, de l’économie et de l’enseignement agricole. Le décret constitutif de l’association prévoit, de plus, que soit placé auprès de Centre Inffo un commissaire du Gouvernement, qui peut demander au ministre chargé de la formation professionnelle de se prononcer sur les délibérations du conseil d’administration.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 PLRG – RAP – Budget général / Budget annexe -->
 
 La tutelle de l’État sur Centre INFFO prend également la forme d’une contractualisation pluriannuelle. Un nouveau contrat d’objectifs et de moyens (COM) a été signé le 24 mars 2022 pour la période 2022-2025. Ces orientations conduisent à positionner Centre Inffo comme un opérateur sur le champ de toutes les innovations de la formation professionnelle et de l’apprentissage, avec également un rôle d’observatoire.
 
@@ -6850,7 +6663,6 @@ La tutelle de l’État sur Centre INFFO prend également la forme d’une contr
 <!-- /tableau -->
 
 <!-- p. 199 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 199 -->
 
 ##### COMPTE FINANCIER 2024
 
@@ -6905,7 +6717,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 PLRG – RAP – Budget général / Budget annexe -->
 
 Le solde de trésorerie s’établit à 3.385 M € au 31/12/2024.
 
@@ -6945,7 +6756,6 @@ Le solde de trésorerie s’établit à 3.385 M € au 31/12/2024.
 L’opérateur France compétences intervenant dans le champ de la formation professionnelle a été créé par la loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel et a été mis en place le 1er janvier 2019. Il gère, notamment en lien avec les opérateurs de compétences (OPCO), la Caisse des dépôts et consignations (CDC) ou les associations Transitions Pro (AT-Pro), un montant prévisionnel de 14,2 Mds€ en 2024 de dépenses publiques dédiées à l’alternance et à la formation professionnelle (montant prévisionnel présenté en budget rectificatif par l’opérateur au conseil d’administration de novembre 2024).
 
 <!-- p. 201 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 201 -->
 
 Établissement public sui generis à gouvernance quadripartite, France compétences a notamment la charge de :
 
@@ -6980,7 +6790,6 @@ Face aux enjeux de soutenabilité financière du système de formation professio
 Les mesures de régulation du compte personnel de formation ont également permis de contenir la dépense à ce titre.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p202-t165 pages=202 -->
 - **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
@@ -7023,7 +6832,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 203 -->
 
 <!-- tableau id=p203-t141 pages=203 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -7063,7 +6871,6 @@ France Compétences établit ses comptes annuels selon une comptabilité d’eng
 Au regard des engagements passés et nouveaux de France compétences et du dynamisme de l’apprentissage, le maintien d’une trésorerie positive tout au long de l’année a nécessité le versement de 1 350 M€ de dotations d’équilibre de l’État. Les versements ont eu lieu en mai et en juillet 2024.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p204-t151 pages=204 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DEPENSES PAR DESTINATION
@@ -7105,7 +6912,6 @@ Au regard des engagements passés et nouveaux de France compétences et du dynam
 Le groupement d’intérêt public (GIP) à compétence nationale « Les entreprises s’engagent » a pour objet de fédérer et d’animer la communauté des entreprises engagées et de leurs actions au service du déploiement des politiques publiques d’inclusion et d’insertion professionnelle des publics éloignés du marché du travail dans le cadre de démarches s’appuyant sur la mobilisation des entreprises et de leurs engagements volontaires.
 
 <!-- p. 205 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 205 -->
 
 Pour ce faire, il fédère et anime un réseau de 100 000 entreprises (à décembre 2024), coordonne l’ensemble des parties prenantes concernées et valorise les actions déployées par les entreprises. Le groupement développe, sur la base de ces engagements volontaires portés par les entreprises, des partenariats entre l’État et les entreprises pour favoriser le passage à l’action des entreprises sur les programmes d’engagement mis en œuvre, et ce sur l’ensemble du territoire. La récente création du groupement d’intérêt public « Les entreprises s’engagent » vise à concrétiser l’ambition de rassembler d’ici 2026 150 000 entreprises engagées en donnant à chaque entreprise les moyens d’agir concrètement et en l’accompagnant pour faire évoluer ses pratiques.
 
@@ -7136,7 +6942,6 @@ Au total, 2,79 M€ en autorisations d’engagement et 2,69 M€ crédits de pai
 <!-- /tableau -->
 
 <!-- p. 206 -->
-<!-- entete-page: 206 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2024
 
@@ -7190,7 +6995,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 207 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 207 -->
 
 <!-- tableau id=p207-t177 pages=207 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DEPENSES PAR DESTINATION
@@ -7236,7 +7040,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 # PROGRAMME 111 : Amélioration de la qualité de l'emploi et des relations du travail
 
 <!-- p. 210 -->
-<!-- entete-page: 210 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -7269,7 +7072,6 @@ Enfin, d’autres actions ont été conduites sur le champ de la santé au trava
 ##### L’action 2 vise à accompagner les actions législatives afin de définir des règles équilibrées conciliant efficacité économique et progrès social puis de les rendre accessibles aux usagers et de veiller à leur pleine application.
 
 <!-- p. 211 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 211 -->
 
 Au fur et à mesure des évolutions du droit et des conventions collectives, le site internet « code du travail numérique » adapte son contenu et ses services. Le projet a poursuivi son développement en 2024 pour s’élargir et offrir aux usagers des services répondant toujours à leurs attentes.
 
@@ -7300,7 +7102,6 @@ L’index de l’égalité professionnelle a également été déployé, avec un
 En outre, la loi du 24 décembre 2021 et ses décrets d’application du 26 avril 2022 et du 15 mai 2023 ont instauré une obligation de représentation équilibrée entre les femmes et les hommes dans les instances dirigeantes et parmi les cadres dirigeants des entreprises qui emploient au moins 1000 salariés pour le troisième exercice consécutif. La
 
 <!-- p. 212 -->
-<!-- entete-page: 212 PLRG – RAP – Budget général / Budget annexe -->
 
 DGT continuera d’accompagner, en 2025, les entreprises dans la mise en œuvre de cet index qui devrait été révisé dans le cadre de la transposition de la directive transparence salariale.
 
@@ -7337,7 +7138,6 @@ INDICATEUR 2.2 : Part des interventions des services de l'inspection du travail 
 ##### INDICATEUR 4.1 : Part des entreprises qui déclarent l'index égalité femmes-hommes
 
 <!-- p. 213 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 213 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -7370,7 +7170,6 @@ Le dénominateur :  Nombre total d’interventions x 100
 La mise en œuvre du nouveau plan national d’action a porté ses fruits en 2024. Les objectifs fixés par ce plan demandaient une mobilisation plus forte des inspecteurs du travail et de l’ensemble du système d’inspection du travail autour de la protection des droits fondamentaux des travailleurs, notamment les plus vulnérables. Dans ce but, et afin d’atteindre les populations visées, une présence renforcée sur le terrain a été demandée aux services. Ainsi, la part des interventions du SIT réalisée sur le terrain a augmenté pour atteindre 63 %.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 PLRG – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 2 – Contribuer à la prévention et à la réduction des risques professionnels
 
@@ -7405,7 +7204,6 @@ Par ailleurs l’action de l’ANACT s’est enrichie sur de nouveaux enjeux en 
 L’année a par ailleurs été marquée par le lancement de deux appels à projets dédiés à ces plans, faisant monter à 68 le nombre total de projets financés. Ces projets majoritairement régionaux participent directement à la dynamique régionale des PRST et de l’implication des directions régionales de l’Anact. L’ensemble des contributions, l’avancée des actions pilotées et les éléments de bilan concernant le dispositif d’appels à projets dédié au PST4 et aux PRST a été présenté au Conseil d’administration de novembre 2024.
 
 <!-- p. 215 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 215 -->
 
 #### INDICATEUR
 
@@ -7441,7 +7239,6 @@ Les axes du nouveau PNA (plan national d’action) ont conduit les inspecteurs d
 <!-- /tableau -->
 
 <!-- p. 216 -->
-<!-- entete-page: 216 PLRG – RAP – Budget général / Budget annexe -->
 
 Commentaires techniques
 
@@ -7488,7 +7285,6 @@ Cet indicateur est calculé sur la période comprise entre la demande d’extens
 S’agissant de l’indicateur 3.2 « Délai d’extension par l’administration du travail des accords de branche », le délai d’instruction des accords soumis à la procédure d’extension se stabilise à un niveau satisfaisant et salué par les membres de la sous-commission des conventions et accords ainsi que par les représentants des branches professionnelles. L’amélioration du délai d’extension enregistré ces dernières années est largement perceptible par les acteurs du dialogue social de branche. La marge d’évolution de l’indicateur reste néanmoins faible dans la mesure où les délais légaux et règlementaires applicables à la procédure d’extension permettent difficilement une extension dans un délai inférieur à deux mois. Ainsi, la cible est revue légèrement à la baisse par rapport aux années précédentes.
 
 <!-- p. 217 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 217 -->
 
 #### OBJECTIF 4 – Agir pour la réduction des inégalités professionnelles entre les femmes et les hommes
 
@@ -7512,7 +7308,6 @@ La mobilisation du SIT a été importante sur ce sujet en 2024 et les cibles ont
 Notons que la transposition de la directive européenne dite de « transparence salariale » va amener la France à modifier très sensiblement sa règlementation sur le sujet. Les nouvelles normes devraient s’appliquer en 2027 mais la transition pourrait impacter la mise en œuvre de cette politique publique dès 2025 ou 2026.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -7563,7 +7358,6 @@ Notons que la transposition de la directive européenne dite de « transparence 
 <!-- /tableau -->
 
 <!-- p. 219 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 219 -->
 
 ##### 2023 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -7626,7 +7420,6 @@ Notons que la transposition de la directive européenne dite de « transparence 
 <!-- /tableau -->
 
 <!-- p. 220 -->
-<!-- entete-page: 220 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES MOUVEMENTS DE CREDITS
 
@@ -7658,7 +7451,6 @@ Notons que la transposition de la directive européenne dite de « transparence 
 <!-- /tableau -->
 
 <!-- p. 221 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 221 -->
 
 <!-- tableau id=p221-t164 pages=221 -->
 - **Titre** : DECRETS DE TRANSFERT
@@ -7702,7 +7494,6 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p222-t150 pages=222 -->
 - **Titre** : DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (6)
@@ -7720,7 +7511,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 223 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 223 -->
 
 ## Justification au premier euro
 
@@ -7765,7 +7555,6 @@ En tenant compte de ces éléments, le montant des crédits non consommés en AE
 Les chiffres du PLF n’ont pas été amendés en LFI
 
 <!-- p. 224 -->
-<!-- entete-page: 224 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES MOUVEMENTS REGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES / DE FIN DE GESTION
 
@@ -7787,7 +7576,6 @@ Les crédits de mise en réserve étaient de 9 572 772 € en AE et 5 470 787 �
 La parution du décret du 21 février 2024, ayant entraîné une annulation de crédits de 5 M€, a impacté directement la réserve de précaution ainsi que les surgels, passant de 12 444 604 € à 7 444 604 € en autorisations d’engagement (AE) et de 8 241 938 € à 3 241 940 M€ en crédits de paiement (CP).
 
 <!-- p. 225 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 225 -->
 
 ### Dépenses pluriannuelles
 
@@ -7836,7 +7624,6 @@ Les projets MARS, TPE et RP s’appuient sur des systèmes d’information dédi
 <!-- /tableau -->
 
 <!-- p. 226 -->
-<!-- entete-page: 226 PLRG – RAP – Budget général / Budget annexe -->
 
 Dans leurs différents cycles, les projets de mesure de la représentativité mobilisent la maîtrise d’œuvre et l’assistance à maîtrise d’ouvrage nécessaires aux développements et aux refontes de systèmes d’informations dédiés afin de permettre les adaptations nécessaires à leurs évolutions.
 
@@ -7877,12 +7664,10 @@ Le montant total des projets relatifs aux SI représentativité s’est élevée
 Le projet SI Représentativité, mis en place en 2015, a structurellement permis des économies substantielles. En effet, ce système de mesure de la représentativité permet de désigner les conseillers prud’hommaux sans avoir recours à la tenue d’élections prud’hommales. Concernant les discussions qui avaient eu lieu lors du triennal 2015-2017, le chiffrage, à droit constant, de l’organisation d’une élection aurait conduit à une dépense de 106 M€ étalée sur 5 ans.
 
 <!-- p. 227 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 227 -->
 
 Enfin, ces projets génèrent également des gains métiers importants. Ils permettent d’optimiser la connaissance de la représentativité des OS et des OP dans les entreprises, ainsi que la qualité des données et leur collecte, en garantissant la fiabilité des résultats des différentes représentativités. En revanche, ils ne génèrent pas de gains quantitatifs en ETPT pour le ministère.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p228-t171 pages=228 -->
 - **Titre** : SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -7918,7 +7703,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 La consommation renseignée pour les autorisations d’engagement (AE) à hauteur 172 557 617 € est majorée de 770 702 € correspondant aux montants des engagements juridiques sur exercices antérieurs clôturés en 2024.
 
 <!-- p. 229 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 229 -->
 
 La consommation nette du programme 111 est donc de 173 328 319 € en AE.
 
@@ -7945,7 +7729,6 @@ S’agissant de la formation continue des conseillers prud’hommes, on note une
 Les reste à payer, soit 1,20 M€, du défenseur syndical correspondent au solde de la convention conclue en 2017 avec l’ASP pour la gestion du dispositif.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -7985,7 +7768,6 @@ Les reste à payer, soit 1,20 M€, du défenseur syndical correspondent au sold
 <!-- /tableau -->
 
 <!-- p. 231 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 231 -->
 
 <!-- tableau id=p231-t142 pages=231 -->
 - **Titre** : Dépenses de fonctionnement :
@@ -8023,7 +7805,6 @@ S’agissant des autres dépenses de fonctionnement, elles s’inscrivent égale
 - au titre des transferts aux entreprises en services territoriaux pour 0,3 M€ en AE et CP.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p232-t142 pages=232 -->
 - **Titre** : Dépenses d’intervention :
@@ -8056,7 +7837,6 @@ S’agissant des autres dépenses de fonctionnement, elles s’inscrivent égale
 <!-- /tableau -->
 
 <!-- p. 233 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 233 -->
 
 <!-- tableau id=p233-t157 pages=233 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -8092,7 +7872,6 @@ En application des règles communes, les subventions versées à des organismes 
 Par ailleurs, 0,03 M€ en CP ont été versés pour le financement des frais relatifs au dispositif du conseiller du salarié.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p234-t142 pages=234 -->
 - **Titre** : Dépenses d’intervention :
@@ -8117,7 +7896,6 @@ Au titre de la formation 2024, le dispositif contractuel prévoyait le versement
 Par ailleurs, les dépenses liées aux interventions des « conseillers du salarié » sont des dépenses de « guichet », correspondant à une obligation légale de défense des salariés. Elles sont par nature soumises à des variations conjoncturelles et se sont réparties en transferts aux autres collectivités en administration centrale pour 0,16 M€ en AE et CP, et 0,8 M€ en AE et CP pour les services déconcentrés.
 
 <!-- p. 235 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 235 -->
 
 <!-- tableau id=p235-t167 pages=235 -->
 - **Titre** : ACTION 03 – Dialogue social et démocratie sociale
@@ -8154,7 +7932,6 @@ Par ailleurs, les dépenses liées aux interventions des « conseillers du salar
 <!-- /tableau -->
 
 <!-- p. 236 -->
-<!-- entete-page: 236 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p236-t155 pages=236 -->
 - **Titre** : Dépenses de fonctionnement :
@@ -8180,7 +7957,6 @@ Les montants versés dans ce cadre s’élèvent à 4,17 M€ en AE et 1,44 M€
 - à la contribution annuelle du programme 111 au financement du dispositif d’intervention dans les entreprises Areso (appui aux relations sociales) piloté par l’ANACT (0,05 M€ CP). Enfin, les dépenses de fonctionnement dans le cadre du soutien aux acteurs du dialogue social au niveau territorial se sont élevées à 0,13 M€ en AE et 0,09 M€ en CP.
 
 <!-- p. 237 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 237 -->
 
 <!-- tableau id=p237-t142 pages=237 -->
 - **Titre** : Dépenses d’intervention :
@@ -8212,7 +7988,6 @@ Enfin, s’agissant du soutien aux acteurs du dialogue social au niveau territor
 <!-- /tableau -->
 
 <!-- p. 238 -->
-<!-- entete-page: 238 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p238-t157 pages=238 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -8254,7 +8029,6 @@ L’action 04 « Lutte contre le travail illégal » ne porte pas de crédit. C�
 <!-- /tableau -->
 
 <!-- p. 239 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 239 -->
 
 <!-- tableau id=p239-t157 pages=239 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -8284,7 +8058,6 @@ L’action 04 « Lutte contre le travail illégal » ne porte pas de crédit. C�
 L’ensemble des subventions versées à l’Anact ont été imputées comme subventions pour charges de service public en application de la règle qui prévoit cette imputation dès lors que l’établissement figure dans la liste des opérateurs de l’État. En 2024, les dépenses constatées sur l’action 6 correspondent à des projets engagés en 2023 dans le cadre du PRST4.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -8328,7 +8101,6 @@ L’ensemble des subventions versées à l’Anact ont été imputées comme sub
 <!-- /tableau -->
 
 <!-- p. 241 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 241 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPERATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -8364,7 +8136,6 @@ L’ensemble des subventions versées à l’Anact ont été imputées comme sub
 <!-- /tableau -->
 
 <!-- p. 242 -->
-<!-- entete-page: 242 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -8391,7 +8162,6 @@ L’Anact a par ailleurs déployé, en lien avec le ministère chargé du travai
 L’Anact a de plus piloté quatre appels à projets du fonds d’amélioration des conditions de travail (FACT), portant notamment sur le secteur agricole, le secteur de l’aide à domicile ainsi que le numérique, l’intelligence artificielle et les conditions de travail. L’Anact est également associée à des actions dans les domaines de la désinsertion professionnelle, de la prévention de l’usure professionnelle, des maladies chroniques, des addictions, auxquelles elle a notamment contribué par la production d’outils d’accompagnement.
 
 <!-- p. 243 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 243 -->
 
 ##### 2 – Mise en œuvre des objectifs du COP 2022-2025
 
@@ -8438,7 +8208,6 @@ L’Anact a poursuivi ses activités pour répondre aux orientations du COP 2022
 <!-- /tableau -->
 
 <!-- p. 244 -->
-<!-- entete-page: 244 PLRG – RAP – Budget général / Budget annexe -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2024. Leur réalisation 2023 est sans objet.
 
@@ -8469,7 +8238,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 245 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 245 -->
 
 <!-- tableau id=p245-t141 pages=245 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -8521,7 +8289,6 @@ La trésorerie finale est de 16,3 M€ et se décompose de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 246 -->
-<!-- entete-page: 246 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p246-t130 pages=246 -->
 - **Unité** : (en milliers d'euros)
@@ -8572,7 +8339,6 @@ La trésorerie finale est de 16,3 M€ et se décompose de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 247 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 247 -->
 
 <!-- tableau id=p247-t151 pages=247 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -8633,7 +8399,6 @@ La consommation d’emplois hors plafond s’est élevée à 11 ETPT pour une au
 # PROGRAMME 155 : Conception, gestion et évaluation des politiques de l'emploi et du travail
 
 <!-- p. 250 -->
-<!-- entete-page: 250 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -8656,7 +8421,6 @@ En outre, 1 M€ de rétablissements de crédits ont été mobilisés, et dans l
 En matière de politique de rémunération, en 2024, conformément aux engagements gouvernementaux, les mesures interministérielles dites de pouvoir d’achat décidées à l’été 2023 ont été mises en œuvre au profit des agents du ministère. Les mesures catégorielles votées en LFI 2024 l’ont été également. Il s’agit des mesures indemnitaires qui poursuivent des objectifs d’attractivité des métiers (revalorisation du régime indemnitaire des agents du système de l’inspection du travail, revalorisation du cadre de gestion du RIFSEEP, mesures en faveur des agents de catégorie C).
 
 <!-- p. 251 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 251 -->
 
 3,5 M€ de crédits en AE et CP en crédits hors titre 2 ont été annulés par le décret n° 2024-124 du 21 février 2024 portant annulation de crédits. Le P 155 a participé à l’effort interministériel à hauteur de 5,8 M€ en AE et 4,9 M€ en CP afin de contribuer au financement, notamment, de la rénovation du réseau d’eau potable à Mayotte (1,2 M€ en AE et CP), de la Marque France (0,8 M€ en AE et CP) ou encore de l’évènement Worldskills (2,8 M€ en AE et CP). Enfin, les dépenses de contentieux ont été plus élevées que prévu : 2,4 M€ en AE et CP ont été consommés contre 1,4 M€ en AE et CP inscrits à ce titre en LFI.
 
@@ -8681,7 +8445,6 @@ A noter cependant que la mutualisation de l’ensemble des crédits pour les DRE
 ##### INDICATEUR 3.1 : Notoriété des travaux d'études, statistiques, recherche et évaluation
 
 <!-- p. 252 -->
-<!-- entete-page: 252 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -8725,7 +8488,6 @@ L’efficience de la gestion des ressources humaines est mesurée par le ratio �
 La direction des ressources humaines (DRH) du secrétariat général des ministères chargés des affaires sociales assure la gestion des agents relevant des périmètres Santé, Solidarité, Travail et Emploi, que ce soit en administration centrale, en services déconcentrés et, pour partie, la gestion des personnels affectés au sein des opérateurs bénéficiant d’une autonomie de gestion (Agences régionales de santé).
 
 <!-- p. 253 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 253 -->
 
 Par ailleurs, la gestion RH des corps et des statuts sur les deux programmes (environ une quinzaine de statuts différents) génère toujours une charge de gestion importante pour les services RH des ministères sociaux notamment en termes d’avancement et promotion, de mobilité, de recrutement, de concours, de rémunération et de formation.
 
@@ -8762,7 +8524,6 @@ La part des bénéficiaires de l’obligation d’emploi prévue par la loi n° 
 La cible légale fixée à 6 % est l’objectif minimal à atteindre pour les ministères sociaux. L’atteinte de cette cible repose sur la réalisation du plan d’actions de la politique handicap, animé par le référent handicap national des ministères sociaux et les référents handicap nommés dans chaque direction d’administration centrale et dans chaque direction de service déconcentré. Ils sont chargés du déploiement des différents axes du plan et de l’accompagnement des agents en situation de handicap tout au long de leur carrière. L’axe dédié à la sensibilisation et à la communication doit permettre une lutte efficiente contre les préjugés incitant les bénéficiaires de l’obligation d’emploi à se déclarer auprès de leur administration et de connaître leurs droits associés, permettant ainsi le maintien, voire un accroissement, de la cible. Ces actions s’appuient également sur une politique de recrutements de personnes en situation de handicap via la voie dérogatoire de l’article L 352-4 du Code général de la fonction publique, toutes catégories confondues. Ainsi, en 2024, 6 % des postes ouverts aux différents concours ont été accessibles aux personnes éligibles par la voie contractuelle. Le taux d’emploi de 6,24 % en 2023 était supérieur à la cible prévisionnelle de 6 %. Pour mémoire, il était de 6,03 % en 2022 et 7,05 % en 2021. La campagne actuelle, lancée du 1er février au 30 avril 2025 par le Fiphfp, va permettre d’actualiser le nouveau taux d’emploi 2024 des ministères sociaux dont la cible à atteindre demeure à 6 %.
 
 <!-- p. 254 -->
-<!-- entete-page: 254 PLRG – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 2 – Accroître l'efficience de la gestion des moyens
 
@@ -8797,7 +8558,6 @@ Les travaux menés avec des responsables ministériels des achats en 2023 ont ab
 Les ministères sociaux ont mis en œuvre des actions favorisant la performance économique de ses achats en s’appuyant sur différentes actions. L’action principale a consisté à centraliser tous les achats des directions d’administration centrale au sein de la sous-direction des achats et du développement durable de la DFAS permettant ainsi de revoir et d’optimiser les process au profit d’une ingénierie contractuelle optimisée.
 
 <!-- p. 255 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 255 -->
 
 Parmi les autres actions, le recours à des accords cadre interministériels (ACIM) est à souligner. Or, les économies les plus conséquentes sont normalement obtenues sur ces supports interministériels massifiant les besoins de plusieurs services et opérateurs de l’État. Cependant, une économie achat réalisée sur un marché interministériel porté par la Direction des achats de l’État (DAE) sera enregistrée sur le compte de cette direction et non pas sur les comptes des ministères utilisant le dit marché. Il en va de même pour les achats auprès de centrales d’achats rentrant généralement dans le cadre des stratégies interministérielles.
 
@@ -8835,7 +8595,6 @@ Taux d’écart calendaire (%) = moyenne des écarts entre durées réactualisé
 En 2024, les ministères sociaux ne financent aucun projet retenu dans la définition des grands projets sur ses programmes supports.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 PLRG – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 3 – Améliorer la qualité du service rendu dans les autres fonctions transversales
 
@@ -8874,7 +8633,6 @@ En 2024, la Dares maintient sa cible en termes de nombre de citations, de visite
 Pour l’année 2025 la Dares prévoit de maintenir, voire d’augmenter légèrement sa cible avec l’actualisation de sujet en lien avec l’actualité politique (seniors, inscrits à France Travail, portraits de branches, métiers en tensions …).
 
 <!-- p. 257 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 257 -->
 
 ## Présentation des crédits
 
@@ -8917,7 +8675,6 @@ Pour l’année 2025 la Dares prévoit de maintenir, voire d’augmenter légèr
 <!-- /tableau -->
 
 <!-- p. 258 -->
-<!-- entete-page: 258 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p258-t136 pages=258 lignes="Prévision LFI 2024|Consommation 2024" -->
 - **Titre** : 2024 / CREDITS DE PAIEMENT
@@ -8956,7 +8713,6 @@ Pour l’année 2025 la Dares prévoit de maintenir, voire d’augmenter légèr
 <!-- /tableau -->
 
 <!-- p. 259 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 259 -->
 
 ##### 2023 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -9027,7 +8783,6 @@ Pour l’année 2025 la Dares prévoit de maintenir, voire d’augmenter légèr
 <!-- /tableau -->
 
 <!-- p. 260 -->
-<!-- entete-page: 260 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p260-t432 pages=260 -->
 - **Titre** : PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
@@ -9057,7 +8812,6 @@ Pour l’année 2025 la Dares prévoit de maintenir, voire d’augmenter légèr
 <!-- /tableau -->
 
 <!-- p. 261 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 261 -->
 
 <!-- tableau id=p261-t157 pages=261 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -9097,7 +8851,6 @@ Pour l’année 2025 la Dares prévoit de maintenir, voire d’augmenter légèr
 <!-- /tableau -->
 
 <!-- p. 262 -->
-<!-- entete-page: 262 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p262-t136 pages=262 -->
 - **Titre** : ARRETES DE REPORT D'AENE
@@ -9145,7 +8898,6 @@ Pour l’année 2025 la Dares prévoit de maintenir, voire d’augmenter légèr
 <!-- /tableau -->
 
 <!-- p. 263 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 263 -->
 
 <!-- tableau id=p263-t136 pages=263 -->
 - **Titre** : DECRETS DE TRANSFERT
@@ -9187,7 +8939,6 @@ Pour l’année 2025 la Dares prévoit de maintenir, voire d’augmenter légèr
 <!-- /tableau -->
 
 <!-- p. 264 -->
-<!-- entete-page: 264 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -9232,7 +8983,6 @@ Pour l’année 2025 la Dares prévoit de maintenir, voire d’augmenter légèr
 <!-- /tableau -->
 
 <!-- p. 265 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 265 -->
 
 <!-- tableau id=p265-t136 pages=265 -->
 - **Titre** : PASSAGE DU PLF A LA LFI
@@ -9271,7 +9021,6 @@ En gestion 2024, les transferts aboutissent à un solde de +6,5 ETPT et +8 422 6
 - un transfert entrant en provenance du programme 124 « Conduite et soutien des politiques sanitaires et sociales » de la mission « Solidarité, insertion et égalité des chances » correspondant au financement des dépenses de masse salariale prises en charge par le programme 155, pour un montant de 5 500 000 €, dont 3 500 000 € en hors CAS Pensions (AE et CP) et 2 000 000 € en CAS Pensions (AE et CP).
 
 <!-- p. 266 -->
-<!-- entete-page: 266 PLRG – RAP – Budget général / Budget annexe -->
 
 \2. Les mouvements sortants en gestion 2024 sont les suivants, pour -1,5 ETPT et un montant total de -83 621 €, dont -73 119 € en hors CAS Pensions :
 
@@ -9302,7 +9051,6 @@ Décret n° 2024-602 du 26 juin 2023 portant transfert de crédits :
 - un virement de crédits d’un montant de 2 750 000 € en AE et CP à destination du programme 103 « Accompagnement des mutations économiques et développement de l’emploi » de la mission « Travail et emploi », destiné au financement de l’organisation de l’événement « Worldskills 2024 », compétition internationale des métiers autour de jeunes compétiteurs (décret n° 2024-1055 du 22 novembre 2024 portant virement de crédits) ;
 
 <!-- p. 267 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 267 -->
 
 - un transfert de crédits d’un montant de 250 000 € en AE et 27 000 € en CP à destination du programme 105 « Action de la France en Europe et dans le monde » de la mission « Action extérieure de l’État » et destinés au financement du sommet international sur l’intelligence artificielle organisé à Paris en février 2025 (Décret n’° 2024-601 du 26 juin 2024 portant virement de crédits).
 
@@ -9337,7 +9085,6 @@ Hors titre 2 : Ont été rattachés par voie de fonds de concours et attribution
 Le détail par fonds de concours est précisé dans la partie « Origine et emploi des fonds de concours et attributions de produits ».
 
 <!-- p. 268 -->
-<!-- entete-page: 268 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 4) Loi de finance de fin de gestion (LFG) :
 
@@ -9376,7 +9123,6 @@ Hors titre 2 : En 2024, les trois fonds de concours suivants ont été abondés 
 FDC 1-1-00573 - Participation de l’union européenne au financement d’enquêtes et d’études sur les politiques publiques du travail et de l’emploi : ce fonds porte les crédits versés par l’union européenne pour le financement d’enquêtes statistiques réalisées par la Dares.
 
 <!-- p. 269 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 269 -->
 
 <!-- tableau id=p269-t141 pages=269 -->
 - **Titre** : Ouverture AE/CP en 2024
@@ -9409,7 +9155,6 @@ Pour les crédits hors titre 2, la mise en réserve initiale s’est élevée à
 En fin de gestion 2024, la réserve de précaution et le surgel ont été annulés dans leur intégralité par la loi n° 2024-1167 du 06 décembre 2024 de finances de fin de gestion pour 2024.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### EMPLOIS ET DEPENSES DE PERSONNEL
 
@@ -9451,7 +9196,6 @@ La vacance sous le plafond 2024 actualisé des mouvements en gestion s’établi
 Si le niveau de consommation du plafond d’emplois est satisfaisant, le ministère a assumé de dégrader fortement le schéma d’emplois (cf. partie infra). En effet, les premiers mois de gestion ont confirmé le risque d’insoutenabilité du programme. Ainsi le ministère a opéré un rééquilibrage avec la surconsommation du schéma d’emplois constaté en fin d’année 2023 ; le pilotage des emplois se faisant concrètement sur une dynamique pluriannuelle. Au final, alors que le schéma d’emplois sous-jacent à la LFI 2024 était positif (+7 ETP), le solde des entrées et sorties de la gestion 2024 exécuté est négatif, à hauteur de -123 ETP. Le ministère a renoncé également à des recrutements d’agents occasionnels et d’apprentis (sans effet sur le plafond).
 
 <!-- p. 271 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 271 -->
 
 S’agissant de l’écart à la LFI 2024, les écarts par catégorie d’emplois rendent compte des promotions internes et des recrutements effectivement réalisés ces dernières années et qui sont imparfaitement retracés dans la répartition du plafond d’emplois de la LFI 2024 par catégorie.
 
@@ -9479,7 +9223,6 @@ S’agissant de l’inspection du travail, 167 inspecteurs élèves ont été pr
 La baisse des départs à la retraite constatée l’an passé se poursuit. En effet, la réforme des retraites (qui concerne les agents nés après le 01.09.1961) a produit ses effets dès 2023. Il s’agit du facteur essentiel de la baisse des départs par rapport à la programmation initiale 2024 (-126 ETP ; baisses successives de 15 % par an depuis l’année 2022).
 
 <!-- p. 272 -->
-<!-- entete-page: 272 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### EFFECTIFS ET ACTIVITES DES SERVICES
 
@@ -9521,7 +9264,6 @@ S’agissant de l’impact des schémas d’emplois, par convention, il est rép
 La correction technique correspond à l’écart entre l’incidence en ETPT du schéma d’emplois 2023 (intégrant l’extension en année pleine du schéma d’emploi 2023 sur 2024) et la variation de la consommation des emplois (ETPT), hors transferts, entre 2023 et 2024. La correction technique de -41 ETPT rend compte de l’évolution (à la baisse entre 2023 et 2024) de la consommation des agents occasionnels qui ne sont pas pris en compte dans le schéma d’emplois.
 
 <!-- p. 273 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 273 -->
 
 <!-- tableau id=p273-t136 pages=273 -->
 - **Titre** : REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -9556,7 +9298,6 @@ La consommation des emplois d’apprentis sur le programme 155 en 2024 s’élè
 Depuis la gestion 2022, les apprentis ne sont plus décomptés dans le plafond d’emplois, mais leur masse salariale consomme des crédits du programme.
 
 <!-- p. 274 -->
-<!-- entete-page: 274 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p274-t151 pages=274 -->
 - **Titre** : PRESENTATION DES CREDITS PAR CATEGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -9585,7 +9326,6 @@ L’exécution affichée par catégorie est celle de CHORUS ; elle rend compte d
 La soutenabilité de la gestion 2024 du programme 155 a été assurée par des transferts de crédits (8 M€) depuis le programme 124 de la mission Solidarité, Insertion et Égalité des Chances qui porte également les crédits de masse salariale des agents des ministères sociaux. Aussi, du fait de la solidarité instituée entre les programmes supports des ministères sociaux en gestion 2024, les contraintes pesant sur la masse salariale du programme 155 ont contraint également le pilotage du programme 124.
 
 <!-- p. 275 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 275 -->
 
 <!-- tableau id=p275-t165 pages=275 -->
 - **Titre** : ÉLEMENTS SALARIAUX
@@ -9635,7 +9375,6 @@ L’indemnité dite de garantie individuelle de pouvoir d’achat, prévue par l
 Le glissement vieillesse-technicité (GVT) positif hors CAS Pensions s’élève à 5,34 M€, soit +1,19 % des crédits hors CAS Pensions consommés en 2024. Le GVT négatif, économie réalisée au titre de l’écart de rémunération entre les entrants et les sortants, s’élève quant à lui à -4,07 M€, soit -0,9 % des crédits hors CAS Pensions consommés en 2024. Le GVT solde est évalué à 0,28 % et à +1,27 M€.
 
 <!-- p. 276 -->
-<!-- entete-page: 276 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Rebasage de dépenses au profil atypique – hors GIPA
 
@@ -9678,7 +9417,6 @@ Le coût global correspond au coût moyen d’un agent titulaire (hors agents oc
 <!-- /tableau -->
 
 <!-- p. 277 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 277 -->
 
 Les mesures catégorielles exécutées en 2024 comprennent des mesures statutaires et indemnitaires : a) Mesures statutaires (2,04 M€) :
 
@@ -9721,7 +9459,6 @@ Les crédits d’action sociale -hors titre 2- se répartissent sur cinq postes 
 - le poste Restauration collective recouvre les droits d’admission et frais de gestion des restaurants administratifs ; il représente en 2024, 27 % du budget dédié à l’action sociale, en recul de 3,5 % par rapport à l’exécution 2023. Les raisons principales sont imputables à l’administration centrale :
 
 <!-- p. 278 -->
-<!-- entete-page: 278 PLRG – RAP – Budget général / Budget annexe -->
 
 - déménagement de la DNUM vers le site d’High-Line en octobre 2024 et difficultés de mise en route de la convention financière conclue avec le nouveau prestataire ;
 
@@ -9738,7 +9475,6 @@ Ces dépenses sont globalement en augmentation de 5,8 % par rapport à l’exéc
 - le poste Autres correspond majoritairement aux prestations d’action sociale destinées à l’insertion professionnelle des agents en situation de handicap (frais de transport, auxiliaire de vie, prothèses auditives, équipements adaptés, frais de traduction en LSF) et autres dépenses d’action sociale. Les dépenses liées à l’insertion professionnelle des agents en situation de handicap sont en très forte augmentation (+33 %) par rapport à 2023, à la fois au niveau central et au niveau déconcentré. La progression des dépenses porte surtout sur les volets Transport et Matériel.
 
 <!-- p. 279 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 279 -->
 
 ### Dépenses pluriannuelles
 
@@ -9774,7 +9510,6 @@ Ces dépenses sont globalement en augmentation de 5,8 % par rapport à l’exéc
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2024 + reports 2023 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 280 -->
-<!-- entete-page: 280 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -9817,7 +9552,6 @@ Le programme 155 accompagne depuis 2019 le déploiement du Plan d’investisseme
 <!-- /tableau -->
 
 <!-- p. 281 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 281 -->
 
 ##### TITRE 2
 
@@ -9862,7 +9596,6 @@ En LFI 2024, une enveloppe de 7,5 M€ en AE et en CP était prévue pour le sou
 Ces dépenses ont servi principalement à la mise en œuvre de l’article 7 de la Loi Plein Emploi (dispositif « Repérage et Remobilisation ») dans son volet numérique par la fourniture d’un service numérique de gestion dématérialisée des conventions permettant l’accompagnement des publics éloignés de l’emploi. Ces dépenses ont également contribué à la modernisation et à la refonte du système d’information de la formation professionnelle, permettant en particulier d’améliorer l’accès à la formation, notamment en articulation avec le SI des missions locales. Elles ont également permis la poursuite des travaux d’optimisation du data hub des données de la formation professionnelle.
 
 <!-- p. 282 -->
-<!-- entete-page: 282 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p282-t167 pages=282 -->
 - **Titre** : 3. Dépenses de communication
@@ -9903,7 +9636,6 @@ L’évaluation du PIC s’effectue par le biais d’enquêtes et d’études qu
 - et un APR « Évaluation de programmes et dispositifs » visant l’intégration professionnelle des réfugiés.
 
 <!-- p. 283 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 283 -->
 
 <!-- tableau id=p283-t167 pages=283 -->
 - **Titre** : ACTION 07 – Fonds social européen - Assistance technique
@@ -9945,7 +9677,6 @@ L’action n° 07 permet de porter les crédits européens au titre de l’assis
 Les effectifs de l’action 07 correspondent aux agents contractuels, en poste en administration centrale et en services déconcentrés, rémunérés sur crédits d’assistance technique du FSE (rattachés au programme 155 par fonds de concours dédié) pour la mise en œuvre de missions exclusivement consacrées à la gestion des Fonds européens (FSE pour la programmation 2014/2020, FSE+ et FTJ pour la programmation 2021/2027) ; leur nombre s’élève à 56,35 ETPT en 2024 soit 0,73 % des emplois consommés en 2024 sur l’ensemble du programme. La dépense en masse salariale constatée en 2024 à ce titre s’élève à 3,45 M€ en AE et CP.
 
 <!-- p. 284 -->
-<!-- entete-page: 284 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### HORS TITRE 2
 
@@ -9981,7 +9712,6 @@ En LFI 2024, l’action n° 08 porte, pour le Ministère en charge du travail, l
 - et à l’accompagnement à la modernisation (prestations intellectuelles) des services du ministère en charge du travail.
 
 <!-- p. 285 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 285 -->
 
 <!-- tableau id=p285-t157 pages=285 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -10015,7 +9745,6 @@ Les dépenses de fonctionnement courant exécutées en 2024 concernent à titre 
 Par ailleurs, le montant des dépenses sur l’action 08 exécutées en dehors du cadre de la mutualisation par le Service de l’Inspection du Travail et des Affaires Sociales (SITAS) de Wallis-et-Futuna s’élève à 36 408 € en AE et 34 842 € en CP. Les frais de justice et de réparations civiles (2 436 483 € en AE et 2 436 613 € en CP)
 
 <!-- p. 286 -->
-<!-- entete-page: 286 PLRG – RAP – Budget général / Budget annexe -->
 
 En 2024, les crédits consommés par la Direction des affaires juridiques (DAJ) s’élèvent à 2 414 309 € en AE et 2 414 309 € en CP :
 
@@ -10049,7 +9778,6 @@ En LFI 2024, un montant de 193 306 € en AE et 193 280 € en CP avait été pr
 L’action n° 09 porte les dépenses liées aux systèmes d’information dans le champ des projets applicatifs des domaines travail, emploi et formation professionnelle (étude, développement, maintenance) et à l’informatique statistique. Ces dépenses ne concernent que l’administration centrale.
 
 <!-- p. 287 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 287 -->
 
 <!-- tableau id=p287-t157 pages=287 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -10095,7 +9823,6 @@ En LFI 2024, l’action n° 09 était dotée de 41,95 M€ en AE et 41,71 M€ e
 <!-- /tableau -->
 
 <!-- p. 288 -->
-<!-- entete-page: 288 PLRG – RAP – Budget général / Budget annexe -->
 
 Les projets applicatifs portés par la DNUM en 2024 concernent essentiellement les trois domaines suivants :
 
@@ -10124,7 +9851,6 @@ Les dépenses (8,59 M€ en AE et 8,91 M€ en CP) ont permis de financer des pr
 D’autres travaux se sont poursuivis sur Demat@miante, service en ligne destiné aux entreprises de désamiantage pour la saisie de leurs plans de démolition, retrait et encapsulage. Le système a vu la réalisation d’une API (Application Programming Interface) pour les éditeurs de logiciels afin d’interfacer Demat@miante avec les progiciels spécifiques « chantier PDRE ». De plus, une mise à jour de l’ergonomie de l’application a été effectuée pour améliorer le score RGAA (Référentiel Général d’Amélioration de l’Accessibilité). Par ailleurs, le Code du travail numérique, dont la finalité est de faciliter l’accès aux informations juridiques et réglementaires, a été enrichi de nouvelles fonctionnalités. Des efforts ont été faits pour rendre la plateforme plus intuitive et accessible, offrant ainsi une meilleure expérience utilisateur. Des perspectives d’intégration de technologies IA sont à l’étude pour 2025.
 
 <!-- p. 289 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 289 -->
 
 ###### 3) Le domaine contrat emplois jeunes (CEJ)
 
@@ -10150,7 +9876,6 @@ S’agissant des dépenses effectuées par les services déconcentrés, les cré
 L’action n° 11 couvre les dépenses de communication se rapportant aux champs du travail, de l’emploi, de la formation professionnelle et du dialogue social.
 
 <!-- p. 290 -->
-<!-- entete-page: 290 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p290-t157 pages=290 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -10193,7 +9918,6 @@ L’écart constaté entre la prévision en LFI et l’exécution s’explique p
 Les dépenses d’accompagnement des politiques publiques du travail ont porté sur des campagnes de communication externe et des actions évènementielles. A l’occasion de l’organisation des Jeux Olympiques et Paralympiques (JOP), le ministère a diffusé, de mars à juillet 2024, une campagne de communication sur les métiers en tension dans les secteurs de la sécurité, de la restauration, de la logistique et de l’entretien, avec un objectif immédiat de recrutement pour l’organisation des Jeux et de valorisation de ces métiers dans une perspective de plus long terme. Dans le cadre du plan de prévention des accidents du travail graves et mortels, pour la deuxième année consécutive, une grande campagne de communication a été lancée en octobre 2024 pour sensibiliser les employeurs et les salariés aux enjeux de la sécurité au travail. D’autres actions de communication ont été réalisées en cours d’année pour le recrutement des inspecteurs du travail et pour la promotion du site 1jeune1solution.gouv.fr. En matière de communication évènementielle, les dépenses ont eu pour objet l’organisation d’un colloque sur la transition écologique et le marché du travail, la participation à la Tournée des drapeaux olympiques et paralympiques, la mise en place de stands ministériels au salon nouvelle vie professionnelle ainsi qu’aux Worldskills, une compétition internationale des métiers réunie en France en 2024. Les dépenses de communication de continuité concernent des prestations qui ont un caractère récurrent et qui relèvent du fonctionnement courant des services. Elles recouvrent principalement les prises de vue photographiques et la réalisation de vidéos (pour actualisation des contenus diffusés sur les sites et réseaux sociaux, déplacements des ministres, organisation d’évènement, …) ; les abonnements à des services d’agence de presse ou de veille média ; la production de documents d’information ou de communication ; la maintenance la mesure d’audience des sites internet, ainsi que la modération des comptes des ministères sur les réseaux sociaux ; des prestations de veille juridique et d’assistance rédactionnelle des contenus relatifs au droit du travail mis en ligne sur le site travail.gouv.fr.
 
 <!-- p. 291 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 291 -->
 
 Les dépenses effectuées par les services déconcentrés s’élèvent en 2024 à 404 790 € en AE 355 907 € en CP. Elles ont porté sur des actions locales de communication liées au secteur travail et au secteur solidarités dans le cadre de l’expérimentation de mutualisation des crédits HT2 des services déconcentrés des ministères sociaux sur le programme 155.
 
@@ -10215,7 +9939,6 @@ L’action n° 12 regroupe les dépenses de production de statistiques, études 
 En LFI 2024, l’action 12 était dotée de 8,64 M€ en AE et 8,25 M€ en CP. En AE, l’écart constaté entre les crédits inscrits en LFI et l’exécution (-2,2 M€) s’explique notamment par un redéploiement en gestion, par la Dares, d’une partie de ses crédits vers l’action n° 09 « Systèmes d’information », pour couvrir des besoins en matière d’investissement pour des systèmes d’information. En CP, l’écart constaté (-3 M€) est notamment dû au décalage structurel entre le rythme d’engagement et de décaissement des dépenses d’études et statistiques, par nature pluriannuelles. L’écart constaté entre la prévision en LFI et l’exécution s’explique également par l’impact des annulations portées par le décret de février 2024 et la loi de fin de gestion pour 2024 (soit 0,72 M€ en AE et 0,69 € en CP), ainsi que par des redéploiements au sein du programme.
 
 <!-- p. 292 -->
-<!-- entete-page: 292 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p292-t234 pages=292 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -10257,7 +9980,6 @@ Les dépenses de fonctionnement exécutées en 2024 par la Dares s’élèvent �
 - des redéploiements internes au sein du budget opérationnel de programme (BOP) dont la Dares est responsable, depuis l’action 12 et vers l’action 09, cette dernière s’élevant en 2024 à hauteur de 2,7 M€ d’AE et de CP. Ces redéploiements internes ont visé à poursuivre l’action de réception et de traitement des données issues de la Déclaration sociale nominative (DSN) pour reconstituer les mouvements de main-d’œuvre et à absorber le financement conséquent du projet ESTRADD. ;
 
 <!-- p. 293 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 293 -->
 
 - diverses requalifications « comptable » de dépenses prévues initialement en « fonctionnement », d’une part, en dépenses de « subventions pour charges de service publique » pour 0,76 M€ en AE et 0,5M € en CP, et d’autre part, en dépenses « d’intervention’ à hauteur de 1.03 M € en AE et 0.69M € en CP ;
 
@@ -10298,7 +10020,6 @@ Les dépenses de fonctionnement exécutées en 2024 par les DR(I)EETS se sont é
 <!-- /tableau -->
 
 <!-- p. 294 -->
-<!-- entete-page: 294 PLRG – RAP – Budget général / Budget annexe -->
 
 Ces crédits concernent essentiellement la subvention pour charges de service public (SCSP) versée au Centre d’études et de recherche sur les qualifications (CEREQ), établissement public chargé de conduire des travaux d’études et de recherche dans les domaines du marché du travail, des qualifications et de la formation professionnelle. Le montant alloué est de 923 781 € en AE et CP, dont 69 % correspondent à des charges de personnel en 2024. La Dares attribue par ailleurs dans le cadre de ses appels à projets de recherche (APR) des subventions à des entités, telles que les universités et les instituts de recherche ou encore le CNRS, considérées comme entités contrôlées par l’État. Elles sont de ce fait comptablement exécutées comme des « Subventions pour charges de service public ». La Dares a ainsi attribué des subventions dans le cadre de l’APR relatif à l’évaluation pré figurative de la réforme France Travail, de l’APR « Territoires zéro chômeur de Longue Durée : une solution adaptée face à la privation durable d’emploi ? » et de l’APR intitulé « Les relations professionnelles et négociations d’entreprise : post-enquêtes Reponse 2023 ». Des recherches de doctorants ont également été soutenues financièrement.
 
@@ -10334,7 +10055,6 @@ L’action n° 13 regroupe les dépenses de personnel hors masse salariale suiva
 - les dépenses de remboursement des personnels mis à disposition des services centraux et déconcentrés du ministère et de gratification des stagiaires ;
 
 <!-- p. 295 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 295 -->
 
 - la subvention pour charges de service public (SCSP) versée à l’Institut national du travail, de l’emploi, et de la formation professionnelle (INTEFP).
 
@@ -10383,7 +10103,6 @@ CP et se décomposent de la façon suivante :
 - Les dépenses de fonctionnement hors SCSP : 13,7 M€ en AE et 14,8 M€ en CP
 
 <!-- p. 296 -->
-<!-- entete-page: 296 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p296-t113 pages=296 -->
 | Postes de dépenses (en M€) | AE | CP |
@@ -10416,7 +10135,6 @@ Les dépenses relatives à la gestion RH hors titre 2 s’élèvent à 4,2 M€ 
 - au remboursement des agents mis à disposition de l’administration centrale par les divers partenaires du ministère (Pôle emploi, Mutualité sociale agricole, etc.) ;
 
 <!-- p. 297 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 297 -->
 
 - au paiement des gratifications des étudiants de l’enseignement supérieur accueillis en stage en administration centrale et services déconcentrés.
 
@@ -10447,7 +10165,6 @@ Certaines dépenses de titre 6 (135 220 € en AE et 139 270 € en CP) correspo
 - FORM Formations Individuelles ou Spécifiques : 200 € en AE.
 
 <!-- p. 298 -->
-<!-- entete-page: 298 PLRG – RAP – Budget général / Budget annexe -->
 
 Il reste la subvention destinée à l’INTEFP pour le financement au titre des exercices 2025 et 2026 des actions de formation déployées dans le cadre des plans régionaux de formation métier (PRFM) des directions régionales métropolitaines (0,52 M€ en AE et 0,478 M€ en CP). Cette subvention a été prise en charge sur les crédits budgétaires de la DRH.
 
@@ -10485,7 +10202,6 @@ Constitués d’une partie des effectifs de la délégation générale à l’em
 <!-- /tableau -->
 
 <!-- p. 299 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 299 -->
 
 <!-- tableau id=p299-t181 pages=299 -->
 - **Titre** : ACTION 15 – Personnels mettant en oeuvre les politiques d'accompagnement des mutations économiques et développement de l'emploi
@@ -10521,7 +10237,6 @@ Constitués d’une partie des effectifs de la DGEFP et d’une partie des effec
 <!-- /tableau -->
 
 <!-- p. 300 -->
-<!-- entete-page: 300 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p300-t181 pages=300 -->
 - **Titre** : ACTION 16 – Personnels mettant en oeuvre les politiques d'amélioration de la qualité de l'emploi et des relations du travail
@@ -10557,7 +10272,6 @@ Les effectifs de l’action 16 sont les plus nombreux. Ils participent à l’ac
 <!-- /tableau -->
 
 <!-- p. 301 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 301 -->
 
 <!-- tableau id=p301-t167 pages=301 -->
 - **Titre** : ACTION 17 – Personnels de statistiques, études et recherche
@@ -10593,7 +10307,6 @@ Les effectifs de l’action 17 participent aux activités de production et de mi
 <!-- /tableau -->
 
 <!-- p. 302 -->
-<!-- entete-page: 302 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p302-t167 pages=302 -->
 - **Titre** : ACTION 18 – Personnels transversaux et de soutien
@@ -10631,7 +10344,6 @@ Constitués des agents chargés des fonctions d’État-major et de soutien des 
 <!-- /tableau -->
 
 <!-- p. 303 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 303 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -10668,7 +10380,6 @@ Constitués des agents chargés des fonctions d’État-major et de soutien des 
 <!-- /tableau -->
 
 <!-- p. 304 -->
-<!-- entete-page: 304 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPERATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -10704,7 +10415,6 @@ Constitués des agents chargés des fonctions d’État-major et de soutien des 
 <!-- /tableau -->
 
 <!-- p. 305 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 305 -->
 
 ## Opérateurs
 
@@ -10733,7 +10443,6 @@ Cette évolution s’explique, d’une part, par l’augmentation significative 
 D’autre part, cette évolution s’explique par le développement d’une activité de formation continue importante. En 2024, le nombre de journées de stages s’élève à 9 102 (en baisse de 9 % par rapport à 2023). L’INTEFP comptabilise 4 036 stagiaires, 1 847 agents formés, 321 sessions organisées, 176 thématiques de formation utilisées.
 
 <!-- p. 306 -->
-<!-- entete-page: 306 PLRG – RAP – Budget général / Budget annexe -->
 
 Par ailleurs, poursuivant la démarche de « virage numérique » que l’opérateur a initiée en 2020 dans le contexte de la crise sanitaire, l’INTEFP a continué à développer son offre de formations à distance, et plus généralement à anticiper sur la transformation numérique de son modèle de formation. En 2024, 16 % de la formation statutaire et 29 % de la formation continue se sont ainsi réalisées en distanciel. L’INTEFP avait inscrit dans son projet d’établissement pour les années 2021 à 2024 un axe d’accélération du virage numérique pour développer son offre de formation à distance pour les personnels du ministère.
 
@@ -10761,7 +10470,6 @@ La subvention pour charges de service public allouée à l’INTEFP en 2024 s’
 Le programme 155 finance le dispositif des plans régionaux de formation métier (PRFM) pour 520 000 € en AE et 468 000 en CP. Ils sont construits pour répondre, d’une part, aux orientations ministérielles de formation non couvertes par l’offre nationale de formation métier de l’INTEFP, et d’autre part, aux priorités de formation définies par les DREETS et les DEETS. Par ailleurs, le programme 148 « Fonction publique » a versé 0,14 M€ à l’établissement au titre des classes Prépa talents.
 
 <!-- p. 307 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 307 -->
 
 ##### COMPTE FINANCIER 2024
 
@@ -10809,7 +10517,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 S’agissant des produits, l’écart du montant de la subvention de l’État entre le budget initial et le compte financier provient de la SCSP complémentaire d’1 M€ versée en fin d’année 2024, et de la subvention pour charges d’investissement d’1,6 M€ qui avait été différenciée dans le BI 2024.
 
 <!-- p. 308 -->
-<!-- entete-page: 308 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p308-t151 pages=308 -->
 - **Titre** : TRESORERIE
@@ -10863,7 +10570,6 @@ Le niveau de trésorerie, bien que moindre par rapport à celui de 2023, est en 
 <!-- /tableau -->
 
 <!-- p. 309 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 309 -->
 
 <!-- tableau id=p309-t151 pages=309 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DEPENSES PAR DESTINATION
@@ -10923,7 +10629,6 @@ Le niveau de trésorerie, bien que moindre par rapport à celui de 2023, est en 
 <!-- /tableau -->
 
 <!-- p. 310 -->
-<!-- entete-page: 310 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p310-t216 pages=310 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPERATEUR

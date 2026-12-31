@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2015
 
@@ -89,7 +88,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Financement des aides aux collectivités pour l'électrification rurale
 
@@ -98,7 +96,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### FINANCEMENT DES AIDES AUX COLLECTIVITÉS POUR L'ÉLECTRIFICATION RURALE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Financement des aides aux collectivités pour l'électrification rurale Mission PRÉSENTATION DU COMPTE PLR 2015 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -113,7 +110,6 @@ a) les aides liées au financement d'une partie du coût des travaux de dévelop
 b) les frais liés à la gestion de ces aides.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2015 Financement des aides aux collectivités pour l'électrification rurale ÉQUILIBRE DU COMPTE ET RECETTES Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -133,7 +129,6 @@ b) les frais liés à la gestion de ces aides.
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Financement des aides aux collectivités pour l'électrification rurale Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2015 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -154,7 +149,6 @@ Pour 2015, comme pour 2014 et 2013, la contribution des gestionnaires de réseau
 Les recettes 2015 du compte s’élèvent à 375,2 M€.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2015 Financement des aides aux collectivités pour l'électrification rurale RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -178,7 +172,6 @@ Les recettes 2015 du compte s’élèvent à 375,2 M€.
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Financement des aides aux collectivités pour l'électrification rurale Mission RÉCAPITULATION DES CRÉDITS PLR 2015 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -216,7 +209,6 @@ Les recettes 2015 du compte s’élèvent à 375,2 M€.
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 793 -->
 
 # Électrification rurale
 
@@ -234,7 +226,6 @@ Les recettes 2015 du compte s’élèvent à 375,2 M€.
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Électrification rurale Programme n° 793 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -263,7 +254,6 @@ Le décret n° 2013-46 du 14 janvier 2013 fixe les règles de gestion des aides 
 ### INDICATEUR 2.2 Coût moyen du km de fil nu pris en charge par les aides du CAS FACE
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Électrification rurale Programme n° 793 15 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -307,7 +297,6 @@ Il convient de relativiser l’interprétation qui peut être faite de l’indic
 En outre, pour la pose de câble souterrain, seule est prise en compte la dotation « enfouissement », alors que du câble souterrain est également posé dans le cadre des opérations de renforcement et d’extension, voire (marginalement) dans les opérations de sécurisation.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Électrification rurale Programme n° 793 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 De même, pour la pose de câble aérien sont seules prises en compte les dotations « fils nus » alors que du câble aérien peut également être posé dans le cadre des opérations de renforcement et d’extension.
 
@@ -350,7 +339,6 @@ Commentaires techniques
 2) Pour le calcul du coût moyen du km de fil nu de faible section pris en charge par les aides du CAS FACE : Contrairement à la résorption des fils nus, on note une augmentation du nombre de kilomètres de fil nu de faible section résorbé entre 2011 à 2013, ce nombre passant de 390 à 554 km, les montants alloués étant quasiment identiques. Les stocks de fils nus faible section sont certes plus faibles que ceux en fils nus (environ −30 % en moyenne). Néanmoins, les autorités organisatrices de la distribution d’électricité (AODE) sont plus sensibles à la résorption de ces conducteurs, le facteur risque étant plus présent sur ce type d’alimentation, le diamètre de ce type de fil étant plus faible et donc plus fragile.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Électrification rurale Programme n° 793 17 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -359,7 +347,6 @@ Les évolutions de stocks de fils nus (indicateur 2.1) montrent une baisse du li
 La différence de coût moyen (indicateur 2.2) entre certaines années est essentiellement due à la constatation à la fin de chaque inventaire du nombre de kilomètres effectivement posés, qui peut varier au cours d’une année de programmation en fonction d’événements de terrain spécifiques liés à chaque département. Il convient par ailleurs de noter que les kilomètres de réseaux posés issus des inventaires méconnaissent le fait que des travaux ont pu également être réalisés en dehors des aides du CAS FACÉ par les autorités organisatrices sur leurs fonds propres ou par le gestionnaire de réseau.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Électrification rurale Programme n° 793 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -394,7 +381,6 @@ La différence de coût moyen (indicateur 2.2) entre certaines années est essen
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Électrification rurale Programme n° 793 19 -->
 
 <!-- tableau id=p019-t256 pages=19 lignes="Prévision LFI 2015|Consommation 2015" -->
 - **Titre** : 2015 / CRÉDITS DE PAIEMENT
@@ -425,7 +411,6 @@ La différence de coût moyen (indicateur 2.2) entre certaines années est essen
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Électrification rurale Programme n° 793 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -476,7 +461,6 @@ La différence de coût moyen (indicateur 2.2) entre certaines années est essen
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Électrification rurale Programme n° 793 21 -->
 
 <!-- tableau id=p021-t237 pages=21 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -496,7 +480,6 @@ La différence de coût moyen (indicateur 2.2) entre certaines années est essen
 (*) y.c. FDC et ADP
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Électrification rurale Programme n° 793 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -519,7 +502,6 @@ La différence de coût moyen (indicateur 2.2) entre certaines années est essen
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Électrification rurale Programme n° 793 23 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -568,7 +550,6 @@ La définition technique de chaque type de travaux a été précisée par l’ar
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Électrification rurale Programme n° 793 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p024-t161 pages=24 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -604,14 +585,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2015 + reports 2014 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Électrification rurale Programme n° 793 25 -->
 
 ### ANALYSE DES RÉSULTATS
 
 L’année 2015 est marquée par une augmentation sensible des CP consommés sur engagements de l’année 2015 (28 M€ contre 19 M€ de CP consommés en 2014 sur engagements 2014). L’estimation des CP 2016 sur engagements non couverts au 31/12/2015 enregistre également une nette amélioration par rapport à l’estimation des CP 2015 sur engagements non couverts au 31/12/2014 (370 M€ contre 378 M€ de CP 2015 estimés sur engagements non couverts au 31/12/2014). Ces évolutions sont dues à l’apurement partiel du stock causé par la situation conjoncturelle exceptionnelle de 2014 (déménagement de la mission FACÉ et vacance de plusieurs postes de gestionnaires). Cet apurement se poursuivra au cours de l’exercice 2016.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Électrification rurale Programme n° 793 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -658,7 +637,6 @@ Les travaux relatifs à la résorption des départs mal alimentés concernent le
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Électrification rurale Programme n° 793 27 -->
 
 Les aides relevant de cette action ont pour objet d’aider à l’extension des réseaux, hormis le cas où ceux-ci ne sont pas à la charge du maître d’ouvrage.
 
@@ -707,7 +685,6 @@ Cette action a pour objet d'aider les travaux réalisés pour des raisons esthé
 Cette action vise à la résorption des départs mal alimentés du réseau basse tension en fils nus (hors fils nus de faible section), particulièrement vulnérables aux intempéries.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Électrification rurale Programme n° 793 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p028-t175 pages=28 -->
 - **Titre** : ACTION N° 07 Sécurisation des fils nus de faible section
@@ -753,7 +730,6 @@ Cette action vise à la résorption des départs mal alimentés du réseau basse
 Les frais de fonctionnement du CAS concernent les frais logistiques et de fonctionnement de la mission du financement de l’électrification rurale chargée du secrétariat du Conseil à l’électrification rurale ainsi que de la gestion quotidienne des opérations du CAS : préparation et suivi de la répartition des aides, contrôle de l’éligibilité de la dépense, suivi des relations et des objectifs avec les autorités organisatrices de la distribution concernées, suivi des dépenses et des pièces justificatives ainsi que toutes les opérations de contrôle sur pièces et sur place. Ces frais de fonctionnement sont en totalité imputés sur le programme 793, bien que concernant également le programme 794.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Électrification rurale Programme n° 793 29 -->
 
 <!-- tableau id=p029-t175 pages=29 -->
 - **Titre** : ACTION N° 09 Déclaration d'utilité publique (Très haute tension)
@@ -791,7 +767,6 @@ Les demandes d’aides au titre de cette action doivent être présentées par l
 Cette action a pour objet d’aider au renforcement anticipé de départs de réseaux sous maîtrise d’ouvrage d’autorités organisatrices de la distribution d’électricité endommagés par des intempéries, voire à l’enfouissement de ces départs si cette opération est de nature à réduire les risques de destruction en cas d’intempéries ultérieures. Cette action était précédemment financée par le programme 794. Elle prend donc en compte les engagements afférents à ce type de travaux à compter du 1er janvier 2013.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Électrification rurale Programme n° 793 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -809,7 +784,6 @@ L’aide porte sur le surcoût relatif au renforcement ou à l'enfouissement des
 Les demandes d’aides doivent faire l’objet d’un dossier établi par l’autorité organisatrice de la distribution d’électricité, cosigné par le gestionnaire de réseau de distribution concerné et être présentées dans un délai maximum de six mois suivant la survenance des intempéries. L’avis du gestionnaire de réseaux concerné doit être sollicité ; en cas d’avis défavorable, l’avis du Conseil à l’électrification rurale mentionné au 9 e alinéa du I de l’article L. 2224-31 du Code général des collectivités territoriales est également sollicité.
 
 <!-- p. 31 -->
-<!-- entete-page: PROGRAMME 794 -->
 
 # Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries
 
@@ -827,7 +801,6 @@ Les demandes d’aides doivent faire l’objet d’un dossier établi par l’au
 <!-- /sommaire -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries PLR 2015 -->
 
 Programme n° 794 RAPPORT ANNUEL DE PERFORMANCES
 
@@ -852,7 +825,6 @@ Les aides sont attribuées au cas par cas, par décision du ministre chargé de 
 ### INDICATEUR 1.2 Sites isolés ayant bénéficié d'une desserte en électricité en outre-mer
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2015 d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et Opérations de maîtrise de la demande d’électricité, de production intempéries 33 -->
 
 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 794
 
@@ -899,7 +871,6 @@ Les aides de ce programme contribuent à assurer l’alimentation électrique de
 Pour le calcul du nombre de sites isolés en métropole ayant bénéficié d’une desserte en électricité par le biais d’un financement du CAS FACÉ : les demandes sont aléatoires d’année en année, car au fur et à mesure de leur arrivée, celles-ci sont instruites par le comité restreint du FACÉ. Il a donc été décidé pour cet indicateur de n’inscrire que la réalisation au titre de chaque exercice.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries PLR 2015 -->
 
 Programme n° 794 OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -912,7 +883,6 @@ S’agissant de l’indicateur 1.2, une précision d’importance doit être app
 - en outre-mer, des projets de ce type sont également aidés (c’était le cas des projets financés en 2014), mais le CAS FACE apporte aussi son aide pour des installations de production de plus grande ampleur destinées à alimenter des communes isolées, comprenant parfois plusieurs centaines d’habitants avec présence de réseau (cas des renforcements de centrales électriques des bourgs de Maripasoula et de Regina en Guyane, aidés en 2015).
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2015 d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et Opérations de maîtrise de la demande d’électricité, de production intempéries 35 -->
 
 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 794
 
@@ -961,7 +931,6 @@ PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 794
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries PLR 2015 -->
 
 Programme n° 794 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1000,7 +969,6 @@ Programme n° 794 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2015 d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et Opérations de maîtrise de la demande d’électricité, de production intempéries 37 -->
 
 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 794
 
@@ -1020,7 +988,6 @@ PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 794
 (*) y.c. FDC et ADP
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries PLR 2015 -->
 
 Programme n° 794 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1043,7 +1010,6 @@ Programme n° 794 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2015 d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et Opérations de maîtrise de la demande d’électricité, de production intempéries 39 -->
 
 JUSTIFICATION AU PREMIER EURO Programme n° 794
 
@@ -1082,7 +1048,6 @@ JUSTIFICATION AU PREMIER EURO Programme n° 794
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries PLR 2015 -->
 
 Programme n° 794 JUSTIFICATION AU PREMIER EURO
 
@@ -1120,7 +1085,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2015 + reports 2014 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2015 d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et Opérations de maîtrise de la demande d’électricité, de production intempéries 41 -->
 
 JUSTIFICATION AU PREMIER EURO Programme n° 794
 
@@ -1129,7 +1093,6 @@ JUSTIFICATION AU PREMIER EURO Programme n° 794
 Comme l’indiquait le RAP précédent, l’année 2014 a connu une situation conjoncturelle exceptionnelle accrue par le décalage, par les autorités organisatrices, de la programmation de leurs travaux sur 2015. La résorption de cette situation explique l’augmentation des AE engagées en 2015 et l’augmentation de la consommation des CP sur engagements antérieurs (8,7 M€ en 2015 contre 1,7 M€ en 2014). L’augmentation de l’estimation du reste à payer pour les années postérieures à 2016 résulte directement de l’engagement de nouveaux dossiers en 2015.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries PLR 2015 -->
 
 Programme n° 794 JUSTIFICATION AU PREMIER EURO
 
@@ -1164,7 +1127,6 @@ Le bénéficiaire de l’installation verse au gestionnaire du réseau de distri
 La justification économique de chaque opération de production décentralisée envisagée est appréciée à partir des éléments fournis au moyen d’un dossier-type, qui inclut notamment un plan de financement du projet, un devis détaillé des travaux, un engagement de prise en concession de l’installation par le gestionnaire du réseau de distribution concerné, un engagement du propriétaire des lieux sur les conditions d’installation des équipements et un engagement du bénéficiaire de l’électricité produite sur les conditions de fonctionnement et de participation aux frais de l’installation. En outre, l’autorité organisatrice doit justifier le chiffrage de la solution filaire qu’elle compare à la solution non filaire.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2015 d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et Opérations de maîtrise de la demande d’électricité, de production intempéries 43 -->
 
 JUSTIFICATION AU PREMIER EURO Programme n° 794
 
@@ -1215,7 +1177,6 @@ Les installations concernées ne doivent pas dépasser le seuil de puissance fix
 L’action ne peut être utilisée pour financer des études générales réalisées uniquement dans le but de rechercher des gisements potentiels d’opérations de maîtrise de la demande d’énergie (MDE) ou pour financer la mise en place par les autorités organisatrices de la distribution d’électricité de structures chargées de détecter les possibilités offertes sur le
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries PLR 2015 -->
 
 Programme n° 794 JUSTIFICATION AU PREMIER EURO
 

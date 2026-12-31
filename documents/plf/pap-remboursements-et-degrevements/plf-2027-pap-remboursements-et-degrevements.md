@@ -100,7 +100,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Remboursements et dégrèvements
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique de la mission
 
@@ -121,12 +120,10 @@ Plus globalement, la qualité du service rendu se traduit, notamment pour les us
 La performance de la mission est mesurée par cinq indicateurs : trois pour le programme 200 et deux pour le programme 201. Ces indicateurs mesurent les délais de traitement des dépenses concernées, ou les montants erronés en taxation initiale.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLF – PAP – Budget général / Budget annexe -->
 
 ## Récapitulation des crédits et des emplois
 
 <!-- p. 11 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 11 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION POUR 2026 ET 2027
 
@@ -208,10 +205,8 @@ La performance de la mission est mesurée par cinq indicateurs : trois pour le p
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 13 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2026, 2027, 2028 ET 2029
 
@@ -245,7 +240,6 @@ La performance de la mission est mesurée par cinq indicateurs : trois pour le p
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2026
 
@@ -275,7 +269,6 @@ La performance de la mission est mesurée par cinq indicateurs : trois pour le p
 # PROGRAMME 200 : Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs)
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -308,7 +301,6 @@ Au sein du programme, les dépenses sont distinguées selon qu’elles relèvent
 L’objectif du programme est de permettre aux usagers de bénéficier de leurs droits en matière de remboursements et dégrèvements d’impôts d’État le plus rapidement possible, tout en garantissant le bien fondé des dépenses au regard de la législation. Du point de vue des usagers, notamment professionnels, il s’agit de pouvoir gérer de manière fluide leur trésorerie pour éviter des frais financiers inutiles et gagner en compétitivité. Les trois indicateurs du programme ont été définis en cohérence avec ce double objectif de qualité et de rapidité.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 17 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -323,7 +315,6 @@ L’objectif du programme est de permettre aux usagers de bénéficier de leurs 
 ##### des particuliers traitées dans un délai de 30 jours par les services locaux
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLF – PAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -358,7 +349,6 @@ Le processus de traitement des demandes de remboursement de crédits de TVA (RCT
 En 2025, 91,3 % des demandes de remboursement de crédits de TVA et de restitution de trop-versé d’IS, parmi celles ayant reçu une suite favorable ou partiellement favorable ont été traitées en moins de 30 jours, résultat en léger retrait par rapport à celui observé en 2024 (91,5 %) et qui reste largement supérieur à l’objectif fixé de 80 %.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 19 -->
 
 Une décomposition par impôt de la performance passée est instructive, car chacun donne lieu à des contrôles différents :
 
@@ -395,7 +385,6 @@ Ces demandes sont orientées en « circuit long », c’est-à-dire qu’au lieu
 La cible, ambitieuse, de l’indicateur, avait été arrêtée à 60 jours et n’a pas été atteinte depuis l’année 2017.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLF – PAP – Budget général / Budget annexe -->
 
 En 2025, l’indicateur a atteint 66,3 jours, résultat en progression par rapport à 2024 (67,1 jours). Si la volumétrie des demandes traitées en « circuit long » a augmenté de plus de 7 % par rapport à 2024, la diminution du délai de traitement de ces demandes enregistrée en 2025 s’est accompagnée d’une hausse significative du taux de rejet (partiel ou total) sur l’ensemble des demandes orientées en « circuit long » : 17,89 % de rejet en 2025 contre 15,80 % de rejet en 2024.
 
@@ -432,7 +421,6 @@ En 2025, 96,2 % des réclamations avaient été traitées dans un délai de 30 j
 Au terme du premier semestre 2026, l’indicateur s’établit à 96,2 %, en hausse de 1,4 point par rapport à fin juin 2025. Ce résultat prolonge les progrès enregistrés ces dernières années. Considérant également l’actuelle stabilité des réclamations contentieuses adressées à la DGFiP, il est réaliste d’envisager l’atteinte d’une cible portée à 95 % ; elle est ainsi relevée pour les années 2027 et suivantes.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 21 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -498,10 +486,8 @@ Au terme du premier semestre 2026, l’indicateur s’établit à 96,2 %, en hau
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 23 -->
 
 <!-- tableau id=p023-t136 pages=23 lignes="LFI 2026|PLF 2027" -->
 - **Titre** : CRÉDITS DE PAIEMENTS
@@ -563,7 +549,6 @@ Au terme du premier semestre 2026, l’indicateur s’établit à 96,2 %, en hau
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p024-t236 pages=24 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -606,7 +591,6 @@ Au terme du premier semestre 2026, l’indicateur s’établit à 96,2 %, en hau
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -649,10 +633,8 @@ Au terme du premier semestre 2026, l’indicateur s’établit à 96,2 %, en hau
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 27 -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -682,7 +664,6 @@ Au terme du premier semestre 2026, l’indicateur s’établit à 96,2 %, en hau
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 29 -->
 
 ### Justification par action
 
@@ -713,7 +694,6 @@ Toute entreprise soumise à l’impôt sur les sociétés doit verser des acompt
 En 2026, la consommation de crédits de cette action atteindrait 17,4 Md€. Cette dépense est attendue en hausse par rapport à celle constatée en 2025 (17,1 Md€). Comme l’an dernier, la croissance des bénéfices fiscaux entre 2024 et 2025 est globalement atone pour la majorité des entreprises (-0,1 % hors bénéfices exceptionnels) ; la forte dispersion des bénéfices fiscaux, ainsi qu’une mobilisation parfois insuffisante par les entreprises des possibilités d’autolimitation des acomptes qui leur sont ouvertes, induit d’importants remboursements au solde d’excédents d’acomptes.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLF – PAP – Budget général / Budget annexe -->
 
 En 2027, le niveau des dépenses est attendu à 17,5 Md€. Cette augmentation résulte d’une hypothèse de faible croissance du bénéfice fiscal en 2026 et d’une hypothèse de dispersion des bénéfices taxables correspondant aux dernières années observées.
 
@@ -736,7 +716,6 @@ La sous-action est prévue à 76,8 Md€ pour 2027. Cette hausse par rapport à 
 Cette sous-action permettait la mise en œuvre du bouclier fiscal institué par la loi de finances pour 2006. Les opérations qui y étaient effectuées ne constituaient pas un remboursement relatif à un impôt donné mais plutôt un remboursement lorsque le cumul de plusieurs impositions différentes excédait la contribution totale maximale pouvant être mise à la charge d’un même contribuable.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 31 -->
 
 Les dépenses correspondantes sont désormais résiduelles, le bouclier fiscal s’étant appliqué jusqu’aux créances de 2012. La dépense s’est élevée à 0,0 Md€ en 2025 et est prévue à 0,0 Md€ en 2026 et 2027.
 
@@ -763,7 +742,6 @@ Cette sous-action retrace les restitutions de trop-perçus de prélèvement à l
 En 2025, la dépense de la sous-action 11-06 s’est élevée à 0,5 Md€. Elle est estimée à 0,5 Md€ pour 2026 et 2027.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (13,5 %)
 
@@ -805,7 +783,6 @@ Les dépenses de la sous-action s’élèvent à 6,2 Md€ en 2025. En l’absen
 Cette sous-action regroupe essentiellement :
 
 <!-- p. 33 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 33 -->
 
 - les restitutions partielles de la taxe sur les carburants utilisés par les taxis (taux réduit) ;
 
@@ -841,7 +818,6 @@ Cette sous-action retrace les remboursements de l’accise sur les gaz. Ces tran
 Cette sous-action correspond à des transferts aux ménages et comptabilise l’acompte de 60 % versé en janvier au titre de certains crédits et réductions d’impôts. Cette avance, prévue à l’article 1665 bis du CGI, concerne les dispositifs suivants : crédit d’impôt pour l’emploi d’un salarié à domicile, crédit d’impôt pour la garde d’enfants de moins de 6 ans, crédit d’impôt pour les cotisations syndicales, réduction d’impôt pour les dons aux associations, réduction d’impôts pour frais d’hébergement en Ehpad, réductions d’impôt pour l’investissement locatif. La dépense s’est élevée à 5,8 Md€ en 2025. Elle est estimée à 5,9 Md€ pour 2026 et 2027.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLF – PAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -878,7 +854,6 @@ En 2025, les dépenses de la sous-action se sont élevées à 1,7 Md€. Elles s
 Cette action retrace principalement les dégrèvements liés à la gestion des produits de l’État, ainsi que des restitutions de trop-perçu, des intérêts moratoires, et des admissions en non-valeur.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 35 -->
 
 #### SOUS-ACTION
 
@@ -907,7 +882,6 @@ Cette sous-action retrace aussi les décaissements de certains droits liés aux 
 La dépense s’est élevée à 1,8 Md€ en 2025. En 2026, elle est prévue à 2,9 Md€, dont 1,8 Md€ au titre des contentieux de série (parmi lesquels 1,0 Md€ sont en attente de décisions de justice). En 2027, la dépense est estimée à 1,8 Md€ dont 0,7 Md€ au titre des contentieux de série.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLF – PAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -956,7 +930,6 @@ Cette sous-action regroupe les opérations de gestion diverse, telles que :
 La dépense s’est élevée à 0,9 Md€ en 2025 et est attendue à 1,2 Md€ en 2026 et à 1,1 Md€ en 2027. L’augmentation prévue entre 2025 et 2026 est liée essentiellement à la réimputation des dégrèvements de taxe sur les logements vacants.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 37 -->
 
 #### SOUS-ACTION
 
@@ -991,7 +964,6 @@ La dépense s’est élevée à 0,1 Md€ en 2025 et est prévue à 0,8 Md€ en
 La prévision d’exécution pour 2026, ponctuelle, s’explique par la décharge de créances constituées à tort sur des collecteurs publics, à la suite d’un défaut de mise à jour. Ces écritures strictement comptables impliquent des dépenses et recettes d’ordre équivalentes, sans aucun effet financier ni de trésorerie, et sans impact sur les recettes nettes 2026 (recettes et dépenses d’ordre se compensent).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLF – PAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -1014,7 +986,6 @@ En cette première année de mise en œuvre, et comme la dépense doit avoir lie
 # PROGRAMME 201 : Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs)
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1047,7 +1018,6 @@ Cette démarche facilitatrice pour l’usager peut conduire à le faire bénéfi
 ##### INDICATEUR 1.2 : Montant annuel des dégrèvements contentieux consécutifs à une erreur d'attribution de taxes foncières
 
 <!-- p. 41 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 41 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1080,7 +1050,6 @@ Exprimé en pourcent, cet indicateur mesure la proportion de réclamations conte
 Source des données : applications informatiques de la DGFiP
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLF – PAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1089,7 +1058,6 @@ En 2025, l’indicateur affiche un taux de 97,4 %, dépassant ainsi pour la quat
 Ce résultat, légèrement supérieur à celui obtenu en 2024 (97,3 %), témoigne de la réactivité et de la mobilisation constante des services locaux de la Direction générale des Finances publiques sur le traitement des contentieux en matière de taxe d’habitation, les plus nombreux (492 000 décisions en 2025) après ceux en matière d’impôt sur le revenu (788 000 décisions en 2025). Au premier semestre 2026, l’indicateur s’est établi à 97,7 % (contre 95,7 % à fin juin 2025). Ce progrès est atteint dans un contexte où les services locaux de la DGFiP ont dû statuer sur 145 000 cas de moins qu’au premier semestre 2025 (-55 %) alors que l’adressage à tort d’avis d’imposition à la taxe d’habitation sur les locaux vacants (THLV) pour des locaux occupés au 1er janvier 2024 avait été contesté par certains propriétaires sans attendre leur annulation automatique par la DGFiP. Toutes choses égales par ailleurs, cette baisse du nombre de réclamations, en soulageant la charge des services locaux, est de nature à permettre à davantage d’usagers de bénéficier de leurs droits plus rapidement. La cible de l’indicateur est donc portée à 96 % pour la période 2027-2029.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 43 -->
 
 #### INDICATEUR
 
@@ -1120,7 +1088,6 @@ Dans le cadre de sa création, cet indicateur avait ainsi été doté d’une ci
 Ainsi la cible de 350 M€ est donc maintenue pour les exercices 2027 et suivants. À compter du PLF 2028, les cibles pourront être affinées à l’aune de la première exécution de l’indicateur (sur l’exercice 2026).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -1177,7 +1144,6 @@ Ainsi la cible de 350 M€ est donc maintenue pour les exercices 2027 et suivant
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 45 -->
 
 <!-- tableau id=p045-t236 pages=45 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -1210,7 +1176,6 @@ Ainsi la cible de 350 M€ est donc maintenue pour les exercices 2027 et suivant
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -1233,7 +1198,6 @@ Ainsi la cible de 350 M€ est donc maintenue pour les exercices 2027 et suivant
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 47 -->
 
 ### Dépenses pluriannuelles
 
@@ -1263,7 +1227,6 @@ Ainsi la cible de 350 M€ est donc maintenue pour les exercices 2027 et suivant
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -1298,7 +1261,6 @@ L’action comprend en particulier :
 La dépense de l’action 01 est fortement marquée par la suppression progressive de la CVAE. Le taux d’imposition de chacune des tranches déterminées en fonction du chiffre d’affaires selon les modalités prévues à l’article 1586 quater du CGI a été diminué de moitié pour 2023, et d’un quart supplémentaire en 2024. La loi de finances pour 2026 a prévu de poursuivre le report de la trajectoire de suppression définitive de la CVAE, d’ici à 2030. Les abaissements de taux successifs de plafonnement ont été calibrés de manière à neutraliser l’impact de la réduction progressive du taux de CVAE. La dépense de l’action 01 s’est élevée à 1,3 Md€ en 2025. Elle est prévue à 1,3 Md€ pour 2026, qui se décompose en 0,9 Md€ de plafonnement de la CET, 0,4 Md€ de dégrèvements accordés à la suite de réclamations contentieuses ou de demandes gracieuses et 0,0 Md€ de restitutions de TA-CVAE.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 49 -->
 
 La dépense 2027 est attendue à 1,3 Md€, dont 0,9 Md€ de plafonnement selon la valeur ajoutée, 0,4 Md€ de dégrèvements accordés à la suite de réclamations contentieuses ou de demandes gracieuses et 0,0 Md€ de restitutions de TA-CVAE.
 
@@ -1337,7 +1299,6 @@ La dépense de l’action 02 s’est élevée à 1,9 Md€ en 2025. Relativement
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLF – PAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2014
 
@@ -94,7 +93,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Avances aux organismes de sécurité sociale
 
@@ -103,7 +101,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### AVANCES AUX ORGANISMES DE SÉCURITÉ SOCIALE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Avances aux organismes de sécurité sociale Mission PRÉSENTATION DU COMPTE PLR 2014 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -122,7 +119,6 @@ Les dépenses du compte correspondent aux versements à l’ACOSS effectués d�
 Afin de satisfaire les objectifs de lisibilité et de simplicité du financement des différentes administrations publiques, ce compte retrace les montants des transferts de taxe sur la valeur ajoutée à la sécurité sociale. Ce dispositif s’est substitué à l’affectation d’un panier de recettes en compensation des allègements de cotisations sur les bas salaires. Les recettes fiscales de ce panier ont été affectées à la sécurité sociale pour solde de tout compte et l’allègement sur les bas salaires n’est plus compensé à l’euro l’euro : l’affectation de TVA à l’assurance-maladie a vocation à rester le principal vecteur financier partagé entre l’État et la sécurité sociale.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2014 ÉQUILIBRE DU COMPTE ET RECETTES Avances aux organismes de sécurité sociale Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -144,7 +140,6 @@ Afin de satisfaire les objectifs de lisibilité et de simplicité du financement
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Avances aux organismes de sécurité sociale Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2014 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -156,7 +151,6 @@ Afin de satisfaire les objectifs de lisibilité et de simplicité du financement
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2014 Avances aux organismes de sécurité sociale RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -182,7 +176,6 @@ Afin de satisfaire les objectifs de lisibilité et de simplicité du financement
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Avances aux organismes de sécurité sociale Mission RÉCAPITULATION DES CRÉDITS PLR 2014 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -198,7 +191,6 @@ Afin de satisfaire les objectifs de lisibilité et de simplicité du financement
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2014 Avances aux organismes de sécurité sociale RÉCAPITULATION DES CRÉDITS Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -214,7 +206,6 @@ Afin de satisfaire les objectifs de lisibilité et de simplicité du financement
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 837 -->
 
 # Avance à l'Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA prévue au 3° de l'article L. 241-2 du code de la sécurité sociale
 
@@ -232,7 +223,6 @@ Afin de satisfaire les objectifs de lisibilité et de simplicité du financement
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Avance à l'Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA prévue au 3° de l'article L. 241-2 du code de la sécurité sociale Programme n° 837 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -245,7 +235,6 @@ Bruno BÉZARD Directeur général des finances publiques Responsable du programm
 ### INDICATEUR 1.1 Respect de l'échéancier conventionnel des avances aux organismes de sécurité sociale
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2014 Avance à l'Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA prévue au 3° de l'article L. 241-2 du code de la sécurité OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 837 sociale 17 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -262,7 +251,6 @@ Bruno BÉZARD Directeur général des finances publiques Responsable du programm
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Avance à l'Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA prévue au 3° de l'article L. 241-2 du code de la sécurité sociale Programme n° 837 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -297,7 +285,6 @@ Bruno BÉZARD Directeur général des finances publiques Responsable du programm
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2014 Avance à l'Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA prévue au 3° de l'article L. 241-2 du code de la sécurité PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 837 sociale 19 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -324,7 +311,6 @@ Bruno BÉZARD Directeur général des finances publiques Responsable du programm
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Avance à l'Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA prévue au 3° de l'article L. 241-2 du code de la sécurité sociale Programme n° 837 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p020-t237 pages=20 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -342,7 +328,6 @@ Bruno BÉZARD Directeur général des finances publiques Responsable du programm
 (*) y.c. FDC et ADP
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2014 Avance à l'Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA prévue au 3° de l'article L. 241-2 du code de la sécurité JUSTIFICATION AU PREMIER EURO Programme n° 837 sociale 21 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -374,7 +359,6 @@ Bruno BÉZARD Directeur général des finances publiques Responsable du programm
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Avance à l'Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA prévue au 3° de l'article L. 241-2 du code de la sécurité sociale Programme n° 837 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p022-t161 pages=22 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -409,7 +393,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2014 Avance à l'Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA prévue au 3° de l'article L. 241-2 du code de la sécurité JUSTIFICATION AU PREMIER EURO Programme n° 837 sociale 23 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -431,7 +414,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PROGRAMME 840 -->
 
 # Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA affectée aux organismes de sécurité sociale en compensation des exonérations de cotisations sur les heures supplémentaires
 
@@ -449,7 +431,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 <!-- /sommaire -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA affectée aux organismes de sécurité sociale en compensation des exonérations de cotisations sur les heures supplémentaires PLR 2014 -->
 
 Programme n° 840 RAPPORT ANNUEL DE PERFORMANCES
 
@@ -464,7 +445,6 @@ Bruno BÉZARD Directeur général des finances publiques Responsable du programm
 ### INDICATEUR 1.1 Respect de l'échéancier conventionnel des avances aux organismes de sécurité sociale
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2014 Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA affectée aux organismes de sécurité sociale en compensation des exonérations de cotisations sur les heures supplémentaires 27 -->
 
 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 840
 
@@ -483,7 +463,6 @@ OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 840
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA affectée aux organismes de sécurité sociale en compensation des exonérations de cotisations sur les heures supplémentaires PLR 2014 -->
 
 Programme n° 840 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -520,7 +499,6 @@ Programme n° 840 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2014 Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA affectée aux organismes de sécurité sociale en compensation des exonérations de cotisations sur les heures supplémentaires 29 -->
 
 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 840
 
@@ -549,7 +527,6 @@ PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 840
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA affectée aux organismes de sécurité sociale en compensation des exonérations de cotisations sur les heures supplémentaires PLR 2014 -->
 
 Programme n° 840 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -569,7 +546,6 @@ Programme n° 840 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 (*) y.c. FDC et ADP
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2014 Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA affectée aux organismes de sécurité sociale en compensation des exonérations de cotisations sur les heures supplémentaires 31 -->
 
 JUSTIFICATION AU PREMIER EURO Programme n° 840
 
@@ -602,7 +578,6 @@ JUSTIFICATION AU PREMIER EURO Programme n° 840
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA affectée aux organismes de sécurité sociale en compensation des exonérations de cotisations sur les heures supplémentaires PLR 2014 -->
 
 Programme n° 840 JUSTIFICATION AU PREMIER EURO
 
@@ -639,7 +614,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2014 Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA affectée aux organismes de sécurité sociale en compensation des exonérations de cotisations sur les heures supplémentaires 33 -->
 
 JUSTIFICATION AU PREMIER EURO Programme n° 840
 
@@ -663,7 +637,6 @@ JUSTIFICATION AU PREMIER EURO Programme n° 840
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PROGRAMME 849 -->
 
 # Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA affectée aux organismes de sécurité sociale en compensation de l’exonération de cotisations sociales sur les services à la personne
 
@@ -681,7 +654,6 @@ JUSTIFICATION AU PREMIER EURO Programme n° 840
 <!-- /sommaire -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA affectée aux organismes de sécurité sociale en compensation de l’exonération de cotisations sociales sur les services à la personne PLR 2014 -->
 
 Programme n° 849 RAPPORT ANNUEL DE PERFORMANCES
 
@@ -696,7 +668,6 @@ Bruno BÉZARD Directeur général des finances publiques Responsable du programm
 ### INDICATEUR 1.1 Respect de l'échéancier conventionnel des avances aux organismes de sécurité sociale
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2014 Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de compensation de l’exonération de cotisations sociales sur les services à la la fraction de TVA affectée aux organismes de sécurité sociale en personne 37 -->
 
 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 849
 
@@ -715,7 +686,6 @@ OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 849
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA affectée aux organismes de sécurité sociale en compensation de l’exonération de cotisations sociales sur les services à la personne PLR 2014 -->
 
 Programme n° 849 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -752,7 +722,6 @@ Programme n° 849 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2014 Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de compensation de l’exonération de cotisations sociales sur les services à la la fraction de TVA affectée aux organismes de sécurité sociale en personne 39 -->
 
 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 849
 
@@ -781,7 +750,6 @@ PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 849
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA affectée aux organismes de sécurité sociale en compensation de l’exonération de cotisations sociales sur les services à la personne PLR 2014 -->
 
 Programme n° 849 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -801,7 +769,6 @@ Programme n° 849 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 (*) y.c. FDC et ADP
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2014 Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de compensation de l’exonération de cotisations sociales sur les services à la la fraction de TVA affectée aux organismes de sécurité sociale en personne 41 -->
 
 JUSTIFICATION AU PREMIER EURO Programme n° 849
 
@@ -834,7 +801,6 @@ JUSTIFICATION AU PREMIER EURO Programme n° 849
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA affectée aux organismes de sécurité sociale en compensation de l’exonération de cotisations sociales sur les services à la personne PLR 2014 -->
 
 Programme n° 849 JUSTIFICATION AU PREMIER EURO
 
@@ -871,7 +837,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2014 Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de compensation de l’exonération de cotisations sociales sur les services à la la fraction de TVA affectée aux organismes de sécurité sociale en personne 43 -->
 
 JUSTIFICATION AU PREMIER EURO Programme n° 849
 

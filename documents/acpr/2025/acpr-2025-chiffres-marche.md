@@ -308,7 +308,6 @@ G8.12 Primes non-vie par activité .............................................
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 Synthèse générale -->
 
 ## Synthèse générale
 
@@ -333,7 +332,6 @@ Les activités de marché conservent un poids important dans le modèle des gran
 La solvabilité du secteur demeure très solide. Les fonds propres CET1 (« Common equity tier 1 ») atteignent 499 Md€, en hausse de 2,3 %, et représentent 81,9 % de l’ensemble des fonds propres prudentiels. Le ratio CET1 moyen s’établit à 16,2 %, nettement au-dessus des exigences réglementaires. Les actifs pondérés par les risques (RWA) sont globalement stables et demeurent principalement liés au risque de crédit, qui représente 67,7 % du total. Le ratio de levier demeure également robuste à 5,6 %.
 
 <!-- p. 8 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 Synthèse générale -->
 
 Les indicateurs de liquidité restent très favorables. Après plusieurs années de baisse, les réserves de liquidité repartent à la hausse avec un stock d’actifs liquides de 1 565 Md€. Le ratio de liquidité à court terme (LCR) atteint 143,5 % tandis que le ratio de financement stable (NSFR) s’établit à 115,2 %, des niveaux supérieurs aux seuils réglementaires.
 
@@ -358,7 +356,6 @@ Les risques de marché demeurent la première source de besoin en capital, devan
 Le taux moyen de couverture de l’exigence en capital (Capital de Solvabilité Requis, CSR) atteint 250 %, en hausse de 11 points par rapport à 2024. Autrement dit, les organismes disposent en moyenne de deux fois et demie le niveau de capital exigé par la réglementation ce qui leur permet a priori de faire face à un choc bicentenaire tout en restant en mesure de poursuivre leur activité. Les organismes non-vie présentent les niveaux de couverture les plus élevés, tandis que les organismes filiales de banque (bancassurance) affichent des ratios un peu plus faibles (mais toujours supérieurs aux seuils réglementaires).
 
 <!-- p. 9 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 Synthèse générale -->
 
 Une année exceptionnelle pour l’assurance-vie
 
@@ -445,7 +442,6 @@ Des erreurs ont été relevées après la publication initiale du rapport et ont
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: ACPR-RESTREINT -->
 
 # FOCUS
 
@@ -494,7 +490,6 @@ Les actifs non détenus à des fins de négociation (391 Md€ soit 35 %) corres
 [^1]: 1 L’actif désigne les expositions sur dérivés, titres et prêts. Le passif est restreint aux dépôts et aux dérivés. 2 Les NBFI au sens étroit de la méthodologie du FSB correspondent aux « institutions financières impliquées dans des activités d'intermédiation de crédit et porteuses de risques comparables à ceux des banques » qui représentent 30 % de l’ensemble des NBFI en France, soit environ 10 % des actifs du secteur financier français. Pour plus de précisions sur la méthodologie de classification des NBFI, cf. rapport « Global Monitoring Report on Non bank Financial Intermediation 2025 ». La granularité actuelle des reporting prudentiels ne permet pas une analyse des expositions aux NBFI selon la mesure étroite. 3 Cf. Paragraphes 183 et 184 du Règlement 2021/451 - Annexe V.
 
 <!-- p. 14 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 FOCUS : Les institutions financières non bancaires -->
 
 ##### Évolution et cartographie des expositions des banques françaises NBFI
 
@@ -515,7 +510,6 @@ GF.4 Ventilation de l’exposition au passif des banques françaises aux NBFI pa
 [^4]: 4 Ces montants diffèrent de ceux présentés dans le Rapport sur la stabilité financière de décembre 2025 publié par Banque de France car sont inclus ici les instruments dérivés qui se compensent en partie à l’actif et au passif. 5 Ces dépôts sont constitués par les NBFI dans les livres des banques pour la bonne réalisation de certaines prestations de services connexes aux activités de marché (exemple : compensation des dérivés).
 
 <!-- p. 15 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 FOCUS : Les institutions financières non bancaires -->
 
 Les expositions des banques françaises aux NBFI concernent majoritairement des contreparties résidant à l’étranger (83 % à l’actif et 82 % au passif) et en premier lieu aux États-Unis (26,8 % des expositions à l’actif et 28,1 % au passif) (GF.5 et GF.6). Les contreparties résidant en France ne représentent que 17,2 % à l’actif et 18,2 % au passif.
 
@@ -534,7 +528,6 @@ GF.8 Ventilation par type d’instrument de l’exposition aux NBFI au passif de
 Les expositions des banques françaises aux NBFI se distinguent par une part plus importante d’instruments détenus à des fins de négociation (65 % de l’actif et 50 % du passif), alors que ce type d’instrument est minoritaire dans les autres principaux secteurs bancaires de la zone euro.
 
 <!-- p. 16 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 FOCUS : Les institutions financières non bancaires -->
 
 GF.9 Ventilation par type d’instrument de l’exposition aux NBFI à l’actif des banques des principaux pays européens (en Md€)
 
@@ -553,7 +546,6 @@ GF.11 Ventilation par stade IFRS9 de l’exposition aux NBFI à l’actif des ba
 GF.12 Répartition des dérivés détenus à des fins de négociation du secteur bancaire français par type de contrepartie (valeurs comptables) (en Md€ et en % du total)
 
 <!-- p. 17 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 FOCUS : Les institutions financières non bancaires -->
 
 ##### Méthodologie
 
@@ -566,7 +558,6 @@ L’échantillon des banques retenues pour ce focus se limite aux banques suscep
 [^7]: 7 La définition est dans le document fourni par la banque des règlements internationaux en lien ci-après : Instructions for the end-2025 G-SIB assessment exercise.
 
 <!-- p. 18 -->
-<!-- entete-page: ACPR-RESTREINT -->
 
 1
 
@@ -601,7 +592,6 @@ Le bilan des entreprises d’investissement (EI) se stabilise après l’achève
 Enfin, le nombre d’établissements de paiement (70 entités) et de prestataires de services d'information sur les comptes (10 entités) reste stable tandis que celui des établissements de monnaie électronique augmente légèrement (+4 soit 34 entités) (G1.1).
 
 <!-- p. 20 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 1 • La population bancaire et l’organisation de la supervision -->
 
 G1.1 Évolution du nombre d’établissements agréés par l’ACPR et de succursales de l'EEE relevant du libre établissement
 
@@ -624,7 +614,6 @@ Source : ACPR Source : ACPR
 [^8]: 8 En 2021, la Directive et le Règlement européen sur les entreprises d’investissement (IFR/IFD) ont profondément bouleversé le cadre réglementaire des EI avec l’introduction de la notion de « classes ». Le périmètre de la population considérée n’est donc plus le même, ce qui explique la diminution du bilan des EI à partir de cette date.
 
 <!-- p. 21 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 1 • La population bancaire -->
 
 La supervision des établissements bancaires s’exerce essentiellement sur base consolidée. Les 532 entités exerçant une activité significative de crédit à l’économie se regroupent en 237 groupes bancaires et affichent un total de bilan au plus haut niveau de consolidation de 10 275 Md€ à fin 2025 (hors chambre de compensation LCH). Ces 237 groupes bancaires se décomposent en :
 
@@ -643,7 +632,6 @@ Enfin, le chapitre 2 (hors fiches sur les prêts et sur les dépôts) concerne l
 [^9]: 9 Tout d’abord, la population des établissements de crédit des séries statistiques monétaires exclut certaines banques assujetties à RUBA, ce qui n’est pas le cas dans le rapport chiffres. Elles assimilent de plus à des établissements de crédit des entités telles que la Caisse des dépôts et consignations (CDC) ou LCH tandis que dans le rapport chiffres, la définition d’un établissement est celle de l’article 4 du règlement UE 575/2013 (ou CRR). Ensuite, les séries statistiques financières sont produites à partir de sources de données qui ne se limitent pas à RUBA. Contrairement au rapport chiffres, les données comptables peuvent faire l’objet de retraitements/ajustements (par exemple, l’encours des prêts (point de vue statistiques financières) réintègre les prêts titrisés ou cédés sortis du bilan).
 
 <!-- p. 22 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 1 • La population bancaire et l’organisation de la supervision -->
 
 <!-- tableau id=p022-t102 pages=22 -->
 - **Titre** : Périmètre des différents chapitres du Rapport Chiffres :
@@ -681,7 +669,6 @@ dépôts)
 Chapitre 5 Base consolidée CBD
 
 <!-- p. 23 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 1 • La population bancaire -->
 
 Le statut d’établissement de crédit (EC) a été modifié par le règlement UE 575/2013 Article 4. Un établissement de crédit est une entreprise dont l'activité consiste à recevoir du public des dépôts ou d'autres fonds remboursables et à octroyer des crédits pour son propre compte.
 
@@ -740,7 +727,6 @@ Parmi ces 12 SI, quatre banques françaises sont identifiées comme systémiques
 [^10]: 10 Le périmètre du MSU est réduit aux seules entités ayant un statut d’établissements de crédit.
 
 <!-- p. 25 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 1 • La population bancaire et l’organisation de la supervision -->
 
 T1.2 Nombre d’établissements relevant du périmètre du MSU11
 
@@ -775,7 +761,6 @@ Source : BCE, calculs ACPR
 [^11]: 11 Les chiffres sont issus de la liste publique BCE ici qui recense les entités remettant un reporting réglementaire. 12 Pour tous les pays, le recensement est limité aux établissements de crédit selon la définition de la réglementation européenne. 13 L’indicateur de poids utilisé est la taille de bilan.
 
 <!-- p. 26 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 1 • Le système bancaire français au sein du MSU -->
 
 Dans chaque pays participant au mécanisme de surveillance unique (MSU), les établissements de crédit se divisent en deux catégories :
 
@@ -808,7 +793,6 @@ Un établissement classé systémique au niveau international (EISm) est de fact
 [^14]: 14 Conseil de Stabilité Financière (Financial Stability Board, FSB), 2011.
 
 <!-- p. 27 -->
-<!-- entete-page: ACPR-RESTREINT -->
 
 2
 
@@ -847,7 +831,6 @@ Les fonds propres comptables représentent 6,7 % du total de bilan du secteur. I
 Dans l'ensemble, la structure du bilan des banques françaises ressort équilibrée, avec une bonne adéquation entre les ressources mobilisées et les différentes catégories d'actifs détenus.
 
 <!-- p. 29 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 2 • Le bilan et le financement de l’économie -->
 
 G2.1 Total de bilan du secteur bancaire français (en Md€ et en % du PIB)
 
@@ -902,7 +885,6 @@ En termes de taille d’entreprise, 46,8 % des crédits accordés aux SNF sont d
 [^17]: 17 Les provisions correspondent aux ajustements comptables explicités dans l’encadré « Ajustement comptable d’un prêt » de la fiche suivante intitulée « Qualité des actifs et risque de crédit ». Il s’agit de diminuer la valeur comptable d’un prêt pour tenir compte du risque de non-remboursement de tout ou partie du capital et des intérêts. 18 « Entreprises qui occupent moins de 250 personnes et dont le chiffre d'affaires annuel n'excède pas 50 millions d'euros ou dont le total du bilan annuel n'excède pas 43 millions d'euros » selon l’article 2 de la Recommandation n°2003/361/CE de la Commission européenne du 6 mai 2003 concernant la définition des micro, petites et moyennes entreprises : https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32003H0361&from=FR
 
 <!-- p. 31 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 2 • Le bilan et le financement de l’économie -->
 
 G2.6 Répartition des crédits (nets de provisions) accordés par contreparties bénéficiaires (en % du total de crédits accordés)
 
@@ -923,7 +905,6 @@ Source : ACPR Source : ACPR
 [^19]: 19 La différence de montant total avec le graphique 2.7 s’explique par la différence entre l’encours brut (graphique 2.7) et l’encours net (graphique 2.9). De plus, le graphique 2.9 inclut toutes les catégories comptables de prêts (coût amorti et en juste valeur).
 
 <!-- p. 32 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 2 • L’encours et la structure de crédit -->
 
 L’analyse du risque de crédit est complétée par l’évaluation du degré de concentration du portefeuille de crédit. La concentration est généralement analysée selon trois axes :
 
@@ -978,7 +959,6 @@ Fin 2025, le taux de provisionnement des prêts non performants s’établit à 
 Sur un montant total de 418 Md€ de prêts (ménages et SNF) ayant vu leur stade IFRS modifié en 2025, 59,4 % sont transférés vers un stade de qualité inférieure (du stade 1 au stade 2 ou 3 ou du stade 2 au stade 3), la majorité traduisant le passage du stade 1 au stade 2. Le transfert dans une catégorie de qualité supérieure concerne symétriquement 40,6 % du total des transferts, le passage du stade 2 au stade 1 étant prédominant. Les prêts classés en stade 3 (avec perte avérée) sont en hausse à la fois pour les SNF (+2,6 %) et pour les ménages (+2,9 %). Ils représentent respectivement 3,9 % et 2,3 % des encours de prêts à chacune de ces deux catégories (G2.14 et G2.15).
 
 <!-- p. 34 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 2 • Le bilan et le financement de l’économie -->
 
 G2.11 Taux des prêts non performants par type de contreparties (en %)20
 
@@ -1001,7 +981,6 @@ Source : ACPR Source : ACPR
 [^20]: 20 Le taux de prêts non performants rapporte l’encours brut de prêts non performants à l’encours brut de l’ensemble des créances composant le portefeuille. 21 Fin 2025, l’encours brut comptable de prêts aux SNF est de 1 970 Md€, dont 82,8 % en stade 1 (actifs dont la qualité de crédit ne s’est pas significativement détériorée), 13,3 % en stade 2 (actifs dont la qualité de crédit s’est significativement détériorée, sans qu’une perte de crédit ne soit avérée) et 3,9 % en stade 3 (actifs avec perte avérée).
 
 <!-- p. 35 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 2 • La qualité des actifs et le risque de crédit -->
 
 Le risque de crédit est le risque encouru par une banque en cas de défaillance d’une contrepartie, La couverture réglementaire de ce risque représente au total environ 70 % des exigences de fonds propres des groupes assujettis aux normes IFRS.
 
@@ -1062,7 +1041,6 @@ Après une forte hausse en 2020-2021 dans le contexte de la crise COVID et à la
 [^23]: 23 Ménages, sociétés non financières et administrations publiques. 24 Le périmètre de ce chapitre, sauf mention contraire, couvre l’activité des établissements de crédit et des sociétés de financement établis en France (excluant leurs filiales à l’étranger), d’après leurs comptes sur base sociale.
 
 <!-- p. 37 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 2 • Le bilan et le financement de l’économie -->
 
 G2.17 Proportion du financement de l’économie française dans le total du financement octroyé par les banques françaises à l’économie mondiale (en Md€ et en %)
 
@@ -1081,7 +1059,6 @@ G2.21 Crédits aux SNF résidentes par type de crédits (en %)
 Source : ACPR Source : ACPR
 
 <!-- p. 38 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 2 • Les prêts à l’économie française -->
 
 Les « opérations clientèle » comprennent l’ensemble des créances, y compris les créances subordonnées, détenues sur des agents économiques autres que les établissements de crédit et assimilés, à l’exception de celles qui sont matérialisées par un titre au sens des articles 2311-2 à 2311-4 du règlement de l’ANC (Autorité des Normes Comptables) 2014-07 du 26 novembre 2014 relatif aux comptes des entreprises du secteur bancaire. Sont donc exclues des « opérations clientèle », les opérations réalisées avec :
 
@@ -1102,7 +1079,6 @@ La clientèle se répartit entre une clientèle financière et une clientèle no
 - La clientèle non financière, résidente ou non-résidente, comprend les ménages (particuliers, entrepreneurs individuels et institutions sans but lucratif au service des ménages), les sociétés non financières, les sociétés d’assurance (et fonds de pension) et les administrations publiques. Dans le présent chapitre, les sociétés d’assurance ont été exclues de la clientèle non financière.
 
 <!-- p. 39 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 2 • Le bilan et le financement de l’économie -->
 
 - Le financement de l’économie intermédié par les banques représente l’encours des prêts et avances du portefeuille bancaire hors opérations de pension livrée octroyées aux agents économiques non bancaires et non financiers.
 
@@ -1153,7 +1129,6 @@ Depuis le recul des dépôts à vue au profit des dépôts à terme en 2023, la 
 [^25]: 25 Dépôts à vue ou à terme, hors opérations de pension livrée et assimilées. 26 Livret A, livret de développement durable et solidaire (LDDS) et livret d'épargne populaire (LEP). 27 Les encours de dépôts rémunérés augmentent mécaniquement chaque année du montant des intérêts perçus. Si la progression de l’encours est inférieure au taux de rémunération moyen annuel cela signifie que les déposants ont retiré plus de fonds qu’ils n’en ont versé sur l’année. 28 Cf L’étude sur l’assurance-vie en 2025 publiée par l’ACPR : A&S sur le marché de l’assurance-vie.
 
 <!-- p. 41 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 2 • Le bilan et le financement de l’économie -->
 
 G2.22 Encours de dépôts collectés auprès des agents économiques non financiers résidents et non-résidents (en Md€ et en %)
 
@@ -1174,7 +1149,6 @@ G2.27 Encours de dépôts des SNF résidentes par type de dépôts (en %)
 Source : ACPR Source : ACPR
 
 <!-- p. 42 -->
-<!-- entete-page: ACPR-RESTREINT -->
 
 3
 
@@ -1209,7 +1183,6 @@ Le risque de marché comprend principalement le risque de marché proprement dit
 [^29]: 29 Voir le dernier point de la partie méthodologique pour un exemple. 30 Cf l’encart méthodologique « Le portefeuille de négociation et le risque de marché ».
 
 <!-- p. 44 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 3 • Les opérations de marché et l’activité internationale -->
 
 G3.1 Montant du portefeuille de négociation (en Md€ et en % du bilan total)
 
@@ -1232,7 +1205,6 @@ Source : ACPR Source : ACPR
 [^31]: 31 La catégorie « Autres passifs financiers » inclut les titres de créances émis. 32 La catégorie « Autres » inclut les matières premières. 33 La catégorie « Divers » inclut notamment le risque opérationnel.
 
 <!-- p. 45 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 3 • Les opérations de marché -->
 
 Le portefeuille de négociation (« Trading book ») est constitué de l’ensemble des positions sur instruments financiers, produits de base et opérations assimilées (contrats financiers à terme, contrats d’échange sur taux d’intérêt ou sur devises, options sur titres, titres, pensions livrées notamment) détenus à des fins de négociation à court terme ou dans le but de couvrir d’autres éléments enregistrés dans le portefeuille de négociation. Ces opérations donnent lieu à une exigence de fonds propres au titre du risque de marché. Le risque de marché est le risque de perte résultant de la variation du prix des instruments financiers détenus dans le portefeuille de négociation (« Trading book ») ou dans le cadre d’une activité de marché. Ces instruments financiers peuvent, entre autres, être sensibles aux risques de taux d’intérêt et de change, au risque sur les titres de propriété (actions) et sur les produits de base.
 
@@ -1247,7 +1219,6 @@ Le notionnel, montant de référence utilisé pour calculer la valeur des flux f
 Le risque général, lié aux variations de l’ensemble du marché, tout comme le risque spécifique, lié à l’évolution de la qualité des émetteurs, doivent être couverts par un niveau minimum de fonds propres dans le cadre du calcul du ratio de solvabilité.
 
 <!-- p. 46 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 3 • Les opérations de marché et l’activité internationale -->
 
 La mesure des risques sur les opérations enregistrées dans le portefeuille de négociation peut être effectuée selon deux méthodes : la méthode standard et la méthode des modèles internes. Ces deux méthodes reposent sur la détermination d’une perte potentielle sur un horizon de court terme. Les modèles internes autorisés par la réglementation actuelle sont de type VaR (« Value at Risk »).
 
@@ -1288,7 +1259,6 @@ Entre fin 2021 et fin 2025, les actifs sur les contreparties non-résidentes ont
 Méthodologie : Les expositions à l’actif et au passif analysées dans ce chapitre sont restreintes à certains postes représentatifs des risques de crédit et de marché : à l’actif, il s’agit des titres, des dérivés et des prêts et au passif, des dépôts, des dérivés et des positions courtes. Pour d’autres postes, une ventilation géographique n’est pas disponible. Par conséquent, le total d’actif et de passif diffère de la fiche « Structure du bilan » du chapitre 2.
 
 <!-- p. 48 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 3 • Les opérations de marché et l’activité internationale -->
 
 G3.7 Répartition géographique des actifs du secteur bancaire sur des contreparties non-résidentes (en Md€ et en % du total actif)
 
@@ -1311,7 +1281,6 @@ Source : ACPR Source : ACPR
 [^34]: 34 Les actifs ventilés par devises sont répartis en deux catégories : (i) les actifs « en monnaie locale » qui représentent les actifs en devises sur les contreparties dites locales et dont le pays de résidence coïncide avec celui de la devise et (ii) les actifs « en devises » qui regroupent les autres actifs en devises, excluant donc les engagements en monnaie locale sur contreparties locales. Ainsi, en 2025, les actifs libellés en USD qui concernent des contreparties non américaines s’élèvent à 863 Md€ contre 295 Md€ pour des contreparties américaines.
 
 <!-- p. 49 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 3 • L’activité internationale des banques et la géographie de leurs expositions -->
 
 T3.1 Actifs transfrontières et taux d’internationalisation des dix secteurs bancaires nationaux les plus internationalisés (en Md€ et en %) au 31/12/202535
 
@@ -1332,7 +1301,6 @@ transfrontières
 [^35]: 35 Le total déclarants BRI correspond à l’ensemble des actifs transfrontières de l’ensemble des 48 pays participant à la collecte « Consolidated Banking Statistics » (CBS) (lien à la liste de ces pays : Reporting countries). Parmi ces pays, les 10 premiers classés par encours d’actifs transfrontières apparaissent dans le tableau 3.1. Le total des actifs tel qu’il ressort des données BRI diffère de celui des expositions non-résidentes (hors France) de ce chapitre car (i) le périmètre des remettants CBS est inclus dans celui de ce focus et donc plus restreint et car (ii) les dérivés et opérations de prises en pension (« reverse repos ») ne sont pas déterminés de la même manière (compensation totale des actifs et des passifs couverts par une convention bilatérale de compensation dans les remises utilisées pour les CBS).
 
 <!-- p. 50 -->
-<!-- entete-page: ACPR-RESTREINT -->
 
 4
 
@@ -1375,7 +1343,6 @@ Le rendement de l’actif bancaire (« Return on assets », ROA) atteint 0,4 % p
 [^36]: 36 Les postes en dessous du résultat d’exploitation sur activités poursuivies relèvent d’éléments exceptionnels : produits/charges hors exploitation (exemple : charges sur litiges, cession des immobilisations…), activités destinées à être cédées et activités non poursuivies (en cours de liquidation). Par nature, ces postes sont volatiles.
 
 <!-- p. 52 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 4 • La rentabilité, la solvabilité et la liquidité -->
 
 T4.1 Décomposition des soldes intermédiaires de gestion (en Md€)
 
@@ -1415,7 +1382,6 @@ Source : ACPR
 [^37]: 37 Les frais généraux sont scindés en deux catégories : (i) les charges administratives (qui incluent les charges de personnel) et (ii) les amortissements (dont les immobilisations corporelles et les immeubles de placement).
 
 <!-- p. 53 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 4 • La rentabilité -->
 
 Le produit net bancaire (PNB) est la différence entre les produits et les charges d’exploitation bancaires. Il mesure la valeur ajoutée d’une banque. Ses deux composantes principales sont la marge nette d’intérêt et les commissions nettes. La marge nette d’intérêt est le solde entre les intérêts reçus et les intérêts versés résultant des opérations sur le portefeuille bancaire. Les commissions nettes sont le solde des produits d’honoraires et des commissions reçues et versées pour le compte des clients. Les autres revenus intègrent l’impact des variations de juste valeur des instruments financiers (actif et passif).
 
@@ -1438,12 +1404,10 @@ Le bilan fonctionnel regroupe les postes d’actifs et de passifs selon leur fon
 - La fonction « liquidité » résulte des contraintes inhérentes aux deux fonctions précédentes et qui constituent le cœur de métier d’une banque. Pour le financement de l’économie, les prêts octroyés à la clientèle non financière ont en effet une maturité de long terme alors que les dépôts sont essentiellement de court terme (majoritairement des dépôts à vue). Les ressources sont de ce fait volatiles et les emplois rigides, d’où la nécessité de constituer des réserves de liquidité pour faire face aux baisses éventuelles des ressources. Concernant les activités de marché, les titres émis en juste valeur par résultat ou sur option au passif ont une maturité à relativement long terme. Tous les autres actifs et passifs relevant de la fonction marché sont soit liquides, soit de court terme ou encore adossés à des actifs/passifs de maturité proche. Néanmoins, la saine gestion de la fonction marché nécessite également la constitution de réserves de liquidités, des mouvements de marché pouvant contraindre une banque à poster plus de collatéral espèces que la normale. À l’actif, la fonction liquidité contient les titres au coût amorti et en juste valeur par capitaux propres, les prêts (hors pensions livrées) aux établissements de crédit et autres entreprises financières et les dépôts à vue/prêts aux banques centrales. Au passif, cette fonction regroupe les titres émis au coût amorti, les capitaux propres comptables et les dépôts (hors pensions livrées) des autres entreprises financières et des établissements de crédit.
 
 <!-- p. 54 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 4 • La rentabilité, la solvabilité et la liquidité -->
 
 - Les « autres actifs et passifs » constituent une fonction par défaut, c’est-à-dire les postes non intégrés aux fonctions précédentes. Certains de ces actifs et passifs sont de véritables emplois ou ressources, tels que le collatéral versé/reçu sur dérivés, les titres de participation, les immobilisations corporelles ou encore les dérivés de couverture. Ceux restants n’ont pas d’impact sur la liquidité comme par exemple les provisions pour risques et charges au passif.
 
 <!-- p. 55 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 4 • La rentabilité -->
 
 Depuis le 1er janvier 2005, les sociétés cotées européennes sont tenues de préparer leurs comptes consolidés conformément aux normes « International Financial Reporting Standard » ou IFRS. L’utilisation du référentiel IFRS pour les comptes consolidés des établissements non cotés n’est qu’optionnelle. Les normes françaises demeurent applicables pour les comptes sociaux pour toutes les personnes morales de droit français38.
 
@@ -1500,7 +1464,6 @@ Le ratio de levier est stable à 5,6 % en 2025, largement au-dessus de l’exige
 [^39]: 39 Certains instruments financiers en juste valeur ne sont pas imputés au compte de résultat mais aux capitaux propres. Par conséquent, les autres éléments du résultat global dépendent de paramètres de marché, ce qui explique leur volatilité. 40 Certains actifs considérés prudentiellement comme des non-valeurs sont déduits des fonds propres. 41 Les ratios sont calculés de manière agrégée au niveau des numérateurs et des dénominateurs, ce qui revient à effectuer une moyenne pondérée.
 
 <!-- p. 57 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 4 • La rentabilité, la solvabilité et la liquidité -->
 
 G4.4 Composition des fonds propres CET1 du secteur bancaire français (en Md€)
 
@@ -1521,7 +1484,6 @@ G4.9 Dispersion des ratios de solvabilité et levier des établissements du sect
 Source : ACPR Source : ACPR
 
 <!-- p. 58 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 4 • La solvabilité -->
 
 La solvabilité d’une banque désigne, au sens prudentiel, la capacité de ses fonds propres à absorber les pertes potentielles au titre des risques auxquels elle est exposée. Les fonds propres constitués par les établissements servent à couvrir les exigences minimales prévues par la réglementation, qui sont constituées du respect d’un ratio de solvabilité et d’un ratio de levier42.
 
@@ -1546,7 +1508,6 @@ Le ratio de levier rapporte, quant à lui, les fonds propres de catégorie 143 �
 [^42]: 42 Les dispositions du cadre prudentiel de Bâle III, dont les dernières réformes ont été transposées dans l'Union européenne par le paquet bancaire CRR3 et CRD6, renforcent les exigences applicables aux établissements de crédit en matière de solvabilité et de gestion des risques. Elles reposent notamment sur une définition harmonisée et stricte des fonds propres prudentiels, qui constituent la capacité des établissements à absorber des pertes inattendues et à préserver leur solidité financière. Parmi ces fonds propres, les fonds propres de base de catégorie 1 (CET1) représentent la composante de meilleure qualité en raison de leur capacité immédiate et permanente à absorber les pertes. 43 Il s’agit des éléments de fonds propres de base de catégorie 1 (CET1) et des éléments de fonds propres additionnels de catégorie 1 (AT1), après application des déductions définies aux articles 36 et 56 du CRR.
 
 <!-- p. 59 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 4 • La rentabilité, la solvabilité et la liquidité -->
 
 Par ailleurs, les banques doivent disposer de coussins de fonds propres en complément des exigences minimales de pilier 1 et de pilier 2. Lorsque les fonds propres d’une banque sont inférieurs au niveau permettant de couvrir ces coussins, des restrictions de distribution des résultats s’appliquent automatiquement. Ces coussins de différents types, dont certains visent des risques macroprudentiels, doivent être exclusivement couverts avec des fonds propres CET1.
 
@@ -1605,7 +1566,6 @@ Les banques françaises respectent largement les exigences prudentielles en mati
 [^45]: 45 Essentiellement des administrations de l'Union européenne ou bien de pays tiers, sous réserve que la dette souveraine soit classée dans les échelons de qualité de crédit de 1 à 3 (correspondant aux notations AAA à BBB des organismes externes de l’évaluation de crédit).
 
 <!-- p. 61 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 4 • La rentabilité, la solvabilité et la liquidité -->
 
 G4.10 Stock d’actifs HQLA dans le bilan du secteur français (en Md€ et en % du total d’actifs)
 
@@ -1626,7 +1586,6 @@ Source : ACPR Source : ACPR
 [^46]: 46 Il s’agit de la somme des actifs grevés et non grevés. Un actif est considéré comme grevé s’il a été donné en nantissement ou s’il fait l’objet d’une forme quelconque d’accord visant à garantir, collatéraliser ou à rehausser le crédit d’une transaction dont il ne peut être librement retiré [Extrait de l’annexe 17 de l’ITS sur la supervision bancaire de la réglementation 680/2014]. 47 Remarque : La réglementation plafonne la part des actifs de niveau 2 dans le stock d’actifs liquides à court terme : 15 % maximum pour le 2B et 40 % maximum pour le 2A.
 
 <!-- p. 62 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 4 • La liquidité -->
 
 - Le risque de liquidité est « le risque pour l'entreprise assujettie de ne pas pouvoir faire face à ses engagements ou de ne pas pouvoir dénouer ou compenser une position en raison de la situation du marché ou de facteurs idiosyncratiques, dans un délai déterminé et à un coût raisonnable ». Il représente donc le risque qu’une banque ne soit pas en mesure de satisfaire à ses besoins immédiats de trésorerie.
 
@@ -1649,7 +1608,6 @@ Source : ACPR Source : ACPR
 - Le ratio de financement stable net, ou « Net Stable Funding Ratio » (NSFR), qui doit être respecté en permanence, vise à contrôler que l’activité de transformation (emplois à long terme face à des ressources courtes ou instables dans le bilan), à l’origine du risque de liquidité, est maîtrisée. Le NSFR est le rapport entre le financement stable disponible (numérateur) et le financement stable exigé (dénominateur). Ce ratio prend en compte l’ensemble des éléments de bilan et de hors bilan et impose que les ressources pondérées par un facteur dépendant de leur stabilité soient au moins égales aux besoins de financements stables des emplois. Il répartit ainsi les actifs et passifs d’une banque par « bandes » de maturité et par degrés de liquidité (actifs) ou de stabilité (passifs). Le NSFR porte sur un horizon d’un an et impose un niveau structurel minimal de financements stables. Ce ratio doit être au moins égal à 100 %.
 
 <!-- p. 63 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 4 • La rentabilité, la solvabilité et la liquidité -->
 
 Pour respecter les exigences de LCR, les banques doivent détenir des actifs liquides de haute qualité (« High Quality Liquid Assets » ou HQLA), qui peuvent aisément et rapidement être cédés ou mis en pension afin de faire face à d’éventuelles sorties massives de trésorerie dans une situation où les possibilités de refinancement par le marché sont limitées.
 
@@ -1664,7 +1622,6 @@ Les actifs liquides détenus par un établissement se répartissent en deux cat�
 - Le niveau 2 inclut des actifs moins liquides ou comportant un risque de volatilité plus élevé (essentiellement des titres de créance ou des instruments de capitaux propres). Ces derniers sont divisés en sous-catégories 2A et 2B, la dernière étant de moins bonne qualité. La réglementation plafonne la part des actifs de niveau 2 dans le stock d’actifs liquides : 15 % maximum pour le 2B et 40 % maximum pour le 2A.
 
 <!-- p. 64 -->
-<!-- entete-page: ACPR-RESTREINT -->
 
 5
 
@@ -1693,7 +1650,6 @@ Le secteur bancaire français affiche par ailleurs des charges d’exploitation 
 [^48]: 48 Les statistiques de ce chapitre publiées par la BCE couvrent la quasi-totalité des établissements de crédit pour chaque pays. Elles concernent ainsi 315 groupes bancaires et 2 345 établissements de crédit solo européens (y compris filiales et succursales étrangères) représentant près de 100 % du bilan total du secteur bancaire européen. 49 Voir Lettre au Président de la République : Au-delà de l'urgence, plus que jamais élargir l'horizon | Banque de France.
 
 <!-- p. 66 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 5 • Comparaisons européennes -->
 
 G5.1 Ratio de solvabilité CET1 (en %) G5.2 Coefficient d'exploitation (en %)
 
@@ -1710,7 +1666,6 @@ Source : BCE (Consolidated banking data, CBD) Source : BCE (Consolidated banking
 Les données de ce chapitre sont issues de la base de données statistiques publiée par la BCE dans ses « Consolidated banking statistics » (données CBD), ce qui explique certains écarts avec les données concernant le secteur bancaire français des chapitres précédents, compte tenu de quelques différences de périmètre.
 
 <!-- p. 67 -->
-<!-- entete-page: ACPR-RESTREINT -->
 
 6
 
@@ -1757,7 +1712,6 @@ Le nombre d’organismes tend à baisser, mais cela ne se traduit pas pour autan
 [^50]: 50 Cf. encadré ci-après.
 
 <!-- p. 69 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 6 • L’organisation de l’assurance -->
 
 G6.1 Évolution du nombre d’organismes d’assurance en France
 
@@ -1924,7 +1878,6 @@ Total général (hors mutuelles substituées)
 Source : ACPR
 
 <!-- p. 70 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 6 • Les organismes d’assurance établis en France -->
 
 Les « captives » sont des entreprises d’assurance ou de réassurance fondées par un groupe industriel, commercial ou financier (hors assurances) dont l’objet est d’en couvrir exclusivement les risques. La création d’une captive permet notamment au groupe auquel elle appartient de mutualiser les programmes d’assurance et de réassurance en vue d’obtenir de meilleures garanties, à des prix plus compétitifs, auprès du marché international de l’assurance. L’ACPR, a publié un guide en 2024, à destination des entreprises commerciales ou industrielles souhaitant s’engager dans la création d’une captive de réassurance au sein de leur groupe. Les mutuelles substituées (régies par le Livre II du code de la mutualité) sont des mutuelles dont les engagements assurantiels sont garantis par une autre mutuelle (ou union de mutuelles) dite substituante. Une fois la substitution actée, les agréments dont disposent les mutuelles substituées deviennent caducs. La substitution se distingue de la réassurance par le pouvoir de contrôle qu’exerce la substituante sur la substituée, notamment dans la fixation des cotisations et des prestations.
 
@@ -1977,7 +1930,6 @@ Trois grandes familles de groupes assurantiels sont considérées dans cette fic
 Cette fiche se concentre sur les groupes remettant des remises SII consolidées.
 
 <!-- p. 72 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 6 • L’organisation de l’assurance -->
 
 G6.4 Nombre de groupes d’assurance en 2025 et principales métriques de taille : total de bilan, primes en non-vie et en vie (en Md€)
 
@@ -1996,7 +1948,6 @@ Source : ACPR
 [^51]: 51 La part « étranger » des primes est calculée en fonction de la remise de l'état S.05.02, qui indique les primes en France et sur les 5 principaux pays étrangers. Cet état n’est obligatoire que quand les primes étrangères dépassent 10 % des primes totales. Lorsque l’état S.05.02 n’est pas remis, les primes « Monde » sont imputées à 100 % sur la France. La part étrangère des primes peut donc être finalement supérieure à ce qui est indiqué ici sans remettre en cause la différenciation entre les trois grandes familles de groupes.
 
 <!-- p. 73 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 6 • Les groupes assurantiels et leurs activités -->
 
 - La directive 2009/138/CE (« Solvabilité II », article 212) a permis de pleinement formaliser au niveau européen la notion de « groupe prudentiel » notamment du fait de l’existence de relations de contrôle et d’influence qui ne se matérialisent pas nécessairement par des liens capitalistiques. Conformément à l’article L.356-1 (5°) qui transpose cette notion dans le code des assurances, la définition d’un groupe se caractérise par :
 
@@ -2011,7 +1962,6 @@ Source : ACPR
 - Parmi les 572 organismes d’assurance sur base sociale (hors mutuelles substituées), 282 entités sont consolidées au sein de 68 groupes prudentiels. Ces groupes affichent un total de bilan en valeur comptable, au plus haut niveau de consolidation, de 3 607 Md€ fin 2025 dont 3 183 Md€ (88 %) pour les 15 plus importants. Le bilan en normes comptables françaises (ENS) des entités solos adossées à des groupes représente 95 % du bilan comptable du secteur, y compris les ORPS (3 366 Md€) tandis que les 290 entités non adossées à un groupe ne pèsent que 5 % en termes de bilan.
 
 <!-- p. 74 -->
-<!-- entete-page: ACPR-RESTREINT -->
 
 7
 
@@ -2052,7 +2002,6 @@ Les organismes vie et mixtes concentrent près de 81 % des actifs du secteur (2 
 Les provisions techniques constituent 85 % du passif prudentiel. Les provisions techniques vie hors UC et hors santé atteignent 1 395 Md€ en 2025, tandis que les provisions relatives aux contrats en UC progressent fortement pour atteindre 614 Md€, contre 545 Md€ en 2024. Au total, les provisions techniques vie représentent 63,8 % du passif prudentiel des organismes (et 88,4 % de l’ensemble des provisions techniques). Les provisions non-vie hors santé représentent 164 Md€ et les provisions santé 99 Md€. La progression simultanée des provisions techniques et de l’actif net traduit à la fois la croissance de l’activité et le renforcement de la situation financière des organismes en cohérence avec celle-ci (T7.4).
 
 <!-- p. 76 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 7 • Le bilan des organismes d’assurance -->
 
 T7.1 Bilan comptable agrégé des organismes d’assurance (en Md€)
 
@@ -2094,7 +2043,6 @@ T7.4 Décomposition du passif prudentiel en fonction du type d’organisme (en M
 Source : ACPR Source : ACPR
 
 <!-- p. 77 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 7 • Le bilan des organismes d’assurance -->
 
 Les statistiques financières présentées dans ce rapport sont principalement issues des états prudentiels et des états comptables sociaux dits « solos » (par opposition aux remises « groupes »). Les premiers états sont soumis aux règles spécifiques de Solvabilité II (règlement délégué 2015-035), alors que les seconds sont établis en appliquant le référentiel comptable français issu de la directive n° 91/674/CEE relative aux comptes annuels et consolidés des entreprises d’assurance. Ces règles sont, pour l’essentiel, incluses dans les codes des assurances, de la mutualité et de la Sécurité sociale ainsi que dans le règlement ANC n° 2015-11. Les légendes des tableaux et graphiques précisent les sources.
 
@@ -2139,7 +2087,6 @@ Le profil de rendement et de maturité du portefeuille obligataire évolue égal
 Le rendement de l’actif général poursuit sa remontée, passant de 2,0 % en 2022 à 2,8 % en 2025. Cette amélioration est portée par les plus-values réalisées qui contribuent au rendement, à hauteur de 0,6 % (contre 0,1 % en 2022), et par la progression des revenus nets des placements, dont la contribution passe d’un peu moins de 2,0 % à plus de 2,1 % sur la période, grâce au réinvestissement progressif des actifs à des conditions plus favorables (G7.4).
 
 <!-- p. 79 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 7 • Le bilan des organismes d’assurance -->
 
 G7.1 Placements avant et après mise en transparence (MET) en 2025 (en %)
 
@@ -2194,7 +2141,6 @@ Les engagements santé présentent une répartition équilibrée entre les princ
 Les engagements vie restent largement concentrés sur les activités d’épargne. L’assurance avec participation aux bénéfices représente 62,8 % des provisions techniques vie hors santé. Cette répartition confirme le poids prépondérant des contrats d’assurance-vie dans le marché de l’épargne français et en particulier celui des contrats euros (G7.9).
 
 <!-- p. 81 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 7 • Le bilan des organismes d’assurance -->
 
 G7.5 Répartition des fonds propres de base en fonction du type d’organisme (en Md€)
 
@@ -2215,7 +2161,6 @@ G7.9 Provisions techniques prudentielles vie hors santé ventilées par ligne d�
 Source : ACPR Source : ACPR
 
 <!-- p. 82 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 7 • Le passif des assureurs -->
 
 La réserve de réconciliation est un élément des fonds propres de base automatiquement classés en niveau 1.
 
@@ -2292,7 +2237,6 @@ La collecte nette des contrats non rachetables54 (assurance retraite essentielle
 [^54]: 54 Glossaire.
 
 <!-- p. 85 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 8 • L’activité -->
 
 G8.1 Collecte brute des contrats rachetables par type de supports (en Md€)
 
@@ -2313,7 +2257,6 @@ G8.6 Collecte nette des contrats non rachetables (en Md€)
 Source : ACPR Source : ACPR
 
 <!-- p. 86 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 8 • L’assurance-vie et l’épargne retraite -->
 
 L’assurance-vie permet de bénéficier d’un cadre fiscal spécifique en cas de rachat (partiel ou total). La fiscalité de l’assurance-vie dépend de la durée de détention du contrat et des dates de versements des primes.
 
@@ -2364,7 +2307,6 @@ Le bilan des ORPS s’établit à 237,9 Md€ (+11,7 Md€) en 2025 (T8.1). Les 
 En 2025, le taux de couverture de l’exigence minimale de marge de solvabilité (« ratio de solvabilité ») des ORPS s’établit en moyenne à 200 %, en hausse de 3,8 points de pourcentage par rapport à 2024 (G8.8). Il demeure supérieur à 100 % pour l’ensemble des organismes. Le ratio de solvabilité hors prise en compte des plus values latentes admissibles s’établit quant à lui en moyenne à 177,4 %, en hausse de 4,5 points de pourcentage sur un an, et reste également supérieur à 100 % pour chaque organisme. La hausse du ratio moyen de solvabilité des ORPS est portée par le numérateur, c’est-à-dire le capital social versé ou le fonds d’établissement constitué et autres éléments constitutifs de la couverture de la marge de solvabilité, qui augmentent entre 2024 et 2025 (+0,4 Md€ soit +3,4 %). Au dénominateur, l’exigence minimale de marge de solvabilité enregistre une hausse plus mesurée (+0,1 Md€ soit +1,4 % entre 2024 et 2025, G8.9).
 
 <!-- p. 88 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 8 • L’activité -->
 
 T8.1 Bilan comptable agrégé des ORPS (en Md€) T8.2 Bilan prudentiel agrégé des ORPS (en Md€)
 
@@ -2396,7 +2338,6 @@ G8.9 Éléments constitutifs de la marge de solvabilité et exigence minimale de
 Source : ACPR Source : ACPR
 
 <!-- p. 89 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 8 • Les organismes de retraite professionnelle supplémentaire -->
 
 Les organismes de retraite professionnelle supplémentaire (ORPS), au niveau individuel (« solo »), doivent à tout moment respecter une marge de solvabilité calculée selon des modalités définies par voie réglementaire (article L. 385-2 du Code des assurances). Ce principe implique qu’ils doivent disposer à tout moment d’un montant d’éléments constitutifs de la marge de solvabilité supérieur au montant de l’exigence minimale de marge de solvabilité :
 
@@ -2439,7 +2380,6 @@ Les sinistres en IARD évoluent toutefois de façon très différenciée selon l
 La part de la réassurance dans l’activité non-vie (en incluant les opérations intragroupes) se stabilise en 2025, après une progression marquée sur cinq ans. Les primes acceptées en réassurance représentent un quart des primes brutes en non-vie (25 %), à comparer à un cinquième (19 %) en 2021 (G8.10). Les primes cédées en réassurance représentent 19 % des primes brutes totales en 2025, contre 15 % en 2021. La position nette de réassurance est stable à -4 % (i.e. environ 4 % des primes brutes en non-vie sont finalement réassurées par des organismes établis à l’étranger).
 
 <!-- p. 91 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 8 • L’activité -->
 
 G8.10 Primes acquises en non-vie (en Md€)55 G8.11 Sinistres en non-vie (en Md€)
 
@@ -2592,7 +2532,6 @@ Deux autres dispositifs de protection, financés sur cotisations assurantielles,
 Ces deux fonds sont financés via contribution obligatoire, prélevée sur les contrats d’assurance d’assurance de biens. Cette contribution s’élève en 2025 au maximum légal, soit 6,5 euros par contrat, sur environ 106 millions de contrats. Le niveau maximum de la contribution a été relevé à 15 euros lors de la loi de finance pour 2026. Par un arrêté du 24 juillet, paru au Journal officiel le 30 juillet, la contribution obligatoire sera relevée à 8,5 euros au 1er janvier 2027.
 
 <!-- p. 93 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 8 • L’activité -->
 
 G8.14 Évolution des primes et des sinistres du régime « catastrophes naturelles » depuis 2010
 
@@ -2721,7 +2660,6 @@ Ratio combiné
 94,4%
 
 <!-- p. 95 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 8 • L’activité -->
 
 G8.15a Ratio de sinistralité (1) G8.16a Ratio combiné (1)
 
@@ -2774,7 +2712,6 @@ Le résultat technique et le résultat net progressent de respectivement +4,5 Md
 [^56]: 56 Somme des résultats nets des assureurs sur base sociale, incluant une part de double comptage lié aux remontées de dividendes entre organismes d’assurance du même groupe.
 
 <!-- p. 98 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 9 • La rentabilité et la solvabilité -->
 
 <!-- tableau id=p098-t083 pages=98 -->
 - **Titre** : T9.1 Compte de résultat selon le type d’organisme d’assurance (en Md€)
@@ -2945,7 +2882,6 @@ La distribution des taux de couverture du CSR met en évidence une situation glo
 La couverture du minimum de capital requis (MCR) demeure tout à fait confortable. Le taux moyen de couverture du MCR atteint 681 % en 2025, contre 641 % un an auparavant (G9.8). Cette progression concerne l’ensemble des catégories d’organismes, en particulier les organismes non-vie dont le ratio atteint 862 %. Les niveaux observés traduisent des marges de sécurité significatives et confirment la robustesse financière du secteur.
 
 <!-- p. 100 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 9 • La rentabilité et la solvabilité -->
 
 G9.3 Évolution du taux de couverture moyen du Capital de Solvabilité Requis (CSR) par type d’organisme (en %)
 
@@ -2968,7 +2904,6 @@ G9.8 Taux de couverture moyen du Minimum de Capital Requis (MCR) par type d’or
 Source : ACPR Source : ACPR
 
 <!-- p. 101 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 9 • Les ratios de solvabilité (CSR et MCR) -->
 
 Le capital de solvabilité requis, qui doit intégralement être couvert par les fonds propres prudentiels, est calculé comme suit :
 
@@ -3043,7 +2978,6 @@ Les expositions libellées en euros représentent 86 % du portefeuille, soit 2 6
 [^57]: 57 Cette fiche ne porte pas sur l’activité internationale des assureurs français via des filiales à l’étranger. 58 La fiche du rapport 2024 reposait sur les états S.04.04 et S.04.05 (lieu du risque). La prise en compte des données par lieu du risque permet notamment d’identifier les opérations de réassurance acceptée auprès de cédants étrangers. Dans un souci de clarté, la présente fiche s’appuie exclusivement sur les données de l’état S.04.04 (lieu de souscription). Cette approche retient uniquement les pays d’implantation des entités concernées et permet d’observer l’activité de libre prestation de services (LPS) et de libre établissement (LE) dans l’Espace économique européen (EEE), en plus de l’activité menée par les succursales hors EEE. L’évolution annuelle est calculée pro forma.
 
 <!-- p. 104 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 10 • L’activité internationale des organismes d’assurance -->
 
 G10.1 Primes brutes et sinistres des assureurs français à l’étranger par région de souscription et type d’établissement (en Md€)
 
@@ -3058,7 +2992,6 @@ G10.4 Exposition par devise après mise en transparence fin 2025 (en Md€ et en
 Source : ACPR Source : ACPR
 
 <!-- p. 105 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 10 • L’activité internationale des organismes d’assurance -->
 
 La libre prestation de services et la liberté d’établissement sont deux libertés prévues par le traité sur le fonctionnement de l’Union européenne permettant à une entreprise agréée dans un État membre de l’Espace économique européen d’offrir ses services sur le territoire d'un autre État membre. Ce mécanisme est communément appelé le « passeport européen ».
 
@@ -3109,7 +3042,6 @@ Concernant les primes brutes non-vie, leur montant atteint 807 Md€ fin 2025, s
 La situation prudentielle du secteur demeure solide. Le ratio moyen de solvabilité atteint 254 % dans l’UE et 261 % dans la zone euro (G11.5). Des différences notables subsistent toutefois entre pays. Parmi les grands pays, l’Autriche, l’Allemagne, l’Italie et la France affichent des niveaux moyens plus élevés, entre 250 % et 309 %. Toutefois, l’ensemble des pays représentés conserve une marge confortable au-dessus des exigences réglementaires : à une exception près, le taux de couverture moyen de chaque pays est supérieur à 150 %.
 
 <!-- p. 108 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 11 • Comparaisons européennes -->
 
 G11.1 Actifs prudentiels des assureurs des six premiers pays de l’UE en 2025 (en Md€)
 
@@ -3130,7 +3062,6 @@ G11.6 Part des primes vie (axe x) et des provisions techniques vie (axe y) dans 
 Source : EIOPA Source : EIOPA
 
 <!-- p. 109 -->
-<!-- entete-page: ACPR-RESTREINT -->
 
 12
 
@@ -3155,7 +3086,6 @@ Source : ACPR
 [^59]: 59 Les autorités de supervision nationale des pays de l’Union européenne remettent trimestriellement à la BCE l’ensemble des données COREP et FINREP nécessaires au calcul des indicateurs de suivi des risques systémiques. La BCE publie des statistiques financières et prudentielles agrégées sur les systèmes bancaires de la zone Euro et de l’Union européenne. Le lien suivant permet d’accéder à ces statistiques ainsi qu’à la méthodologie utilisée pour produire ces statistiques : Consolidated banking data - ECB Statistical Data Warehouse.
 
 <!-- p. 111 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 12 • Notes méthodologiques du secteur bancaire -->
 
 ###### La supervision bancaire, une compétence partagée
 
@@ -3178,7 +3108,6 @@ Parmi les établissements soumis au contrôle de l’ACPR et/ou de la BCE il exi
 [^60]: 60 https://www.bankingsupervision.europa.eu/banking/list/who/html/index.en.html 61 Les entreprises d’investissement (EI) de droit français sont agréées et supervisées par l’ACPR, à l’exception de celles appartenant à la catégorie « Gestion d’un portefeuille pour compte de tiers qui confie des avoirs à des entreprises d’investissement, charge restant à ces dernières de gérer les fonds selon un mandat prédéfini » qui relèvent exclusivement de l’Autorité des Marchés Financiers (AMF). 62 Une société ne remplissant pas ces deux conditions ne peut pas être un établissement de crédit.
 
 <!-- p. 112 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 12 • Notes méthodologiques du secteur bancaire -->
 
 - Les entités agréées en tant que société de financement, qui n’ont pas le droit de collecter des dépôts auprès du public mais sont autorisées à octroyer des prêts dans les conditions et limites fixées lors de leur agrément par l’ACPR.
 
@@ -3201,7 +3130,6 @@ Une description détaillée de l’ensemble de ces déclarations réglementaires
 Les analyses sur base consolidée se fondent sur les états FINREP et COREP (chapitre 2 - hors fiches sur les prêts et sur les dépôts -), tandis que celles sur base sociale agrégée utilisent les états RUBA (fiches sur les prêts et sur les dépôts du chapitre 2). Le chapitre 1 se fonde quant à lui sur des données d’état civil pour la population. Le chapitre 5 porte sur les données CBD (« Consolidated Banking Statistics ») publiées par la BCE.
 
 <!-- p. 113 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 12 • Notes méthodologiques du secteur bancaire -->
 
 Concernant les différences de périmètre et de couverture géographique, les comptes consolidés englobent l’ensemble des entités, financières ou non financières63, détenues sous forme de filiales ou de succursales par les groupes bancaires opérant en France, que ces entités soient résidentes ou non résidentes. Ce type d’analyse permet ainsi de décrire l’ensemble des activités des groupes bancaires relevant d’entités faîtières agréées en France, qu’elles soient réalisées sur le territoire national ou à l’international.
 
@@ -3218,7 +3146,6 @@ Selon l’arrêté du 3 novembre 2014 modifié (contrôle interne des établisse
 [^63]: 63 Les filiales assurance ne sont pas incluses dans le périmètre prudentiel bancaire, même si elles sont contrôlées à 100 % par la maison-mère bancaire et comptabilisées par intégration globale dans les comptes consolidés publics figurant dans les documents de référence des groupes. 64 Dans les tableaux et graphiques sur base sociale du présent rapport, lorsque le périmètre « ensemble de l’activité » est précisé, l’activité englobe l’activité des succursales à l’étranger des établissements résidents. Lorsque le périmètre « activité en France » est indiqué, cette activité des succursales à l’étranger n’est pas incluse. 65 L’intégration peut être soit globale soit proportionnelle en cas de contrôle conjoint. Dans ce dernier cas, seule une quote-part des actifs et passifs de la filiale (à hauteur du taux de participation détenu par l’entité qui exerce le contrôle) est remontée dans les comptes de l’entité consolidante. 66 Cet arrêté transpose en droit français le règlement européen. 67 La dimension de concentration par contrepartie n’est pas traitée dans ce rapport.
 
 <!-- p. 114 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 12 • Notes méthodologiques du secteur bancaire -->
 
 - Risque de liquidité
 
@@ -3249,7 +3176,6 @@ Le ratio de solvabilité rapporte les fonds propres de l’établissement (numé
 [^68]: 68 Règlement communément désigné sous le terme de CRR (Capital Requirements Regulation). 69 Par exemple, la détention d’un swap de taux receveur d’un taux fixe contre paiement d’un taux variable EURIBOR 3 mois implique un risque de perte dans le cas d’une augmentation des taux actuels et à terme de EURIBOR 3 mois. Les niveaux actuels et futurs des taux EURIBOR 3 mois constituent dans cet exemple les paramètres de marché susceptibles d’évoluer défavorablement.
 
 <!-- p. 115 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 12 • Notes méthodologiques du secteur bancaire -->
 
 Ces catégories de fonds propres sont détaillées ci-dessous.
 
@@ -3282,7 +3208,6 @@ Les fonds propres sont hiérarchisés en fonction de leur qualité sur la base d
 [^70]: 70 Directive communément désignée sous le terme de CRD (Capital Requirements Directive). 71 En cas de liquidation d’un établissement de crédit, les actifs sont liquidés et la somme ainsi collectée est répartie entre les créanciers selon leur rang. Les créanciers de rang le plus élevé sont remboursés en premier. S’il reste encore des fonds à répartir, les créanciers de rang immédiatement inférieur sont remboursés. Les détenteurs d’instruments de fonds propres viennent en dernier, leur rang étant le plus bas.
 
 <!-- p. 116 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 12 • Notes méthodologiques du secteur bancaire -->
 
 Les trois catégories de fonds propres, présentées par niveau de qualité d’absorption des pertes décroissant, sont les suivantes :
 
@@ -3303,7 +3228,6 @@ Ces éléments de fonds propres sont bruts des déductions réglementaires prév
 [^72]: 72 Valeur nominale des actions et non pas valeur de marché. Si une banque émet 1 000 actions de nominal de 100 euros, le capital collecté est de 100 000 euros et correspond à la somme payée par les souscripteurs à l’émission des actions. Si l’action est cotée et que sa valeur de marché s’établit à 110, cela n’aura aucun impact sur le capital de la banque. Les 10 de plus-values bénéficieront au vendeur de l’action et non à la banque.
 
 <!-- p. 117 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 12 • Notes méthodologiques du secteur bancaire -->
 
 ###### Les actifs pondérés par les risques - dénominateur du ratio de solvabilité
 
@@ -3324,7 +3248,6 @@ Les expositions pondérées obtenues pour chaque approche (toutes méthodes et t
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 12 • Notes méthodologiques du secteur bancaire -->
 
 Risque immédiat La contrepartie immédiate est la contrepartie directe d’un contrat, par opposition à la contrepartie indirecte, par exemple le garant, qui est contractuellement tenu d'assumer la responsabilité de l'exécution du contrat en cas de défaut de la contrepartie immédiate.
 
@@ -3365,7 +3288,6 @@ Enfin, la notion de « prêt non performant » a été définie par les autorit�
 [^73]: 73 Des exceptions sont néanmoins prévues si la supervision du pays tiers est reconnue comme « équivalente » à la supervision française.
 
 <!-- p. 120 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 12 • Notes méthodologiques du secteur bancaire -->
 
 Un taux de créances douteuses (ou prêts dépréciés/prêts non performants) sur un portefeuille de créances rapporte l’encours brut des créances douteuses (ou prêts dépréciés/prêts non performants) à l’encours brut de l’ensemble des créances composant le portefeuille. »
 
@@ -3376,7 +3298,6 @@ Le provisionnement des prêts non performants ou dépréciations des prêts non 
 ###### Pour plus de précisions : « Notice 2025 – Modalités de calcul et de publication des ratios prudentiels dans le cadre de la CRD4 et exigence de MREL ».
 
 <!-- p. 121 -->
-<!-- entete-page: ACPR-RESTREINT -->
 
 13
 
@@ -3417,7 +3338,6 @@ Les fonds propres selon Solvabilité II sont définis par les L.351-6, L.351-7-1
 - Les fonds propres auxiliaires (hors-bilan) comprennent des éléments de passif autres que les fonds propres de base, pouvant être appelés et utilisés pour absorber des pertes. Ils peuvent prendre des formes très diverses (fraction de capital, lettres de crédit et garantie, ou « tout autre engagement juridiquement contraignant reçu par les entreprises d’assurance et de réassurance »). Ils doivent être approuvés par le superviseur.
 
 <!-- p. 123 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 13 • Notes méthodologiques du secteur de l’assurance -->
 
 Les fonds propres peuvent également être classés selon leur niveau de qualité (tier, en anglais). Pour effectuer ce classement, la directive s’appuie sur différents critères (article R.351-22 du Codes des assurances) :
 
@@ -3452,7 +3372,6 @@ La réserve de réconciliation est un élément des fonds propres de base automa
 [^74]: 74 Lorsque l’élément de fonds propres a une durée relative (déterminée), en comparaison de la durée des engagements, alors la durée relative devra être prise en compte dans le classement des fonds propres. 75 On parle informellement de règles « de tiering ». Les contraintes à appliquer sont définies à l’article 82 du règlement délégué 2015/35 de la commission européenne.
 
 <!-- p. 124 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 13 • Notes méthodologiques du secteur de l’assurance -->
 
 - Les autres fonds propres de base tels que définis aux articles 69 a) i à v), 72 a) et 76 a) du
 
@@ -3493,7 +3412,6 @@ La constitution d’un marché unique des services est l’un des piliers de la 
 - « L’expression : "libre prestation de services" (LPS) désigne l’opération par laquelle une entreprise d’un État membre de l’EEE couvre ou prend à partir de son siège social ou d’une succursale située dans un État partie à l’accord sur l’EEE un risque ou un engagement situé dans un autre de ces États, lui-même désigné comme "État de libre prestation de services" ».
 
 <!-- p. 125 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 13 • Notes méthodologiques du secteur de l’assurance -->
 
 ###### Groupe prudentiel
 
@@ -3516,7 +3434,6 @@ Le paragraphe 1 de l’article 2 de la directive européenne 2005/68/CE définit
 Ce transfert de risque se concrétise juridiquement par un contrat, traditionnellement appelé traité de réassurance. Un assureur ou réassureur dit « cessionnaire » s’engage, moyennant rémunération, à rembourser à un assureur dit « cédant », dans des conditions déterminées, tout ou partie des sommes dues ou versées par l’assureur à ses assurés en cas de sinistre. Dans tous les cas, l’assureur initial reste seul responsable vis-à-vis de l’assuré (article L. 111-3 du code des assurances). L’acceptation est l’opération par laquelle un réassureur (ou un assureur) accepte de couvrir une partie d’un risque pris en charge par un assureur primaire. La cession est l’opération réciproque de l’acceptation par laquelle l’assureur (l’entité cédante) transfère une partie de son risque au réassureur. Le taux de cession est le rapport entre les primes cédées et les primes nettes acquises par les organismes d’assurance.
 
 <!-- p. 126 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 13 • Notes méthodologiques du secteur de l’assurance -->
 
 ###### Les dommages corporels
 
@@ -3529,7 +3446,6 @@ L’assurance de dommages corporels peut faire l’objet d’un contrat spécifi
 [^76]: 76 Les branches d’agrément sont également définies, pour les mutuelles dites de livre II et pour les institutions de prévoyance, respectivement à l’article R. 211-2 du code de la mutualité et à l’article R. 931-2-1 du code de la sécurité sociale. 77 Les catégories d’opérations sont également définies à l’article A. 114-1 du code de la mutualité, et à l’article A. 931-11-10 du code de la sécurité sociale.
 
 <!-- p. 127 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 13 • Notes méthodologiques du secteur de l’assurance -->
 
 ### Glossaire du secteur de l’assurance
 
@@ -3568,7 +3484,6 @@ Les autres éléments non techniques ne résultent pas de l’activité d’assu
 Collecte nette Différence entre le montant de la collecte brute (primes) d’une part et des prestations (rachats et sinistres) et arbitrages entre fonds euro et UC d’autre part. Au niveau global, la collecte nette correspond aux primes moins les prestations, les arbitrages entre supports se neutralisant.
 
 <!-- p. 128 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 13 • Notes méthodologiques du secteur de l’assurance -->
 
 <!-- tableau id=p128-t066 pages=128 -->
 | Contrats « non rachetables » | Les contrats mentionnés à l’article L. 132-23 du Code des assurances et les contrats mentionnés à l’article L. 223-22 du Code de la mutualité à l’exception de ceux pour lesquels la mutuelle ou l'union ne peut refuser la réduction ou le rachat. Ainsi qu’en dispose l’article L. 932-23 du Code de la sécurité sociale, l’article L. 132-23 du Code des assurances s’applique aux institutions de prévoyance et unions d'institutions de prévoyance régies par le titre III du livre IX du Code de la sécurité sociale. Par opposition, les contrats « rachetables » désignent tous les contrats de capitalisation en assurance-vie qui ne comprennent pas de clause de restriction pour les rachats. |
@@ -3584,7 +3499,6 @@ Collecte nette Différence entre le montant de la collecte brute (primes) d’un
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 13 • Notes méthodologiques du secteur de l’assurance -->
 
 IRP Une Institution de Retraite Professionnelle est un établissement, quelle que soit sa forme juridique, qui fonctionne selon le principe du financement par capitalisation et qui est établi séparément de toute entreprise ou groupement d'affiliation dans le but de fournir des prestations de retraite liées à une activité professionnelle. Ces prestations sont définies sur la base d'un accord ou d'un contrat (individuel ou collectif) entre le(s) employeur(s) et le(s) salarié(s) ou leurs représentants respectifs.
 
@@ -3626,7 +3540,6 @@ Les ORPS sont des organismes de type « fonds de pension » qui gèrent principa
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 13 • Notes méthodologiques du secteur de l’assurance -->
 
 Réserve de capitalisation La réserve de capitalisation est une réserve alimentée par les plus-values réalisées sur les cessions d’obligations et reprise symétriquement uniquement en cas de réalisation de moins-values sur ce type d’actifs. Ceci permet de lisser les résultats correspondant aux plus ou moins-values réalisées sur des obligations cédées avant leur terme, en cas de mouvements de taux. Ainsi, les organismes d’assurance ne sont pas incités, en cas de baisse des taux, à vendre leurs obligations distribuant des coupons élevés et dégager des bénéfices ponctuels tout en rachetant d’autres obligations, moins performantes ultérieurement. Cette réserve spéciale, considérée comme une provision au regard des exigences de couverture des engagements, fait partie des éléments constitutifs de la marge de solvabilité.
 
@@ -3709,7 +3622,6 @@ Unité de compte Support d’investissement proposé par les assureurs vie (acti
 - Dépôts de la clientèle non financière résidente par type de dépôts
 
 <!-- p. 134 -->
-<!-- entete-page: Les chiffres du marché français de la banque et de l’assurance 2025 14 • Graphiques et tableaux complémentaires -->
 
 ###### Chapitre 3 : Les opérations de marché
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2017
 
@@ -98,7 +97,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Immigration, asile et intégration
 
@@ -113,7 +111,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Immigration, asile et intégration Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2017 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -130,21 +127,18 @@ La mission « Immigration, asile et intégration », composée des programmes 30
 - renforcer l’efficience de la lutte contre l’immigration illégale et le retour des étrangers en situation irrégulière dans le respect des règles de l’État de droit. La France a une tradition historique et ancienne d’accueil des demandeurs d’asile. Le droit d’asile est à la fois une exigence constitutionnelle, un engagement international au titre de la convention de Genève et une obligation du droit de l’Union européenne. Le système d’asile en France garantit l’examen impartial de la demande par un établissement public, sous le contrôle d’une juridiction administrative, et assure aux demandeurs d’asile un droit au maintien sur le territoire ainsi qu’un droit à l’hébergement et à une prise en charge sociale. La hausse quasi-continue de la demande d’asile depuis 2008 s’est poursuivie en 2017, faisant de la France le troisième pays d’accueil des demandeurs d’asile au niveau européen. L’OFPRA a reçu en 2017 plus de 100 000 demandes d’asile, 17 % de plus qu’en 2016. Cette hausse résulte pour une part de la pression migratoire élevée en Méditerranée, et d’autre part, de la hausse significative des demandes d’asile de ressortissants albanais ou haïtiens. La France est également particulièrement concernée par les mouvements dits « secondaires ». En 2017, 36 000 procédures Dublin ont été initiées par les guichets uniques, ce qui constitue un niveau inédit. Face à la hausse continue de la demande depuis 2008, la réduction des délais de traitement des dossiers constitue un enjeu de premier plan. Dans cette perspective, la trajectoire de réduction des délais de traitement présentée dans le cadre du plan du Gouvernement « Garantir le droit d’asile, mieux maîtriser les flux migratoires » du 12 juillet 2017 a été amorcée au deuxième semestre 2017. Elle sera progressivement effective en 2018, grâce notamment à la mise en œuvre de mesures nouvelles budgétisées en loi de finances et au projet de loi « Pour une immigration maîtrisée et un droit d’asile effectif » présenté lors du Conseil des ministres du 21 février 2018. Par ailleurs, la hausse des flux et l’évolution des publics ont amené le ministère à réorganiser les dispositifs d’hébergement, qui se sont construits par phases successives, pour une meilleure lisibilité et gestion locales. L’enjeu de l’évaluation de la situation administrative des demandeurs d’asile dès leur mise à l’abri a également été mieux pris en compte, grâce à la création de centres d’accueil et d’évaluation des situations (CAES). L’intégration des réfugiés, auxquels la France accorde sa protection, est également un axe important du plan gouvernemental « Garantir le droit d’asile, mieux maîtriser les flux migratoires », avec des traductions en matière d’hébergement, d’accompagnement des publics et de pilotage (la nomination en janvier 2018, annoncée en juillet 2017, d’un délégué interministériel en charge de l’accueil et de l’intégration des réfugiés). Concernant l’entrée régulière (hors asile) des ressortissants étrangers, la promotion de l’attractivité de la France a conduit à poursuivre l’externalisation de la collecte des données biométriques et le recours à des guichets délocalisés, plus proches des demandeurs. Le nombre de visas délivrés en 2017 est reparti à la hausse (+11,2 % par rapport à 2016), avec un total de 3 420 395 visas délivrés. Les visas de court séjour Schengen augmentent de 11,5 %. La Chine reste le premier pays d’origine des titulaires de visas, atteignant 849 550 visas délivrés en 2017 (+18,8 % par rapport à 2016).
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2017 BILAN DE LA PROGRAMMATION PLURIANNUELLE Immigration, asile et intégration Mission 9 -->
 
 Concernant le séjour des étrangers en situation régulière sur le territoire, une plus grande homogénéité des pratiques a été recherchée entre les préfectures, en ce qui concerne les modalités de délivrance et de renouvellement des titres de séjour, au travers notamment, de la reprise progressive par les préfectures du site internet type développé au plan national, qui assure la mise à disposition d'une information homogène aux demandeurs étrangers, notamment s’agissant des pièces justificatives à présenter à l’appui des demandes de titres. Enfin, la loi du 7 mars 2016 relative au droit des étrangers en France a connu son premier exercice en année pleine. Elle généralise les titres de séjour pluriannuel, permettant de sécuriser le parcours des étrangers séjournant légalement en France tout en allégeant la charge des services d’accueil des préfectures. Elle institue une carte dénommée « passeport talent », d’une durée maximale de quatre ans, destinée à favoriser la venue en France de talents étrangers. Dans le domaine de l’accueil et de l’intégration des étrangers primo-arrivants, l’année 2017 a été consacrée à la poursuite de la mise en œuvre de la loi du 7 mars 2016 sur le droit des étrangers qui instaure un véritable parcours d’intégration républicaine. La signature d’un contrat d’intégration républicaine (CIR) marque l’engagement de l’étranger dans ce parcours. L’entretien personnalisé avec un auditeur de l’Office français de l’immigration et de l’intégration (OFII) constitue un moment d’évaluation de la situation et des besoins de l’étranger. Le signataire du CIR bénéficie de formations civique et linguistique, cette dernière ayant désormais pour référence le niveau A1 du cadre européen commun pour les langues. L’année 2017 a également été consacrée à des travaux d’évaluation du CIR après la première année de mise en œuvre, ainsi qu’à des réflexions sur la formation civique afin de faciliter sa réception par les stagiaires. Après le CIR, l’étranger a la possibilité de poursuivre son parcours linguistique vers le niveau A2, requis à compter de 2018 pour l’obtention de la carte de résident, et le niveau B1 oral demandé pour déposer une demande de naturalisation. Ces formations mises en place en 2016 ont poursuivi leur montée en puissance en 2017.
 
 Enfin, la communication « Garantir le droit d’asile, mieux maîtriser les flux migratoires » présentée en Conseil des ministres le 12 juillet 2017 prévoit le renforcement à terme des formations linguistiques dispensées aux étrangers primo-arrivants. Dans le domaine de l’accès à la nationalité, les plates-formes interdépartementales d’instruction des demandes de naturalisation mises en place en 2015 ont permis de progresser dans le sens de l’harmonisation des pratiques dans l’instruction des demandes, de la mutualisation des ressources afin de renforcer l’expertise et l’efficience des services, du renforcement du pilotage par l’administration centrale. L’année 2017 a été celle du début des travaux en vue de l’élaboration d’un programme pilote de dématérialisation de la démarche de naturalisation par décret. L’effort portant sur l’éloignement des ressortissants des pays tiers à l’Union européenne vers les pays tiers s’est poursuivi en 2017 (6 596). Ceci représente une progression encourageante par rapport à l’année précédente, avec une augmentation de 7 % (6 166). Sur une tendance plus longue, entre 2012 et 2017, les éloignements vers les pays tiers ont progressé de plus de 30 %. Il convient de souligner que ces éloignements sont les plus représentatifs de l’efficacité de l’action des forces de l’ordre et des préfectures en matière d’éloignement. Le nombre global d’éloignements forcés a progressé de 14,6 % (14 859 retours forcés en 2017) par rapport à 2016. L’application plus systématique des dispositions relatives au règlement Dublin s’est traduite par une augmentation de 37 % des transferts de ressortissants de pays tiers vers d’autres pays de l’UE (14 859 réadmissions en 2017). Ces augmentations sont notables et soulignent la forte mobilisation des services, alors que la police aux frontières reste largement mobilisée, dans le contexte du rétablissement des contrôles aux frontières intérieures, pour les missions de surveillance des frontières. Le nombre de non-admission à la frontière a également progressé, avec 85 408 personnes non-admises à la frontière française, contre 61 762 en 2016.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Immigration, asile et intégration Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2017 -->
 
 ### BILAN DES RÉFORMES
 
 L’année 2017 a été une deuxième année de consolidation de la loi du 29 juillet 2015 relative à la réforme du droit d’asile qui prévoyait des procédures rénovées, une rationalisation du dispositif de premier accueil, la mise en place d’une nouvelle allocation et l’ouverture de places d’hébergement pour les demandeurs d’asile. La mise en œuvre de cette réforme a fait l’objet d’un pilotage par le ministère de l’intérieur (direction générale des étrangers en France) qui a veillé à la fluidité du système dans son ensemble, à l’accès effectif des demandeurs d’asile à leurs droits et à ce que des orientations conformes à l’évolution de leur situation administrative puissent être réalisées. Les derniers textes d’application de la loi de 2015 ont été pris début 2017. Les efforts de réduction des délais d’accès à la procédure et d’instruction des demandes ont été poursuivis. Le nombre de décisions rendues par l’OFPRA a augmenté de 28% par rapport à 2016 permettant une diminution du stock. Cette tendance encourageante a entraîné une réduction des délais d’instruction qui se poursuivra en 2018 sous les effets de mesures prévues par le plan d’action « Garantir le droit d’asile et mieux maîtriser les flux migratoires » du 12 juillet 2017. Concernant l’accueil des ressortissants étrangers en situation régulière, conjointement avec le ministère de l’Europe et des affaires étrangères, le ministère de l’intérieur a poursuivi l’effort de facilitation des conditions d’octroi des visas pour les étudiants, l’extension à de nouveaux pays de la délivrance des visas en quarante-huit heures et de raccordement de l’ensemble des postes consulaires au système européen de biométrie des visas Schengen. En 2017, la France a délivré 12 465 visas de long séjour « passeports talent » dont 7 808 pour des motifs économiques (notamment 2 459 VLS-TS scientifiques) et 4 657 pour les membres des familles. La loi du 7 mars 2016 relative au droit des étrangers en France comporte des dispositions importantes tant dans le domaine de l’intégration (contrat d’intégration républicaine), du séjour (création des titres pluriannuels, « passeport-talent », suppression de l’autorisation provisoire de travail dans certains cas, procédure dite « étrangers malades », etc.) que de l’éloignement (régime contentieux de la rétention, interdiction de circulation, assignation à résidence, etc.), mais dont la plupart comportaient une entrée en vigueur à des dates différées (1 er novembre 2016 pour le « passeport-talent », 1er novembre 2017, voire au 1er janvier 2018). En ce qui concerne l’année 2017, les chiffres provisoires de délivrance des premiers titres de séjour montrent une progression de 13,7 % avec 262 000 titres (chiffres provisoires). Parmi les principaux motifs de délivrance de titres de séjour, les progressions les plus élevées concernent les motifs humanitaires (+35 % dont les réfugiés et protégés subsidiaires), économiques (+20,5 %) et les étudiants (+19,6 %). La mise en œuvre de la loi du 7 mars 2016 à compter du 1 er novembre 2016 a entraîné la délivrance (primo-délivrances et renouvellements) de 333 815 cartes de séjour pluriannuelles générales (30 202 en 2016 et 303 613 en 2017) et de 27 656 cartes de séjour pluriannuelles portant la mention « passeport talent » (4 399 en 2016 et 23 257 en 2017). Concernant la politique d’intégration, les orientations stratégiques de la politique d’accueil et d’intégration des étrangers en France adressées le 17 janvier 2017 aux préfets de région ont défini des priorités qui ont été mises en œuvre sur le territoire national : appropriation des principes et valeurs de la République, apprentissage de la langue française, accès à l’emploi, accès aux droits, importance de l’opération conjointe avec l’Éducation Nationale « Ouvrir l’école aux parents pour la réussir des enfants » (OEPRE). En 2017, les outils d’évaluation de l’activité des opérateurs locaux et de remontée d’informations ont été revus avec les partenaires territoriaux, dans le sens d’une simplicité accrue et d’une plus grande pertinence. En matière de naturalisation, les deux nouvelles voies d’acquisition de la nationalité française créées dans le cadre de la loi n° 2015-1776 du 28 décembre 2015 relative à l’adaptation de la société au vieillissement et de la loi n° 2016-274 du 7 mars 2016 relative au droit des étrangers en France, soit la déclaration pour les ascendants de français et celle destinée aux frères et sœurs de français sont progressivement montées en puissance, concernant quelques centaines de dossiers, contre quelques unités l’année précédente.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2017 BILAN DE LA PROGRAMMATION PLURIANNUELLE Immigration, asile et intégration Mission 11 -->
 
 La sous-direction de l’accès à la nationalité a engagé une réforme profonde du pilotage des plateformes de naturalisation appuyée sur la création d’une cellule ad hoc. La cellule s’est attachée à définir une méthode d’un pilotage qui ne repose plus uniquement sur l’examen des dossiers mais également sur la prise en considération des aspects d'organisation et de processus. Les échanges d’information entre les plateformes et la sous-direction se sont enrichis avec en particulier un « retour d’information » vers les plateformes, permettant à chacune de se situer par rapport aux structures comparables et d’identifier ainsi ses marges de progression. Ces retours ont été très appréciés. Dans le domaine de l’éloignement des étrangers en situation irrégulière, les préfets ont encore largement accru leur recours à la procédure d’assignation à résidence : Le nombre de décisions d’assignation à résidence (8 781) a augmenté de 87 % par rapport à 2016 (4 701). Ceci est l’effet de l’une des dispositions de la loi du 7 mars 2016 entrées en vigueur le 1er novembre 2016, qui donne la priorité à cette procédure plutôt qu’au placement en rétention. Le dispositif expérimental de préparation au retour des étrangers en situation irrégulière, notamment demandeurs d’asile déboutés, qui constitue un des axes du plan « Garantir le droit d’asile, mieux maîtriser les flux migratoires » continue sa montée en puissance, avec l’ouverture de nouveaux centres en Île-de-France (Paris, Bray-sur-Seine, Aubervilliers, Montmorency, Saint-Ouen l’Aumône, les Ulis) et en régions (Bas-Rhin, Bouches du Rhône). De nouvelles ouvertures sont prévues en 2018. Le projet de loi « Pour une immigration maîtrisée et un droit d’asile effectif », présenté lors du Conseil des ministres du 21 février 2018 rassemblera les modifications législatives nécessaires à la poursuite des réformes engagées par le plan d’action du 12 juillet 2017 « Garantir le droit d’asile et mieux maîtriser les flux migratoires ». Trois axes structurent le texte : accélérer le traitement des demandes d’asile et améliorer les conditions d’accueil, renforcer les moyens d’action pour lutter contre l’immigration irrégulière, améliorer les conditions d’intégration et d’accueil des étrangers en situation régulière.
 
@@ -166,7 +160,6 @@ Remarque : concernant le résultat 2017 de l'indicateur P303.2.1 : Délai de l'e
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Immigration, asile et intégration Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2017 -->
 
 ### OBJECTIF MIA.2 (P104.1) : Améliorer les conditions d'accueil et d'intégration des étrangers
 
@@ -182,7 +175,6 @@ Remarque : concernant le résultat 2017 de l'indicateur P303.2.1 : Délai de l'e
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2017 RÉCAPITULATION DES CRÉDITS Immigration, asile et intégration Mission 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -206,7 +198,6 @@ Remarque : concernant le résultat 2017 de l'indicateur P303.2.1 : Délai de l'e
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Immigration, asile et intégration Mission RÉCAPITULATION DES CRÉDITS PLR 2017 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -238,7 +229,6 @@ Remarque : concernant le résultat 2017 de l'indicateur P303.2.1 : Délai de l'e
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2017 RÉCAPITULATION DES CRÉDITS Immigration, asile et intégration Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -273,7 +263,6 @@ Remarque : concernant le résultat 2017 de l'indicateur P303.2.1 : Délai de l'e
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Immigration, asile et intégration Mission ANALYSE DES COÛTS PLR 2017 -->
 
 ## ANALYSE DES COÛTS
 
@@ -296,7 +285,6 @@ Les programmes de la mission « Immigration, asile et intégration » bénéfici
 - des déversements internes : l’action 04, soutien du programme 303 « Immigration et asile » contribue entièrement à l’ensemble des actions de politiques publiques de la mission, y compris celles portées par le programme 104 « Intégration et accès à la nationalité française » ;
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2017 ANALYSE DES COÛTS Immigration, asile et intégration Mission 17 -->
 
 - des déversements d’autres missions internes et externes avec principalement des déversements : du programme 216 « Conduites et pilotage des politiques de l'intérieur » à hauteur de 37 M€, le programme 155 « Conception, gestion et évaluation des politiques de l’emploi et du travail » à hauteur de 8 M€, et le programme 124 « Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative » à hauteur de 9,6 M€.
 
@@ -313,7 +301,6 @@ De manière générale, sur l’ensemble de la mission, les écarts observés en
 Les crédits programmés intègrent pour 2017, la fin du financement des Plans migrants, le démantèlement des camps de Calais et Dunkerque ainsi que l’ouverture des crédits supplémentaires pour faire face au règlement d’une partie de la dette due à Pôle emploi au titre de l’allocation temporaire d’attente (ATA).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Immigration, asile et intégration Mission ANALYSE DES COÛTS PLR 2017 -->
 
 Le montant en dépenses complètes de la mission s’établit à 1,5 Md€, contre un montant en crédits LFI complets de 1,1 Md€, après prise en compte de l’ensemble des déversements et transferts. L’écart entre les dépenses complètes exécutées et les crédits LFI complets est de 27,5 %.
 
@@ -351,7 +338,6 @@ Le montant en dépenses complètes de la mission s’établit à 1,5 Md€, cont
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2017 ANALYSE DES COÛTS Immigration, asile et intégration Mission 19 -->
 
 ### COÛTS DIRECTS COMPARÉS AUX DÉPENSES DIRECTES
 
@@ -379,7 +365,6 @@ Le différentiel entre coûts directs et dépenses directes s’élève à 1,6 M
 Au titre du programme 303, le différentiel entre les coûts directs et les dépenses directes est de 154,8 M€. Il s’explique pour l’essentiel par une dépense relative à l’allocation temporaire d’attente, d’un montant de 170 M€, constatée en charges lors des exercices précédents. Il convient de signaler également la constitution d’une dotation aux provisions pour charge de 20,4 M€ au titre de l’hébergement d’urgence des demandeurs d’asile.
 
 <!-- p. 21 -->
-<!-- entete-page: PROGRAMME 303 -->
 
 # Immigration et asile
 
@@ -396,7 +381,6 @@ Au titre du programme 303, le différentiel entre les coûts directs et les dép
 <!-- /sommaire -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Immigration et asile Programme n° 303 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -425,7 +409,6 @@ Par ailleurs, les modalités de versement de l’allocation pour demandeur d’a
 Si le parc d’hébergement a continué à croître, le coût moyen des places en centres d'accueil de demandeurs d'asile (CADA) a convergé vers 19,5 € par jour et par place grâce, en particulier, à un travail d’optimisation des services déconcentrés avec les opérateurs locaux. Les places en hébergement d’urgence au titre de l’« Accueil temporaire –
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2017 RAPPORT ANNUEL DE PERFORMANCES Immigration et asile Programme n° 303 23 -->
 
 Service de l’asile » (AT-SA) ont été financées à un coût moyen de 16 € et celles gérées par les services déconcentrés ont, quant à elles, été financées à un coût moyen qui a convergé vers 16,6 €. Les places du programme d'accueil et d'hébergement des demandeurs d'asile (PRAHDA), qui ont été progressivement ouvertes à partir du deuxième trimestre 2017, ont été financées à 17,5 € en Île-de-France et à 16,5 € dans les autres régions. Pour les CAO, le coût moyen a été contenu à 27 €.
 
@@ -448,7 +431,6 @@ Depuis 2016, l’accent a été mis sur quatre axes :
 Par ailleurs, avec l’entrée en vigueur de la loi du 7 mars 2016 à compter du 1er novembre 2016, 30 202 cartes de séjour pluriannuelles ont été délivrées en novembre et décembre 2016 et 303 613 en 2017. En ce qui concerne le dispositif « passeport talent » destiné aux talents internationaux que la France veut attirer ainsi que les membres de leur famille, le nombre de cartes de séjour délivrées s’élève à 27 656 (dont 4 399 en 2016 et 23 257 en 2017). Enfin, les primo-délivrances de titres en 2017 augmentent de 13,7 % par rapport à 2016 avec 262 000 cartes de séjour dont une progression de 20,5 % de l’immigration économique (qui représente 10,5 % des primo-titres), de 19,6 % des étudiants (qui représentent plus du tiers) et de 2,2 % de l’immigration familiale (plus de 34 % des primo-titres). Dans le domaine de l’accueil du public, l’externalisation de la collecte des données biométriques des demandeurs de visa s’est poursuivie. Cinquante-trois centres de réception sont désormais gérés par des prestataires pour le compte des consulats (contre quarante-et-un au 31/12/2014) et le recours à quarante-quatre guichets délocalisés (contre vingt-cinq en 2014), permet d’être plus proche des demandeurs. S’agissant de l’accueil en préfecture, la généralisation du titre de séjour pluriannuel n’a pas encore porté tous ses fruits en 2017 et les préfectures les plus importantes connaissent des délais de rendez-vous importants. Un renfort de 22 ETP leur a été accordé en juillet.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Immigration et asile Programme n° 303 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 En matière de lutte contre l’immigration irrégulière, l’année 2017 a été marquée par le dynamisme de l’éloignement des étrangers en situation irrégulière.
 
@@ -485,7 +467,6 @@ Concernant les outils de contrôle transfrontalier, les travaux de modernisation
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Immigration et asile Programme n° 303 25 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -520,7 +501,6 @@ Modalités d’interprétation : Cet indicateur permet d’apprécier la part de
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Immigration et asile Programme n° 303 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 Commentaires techniques
 
@@ -545,7 +525,6 @@ La part des places d’hébergement occupées par des demandeurs d’asile et au
 L’écart avec la prévision 2017 s’explique par l’augmentation du nombre de bénéficiaires d’une protection en 2017 qui a entraîné une augmentation du nombre de réfugiés en présence indue dans les structures d’hébergement dédiées aux demandeurs d’asile. Le taux de présence indue pour les réfugiés, qui a atteint 5,7 % en 2017, a plus que doublé par rapport à l’année précédente. La création de 3 000 places en centres provisoire d'hébergement (CPH) pour l’accueil des réfugiés au second semestre 2018 améliorera la fluidité entre les dispositifs d’hébergement pour demandeurs d’asile et les dispositifs d’hébergement pour les réfugiés.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Immigration et asile Programme n° 303 27 -->
 
 ### OBJECTIF N° 2
 
@@ -583,7 +562,6 @@ Ce déstockage a néanmoins eu pour effet de retarder la réduction des délais 
 L’âge moyen du stock ayant cependant été réduit de manière importante suite à ce déstockage, le délai mensuel constaté à partir de septembre a pu ensuite diminuer de quarante-six jours lors des trois derniers mois de l’année.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Immigration et asile Programme n° 303 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 Ainsi, le délai d’instruction constaté le 31 décembre 2017 a atteint 160,5 jours calendaires (cinq mois et huit jours), contre 178,8 au 31 décembre 2016 (cinq mois et vingt-sept jours).
 
@@ -621,7 +599,6 @@ Le premier indicateur a connu globalement une hausse marquée de 9,1 % par rappo
 Le second indicateur de la part des retours forcés des ressortissants des pays tiers vers les pays tiers (hors UE), bien qu’en hausse de 7 % en valeur (6 596 en 2017 contre 6 166 en 2016), n’atteint pas la cible de 45 % en raison de la hausse du total des éloignements non aidés (+ 14,6 %), dénominateur servant au calcul.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Immigration et asile Programme n° 303 29 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -668,7 +645,6 @@ Le second indicateur de la part des retours forcés des ressortissants des pays 
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Immigration et asile Programme n° 303 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -707,7 +683,6 @@ Le second indicateur de la part des retours forcés des ressortissants des pays 
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Immigration et asile Programme n° 303 31 -->
 
 <!-- tableau id=p031-t237 pages=31 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -745,7 +720,6 @@ Le second indicateur de la part des retours forcés des ressortissants des pays 
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Immigration et asile Programme n° 303 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -801,7 +775,6 @@ Le second indicateur de la part des retours forcés des ressortissants des pays 
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Immigration et asile Programme n° 303 33 -->
 
 <!-- tableau id=p033-t281 pages=33 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -820,7 +793,6 @@ Le second indicateur de la part des retours forcés des ressortissants des pays 
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -869,7 +841,6 @@ Les crédits de la LFI ont été modifiés au cours de la gestion 2017 par les m
 - en date du 28 février à hauteur de 9,5 M€ en AE et 11,4 M€ en CP au titre des fonds de concours non consommés en 2016 (crédits européens rattachés), et 7,7 M€ en AE et 14,1 M€ en CP au titre de crédits nationaux non consommés.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Immigration et asile Programme n° 303 35 -->
 
 - une ouverture de crédits par décret d’avance de 217,7 M€ en AE et 206,1 M€ en CP en date du 20 juillet 2017 afin de couvrir les besoins de l’allocation pour demandeurs d’asile (ADA) et les besoins d’hébergements liés aux opérations de mises à l’abri.
 
@@ -912,7 +883,6 @@ Le programme 303 « Immigration et asile » peut bénéficier des ressources de 
 - de dépenses de fonctionnement et d’investissement au titre de l’assistance technique à la gestion de ces fonds et de la mise en place de systèmes d’information concourant à l’exercice des missions de la direction (FER, FEI, FFE, FR, FAMI et FSI).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p036-t150 pages=36 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -957,7 +927,6 @@ La réalisation de France-Visas a commencé début 2016, après la phase de conc
 - Février 2018 : mise en production des fonctionnalités principales du Back-Office d'instruction des demandes de visa aux fins de formation des agents et d'accompagnement du changement.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Immigration et asile Programme n° 303 37 -->
 
 - Dans le courant de l'année 2018 :
 
@@ -1016,7 +985,6 @@ La durée du projet est réévaluée à six ans. Le coût d'investissement globa
 - l'absolue nécessité de ne pas perturber la délivrance des visas, notamment en forte période d'activité, lors de la mise en service du nouveau système ;
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 - une sous-estimation de la complexité de mise en œuvre du portail mondial : multilinguisme, déclinaisons locales des pièces justificatives à fournir à l'appui des demandes de visa, fonctionnement 24 heures sur 24 et 7 jours sur 7, sécurité ;
 
@@ -1061,7 +1029,6 @@ France-Visas sera rentabilisé en moins de deux ans après la fin de son déploi
 - économies de stockage et de manipulation des dossiers papier générées par la dématérialisation.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Immigration et asile Programme n° 303 39 -->
 
 <!-- tableau id=p039-t166 pages=39 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -1088,7 +1055,6 @@ Par ailleurs, l’État a alloué en 2017, au titre de l’allocation temporaire
 Il convient enfin de noter une erreur d’imputation (cf. action 4 : 0,20 M€ en AE et CP) qui a conduit à faire figurer, de façon erronée, un montant de dotation en fonds propres (catégorie de dépense 72) exécuté à 0,20 M€ en AE et CP.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p040-t161 pages=40 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1124,7 +1090,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2017 + reports 2016 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Immigration et asile Programme n° 303 41 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1141,7 +1106,6 @@ Au sein de l’action relative à la lutte contre l’immigration (action 3), un
 Enfin, quelques restes à payer sont relatifs aux marchés liés aux fonds européens pour environ 4 M€.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1188,7 +1152,6 @@ Les modalités de ce financement sont déterminées par une convention de gestio
 Les dépenses de fonctionnement correspondent à l’actualisation de la convention.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Immigration et asile Programme n° 303 43 -->
 
 <!-- tableau id=p043-t162 pages=43 -->
 - **Titre** : ACTION N° 02 Garantie de l'exercice du droit d'asile
@@ -1227,7 +1190,6 @@ Les crédits prévus en LFI 2017 s’élevant à 868,7 M€ en AE et à 740,9 M�
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### 1 – Office français de protection des réfugiés et apatrides (OFPRA) :
 
@@ -1266,7 +1228,6 @@ LFI 2017 : 35,52 M€ en AE et en CP Exécution 2017 : 30,37 M€ en AE et 30,63
 L’exécution au 31 décembre 2017 correspond au financement de 5 776 places, dont une partie a été ouverte pendant l’année. Le coût moyen national s’élève à 16,04 € par jour et par place. La différence d’exécution de 0,26 M€ entre les AE et les CP correspond au paiement d’une charge à payer de 2016.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Immigration et asile Programme n° 303 45 -->
 
 b) HUDA en services déconcentrés (ou HUDA local) :
 
@@ -1295,7 +1256,6 @@ Les crédits prévus en LFI 2017 s’élevaient à 53,4 M€. L’insuffisance s
 L’exécution au 31 décembre 2017 correspond au financement en année pleine d’un parc d’hébergement qui, au gré des ouvertures et des fermetures de places, a fluctué entre 9 930 et 10 850 places. Le nombre de places a ainsi pu augmenter lors de l’évacuation du campement de Grande Synthe et diminuer lors des fermetures saisonnières de certains sites. Le coût moyen annuel par place s’élève à 27 € avec une légère diminution au dernier trimestre 2017 (26,7 €).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 e) Centres d’accueil et d’évaluation des situations (CAES) :
 
@@ -1340,7 +1300,6 @@ En 2017, l’État a remboursé 177,4 M€ à Pôle emploi en deux paiements :
 - 166,9 M€ ont ensuite été versés fin décembre à la suite d’une ouverture de crédits par la loi de finances rectificative du 29 décembre 2017, ce qui a permis d’apurer une grande partie de la dette.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Immigration et asile Programme n° 303 47 -->
 
 La dette due à Pôle emploi consolidée au 31 décembre 2017 s’élève à 8,1 M€ et correspond pour une partie aux frais de gestion de l’allocation. L’extinction du dispositif est prévue en 2020.
 
@@ -1379,7 +1338,6 @@ Des fonds britanniques ont également été exécutés à hauteur de 5,7 M€ en
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1420,7 +1378,6 @@ Les dépenses de préparation au retour des demandeurs d’asile déboutés ont 
 L’exécution est inférieure à la programmation mais bien supérieure à celle de 2016 (26,87 M€), particulièrement sur la billetterie centrale (23 M€ contre 19,57 M€). Par ailleurs, 0,29 M€ de relevés de billetterie centrale AMEX de décembre et 0,10 M€ de factures du Beech/carburant n’ont pu être payés en fin d’exercice car ces factures sont arrivées après la clôture de gestion.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Immigration et asile Programme n° 303 49 -->
 
 Le nombre total d’éloignements est passé de 24 707 en 2016 à 27 373 en 2017, soit une variation de 10,8 % ; le nombre des éloignements forcés a aussi augmenté de 14,6 % par rapport à 2016 (14 859 contre 12 961), et celui des éloignements forcés vers les pays tiers hors Union européenne de 7 % (6 596 contre 6 166).
 
@@ -1466,7 +1423,6 @@ La direction de l’évaluation, de la performance et des affaires financières 
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p050-t140 pages=50 -->
 - **Titre** : L’exécution budgétaire retraitée des erreurs d’imputation constatées est retracée dans le tableau ci-dessous :
@@ -1506,7 +1462,6 @@ L’action 3 a bénéficié en 2017 du versement de 5,38 M€ correspondant à u
 Outre les dépenses concernent les actions avec des partenaires extérieurs au ministère (missions étrangères d’identification de retenus dans les CRA) et les frais de traduction pour les demandes de laissez-passer consulaires, des fonds de concours ont été versés principalement à l’OFII dans le cadre des retours volontaires et des dispositifs intégrés de réinsertion vers les pays d'origine.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Immigration et asile Programme n° 303 51 -->
 
 <!-- tableau id=p051-t162 pages=51 -->
 - **Titre** : ACTION N° 04 Soutien
@@ -1555,7 +1510,6 @@ Les systèmes d’information de la direction générale des étrangers en Franc
 Les dépenses de 2017 sont conformes à la prévision hormis un gel complémentaire de 2,5 M€ appliqué en cours d’année et dégelé au profit de l’allocation pour demandeurs d’asile (ADA). Par ailleurs, une exécution affinée et ajustée des crédits par nature est retracée ci-dessous en ce qui concerne les systèmes d’information.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1604,7 +1558,6 @@ AGDREF : 1,82 M€ en AE et 2,15 M€ en CP SBNA : 1,01 M€ en AE et 0,75 M€ 
 RMV et VISANET : 0,81 M€ en AE et 0,83 M€ en CP. BIONET et BIODEV : 0,80 M€ en AE et 0,47 M€ en CP. NVIS : 0,20 M€ en AE et 0,22 M€ en CP. VISABIO Base de données : 1,37 M€ en AE et 1,59 M€ en CP. VISABIO Contrôle : 0,73 M€ en AE et 0,52 M€ en CP. PARAFE : 0,73 M€ en AE et 1,63 M€ en CP.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Immigration et asile Programme n° 303 53 -->
 
 ### 2.3 – Naturalisation
 
@@ -1651,7 +1604,6 @@ Il s’agit de l’achat de véhicules dont le renouvellement a été rendu néc
 L’exécution des dépenses d’investissement a nécessité une correction manuelle. Elle est de 22,37 M€ en AE et 20,22 M€ en CP
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### 2.1 – Séjour et asile
 
@@ -1682,7 +1634,6 @@ PRENAT : 0,27 M€ en AE et 0,05 M€ en CP Les dépenses d’investissement cou
 SI ANF : 0,66 M€ en AE et 0,37 M€ en CP Les dépenses d’investissement couvrent l’assistance au pilotage et le développement de ce système ayant vocation à remplacer l’application PRENAT.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Immigration et asile Programme n° 303 55 -->
 
 ### 2.4 – Modernisation du SI
 
@@ -1717,7 +1668,6 @@ Ces dépenses ne concernent que le fonctionnement courant des services. L’éca
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Immigration et asile Programme n° 303 OPÉRATEURS PLR 2017 -->
 
 ## OPÉRATEURS
 
@@ -1753,7 +1703,6 @@ Une erreur d’imputation (cf. action 4 : 0,20 M€ en AE et CP) est enfin à re
 (1) La réalisation 2016 reprend la présentation du RAP 2016. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2017 fait référence aux plafonds votés en Loi de finances initiale 2017 ou, le cas échéant, en Loi de finances rectificative 2017.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2017 OPÉRATEURS Immigration et asile Programme n° 303 57 -->
 
 <!-- tableau id=p057-t138 pages=57 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -1786,7 +1735,6 @@ L’établissement a exécuté le plafond d’emploi à hauteur de 774 ETPT, soi
 Sur l’année 2017 le schéma d’emploi initial de 40 ETP a été intégralement exécuté dès le 1 er janvier. Le recrutement anticipé en gestion des 15 emplois accordés en LFI 2018, a été réalisé en fin de gestion 2017 et financé par des redéploiements internes.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Immigration et asile Programme n° 303 OPÉRATEURS PLR 2017 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -1811,7 +1759,6 @@ L’activité de la division de la protection est restée soutenue en 2017. Cell
 À cet égard, l’office a engagé une concertation en interne qui a conduit à l’élaboration d’un plan de réorganisation du service visant en particulier à une meilleure rationalisation des procédures internes, un appui informatique renforcé et une information des personnes protégées sur les démarches à accomplir plus efficiente. Des renforts en effectifs ont également bénéficié à ce service à hauteur de 2 ETP de catégorie B au titre de l’exercice 2017, auxquels se sont ajoutés 3 recrutements supplémentaires en novembre 2017 par anticipation des créations d’emplois prévues en LFI 2018. Les premiers résultats de ce plan de réorganisation sont d’ores et déjà visibles par l’amélioration des délais de réponse sur la composition familiale dans le cadre de la procédure de réunification familiale (30 jours en moyenne sur le dernier trimestre 2017, contre 50,5 l’année précédente) et de délivrance des actes d’état civil (115 jours en moyenne sur le dernier trimestre 2017, contre 145 jours l’année précédente).
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2017 OPÉRATEURS Immigration et asile Programme n° 303 59 -->
 
 Enfin, l’accueil du public dans les locaux de l’office s’est largement intensifié en 2017, avec 686 personnes reçues par jour ouvré en moyenne, contre 566 sur l’année 2016 (+ 21 %).
 
@@ -1847,7 +1794,6 @@ Enfin, les travaux engagés en 2017 dans l’élaboration d’un nouveau schéma
 L'OFPRA est uniquement financé par le programme 303.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Immigration et asile Programme n° 303 OPÉRATEURS PLR 2017 -->
 
 ### COMPTE FINANCIER 2017 DE L’OPÉRATEUR
 
@@ -1910,7 +1856,6 @@ Avertissement
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2017 OPÉRATEURS Immigration et asile Programme n° 303 61 -->
 
 La réalisation 2017 des dépenses par destination s’établit à 59,7 M€ en AE et 65,4 M€ en CP, soit un écart de 0,5 M€ en AE et 0,3 M€ en CP par rapport à la programmation du budget initial. Cette évolution résulte notamment :
 
@@ -1965,7 +1910,6 @@ La réalisation budgétaire 2017 s’établit à 59,7 M€ en AE (contre 83,4 M�
 Les ressources autres que subvention pour charges de service public (autres financements publics et recettes propres) proviennent principalement de remboursements du bureau d’appui européen en matière d’asile (EASO) pour le fonctionnement des hotspots en Grèce et en Italie (0,11 M€) et du remboursement de la caisse primaire d’assurance maladie (CPAM) des indemnités journalières des agents contractuels (0,19 M€).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Immigration et asile Programme n° 303 OPÉRATEURS PLR 2017 -->
 
 <!-- tableau id=p062-t150 pages=62 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -2019,7 +1963,6 @@ Les ressources autres que subvention pour charges de service public (autres fina
 (1) La réalisation 2016 reprend la présentation du RAP 2016. (2) La prévision 2017 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2017 ou, le cas échéant, en Loi de finances rectificatives 2017.
 
 <!-- p. 63 -->
-<!-- entete-page: PROGRAMME 104 -->
 
 # Intégration et accès à la nationalité française
 
@@ -2036,7 +1979,6 @@ Les ressources autres que subvention pour charges de service public (autres fina
 <!-- /sommaire -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Intégration et accès à la nationalité française Programme n° 104 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2063,7 +2005,6 @@ Le nombre de signataires du contrat d’intégration républicaine est passé de
 La mise en œuvre de la politique d’accueil et d’intégration s’appuie également sur les préfets et services déconcentrés de l’État qui financent des actions territoriales prenant le relais du premier accueil. Ces actions s’inscrivent dans les priorités fixées aux termes de la loi du 7 mars 2016, à savoir l’accompagnement global ainsi que le renforcement du niveau de langue et d’acquisition des valeurs de la République française. Les projets les plus nombreux concernent l’apprentissage de la langue française, reflétant ainsi l’importance donnée à ce domaine essentiel de l’intégration des étrangers. Un outil d’évaluation est transmis aux préfets afin de les appuyer dans la sélection des projets et l’appréciation de la qualité des actions menées. Cet outil a fait l’objet de travaux de simplification en 2017 pour une mise en œuvre en 2018, en concertation avec les partenaires territoriaux.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2017 RAPPORT ANNUEL DE PERFORMANCES Intégration et accès à la nationalité française Programme n° 104 65 -->
 
 Le programme 104 soutient également le fonctionnement de la sous-direction de l’accès à la nationalité française (SDANF) qui assure le pilotage « métier » des plateformes interdépartementales de naturalisations, dont la mise en place a été parachevée en 2016.
 
@@ -2086,7 +2027,6 @@ En parallèle, afin de favoriser l’accompagnement et l’intégration des autr
 ### INDICATEUR 2.1 Efficacité de la procédure d'instruction d'un dossier de naturalisation
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Intégration et accès à la nationalité française Programme n° 104 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2120,7 +2060,6 @@ Le taux d’assiduité observé en 2017 est conforme aux prévisions. La délivr
 Concernant le coût moyen de gestion de la formation linguistique, l’augmentation du nombre d’heures de formation réalisées en 2017 a permis une légère diminution du coût de gestion.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Intégration et accès à la nationalité française Programme n° 104 67 -->
 
 ### OBJECTIF N° 2
 
@@ -2161,7 +2100,6 @@ L’année 2017 a permis de retrouver un rythme de traitement plus fluide qui s�
 Il est à noter que pour 2018 cet indicateur a été modifié pour une meilleure mesure de l’amélioration du délai de traitement des dossiers de naturalisation : une distinction sera opérée en fonction du sens de la décision finale, les circuits d’instruction étant différents. Ainsi, le délai moyen 2017 d’instruction des décisions positives est de 296 jours et celui des décisions négatives de 168 jours.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Intégration et accès à la nationalité française Programme n° 104 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2212,7 +2150,6 @@ Il est à noter que pour 2018 cet indicateur a été modifié pour une meilleure
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Intégration et accès à la nationalité française Programme n° 104 69 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2255,7 +2192,6 @@ Il est à noter que pour 2018 cet indicateur a été modifié pour une meilleure
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Intégration et accès à la nationalité française Programme n° 104 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 <!-- tableau id=p070-t237 pages=70 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2291,7 +2227,6 @@ Il est à noter que pour 2018 cet indicateur a été modifié pour une meilleure
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Intégration et accès à la nationalité française Programme n° 104 71 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2348,7 +2283,6 @@ Il est à noter que pour 2018 cet indicateur a été modifié pour une meilleure
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Intégration et accès à la nationalité française Programme n° 104 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 <!-- tableau id=p072-t317 pages=72 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -2359,7 +2293,6 @@ Il est à noter que pour 2018 cet indicateur a été modifié pour une meilleure
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2017 Intégration et accès à la nationalité française JUSTIFICATION AU PREMIER EURO Programme n° 104 73 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2402,7 +2335,6 @@ Les crédits initialement prévus au PLF 2017 ont été modifiés par deux amend
 Le montant total de ces amendements a minoré de 8,4 M€ en AE/CP les crédits prévus au PLF 2017.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Intégration et accès à la nationalité française Programme n° 104 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -2449,7 +2381,6 @@ La réserve de précaution, initialement de 7,5 M€ en AE/CP, a été portée �
 Enfin, par décret n°2017-1639 du 30 novembre 2017, 18,8 M€ en AE et 19,3 M€ en CP supplémentaires ont été annulés.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2017 Intégration et accès à la nationalité française JUSTIFICATION AU PREMIER EURO Programme n° 104 75 -->
 
 <!-- tableau id=p075-t178 pages=75 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -2469,7 +2400,6 @@ Enfin, par décret n°2017-1639 du 30 novembre 2017, 18,8 M€ en AE et 19,3 M�
 L’action 11 du programme 104 finance l'OFII qui a bénéficié d'une subvention pour charges de service public (SCSP) de 113,8 M€ ainsi que de crédits d'intervention à hauteur de 10,5 M€ afin de financer l’aide au retour et à la réinsertion. Par ailleurs, 4,5 M€ ont été versés à l’OFII par l’action 12 du programme 104 au titre de la mise en œuvre du marché A2/B1 de formation linguistique. Ces crédits ne sont pas retracés dans le tableau supra.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Intégration et accès à la nationalité française Programme n° 104 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p076-t161 pages=76 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -2505,14 +2435,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2017 + reports 2016 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2017 Intégration et accès à la nationalité française JUSTIFICATION AU PREMIER EURO Programme n° 104 77 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Le montant des restes à payer s’élève à 0,76 M€. Ils correspondent notamment aux dépenses de l’accompagnement des étrangers en situation régulière.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Intégration et accès à la nationalité française Programme n° 104 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2558,7 +2486,6 @@ Ces mesures ont été compensées en grande partie par un prélèvement sur la t
 Les résultats atteints en 2017 sont détaillés dans le volet « Opérateur ».
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2017 Intégration et accès à la nationalité française JUSTIFICATION AU PREMIER EURO Programme n° 104 79 -->
 
 <!-- tableau id=p079-t150 pages=79 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -2603,7 +2530,6 @@ L’écart entre la prévision et la réalisation s’explique d’une part par 
 Le montant des dépenses de fonctionnement s’explique en AE et CP par une imputation erronée des dépenses d’intervention concernant le cofinancement du fonds asile, immigration et intégration pour un montant de 0,97 M€.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Intégration et accès à la nationalité française Programme n° 104 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 Les autres dépenses de fonctionnement exécutées pour un montant de 0,17 M€ ont notamment financé une action d’évaluation des prestations du contrat d’intégration républicaine, la conception d’un outil de formation en ligne et l’impression de documents en lien avec la mise en place du parcours d’intégration.
 
@@ -2639,7 +2565,6 @@ Au niveau déconcentré, les actions ont été financées dans le cadre des prio
 Le dispositif « Ouvrir l’école aux parents pour la réussite des enfants » (OEPRE) se poursuit et est cofinancé, depuis la fin de l’année 2015, par le Fonds interministériel de prévention de la délinquance (ministère de l’éducation nationale – DGESCO).
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2017 Intégration et accès à la nationalité française JUSTIFICATION AU PREMIER EURO Programme n° 104 81 -->
 
 <!-- tableau id=p081-t162 pages=81 -->
 - **Titre** : ACTION N° 14 Accès à la nationalité française
@@ -2679,7 +2604,6 @@ L’exécution des dépenses de fonctionnement de la SDANF est conforme à la pr
 Cette dépense concerne des travaux liés à l’amélioration des conditions de travail (pose d’un système de climatisation).
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Intégration et accès à la nationalité française Programme n° 104 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p082-t162 pages=82 -->
 - **Titre** : ACTION N° 15 Accompagnement des réfugiés
@@ -2719,7 +2643,6 @@ La rationalisation des coûts des CPH s’est poursuivie en 2017. Le coût moyen
 Par ailleurs, les CPH ont permis de renforcer la fluidité au sein du parc d’hébergement pour demandeurs d’asile en facilitant la sortie des réfugiés qui se maintiennent indûment dans les structures d’hébergement du dispositif national d’accueil, notamment les CADA.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2017 Intégration et accès à la nationalité française JUSTIFICATION AU PREMIER EURO Programme n° 104 83 -->
 
 ### 2 – Les actions d’accompagnement en faveur des réfugiés
 
@@ -2753,7 +2676,6 @@ En 2017, l’exécution globale de ces fonds de concours au titre de l’action 
 L’écart entre les prévisions et la réalisation s’explique par des annulations de crédits à hauteur de 3,07 M€ intervenues en cours de gestion.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Intégration et accès à la nationalité française Programme n° 104 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 Les crédits ont financé, sur la base d’un appel à projet national, les surcoûts liés aux travaux de transformation des foyers de travailleurs migrants (FTM) en résidence sociales, l’ingénierie sociale qui permet d’accompagner les résidents et personnes âgées immigrées vers l’accès aux droits et à la santé, et l’équipement en mobilier adapté aux résidents âgées.
 
@@ -2799,7 +2721,6 @@ Une convention pluriannuelle sur 3 ans d’un montant de 0,09 M€ par an a ét�
 Par ailleurs, les 2,5 M€ de transfert aux entreprises prévus correspondaient à une subvention pour ADOMA dont le versement n’a pu être finalisé en 2017 suite à une annulation de crédits de 2,57 M€ sur le budget 2017. L’intégralité de la subvention prévue en 2017 sera versée en 2018. Ce report de charges diminuera de ce fait les crédits consacrés aux projets 2018.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2017 Intégration et accès à la nationalité française OPÉRATEURS Programme n° 104 85 -->
 
 ## OPÉRATEURS
 
@@ -2849,7 +2770,6 @@ Prévision Réalisation
 Schéma d’emplois 2017 en ETP 45 43
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Intégration et accès à la nationalité française Programme n° 104 OPÉRATEURS PLR 2017 -->
 
 Le schéma d’emploi de l’opérateur inscrit au PLF 2017 était de +10 ETP.
 
@@ -2870,7 +2790,6 @@ L’opérateur a exécuté ce plafond d’emplois à hauteur de 1 024 ETPT, soit
 L’écart entre le plafond autorisé et sa réalisation (- 25 ETPT) est en baisse par rapport au niveau atteint fin 2016 (- 51 ETPT), ce qui met en évidence une meilleure capacité de l’opérateur à mobiliser les moyens alloués. Cette dynamique résulte d’un recours renforcé aux recrutements infra-annuels, même si des freins persistants à la pleine mobilisation du plafond d’emplois sont observables (durée des contrats, problématiques d’attractivité sur certaines fonctions).
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2017 Intégration et accès à la nationalité française OPÉRATEURS Programme n° 104 87 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -2903,7 +2822,6 @@ L’exécution 2017 est marquée par la croissance de ces dépenses d’interven
 Parallèlement, la dépense de transport associée au dispositif retour et relevant de l’enveloppe de fonctionnement, croît elle aussi de manière significative pour atteindre 4,7 M€ contre 2,2 M€ en 2016 et représente une évolution de + 57 % (en neutralisant l’impact des charges à payer 2016) ;
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Intégration et accès à la nationalité française Programme n° 104 OPÉRATEURS PLR 2017 -->
 
 \2. d’un accroissement de 64 % du nombre de dossiers de réinsertion accordés (1 894), alimenté principalement par les ressortissants afghans (qui représentent à eux seuls 43 % des dossiers, soit une évolution de + 200 % par rapport à 2016) et répartis entre 673 dossiers relatifs à des aides à la réinsertion de niveau national pilotés par les représentations à l’étranger (RE) de l’OFII (+ 50,6 %) et 1 221 dossiers relevant des programmes d’aides à la réinsertion menés dans le cadre des projets européens Erin (+ 73,2 %).
 
@@ -2932,7 +2850,6 @@ L’exercice de la tutelle est assuré par la DGEF.
 En lien avec la DGEF, l’OFII a réalisé le bilan du contrat d’objectifs et de performances (COP) qui avait été signé pour la période 2014-2016.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2017 Intégration et accès à la nationalité française OPÉRATEURS Programme n° 104 89 -->
 
 La DGEF et l’OFII ont pu en tirer des enseignements utiles à la conception du nouveau COP 2017-2020 (en cours de signature) en liant notamment les actions attendues et les objectifs définis au cadre des moyens arrêtés et connus au moment de l’élaboration du document limitant le champ des indicateurs de performance retenus à ceux pour lesquels l’OFII dispose pleinement des leviers d’action.
 
@@ -2981,7 +2898,6 @@ Ces 348 M€ au titre de l’ADA ne sont pas retracés dans les recettes et prod
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Intégration et accès à la nationalité française Programme n° 104 OPÉRATEURS PLR 2017 -->
 
 <!-- tableau id=p090-t130 pages=90 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -3038,7 +2954,6 @@ Avertissement
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2017 Intégration et accès à la nationalité française OPÉRATEURS Programme n° 104 91 -->
 
 La réalisation des dépenses par destination s’établit à 202,5 M€ en AE et 198,1 M€ soit un écart de + 5,2 M€ en AE et – 5,3 M€ en CP par rapport au BI 2017. Cette évolution résulte notamment de la dynamique :
 
@@ -3090,7 +3005,6 @@ La réalisation budgétaire 2017 s’établit à 202,5 M€ en AE (contre 172,7 
 Le caractère ponctuellement dégradé du solde budgétaire inscrit au compte financier traduit le rééquilibrage de la trésorerie opéré en 2017 après le niveau de 84,15 M€ atteint au compte financier 2016. Cette volonté de normaliser le niveau de trésorerie de l’office explique les mesures de régulation budgétaire significatives qui ont porté sur les crédits de l’action 11 (- 49,2 M€).
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Intégration et accès à la nationalité française Programme n° 104 OPÉRATEURS PLR 2017 -->
 
 <!-- tableau id=p092-t150 pages=92 -->
 - **Titre** : ÉQUILIBRE FINANCIER

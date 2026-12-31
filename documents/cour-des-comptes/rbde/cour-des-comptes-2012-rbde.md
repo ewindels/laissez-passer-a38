@@ -61,7 +61,6 @@ GESTION BUDGETAIRE GESTION BUDGETAIRE GESTION BUDGETAIRE GESTION BUDGETAIRE DE L
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
   - II - DES RESULTATS EN DECALAGE AVEC LES AMBITIONS DE MAITRISE DES DEPENSES D’INTERVENTION — p. 154
@@ -132,7 +131,6 @@ Ces travaux et leurs suites sont réalisés par les sept chambres que comprend l
 Trois principes fondamentaux gouvernent l’organisation et l’activité de la Cour des comptes, ainsi que des chambres régionales et territoriales des comptes, et donc aussi bien l’exécution de leurs contrôles et enquêtes que l’élaboration des rapports publics : l’indépendance, la contradiction et la collégialité.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 L’indépendance institutionnelle des juridictions financières et statutaire de leurs membres garantit que les contrôles effectués et les conclusions tirées le sont en toute liberté d’appréciation.
 
@@ -177,7 +175,6 @@ Ont été entendus :
 - en son rapport, M. Bertrand, rapporteur du projet devant la chambre du conseil, assisté de Mme Périn, conseillère maître, rapporteure devant la formation interchambres chargée de le préparer, et de M. Monier, conseiller maître, contre-rapporteur devant cette même formation ;
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 - en ses conclusions, sans avoir pris part au délibéré, M. Johanet, Procureur général, accompagné de M. Lefort, avocat général.
 
@@ -246,7 +243,6 @@ La Cour, dans son rapport sur les résultats et la gestion budgétaire de l’É
 [^1]: 1 Avec un solde de -39,0 Md€ en 2006 et de -38,4 Md€ en 2007. 2 L’encours de la dette négociable de l’État était de 877 Md€ fin 2006 et de 921 Md€ fin 2007.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 La dégradation de la conjoncture économique a rendu nécessaire l’adoption de trois lois de finances rectificatives (LFR) et d’un décret d’avance. La LFI était construite sur une hypothèse de croissance de 1,0 %, qui a dû être révisée à la baisse à deux reprises (voir encadré page suivante).
 
@@ -303,7 +299,6 @@ Sont présentées dans ce chapitre les analyses du solde budgétaire et des gran
 Le solde du budget de l’État s’établit à -87,15 Md€ en 2012, ce qui représente un déficit réduit de 3,57 Md€ par rapport à celui de 2011. Le rythme de réduction du déficit s’est sensiblement ralenti par rapport à 2011.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 #### 1 - Une réduction du déficit permise par la hausse des recettes
 
@@ -340,7 +335,6 @@ L’exécution budgétaire de 2012 présente des similitudes avec celle de 2011 
 Pour établir la comparaison entre les deux années, le tableau ci-dessus a été établi à partir des données de l’exercice 2010, retraitées de certaines mesures importantes qui l’avaient caractérisé3 : les dépenses de 2010 étaient dégradées de 6,9 Md€ par le plan de relance et de 33,4 Md€ 3 Ces données sont celles du RRGB de 2011.
 
 <!-- p. 25 -->
-<!-- entete-page: LES RÉSULTATS DE LA GESTION BUDGÉTAIRE DE 2012 25 -->
 
 par le programme des investissements d’avenir tandis que les recettes étaient diminuées de 7,7 Md€ par la réforme de la taxe professionnelle.
 
@@ -365,7 +359,6 @@ Cependant, la participation d’autres actionnaires (Caisse des dépôts et cons
 Par ailleurs, sur les 730 M€ destinés à la création de la Banque pour l’industrie, seuls 365 M€ ont été versés à OSEO en 2012 : les
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 365 M€ restants dans les comptes de l’État, répartis entre la mission Économie (programme Développement des entreprises et du tourisme) du budget général (200 M€) et le compte d’affectation spéciale Participations financières de l’État (165 M€), n’ont pas été consommés sur l’exercice.
 
@@ -394,7 +387,6 @@ Par ailleurs, l’article 8 de la loi organique du 17 décembre 2012 relative à
 [^4]: 4 Ces opérations n’ont pas d’incidence sur le solde des administrations publiques. 5 Pour 2011, la LPFP prévoyait un déficit pour l’État de 4,55 % du PIB, ce qui a été réalisé, avec un PIB et un déficit budgétaire plus faibles que prévus. 6 Le ratio figurant dans la LPFP est calculé en comptabilité nationale alors qu’il est ici produit à partir de la comptabilité budgétaire.
 
 <!-- p. 27 -->
-<!-- entete-page: LES RÉSULTATS DE LA GESTION BUDGÉTAIRE DE 2012 27 -->
 
 Bien que la LFI pour 2012 ne contienne pas d’article liminaire, cette disposition devrait trouver une première application à l’occasion de la loi de règlement des comptes de 2012. La Cour des comptes analysera le solde structurel et le solde effectif de l’ensemble des administrations publiques dans son rapport sur la situation et les perspectives des finances publiques, le présent rapport sur les résultats et la gestion budgétaire traitant uniquement du budget de l’État.
 
@@ -413,7 +405,6 @@ Comme le montre le tableau de la page ci-après, le déficit du budget de l’É
 La gestion de fin d’année n’a pas permis d’atteindre le niveau de déficit prévu par la 3ème LFR du 29 décembre 2012. Le budget accuse un déficit supplémentaire de près d’1 Md€, en raison de moindres recettes fiscales.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ##### Formation du solde budgétaire de la loi de finances initiale à
 
@@ -490,7 +481,6 @@ Les recettes nettes, fiscales et non fiscales, accusent un déficit d’exécuti
 -les recettes fiscales nettes ont été inférieures de 6,5 Md€ à ce qui avait été prévu en LFI, essentiellement l’impôt sur les sociétés et la taxe sur la valeur ajoutée (TVA) :
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 <!-- tableau id=p030-t173 pages=30 -->
 | En Md€ (*) | LFI 2012 | 2ème LFR du 16 août 2012 | 3ème LFR du 29 déc. 2012 | Exécution 2012 | Exécution - LFI |
@@ -525,7 +515,6 @@ Ce renoncement à une recette en numéraire de 1,4 Md€, qui augmente la dette 
 [^7]: 7 Organisme de placement collectif en valeurs mobilières.
 
 <!-- p. 31 -->
-<!-- entete-page: LES RÉSULTATS DE LA GESTION BUDGÉTAIRE DE 2012 31 -->
 
 b) Exécution budgétaire et prévisions macroéconomiques
 
@@ -540,7 +529,6 @@ Les exercices 2008 et 2009 étaient marqués par un différentiel important entr
 [^8]: 8 Il s’agit de la croissance des recettes fiscales à législation constante. 9 Notamment la 4ème LFR du 28 décembre 2011 dont les mesures avaient un impact de + 5 Md€ sur les recettes fiscales de 2012. 10 Il s’agissait notamment de la suppression de l’indexation du barème de l’impôt sur le revenu, de la création d’un taux intermédiaire de TVA à 7 % sur des produits auparavant taxés à 5,5 %, de l’exonération totale des plus-values immobilières au-delà de 30 ans et non plus 15 ans, d’une majoration de 5 % de l’IS pour les entreprises dont le chiffre d’affaires dépasse 250 M€ et d’une contribution exceptionnelle sur les hauts revenus jusqu’au retour sous les 3 % du déficit public. 11 Dans le rapport sur La situation et les perspectives des finances publiques de juillet 2012, la Cour avait noté les risques concernant la prévision de recettes fiscales résultant d’hypothèses trop optimistes en matière de croissance économique et d’élasticité. 12 Il s’agissait notamment de la contribution exceptionnelle sur la fortune (2,3 Md€ sur 2012) et du versement anticipé de contribution exceptionnelle sur l’impôt sur les sociétés (0,8 Md€ sur 2012).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 <!-- tableau id=p032-t191 pages=32 -->
 - **Titre** : Révisions des prévisions de croissance depuis 2008
@@ -573,7 +561,6 @@ En 2012, la prévision de croissance de 1,0 % sur laquelle a été bâtie la loi
 L’écart entre le solde prévu en LFI et le solde constaté en exécution met en évidence les aléas que fait peser sur l’exécution l’incertitude sur les recettes fiscales. Il illustre la nécessité, pour sécuriser l’objectif de solde, de s’appuyer sur des prévisions de recettes prudentes et de faire davantage reposer l’effort de réduction du déficit sur des économies en dépenses, celles-ci relevant directement de la décision publique.
 
 <!-- p. 33 -->
-<!-- entete-page: LES RÉSULTATS DE LA GESTION BUDGÉTAIRE DE 2012 33 -->
 
 #### 2 - Un effort de maîtrise sur le périmètre de la norme qui n’empêche pas une augmentation des dépenses totales
 
@@ -594,7 +581,6 @@ Dans le périmètre défini par le Gouvernement, les dépenses ont diminué de 1
 [^13]: 13 Cette analyse ne prend pas en compte les diverses mesures ayant facilité le respect de la norme, analysées dans le chapitre 3 relatif aux dépenses du budget de l’État.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 <!-- tableau id=p034-t191 pages=34 -->
 - **Titre** : Le respect des plafonds par mission de la norme « 0 valeur » (en M€)
@@ -631,7 +617,6 @@ Les dépenses du budget général prévues par la LFI de 2012 étaient supérieu
 La hausse des dépenses nettes du budget général peut se décomposer de la manière suivante :
 
 <!-- p. 35 -->
-<!-- entete-page: LES RÉSULTATS DE LA GESTION BUDGÉTAIRE DE 2012 35 -->
 
 ##### Décomposition des écarts de dépenses du budget général
 
@@ -672,7 +657,6 @@ Le compte de concours financiers Prêts à des États étrangers fait apparaîtr
 [^14]: 14 Les dotations en capital au Mécanisme européen de stabilité (MES) ne sont pas comprises dans la norme de dépenses bien que la mission Engagements financiers de l’État fasse partie du budget général, le Gouvernement excipant de son caractère exceptionnel et de sa neutralité sur le déficit exprimé en comptabilité nationale. 15 Le solde du compte de concours financier était de - 6 790 M€ fin 2011. 16 Les prêts bilatéraux consentis par la France à la Grèce ont été repris par le FESF.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 La hausse des dépenses du budget général (+ 5,5 Md€) est compensée par l’amélioration du solde des comptes spéciaux (+ 5,4 Md€).
 
@@ -697,7 +681,6 @@ La France est engagée dans quatre mécanismes d’assistance financière au pro
 -le versement à la Grèce, via le CAS Participation de la France au désendettement de la Grèce, des intérêts perçus par la Banque de France sur les obligations de cet État qu’elle détient pour compte propre.
 
 <!-- p. 37 -->
-<!-- entete-page: LES RÉSULTATS DE LA GESTION BUDGÉTAIRE DE 2012 37 -->
 
 <!-- tableau id=p037-t191 pages=37 -->
 - **Titre** : Synthèse de l’impact sur le solde (en M€ de crédits de paiement)
@@ -736,7 +719,6 @@ L’impact en dépenses sur le solde de 2012 est de 6,7 Md€, soit une hausse d
 Autorisée par la 1ère LFR du 14 mars 2012, la dotation de 6,5 Md€, versée en octobre 2012, correspond aux deux premières tranches de la contribution française au capital appelé du MES. La quote-part française s’élève au total à 16,31 Md€ et le reliquat des versements devrait s’effectuer en 2013 (pour deux cinquièmes) et en 2014 (pour un cinquième).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 A cette dépense s’ajoute un versement de 0,2 Md€ à partir du CAS Participation de la France au désendettement de la Grèce, compensée par une contribution spéciale versée par la Banque de France.
 
@@ -765,7 +747,6 @@ L’impact en recettes des mécanismes d’assistance financière au profit des 
 [^17]: 17 La 2ème LFR du 16 août 2012 a bien procédé à l’annulation des autorisations d’engagement et crédits de paiement pour 2012. Toutefois, le reliquat des crédits restant à engager, soit 4,95 Md€, n’a pas été annulé par loi de finances, ce à quoi il convient de remédier dans les meilleurs délais.
 
 <!-- p. 39 -->
-<!-- entete-page: LES RÉSULTATS DE LA GESTION BUDGÉTAIRE DE 2012 39 -->
 
 Les intérêts et les commissions versés par la Grèce au titre du prêt bilatéral sont en nette diminution par rapport à 2011 en raison de la baisse des taux d’intérêt18 décidée par les créanciers ainsi que de la rétrocession du trop-perçu sur le deuxième semestre 2011. Ils s’élèvent à 0,13 Md€ en 2012 contre 0,38 Md€ l’année précédente.
 
@@ -782,7 +763,6 @@ Les tableaux ci-après résument les flux observés, en 2012, dans chacune de ce
 [^18]: 18 Initialement, le taux d’intérêt applicable était l’Euribor à 3 mois auquel s’ajoutaient 300 points de base les trois premières années puis 400 les suivantes. Les ministres des finances de la zone euro ont ramené ce taux, le 20 février 2012, à l’Euribor à 3 mois auquel s’ajoute 150 points de base, avec effet rétroactif au 15 juin 2011. 19 Le compte pourrait être le vecteur d’un mécanisme similaire, qui permettrait le transfert à la Grèce des revenus perçus sur les titres détenus dans le cadre du programme pour les marchés de titres (SMP). Les versements de la France à la Grèce devraient s’élever pour 2013 à 600 M€ (150 M€ pour le premier programme et 450 M€ pour le second). 20 Plusieurs comptes de tiers sont utilisés ; in fine, les entrées de fonds sont égales aux sorties, l’00État n’intervenant, en l’espèce, que pour le compte d’autrui.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 <!-- tableau id=p040-t191 pages=40 -->
 - **Titre** : Opérations retracées au budget de l’État
@@ -818,7 +798,6 @@ Après une année de baisse (2010), le montant global des ressources propres col
 [^21]: 21 Ces remarques sont complétées par l’annexe 5. 22 RRGB sur l’exécution 2009, page 55 et, ci-après, dernier tableau de l’annexe relative aux relations financières de l’État avec l’Union européenne (annexe 5). 23 Il est resté inférieur, toutefois, au ratio observé en 2009 (1,06 %) ainsi qu’au ratio observé en 2005 (1,05 %) et du même ordre de grandeur que plusieurs autres des ratios les plus élevés observés au cours des douze dernières années (1,02 % en 2000 et 1,03 en 2003). Ce positionnement dans la partie la plus haute de la fourchette des ratios observés au cours des douze dernières années, devrait se confirmer, voire s’amplifier, en 2013 (hausse de 1 557 M€ de la prévision de PSRUE en LFI 2013).
 
 <!-- p. 41 -->
-<!-- entete-page: LES RÉSULTATS DE LA GESTION BUDGÉTAIRE DE 2012 41 -->
 
 Les deux années 2012 et 2013, au demeurant, gagneront a posteriori à ne pas être regardées séparément en raison de la présence, dans l’appel des fonds à verser sur le compte de la Commission le premier jour ouvrable du mois de janvier 2013, d’un paiement de près de 580 M€ lié à l’exécution du budget communautaire 2012 (mise en œuvre des deux derniers budgets rectificatifs (BR) à ce budget, infra)24.
 
@@ -829,7 +808,6 @@ Cette dernière constatation, qui ne concerne que l’exécution du PSRUE en loi
 [^24]: 24 La Commission européenne a confirmé, lors de l’adoption du BR n°6, que les paiements concernés, bien qu’ils soient attendus en janvier 2013, seraient à rattachés, en comptabilité nationale (utilisée pour la mise en œuvre des procédures de surveillance des évolutions budgétaires des États de l’UE), à l’exercice 2012 (déclaration de la Commission annexée aux décisions d’adoption du BR n° 6). L’INSEE, dans la note du 29 mars 2013, a tenu compte de cette position pour le calcul du déficit public 2012. 25 Le tableau n° 6 de l’annexe 5 fait apparaître, parmi les causes d’écart entre la prévision initiale de PSRUE et sa réalisation, le caractère prépondérant de ce facteur. 26 Le tableau n°5 de l’annexe fait apparaître, en ce domaine, l’accroissement, en cours d’année, de l’écart entre prévisions et réalisations de remboursements et dégrèvements au niveau français. 27 Ce sont les écarts constatés au niveau communautaire qui dictent, en fin d’année, l’ajustement à faire, au niveau de l’UE, en matière d’appel de ressource RNB. 28 D’où l’adoption de budgets rectificatifs pour rectifier à la hausse le budget communautaire : BR n° 5 adopté le 22 novembre 2012 et BR n° 6 adopté le 12 décembre 2012.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Le budget de l’État a dû supporter, en 2012, 70,9 M€ de charges non inéluctables par suite de refus d’apurement de dépenses réalisées dans le cadre de la politique agricole commune dont 62,9 M€ dans le domaine des aides directes aux bovins (lacunes dans la vérification des conditions d’admissibilité). Ces refus d’apurement s’étaient élevés, en 2010, à 170,5 M€ et, en 2011, à 37 M€. Les charges en découlant, qui sont liées aux conditions de mise en œuvre de la PAC dans notre pays, ont certes été imputées sur le programme 154 Économie et développement durable de l’agriculture et des territoires et intégralement couvertes, dès l’année de leur notification, par redéploiement de crédits mais il n’en reste pas moins qu’elles se sont élevées, en moyenne, depuis trois ans, à plus de 90 M€ par an et que de meilleures diligences, de la part des services concernés, auraient pu, au minimum, en réduire le montant.
 
@@ -846,7 +824,6 @@ Le budget de l’État finance des prestations sociales gérées par les organis
 [^29]: 29 Pour qu’il ait pu être tenu compte de ces besoins supplémentaires dans l’appel de fonds de décembre 2012, il aurait fallu que les BR correspondants soient adoptés, au plus tard, pendant la première quinzaine de novembre. L’appel des fonds à verser en décembre est en effet envoyé aux États membres vers le 15 novembre.
 
 <!-- p. 43 -->
-<!-- entete-page: LES RÉSULTATS DE LA GESTION BUDGÉTAIRE DE 2012 43 -->
 
 #### 1 - Le montant des versements du budget de l’État à la sécurité sociale est stabilisé
 
@@ -884,7 +861,6 @@ L'état semestriel arrêté au 31 décembre 201230 fait apparaitre une créance 
 [^30]: 30 En vertu de l'article LO.111-10-1 du code de la sécurité sociale, le Gouvernement communique au Parlement deux fois par an « un état semestriel des sommes restant dues par l'État aux régimes de base de sécurité sociale ». 31 Cette créance nette résultait notamment d'une créance de l'État sur la branche famille (114,7 M€) au titre du dispositif relatif aux auto-entrepreneurs et de l'anticipation d'une régularisation ultérieure en faveur de l'État, au titre de 2011, du coût des mesures d'exonérations de cotisations sociales pour les apprentis (70 M€).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ##### Evolution des dettes (+) et des créances (-) de l'État à l'égard de la
 
@@ -926,7 +902,6 @@ L'augmentation de la créance nette de l'État à l'égard de la sécurité soci
 [^32]: 32 La réduction du périmètre de ces exonérations aux seules entreprises de moins de 20 salariés par la LFR d'août 2012, conjuguée à la réaffectation à l'État d'une fraction de contribution sociale sur les bénéfices, lui a permis de dégager des recettes supplémentaires dont une partie a servi à l'apurement des dettes nées en 2010 et 2011 au titre de la compensation par le budget de l'État de la partie du coût des exonérations qui n'était pas couverte par des impôts et taxes affectés (341 M€).
 
 <!-- p. 45 -->
-<!-- entete-page: LES RÉSULTATS DE LA GESTION BUDGÉTAIRE DE 2012 45 -->
 
 -une légère augmentation de la créance nette de l'État au titre des prestations gérées par les régimes de base de sécurité sociale et financées par son budget (+ 16,4 M€).
 
@@ -945,7 +920,6 @@ En revanche, s'agissant du programme 183- Protection maladie, l'État avait, fin
 [^33]: 33 Les données d'exécution transmises par la CNAMTS au 31 août 2012 faisaient apparaître une baisse de la dépense de 13 % par rapport à 2011. En outre, l'estimation des besoins de financement réalisée en octobre 2012 ne tenait pas compte des modifications introduites par l'article 41 de la 2ème LFR d'août 2012 (suppression
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 b) Les exonérations de cotisations sociales
 
@@ -964,7 +938,6 @@ Au total, l'État détient à nouveau, à la fin de 2012, une créance nette sur
 rétroactive à compter du 4 juillet 2012 du droit de timbre et de l'agrément préalable pour soins coûteux introduits par la LFI pour 2011). 34 Aide à domicile, avantages en nature dans les hôtels, cafés, restaurants et abattement en faveur des particuliers employeurs cotisant sur l'assiette réelle.
 
 <!-- p. 47 -->
-<!-- entete-page: LES RÉSULTATS DE LA GESTION BUDGÉTAIRE DE 2012 47 -->
 
 ### D - La stabilisation des transferts financiers de l’État
 
@@ -989,7 +962,6 @@ A ce dispositif s’ajoute la création d’un fonds de soutien aux collectivit�
 [^35]: 35 CAS Contrôle de la circulation et du stationnement routiers (programme 754) et CAS Financement national de développement et de modernisation de l'apprentissage (créé par la LFR du 29 juillet 2011).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Parmi les concours financiers, une enveloppe dite « normée » a été définie dont le montant des dotations a été stabilisé en valeur en 2012, comme en 2011, soit 50,53 Md€ en AE et 50,50 Md€ en CP en LFI pour 201236. Elle comprend l’ensemble des prélèvements sur recettes, hors fonds de compensation pour la TVA (FCTVA) et dotations issues de la réforme de la fiscalité locale37, ainsi que les crédits de la mission Relations avec les collectivités territoriales et de la dotation générale de décentralisation de la formation professionnelle38.
 
@@ -1004,7 +976,6 @@ L’exécution 2012 des prélèvements sur recettes de l’État (55 570 M€) m
 [^36]: 36 La différence entre AE et CP provient de la mission Relations avec les collectivités territoriales. 37 Dotation de compensation de la réforme de la taxe professionnelle et dotation de garantie des reversements des fonds départementaux de taxe professionnelle. 38 Cette dotation est inscrite sur le programme 103 Accompagnement des mutations économiques et développement de l’emploi de la mission Travail et emploi et sur le programme 787 Péréquation entre régions et compensation au titre du transfert du versement de l’indemnité compensatrice forfaitaire de la mission Financement nationale du développement et de la modernisation de l’apprentissage. 39 Ce montant est calculé en crédits de paiement pour les missions budgétaires.
 
 <!-- p. 49 -->
-<!-- entete-page: LES RÉSULTATS DE LA GESTION BUDGÉTAIRE DE 2012 49 -->
 
 ##### Exécution 2011-2012 des prélèvements sur recettes (PSR) collectivités
 
@@ -1037,7 +1008,6 @@ L’exécution 2012 des prélèvements sur recettes de l’État (55 570 M€) m
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Si le prélèvement au titre du fonds de compensation pour la TVA a augmenté (+ 144 M€), d’autres prélèvements ont diminué par rapport à l’exercice précédent. Tel est le cas de la dotation de garantie des reversements des fonds départementaux de taxe professionnelle (- 99 M€), de la dotation pour transferts de compensations d'exonérations de fiscalité directe locale (- 94 M€) ou de la dotation unique des compensations spécifiques à la taxe professionnelle (- 77 M€). Le caractère marginal, en 2012, de l’ajustement de la compensation relais de la réforme de la taxe professionnelle induit une forte diminution de cette dotation (- 205 M€).
 
@@ -1056,7 +1026,6 @@ Les crédits de paiement imputés sur le programme 103 Accompagnement des mutati
 Des transferts aux collectivités territoriales sont également assurés par des subventions imputées sur différentes autres missions du budget général. En 2012, le montant total de ces subventions s’est élevé à 1,6 Md€ en crédits de paiement, en recul de 15 % par rapport à 2011. En revanche, les consommations d’autorisations d’engagement sont demeurées stables (1,9 Md€).
 
 <!-- p. 51 -->
-<!-- entete-page: LES RÉSULTATS DE LA GESTION BUDGÉTAIRE DE 2012 51 -->
 
 <!-- tableau id=p051-t252 pages=51 -->
 - **Titre** : Autres subventions de l’État aux collectivités territoriales (en M€)
@@ -1090,7 +1059,6 @@ Hors restitutions des excédents de cotisation sur la valeur ajoutée des entrep
 Au total, les mécanismes d’assistance financière au profit des États de la zone euro, le prélèvement sur recettes au profit de l’Union européenne, les contributions du budget de l’État à la sécurité sociale et les transferts financiers aux collectivités territoriales n’ont pas eu d’incidence négative accrue sur le déficit budgétaire par rapport à la LFI mais ont néanmoins un impact croissant qui réduit la marge de manœuvre de l’État face à une contraction des recettes fiscales.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ## III - Les résultats de 2012 en comptabilité générale, en comptabilité nationale et en trésorerie
 
@@ -1117,7 +1085,6 @@ En outre, le solde de l’État en comptabilité nationale présente le résulta
 Conformément à l’article 30 de la LOLF, l’État tient une comptabilité générale enregistrant l’ensemble de ses opérations au titre de l’exercice écoulé, sur le fondement de la constatation des droits et des obligations de l’État, selon les règles comptables applicables aux entreprises, sous réserve des spécificités propres à l’action de l’État. Les quatre états financiers issus de cette comptabilité (le bilan, le compte de résultat, le tableau des flux de trésorerie et l’annexe) sont soumis, en application du 5° de l’article 58 de la LOLF, à la certification par la Cour des comptes de leur régularité, de leur sincérité et de leur image fidèle.
 
 <!-- p. 53 -->
-<!-- entete-page: LES RÉSULTATS DE LA GESTION BUDGÉTAIRE DE 2012 53 -->
 
 #### 1 - Les modalités de l’articulation du solde budgétaire et du résultat en comptabilité générale
 
@@ -1134,7 +1101,6 @@ Dans le cadre de sa mission de certification des comptes de l’État, la Cour a
 [^42]: 42 Notamment, les loyers budgétaires et les charges d’indexation des titres négociables à moyen et long terme.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ##### Passage du solde d’exécution des lois de finances au solde des
 
@@ -1167,7 +1133,6 @@ Parmi les opérations à impact patrimonial, sans impact budgétaire (- 21,7 Md�
 [^43]: 43 Ces opérations se décomposent comme suit : dotations aux amortissements et aux provisions (- 64,5 Md€), reprises sur provisions (+ 48,9 Md€), charges à payer (1,4 Md€), charges constatées d’avance (- 1,0 Md€), produits constatés d’avance (- 2,4 Md€) et variations de stocks et production stockée (+ 0,3 Md€).
 
 <!-- p. 55 -->
-<!-- entete-page: LES RÉSULTATS DE LA GESTION BUDGÉTAIRE DE 2012 55 -->
 
 #### 2 - Le résultat en comptabilité générale
 
@@ -1200,7 +1165,6 @@ La hausse significative du montant des charges nettes de l’État en comptabili
 -une augmentation de 4,9 Md€ des dotations aux amortissements, aux provisions et aux dépréciations, nettes des reprises, notamment en raison de la dépréciation de l’actif circulant (créances fiscales) de + 2,3 Md€ et des provisions pour risques (+ 2,2 Md€) ;
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 -une augmentation de 5,9 Md€ des dotations aux provisions et dépréciations des charges d’intervention, nettes des reprises ; ces variations affectent principalement la provision pour pensions militaires d’invalidité et de victimes de guerre (+ 3,0 Md€) et de la retraite du combattant (+ 1,1 Md€), du fait de la diminution du taux d’actualisation de ces provisions viagères, suite à la baisse du taux de financement moyen de l’État.
 
@@ -1223,7 +1187,6 @@ Tout d’abord, la dotation au Mécanisme européen de stabilité versée en 201
 En sens inverse, le versement complémentaire au titre du prélèvement sur ressources au profit de l’Union européenne (0,6 Md€), résultant de deux budgets rectificatifs adoptés par l’UE les 21 novembre et 12 décembre 2012, et effectué début janvier 2013, est rattaché à l’année 2012 en comptabilité nationale alors qu’il pèsera sur l’exercice 2013 en comptabilité budgétaire.
 
 <!-- p. 57 -->
-<!-- entete-page: LES RÉSULTATS DE LA GESTION BUDGÉTAIRE DE 2012 57 -->
 
 En revanche, la recapitalisation de la banque Dexia intervenue en décembre 2012 (2,5 Md€) est enregistrée en dépenses en comptabilité nationale et en comptabilité budgétaire.
 
@@ -1240,7 +1203,6 @@ La charge de la dette a fait l’objet, en cours d’année, de trois révisions
 [^44]: 44 Obligation assimilable du Trésor, bon du Trésor à intérêts annuels, bon du Trésor à taux fixe et à intérêt précompté.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 #### 1 - Le tableau de financement de l'État
 
@@ -1272,7 +1234,6 @@ Le tableau de financement figurant à l’article d’équilibre des lois de fin
 Le tableau de financement fixe, conformément à l’article 34 de la LOLF, le plafond de la variation nette, appréciée en fin d’année, de la dette négociable de l’État d’une durée supérieure à un an. Cette variation correspond aux émissions à moyen et long termes nettes des rachats diminuées de l’amortissement des dettes de l’État à moyen et long termes.
 
 <!-- p. 59 -->
-<!-- entete-page: LES RÉSULTATS DE LA GESTION BUDGÉTAIRE DE 2012 59 -->
 
 a) Un besoin de financement qui ne se réduit plus
 
@@ -1301,7 +1262,6 @@ De l’autre côté, l’impact en trésorerie du déficit budgétaire s’est r
 [^45]: 45 Cf. le Rapport sur les résultats et la gestion budgétaire 2011. La majeure partie des 34,64 Md€ de crédits budgétaires ouverts au titre du programme des investissements d’avenir par la loi de finances rectificative du 9 mars 2010 n’a pas été décaissée mais déposée par les opérateurs sur des comptes dédiés ouverts dans les livres du Trésor, constituant ainsi pour l’État une ressource de financement. En ne retenant dans l’impact en trésorerie du déficit que la partie réellement décaissée des fonds et non l’ensemble des dotations et de leur rémunération, le besoin de financement aurait été de 202,8 Md€ en 2010 et de 189,6 Md€ en 2011, soit une réduction limitée à 13,2 Md€ entre ces deux années.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 b) L’aggravation en cours d’année du besoin de financement entièrement couverte par des ressources de trésorerie non anticipées
 
@@ -1318,7 +1278,6 @@ Le programme de financement à moyen et long terme net des rachats a été fixé
 En 2012, les conditions de financement de la France ont été exceptionnelles. Le taux des BTF n’a jamais été aussi faible (0,08 % en moyenne sur l’année). Les émissions à moyen long terme ont été réalisées à un taux moyen pondéré de 1,86 %, très inférieur à celui enregistré pendant l’année 2011 (2,80 %) et, plus encore, à ceux de la période « d’avant crise » 1998-2007 (4,15 % en moyenne).
 
 <!-- p. 61 -->
-<!-- entete-page: LES RÉSULTATS DE LA GESTION BUDGÉTAIRE DE 2012 61 -->
 
 c) Une politique de rachat toujours active
 
@@ -1335,7 +1294,6 @@ Les dépôts des établissements publics nationaux, supposés par convention sta
 [^46]: 46 Dont 1,1 Md€ dans le cadre d’une opération d’échange de titres de maturité 2032.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 Les « autres ressources de trésorerie » ont apporté 12,8 Md€ de ressources supplémentaires en 2012, soit plus de deux fois plus qu’en 2011 (6,1 Md€).
 
@@ -1364,7 +1322,6 @@ Le solde spontané du compte du Trésor a augmenté de 2 Md€ entre la fin de 2
 L’encours de la dette négociable de l’État a continué de progresser de 73 Md€ (soit 3,6 points de PIB). Il est passé de 1 313 Md€ à la fin de 2011 à 1 386 Md€ à la fin de 2012. La variation de la dette négociable à plus d’un an a été in fine de 80 Md€ (177,9 Md€ d’émissions nettes des rachats diminuées de 97,9 Md€ d’amortissements d’emprunts de l’État). Le plafond fixé par le Parlement à 80,1 Md€ en loi de finances initiale a par conséquent été respecté.
 
 <!-- p. 63 -->
-<!-- entete-page: LES RÉSULTATS DE LA GESTION BUDGÉTAIRE DE 2012 63 -->
 
 L’encours des BTF a continué de diminuer pour atteindre 166,6 Md€ à la fin de l’année 2012, ce qui correspond à 12 % du total de la dette négociable. Cette réduction a été plus forte que prévu malgré la dégradation en cours d’exercice du besoin de financement. L’afflux de nouvelles ressources de trésorerie a en effet permis d’absorber le dérapage du déficit budgétaire tout en réduisant le recours à l’endettement de court terme.
 
@@ -1393,7 +1350,6 @@ Bien qu’en augmentation par rapport à son niveau de 2010, la charge de la det
 Au cours des deux premiers exercices du budget triennal, la charge de la dette négociable (OAT, BTAN et BTF) a augmenté de 5,4 Md€, soit un peu moins que prévu. L’effet « volume » a été conforme aux attentes : + 3 Md€ en moyenne chaque année. En revanche, l’effet « taux » a joué, contrairement à ce qui avait été anticipé, dans un sens favorable (- 1,9 Md€) et ce, plus particulièrement en 2012 où l’État a bénéficié d’excellentes conditions de financement. Une inflation plus élevée que prévu, a contribué à alourdir, toutes choses égales d’ailleurs, la charge des emprunts indexés de 1 Md€ sur l’ensemble des deux années.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 Si les charges de la dette sont inférieures au montant prévu dans la programmation triennale, c’est donc essentiellement grâce à la baisse exceptionnelle des taux. La dette elle-même a poursuivi sa progression dynamique, sous l’effet des déficits des exercices 2011 et 2012, -90,7 Md€ et -87,2 Md€. Les efforts de maîtrise des dépenses sur le budget général n’ont pas permis de dégager des marges susceptibles de contribuer significativement à la réduction de la dette : seuls 526 M€ ont été consacrés à la réduction de son encours.
 
@@ -1408,7 +1364,6 @@ Les relations de l’État avec d’autres entités publiques ont eu un impact l
 La conjoncture économique a pesé sur l’exécution budgétaire. Alors que la loi de finances initiale reposait sur une hypothèse de croissance en volume de 1,0 %, cette dernière a été nulle en 2012. La croissance spontanée (à législation constante) des recettes fiscales a ainsi été beaucoup plus faible que prévu, et les différentes mesures nouvelles de recettes prévues dans les lois de finances rectificatives n’ont compensé que partiellement ce moindre rendement. Les recettes non fiscales ont également été affectées par la conjoncture économique (moindre contribution de la Caisse des dépôts et consignations) et par la décision de l’État de percevoir certains dividendes sous forme de titres et non pas en numéraire.
 
 <!-- p. 65 -->
-<!-- entete-page: LES RÉSULTATS DE LA GESTION BUDGÉTAIRE DE 2012 65 -->
 
 S’agissant des dépenses, l’exercice 2012 a vu un réel effort de maîtrise des dépenses du budget de l’État, dans le périmètre de la  norme « 0 valeur », dont le plafond a été réduit de 2,4 Md€, en LFI puis en LFR, par rapport aux engagements du budget triennal. Les dépenses constatées en fin d’exercice ont ainsi été inférieures de 1,5 Md€ à la prévision de la LFI. A cette économie s’ajoute celle constatée sur les charges de la dette (-2,5 Md€ par rapport à la LFI). Mais l’exercice 2012 a aussi vu les dépenses de soutien à la zone euro se maintenir à leur niveau de 2011, soit 2,5 Md€ de plus que dans la LFI, et l’État a dû intervenir pour recapitaliser la banque Dexia à hauteur de 2,6 Md€. Au total, les écarts à la LFI sur les dépenses du budget général et le solde des comptes spéciaux se compensent.
 
@@ -1438,7 +1393,6 @@ Par rapport à la prévision de la loi de finances initiale, ce montant est en r
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 ## I - Les recettes fiscales
 
@@ -1471,7 +1425,6 @@ Les commentaires qui suivent portent sur les recettes fiscales nettes telles qu�
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: LES RÉSULTATS DE LA GESTION BUDGÉTAIRE DE 2012 69 -->
 
 ### A - Des recettes fiscales en progression en 2012 mais
 
@@ -1532,7 +1485,6 @@ Trois facteurs expliquent l’évolution des recettes fiscales nettes : leur év
 [^47]: 47 Après déduction en 2010 de 16,6 Md€ d’impôts locaux transitoirement affectés à l’État (réforme de la taxe professionnelle). 48 Les recettes fiscales nettes sont égales aux recettes fiscales brutes diminuées des remboursements et dégrèvements.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 #### 1 - Une évolution spontanée faible
 
@@ -1551,7 +1503,6 @@ Au regard des années précédentes, la composition de la croissance des recette
 [^49]: 49 L’élasticité des recettes fiscales est définie par le rapport de leur taux de croissance spontanée (à législation constante) au taux de croissance du PIB. 50 Dont 0,2 Md€ de mesures de périmètre. 51 Après déduction de 16,6 Md€ d’impôts locaux affectés transitoirement à l’État en 2010. 52 Les mesures nouvelles de l’année ont un impact négatif, compensé par des mesures de périmètre dont l’effet est positif.
 
 <!-- p. 71 -->
-<!-- entete-page: LES RÉSULTATS DE LA GESTION BUDGÉTAIRE DE 2012 71 -->
 
 ### B - Un rendement inférieur de 6,5 Md€ à la prévision
 
@@ -1578,7 +1529,6 @@ Le schéma prévu en PLF reposait sur une évolution spontanée des recettes de 
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 Les mesures votées antérieurement au PLF 2012 (jusqu’à la 2ème LFR pour 2011) devaient accroître les recettes de 4,9 Md€ sur l’exercice 2012. Il s’agissait :
 
@@ -1599,7 +1549,6 @@ Au cours du débat budgétaire de l’automne 2011, l’hypothèse de croissance
 [^53]: 53 Les principales mesures, qui concernaient l’impôt sur le revenu, étaient : la réduction des aides à l’investissement dans des équipements photovoltaïques (+ 0,7 Md€) ; l’abrogation du crédit d'impôt en faveur des intérêts d'emprunt pour l'acquisition ou la construction de l'habitation principale (+ 0,5 Md€) ; la modification des modalités d’imposition à l’IR des foyers fiscaux changeant de situation matrimoniale en cours d’année (+ 0,5 Md€).
 
 <!-- p. 73 -->
-<!-- entete-page: LES RÉSULTATS DE LA GESTION BUDGÉTAIRE DE 2012 73 -->
 
 <!-- tableau id=p073-t191 pages=73 -->
 - **Titre** : Prévisions des recettes fiscales nettes 2012 en PLF et en LFI (Md€)
@@ -1633,7 +1582,6 @@ En 2012, les lois de finances rectificatives ont à nouveau révisé deux fois �
 [^54]: 54 La LFR 4 supprimait également la taxe sur les hôtels de luxe (prévue par LFR 2 2011) pour ne pas s’ajouter à la hausse de TVA (- 0,1 Md€).
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 a) La première loi de finances rectificative du 14 mars 2012
 
@@ -1658,7 +1606,6 @@ La correction des prévisions précédentes concernait principalement l’impôt
 -la prévision de TVA a été abaissée de 1,4 Md€, dont 1 Md€ lié à une surestimation initiale de la base de TVA 2011 et 0,4 Md€ lié à la baisse de la croissance ;
 
 <!-- p. 75 -->
-<!-- entete-page: LES RÉSULTATS DE LA GESTION BUDGÉTAIRE DE 2012 75 -->
 
 -les corrections apportées aux dépenses relatives aux contentieux ont diminué de 1 Md€ les recettes nettes55.
 
@@ -1687,7 +1634,6 @@ La prévision de recettes fiscales nettes a été à nouveau revue à la baisse 
 [^55]: 55 Alors que la 1ère LFR prévoyait une dépense de 0,9 Md€ au titre du contentieux « précompte », il est apparu que cette dépense ne serait pas réalisée avant 2013 ; en sens inverse, il est apparu nécessaire de 1,5 Md€, au titre du contentieux relatif au régime de retenue à la source sur les dividendes de sociétés françaises versés aux OPCVM étrangers, déclaré incompatible avec le droit européen par la Cour de justice de l’Union européenne ; par ailleurs, une dépense de 0,4 Md€ a été ajoutée au titre du remboursement des amendes infligées à dix banques françaises en 2010 par l’Autorité de la concurrence pour entente sur la tarification des chèques, la Cour d’appel de Paris ayant prononcé l’annulation de ces amendes en février 2012.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 -en sens inverse, une révision à la hausse du rendement de divers impôts, compte tenu des recouvrements constatés (+ 0,5 Md€) : droits de donation et autres impôts directs par voie d’émission de rôle notamment.
 
@@ -1721,7 +1667,6 @@ Comme le montre le tableau ci-dessous, la baisse de 6,5 Md€ par rapport à la 
 De même, le rendement des mesures antérieures à la LFI a été moins élevé qu’attendu, de 2,7 Md€ au lieu de 4,9 Md€ (- 2,2 Md€). Les mesures intégrées à la LFI et celles qui ont été prises en cours d’exercice ont permis d’augmenter les recettes de 11,1 Md€.
 
 <!-- p. 77 -->
-<!-- entete-page: LES RÉSULTATS DE LA GESTION BUDGÉTAIRE DE 2012 77 -->
 
 a) Un moindre rendement des mesures antérieures qui se concentre
 
@@ -1744,7 +1689,6 @@ Les mesures antérieures à la LFI 2012 devaient avoir un effet positif sur 2012
 [^56]: 56 L’absence de dépense pour le contentieux précompte en 2011 a en revanche contribué pour 0,9 Md€ à l’amélioration de 1,5 Md€ de l’exécution 2011 par rapport à la prévision retenue en LFI 2012 ; 57 Après un gain de 150 M€ en 2011.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 En revanche, le rendement des mesures prises en LFI et en LFR est très proche de la prévision :
 
@@ -1761,7 +1705,6 @@ Depuis 2004, et à l’exception de l’année 2009 de décroissance du PIB, l�
 [^58]: 58 INSEE – Les comptes de la Nation – mai 2013. 59 PLF 2013 - Rapport économique, social et financier - Tome 1.
 
 <!-- p. 79 -->
-<!-- entete-page: LES RÉSULTATS DE LA GESTION BUDGÉTAIRE DE 2012 79 -->
 
 C’est pour la TVA que la perte de croissance spontanée est la plus forte, ce qui soulève des interrogations. En effet, l’évolution spontanée de la TVA a été de - 1,2 % en comptabilité budgétaire (encaissements) pour l’État et nulle en comptabilité nationale (droits constatés) pour l’ensemble des administrations publiques (y compris la part affectée aux régimes sociaux). Elle est à ce stade difficile à comprendre, en regard de la croissance du PIB en valeur de 1,5 % et surtout de la progression des emplois taxables à la TVA, à savoir la consommation des ménages (pour environ 60 %) et leur investissement logement (pour environ 20 %). La consommation et l’investissement logement60 des ménages ont en effet augmenté respectivement de 1,4 % et 2,1 %61.
 
@@ -1778,7 +1721,6 @@ Mais ces éléments n’expliquent qu’environ la moitié de la perte de recett
 [^60]: 60 Formation brute de capital fixe (FCBF) dans les comptes nationaux. 61 INSEE – note de conjoncture – mars 2013.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 Plus généralement, l’exécution 2012 appelle une réflexion sur le suivi et les prévisions de recettes. En effet, l’écart entre la prévision de TVA de la dernière loi de finances rectificative, votée au mois de décembre, et les recettes constatées est très important, 3,5 Md€ ; pourtant, les informations mensuelles sur les encaissements de TVA des dix premiers mois de l’année donnaient à penser que le rendement de la TVA ne pourrait atteindre la prévision de la LFR362. Cette situation soulève des interrogations sur les conditions dans lesquelles elle a été arrêtée, et en particulier si elle a correctement pris en compte toutes les informations disponibles.
 
@@ -1797,7 +1739,6 @@ Avec 14,1 Md€ (y compris 1,1 Md€ de recettes pour ordre provenant des loyers
 [^62]: 62 A la fin du mois d’octobre 2012, les encaissements nets de TVA étaient identiques à ceux de l’année 2011, alors que la 3ème LFR prévoyait pour l’année 2012 une progression de la TVA de 3,7 % par rapport à 2011.
 
 <!-- p. 81 -->
-<!-- entete-page: LES RÉSULTATS DE LA GESTION BUDGÉTAIRE DE 2012 81 -->
 
 De leur côté, les recettes provenant des fonds de concours et attributions de produits se sont élevées à 3,5 Md€ en 2012 contre 3,8 Md€ en 2011. Elles ont été un peu supérieures à la prévision de la LFI (+ 157 M€).
 
@@ -1820,7 +1761,6 @@ L’exercice 2012 a amplifié cette tendance à la baisse. Ce sont principalemen
 Le produit des dividendes versés par des entreprises non financières a été de 3,2 Md€ en 2012, soit 1,3 Md€ de moins que ce qui était prévu en LFI (4,5 Md€), ainsi que le montre le tableau ci-après :
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 <!-- tableau id=p082-t191 pages=82 -->
 - **Titre** : Recettes issues des entreprises non financières (M€)
@@ -1854,7 +1794,6 @@ Les actionnaires avaient la possibilité de percevoir le dividende sous forme de
 [^63]: 63 77 % des actionnaires ont choisi cette option. 64 Le nombre de titres versés a été calculé en fonction d’une valeur du titre « décotée » (90% de la moyenne des cours d'ouverture des vingt séances de bourse précédant le CA qui a approuvé l'opération).
 
 <!-- p. 83 -->
-<!-- entete-page: LES RÉSULTATS DE LA GESTION BUDGÉTAIRE DE 2012 83 -->
 
 En comptabilité nationale, les dividendes versés sous forme d’action sont comptés comme des produits de l’État : l’accroissement des participations de l’État à due concurrence de la perte de recettes non fiscales assure donc la  neutralité de cette opération sur le solde de l’État. En revanche, en comptabilité budgétaire, seuls les versements en numéraire constituent une recette (car donnant lieu à encaissement). Si une telle opération ménage la trésorerie de l’entreprise, tel n’est donc pas le cas pour le budget de l’État, déjà affecté par de moindres recettes fiscales65. Par ailleurs, sur le plan patrimonial, l’opération s’est révélée négative au 31 décembre 201266.
 
@@ -1880,7 +1819,6 @@ Dans le détail, les trois composantes du versement de la Caisse des dépôts et
 [^65]: 65 La Cour avait déjà critiqué une telle pratique, dans le RRGB pour 2009. 66 Le cours de l’action s’établissait à 16,43 € le 24 mai 2012 et à 15,57 € le 31 décembre 2012. Il était remonté à 16,30 € le 30 avril 2013.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 La fraction du résultat net versée à l’État (dividende) a été le plus affecté par ce recul (- 437 M€ en-deçà de la prévision faite en LFI). Conformément aux règles de répartition du bénéfice en vigueur depuis 2011, 50 % du résultat net consolidé (plafonné à 75 % du résultat social) a été distribué à l’État.
 
@@ -1899,7 +1837,6 @@ Ces revenus supplémentaires traduisent toutefois aussi une exposition accrue au
 L’exercice 2012 a d’autre part été caractérisé par le reversement à la Grèce des revenus perçus par les banques centrales nationales sur les titres grecs qu’elles détiennent pour compte propre. Cette décision prise par l’Eurogroupe en février 2012 a conduit la Banque de France à verser au CAS Participation de la France au désendettement de la Grèce, créé à cet effet, une contribution spéciale de 198,7 M€ (supra, L’impact sur le solde budgétaire des mécanismes d’assistance financière dans le cadre de la zone euro). Cette somme a réduit la fraction du résultat à répartir versée à l’État67. La forte progression du résultat de la Banque de France explique que, en dépit de cela, le dividende à l’État (877 M€) a été un peu supérieur au montant prévu en LFI (850 M€).
 
 <!-- p. 85 -->
-<!-- entete-page: LES RÉSULTATS DE LA GESTION BUDGÉTAIRE DE 2012 85 -->
 
 ### B - Des recettes en partie non pérennes
 
@@ -1918,7 +1855,6 @@ Enfin, diverses plus-values de recettes sont à signaler, mais qui sont d’un c
 [^67]: 67 Il est distribué à l’État à hauteur de 75 %, le reste demeurant à la Banque de France.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 ### C - Des fonds de concours et des attributions de
 
@@ -1941,7 +1877,6 @@ Depuis 2010, la Cour a développé, dans ses rapports publics consacrés aux fin
 [^68]: 68 L’écart, en 2011, était de près de 20 % au-delà de la prévision faite en LFI.
 
 <!-- p. 87 -->
-<!-- entete-page: LES RÉSULTATS DE LA GESTION BUDGÉTAIRE DE 2012 87 -->
 
 Dès lors, bien que le Gouvernement ait fixé, puis renouvelé, un objectif de stabilité en valeur du montant des dépenses fiscales, il s’avère particulièrement délicat de constater exercice après exercice, ou sur moyenne période, si un tel objectif a été atteint ou non. En conséquence, la Cour propose une approche complémentaire centrée sur l’inclusion des dépenses fiscales dans la démarche de performance.
 
@@ -1958,7 +1893,6 @@ L'article 9 de la loi de programmation pour 2011-2014 prévoyait pour sa part un
 En complément de cet article, la Stratégie des finances publiques publiée dans le rapport annexé au projet de loi de programmation des finances publiques pour les années 2011-2014 (LPFP) prévoyait un effort de réduction de 10 Md€ en 2011, puis de 3 Md€ par an, du montant des dépenses fiscales et niches sociales. La Cour avait estimé que cet effort devait être complété par un objectif de réduction spécifique des dépenses fiscales seules69.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 #### 2 - Le plafond en valeur fixé par la loi de programmation 2012-2017
 
@@ -1973,7 +1907,6 @@ Ainsi, cette succession de stratégies pluriannuelles reposant, en matière de d
 [^70]: 70 Les notes d’analyse de l’exécution budgétaire fournissent, mission par mission, des pistes pour remettre en cohérence les dépenses fiscales et les objectifs de leurs programmes de rattachement. Le cas échéant, certaines notes recommandent la suppression de certaines dépenses fiscales. Ainsi, pour la mission Travail et emploi, la Cour s’interroge notamment sur les raisons qui ont conduit à maintenir : l’exonération bénéficiant aux salaires des apprentis (305 M€ en 2013) et l’exonération attachée aux indemnités de rupture conventionnelle (250 M€ en 2013).
 
 <!-- p. 89 -->
-<!-- entete-page: LES RÉSULTATS DE LA GESTION BUDGÉTAIRE DE 2012 89 -->
 
 ### B - L’objectif de stabilité du montant des dépenses
 
@@ -2024,7 +1957,6 @@ PLF2011
 Millésime du montant des dépenses fiscales
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 Ainsi, le montant des dépenses fiscales en 2011 a été relevé de 10 % entre l'estimation du projet de loi de finances initiale et celui pour 2013, dont 7 % de réévaluation entre 2012 et 2013. De même, le montant des dépenses fiscales en 2012 a déjà été majoré de 7,6 % entre le projet de loi de finances initiale et celui pour 2013. L'expérience des dernières années fait craindre une nouvelle réévaluation dans le cadre du projet de loi de finances pour 2014.
 
@@ -2054,7 +1986,6 @@ Ces observations conduisent la Cour à renouveler sa recommandation qu’un effo
 En neutralisant les changements de méthode de chiffrage et après retraitement, les dépenses fiscales en 2011 se seraient élevées à
 
 <!-- p. 91 -->
-<!-- entete-page: LES RÉSULTATS DE LA GESTION BUDGÉTAIRE DE 2012 91 -->
 
 73,2 Md€71, en augmentation de 6 % par rapport à 2010. Cependant, ce constat doit être regardé avec la même prudence que celui formulé en 2012.
 
@@ -2067,7 +1998,6 @@ Toutefois, il convient de tenir compte de la croissance spontanée des dépenses
 [^71]: 71 Jusqu'en 2012, la Cour opérait deux retraitements du montant des dépenses fiscales. Le premier concernait l'exonération de taxe sur les conventions d’assurance (TCA) pour certains contrats d'assurance complémentaire, qui avait été déclassée au motif que la TCA avait été transférée aux collectivités locales. Supprimée en 2012, cette exonération a été réintégrée par la Cour pour 1,1 Md€ dans le chiffrage de 2011. Le second retraitement concernait l'impact du plan de relance sur l'exigibilité du crédit d’impôt en faveur de la recherche (CIR). L'accélération de celle-ci aurait entraîné une anticipation sur 2010 de dépenses de CIR de 2011 et 2012. Cependant, l'évolution de la dépense de CIR mise en évidence dans l'analyse de l'exécution budgétaire de la mission Recherche et enseignement supérieur pour 2012 ainsi que le rapport sur les prélèvements obligatoires annexé au PLF 2013, montrent que cette anticipation ne s'est pas concrétisée. Il est donc plus rigoureux de ne plus tenir compte de ce retraitement pour les millésimes 2010 et postérieurs. 72 Sous le bénéfice d'une marge d'erreur estimée à plus ou moins 1 % sur la période.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 70,8 Md€, soit une quasi stabilité, sous les réserves évoquées précédemment concernant les chiffrages.
 
@@ -2088,7 +2018,6 @@ Cette démarche amorce la mise en œuvre des recommandations que la Cour avait f
 [^73]: 73 23 avril 2010 - Circulaire 1BLF-10-3055 relative au budget pluriannuel 2011-2013 - conférences de budgétisation. 74 30 mai 2012 - Circulaire 1BLF-12-3121 (NOR : BUDB1224472C) relative au budget pluriannuel 2013-2015 - conférences de budgétisation. 75 - Etablir un lien systématique entre les propositions de modification des dispositifs fiscaux dérogatoires et les objectifs et indicateurs de performance des programmes auxquels ils sont rattachés ; - Améliorer l’évaluation de l’efficacité et du coût des dépenses fiscales en y associant davantage les responsables de programme.
 
 <!-- p. 93 -->
-<!-- entete-page: LES RÉSULTATS DE LA GESTION BUDGÉTAIRE DE 2012 93 -->
 
 #### 2 - L'évaluation des dépenses très anciennes et des nombreuses dépenses de faible ampleur
 
@@ -2099,7 +2028,6 @@ Dans sa note d’analyse de l’exécution budgétaire de la mission Média en 2
 [^76]: 76 En 2012, le nombre de bénéficiaires de 261 dépenses fiscales, représentant 18,8 Md€, était inconnu. 77 Par exemple : « dépenses fiscales rattachées à titre principal au programme N mais ne participant à aucun de ses objectifs de performance ».
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 -le taux réduit de la taxe sur la publicité diffusée par les chaînes de télévision applicable aux services de télévision autres que ceux diffusés par voie hertzienne terrestre en mode analogique ;
 
@@ -2110,7 +2038,6 @@ De plus, le chiffrage des dépenses fiscales publié dans les annexes des projet
 Enfin, la Cour relève que 193 dépenses fiscales, dont le montant cumulé est estimé à 36,6 Md€, ont été créées avant 1993. Quarante-cinq d'entre elles, représentant un montant de 7,2 Md€, ont été instaurées sous une précédente République. Le statut de ces dépenses fiscales anciennes mérite un examen de la part de la direction de la législation fiscale. En effet, dans plusieurs cas de figure, il pourrait être argumenté que ces régimes dérogatoires sont en réalité devenus, avec le temps, la norme réelle d'imposition, ce qui justifierait un déclassement. A contrario, lorsque leur caractère strictement dérogatoire demeure par rapport au droit commun, leur ancienneté pose la question de leur obsolescence potentielle au regard d'objectifs qui ont pu être poursuivis avant 1958 mais ne sont pas nécessairement demeurés pertinents.
 
 <!-- p. 95 -->
-<!-- entete-page: LES RÉSULTATS DE LA GESTION BUDGÉTAIRE DE 2012 95 -->
 
 ##### __________ CONCLUSION ET RECOMMANDATION _________
 
@@ -2141,7 +2068,6 @@ La dépense réalisée en 2012 sera examinée à trois niveaux :
 -la programmation des crédits et le pilotage budgétaire en cours d’année, via notamment la mise en réserve.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 ## I - Une progression modérée des dépenses de l’État
 
@@ -2175,7 +2101,6 @@ Le tableau ci-dessous présente les dépenses nettes du budget général ainsi q
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: LES RÉSULTATS DE LA GESTION BUDGÉTAIRE DE 2012 99 -->
 
 Sur un périmètre incluant les dépenses nettes du budget général et les dépenses en faveur du soutien à la zone euro, la dépense augmente faiblement entre 2011 et 2012 (+ 1,5 Md€, soit + 0,5 %). Cette évolution résulte de mouvements contraires :
 
@@ -2204,7 +2129,6 @@ Le principal facteur de variation se concentre sur les comptes d’affectation s
 [^78]: 78 Sur ces 2,9 Md€, 0,4 Md€ sont imputables aux dépenses sur fonds de concours. 79 Elles s’élevaient en 2011 à 6,9 Md€ sur le compte de concours financiers Prêt à des États étrangers et à 6,7 Md€ en 2012 (6,5 Md€ sur le budget général au titre du MES, 0,2 Md€ sur le CAS Participation de la France au désendettement à la Grèce).
 
 <!-- p. 100 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 <!-- tableau id=p100-t191 pages=100 -->
 - **Titre** : Evolution de la dépense sur l’agrégat élargi
@@ -2233,7 +2157,6 @@ La hausse des dépenses sur cet agrégat élargi a été de 1,2 %. Elle résulte
 [^80]: 80 Les autres variations résultent notamment d’une modification du périmètre des CAS avec la création, en 2012, du CAS Aides à l'acquisition de véhicules propres qui prend la suite du compte de concours financiers Avances au fonds d'aide à l'acquisition de véhicules propres, ce qui a majoré la dépense des CAS de 0,2 Md€. 81 Entre 2007 et 2012, les dépenses du CAS participations financières de l’État ont été en moyenne de 2,3 Md€ par an (si l’on neutralise les investissements d’avenir en 2010, Dexia et le Mécanisme européen de stabilité en 2012). Cette moyenne recouvre cependant de fortes variations : 4 Md€ en 2007, 1,8 Md€ en 2008 et 2009, 2,4 Md€ en 2010, 0,7 Md€ en 2011, et 1,1 Md€ en 2012.
 
 <!-- p. 101 -->
-<!-- entete-page: LES RÉSULTATS DE LA GESTION BUDGÉTAIRE DE 2012 101 -->
 
 #### 2 - Une maîtrise de la dépense qui demeure fragile
 
@@ -2258,7 +2181,6 @@ L’analyse du respect des normes de dépenses suppose d’examiner les moyens m
 L’introduction, en 2011, de la norme « 0 valeur » interdit désormais d’utiliser les marges éventuelles offertes par des économies sur les charges d’intérêt de la dette pour augmenter les autres dépenses.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 COUR DES COMPTES -->
 
 La loi de programmation des finances publiques (LPFP) pour les années
 
@@ -2281,7 +2203,6 @@ Le plafond des normes a été abaissé en deux temps, de 2,4 Md€ :
 [^82]: 82 Hors prélèvements spécifiques de compensation de la réforme de la fiscalité directe locale.
 
 <!-- p. 103 -->
-<!-- entete-page: LES RÉSULTATS DE LA GESTION BUDGÉTAIRE DE 2012 103 -->
 
 <!-- tableau id=p103-t191 pages=103 -->
 - **Titre** : Évolution de l’objectif de dépense sur le périmètre des normes
@@ -2312,7 +2233,6 @@ En l’occurrence, la dotation en capital du MES peut difficilement être regard
 Par ailleurs, si ces dépenses représentent un aléa négatif, il est juste de mentionner que l’exercice 2012 a été marqué également par des aléas positifs, qui ont eu pour effet d’alléger ou de ne pas accroître les charges pesant sur le budget : ainsi, la charge de la dette s’est révélée inférieure de 2,5 Md€ à la prévision de la LFI, les contentieux fiscaux sur le précompte mobilier et OPCVM se sont traduits par une dépense très inférieure (16 M€) à ce qui était anticipé dans les deux premières LFR. La reprise du mécanisme de prêt à la Grèce par le FESF a contribué à améliorer le solde des comptes de concours financiers de 4,4 Md€.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 COUR DES COMPTES -->
 
 C’est, en définitive, l’impossibilité de dégager des marges de manœuvre suffisantes sur le budget général pour absorber un surcroît de dépense de 9,1 Md€, qui explique son exclusion du champ des normes. Si cette pratique, visant à exclure des dépenses réputées imprévisibles et constituant une masse budgétaire significative, se répétait dans les années à venir, elle aboutirait à rendre inopérantes les normes : la dépense sur le champ de la norme « 0 valeur » serait tenue, mais la dépense totale continuerait à progresser.
 
@@ -2339,7 +2259,6 @@ Sur le périmètre « 0 valeur », l’exécution s’est élevée à 273,6 Md�
 Sur le périmètre « 0 volume », la dépense a été sensiblement inférieure au plafond (- 2,5 Md€), grâce au respect de la norme « 0 valeur », à une contribution au CAS Pensions en ligne avec la prévision et à l’économie de 2,5 Md€ constatée sur la charge de la dette.
 
 <!-- p. 105 -->
-<!-- entete-page: LES RÉSULTATS DE LA GESTION BUDGÉTAIRE DE 2012 105 -->
 
 #### 3 - Des facteurs ayant facilité le respect des normes
 
@@ -2366,7 +2285,6 @@ Les rétablissements de crédits ne consistent pas en une ouverture de crédits 
 [^83]: 83 Le financement via le CAS n’est pas abordé ici car il est sans impact sur la norme de dépenses.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 COUR DES COMPTES -->
 
 Les rétablissements de crédits se sont élevés sur le budget général à 320 M€, minorant d’autant la dépense et dégageant des marges pour de nouvelles dépenses.
 
@@ -2391,7 +2309,6 @@ Dans la présentation de l'administration, sur ces 170 M€, 150 M€ s’impute
 [^84]: 84 Ces dépenses ont contribué au financement du « Plan automobile » (cf. chapitre sur la régularité).
 
 <!-- p. 107 -->
-<!-- entete-page: LES RÉSULTATS DE LA GESTION BUDGÉTAIRE DE 2012 107 -->
 
 Si l’on cumule l’impact des rétablissements de crédits sur le budget général (320 M€ auxquels il faut retirer les 20 M€ dépensés et pris en compte dans le périmètre de la norme) et la comptabilisation faite hors norme des 150 M€ par la direction du budget, il apparaît que la dépense sur le champ des normes a été allégée de 450 M€ en 2012.
 
@@ -2410,7 +2327,6 @@ Si l’on réintègre ce montant de 650 M€ sur le périmètre de la norme, cel
 [^85]: 85 Soit : 300 M€ de rétablissements de crédits, 150 M€ de crédits comptés hors norme et environ 200 M€ basculés du budget général au CAS Gestion et valorisation des ressources tirées de l'utilisation du spectre hertzien. 86 Dans la présentation faite par le ministère du budget, les dépenses de 2012 se sont en effet exécutées en-deçà de l’objectif renforcé, à – 0,1 Md€ (cf. supra le tableau relatif à « l’exécution sur le périmètre des normes de dépenses »). La réintroduction de 650 M€ dans le périmètre de la norme conduit donc à constater une exécution supérieure de 0,6 Md€ à la norme.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 COUR DES COMPTES -->
 
 En revanche, l’exécution 2012 se situe au-dessous des normes fixées avant le durcissement de la LFR. Ce résultat témoigne de l’effort accompli en termes de maîtrise de la dépense au cours de la gestion 2012.
 
@@ -2429,7 +2345,6 @@ Les comptes de concours financiers répondent à une logique d’équilibre puis
 [^87]: 87 L’impossibilité de piloter en cours de gestion les remboursements et dégrèvements liés à des politiques publiques (prime pour l’emploi, restitution de crédits d’impôts, créances du crédit d’impôt recherche) rend irréaliste leur intégration dans le champ des normes, même si elle se justifierait en théorie. Les décaissements des opérateurs effectués au titre des investissements d’avenir n’ont pas, de leur côté, vocation à être pris en compte dans la norme de dépenses car ces dépenses ne sont plus désormais pilotées par l’État. Il est néanmoins utile, à titre d’information, de les réintégrer aux dépenses d’investissement pour avoir une vision consolidée de ces dernières (cf. deuxième partie, chapitre 4 consacré aux dépenses d’investissement). 88 L’article 21 de la LOLF dispose que les CAS « retracent (…) des opérations budgétaires financées au moyen de recettes particulières qui sont, par nature, en relation directe avec les dépenses concernées (…). En cours d’année, le total des dépenses engagées ou ordonnancées (…) ne peut excéder le total des recettes constatées ».
 
 <!-- p. 109 -->
-<!-- entete-page: LES RÉSULTATS DE LA GESTION BUDGÉTAIRE DE 2012 109 -->
 
 Cependant, certains crédits sont inscrits sur les CAS pour des raisons d’opportunité alors qu’ils pourraient tout aussi bien l’être sur le budget général. Ce constat a déjà été fait pour le CAS Spectre hertzien, mais il vaut également pour le CAS Gestion du patrimoine immobilier de l’État, du moins en ce qui concerne certaines de ses dépenses ne répondant pas à son objet et qui devraient être inscrites sur le budget général (infra, chapitre Régularité).
 
@@ -2442,7 +2357,6 @@ Ce déficit correspond à un allègement de la charge pesant sur la norme « 0 v
 Le tableau ci-après intègre au plafond de dépenses sur la norme « 0 valeur » ainsi élargie, la totalité des dépenses du CAS Gestion et valorisation des ressources tirées de l'utilisation du spectre hertzien, la variation du solde du CAS Pensions, ainsi que les rétablissements de crédits. Les données disponibles pour le CAS Gestion immobilière ne permettent pas d’y comptabiliser la fraction des dépenses effectuées sur ce CAS qui relèvent normalement du budget général.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 COUR DES COMPTES -->
 
 <!-- tableau id=p110-t191 pages=110 -->
 - **Titre** : Impact sur la norme de l’élargissement proposé par la Cour
@@ -2472,7 +2386,6 @@ La budgétisation initiale, comme les années précédentes, a été marquée pa
 Sans relever à proprement parler de sous-budgétisations, le calibrage des crédits d’autres dispositifs se révèle délicat, compte tenu des paramètres multiples à prendre en compte (contribution au Fonds d’aide national au logement au titre des aides au logement, aide médicale d’État, 89 L’impact de l’introduction du Spectre hertzien dans le champ de la norme est déterminé comme suit : 850 M€ de dépenses étaient prévus en LFI 2011 (base à partir de laquelle se calcule la norme). L’exécution 2012 a été de 1 100 M€, soit + 250 M€ par rapport à la LFI 2011.
 
 <!-- p. 111 -->
-<!-- entete-page: LES RÉSULTATS DE LA GESTION BUDGÉTAIRE DE 2012 111 -->
 
 allocation adultes handicapés). Le « rabot » appliqué aux crédits de certaines missions (Ville et logement ; Solidarité, insertion et égalité des chances) a en outre fragilisé la programmation. Les tensions relevées sur ces dispositifs ne témoignent néanmoins pas d’une insincérité ou d’erreurs de budgétisation : c’est la raison pour laquelle les développements qui suivent ne concernent pas ces dispositifs.
 
@@ -2502,7 +2415,6 @@ L’exercice 2012 a été marqué par le retrait d’Afghanistan, dont le calend
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 COUR DES COMPTES -->
 
 Ces éléments ne sauraient faire oublier que, comme en 2011, la LFI pour 2012 a doté les OPEX de 630 M€, dont 310 M€ pour le titre 2. Or, en-dehors d’opérations imprévues de grande ampleur (comme l’intervention en Libye en 2011, chiffrée à 370 M€), ces dépenses atteignent 800 à 900 M€ par an depuis 2008. Les crédits prévus en LFI pour 2012 laissaient donc entrevoir leur insuffisance dès le début de l’exercice.
 
@@ -2523,7 +2435,6 @@ Ainsi, dès le début de la gestion, la prévision de dépenses de titre 2 sur l
 [^90]: 90 La prévision qui sous-tendait la budgétisation initiale était de 592 429 boursiers, effectif qui s’est révélé en fait bien supérieur, avec 634 758 boursiers en fin d’année. Il est à noter que le nombre de boursiers était déjà de 592 000 à la fin de l’année 2010. 91 Les ouvertures brutes ont été de 27,6 M€. Elles ont été gagées partiellement par des annulations en titre 2 sur la mission Justice à hauteur de 11,2 M€.
 
 <!-- p. 113 -->
-<!-- entete-page: LES RÉSULTATS DE LA GESTION BUDGÉTAIRE DE 2012 113 -->
 
 Quant aux frais de justice, leur sous-budgétisation avait été déjà été signalée par la Cour dans le précédent RRGB. La LFI pour 2012 a ouvert 470 M€ de crédits sur ce poste, alors même que l’exécution 2011 s’était élevée à 537 M€.
 
@@ -2553,7 +2464,6 @@ Des écarts significatifs perdurent donc entre la LFI et l’exécution pour ces
 Les ouvertures de crédits ont été moindres qu’en 2011 puisqu’elles se sont élevées à 89,07 M€ en AE et 83,01 M€ en CP (contre 156 M€ en AE et 147 M€ en CP en 2011). Il n’en demeure pas moins que les hypothèses de budgétisation sur lesquelles reposait la LFI paraissaient d’emblée peu réalistes, comme signalé dans le RRGB de l’an passé. En particulier, la LFI pour 2012 prévoyait un nombre de bénéficiaires de l’ATA de 21 565 en moyenne mensuelle, alors même qu’il était déjà de plus de 28 000 en 2010. Les délais de traitement par l’office français de protection des réfugiés apatrides (OFPRA) et la caisse nationale du droit d’asile (CNDA) des demandes d’asile ont certes été réduits entre 2011 et
 
 <!-- p. 114 -->
-<!-- entete-page: 114 COUR DES COMPTES -->
 
 2012, passant en moyenne de 17 à 16 mois, mais insuffisamment pour diminuer de façon significative le coût budgétaire du dispositif.
 
@@ -2568,7 +2478,6 @@ On ne saurait donc au total parler d’amélioration dans la budgétisation des 
 [^92]: 92 Sur cette mission, les ouvertures se sont élevées à 115,9 M€ en 2010, 64,9 M€ en 2011 et 12,6 M€ en 2012. 93 Cour des comptes, Rapport public thématique : Police et gendarmerie nationales : dépenses de rémunération et temps de travail. La documentation française, mars 2013, disponible sur www.ccomptes.fr.
 
 <!-- p. 115 -->
-<!-- entete-page: LES RÉSULTATS DE LA GESTION BUDGÉTAIRE DE 2012 115 -->
 
 C’est toutefois la mission Défense qui concentre en 2012 l’attention en ce qui concerne les dépenses de personnel.
 
@@ -2589,7 +2498,6 @@ Il est en revanche probable que l’impact du « glissement-vieillesse-technicit
 Les leviers utilisés pour maîtriser la dépense ont été nombreux : réserve de précaution, mise en œuvre du mécanisme d’« auto- assurance »94, mobilisation des ressources de divers opérateurs. Efficaces, ces mesures sont cependant parfois conjoncturelles et il est peu probable qu’elles puissent toutes être renouvelées lors des prochains exercices. Les développements suivants esquissent une typologie de ces instruments, dont les effets peuvent être classés du moins au plus pérenne.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 COUR DES COMPTES -->
 
 #### 1 - Les opérations reportées
 
@@ -2606,7 +2514,6 @@ Aux reports de crédits aisément identifiables s’ajoute le décalage d’opé
 [^94]: 94 Les priorités nouvelles d’une mission sont gérées dans la limite du plafond de ses crédits, par redéploiement ou économies, prioritairement effectués au sein du programme qui les supporte.
 
 <!-- p. 117 -->
-<!-- entete-page: LES RÉSULTATS DE LA GESTION BUDGÉTAIRE DE 2012 117 -->
 
 Quelques exemples de reports de charges avérés ou potentiels
 
@@ -2623,7 +2530,6 @@ Le programme 145 – Épargne (mission Engagements financiers) qui supporte les 
 [^95]: 95 Cette dette, qui s’élèverait à 55,8 M€, contestée par l’État, est en cours d’expertise.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 COUR DES COMPTES -->
 
 Les autres reports de charges identifiés sont de moindre importance et ne paraissent pas représenter des montants supérieurs à ceux identifiés l’an passé dans les notes d’analyse de l’exécution budgétaire par mission.
 
@@ -2652,7 +2558,6 @@ Les ajustements effectués sur les disponibilités d’un certain nombre d’ét
 Dans certains cas, l’entité prend en charge la dépense, auparavant assumée par l’État. Il en va ainsi pour le fonds national des solidarités actives (FNSA) (voir encadré) ou pour le fonds paritaire de sécurisation des parcours professionnels qui, comme en 2011, a contribué au financement de différentes prestations de formation via Pôle Emploi, l’association nationale pour la formation professionnelle et l’agence de service de paiement.
 
 <!-- p. 119 -->
-<!-- entete-page: LES RÉSULTATS DE LA GESTION BUDGÉTAIRE DE 2012 119 -->
 
 La trésorerie du FNSA en 2012
 
@@ -2665,7 +2570,6 @@ Les moindres dépenses enregistrées sur la mission Solidarité, insertion et é
 Dans d’autres cas, la mobilisation des disponibilités des opérateurs prend la forme d’une diminution de la subvention. Comme les années précédentes, les crédits destinés à l’agence nationale de la recherche (ANR) ont ainsi été réduits afin de financer le dépassement enregistré sur les bourses étudiantes et contribuer à l’équilibre global du décret d’avance de fin d’année (- 3,5 M€ en AE et - 145 M€ en CP). Cette opération se justifie au regard de la trésorerie abondante dont bénéficie l’Agence (près de 700 M€ à fin 2012), comme cela avait été relevé par la Cour dans son rapport public annuel de 2012. Plus contestable est en revanche le financement d’une partie des bourses par le CNOUS, dont la subvention avait été réduite de 35 M€ en 2011 et dont seulement 18 M€ lui ont été reversés en 2012. Enfin, la subvention versée à l’Agence de financement des infrastructures de transport de France (AFITF) a été réduite de 130 M€ (1 030 M€ en LFI, 900 M€ finalement versés), contribuant de la sorte à creuser le résultat déficitaire de l’établissement public pour l’exercice 2012 (de 100 M€ après la deuxième décision modificative)96.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 COUR DES COMPTES -->
 
 Ces différentes mesures ne présentent pas un caractère nécessairement pérenne et ne pourront pas être reconduites en 2013.
 
@@ -2686,7 +2590,6 @@ L’application stricte de ces taux conduisait à une réserve théorique de 8,2
 [^96]: 96 L’AFITF avait toutefois bénéficié d’une recette exceptionnelle de 400 M€ en 2011 provenant de la mise en concession de l’autoroute Bordeaux-Bayonne.
 
 <!-- p. 121 -->
-<!-- entete-page: LES RÉSULTATS DE LA GESTION BUDGÉTAIRE DE 2012 121 -->
 
 <!-- tableau id=p121-t234 pages=121 -->
 - **Titre** : Mise en réserve des crédits
@@ -2716,7 +2619,6 @@ b) Des annulations nettement supérieures à leur niveau de 2011
 Les annulations de crédits les plus importantes ont eu lieu en mars 2012 et en fin d’année lors de la mise en place du schéma de fin de gestion (décret d’avance et collectif de décembre). Elles ont majoritairement été effectuées au sein de la réserve de précaution.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 COUR DES COMPTES -->
 
 Anticipant de moindres recettes, la 1ère LFR du 14 mars 2012 a annulé 1,2 Md€97 en AE et CP afin d’assurer l’objectif de déficit public de 4,5 % du PIB en 2012. Les missions les plus affectées ont été Défense (-321,6 M€ en AE et CP), Écologie et développement durable (-187,8 M€ en AE et CP) et Gestion des finances publiques et des ressources humaines (-110,4 M€ en AE et CP). Ces annulations de crédits ont pour la plupart été effectuées sur la réserve de précaution.
 
@@ -2741,7 +2643,6 @@ Le total des crédits de la réserve finalement annulés s’est élevé à 2,7 
 [^97]: 97 Le total des annulations réalisées par la 1ère LFR s’est élevé à 2,4 Md€ : outre les 1,2 Md€ déjà cités, ce montant correspond à une prévision de baisse de la charge de la dette (0,7 Md€), aux remboursements et dégrèvements (-0,3 Md€) et à une annulation sur la mission Recherche et enseignement supérieur afin de financer le déploiement de la BPI.
 
 <!-- p. 123 -->
-<!-- entete-page: LES RÉSULTATS DE LA GESTION BUDGÉTAIRE DE 2012 123 -->
 
 Si l’on compare la gestion de la réserve en 2012 à celle de 2011, il apparaît (tableau ci-dessus) que les annulations en LFR ou par décret d’avance représentent plus du double des sommes annulées en 2011.
 
@@ -2780,7 +2681,6 @@ L’augmentation initiale du taux de mise en réserve et l’ajustement continu 
 [^98]: 98 Hors remboursements et dégrèvements. 99 Le signe « - » correspond à une dégradation du solde ; le signe « + » à une amélioration.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 COUR DES COMPTES -->
 
 L’ensemble des mesures mises en œuvre par le Gouvernement a ainsi permis de constituer des gages suffisants pour financer les ouvertures supplémentaires de crédits effectués dans les LFR (hors MES et Dexia), ainsi que dans le décret d’avance, aussi bien en AE qu’en CP. Les ouvertures en AE et CP se sont en effet élevées à 3 476 M€ en AE et 2 395 M€ en CP, et les annulations à 3 479 M€ en AE et 2 469 M€ en CP (dans les deux LFR et le décret d’avance).
 
@@ -2799,7 +2699,6 @@ Comme l’an passé, les opérateurs du ministère de la culture ont dérogé à
 La seconde observation concerne la façon dont les responsables de programme répartissent le gel sur leurs crédits. Plusieurs exemples montrent que des crédits correspondant à des dépenses obligatoires sont mis en réserve (ainsi pour les crédits relatifs au contentieux du logement sur le programme 135 – Développement et amélioration de l’offre de logement ou pour ceux du programme 224 – Transmission des savoirs et démocratisation de la culture correspondant aux loyers budgétaires, simples dépenses « pour ordre » de surcroît100). Cette pratique est des plus critiquables car elle aboutit à minorer le taux effectif de la mise en réserve.
 
 <!-- p. 125 -->
-<!-- entete-page: LES RÉSULTATS DE LA GESTION BUDGÉTAIRE DE 2012 125 -->
 
 De manière plus générale, il arrive fréquemment que l’hypothèse d’un dégel total ou très large soit intégrée dès le stade de la programmation budgétaire initiale (PBI) par le responsable de programme (ainsi pour les programmes des missions Agriculture et Sécurité civile). C’est même parfois sous cette condition que le contrôleur budgétaire et comptable ministériel accorde un avis favorable (ainsi pour le programme 176 – Police nationale).
 
@@ -2814,7 +2713,6 @@ Une appréhension rigoureuse de la dépense suppose néanmoins d’élargir l’
 [^100]: 100 Les loyers budgétaires ne donnent en effet pas lieu à des décaissements. Leur intérêt est de matérialiser au niveau de chaque programme le coût de l’occupation immobilière pour l’administration.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 COUR DES COMPTES -->
 
 Par ailleurs, l’exercice 2012 a été caractérisé par la mise en place de normes renforcées de dépenses sur les champs « 0 valeur » et « 0 volume », à la suite d’annulations faites en LFI puis dans la première LFR, pour un total de 2,4 Md€. Cet objectif a été atteint. Tout en relevant l’effort accompli, la Cour note cependant que la tenue de la dépense a été facilitée, à hauteur de 0,6 Md€, par des rétablissements de crédits effectués sur le budget général à partir du programme des investissements d’avenir et par le basculement d’opérations sur le compte d’affectation spéciale (CAS) Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien. Ce constat plaide en faveur d’un élargissement du champ des normes qui devrait comprendre les dépenses de certains CAS et la variation du solde du CAS Pensions.
 
@@ -2827,7 +2725,6 @@ Si la dépense a été globalement contenue en 2012, cet exercice illustre aussi
 Seules des économies structurelles, engagées dans une perspective pluriannuelle, sont à même d’assurer une soutenabilité véritable. Les développements suivants, consacrés aux grandes composantes du budget de l’État, analysent l’évolution de la dépense par rapport aux objectifs de maîtrise indiqués dans la LPFP 2011-2014.
 
 <!-- p. 127 -->
-<!-- entete-page: LES RÉSULTATS DE LA GESTION BUDGÉTAIRE DE 2012 127 -->
 
 La Cour renouvelle les trois recommandations suivantes :
 
@@ -2870,7 +2767,6 @@ La programmation du budget triennal 2011-2013 prévoyait une réduction de la ma
 Par rapport à la LFI 2012, les dépenses de masse salariale ont été supérieures de 0,6 Md€ à la prévision, à périmètre constant. Ce dépassement se concentre principalement sur la mission Défense, dont les dépenses de masse salariale excèdent les crédits ouverts depuis plusieurs exercices, malgré la baisse régulière des effectifs (II).
 
 <!-- p. 132 -->
-<!-- entete-page: 132 COUR DES COMPTES -->
 
 ## I - Une masse salariale en ralentissement continu
 
@@ -2962,7 +2858,6 @@ La progression de la masse salariale en 2012 est la résultante de plusieurs eff
 -le coût des mesures générales a été de 203 M€ en 2012 ; ce coût est moins élevé que celui de l’exercice 2011 (285 M€), qui comportait un effet report de la revalorisation du point de juillet 2010 (186 M€) ; leur coût en 2012 résulte uniquement de la garantie individuelle de pouvoir d’achat (105 M€) et des mesures bas salaires (98 M€) ;
 
 <!-- p. 134 -->
-<!-- entete-page: 134 COUR DES COMPTES -->
 
 -les mesures catégorielles ont pesé pour 442 M€ en 2012, soit sensiblement moins qu’en 2011 (561 M€) ;
 
@@ -3009,7 +2904,6 @@ L’exercice 2012 se caractérise par un nombre de départs en retraite de 44 00
 [^102]: 102 Données PLF 2012. 103 Dont le chiffrage reste encore à préciser.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 COUR DES COMPTES -->
 
 Les difficultés de prévision des départs en retraite sont communes à bon nombre de missions. Pour respecter les réductions d’effectif prévues, des mesures correctrices sont nécessaires en cours d’exercice, dont la mise en œuvre n’a pas été systématique. Ainsi dans la mission Gestion des finances publiques et des ressources humaines, le nombre de départs en retraite a été surestimé, de 375 (écart de - 8,4 % par rapport à la prévision). Au sein de la mission, la DGFiP a pris des actions correctrices (diminution des recrutements) pour respecter son objectif de réduction d’emplois. De telles actions n’ont pas été engagées à la direction générale des douanes et des droits indirects.
 
@@ -3044,7 +2938,6 @@ Les raisons de ce dépassement ne sont pas encore parfaitement élucidées. Il r
 Les dépassements récurrents de masse salariale du ministère de la défense ont été financés au détriment des autres dépenses et notamment d’investissement. L’absence d’explications précises du dépassement en 2012 fait peser un risque fort de poursuite de cette situation en 2013.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 COUR DES COMPTES -->
 
 #### 2 - Des emplois supplémentaires mais des ouvertures de crédits limitées pour la mission Enseignement scolaire
 
@@ -3087,7 +2980,6 @@ Elles ont fait l’objet d’un cadrage dans le rapport annexé à la loi de pro
 [^106]: 106 Il s’agit d’opérations pour ordre (avis en non recouvrement, remises gracieuses ou contentieuses…) et des intérêts moratoires.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 COUR DES COMPTES -->
 
 Deux constats peuvent être faits à ce sujet :
 
@@ -3130,7 +3022,6 @@ L’économie nette est de 0,2 Md€ compte tenu de l’évolution des moyens in
 Les économies prévues sont donc déterminées par rapport au tendanciel de la dépense en 2011, auquel s’ajoutent des « mesures nouvelles » : l’économie globale de 0,5 Md€ correspond à environ 5 % de ce qu’aurait été la dépense en 2011 sans mesures correctives (soit 10,6 Md€). En revanche, si l’on raisonne par rapport à la LFI, l’économie prévue n’est plus que de 0,2 Md€, soit une baisse de 1,9 %. 107 Il s’agit de l’assiette « réduite », soit 10,3 Md€.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 COUR DES COMPTES -->
 
 Ce mode de comptabilisation des économies présente l’inconvénient de majorer artificiellement l’effort affiché dans le rapport annexé à la LPFP et, en l’absence d’un tendanciel suffisamment documenté, rend pratiquement impossible toute appréciation réelle des gains de productivité réalisés.
 
@@ -3184,7 +3075,6 @@ L’analyse de la Cour a porté sur les dépenses de fonctionnement entre 2010 e
 [^109]: 109 Exécution y compris fonds de concours ; LFI hors fonds de concours.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 COUR DES COMPTES -->
 
 Sur un périmètre qui comprend la totalité des dépenses de catégorie 31 permettant ainsi d’avoir la perception la plus globale, la dépense recule légèrement (- 0,4 %), passant de 20,81 Md€ à 20,73 Md€ entre 2010 et 2012, ainsi que l’indique le tableau de la page suivante.
 
@@ -3223,7 +3113,6 @@ Les progrès réalisés dans l’immédiat sont plus diffus et visent à réduir
 Des marges de progrès subsistent cependant. Un exemple en est fourni par le programme 309 – Entretien des bâtiments de l’État (mission Gestion des finances publiques et des ressources humaines) qui regroupe une partie des crédits d’entretien du propriétaire (crédits d’investissement et de fonctionnement). La gestion en est régionalisée et assurée par les préfets de région qui sont les responsables de budget opérationnel de programme (RBOP) au niveau local. Ce mode de gestion permet notamment une mutualisation interministérielle des moyens budgétaires. Celle-ci a cependant été contrariée par les réticences de la DGFiP et de la DGDDI qui avaient obtenu de déroger à la régionalisation des crédits jusqu’au 1er janvier 2013. L’intégration de la DGFiP au périmètre du programme 309 s’accompagne cependant d’exceptions persistantes, notamment en faveur des services à compétence nationale (comme les directions nationales de lutte contre la fraude fiscale). Ce régime dérogatoire devrait, selon la Cour, être levé rapidement afin de tirer tout le parti possible de la régionalisation des crédits.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 COUR DES COMPTES -->
 
 ##### ______________________ CONCLUSION _____________________
 
@@ -3244,7 +3133,6 @@ Les dépenses d’intervention représentent 21,9 % du total des dépenses du bu
 [^110]: 110 Il s’agit, par exemple, des remboursements de TVA, des régularisations d’impôt sur les sociétés ou des remboursements liés au bouclier fiscal.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 COUR DES COMPTES -->
 
 La Cour dans le rapport sur les résultats de la gestion budgétaire de l’État en 2011 a formulé deux recommandations relatives aux dépenses d’intervention :
 
@@ -3289,7 +3177,6 @@ Les quatre plus importantes missions totalisent plus de la moitié (50,2 %) des 
 Le programme 157- Handicap et dépendance, qui porte à titre principal l’allocation aux adultes handicapés (AAH), pèse à lui seul 15,2 % des dépenses d’intervention. Les aides personnelles au logement, inscrites aux programmes 109- Aide à l’accès au logement et 177-Prévention de l’exclusion et insertion des personnes vulnérables, représentent 7 Md€, soit 9,7 % de ces dépenses. Les régimes spéciaux de retraite, qui bénéficient d’une subvention d’équilibre de la part de l’État (SNCF, RATP, Etablissement national des invalides de la marine (ENIM), régime des mines), représentent plus de 6,3 Md€, soit 8,8 % des dépenses d’intervention.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 COUR DES COMPTES -->
 
 <!-- tableau id=p152-t191 pages=152 -->
 - **Titre** : Les 15 programmes de plus de 1 Md€ (exécution en CP et en M€)
@@ -3356,7 +3243,6 @@ Cette répartition appelle plusieurs observations :
 [^111]: 111 ESAT : établissement et services d’aide par le travail.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 COUR DES COMPTES -->
 
 -cette répartition en trois catégories des dépenses d’intervention n’a pas de clé de correspondance directe avec la nomenclature budgétaire prévue par la LOLF, rendant de ce fait malaisé leur suivi aux différentes étapes de la procédure budgétaire ;
 
@@ -3407,7 +3293,6 @@ Dès le rapport annexé à la LPFP, cet objectif global a été décliné diffé
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 COUR DES COMPTES -->
 
 Dans la réalité, c’est donc un objectif moins ambitieux que celui qui avait été affiché. En 2012 et 2013, des réductions de 2,0 Md€ et 2,4Md€ étaient attendues, soit un objectif réel de baisse de 3,4 % et de 4 % par rapport à la LFI 2010, loin des 10 % annoncés.
 
@@ -3450,7 +3335,6 @@ Le nombre d’allocataires a progressé de 16 % entre 2006 et 2011, tandis que l
 Le financement de l’allocation temporaire d’attente (ATA), versée aux personnes demandant l’asile est sous-calibré depuis plusieurs années. 114 La prévision du nombre d’allocataires et du coût de l’AAH pour l’année n’est établie en juillet n-1, puis révisée en janvier n alors que la LFI a déjà été adoptée. 115 L’évaluation du pilotage de l’AAH a été lancée lors du CIMAP du 18 décembre 2012, au titre du 1er cycle des évaluations lancées en janvier 2013.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 COUR DES COMPTES -->
 
 Alors qu’en 2011, le coût de l’ATA, estimé en LFI à 54 M€, s’était finalement élevé à 157,8 M€, la LFI pour 2012 n’avait relevé sa dotation initiale qu’à 89,7 M€. Dès lors, en l’absence de mesures particulières de freinage du dispositif en 2012, l’exécution s’est établie à 149,9 M€, auxquels il faut ajouter un report de charges sur 2013 de 14,6 M€ de factures dues à Pôle Emploi au titre de 2012. En conséquence, une enveloppe supplémentaire de 50,4 M€ a dû être ouverte sur le programme 303- Immigration et asile pour compléter le financement de l’ATA. Un rebasage des crédits à hauteur de 140 M€ a été effectué en LFI pour 2013. La dynamique de cette dépense de guichet reflète celle du nombre croissant de demandeurs d’asile (+7,2 % en 2012 et de 28,9 % par rapport à 2009), alors que les délais d’instruction des demandes, recours compris, s’établissent entre 16 et 17 mois.
 
@@ -3481,7 +3365,6 @@ Certaines dépenses considérées comme discrétionnaires, car ne découlant pas
 C’est le cas notamment de certains régimes sociaux particuliers, comme le régime minier ou celui des marins, respectivement portés par les programmes 195- Régimes de retraite des mines et de la SEITA (1,8 Md€) et 197- Régimes de retraite et de sécurité sociale des marins (0,85 Md€). La fixation des subventions de l’État au régime minier sur la période 2008-2013 à un niveau inférieur aux besoins annuels grâce à un programme de cessions immobilières, a conduit à une dégradation de 45 M€ des réserves de ce régime. L’achèvement du programme de cession va révéler, pour les exercices ultérieurs, un besoin d’accroissement de la subvention au régime. La même observation 117 A noter que les dépenses correspondant au financement au forfait de la médecine légale (54 M€) sont, de l’avis de la Cour, indûment imputées au titre 6 du programme 166- Justice judiciaire mais, s’apparentant à des prestations de services, devraient l’être au titre 3, à l’instar du traitement appliqué aux paiements à l’acte au profit de certains hôpitaux, comme l’Hôtel-Dieu de Paris.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 COUR DES COMPTES -->
 
 s’applique à la subvention à l’établissement national des invalides de la marine (ENIM) dont la baisse a été compensée par des prélèvements sur la trésorerie de l’établissement, sans toucher aux paramètres du régime.
 
@@ -3520,7 +3403,6 @@ Ce chiffrage doit cependant être interprété avec précaution car les économi
 Au total, les efforts de maîtrise des dépenses d’intervention, quelle que soit leur classification, ont rencontré en 2012, comme en 2011, des difficultés à la fois méthodologiques et opérationnelles. Une évaluation approfondie de chaque dispositif, de sa performance au regard des objectifs fixés et de son efficience au regard des crédits affectés, permettrait d’identifier les leviers d’économies, actionnables de manière réaliste et effective. A ce titre, les programmes et rapports annuels de performance pourraient donner une plus grande importance à l’analyse de l’efficience des dépenses d’intervention, notamment à travers des indicateurs « du point de vue du contribuable ».
 
 <!-- p. 162 -->
-<!-- entete-page: 162 COUR DES COMPTES -->
 
 ##### __________ CONCLUSION ET RECOMMANDATION _________
 
@@ -3551,7 +3433,6 @@ Les difficultés méthodologiques qui s’attachent à consolider les données p
 Le présent chapitre analyse l’exécution des dépenses d’investissement en 2012 en la replaçant dans la tendance de moyen terme (I) avant de s’interroger sur les conditions de la soutenabilité de ces dépenses à moyen et long termes (II).
 
 <!-- p. 164 -->
-<!-- entete-page: 164 COUR DES COMPTES -->
 
 Les investissements de l'État
 
@@ -3607,7 +3488,6 @@ La consommation des crédits d’investissement sur les budgets annexes (0,19 Md
 [^121]: 121 Hors remboursements d’emprunt sur le BACEA.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 COUR DES COMPTES -->
 
 ### B - Une variable d’ajustement budgétaire en gestion
 
@@ -3660,7 +3540,6 @@ Sur la mission Culture, les crédits annulés (nouvelle salle de la Comédie fra
 L’exécution des crédits d’investissement en 2012 fait apparaître une structure inchangée par rapport aux années précédentes, au profit notamment des missions régaliennes de l’État.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 COUR DES COMPTES -->
 
 ##### Répartition des crédits de titre 5 par mission du budget général
 
@@ -3723,7 +3602,6 @@ Au 31 décembre 2012, les consommations sur le PIA s’établissent à 28,0 Md�
 [^122]: 122 En 2012, 1 Md€ a fait l’objet de rétablissement de crédits (supra).
 
 <!-- p. 170 -->
-<!-- entete-page: 170 COUR DES COMPTES -->
 
 ##### Répartition des consommations cumulées sur le PIA par priorité
 
@@ -3785,7 +3663,6 @@ Le ministère de la défense est engagé dans sept partenariats public-privé do
 Le ministère chargé de l’enseignement supérieur est engagé dans neuf contrats de partenariat, concernant huit universités (Paris IV, Paris VII, Versailles-Saint-Quentin, Toulouse II, Dijon, université européenne de Bretagne, Clermont-Ferrand et Lille) et le Muséum national d’histoire naturelle. Sur ces neuf contrats, cinq ont été signés et quatre sont en préparation. Les restes à payer sur ces opérations sont évaluées à 0,45 Md€ sur un montant total d’engagements de 0,51 Md€, mais les prévisions demeurent aléatoires.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 COUR DES COMPTES -->
 
 Les PPP reportent la charge d’investissement sur les dépenses de fonctionnement et sur de longues durées et rigidifient ainsi les budgets concernés sans que leur soutenabilité pour les finances publiques soit toujours examinée.
 
@@ -3838,7 +3715,6 @@ Dans son rapport sur l’exécution 2011, la Cour avait souligné le caractère 
 [^123]: 123 Organismes exerçant une activité de service public que l’État contrôle directement et finance majoritairement. 124 Donnée LFI 2012.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 COUR DES COMPTES -->
 
 L’encadrement des dépenses et des recettes des opérateurs
 
@@ -3879,7 +3755,6 @@ Hors ressources affectées et à périmètre courant, les crédits inscrits en L
 [^125]: 125 Il s’agit principalement de la gestion d’aides au retour à l’emploi et aux agriculteurs par l’Agence de services et de paiement (ASP) ; de la gestion des allocations de solidarité pour les demandeurs d’emplois par le Fonds de solidarité ; et du financement d’infrastructures de transport par l’Agence de financement des infrastructures de transport en France (AFITF). 126 Les principaux bénéficiaires sont les universités et le centre national d’études spatiales (CNES). 127 Il s’agit notamment : - de la contribution exceptionnelle de solidarité « 1 % », acquittée par les agents du secteur public, et d’une fraction des droits de consommation sur les tabacs au profit du Fonds de solidarité ; - des redevances perçues par les agences de l’eau ; - du fonds couverture maladie universelle (CMU).
 
 <!-- p. 178 -->
-<!-- entete-page: 178 COUR DES COMPTES -->
 
 ##### Moyens budgétaires mobilisés par l’État au profit des opérateurs
 
@@ -3944,7 +3819,6 @@ Aucune vision consolidée n’est aujourd’hui disponible sur l’exécution de
 Par ailleurs, les subventions pour charges de service public (titre 3), les transferts de crédits d’intervention (titre 6) et les dotations en fonds propres (titre 7) de l’État vers ses opérateurs sont soumis, au même titre que les autres dépenses du budget de l’État à la double norme de dépenses. Ces crédits progressent sensiblement d’une année sur l’autre, ce qui doit être mis en lien avec de nombreux effets de périmètre (création de nouveaux opérateurs, transferts d’effectifs). Ces changements ne sont pas neutralisés, au niveau de l’exécution budgétaire, de sorte qu’il n’est pas possible d’apprécier dans quelle mesure les opérateurs contribuent au respect des normes du budget de l’État.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 COUR DES COMPTES -->
 
 #### 2 - Les objectifs spécifiques aux opérateurs
 
@@ -3996,7 +3870,6 @@ Les subventions exécutées en 2012 ont été inférieures de 470 M€ à la pr�
 [^131]: 131 L’écart entre la LFI et l’exécution ressort à 324,7 M€, dont 173,4 M€ correspond à un transfert du titre 3 vers le titre 6.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 COUR DES COMPTES -->
 
 L’examen de l’exécution par mission fait ressortir des subventions en baisse133 pour de nombreux opérateurs. Les augmentations ont concerné les opérateurs définis comme prioritaires, à l’instar des universités ou de Pôle emploi, ceux qui enregistrent des surcoûts de restructuration à la suite de fusions récentes (par exemple l’IGN et l’IFN134) ou ceux qui présentent des difficultés financières (CNPF135).
 
@@ -4045,7 +3918,6 @@ Le plafond d’emplois qui s’impose aux opérateurs depuis 2008 ne représente
 Le plafond d’emplois n’a jamais fait l’objet d’un réajustement à la baisse pour tenir compte de cette sous-exécution récurrente.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 COUR DES COMPTES -->
 
 En effet, les emplois hors plafond des opérateurs137 desserrent la contrainte car ils ne sont pas soumis à l’objectif de réduction annuelle de 1,5 % des effectifs. Ainsi, en 2012, le programme 134 de la mission Économie a réalisé une économie de 57 ETP sur les emplois sous plafond en exécution mais a augmenté parallèlement de 18,4 ETP ses emplois hors plafond.
 
@@ -4091,7 +3963,6 @@ recommandation n° 7 : arrêter un plan d’action visant à améliorer et fiabi
 [^138]: 138 L’évolution du taux du CAS Pensions a bien été prise en compte pour la masse salariale transférée aux établissements passés aux responsabilités à compétences élargies (RCE), mais pas pour les emplois de titulaires qui étaient financés par la subvention pour charges de service public avant le passage aux RCE.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 COUR DES COMPTES -->
 
 ##### ______________________ CONCLUSION _____________________
 
@@ -4132,7 +4003,6 @@ Comme tous les ans, cet examen a révélé diverses infractions, parfois récurr
 L’exercice 2012 a par ailleurs été marqué par des rétablissements de crédits de grande ampleur, portant sur des crédits destinés aux investissements d’avenir et confiés à des opérateurs en 2010. Cette opération s’est fondée sur une lecture particulièrement extensive de l’article 17-4 de la LOLF et a été mise en œuvre dans un cadre réglementaire qui doit être rendu pleinement conforme à la loi organique. La question se pose aussi des conditions du réemploi des crédits rétablis afin que celui-ci reste cohérent avec leur objet initial qui est, selon l’exposé des motifs de la loi du 9 mars 2010, « financer des investissements visant à augmenter le potentiel de croissance de la France ».
 
 <!-- p. 190 -->
-<!-- entete-page: 190 COUR DES COMPTES -->
 
 ## I - La régularité de l’exécution du budget général
 
@@ -4169,7 +4039,6 @@ Le décret n° 2012-1411 du 18 décembre 2012 a transféré 103,9 M€ de crédi
 [^141]: 141 Lancée en 2010, cette opération avait pour objet de dynamiser le marché de la musique en ligne, en subventionnant les achats et abonnements auprès des plates-formes de musique partenaires de cette initiative. 142 Cet article dispose dans son II-2 : « Les crédits inscrits sur les autres titres [que les dépenses de personnel] du programme bénéficiant du report peuvent être majorés dans la limite de 3 % des crédits initiaux inscrits sur les mêmes titres du programme à partir duquel les crédits sont reportés. Ce plafond peut être majoré par une disposition de loi de finances ».
 
 <!-- p. 192 -->
-<!-- entete-page: 192 COUR DES COMPTES -->
 
 La même procédure avait été utilisée fin 2011 et avait été jugée irrégulière par la Cour au motif qu’elle méconnaissait l’article 12-II de la LOLF : « Des transferts peuvent modifier la répartition des crédits entre programmes de ministères distincts, dans la mesure où l’emploi des crédits ainsi transférés, pour un objet déterminé, correspond à des actions du programme d’origine. Ces transferts peuvent être assortis de modifications de la répartition des emplois autorisés entre les ministères concernés ».
 
@@ -4208,7 +4077,6 @@ L’absence de suivi des dépenses exécutées sur les fonds de concours dans Ch
 Les budgets annexes et les comptes spéciaux constituent un aménagement aux principes d’unité et d’universalité budgétaires. Les comptes spéciaux recouvrent quatre catégories : les comptes de concours financiers, les comptes d’affectation spéciale, les comptes de commerce et les comptes d’opérations monétaires. Ils sont régis par les articles 19 et suivants de la LOLF.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 COUR DES COMPTES -->
 
 ### A - Le budget annexe Contrôle et exploitation aériens :
 
@@ -4249,7 +4117,6 @@ Une nouvelle dénomination de ces programmes et de la mission s’impose en cons
 [^144]: 144 Voir le RRGB relatif à l’exercice 2011, pp. 233 et suivantes. Une analyse comparable peut être faite au sujet du CCF Avances à l’audiovisuel public. Un intérêt est toutefois retenu par l’État sur le produit des encaissements provenant de la contribution à l’audiovisuel public, mais son taux et le montant de la charge ne sont pas individualisés. Par ailleurs, les organismes publics n’inscrivent pas dans leurs comptes une dette financière qui serait la contrepartie de l’avance consentie par l’État.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 COUR DES COMPTES -->
 
 ### C - Les comptes d’affectation spéciale : des irrégularités
 
@@ -4286,7 +4153,6 @@ Ce financement est contraire à la logique sous-tendant le fonctionnement des CA
 Si une telle situation devait se perpétuer, elle témoignerait en outre que le recours à un CAS – pourtant censé assurer l’équilibre du système – ne se révèle pas plus adapté que l’ancien compte de concours financiers. La liquidation du compte et l’inscription des crédits sur le budget général apparaissent à tous égards comme la solution la plus pertinente. 146 La LOLF prévoit deux exceptions à cet égard : les CAS Pensions et Participations financières de l’État.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 COUR DES COMPTES -->
 
 #### 3 - Le CAS Participations financières de l’État : une présentation conventionnelle des recettes et des dépenses dans la LFI
 
@@ -4325,7 +4191,6 @@ La Cour des comptes recommande la suppression du compte d’opérations monétai
 La 1ère LFR du 14 mars 2012 a arrêté les modalités de la dotation en capital de la Banque pour l’industrie, devenue depuis Banque publique d’investissement (BPI). Les ressources nécessaires, à hauteur de 1 Md€, ont été dégagées à partir d’une reprise des crédits versés en 2010 par l’État dans le cadre du programme des investissements d’avenir (PIA) à trois opérateurs (Caisse des dépôts et consignations, ADEME et OSEO).
 
 <!-- p. 200 -->
-<!-- entete-page: 200 COUR DES COMPTES -->
 
 Cette opération a revêtu deux formes :
 
@@ -4364,7 +4229,6 @@ Cette réallocation des crédits est intervenue sur décision du Premier ministr
 Si les conditions formelles du redéploiement ont été respectées, la procédure suivie soulève au moins deux difficultés.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 COUR DES COMPTES -->
 
 D’après les conventions conclues entre l’État et les opérateurs en application de la LFR du 9 mars 2010, il peut être procédé à des redéploiements lorsque les crédits sont utilisés de manière « sous-optimale » ou ne sont pas utilisés en totalité. A cet égard, les justifications présentées par le CGI dans son avis au Premier ministre ont présenté un caractère pour le moins succinct150.
 
@@ -4399,7 +4263,6 @@ La Cour formule les trois recommandations suivantes :
 recommandation n° 8 : suivre dans Chorus les dépenses exécutées sur les fonds de concours, de manière notamment à s’assurer que l’emploi des fonds est conforme à l’intention de la partie versante ;
 
 <!-- p. 204 -->
-<!-- entete-page: 204 COUR DES COMPTES -->
 
 recommandation n° 9 : supprimer les comptes de commerce Liquidation d’établissements publics de l’État et liquidations diverses, et Renouvellement des concessions hydroélectriques ainsi que le compte d’opérations monétaires Opérations avec le Fonds monétaire international ;
 
@@ -4420,7 +4283,6 @@ Dans son bilan de dix ans d’application de la loi organique relative aux lois 
 Les constats effectués sur la gestion 2012 confirment que la pratique actuelle de mesure de la performance se prête mal tant à une évaluation de qualité qu’à la maîtrise des dépenses publiques (I). Des pistes d’amélioration peuvent toutefois être trouvées dans l’extension de la contractualisation et l’utilisation des données fournies par la comptabilité analytique (II).
 
 <!-- p. 206 -->
-<!-- entete-page: 206 COUR DES COMPTES -->
 
 ## I - La pratique de la performance ne permet ni
 
@@ -4459,7 +4321,6 @@ Pour la mission Agriculture, Pêche, Alimentation, Forêt et Affaires Rurales, d
 [^151]: 151 Référé sur l’égalité des chances et la répartition des moyens dans l’enseignement scolaire adressé au ministre de l’éducation nationale le 11 juillet 2012.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 COUR DES COMPTES -->
 
 Pour la mission Sport, Jeunesse et vie associative, les indicateurs du PAP mesurent davantage la performance des fédérations en matière de recrutement de licenciés que l’évolution de la pratique sportive en France puisqu’ils ne prennent pas en compte la pratique sportive non encadrée.
 
@@ -4498,7 +4359,6 @@ Pour la mission Enseignement scolaire, les indicateurs de réussite scolaire ont
 La pratique des cibles mouvantes trouve parfois son origine dans l’irréalisme initial des objectifs. Dans la mission Aide publique au développement, l’indicateur « répartition des engagements multilatéraux selon les priorités sectorielles françaises » fixe, dans le PAP 2013, une cible à échéance 2015 (95) dont le niveau est très éloigné du niveau actuel.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 COUR DES COMPTES -->
 
 L’usage des indicateurs fait de la performance un dispositif combinant une transparence de principe (tous les documents – PAP et RAP – sont accessibles et publics) et une opacité de fait (la configuration de ces documents les rend peu utilisables). Pour la mission Ville et Logement, un tiers des indicateurs ne sont pas exploitables : non seulement les données de 2009 et de 2010 ne sont pas renseignées, mais les données relatives à 2011 ne sont pas disponibles.
 
@@ -4531,7 +4391,6 @@ Dans les organisations publiques, la culture juridique (respect de la légalité
 L’utilisation, à des fins d’allocation budgétaire, des résultats se développe plus efficacement lorsque le dialogue de gestion s’inscrit dans un contrat pluriannuel entre l’État et des entités déconcentrées ou décentralisées dont le rôle est prépondérant dans la mise en œuvre des 152 La Cour relevait ainsi que « lorsque les établissements scolaires parviennent à réduire leur taux de redoublement, l’économie réalisée par l’atteint de cet objectif pourrait être garantie à ces mêmes établissements pour financer des actions de soutien, notamment une aide individuelle renforcée pour les élèves en difficulté ». Au ministère de la défense, les objectifs de nombres d’heures en vol pourraient être mis en perspective avec le coût de ces heures, de manière, lorsque cela est possible, à développer des activités sur simulateurs de vol.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 COUR DES COMPTES -->
 
 politiques publiques (opérateurs de l’État et partenaires de l’administration).
 
@@ -4566,7 +4425,6 @@ Pour mettre en œuvre dans des conditions satisfaisantes cette contractualisatio
 Cependant, cette démarche, pour être réellement mise en œuvre et atteindre toutes ses potentialités, exige au préalable un accroissement substantiel des marges de manœuvre dont disposent les gestionnaires. À cet égard, les leviers pertinents de gestion (choix des collaborateurs, rémunérations, gestion des carrières, fongibilité des crédits, choix de l’internalisation ou de la sous-traitance) sont encore très insuffisants pour garantir l’imputabilité des résultats à l’action des gestionnaires.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 COUR DES COMPTES -->
 
 ### C - La contribution de la comptabilité générale à la
 
@@ -4617,7 +4475,6 @@ Art. 87 : Ce contrôle porte sur l’exécution des lois de finances et a pour o
 Art. 94 : Le contrôleur budgétaire rend un avis sur le caractère soutenable du budget opérationnel de programme, en prenant en compte à cet effet : 1° La couverture des dépenses obligatoires et inéluctables ; 2° La cohérence entre le montant des crédits inscrits dans le document de répartition initiale des crédits et emplois mentionné à l’article 67 et la programmation mentionnée à l’article 66 ; 3° Les conséquences budgétaires de cette programmation sur les années ultérieures.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 COUR DES COMPTES -->
 
 La soutenabilité se définit comme la capacité à respecter la trajectoire budgétaire définie dans la loi de programmation des finances publiques et les lois de finances de l’année. Elle repose, d’une part, sur la qualité et la sincérité de la programmation initiale et, d’autre part, sur la maîtrise des risques susceptibles d’affecter la dynamique de la dépense dans une perspective annuelle et pluriannuelle.
 
@@ -4658,7 +4515,6 @@ A l’inverse, certaines missions continuent d’être caractérisées par la pr
 L’examen de l’exercice 2012 permet de mettre en évidence plusieurs zones de risque pour 2013. Les analyses faites ci-dessous ne prennent toutefois pas en compte les événements intervenus postérieurement au 31 décembre 2012. Elles seront affinées dans le cadre du rapport sur la situation et les perspectives des finances publiques qui comportera, comme en 2012, un développement relatif à l’analyse des risques pesant sur l’exécution du budget de l’État.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 COUR DES COMPTES -->
 
 ### A - Les risques sur les missions du budget général
 
@@ -4699,7 +4555,6 @@ La prévision des prestations d’aide personnalisée au logement (APL) et de l�
 [^153]: 153 Cette mission est devenue Egalité des territoires, logement et ville en 2013.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 COUR DES COMPTES -->
 
 Concernant l’AAH, la LFI pour 2013 a prévu une progression des crédits (8,15 Md€) de + 4,5 % par rapport à l’exécution 2012. Entre 2011 et 2012, la dépense avait progressé de + 9,2 %, mais cette progression s’inscrivait dans le cadre de la revalorisation de 25 % sur cinq ans de l’allocation qui est aujourd’hui achevée. Celle-ci est désormais effective depuis septembre 2012 : on peut donc estimer que la hausse sera moins forte dans les prochaines années. Néanmoins, ce dispositif constitue un point de vigilance.
 
@@ -4732,7 +4587,6 @@ Sur la mission Culture, le surcoût de la titularisation d’agents contractuels
 Sur la mission interministérielle Recherche et enseignement supérieur (MIRES), le développement des ressources propres a généré une croissance importante des personnels contractuels. Le ministère en charge de la recherche et de l’enseignement supérieur indique que 8 400 agents sont éligibles à la titularisation pour le seul programme 150 – Formations supérieures et recherche universitaire. La mise en œuvre du plan de « déprécarisation » aura un impact sur les dépenses des établissements employeurs qui devront financer une hausse des charges sociales, estimée par le ministère à 100 M€ pour le programme 150, dans l’hypothèse où tous les agents éligibles seraient titularisés avant 2016. Les opérateurs des programmes 172, 187 et 193, qui comptent 25 % de contractuels parmi leurs effectifs, seront aussi concernés, sans que l’impact financier ait encore été précisément évalué.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 COUR DES COMPTES -->
 
 ### C - Les risques sur les budgets annexes et les comptes
 
@@ -4773,7 +4627,6 @@ Par un amendement du 12 décembre 2012 à la LFI 2013, le Gouvernement a majoré
 - 234 M€ correspondent à un solde dont bénéficiait la France (en raison d’une sous-exécution de la dépense ou de recettes plus importantes que prévues), destiné initialement à être reporté sur 2013 et donc à venir minorer le PSR. Le besoin de financement de l’Union européenne (UE)
 
 <!-- p. 226 -->
-<!-- entete-page: 226 COUR DES COMPTES -->
 
 en 2012 s’avérant finalement supérieur à la prévision, ce solde est repris par l’UE sur l’exercice 2012 et ne peut donc pas contribuer à minorer le PSR 2013, ce qui conduit à devoir augmenter ce dernier d’autant ;
 
@@ -4825,7 +4678,6 @@ En outre, il existe une discordance entre le niveau élevé de la créance fisca
 Le niveau de la créance et celui de la dépense sont appelés à se rejoindre mais la question est de savoir à quelle échéance cette convergence s’effectuera, c’est-à-dire à quel rythme se produira le remboursement de la créance. Il existe une incertitude à cet égard qui pèse sur la prévision de remboursement du CIR lors de chaque exercice budgétaire. ______________________ CONCLUSION  _____________________
 
 <!-- p. 228 -->
-<!-- entete-page: 228 COUR DES COMPTES -->
 
 L’examen de l’exécution budgétaire 2012 délivre quelques enseignements sur les points de vigilance pour 2013 et au-delà. Parmi ces points figure le niveau des restes à payer qui, même s’il diminue par rapport à 2011, reste élevé. Certains dépassements récurrents appellent également une attention particulière, notamment la masse salariale de la mission Défense, les dépenses d’aide au logement ou certaines prestations sociales. Par ailleurs, l’encours des garanties accordées par la France, qui a notablement augmenté en 2012, expose les dépenses budgétaires à un risque imprévisible. Il en est de même des contentieux communautaires en cours, dont les coûts dépendront des décisions des tribunaux. Enfin, la loi du 12 mars 2012 qui ouvre des possibilités de titularisation aux agents contractuels se traduira par une augmentation de la masse salariale de l’État et des opérateurs, pour un montant qui n’a pas été évalué.
 
@@ -4850,7 +4702,6 @@ Les recettes fiscales ont été inférieures de près de 6,5 Md€ à la prévis
 Les recettes nettes de l’État ont représenté 211,4 Md€ en 2012. Ce montant est en retrait de 8,3 Md€ par rapport à la LFI. Les recettes non fiscales ont été elles-mêmes réduites par la décision de l’État de renoncer à percevoir une partie de ses dividendes en numéraire au profit de versements sous forme d’actions, pour 1,4 Md€, ainsi que par la baisse des versements de la Caisse des dépôts et consignations.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 COUR DES COMPTES -->
 
 La stabilité en valeur des dépenses fiscales, qui constituait l’objectif de la loi de programmation 2011-2014, ne peut être encore vérifiée pour 2012. Leur plafonnement devrait être complété par une meilleure intégration dans la démarche de performance.
 
@@ -4885,7 +4736,6 @@ Les redéploiements de crédits destinés aux investissements d’avenir doivent
 Les irrégularités relevées par la Cour présentent un caractère récurrent. Outre les sous-budgétisations régulièrement observées, notamment sur la Défense et certains dispositifs sociaux, la plupart des irrégularités relevées sur certains comptes spéciaux persistent également. L’utilisation inappropriée de ces comptes devrait même conduire, dans plusieurs cas, à leur suppression.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 COUR DES COMPTES -->
 
 Les crédits des investissements d’avenir, dont la gestion a été confiée par l’État à des opérateurs en 2010, ont fait l’objet de rétablissements de crédits sur l’exercice pour un montant de 1 Md€, afin de financer la Banque pour l’industrie (devenue Banque publique d’investissement). Cette opération s’est appuyée sur une interprétation extensive de l’article 17-IV de la LOLF. De surcroît, une partie des crédits a finalement contribué au financement du plan de soutien industriel à l’automobile (« plan automobile ») qui ne s’inscrit pas dans la même ambition que celle poursuivie par les investissements d’avenir. Si de tels redéploiements de crédits devaient survenir de nouveau, ils devraient être plus rigoureusement encadrés pour s’assurer que le réemploi des crédits correspond bien à l’objet du programme des investissements d’avenir.
 
@@ -4914,7 +4764,6 @@ recommandation n° 4 : améliorer la capacité de la réserve de précaution à 
 recommandation n° 5 : instaurer un plafond spécifique pour les emplois d’assistants d’éducation.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 COUR DES COMPTES -->
 
 recommandation n° 6 : utiliser la classification des dépenses d’intervention entre « dépenses de guichet » et « dépenses hors guichet » comme un cadre de négociation, de gestion et d’évaluation partagé entre le ministère chargé du budget et les autres ministères et définir des clés objectives et explicites de ventilation des dépenses du titre 6 dans ces catégories.
 
@@ -5087,7 +4936,6 @@ ANNEXES 245
 Pour comparer les exercices 2011 à 2012, l’analyse a été effectuée à champ constant, ce qui a conduit à exclure le CAS Financement des aides aux collectivités pour l’électrification rurale, créé en 2012. Les CAS Pensions et Participations financières de l’État ont fait l’objet de retraitements. En effet certaines de leurs dépenses transitant par le budget général, il a été nécessaire de les neutraliser afin de ne pas les compter deux fois : les dépenses du CAS PFE ont été corrigées des versements au MES et à Dexia en 2012 (9,11 Md€) ; les dépenses du CAS Pensions indiquées ci-dessous ne reprennent ni les versements du budget général de titre 2, ni les dépenses de titre 6 du programme 743 – Pensions militaires d’invalidité et des victimes de guerre et autres pensions, financées par le budget général. Cela amène à corriger les dépenses de ce CAS de 38,43 Md€ en 2011 et 40,08 Md€ en 2012.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 COUR DES COMPTES -->
 
 ## II - Annexe 2 : effet sur le solde des lois de finances
 
@@ -5174,7 +5022,6 @@ La commune de Grigny (Essonne) a bénéficié d’une subvention de 500 000 €,
 Dans son avis du 15 juin 2012, la chambre régionale des comptes (CRC) d’Ile-de-France a constaté un déséquilibre du budget principal se traduisant par une insuffisance de financement de 555 464 € et un déséquilibre du budget annexe de la régie autonome du renouvellement urbain (RARU) se traduisant par une insuffisance de financement de 7 816 187 €. Les mesures de redressement proposées par la CRC ont été reprises par le préfet qui a réglé le budget par un arrêté du 19 juillet 2012.
 
 <!-- p. 250 -->
-<!-- entete-page: 250 COUR DES COMPTES -->
 
 La commune de Grigny connaît des difficultés financières depuis de nombreuses années. Elle fait l’objet d’un suivi par les services de l’État dans le cadre du réseau d’alerte sur les finances communales depuis le début des années 90. La chambre régionale des comptes a été régulièrement saisie du déséquilibre des budgets principal et annexe de la commune. Le plan pluriannuel de redressement qu’elle a proposé en 2003 a été systématiquement reconduit jusqu’à présent.
 
@@ -5218,7 +5065,6 @@ Au titre de l’exercice 2012, le montant total des subventions attribuées en a
 <!-- /tableau -->
 
 <!-- p. 252 -->
-<!-- entete-page: 252 COUR DES COMPTES -->
 
 ## V - Annexe 5 : les relations entre l’État et l’Union
 
@@ -5289,7 +5135,6 @@ Ledit office a également reçu compétence, en application du § II de l’arti
 [^158]: 158 Hors compensations et reversements suite à des notes de débit.
 
 <!-- p. 254 -->
-<!-- entete-page: 254 COUR DES COMPTES -->
 
 ##### Tableau 4 : évolution du prélèvement sur recettes au profit de l’UE
 
@@ -5343,7 +5188,6 @@ ANNEXES 255
 <!-- /tableau -->
 
 <!-- p. 256 -->
-<!-- entete-page: 256 COUR DES COMPTES -->
 
 ##### Tableau 6 : prélèvement au profit de l’UE : décomposition de l’écart
 
@@ -5506,7 +5350,6 @@ Le rendement de la TVA en 2012 a été très inférieur à ce qui était prévu 
 Au cours de l’exercice, la révision des hypothèses macroéconomiques a conduit à revoir à la baisse la prévision de recettes nettes de TVA, de 2,2 Md€ entre la LFI et la LFR3. Mais ces ajustements se sont révélés loin de la cible puisque l’exécution a été inférieure de 3,5 Md€ à la prévision de la LFR3. L’évolution spontanée de la TVA a finalement été de -1,2 %. Cette évolution est à ce stade difficile à comprendre au vu de la progression des principales composantes de l’assiette de la TVA : la consommation des ménages a augmenté de 1,4 %, et l’investissement en logement a progressé de 2,1 %.
 
 <!-- p. 262 -->
-<!-- entete-page: 262 COUR DES COMPTES -->
 
 #### 2. L’impôt sur le revenu
 
@@ -5606,7 +5449,6 @@ GLOSSAIRE                                                                       
 <!-- /tableau -->
 
 <!-- p. 266 -->
-<!-- entete-page: 266 COUR DES COMPTES -->
 
 <!-- p. 267 -->
 
@@ -5645,7 +5487,6 @@ Elle souligne cependant l'écart constaté entre la dernière prévision de rece
 [^1]: 1 Cet écart de 3,3 Md€ est calculé d’après les chiffres de la comptabilité budgétaire (non retraités des recettes pour ordre au contraire de la présentation retenue dans le RRGB, qui conduit à un écart de 3,5 Md€).
 
 <!-- p. 270 -->
-<!-- entete-page: 270 COUR DES COMPTES -->
 
 En revanche, la baisse des recettes de TVA, qui fait suite à un décrochement des encaissements à compter du mois d'octobre, pouvait difficilement être anticipée lors de la construction du dernier projet de loi de finances rectificative de l'année : les encaissements à fin septembre, derniers connus à cette date, présentaient une TVA en progression de 1,4 % par rapport à 2011 ce qui, compte tenu des variations saisonnières toujours possibles, ne conduisait pas nécessairement à réviser l'évaluation de la cible annuelle.
 
@@ -5674,7 +5515,6 @@ S'agissant des analyses conduites par la Cour sur l'évolution des dépenses de 
 En matière de dépenses de personnel, nous considérons que la sur-exécution des schémas d'emploi est un signe encourageant et témoigne d'une prise en compte croissante par les ministères de la nécessaire maîtrise des effectifs. Nous entendons également parfaitement les alertes formulées par la Cour au sujet de la gestion 2012, caractérisée par un dérapage très important des dépenses de personnel, essentiellement au ministère de la Défense (hors opérations extérieures). Ces dérapages intervenus dans le cadre de dysfonctionnements du calculateur de paye Louvois font l'objet d'un audit conjoint de l'inspection générale des finances et du contrôle général des années qui doit permettre d'en comprendre les raisons. Nous entendons en toute hypothèse prendre toutes les mesures qui apparaîtront nécessaires à la lumière des conclusions de ce rapport pour que cette situation ne puisse plus se reproduire.
 
 <!-- p. 272 -->
-<!-- entete-page: 272 COUR DES COMPTES -->
 
 Concernant le suivi des opérateurs au plan budgétaire, nous partageons le souhait de la Cour d'augmenter leur contribution à la maîtrise des dépenses publiques. La démarche de plafonnement des ressources fiscales des opérateurs s'est ainsi renforcée en 2013 et le sera encore davantage en 2014. L'intégration dans le champ de la norme de dépenses, à la fois des subventions pour charge de service public et des taxes qui leurs sont affectées, permet ainsi de mettre sous contrainte l'ensemble de leurs ressources. Enfin, il convient de noter que le premier comité interministériel pour la modernisation de l'action publique (CIMAP), qui s'est tenu le 18 décembre 2012, a annoncé le lancement d'un chantier transversal dédié à l'intégration des agences et des opérateurs dans la modernisation de 1'action publique. Un groupe de travail constitué dans ce cadre fera des propositions de leviers et d'outils favorisant l'association des opérateurs au rétablissement des comptes publics.
 

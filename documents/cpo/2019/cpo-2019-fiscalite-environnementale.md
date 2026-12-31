@@ -283,7 +283,6 @@ Les résultats de ces simulations sont utilisés et présentés dans le présent
 <!-- /sommaire -->
 
 <!-- p. 13 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 1 -->
 
 # Introduction
 
@@ -302,7 +301,6 @@ Dans le cadre de ce rapport, l’hétérogénéité des dispositifs que ce péri
 *
 
 <!-- p. 14 -->
-<!-- entete-page: 2 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Les enjeux de la fiscalité environnementale ont changé de nature et d’intensité, tant la réduction des émissions de gaz à effet de serre a pris une place croissante dans le débat public et dans les initiatives de la France.
 
@@ -317,7 +315,6 @@ Ces objectifs nationaux, cohérents avec l’accord de Paris, supposent une nett
 Le premier rapport du Haut conseil pour le climat, publié en juin 2019, documente le caractère insuffisant des transformations opérées dans l’économie comme dans les usages. Il relève ainsi que le rythme de réduction des émissions de gaz à effet de serre, de l’ordre de 1,1 % par an dans la période récente, est quasiment deux fois trop lent par rapport au rythme nécessaire pour atteindre les cibles.
 
 <!-- p. 15 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 3 -->
 
 *
 
@@ -336,7 +333,6 @@ En pratique, la politique climatique mise en œuvre en France mobilise tous ces 
 L’intégration, en 2014, d’une composante carbone dans le calcul des tarifs des taxes intérieures sur la consommation d’énergie sur les énergies fossiles s’inscrit dans un mouvement international tendant à développer les systèmes de tarification du carbone. En 2000, seuls sept pays avaient instauré une taxe carbone. En 2019, 25 États y avaient recours, dont 13 au sein de l’Union européenne. En y ajoutant les marchés d’échange de permis, ce sont 46 Etats et 26 provinces ou villes engagées dans la mise d’un instrument de tarification du carbone. Les instruments fiscaux déployés au niveau international présentent néanmoins de fortes disparités d’un pays à l’autre.
 
 <!-- p. 16 -->
-<!-- entete-page: 4 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 *
 
@@ -353,7 +349,6 @@ Pour élaborer ce rapport, le Conseil des prélèvements obligatoires s’est ap
 *
 
 <!-- p. 17 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 5 -->
 
 # Chapitre I
 
@@ -366,7 +361,6 @@ Le constat d’hétérogénéité de la fiscalité environnementale tient ensuit
 [^1]: 1 Le déploiement des instruments de fiscalité environnementale à finalité comportementale se poursuit, comme récemment avec la création d’une taxe sur les HFC par l’article 197 de la loi de finances pour 2019, applicable à partir de 2021. 2 La taxe intérieure pétrolière a été créée en 1928. 3 La TICPE s’applique aux produits pétroliers et assimilés (comme les biocarburants) qui sont utilisés comme carburants ou comme combustibles en vue du chauffage.
 
 <!-- p. 18 -->
-<!-- entete-page: 6 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 <!-- tableau id=p018-t206 pages=18-19 -->
 - **Titre** : Tableau n° 1 : Principaux instruments de fiscalité en fonction des objectifs environnementaux en France et dans les pays de l’OCDE
@@ -385,7 +379,6 @@ Le constat d’hétérogénéité de la fiscalité environnementale tient ensuit
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 7 -->
 
 Source : CPO. SEQE : système européen de quotas d’émissions de gaz à effet de serre ; TICPE : taxe intérieure de consommation sur les produits énergétiques ; TICGN : taxe intérieure de consommation sur le gaz naturel ; TICC : taxe intérieure de consommation sur les charbons ; HFC : hydrofluorocarbures ; HCFC : hydrochlorofluorocarbures ; TGAP : taxe générale sur les activités polluantes ; TEOM : taxe d’enlèvement des ordures ménagères ; REOM : redevance d’enlèvement des ordures ménagères ; TEOMi : taxe d’enlèvement des ordures ménagères incitative ; REOMi : redevance d’enlèvement des ordures ménagères incitative.
 
@@ -396,7 +389,6 @@ Le manque de cohérence et de lisibilité tient aussi à la dispersion de l’in
 [^4]: 4 Les éco-contributions ne sont pas prises en compte comme un instrument de fiscalité environnementale en France au sens de la comptabilité nationale. 5 La taxe d’enlèvement des ordures ménagères n’est pas prise en compte comme un instrument de fiscalité environnementale en France au sens de la comptabilité nationale car son calcul n’est pas basé sur une assiette environnementale (mais foncière). La redevance d’enlèvement des ordures ménagères n’est pas non plus prise en compte car elle n’est pas, juridiquement, un prélèvement obligatoire. 6 Le réseau ferroviaire n’est pas intégralement électrifié. Un quart du parc du matériel roulant de traction est à motorisation diesel. 7 CGDD, Fiscalité environnementale. Un état des lieux, janvier 2017.
 
 <!-- p. 20 -->
-<!-- entete-page: 8 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Enfin, la complexité tient à la dénomination des instruments utilisés, tantôt qualifiés d’environnementaux en raison de la nature de leur assiette, tantôt ne recevant pas cette qualification bien qu’ayant une finalité environnementale. Certaines redevances peuvent ainsi avoir une assiette et/ou une finalité environnementale.
 
@@ -409,7 +401,6 @@ La notion extensive de finalité environnementale doit également prendre en com
 [^8]: 8 Créée par l’article 131 de la loi de finances pour 1990 (n° 89-935 du 30 décembre 1989). 9 Créée par l’article 174 de la loi n° 2015-992 du 17 août 2015 relative à la transition énergétique pour la croissance verte. 10 Cour des comptes, L’efficience des dépenses fiscales relatives au développement durable, septembre 2016. 11 Comité pour l’économie verte, Comment construire la fiscalité environnementale pour le quinquennat et après 2022 ?, rapport du groupe de travail présidé par Dominique Bureau et Bénédicte Peyrol, 2018. 12 Ce document qui se veut « un état détaillant la stratégie en matière de fiscalité écologique » recense les moyens financiers publics et privés mis en œuvre et leur part dans les prélèvements obligatoires.
 
 <!-- p. 21 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 9 -->
 
 ## I - Une part modeste dans les prélèvements obligatoires
 
@@ -428,7 +419,6 @@ En décomposant notamment les impositions forfaitaires sur les entreprises de r�
 [^13]: 13 Les modalités de comptabilisation des recettes fiscales différant entre la comptabilité budgétaire et la comptabilité nationale, il existe des écarts entre les recettes des différents instruments publiées l’Insee ou Eurostat et les recettes de ces mêmes instruments publiées dans les documents budgétaires. 14 Règlement (UE) n ° 691/2011 du Parlement européen et du Conseil du 6 juillet 2011 relatif aux comptes économiques européens de l’environnement. 15 Source : CGDD, Fiscalité environnementale. Un état des lieux, janvier 2017.
 
 <!-- p. 22 -->
-<!-- entete-page: 10 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 En comptabilité nationale, la fiscalité environnementale représente un produit de 55,95 Md€ en 2018, constitué de taxes sur l’énergie à hauteur de 83 % (46,57 Md€). Elle représente 4,94 % des prélèvements obligatoires (PO), loin derrière les cotisations sociales ou la TVA.
 
@@ -465,7 +455,6 @@ Les recettes de fiscalité environnementale atteignent 2,4 % du PIB en 2018 mais
 Cette croissance est essentiellement due aux différentes mesures affectant la TICPE (alignement de la fiscalité du diesel sur celle de l’essence ; introduction d’une composante carbone notamment – cf. infra).
 
 <!-- p. 23 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 11 -->
 
 ##### Part de la fiscalité environnementale dans le PIB en France
 
@@ -492,7 +481,6 @@ Comme le montre le graphique ci-après, la France se situait en deçà de la moy
 Parmi les grands pays d’Europe occidentale, la France fait partie désormais de ceux qui ont une part de fiscalité environnementale élevée dans le PIB (Royaume-Uni : 2,4 % ; Espagne : 1,8 % ; Allemagne : 1,8 %), l’Italie étant toutefois au-dessus (3,3 % du PIB) en raison du poids de sa fiscalité sur les carburants.
 
 <!-- p. 24 -->
-<!-- entete-page: 12 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### Évolution comparée de la part de la fiscalité environnementale en France et dans l’Union européenne
 
@@ -559,7 +547,6 @@ Source : CPO, à partir de données Eurostat.
 Source : CPO, à partir de données Eurostat.
 
 <!-- p. 25 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 13 -->
 
 ### Des enjeux financiers plus significatifs en intégrant les dépenses fiscales
 
@@ -576,7 +563,6 @@ Le défaut de consolidation des instruments de fiscalité environnementale dans 
 [^16]: 16 Il identifie 45 dépenses fiscales favorables à l’environnement, d’un coût de 4,19 Md€. 17 Les dépenses fiscales sont des dispositions législatives ou réglementaires dont la mise en œuvre entraîne pour l’État une perte de recettes et donc, pour les contribuables, un allégement de leur charge fiscale par rapport à ce qui serait résulté de l’application de la norme, c’est-à-dire des principes généraux du droit fiscal français.
 
 <!-- p. 26 -->
-<!-- entete-page: 14 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 b) Des dépenses fiscales atteignant près de 9 Md€ en 2018
 
@@ -587,7 +573,6 @@ L’essentiel des dépenses fiscales en nombre comme en montant est concentré s
 [^18]: 18 Les dépenses fiscales environnementales se concentrent sur les missions Écologie, développement et mobilité durables (29 dépenses fiscales – 17 favorables, 12 défavorables – pour 4,16 Md€, dont 2,24 Md€ pour les favorables et 1,91 Md€ pour les défavorables) et Agriculture, alimentation, forêt et affaires rurales (2 dépenses fiscales défavorables à l’environnement, représentant 2,26 Md€).
 
 <!-- p. 27 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 15 -->
 
 <!-- tableau id=p027-t206 pages=27 -->
 - **Titre** : Tableau n° 2 : Dépenses fiscales et mesures fiscales dérogatoires relatives à l’environnement
@@ -633,7 +618,6 @@ l’environnement
 La qualification des dépenses fiscales, selon qu’elles sont favorables ou défavorables à l’environnement, résulte d’une classification conventionnelle en fonction des objectifs ou des effets de celles-ci.
 
 <!-- p. 28 -->
-<!-- entete-page: 16 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 L’essentiel des dépenses fiscales défavorables à l’environnement est concentré sur la TICPE (15 mesures pour un total de 5,3 Md€). À l’inverse, la TVA et l’impôt sur le revenu supportent des dépenses fiscales majoritairement favorables à l’environnement : le crédit d’impôt transition énergétique (impôt sur le revenu : 1,68 Md€) et le taux réduit de TVA applicable aux travaux de rénovation énergétique (1,10 Md€).
 
@@ -654,7 +638,6 @@ Pour les produits exonérés ou soumis à un taux réduit de taxe intérieure de
 [^19]: 19 Cour des comptes, L’efficience des dépenses fiscales relatives au développement durable, septembre 2016.
 
 <!-- p. 29 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 17 -->
 
 En revanche, les taux réduits imposés par la directive du 27 octobre 2003 constituent la norme fiscale de référence dès lors qu’ils s’imposent aux États membres.
 
@@ -667,7 +650,6 @@ C’est aussi la TICPE qui porte le plus de mesures déclassées22. En intégran
 [^20]: 20 Les trois dépenses fiscales concernées sont : n° 800101 - Exonération de TICPE utilisés par certains bateaux ; 800102 - Exonération de TICPE pour autoconsommation des produits pétroliers dans les raffineries ; 800109 - Exonération de TICPE pour les produits utilisés comme carburant ou combustible à bord des aéronefs, à l'exclusion des aéronefs de tourisme privé. 21 Selon le tome II de l’Évaluation des voies et moyens, le déclassement d’une dépense fiscale existante a principalement trois explications possibles : – la mesure peut être assimilée au barème de l’impôt ; – la mesure peut être dictée par l’application du droit conventionnel ; – la mesure correspond à des reports d’imposition ou est destinée à éviter certains « frottements fiscaux ». 22 Exonération pour les produits pétroliers utilisés par certains bateaux : 577 M€ ; exonération de l’autoconsommation de produits pétroliers dans les raffineries : 336 M€ ; exonération des produits énergétiques utilisés comme carburant ou combustible à bord des aéronefs : 3 407 M€.
 
 <!-- p. 30 -->
-<!-- entete-page: 18 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### Évolution du coût des dépenses fiscales afférentes à la TICPE
 
@@ -700,7 +682,6 @@ En France, les taxes à vocation purement comportementale ne font l’objet d’
 [^23]: 23 C’est notamment le cas pour les dépenses fiscales relatives à la TICPE qui prennent la forme d’un remboursement (comme le remboursement de TICPE en faveur du transport routier de marchandises) : remboursement de la différence entre le tarif de droit commun et un tarif de remboursement intérieur. Cf. infra chapitre III.
 
 <!-- p. 31 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 19 -->
 
 Pour autant, comme l’avait fait le Conseil des impôts dans son rapport de 2005, d’autres instruments peuvent être assimilés à la fiscalité environnementale, au-delà du périmètre retenu par la comptabilité nationale24 : c’est le cas notamment du versement transport (8,5 Md€) et des taxes et redevances d’enlèvement des ordures ménagères (7,66 Md€). L’ensemble de ces instruments assimilables à la fiscalité environnementale représente environ 17,9 Md€ en 2018.
 
@@ -747,7 +728,6 @@ Ce montant intègre les taxes environnementales au sens de la comptabilité nati
 [^24]: 24 Autres instruments comptabilisés dans le périmètre élargi : TEOM, REOM, taxe d’aménagement, taxe sur les installations nucléaires de base, taxe sur les nuisances sonores aériennes, redevances cynégétiques, versement transport.
 
 <!-- p. 32 -->
-<!-- entete-page: 20 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ## II - La place prépondérante des taxes sur l’énergie
 
@@ -778,7 +758,6 @@ Les taxes sur les transports représentent, quant à elles, 11 % des recettes de
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 21 -->
 
 Les taxes sur l’énergie se décomposent en deux ensembles principaux25. Le premier est assis sur la consommation de l’électricité et atteint 10,21 Md€ en 2018, composé essentiellement de la taxe sur la consommation finale d’électricité (TCFE) pour 2,13 Md€ et de la contribution au service de public de l’électricité (CSPE) pour 7,71 Md€. La CSPE est le fruit de la fusion en 2015 de l’ancienne CSPE (qui avait vocation à financer le développement des énergies renouvelables) et de la taxe intérieure sur la consommation finale d’électricité (TICFE)26.
 
@@ -787,7 +766,6 @@ Le deuxième ensemble regroupe des taxes sur les énergies fossiles27, au premie
 [^25]: 25 Un troisième ensemble hétérogène représente des montants plus modestes. Il est notamment constitué des impositions forfaitaires sur les entreprises de réseaux (IFER) (1,35 Md€ en 2018), de la taxe sur l'utilisation des voies navigables (dont taxe hydraulique) (0,18 Md€ en 2018) et de l’imposition sur les pylônes (0,26 Md€ en 2018). 26 La taxe intérieure de consommation finale d’électricité (TICFE), créée en 2012, est régie par l’article 266 quinquies C du Code des douanes. Son assiette a été élargie par la loi de finances rectificative 2015 afin de correspondre à l’ancienne CSPE. 27 Les taxes intérieures de consommation sont des accises. Leur assiette porte sur une quantité consommée, et non sur une valeur. 28 La taxe intérieure de consommation sur le gaz naturel (TICGN), en vigueur depuis 1986, est régie par l’article 266 quinquies du code des douanes. 29 La taxe intérieure de consommation sur les charbons, instaurée au 1er juillet 2007, est régie par l’article 266 quinquies B du code des douanes. 30 La recette de TICPE était de 28,2 Md€2018 en 2006, tandis qu’elle était de 24,8 Md€2018 en 2014.
 
 <!-- p. 34 -->
-<!-- entete-page: 22 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### Évolution du rendement total de la TICPE en euros constants
 
@@ -820,7 +798,6 @@ Le taux de taxation implicite de l’énergie en France32 connaît la même dyna
 [^31]: 31 La TICGN est assise sur la quantité d’énergie livrée, exprimée en mégawattheures (MWh) après déduction des quantités non taxables. 32 Cet indicateur est le ratio entre les recettes fiscales de l’énergie et la consommation d’énergie finale calculé pendant une année civile. Il mesure les impôts prélevés sur l’utilisation de l’énergie qui contribue à stimuler l’efficacité énergétique. Les recettes fiscales de l’énergie sont mesurées en euros, tandis que la consommation d’énergie finale est exprimée en tonnes d’équivalent pétrole (tep).
 
 <!-- p. 35 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 23 -->
 
 ##### Évolution du taux de taxation implicite de l’énergie
 
@@ -857,7 +834,6 @@ Les produits énergétiques sont soumis à un double régime de taxation, l’un
 [^33]: 33 Au sens du droit européen, l’« accise » peut être définie comme un impôt indirect frappant la consommation des produits mentionnés à l’article 1er de la directive 2008/118/CE (produits énergétiques et électricité, alcool et boissons alcoolisées, tabacs manufacturés).
 
 <!-- p. 36 -->
-<!-- entete-page: 24 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 a) Le cadre juridique européen
 
@@ -870,7 +846,6 @@ Dans la perspective de l’achèvement du marché unique en 1992, les directives
 [^34]: 34 CJUE, 4 mars 2015, Ministero dell’Ambiente e della Tutela del Territorio e del Mare e.a. contre Fipa Group Srl e.a., aff. C-534/13 (§ 41). 35 Dérogation à la procédure législative ordinaire prévue au a) du 2 de l’article 192 TFUE. 36 Le 15 janvier 2019, la Commission européenne a publié une communication « Vers un processus décisionnel plus efficace et plus démocratique en matière de politique fiscale dans l'Union » (COM(2019) 8 final), tendant à soumettre notamment à la majorité qualifiée les questions de fiscalité relative à la lutte contre le changement climatique, la protection de l’environnement, l’amélioration de la santé publique et la politique des transports.
 
 <!-- p. 37 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 25 -->
 
 La directive 2008/118/CE39 fixe le régime général des accises applicables aux produits énergétiques, aux alcools et aux tabacs. Elle prévoit ainsi l’exigibilité et le redevable de la taxe ainsi que les régimes d’exonération ou de suspension des droits.
 
@@ -897,7 +872,6 @@ Alors que la Commission européenne avait envisagé, dès octobre 1991, de crée
 [^37]: 37 Directive 2003/96/CE du Conseil du 27 octobre 2003 restructurant le cadre communautaire de taxation des produits énergétiques et de l’électricité. 38 Cette liste est transposée, en France, aux tableaux B et C de l’article 265 du code des douanes. 39 Directive 2008/118/CE du Conseil du 16 décembre 2008 relative au régime général d’accise et abrogeant la directive 92/12/CEE.
 
 <!-- p. 38 -->
-<!-- entete-page: 26 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Jusqu’à présent, le cadre juridique européen de taxation de l’énergie n’a donc pas été spécifiquement orienté vers la réduction des émissions de gaz à effet de serre et des pollutions. Il n’offre donc pas, par lui-même, des moyens de « verdir » la fiscalité énergétique, sans pour autant empêcher les États membres de le faire. La fixation de tarifs plancher par la directive du 27 octobre 2003 laisse aux États membres des marges de manœuvre pour instaurer des mesures de taxation de l’énergie ayant spécifiquement une finalité environnementale. Cependant, plusieurs contraintes issues des directives et précisées par la CJUE s’imposent aux États.
 
@@ -910,7 +884,6 @@ Si les États membres peuvent fixer librement les tarifs des accises sous réser
 [^40]: 40 CJCE, 10 juin 1999, Braathens Sverige AB, aff. C-346/97 qui se rapporte à la directive de 1992. 41 C’est le choix qu’a fait la France en 2014 d’intégrer la fiscalité carbone au sein-même des tarifs de taxes intérieure de consommation des énergies fossiles.
 
 <!-- p. 39 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 27 -->
 
 Sous ces réserves qui sont loin d’être négligeables, les États membres demeurent libres de respecter les niveaux minimaux de taxation européens en cumulant les effets d’une ou plusieurs taxes indirectes, y compris sous une forme incitative.
 
@@ -925,7 +898,6 @@ Dans sa décision n° 2009-599 DC du 29 décembre 2009 relative à la loi de fin
 [^42]: 42 CJUE, 25 juillet 2018, Messer France SAS, aff. C-103/17. Elle a en effet relevé que l’affectation du produit de la taxe à une entité gestionnaire particulière (un compte de la Caisse des dépôts et consignations) et la détermination de son montant par référence aux dépenses à couvrir ne permettaient pas, à elles seules, de valider la totalité du dispositif, dès lors que sur les trois actions financées, les deux dernières étaient des « dépenses à caractère général » susceptibles d’être financées par le produit de taxes de toute nature et ne correspondaient donc pas à une finalité spécifique. 43 Sur le principe d’égalité devant l’impôt, voir Olivier Fouquet, « Le Conseil constitutionnel et le principe d’égalité devant l’impôt », Nouveaux cahiers du Conseil constitutionnel, n° 33, octobre 2011.
 
 <!-- p. 40 -->
-<!-- entete-page: 28 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### Fiscalité environnementale et Constitution
 
@@ -938,7 +910,6 @@ Le juge constitutionnel s’assure aussi que l’avantage fiscal consenti ne fai
 [^44]: 44 Par exemple, décision n° 84-184 DC du 29 décembre 1984 (cons. 25). 45 Cons. const., décision n° 2000-441 DC du 28 décembre 2000 (cons. 32 à 38). 46 Décision n° 2007-555 DC du 16 août 2007 (cons. 20).
 
 <!-- p. 41 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 29 -->
 
 Le contrôle d’une taxe de rendement et d’une taxe comportementale au
 
@@ -962,7 +933,6 @@ La TICPE porte sur les différents produits pétroliers (fioul, essence, etc.) p
 [^47]: 47 Commentaire aux Cahiers de la décision n° 2017-758 DC du 28 décembre 2017 (p. 18). 48 Commentaire aux Cahiers de la décision n° 2017-758 DC du 28 décembre 2017 (p. 18).
 
 <!-- p. 42 -->
-<!-- entete-page: 30 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 La TICGN est collectée par les fournisseurs de gaz naturel auprès des consommateurs finaux. Jusqu’au 1er avril 2014, le gaz naturel utilisé pour la consommation des particuliers était exonéré de TICGN. Aujourd’hui, toutes les livraisons destinées à des particuliers, qu’il s’agisse de consommation individuelle ou collective, sont soumises à cette taxe.
 
@@ -981,7 +951,6 @@ Si le tarif réel de la TIPP est resté assez stable au cours des années 1960 e
 [^51]: 51 Transposition par la loi de finances rectificative pour 2007.
 
 <!-- p. 43 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 31 -->
 
 La TIPP a également été mobilisée à des fins d’allègement de la fiscalité au tournant des années 2000 : ainsi, le rattrapage du différentiel de taxation entre le gazole et l’essence engagé en 1998 a été supprimé en 2000, de même que les tarifs de TIPP sur le fioul domestique ont été abaissés et un mécanisme de TIPP flottante a été introduit53.
 
@@ -998,7 +967,6 @@ Ayant fait débat lors de la campagne pour l’élection présidentielle de 2012
 [^52]: 52 Après les chocs pétroliers de 1973 et 1979 et l’envolée du prix du baril, la surproduction de pétrole due au ralentissement de l’économie a entraîné une baisse brutale du prix du brut dans la première moitié des années 1980. 53 Sur la présentation de ces mesures, voir par exemple Gaël Dupont, Henri Sterdyniak, Jacques Le Cacheux, Vincent Touzé, « La réforme fiscale en France : bilan et perspectives », Revue de l’OFCE, n° 75, 2000.
 
 <!-- p. 44 -->
-<!-- entete-page: 32 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Outre son coût, la mesure est peu efficace, car elle rend la consommation insensible au prix, puisque celui-ci est administré par l’État et que les pays producteurs sont incités à maintenir des prix élevés au détriment des pays importateurs.
 
@@ -1013,7 +981,6 @@ Le produit des trois taxes nationales sur les énergies fossiles (TICPE, TICGN, 
 [^54]: 54 Gaël Callonnec, Hervé Goëdard, Patrick Jolivet, « La contribution climat-solidarité. Une taxe carbone pour la transition écologique et pour plus de solidarité fiscale », Ademe, mars 2019. 55 La taxe spéciale sur les carburants (TSC) dans les départements d’outre-mer (550,7 M€ en 2018) n’est pas retenue dans la présente analyse. 56 L’abonnement à la fourniture de gaz naturel se voit toutefois appliquer le taux réduit (5,5 %) pour tous les consommateurs. Si elle est supérieure à 36 kVA, le taux normal est appliqué sur toute la facture.
 
 <!-- p. 45 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 33 -->
 
 ##### Répartition du bénéfice du rendement de la fiscalité énergétique fossile nationale en 2018
 
@@ -1052,7 +1019,6 @@ Le compte d’affectation spéciale (CAS) « Transition énergétique » a été
 [^57]: 57 Jusqu’en 2015, la compensation des charges de service public dues par les entreprises des secteurs de l’électricité et du gaz – dispositifs de soutien aux énergies renouvelables (EnR), solidarité énergétique et dispositifs sociaux essentiellement - était assurée par des contributions spécifiques sur la consommation finale d’électricité et de gaz : la contribution au service public de l’électricité (CSPE) ; deux contributions sur la consommation finale de gaz naturel – contribution au tarif spécial de solidarité (CTSS), et contribution biométhane.
 
 <!-- p. 46 -->
-<!-- entete-page: 34 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 À compter de 2017, les règles d’affectation du CAS « Transition énergétique » ont été modifiées pour se conformer au régime européen des aides d’État58. En 2017, les fractions du produit de la TICFE59 et de la TICGN ont été remplacées par l’affectation d’une fraction de TICPE et d’une fraction du produit de la TICC plafonnée à 1 M€, auxquels ont été ajoutés les revenus tirés par l’État de la mise aux enchères des certificats d’origine (32 M€ prévus en 2019). La fraction de TICPE affectée au CAS a été de 6,9 Md€ en 2017 et de 6,6 Md€ en 2018. 7,2 Md€ sont prévus en 2019.
 
@@ -1063,7 +1029,6 @@ Instrument de rendement, la TIPP/TICPE a été mobilisée comme vecteur budgéta
 [^58]: 58 Cf. supra, analyse juridique de l’arrêt de la CJUE du 25 juillet 2018, Messer France SAS. 59 À compter de 2017, le produit de la TICFE a été reversé au budget général de l’État en contrepartie de l’affectation d’une fraction du produit de la TICPE au CAS-TE. 60 La compensation des transferts de compétences aux collectivités territoriales s’est traduit par une perte de recettes de TICPE pour l’État, sauf pour les modulations offertes aux régions qui ont consisté en une majoration optionnelle des tarifs.
 
 <!-- p. 47 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 35 -->
 
 ##### Évolution de l’utilisation du rendement de la TICPE (2000-2018)
 
@@ -1098,7 +1063,6 @@ Les affectations aux collectivités territoriales ont vocation à compenser des 
 [^61]: 61 Par l’article 59 de la loi de finances pour 2004. 62 Par l’article 52 de la loi de finances pour 2005, complété par l’article 40 de la loi de finances pour 2006. 63 Supprimée par l’article 89 de la loi de finances rectificative pour 2016 qui a fixé les tarifs au niveau du plafond de l’ancienne modulation. 64 L’article 94 de la loi de finances pour 2010 prévoit l’instauration d’une majoration plafonnée des tarifs de taxe intérieure sur les carburants dont les recettes « sont exclusivement affectées au financement d’une infrastructure de transport durable, ferroviaire ou fluvial, mentionnée aux articles 11 et 12 de la loi n° 2009-967 du 3 août 2009 de programmation relative à la mise en œuvre du Grenelle de l’environnement ».
 
 <!-- p. 48 -->
-<!-- entete-page: 36 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 La part versée à l’Agence de financement des infrastructures de France (AFITF), mise en place en 2015, vise à compenser l’impact financier de l’abandon de l’écotaxe poids lourds sur la trajectoire de recettes de l’établissement et à assurer le paiement des indemnités de sortie du contrat de partenariat relatif à la mise en place de cette écotaxe.
 
@@ -1115,7 +1079,6 @@ La signature du protocole de Kyoto en 1997 a permis d’engager une dynamique vi
 Après le protocole de Montréal de 1987 relatif aux substances qui appauvrissent la couche d’ozone, la convention cadre des Nations unies sur les changements climatiques, adoptée lors du Sommet de la terre à Rio de Janeiro le 9 mai 1992, a entrepris de limiter les émissions de dioxyde de carbone et d’autres gaz à effet de serre, les États parties à cet accord s’engageant à mettre en œuvre des programmes nationaux et/ou régionaux.
 
 <!-- p. 49 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 37 -->
 
 L’accord de Rio trouve sa concrétisation dans le protocole de Kyoto, signé le 11 décembre 1997 et entré en vigueur le 16 février 2005, aux termes duquel les États parties souscrivent des engagements chiffrés en termes de réduction des émissions de gaz à effet de serre (- 5 % en 2012 par rapport au niveau de 1990). Pour aider les pays développés à atteindre leurs objectifs, le protocole prévoit la création d’un marché carbone international reposant sur l’attribution, à partir de 2008, de quotas de carbone par pays. Si les émissions réelles d’un pays sont supérieures ou inférieures à son objectif, le pays peut racheter ou revendre des quotas.
 
@@ -1134,7 +1097,6 @@ L’Union européenne a mis en place, en 2005, un système d’échange de quota
 Ce système couvre environ 45 % des émissions de l’Espace économique européen (soit 1,8 MdtCO2e, dont 107 MtCO2e en France) et touche 11 000 installations grandes consommatrices d’énergie (centrales électriques et industries) et des compagnies aériennes opérant des liaisons entre pays de l’EEE, dont 1 280 en France. Le système tolère peu d’exceptions en termes de secteurs couverts et cible les gaz à effet de serre, à savoir le dioxyde de carbone (CO2), le protoxyde d’azote (N2O, issu de la production d‘acide nitrique, d’acide adipique, de glyoxal et d’acide glyoxylique) et les hydrocarbures perfluorés (PFC) issus de la production d‘aluminium.
 
 <!-- p. 50 -->
-<!-- entete-page: 38 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Entre 2008 et 2017, le prix de la tonne de CO2 est passé de 20 € à 5 €. En 2019, il se rapproche de 25 €. On estime souvent qu’un signal-prix de 30 € est nécessaire pour que les industriels modifient leur façon de produire pour la rendre plus propre.
 
@@ -1143,7 +1105,6 @@ Pour la phase 3 (2013-2020), la mise aux enchères est la méthode par défaut p
 [^65]: 65 La directive SEQE-UE dispose qu’au moins 50 % des recettes des enchères doivent être utilisés par les États membres dans des actions liées au climat et à l’énergie. Selon la Commission européenne, les États membres ont consacré ou envisagé de consacrer 80 % environ de ces recettes à des fins précises liées au climat et à l’énergie en 2017 (Rapport de la Commission européenne sur le fonctionnement du marché européen du carbone, décembre 2018). En France, les produit des enchères s’est élevé à 830 M€ en 2018, dont 550 M€ ont été affectés à l’ANAH au profit des opérations d’aide à la rénovation énergétique.
 
 <!-- p. 51 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 39 -->
 
 La phase 4 (2021-2030) prévoit notamment une baisse du nombre total de quotas de de 2,2 % par an à partir de 2021, contre 1,74 % actuellement, ainsi qu’une augmentation du nombre de quotas mis en réserve et un meilleur ciblage des secteurs exposés à des fuites de carbone.
 
@@ -1160,7 +1121,6 @@ D’autres outils peuvent être mobilisés pour inciter aux investissements perm
 [^66]: 66 Rapport de la commission présidée par Alain Quinet, La valeur tutélaire du carbone. Centre d’analyse stratégique, 2009. 67 Le taux de taxation effectif global des produits fossiles socialement souhaitable peut quant à lui être supérieur à la valeur tutélaire du carbone car l’utilisation de produits
 
 <!-- p. 52 -->
-<!-- entete-page: 40 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Dans son rapport de 2009 sur La valeur tutélaire du carbone, la commission présidée par Alain Quinet avait préconisé une valeur de la tonne de carbone de 100 € en 2030, montant par la suite repris par la loi de transition énergétique pour la croissance verte du 17 août 2015.
 
@@ -1173,7 +1133,6 @@ La valeur de l’action pour le climat à l’horizon 2030 a été revue par une
 fossiles est aussi à l’origine d’externalités négatives non liées au climat, comme la pollution de l’air, la congestion du trafic routier ou le bruit (cf. infra, chapitre III). 68 France stratégie, La valeur de l’action pour le climat. Une valeur tutélaire du carbone pour évaluer les investissements et les politiques publiques, Rapport de la commission présidée par Alain Quinet, février 2019.
 
 <!-- p. 53 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 41 -->
 
 ##### Tableau n° 5 : Répartition des émissions mondiales de CO2
 
@@ -1184,7 +1143,6 @@ Fin 2018, au niveau mondial, 25 pays avaient mis en place une taxe carbone. Au s
 Dans l’ensemble, les instruments de tarification du carbone n’assurent qu’une couverture limitée des émissions mondiales. Ainsi, selon la Banque mondiale, moins de 15 % des émissions mondiales de carbone sont couvertes en 2018 par un instrument de tarification du carbone. De fait, parmi les principaux émetteurs, rares sont les pays dotés d’un système de tarification du carbone. Les États-Unis et la Chine ne disposent que de systèmes régionaux parcellaires de tarification du carbone
 
 <!-- p. 54 -->
-<!-- entete-page: 42 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### Part des émissions mondiales de carbones couvertes par des instruments de tarification du carbone
 
@@ -1234,14 +1192,12 @@ Si la plupart des pays ont choisi d’adosser la taxe carbone à la fiscalité e
 Les taux appliqués dans les différents pays présentent aussi de fortes disparités. Selon les pays, les tarifs appliqués à la tonne de carbone varient de 1 à 139 $ en 2018.
 
 <!-- p. 55 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 43 -->
 
 ##### Taux nominaux de la tarification carbone, montant des recettes et part des émissions couvertes
 
 Note de lecture : la taille de cercles est proportionnelle aux recettes de la taxe carbone, l’axe des abscisses représente la part des émissions couvertes, tandis que l’axe des ordonnées représente les taux nominaux appliqués. Les cercles bleus correspondent à des taxes carbone, les cercles verts à des systèmes d’échange de quotas d’émissions. Source : Banque mondiale, State and Trends of Carbon Pricing, 2018.
 
 <!-- p. 56 -->
-<!-- entete-page: 44 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 La composante carbone française apparaît volontariste puisque le taux nominal compte parmi les plus élevés et les recettes fiscales recouvrées sont substantielles, au regard des comparaisons étrangères.
 
@@ -1258,7 +1214,6 @@ En 2000, le Conseil constitutionnel a censuré le projet d’extension de la tax
 En 2009, le projet de loi de finances pour 2010 prévoyait la création d’une contribution climat-énergie. Issue des conclusions du Grenelle de l’environnement en 2007 et des travaux d’un groupe d’experts présidé par Michel Rocard, la taxe devait peser sur la consommation d’énergies fossiles, notamment l’essence, le fioul, le gaz et le charbon utilisés ou destinés à être utilisés comme carburants ou combustibles. Les tarifs devaient être calculés sur la base d’un prix de la tonne de carbone initialement fixé à 17 €, progressivement croissant. Le produit de la taxe carbone prélevé sur les ménages, y compris le surcroît de TVA induit par sa mise en place, devait faire l’objet d’une redistribution intégrale et forfaitaire, par la création d’un crédit d’impôt en faveur de l’ensemble des ménages. Pour les personnes non imposables, ce crédit d’impôt devait être restitué sous la forme d’un « chèque vert ». La taxe a été censurée par le Conseil constitutionnel, au motif que les activités assujetties représentaient moins de la moitié de la totalité des émissions, en raison des nombreuses exonérations prévues69.
 
 <!-- p. 57 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 45 -->
 
 ##### 2 - Le choix d’inclure une composante carbone dans la fiscalité énergétique préexistante et de définir une trajectoire de hausse progressive
 
@@ -1271,7 +1226,6 @@ La loi de finances pour 2014 a fixé une valeur initiale du carbone incorporé a
 [^69]: 69 Décision n° 2009-599 DC du 29 décembre 2009. Cf. supra. 70 La détermination du tarif additionnel de fiscalité énergétique est fondée sur le contenu en CO2 de la combustion par litre et non par kilomètre : 2,287 kg de CO2 pour l’essence sans plomb ; 2,651 kg de CO2 pour le gazole routier70. Ces valeurs sont conventionnellement utilisées pour calculer la valeur monétaire de tarif de TICPE correspondant à la valeur sous-jacente de la tonne de CO2. Source : ministère de l’Écologie – Ademe, Information CO2 des prestations de transport, octobre 2012 ; Évaluations préalables des articles du projet de loi de loi de finances pour 2018 (article 9).
 
 <!-- p. 58 -->
-<!-- entete-page: 46 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ### Le moratoire intervenu fin 2018
 
@@ -1304,7 +1258,6 @@ Source : Loi de finances initiale pour 2014 et loi de finances initiale pour 201
 L’évaluation préalable des articles du projet de loi de finances pour 2018 ne fondait pourtant pas la hausse de la trajectoire de la composante carbone sur un renforcement des objectifs climatiques, mais plutôt sur un objectif de rendement71. Le surplus de recettes était estimé à plus de 14 Md€ à l’horizon 2022.
 
 <!-- p. 59 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 47 -->
 
 ##### Surplus de recettes attendu de la révision des tarifs de la TICPE, de la TICGN et de la TICC prévue par le PLF 2018
 
@@ -1345,7 +1298,6 @@ En premier lieu, la hausse des prix mondiaux a été forte.
 [^71]: 71 L’évaluation préalable de l’article 9 du projet de loi de finances précise : « Les valeurs de la tonne de carbone sont, elles, fixées en fonction des objectifs budgétaires ».
 
 <!-- p. 60 -->
-<!-- entete-page: 48 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### Évolution du cours du brent (mai 2018-juillet 2019)
 
@@ -1358,7 +1310,6 @@ En troisième lieu, d’autres pays, comme la Suède ou le Royaume-Uni, ont choi
 La Suède a inscrit en effet sa trajectoire sur une période de plus de 20 ans, débutant en 1991 à 27 € par tonne et allant jusqu’à 120 € par tonne en 2018, soit un taux de croissance annuel moyen (TCAM) de 5,7 % de la valeur carbone. La France, au contraire, a initié sa trajectoire en 2014 avec une valeur de la tonne carbone fixée à 7 € et prévu une augmentation jusqu’à 44,6 € par tonne (hors TVA) en 2018, soit un TCAM de 58,9 %.
 
 <!-- p. 61 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 49 -->
 
 ##### Trajectoires comparées de la tonne carbone en Suède et en France (1991-2022)
 
@@ -1399,7 +1350,6 @@ La fiscalité environnementale, telle que définie par Eurostat et la comptabili
 Les enjeux fiscaux totaux excèdent néanmoins ce périmètre et s’élèvent à 87 Md€ si l’on ajoute les dépenses fiscales liées à l’environnement (13 Md€) ainsi que d’autres instruments fiscaux présentant un lien avec l’environnement sans toutefois être répertoriés comme tels par la comptabilité nationale (18 Md€).
 
 <!-- p. 62 -->
-<!-- entete-page: 50 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Si la fiscalité environnementale a longtemps été moins élevée en France que dans la plupart des pays européens, la tendance s’est inversée depuis 2014 avec la montée en charge du rendement de la TICPE, de telle sorte que, hors Italie, la France est aujourd’hui, parmi les grands pays d’Europe occidentale, un de ceux dont la part de la fiscalité environnementale est la plus élevée dans le PIB (2,4 % du PIB en 2018).
 
@@ -1414,7 +1364,6 @@ Présentée comme une taxe incitative, la composante carbone a été assortie à
 [^72]: 72 La taxe intérieure de consommation sur les produits énergétiques (TICPE), la taxe intérieure sur la consommation de gaz naturel (TICGN) et la taxe intérieure sur la consommation des charbons (TICC). 73 Outre la France, l’Allemagne, le Royaume-Uni, l’Italie et l’Espagne.
 
 <!-- p. 63 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 51 -->
 
 # Chapitre II
 
@@ -1433,7 +1382,6 @@ L’utilisation de ressources collectées doit prendre en compte l’érosion de
 [^74]: 74 La neutralité carbone désigne une situation dans laquelle les émissions de CO2 d’origine humaine sont compensées par des quantités équivalentes de CO2 absorbées par des « puits de carbone », soit naturels (forêts, stockage carbone dans les sols, etc.), soit technologiques (capture et séquestration du carbone sur des sites industriels ou diffuse en puisant le carbone dans l’air, etc.).
 
 <!-- p. 64 -->
-<!-- entete-page: 52 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ## I - Des objectifs environnementaux plus ambitieux, inatteignables sans changements de comportements
 
@@ -1472,7 +1420,6 @@ Source : CPO, à partir de données OCDE (émissions nationales totales de gaz �
 Ce constat global n’en masque pas moins des disparités importantes dans les taux d’effort des entreprises et des ménages.
 
 <!-- p. 65 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 53 -->
 
 ##### 1 - Des objectifs nationaux définis en cohérence avec l’accord de Paris sur le climat
 
@@ -1485,7 +1432,6 @@ Premier traité international de portée universelle sur le réchauffement clima
 Dans la continuité de ces engagements, la France a procédé en 2018-2019 à la révision périodique de ses documents de programmation stratégique en matière environnementale. Ainsi, à la suite du Plan Climat de juillet 2017, elle a publié fin 2018 le projet de deuxième stratégie nationale bas-carbone (SNBC). Ces deux documents ont alimenté le projet de programmation pluriannuelle de l’énergie (PPE), publiée en janvier 2019. Depuis la loi du 23 août 2015 pour la transition énergétique et la croissance verte, la PPE est le document central de planification, énonçant pour cinq ans les grandes priorités en matière de transition énergétique.
 
 <!-- p. 66 -->
-<!-- entete-page: 54 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Figure 1 : Articulation entre les différents documents de programmation environnementale
 
@@ -1498,7 +1444,6 @@ Ces nouveaux objectifs sont d’ores et déjà inscrits dans le projet de loi re
 [^75]: 75 La nouvelle présidente de la Commission européenne, lors de son discours d’investiture devant le Parlement européen, le 16 juillet 2019, a confirmé son soutien à la neutralité carbone en 2050 qui, dit-elle, sera inscrite dans la « première loi européenne sur le climat », et soutenu un objectif plus ambitieux de réduction des émissions de CO2, de 50 % en 2030, « voire de 55 % ».
 
 <!-- p. 67 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 55 -->
 
 ##### 2 - La nécessité d’une réduction forte des émissions pour l’ensemble des secteurs
 
@@ -1513,7 +1458,6 @@ Le bilan provisoire du premier budget carbone 2015-2018 indique un dépassement 
 [^76]: 76 L’unité « MtCO2e » (million de tonne d’équivalent CO2) permet de ramener les volumes d’émissions des différents gaz à effet de serre à une unité commune, le facteur de conversion étant basé sur la contribution de chaque gaz au réchauffement climatique en comparaison au CO2.
 
 <!-- p. 68 -->
-<!-- entete-page: 56 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Source : projet de Stratégie nationale bas carbone, décembre 2018.
 
@@ -1526,7 +1470,6 @@ Ces budgets supposent donc des changements majeurs et rapides dans les comportem
 Si la France a réussi à engager une dynamique de baisse des émissions de gaz à effet de serre depuis 1990, les derniers résultats indiquent un retard sur les objectifs, en particulier dans les secteurs des transports et du bâtiment.
 
 <!-- p. 69 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 57 -->
 
 ##### 1 - Un découplage entre croissance économique et émissions depuis 1990
 
@@ -1565,7 +1508,6 @@ Ces résultats traduisent une diminution de l’intensité carbone de l’écono
 [^77]: 77 La valeur ajoutée de l’industrie a augmenté en France entre 2000 et 2017 de 36 Md€ en euros courants alors que celle de l’industrie allemande a augmenté sur la même période de 281 Md€. (source : Insee, Tableaux de l’économie française - 2019).
 
 <!-- p. 70 -->
-<!-- entete-page: 58 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### 2 - Des retards sur les objectifs, en particulier sur les transports et le bâtiment
 
@@ -1586,7 +1528,6 @@ Les secteurs du bâtiment et du transport, qui sont parmi les plus émetteurs ho
 Pour le bâtiment, les émissions ont diminué de 8 % entre 1990 et 2018, sous l’effet d’évolutions de sens contraire. Les émissions liées à la consommation d’énergie ont baissé grâce aux gains d’efficience énergétique des bâtiments et à l’amélioration du contenu carbone de l’énergie, le gaz fossile s’étant substitué au fioul et au charbon. Ces gains ont toutefois été compensés par une hausse des surfaces à chauffer ainsi que par la forte hausse des gaz fluorés utilisés pour refroidir les bâtiments.
 
 <!-- p. 71 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 59 -->
 
 Pour le transport, les émissions ont augmenté de 10 % entre 1990 et 2018 car les gains d’efficacité énergétique des véhicules ou de contenu carbone de l’énergie finale n’ont pas suffi face à la croissance de la demande et à la baisse du taux d’occupation des véhicules. En dehors de la période 1995-2010, durant laquelle la part modale du train a crû de trois points pour les voyageurs, les reports modaux ont été en faveur des modes très carbonés, notamment les deux-roues motorisés et les poids lourds78.
 
@@ -1597,7 +1538,6 @@ Le transport aérien intérieur représentait 2,8 % des émissions de CO2 (4,8 M
 [^78]: 78 Ministère de la transition écologique et solidaire, Les chiffres clés du transport, édition 2019. 79 Elle a développé, en coopération avec le Centre interprofessionnel technique d’études de la pollution atmosphérique (CITEPA), un calculateur, appelé Tarmaac (Traitements et analyses des rejets émis dans l’atmosphère par l’Aviation civile), afin d’établir l’inventaire des émissions du transport aérien dans le cadre de la mise en œuvre du protocole de Kyoto, mais aussi pour quantifier les émissions moyennes par passager équivalent pour les principales lignes aériennes commerciales en France, qui permet de quantifier les émissions de CO2 selon le type d’avion, le type de moteur, la liaison (origine-destination), le temps de roulage, etc. 80 En 2017, les émissions de CO2 pour le transport aérien en France se sont élevées à 21,9 Mt, dont 17,4 Mt (79,6 %) pour le transport aérien international (estimation) et 4,5 Mt (20,4 %) pour le transport intérieur. Avec l’aviation non commerciale, on arrive à un total de 22,5 Mt contre 20,7 Mt en 2000. 81 Communication du 28 novembre 2018, COM (2018) 773.
 
 <!-- p. 72 -->
-<!-- entete-page: 60 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ## II - Un effet limité sur les équilibres macroéconomiques, mais une contribution significative à la réduction des émissions de gaz à effet de serre
 
@@ -1616,7 +1556,6 @@ Un second ensemble de travaux analyse les effets spécifiques de la mise en œuv
 [^82]: 82 Suphi Sen & Herman R. J. Vollebergh, 2016. « The Effectiveness of Taxing Carbon Content of Energy Consumption », CESifo Working Paper Series 6003, CESifo Group Munich. 83 Nicholas Rivers, Brandon Schaufele, Salience of Carbon Taxes in the Gasoline Market, 2014. 84 Julius J. Andersson, Cars, Carbon Taxes and CO2 Emissions, Department of Geography and Environment, London School of Economics and Political Science, March 2017.
 
 <!-- p. 73 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 61 -->
 
 En orientant les investissements vers la recherche d’une meilleure efficacité énergétique (isolation d’un bâtiment, remplacement des passoires énergétiques) ou vers le développement des énergies propres (installation d’une chaudière fonctionnant aux énergies renouvelables), la fiscalité carbone cherche à créer des effets de substitution. L’impact de la fiscalité carbone sur les émissions de gaz à effet de serre doit être évalué en tenant compte à la fois des possibilités de substitution au niveau microéconomique et des risques d’effet rebond86. Il est aussi dépendant du bouclage macroéconomique, puisque les émissions sur le territoire national demeurent liées au niveau d’activité économique et à la structure sectorielle de l’économie, tant que celle-ci n’est pas totalement découplée des émissions de gaz à effet de serre.
 
@@ -1627,7 +1566,6 @@ L’analyse de l’impact macroéconomique se mesure en écart par rapport à un
 [^85]: 85 Cette étude souligne que l’effet aurait été plus important en l’absence de compensation de la hausse de fiscalité carbone par une baisse des accises sur le transport entre 2000 et 2005. 86 C’est-à-dire le fait que l’amélioration de l’efficacité énergétique d’une technologie peut conduire à une utilisation accrue de celle-ci, et donc à une baisse des émissions moindre qu’anticipée. 87 Par exemple les coûts d’investissements nécessaires pour s’adapter au changement climatique, la baisse de la productivité du travail, la modification des rendements agricoles, l’impact sur la santé, la baisse de la biodiversité, etc. Ainsi, dans son rapport « Global warming of 1.5°C » publié en octobre 2018, le GIEC estime qu’il y aurait un risque élevé sur l’activité économique et la biodiversité si les températures de fin de siècle excédaient celles de l’ère préindustrielle d’une valeur comprise dans une fourchette entre 1,5 à 2,5 C. Il estime qu’une trajectoire limitant le réchauffement à 1,5° au lieu de 2° à la fin du siècle comparé à l’ère préindustrielle pourrait éviter une perte de PIB de 1,5 % à 2 % en milieu de siècle et de 3,5 % à la fin du siècle.
 
 <!-- p. 74 -->
-<!-- entete-page: 62 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 L’analyse des impacts macroéconomiques de la fiscalité carbone est aussi fortement influencée par la situation de l’économie. De même, les hypothèses concernant la flexibilité des salaires et l’élasticité de la demande de travail des entreprises aux salaires réels sont importantes dans l’évaluation macroéconomique de long terme88.
 
@@ -1642,7 +1580,6 @@ Du côté de la demande, une hausse de la taxe carbone réduit le pouvoir d’ac
 [^88]: 88 Voir Gaël Callonnec et Matthieu Combaud, Les effets macroéconomiques et environnementaux de la fiscalité carbone, Rapport particulier n° 4 du CPO, 2019. 89 Selon l’Ademe, seuls 8 % des émissions de gaz à effet de serre de l’industrie sont soumises à la composante carbone de la fiscalité sur les énergies fossiles : 88 % des émissions sont exonérées en raison de la soumission au SEQE et 4 % en raison de leur exposition à des risques de fuite de carbone (Gaël Callonnec, Hervé Gouëdard, Patrick Jolivet, « La contribution climat-solidarité. Une taxe carbone pour la transition écologique et pour plus de solidarité fiscale », mars 2019. 90 Dépenses fiscales n° 800201 et n° 800218. 91 Elle renchérit le coût des consommations intermédiaires en service des producteurs de biens manufacturés, ce qui pénalise leur compétitivité.
 
 <!-- p. 75 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 63 -->
 
 ##### Les principaux canaux de transmission de la fiscalité carbone sur les équilibres macroéconomiques
 
@@ -1685,7 +1622,6 @@ Afin de mesurer les effets macroéconomiques de la fiscalité carbone, le Consei
 [^92]: 92 Voir annexe 2 pour la présentation des différentes hypothèses évaluées. Le modèle ThreeME est un modèle d’équilibre général keynésien, développé depuis 2008 par l’OFCE et l’Ademe, et utilisé par le ministère de la Transition écologique et solidaire depuis 2013. Il juxtapose un bloc macroéconomique classique et un bloc hybride permettant de modéliser la demande d’énergie, considérée comme complémentaire aux moyens de transport et au logement ou comme un facteur de production pour les entreprises.
 
 <!-- p. 76 -->
-<!-- entete-page: 64 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 En retenant comme hypothèse une augmentation progressive de la fiscalité carbone à 100 €2030 /tCO2 à l’horizon 2030 sans recyclage des recettes, que ce soit sous forme de compensations ciblées et/ou de baisse d’autres prélèvements93, l’impact macroéconomique est légèrement négatif, de l’ordre de 0,1 point de PIB à l’horizon 2030.
 
@@ -1720,7 +1656,6 @@ Lorsque les recettes sont recyclées, il est en revanche possible d’obtenir un
 [^93]: 93 Cette hypothèse revient à mobiliser la fiscalité carbone comme un instrument de consolidation budgétaire.
 
 <!-- p. 77 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 65 -->
 
 Selon le dispositif retenu, la réutilisation des recettes permet de compenser les effets négatifs initiaux en favorisant un regain d’investissement ou de consommation et, par suite, en stimulant l’emploi.
 
@@ -1737,7 +1672,6 @@ Les simulations conduites pour le Conseil des prélèvements obligatoires montre
 En retenant comme hypothèse une augmentation progressive de la fiscalité carbone à 100 €2030 /tCO2 à l’horizon 2030 avec recyclage mixte des recettes (50 % des recettes supplémentaires prélevées sur les ménages redistribuées sous la forme de compensations aux ménages et le reste utilisé sous forme de baisse de l’impôt sur les sociétés), l’effet sur la croissance serait nul à court terme et très légèrement positif en 2030, de l’ordre de 0,2 point de PIB et de plus de 35 000 emplois. À plus long terme et sans tenir compte d’un relèvement de la trajectoire de fiscalité carbone après 2030, les effets macroéconomiques s’estomperaient.
 
 <!-- p. 78 -->
-<!-- entete-page: 66 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Le gain de PIB s’expliquerait, à parts égales, par une hausse de l’investissement et de la consommation des ménages, en partie annulée par une dégradation des exportations nettes. La hausse des investissements des ménages serait sensible en début de période, tandis que la hausse des investissements des entreprises serait plus progressive.
 
@@ -1748,7 +1682,6 @@ Source : CPO, à partir des résultats du modèle ThreeME.
 En alignant la trajectoire de fiscalité carbone sur la valeur de l’action pour le climat du rapport Quinet de 2019 (250 €2018 /tCO2 à l’horizon 2030), avec les mêmes hypothèses de recyclage des recettes, les effets macroéconomiques seraient plus forts.
 
 <!-- p. 79 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 67 -->
 
 ##### Effets sur le PIB d’une fiscalité carbone portée à 250€2018 / tCO2 en 2030 avec recyclage des recettes
 
@@ -1763,7 +1696,6 @@ Le choix des modalités d’utilisation des recettes supplémentaires de la fisc
 -l’absence de recyclage des recettes de composante carbone sous forme d’une baisse d’autres prélèvements obligatoires ou d’une hausse des dépenses publiques réduit le PIB et les créations nettes d’emploi, ce qu’il faut pondérer par les effets positifs d’une réduction du déficit public ou des marges budgétaires dégagées ;
 
 <!-- p. 80 -->
-<!-- entete-page: 68 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 -un recyclage intégral sous forme de transfert direct aux ménages est plus favorable qu’un recyclage intégral sous forme d’une baisse d’impôt sur les sociétés à moyen terme, tant en termes de PIB que d’emploi. Le gain s’estompe toutefois à long terme ;
 
@@ -1776,7 +1708,6 @@ Ces impacts sont donc modestes, alors même que selon les projections européenn
 [^94]: 94 Commission européenne, The 2018 Ageing Report – Underlying Assumptions & Projection Methodologies, institutional paper 065, novembre 2017.
 
 <!-- p. 81 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 69 -->
 
 <!-- tableau id=p081-t206 pages=81 -->
 - **Titre** : Tableau n° 7 : Effets macroéconomiques simulés d’une augmentation progressive de la trajectoire de la fiscalité carbone
@@ -1798,7 +1729,6 @@ Les émissions totales de gaz à effet de serre de la France en 2015 étaient d�
 [^95]: 95 Source des données : inventaire du CITEPA pour la CCNUCC, soumission 2018 au périmètre Kyoto, émissions hors utilisation des terres, leurs changements et la forêt.
 
 <!-- p. 82 -->
-<!-- entete-page: 70 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### 1 - La capacité de la fiscalité carbone à réduire les émissions de gaz à effet de serre dépend fortement de son niveau
 
@@ -1822,7 +1752,6 @@ Sur le champ des émissions soumises à la composante carbone, cela représenter
 [^96]: 96 En 2015, l’empreinte carbone de la France atteint 11 tCO2e par habitant ; en comparaison, les émissions nationales sont évaluées à 6,6 tCO2e par habitant. En 2017, l’empreinte carbone est évaluée respectivement à 11,2 et 6,7 tCO2e par habitant (source : Insee, Les nouveaux indicateurs de richesse, 2019). 97 C’est-à-dire un risque de perte de compétitivité à la suite d’une hausse du prix de l’énergie susceptible d’entraîner une délocalisation de la production.
 
 <!-- p. 83 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 71 -->
 
 Selon les résultats du modèle ThreeME, cette baisse progressive des émissions serait liée à la montée en puissance de la composante carbone et au temps d’adaptation des ménages et des entreprises à cette hausse de composante carbone. Pour l’ensemble de l’économie, les investissements d’efficacité énergétique, et plus largement les changements de comportement, réduiraient la consommation d’énergie de 3 % par rapport au tendanciel, en 2030 comme en 2050. Les baisses d’émissions seraient également dues à des investissements dans la production d’énergie décarbonée (+ 1 Md€ en cumulé sur 2020-2050) et à la baisse des investissements dans la production d’énergie carbonée, en particulier jusqu’en 2030 (- 4,2 Md€ en cumulé sur 2020-2050).
 
@@ -1846,7 +1775,6 @@ D’autres travaux de modélisation des baisses d’émission de gaz à effet de
 [^98]: 98 Soit 317 €2030.
 
 <!-- p. 84 -->
-<!-- entete-page: 72 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### 2 - Une fiscalité carbone ayant une prise limitée sur l’empreinte carbone totale de la France en raison du poids des importations carbonées
 
@@ -1859,7 +1787,6 @@ Cette situation caractérise toutes les économies avancées. Les pays membres d
 [^99]: 99 Gaël Callonnec, Hervé Gouëdard, Patrick Jolivet, « La contribution climat-solidarité. Une taxe carbone pour la transition écologique et pour plus de solidarité fiscale », Ademe, mars 2019. 100 Selon le projet de Stratégie nationale bas carbone publié en février 2019. 101 Insee, L’économie française, édition 2019, juin 2019. 102 Dominique Bureau, Lionel Fontagné, Katheline Schubert, « Commerce et climat : pour une réconciliation », Notes du CAE, n° 37, janvier 2017.
 
 <!-- p. 85 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 73 -->
 
 ##### Estimation de l’évolution de l’empreinte carbone de la France métropolitaine entre 1995 et 2016
 
@@ -1878,7 +1805,6 @@ On peut parler de fuites directes et indirectes. La littérature économique mon
 [^103]: 103 Burniaux J-M. et J. Oliveira Martins (2000) : « Carbon Emission Leakages: A General Equilibrium View », OECD Economics Department Working Papers, n° 242.
 
 <!-- p. 86 -->
-<!-- entete-page: 74 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Les premiers travaux sur les pertes de compétitivité dues à l’accroissement des coûts de production des entreprises des pays régulés en raison de la taxation des émissions polluantes donnaient à penser qu’elles étaient faibles105, notamment en raison de l’effet dit « de Porter » lié à l’effort d’innovation des firmes confrontées à la taxation de leurs émissions. Des travaux plus récents mettent cependant en évidence la réalité des havres de pollution106.
 
@@ -1891,7 +1817,6 @@ Même si les principaux secteurs exposés à la concurrence internationale et au
 Voir également les travaux de Böhringer C., E.J. Balistreri et T.F. Rutherford, « The Role of Border Carbon Adjustment in Unilateral Climate Policy: Overview of an Energy Modeling Forum Study (EMF 29) », Energy Economics, vol. 34, supplément 2, décembre 2012. 104 Gerlagh R. et O. Kuik, « Spill or Leak? Carbon Leakage with International Technology Spillovers: A CGE Analysis », Energy Economics, vol. 45, 2014, p. 381-388. 105 Erdogan A.M., « Foreign Direct Investment and Environmental Regulations: A Survey », Journal of Economic Surveys, n° 28, 2014, p. 943–955. 106 Levinson A. et M.S. Taylor, « Unmasking the Pollution Haven Effect », International Economic Review, n° 49, 2008, p. 223–254.
 
 <!-- p. 87 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 75 -->
 
 ##### Estimation de l’évolution de l’empreinte carbone de la France dans l’hypothèse d’une fiscalité carbone portée à 250 €2018 / tCO2 en 2030
 
@@ -1922,7 +1847,6 @@ La contribution de la fiscalité carbone pour réduire l’empreinte carbone de 
 [^107]: 107 L’évaluation est réalisée en supposant que le contenu carbone des importations reste fixe dans le temps et que les pays exportateurs vers la France ne réalisent aucun effort supplémentaire de décarbonation de leur production. Ces hypothèses conduisent donc à considérer que la baisse de l’empreinte carbone ici évaluée est conservatrice.
 
 <!-- p. 88 -->
-<!-- entete-page: 76 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ## III - Des effets hétérogènes sur les ménages et sur les entreprises
 
@@ -1939,7 +1863,6 @@ L’analyse du budget des ménages sur longue période montre une parfaite stabi
 [^108]: 108 Selon le modèle ELFE du Commissariat général au développement durable (CGDD), les principales taxes d’accises sur les produits fossiles (TICPE, TICGN et TICC) nettes et hors TVA, représentent 34,3 Md€ en 2019, sur les bases des niveaux de consommation de 2016. 109 Qui recouvre l’éclairage et l’alimentation des appareils électroménagers.
 
 <!-- p. 89 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 77 -->
 
 Au sein du budget des ménages, le poste « logement » a fortement progressé et est devenu le premier poste de dépense des ménages, passant de 11 % en 1960 à 26 % en 2017. Cependant, la facture énergétique TTC liée aux énergies domestiques consommées ne s’élève qu’à 4,2 %. Cette part de la facture énergétique du logement est restée stable depuis 30 ans, autour de 4 %110. C’est donc la part « hors énergie » du poste logement qui a augmenté de plus d’un tiers (16,2 % en 1990 contre 22,5 % en 2017)111 avec la hausse des loyers imputés et réels.
 
@@ -1950,7 +1873,6 @@ Cette proportion est globalement stable depuis 30 ans, soit entre 2,8 % et 3,5 %
 [^110]: 110 Le poids de la facture énergétique du logement est également stable sur plus longue période puisqu’il était de 3,9 % en 1960 (même si les chocs pétroliers avaient fait grimper la facture à 5 à 6 % de la consommation totale à la fin des années 1970 et au début des années 1980). 111 Au total depuis les années 1960, la part du poste « Logement hors énergie » dans la consommation totale des ménages a été multipliée par plus de 3 (elle était de 7 % au début des années 1960). 112 Les autres postes concernent l’achat de véhicules et les dépenses associées à leur utilisation (hors carburants) pour 8,2 % et les services de transport (aérien, routier, ferroviaire, etc.) pour 2,5 %. Le coût d’usage de la voiture pour les ménages provient en premier lieu de l’achat et de l’utilisation hors carburants (entretien, coût du stationnement ou du garage), auxquels s’ajoutent les frais d’assurance qui ne sont pas comptabilisés ici. Selon l’Automobile Club, le coût le plus élevé pour les ménages associé à la voiture est la dépréciation annuelle du bien (voir « Le budget de l’automobiliste de l’ACA »).
 
 <!-- p. 90 -->
-<!-- entete-page: 78 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### Postes de consommation des ménages en 1960, 1990 et 2017
 
@@ -2035,7 +1957,6 @@ La facture énergétique du logement par unité de consommation (UC) a, en moyen
 [^113]: 113 Ces ratios doivent s’interpréter en gardant à l’esprit que les assiettes sont très différentes.
 
 <!-- p. 91 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 79 -->
 
 ##### Facture énergétique « réelle » et pouvoir d’achat des ménages par unité de consommation depuis 1990
 
@@ -2072,7 +1993,6 @@ L’évolution comparée du prix (hors toutes taxes) du pétrole et des taxes mo
 [^114]: 114 Rappelons que les taxes sur les énergies fossiles sont proportionnelles aux volumes, à l’exception de la TVA qui s’applique sur les prix.
 
 <!-- p. 92 -->
-<!-- entete-page: 80 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### Évolution de la structure du prix de l’essence SP95 et du gazole
 
@@ -2122,7 +2042,6 @@ Source : CPO, à partir de données MTES – DGEC. Indice 100 en 1995.
 La création, puis la hausse, de la composante carbone depuis 2014, ont contribué à renchérir les prix TTC des énergies fossiles. Pour le gaz, la fiscalité (hors TVA) était quasi inexistante avant l’introduction de la composante carbone. Pour les carburants et le fioul, le poids de la TICPE (hors TVA) dans le prix TTC avait tendance à diminuer jusqu’en 2014 en raison du ralentissement de leur consommation et de la non-indexation du barème de la taxe, malgré l’augmentation du prix HT. Cela s’explique par le fait que la TICPE est définie comme une accise et les volumes consommés sont taxés, indépendamment de leur prix.
 
 <!-- p. 93 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 81 -->
 
 La fiscalité sur l’électricité a aussi augmenté depuis 2010. En 2018, la fiscalité hors TVA représente une part quasi identique du prix TTC pour l’électricité (17,6 %) et pour le fioul (17,4 %). Cette part est néanmoins plus faible pour le gaz de ville (12,2 %).
 
@@ -2135,7 +2054,6 @@ Le parc de véhicules particuliers des ménages s’est profondément transform�
 [^115]: 115 Soit le nombre de litres de carburant consommés pour 100 km parcourus. Ce recul a été plus marqué pour les véhicules essence que pour les véhicules diesels, mais les véhicules diesels consomment encore en moyenne 1,2 litre de moins aux 100 km que les véhicules essence en 2017. 116 Alors qu’ils représentaient 15 % des voitures particulières en 1990, leur part avait plus que doublé en 2000 (35 %) et a été multipliée par quatre entre 1990 et aujourd’hui (elle a atteint 62 % en 2015, pour diminuer légèrement à 61 % en 2017). La France a aujourd’hui du parc de véhicules particuliers le plus « diéselisé » en Europe.
 
 <!-- p. 94 -->
-<!-- entete-page: 82 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### Évolution du parc de voitures particulières
 
@@ -2175,7 +2093,6 @@ Le nombre de kilomètres parcourus annuellement par véhicule est stable depuis 
 [^117]: 117 La baisse du kilométrage moyen des véhicules gazole et essence traduit le fait que, parmi les ménages initialement équipés de véhicules essence, ceux qui se sont dirigés vers le gazole sur la période (avec la diésélisation du parc de véhicules) sont ceux qui roulaient le plus à l’année, mais roulaient toutefois moins en moyenne que ceux initialement équipés de véhicules diesel. 118 Par comparaison, la consommation totale de carburant pour les véhicules autres que les voitures particulières (motocycles, véhicules utilitaires légers, poids lourds, bus et cars) suit la même tendance.
 
 <!-- p. 95 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 83 -->
 
 ##### Évolution de la consommation de carburant pour le transport
 
@@ -2210,7 +2127,6 @@ Deux phénomènes ont principalement soutenu la hausse de la mobilité moyenne d
 [^119]: 119 Selon le rapport 2018 de l’Observatoire des territoires du CGET (Les mobilités résidentielles en France. Tendances et impacts territoriaux, janvier 2019), la massification de l’accès à l’automobile a contribué à façonner l’espace en favorisant l’implantation des fonctions résidentielles, économiques et commerciales à proximité des axes routiers en périphérie des plus grandes villes. Le développement des métropoles a renforcé cette dynamique. Dans les communes périurbaines des plus grandes aires urbaines – soit celles qui connaissent la plus forte croissance migratoire – plus de 77 % des déplacements quotidiens sont effectués en voiture, contre 51 % dans les communes-centres des aires urbaines – globalement en déficit migratoire – et 75 % dans les communes hors aires urbaines. Parmi les mobilités internes aux très grandes aires urbaines, la majorité des déménagements se fait au sein du pôle, et même, pour beaucoup, dans la même commune. Il s’agit en général de l’agrandissement du logement, souvent lié à l’élargissement du ménage ; l’autre motivation est d’emménager dans une maison : 72 % des ménages quittent un appartement pour une maison. Environ un tiers des flux résidentiels entre pôles et couronnes coïncide avec l’achat d’un logement.
 
 <!-- p. 96 -->
-<!-- entete-page: 84 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### Évolution des prix de l’immobilier en centre-ville et en zone périurbaine
 
@@ -2244,7 +2160,6 @@ De manière symétrique à la stabilité de la consommation de carburant, les é
 [^120]: 120 Revue de l’OFCE, n° 218, 2013, p. 123-162.
 
 <!-- p. 97 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 85 -->
 
 ##### Répartition des émissions de gaz à effet de serre dans le secteur des transports et contribution des voitures particulières
 
@@ -2283,7 +2198,6 @@ Hors taxes, la facture moyenne des énergies domestiques est, en revanche, près
 121Cette répartition issue de Prometheus et des enquêtes nationales (Logement et Transport & déplacements) diffère légèrement des données de la comptabilité nationale. Voir Mathilde Clément, Alexandre Godzinski, Isabelle Vincent, Les effets économiques de la fiscalité environnementale sur les ménages et sur les entreprises. Rapport particulier n° 5 du CPO, 2019.
 
 <!-- p. 98 -->
-<!-- entete-page: 86 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 (respectivement 1 050 € et 590 € en 2019). La différence tient à la fiscalité totale, qui est en moyenne deux fois plus élevée sur les carburants que sur les énergies du logement : en 2019, les taxes représentent 61 % de la facture de carburant, contre 31 % pour les énergies du logement. La composante carbone, qui s’applique à tous les carburants et combustibles fossiles mais pas à l’ensemble des énergies domestiques (elle ne s’applique pas à l’électricité), représente un poids deux fois plus important pour le transport que pour le logement (8 % contre 4 % hors TVA en moyenne).
 
@@ -2306,7 +2220,6 @@ En effet, le coefficient de dispersion des factures au sein de la population des
 [^122]: 122 Rapport entre le 9e décile et le 1er décile.
 
 <!-- p. 99 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 87 -->
 
 ##### Hétérogénéité des factures énergétiques des ménages et de la part de la fiscalité
 
@@ -2395,7 +2308,6 @@ La facture en énergie du logement dépend de l’énergie de chauffage123. La f
 [^123]: 123 Les deux principales énergies utilisées pour le chauffage des logements sont le gaz de ville (ou gaz de réseau) et l’électricité : 38 % des ménages sont chauffés au gaz de ville, et 35 % à l’électricité. Le quart restant des ménages se chauffe principalement au fioul (11 %), au bois (5 %), au chauffage urbain (4 %), via l’énergie solaire thermique ou une pompe à chaleur (3 %) ou au GPL (1 %). 124 Pour rappel, il ne s’agit pas de la part de la fiscalité dans la facture de fioul ou d’électricité, mais bien de la part de la fiscalité dans la facture de toutes les énergies domestiques pour les ménages chauffés au fioul ou à l’électricité.
 
 <!-- p. 100 -->
-<!-- entete-page: 88 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Les paramètres qui pèsent sur la facture de chauffage sont la taille du logement ( les ménages chauffés au fioul paient une facture 50 % plus élevée en moyenne que ceux chauffés au gaz de ville, mais occupent un logement d’une surface 30 % plus grande), la zone climatique (le « Sud-Est », où les besoins de chauffage sont plus faibles en moyenne, recourt en majorité au chauffage électrique), enfin les performances énergétiques et, dans une moindre mesure, le temps de présence dans le logement en journée, le degré d’équipement électroménager et le niveau de revenus.
 
@@ -2431,7 +2343,6 @@ Source : CPO, à partir du modèle Prometheus (MTES-CGDD, actualisé 2017, prix 
 Concernant la facture de carburant, la charge fiscale liée à la consommation est directement déterminée par le nombre de kilomètres parcourus avec le ou les véhicules. Le choix du carburant lors de l’achat du véhicule paraît d’abord lié au niveau de mobilité du ménage : plus le ménage parcourt de kilomètres à l’année, plus il est équipé en véhicules d’une part, et plus il a fait le choix du gazole comme carburant pour son (ses) véhicule(s) d’autre part.
 
 <!-- p. 101 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 89 -->
 
 ##### Facture énergétique moyenne de carburants et mobilité des ménages, selon les véhicules possédés
 
@@ -2512,7 +2423,6 @@ En 2015, 14 % de l’ensemble des salariés prennent chaque jour leur voiture po
 [^125]: 125 Armelle Bolusset, Christophe Rafraf, « Sept salariés sur dix vont travailler en voiture », Insee Focus n°143, février 2019.
 
 <!-- p. 102 -->
-<!-- entete-page: 90 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Proportion des salariés se déplaçant principalement en voiture dont le lieu de travail se situe à plus de 25 km de leur domicile parmi l’ensemble
 
@@ -2527,7 +2437,6 @@ La voiture est le moyen de transport le plus utilisé pour aller travailler, mê
 [^126]: 126 Frédéric Tallet, Vincent Vallès, « Partir de bon matin, à bicyclette... », Insee première, n°1629, 2017.
 
 <!-- p. 103 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 91 -->
 
 La voiture concerne moins de 45 % des salariés à Grenoble, Strasbourg et Bordeaux, les trois villes où l’usage du vélo pour aller travailler est le plus développé, ainsi qu’à Lille, troisième ville après Lyon et Paris où les transports en commun sont les plus utilisés.
 
@@ -2536,7 +2445,6 @@ Près d’un tiers des français pratiquent régulièrement ou occasionnellement
 [^127]: 127 Maud Coudène, David Levy, « De plus en plus de personnes travaillent en dehors de leur commune de résidence », Insee première n°1605, 2016. 128 « Covoiturage courte et moyenne distance, retours d’expérience, freins et leviers », Rapport d’études, Cerema, septembre 2018.
 
 <!-- p. 104 -->
-<!-- entete-page: 92 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Au total, la facture énergétique des ménages et la fiscalité qu’ils supportent varient d’abord en fonction de la taille du ménage (plus il y a de personnes qui composent le ménage, plus les déplacements et la surface du logement augmentent et plus la facture énergétique est importante). Elle varie aussi en fonction du degré de mobilité du ménage, de la taille du logement occupé, et de la zone d’habitation (plus on s’éloigne des centres urbains, plus le logement est spacieux, plus les contraintes de déplacement en voiture sont fortes et les distances parcourues élevées).
 
@@ -2553,7 +2461,6 @@ Les factures énergétiques augmentent avec les revenus des ménages, plus vite 
 [^129]: 129 Le taux d’effort est le rapport entre la facture énergétique et les revenus des ménages. Les revenus pris en compte intègrent l’ensemble des revenus et prestations perçues par les ménages (revenu total), avant la redistribution opérée par les prélèvements directs.
 
 <!-- p. 105 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 93 -->
 
 ##### Factures, taux d’effort énergétique et taux d’effort de la fiscalité énergétique selon les revenus du ménage
 
@@ -2632,7 +2539,6 @@ Le chèque énergie, dont la mise en place était prévue dans la loi relative �
 Cette substitution obéissait à un souci d’équité pour tous les ménages en situation de précarité, quelle que soit leur énergie de chauffage (les ménages se chauffant au fioul n’étaient en effet pas éligibles aux tarifs sociaux pour la part de leur consommation énergétique consacrée au chauffage par exemple), et visait aussi à améliorer le taux de recours de la population ciblée par les tarifs sociaux.
 
 <!-- p. 106 -->
-<!-- entete-page: 94 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Le chèque est destiné à payer une partie de la facture au fournisseur d’électricité, de gaz, de chaleur, de fioul domestique, ou d’autres combustibles de chauffage, des charges de chauffage pour les ménages logés dans un logement-foyer conventionné à l’APL, ou certaines dépenses de rénovation énergétique du logement. Son montant est fonction des revenus du ménage et du nombre de personnes qui le composent.
 
@@ -2661,7 +2567,6 @@ Dans ses rapports sur les Prélèvements obligatoires sur les ménages. Progress
 En rapportant le poids relatif de la TVA à la TICPE, la TVA serait donc légèrement plus régressive que la TICPE du premier au troisième quintile et légèrement moins régressive du troisième au dernier quintile. Ceci s’observe, dans le graphique suivant, par le profil plus plat de la courbe relative à la TICPE jusqu’au 5e décile inclus (courbe violine en pointillés) que celui de la
 
 <!-- p. 107 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 95 -->
 
 TVA (courbe bleue), tandis que la diminution du poids de la TICPE dans le revenu disponible est plus rapide que la TVA à partir du 6e décile.
 
@@ -2676,7 +2581,6 @@ Plus la zone d’habitation est rurale131, plus la facture énergétique du mén
 [^130]: 130 Document de travail de la DREES, « Module de taxation indirecte du modèle Ines, hypothèses, principes et aspects pratiques », novembre 2016. 131 La zone d’habitation est ici étudiée selon la notion d’unité urbaine, qui repose sur la continuité du bâti et le nombre d’habitants, notion distincte de celle d’aire urbaine. On appelle unité urbaine une commune ou un ensemble de communes présentant une zone de bâti continu (pas de coupure de plus de 200 mètres entre deux constructions) qui compte au moins 2 000 habitants. Les résultats de Prometheus montrent que la notion d’unité urbaine est plus discriminante que celle d’aire urbaine en ce qui concerne la facture énergétique du transport.
 
 <!-- p. 108 -->
-<!-- entete-page: 96 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 La fiscalité énergétique pèse davantage sur les ménages ruraux et périurbains, en raison de l’importance des déplacements routiers, que sur ceux habitant dans des grands centres urbains. Les simulations du modèle Prometheus montrent que le taux d’effort atteint 4,5 % du revenu en moyenne pour les ménages habitant en zone rurale, 3,9 % pour les unités urbaines de moins de 20 000 habitants, 3,5 % pour les unités urbaines moyennes de moins de 200 000 habitants, mais n’est que de 2,1 % pour l’unité urbaine de Paris.
 
@@ -2747,7 +2651,6 @@ Le croisement de l’approche par les revenus avec celle par la localisation met
 [^132]: 132 La « vulnérabilité » est ici définie comme les ménages pour lesquels le taux d’effort de la composante carbone est deux fois supérieur à la médiane du taux d’effort moyen observé pour l’ensemble de la population. Pour une analyse plus détaillée, voir Mathilde Clément, Alexandre Godzinski, Isabelle Vincent, Les effets économiques de la fiscalité environnementale sur les ménages et sur les entreprises. Rapport particulier n° 5 du CPO, 2019.
 
 <!-- p. 109 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 97 -->
 
 ### Des effets variables pour les entreprises selon les secteurs et activités économiques
 
@@ -2760,7 +2663,6 @@ Par acteurs :
 [^133]: 133 Sur la base des consommations 2016, les taxes intérieures de consommation sur les énergies fossiles acquittées par les entreprises représentent 12 Md€, dont 2,9 Md€ au titre de la composante carbone.
 
 <!-- p. 110 -->
-<!-- entete-page: 98 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Par type d’instrument :
 
@@ -2775,7 +2677,6 @@ Les transports sont le principal secteur contributeur à la fiscalité énergét
 [^134]: 134 Ne sont néanmoins inclus dans ce dispositif que les entreprises dont les émissions peuvent être mesurées, déclarées et vérifiées avec une grande précision. 135 La notion d’entreprise grande consommatrice d’énergie est définie à l’article 17 de la directive 2003/96/CE. Ce sont des entreprises dont les achats d’énergie atteignent au moins 3 % de la valeur de la production ou dont les taxes énergétiques annuelles représentent plus de 0,5 % de la valeur ajoutée. 136 Les transports sont ici définis comme les consommations énergétiques des entreprises et administrations pour des usages de transport.
 
 <!-- p. 111 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 99 -->
 
 ##### Répartition des émissions de CO2 et de la fiscalité sur les énergies fossiles par grands secteurs et activités (hors SEQE)
 
@@ -2814,7 +2715,6 @@ La fiscalité est l’instrument exclusif de tarification des émissions de CO2 
 [^137]: 137 À l’exception, pour les transports, du carburant d’aviation pour les vols commerciaux intérieurs à l’Espace économique européen, inclus dans le périmètre du SEQE.
 
 <!-- p. 112 -->
-<!-- entete-page: 100 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Le niveau de tarification effective du carbone résulte à la fois de l’instrument économique mobilisé (taxe ou marché de quotas), du produit énergétique consommé et du niveau de la fiscalité qui y est associée, ainsi que des exonérations ou réductions de taxes. La combinaison de l’ensemble de ces paramètres aboutit à un niveau de tarification effective très hétérogène par secteur, comme par type d’énergie fossile.
 
@@ -2853,7 +2753,6 @@ Le secteur des transports138 supporte le niveau de tarification effective du car
 [^138]: 138 Le carburant d’aviation pour les vols commerciaux intérieurs à l’Espace économique européen est inclus dans le périmètre du SEQE.
 
 <!-- p. 113 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 101 -->
 
 L’hétérogénéité des tarifs implicites du carbone résulte également des dépenses fiscales, essentiellement rattachées à la TICPE (cf. supra).
 
@@ -2888,7 +2787,6 @@ Source : CPO, à partir de données Eurostat et Insee. Périmètre de la totalit
 Dans l’industrie manufacturière, l’essentiel des secteurs jugés exposés et sensibles est déjà couvert par des mécanismes de protection (exonérations et taux réduits) pour les industries exposées à des fuites de carbone et pour les industries grandes consommatrices d’énergie. En effet, le risque de délocalisation de la production, c’est-à-dire de pertes d’emplois et de valeur ajoutée taxable, est fort si les taxes sur l’énergie renchérissent significativement les prix par rapport à ceux des pays voisins.
 
 <!-- p. 114 -->
-<!-- entete-page: 102 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Pour les secteurs non couverts par les mécanismes de protection, l’Ademe139 a cherché à identifier les installations industrielles potentiellement « sensibles » à la fiscalité énergétique fossile140. Elle a trouvé 29 sous-secteurs industriels pour lesquels le montant de composante carbone 2019 est supérieur à 0,5 % de la valeur ajoutée de 2014141. Pour 11 d’entre eux, ce montant est supérieur à 1 % de la valeur ajoutée, ce qui est le signe d’une éventuelle vulnérabilité au prix de l’énergie et à l’évolution de sa fiscalité.
 
@@ -2899,7 +2797,6 @@ De manière globale et à moyen terme, les simulations macroéconomiques réalis
 [^139]: 139 Exercice réalisé à partir des données de consommation énergétique industrielles issues des enquêtes du Centre d’études et de recherches économiques sur l’énergie (CEREN) et des données financières des entreprises du dispositif ESANE de l’Insee. Les données de consommations d’énergie et de résultats financiers considérées sont celles de l’année 2014. En revanche, le taux de taxe carbone appliqué est celui de l’année 2019 (44,6 €/tCO2). 140 Pour plus de détails, voir Mathilde Clément, Alexandre Godzinski, Isabelle Vincent, Les effets économiques de la fiscalité environnementale sur les ménages et sur les entreprises. Rapport particulier n° 5 du CPO, 2019. 141 Le seuil de 0,5 % de la valeur ajoutée correspond au seuil retenu pour la définition des industries grandes consommatrices d’énergie bénéficiant de taux réduits de fiscalité énergétique. Il s’agit de sous-secteurs relevant des secteurs de l’industrie agro-alimentaire, des minéraux divers, des autres matériaux de construction, des autres industries de la chimie, de la parachimie, de la fonderie et travail des métaux, des papiers et cartons, des industries diverses. Voir Mathilde Clément, Alexandre Godzinski, Isabelle Vincent, Les effets économiques de la fiscalité environnementale sur les ménages et sur les entreprises. Rapport particulier n° 5 du CPO, 2019.
 
 <!-- p. 115 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 103 -->
 
 ##### Impact sur la valeur ajoutée par secteur d’une trajectoire d’augmentation progressive de la fiscalité carbone à 100€/tCO2 en 2030
 
@@ -2910,7 +2807,6 @@ Source : CPO, à partir des résultats du modèle ThreeME.
 Le secteur des services est exposé à la composante carbone, mais voit tout de même sa valeur ajoutée progresser légèrement par rapport à la tendance. Cette hausse s’explique par le surcroît d’activité dans l’économie et par l’utilisation des recettes en baisse d’impôt sur les sociétés, qui a pour effet d’atténuer l’impact de la composante carbone.
 
 <!-- p. 116 -->
-<!-- entete-page: 104 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ## IV - Un « double dividende » incertain
 
@@ -2927,7 +2823,6 @@ La littérature économique différencie généralement la notion de deuxième d
 [^142]: 142 La distorsion fiscale est définie en économie comme la perte de bien-être social (ou perte de surplus) des agents économiques liée à l’instauration de la taxe, par rapport à une situation sans taxe. Certaines taxes peuvent être plus distorsives que d’autres, au sens où les pertes sociales sont plus importantes en termes relatifs. 143 Voir notamment Larry Goulder, « Environmental taxation and “double dividend” : a reader’s guide », International Tax and Public Finance, 2, 1995, p. 157-183 ; Mireille Chiroleu-Assouline et Mouez Fodha, « Verdissement de la fiscalité : à qui profite le double dividende ? », Revue de l’OFCE, 2011, n° 116, p. 409-432. 144 Il s’agit par exemple des coûts d’équipement ou des dépenses rendues nécessaires pour réduire les pollutions en lien avec le niveau de la fiscalité carbone.
 
 <!-- p. 117 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 105 -->
 
 ##### Le deuxième dividende dans la littérature économique
 
@@ -2946,7 +2841,6 @@ Certaines études académiques estiment que la recherche du bénéfice climatiqu
 [^147]: 147 Goulder (1995), op. cit.
 
 <!-- p. 118 -->
-<!-- entete-page: 106 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Mireille Chiroleu-Assouline148  et Mouez Fodha estiment, pour leur part, que le deuxième dividende peut seulement apparaître s’il existe d’importantes distorsions fiscales affectant d’autres produits ou d’autres facteurs de production (capital ou travail). Ses conditions d’obtention dépendent, en outre, de l’existence d’un facteur de production ou d’une catégorie d’agents sur lesquels le fardeau de la taxe environnementale peut être reporté. L’obtention du deuxième dividende est plus probable : si l’assiette de la taxe carbone est initialement soumise à de faibles distorsions (assiette large) ; s’il existe des défaillances sur le marché du travail, et notamment une situation de chômage involontaire, ainsi qu’une concurrence imparfaite ; s’il y a une hétérogénéité des acteurs, qui permet de reporter le poids de la fiscalité préexistante d’un groupe vers un autre moins affecté par les distorsions, ce qui pose néanmoins des questions d’équité ; enfin, si la taxe porte sur des consommations ou des facteurs de production importés.
 
@@ -2961,7 +2855,6 @@ Dans son rapport de 2005 sur Fiscalité et environnement, le Conseil des impôts
 [^148]: 148 Pour une présentation détaillée, voir Mireille Chiroleu-Assouline. « Le double dividende : les approches théoriques ». Revue française d’économie, 2001, p.119-147.
 
 <!-- p. 119 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 107 -->
 
 ##### 1 - Concilier efficacité et équité
 
@@ -2974,7 +2867,6 @@ En outre, la littérature économique semble estimer que les ménages modestes e
 [^149]: 149 Voir par exemple Don Fullerton, Holly Monti, “Can pollution tax rebates protect low-wage earners?”, Journal of Environmental Economics and Management, vol. 66, 2013. 150 William Baumol Wallace Oates, The Theory of Environmental Policy, Cambridge University Press, 2nd edition, 1988. 151 Cité par la note du CEDD « Double dividende ou compensation des effets régressifs de la fiscalité écologique : un choix à arbitrer au cas par cas », Synthèse n° 19, septembre 2013.
 
 <!-- p. 120 -->
-<!-- entete-page: 108 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Plusieurs économistes estiment que les mesures d’utilisation qu’ils considèrent les plus efficaces économiquement (baisse des prélèvements sur le travail ou sur l’activité économique) ne sont pas nécessairement les plus acceptables pour les contribuables qui ont une préférence pour les transferts (lesquels sont souvent considérés comme moins efficaces économiquement)154.
 
@@ -2985,7 +2877,6 @@ Pour lever ces réticences, plusieurs leviers sont mobilisables : pédagogie de 
 [^154]: 154 David Klenert, Linus Mattauch, Emmanuel Combet, Ottmar Edenhofer, Cameron Hepburn, Ryan Rafaty, Nicholas Stern, « Making carbon pricing work for citizens », Nature climate change, vol.8, août 2018. 155 Pour une synthèse, voir notamment David Klenert et al. (2018), op.cit. 156 David Klenert et al. (2018), op. cit.
 
 <!-- p. 121 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 109 -->
 
 ##### 2 - Les exemples d’utilisation des recettes de la fiscalité carbone tirés des expériences étrangères
 
@@ -3008,7 +2899,6 @@ Le mécanisme de tarification du carbone a entraîné, entre 2012 et 2014, une h
 [^157]: 157 OCDE, « The use of revenues from carbon pricing », février 2019.
 
 <!-- p. 122 -->
-<!-- entete-page: 110 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Une part importante des revenus de la taxe carbone australienne (40 %) a également été utilisée pour soutenir le secteur industriel dans la transition énergétique, avec des plans d’aide pour l’industrie intensive en émissions de gaz à effet de serre et exposée au commerce international.
 
@@ -3037,7 +2927,6 @@ De nombreux pays membres de l’OCDE ont saisi l’opportunité de l’introduct
 Plusieurs pays du nord de l’Europe dans les années 1990 et la Slovénie en 2002 ont couplé introduction d’une taxation de la consommation d’énergie fossile, d’une part, réduction d’impôt sur le revenu ou sur les sociétés et/ou baisse de cotisations de sécurité sociale et/ou mécanismes d’abattement fiscaux sur certains publics, d’autre part.
 
 <!-- p. 123 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 111 -->
 
 ##### Le « green tax shift » suédois
 
@@ -3054,7 +2943,6 @@ La Finlande, les Pays-Bas, la Norvège (via son fonds souverain) et le Royaume-U
 [^158]: 158 Cf. Nicolas Dupas et Quentin Jagorel, Enseignements tirés des expériences étrangères de fiscalité environnementale. Rapport particulier n° 3 du CPO, 2019.
 
 <!-- p. 124 -->
-<!-- entete-page: 112 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### La mobilisation de la fiscalité carbone à des fins de consolidation budgétaire : l’exemple irlandais
 
@@ -3071,7 +2959,6 @@ Dès l’introduction de la taxe carbone en 2008, la Suisse a mis en place un sy
 [^159]: 159 Au niveau européen, la Troïka associe la Banque centrale européenne, la Commission européenne et le Fonds monétaire international pour superviser les plans de sauvetage et ses implications dans les États membres de l'Union européenne. 160 Le Gouvernement irlandais envisage de porter progressivement le taux de la taxe carbone à 80 € / tCO2 d’ici 2030, mais a renoncé à son augmentation annuelle en 2019 dans le contexte du Brexit.
 
 <!-- p. 125 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 113 -->
 
 Le débat sur la redistribution du dividende carbone aux États-Unis
 
@@ -3088,7 +2975,6 @@ Ainsi, en Allemagne, les recettes de la taxe sur l’énergie (carburants) et la
 [^161]: 161 https://www.clcouncil.org/economists-statement/ 162 George P. Shultz, Ted Halstead, « The dividend advantage. The 10 Reasons Why Rebating All Carbon Fee Revenues Directly to the American People Offers the Most Popular, Equitable and Politically Viable Climate Solution », octobre 2018. 163 OCDE, “Environmental Fiscal Reform, Progress, prospects and pitfalls”, juin 2017. 164 Elle a été introduite en octobre 2012 après la catastrophe nucléaire de Fukushima en 2011. Elle couvre environ 70 % des émissions de gaz à effet de serre au Japon, avec un taux de 3 USD par tonne de CO2 en avril 2016. Les revenus estimés sont passés de 500 M$ en 2012 à 2,2 Md$) en 2016 et les années suivantes.
 
 <!-- p. 126 -->
-<!-- entete-page: 114 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 En Californie les recettes du système d’échanges de droits d’émission en Californie sont intégralement affectées au fonds pour la réduction des gaz à effet de serre (GGCR). Dans la province canadienne de l’Alberta, 60 % des recettes de la taxe carbone sont fléchées vers le soutien à la transition environnementale au sein du budget général.
 
@@ -3103,7 +2989,6 @@ La mobilisation des recettes suppose une dynamique de rendement qui paraît cont
 Il peut en effet y avoir un conflit entre l’objectif environnemental (« premier objectif ») et l’objectif macroéconomique (« second dividende »). En effet, si la taxe carbone est très efficace pour réduire les émissions, les recettes disponibles pour réformer le système fiscal et/ou pour financer des mesures de compensation sont alors appelées à se contracter.
 
 <!-- p. 127 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 115 -->
 
 Les deux objectifs ne sont pas, néanmoins, inconciliables dès lors que le premier dividende environnemental est clairement assumé comme un objectif de premier rang. Cependant, la perspective d’atteindre le second objectif est conditionné à la dynamique d’érosion de l’assiette et à l’ampleur de la trajectoire d’augmentation de la fiscalité carbone.
 
@@ -3118,7 +3003,6 @@ Cette différence entre le court et le long terme s’explique par une certaine 
 [^165]: 165 C’est-à-dire qu’une hausse de 10 % du prix TTC des carburants induit à court terme une baisse de la consommation entre 2,5 % et 3,5 %. Cette définition de la réaction de la consommation à une variation en pourcentage du prix TTC n’est pas partagée par tous les auteurs, certains préférant commenter les évolutions de prix en valeur. 166 Lucie Calvet et François Marical, « Consommation de carburant : effets des prix à court et à long terme par type de population », Économie et statistique, n° 446, 2011, p. 25-44.
 
 <!-- p. 128 -->
-<!-- entete-page: 116 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Des travaux récents de Thomas Douenne ont permis de déterminer des coefficients d’élasticité de court terme selon la nature de l’énergie, le décile de revenu et la localisation du ménage167.
 
@@ -3131,7 +3015,6 @@ En effet, la baisse de la recette totale de TIPP/TICPE de 5,6 Md€ entre 2000 e
 [^167]: 167 Thomas Douenne, « The Vertical and Horizontal Distributive Effects of Energy Taxes: A Case Study of a French Policy », FAERE Working Paper, n° 2018.10.
 
 <!-- p. 129 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 117 -->
 
 Plusieurs mécanismes contribuant au phénomène d’érosion de l’assiette de la fiscalité pétrolière semblent donc, d’ores et déjà, en action. À défaut d’étude économétrique, il est difficile d’en quantifier les origines. Certaines relèvent des politiques publiques spécifiques en faveur de l’environnement déjà engagées (niveau de tarification de la consommation et effets de long terme de cette tarification170 ; durcissement des normes ; aides fiscales ou budgétaires en faveur de la performance énergétique ; réduction des subventions aux énergies fossiles ; politique de quotas ; etc.). D’autres sont liées à des éléments exogènes plus ou moins directs (prix hors toutes taxes de l’énergie, démographie, structure productive de l’économie, etc.).
 
@@ -3142,7 +3025,6 @@ Les simulations conduites avec le modèle ThreeME pour le Conseil des prélèvem
 [^168]: 168 Selon les données du CPDP publiées par l’Insee, la consommation totale de produits pétroliers est passée de 89,7 Mt en 2000 à 74,5 Mt en 2014 et à 75,1 Mt en 2017. 169 Voir MTES, Les chiffres clés de l’énergie, édition 2019. 170 En raison d’un coefficient d’élasticité plus fort à long terme qu’à court ou moyen terme. Cf. Lucie Calvet et François Marical (2011), op. cit. 171 Les hypothèses d’efficacité énergétique adoptées correspondent à celles retenues dans le cadre de la préparation de la stratégie nationale bas carbone (SNBC). Le calibrage du modèle ThreeME permet de reproduire fidèlement les évolutions de demande énergétique par usage et par secteur entre 2006 et 2015, ce qui permet d’envisager la crédibilité de la tendance modélisée.
 
 <!-- p. 130 -->
-<!-- entete-page: 118 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### Évolution des recettes tendancielles de fiscalité sur les énergies fossiles (M€2015)
 
@@ -3155,7 +3037,6 @@ Dans les scénarios évalués par le Conseil des prélèvements obligatoires, ce
 Autrement dit, toutes choses étant égales par ailleurs, l’augmentation des tarifs de TIC prenant en compte une composante carbone à 100 €2030 / tCO2 en 2030 ne semble pas permettre d’espérer un rendement budgétaire supplémentaire significatif, sous réserve des incertitudes propres à toute modélisation.
 
 <!-- p. 131 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 119 -->
 
 ##### Évolution des recettes de fiscalité sur les énergies fossiles en portant la valeur du CO2 à 100€2030/t en 2030 (en M€ constants 2015)
 
@@ -3168,7 +3049,6 @@ D’un point de vue budgétaire, cette simulation fondée sur une valeur du CO2 
 Si une composante carbone fixée à 100 €2030/tCO2 à l’horizon 2030 a juste un effet stabilisant sur les recettes de la fiscalité sur les énergies fossiles, tel ne serait pas le cas si une trajectoire plus ambitieuse était retenue. Le Conseil des prélèvements obligatoires a ainsi testé une hypothèse plus ambitieuse alignée sur la valeur de l’action pour le climat issue du rapport Quinet de 2019 (250 €2018/tCO2 à l’horizon 2030, soit
 
 <!-- p. 132 -->
-<!-- entete-page: 120 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 317 €2030)172. Selon les résultats obtenus du modèle ThreeME, la recette supplémentaire nette des taxes sur les énergies fossiles serait de l’ordre de 26 Md€ à l’horizon 2030 par rapport à 2019.
 
@@ -3192,7 +3072,6 @@ Cependant, une telle hypothèse rendrait plus aigües la problématique de distr
 [^172]: 172 Rapport de la commission présidée par Alain Quinet, La valeur de l’action pour le climat. Une valeur tutélaire du carbone pour évaluer les investissements et les politiques publiques, France stratégie, février 2019. 173 Compte tenu d’un niveau de tarification du carbone plus élevé dans ce cas de figure que dans le précédent, les effets de l’érosion de l’assiette sur le rendement de la taxe sont plus importants.
 
 <!-- p. 133 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 121 -->
 
 ##### ______________ CONCLUSION INTERMEDIAIRE _____________
 
@@ -3209,7 +3088,6 @@ Si la fiscalité carbone permet d’accompagner et de stimuler la réduction des
 Au plan macroéconomique, la composante carbone n’a qu’un impact très modeste sur le niveau du PIB, cet impact pouvant être positif en cas de recyclage des recettes via la baisse d’autres prélèvements obligatoires et/ou le financement de compensations ciblées. En revanche, elle a pour effet de dégrader légèrement la balance commerciale, et surtout d’augmenter de manière importante le carbone importé (« fuites de carbone »). Ainsi, la réduction des émissions nationales permise par la taxe carbone est partiellement compensée par l’augmentation des importations, ce qui a pour effet de limiter la baisse de l’empreinte carbone de la France.
 
 <!-- p. 134 -->
-<!-- entete-page: 122 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 S’agissant des ménages, la taxe carbone, à l’instar d’autres impôts indirects comme la TVA, est une imposition régressive qui pèse proportionnellement davantage sur les ménages modestes et les ménages ruraux ou habitant dans des aires urbaines de moins de 200 000 habitants. La part des dépenses d’énergie des ménages liées au logement ou au transport dans le budget global des ménages présente néanmoins une grande stabilité sur longue période, autour de 3 % (1 530 € en moyenne par ménage) s’agissant de la facture énergétique liée au logement et de 3 % également pour la fiscalité énergétique liée au transport (1 520 € en moyenne par ménage). La part de la fiscalité dans les dépenses énergétiques de transport (61 %) est néanmoins beaucoup plus élevée que pour les dépenses énergétiques du logement (31 %).
 
@@ -3218,7 +3096,6 @@ Les entreprises sont responsables de 61 % des émissions nationales de gaz à ef
 Enfin, l’utilisation des recettes générées par la taxe carbone constitue un autre enjeu délicat. La réalisation d’un « double dividende » est en effet incertaine. La théorie économique définit le « deuxième » dividende comme la possibilité d’utiliser les recettes de la taxe environnementale au service de la baisse d’autres prélèvements obligatoires en vue de l’amélioration d’ensemble du système fiscal. Or, la réalisation de ce deuxième dividende est contrainte par l’érosion de l’assiette de la fiscalité énergétique et la capacité à disposer de recettes supplémentaires suffisamment importantes. Par ailleurs, les comparaisons internationales et les échecs récents rencontrés en France peuvent néanmoins inciter à affecter au moins une partie des recettes au versement de compensations en direction des ménages les plus touchés afin d’assurer l’acceptabilité de la taxe carbone. Les marges de manœuvre budgétaires nécessaires au financement de ces compensations pourraient néanmoins être limitées si la finalité incitative de la taxe carbone venait à se concrétiser avec pour conséquence la baisse des recettes fiscales.
 
 <!-- p. 135 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 123 -->
 
 # Chapitre III
 
@@ -3237,7 +3114,6 @@ La question de l’acceptabilité justifie de porter une attention renouvelée s
 Les enjeux visés par la fiscalité carbone étant mondiaux, il est essentiel enfin de replacer la politique française dans un cadre européen et international, d’autant qu’une action isolée de la France pourrait se traduire par une dégradation de sa balance commerciale, sans réduction de l’empreinte carbone (III).
 
 <!-- p. 136 -->
-<!-- entete-page: 124 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ## I - Une fiscalité carbone à placer dans une stratégie d’ensemble
 
@@ -3254,7 +3130,6 @@ Les hypothèses, modélisées par le Conseil des prélèvements obligatoires, de
 La première retiendrait une trajectoire d’augmentation relativement modérée, avec une cible de 100 €2030 /tCO2 à horizon 2030, telle que l’a fixée la loi de transition énergétique pour la croissance verte de 2015 reprenant les conclusions du rapport Quinet de 2008 sur la valeur tutélaire du carbone. Compte tenu des efforts déjà entrepris entre 2014 et 2018 (valeur de 44,6 € /tCO2 en 2019 intégrée dans les tarifs de la fiscalité sur les énergies fossiles), les « pas » d’augmentation annuelle seraient relativement modestes, de l’ordre de 5 € /tCO2 par an en supposant une reprise de la trajectoire de fiscalité carbone dès 2020 (soit une augmentation annuelle de l’ordre de 1,1 à 1,3 c€ courants par litre de carburant). Il en résulterait une progression des tarifs de la fiscalité sur les énergies fossiles à peine supérieure à une indexation sur l’inflation. Autrement dit, cette trajectoire n’aurait aucun effet significatif sur la facture énergétique réelle, ni sur le pouvoir d’achat des ménages.
 
 <!-- p. 137 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 125 -->
 
 La seconde hypothèse constitue la borne extrême d’augmentation de la fiscalité carbone, en s’appuyant sur la valeur de l’action pour le climat calculée par le rapport Quinet de 2019, en retenant une cible de valeur du carbone de 250 €2018 /tCO2 à l’horizon 2030 (soit 317 €2030 /tCO2), soit un quasi sextuplement en dix ans. Les « pas » d’augmentation annuelle seraient plus conséquents, de l’ordre de 25 € /tCO2 en moyenne tous les ans174 (soit une augmentation annuelle de l’ordre de 5,6 à 6,5 c€ courants par litre de carburant).
 
@@ -3294,7 +3169,6 @@ Par rapport à une baisse tendancielle des émissions de -25 % en 2030 avec les 
 [^174]: 174 Dans ses simulations, le CPO a retenu une progression linéaire entre 2020 et 2030, mais la trajectoire pourrait être plus progressive pour tenir compte des élasticités et de l’apparition de technologies de substitution à moindre coût.
 
 <!-- p. 138 -->
-<!-- entete-page: 126 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 par rapport à 1990175. Même avec une trajectoire très ambitieuse de progression, la fiscalité carbone devrait être complétée par d’autres instruments pour espérer atteindre la baisse de 40 % des émissions en 2030. De 6 à 11 points de baisse des émissions devraient être procurés par ces autres instruments, dans les deux hypothèses. En cas de maintien durable du gel, il faudrait trouver 15 points de baisse des émissions ailleurs.
 
@@ -3315,7 +3189,6 @@ Le tableau ci-dessous donne la chronique des surcoûts de facture énergétique 
 [^175]: 175 Ces résultats portent sur le seul champ des émissions soumises à la composante carbone, soit 46 % des émissions nationales.
 
 <!-- p. 139 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 127 -->
 
 <!-- tableau id=p139-t218 pages=139 -->
 - **Titre** : Tableau n° 13 :  Surcoûts de court terme de la facture énergétique annuelle moyenne des ménages selon deux hypothèses d’augmentation de la fiscalité carbone
@@ -3337,7 +3210,6 @@ Le tableau ci-dessous donne la chronique des surcoûts de facture énergétique 
 Il en ressort que la hausse brute de la facture énergétique due à l’alourdissement de la fiscalité carbone est en partie absorbée par une réduction des consommations, traduisant le jeu des élasticités de court terme176. Les ménages sont donc globalement plus prompts à baisser à court terme leur consommation de carburant que leur consommation de combustibles du logement. La réduction de la facture est cinq fois plus élevée pour les carburants que pour les énergies domestiques177.
 
 <!-- p. 140 -->
-<!-- entete-page: 128 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### Décomposition du surcoût de facture énergétique totale liée à la hausse de la fiscalité carbone en 2023 par rapport à 2019
 
@@ -3412,7 +3284,6 @@ Ainsi, avec une cible de 100 €2030 /tCO2 à l’horizon 2030, la hausse de la 
 [^176]: 176 Cf. supra chapitre II, encadré sur les coefficients d’élasticité de la fiscalité carbone. 177 Pour une présentation détaillée, voir Mathilde Clément, Alexandre Godzinski, Isabelle Vincent, Les effets économiques de la fiscalité environnementale sur les ménages et les entreprises. Rapport particulier n° 5 du CPO, 2019.
 
 <!-- p. 141 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 129 -->
 
 <!-- tableau id=p141-t302 pages=141 -->
 - **Titre** : Tableau n° 14 :  Surcoûts liés à une hausse de la fiscalité carbone en 2023 par rapport à 2019, selon le quintile de revenus
@@ -3441,7 +3312,6 @@ Ainsi, avec une cible de 100 €2030 /tCO2 à l’horizon 2030, la hausse de la 
 Les différences en fonction de la taille de l’unité urbaine d’habitation sont, en revanche, moins marquées.
 
 <!-- p. 142 -->
-<!-- entete-page: 130 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 <!-- tableau id=p142-t218 pages=142 -->
 - **Titre** : Tableau n° 15 :  Surcoûts liés à une hausse de la fiscalité carbone en 2023 par rapport à 2019, selon la taille de l’unité urbaine d’habitation
@@ -3470,7 +3340,6 @@ Les différences en fonction de la taille de l’unité urbaine d’habitation s
 L’hétérogénéité de la distribution dépend essentiellement des pratiques de déplacements par la route et notamment de la grande variété des besoins de mobilité contrainte des ménages, avec une sensibilité particulière des prix à la pompe.
 
 <!-- p. 143 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 131 -->
 
 En retenant l’hypothèse de prix HT stables des carburants et des autres déterminants de la facture de carburant178, y compris les certificats d’économie d’énergie, l’impact sur les prix à la pompe peut être calculé.
 
@@ -3503,7 +3372,6 @@ En retenant l’hypothèse de prix HT stables des carburants et des autres déte
 [^178]: 178 Le prix du carburant est également déterminé par la marge brute de raffinage et par la marge brute de transport-distribution, qui couvre également le coût des obligations supportées par les carburants : certificats d’économie d’énergie (CEE), incorporation des biocarburants (taxe incitative à l’incorporation de biocarburant - TIRIB), obligation de recours au pavillon français, obligation de stocks stratégiques.
 
 <!-- p. 144 -->
-<!-- entete-page: 132 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Avec une cible de 100€ /tCO2 en 2030, la hausse des prix à la pompe se situerait entre 6 et 8c€/l en 2023 et entre 27 et 32c€/l en 2030 respectivement pour l’essence et pour le gazole. Le surcoût cumulé en euros courants (+ 18,5 % pour l’essence et + 25 % pour le gazole en 2030 par rapport à 2018) semble limité si on le rapporte aux prévisions d’inflation sur la même période (+18,5 %)179.
 
@@ -3520,7 +3388,6 @@ Peu d’études sont disponibles sur les effets microéconomiques de la hausse d
 [^179]: 179 Le rapport préparatoire au débat d’orientation des finances publiques de juin 2019 prévoit une inflation de 1,3 % en 2019 et en 2020, de 1,5 % en 2021 et de 1,75 % en 2022 et au-delà. 180 Pascale Scapecchi, « L’impact sur les secteurs industriels de l’introduction d’une taxe carbone en France », COE-Rexecode, Document de travail, n° 39, 2013.
 
 <!-- p. 145 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 133 -->
 
 Les récents travaux de Damien Dussaux181, conduits dans le cadre de l’OCDE, apportent néanmoins des éclairages sur le secteur manufacturier. Ils tendent à conclure que l’accroissement des prix de l’énergie en France se traduit par une baisse des consommations énergétiques avec un coefficient d’élasticité de 0,5, et une baisse des émissions de CO2 avec un coefficient d’élasticité de 0,8. Les entreprises françaises sont considérées comme plus sensibles à une augmentation du prix des énergies fossiles que de l’électricité, ce qui se répercute sur l’emploi avec un coefficient d’élasticité de 0,15182. Cet effet négatif sur l’emploi serait néanmoins variable selon la taille des entreprises : les PME auraient tendance à privilégier la réduction de l’intensité énergétique davantage que les grandes entreprises et à ne pas réduire l’emploi à court terme183.
 
@@ -3531,7 +3398,6 @@ Cette même étude a simulé les effets à court terme sur l’emploi et sur les
 [^181]: 181 Damien Dussaux, « The joint effects of energy prices and carbon taxes on environmental and economic performance: Evidence from the French manufacturing sector », OCDE, Worhing party on integrating environmental and economic policies, juin 2019. 182 Ce qui signifie qu’une augmentation de 10 % du prix de l’énergie se traduirait par une baisse de l’emploi de 1,5 %. 183 Les PME bénéficiant moins des rabais sur le prix de l’énergie, elles sont davantage incitées à privilégier l’efficacité énergétique. Par ailleurs, ayant plus de difficulté à recruter, elles ajustent moins l’emploi à la hausse de la fiscalité énergétique. 184 Ce doublement correspond à la trajectoire d’augmentation de la fiscalité carbone entre 2018 et 2022, telle que votée en loi de finances pour 2018, abrogée en 2019.
 
 <!-- p. 146 -->
-<!-- entete-page: 134 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ### Une nécessaire remise en cause des dépenses fiscales affectant l’efficacité de la fiscalité du carbone
 
@@ -3550,7 +3416,6 @@ Pour les autres dépenses fiscales, les autorités françaises disposent de marg
 [^185]: 185 Dont 10,2 Md€ en 2018 en incluant les mesures « déclassées » (cf. supra, chap. I). 186 Dans la limite des possibilités offertes par la directive 2003/96/CE du 27 octobre 2003 restructurant le cadre communautaire de taxation des produits énergétiques.
 
 <!-- p. 147 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 135 -->
 
 Quelques principes peuvent guider ce réexamen.
 
@@ -3563,7 +3428,6 @@ Plusieurs dépenses fiscales relatives à la TICPE présentent un taux de soutie
 [^187]: 187 Voir l’analyse menée par la Cour des comptes sur la base des données 2014 disponibles dans son rapport sur L’efficience des dépenses fiscales relatives au développement durable, 2016 188 Voir Mathilde Clément, Alexandre Godzinski, Isabelle Vincent, Les effets économiques de la fiscalité environnementale sur les ménages et sur les entreprises. Rapport particulier n° 5 du CPO, 2019.
 
 <!-- p. 148 -->
-<!-- entete-page: 136 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### Tableau n° 17 : Montants et émissions de CO2 associés aux mesures fiscale de soutien sectoriel par détaxe de carburant en 2014
 
@@ -3574,7 +3438,6 @@ Bien que le constat de l’orientation défavorable à l’environnement des dé
 [^189]: 189 Le tarif de remboursement est de 30,20c€/l pour le gazole, alors que le plancher communautaire est de 33,00c€/l.
 
 <!-- p. 149 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 137 -->
 
 Des rapports d’évaluation restés sans suite
 
@@ -3593,7 +3456,6 @@ Les modalités de calcul de certaines dépenses fiscales liées à la TICPE rend
 C’est ainsi que les bénéficiaires des exonérations de TICPE, prévues par l’article 265 bis du code des douanes (transport aérien hors aviation de tourisme, transport maritime et pêche, transport fluvial notamment), ne sont assujettis à aucune fiscalité carbone.
 
 <!-- p. 150 -->
-<!-- entete-page: 138 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Il en est de même pour les dépenses fiscales qui prennent la forme de remboursements partiels de TICPE, pour le transport routier de marchandises (1,10 Md€ en 2018190, contre 357 M€ en 2014), le transport routier de voyageurs (167 M€ en 2018), les taxis ( 43 M€ en 2018) et le gazole agricole (240 M€ en 2018, avantage qui s’ajoute au tarif réduit de TICPE).
 
@@ -3630,7 +3492,6 @@ La stagnation (voire la légère augmentation récente) des émissions de gaz à
 [^190]: 190 1,14 Md€ selon les données d’exécution 2018 de la DGDDI, dont 1,05 Md€ pour les poids lourds français (92 %) et 90,3 M€ pour les poids lourds étrangers (8 %).
 
 <!-- p. 151 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 139 -->
 
 Une suppression, même progressive, de cette dépense fiscale poserait néanmoins la question de la compétitivité du pavillon français et de la fuite d’assiette en raison de l’écart de fiscalité pétrolière avec les pays européens voisins. Force est cependant de constater que la fuite d’assiette est déjà constatée, 75 % des poids lourds étrangers circulant en France ne s’avitaillant pas en carburant en France191, et que le remboursement de TICPE bénéficie également aux poids lourds étrangers.
 
@@ -3643,7 +3504,6 @@ Le maintien du dispositif de remboursement de TICPE pour le transport routier de
 [^191]: 191 Les données d’exécution 2018 de la DGDDI montrent que les entreprises sous pavillon étranger ne bénéficient que de 9,6 % du volume (en hl) remboursé, alors qu’elles contrôlent 40 % du trafic total de transport routier de marchandises.
 
 <!-- p. 152 -->
-<!-- entete-page: 140 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### 3 - Remettre en cause certaines exonérations pour inclure une composante carbone
 
@@ -3660,7 +3520,6 @@ Le projet de loi de finances pour 2019 avait envisagé de supprimer ces disposit
 Pour les autres secteurs, l’impact sur les coûts de revient serait de 659 M€, dont 290 M€ pour l’industrie. L’effet pourrait être plus significatif sur certains sous-secteurs industriels, notamment les industries extractives (3,86 % de la valeur ajoutée) et le travail du bois (0,60 % de la valeur ajoutée), ce qui amènerait à considérer des mesures d’accompagnement. L’impact brut sur la métallurgie (0,77 % de la valeur ajoutée) devrait être absorbé par la dépense fiscale relative aux secteurs exposés aux fuites de carbone, donc sans impact net sur le secteur.
 
 <!-- p. 153 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 141 -->
 
 <!-- tableau id=p153-t288 pages=153 -->
 - **Titre** : Tableau n° 18 : Synthèse des dépenses fiscales relatives à la TICPE pouvant être remises en cause ou aménagées
@@ -3684,7 +3543,6 @@ Pour les autres secteurs, l’impact sur les coûts de revient serait de 659 M�
 La fiscalité des énergies fossiles est déjà très sollicitée pour assurer le financement de l’ensemble des externalités environnementales, bien qu’elle soit loin d’en assurer la couverture intégrale. La montée en charge de la fiscalité carbone exige une meilleure articulation avec les autres instruments disponibles, fiscaux ou économiques, notamment dans le secteur des transports, et avec la politique industrielle.
 
 <!-- p. 154 -->
-<!-- entete-page: 142 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### 1 - Une meilleure articulation avec les autres instruments de fiscalité environnementale, notamment dans le secteur des transports
 
@@ -3701,7 +3559,6 @@ Il ressortait de cette étude que le coût des circulations routières n’étai
 [^192]: 192 Claude Gressier, Dominique Bureau, Couverture des coûts des infrastructures routières. Analyse par réseaux et par sections types du réseau routier national, Ministère de l’équipement, 2003. 193 Laurent Meunier, « La circulation routière est-elle bien tarifée ? », Revue du CGDD, novembre 2009. 194 Les recettes considérées sont la TIPP/TICPE, les péages, la taxe à l’essieu, les assurances et les vignettes.
 
 <!-- p. 155 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 143 -->
 
 <!-- tableau id=p155-t176 pages=155 -->
 - **Titre** : la couverture des externalités par les recettes, il existait une très grande hétérogénéité pour les poids lourds selon que la circulation routière interurbaine s’effectuait sur le réseau concédé (sur-couverture des externalités en raison des péages) ou sur le réseau non concédé – national ou local – avec une sous-couverture très importante pour ce dernier. Elle concluait également que la TIPP (désormais TICPE) méritait d’être complétée par une taxation du CO2 s’appliquant à l’ensemble des carburants routiers. Bilan de couverture des coûts de la circulation routière en France en 2005
@@ -3735,7 +3592,6 @@ Malgré la montée en charge de la composante carbone et de la convergence entre
 [^195]: 195 Comptes transports de la Nation en 2011, tome 2, mars 2013 ; travaux internes de la Direction générale du Trésor et du Commissariat général au développement durable pour 2015.
 
 <!-- p. 156 -->
-<!-- entete-page: 144 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Même si une augmentation de la trajectoire de la fiscalité carbone pouvait contribuer à améliorer le taux de couverture de ces externalités, elle ne constituerait pas l’instrument fiscal le plus efficient.
 
@@ -3770,7 +3626,6 @@ Source : CPO.
 Le développement d’autres instruments permettrait, tout en maintenant une trajectoire ambitieuse d’augmentation de la composante carbone, de réduire la « part rendement » de la TICPE (non liée à la tarification des externalités négatives des émissions de gaz à effet de serre) et de limiter l’augmentation nette des prix à la pompe due à l’augmentation de la fiscalité carbone, tout en s’assurant d’une hausse nette de manière à maintenir un effet incitatif. La couverture des externalités environnementales par des instruments autres que la fiscalité énergétique pourrait donc cibler, dans le domaine des transports, les coûts induits par l’usage de la route ou par la pollution atmosphérique.
 
 <!-- p. 157 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 145 -->
 
 a) Le renforcement de la couverture des externalités liées à
 
@@ -3791,7 +3646,6 @@ A minima, un « verdissement » de la taxe à l’essieu pourrait être mis en �
 [^196]: 196 Cour des comptes, « Les missions fiscales de la Douane : des coûts trop élevés, une modernisation et une simplification à mettre en œuvre », Rapport public annuel 2018.
 
 <!-- p. 158 -->
-<!-- entete-page: 146 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 La directive européenne du 17 juin 1999 impose la mise en place d’un mécanisme de taxation des poids lourds pour l’usage de certaines infrastructures197, tout en laissant ouverte la possibilité d’instaurer une taxe forfaitaire (vignette) ou une taxe proportionnelle aux kilomètres parcourus. Les révisions successives de la directive Eurovignette ont progressivement étendu l’assiette de tarification aux externalités environnementales, en plus des externalités d’usage de l’infrastructure.
 
@@ -3804,7 +3658,6 @@ L’écotaxe poids lourds était l’un des grands projets issus du « Grenelle 
 [^197]: 197 Directive 1999/62/CE du 17 juin 1999.
 
 <!-- p. 159 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 147 -->
 
 La mise en œuvre et le recouvrement198 de l’écotaxe poids lourds avaient été confiés en octobre 2011 au consortium Écomouv, par un contrat de partenariat public-privé. Le début de la collecte de la taxe, initialement prévu en juillet 2013, avait été reporté au 1er janvier 2014. Elle devait rapporter près de 890 M€ par an de recettes nettes aux administrations publiques, dont 684 M€ en faveur du financement des infrastructures nationales de transport (affectation à l’Agence de financement des infrastructures de transport de France – AFITF).
 
@@ -3817,7 +3670,6 @@ Source : d’après Cour des comptes, « L’écotaxe poids lourds : un échec s
 [^198]: 198 Saisi sur la possibilité de confier à un prestataire privé le recouvrement d’une taxe, le Conseil d’État, dans un avis n° 381.058 du 11 décembre 2007, avait estimé qu’« aucun principe de valeur constitutionnelle ne s’oppose à ce que le législateur confie à un prestataire privé la mission de réaliser les prestations de collecte des éléments d’assiette, de liquidation et de recouvrement de la taxe « poids lourds » sous réserve que cet organisme soit placé dans cette mesure sous le contrôle de l’État, que soient constituées des garanties de nature à assurer le reversement intégral des sommes facturées et que l’exécution du service public soit assurée dans le respect des règles comptables appropriées ».
 
 <!-- p. 160 -->
-<!-- entete-page: 148 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Compte tenu du précédent que constitue l’abandon de l’écotaxe poids lourds, la relance souhaitable d’une taxe kilométrique nationale sur les poids lourds devrait s’accompagner de contreparties sectorielles199, notamment la suppression de la taxe à l’essieu qui désavantage le pavillon français par rapport aux poids lourds étrangers circulant en France. On peut estimer qu’à prélèvements constants sur les entreprises françaises de transport routier de marchandises (avec suppression de la taxe à l’essieu et maintien du tarif de remboursement), le gain net pour les finances publiques serait de l’ordre de 500 M€, exclusivement payés par les entreprises étrangères. Une telle taxe kilométrique devrait être modulée en fonction des émissions des poids lourds.
 
@@ -3832,7 +3684,6 @@ Cependant les véhicules diesel sont la source d’environ 90 % des émissions d
 [^199]: 199 Le projet de loi d’orientation des mobilités en cours d’examen au Parlement au 1er semestre 2019 a renoncé à mettre en place un instrument de tarification des poids lourds, ne serait-ce que sous la forme d’une simple taxe forfaitaire (vignette). 200 Ce différentiel est permis par la directive de 2003 sur la taxation de l’énergie, à travers un prix plancher inférieur pour le gazole. 201 Selon les données du CITEPA rapportées par la Cour des comptes dans son rapport de 2015 sur Les politiques publiques de lutte contre la pollution de l’air, les oxydes d’azote sont émis à 60 % par les transports, dont 94 % par les véhicules diesel.
 
 <!-- p. 161 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 149 -->
 
 ##### Évolution des émissions de NOx en Ile-de-France
 
@@ -3847,7 +3698,6 @@ S’il est probablement l’instrument le plus simple à mobiliser, l’aligneme
 Ces émissions émanent, notamment, des véhicules particuliers diesel (40 % des émissions du routier), des poids lourds diesel (39 %) et des véhicules utilitaires légers diesel (16 %). De même, le secteur des transports représente 16 % des émissions de PM10. 91 % de ces émissions émanent des véhicules diesel. Elles proviennent principalement des voitures particulières (52 % des émissions et 46 % du parc national), mais également des véhicules utilitaires légers (24 % des émissions et 13 % du parc) ou des poids lourds et cars (15 % des émissions et 2 % du parc). La technologie des moteurs à essence est par nature faiblement émettrice de particules, à l’exception notable des nouveaux types de motorisation à injection directe.
 
 <!-- p. 162 -->
-<!-- entete-page: 150 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 l’équipement automobile, etc. Il renchérirait, en outre, le coût de déplacements en zone rurale (là où la facture énergétique est en moyenne plus élevée – cf. supra), où il n’existe souvent pas d’alternative de transport collectif et où la criticité des pollutions atmosphériques locales est bien moindre.
 
@@ -3862,7 +3712,6 @@ D’autres options qui peuvent être combinées entre elles présenteraient une 
 [^202]: 202 Avec une efficacité supérieure aux zones de protection de l’air (ZPA), aux zones à faible émission (ZFE) pour le Grand Paris et à la zone de circulation restreinte de Paris, dont le respect impose un dispositif de contrôle très coûteux. Les ZPA couvrent des zones géographiques définies, qui peuvent englober plusieurs municipalités et métropoles. Ces zones sont activées uniquement en cas de pic de pollution atmosphérique et valable en général quelques jours seulement.203 En s’appuyant sur l’étude de l’OCDE “Differences in the Tax Treatment of Gasoline and Diesel for road use” de 2014.
 
 <!-- p. 163 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 151 -->
 
 Décidée initialement dès 1990, la convergence de la fiscalité du diesel sur celle de l’essence n’a finalement été mise en œuvre qu’à partir de 2015, en même temps qu’était créée la composante carbone en 2014.
 
@@ -3877,7 +3726,6 @@ Les modalités ont beaucoup varié d’une année sur l’autre : augmentation �
 [^203]: 203 En s’appuyant sur l’étude de l’OCDE “Differences in the Tax Treatment of Gasoline and Diesel for road use” de 2014.
 
 <!-- p. 164 -->
-<!-- entete-page: 152 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 <!-- tableau id=p164-t206 pages=164 -->
 - **Titre** : Tableau n° 19 :  Évolution des tarifs de TICPE dans le cadre de la convergence des taux et de l’augmentation de la composante carbone
@@ -3901,7 +3749,6 @@ Les péages urbains sont un outil de tarification qui consiste à faire payer l�
 [^204]: 204 Rapporté à un plein de carburant de 40 litres, cela représenterait un surcoût de 5,76 € en 2030, y compris TVA. 205 Rapporté à un plein de carburant de 40 litres, cela représenterait un surcoût de 32,59 € en 2030, y compris TVA.
 
 <!-- p. 165 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 153 -->
 
 Les expériences étrangères de péages urbains
 
@@ -3922,7 +3769,6 @@ Deux technologies principales sont actuellement utilisées et permettent des pé
 Récemment, l’État de New-York a approuvé le 1er avril 2019, la mise en place d’un péage urbain afin de lutter contre la congestion dans Manhattan et de financer la rénovation du métro new-yorkais. Il est prévu que ce péage urbain collecte 15 Md$ en cinq ans. Une expérimentation de péage « inversé » a également été conduite aux Pays-Bas
 
 <!-- p. 166 -->
-<!-- entete-page: 154 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 (« spitsmildenproject ») : les conducteurs reçoivent 2,5 €/jour/heure de congestion évitée s’ils acceptent de ne pas utiliser une voiture individuelle aux moments des heures de pointe.
 
@@ -3935,7 +3781,6 @@ L’avant-projet de loi d’orientation des mobilités retenait, en octobre 2018
 [^206]: 206 Olivier Paul-Dubois-Taine, Péage urbain : Principes pour une loi, Centre d’analyse stratégique, septembre 2008. 207 Ademe, État de l’art sur les péages urbains : Objectifs recherchés, dispositifs mis en œuvre et impact sur la qualité de l’air, juillet 2014. 208 Direction générale du Trésor, « Péages urbains : quels enseignements des expériences étrangères ? », Trésor Eco, n° 224, juillet 2018. 209Ce sont la grille des tarifs, la technologie utilisée (reconnaissance électronique de badges embarqués, voire développement de systèmes GPS permettant une tarification à distance), l’étendue géographique et temporelle des péages (ciblage des agglomérations d’au moins 300 000 habitants), le renforcement de l’offre de transports en commun (assurer l’existence de solutions de report modal), enfin la gestion des effets de bord (accumulation du trafic autour de la zone soumise à péage, déplacement des emplois et étalement urbain accru).
 
 <!-- p. 167 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 155 -->
 
 c) L’orientation vers un parc automobile plus sobre
 
@@ -3956,7 +3801,6 @@ Pour les contribuables optant pour les frais réels dans le cadre du calcul de l
 [^210]: 210 À compter de 2019, la prime à la conversion est versée par le budget général de l’État (programme 174), et non plus à partir du CAS.
 
 <!-- p. 168 -->
-<!-- entete-page: 156 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 <!-- tableau id=p168-t194 pages=168 -->
 - **Titre** : Tableau n° 20 : Barème kilométrique 2019 de l’impôt sur le revenu
@@ -3985,7 +3829,6 @@ La modification des comportements des citoyens soulève des enjeux complexes qui
 [^211]: 211 Il est actuellement supérieur de 50 % à ce coût d’usage.
 
 <!-- p. 169 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 157 -->
 
 a) Fiscalité carbone et normes réglementaires
 
@@ -4002,7 +3845,6 @@ Outre les normes directement liées aux émissions de gaz à effet de serre, l�
 [^212]: 212 Règlement (UE/2019/631 du Parlement et du Conseil du 17 avril 2019 établissant des normes de performance en matière d’émissions de CO2 pour les voitures particulières neuves et pour les véhicules utilitaires légers neufs, et abrogeant les règlements (CE) n° 443/2009 et (UE) n° 510/2011 (refonte).
 
 <!-- p. 170 -->
-<!-- entete-page: 158 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 b) Fiscalité carbone et marchés de permis
 
@@ -4017,7 +3859,6 @@ Source : OCDE. Note de lecture : pour chacun des secteurs, les émissions de CO2
 Une meilleure articulation entre les deux systèmes de tarification pourrait utilement être recherchée. Il importe en effet que les incitations fournies par les différents instruments de tarification de carbone ne présentent pas d’incohérences trop fortes. La révision du fonctionnement de la phase 4 du marché SEQE, prévue pour 2023, de même que la révision souhaitable de la directive du 27 octobre 2003 sur la taxation de l’énergie (cf. infra), devraient être mises à profit pour introduire des mécanismes permettant d’améliorer l’articulation entre le marché et la fiscalité carbone existante au sein de l’Union européenne et de favoriser leur convergence à terme.
 
 <!-- p. 171 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 159 -->
 
 La recherche d’une plus grande cohérence peut également se faire en rapprochant le prix de marché de la valeur tutélaire du carbone, grâce à une taxe additionnelle. Ainsi, les Pays-Bas ont récemment présenté un projet visant à ajouter une taxe différentielle au système SEQE (pour les centrales électriques au charbon par exemple) au 1er janvier 2020. Le montant de cette taxe permettra de renchérir le prix de marché du carbone pour l’amener à un prix plancher jugé acceptable. Une évaluation de la pertinence de ce type de taxe différentielle fondée sur un prix plancher du carbone mériterait d’être menée dans le cas de la France.
 
@@ -4036,7 +3877,6 @@ Le malus, ou écotaxe, est une taxe additionnelle perçue sur le certificat d’
 Le système de bonus-malus automobile est budgétairement porté, depuis 2012, par un compte d’affectation spéciale qui reçoit, en recettes, le produit du malus et verse, en dépenses, le bonus. L’évolution des performances des véhicules, les comportements des acquéreurs de véhicules et les contraintes d’équilibre budgétaire du compte d’affectation spéciale ont amené à progressivement durcir le malus et le bonus.
 
 <!-- p. 172 -->
-<!-- entete-page: 160 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 d) Fiscalité carbone et incitations comportementales
 
@@ -4045,7 +3885,6 @@ Comme l’ont montré de nombreux travaux de sciences sociales, les outils (taxe
 Encourager le développement du recours aux transports en commun exige en effet des investissements souvent importants en matériels et en infrastructures, une politique tarifaire adaptée et une politique de communication permettant d’agir sur les représentations positives attachées au transport automobile individuel. De même, encourager l’achat de véhicules électriques suppose d’agir sur différents facteurs. La mise en cohérence de ces différentes politiques est donc essentielle.
 
 <!-- p. 173 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 161 -->
 
 <!-- tableau id=p173-t206 pages=173 -->
 - **Titre** : Tableau n° 21 : Facteurs influant sur la décision d’achat d’un véhicule électrique
@@ -4068,7 +3907,6 @@ La transition énergétique engagée par la France doit également être mise au
 En la matière, les pouvoirs publics présentent un bilan perfectible. Comme la Cour des comptes en a rendu compte dans un rapport sur les énergies renouvelables213, le développement du recours aux énergies propres dans la période récente n’a guère profité au tissu industriel français. La France n’est pas parvenue à se doter de « champions », faute notamment d’avoir établi une stratégie claire et des dispositifs de soutien stables et cohérents.
 
 <!-- p. 174 -->
-<!-- entete-page: 162 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 L’échec de la stratégie industrielle dans le photovoltaïque
 
@@ -4083,7 +3921,6 @@ La fiscalité carbone n’est donc pas la seule réponse aux enjeux de la lutte 
 [^213]: 213 Cour des comptes, Le soutien aux énergies renouvelables, Communication à la commission des finances du Sénat, mars 2018.
 
 <!-- p. 175 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 163 -->
 
 ## II - Les enjeux d’acceptabilité
 
@@ -4100,7 +3937,6 @@ Plusieurs éléments rendent compte de ce sentiment d’injustice. Tout d’abor
 [^214]: 214 Le Monde, 15 octobre 2013 ; Le Monde, 23 novembre 2018. 215 Stefano Carattini, Maria Carvalho, Sam Fankhauser, « Overcoming public resistance to carbon taxes », Wires climate change, mai 2018.
 
 <!-- p. 176 -->
-<!-- entete-page: 164 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Un second aspect, qui peut se combiner au précédent, est que la charge de la fiscalité carbone est inégalement répartie entre les ménages ruraux, périurbains et urbains (cf. supra chapitre II). Les deux premiers se trouvent souvent dans l’incapacité, au moins à court terme, de modifier leurs comportements compte tenu des coûts que cela engendrerait (déménagement, changement de travail, changement de mode de transport, de mode de chauffage, etc.), et ont le sentiment d’être piégés.
 
@@ -4117,7 +3953,6 @@ Un deuxième facteur qui découle du précédent est le sentiment que les effort
 Un troisième facteur, déjà évoqué, est le sentiment d’absence d’utilité d’une fiscalité carbone dans un pays qui ne représente que 1 % des émissions de gaz à effet de serre, dont l’économie est déjà largement décarbonée grâce à l’énergie nucléaire, alors que les efforts ne sont pas assumés par les plus gros pollueurs avec la même intensité.
 
 <!-- p. 177 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 165 -->
 
 Un quatrième facteur est lié au fait que, malgré la hausse de la composante carbone entre 2014 et 2018, les émissions de CO2 ont progressé en 2015 et 2016216. De la même manière, les efforts consentis donnent le sentiment de produire des effets inverses (augmentation du carbone importé et de l’empreinte carbone), voire même durablement négatifs (désindustrialisation).
 
@@ -4128,7 +3963,6 @@ Un sixième facteur, lié au précédent, est relatif à l’illisibilité de l�
 [^216]: 216 Ce phénomène résulte du fait que les prix hors taxes ont diminué plus fortement que la fiscalité carbone n’a augmenté entre 2013 et 2016 : le prix TTC réel ayant baissé, le signal-prix n’a pas été perçu.
 
 <!-- p. 178 -->
-<!-- entete-page: 166 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ### Des conditions d’acceptabilité à retrouver
 
@@ -4153,7 +3987,6 @@ Cette taxation serait compensée partiellement selon des critères sociaux et g�
 [^217]: 217 Selon les résultats de l’enquête sur les questions environnementales publiés par l’Ademe en mars 2019 : « entre 8 et 9 Français sur 10 se déclarent sensibles ou très sensibles à l’environnement, et ce de façon très stable depuis 1995. Ils se sentent préoccupés en premier lieu par la changement climatique (22 %), la dégradation de la faune et de la flore (22 % également), et la pollution de l’air (18 %). 82 % d’entre eux estiment qu’il sera nécessaire de prendre des mesures importantes dans l’avenir pour s’adapter aux nouvelles conditions climatiques sur leur propre territoire ».
 
 <!-- p. 179 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 167 -->
 
 Au vu de ces constats, plusieurs mesures pourraient permettre aux pouvoirs publics de  retrouver une forme d’acceptabilité et d’envisager le développement de la fiscalité carbone. Elles relèvent de plusieurs ressorts, si bien que certains auteurs ont pu parler de la nécessité de conclure un nouveau « contrat social » ou un nouveau « pacte fiscal »218 autour de la politique climatique et de la fiscalité carbone.
 
@@ -4172,7 +4005,6 @@ Pour le consommateur, la perception est le prix TTC payé, voire le différentie
 [^218]: 218 Jean-Charles Hourcade, Emmanuel Combet, Fiscalité carbone et finance climat, un contrat social pour notre temps, Les petits matins, 2017. Emmanuel Combet, « Quel chemin vers un pacte fiscal pour le climat ? L’acceptabilité », CEDD, Références économiques, n° 38, août 2018.
 
 <!-- p. 180 -->
-<!-- entete-page: 168 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Cette absence de compréhension est d’autant plus problématique que l’augmentation de la trajectoire de la composante carbone est supérieure à la simple application d’une indexation des tarifs de fiscalité énergétique, ce qui a été le cas depuis 2014. Elle l’est également lorsque l’augmentation du prix TTC « à la pompe » est exclusivement due au prix de marché hors taxes, comme à l’été et à l’automne 2018.
 
@@ -4195,7 +4027,6 @@ Une seconde voie pourrait consister en une dissociation complète de la fiscalit
 Sur plusieurs griefs soulevés en 2009, il semble que le contexte ait profondément changé. Tout d’abord, même si elle n’est pas un instrument autonome, la fiscalité carbone existe désormais en droit positif, au travers de la composante carbone instaurée en 2014 au sein des accises énergétiques.
 
 <!-- p. 181 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 169 -->
 
 Par ailleurs, les constats qui avaient conduit le Conseil constitutionnel à conclure à une rupture d’égalité caractérisée devant les charges publiques se sont atténués. Alors que l’intégralité des quotas carbone était attribuée gratuitement en 2009, ils sont désormais majoritairement mis aux enchères et ne sont donc plus exemptés de toute tarification. Quant aux griefs tirés des exemptions, des taux réduits ou des mécanismes de compensation, il conviendrait à tout le moins que le législateur justifie la proportionnalité des dépenses fiscales et compensations proposées au regard des finalités de la taxe et des motifs d’intérêt général qui peuvent être avancés.
 
@@ -4212,7 +4043,6 @@ Le Parlement, en 2017 comme en 2009 ou en 2013, avait pris en compte l’exigenc
 [^219]: 219 Le Rapport de la conférence des experts et de la table ronde sur la contribution Climat et Énergie présidées par Michel Rocard en 2008 notait en effet : « Il nous faut
 
 <!-- p. 182 -->
-<!-- entete-page: 170 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Les projets de lois de finances respectifs mettant en œuvre cette fiscalité avaient intégré une approche pluriannuelle, fondée sur une tarification du carbone croissant à moyen terme, avec une cible de long terme220.
 
@@ -4225,7 +4055,6 @@ La France ayant fixé des objectifs climatiques à horizon 2030 et 2050, la traj
 mobiliser et orienter les comportements de tous, ce que seul peut susciter un prix, progressivement croissant et programmé, à l’émission d’une tonne de CO2 ». 220 La loi de transition énergétique pour la croissance verte (LTECV) de 2015 retenait une étape intermédiaire à 56 €/tCO2 en 2020, et une cible de 100 € /tCO2 à l’horizon 2030, adossée à la valeur tutélaire du carbone issue du rapport Quinet de 2008 (cf. supra). La loi de finances pour 2014 a défini une première trajectoire pluriannuelle de 2014 à 2017. La loi de finances rectificative pour 2015 a complété cette trajectoire, pour la prolonger jusqu’en 2020 en cohérence avec l’objectif intermédiaire de la LTECV en 2020. Enfin, la LFI pour 2018 a fixé une trajectoire 2018-2022, en revenant sur la trajectoire précédemment fixée pour les années 2018 à 2020. 221 Quelques auteurs s’inquiétaient, avant la contestation de l’automne 2018, de l’avenir de la composante carbone dans un contexte de hausse importante du prix du pétrole : Emmanuel Combet, « Quel chemin vers un pacte fiscal pour le climat ? L’acceptabilité », Conseil économique pour le développement durable, Références économiques, n° 38, août 2018.
 
 <!-- p. 183 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 171 -->
 
 S’agissant des objectifs de moyen terme, l’articulation de la trajectoire de fiscalité carbone avec les budgets carbone de la France est pertinente, mais perfectible222.
 
@@ -4244,7 +4073,6 @@ Des conclusions du grand débat national, il est ressorti une attente forte de t
 [^222]: 222 Des améliorations sont proposées par le Conseil économique, social et environnemental dans son avis d’avril 2019 (CESE, Climat-énergie : la France doit se donner les moyens. Avis sur les projets de stratégie nationale bas carbone et de programmation pluriannuelle de l’énergie), ainsi que dans le rapport du Haut conseil pour le climat de juin 2019 (222Haut conseil pour le climat, Agir en cohérence avec les ambitions, Rapport annuel neutralité carbone).
 
 <!-- p. 184 -->
-<!-- entete-page: 172 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 a) Transparence n’est pas nécessairement affectation
 
@@ -4261,7 +4089,6 @@ L’exigence de transparence dans l’utilisation des recettes doit chercher à 
 [^223]: 223 En revanche, en considérant une dissociation entre la fiscalité énergétique et la fiscalité carbone, la totalité du produit de la contribution carbone est déjà intégralement fléchée vers des dépenses en lien avec l’environnement. 224 Conseil des prélèvements obligatoires, Les taxes affectées : des instruments à mieux encadrer, juillet 2018.
 
 <!-- p. 185 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 173 -->
 
 Malgré les bénéfices (en termes de désendettement des comptes publics et de baisse de la charge d’intérêts) susceptibles d’être tirés d’une utilisation de la recette de fiscalité carbone à des fins de consolidation budgétaire, les résultats des modèles indiquent qu’un recyclage des recettes de fiscalité carbone présente davantage de bénéfices économiques (cf. supra chapitre II). Plusieurs modalités d’utilisation du surplus de rendement de la fiscalité carbone peuvent être mobilisées et combinées à cet effet.
 
@@ -4272,14 +4099,12 @@ Source : CPO.
 Tout d’abord, les utilisations en faveur du financement d’une réforme fiscale, qui entendent être neutres sur le niveau global des prélèvements obligatoires, mais positives en termes de gain économique de réorientation de la politique fiscale. Ce mode d’utilisation a été largement évoqué en 2014 lors de la mise en place de la composante carbone, et dans un moindre mesure en 2018225. Comme évoqué supra (chapitre II), ce mode de réutilisation en faveur d’une baisse de la fiscalité du travail ou du capital vise à réaliser un « deuxième dividende », mais bénéficie d’un moindre degré d’acceptabilité. Ce risque de perception avait déjà été évoqué par le rapport de la commission Rocard en 2009 dans le contexte de la réforme de la taxe professionnelle.
 
 <!-- p. 186 -->
-<!-- entete-page: 174 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Un autre mode d’utilisation est le fléchage en faveur du financement de la transition environnementale et énergétique, que cette utilisation résulte d’une affectation juridique ou non. Ce mode d’utilisation n’a pas pour effet de réduire le taux de prélèvements obligatoires et le taux de dépenses publiques. Il est largement mobilisé en droit positif, que ce soit à travers l’affectation d’une fraction importante de TICPE en faveur du CAS « Transition énergétique »226, ou en faveur de l’AFITF227. La simple addition de ces deux affectations formelles laisse à penser que le surplus du produit de la composante carbone de la TICPE est déjà budgétairement « surconsommé ». Cependant, le programme 765 de ce CAS, qui couvre des dépenses de remboursement du capital de dettes de l’État auprès d’EDF
 
 225 Le projet de loi de finances pour 2014 avait ainsi consacré le principe selon lequel la composante carbone de la fiscalité énergétique permettrait de financer le crédit d’impôt compétitivité-emploi (CICE) à hauteur de 3 Md€. Dans le cadre du projet de loi de finances pour 2018, le renforcement de la trajectoire de la composante carbone et de la convergence diesel essence ont plus généralement été présentés comme s’inscrivant dans un mouvement fiscal d’ampleur, impliquant notamment une baisse progressive de la taxe d’habitation et une réforme de la fiscalité du capital, en plus du basculement des cotisations sociales vers la CSG. 226 En loi de finances rectificative pour 2015, il a ainsi été décidé que le CAS « Transition énergétique » serait financé par l’affectation de fractions de la TICPE et de la TICC (calculées chaque année pour couvrir les besoins prévisionnels du CAS). La loi de finances pour 2017 a été plus loin, puisque son exposé des motifs affirme que le CAS est financé par le rendement de la hausse de la composante carbone en TICPE. En 2018, le CAS a bénéficié de l’affectation de 6,59 Md€ de TICPE. Le projet de programmation pluriannuelle de l’énergie publié en janvier 2019 prévoit une augmentation de plus de 2 Md€ des charges de service public en faveur des énergies renouvelables et de la cogénération à l’horizon 2025. 227 S’agissant de l’AFITF, la LFI 2015 avait prévu l’affectation d’une augmentation de 2 ct€/l de la TICPE sur le gazole pour les véhicules légers et de quatre centimes pour les poids lourds, en remplacement de la recette attendue de l’écotaxe poids lourds. Le montant de TICPE affecté à l’AFITF net de la compensation des indemnisations dues au titre de l’abandon de l’écotaxe poids lourds s’élève à 702 M€ en 2018 (1,03 Md€ d’affectation brute de TICPE en incluant la fraction correspondant à la compensation des coûts de sortie de l’écotaxe).
 
 <!-- p. 187 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 175 -->
 
 (1,84 Md€ prévus en 2019), ne correspond pas nécessairement à l’objectif poursuivi.
 
@@ -4294,7 +4119,6 @@ Si la dissociation entre fiscalité carbone et fiscalité énergétique était c
 [^228]: 228 Le rapport annexé à la loi de programmation des finances publiques 2018-2022 précise qu’en contrepartie de la hausse de la composante carbone de la fiscalité énergétique « des mesures budgétaires comme la généralisation du chèque-énergie et la mise en place d’une prime à la conversion pour les véhicules anciens sont prévues pour accompagner les plus fragiles dans la transition écologique ».
 
 <!-- p. 188 -->
-<!-- entete-page: 176 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ### Des dispositifs d’accompagnement à mettre en œuvre
 
@@ -4309,7 +4133,6 @@ En toute hypothèse, la question du pilotage de la variation du prix hors taxe d
 [^229]: 229 Ce remboursement complet est envisagé en 2020 : Cour des comptes, Note d’analyse de l’exécution budgétaire 2018 du CAS Transition énergétique, mai 2019. 230 Le tarif réglementé de l’électricité a augmenté de 5,9 % au 1er juin 2019.
 
 <!-- p. 189 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 177 -->
 
 ##### 1 - Une compensation de la hausse de la fiscalité carbone à apprécier selon plusieurs paramètres
 
@@ -4342,7 +4165,6 @@ Q1 Q2 Q3 Q4 Q5 Prestations : prime d'activité et minima sociaux Prestations : a
 Source : CPO, d’après Insee-Drees-Cnaf, modèle INES 2017, calculs Insee. Le champ considéré est celui de la redistribution monétaire tel qu’utilisé dans les publications de l’Insee « France Portrait social » : il ne prend pas en compte les cotisations sociales contributives,ni la part maladie de la CSG et la CRDS.
 
 <!-- p. 190 -->
-<!-- entete-page: 178 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Selon les données qui ressortent du portail social de l’Insee et qu’il faut prendre avec précuation, la structure de la redistribution monétaire, y compris TVA et TICPE, montre une progressivité en fonction du revenu de l’impôt sur le revenu (en gris clair), des contributions et cotisations sociales (en bleu clair et orange) et des prestations (en bleu foncé, marron et gris foncé). Les taxes indirectes (TVA et TICPE) sont quant à elles régressives en fonction du revenu. Toutefois les ménages du premier quintile restent bénéficiaires nets, y compris en intégrant les effets de la TVA et de la TICPE.
 
@@ -4369,7 +4191,6 @@ Certains dispositifs de compensation directement liés à la transition énergé
 <!-- /tableau -->
 
 <!-- p. 191 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 179 -->
 
 Dans son étude publiée en mars 2019 sur les effets des réformes des prélèvements sociaux sur le pouvoir d’achat des ménages231, l’Insee relève que l’impact sur l’ensemble des ménages de la hausse de la fiscalité carbone en 2018 (hors effet de la hausse des prix pétroliers hors taxes) est en moyenne inférieure à l’effet favorable des réaménagements de prélèvements sociaux (baisse de cotisation sociales, hausse de la CSG).
 
@@ -4388,7 +4209,6 @@ En outre, ils ne sont pas nécessairement vérifiables pour tous, en particulier
 [^231]: 231 Anne-Lise Biotteau, Laurence Rioux, « En octobre 2018, les gains des réformes des prélèvements sociaux contrebalancés par le renchérissement du pétrole », Insee Focus, n° 149, mars 2019. 232 Pierre Madec, Mathieu Plane, Raul Sampognaro, « Budget 2019 : du pouvoir d’achat mais du déficit », Science Po OFCE working paper, n° 2, janvier 2019.
 
 <!-- p. 192 -->
-<!-- entete-page: 180 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 En résumé, et sous réserve d’une analyse détaillée, les effets d’une hausse de la fiscalité carbone sur le pouvoir d’achat des ménages semblent être inférieurs , à court et moyen terme, aux gains induits par la réforme de la taxe d’habitation, encore que la compensation semble moins certaine pour les ménages ruraux modestes ayant une mobilité contrainte importante.
 
@@ -4403,7 +4223,6 @@ A contrario, une trajectoire d’augmentation importante de la fiscalité carbon
 Le choix d’un dispositif de compensation ne doit pas être décidé en fonction de ses seuls effets sur le pouvoir d’achat des ménages. Il doit aussi être réfléchi comme un moyen de faire accepter une hausse de la fiscalité carbone.
 
 <!-- p. 193 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 181 -->
 
 ##### 2 - Les critères à prendre en compte pour un dispositif de compensation
 
@@ -4418,7 +4237,6 @@ Ceci suggèrerait donc, dans la définition de la compensation, de cumuler une p
 [^233]: 233 Pour le calibrage de la compensation en faveur des ménages, se pose également la question de la prise en compte, ou non, des effets de la baisse des consommations sur les factures énergétiques liés à la hausse de la fiscalité carbone, par le jeu des élasticités de court terme. En effet, ces baisses peuvent être liées non seulement à des baisses structurelles, mais également relever de privation et de perte de bien-être.
 
 <!-- p. 194 -->
-<!-- entete-page: 182 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 b) Caractère temporaire ou pérenne
 
@@ -4437,7 +4255,6 @@ Trois travaux récents produits, postérieurement au mouvement de contestation s
 [^234]: 234 Cf. supra, chapitre II, encadré sur les élasticités.
 
 <!-- p. 195 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 183 -->
 
 La littérature économique suggère de concilier les objectifs d’efficacité économique et de redistribution en affectant une partie de la ressource supplémentaire à une enveloppe budgétaire de compensation. Cette analyse est confirmée par les simulations réalisées pour le Conseil des prélèvements obligatoires à partir du modèle ThreeME239.
 
@@ -4450,7 +4267,6 @@ Pour appuyer son analyse sur les caractéristiques d’une compensation aux mén
 [^235]: 235 Dominique Bureau, Fanny Henriet et Katheline Schubert, « Pour le climat : une taxe juste, pas juste une taxe », Note du CAE, n° 50, mars 2019. 236 Gaël Callonnec, Hervé Goëdard, Patrick Jolivet, « La contribution climat-solidarité. Une taxe carbone pour la transition écologique et pour plus de solidarité fiscale », Ademe, mars 2019. 237 Audrey Berry, Eloi Laurent, « Taxe carbone, le retour, à quelles conditions ? », Sciences PO OFCE Working paper, n° 6, avril 2019. 238 Pour un panorama de la littérature économique existante en matière de définition et de calibrage d’un dispositif de compensation de la fiscalité carbone au bénéfice des ménages, voir Mathilde Clément, Alexandre Godzinski, Isabelle Vincent, Les effets économiques de la fiscalité environnementale sur les ménages et les entreprises. Rapport particulier n° 5 du CPO, 2019. 239 Voir Gaël Callonnec, Matthieu Combaud, Les effets macroéconomiques et environnementaux de la fiscalité carbone. Rapport particulier n° 4 du CPO, 2019.
 
 <!-- p. 196 -->
-<!-- entete-page: 184 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Les hypothèses de modélisations de compensations réalisées à partir du
 
@@ -4479,7 +4295,6 @@ Cette première modalité de compensation, qui peut s’assimiler à une composa
 [^240]: 240 Pour plus de détails sur les hypothèses retenues, voir Mathilde Clément, Alexandre Godzinski, Isabelle Vincent, Les effets économiques de la fiscalité environnementale sur les ménages et les entreprises. Rapport particulier n° 5 du CPO, 2019. 241 Au sein d’un groupe aux mêmes niveaux de revenus.
 
 <!-- p. 197 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 185 -->
 
 a) Les montants de compensation
 
@@ -4511,7 +4326,6 @@ La comparaison des montants de compensation selon les différentes modalités fa
 Pour le calcul de la modalité de compensation n° 2 fondée sur le revenu et la taille de l’unité urbaine, les montants sont dégressifs selon la taille de l’unité urbaine, en fonction des écarts de surcoûts moyens mesurés entre chacune des cinq zones.
 
 <!-- p. 198 -->
-<!-- entete-page: 186 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 <!-- tableau id=p198-t206 pages=198 -->
 - **Titre** : Tableau n° 25 :  Montant de la compensation selon la modalité fondée sur le revenu et la taille de l’unité urbaine (compensation n° 2)
@@ -4545,7 +4359,6 @@ Pour le calcul de la compensation n° 3 associant le revenu et la mobilité cont
 <!-- /tableau -->
 
 <!-- p. 199 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 187 -->
 
 b) Les effets des compensations
 
@@ -4583,7 +4396,6 @@ Source : CPO, à partir des résultats du modèle Prometheus.. Résultats hors �
 Les résultats sur les distributions d’impacts et les ménages « grands perdants » suggèrent que la modalité de compensation n° 2 n’est pas plus efficace que les deux autres pour corriger l’hétérogénéité au sein de chaque zone géographique. Elle augmente le nombre de « gagnants » en zone rurale et diminue légèrement plus le nombre de « grands perdants » que la modalité n° 1, et inversement elle diminue le nombre de « gagnants » et augmente le nombre de « grands perdants » relativement aux deux autres modalités dans l’unité urbaine de Paris.
 
 <!-- p. 200 -->
-<!-- entete-page: 188 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### Impacts moyens en termes d’effort énergétique selon la taille de l’unité urbaine, dans chacune des modalités de compensation
 
@@ -4617,7 +4429,6 @@ Source : CPO, à partir des résultats du modèle Prometheus. Résultats hors é
 La modalité de compensation n° 3 permet en revanche de diminuer l’hétérogénéité des impacts au sein de chaque zone, pour la majorité des tailles d’unité urbaine. Ce résultat est d’autant plus net pour les seuls ménages ayant des déplacements contraints en véhicules qui sont plus spécifiquement ciblés par cette modalité de compensation. Elle réduit en effet un peu plus la proportion de « grands perdants » et diminue par ailleurs aussi un peu plus le niveau moyen du surcoût pour l’ensemble des ménages « perdants ». Symétriquement, elle diminue aussi un peu l’ampleur moyenne du gain pour les ménages « gagnants ».
 
 <!-- p. 201 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 189 -->
 
 Illustration des effets des modalités de compensation sur un ménage
 
@@ -4648,7 +4459,6 @@ Les modalités de compensations « complexes » (modalités n° 2 et 3) ne font 
 Une compensation sur la taille d’unité urbaine n’a pas d’impact sur l’hétérogénéité au sein de chaque zone/taille d’unité urbaine.
 
 <!-- p. 202 -->
-<!-- entete-page: 190 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Le croisement des critères de revenu et de mobilité contrainte permet de réduire les écarts d’impact entre les ménages d’un même groupe de revenu, d’une même taille d’unité urbaine, ou d’un même groupe de revenu dans une taille d’unité urbaine donnée.
 
@@ -4669,7 +4479,6 @@ climat-énergie de 2009
 L’article 2 de la loi de programme relative à la mise en œuvre du Grenelle de l'environnement indique que « l’État étudiera la création d’une contribution dite « climat-énergie » en vue d’encourager les comportements sobres en carbone et en énergie. Cette contribution […] sera strictement compensée par une baisse des prélèvements obligatoires de façon à préserver le pouvoir d’achat des ménages et la compétitivité des entreprises ».
 
 <!-- p. 203 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 191 -->
 
 L’exposé des motifs de l’article 6 du projet de loi de finances pour 2010 précisait qu’un crédit d’impôt sur le revenu forfaitaire était instauré afin de redistribuer, à l’ensemble des ménages, la taxe carbone et la taxe sur la valeur ajoutée induite qu’ils allaient supporter. Forfaitairement fixé à 46 € pour un contribuable célibataire ou assimilé, et à 92 € pour un couple soumis à imposition commune, le crédit d’impôt était porté respectivement à 61 € et 122 € pour les contribuables qui sont domiciliés dans une commune qui n’est pas intégrée à un périmètre de transports urbains. Ces montants étaient majorés de 10 € par personne à charge ».
 
@@ -4682,7 +4491,6 @@ La création d’un dispositif spécifique nouveau de compensation, bien plus vi
 Le projet de loi d’orientation des mobilités a prévu la création d’un « titre mobilité », sous la forme d’une « solution de paiement spécifique, dématérialisée et prépayée […] émis par une société spécialisée qui les cède à l’employeur contre paiement de leur valeur libératoire et, le cas échéant, d’une commission »242. L’utilisation d’un tel instrument comme vecteur de compensation n’apparaît pas le plus adéquat car il présente la forme d’un dispositif de subvention à l’usage des énergies fossiles susceptible de diluer l’efficacité du signal-prix de la fiscalité carbone et ne cible pas les ménages les plus affectés.
 
 <!-- p. 204 -->
-<!-- entete-page: 192 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Un autre vecteur de compensation, serait d’alléger les tarifs de TICPE « socle » du montant de l’enveloppe budgétaire redistribuée rapportée à la consommation prévisionnelle totale. C’est le choix qu’a fait la Suède à plus grande échelle, puisque la hausse de la taxe carbone sur le carburant était intégralement gagée sur une baisse de la fiscalité de base sur les carburants. Ce vecteur de compensation serait proportionnel aux consommations, mais abaisserait le coût TTC de la facture et dégraderait l’effet incitatif de la fiscalité carbone. Sa mobilisation ne serait donc pertinente que si la baisse de la TICPE « socle » était inférieure à la seule hausse de la fiscalité carbone.
 
@@ -4691,7 +4499,6 @@ La prise en compte, dans la définition de la modalité de compensation, d’un 
 [^242]: 242 Article 26 du projet de loi dans sa version du 11 juillet 2019, modifiant l’article L. 3261-5 du code du travail.
 
 <!-- p. 205 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 193 -->
 
 ## III - Des choix fiscaux à intégrer dans les débats européens et internationaux
 
@@ -4706,7 +4513,6 @@ En l’état actuel, le régime européen de fiscalité énergétique présente 
 En premier lieu, le régime actuel ne permet pas d’inciter de manière optimale les consommateurs à s’orienter vers des énergies propres. En effet, les taux minimaux actuels sont assis sur les volumes consommés et, de ce fait, ne tiennent compte ni du contenu énergétique des produits, ni des émissions de CO2 qu’ils entraînent.
 
 <!-- p. 206 -->
-<!-- entete-page: 194 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### Minimas existants exprimés en euros par Giga Joule
 
@@ -4732,7 +4538,6 @@ Enfin, le régime européen ne prévoit aucun dispositif d’articulation avec l
 Souhaitant corriger ces dysfonctionnements, la Commission européenne a introduit en 2011 un projet de révision de la directive qui fut néanmoins retiré en 2015, faute d’accord entre les États membres.
 
 <!-- p. 207 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 195 -->
 
 L’échec du verdissement de la directive 2003/96/CE
 
@@ -4749,7 +4554,6 @@ La directive 2003/96/CE du 27 octobre 2003 sur la taxation de l’énergie demeu
 La relance de cette initiative au niveau européen paraît aujourd’hui souhaitable.
 
 <!-- p. 208 -->
-<!-- entete-page: 196 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### 2 - Un cadre pour la taxation des émissions du secteur des transports à définir
 
@@ -4762,7 +4566,6 @@ Une étude commandée par l’Union européenne et publiée en juin 2019 a démo
 [^243]: 243 « Le carburant (…) se trouvant dans un aéronef d’un État contractant à son arrivée sur le territoire d’un autre État contractant et s’y trouvant encore lors de son départ de ce territoire, [est] exempt des droits de douane, frais de visite ou autres droits et redevances similaires imposés par l’État ou les autorités locales. » 244 Convention relative à l’aviation civile internationale, signée le 7 décembre 1944. 245 Selon la direction des affaires maritimes du ministère de la Transition écologique et solidaire, les porte-conteneurs et les navires de croisières émettraient autant de particules fines et de NOx que 3 000 à 4 000 voitures ; un ferry à quai émettrait autant d’oxydes de soufre que 5000 voitures et un navire de croisière de l’ordre de 800 000 à 900 000 voitures. Audition à l’Assemblée nationale, Mission d’information sur les freins à la transition énergétique, 7 février 2019. 246 Commission européenne, Taxes in the field of aviation and their impact, juin 2019.
 
 <!-- p. 209 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 197 -->
 
 Des initiatives récentes ont été lancées afin d’inciter le secteur à mieux prendre en compte les externalités qu’il génère. D’une part, le secteur de l’aviation a été intégré en 2012 au périmètre du marché européen d’échanges SEQE, mais bénéficie d’un régime favorable puisque la moitié encore des quotas est attribuée gratuitement. D’autre part, une initiative pilotée par l’Organisation de l’aviation civile internationale (OACI) a abouti à la mise en place du programme CORSIA, dispositif d’échange de crédits carbone devant débuter en 2023 afin de maîtriser la croissance des émissions carbone. Enfin, s’agissant du transport maritime, très en retard en matière de maîtrise des émissions polluantes par rapport au transport routier, l’OMI a engagé plusieurs initiatives importantes, notamment depuis la négociation, en 2015, de l’accord de Paris sur le climat.
 
@@ -4773,7 +4576,6 @@ Si l’instrument fiscal devait être mobilisé pour améliorer la tarification 
 [^247]: 247 Aviation taxes in Europe, Conference paper for the Netherlands’ conference on Carbon Pricing and Aviation Tax, juin 2019.
 
 <!-- p. 210 -->
-<!-- entete-page: 198 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Cependant, la règle de vote à l’unanimité au Conseil en matière fiscale (article 113 du TFUE) ne semble pas permettre d’espérer, malgré des initiatives récentes de la Commission européenne249, de pouvoir déboucher rapidement sur un régime de taxation des émissions carbonées du transport aérien et du transport maritime.
 
@@ -4788,7 +4590,6 @@ Pour limiter ce risque et préserver le tissu industriel local, il est possible 
 [^248]: 248 Voir notamment le tome II des Comptes transport de la Nation de 2011, 2013. Toutefois ce constat mériterait d’être actualisé en tenant compte de la nouvelle valeur de l’action pour le climat, ainsi que de ses perspectives d’évolution : la valeur de l’action pour le climat était de 32 €2010 en 2010, à comparer à une valeur de 70,3 €2018 pour l’année 2019, et à une valeur cible de 250 €2018 en 2030. 249 Le 15 janvier 2019, la Commission européenne a publié une communication « Vers un processus décisionnel plus efficace et plus démocratique en matière de politique fiscale dans l'Union » (COM(2019) 8 final), tendant à soumettre notamment à la majorité qualifiée les questions de fiscalité relative à la lutte contre le changement climatique, la protection de l’environnement, l’amélioration de la santé publique et la politique des transports. 250 L'éco-contribution sera progressive et modulée selon la classe : de 1,5 € par billet sur un vol intérieur ou intra-européen en classe économique, jusqu'à 18 € par billet sur un vol hors UE en classe affaires.
 
 <!-- p. 211 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 199 -->
 
 Un tel mécanisme de protection peut prendre la forme d’une taxe sur les importations de produits intensifs en gaz à effet de serre. Une telle voie pourrait néanmoins présenter des difficultés de mise en œuvre.
 
@@ -4801,7 +4602,6 @@ Une autre voie consisterait à se passer d’une analyse du contenu carbone des 
 [^251]: 251 Le rapport conjoint de l’OMC et du PNUE (2009) intitulé « Commerce et changement climatique » rappelle que « les règles de l’OMC ne l’emportent pas sur les prescriptions environnementales. Si, par exemple, une mesure à la frontière liée au changement climatique était jugée incompatible avec l’une des dispositions fondamentales du GATT, elle pourrait quand même être justifiée au titre des exceptions générales prévues à l’article XX du GATT, pour autant que plusieurs conditions soient remplies ». Ce rapport réfute cependant l’efficacité des mesures d’inclusion carbone en ces termes : « Les discussions qui ont eu lieu à ce jour sur ces mesures ont montré combien il serait difficile d’appliquer un mécanisme d’ajustement à la frontière qui réponde aux préoccupations des industries nationales tout en contribuant à la réalisation de l’objectif plus vaste d’atténuation du changement climatique mondial ». 252 Dominique Bureau, Lionel Fontagné, Katheline Schubert, « Commerce et climat : pour une réconciliation », Notes du CAE, n° 37, janvier 2017.
 
 <!-- p. 212 -->
-<!-- entete-page: 200 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### ______________ CONCLUSION INTERMEDIAIRE _____________
 
@@ -4816,7 +4616,6 @@ Le transport international aérien et maritime devrait être assujetti à une ta
 [^253]: 253 William Nordhaus, « Climate Clubs: Overcoming Free-Riding in International Climate Policy », American Economic Review, vol. 105, n° 4, 2015, p. 1339-1370. 254 Voir Dominique Bureau, Lionel Fontagné, Katheline Schubert, « Commerce et climat : pour une réconciliation », Notes du CAE, n° 37, janvier 2017.
 
 <!-- p. 213 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 201 -->
 
 Une meilleure articulation entre la fiscalité carbone et les autres instruments de politique environnementale devrait être recherchée. C’est le cas en matière de transports, dont les pollutions autres que celles liées aux émissions de gaz à effet de serre pourraient être appréhendées via d’autres instruments.
 
@@ -4833,7 +4632,6 @@ La pollution climatique étant par définition un enjeu dépassant le cadre nati
 *
 
 <!-- p. 214 -->
-<!-- entete-page: 202 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 # Conclusion et orientations
 
@@ -4852,7 +4650,6 @@ En fonction de la trajectoire retenue, des mesures compensatoires pourraient êt
 Sans nécessairement recourir à une affectation juridique du produit de la taxe carbone, un suivi transparent de l’usage des recettes doit pouvoir être porté à la connaissance des contribuables.
 
 <!-- p. 215 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 203 -->
 
 La taxe carbone devrait aussi être mieux insérée dans une stratégie d’ensemble, articulant efficacement l’ensemble des instruments fiscaux ainsi que les différents outils de la politique en faveur du climat : marchés de permis, normes, subventions.
 
@@ -4879,7 +4676,6 @@ Les exemptions de fiscalité des carburants dont bénéficient les secteurs du t
 \3.  Assurer une meilleure articulation de la fiscalité carbone avec les autres outils de politique environnementale, fiscaux et non fiscaux, notamment les instruments règlementaires et le marché européen de quotas de gaz à effet de serre.
 
 <!-- p. 216 -->
-<!-- entete-page: 204 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 \4. En fonction de la trajectoire retenue de fiscalité carbone, associer des mécanismes de compensation en direction des ménages les plus affectés, notamment les ménages modestes, de manière à favoriser l’acceptation de la fiscalité carbone et l’adaptation des comportements.
 
@@ -4892,7 +4688,6 @@ Les exemptions de fiscalité des carburants dont bénéficient les secteurs du t
 \8. Promouvoir la suppression de l’exemption de fiscalité des carburants des transports internationaux aériens et maritimes au sein de l’Organisation de l’aviation civile internationale et de l’Organisation maritime internationale ; renforcer les engagements pris au sein de ces deux organisations en matière de baisse des émissions polluantes ; à défaut, soutenir la suppression des exemptions de fiscalité énergétique de ces deux secteurs et instaurer un mécanisme de taxation des émissions de carbone dans le cadre de la révision de la directive européenne du 27 octobre 2003 sur la taxation de l’énergie.
 
 <!-- p. 217 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 205 -->
 
 # Annexes
 
@@ -4901,7 +4696,6 @@ Annexe n° 1 : Recettes de fiscalité environnementale au périmètre de la comp
 Annexe n° 2 : Récapitulatif des scénarios et variantes simulés
 
 <!-- p. 218 -->
-<!-- entete-page: 206 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 # Annexe n° 1 Recettes de fiscalité environnementale au périmètre de la comptabilité nationale
 
@@ -4938,10 +4732,8 @@ Annexe n° 2 : Récapitulatif des scénarios et variantes simulés
 <!-- /tableau -->
 
 <!-- p. 220 -->
-<!-- entete-page: 208 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 <!-- p. 221 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 209 -->
 
 <!-- tableau id=p221-t162 pages=221-223 -->
 | En M€ | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
@@ -4976,12 +4768,10 @@ Annexe n° 2 : Récapitulatif des scénarios et variantes simulés
 <!-- /tableau -->
 
 <!-- p. 223 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 211 -->
 
 Source : Eurostat, Insee.
 
 <!-- p. 224 -->
-<!-- entete-page: 212 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 # Annexe n° 2 Récapitulatif des scénarios et variantes simulés
 
@@ -4999,7 +4789,6 @@ Les scénarios et variantes testés dans le présent rapport sont reproduits dan
 <!-- /tableau -->
 
 <!-- p. 225 -->
-<!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 213 -->
 
 <!-- tableau id=p225-t176 pages=225 -->
 | Variante 1 : scénario « composante carbone haute » | Niveaux de taxe carbone alignés sur la trajectoire de valeur tutélaire du carbone issue du rapport Quinet 2019 (250€ en 2030 en euros constants, 317€ en 2030 en euros courants) |  | 50 % des recettes supplémentaires acquittées par les ménages reversées aux ménages, le reste recyclé en baisse de l’impôt sur les sociétés |

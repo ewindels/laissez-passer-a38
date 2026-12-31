@@ -30,7 +30,6 @@ errata: []
 ## Observations définitives
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 #### Mission Santé
 
@@ -79,7 +78,6 @@ Dépense budgétaire (CP exécutés)
 [^1]: 1 La mesure relative au taux de TVA de 2,1 % sur les médicaments remboursables ou soumis à autorisation temporaire d’utilisation et les produits sanguins (2 340 M€) ne figurera plus parmi les dépenses fiscales en 2020, compte tenu du déclassement de cette mesure opéré par le PLF 2020.
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION SANTÉ 3 -->
 
 ###### Graphique n° 2 : Mission Santé - dépenses budgétaires (en M€)
 
@@ -110,7 +108,6 @@ Dépense budgétaire (CP exécutés)
 AE CP
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 #### Synthèse
 
@@ -129,7 +126,6 @@ Le programme 204 – Prévention, sécurité sanitaire et offre de soins est qua
 Les opérateurs rattachés à la mission (ANSP, ANSM et INCA) connaissent en 2019 une hausse de leurs dépenses de 17 M€ (+4 %), essentiellement due aux dépenses de l’ANSP, créée en 2016 par fusion de l’INPES, de l’InVS, de l’EPRUS et du GIP ADALIS, et qui, après une stabilisation en 2018, croissent de nouveau en 2019.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION SANTÉ 5 -->
 
 Combinée à une baisse de 5,7 M€ de la subvention pour charges de service public (SCSP) de la mission à l’ANSP, cette hausse des dépenses a entraîné une diminution du fonds de roulement de cette agence. Plus largement, les fonds de roulement des trois opérateurs de la mission sont désormais proches de deux mois de charges décaissables, ce qui apparaît comme une limite minimale à ne pas franchir.
 
@@ -144,7 +140,6 @@ La Cour recommande depuis plusieurs années de procéder à l’évaluation des 
 [^2]: 2 La NEB 2018 faisait état d’une hausse des effectifs, sur la base de données provisoires ; les chiffres définitifs modifient ce constat. 3 La mesure relative au taux de TVA de 2,1 % sur les médicaments remboursables ou soumis à autorisation temporaire d’utilisation et les produits sanguins (2 340 M€) ne figurera plus parmi les dépenses fiscales en 2020, compte tenu du déclassement de cette mesure opéré par le PLF 2020.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ## RECOMMANDATIONS
 
@@ -153,7 +148,6 @@ Recommandation n° 1 (DGS) : Mieux déterminer la dotation destinée à l’agen
 ###### Recommandation n° 2 (DSS/DLF) : Procéder à la revue des dépenses fiscales rattachées à la mission Santé afin de pouvoir évaluer leur efficacité, et étudier, le cas échéant, leur suppression ou leur évolution (recommandation réitérée).
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION SANTÉ 7 -->
 
 #### Sommaire
 
@@ -162,7 +156,6 @@ Introduction ...................................................................
 1 ANALYSE DE L’EXECUTION BUDGETAIRE ................... 10 1.1 Une programmation en hausse, dont les hypothèses manquent encore de transparence ......................................................... 10 1.2 Une sous-consommation globale malgré le dépassement des crédits alloués à l’AME et à l’agence de santé de Wallis-et-Futuna................................................................................... 16 1.3 Une légère hausse des dépenses due principalement à l’aide médicale d’État (AME) ........................................................ 23 1.4 Des facteurs de risque qui demeurent pour les exercices futurs .................................................................................... 30 2 AUTRES ELEMENTS D’EVALUATION BUDGETAIRE D’ENSEMBLE .......................................................................... 34 2.1 Des dépenses fiscales qui n’ont pas été réévaluées sur la période récente ..................................................................... 34 2.2 Une augmentation des dépenses des opérateurs, malgré une baisse de leurs ressources ..................................................... 37 2.3 Des indicateurs de performance révisés mais qui restent centrés sur la gestion et les moyens ...................................... 43 2.4 Des dépenses totales de la mission globalement stables depuis 2012 ...................................................................................... 44
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 #### Introduction
 
@@ -177,7 +170,6 @@ Contrairement aux années précédentes, mais de manière marginale, la mission 
 [^4]: 4 L’AME de droit commun consiste en la prise en charge des soins des étrangers en situation irrégulière, présents depuis plus de trois mois sur le territoire, et qui ne peuvent donc bénéficier de la protection universelle maladie. Les soins urgents assurés par des hôpitaux pour des patients étrangers en situation irrégulière, qui ne peuvent pas bénéficier de l’AME de droit commun faute de remplir la condition de durée de séjour, sont aussi pris en charge (AME « soins urgents »). Les autres dépenses d’AME recouvrent des prises en charge, à la discrétion du ministre chargé de la santé, de soins de personnes ne résidant pas en France, les évacuations sanitaires d’étrangers résidant à Mayotte et l’aide médicale pour les personnes gardées à vue.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION SANTÉ 9 -->
 
 Les crédits de la mission ne résument toutefois pas l’effort financier en matière de santé publique, puisque cette politique relève de nombreux autres acteurs (organismes de sécurité sociale, agences régionales de santé, agences sanitaires) et d’autres programmes du budget de l’État, notamment le programme 124 - Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative. La mission comporte aussi des dépenses fiscales, considérées comme des outils de la politique de santé.
 
@@ -186,7 +178,6 @@ La mission Santé se caractérise par la réduction de son périmètre depuis pl
 Après une année 2018 marquée par d’importants transferts du financement d’opérateurs vers le régime général de la sécurité sociale, aucun changement majeur de périmètre n’est intervenu en 2019. Seules deux évolutions ont été inscrites dans la LFI et concernent le programme 204 - Prévention, sécurité sanitaire et offre de soins au titre des subventions pour charges de service public (SCSP) de certains de ses opérateurs. Un premier mouvement, au profit de l’agence nationale de santé publique (ANSP) depuis le programme 124 - Conduite et soutien des politiques sanitaires sociales, du sport, de la jeunesse et de la vie associative, s’est élevé à 180 393 € en AE/CP et correspond à la masse salariale de 8 ETPT transférés à son profit depuis les cellules d’intervention en région (CIRe). L’autre, au profit du programme 148 - Fonction publique, a permis aux agents de l’agence nationale de sécurité du médicament et des produits de santé (ANSM) de bénéficier de prestations sociales interministérielles à hauteur de 25 421 € en AE/CP en provenance du programme 204.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ### 1 ANALYSE DE L’EXECUTION BUDGETAIRE
 
@@ -203,7 +194,6 @@ Les crédits du programme 183 – Protection maladie sont en hausse de 52,7 M€
 [^5]: 5 En l’absence de précision, tous les montants de crédits cités dans ce rapport sont des CP, les montants d’autorisations d’engagement (AE) de la mission Santé ne différant des CP que pour les crédits alloués à l’agence de santé de Wallis-et-Futuna. 6 Les crédits consacrés au remboursement de la dette de l’agence de santé de Wallis-et-Futuna ont été engagés en totalité en 2015 à hauteur de 26,6 M€. Un premier versement a été réalisé en 2016 pour 1,44 M€, les annuités versées à compter de 2017 s’élevant à 1,33 M€.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION SANTÉ 11 -->
 
 S’agissant du programme 204 - Prévention, sécurité sanitaire et offre de soins, les crédits sont en baisse de 7,2 M€, soit 1,5 %, par rapport à la LFI 2018.
 
@@ -218,7 +208,6 @@ Enfin, les crédits consacrés à la politique de santé mise en œuvre en admin
 L’année 2019 a également été marquée par l’introduction de crédits de titre 2 au sein du programme 204 - Prévention, sécurité sanitaire et offre de soins pour 1,44 M€ en AE et en CP. Cette démarche, conduite à la demande du contrôleur budgétaire et comptable ministériel (CBCM) et avec l’accord de la Direction du budget, a permis d’identifier plus clairement les crédits dédiés à l’indemnisation, par l’agence de services et de paiement (ASP), des vacations de jurys des diplômes d’État du champ sanitaire délivrés dans le cadre de la validation des acquis de l’expérience (VAE) et du cursus de formation initiale, auparavant confondues avec les dépenses de titre 3 afférentes aux frais de déplacements et de gestion.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 <!-- tableau id=p012-t194 pages=12 -->
 - **Titre** : Tableau n° 1 : Budgétisation initiale de la mission Santé (CP, M€)
@@ -253,7 +242,6 @@ L’année 2019 a également été marquée par l’introduction de crédits de 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION SANTÉ 13 -->
 
 ###### 1.1.2 Les visas et avis du CBCM
 
@@ -272,7 +260,6 @@ Les crédits votés en LFI 2019, à hauteur de 942,4 M€8, sont supérieurs de 
 [^7]: 7 Le CBCM fondait son analyse sur une consommation prévisionnelle de 889 M€, à comparer à un montant de crédits disponibles après mise en réserve de 865 M€. 8 Dans le cadre des travaux parlementaires, les crédits du PLF ont été diminués de 509 221 €. Ainsi, un amendement du Sénat a été pris afin d’ouvrir une possibilité de réexamen des rejets par le collège d’experts et par le comité d’indemnisation des victimes du valproate de sodium ou de ses dérivés. Pour ce faire, l’ouverture de 500 000 € proposée au titre du programme 204 a été gagée par une minoration, à due concurrence, des crédits du programme 183 (amendement n°II-962 du 5 décembre 2018). Auparavant, l’Assemblée nationale avait déjà minoré en première lecture les crédits du programme à hauteur de 9 221 € (amendement n°II-14 du 16 novembre 2018).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 911,4 M€. Plus particulièrement, la prévision des dépenses d’AME de droit commun repose sur des hypothèses d’évolution du nombre de personnes ayant droit à l’AME, de la part de ces personnes consommant effectivement des soins et du coût moyen des soins par bénéficiaire. À la lumière des informations transmises par la direction de la sécurité sociale (DSS) à la Cour des comptes, les hypothèses retenues pour 2019 apparaissent réalistes et prudentes.
 
@@ -283,7 +270,6 @@ Toutefois, les hypothèses qui sous-tendent cette programmation restent mal docu
 [^9]: 9 Tous les bénéficiaires, i.e. s’étant vu accorder la carte AME, ne font pas forcément valoir leurs droits lors de leur séjour irrégulier en France. Ceux qui le font sont dits « consommants ». Pour 2019, la DSS a évalué leur nombre, comme pour 2018, à 74,2 % du nombre de bénéficiaires théoriques, selon le taux moyen constaté depuis 2012. 10 Dans le PLF 2019 a été ajoutée à la description des hypothèses de prévision des dépenses d’AME une phrase précisant l’évolution des effectifs mais qui ne détaille pas le modèle de prévision, en particulier l’articulation des différentes variables utilisées.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION SANTÉ 15 -->
 
 ###### 1.1.4 Une sous-budgétisation des crédits ouverts pour l’agence de santé de Wallis et Futuna
 
@@ -296,7 +282,6 @@ Ce dépassement des crédits en 2018 était connu au moment de la présentation 
 [^11]: 11 Au 30 octobre 2019, seuls 5 M€ avaient été versés par l’ONIAM à ce titre.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Recommandation n° 1. Mieux déterminer la dotation destinée à l’agence de santé de Wallis-et-Futuna, afin de couvrir ses dépenses à due concurrence de besoins mieux maîtrisés et éviter ainsi toute reconstitution de dettes (recommandation réitérée).
 
@@ -344,7 +329,6 @@ Source : Cour des comptes – données CBCM.
 Le montant de la réserve de précaution, de 38,5 M€, a été établi conformément aux taux définis dans l’exposé des motifs du PLF 2019, soit 0,5 % pour les crédits ouverts sur le titre 2 et 3 % pour les crédits ouverts sur les autres titres.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION SANTÉ 17 -->
 
 Le programme 183 – Protection maladie a ainsi fait l’objet d’une mise en réserve de 28,3 M€ en AE et en CP, soit 3 % du montant des crédits ouverts en LFI 2019, le programme ne comprenant que des dépenses d’intervention.
 
@@ -365,7 +349,6 @@ La réserve de précaution a été répartie proportionnellement entre les BOP �
 S’agissant du programme 204 - Prévention, sécurité sanitaire et offre de soins, la mise en réserve initiale s’est élevée à 10,2 M€ en AE et en CP, soit 2,1 % des crédits ouverts en LFI 2019. Ce taux correspond à l’application d’un taux de 3 % aux crédits du programme hors titre 2. Le taux de 0,5 % a été appliqué aux crédits ouverts sur le titre 2 ainsi que sur la part de la SCSP des opérateurs destinée à financer des dépenses de personnel, conformément à la circulaire du 9 juillet 2018 relative à la gestion budgétaire et comptable publique des organismes et des opérateurs de l’État pour 2019. Compte tenu de sa situation financière, l’agence de santé de Wallis-et-Futuna a exceptionnellement bénéficié de la même modulation du taux de réserve que les opérateurs. Par ailleurs, la dépense liée au remboursement de sa dette, dont les annuités s’élèvent à 1,3 M€, a été exemptée de mise en réserve eu égard à son cacaractère inéluctable. Cette exonération a été compensée par une augmentation de 39 000 € de la réserve relative aux crédits de frais de jury.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Dès le mois de mars 2019, une mise en réserve complémentaire, à hauteur de 24,7 M€ en AE et en CP, a été appliquée aux crédits liés à l’indemnisation des victimes de la Dépakine, conformément aux instructions de la Direction du budget.
 
@@ -392,7 +375,6 @@ L’ensemble des crédits mis en réserve sur le programme 204 - Prévention, s�
 La sous-consommation de 73 M€ du programme 204 - Prévention, sécurité sanitaire et offre de soins s’explique essentiellement par l’absence d’exécution des crédits dédiés à l’indemnisation des victimes de la Dépakine et qui avaient été budgétisés à hauteur de 65,7 M€ en LFI 2019.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION SANTÉ 19 -->
 
 <!-- tableau id=p019-t194 pages=19 -->
 - **Titre** : Tableau n° 4 : Des crédits initiaux aux crédits consommés
@@ -424,7 +406,6 @@ La sous-consommation de 73 M€ du programme 204 - Prévention, sécurité sanit
 [^12]: 12 Cette annulation porte uniquement sur des crédits du programme 204, pour 72,6 M€ en AE et en CP de crédits hors titre 2 correspondant à l’intégralité de la réserve de précaution, soit 34,9 M€ à l’exception de la réserve pour l’agence de santé de Wallis et Futuna (0,63 M€), et à une partie des crédits prévus pour l’indemnisation des victimes de la Dépakine (38,3 M€). Les crédits de titre 2 ont également été totalement annulés (1,44 M€).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ###### Graphique n° 4 : de la LFI à l’exécution – Mission Santé (CP, en M€)
 
@@ -437,7 +418,6 @@ Source : Cour des comptes – données Chorus
 Concernant le programme 183 – Protection maladie, la prévision des dépenses d’AME de droit commun a légèrement été revue à la hausse en cours de gestion pour le second semestre 2019, du fait d’une croissance plus dynamique que prévu initialement du nombre de bénéficiaires et du coût moyen par bénéficiaire de l’AME de droit commun. Ainsi, dans le cadre du second compte-rendu de gestion de septembre 2019, un besoin supplémentaire de financement s’élevant à 33,1 M€, avant dégel, est apparu, portant la dépense totale prévisionnelle à 898 M€. Ce surplus a essentiellement été financé par le dégel de l’ensemble des crédits portés en réserve sur le programme, soit 28,3 M€, et un virement depuis le programme 204 - Prévention, sécurité sanitaire et offre de soins, à hauteur de 4,8 M€ (décret n° 2019-1281 du 3 décembre 2019). Les dépenses effectivement réalisées par la CNAM ayant été moins importantes que prévu, ces crédits ont finalement permis de diminuer la dette de l’État à son égard (cf. 1.3.1).
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION SANTÉ 21 -->
 
 <!-- tableau id=p021-t280 pages=21 -->
 - **Titre** : Tableau n° 5 : Mouvements en cours de gestion du programme 183 (en M€)
@@ -462,7 +442,6 @@ La budgétisation initiale des crédits dédiés au dispositif d’indemnisation
 [^13]: 13 Arrêté rectificatif du 15 octobre 2019, soit à une période où l’absence d’indemnisation avait déjà été constatée au titre des neuf premiers mois de l’année 2019. 14 Cette révision est la conséquence du remboursement à l’ANSP par le conseil départemental de Mayotte du financement de la campagne de rattrapage vaccinal intervenue en 2018 et dont l’État avait consenti l’avance à l’ANSP.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Pour autant, aucune dépense n’a été effectuée en 2019 sur le programme 204 pour l’indemnisation des victimes de la Dépakine. La majeure partie des crédits ouverts a été annulée (64 M€), 14 M€ ont été redéployés au sein de la mission15, le ministère des Solidarités et de la Santé projetant donc de demander le report pour 2020 des 26 M€ restants sur les 28 non consommés au total pour le programme.
 
@@ -473,7 +452,6 @@ Enfin, de manière plus anecdotique, la gestion 2019 du programme a été marqu�
 [^15]: 15 Soit 4,8 M€ au profit du programme 183 pour l’AME, 4,4 M€ pour les dépenses de l’agence de santé de Wallis-et-Futuna et 4,4 M€ abondant les autres frais de contentieux du programme 204. 16 Arreté du 10 septembre 2019 (100 000 € attribués au fonds de concours n° 1-2-00473, créé en 2016, « Investissement d'avenir : Transition numérique de l’État et modernisation de l’action publique »), arrêtés des 17 septembre 2019 et 11 décembre 2019 (47 270 € et 77 061,70 € attribués au fonds de concours n°1-1-00587, créé en 2019, « Financements européens pour des actions innovantes dans le domaine de la santé »).
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION SANTÉ 23 -->
 
 <!-- tableau id=p023-t206 pages=23 -->
 - **Titre** : Tableau n° 6 : Mouvements en cours de gestion du programme 204 (en M€)
@@ -504,7 +482,6 @@ La mission Santé présente une structure de dépense assez contrainte, avec 69 
 [^17]: 17 Elles consistent notamment en des dépenses d’actions juridiques et contentieuses, des subventions à des organismes contrôlés par l’État (hors SCSP), et certains marchés.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Wallis-et-Futuna, au FIVA et les dépenses d’AME hors AME de droit commun et soins urgents, à 82 M€, soit 6 % des dépenses.
 
@@ -539,7 +516,6 @@ Les dépenses de la mission Santé ont connu en 2019 une légère hausse par rap
 La hausse de 36 M€ des dépenses d’intervention du programme 183 résulte pour l’essentiel de l’accroissement des dépenses d’AME de droit commun (+36 M€), qui représentent 96 % des dépenses du programme.Cette hausse relève de deux facteurs :
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION SANTÉ 25 -->
 
 •des dépenses d’AME de droit commun engagées par l’Assurance
 
@@ -569,7 +545,6 @@ maladie supérieures de 29 M€ à celles de l’année 2018, soit une hausse de
 La hausse des dépenses d’intervention du programme 183 devrait ainsi s’accompagner d’une diminution de 20,8 M€  de la dette de l’État à l’égard de l’Assurance maladie au titre de l’AME, qui devrait s’établir à 15,2 M€ fin 2019.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 <!-- tableau id=p026-t206 pages=26 -->
 - **Titre** : Tableau n° 10 : Évolution de la dette de l’État à l’égard de l’Assurance maladie au titre de l’AME (en M€)
@@ -586,7 +561,6 @@ La hausse des dépenses d’intervention du programme 183 devrait ainsi s’acco
 La diminution des dépenses du programme 204 a en partie compensé la hausse des dépenses du programme 183 en 2019. Les dépenses de fonctionnement du programme ont diminué de 3 M€ en CP, essentiellement du fait de la baisse de 6 M€ des dépenses de subvention pour charges de service public à destination de l’ANSP, accompagnée d’une augmentation de 3 M€ de dépenses d’actions juridiques et contentieuses. En dépit d’une programmation en hausse, la diminution de la SCSP allouée à l’ANSP s’explique par deux facteurs : une consommation de crédits en 2018 supérieure à la programmation initiale, ainsi que la réduction de la SCSP de 2019 de 2,9 M€ en cours de gestion, conséquence du remboursement à l’ANSP par le conseil départemental de Mayotte du financement de la campagne de vaccination intervenue en 2018. Une dotation complémentaire de l’agence avait en effet été effectuée en cours de gestion en 2018 pour prendre en charge en urgence cette campagne de vaccination, dans le cadre d’une convention entre le conseil départemental de Mayotte et l’ANSP, prévoyant le remboursement par le conseil départemental des sommes engagées par l’agence.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION SANTÉ 27 -->
 
 <!-- tableau id=p027-t206 pages=27 -->
 - **Titre** : Tableau n° 11 : Évolution des dépenses de fonctionnement du programme 204 en CP (en M€)
@@ -616,7 +590,6 @@ La diminution des dépenses du programme 204 a en partie compensé la hausse des
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Par ailleurs, les dépenses d’intervention du programme 204 sont en diminution de 16 M€, mais cette baisse est due principalement au contrecoup de la dotation en 2018 de l’ONIAM, à hauteur de 16 M€, en vue de l’indemnisation des victimes de la Dépakine. La très lente montée en charge du dispositif d’indemnisation explique qu’aucun crédit du programme 204 n’ait été versé à l’ONIAM en 2019. Par ailleurs, les crédits exécutés au profit de l’agence de santé de Wallis-et-Futuna ont augmenté de plus de 2 M€, hausse similaire à celle de 2018, alors que les crédits dédiés à la modernisation de l’offre de soins  ont diminué d’un peu plus de 2 M€, reflet de l’inscription en T2 de certains frais de jury à partir de 2019.
 
@@ -638,7 +611,6 @@ Par ailleurs, les dépenses d’intervention du programme 204 sont en diminution
 Alors que les dépenses liées à la politique de santé publique mise en œuvre en administration centrale ont diminué de près de 5 M€ en 2018, sous l’effet notamment d’une baisse des dépenses de subvention de la DGS aux associations, passées de 14 à 12 M€, et de la suppression des crédits alloués aux réserves parlementaires, elles n’ont diminué que de 350 000 € en 2019.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION SANTÉ 29 -->
 
 ###### Un financement associatif encore fragmenté du programme 204
 
@@ -667,7 +639,6 @@ Malgré leur progression, les dépenses de la mission s’établissent en 2019 �
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ##### 1.4 Des facteurs de risque qui demeurent pour les exercices futurs
 
@@ -686,7 +657,6 @@ S’agissant du programme 204, trois quarts des restes à payer concernent le re
 Une part plus réduite, mais néanmoins significative, de restes à payer porte sur le financement de la relocalisation du Centre international de recherche sur le cancer (CIRC). La convention signée le 21 décembre 2017 entre la métropole de Lyon et le ministère des Solidarités et de la Santé prévoit une participation de ce dernier à hauteur de 5,3 M€. Les autorisations d’engagement correspondantes ont été engagées en totalité en 2017 pour des paiements de 0,33 M€ en 2018, 1 M€ en 2019 et 2 M€ en 2020 et 2021. Au 31 décembre 2019, les restes à payer correspondants s’établissaient ainsi à 4 M€.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION SANTÉ 31 -->
 
 Enfin, les autres restes à payer s’élèvent à 2,9 M€ à la fin de 2019, en diminution de 0,5 M€ par rapport à 2018. Ils consistent notamment en des engagements pluriannuels contractés par la DGS et la DGOS auprès d’établissements publics et de bureaux d’études et de conseil.
 
@@ -710,7 +680,6 @@ Un report de crédits entre 2019 et 2020, du montant des restes à payer, va êt
 Quant au programme 183, si la dette accumulée au titre de l’AME vis-à-vis de l’Assurance maladie n’est pas comptabilisée en restes à payer, elle représente un engagement qui pèsera sur les exercices futurs. Néanmoins, le montant de cette dette, de 15 M€ à la fin de l’année 2019, est de l’ordre de l’erreur de prévision de la dépense annuelle d’AME de droit commun (21 M€ en 2019, 14 M€ en 2018, 38 M€ en 2017) et ne constitue donc pas en tant que tel un risque pour la soutenabilité du programme.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ###### 1.4.3 Les dépenses liées à l’agence de santé de Wallis-et-Futuna, à l’indemnisation des victimes d’affections iatrogènes et à l’AME devraient augmenter au cours des prochains exercices
 
@@ -723,7 +692,6 @@ L’indemnisation des victimes de la Dépakine apparaît elle aussi porteuse de 
 [^18]: 18 L’épidémie de coronavirus aura des répercussions encore difficilement évaluables sur le programme 204, qui finance notamment le marché de la plateforme téléphonique d’information.Par ailleurs, si les dépenses de l’ANSP devraient très fortement croître au titre de la prévention épidémique et de la constitution de stocks stratégiques, elles n’auront pas d’impact sur la mission Santé, le financement de cet opérateur étant transféré à l’Assurance maladie à partir de 2020. En effet, c’est dans ce nouveau cadre qu’une dotation exceptionnelle de 4 Md€ lui a été accordée par arrêté du 30 mars 2020. 19 Les chiffres présentés pour 2019 sont provisoires, en date de janvier 2020. 20 Dans un contexte où l’agence s’efforce de rationnaliser la maîtrise des déplacements des patients en mettant en place une commission chargée notamment d’arrêter les conditions de déplacement et d’accompagnement.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION SANTÉ 33 -->
 
 Le contentieux opposant l’État au laboratoire Servier au sujet de l’indemnisation des victimes du Médiator devrait également être une source importante de dépenses en 2020, dont le chiffrage définitif est difficilement évaluable à ce stade.
 
@@ -732,7 +700,6 @@ Si les réformes de l’AME portées par la LFI pour 202021 sont susceptibles de
 [^21]: 21 Elles consistent en trois mesures : 1) subordination de l’accès à certaines prestations à une ancienneté minimale dans le dispositif d’AME ; 2) clarification des dispositions relatives à l’AME de façon à limiter l’accès direct à l’AME des personnes qui arrivent sur le territoire avec un visa touristique, à l’expiration de ce visa ; 3) nécessité d’une comparution physique en CPAM pour déposer une demande d’AME.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ### 2 AUTRES ELEMENTS D’EVALUATION BUDGETAIRE D’ENSEMBLE
 
@@ -749,7 +716,6 @@ Les huit dépenses fiscales du programme 204 portent sur certains soins (soins t
 [^22]: 22 Notes d’exécution budgétaire 2014 à 2018 de la mission Gestion des finances publiques et des ressources humaines.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION SANTÉ 35 -->
 
 <!-- tableau id=p035-t194 pages=35 -->
 - **Titre** : Tableau n° 16 : Dépenses fiscales rattachées au programme 204
@@ -771,7 +737,6 @@ Les huit dépenses fiscales du programme 204 portent sur certains soins (soins t
 Quant au programme 183, les trois dépenses fiscales qui lui sont rattachées (indemnités versées aux victimes d’AT-MP, indemnités aux victimes de l’amiante, rentes ou indemnités en réparation de dommages corporels liés à un accident ou une maladie) ont en commun de soutenir le revenu de personnes vulnérables pour des raisons liées à la santé, ce qui apparaît cohérent avec les objectifs du programme.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 <!-- tableau id=p036-t194 pages=36 -->
 - **Titre** : Tableau n° 17 : Dépenses fiscales rattachées au programme 183
@@ -792,7 +757,6 @@ De même, le rapport du comité d’évaluation suggérait que l’exonération 
 [^23]: 23 Les évaluations réalisées dans le cadre du rapport du comité d’évaluation des dépenses fiscales et des niches sociales de 2011 se sont notamment attachées, au-delà de l’identification et du chiffrage de la dépense, à en apprécier les effets directs sur les contribuables concernés et à en évaluer l’efficacité économique, sociale et environnementale.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION SANTÉ 37 -->
 
 Cour ayant récemment souligné l’insuffisance de l’offre de soins de ville non programmés24, ce qui invite à réévaluer cette dépense fiscale.
 
@@ -809,7 +773,6 @@ Après le transfert du financement de plusieurs opérateurs à l’Assurance mal
 [^24]: 24 Cour des comptes, Rapport public annuel 2019, Tome II. Les urgences hospitalières : des services toujours trop sollicités, p. 211-239. La Documentation française, février 2019, disponible sur www.ccomptes.fr. 25 Cour des comptes, Rapport public annuel 2019, Tome I. Thermalisme et collectivités territoriales, un système fragile : le cas occitan, p. 433-504. La Documentation française, février 2019, disponible sur www.ccomptes.fr. 26 L’ANSES reçoit une SCSP du programme 204 mais est rattachée au ministère chargé de l’agriculture.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ###### 2.2.1 Une diminution des SCSP des opérateurs, qui ne se traduit pas par une baisse de leurs dépenses
 
@@ -818,7 +781,6 @@ Les subventions pour charges de service public (SCSP)27 du programme 204 aux op�
 [^27]: 27 Il n’y a aucun transfert ou dotation en fonds propres de la mission Santé à ses opérateurs en 2019 ; les SCSP constituent donc l’intégralité des concours financiers bruts de la mission aux opérateurs dont le programme 204 est chef de file.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION SANTÉ 39 -->
 
 <!-- tableau id=p039-t195 pages=39 -->
 - **Titre** : Tableau n° 18 : Financement des opérateurs du programme 204
@@ -838,7 +800,6 @@ Les subventions pour charges de service public (SCSP)27 du programme 204 aux op�
 Le PLF 2019 prévoit la réduction de la trajectoire d’emploi des trois opérateurs rattachés au programme 204 (ANSM, ANSP et INCA)  (2,5% des ETPT par an entre 2018 et 2022) ainsi que la diminution de 5% de leurs dépenses de fonctionnement. Malgré cela, les dépenses des opérateurs sont en hausse en 2019, après une stabilisation en 2018. Cette hausse est concentrée sur l’ANSM et l’ANSP, l’INCA diminuant ses dépenses en 2019. Les dépenses de l’ANSP ont augmenté de 17 M€, du fait d’une hausse de 21 M€ de ses dépenses de fonctionnement, finançant la mise en œuvre de la stratégie de pandémie grippale et des dépenses en matière de prévention et de promotion de la santé, ainsi que d’une baisse de 2 M€ de ses dépenses d’intervention. La hausse de 2 M€  des dépenses de l’ANSM (soit une progression annuelle de 1,4 %)  résulte surtout de la hausse de ses dépenses d’investissement, ses dépenses de fonctionnement étant en baisse de 0,2 M€, soit -0,9 %. L’INCA a diminué de 2 M€ ses dépenses en 2019, soit -2,8 %, cette baisse recouvrant toutefois une hausse de 0,5 M€ de ses dépenses de fonctionnement, qui augmentent de 3,9 %.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 <!-- tableau id=p040-t206 pages=40 -->
 - **Titre** : Tableau n° 19 : Évolution des dépenses des opérateurs rattachés au programme 204 en CP (en M€)
@@ -886,7 +847,6 @@ ANSP ANSM INCA
 Source : DGS/DGOS.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION SANTÉ 41 -->
 
 ###### 2.2.2 Des effectifs en baisse
 
@@ -912,7 +872,6 @@ Le PLF 2019 a prévu une baisse de 2,5% des emplois sous plafond des opérateurs
 * Données provisoires transmises par les opérateurs en janvier 2020. ** 21 ETPT ont été transférés des ARS à l’ANSP au titre des cellules d’intervention en région en cours d’année 2016, avec un effet en année pleine de 10,5 ETPT en 2017 ; ce transfert s’est poursuivi en 2019 avec 8 ETPT. Source : DGS/DGOS et RAP 2016, 2017 et 2018.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Les emplois hors plafond réalisés sont en hausse de 12 ETPT, situés pour 9 d’entre eux à l’ANSM : dans le contexte du Brexit, l’agence s’est vu réattribuer l’instruction de dossiers d’autorisation de mise sur le marché de médicaments (AMM) initialement confiés au Royaume-Uni ; une dizaine d’ETPT hors plafond ont été recrutés entre 2018 et 2019 pour les traiter. Le budget initial 2019 de l’ANSM prévoyait un surcroît de ressources propres, fruit de ces nouvelles missions, d’1,3 M€, à même de couvrir les coûts associés, estimés à un peu moins d’1,3 M€. L’activité européenne a rapporté 8,6 M€ à l’ANSM en 2019, contre 8,2 M€ en 2018, soit seulement 0,4 M€ supplémentaires28. En plus de ces dix emplois, deux ETPT ont été recrutés sur des contrats d’apprentissage. L’INCA a par ailleurs augmenté de trois ses ETPT hors plafond, dans le respect de son budget initial, qui prévoyait un nombre d’ETPT hors plafond inchangé par rapport à 2018.
 
@@ -935,7 +894,6 @@ Les emplois hors plafond réalisés sont en hausse de 12 ETPT, situés pour 9 d�
 [^28]: 28 Néanmoins, en prenant en compte les versements effectués sur une année différente de l’année d’attribution du dossier, les recettes liées aux dossiers attribués en 2019 sont plus élevées que celles liées aux dossiers attribués en 2018, à hauteur de 1,3 M€.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION SANTÉ 43 -->
 
 La baisse des effectifs (emplois sous plafond et hors plafond) des trois opérateurs dont le programme 204 est chef de file en 2019 enregistrée en 2017 et 201829 (respectivement -13 et -11 ETPT), devrait se poursuivre en 2019 (-7 ETPT).
 
@@ -961,7 +919,6 @@ Ainsi, pour ce qui concerne le programme 183 – Protection maladie, l’atteint
 [^29]: 29 La NEB 2018 faisait état d’une hausse des effectifs, sur la base de données provisoires ; les chiffres définitifs modifient ce constat.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 De même, s’agissant du programme 204 - Prévention, sécurité sanitaire et offre de soins, plusieurs indicateurs liés à l’objectif relatif à la prévention et à la maîtrise des risques sanitaires se limitent à mesurer une activité opérationnelle. C’est le cas du suivi du taux de signalements traités en une heure par le centre opérationnel de régulation et de réponse aux urgences sanitaires et sociales (CORRUSS) ou du délai de traitement des autorisations de mise sur le marché (AMM)30. Ce faisant, les résultats relatifs à la mise en œuvre de plusieurs axes d’amélioration majeurs de la prévention identifiés par la stratégie nationale de santé 2018-2022 (SNS)31 ne sont pas intégrés au débat budgétaire. Il en va ainsi, par exemple, de la maîtrise des risques liés aux épidémies d’infections sexuellement transmissibles, dans un contexte où cette thématique représente une part importante des crédits transférés aux assocations32.
 
@@ -978,7 +935,6 @@ La dépense fiscale est également restée globalement stable entre 2012 et 2019
 [^30]: 30 Dans le cadre du transfert du financement de l’ANSM à l’Assurance maladie, l’indicateur relatif au délai de traitement des AMM est abandonné à compter de 2020. 31 La stratégie nationale de santé constitue le cadre de la politique de santé en France. Elle est définie par le Gouvernement et se fonde sur l’analyse dressée par le Haut Conseil de la santé publique sur l’état de santé de la population, ses principaux déterminants, ainsi que sur les stratégies d’action envisageables. 32 En 2019, le financement des associations relevant du domaine fonctionnel « Infections par le VIH, les IST, les hépatites et la tuberculose » s’élève à 5,7 M€ sur un montant total de 12 M€, soit 47,5 %.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION SANTÉ 45 -->
 
 l’exonération à hauteur de 50 % des indemnités et prestations servies aux victimes d'accidents du travail et de maladies professionnelles, passée de 350 M€ à 430 M€, soit une hausse de 23 %, entre 2012 et 2019 (3% de progression annuelle moyenne), et l’exonération des indemnités journalières de sécurité sociale servies au titre des maladies "longues et coûteuses", qui a crû de 335 M€ à 430 M€ entre 2012 et 2019, soit une augmentation de 28 % (3,6 % de progression annuelle moyenne). La croissance de cette dernière dépense est à rapprocher de celle des indemnités journalières versées, tous risques confondus, en hausse de 3 % par an entre 2013 et 2017.
 
@@ -987,7 +943,6 @@ En revanche, la dépense des opérateurs non couverte par les crédits de la mis
 Les taxes affectées aux opérateurs de la mission sont au nombre de deux, bénéficiant l’une et l’autre à l’ANSP. Elles représentent de faibles montants depuis 2012 (5 M€ au total prévus pour 2019).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 ###### Graphique n° 6 : Dépense budgétaire, dépense fiscale et dépense des opérateurs de la mission Santé de 2012 à 2019 (M€)
 
@@ -998,7 +953,6 @@ Note : les dépenses des opérateurs présentées sont celles des opérateurs do
 Note : l’évaluation du coût d’une des dépenses fiscales rattachées à la mission Santé, à savoir le taux de 2,10 % de TVA applicable aux médicaments remboursables ou soumis à autorisation temporaire d'utilisation et aux produits sanguins, a été affectée par la hausse du taux intermédiaire de TVA de 7 % à 10 % en 2014, le taux intermédiaire étant utilisé comme norme fiscale de référence pour évaluer le coût de cette dépense fiscale. Ce graphique présente l’évaluation de cette dépense fiscale à taux de TVA intermédiaire constant. À compter du PLF 2020, le taux de TVA de 2,1 % sur les médicaments remboursables ou soumis à autorisation temporaire d’utilisation et les produits sanguins n’est plus comptabilisé comme une dépense fiscale. Le chiffrage pour 2019 présenté ici est donc issu du PAP 2019.
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION SANTÉ 47 -->
 
 <!-- tableau id=p047-t206 pages=47 -->
 - **Titre** : Tableau n° 23 : Montants des changements de périmètre de la mission (en CP, en M€) entre 2013 et 2018
@@ -1084,7 +1038,6 @@ MISSION SANTÉ 51
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ###### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 

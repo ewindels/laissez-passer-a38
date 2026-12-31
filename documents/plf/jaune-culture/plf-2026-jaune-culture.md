@@ -69,7 +69,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 <!-- sommaire -->
     - 7.1 Le programme 219 – Sport — p. 107
@@ -105,7 +104,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 # Introduction générale
 
@@ -134,7 +132,6 @@ Ce document, annexe au projet de loi de finances pour 2026 (PLF 2026), a pour ob
 # 3. Les taxes fiscales affectées : • au Centre national du cinéma et de l’image animée (CNC) ;
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 - à l’Association pour le soutien du théâtre privé (ASTP) ;
 
@@ -143,12 +140,10 @@ Ce document, annexe au projet de loi de finances pour 2026 (PLF 2026), a pour ob
 - Celles-ci sont présentées selon une ventilation par mission et programme, et une ventilation par imputation. Cette dernière tient compte de l’imputation effective de chaque mesure de la dépense fiscale au budget de la mission dont elle relève.
 
 <!-- p. 8 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 Récapitulatif des dépenses de l’État destinées directement et indirectement à des objets d’ordre culturel En 2026, les dépenses directes de l’Etat (budget général, budget annexe, comptes spéciaux) dans le domaine de la culture et de la communication représentent 9,5 milliards d’euros. Ce montant recouvre les dépenses des missions budgétaires « Culture » et « Médias, livre et industries culturelles » ainsi que les dépenses des autres missions qui participent à l’une des grandes politiques culturelles de l’Etat (cf. tableaux 1 et 2). En ajoutant les dépenses du comptes spécial « Avances à l’audiovisuel public » (tableau 3), la dépense atteint 13,4 Md€. En outre, les taxes affectées (tableau 4) et les dépenses fiscales (tableau 5), portent l’effort consenti par l’Etat dans le domaine de la culture et de la communication à près de 16,4 Md€ en prévision 2026 (tableau 6). Sur ces 13,4 Md€, 11,3 Md€ sont portés par le ministère de la Culture et près de 5,1 Md€ proviennent des contributions des autres ministères.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 <!-- tableau id=p009-t160 pages=9 -->
 - **Titre** : Tableau 1 : Synthèse des crédits de 2024 à 2026 par grande politique culturelle, en AE et CP et en distinguant les dépenses de personnel (AE=CP)
@@ -181,7 +176,6 @@ Récapitulatif des dépenses de l’État destinées directement et indirectemen
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 <!-- tableau id=p010-t099 pages=10-11 -->
 |  |  |  |  |  |  |  |
@@ -235,7 +229,6 @@ Récapitulatif des dépenses de l’État destinées directement et indirectemen
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 <!-- tableau id=p011-t270 pages=11 -->
 - **Titre** : Tableau 3 : Crédits du compte de concours financiers « Avances à l’audiovisuel public », de 2024 à 2026
@@ -272,7 +265,6 @@ Récapitulatif des dépenses de l’État destinées directement et indirectemen
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 NB : les dégrèvements de TVA dont bénéficie France Télévisions sont comptabilisés à la fois en tant que dépenses fiscales et au titre du compte de concours financiers « Avances à l’audiovisuel public ». Elles ne sont toutefois retenues qu’au seul titre du compte de concours financiers dans le tableau bilan (tableau 6).
 
@@ -292,7 +284,6 @@ NB : les dégrèvements de TVA dont bénéficie France Télévisions sont compta
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 NB : ce tableau additionne des dépenses budgétaires, des taxes affectées et des dépenses fiscales, qui sont de nature relativement différente. Ce tableau ne comprend pas les crédits de la Mission Relance
 
@@ -324,7 +315,6 @@ Mis en place en 2021, le plan de relance bénéficie aux dispositifs et aux opé
 Entre 2021 et 2023, l’ensemble des crédits relance (1,5 Md€ en AE=CP) a été ouvert par voie de loi de finances. Depuis 2024, l’ensemble des projets non soldés sont par conséquent financés par reports de crédits, sur la base des restes à payer liés à chaque opération. Du fait de la mise en extinction de la mission budgétaire « Plan de relance » à la fin de l’exercice 2025, aucun crédit nouveau n’est ouvert sur le BOP 363-CMCC.
 
 <!-- p. 14 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 # Première partie : Les crédits des missions et programmes du budget général et des budgets annexes de l’État – Ventilation par ministère
 
@@ -389,7 +379,6 @@ AE CP AE CP AE CP Mission « Enseignement scolaire » 46,0 44,6 43,8 44,4 45,2 4
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 # L’enseignement technique agricole, piloté par la direction générale de l’enseignement et de la recherche (DGER) au ministère de l’Agriculture et de la Souveraineté alimentaire (MASA), continue d’attirer chaque année davantage d’apprenants, avec
 
@@ -406,7 +395,6 @@ réussite scolaire et une insertion professionnelle conforme à leurs aspiration
 contribue pleinement.
 
 <!-- p. 16 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 # Dans l'enseignement agricole, l'éducation socio-culturelle (ESC), mise en place par
 
@@ -447,7 +435,6 @@ Les actions menées par ces enseignants s’inscrivent dans le cadre de la conve
 « Alimentation Agri-Culture » signée avec le ministère de la Culture depuis 2011 et en cours de renouvellement, et bénéficient du soutien, au niveau régional et national, du réseau « Animation et développement culturel » de la DGER, animé par un agent à temps plein. Regroupant les enseignants d’éducation socio-culturelle et les référents culture dans les services du ministère en région, les directions régionales de l’alimentation, de l’agriculture et de la forêt (DRAAF), ce réseau a pour objectif de relayer les grandes orientations nationales, d’offrir un espace de rencontre et de recherche entre enseignants, et de partager les projets culturels emblématiques de l’enseignement agricole.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 A ce titre, plusieurs projets récents et emblématiques de l’animation socio-culturelle peuvent être cités en exemple :
 
@@ -474,7 +461,6 @@ Cette initiative nourrit la réflexion collective et favorise l’engagement pé
 L’action a mobilisé la Maison de Bégon, le Chato’do (scène musique actuelle), le réseau d’action culturelle Centr’acteurs et les personnels et élèves des établissements. L’ambiance était festive et inclusive, favorisant le rayonnement des talents agricoles.
 
 <!-- p. 18 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 En parallèle, la DGER a piloté avec l’appui du réseau « Animation et développement culturel » et de l’École nationale supérieure de formation de l’enseignement agricole
 
@@ -503,7 +489,6 @@ Ces recherches alimentent également la réécriture en cours de la convention
 : agro-écologique, territoriale, sociale et sociétale. Par ce biais, l’objectif sera de traduire de façon sensible les mutations économiques, climatiques et humaines de notre époque, d’offrir aux jeunes de l’enseignement agricole la possibilité d’agir sur ces questions, et de favoriser la participation de ces publics, de leurs familles et de leurs territoires, à l’action culturelle menée par les services de l’État.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 L’enseignement agricole, c’est aussi une ouverture marquée sur l’Europe et l’international, avec un taux important de projets Erasmus et une implication forte dans des actions de coopération dans le monde entier, en lien direct avec la politique d’influence française. Reflet de cet atout particulier, un élève de l’enseignement agricole a ainsi trois fois plus de chances de faire une mobilité à l’étranger dans le cadre d’Erasmus + qu’un élève de l’éducation nationale. Cela contribue à l’éducation des jeunes, à la transmission des valeurs de la République et au développement de la fraternité, de l’ouverture culturelle et de la compréhension de l’altérité entre jeunes européens et du monde.
 
@@ -541,7 +526,6 @@ CP pour 2026.
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 <!-- tableau id=p020-t099 pages=20 -->
 | Par missions et programmes (en millions d’euros) | 2024 (crédits exécutés) › AE | 2024 (crédits exécutés) › CP | 2025 (crédits ouverts en LFI) › AE | 2025 (crédits ouverts en LFI) › CP | 2026 (prévision PLF) › AE | 2026 (prévision PLF) › CP |
@@ -582,7 +566,6 @@ CP pour 2026.
 Nota : l’ensemble des crédits de titre 2 relève de la gestion du programme 212.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 # Les musées de l’armée de Terre
 
@@ -597,7 +580,6 @@ Dans le cadre de son plan « Ambition pour les musées de l’armée de Terre »
 Par ailleurs, la DELPAT assure la tutelle des peintres de l’armée de Terre (dont les rangs comptent des peintres, des sculpteurs, des photographes et un médailleur) et organise tous les deux ans le Salon national des peintres de l’Armée.
 
 <!-- p. 22 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 # L’Académie de marine
 
@@ -620,7 +602,6 @@ Elle est dirigée par un président assisté d'un vice-président, d'un secréta
 Les éléments d'intérêt historique, culturel et artistique de la Marine nationale sont importants et diversifiés. Vecteur du rayonnement de la Marine, ce patrimoine contribue à la connaissance et la diffusion de la dimension maritime du pays. Il peut être exploité tant comme instrument de cohésion interne que, plus largement, au profit de la collectivité nationale à travers des opérations de communication organisées par la marine ou par la Direction de la mémoire, de la culture et des archives (DMCA) du ministère.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 S’intégrant dans l’organisation globale de la politique patrimoniale du ministère, l'organisation retenue par la Marine vise à piloter et coordonner les actions de conservation et de mise en valeur de son patrimoine. Elle repose sur un délégué au patrimoine de la Marine (DPMar) et sur une commission du patrimoine de la Marine (CPMar).
 
@@ -631,7 +612,6 @@ Conseiller du chef d'état-major de la Marine, il le représente dans les instan
 Dans ce cadre, le DPMar dispose de crédits pour le soutien de diverses actions culturelles et patrimoniales de la Marine. Cette allocation contribue notamment à l’entretien des collections issues de l’Hôtel de la Marine encore sur place ou non. Ces crédits concernent des tableaux (restauration), des sièges (restauration de boiseries et de tissus voire remplacement dans certains cas), des consoles et buffets (boiserie, vernis, marbre), des lustres (remise en état et mise aux normes) et des tapis. Ils permettent également de financer le matériel nécessaire à la bonne conservation des œuvres et du mobilier (déshumidificateur).
 
 <!-- p. 24 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 # Le musée du Service de santé des armées (MSSA) et la bibliothèque centrale du Service de santé des armées (BCSSA)
 
@@ -662,7 +642,6 @@ o du Clark Institut de Williamston (USA), portrait de Fournier du Pescay ;
 o du musée de la ville de Tarbes, sabre de Mourad Bay.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 Bénéficiant depuis 2007 de l’appellation « Musée de France », le MSSA est également membre du réseau du Conseil international des musées et du réseau des musées et mémoriaux des conflits contemporains.
 
@@ -681,12 +660,10 @@ En dehors de son fonds contemporain, relatif aux disciplines médicales et param
 La BEM est l’une des quatre entités de la Direction de l’enseignement militaire supérieur (DEMS). Située au sein de l’École militaire, elle est un pôle de soutien documentaire à l’enseignement, à la recherche et à la doctrine pour les organismes et entités membres de l’Académie de défense de l’École militaire (ACADEM). Outre les cadres-professeurs, les auditeurs et les stagiaires de l’enseignement militaire supérieur, elle dessert plus largement la communauté élargie de défense et de sécurité, en particulier les chercheurs militaires et civils du ministère des Armées ainsi que les étudiants (master et doctorat), chercheurs ou enseignants-chercheurs intéressés par son périmètre thématique.
 
 <!-- p. 26 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 Elle gère un fonds moderne d’actualité composé de 130 000 documents d’étude et de recherche spécialisés en étude sur la guerre et la stratégie (ouvrages, revues, thèses, mémoires, rapports et actes congrès), pour partie issus de collections de l’ancien Collège interarmées de défense (CID – devenu Ecole de guerre), du Collège de l’enseignement supérieur de l’armée de Terre, du Centre d’enseignement supérieur de la marine, du Centre d’études stratégiques aérospatiales, du Centre des hautes études de l’armement, de l’ex-Délégation aux affaires stratégiques (DAS – devenue DGRIS) et de l’Institut des hautes études de défense nationale (IHEDN). Elle donne accès à des ressources électroniques (bases de données, revues électroniques et e-books) dans les mêmes domaines de spécialité. Elle assure également la gestion d’un fonds patrimonial de près de 80 000 documents hérités de l’École supérieure de guerre (ESG), comprenant des manuscrits, des cartes et plans, des imprimés (monographies et périodiques), des cours, rapports et conférences datant du XVIIe jusqu’au milieu du XXe siècle.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 <!-- tableau id=p027-t169 pages=27 -->
 - **Titre** : 2.2. Le programme 212 - Soutien de la politique de la défense
@@ -716,7 +693,6 @@ Elle gère un fonds moderne d’actualité composé de 130 000 documents d’ét
 L’effort financier est principalement consacré à l’entretien et au soutien des musées d’histoire militaire et du Service historique de la défense (SHD) qui sont les principaux vecteurs de la politique culturelle conduite par le ministère des armées. Il se traduit par le versement de subventions à ces organismes, en particulier aux trois musées nationaux ayant le statut d’établissements publics (musée de l’armée, musée national de la Marine et musée de l'air et de l'espace). Ces trois établissements sont engagés dans des projets de rénovation qui connaissent des stades différents de réalisation.
 
 <!-- p. 28 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 La politique culturelle déployée par le ministère des armées se traduit également par le financement d’actions de promotion du patrimoine culturel militaire à travers différents vecteurs, notamment l'édition d'ouvrages et de revues telles que la Revue historique des armées (RHA), la production et la diffusion de documentaires audiovisuels, l’organisation d’expositions et de colloques, la création artistique ou encore le soutien à la recherche historique.
 
@@ -735,7 +711,6 @@ S’agissant du premier objectif, un programme pluriannuel de restauration d’i
 L’écart constaté entre la LFI 2024 et l’exécuté s’explique principalement par l’application d’une réserve de précaution à hauteur de 1,1 M€ en AE et CP sur les activités culturelles et de 27,7 M€ sur la ligne patrimoine (réserve essentiellement positionnée sur les subventions pour charges d’investissement allouées aux musées sous tutelle).
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 Les crédits hors titre 2 exécutés en 2024 sont sensiblement conformes aux prévisions. L’écart constaté en CP (-0,4 M€) résulte du non-encaissement d’une ressource en provenance de la mairie de Vincennes dont le versement devrait intervenir en 2025. Cette moindre ressource a généré un moindre versement à l’Opérateur du patrimoine et des projets immobiliers de la Culture (OPPIC) dans le cadre du protocole culture-défense.
 
@@ -764,7 +739,6 @@ o financement de la recherche historique : allocations de recherche doctorale, p
 o mise en œuvre du projet scientifique, culturel et éducatif 2024-2027 du SHD et conduite des travaux de nettoyage d’archives (13 Km linéaires) et d’ouvrages et de reconditionnement suite au sinistre intervenu au centre des archives de Brest en avril 2024.
 
 <!-- p. 30 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 En 2025, au titre de la politique immobilière concourant à la politique culturelle, les crédits s’élèvent à 8,0 M€ en AE et 12,3 M€ en CP, incluant notamment la ressource de 0,4 M€ de la mairie de Vincennes non perçue en 2024.
 
@@ -785,7 +759,6 @@ o au musée de l’armée, après l’achèvement en 2025 des travaux liés à l
 l’objet d’une attention particulière dans le cadre d’investissements destinés à la protection des collections (mise hors d’eau des bâtiments de Rochefort)
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 et à la refonte du parcours de visite du site de Port-Louis en lien avec le musée de la Compagnie des Indes.
 
@@ -798,7 +771,6 @@ La hausse constatée sur la ligne recherche et culture scientifique (+0,4 M€ A
 Enfin, la diminution constatée sur la ligne livre et industries culturelles (-0,4 M€ AE/CP) s’explique par le montant prévisionnel des projets de coéditions de l’année 2026.
 
 <!-- p. 32 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 <!-- tableau id=p032-t162 pages=32 -->
 - **Titre** : Chapitre 3. Le ministère de la Transition Ecologique et de la Cohésion des territoires
@@ -845,7 +817,6 @@ Enfin, la diminution constatée sur la ligne livre et industries culturelles (-0
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 <!-- tableau id=p033-t140 pages=33 -->
 - **Titre** : 3.1. Le programme 147 – Politique de la ville
@@ -874,7 +845,6 @@ Le programme 147 « Politique de la ville » de la mission « Cohésion des terr
 - à favoriser la pleine intégration des quartiers dans leur unité urbaine. 334 Contrats de ville ont été signés en 2015 pour une période de cinq ans et ont été prorogés jusqu’au 31 décembre 2023.
 
 <!-- p. 34 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 Intitulée « Engagements Quartiers 2030 », la nouvelle génération des contrats de ville s’étend sur la période 2024-2030. Une circulaire du 31 août 2023 est venue préciser leurs modalités d’élaboration. Ces contrats doivent répondre à un triple objectif : simplifier et accélérer l’action publique pour produire des résultats tangibles et mesurables pour les habitants, assurer des réponses de qualité aux attentes des habitants et maximiser la mobilisation des acteurs publics et privés tout en rendant plus lisible le rôle de l’Etat. En parallèle, deux décrets du 28 décembre 2023 ont actualisé la liste des quartiers prioritaires de la politique de la ville en métropole. La réforme de la géographie prioritaire en outre-mer est quant à elle intervenue en 2024. Une instruction du 4 janvier 2024 fixe les orientations de leur gouvernance autour de trois objectifs : une mobilisation partenariale élargie à l’échelle de chaque territoire, la participation citoyenne à prendre en compte pour l’élaboration des contrats de ville et leur articulation avec l’ensemble des contractualisations existantes sur le territoire.
 
@@ -891,7 +861,6 @@ Pour le ministère de la Transition écologique et de la Cohésion des territoir
 - promouvoir l’expression et la création artistique et culturelle issue des territoires prioritaires. Elle se fonde sur le renforcement des politiques partenariales entre les ministères de la Culture et de la Cohésion des territoires. Les orientations stratégiques de ce partenariat se sont articulées autour des axes suivants :
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 - mobiliser et accompagner les artistes et les acteurs culturels pour une présence renforcée dans les territoires prioritaires de la politique de la ville ;
 
@@ -920,7 +889,6 @@ Pour le ministère de la Transition écologique et de la Cohésion des territoir
 - conforter l’action des Ateliers Médicis de Clichy Montfermeil, qui portent deux programmes d’envergure nationale de résidences d’artistes. Le contrat de ville, sur les crédits du programme 147, a vocation à soutenir ce type de projet d’équipement, au titre de son volet culturel, et donc à favoriser la mobilisation des partenariats locaux. Les communes, les EPCI, les conseils
 
 <!-- p. 36 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 # départementaux et les conseils régionaux peuvent soutenir financièrement un projet, notamment au titre de la conférence des financeurs d’un contrat de ville. Diffusion culturelle
 
@@ -937,7 +905,6 @@ Les actions soutenues sont destinées à accueillir le public jeune et adulte da
 Le dispositif « C’est mon patrimoine ! » vise à faire découvrir, en dehors du temps scolaire la diversité du patrimoine français (architecture, archives, musées, monuments, paysages, etc.) et fait l’objet d’un partenariat entre le ministère de la Cohésion des territoires et le ministère de la Culture. Ce dispositif est mis en œuvre dans le cadre des objectifs communs de cohésion sociale, d’intégration et d’accès à la culture des populations qui en sont les plus éloignées. L'opération bénéficie aussi bien aux jeunes issus des territoires prioritaires, urbains qu’aux ruraux. Elle a pour ambition de les sensibiliser aux patrimoines et à l'histoire. Depuis sa création en 2005 500 000 jeunes en ont bénéficié. En 2024, elle a donné lieu à un engagement de crédits à hauteur de 470 055 €.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 L’accès à tous les patrimoines occupe une place significative et structurante dans les parcours d’éducation artistique et culturelle (EAC), ainsi que dans les projets de territoires contractualisés (contrat local d’éducation artistique, projet éducatif territorial, etc.). Les projets portés dans les quartiers prioritaires sont aussi rattachés au volet « Culture » des contrats de ville.
 
@@ -954,7 +921,6 @@ Les médias de proximité ont pour fonction de favoriser la liberté d’express
 # Les publications écrites ont un rôle déterminant dans la transmission de l’information dans les quartiers populaires. Elles permettent la médiation entre les différents publics et les différentes générations, en favorisant le traitement de
 
 <!-- p. 38 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 sujets relatifs à des quartiers peu ou pas abordés par les médias généralistes. Il s’agit également d’un vecteur pour la maîtrise de la langue française et de l’expression écrite.
 
@@ -969,7 +935,6 @@ Les actions soutenues concernent les médias numériques (site, blog, plateforme
 Aide à la production audiovisuelle et cinématographique (programme national) Le fonds « Images de la diversité » cofinancé par le programme 147 et le CNC, est le fruit d’une volonté des pouvoirs publics de soutenir la création cinématographique et audiovisuelle afin de refléter plus fidèlement la diversité française. Il s’agit non seulement de rendre cette diversité visible, mais aussi de modifier le regard porté sur elle afin de lutter contre les représentations stéréotypées, et donc d’inciter les diffuseurs à proposer aux spectateurs des sujets et des points de vue originaux. Le fonds Images de la diversité octroie des aides à l'écriture, au développement, à la production, à la distribution et à l'édition vidéo. Il concerne les secteurs cinématographique, audiovisuel, multimédia et jeux vidéo ainsi que tous les genres : animation, documentaire, fiction, spectacle vivant et les formats suivants unitaire, pilote, série, long métrage, court métrage, non linéaire. La qualité artistique des projets est prise en compte. Outre la modification des représentations et la lutte contre les stéréotypes, les projets soutenus abordent également les questions d’histoire et de mémoire des territoires de la politique de la ville et de leurs habitants, contribuant à l’écriture d’une histoire commune et partagée. Il s’agit enfin d’accompagner l’émergence de nouveaux talents, issus notamment des quartiers prioritaires de la politique de la ville.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 La refonte du fonds, en 2016, a permis de réaffirmer ses objectifs et de modifier les conditions de fonctionnement de la commission d’attribution des aides. En 2024, le programme 147 a versé 440 547 € au CNC. En 2025, , ce montant est prévu d’être reconduit.
 
@@ -986,7 +951,6 @@ Les actions financées ont pour objectif de rendre visibles l’histoire des ter
 Au niveau local, le pilotage relève des préfets qui s’appuient, en fonction des territoires concernés, sur les préfets délégués pour l’égalité des chances ou les sous-préfets chargés de la politique de la ville, sur les services de l’État concernés et sur les délégués du préfet.
 
 <!-- p. 40 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 <!-- tableau id=p040-t185 pages=40 -->
 - **Titre** : 3.2. Le programme 119 – Concours financiers aux collectivités territoriales et à leurs groupements
@@ -1011,7 +975,6 @@ En premier lieu, les dotations de soutien à l’investissement des collectivit�
 # En second lieu, le concours particulier relatif aux bibliothèques de la dotation générale de décentralisation (DGD), prévu à l’article L. 1614-10 du code général des
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 collectivités territoriales (CGCT), est le principal dispositif de soutien de l’Etat à l’investissement et à certaines dépenses de fonctionnement non pérennes des bibliothèques municipales, intercommunales et départementales. Ce concours concerne uniquement les bibliothèques publiques, qui offrent un service de lecture publique à l’ensemble de la population. Le cas échéant, ces bibliothèques peuvent conserver des fonds patrimoniaux.
 
@@ -1032,7 +995,6 @@ A la suite d’une évolution réglementaire permettant de flécher prioritairem
 -une troisième fraction, plafonnée à 15 % du montant global du concours particulier, mobilisable pour les projets susceptibles d’exercer un rayonnement départemental, régional, voire national.
 
 <!-- p. 42 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 Si ces crédits sont inscrits au budget du ministère de l’aménagement du territoire et de la décentralisation, l’instruction des dossiers est conduite par les services déconcentrés du ministère de la Culture, en lien avec les préfectures de région. Les demandes de financement relatives aux trois fractions sont à adresser aux directions régionales des affaires culturelles (DRAC) ou aux directions des affaires culturelles (DAC) qui en assurent l’instruction.
 
@@ -1061,7 +1023,6 @@ Le programme 112 « Impulsion et coordination de la politique d’aménagement d
 # Le programme 112 contribue à la promotion des patrimoines culturel et naturel, au soutien à la création artistique et à la démocratisation de la culture par le biais principalement de l’action 11 « Fonds national d’aménagement et de développement
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 du territoire - FNADT section locale », qui regroupe, notamment, les projets contractualisés dans les différentes générations des contrats de plan Etat-régions (2007-2014, 2015-2020 et 2021-2027). Ces actions s’inscrivent dans le cadre d’une politique d’aménagement du territoire qui prend en compte les objectifs de développement économique des territoires, via le tourisme patrimonial, et de meilleur accès de la population à la culture, notamment dans les territoires ruraux. La politique nationale d’aménagement du territoire doit jouer pleinement son rôle d’impulsion, d’animation et de coordination dans le but de valoriser le développement équilibré et durable du territoire dans son ensemble. Les crédits de l’action 11 « FNADT section locale » intègrent les crédits versés pour des opérations de valorisation du patrimoine et de développement de l’activité artistique telles que le soutien au projet culture de territoire rural, travaux de réhabilitation de la forteresse de Crozant en Gironde ou encore l’aménagement des intérieurs du logis des hôtes de l’abbaye de Saint-Michel en Thiérache. Ils recouvrent également des projets de développement d’équipements culturels de proximité (par exemple, la création d’un événement culturel en milieu rural-rencontres, autour du design à Avallon ou dans l’Yonne ou encore le soutien les Festival Pyrénéen de l’image nature et montagne à Cauterets. Il est à souligner qu’en 2025, plus de 356 000€ ont été consacrés au financement et à l’équipement de 13 micro-folies, dispositif consistant à intégrer un Musée Numérique au cœur d’un équipement déjà existant. Localisées dans les territoires fragiles de l’Hexagone et de l’outre-mer, elles donnent accès aux publics les plus éloignés des grands musées à 2 000 œuvres d’art numérisées.
 
@@ -1072,7 +1033,6 @@ En   administration   centrale, la direction générale des collectivités local
 Par ailleurs, l’Agence nationale de la cohésion des territoires (ANCT), opérateur placé sous la tutelle du ministère chargé de la cohésion des territoires, participe également à la mise en place et au suivi des dispositifs spécifiques de cette politique publique.
 
 <!-- p. 44 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 <!-- tableau id=p044-t140 pages=44 -->
 - **Titre** : 3.4. Le programme 113 – Paysages, eau et biodiversité
@@ -1099,7 +1059,6 @@ Le ministère chargé de la transition écologique participe à l’effort en fa
 La politique des paysages vise à promouvoir durablement la diversité et la qualité de l'ensemble des paysages, à travers notamment la promotion de la démarche paysagère qui prend en compte les territoires de vie de manière globale, fait appel à la sensibilité et non au seul point de vue technique, et offre aux concitoyens l'occasion de prendre part aux aménagements. Pour ce faire, elle s'appuie sur des outils et démarches mis en œuvre en partenariat avec les collectivités : atlas de paysage, plans de paysage et observatoires photographiques du paysage. La démarche paysagère permet ainsi d’accompagner les collectivités qui souhaitent relever le défi des transitions et construire les paysages de demain en concertation avec la population locale. La politique publique du paysage s'appuie aussi sur les écoles supérieures du paysage, et notamment celles de Bordeaux et Lille sous tutelle du ministère de la Culture, qui délivrent le diplôme permettant d'obtenir le titre de paysagiste-concepteur et qui font partie du réseau d’écoles supérieures de paysage animé par le ministère chargé de la transition écologique.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 L'application de la règlementation de la publicité extérieure, qui relève du code de l'environnement, se fait également en lien avec le ministère de la Culture puisque l'avis des architectes des bâtiments de France (ABF) est régulièrement sollicité dans le cadre d'autorisations d'installation, notamment aux abords des monuments historiques ou en sites patrimoniaux remarquables. Attachée à la protection des paysages, la politique des sites vise à préserver des paysages remarquables et monuments naturels dont la beauté, la singularité ou la valeur de mémoire justifient une protection de niveau national, et dont la conservation ou la préservation présente un intérêt général au point de vue artistique, historique, scientifique, légendaire ou pittoresque. Au 1er janvier 2025, la politique des sites concerne environ 2 700 sites classés et 4 000 inscrits. Un objectif de 2 % du territoire national en site classé est poursuivi (1,9% aujourd’hui). Les sites recouvrent une part modeste de la surface nationale mais, par leur valeur patrimoniale exceptionnelle, ils constituent les plus beaux fleurons du patrimoine paysager national et exercent un rôle déterminant pour l’attractivité touristique de la France et les retombées économiques sur ces territoires. La politique des Grands sites, complémentaire à la politique de protection des sites classés, a pour objectif de proposer des réponses opérationnelles dans les sites classés les plus renommés et fréquentés, sous pression du tourisme. Initiée par l’Etat, elle est conçue comme une politique partenariale avec les collectivités territoriales au travers des démarches Grands Sites. Plus de 50 démarches sont engagées à ce jour. Près de 40 millions de personnes visitent chaque année ces sites emblématiques (Puy Mary, Rocamadour, dune du Pilat, falaises d’Étretat, etc.) qui couvrent 700 000 hectares répartis sur 47 départements. Parmi ces sites, 22 bénéficient du label « Grand Site de France », visant à garantir que le site est préservé, géré et mis en valeur suivant les principes du développement durable.
 
@@ -1110,7 +1069,6 @@ Les onze parcs nationaux contribuent à la préservation du patrimoine à traver
 -protéger et restaurer un patrimoine naturel, culturel et paysager exceptionnel (15,3 M€ en 2024) ; - accompagner les acteurs du territoire dans une logique de développement durable (11,2 M€ en 2024) ;
 
 <!-- p. 46 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 -faire connaitre le patrimoine et accueillir les visiteurs (20,6 M€ en 2024). Les parcs nationaux mettent en œuvre des actions, en partenariat avec les acteurs locaux (communes adhérentes aux chartes, associations locales, partenaires socio-économiques) visant la valorisation et la transmission des usages traditionnels et filières traditionnelles. Ils interviennent également en matière de conseil et de prescription des règles architecturales sur leurs territoires. Les travaux dans le cœur des parcs nationaux doivent faire l’objet d’une autorisation préalable de la direction de l’établissement public. C’est à cette occasion que les parcs nationaux accompagnent les porteurs de projet dans le montage et la préparation des dossiers, voire la réalisation des travaux. Par ailleurs, les parcs nationaux s’investissent dans la promotion et la valorisation de leur patrimoine culturel auprès du grand public. Ils accueillent plus de 10 millions de visiteurs. Afin d'améliorer l'accueil des visiteurs, les parcs nationaux restaurent et entretiennent un réseau important de sentiers, ainsi que des refuges, des maisons de parc et de sites touristiques. Dans un contexte de changement climatique, les parcs de montagne sont particulièrement exposés à des évènements climatiques d'ampleur qui demandent des travaux de réhabilitation des sentiers (en 2024, crues torrentielles dans les Ecrins et les Pyrénées notamment). Enfin, les parcs nationaux gèrent plusieurs sites inscrits au patrimoine mondial de l’UNESCO (cirque de Gavarnie au parc national des Pyrénées, Causses et Cévennes au parc national des Cévennes, les pitons, cirques et remparts de l’île de la Réunion). Cela constitue une reconnaissance du caractère exceptionnel et de la richesse biologique de ces espaces protégés. En 2024, les parcs nationaux ont bénéficié de plus de 10 M€ de subventions supplémentaires afin de mener des projets répondant aux mesures de la Stratégie Nationale pour la Biodiversité.
 
@@ -1119,7 +1077,6 @@ Les onze parcs nationaux contribuent à la préservation du patrimoine à traver
 En parallèle de son intervention sur un patrimoine naturel remarquable, le CELRL participe à l’action culturelle, sous deux volets : un volet de revitalisation du patrimoine bâti axé sur la restauration et la réutilisation pour des acteurs à vocation économique (agriculture, tourisme, etc.) et sociale (activités d’éducation populaire à l’environnement et à l’histoire du littoral) et un volet lié à l’hébergement de créations artistiques (résidences d’artistes, expositions et festivals de musique, etc.). Le contrat d’objectifs et de performance entre l’Etat et l’établissement pour la période 2021-2025 prévoit d’ailleurs un axe stratégique sur le développement et la promotion des valeurs et bénéfices sociaux, économiques et culturels de l’action du Conservatoire du littoral. En effet, en devenant propriétaire de sites naturels, le Conservatoire du littoral acquiert en même temps de nombreux édifices témoins des activités historiques ou traditionnelles au cours des siècles : bâtiments agricoles, artisanaux, bassins à poissons, maisons de douaniers, édifices religieux, vestiges archéologiques, villas balnéaires (exemple de la villa « Le Rayolet » dans le Var). L’établissement est affectataire de 28 fortifications militaires et de 9 phares des « caps et îles », véritables marqueurs du paysage littoral, qui se trouvent à proximité ou sur des espaces naturels qu’il protège (notamment les phares de Senetosa en Corse, du Stiff à Ouessant ou de la Pointe des Chats sur l’île de Groix). Il protège également l'essentiel des sites bordant les plages du débarquement en Normandie, constituant des espaces naturels de mémoire restaurés et valorisés pour l'accueil du public. Constitué au fil des siècles, ce patrimoine bâti révèle les usages successifs des espaces naturels maritimes et lacustres. Il témoigne de pratiques agricoles, industrielles ou balnéaires, des infrastructures de défense militaire et du souci de défense du territoire, de coutumes religieuses ou de traditions locales. L’établissement agit pour faire de ses sites des lieux privilégiés d’un lien équilibré entre la société et la nature. Les montants des travaux dédiés à la restauration du patrimoine bâti et à l’amélioration de l’accès du public au rivage ont connu une hausse significative entre 2021 et 2024 grâce au plan France Relance.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 # L’établissement public du Mont-Saint-Michel
 
@@ -1130,7 +1087,6 @@ L'établissement assure notamment la gestion et l'exploitation des ouvrages néc
 En 2024, le Domaine national de Chambord a bénéficié d’une subvention de fonctionnement de 1 M€ au titre du programme 113. Elle vise à soutenir les missions scientifiques, sylvicoles et cynégétiques de l'établissement, ainsi que la gestion du domaine de Rambouillet.
 
 <!-- p. 48 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 La mission cynégétique de Chambord, autrefois centrée sur la régulation de la faune, joue désormais un rôle stratégique : levier de mécénat, support à des recherches pluridisciplinaires et vecteur de rayonnement international. L’établissement développe également une offre nature croissante, notamment pour le jeune public. Sur le plan écologique, Chambord s’est fortement engagé dans une dynamique de transition en cohérence avec les recommandations de la Cour des comptes. Plusieurs actions structurantes sont à souligner :
 
@@ -1145,7 +1101,6 @@ La mission cynégétique de Chambord, autrefois centrée sur la régulation de l
 3) Le soutien à l'activité scientifique du Museum national d’histoire naturelle (MNHN) et de l’unité d’appui et de recherche (UAR) Patrimoine naturel (PatriNat) en termes d'acquisition et de valorisation du savoir en matière de patrimoine naturel L’action du MNHN financée par la subvention du programme 113 vise à promouvoir auprès du public le plus large la culture scientifique dans le domaine environnemental et particulièrement sur la biodiversité et la géodiversité, afin de conforter la position d’excellence que la France occupe en la matière dans l’espace européen et international. En 2024, afin de mener à bien ces missions, la subvention versée au MNHN par le programme 113 s’est élevée à 4,76 M€. Créée en janvier 2017, l’unité PatriNat assure des missions d’expertise et de gestion des connaissances pour ses quatre tutelles : l’Office français de la biodiversité (OFB), le Museum national d’histoire naturelle (MNHN), le Centre national de la recherche scientifique (CNRS) et l'Institut de recherche pour le développement (IRD). Elle est issue d’une réorganisation des équipes du MNHN ayant une activité d’expertise et de gestion des connaissances sur la nature. PatriNat vient en appui aux politiques publiques.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 <!-- tableau id=p049-t253 pages=49 -->
 - **Titre** : 3.5. Le programme 205 – Sécurité et affaires maritimes, pêche et aquaculture
@@ -1170,7 +1125,6 @@ Au-delà de la définition d’une politique et du pilotage des services, la DGA
 De plus, l’entretien régulier des bâtiments et des sites permet également d’en préserver les caractères culturels et patrimoniaux et de pouvoir, lorsqu’une opportunité se présente, confier ces biens à des porteurs de projets susceptibles de les mettre en valeur. Dans cette perspective, la DGAMPA participe à l’animation d’un réseau de gestionnaires de phares et contribue à des actions en faveur du patrimoine des phares. Depuis 2024, un conseiller « culture et patrimoine maritimes » assure une mission de coordination de l’ensemble de ces actions, en lien avec les services déconcentrés, d’autres ministères (Culture), les opérateurs de l’Etat, les collectivités et les associations.
 
 <!-- p. 50 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 Depuis 2022, la DGAMPA a la responsabilité du fonds d’intervention maritime (FIM). Ce fonds vise à accompagner le développement durable des activités maritimes, conformément à l’ambition politique portée par le ministère chargé de la mer. Le FIM contribue ainsi, entre autres, au financement de projets de restauration de phares, maisons-feux, bateaux d’intérêt patrimonial ou répliques dans le cadre de projets culturels ou touristiques ouverts au public, en sus des crédits consacrés à la préservation du patrimoine de la signalisation maritime pour des raisons techniques et de sécurité maritime (action 1 du programme 205).
 
@@ -1201,7 +1155,6 @@ Lui a succédé une nouvelle mesure du fonds vert : le soutien à la transition 
 - Des travaux complémentaires pour le phare de Bel Air (La Réunion). Dans le cadre du fonds d’intervention maritime (action 8), des projets de préservation du patrimoine maritime ont été retenus et financés à hauteur de 765 000 € en AE et
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 193 200 € en CP. Il reste à payer 1,44 M€ de CP fin 2024 au titre des éditions 2022 et 2023 du FIM. Les principaux projets ainsi financés au titre de l’édition 2024 du FIM sont les suivants :
 
@@ -1234,7 +1187,6 @@ Les crédits de l’action 1 consacrés à l’entretien courant et aux travaux 
 Le FIM (action 8), le dispositif n’a pas été reconduit en 2025. Aussi, les crédits inscrits tant pour 2024 que 2025 correspondent-ils aux paiements prévus dans les conventions des projets retenus lors des éditions 2022, 2023 et 2024 et dont la mise en œuvre est pluriannuelle.
 
 <!-- p. 52 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 <!-- tableau id=p052-t184 pages=52 -->
 - **Titre** : 3.6. Le programme 613 – Soutien aux prestations de l'aviation civile (budget annexe)
@@ -1261,7 +1213,6 @@ L’édition du magazine Aviation Civile, revue institutionnelle de la DGAC diff
 La mission Mémoire, rattachée au cabinet du directeur général, rend compte de l’évolution du patrimoine et des techniques aéronautiques au travers d’une politique de subventions et de promotion éditoriale, notamment par la publication d’ouvrages dédiés à l’aéronautique et publiés dans la collection Mémoire ainsi que des collaborations à des livres et des articles dans des magazines.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 Pour 2026, il est prévu de poursuivre ces actions culturelles en coordination avec les partenaires de la DGAC.
 
@@ -1315,7 +1266,6 @@ Pour 2026, il est prévu de poursuivre ces actions culturelles en coordination a
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 <!-- tableau id=p054-t141 pages=54 -->
 - **Titre** : 4.1. Le programme 131 – Création
@@ -1348,7 +1298,6 @@ En 2026, les crédits budgétaires du programme 131 « Création » atteignent 1
 L’année 2026 sera consacrée à la poursuite et à la consolidation du plan « Mieux produire, mieux diffuser » (MPMD) qui constitue une des orientations majeures de la politique du ministère pour le secteur de la création artistique depuis 2 ans. Il s’agit en effet de refonder le système de production et de diffusion actuelle autour des valeurs de coopération, de partage, et de responsabilité écologique et sociétale des institutions culturelles.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 Ce plan sera doté pour accompagner les projets répondants aux objectifs du plan MPMD et bénéficiant d’un cofinancement au moins égal de la part des collectivités territoriales, dans la continuité de la démarche lancée en 2024 et 2025, où le ministère de la Culture n’a soutenu que des structures pour lesquelles un effort financier supplémentaire des collectivités locales était produit. En 2026, il s’agira de poursuivre le dialogue avec les collectivités locales afin de définir des priorités et une cohérence d’action en matière de soutien à la création dans chaque territoire.
 
@@ -1365,7 +1314,6 @@ Lancé en 2024, le « Plan culture et ruralité » a pour objectif de renforcer 
 Le ministère de la Culture apporte un soutien financier à l’emploi artistique au travers notamment du financement des aides du Fonds national pour l’emploi pérenne dans le spectacle (Fonpeps). Ce dispositif vise à favoriser les embauches à durée indéterminée et l’allongement des contrats des artistes et techniciens du spectacle vivant et enregistré ainsi que le respect des normes sociales légales et des accords collectifs. Le ministère poursuivra également la mise en œuvre des 15 actions du plan artistes-auteurs, visant à soutenir le développement des droits sociaux fondamentaux des artistes-auteurs, à améliorer leur situation économique et enfin donner aux artistes-auteurs les moyens d’être mieux représentés et mieux associés aux réflexions et négociations qui les concernent.
 
 <!-- p. 56 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 # Le soutien aux opérateurs nationaux et établissements assimilés
 
@@ -1378,7 +1326,6 @@ L’année 2026 sera consacrée à la poursuite des grands chantiers en cours :
 -Le projet de rénovation complète de la salle Jean Vilar du Théâtre national de la danse de Chaillot lancé en 2021 vise à remettre en conformité réglementaire l’ensemble des équipements de la salle principale du Théâtre de Chaillot tout en améliorant le confort des spectateurs et la performance énergétique du bâtiment. Les travaux sont en cours ;la livraison de la salle est prévue en 2027. - Le chantier de rénovation des façades du Centre national de la danse (Cnd) à Pantin a été lancé en 2023. Le Cnd occupe un bâtiment en béton armé, dont l’état des façades s’est dégradé fortement, nécessitant l’installation de filets de sécurité. L’année 2026 permettra de poursuivre la restauration des façades. - Des travaux de sauvetage des collections des moules en plâtre de la manufacture de Sèvres sont en cours. Des crédits sont prévus pour mettre en sécurité les collections d’usage ; un nouveau bâtiment de réserves va être construit pour permettre de meilleures conditions de conservation de ces collections. Par ailleurs, ce bâtiment permettra, lors de la réhabilitation ultérieure du musée, de stocker les œuvres. - Dans le domaine des arts visuels, le chantier emblématique de relocalisation du Centre national des arts plastiques (CNAP) sera poursuivi en 2026 pour une livraison prévue en 2027. A terme, le site regroupera en un lieu unique le siège de l’établissement ainsi que les réserves abritant les 100 000 œuvres de la collection nationale du Cnap. Le chantier de rénovation du Palais de Tokyo débutera en 2026 : cet établissement nécessite aujourd’hui une campagne de réfection et de remise à niveau technique de ses équipements afin de garantir la continuité de son exploitation dans des conditions de sécurité et de fonctionnalité satisfaisantes.  Un important programme de travaux sera ainsi engagé à compter de 2026 pour permettre la mise en sécurité de l’ensemble des installations, l’amélioration du confort des usagers et la réduction des consommations énergétiques permettant d’inscrire le bâtiment dans une démarche environnementale vertueuse. L’Etat accompagnera également des projets d’investissements structurants en régions, notamment dans le cadre de la nouvelle génération 2021-2027 des contrats de plan Etat-Région (CPER). Une partie de ces crédits sera également investie dans le remplacement des petits équipements énergivores afin de participer à la transition écologique des équipements culturels dans les territoires. Enfin, la mise en œuvre de la politique en faveur de la création s’appuie sur :
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 -la direction générale de la création artistique (DGCA) : elle concourt à la définition de la politique de l’État dans le domaine de la création, fixe son cadre réglementaire, détermine les conditions de sa mise en œuvre, notamment par les services déconcentrés et les établissements publics sous tutelle, et évalue ses résultats. À ce titre, elle dispose d’un corps d’inspection spécialisé ;
 
@@ -1387,7 +1334,6 @@ L’année 2026 sera consacrée à la poursuite des grands chantiers en cours :
 -quatorze opérateurs et établissements assimilés de l’État : l’Opéra national de Paris, l’Opéra-Comique, les cinq théâtres nationaux, la Cité de la musique – Philharmonie de Paris, l’établissement public du Parc et de la Grande Halle de la Villette, l’Ensemble intercontemporain, le Centre national de la danse, le
 
 <!-- p. 58 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 Centre national des arts plastiques, le Mobilier national et la Cité de la céramique Sèvres- Limoges, l’Académie de France à Rome ;
 
@@ -1422,7 +1368,6 @@ En 2026, les crédits budgétaires consacrés au programme 175 « Patrimoines »
 -soutenir la création architecturale et encourager la qualité de la construction, accompagner la formation et l’exercice professionnel des architectes, favoriser l’appropriation de l’architecture contemporaine par le public.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 L’accompagnement des acteurs du patrimoine et de l’architecture et le déploiement de ces moyens poursuivront les trois orientations stratégiques suivantes.
 
@@ -1451,7 +1396,6 @@ Dans ce cadre, le ministère poursuit les objectifs suivants :
 -soutenir les communautés patrimoniales dans la transmission du patrimoine culturel immatériel aux générations futures par des dispositifs de reconnaissance, de valorisation et de formation.
 
 <!-- p. 60 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 # 2. Contribuer au projet national d’EAC et favoriser l’appropriation par l’ensemble des publics de toutes les formes de patrimoine et d’architecture
 
@@ -1472,7 +1416,6 @@ La priorité est donnée à la consolidation de la politique d’investissements
 Le ministère apporte son expertise technique et scientifique aux collectivités territoriales dans le cadre des projets de construction, d’entretien, de restauration ou de rénovation. Dans le domaine muséal, la dotation destinée à soutenir les projets d’investissement des musées « territoriaux » doit assurer le financement des projets inscrits dans le cadre des contrats de plan État-régions et avancer dans l’élaboration d’un plan musées. Les équipements de réserves sont un des axes prioritaires de cette politique. Le ministère soutient aussi les efforts des collectivités territoriales en participant au financement de l’acquisition d’œuvres pour les collections de leurs musées de France. Un effort particulier est engagé en faveur des musées situés dans les territoires ruraux (soutien au petit équipement, édition d’un guide national, etc.).
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 La protection, la conservation et la mise en valeur du patrimoine à travers la politique des sites patrimoniaux remarquables (SPR), avec l’élaboration de plans de valorisation de l’architecture et du patrimoine (PVAP) et de plans de sauvegarde et de mise en valeur (PSMV), doivent bénéficier d’un important soutien financier.
 
@@ -1495,7 +1438,6 @@ Les politiques portées par le ministère s’inscrivent aussi dans l’accompag
 -poursuivre l’élaboration d’un cadre juridique dérogeant de manière encadrée à l’inaliénabilité des collections pour permettre des restitutions de biens culturels et accompagner les musées de France dans une politique systématique de recherche de provenances ;
 
 <!-- p. 62 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 -valoriser les savoir-faire patrimoniaux et architecturaux français avec des opérations destinées à développer l’attractivité des métiers du patrimoine et de l’architecture et à les mettre en valeur ;
 
@@ -1534,7 +1476,6 @@ Outre la direction générale des patrimoines et de l’architecture, dont la mi
 -le réseau des fondations (Fondation du patrimoine, Sauvegarde de l’art français …) ;
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 -la mission interministérielle pour la qualité des constructions publiques (MIQCP).
 
@@ -1561,7 +1502,6 @@ La stratégie du programme 361 s’articule autour de cinq grandes priorités :
 -permettre la participation de tous les habitants à la vie culturelle tout au long de leur vie, sur l’ensemble du territoire et quelles que soient leurs situations ; - améliorer l’attractivité de l’enseignement supérieur Culture, son inscription dans le paysage de l’enseignement supérieur français et international et assurer l’insertion professionnelle des diplômés ; - promouvoir et développer la politique linguistique de l’État par la valorisation du français, des langues et du plurilinguisme ; - produire des connaissances scientifiques et techniques au meilleur niveau européen et international ; - promouvoir, auprès du public le plus large, la recherche culturelle ainsi que la culture scientifique et technique, en s’appuyant notamment sur l’Etablissement public du palais de la Découverte et de la Cité des sciences et de l’industrie (EPPDCSI) « Universcience », opérateur référent en la matière.
 
 <!-- p. 64 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 Ces priorités sont mises en œuvre au plus près des publics et des territoires et en lien avec les collectivités territoriales. Ce processus de déconcentration permet ainsi l’amélioration du service rendu à l’usager et un déploiement plus efficace et plus visible des politiques culturelles. En 2026, les crédits budgétaires consacrés au programme 361 « Transmission des savoirs et démocratisation de la culture », s’élèvent à 737,64 M€ en AE et à 722,57 M€ en CP. Ces crédits se répartiront comme suit :
 
@@ -1574,7 +1514,6 @@ L'enseignement supérieur culture (ESC) compte 99 établissements répartis sur 
 -Axe I : Rendre l’enseignement supérieur culture accessible à tous dans les territoires - Axe II : Former des acteurs de la culture aux défis contemporains et à venir, et améliorer leur insertion professionnelle dans les territoires - Axe III : Améliorer la qualité de vie étudiante - Axe IV : Favoriser l’internationalisation et renforcer la visibilité de l’ESC dans les territoires - Axe V : Réformer ou améliorer la gestion et le pilotage stratégiques des établissements Cette stratégie ministérielle de l’enseignement supérieur cuture est formalisée dans l’objectif de relever différents défis et de répondre aux 8 enjeux suivants :
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 -Offrir au plus grand nombre la possibilité d’accéder à l’enseignement supérieur culture ; - Améliorer les conditions de vie des étudiants (précarité financière, enjeux de santé, questions liées aux discriminations et à la prévention et la lutte contre toutes les formes de violence) ; - Favoriser une insertion professionnelle adaptée aux métiers de la culture et aux territoires ; - Renforcer l’internationalisation des écoles et des formations ; - Renforcer la reconnaissance des formations publiques de l’enseignement supérieur culture et l’intégration des diplômes dans le schéma licence-master-doctorat (LMD) ; - Inscrire les établissements de l’enseignement supérieur au sein des regroupements universitaires et des schémas régionaux de l’enseignement supérieur, de la recherche et de l’innovation selon les préconisations de l’inspection générale des affaires culturelles (IGAC) ; - Préciser les modèles de gestion des établissements des écoles territoriales ; - Inscrire les enjeux des transitions sociétales, écologiques et numériques au cœur même des pratiques et des enseignements.
 
@@ -1583,28 +1522,24 @@ En 2026 les objectifs prioritaires seront :
 -de renforcer la diversification du recrutement dans les écoles, avec le développement des classes et ateliers préparatoires, notamment ; - d’améliorer l’insertion professionnelle, grâce au développement d’une offre de formation en apprentissage, le développement d’incubateurs pour les jeunes diplômés et de plateformes d’alumni ; - d’améliorer la qualité de vie des étudiants en renforçant l’offre d’accompagnement et la lutte contre toutes formes de violence et d’altération ; - de renforcer la lutte contre les discriminations et les violences par une offre de formations à destination des enseignants et des agents administratifs ; - de renforcer les dispositions d’inclusion des personnes en situation de handicap ; - de poursuivre la structuration de la recherche au sein des établissements ; - de développer des réflexions en faveur du développement d’une offre de formation continue adaptée aux métiers de la culture ; - d’engager une réforme des classes préparatoires et des concours d’entrée dans les établissements d’enseignement supérieur Culture ;
 
 <!-- p. 66 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 -d’engager une mise à jour de l’organisation des études en architecture pour tenir compte de l'évolution des métiers de l'architecture et des attentes des étudiants en matière de transition écologique ; - de mettre en œuvre une charte déontologique des relations pédagogiques ; - de poursuivre les travaux relatifs aux développements d’outils de gestion pédagogique permettant d’intégrer les dispositifs du ministère de l’enseignement supérieur et de la DGEFP (Insersup, passeport de compétences, carte européenne étudiante, VAE). Le soutien à la démocratisation et à l’éducation artistique et culturelle (278,89 M€ en AE et 273,43 M€ en CP)
 
 La participation à la vie culturelle de l’ensemble de la population, quels que soient les territoires ou les situations de vie, est un objectif prioritaire du ministère, qui s’inscrit désormais dans une démarche de respect des droits culturels, dont il s’agit de favoriser l’exercice effectif. Cette politique se traduit notamment par un renforcement de l’Éducation artistique et culturelle (EAC) à destination de l’enfance et de la jeunesse, afin que 100 % des enfants en bénéficient sur tous leurs temps de vie. Dans le domaine de l’EAC, le ministère de la Culture renforce son soutien aux pratiques artistiques et culturelles dans leur diversité (musique, théâtre, danse, livre et lecture, arts visuels, architecture, patrimoine, médias et numérique etc.) dès le temps de la toute petite enfance, en lien avec les familles, puis en et hors temps scolaire. La présence artistique est intensifiée dans les établissements scolaires et les lieux d’accueil des enfants et des jeunes, notamment dans les quartiers prioritaires de la politique de la ville, dans les territoires ruraux et dans les territoires ultramarins, et une attention particulière est portée aux jeunes en situation spécifique (handicap, décrochage scolaire, protection judiciaire de la jeunesse, etc.). Le pass Culture contribue à garantir à chaque jeune un accès autonome aux pratiques artistiques et culturelles de son choix, en encourageant la diversité de ces dernières. Le ministère de la Culture réaffirme en 2026 la priorité qu’il accorde à l’éducation aux médias et à l’information (EMI) et plus largement au développement de l’esprit critique à tous les âges de la vie, en s’appuyant notamment sur le développement de la culture scientifique, technique et industrielle. Pour favoriser l’accès et la participation de tous les habitants à la vie culturelle, le ministère de la Culture soutient des initiatives d’envergure nationale favorisant les pratiques artistiques et culturelles, et leur essor en ruralité, à travers notamment le plan en faveur des fanfares et des orchestres d’harmonie qui s’est élargi en 2025 aux arts et traditions populaires.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 En ce qui concerne la place de la culture dans les dynamiques territoriales, le ministère poursuivra ses efforts en direction des habitants des territoires les plus éloignés de l’offre culturelle, notamment les quartiers prioritaires de la politique de la ville, les territoires ruraux et les territoires ultramarins. Cette politique volontariste passe par une coopération renforcée en interministériel, avec les collectivités territoriales, les réseaux associatifs et les acteurs artistiques et culturels et par la mobilisation de dispositifs (Fonds d’innovation territoriale, Fonds ultramarin de cohésion territoriale, soutien aux tiers-lieux, Micro-Folies par exemple.) En ce qui concerne les quartiers prioritaires de la politique de la ville (QPV), le ministère de la Culture est engagé durablement aux côtés du ministère l’Aménagement du territoire et de la Décentralisation (Ministère délégué à la Ville) et de l’Agence nationale de la cohésion des territoires dans son volet d’action en direction des QPV. Le ministère de la Culture est impliqué dans les QPV depuis de nombreuses années et son action passe par plusieurs canaux :
 
 -au niveau national, l’action du ministère à destination des QPV s’inscrit dans les engagements pris au sein du Comité interministériel des villes (CIV) du 6 juin 2025 au sein duquel il porte 4 mesures ; - au niveau local, les DRAC/DAC interviennent selon plusieurs modalités : contrats de ville, financement de projets, contractualisations, mobilisation des équipements et structures culturelles, notamment labellisées. En ce qui concerne les territoires ruraux, le ministère mobilise à la fois ses services déconcentrés et ses opérateurs. Les DRAC/DAC interviennent principalement dans le cadre de contractualisations avec les collectivités territoriales pour renforcer la présence artistique et culturelle dans les territoires ruraux tandis que les opérateurs nationaux et les structures labellisées déploient des actions- hors-les-murs au plus près des habitants. De plus, avec le Plan culture et ruralité, lancé en 2024, le ministère de la Culture renforce son action culturelle en milieu rural en ’accompagnant les acteurs culturels et les collectivités territoriales dans leurs projets, toutes disciplines confondues (cinéma, spectacle vivant, lecture publique, patrimoines, artothèques, radios …). Par ailleurs, le ministère de la Culture poursuit sa mobilisation dans le cadre du Plan France Ruralités, avec 4 mesures Culture dont le déploiement de 199 Micro-Folies en milieu rural. Il contribue également aux programmes « Petites villes de demain » et « Villages d’Avenir » pilotés par l’Agence nationale de la cohésion des territoires. La relation partenariale avec les collectivités territoriales et les associations et fédérations d’élus est également approfondie, notamment grâce au Conseil national des territoires pour la culture et de sa déclinaison locale, les Conseils locaux des territoires pour la culture qui offrent un cadre d’échange et de débat sur les enjeux et les orientations des politiques culturelles sur les territoires. Afin de soutenir les acteurs culturels et une offre accessible à tous pendant la période estivale, l’opération « Eté culturel » a été renouvelée pour une sixième édition consécutive en 2025, mobilisant une enveloppe budgétaire de 11,2 M€ de crédits dédiés dont 1,7 M€ pour l’Eté culturel dans les campings. Cette opération permet de soutenir une offre culturelle et artistique au plus près des habitants sur tout le territoire métropolitain et ultramarin en ciblant notamment les zones prioritaires (ruralité, politique de la ville) ainsi que les Français qui ne partent pas en vacances, en particulier les jeunes et les familles ainsi que les personnes isolées en institutions. Les collectivités territoriales et les associations de proximité sont parties prenantes de cette opération qui permet de renforcer une culture du partenariat dans les territoires. Cette opération est complémentaire des opérations Quartiers d’été et de
 
 <!-- p. 68 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 Vacances apprenantes.
 
 Dans le prolongement de ces actions, le ministère de la Culture et ses directions régionales (DRAC), en partenariat avec les collectivités territoriales, poursuivront les actions en faveur des territoires prioritaires et des publics empêchés notamment les personnes âgées en perte d’autonomie ou dépendantes, à domicile comme dans les EPHAD. Le partenariat avec le ministère de la Santé et de la cohésion sociale permettra de renforcer les pratiques artistiques et culturelles dans ce domaine. Les politiques orientées vers les personnes nécessitant un accompagnement particulier sont construites et pilotées en interministériel à travers des conventions et protocoles dédiés (Culture/Santé, médico-social, handicap, Culture/Justice, Culture/Politique de la ville, Culture/Agriculture) et s’appuient sur les établissements publics, les structures culturelles, le monde associatif, notamment les réseaux d’éducation populaire et les associations de solidarité. Ces politiques pilotées, au sein de l’administration centrale, par la direction générale de la démocratie culturelle, des enseignements et de la recherche, sont mises en œuvre, en région, par les DRAC (Directions régionales des affaires culturelles). En lien avec les services déconcentrés des autres ministères partenaires et avec les collectivités elles accompagnent la structuration de ces politiques sur leurs territoires et soutiennent des projets artistiques et culturels dans les établissements de soin du médico-social, de la justice, dans les quartiers politique de la ville et les zones rurales. Le ministère continuera également à soutenir le tourisme culturel comme vecteur de dynamisation et d’attractivité des territoires, grâce notamment au partenariat avec l’union nationale des associations de tourisme (UNAT), l’association tête de réseau du tourisme social et solidaire et à travers le label « Capitale française de la culture », visant à encourager, valoriser et soutenir les nombreuses collectivités qui font le choix de la culture pour dynamiser leur territoire. La convention de partenariat entre le ministère et le groupement d’intérêt économique Atout France, opérateur unique de l’Etat dans le secteur du tourisme, est renouvelée annuellement et comprend un important volet « promotion de l’offre culturelle des territoires » : patrimoines, création artistique, Eté culturel, Mondes nouveaux, Olympiade culturelle, etc. Le ministère a aussi contribué au plan de reconquête et de transformation du tourisme « Destination France » présenté en novembre 2021 par le Premier ministre. Enfin, un projet de renouvellement et d’actualisation de la convention interministérielle Culture-Tourisme est également en cours. Enfin, en matière de numérique, le ministère de la Culture élabore et met en œuvre une stratégie ministérielle orientée vers la diffusion et la valorisation des contenus culturels numériques, en vue d’accroître leur accessibilité au plus grand nombre. Le ministère s’attachera à resserrer les liens entre les acteurs culturels et ceux de l’écosystème de l’innovation numérique en soutenant la structuration du tissu économique culturel.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 # L’emploi et le développement de la langue française et du plurilinguisme (4,22 M€ en AE et en CP)
 
@@ -1613,7 +1548,6 @@ L'action du ministère est portée par la délégation générale à la langue f
 -Faire en sorte que l’État soit exemplaire dans l’emploi de la langue de la République en renforçant l'action interministérielle ; la publication depuis 2023 d’un rapport annuel au Parlement sur la langue française y contribue fortement. En 2025, la publication d’une étude sur la loi Toubon et l’accompagnement d’initiatives parlementaires pour assurer l’actualisation de cette dernière. L’effort de création terminologique dans les domaines scientifiques et techniques, pour exprimer en français tout nouveau concept, sera poursuivi.
 
 <!-- p. 70 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 -Mettre en œuvre une stratégie numérique ambitieuse au service du français et de la diversité linguistique, dans un contexte de fort développement de l’intelligence artificielle. Le traitement automatique des langues et la « découvrabilité » des contenus francophones en ligne sont au cœur de nos projets, concrétisés par la création d’un centre de référence des technologies des langues à Villers-Cotterêts. Après l’inauguration du centre au plan européen (consortium ALT-EDIC), le principal livrable attendu est le lancement de la composante francophone du centre (composante LANGU:IA). - Favoriser l’appropriation et la maîtrise de la langue française, en particulier par l'action culturelle, pour améliorer l’insertion dans la vie sociale, professionnelle et culturelle des publics fragiles, et lutter contre l’illettrisme. Le nouveau programme « Prenez la parole » à destination des jeunes en situation de fragilité linguistique sera mis en œuvre au printemps 2025. - Renforcer chez nos concitoyens le sentiment d’appartenance à la francophonie et nouer de nouvelles solidarités autour d’une langue partagée par 300 millions de locuteurs, dans le prolongement de l’ouverture de la Cité internationale de la langue française à Villers-Cotterêts, et dans la dynamique du Sommet de la Francophonie d’octobre 2024. Il s’agira plus particulièrement d’accompagner le développement de la cité dans ses politiques linguistiques et de veiller à une bonne articulation avec les priorités des autres ministères dans ce domaine.
 
@@ -1624,7 +1558,6 @@ L'action du ministère est portée par la délégation générale à la langue f
 Cette action vise, d’une part, à soutenir les actions de recherche spécifiques à la culture et, d’autre part, à promouvoir auprès du public le plus large la culture scientifique et technique, afin de conforter la position d’excellence que la France occupe en la matière dans l’espace européen et international.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 Au titre de la recherche, le ministère poursuivra en 2026 son soutien accordé aux politiques de recherche tant dans le domaine du patrimoine, de l’architecture, du livre, de l’archéologie et de la création que dans ses divers projets pluridisciplinaires.
 
@@ -1641,7 +1574,6 @@ En matière de culture scientifique et technique, le ministère de la Culture es
 Grâce à Universcience qui bénéficiera d’une subvention pour charges de service public de 104,1 M€ en AE et en CP en 2026, le programme 361 a pour ambition de poursuivre le rapprochement entre la recherche, les sciences et la société, d’assurer la mise en œuvre d’actions éducatives, de contribuer à susciter de nouvelles vocations pour les métiers scientifiques et techniques, de participer à la diffusion de la culture scientifique et technique aux niveaux national et international, en prenant part à des réseaux et en mettant en œuvre des partenariats avec les autres acteurs intervenant dans ce domaine.
 
 <!-- p. 72 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 Universcience continuera à mettre l’accent sur l’accroissement de son influence et de son rayonnement sur le territoire national et à l’international : meilleure visibilité de ses actions, en continuant à proposer et à promouvoir l’offre culturelle et scientifique française particulièrement diversifiée sur site, hors les murs et dématérialisée (expositions thématiques, activités de médiation et conférences, offre événementielle accrue, activités numériques), intensification de sa mise en réseau et du partage des informations.
 
@@ -1670,7 +1602,6 @@ En 2026, les crédits du programme 224 augmentent de 5,4 M€ en AE et 6,9 M€ 
 Le ministère est engagé dans la promotion de la diversité culturelle et linguistique, le soutien à la coopération, la valorisation de l’expertise des acteurs culturels français en Europe et dans le monde et l’appui à la mobilité artistique et professionnelle. Il soutient les actions d’apaisement des mémoires et d’ouverture sur le monde, faisant écho au contexte international.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 Il poursuit ses priorités de politique internationale, notamment son action en faveur de la projection internationale des opérateurs du ministère dans l’ensemble des champs culturels. Il a ainsi placé au cœur de ses priorités la valorisation de l’expertise des institutions culturelles françaises et l’accompagnement des projets structurants dans les pays prioritaires notamment au Moyen-Orient et en Asie. Outre la poursuite de projets d’envergure en Afrique, il déploie des projets dans d’autres zones géographiques avec des projets en Europe, en Asie, en Asie centrale, en Afrique du Nord et au Moyen Orient.
 
@@ -1687,7 +1618,6 @@ Il a rendu public en 2023 un « guide d’orientation et d’inspiration pour la
 A cette heure, l’ensemble des actions prévues dans le guide stratégique du ministère est engagé et plus de la moitié des cibles atteintes. Plusieurs projets structurants sont en cours : mesure des impacts carbone et stratégies de décarbonation par filière, formation initiale et continue des professionnels à la transition, déploiement des Services Publics Écoresponsables dans ses établissements et services à compétence nationale. Enfin, les grands outils transversaux de financement des transitions sont mobilisés tels que France 2030 avec les programmes « Alternatives Vertes », Fonds Vert, Fonds Vert de l’État et Ma Prime Rénov’.
 
 <!-- p. 74 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 # Égalité, diversité et prévention des discriminations
 
@@ -1704,7 +1634,6 @@ En matière de lutte contre les discriminations, le ministère a adopté, une fe
 -Diversifier les viviers de talents afin d’assurer l’émergence de professionnels et d’artistes aux profils variés
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 -Faire en sorte que l’État soit exemplaire en matière de diversité et de lutte contre les discriminations, notamment par l’inscription dans le cadre du dialogue social, de groupes de travail autour d’un plan d’action - Travailler à l’apaisement des mémoires et à l’écriture d’un récit commun - Réfléchir à la construction d’une meilleure représentation de la diversité de la société française dans les contenus et les programmes artistiques et culturels.
 
@@ -1721,7 +1650,6 @@ Depuis 2025, cette feuille de route est complétée par une stratégie d’actio
 Le ministère confirme la dynamique de modernisation numérique engagée tout en contribuant à l’effort global sur les finances publiques via l’internalisation des compétences numériques et la mutualisation des investissements. Il lance par ailleurs des actions de mise en conformité avec la directive NIS2 (sécurité des réseaux et des systèmes d’information) et initie une offre d’hébergement en nuage souverain pour l’ensemble des données.
 
 <!-- p. 76 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 Le ministère poursuit la simplification et la dématérialisation de l’intégralité des démarches de subvention traitées en directions régionales des affaires culturelles via la plateforme interministérielle Démarches Simplifiées qui facilite l’accès des usagers aux aides proposées par le ministère, modernise l’environnement de travail des agents, réduit la lourdeur d’instruction et permet d’absorber l’augmentation significative du volume des dossiers. Fin 2024, la quasi-intégralité des subventions peuvent désormais être demandées en ligne par les usagers.
 
@@ -1738,7 +1666,6 @@ La modernisation de la fonction achats se poursuit au regard de la feuille de ro
 -la poursuite des objectifs du PNAD visant 100 % des marchés avec au moins une considération environnementale et 30 % avec au moins une considération sociale pour 2025 ; - le soutien aux filières françaises et européennes ; - l’organisation de la fonction achats au sein du ministère par la professionnalisation des acheteurs en DRAC et SCN et l’identification de la fonction approvisionneurs en administration centrale ;
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 -le renforcement de l’encadrement des achats de prestations intellectuelles.
 
@@ -1768,7 +1695,6 @@ La vitalité, le pluralisme et le développement de la presse et des médias sou
 La presse écrite permet une appropriation active de l’information, une mise en perspective des événements, une confrontation des commentaires et des analyses et participe ainsi à la construction d’une véritable conscience culturelle et politique. C’est la raison pour laquelle l’État s’est attaché de longue date à soutenir ce secteur stratégique, avec pour objectif fondamental de garantir l’effectivité de la liberté de la presse. La politique publique en faveur de la presse écrite s’attache ainsi à soutenir le développement de sa diffusion, y compris à l’étranger, à conforter les conditions de son pluralisme et à favoriser sa modernisation et l’émergence de nouveaux titres, tout en accompagnant le secteur dans sa transition numérique et écologique.
 
 <!-- p. 78 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 La crise structurelle que subit le secteur de la presse, en particulier la presse quotidienne d’information politique et générale (IPG), appelle une continuité de l’action publique afin d’accompagner le secteur dans sa mutation technologique, tout en confortant le pluralisme des idées.
 
@@ -1779,7 +1705,6 @@ L’accès de nos concitoyens à une presse pluraliste sur l’ensemble du terri
 Cette réforme s’est traduite par la création d’une aide à l’exemplaire pour les titres de presse par abonnement postés ou portés (décret n°2023-132 du 24 février 2023), en lieu et place du système précédent reposant sur des tarifs postaux privilégiés pour la presse d’information politique générale (IPG) et une aide au portage. L’objectif est de parvenir à un juste équilibre entre le portage, qui est le mode de diffusion ayant vocation à être privilégié et développé dans les zones les plus densément peuplées, et le postage, qui demeure indispensable dans les zones peu denses. En LFI 2025, ce soutien a été doté à hauteur de 33,7 M€ pour l’aide à l’exemplaire pour les titres de presse portés et de 65,49 M€ pour l’aide à l’exemplaire pour les titres de presse postés. Afin de poursuivre la réforme engagée, ces deux aides sont respectivement dotées au PLF 2026 de 33,7 M€ et de 61,1 M€.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 Par ailleurs, l’État continue d’apporter son concours à la distribution au numéro des quotidiens d’information politique et générale (IPG) et de soutenir la restructuration industrielle indispensable à la pérennité du secteur. L’année 2024 a été l’occasion de dresser un bilan des actions entreprises pour garantir la continuité de la distribution de la presse sur l’ensemble du territoire mais aussi d’interroger son modèle économique et le partage des coûts entre les pouvoirs publics et les entreprises de presse. La mission confiée aux inspections générales des finances et des affaires culturelles a rendu son rapport, publié en avril 2024. Dans la continuité de ces travaux, une large concertation du secteur a été lancée le 22 avril 2024 par la ministre de la Culture.
 
@@ -1790,7 +1715,6 @@ Le Gouvernement a également mis en œuvre depuis 2017 un plan global et ambitie
 Le programme 180 comprend également les crédits consacrés par l’État à l’Agence France-Presse (AFP). Figurant parmi les trois grandes agences de presse mondiales, l’AFP représente à la fois un vecteur du rayonnement international de la France et un rempart contre la désinformation, son indépendance et son expertise reconnues apportant le gage d’une information certifiée et de qualité. Après un soutien renforcé pendant la crise sanitaire, l’État poursuit son effort au profit de l’agence. Les crédits à destination de l’AFP inscrits en LFI 2025 à hauteur de 143 M€ ont été majorés de 4,2 M€ en 2026 pour atteindre 147,2 M€, poursuivant ainsi la trajectoire du nouveau contrat d’objectifs et de moyens (COM) 2024-2028 signé entre l’État et l’AFP.
 
 <!-- p. 80 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 Outre l’existence de tarifs postaux spécifiques, les aides indirectes à la presse sont complétées par plusieurs dépenses fiscales. Les publications de presse sont assujetties au taux particulier (dit « super réduit ») de TVA de 2,1 % dans l’hexagone (1,05 % en Guadeloupe, en Martinique et à la Réunion). Ce dispositif fiscal a été étendu aux services de presse en ligne. 1 450 entreprises ont ainsi bénéficié du taux super réduit de TVA pour la presse en 2024 pour un montant total de 57 M€. Son coût a été évalué à 58 M€ pour 2025.
 
@@ -1803,7 +1727,6 @@ Le fonds de soutien aux médias d’information sociale et de proximité (FSMISP
 Les crédits du programme 180 « Presse et médias » apportent également un soutien à l’action des radios associatives locales par le biais du Fonds de soutien à l’expression radiophonique locale (FSER). Créé en 1982 comme un élément essentiel de la politique de libéralisation des ondes radiophoniques, ce fonds finance l’aide publique aux radios locales associatives accomplissant la mission de communication sociale de proximité que le législateur leur a confiée, tant dans l’hexagone qu’en outre-mer. L’objectif poursuivi par l’attribution de ces subventions est de contribuer à la pérennité d’un secteur radiophonique de proximité non concurrentiel qui participe au pluralisme, à l’équilibre du paysage radiophonique français et au maintien du lien social. En LFI 2025, la dotation de ce dispositif s’élève à 35,3 M€. Afin de contribuer à l’effort de réduction du déficit public, le PLF 2026 prévoit d’établir ce dispositif à 19,6 M€.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 Enfin, les crédits alloués à la radio franco-marocaine Médi1 par l’intermédiaire de la Compagnie internationale de radio et télévision (CIRT) pour assurer la couverture des coûts salariaux des journalistes français travaillant à Médi1 sont reconduits à l’identique en 2026, soit 1,7 M€.
 
@@ -1826,7 +1749,6 @@ Enfin, les crédits alloués à la radio franco-marocaine Médi1 par l’interm�
 Le programme 334 « Livre et industries culturelles » regroupe, au sein de la mission « Médias, livre et industries culturelles », les crédits spécifiquement alloués par l’État à sa politique en faveur du livre et des industries culturelles. S’agissant du livre et de la lecture, la politique de l’État consiste à favoriser le développement de la création littéraire et de la diffusion le plus large possible du livre et des pratiques de lecture, à travers l’action des différents acteurs concernés : auteurs, éditeurs, diffuseurs/distributeurs, libraires, collectivités territoriales, bibliothèques. Si la lecture publique est une compétence décentralisée, l’État accentue son effort d’accompagnement des collectivités territoriales dans le développement et la modernisation de leurs bibliothèques. Cet accompagnement se traduit dans les différentes aides portées par le programme 334 ou d’autres programmes budgétaires (principalement le programme 119 de la mission « Relations avec les collectivités territoriales », ou encore le programme 361 « Transmission des savoirs et démocratisation de la culture »), mais également par un travail d’expertise et de conseil, notamment au travers de l’exercice du contrôle scientifique et technique prévu par le Code du patrimoine ou des synthèses de l’activité des bibliothèques territoriales produites par le ministère de la Culture. Dans la continuité du plan Bibliothèques lancé lors du premier quinquennat, l’action du ministère s’est notamment concentrée sur la mesure 23 du plan Culture et ruralité visant à renforcer l’ingénierie culturelle et les ressources mutualisées apportées par les bibliothèques départementales aux médiathèques implantées en ruralité et dans les petites villes, grâce aux contrats départementaux lecture. A la fin 2024, 66 CDL étaient actifs, couvrant 68 départements ; l’objectif est d’avoir contractualisé avec l’ensemble des départements d’ici la fin 2026. L’État joue en outre un rôle moteur en matière d’expérimentation et d’innovation dans les pratiques de lecture. Cette politique passe soit par des opérations expérimentales sur les objectifs nationaux que constituent l’éducation artistique et culturelle ou l’éducation aux médias et à l’information, soit par un soutien aux associations qui développent des actions originales en direction de différents publics, en particulier les plus éloignés de la lecture (publics empêchés notamment). Un accent particulier est mis sur la lecture des jeunes, à commencer par les tout petits. Le ministère de la Culture a lancé plusieurs initiatives en ce sens en 2025 : l’opération « Ma première carte de bibliothèque » pour favoriser l’inscription en bibliothèque dès le plus jeune âge ; le Prix du livre pour les bébés ; les Etats généraux de la lecture pour la jeunesse, avec le ministère de l’éducation nationale, concertation nationale dont les conclusions sont attendues pour la fin 2025. L’État s’attache parallèlement à la valorisation des collections patrimoniales dont les personnes publiques sont propriétaires, qu’elles soient conservées au sein de la Bibliothèque nationale de France (BnF) ou bien dans des bibliothèques relevant de collectivités territoriales. L’État soutient ainsi l’enrichissement, le signalement et la numérisation de ces collections, notamment au travers de la politique de coopération de la BnF, dont Gallica et le catalogue collectif de France constituent les programmes les plus emblématiques. La politique publique en direction de l’économie du livre a pour finalité la promotion et le maintien de la diversité éditoriale. Elle s’appuie pour cela sur une approche dynamique de la propriété littéraire et artistique, sur une régulation économique spécifique au secteur et sur un ensemble d’interventions ciblées tendant à encourager la diversité des acteurs de la « chaîne du livre », notamment la librairie indépendante qui demeure le principal lieu de diffusion des titres à vente lente. De manière transversale, cette politique prend particulièrement en compte le défi du numérique, tant dans ses aspects patrimoniaux (dépôt légal numérique, œuvres libres de droits) que pour ce qui concerne la diffusion commerciale des livres, dans le respect du droit d’auteur (cf. directive sur le droit d’auteur dans le marché unique numérique adoptée le 17 avril 2019) et du principe fondamental de rémunération de la création. Ce défi numérique est également une opportunité pour le développement de l’accès à la lecture pour les personnes en situation de handicap, pour lequel le ministère de la Culture œuvre avec l’ensemble des acteurs de la chaîne du livre numérique, en lien avec le secrétariat d’État chargé des personnes handicapées. Dans le secteur des industries culturelles, l’intervention publique ne vise naturellement pas à se substituer aux acteurs privés, vecteurs naturels de la création et garants de son originalité, mais à assurer certains équilibres, notamment en termes de diversité et d’accès à l’offre, que les règles économiques du marché n’assurent pas à elles seules. La loi du 10 août 1981 sur le prix du livre – dont les principes ont été étendus à l’univers numérique par la loi n° 2011-590 du 26 mai 2011 relative au prix du livre numérique – ainsi que les crédits d’impôt en faveur de la production phonographique et de l’édition musicale sont en ce sens emblématiques de la politique du ministère de la Culture en faveur de la diversité de la création. Enfin, le contexte numérique conduit à faire évoluer les modalités de l’intervention publique, aussi bien en matière normative qu’en termes de maintien d’un équilibre économique propice à la diversité de la création. La politique publique en faveur de la filière musicale se déploie au travers de la consolidation des moyens du Centre national de la musique (CNM), créé au 1er janvier 2020 par la loi n° 2019-110 du 30 octobre 2019. Constitué à partir du Centre national de la Chanson, des Variétés et du Jazz (CNV), le CNM a atteint son plein régime de fonctionnement avec l’intégration le 1er novembre 2020 du FCM (fonds pour la création musicale), de l’IRMA (centre d’information et de ressources pour les musiques actuelles), du Burex (bureau export de la musique française) et du Calif (Club Action des Labels et des Disquaires Indépendants Français), dont il reprend les moyens et les missions. Afin de renforcer ses ressources pérennes lui permettant de soutenir la filière musicale, le CNM bénéficie depuis 2024 d’une taxe sur la location en France de phonogrammes musicaux et de vidéomusiques destinés à l'usage privé du public dans le cadre d'une mise à disposition à la demande sur les réseaux en ligne (dite « taxe streaming »), et dont le produit est affecté au CNM dans la limite d’un plafond fixé à 18 M€ en 2024 et 2025. Ce plafond sera rehaussé à hauteur de 21 M€ en 2026 (+ 3 M€) tandis que le plafond de la taxe billetterie, taxe également affectée au CNM, sera lui aussi rehaussé à hauteur de 58 M€ (+ 5 M€). Par ailleurs, en 2026, la subvention octroyée au CNM est en diminution de -7 M€, passant ainsi de 27 M€ à 20 M€. Enfin, le ministère se consacre au soutien à l’entrepreneuriat culturel, grâce à une mesure de 1,1 M€ en AE et en CP inscrite initialement en 2018 sur le programme 224, puis sur le programme 361 en 2021, et transférée à partir de 2024 sur le programme 334. Ces crédits sont destinés, notamment à travers un appel à projets dédié, à la formation et à l’insertion professionnelle des jeunes entrepreneurs culturels. Cette action se traduit également par l’organisation du forum Entreprendre dans la culture. Cette manifestation annuelle a pour but d’apporter des informations pratiques et concrètes aux entrepreneurs des filières culturelles, afin de les aider dans leur professionnalisation et la structuration de leur entreprise, mais aussi aux étudiants ou jeunes diplômés qui souhaitent entreprendre dans ces secteurs et aux institutionnels qui souhaitent transmettre une information fiable à leurs interlocuteurs. Sa 10ème édition s’est déroulée du 11 au 13 juin 2024, et se prolongera au travers de ses déclinaisons régionales et internationales. En 2026, afin de contribuer aux efforts de réduction des dépenses et du déficit publics, les crédits relatifs aux industries culturelles créatives s’établiront à 1,7 M€ (3,5 M€ en 2025). Plus largement, une démarche de structuration de la filière des industries culturelles et créatives (ICC) a été initiée avec le lancement des États généraux des ICC (EGICC) en novembre 2019 par les ministres de la Culture, de l’Europe et des Affaires étrangères, et de l’Économie, des Finances et de la Relance. Ils se sont prolongés en 2020 avec l’objectif d’identifier les enjeux transversaux à la filière afin d’achever sa transition numérique, de se saisir des opportunités offertes par les innovations technologiques et de répondre à ses défis communs. La vaste concertation conduite notamment au travers des Etats généraux des ICC a permis l’élaboration d’une « stratégie interministérielle pour l’innovation des industries culturelles et créatives », qui se décline autour de 5 axes et d’une trentaine de dispositifs. Cette stratégie a été validée en interministérielle le 8 mars 2021. D’une durée de 5 ans (2021-2025), elle est financée à hauteur de 400 M€ par le quatrième Plan d’Investissements d’Avenir et dorénavant intégrée dans le volet culture de France 2030. Celui-ci comporte également le dispositif de la Grande fabrique de l’image, dédié aux studios de production et aux formations aux métiers de l’image et du son, doté de 350 M€ et piloté par le CNC ainsi qu’un plan dédié aux applications culturelles des technologies immersives et du métavers doté de 150 M€. Ces dispositifs, dont les crédits sont gérés par le SGPI en lien avec des opérateurs spécifiquement missionnés (Caisse des Dépôts, Bpifrance, ADEME, ANR), sont dédiés au financement de projets d’innovation.
 
 <!-- p. 86 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 <!-- tableau id=p086-t099 pages=86 -->
 | Chapitre 5. Le ministère de l’Économie, des Finances et de la Souveraineté industrielle et numérique (en millions d'euros) 2026 (prévision PLF) | 2024 (crédits exécutés) › AE | 2024 (crédits exécutés) › CP | 2025 (crédits ouverts en LFI) › AE | 2025 (crédits ouverts en LFI) › CP | AE | CP |
@@ -1867,7 +1789,6 @@ Le programme 334 « Livre et industries culturelles » regroupe, au sein de la m
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 <!-- tableau id=p087-t140 pages=87 -->
 - **Titre** : 5.1. Le programme 134 – Développement des entreprises et régulation
@@ -1902,7 +1823,6 @@ La compensation suit une trajectoire dégressive visant à rejoindre la compensa
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 # Bien que le protocole d’accord soit entré en vigueur avec un an de décalage, le versement de la compensation au titre de l’année 2023 a bien été effectuée.
 
@@ -1927,7 +1847,6 @@ En 2024, la contribution du ministère chargé de l’économie à hauteur de 2,
 -Label Entreprise du patrimoine vivant (EPV) : marché public relatif à la gestion et la valorisation du label ; - Lancement d’un plan de soutien à l’export pour les métiers d’art opéré par Business France ; - Création d’un fonds de soutien aux métiers d’art par la Fondation du Patrimoine ; - Soutien aux Journées européennes des métiers d’art ; - Lancement d’une campagne de restauration du Mobilier national ; - Lancement d’une expérimentation d’instance régional de pilotage des politiques publiques en faveur des métiers d’art en région Grand-Est ; - Lancement d’un diagnostic, opéré par Entreprise & Découverte, sur les métiers d’art et leur mise en tourisme.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 En 2025, la contribution du ministère chargé de l’économie s’élève à 0,85 M€ principalement au titre du financement, du pilotage et de l’exécution du marché public relatif à la gestion et à la valorisation du label EPV (instruction des dossiers, prises en charge d’une partie de la redevance des TPE candidates, actions de communication).
 
@@ -1954,7 +1873,6 @@ En 2025, la contribution du ministère chargé de l’économie s’élève à 0
 Créée en 1982, l’ENSCI a le statut d’établissement public à caractère industriel et commercial placé sous la double tutelle des ministères chargés de l’industrie et de la culture. Le décret n° 2013-291 du 5 avril 2013 a précisé ses statuts et qualifié l’ENSCI d’établissement d’enseignement supérieur d’arts plastiques. L’école est principalement rattachée à l’action « Soutien à l’enseignement supérieur et l’insertion professionnelle » du programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture ». Elle est financée à titre secondaire par le programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » au travers de l’action 1 « Organismes de formation supérieure et de recherche ».
 
 <!-- p. 90 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 L’ENSCI délivre deux types de diplômes valant grade de master, formations délivrées en 3, 4 ou 5 ans suivant le niveau d’entrée.
 
@@ -1967,7 +1885,6 @@ L’ENSCI délivre deux types de diplômes valant grade de master, formations d�
 -12 étudiants en mastère spécialisé « Création et technologie contemporaine » - 24 étudiants en mastère spécialisé « Innovation by design » - 8 étudiants en mastère spécialisé « Nature inspired Design » (Biomimétisme et Design) Projets et partenariats en cours :
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 Dans le cadre de l’appel France 2030 - Compétences et métiers d’avenir (CMA) une démarche de réponse fédérative à l’échelle nationale a été déposée, visant un soutien à l’évolution des formations et à la création de formations et dispositifs nouveaux. Perspectives budgétaires : Les perspectives budgétaires de l’école sont les suivantes :
 
@@ -2001,7 +1918,6 @@ Dans le cadre de l’appel France 2030 - Compétences et métiers d’avenir (CM
 La sous-direction de l’immobilier et du cadre de vie du Secrétariat général a en charge le patrimoine artistique des ministères économiques et financiers. Elle gère ainsi plus de 2000 biens de statuts différents (propriété des ministères, dépôt des grandes institutions déposantes : Mobilier national, Centre national des arts plastiques, Manufacture de Sèvres, etc.) dans des domaines divers (mobilier, peinture, sculpture, tapis, tapisserie, vaisselle, horlogerie, luminaire, objets décoratifs, etc.).
 
 <!-- p. 92 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 Outre ses missions d’inventaire et de conservation, elle mène des opérations de restauration des œuvres, objets et mobiliers d'art notamment ceux déposés par les institutions en application des dispositions de l'art. 0113-19 du code du patrimoine et de la circulaire du 24 juin 1996 relative aux dépôts de meubles et œuvre d'art des collections nationales dans les administrations.
 
@@ -2016,7 +1932,6 @@ Dans le cadre du programme 218 « conduite et pilotage des politiques économiqu
 Le bureau Documentation et Archives (BDA) concourt à la politique documentaire et archivistique ministérielle et met en œuvre celle de l’administration centrale. Il organise l’accès, le partage, la diffusion et la pérennité de l’information et des connaissances au bénéfice des agents, des directions et services autonomes des ministères économiques et financiers ainsi qu’à destination des publics externes. Le BDA est composé de deux pôles métier, archives et documentation, avec un effectif de 70 agents (42 cadres A, 24 B et 4 C).
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 Le BDA gère les marchés documentaires en relation avec le bureau des marchés et la MMA : 21 marchés en cours, dont 7 renouvelés en 2023. Il structure une offre documentaire électronique mutualisée, et organise la fourniture de documents pour les agents d'administration centrale et des cabinets ministériels : 19,5% des crédits sont fléchés sur enveloppes documentaires du budget de fonctionnement des directions, le reste étant consacré à des marchés permettant de mutualiser les achats entre l’ensemble des directions du périmètre.
 
@@ -2031,12 +1946,10 @@ Axes de développements :
 \3. Préservation et valorisation du patrimoine culturel des ministères économiques et financiers :
 
 <!-- p. 94 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 -Conservation préventive des collections historiques des ministères économiques et financier : valorisation sur les portails nationaux (Gallica, INA) - Numérisation de collections et de fonds significatifs, notamment en partenariat avec la BnF pour un total de 58 261 pages en 2023, l’INA ou des associations, 3000 vues de la collection Dewamin et valorisation sur les portails des institutions partenaires
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 <!-- tableau id=p095-t144 pages=95 -->
 - **Titre** : Chapitre 6. Le ministère de l’Éducation nationale
@@ -2082,7 +1995,6 @@ Axes de développements :
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 <!-- tableau id=p096-t099 pages=96 -->
 |  |  |  |  |  |  |  |
@@ -2124,7 +2036,6 @@ Axes de développements :
 Contribution du programmes 139 pour le PLF 2026. Le programme « Enseignement privé du premier et du second degré » (139) regroupe les moyens accordés aux établissements privés sous contrat, qui couvrent la rémunération des enseignants et les dépenses de fonctionnement des classes sous contrat ; les établissements d’enseignement privés peuvent passer avec l’Etat, sous certaines conditions, en vertu des articles L 442-5 et L 442-12 du code de l’éducation, un contrat simple (premier degré et enseignement adapté) ou d’association (écoles, collèges et lycées). En contrepartie, ces établissements mettent en place les structures pédagogiques et les programmes d’enseignement existant dans l’enseignement public. De ce fait les établissements d’enseignement privés sous contrat participent du service public de l’éducation, tout en maintenant leur caractère propre À ce titre, l’enseignement artistique et culturel obligatoire est dispensé dans les établissements d’enseignement privés sous contrat selon les mêmes modalités que dans les établissements d’enseignement public.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 <!-- tableau id=p097-t302 pages=97 -->
 - **Titre** : 6.2. Le programme 140 – Enseignement scolaire public du premier degré
@@ -2158,7 +2069,6 @@ Contribution du programmes 139 pour le PLF 2026. Le programme « Enseignement pr
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 <!-- tableau id=p098-t099 pages=98 -->
 | Patrimoines |  |  |  |  |  |  |
@@ -2203,7 +2113,6 @@ Contribution du programmes 139 pour le PLF 2026. Le programme « Enseignement pr
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 <!-- tableau id=p099-t118 pages=99 -->
 - **Titre** : 6.5. Le programme 230 – Vie de l’élève
@@ -2241,7 +2150,6 @@ Le programme 230 « Vie de l’élève » regroupe l’ensemble des moyens affec
 A) Une éducation artistique et culturelle cadrée par les textes
 
 <!-- p. 100 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 Le code de l’éducation, dans son article L121-6, précise le périmètre de l’éducation artistique et culturelle (EAC). L’EAC est ainsi « principalement fondée sur les enseignements artistiques » qui portent sur l'histoire de l'art et sur la théorie et la pratique des disciplines artistiques : musique, arts plastiques et appliqués, architecture, théâtre, cinéma, arts du cirque, arts du spectacle ou encore danse. L’EAC comprend également « un parcours pour tous les élèves tout au long de leur scolarité » qui est « mis en œuvre localement » et peut faire appel à différents acteurs du monde culturel, notamment des associations soutenues par le ministère dans le cadre de conventions pluriannuelles d’objectifs ou de subventions annuelles.
 
@@ -2258,7 +2166,6 @@ L’EAC relève du domaine 1 du socle commun de connaissances, de compétences e
 Les ministères en charge de l'Éducation nationale et de la Culture travaillent conjointement pour renforcer l’EAC afin de garantir un égal accès des élèves à la culture. En 2021, ils ont défini une feuille de route commune intitulée « Réussir le 100 % éducation artistique et culturelle » avec pour objectif d’étendre à tous les élèves le bénéfice d’une éducation artistique et culturelle de qualité durant leur scolarité d’ici fin 2026. En 2025, un emploi de délégué interministériel à l’EAC a été créé pour développer ce caractère interministériel et les relations avec les collectivités territoriales.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 # II) Déclinaisons opérationnelles de l’EAC dans les écoles et établissements scolaires
 
@@ -2283,7 +2190,6 @@ L’EAC s’applique dans huit domaines :
 - Musique : le dispositif de développement du chant choral à l’école, mis en place en 2019, se poursuit et renforce les actions chorales sur le territoire (actions de formation, pratique et création de nombreuses chorales d’élèves et de chœurs d’enseignants). Des partenaires nationaux et associatifs tels que l’Orchestre à l’École, les Jeunesses Musicales de France, les concerts de poche, la SACEM, les centres de musique ruraux ou Radio France, participent à des projets scolaires et forment les enseignants à l’EAC ;
 
 <!-- p. 102 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 - Livre et lecture : le ministère a amplifié son action pour renforcer l’appétence des élèves pour le livre et la lecture:
 
@@ -2300,7 +2206,6 @@ lis » en plus des concours « Les Petits Champions de la Lecture » et « Si on
 - Spectacle vivant : il regroupe le théâtre, la danse, les arts du cirque et l’éloquence. Il bénéficie de nombreux dispositifs nationaux avec la Comédie française, le Centre national de la Danse, l’ANRAT et Artcena, et territoriaux avec des structures culturelles locales. De nombreuses opérations nationales sont organisées comme le Prix de l’Audace artistique et culturelle ou le dispositif Constellations avec le Centre national de la Danse, pour développer la danse en milieu scolaire à tous les niveaux scolaires.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 - L’éducation aux médias et à l’information (EMI), complémentaire de l’enseignement moral et civique (EMC), doit permettre à chaque jeune de décrypter les informations pour résister aux « infox » et pour lutter contre les discours de haine.
 
@@ -2325,7 +2230,6 @@ Pour rappel, le dispositif pass Culture prévoit deux parts :
 Les équipes pédagogiques peuvent s’appuyer sur la plateforme numérique ADAGE pour construire des projets d'EAC, consulter un annuaire géolocalisé des partenaires et intervenants référencés ou encore consulter les offres collectives du pass Culture, les réserver et les associer à des projets dans le second degré.
 
 <!-- p. 104 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 Pour assurer le déploiement du pass Culture dans des conditions optimales, chaque établissement scolaire a désigné un référent culture. Cette mission est ouverte à tous les professeurs, indépendamment de leur discipline. Elle est assortie d'une indemnité pour mission particulière (IMP), dont le taux peut varier selon la charge effective de travail.
 
@@ -2355,7 +2259,6 @@ En juillet 2025, 69 % des élèves éligibles à la part collective ont bénéfi
 # Le programme 163 « Jeunesse et vie associative » regroupe une partie des crédits alloués aux politiques en faveur de la jeunesse, de l’éducation populaire et du développement de la vie associative. Ces politiques font l’objet d’une mobilisation
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 interministérielle et revêtent également une dimension partenariale car elles sont construites en lien avec les collectivités territoriales et les acteurs associatifs.
 
@@ -2380,7 +2283,6 @@ Parmi les actions soutenues, pour la plupart dans le cadre de conventions pluria
 -l’association Confédération des centres musicaux ruraux (CMR) a bénéficié d’une aide de 42 000 € pour renforcer les pratiques amateurs des jeunes et diversifier l’offre d’enseignement musical de proximité, développer des actions éducatives en direction des jeunes éloignés (socialement et géographiquement) et promouvoir les usages culturels ;
 
 <!-- p. 106 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 -l’association A chœur joie a bénéficié d’une aide de 32 000 € visant le développement des chœurs, notamment étudiants, l’organisation du festival Choralies et l’assistance aux projets musicaux décentralisés ;
 
@@ -2407,7 +2309,6 @@ D’autres associations ont reçu des montants inférieurs à 15 000 € et ne s
 Les territoires fragilisés urbains ou ruraux continuent à faire l’objet d’une attention particulière dans le cadre de l’examen des projets associatifs, en mettant l’accent sur le soutien aux mouvements d’éducation populaire intervenant en direction des publics éloignés des dispositifs existants. Plusieurs projets participent au développement des cycles d’activités culturelles et artistiques en complémentarité avec le champ de l’éducation formelle. Ils permettent de renforcer la cohérence et la continuité éducatives dans les pratiques culturelles et scientifiques. Ils s’adressent aux jeunes, mais aussi à d’autres publics (personnes en grande pauvreté ou souffrant de handicap, etc.).
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 L’engagement des bénévoles est soutenu et valorisé sur l’ensemble du territoire. À ce titre, la formation est un outil indispensable pour appuyer les initiatives associatives et les engagements citoyens et contribuer au renouvellement des dirigeants. L'outil financier utilisé pour le soutien à la formation des bénévoles est le fonds de développement de la vie associative (FDVA). Ce fonds rassemble, sous la présidence du préfet et parfois conjointement avec le président du conseil régional, les diverses autorités administratives qui soutiennent les engagements citoyens et associatifs. 379 associations et fédérations relèvent du secteur culturel, soit 16,3 % des associations bénéficiaires. Le FDVA s’est par ailleurs vu confier, en 2017, la responsabilité d’attribuer aux associations sur les territoires une part (25 M€) des fonds anciennement versés au titre de la réserve parlementaire. Le FDVA doit permettre le financement global du fonctionnement d’une association ou la mise en œuvre de projets ou d’activités qu’elle a créées dans le cadre du développement de nouveaux services à la population. Les associations de tous les secteurs, peuvent en bénéficier. Dans ce cadre, plus de 5 778 associations du secteur culturel ont été soutenues ce qui représentent 27,5 % des soutiens du FDVA. Jeunesse et éducation populaire
 
@@ -2418,7 +2319,6 @@ Le lancement de la convention citoyenne sur le temps de l’enfant (prévue de j
 Cette ambition partagée est portée à tous les niveaux de l’action publique – départemental, régional, et national. Elle vise à garantir la continuité éducative dans les parcours des enfants et des jeunes, en assurant la complémentarité entre les temps scolaires, périscolaires et extrascolaires.
 
 <!-- p. 108 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 En matière de continuité éducative, sur le plan stratégique, le ministère chargé de la jeunesse a initié une politique publique de structuration administrative des services déconcentrés chargés de l’éducation nationale et de la jeunesse (création de référents départementaux et régionaux, relance des groupes d’appui départementaux-GAD, etc.) et de développement qualitatif des accueils collectifs de mineurs périscolaires (pendant les périodes scolarisées) et extrascolaires (pendant les vacances), tout en renforçant le niveau de sécurité attendu par les familles dans ces accueils.
 
@@ -2433,7 +2333,6 @@ Plus de 30 appels à projets ont été soutenus ces dernières années par le FE
 # Le développement du service civique
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 Le programme 163 soutient également le développement du service civique. Le service civique s’inscrit dans un objectif de développement des politiques de jeunesse favorisant l’insertion des jeunes à travers leur engagement, tout en leur permettant de développer des compétences dans un continuum éducatif.
 
@@ -2465,7 +2364,6 @@ En 2024, le service civique a mobilisé 149 878 jeunes. 9,2% des jeunes entrés 
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 Le musée national du sport (MNS), opérateur de l’État, conduit la politique culturelle portée par le programme 219 – Sport, du ministère des Sports, de la Jeunesse et de la Vie associative. À ce titre, il a pour mission :
 
@@ -2480,7 +2378,6 @@ Le musée national du sport (MNS), opérateur de l’État, conduit la politique
 - la contribution aux progrès de la connaissance et de la recherche sur le fait sportif actuel ainsi qu'à leur diffusion. Labellisé musée de France, le MNS est ainsi le centre de ressources majeur en France sur cette thématique. Le contrat d’objectifs et de performance (COP) et le projet scientifique et culturel (PSC) couvrent la période 2019-2024, ils ont été prorogés pour l’année 2025. La muséographie du MNS se positionne en tête de réseau dans la dynamique de l’héritage des Jeux olympiques et paralympiques de 2024. Les principaux objectifs du MNS sont d’accroître sa fréquentation et sa notoriété nationale et internationale, de valoriser ses collections et de développer le mécénat. L’année 2024 a été particulièrement marquée par l’extension du parcours permanent dans le cadre de la Grande cause nationale pour mettre en exergue les bienfaits du sport ainsi que par l’exposition temporaire « Les Elles des Jeux » retraçant la place des femmes dans l’histoire du sport. L’année 2025 est quant à elle une année de transition entre les 2 COP, projetant l’établissement vers les Jeux olympiques et paralympiques Alpes françaises 2030. La subvention pour charges de service public versée au MNS a représenté 3,2 M€ en 2024, ventilée de la façon suivante : 1,46 M€ de masse salariale et 1,69 M€ de fonctionnement.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 <!-- tableau id=p111-t142 pages=111 -->
 - **Titre** : Chapitre 8. Le ministère de l’Enseignement supérieur et de la Recherche
@@ -2530,7 +2427,6 @@ Le musée national du sport (MNS), opérateur de l’État, conduit la politique
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 <!-- tableau id=p112-t099 pages=112 -->
 | Transmission des savoirs et démocratisation de la culture |  |  |  |  |  |  |
@@ -2546,7 +2442,6 @@ Le musée national du sport (MNS), opérateur de l’État, conduit la politique
 Les crédits alloués sur l’action 5 du programme 150 portent notamment sur les subventions pour charges de service public, versées aux établissements d’enseignement supérieur. En 2025, hors masse salariale, ils comprennent 101,3 M€ attribués aux établissements d’enseignement supérieur pour le fonctionnement documentaire de plus de 140 structures documentaires. Ces crédits contribuent à la mise en œuvre d’une offre de ressources documentaires sur papier ou support électronique en lien avec la politique de formation et de recherche de l’établissement et, dans une logique de site, à l’amélioration des conditions d’accueil et des services aux usagers ainsi qu’à la valorisation du patrimoine documentaire au travers notamment de projets de numérisation. Les contrats pluriannuels sont l’occasion de préciser les priorités d’action dans le cadre de ces missions. 18 M€ sont consacrés annuellement par les universités à l’acquisition de la licence nationale ELSEVIER. Un nouvel accord a été conclu pour une période de 4 ans (2024-2027), sans évolution du prix de l’abonnement en 2024, et avec une hausse limitée à 1% par an pour 2025 2026 et 2027. Il ouvre pour l’ensemble des établissements à mission d’enseignement supérieur et de recherche, un service de consultation pour tous les articles publiés dans les revues Elsevier, un service de publication en accès ouvert immédiat sans frais pour les auteurs de correspondance des membres de l’accord et un service d’archivage. 10,3 M€ de crédits d’accompagnement sont alloués aux établissements et services de coopération ainsi qu’aux services inter-établissements et à la formation initiale et continue des personnels : Centre technique du livre de l’enseignement supérieur (CTLES), École nationale supérieure des sciences de l’information et des bibliothèques (ENSSIB), Bibliothèque universitaire des langues et civilisations (BULAC), Bibliothèque nationale et universitaire de Strasbourg (BNU), Agence bibliographique de l’enseignement supérieur (ABES). 5,6 M€ sont destinés à des dispositifs concertés de collecte, de conservation, de développement, de numérisation et de valorisation de collections d’excellence pour la recherche au travers du groupement d’intérêt scientifique CollEx-Persée, cadre national de coordination destiné à optimiser la visibilité, les usages et la préservation du patrimoine documentaire scientifique. 4,3 M€ sont attribués au GIS Collex-Persée, porté depuis juillet 2024 par le campus Condorcet avec 4 programmes transverses structurants (numérisation enrichie, archives scientifiques, cartographie et labellisation des collections, acquisitions de publications électroniques). Les opérations jusqu’ici déléguées à deux opérateurs (Agence bibliographique de l’enseignement supérieur et le Centre technique du livre de l’enseignement supérieur) font l’objet de subvention pour charges de services publics pour un montant de 0,7 M€. Le soutien à la plate-forme de diffusion Persée est maintenu à 0,6 M€. Pour le soutien de structures en charge de la formation pour la maitrise de l’information scientifique et la modernisation des pratiques professionnelles, c’est 1,2 M€ qui y sont consacrés. Cela comprend : Unités régionales de formation à l'information scientifique et technique (URFIST), qui offrent des formations à l’information scientifique à l’ensemble des usagers de l’ESR ; Centres régionaux de formation aux carrières des bibliothèques (CRFCB), qui participent à la formation tout au long de la vie des personnels des bibliothèques, tant universitaires que des collectivités territoriales. De plus, le ministère de l’Enseignement supérieur et de la Recherche (MESR) fait face à des obligations et engagements interministériels : 0,4 M€ pour le fonctionnement du Centre international d’enregistrement des publications en série (CIEPS) qui relève de l’Unesco, 1 M€ au titre de l’indemnisation du droit de prêt. Le plan « bibliothèques ouvertes+ » (2,1 M€ qui sont intégrés dans les 10,3 M€ de crédits d’accompagnement) a été mis en place en 2016 afin d’augmenter les plages d’ouverture des bibliothèques universitaires et d’améliorer la qualité des services à destination des étudiants. Un effort particulier a été réalisé pour développer l’ouverture en semaine de 19 heures à 22 heures, le samedi et le dimanche après-midi, ainsi que l’accès pendant les périodes de révision pour les examens, en incitant à la recherche de synergie entre établissements. Aujourd’hui 49 établissements sont soutenus dans l’élargissement de leurs horaires d’ouverture. Les bibliothèques universitaires de plus de 200 places ouvrent en moyenne 62h30 par semaine, et 36 bibliothèques universitaires françaises ouvrent désormais le dimanche sur tout ou partie de l’année universitaire, alors qu’elles n’étaient que 8 en 2015 (716 dimanches cumulés ouverts en 2022). L’ensemble des subventions des différentes vagues d’appels à projets ont été pérennisées en 2023. Selon les éléments disponibles, la fréquentation des bibliothèques a encore progressé de 11 % en 2024 avec 71 millions d’entrées. La fréquentation retrouve donc un niveau presque comparable aux 75 millions d’entrées de 2020 avant la crise sanitaire. Néanmoins les modes d’utilisation des bibliothèques continuent d’être marquée par cette crise qui a modifié durablement les habitudes de sociabilité étudiante et leurs modes de travail avec notamment une hybridation largement entrée dans les pratiques, induisant la coexistence d’usages distants avec les usages sur place Le ministère chargé de l’enseignement supérieur et de la recherche partage, avec le ministère de la Culture, la tutelle sur l’Institut national d’histoire de l’art (INHA). En 2025, 5,5 M€ de crédits de fonctionnement ont été versés par le MESR à l’INHA, afin de soutenir les activités de recherche et conforter la constitution de sa bibliothèque, référence en histoire de l’art et en archéologie. Le plan de soutien  mis en œuvre par le Gouvernement dans le cadre de la loi pour une République numérique de 2016 en lien avec l’objectif européen de « diffusion des articles scientifiques en accès ouvert d’ici 2020 », qui s’inscrit dans les réflexions et travaux menées par l’Observatoire de l’édition scientifique, créé et animé conjointement par le MESR et le ministère de la Culture, représente une aide à l’édition scientifique française afin de favoriser une transition vers sa diffusion en accès ouvert en accompagnant les éditeurs de revues et les agrégateurs vers un modèle de publication ouvert tout en préservant leur viabilité économique. Après un premier effort qui a porté sur 0,5 M€ de 2017 à 2021, le soutien du ministère chargé de l’enseignement supérieur et de la recherche a été porté à 0,6 M€ par an, à compter de 2022 et pour une durée de 5 ans, au bénéfice des trois acteurs suivants : OpenEdition, Cairn.info, et EDP Sciences. Le premier acteur est public et spécifique aux sciences humaines et sociales (SHS). Les deux suivants sont privés, l’un en Sciences humaines et sociales (SHS), l’autre en Sciences techniques et médicales (STM). Par ailleurs, l’ambition de l’Observatoire de l’édition scientifique est d’enrichir la connaissance sur l’édition scientifique et d’éclairer les orientations en matière de soutien et développement de l’édition scientifique française.
 
 <!-- p. 114 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 Musées scientifiques nationaux
 
@@ -2557,7 +2452,6 @@ Le ministère de l’enseignement supérieur et de la recherche exerce la tutell
 Le ministère de l’enseignement supérieur et de la recherche exerce la tutelle sur cinq musées dont trois financés sur le programme 150. L’action du ministère envers les musées s’inscrit notamment dans le cadre du dialogue entre la science, la recherche et la société.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 # Musée du Quai Branly-Jacques Chirac MQB-JC
 
@@ -2576,7 +2470,6 @@ Le musée prépare pour 2026 la célébration de ses vingt ans avec notamment un
 Le Muséum national d’Histoire naturelle est un établissement public à caractère scientifique, culturel et professionnel constitué sous la forme d’un grand établissement au sens de l'article L. 717-1 du code de l'éducation. Il est régi par certaines dispositions du livre VII du code de l’éducation et des textes pris pour son application et par le décret n°2001-916 du 3 octobre 2001 modifié relatif au Muséum national d'Histoire naturelle qui définit ses missions, ses tutelles et son organisation administrative.
 
 <!-- p. 116 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 En 2025, le Muséum ouvre deux expositions phares : wax (5 février au 7 septembre 2025) au musée de l’homme et Migrations, une odyssée humaine au jardin des plantes (2 avril au 30 novembre 2025). En région, le Muséum célèbre le 150e anniversaire du Jardin botanique Val Rahmeh de Menton, qui connaît une croissance régulière de fréquentation.
 
@@ -2589,7 +2482,6 @@ Enfin, en préambule de l’UNOC, le Muséum a présenté son nouveau navire de 
 Le musée des Arts et Métier est un service du Conservatoire nationale des Arts et Métiers, qui est un établissement public à caractère scientifique, culturel et professionnel constitué sous la forme d’un grand établissement au sens de l'article L.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 717-1 du code de l'éducation. Le musée participe à la diffusion de la culture et de l'information scientifique et technique à l'intention de tous les publics. Il assure également la conservation et l'enrichissement des collections dont il a la charge et contribue à l'histoire des sciences et des techniques.
 
@@ -2602,7 +2494,6 @@ Le musée initie un nouveau format d’expositions capsules insérées dans le p
 La commission des collections du MAM, réactivée depuis fin 2024, a étudié en 2025, douze dossiers d’acquisitions (1 107 objets). Le projet scientifique et culturel (PSC) a permis de redéfinir les axes d’acquisition. Ainsi, étant un musée généraliste dans le domaine de l’histoire des techniques, le MAM se concentre principalement sur les grands jalons technologiques et veille à combler certains pans lacunaires des collections. Université Bourgogne Europe-Office de Coopération et d’Information Muséale L’Office de coopération et d’information muséales (Ocim) est un service général de l’université de Bourgogne dont le ministère chargé de l’Enseignement supérieur et de la Recherche assure la cotutelle dans le cadre d’une convention cadre quadriennale entre les deux tutelles (2021-2025).L’Ocim contribue au dialogue entre science et société en tant que centre de ressources déployant des activités d’observation, de formation, d’édition et de veille. Pour mener l’ensemble de ces activités, l’OCIM reçoit une subvention annuelle de 0,5 M€ sur l’action 13 du programme 150.
 
 <!-- p. 118 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 # Actions spécifiques
 
@@ -2633,7 +2524,6 @@ Parmi l’ensemble des actions menées, le programme 172 contribue notamment au 
 Ces contributions du programme 172 sont regroupées au sein de la politique publique « science avec et pour la société » que le ministère de l’Enseignement supérieur et de la Recherche (MESR) a redynamisé avec l’adoption de la loi n°2020-1674 du 24 décembre 2020 de programmation de la recherche pour les années 2021 à 2030. La culture scientifique et le développement des interfaces et du renouvellement des liens entre les espaces académiques, scientifiques et publics sont considérés comme une impérieuse nécessité par le MESR.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 C’est ainsi que le MESR exerce la cotutelle de plusieurs musées de France avec le ministère de la Culture. Il interagit avec de nombreux acteurs de type associatif dont plusieurs sont également soutenus par le ministère de la Culture. Enfin, le MESR participe à des événements de culture scientifique dans lesquels le ministère de la Culture est impliqué, telle que la Fête de la science ou la Nuit européenne des chercheurs, voire pilote la Nuit des musées et les Journées du patrimoine.
 
@@ -2650,7 +2540,6 @@ Grace aux financements du programme 172, l’EPPPD développe une politique de r
 - la diffusion et la valorisation de la recherche, notamment à travers les expositions, les publications, les événements et les productions audiovisuelles, en cohérence avec le dialogue entre sciences, recherche et société. Le personnel scientifique de l’EPPPD collabore avec des universitaires pour mener ses travaux de recherche. Il s’appuie également sur l’accueil de chercheurs en résidence : le musée a accueilli, depuis 2022, quatre enseignantes-chercheuses en résidence dans le cadre du dispositif lancé par le ministère chargé de l’enseignement supérieur et de la recherche et une chercheuse en postdoctorat (co-financement avec l’Université Paris Lumière).
 
 <!-- p. 120 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 Leurs travaux abordent les questions migratoires et muséales au travers de disciplines et de thématiques variées (les migrations étudiantes, la sociologie des donateurs, les représentations cinématographiques des femmes en migration). Ces travaux se nourrissent de l’étude des collections du musée et contribuent aussi à les enrichir. Ils donnent lieu, dans certains cas, au dépôt de candidatures en réponse à des appels à projets.
 
@@ -2667,7 +2556,6 @@ Depuis 2020, 198 projets associatifs ont été soutenus à travers un appel à p
 La sélection des projets prend en compte les demandes de subventions au ministère chargé de l’enseignement supérieur et de la recherche ainsi qu’au ministère de la Culture, un certain nombre d’acteurs étant soutenus par les deux ministères. Parmi ces acteurs, on peut citer notamment le congrès annuel de l'Association des musées et centres pour le développement de la culture scientifique, technique et industrielle (AMCSTI) qui regroupe un grand nombre d’acteurs en réseau et favorise l’échange de bonnes pratiques et la réflexion sur les enjeux de la CSTI. En 5 ans, le budget cumulé pour les associations est de 3,4 M€, dont 750 000 euros en 2025.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 # La Fête de la science, 1 million de visiteurs
 
@@ -2684,7 +2572,6 @@ En 2025, l’événement Biblis en folie, opération du ministère de la Culture
 La collaboration entre le ministère chargé de l’enseignement supérieur et de la recherche et le ministère de la Culture a franchi une nouvelle étape suite à la mise en place du pass Culture. En effet, il permet de financer les visites dans les musées et les CSTI via la part collective pour les établissements scolaires, une incitation forte qui cible les jeunes, pour les imprégner de culture scientifique. Depuis 2023, les deux ministères ont approfondi cette collaboration en incluant, dans l’offre du pass Culture, les événements de la Fête de la science.
 
 <!-- p. 122 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 <!-- tableau id=p122-t138 pages=122 -->
 - **Titre** : Chapitre 9. Le ministère de l’Europe et des Affaires étrangères
@@ -2731,7 +2618,6 @@ La collaboration entre le ministère chargé de l’enseignement supérieur et d
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 <!-- tableau id=p123-t139 pages=123 -->
 - **Titre** : 9.1. Le programme 105 – Action de la France en Europe et dans le monde
@@ -2765,7 +2651,6 @@ organisations suivant 3 axes principaux :
 (OMP) des actions 2 et 4 de ce programme (553,2M€).
 
 <!-- p. 124 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 <!-- tableau id=p124-t130 pages=124 -->
 - **Titre** : Détail des contributions internationales dans le domaine culturel :
@@ -2793,12 +2678,10 @@ Les projets financés varient d’une année sur l’autre en fonction des deman
 Ainsi 7 projets subventionnés par le programme 105 en 2023 ne l’étaient plus en 2024, année marquée par la subvention de 6 nouveaux projets. Parmi ceux-ci, on peut mentionner la tournée Europavox 2025, qui se déroule dans sept territoires interrégionaux autour de rencontres avec des artistes européens pour des ateliers participatifs sur la culture européenne. Y sont également prévus des spectacles gratuits pour favoriser l'inclusion sociale et la création de contenus originaux pour valoriser l'expérience des jeunes participants et les initiatives locales.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 A ce stade de l’année 2025, 633 820€ ont été alloués à 15 projets culturels lors des deux premiers comités de subventions du P105 qui se sont tenus en avril et juin. Un troisième et dernier comité devrait avoir lieu dans le courant du dernier trimestre de l’année afin de décider de l’allocation d’éventuelles nouvelles subventions.
 
 <!-- p. 126 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 <!-- tableau id=p126-t132 pages=126 -->
 - **Titre** : Détail des subventions dans le domaine culturel
@@ -2838,7 +2721,6 @@ A ce stade de l’année 2025, 633 820€ ont été alloués à 15 projets cultu
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 <!-- tableau id=p127-t099 pages=127 -->
 |  |  |  |
@@ -2879,7 +2761,6 @@ Au sein de la mission « Action extérieure de l’État », le programme 185 re
 Le programme 185 finance également l’enseignement français à l’étranger et s’appuie sur une grande variété d’instruments visant à promouvoir les positions économiques et culturelles de la France.
 
 <!-- p. 128 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 La feuille de route ministérielle « Diplomatie d’influence » présentée en décembre 2021 par le ministre Jean-Yves Le Drian a d’ailleurs fourni un cadre d’action visant à consolider et développer l’influence de la France dans le monde. Elle décline les priorités du Président de la République en matière de rayonnement et d’attractivité dans un contexte de forte compétition internationale.
 
@@ -2898,7 +2779,6 @@ La politique de diplomatie culturelle et d’influence s’appuie sur un réseau
 L’Institut français est l’opérateur pivot de la politique culturelle extérieure de la France. Placé sous la double tutelle du ministère de l’Europe et des Affaires étrangères et du ministère de la Culture, il est chargé de la promotion et de l’accompagnement à l’étranger de la culture française ainsi que du développement des échanges avec les cultures européennes, francophones et étrangères. Il soutient la création, le développement et la diffusion des expressions artistiques du Sud et la circulation des écrits, des œuvres et des auteurs francophones. Il participe à la diffusion de la culture littéraire, du patrimoine cinématographique et audiovisuel. Enfin, il assure la promotion et l’accompagnement à l’étranger des idées et des savoirs français, des industries culturelles et créatives (ICC) françaises et de la langue française et de son enseignement. Il constitue ainsi un outil d’influence et de coopération ainsi qu’un pôle d’expertise et de conseil à l’attention des postes diplomatiques et des professionnels. La subvention pour charge de service public (SCSP) de l’opérateur en 2025 s’établit à 25 568 722€. Le document d’orientation stratégique de l’opérateur est le contrat d’objectif et performance (COP) ; pour la période 2025-2027. Le document confie quatre missions à l’opérateur :
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 (i) Soutenir et animer l’action du réseau de coopération et d’action culturelle français à l’étranger ; (ii) Accompagner les créateurs et les industries culturelles et créatives françaises dans leur développement à l’international ; (iii) Renforcer le dialogue entre les cultures, les langues et les sociétés ; (iv) Renforcer son pilotage interne pour le rendre plus agile, performant et responsable. L’Institut français travaille en synergie et dans une logique de complémentarité avec l’ensemble des acteurs culturels, opérateurs, partenaires français et francophones qui contribuent à la promotion à l’international de notre culture et de notre langue. Une attention particulière est portée au réseau des Alliances Françaises dans le cadre du rapprochement entre la Fondation des Alliances Françaises (FAF) et l’Institut français. La convention triennale MEAE / FAF / IF a ainsi été renouvelée le 19 juillet 2023.
 
@@ -2911,7 +2791,6 @@ Un plan d’action pour les ICC à l’international a été adopté le 11 avril
 Depuis 2022, une enveloppe spécifique est dédiée à soutenir les actions de notre réseau culturel en faveur des ICC, via l’appel à projet PICC (« Programme Industries
 
 <!-- p. 130 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 Culturelles et Créatives ») confié à l’Institut français : elle est en augmentation passant de 1,4 M€ en 2023 à un montant exceptionnel de 2,7 M€ en 2024 (réajusté à 2,5 M€ en 2025). Le PICC, qui permet d’accompagner une centaine de projets pour le soutien à l’export des ICC françaises, répond aux objectifs suivants :
 
@@ -2934,7 +2813,6 @@ Institut français, Business France ou encore l’Agence Française de Développ
 La plupart des filières professionnelles des ICC françaises sont organisées collectivement pour améliorer leur position à l’export. Soutenus de façon directe par le ministère de l’Europe et des Affaires étrangères , le Centre National de la Musique (intégrant l’ex Bureau Export de la musique française), Unifrance (pour le cinéma et intégrant TV France International pour l’audiovisuel), France Livre (ex
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 BIEF - Bureau international de l’édition française), HACNUM le réseau national des arts hybrides et cultures numériques et l’association des Architectes français à l’export (AFEX) collaborent avec le réseau de coopération et d’action culturelle pour mieux valoriser les productions françaises à l’étranger. Dans les postes, en lien avec ces différents organismes à l’export, les attachés spécialisés en charge de l’audiovisuel du livre et de la musique, accompagnent les professionnels français en leur offrant un accès facilité aux marchés étrangers. Ils effectuent également un travail d’analyse et d’alerte sur les opportunités qu’offrent les marchés internationaux aux entreprises françaises et assurent le bon positionnement de l’expertise française sur la scène mondiale.
 
@@ -2947,7 +2825,6 @@ Le réseau de coopération et d’action culturelle à l’étranger se mobilise
 La tenue, en France en octobre 2024 du XIXème Sommet de la Francophonie a permis des avancées significatives, avec un accent fort porté sur la promotion du français comme langue favorisant l’insertion professionnelle de la jeunesse et son usage au sein des institutions européennes et des instances multilatérales. Engagement phare du Sommet, la création intitulé « Collège international de Villers-Cotterêts, est un nouveau dispositif porté conjointement par le ministère français de l’Europe et des
 
 <!-- p. 132 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 Affaires étrangères, par l’Organisation internationale de la Francophonie, avec le concours et les actions de l’Agence universitaire de la Francophonie, de la Cité internationale de la langue française et de France Education international.  Ce programme déployé en trois filières a pour objectif de servir à la production d’outils innovants au service de l’éducation plurilingue, à la formation des cadres éducatifs de la francophonie et au soutien à la formation des interprètes et des traducteurs littéraires. Des résidences à destination des enseignants chercheurs francophones exerçant dans des contextes multilingues ont été créées : les 20 premiers lauréats seront accueillis en septembre 2025 à la Cité internationale de Villers-Cotterêts.
 
@@ -2956,7 +2833,6 @@ La dynamique impulsée par le plan de développement de l’enseignement frança
 Dans le prolongement des arbitrages rendus par le Conseil d’orientation interministériel l’issue des consultations conduites en 2023, une nouvelle stratégie géographique a été adoptée : 11 pays ont ainsi été identifiés pour leur potentiel de croissance : l’Arabie Saoudite, le Brésil, la Côte d’Ivoire, l’Egypte, les Emirats Arabes Unis, les Etats-Unis, l’Inde, le Mexique, le Nigeria, la République Démocratique du
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 Congo et le Sénégal. Des études ont été menées par des cabinets spécialisés dans chacun de ces pays afin d’en analyser l’écosystème sociologique et de cibler les zones où il pourrait y avoir une demande favorable à l’ouverture d’une section française ou d’un établissement d’enseignement français. Enfin, un travail conjoint a été conduit avec le MENESR, l’AEFE et le MEAE pour proposer une formation diplômante aux enseignants au sein des seize Instituts Régionaux de Formation et d’ouvrir ceux-ci aux personnels des établissements labellisés FrancEducation.
 
@@ -2982,7 +2858,6 @@ L’Agence pour l’enseignement français à l’étranger (AEFE), établisseme
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 # Canal France International
 
@@ -2999,7 +2874,6 @@ En 2024, CFI a mené 39 projets à destination des professionnels des médias da
 ses partenaires financiers.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 CFI a poursuivi ses efforts de modernisation et de rationalisation de son organisation amorcée fin 20231.
 
@@ -3018,7 +2892,6 @@ France Médias Monde (FMM) est une société nationale de programme composée de
 [^1]: 1 Une évolution de l’organisation interne a été définie avec : un renforcement du management au sein des directions géographiques (grâce à la création de postes de managers intermédiaires) ; le secrétariat général (ex-DAFR) a évolué vers un rôle de soutien et de conseil plutôt que de gestion directe de la partie administrative et financière des projets, grâce notamment à la création d’un pôle audit et contrôle interne.
 
 <!-- p. 136 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 - Un hub régional de production de contenus en langue arabe basé à Beyrouth pour alimenter les plateformes et réseaux sociaux de France 24 et MCD, qui permet de développer une offre de proximité sur l’actualité du Proche et du Moyen-Orient et des contenus sur la vérification des faits (fact-checking) dont la nécessité s’est accrue dans le contexte des tensions au Proche-Orient ;
 
@@ -3037,7 +2910,6 @@ Les projets FEF portés par les services de coopération des ambassades ou l’a
 - FEF-Rapide (FEF-R) : projets d’1 an jusqu’à 100.000 €
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 - FEF+ : projets de 2 ans jusqu’à 2 M€
 
@@ -3060,7 +2932,6 @@ Au total, sur la thématique culture, 120 projets ont bénéficié de crédits F
 - 43 projets dans le domaine Livre et Industries Culturelles et Créatives soit 24 479 835€ de crédits exécutés tels que CultureLab - Appui à la structuration des ICC (Industries Culturelles et Créatives) dans la zone Nord du Sénégal ou la réouverture d’une salle de cinéma dans le camp de réfugiés syriens de Zaatari, Jordanie ;
 
 <!-- p. 138 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 - 10 projets Audiovisuel soit un total de 2 979 655€ de crédits exécutés, notamment « le Français par la radio » en RDC. b. Campagne 2025
 
@@ -3085,7 +2956,6 @@ Pour l’année 2026, les récurrences des projets validés en 2025 sont à pré
 Les nouveaux projets seront validés au prochain comité de novembre 2025 pour une délégation en 2026, ainsi que ceux validés lors des comités prévus en 2026 (février et mai) émargeront sur le budget des FEF de 2026 également.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 # IFPIM
 
@@ -3094,7 +2964,6 @@ Lancé à l’occasion du Forum de Paris en novembre 2022, le Fonds internationa
 L’IFPIM devrait organiser en octobre 2025 une conférence de reconstitution couplée à un évènement de haut-niveau pendant le Forum de Paris pour la Paix (29-30 octobre 2025). Dans ce contexte, le renouvellement de notre contribution financière pour la période 2026-2028, qui fait actuellement l’objet de discussions, serait un signe fort de l’intérêt porté par la France à la question de la résilience des médias indépendants. Elle permettrait d’entrainer d’autres contributions de la part de pays partenaires (Espagne, Qatar, Royaume-Uni etc.) et de conforter l’idée que la France fait de l’intégrité de l’information une priorité.
 
 <!-- p. 140 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 <!-- tableau id=p140-t140 pages=140 -->
 - **Titre** : Chapitre 10. Le ministère de l’Intérieur
@@ -3138,7 +3007,6 @@ L’IFPIM devrait organiser en octobre 2025 une conférence de reconstitution co
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 Le programme 354 regroupe les moyens du réseau des préfectures et des sous-préfectures (en dehors de la Préfecture de police de Paris), des SGAR, des directions régionales et directions départementales interministérielles en métropole et en Outre-mer, de la Préfecture de police pour le département des Bouches du Rhône, les dépenses de fonctionnement courant des états-majors interministériels de zone ainsi que les cabinets des préfets délégués à la défense et à la sécurité qui se situent, sauf exception, dans les locaux des préfectures, ainsi que les crédits d’investissement dans les préfectures, sous-préfectures et hauts commissariats. Les efforts financiers dans le domaine culturel, notamment sur les patrimoines immobiliers au titre du programme 354, concernent les crédits destinés à la restauration et la remise aux normes d’édifices classés ou inscrits au titre des monuments historiques au sein des préfectures et des sous-préfectures en métropole et en Outre-Mer.
 
@@ -3155,7 +3023,6 @@ Quelques nouvelles opérations ont été intégrées à la programmation en 2025
 -Le remplacement des baies vitrées et des menuiseries de la galerie romane de la préfecture d’Auxerre, montant global de 388 k€ ;
 
 <!-- p. 142 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 -La rénovation et mise aux normes des appartements du préfet de région Corse (Palais Lantivy), montant global de 220 k€ ; - La révision complète de la toiture d’un des bâtiments de la préfecture de
 
@@ -3194,7 +3061,6 @@ Ainsi, l’exécution 2024 s’établit à 5,78 M€ en AE et à 6,51 M€ en CP
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 <!-- tableau id=p143-t140 pages=143 -->
 - **Titre** : 11.1. Le programme 182 – Protection judiciaire de la jeunesse
@@ -3227,7 +3093,6 @@ La DPJJ dispose, au 1er juin 2025 de 601 établissements, services et lieux de v
 Le partenariat qui lie les ministères de la Justice et de la Culture se fonde sur le protocole du 14 mars 2022. En intégrant l’héritage des précédents, le nouveau protocole vise notamment :
 
 <!-- p. 144 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 - Le renforcement des liens dedans/dehors, compris comme liens et passerelles entre offre culturelle extérieure et offre culturelle à l’intérieur des établissements pénitentiaires ou des structures de la PJJ. Cela se traduit par la volonté que les offres culturelles des territoires se déclinent plus naturellement à l’intérieur des établissements du ministère de la Justice qui pourraient, idéalement, constituer également des lieux de programmation culturelle ;
 
@@ -3242,7 +3107,6 @@ Le partenariat qui lie les ministères de la Justice et de la Culture se fonde s
 Tel que souligné par le protocole Culture/Justice, l’accès à la culture constitue « un levier majeur d’inclusion sociale » et est une « composante des politiques d’insertion et de réinsertion ». Face aux échecs souvent répétés des mineurs dans les dispositifs scolaires ou d’insertion habituels, elle permet d’ouvrir le champ des possibles par des biais alternatifs faisant appel à la créativité. Elle permet également de travailler sur les compétences psycho-sociales comme de revisiter les savoirs de base de façon ludique et créative, selon la « pédagogie du détour » employée par les professionnels de la PJJ pour motiver, canaliser, intéresser ces jeunes. Pour soutenir les projets culturels développés par les structures de prise en charge, plusieurs conventions de partenariats sont signées tant au national qu’au local avec différents partenaires (associations, collectivités, établissements culturels, etc.).
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 Des manifestations culturelles nationales pilotées par les directions interrégionales offrent un cadre de valorisation aux projets éducatifs mis en œuvre en amont dans les structures. La DPJJ développe à cet effet des partenariats avec des professionnels du champ culturel et accorde des subventions pour des actions à caractère national. Peuvent être cités à titre d’exemple :
 
@@ -3253,7 +3117,6 @@ Des manifestations culturelles nationales pilotées par les directions interrég
 - L’opération « Des cinés, la vie ! », créée en 2006 en partenariat avec le ministère de la Culture et le Centre national de la cinématographie, vise à sensibiliser à l’image les adolescents pris en charge par la PJJ. Chaque année, 12 courts métrages sont sélectionnés sur un thème donné. Cette action permet l’échange, la discussion argumentée, le débat autour de thèmes de société et de cinéma. Une journée de remise du prix organisée chaque année à la Cinémathèque permet aux jeunes de découvrir ce lieu culturel, de participer à des ateliers autour des images et du cinéma et de rencontrer des professionnels du cinéma. En amont de cette journée, un « parcours d’images » proposé aux jeunes sur le territoire de l’Île-de-France permet une découverte de lieux, de métiers et d’activités diverses autour de la thématique des images et du cinéma.
 
 <!-- p. 146 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 Depuis 2012, la DPJJ renouvelle de façon régulière son partenariat avec les centres d'entraînement aux méthodes d'éducation active (CEMEA). L’objet de cette convention est la promotion de la médiation culturelle, vecteur d’insertion, auprès des professionnels et au travers de la formation. Elle permet par ailleurs de mettre en place un accompagnement culturel des mineurs dans le cadre de manifestations culturelles locales et nationales (Festival d’Avignon, Printemps de Bourges, Festival d’Aurillac, Trans-musicales, etc.). Les CEMEA organisent chaque année à Évreux le « Festival national du film d’éducation », destiné aux professionnels de l’éducation et du champ social, sur lequel l'École nationale de protection judiciaire de la jeunesse (ENPJJ) s’est régulièrement appuyée comme support de formation. Les professionnels de la PJJ s’appuient également sur les projets nationaux organisés par le ministère de la Culture pour structurer la prise en charge éducative des jeunes (la semaine de la langue française, le Concours « dis-moi dix mots », le Printemps des poètes, la Fête de la musique, les Journées du patrimoine, la « Nuit de la lecture » etc.). L’action culturelle développée dans les structures fait appel à des artistes professionnels et collabore avec les pôles culturels régionaux : les directions régionales des affaires culturelles (DRAC) dans le cadre du protocole Culture-Justice, les maisons de la poésie, les théâtres, les musées, les centres de culture scientifique et les associations culturelles. À titre d’illustrations, plusieurs projets ont été initiés dans le cadre de la politique culturelle de la DPJJ au cours de l’année 2025 :
 
@@ -3262,7 +3125,6 @@ Depuis 2012, la DPJJ renouvelle de façon régulière son partenariat avec les c
 - Partenariat en cours de finalisation avec l’Union des associations de chantiers de sauvegarde et d'animation pour la réhabilitation et l'entretien des monuments et du patrimoine artistique (REMPART). Les actions proposées au bénéfice des jeunes pris en charge par la PJJ sont la participation à des d’ateliers collectifs de sensibilisation, des journées de découverte de métiers d’art et du patrimoine, des chantiers bénévoles et des stages techniques. Des outils ludiques et informatifs de découverte des métiers sont également mis à disposition en libre accès sur internet. Ces nouveaux projets se déploient en complémentarité avec d’autres actions désormais pérennes :
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 - Partenariat avec la DAP, le ministère de la Culture et la fédération interrégionale du livre et de la lecture (FILL) : cette fédération anime un réseau national composé de structures régionales pour le livre, de collectivités territoriales, d’institutions nationales et d’associations, et œuvre au quotidien pour accompagner les professionnels du livre, de la lecture et de la documentation. La FILL accompagne la DAP et la DPJJ dans le développement de la lecture au sein des structures du ministère de la Justice. Ces travaux s’appuient notamment sur un rapport d’enquête intitulé « Les livres et la lecture dans les services et établissements de la PJJ »2. Le projet a permis la création et la mise en ligne d’un site Lecture-justice en 2024, plateforme numérique de ressources dédiées au livre et à la lecture au sein des services et établissements du ministère de la justice. Le site est conçu comme un outil à destination de l’encadrement de la PJJ en vue d’investir les instances de politiques publiques et de développer les partenariats utiles.
 
@@ -3277,7 +3139,6 @@ Depuis 2012, la DPJJ renouvelle de façon régulière son partenariat avec les c
 [^2]: 2 Les livres et la lecture dans les services et établissements de la PJJ, enquête conduite avec la collaboration de T. Legon et L. Graser, octobre 2022
 
 <!-- p. 148 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 - Partenariat avec le ministère de la Culture et l’association « les déclencheurs » : création d’un outil pédagogique autour de l’éducation aux médias et à l’information, pour les professionnels de la PJJ. La conception de l’outil a été réalisée en associant des jeunes et des professionnels. L’ENPJJ a organisé des cycles de formation afin d’accompagner progressivement l’essaimage de l’outil. Dans le cadre des manifestations nationales de la PJJ, l’outil est également utilisé soit par les éducateurs en formation soit par les professionnels pour animer des ateliers d’éducation aux médias et à l’information.
 
@@ -3304,19 +3165,16 @@ La direction de l'administration pénitentiaire (DAP) assure le service public p
 Outre l'administration centrale, 185 établissements pénitentiaires et 103 services pénitentiaires d'insertion et de probation constituent les services déconcentrés, répartis en dix directions interrégionales ; elle compte également deux services à compétence nationale (service national du renseignement pénitentiaire (SNRP) et l’agence du travail d’intérêt général et de l’insertion professionnelle (ATIGIP), ainsi qu’une école de formation (ENAP). Au 1er janvier 2025, l’administration pénitentiaire a en charge 271 264 personnes, dont 174 341 en milieu ouvert et 96 923 sous écrou
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 (80 669 personnes détenues et 16 254 écrouées sous placement ou surveillance électronique). La politique culturelle de l’administration pénitentiaire s’inscrit d’abord dans un cadre national défini conjointement par le ministère de la Justice et le ministère de la Culture depuis 1986 sous forme d’un protocole d’accord interministériel (cf. supra programme 182). Le protocole interministériel est décliné territorialement sous forme de conventions pluriannuelles entre les directions interrégionales des services pénitentiaires (DISP) et les directions régionales des affaires culturelles (DRAC). L’accent a été porté sur quelques thématiques transversales, telles que la culture comme vecteur de maintien du lien familial ou la culture comme support pour une alternative à l’incarcération (formation professionnelle aux métiers des arts et du spectacle, développement des permissions de sortir et des aménagements de peine en milieu artistique au sein de structures partenaires qui connaissent bien les problématiques de nos publics). L’axe « livre et lecture » est aussi un axe majeur de ces conventions et du partenariat culture/justice. Conformément à la circulaire de 2012, la bibliothèque en détention doit être correctement aménagée et suffisamment dotée en publications et en ouvrages de toute sorte par un budget annuel dédié. Un état des lieux national est effectué régulièrement. La dernière enquête nationale a été effectuée en 2024 et met en lumière les améliorations opérées depuis le recensement de 2021 notamment l’augmentation de la part des établissements disposant d’une bibliothèque (72 % contre 56 % en 2021), l’augmentation de la surface moyenne des bibliothèques, l’augmentation des partenariats avec une bibliothèque publique (83 % contre 67 % en 2021) et l’augmentation de la participation à des manifestations culturelles autour du livre (74 %, contre 56 % en 2021). Les bibliothèques en détention sont notamment animées par des personnes détenues, dites « auxiliaires bibliothécaires », formées par des professionnels. L’éducation aux médias et aux images est une autre priorité de l’administration pénitentiaire, et fait partie des programmes de l’Éducation nationale mis en œuvre par les enseignants intervenant dans les établissements pénitentiaires : depuis plusieurs années, la sous-direction de l’insertion et de la probation soutient de nombreux projets qui concernent l’éducation et le décryptage des médias ; à cet effet, un partenariat se construit avec le centre pour L’éducation aux médias et à l’information (CLEMI, dépendant du ministère de l’Éducation nationale) et s’enrichit des projets de dynamisation des canaux vidéo interne, véritables outils de communication au sein des établissements. Une fois de plus, c’est l’acquisition de savoir-faire et savoir-être qui est visée.
 
 <!-- p. 150 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 Dans le prolongement du protocole national, une convention est signée depuis 2010 entre l’École nationale de l’administration pénitentiaire (ENAP) et le ministère de la Culture (renouvelée tous les trois ans) comportant en particulier les deux objectifs suivants : proposer une sensibilisation à la culture pour les professionnels de l’administration pénitentiaire en formation initiale et continue, et développer un centre de ressources et de conservation des productions culturelles réalisées en milieu pénitentiaire. Un bilan annuel évalue les actions conjointes. Cette convention a été renouvelée le 16 septembre 2022. Au niveau local, la conception de la programmation culturelle est pilotée par le service pénitentiaire d’insertion et de probation (SPIP), en lien étroit avec les chefs des établissements pénitentiaires du département (article D.414-6-du code pénitentiaire). Cette programmation doit s’inscrire dans le parcours de peine de la personne placée sous-main de justice. Pour qu’elle soit cohérente et adaptée aux besoins de la population pénale, les établissements et les SPIP font appel à des intervenants de structures culturelles reconnues par les DRAC pour la qualité et le professionnalisme de leurs animations. Ils s’appuient également sur le réseau d’artistes, associations, collectivités locales présentes sur le territoire. En effet, au sein des DRAC, des conseillers sectoriels spécialisés par champ artistique/territoire/type de public (dont les personnes placées sous mains de justice - PPSMJ) collaborent régulièrement avec les référents inter-régionaux de la politique culturelle rattachés aux départements des politiques d’insertion, de probation et de prévention de la récidive des directions interrégionales. Cette collaboration permet aux DISP d’être associées aux comités de sélection des projets portés au bénéfice des personnes sous-main de justice suivis par l’AP/PJJ et cofinancés par les DRAC. En outre, les deux entités développent l’offre partenariale, conçoivent des temps de formation et d’échanges permettant de regrouper les coordonnateurs culturels, des personnels pénitentiaires, des associations et des opérateurs culturels. La programmation culturelle intègre régulièrement des projets ou des actions qui sont co-portées et co-animées avec les enseignants exerçant dans les établissements pénitentiaires. Les personnes détenues acquièrent en effet de nouvelles compétences à travers leur parcours d’éducation artistique et culturelle.
 
 La mise en œuvre opérationnelle des projets socio-culturels est assurée par les coordinateurs culturels et/ou coordonnateurs d’activités qui peuvent exercer leurs missions à un échelon départemental. Ceux-ci sont rattachés hiérarchiquement au SPIP ou de manière plus exceptionnelle au chef d’établissement. Ils assurent un rôle essentiel de conseil technique, de planification, de prospection partenariale et de structuration des projets dans les établissements et en milieu ouvert. Ces professionnels diplômés, sont soit recrutés directement par les SPIP (ils sont alors des agents non-titulaires de l’État), soit dans le cadre de marchés inter-régionaux ou par le biais de prestation horaire sur factures, soit mis à disposition par des associations à qui les services pénitentiaires versent une subvention annuelle. Il a été mesuré que la présence de ces personnels dans les établissements pénitentiaires permet d’augmenter de manière notable le nombre d’heures d’activités socio-culturelles proposées aux personnes détenues mais aussi leur qualité et leur éclectisme. Leur rôle est essentiel puisqu’ils assurent pleinement les trois missions principales et indispensables pour le développement d’activités adaptées aux besoins de la population pénale détenue et/ou suivie en milieu ouvert :
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 1 - En programmant des activités cohérentes intégrées au projet de l’établissement : il réunit le chef d’établissement, le SPIP, les personnels de surveillance, les partenaires du territoire. Il sonde les besoins auprès de la population pénale, il prépare les conventions de partenariat et assure la prévision budgétaire et en suit l’exécution.
 
@@ -3327,7 +3185,6 @@ Les services déconcentrés de l’administration pénitentiaire sont régulièr
 - L’état de la consommation annuelle des crédits délégués en début d’année et qui ont été engagés puis consommés pour financer l’action culturelle annuelle programmée sous toutes ses formes ;
 
 <!-- p. 152 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 - Les contenus des projets culturels de territoire intégrant éventuellement plusieurs établissements. En parallèle, les services déconcentrés peuvent bénéficier des interventions des partenaires nationaux institutionnels et associatifs disposant d’une convention avec la DAP (comme par exemple le Muséum national d’histoire naturelle qui propose depuis 2022 des expositions sur la culture scientifique en détention ou l’association Lire pour en sortir qui propose aux personnes détenues de participer à un programme personnalisé de lecture ainsi qu’à des rencontres-auteurs dans près de 35 établissements en 2024). La DAP travaille par ailleurs chaque année à étoffer ce réseau de partenaires nationaux pour enrichir les programmations culturelles locales et participer à la diversification des activités proposées.
 
@@ -3342,7 +3199,6 @@ La DAP mobilise également de plus en plus d’établissements et de SPIP désir
 - Le Goncourt des détenus organisé avec le Centre National du Livre sous le haut patronage de l’Académie Goncourt depuis 2022 et qui a associé pour la troisième édition 500 personnes détenues dans 45 établissements.
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 Pendant près de quatre mois, les PPSMJ participent à un véritable défi de lecture (une quinzaine d’ouvrages) pour sélectionner leur œuvre lauréate ;
 
@@ -3371,7 +3227,6 @@ Pendant près de quatre mois, les PPSMJ participent à un véritable défi de le
 # Présentation globale du programme
 
 <!-- p. 154 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 Le programme « Justice judiciaire », dont le responsable est le directeur des services judiciaires (DSJ), regroupe l’ensemble des juridictions de l’ordre judiciaire ainsi que deux services à compétence nationale (le casier judiciaire, l’École nationale des greffes) et l’École nationale de la magistrature (ENM).
 
@@ -3396,7 +3251,6 @@ Opérations livrées en 2024 :
 - Les travaux d’aménagement du bâtiment Eurélium du palais de justice de Chartres (CFE : 1,03 M€), livrés en janvier 2024 ;
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 - La réfection des chéneaux et des arc-boutant du palais de justice de Boulogne sur mer (CFE : 0,98 k€), livrée en mars 2024 ;
 
@@ -3433,7 +3287,6 @@ Principales opérations livrées en 2025 et prévisions de livraison en 2026 :
 - La rénovation des menuiseries des façades sur cour du palais de justice de Metz, ancien palais du gouverneur (CFE : 8,71 M€) ;
 
 <!-- p. 156 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 - La rénovation des façades du palais de justice de Chambéry (CFE : 8,5 M€) ;
 
@@ -3470,7 +3323,6 @@ M€).
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 <!-- tableau id=p157-t114 pages=157 -->
 | Par missions et programmes (en millions d’euros) | 2024 (crédits exécutés) › AE | 2024 (crédits exécutés) › CP | 2025 (crédits ouverts en LFI) › AE | 2025 (crédits ouverts en LFI) › AE | 2026 (prévision PLF) › CP | 2026 (prévision PLF) › AE |
@@ -3508,7 +3360,6 @@ Enfin, concernant le FEI, le montant inscrit en LFI 2025 correspond au montant t
 # L’action 2 du programme 123 « Aménagement du territoire » apporte son soutien au secteur culturel via le financement d’opérations au titre des contrats de convergence
 
 <!-- p. 158 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 et de transformation (CCT) et des contrats de développement (CDEV).
 
@@ -3541,7 +3392,6 @@ Trophée Impro Culture et Diversité ;
 Guadeloupe.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 Le montant exécuté en 2024 au titre du FEBECS sur le volet culturel s’élève à 1,33 M€ en AE et 1,32 M€ en CP.
 
@@ -3582,7 +3432,6 @@ montant de 1,57 M€ en AE et 0,89 M€ en CP.
 Parmi les organismes subventionnés, peuvent être cités :
 
 <!-- p. 160 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 -l’Association METIS’GWA pour le développement d’un partenariat artistique et
 
@@ -3635,7 +3484,6 @@ Les principaux projets financés en 2024 sont les suivants :
 # (AFIFAC) – Partenaires engagés : Haïti, Panama (fondation Mwen – Fundacion
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 INDIRI – ACAMPADOC et Suriname) – FCR alloué : 15 500 €.
 
@@ -3688,7 +3536,6 @@ alloué : 6 300 €.
 # culture urbaine de La réunion (FHHCR) - Pays engagés : Maurice (et Etats membres du CIJ en charge de l’organisation des Jeux des îles de l’Océan
 
 <!-- p. 162 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 # Indien auprès de qui le conseil départemental propose d’introduire le hip-
 
@@ -3735,7 +3582,6 @@ littéraire de Terre-Neuve Labrador. FCR alloué : 1488 €.
 # Enfin, l’action 8 du programme 123 « Fonds exceptionnel d’investissement » (FEI) a pour objet d’apporter une aide financière aux départements et collectivités d’outre- mer qui souhaitent réaliser des investissements portant sur des équipements publics
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 collectifs.
 
@@ -3754,7 +3600,6 @@ la Culture de Sandy-Ground en espace socio-culturel ;
 polyvalente à Saint-Georges.
 
 <!-- p. 164 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 <!-- tableau id=p164-t136 pages=164 -->
 - **Titre** : Chapitre 13. Les services du Premier ministre
@@ -3799,7 +3644,6 @@ polyvalente à Saint-Georges.
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 Création Travaux immobiliers relatifs au Palais-Royal Les travaux de la seconde phase de la restructuration de l’aile Colette qui permettront, notamment, l’aménagement du poste central de sécurité derrière l’accueil, se sont achevés en 2024. Les travaux relatifs à la troisième et dernière tranche ont débuté en août 2024 et sont achevés en 2025. Les travaux de réfection de la cour de l’Horloge ont débuté en septembre 2024 et s’achèveront en août 2025.
 
@@ -3823,7 +3667,6 @@ Cour administrative d’appel de Nancy (Hôtel de Fontenay, XVIIIe siècle, ISMH
 Tribunal administratif de Paris (Hôtel d’Aumont, XVIIe siècle, Classé MH) : Les marchés de travaux relatifs à l’opération de la phase 3 de réhabilitation et restructuration de la juridiction seront soldés en 2025.
 
 <!-- p. 166 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 <!-- tableau id=p166-t136 pages=166 -->
 - **Titre** : 13.2. Le programme 137 – Égalité entre les femmes et les hommes
@@ -3856,7 +3699,6 @@ Les crédits qu’il porte (94 M€ en 2025) ont triplé en cinq ans. Ils sont d
 Il s’agit de concours financiers au niveau national mais aussi au niveau local, le réseau déconcentré des droits des femmes et de l’égalité entre les femmes et les hommes (directions régionales et délégations départementales) soutient financièrement des projets culturels portés par des associations et participe à des actions partenariales sur les territoires, notamment avec les directions régionales des affaires culturelles (DRAC).
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 En matière d’aide à la création et d’événements, le programme 137 poursuit en 2025 son soutien à la Fédération HF qui développe des projets valorisant la place des femmes dans la culture (Journées du Matrimoine, notamment). Pour information, le programme 137 permet également le financement de nombreuses initiatives au niveau local (festivals, tables-rondes, événements, etc.) dont les montants ne sont pas intégrés à cette contribution.
 
@@ -3881,7 +3723,6 @@ En matière d’éducation et de transmission d’une culture de l’égalité, 
 Le ministère de la culture est signataire de cette convention au titre de la tutelle qu’il exerce sur une centaine d’établissements d’enseignement supérieur de la culture. Cette convention fait l’objet de déclinaisons régionales, pilotées par les réseaux déconcentrés (directrices et directeurs régionaux aux droits des femmes et à l’égalité)
 
 <!-- p. 168 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 et des référents académiques au niveau régional. A ce jour, 10 régions ont décliné la convention, les autres sont en cours. Certaines DRAC sont également associées à ces partenariats territoriaux. La Convention a fait l’objet d’un bilan en 2025 afin de préparer son renouvellement en 2026.
 
@@ -3900,7 +3741,6 @@ Dans ce cadre, le ministère chargé de l’égalité co-pilote ou soutient plus
 Le soutien des projets en faveur de la culture de l’égalité sera poursuivi en 2026 dans le cadre des crédits du programme 137.
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 <!-- tableau id=p169-t144 pages=169 -->
 - **Titre** : Deuxième partie : Les crédits du compte de concours financiers « Avances à l’audiovisuel public »
@@ -3941,7 +3781,6 @@ Le soutien des projets en faveur de la culture de l’égalité sera poursuivi e
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 Depuis 2023, le financement du secteur audiovisuel public est assuré par l’affectation d’une fraction du produit de la taxe sur la valeur ajoutée. Cette modalité avait d’abord été retenue en 2023 et 2024 à titre transitoire à la suite de la suppression de la contribution à l’audiovisuel public. Elle a ensuite été pérennisée grâce à la modification de l’article 2 de la loi organique n°2001-692 du 1er janvier
 
@@ -3962,7 +3801,6 @@ Les priorités des politiques publiques de communication et de soutien aux médi
 En application des dispositions de l’article 43-11 de cette loi, les sociétés nationales de programme (France Télévisions, Radio France et France Médias Monde) sont notamment chargées de présenter au public, pris dans toutes ses composantes, un ensemble de programmes et de services qui se caractérisent par leur diversité et leur pluralisme, leur exigence de qualité et d’innovation, le respect des droits de la personne et des principes démocratiques constitutionnellement définis. Elles favorisent en particulier le débat démocratique, les échanges entre les différentes parties de la population ainsi que l’insertion sociale et la citoyenneté. Elles assurent également la promotion de la langue française et, le cas échéant, des langues régionales et mettent en valeur la diversité du patrimoine culturel et linguistique de la France. Chaque organisme a ses missions propres qui sont définies dans son cahier des charges.
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 En outre, l’article 53 de la loi du 30 septembre 1986, prévoit la signature de contrats d’objectifs et de moyens (COM) entre l’État et chacun des organismes précités (à l’exception de TV5 Monde). Ces contrats fixent les priorités stratégiques dans le cadre des missions définies par la loi, les objectifs dont l’atteinte est mesurée par des indicateurs, et le cadre financier et économique.
 
@@ -3977,7 +3815,6 @@ Dans un environnement audiovisuel bouleversé par la démultiplication de l’of
 Olympiques et Paralympiques de Paris, France Télévisions reste le premier groupe média audiovisuel et affiche une part d’audience en hausse, atteignant 29,8 % (contre 29,3 % en 2023 et 29,4 % en 2022). L’audience des offres numériques tous supports et toutes plateformes confondues atteint un record en 2024 à plus d’1 milliard de vidéos vues (contre 677 millions en 2023 et 667 millions en 2022). Cette hausse est également visible sur les plateformes propriétaires du groupe (224 millions de vidéos vues chaque mois en 2024, soit +23 % par rapport à 2023). Les contenus délinéarisés de France Télévisions réunissent 35 millions de vidéonautes chaque mois en 2024, soit la plus forte croissance parmi les éditeurs de télévision gratuite sur un an et la première offre de streaming gratuit en France.
 
 <!-- p. 172 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 Le groupe public s’est notamment attaché au cours de la période récente à :
 
@@ -4012,7 +3849,6 @@ La stratégie déployée par France Télévisions sera mise en cohérence avec l
 # Le programme 842 a pour objet le financement de la société ARTE France, définie à l’article 45 de la loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication. Cet article dispose que la société ARTE France est chargée de concevoir et de fournir les programmes et les moyens nécessaires à l’exercice des missions du groupement européen d’intérêt économique ARTE issu du traité du
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 2 octobre 1990 instituant une chaîne culturelle européenne.
 
@@ -4037,7 +3873,6 @@ France et leur ajustement au nouveau cadre budgétaire seront déclinées dans l
 COM 2025-2028 propre à l’entreprise.
 
 <!-- p. 174 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 # Le programme 843 a pour objet le financement de la société Radio France. En application de l’article 44 de la loi n° 86-1067 du 30 septembre 1986 modifiée relative à la liberté de communication, Radio France est chargée de concevoir et de programmer des émissions de radio à caractère national et local ; elle favorise l’expression régionale sur ses antennes décentralisées sur l’ensemble du territoire,
 
@@ -4066,7 +3901,6 @@ En 2024, les antennes de Radio France ont obtenu une nouvelle fois de très haut
 # (269 millions de visites mensuelles en 2023). Les écoutes de podcasts sur les supports Radio France et la présence de la marque sur les réseaux sociaux ont contribué à la progression des écoutes mensuelles à la demande, hors vidéos
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 Franceinfo, qui atteignent 238 millions en 2024, contre 206 millions en 2023.
 
@@ -4101,7 +3935,6 @@ En 2024, tous médias et toutes langues confondues, France Médias Monde a enreg
 Ainsi les progressions de l’audience “broadcast” ne parviennent pas à compenser le recul observé sur les environnements numériques, attribuable à des évolutions défavorables des algorithmes des réseaux sociaux.
 
 <!-- p. 176 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 La stratégie déployée par France Médias Monde sera mise en cohérence avec le nouveau cadre budgétaire dans son prochain COM, en cours d’actualisation.
 
@@ -4132,7 +3965,6 @@ Au cours de la période récente, l’INA a notamment :
 La stratégie déployée par l’INA sera mise en cohérence avec le nouveau cadre budgétaire dans son prochain COM, en cours d’actualisation.
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 # Le programme 847 a pour objet le financement de TV5 Monde, chaîne multilatérale francophone basée à Paris, associant les radiodiffuseurs publics de la France, de la
 
@@ -4159,7 +3991,6 @@ Cette enveloppe avait été conçue dans une démarche incitative, la reprise de
 Il n’est pas prévu de crédits pour 2026.
 
 <!-- p. 178 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 # Troisième partie : les taxes fiscales affectées et les dépenses fiscales
 
@@ -4207,7 +4038,6 @@ Il n’est pas prévu de crédits pour 2026.
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 * La taxe sur les spectacles cinématographiques regroupe l’ancienne taxe sur les entrées en salles de spectacles cinématographiques (TSA), correspondant à l’actuel a) de l’article L. 452-1 du CIBS, et l’ancienne cotisation professionnelle exploitant, correspondant à l’actuel b) de l’article L. 452-1 du CIBS. ** Cette taxe étant recouvrée et contrôlée par la DGFiP, la ventilation entre les trois segments de la taxe (vidéo physique, vidéo à la demande par abonnement et transactionnelle, vidéo financée par recettes publicitaires) est indicative. Source : ministère de la Culture / Centre national du cinéma et de l’image animée
 
@@ -4230,7 +4060,6 @@ Les principales missions du CNC sont :
 - la conservation et la valorisation du patrimoine cinématographique : le CNC a pour mission de couvrir l'ensemble des actions de collecte, de conservation, de sauvegarde, de traitement physique et documentaire ainsi que la valorisation de ce patrimoine qui concerne le « film » et le « non-film », soit l'ensemble des documents se rapportant au cinéma.
 
 <!-- p. 180 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 # 1.1.1. Les taxes finançant le fonds de soutien au cinéma, à l’audiovisuel et à l’image animée
 
@@ -4253,7 +4082,6 @@ la taxe sur les services de télévision prévue aux articles L. 453-13 et suiva
 TSV) a été, quant à elle, scindée en trois taxes : la taxe sur les vidéogrammes prévue aux articles L. 452-28 et suivants du CIBS, la taxe sur les services d’accès à des contenus audiovisuels prévue aux articles L. 453-25 et suivants du CIBS et la taxe sur la publicité diffusée au moyen de services d’accès à des contenus audiovisuels à la demande prévue aux articles L. 454-16 et suivants du CIBS. Recouvrée et contrôlée par la DGFiP, qui prélève 2,5 % de son produit au titre de ses frais de gestion, elle est assise, d’une part, sur la vente et la location de vidéo physique et, d’autre part, sur le chiffre d’affaires réalisé par les plateformes de vidéo en ligne, quel que soit leur modèle économique (payant ou gratuit).
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 Des informations plus détaillées sur l’assiette et les prévisions de rendement de ces taxes figurent dans le document stratégique de performance du CNC, annexé au PLF 2026.
 
@@ -4284,7 +4112,6 @@ Une taxe fiscale est due sur les spectacles d’art dramatique, lyrique ou chor�
 Les représentations publiques des spectacles sont exonérées de la taxe fiscale dans les cas suivants :
 
 <!-- p. 182 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 - lorsqu'elles sont intégrées à des séances éducatives,
 
@@ -4303,7 +4130,6 @@ Dans le cadre d’une convention triennale de travaux entre la Ville de Paris, l
 La direction générale de la création artistique accompagne l’ASTP dans le cadre d’un plan pluriannuel d’investissement visant à améliorer la perception de la taxe, notamment par l’appui à la modernisation de ses outils informatiques qui facilitent le travail de l’équipe de perception. Dans ces conditions, le niveau de rendement de la taxe s’améliore. En 2024, le plafond de la taxe, fixé à 8 millions d’euros, a été relevé à 8,5 millions par la loi de finances 2025 pour s’adapter à la hausse de cette ressource, dont le rendement devrait encore progresser sur les prochains exercices.
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 # Ressources provenant de la perception de la taxe fiscale. Évolutions 2018-2024
 
@@ -4348,7 +4174,6 @@ durable ;
 # à ce titre, recueillir toutes informations utiles, notamment commerciales et financières, et diffuser une information économique et statistique, dans le respect des législations relatives à la protection des données à caractère personnel et au
 
 <!-- p. 184 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 secret des affaires ;
 
@@ -4383,7 +4208,6 @@ Le CNM s’est substitué au Centre national de la chanson, des variétés et du
 Les ressources provenant de la perception de la taxe sur les spectacles de variétés, en constante progression jusqu’en 2019, ont subi un coup d’arrêt en 2020 en raison de la crise sanitaire et de l’interruption d’activité dans les lieux de spectacle qu’elle a occasionnée. Alors que ces recettes avaient approché 36 M€ en 2019, elles ne représentent que 12,3 M€ en 2020. La perception de la taxe a par ailleurs été annulée pour la période comprise entre le 17 mars 2020 et le 31 décembre 2021. Quoique progressive, la reprise de l’activité dans les grandes jauges a permis de revenir dès 2022 à un niveau de collecte plus important que prévu (33,5 M€), quoiqu’en recul par rapport au pic de 2019. La sortie de crise sanitaire, l’augmentation tendancielle du prix des billets, ainsi que l’efficience accrue des procédures de contrôle et de recouvrement de la taxe par les équipes du CNM ont entraîné une forte progression du niveau de perception de cette ressource fiscale en 2023 et à nouveau en 2024, avec un dépassement du plafond, qui devrait se confirmer en 2025, c’est pourquoi une nouvelle augmentation de celui-ci est demandé au PLF 2026.
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 <!-- tableau id=p185-t213 pages=185 -->
 - **Titre** : Ressources provenant de la perception de la taxe fiscale. Évolutions 2016-2024
@@ -4422,7 +4246,6 @@ services de streaming) ;
 # messages publicitaires sur un service donnant ou permettant l'accès à des enregistrements phonographiques musicaux ou vidéomusicaux ou donnant accès gratuitement à des contenus créés par des utilisateurs privés à des fins de partage et d'échanges au sein de communautés d'intérêts. Ces sommes sont prises en compte à
 
 <!-- p. 186 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 hauteur de 34 % de leur montant.
 
@@ -4443,7 +4266,6 @@ Les ressources provenant des deux taxes affectées au CNM étant essentielles po
 septdecies du code général des impôts.
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 <!-- tableau id=p187-t157 pages=187 -->
 - **Titre** : Chapitre 2. Les dépenses fiscales
@@ -4459,7 +4281,6 @@ septdecies du code général des impôts.
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 <!-- tableau id=p188-t099 pages=188 -->
 |  |  |  |  |  |
@@ -4475,7 +4296,6 @@ septdecies du code général des impôts.
 <!-- /tableau -->
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 <!-- tableau id=p189-t100 pages=189 -->
 |  |  |  |  |  |  |  |  |  |  |
@@ -4493,7 +4313,6 @@ septdecies du code général des impôts.
 <!-- /tableau -->
 
 <!-- p. 190 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 <!-- tableau id=p190-t099 pages=190 -->
 |  | dramatiques |  |  |  |  |
@@ -4510,7 +4329,6 @@ septdecies du code général des impôts.
 <!-- /tableau -->
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 <!-- tableau id=p191-t099 pages=191-192 -->
 |  |  | presse spécialistes | presse spécialistes |  |  |  |  |  |  |
@@ -4537,7 +4355,6 @@ septdecies du code général des impôts.
 <!-- /tableau -->
 
 <!-- p. 192 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 (1) Ce dispositif relève du programme « Développement des entreprises et régulation » du programme de la mission économie mais il est traditionnellement intégré dans le champ des dépenses fiscales relevant du ministère de la Culture et comptabilisé au titre des dépenses en faveur de la création.
 
@@ -4551,7 +4368,6 @@ septdecies du code général des impôts.
 <!-- /tableau -->
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 <!-- tableau id=p193-t099 pages=193-196 -->
 |  | expositions, sites et installations à caractère culturel, ludique, éducatif et professionnel ainsi qu’aux loteries foraines |  |  |  | Fiabilité : Bonne - Création : 2020 - Dernière modification : 2020 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 279-b bis, b ter et b nonies |
@@ -4570,7 +4386,6 @@ septdecies du code général des impôts.
 <!-- /tableau -->
 
 <!-- p. 196 -->
-<!-- entete-page: PLF 2026 Effort financier de l’État dans le domaine de la culture et de la communication -->
 
 <!-- tableau id=p196-t420 pages=196 -->
 |  | 2024 (données PAP 2026) | 2025 (données PAP 2026) | 2026 (données PAP 2026) |

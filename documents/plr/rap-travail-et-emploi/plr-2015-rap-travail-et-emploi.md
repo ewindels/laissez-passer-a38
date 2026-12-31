@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2015
 
@@ -102,7 +101,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Travail et emploi
 
@@ -117,7 +115,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Travail et emploi Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2015 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -154,7 +151,6 @@ L’État a par ailleurs poursuivi en 2015 son effort soutenu en faveur des cont
 Dans le domaine des mutations économiques et du développement de l’emploi, les mesures 2015 sont articulées autour de quatre objectifs : lever les freins à l’emploi, développer l’activité, faciliter la création et la reprise d’entreprises, alléger les formalités. Dans ce contexte les TPE-PME sont particulièrement ciblées en tant que gisement potentiel d’emplois. Le plan « Tout pour l’emploi dans les TPE et les PME » annoncé par le Premier ministre le 9 juin 2015 a ainsi instauré une aide nouvelle à l’embauche de jeunes apprentis dans les TPE/PME.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2015 BILAN DE LA PROGRAMMATION PLURIANNUELLE Travail et emploi Mission 9 -->
 
 Le défi de la sécurisation des parcours professionnels nécessite également la mobilisation de différents dispositifs de formation destinés à ceux qui en ont le plus besoin. Pour les jeunes, la formation en alternance représente un moyen efficace d’insertion dans l’emploi. Le développement de l’apprentissage constitue une voie privilégiée, qui offre aux jeunes l’accès à une qualification professionnelle et souvent à une insertion durable dans l’emploi. Pour les demandeurs d’emploi, à la suite des plans « formations prioritaires » mis en œuvre en 2013 et 2014, un plan complémentaire de 40 000 formations a été lancé en 2015 pour cibler les métiers en tension dans les TPE/PME, s’ajoutant à l’abondement du compte personnel de formation (CPF) pour 60 000 demandeurs d’emploi.
 
@@ -189,7 +185,6 @@ En 2015, les principales réformes relatives à l’emploi et à la formation pr
 - la Garantie jeunes est désormais présente dans 72 départements et concerne à fin décembre 2015 42 968 jeunes ;
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Travail et emploi Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2015 -->
 
 - le plan « Tout pour l’emploi dans les TPE et les PME» annoncé par le Premier ministre le 9 juin 2015 prévoit des mesures ciblées en faveur de ces entreprises qui représentent environ la moitié des salariés en France. Parmi ces mesures, l’aide à l’embauche d’un jeune apprenti dans les TPE/PME a permis au 31 décembre le dépôt de 31 000 demandes d’aide ;
 
@@ -229,7 +224,6 @@ Les prévisions s’appuient sur un taux de chômage calculé selon le scenario 
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2015 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Travail et emploi Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -274,7 +268,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Travail et emploi Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2015 -->
 
 <!-- tableau id=p012-t231 pages=12-13 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
@@ -348,10 +341,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2015 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Travail et emploi Mission 13 -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Travail et emploi Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2015 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -410,10 +401,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2015 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Travail et emploi Mission 15 -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Travail et emploi Mission ANALYSE DES COÛTS PLR 2015 -->
 
 ## ANALYSE DES COÛTS
 
@@ -428,7 +417,6 @@ La comptabilité d’analyse des coûts est destinée à analyser les coûts des
 ### COMPARAISON PAR PROGRAMME DES DÉPENSES DIRECTES ET DES DÉPENSES COMPLÈTES
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2015 ANALYSE DES COÛTS Travail et emploi Mission 17 -->
 
 ### SYNTHÈSE DES RÉSULTATS
 
@@ -451,7 +439,6 @@ L’importance des dépenses indirectes déversées sur le programme 111 (464,3 
 Enfin, on notera que le déversement des dépenses indirectes des programmes 155, 124, 333 et 309 permet de valoriser l’action 4 « Lutte contre le travail illégal » du programme 111 qui n’est pas dotée de crédits directs. Les dépenses de personnels et de fonctionnement consacrés à cette action du programme 111  en 2015 s’élèvent à 73 M€.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Travail et emploi Mission ANALYSE DES COÛTS PLR 2015 -->
 
 ### COMPARAISON PAR PROGRAMME DES DÉPENSES COMPLÈTES ET DES CRÉDITS LFI COMPLETS
 
@@ -482,7 +469,6 @@ La dépense complète pour 2015 (535,8 M€) est inférieure de 16,5 M€ à la 
 - une diminution des dépenses indirectes déversées (-6,4 M€).
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2015 ANALYSE DES COÛTS Travail et emploi Mission 19 -->
 
 #### Programme 155
 
@@ -497,7 +483,6 @@ Commentaires méthodologiques
 Cette répartition des ETPT du plafond d’emplois s’est appuyée sur la répartition par action de titre 2 qui est présentée dans la partie Justification au premier euro du programme 155. Les ETPT des actions 14 (« Personnels mettant en œuvre les politiques d'accès et retour à l'emploi »), 15 (« Personnels mettant en œuvre les politiques d'accompagnement des mutations économiques et développement de l'emploi ») et 16 (« Personnels mettant en œuvre les politiques d'amélioration de la qualité de l'emploi et des relations du travail »)  correspondent aux effectifs des directions métiers en administration centrale et en services déconcentrés qui sont en lien avec les programmes 102, 103 et 111. Les ETPT des actions 17 (« Personnels de statistiques, études et recherche ») et 18 (« Personnels transversaux et de soutien ») ont été répartis sur les programmes 102, 103 et 111 au prorata de la répartition des effectifs des directions métiers.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Travail et emploi Mission ANALYSE DES COÛTS PLR 2015 -->
 
 <!-- tableau id=p020-t163 pages=20 -->
 - **Titre** : DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
@@ -550,7 +535,6 @@ Cette répartition des ETPT du plafond d’emplois s’est appuyée sur la répa
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2015 ANALYSE DES COÛTS Travail et emploi Mission 21 -->
 
 ### COÛTS DIRECTS COMPARÉS AUX DÉPENSES DIRECTES
 
@@ -582,7 +566,6 @@ Cette évolution s’explique par les écritures de réconciliation comptable en
 Au-delà des informations portées en comptabilité d’analyse des coûts (CAC) qui touchent uniquement les comptes de bilan, l’apport de la comptabilité générale repose dans les informations inscrites dans les engagements hors bilan (EHB) de l’État. Les EHB sont les obligations potentielles de l’État correspondant à des transferts pour lesquels l’ensemble des conditions nécessaires à la constitution du droit du bénéficiaire n’est pas réalisé à la fin de l’exercice ou doit être maintenu sur des périodes postérieures.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Travail et emploi Mission ANALYSE DES COÛTS PLR 2015 -->
 
 Des EHB d’un montant de 9 351 M€  ont ainsi été comptabilisés sur ce programme. Ils concernent principalement à hauteur de 6 296 M€  l’Allocation Spécifique de Solidarité (ASS) et l’ASS formation gérées par Pôle Emploi dont les évaluations ont été fiabilisées en prenant en compte des hypothèses actuarielles. L’EHB relatif au dispositif des emplois d’avenir qui a été fortement revu à la hausse cette année représente également un montant significatif avec 843 M€ d’engagement de l’État. À l’instar du programme 102, le programme 103 est un programme sur lequel sont imputés de nombreux dispositifs d’intervention dont la gestion est déléguée à des organismes contrôlés. Il comprend 2 813 M€ de dépense et est modérément impacté par la comptabilité d’analyse des coûts (- 8,58 % d’écart). L’évolution des dépenses par rapport aux coûts s’est également inversée entre 2014 et 2015. En 2014, les coûts représentaient 171 M€ de plus que les dépenses alors qu’ils représentent désormais 241 M€ de moins en 2015. Le coût réel de ce programme est donc moindre que sa dépense sur cet exercice.
 
@@ -599,7 +582,6 @@ Cette variation s’explique par une écriture de provision de 65 M€ liée à 
 À l’inverse, les charges à payer CAP) ont nettement diminué entre 2014 et 2015. On enregistre  ainsi 3,1 M€ de CAP au 31 décembre 2015 contre 6,3 M€ au 31 décembre 2014, s’expliquant principalement par une diminution des reports de charge d’un exercice sur l’autre.
 
 <!-- p. 23 -->
-<!-- entete-page: PROGRAMME 102 -->
 
 # Accès et retour à l'emploi
 
@@ -618,7 +600,6 @@ Cette variation s’explique par une écriture de provision de 65 M€ liée à 
 <!-- /sommaire -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Accès et retour à l'emploi Programme n° 102 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -637,7 +618,6 @@ L’année 2015 a marqué le début de la mise en œuvre de la convention tripar
 Les objectifs de contrats aidés s’élevaient à 85 000 emplois d’avenir (EAV), 270 000 contrats d’accompagnement dans l’emploi (CUI-CAE), et 80 000 contrats initiative emploi (CUI-CIE) en intégrant les programmations complémentaires. Ces objectifs ont été globalement atteints, voire dépassés (tous contrats aidés confondus, le taux d’atteinte des objectifs est de 105%) grâce à la mobilisation des acteurs impliqués sur ces dispositifs : services de l’État, prescripteurs (Pôle emploi, missions locales, Cap emploi et conseils généraux). Ainsi, 289 234 CUI-CAE ont été conclus au cours de l’année 2015 soit 108,5 % de l'objectif. 91 895 CUI-CIE ont été prescrits, ce qui porte le taux d’atteinte de l’objectif à 114,9 %. Les objectifs physiques ont été quasiment atteints sur le dispositif des emplois d’avenir : 82 829 emplois d’avenir ont été conclus, soit une réalisation de 97,4 % de l'objectif. L’atteinte des objectifs physiques s’est accompagnéede la poursuite de l'amélioration de la qualité des contrats. La part des publics cibles a ainsi évolué positivement par rapport à 2014, sauf pour les bénéficiaires du RSA : TH, 14,1 % (+2 %) ; DELD , 73,7 % (+1,3 %) ; seniors 29,5 % (+3,4 %) ; BRSA, 21,8 % (-6,3 %). L’allongement de la durée des contrats mise en œuvre à partir de 2013 s’est également poursuiviatteignant 10,9 mois pour les conventions initiales de CUI-CAE à la fin de l’année 2015. L’accès à la formation a également fait l’objet d’une attention particulière : 91 % des jeunes recrutés en emplois d’avenir bénéficient d’au moins un engagement de la part de leurs employeurs. Parmi eux, 30 % bénéficient d'un engagement de formation qualifiante.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2015 RAPPORT ANNUEL DE PERFORMANCES Accès et retour à l'emploi Programme n° 102 25 -->
 
 Afin de renforcer l'accès des publics prioritaires aux contrats aidés, un nouveau dispositif a été mis en œuvre à la suite du comité interministériel à l’égalité et à la citoyenneté (CIEC) du 6 mars 2015 : le CIE-Starter. Il s’agit d’un CUI-CIE destiné spécifiquement aux jeunes de moins de 30 ans en difficulté d’insertion et qui présentent au moins l'une des caractéristiques suivantes : résident des quartiers prioritaires de la politique de la ville ;bénéficiaire du RSA ;demandeur d’emploi de longue durée ;travailleur handicapé ;avoir été suivi dans le cadre d’un dispositif 2 ème chance (garantie jeunes, écoles de la deuxième chance, EPIDE, etc.) ;avoir bénéficié d’un emploi d’avenir dans le secteur non marchand. Au sein de l’enveloppe annuelle de 80 000 CUI-CIE une enveloppe de 13 000 contrats a été réservée pour les CIE-starter qui correspond à l’objectif de prescription de l’année. La réussite de ce dispositif (15 787 CIE-starter ont été signés en 2015) illustre les efforts de l’ensemble des acteurs en faveur des publics prioritaires. Afin de donner plus de souplesse pour mieux répondre aux besoins des publics en difficulté et dans un souci d’optimisation des crédits, la possibilité d’une fongibilité entre les enveloppes de CAE et de l'insertion par l'activité économique (IAE) a été introduite au second semestre 2015, dans la continuité du plan d’action de mobilisation des contrats aidés. La fongibilité a été autorisée des enveloppes de CUI-CAE vers le secteur de l’insertion par l’activité économique (IAE) et des enveloppes de CUI-CIE / CAE-DOM vers les emplois d’avenir marchands.
 
@@ -656,7 +636,6 @@ La réforme du financement de l’insertion par l’activité économique (IAE),
 En matière d’emploi des personnes handicapées, l’État et l’association de gestion du fonds pour l'insertion des personnes handicapées (AGEFIPH) ont continué à mobiliser des ressources importantes pour soutenir la politique d’insertion, de maintien dans l’emploi et de formation des personnes handicapées: 364 M€ pour l’État et 462,6 M€ pour l’AGEFIPH en 2015.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Accès et retour à l'emploi Programme n° 102 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 Le nombre de bénéficiaires de l’obligation d’emploi des travailleurs handicapés (BOETH) inscrits sur les listes de Pôle emploi a continué d’augmenter en 2015. Ils étaient plus de 471 837 inscrits en catégorie A, B et C sur les listes de Pôle emploi au 30 septembre 2015. Ils représentent 8,1 % de l’ensemble des inscrits contre 6 % fin 2010.
 
@@ -690,7 +669,6 @@ En termes de renforcement du pilotage de la politique d’emploi des travailleur
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accès et retour à l'emploi Programme n° 102 27 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -729,7 +707,6 @@ Les bénéficiaires de l’allocation de solidarité spécifique (ASS) correspon
 L’emploi durable correspond aux reprises d’emploi en CDI, en contrat temporaire (CDD, emplois saisonniers, vacations, intérim et contrats aidés) de 6 mois ou plus et aux créations d'entreprise.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Accès et retour à l'emploi Programme n° 102 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ### INDICATEUR 1.2 Part des demandeurs d'emploi encore inscrits sur les listes de Pôle emploi douze mois après leur inscription
 
@@ -762,7 +739,6 @@ Signal positif, avec 58,5 % le taux de persistance au chômage des seniors de pl
 Ces indicateurs sont fortement impactés par les évolutions de la conjoncture économique, mais aussi de façon plus structurelle par les caractéristiques de ces publics et par le fonctionnement du marché du travail (segmentation, sélectivité des employeurs…). Ces signaux justifient plus que jamais la politique mise en place par Pôle emploi pour renforcer la personnalisation de l'accompagnement des demandeurs d'emploi et différencier l'offre de services proposée aux entreprises.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accès et retour à l'emploi Programme n° 102 29 -->
 
 ### OBJECTIF N° 2
 
@@ -803,7 +779,6 @@ Commentaires techniques
 Source des données :Pôle emploi (SID, puis SISP depuis juin 2015) Mode de calcul : Champ : Les allocations concernées sont toutes les allocations de l’assurance-chômage,( y compris le CSP, hors formation et hors Annexe IX ) ainsi que les allocations du champ État-Solidarité (AER, ASS, ATA AERE et AI). Numérateur : Nombre de premiers paiements dans les délais, c’est-à-dire nombre de dossiers pour lesquels une décision a été prise avant le 7 du mois suivant le premier jour indemnisable (ex : décision prise le 1er octobre, pour un premier jour indemnisable le 25 septembre et une date de paiement le 7 octobre). Dossiers complets et non complets. Dénominateur : Nombre d’admissions et de réadmissions en ARE et ASS tous régimes, validées au cours du mois (première date de validation).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Accès et retour à l'emploi Programme n° 102 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 Commentaire : l’indicateur est une moyenne sur l’année civile des données mensuelles.
 
@@ -848,7 +823,6 @@ Source des données : Pôle emploi (Calcul DGEFP)
 Mode de calcul : Numérateur : nombre d’ETP consacres au suivi et a l’accompagnement des demandeurs d’emploi Dénominateur : nombre d’ETP consacres a la production de services à destination des demandeurs d’emploi
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accès et retour à l'emploi Programme n° 102 31 -->
 
 Numérateur : Deux natures d’activités ont été identifiées :
 
@@ -887,7 +861,6 @@ Le taux des premiers paiements dans les délais augmente fortement par rapport �
 Indicateur 2.3 : Taux de sortie dans l'emploi durable six mois après une formation prescrite par Pôle emploi En l'absence de disponibilité du résultat sur la totalité de l'année 2015, on peut se référer à la moyenne cumulée entre octobre 2014 et juin 2015 qui s'établit à 28,1 % soit un niveau plus faible par rapport à la réalisation 2014, principalement du fait d'un changement de source utilisée pour le calcul de l'indicateur. Plusieurs actions seront mises en place par Pôle emploi en 2016 pour améliorer l’indicateur : déploiement de l’application « La bonne formation », diagnostic des potentiels de recrutement et des métiers en tension dans le cadre du « Plan 500 000 » et intensification de suivi personnalisé des demandeurs d’emploi sortants de formation.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Accès et retour à l'emploi Programme n° 102 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 Il importe par ailleurs de souligner que cet indicateur est également affecté par la conjoncture, dont l’effet difficilement mesurable n’est pas ici pris en compte.
 
@@ -925,7 +898,6 @@ Mode de calcul :
 - Sous-indicateurs CUI autres que « travailleurs handicapés » : Le sous-indicateur CUI marchand comprend les sorties de CUI-CIE. Le sous-indicateur CUI non marchand comprend les sorties de CUI-CAE. Numérateur : Emploi durable : Nombre de personnes en CDI, CDD de plus de 6 mois, en poste dans la fonction publique ou ayant la qualité de travailleur indépendant, 6 mois après la sortie du contrat aidé Emploi : Nombre de personnes en emploi durable, en contrats aidés, en intérim / vacation, en CDD de moins de 6 mois, 6 mois après la sortie du contrat aidé Dénominateur: Nombre total de sortants de contrats aidés au cours de l’année Les données de base de l’indicateur sont issues de l’enquête auprès des sortants de contrats aidés réalisée par l’Agence de services et de paiement (ASP) et exploitée par la DARES.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accès et retour à l'emploi Programme n° 102 33 -->
 
 - Sous indicateur « travailleurs handicapés » : Les précisions méthodologiques sont similaires. Pour les travailleurs handicapés, le Cerfa permet d’identifier les personnes qui déclarent être bénéficiaires d’une allocation pour adulte handicapé (AAH) ou qui déclarent être bénéficiaires de l’obligation d’emploi des travailleurs handicapés (BOETH).
 
@@ -958,7 +930,6 @@ Précision sur les sources d’information de la situation du salarié :
 Commentaires : Cet indicateur livre une image de la situation vis-a-vis de l’emploi à très court terme et ne préjuge pas de l’évolution de la situation future de l’individu (sauf dans les ACI ou la situation est connue 6 mois après la fin du contrat aidé). L’évolution de cet indicateur est sensible a la conjoncture. L’information relative a la situation au regard de l’emploi des sortants des SIAE n’est pas disponible pour environ 35 % a 40 % des sortants (personnes sans nouvelles et autre situation connue). Sans comparaison avec des individus témoins, il ne constitue pas une mesure de l’efficacité du passage en SIAE. Dans le cadre de la réforme du financement des structures de l’IAE, les membres du Conseil national de l’IAE qui représentent le secteur, les collectivités territoriales et les services de l’État poursuivent les travaux sur la définition de critères toujours plus pertinents de modulation de l’aide apportée par l’État aux structures de l’IAE.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Accès et retour à l'emploi Programme n° 102 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ### INDICATEUR 3.3 Taux de retour à l'emploi durable des travailleurs handicapés suivis par le service public de l'emploi
 
@@ -988,14 +959,12 @@ Entre 2012 et 2013, on constate une amélioration du taux d'insertion dans l'emp
 Indicateur 3.2 : Taux d'insertion dans l'emploi à la sortie des structures d'insertion par l'activité économique L'évolution de cet indicateur est sensible à la conjoncture. Les taux d'insertion dans l'emploi en 2015 sont globalement restés à un niveau comparable à ceux de 2014, dans un contexte de faible reprise de l'activité économique. On peut noter une augmentation des taux d'insertion des EI et des AI. Ces résultats s'expliquent par les efforts réalisés par les services des Direccte et des structures pour professionnaliser l'accompagnement des publics, développer des liens avec le secteur économique classique et favoriser l'accès à la formation des personnes en insertion. On note en revanche un recul des sorties en emploi pour les entreprises de travail temporaire d'insertion, la catégorie de SIAE la plus sensible à la conjoncture et à l'évolution de l'activité, qui avait connu plus particulièrement en 2014 une dynamique favorable. Les sorties en atelier et chantier d'insertion sont restées plutôt en retrait par rapport aux autres structures. Ces taux de sortie s'expliquent par la spécificité du public accueilli (les personnes les plus éloignées du marché du travail, cumulant difficultés sociales et professionnelles).
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accès et retour à l'emploi Programme n° 102 35 -->
 
 ### Indicateur 3.3 : Taux de retour à l'emploi durable des travailleurs handicapés suivis par le service public de l'emploi
 
 Le taux de retour à l'emploi durable des travailleurs handicapés accompagnés par les Cap Emploi augmente de manière assez significative en 2015. Ces résultats encourageants s’expliquent notamment par l’augmentation des prescriptions de contrats aidés, Les personnes en situation de handicap constituent un public cible de ce dispositif et les Cap emploi mobilisent largement cette possibilité.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Accès et retour à l'emploi Programme n° 102 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1050,7 +1019,6 @@ Le taux de retour à l'emploi durable des travailleurs handicapés accompagnés 
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Accès et retour à l'emploi Programme n° 102 37 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1097,7 +1065,6 @@ Le taux de retour à l'emploi durable des travailleurs handicapés accompagnés 
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Accès et retour à l'emploi Programme n° 102 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 <!-- tableau id=p038-t237 pages=38 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1130,7 +1097,6 @@ Le taux de retour à l'emploi durable des travailleurs handicapés accompagnés 
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Accès et retour à l'emploi Programme n° 102 39 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1172,7 +1138,6 @@ Le taux de retour à l'emploi durable des travailleurs handicapés accompagnés 
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Accès et retour à l'emploi Programme n° 102 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 <!-- tableau id=p040-t138 pages=40 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -1191,7 +1156,6 @@ Le taux de retour à l'emploi durable des travailleurs handicapés accompagnés 
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Accès et retour à l'emploi Programme n° 102 41 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -1217,7 +1181,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^2]: 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2015 ou 2014) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1266,7 +1229,6 @@ Les écarts entre le PLF 2015 et la LFI 2015 correspondent au vote des amendemen
 - +319 M€ en autorisations d'engagement et 71 M€en crédits de paiement au titre d'une enveloppe complémentaire de 15 000 emplois d'avenir compensée par une réduction des crédits du programme 103 (contrats de génération) ;
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 43 -->
 
 - +15 M€ au titre d’un abondement en faveur de l'accompagnement des emplois d'avenir compensé par une réduction des crédits du programme 103 (contrats de génération) ;
 
@@ -1307,7 +1269,6 @@ Une réserve de droit commun a été appliquée de façon homogène sur l’ense
 Après le recours à la fongibilité des moyens disponibles au sein de chaque BOP et plus particulièrement pour les dispositifs gérés en administration centrale, la levée totale de la réserve de précaution en AE et en CP a été nécessaire pour couvrir les besoins de financement de fin de gestion.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p044-t165 pages=44 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -1332,7 +1293,6 @@ Après le recours à la fongibilité des moyens disponibles au sein de chaque BO
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 45 -->
 
 <!-- tableau id=p045-t161 pages=45 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1368,7 +1328,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2015 + reports 2014 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1377,7 +1336,6 @@ La croissance des restes à payer entre fin 2014 et fin 2015 est imputable aux c
 Par ailleurs, les engagements non couverts par des paiements à fin 2015 ne correspondent pas à un report de charge équivalent en crédits de paiement. Les engagements sont en effet réalisés sans prendre en compte certains paramètres comme les ruptures anticipées de contrats. Une part substantielle des ceux-ci sera donc clôturée sans occasionner aucun paiement.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 47 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1421,7 +1379,6 @@ Le montant total des frais de gestion facturés par Pôle emploi s’élève à 
 Les éléments précis de justification de ces frais de gestion sont retracés dans la partie relative à la justification au premier euro des différentes mesures pour lesquelles Pôle emploi assure le versement des aides de l’État aux bénéficiaires (volet dépenses d’intervention de la justification au premier euro de l’action « indemnisation des demandeurs d’emploi et rapprochement de l’offre et de la demande d’emploi » du programme 102 « Accès et retour à l’emploi »).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -1468,7 +1425,6 @@ Ces crédits couvrent la participation de l’État :
 Le Fonds de solidarité rassemble les moyens de financement des allocations de solidarité versées aux demandeurs d’emploi qui ne peuvent bénéficier du régime d’assurance-chômage. Ces moyens sont constitués de la collecte de la contribution exceptionnelle de solidarité, et de la participation de l’État (subvention d’équilibre).
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 49 -->
 
 <!-- tableau id=p049-t114 pages=49 -->
 | Total Fonds de solidarité | LFI 2015 › (en M€) | Réalisé 2015 * › (en M€) |
@@ -1526,7 +1482,6 @@ Les périodes d’activité prises en compte sont :
 - les périodes assimilées à des périodes de travail effectif (service national, formation professionnelle).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 L’attribution de l’ASS est subordonnée notamment à une condition de ressources, celles-ci ne devant pas excéder un plafond, calculé à partir du montant journalier de l’ASS, fixé pour un mois de 30 jours à :
 
@@ -1579,7 +1534,6 @@ La dépense pour l’allocation est  supérieure aux crédits prévus en loi de 
 Jusqu’en 2013, les cotisations sociales étaient retranscrites dans un tableau annexe du compte financier du Fonds de solidarité intitulé « Charges découlant spécifiquement de la mission du FdS ». Suite aux précisions apportées dans la facturation par Pôle Emploi, ces cotisations ont pu être rattachées au dispositif concerné.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 51 -->
 
 - (D) L’allocation spécifique de solidarité (ASS) – L’aide au chômeur créant ou reprenant une entreprise (ACCRE)
 
@@ -1646,7 +1600,6 @@ Les bénéficiaires de l’APS en 2015 ont passé 256 jours en moyenne dans le d
 La dépense est inférieure aux crédits prévus en loi de finances initiale, du fait d’un nombre de bénéficiaires plus faible pour le dispositif « Allocation de fin de droit » que celui prévu en LFI.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### 2. RÉMUNÉRATION DE FIN DE FORMATION (R2F)
 
@@ -1690,7 +1643,6 @@ Cette dépense constitue un transfert aux ménages.
 Les dépenses dont le détail est présenté ci-dessous ont été engagées afin de couvrir les soldes de paiement au titre des cohortes 2009 et 2010 (rétablissement exceptionnel du dispositif, les cohortes antérieures à cette période sont retracées dans les dépenses du Fonds de solidarité), les entrées dans le dispositif étant clôturées depuis le 1 er janvier 2011.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 53 -->
 
 Les crédits inscrits en LFI 2015 s’élevaient à 54 M€ en autorisations d’engagement et en crédits de paiement pour couvrir le coût du stock des entrées antérieures à 2011.
 
@@ -1739,7 +1691,6 @@ Les crédits inscrits en LFI 2015 s’élevaient à 3 M€ en autorisations d’
 La dépense 2015 s’est élevée à 1,69M€ en autorisations d’engagement et en crédits de paiement (0 € pour l’ATS 2011 et 1,69 M€ pour l’ATS 2013). Cet écart par rapport à la LFI s’explique par une décroissance du stock de bénéficiaires de l’ATS 2011 et 2013 plus importante que prévu.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### La prime transitoire de solidarité (PTS)
 
@@ -1782,7 +1733,6 @@ Les crédits inscrits en LFI pour 2015s’élevaient à 0,48 M€ en autorisatio
 La dépense 2015 s’est établie à 0,51 M€ en autorisations d’engagement et en crédits de paiement en dépenses d’intervention, à laquelle il faut ajouter 0,025 M€ en dépenses de fonctionnement (frais de gestion) dont le détail est présenté dans la partie dépenses de fonctionnement de la présente section.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 55 -->
 
 Ce dispositif constitue un transfert aux ménages.
 
@@ -1812,7 +1762,6 @@ L'exécution 2015 pour les maisons de l’emploi est de 18,99 M€  en autorisat
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1844,7 +1793,6 @@ Les contrats d’autonomie, lancés en 2008, sont destinés aux jeunes de moins 
 Ce marché alloti, à bons de commande, assure la sécurisation de parcours de formation professionnelle pré-qualifiante et certifiante en faveur de différentes catégories de publics ciblés (détenus, militaires en reconversion professionnelle, résidents d’outre-mer en formation en métropole et Français de l’étranger). Portant sur l’ensemble du territoire national, le marché comprend des prestations de remise à niveau générale, d’accompagnement psychopédagogique, de suivi personnalisé, de gestion administrative des stagiaires et prévoit des prestations d’hébergement et de restauration.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 57 -->
 
 Afin de faciliter la gestion du marché, les lots relatifs aux publics « défense » et résidents d’outre-mer ont été transférés aux ministères concernés respectivement en 2014 et en 2015. En outre, la loi du 5 mars 2014 relative à la formation professionnelle, à l’emploi et au dialogue social a décentralisé aux conseils régionaux la compétence relative à la formation professionnelle des personnes sous main de justice et des Français établis hors de France (y compris l’hébergement des bénéficiaires).
 
@@ -1877,7 +1825,6 @@ Cette subvention a ainsi permis d’assurer la gestion de dispositifs représent
 Mis en place par l’ordonnance n°2005-883 du 2 août 2005, l’Établissement public d’insertion de la Défense (EPIDE) est un établissement public administratif chargé de l’organisation et de la gestion du dispositif d’accompagnement à l’insertion sociale et professionnelle des jeunes sans diplôme ou sans titre professionnel. L’EPIDE est un dispositif d’internat qui doit répondre aux besoins en formation comportementale et en enseignements de base pour des jeunes sans qualification, sans diplôme, sans emploi ou en voie de marginalisation pour les conduire vers l’emploi durable. Les capacités d'accueil de l'établissement se sont renforcées en 2015 avec un objectif de création de 570 places supplémentaires. La subvention de l’État votée en LFI pour 2015 s’élève à 45 M€ en autorisations d’engagement et en crédits de paiement. La consommation des crédits s’est élevée à 45 M€ en autorisations d’engagement et en crédits de paiement.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p058-t236 pages=58 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1913,7 +1860,6 @@ L'association de gestion du fonds pour l'insertion professionnelle des personnes
 - aux mesures en faveur de l’insertion par l’activité économique pour un montant de 815,48 M€ en autorisations d’engagement et 815,70 M€ en crédits de paiement.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 59 -->
 
 ### SOUS ACTION 1 – INSERTION DANS L’EMPLOI AU MOYEN DES CONTRATS AIDÉS
 
@@ -1952,7 +1898,6 @@ Il convient de préciser que le taux de prise en charge du SMIC effectivement co
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Au regard des paramètres des contrats 2015, le niveau théorique d’engagements au titre des contrats de 2015 aurait dû s’élever à 324,88 M€. L’écart entre ce calcul estimatif et l’engagement réalisé au titre des CIE (336,84 M€) s’explique par la part de la contribution du FIPHFP et de l'AGEFIPH affectée au financement des CIE, soit 2,48 M€, et des contrats 2014 enregistrés en 2015.
 
@@ -1988,7 +1933,6 @@ L’écart entre la prévision et la réalisation sur les CAE s’explique par p
 - Les modalités de versements de l’État à l’ASP conduisent à des écarts entre la budgétisation et la réalité de la dépense pour l’État.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 61 -->
 
 ### Autorisations d’engagement
 
@@ -2038,7 +1982,6 @@ La dépense 2015 s’élève à 1 534,08 M€ en autorisations d’engagement et
 - 28,71 M€ en autorisations d’engagement et 28,17 M€ en crédits de paiement, au titre de l’accompagnement.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 La prescription d’emplois d’avenir en 2015 s’élève à 87 180 (dont 4 351 emplois d’avenir professeur).
 
@@ -2090,7 +2033,6 @@ La gestion des contrats aidés d’outre-mer a été confiée au ministère char
 Le CAE DOM est une mesure permettant aux employeurs des départements d’outre-mer (ainsi que de Saint-Martin, de Saint-Barthélemy et de Saint-Pierre-et-Miquelon) de bénéficier, en contrepartie du recrutement de salariés provenant des publics prioritaires de la politique de l’emploi, d’une exonération des cotisations patronales de sécurité sociale et d’une prime mensuelle, dont le montant varie selon l’éloignement de l’emploi du bénéficiaire du contrat. L'ordonnance n°2015-1578 du 3 décembre 2015, prise en application de la loi du 6 août 2015 pour la croissance, l'activité et l'égalité des chances économiques, prévoit le remplacement du CAE-DOM par le contrat initiative-emploi mentionné à l'article L. 5134-65 du code du travail à compter du 1er janvier 2016. L'enveloppe prévue en LFI 2015 était de 12,73 M€ en autorisations d'engagement et en crédits de paiement. Aucun crédit budgétaire n'a été consommé en 2015 au titre de ce dispositif. En effet, les créances de l'État existantes sur ce dispositif ont été mobilisés pour couvrir les dépenses de l'ASP. Le nombre d'entrées dans le dispositif s'est élevé en 2015 à 3 776 et le stock de bénéficiaires au 31 décembre 2015 était de 3 037, contre 3 748 un an plus tôt. Flux et stocks se répartissent comme suit :
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 63 -->
 
 <!-- tableau id=p063-t258 pages=63 -->
 |  | Entrées en 2015 | Stock au 31/12/15 |
@@ -2121,7 +2063,6 @@ Les CDL sont un dispositif propre à Mayotte, dont l’objet est précisé par u
 Le congé de solidarité a été mis en place par l’article 15 de la loi n° 2000-1207 du 13 décembre 2000 d’orientation pour l’outre-mer modifié par la loi n° 2003-660 du 21 juillet 2003 de programme pour l’outre-mer et a pour objectif de favoriser l’embauche de jeunes de moins de 30 ans par la cessation d’activité de salariés âgés de plus de 55 ans. Des conventions conclues, d’une part, entre l’État, les collectivités locales, les organisations syndicales d’employeurs et de salariés représentatives dans le département (convention-cadre), et, d’autre part, entre l’État et l’employeur, définissent les conditions de financement et de mise en œuvre de ce dispositif. Les entrées en congé de solidarité sont supprimées depuis le 1er janvier 2008. Aucun crédit budgétaire n'était prévue en LFI 2015 pour ce dispositif.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 La dépense, qui relève d’une gestion déconcentrée, s’établit à 0,43 M€ en autorisations d’engagement et en crédits de paiement. Cependant, une grande partie des dépenses ont été imputés par erreur sur le titre 3 : la dépense réelle s'élève donc à 1,59 M€ en autorisations d'engagement et en crédits de paiement. En nomenclature, ces dépenses constituent un transfert aux autres collectivités.
 
@@ -2158,7 +2099,6 @@ Cette consommation se répartit ainsi :
 Cette dépense constitue un transfert aux autres collectivités.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 65 -->
 
 ### 1.2 Allocation aux bénéficiaires d’un contrat d’insertion dans la vie sociale (CIVIS)
 
@@ -2213,7 +2153,6 @@ Afin de soutenir les programmes de formation pour les jeunes sortis sans diplôm
 Cette participation financière intervient dans le cadre d’un cofinancement avec les collectivités territoriales, en particulier les conseils régionaux, mais aussi avec le Fonds social européen (FSE), selon la nature du projet, l’Agence nationale pour la cohésion sociale et l’égalité des chances (ACSé). Elle peut également être complémentaire de l’affectation partielle du produit de la taxe d’apprentissage.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 La participation de l’État imputée sur le programme 102 est au maximum d’un tiers du coût de fonctionnement de l’école, hors investissement et rémunération des élèves (stagiaires de la formation professionnelle).
 
@@ -2250,7 +2189,6 @@ Au 31 décembre 2015, 42 967 jeunes sont entrés en Garantie jeunes depuis le la
 - 54,18 M€ en AE et CP au titre des crédits d’allocation versés aux jeunes.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 67 -->
 
 Concernant les crédits d’allocation :l’écart entre les dépenses prévues et réalisées s’explique notamment par un nombre important d’entrées dans le dispositif en fin d'année, compte-tenu de son déploiement progressif au cours de l'année 2015 : en effet, sur les 72 territoires en Garantie jeunes en 2015, 26 sont entrés dans l'expérimentation à partir de septembre 2015,
 
@@ -2289,7 +2227,6 @@ La subvention spécifique est composée :
 La dépense réalisée s’élève à 40,95 M€ en autorisations d’engagement et 40,98 M€ en crédits de paiement.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### 2.3 Les mesures en faveur de l’emploi des travailleurs handicapés
 
@@ -2333,7 +2270,6 @@ L’exécution 2015 (hors exonérations spécifiques structures agréées) corre
 Les crédits prévus en LFI pour 2015 étaient de 175,09 M€ en autorisations d’engagement et en crédits de paiement. Près de 12 860 ETP annuels ont été conventionnés avec les entreprises d’insertion. Les ETTI ont quant à elles mis à disposition d’entreprises utilisatrices environ 8 538 ETP.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 69 -->
 
 La dépense sur l’exercice 2015 s’est élevée à 200,70 M€ en autorisations d’engagement et en crédits de paiement. En nomenclature, cette dépense représente un transfert aux entreprises.
 
@@ -2358,7 +2294,6 @@ La dépense constatée en 2015 au titre de cette exonération a été de 12,38 M
 Cette dépense constitue, en nomenclature, un transfert aux entreprises.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Accès et retour à l'emploi Programme n° 102 OPÉRATEURS PLR 2015 -->
 
 ## OPÉRATEURS
 
@@ -2396,7 +2331,6 @@ Cette dépense constitue, en nomenclature, un transfert aux entreprises.
 (1) La réalisation 2014 reprend la présentation du RAP 2014. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2015 fait référence aux plafonds votés en Loi de finances initiale 2015 ou, le cas échéant, en Loi de finances rectificative 2015.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2015 OPÉRATEURS Accès et retour à l'emploi Programme n° 102 71 -->
 
 <!-- tableau id=p071-t138 pages=71 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -2416,7 +2350,6 @@ Cette dépense constitue, en nomenclature, un transfert aux entreprises.
 Rappel du schéma d’emplois 2015 en ETP 138
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Accès et retour à l'emploi Programme n° 102 OPÉRATEURS PLR 2015 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -2466,7 +2399,6 @@ En 2015, la gestion de deux nouvelles aides en faveur de l'embauche dans les TPE
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2015 OPÉRATEURS Accès et retour à l'emploi Programme n° 102 73 -->
 
 Un nouveau contrat pluriannuel d’objectifs (COP), de moyens et de performance pour les années 2015-2017 a été adopté par le conseil d’administration du 23 juin 2015. Il tient compte des objectifs fixés au président-directeur général dans les lettres de mission annuelles et de ceux inscrits dans la lettre de mission adressée en septembre 2013 à l’agent comptable de l’établissement pour les trois années qui viennent. Il met l’accent sur la nécessité de renforcer la capacité d’adaptation et d’anticipation de l’agence tout en s’inscrivant dans une démarche de simplification pour les usagers. Il s’inscrit également dans le cadre du respect des cadrages budgétaires en crédits et emplois pour la période 2015-2017.
 
@@ -2500,7 +2432,6 @@ Au début de l’année 2015, l’EPIDe disposait de 2085 places. En février, l
 Le nombre de places installées a ainsi augmenté en 2015 de 16 % (+325 places installées soit un total de 2 410 places installées). Au 31/12/2015, 2 169 places étaient occupées au sein de l’EPIDe, soit un taux d'occupation de 90 % (source EPIDe). Le taux de sorties positives en emploi ou en formation s'établit à 48 %et le taux de sortie anticipé reste à un niveau important de 42 %, en légère baisse par rapport à 2014 (43%).
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Accès et retour à l'emploi Programme n° 102 OPÉRATEURS PLR 2015 -->
 
 Par ailleurs, le contrat d'objectif et de performance (COP) pour la période 2015 – 2017 a été cosigné le 12 juin 2015 par les ministères en charge de l’emploi, de la ville et du budget. Ce COP a été élaboré dans un contexte de réaffirmation des missions de l’établissement à la faveur de l’augmentation de sa capacité d’accueil. Il s’articule autour de quatre orientations stratégiques :
 
@@ -2550,7 +2481,6 @@ La subvention de l’État votée en LFI pour 2015 s’élevait à 45 M€ en au
 (1) soumis à l'approbation du conseil d'administration
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2015 OPÉRATEURS Accès et retour à l'emploi Programme n° 102 75 -->
 
 <!-- tableau id=p075-t130 pages=75 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -2607,7 +2537,6 @@ Avertissement
 (1) La réalisation 2014 reprend la présentation du RAP 2014. (2) La prévision 2015 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2015 ou, le cas échéant, en Loi de finances rectificatives 2015.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Accès et retour à l'emploi Programme n° 102 OPÉRATEURS PLR 2015 -->
 
 ### Fonds de solidarité
 
@@ -2636,7 +2565,6 @@ Pour financer l’ensemble de ces mesures, le Fonds de solidarité reçoit :
 La hausse de la subvention d’équilibre au Fonds de solidarité en 2015 de 72,28 M€ par rapport à la LFI 2015 s’explique notamment par la croissance de la dépense liée à l’ASS, principale dépense du Fonds (environ 93 % de la dépense totale).Ainsi la dépense au titre de l’ASS dépasse de 60 M€ le montant inscrit en LFI 2015 et de 113,5 M€ le montant inscrit dans le RAP 2014 (2 571,81 M€ exécutés en 2014).
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2015 OPÉRATEURS Accès et retour à l'emploi Programme n° 102 77 -->
 
 <!-- tableau id=p077-t157 pages=77 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -2688,7 +2616,6 @@ La hausse de la subvention d’équilibre au Fonds de solidarité en 2015 de 72,
 En 2015, les dépenses d’intervention s’élèvent à 2 846 M€ (voir volet JPE), en hausse de 1,8 % par rapport à 2014. À noter que les allocations ne sont pas directement versées par le Fonds de solidarité. En pratique, Pôle emploi prend en charge les demandes des allocataires ainsi que le versement des allocations.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Accès et retour à l'emploi Programme n° 102 OPÉRATEURS PLR 2015 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -2740,7 +2667,6 @@ La convention tripartite 2015-2018, signée le 18 décembre 2014, a été conclu
 - un conseil expert et plus spécialisé aux employeurs pour répondre à leurs attentes et faire correspondre au mieux l’offre et la demande ;
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2015 OPÉRATEURS Accès et retour à l'emploi Programme n° 102 79 -->
 
 Pour ce faire, la convention prévoit notamment le redéploiement de 2 000 ETP pour l’accompagnement et le suivi des demandeurs d’emplois.
 
@@ -2771,7 +2697,6 @@ L’année 2015 a été marquée par la mise en œuvre du « compte personnel de
 - le renforcement du développement des compétences des agents et des managers de Pôle emploi pour accompagner la mise en œuvre de l’offre de services.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Accès et retour à l'emploi Programme n° 102 OPÉRATEURS PLR 2015 -->
 
 <!-- tableau id=p080-t157 pages=80 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -2814,7 +2739,6 @@ Les crédits budgétaires de l’État ouverts en LFI au profit de Pôle emploi 
 (1) voté
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2015 OPÉRATEURS Accès et retour à l'emploi Programme n° 102 81 -->
 
 <!-- tableau id=p081-t130 pages=81 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -2864,7 +2788,6 @@ Avertissement
 (1) La réalisation 2014 reprend la présentation du RAP 2014. (2) La prévision 2015 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2015 ou, le cas échéant, en Loi de finances rectificatives 2015.
 
 <!-- p. 83 -->
-<!-- entete-page: PROGRAMME 103 -->
 
 # Accompagnement des mutations économiques et développement de l'emploi
 
@@ -2883,7 +2806,6 @@ Avertissement
 <!-- /sommaire -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2916,7 +2838,6 @@ En termes de résultats au 31 décembre 2015, 58 164 demandes d’aide « contra
 Le déploiement sur l’année entière 2015 des différentes mesures issues de la loi du 14 juin 2013 relative à la sécurisation de l’emploi a permis de constater les conséquences positives de ces mesures sur la sécurisation des parcours des salariés, comme la réunion de bilan de cette loi, organisée en avril 2015, a pu l’établir.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2015 Accompagnement des mutations économiques et développement de RAPPORT ANNUEL DE PERFORMANCES Programme n° 103 l'emploi 85 -->
 
 Ainsi, en ce qui concerne l’activité partielle, la dématérialisation de l’ensemble de la procédure de demande et d’indemnisation des heures d’activité partielle entrée en vigueur au 1er octobre 2014, après une phase pilote, achève la rénovation et la simplification du dispositif pour l’ensemble des entreprises. Le volume d’heures autorisées s’est accru de 20 % entre 2014 et 2015, tous secteurs d’activité confondus. L’ergonomie de ce dispositif fait en outre l’objet d’améliorations constantes afin de faciliter son accessibilité pour les entreprises, notamment des TPE-PME.
 
@@ -2943,7 +2864,6 @@ Le développement de l’emploi se traduit, dans le cadre du programme 103, par 
 Le plan « Tout pour l’emploi dans les TPE/PME » vise à encourager le développement de l’entrepreneuriat des demandeurs d’emploi et des jeunes : il prévoit le doublement du nombre de demandeurs d’emploi accompagnés par Pôle emploi (de 35 000 à 70 000) et une augmentation significative du nombre de créateurs accompagnés dans le parcours Nacre (nouvel accompagnement à la création ou la reprise d'entreprise). Il prévoit également le développement d’un partenariat global avec les conseils régionaux pour structurer des parcours d’appui à la création d’entreprises pour les demandeurs d’emploi et les jeunes en recherche d’insertion.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 Ainsi, le programme d’accompagnement à la création ou à la reprise d’entreprise a permis en 2015 à 21 756  porteurs de projets d’être accompagnés, dont 89% sont des demandeurs d’emploi et 47 % des demandeurs d’emploi inscrits depuis plus de 6 mois à l’entrée dans le parcours. La part des jeunes de moins de 26 ans représente 13% du volume des entrées 2015. Depuis le début du dispositif en 2009, l’accompagnement à la création d’entreprise a permis à 146 611 personnes d’intégrer un parcours de création ou de reprise d’entreprise.
 
@@ -2980,7 +2900,6 @@ Dans le cadre du plan « Tout pour l’emploi » déjà évoqué, une mesure tem
 ### INDICATEUR 5.1 Taux de création et taux de pérennité à 3 ans des entreprises accompagnées dans le parcours nacre
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2015 Accompagnement des mutations économiques et développement de OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 103 l'emploi 87 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3013,7 +2932,6 @@ Les résultats de cette année sont inférieurs à la prévision fixée et s’e
 Cependant, en 2015, le nombre de contrôles est en hausse par rapport à 2014. La valeur affichée ( 1,30 %) correspond à 1 844 contrôles sur un total de près de 142 000 acteurs. Ces contrôles portent sur l’examen de 886 millions d’euros sur un total de 33,25 milliards d’euros. En 2014, 1 671 contrôles avaient été engagés. Ils portaient sur 565 millions d’euros.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ### OBJECTIF N° 2
 
@@ -3060,7 +2978,6 @@ Commentaires techniques
 Source : enquête annuelle sur les mouvements de main d’œuvre de la Dares.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2015 Accompagnement des mutations économiques et développement de OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 103 l'emploi 89 -->
 
 Précisions méthodologiques :
 
@@ -3097,7 +3014,6 @@ En 2015, le service dématérialisé a été modifié à différentes reprises a
 Ainsi, en 2015, 91 % des entreprises qui ont eu recours à l’activité partielle sont des entreprises de moins de 50 salariés, soit une stabilisation par rapport à 2014 qui s’inscrit dans la trajectoire d’un recours accru à l’activité partielle pour les plus petites entreprises et répond de manière satisfaisante aux objectifs de la réforme intervenue en 2013. Ce recours accru des TPME au dispositif d’activité partielle s’accompagne en outre d’une diversification des secteurs touchés au-delà du secteur « traditionnel » de l’industrie. Or, les secteurs de la construction et des services comprennent beaucoup de petites entreprises qui, auparavant, avaient peu recours à l’activité partielle. À titre d’exemple, l’État a accompagné fin 2015 des entreprises, franciliennes principalement, impactées par les fortes baisses de fréquentations suite aux attentats. La plupart des entreprises accompagnées grâce au dispositif de l’activité partielle sont des TPME relevant du secteur HCR (Hôtels-Cafés-Restaurants).
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ### OBJECTIF N° 3
 
@@ -3144,7 +3060,6 @@ Source des données : Extranet dédié, accessible a l’ensemble des prestatair
 - à la formation, plus spécifiquement dans le cadre d’un espace alimenté par les OPCA et le FPSPP.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2015 Accompagnement des mutations économiques et développement de OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 103 l'emploi 91 -->
 
 Mode de calcul : À la différence des autres dispositifs visant à un retour à l’emploi, l’indicateur est calculé sur les cohortes d’entrées en CSP. Numérateur : nombre de bénéficiaires du CSP en emploi durable à la fin de la période considérée Dénominateur : nombre total de sortants pendant la même période
 
@@ -3181,7 +3096,6 @@ De plus, si les partenaires sociaux ont renégocié une convention relative au C
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 Commentaires techniques
 
@@ -3222,7 +3136,6 @@ Mode de calcul : Numérateur : nombre de sortants de professionnalisation en emp
 Commentaires: les taux d’insertion dans l’emploi pour 2013 sont connus de manière définitive, 54 % pour les moins de 26 ans, 65,8 % pour la tranche 26 à 45 ans et 55,5 % pour la tranche des plus de 45 ans. Pour 2014, 53,4 % pour les moins de 26 ans, 64,3 % pour la tranche 26 à 45 ans et 56 % pour les plus de 45 ans.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2015 Accompagnement des mutations économiques et développement de OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 103 l'emploi 93 -->
 
 ### ANALYSE DES RESULTATS
 
@@ -3260,7 +3173,6 @@ Avec un nombre de nouveaux bénéficiaires très supérieur à celui de 2014 et 
 La baisse du taux de pérennité des entreprises créées il y a 3 ans et plus peut s’expliquer par la conjoncture économique. Cependant, ce taux de pérennité reste supérieur au taux de pérennité de l’ensemble des entreprises créées par des demandeurs d’emploi mesuré à 71 % par l’enquête réalisée par l’INSEE. Cet écart confirme la nécessité de renforcer l’accompagnement des demandeurs d’emploi créateurs d’entreprises via un dispositif d’accompagnement dans les premières années d’activité.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3299,7 +3211,6 @@ La baisse du taux de pérennité des entreprises créées il y a 3 ans et plus p
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2015 Accompagnement des mutations économiques et développement de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 103 l'emploi 95 -->
 
 <!-- tableau id=p095-t256 pages=95 lignes="Prévision LFI 2015|Consommation 2015" -->
 - **Titre** : 2015 / CRÉDITS DE PAIEMENT
@@ -3334,7 +3245,6 @@ La baisse du taux de pérennité des entreprises créées il y a 3 ans et plus p
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3368,7 +3278,6 @@ La baisse du taux de pérennité des entreprises créées il y a 3 ans et plus p
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2015 Accompagnement des mutations économiques et développement de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 103 l'emploi 97 -->
 
 <!-- tableau id=p097-t256 pages=97 lignes="Prévision LFI 2014|Consommation 2014" -->
 - **Titre** : 2014 / CRÉDITS DE PAIEMENT
@@ -3400,7 +3309,6 @@ La baisse du taux de pérennité des entreprises créées il y a 3 ans et plus p
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 <!-- tableau id=p098-t237 pages=98 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3435,7 +3343,6 @@ La baisse du taux de pérennité des entreprises créées il y a 3 ans et plus p
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2015 Accompagnement des mutations économiques et développement de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 103 l'emploi 99 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3479,7 +3386,6 @@ La baisse du taux de pérennité des entreprises créées il y a 3 ans et plus p
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 <!-- tableau id=p100-t138 pages=100 -->
 - **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
@@ -3537,7 +3443,6 @@ La baisse du taux de pérennité des entreprises créées il y a 3 ans et plus p
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2015 Accompagnement des mutations économiques et développement de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 103 l'emploi 101 -->
 
 <!-- tableau id=p101-t150 pages=101 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -3556,7 +3461,6 @@ La baisse du taux de pérennité des entreprises créées il y a 3 ans et plus p
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES3
 
@@ -3588,20 +3492,16 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 [^3]: 3 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 [^4]: 4 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2015 ou 2014) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2015 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 105 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3650,7 +3550,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Les écarts entre le PLF 2015 et la LFI 2015 correspondent au vote des amendements parlementaires, minorant le programme 103 à hauteur de 29,67 M€ :
 
@@ -3707,7 +3606,6 @@ Ils sont constitués :
 - de contributions patronales à hauteur de 0,14 M€ au titre des allocations temporaires dégressives (ATD) ;
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2015 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 107 -->
 
 - de contributions des bénéficiaires et des entreprises au financement des allocations spéciales du fonds national de l’emploi (ASFNE) à hauteur de 0,19 M€ ;
 
@@ -3751,7 +3649,6 @@ La première phase de mise en œuvre a été initiée dès la promulgation de la
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### COÛT ET DURÉE DU PROJET
 
@@ -3804,7 +3701,6 @@ CPER 2015-2020
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2015 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 109 -->
 
 Dans la perspective d’une réponse transversale et sectorielle aux problématiques liées à l’orientation, la formation, l’insertion et le maintien des publics les plus fragilisés sur le marché du travail, la programmation 2015-2020 des contrats de plan État-région (CPER) prévoit de soutenir les actions visant à :
 
@@ -3841,7 +3737,6 @@ La dépense exécutée en 2015 s’est élevée à 30,80 M€ en autorisations d
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p110-t161 pages=110 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -3877,14 +3772,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2015 + reports 2014 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2015 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 111 -->
 
 ### ANALYSE DES RÉSULTATS
 
 La baisse des restes à payer est imputable à la baisse des engagements correspondant aux contrats de génération et au dispositif de gestion prévisionnelle des emplois et des compétences et des engagements de développement de l'emploi et des compétences.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3929,7 +3822,6 @@ En plus de l’aide au conseil et à la gestion prévisionnelle des emplois et d
 - d’aider les entreprises à mobiliser les compétences du territoire en adaptant leurs pratiques de recrutement et les organisations du travail aux métiers en tension et les accompagner dans leurs politiques RH.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2015 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 113 -->
 
 Les prestations suivantes peuvent être mobilisées pour permettre aux services déconcentrés de répondre à ces objectifs :
 
@@ -3971,7 +3863,6 @@ L’aide au conseil et à la gestion prévisionnelle des emplois et des compéte
 La dotation de la LFI pour 2015 prévoyait un financement à hauteur de 26 M€ en autorisations d’engagement et 40 M€ en crédits de paiement. Les crédits ont fait l’objet d’un surgel en cours d’année, pour un montant de 10 M€ en autorisations d’engagement et en crédits de paiement. Cependant, des reports de crédits, à hauteur de 2,62 M€ en autorisations d’engagement et 29,87 M€ en crédits de paiement, ont permis d’apporter des ressources supplémentaires pour la prise en charge des restes à payer sur les conventions en cours.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 L’exécution 2015 s’établit à 21,89 M€ en autorisations d’engagement et 43,84 M€ en crédits de paiement. Cependant, des erreurs d’imputations doivent être prises en compte, à hauteur de 0,27 M€ en autorisations d’engagement et 1,18 M€ en crédits de paiement. Après retraitement de ces erreurs, la consommation s’élève donc à 22,16 M€ en autorisations d’engagement et 45,02 M€ en crédits de paiement.
 
@@ -4014,7 +3905,6 @@ Les crédits prévus à ce titre en LFI 2015 s’élevaient à 14 M€ en autori
 La dépense constatée en 2015 s’établit à 16,33 M€ en autorisations d’engagement et 17,49 M€ en crédits de paiement. Cependant, une partie des dépenses relatives à ce dispositif a été imputé par erreur sur le titre 3. Après retraitement de ces erreurs d’imputation, la dépense réelle s’élève à 17,54 M€ en crédits de paiement. Cette dépense constitue, en nomenclature, un transfert aux ménages, aux entreprises, aux collectivités territoriales et aux autres collectivités.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2015 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 115 -->
 
 ### 1.4. APPUI AU SERVICE PUBLIC DE L’EMPLOI – ACCOMPAGNEMENT DES MUTATIONS ÉCONOMIQUES
 
@@ -4059,7 +3949,6 @@ La dotation de la LFI pour 2015 au titre de ce dispositif était de 21,78 M€ e
 En 2015 la dépense facturée par Pôle emploi, organisme payeur de la mesure, s’établit à 35,34 M€ en autorisations d’engagement et en crédits de paiement.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 L’écart à la loi de finances initiale s’explique par une décroissance du stock de bénéficiaires plus rapide qu’escomptée en budgétisation.
 
@@ -4106,7 +3995,6 @@ L’écart entre l’estimation et l’exécution s’explique par la diminution
 Cette dépense constitue, en nomenclature, un transfert aux ménages.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2015 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 117 -->
 
 ### 1.4 LE CONTRAT DE GÉNÉRATION
 
@@ -4148,7 +4036,6 @@ Des nouvelles modalités financières ont été mises en œuvre en 2014 afin de 
 - le décret n° 2014-1046 du 12 septembre 2014 portant majoration de l’aide accordée au titre du contrat de génération a permis de porter l’aide versée à 8 000 euros pour les entreprises qui recrutent un jeune de moins de 26 ans en CDI et embauchent, simultanément ou au plus tôt six mois avant ce recrutement, un salarié âgé d’au moins 55 ans. · pour les entreprises de 50 à 299 salariés, ou appartenant à un groupe de 50 à 299 salariés, les conditions d’accès direct à l'aide sont désormais identiques à celles des moins de 50 salariés, sans nécessité de négociation préalable. Parallèlement, ces entreprises sont incitées à négocier sur le contrat de génération : elles devront ainsi être couvertes par un accord collectif ou, à défaut, par un plan d’action ou par un accord de branche étendu.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 - S’agissant du volet conventionnel du contrat de génération, les conditions de l’obligation nouvelle de couverture par un accord collectif ou un plan d’action pour les entreprises de 50 à 299 salariés sont facilitées par les dispositions précisées par le décret n° 2015-249 du 3 mars 2015 portant diverses modifications des dispositions relatives au contrat de génération :
 
@@ -4193,7 +4080,6 @@ Ces crédits ont servi à financer les dispositifs suivants :
 - les exonérations de cotisations sociales des bassins d’emplois à redynamiser (2.5) ;
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2015 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 119 -->
 
 - les exonérations de cotisations sociales en zone de restructuration de la défense (2.6). 2.1. L’ALLOCATION TEMPORAIRE DÉGRESSIVE (ATD)
 
@@ -4236,7 +4122,6 @@ La dépense 2015 a permis de financer un total de 19,4 millions d’heures d’a
 À titre de comparaison, 26,2 millions d’heures avaient été financées en 2014 (hors APLD).
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Ce dépassement de la LFI a notamment été financé par un rattachement de fonds de concours à hauteur de 108,75 M€ en provenance de l’Unédic au titre de l’avance effectuée par l’État de la part Unédic des heures payées.
 
@@ -4263,7 +4148,6 @@ L’accord national interprofessionnel (ANI) du 8 décembre 2014 et la conventio
 Les effets du nouvel accord des partenaires sociaux pour le CSP à compter de l’année 2015 entraînent la baisse du coût mensuel de l’indemnité et la prise en charge par les employeurs d’une part du surcoût du financement de l’allocation pour les bénéficiaires qui avaient entre 1 et 2 ans d’ancienneté au moment de leur licenciement.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2015 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 121 -->
 
 Pour les entrées réalisées en 2015 dans le dispositif, l’État a procédé au versement de 80 M€.
 
@@ -4310,7 +4194,6 @@ Cette dépense constitue, en nomenclature, un transfert aux entreprises.
 Les zones de restructuration de la défense (ZRD) ont été instaurées afin d’accompagner les conséquences économiques de la réorganisation de la carte militaire, par le biais d’exonérations fiscales et sociales accordées aux entreprises qui s’installent et créent de l’activité dans ces zones en reconversion. Les ZRD se répartissent en deux catégories selon le degré de difficulté économique rencontré par les territoires concernés après le départ de certaines installations militaires.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Afin de tenir compte des dispositions de la loi de programmation militaire 2014-2019, la loi de finances rectificative pour 2013 a prolongé jusqu’en 2019 la possibilité de délimiter par arrêté pour chaque année les zones d’emploi et les communes concernées par les restructurations des armées à venir.
 
@@ -4349,7 +4232,6 @@ Cette dépense constitue, en nomenclature, un transfert aux entreprises.
 Les crédits de fonctionnement prévus en LFI pour 2015 pour cette action s’élevaient à 8,64 M€ en autorisations d’engagement et en crédits de paiement. Les dépenses de fonctionnement 2015 au titre de cette action se sont élevées à 7,93 M€ en autorisations d’engagement et 18,98 M€ en crédits de paiement.
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2015 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 123 -->
 
 Cependant, des dépenses relevant du titre 6 ont été imputés par erreur sur le titre 3, pour un montant de 0,83 M€ en autorisations d’engagement et 1,38 M€ en crédits de paiement. Après retraitement des erreurs d’imputation, les dépenses réelles s’élèvent à 7,11 M€ en autorisations d’engagement et 17,61 M€ en crédits de paiement.
 
@@ -4388,7 +4270,6 @@ Cependant, des dépenses au titre des compétences-clés ont été imputées par
 Afin de soutenir les entrées en apprentissage dans les très petites entreprises (TPE) et dans le cadre du plan de mobilisation pour l’apprentissage, l’aide TPE-Jeunes apprentis, créée par le décret n°2015-773 du 26 juin 2015, permet de couvrir l’ensemble de la rémunération et des cotisations sociales pendant la première année de contrat. Elle concerne les contrats conclus à partir du 1er juin 2015. Cette aide, annoncée et mise en œuvre en cours d’année 2015, n’a en conséquence pas fait l’objet de dotation budgétaire en LFI 2015. Une convention passée avec la direction de la communication des ministères chargés des affaires sociales a permis de financer des actions de communication autour de ce dispositif, pour un montant de 1,08 M€ en autorisations d’engagement et en crédits de paiement.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 #### ACTIONS ADAPTÉES AUX BESOINS DES PERSONNES ILLETTRÉES ET DES PERSONNES SOUS MAIN DE JUSTICE
 
@@ -4420,7 +4301,6 @@ L’écart à la budgétisation est lié à la dépense afférente au projet Dok
 Les crédits d’intervention prévus en LFI pour 2015 pour cette action s’élevaient à 1 518,19 M€ en autorisations d’engagement et en crédits de paiement. Les dépenses d’intervention 2015 au titre de cette action se sont élevées à 1 420,72 M€ en autorisations d’engagement et 1 492,56 M€ en crédits de paiement. Toutefois, après retraitement des erreurs d’imputation, la consommation s’élève à 1 875,82 M€ en autorisations d’engagement et1 877,90 M€ en crédits de paiement.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2015 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 125 -->
 
 Ces crédits ont été utilisés pour couvrir la participation de l’État dans les dispositifs suivants :
 
@@ -4467,7 +4347,6 @@ Les crédits en faveur du développement de l’alternance financent les différ
 - parcours d’accès aux carrières des fonctions publiques territoriales, hospitalière et de l’État (PACTE) (1.3) ;
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### 1.1 LES CONTRATS D’APPRENTISSAGE
 
@@ -4510,7 +4389,6 @@ Hors opérations d’apurement de dettes anciennes, le montant versé aux organi
 Cette dépense constitue, en nomenclature, un transfert aux entreprises.
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2015 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 127 -->
 
 ### 1.2 LES CONTRATS DE PROFESSIONNALISATION
 
@@ -4555,7 +4433,6 @@ Les crédits en faveur de la réduction des inégalités dans l’accès à la f
 - les subventions à divers organismes de formation professionnelle dans le cadre des contrats de plan État-région (2.2) ;
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 - l’aide à la mobilité des jeunes à travers le programme franco-allemand d’échanges de jeunes et d’adultes en formation initiale et continue (2.3) ;
 
@@ -4606,7 +4483,6 @@ La dépense s’est établie à 0,53 M€ en autorisations d’engagement et 0,6
 Cette dépense constitue, en nomenclature, un transfert aux autres collectivités.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2015 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 129 -->
 
 ### 2.4. GROUPEMENT D’INTÉRÊT PUBLIC EUROPE ÉDUCATION FRANCE FORMATION, « 2E2F » (ANCIENNEMENT L’AGENCE SOCRATES / LEONARDO)
 
@@ -4641,7 +4517,6 @@ Des dépenses ont par ailleurs été réalisées en titre 6 sur des dispositifs,
 En nomenclature, ces dépenses constituent des transferts aux autres collectivités.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 \3. ASSOCIATION POUR LA FORMATION PROFESSIONNELLE DES ADULTES
 
@@ -4676,7 +4551,6 @@ Cette dépense constitue, en nomenclature, un transfert aux collectivités terri
 Le compte personnel de formation est une nouvelle modalité d’accès à la formation créée par la loi n° 2014-288 du 5 mars 2014 relative à la formation professionnelle, à l’emploi et à la démocratie sociale. Un système d’information permet depuis le 1er janvier 2015 de mettre à la disposition des titulaires des comptes et des financeurs un portail avec les fonctionnalités suivantes : un site d’information, un applicatif de gestion des listes de certifications éligibles au CPF, les opérations de mobilisation du compte en débit et crédit et l’accès au dossier des formations suivies dans le cadre du CPF et plus largement du passeport « orientation formation compétences ». Le coût de la mise en place de ce SI a été estimé à 32,5 M€ entre 2014 et 2017 à la fois pour la construction du SI et pour son fonctionnement, avec un cofinancement État-FPSPP. Ce cofinancement prend la forme d’une convention prévoyant une subvention à la Caisse des dépôts et consignations (CDC), désignée par la loi comme opérateur teneur du CPF. La dotation budgétaire pour ce projet au titre de 2015 s’élève à 3 M€ en autorisations d’engagement et en crédits de paiement. Cette convention s’est traduite en 2015 par un engagement à hauteur de 9 M€ et un paiement à hauteur de 3 M€.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2015 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 131 -->
 
 Par ailleurs, d’autres dépenses d’intervention sont intervenues et correspondent à des subventions à des CARIF OREF et à l'ONISEP, pour la mise à disposition de référentiels de formation à hauteur de 0,35 M€ en autorisations d’engagement et 0,68 M€ en crédits de paiement.
 
@@ -4717,7 +4591,6 @@ Cette dépense, comptabilisée en titre 7 à la suite d’une erreur d’imputat
 Les dépenses de fonctionnement relatives à l’action 3 s’établissent en 2015 à 1,72 M€ en autorisations d’engagement et 1,40 M€ en crédits de paiement. Toutefois, cette consommation correspond à des dépenses d'intervention et donc à des erreurs d’imputation.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p132-t150 pages=132 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -4765,7 +4638,6 @@ Les dispositifs d’aide concernés sont les suivants :
 La consommation de crédits au titre de ces exonérations s’élève à 123,95 M€ en autorisations d’engagement et 124 M€ en crédits de paiement.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2015 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 133 -->
 
 1.1. L'EXONÉRATION DE COTISATIONS PATRONALES À L’EMBAUCHE DU 2 E AU 50
 
@@ -4816,7 +4688,6 @@ Cette dépense constitue, en nomenclature, un transfert aux entreprises.
 Les aides à la création et à la reprise d’entreprise se composent de cinq catégories de dispositifs :
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 - le nouvel accompagnement pour la création et la reprise d’entreprise (NACRE) (1.1.) ;
 
@@ -4859,7 +4730,6 @@ Le FCS intervient, soit en dotant des fonds de garantie existants soit par engag
 S'agissant de la garantie dite « classique », les données disponibles font état d’une croissance de l’activité. En particulier, pour le FOGEFI (Fonds solidaire de garantie pour l’entreprenariat féminin et l’insertion, géré par France active garantie), on constate que 15 235 projets ont été financés en 2015 (+10,5 % par rapport à 2014) pour un montant global de prêts garantis de 108 961K€ (+12,7 % par rapport à 2014). Pour les fonds « Loi Galland », les données indiquent que 4 044 projets ont été garantis (+2,4 % par rapport à 2014). À ce stade, l’impact sur l’emploi est connu pour le seul FOGEFI : en 2015, le FCS a permis la création ou la consolidation de 29 203 emplois (-0,5 % par rapport à 2014). Les dotations au FOGEFI et aux fonds dits « Loi Galland » ont représenté 40 % de la dotation totale du FCS.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2015 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 135 -->
 
 S’agissant du volet microcrédit personnel, les données provisoires indiquent que le FCS a permis la garantie d’environ15 000 prêts en 2015 (activité comparable à celle de 2014) ; en cumulé, ce nombre s’élève à près de 84 000 prêts depuis 2006.
 
@@ -4902,7 +4772,6 @@ Les aides au développement des nouvelles formes d’emploi se composent de quat
 Par type d’aide, la justification se décline de la façon suivante :
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### 2.1. CONVENTIONS POUR LA PROMOTION DE L’EMPLOI (CPE)
 
@@ -4947,7 +4816,6 @@ En LFI pour 2015, il était alloué une enveloppe de 0,71 M€ en autorisations 
 À la suite aux annonces faites par le Premier ministre le 9 juin 2015 dans le cadre du programme « Tout pour l'emploi dans les TPE et PME », le décret n° 2015-806 du 3 juillet 2015 a institué une aide à l'embauche d'un premier salarié. Annoncée et mise en œuvre en 2015, elle n'a en conséquence pas été budgétée en LFI 2015.
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2015 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 137 -->
 
 En 2015, 17 278 dossiers de demandes d'aide ont été reçues par l'ASP.
 
@@ -4988,7 +4856,6 @@ La dépense constatée s’établit à 0,09 M€ en autorisations d’engagement
 Ces dépenses constituent un transfert aux entreprises et aux autres collectivités.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 OPÉRATEURS PLR 2015 -->
 
 ## OPÉRATEURS
 
@@ -5036,7 +4903,6 @@ Ces dépenses constituent un transfert aux entreprises et aux autres collectivit
 Rappel du schéma d’emplois 2015 en ETP -1
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2015 Accompagnement des mutations économiques et développement de OPÉRATEURS Programme n° 103 l'emploi 139 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -5080,7 +4946,6 @@ L’écart à la budgétisation s’explique par des engagements et paiements co
 (1) soumis à certification du commissaire aux comptes
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 OPÉRATEURS PLR 2015 -->
 
 <!-- tableau id=p140-t130 pages=140 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -5128,7 +4993,6 @@ Avertissement
 (1) La réalisation 2014 reprend la présentation du RAP 2014. (2) La prévision 2015 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2015 ou, le cas échéant, en Loi de finances rectificatives 2015.
 
 <!-- p. 141 -->
-<!-- entete-page: PROGRAMME 111 -->
 
 # Amélioration de la qualité de l'emploi et des relations du travail
 
@@ -5147,7 +5011,6 @@ Avertissement
 <!-- /sommaire -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -5174,7 +5037,6 @@ Enfin, l’année 2015 a été marquée, dans le domaine de la santé et sécuri
 Conformément à l’engagement du ministre, un groupe de suivi spécifique « réforme du mode de désignation » a ainsi été mis en place, piloté par la direction générale du travail, comprenant les partenaires sociaux et les représentants des ministères concernés (Justice et Agriculture). Ce groupe de suivi s’est réuni à huit reprises, entre le 23 avril et le 23 novembre 2015. Ces travaux ont permis de déterminer les modalités juridiques et les principes structurants des modalités opérationnelles du nouveau mode de désignation des conseillers prud’hommes.
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2015 Amélioration de la qualité de l'emploi et des relations du travail RAPPORT ANNUEL DE PERFORMANCES Programme n° 111 143 -->
 
 En matière de démocratie sociale, plusieurs étapes importantes ont été franchies dont certaines sont liées à la mise en œuvre de la loi du 5 mars 2014 relative à la formation professionnelle, à l’emploi et à la démocratie sociale, tandis que d’autres résultent de l’adoption de la loi relative au dialogue social et à l’emploi du 17 août 2015.
 
@@ -5205,7 +5067,6 @@ Plusieurs mesures d'application ont d'ores et déjà été introduites :
 - les décrets des 25 novembre et 7 décembre 2015 relatifs à l'épargne salariale.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 La lutte contre le travail illégal a constitué une priorité majeure pour le ministère en 2015, laquelle s’est traduite dans les plans d’action des régions et dans le plan national interministériel de lutte contre le travail illégal. Ce plan vise à concentrer les actions de contrôle sur les infractions les plus graves et les plus complexes et à consolider les approches préventives, notamment avec les branches professionnelles et les partenaires sociaux. La lutte contre les fraudes aux règles du détachement de travailleurs salariés est une priorité réaffirmée. En 2015, les services ont mis en œuvre les dispositions de la loi du 10 juillet 2014 visant à lutter contre la concurrence sociale déloyale. La loi du 6 août 2015 pour la croissance, l’activité et l’égalité des chances économiques a renforcé les mesures de lutte contre la fraude au détachement et donné des moyens nouveaux aux agents de contrôle avec la suspension des prestations de service internationales (PSI) en cas de fraude grave aux principes fondamentaux du code du travail.
 
@@ -5234,7 +5095,6 @@ La réussite de cette politique repose aussi sur la nouvelle organisation du sys
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2015 Amélioration de la qualité de l'emploi et des relations du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 111 145 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5279,7 +5139,6 @@ Commentaires techniques
 Source des données : DGT / ANACT
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 Mode de calcul : Il s’agit de la proportion de temps opérationnel de l’ANACT et de l’ensemble du réseau ANACT / ARACT consacrée à chaque thématique, au regard du temps opérationnel total. Les trois thématiques prioritaires fixées par le contrat d’objectifs et de performance (COP) pour 2014-2017, signé entre l’État et l’ANACT le 26 novembre 2013, sont les suivantes :
 
@@ -5312,7 +5171,6 @@ Mode de calcul : l’indicateur, calculé via les données fournies par le syst�
 S'agissant de l'indicateur 2.1, la réalisation 2015 demeure inchangée par rapport aux années précédentes. L'écart à la prévision s’explique principalement par l’effet du report partiel au 1 er juillet 2016 de la mise en œuvre du compte personnel de prévention de la pénibilité, et, en régions, du report à l’année 2016 de l’élaboration des troisièmes plans régionaux santé au travail. Conjugué aux effets de la recomposition en cours des associations régionales pour l’amélioration des conditions de travail (ARACT) sur le modèle de la nouvelle carte de l’administration déconcentrée de l’État, ce dernier report a retardé le lancement en région des actions portant sur les priorités du troisième Plan santé au travail (PST 3) et, partant, du COP de l’ANACT. S'agissant de l'indicateur 2,2, la prise en compte de la problématique amiante se situe « historiquement » à hauteur de 4 % des contrôles de chantiers. L’ambition en 2015 était d’augmenter progressivement cette part en intégrant une approche plus ciblée de ces contrôles sans générer un désinvestissement des contrôles de chantiers sur les autres thématiques.  La mise en place progressive des réseaux régionaux de risques particuliers centrés sur la prévention du risque amiante en 2015 a conforté cette approche et permis une légère augmentation des contrôles de chantier portant sur l’amiante.
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2015 Amélioration de la qualité de l'emploi et des relations du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 111 147 -->
 
 ### OBJECTIF N° 3
 
@@ -5358,7 +5216,6 @@ La réalisation 2015 est supérieure à la prévision établie à l’occasion d
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 Commentaires techniques
 
@@ -5401,7 +5258,6 @@ S'agissant de l'indicateur 4,1, de même que pour la négociation de branche, on
 S'agissant de l'indicateur 4.2,l’année 2015 est marquée par une baisse de la part des accords de branche étendus en moins de six mois même si le nombre d’accords étendus connaît lui une augmentation (767 textes contre 642 en 2014). Plusieurs facteurs peuvent justifier ce repli après plusieurs années de progression. En premier lieu, malgré une légère baisse, le nombre de demandes d’extension reste toujours à un niveau élevé (804 demandes contre 901 en 2014). Par ailleurs, les accords  soumis à l’extension portent souvent sur des thématiques variées, techniques et complexes nécessitant de recueillir l’avis de plusieurs administrations.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2015 Amélioration de la qualité de l'emploi et des relations du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 111 149 -->
 
 En second lieu, un certain nombre de dossiers a nécessité des arbitrages politiques ce qui a entraîné un allongement conséquent de la procédure d’extension. Il s’agit par exemple d’accords conclus dans le secteur des transports routiers, dans le secteur sanitaire et social, dans la branche du salarié du particulier employeur ou encore dans celle de l’architecture.
 
@@ -5448,7 +5304,6 @@ Source des données : DGT (base TADEES)
 Mode de calcul : Cet indicateur vise à mesurer l’évolution de l’implication des services d’inspection du travail sur des infractions complexes à fort enjeu. En effet, le fort développement de la prestation de service internationale génère un risque accru de fraude au détachement de travailleurs, préjudiciable aux salariés concernés mais également à la compétitivité des entreprises du fait d’une concurrence déloyale.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -5457,7 +5312,6 @@ S'agissant de l'indicateur 5.1, la réalisation 2015 est très légèrement en d
 L'indicateur 5.2 a comptabilisé un total de 256 amendes administratives et procès verbaux. Cet indicateur couvre un nouveau périmètre puisqu’il comptabilise les amendes administratives à compter de juillet 2015 (139). En effet, le système d’inspection s’est saisi très rapidement des nouveaux leviers offerts par le d écret n° 2015-364 du 30 mars 2015, pour sanctionner la fraude au détachement. En outre, le nombre de procès verbaux comptabilisé est identique à celui de 2014 (117).
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2015 Amélioration de la qualité de l'emploi et des relations du travail PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 111 151 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5504,7 +5358,6 @@ L'indicateur 5.2 a comptabilisé un total de 256 amendes administratives et proc
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -5539,7 +5392,6 @@ L'indicateur 5.2 a comptabilisé un total de 256 amendes administratives et proc
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2015 Amélioration de la qualité de l'emploi et des relations du travail PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 111 153 -->
 
 <!-- tableau id=p153-t237 pages=153 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -5564,7 +5416,6 @@ L'indicateur 5.2 a comptabilisé un total de 256 amendes administratives et proc
 (*) y.c. FDC et ADP
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -5588,7 +5439,6 @@ L'indicateur 5.2 a comptabilisé un total de 256 amendes administratives et proc
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2015 Amélioration de la qualité de l'emploi et des relations du travail PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 111 155 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES5
 
@@ -5613,20 +5463,16 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2015 Amélioration de la qualité de l'emploi et des relations du travail PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 111 155 -->
 
 [^5]: 5 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 [^6]: 6 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2015 ou 2014) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2015 Amélioration de la qualité de l'emploi et des relations du travail JUSTIFICATION AU PREMIER EURO Programme n° 111 157 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5671,7 +5517,6 @@ Les crédits prévus par le programme 111 dans le projet de loi de finances pour
 L'arrêté du 12 février 2015 portant report de crédits a ouvert 20 M€ d'AE au profit du programme 111 afin d'abonder la ligne "Paritarisme et formation syndicale" et permettre ainsi l'engagement de la première convention triennale conclue avec le fonds paritaire, fonds qui a été introduit par la loi n° 2014-288 du 5 mars 2014 relative à la formation professionnelle, à l'emploi et à la démocratie sociale.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Les arrêtés du 27 mars 2015 portant report de crédits ont ouvert 10 778 € d'AE et 2 088 714 € de CP au profit du programme 111 afin d'abonder principalement les lignes "Formation des conseillers prud'hommes" et "Représentativités syndicale et patronale".
 
@@ -5714,7 +5559,6 @@ L’année 2017 constitue une année charnière qui mobilise des crédits liés 
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2015 Amélioration de la qualité de l'emploi et des relations du travail JUSTIFICATION AU PREMIER EURO Programme n° 111 159 -->
 
 ### COÛT ET DURÉE DU PROJET
 
@@ -5760,7 +5604,6 @@ L'écart entre la prévision et l'exécution 2015 est essentiellement lié au re
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p160-t161 pages=160 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -5796,7 +5639,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2015 + reports 2014 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2015 Amélioration de la qualité de l'emploi et des relations du travail JUSTIFICATION AU PREMIER EURO Programme n° 111 161 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -5815,7 +5657,6 @@ Les engagements restant à couvrir par des paiements en 2015 et ultérieurement 
 - et 0,3 M€ sur les dépenses en matière d'aide au développement de la négociation collective dans les services déconcentrés.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5857,7 +5698,6 @@ Les crédits d'intervention de cette action ont concerné le Fonds pour l'améli
 Les crédits destinés au FACT, qui correspondent à un "transfert aux entreprises", ont été consommés à hauteur de 2,13 M€. Ces crédits ont permis à l'ANACT de sélectionner, d'instruire et de conventionner avec notamment des entreprises présentant des projets améliorant les conditions de travail et contribuant ainsi à une meilleure prévention des risques professionnels. Les autres dépenses d'intervention ont permis la passation, soit par l'administration centrale, soit par les services déconcentrés, de conventions d'études et de recherche avec divers organismes compétents en matière de santé et de sécurité au travail. Ces dépenses qui intéressent la ligne "Recherche et exploitation des études" ont été conformes aux prévisions, avec des taux de consommation de 87 % des AE et 88 % des CP inscrits en LFI.
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2015 Amélioration de la qualité de l'emploi et des relations du travail JUSTIFICATION AU PREMIER EURO Programme n° 111 163 -->
 
 <!-- tableau id=p163-t175 pages=163 -->
 - **Titre** : ACTION N° 02 Qualité et effectivité du droit
@@ -5896,7 +5736,6 @@ Ces crédits d'intervention ont concerné les actions relatives à la formation 
 L'exécution ne présente pas d'écart notable avec les prévisions, à l'exception de la ligne "Formation des conseillers prud'hommes" sur laquelle les crédits de paiement consommés sont inférieurs aux prévisions en raison du retard constaté dans la transmission des pièces justificatives permettant le paiement des jours de formation (le taux de consommation des CP inscrits en LFI est de 76 %).
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p164-t162 pages=164 -->
 - **Titre** : ACTION N° 03 Dialogue social et démocratie sociale
@@ -5934,7 +5773,6 @@ La mise en œuvre des procédures de passation des marchés permettant l'organis
 Les dépenses d'investissement de cette action sont liées au système d'information mis en place dans le cadre du projet de mesure de l'audience des organisations syndicales.
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2015 Amélioration de la qualité de l'emploi et des relations du travail JUSTIFICATION AU PREMIER EURO Programme n° 111 165 -->
 
 <!-- tableau id=p165-t150 pages=165 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -5974,7 +5812,6 @@ L'exécution sur la ligne "Aide au développement de la négociation collective"
 Les dépenses d'intervention de cette action concernent le dispositif expérimental du Fonds national de soutien relatif à la pénibilité, créé par l'article 86 de la loi du 9 novembre 2010 portant réforme des retraites. La consommation négative constatée en autorisation d'engagement (-3,5 M€) correspond à la clôture de l'engagement juridique portant la subvention de l'État à ce fonds qui a été définitivement clos en 2015.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 OPÉRATEURS PLR 2015 -->
 
 ## OPÉRATEURS
 
@@ -6024,7 +5861,6 @@ Les transferts ont concerné l'Institut de Veille Sanitaire (InVS) à hauteur de
 Rappel du schéma d’emplois 2015 en ETP -1
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2015 Amélioration de la qualité de l'emploi et des relations du travail OPÉRATEURS Programme n° 111 167 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -6051,7 +5887,6 @@ Tirant les enseignements de ces expérimentations, l’ANACT a en 2015 pu concev
 La thématique « QVT » a représenté, en 2015, 40 % du temps opérationnel du réseau ANACT-ARACT. Conformément aux objectifs du COP, la majorité des interventions (80 %) a été effectuée dans des entreprises de moins de 250 salariés dont 43 % dans les entreprises de moins de 50 salariés.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 OPÉRATEURS PLR 2015 -->
 
 ### Priorité 2 : Prévenir la pénibilité pour favoriser un maintien durable en emploi
 
@@ -6074,7 +5909,6 @@ Il s’agit de favoriser le développement d’une approche proactive de préven
 Par ailleurs, au titre du troisième plan santé au travail (PST 3), l’ANACT est un partenaire majeur et porteur d’actions-phare sur des thématiques prioritaires. Le réseau ANACT-ARACT s’est fortement impliqué, au premier semestre 2015, dans le processus d’élaboration du PST 3, mené sur la base d’orientations innovantes adoptées par consensus entre les partenaires sociaux au sein du Conseil d’orientation des conditions de travail (COCT). L’Agence sera l’un des principaux acteurs de ce plan, qui couvrira la période 2016-2020, et dont elle pilote neuf actions. Les objectifs opérationnels prioritaires et les actions du PST 3 sont en pleine cohérence avec les priorités du COP et certaines actions-phare sont communes aux deux programmations.
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2015 Amélioration de la qualité de l'emploi et des relations du travail OPÉRATEURS Programme n° 111 169 -->
 
 <!-- tableau id=p169-t157 pages=169 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -6127,7 +5961,6 @@ Par ailleurs, au titre du troisième plan santé au travail (PST 3), l’ANACT e
 Les principales différences entre le budget initial 2015 et le compte financier 2015 sont liés à une baisse des recettes en matière de partenariat (ressources propres) entraînant une baisse des reversements attribués aux ARACT (fonctionnement).
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 OPÉRATEURS PLR 2015 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -6171,7 +6004,6 @@ Le cœur de l’action de l’ANSES est l’évaluation des risques sanitaires. 
 Sur le champ Santé Travail, les grandes orientations annuelles sont définies au sein des cinq comités d’orientations thématiques (COT Santé Travail pour le programme 111) associant la direction de l’ANSES, le ou le(s) ministères concerné(s), les membres du conseil d’administration et les parties prenantes extérieures. Ces orientations s’appuient sur celles du COP 2012-2017 et des deux plans nationaux santé environnement (PNSE) et santé travail (PST).
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2015 Amélioration de la qualité de l'emploi et des relations du travail OPÉRATEURS Programme n° 111 171 -->
 
 En 2015, les travaux menés par l’ANSES s’inscrivent dans la poursuite des grandes orientations du COP : 1/ Les travaux relatifs au risque chimique.La prévention du risque chimique – la principale priorité – qui se traduit par des actions concernant :
 
@@ -6202,7 +6034,6 @@ En 2015, les travaux menés par l’ANSES s’inscrivent dans la poursuite des g
 - l’exploitation des données du réseau national de vigilance et de prévention des pathologies professionnelles (RNV3P) à des fins de vigilance sur les risques professionnels et les pathologies liées au travail et d’exploitation de données pour les saisines de l’agence. En 2015, l’ANSES a étroitement collaboré à l’élaboration de troisième Plan santé au travail (PST3) et à ce titre, a été désigné pilote ou co-pilote de certaines des actions du plan.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 OPÉRATEURS PLR 2015 -->
 
 <!-- tableau id=p172-t138 pages=172 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -6219,7 +6050,6 @@ En 2015, les travaux menés par l’ANSES s’inscrivent dans la poursuite des g
 (1) La réalisation 2014 reprend la présentation du RAP 2014. (2) La prévision 2015 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2015 ou, le cas échéant, en Loi de finances rectificatives 2015 (3) Selon les informations fournies dans le RAP du programme chef de file pour cet opérateur 206 / Sécurité et qualité sanitaires de l'alimentation .
 
 <!-- p. 173 -->
-<!-- entete-page: PROGRAMME 155 -->
 
 # Conception, gestion et évaluation des politiques de l'emploi et du travail
 
@@ -6238,7 +6068,6 @@ En 2015, les travaux menés par l’ANSES s’inscrivent dans la poursuite des g
 <!-- /sommaire -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -6267,7 +6096,6 @@ En 2015, dans le double contexte de maîtrise de la dépense publique et de mise
 La gestion rigoureuse des emplois et de la masse salariale a permis, dans un contexte très tendu, de respecter le plafond d’autorisations d’emploi et l’enveloppe de masse salariale votés par le Parlement. Le taux de consommation des crédits de personnel a été optimisé et s’est élevé à 99,32 % des crédits disponibles. Le projet « pour un ministère fort » a permis d’affecter des moyens particuliers aux DIRECCTE et à l’Institut national du travail, de l’emploi et de la formation professionnelle (INTEFP), pour la mise en œuvre du plan de réorganisation de l’inspection du travail et de rénovation de la conduite des politiques publiques portées par le ministère.
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2015 Conception, gestion et évaluation des politiques de l'emploi et du travail RAPPORT ANNUEL DE PERFORMANCES Programme n° 155 175 -->
 
 En matière de dépenses immobilières, l’année 2015 a été marquée par la consolidation du regroupement des services d’administration centrale, avec l’abandon de quatre sites secondaires représentant 2 500 m².
 
@@ -6278,7 +6106,6 @@ Dans un contexte économique en mutation, où les questions d’emploi et de tra
 Enfin, l’année 2015 constitue une année charnière pour l’assistance technique du fond social européen (FSE) portée par le programme 155. La programmation 2007-2013 s’est en effet achevée en gestion au 31 décembre 2015 avec un total sur la période de 81,7 M€ de crédits de paiement consommés.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6303,7 +6130,6 @@ Enfin, l’année 2015 constitue une année charnière pour l’assistance techn
 ### INDICATEUR 3.2 Notoriété des travaux d’études, statistiques, recherche et évaluation
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2015 Conception, gestion et évaluation des politiques de l'emploi et du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 155 177 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6339,7 +6165,6 @@ Commentaires techniques
 Source des données : direction des ressources humaines (DRH) Mode de calcul : les données font l’objet d’un recensement national. Les directions régionales recueillent le nombre de bénéficiaires de l’obligation d’emploi de chaque unité territoriale ainsi que celui de leur siège. L’administration agrège l’ensemble des remontées régionales et collecte les données pour ses propres effectifs. Les bénéficiaires de l’obligation d’emploi sont définis aux articles L.5212-13 et L.5212-15 du code du travail. Les bénéficiaires de l’obligation d’emploi (BOE) sont comptabilisés au 1 er janvier de chaque année. Chaque agent compte pour une unité quelle que soit sa quotité de travail. Le taux d’emploi présenté ici, encore estimatif, est calculé sur l’effectif total rémunéré (effectif physique). Il intègre les dépenses associées donnant lieu à unités déductibles de l’ensemble de l’effectif. Il s’agit du taux d’emploi légal au sens du FIPHFP. Le taux de réalisation ne pourra être consolidé qu’au deuxième trimestre 2016, lors de la déclaration nationale au FIPHFP.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -6380,7 +6205,6 @@ Le numérateur couvre l’ensemble des dépenses de titre 3 suivantes : achats P
 - d’un coût moyen par catégorie en 2015. Le dénominateur est établi par l’inventaire des comptes nominatifs de messagerie. Cet inventaire a fait l’objet d’une fiabilisation renforcée en RAP 2015.
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2015 Conception, gestion et évaluation des politiques de l'emploi et du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 155 179 -->
 
 ### INDICATEUR 2.2 transversal Efficience de la gestion immobilière
 
@@ -6422,7 +6246,6 @@ Les résultats relatifs à la réalisation 2015 sont, comme en 2014, communs aux
 2.1 : le résultat du ratio d’efficience bureautique présenté en 2015 traduit le renouvellement d’ampleur des ressources bureautiques (serveurs et logiciels), dans le cadre de la construction d’une infrastructure informatique commune aux secteurs santé, affaires sociales, jeunesse, sport, vie associative, travail et emploi. Après une année 2014 marquée par les travaux préparatoires d’ingénierie et d’acquisition de matériels nécessités par cette importante remise à niveau, 2015 a été consacrée à la poursuite de la mise en œuvre de ces travaux, reposant pour une part essentielle sur des marchés interministériels.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 2.2 : S’agissant du ratio entretien courant / SUB, l’année 2015 a été l’année de consolidation des implantations immobilières pour l’administration centrale des ministères sociaux. Après la démarche de regroupement et de densification des sites de Mirabeau et de Montparnasse, et la fin des travaux de réaménagement du site de Duquesne engagés les années antérieures, l’objectif de libérer l’ensemble de quatre sites secondaires, représentant 2 500 m², moyennant un complément de surface sur le site Montparnasse Sud-pont de moins de 970 m², a été atteint. Ces libérations et le relogement des services dans les sites principaux permettent de réaliser des économies de périmètre sur les loyers et l’entretien courant pour un montant de 0,73 M€ (en année pleine). Ces réductions des coûts accompagnées d’efforts de mutualisation et de rationalisation, réalisés dans les dépenses d’entretien courant des quatre sites principaux, ont permis d’obtenir un ratio d’entretien courant/SUB légèrement inférieur aux prévisions puisqu’il est de 28,85 € au lieu des 29,69 € des prévisions actualisées du PAP 2016.
 
@@ -6459,7 +6282,6 @@ Source des données : direction de l’animation de la recherche, des études et
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2015 Conception, gestion et évaluation des politiques de l'emploi et du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 155 181 -->
 
 Commentaires techniques
 
@@ -6472,7 +6294,6 @@ L’indicateur 3.1 tel qu’il a été défini porte sur les publications récur
 Concernant l’indicateur 3.2, il montre une augmentation significative des retombées média sur un an. Cette progression est liée notamment aux actions de valorisation des productions mises en place dans une conjoncture économique et sociale où les questions d’emploi et de travail sont au premier plan.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -6515,7 +6336,6 @@ Concernant l’indicateur 3.2, il montre une augmentation significative des reto
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2015 Conception, gestion et évaluation des politiques de l'emploi et du travail PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 155 183 -->
 
 <!-- tableau id=p183-t256 pages=183 lignes="Prévision LFI 2015|Consommation 2015" -->
 - **Titre** : 2015 / CRÉDITS DE PAIEMENT
@@ -6554,7 +6374,6 @@ Concernant l’indicateur 3.2, il montre une augmentation significative des reto
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -6601,7 +6420,6 @@ Concernant l’indicateur 3.2, il montre une augmentation significative des reto
 <!-- /tableau -->
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2015 Conception, gestion et évaluation des politiques de l'emploi et du travail PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 155 185 -->
 
 <!-- tableau id=p185-t237 pages=185 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -6641,7 +6459,6 @@ Concernant l’indicateur 3.2, il montre une augmentation significative des reto
 <!-- /tableau -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -6685,7 +6502,6 @@ Concernant l’indicateur 3.2, il montre une augmentation significative des reto
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2015 Conception, gestion et évaluation des politiques de l'emploi et du travail PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 155 187 -->
 
 <!-- tableau id=p187-t138 pages=187 -->
 - **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
@@ -6743,7 +6559,6 @@ Concernant l’indicateur 3.2, il montre une augmentation significative des reto
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 <!-- tableau id=p188-t190 pages=188 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -6754,7 +6569,6 @@ Concernant l’indicateur 3.2, il montre une augmentation significative des reto
 <!-- /tableau -->
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2015 Conception, gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 189 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6807,7 +6621,6 @@ Concernant l’indicateur 3.2, il montre une augmentation significative des reto
 <!-- /tableau -->
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Les écarts entre le PLF 2015 et la LFI 2015 correspondent à une minoration des crédits de 1 431 940 € consécutive à l’adoption d’amendements pris pendant l’examen de loi de finances. Ils se décomposent ainsi  :
 
@@ -6852,7 +6665,6 @@ Le décret n°2015-1596 du 7 décembre 2015 concerne le transfert de crédits de
 Le décret n°2015-487 du 28 avril 2015  d’un montant de 27 965 660 € en AE et 38 284 857 € en CP du programme 155 vers le programme 124 « Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative » fait suite à la décision de mutualiser à compter de la gestion 2014 les fonctions support en administration centrale des trois ministères du champ social disposant d’un secrétariat général commun. Ce transfert permet chaque année de couvrir l’ensemble des dépenses de fonctionnement courant d’immobilier, de bureautique, d’infrastructures informatiques ainsi que les projets et la maintenance applicatives des directions supports.
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2015 Conception, gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 191 -->
 
 Le décret n°2015-1466 du 10 novembre 2015 d’un montant de 36 000 € en AE et CP à destination du programme 307 « Administration territoriale » de la mission « Administration générale et territoriale de l’état » est consécutif au transfert, en LFI 2014 du programme 134 «  Développement des entreprises et du tourisme » vers le programme 155 , des crédits liés au fonctionnement des six commissaires au redressement productif (CRP) qui ne sont pas rattachés aux DIRECCTE mais aux Secrétariats généraux aux affaires régionales (SGAR).
 
@@ -6893,7 +6705,6 @@ En 2015, 3 fonds de concours ont abondé le programme 155 :
 1-1-00863 - Contribution du FSE à l’assistance technique (AT) : ce fonds porte les crédits cofinançant des projets sous maîtrise d’ouvrage de l’État ainsi que les crédits cofinançant les dépenses d’assistance technique de l’État mises en œuvre en tout ou partie par recours aux marchés publics dans le cadre de projets FSE.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p192-t140 pages=192 -->
 - **Titre** : La répartition des ouvertures de crédits sur ces fonds est la suivante :
@@ -6953,7 +6764,6 @@ Les  crédits mis en réserve ont été annulés dans le cadre :
 - de la loi de finance rectificative (LFR) n° 2015-1786 du 29 décembre 2015 pour 490 681 € en CP.
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2015 Conception, gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 193 -->
 
 <!-- tableau id=p193-t145 pages=193 -->
 - **Titre** : EMPLOIS ET DÉPENSES DE PERSONNEL
@@ -7003,7 +6813,6 @@ Par ailleurs, des corrections techniques ont été introduites afin de traduire 
 <!-- /tableau -->
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### RÉPARTITION DES EFFECTIFS
 
@@ -7048,7 +6857,6 @@ Les entrées prévues en 2015 (hors promotions vers la catégorie d’emplois su
 Au terme de l’exercice 2015, les entrées s’élèvent à 452 (389 recrutements par concours et autres entrées et 63 réintégrations de droit).
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2015 Conception, gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 195 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -7103,7 +6911,6 @@ Ces agents contribuent à la conception et à la mise en œuvre des politiques d
 - améliorer les conditions de l’emploi et du travail des salariés.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Ils exercent ces missions soit en travaillant directement pour les programmes de politiques publiques de la mission, soit en occupant des fonctions qui relèvent des activités mutualisées d’encadrement, de mise en œuvre et de soutien à ces mêmes programmes. Ils exercent également des activités de production et de mise à disposition d’informations statistiques sur l’emploi, le travail, la formation professionnelle et le dialogue social, de conduite et de diffusion de travaux d’évaluation des politiques publiques de la mission et de développement de travaux de recherche et d’études.
 
@@ -7166,7 +6973,6 @@ Le montant de la contribution employeur du programme 155 au compte d’affectati
 <!-- /tableau -->
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2015 Conception, gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 197 -->
 
 Les 3,4 M€ inscrits sur la ligne « Autres » du poste « Rebasage de dépenses au profil atypique - hors GIPA » correspondent d’une part à la rémunération des apprentis recrutés dans le cadre du développement de l’apprentissage dans la fonction publique, et d’autre part aux versements indemnitaires non reconductibles effectués en fin d’année au bénéfice des agents du ministère.
 
@@ -7207,7 +7013,6 @@ L’indemnité dite de garantie individuelle du pouvoir d’achat (GIPA), instit
 <!-- /tableau -->
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Les mesures catégorielles exécutées en 2015, dont le montant total s’établit à 1,79 M€, sont les suivantes :
 
@@ -7262,7 +7067,6 @@ Elles se décomposent de la manière suivante :
 - 1,48 M€ pour la vie associative culturelle, sportive et de loisirs ainsi qu’à la mutuelle de référence des ministères sociaux pour la période 2011-2017 à laquelle l’administration apporte une participation employeur ;
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2015 Conception, gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 199 -->
 
 - 1,21 M€ pour la médecine de prévention (honoraires et expertises, fournitures et matériel pharmaceutiques) ainsi que la prévention des risques psycho-sociaux par l’accompagnement des agents dans le cadre des réformes impactant leurs conditions de travail. Ces crédits ont également été mobilisés en 2015 pour mettre en place des actions nouvelles pour lutter contre les discriminations ;
 
@@ -7312,7 +7116,6 @@ Par ailleurs, une erreur de ventilation des crédits inscrite dans le PAP 2016 e
 Aucune étude MAREVA n’a été conduite au lancement du projet. Un bilan de projet sera réalisé courant 2016 en lien avec la DINSIC pour la sortie du projet du tableau de bord TOP 50 des projets de l’État.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### I-MILO
 
@@ -7354,7 +7157,6 @@ Le projet a débuté en 2011, toutes les dépenses supportées par le programme 
 L’intégralité des dépenses postérieures à 2015 figurent dans la colonne 2016. Le coût total du projet s’élève à 26 M€, la part supportée par le programme 155 est de 9,4 M€, les 16,6 M€ restants sont imputés sur le programme 102.
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2015 Conception, gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 201 -->
 
 <!-- tableau id=p201-t165 pages=201 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -7376,7 +7178,6 @@ L’intégralité des dépenses postérieures à 2015 figurent dans la colonne 2
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p202-t161 pages=202 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -7412,7 +7213,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2015 + reports 2014 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2015 Conception, gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 203 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -7431,7 +7231,6 @@ Les engagements non couverts par des paiements au 31/12/2015, d’un montant de 
 - 5,1 M€ pour les dépenses dédiées à l’assistance technique du Fonds social européen.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -7476,7 +7275,6 @@ Les crédits FSE inscrits sur cette action concourent au financement d’opérat
 - l’assistance à maîtrise d’ouvrage informatique, l’amélioration des systèmes d’information (dématérialisation des dossiers de gestion, interface de saisie des indicateurs d’évaluation et de pilotage des programmes, Ma-démarche-FSE…)
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2015 Conception, gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 205 -->
 
 <!-- tableau id=p205-t150 pages=205 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -7521,7 +7319,6 @@ Cette action regroupe les dépenses de fonctionnement des services de l’admini
 Suite à la mutualisation des directions support d’administration centrale des trois ministères du champ social au sein d’un secrétariat général commun créé en 2013, il est pris chaque année en gestion un décret de transfert à destination du programme 124 « Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative ». Il vise à couvrir l’ensemble des dépenses de fonctionnement courant, d’immobilier, de bureautique, d’infrastructures informatiques ainsi que les projets et la maintenance applicative destinés aux directions supports. La part du décret destinée au fonctionnement des services s’élève à – 6 080 526 € en AE et – 5 982 073€ en CP.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -7572,7 +7369,6 @@ Ces dépenses sont relatives aux réparations dues aux agents du ministère ou r
 REALISATIONS
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2015 Conception, gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 207 -->
 
 <!-- tableau id=p207-t118 pages=207 -->
 |  |  |
@@ -7619,7 +7415,6 @@ Cette action porte les crédits destinés aux systèmes d’information du minis
 - Services bureautique, - Services d’infrastructures, - Services applicatifs, - Services mutualisés. Elle est conforme au référentiel interministériel diffusé par la Direction interministérielle du numérique et des systèmes d’information et de la communication (DINSIC).
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 La  part du décret de transfert en gestion mentionnée en action 8 destinée aux systèmes d’information est de -13 927 160 € en AE et -12 710920 € en CP, elle correspond aux crédits dédiés à la bureautique, aux infrastructures ainsi qu’au financement des projets applicatifs portés par les directions support d’administration centrale.
 
@@ -7665,7 +7460,6 @@ S’agissant des dépenses imputées dans les services déconcentrés, elles se 
 Les dépenses d’investissement en CP sont rattachés principalement à des opérations pluriannuelles liées au développement de projets applicatifs.
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2015 Conception, gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 209 -->
 
 <!-- tableau id=p209-t175 pages=209 -->
 - **Titre** : ACTION N° 10 Affaires immobilières
@@ -7708,7 +7502,6 @@ En 2015, ces dépenses concernent :
 Cette action couvre les dépenses de communication des champs travail et emploi.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -7752,7 +7545,6 @@ S’agissant des dépenses en DIRECCTE, elles consistent à promouvoir des actio
 La consommation de titre 6 constatée en 2015 sur cette action est uniquement liée à une erreur d’imputation de la dépense correspondante.
 
 <!-- p. 211 -->
-<!-- entete-page: PLR 2015 Conception, gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 211 -->
 
 <!-- tableau id=p211-t162 pages=211 -->
 - **Titre** : ACTION N° 12 Etudes, statistiques évaluation et recherche
@@ -7797,7 +7589,6 @@ La DARES a, d’autre part, mobilisé ses crédits pour poursuivre sa mission de
 Par ailleurs, dans le cadre de sa mission d’animation de la recherche, la DARES a engagé des crédits  pour financer des appels à projets de recherche relatifs à la formation professionnelle des seniors, Elle a parallèlement contribué au programme de travail du GIS-CREAPT rattaché au centre d’études de l’emploi (CEE) et participé au financement des enquêtes ECMOSS de l'INSEE.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### DIRECCTE
 
@@ -7847,7 +7638,6 @@ Cette action porte l’ensemble des dépenses hors masse salariale visant à la 
 - les dépenses de mise à disposition de personnels et de gratification des stagiaires.
 
 <!-- p. 213 -->
-<!-- entete-page: PLR 2015 Conception, gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 213 -->
 
 <!-- tableau id=p213-t138 pages=213 -->
 - **Titre** : EFFECTIFS
@@ -7901,7 +7691,6 @@ Les dépenses relatives à la gestion RH s’élèvent à 8,04 M€ en CP, et se
 En 2015, la subvention pour charge de service public versée à l’Institut national du travail, de l’emploi et de la formation professionnelle s’est élevée à 14,74 M€. Opérateur de l’État, l’INTEFP est chargé de la formation initiale et continue des agents de la mission « Travail et emploi », en particulier des inspecteurs et contrôleurs du travail. La subvention intègre la rémunération des agents affectés à l’INTEFP.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p214-t164 pages=214 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -7944,7 +7733,6 @@ Constitués d’une partie des effectifs de la délégation générale à l’em
 <!-- /tableau -->
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2015 Conception, gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 215 -->
 
 ### EFFECTIFS
 
@@ -7977,7 +7765,6 @@ Les effectifs de l’action 16 sont les plus nombreux. Ils participent à l’ac
 Les effectifs de l’action 17 participent, en administration centrale (direction de l’animation de la recherche, des études et des statistiques – DARES) et dans les services en charge des études, des évaluations et des statistiques des services déconcentrés, aux activités de production et de mise à disposition d’informations statistiques sur l’emploi, le travail et la formation professionnelle, à la conduite et à la diffusion de travaux d’évaluation des politiques publiques de la mission et au développement de travaux de recherche et d’études. Leur nombre s’élève à 3,0 % des emplois consommés en 2015, soit 292 ETPT annuels
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p216-t162 pages=216 -->
 - **Titre** : ACTION N° 18 Personnels transversaux et de soutien
@@ -8001,7 +7788,6 @@ Constitués des agents chargés des fonctions d’état-major et de soutien des 
 <!-- /tableau -->
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2015 Conception, gestion et évaluation des politiques de l'emploi et du travail OPÉRATEURS Programme n° 155 217 -->
 
 ## OPÉRATEURS
 
@@ -8036,7 +7822,6 @@ L’écart constaté sur la subvention pour charges de service public entre la J
 (1) La réalisation 2014 reprend la présentation du RAP 2014. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2015 fait référence aux plafonds votés en Loi de finances initiale 2015 ou, le cas échéant, en Loi de finances rectificative 2015.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 OPÉRATEURS PLR 2015 -->
 
 <!-- tableau id=p218-t162 pages=218 -->
 - **Titre** : EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
@@ -8067,7 +7852,6 @@ L’écart constaté sur la subvention pour charges de service public entre la J
 Rappel du schéma d’emplois 2015 en ETP -1
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2015 Conception, gestion et évaluation des politiques de l'emploi et du travail OPÉRATEURS Programme n° 155 219 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -8113,7 +7897,6 @@ Le différentiel entre le montant inscrit en LFI 2015 et le montant versé en 20
 (1) soumis à l'approbation du conseil d'administration
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 OPÉRATEURS PLR 2015 -->
 
 <!-- tableau id=p220-t130 pages=220 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -8165,7 +7948,6 @@ Avertissement
 (1) La réalisation 2014 reprend la présentation du RAP 2014. (2) La prévision 2015 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2015 ou, le cas échéant, en Loi de finances rectificatives 2015.
 
 <!-- p. 221 -->
-<!-- entete-page: PLR 2015 Conception, gestion et évaluation des politiques de l'emploi et du travail OPÉRATEURS Programme n° 155 221 -->
 
 ### CEREQ - Centre d'Etudes et de Recherches sur les Qualifications
 
@@ -8206,7 +7988,6 @@ Ce dernier objectif s’inscrit dans une démarche de modernisation du cadre fin
 Par ailleurs, l’INTEFP est en voie d’achever les points majeurs du SPSI 201-2015 qui prévoyaient la valorisation du patrimoine immobilier de Marcy-l’Etoile. Le bâtiment le Sancy a été réceptionné récemment, l’essentiel des travaux a été payé en 2015, l’ouverture au public est prévue au premier semestre 2016. Le bâtiment d’hébergement Les Jorasses a été remis aux normes électriques et incendie.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 OPÉRATEURS PLR 2015 -->
 
 <!-- tableau id=p222-t200 pages=222 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -8259,7 +8040,6 @@ Par ailleurs, l’INTEFP est en voie d’achever les points majeurs du SPSI 201-
 Les dépenses d’investissement en 2015 sont liées à la réfection d’un bâtiment. Le plan de financement a fait l’objet de plusieurs ajustements au cours de l’année actés par plusieurs budgets rectificatifs votés par le CA, révisions qui expliquent l’exécution supérieure au budget initial.
 
 <!-- p. 223 -->
-<!-- entete-page: PLR 2015 Conception, gestion et évaluation des politiques de l'emploi et du travail OPÉRATEURS Programme n° 155 223 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 

@@ -88,7 +88,6 @@ IV CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES
 <!-- /tableau -->
 
 <!-- p. 7 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 -->
 
 <!-- tableau id=p007-t182 pages=7 -->
 - **Titre** : V
@@ -173,7 +172,6 @@ Février 2022 Note n° 3 – Baromètre des prélèvements obligatoires en Franc
 Juillet 2021 Note n° 2 – Les enjeux pour la France des négociations à l’OCDE sur la taxation des bénéfices des multinationales
 
 <!-- p. 9 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 -->
 
 <!-- tableau id=p009-t187 pages=9 -->
 - **Titre** : VII
@@ -215,7 +213,6 @@ Juillet 2021 Note n° 2 – Les enjeux pour la France des négociations à l’O
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 9 -->
 
 Le Conseil des prélèvements obligatoires est présidé par Mme Amélie de MONTCHALIN, Première présidente de la Cour des comptes.
 
@@ -250,7 +247,6 @@ Il comprenait, lors de l’adoption de cette étude :
 M. Alain CHRÉTIEN, maire et président de communauté d’agglomération, M. Jean-Claude HASSAN, conseiller d’État, M. Frédéric GONAND, professeur d’économie à l’université Paris-Dauphine, et Mme Laurence JATON, vice-présidente d’Engie, n’ont pas participé à la séance au cours de laquelle le rapport a été adopté. Ils ont toutefois fait part par écrit de leur accord avec le rapport adopté.
 
 <!-- p. 12 -->
-<!-- entete-page: 10 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Ont participé à la première phase des travaux sur cette étude en tant que président et membre du CPO jusqu’à leur démission :
 
@@ -261,7 +257,6 @@ L’étude, présentée par M. Guilhem BLONDY, conseiller maître à la Cour des
 Le secrétariat du Conseil des prélèvements obligatoires est assuré par M. Guilhem BLONDY, conseiller maître à la Cour des comptes, secrétaire général du CPO, et M. Alexandre JEHAN, conseiller référendaire en service extraordinaire à la Cour des comptes, secrétaire général adjoint. Les travaux de secrétariat du conseil sont réalisés par Mme Jacqueline SELLAM, chargée de mission.
 
 <!-- p. 13 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 11 -->
 
 # Sommaire
 
@@ -290,7 +285,6 @@ Le secrétariat du Conseil des prélèvements obligatoires est assuré par M. Gu
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 12 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 <!-- sommaire -->
     - 3.1. Près de 90 % du produit de l’impôt sur le revenu, avant réductions et crédits d’impôt, relève de l’application du barème progressif — p. 58
@@ -317,7 +311,6 @@ Le secrétariat du Conseil des prélèvements obligatoires est assuré par M. Gu
 <!-- /sommaire -->
 
 <!-- p. 15 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 13 -->
 
 <!-- sommaire -->
     - 2.3. Un périmètre partiel pour le plafonnement des réductions et crédits d’impôt et l’impôt sur le revenu minimum — p. 108
@@ -350,7 +343,6 @@ Le secrétariat du Conseil des prélèvements obligatoires est assuré par M. Gu
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 14 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 <!-- sommaire -->
   - 3.3. Des résultats pour l’instant décevants de la pénalisation de la lutte contre la fraude fiscale — p. 168
@@ -361,7 +353,6 @@ Le secrétariat du Conseil des prélèvements obligatoires est assuré par M. Gu
 <!-- /sommaire -->
 
 <!-- p. 17 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 15 -->
 
 # Synthèse
 
@@ -378,7 +369,6 @@ L’augmentation des revenus fiscaux moyens (+23,2 % entre 2017 et 2024), global
 [^1]: 1 Conseil des prélèvements obligatoires, Conforter l’égalité des citoyens devant l’imposition des revenus, octobre 2024 2 La contribution différentielle sur les hauts revenus (CDHR), mise en place en 2025, est néanmoins décrite et analysée.
 
 <!-- p. 18 -->
-<!-- entete-page: 16 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Elle s’accompagne toutefois d’un accroissement de la dispersion des revenus fiscaux. Malgré les limites de la notion de revenu fiscal de référence comme indicateur de la capacité contributive des contribuables, la hausse moins rapide que l’inflation des revenus fiscaux les plus faibles est cohérente avec l’augmentation du taux de pauvreté observée entre 2017 et 2024 (de 13,8 à 15,4% de la population).
 
@@ -389,7 +379,6 @@ La diminution du taux d’imposition à l’impôt sur le revenu (de 7 à 6,7 % 
 En 2024, la progressivité de l’impôt sur le revenu, exprimée en proportion du revenu fiscal de référence, reste marquée jusqu’aux derniers millièmes des foyers fiscaux. Les ménages aux revenus les plus modestes (jusqu’au quatrième décile) bénéficient en moyenne de restitutions d’impôt. Les ménages dont les revenus sont compris entre le quatrième et le huitième décile ont un taux d’imposition moyen de l’ordre de 2 % de leur revenu fiscal. Celui-ci s’élève à 7 % pour les ménages situés dans le neuvième dixième des revenus, 13 % pour les foyers fiscaux appartenant aux 10 % les plus aisés sans faire partie du top 1 %, et 19 % pour les foyers appartenant au centième des revenus les plus élevés. Au sein de ce dernier centième, le taux d’imposition diminue légèrement pour les trois derniers millièmes.
 
 <!-- p. 19 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 17 -->
 
 Environ 13 000 foyers imposables à l’impôt sur la fortune immobilière ne sont pas imposables à l’impôt sur le revenu en 2024. Cette situation s’explique notamment par l’imputation de crédits d’impôt pour des revenus déjà imposés à l’étranger et de déficits agricoles, fonciers ou industriels et commerciaux.
 
@@ -404,7 +393,6 @@ Dans leur ensemble, les réductions et crédits d’impôt tendent à renforcer 
 L’élimination des doubles impositions, qui résulte de l’application des mécanismes juridiques et fiscaux permettant d'éviter qu'un même contribuable ou un même revenu soit taxé à la fois en France et dans un autre pays, réduit la concentration de l’impôt sur le revenu. Les autres crédits d’impôt qui bénéficient dans des proportions significatives (19,1 %) aux foyers aux revenus les plus modestes alors que ces foyers représentent une part très faible (0,3 %) de l’impôt dû avant réductions et crédits d’impôt, renforce cette concentration. De façon moins intuitive, les effets des réductions d’impôt sont ambivalents. Ils ne bénéficient quasiment pas aux ménages aux revenus les plus faibles, mais sont surreprésentés au sein des ménages dont les revenus sont compris entre les quatrième et huitième déciles qui en bénéficient à hauteur de 41 % des montants en cause, alors qu’ils ne sont redevables que de 29 % de l’impôt avant réductions et crédits d’impôt.
 
 <!-- p. 20 -->
-<!-- entete-page: 18 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Ceci peut s’expliquer par la très large utilisation des réductions et crédits d’impôt. Plus de 14 millions de foyers demandent une réduction ou un crédit d’impôt dans leur déclaration qui vient réduire l’imposition pour 12,5 millions de foyers fiscaux. Pour les deux tiers de ces derniers, l’avantage est inférieur à 1 000 €.
 
@@ -421,7 +409,6 @@ L’avantage fiscal moyen tiré des réductions et crédits d’impôt est plus 
 Cet avantage fiscal est limité par le plafonnement global des réductions et crédits d’impôt à 10 000 € par foyer fiscal dans le droit commun. Les exceptions à ce plafond global sont cependant nombreuses. La contribution différentielle sur les hauts revenus (CDHR) mise en place en 2025 vise pour sa part principalement à relever le niveau d’imposition des ménages disposant de revenus élevés et, en large proportion, soumis au PFU. La définition du revenu pris en compte (revenu fiscal de référence retraité) est toutefois plus étroite que celle utilisée pour la contribution exceptionnelle sur les hauts revenus (CEHR). Le CPO recommande de l’élargir pour assurer une meilleure efficacité à la mesure.
 
 <!-- p. 21 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 19 -->
 
 La période 2017-2025 a également été marquée par des évolutions dans le pilotage de la fiscalité des particuliers, la gestion de l’impôt sur le revenu et son contrôle.
 
@@ -432,7 +419,6 @@ Les lois de programmation pluriannuelle des finances publiques (LPFP) 2018-2022,
 L’encadrement des dépenses fiscales a été peu efficace. Il est vrai que le plafonnement du stock prévu par la LPFP 2017-2022 était peu ambitieux. Le bornage dans le temps des nouvelles dépenses fiscales prévu par la LPFP 2023-2027 n’a pas été pleinement respecté. Leur évaluation a progressé dans un premier temps après la révision de la loi organique relative aux lois de finances de 2021 mais marque le pas depuis 2024. Le CPO recommande en conséquence de borner dans le temps l’ensemble des nouvelles dépenses fiscales affectant l’impôt sur le revenu ainsi que les dépenses fiscales pré-existantes les plus coûteuses et de publier systématiquement une évaluation de celles qui arrivent à échéance avant que leur reconduction ou leur suppression ne soit débattue au Parlement.
 
 <!-- p. 22 -->
-<!-- entete-page: 20 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 La gestion de l’impôt sur le revenu a profondément évolué depuis 2017 avec l’introduction en 2019 du prélèvement à la source, complétée en 2022 par la mise en place d’une avance immédiate de crédit d’impôt pour les services à la personne et en 2025 par l’application par défaut d’un taux individualisé d’impôt sur le revenu à chaque conjoint membre du foyer fiscal. Dans les différents baromètres réalisés par le CPO (avant la fuite de données constatée à la DGFIP à l’été 2026), ces réformes étaient jugées positivement par les utilisateurs.
 
@@ -453,7 +439,6 @@ Recommandation n° 2 : inscrire un cadrage pluriannuel de l’évolution de la f
 Recommandation n° 3 : borner dans le temps l’ensemble des nouvelles dépenses fiscales affectant l’impôt sur le revenu ainsi que les dépenses fiscales préexistantes les plus coûteuses et publier systématiquement une évaluation de celles qui arrivent à échéance avant que leur reconduction ou leur suppression ne soit débattue au Parlement.
 
 <!-- p. 24 -->
-<!-- entete-page: 22 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 # Recommandations des rapports récents du CPO portant sur l’impôt sur le revenu
 
@@ -474,7 +459,6 @@ Recommandation n° 3 : borner dans le temps l’ensemble des nouvelles dépenses
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 23 -->
 
 <!-- tableau id=p025-t171 pages=25 -->
 |  |  |
@@ -491,7 +475,6 @@ Recommandation n° 3 : borner dans le temps l’ensemble des nouvelles dépenses
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 24 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### II. Recommandations d’autres rapports et notes du CPO
 
@@ -509,7 +492,6 @@ Recommandation n° 3 : borner dans le temps l’ensemble des nouvelles dépenses
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 25 -->
 
 <!-- tableau id=p027-t244 pages=27 -->
 - **Titre** : B. Tracer un cadre social et fiscal pluriannuel pour l’industrie française (septembre 2025)
@@ -539,7 +521,6 @@ Recommandation n° 3 : borner dans le temps l’ensemble des nouvelles dépenses
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 26 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 <!-- tableau id=p028-t155 pages=28 -->
 | E. Pour une fiscalité du logement plus cohérente (décembre 2023) › N° | E. Pour une fiscalité du logement plus cohérente (décembre 2023) › Intitulé |
@@ -551,7 +532,6 @@ Recommandation n° 3 : borner dans le temps l’ensemble des nouvelles dépenses
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 27 -->
 
 # Introduction
 
@@ -566,7 +546,6 @@ La présente étude porte sur l’impôt sur le revenu des personnes physiques p
 [^4]: 4 Conseil des prélèvements obligatoires, Conforter l’égalité des citoyens devant l’imposition des revenus, octobre 2024
 
 <!-- p. 30 -->
-<!-- entete-page: 28 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Comme l’y invite la lettre du président de la commission chargée des finances de l’Assemblée nationale, une attention particulière est portée aux dispositifs de réductions et de crédits d’impôt, qui constituent l’une des principales catégories de dépenses fiscales liées à l’impôt sur le revenu, avec un coût estimé par l’administration à 19,5 Md€ en 2024, dont 4,5 Md€ correspondent à des dispositifs visant à éviter des doubles impositions, notamment pour les revenus de source étrangère6.
 
@@ -577,7 +556,6 @@ L’étude vise en revanche à décrire l’évolution des différentes composan
 [^5]: 5 La contribution différentielle sur les hauts revenus (CDHR), mise en place en 2025, est néanmoins décrite et analysée. 6 Parmi les autres dépenses fiscales liées à l’impôt sur le revenu significatives en montant en 2024 figurent, l’abattement de 10 % sur les pensions et retraites (4,8 Md€), les exonérations de revenus de capitaux mobiliers (3,8 Md€) et de revenus affectés à de l’épargne salariale (2,9 Md€), les avantages liés aux des demi-parts supplémentaires pour le calcul de l’impôt (2,8 Md€), les exonérations de prestations familiales et sociales (2,5 Md€) et des revenus des heures supplémentaires (2,1 Md€), ou encore les déductions de dépenses de réparations et d'amélioration pour les revenus fonciers (2,1 Md€). Source : annexes au projet de loi de finances pour 2026.
 
 <!-- p. 31 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 29 -->
 
 Les données chiffrées présentées sont issues, sauf indication contraire, de la base de données établie chaque année à partir des données des déclarations et des avis d’imposition8, base de données également utilisée par le département des études et des statistiques fiscales (DESF) de la DGFiP dans ses publications9. Elles peuvent s’écarter, pour des raisons méthodologiques, des données de comptabilité nationale publiées par l’Insee, de celles de la comptabilité budgétaire figurant dans les documents annexés des projets de loi de finances initiale ou du compte général de l’État annexé au projet de loi sur les résultats de la gestion et approuvant les comptes de l’année (cf. encadré 1).
 
@@ -590,7 +568,6 @@ En plus des statistiques établies directement à partir des déclarations et de
 [^7]: 7 Les RICI communs à l’impôt sur le revenu et à l’impôt sur les sociétés sont pris en compte s’ils viennent réduire le rendement de l’IR de 10 M€ ou plus. 8 La base de données qui centralise les informations issues des déclarations de revenus des foyers fiscaux français (principalement via les formulaires n°2042 et ses annexes) est dénommée POTE en référence au fichier « permanent des occurrences de traitement des émissions ». 9 Voir par exemple « L’impôt sur le revenu 2024 a été plus dynamique que les revenus », DGFiP Statistiques no 41, novembre 2025.
 
 <!-- p. 32 -->
-<!-- entete-page: 30 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 - en comptabilité générale, la composante « prélèvement à la source » de l’IR est comptabilisée au moment où a lieu l’opération imposable et la composante solde de l’impôt sur le revenu est comptabilisée au moment où la matière imposable est déclarée ;
 - en comptabilité nationale, les montants encaissés sont ajustés d’une part pour approcher les droits constatés, d’autre part pour déduire l’ensemble des dégrèvements et admissions en non-valeur qui relèvent de l’impôt sur le revenu.
@@ -617,7 +594,6 @@ Pour l’année 2024, hors contribution exceptionnelle sur les hauts revenus (CE
 *
 
 <!-- p. 33 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 31 -->
 
 # Chapitre I – L’impôt sur le revenu depuis 2017 : des revenus fiscaux en augmentation, un taux d’imposition en baisse
 
@@ -630,7 +606,6 @@ Après un rappel du périmètre de l’impôt sur le revenu et de ses modalités
 [^10]: 10 Code général des impôts, art. 1A. 11 Depuis 2020, certains foyers fiscaux bénéficient du dispositif de déclaration automatique. Lorsque les informations préremplies par l'administration fiscale sont exactes et exhaustives, ils sont dispensés du dépôt d'une déclaration de revenus. Il leur suffit alors de vérifier les éléments communiqués par l'administration pour que leur déclaration soit considérée comme validée.
 
 <!-- p. 34 -->
-<!-- entete-page: 32 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ## 1. Un impôt au périmètre en principe universel, redevenu dual dans ses modalités de calcul
 
@@ -647,7 +622,6 @@ Sous réserve des stipulations des conventions fiscales internationales, les per
 [^12]: 12 Les ambassadeurs et agents diplomatiques, les consuls et agents consulaires de nationalité étrangère sont toutefois exclus du champ d’application de l’impôt sur le revenu, sous condition de réciprocité. 13 Selon l'article 4 B du code général des impôts, le domicile fiscal en France est déterminé par trois critères alternatifs : le foyer ou le lieu de séjour principal, l'exercice d'une activité professionnelle principale, ou le centre des intérêts économiques.
 
 <!-- p. 35 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 33 -->
 
 Cet impôt est établi par foyer fiscal et, en règle générale, l'ensemble des revenus perçus par les membres du foyer fiscal est soumis à une imposition commune14. Un foyer fiscal est composé du contribuable, de son conjoint ou de son partenaire lié par un pacte civil de solidarité (PACS) lorsqu’ils sont soumis à une imposition commune, ainsi que des personnes à leur charge. Les enfants mineurs sont ainsi rattachés de plein droit au foyer fiscal, tandis que les enfants majeurs jusqu'à l'âge de 21 ans, ou jusqu'à l'âge de 25 ans lorsqu'ils poursuivent des études, peuvent l’être sur demande.
 
@@ -658,7 +632,6 @@ La loi distingue huit principales catégories de revenus, parfois qualifiées de
 [^14]: 14 Code général des impôts, art. 6. 15 Les sociétés de personnes (comme les sociétés civiles immobilières) relèvent, par nature, de ce régime ainsi que, temporairement, certaines sociétés anonymes (SA), sociétés par actions simplifiées (SAS) ou sociétés à responsabilité limitée (SARL), sous certaines conditions et sur option. 16 Ce terme est une subsistance du système fiscal existant avant 1948 dans lequel chaque catégorie de revenus, appelée cédule, faisait l’objet d’une imposition proportionnelle à un taux qui lui était propre, l’impôt général sur les revenus progressif et assis sur la somme des revenus cédulaires s’y superposant.
 
 <!-- p. 36 -->
-<!-- entete-page: 34 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 -les revenus fonciers (I) - les bénéfices industriels et commerciaux (II) ; - les bénéfices de l’exploitation agricole (IV) ; - les traitements, salaires, pensions et rentes viagères (V), auxquels se rattachent les rémunérations allouées aux gérants et associés de certaines sociétés (III) ; - les bénéfices des professions non commerciales (VI) ; - les revenus des capitaux mobiliers (VII) ; - les profits réalisés sur des instruments financiers à terme (VII bis) ; - les plus-values de cession à titre onéreux de biens ou de droits de toute nature (VII ter).
 
@@ -669,7 +642,6 @@ Parmi les revenus totalement exonérés d'impôt sur le revenu figurent notammen
 [^17]: 17 Code général des impôts, art. 81 et 157. 18 Les allocations chômage sont quant à elles soumises à l’impôt sur le revenu, ainsi que le les indemnités journalières maladie (sauf en cas d’affections de longue durée), les indemnités journalières de maternité et de paternité. 19 Code général des impôts, art. 81 quater.
 
 <!-- p. 37 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 35 -->
 
 Enfin, l'impôt sur le revenu est dû à raison des bénéfices ou revenus dont le contribuable a disposé au cours l’année considérée. Ce principe d’annualité connaît toutefois deux exceptions importantes. D’une part, un contribuable qui, au global, est déficitaire une année donnée peut imputer ce déficit sur le revenu global au cours des six années suivantes, sauf règles spécifiques contraires. D’autre part, pour éviter qu'un revenu perçu exceptionnellement une seule année n'entraîne une augmentation excessive de l'impôt, en raison du caractère progressif de l’impôt sur le revenu, un mécanisme d'atténuation de l'imposition est prévu (système du quotient)22.
 
@@ -680,7 +652,6 @@ Sur 41,7 millions de foyers fiscaux, seuls 19,6 millions de foyers sont effectiv
 [^20]: 20 Code général des impôts, art. 72 A bis. 21 Code général des impôts, art. 158. 22 Code général des impôts, art.163-0 A. 23 Après abattement de 10 % pour frais professionnels appliqué sur les salaires déclarés.
 
 <!-- p. 38 -->
-<!-- entete-page: 36 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Ce phénomène n’a au demeurant rien de nouveau : la « taxe progressive complémentaire » créée par la loi du 15 juillet 1914 sur l’impôt sur le revenu ne touchait que les revenus supérieurs à 5 000 francs, soit seulement 500 000 foyers fiscaux sur les 11 millions que comptait la France24.
 
@@ -689,7 +660,6 @@ En revanche, l’ensemble des personnes percevant des revenus d’activité ou d
 [^24]: 24 Exposé des motifs du projet de loi Caillaux, p. 60. Le seuil de 5 000 francs du projet a été retenu dans la loi du 15 juillet 1914. 25 Revenus fonciers, plus-values immobilières, fonds euros et unités de compte de l'assurance-vie, PEL/CEL et livrets réglementés (hors livret A qui reste totalement exonéré dans la limite d’un plafond de 22 950 € pour les personnes physiques). 26 Le barème pour un couple avec enfant retient les tranches de RFR suivantes : taux zéro jusqu’à 23 500 €, taux réduit entre 23 501 € et 30 721 €, taux médian entre 30 722 € et 47 669 €, taux normal au-dessus de 47 670 €. 27 CSG à 6,6 %, CRDS à 0,5 % et CASA à 0,3 %. 28 Sont totalement exonérés quel que soit le niveau de ressources du bénéficiaire l'allocation de solidarité aux personnes âgées (ASPA / ex-minimum vieillesse),
 
 <!-- p. 39 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 37 -->
 
 ### 1.2. Une coexistence d’une imposition proportionnelle et d’une imposition progressive
 
@@ -700,7 +670,6 @@ Les revenus de capitaux mobiliers (dividendes, intérêts) ont fait l’objet de
 l’allocation aux adultes handicapés (AAH), le revenu de solidarité active (RSA) et l’allocation de solidarité spécifique (ASS) pour les demandeurs en fin de droits. Les allocations de chômage sont totalement exonérés si le montant net de l’allocation risque d’être inférieur au SMIC brut journalier, et soumis au taux réduit de 6,2 % au-dessus 29 Code général des impôts, art. 200 A.
 
 <!-- p. 40 -->
-<!-- entete-page: 38 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Encadré 2 : Les résultats du prélèvement forfaitaire unique
 
@@ -717,7 +686,6 @@ Le calcul de l’impôt au barème s’effectue en plusieurs étapes.
 [^30]: 30 Bach L., Bozio L. Guillouzic A., Leroy C. et Malgouyres C. (2024), « Follow the money ! Why dividends overreact to flat-tax reforms », Institut des politiques publiques. 31 Comité d’évaluation des réformes de la fiscalité du capital (2023), France stratégie. 32 Les travailleurs indépendants relevant du régime de la micro-entreprise peuvent, sous certaines conditions, opter pour un versement libératoire calculé par application d'un taux forfaitaire à leur chiffre d'affaires. Code général des impôts, art. 151-0.
 
 <!-- p. 41 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 39 -->
 
 La première consiste à additionner, par catégorie de revenus, les revenus de chaque membre du foyer fiscal nets des dépenses ou charges supportées pour leur acquisition ou leur conservation33. Le revenu net imposable du foyer fiscal est alors obtenu en agrégeant ces revenus catégoriels et en imputant, le cas échéant, les déficits globaux des années antérieures, puis en déduisant les charges déductibles34.
 
@@ -728,7 +696,6 @@ Le montant de l'impôt ainsi calculé fait ensuite l'objet de plusieurs ajusteme
 [^33]: 33 Il s’agit par exemple, pour la catégorie des salaires et traitements, de la déduction des frais professionnels estimé forfaitairement à 10 % ou aux frais réels. 34 Constituent des charges déductibles, les dépenses engagées pour l'acquisition ou la conservation des revenus qui n'ont pu être imputées sur les revenus catégoriels ainsi que certaines dépenses énumérées dans le code général des impôts, notamment une fraction de la CSG payée sur les revenus du patrimoine (revenus fonciers, plus-values, revenus de capitaux mobiliers, etc.), les pensions alimentaires (versées dans le cadre d’une obligation alimentaire ou à la suite d’une décision de justice), les cotisations d’épargne-retraite, charges foncières relatives aux monuments historiques, etc. 35 Soit une part pour une personne seule et deux parts pour un couple marié ou lié par un pacte civil de solidarité, auxquelles s’ajoutent, le cas échéant, des majorations pour charges de famille (une demi-part par enfant à charge pour les deux premiers, puis une part entière à compter du troisième enfant). Des demi-parts additionnelles sont accordées pour les enfants handicapés, les anciens combattants et victimes de guerre, les veuves ayant élevé seule un enfant pendant plus de cinq ans, etc.
 
 <!-- p. 42 -->
-<!-- entete-page: 40 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Chaque année depuis 2017, les limites des tranches du barème ont été revalorisées en fonction de l'évolution prévisionnelle des prix à la consommation hors tabac38. Cette revalorisation permet de freiner la hausse du taux marginal d’imposition des contribuables dont les revenus augmentent, en retardant leur passage vers des tranches d’imposition supérieures.
 
@@ -741,7 +708,6 @@ Par ailleurs, depuis 2011, les contribuables aux revenus les plus élevés sont 
 [^36]: 36 Pour l'imposition des revenus de 2025, la décote s'applique lorsque l'impôt brut est inférieur à 1 982 € pour une personne seule et à 3 277 € pour un couple soumis à imposition commune. 37 30 % pour la Guadeloupe, la Martinique et la Réunion (dans la limite de 2 450 €) et de 40 % pour la Guyane et Mayotte (dans la limite de 4 050 €). 38 Depuis la déclaration d’impôt sur les revenus de 2017, les seuils des tranches ont été revalorisés successivement de +1,6 %, +1,0 %, +0,2 %, +1,4 %, +5,4%, +4,8 % et +1,8 %, soit une revalorisation cumulée de +17,2 % entre 2017 et 2024. 39 Loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020, art. 2. 40 Code général des impôts, art. 223 sexies.
 
 <!-- p. 43 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 41 -->
 
 Tableau n° 2 : Présentation simplifiée du barème résultant de l’application de l’impôt sur le revenu, incluant la décote, et de la CEHR,
 
@@ -767,7 +733,6 @@ Dans son rapport d’octobre 2024 intitulé « Conforter l'égalité des citoyen
 Ainsi, les couples aux revenus élevés mais hétérogènes bénéficiaient du plein effet du quotient conjugal, tandis que les couples aux revenus intermédiaires sont désavantagés par rapport aux célibataires par l’application de la décote qui n’est pas conjugalisée. L’absence de conjugalisation de la décote conduit même pour certains couples à une remise en cause de la progressivité de l’impôt à certains niveaux de revenus. Ces derniers sont en effet soumis à un taux marginal d’imposition de 15,98 %, lequel descend à 11% avant de remonter à 30 % (cf. graphique n°1). Le principe même de progressivité se trouve remis en cause, dans le cadre d’un mécanisme particulièrement complexe qui nuit à la lisibilité de l’impôt.
 
 <!-- p. 44 -->
-<!-- entete-page: 42 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Graphique n° 1 : Taux marginaux d’imposition pour un couple, après prise en compte de la décote
 
@@ -778,7 +743,6 @@ Par ailleurs, le CPO constatait que certaines demi-parts ne correspondaient pas 
 En conséquence, le CPO formulait un ensemble de recommandations portant sur le quotient familial et la décote visant à corriger ces effets (plafonnement du quotient conjugal, relèvement du plafond des demi-parts pour enfants à charge, suppression de la demi-parts des veuves qui n’ont plus d’enfants à charge, conjugalisation voire intégration au barème de la décote).
 
 <!-- p. 45 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 43 -->
 
 ##### 1.2.2. L’imposition des revenus à des taux proportionnels : la prédominance du prélèvement forfaitaire unique à
 
@@ -793,7 +757,6 @@ Les plus-values immobilières réalisées par les particuliers lors de la cessio
 [^41]: 41 Code général des impôts, art. 150 VC et 200 B. 42 Code général des impôts, art. 1609 nonies G.
 
 <!-- p. 46 -->
-<!-- entete-page: 44 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Les produits de certains contrats d'assurance-vie détenus depuis plus de huit ans bénéficient également d'une fiscalité spécifique, les imposant à un taux de 7,5 % jusqu’à un certain seuil, 12,8 % au-delà43.
 
@@ -806,7 +769,6 @@ Tout en considérant comme justifié le traitement différent de catégories de 
 [^43]: 43 Code général des impôts, art. 125-0 A : 7,5 % pour les gains issus des versements allant jusqu'à 150 000 € (par personne), 12,8 % pour les gains issus de la fraction des versements qui dépasse ce seuil de 150 000 €. Ces abattements s’ajoutent à l’abattement de base de 4 600 € pour une personne seule et de 9 200 € pour un couple marié ou pacsé (déclaration conjointe) 44 Code général des impôts, art. 163 bis. 45 Code général des impôts, art. 150 VI à 150 VM. 46 Celle-ci a été au contraire étendue sous certaines conditions aux biens mis en location nue par le dispositif dit « Jeanbrun » (Code général des impôts, art. 31).
 
 <!-- p. 47 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 45 -->
 
 ## 2. Une croissance des revenus des ménages supérieure à l’inflation
 
@@ -819,7 +781,6 @@ Le revenu fiscal de référence (RFR) est un indicateur de ressources calculé p
 [^47]: 47 DGFiP, BOFiP-Impôts, IR – Contribution exceptionnelle sur les hauts revenus, BOI-IR-CHR, publié le 11 juillet 2017.
 
 <!-- p. 48 -->
-<!-- entete-page: 46 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### 2.1.1. Une approximation imparfaite
 
@@ -840,7 +801,6 @@ Le revenu fiscal de référence correspond au montant net des revenus et des plu
 [^48]: 48 Les travaux préparatoires au rapport du CPO d’octobre 2024 intitulé « Conforter l'égalité des citoyens devant l'imposition des revenus » ont dénombré plus de 170 exemples de ressources ou revenus qui sont exonérés de l’impôt sur le revenu et ne sont pas intégrés au RFR.
 
 <!-- p. 49 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 47 -->
 
 - certains revenus perçus à l'étranger ou par des non-résidents, notamment les revenus exonérés des salariés détachés à l’étranger et des fonctionnaires des organisations internationales, les revenus des non-résidents soumis à une retenue à la source libératoire et les plus-values immobilières et de cession de droits sociaux réalisées par des non-résidents, ainsi que certains revenus exonérés par application d’une convention internationale relative aux doubles impositions49.
 
@@ -851,7 +811,6 @@ Au-delà des revenus disponibles retracés en grande partie dans le RFR, certain
 [^49]: 49 Source : DGFiP, Déclaration des revenus 2024 - Brochure pratique 2025. 50 Cf. p. 98 et sq du rapport CPO Conforter l’égalité des citoyens devant l’imposition des revenus : « Les travaux préparatoires au présent rapport ont ainsi dénombré pas moins de 177 exemples de ressources ou revenus qui sont exonérés d’IR et ne sont pas intégrés au RFR. Tel est ainsi le cas des allocations sociales (allocation personnalisée d’autonomie, allocation aux adultes handicapées, aide personnalisée au logement, prime d’activité, allocation pour frais de garde), mais aussi d’exonérations liées à la profession ou à l’activité (journalistes, élus locaux, militaires, policiers), de certains accessoires du salaire (intéressement, titres-restaurant) ou de certains revenus du patrimoine (revenus de l’épargne réglementée, plan d’épargne en actions, plus-values immobilières). De surcroît, de nombreuses modalités dérogatoires de calcul du revenu ne sont pas non plus intégrées au RFR. Tel est le cas de l’abattement de 10% pour les pensions ». 51 L. Bach, A. Bozio, A. Guillouzic, C. Malgouyres, Quels impôts les milliardaires paient-ils ? note IPP N° 92.
 
 <!-- p. 50 -->
-<!-- entete-page: 48 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### 2.1.2. Mais aussi utile
 
@@ -864,7 +823,6 @@ De plus, comme le montre le graphique ci-dessous, sur la période 2017-2024, le 
 [^52]: 52 L'instauration du PFU en 2018 n'a pas modifié les modalités de calcul du RFR pout les dividendes : comme auparavant, l'abattement de 40 % n’est pas pris en compte pour le RFR lorsque les dividendes sont imposés selon le barème progressif. 53 Le RDB est constitué par l’ensemble des revenus d’activité, des revenus de la propriété, des revenus fonciers, et des prestations sociales en espèces reçues par les ménages, dont sont retranchés les cotisations sociales et les impôts versés. 54 Le PIB représente l’ensemble des revenus générés par l’activité économique et distribués aux différents agents économiques, c’est-à-dire à la fois les ménages, les entreprises, les administrations publiques et le reste du monde.
 
 <!-- p. 51 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 49 -->
 
 ###### Graphique n° 1 : Évolution du RFR et des principaux indicateurs de revenus entre 2007 et 2024, base 100 en 2017
 
@@ -885,7 +843,6 @@ Dans la suite de cette étude, le RFR est utilisé à la fois pour analyser le n
 Dans cette étude, le niveau de ressources des foyers fiscaux est appréhendé à partir du revenu fiscal de référence rapporté au nombre de parts fiscales du foyer (ci-après « RFR par part »). Cet indicateur permet de tenir compte de la composition du foyer fiscal et de comparer des foyers de tailles différentes. Les foyers fiscaux peuvent ainsi être classés selon leur niveau de RFR par part. Les x % des foyers aux revenus « les plus modestes » correspondent aux foyers dont le RFR par part les situe parmi les x premiers centièmes de la distribution de cet indicateur. À l'inverse, les x % des foyers aux revenus « les plus élevés » sont ceux dont le RFR par part les place parmi les x deniers centièmes de cette même distribution.
 
 <!-- p. 52 -->
-<!-- entete-page: 50 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Les foyers fiscaux appartenant au xe centième de la distribution sont notés Cx : C01 représente ainsi le 1 % des foyers aux revenus les plus modestes, et C100 le 1 % des foyers aux revenus les plus élevés. Suivant cette logique, Cx-Cy représente les foyers fiscaux situés entre les (x-1) % aux revenus les plus modestes et les (y-1) % aux revenus les plus élevés. En 2024, chaque centième de la distribution regroupe environ 416 000 foyers fiscaux.
 
@@ -911,12 +868,10 @@ La progression du RFR total entre 2017 et 2024 (+33,8 %) s'explique à la fois p
 En 2024, le RFR des foyers fiscaux, établi partir des déclarations fiscales de contribuables, s’élève en moyenne à 33 000 €. Il a augmenté de 23,2 % depuis 2017, soit à un rythme supérieur à celui de l'inflation (18,4 %).
 
 <!-- p. 53 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 51 -->
 
 À rang comparable dans la distribution des revenus en 2017 et en 2024, une large majorité des contribuables, à l’exception de ceux situés aux deux extrémités de la distribution, a vu son RFR augmenter d’environ 20 % mais l’évolution a été différente aux deux extrémités de la distribution.
 
 <!-- p. 54 -->
-<!-- entete-page: 52 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Graphique n° 2 : Évolution du RFR des foyers fiscaux, selon le rang dans la distribution des revenus, entre 2017 et 2024, en %
 
@@ -969,7 +924,6 @@ D'une part, le RFR moyen des foyers appartenant aux 20 % aux revenus les plus mo
 [^55]: 55 Pour une comparaison de ceux deux approches, voir notamment France Stratégie, Rapport final du comité d’évaluation des réformes de la fiscalité du capital, octobre 2023
 
 <!-- p. 55 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 53 -->
 
 D'autre part, le RFR moyen des 1 % des foyers aux revenus les plus élevés atteint 375 000 € en 2024, contre 250 000 € pour les foyers appartenant à cette même tranche de la distribution en 2017, soit une hausse de 50 %.
 
@@ -994,7 +948,6 @@ Si pour la majorité des foyers fiscaux, la hausse du RFR est portée par la hau
 IPC hors tabac (pm)Note : analyse de l’évolution des revenus dite « en photographies successives ». Source : CPO, à partir des données de la DGFiP relatives aux déclarations d'impôt sur le revenu des foyers fiscaux (base POTE).
 
 <!-- p. 56 -->
-<!-- entete-page: 54 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 En conséquence, la part du RFR total détenue par 1 % des foyers aux revenus les plus élevés est passée de 9,3 % en 2017 à 11,4 % en 2024.
 
@@ -1019,7 +972,6 @@ L'interprétation de cette évolution appelle une certaine prudence, le RFR ne c
 À la différence des revenus d'activité, les revenus du capital peuvent, dans certaines situations, être perçus selon un calendrier choisi par leurs bénéficiaires56. Dans ce contexte, l'augmentation de la concentration du RFR observée au sommet de la distribution entre 2017 et 2024 peut traduire, au moins pour partie, une évolution des comportements de distribution des revenus du capital. La réduction de leur fiscalité au cours de la période a pu renforcer l'incitation à distribuer les bénéfices aux personnes physiques plutôt qu'à les maintenir au sein des structures sociétaires. L'évolution du RFR des foyers aux revenus les plus élevés ne peut, dès lors, être interprétée comme le reflet direct d'une augmentation de même ampleur de leur revenu économique.
 
 <!-- p. 57 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 55 -->
 
 ### 2.3. Depuis 2017, une forte croissance des revenus imposés en principe à un taux proportionnel
 
@@ -1032,7 +984,6 @@ Les revenus imposés selon le barème progressif ont connu une progression plus 
 [^56]: 56 L’interposition d’une société holding entre la société opérationnelle distributrice de revenus et la personne physique, permet dans certains casde moduler le rythme et les modalités de perception de ces revenus. 57 Au cours cette période, l’inflation a été en cumulée de 18,4 %.
 
 <!-- p. 58 -->
-<!-- entete-page: 56 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ont progressé de 47,1 %, pour s'établir à 105 Md€, tandis que les revenus fonciers ont augmenté de 27,1 %, à 32 Md€.
 
@@ -1056,7 +1007,6 @@ ont progressé de 47,1 %, pour s'établir à 105 Md€, tandis que les revenus f
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 57 -->
 
 ###### Graphique n° 4 : Évolution des revenus déclarés selon la modalité d’imposition par défaut entre 2017 et 2024, en Md€
 
@@ -1121,7 +1071,6 @@ Dividendes (actions et parts sociales de sociétés)
 Source : CPO, à partir des données de la DGFiP relatives aux déclarations d'impôt sur le revenu des foyers fiscaux (base POTE), des données publiées par la DGFiP et Insee.
 
 <!-- p. 60 -->
-<!-- entete-page: 58 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ## 3. Une baisse du taux d’imposition depuis 2017
 
@@ -1132,7 +1081,6 @@ Depuis 2017, l’impôt sur le revenu a connu des réformes importantes qui se s
 En 2024, l’impôt sur le revenu au titre du barème progressif s’est élevé à 98,9 Md€. Ce montant s’entend net des mécanismes correctifs, autres que les réductions et crédits d’impôt, applicables à l’impôt au barème progressif, comme le plafonnement du quotient familial, l’abattement outre-mer, ou la décote, estimés à 9 Md€.
 
 <!-- p. 61 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 59 -->
 
 <!-- tableau id=p061-t206 pages=61 -->
 - **Titre** : Tableau n° 6 : Évolution de montant d’impôt total, avant réduction et crédits d’impôt entre 2017 et 2024
@@ -1161,7 +1109,6 @@ En réduisant de 8,3 Md€ l'impôt dû au titre du barème progressif, la déco
 Le produit de l’impôt au barème progressif a augmenté de 14,1 % entre 2017 et 2024 après prise en compte des mécanismes correctifs (plafonnement du quotient familial, réduction outre-mer, décote), soit moins rapidement que l’inflation (+18,4 %) et que le montant de revenus imposables au barème progressif (+24,8 %).
 
 <!-- p. 62 -->
-<!-- entete-page: 60 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 La CEHR a connu une progression continue depuis 2017, son rendement passant d’environ 0,7 Md€ à 1,9 Md€. Si son apport demeure modeste au regard du produit total de l’impôt sur le revenu, cette contribution renforce la progressivité du système fiscal en ciblant les contribuables aux hauts revenus : elle est due quasi-exclusivement par les foyers fiscaux appartenant aux 1 % les plus aisés, et à 95 % par ceux situés parmi les 0,1 % aux revenus les plus élevés. Ainsi, l’application du barème effectif à sept tranches, combinant impôt au barème et CEHR (cf. tableau n° 2 supra), aboutit à un montant d’impôt sur le revenu avant réduction et crédits d’impôt de 100,8 Md€.
 
@@ -1212,7 +1159,6 @@ L’imposition hors barème, c’est-à-dire à un taux proportionnel a représe
 Source : CPO, à partir des données de la DGFiP relatives aux déclarations d'impôt sur le revenu des foyers fiscaux (base POTE).
 
 <!-- p. 63 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 61 -->
 
 ### 3.2. Une décrue du taux moyen d’imposition principalement attribuable à la baisse de la première tranche du barème en 2020
 
@@ -1227,14 +1173,12 @@ La réforme du barème de l’impôt sur le revenu en 2020 s’est accompagnée 
 [^58]: 58 Dans une publication de 2022, l’Insee conclut que «la baisse d’impôt [sur les revenus de 2020] représente une augmentation du revenu disponible de 5,4 milliards d’euros pour 15,3 millions de ménages, soit un gain annuel de revenu disponible de 350 euros en moyenne par ménage concerné. La réforme a peu d’impact sur la moitié la plus modeste de la population, dont peu de foyers fiscaux sont imposables. Elle favorise donc principalement les personnes se situant au‑dessus du niveau de vie médian, avec un gain annuel moyen croissant jusqu’au 8e décile […] » Source : Insee, « Les
 
 <!-- p. 64 -->
-<!-- entete-page: 62 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 La réforme de la fiscalité des revenus du capital de 2018 a eu pour conséquence une diminution sensible du taux d'imposition, avant réductions et crédits d’impôt, des foyers appartenant aux centiles les plus élevés de la distribution des revenus. Ce taux est passé de 26,0 % en 2017 à 21,8 % en 2024 (-4,2 points de pourcentage) parmi les 1 % des foyers fiscaux les plus aisés, et de 27,4 % à 21,0 % (-6,4 points de pourcentage) au sein des 0,1 % aux revenus les plus élevés.
 
 réformes socio-fiscales de 2020 et 2021 augmentent le revenu disponible des ménages, en particulier pour la moitié la plus aisée », France, portrait social, édition 2022.
 
 <!-- p. 65 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 63 -->
 
 ###### Graphique n° 6 : Évolution du taux d’imposition sur le revenu au barème progressif et à la CEHR entre 2017 et 2024, en % du RFR
 
@@ -1325,7 +1269,6 @@ réformes socio-fiscales de 2020 et 2021 augmentent le revenu disponible des mé
 Note de lecture : pour les foyers fiscaux situés entre les 70e et 71e centiles de revenus les plus élevés, le total d’impôt dû au titre du barème progressif et de la CEHR s’établit à 5,2 % du total de leur RFR en 2024. Source : CPO, à partir des données de la DGFiP relatives aux déclarations d'impôt sur le revenu des foyers fiscaux (base POTE).
 
 <!-- p. 66 -->
-<!-- entete-page: 64 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Cela s’explique en partie par la baisse, en euros courants, des revenus imposés aux taux marginaux de 41 % et de 45 %, en euros courants, à la suite de la réforme de 2018, alors même que l'ensemble des revenus imposables continuait de progresser : 2,4 % des revenus imposés au barème le sont à un taux de 41 % ou 45 % en en 2019, contre 2,9 % en 2017.
 
@@ -1346,7 +1289,6 @@ Selon les calculs effectués par le CPO, si, pour chaque centième de la distrib
 Mais l’augmentation de l’assiette taxable a aussi bénéficié aux prélèvements sociaux sur les revenus du capital dont le taux a par ailleurs été porté de 15,5 à 17,2 % à l’occasion de la réforme. Compte tenu de l’augmentation des dividendes taxables au PFU entre 2017 et 2019 (9 Md€), l’augmentation des recettes des prélèvements sociaux correspondante peut être estimée à 1,8 Md€.
 
 <!-- p. 67 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 65 -->
 
 Ces deux effets ont conduit le comité d’évaluation des réformes de la fiscalité du capital à conclure que, toutes impositions confondues, « le coût budgétaire [de l’instauration du PFU en 2018] serait annulé les premières années si l’on tient compte de l’augmentation induite des dividendes » 59.
 
@@ -1359,7 +1301,6 @@ Les crédits d'impôt permettent de diminuer le montant d'impôt sur le revenu q
 [^59]: 59 France Stratégie, Rapport final du comité d’évaluation des réformes de la fiscalité du capital, octobre 2023. Ce rapport estimait que plus de la moitié de l’augmentation des dividendes intervenue en 2018 s’expliquait par la mise en place du PFU.
 
 <!-- p. 68 -->
-<!-- entete-page: 66 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Les réductions d'impôt ont représenté une perte de recettes de 6,1 Md€ pour l'État en 2024.
 
@@ -1376,7 +1317,6 @@ Deux réductions d’impôt ont été créées :
 [^60]: 60 Article 168 de la loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021. 61 Article 226 de la loi n° 2018-1317 du 28 décembre 2018 de finances pour 2019. 62 Article 48 de la loi n° 2023-1322 du 29 décembre 2023 de finances pour 2024. La réduction fiscale dépend désormais de la qualification de l’entreprise cible pour les versements effectués entre le 1er janvier 2024 et le 31 décembre 2028 : 30 % pour les jeunes entreprises innovantes de droit commun, 50 % pour les jeunes entreprises d’innovation et de rupture (DeepTech) et 40 % pour les jeunes entreprise d’innovation à impact.
 
 <!-- p. 69 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 67 -->
 
 Enfin, les avantages fiscaux liés aux dons ont été renforcés, tant par des majorations ponctuelles des taux de réduction que par l'élargissement de la liste des organismes éligibles, afin de soutenir diverses priorités d'intérêt général, notamment dans les domaines social, culturel, patrimonial et humanitaire63
 
@@ -1389,7 +1329,6 @@ Les réductions d'impôt ne bénéficient qu'aux contribuables effectivement imp
 [^63]: 63 Notamment article 14 de la loi n° 2020-473 du 25 avril 2020 de finances rectificative pour 2020.
 
 <!-- p. 70 -->
-<!-- entete-page: 68 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Graphique n° 8 : Évolution de l’avantage fiscal tiré des réductions d’impôt selon le niveau de revenu entre 2017 et 2024, en % du RFR
 
@@ -1440,7 +1379,6 @@ Source : CPO, à partir des données de la DGFiP relatives aux déclarations d'i
 Hors dispositifs visant à éviter la double imposition des revenus (cf. encadré 5), les crédits d’impôt s’élèvent à 8,9 Md€ en 2024. Ce montant correspond au coût pour les finances publiques des crédits d’impôts, soit en recettes non perçues, soit en raison de la restitution de l’excédent par l’administration fiscale, lorsque le montant du crédit d’impôt excède l’impôt au barème progressif et hors barème64.
 
 <!-- p. 71 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 69 -->
 
 ###### Encadré 5 : Le crédits d’impôt au titre des revenus de source étrangère et les autres crédits d’impôt visant à éliminer une double imposition65
 
@@ -1462,7 +1400,6 @@ Tableau n° 7 : Évolution des revenus de source étrangère ouvrant droit
 [^64]: 64 Dans les faits, ces crédits d’impôt donnent lieu à restitution en début d’année suivant celle de déclaration, uniquement lorsque leur montant est supérieur à 8 €. 65 Ces crédits d’impôt qui sont d’une nature différente ne sont pas présentés de façon détaillée en annexe 4.
 
 <!-- p. 72 -->
-<!-- entete-page: 70 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 À côté de ces mécanismes internationaux, existent des crédits d’impôt (190 M€ en 2024, contre 140 M€ en 2017) ayant pour objet d’éviter des doubles impositions ou des doubles prélèvements au sein même du système fiscal français. Les crédits d’impôt de régularisation du prélèvement libératoire correspondent à des situations dans lesquelles un impôt a déjà été acquitté en amont sous la forme d’un prélèvement forfaitaire. Ils permettent alors de tenir compte de cette imposition antérieure lors de la liquidation définitive de l’impôt sur le revenu et d’éviter qu’un même revenu soit taxé une seconde fois.
 
@@ -1477,7 +1414,6 @@ De plus, certains crédits d’impôt ont été supprimés dans un but de simpli
 [^66]: 66 Article 32 de la loi n° 2016-1917du 29 décembre 2016 de finances pour 2017. Cet avantage fiscal ne pouvait être cumulé avec la déduction du revenu foncier imposable des primes d'assurance versées au titre de la garantie du risque de loyers impayés (a bis du 1° du I de l'article 31 du CGI), déduction qui est toujours en vigueur pour les contribuables soumis au régime réel d'imposition.
 
 <!-- p. 73 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 71 -->
 
 Parallèlement, de nouveaux dispositifs ont été institués – parfois de manière éphémère – afin de soutenir certaines priorités économiques, sociales ou environnementales. Parmi ces dispositifs figurent notamment :
 
@@ -1486,7 +1422,6 @@ Parallèlement, de nouveaux dispositifs ont été institués – parfois de mani
 67 Article 94 de la loi n° 2017-1837 du 30 décembre 2017 de finances pour 2018. Le Gouvernement justifie leur suppression « afin de simplifier la législation fiscale en supprimant certaines dépenses fiscales inefficientes » (exposé sommaire de l’amendement déposé par le Gouvernement en première lecture du projet de loi de finances à l’assemblée nationale). 68 Article 27 de la loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel. 69 Article 27 de la loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021 et article 51 de la loi n° 2022-1726 du 30 décembre 2022 de finances pour 2023. 70 Article 2 de la loi n° 2020-935 du 30 juillet 2020 de finances rectificative pour 2020, article 78 de la loi n° 2021-1900 du 30 décembre 2021 de finances pour 2022 et article 21 de la loi n° 2022-1726 du 30 décembre 2022 de finances pour 2023. L’extinction anticipée, issue d’un amendement parlementaire adopté en première lecture du projet de loi de finances à l’assemblée nationale, est motivée par un taux jugé trop faible pour être suffisamment attractif, par une notification tardive de la Commission européenne ayant contribué à rendre inopérant ce crédit d'impôt, et par des instructions fiscales jugées complexes privant les éditeurs de presse de la possibilité de toute capacité à utiliser de manière opérationnelle le crédit d'impôt.
 
 <!-- p. 74 -->
-<!-- entete-page: 72 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 -le crédit d'impôt relatif à l'acquisition et à la pose d'un système de recharge pour véhicule électrique, applicable aux dépenses engagées entre 2021 et 202571, et qui n’a pas été prolongé après le 31 décembre 2025; - le crédit d'impôt en faveur des investissements dans l'industrie verte (C3IV), créé par la loi de finances pour 2024 et prorogé jusqu'au 31 décembre 2028 par la loi de finances pour 202672.
 
@@ -1539,7 +1474,6 @@ Source : CPO, à partir des données de la DGFiP relatives aux déclarations d'i
 [^71]: 71 Article 53 de la loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021 et article 31 de la loi n° 2022-1726 du 30 décembre 2022 de finances pour 2023. 72 Article 35 de la loi n° 2023-1322 du 29 décembre 2023 de finances pour 2024 et article 39 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026
 
 <!-- p. 75 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 73 -->
 
 ### 3.4. Un taux d’imposition qui retrouve en 2024 un niveau proche de celui de 2012
 
@@ -1571,7 +1505,6 @@ Au titre de leurs revenus 2024, les contribuables ont versé 91,7 Md€ d’imp�
 Ce montant est supérieur de 28,4 % à celui de 2017. Il a donc augmenté plus rapidement que l’inflation (+18,4 %) mais moins vite que le revenu fiscal de référence (RFR) de l’ensemble des foyers fiscaux
 
 <!-- p. 76 -->
-<!-- entete-page: 74 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 (+33,8 %). Le taux d’imposition moyen de l’ensemble des foyers fiscaux est donc passé de 7,0 % en 2017 à 6,7 % en 2024.
 
@@ -1604,7 +1537,6 @@ Par ailleurs, la baisse du taux moyen d’imposition entre 2017 et 2024 s’expl
 En revanche, cette diminution du taux moyen d’imposition entre 2017 et 2024 ne résulte ni d’une baisse de la part des contribuables assujettis à l’impôt sur le revenu - celle-ci a au contraire augmenté (de 43,7 % à 47,2 %) - ni d’une hausse des restitutions d’impôt versées aux foyers fiscaux non imposables, ceux-ci ayant diminué par rapport au RFR (de 1,1 % à 0,9 %).
 
 <!-- p. 77 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 75 -->
 
 Cette baisse du taux moyen d’imposition fait suite à une nette augmentation de la charge fiscale après la crise financière de 2008, dans le cadre des mesures de redressement des finances publiques mises en œuvre au début des années 2010, puis à une phase de relative stabilité entre 2013 et 2017. Ainsi, malgré le recul observé depuis 2017, le taux moyen d’imposition en 2024 (6,7 %) est proche de celui constaté en 2012 (6,6 %) et sensiblement supérieur à celui d’avant 2012.
 
@@ -1634,7 +1566,6 @@ Note : Les données relatives aux foyers imposés et non imposés ne sont pas di
 La baisse du taux d’imposition entre 2017 et 2024, qui le ramène à un niveau proche de celui de 2012 en % du RFR, est également attestée par les données de comptabilité nationale. Mesuré en rapportant le montant de l’impôt sur le revenu net au revenu brut disponible des ménages, ce taux s’établit à 4,6 % en 2012, 5,3 % en 2017 et 4,7 % en 2024. Il atteint respectivement 2,8 %, 3,3 % et 3,0 % lorsque l’impôt sur le revenu net est rapporté au PIB.
 
 <!-- p. 78 -->
-<!-- entete-page: 76 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Graphique n° 12 :  Évolution du taux d’imposition sur le revenu entre 2017 et 2024, mesuré à partir des données de comptabilité
 
@@ -1673,7 +1604,6 @@ Source : CPO, à partir des données Insee de comptabilité nationale.
 Alors que des restitutions d’impôt ont bénéficié aux 40% aux revenus les plus faibles à hauteur de 0,7 % de leur RFR en 2024, les foyers fiscaux qui ont des revenus intermédiaires situés entre les 40 % aux revenus les plus faibles et les 20 % aux revenus les plus élevés ont un taux d’imposition moyen autour de 2 % de leur RFR, les 10 % correspondant au neuvième dixième des revenus un taux d’imposition de 7 % et les 9% suivants un taux de 13 % du RFR. Les 1% aux revenus les plus élevés affichent un taux d’imposition moyen de 19 %, mais celui-ci commence à décroître pour les trois derniers millièmes.
 
 <!-- p. 79 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 77 -->
 
 ### 4.1. Une restitution d’impôt sur le revenu en moyenne de 0,7 %du RFR pour les 40 % aux revenus les plus faibles
 
@@ -1698,7 +1628,6 @@ Source : CPO, à partir des données de la DGFiP relatives aux déclarations d'i
 Certains de ces foyers peuvent être soumis à une imposition proportionnelle, notamment sur des revenus du capital. Ces situations demeurent toutefois marginales, les contribuables concernés ayant généralement intérêt à opter pour une imposition au barème lorsque celle-ci leur est plus favorable.
 
 <!-- p. 80 -->
-<!-- entete-page: 78 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 De ce fait, le taux d’imposition moyen, avant prise en compte des réductions et crédits d’impôt, est quasi nul pour les 40 % des foyers fiscaux aux revenus les plus modestes et s’établit à 0,1 % de leur RFR.
 
@@ -1711,7 +1640,6 @@ Au total, leur situation fiscale se traduit par une restitution nette équivalen
 Le taux d’imposition des foyers fiscaux situés entre les 40 % aux revenus les plus faibles et les 20 % aux revenus les plus élevés s’établit à 2,1 % de leur RFR en 2024, contre 2,4 % en 2017.
 
 <!-- p. 81 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 79 -->
 
 ###### Graphique n° 14 : Principales composantes de l’impôt sur le revenu en 2017 et en 2024, en % du RFR, pour les foyers fiscaux aux revenus intermédiaires
 
@@ -1738,7 +1666,6 @@ Comme pour les ménages aux revenus plus modestes, les revenus soumis à une imp
 Contrairement aux 40 % des foyers aux revenus les plus faibles, cette catégorie est majoritairement imposable au barème et peut donc bénéficier des crédits et des réductions d’impôt. L’avantage fiscal qui en résulte représente 0,8 % du RFR. Il repose principalement sur le crédit d’impôt au titre de l’emploi d’un salarié à domicile (44 % du total), le crédit d’impôt pour frais de garde des jeunes enfants (20 %) et la réduction d’impôt au titre des dons (15 %).
 
 <!-- p. 82 -->
-<!-- entete-page: 80 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ### 4.3. Un taux moyen de 7 % pour les foyers fiscaux dans le neuvième dixième des revenus
 
@@ -1769,7 +1696,6 @@ Source : CPO, à partir des données de la DGFiP relatives aux déclarations d'i
 Les réductions d’impôt et les crédits d’impôt réduisent l’un comme l’autre à hauteur de 0,6 % le taux d’imposition de ces foyers fiscaux. Cet avantage fiscal a diminué de 1,5 % à 1,2 % du RFR entre 2017 et 2024, principalement sous l’effet de l’extinction progressive du crédit d’impôt pour la transition énergétique. En 2024, le crédit d’impôt au titre de l’emploi d’un salarié à domicile constitue le premier dispositif en termes de diminution d’impôt (40 % du total). Viennent ensuite la réduction d’impôt au titre des dons (19 %), les dispositifs d’investissement locatif (14 %) et le crédit d’impôt pour frais de garde des jeunes enfants (9 %).
 
 <!-- p. 83 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 81 -->
 
 ### 4.4. Un taux moyen d’imposition de 13 % pour les foyers fiscaux appartenant aux 10 % des revenus les plus élevés sans faire partie du top
 
@@ -1808,7 +1734,6 @@ Impôt au barème progressif CEHR Impôt hors barème Plafonnement global Crédi
 Source : rapporteurs du CPO, à partir des données de la DGFiP relatives aux déclarations d'impôt sur le revenu des foyers fiscaux (base POTE).
 
 <!-- p. 84 -->
-<!-- entete-page: 82 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 L’avantage fiscal tiré des réductions et crédits d’impôt s’est contracté sur la période, passant de 2,2 % à 1,7 % du RFR (soit, en moyenne par foyer fiscal, de 1 410 € à 1 330 €), notamment en raison de la fin progressive du crédit d’impôt pour la transition énergétique, et dans une moindre mesure du crédit d'impôt en faveur de la compétitivité et de l'emploi.
 
@@ -1819,7 +1744,6 @@ En 2024, cet avantage fiscal provient principalement du crédit d’impôt au ti
 Les 1 % des foyers aux revenus les plus élevés sont ceux dont le taux d’imposition a le plus diminué depuis 2017. Celui-ci est passé de 23,0 % à 19,4 % du RFR, soit une baisse de 3,6 points.
 
 <!-- p. 85 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 83 -->
 
 ###### Graphique n° 17 : Principales composantes de l’impôt sur le revenu en 2017 et en 2024, en % du RFR, pour les 1 % aux revenus les plus élevés
 
@@ -1844,7 +1768,6 @@ En particulier, en raison de la faible croissance de leurs revenus imposés au b
 Parallèlement, l’avantage fiscal tiré des réductions et crédits d’impôt a également diminué. Il représentait 2,0% de leur RFR en 2017, contre 1,0 % en 2024. Les principaux dispositifs mobilisés par ces contribuables sont le crédit d’impôt au titre de l’emploi d’un salarié à domicile (40 % de l’avantage total), les réductions d’impôt en faveur des investissements outre-mer (20 %), les dons aux organismes d’intérêt général (18 %) et les investissements locatifs (10 %).
 
 <!-- p. 86 -->
-<!-- entete-page: 84 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ## 5. Des foyers à haut patrimoine non imposables à l’impôt sur le revenu
 
@@ -1871,7 +1794,6 @@ Tableau n° 9 :  Nombre de foyers fiscaux assujettis à l’IFI et ne payant
 [^73]: 73 Sont exclus de l’analyse les non-résidents et les foyers fiscaux concernés par un décès au cours de l’année.
 
 <!-- p. 87 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 85 -->
 
 En conséquence, 37 700 foyers fiscaux distincts ont été assujettis à l’IFI sans payer d’IR au moins une année entre 2019 et 2024, mais seulement 1 400 l’ont été tout au long de la période.. Cette disparité reflète l’hétérogénéité des situations conduisant certains redevables de l’IFI à ne pas payer d’impôt sur le revenu qui peuvent correspondre à des revenus structurellement bas malgré un patrimoine élevé, à l’utilisation récurrente de réductions et crédits d’impôt ou à l’imputation de déficits, plus fluctuants.
 
@@ -1900,7 +1822,6 @@ Ces 13 300 foyers fiscaux assujettis à l’IFI et ne payant pas d’impôt sur 
 Ce taux d’imposition est réduit tout d’abord en raison des mécanismes visant à éviter la double imposition des revenus (avec un autre État), pour 5 % de leur RFR (3 300 € en moyenne). En conséquence, avant réductions et crédits d’impôt, l’impôt sur le revenu de ces 13 300 foyers fiscaux est en moyenne de 2 500 €.
 
 <!-- p. 88 -->
-<!-- entete-page: 86 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Ces foyers fiscaux bénéficient également de réductions et de crédits d’impôt à hauteur de 7,5 % de leur revenu fiscal de référence (soit 4 500 € en moyenne) qui proviennent principalement du crédit d’impôt pour services à la personne (57 %), de la réduction d’impôt sur les dons (12 %), de celles en faveur des investissements en outre-mer (12 %) ou en faveur des investissements locatifs (8 %).
 
@@ -1931,7 +1852,6 @@ Impôt au barème progressif CEHR Impôt hors barème Plafonnement global Crédi
 Source : rapporteurs du CPO, à partir des données de la DGFiP relatives aux déclarations d'impôt sur le revenu.
 
 <!-- p. 89 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 87 -->
 
 ### 5.3. Des déficits déclarés importants
 
@@ -1956,7 +1876,6 @@ Tableau n° 11 :  structure des revenus catégoriels imposés au barème progres
 Ces déficits proviennent des déficits catégoriels de l’année en cours (7 400 €) et des déficits des années antérieures (9 500 €), lesquels peuvent être imputés sur le revenu global des six années suivantes, sous réserve de limitations pour certains déficits catégoriels. En 2024, 2 100 des 13 300 foyers fiscaux imposés à l’IFI et ne payant pas d’impôt sur le revenu ont ainsi déclaré un déficit foncier en 2024, pour un montant moyen de 17 700 €. Les déficits agricoles, s’ils sont moins fréquents (500 foyers fiscaux), présentent le déficit unitaire le plus élevé (54 400 € en moyenne).
 
 <!-- p. 90 -->
-<!-- entete-page: 88 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Tableau n° 12 :  déficits déclarés par ls foyers fiscaux imposés à l’IFI et
 
@@ -1985,7 +1904,6 @@ En raison de ces déficits qui réduisent le montant des revenus imposables au b
 L’augmentation des revenus moyens (+23,2 % entre 2017 et 2024), globalement supérieure à l’inflation (+18,4 %), est tirée par le dynamisme des revenus du capital mobilier, imposés depuis 2018 à un taux proportionnel, notamment les dividendes.  Elle s’accompagne toutefois d’un accroissement de la dispersion des revenus fiscaux. Malgré les limites de la notion de revenu fiscal de référence, la hausse moins rapide que l’inflation des revenus fiscaux les plus faibles est cohérente avec l’augmentation du taux de pauvreté observée entre 2017 et 2024 (de 13,8 à 15,4% de la population). L’augmentation particulièrement rapide des revenus fiscaux les plus élevés reflète en partie la distribution de revenus logés depuis 2014 dans des sociétés, à la faveur de la baisse de l’imposition des dividendes permise par le PFU. Cette évolution ne peut, dès lors, être interprétée comme le reflet direct d'une augmentation de même ampleur de leur revenu économique.
 
 <!-- p. 91 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 89 -->
 
 La diminution du taux d’imposition à l’impôt sur le revenu (de 7 à 6,7 % entre 2017 et 2024) est principalement imputable à la baisse du taux de la première tranche mise en œuvre en 2020, dont l’impact est à lui seul évalué 0,6 point de PIB entre 2019 et 2020. Pour les revenus les plus élevés, elle découle également de l’instauration du prélèvement forfaitaire unique (PFU) sur les revenus des capitaux mobiliers, réforme qui s’est toutefois globalement traduite par un léger accroissement des recettes publiques du fait de l’élargissement de l’assiette et de l’augmentation des prélèvements sociaux. La suppression de certains crédits d’impôt (crédit d’impôt compétitivité emploi et dans une moindre mesure crédit d’impôt transition écologique) a au contraire légèrement augmenté le taux d’imposition.
 
@@ -1994,7 +1912,6 @@ En 2024, la progressivité de l’impôt sur le revenu, exprimée en proportion 
 Environ 13 000 foyers imposables à l’impôt sur la fortune immobilière ne sont pas imposables à l’impôt sur le revenu en 2024. Cette situation s’explique notamment par l’imputation de crédits d’impôt pour des revenus déjà imposés à l’étranger et de déficits agricoles, fonciers ou industriels et commerciaux.
 
 <!-- p. 92 -->
-<!-- entete-page: 90 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 # Chapitre II – Une large utilisation des crédits et réductions d’impôt avec des pratiques de cumul variées
 
@@ -2005,7 +1922,6 @@ Bien qu’elle fasse apparaître une légère diminution de l’avantage procur�
 [^74]: 74 Les RICI communs à l’impôt sur le revenu et à l’impôt sur les sociétés sont pris en compte s’ils viennent réduire le rendement de l’IR de 10 M€ ou plus.
 
 <!-- p. 93 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 91 -->
 
 ## 1. Des réductions et crédits d’impôt aux finalités hétérogènes
 
@@ -2016,7 +1932,6 @@ Si une partie des réductions et crédits d’impôt visent à prendre en compte
 La réduction d’impôt au titre des dons constitue le principal dispositif en montant, avec un coût de 2,2 Md€ en 2024. Elle est suivie des réductions d’impôt destinées à soutenir l’investissement locatif (1,8 Md€ en cumulant les dispositifs Duflot, Pinel, Denormandie et Scellier) et les investissements en outre-mer (0,8 Md€). Les réductions d’impôt au titre des frais de scolarité dans l’enseignement secondaire et supérieur (0,5 Md€) et des dépenses liées à la dépendance et à l’hébergement en établissement spécialisé (0,3 Md€) représentent également des montants significatifs.
 
 <!-- p. 94 -->
-<!-- entete-page: 92 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Tableau n° 13 : Montant des principales réductions d’impôt, en Md€ et
 
@@ -2045,7 +1960,6 @@ La réduction d'impôt sur les dons et celle au titre des frais de scolarité il
 ###### La réduction d’impôt sur les dons bénéficie à 4,9 millions de foyers fiscaux pour un montant total de 2,2 Md€, soit 447 € en moyenne
 
 <!-- p. 95 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 93 -->
 
 par foyer bénéficiaire. Dans son rapport d’octobre 2024, le CPO constatait qu’elle est caractérisée par un certain effet de levier pour le financement des associations, mais est peu efficiente en comparaison internationale. Il proposait de ramener le taux de 66 à 50%, en augmentant à due concurrence le financement budgétaire des associations.
 
@@ -2058,7 +1972,6 @@ Les réductions d’impôt en faveur de l’investissement locatif intermédiair
 Les réductions d’impôt sur le revenu en faveur de l’investissement outre-mer ont un coût de 0,8 Md€ concentré sur 59 000 foyers fiscaux, pour un avantage moyen de 13 200 € par bénéficiaire en 2024. En 2024, le CPO rappelait l’ampleur des pratiques abusives constatées par l’IGF75 dans l’utilisation de ces réductions d’impôt et recommandait de centrer le soutien à l’investissement productif outre-mer sur le crédit d’impôt sur les sociétés qui poursuit le même objectif et offre une meilleure efficacité en évitant le partage de l’avantage fiscal entre l’investisseur et des intermédiaires.
 
 <!-- p. 96 -->
-<!-- entete-page: 94 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Graphique n° 19 : Évolution de l’avantage fiscal tiré des principales réductions d’impôt selon le niveau de revenu entre 2017 et 2024, en % du RFR
 
@@ -2107,7 +2020,6 @@ RI dons RI investissement locatif RI outre-mer RI frais de scolarité RI frais d
 [^75]: 75 IGF, Évaluation du régime d’aide fiscale à l’investissement productif en outre-mer, juillet 2023
 
 <!-- p. 97 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 95 -->
 
 ###### B – En 2024
 
@@ -2160,7 +2072,6 @@ La structure des crédits d’impôt s’est sensiblement transformée depuis 20
 Cette concentration accrue s’explique principalement par le remplacement de plusieurs dispositifs, qui contribuaient fortement au coût des crédits d’impôt en début de période, par d’autres mécanismes de soutien non fiscaux. Tel est notamment le cas du crédit d’impôt pour la transition énergétique, dont le coût s’élevait à 2,0 Md€ en 2017, et du crédit d’impôt pour la compétitivité et l’emploi (CICE), qui représentait encore
 
 <!-- p. 98 -->
-<!-- entete-page: 96 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 0,9 Md€ d’euros cette même année, concentrés principalement sur les hauts revenus76.
 
@@ -2182,7 +2093,6 @@ Cette concentration accrue s’explique principalement par le remplacement de pl
 [^76]: 76 Le CICE bénéficiait à l’ensemble des entreprises employant des salariés, imposées à l’impôt sur les sociétés ou à l’impôt sur le revenu d’après leur bénéfice réel. La déclaration de bénéfices professionnels (BA, BIC ou BNC), hors imputation de bénéfice, est plus fréquente parmi les foyers aux revenus les plus élevés : elle concerne environ 20 % du 1 % des foyers aux revenus les plus élevés, contre moins de 5 % des foyers du 9e dixième par exemple.
 
 <!-- p. 99 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 97 -->
 
 ###### Graphique n° 20 : Évolution de l’avantage fiscal tiré des principaux crédits d’impôt selon le niveau de revenu entre 2017 et 2024, en % du RFR
 
@@ -2271,7 +2181,6 @@ Source : CPO, à partir des données de la DGFiP relatives aux déclarations d'i
 Le crédit d'impôt pour l'emploi d'un salarié à domicile (CISAP) fait l'objet d'interrogations récurrentes au regard de son coût budgétaire et de son ciblage. Le CPO relevait, dans son rapport d'octobre 2024, qu'il ne porte « en général, pas sur des dépenses contraintes » (32 % des cas en 2024, selon les estimations actualisées par ce rapport). Il soulignait en outre que le niveau actuel du crédit d'impôt excède celui qui apparaît nécessaire à la poursuite de l'objectif de lutte contre le travail dissimulé et qu'un taux de 40 %, combiné aux exonérations de cotisations de droit commun, suffirait à maintenir le coût du travail déclaré en dessous de celui du travail dissimulé. Il en déduisait qu'une réduction du taux du crédit d'impôt pourrait être envisagée pour les activités non contraintes sans remettre en cause l'objectif poursuivi, tout en permettant une diminution de la dépense fiscale.
 
 <!-- p. 100 -->
-<!-- entete-page: 98 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Le CISAP se distingue par un avantage fiscal significatif, rapporté au RFR, tant pour les foyers aux revenus les plus faibles que pour ceux aux revenus les plus élevés, ce qui confère à sa distribution une forme de « courbe en U » : l’avantage atteint 1,0 % du RFR pour les foyers à faibles revenus et jusqu’à 0,7 % pour les hauts revenus (cf. graphique dans encadré 6), tandis que son incidence est moindre pour les ménages intermédiaires, de l’ordre de 0,3 à 0,4 %. Les ménages aux revenus les plus modestes et les ménages aux revenus élevés ne bénéficient toutefois pas de ce crédit d’impôt au titre des mêmes dépenses engagées (cf. encadré 6).
 
@@ -2280,7 +2189,6 @@ Le CISAP se distingue par un avantage fiscal significatif, rapporté au RFR, tan
 Le crédit d’impôt au titre de l’emploi d’un salarié à domicile ne porte, en général, pas sur des dépenses contraintes. En 2024, 44 % des montants déclarés concernaient l’entretien de la maison et les travaux ménagers, et 16 % des travaux de jardinage. Ce crédit d’impôt intervient néanmoins également pour couvrir le reste à charge de dépenses contraintes déjà couvertes par d’autres aides sociales : 25 % des montants concernaient l’assistance, l’aide, l’accueil et l’accompagnement des personnes âgées ou handicapées, et 7 % la garde d’enfants. La nature des dépenses déclarées au titre de ce crédit d’impôt varie considérablement selon le niveau de revenu. Les ménages à hauts revenus bénéficient principalement de cet avantage fiscal au titre de l’entretien du logement et de travaux ménagers (62 % des dépenses déclarées par les 1 % des foyers les plus aisés relèvent de ces deux catégories). Les ménages aux revenus modestes recourent pour leur part davantage au dispositif pour l’aide aux personnes âgées ou en situation de handicap ainsi que pour la garde d’enfants (59 % des dépenses déclarées par les 40 % des foyers aux revenus les plus faibles sont de cette nature).
 
 <!-- p. 101 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 99 -->
 
 ###### Graphique n° 21 : Répartition des dépenses déclarées pour le crédit d’impôt service à la personne, en fonction du niveau de revenu en 2024, en % du RFR
 
@@ -2329,7 +2237,6 @@ Source : CPO, à partir des données de la DGFiP relatives aux déclarations d'i
 Une analyse de la répartition des réductions et crédits d’impôt par niveau de revenu conduit à constater qu’ils renforcent globalement légèrement la progressivité de l’imposition, mais procurent à un nombre limité de foyers à revenus élevés des avantages très conséquents, ce qui conduit à s’interroger sur les limites des dispositifs existants de plafonnement et l’intérêt d’un impôt minimal.
 
 <!-- p. 102 -->
-<!-- entete-page: 100 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ### 2.1. Des réduction et crédits d’impôt aux effets légèrement positifs sur la progressivité de l’imposition
 
@@ -2356,7 +2263,6 @@ Tableau n° 15 :  Concentration des différentes composantes de l’impôt
 [^77]: 77 Cette concentration a augmenté depuis 2017, où elle était respectivement de 67,9 % et 28,4 %.
 
 <!-- p. 103 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 101 -->
 
 Dans leur ensemble, les réductions et crédits d’impôt tendent à renforcer légèrement la concentration de l’impôt sur le revenu. Après réduction et crédits d’impôt (y compris dispositifs visant à éliminer une double imposition des revenus), les 10 % des foyers fiscaux les plus aisés supportent 74,3 % de l'impôt dû, en 2024. Les 1 % aux revenus les plus élevés, 33,1 %. À l’opposé, les 40 % des foyers à faibles revenus se voient restituer l’équivalent de 1,6 % du montant total de l’impôt dû.
 
@@ -2367,7 +2273,6 @@ Les autres crédits d’impôt qui bénéficient dans des proportions significat
 Le plafonnement global des avantages fiscaux est particulièrement concentré sur les 10 % des foyers dont les revenus sont les plus élevés. Ceux-ci s’acquittent de 93,4 % de son montant, dont 42,8 % pour le seul top 1 %. Le produit de ce plafonnement est stable autour de 45 M€ depuis 2021. Ce montant ne mesure toutefois que l’effet direct de ce dispositif dans sa configuration actuelle et constitue une estimation minimale de son incidence. En effet, un relèvement du plafond pourrait modifier le comportement des contribuables en renforçant l’attractivité de certains investissements ou dépenses ouvrant droit à des réductions ou crédits d’impôt. Cela pourrait alors avoir pour conséquence une perte de recettes pour l’État supérieure à celle que suggère le seul montant actuellement recouvré au titre de ce plafonnement global.
 
 <!-- p. 104 -->
-<!-- entete-page: 102 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 La forte concentration de l’impôt dû provient à la fois de la concentration des revenus (les 1 % aux revenus les plus élevés concentrent 11,4 % du RFR total) et de la progressivité de cet impôt.
 
@@ -2378,7 +2283,6 @@ En 2024, quasi nul pour environ 40 % des foyers fiscaux aux revenus les plus mod
 Les réductions et crédits d’impôt modifient peu la progressivité du taux d’imposition : après ces dispositifs, le taux d’impôt sur le revenu augmente selon la même tendance (linéaire puis exponentielle) pour atteindre 16,5 % pour le deuxième centième des foyers fiscaux aux revenus les plus élevés, 20,8 % pour le troisième millième des foyers les plus aisés, et 19,0 % pour le premier millième.
 
 <!-- p. 105 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 103 -->
 
 Graphique n° 22 :  Évolution du taux d’imposition sur le revenu
 
@@ -2473,7 +2377,6 @@ B – Après réduction et crédits d’impôt, et dispositifs visant à élimin
 Source : CPO, à partir des données de la DGFiP relatives aux déclarations d'impôt sur le revenu des foyers fiscaux (base POTE).
 
 <!-- p. 106 -->
-<!-- entete-page: 104 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 La progressivité de l'impôt sur le revenu peut également être appréciée au moyen d'indicateurs synthétiques, tels que les indices de Kakwani et de Suits (cf. encadré 7). En restreignant l'analyse à la moitié des foyers fiscaux aux revenus les plus élevés, la progressivité de l’impôt apparaît légèrement plus élevée après l'application de ces dispositifs78. Ces indices mettent également en évidence une relative stabilité de cette progressivité entre 2017 et 2024, ces indicateurs retrouvant un niveau proche en début et en fin de période.
 
@@ -2484,7 +2387,6 @@ L’indice de Kakwani mesure la progressivité d’un prélèvement obligatoire 
 [^78]: 78 Pour les 50 % des foyers aux revenus les plus élevés, l’indice de Kakwani passe de 0,37 à 0,39 en 2024 et celui de Suits de 0,38 à 0,40. 79 Le coefficient de concentration mesure la répartition d’une variable, telle que la charge fiscale, parmi les contribuables classés par ordre croissant de revenus. Une valeur élevée indique que la variable est fortement concentrée auprès des individus situés en haut de la distribution des revenus.
 
 <!-- p. 107 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 105 -->
 
 Tableau n° 16 :  Évolution d’indicateurs de progressivité de l’impôt sur
 
@@ -2508,7 +2410,6 @@ Bien que les réductions et crédits d’impôts aient un effet limité sur la p
 Comme indiqué au début du premier chapitre, en 2024, 12,5 millions de foyers fiscaux bénéficient d’une diminution de leur impôt sur le revenu grâce aux réductions et crédits d’impôt. Cet avantage fiscal, après application du plafonnement global, est inférieur à 1 000 € pour les deux tiers des ménages concernés (8,5 millions de foyers), mais dépasse 100 000 € pour près de 200 foyers. Ces foyers réduisent aussi le montant de leur impôt dû au titre du barème progressif par la déclaration de déficits catégoriels mais dans des proportions très inférieures (16 000 € de déficit en moyenne pour 1,88 M€ de revenus catégoriels nets déclarés).
 
 <!-- p. 108 -->
-<!-- entete-page: 106 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Ces quelque 200 foyers fiscaux voient leur impôt sur le revenu diminuer en moyenne de 220 000 €, principalement grâce à trois dispositifs non soumis au plafonnement global : les réductions d’impôt au titre des dons (130 000 €), ainsi que, dans une moindre mesure, les crédits d’impôt afférents aux investissements en Corse (40 000 €) et aux investissements productifs dans les Outre-mer (29 000 €).
 
@@ -2533,7 +2434,6 @@ Tableau n° 17 : Montant des réductions et crédits d’impôt, selon le
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 107 -->
 
 ###### Graphique n° 23 : Réductions et crédits d’impôt utilisés, selon le montant total de l’avantage fiscal en 2024, en €
 
@@ -2572,7 +2472,6 @@ Source : CPO, à partir des données de la DGFiP relatives aux déclarations d'i
 Les foyers fiscaux qui diminuent leur impôt de plus de 100 000 € grâce aux réductions et crédits d’impôt s’acquittent en moyenne de 994 000 € d’impôt sur le revenu en 2024, contre 1,26 M€ avant application de ces dispositifs (et des dispositifs visant à éliminer une double imposition des revenus). Rapporté à leur revenu fiscal de référence (4,86 M€), cela correspond à un taux d’imposition, après réductions et crédits d’impôt, de 20,5 %, soit un niveau équivalent à celui des 1 % des foyers aux revenus les plus élevés (cf. partie 4.5 du chapitre I).
 
 <!-- p. 110 -->
-<!-- entete-page: 108 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Tableau n° 18 :  Impôt moyen dû par les foyers fiscaux bénéficiant de plus de 100 000 € d’avantage au titre des réductions et crédits d’impôt,
 
@@ -2603,7 +2502,6 @@ Le constat de réductions et crédits d’impôt aux effets globalement légère
 Certains crédits et réductions d’impôt sont soumis à des règles qui limitent la diminution d’impôt dont le contribuable peut bénéficier. Cela peut résulter du caractère forfaitaire de l’avantage, comme pour la réduction d’impôt accordée au titre des frais de scolarité, ou d’un plafonnement individuel. Tel est notamment le cas du crédit d’impôt pour l’emploi d’un salarié à domicile (CISAP), pour lequel les dépenses ouvrant droit au crédit d’impôt sont retenues dans la limite de 12 000 €, portée à 15 000 € la première année, sous réserve des majorations applicables en fonction de la situation et de la composition du foyer fiscal, notamment en présence de personnes âgées ou d’enfants à charge.
 
 <!-- p. 111 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 109 -->
 
 La loi de finances pour 2009 a en outre créé un « plafonnement global » de l’avantage tiré des réductions et crédits d’impôt sur le revenu80. Fixé à 10 000 € depuis 2013, et non revalorisé depuis cette date, il est inférieur à de nombreux plafonds individuels. Ce plafond global est majoré de 8 000 € pour les réductions d’impôt en faveur des investissements outre-mer, des souscriptions au capital de SOFICA et des investissements Pinel et Denormandie ancien réalisés outre-mer.
 
@@ -2616,7 +2514,6 @@ La dépense qui donne lieu à l’avantage est toutefois elle-même plafonnée, 
 [^80]: 80 Code général des impôts, article 200-A.
 
 <!-- p. 112 -->
-<!-- entete-page: 110 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 <!-- tableau id=p112-t200 pages=112 -->
 - **Titre** : Tableau n° 19 : Réductions et crédits sur le revenu non soumis au plafonnement global
@@ -2642,7 +2539,6 @@ La dépense qui donne lieu à l’avantage est toutefois elle-même plafonnée, 
 [^81]: 81 La réduction d’impôt au titre des dons (66 %), ne comporte pas de plafond en montant mais un plafond en pourcentage du revenu imposable du foyer. Néanmoins, certains dons tels que les dons faits aux associations venant en aide aux personnes en difficultés ou les dons fait aux partis politiques sont plafonnés en montant (se référer à la fiche n°2)
 
 <!-- p. 113 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 111 -->
 
 La doctrine administrative précise que les avantages fiscaux qui ne sont pas pris en compte pour le plafonnement sont en principe des avantages liés à la situation personnelle du contribuable ou à la poursuite d'un objectif d'intérêt général sans contrepartie, au contraire de ceux qui sont accordés en contrepartie d’un investissement ou d’une prestation dont bénéficie le contribuable 82.
 
@@ -2659,7 +2555,6 @@ Ces situations d’utilisation intensive de réductions et crédits d’impôt n
 [^82]: 82 BOI-IR-LIQ-20-10-10-10, publié le 14 juin 2023
 
 <!-- p. 114 -->
-<!-- entete-page: 112 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### 2.3.2. La contribution différentielle sur les hauts revenus : une imposition qui rate en partie sa cible
 
@@ -2674,14 +2569,12 @@ L’impôt sur le revenu utilisé dans le calcul de la contribution est celui d�
 [^83]: 83 Loi n° 2025-127 du 14 février 2025 de finances pour l’année 2025, art. 10 84 Loi n° 2026-103 du 19 février 2026 de fiances pour l’année 2026, art. 2 85 Code général des impôts, article 224
 
 <!-- p. 115 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 113 -->
 
 De plus, le RFR retraité utilisé pour déterminer l’éligibilité à la CDHR et, le cas échéant, son montant correspond au RFR avant application du quotient familial dont sont déduits les abattements au titre des revenus de capitaux mobiliers et les plus-values imposées au barème, les bénéfices exonérés au titre des régimes zonés, les revenus exonérés des impatriés, les plus-values d’apport-cession en report d’imposition, les revenus exonérés en application d‘une convention internationale, les brevets et assimilés et les revenus soumis au prélèvement libératoire.  Les revenus exceptionnels pris en compte dans le RFR sont plafonnés au quart de leur montant.
 
 Les limitations apportées au revenu pris en compte et à la contribution due proviennent en partie de limites constitutionnelles et conventionnelles. C’est le cas pour l’exclusion du RFR retraité des revenus exonérés en application d‘une convention fiscale internationale ou des abattements sur la contribution qui visent à prendre en compte la composition du foyer fiscal86 mais aussi des plus-values d’apport-cession en report d’imposition87.
 
 <!-- p. 116 -->
-<!-- entete-page: 114 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 D’autres dispositions qui réduisent le rendement de la CDHR paraissent en revanche relever de choix discrétionnaires du législateur. Il en est ainsi du choix de lisser l’entrée dans le dispositif par une décote, de l’utilisation comme variable de calcul de la contribution différentielle l’impôt avant réductions et crédits d’impôt ainsi que du retraitement de certains revenus inclus dans le RFR comme les abattements sur les revenus de capitaux mobiliers et les plus-values imposés au barème, les bénéfices exonérés au titre des régimes zonés ou les brevets.
 
@@ -2692,7 +2585,6 @@ La différence importante entre les premières prévisions et les montants émis
 [^86]: 86 Au moins pour l’abattement pour enfants à charge. S’agissant de l’abattement pour les couples, il pourrait être argumenté que le seuil différent d’application de la contribution pour les célibataires ou les couples permet déjà de prendre la composition du foyer fiscal. 87 Ces plus-values en report d’imposition sont également exclues de la CEHR depuis 2016 pour respecter la décision du Conseil constitutionnel n° 2016-538 QPC du 22 avril 2016 selon laquelle les plus-values d’apport placées en report d’imposition obligatoire (en application de l’article 150-0 B ter du CGI) doivent être imposées, au titre de l’année d’expiration du report, selon le taux d’imposition (à l’IR, à la CEHR et aux prélèvements sociaux) qui leur aurait été appliqué si elles avaient été imposées au titre de l’année de réalisation de l’opération d’apport.
 
 <!-- p. 117 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 115 -->
 
 À ce stade, la CDHR constitue un ajout inutilement complexe à l’IR qui n’atteint pas l’objectif qui lui été fixé de permettre une imposition minimale de très hauts revenus présentant une part importante de revenus taxés hors barème.
 
@@ -2707,7 +2599,6 @@ S’agissant de la définition de l’impôt retenue pour déterminer le montant
 Cette partie propose une typologie des foyers fiscaux qui déclarent plusieurs crédits et réductions d’impôt. Ces foyers sont analysés au regard des dispositifs fiscaux qu’ils mentionnent, ainsi que de leurs caractéristiques socio-économiques. Cette démarche permet également de mettre en évidence les interactions significatives entre les différents crédits et réductions d’impôt, dont la prise en compte apparaît nécessaire dans le cadre de toute réflexion relative à leur réforme.
 
 <!-- p. 118 -->
-<!-- entete-page: 116 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ### 3.1. Près de 5 millions de foyers fiscaux déclarent chacun au moins deux crédits et réductions d’impôt sur le revenu
 
@@ -2720,7 +2611,6 @@ En 2024, 14,26 millions de foyers fiscaux utilisent au moins une réduction ou u
 [^88]: 88 Sont prises en compte uniquement les cases (des formulaires Cerfa n°2042 et des annexes) correspondant à des montants ou aux informations nécessaires lors de la première année de la demande de l’avantage fiscal, ainsi que les cases de reports.
 
 <!-- p. 119 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 117 -->
 
 Tableau n° 20 : Nombre de foyers fiscaux qui utilisent les dix réductions
 
@@ -2745,7 +2635,6 @@ Tableau n° 20 : Nombre de foyers fiscaux qui utilisent les dix réductions
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 118 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Le graphique ci-dessous présente89 l’ensemble des foyers fiscaux recourant au moins à une réduction ou à un crédit d’impôt, en distinguant ces quatre dispositifs : la réduction au titre des dons ; le crédit au titre de l'emploi d'un salarié à domicile ; la réduction pour frais de scolarité (dans l'enseignement secondaire ou l’enseignement supérieur) et le crédit pour les frais de garde d’enfants de moins de six ans.
 
@@ -2756,7 +2645,6 @@ Le graphique ci-dessous présente89 l’ensemble des foyers fiscaux recourant au
 [^89]: 89 Ce graphique, sous la forme d’un diagramme de Venn, est une représentation visuelle de deux ou de plusieurs ensembles. Un point situé à l’intérieur d’une courbe fermée indique qu’il appartient à l’ensemble en question.
 
 <!-- p. 121 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 119 -->
 
 Utiliser un seul dispositif de réduction ou crédit d’impôt sur le revenu constitue de loin la situation la plus fréquente. C’est le cas de 9,39 millions de foyers fiscaux, soit un peu moins des deux tiers des foyers qui recourent au moins à une réduction ou un crédit d’impôt en 2024. Parmi eux, ceux qui utilisent exclusivement la réduction pour les dons sont les plus nombreux (près de 2,55 millions), suivis par ceux qui n’utilisent que le crédit au titre de l'emploi d'un salarié à domicile (2,28 millions).
 
@@ -2788,7 +2676,6 @@ Tableau n° 21 : Nombre de foyers fiscaux par profil d’utilisation (en
 Si la mono-utilisation des réductions et crédits d’impôt est la situation la plus fréquente, un nombre significatif de foyers fiscaux (près de 5 millions, soit environ 12 % de l’ensemble des foyers fiscaux en 2024) déclarent au moins deux réductions ou crédits, ce qui justifie d’analyser plus spécifiquement, à l’aide d’une classification, les profils de ces pluri-utilisateurs.
 
 <!-- p. 122 -->
-<!-- entete-page: 120 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ### 3.2. Sept groupes de pluri-utilisateurs de réductions et crédits d’impôt différents
 
@@ -2797,7 +2684,6 @@ Une classification des pluri-utilisateurs de réductions et crédits d’impôt 
 Encadré n° 8 : méthodologie utilisée pour réaliser la classification La classification a été menée sur la population des foyers fiscaux ayant renseigné, dans la déclaration de revenu pour 2024, au moins deux cases correspondant à des réductions et crédits d’impôt distincts. Dans un premier temps, une analyse des correspondances multiples (ACM) a été réalisée sur cette population, à partir des informations relatives au recours à ces différents dispositifs fiscaux (cf. annexe n° 3). Les foyers fiscaux ont ensuite été regroupés selon une méthode de classification ascendante hiérarchique (CAH). Cette seconde étape a été menée sur un échantillon de la population tiré aléatoirement de 50 000 foyers fiscaux, les centres de classe des différents groupes ayant par la suite été utilisés pour projeter l’ensemble de la population étudiée selon une méthode des K-means. Différents tests de robustesse ont été menés – particulièrement la cohérence des résultats dans le temps et leur résilience à la désagrégation des variables agrégées. Les réductions et crédits d’impôt sont identifiés selon la même nomenclature que celle utilisée dans le reste du rapport, et plus particulièrement celle des fiches en annexe n° 4. L’analyse des résultats de la classification statistique repose notamment sur l’examen des caractéristiques socio-économiques et fiscales des foyers fiscaux, en particulier leur âge, leur situation familiale, le type de département dans lequel ils résident et leur statut d’imposition.
 
 <!-- p. 123 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 121 -->
 
 Plus précisément, l’âge d’un foyer fiscal est estimé à partir de la moyenne d’âge de ses déclarants. Cet indicateur repose sur l’hypothèse selon laquelle l’âge des déclarants composant un même foyer est suffisamment proche pour que leur moyenne constitue une approximation pertinente. Le type de département d’habitation est quant à lui déterminé à partir du regroupement des départements proposé par l’INSEE qui se fonde sur la densité des territoires90.
 
@@ -2822,7 +2708,6 @@ Tableau n° 22 :  Distribution des typologies d’utilisateurs d’au moins
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 122 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 En croisant la classification des pluri-utilisateurs obtenue avec la distinction entre les réductions et crédits d’impôt qui prenant en compte des situations contraintes (réductions et crédits d’impôt « existentiels ») et celles qui favorisent des comportements (réductions et crédits d’impôt « décisionnels »), trois sous-ensembles se dégagent91 :
 
@@ -2831,7 +2716,6 @@ En croisant la classification des pluri-utilisateurs obtenue avec la distinction
 [^91]: 91 Ces sous-ensembles sont formés non pas par l’ACM mais bien par les rapporteurs à l’image de ce qu’avait pu faire l’INSEE - Cheptitski, A., Goin, A., Jaubertie, A., & Martin, H. (2024). Revenus et patrimoine des ménages (INSEE Référence, p. 168). INSEE.
 
 <!-- p. 125 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 123 -->
 
 -les ménages qui utilisent les réductions et crédits d’impôt de façon diversifiée (groupe n°3) qui représentent 30 % de la population étudiée soit près de 1,5 million de foyers fiscaux ;
 
@@ -2844,7 +2728,6 @@ Dans la suite de cette partie, sont analysées les caractéristiques des groupes
 Le premier groupe de ce sous-ensemble représente 1,17 million de foyers fiscaux soit près de 24 % de la population étudiée. Ceux-ci utilisent plus souvent que les autres groupes le crédit d’impôt pour frais de garde d’enfants de moins de 6 ans (110203) ainsi que (à l’exception du groupe n° 3) les réductions d’impôt au titre des frais de scolarité (110215 et 11024). Ils utilisent également un peu plus souvent la réduction d’impôt EHPAD (110213) et la réduction d’impôt pour l’installation de bornes de recharge pour les voitures électriques (110268). Enfin, ce groupe déclare un peu plus que la moyenne, des revenus de sources étrangères.
 
 <!-- p. 126 -->
-<!-- entete-page: 124 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Graphique n° 25 : Taux d’utilisations par groupes (crédit d’impôt pour frais de garde d’enfants de moins de 6 ans et crédit d’impôt revenus étrangers92
 
@@ -2883,7 +2766,6 @@ Ce groupe est principalement composé par des foyers fiscaux dont l’âge moyen
 [^92]: 92 Pour des soucis de lisibilité, certains graphiques dont les effectifs sont relativement restreints ne peuvent pas avoir les mêmes échelles (0 % - 100 %) que le reste des graphiques. Il a été tenté de limiter et d’homogénéiser ces graphiques avec une échelle comprise entre 0 % et 20 %. 93 Avec une sur-représentation également des 18-29 ans, moins visible.
 
 <!-- p. 127 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 125 -->
 
 ###### Graphique n° 26 : Distribution des groupes en fonction de leurs catégories d’âges
 
@@ -2922,7 +2804,6 @@ Couple avec enfants Couple sans enfants Monoparental Seule
 Lecture : Le groupe n°2 est sur-représenté de plus de 20 points de plus que la moyenne parmi les situations familiales de couples sans enfants et de 7 points pour les personne seule.
 
 <!-- p. 128 -->
-<!-- entete-page: 126 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Champ : Ensemble des foyers fiscaux multi-utilisateurs des réductions et crédits d’impôts de l’impôt sur le revenu. Source : CPO, à partir des données POTE.
 
@@ -2951,7 +2832,6 @@ Ce groupe représente 1,84 million de foyers fiscaux et se caractérise principa
 [^94]: 94 Il est important de noter que les statistiques présentées ici n’ont pas besoin de test de significativité (comme le test du Khi2) puisque nous sommes exhaustifs sur la population étudiée.
 
 <!-- p. 129 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 127 -->
 
 ###### Graphique n° 29 : Taux d’utilisations par groupes (réduction d’impôt au titre des dons et crédit d’impôt service à la personne)
 
@@ -2994,7 +2874,6 @@ Ce sont principalement – plus de 60 % – des foyers fiscaux dont l’âge moy
 Les foyers fiscaux caractérisés par l’utilisation de nombreuses réductions ou crédits d’impôts de façon peu intensive appartiennent au groupe n°3. Ils représentent près de 1,5 million de ménages soit environ 30 % de la moitié de la population étudiée.
 
 <!-- p. 130 -->
-<!-- entete-page: 128 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Ce groupe est composé davantage que les autres groupes, d’utilisateurs des réductions d’impôts pour frais de scolarité (110215 et 110242) et de la réduction d’impôt au titre des prestations compensatoires (110223). Au-delà de refléter une trajectoire familiale spécifique à ce groupe – ayant connu davantage de divorces aboutissant à des prestations compensatoires que les autres groupes – ces dispositifs soulignent – et particulièrement la réduction d’impôt pour frais de scolarité – une attention particulière à l’ensemble des dispositifs, même pour ceux qui ne rapportent qu’un avantage limité. Ils utilisent aussi plus souvent la réduction d’impôt au titre des dons (110201) et le crédit d’impôt au titre de cotisations versées aux organisations syndicales (110202). Enfin ce groupe se caractérise par davantage d’utilisateurs de certains dispositifs fiscaux résultant d’un choix d’investissement du contribuable tels que les réductions d’impôts au titre des investissements locatifs intermédiaires Duflot et Pinel (110261 et 110265).
 
@@ -3031,7 +2910,6 @@ Lecture : Le groupe n°3 est sur-représenté de 5 points de plus que la moyenne
 [^0]: 0 %
 
 <!-- p. 131 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 129 -->
 
 Enfin, le groupe n°3 se caractérise comme appartenant aux actifs à revenus intermédiaires, dans les tranches d’âge comprises entre 30 et 64 ans dont plus de la moitié déclarent des enfants. Ce groupe est sur-représenté entre le cinquième et le huitième dixième de RFR.
 
@@ -3072,7 +2950,6 @@ Lecture : Le groupe n°4 est sur-représenté de plus de 11 points que la moyenn
 [^0]: 0 %
 
 <!-- p. 132 -->
-<!-- entete-page: 130 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Champ : Ensemble des foyers fiscaux multi-utilisateurs des réductions et crédits d’impôts de l’impôt sur le revenu. Source : CPO, à partir des données POTE.
 
@@ -3115,7 +2992,6 @@ Lecture : Le groupe n°5 est sur-représenté de plus de 80 points que la moyenn
 [^0]: 0 %
 
 <!-- p. 133 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 131 -->
 
 Ces foyers fiscaux sont principalement situés dans les départements à prédominance rurale et sont le plus souvent compris dans les classes d’âges actives – sur-représentés parmi les 18 et 64 ans.
 
@@ -3142,7 +3018,6 @@ Lecture : Le groupe n°5 est sur-représenté de 33 points de plus que la moyenn
 Ce groupe est constitué d’individus qui utilisent globalement de manière très importante les réductions et crédits d’impôts. Au-delà des utilisateurs des réductions d’impôts Scellier et Duflot & Pinel (110261 et 110265), cette typologie se caractérise par une préférence pour l’investissement dans les entreprises. En effet, près de 60 % des foyers fiscaux de ce groupe déclarent une réduction d’impôt au titre de l’investissement dans les PME ainsi que dans les sociétés foncières solidaires (110216 et 110266) et près de 15 % – et le seul groupe – pour la souscription au capital de jeunes entreprises innovantes (JEI) et de recherche (JEIR) (110270 et 110271). Ces foyers déclarent également davantage un investissement en capital de presse (110263), dans une
 
 <!-- p. 134 -->
-<!-- entete-page: 132 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 SOFICA (110244) et recourent plus que la moyenne à des dispositifs d’investissements en outre-mer (logements sociaux et entreprises) (110210, 110224 et 110256).
 
@@ -3185,7 +3060,6 @@ Ce groupe est particulièrement jeune au regard des autres groupes, puisqu’il 
 Les utilisateurs du groupe n°7 sont les seuls à déclarer des dispositifs fiscaux liés à l’activité forestière. Beaucoup recourent à la réduction d'impôt au titre des cotisations versées aux associations syndicales ayant pour objet la réalisation de travaux de prévention en vue de la défense des forêts contre les incendies (110241) et au crédit d'impôt au titre d’investissements et travaux forestiers et cotisations d'assurance de bois et forêts (110262).
 
 <!-- p. 135 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 133 -->
 
 Ces deux crédits d’impôt semblent être les plus structurants pour ce groupe. Mais, contrairement aux agriculteurs, ils recourent également à d’autres réductions et crédits d’impôt de manière supérieure comme les investissements dans les PME et les sociétés foncières solidaires (110216 et 110266) ou le crédit d’impôt revenus de source étrangère.
 
@@ -3226,7 +3100,6 @@ Lecture : Le groupe n°7 est sur-représenté de plus de 85 points à la moyenne
 Ce groupe appartient majoritairement aux derniers dixièmes de RFR, est dans la tranche d’âge 65-79 ans et est constitué plus souvent de couples sans enfants. Enfin, ils sont sur-représentés parmi les foyers fiscaux situés dans les départements ruraux ainsi qu’à Paris.
 
 <!-- p. 136 -->
-<!-- entete-page: 134 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ### 3.3. Une intensité d’utilisation des réductions et crédits d’impôts plus forte pour les ménages investisseurs
 
@@ -3235,7 +3108,6 @@ La classification présentée ci-dessus repose sur les modalités de recours aux
 Le graphique ci-dessous illustre la distribution des montants (en euros) de réductions et de crédits d’impôts en fonction des différents groupes. D’un point de vue global, les plus importants bénéficiaires des réductions d’impôts appartiennent aux groupes n°4 (investisseurs outre-mer) et n°6 (investisseurs entrepreneuriaux). Les groupes n°5 (les ménages agricoles) et n°7 (les investisseurs forestiers) sont les plus importants bénéficiaires de crédits d’impôt. Enfin, le groupe n°3 (les pluri-utilisateurs diversifiés) perçoit globalement moins d’avantages fiscaux.
 
 <!-- p. 137 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 135 -->
 
 ###### Graphique n° 36 : Distribution des montants de réductions et de crédits d’impôts moyens par groupes
 
@@ -3255,7 +3127,6 @@ Montant de RI 2024 (en €)
 Lecture : Le groupe n°1 déclare un montant médian de crédit d’impôt d’environ 1 000 €. Champ : Ensemble des foyers fiscaux multi-utilisateurs des réductions et crédits d’impôts de l’impôt sur le revenu. Source : CPO, à partir des données POTE.
 
 <!-- p. 138 -->
-<!-- entete-page: 136 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Le groupe n°1 est caractérisé comme les ménages avec des enfants, car la moitié de ces membres bénéficient du crédit d’impôt pour frais de garde d’enfants de moins de 6 ans. Le CISAP représente cependant plus de 1,1 % du RFR global alors que finalement le crédit d’impôt pour frais de garde ne représente pas l’un des deux dispositifs les plus importants en niveau de ce groupe.
 
@@ -3270,7 +3141,6 @@ Les exploitants agricoles (groupe n°5) bénéficient, comme attendu, principale
 Le groupe n°6 des investisseurs entrepreneuriaux bénéficie globalement d’avantages fiscaux de l’ordre de 5 % de leur RFR ce qui en fait le deuxième plus important bénéficiaire de la population étudiée. Près de 1,1 % sont au titre des investissements dans les PME et sociétés foncières solidaires (SFS), 0,6 % du fait des investissements en outre-mer et 0,6 % pour le CISAP.
 
 <!-- p. 139 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 137 -->
 
 Le groupe des investisseurs forestiers (groupe n° 7) bénéficie globalement d’avantages fiscaux à hauteur de 3 % de leur RFR, dont seulement 0,6 % au titre des investissements forestiers. Le reste des montants de RICI qu’ils perçoivent est principalement composé du CISAP et de la réduction d’impôt au titre des dons.
 
@@ -3303,7 +3173,6 @@ Dons CISAP Duflot & Pinel IOM PME & SFS Agri sans glypho Bio CI bois CI étrange
 Lecture : Le groupe n°1 bénéficie en moyenne d’un montant de RICI de 3,3 % de son RFR. Champ : Ensemble des foyers fiscaux multi-utilisateurs des réductions et crédits d’impôts de l’impôt sur le revenu. Source : CPO, à partir des données POTE.
 
 <!-- p. 140 -->
-<!-- entete-page: 138 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 <!-- tableau id=p140-t196 pages=140 -->
 - **Titre** : Tableau n° 23 : Niveau de revenu fiscal de référence en fonction des groupes
@@ -3324,7 +3193,6 @@ Lecture : Le groupe n°1 bénéficie en moyenne d’un montant de RICI de 3,3 % 
 En se plaçant du point de vue des montants moyens perçus par les foyers fiscaux, ceux appartenant aux agriculteurs ne sont plus les premiers bénéficiaires des dépenses fiscales. Les groupes n°4 et n°6 des investisseurs sont en revanche ceux qui bénéficient bien le plus de ces politiques fiscales, avec respectivement un gain fiscal moyen d’environ 5 000 € et près de 6 500 €.
 
 <!-- p. 141 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 139 -->
 
 ###### Graphique n° 38 : Montants moyens des RICI par groupe
 
@@ -3381,7 +3249,6 @@ L’analyse du passage de l’impôt brut avant réduction et crédit d’impôt
 L’impôt net des réductions et crédits d’impôt est beaucoup moins dispersé que l’impôt brut, ce qui illustre l’effet significatif des réductions et des crédits d’impôt sur la contribution due, particulièrement pour le groupe des investisseurs. Pour cette partie de la population, les dispositifs fiscaux guident bien en partie le choix des ménages vers des investissements (SOFICA, investissements locatifs, outre-mer, etc.) jugés par les pouvoirs publics comme nécessitant un soutien. Il est enfin intéressant de noter que seul le groupe des ménages agricoles (groupe n°5) qui a globalement les revenus plus faibles de la population étudiée parvient à neutraliser globalement son impôt net.
 
 <!-- p. 142 -->
-<!-- entete-page: 140 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Graphique n° 39 : Distribution des montants d’impôt brut et d’impôt net par groupe
 
@@ -3437,7 +3304,6 @@ Lecture : Le groupe n°1 déclare un montant médian d’impôt brut d’environ
 [^5]: 5 000
 
 <!-- p. 143 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 141 -->
 
 Champ : Ensemble des foyers fiscaux multi-utilisateurs des réductions et crédits d’impôts de l’impôt sur le revenu. Source : CPO, à partir des données POTE.
 
@@ -3452,7 +3318,6 @@ Au vu de ces résultats, deux points méritent d’être rappelés. D’une part
 La création d’une réduction ou d’un crédit d’impôt répond soit à la volonté de prendre en compte certaines charges spécifiques liées aux caractéristiques du foyer fiscal (réductions et crédits d’impôt « existentiels ») soit à celle d’encourager un comportement (réductions et crédits d’impôt « décisionnels »). Dans le premier cas, cette création n'est justifiée qui si la charge correspondante n’est pas déjà financée par un dispositif fiscal ou budgétaire. Dans le second, le dispositif doit produire un effet additionnel démontrable, avec un ciblage et un coût plus efficients qu’une subvention ou une aide directe.
 
 <!-- p. 144 -->
-<!-- entete-page: 142 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Les réductions d'impôt (6,1 Md€ en 2024) visent notamment à soutenir l'investissement immobilier locatif ou des actions d'intérêt général, par exemple les dons, les cotisations versées à des associations, à des organisations syndicales ou à des partis politiques, ainsi que les frais de scolarisation des enfants.
 
@@ -3465,7 +3330,6 @@ Seule l’élimination des doubles impositions réduit la concentration de l’i
 Ceci peut s’expliquer par la très large utilisation des réductions et crédits d’impôt. Plus de 14 millions de foyers demandent une réduction ou un crédit d’impôt dans leur déclaration qui vient réduire l’imposition pour 12,5 millions de foyers fiscaux. Pour les deux tiers de ces derniers, l’avantage est inférieur à 1 000 €.
 
 <!-- p. 145 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 143 -->
 
 Près de 5 millions de foyers fiscaux demandent au moins deux réductions ou crédits d’impôt ou plus dans leur déclaration en 2024. Ils peuvent être rassemblés en trois sous-ensembles.
 
@@ -3480,7 +3344,6 @@ L’avantage fiscal moyen tiré des réductions et crédits d’impôt est plus 
 L’avantage fiscal tiré par les ménages des réductions et crédits d’impôt est limité par le plafonnement global des réductions et crédits d’impôt à 10 000 € par foyer fiscal dans le droit commun. Les exceptions à ce plafond global sont cependant nombreuses. La contribution différentielle sur les hauts revenus (CDHR) mise en place en 2025 vise pour sa part principalement à relever le niveau d’imposition des ménages disposant de revenus élevés en large proportion soumis au PFU. La définition du revenu pris en compte (revenu fiscal de référence retraité) est toutefois plus étroite que celle utilisée pour la contribution exceptionnelle sur les hauts revenus (CEHR). Le CPO recommande de l’élargir pour assurer une meilleure efficacité à la mesure.
 
 <!-- p. 146 -->
-<!-- entete-page: 144 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 # Chapitre III – Une gestion et un contrôle partiellement modernisés malgré une instabilité fiscale persistante
 
@@ -3497,14 +3360,12 @@ L’impôt sur le revenu se caractérise par un nombre particulièrement élevé
 Les dispositions législatives relatives à l’impôt sur le revenu sont codifiées aux articles 1 à 204 N du code général des impôts. S’y ajoutent, les dispositions régissant les contributions exceptionnelle et différentielle sur les hauts revenus (articles 223 sexies et article 224), les dispositions communes à l’impôt sur le revenu et à l’impôt sur les sociétés (articles 236 à 244 quater Y), ainsi que quelques dispositions non codifiées portant notamment sur des dépenses fiscales à la durée limitée dans le temps95. En ne retenant que les dispositions codifiées, cet ensemble représentait 303 pages dans l’édition publiée par les ministères économiques et financiers pour 2026.
 
 <!-- p. 147 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 145 -->
 
 Cette complexité traduit notamment le nombre de dépenses fiscales qui interviennent dans la détermination de l’impôt. Le projet de loi de finances pour 2026 recensait ainsi 170 dépenses fiscales concernant l’impôt sur le revenu et 53 dépenses fiscales communes à cet impôt et l’impôt sur les sociétés en vigueur en 2025. Ce nombre est en légère diminution : le projet de loi de finances pour 2020 mentionnait 186 dépenses fiscales spécifiques à l’impôt sur le revenu et 59 dépenses fiscales communes avec l’impôt sur les sociétés en vigueur en 2019. L’essentiel de cette diminution a toutefois eu lieu entre 2019 et 2022.
 
 95Par exemple, le crédit d’impôt en faveur des entreprises agricoles disposant d’une certification d’exploitation à haute qualité environnementale (Loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021-art.140).
 
 <!-- p. 148 -->
-<!-- entete-page: 146 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Tableau n° 24 : Nombre de dépenses fiscales affectant l’impôt sur le
 
@@ -3534,7 +3395,6 @@ Tableau n° 24 : Nombre de dépenses fiscales affectant l’impôt sur le
 Non seulement les dispositifs spécifiques sont nombreux, mais ils sont fréquemment modifiés. Certes, depuis 2023, les lois de finances de fin de gestion ne peuvent plus contenir de disposition fiscale permanente et aucune loi de finances rectificative n’a été adoptée depuis 2022. Par ailleurs, bien que la Constitution ne consacre pas le monopole des lois financières en matière fiscale, depuis 2010, des circulaires du Premier ministre96 ont cherché à éviter que des dispositions fiscales soient présentées dans d’autres projets de lois. En matière d’impôt sur le revenu, des exceptions ont subsisté, même si elles sont peu fréquentes.
 
 <!-- p. 149 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 147 -->
 
 L’essentiel des modifications est concentré dans les lois de finances initiales. Au-delà de l’indexation annuelle du barème, une vingtaine d’articles de lois de finances initiale modifie chaque année l’impôt sur le revenu et les impositions associées (CEHR et CDHR).
 
@@ -3547,7 +3407,6 @@ L’instabilité effective ou anticipée de la fiscalité des particuliers peut 
 [^96]: 96 Circulaire du Premier ministre du 4 juin 2010 relative à l’édiction de mesures fiscales et de mesures affectant les recettes de la sécurité sociale
 
 <!-- p. 150 -->
-<!-- entete-page: 148 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ### 1.3. Des mécanismes de pilotage pluriannuels déficients
 
@@ -3560,7 +3419,6 @@ La LPFP 2018-2022 poursuivait une stratégie de baisse des prélèvements obliga
 En pratique, les baisses d’impôt réalisées entre 2017 et 2022 ont été plus fortes que prévu, mais un fort ressaut est intervenu en 2024 et surtout en 2025.
 
 <!-- p. 151 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 149 -->
 
 ###### Graphique n° 40 : Hausses et baisses d’impôts programmées et réalisées, en % du PIB (2017-2025)
 
@@ -3587,7 +3445,6 @@ Malgré les nombreuses évolutions de détail, les seules modifications de l’i
 Comme il l’avait fait dans son rapport de 2025 « Tracer un cadre fiscal et social pluriannuel pour l’industrie française » en ce qui concerne la fiscalité des entreprises, le CPO recommande d’inscrire de façon plus précise dans la prochaine LPFP un cadrage pluriannuel de l’évolution de la fiscalité des revenus des particuliers.
 
 <!-- p. 152 -->
-<!-- entete-page: 150 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Recommandation n° 2 : inscrire un cadrage pluriannuel de l’évolution de la fiscalité des particuliers dans la prochaine loi de programmation pluriannuelle des finances publiques. L’encadrement des dépenses fiscales est peu opérant, leur évaluation ne progresse plus
 
@@ -3598,7 +3455,6 @@ Les dépenses fiscales affectant l’impôt sur le revenu98 représentaient un m
 [^97]: 97 Ces effets sont proportionnels au carré du taux d’imposition. Harberger (1964), ‘Taxation, resource allocation, and welfare,’’ in The role of direct and indirect taxes in the federal revenue system.John F. Due ed. Princeton 98 Hors dépenses fiscales communes à l’IR et à l’IS qui sont, dans une large proportion, imputées sur l’IS.
 
 <!-- p. 153 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 151 -->
 
 ###### Graphique n° 41 : Rendement de l’IR net en comptabilité budgétaire et montant des dépenses fiscales (2018-2024, en Md€)
 
@@ -3624,7 +3480,6 @@ La LPFP 2018-2022 fixait un plafond annuel aux dépenses fiscales, exprimé en p
 [^99]: 99 Cour des comptes, Analyse de l’exécution budgétaire 2022 : Dépenses fiscales, avril 2023
 
 <!-- p. 154 -->
-<!-- entete-page: 152 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Tableau n° 25 : Dépenses fiscales (en % de la somme des recettes brutes
 
@@ -3646,7 +3501,6 @@ En outre, les deux LPFP ont cherché à limiter dans le temps les dépenses fisc
 Depuis 2018, 100 dépenses fiscales encore en vigueur en 2025 ont été créées, dont 19 portant sur l’IR seul et 19 sont communes à l’IR et à l’IS. 56 ne sont pas bornées dans le temps dont 9 pour l’IR et 1 dépense fiscale commune à l’IR et à l’IS. Au-delà du cas de ces dépenses fiscales qui ne respectent pas les LPFP 2018-2022 et 2023-2027, l’extension de ce bornage aux dépenses fiscales pré-existantes les plus coûteuses pourrait être envisagé.
 
 <!-- p. 155 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 153 -->
 
 Tableau n° 26 : Dépenses fiscales affectant l’IR (hors dépenses fiscales communes à l’IR et à l’IS) non bornées dans le temps, créées depuis 2018
 
@@ -3671,7 +3525,6 @@ Tableau n° 26 : Dépenses fiscales affectant l’IR (hors dépenses fiscales co
 De plus, plusieurs dépenses fiscales ont été prorogées en l’absence d’évaluation ou en présence d’évaluation défavorable. Il en est ainsi en loi de finances 2026 de l’exonération des pourboires.
 
 <!-- p. 156 -->
-<!-- entete-page: 154 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Depuis le PLF pour 2023, un programme annuel d’évaluation des dépenses fiscales figure au tome II de l’annexe « Voies et moyens des PLF successifs.
 
@@ -3693,7 +3546,6 @@ Les dépenses fiscales affectant l’impôt sur le revenu occupent une large pla
 [^100]: 100 Inspection générale des finances, Mission transversale de méthode sur les domaines d'intervention de l'État et les outils d'intervention publique, mai 2023
 
 <!-- p. 157 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 155 -->
 
 Tableau n° 28 :  Critères méthodologiques d’analyse pour les
 
@@ -3721,7 +3573,6 @@ Le Gouvernement a néanmoins présenté dans le PLF pour 2026 des mesures de rat
 ###### Cet échec souligne l’intérêt des évaluations de dépenses fiscales pour préparer les décisions sur l’évolution des dépenses fiscales au sein du Gouvernement (conférences fiscales et arbitrages ultérieurs) puis
 
 <!-- p. 158 -->
-<!-- entete-page: 156 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 au Parlement. Ces évaluations devraient concerner en priorité les dépenses fiscales arrivant à échéance pour éviter qu’elles soient reconduites sans appréciation de leur efficacité et de leur efficience et être systématiquement rendues publiques pour éclairer le Parlement.
 
@@ -3738,7 +3589,6 @@ Le prélèvement à la source est une modalité de prélèvement de l’impôt s
 Annoncée en 2015 pour le 1er janvier 2018, elle été mise en œuvre avec un an de retard le 1er janvier 2019. Le nouveau système a été développé à partir des applications informatiques existantes, en l’adossant pour les salaires à la déclaration sociale nominative (DSN), également mise en œuvre en 2019. Ceci a limité le coût de la réforme, estimé à 215 M€ par la Cour des comptes en 2022101.
 
 <!-- p. 159 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 157 -->
 
 La mise en œuvre du prélèvement à la source a pu s’appuyer sur un mouvement de simplification de la déclaration de l’impôt sur le revenu. La déclaration préremplie, mise en œuvre dès 2006, a été progressivement complétée, réduisant fortement la charge administrative des contribuables. La possibilité pour les contribuables de corriger les erreurs commises de bonne foi (le "droit à l'erreur") systématisée par la loi n° 2018-727 du 10 août 2018 pour un État au service d’une société de confiance (loi ESSOC) et la déclaration automatique introduite en 2020 pour les contribuables qui n’ont que des revenus figurant sur la déclaration préremplie visent également à renforcer la confiance entre l’administration et les contribuables.
 
@@ -3747,14 +3597,12 @@ Le prélèvement à la source a transformé la gestion des réductions d’impô
 [^101]: 101 Cour des comptes, La mise en œuvre du prélèvement à la source, 2022 102 Le versement direct au prestataire du montant du crédit d’impôt en règlement de la prestation peut conduire de faux prestataires à déclarer comme clients fictifs des personnes victimes d’usurpation d’identité et de vol des coordonnées bancaires.
 
 <!-- p. 160 -->
-<!-- entete-page: 158 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 La mise en place du prélèvement à la source a modifié la connaissance par les contribuables de leur taux d’imposition. Alors que, dans le système antérieur, le taux moyen d’imposition était souvent moins connu que le taux marginal supérieur, engendrant parfois des confusions sur le niveau de pression fiscale, le prélèvement à la source est effectué à un taux qui était jusqu’en 2025 personnalisé au niveau du foyer fiscal. Le taux personnalisé du foyer fiscal est obtenu en divisant le montant de l'impôt sur le revenu (avant réductions et crédits d'impôt) par le montant des revenus dans le champ du prélèvement à la source. Ce taux est réactualisé à l’émission de chaque avis d’imposition et peut faire l’objet d’une modulation en cours d’année à la demande du contribuable. Un taux neutre est appliqué si l’administration ne dispose pas des éléments permettant le calcul du taux personnalisé. Enfin à la demande du contribuable, l’administration pouvait appliquer soit un taux non personnalisé (pour les contribuables ne souhaitant que leur taux d’imposition soit communiqué à leur employeur), soit au contraire un taux individualisé reflétant la part de chaque membre du foyer dans son revenu total. Depuis 2025, le taux individualisé a remplacé le taux personnalisé du foyer comme taux appliqué par défaut, mais les contribuables qui le souhaitent peuvent choisir de conserver un taux personnalisé à l’échelle de l’ensemble du foyer.
 
 Le taux de prélèvement à la source concrétise désormais chaque mois le coût de l’impôt sur le revenu mensuel pour les foyers imposables, indépendamment des réductions et crédits d’impôts dont ils peuvent bénéficier. Plus lisible que le taux moyen d’imposition ou le taux marginal qui n’apparaissent que sur l’avis d’imposition annuel, il est identifié systématiquement sur la feuille de paie mensuelle, sur le relevé de pension ou sur le justificatif de versement de revenu.
 
 <!-- p. 161 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 159 -->
 
 ### 2.2. Un jugement positif des utilisateurs avant la fuite de données de l’été 2026
 
@@ -3769,7 +3617,6 @@ L’effet de l’adoption du taux individualisé par défaut restait en revanche
 Ces enquêtes ont toutefois été réalisées avant la fuite de données constatée à la DGFIP à l’été 2026 qui a pu dégrader le jugement des contribuables. Des accès illégitimes au système d’information de la DGFIP, reposant sur des usurpations d’identité d’un agent de la DGFIP et d’un tiers habilité, ont permis en juin et juillet 2026 l’extraction de données fiscales et personnelles concernant 350 000 particuliers.
 
 <!-- p. 162 -->
-<!-- entete-page: 160 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Encadré 10 : des systèmes d’informations vieillissants
 
@@ -3784,7 +3631,6 @@ L’abus de droit est passible des mêmes pénalités que la fraude104. L’évi
 [^103]: 103 Cour des comptes, les systèmes d’information de la DGFIP et de la DGDDI, 2019 104 Selon l’article L69 du Livre des procédures fiscales, « l'administration est en droit d'écarter, comme ne lui étant pas opposables, les actes constitutifs d'un abus de droit, soit que ces actes ont un caractère fictif, soit que, recherchant le bénéfice d'une application littérale des textes ou de décisions à l'encontre des objectifs poursuivis par leurs auteurs, ils n'ont pu être inspirés par aucun autre motif que celui d'éluder ou
 
 <!-- p. 163 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 161 -->
 
 Les droits et pénalités émis au titre du contrôle fiscal de l’impôt sur le revenu représentent 2,1 Md€ en 2025. En neutralisant l’année 2020, marquée à la fois par une contraction de l’assiette taxables, des conditions d‘exercice particulièrement difficiles et des consignes de modération, les montants redressés ont diminué fortement entre 2016 et 2022 avant de se redresser à partir de 2023.
 
@@ -3795,7 +3641,6 @@ Pour autant, même en ne tenant pas compte du STDR, les droits et pénalités é
 d'atténuer les charges fiscales que l'intéressé, si ces actes n'avaient pas été passés ou réalisés, aurait normalement supportées eu égard à sa situation ou à ses activités réelles ». 105 Ce constat peut être étendu au contrôle des autres impôts. Cour des comptes, La lutte contre la fraude fiscale, décembre 2025
 
 <!-- p. 164 -->
-<!-- entete-page: 162 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 #### Graphique n° 42 : Droits et pénalités émis à la suite d’un contrôle fiscal en matière d’impôt sur le revenu (en millions d’euros)
 
@@ -3822,7 +3667,6 @@ Source : CPO (données : DGFIP)
 Cette stagnation peut s’expliquer en partie par des améliorations de la gestion (préremplissage des déclarations, prélèvement à la source, échange automatique de donnée) qui permettent une conformité spontanée. Mais elle reflète aussi le renforcement de certains risques d’irrégularités dans un contexte de numérisation et d’internationalisation de l’économie, auquel l’administration fiscale a tenté de répondre en mobilisant plusieurs instruments (échange international des données, intelligence artificielle, etc.). La pénalisation de la lutte contre la fraude fiscale n’a pas pour l’instant produit les résultats escomptés.
 
 <!-- p. 165 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 163 -->
 
 ### 3.1. Des risques d’irrégularités renforcés par la numérisation et l’internationalisation de l’économie
 
@@ -3847,7 +3691,6 @@ Le développement de l’économie des plateformes a diffusé la pratique du tra
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 164 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Les enjeux identifiés par les administrations sociales en matière de cotisations sociales des auto-entrepreneurs illustrent l’intérêt d’une coordination accrue entre la DGFIP et les Urssaf en matière de contrôle et de recouvrement, comme le CPO le recommandait dans son rapport d’octobre 2024 sur l’imposition des revenus.
 
@@ -3858,7 +3701,6 @@ La Cour des comptes constatait sur des données 2021 une présomption de forte s
 [^106]: 106 Loi n° 2019-486 du 22 mai 2019 relative à la croissance et la transformation des entreprises (PACTE) 107 Règlement (UE) 2023/1114 sur les marchés de crypto-actifs 108 Cour des comptes, Les crypto-actifs : une régulation à renforcer, décembre 2023 109 Directive (UE) 2023/2226 du Conseil du 17 octobre 2023 modifiant la directive 2011/16/UE relative à la coopération administrative dans le domaine fiscal
 
 <!-- p. 167 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 165 -->
 
 ###### réalisées sur des actifs numériques pour le compte de résidents français.
 
@@ -3873,7 +3715,6 @@ L'accès à l'investissement international s'est largement démocratisé. De plu
 Il faut également prendre en compte l’attrait pour l'investissement immobilier hors de France. Les ménages français cherchent de plus en plus à diversifier leur patrimoine immobilier à l'étranger, souvent pour bénéficier de prix plus attractifs ou d'une fiscalité locale plus douce (par exemple en Espagne, au Portugal ou en Grèce). Les conventions fiscales internationales prévoient généralement que ces revenus fonciers soient déclarés en France pour calculer le "taux effectif" d’imposition des autres revenus, ou déterminer le montant de crédits d'impôt qui évitent la double taxation.
 
 <!-- p. 168 -->
-<!-- entete-page: 166 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 La hausse constatée des revenus de source étrangère déclarés est aussi le reflet d'une meilleure conformité fiscale, en conséquence de l’échange automatique d'informations (EAI)110 et de l'obligation stricte de déclarer chaque année les comptes ouverts, détenus ou clos à l'étranger (formulaire 3916) qui force l'intégration de toutes les plus-values et dividendes associés à ces comptes (voir infra section 3.2)
 
@@ -3886,7 +3727,6 @@ La mise en place sous l’égide de l’OCDE et de l’Union européenne en 2017
 [^110]: 110 Mis en place sous l'égide de l'OCDE, ce protocole oblige les banques étrangères à transmettre automatiquement au fisc français les données financières de ses résidents. Les contribuables régularisent donc massivement leurs situations pour éviter les sanctions. 111 IR, IFI et droits de mutation à titre gratuit.
 
 <!-- p. 169 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 167 -->
 
 Les réseaux sociaux et les plateformes numériques d’échange peuvent parfois servir à des particuliers pour exercer ou promouvoir des activités lucratives non déclarées, pour diffuser des méthodes de fraude ou parfois même pour mettre en avant le produit d’une fraude réalisée à titre personnel. La loi de finances pour 2020 a autorisé une expérimentation permettant à l’administration fiscale de recourir à une « aspiration » de données de manière automatisée et informatisée (web scraping), qui a été reconduite et élargie en loi de finances pour 2024, afin notamment de permettre une meilleure détection des manquements aux règles de domiciliation fiscale.
 
@@ -3895,7 +3735,6 @@ L’administrations fiscale a aussi investi dans de nouvelles méthodes permetta
 [^112]: 112 Arrêté du 21 février 2014 portant création par la direction générale des finances publiques d'un traitement automatisé de lutte contre la fraude dénommé « ciblage de la fraude et valorisation des requêtes »
 
 <!-- p. 170 -->
-<!-- entete-page: 168 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Des études réalisées par la DGFIP sur données 2023 montrent que les listes produites par les croisements de données ont une pertinence élevée en matière d’impôt sur le revenu113. 65 % des dossiers signalés par l’algorithme ont fait l’objet, dans le cadre du contrôle qui a suivi, d’un rehaussement effectif. Le taux de pertinence est particulièrement élevé pour les listes portant sur les réductions et crédits d’impôt (80 %).
 
@@ -3908,7 +3747,6 @@ La loi du 23 octobre 2018 relative à la lutte contre la fraude a instauré la t
 [^113]: 113 Ce taux de pertinence est pour l’instant plus faible pour les impôts sur le patrimoine. Cf. M. Feld, Les moyens de la DGFIP consacrés à la lutte et à l’évasion fiscales, Assemblée nationale, juillet 2026.
 
 <!-- p. 171 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 169 -->
 
 Elle s’est traduite par un quasi-doublement des dossiers de fraude fiscale ayant fait l’objet d’une transmission au parquet (tous impôts confondus), de 935 en 2018 à 1805 en 2019. Le nombre de transmissions a ensuite continué sa progression (hormis en 2020) pour atteindre 2176 dossiers en 2024.
 
@@ -3935,7 +3773,6 @@ Source : CPO (données : DGFiP)
 La réforme de 2018 prévoyait aussi un renforcement des sanctions pénales, avec une augmentation des amendes maximales applicables en cas de fraude fiscale (500 000 euros ou le double du produit de l’infraction) et de fraude fiscale aggravée (3 000 000 euros ou le double du produit de l’infraction). Ce renforcement des sanctions s’est poursuivi dans la loi de finances pour 2024 avec l’instauration d’une peine complémentaire de privation du droit de percevoir des réductions et crédits d’impôt et la création d‘un délit de mise à disposition d’outils de facilitation de fraude fiscale, dont les sanctions ont été récemment alourdies par la loi du 25 juin 2026 relative à la lutte contre les fraudes sociale et fiscale.
 
 <!-- p. 172 -->
-<!-- entete-page: 170 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Le parquet et le juge pénal se sont dans l’ensemble peu saisis de ces nouveaux instruments. Selon la Cour des comptes114, une analyse exhaustive reste difficile en raison des limites du système d’information du ministère de la justice. Néanmoins, environ 650 à 700 personnes seraient condamnées pour fraude fiscale chaque année sur la période 2019-2024, un montant en diminution par rapport aux deux années précédant la réforme (environ 850 par an). Environ 80 % des peines prononcées comprennent des peines d’emprisonnement, dont 17 % de peines de prison ferme Les amendes, prononcées dans moins de la moitié des dossiers, ont un montant moyen de 33 500 € en 2024, nettement inférieur aux montants des droits rappelés et aux peines maximales prévues par la loi.
 
@@ -3952,7 +3789,6 @@ Les lois de programmation pluriannuelle des finances publiques (LPFP) 2018-2022 
 [^114]: 114 Cour des comptes, La lutte contre la fraude fiscale, décembre 2025
 
 <!-- p. 173 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 171 -->
 
 L’encadrement des dépenses fiscales a été peu efficace. Il est vrai que le plafonnement du stock prévu par la LPFP 2017-2022 était peu ambitieux. Le bornage dans le temps des nouvelles dépenses fiscales prévu par la LPFP 2023-2027 n’a pas été pleinement respecté. Leur évaluation a progressé dans un premier temps après la révision de la loi organique relative aux lois de finances de 2021 mais marque le pas depuis 2024. Le CPO recommande en conséquence de borner dans le temps l’ensemble des nouvelles dépenses fiscales affectant l’impôt sur le revenu ainsi que les dépenses fiscales pré-existantes les plus coûteuses et de publier systématiquement une évaluation de celles qui arrivent à échéance avant que leur reconduction ou leur suppression ne soit débattue au Parlement.
 
@@ -3961,21 +3797,18 @@ La gestion de l’impôt sur le revenu a profondément évolué depuis 2017 avec
 ###### En matière de contrôle fiscal, les droits et pénalités émis en 2025 au titre du contrôle de l’impôt sur le revenu (2,1 Md€) restent à des niveaux peu différents de ceux observés en 2012115 alors que les recettes de l’IR ont globalement progressé de 58% depuis cette (59,5 Md€ en 2012, soit 2,9 % du PIB ; 92 Md€ en 2025 ou 3,1 % du PIB).
 
 <!-- p. 174 -->
-<!-- entete-page: 172 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Cette stagnation peut s’expliquer en partie par des améliorations de la gestion (pré-remplissage des déclarations, prélèvement à la source, échange automatique de données) qui permettent une conformité spontanée. Elle reflète aussi certains risques accrus d’irrégularités dans un contexte de numérisation et d’internationalisation de l’économie, auquel l’administration fiscale a tenté de répondre en mobilisant plusieurs instruments (échanges internationaux de données personnelles, intelligence artificielle, cryptoactifs, pénalisation de la fraude fiscale).
 
 [^115]: 115 Pour 2025 il s’agit du montant net réclamé et directement émis par la DGFiP, pour 2012 il s’agit du produit réclamé directement aux ménages imposés après traitement de leur déclaration annuelle.
 
 <!-- p. 175 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 173 -->
 
 # Annexe 1 : saisine de la commission des
 
 # finances de l’Assemblée nationale
 
 <!-- p. 176 -->
-<!-- entete-page: 174 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 # Annexe 2 : Évolution de l’impôt dû
 
@@ -4007,7 +3840,6 @@ Tableau n° 1 :  Évolution de l’impôt dû depuis 2017 des 40 % des foyers
 Autres dispositifs ; crédits d’impôt au titre des revenus de source étrangère et autres crédits d’impôt visant à éliminer une double imposition. Source : CPO, à partir des données de la DGFiP relatives aux déclarations d'impôt sur le revenu des foyers fiscaux (base POTE).
 
 <!-- p. 177 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 175 -->
 
 Tableau n° 2 :  Évolution de l’impôt dû depuis 2017 des foyers fiscaux situés entre les 40 % aux revenus les plus faibles et les 20 % aux revenus
 
@@ -4035,7 +3867,6 @@ Tableau n° 2 :  Évolution de l’impôt dû depuis 2017 des foyers fiscaux sit
 Autres dispositifs ; crédits d’impôt au titre des revenus de source étrangère et autres crédits d’impôt visant à éliminer une double imposition. Source : CPO, à partir des données de la DGFiP relatives aux déclarations d'impôt sur le revenu des foyers fiscaux (base POTE).
 
 <!-- p. 178 -->
-<!-- entete-page: 176 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Tableau n° 3 :  Évolution de l’impôt dû depuis 2017 des foyers fiscaux situés entre les 80 % aux revenus les plus faibles et les 10 % aux revenus
 
@@ -4063,7 +3894,6 @@ Tableau n° 3 :  Évolution de l’impôt dû depuis 2017 des foyers fiscaux sit
 Autres dispositifs ; crédits d’impôt au titre des revenus de source étrangère et autres crédits d’impôt visant à éliminer une double imposition. Source : CPO, à partir des données de la DGFiP relatives aux déclarations d'impôt sur le revenu des foyers fiscaux (base POTE).
 
 <!-- p. 179 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 177 -->
 
 Tableau n° 4 :  Évolution de l’impôt dû depuis 2017 des foyers fiscaux
 
@@ -4091,7 +3921,6 @@ Tableau n° 4 :  Évolution de l’impôt dû depuis 2017 des foyers fiscaux
 Autres dispositifs ; crédits d’impôt au titre des revenus de source étrangère et autres crédits d’impôt visant à éliminer une double imposition. Source : CPO, à partir des données de la DGFiP relatives aux déclarations d'impôt sur le revenu des foyers fiscaux (base POTE).
 
 <!-- p. 180 -->
-<!-- entete-page: 178 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Tableau n° 5 :  Évolution de l’impôt dû depuis 2017 des foyers fiscaux situés entre les 80 % aux revenus les plus faibles et les 10 % aux revenus
 
@@ -4119,7 +3948,6 @@ Tableau n° 5 :  Évolution de l’impôt dû depuis 2017 des foyers fiscaux sit
 Autres dispositifs ; crédits d’impôt au titre des revenus de source étrangère et autres crédits d’impôt visant à éliminer une double imposition. Source : CPO, à partir des données de la DGFiP relatives aux déclarations d'impôt sur le revenu des foyers fiscaux (base POTE).
 
 <!-- p. 181 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 179 -->
 
 Tableau n° 6 :  Évolution de l’impôt dû depuis 2019 des foyers ayant un
 
@@ -4147,7 +3975,6 @@ Tableau n° 6 :  Évolution de l’impôt dû depuis 2019 des foyers ayant un
 Autres dispositifs ; crédits d’impôt au titre des revenus de source étrangère et autres crédits d’impôt visant à éliminer une double imposition. Source : CPO, à partir des données de la DGFiP relatives aux déclarations d'impôt sur le revenu des foyers fiscaux (base POTE).
 
 <!-- p. 182 -->
-<!-- entete-page: 180 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 # Annexe 3 : Méthodologie de
 
@@ -4206,31 +4033,26 @@ Autres dispositifs ; crédits d’impôt au titre des revenus de source étrang�
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 181 -->
 
 <!-- p. 184 -->
-<!-- entete-page: 182 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Graphique n° 1 : Projection des variables en fonction des 4 premières dimensions
 
 Champ : Ensemble des foyers fiscaux multi-utilisateurs des réductions et crédits d’impôts de l’impôt sur le revenu. Source : CPO, à partir des données POTE.
 
 <!-- p. 185 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 183 -->
 
 ###### Graphique n° 2 : Éboulis des valeurs propres des dimensions de l’ACM
 
 Champ : Ensemble des foyers fiscaux multi-utilisateurs des réductions et crédits d’impôts de l’impôt sur le revenu. Source : CPO, à partir des données POTE.
 
 <!-- p. 186 -->
-<!-- entete-page: 184 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Graphique n° 3 : Classification par ascendance hiérarchique
 
 Champ : Ensemble des foyers fiscaux multi-utilisateurs des réductions et crédits d’impôts de l’impôt sur le revenu. Source : CPO, à partir des données POTE.
 
 <!-- p. 187 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 185 -->
 
 <!-- tableau id=p187-t205 pages=187-188 -->
 - **Titre** : Tableau n° 2 : Distribution des utilisateurs de RICI en fonction des clusters (en %)
@@ -4288,10 +4110,8 @@ Champ : Ensemble des foyers fiscaux multi-utilisateurs des réductions et crédi
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: 186 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 <!-- p. 189 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 187 -->
 
 # Annexe 4 : Fiches descriptives des
 
@@ -4314,7 +4134,6 @@ Chaque fiche présente notamment :
 - des statistiques sur les principales caractéristiques des foyers fis-caux bénéficiaires ;
 
 <!-- p. 190 -->
-<!-- entete-page: 188 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 - les principales études et évaluations consacrées au dispositif, qu’il s’agisse de travaux académiques ou de rapports institutionnels (Conseil des prélèvements obligatoires, Cour des comptes, inspec-tions générales, Assemblée nationale, Sénat, etc.). Les statistiques relatives aux caractéristiques des foyers fiscaux bénéficiaires sont établies à partir des mêmes bases de données que celles utilisées pour le présent rapport, selon les mêmes conventions et nomenclatures. Il s’agit des bases de données qui centralisent les informations issues des déclarations de revenus des foyers fiscaux français (principalement via les formulaires n°2042 et ses annexes) pour les années allant de 2017 à 2024. En particulier, l’âge du foyer fiscal est estimé à partir de la moyenne d’âge de ses déclarants. Le type de département de résidence est déterminé à partir du regroupement des départements proposé par l’Insee, fondé sur la densité des territoires116).
 
@@ -4325,7 +4144,6 @@ Ces fiches ont pour objectif de faciliter la compréhension des dispositifs étu
 [^116]: 116 Pour une présentation de cette nomenclature, voir La grille de densité 2025 | Insee
 
 <!-- p. 191 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 189 -->
 
 ###### Sommaire des fiches descriptives des réductions et crédits d’impôt
 
@@ -4348,7 +4166,6 @@ Ces fiches ont pour objectif de faciliter la compréhension des dispositifs étu
 <!-- /sommaire -->
 
 <!-- p. 192 -->
-<!-- entete-page: 190 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Fiche n°14 - Réduction d'impôt au titre des investissements locatifs
 
@@ -4370,7 +4187,6 @@ Ces fiches ont pour objectif de faciliter la compréhension des dispositifs étu
 <!-- /sommaire -->
 
 <!-- p. 193 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 191 -->
 
 ###### Fiche n°26 - Réduction d'impôt au titre des cotisations versées aux
 
@@ -4387,7 +4203,6 @@ Ces fiches ont pour objectif de faciliter la compréhension des dispositifs étu
 <!-- /sommaire -->
 
 <!-- p. 194 -->
-<!-- entete-page: 192 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Fiche n°1 - Crédit d'impôt au titre de l'emploi d'un salarié à domicile
 
@@ -4442,7 +4257,6 @@ Le dispositif fiscal applicable aux dépenses liées à l’emploi d’un salari
 [^117]: 117 Loi n° 91-1323 du 30 décembre 1991 de finances rectificative pour 1991, art. 17.
 
 <!-- p. 195 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 193 -->
 
 La loi de finances rectificative pour 2006122 transforme le dispositif, qui devient un crédit d’impôt pour les célibataires actifs et pour les couples biactifs. La transformation du dispositif en crédit d’impôt est achevée par la loi de finances pour 2017123.
 
@@ -4451,7 +4265,6 @@ La loi de finances pour 2009124 majore le plafond de base de l’avantage fiscal
 [^118]: 118 Loi n° 94-1162 du 29 décembre 1994 de finances pour 1995, art. 59. 119 Loi n° 97-1269 du 30 décembre 1997 de finances pour 1998, art. 12. 120 Loi n° 2002-1575 du 30 décembre 2002 de finances pour 2003, art. 8. 121 Loi n° 2004-1484 du 30 décembre 2004 de finances pour 2005, art. 87. 122 Loi n° 2006-1771 du 30 décembre 2006 de finances rectificative pour 2006, art. 70. 123 Loi n° 2016-1917 du 29 décembre 2016 de finances pour 2017, art. 82. 124 Loi n° 2008-1425 du 27 décembre 2008 de finances pour 2009, art. 98. 125 Décret n° 2008-244 du 7 mars 2008 relatif au code du travail. 126 Décret n° 2013-524 du 19 juin 2013 modifiant l'article D. 7233-5 du code du travail relatif à la réduction d'impôt prévue par l'article 199 sexdecies du code général des impôts, art. 1.
 
 <!-- p. 196 -->
-<!-- entete-page: 194 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Enfin, le mécanisme d’avance immédiate sur crédit d’impôt est introduit par loi de financement de la sécurité sociale pour 2022127.
 
@@ -4474,7 +4287,6 @@ Le crédit d’impôt est égal à 50 % des dépenses engagées, retenues dans l
 [^127]: 127 Loi n° 2021-1754 du 23 décembre 2021 de financement de la sécurité sociale pour 2022, art. 13.
 
 <!-- p. 197 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 195 -->
 
 Un plafond spécifique de 20 000 € a été prévu si l’un des membres du foyer est titulaire de la carte d’invalidité d'au moins 80 % ou de la carte mobilité-inclusion mention « invalidité », perçoit une pension d’invalidité de troisième catégorie, ou encore le complément d’allocation d’éducation spéciale de l’enfant handicapé.
 
@@ -4504,7 +4316,6 @@ Des plafonds spécifiques ont aussi été prévus pour certaines des prestations
 <!-- /tableau -->
 
 <!-- p. 198 -->
-<!-- entete-page: 196 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Évolution de la répartition du coût total de l'avantage fiscal entre 2017 et 2024
 
@@ -4539,7 +4350,6 @@ Le dispositif a eu un impact positif sur l’emploi128. D’autres études mette
 [^128]: 128 Marbot, C., & Roy, D. (2014). Évaluation de la transformation de la réduction d’impôt pour l’emploi de salariés à domicile en crédit d’impôt en 2007. Économie & prévision, 204205(1), 53-88. 129 Carbonnier, C. (2014). La réduction/crédit d'impôt pour l'emploi d'un salarié à domicile est-elle efficace en tant que politiques de l'emploi ? : Méta-analyse des évaluations empiriques, 1991-2007. Sciences Po. 130 Morel, N. (2025). The Politics of Fiscal Welfare: Towards a Social Division of Welfare and Labour. Dans The Politics of Fiscal Welfare. Policy Press.
 
 <!-- p. 199 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 197 -->
 
 Les dispositifs de soutien aux services à la personne mis en œuvre à l'étranger favorisent généralement le développement du secteur et la création d'emplois132. Cependant, leur efficacité est également limitée par des effets d'aubaine, un coût élevé pour les finances publiques, et les emplois créés sont souvent marqués par une faible qualité, avec du temps partiel et une précarité importante :
 
@@ -4550,7 +4360,6 @@ Les dispositifs de soutien aux services à la personne mis en œuvre à l'étran
 [^131]: 131 Carbonnier, C., & Morel, N. (2018). Étude sur les politiques d'exemptions fiscales et sociales pour les services à la personne. LIEPP Policy Brief n° 38, Sciences Po. 132 Garner, H., & Leuthereau-Morel, N. (2014). Gouvernance et organisation des services à la personne. France Stratégie (Commissariat général à la stratégie et à la prospective). 133 Niilola, K., & Valtakari, M. (2006). Kotitalousvähennys, Työministeriö, Työpoliittinen tutkimus 310. 134 Mårtensson, E. (2013). RUT-avdraget som (nyliberalt) jämställdhetsprojekt-En studie om kön, klass och etnicitet i den politiska diskursen för hushållstjänster i hemmet. 135 Trenta, C. (2021). Taxation in support of equality: The Swedish RUT deduction and the circular economy. Florida Tax Review, 24(1), 349–374. 136 Nyberg, A. (2015). The Swedish RUT Reduction — Subsidy of Formal Employment or of High-Income Earners’ Leisure Time?. Dans : Carbonnier, C., Morel, N. (eds) The
 
 <!-- p. 200 -->
-<!-- entete-page: 198 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### ii. Rapports du Conseil d’État, de la Cour des comptes, du CPO, d’inspections et d’administrations
 
@@ -4565,7 +4374,6 @@ Le Conseil des prélèvements obligatoires140 constatait également la hausse du
 Political Economy of Household Services in Europe. Work and Welfare in Europe. Palgrave Macmillan. 137 IGF (2011). Rapport du Comité d'évaluation des dépenses fiscales et des niches sociales. 138 DARES (2021). Services à la personne : baisse du travail non déclaré en 2017. DARES Résultats n° 70, Ministère du Travail. 139 Cour des comptes (2024). Le soutien de l’État aux services à la personne. 140 CPO (2024). Conforter l’égalité des citoyens devant l’imposition des revenus.
 
 <!-- p. 201 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 199 -->
 
 distribution des revenus. Il remarquait en outre que le lieu du service déterminait de manière excessive l’aide fiscale, en favorisant systématiquement les services rendus à domicile. Le CPO proposait d’opérer une distinction claire entre les activités qui relèvent de la politique sociale et les activités « de confort », et de réduire le taux du crédit d’impôt pour les activités de la vie quotidienne.
 
@@ -4631,7 +4439,6 @@ Nombre de bénéficiaires
 À l'origine, la réduction d'impôt au titre des dons effectués par les particuliers couvrait les dons aux associations et fondations reconnues d'utilité publique ou d'intérêt général à caractère philanthropique, éducatif, scientifique, social, humanitaire, sportif, culturel, ou concourant à l'égalité entre les femmes et les hommes141. Son taux a été relevé de 50 % à 60 % en 2003, puis à 66 % en 2005.
 
 <!-- p. 203 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 201 -->
 
 Ce dispositif s'est ensuite enrichi de deux volets. Le premier concerne les associations de financement électoral et les partis et groupements politiques142. Le second, dit « Coluche », vise les organismes sans but lucratif qui fournissent gratuitement des repas, un hébergement ou des soins à des personnes en difficulté143. Ce dernier a bénéficié d'un relèvement de son taux de 66 % à 75 % en 2005, tandis que son plafond a été revalorisé, passant notamment de 1 000 € à 2 000 € en 2025.
 
@@ -4652,7 +4459,6 @@ Un versement à une association n'est qualifié de don que s'il est consenti à 
 [^141]: 141 Code général des impôts, art. 200-1. a et 200-1. b. 142 Code général des impôts, art.200-3. 143 Code général des impôts, art.200-1 ter.
 
 <!-- p. 204 -->
-<!-- entete-page: 202 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Dans le cas général, le dispositif ouvre droit à une réduction d’impôt de 66 %, dans la limite de 20 % du revenu imposable, avec un report possible sur cinq ans. Cela concerne notamment les montants versés aux fondations et associations reconnues d’utilité publique, aux fondations universitaires ou partenariales, ainsi qu’aux organismes d’intérêt général à caractère philanthropique, éducatif, scientifique, social, humanitaire, sportif, familial ou culturel. Sont également inclus les dons œuvrant pour l’égalité femmes-hommes, la protection de l’environnement, la valorisation du patrimoine artistique ou la diffusion de la culture, de la langue et des connaissances scientifiques françaises. Entrent par ailleurs dans ce champ, les établissements d’enseignement supérieur ou artistique, publics ou privés à but non lucratif, les associations cultuelles, les organismes à gestion désintéressée dont l’activité consiste à présenter des œuvres culturelles ou artistiques au public, ou à organiser des expositions d’art contemporain, les associations œuvrant pour le pluralisme de la presse, les fonds de dotation, ou encore la Fondation du patrimoine et les associations contribuant à la conservation, la restauration ou l’ouverture au public des monuments historiques privés.
 
@@ -4665,7 +4471,6 @@ Ouvrent droit à une réduction de 66 % (plafond de 2 000 €) les dons faits au
 [^144]: 144 Élections présidentielles, législatives, régionales, municipales (communes de plus de 9 000 habitants) et européennes.
 
 <!-- p. 205 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 203 -->
 
 Enfin, sont éligibles à une réduction de 75 %, dans une limite de 1 000 €, les dons versés à la Fondation du patrimoine dans le cadre de son activité d'intérêt général, pour la conservation et la restauration du patrimoine immobilier religieux local.
 
@@ -4695,7 +4500,6 @@ Pour l'ensemble des dispositifs autres que le dispositif général, aucun report
 <!-- /tableau -->
 
 <!-- p. 206 -->
-<!-- entete-page: 204 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Figure 1. Évolution de la répartition du coût total de l'avantage fiscal entre 2017 et 2024
 
@@ -4732,7 +4536,6 @@ De nombreuses évaluations académiques ont été menées sur ces réductions d'
 [^145]: 145 Fack, G., & Landais, C. (2009). Les incitations fiscales aux dons sont-elles efficaces ? Economie et statistique, 427(1), 101-121. 146 Cagé, J., & Guillot, M. (2024). Is Charitable Giving Political ? Evidence from Wealth and Income Tax Returns.
 
 <!-- p. 207 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 205 -->
 
 - En analysant le doublement du plafond du dispositif « Coluche » (de 500 € à 1 000 €) en 2020, il a été montré que certains foyers ont maintenu leur niveau de réduction d'impôt tout en réduisant, en valeur absolue, leurs versements147 ;
 
@@ -4749,7 +4552,6 @@ Le Conseil des prélèvements obligatoires151 reconnaissait, en 2024, l’effica
 [^147]: 147 Livet, P. (2025). Inégalités et effets comportementaux des incitations à la philanthropie. Laboratoire interdisciplinaire d’évaluation des politiques publiques, Working Paper, (182), 119. 148 Salmon, J. (2024). How Tax Policy Affects Charitable Giving: Literature Review and Meta-Analysis on the Tax Elasticity of Charitable Donations. 34. 149 IGF (2011). Rapport du Comité d'évaluation des dépenses fiscales et des niches sociales. 150 Cour des comptes (2021). La fiscalité des dons aux associations. 151 CPO (2024). Conforter l’égalité des citoyens devant l’imposition des revenus.
 
 <!-- p. 208 -->
-<!-- entete-page: 206 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Dans un rapport de 2025, l’Inspection générale des finances152 soulignait qu’une baisse de la dépense fiscale n’entraînerait pas nécessairement une baisse proportionnelle de la générosité privée. La mission proposait en conséquence de limiter l’effet de la mesure sur les finances publiques, notamment en plafonnant à 2 000 € la réduction dite « normale », et de supprimer le taux majoré de 75 % pour certains dons.
 
@@ -4819,7 +4621,6 @@ Nombre de bénéficiaires
 L’avantage fiscal associé aux frais de garde des enfants âgés de moins de six ans est mis en place par la loi de finances pour 1989, en remplacement de la déduction d’assiette préexistante. Il consiste alors en une réduction d’impôt sur le revenu égale à 25 % des dépenses réalisées en vue de la garde des enfants à charge âgés de moins de six ans, dans la limite d’un plafond de 13 000 francs par enfant153.
 
 <!-- p. 210 -->
-<!-- entete-page: 208 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Reprenant un taux à 25 % et un plafond converti à 2 300 € par enfant, la réduction d’impôt est transformée en crédit d’impôt par la loi de finances pour 2005154. Un an après, la loi de finances pour 2006155 double le taux de l’avantage fiscal, le faisant passer de 25 % à 50 %. Le dispositif est exclu du périmètre de la réduction homothétique de 10 % de certains avantages fiscaux instaurée par la loi de finances pour 2011, au motif qu’il incite à l’emploi des parents. La loi de finances pour 2023156 rehausse le plafond à 3 500 € par enfant à charge.
 
@@ -4840,7 +4641,6 @@ Le crédit d’impôt n’est appliqué que si l’enfant est gardé hors du dom
 [^153]: 153 Loi n° 88-1149 du 23 décembre 1988 de finances pour 1989, art. 3. 154 Loi n° 2004-1484 du 30 décembre 2004 de finances pour 2005, art. 88. 155 Loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006, art. 79. 156 Loi n° 2022-1726 du 30 décembre 2022 de finances pour 2023, art. 20. 157 Code de l’action sociale et des familles, art. 421-3. 158 Voir Code de la santé publique, art. 2324-1 pour une liste exhaustive des établissements concernés.
 
 <!-- p. 211 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 209 -->
 
 Le contribuable renseigne les montants versés ainsi que les noms et adresses de l'assistant maternel ou de l'établissement qui a assuré la garde de l'enfant, l’administration se réservant le droit de réclamer un justificatif portant sur l’agrément de l’assistant maternel.
 
@@ -4874,7 +4674,6 @@ Le montant du crédit d’impôt appliquée est égal à 50 % des dépenses effe
 <!-- /tableau -->
 
 <!-- p. 212 -->
-<!-- entete-page: 210 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Évolution de la répartition du coût total de l'avantage fiscal entre 2017 et 2024
 
@@ -4911,7 +4710,6 @@ Concernant les dispositifs comparables à l’étranger, les évaluations empiri
 [^159]: 159 Il a toutefois été observé que les enfants en bas âge sont de moins en moins gardés à titre principal par leurs parents. Voir Caenen, Y., & Virot, P. (2023). La part des enfants de moins de 3 ans confiés principalement à une assistante maternelle ou une crèche a presque doublé entre 2002 et 2021. Études et Résultats, 1257.
 
 <!-- p. 213 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 211 -->
 
 - Le bénéfice d’un tel dispositif peut cependant être capté par les prestataires de service de garde. Toujours aux États-Unis, l’extension de la réduction d’impôt Child and Dependent Care Credit (CDCC) s’est accompagnée d’une hausse significative du prix de la garde d’enfants compromettant l’efficacité globale du soutien public. Cette répercussion sur le prix de la garde d’enfants est plus élevée dans les zones métropolitaines, et augmente en fonction du revenu des parents163.
 
@@ -4920,7 +4718,6 @@ Concernant les dispositifs comparables à l’étranger, les évaluations empiri
 [^160]: 160 Averett, S. L., Peters, H. E., & Waldman, D. M. (1997). Tax credits, labor supply, and child care. Review of Economics and Statistics, 79(1), 125-135. 161 Pepin, G. (2025). What Is the Value of the Child and Dependent Care Credit?. AEA Papers and Proceedings (Vol. 115, pp. 120-125). 162 Pepin, G. (2025). The effects of child care subsidies on paid child care participation and labor market outcomes: Evidence from the child and dependent care credit. ILR Review, 78(4), 645-666. 163 Rodgers, L. P. (2018). Give credit where? The incidence of child care tax credits. Journal of Urban Economics, 108, 51-71. 164 Stabile, M., Baker, M., & Messacar, D. (2021). The Effects of Child Tax Benefits on Poverty and Labor Supply: Evidence from the Canada Child Benefit and Universal Child Care. CEPR Discussion Papers. 165 Al-Azzam, M. S. (2024). Research summary: Canada Child Benefit and adults' mental health. Employment and Social Development Canada.
 
 <!-- p. 214 -->
-<!-- entete-page: 212 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### ii. Rapports du Conseil d’État, de la Cour des comptes, du CPO, d’inspections et d’administrations
 
@@ -4937,7 +4734,6 @@ En 2024, un rapport réalisé pour le Conseil des prélèvements obligatoires170
 [^166]: 166 Cour des comptes (2008). Rapport annuel sur l’application de la loi de financement de la sécurité sociale 2008 – Chapitre X. 167 Cour des comptes (2013). L'accueil des enfants de moins de 3 ans. 168 IGF (2011). Rapport du Comité d'évaluation des dépenses fiscales et des niches sociales. 169 Cour des comptes (2024). Rapport sur les dépenses fiscales de la mission « Solidarité, insertion, égalité des chances ». 170 Mazeau, V., Suard, E. (2024). Les dépenses fiscales et autres avantages fiscaux. Rapport particulier n° 5 pour CPO (2024). Conforter l’égalité des citoyens devant l’imposition des revenus.
 
 <!-- p. 215 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 213 -->
 
 <!-- tableau id=p215-t172 pages=215 -->
 |  | Impôt |  | Numéro de la |  | Variable | Référence juridique |
@@ -4969,7 +4765,6 @@ En 2024, un rapport réalisé pour le Conseil des prélèvements obligatoires170
 Le dispositif « Duflot » est institué par la loi de finances pour 2013 sous la forme d’une réduction d’impôt égale à 18 % du montant de l’investissement locatif, conditionnée au respect de plafonds de loyers et de ressources des locataires et répartie sur neuf ans171.
 
 <!-- p. 217 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 215 -->
 
 La loi de finances pour 2015172 remplace le dispositif « Duflot » par le dispositif « Pinel » en introduisant une plus grande souplesse pour les propriétaires, qui choisissent désormais leur durée d’engagement locatif (six ou neuf ans, éventuellement prorogeable une ou deux fois pour une période triennale). La réduction d’impôt est respectivement égale à 12 % ou 18 % du montant de l’investissement, et peut atteindre 21 % en cas de prorogation de la durée d’engagement.
 
@@ -4980,7 +4775,6 @@ La réduction d'impôt « Denormandie » est instaurée par la loi de finances r
 [^171]: 171 Loi n° 2012-1509 du 29 décembre 2012 de finances pour 2013, art. 80. 172 Loi n° 2014-1654 du 29 décembre 2014 de finances pour 2015, art. 5. 173 Loi n° 2016-1917 du 29 décembre 2016 de finances pour 2017, art. 68. 174 Loi n° 2017-1837 du 30 décembre 2017 de finances pour 2018, art. 39. 175 Loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021, art. 168. 176 Loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020, art. 161. 177 Loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021, art. 169. 178 Loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021, art. 168. 179 Loi n° 2019-486 du 22 mai 2019 de finances rectificative pour 2019, art. 85.
 
 <!-- p. 218 -->
-<!-- entete-page: 216 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 À compter du 31 décembre 2024, le dispositif « Pinel » prend fin pour les investissements nouveaux. Le dispositif « Denormandie » est en revanche prorogé par la loi de finances pour 2024183.
 
@@ -5000,7 +4794,6 @@ Pour bénéficier de la réduction d’impôt « Pinel », le contribuable doit 
 [^180]: 180 Arrêté du 26 mars 2019 relatif à la liste des communes ouvrant droit à la réduction d'impôt prévue au 5° du B du I de l'article 199 novovicies du code général des impôts. 181 Loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020, art. 115. 182 Loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020, art. 162. 183 Loi n° 2023-1322 du 29 décembre 2023 de finances pour 2024, art. 72.
 
 <!-- p. 219 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 217 -->
 
 Pour bénéficier de la réduction d’impôt « Denormandie », le bénéficiaire doit respecter des conditions sur le loyer et le locataire semblables à celles imposées pour bénéficier du dispositif « Pinel ». S’y ajoutent néanmoins deux conditions supplémentaires relatives à la localisation du logement et aux travaux réalisés :
 
@@ -5027,7 +4820,6 @@ Les réductions d’impôt « Pinel » et « Denormandie » partagent des taux s
 <!-- /tableau -->
 
 <!-- p. 220 -->
-<!-- entete-page: 218 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Évolution de la répartition du coût total de l'avantage fiscal entre 2017 et 2024
 
@@ -5058,7 +4850,6 @@ C01-C40
 En théorie, les dispositifs fiscaux encourageant la construction ou la rénovation de logements destinés à la location permettent d’augmenter l’attractivité des investissements locatifs en comparaison d’autres placements relativement moins fiscalisés, comme l’assurance-vie par exemple184. Empiriquement, le dispositif « Denormandie » a engendré une hausse de 19 % des permis de construire et de 32,3 % du stock de logements locatifs rénovés dans un rayon de 1 à 5 kilomètres autour des zones éligibles à la mesure, notamment par une incitation à la remise sur le marché de logements inoccupés (les ventes de ces derniers ayant augmenté en moyenne de 18 % dans les zones ciblées)185.
 
 <!-- p. 221 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 219 -->
 
 Lorsque l’offre de logements est inélastique, de telles incitations peuvent néanmoins s’avérer inefficaces pour stimuler la production globale de logements et ainsi contribuer à une hausse des prix de l’immobilier qui freine d’autant l’accès à la propriété des ménages aux revenus les plus modestes186 :
 
@@ -5069,7 +4860,6 @@ Lorsque l’offre de logements est inélastique, de telles incitations peuvent n
 [^184]: 184 Bonnet, O., Chapelle, G., Trannoy, A., & Wasmer, E. (2021). Land is back, it should be taxed, it can be taxed. European Economic Review, 134, 103696. 185 Daly, I. (2025). Tax incentives and housing renovation. Annals of Economics and Statistics, (160), 35-72. 186 Chapelle, G. (2025). Chapitre 8. La place des dispositifs fiscaux dans la politique du logement. Dans Carbonnier, C., Morel, N., Palier, B., & Zemmour, M. (dir.). Les politiques publiques par la défiscalisation (p. 259-292). Presses de Sciences Po. 187 Baum-Snow, N., & Marion, J. (2009). The effects of low income housing tax credit developments on neighborhoods. Journal of Public Economics, 93(5-6), 654-666. 188 Eriksen, M. D. and S. S. Rosenthal (2010). Crowd out effects of place-based subsidized rental housing: New evidence from the LIHTC program. Journal of Public Economics 94(11), 953– 966.
 
 <!-- p. 222 -->
-<!-- entete-page: 220 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### ii. Rapports du Conseil d’État, de la Cour des comptes, du CPO, d’inspections et d’administrations
 
@@ -5080,7 +4870,6 @@ Une évaluation de l’IGF et du CGEDD a mis en évidence que la rentabilité d�
 [^189]: 189 Gibb, K., & Nygaard, C. (2005). The impact of buy to let residential investment on local housing markets: Evidence from Glasgow, Scotland. International Journal of Housing Policy, 5(3), 301–326. 190 IGF, IGAC, & IGEDD. (2023). Les réductions d’impôt « Malraux » et « Denormandie dans l’ancien ». Rapport n° IGF 2023-M-057-04. Ministère de l’Économie, des Finances et de la Souveraineté industrielle et numérique. 191 IGF/CGEDD, Évaluation du dispositif d’aide fiscale à l’investissement locatif « Pinel », novembre 2019
 
 <!-- p. 223 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 221 -->
 
 Se fondant sur l’augmentation des prix des logements induite par d’autres dispositifs de soutien au logement locatif intermédiaire (Borloo/de Robien)192, le Conseil des prélèvements obligatoires a apporté son soutien en 2023 à la suppression du dispositif décidée par le Gouvernement193 .
 
@@ -5148,7 +4937,6 @@ Nombre de bénéficiaires
 [^20]: 20 000
 
 <!-- p. 225 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 223 -->
 
 La loi de finances pour 2001 institue deux dispositifs de réduction d’impôt destinés à favoriser l’investissement en outre-mer. Le premier concerne les investissements immobiliers, la souscription au capital de certaines sociétés ainsi que les travaux de réhabilitation de logements ; le second s’applique aux investissements productifs195.
 
@@ -5159,7 +4947,6 @@ La loi de programme pour l’outre-mer du 21 juillet 2003196 (dite « loi Girard
 [^195]: 195 Loi n° 2000-1352 du 30 décembre 2000 de finances pour 2001, art. 19. 196 Loi n° 2003-660 du 21 juillet 2003 de programme pour l’outre-mer, art. 20. et art. 21.
 
 <!-- p. 226 -->
-<!-- entete-page: 224 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 La loi du 27 mai 2009 pour le développement économique des outre-mer197 (dite « LODEOM ») recentre le volet immobilier sur les logements sociaux, via des plafonds de loyers et de ressources des locataires, ainsi que sur les logements spécialement adaptés à l’hébergement des personnes âgées ou en situation de handicap. Ces investissements ouvrent droit à une réduction d’impôt égale à 50 % des sommes versées, dans la limite d’un plafond de dépenses par mètre carré de surface habitable. Le dispositif applicable au logement libre est recentré sur les seules acquisitions et constructions de logements intermédiaires d’une superficie comprise entre 50 et 150 mètres carrés.
 
@@ -5170,7 +4957,6 @@ Les obligations de rétrocession de l’avantage fiscal dans les montages d’in
 [^197]: 197 Loi n° 2009-594 du 27 mai 2009 pour le développement économique des outre-mer, art. 38 et s. 198 Décret n° 2011-520 du 13 mai 2011 pris pour l'application de l'article 105 de la loi n° 2010-1657 du 29 décembre 2010 de finances pour 2011, art. 1. 199 Décret n° 2012-547 du 23 avril 2012 pris pour l'application de l'article 83 de la loi n° 2011-1977 du 28 décembre 2011 de finances pour 2012, art. 1. 200 Loi n° 2011-1977 du 28 décembre 2011 de finances pour 2012, art. 83. 201 Loi n° 2010-1657 du 29 décembre 2010 de finances pour 2011, art. 105. 202 Loi n° 2013-1278 du 29 décembre 2013 de finances pour 2014, art. 21.
 
 <!-- p. 227 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 225 -->
 
 La loi de finances pour 2014203 exclut du bénéfice de la réduction d’impôt les entreprises dont le chiffre d’affaires excède 20 M€, puis la loi de finances pour 2016204 poursuit ce recentrage en abaissant progressivement ce seuil à 15 M€ pour les exercices ouverts à compter du 1er janvier 2018, à 10 M€ pour ceux ouverts à compter du 1er janvier 2019, puis à 5 M€ pour les exercices ouverts à compter du 1er janvier 2020. En parallèle, un crédit d’impôt bénéficiant directement aux entreprises ultramarines qui réalisent des investissements productifs est créé (cf. fiche no 32).
 
@@ -5181,7 +4967,6 @@ Par dérogation au principe selon lequel la navigation de croisière est exclue 
 [^203]: 203 Loi n° 2013-1278 du 29 décembre 2013 de finances pour 2014, art. 21. 204 Loi n° 2015-1785 du 29 décembre 2015 de finances pour 2016, art. 110. 205 Loi n° 2004-1485 du 30 décembre 2004 de finances rectificative pour 2004, art. 58. 206 Loi n° 2017-1837 du 30 décembre 2017 de finances pour 2018, art. 71. 207 Loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021, art. 105. 208 Loi n° 2022-1726 du 30 décembre 2022 de finances pour 2023, art. 13. 209 Loi n° 2018-1317 du 28 décembre 2018 de finances pour 2019, art. 138. 210 Loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020.
 
 <!-- p. 228 -->
-<!-- entete-page: 226 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 La loi de finances pour 2019211 étend le champ d’application de la réduction d’impôt pour les investissements dans le secteur du logement social aux travaux de rénovation et de réhabilitation permettant aux biens d'acquérir des performances techniques voisines de celles des logements neufs ou permettant leur confortation contre le risque sismique ou cyclonique, dans la limite de 50 000 €. La loi de finances pour 2022212 ouvre la réduction d’impôt aux travaux de démolition préalables à la construction des logements sociaux éligibles, dans la limite de 25 000 €.
 
@@ -5200,7 +4985,6 @@ Sont éligibles à ces mesures les contribuables réalisant, dans les collectivi
 [^211]: 211 Loi n° 2018-1317 du 28 décembre 2018 de finances pour 2019, art. 139. 212 Loi n° 2021-1900 du 30 décembre 2021 de finances pour 2022, art. 73.
 
 <!-- p. 229 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 227 -->
 
 Les investissements productifs ne peuvent être réalisés que dans une entreprise dont le chiffre d'affaires est inférieur à 10 M€. Les investissements dans des logements neufs doivent être employés à la location nue à usage de résidence principale, dans le secteur social ou à destination des personnes âgées ou handicapées. Des plafonds de loyers et de ressources des locataires sont fixés par décret, selon la localisation du logement et le nombre de personnes qui l’occupent. Un seuil de dépenses peut, dans certaines situations, déclencher une obligation d’agrément préalable de l’administration fiscale.
 
@@ -5211,7 +4995,6 @@ Afin de renforcer l’impact du dispositif sur les territoires d’outre-mer, 70
 La réduction d’impôt associée aux dispositifs immobiliers est égale à 50 % de l’investissement réalisé, dans la limite d’un plafond fixé par voie règlementaire selon le nombre de mètres carrés de surface habitable. En ce qui concerne les investissements productifs, le taux de réduction d’impôt est de 38,25 %, 45,9 % ou 53,33 % du prix de revient des biens neufs, selon la nature de l’investissement, son montant et sa localisation en outre-mer. Ces taux sont respectivement majorés à 44,12 %, 52,95 % ou 61,77 % lorsque la fraction de la réduction d'impôt rétrocédée à l'entreprise locataire est de 56 %, et à 45,3 %, 54,36 % ou 63,42 % lorsque cette fraction est de 66 %.
 
 <!-- p. 230 -->
-<!-- entete-page: 228 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Enfin, les investissements réalisés en outre-mer bénéficient d’un plafond spécifique porté à 18 000 € par an et par foyer fiscal, partagé uniquement avec la réduction d'impôt au titre des souscriptions au capital de SOFICA (cf. fiche no 16).
 
@@ -5239,7 +5022,6 @@ Enfin, les investissements réalisés en outre-mer bénéficient d’un plafond 
 <!-- /tableau -->
 
 <!-- p. 231 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 229 -->
 
 ###### Évolution de la répartition du coût total de l'avantage fiscal entre 2017 et 2024
 
@@ -5274,7 +5056,6 @@ D’après le rapport du comité d’évaluation des dépenses fiscales et des n
 [^213]: 213 IGF (2011). Rapport du Comité d'évaluation des dépenses fiscales et des niches sociales.
 
 <!-- p. 232 -->
-<!-- entete-page: 230 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Dans son rapport public annuel publié en 2012214, puis dans un référé en date du 27 décembre 2013215, la Cour des comptes observait la hausse continue du coût des réductions d’impôt relatives aux investissements productifs et aux logements sociaux. Elle préconisait la suppression de ces dispositifs.
 
@@ -5285,7 +5066,6 @@ Selon le même rapport de l’IGF, la réduction d’impôt au titre des investi
 [^214]: 214 Cour des comptes (2012). Rapport public annuel 2012. 215 Cour des comptes (2013). Référé du Premier président relatif à la défiscalisation dans le secteur du logement social en outre-mer. 216 IGF (2023). Évaluation du régime d’aide fiscale à l’investissement productif en outre-mer.
 
 <!-- p. 233 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 231 -->
 
 Le Conseil des prélèvements obligatoires217 relevait que la réduction d’impôt au titre des investissements productifs réalisés dans les départements et collectivités d'outre-mer avait un coût élevé pour les finances publiques, et que son bénéfice se concentrait sur le haut de la distribution des revenus (avec un gain fiscal moyen par bénéficiaire atteignant 14 560 €). Par souci d’efficience, le CPO recommandait de supprimer cette réduction d’impôt pour privilégier à sa place le crédit d’impôt bénéficiant directement aux sociétés à l’initiative des investissements, afin de rationaliser le paysage des avantages fiscaux au profit des départements et collectivités d’outre-mer.
 
@@ -5352,7 +5132,6 @@ Nombre de bénéficiaires
 [^1]: 1 000 000
 
 <!-- p. 235 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 233 -->
 
 La réduction d’impôt pour frais de scolarité est mise en place par la loi de finances pour 1993218. Les montants forfaitaires par enfant sont initialement fixés à 400 francs pour le collège, 1 000 francs pour le lycée et 1 200 francs pour l’enseignement supérieur.
 
@@ -5377,7 +5156,6 @@ Sont éligibles à la mesure les contribuables ayant à leur charge un ou plusie
 [^218]: 218 Loi n° 92-1376 du 31 décembre 1992 de finances pour 1993, art. 4. 219 Loi n° 96-1181 du 30 décembre 1996 de finances pour 1997, art. 91. 220 Loi n° 97-1269 du 30 décembre 1997 de finances pour 1998, art. 11. 221 Loi n° 98-1266 du 30 décembre 1998 de finances pour 1999, art. 2. 222 Loi n° 99-1172 du 30 décembre 1999 de finances pour 2000, art 93.
 
 <!-- p. 236 -->
-<!-- entete-page: 234 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Le montant de la réduction d’impôt est fixé forfaitairement à 61 € pour chaque enfant scolarisé dans un collège, 153 € pour chaque enfant fréquentant un lycée, et 183 € pour chaque enfant scolarisé dans un établissement d’enseignement supérieur. En cas de résidence alternée, chacun des deux foyers fiscaux assurant la garde de l’enfant bénéficie de la réduction d’impôt à hauteur de la moitié de ces montants forfaitaires.
 
@@ -5410,7 +5188,6 @@ Cet avantage fiscal n’est pas soumis au plafonnement global des réductions et
 [^223]: 223 Code général des impôts, art. 200-0 A.
 
 <!-- p. 237 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 235 -->
 
 <!-- tableau id=p237-t174 pages=237 -->
 |  |  |  |  |
@@ -5454,7 +5231,6 @@ Le CPO n’a pas identifié d’évaluation académique de cette réduction d’
 [^224]: 224 Turner, N. (2011). The effect of tax-based federal student aid on college enrollment. National Tax Journal, 64(3), 839-861.
 
 <!-- p. 238 -->
-<!-- entete-page: 236 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 American Opportunity Tax Credit (AOTC) conclut à l’absence d’effet significatif sur l’inscription à l’université225.
 
@@ -5471,7 +5247,6 @@ En 2024, le Conseil des prélèvements obligatoires229 préconisait la suppressi
 [^225]: 225 Bulman, G. B., & Hoxby, C. M. (2015). The returns to the federal tax credits for higher education. Tax Policy and the Economy, 29(1), 13-88. 226 Hungerman, D. M., & Rinz, K. (2016). Where does voucher funding go? How large-scale subsidy programs affect private-school revenue, enrollment, and prices. Journal of Public Economics, 136, 62-85. 227 IGF (2011). Rapport du Comité d'évaluation des dépenses fiscales et des niches sociales. 228 Cour des comptes (2021). Rapport sur l’application des lois de financement de la sécurité sociale. 229 CPO (2024). Conforter l’égalité des citoyens devant l’imposition des revenus.
 
 <!-- p. 239 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 237 -->
 
 En 2026, constatant la hausse du coût de cette mesure en 2025, la Cour des comptes230 pointait de nouveau l’absence de caractère incitatif et redistributif de la réduction d’impôt relative à l’enseignement supérieur et préconisait en conséquence sa suppression. Elle rappelait par ailleurs que l’efficience de la part enseignement secondaire restait toujours à démontrer231.
 
@@ -5537,7 +5312,6 @@ Nombre de bénéficiaires
 [^100]: 100 000
 
 <!-- p. 241 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 239 -->
 
 La réduction d’impôt associée aux frais de d’hébergement pour les personnes dépendantes est instaurée en 1991232, en remplacement d’une déduction d’assiette préexistante. Elle consiste initialement en une réduction d’impôt sur le revenu égale à 25 % des dépenses retenues dans la limite de 13 000 francs.
 
@@ -5562,7 +5336,6 @@ Sont éligibles à la mesure les personnes accueillies dans un établissement po
 [^232]: 232 Décret n° 91-883 du 9 septembre 1991 portant incorporation au code général des impôts de divers textes modifiant et complétant certaines dispositions de ce code, art. 1. 233 Loi n° 92-1376 du 30 décembre 1992 de finances pour 1993, art. 93. 234 Loi n° 97-1269 du 30 décembre 1997 de finances pour 1998, art. 10. 235 Loi n° 2003-1311 du 30 décembre 2003 de finances pour 2004, art. 4. 236 Loi n° 2006-1666 du 21 décembre 2006 de finances pour 2007, art. 11.
 
 <!-- p. 242 -->
-<!-- entete-page: 240 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 La réduction d’impôt est calculée en proportion des dépenses effectivement supportées par le contribuable, c’est-à-dire nettes des aides publiques telles que l’allocation personnalisée d’autonomie (APA), l’aide sociale du département, ou l’allocation logement.
 
@@ -5592,7 +5365,6 @@ Le montant de la réduction d’impôt appliquée est égal à 25 % des dépense
 <!-- /tableau -->
 
 <!-- p. 243 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 241 -->
 
 ###### Évolution de la répartition du coût total de l'avantage fiscal entre 2017 et 2024
 
@@ -5625,7 +5397,6 @@ Parmi la population des résidents en établissement pour personnes âgées, les
 [^237]: 237 Boneschi, S., & De L’Espinay, A. M. (2022). Aides à l’autonomie des personnes âgées : qui paie quoi ? L’apport du modèle Autonomix–Résultats 2019. Les dossiers de la DREES, 99.
 
 <!-- p. 244 -->
-<!-- entete-page: 242 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Aux États-Unis, la possibilité pour les contribuables de déduire leurs dépenses médicales de leur revenu imposable via les Itemized Medical Deductions (IMD) est considérée comme mal ciblée et peu efficace : elle bénéficie surtout aux ménages les plus aisés et les plus âgés, tandis que de nombreuses personnes ayant pourtant des dépenses de santé élevées n’en profitent pas239. Cette mesure fait l’objet d’un non-recours important, qui concerne principalement les populations les plus précaires, du fait d’un manque de visibilité du dispositif et de la présence de coûts de transaction240.
 
@@ -5638,7 +5409,6 @@ D’après le rapport du comité d’évaluation des dépenses fiscales et des n
 [^238]: 238 Le Rolland, L., & Roy, D. (2025). Chapitre 5. Effets redistributifs et pertinence des dispositifs fiscaux participant à la prise en charge de la perte d’autonomie des personnes âgées. Dans Les politiques publiques par la défiscalisation (No. 9, pp. 171-195). Presses de Sciences Po. 239 Goda, G. S. (2025). A little-known way the tax code subsidizes spending on health care. Brookings Institution. 240 Goda, G. S. (2024). Subsidizing Medical Spending through the Tax Code: Take-Up, Targeting and the Cost of Claiming. NBER Working Paper 33213. 241 IGAS (2010). État des lieux relatif à la composition des coûts mis à la charge des résidents des établissements d’hébergement pour personnes âgées dépendantes. 242 IGF (2011). Rapport du Comité d'évaluation des dépenses fiscales et des niches sociales.
 
 <!-- p. 245 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 243 -->
 
 Le Haut Conseil de la famille, de l’enfance et de l’âge (2017)243 proposait la transformation de la réduction d’impôt en prestation, afin d’élargir son bénéfice à l’ensemble des personnes hébergées en établissement spécialisé et de garantir sa contemporanéité avec la dépense. Toutefois, cette réforme engendrerait également une hausse importante de la dépense publique.
 
@@ -5707,7 +5477,6 @@ Nombre de bénéficiaires
 [^100]: 100 000
 
 <!-- p. 247 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 245 -->
 
 Le dispositif « Scellier » est instauré par la loi de finances pour 2008246 sous la forme d’une réduction d’impôt sur le revenu égale à 25 % du prix d’acquisition d’un logement en 2009 et en 2010, dans la limite de 300 000 €, avec une baisse de ce taux à 20 % pour les logements acquis en 2011 et en 2012. L’avantage fiscal n’est applicable qu'aux logements dont les caractéristiques thermiques et la performance énergétique sont conformes à certaines prescriptions247.
 
@@ -5720,7 +5489,6 @@ En 2011250, dans le cadre des réductions homothétiques (« rabot ») concernan
 [^246]: 246 Loi n° 2008-1443 du 30 décembre 2008 de finances rectificative pour 2008, art. 31. 247 Code de la construction et de l’habitation, art. L. 111-9. 248 Loi n° 2009-594 du 27 mai 2009 pour le développement économique des outre-mer, art. 39. 249 Loi n° 2009-1673 du 30 décembre 2009 de finances pour 2010, art. 82. 250 Décret n° 2011-520 du 13 mai 2011 pris pour l'application de l'article 105 de la loi n° 2010-1657 du 29 décembre 2010 de finances pour 2011, art. 1. 251 Décret n° 2012-547 du 23 avril 2012 pris pour l'application de l'article 83 de la loi n° 2011-1977 du 28 décembre 2011 de finances pour 2012, art. 1.
 
 <!-- p. 248 -->
-<!-- entete-page: 246 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 L’extinction du dispositif au 31 décembre 2012 est prévue par la loi de finances pour 2013252.
 
@@ -5746,7 +5514,6 @@ La réduction d’impôt n’est pas définitive et une reprise peut être opér
 [^252]: 252 Loi n° 2012-1509 du 29 décembre 2012 de finances pour 2013, art. 81.
 
 <!-- p. 249 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 247 -->
 
 ###### IV. Principales caractéristiques des foyers fiscaux bénéficiaires
 
@@ -5772,7 +5539,6 @@ La réduction d’impôt n’est pas définitive et une reprise peut être opér
 <!-- /tableau -->
 
 <!-- p. 250 -->
-<!-- entete-page: 248 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Évolution de la répartition du coût total de l'avantage fiscal entre 2017 et 2024
 
@@ -5803,7 +5569,6 @@ Par ailleurs, l’efficacité de cette réduction d’impôt est conditionnée �
 [^253]: 253 Bosvieux, J. (2011). Incitations fiscales à l’investissement locatif : succès quantitatif, ciblage imparfait. Regards croisés sur l'économie, 9(1), 162-171. 254 Bono, P.-H., & Trannoy, A. (2019), The impact of the “Scellier” income tax relief on building land prices in France, Économie et Statistique, 507–508, 91–114.
 
 <!-- p. 251 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 249 -->
 
 ###### ii. Rapports du Conseil d’État, de la Cour des comptes, du CPO, d’inspections et d’administrations
 
@@ -5822,7 +5587,6 @@ Dans un référé de 2018, la Cour des comptes257 adoptait une appréciation cri
 [^255]: 255 Chapelle, G., Vignolles, B. & Wolf, C. (2018). Impact of a Housing Tax Credit on Local Housing Markets: Evidence from France. 256 IGF (2011). Rapport du Comité d'évaluation des dépenses fiscales et des niches sociales. 257 Cour des comptes (2018). Les dépenses fiscales en faveur du logement. Référé du 10 avril.
 
 <!-- p. 252 -->
-<!-- entete-page: 250 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 MNIPB5 MNIPB4
 
@@ -5885,7 +5649,6 @@ L’avantage fiscal associé aux cotisations versées aux organisations syndical
 [^500]: 500 000
 
 <!-- p. 254 -->
-<!-- entete-page: 252 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 La loi de finances rectificative pour 2012262 transforme le dispositif en crédit d’impôt. Depuis la loi de 2015 actualisant la programmation militaire pour les années 2015 à 2019 et portant diverses dispositions concernant la défense263, les cotisations versées aux associations professionnelles nationales de militaires (APNM) ouvrent également droit au crédit d’impôt.
 
@@ -5906,7 +5669,6 @@ Le crédit d’impôt n’est appliqué que si l’organisation syndicale concer
 [^258]: 258 Loi n° 88-1149 du 23 décembre 1988 de finances pour 1989, art. 8. 259 Loi n° 90-1168 du 29 décembre 1990 de finances pour 1991, art. 110. 260 Loi n° 2000-1352 du 30 décembre 2000 de finances pour 2001, art. 77. 261 Loi n° 2004-1485 du 30 décembre 2004 de finances rectificative pour 2004, art. 35. 262 Loi n° 2012-1510 du 29 décembre 2012 de finances rectificative pour 2012, art. 23. 263 Loi n° 2015-917 du 28 juillet 2015 actualisant la programmation militaire pour les années 2015 à 2019 et portant diverses dispositions concernant la défense, art. 13.
 
 <!-- p. 255 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 253 -->
 
 Le montant du crédit d’impôt appliqué est égal à 66 % des cotisations versées, dans la limite annuelle de 1 % du revenu brut.
 
@@ -5941,7 +5703,6 @@ Le montant du crédit d’impôt appliqué est égal à 66 % des cotisations ver
 [^264]: 264 Code du travail, art. L. 2121-1. 265 Code de la défense, art. L. 4126-8.
 
 <!-- p. 256 -->
-<!-- entete-page: 254 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Évolution de la répartition du coût total de l'avantage fiscal entre 2017 et 2024
 
@@ -5974,7 +5735,6 @@ De nombreuses études ont tenté de mettre en évidence les déterminants écono
 [^266]: 266 Schnabel, C. (2013). Union membership and density: Some (not so) stylized facts and challenges. European Journal of Industrial Relations, 19(3), 255-272. 267 Barth, E., Bryson, A., & Dale-Olsen, H. (2020). Do Public Subsidies of Union Membership Increase Union Membership Rates?. SSRN Electronic Journal, (13747).
 
 <!-- p. 257 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 255 -->
 
 ###### ii. Rapports du Conseil d’État, de la Cour des comptes, du CPO, d’inspections et d’administrations
 
@@ -5989,7 +5749,6 @@ La Direction générale du Trésor (2014)271 constatait que le taux de syndicali
 [^268]: 268 IGAS (2004). Le financement des organisations syndicales : étude d’administration comparée (Allemagne, Belgique, Grande-Bretagne, Italie, Suède). 269 Hadas-Lebel, R. (2006). Pour un dialogue social efficace et légitime : représentativité et financement des organisations professionnelles et syndicales. Rapport remis au Premier ministre. 270 IGF (2011). Rapport du Comité d'évaluation des dépenses fiscales et des niches sociales. 271 Cheuvreux, M., & Darmaillacq, C. (2014). La syndicalisation en France : paradoxes, enjeux et perspectives. Trésor-Eco, 129, 1-12.
 
 <!-- p. 258 -->
-<!-- entete-page: 256 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 <!-- tableau id=p258-t228 pages=258 -->
 - **Titre** : VI. Référence
@@ -6053,7 +5812,6 @@ La loi de finances pour 1983 crée une réduction d’impôt égale aux dépense
 [^100]: 100 000
 
 <!-- p. 260 -->
-<!-- entete-page: 258 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Le plafond des dépenses éligibles est ensuite réhaussé à 4 000 francs par la loi de finances pour 1988273, puis à 6 000 francs par la loi du 11 février 1994 relative à l’initiative et à l’entreprise individuelle274, avant d’être converti à 915 € à compter du 1er janvier 2002.
 
@@ -6078,7 +5836,6 @@ Les OGA regroupent les centres de gestion agréés (CGA), réservés aux entrepr
 [^272]: 272 Loi n° 82-1126 du 29 décembre 1982 de finances pour 1983, art. 72. 273 Loi n° 87-1060 du 30 décembre 1987 de finances pour 1988, art. 34. 274 Loi n° 94-126 du 11 février 1994 relative à l'initiative et à l'entreprise individuelle, art. 27. 275 Loi n° 2015-1786 du 29 décembre 2015 de finances rectificative pour 2015, art. 37. 276 Loi n° 2025-127 du 14 février 2025 de finances pour 2025, art. 11.
 
 <!-- p. 261 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 259 -->
 
 L'avantage fiscal porte sur les dépenses engagées pour la tenue de la comptabilité, notamment les cotisations versées à un OGA, ainsi que les honoraires versés à un expert-comptable ou à tout autre professionnel chargé de cette mission. Les dépenses ayant bénéficié de cette réduction d'impôt sur le revenu ne sont plus déductibles du bénéfice imposable, mais la fraction des dépenses qui n'est pas prise en compte dans le calcul de l’avantage fiscal demeure déductible.
 
@@ -6111,7 +5868,6 @@ Le montant de la réduction d'impôt est fixé aux deux tiers des dépenses de c
 <!-- /tableau -->
 
 <!-- p. 262 -->
-<!-- entete-page: 260 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Évolution de la répartition du coût total de l'avantage fiscal entre 2017 et 2024
 
@@ -6148,7 +5904,6 @@ En 2010, le Conseil des prélèvements obligatoires277 remarquait que cette réd
 [^277]: 277 CPO (2010). Entreprises et « niches » fiscales et sociales : des dispositifs dérogatoires nombreux.
 
 <!-- p. 263 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 261 -->
 
 D’après le rapport du comité d’évaluation des dépenses fiscales et des niches sociales278 publié en 2011, cette réduction d’impôt était toutefois efficiente (cotation 3).
 
@@ -6163,7 +5918,6 @@ Cette suppression, effective en 2026, a été actée par la loi de finances pour
 [^278]: 278 IGF (2011). Rapport du Comité d'évaluation des dépenses fiscales et des niches sociales. 279 Cour des comptes (2024). Les organismes de gestion agréés, 40 ans après. 280 IGF (2024). Revue de dépenses : les aides aux entreprises. Rapport n° 2023-M-105-03. 281 Loi n° 2025-127 du 14 février 2025 de finances pour 2025, article 11
 
 <!-- p. 264 -->
-<!-- entete-page: 262 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 <!-- tableau id=p264-t162 pages=264 -->
 |  | Impôt |  | Numéro de la |  | Variable | Référence juridique |
@@ -6225,7 +5979,6 @@ L’avantage fiscal au titre des souscriptions au capital de PME est créé par 
 [^10]: 10 000
 
 <!-- p. 266 -->
-<!-- entete-page: 264 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 La loi de finances rectificative pour 2008284 rehausse le plafond de la réduction d’impôt sur le revenu, désormais libellé en euros et fixé à 50 000 € pour un célibataire et 100 000 € pour un couple. Le taux applicable fait ensuite l’objet de plusieurs modifications successives, d’abord à la baisse puis à la hausse : en 2011285, dans le cadre des réductions homothétiques (« rabot ») concernant certains avantages à l'impôt sur le revenu, son taux passe de 25 % à 22 % ; en 2012286, une seconde réduction fixe ce dernier à 18 %. La loi de finances pour 2018 rétablit ensuite le taux antérieur de 25 %, en contrepartie de la suppression de l’ISF et de la disparition de la réduction d’impôt associée287. D’abord conçu comme provisoire, ce renforcement du dispositif est ensuite prorogé à plusieurs reprises jusqu’en 2023288. La loi de finances pour 2024289 abaisse de nouveau le taux de réduction à 18 %.
 
@@ -6234,7 +5987,6 @@ La réduction d’impôt applicable aux souscriptions à destination des « entr
 282 Loi n° 94-126 du 11 février 1994 relative à l'initiative et à l'entreprise individuelle, art. 26. 283 Rapport de M. Jean-Jacques Robert au nom de la commission des Affaires économiques et du Plan sur le projet de loi relatif à l’initiative et à l’entreprise individuelle du 19 janvier 1994 et rapport de M. Jacques Barthélémy, Conseil économique et social, du 25 mars 1993. 284 Loi n° 2008-1443 du 30 décembre 2008 de finances rectificative pour 2008, art. 86. 285 Loi n° 2010-1657 du 29 décembre 2010 de finances pour 2011, art 105. 286 Loi n° 2011-1977 du 28 décembre 2011 de finances pour 2012, art 83. 287 La loi du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat (dite « loi TEPA ») a instauré une réduction d’impôt similaire au titre de l’impôt sur la fortune (ISF), égale à 50 % des versements effectués dans la limite de 45 000 € pour les investissements directs et de 18 000 € pour les investissements indirects (via un fonds d’investissement par exemple). 288 Contrairement à d’autres dispositifs liés comme l’IR-FCPI/FIP et l’IR-ESUS, la majoration du taux d’IR-PME direct ne doit pas être approuvé par la Commission européenne en application des règles relatives aux aides d’État. 289 Loi n° 2023-1322 du 29 décembre 2023 de finances pour 2024, art. 48.
 
 <!-- p. 267 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 265 -->
 
 pour 2020290 avec un taux de 25 % et une assiette limitée à 50 000 € pour un célibataire et 100 000 € pour un couple.
 
@@ -6259,7 +6011,6 @@ La réduction d’impôt appliquée correspond à 18 % des versements à destina
 [^290]: 290 Loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020, art. 157. 291 Code de l’urbanisme, art. L. 329-1.
 
 <!-- p. 268 -->
-<!-- entete-page: 266 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 La réduction d’impôt n’est pas définitive et une reprise peut être opérée si la société bénéficiaire rembourse l’apport au souscripteur ou si le souscripteur ne respecte pas son engagement de conservation des titres.
 
@@ -6287,7 +6038,6 @@ La réduction d’impôt n’est pas définitive et une reprise peut être opér
 <!-- /tableau -->
 
 <!-- p. 269 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 267 -->
 
 ###### Évolution de la répartition du coût total de l'avantage fiscal entre 2017 et 2024
 
@@ -6320,7 +6070,6 @@ Si les dispositifs incitatifs comparables instaurés à l’étranger favorisent
 - Aux États-Unis, les crédits d’impôt destinés aux investisseurs individuels (dits « angel investor tax credits ») ont engendré une hausse des investissements éligibles, sans pour autant que les entreprises bénéficiaires des souscriptions connaissent une amélioration significative de leurs performances. Des éventuels effets d’aubaine et la faible sensibilité des investisseurs les plus expérimentés à ce type d’avantages fiscaux permettent d’expliquer ce phénomène292.
 
 <!-- p. 270 -->
-<!-- entete-page: 268 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 - Au Royaume-Uni, le Seed Enterprise Investment Scheme (SEIS) a encouragé les investissements privés dans les jeunes PME et a amélioré les performances de ces dernières, malgré un faible taux d’utilisation. Le programme est rigoureusement ciblé, se concentre uniquement sur les nouveaux investisseurs externes, et est complété par des réductions d’impôt sur les plus-values293.
 
@@ -6333,7 +6082,6 @@ En 2009, le Conseil d’analyse économique295 mettait en avant l’empilement d
 [^292]: 292 Denes, M., Howell, S. T., Mezzanotti, F., Wang, X., & Xu, T. (2023). Investor tax credits and entrepreneurship: Evidence from us states. The Journal of Finance, 78(5), 2621-2671. 293 González-Uribe, J., & Paravisini, D. (2019). How sensitive is young firm investment to the cost of outside equity? Evidence from a UK tax relief. London School of Economics working paper. 294 HM Revenue & Customs (2023). Venture Capital Scheme (EIS, VCT, SEIS) Evaluation – Executive Summary (Research Report No. 737). UK Government. 295 CAE (2009). Le financement des PME. Rapport du Conseil d’analyse économique, 83.
 
 <!-- p. 271 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 269 -->
 
 En 2010, le Conseil des prélèvements obligatoires296 soulignait l’absence d’évaluation de l’impact économique du dispositif IR-PME, avançant qu’il était difficile de discerner si les investissements réalisés correspondaient à des besoins réels des PME ou à un effet d’aubaine pour les investisseurs. Il ajoutait que le dispositif souffrait d’un déficit de ciblage (notamment en direction des entreprises à haut risque ou en phase d’amorçage).
 
@@ -6348,7 +6096,6 @@ En octobre 2023, l’Inspection générale des finances300 constatait que le dis
 [^296]: 296 CPO (2010). Entreprises et niches fiscales et sociales. 297 IGF (2011). Rapport du Comité d'évaluation des dépenses fiscales et des niches sociales. 298 Cour des comptes (2015). La dépense fiscale ISF-PME. Référé n° S 2015-1433. 299 Midy, P. (2023). Soutenir l'investissement dans les start-ups, PME innovantes et PME de croissance. Mission auprès du gouvernement. 300 IGF (2023). Évaluation des réductions d’impôt sur le revenu Madelin pour l’investissement des particuliers dans les PME. Rapport n° 2023-M-067-04.
 
 <!-- p. 272 -->
-<!-- entete-page: 270 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 <!-- tableau id=p272-t301 pages=272 -->
 - **Titre** : VI. Référence
@@ -6413,7 +6160,6 @@ L’avantage fiscal au titre du versement d’une prestation compensatoire en ca
 [^5]: 5 000
 
 <!-- p. 274 -->
-<!-- entete-page: 272 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 La loi de finances rectificative pour 2001302 formule explicitement que le dispositif ne s’applique pas lorsque la prestation compensatoire est versée pour partie sous forme de rente. Mise à part la conversion du plafond à 30 500 € à compter de 2002, la réduction d’impôt n’a pas été revue depuis.
 
@@ -6436,7 +6182,6 @@ Le versement sous forme de capital consiste, pour l'époux débiteur, à s'acqui
 [^301]: 301 Loi n° 2000-596 du 30 juin 2000 relative à la prestation compensatoire en matière de divorce, art. 18. 302 Loi n° 2001-1276 du 28 décembre 2001 de finances rectificative pour 2001, art. 2. 303 Loi n° 2004-439 du 26 mai 2004 relative au divorce, art. 26.
 
 <!-- p. 275 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 273 -->
 
 La réduction d’impôt est calculée sur le montant des sommes effectivement versées par le contribuable, l’administration se réservant le droit d’en demander la justification au moyen des décisions de justice, conventions de divorce ou justificatifs de paiement.
 
@@ -6470,7 +6215,6 @@ Son montant est égal à 25 % des versements effectués en capital, retenus dans
 <!-- /tableau -->
 
 <!-- p. 276 -->
-<!-- entete-page: 274 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Évolution de la répartition du coût total de l'avantage fiscal entre 2017 et 2024
 
@@ -6505,7 +6249,6 @@ La réduction d'impôt au titre du versement d'une prestation compensatoire n’
 [^304]: 304 IGF (2011). Rapport du Comité d'évaluation des dépenses fiscales et des niches sociales.
 
 <!-- p. 277 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 275 -->
 
 Sans faire expressément référence à la réduction d'impôt, le Ministère de la Justice305 relevait, dès 2004, que la loi du 30 juin 2000 avait profondément transformé les modalités de versement des prestations compensatoires. Les prestations servies sous forme de rente ne représentaient plus que 16 % des cas, tandis que le versement en capital était devenu largement majoritaire. Parmi les prestations versées en capital, près de 70 % faisaient l’objet d’un versement immédiat de l’intégralité de la somme, favorisant un règlement rapide et définitif des conséquences patrimoniales du divorce. Les rentes viagères demeuraient principalement réservées aux couples les plus âgés et aux mariages de longue durée. Enfin, lorsque la prestation compensatoire prenait la forme d’un capital, celui-ci consistait le plus souvent en une somme d’argent, l’attribution d’un bien meuble ou immeuble restant une modalité plus exceptionnelle.
 
@@ -6537,7 +6280,6 @@ En 2016, le Ministère de la Justice306 confirmait que la prestation compensatoi
 <!-- /tableau -->
 
 <!-- p. 279 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 277 -->
 
 ###### Évolution du nombre de bénéficiaires et du coût total de l'avantage fiscal
 
@@ -6580,7 +6322,6 @@ La loi du 1er août 2003 pour l’initiative économique308 crée la réduction 
 [^307]: 307 Loi n° 96-1181 du 30 décembre 1996 de finances pour 1997, art 102. 308 Loi n° 2003-721 du 1 août 2003 pour l'initiative économique, art. 27.
 
 <!-- p. 280 -->
-<!-- entete-page: 278 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 En 2011309, dans le cadre des réductions homothétiques (« rabot ») concernant certains avantages à l'impôt sur le revenu, le taux est ramené à 22 %. En 2012310, leur taux est fixé à 18 %.
 
@@ -6597,7 +6338,6 @@ Les dispositifs sont également largement recentrés : la loi de finances pour 2
 [^309]: 309 Décret n° 2011-520 du 13 mai 2011 pris pour l'application de l'article 105 de la loi n° 2010-1657 du 29 décembre 2010 de finances pour 2011, art. 1. 310 Décret n° 2012-547 du 23 avril 2012 pris pour l'application de l'article 83 de la loi n° 2011-1977 du 28 décembre 2011 de finances pour 2012, art. 1. 311 Loi n° 2013-1279 du 29 décembre 2013 de finances rectificative pour 2013, art. 18. 312 Loi n° 2017-1837 du 30 décembre 2017 de finances pour 2018, art 74. 313 Contrairement au dispositif IR-PME direct, la majoration du taux d’IR-FCPI doit être approuvée par la Commission européenne en application des articles 107 et 108 du TFUE. 314 Loi n° 2023-1322 du 29 décembre 2023 de finances pour 2024, art. 48. 315 Loi n° 2025-127 du 14 février 2025 de finances pour 2025, art. 12. 316 Loi n° 2025-127 du 14 février 2025 de finances pour 2025, art. 12.
 
 <!-- p. 281 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 279 -->
 
 <!-- tableau id=p281-t268 pages=281 -->
 - **Titre** : III. Description technique
@@ -6620,7 +6360,6 @@ Certaines conditions légales doivent en outre être remplies par la société g
 [^317]: 317 Loi n° 2026-103 du 19 février 2026 de finances pour 2026, art. 22. 318 Code monétaire et financier, art. L. 214-30.
 
 <!-- p. 282 -->
-<!-- entete-page: 280 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 - Le portefeuille d’un FIP319 doit contenir, de façon constante tout au long de son exercice, un quota d’au moins 70 % de titres issus de PME exerçant leurs activités dans une zone limitée à au plus quatre régions limitrophes. Au sein des régions investies par le fonds, la concentration est également limitée (le total des actifs investis dans une seule région ne peut excéder 50 % du total du portefeuille).
 
@@ -6641,7 +6380,6 @@ La réduction d’impôt n’est pas définitive et une reprise peut être opér
 [^319]: 319 Code monétaire et financier, art. L. 214-31.
 
 <!-- p. 283 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 281 -->
 
 <!-- tableau id=p283-t174 pages=283 -->
 |  |  | de l'avantage fiscal | fiscal en % du RFR |
@@ -6692,7 +6430,6 @@ C01-C40
 ###### V. Évaluations et rapports
 
 <!-- p. 284 -->
-<!-- entete-page: 282 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### i. Évaluations académiques
 
@@ -6709,7 +6446,6 @@ La littérature académique consacrée aux incitations fiscales à l'investissem
 [^320]: 320 Denes, M. et al. (2020). Investor Tax Credits and Entrepreneurship: Evidence from U.S. States. National Bureau of Economic Research. 321 Acemoglu, D. et al. (2018). Innovation, Reallocation, and Growth. American Economic Review, 108-11. 322 Cumming, D. J., & MacIntosh, J. G. (2006). Crowding out private equity: Canadian evidence. Journal of Business venturing, 21(5), 569-609. 323 Brander, J. A., Egan, E., & Hellmann, T. F. (2010). Government sponsored versus private venture capital: Canadian evidence. Dans International differences in entrepreneurship (pp. 275-320). University of Chicago Press.
 
 <!-- p. 285 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 283 -->
 
 ###### ii. Rapports du Conseil d’État, de la Cour des comptes, du CPO, d’inspections et d’administrations
 
@@ -6724,7 +6460,6 @@ Selon un référé de la Cour des comptes328 en 2016, les performances des FCPI 
 [^324]: 324 Cumming, D. J. (2003). The structure, governance and performance of UK venture capital trusts. Journal of Corporate Law Studies, 3(2), 401-427. 325 IGF (2010). Comité d’évaluation des dépenses fiscales et des niches sociales. Rapport n° 2010-M-042-03 d’évaluation des dispositifs fiscaux en faveur du capital-investissement dans les PME. 326 CPO (2010). Entreprises et niches fiscales et sociales. 327 IGF (2011). Rapport du Comité d'évaluation des dépenses fiscales et des niches sociales. 328 Cour des comptes (2015). La dépense fiscale ISF-PME. Référé n° S 2015-1433.
 
 <!-- p. 286 -->
-<!-- entete-page: 284 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Dans une note publiée en 2016, le Conseil d’analyse économique329 pointait le coût élevé pour les finances publiques de ce dispositif. Il appelait à évaluer plus rigoureusement l’ensemble des politiques publiques, de nature fiscale ou industrielle, relatives au capital-risque  (y compris Bpifrance et les programmes d’investissements d’avenir), afin d’améliorer l’allocation des dépenses publiques consenties dans ce cadre.
 
@@ -6796,7 +6531,6 @@ Le dispositif « Censi-Bouvard » est instauré par la deuxième loi de finances
 [^10]: 10 000
 
 <!-- p. 288 -->
-<!-- entete-page: 286 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 L’avantage fiscal est ensuite modifié à deux reprises : en 2011333, dans le cadre des réductions homothétiques (« rabot ») concernant certains avantages à l'impôt sur le revenu, son taux est abaissé de 25 % à 18 % ; pour les acquisitions réalisées à partir de 2012334, ce taux est fixé à 11 % (sauf si le contribuable a pris engagement de réaliser l’investissement immobilier à une date antérieure, sous la forme d’une réservation par exemple).
 
@@ -6811,7 +6545,6 @@ Depuis le 1er janvier 2023, le dispositif « Censi-Bouvard » n'est plus ouvert 
 [^332]: 332 Loi n° 2009-431 du 20 avril 2009 de finances rectificative pour 2009, art. 15. 333 Décret n° 2011-520 du 13 mai 2011 pris pour l'application de l'article 105 de la loi n° 2010-1657 du 29 décembre 2010 de finances pour 2011, art. 1. 334 Décret n° 2012-547 du 23 avril 2012 pris pour l'application de l'article 83 de la loi n° 2011-1977 du 28 décembre 2011 de finances pour 2012, art. 1. 335 Loi n° 2016-1917 du 29 décembre 2016 de finances pour 2017, art. 69. 336 Loi n° 2012-1509 du 29 décembre 2012 de finances pour 2013, art. 80. 337 Loi n° 2016-1917 du 29 décembre 2016 de finances pour 2017, art. 69. 338 Loi n° 2017-1837 du 30 décembre 2017 de finances pour 2018, art. 78. 339 Loi n° 2018-1317 du 28 décembre 2018 de finances pour 2019, art. 187. 340 Loi n° 2021-1900 du 30 décembre 2021 de finances pour 2022, art. 74.
 
 <!-- p. 289 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 287 -->
 
 <!-- tableau id=p289-t171 pages=289 -->
 | Assiette du dispositif | Niveau de dépenses |
@@ -6830,7 +6563,6 @@ La réduction d’impôt est égale à 11 % du prix de revient du logement dans 
 [^341]: 341 Code de l’action sociale et des familles, art. L. 312-1, I-6°. 342 Code de l’action sociale et des familles, art. L. 312-1, I-7°. 343 Code de la santé publique, art. L. 6143-5. 344 Code de l’action sociale et des familles, art. L. 444-1 à L. 444-9.
 
 <!-- p. 290 -->
-<!-- entete-page: 288 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Cet avantage fiscal n’est pas définitif et une reprise peut être opérée si le contribuable ne respecte pas ses engagements de location du logement.
 
@@ -6858,7 +6590,6 @@ Cet avantage fiscal n’est pas définitif et une reprise peut être opérée si
 <!-- /tableau -->
 
 <!-- p. 291 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 289 -->
 
 ###### Figure 3. Évolution de la répartition du coût total de l'avantage fiscal entre 2017 et 2024
 
@@ -6899,7 +6630,6 @@ En 2022, une évaluation conjointe de l'Inspection générale des finances et du
 [^345]: 345 IGF (2011). Rapport du Comité d'évaluation des dépenses fiscales et des niches sociales. 346 IGF & CGEDD (2022). Évaluation de la réduction d'impôt Censi-Bouvard. Rapport n° 014180-01.
 
 <!-- p. 292 -->
-<!-- entete-page: 290 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 <!-- tableau id=p292-t325 pages=292 -->
 - **Titre** : VI. Référence
@@ -6927,7 +6657,6 @@ En 2022, une évaluation conjointe de l'Inspection générale des finances et du
 <!-- /tableau -->
 
 <!-- p. 294 -->
-<!-- entete-page: 292 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Figure 4. Évolution du nombre de bénéficiaires et du coût total de l'avantage fiscal
 
@@ -6970,7 +6699,6 @@ La loi de finances pour 2025348 complète la réduction d’impôt au titre des 
 [^347]: 347 Loi n° 2023-1322 du 29 décembre 2023 de finances pour 2024, art 48. 348 Loi n° 2025-127 du 14 février 2025 de finances pour 2025, art. 12.
 
 <!-- p. 295 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 293 -->
 
 <!-- tableau id=p295-t171 pages=295 -->
 | Assiette du dispositif | Niveau de dépenses |
@@ -7051,7 +6779,6 @@ C01-C40
 Le CPO n’a pas identifié d’évaluation académique de ces réductions d’impôt.
 
 <!-- p. 297 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 295 -->
 
 Les dispositifs fiscaux mis en place à l’étranger pour encourager le financement en fonds propres des startups innovantes ont quant à eux fait l’objet de plusieurs études. Ces travaux mettent en évidence des effets hétérogènes sur la performance des entreprises bénéficiaires, et analysent les facteurs qui déterminent la sensibilité des investisseurs à ces incitations :
 
@@ -7066,7 +6793,6 @@ Les dispositifs fiscaux mis en place à l’étranger pour encourager le finance
 [^350]: 350 Güçeri, I, X Hou and J Xing (2024). Investor tax breaks and financing for start-ups: evidence from China, CEPR Discussion Paper No. 19199. 351 Solodoha, E., Rosenzweig, S. & Harel, S. (2023). Incentivizing angels to invest in start-ups: Evidence from a natural experiment. Research Policy, 52(1), 104634.
 
 <!-- p. 298 -->
-<!-- entete-page: 296 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### ii. Rapports du Conseil d’État, de la Cour des comptes, du CPO, d’inspections et d’administrations
 
@@ -7134,7 +6860,6 @@ Les SOFICA sont créées par la loi du 11 juillet 1985 portant diverses disposit
 [^2]: 2 000
 
 <!-- p. 300 -->
-<!-- entete-page: 298 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 La loi de finances rectificative du 30 décembre 2006353 transforme la déduction de revenu imposable en réduction d’impôt, élargissant ainsi le dispositif en augmentant le nombre de contribuables susceptibles d’en bénéficier. Le taux est initialement fixé à 40 %, avec une majoration possible à 60 %.
 
@@ -7157,7 +6882,6 @@ Afin de soutenir l’investissement dans les SOFICA dont les engagements sont le
 [^352]: 352 Loi n° 85-695 du 11 juillet 1985 portant diverses dispositions d'ordre économique et financier, art. 40. 353 Loi n° 2006-1771 du 30 décembre 2006 de finances rectificative pour 2006, art. 102. 354 Décret n° 2011-520 du 13 mai 2011 pris pour l'application de la loi de finances pour 2011. 355 Décret n° 2012-547 du 23 avril 2012 pris pour l'application de la loi de finances pour 2012. 356 Loi n° 2016-1917 du 29 décembre 2016 de finances pour 2017, art. 8.
 
 <!-- p. 301 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 299 -->
 
 Sont éligibles à la mesure les personnes physiques (particuliers ou entreprises individuelles) réalisant une souscription en numéraire au capital d’une SOFICA et s’engeant à conserver les titres reçus à cette occasion pendant au moins cinq ans. Cette souscription peut être effectuée lors de la constitution initiale du capital social ou lors d’une augmentation de capital.
 
@@ -7176,7 +6900,6 @@ La réduction d’impôt peut faire l’objet d’une reprise si la SOFICA bén�
 ###### IV. Principales caractéristiques des bénéficiaires
 
 <!-- p. 302 -->
-<!-- entete-page: 300 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 <!-- tableau id=p302-t164 pages=302 -->
 | Répartition géographique des bénéficiaires de l'avantage fiscal en 2024 | Proportion de bénéficiaires | Montant moyen de l'avantage fiscal | Répartition géographique des bénéficiaires de l'avantage fiscal en 2024 › Montant de l'avantage fis-cal en % du RFR |
@@ -7198,7 +6921,6 @@ La réduction d’impôt peut faire l’objet d’une reprise si la SOFICA bén�
 <!-- /tableau -->
 
 <!-- p. 303 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 301 -->
 
 ###### Évolution de la répartition du coût total de l'avantage fiscal entre 2017 et 2024
 
@@ -7235,7 +6957,6 @@ Le CPO n’a pas identifié d’évaluation académique de cette réduction d’
 [^357]: 357 Button, P. (2019). Do tax incentives affect business location and economic development? Evidence from state film incentives. Regional science and urban economics, 77, 315-339.
 
 <!-- p. 304 -->
-<!-- entete-page: 302 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 - En Belgique, le « Tax Shelter » est un dispositif incitatif destiné aux entreprises investissant dans la production cinématographique qui a stimulé l’activité du secteur. Toutefois, l’attractivité de la mesure repose principalement sur l’avantage fiscal, ce qui réduit le risque porté par l’investisseur et entraîne une déconnexion partielle entre financement et qualité économique ou artistique des projets. Par ailleurs, un effet d’aubaine peut apparaître359.
 
@@ -7248,7 +6969,6 @@ D’après le rapport du comité d’évaluation des dépenses fiscales et des n
 [^358]: 358 Palmer, L. (2022). Between the Movie and the Money: Packaging the 1970s Motion Picture Tax Shelter. Media Industries. 9(2). 359 Tesolin, G. A., & Zylberberg, M. (2009). Le cinéma belge, un investissement refuge ? Panorama du marché du Tax Shelter. Regards économiques, (74), 1–12. 360 Chevallier, P. (2008). Les SOFICA. Rapport remis au Centre national du cinéma et de l’image animée. 361 IGF (2011). Rapport du Comité d'évaluation des dépenses fiscales et des niches sociales.
 
 <!-- p. 305 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 303 -->
 
 La Cour des comptes362 rappelait en 2014 que le soutien financier permis par les SOFICA s’avérait « crucial » pour les producteurs car il se concentrait sur les genres les plus susceptibles d’être sous-financés (dont l’animation par exemple) et facilitait la gestion de la trésorerie en intervenant très tôt dans le processus de création. Toutefois, ce rapport notait que les investissements permis par les SOFICA restaient relativement faibles, représentant entre 35 et 66 M€ par an. Cela s’expliquait notamment par la concurrence faite au dispositif par les réductions d’impôts de droit commun IR-PME et ISF-PME, qui peuvent apparaître plus avantageuses aux investisseurs en raison d’un plafonnement supérieur. La Cour des comptes recommandait d’exclure les sociétés de production cinématographique et audiovisuelle des dispositifs de type IR-PME, pour permettre un meilleur suivi et un niveau de ciblage adéquat.
 
@@ -7259,7 +6979,6 @@ Selon l’Inspection générale des finances364 (2024), la faible rentabilité d
 [^362]: 362 Cour des comptes (2014). Les soutiens à la production cinématographique et audiovisuelle : des changements nécessaires. Rapport public thématique. 363 Boutonnat, D., Hurard, F., & Ruat, L. (2018). Rapport sur le financement privé de la production et de la distribution cinématographiques et audiovisuelles. Ministère de la Culture. 364 IGF (2024). Revue des dépenses relative aux aides au cinéma.
 
 <!-- p. 306 -->
-<!-- entete-page: 304 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 SOFICA était par ailleurs en augmentation constante sur la période 2015-2023, mais la fixation de l’enveloppe annuelle par le ministre chargé du budget permettait un pilotage satisfaisant.
 
@@ -7325,7 +7044,6 @@ Le crédit d’impôt au titre des dépenses engagées par les exploitants agric
 [^10]: 10 000
 
 <!-- p. 308 -->
-<!-- entete-page: 306 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 5 janvier 2006 d’orientation agricole365. Son taux est initialement fixé à 50 % des dépenses effectivement supportées par les exploitants agricoles, dans la limite de quatorze jours de remplacement par an.
 
@@ -7340,7 +7058,6 @@ De nouveau prorogé jusqu’au 31 décembre 2027 par la loi de finances pour 202
 [^365]: 365 Loi n° 2006-11 du 5 janvier 2006 d'orientation agricole, art. 25. 366 Loi n° 2009-1673 du 30 décembre 2009 de finances pour 2010, art. 92. 367 Loi n° 2010-1657 du 29 décembre 2010 de finances pour 2011, art. 130. 368 Loi n° 2012-1509 du 29 décembre 2012 de finances pour 2013, art. 78. 369 Loi n° 2016-1917 du 29 décembre 2016 de finances pour 2017, art. 77. 370 Loi n° 2018-1317 du 28 décembre 2018 de finances pour 2019, art. 127. 371 Loi n° 2021-1900 du 30 décembre 2021 de finances pour 2022, art. 77. 372 Loi n° 2023-1322 du 29 décembre 2023 de finances pour 2024, art. 50. 373 Loi n° 2025-127 du 14 février 2025 de finances pour 2025, art. 55. 374 Loi n° 2026-103 du 19 février 2026 de finances pour 2026, art. 34.
 
 <!-- p. 309 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 307 -->
 
 <!-- tableau id=p309-t165 pages=309 -->
 | III. Description technique | III. Description technique |
@@ -7360,7 +7077,6 @@ Le crédit d’impôt est égal à 60 % des dépenses engagées, avec une majora
 [^375]: 375 Code du travail, art. L. 3231-12.
 
 <!-- p. 310 -->
-<!-- entete-page: 308 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### IV. Principales caractéristiques des foyers fiscaux bénéficiaires
 
@@ -7386,7 +7102,6 @@ Le crédit d’impôt est égal à 60 % des dépenses engagées, avec une majora
 <!-- /tableau -->
 
 <!-- p. 311 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 309 -->
 
 ###### Évolution de la répartition du coût total de l'avantage fiscal entre 2017 et 2024
 
@@ -7425,7 +7140,6 @@ Selon un rapport du Conseil général de l’alimentation, de l’agriculture et
 [^376]: 376 CGAAER (2010). Évaluation et devenir du crédit d’impôt au titre des dépenses de remplacement pour congé des exploitants agricoles.
 
 <!-- p. 312 -->
-<!-- entete-page: 310 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 D’après le rapport du comité d’évaluation des dépenses fiscales et des niches sociales377 publié en 2011, ce crédit d’impôt était peu efficace (cotation 1).
 
@@ -7492,7 +7206,6 @@ Nombre de bénéficiaires
 [^20]: 20 000
 
 <!-- p. 314 -->
-<!-- entete-page: 312 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Le crédit d’impôt destiné à l’acquisition et à la pose de systèmes de charge pour véhicule électrique est créé par la loi de finances pour 2021379. Son montant est alors de 75 % des dépenses effectuées dans la limite de 300 € par système de charge. La loi de finances pour 2024380 renforce le dispositif en rehaussant le montant maximum du crédit d’impôt à 500 € par système de charge. Toutefois, le champ d’application est restreint, car seuls les systèmes dits « pilotables » ouvrent désormais droit au crédit d’impôt. La loi de finances pour 2025381 abroge cet avantage. En conséquence, les dépenses effectuées à partir du 1er janvier 2026 n’ouvrent plus droit à ce crédit d’impôt.
 
@@ -7511,7 +7224,6 @@ Le crédit d’impôt destiné à l’acquisition et à la pose de systèmes de 
 [^379]: 379 Loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021, art 53. 380 Loi n° 2023-1322 du 29 décembre 2023 de finances pour 2024, art. 18. 381 Loi n° 2025-127 du 14 février 2025 de finances pour 2025, art. 11.
 
 <!-- p. 315 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 313 -->
 
 ###### IV. Principales caractéristiques des foyers fiscaux bénéficiaires
 
@@ -7544,7 +7256,6 @@ Le crédit d’impôt destiné à l’acquisition et à la pose de systèmes de 
 ###### Évolution de la répartition du coût total de l'avantage fiscal entre 2021 et 2024
 
 <!-- p. 316 -->
-<!-- entete-page: 314 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 8% 7%
 
@@ -7583,7 +7294,6 @@ La littérature existante s’est principalement concentrée sur les subventions
 [^382]: 382 Robinet, A., & Gérardin, M. (2022). Voiture électrique : à quel coût ? La note d'analyse de France Stratégie, 115(10), 1-16.
 
 <!-- p. 317 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 315 -->
 
 - Une revue de plusieurs avantages fiscaux américains en faveur de l’énergie propre conclut que ces derniers sont souvent régressifs. Les effets distributifs du Alternative Fuel Vehicle Refueling Property Credit (AFVRPC), qui porte spécifiquement sur les bornes de recharge, ne sont cependant pas étudiés en détail384.
 
@@ -7598,7 +7308,6 @@ La Cour des comptes (2026)387 regrettait que la plupart des dispositifs de souti
 [^383]: 383 Frontiers Economics (2022). An evaluation of the Plug-in Vehicle Grant, Electric Vehicle Homecharge Scheme, and Workplace Charging Scheme. Étude menée pour le compte du Department for Transport (DfT). 384 Borenstein, S., & Davis, L. W. (2025). The distributional effects of US tax credits for heat pumps, solar panels, and electric vehicles. National Tax Journal, 78(1), 263-288. 385 ADEME (2022). Voitures électriques et bornes de recharge. Les avis de l’ADEME. 386 Chassang, S. (2025). Véhicule électrique : ne pas rater l’occasion. Notes du conseil d’analyse économique, n° 85, 1-12. 387 Cour des comptes (2026). Le soutien de l'État à la filière automobile.
 
 <!-- p. 318 -->
-<!-- entete-page: 316 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 <!-- tableau id=p318-t240 pages=318 -->
 - **Titre** : VI. Référence
@@ -7664,7 +7373,6 @@ La loi du 4 août 1962 dite « loi Malraux », qui définit des secteurs sauvega
 [^1]: 1 000
 
 <!-- p. 320 -->
-<!-- entete-page: 318 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 La loi de finances pour 1977389 durcit la règle d’imputation des déficits fonciers dans le calcul de l’impôt sur le revenu, tout en conservant une exception pour les travaux de restauration dans les secteurs sauvegardés, ce qui instaure de fait un avantage fiscal.
 
@@ -7677,7 +7385,6 @@ L’avantage fiscal associé à ce dispositif est modifié à deux reprises : en
 [^388]: 388 Loi n° 62-903 du 4 août 1962 complétant la législation sur la protection du patrimoine historique et esthétique de la France et tendant à faciliter la restauration immobilière. 389 Loi n° 76-1232 du 29 décembre 1976 de finances pour 1977, art. 3. 390 Loi n° 2008-1425 du 27 décembre 2008 de finances pour 2009, art. 84. 391 Loi n° 2009-323 du 25 mars 2009 de mobilisation pour le logement et la lutte contre l'exclusion, art. 27. 392 Loi n° 2015-1785 du 29 décembre 2015 de finances pour 2016, art. 79. 393 Loi n° 2010-788 du 12 juillet 2010 portant engagement national pour l'environnement, art. 28. 394 Décret n° 2011-520 du 13 mai 2011 pris pour l'application de l'article 105 de la loi n° 2010-1657 du 29 décembre 2010 de finances pour 2011, art. 1.
 
 <!-- p. 321 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 319 -->
 
 La loi de finances pour 2013396 exclut cette réduction d’impôt du champ du plafonnement global de certains avantages fiscaux.
 
@@ -7700,7 +7407,6 @@ Sont éligibles à la mesure les personnes physiques réalisant des travaux en v
 [^395]: 395 Décret n° 2012-547 du 23 avril 2012 pris pour l'application de l'article 83 de la loi n° 2011-1977 du 28 décembre 2011 de finances pour 2012, art. 1. 396 Loi n° 2012-1509 du 29 décembre 2012 de finances pour 2013, art. 73. 397 Loi n° 2016-1918 du 29 décembre 2016 de finances rectificative pour 2016, art. 40. 398 Loi n° 2023-1322 du 29 décembre 2023 de finances pour 2024, art. 14.
 
 <!-- p. 322 -->
-<!-- entete-page: 320 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Le nouveau dispositif « Malraux » donne la priorité à l’habitation. Ainsi, lorsque les locaux sont originellement destinés à l’habitation, les travaux ne peuvent pas modifier cet usage pour ouvrir droit à la réduction d’impôt. Seuls les locaux qui ne sont pas originellement destinés à l’habitation peuvent conserver cette affectation.
 
@@ -7723,7 +7429,6 @@ Si l’immeuble rénové est situé dans un site patrimonial remarquable non cou
 <!-- /tableau -->
 
 <!-- p. 323 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 321 -->
 
 <!-- tableau id=p323-t269 pages=323 -->
 - **Titre** : Répartition par âge des bénéficiaires de l'avantage fiscal en 2024
@@ -7769,7 +7474,6 @@ C01-C40
 Le CPO n’a pas identifié d’évaluation académique de cette réduction d’impôt.
 
 <!-- p. 324 -->
-<!-- entete-page: 322 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Les dispositifs comparables à l’étranger semblent démontrer quant à eux une certaine efficacité :
 
@@ -7784,7 +7488,6 @@ Dans un rapport conjoint publié en 2023, l’Inspection générale des finances
 [^399]: 399 Listokin, D., Lahr, M.L., Heydt, C., Leith- Tetrault, J., & Klosterman, A. (2012). Annual Report on the Economic Impact of the Federal Historic Tax Credit for FY 2012. Center for Urban Policy Research at Edward J. Bloustein School of Planning and Public Policy Rutgers, The State University of New Jersey. 400 Ryberg-Webster, S., & Kinahan, K. L. (2017). Historic preservation in declining city neighbourhoods: Analysing rehabilitation tax credit investments in six US cities. Urban Studies, 54(7), 1673-1691. 401 IGF-IGEDD-IGAC (2023). « Les réductions d’impôt Malraux et Denormandie dans l’ancien ».
 
 <!-- p. 325 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 323 -->
 
 En 2025, dans un rapport particulier préparatoire au rapport du CPO sur l’imposition du patrimoine402, les rapporteurs constataient que les dépenses de restauration déclarées dans le cadre du dispositif Malraux (en euros) étaient concentrées dans le dernier dixième de RFR : 64 % des bénéficiaires appartenaient à cette tranche, tandis que seulement 6 % des bénéficiaires appartenaient à la première moitié de la distribution de RFR (dixièmes D0-D4).
 
@@ -7849,7 +7552,6 @@ Nombre de bénéficiaires
 [^5]: 5 000
 
 <!-- p. 327 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 325 -->
 
 La loi d’orientation sur la forêt de 2001403 instaure une réduction d’impôt sur le revenu pour les particuliers faisant l’acquisition de forêts, de terrains à boiser ou de parts de groupements forestiers. Cette mesure est prolongée par deux réductions d’impôt (volet « travaux » en 2006404 et volet « contrats de gestion forestière » en 2009405) et un crédit d’impôt (volet « assurance » en 2010406).
 
@@ -7860,7 +7562,6 @@ La loi de finances pour 2023408 modifie le périmètre des dépenses ouvrant dro
 [^403]: 403 Loi n° 2001-602 du 9 juillet 2001 d’orientation sur la forêt, art. 9. 404 Loi n° 2006-11 du 5 janvier 2006 d'orientation agricole, art. 64. 405 Loi n° 2008-1425 du 27 décembre 2008 de finances pour 2009, art. 112. 406 Loi n° 2010-874 du 27 juillet 2010 de modernisation de l'agriculture et de la pêche, art. 68. 407 Loi n° 2013-1279 du 29 décembre 2013 de finances rectificative pour 2013, art. 32. 408 Loi n° 2022-1726 du 30 décembre 2022 de finances pour 2023, art. 10. 409 D’après les données de la DGFiP, ce crédit d’impôt s’élevait à 9,5 M€ dans sa forme antérieure.
 
 <!-- p. 328 -->
-<!-- entete-page: 326 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 <!-- tableau id=p328-t155 pages=328 -->
 | III. Description technique | III. Description technique |
@@ -7881,7 +7582,6 @@ De la même manière, les travaux peuvent être entrepris soit directement par l
 Le montant du crédit d’impôt appliqué est de 25 % des versements effectués et restant à la charge du contribuable (nets des aides publiques), dans la limite de 6 250 € pour une personne célibataire et 12 500 € pour un couple. La fraction résiduelle excédant ces plafonds est reportable au titre des quatre années suivantes dans les mêmes limites, voire au titre des huit années suivantes en cas de sinistre forestier. Le taux est majoré à 76 % pour les cotisations d’assurances. Si les sommes versées sont retenues dans les mêmes limites, elles ne doivent pas excéder 15 € par hectare assuré.
 
 <!-- p. 329 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 327 -->
 
 Le crédit d’impôt n’est pas définitif et une reprise peut être opérée si le contribuable, le groupement ou la société ne remplissent pas leurs engagements.
 
@@ -7909,7 +7609,6 @@ Le crédit d’impôt n’est pas définitif et une reprise peut être opérée 
 <!-- /tableau -->
 
 <!-- p. 330 -->
-<!-- entete-page: 328 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Évolution de la répartition du coût total de l'avantage fiscal entre 2023 et 2024
 
@@ -7948,7 +7647,6 @@ Les avantages fiscaux accordés aux propriétaires de forêts sont très hétér
 [^410]: 410 Kilgore, M.A., P.V. Ellefson, T.J. Funk, and G.E. Frey. (2017). State property tax incentives for promoting ecosystem goods and services from private forest land in the United States : A review and analysis. USDA For. Serv., Gen. Tech. Rep. SRS-228. Southern Research Station, Asheville, NC. 174 p.
 
 <!-- p. 331 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 329 -->
 
 - L’efficacité du dispositif incitatif serait conditionnée à un accompagnement adéquat des propriétaires, qui préfèrent une assistance technique aux incitations fiscales412. Une étude menée aux États-Unis et au Canada montre en outre que l’assistance technique est le meilleur moyen de faire adopter des pratiques de gestion durables aux propriétaires, devant les aides financières413.
 
@@ -7961,7 +7659,6 @@ En 2020, le Conseil général de l’alimentation, de l’agriculture et des esp
 [^411]: 411 Schram, B., Potter-Witter, K., Huff, E., & Poudel, J. (2020). Family forest owner management decisions for participants enrolled in a forest property taxation program in Michigan. Forests, 12(1), 35. 412 James, L.M., Hoffman, W.P., & Payne, M.A. (1951). Private forest landownership and management in Central Mississippi. 413 Kilgore, M.A., & Blinn, C.R. (2004). Policy tools to encourage the application of sustainable timber harvesting practices in the United States and Canada. Policy Econ. 6(2):111 127. 414 Baughman M.J (2002). Characteristics of Minnesota forest landowners and the Forest Stewardship Program. College of Natural Resources. 415 CGAAER (2020). Mesures fiscales DEFI forêt – Évaluation et propositions d’évolution.
 
 <!-- p. 332 -->
-<!-- entete-page: 330 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 et « assurance » et 33 % pour le volet « travaux ») et des plafonds, ainsi qu’une réduction des contraintes d’éligibilité.
 
@@ -8032,7 +7729,6 @@ L’avantage fiscal pour dépenses d’équipements de l’habitation principale
 [^20]: 20 000
 
 <!-- p. 334 -->
-<!-- entete-page: 332 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 La loi de finances pour 2018419 procède à un recentrage de son champ d’application afin de mieux cibler les dépenses d’adaptation du logement directement liées à la perte d’autonomie ou au handicap.
 
@@ -8057,7 +7753,6 @@ Le bénéfice du dispositif est réservé aux personnes disposant de revenus d�
 [^418]: 418 Loi n° 2004-1484 du 30 décembre 2004 de finances pour 2005, art. 91. 419 Loi n° 2017-1837 du 30 décembre 2017 de finances pour 2018, art. 81. 420 Loi n° 2023-1322 du 29 décembre 2023 de finances pour 2024, art. 71.
 
 <!-- p. 335 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 333 -->
 
 Le crédit d’impôt est calculé sur le montant des dépenses d’acquisition et d’installation effectivement supportées par le contribuable, c’est-à-dire nettes des aides publiques perçues pour financer les travaux.
 
@@ -8081,7 +7776,6 @@ Le montant du crédit d’impôt est égal à 25 % des dépenses, retenues dans 
 [^421]: 421 Code de l’action sociale et des familles, art. L. 232-2. 422 Code de l’action sociale et des familles, art. L. 241-5.
 
 <!-- p. 336 -->
-<!-- entete-page: 334 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 <!-- tableau id=p336-t192 pages=336 -->
 - **Titre** : Tableau 1. Répartition par âge des bénéficiaires de l'avantage fiscal en 2024
@@ -8123,7 +7817,6 @@ C01-C40
 Le CPO n’a pas identifié d’évaluation académique de ce crédit d’impôt.
 
 <!-- p. 337 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 335 -->
 
 Nombreux sont les pays qui soutiennent les ménages handicapés par des mesures fiscales423. L’adaptation des logements est toutefois rarement traitée comme un objectif spécifique, bien qu’elle favorise le maintien des personnes âgées à domicile424, et que les revenus les plus modestes ou les habitants des zones rurales en bénéficient moins que la moyenne425:
 
@@ -8134,7 +7827,6 @@ Nombreux sont les pays qui soutiennent les ménages handicapés par des mesures 
 [^423]: 423 European Parliament (2024). Taxation measures to support people with disabilities in the EU. 424 Carnemolla, P., & Bridge, C. (2020). A scoping review of home modification interventions–Mapping the evidence base. Indoor and built environment, 29(3), 299-310. 425 Cha, S. M. (2025). A systematic review of home modifications for aging in place in older adults. Healthcare (Vol. 13, No. 7, p. 752). MDPI. 426 Mackintosh, S., Bailey, C., & IFS / University of the West of England (2018). Disabled Facilities Grant and other adaptations: External review. UK Ministry of Housing, Communities and Local Government. 427 Wu, J., & Grundy, E. M. (2025). Housing adaptations and older adults’ health trajectories by level of initial health: evidence from the English Longitudinal Study of Ageing. Age and Ageing, 54(2). 428 Ministry of Housing, Communities and Local Government (2021). English Housing Survey Home Adaptations Report, 2019–20.
 
 <!-- p. 338 -->
-<!-- entete-page: 336 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Program), mais l’absence de politique nationale cohérente conduit à une couverture incomplète429.
 
@@ -8205,7 +7897,6 @@ Nombre de bénéficiaires
 [^5]: 5 000
 
 <!-- p. 340 -->
-<!-- entete-page: 338 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### II. Éléments historiques
 
@@ -8220,7 +7911,6 @@ La loi de finances rectificative pour 2013438 renforce les règles imposées aux
 [^433]: 433 Loi n° 2006-1666 du 21 décembre 2006 de finances pour 2007, art. 76. 434 Loi n° 2003-721 du 1er août 2003 pour l'initiative économique, art. 27. 435 Décret n° 2011-520 du 13 mai 2011 pris pour l'application de l'article 105 de la loi n° 2010-1657 du 29 décembre 2010 de finances pour 2011, art. 1. 436 Loi n° 2011-900 du 29 juillet 2011 de finances rectificative pour 2011, art. 43. 437 Décret n° 2012-547 du 23 avril 2012 pris pour l'application de l'article 83 de la loi n° 2011-1977 du 28 décembre 2011 de finances pour 2012, art. 1. 438 Loi n° 2013-1279 du 29 décembre 2013 de finances rectificative pour 2013, art. 18.
 
 <!-- p. 341 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 339 -->
 
 La loi du 28 février 2017 relative à l'égalité réelle outre-mer439 supprime la condition de résidence ultramarine en ouvrant les FIPOM à l'ensemble des contribuables, y compris ceux fiscalement domiciliés en métropole.
 
@@ -8245,7 +7935,6 @@ La société de gestion du fonds doit satisfaire à des conditions spécifiques 
 [^439]: 439 Loi n° 2017-256 du 28 février 2017 relative à l'égalité réelle outre-mer, art. 41. 440 Loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020, art. 137. 441 Loi n° 2025-127 du 14 février 2025 de finances pour 2025, art. 12 et art. 13.
 
 <!-- p. 342 -->
-<!-- entete-page: 340 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Sont exclues du périmètre d’éligibilité des FIP Corses et des FIPOM les entreprises de certains secteurs (notamment les activités financières ou immobilières), les entreprises exerçant une activité de production d’électricité utilisant l’énergie radiative du soleil, les entreprises possédant de façon prépondérante certains actifs (métaux précieux, œuvres d’art, objets de collection, antiquités, chevaux de course ou de concours, etc.) ainsi que les entreprises en difficulté.
 
@@ -8272,7 +7961,6 @@ La réduction d’impôt accordée n’est pas définitive, et une reprise peut 
 <!-- /tableau -->
 
 <!-- p. 343 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 341 -->
 
 ###### Évolution de la répartition du coût total de l'avantage fiscal entre 2017 et 2024
 
@@ -8301,7 +7989,6 @@ Le CPO n’a pas identifié d’évaluation académique de ces réductions d’i
 Les incitations fiscales territorialisées prennent souvent la forme d’aides directes aux entreprises, conditionnées à leur implantation ou au maintien d’activités dans des zones géographiques défavorisées442. Les mécanismes reposant sur la mobilisation de l’épargne des ménages au moyen de véhicules d’investissement territorialement contraints sont plus récents et demeurent relativement rares :
 
 <!-- p. 344 -->
-<!-- entete-page: 342 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 - Au Royaume-Uni, le Community Investment Tax Relief (CITR) visant à encourager l’investissement privé dans des intermédiaires finançant des projets dans des zones défavorisées est associé à un effet de levier positif sur les montants de prêts accordés aux PME. Néanmoins, son impact reste limité et dépend de la capacité des intermédiaires financiers (« Community Development Finance Institutions » ou CDFI) à transformer les fonds collectés en financements réellement distribués aux entreprises locales443.
 
@@ -8312,7 +7999,6 @@ Les incitations fiscales territorialisées prennent souvent la forme d’aides d
 [^442]: 442 Kimura, Y. (2025). Zone-based policies as tools for regional development. OECD Regional Development Papers, No. 170, OECD Publishing, Paris. 443 Aslan, S., Freeman, R., & Henry, N. (2018). Community Investment Tax Relief (CITR) and the responsible finance sector. Community Investment Services. 444 Freedman, M., Khanna, S., & Neumark, D. (2023). JUE insight: The impacts of opportunity zones on zone residents. Journal of Urban Economics, 133, 103407. 445 Corinth, K., Coyne, D., Feldman, N. E., & Johnson, C. (2025). The Targeting of Place-Based Policies: The New Markets Tax Credit Versus Opportunity Zones. NBER Working Paper 33414.
 
 <!-- p. 345 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 343 -->
 
 D’après le rapport du comité d’évaluation des dépenses fiscales et des niches sociales446 publié en 2011, la réduction d'impôt au titre de la souscription de parts de FIP investis dans les entreprises corses était inefficace (cotation 0).
 
@@ -8378,7 +8064,6 @@ Nombre de bénéficiaires
 [^2]: 2 000
 
 <!-- p. 347 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 345 -->
 
 ###### II. Éléments historiques
 
@@ -8401,7 +8086,6 @@ Les conditions qui font l’objet de la convention portent sur le diagnostic de 
 [^448]: 448 Loi n° 2021-1900 du 30 décembre 2021 de finances pour 2022, art. 67. 449 Loi n° 2016-1918 du 29 décembre 2016 de finances rectificative pour 2016, art. 39. 450 Loi n° 2025-127 du 14 février 2025 de finances pour 2025, art. 88. 451 Code de la construction et de l’habitation, art. L. 126-26.
 
 <!-- p. 348 -->
-<!-- entete-page: 346 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Pour bénéficier de l’avantage fiscal, le propriétaire doit fixer un loyer inférieur au prix du marché selon trois niveaux correspondant à des décotes de loyer par rapport aux références locales. La réduction d’impôt est calculée sur le montant des revenus bruts issus de la location, en fonction du niveau de loyer pratiqué et du recours ou non à l’intermédiation locative (agence immobilière sociale ou association agréée par l'État). Sont taux est de :
 
@@ -8442,7 +8126,6 @@ En parallèle de cette réduction d’impôt, le dispositif « Loc'Avantages » 
 <!-- /tableau -->
 
 <!-- p. 349 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 347 -->
 
 ###### Évolution de la répartition du coût total de l'avantage fiscal entre 2022 et 2024
 
@@ -8473,7 +8156,6 @@ Le CPO n’a pas identifié d’évaluation académique de cette réduction d’
 Bien que n’étant pas un dispositif fiscal, le Rental Accommodation Scheme (RAS) en vigueur en Irlande a permis d’accroître l’offre de logements pour les ménages à faibles revenus. Il consiste en des subventions accordées en contrepartie de la location de logements privés à loyers plafonnés via une contractualisation entre les bailleurs et la puissance publique, sans recourir à des constructions publiques directes. Toutefois, ce dispositif a accru la dépendance au secteur privé et aux dynamiques de marché452.
 
 <!-- p. 350 -->
-<!-- entete-page: 348 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### ii. Rapports du Conseil d’État, de la Cour des comptes, du CPO, d’inspections et d’administrations
 
@@ -8542,7 +8224,6 @@ Nombre de bénéficiaires
 Jusqu’en 1983, les primes afférentes à des contrats d’assurance vie et de rente-survie sont déductibles du revenu global. La loi de finances pour 1984454 transforme cette déduction en réduction d’impôt. Le taux est fixé à 25 %, avec un plafond variable selon le produit concerné : l’assiette de la réduction d’impôt est limitée à 4 000 francs pour un contrat d’assurance vie (majorée de 1 000 francs par enfant à charge), et à 7 000 francs pour un contrat de rente-survie (majorée de 1 500 francs par enfant à charge).
 
 <!-- p. 352 -->
-<!-- entete-page: 350 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 La loi de finances rectificative pour 1987455 étend le dispositif aux primes afférentes à des contrats d’épargne handicap, dans la limite de 7 000 francs (majorée de 1 500 francs par enfant à charge).
 
@@ -8565,7 +8246,6 @@ Un contrat de rente survie est une assurance permettant d’assurer à un béné
 [^454]: 454 Loi n° 83-1179 du 29 décembre 1983 de finances pour 1984, art. 3. 455 Loi n° 87-1061 du 30 décembre 1987 de finances pour 1984, art. 3. 456 Loi n° 2005-102 du 11 février 2005 pour l’égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées, art. 85.
 
 <!-- p. 353 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 351 -->
 
 Un contrat d’épargne handicap concerne le contribuable lui-même, lorsque celui-ci est atteint d’une infirmité empêchant toute activité professionnelle et n’a pas encore obtenu la liquidation de ses droits à la retraite. Ce contrat d’assurance doit être d’une durée effective au moins égale à six ans pour ouvrir droit à la réduction d’impôt.
 
@@ -8598,7 +8278,6 @@ Le montant de la réduction d’impôt est égal à 25 % des primes versées, re
 <!-- /tableau -->
 
 <!-- p. 354 -->
-<!-- entete-page: 352 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Évolution de la répartition du coût total de l'avantage fiscal entre 2017 et 2024
 
@@ -8631,7 +8310,6 @@ Les dispositifs fiscaux instaurés à l’étranger afin d’inciter les ménage
 - Au Canada, les incitations à l’épargne dans un Registered Disability Savings Plan (RDSP) ont significativement augmenté l’ouverture de comptes et la constitution d’une épargne de long terme chez les ménages concernés. Le recours au plan d’épargne restait perfectible, principalement en raison de sa complexité administrative et d’un manque d’information des bénéficiaires potentiels457. Un sondage réalisé auprès de la population cible a mis en avant l’absence de proximité avec la sphère financière, un manque d’information sur les programmes ou sur les critères d’éligibilité, les restrictions de retrait ainsi qu’un manque de confiance plus général dans le système458.
 
 <!-- p. 355 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 353 -->
 
 - Aux États-Unis, les comptes Achieving a Better Life Experience (dits « ABLE accounts ») sont relativement peu mobilisés par les ménages dont l’un des membres est handicapé. Ce faible taux d’adhésion s’explique par la présence de frais annuels, qui ont un effet négatif sur la probabilité d’épargner sur ce type de produit, ainsi que par une connaissance limitée du dispositif parmi les adultes à revenus faibles ou modérés résidant dans des zones défavorisées. Il semble à l’inverse que les exigences de dépôt minimum aient un effet positif sur le niveau d’épargne des ménages concernés459.
 
@@ -8646,7 +8324,6 @@ Le CPO n’a pas identifié d’autre rapport portant sur cette réduction d’i
 [^457]: 457 Employment and Social Development Canada (2025). Evaluation of the Canada Disability Savings Program (CDSP): Final evaluation report. Ottawa: Government of Canada. 458 Moss, J. K. E. (2012). Registered Disability Savings Plan: making the shift from welfare to wealth. 459 Roll, S., Ferris, D., Bufe, S., & Kondratjeva, O. (2024). Designing savings accounts to promote asset building for individuals with disabilities: Experimental evidence on ABLE accounts. Journal of Disability Policy Studies, 36(3), 165–175. 460 IGF (2011). Rapport du Comité d'évaluation des dépenses fiscales et des niches sociales.
 
 <!-- p. 356 -->
-<!-- entete-page: 354 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 <!-- tableau id=p356-t162 pages=356 -->
 |  | Impôt |  | Numéro de la |  | Variable | Référence juridique |
@@ -8704,7 +8381,6 @@ Nombre de bénéficiaires
 0
 
 <!-- p. 358 -->
-<!-- entete-page: 356 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### II. Éléments historiques
 
@@ -8727,7 +8403,6 @@ Le classement au titre des monuments historiques relève de l’autorité admini
 [^461]: 461 Loi n° 2007-1824 du 25 décembre 2007 de finances rectificative pour 2007, art. 23. 462 Décret n° 2011-520 du 13 mai 2011 pris pour l'application de l'article 105 de la loi n° 2010-1657 du 29 décembre 2010 de finances pour 2011. 463 Décret n° 2012-547 du 23 avril 2012 pris pour l'application de l'article 83 de la loi n° 2011-1977 du 28 décembre 2011 de finances pour 2012. 464 Code du patrimoine, art. L. 622-1.
 
 <!-- p. 359 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 357 -->
 
 Un contrôle scientifique et technique est opéré par les services de l’État sur les objets ainsi classés. Le déclenchement de travaux de modification, de réparation ou de restauration portant sur ces derniers nécessite une autorisation préalable de l’autorité administrative (ministre chargé de la culture ou préfet de région) 466.
 
@@ -8753,7 +8428,6 @@ Une reprise peut être opérée si le contribuable ne respecte pas ses engagemen
 [^465]: 465 Code du patrimoine, art. L. 622-4. 466 Code du patrimoine, art. L. 622-7.
 
 <!-- p. 360 -->
-<!-- entete-page: 358 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 <!-- tableau id=p360-t164 pages=360 -->
 | Répartition par âge des bénéficiaires de l'avantage fiscal en 2024 › 18-29 ans | Proportion de bénéficiaires › NR | Montant moyen de l'avantage fiscal › NR | Répartition par âge des bénéficiaires de l'avantage fiscal en 2024 › Montant de l'avantage fis-cal en % du RFR › NR |
@@ -8798,7 +8472,6 @@ De nombreux pays mobilisent des dispositifs comparables, mais les évaluations e
 - Une politique de conservation uniquement fondée sur la protection et le contrôle ne permet pas un engagement suffisant des propriétaires privés, qui suppose un équilibre entre des mesures dites « négatives », comme la supervision des pratiques par des organismes publics ou des sanctions, et des mesures « positives », comme les incitations fiscales à la conservation et à la restauration467.
 
 <!-- p. 361 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 359 -->
 
 - Plusieurs exemples internationaux suggèrent de concentrer les incitations fiscales à la conservation sur les projets dont le rendement social est très supérieur au rendement privé. Sans ce ciblage, les propriétaires opèrent eux-mêmes une sélection afin de mobiliser l’avantage fiscal sur les projets les plus rentables d’un point de vue privé, indépendamment de leur rendement social468.
 
@@ -8867,7 +8540,6 @@ Nombre de bénéficiaires
 [^2]: 2 000
 
 <!-- p. 363 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 361 -->
 
 ###### II. Éléments historiques
 
@@ -8890,7 +8562,6 @@ Seuls les versements effectués au bénéfice d’une association syndicale auto
 [^471]: 471 Loi n° 2006-11 du 5 janvier 2006 d'orientation agricole, art. 66.
 
 <!-- p. 364 -->
-<!-- entete-page: 362 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 La réduction d’impôt est égale à 50 % des cotisations effectivement versées, retenues dans la limite d’un plafond annuel de 1 000 € par foyer fiscal.
 
@@ -8918,7 +8589,6 @@ La réduction d’impôt est égale à 50 % des cotisations effectivement versé
 <!-- /tableau -->
 
 <!-- p. 365 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 363 -->
 
 ###### Évolution de la répartition du coût total de l'avantage fiscal entre 2017 et 2024
 
@@ -8953,7 +8623,6 @@ La littérature économique met en évidence que les politiques d’atténuation
 [^472]: 472 Strabo, F., & Reimer, M. N. (2026). Before the Burn: The Economic Benefits of Fuel-Reduction Treatments in Wildfire-Prone Forests. The Economic Journal. 473 Prante, T., Little, J. M., Jones, M. L., McKee, M., & Berrens, R. P. (2011). Inducing Private Wildfire Risk Mitigation: Experimental Investigation of Measures on Adjacent Public Lands. Journal of Forest Economics.
 
 <!-- p. 366 -->
-<!-- entete-page: 364 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 - Toujours aux États-Unis, le recours à une participation financière de la puissance publique pour réaliser des travaux de prévention des feux de forêts est relativement faible parmi les ménages aux revenus les plus faibles. Ce phénomène s’explique par des liquidités insuffisantes pour initier les projets, mais aussi par une surestimation des coûts de transaction ou encore par des normes sociales contradictoires475.
 
@@ -8966,7 +8635,6 @@ Le rapport public annuel de la Cour des comptes477 publié en 2024 ne mentionnai
 [^474]: 474 Office of the State Auditor (2023). Wildfire Mitigation Tax Expenditure Evaluation (Report 2023-TE4). Denver, CO: Colorado General Assembly, Office of the State Auditor. 475 Meldrum, J. R., Champ, P. A., Brenkert-Smith, H., Barth, C. M., McConnell, A. E., Wagner, C., & Donovan, C. (2024). Rethinking cost-share programs in consideration of economic equity: A case study of wildfire risk mitigation assistance for private landowners. Ecological Economics, 216, 108041. 476 IGF (2011). Rapport du Comité d'évaluation des dépenses fiscales et des niches sociales. 477 Cour des comptes. (2024). La gestion durable de la forêt métropolitaine : quelle adaptation au changement climatique ? Rapport public annuel 2024 (vol. 2).
 
 <!-- p. 367 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 365 -->
 
 Un rapport de la Chambre régionale des comptes Nouvelle-Aquitaine (2023)478 portant sur la DFCI des Landes constate que tous les propriétaires participant à une ASA ne bénéficient pas systématiquement de la réduction d’impôt par méconnaissance du dispositif.
 
@@ -9033,7 +8701,6 @@ Nombre de bénéficiaires
 La réduction d'impôt accordée au titre des souscriptions en numéraire au capital d'entreprises de presse est créée par la loi du 17 avril 2015 portant diverses dispositions tendant à la modernisation du secteur de la presse479. La loi du 14 novembre 2016 visant à renforcer la liberté de la presse, l’indépendance et le pluralisme des médias480 porte le plafond de 1 000 € à 5 000 € pour un célibataire et de 2 000 € à 10 000 € pour un couple et rend éligible l’investissement indirect via une société dont l’objet est de détenir des titres d’entreprises de presse est désormais éligible (par exemple, pour les sociétés d’amis ou de lecteurs). La loi de finances pour 2021481 double ensuite le plafond de la réduction d’impôt.
 
 <!-- p. 369 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 367 -->
 
 Un avantage fiscal applicable à l’impôt sur les sociétés, conçu selon une logique comparable, a parallèlement encouragé le financement de la presse par les entreprises. Ce dispositif a concerné les versements effectués entre 2007 et 2013, puis entre 2021 et 2024.
 
@@ -9052,7 +8719,6 @@ Sont éligibles à la mesure les contribuables réalisant une souscription en nu
 [^479]: 479 Loi no 2015-433 du 17 avril 2015 portant diverse diverses dispositions tendant à la modernisation du secteur de la presse, art. 19. 480 Loi no 2016-1524 du 14 novembre 2016 visant à renforcer la liberté de la presse, l’indépendance et le pluralisme des médias, art. 24. 481 Loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021, art. 114. 482 Incluant des journaux et magazines papier, ainsi que des services de presse en ligne, les publications d’information politique et générale traitent régulièrement de l’actualité et du débat public et sont reconnues par la Commission paritaire des publications et agences de presse.
 
 <!-- p. 370 -->
-<!-- entete-page: 368 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Le montant de la réduction d’impôt est de 30 % des versements effectués, dans la limite de 10 000 € pour un célibataire et 20 000 € pour un couple soumis à une imposition commune. Si la société bénéficiaire de la souscription a le statut d’entreprise solidaire de presse d’information (ESPI), le taux est rehaussé à 50 %.
 
@@ -9082,7 +8748,6 @@ Une reprise peut être opérée si la société bénéficiaire rembourse l’app
 <!-- /tableau -->
 
 <!-- p. 371 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 369 -->
 
 ###### Évolution de la répartition du coût total de l'avantage fiscal entre 2017 et 2024
 
@@ -9117,7 +8782,6 @@ La plupart des dispositifs mis en place à l’étranger pour soutenir le secteu
 [^483]: 483 Cagé, J. (2020). Saving the Media: Capitalism, Crowdfunding, and Democracy. Harvard University Press.
 
 <!-- p. 372 -->
-<!-- entete-page: 370 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### ii. Rapports du Conseil d’État, de la Cour des comptes, du CPO, d’inspections et d’administrations
 
@@ -9135,10 +8799,8 @@ Le dispositif destiné aux particuliers, créé en 2015, a été analysé dans u
 <!-- /tableau -->
 
 <!-- p. 373 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 -->
 
 <!-- p. 372 -->
-<!-- entete-page: 370 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 [^484]: 484 ibid. 485 Cour des comptes (2013). Les aides de l’État à la presse écrite. Rapport commandé par la commission des finances du Sénat. 486 Rapport d'information du Sénat n° 692 (2021). Vitamine ou morphine : quel avenir pour les aides à la presse écrite ?. 487 Cour des comptes (2018). Les aides à la presse écrite : des choix nécessaires. Rapport public annuel.
 
@@ -9195,7 +8857,6 @@ Nombre de bénéficiaires
 La réduction d’impôt accordée au titre des emprunts souscrits pour la reprise d’une entreprise est instituée par la loi du 1er août 2003 pour l’initiative économique (dite « loi Dutreil I »)488. S’appliquant exclusivement aux prises de participation majoritaires dans une entreprise non cotée, elle correspond à 25 % du montant des intérêts versés, dans la limite de 10 000 € pour un célibataire et 20 000 € pour un couple.
 
 <!-- p. 375 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 373 -->
 
 La loi de finances rectificative pour 2006489 modifie, pour les intérêts payés à compter du 1er janvier 2007, la condition de détention minimale du capital de la société reprise, en prévoyant que l’acquisition doit conférer à l’acquéreur, non plus la majorité, mais 50 % au moins des droits de vote attachés aux titres de la société reprise.
 
@@ -9216,7 +8877,6 @@ Sont éligibles à la mesure les contribuables contractant un emprunt en vue de 
 [^488]: 488 Loi n° 2003-721 du 1er août 2003 pour l’initiative économique, art. 42. 489 Loi n° 2006-1771 du 30 décembre 2006 de finances rectificative pour 2006, art. 56. 490 Loi n° 2008-776 du 4 août 2008 de modernisation de l’économie, art. 67.
 
 <!-- p. 376 -->
-<!-- entete-page: 374 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 La réduction d’impôt est égale à 25 % des intérêts effectivement versés au cours de l’année au titre de l’emprunt contracté pour la reprise, retenus dans la limite de 20 000 € pour une personne célibataire, veuve ou divorcée et 40 000 € pour un couple soumis à imposition commune.
 
@@ -9246,7 +8906,6 @@ La réduction d’impôt n’est pas définitive et une reprise peut être opér
 <!-- /tableau -->
 
 <!-- p. 377 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 375 -->
 
 ###### Population totale 0,0006% 452 € 0,37%
 
@@ -9283,7 +8942,6 @@ Sans mentionner explicitement cette réduction d’impôt, un rapport du Conseil
 [^491]: 491 IGF (2011). Rapport du Comité d'évaluation des dépenses fiscales et des niches sociales. 492 Conseil National du Commerce (2025). Transmission-reprise d’entreprise.
 
 <!-- p. 378 -->
-<!-- entete-page: 376 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Alors que le dispositif n’est plus applicable aux emprunts contractés après le 31 décembre 2011, la « mission reprise »493, lancée en juillet 2025 sous l'impulsion du ministère chargé des PME et coordonnée par la direction générale des entreprises, préconisait sa réactivation à droit constant (sans modification des conditions ni des plafonds), dans un premier temps pour une durée limitée de trois ans. Cette mesure devait permettre de simplifier les opérations de transmission-reprise, pour un coût budgétaire maîtrisé, estimé à moins de 2 M€ par an en régime de croisière.
 
@@ -9346,7 +9004,6 @@ Nombre de bénéficiaires
 [^10]: 10 000
 
 <!-- p. 380 -->
-<!-- entete-page: 378 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### II. Éléments historiques
 
@@ -9365,15 +9022,12 @@ La loi de finances pour 2009495 double le montant du crédit d’impôt forfaita
 <!-- /tableau -->
 
 <!-- p. 381 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 379 -->
 
 <!-- p. 380 -->
-<!-- entete-page: 378 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 [^494]: 494 Loi n° 2006-11 d’orientation agricole du 5 janvier 2006, art. 75. 495 Loi n° 2008-1425 du 27 décembre 2008 de finances pour 2009, art. 121. 496 Loi n° 2010-1657 du 29 décembre 2010 de finances pour 2011, art. 132. 497 Loi n° 2011-1978 du 28 décembre 2011 de finances rectificative pour 2011, art. 33. 498 Loi n° 2017-1837 du 30 décembre 2017 de finances pour 2018, art. 96. 499499 Loi n° 2021-1900 du 30 décembre 2021 de finances pour 2022, art. 84. 500 Loi n° 2026-103 du 19 février 2026 de finances pour 2026, art. 31.
 
 <!-- p. 381 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 379 -->
 
 Sont éligibles les entreprises agricoles relevant d’un régime réel d’imposition, dont au moins 40 % de ses recettes proviennent d’activités certifiées en agriculture biologique, conformément à la réglementation européenne applicable à la production biologique. La condition relative à la composition du chiffre d’affaires s’apprécie au niveau de l’exploitation ou, le cas échéant, de la structure sociétaire lorsque l’activité est exercée sous forme de société.
 
@@ -9390,7 +9044,6 @@ Le montant du crédit d’impôt est fixé à 4 500 € par an et par exploitati
 <!-- /tableau -->
 
 <!-- p. 382 -->
-<!-- entete-page: 380 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 <!-- tableau id=p382-t164 pages=382 -->
 | Répartition par âge des bénéficiaires de l'avantage fiscal en 2024 | Proportion de bénéficiaires | Montant moyen de l'avantage fiscal | Répartition par âge des bénéficiaires de l'avantage fiscal en 2024 › Montant de l'avantage fis-cal en % du RFR |
@@ -9438,7 +9091,6 @@ Le CPO n’a pas identifié d’évaluation académique de ce crédit d’impôt
 Selon une revue de littérature de l’OCDE, les dispositifs d’incitation à la transition agroenvironnementale ne sont réellement efficaces que s’ils compensent les coûts de conversion, sont bien ciblés et limitent les effets d’aubaine501. La plupart du temps sous la forme de subventions aux productions, les dispositifs étrangers qui visent à encourager la conversion vers l’agriculture biologique présentent des résultats nuancés :
 
 <!-- p. 383 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 381 -->
 
 - En Suisse, le soutien financier récurrent dont bénéficient les exploitations biologiques contribue à réduire l’écart de rentabilité avec l’agriculture conventionnelle. Ces paiements ont joué un rôle important dans la diffusion de ce mode de production, même si la décision de conversion dépend aussi fortement de facteurs de marché et de contraintes productives502.
 
@@ -9451,7 +9103,6 @@ Selon une revue de littérature de l’OCDE, les dispositifs d’incitation à l
 [^501]: 501 OCDE (2022). Making Agri-environmental Payments More Cost-Effective. 502 Schader, C., Lampkin, N., Christie, M., Nemecek, T., Gaillard, G., & Stolze, M. (2013). Evaluation of cost-effectiveness of organic farming support as an agri-environmental measure at Swiss agricultural sector level. Land Use Policy, 31, 196-208. 503 OCDE (2005). Evaluating Agri-environmental Policies: Design, Practice and Results. OECD Publishing. 504 Jacobsen, L. B. (2003). Do support payments for organic farming achieve environmental goals efficiently ? Organic Agriculture: Sustainability, Markets and Policies, 345.
 
 <!-- p. 384 -->
-<!-- entete-page: 382 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 D’après le rapport du comité d’évaluation des dépenses fiscales et des niches sociales505 publié en 2011, ce crédit d’impôt était efficient (cotation 3).
 
@@ -9462,7 +9113,6 @@ Un rapport d’information du Sénat (2020)507 concluait que le crédit d’imp�
 [^505]: 505 IGF (2011). Rapport du Comité d'évaluation des dépenses fiscales et des niches sociales. 506 IGF, CGEDD & CGAAER (2013). Bilan du plan de développement de l’agriculture biologique 2008–2012. Rapport n° 2012-M-084. 507 Houpert, A., & Botrel, Y. (2020). La politique de développement de l’agriculture biologique : une évaluation. Rapport d’information n° 277, 2019-2020. Sénat.
 
 <!-- p. 385 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 383 -->
 
 Une note d’analyse de France Stratégie publiée en 2020508 préconisait de conforter les aides à la transition vers des systèmes agroécologiques, tout en menant une évaluation de ce crédit d’impôt pour les exploitations en agriculture biologique.
 
@@ -9497,7 +9147,6 @@ En 2022, la Cour des comptes509 constatait que ce dispositif ne profitait qu’�
 En raison de la proximité de leur objectif et de leur fonctionnement, la présente fiche rassemble ces deux dispositifs habituellement distingués dans les documents budgétaires.
 
 <!-- p. 387 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 385 -->
 
 ###### Évolution du nombre de bénéficiaires et du coût total de l'avantage fiscal
 
@@ -9540,7 +9189,6 @@ Instauré par le même texte512, le crédit d’impôt en faveur des exploitatio
 [^510]: 510 Loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021, art. 140. 511 Loi n° 2022-1726 du 30 décembre 2022 de finances pour 2023, art. 52. 512 Loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021, art. 151. 513 Loi n° 2022-1726 du 30 décembre 2022 de finances pour 2023, art. 53.
 
 <!-- p. 388 -->
-<!-- entete-page: 386 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 2024514, pour 2025515 et pour 2026516. Ce crédit d’impôt n’est pas codifié dans le code général des impôts.
 
@@ -9563,7 +9211,6 @@ Sont éligibles à la mesure les exploitations agricoles imposées dans la caté
 [^514]: 514 Loi n° 2023-1322 du 29 décembre 2023 de finances pour 2024, art. 68. 515 Loi n° 2025-127 du 14 février 2025 de finances pour 2025, art. 73. 516 Loi n° 2026-103 du 19 février 2026 de finances pour 2026, art. 36. 517 Code rural et de la pêche maritime, art. L. 611-6.
 
 <!-- p. 389 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 387 -->
 
 Le bénéfice du crédit d’impôt est subordonné à la capacité du contribuable à justifier de la condition remplie, soit par l’absence d’utilisation de glyphosate, soit par la détention d’une certification HVE valide au titre de l’année concernée. L’administration fiscale peut procéder à des contrôles sur pièces ou sur place afin de vérifier la conformité des déclarations.
 
@@ -9600,7 +9247,6 @@ En revanche, le décret du 10 mai 2023 prévoyait que le bénéfice du crédit d
 <!-- /tableau -->
 
 <!-- p. 390 -->
-<!-- entete-page: 388 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Évolution de la répartition du coût total de l'avantage fiscal entre 2017 et 2024
 
@@ -9631,7 +9277,6 @@ Le CPO n’a pas identifié d’évaluation académique de ce crédit d’impôt
 S’agissant du glyphosate, lors de l’introduction du crédit d’impôt, le ministre de l’agriculture a fait référence aux travaux de l’INRAE qui faisaient état d’une perte d’excédent brut d’exploitation (EBE) allant jusqu’à 16 % pour des grandes cultures en semis direct, soit un surcoût allant jusqu’à 80 € par hectare, et de 7 % en viticulture, soit un surcoût moyen de 250 € par hectare.
 
 <!-- p. 391 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 389 -->
 
 Par ailleurs, la mobilisation du système fiscal permettrait de réduire les coûts administratifs du soutien à l’agriculture biologique518.
 
@@ -9646,7 +9291,6 @@ Une note d’analyse de France Stratégie publiée en 2020521 appelait à confor
 [^518]: 518 Bahrs, E. (2007). Proposal for a more efficient subsidy system for organic farming: Potential use of the tax system within the European Union. Renewable Agriculture and Food Systems, 20(3), 148–154. 519 United States Department of Agriculture . Organic Certification Cost Share Program – program information and evaluations. Agricultural Marketing Service. 520 Voir notamment les rapports de l’INRAE sur l’évaluation économique des alternatives au glyphosate : en viticulture (2019), en grandes cultures (2019) et en arboriculture (2019). 521 Grémillet, A., & Fosse, J. (2020). Les performances économiques et environnementales de l’agroécologie. Note d’analyse n° 94. France Stratégie.
 
 <!-- p. 392 -->
-<!-- entete-page: 390 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 La Cour des comptes (2022) 522 relevait que le crédit d’impôt en faveur des exploitations certifiées HVE était susceptible de ralentir les conversions vers l’agriculture biologique car elle constitue une alternative attractive en raison de l’avantage fiscal non négligeable qu’elle permet d’obtenir en contrepartie d’un respect d’exigences environnementales relativement moins contraignantes (les critères retenus étant jugés insuffisamment exigeants pour garantir une réduction effective et significative de l’empreinte environnementale de l’agriculture conventionnelle). De plus, la certification HVE bénéficie d’un régime de non cumul avec les autres aides publiques plus favorable que celui applicable à la certification « agriculture biologique ».
 
@@ -9713,7 +9357,6 @@ Le crédit d’impôt pour la formation des dirigeants d’entreprise est instau
 [^50]: 50 000
 
 <!-- p. 394 -->
-<!-- entete-page: 392 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 La loi de finances rectificative pour 2017524 crée un régime majoré au bénéfice des microentreprises, pour lesquelles le montant du crédit d’impôt est doublé, sans modification de l’assiette ni du mode de calcul fondé sur les heures de formation et le taux horaire du SMIC.
 
@@ -9739,7 +9382,6 @@ Les formations ouvrant droit au crédit d'impôt sont celles relevant de la form
 [^523]: 523 Loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006, art. 70. 524 Loi n° 2017-1775 du 28 décembre 2017 de finances rectificative pour 2017, art. 86.
 
 <!-- p. 395 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 393 -->
 
 Le volume d’heures de formation retenues pour le calcul de l’avantage fiscal ne peut excéder quarante heures de formation par année civile et par entreprise. Le crédit d’impôt est égal au produit du nombre d'heures passées par le chef d'entreprise en formation et du taux horaire du salaire minimum de croissance (SMIC), fixé par décret. Pour les microentreprises, qui sont soumises au même plafonnement des heures de formation prises en compte, le montant du crédit d’impôt est doublé.
 
@@ -9768,7 +9410,6 @@ Le volume d’heures de formation retenues pour le calcul de l’avantage fiscal
 [^525]: 525 Code du travail, art. L. 6313-1 et L. 6353-1.
 
 <!-- p. 396 -->
-<!-- entete-page: 394 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 <!-- tableau id=p396-t165 pages=396 -->
 |  |  | de l'avantage fiscal | fiscal en % du RFR |
@@ -9814,7 +9455,6 @@ Les formations destinées aux dirigeants de petites entreprises ont en moyenne u
 [^526]: 526 McKenzie, D. (2021). Small business training to improve management practices in developing countries: re-assessing the evidence for ‘training doesn’t work’. Oxford Review of Economic Policy, 37(2), 276-301.
 
 <!-- p. 397 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 395 -->
 
 ###### ii. Rapports du Conseil d’État, de la Cour des comptes, du CPO, d’inspections et d’administrations
 
@@ -9825,7 +9465,6 @@ Une étude Ipsos réalisée en 2025 pour Bpifrance Université531 indiquait que 
 [^527]: 527 McKenzie, D., & Woodruff, C. (2023). Training entrepreneurs. Centre for Economic Policy Research. 528 Georgiadis, A., & Pitelis, C. N. (2016). The impact of employees' and managers' training on the performance of small‐and medium‐sized enterprises: Evidence from a randomized natural experiment in the UK service sector. British journal of industrial relations, 54(2), 409-421. 529 Fairlie, R. W., Karlan, D., & Zinman, J. (2015). Behind the GATE experiment: Evidence on effects of and rationales for subsidized entrepreneurship training. American Economic Journal: Economic Policy, 7(2), 125-161. 530 IGF (2011). Rapport du Comité d'évaluation des dépenses fiscales et des niches sociales. 531 Ifop (2025). Les attentes de formation des dirigeants de PME-ETI : Enquête Bpifrance Université réalisée par l'Ifop. Bpifrance Université.
 
 <!-- p. 398 -->
-<!-- entete-page: 396 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 <!-- tableau id=p398-t155 pages=398 -->
 | VI. Référence |  |  |  |  |
@@ -9887,7 +9526,6 @@ Nombre de bénéficiaires
 La loi de finances pour 2014 introduit le crédit d’impôt destiné à soutenir les investissements productifs neufs réalisés outre-mer, imputable sur l’impôt sur le revenu ou l’impôt sur les sociétés, afin qu’il se substitue progressivement à la réduction d’impôt prévue à l’article 199 undecies B du CGI (cf. fiche n°5) en transférant l’avantage fiscal directement aux exploitants réalisant les investissements éligibles532.
 
 <!-- p. 400 -->
-<!-- entete-page: 398 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Initialement applicable aux investissements mis en service jusqu’en 2017, le dispositif est prorogé jusqu’en 2020 par la loi de finances pour 2016533, jusqu’en 2025 par la loi de finances pour 2019534, puis jusqu’en 2029 par la loi de finances pour 2023535.
 
@@ -9907,7 +9545,6 @@ Les dépenses ouvrant droit au crédit d’impôt correspondent aux investisseme
 [^532]: 532 Loi n° 2013-1278 du 29 décembre 2013 de finances pour 2014, art. 21. 533 Loi n° 2015-1785 du 29 décembre 2015 de finances pour 2016, art. 110. 534 Loi n° 2018-1317 du 28 décembre 2018 de finances pour 2019, art. 131. 535 Loi n° 2022-1726 du 30 décembre 2022 de finances pour 2023, art. 13.
 
 <!-- p. 401 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 399 -->
 
 Le crédit d'impôt est calculé sur la base du montant des investissements productifs neufs éligibles réalisés dans les départements d'outre-mer par les entreprises exploitantes, sous réserve des exclusions prévues par la loi et, pour certains investissements dépassant 1 M€ ou réalisés dans des secteurs sensibles, de l'obtention d'un agrément préalable. Ces montants sont retenus nets des subventions publiques reçues ou des aides venant réduire le coût effectivement supporté. Le taux du crédit d'impôt est fixé à 35 % pour les entreprises soumises à l'impôt sur les sociétés et à 38,25 % pour celles relevant de l'impôt sur le revenu. Pour les investissements réalisés en Guyane et à Mayotte, ce taux est majoré à 45,9 %.
 
@@ -9941,7 +9578,6 @@ Le bénéfice du crédit d’impôt est conditionné au maintien de l’investis
 <!-- /tableau -->
 
 <!-- p. 402 -->
-<!-- entete-page: 400 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Évolution de la répartition du coût total de l'avantage fiscal entre 2017 et 2024
 
@@ -9974,7 +9610,6 @@ Un rapport de l'Inspection générale des finances536 publié en 2023 observait 
 [^536]: 536 IGF (2023). Évaluation du régime d'aide fiscale à l'investissement productif en outre-mer. Rapport n° 2023-M-047-04.
 
 <!-- p. 403 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 401 -->
 
 <!-- tableau id=p403-t443 pages=403 -->
 - **Titre** : VI. Référence
@@ -10039,7 +9674,6 @@ Le crédit d'impôt en faveur des investissements réalisés en Corse (CIIC), im
 [^1]: 1 000
 
 <!-- p. 405 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 403 -->
 
 La loi de finances rectificative pour 2011539 proroge le dispositif jusqu’en 2016 et réduit le taux applicable à 10 % pour les investissements réalisés à compter du 1er janvier 2015. Toutefois, cette disposition est abrogée avant son entrée en vigueur, et le taux de 20 % est rétabli par la loi de finances pour 2015540, qui proroge de nouveau le crédit d’impôt jusqu’en 2020. La loi de finances pour 2017541 instaure un taux majoré de 30 % pour les très petites entreprises. Elle introduit par ailleurs un gel du franchissement de seuil (une entreprise qui constate un dépassement de seuil en cours d’exercice ne perd pas le bénéfice du crédit d’impôt). La loi de finances pour 2021542 intègre les travaux de construction et de rénovation des établissements de santé privés aux investissements ouvrant droit au crédit d’impôt.
 
@@ -10050,7 +9684,6 @@ Le dispositif est prorogé jusqu’en 2023 par la loi de finances rectificative 
 [^537]: 537 Loi n° 2002-92 du 22 janvier 2002 relative à la Corse, art. 48. 538 Loi n° 2002-1576 du 30 décembre 2002 de finances rectificative pour 2002, art. 41. 539 Loi n° 2011-1978 du 28 décembre 2011 de finances rectificative pour 2011, art. 39. 540 Loi n° 2014-1655 du 29 décembre 2014 de finances rectificative pour 2014, art. 78. 541 Loi n° 2016-1917 du 29 décembre 2016 de finances pour 2017, art. 74. 542 Loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021, art. 24. 543 Loi n° 2020-935 du 30 juillet 2020 de finances rectificative pour 2020, art. 46. 544 Loi n° 2022-1726 du 30 décembre 2022 de finances pour 2023, art. 43. 545 Loi n° 2026-103 du 19 février 2026 de finances pour 2026, art. 38.
 
 <!-- p. 406 -->
-<!-- entete-page: 404 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 <!-- tableau id=p406-t162 pages=406 -->
 | Assiette du dispositif › Taux | Niveau de dépenses › 20 % ou 30 % |
@@ -10070,7 +9703,6 @@ Le crédit d'impôt est égal à 20 % du prix de revient des investissements él
 L’imputation est opérée au titre de l’année ou de l’exercice en cours lors de la réalisation des investissements éligibles et, le cas échéant, des années ou exercices suivants, jusqu’au neuvième exercice inclus. Le solde non imputé peut faire l'objet d'un remboursement à l’expiration du délai d’imputation (dans la double limite de 50 % du crédit d’impôt initial et de 300 000 €), à partir de la cinquième année (dans la double limite de 35 % du crédit d’impôt initial et de 300 000 €), ou immédiatement, dans certains cas spécifiques, et sur demande du contribuable.
 
 <!-- p. 407 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 405 -->
 
 ###### IV. Principales caractéristiques des foyers fiscaux bénéficiaires
 
@@ -10101,7 +9733,6 @@ L’imputation est opérée au titre de l’année ou de l’exercice en cours l
 <!-- /tableau -->
 
 <!-- p. 408 -->
-<!-- entete-page: 406 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Évolution de la répartition du coût total de l'avantage fiscal entre 2017 et 2024
 
@@ -10136,7 +9767,6 @@ Le CPO n’a pas identifié d’évaluation académique de ce crédit d’impôt
 [^546]: 546 Caiumi, A. (2011). The Evaluation of the Effectiveness of Tax Expenditures - A Novel Approach: An Application to the Regional Tax Incentives for Business Investments in Italy. OECD Taxation Working Papers, No. 5, OECD Publishing, Paris.
 
 <!-- p. 409 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 407 -->
 
 ###### ii. Rapports du Conseil d’État, de la Cour des comptes, du CPO, d’inspections et d’administrations
 
@@ -10155,7 +9785,6 @@ Dans un rapport remis en 2018549, l’Inspection générale des finances indiqua
 [^547]: 547 Lu, Y., Wang, J., & Zhu, L. (2019). Place-based policies, creation, and agglomeration economies: Evidence from China’s economic zones. American Economic Journal: Economic Policy, 11(3), 1–36. 548 IGF (2011). Rapport du Comité d'évaluation des dépenses fiscales et des niches sociales. 549 IGF (2018). Pour une économie corse du XXIᵉ siècle : Propositions et orientations.
 
 <!-- p. 410 -->
-<!-- entete-page: L’IMPÔT SUR LE REVENU, SES RÉDUCTIONS ET CRÉDITS D’IMPÔT DEPUIS 2017 408 -->
 
 ###### Fiche n°34 - Réduction d'impôt au titre des dons faits par les entreprises à des œuvres ou organismes d'intérêt général
 
@@ -10222,7 +9851,6 @@ En complément des organismes aidant à la création d’entreprises, la loi de 
 [^550]: 550 Loi n° 84-578 du 9 juillet 1984 sur le développement de l'initiative économique, art. 18. 551 Loi n° 87-571 du 23 juillet 1987 sur le développement du mécénat, art. 2. 552 Loi n° 90-559 du 4 juillet 1990 créant les fondations d'entreprise et modifiant les dispositions de la loi n° 87-571 du 23 juillet 1987 sur le développement du mécénat relatives aux fondations, art. 5. 553 Loi n° 96-559 du 24 juin 1996 portant diverses mesures en faveur des associations, art. 2. 554 Loi n° 2002-5 du 4 janvier 2002 relative aux musées de France, art. 24. 555 Loi n° 99-1172 du 30 décembre 1999 de finances pour 2000, art. 17. 556 Loi n° 2000-1353 du 30 décembre 2000 de finances rectificative pour 2000, art. 43.
 
 <!-- p. 412 -->
-<!-- entete-page: 410 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 La loi du 1er août 2003 relative au mécénat, aux associations et aux fondations (dite loi « Aillagon »)557 réforme profondément le régime en instaurant une réduction égale à 60 % des versements, lesquels sont plafonnés à 0,5 % du chiffre d'affaires. À cette occasion, le champ d’application est étendu aux sociétés ou organismes agréés de recherche scientifique et technique, ainsi qu’aux organismes dont la gestion est désintéressée et qui ont pour activité principale la diffusion de spectacles vivants et l’organisation d’expositions d’art contemporain.
 
@@ -10252,7 +9880,6 @@ La loi de finances pour 2020565 réforme le calcul de la réduction d’impôt e
 [^564]: 564 Loi n° 2019-803 du 29 juillet 2019 pour la conservation et la restauration de la cathédrale Notre-Dame de Paris et instituant une souscription nationale à cet effet, art. 5. 565 Loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020, art. 134.
 
 <!-- p. 414 -->
-<!-- entete-page: 412 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 <!-- tableau id=p414-t162 pages=414 -->
 | Avantage soumis au | Non |
@@ -10325,7 +9952,6 @@ C01-C40
 2017 2024
 
 <!-- p. 416 -->
-<!-- entete-page: 414 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### V. Évaluations et rapports i. Évaluations académiques
 
@@ -10352,7 +9978,6 @@ En 2018, la Cour des comptes571 constatait que la dépense fiscale liée au méc
 [^569]: 569 Baker, P. L., & Dawson, C. (2020). The corporation tax elasticity of charitable donations. Journal of Economic Behavior & Organization, 178, 1-14. 570 IGF (2011). Rapport du Comité d'évaluation des dépenses fiscales et des niches sociales. 571 Cour des comptes. (2018). Le soutien public au mécénat des entreprises.
 
 <!-- p. 418 -->
-<!-- entete-page: 416 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Selon un rapport conjoint de l’Inspection générale des finances et de l’Inspection générale de l’éducation, du sport et de la recherche572 publié en 2025, le dispositif français de soutien fiscal au mécénat figurait parmi les plus avantageux au monde et générait une dépense fiscale en forte progression. Si les microentreprises et les PME constituaient la majorité des entreprises mécènes en nombre (95 % en 2022), les grandes entreprises concentraient près de la moitié des montants des dons déclarés. Les inspections recommandaient de réformer le mécanisme actuel de réduction d’impôt en revenant à un système de déduction des dons du résultat fiscal, en vigueur avant la loi du 1er août 2003. Elle évaluait différents aussi scénarii de réduction de l’avantage fiscal, notamment par une baisse du taux de réduction ou du plafonnement des dons. Elle préconisait de renforcer les contrôles portant sur les organismes bénéficiaires et les dons ouvrant droit à avantage fiscal, notamment grâce à un renforcement des moyens de contrôle de l’administration et via l’obligation, pour les associations, d’émettre un reçu fiscal traçable électroniquement.
 

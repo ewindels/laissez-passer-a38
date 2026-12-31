@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2008
 
@@ -93,7 +92,6 @@ Intègre le Rapport annuel de performances (RAP), qui comporte les éléments su
 # PRÉSENTATION DU COMPTE
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2008 PRÉSENTATION DU COMPTE Mission Participations financières de l’État 7 -->
 
 ### PRÉSENTATION DU COMPTE
 
@@ -108,7 +106,6 @@ a) tout produit des cessions par l’État de titres, parts ou droits de sociét
 a) les dotations à la Caisse de la dette publique et celles contribuant au désendettement d’établissements publics de l’État ; b) les dotations au Fonds de réserve pour les retraites ; c) les augmentations de capital, les avances d’actionnaires et prêts assimilés, ainsi que les autres investissements financiers de nature patrimoniale de l’État ; d) les achats et souscriptions de titres, parts ou droits de sociétés ; e) les commissions bancaires, frais juridiques et autres frais qui sont directement liés aux opérations mentionnées au a du 1° (recettes) ainsi qu’aux b et au c du 2° (dépenses).
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Participations financières de l’État Mission PRÉSENTATION DU COMPTE PLR 2008 -->
 
 ### ÉQUILIBRE DU COMPTE PRÉVU EN LFI
 
@@ -141,7 +138,6 @@ a) les dotations à la Caisse de la dette publique et celles contribuant au dés
 (+ : excédent ;   - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2008 PRÉSENTATION DU COMPTE Mission Participations financières de l’État 9 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -178,7 +174,6 @@ Le Directeur général de l’Agence des participations de l’État (APE) est r
 #### 6. Les versements du budget général.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Participations financières de l’État Mission PRÉSENTATION DU COMPTE PLR 2008 -->
 
 ### Équilibre et synthèse des opérations du compte en 2008 :
 
@@ -217,7 +212,6 @@ Ligne 05 :
 L'écart de - 3,4 M€ entre la prévision et la réalisation s'explique par des retours sur investissement au profit de l'État émanant de fonds de capital risque tels que Fonds public pour le capital risque (FPCR) et le Fonds de promotion pour le capital risque 2000 (FPCR 2000), pour des montants inférieurs aux prévisions initiales.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2008 PRÉSENTATION DU COMPTE Mission Participations financières de l’État 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME
 
@@ -241,7 +235,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Participations financières de l’État Mission PRÉSENTATION DU COMPTE PLR 2008 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -258,7 +251,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2008 PRÉSENTATION DU COMPTE Mission Participations financières de l’État 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -277,7 +269,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 # PROGRAMME 731
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2008 Opérations en capital intéressant les participations financières de l’État Programme n° 731 15 -->
 
 ### PROGRAMME 731
 
@@ -294,7 +285,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Opérations en capital intéressant les participations financières de l’État Programme n° 731 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -337,7 +327,6 @@ En 2008, le compte d’affectation spéciale a enregistré 2,080 Md€ de recett
 ### INDICATEUR 2.2 Taux des commissions versées par l’État à ses conseils
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2008 Opérations en capital intéressant les participations financières de l’État CRÉDITS DU PROGRAMME Programme n° 731 17 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -384,7 +373,6 @@ En 2008, le compte d’affectation spéciale a enregistré 2,080 Md€ de recett
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Opérations en capital intéressant les participations financières de l’État Programme n° 731 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -421,7 +409,6 @@ En 2008, le compte d’affectation spéciale a enregistré 2,080 Md€ de recett
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2008 Opérations en capital intéressant les participations financières de l’État CRÉDITS DU PROGRAMME Programme n° 731 19 -->
 
 <!-- tableau id=p019-t236 pages=19 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -442,7 +429,6 @@ En 2008, le compte d’affectation spéciale a enregistré 2,080 Md€ de recett
 (*) y.c. FDC et ADP
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Opérations en capital intéressant les participations financières de l’État Programme n° 731 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -471,7 +457,6 @@ En 2008, le compte d’affectation spéciale a enregistré 2,080 Md€ de recett
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2008 Opérations en capital intéressant les participations financières de l’État RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 731 21 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -498,7 +483,6 @@ Action n°04 (0,40%)
 Action n°05 (0,12%)
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Opérations en capital intéressant les participations financières de l’État Programme n° 731 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2008 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -529,7 +513,6 @@ ACTION n° 04 : Autres investissements financiers de nature patrimoniale
 ACTION n° 05 : Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2008 Opérations en capital intéressant les participations financières de l’État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 731 23 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -574,7 +557,6 @@ La rentabilité financière des capitaux propres s’est établie pour l’exerc
 Source des données : Comptes combinés (article 142-II de la loi sur les nouvelles régulations économiques), aux normes IFRS.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Opérations en capital intéressant les participations financières de l’État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 ### INDICATEUR 1.3 : Marge opérationnelle
 
@@ -628,7 +610,6 @@ Source des données : le résultat net est celui des comptes combinés (article 
 (1) La réalisation de l’année N correspond au résultat net de l’exercice comptable N-1 et aux dividendes perçus par l’État au cours de l’année N. Le résultat net correspond au résultat net « part du groupe » des comptes combinés et inclut donc les résultats nets négatifs de certaines entités.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2008 Opérations en capital intéressant les participations financières de l’État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 731 25 -->
 
 ### OBJECTIF n° 2 : Assurer le succès des opérations de cessions des participations financières
 
@@ -674,7 +655,6 @@ Les opérations qui entrent dans la construction des six dernières lignes de va
 Source des données : Avis publiés par la Commission des participations et des transferts (CPT) ; cours de bourse.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Opérations en capital intéressant les participations financières de l’État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 ### INDICATEUR 2.2 : Taux des commissions versées par l’État à ses conseils
 
@@ -708,7 +688,6 @@ Les opérations qui rentrent dans la construction de l’indicateur sont :
 Source des données : contrats d’études préalables aux placements et contrats de placements.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2008 Opérations en capital intéressant les participations financières de l’État JUSTIFICATION AU PREMIER EURO Programme n° 731 27 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -734,7 +713,6 @@ Source des données : contrats d’études préalables aux placements et contrat
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Opérations en capital intéressant les participations financières de l’État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p028-t170 pages=28 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -770,7 +748,6 @@ Source des données : contrats d’études préalables aux placements et contrat
 (7) Le solde des engagements non couverts par des paiements au 31/12/2008 correspond à deux opérations initiées au premier semestre 2008 et qui seront payées avant le 31/12/2009.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2008 Opérations en capital intéressant les participations financières de l’État JUSTIFICATION AU PREMIER EURO Programme n° 731 29 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -817,7 +794,6 @@ Ces opérations intéressent principalement les entreprises suivantes :
 La contribution éventuelle du CAS PFE au financement des soultes d’adossement des régimes de retraite de la RATP au régime de droit commun n’a pu intervenir en 2008 dans l’attente d’une décision de la Commission européenne.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Opérations en capital intéressant les participations financières de l’État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 Par ailleurs, aucun versement n’est intervenu en 2008 au profit de GIAT Industries dans le cadre de l’augmentation de capital décidée en 2004 compte tenu de la situation de trésorerie de la société.
 
@@ -866,7 +842,6 @@ Les opérations réalisées ont été les suivantes :
 - versement de 1,5 M€ au Fonds de co-investissement pour les jeunes entreprises (FCJE), qui est un programme de soutien exceptionnel aux PME et aux entreprises innovantes ;
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2008 Opérations en capital intéressant les participations financières de l’État JUSTIFICATION AU PREMIER EURO Programme n° 731 31 -->
 
 - versement de 5 M€ au Fonds de fonds technologique 3 (FFT3), qui a vocation à investir dans des fonds de capital risque qui participent au financement de la création et du développement de PME innovantes.
 
@@ -910,7 +885,6 @@ Les consommations réelles d'AE sont de 2 025 789 € et non de 1 918 149 €. C
 # PROGRAMME 732
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2008 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 33 -->
 
 ### PROGRAMME 732
 
@@ -927,7 +901,6 @@ Les consommations réelles d'AE sont de 2 025 789 € et non de 1 918 149 €. C
 <!-- /sommaire -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -952,7 +925,6 @@ En 2008, le compte d’affectation spéciale a enregistré 2,080 Md€ de recett
 ### INDICATEUR 1.2 Réduction de la dette et des charges d’intérêts de l’État
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2008 Désendettement de l’État et d’établissements publics de l’État CRÉDITS DU PROGRAMME Programme n° 732 35 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -987,7 +959,6 @@ En 2008, le compte d’affectation spéciale a enregistré 2,080 Md€ de recett
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1014,7 +985,6 @@ En 2008, le compte d’affectation spéciale a enregistré 2,080 Md€ de recett
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2008 Désendettement de l’État et d’établissements publics de l’État CRÉDITS DU PROGRAMME Programme n° 732 37 -->
 
 <!-- tableau id=p037-t236 pages=37 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1032,7 +1002,6 @@ En 2008, le compte d’affectation spéciale a enregistré 2,080 Md€ de recett
 (*) y.c. FDC et ADP
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1061,7 +1030,6 @@ En 2008, le compte d’affectation spéciale a enregistré 2,080 Md€ de recett
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2008 Désendettement de l’État et d’établissements publics de l’État RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 732 39 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1075,7 +1043,6 @@ En 2008, le compte d’affectation spéciale a enregistré 2,080 Md€ de recett
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2008 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1088,7 +1055,6 @@ Pilotage et acteurs : Le responsable du programme est le Directeur général de 
 ACTION n° 01 : Désendettement de l’État ou d’établissements publics de l’État
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2008 Désendettement de l’État et d’établissements publics de l’État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 732 41 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1143,7 +1109,6 @@ Explication sur la construction de l’indicateur : l’indicateur donne l’imp
 Source des données : Bloomberg, Consensus Forecast et AFT.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1164,7 +1129,6 @@ Source des données : Bloomberg, Consensus Forecast et AFT.
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2008 Désendettement de l’État et d’établissements publics de l’État JUSTIFICATION AU PREMIER EURO Programme n° 732 43 -->
 
 <!-- tableau id=p043-t173 pages=43 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1188,7 +1152,6 @@ Source des données : Bloomberg, Consensus Forecast et AFT.
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ### JUSTIFICATION PAR ACTION
 

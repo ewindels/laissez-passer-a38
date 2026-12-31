@@ -18,7 +18,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: — 2 — -->
 
 # N° 2406
 
@@ -55,7 +54,6 @@ Mme AUDREY LINKENHELD et M. JEAN-MARIE TETART
 Députés
 
 <!-- p. 2 -->
-<!-- entete-page: — 3 — -->
 
 <!-- sommaire -->
 - SOMMAIRE ___ Pages INTRODUCTION ........................................................................................................... — p. 7
@@ -108,7 +106,6 @@ Députés
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: — 5 — -->
 
 <!-- sommaire -->
     - B. DES NOUVEAUX OBJECTIFS DE RATTRAPAGE TRÈS ÉLEVÉS À LA HAUTEUR DES BESOINS RÉELS ...................................................................... — p. 44
@@ -130,7 +127,6 @@ Députés
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- entete-page: — 7 — -->
 
 # INTRODUCTION
 
@@ -151,7 +147,6 @@ Face à cette situation et face aux baisses des aides à la pierre de l’État,
 (1) Source : Écho HLM, novembre 2014 (2) Source : Système d’information pour le suivi des aides à la pierre (SISAL)
 
 <!-- p. 7 -->
-<!-- entete-page: — 8 — -->
 
 Le Gouvernement a donc décidé de mobiliser tous les leviers d’actions afin de baisser ces coûts et d’encourager la construction de logements sociaux en agissant à la fois sur les normes de construction, sur le coût du foncier, sur le changement d’échelle des documents d’urbanisme et sur la solvabilisation de la demande.
 
@@ -166,7 +161,6 @@ Vos rapporteurs ont tiré de ces travaux la conclusion que, malgré l’installa
 De la même manière, les services de l’État ont appliqué, dans l’ensemble, avec fermeté les nouvelles obligations de production de logement social. L’application de la loi conduit à des objectifs de rattrapage élevés mais nécessaires. Vos rapporteurs considèrent qu’un effort de pédagogie et une meilleure utilisation du produit des prélèvements seraient toutefois aujourd’hui les bienvenus.
 
 <!-- p. 8 -->
-<!-- entete-page: — 9 — -->
 
 # PREMIÈRE PARTIE : MOBILISATION DU FONCIER PUBLIC
 
@@ -189,7 +183,6 @@ Les articles 3 et 4 de la loi du 18 janvier 2013 prévoyaient trois décrets d�
 Si vos rapporteurs se félicitent de la rapidité (4 mois) avec laquelle le décret concernant les terrains du domaine privé de l’État est sorti, ils sont en revanche plus critiques concernant le décret relatif aux établissements publics de l’État dont la publication a pris dix mois. Ce retard est d’autant plus dommageable que les procédures applicables aux établissements publics sont in fine presque toutes identiques à celles du premier décret. Ce délai peut être expliqué par les négociations préalables qui ont eu lieu entre le Gouvernement et Réseau ferré de France (RFF) et qui ont abouti à un plafonnement spécifique et contestable de la décote pour cet établissement.
 
 <!-- p. 9 -->
-<!-- entete-page: — 10 — -->
 
 \1.  Une modulation des taux de décote en fonction des types de logements sociaux et de la zone géographique allant jusqu’à la gratuité
 
@@ -216,7 +209,6 @@ La loi prévoyait, par ailleurs une modulation du taux de la décote en fonction
 Au sein de ces fourchettes plutôt larges, et conformément à la loi qui dispose que le niveau de la décote dépend également de « la situation financière de l’acquéreur du terrain, de la proportion et de la typologie des logements sociaux existants sur le territoire de la collectivité considérée et des conditions financières et techniques de l’opération », le décret précise que le montant exact de la décote est fixé en fonction de quatre autres critères :
 
 <!-- p. 10 -->
-<!-- entete-page: — 11 — -->
 
 - l’insuffisance du financement de l’opération pour en assurer l’équilibre ;
 
@@ -251,7 +243,6 @@ Ce dialogue a été structuré par le décret d’application afin de faire resp
 - les principes constitutionnels de protection de la propriété publique, de neutralité des évaluations et de garantie de la transparence des opérations immobilières de l’État, qui imposent une séparation des tâches entre le préfet et le DDFIP ;
 
 <!-- p. 11 -->
-<!-- entete-page: — 12 — -->
 
 - le principe de la décote, tel que fixé par la loi du 18 janvier 2013, qui oblige à ce que l’évaluation du prix final du terrain se réalise en tenant compte d’un programme.
 
@@ -276,14 +267,12 @@ La deuxième étape a été, elle, entièrement formalisée par le décret d’a
 Concrètement, deux cas sont toutefois à distinguer, selon que la commune et l’EPCI sont intéressés ou pas. La commune et l’EPCI disposent en effet, au titre de l’article L. 240-1 du code de l’urbanisme, d’un droit de priorité sur les cessions de biens immobiliers de l’État. Dans les faits, l’État interroge donc en premier la collectivité. Dans le cas où celle-ci n’est pas intéressée, un appel d’offres doit être lancé. Le schéma présenté page suivante, élaboré par la Direction régionale de l’environnement, de l’aménagement et du logement (DREAL) de PACA, résume la procédure relative à la programmation :
 
 <!-- p. 12 -->
-<!-- entete-page: — 13 — -->
 
 PROCÉDURE RELATIVE À LA PROGRAMMATION D’UNE CESSION AVEC DÉCOTE
 
 Source : décret du 15 avril 2013 et DREAL PACA
 
 <!-- p. 13 -->
-<!-- entete-page: — 14 — -->
 
 # Étape 3 : Le calcul de la décote
 
@@ -302,7 +291,6 @@ Conformément au V de l’article L. 3211-7 du CGPPP, créé par la loi du 18 ja
 La loi du 18 janvier 2013 prévoyait l’application du système de décote à certains établissements publics de l’État disposant d’un foncier constructible important. Dans l’esprit du législateur, il s’agissait notamment de la SNCF et RFF, de la RATP et de l’AP-HP.
 
 <!-- p. 14 -->
-<!-- entete-page: — 15 — -->
 
 La liste de ces établissements publics ainsi que les conditions d’application du système de décote pour la cession de terrains leur appartenant devaient être fixées par décret.
 
@@ -325,7 +313,6 @@ Vos rapporteurs déplorent ce défaut d’application de la loi, presque deux an
 Par ailleurs, au cours de la discussion parlementaire, des amendements avaient permis d’élargir l’application du système de la décote aux sociétés détenues par l’État, telles que la Société de valorisation foncière et immobilière (SOVAFIM), chargées de valoriser et de céder des biens immobiliers que l’État ou ses établissements publics leur ont transférés. Comme pour les établissements publics, les modalités particulières d’application du système de la décote pour ces sociétés devaient être définies par décret. Or ni le décret du 15 avril 2013, ni celui du 18 octobre 2013, ne mentionnent ces sociétés, pour lesquels le système de la décote n’est donc pas applicable. Vos rapporteurs regrettent ce grave défaut d’application contraire à la volonté du législateur. La SOVAFIM s’est pourtant vue transférer récemment plusieurs casernes de gendarmerie et centrales pénitentiaires désaffectées qui pourraient participer à la mobilisation du foncier public en faveur du logement. La SOVAFIM possède également toujours une emprise à fort potentiel à la Défense, issue de l’ancien patrimoine de RFF (1).
 
 <!-- p. 15 -->
-<!-- entete-page: — 16 — -->
 
 B.  UNE MISE EN PLACE LOCALE QUI A RÉVÉLÉ DES BLOCAGES
 
@@ -344,7 +331,6 @@ Les services locaux de France Domaine au sein des DDFIP ont rapidement lancé, d
 (1) Rapport public annuel 2014 de la Cour des comptes l’État (RPIE). Celui-ci est toutefois tributaire des déclarations d’inutilité de chaque ministère sur le foncier dont ils sont propriétaires. Le premier recensement de janvier 2013 a abouti à une liste de 250 terrains seulement. Une nouvelle demande a alors été faite par les services centraux de France Domaine qui a conduit à identifier, au printemps, 350 terrains.
 
 <!-- p. 16 -->
-<!-- entete-page: — 17 — -->
 
 C’est à partir de ces 350 terrains que les préfets de région ont pu élaborer leur liste régionale et consulter, comme les y oblige la loi, les CRH et les élus des collectivités concernées. La plupart des avis du CRH ont ainsi été rendus au cours du printemps ou de l’été 2013 et les listes elles-mêmes ont été publiées à l’automne 2013. Selon des données communiquées par le ministère du logement, de l’égalité des territoires et de la ruralité :
 
@@ -365,7 +351,6 @@ Afin que les listes régionales soient les plus pertinentes possibles, l’objec
 La consultation des acteurs locaux du logement a lieu au moment de l’avis du CRH. Toutefois, les modifications de la liste après le passage au CRH sont très peu nombreuses et la totalité des acteurs locaux n’y est pas représentée. Vos rapporteurs considèrent donc qu’une consultation, ou un appel à contribution, aurait pu être pertinente en amont de la présentation de la liste au CRH.
 
 <!-- p. 17 -->
-<!-- entete-page: — 18 — -->
 
 Dans certains territoires que vos rapporteurs ont visités, de bonnes pratiques ont été mises en œuvre. C’est ainsi le cas de la région PACA où des comités de pilotage régional et départementaux de l’État (DDTM / DDFIP) ont été rapidement mis en place avant de s’élargir à des groupes de travail avec les acteurs locaux. L’identification du foncier public a, en outre, dans cette région, été intégrée à une démarche plus large d’identification de l’ensemble du foncier (public et privé) disponible au sein d’un Comité régional des opérateurs fonciers (CROF). Il en est de même en Île-de-France où un comité régional de mobilisation du foncier public a été mis en place et où le projet de liste régionale de terrains cessibles a été transmis directement, en amont du CRH, à l’association régionale HLM.
 
@@ -380,7 +365,6 @@ Ce type d’outils permet également une autre action majeure relative à ces li
 Par ailleurs, vos rapporteurs tiennent à rappeler que l’application d’une décote est de droit lorsque le terrain acheté est inscrit sur la liste régionale des terrains cessibles mais qu’elle est également possible lorsque le terrain ne figure pas sur cette liste. Elle est alors dite « consentie ». Comme le rappelle le décret d’application du 15 avril 2013, si un terrain n’a pas été inscrit sur la liste régionale, le préfet peut en effet tout de même décider d’appliquer le principe de la décote si celle-ci est demandée par l’acquéreur. Le travail de prospection et de programmation ne doit donc pas se limiter aux seuls terrains figurant sur les listes régionales afin que le plus de logements possibles soient construits.
 
 <!-- p. 18 -->
-<!-- entete-page: — 19 — -->
 
 A contrario, l’inscription d’un terrain sur la liste régionale ne rend pas obligatoire l’application du système de la décote si les deux parties à une transaction s’entendent sur un prix et un programme. La mobilisation du foncier public ne doit être ni limitée aux listes régionales ni contrainte par celles-ci si, localement, d’autres solutions sont trouvées. Vos rapporteurs considèrent que ces deux principes devraient être rappelés par la CNAUF.
 
@@ -399,7 +383,6 @@ Ces deux interventions et leurs méthodes d’évaluation respectives ont fait, 
 Le principe selon lequel la charge foncière de référence, à partir de laquelle est calculée la décote, est la charge foncière moyenne constatée dans les programmes de logements libres du secteur n’est par exemple acté dans aucun texte public. Vos rapporteurs considèrent que la référence aurait très bien pu être celle de la charge foncière moyenne constatée dans les programmes de logements sociaux du secteur afin que l’effet de la décote sur le prix de revient soit encore plus important.
 
 <!-- p. 19 -->
-<!-- entete-page: — 20 — -->
 
 Par ailleurs, la méthode dite du compte à rebours nécessite une méthodologie partagée entre les services de la DDTM et ceux de France Domaine. Cette méthodologie n’a véritablement été expliquée de manière claire, précise et publique que lors de la CNAUF d’octobre 2014, soit plus d’un an et demi après la publication de la loi. Vos rapporteurs regrettent ce manque de transparence et de pédagogie, d’autant plus préjudiciable qu’elle a nourri une suspicion à l’égard de France Domaine quant à sa volonté réelle de céder à moindre coût ces terrains. Les services de la DDFIP sont en effet accusés, parfois à juste titre, de faire preuve de « schizophrénie » entre des injonctions politiques contradictoires : celle de valoriser au mieux le patrimoine immobilier de l’État afin d’en tirer des recettes pour le budget de l’État et celle de céder des terrains publics à moindre coût pour y construire du logement.
 
@@ -414,7 +397,6 @@ Les services locaux des finances publiques (DDFIP), comme ceux de l’Éducation
 Ce défaut d’unité régionale est aggravé par la place particulière qu’occupent les services domaniaux au sein même des DDFIP. France Domaine est en effet un service à compétence nationale, au sein de la direction générale des finances publiques. Les représentants locaux de France Domaine reçoivent donc des instructions directes du niveau national sans que cela passe nécessairement par le directeur départemental des finances publiques. En cas d’opération complexe (et c’est le cas de la plupart des cessions avec décote), il est en outre directement fait appel à la direction nationale d’interventions domaniales (DNID). Ces circuits hiérarchiques complexes mettent en difficulté le dialogue local et accroissent les potentielles injonctions contradictoires, particulièrement présentes dans le domaine de la gestion du patrimoine immobilier de l’État.
 
 <!-- p. 20 -->
-<!-- entete-page: — 21 — -->
 
 # b. La méthode du compte à rebours
 
@@ -434,7 +416,6 @@ Toutefois, la méthode du compte à rebours n’est acceptable que si elle vient
 La méthode du compte à rebours offre une certaine souplesse quant à la fixation de la décote et de la valeur vénale finale du terrain, qui n’est calculé qu’après le choix des montants de décote.
 
 <!-- p. 21 -->
-<!-- entete-page: — 22 — -->
 
 Elle permet aux parties de discuter sur chaque ligne de dépenses et de recettes prévisionnelles même si l’État doit veiller à ce que ces discussions ne rallongent pas excessivement la procédure de cession.
 
@@ -453,7 +434,6 @@ Afin de faciliter les négociations et le dépôt de dossiers de demande d'acqui
 (1) Quatrième alinéa du V de l’article L. 3211-7 du code général de la propriété des personnes publiques
 
 <!-- p. 22 -->
-<!-- entete-page: — 23 — -->
 
 # d. Des difficultés spécifiques à certains ministères
 
@@ -470,7 +450,6 @@ Avec la méthode du compte à rebours, la décote agit, dans les faits, comme un
 Alors que dans l’esprit du législateur, la décote devait venir en complément de ces aides afin de limiter encore davantage le recours des bailleurs sociaux à leurs fonds propres ou aux aides des collectivités territoriales (ce qui devait ainsi leur permettre de produire plus de logements à volume financier équivalent), cette pratique de substitution s’est malheureusement développée dans de nombreux territoires. Le cumul du bénéfice de la décote et des subventions de l’ANRU s’est ainsi heurté à des obstacles réglementaires que vos rapporteurs ne comprennent pas.
 
 <!-- p. 23 -->
-<!-- entete-page: — 24 — -->
 
 Un cas pratique symbolique en témoigne : celui de la cession de la caserne Martin à Caen, première opération conclue avec le système de la décote de la loi du 18 janvier 2013 et dont le protocole de cession avait été signé par le Président de la République lui-même. Cette opération, au cœur de Caen, devait initialement faire partie d’une opération de reconstitution de logements sociaux dans le cadre d’une démolition-reconstruction de l’ANRU. Conformément à la convention ANRU, l’opération devait donc bénéficier de subventions du PNRU. Or, interrogées sur ce point, la Délégation à l’action foncière et immobilière (DAFI), administration centrale du ministère du logement, de l’égalité des territoires et de la ruralité, et l’ANRU ont répondu que des « incompatibilités réglementaires » empêchaient ce cumul. Ces aides ont donc été reportées sur d’autres opérations à la suite d’un avenant à la convention ANRU qui s’est négocié dans une incompréhension locale totale.
 
@@ -483,7 +462,6 @@ De la même manière, s’est très rapidement posée la question de l’applica
 Toutes ces difficultés opérationnelles étaient prévisibles suite au bilan de la mobilisation du foncier public lancée en 2008 et étant donné les auditions menées lors de l’examen du projet de loi à l’Assemblée nationale. C’est la raison pour laquelle avait été créée, par un amendement de votre rapporteure au moment de l’examen du projet de loi, une Commission nationale de l’aménagement, de l’urbanisme et du foncier (CNAUF), placée auprès du ministre du logement et chargée de suivre l’application du dispositif de mobilisation du foncier public.
 
 <!-- p. 24 -->
-<!-- entete-page: — 25 — -->
 
 Son rôle était notamment de :
 
@@ -504,7 +482,6 @@ Vos rapporteurs, par ailleurs membres de cette commission, déplorent ce retard 
 Par ailleurs, sa composition, telle qu’elle résulte du décret du 15 avril 2013 et de l’arrêté du 22 juillet 2014, ne correspond pas strictement à celle voulue par le législateur. Alors que le VII de l’article L. 3211-7 du CGPPP, issu de la loi du 18 janvier 2013, précisait qu’elle devait comporter des représentants « des professionnels de l’immobilier », aucun professionnel de l’immobilier ou aménageur n’en est en effet membre aujourd’hui. Les personnalités qualifiées désignées en raison de leurs « compétences dans le domaine de l’urbanisme, de l’aménagement et du foncier » ont été le préfet de la région Ile-de-France et une représentante du Conseil supérieur du notariat. Vos rapporteurs le regrettent et souhaiteraient que cette composition soit corrigée afin d’y inclure des professionnels de l’aménagement et de l’immobilier.
 
 <!-- p. 25 -->
-<!-- entete-page: — 26 — -->
 
 C.  UN BILAN QUANTITATIF LIMITÉ MALGRÉ DE TRÈS BELLES OPÉRATIONS
 
@@ -535,7 +512,6 @@ Vos rapporteurs ont réalisé, dans le cadre de ce rapport d’application, six 
 La cession de la caserne Martin à Caen (Basse-Normandie) a été la première en France à être conclue dans le cadre de la loi du 18 janvier 2013. Cette caserne de gendarmerie, située en plein centre-ville, propriété du ministère de l’intérieur, était délaissée par l’État à la suite d’un regroupement de casernes.
 
 <!-- p. 26 -->
-<!-- entete-page: — 27 — -->
 
 L’État avait alors interrogé la ville de Caen pour savoir si elle souhaitait exercer son droit de priorité. La valeur initiale du bien avait été estimée par France Domaine à 5 M€. La ville avait immédiatement demandé une décote, dans le cadre du système prévalant à l’époque qui autorisait le préfet à céder le bien avec une décote plafonnée à 25 %. La ville avait donc formulé une offre à 4,5 M€, incluant une étude de l’État sur les besoins de dépollution. L’État avait refusé la décote.
 
@@ -558,7 +534,6 @@ L’impact de la loi sur cette opération est donc clair : le prix de cession es
 La région Aquitaine, et le département de la Gironde en particulier, se sont particulièrement illustrés dans le cadre de la mobilisation du foncier public depuis 2013. En moins d’un an et demi, quatre opérations (3 à Bordeaux et 1 à Mérignac) ont en effet été conclues grâce à la mobilisation du Préfet de région, des services de l’État et des acteurs locaux de l’habitat.
 
 <!-- p. 27 -->
-<!-- entete-page: — 28 — -->
 
 La plus significative d’entre elles concerne le site Castéja, d’une surface de 12 848 m², propriété du ministère de l’Intérieur en plein cœur de la ville de Bordeaux. L’État souhaite vendre ce bien immobilier depuis 2010. Un premier programme, auquel la municipalité a été associée, permet d’élaborer un cahier des charges et de lancer un premier appel d’offres. Celui-ci échoue.
 
@@ -579,7 +554,6 @@ Après la phase de mise en application de la loi et de déblocage des opération
 C’est à juste titre que la ministre du logement, de l’égalité des territoires et de la ruralité a donc demandé aux préfets de région d’identifier 5 terrains prioritaires sur lesquels des opérations pourraient rapidement être lancées. Pour cela, les deux premières années d’application de la loi du 18 janvier 2013 apportent des enseignements, dont vos rapporteurs tirent sept recommandations.
 
 <!-- p. 28 -->
-<!-- entete-page: — 29 — -->
 
 A.  UN EFFORT DE PÉDAGOGIE ET D’ÉCHANGE DE BONNES PRATIQUES
 
@@ -602,7 +576,6 @@ Alors que les acteurs locaux se sont mis d’accord sur le contenu d’un progra
 C’est le cas notamment à Nantes pour le projet de la caserne Mellinet qui a été longtemps bloqué en raison de désaccord sur les clauses de sanctions, prévues par la loi, en cas de non-réalisation du programme de construction dans un délai de cinq ans.
 
 <!-- p. 29 -->
-<!-- entete-page: — 30 — -->
 
 Des telles clauses ont en effet été prévues par la loi du 18 janvier 2013 afin de s’assurer de la bonne utilisation du foncier public. Étant donné le délai relativement court que cela représente pour certaines opérations de construction d’envergure, une première souplesse a d’ores et déjà été apportée par la loi du 24 mars 2014 pour l’accès au logement et un urbanisme rénové (ALUR). Lorsque la cession s’inscrit dans une opération d’aménagement qui porte sur un périmètre de plus de cinq hectares, le délai de cinq ans peut ainsi être apprécié sur plusieurs tranches échelonnées. La caserne Mellinet, après avis de la CNAUF et accord des ministères concernés, pourra bénéficier de ce dispositif.
 
@@ -617,7 +590,6 @@ En outre, avec le renouvellement de nombreuses équipes municipales, un véritab
 En outre, la plupart des nouveaux élus ne connaissent tout simplement pas le dispositif de la loi du 18 janvier 2013. Vos rapporteurs considèrent donc comme essentielle une action de communication du ministère du logement vers ces nouveaux élus locaux afin de les informer et de les inciter à utiliser ce dispositif, en le reliant si nécessaire à leurs nouvelles obligations de production de logement social. Les associations de collectivités territoriales, pour l’instant très peu associées au dispositif, alors qu’elles sont volontaires, pourraient être un relais utile à cet effort de communication.
 
 <!-- p. 30 -->
-<!-- entete-page: — 31 — -->
 
 \4.  Des méthodes qui devraient être utilisées plus fréquemment : la cession directe à un bailleur ou un promoteur et le bail emphytéotique
 
@@ -632,7 +604,6 @@ Ces multiples étapes, sources de contentieux peuvent être évitées. La loi du
 Vos rapporteurs considèrent que cette proposition pourrait être portée par la CNAUF qui devrait, par ailleurs, rappeler que ces deux voies de cessions différentes existent. Elle pourrait également clarifier la condition liée à l’existence d’une concession d’aménagement pour les opérateurs dont l’interprétation et l’articulation avec d’autres procédures, comme le permis d’aménager, suscitent encore des interrogations sur le terrain. La présence d’aménageurs à la CNAUF faciliterait la résolution de ces questions.
 
 <!-- p. 31 -->
-<!-- entete-page: — 32 — -->
 
 Une autre procédure prévue par la loi est également sous-utilisée : le recours au bail emphytéotique. L’article 5 de la loi du 18 janvier 2013 a pourtant prévu d’appliquer le système de la décote à la redevance d’un bail emphytéotique conclu par l’État ou un de ses établissements publics en vue de construire du logement social. Vos rapporteurs considèrent que le recours à cette procédure peut, dans certains cas, faciliter la réalisation d’opérations à moindre coût. Ce dispositif est pourtant méconnu par de nombreux acteurs locaux qui ne s’en saisissent pas suffisamment dans le cadre de la mobilisation du foncier public. Vos rapporteurs le regrettent et recommandent au Gouvernement de rappeler à ses différents services l’existence de cette modalité de production.
 
@@ -655,7 +626,6 @@ Dans l’esprit du législateur, le préfet avait trois fonctions dans le cadre 
 À la lumière des premières expériences depuis 2013, il convient d’insister sur une autre fonction du préfet : celle de mettre en cohérence les différents aspects de la politique du logement sur un même territoire et d’envisager la mobilisation du foncier public en lien avec le contrôle qu’il exerce sur les programmes locaux de l’habitat (PLH) et sur le suivi des objectifs de production de logement social. En cas de blocage préalable à une cession avec décote, il revient, par exemple, au préfet de rappeler aux collectivités locales les engagements qu’elles ont pris, en termes de production d’offre nouvelle, et conditionner la vente au respect du PLH afin de mettre fin à des discussions parfois interminables. Le préfet dispose en effet déjà, au moment de l’élaboration du PLH, d’un pouvoir d’appréciation sur son contenu si celui-ci ne correspond pas complètement aux besoins locaux en termes de logements. Le préfet doit, de même, faire le lien entre la cession de terrains publics et les obligations SRU de la commune concernée.
 
 <!-- p. 32 -->
-<!-- entete-page: — 33 — -->
 
 Par ailleurs, le rôle du préfet de région doit être d’inscrire l’outil que représente la mobilisation du foncier public au sein d’une politique plus large en faveur de la construction et de l’accès à un logement digne et abordable, menée à la fois par l’État, les collectivités locales et les professionnels du secteur. Les effectifs des services locaux de l’État sont en constante diminution, notamment au sein des directions ayant en charge la politique du logement (DREAL et DDTM). Dans ce cadre, la pression politique forte exercée sur ces services par le Gouvernement et l’administration centrale, pour l’application de la loi du 18 janvier 2013, a été en partie contre-productive. Les procédures de cession avec décote ont en effet mobilisé un grand nombre d’agents au détriment parfois des autres outils publics en faveur de l’accès au logement.
 
@@ -666,7 +636,6 @@ La mobilisation du foncier public doit donc être replacée comme un des outils 
 Mais c’est dans ce cadre, quand l’État joue le rôle de catalyseur, que la mobilisation du foncier public est la plus efficace.
 
 <!-- p. 33 -->
-<!-- entete-page: — 34 — -->
 
 \2.  Des engagements de SNCF et RFF à concrétiser
 
@@ -681,7 +650,6 @@ Vos rapporteurs saluent ces engagements mais seront toutefois attentifs à ce qu
 Par ailleurs, le principe de reconstitution ferroviaire, fixé par l’article 52 du décret du 5 mai 1997 relatif aux missions et aux statuts de RFF, oblige les acquéreurs et aménageurs à reconstituer les bâtiments et installations qui étaient considérées comme utiles à l’activité ferroviaire. Cet effort de reconstitution renchérit le coût des opérations et réduit d’autant l’intérêt de la décote. Vos rapporteurs considèrent donc que, dans le cadre de la mobilisation nationale
 
 <!-- p. 34 -->
-<!-- entete-page: — 35 — -->
 
 # en faveur du logement social, un certain assouplissement pourrait être apporté à ce principe à l’occasion de la réforme des statuts de RFF.
 
@@ -694,7 +662,6 @@ Au vu du résultat plutôt décevant des premières listes régionales de terrai
 Au moment où ce rapport est écrit, ces différents résultats sont en cours d’analyse et n’ont pas encore été publiés. Ils pourraient toutefois, à terme, permettre aux préfets de région de disposer d’une meilleure visibilité sur le foncier de l’État présent sur leur territoire et d’élargir les listes de terrains publics pour lesquels une décote est de droit.
 
 <!-- p. 36 -->
-<!-- entete-page: — 37 — -->
 
 # SECONDE PARTIE : RENFORCEMENT DES OBLIGATIONS DE
 
@@ -717,7 +684,6 @@ Ces différentes mesures, contenues dans le titre II de la loi, nécessitaient d
 Ces décrets ont été accompagnés d’une instruction du Gouvernement à destination des préfets de département en date du 27 mars 2014 relative à l’application de ce titre II de la loi et à la procédure de constat de carence au titre de la période triennale 2011-2013. Vos rapporteurs saluent l’engagement du Gouvernement et de l’État à appliquer de manière rapide et ferme ces nouvelles dispositions. Le renforcement des obligations de production de logement social conduit à des objectifs de rattrapage élevés mais nécessaires dans les territoires. La majoration des prélèvements pour les communes récalcitrantes a été rendue applicable dès 2014 mais l’utilisation du produit de ces prélèvements doit toutefois être améliorée.
 
 <!-- p. 37 -->
-<!-- entete-page: — 38 — -->
 
 I.  LE RENFORCEMENT DES OBLIGATIONS DE PRODUCTION DE LOGEMENT SOCIAL CONDUIT À DES OBJECTIFS DE RATTRAPAGE ÉLEVÉS
 
@@ -744,7 +710,6 @@ Par ailleurs, la loi du 18 janvier 2013 avait prévu d’élargir l’applicatio
 Enfin, la loi du 18 janvier 2013 avait prévu d’exonérer de toutes obligations liées à la production de logement social, les communes en décroissance démographique. Le décret du 24 juillet 2013 a précisé que, pour être considérée comme en décroissance démographique, la commune devait voir sa population baisser sur une période de cinq ans.
 
 <!-- p. 38 -->
-<!-- entete-page: — 39 — -->
 
 <!-- tableau id=p038-t116 pages=38 -->
 - **Titre** : La combinaison de l’application de ces différents critères et les listes publiées par décret ont donné le résultat suivant :
@@ -767,7 +732,6 @@ Ces résultats correspondent aux estimations de l’étude d’impact du projet 
 Les deux cartes suivantes, élaborées au printemps 2014 par la direction de l’habitat, de l’urbanisme et des paysages (DHUP), présentent la répartition des communes soumises aux taux de 20 ou 25 % de l’article 55 de la loi SRU en 2014. La seconde carte présente, par comparaison, celles qui étaient soumises au taux de 20 % avant la loi du 18 janvier 2013.
 
 <!-- p. 41 -->
-<!-- entete-page: — 42 — -->
 
 La cartographie de l’application de la loi SRU et de la répartition entre les taux de 20 et 25 % semble correspondre aux besoins locaux en termes de logements. Comme annoncé au moment de l’examen du projet de loi à l’Assemblée nationale, les communes soumises au passage à 25 % sont celles où le déséquilibre entre l’offre et la demande de logements est le plus fort. Ainsi, la plupart des communes soumises au taux de 25 % sont situées en « zone tendue ». La comparaison entre la carte du zonage A/B/C relatif à de nombreux dispositifs publics, comme la réduction d’impôt pour l’investissement locatif, et celle des communes à 20 ou 25 % en 2014 montre que la plupart des communes dont les objectifs ont été relevés à 25 % sont situées en zone A bis ou A, c’est-à-dire là où la tension sur le marché immobilier est la plus forte. La plupart des communes soumises au taux de 20 % sont, elles, situées en zone B1.
 
@@ -782,7 +746,6 @@ Source : Ministère du logement, de l’égalité des territoires et de la rural
 Le critère d’appartenance à un EPCI de plus de 50 000 habitants comprenant au moins une commune de plus de 15 000 habitants est également, depuis 2013, un facteur important d’entrée de nouvelles communes dans l’application de la loi SRU.
 
 <!-- p. 42 -->
-<!-- entete-page: — 43 — -->
 
 C’est le cas notamment en Île-de-France du fait de l’achèvement de la carte intercommunale en grande couronne et de l’agrandissement des intercommunalités. Cinq nouveaux EPCI sont concernés par les seuils démographiques. Cela représente 70 communes, dont 25 appartenaient déjà à la géographie SRU car incluses dans l’agglomération de Paris. Sur les 45 nouvelles communes, 15 ont plus de 1 500 habitants et entrent donc dans l’application de l’article 55 de la loi SRU.
 
@@ -801,7 +764,6 @@ Une commune peut être à la fois membre d’une unité urbaine au sens de l’I
 À Saint-Nazaire, l’aire urbaine est divisée en deux EPCI, plus larges qu’elle. Cette aire urbaine a rempli, en 2014, les critères lui permettant de conserver un objectif à 20 %. Au sein de la communauté d’agglomération de la Presqu’Île de Guérande-Atlantique, les communes font donc l’objet d’une différence de traitement : les communes qui sont également membres de l’aire urbaine de Saint-Nazaire ont un objectif maintenu à 20 % tandis que les autres se voient appliquer un taux de 25 %. Concrètement, cette situation kafkaïenne conduit à appliquer aux communes aisées de La Baule et du Croisic un taux de 20 % tandis que les petites communes périphériques de l’EPCI, comme Herbignac ou Saint-Lyphard, se voient, elles, appliquer le taux de 25 %.
 
 <!-- p. 43 -->
-<!-- entete-page: — 44 — -->
 
 La même différence de traitement a pu être constatée dans l’aire urbaine de Chambéry (Savoie). Le taux fixé pour la communauté d’agglomération du Lac-du-Bourget est de 25 % tandis que celui de l’unité urbaine de Chambéry est de 20 %. La commune d’Aix-les-Bains, qui est à la fois membre de l’EPCI et de l’unité urbaine, se voit donc appliquer un taux de 20 % alors que les autres communes membres de l’EPCI doivent, elles, respecter un taux de 25 %.
 
@@ -820,7 +782,6 @@ Pour la période triennale 2014-2016, les objectifs de rattrapage ont été calc
 Ces nouvelles règles ont pour conséquence de fixer des niveaux de productions de logements sociaux sans précédent qui nécessitent, afin de ne pas décourager certains maires volontaires et éviter le relâchement, un effort de pédagogie.
 
 <!-- p. 44 -->
-<!-- entete-page: — 45 — -->
 
 \1.  L’objectif d’atteinte des 25 % dès 2025 a pour conséquence de fixer des niveaux de production de logements sociaux sans précédent
 
@@ -841,7 +802,6 @@ De nombreux élus locaux rencontrés par vos rapporteurs lors de cette mission d
 Certaines villes, comme la ville de Nice, ont indiqué que les objectifs annuels de rattrapage qui leur étaient notifiés étaient supérieurs au total des permis de construire délivrés chaque année.
 
 <!-- p. 45 -->
-<!-- entete-page: — 46 — -->
 
 Dans certaines communes de bonne volonté qui étaient en passe de respecter leurs objectifs de rattrapage pour atteindre le taux de 20 %, les nouveaux objectifs, beaucoup plus élevés, peuvent être source de relâchement  et fragiliser le consensus qui s’était formé peu à peu autour des objectifs de la loi SRU.
 
@@ -860,7 +820,6 @@ En 2000, au moment de l’adoption de la première loi SRU, nombreux étaient le
 Cet effort de pédagogie doit donc aujourd’hui être assuré par le Gouvernement, en termes de discours politique, au-delà des simples instructions réglementaires.
 
 <!-- p. 46 -->
-<!-- entete-page: — 47 — -->
 
 II.  LA MAJORATION DES PRÉLÈVEMENTS EST APPLICABLE DÈS 2014
 
@@ -887,7 +846,6 @@ RENDUE APPLICABLE DÈS LE BILAN DE LA PÉRIODE TRIENNALE 2011-2013
 Les préfets, de même que l’administration centrale du ministère du logement, se sont fortement mobilisés pour que les nouveaux principes édictés par la loi soient appliqués rapidement. Les procédures conduisant à prononcer la carence de certaines communes sont adaptées localement, en fonction des circonstances locales et des préfets. Ce travail est fait, le plus souvent, de manière intelligente et pragmatique même si des disparités existent entre les territoires.
 
 <!-- p. 47 -->
-<!-- entete-page: — 48 — -->
 
 \1.  Une hausse des prélèvements et des majorations
 
@@ -920,7 +878,6 @@ Toutefois, la décision de placer une commune en situation de carence et de majo
 (1) Source : Direction de l’habitat, de l’urbanisme et des paysages (DHUP), juillet 2014 pouvoirs ont été renforcés par la loi. L’application de la majoration est donc très dépendante des circonstances locales et de la fermeté des préfets.
 
 <!-- p. 48 -->
-<!-- entete-page: — 49 — -->
 
 Dans ce domaine également, un échange des bonnes pratiques entre les préfets devrait être rendu possible au niveau national. Ce rôle pourrait être assuré, sur le modèle de la CNAUF, par la commission nationale SRU prévue à l’article L. 302-9-1-1 du code de la construction et de l’habitation.
 
@@ -939,7 +896,6 @@ En outre, une certaine coordination régionale semble s’être mise en place af
 - une sévérité maximale (et donc un quintuplement) serait appliquée aux communes qui n’ont atteint ni leur objectif triennal 2011-2013, ni les objectifs 2013, ni les objectifs du triennal 2008-2010.
 
 <!-- p. 49 -->
-<!-- entete-page: — 50 — -->
 
 L’avis du CRH est, ensuite, venu conforter cette position en demandant que, conformément à la loi, la majoration maximale soit appliquée aux communes qui cumulent le non-respect de l’objectif de la dernière année et de plusieurs objectifs triennaux.
 
@@ -960,7 +916,6 @@ Les prélèvements effectués sur les communes ne respectant pas leurs obligatio
 Grâce à la loi du 18 janvier 2013, les EPF disposent ainsi de moyens supplémentaires. Un fonds national pour le développement de l’offre de logements locatifs très sociaux (FNDOLLTS) a également été créé mais vos rapporteurs considèrent que son fonctionnement doit être rapidement revu. Enfin, dans les communes carencées, les préfets disposent de prérogatives d’urbanisme, qui doivent être plus fréquemment utilisées.
 
 <!-- p. 50 -->
-<!-- entete-page: — 51 — -->
 
 \1.  La très forte augmentation des moyens des EPF doit se traduire par un soutien accru de ces établissements à la construction de logements sociaux
 
@@ -979,7 +934,6 @@ En application de l’article L. 302-9-3 du code de la construction et de l’ha
 Le décret du 24 juillet 2013 a fixé la composition du comité de gestion du fonds et précisé les modalités de son fonctionnement. Le comité de gestion, présidé par un représentant du ministre chargé du logement, est composé majoritairement de représentants de l’État et de représentants des associations nationales de collectivités locales. Aucun représentant du mouvement HLM n’y est associé, ce que vos rapporteurs regrettent.
 
 <!-- p. 51 -->
-<!-- entete-page: — 52 — -->
 
 En 2013, le fonds a reçu 6,4 M€ issus des majorations de prélèvements. En 2014, ce montant a été presque doublé pour atteindre 11,5 M€. Ces sommes n’ont toutefois été utilisées que de manière partielle, ce que déplorent vos rapporteurs.
 
@@ -994,7 +948,6 @@ Vos rapporteurs recommandent donc au Gouvernement d’intégrer directement la q
 Dans les communes carencées, le droit de préemption urbain (DPU) est automatiquement transféré au préfet de département afin que celui-ci se substitue au maire et favorise la construction de logements locatifs sociaux. En outre, dans l’arrêté de carence qu’il prend à l’encontre de certaines communes, le préfet peut décider, depuis la loi du 24 mars 2014 pour l’accès au logement et un urbanisme rénové (ALUR), de prévoir des secteurs dans lesquels il exerce la compétence de délivrance des permis de construire.
 
 <!-- p. 52 -->
-<!-- entete-page: — 53 — -->
 
 Ces deux outils sont les seuls capables de surmonter l’opposition des maires ou des populations à toute construction de logements locatifs sociaux sur leur territoire. Toutefois, dans les faits, afin que l’utilisation de ces procédures soit les plus efficaces possibles, une concertation permanente avec la commune est nécessaire.
 
@@ -1005,7 +958,6 @@ Vos rapporteurs n’ont pas, en revanche, de données concernant l’utilisation
 Votre rapporteure se félicite donc que le premier ministre, dans son plan de la relance de la construction annoncé le 29 août 2014, ait incité les préfets à se saisir de cet outil.
 
 <!-- p. 54 -->
-<!-- entete-page: — 55 — -->
 
 # CONCLUSION
 
@@ -1016,7 +968,6 @@ Des blocages d’ordre administratif et organisationnel, qui avaient déjà ét�
 Le renforcement des obligations de production de logement social a également été appliqué de manière rapide et ferme depuis deux ans. Les nouveaux objectifs de rattrapage sont très élevés et des incohérences géographiques existent, si bien que certaines communes peuvent exprimer leur découragement. Toutefois, afin de résoudre la crise du logement que connaît notre pays, les obligations prévues par la loi sont plus que nécessaires et le système de l’article 55 de la loi SRU, qui avait déjà été élargi une première fois par la loi par la loi du 5 mars 2007 instituant le droit au logement opposable, dite « loi DALO », conserve tout son caractère incitatif et toute sa souplesse. Il est appliqué de manière intelligente et pragmatique par les services locaux de l’État et continuera de permettre, à terme, une mobilisation générale de notre pays en faveur d’un logement digne et abordable.
 
 <!-- p. 56 -->
-<!-- entete-page: — 57 — -->
 
 # SYNTHÈSE DES RECOMMANDATIONS
 
@@ -1043,7 +994,6 @@ Le renforcement des obligations de production de logement social a également é
 \10.  Assurer une représentation des aménageurs à la CNAUF
 
 <!-- p. 57 -->
-<!-- entete-page: — 58 — -->
 
 \11.  Appliquer le système de la décote aux opérations de réhabilitation d’anciens logements appartenant à l’État
 
@@ -1068,14 +1018,12 @@ Le renforcement des obligations de production de logement social a également é
 \20.  Donner un pouvoir d’appréciation locale aux préfets de département afin de fixer des obligations légales (20 ou 25 %) homogènes au sein d’un même EPCI
 
 <!-- p. 58 -->
-<!-- entete-page: — 59 — -->
 
 \21.  Plafonner, pour la première période triennale, les prélèvements des petites communes entrant dans l’application de l’article 55 de la loi SRU du seul fait de leur appartenance nouvelle à un EPCI
 
 \22.  Inciter les EPF à établir des programmes de soutien à la construction de logement social à partir du produit des prélèvements qu’ils perçoivent
 
 <!-- p. 60 -->
-<!-- entete-page: — 61 — -->
 
 # EXAMEN EN COMMISSION
 
@@ -1092,7 +1040,6 @@ Je me concentrerai sur le premier volet de cette loi – la mobilisation du fonc
 S’agissant donc de la mobilisation du foncier public, tous les outils réglementaires nécessaires à  l’application des dispositifs législatifs sont en place.
 
 <!-- p. 61 -->
-<!-- entete-page: — 62 — -->
 
 Les trois décrets d’application prévus ont été publiés assez rapidement et sont fidèles à l’esprit de la loi. Le premier d’entre eux, le décret n° 2013-315 relatif aux conditions d'aliénation des terrains du domaine privé de l'État a été publié le 15 avril 2013. Le deuxième, le décret n° 2013-936 relatif aux conditions d'aliénation des terrains du domaine privé des établissements publics de l'État, a été publié le 18 octobre 2013. Le troisième, publié le même jour, établit la liste des établissements publics concernés, c’est-à-dire les acteurs ferroviaires – la Société nationale des chemins de fer français (SNCF), Réseau ferré de France (RFF) et la Régie autonome des transports parisiens (RATP) – et Voies navigables de France (VNF). Les décrets du mois d’octobre, publiés six mois après le premier, auraient pu être pris plus tôt puisque leur rédaction est quasiment identique à celle du premier décret. Notons néanmoins que s’agissant des établissements publics, le taux de décote est plafonné à 30 % de la valeur vénale du terrain pour RFF, ce qui n’avait jamais été évoqué dans le débat parlementaire et n’est pas le cas pour les terrains de l’État.
 
@@ -1101,14 +1048,12 @@ Concernant la part de logements nécessaire à l’obtention de la décote, le l
 Le pouvoir réglementaire a également défini quatre étapes nécessaires à l’identification d’un terrain et à sa cession. Première étape, la prospection et l’établissement des listes régionales – la procédure est relativement conforme à ce que nous avions envisagé. Deuxième étape, la programmation – cette étape correspond à la volonté du législateur de mener les discussions en amont mais nous avons constaté quelques difficultés sur le terrain ; certaines questions se posent notamment sur la manière dont la vente doit être réalisée : l’État doit-il vendre directement à un bailleur, auquel cas il doit recourir à un appel d’offres susceptible de rallonger les délais, ou doit-il vendre à une collectivité qui elle-même procédera par la suite à une seconde vente, l’enchaînement des ventes conduisant également à rallonger les délais ? Il s’agit là de questions très concrètes que nous avons constatées sur le terrain et que devra gérer la CNAUF, présidée par M. Repentin et malheureusement créée un an et demi après la promulgation de la loi. Troisième étape, le calcul de la décote – nous avons identifié un certain nombre de blocages : le calcul de la décote fait en effet intervenir le préfet de région, le préfet de département, la direction départementale des territoires et de la mer (DDTM), la direction départementale des finances publiques (DDFIP). La multiplication des acteurs, l’absence de pouvoir hiérarchique entre eux et la relative autonomie de France Domaine, que les élus locaux connaissent bien, ne permet pas toujours une pleine efficacité. Certes, la loi a permis de réunir tous ces acteurs autour d’une même table – et ils nous remercient de cette transversalité – mais nous regrettons que les blocages que nous avons identifiés n’aient pu être levés. En effet, dès les auditions que j’avais menées en tant que rapporteure, j’avais pu constater que telles difficultés de dialogue existaient depuis les premières tentatives de mobilisation du foncier public, lancées par M. Benoît Apparu sous la précédente législature. L’un des objectifs de l’amendement ayant créé la CNAUF était justement de répondre à ces difficultés. Si la création de la CNAUF permet de résoudre en partie ces problèmes, force est de constater que nous avons perdu dix-huit mois. Nous espérons que le pouvoir exécutif dotera la CNAUF des moyens nécessaires à la réalisation de ses missions. Quatrième étape, la procédure de cession, qui nécessite une convention d’acquisition et un acte d’aliénation – sur ce point, des attitudes plus pragmatiques de certains acteurs seraient d’ailleurs utiles.
 
 <!-- p. 62 -->
-<!-- entete-page: — 63 — -->
 
 J’ai déjà évoqué la situation particulière des terrains des établissements publics, pour lesquels le taux de décote est fixé à 30 %, mais n’ai pas mentionné l’absence de l’Assistance publique - Hôpitaux de Paris (AP-HP). Au cours des débats parlementaires, il avait été établi que l’AP-HP serait concernée par cette réglementation. Ce n’est pour l’heure pas le cas même si l’on nous a promis la publication imminente d’un décret.
 
 Malgré mes propos parfois nuancés, je tiens à souligner que la mobilisation des services de l’État a été relativement rapide, le Premier ministre ayant pris une circulaire dès le 2 avril 2013, ce qui a permis de rassembler les administrations et les préfets autour de cet objectif. La plupart des préfets ont, dès 2013, publiés par arrêté des listes de terrains pouvant donner lieu à des décotes de droit. Si les listes ont été prises rapidement, leur contenu est quelque peu décevant : sur les vingt-deux listes publiées, on compte 264 terrains appartenant à l’État, pour un total de 5 millions de mètres carrés, soit 500 hectares. L’Île-de-France, avec 61 terrains, le Nord Pas-de-Calais avec 26 terrains, Midi-Pyrénées avec 20 terrains et Provence-Alpes-Côte d’Azur avec 19 terrains sont les quatre régions ayant recensé le plus grand nombre de terrains. Ces chiffres sont plutôt satisfaisants puisque, pour rappel, l’objectif était de se concentrer sur les zones tendues où les besoins sont les plus importants. Néanmoins, même si des arrêtés préfectoraux ont été publiés, il y a eu peu de concertation avec les acteurs du logement ni, parfois, avec les collectivités territoriales, que ce soit en amont ou en aval. On regrette également un manque de publicité autour de ces listes. Or, l’intérêt du dispositif ne consiste pas en la publication de listes mais en la construction de logements. Pour ce faire, il est nécessaire d’associer davantage les acteurs du logement et nous pensons qu’il existe sur ce point de fortes marges de progression. À mes yeux, la création tardive de la CNAUF explique aussi l’absence de concertation, les services administratifs ayant été quelque peu laissés à eux-mêmes.
 
 <!-- p. 63 -->
-<!-- entete-page: — 64 — -->
 
 Par ailleurs, ces listes doivent être vivantes, c’est-à-dire évoluer au fil des années, comme en témoigne d’ailleurs l’inscription de terrains dits ferroviaires en 2014. De plus, on regrette que les acteurs se soient concentrés sur la décote de droit, alors qu’il est tout à fait envisageable de prévoir une décote sur n’importe quel terrain public dès lors que l’acquéreur et le vendeur s’entendent sur le prix et le programme. De même, la décote n’est pas obligatoire et si les deux parties s’accordent, il n’est nul besoin de recourir à la procédure exposée précédemment. Nous avons été confrontés à un cas emblématique à Marseille : l’État, la ville de Marseille ainsi que la communauté urbaine étaient parvenues à un accord sur un programme de construction de logement mais tout le processus a été stoppé afin de se conformer à cette nouvelle procédure ! Il est donc nécessaire de poursuivre l’information et de partager davantage les bonnes pratiques, de sorte que toutes les régions travaillent efficacement.
 
@@ -1119,7 +1064,6 @@ Quelques autres difficultés ont été relevées et renvoient aux efforts néces
 De la même manière, aujourd’hui des opérations sont bloquées car des casernes, qui sont des logements et qui n’ont plus d’utilité, et dont la réhabilitation suffirait à les transformer en logements sociaux, ne peuvent pas bénéficier de la décote. En effet, comme la loi s’applique à « des opérations de démolition ou de restructuration », certains considèrent qu’elle ne peut pas s’appliquer à une simple réhabilitation. Ce serait dommage de devoir légiférer à nouveau pour préciser que la réhabilitation fait partie de la restructuration, alors qu’il y a plutôt consensus sur cette question.
 
 <!-- p. 64 -->
-<!-- entete-page: — 65 — -->
 
 Tout cela explique un bilan quantitatif assez inégal et limité. Il faudra attendre 2015 pour que le dispositif connaisse son rythme de croisière sur les terrains que nous sommes en train d’identifier. Aujourd’hui, 8 cessions ont été conclues avec décote : 7 terrains de l’État et un de RFF représentant près de 1000 logements dont la moitié environ de logements sociaux, avec des décotes allant de 15 % à 84 %. 8 autres cessions sont à venir très prochainement.
 
@@ -1138,7 +1082,6 @@ La mobilisation du foncier ferroviaire doit être encouragée sachant qu’une c
 M. le président François Brottes. Cet exposé est fort intéressant. Nous transmettrons le rapport d’application au Gouvernement avec une liste des 4 ou 5 points importants afin d’obtenir des réponses complémentaires rapides.
 
 <!-- p. 65 -->
-<!-- entete-page: — 66 — -->
 
 M. Jean-Marie Tetart, rapporteur. Je remercie ma collègue pour ses propos objectifs dont nous partageons le constat. Je vais en ce qui me concerne vous faire part de mon impression. La commande politique a été forte et les services fortement mobilisés pour mettre en œuvre le dispositif, avec parfois des excès au détriment d’autres volets de la politique du logement. Les résultats quantitatifs attendus sont assez proches de ceux des années 2000 : depuis 2000, le foncier public a en effet permis de créer 42 000 logements et l’objectif de la loi votée en 2013 est de construire 30 000 nouveaux logements d’ici cinq ans. En revanche, la meilleure communication entre les services est positive, de même que la méthode d’évaluation différente du prix des terrains lorsque l’on a un programme de logements. Cette petite révolution va rendre service aux aménageurs. En conclusion, l’accélération de la cession du foncier public consiste surtout en l’amélioration qualitative des projets plus qu’en la quantité. Pour l’instant, les logements ont été construits sur les terrains les plus faciles ou directement cessibles. Il faut donc s’attendre à une décroissance à l’avenir.
 
@@ -1151,7 +1094,6 @@ M. Daniel Goldberg. L’objectif et l’intérêt de la loi est qualitatif : men
 Mme Brigitte Allain. Je souhaite tout d’abord féliciter les services de l’État pour la publication rapide des décrets d’application. La part minimale de 75 % des constructions dédiées au logement répondait vraiment à une préoccupation. Pouvez-vous préciser les raisons des blocages et du peu d’opérations effectives aujourd’hui ? Le dispositif est parfois inefficace. En région
 
 <!-- p. 66 -->
-<!-- entete-page: — 67 — -->
 
 PACA par exemple, le préfet a lancé une dynamique. Existe-t-il des régions dans lesquelles aucune opération n’est menée et pourquoi ? Par ailleurs, l’objectif SRU de 25 % de logement social donne une vraie motivation mais a du mal à se mettre en œuvre. Pouvez-vous apporter des précisions à ce sujet ?
 
@@ -1166,12 +1108,10 @@ Deuxièmement, pensez-vous qu’il soit possible, au regard des règles d’urba
 Mme Audrey Linkenheld, rapporteure. Permettez-moi d’abord de vous remercier d’avoir épousé les thèses qui sont les nôtres. Alors que le législateur a parfois tendance à se concentrer sur l’élaboration de loi, sans se préoccuper de la manière dont elle vit par la suite, nous avons souhaité formuler un certain nombre de recommandations qui permettront, je l’espère, d’améliorer la situation du logement en France. Elles dépassent d’ailleurs le cadre de la mobilisation du foncier public ou de la modernisation de la loi SRU car la résolution de la crise du logement passe par des solutions plus larges. Comme Mme Frédérique Massat et le président Brottes l’ont d’ailleurs souligné, la résolution de la crise du logement passe surtout par la manière dont la question du logement est gérée sur nos territoires. Je rejoins d’ailleurs Mme Massat sur la création d’un interlocuteur spécifique. En ce qui me concerne, j’avais envisagé la création de « super-préfets » dédiés à ce sujet, au moins dans les zones tendues, et d’un délégué interministériel au logement chargé de la coordination de leurs actions. La transversalité et l’approche pragmatique sont souvent le meilleur moyen de parvenir à des solutions efficaces. Je précise à ce stade que la plupart des questions qui nous ont été posées trouveraient des réponses faciles et concrètes si elles étaient adressées à des élus locaux chargés de l’habitat ou de l’urbanisme, ce qui n’est pas garanti lorsque l’on s’adresse à un administrateur civil du ministère ou un fonctionnaire de la préfecture…Ceux-ci ont tendance à apporter des réponses réglementaires pas toujours pragmatiques, alors même que la loi permet une telle approche. À mon sens, même les préfets les plus mobilisés n’ont pas intégré toute la dimension du rôle qui leur est confié. Les préfets ont un rôle de conseil et d’arbitrage, ainsi que d’animation de la concertation entre l’État, les collectivités territoriales et les acteurs du logement. Ces échanges sont nécessaires pour le pilotage efficace de l’ensemble de la politique du logement sur nos territoires, au-delà même des questions de mobilisation du foncier public et des obligations de la loi SRU. Or, dans les faits, on constate que si les collectivités ont des échanges séparés avec l’État et avec les bailleurs, il est rare que l’État et les bailleurs se rencontrent et encore plus que les trois se réunissent.
 
 <!-- p. 67 -->
-<!-- entete-page: — 68 — -->
 
 Nous suggérons que la CNAUF puisse donner un certain nombre de réponses, notamment s’agissant de l’élaboration d’un guide de bonnes pratiques ou des modalités de libération des terrains appartenant à RFF – en théorie la décision est prise au niveau local mais les choses peuvent évoluer et la charte tripartite qui vient d’être publiée va dans le bon sens. À mon sens, c’est aussi à la CNAUF de s’attaquer aux blocages réglementaires liés à l’Agence nationale pour la rénovation urbaine (ANRU). À titre d’exemple, la CNAUF s’est récemment prononcé sur un cas à Caen, en indiquant qu’il n’y avait aucune incompatibilité avec les programmes de l’ANRU. S’agissant de la réhabilitation des casernes, il me semble qu’il n’est pas utile de légiférer à nouveau mais le sujet mérite d’être posé. Concernant la reconstitution ferroviaire, qui existe depuis la moitié du siècle dernier, elle a souvent du sens mais peut également se heurter au bon sens le plus élémentaire. Je pense en particulier à un cas rencontré dans les Yvelines : le bâtiment concerné accueille les locaux de la maison des syndicats dont le déplacement pose question, et bloque la finalisation de l’opération entre RFF et l’acquéreur. Même s’il est nécessaire de maintenir le principe la reconstitution ferroviaire, il me semble important d’adopter, dans ce cas, une position pragmatique.
 
 <!-- p. 68 -->
-<!-- entete-page: — 69 — -->
 
 Je dois reconnaître, madame Allain, que nous ne sommes pas en mesure de vous présenter un bilan exhaustif de la situation, n’ayant pas été en mesure de nous rendre dans les vingt-deux régions. Néanmoins, la CNAUF est chargé de l’élaboration d’une synthèse des bilans régionaux, qui fera d’ici quelques jours l’objet d’un rapport établi sous la responsabilité de M. Thierry Repentin. Comme vous pourrez le constater, nous avons longuement échangé et nous dressons des constats assez similaires. Les services du ministère sont fortement mobilisés et il a ainsi été demandé aux régions d’identifier cinq terrains prioritaires.
 
@@ -1182,14 +1122,12 @@ M. le président François Brottes. Merci de ces explications. Je vous propose d
 M. Jean-Marie Tetart, rapporteur. Cette seconde partie est donc consacrée au renforcement des obligations de construction de logement social. Comme chacun le sait, ce sujet a éclos en 2000 avec l’adoption de la loi SRU, qui fixait un taux de 20 % de logement social. La loi SRU a été complétée par la loi du 5 mars 2007 instaurant le droit au logement opposable, dite DALO, qui étendait cette obligation à l’échelle des EPCI au lieu des seules aires urbaines. La loi « Duflot » augmente le taux de logement social de 20 % à 25 % et ouvre la possibilité d’un quintuplement des pénalités lorsque les obligations ne sont pas respectées. Les deux décrets prévus par la loi ont été publiés le 24 juillet 2013, soit sept mois après la promulgation de la loi, ce dont nous pouvons nous satisfaire. Ils ont été complétés par une instruction du Gouvernement à destination des préfets de département en date du 27 mars 2014. Ce qu’il importe de souligner est que, dès l’été 2013, la cartographie des communes se voyant appliquer un objectif de 20 ou 25 % de logements sociaux a été définie, ce qui permettait aux préfets d’agir. Cette cartographie fixait également la liste des communes dans lesquelles le taux de 20 % était maintenu car la tension était moins forte. Par ailleurs, la loi avait également élargi le champ d’application de ce taux de 20 % aux communes « isolées » de plus de 15 000 habitants, ne faisant pas partie d’une agglomération ou d’un EPCI de plus de 50 000 habitants, mais connaissant une forte croissance démographique. Ces communes « isolées » sont au nombre de cinq. Mécaniquement, cette cartographie a conduit à l’augmentation de 10 % du nombre de communes soumises à ces obligations, soit 1 129 communes en 2014 contre 1 022 en 2012. Sur ce total, 759 communes sont soumises à un objectif à 25 %, plutôt en zone A et A bis, et 370 communes ont un objectif à 20 %, dont 5 communes isolées. Par ailleurs, la loi a eu pour effet d’appliquer les obligations de la loi SRU à des communes au seul motif qu’elles faisaient partie d’un EPCI, ce qui n’a pas été sans causer quelques difficultés. Ainsi certaines communes très rurales se trouvent brutalement soumises à des obligations fortes en termes de logement social, le taux de 20 % ou de 25 % s’appliquant selon leur situation géographique. À ce titre, la combinaison de la date de 2025 pour le rattrapage et du relèvement du taux légal à 25 % a pour conséquence de fixer des niveaux de production de logements sociaux beaucoup plus élevés que précédemment, et complexes à atteindre pour ces petites communes. Dans la vallée de la Seine, par exemple, un certain nombre de communes maraîchères avec un foncier en lamelles, chacun voit de quoi il s’agit, sont confrontées à de sérieuses difficultés pour mener à bien les opérations de remembrement. À mon sens, le Gouvernement devra veiller à accompagner ces communes ou adapter notre droit. De même, des inégalités de traitement au sein d’un même EPCI ont pu être constatées du fait d’un problème d’articulation entre les notions d’aire urbaine et d’EPCI. Des communes peuvent, en effet, faire à la fois partie d’une unité urbaine au sens de l’INSEE et d’un EPCI, qui n’ont pas les mêmes caractéristiques et donc pas les mêmes objectifs de production de logements sociaux. C’est le cas notamment dans l’agglomération de Saint-Nazaire, où La Baule et Saint-Nazaire n’ont pas les mêmes obligations car l’une de ces communes fait partie de l’aire urbaine et pas l’autre. Nous proposons donc de clarifier ce point, afin notamment de permettre aux maires de s’y retrouver et aux préfets d’être en mesure d’expliquer la loi. De manière générale, on constate néanmoins que les services de l’État ont été fortement mobilisés sur la question et ont, la plupart du temps, adopté une approche pragmatique qu’il faut saluer.
 
 <!-- p. 69 -->
-<!-- entete-page: — 70 — -->
 
 Nous pouvons indiquer aujourd’hui que les objectifs de rattrapage avant 2025 vont être très élevés, nécessités par des situations de tension de logements. Pour l’Île de France par exemple, l’augmentation des objectifs de rattrapage se mesure à 180 % et en Gironde à 85 %. Ceci est l’effet mécanique de la combinaison d’une date à 2025 et d’une augmentation du pourcentage. De plus, la loi a requis que 30 % des logements sociaux soient en PLAI, ce qui est une contrainte supplémentaire.
 
 D’une manière générale, les communes se sont mises en mouvement, y compris avant la promulgation de la loi. Il y avait déjà environ 60 % des communes qui étaient en situation de satisfaire leurs objectifs ou de ne plus être en situation de carence. La menace du quintuplement a un effet sur de nombreuses communes, mais ne fait pas d’effet sur les communes très résistantes notamment en région PACA, où certaines communes ont toujours peu de logements sociaux et annoncent qu’elles préfèrent payer le quintuplement malgré la baisse de la dotation de fonctionnement. Ce dispositif aura toutefois un effet dissuasif in fine.
 
 <!-- p. 70 -->
-<!-- entete-page: — 71 — -->
 
 La majoration du prélèvement est applicable dès 2015. Cela a été un choc et a été compris comme une menace. Pour l’instant, les préfets ont appliqué avec pragmatisme et sagesse leur possibilité d’appliquer ce coefficient 5. Il faut aussi noter que les préfets de région ont tenu à harmoniser les prises de position des préfets de département par la tenue de conférences de coordination.
 
@@ -1204,7 +1142,6 @@ Enfin, la loi a ouvert aux préfets la possibilité d’utiliser le droit de pr�
 Pour résumer, les principales conclusions du rapport sur l’application de la loi sont : une application rapide qui a permis d’avancer rapidement avec une cartographie réalisée dès l’été 2013 ; des préfets qui se sont mobilisés ; des effets mécaniques de la loi qui posent des problèmes dans les petites communes et des incohérences entre les intercommunalités et les aires urbaines ; des prélèvements au taux quintuplé que dans un nombre de cas restreints ; et ce défaut principal que nous observons sur l’affectation du prélèvement majoré au fonds national qu’il faudrait réorienter sur l’aide à la pierre local.
 
 <!-- p. 71 -->
-<!-- entete-page: — 72 — -->
 
 M. le président François Brottes. Merci Monsieur le rapporteur pour la clarté de vos conclusions. Je passe la parole à vos collègues.
 
@@ -1223,7 +1160,6 @@ Mme Brigitte Allain. Merci pour ce rapport qui, comme le précédent, nous écla
 Je voudrais revenir sur la question des EPCI et sur les obligations nouvelles reposant sur un certain nombre de petites communes. Ce questionnement concerne le foncier agricole. Il faut être très vigilant sur tout changement d’affectation. Je rappelle que la loi ALUR consacre une partie sur la réhabilitation des logements en centre bourg. Ces observations sont aussi valables pour les petites communes. Nous voyons partout, en milieu rural ou urbain, des petites communes où il y a encore beaucoup de logements vides et fermés alors que nous voyons fleurir des maisons neuves un peu partout autour, rognant sur le foncier agricole.
 
 <!-- p. 72 -->
-<!-- entete-page: — 73 — -->
 
 Concernant la question des logements très sociaux, vous proposez de réaffecter les fonds du FNDOLLTS en disant que les enveloppes ne sont pas consommées. Mais ce n’est pas parce qu’il n’y a pas eu de réponses à l’appel à projets, qu’il n’y a pas de besoins. La réaffectation est une partie de la solution. Mais s’il n’y a pas de projets locaux, il faudrait plutôt aller vers une injonction.
 
@@ -1236,7 +1172,6 @@ M. Hervé Pellois. Concernant les nouvelles communes qui ont des obligations à 
 M. le président François Brottes. Je fais une remarque concernant le débat sur le commissaire ou le délégué régional au logement. S’il est créé un agent spécifique, je crains que les services préfectoraux ne se sentent démobilisés ce qui serait dommage tant ils ont su développer une approche créative. J’observe que dans les départements, ruraux ou urbains, les préfets ont « pris le taureau par les cornes » pour faire remonter les injonctions nécessaires pour que chacun respecte les obligations imposées par la loi. Cette dissuasion fait réagir, parfois avec dramatisation, à tel point qu’un maire, dans mon département de l’Isère, s’est mis en grève de la faim. Je veux rendre hommage aux services de l’État qui agissent avec pragmatisme et apportent des réponses pour adapter les sanctions aux situations locales en fonction de la nature du foncier, des risques naturels ou industriels... Ils notent la volonté réelle des collectivités locales de s’inscrire dans la démarche et ne relèvent pas simplement des chiffres. La loi permet justement cette souplesse dans l’interprétation. Les fonctionnaires de l’État ne se positionnent pas comme des exécutants mais ont un rôle de conseil, d’expertise auprès des mairies. J’ai trouvé des fonctionnaires extrêmement motivés et prenant du plaisir dans le métier qu’ils font. C’est la raison pour laquelle je souhaite que ce rapport soit envoyé à tous les préfets pour que leurs services puissent voir ce que les parlementaires pensent de leur travail. Un tel encouragement pourrait être intéressant comme vous l’avez très justement évoqué tout à l’heure M. le rapporteur.
 
 <!-- p. 73 -->
-<!-- entete-page: — 74 — -->
 
 Mme Audrey Linkenheld, rapporteure. Sur ce volet, nous sommes également en phase avec le rapporteur Jean-Marie Tetart. Nous avons constaté au cours de nos travaux qu’à la différence de la mobilisation du foncier public, la première loi SRU en est désormais à 15 ans d’application et que cela se ressent sur le terrain. Les pratiques ont donc largement eu le temps de se diffuser et de s’améliorer. Le futur délégué local ou national, je le vois comme un chef de projet pour faire vivre encore plus la créativité, la transversalité et certainement pas pour l’étouffer. Les principes de la loi SRU, malgré sa réforme par la loi de 2013, continuent d’exister, en particulier son interprétation souple faisant qu’il y a les chiffres d’un côté mais également les circonstances locales de l’autre. Ainsi, si la fourchette des prélèvements va de zéro à cinq, c’est bien pour que les acteurs s’inscrivent dans cette fourchette et tiennent compte des cas particuliers. Les préfets jouent bien leur rôle même si des pratiques parfois inégales ont pu être constatées. Les bonnes pratiques doivent être échangées en particulier dans le cadre de la commission nationale SRU pour faire gagner du temps. Pour poursuivre sur l’effort de pédagogie, il ne faudrait pas que les améliorations apportées par la loi de 2013 aux dispositions SRU percutent le consensus établi. Il existe, et existera toujours, des maires récalcitrants mais d’autres sont désormais sur la bonne voie. Il y a une nécessité de leur réexpliquer que les prélèvements ne viennent pas uniquement sanctionner les mauvaises pratiques mais sont là pour compenser le fait que certains aient des logements sociaux sur leur territoire mais pas d’autres. Pour reprendre l’exemple de Mme Allain, il convient d’avoir un raisonnement à la fois communal et intercommunal. Il est tout à fait possible de considérer qu’une commune ne respectera jamais son quota en raison des caractéristiques de son foncier. Mais cette situation ne doit pas l’empêcher de mettre au pot commun à travers ces fameux prélèvements qui viennent se verser à l’EPCI qui a la charge de la politique du logement. Les EPCI peuvent alors se servir de ces prélèvements pour réhabiliter les centre-bourgs anciens et faire en sorte que les logements vacants anciens soient occupés. C’est l’esprit de cette loi, qu’il faut rappeler parce que ça n’est pas encore tout à fait compris, ce qui implique un effort de pédagogie de la part du Gouvernement et de ses représentants locaux.
 
@@ -1245,7 +1180,6 @@ M. le président François Brottes. Je suis inquiet au sujet de l’avenir des C
 M. Jean-Marie Tetart, rapporteur. Une remarque sur les petites communes. En Ile-de-France, 45 nouvelles communes sont entrées dans le dispositif SRU par le fait des EPCI dont 15 comptent à peine plus de 1 500 habitants. Je comprends que ces dernières puissent être soumises à cette obligation mais je constate la difficulté de passer de l’absence d’obligation de solidarité à des obligations à remplir avant 2025. Ces obligations s’inscrivent en plus dans un contexte tendu pour les finances locales. On crée un problème difficile. Par exemple, une commune de 2 000 habitants doit engager la construction ou la réhabilitation de 525 logements sociaux avant 2025. La première période triennale peut s’avérer difficile car la création de ces logements sociaux nécessite de modifier le PLU, d’acheter les terrains etc. La première période triennale devrait être une période de préparation et d’adaptation. Il faut laisser le temps aux communes de trouver un bailleur social qui accepte de faire des opérations de seulement dix lots. Dans mon agglomération, j’ai dû faire appel à un bailleur social en lui demandant de réaliser 250 logements sur dix ou trente opérations en lui proposant de toutes les réaliser. Il faut laisser le temps de s’organiser. Pour répondre à Mme Allain, je n’ai aucune difficulté sur la question de la restauration du patrimoine avec des baux à rénovation mais j’insiste sur la difficulté à réaliser le montage d’un bail à construction ou à rénovation. Cette opération peut prendre trois ans. Il y a donc nécessité de donner aux petites communes un triennal de préparation.
 
 <!-- p. 74 -->
-<!-- entete-page: — 75 — -->
 
 Pour répondre à la question des logements réhabilités, s’ils sont conventionnés en PLAI, on peut trouver dans le stock existant des logements après les avoir changés d’affectation et leur faire bénéficier de baux de réhabilitation. Ils comptent dans la catégorie des nouveaux logements sociaux. Sur la question du FNDOLLTS,  nous avons proposé tout à l’heure que les 11 millions d’euros soient réaffectés à l’aide aux logements les plus sociaux. Ne faut-il pas garder une petite partie pour l’expérimentation dans le cadre d’un appel à projet plus restreint ? Pourquoi pas mais pour répondre à votre inquiétude, nous n’avons pas essayé de désaffecter le prélèvement majoré du logement très social. C’est simplement sur le mode opératoire que l’on s’interrogeait. Sur le zonage des aides au logement, c’est aux préfets de décider car c’est eux qui voient les besoins et s’il y a besoin d’équilibrer une opération. Il est difficile de régler cette question au niveau national.
 
@@ -1254,7 +1188,6 @@ M. Hervé Pellois. Le ministère a son mot à dire tout de même.
 M. le président François Brottes. Je tiens une nouvelle fois à féliciter nos rapporteurs, qui sont allés sur le terrain, pour leur travail. C’est ainsi que je conçois la fonction de contrôle du Parlement. Je regrette parfois que nos collègues qui votent les lois ne s’intéressent pas autant à leur application. Nous sommes élus pour montrer que notre travail sert aussi à quelque chose. Merci pour votre travail dont le Gouvernement et les préfectures vont être informées. La séance est levée.
 
 <!-- p. 76 -->
-<!-- entete-page: — 77 — -->
 
 # LISTE DES PERSONNES AUDITIONNÉES
 
@@ -1305,7 +1238,6 @@ M. Emmanuel Heyraud, directeur à la cohésion sociale et au développement urba
 M. Jean-Louis Dumont, président
 
 <!-- p. 77 -->
-<!-- entete-page: — 78 — -->
 
 # Conseil supérieur du notariat
 
@@ -1366,7 +1298,6 @@ Mme Brigitte Bariol, déléguée générale
 Mme Mireille Ferri, vice-présidente
 
 <!-- p. 78 -->
-<!-- entete-page: — 79 — -->
 
 # Fédération des promoteurs immobiliers de France (FPI)
 
@@ -1417,7 +1348,6 @@ Mme Lydie Launay, chercheuse à la Chaire Ville et Immobilier, Université Paris
 * Ces représentants d’intérêts ont procédé à leur inscription sur le registre de l’Assemblée nationale, s’engageant ainsi dans une démarche de transparence et de respect du code de conduite établi par le Bureau de l’Assemblée nationale.
 
 <!-- p. 80 -->
-<!-- entete-page: — 81 — -->
 
 # LISTE DES PERSONNES AUDITIONNÉES
 
@@ -1468,7 +1398,6 @@ Ville de Bordeaux
 Communauté urbaine de Bordeaux
 
 <!-- p. 81 -->
-<!-- entete-page: — 82 — -->
 
 # Déplacement à la préfecture d’Île-de-France le 14 octobre 2014
 
@@ -1523,7 +1452,6 @@ M. Michel Bonord, directeur général de la SPL Euralille
 M. Fabrice Veyron Churlet, directeur opérationnel de la SPL Euralille
 
 <!-- p. 82 -->
-<!-- entete-page: — 83 — -->
 
 Commission départementale SRU présidée par M. Kléber Arhoul, préfet délégué pour l’égalité des chances auprès du préfet de la région Nord-Pas de Calais et Mme Amale Benhima, responsable du service habitat de la DDTM du Nord
 

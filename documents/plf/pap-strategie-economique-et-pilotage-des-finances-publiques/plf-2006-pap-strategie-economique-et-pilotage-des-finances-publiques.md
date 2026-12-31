@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: DBGNORMALMSNSG.doc 30/09/05 09:32 -->
 
 # Projet de loi de finances
 
@@ -99,12 +98,10 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: PLF 2006 Mission : Stratégie économique et pilotage des finances publiques -->
 
 # Récapitulations des crédits et des emplois de la mission
 
 <!-- p. 6 -->
-<!-- entete-page: PLF 2006 Mission : Stratégie économique et pilotage des finances publiques -->
 
 <!-- tableau id=p006-t163 pages=6 -->
 - **Titre** : Récapitulation des crédits et des emplois par programme
@@ -118,7 +115,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2006 Mission : Stratégie économique et pilotage des finances publiques -->
 
 <!-- tableau id=p007-t153 pages=7 -->
 - **Titre** : Récapitulation des crédits par programme et action
@@ -142,7 +138,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: PLF 2006 Mission : Stratégie économique et pilotage des finances publiques -->
 
 <!-- tableau id=p008-t154 pages=8 -->
 - **Titre** : Présentation des crédits par programme et titre
@@ -172,14 +167,12 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
 
 # Programme 221 :
 
 # Stratégie économique et financière et réforme de l’État
 
 <!-- p. 10 -->
-<!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
@@ -212,7 +205,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -243,7 +235,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
 
 <!-- tableau id=p012-t131 pages=12 -->
 - **Titre** : Présentation des crédits par titre et catégorie
@@ -264,7 +255,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
 
 #### Évaluation des dépenses fiscales1
 
@@ -286,7 +276,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 [^1]: 1 Les dépenses fiscales sont décrites dans le tome II de l’annexe au projet de loi de finances intitulée « Évaluation des voies et moyens ». Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier et précisées dans le projet annuel de performances. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure, la lettre « ε »signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de cette annexe, mais figure en revanche dans le tome II de l’annexe « Évaluation des voies et moyens ».
 
 <!-- p. 14 -->
-<!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
@@ -316,7 +305,6 @@ Action n°04 (10,78%)
 Action n°05 (43,05%)
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
 
 ### Présentation du programme
 
@@ -353,7 +341,6 @@ Le programme est structuré en 5 actions :
 - Modernisation de l’État, qui correspond aux moyens alloués à la nouvelle DGME, à partir de la reconfiguration de quatre structures existantes. Elle identifie les sujets liés à l’amélioration de la qualité du service rendu aux usagers et la recherche d’une utilisation plus performante de l’argent public, notamment par des actions de réforme de la gestion publique et de fonctions d’audit et de conseil avec le relais des réseaux de gestionnaires ministériels ;
 
 <!-- p. 16 -->
-<!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
 
 - Systèmes d’information financière de l’État, qui correspond aux moyens alloués à l’AIFE pour financer les systèmes d’information budgétaire, financière et comptable de l’État.
 
@@ -392,7 +379,6 @@ Cette finalité concentre les activités nécessitant une expertise financière 
 L’objectif qui dicte l’action de la DGTPE est de stimuler la croissance de l’économie française, de défendre ses intérêts dans une économie globalisée, avec le souci de protéger les épargnants, les emprunteurs, les investisseurs et les assurés.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
 
 Dans ce cadre, la DGTPE contribue ainsi plus particulièrement :
 
@@ -451,7 +437,6 @@ Enfin, comme les Gouvernements et la société civile militent en faveur d’une
 Cette action retrace les moyens en personnel et de fonctionnement nécessaires à l’ensemble de ces activités.
 
 <!-- p. 18 -->
-<!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
 
 Les politiques d’interventions et celles faisant l’objet de dispositions spécifiques de la LOLF (crédits évaluatifs et comptes spéciaux) sont retracées par ailleurs au sein d’autres programmes.
 
@@ -480,7 +465,6 @@ Pouvoir en permanence rendre compte au Gouvernement de la situation budgétaire 
 Clairement distinguées dans leurs finalités, leurs modalités d’action et leurs structures, la direction du budget et la DGME devront agir de manière étroitement coordonnée.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
 
 ##### Action n° 03 : Elaboration de la législation fiscale
 
@@ -517,7 +501,6 @@ Elle contribue à l’élaboration de la norme fiscale au plan international. El
 juillet 2005. Cette direction sera constituée par restructuration de la délégation de la modernisation de la gestion publique et des structures de l’État (DMGPSE), de la délégation aux usagers et aux simplifications administratives (DUSA), d’une partie de la direction de la réforme budgétaire (DRB) et de l’agence pour le développement de l'administration électronique (ADAE). La DGME sera chargée d’assister les ministères dans l’élaboration de leurs stratégies de réforme, de leur apporter un appui méthodologique dans leur mise en œuvre et d’animer les travaux interministériels de réforme de la gestion publique.
 
 <!-- p. 20 -->
-<!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
 
 La modernisation de l’État comporte deux axes principaux :
 
@@ -568,7 +551,6 @@ Dans le droit fil de la LOLF, les nouveaux systèmes d’information vont transf
 Le projet « Palier 2006 » lancé en juin 2004, doit permettre, avec les applications informatiques préexistantes, la gestion en mode LOLF de la loi de finances 2006 qui, pour la première fois, aura été votée par missions, programmes et actions avec une présentation et une gestion des crédits en autorisations d’engagements (AE) et crédits de paiement (CP).
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
 
 Le « Palier 2006 » permettra :
 
@@ -627,7 +609,6 @@ Pour la définition et la mise en place des nouveaux systèmes d’information, 
 L’AIFE conduit ses travaux sous l’autorité du Comité d’orientation stratégique placé auprès du Ministre de l’Économie des Finances et de l’Industrie. Cette instance de gouvernance des systèmes d’information budgétaire, financier et comptable de l’État associe les directeurs des affaires financières de cinq ministères, le délégué à la modernisation de la gestion publique et des structures de l’État, les directeurs du Budget, de la Comptabilité publique, de la Réforme Budgétaire et des Affaires juridiques ainsi que des représentants des services déconcentrés.
 
 <!-- p. 22 -->
-<!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
 
 L‘ensemble des directeurs des affaires financières participent au comité directeur, présidé par le Directeur de
 
@@ -678,7 +659,6 @@ Cet objectif sera évalué à l’aide de deux indicateurs :
 -Sur la fiabilité des prévisions de recettes fiscales, l’indicateur présente l’écart entre les prévisions de l’année précédente et les réalisations.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
 
 <!-- tableau id=p023-t107 pages=23 -->
 - **Titre** : Indicateur n° 1 : Fiabilité comparée, au vu des réalisations, des prévisions du Gouvernement présentées dans le RESF et de celles des instituts de conjoncture.
@@ -719,7 +699,6 @@ Chaque année, la Direction de la Législation Fiscale met à jour le Code Gén�
 Le second sous-indicateur retient le pourcentage de textes d’application publiés dans le délai de 6 mois après l’entrée en vigueur du texte appliqué. Il traduit ainsi les efforts réalisés par l’administration pour garantir, dans les meilleurs délais, l’applicabilité des dispositions fiscales adoptées par le Parlement.
 
 <!-- p. 24 -->
-<!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
 
 <!-- tableau id=p024-t097 pages=24 -->
 - **Titre** : Indicateur n° 1 : Délais de codification et de production des textes d’application.
@@ -750,7 +729,6 @@ L’objectif porte en conséquence sur l’amélioration de la qualité de cette
 Le premier indicateur mesure la réduction du flux de directives non transposées dans les délais et le second indicateur la diminution du stock de directives non transposées dans les délais. La lecture des résultats des années antérieures montre que l’effort de transposition porte dans un premier temps sur la résorption du stock de directives à transposer. L’objectif est de parvenir en 2008 à un apurement complet du stock et la transposition des directives l’année même où les délais de transposition arrivent à échéance. Il convient néanmoins de relever que le calendrier des transpositions par voie législative peut échapper aux services qui ne maîtrisent pas l’inscription à l’ordre du jour parlementaire.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
 
 <!-- tableau id=p025-t107 pages=25 -->
 - **Titre** : Indicateur n° 1 : Pourcentage de directives dont la date limite de transposition a été dépassée en cours d’année sans transposition.
@@ -791,7 +769,6 @@ L’indicateur est construit à partir d’un tableau de bord des textes de tran
 ###### La DGME, dont la création a été annoncée par le ministre délégué au budget et à la réforme de l’État le 27 juillet 2005, sera chargée d’animer et de conduire, en liaison avec les ministères, les travaux interministériels de modernisation de la gestion
 
 <!-- p. 26 -->
-<!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
 
 publique : simplification du droit, simplification des relations des usagers avec l’administration, réflexion sur le mode de fonctionnement des services de l’État et la manière dont les procédures sont mises en œuvre, développement de la démarche de « contrats de performance », renforcement du pilotage des politiques publiques, amélioration de la gestion des fonctions de soutien et pilotage des travaux de ré-ingénierie des processus.
 
@@ -834,7 +811,6 @@ L’indicateur « État d’avancement du programme Adèle » rend compte de l�
 Au-delà de l'existence même d'une offre nombreuse et attractive, il convient de s'assurer qu'elle répond réellement aux attentes des utilisateurs. A cette fin, un des indicateurs proposés sera le taux de dématérialisation des échanges avec les usagers, c’est-à-dire le pourcentage des échanges entre usagers et administrations réellement effectués sous forme dématérialisée. Une décomposition du taux est mise en place pour distinguer la dématérialisation des feuilles de soins, dont le volume très important (1,3 milliard par an) « écraserait » l'évolution des autres échanges
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
 
 <!-- tableau id=p027-t149 pages=27 -->
 - **Titre** : Indicateur n° 1 : Etat d’avancement du programme ADELE
@@ -880,7 +856,6 @@ L’agence a ainsi vocation à devenir, au sein de l’administration, un vérit
 L’A.I.F.E. fera procéder à compter de 2006 à une enquête semestrielle de satisfaction auprès de l’ensemble des bénéficiaires de ses services.
 
 <!-- p. 28 -->
-<!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
 
 <!-- tableau id=p028-t097 pages=28 -->
 - **Titre** : Indicateur n° 1 : Indice de satisfaction des bénéficiaires des prestations de l’A.I.F.E.
@@ -897,7 +872,6 @@ L’A.I.F.E. fera procéder à compter de 2006 à une enquête semestrielle de s
 Définition et source de l’indicateur : note en points sur la base d’une enquête semestrielle de satisfaction par une instance indépendante de l’A.I.F.E.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
 
 ## Projet annuel de performances :
 
@@ -943,7 +917,6 @@ La colonne « variation 2006/2005 » du tableau ci-dessus comprend :
 \2. le transfert de 117 emplois en provenance des services généraux du Premier ministre (Réforme de l’Etat).
 
 <!-- p. 30 -->
-<!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
 
 Ce schéma d’emplois se traduit par une augmentation des crédits du programme de 11,34 M€ dont 9,2 M€ au titre du transfert précité.
 
@@ -998,7 +971,6 @@ Compte tenu du caractère prioritaire de la mise en place du programme CHORUS, d
 Le résultat obtenu par l’application des coûts d’entrée et de sortie diffère du solde du schéma d’emploi pour l’année 2006. En effet, les mouvements liés aux changements de catégorie par concours internes ou liste d’aptitude doivent être appréhendés, non pas sur la base de ces coûts mais seulement en terme de coût marginal lié à la promotion.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
 
 ##### AUTRES EFFETS DE STRUCTURE
 
@@ -1042,7 +1014,6 @@ S’agissant de l’action n° 05, le SCN Agence pour l’informatique financiè
 Concernant la répartition des effectifs de l’AIFE, tous les agents actuellement affectés sur le « Palier 2006 », dont « ACCORD-LOLF », seront maintenus pour couvrir les besoins induits par la stabilisation du système « Palier 2006 » sur toute l’année.
 
 <!-- p. 32 -->
-<!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
 
 La mise en chantier de CHORUS nécessitera un renforcement des moyens en expertise fonctionnelle et en conception pour lequel l’AIFE envisage le recrutement de 30 ETPT contractuels de niveau A+ et A.
 
@@ -1086,7 +1057,6 @@ Cette action supporte 649 ETPT de la direction générale du Trésor et de la po
 Sur ces 649 ETPT, 60 sont affectés à l’Agence des participations de l’Etat et 31 à l’Agence de la dette.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -1133,7 +1103,6 @@ S’agissant de l’IEDOM, la convention du 1er octobre 2002 signée avec l’É
 L’Etat devrait par ailleurs être amené à compenser les charges de l’Institut d’émission d’Outre-Mer (IEOM) liées à l’extension dans les collectivités d'outre-mer (ex-TOM : Wallis-et-Futuna et la Nouvelle-Calédonie) du dispositif de lutte contre le surendettement dont l’IEOM devrait assurer le secrétariat.
 
 <!-- p. 34 -->
-<!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
 
 ###### Audits, études économiques et financières (5,3 M€ en AE et en CP) :
 
@@ -1177,7 +1146,6 @@ Sur le présent programme est inscrite une dotation de modernisation des outils 
 -la participation à des réseaux internationaux de responsables en matière de finances publiques afin d’alimenter les travaux de la direction d’approches extérieures.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
 
 ##### Action n° 03 : Elaboration de la législation fiscale
 
@@ -1214,7 +1182,6 @@ A ce stade, et à titre conservatoire, l’intégralité des ETPT et des moyens 
 Cette action supporte 161 ETPT affectés à la direction générale de la modernisation de l’Etat (DGME) : 44 emplois proviennent de la direction de la réforme budgétaire (DRB), 117 emplois ont été transférés à partir du budget des services généraux du Premier ministre et correspondent aux personnels des services chargés de la réforme de l’Etat (Agence pour le développement de l’administration électronique, ADAE ; Délégation aux usagers et aux simplifications administratives, DUSA ; Délégation à la modernisation de la gestion publique et des structures de l’Etat, DMGPSE).
 
 <!-- p. 36 -->
-<!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -1252,7 +1219,6 @@ La dotation de fonctionnement prévue pour 2006, d’un montant de 42,887 M€ e
 Cette action supporte 200 ETPT affectés au Service à compétence nationale « Agence pour l’informatique financière de l’Etat » (AIFE).
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -1299,7 +1265,6 @@ L’AIFE conduit au niveau interministériel la mise en œuvre des grands chanti
 Ainsi, l’AIFE, dans le cadre de la mise en œuvre de la LOLF au 1er janvier 2006, a lancé au cours de l’été 2004 le projet Palier 2006 destiné à couvrir dès le 1er janvier 2006  les besoins essentiels de la LOLF en adaptant les applications existantes de gestion budgétaire, les applications de comptabilité générale et de centralisation gérées par l’Agence Comptable Centrale du Trésor et l’infocentre territorial India.
 
 <!-- p. 38 -->
-<!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
 
 Par ailleurs, le projet CHORUS, destiné à remplacer à partir de 2008-2009, l’ensemble des applications existantes (ACCORD-LOLF, NDL, et centralisation comptable notamment) a été lancé à la fin du premier semestre 2005.
 
@@ -1342,7 +1307,6 @@ La cible attendue de ce dispositif est la mise en œuvre opérationnelle d’un 
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
 
 Il est précisé que :
 
@@ -1383,7 +1347,6 @@ Les autres dotations inscrites sur le titre III correspondent à des dépenses a
 Enfin, il est précisé que les dépenses de personnel (titre 2) ont été budgétisées en AE = CP, conformément à l’article 8 de la LOLF.
 
 <!-- p. 40 -->
-<!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
 
 ## Projet annuel de performances :
 
@@ -1426,7 +1389,6 @@ La modification du statut de la CCAMIP a impliqué une adaptation de la situatio
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -1475,7 +1437,6 @@ AIDE ÉCONOMIQUE  ET FINANCIÈRE AU
 DÉVELOPPEMENT
 
 <!-- p. 42 -->
-<!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
 
 <!-- tableau id=p042-t136 pages=42 -->
 - **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
@@ -1522,7 +1483,6 @@ Elle concentre ainsi les activités nécessitant une expertise financière pour 
 -mettre en œuvre les décisions du gouvernement qui intéressent la politique économique et financière de l’État et la préservation de ses intérêts patrimoniaux (gestion des participations financières, de la dette et de la trésorerie de l’État) ;
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
 
 ainsi que les moyens budgétaires qui y sont associés.
 
@@ -1605,14 +1565,12 @@ Soit :
 -100% du montant inscrit pour la future direction générale de la modernisation de l’Etat (DGME) sur l’action « Modernisation de l’Etat ».
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2006 Programme 220 : Statistiques et études économiques -->
 
 # Programme 220 :
 
 # Statistiques et études économiques
 
 <!-- p. 46 -->
-<!-- entete-page: PLF 2006 Programme 220 : Statistiques et études économiques -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
@@ -1645,7 +1603,6 @@ Soit :
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2006 Programme 220 : Statistiques et études économiques -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -1676,7 +1633,6 @@ Soit :
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: PLF 2006 Programme 220 : Statistiques et études économiques -->
 
 <!-- tableau id=p048-t131 pages=48 -->
 - **Titre** : Présentation des crédits par titre et catégorie
@@ -1703,7 +1659,6 @@ Soit :
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2006 Programme 220 : Statistiques et études économiques -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
@@ -1733,7 +1688,6 @@ Action n°04 (3,66%)
 Action n°05 (24,19%)
 
 <!-- p. 50 -->
-<!-- entete-page: PLF 2006 Programme 220 : Statistiques et études économiques -->
 
 ### Présentation du programme
 
@@ -1784,7 +1738,6 @@ L’action Formation regroupe les écoles supérieures de statisticiens-économi
 Enfin, l’action Soutien regroupe les fonctions de direction, de gestion des moyens, de communication et de formation continue lorsqu’elles bénéficient indistinctement à l’ensemble des actions.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2006 Programme 220 : Statistiques et études économiques -->
 
 ### Présentation des actions
 
@@ -1835,7 +1788,6 @@ Depuis 2004 cette opération est annualisée avec une enquête exhaustive tous l
 Elle mobilise pendant trois mois, pour la phase de collecte, l’intervention d’agents recenseurs recrutés par les collectivités locales qui reçoivent à cet effet une dotation particulière.
 
 <!-- p. 52 -->
-<!-- entete-page: PLF 2006 Programme 220 : Statistiques et études économiques -->
 
 ##### Action n° 02 : Information sur les entreprises et synthèses économiques
 
@@ -1888,7 +1840,6 @@ Cette composante regroupe trois types de travaux d’étude et d’enquête, men
 - les investigations démographiques mobilisant notamment les données d’état civil et les résultats d’enquêtes spécifiques sur la population française ;
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2006 Programme 220 : Statistiques et études économiques -->
 
 - les enquêtes auprès des ménages à périodicité de quatre à dix ans relatives à des politiques publiques : santé, éducation, logement, budget des familles, etc. ;
 
@@ -1935,7 +1886,6 @@ engagés pour le support informatique, tout particulièrement les infrastructure
 Enfin, la communication générale de l’Institut et l’activité de formation dispensée aux agents dans le cadre de la formation continue, lorsqu’elle n’est pas dédiée à la réalisation d’une opération particulière, incluant à ce titre l’ensemble des activités du Centre de formation INSEE de Libourne (CEFIL), sont partie prenante de l’action de soutien.
 
 <!-- p. 54 -->
-<!-- entete-page: PLF 2006 Programme 220 : Statistiques et études économiques -->
 
 ##### Objectifs et indicateurs
 
@@ -1980,7 +1930,6 @@ Ces objectifs, sans couvrir l’intégralité du programme, sont représentatifs
 Le délai de fourniture des données économiques globales relatives à la France est essentiel au pilotage macroéconomique national, européen et international.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2006 Programme 220 : Statistiques et études économiques -->
 
 - Pour une part, cet objectif vise la qualité et la rapidité de la production des informations de comptabilité nationale (indicateur n° 1).
 
@@ -2034,7 +1983,6 @@ Source des données :
 -Publication des « Info-rapides » sur le site Internet de l’INSEE (Livraisons). -Publication des Press-release d’Eurostat.
 
 <!-- p. 56 -->
-<!-- entete-page: PLF 2006 Programme 220 : Statistiques et études économiques -->
 
 ###### Objectif n° 2 (du point de vue de l’usager) : Améliorer, d’ici 2008, la précision des estimations de population par commune.
 
@@ -2077,7 +2025,6 @@ Source des données : INSEE-fichiers de gestion SIRENE.
 L’objectif consiste à fournir à un très large public des analyses permettant de quantifier les performances économiques. Il s’agit de couvrir, par des analyses quantitatives sectorielles fiables, les problématiques prioritaires de l’industrie française.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2006 Programme 220 : Statistiques et études économiques -->
 
 L’indicateur montre comment les études publiées couvrent les problématiques identifiées d’évolution de l’industrie française et contribuent au diagnostic des enjeux économiques. Sa qualité suppose une bonne identification des attentes des utilisateurs ; son amélioration (à définition constante) témoignera de la capacité des services concernés à répondre aux attentes prioritaires des utilisateurs de ces analyses.
 
@@ -2122,7 +2069,6 @@ Source des données : SESSI-fichiers de gestion.
 La fiabilité des résultats obtenus à partir des enquêtes par sondage réalisées auprès de ménages dépend de la quantité d’information collectée. L’indicateur reflète l’efficience globale des concepteurs, des informaticiens, des gestionnaires et des enquêteurs de l’INSEE. La stabilité de l’indicateur traduit le maintien de la qualité des enquêtes pour un coût donné.
 
 <!-- p. 58 -->
-<!-- entete-page: PLF 2006 Programme 220 : Statistiques et études économiques -->
 
 <!-- tableau id=p058-t107 pages=58 -->
 - **Titre** : Indicateur n° 1 : Variation du ratio : volume de l’information collectée / coût direct global des enquêtes auprès des ménages.
@@ -2164,7 +2110,6 @@ Cet indice mesure les positions relatives de l’ENSAE et de l’ENSAI en compar
 Source des données : enquête « premier emploi ».
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2006 Programme 220 : Statistiques et études économiques -->
 
 ## Projet annuel de performances :
 
@@ -2212,7 +2157,6 @@ La colonne « variation 2006/2005 (-639 ETPT) du tableau ci-dessus comprend :
 - la mise en œuvre des mesures transversales décidées dans le cadre du PLF 2006 au titre des mises à disposition des fonctionnaires de l’Etat auprès d’organismes tiers, qui porte sur – 12 emplois ;
 
 <!-- p. 60 -->
-<!-- entete-page: PLF 2006 Programme 220 : Statistiques et études économiques -->
 
 - le transfert d’emplois vers les juridictions financières (-5 ETPT) et les services de statistiques ministériels (-510 ETPT) ventilés comme suit :
 
@@ -2256,7 +2200,6 @@ Au total, les flux d’entrées sont estimés à 216 ETPT, soit un solde de -639
 Les réformes conduites au sein du programme et les gains de productivité résultant de la réorganisation des travaux statistiques régionaux effectués dans le cadre de l’opération « INSEE 2004 », permettent de proposer la suppression de 112 ETPT.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2006 Programme 220 : Statistiques et études économiques -->
 
 <!-- tableau id=p061-t107 pages=61 -->
 - **Titre** : Les coûts moyens d’entrées et de sorties en année pleine sont estimés comme suit :
@@ -2294,7 +2237,6 @@ Elle permettra par ailleurs le financement en année pleine de la revalorisation
 Le PLF 2006 prévoit également une provision pour la mise en place d’un dispositif d’intéressement prévoyant que dès lors qu’un nombre suffisant d’objectifs représentatifs de l’activité et de la qualité de service d’une direction sera atteint, l’ensemble de ses agents bénéficiera d’un intéressement forfaitaire. Pour l’année 2006, ce dispositif concerne les directions à réseau du Minefi.
 
 <!-- p. 62 -->
-<!-- entete-page: PLF 2006 Programme 220 : Statistiques et études économiques -->
 
 <!-- tableau id=p062-t122 pages=62 -->
 - **Titre** : Effectifs et activité des services
@@ -2352,7 +2294,6 @@ Ces crédits permettent la mise en œuvre de prestations interministérielles à
 L'action sociale ministérielle est mise en œuvre dans le cadre d'une politique ministérielle, s'adressant à l'ensemble des agents, quel que soit leur programme de rattachement. Elle est animée et conduite par la direction du personnel, de la modernisation et de l'administration.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2006 Programme 220 : Statistiques et études économiques -->
 
 Les crédits qui lui sont consacrés sont inscrits au Titre 3 du programme « Conduite et pilotage des politiques économique, financière et industrielle ».
 
@@ -2400,7 +2341,6 @@ En 2006, l’INSEE réalisera le recensement annuel de population auprès de 8 1
 Hors crédits relatifs au personnel, le coût annuel des recensements de population atteint 26,42 M€ en AE et 25,44 M€ en CP, en 2006. Est compris le coût global du recensement de Saint-Pierre-et-Miquelon et celui des mariniers.
 
 <!-- p. 64 -->
-<!-- entete-page: PLF 2006 Programme 220 : Statistiques et études économiques -->
 
 Ce montant n’inclut pas les 1,15 M€ de dépenses de personnel permettant de rémunérer des enquêteurs, des vacataires manutentionnaires et 46 superviseurs externes recrutés spécifiquement.
 
@@ -2442,7 +2382,6 @@ La dotation globale à verser aux communes au titre du recensement annuel s’é
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2006 Programme 220 : Statistiques et études économiques -->
 
 <!-- tableau id=p065-t110 pages=65 -->
 - **Titre** : Ventilation des effectifs
@@ -2483,7 +2422,6 @@ Le SESSI contribue à hauteur de 0,81 M€ en AE et CP aux crédits informatique
 La dotation de fonctionnement de cette action s’élève au global à 4,04 M€ en AE pour 2,65 M€ en CP, compte tenu du grand nombre de marchés à caractère pluriannuel qui sont réalisés dans ce cadre.
 
 <!-- p. 66 -->
-<!-- entete-page: PLF 2006 Programme 220 : Statistiques et études économiques -->
 
 ##### Action n° 03 : Information démographique et sociale
 
@@ -2537,7 +2475,6 @@ Les dépenses relatives à l’action sont consacrées principalement à des enq
 -enquête SHARE : 0,07 M€ ;
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2006 Programme 220 : Statistiques et études économiques -->
 
 -enquête Changement organisationnel et informatisation : 0,61 M€ ;
 
@@ -2585,7 +2522,6 @@ Remarque : les dépenses hors titre 2 du programme sont couvertes pour une parti
 L’action Formation regroupe les deux écoles supérieures de statisticiens-économistes.
 
 <!-- p. 68 -->
-<!-- entete-page: PLF 2006 Programme 220 : Statistiques et études économiques -->
 
 ##### DÉPENSES DE FONCTIONNEMENT COURANT
 
@@ -2631,7 +2567,6 @@ Pour mémoire, les crédits de titre 2 rattachés à cette action représentent 
 Remarque : les dépenses hors titre 2 du programme sont couvertes pour une partie par le produit de la rémunération des services rendus par l’INSEE, rattachés au programme par voie de fonds de concours éligibles à la procédure d’attribution de produits, telle que définie dans l’article 17-III de la loi organique n° 2001 – 692 relative aux lois de finances. Les actions de politique du programme comprennent également une activité de coordination européenne qui génère des partenariats avec la Commission européenne. Les prévisions de dépenses évoquées pour certaines opérations peuvent donc dépasser le montant des crédits budgétaires justifiés.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2006 Programme 220 : Statistiques et études économiques -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -2668,7 +2603,6 @@ Les dépenses immobilières du programme s’élèvent à 2,89 M€ en AE et 2,5
 65 200 € en AE et CP permettent notamment de financer les subventions à des associations nationales et internationales de statisticiens.
 
 <!-- p. 70 -->
-<!-- entete-page: PLF 2006 Programme 220 : Statistiques et études économiques -->
 
 <!-- tableau id=p070-t125 pages=70 -->
 - **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
@@ -2723,7 +2657,6 @@ Sur l’ensemble des actions du programme, le montant des AE demandés pour 2006
 Pour cette première année de budgétisation des AE, les dépenses courantes ont été calculées en AE = CP, les éventuels écarts s’équilibrant sensiblement à moyen terme.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2006 Programme 220 : Statistiques et études économiques -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -2754,7 +2687,6 @@ Formation
 Soutien
 
 <!-- p. 72 -->
-<!-- entete-page: PLF 2006 Programme 220 : Statistiques et études économiques -->
 
 <!-- tableau id=p072-t130 pages=72 -->
 - **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
@@ -2819,7 +2751,6 @@ Placé sous la responsabilité du directeur du personnel, de la modernisation et
 \05. Prestations d’appui et de support.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2006 Programme 220 : Statistiques et études économiques -->
 
 Les modalités de déversement correspondant à ce programme sont détaillées dans le fascicule de la mission « Gestion et contrôle des finances publiques ».
 

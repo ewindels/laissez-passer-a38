@@ -144,7 +144,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Conseil et contrôle de l'État
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -169,7 +168,6 @@ Troisième assemblée du pays réunissant l’ensemble des corps intermédiaires
 À l’occasion de la conférence des enjeux organisée le 12 octobre 2021, la nouvelle mandature s’est dotée d’un programme de travail ambitieux. Les grands défis de résilience, de transition et de transformation de notre pays irrigueront désormais l’ensemble des travaux de l’institution conformément à la volonté de l’assemblée. Enfin, le recueil de la parole citoyenne est devenu un des piliers incontournables de la société civile organisée représentée par le CESE.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 9 -->
 
 ##### BILAN DES RÉFORMES
 
@@ -188,7 +186,6 @@ Cette année a été marquée par la poursuite des transformations du plan strat
 En effet, le nouveau régime unique de responsabilité financière des gestionnaires publics est entré en vigueur à partir du 1er janvier 2023. L’ordonnance n° 2022408 du 23 mars 2022 a créé un régime unifié de responsabilité des ordonnateurs et des comptables publics, mettant fin à la responsabilité personnelle et pécuniaire des comptables publics. Cette réforme a ainsi redéfini les infractions poursuivies par le juge financier qui ne juge plus les comptes mais directement les auteurs des fautes financières les plus graves, qu’ils soient ordonnateurs ou comptables publics. Les affaires sont portées en première instance devant la chambre du contentieux de la Cour des comptes, en appel devant la Cour d’appel financière et le Conseil d’État reste juge de cassation.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLR – RAP – Budget général / Budget annexe -->
 
 ##### PROGRAMME 126 – Conseil économique, social et environnemental
 
@@ -225,7 +222,6 @@ Mode de calcul : Le taux est constitué par le rapport entre :
 Cette cible, conforme au résultat moyen observé au cours des cinq dernières campagnes, tient compte des caractéristiques parfois très diverses des recommandations. Certaines, qui portent sur la gestion des administrations et organismes contrôlés, peuvent être mises en œuvre rapidement, alors que celles qui touchent à leur stratégie appellent parfois des changements de fond des politiques publiques concernées. Par conséquent, les processus décisionnels qui les concernent sont plus longs et leur mise en œuvre plus difficile.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 11 -->
 
 ##### OBJECTIF 2 : Réduire les délais de jugement (P165)
 
@@ -256,7 +252,6 @@ Mode de calcul : somme des délais de jugement des dossiers de l’année (y com
 Dans le cadre de la mission Conseil et contrôle de l’État, l’indicateur de performance intitulé « 2-1 Délai moyen constaté de jugement des affaires » du programme 165 a été choisi comme étant l’un des plus représentatifs de la mission. En effet, l’objectif de réduction des délais de jugement demeure le défi majeur auquel est confronté le programme « Conseil d’État et autres juridictions administratives ». La mesure de cet objectif est obtenue en calculant le délai moyen constaté de jugement des affaires par degré de juridiction sur la base du délai moyen de traitement des affaires de l’enregistrement à la notification. Pour la Cour nationale du droit d’asile, ce délai global est suivi par deux sous-indicateurs distincts - le délai moyen constaté pour les procédures ordinaires et le délai moyen constaté pour les procédures accélérées.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLR – RAP – Budget général / Budget annexe -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -296,7 +291,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 13 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -346,7 +340,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLR – RAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -408,7 +401,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # : Conseil d'État et autres juridictions administratives
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -433,7 +425,6 @@ Le dispositif de question prioritaire de constitutionnalité (QPC), entré en vi
 Pour ce qui concerne l’activité consultative du Conseil d’État, l’objectif fixé était d’examiner 95 % des projets de lois et ordonnances et 80 % des projets de décrets en moins de 2 mois. Cet objectif est largement atteint avec respectivement 97 % et 99 %.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 17 -->
 
 Enfin, au titre de la prévention du contentieux, le Conseil d’État a poursuivi son action de sensibilisation, dans la continuité de ses recommandations visant à développer, à réformer, ou à introduire, lorsque cela s’avérait pertinent, des procédures de règlement alternatif des litiges (par exemple les « recours administratifs préalables obligatoires » et le développement de la médiation).
 
@@ -462,7 +453,6 @@ Par ailleurs, la généralisation à la totalité des juridictions d’une déma
 ##### INDICATEUR 4.1 : Proportion des textes examinés en moins de deux mois par les sections administratives du Conseil d'État
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLR – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -501,7 +491,6 @@ Le délai moyen constaté de jugement des affaires pour l’année écoulée est
 Malgré une forte augmentation des dossiers enregistrés de 6,7 %, les TA ont réussi à stabiliser au niveau de 2022 le délai moyen constaté qui s’est élevé à 9 mois et 20 jours. Ce résultat a pu être obtenu grâce, notamment, à l’augmentation du nombre de dossiers traités par magistrat (+2 %).
 
 <!-- p. 19 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 19 -->
 
 Dans les CAA, le délai moyen constaté, qui s’est élevé à 11 mois et 16 jours, est supérieur à la prévision réalisée lors de l’élaboration du PAP 2023, mais en baisse de 2 jours par rapport à 2022. Le traitement des dossiers lourds et anciens, comme ceux concernant les marchés ou l’urbanisme, explique le décalage constaté par rapport à la prévision.
 
@@ -543,7 +532,6 @@ Pour chaque niveau de juridiction, la proportion d’affaires en stock enregistr
 Pour la Cour nationale du droit d’asile, la proportion d’affaires en stock enregistrées depuis plus d’un an correspond au nombre de dossiers enregistrés depuis plus d’un an, divisé par le nombre total de dossiers en stock en fin d’année.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLR – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -587,7 +575,6 @@ Mode de calcul :
 - le taux d’annulation par les cours administratives d’appel des jugements des tribunaux administratifs correspond à la part des décisions des cours administratives d’appel, rendues sur des recours contre les décisions des tribunaux administratifs, annulant totalement ou partiellement le jugement des tribunaux.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 21 -->
 
 - le taux d’annulation par le Conseil d’État des arrêts des cours administratives d’appel correspond à la part des décisions du Conseil d’État, rendues sur des pourvois en cassation dirigés contre les arrêts et ordonnances des cours administratives d’appel, donnant une satisfaction partielle ou totale au requérant.
 
@@ -627,7 +614,6 @@ Sources des données :
 Les données sont issues de l’infocentre des juridictions administratives et des logiciels de gestion des ressources humaines.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLR – RAP – Budget général / Budget annexe -->
 
 Mode de calcul :
 
@@ -679,7 +665,6 @@ Mode de calcul :
 Nombre d’affaires réglées par le Conseil d’État au cours de l’année (en données brutes, hors requêtes d’appel relatives aux arrêtés de reconduite à la frontière), divisé par l’ETPT annuel d’agents de greffe consommé à la section du contentieux du Conseil d’État.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 23 -->
 
 Nombre d’affaires réglées par les cours administratives d’appel au cours de l’année (en données brutes), divisé par l’ETPT annuel d’agents de greffe consommé dans les cours administratives d’appel.
 
@@ -717,7 +702,6 @@ Pour les agents de greffe, l’indicateur est calculé en tenant compte des agen
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLR – RAP – Budget général / Budget annexe -->
 
 Commentaires techniques
 
@@ -736,7 +720,6 @@ Les résultats 2023 dépassent cette année encore les objectifs fixés. Les sec
 L’aridité des chiffres ne doit pas dissimuler la complexité croissante du travail des sections, saisies de textes techniques et sensibles qui traduisent la nature des problématiques auxquelles notre pays fait actuellement face. D’importants projets de texte proposant des évolutions institutionnelles et de politiques publiques majeures ont ainsi été soumis à l’examen du Conseil d’État. Tel est notamment le cas du projet de loi pour le plein emploi, de la proposition de loi tendant à améliorer la lisibilité du droit applicable aux collectivités locales, ainsi que des textes intervenus dans les domaines de la défense et du numérique. La tendance, qui semble s’ancrer, de l’élargissement du périmètre et de la complexification des dispositions juridiques envisagées, conduit le Conseil d’État à adapter son travail.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 25 -->
 
 ## Présentation des crédits
 
@@ -795,7 +778,6 @@ L’aridité des chiffres ne doit pas dissimuler la complexité croissante du tr
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLR – RAP – Budget général / Budget annexe -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -846,7 +828,6 @@ L’aridité des chiffres ne doit pas dissimuler la complexité croissante du tr
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 27 -->
 
 <!-- tableau id=p027-t316 pages=27 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -883,7 +864,6 @@ L’aridité des chiffres ne doit pas dissimuler la complexité croissante du tr
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLR – RAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -925,7 +905,6 @@ L’aridité des chiffres ne doit pas dissimuler la complexité croissante du tr
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 29 -->
 
 <!-- tableau id=p029-t136 pages=29 -->
 - **Titre** : DÉCRETS DE TRANSFERT
@@ -955,7 +934,6 @@ L’aridité des chiffres ne doit pas dissimuler la complexité croissante du tr
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLR – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -1002,7 +980,6 @@ L’aridité des chiffres ne doit pas dissimuler la complexité croissante du tr
 En LFI 2023, le budget du programme 165 « Conseil d’État et autres juridictions administratives » a été fixé, hors fonds de concours et attributions de produits, à 611,89 M€ en AE et 525,02 M€ en CP.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 31 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -1036,7 +1013,6 @@ La loi de finances rectificative du 30 novembre 2023 a annulé 19 682 267 € en
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLR – RAP – Budget général / Budget annexe -->
 
 Une mise en réserve de crédits en début de gestion 2023 a été appliquée au programme 165 « Conseil d’État et autres juridictions administratives » (0,5 % sur le titre 2, soit 2,03 M€ et 5 % sur le hors titre 2, soit 10,3 M€ en AE et 5,9 M€ en CP).
 
@@ -1080,7 +1056,6 @@ Le transfert en gestion d’1 ETPT de catégorie A est dû la compensation des d
 L’écart entre le plafond autorisé (4 330 ETPT) et la consommation (4 261 ETPT) est principalement dû à des recrutements intervenus plus tardivement que prévu générant ainsi un impact en ETPT moins important.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 33 -->
 
 <!-- tableau id=p033-t177 pages=33 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -1126,7 +1101,6 @@ Les tribunaux administratifs, les cours administratives d’appel et la Cour nat
 L’écart entre la prévision et la réalisation est dû à des recrutements intervenus plus tardivement que prévu dans l’année aussi bien dans les juridictions qu’au Conseil d’État.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p034-t136 pages=34 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -1174,7 +1148,6 @@ Les apprentis ont été affectés dans les services centraux du Conseil d’Éta
 Les agents de greffe sont gérés conjointement par le Conseil d’État et le ministère de l’intérieur et figurent, à ce titre, dans la colonne des effectifs partiellement gérés. Ainsi, une part importante des activités de gestion des ressources humaines est réalisée pour le compte du ministère de l’intérieur.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 35 -->
 
 <!-- tableau id=p035-t127 pages=35 -->
 | Effectifs inclus dans le plafond d’emplois › intégralement gérés | Effectifs inclus dans le plafond d’emplois › partiellement gérés (agents en détachement, en MAD) (1) | Effectifs hors plafond d’emplois › gérés pour un autre ministère | Effectifs hors plafond d’emplois › gérés pour des organismes autres que les ministères | Effectifs hors plafond d’emplois › gérés pour le ministère (CLD, CFA) (2) |
@@ -1251,7 +1224,6 @@ L’écart à la baisse entre prévision et exécution de la contribution au CAS
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLR – RAP – Budget général / Budget annexe -->
 
 La ligne « Autres » de la rubrique « Débasage de dépenses au profil atypique » comprend le remboursement 2022 des personnels mis à disposition.
 
@@ -1274,7 +1246,6 @@ Le « glissement vieillesse technicité » solde s’est établi en 2023 à 2,3 
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 37 -->
 
 Les coûts moyens d’entrée et de sortie sont susceptibles de faire apparaître des fluctuations significatives dues au nombre limité d’emplois du programme, aux modalités de recrutement ainsi qu’à l’exigence de mobilité qu’implique la carrière des membres du Conseil d’État et des magistrats administratifs. De plus, les entrées pour les agents de greffe, dont les postes sont soumis aux mouvements du ministère de l’intérieur, se rapportent en partie à des personnels dont la carrière est plus avancée que les personnes concernées par les sorties.
 
@@ -1313,7 +1284,6 @@ Les mesures catégorielles ont représenté un montant de 2 347 451 € en 2023.
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLR – RAP – Budget général / Budget annexe -->
 
 Les crédits de l’action sociale en faveur des membres et agents du Conseil d’État, des agents de la Cour nationale du droit d’asile et des membres du corps des tribunaux administratifs et des cours administratives d’appel se sont élevés, pour 2023 à 1 446 326 €.
 
@@ -1345,7 +1315,6 @@ La ligne « Autres » correspond aux dépenses d’action médicale et sociale (
 Les coûts de l’entretien courant et lourd sont en hausse par rapport à 2022 en raison d’un besoin accru en travaux d’entretien, de rénovation et de mise aux normes des bâtiments de la juridiction administrative. L’année 2023 a été marquée par la poursuite des études de conception et les travaux de curage et démolition pour le relogement de la CNDA et du tribunal administratif de Montreuil. Les travaux de restructuration du tribunal administratif de Paris (phase 3) ont été réceptionnés. Les travaux de réorganisation des espaces recevant du public du tribunal administratif d’Amiens et ceux de réfection de l’étanchéité des façades et de la toiture du tribunal administratif de Caen se sont poursuis. Les travaux de réfection des façades de la cour administrative d’appel de Douai ont débuté. Pour le relogement du tribunal administratif de Guyane, la consultation pour l’élaboration des offres finales a été lancée.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 39 -->
 
 Pour l’administration centrale, le début des travaux de l’opération de la phase 2 de mise en sécurité du Palais-Royal, comportant notamment l’aménagement du poste central de sécurité au rez-de-chaussée de l’aile Colette, a été lancé et les études de programmation pour la phase 3 lancées. L’appel d’offres du marché global de performance pour le relogement sur le site Voltaire des services du Conseil d’État implantés sur le site de Richelieu a été lancé, avec la réception des offres initiales. Pour les services déconcentrés : les travaux de la dernière phase de restructuration et réaménagement du tribunal administratif de Limoges ont été réceptionnés. Les travaux de mise en accessibilité du palais des juridictions administratives de Lyon ont débuté. Les études de maîtrise d’œuvre concernant l’opération de réhabilitation énergétique du tribunal administratif de Cergy-Pontoise et l’opération de rénovation des installations de chauffage et ventilation et de réhabilitation thermique de l’immeuble du palais des juridictions administratives de Lyon ont été engagées.
 
@@ -1361,7 +1330,6 @@ Pour l’administration centrale, le début des travaux de l’opération de la 
 L’effort se concentre sur un ensemble coût du matériel et contrôle de la consommation énergétique pour les prochaines années
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p040-t171 pages=40 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1395,7 +1363,6 @@ L’effort se concentre sur un ensemble coût du matériel et contrôle de la co
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 41 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 41 -->
 
 Le montant des engagements non soldés au 31/12/2023 s’élève à 219,5 M€. Il correspond :
 
@@ -1410,7 +1377,6 @@ Le montant des engagements non soldés au 31/12/2023 s’élève à 219,5 M€. 
 - pour les frais de justice, au report des engagements non soldés relatifs aux prestations d’interprétariat, soit 6,7 M€
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLR – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -1434,7 +1400,6 @@ Depuis l’entrée en vigueur le 1er janvier 2001 de la loi n° 2000-597 du 30 j
 La section du contentieux du Conseil d’État est chargée de mettre en œuvre l’action juridictionnelle du Conseil d’État. Elle comprend dix chambres, un secrétariat du contentieux et un secrétariat du bureau d’aide juridictionnelle et du tribunal des conflits. Elle dispose par ailleurs, pour l’aider dans sa tâche, d’un centre de recherches et de diffusion juridiques. Le président de la section du contentieux fixe, en liaison avec le vice-président du Conseil d’État, les objectifs à court et moyen terme de l’action juridictionnelle du Conseil d’État. Il contrôle la réalisation de ces objectifs, grâce au suivi d’indicateurs de résultats préalablement définis.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 43 -->
 
 <!-- tableau id=p043-t157 pages=43 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1474,7 +1439,6 @@ Il existe actuellement neuf cours administratives d’appel (Bordeaux, Douai, Ly
 Elles sont présidées par un conseiller d’État et sont composées de présidents de chambre, d’assesseurs, de premiers conseillers et de conseillers qui exercent les fonctions de rapporteur ou de rapporteur public.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLR – RAP – Budget général / Budget annexe -->
 
 Les magistrats sont assistés par des agents de greffe qui assurent notamment la transmission des mémoires et pièces entre les parties et la notification des décisions rendues.
 
@@ -1512,7 +1476,6 @@ Les tribunaux administratifs ont été créés en 1953. Ils sont depuis cette da
 Il existe 42 tribunaux, dont 31 en France métropolitaine (Amiens, Bastia, Besançon, Bordeaux, Caen, Cergy-Pontoise, Châlons-en-Champagne, Clermont-Ferrand, Dijon, Grenoble, Lille, Limoges, Lyon, Marseille, Melun, Montpellier, Montreuil, Nancy, Nantes, Nice, Nîmes, Orléans, Paris, Pau, Poitiers, Rennes, Rouen, Strasbourg, Toulon, Toulouse, Versailles), auxquels s’ajoutent 11 tribunaux administratifs d’outre-mer (Guyane, Martinique, La Réunion, Nouvelle Calédonie, Guadeloupe, Saint-Pierre-et-Miquelon, Polynésie française, Mayotte, Wallis et Futuna, Saint-Barthélemy et Saint-Martin). Ils ont succédé, avec de profonds changements, aux conseils de préfecture qui avaient été créés dans chaque département par la loi du 28 pluviôse an VIII.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 45 -->
 
 Les tribunaux administratifs sont organisés et se prononcent conformément aux dispositions du code de justice administrative.
 
@@ -1546,7 +1509,6 @@ En 2023, 1 969 ETPT ont été affectés à cette action, soit 915 magistrats adm
 L’action 4 recouvre l’ensemble de l’activité consultative du Conseil d’État, des cours administratives d’appel et des tribunaux administratifs. Le Conseil d’État est conseiller du Gouvernement. Il examine les projets de loi et d’ordonnance, avant que ceux-ci ne soient soumis au Conseil des ministres, ainsi que les projets de décrets en Conseil d’État. Il émet un avis sur la régularité juridique des textes, sur leur forme et sur leur opportunité administrative. Sauf exceptions, le Gouvernement n’est pas tenu de suivre l’avis du Conseil d’État, mais il ne peut retenir que le texte adopté par le Conseil d’État ou le projet qui lui a été soumis. Le Conseil d’État peut, par ailleurs, être consulté par le Gouvernement sur toute question ou difficulté d’ordre juridique ou administratif.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLR – RAP – Budget général / Budget annexe -->
 
 L’activité consultative du Conseil d’État a été notablement renforcée par les dispositions issues de la révision constitutionnelle du 23 juillet 2008, qui permettent au président d’une assemblée parlementaire de soumettre pour avis au Conseil d’État, avant son examen en commission, une proposition de loi déposée par l’un des membres de cette assemblée.
 
@@ -1580,7 +1542,6 @@ En 2023 95 ETPT ont été affectés à cette action, soit 28 agents, 67 membres 
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 47 -->
 
 Cette fonction regroupe plusieurs missions dont peuvent être chargés les membres des juridictions administratives du fait de leur expertise en matière juridique et administrative et, plus globalement, de l’ensemble des problématiques liées à la gestion publique.
 
@@ -1613,7 +1574,6 @@ Elle intègre enfin les magistrats administratifs affectés à la commission du 
 En 2023, 103 ETPT ont été affectés à cette action, soit 18 membres du Conseil d’État, ainsi que 44 magistrats, 27 agents de greffe et 14 agents du Conseil d’État et de la CNDA.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p048-t167 pages=48 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 06 – Soutien
@@ -1652,7 +1612,6 @@ Les effectifs du Conseil d’État et de la CNDA classés en action « soutien �
 Les agents des services administratifs et des services gestionnaires du Conseil d’État (les services du secrétariat général, le cabinet, la direction de la prospective et des finances, la direction des ressources humaines, la direction de l’équipement, la direction des systèmes d’information, la direction de la bibliothèque et des archives, la direction de la communication et le centre de formation de la juridiction administrative), soit 285 ETPT d’agents du Conseil d’État.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 49 -->
 
 ###### Les effectifs des cours administratives d’appel et des tribunaux administratifs classés en action « soutien »
 
@@ -1701,7 +1660,6 @@ En 2023, ces dépenses représentent 89,24 M€ en AE et 61,10 M€ en CP répar
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLR – RAP – Budget général / Budget annexe -->
 
 ##### DÉPENSES D’INVESTISSEMENT
 
@@ -1725,7 +1683,6 @@ S’agissant des dépenses pour immobilisations incorporelles, le niveau de cons
 L’action 7 retrace l’activité de la Cour nationale du droit d’asile (CNDA). Elle regroupe l’ensemble des crédits de rémunération des personnels affectés à la Cour, les crédits hors dépenses de personnel étant imputés sur l’action 6. La CNDA est une juridiction administrative unique, à caractère national, qui juge en premier et dernier ressort les décisions d’une seule autorité administrative : l’Office français de protection des réfugiés et apatrides (OFPRA). La CNDA a compétence exclusive – c’est aussi son activité exclusive – pour juger les actes de cette administration, sous le contrôle de cassation du Conseil d’État.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 51 -->
 
 La CNDA concentre la totalité du contentieux provoqué par les décisions de refus opposées par l’OFPRA aux demandeurs d’asile. Le taux de refus, ainsi que le taux très élevé de recours contre ces décisions de refus placent la juridiction directement dans le sillage des fluctuations d’activité de l’OFPRA et, d’une façon plus générale, du nombre d’étrangers demandeurs d’asile. Le niveau de l’activité juridictionnelle est donc essentiellement la conséquence, d’une part, du nombre de demandeurs d’asile qui se présentent en France (ce nombre est fluctuant, puisqu’il est fonction des événements géopolitiques qui se produisent dans le monde), et d’autre part, du rythme de l’activité de l’OFPRA.
 
@@ -1758,7 +1715,6 @@ La réalisation est inférieure à la prévision et s’explique par l’impact 
 # PROGRAMME 126 : Conseil économique, social et environnemental
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1779,7 +1735,6 @@ Le CESE a mis en place en 2023 une plateforme de recueil des pétitions, dont le
 Le CESE a noué des partenariats avec des institutions et déployé une activité en lien avec les CESER et à l’international comme le partenariat conclu avec l’ANSES pour collaborer davantage sur les sujets communs d’expertises et se concerter sur la programmation de leurs travaux respectifs. À l’international, le CESE mène une politique volontariste d’ouverture au travers notamment de la présidence de l’UCESIF, dont le CESE assure le secrétariat général, du jumelage en cours du CESE avec le CNESE algérien centré sur les politiques environnementales ou encore de l’organisation de l’Erasmus des sociétés civiles organisées, coopération renforcée avec les conseils économiques de six autres pays européens.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 55 -->
 
 S’agissant de ses liens avec les CESER, le CESE s’est déplacé au CESER Haut de France et au CESER du Grand Est pour échanger notamment sur la participation citoyenne et explorer de futures collaborations. De même un déplacement a eu lieu en Polynésie, à l’invitation du CESEC, témoignant la volonté d’ancrer les dispositifs et la reconnaissance des intérêts des Outre-mer dans les différentes politiques publiques. Enfin et plus globalement, les CESER sont associés à de nombreux travaux comme ceux relatifs au logement des travailleurs saisonniers et l’avis relatif à la réussite de l’école.
 
@@ -1800,7 +1755,6 @@ A noter enfin en 2023, la suppression du régime spécial de retraite des ancien
 ##### INDICATEUR 3.1 : Interagir avec les territoires
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLR – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1834,7 +1788,6 @@ Le sous-indicateur 1.1.4 : Visibilité du CESE à travers la presse, les réseau
 Les saisines d’origine parlementaire ou gouvernementale ont représenté 17 % des travaux adoptés en 2023. Le CESE a ainsi notamment été saisi sur le renouvellement des générations en agriculture, sur la fin de vie, sur la tarification progressive en matière d’eau potable ou sur les nouvelles techniques génomiques. Par ailleurs, la montée en charge de la participation citoyenne s’est confirmée avec, au-delà de l’organisation de la convention citoyenne sur la fin de vie, l’association de citoyens à plusieurs travaux menés par les membres et notamment  la question des mobilités durables et inclusives en zone peu dense, le développement du parasport en France, les défis à relever face au changement climatique ou les politiques pour amener la société vers la sobriété. Des plateformes participatives ont été mises en place pour recueillir les contributions des citoyens et des journées délibératives ont été organisées pour débattre des constats et préconisations.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 57 -->
 
 Le CESE porte une démarche volontariste de renforcement de sa communication qui s’est traduite, ces derniers mois, par une accélération du déploiement d’actions et de nouveaux supports visant à promouvoir ses travaux et expliquer ses missions, auprès du grand public, des organisations de la société civile, des médias et des pouvoirs publics. La hausse du nombre de retombées presse a été marquante en 2023 du fait de séquences fortes de communication telles que la convention citoyenne sur la fin de vie et l’adoption d’un certain nombre d’avis en résonnance avec l’actualité et les grands débats de société (notamment sur la légalisation encadrée du Cannabis). Le CESE a, par ailleurs, significativement renforcé sa stratégie digitale. Cela s’est traduit par une alimentation plus régulière de ses comptes (X, LinkedIn, Facebook et Instagram) avec un ton et un travail d’éditorialisation des contenus pour les adapter à chaque plateforme. La démarche a porté ses fruits puisque l’audience totale du CESE sur ses réseaux sociaux a progressé de 25 % entre 2022 et 2023. À noter que Youtube, au-delà du nombre conséquent d’abonnés à la chaîne, cumule 4 056 964 vues totales.
 
@@ -1866,7 +1819,6 @@ L’impact carbone des déplacements est lié tant à la nature des déplacement
 De plus, le Conseil poursuit le déploiement de relations et de travaux à l’international. Ainsi du jumelage en cours du CESE avec le CNESE algérien centré sur les politiques environnementales ou encore de l’organisation de l’Erasmus des sociétés civiles organisées, coopération renforcée avec les conseils économiques de six autres pays européens. L’ensemble de cette politique suppose des déplacements sur le terrain pour rencontrer les partenaires et homologues.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLR – RAP – Budget général / Budget annexe -->
 
 Le CESE est engagé dans une démarche RSO (responsabilité sociétale des organisations). Dans ce cadre, il a fait le choix, après la réalisation d’études ad hoc, d’éteindre le chauffage durant les week-ends et de privilégier le mode économie. Par ailleurs, le palais a récemment été doté d’une nouvelle chaudière moins énergivore. Pour autant, sur 2023, le bilan Carbone du bâtiment a augmenté notamment du fait de l’augmentation du nombre d’évènements organisés au CESE, qui a conduit à devoir chauffer les week-ends (convention citoyenne sur la fin de vie notamment) mais également du fait de la difficulté d’obtenir une température homogène dans l’ensemble du bâtiment en raison de ses particularités architecturales historiques.
 
@@ -1893,7 +1845,6 @@ Le sous-indicateur 3.1.1, suivi par la direction des services consultatifs, illu
 Le CESE s’est déplacé au CESER Haut de France et au CESER du Grand Est pour échanger notamment sur la participation citoyenne et explorer de futures collaborations. De même un déplacement a eu lieu en Polynésie, à l’invitation du CESEC, témoignant la volonté d’ancrer les dispositifs et la reconnaissance des intérêts des Outre-mer dans les différentes politiques publiques. Enfin et plus globalement, les CESER sont associés à de nombreux travaux comme ceux relatifs au logement des travailleurs saisonniers et l’avis relatif à la réussite de l’école.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 59 -->
 
 ## Présentation des crédits
 
@@ -1932,7 +1883,6 @@ Le CESE s’est déplacé au CESER Haut de France et au CESER du Grand Est pour 
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLR – RAP – Budget général / Budget annexe -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1982,7 +1932,6 @@ Le CESE s’est déplacé au CESER Haut de France et au CESER du Grand Est pour 
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 61 -->
 
 <!-- tableau id=p061-t170 pages=61 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -2024,7 +1973,6 @@ Le CESE s’est déplacé au CESER Haut de France et au CESER du Grand Est pour 
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLR – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -2063,7 +2011,6 @@ Le CESE s’est déplacé au CESER Haut de France et au CESER du Grand Est pour 
 Les attributions de produits sont issues des recettes de valorisation des espaces du palais. Elles financent l’entretien lourd et les travaux immobiliers du bâtiment. En effet, aucun crédit n’est alloué en T5 au CESE dans les lois de finances. Le CESE a travaillé en 2023 sur la formalisation de son programme pluriannuel d’investissement auquel seront consacrées ces ressources. D’importants travaux sont en effet nécessaires pour rénover, moderniser et assurer la préservation du Palais d’Iéna. L’ADP publiée le 26 décembre n’a pas fait l’objet d’une descente de crédits en 2023.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 63 -->
 
 <!-- tableau id=p063-t151 pages=63 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -2108,7 +2055,6 @@ Les attributions de produits sont issues des recettes de valorisation des espace
 La sous consommation du plafond d’emplois (-4.61) correspond à la stratégie d’emploi du CESE. En effet, les recrutements avaient été gelés en début de mandature, dans l’attente de la mise en place d’une nouvelle organisation en cohérence avec les orientations de la gouvernance. Cette organisation s’est progressivement mise en place sur 2022 et 2023. La sous-consommation est passée de -8,74 en 2022 à -4,61 en 2023, le CESE visant la saturation de son plafond d’emploi en 2024. La direction de la participation citoyenne notamment a été mise en place progressivement et ses équipes ont été constituées sur la fin 2023. Les conséquences de la réforme constitutionnelle de 2021 se seront étalées sur plusieurs années, correspondant à la montée en puissance de la parole citoyenne dans les travaux du CESE.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLR – RAP – Budget général / Budget annexe -->
 
 S’agissant des corrections techniques, elles correspondent à des entrées et sorties non anticipées, des mouvements hors schéma d’emploi impactant la consommation du plafond d’emplois (passage en contrat longue durée, changement de quotité de travail) ou le recrutement, pour de courtes durées, d’agents sur emplois non permanents.
 
@@ -2152,7 +2098,6 @@ La réalisation 2023 du schéma d’emploi correspond aux besoins définis post 
 La consommation 2023 du plafond d’emplois s’élève à 148,39 ETPT, soit une augmentation de 3,5 ETPT par rapport à 2022. Cette hausse résulte d’une part, de l’impact du schéma d’emplois 2023 (+6,01 ETPT) et de l’extension en année pleine du schéma d’emploi 2022 (-0,69 ETPT).
 
 <!-- p. 65 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 65 -->
 
 <!-- tableau id=p065-t136 pages=65 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -2197,7 +2142,6 @@ Il convient de souligner que le Conseil économique, social et environnemental a
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p066-t164 pages=66 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -2263,7 +2207,6 @@ Les dotations aux groupes sont en revanche comptabilisées depuis 2022 sur le HT
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 67 -->
 
 Il est à noter que, sur 2023, 0,16 M€ d’attributions de produit ont été affectés au titre 2. Les autres rebasage correspondent à une économie générée par des retenues pour carence ainsi qu’à un passage à demi-traitement pour longue maladie.
 
@@ -2286,7 +2229,6 @@ Le GVT positif correspond à 0.84 % de la masse salariale (changements de corps 
 La création de nouvelles directions a eu un impact en termes de création d’emploi et d’enveloppes budgétaires allouées pour l’exercice des missions du CESE. Les directions concernées (direction de la participation citoyenne, direction des relations européennes et internationales ou encore la direction des systèmes d’information et des usages numériques) ont pour but de doter l’institution d’organes capables d’une mobilisation rapide sur ses missions clefs tout en offrant un environnement professionnel numérique performant.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p068-t151 pages=68 -->
 - **Titre** : ACTION SOCIALE - HORS TITRE 2
@@ -2302,7 +2244,6 @@ La création de nouvelles directions a eu un impact en termes de création d’e
 La rubrique « autres » concerne des chèques cadeaux (36.621 €), la contribution au FIPHP (16.848 €), ainsi que des bourses d’étude (4.475 €) pour les enfants des agents du CESE.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 69 -->
 
 <!-- tableau id=p069-t171 pages=69 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2336,7 +2277,6 @@ La rubrique « autres » concerne des chèques cadeaux (36.621 €), la contribu
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLR – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -2360,7 +2300,6 @@ S’agissant de la participation citoyenne, le CESE a organisé en 2023 la conve
 Les citoyens ont également été associés aux travaux du CESE notamment dans le cadre des avis sur les solutions pour des mobilités durables en zone peu dense, les défis à relever face aux dérèglements climatiques, le développement du parasport en France et les politiques pour favoriser l’évolution de la société vers plus de sobriété. Ces associations ont pris la forme de plateforme de recueil de la participation citoyenne, d’ateliers dans les territoires et de journées délibératives au Palais d’Iéna. Par ailleurs, une saisine sur le financement de la perte d’autonomie, débutée en septembre 2023 et dont l’avis est attendu en avril 2024, associe pour la première fois des citoyens tirés au sort aux membres de la formation de travail.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 71 -->
 
 <!-- tableau id=p071-t209 pages=71 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2390,7 +2329,6 @@ L’essentiel des dépenses de l’action 04 « Travaux consultatif » concerne 
 L’action 05 « Fonctions supports à l’institution » recouvre comme son intitulé l’indique les dépenses indispensables au bon fonctionnement de l’institution. Il s’agit notamment des dépenses liées à la maintenance et à la gestion du bâtiment, aux ressources humaines, à l’informatique, à la communication ou aux moyens généraux ainsi qu’au personnel administratif des fonctions supports du CESE. Ces dépenses intègrent également les dépenses liées à la valorisation du Palais d’Iéna, qui sont en partie refacturées aux organisateurs d’évènements. La création de nouvelles directions fin 2022 ou début 2023 a eu un impact en termes de création d’emploi et d’enveloppes budgétaires allouées pour l’exercice de leurs missions. Les directions concernées (direction de la participation citoyenne, direction des relations européennes et internationales ou encore la direction des systèmes d’information et des usages numériques) doivent permettre de répondre aux enjeux posés par la gouvernance du CESE et assurer la mise en œuvre de la réforme institutionnelle de 2021.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLR – RAP – Budget général / Budget annexe -->
 
 L’action 05 intègre également les dépenses d’investissement du CESE en matière immobilière notamment pour permettre le bon entretien et la valorisation du Palais d’Iéna dont le CESE est affectataire. Le CESE a formalisé deux programmes pluriannuels d’investissements en matière informatique et immobilière. Ces dépenses sont financées exclusivement par les recettes propres du CESE issues de la valorisation du Palais d’Iéna (1,8 M€ de crédits de paiement exécutés en 2023).
 
@@ -2419,7 +2357,6 @@ Les dépenses informatiques sont en forte hausse du fait de la dématérialisati
 # PROGRAMME 164 : Cour des comptes et autres juridictions financières
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -2446,7 +2383,6 @@ Cette année a été marquée par la poursuite des transformations du plan strat
 En effet, le nouveau régime unique de responsabilité financière des gestionnaires publics est entré en vigueur à partir du 1er janvier 2023. L’ordonnance n° 2022408 du 23 mars 2022 a créé un régime unifié de responsabilité des ordonnateurs et des comptables publics, mettant fin à la responsabilité personnelle et pécuniaire des comptables publics. Cette réforme a ainsi redéfini les infractions poursuivies par le juge financier qui ne juge plus les comptes mais directement les auteurs des fautes financières les plus graves, qu’ils soient ordonnateurs ou comptables publics. Les affaires sont portées en première instance devant la chambre du contentieux de la Cour des comptes, en appel devant la Cour d’appel financière et le Conseil d’État reste juge de cassation.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 75 -->
 
 Dans ce contexte, l’exécution budgétaire de l’année 2023 s’est soldée par une consommation totale de 244 M€ en AE et 246 M€ en CP, dont 214,5 M€ (en AE et CP) en dépenses de personnel et 29,5 M€ en AE et 31,5 M€ en CP sur les autres titres. Cette consommation est conforme aux ressources des juridictions financières puisqu’elle représente en CP 98 % de la totalité des crédits disponibles, à savoir les crédits prévus en loi de finances initiale, les fonds de concours et attributions de produits perçus et les reports de crédits issus de l’exercice 2022.
 
@@ -2487,7 +2423,6 @@ Ces résultats démontrent l’engagement des juridictions financières sur des 
 ##### INDICATEUR 5.1 : Délais de jugement
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLR – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2532,7 +2467,6 @@ Depuis 2022 l’indicateur ne porte plus désormais sur les constats d’audit m
 (2) L’exercice 2020 était le premier exercice de certification des comptes du CPSTI par la Cour.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 77 -->
 
 Concernant la certification des comptes de l’État, la réalisation pour 2023 atteint presque la cible, en effet 17 observations ont été émises, pour une cible de 15. La réalisation correspond à quatre anomalies significatives, contre cinq pour 2022, et treize cas d’insuffisance d’éléments probants, contre dix pour 2022. Néanmoins, cette évolution ne doit pas être interprétée comme une dégradation de la « qualité » des comptes de l’État pris dans leur ensemble, qui ne peut être appréhendée de manière aussi synthétique.
 
@@ -2547,7 +2481,6 @@ S’agissant des branches maladie et accidents du travail-maladies professionnel
 Le nombre d’observations d’audit relevé en 2023 au titre de l’exercice 2022 est également affecté par celles relatives à la présentation des comptes de plusieurs branches et caisses du régime général de la sécurité sociale, en termes de comparabilité des exercices 2021 et 2022, à la suite du traitement comptable retenu par ces organismes pour les prélèvements sociaux sur les travailleurs indépendants en 2020 et 2021.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLR – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 2 – Contribuer à l'amélioration de la gestion publique et des politiques publiques
 
@@ -2593,7 +2526,6 @@ Cette cible, conforme au résultat moyen observé au cours des cinq dernières c
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 79 -->
 
 Commentaires techniques
 
@@ -2635,7 +2567,6 @@ Dans le cas des « rapports obligatoires » prévus par la LOLF et la LOLFSS, le
 Dans le cas du Haut Conseil des Finances Publiques, la proportion des avis est calculée d’après les avis légaux et réglementaires, précisés dans l’article 30 de la loi organique n° 2021-1836 du 28 décembre 2021 relative à la modernisation de la gestion des finances publiques. À partir de 2024, l’indicateur recensera le nombre d’avis rendu et plus un taux, ce qui explique la cible de 6.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLR – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -2682,7 +2613,6 @@ Source des données : Cour des comptes (SRPP)
 Mode de calcul : Nombre d’auditions durant l’année civile de membres de la Cour ou des chambres régionales et territoriales des comptes devant les commissions parlementaires permanentes du Parlement, les groupes de travail et les parlementaires dans le cadre de leurs missions. Les membres des chambres régionales et territoriales des comptes peuvent notamment être entendus par le Parlement dans le cadre de leurs travaux au sein des formations inter-juridictions.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 81 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -2716,7 +2646,6 @@ L’augmentation du nombre de retombées presse s’est poursuivie en 2023 avec 
 L’année 2023 a également été marquée par les premiers rapports d’initiative citoyenne issue de la plateforme citoyenne : « les soutiens publics aux fédérations de chasseurs », « la politique d’égalité entre les femmes et les hommes menée par l’État » mais surtout celui sur « le recours par l’État aux prestations intellectuelles de cabinets de conseil » qui a généré un large écho médiatique. Le nombre de retombées presse des publications CRTC, en léger retrait par rapport à la cible 2023, reste supérieur à la moyenne des quatre dernières années.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLR – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 5 – Sanctionner les irrégularités et la mauvaise gestion
 
@@ -2747,7 +2676,6 @@ Ce résultat tient aux effets de l’ordonnance n° 2022-408 du 23 mars 2022 rel
 En ce qui concerne les 5 arrêts consécutifs à des dossiers issus de la CDBF, le délai global moyen écoulé entre la saisine de cette Cour et le jugement de l’affaire par la chambre du contentieux a été de 25,6 mois en 2023 contre plus de 40 mois pour les affaires jugées en 2022 par la CDBF. L’année 2024 constituera une seconde année de transition présentant des caractéristiques différentes de 2023 : quelques dernières affaires relevant de la responsabilité personnelle et pécuniaire des comptables publics patents ou de fait seront encore jugées mais la majeure partie des arrêts concernera des dossiers transmis par la CDBF dont soit une partie, soit la totalité de l’instruction aura été conduite par la chambre du contentieux. Soumises aux exigences procédurales du nouveau régime de responsabilité des gestionnaires publics, ces procédures nécessiteront un délai de jugement sensiblement supérieur à celui de 2023. Comme indiqué dans le projet annuel de performance 2023, « un délai moyen de jugement de 18 à 20 mois pour la Cour des comptes représenterait, conformément à l’un des objectifs de la réforme, une amélioration sensible par rapport à celui enregistré par la CDBF ».
 
 <!-- p. 83 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 83 -->
 
 ## Présentation des crédits
 
@@ -2810,7 +2738,6 @@ En ce qui concerne les 5 arrêts consécutifs à des dossiers issus de la CDBF, 
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLR – RAP – Budget général / Budget annexe -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2865,7 +2792,6 @@ En ce qui concerne les 5 arrêts consécutifs à des dossiers issus de la CDBF, 
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 85 -->
 
 <!-- tableau id=p085-t425 pages=85 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2894,7 +2820,6 @@ En ce qui concerne les 5 arrêts consécutifs à des dossiers issus de la CDBF, 
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p086-t157 pages=86 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -2938,7 +2863,6 @@ En ce qui concerne les 5 arrêts consécutifs à des dossiers issus de la CDBF, 
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 87 -->
 
 <!-- tableau id=p087-t136 pages=87 -->
 - **Titre** : ARRÊTÉS DE REPORT D'AENE
@@ -2986,7 +2910,6 @@ En ce qui concerne les 5 arrêts consécutifs à des dossiers issus de la CDBF, 
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p088-t136 pages=88 -->
 - **Titre** : DÉCRETS DE VIREMENT
@@ -3015,7 +2938,6 @@ En ce qui concerne les 5 arrêts consécutifs à des dossiers issus de la CDBF, 
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 89 -->
 
 ## Justification au premier euro
 
@@ -3062,7 +2984,6 @@ En ce qui concerne les 5 arrêts consécutifs à des dossiers issus de la CDBF, 
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLR – RAP – Budget général / Budget annexe -->
 
 ##### MODIFICATIONS DE MAQUETTE
 
@@ -3097,7 +3018,6 @@ Les recettes encaissées en 2023 par voie de fonds de concours s’élèvent à 
 -au financement d’un projet d’isolation de la toiture de la chambre territoriale des comptes de la Nouvelle-Calédonie pour 3 346 €.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 91 -->
 
 Les recettes encaissées en 2023 par voie d’attribution de produits, dont le montant s’élève à 4 730 879 € en hors titre 2, correspondent :
 
@@ -3144,7 +3064,6 @@ Conformément aux modalités particulières de gestion des crédits du programme
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLR – RAP – Budget général / Budget annexe -->
 
 La consommation 2023 du plafond d’emplois, qui s’élève à 1 770 ETPT, a fait l’objet d’un retraitement de 4 ETPT par rapport à la consommation dans Chorus (1 766 ETPT) pour tenir compte des acomptes versés à certains agents pour leur premier mois d’activité qui ne donnent pas lieu à décompte d’emplois dans Chorus (2 ETPT), des agents en demi-traitement maladie qui sont décomptés pour 0,5 ETPT quelle que soit leur quotité de travail (3 ETPT) et de la correction de la valeur moyenne HPSOP du programme (-1 ETPT). Les corrections techniques se rapportent aux promotions internes (changement de catégorie d’emplois).
 
@@ -3176,7 +3095,6 @@ Pour une prévision initiale de 30 sorties dont 15 à la retraite, les sorties e
 Le nombre total des entrées s’établit à 298,9 ETP pour 235 ETP initialement prévus. Le solde des entrées et des sorties s’établit à -9 ETP.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 93 -->
 
 Pour ce qui concerne la catégorie A+, les entrées réalisées (134,5 ETP) sont légèrement supérieures aux prévisions initiales (121 ETP). Le détail des entrées est le suivant :
 
@@ -3216,7 +3134,6 @@ En l’absence de concours direct organisé pour les catégories A, B et C, les 
 Les effectifs de la Cour des comptes sont positionnés sur la ligne « Administration centrale » et les effectifs des chambres régionales et territoriales des comptes (CRTC) sont positionnés sur la ligne « Services régionaux ».
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLR – RAP – Budget général / Budget annexe -->
 
 L’EAP important du schéma d’emplois de 2022 sur 2023 s’explique par l’effet des recrutements effectués en 2022 dans le cadre des missions spécifiques des juridictions financières pour le mandat de commissaire aux comptes de l’Organisation des Nations Unis. Ces emplois ont été affectés en administration centrale.
 
@@ -3272,7 +3189,6 @@ Le coût en titre 2 des apprentis sur l’année budgétaire est de 173 396 € 
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 95 -->
 
 L’écart entre les crédits ouverts en LFI 2023 et les crédits consommés s’explique par la non mise en place de la commission d’évaluation de l’aide publique au développement (CEAPD) et du schéma d’emplois associé. Les taux de contributions employeurs au compte d’affectation spéciale « Pensions » sont de 74,6 % pour les personnels civils et de 126,07 % pour les personnels militaires. Les prestations relatives aux allocations d’aide au retour à l’emploi (ARE) ont concerné 23 agents pour 0,30 M€.
 
@@ -3314,7 +3230,6 @@ L’écart entre les crédits ouverts en LFI 2023 et les crédits consommés s�
 La ligne « débasage des dépenses au profil atypique » correspond, au titre de l’exercice 2022, aux dépenses d’indemnisation des jours de congés non pris via les comptes « épargne-temps » (CET), aux dépenses liées à la garantie individuelle du pouvoir d’achat (GIPA), aux mesures d’accompagnements des restructurations assurées en 2012 et 2013 (décret n° 2012-255 du 23 février 2012 relatif au siège et au ressort des CRTC) et de 2015 (loi n° 2015-29 du 16 janvier 2015 relative à la délimitation des régions, aux élections régionales et départementales et modifiant le calendrier électoral).
 
 <!-- p. 96 -->
-<!-- entete-page: 96 PLR – RAP – Budget général / Budget annexe -->
 
 Les autres dépenses de masse salariales débasées correspondent aux remboursements, au profit du programme 164, des rémunérations des agents mis à disposition à l’extérieur des juridictions financières ainsi qu’aux dépenses réalisées sur fonds de concours au titre du jumelage avec l’Algérie et des actions financées par le Fonds pour l’insertion des personnes handicapées dans la fonction publique (FIPHP).
 
@@ -3340,7 +3255,6 @@ Il convient de noter que les coûts moyens d’entrée et de sortie peuvent conn
 -le coût moyen annuel d’entrée pour un magistrat de la Cour est de 115 084 € et de 104 598 € pour un magistrat de chambre régionale des comptes ; - le coût moyen annuel de sortie pour un magistrat de la Cour est de 124 162 € et de 107 552 € pour un magistrat de chambre régionale des comptes.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 97 -->
 
 <!-- tableau id=p097-t151 pages=97 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -3379,7 +3293,6 @@ La restauration est le principal poste de dépenses au titre de l’action socia
 Les dépenses relatives au versement d’aides pour l’accès au logement et aux prestations famille/vacances sont légèrement en baisse par rapport à la prévision.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 PLR – RAP – Budget général / Budget annexe -->
 
 S’agissant des dépenses relatives aux mutuelles et associations, la Cour des comptes a poursuivi son partenariat avec des associations de référence dans le domaine de l’accompagnement des agents en situation de handicap et a procédé à l’acquisition de matériels adaptés.
 
@@ -3419,7 +3332,6 @@ Les autres dépenses concernent notamment les prestations de sténographie pour 
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 99 -->
 
 Sur les surfaces Il s’agit des surfaces consolidées de la Cour des comptes et des chambres régionales et territoriales des comptes, après l’application des deux réorganisations territoriales issues des lois du 13 décembre 2011 et du 16 janvier 2015. La légère diminution des surfaces, par rapport à l’année précédente, est due à la restitution d’un certain nombre de locaux d’archives.
 
@@ -3438,7 +3350,6 @@ Sur le programme 723, la consommation résulte principalement des opérations de
 Sur le programme 164, la consommation est exclusivement liée à l’exécution des travaux de réaménagement des salles 1/2/3 saint-honoré à la Cour des comptes dont la réception a été prononcée au cours du dernier trimestre de l’année 2023.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p100-t171 pages=100 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -3472,7 +3383,6 @@ Sur le programme 164, la consommation est exclusivement liée à l’exécution 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 101 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 101 -->
 
 Les restes à payer au 31 décembre 2023 (23,18 M€) sont en baisse par rapport aux deux exercices précédents (25,5 M€ en 2022, 25,3 M€ en 2021). Les évolutions s’expliquent essentiellement par les renouvellements de baux immobiliers qui ont été moindres en 2023. Par ailleurs, plusieurs marchés interministériels arrivent à échéance en 2024 (énergie et copieurs) limitant mécaniquement les EJ à basculer. La seule brique immobilière comprend 84 % des restes à payer, dont 63 % sur les seuls baux immobiliers. L’évolution des restes à payer est donc conforme aux modalités de consommation des AE et des CP. Le volume des restes à payer du programme (23 184 147 €) intègre des engagements juridiques dont la couverture ne sera pas assurée en CP pour un montant estimé de 2 293 269 € (prestations devenues sans objets ou dont la réalisation est inférieure à l’estimation initiale). Le montant des restes à payer à couvrir au 31 décembre 2023 est donc de 20 890 878 €. Il se répartit ainsi :
 
@@ -3489,7 +3399,6 @@ Les restes à payer au 31 décembre 2023 (23,18 M€) sont en baisse par rapport
 La couverture des engagements des années 2023 et antérieures nécessitera en 2024 un volume de 12,3 M€ en CP, soit un taux de couverture de 59 % du reste à payer constitué sur cet exercice. Ce taux est conforme à la typologie des dépenses exécutées sur le programme.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 PLR – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -3527,7 +3436,6 @@ Les crédits de fonctionnement exécutés sur cette action (soit 2,52 M€ en CP
 Les 2,23 M€ restant de consommation sur cette action concernent les dépenses réalisées dans le cadre des activités à caractère international de la Cour des comptes (commissariat aux comptes d’organisations internationales, expertise apportée à des États étrangers pour renforcer leurs institutions supérieures de contrôle, revues par les Pairs, participation aux événements organisés par l’INTOSAI et l’EURORAI). Les dépenses concernent principalement les frais de missions relatifs au mandat de commissaire aux comptes de l’ONU.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 103 -->
 
 Il convient de noter que les autres dépenses de fonctionnement du programme sont intégralement imputées sur l’action n° 27.
 
@@ -3559,7 +3467,6 @@ L’action n° 22 « Contrôle des finances publiques » a mobilisé 142 ETPT en
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p104-t167 pages=104 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 23 – Contrôle des gestions publiques
@@ -3604,7 +3511,6 @@ Cette action a impliqué la consommation de crédits de masse salariale uniqueme
 L’action n° 24 « Évaluation des politiques publiques » a mobilisé 310 ETPT en 2023 soit 18 % de l’activité.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 105 -->
 
 La répartition des emplois en charge de la réalisation de cette action est la suivante :
 
@@ -3646,7 +3552,6 @@ La répartition des emplois en charge de la réalisation de cette action est la 
 Cette action a impliqué la consommation de crédits de masse salariale uniquement (dont la présentation est effectuée dans la partie spécifique aux éléments transversaux au programme). Les autres dépenses hors-titre 2 sont intégralement imputées sur l’action n° 27.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p106-t157 pages=106 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3690,7 +3595,6 @@ Cette action a impliqué la consommation de crédits de masse salariale uniqueme
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 107 -->
 
 <!-- tableau id=p107-t180 pages=107 -->
 - **Titre** : ACTION 27 – Pilotage et soutien des juridictions financières
@@ -3733,7 +3637,6 @@ Les dépenses de titre 2 (dont la présentation est effectuée dans la partie sp
 Toutes les dépenses de fonctionnement du programme 164 sont exécutées sur cette action, à l’exception de celles liées aux marchés d’expertise relatifs à la certification des comptes de l’État et du régime général de la sécurité sociale et de celles réalisées dans le cadre des activités internationales de la Cour des comptes (commissariat aux comptes d’organisations internationales particulièrement), qui sont imputées sur l’action n° 21. Le montant des dépenses de fonctionnement des juridictions financières de l’action s’élève à 27,47 M€ en CP. La dépense se répartit comme suit :
 
 <!-- p. 108 -->
-<!-- entete-page: 108 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p108-t153 pages=108 -->
 | Briques | CP (en M€) | % |
@@ -3775,7 +3678,6 @@ L’exécution des crédits de l’immobilier se répartit entre les crédits ce
 Il convient de noter que cette répartition ne préjuge pas du coût analytique de chaque juridiction financière. En effet, la Cour des comptes procède à la centralisation de certaines dépenses au bénéfice de l’ensemble des juridictions, soit du fait du gain de mutualisation obtenu dans les commandes et d’une nécessité de gestion de parcs maîtrisée, soit du fait de la technicité nécessaire à la passation des commandes.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 109 -->
 
 ##### Dépenses de fonctionnement courant (6,92 M€ en CP)
 
@@ -3812,7 +3714,6 @@ Dépenses d’études et d’expertises : 0,28 M€ en CP Des expertises ont ét
 Gestion des liasses : 0,22 M€ en CP Ces dépenses ont été effectuées pour la gestion des liasses de pièces justificatives (stockage, mise à disposition, livraison et destruction). Cette gestion résulte de l’obligation de production des comptes des comptables publics aux juridictions financières.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 PLR – RAP – Budget général / Budget annexe -->
 
 ###### Travaux d’impression : 0,15 M€ en CP
 
@@ -3853,7 +3754,6 @@ Les dépenses informatiques s’inscrivent dans un contexte de développement de
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 111 -->
 
 L’exécution des crédits d’informatique et de télécommunications se répartit entre les crédits centraux de la Cour et les crédits déconcentrés au sein des chambres régionales et territoriales des comptes de la manière suivante :
 
@@ -3892,7 +3792,6 @@ Il convient de noter que cette répartition ne préjuge pas du coût analytique 
 Toutes les dépenses d’investissement de la Cour des comptes et des autres juridictions financières sont exécutées sur cette action. Le montant total des investissements s’est élevé à 0,45 M€ en AE et 1,40 M€ en CP.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p112-t140 pages=112 -->
 - **Titre** : La dépense se répartit comme suit :
@@ -3932,7 +3831,6 @@ L’action n° 28 « Gouvernance des Finances publiques » a mobilisé 8 ETPT en
 Cette action correspond aux dépenses de masse salariale du Haut Conseil des Finances publiques.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 113 -->
 
 <!-- tableau id=p113-t157 pages=113 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3947,7 +3845,6 @@ Cette action correspond aux dépenses de masse salariale du Haut Conseil des Fin
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 PLR – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 

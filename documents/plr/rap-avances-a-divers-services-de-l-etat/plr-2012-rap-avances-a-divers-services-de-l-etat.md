@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2012
 
@@ -97,7 +96,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Avances à divers services de l’État ou organismes gérant des services publics
 
@@ -106,7 +104,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### AVANCES À DIVERS SERVICES DE L’ÉTAT OU ORGANISMES GÉRANT DES SERVICES PUBLICS
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Avances à divers services de l’État ou organismes gérant des services publics Mission PRÉSENTATION DU COMPTE PLR 2012 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -121,7 +118,6 @@ Ce compte de concours financiers retrace :
 Il est débité du montant des avances accordées et crédité des remboursements obtenus.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2012 Avances à divers services de l’État ou organismes gérant des services publics ÉQUILIBRE DU COMPTE ET RECETTES Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -143,7 +139,6 @@ Il est débité du montant des avances accordées et crédité des remboursement
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Avances à divers services de l’État ou organismes gérant des services publics Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2012 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -179,7 +174,6 @@ L’estimation du montant des recettes se fonde sur l’échéancier de rembours
 Conformément à la prévision de la LFI, le BACEA a remboursé une partie des avances du Trésor octroyées entre 2005 et 2011, soit 122,4 M€.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2012 Avances à divers services de l’État ou organismes gérant des services publics RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -206,7 +200,6 @@ Conformément à la prévision de la LFI, le BACEA a remboursé une partie des a
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Avances à divers services de l’État ou organismes gérant des services publics Mission RÉCAPITULATION DES CRÉDITS PLR 2012 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -222,7 +215,6 @@ Conformément à la prévision de la LFI, le BACEA a remboursé une partie des a
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2012 Avances à divers services de l’État ou organismes gérant des services publics RÉCAPITULATION DES CRÉDITS Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -238,7 +230,6 @@ Conformément à la prévision de la LFI, le BACEA a remboursé une partie des a
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 821 -->
 
 # Avances à l’Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune
 
@@ -256,7 +247,6 @@ Conformément à la prévision de la LFI, le BACEA a remboursé une partie des a
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Avances à l’Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -279,7 +269,6 @@ Conformément aux règles financières applicables en matière d'avances, fixée
 ### INDICATEUR 1.1 Respect de la règle de neutralité budgétaire des opérations, pour l’État
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2012 Avances à l’Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique OBJECTIFS ET INDICATEURS DE PERFORMANCE agricole commune Programme n° 821 17 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -322,14 +311,12 @@ La mise en œuvre de l'objectif s’apprécie au moyen d'un indicateur portant s
 Afin de satisfaire le principe de neutralité budgétaire il convient d’appliquer à l’avance un taux d'intérêt, au moins égal au coût de la dette d'État de maturité équivalente. Par exemple, une avance de six mois devra faire l'objet d'un taux d'intérêt calculé sur la base du Bon du Trésor à taux fixe et intérêt prépayé (BTF) à échéance de vingt-sept semaines.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Avances à l’Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 Un tel principe est conforme au bon usage des deniers publics. Il évite que les avances ne constituent un mécanisme de subvention à travers un financement à coût nul ou très faible et génèrent un coût financier supplémentaire pour l'État. Pour autant, l'application d'un tel taux implique, pour l’organisme bénéficiaire, un coût presque systématiquement inférieur à celui qu'aurait représenté le recours à un financement autre, bancaire par exemple. Le mécanisme des avances permet donc de préfinancer sans surcoût pour les deniers publics les aides agricoles de la politique agricole commune avant leur remboursement par l’Union européenne.
 
 En 2012 comme pour les années précédentes, l’avance du Trésor accordée à l’Agence de services et de paiement a fait l’objet d’un taux équivalent aux titres d’État de maturité correspondante : l’opération a donc été neutre financièrement pour l’État.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2012 Avances à l’Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES agricole commune Programme n° 821 19 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -362,7 +349,6 @@ En 2012 comme pour les années précédentes, l’avance du Trésor accordée à
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Avances à l’Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -389,7 +375,6 @@ En 2012 comme pour les années précédentes, l’avance du Trésor accordée à
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2012 Avances à l’Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES agricole commune Programme n° 821 21 -->
 
 <!-- tableau id=p021-t236 pages=21 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -407,7 +392,6 @@ En 2012 comme pour les années précédentes, l’avance du Trésor accordée à
 (*) y.c. FDC et ADP
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Avances à l’Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -428,7 +412,6 @@ En 2012 comme pour les années précédentes, l’avance du Trésor accordée à
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2012 Avances à l’Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique JUSTIFICATION AU PREMIER EURO agricole commune Programme n° 821 23 -->
 
 <!-- tableau id=p023-t170 pages=23 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -464,7 +447,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2012 + reports 2011 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Avances à l’Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -490,7 +472,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 Le montant des avances nécessaires à l’Agence de services et de paiement (ASP) pour préfinancer les avances agricoles est particulièrement difficile à estimer compte tenu de nombreuses incertitudes portant sur le montant des aides agricoles communautaires, le calendrier de versement des aides, le volume et les échéances de remboursements effectués par la Commission et la trésorerie mobilisable de l’ASP. Ainsi, sur les 7,5 Md€ de plafond d’avance inscrit dans la LFI 2012, l’avance du Trésor a été mobilisée à hauteur de 6,7 Md€ pour permettre à l’ASP de préfinancer les aides agricoles communautaires au titre de l’exercice 2012. L’avance a fait l’objet de neuf tirages qui ont eu lieu entre le 16 octobre et le 6 décembre 2012 inclus. Les aides agricoles communautaires sont en effet payées aux agriculteurs à partir du 1er décembre conformément au règlement (CE) n° 73/2009 du Conseil du 17 janvier 2009 établissant des règles communes pour les régimes de soutien direct en faveur des agriculteurs dans le cadre de la politique agricole commune. Toutefois, comme en 2011, la France a obtenu l’autorisation de la Commission européenne de verser de façon anticipée une partie des aides agricoles dès le 16 octobre afin de répondre aux difficultés financières des exploitants agricoles. Le remboursement de l’avance est intervenu majoritairement le 7 janvier 2013 suite au remboursement d’une partie des aides agricoles communautaires par la Commission européenne. Le reliquat a été remboursé le 10 janvier 2013 par l’ASP grâce à un emprunt bancaire contracté auprès de différentes banques. Le schéma de préfinancement des aides agricoles communautaires combine ainsi avance du Trésor et emprunt bancaire. Le but est de concilier le besoin de financement de l’ASP, en minimisant ses frais financiers, avec les contraintes de trésorerie de l’État, en particulier l’amortissement de titres d’État intervenant début janvier.
 
 <!-- p. 25 -->
-<!-- entete-page: PROGRAMME 823 -->
 
 # Avances à des organismes distincts de l’État et gérant des services publics
 
@@ -508,7 +489,6 @@ Le montant des avances nécessaires à l’Agence de services et de paiement (AS
 <!-- /sommaire -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Avances à des organismes distincts de l’État et gérant des services publics Programme n° 823 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -535,7 +515,6 @@ Sur l’exercice 2012, une nouvelle avance du Trésor à été enregistrée sur 
 ### INDICATEUR 1.2 Respect des conditions de durée des avances du Trésor
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2012 Avances à des organismes distincts de l’État et gérant des services publics OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 823 27 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -581,7 +560,6 @@ L'objectif retenu est celui d'un respect des règles d'emploi des avances.
 Ces règles découlent de l’article 24 de la LOLF, qui dispose que « les avances sont accordées pour une durée déterminée ; elles sont assorties d'un taux qui ne peut être inférieur à celui des obligations ou bons du Trésor de même échéance ou, à défaut, d’échéance la plus proche. Il ne peut être dérogé à cette disposition que par décret en Conseil d'État ». Elles doivent être strictement appliquées.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Avances à des organismes distincts de l’État et gérant des services publics Programme n° 823 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 Les conditions de recours à une avance du Trésor tiennent :
 
@@ -618,7 +596,6 @@ L'indicateur donne le nombre d’avances ayant donné lieu à :
 L'objectif reste celui du strict respect des règles de durée. En 2012, l’avance accordée à l’AFITF en 2009 n’a pas respecté la durée prévue initialement et a bénéficié d’un rééchelonnement dans le cadre de la procédure fixée à l’article 24 de la LOLF.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2012 Avances à des organismes distincts de l’État et gérant des services publics PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 823 29 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -653,7 +630,6 @@ L'objectif reste celui du strict respect des règles de durée. En 2012, l’ava
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Avances à des organismes distincts de l’État et gérant des services publics Programme n° 823 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -682,7 +658,6 @@ L'objectif reste celui du strict respect des règles de durée. En 2012, l’ava
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2012 Avances à des organismes distincts de l’État et gérant des services publics PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 823 31 -->
 
 <!-- tableau id=p031-t236 pages=31 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -700,7 +675,6 @@ L'objectif reste celui du strict respect des règles de durée. En 2012, l’ava
 (*) y.c. FDC et ADP
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Avances à des organismes distincts de l’État et gérant des services publics Programme n° 823 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -721,7 +695,6 @@ L'objectif reste celui du strict respect des règles de durée. En 2012, l’ava
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2012 Avances à des organismes distincts de l’État et gérant des services publics JUSTIFICATION AU PREMIER EURO Programme n° 823 33 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -742,7 +715,6 @@ L'objectif reste celui du strict respect des règles de durée. En 2012, l’ava
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Avances à des organismes distincts de l’État et gérant des services publics Programme n° 823 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -859,7 +831,6 @@ maximal des CP nécessaires après 2013 pour couvrir les engagements non couvert
 0
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2012 Avances à des organismes distincts de l’État et gérant des services publics JUSTIFICATION AU PREMIER EURO Programme n° 823 35 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -885,7 +856,6 @@ maximal des CP nécessaires après 2013 pour couvrir les engagements non couvert
 Répondant soit à des situations d'urgence - qu'il s'agisse d'assurer la continuité de l'action publique ou de mettre en œuvre de façon accélérée telle ou telle mesure -, soit à un besoin de trésorerie imprévu et provisoire, les avances de court terme à divers organismes gérant des services publics sont, par définition, imprévisibles. Sur l’exercice 2012, le montant total des crédits mobilisés pour les avances à divers organismes distincts de l’État et gérant des services publics s’est élevé à – 140 M€. Ainsi, la LFI 2012 a octroyé des avances de moyen ou long terme plafonnées à 12,6 M€ à l’Agence pour l’enseignement français à l’étranger (AEFE) afin de financer des projets d’investissements votés par le conseil d’administration dans les établissements scolaires français à l’étranger. Cette avance a été mobilisée à hauteur de 9,98 M€ par un unique tirage le 17 décembre 2012. Cette avance fera l’objet de remboursements entre 2013 et 2024, financés par les quatre établissements bénéficiaires. Afin de recapitaliser la banque de l’industrie, filiale d’OSEO, la loi n° 2012-354 du 14 mars 2012 de finances rectificative pour 2012 a annulé 150 M€ de crédit en AE et en CP. Cette annulation a été rendue possible par le reversement d’une partie de l’avance qui avait été accordée en 2010 au Fonds de société numérique (FSN-CDC). Ce reversement s’est fait par un rétablissement de crédit qui s’est traduit comptablement par une diminution de la consommation d’AE et de CP à due concurrence, d’où les consommations négatives qui apparaissent ici.
 
 <!-- p. 37 -->
-<!-- entete-page: PROGRAMME 824 -->
 
 # Avances à des services de l’État
 
@@ -903,7 +873,6 @@ Répondant soit à des situations d'urgence - qu'il s'agisse d'assurer la contin
 <!-- /sommaire -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Avances à des services de l’État Programme n° 824 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -928,7 +897,6 @@ En 2012, l’avance accordée au budget annexe « Contrôle et exploitation aér
 ### INDICATEUR 1.2 Respect des conditions de durée des avances du Trésor
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 824 Avances à des services de l’État 39 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -999,7 +967,6 @@ L'objectif retenu est celui d'un respect des règles d'emploi des avances.
 Ces règles découlent de l’article 24 de la LOLF, qui dispose que « les avances sont accordées pour une durée déterminée ; elles sont assorties d'un taux qui ne peut être inférieur à celui des obligations ou bons du Trésor de même échéance ou, à défaut, d’échéance la plus proche. Il ne peut être dérogé à cette disposition que par décret en Conseil d'État ». Elles doivent être strictement appliquées.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Avances à des services de l’État Programme n° 824 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 Les conditions de recours à une avance du Trésor tiennent :
 
@@ -1038,7 +1005,6 @@ L'objectif reste celui du strict respect des règles de durée.
 En 2012, le BACEA a respecté les échéances de remboursement des avances accordées les années précédentes. Il convient toutefois de préciser qu’une partie des avances nouvellement accordées chaque année permet de rembourser le capital et les intérêts des avances précédemment accordées. L’avance octroyée annuellement par le Trésor est calculée de manière à atteindre l’équilibre financier de l’organisme public.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 824 Avances à des services de l’État 41 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1071,7 +1037,6 @@ En 2012, le BACEA a respecté les échéances de remboursement des avances accor
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Avances à des services de l’État Programme n° 824 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1098,7 +1063,6 @@ En 2012, le BACEA a respecté les échéances de remboursement des avances accor
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 824 Avances à des services de l’État 43 -->
 
 <!-- tableau id=p043-t236 pages=43 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1116,7 +1080,6 @@ En 2012, le BACEA a respecté les échéances de remboursement des avances accor
 (*) y.c. FDC et ADP
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Avances à des services de l’État Programme n° 824 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1137,7 +1100,6 @@ En 2012, le BACEA a respecté les échéances de remboursement des avances accor
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 824 Avances à des services de l’État 45 -->
 
 <!-- tableau id=p045-t170 pages=45 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1173,7 +1135,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2012 + reports 2011 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Avances à des services de l’État Programme n° 824 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### JUSTIFICATION PAR ACTION
 

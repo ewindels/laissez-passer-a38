@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2019
 
@@ -99,7 +98,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Financement national du développement et de la modernisation de l'apprentissage
 
@@ -114,7 +112,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Financement national du développement et de la modernisation de l'apprentissage Mission PRÉSENTATION DU COMPTE PLR 2019 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -159,7 +156,6 @@ a) Le versement aux régions, à la collectivité territoriale de Corse et au d�
 b) Le reversement de recettes indûment perçues au titre des années antérieures à l'exercice budgétaire en cours.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2019 Financement national du développement et de la modernisation de ÉQUILIBRE DU COMPTE ET RECETTES l'apprentissage Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -186,7 +182,6 @@ L’examen du compte sur l’exercice fait apparaître un solde de trésorerie d
 Le montant du solde cumulé du compte depuis sa création s’élève à 52,9 M€ correspondant à la prise en compte du solde au 31 décembre 2018 de 30,2 M€.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Financement national du développement et de la modernisation de l'apprentissage Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2019 -->
 
 ### RECETTES CONSTATÉES ET JUSTIFICATION DES ÉCARTS
 
@@ -199,7 +194,6 @@ Le montant du solde cumulé du compte depuis sa création s’élève à 52,9 M�
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2019 Financement national du développement et de la modernisation de RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS l'apprentissage Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -256,7 +250,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2019 Financement national du développement et de la modernisation de RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS l'apprentissage Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -278,7 +271,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 787 -->
 
 # Répartition régionale de la ressource consacrée au développement de l'apprentissage
 
@@ -293,7 +285,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Répartition régionale de la ressource consacrée au développement de l'apprentissage Programme n° 787 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -332,7 +323,6 @@ La loi comprend également des dispositions relatives au contrat de professionna
 Pour l’année 2019, les modalités de répartition des ressources en faveur de l’apprentissage sont restées celles appliquées depuis 2015.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2019 Répartition régionale de la ressource consacrée au développement de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 787 l'apprentissage 17 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -365,7 +355,6 @@ Pour l’année 2019, les modalités de répartition des ressources en faveur de
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Répartition régionale de la ressource consacrée au développement de l'apprentissage Programme n° 787 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -405,7 +394,6 @@ Pour l’année 2019, les modalités de répartition des ressources en faveur de
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2019 Répartition régionale de la ressource consacrée au développement de JUSTIFICATION AU PREMIER EURO Programme n° 787 l'apprentissage 19 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -438,7 +426,6 @@ Pour l’année 2019, les modalités de répartition des ressources en faveur de
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Répartition régionale de la ressource consacrée au développement de l'apprentissage Programme n° 787 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p020-t157 pages=20 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -472,7 +459,6 @@ Pour l’année 2019, les modalités de répartition des ressources en faveur de
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2019 Répartition régionale de la ressource consacrée au développement de JUSTIFICATION AU PREMIER EURO Programme n° 787 l'apprentissage 21 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -524,7 +510,6 @@ En 2019, une dépense de 1 384,54 M€ en autorisations d’engagement et en cr
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Répartition régionale de la ressource consacrée au développement de l'apprentissage Programme n° 787 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 La part fixe garantit aux régions et collectivités concernées le maintien des ressources perçues, préalablement à la réforme du financement de l’apprentissage de 2014, au titre de :
 
@@ -539,7 +524,6 @@ La part fixe garantit aux régions et collectivités concernées le maintien des
 La part dynamique de la ressource régionale pour l’apprentissage, définie à l’article L. 6241-2 du code du travail correspond au solde disponible, après versement de la part fixe de la ressource régionale. Elle est versée par le programme 790.
 
 <!-- p. 23 -->
-<!-- entete-page: PROGRAMME 790 -->
 
 # Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage
 
@@ -555,7 +539,6 @@ La part dynamique de la ressource régionale pour l’apprentissage, définie à
 <!-- /sommaire -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage Programme n° 790 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -586,7 +569,6 @@ Le versement aux régions s’est élevé à 325 M€ au titre de l’exercice 2
 ### INDICATEUR 1.1 Effectif d'apprentis au 31 décembre de l'année considérée
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2019 Correction financière des disparités régionales de taxe d'apprentissage et OBJECTIFS ET INDICATEURS DE PERFORMANCE incitations au développement de l'apprentissage Programme n° 790 25 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -638,7 +620,6 @@ Cette progression est la concrétisation de la réforme de l’apprentissage por
 Cette progression a profité à toutes les régions de France et à la plupart des départements. Elle bénéficie également à tous les réseaux de centres de formation d’apprentis et à l’ensemble des secteurs d’activités. L’offre de formation s’est développée, notamment de nouveaux secteurs s’ouvrent à l’apprentissage en proposant ou renforçant l’offre de formation (sport, médico-social,…).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage Programme n° 790 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -673,7 +654,6 @@ Cette progression a profité à toutes les régions de France et à la plupart d
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2019 Correction financière des disparités régionales de taxe d'apprentissage et PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES incitations au développement de l'apprentissage Programme n° 790 27 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -715,7 +695,6 @@ Cette progression a profité à toutes les régions de France et à la plupart d
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage Programme n° 790 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -748,7 +727,6 @@ Cette progression a profité à toutes les régions de France et à la plupart d
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2019 Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage JUSTIFICATION AU PREMIER EURO Programme n° 790 29 -->
 
 <!-- tableau id=p029-t157 pages=29 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -782,7 +760,6 @@ Cette progression a profité à toutes les régions de France et à la plupart d
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage Programme n° 790 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -814,7 +791,6 @@ La dépense exécutée en 2019 s’élève à 324,76 M€ en autorisations d’e
 S’agissant des crédits de paiement, la dépense exécutée s’élève à 325,17 M€ soit le montant inscrit en loi de finances initiale.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2019 Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage JUSTIFICATION AU PREMIER EURO Programme n° 790 31 -->
 
 Compte tenu des critères de péréquation mentionnés à l’article L. 6241-2 du code du travail, la répartition de la part dynamique de la ressource régionale pour l’apprentissage pour 2019 est la suivante :
 

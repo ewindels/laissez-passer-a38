@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2019
 
@@ -119,7 +118,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Avances à l'audiovisuel public
 
@@ -135,7 +133,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Avances à l'audiovisuel public Mission PRÉSENTATION DU COMPTE PLR 2019 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -162,7 +159,6 @@ La mission que constitue le volet « dépenses » du présent compte de concours
 - le programme 847 : « TV5 Monde » retrace les crédits alloués à la société TV5 Monde.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2019 BILAN DE LA PROGRAMMATION PLURIANNUELLE Avances à l'audiovisuel public Mission 9 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -202,7 +198,6 @@ La mission que constitue le volet « dépenses » du présent compte de concours
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Avances à l'audiovisuel public Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2019 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -231,7 +226,6 @@ La mission que constitue le volet « dépenses » du présent compte de concours
 (+ : excédent ; - : charge)
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2019 ÉQUILIBRE DU COMPTE ET RECETTES Avances à l'audiovisuel public Mission 11 -->
 
 ### RECETTES CONSTATÉES ET JUSTIFICATION DES ÉCARTS
 
@@ -243,7 +237,6 @@ La mission que constitue le volet « dépenses » du présent compte de concours
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Avances à l'audiovisuel public Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2019 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -291,7 +284,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2019 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Avances à l'audiovisuel public Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -325,7 +317,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Avances à l'audiovisuel public Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2019 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -363,7 +354,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 841 -->
 
 # France Télévisions
 
@@ -379,7 +369,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 France Télévisions Programme n° 841 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -414,7 +403,6 @@ Le cahier des charges précise en outre que France Télévisions édite, directe
 Dans un environnement audiovisuel bouleversé par la démultiplication de l’offre, le développement des usages non linéaires et une intensification de la concurrence d’acteurs internationaux, le groupe France Télévisions a engagé en 2018, sous l’impulsion du Gouvernement, un vaste plan de transformation de son offre et de l’entreprise France Télévisions. L’objectif est de remettre le citoyen au cœur du projet de la télévision publique, de renforcer la valeur ajoutée de ses contenus et son utilité sociale et de s’adapter à la révolution numérique pour s’adresser à tous les publics. Quatre priorités ont été définies pour concrétiser ce projet de transformation: la culture et l’éducation ; la proximité ; l’information ; et la création française et européenne.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2019 BILAN STRATÉGIQUE France Télévisions Programme n° 841 17 -->
 
 En matière d’éducation et de culture, France Télévisions a vocation à renforcer son ambition, avec des programmes à la fois ambitieux et accessibles, adaptés à chaque tranche d’âge et porteurs des valeurs d’intégration, de citoyenneté et d’émancipation. Après avoir inauguré en février 2018 l’offre Slash à destination des jeunes adultes, France Télévisions a poursuivi la transformation de son offre afin de répondre à l’évolution des usages des enfants. La nouvelle offre Okoo, dédiée aux enfants de 3 à 12 ans, a été lancée avec succès en décembre 2019 sur tous les écrans, parallèlement à l’ouverture de nouvelles cases dédiées à la jeunesse sur France 5, à des heures d’écoute appropriées à ce public. Les travaux de coopération entre entreprises de l’audiovisuel public ont également permis le lancement, en novembre 2019, de la nouvelle offre éducative en ligne Lumni, qui regroupe les contenus disponibles sur francetv.éducation, Lesite.tv, l’INA ou encore Éduthèque.
 
@@ -431,7 +419,6 @@ Outre les économies attendues de la reconfiguration du bouquet linéaire autour
 L’ensemble de ces mesures doit permettre que chaque citoyen trouve demain dans l’offre de France Télévisions un service public plus moderne, plus utile et pleinement légitime.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 France Télévisions Programme n° 841 BILAN STRATÉGIQUE PLR 2019 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -454,7 +441,6 @@ L’ensemble de ces mesures doit permettre que chaque citoyen trouve demain dans
 ### INDICATEUR 3.3 Résultat net
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Télévisions Programme n° 841 19 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -506,7 +492,6 @@ Le chiffre annuel correspond à la moyenne des moyennes des différentes offres 
 Source des données  : Harris et IFOP.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 <!-- tableau id=p020-t141 pages=20 -->
 - **Titre** : Indicateur de suivi 1-2-1 : Volume d’heures de fiction diffusées sur les antennes de France Télévisions
@@ -564,7 +549,6 @@ Source des données : IFOP.
 La ressource affectée à France Télévisions doit être prioritairement dédiée aux dépenses de programmes, qui constituent le cœur de sa mission de service public. Depuis 2015, France Télévisions s’est engagée à augmenter ses dépenses de programmes et à diminuer les autres dépenses du diffuseur (coûts de diffusion, coûts opérationnels du diffuseur, frais généraux). L’indicateur retenu pour mesurer la réalisation de cet objectif est défini par la part des dépenses de programmes dans les dépenses totales.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Télévisions Programme n° 841 21 -->
 
 En 2019, dans un contexte de diminution de ses recettes nettes disponibles de 18,5  M€, principalement lié à une baisse des concours publics de 26 M€, l’entreprise a mis en œuvre des mesures d’économies dans l’ensemble de ses activités et directions. France Télévisions a cependant contenu l’économie sur son coût de grille à -0,3 %, soit -6,8 M€ (pour un total de 2 102,6 M€), permettant ainsi de préserver le financement des contenus et missions prioritaires ainsi que la qualité et la diversité de l’offre proposée aux téléspectateurs. En témoigne notamment la diminution moins importante que prévu du coût de grille du programme national (-17,8 M€ contre -26,7 M€ prévus au budget voté par le conseil d’administration), principalement portée par le flux et les acquisitions et traduisant le redéploiement d’économies structurelles, en cours d’exercice, au profit du financement des priorités de grille en matière de création audiovisuelle et cinématographique et notamment de fiction.
 
@@ -589,7 +573,6 @@ Cette progression qualitative est portée par de volumes de diffusion en hausse 
 Dans un contexte de multiplication des offres d’information, et notamment face à la montée en puissance des réseaux sociaux qui constituent d’ores et déjà l’une des premières sources d’information pour les nouvelles générations, l’information de service public se doit en effet d’être une référence indiscutable de sérieux, de compétence et d’impartialité. La demande d’une information certifiée, indépendante et de qualité est apparue comme une priorité du public lors de la consultation citoyenne conduite par France Télévisions et Radio France fin 2018.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 Pour la quatrième année, France Télévisions a fait réaliser une étude de perception de la qualité des offres d’information. Cette nouvelle vague de mesure fait apparaître les effets persistants de la crise de confiance qui avait fortement marqué la précédente mesure, réalisée à l’issue de la crise des « Gilets jaunes ».
 
@@ -639,7 +622,6 @@ Mode de calcul : nombre de vidéos vues, toutes plateformes et tous supports. Me
 Source des données : France Télévisions, AT Internet.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Télévisions Programme n° 841 23 -->
 
 <!-- tableau id=p023-t152 pages=23 -->
 - **Titre** : Indicateur de suivi 2-1-1 : Audience 4 écrans
@@ -683,7 +665,6 @@ Dans un contexte d’essor des services payants de vidéo à la demande par abon
 Dans ce cadre, si la part d’audience moyenne du groupe France Télévisions progresse, la baisse de la durée d’écoute de la télévision entraîne un léger retrait de la couverture de France Télévisions. L’audience cumulée hebdomadaire s’établit ainsi à 68,6 % (-1,5 point). La couverture mensuelle 4 écrans (téléviseur, ordinateur, tablette, smartphone) de France Télévisions en 2019 s’élève à 54,5 millions d’individus en moyenne, soit 88,9 % des 4 ans et plus. Ce résultat est inférieur de 0,5 point à 2018, en raison d’une baisse de la consommation du média télévisuel qui n’est pas totalement compensée par le développement des audiences numériques.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 France Télévisions reste néanmoins le premier média des Français. Chaque jour, près d’un Français sur deux continue néanmoins à regarder les contenus de France Télévisions (couverture 4 écrans quotidienne de 48,6 %, soit 29,8 millions d’individus).
 
@@ -706,7 +687,6 @@ En parallèle, France Télévisions a entamé un processus d’assèchement grad
 Cette nouvelle stratégie conduit ainsi France Télévisions à porter désormais l’effort sur l’amélioration des performances de ses offres franceinfo et France.tv et rend moins pertinente l’appréciation de sa performance numérique à travers l’indicateur « audience des offres numériques tous supports » en million de vidéos vues. Celui-ci est en effet fortement tributaire de l’exposition sur les plateformes externes et de l’effet volume qui caractérise la consommation dans ces environnements, sans considération notamment de la durée des contenus visionnés.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Télévisions Programme n° 841 25 -->
 
 ### OBJECTIF 3
 
@@ -763,7 +743,6 @@ Mode de calcul :    Somme des résultats d’exploitation de France Télévision
 Source des données :    France Télévisions.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### INDICATEUR 3.3 Résultat net
 
@@ -796,7 +775,6 @@ La maîtrise durable et structurelle de la masse salariale a ainsi été recherc
 L’indicateur de ressources propres s’établit à 411 M€, en augmentation de 12,8 M€ par rapport à 2018. L’exercice 2019 est marqué par des recettes publicitaires en hausse (+4,3 M€, dont +1,4 M€ sur le numérique), conséquence de la très bonne dynamique des programmes de France Télévisions en matière d’audiences. Cette évolution est d’autant plus significative qu’elle s’opère sur un marché relativement atone. Par ailleurs, les autres recettes progressent de 2,7  M€ en raison de la hausse des revenus issus des contrats de distribution auprès des fournisseurs d’accès internet. Le résultat des autres activités est également en progression de 7,1 M€ en raison du résultat de France Télévisions Publicité plus élevé que prévu et d’une perte d’exploitation moins importante que prévu pour la filiale francetv.svod.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Télévisions Programme n° 841 27 -->
 
 A 22,9 M€ en 2019, l’indicateur de développement des recettes commerciales est en augmentation de 20 % (+3,8 M€) par rapport à 2018, ce qui s’explique par la hausse de toutes les composantes de l’indicateur avec notamment :
 
@@ -817,7 +795,6 @@ Le résultat net 2019 est bénéficiaire de 26,4 M€, ce qui s’explique nota
 - le résultat des sociétés mises en équivalence (7,9 M€), lié notamment à la cession des titres Mezzo dont France Télévisions détenait 40 %.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 France Télévisions Programme n° 841 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -850,7 +827,6 @@ Le résultat net 2019 est bénéficiaire de 26,4 M€, ce qui s’explique nota
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES France Télévisions Programme n° 841 29 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -890,7 +866,6 @@ Le résultat net 2019 est bénéficiaire de 26,4 M€, ce qui s’explique nota
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 France Télévisions Programme n° 841 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -919,7 +894,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO France Télévisions Programme n° 841 31 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -952,7 +926,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 France Télévisions Programme n° 841 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p032-t157 pages=32 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -986,7 +959,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO France Télévisions Programme n° 841 33 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1022,7 +994,6 @@ Avant les éléments non récurrents, le résultat net du groupe 2018 est béné
 La structure d’exploitation de France Télévisions, à l’instar d’autres entreprises des médias, est tendanciellement marquée par un « effet de ciseau », qui traduit l’alourdissement mécanique de ses charges et parallèlement une tendance à l’érosion de ses ressources. Dans ce contexte, doublé d’un environnement numérique en rapide mutation, le financement des ambitions de développement de l’entreprise a nécessairement pour corollaires la définition de priorités stratégiques claires et resserrées et la réalisation d’économies structurelles.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 France Télévisions Programme n° 841 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Dans ce contexte, les priorités stratégiques définies dès 2016, et confortées par les arbitrages pris par le Gouvernement en 2018, se sont concrétisées dans le budget 2019 :
 
@@ -1047,7 +1018,6 @@ Les recettes de publicité et parrainage (351,9 M€) affichent une progression
 Les recettes nettes disponibles (2 524,4 M€) sont inférieures de 18,5 M€ à 2018 et en hausse de 4,3 M€ par rapport au budget initial.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO France Télévisions Programme n° 841 35 -->
 
 Le coût de grille (2 102,6 M€) est inférieur de 6,8 M€ au réalisé 2018 et supérieur de 8,4 M€ (+0,4 %) au budget :
 
@@ -1076,7 +1046,6 @@ Les subventions cinéma (16,8 M€) sont en ligne avec le budget.
 Les variations de provisions et autres charges (33,2 M€) sont supérieurs de 1,7 M€ par rapport au budget en raison d’un niveau de litiges plus élevé que prévu. Elles s’établissent néanmoins en baisse de 10,2  M€ par rapport à 2018, en raison de la diminution de la dotation aux provisions pour indemnités de départ à la retraite.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 France Télévisions Programme n° 841 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Les frais généraux (96,6 M€) sont inférieurs de 0,2 M€ à 2018, et en économie de 2,5 M€ par rapport au budget en raison de la masse salariale (niveau d’ETP inférieur au budget) et des économies sur les charges hors personnel (décalages de projets et de prestations notamment).
 
@@ -1097,12 +1066,10 @@ L’effectif moyen atteint 9 455,8 ETP à fin décembre pour un budget annuel p
 La situation de la trésorerie, au 31 décembre 2019, est positive à hauteur de 78,5 M€. La variation de trésorerie consolidée sur un an est de +42,5 M€.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO France Télévisions Programme n° 841 37 -->
 
 ### Compte de résultat métier de France Télévisions
 
 <!-- p. 39 -->
-<!-- entete-page: PROGRAMME 842 -->
 
 # ARTE France
 
@@ -1118,7 +1085,6 @@ La situation de la trésorerie, au 31 décembre 2019, est positive à hauteur de
 <!-- /sommaire -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 ARTE France Programme n° 842 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1145,7 +1111,6 @@ Les audiences antenne et numérique d’ARTE connaissent  une croissance signif
 La dotation publique allouée à ARTE France en 2019 est en diminution nette de -2 M€ (-0,7 %) par rapport à 2018, soit 277,50 M€ HT, en retrait de -3,7 % (-10,55 M€) par rapport au COM 2017 – 2021 dans un contexte de participation de la société, au même titre que l’ensemble du secteur de l’audiovisuel public, à l’effort commun de redressement des finances publiques. La bonne tenue de ses ressources propres (+34 % de recettes commerciales nettes entre 2011 et 2019) et la maîtrise de ses charges permettent  à ARTE France de présenter un résultat à l’équilibre et d’atteindre un niveau d’investissements directs dans les programmes de 152,4 M€, en retrait de 0,5 M€ par rapport à 2018 mais supérieur de 2,7 M€ par rapport aux prévisions initiales.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2019 BILAN STRATÉGIQUE Programme n° 842 ARTE France 41 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -1164,7 +1129,6 @@ La dotation publique allouée à ARTE France en 2019 est en diminution nette de 
 ### INDICATEUR 3.1 Maîtrise des charges
 
 <!-- p. 42 -->
-<!-- entete-page: 42 ARTE France Programme n° 842 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1217,7 +1181,6 @@ Les programmes inédits sont ceux diffusés pour la 1ère fois à la télévisi
 N.B. : le COM 2017-2021 prévoit une progression de 10 % du volume horaire de programmes inédits en 2019 par rapport à 2016 et de +15  % en 2021 par rapport à 2016.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 842 ARTE France 43 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1252,7 +1215,6 @@ ARTE France poursuit le déploiement de sa stratégie d’investissements dans l
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 ARTE France Programme n° 842 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 Commentaires techniques
 
@@ -1304,7 +1266,6 @@ Frais généraux : ils correspondent aux dépenses services communs + administr
 Sources des données : ARTE France.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 842 ARTE France 45 -->
 
 <!-- tableau id=p045-t146 pages=45 -->
 - **Titre** : Indicateur de suivi n°3-1-1 : Équivalents temps plein (ETP) :  Le nombre d'ETP correspond à l’effectif moyen pondéré de l’année.
@@ -1331,7 +1292,6 @@ D’une manière générale, l’entreprise poursuit la démarche de modération
 La bonne gestion des charges courantes de la société s’accompagne de la mise en œuvre d’une stratégie responsabilité sociétale des entreprises (RSE) privilégiant les investissements durables et la formation pour adapter métiers et compétences numériques aux besoins de la chaîne.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 ARTE France Programme n° 842 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -1364,7 +1324,6 @@ La bonne gestion des charges courantes de la société s’accompagne de la mise
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 842 ARTE France 47 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1404,7 +1363,6 @@ La bonne gestion des charges courantes de la société s’accompagne de la mise
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 ARTE France Programme n° 842 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1437,7 +1395,6 @@ La bonne gestion des charges courantes de la société s’accompagne de la mise
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Programme n° 842 ARTE France 49 -->
 
 <!-- tableau id=p049-t157 pages=49 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1471,7 +1428,6 @@ La bonne gestion des charges courantes de la société s’accompagne de la mise
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 50 -->
-<!-- entete-page: 50 ARTE France Programme n° 842 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1507,7 +1463,6 @@ Les résultats de l’année 2019, troisième année d’application du contrat 
 - Ces résultats s’appuient en outre sur une politique de communication éditoriale efficace, comme l’attestent les résultats en parts d’audience d’ARTE (« part de voix ») dans la presse (papier et digitale) : 19 % dans la presse dite « critique » et 6 % dans la presse générale. Les nombreux prix dans les festivals audiovisuel, cinéma, numérique, jeux vidéo et radio en France, en Europe et à l’international confirment ce renouveau éditorial et confortent l’image de qualité des programmes d’ARTE auprès du public.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Programme n° 842 ARTE France 51 -->
 
 - ARTE tire également parti de son développement numérique pour innover sur les plateformes tierces, dont la diffusion ne cesse de croître :
 
@@ -1534,7 +1489,6 @@ La société clôture l’exercice 2019 avec un résultat budgétaire équilibr�
 Le tableau budgétaire et les comptes sociaux seront définitivement approuvés par l’Assemblée générale des actionnaires en juin 2020. Ils sont fournis ci-dessous dans leur version provisoire.
 
 <!-- p. 57 -->
-<!-- entete-page: PROGRAMME 843 -->
 
 # Radio France
 
@@ -1550,7 +1504,6 @@ Le tableau budgétaire et les comptes sociaux seront définitivement approuvés 
 <!-- /sommaire -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Radio France Programme n° 843 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1591,7 +1544,6 @@ L’exercice 2019 est marqué par le développement des ressources propres et de
 Note : les éléments transmis ici sont issus des projets d’arrêté des comptes et du rapport financier 2019. À la date d’élaboration du RAP, ces éléments n’ont pas encore été définitivement validés, ni présentés et approuvés par les organes de gouvernance compétents de Radio France. Ils doivent donc être considérés comme provisoires.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2019 BILAN STRATÉGIQUE Programme n° 843 Radio France 59 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -1618,7 +1570,6 @@ Note : les éléments transmis ici sont issus des projets d’arrêté des compt
 ### INDICATEUR 3.3 Evolution du résultat net
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Radio France Programme n° 843 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1667,7 +1618,6 @@ Ces données concernent deux saisons successives (saison n de janvier à juin et
 Sources des données : Radio France, Données issues du logiciel de billetterie Ticket’Act.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 843 Radio France 61 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1692,7 +1642,6 @@ Les indicateurs fixés pour 2019 afin d’évaluer la richesse et la qualité de
 Ces résultats illustrent le statut de média public de référence et d’acteur majeur de la musique et de la culture acquis par Radio France, témoignant de la diversité de son offre radiophonique et culturelle.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Radio France Programme n° 843 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### OBJECTIF 2
 
@@ -1742,7 +1691,6 @@ Visites : Cet indicateur permet de rendre compte du nombre de visites mensuelles
 Sources des données : OJD pour les visites, Médiamétrie pour les podcasts, AT Internet pour les AOD (Audio On Demand)
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 843 Radio France 63 -->
 
 ### INDICATEUR 2.3 Fréquentation des évènements produits à la Maison de la radio
 
@@ -1787,7 +1735,6 @@ Enfin, FIP atteint 1,2 % d'audience cumulée en 2019, soit 657 000 auditeurs a
 La fréquentation des sites et applications de Radio France enregistre une très forte progression en 2019, particulièrement depuis la rentrée de septembre avec des records atteints par toutes les stations. L’application Radio France enregistre ainsi 198,7 millions de visites en décembre 2019, contre 157,1 un an auparavant.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Radio France Programme n° 843 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 Les écoutes mensuelles à la demande hors vidéos Franceinfo ont atteint 125,1 millions en 2019, contre 100 millions en 2018 et 92,5 millions en 2017. La dynamique de l’année 2019 a notamment été soutenue par le développement de l’audio à la demande (qui représente désormais 12 % des écoutes, contre 7 % en 2018) ainsi que par la croissance des vidéos.
 
@@ -1826,7 +1773,6 @@ Les charges de personnel comprennent les rémunérations et charges, indemnités
 Source des données : Radio France, comptes 2017 et 2018, budget 2019 et projet de comptes 2019
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 843 Radio France 65 -->
 
 ### INDICATEUR 3.2 Ressources propres
 
@@ -1873,7 +1819,6 @@ Les charges de personnel s’élèvent à 396,9 M€, soit un atterrissage stab
 Les ressources propres s’élèvent à 72,1 M€ en 2019, en progression de 4,6 M€ par rapport à 2018 et en amélioration (+0,5 M€) par rapport au budget initial 2019.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Radio France Programme n° 843 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 Cette progression a été permise par une politique commerciale dynamique :
 
@@ -1892,7 +1837,6 @@ Le résultat net pour 2019 s'établirait à -18,2 M€, ce déficit étant expl
 Le développement des ressources propres et des autres produits d’exploitation associé à la stabilité de la masse salariale des personnels permanents et intermittents et au redéploiement des moyens vers les priorités éditoriales et artistiques et missions de service public permettent à l’entreprise d’avoir un résultat d’exploitation s’établissant à +0,7 M€, et ce malgré une baisse de la contribution à l’audiovisuel public de 4 M€ en 2019 par rapport à 2018. Ce résultat d’exploitation équilibré s’entend néanmoins avant prise en compte d’éléments exceptionnels liés au financement de départs volontaires, dont le montant sera stabilisé définitivement au moment de l’arrêté des comptes 2019 et n’est pas connu au moment de l’élaboration des RAP.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 843 Radio France 67 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1925,7 +1869,6 @@ Le développement des ressources propres et des autres produits d’exploitation
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Radio France Programme n° 843 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1965,7 +1908,6 @@ Le développement des ressources propres et des autres produits d’exploitation
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 843 Radio France 69 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1992,7 +1934,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Radio France Programme n° 843 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2025,7 +1966,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Programme n° 843 Radio France 71 -->
 
 <!-- tableau id=p071-t157 pages=71 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2059,7 +1999,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Radio France Programme n° 843 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2101,7 +2040,6 @@ Ces orientations ont été affirmées dans le plan stratégique « Radio France
 En 2019, les concours publics versés à Radio France se sont élevés à 592,3  M€ HT (604,7 M€ TTC) en diminution de 0,7 % par rapport à 2018 (-4,1 M€). Ils sont composés d’une dotation de fonctionnement de 582,3 M€ HT et d’une dotation d’investissement de 10,0 M€ HT consacrée au financement du programme de réhabilitation de la Maison de la radio.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Programme n° 843 Radio France 73 -->
 
 Le résultat d’exploitation de Radio France avant provisions, amortissements et subvention d’équipement s’établit à 30,2 M€ en amélioration de 5,7 M€ par rapport aux comptes 2018.
 
@@ -2140,12 +2078,10 @@ Les subventions d’investissement virées au compte de résultat s’établisse
 Le résultat financier s’élève à 0,1 M€ en augmentation de 0,6 M€ avec la diminution des dotations aux provisions pour dépréciation des dépôts de garantie par rapport à 2018.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Radio France Programme n° 843 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Les principales données financières issues du projet de comptes 2019 sont présentées ci-après :
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Programme n° 843 Radio France 75 -->
 
 Les investissements, correspondant aux acquisitions d’immobilisations réalisées dans l’année 2019, hors programmes prêts à diffuser s’élèvent à 58,7 M€.
 
@@ -2167,7 +2103,6 @@ Le montant des investissements consacrés aux travaux de la réhabilitation s’
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PROGRAMME 844 -->
 
 # France Médias Monde
 
@@ -2183,7 +2118,6 @@ Le montant des investissements consacrés aux travaux de la réhabilitation s’
 <!-- /sommaire -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 France Médias Monde Programme n° 844 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2220,7 +2154,6 @@ Ce résultat excédentaire est mobilisé pour financer partiellement des coûts 
 Après prise en compte de ces coûts, la société enregistre un résultat net négatif de -2,8 M€.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2019 BILAN STRATÉGIQUE France Médias Monde Programme n° 844 79 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -2245,7 +2178,6 @@ Après prise en compte de ces coûts, la société enregistre un résultat net n
 ### INDICATEUR 3.3 Résultat net
 
 <!-- p. 80 -->
-<!-- entete-page: 80 France Médias Monde Programme n° 844 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2299,7 +2231,6 @@ L’indicateur correspond à la moyenne des pourcentages d’opinions favorables
 - Maghreboscope
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Médias Monde Programme n° 844 81 -->
 
 L’indicateur correspond à la moyenne des pourcentages d’opinions favorables (c’est-à-dire les réponses « tout à fait d’accord » et « plutôt d’accord ») pour différentes propositions évaluant l’expertise, l’objectivité et la référence de France 24.
 
@@ -2338,7 +2269,6 @@ En 2019, les résultats d’opinions favorables de France 24, RFI et MCD évalua
 - le résultat obtenu par Monte Carlo Doualiya enregistre quant à lui une diminution de 5 points par rapport à 2018, ce qui est satisfaisant compte tenu de la pression concurrentielle du marché égyptien et de la situation politique en Libye.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 France Médias Monde Programme n° 844 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### OBJECTIF 2
 
@@ -2395,7 +2325,6 @@ a. Validation et soutien à la stratégie éditoriale et/ou aux développements 
 Les résultats d’audience pour l’Afrique francophone sont issus pour l’essentiel de l’étude Africascope souscrite avec RFI, TV5 Monde, France 24, Canal + et les entités du groupe Vivendi  (Havas, Théma, etc.). Elles sont réalisées par l’institut Kantar.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Médias Monde Programme n° 844 83 -->
 
 La mesure des performances de FMM sur les environnements numériques s’appuie sur différents types de mesures complémentaires :
 
@@ -2493,7 +2422,6 @@ Nombre de pays sondés Stable
 (*) Les baisses constatées pour France 24 et RFI en Afrique non francophone entre 2017 et 2018 sont dues au retrait du Darfour dans le périmètre des pays mesurés (compte tenu de la trop grande ancienneté de l’étude disponible)
 
 <!-- p. 84 -->
-<!-- entete-page: 84 France Médias Monde Programme n° 844 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 <!-- tableau id=p084-t141 pages=84 -->
 - **Titre** : Indicateur de suivi 2-2-2 : Evolution des audiences numériques sur les environnements propres de la société
@@ -2550,7 +2478,6 @@ Sources des données : AT Internet - Analytics d’agrégateurs de contenus.
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Médias Monde Programme n° 844 85 -->
 
 <!-- tableau id=p085-t118 pages=85 -->
 | Maghreboscope – Cadres & Dirigeants) |  |  |  |  |  |  |  |  |
@@ -2599,7 +2526,6 @@ AUDIENCES DE FRANCE 24
 En 2019, l’audience hebdomadaire de France 24, mesurée dans 74 pays s’établit à 87,1 millions de téléspectateurs, en hausse de 7,3 millions par rapport à 2018, soit +9 %.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 France Médias Monde Programme n° 844 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 En Afrique francophone, l’audience hebdomadaire de France 24 s’établit à 26,2 millions de téléspectateurs, en retrait de 1,7 million par rapport à 2018 (-6 %). Cette diminution est liée à la fragmentation croissante du paysage audiovisuel africain en raison du lancement de nouvelles chaînes thématiques locales. France 24 reste toutefois la chaîne d’information internationale la plus regardée dans cette zone et parvient à se maintenir dans le top 10 des chaînes les plus regardées quotidiennement dans une large majorité des capitales mesurées.
 
@@ -2626,7 +2552,6 @@ En Afrique non francophone, l’audience hebdomadaire de RFI progresse très for
 Les mesures d’audience linéaire dans les autres zones (Europe, Asie et Amérique latine/Caraïbes) sont stables par rapport à 2018.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Médias Monde Programme n° 844 87 -->
 
 AUDIENCES DE MONTE CARLO DOUALIYA
 
@@ -2663,7 +2588,6 @@ En 2019, les résultats de notoriété de France 24 et de RFI mesurés sur les p
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 France Médias Monde Programme n° 844 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 Commentaires techniques
 
@@ -2716,7 +2640,6 @@ Conformément à la présentation adoptée dans le COM 2016–2020, le périmèt
 Ceci explique l’écart en valeur absolue constatée entre les montants de cet indicateur figurant ci-dessus et ceux figurant dans la présentation du compte de résultat analytique.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Médias Monde Programme n° 844 89 -->
 
 NB : Dans un souci d’harmonisation de la présentation du compte de résultat analytique, le montant des ressources propres (hors recettes en provenance des bailleurs de fond) a été réévalué à due concurrence de la refacturation au diffuseur USAGM de l’électricité d’un émetteur en ondes moyennes situé à Chypre et loué à cet opérateur américain. En contrepartie, le coût de distribution de MCD (qui émettait également en ondes moyennes depuis Chypre jusqu’à fin 2019) a également été réévalué à hauteur du même montant. La réévaluation des ressources propres n’a donc aucun impact sur le résultat de l’entreprise mais permet en revanche de présenter un périmètre de ressources propres plus exhaustif. Les réalisés 2017 et 2018 ainsi que la prévision actualisée 2019 ont été ajustés en conséquence pour être comparables avec le réalisé 2019.
 
@@ -2753,7 +2676,6 @@ Les effectifs totaux de FMM s’élèvent en 2019 à 1757 ETP (dont 8 ETP au tit
 Cette diminution traduit les efforts faits par l’entreprise ces dernières années pour favoriser les départs non remplacés grâce à la réalisation de gains de productivité.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 France Médias Monde Programme n° 844 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### Analyse des résultats de l’indicateur 3.2
 
@@ -2768,7 +2690,6 @@ Plus généralement, la progression des recettes commerciales de FMM reste struc
 FMM a dégagé en 2019 un résultat opérationnel positif de 2,6 M€ grâce à d’importants efforts d’économie réalisés par l’ensemble de ses directions et activités. Cet excédent a permis à l’entreprise de financer partiellement les coûts exceptionnels de restructuration liés à la fermeture du site de Chypre, et au projet de plan de départs volontaires dont FMM a provisionné les coûts dans ses comptes au 31 décembre 2019 pour un montant net de 5,4 M€. Ainsi, grâce aux économies réalisés, FMM a pu limiter le déficit constaté sur l’exercice 2019 à -2,8 M€ (cf. analyse détaillée des résultats dans la partie consacrée à la justification au premier euro).
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES France Médias Monde Programme n° 844 91 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -2801,7 +2722,6 @@ FMM a dégagé en 2019 un résultat opérationnel positif de 2,6 M€ grâce à
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 France Médias Monde Programme n° 844 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2841,7 +2761,6 @@ FMM a dégagé en 2019 un résultat opérationnel positif de 2,6 M€ grâce à
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO France Médias Monde Programme n° 844 93 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2874,7 +2793,6 @@ FMM a dégagé en 2019 un résultat opérationnel positif de 2,6 M€ grâce à
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 France Médias Monde Programme n° 844 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p094-t157 pages=94 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2908,7 +2826,6 @@ FMM a dégagé en 2019 un résultat opérationnel positif de 2,6 M€ grâce à
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO France Médias Monde Programme n° 844 95 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2950,7 +2867,6 @@ RFI, France 24 et Monte Carlo Doualiya enregistrent en 2019 207,3 millions de co
 Malgré un contexte d’effort budgétaire et une concurrence qui s’intensifie, ces bons résultats confirment la pertinence de la stratégie mondiale déployée par France Médias Monde pour améliorer ses offres, consolider ses audiences, et conquérir de nouveaux utilisateurs, tout comme l’appétence des publics mondiaux pour les chaînes internationales françaises. Des tassements des audiences s’observent néanmoins dans les zones qui étaient traditionnellement les plus fortes (Afrique francophone, monde arabe). Cela s’explique, entre autres facteurs, par les économies consenties sur les budgets de diffusion/distribution et de marketing au moment même où de nouveaux entrants apparaissent sur ces marchés.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 France Médias Monde Programme n° 844 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### 2/ L'activité en 2019 : contexte et faits marquants
 
@@ -2979,7 +2895,6 @@ Grâce à ces efforts de gestion, FMM a été en mesure de préserver en 2019 se
 La chaîne lancée en 2017 propose quotidiennement une programmation d’information et de magazines en langue espagnole. Basée à Bogota, la rédaction de France 24 en espagnol travaille en lien étroit avec celle de RFI en espagnol au travers d’émissions radio-TV communes et d’offres numériques en synergie.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO France Médias Monde Programme n° 844 97 -->
 
 France 24 en espagnol couvre désormais 6,8 millions de foyers, dont 6,7 millions en Amérique Latine, en augmentation de 1,1 million en un an (+16 %). D’après les premiers résultats d’audience de France 24 en espagnol mesurés en l’Argentine, en Colombie et au Mexique, la déclinaison hispanophone de France 24 a touché en 2019 2,0 millions de téléspectateurs hebdomadaires, en progression de +38 % par rapport à 2018.
 
@@ -3006,14 +2921,12 @@ Ce résultat excédentaire a été mobilisé par la société pour le financemen
 - constitution d’une provision au titre du plan de départs volontaires pour un montant net de 5,3 M€ (montant brut de 6,9 M€ en partie compensé par la reprise de provision pour indemnité de départ en retraite directement liée au PDV pour 1,0 M€ ainsi que la reprise partielle d’une autre provision d’exploitation à hauteur de 0,6 M€ de la provision partielle) qui doit être négocié en 2020 et se traduire par des mutualisations éditoriales en application du plan d’action à horizon 2022 élaboré par la société en lien avec ses tutelles et approuvé par ses instances de gouvernance.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 France Médias Monde Programme n° 844 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 La mobilisation de cet excédent lui permet de limiter à -2,8 M€ la perte nette liée à ces coûts exceptionnels.
 
 ### Dans le détail, le compte de résultat analytique 2019 de FMM se présente comme suit :
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO France Médias Monde Programme n° 844 99 -->
 
 ### 3.1 / Analyse des principaux écarts entre le budget 2019 et le réalisé 2019
 
@@ -3048,7 +2961,6 @@ Sur la base de ces éléments, le résultat opérationnel positif de +2,6 M€ 
 Le plan d’action que FMM prévoit de mettre en œuvre dans le cadre de sa trajectoire financière 2019 – 2022 ainsi que l’apport de l’État pour accompagner cette transformation doivent permettre à l’entreprise de dégager sur les années 2020 à 2022 les résultats bénéficiaires suffisants pour compenser progressivement la perte prévisionnelle de 2019 et même améliorer les capitaux propres de l’entreprise à horizon 2022 par rapport au niveau de fin 2018.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 France Médias Monde Programme n° 844 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### 3.2 / Principales évolutions entre 2018 et 2019
 
@@ -3095,7 +3007,6 @@ Les effectifs totaux de FMM s’inscrivent en baisse de 19 ETP, pour la premièr
 Le taux de recours au personnel non permanent s’élève en 2019 à 22 %, en baisse par rapport à 2018.
 
 <!-- p. 101 -->
-<!-- entete-page: PROGRAMME 845 -->
 
 # Institut national de l'audiovisuel
 
@@ -3111,7 +3022,6 @@ Le taux de recours au personnel non permanent s’élève en 2019 à 22 %, en b
 <!-- /sommaire -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Institut national de l'audiovisuel Programme n° 845 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3158,7 +3068,6 @@ Note : Sont présentées ci-dessous les données prévisionnelles d’arrêté 
 ### INDICATEUR 3.2 Ressources propres
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Institut national de l'audiovisuel Programme n° 845 103 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3209,7 +3118,6 @@ Source des données :  Les différentes sources de données sont :
 - pour les vidéos des plateformes externes : les reporting fournis par chacune de ces plateformes
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Institut national de l'audiovisuel Programme n° 845 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -3234,7 +3142,6 @@ Au-delà de la mission patrimoniale de l’Institut et pour tenir compte des nou
 Après la très forte hausse des années 2017 et 2018, en particulier sur Facebook, l’enjeu était de maintenir la croissance du nombre de vidéos vues dans un contexte plus délicat. En dépit des modifications de l’algorithme de Facebook visant, au début de l’année 2018, à privilégier les publications engageantes (donc prioritairement celles des amis, de la famille, des connaissances) le déploiement volontariste par l’INA des contenus d’archives sur les médias sociaux a permis une nouvelle hausse de leur visibilité au profit d’un public élargi et rajeuni avec un total de 722 millions de vidéos vues sur les plateformes vidéo et les réseaux sociaux en 2019. L’INA répond ainsi à l’un des enjeux centraux du COM 4 : favoriser un accès facilité et augmenté à ses contenus, notamment à travers des propositions d’éditorialisation adaptées aux nouveaux usages numériques.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Institut national de l'audiovisuel Programme n° 845 105 -->
 
 ### OBJECTIF 2
 
@@ -3275,7 +3182,6 @@ L’insertion pour l’année 2019 (promo 2017) est de 78 % en moyenne pour l�
 On peut remarquer au travers de l’étude sur l’insertion professionnelle des étudiants d’INA SUP la confirmation de la tendance déjà observée : la majorité des étudiants en BTS s’orientent de plus en plus vers une poursuite des études. La FICAM et les entreprises elles-mêmes confirment que les formations dispensées par l’INA répondent aux besoins du secteur. Elles indiquent qu’elles sont à la recherche de jeunes professionnels autonomes et dotés de compétences niveau « Bachelor », ce qui conforte la stratégie d’évolution des diplômes portée par le projet INA Sup 2020 visant à consolider l’ensemble des 14 diplômes qu’elle délivre.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Institut national de l'audiovisuel Programme n° 845 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### OBJECTIF 3
 
@@ -3337,7 +3243,6 @@ Source des données  : INA, rapports d’exécution du COM4, et rapports de ges
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Institut national de l'audiovisuel Programme n° 845 107 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -3378,7 +3283,6 @@ L’impact financier des nouvelles propositions développées par l’INA ne com
 Parallèlement, l’INA poursuit sa politique de maîtrise de ses charges d’exploitation qui s’établissent à 36,7 M€ et 3 M€ pour les charges d’intermittence. Le total des charges, à 39,73 M€ reste inférieur au niveau déterminé dans le plan d’affaires annexé au COM4, à 40,5 M€.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Institut national de l'audiovisuel Programme n° 845 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3411,7 +3315,6 @@ Parallèlement, l’INA poursuit sa politique de maîtrise de ses charges d’ex
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Institut national de l'audiovisuel Programme n° 845 109 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3451,7 +3354,6 @@ Parallèlement, l’INA poursuit sa politique de maîtrise de ses charges d’ex
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Institut national de l'audiovisuel Programme n° 845 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -3478,7 +3380,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Institut national de l'audiovisuel Programme n° 845 111 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3511,7 +3412,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Institut national de l'audiovisuel Programme n° 845 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p112-t157 pages=112 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -3545,7 +3445,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Institut national de l'audiovisuel Programme n° 845 113 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3583,7 +3482,6 @@ Avec le lancement dès 2006 de son site ina.fr, l’INA s’est distingué par u
 Des travaux en vue d’améliorer le service et l’offre SVOD ont par ailleurs été réalisés en 2019. Ils aboutissent, au premier trimestre 2020, au lancement d’une nouvelle version de l’offre, baptisée Madelen, plus ergonomique et avec une approche éditoriale entièrement repensée. 2019 a aussi été marquée par le lancement de nouvelles chaînes
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Institut national de l'audiovisuel Programme n° 845 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 YouTube créées pour satisfaire des publics toujours plus larges et nombreux. Enfin, INA Global, revue qui traitait de l’ensemble des industries créatives et culturelles, a été repositionnée sur l’observation des mutations des médias ; sa refonte totale s’est accompagnée d’un changement de nom (La Revue des médias).
 
@@ -3606,7 +3504,6 @@ En 2019, les activités de la direction déléguée aux Collections ont été en
 Dans le prolongement de 2018, le périmètre révisé du PSN intègre les objectifs initiaux et la réponse aux enjeux de conservation des fonds numérisés et des fichiers nativement numériques. Le plan de masterisation HD d’une partie des collections film de l’INA en haute résolution 2K/4K et les migrations de supports numériques nécessaires au maintien et à la pérennité des fonds numérisés ont été lancés. Les indicateurs n°1 du COM4 (PSN) et n°2 (sécurisation des fonds numériques) ont été atteints voire dépassés (+2,68 % pour le PSN). Au 31 décembre 2019, le taux de numérisation des archives s’élève à près de 94 %.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Institut national de l'audiovisuel Programme n° 845 115 -->
 
 Afin de renforcer la sécurisation et l’innovation en termes de gestion et de communication des données documentaires associées aux archives audiovisuelles conservées par l’INA, le projet d’un nouveau système d’information, le SI-Collections (Notilus et Neva) a été poursuivi en 2019.
 
@@ -3631,7 +3528,6 @@ Du fait de l’atonie du secteur, dans l’attente d’une clarification des dis
 L’INA a par ailleurs poursuivi ses échanges avec les autres organismes du secteur de l’audiovisuel public et pilote, à la demande du ministère de la Culture dans le cadre de la transformation du secteur, une réflexion sur la mise en œuvre d’une université qui aurait pour vocation d’accompagner les salariés du secteur aux évolutions des métiers, tout en portant les valeurs de l’audiovisuel public.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Institut national de l'audiovisuel Programme n° 845 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Formation initiale
 
@@ -3654,7 +3550,6 @@ S’agissant de la formation, le chiffre d’affaires est en diminution de 1,6 
 Face à la baisse de ses ressources l’Institut a poursuivi une politique de maîtrise de ses charges, en particulier de personnel et stabilisé sa masse salariale en dessous des objectifs du COM4. La mise en œuvre d’un chantier de fiabilisation des processus financiers et opérationnels a permis la juste reconnaissance de la valeur patrimoniale des travaux de restauration des archives.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Institut national de l'audiovisuel Programme n° 845 117 -->
 
 Les charges d’exploitation hors personnel s’élèvent à 36,7 M€, en recul de 1,7 M€ (5 %) par rapport à celles constatées en 2018 et de 2,0 M€ au regard du montant inscrit au budget initial. Les charges d’intermittence à 3 M€ (comptabilisées en charges d’exploitation et non en charges de personnel) connaissent une diminution de 354 K€ en raison de la baisse d’activité du département des productions audiovisuelle engagé en 2018 sur le projet « 13 Novembre », et au moindre recours par la DDEFC à des formateurs intermittents.
 
@@ -3669,7 +3564,6 @@ Conformément au COM4, qui prévoyait une augmentation régulière des ressource
 - moderniser son fonctionnement (SI documentaire et plus largement outils informatiques métier garantissant au quotidien la performance opérationnelle et la robustesse de ses systèmes d’information).
 
 <!-- p. 119 -->
-<!-- entete-page: PROGRAMME 847 -->
 
 # TV5 Monde
 
@@ -3685,7 +3579,6 @@ Conformément au COM4, qui prévoyait une augmentation régulière des ressource
 <!-- /sommaire -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 TV5 Monde Programme n° 847 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3722,7 +3615,6 @@ En 2019, l’action de TV5 Monde s’est principalement concentrée sur les deux
 ### INDICATEUR 3.2 Maîtrise des charges
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 847 TV5 Monde 121 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3765,7 +3657,6 @@ Dans un contexte de diminution du total des charges d’exploitation (-4,5 M€
 Ces économies sont décisives dans le cadre du financement de la préparation, du lancement et du déploiement de la plateforme TV5MONDEplus à compter de 2020.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 TV5 Monde Programme n° 847 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### Analyse globale des résultats et de la performance de l’objectif n° 1
 
@@ -3807,7 +3698,6 @@ Afrique du Nord / PMO – Kantar TNS Maghreboscope ; Ipsos Lebanon
 Asie – Gallup ; BARC
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 847 TV5 Monde 123 -->
 
 <!-- tableau id=p123-t130 pages=123 -->
 - **Titre** : Indicateur de suivi 2-1-1 : notoriété totale
@@ -3858,7 +3748,6 @@ Source des données  : AT Internet, Facebook, YouTube et Twitter.
 A compter de 2019, les audiences de TV5MONDE en Afrique incorporent la chaîne jeunesse TiVi5, dont la distribution recouvre celle de la chaîne généraliste. Le nombre de pays étudiés – 24 au total – reste par conséquent inchangé par rapport à 2018. Hors duplications entre la chaîne généraliste et la chaîne jeunesse, le nombre de téléspectateurs uniques s’élève à 59,1 millions par semaine sur l’année 2019.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 TV5 Monde Programme n° 847 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 En Afrique francophone, l’audience hebdomadaire s’établit à 46,2 millions de téléspectateurs, résultat agrégeant les données d’audience de la déclinaison africaine de TV5MONDE et de TiVi5.  La chaîne généraliste, conserve pour l’audience hebdomadaire en Afrique la deuxième place des chaînes francophones. Selon l’étude Africascope Kids qui mesure l’audience des moins de 15 ans dans quatre pays francophones – République démocratique du Congo, Côte d’Ivoire, Cameroun, Sénégal – TiVi5 a été regardée en 2019 chaque semaine par plus d’un jeune africain sur deux, avec un taux d’audience hebdomadaire global de 57 %, faisant de celle-ci la première chaîne sur cette cible, trois ans après son lancement sur le continent.
 
@@ -3883,7 +3772,6 @@ Par ailleurs, l’offre relative à la langue française s’est étoffée avec 
 Les audiences sont en forte augmentation tant sur les offres linéaires que numériques de la chaîne. La notoriété globale de TV5MONDE présente des résultats en baisse,  révélateurs d’une concurrence croissante, ce qui rend la performance d’audiences d’autant plus remarquable.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 847 TV5 Monde 125 -->
 
 ### OBJECTIF 3
 
@@ -3943,7 +3831,6 @@ L’indicateur concernant les frais généraux est égal au montant des frais g�
 Source des données  : TV5 Monde
 
 <!-- p. 126 -->
-<!-- entete-page: 126 TV5 Monde Programme n° 847 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 <!-- tableau id=p126-t141 pages=126 -->
 - **Titre** : Indicateur de suivi 3-2-1 : Nombre d'ETP permanents et non permanents
@@ -3982,7 +3869,6 @@ Les recettes en provenance d’Amérique latine affichent, quant à elles, une p
 En Europe, la diminution des recettes commerciales se poursuit en France, en Belgique, en Suisse ainsi qu’en Europe centrale et orientale tandis que la zone Asie-Pacifique enregistre des résultats stables par rapport à 2018.
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 847 TV5 Monde 127 -->
 
 Ainsi en 2019, les ressources propres s’élèvent à 10,3 M€ en 2019 en hausse de 2 % par rapport à 2018.
 
@@ -4017,7 +3903,6 @@ En 2019, les frais généraux de TV5MONDE s’établissent à 11,8 M€, en hau
 D’une manière générale, les efforts de maîtrise des coûts et des effectifs déployés par TV5MONDE, de collecte de ressources propres, ainsi que ses opérations stratégiques dans le domaine des technologies ont permis à la société de compenser la baisse de ses ressources publiques tout en consacrant des moyens croissants à la réalisation des objectifs prioritaires de son plan stratégique approuvé par ses instances multilatérales (Afrique et Numérique) et en préparant le lancement de la plateforme TV5MONDEplus prévu pour 2020.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 TV5 Monde Programme n° 847 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -4050,7 +3935,6 @@ D’une manière générale, les efforts de maîtrise des coûts et des effectif
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 847 TV5 Monde 129 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4090,7 +3974,6 @@ D’une manière générale, les efforts de maîtrise des coûts et des effectif
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 TV5 Monde Programme n° 847 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4123,7 +4006,6 @@ D’une manière générale, les efforts de maîtrise des coûts et des effectif
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Programme n° 847 TV5 Monde 131 -->
 
 <!-- tableau id=p131-t157 pages=131 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -4157,7 +4039,6 @@ D’une manière générale, les efforts de maîtrise des coûts et des effectif
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 132 -->
-<!-- entete-page: 132 TV5 Monde Programme n° 847 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4199,7 +4080,6 @@ En 2019, la refonte des offres numériques et leur meilleure adaptation aux usag
 Afin d’enrichir le contenu de ses offres thématiques, TV5MONDE a créé en mars 2019 le label « TV5MONDE webcréations » qui vise à développer des formats de programmes nativement numériques et faire émerger de jeunes talents francophones. Les webcréations de TV5MONDE sont des programmes exclusifs, des formats courts, ciblant les publics de 15 à 35 ans. Elles comprennent notamment des webcréations « langue française » qui ont été lancées à la veille de la semaine de la langue française et de la Francophonie, des webcréations « Culture » qui s’inscrivent dans les différentes thématiques du site culture (histoire, arts et spectacles, cinéma, musique ou livres) ainsi que des webcréations « Afrique » offrent un large panorama de webséries et de magazines. L’ensemble de ces contenus sont diffusés sur tous les supports numériques de la chaîne ainsi que sur les médias sociaux.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Programme n° 847 TV5 Monde 133 -->
 
 #### Développements en Afrique
 
@@ -4228,7 +4108,6 @@ Globalement, compte tenu, en 2019, d’un impact favorable de la subvention d’
 Les charges d’exploitation totales diminuent de 4,5 M€ par rapport à l’année précédente, et atteignent 107,3 M€ en 2019.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 TV5 Monde Programme n° 847 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Le coût des grilles de programmes (72 M€ en 2019) est en baisse de 4,7 % par rapport à l’année précédente.
 

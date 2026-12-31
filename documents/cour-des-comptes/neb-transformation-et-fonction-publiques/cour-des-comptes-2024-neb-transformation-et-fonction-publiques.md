@@ -98,7 +98,6 @@ En 2024, les contours de la mission continuent d’évoluer. Le programme 352 �
 [^1]: 1 Le programme 348 s’intitulait jusqu’à l’exercice budgétaire 2023 « Rénovation des cités administratives et autres sites domaniaux multi-occupants ». 2 Le programme 349 s’intitulait jusqu’à l’exercice budgétaire 2022 « Fonds pour la transformation de l’action publique ». 3 Le programme 352 s’intitulait jusqu’à l’exercice budgétaire 2021 « Fonds pour l’accélération du financement des start-up d’État ». 4 Le ministère a autorité sur la Dinum ; la DITP, la DGAFP et la Diese.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ###### Un net accroissement des autorisations d’engagement
 
@@ -165,7 +164,6 @@ Le programme 349 – Transformation publique, créé en 2018 et placé depuis 20
 [^11]: 11 L’évolution du périmètre de la mission est présentée en annexe du présent rapport. 12 Les crédits relatifs à cet établissement public s’élevaient à 40 M€. 13 Le fonds d’innovation des ressources humaines (FIRH), créé par la circulaire du ministère de la fonction publique en date du 22 décembre 2016, et qui visait à soutenir (avec un budget d’1 M€) des initiatives innovantes en matière de ressources humaines développées en administration centrale, dans les territoires ou portées par des opérateurs publics, a été supprimé à compter du PLF 2024. La Cour des comptes y a consacré un rapport en aout 2024. 14 L’instruction n° 07-035-D8 du 19 janvier 2007 de la direction générale de la comptabilité publique définit la notion de cité administrative comme « un ensemble immobilier où sont logés au moins trois services administratifs, cette condition devant s’apprécier au regard de départements ministériels différents. 15 La responsabilité du programme 349 « Fonds pour la transformation de l’action publique » a d’abord été dévolue à la Direction du Budget jusqu’en 2021.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Le programme 352 – Innovation et transformation numériques est placé sous la responsabilité de la directrice interministérielle du numérique (Dinum). Initialement support budgétaire du fonds pour l’accélération du financement des start-up d’État (FAST), ce programme finance le recrutement de profils numériques rares. En 2024, le périmètre d’action du programme a été étendu au financement de l’accessibilité numérique (12 M€) et au financement de services numériques pour la transition écologique (50 M€).
 
@@ -257,7 +255,6 @@ Les crédits de paiement ouverts en LFI 2024 s’élèvent à 1,1 Md€, en lég
 [^19]: 19 En LFI 2024, les crédits du programme 148 relatifs à l’INSP sont inscrits sur le programme 129 - Coordination du travail gouvernemental.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 #### B - Une programmation initiale optimiste concernant les dépenses nouvelles
 
@@ -294,7 +291,6 @@ Les prévisions de dépenses du programme 148 – Fonction publique se sont éta
 [^25]: 25 Les coûts annuels différenciés sont fournis notamment par un infocentre (INDIA).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 (+ 1 M€). L’annuité 2024 des travaux de rénovation des RIA a augmenté de 12,4 M€ en AE et de 13,3 M€ en CP par rapport à la LFI 2023. 1 M€ de crédits supplémentaires ont été programmés afin de réaliser des crédits d’études pour accroître la recherche et la production de logements pour les agents publics en Ile-de-France.
 
@@ -325,7 +321,6 @@ Les reports de CP de 2023 vers l’exercice 2024 s’établissent à 63,8 M€, 
 [^28]: 28 Arrêtés du 12 mars 2024 portant report de crédits. 29 Les montants des crédits reportés de 2020 à 2021 se sont élevés respectivement 737,8 M€ et 392,6 M€ pour les programmes 348 et 349 (en AE). Les montants des crédits reportés de 2021 à 2022 se sont établis pour les programmes 348 et 349 à 328,9 M€ et 258,6 M€ (en AE). Les montants des crédits reportés de 2022 à 2023 se sont établis pour les programmes 348 et 349 à 141,2 M€ et 6,6 M€ (en AE). 30 Arrêtés du 12 mars 2024 portant report de crédits. 31 Le Fonds Vert de l’État (FVE) est un des leviers de financement du plan de transformation écologique de l’État (PTEE) identifié par la circulaire n°6425/SG du 21 novembre 2023 relative au plan de transformation écologique de l’État pour des Services publics écoresponsables (SPE). Il a donné lieu à des comités d’investissement en 2024 présidés par la DITP.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Le montant des reports de CP entre 2023 et 2024 s’est élevé à 16,6 M€ pour le programme 348. Ils correspondent aux décalages de paiement pour la rénovation des cités administratives pour 12,3 M€ et aux paiements sur des interventions légères sur des bâtiments, dans le cadre de la mesure Résilience II pour 4,3 M€.
 
@@ -396,7 +391,6 @@ Néanmoins, la mission dégrade son taux d’exécution budgétaire des autorisa
 2024-1077 du 28 novembre 2024 portant transfert de crédits, décret n° 2024-1077 du 28 novembre 2024 portant transfert de crédits
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ###### Graphique n° 4 : LFI et exécution 2020-2024 (AE, périmètre courant, en M€)
 
@@ -484,7 +478,6 @@ Les dépenses d’investissement sont portées par la consommation des CP sur le
 Les 391,0 M€ de dépenses de fonctionnement sont portées par le programme 148 (205,8 M€ exécutés dont 57,1 M€ au titre des subventions pour charge de service public des IRA), par le programme 349 (93,2 M€) et par le programme 348 (68,0 M€). Malgré la disparition de la subvention pour charges de service public à l’INSP en 2024, les dépenses de fonctionnement ont augmenté de 3,4 % par rapport à 2023 (378,0 M€).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ###### Graphique n° 6 : Les dépenses 2020-2024 de la mission par titre (CP, en Md€)
 
@@ -567,7 +560,6 @@ Le montant des restes à payer du programme 348 au 31 décembre 2024 est de 272,
 Le programme 348 prévoit par ailleurs une trajectoire de travaux pour 2025 de 450 M€ en AE et 364 M€ en CP et, pour 2026, de 150 M€ en AE et 327 M€ en CP.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ### V - L’incidence des dépenses sur l’environnement
 
@@ -631,7 +623,6 @@ L’action sociale interministérielle renvoie aux politiques mises en place par
 [^37]: 37 Le détail de ces prestations est présenté en annexe.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Le programme porte des dépenses de guichet, à l’exception de la rénovation des restaurants inter-administratifs.
 
@@ -678,7 +669,6 @@ En attendant, il est constaté que le taux de remplissage des classes a été am
 [^42]: 42 Listées dans l’arrêté du 5 août 2021 fixant la liste des cycles de formation dénommés « Prépas Talents » préparant aux concours d'accès à certaines écoles ou organismes assurant la formation de fonctionnaires ou de magistrats de l'ordre judiciaire 43 INSP, administrateur territorial, directeur d’hôpital, directeur des établissements sanitaires, sociaux et médico-sociaux, commissaire de police, directeur des services pénitentiaires. 44 Le contenu de cette évaluation est précisé par le décret n° 2021-239 du 3 mars 2021 instituant des modalités d'accès à certaines écoles de service public et relatif aux cycles de formation y préparant : taux de réussite aux concours et taux de diplomation.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ### II - Programme 348 – Performance et résilience du parc immobilier de l’État et de ses opérateurs
 
@@ -721,7 +711,6 @@ Le financement de la mesure en 2024 est partagé entre le programme 348, pour 51
 [^45]: 45 Certaines actions de la circulaire prévoient la labellisation des projets immobiliers intégrant un critère sur la non artificialisation des sols, une intégration d’une part de matériaux biosourcés et l’équipement en stationnement vélo sécurisé. 46 Les programmes et les opérateurs concernés sont annexés au présent rapport.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Les dix-sept autres programmes budgétaires, comme par exemple le programme 214 - Soutien de la politique de l'éducation nationale, cofinancent les opérations pour un montant total de 87,6 M€. Ces cofinancements sont exécutés soit via un transfert sur le programme 348, soit directement sur le programme co-financeur.
 
@@ -773,7 +762,6 @@ Ce programme a été supprimé en LFI 2025, ses crédits étant désormais inté
 [^48]: 48 PLF 2025, PAP 129, page. Le PLF prévoit un abondement de 22 M€ et de 30 ETP au titre du transfert du P352 au P12.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Ce mouvement résulte d’une réflexion engagée depuis 2021, aiguillonnée par les recommandations de la Cour des comptes. Depuis 2021, celle-ci recommandait l’unification des programmes budgétaires portant les actions en faveur de l’innovation et de la transformation numérique dans la mesure où le programme 129 est le programme support de la Dinum, qui portait jusqu’en 2019 la plupart des dépenses, désormais mises en œuvre par le programme 35249. Ainsi que la Cour le rappelait en 2021 et 2022, « la valeur ajoutée du portage de ces crédits par un programme spécifique et distinct du programme 129 semble donc limitée »50.
 
@@ -823,7 +811,6 @@ Le solde des entrées et sorties à hauteur de 50 ETP génère un impact sur 202
 [^51]: 51 Les emplois de la DITP, de la DGAFP et du CISIRH relevaient jusqu’en 2021 de la mission Gestion des Finances Publiques (programme 218).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 #### B - Le recrutement de 19 nouveaux consultants au sein de l’agence de conseil interne de la DITP
 
@@ -836,7 +823,6 @@ Au 31 décembre 2024, les effectifs de l’agence de conseil interne s’élève
 ## Annexes
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 <!-- tableau id=p040-t161 pages=40 -->
 - **Titre** : Annexe n° 1 :  suivi des recommandations formulées au titre de l’exécution budgétaire 2023
@@ -862,7 +848,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ##### Annexe n° 2 : périmètre de la mission transformation et fonction publiques depuis sa création et crédits ouverts en LFI
 
@@ -919,7 +904,6 @@ Exercices 2017 – 2023, août 2024, disponible sur www.ccomptes.fr - Cour des c
 publique d'État vieillissante, novembre 2024, disponible sur www.ccomptes.fr
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ##### Annexe n° 4 : détails de l’action sociale interministérielle 2024
 
@@ -980,7 +964,6 @@ Le montant 2024 consacré à la restauration collective s’élève à 9,5 M€ 
 des dispositifs de logements temporaires sont mis en place au niveau déconcentré afin de permettre l’accès à un logement ou un hébergement temporaires aux agents soudainement placés dans des circonstances d’urgence sociale ou familiale ainsi qu’à ceux exprimant un besoin provisoire de logement sans urgence sociale (à la suite d’une nouvelle affectation par exemple).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 <!-- tableau id=p046-t161 pages=46 -->
 - **Titre** : Annexe n° 5 :  programmes, opérateurs et établissements publics cofinançant les actions du programme 348 en 2024 et montant des crédits
@@ -1110,7 +1093,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 <!-- p. 49 -->
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -115,7 +114,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## PUBLICATIONS OFFICIELLES ET INFORMATION ADMINISTRATIVE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Publications officielles et information administrative Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA MISSION
 
@@ -144,7 +142,6 @@ Ce projet de budget matérialise également les efforts d’économies réalisé
 Les recettes du budget annexe, prévues à hauteur de 177,3 M€ dans le PLF pour 2020, ont été révisées à la baisse, à hauteur de 151,5 M€, en raison des incertitudes économiques qui se répercutent sur le volume des annonces légales. La crise sanitaire de la COVID-19 a engendré une diminution importante des recettes (baisse de moitié pendant le confinement), qui reflète le ralentissement de l’activité économique du pays. Une augmentation des recettes budgétaires est prévue en 2021, avec une prévision de 159 M€, grâce notamment au plan de relance de l’économie. En dépit de la dégradation exceptionnelle des recettes, le budget annexe devrait rester en excédent en 2021 (+ 6,7 M€).
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2021 Publications officielles et information administrative PRÉSENTATION STRATÉGIQUE DE LA MISSION Mission 9 -->
 
 A travers ses missions d’accès au droit et d’information des citoyens, la DILA a été fortement sollicitée lors de la crise sanitaire. Des publications exceptionnelles au Journal officiel ont été réalisées et la fréquentation des sites internet ainsi que le nombre de mails traités par le service de renseignement par messagerie ont fortement augmenté durant cette période. Sur les huit premiers mois de 2020, la fréquentation de service-public.fr a ainsi crû de 34 %, celle de Légifrance de 24 % et celle de vie-publique.fr de 25 % par rapport à la même période de 2019. Pour y faire face, la DILA a mis en place un plan de continuité d’activités (PCA) pendant la période de confinement qui a permis que l’essentiel des activités de la DILA puissent être exercées en télétravail, notamment :
 
@@ -171,7 +168,6 @@ Les activités d’entretien courant, de travaux structurants et de gestion des 
 Dans le cadre du PLF pour 2021, les objectifs et indicateurs de la mission restent inchangés par rapport à la loi de finances pour 2020.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Publications officielles et information administrative Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2021 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -202,7 +198,6 @@ Ce schéma directeur a pour ambitions :
 - de rationaliser les systèmes d’informations pour en assurer la performance économique.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2021 Publications officielles et information administrative PRÉSENTATION STRATÉGIQUE DE LA MISSION Mission 11 -->
 
 ### Indicateur 1.1 : Accès aux informations et aux démarches administratives
 
@@ -240,7 +235,6 @@ Les quatre axes identifiés ci-dessous demeurent les axes prioritaires de dével
 \2. une progression de la qualité d’usage (pertinence, besoins non satisfaits) sur la base de la prise en compte des attentes des usagers (mise en place d’enquêtes de satisfaction régulières ; recueil des attentes nouvelles ; déplacements en régions, réalisation de tests utilisateurs des nouvelles fonctionnalités et services) ;
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Publications officielles et information administrative Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2021 -->
 
 \3. l'amélioration de la fiabilité et de la lisibilité des contenus diffusés (renforcement des partenariats avec les administrations et organismes sociaux ; formation des rédacteurs de contenus à la simplification du langage ; intégration de formats nouveaux : vidéos, infographies ; etc.) ;
 
@@ -274,7 +268,6 @@ Source des données : le nombre de visites est mesuré mensuellement avec l’ap
 Mode de calcul : pour les visites sur le site, il s’agit du total annuel. Pour le nombre d’abonnés au sommaire, c’est le résultat au 31 décembre de chaque année. Le décompte du nombre d’abonnés au sommaire électronique quotidien du JORF est issu du système de statistique mensuelle automatisée.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2021 Publications officielles et information administrative PRÉSENTATION STRATÉGIQUE DE LA MISSION Mission 13 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -303,7 +296,6 @@ La version modernisée de Légifrance, plus simple d’usage pour les usagers no
 Concernant le nombre d’abonnés au sommaire électronique, la bascule de la version bêta du site Légifrance modernisé vers la version définitive risque d'engendrer une perte d'abonnés dans un premier temps du fait de la nécessité de se réabonner, d'où la faible évolution des prévisions et de la cible du nombre d'abonnés au 31 décembre 2020, alors même que le cap de 100 000 abonnés a été franchi en juin sur la version actuelle du site. La création à horizon 2021 des comptes utilisateurs personnalisés qui offriront de nouvelles fonctionnalités devrait permettre de franchir ensuite une nouvelle marche. Afin de prendre en compte ce changement, le libellé du sous-indicateur a été modifié en complétant "nombre d'abonnés au sommaire quotidien du JORF" par "et aux services de Légifrance".
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Publications officielles et information administrative Mission PRÉSENTATION BUDGÉTAIRE PLF 2021 -->
 
 ## PRÉSENTATION BUDGÉTAIRE
 
@@ -332,7 +324,6 @@ Concernant le nombre d’abonnés au sommaire électronique, la bascule de la ve
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2021 Publications officielles et information administrative EVOLUTION DES RECETTES Mission 15 -->
 
 ## ÉVALUATION DES RECETTES
 
@@ -387,7 +378,6 @@ Concernant le nombre d’abonnés au sommaire électronique, la bascule de la ve
 Pour 2020, la prévision de recettes a été révisée à 151,5 M€ pour tenir compte des effets de la crise sanitaire de la COVID-19. Le ralentissement de l’activité économique s’est traduit par une forte baisse des encaissements et du chiffre d’affaires sur les mois d’avril et de mai. Le déconfinement, avec une reprise progressive des activités, a permis une relance des recettes à partir de juin, sans atteindre encore le niveau antérieur à la crise.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Publications officielles et information administrative Mission EVOLUTION DES RECETTES PLF 2021 -->
 
 La reprise économique initiée par le plan de relance du gouvernement devrait permettre d’atteindre l’objectif de recettes fixé à 159 M€ pour 2021 et recouvrer progressivement un niveau proche de celui programmé avant la crise .
 
@@ -420,7 +410,6 @@ En raison du confinement et de la fermeture du site de Desaix, les travaux d’i
 La prévision inscrite au PLF pour 2021 est légèrement à la hausse (+ 0,5 M€) par rapport à la prévision ajustée pour atteindre 4 M€ traduisant la reprise des activités en particulier des travaux d’impression.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2021 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Publications officielles et information administrative Mission 17 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -468,7 +457,6 @@ La prévision inscrite au PLF pour 2021 est légèrement à la hausse (+ 0,5 M�
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Publications officielles et information administrative Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2021 -->
 
 ### RÉCAPITULATION DES EMPLOIS
 
@@ -495,7 +483,6 @@ La prévision inscrite au PLF pour 2021 est légèrement à la hausse (+ 0,5 M�
 ### MINISTRE CONCERNÉ : JEAN CASTEX, PREMIER MINISTRE
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Édition et diffusion Programme n° 623 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -526,7 +513,6 @@ Afin d’atteindre ses objectifs, la DILA développe de nouvelles méthodologies
 Partie intégrante de l’administration numérique, la DILA s’associe à d’autres entités publiques et privées, dans la recherche de solutions communes. Cela passe par la mise en place de partenariats entre administrations et opérateurs, dont la direction interministérielle du numérique (DINUM) avec laquelle elle prépare la transformation de la plateforme d’échange et de confiance – PEC – (qui véhicule les données de près d’une trentaine de démarches initiées par l’usager depuis le site « service-public.fr », dont les demandes d’actes d’État civil, de changement de coordonnées, d’inscription sur les listes électorales…) actuellement opérée par la DILA en un nouveau HUB d’échange mutualisé au niveau interministériel opéré par la DINUM chargée du projet de refonte.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE Édition et diffusion Programme n° 623 21 -->
 
 L’imprimerie de la DILA est, depuis l’arrêt de l’impression du Journal officiel le 1er janvier 2016, une imprimerie de type labeur. Pour améliorer la qualité de ses productions, étendre son offre de services tout en réduisant ses coûts de fonctionnement, elle poursuit ses investissements avec notamment l’acquisition pour 2021 d’une nouvelle encarteuse pour augmenter les rendements en lien avec la baisse d’effectifs.
 
@@ -543,7 +529,6 @@ La production éditoriale en compte propre ou pour les autres administrations es
 ### INDICATEUR 1.3 Développer l'édition numérique
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Édition et diffusion Programme n° 623 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -576,7 +561,6 @@ Le nouveau site «vie-publique.fr» est issu de la fusion de l’ancien site «v
 Le site modernisé fournit des contenus dans des formats variés (fiches, infographies, podcasts, ...) sur les politiques publiques, l’actualité de la vie publique en France, en Europe et à l’international, dans la mesure où celle-ci éclaire le débat public national. Ce nouveau site a pour ambition de donner, notamment aux plus jeunes, les clés pour comprendre les grands débats qui animent la société et les actions de l’État.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Édition et diffusion Programme n° 623 23 -->
 
 ### INDICATEUR 1.1 – Contribution au développement de l'accès à la commande publique
 
@@ -615,7 +599,6 @@ En complément, afin de faciliter l’accès aux données des marchés publics e
 Par ailleurs, une étude de dématérialisation des avis de marché dans le cadre du plan de transformation numérique de la commande publique (PTNCP) avec l'AIFE et la DAJ est en cours. Le PTNCP consiste à développer de nouvelles solutions rendant l'accès aux marchés publics plus simple et plus efficace pour les entreprises en facilitant la standardisation des processus de candidature à travers la mise en place d'outils partagés à tous les acteurs du processus. Le plan d'actions est piloté par la direction des affaires juridiques de Bercy (DAJ). Il intègre cinq axes : le pilotage, la simplification, l'interopérabilité, la transparence et l'archivage. Ces travaux pourraient avoir un impact à terme sur l'indicateur mais il est encore difficile à estimer.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Édition et diffusion Programme n° 623 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### INDICATEUR 1.2 – Optimiser et sécuriser la production du Journal officiel (JO)
 
@@ -648,7 +631,6 @@ A cet effet, jusqu’en 2022, des travaux majeurs vont être engagés sur l’am
 Par ailleurs, une attention particulière restera portée au niveau de l’équipe sur la qualité des recrutements, la formation, la mise à jour des procédures, l’harmonisation des pratiques et l’effectivité des contrôles de différents niveaux (autocontrôle, contrôles mutuels, supervision, cellule de pilotage...). A partir de 2021 et jusqu'en 2023, des agents expérimentés vont partir en retraite ou en cessation d’activité volontaire anticipée (CAVA). L’objectif est de mettre en place les formations ad hoc pour que leurs successeurs puissent acquérir les compétences et les niveaux de performance attendus dans les meilleures conditions. Pour ces raisons et malgré toute la vigilance qui sera apportée, les prévisions mesurent le risque d'une légère augmentation des erreurs par rapport au résultat exceptionnel de 2019 mais moindre par rapport à la prévision de 2020.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Édition et diffusion Programme n° 623 25 -->
 
 Pour favoriser l’appropriation de ces actions qualité par les agents, les indicateurs internes de suivi de traitement (informations sur les intervenants, indicateurs sur la « sensibilité » des textes…) et le bilan qualité leur sont présentés au cours de réunions semestrielles.
 
@@ -701,7 +683,6 @@ Parallèlement, le travail sur les contenus proposés sera poursuivi notamment a
 - une augmentation du nombre de publications mensuelles.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Édition et diffusion Programme n° 623 PRÉSENTATION DES CRÉDITS PLF 2021 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -740,7 +721,6 @@ Parallèlement, le travail sur les contenus proposés sera poursuivi notamment a
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Édition et diffusion Programme n° 623 27 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -771,7 +751,6 @@ Parallèlement, le travail sur les contenus proposés sera poursuivi notamment a
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Édition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Le programme 623 supporte l’essentiel des dépenses de fonctionnement courant et la totalité des investissements de la DILA.
 
@@ -786,7 +765,6 @@ En fonctionnement, la majorité des engagements pluriannuels concernent le domai
 Parmi les investissements, les CP 2021 sur engagements antérieurs à 2021 portent sur les projets d'envergure tels que la démarche d’inscription sur les listes électorales pour 1 737 000 €, le renforcement de l’infrastructure de stockage pour 750 000 € ou le renouvellement du dispositif de coupe CANON pour 200 000 €.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Édition et diffusion Programme n° 623 29 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -825,7 +803,6 @@ La DILA propose un format d’échanges au standard XML afin de permettre aux ac
 Dans le cadre de sa mission de garantie de la transparence de la vie économique et financière, la DILA assure via le site du bodacc.fr la publicité des actes enregistrés au RCS, de la création à la radiation de l’entreprise (ventes et cessions, procédures collectives, dépôt des comptes…) ainsi que les annonces civiles de rétablissement personnel et d’acceptation de succession à concurrence de l’actif net. Les opérations d’enregistrement de saisies, de contrôles spécifiques et de premier traitement des avis sont confiées, par des conventions, aux greffes des tribunaux de commerce et des tribunaux civils compétents. En 2021, le coût des travaux de collecte, de traitement, de facturation et de recouvrement des annonces légales du BODACC est estimé à 2 600 000 € en AE et en CP.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Édition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 #### 2) Participation de l’État au GIP PPLE
 
@@ -866,7 +843,6 @@ L’action 2 « Information administrative, édition publique et promotion » 
 Le montant total des crédits de fonctionnement programmés en 2021 sur l’action 2 est de 29  123 000 € en AE et de 24 480 000 € en CP. Il est en baisse de 3 M€ par rapport à 2020.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Édition et diffusion Programme n° 623 31 -->
 
 Ces dépenses se répartissent en deux briques budgétaires : les coûts de production, dont les dépenses concourent directement aux activités de la DILA, et les coûts hors production, qui portent sur les dépenses de soutien.
 
@@ -905,7 +881,6 @@ Les crédits affectés à cette activité financent les dépenses liées aux pub
 Cette activité budgétaire couvre notamment le financement de la diffusion d’ouvrages, la gestion externalisée des abonnements, et les actions promotionnelles et campagnes publicitaires de la DILA ainsi que les activités commerciales. La prévision des crédits pour l’année 2021 s’élève à 600 000 € en AE et en CP.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Édition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 #### 6) Distribution et transports sur ventes :
 
@@ -946,7 +921,6 @@ L’enveloppe 2021 consacrée au financement des services applicatifs est fixée
 - le domaine échange, qui regroupe les dépenses relatives au système de transmission des démarches depuis service-public.fr vers les administrations et collectivités qui doivent les traiter, pour un montant estimé à 1 900 000 € en AE et 1 700 000 € en CP avec en particulier la gestion applicative et la maintenance du SIAN (système d’information de l’administration numérique) PEC (Plateforme d’échange et de confiance) et hors PEC ;
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Édition et diffusion Programme n° 623 33 -->
 
 - le domaine ressources humaines dont le montant est évalué à 600 000 € en AE et 350 000 € en CP pour la maintenance de l’application de paie et le financement du Système d’information des ressources humaines (SIRH), dont les prestations sont réalisées en infogérance ;
 
@@ -985,7 +959,6 @@ S’agissant de SOLON, une étude de cadrage sera lancée en vue d’une refonte
 La modernisation des bases de données juridiques (BDJ) se poursuit et prévoit notamment une mise à niveau du socle technique ainsi que des travaux d’amélioration de l’ergonomie pour 800 000 € en AE et 950 000 € en CP.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Édition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Le système interministériel de gestion des amendements législatifs (SIGNALE – dont le prototype était dénommé ZAM pour “Zen amendements” au PAP pour 2020) est en fin de phase d’industrialisation ; des travaux de sécurisation des échanges de données sont engagés sur 2020 ; des évolutions seront ensuite proposées en 2021 pour 400 000 € en AE et 300 000 € en CP. Les différentes évolutions fonctionnelles et techniques visent à la simplification du parcours utilisateur et à la sécurisation des processus notamment d'acquisition des données auprès des assemblées.
 
@@ -1016,7 +989,6 @@ Outre le paiement du cluster de stockage – engagé en 2020 dans le cadre de la
 - sécurisation de l’annuaire d’entreprise conformément aux règles de l’Agence nationale pour la sécurité des systèmes d’information (ANSSI) pour 200 000 € en AE et en CP ;
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Édition et diffusion Programme n° 623 35 -->
 
 - mise en place de serveurs physiques dédiés pour disposer d’une messagerie en haute disponibilité pour 200 000 € en AE et en CP ;
 
@@ -1088,7 +1060,6 @@ Les investissements sont destinés à moderniser les outils de production. En 20
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Édition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- p. 37 -->
 
@@ -1101,7 +1072,6 @@ Les investissements sont destinés à moderniser les outils de production. En 20
 ### MINISTRE CONCERNÉ : JEAN CASTEX, PREMIER MINISTRE
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Pilotage et ressources humaines Programme n° 624 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1138,7 +1108,6 @@ La DILA participe au processus de labellisation égalité/diversité dans les se
 En prévision des départs volontaires liés aux plans et aux départs en retraite, la DILA a mis un plan de formation systématique des nouvelles recrues, notamment dans les secteurs liés à la production du Journal officiel.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE Pilotage et ressources humaines Programme n° 624 39 -->
 
 Le programme 624 porte également les dépenses de fonctionnement général et d’immobilier de la DILA (9 M€), dont les dépenses ont été considérablement réduites depuis 2015. Les efforts vont être poursuivis notamment dans le cadre de la gestion mobilière et des travaux de réaménagement du site Desaix.
 
@@ -1159,7 +1128,6 @@ Les indicateurs et objectifs de ce programme concernent l’optimisation des fon
 ### INDICATEUR 2.1 Efficience de la gestion immobilière
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Pilotage et ressources humaines Programme n° 624 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1202,7 +1170,6 @@ Mode de calcul  : Au numérateur : coût des achats de PC fixes et portables, 
 Au dénominateur : nombre total de postes de travail (fixes et portables) gérés pour l’ensemble de la mission par le département des infrastructures et des services.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Pilotage et ressources humaines Programme n° 624 41 -->
 
 Commentaires : Depuis le 1er janvier 2016, l’assistance bureautique est sous-traitée auprès d’un prestataire extérieur. La DILA a gardé la charge de l’achat de ses postes informatiques. Les dépenses de personnel en lien avec l’assistance et la maintenance auprès des utilisateurs ont été intégrées à partir de 2017.
 
@@ -1245,7 +1212,6 @@ Mode de calcul : au numérateur, les effectifs gérants et au dénominateur les
 Commentaires : il est tenu compte de la moyenne du nombre de fiches de paie établi chaque mois pour l’effectif géré.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Pilotage et ressources humaines Programme n° 624 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1298,7 +1264,6 @@ La DILA reste fortement engagée dans cette politique de soutien à l'emploi de 
 - la formalisation en cours d’une charte du handicap en liaison avec le CHSCT.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Pilotage et ressources humaines Programme n° 624 43 -->
 
 Par ailleurs, dans le cadre de l’obtention du double label « Egalité Diversité » par les services du Premier ministre, le ‐ handicap est l’un des critères de discrimination particulièrement suivi et fait l’objet de plans d’actions circonstanciés.
 
@@ -1349,7 +1314,6 @@ En accord lors de la conférence de performance d’avril 2020, les sous-indicat
 La DILA poursuit sa rationalisation immobilière dans un double objectif. Le premier consiste à réaliser des économies substantielles de loyer ; le deuxième est de faciliter et fluidifier les échanges entre les équipes « métiers » en regroupant un maximum d’agents actuellement en poste sur le site de « Ségur » vers le site « Desaix », site historique de la DILA (et avant 2010 de la Direction des Journaux officiels).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Pilotage et ressources humaines Programme n° 624 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Lors de la réalisation du PAP 2019, la DILA envisageait de restituer 150 m² supplémentaires aux services du Premier ministre courant 2020. Cette opération est actuellement suspendue car liée à une réorganisation de service qui a été décalée du fait du Covid-19, d’où l’ajustement de la prévision actualisée pour l’année 2020 à 14,5 m².
 
@@ -1358,7 +1322,6 @@ La DILA va connaître d’ici à 2023 des départs en nombre d’agents du fait 
 Ces départs en nombre et la spécificité du site Desaix, qui contient des espaces purement industriels, peu aisément reconvertibles en bureaux sans travaux lourds ou disposant de peu d’espaces en premier jour, vont donc impacter négativement ce ratio (m² maintenus et moins d’agents) qui devrait remonter en 2021. L’objectif reste néanmoins de poursuivre le regroupement et l’optimisation immobilière du site de Desaix afin de baisser en 2023 ce ratio, malgré la baisse continue des effectifs.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS Pilotage et ressources humaines Programme n° 624 45 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -1403,7 +1366,6 @@ Ces départs en nombre et la spécificité du site Desaix, qui contient des espa
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1452,7 +1414,6 @@ Le schéma d’emplois représente une baisse des effectifs qui résulte de :
 - 14 départs volontaires anticipés d’agents de droit privé :
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 47 -->
 
 Ces départs se font dans le cadre du plan de départ « CAVA » défini par la convention du 29 août 2016 et dont l’avenant du 12 décembre 2019 prolonge le dispositif aux salariés nés jusqu’au 31 décembre 1968.
 
@@ -1498,7 +1459,6 @@ Nombre d'apprentis pour l'année scolaire 2020-2021 :  22
 Pour l’année 2020-2021 : 6 apprentis ont un contrat pluriannuel qui se poursuit à la rentrée de septembre 2020 et 16 nouvelles demandes ont été validées ou sont en cours d'instruction.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p048-t136 pages=48 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -1551,7 +1511,6 @@ Les prestations sociales et allocations diverses prévues en 2021 portent sur la
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 49 -->
 
 #### Les dépenses au profil atypique qui sont débasées puis rebasées sont constituées de :
 
@@ -1590,7 +1549,6 @@ Dans un contexte marqué par la baisse des effectifs qui se traduit par des éco
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p050-t136 pages=50 -->
 - **Titre** : ACTION SOCIALE - HORS TITRE 2
@@ -1645,7 +1603,6 @@ Enfin, la DILA contribue au financement des associations suivantes :
 Certaines dépenses de santé (visites médicales, soins…) sont prises en charge pour un montant estimé à 3 500 € en AE et CP.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 51 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1683,7 +1640,6 @@ Le programme 624 regroupe les activités dites « supports » de la DILA, les 
 Par ailleurs, les CP 2021 demandés pour couvrir des AE antérieures à 2021 serviront principalement aux paiements des engagements pluriannuels sur marchés relatifs aux prestations de gestion du parc (nettoyage des locaux, sécurité…) ainsi qu’aux EJ sur marchés de fourniture d’électricité des sites de Desaix et Metz.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1726,7 +1682,6 @@ L’enveloppe budgétaire destinée au financement du pilotage et de la gestion 
 - 300 000 € en AE et en CP pour le financement des frais postaux ;
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 53 -->
 
 - 200 000 € en AE et en CP pour les dépenses d’équipement (c’est-à-dire, le matériel technique, les biens mobiliers, l’équipement des bureaux…) ;
 
@@ -1773,7 +1728,6 @@ La demande de crédits pour la mise en œuvre des activités de pilotage et gest
 - 50 000 € en AE et en CP au titre des dépenses d’entretien lourd concernant entre autres des travaux lourds de gros entretien et de renouvellement des équipements, des impératifs de mise en État des locaux, et de mise en conformité… ;
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - 700 000 € en AE et 1 000 000 € en CP pour la consommation d’énergies et fluides ;
 
@@ -1825,7 +1779,6 @@ La demande de crédits pour la mise en œuvre des activités de pilotage et gest
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 55 -->
 
 ### ACTION
 

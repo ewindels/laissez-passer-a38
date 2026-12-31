@@ -38,7 +38,6 @@ Le présent document, qui a fait l’objet d’une contradiction avec les destin
 comptes, le 27 MARS 2024.
 
 <!-- p. 2 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 # TABLE DES MATIÈRES
 
@@ -66,7 +65,6 @@ comptes, le 27 MARS 2024.
 <!-- /sommaire -->
 
 <!-- p. 3 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 <!-- sommaire -->
 - 2 UNE FISCALITÉ CONTRARIANT EN PARTIE L’ATTEINTE DES OBJECTIFS DE LA FRANCE — p. 38
@@ -96,7 +94,6 @@ comptes, le 27 MARS 2024.
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 <!-- sommaire -->
     - 3.1.2 De potentielles incidences sur la fiscalité de l’énergie des directives européennes en cours de négociation — p. 72
@@ -133,7 +130,6 @@ comptes, le 27 MARS 2024.
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 # SYNTHÈSE
 
@@ -156,7 +152,6 @@ En tant qu’outil fiscal, la fiscalité de l’énergie poursuit d’abord un o
 [^1]: 1 SDES, « Chiffres clés de l’énergie », édition 2022 (novembre 2022).
 
 <!-- p. 6 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 Cependant, le législateur a également conféré un rôle incitatif à la fiscalité de l’énergie, comme à d’autres types de fiscalité, par la mise en place d’une « composante carbone » de l’accise à partir de 2014, jusqu’au gel de sa trajectoire en 2018 : cette instauration supposait que les contribuables soient en mesure, par leurs changements de comportement, de réduire l’impact environnemental de leur consommation d’énergie.
 
@@ -171,7 +166,6 @@ L’examen de la gouvernance de la fiscalité de l’énergie montre qu’elle n
 Au sein de l’administration, la prise de décision demeure centrée autour du ministère de l’économie et des finances. Les groupes de travail, rarement formalisés, sont le plus souvent conduits par la direction de la législation fiscale (DLF). L’apport du ministère chargé de l’écologie et de l’énergie (jusqu’en février 2024) n’est pas certain – au-delà de l’instauration de la « composante carbone » en 2014 –, comme en témoigne l’examen des conférences fiscales dont la tenue, depuis 2013, n’a permis ni de contribuer à la maîtrise du coût des dépenses fiscales liées à l’énergie, ni d’en réduire le nombre. Quelques évolutions ont toutefois été adoptées en lois de finances initiales pour 2023 et 2024. Enfin, la fiscalité de l’énergie est encore peu appréhendée par le récent secrétariat général à la planification écologique, dont le rôle sur ce sujet pourrait être renforcé.
 
 <!-- p. 7 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 #### Une efficacité incertaine et une articulation peu mature avec les autres outils de politique publique
 
@@ -188,7 +182,6 @@ L’architecture de la fiscalité de l’énergie reste marquée par une hétér
 Le montant des dépenses fiscales relatives à la fiscalité énergétique et classées comme défavorables à l’environnement dans le rapport sur l’impact environnemental du budget de l’État s’établit à 5,9 Md€, en croissance de 31 % au cours des cinq dernières années. Toutefois, en élargissant la notion de dépense fiscale à une mesure de performance environnementale, le coût cumulé de ces dispositifs défavorables à l’environnement, liés à l’énergie, s’élèverait à 13,6 Md€.
 
 <!-- p. 8 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 Apparaissant comme des soutiens implicites aux énergies carbonées, ces dispositifs devraient être mieux évalués par l’administration et repensés lorsque leur incidence sur l’environnement est défavorable et qu’il existe d’autres moyens -d’atteindre les objectifs poursuivis par ces dispositifs. Le rapport sur l’impact environnemental du budget de l’État devrait être amélioré pour rendre compte et justifier de façon étayée des évolutions passées et à venir de la fiscalité énergétique.
 
@@ -207,7 +200,6 @@ Au-delà de la problématique de compensation des ménages, le discours sur l’
 [^2]: 2 Rapport sur l'impact environnemental du budget de l'État | budget.gouv.fr
 
 <!-- p. 9 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 Il apparaît que tant les déclarations qui ont pu être faites sur le sujet que les efforts de transparence, concrétisés notamment par la publication des rapports sur l’impact environnemental du budget de l’État, n’ont que faiblement réduit le déficit d’acceptabilité des taxes sur l’énergie, et n’ont eu qu’un effet limité sur la lisibilité de la contribution de la fiscalité énergétique à la transition écologique.
 
@@ -224,7 +216,6 @@ Cette évolution majeure, peu documentée et débattue, doit être mis en regard
 La structure de la fiscalité de l’énergie en France est issue d’une somme de décisions historiques relatives à chacun des produits énergétiques. Les carburants sont les produits actuellement les plus taxés, suivis par l’électricité et enfin par les énergies fossiles à usage de combustible, sans que la cohérence de ces niveaux ait été assurée au regard de l’impact sur l’environnement des différents produits énergétiques. Cette structure a été modifiée par la décision prise, durant la crise énergétique, de réduire la fraction électricité des accises à son taux minima, induisant une perte de recettes de près de 9 Md€ pour l’État en 2023.Des exercices de simulation, prenant en considération les chantiers précités, pourraient être utilement conduits à un niveau interministériel, en lien notamment avec le CGDD et le secrétariat général à la planification écologique (SGPE), afin de revoir la structure et le niveau de la fiscalité de l’énergie, en visant une plus grande cohérence avec la politique énergétique et climatique de la France. Ces travaux devraient être supervisés par une instance de concertation, mobilisée sur le sujet, à l’autorité établie.
 
 <!-- p. 10 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 #### Trois orientations envisageables, pour donner à la fiscalité une place plus lisible au sein de la politique énergétique et climatique française
 
@@ -239,7 +230,6 @@ Une troisième option dite « rendement » viserait à recentrer la fiscalité d
 Dans tous les cas, une réflexion structurante sur la fiscalité de l’énergie est nécessaire, tant pour garantir l’atteinte de nos objectifs de politique énergétique et climatique, que pour préserver les grands équilibres budgétaires de l’État. Les bouleversements récents et l’introduction de nouveaux outils de politique publique européens constituent un contexte favorable à la prise de décision sur le sujet.
 
 <!-- p. 11 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 # RECOMMANDATIONS
 
@@ -262,14 +252,12 @@ Recommandation n° 8. (SGPE, SG MTECT, SG MEFSIN, DB, 2024) : Conduire périodiq
 Recommandation n° 9. (SG MTECT, SG MEFSIN, 2024) Clarifier les attributions des instances consultées pour avis sur la fiscalité de l’énergie.
 
 <!-- p. 12 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 # RAPPELS DU DROIT
 
 Rappel du droit n° 1 : (DLF) Mettre les tarifs d’accise réduits ou particuliers en conformité avec la directive relative à la taxation de l’énergie (n°2003/96 CE), et, à la même fin, supprimer les majorations régionales sur les produits énergétiques.
 
 <!-- p. 13 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 # INTRODUCTION
 
@@ -286,7 +274,6 @@ La dépense annuelle moyenne des ménages4 en énergie s’élevait à 3 140 €
 [^4]: 4 SDES, « Chiffres clés de l’énergie », édition 2022 (novembre 2022). 5 Les « accises » représentent un régime d’imposition dont l’assiette de taxation est constituée par le volume consommé (et non par le prix payé).
 
 <!-- p. 14 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 Graphique n° 2 : Décomposition de la dépense moyenne des ménages en énergie pour le logement (à
 
@@ -307,7 +294,6 @@ La tarification du carbone, qui consiste à imposer les émissions de CO2 (ou le
 [^6]: 6 Le montant de la composante carbone des différents produits énergétiques est obtenu en multipliant leur facteur d’émission carbone par le taux en €/tCO2 de la composante carbone.
 
 <!-- p. 15 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 En France, la mise en place d’une « taxe carbone » a fait l’objet de plusieurs censures du Conseil constitutionnel entre 2000 et 2009, sur la base notamment du principe d’égalité (cf. Erreur ! Source du renvoi introuvable.). Alors même que l’idée d’une tarification du carbone est acquise au moins depuis le Grenelle de l’environnement (2008), c’est la voie d’une augmentation d’accise, en cohérence avec le contenu carbone de l’énergie, qui a in fine été privilégiée, à partir des propositions formulées par le comité de la fiscalité écologique (CFE, cf. infra) : la « composante carbone »  des accises, ou « contribution climat-énergie », improprement appelée « taxe carbone », est mise en place par la loi de finances pour 20147.
 
@@ -324,7 +310,6 @@ Enfin, la création en 2022 d’une « accise sur l’énergie », rassemblant c
 [^7]: 7 Loi n° 2013-1278 du 29 décembre 2013 de finances pour 2014, article 32. 8 Loi n°2015-992 du 17 août 2015 9 Rapport sur le PLF 2021 de la commission des finances de l'assemblée nationale 10 Cf. Cour des comptes, Le soutien aux énergies renouvelables, rapport à la commission des finances du Sénat, 2018, p.74-75.
 
 <!-- p. 16 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 Ces différentes évolutions ont eu lieu alors même que la France renforçait ses ambitions en matière énergétique et climatique, du fait soit d’engagements internationaux ou européens, soit en raison de décisions nationales.
 
@@ -335,7 +320,6 @@ Le présent rapport est organisé en trois parties. La première s’intéresse 
 [^11]: 11 Taxe intérieure sur les produits pétroliers, d’abord créée comme taxe intérieure sur le pétrole (TIP) en 1929 pour répondre à des préoccupations budgétaires
 
 <!-- p. 17 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 ## 1 UNE FISCALITÉ MAL INTEGREE A LA STRATÉGIE ÉNERGÉTIQUE ET CLIMATIQUE DE LA FRANCE
 
@@ -356,7 +340,6 @@ C’est par une approche pragmatique, taxe par taxe, que l’administration déf
 [^13]: 13 Rapport sur l’impact environnemental du budget de l’État, « Listes des ressources publiques à caractère environnemental », « énergie/climat », p. 161, octobre 2022.
 
 <!-- p. 18 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 Les différentes définitions de la fiscalité de l’énergie
 
@@ -377,7 +360,6 @@ Recommandation n° 1.  (DLF, DB, 2024) Consolider et rendre publics en prévisio
 [^15]: 15 Normes SEC 95. 16 Pages 254 à 256 du rapport sur l’impact environnemental du budget de l’État, PLF 2024. 17 Par exemple de l’accise sur la période avant 2017.
 
 <!-- p. 19 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 ###### 1.1.2 Une définition au strict périmètre des instruments fiscaux assis sur la consommation d’énergie
 
@@ -408,7 +390,6 @@ La taxe incitative relative à l'utilisation d'énergie renouvelable dans les tr
 [^22]: 22 La taxe départementale sur la consommation finale d’électricité (TDFE) et la taxe communale sur la consommation finale d’électricité (TCFE)
 
 <!-- p. 20 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 Cette fiscalité est encadrée par le droit européen. Le régime des accises est prévu par une directive de 200823, modifiée par une nouvelle directive en 201924, qui précise, à son article 1er, les produits dont la consommation supporte une accise. La directive taxation de l’énergie de 2003, dite « DTE »25, porte spécifiquement sur l’énergie et prévoit des taux minimaux applicables aux différents types d’énergie, en laissant aux États membres toute latitude pour les atteindre par l’imposition de leur choix.
 
@@ -433,7 +414,6 @@ Par ailleurs, dans un objectif de rationalisation de leur gestion et d’uniform
 [^26]: 26 Cf. questions-réponses de la Commission européenne. 27 Le mégawattheure. 28 Ils ciblent certaines activités économiques. 29 Ils ciblent certains produits énergétiques. 30 Taxe départementale sur la consommation finale d’électricité (TDCFE) ; taxe communale sur la consommation finale d’électricité (TCCFE).
 
 <!-- p. 21 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 Les dispositifs fiscaux incitatifs ont été renforcés notamment par l’élargissement du champ d’application de la TIRUERT depuis 2017. L’assiette fiscale de la taxe a par exemple été étendue aux carburants aériens ; à l’électricité fournie par les bornes de recharges publiques de véhicules ; ainsi qu’à l’hydrogène renouvelable utilisé pour la production ou l’utilisation de véhicules. De surcroit, une simplification du mécanisme de la taxe a été entreprise en 2020, dans le but de faciliter le traitement des demandes fiscales.
 
@@ -446,7 +426,6 @@ Le rendement net des accises est égal au montant total perçu (rendement brut),
 [^32]: 32 C’est le cas des entreprises de transport routier de marchandises ou des entreprises de transport routier public en commun de voyageurs.
 
 <!-- p. 22 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 Tableau n° 2 :  Rendement brut et net des accises et des taxes locales sur l’énergie en 2021 et 2022
 
@@ -481,7 +460,6 @@ D’autres impositions peuvent s’inscrire dans cette catégorie. Les exploitan
 [^34]: 34 La CTA est calculée sur la base d’un pourcentage de la part fixe du TURPE, fixé par arrêté ministériel. 35 Art. L. 532-2 du code de l’énergie. Cf. Rapport de la Cour sur l’avenir des concessions hydroélectriques, 2022.
 
 <!-- p. 23 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 <!-- tableau id=p023-t157 pages=23 -->
 - **Titre** : Tableau n° 3 :  Rendement des autres taxes spécifiques sur l’énergie en 2021 (Md€)
@@ -514,7 +492,6 @@ Par ailleurs, si certains dispositifs parafiscaux ne constituent pas des imposit
 [^41]: 41 European Union Emissions Trading System (EU ETS) (europa.eu)
 
 <!-- p. 24 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 ###### Les dispositifs liés à l’énergie à incidence sur le prix : l’exemple des CEE
 
@@ -539,7 +516,6 @@ En tout, et en croisant les données DG Trésor avec celles transmises par le SD
 [^44]: 44 Ce taux réduit s’applique aux abonnements d’électricité lorsque la puissance souscrite est inférieure ou égale à 36 kVA, de gaz et aux réseaux de chaleur ou « réseaux de chauffage urbain ».
 
 <!-- p. 25 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 <!-- tableau id=p025-t104 pages=25 -->
 - **Titre** : Tableau n° 4 :  Rendement de la TVA assise sur l’énergie en 2021 (Md€)
@@ -577,7 +553,6 @@ Le rendement annuel brut de la fiscalité de l’énergie47 est passé de 43,7 M
 [^48]: 48 En estimant le rendement de l’IFER à 1,5 Md€
 
 <!-- p. 26 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 2,61 % du PIB, contre 2,06 % en 2012, soit une augmentation de 0,5 point de PIB sur la période (cf. Rendement des taxes relevant de la fiscalité de l’énergie, Annexe n° 5).
 
@@ -594,7 +569,6 @@ Au sein de l’accise, l’ex-TICPE est la principale fraction mais sa part se r
 L’augmentation de l’ex-TICPE contribue pour 68 % de l’augmentation de l’accise sur l’énergie de 2012 à 2021. L’introduction de la « composante carbone » au sein de l’ex-TICPE en 2014 est le principal facteur explicatif de cette dynamique.
 
 <!-- p. 27 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 ###### 1.2.2 Un produit partagé entre l’État et les collectivités territoriales
 
@@ -615,7 +589,6 @@ En 2012, la fiscalité de l’énergie, hors TVA, atteignait un montant qui, rap
 [^49]: 49 Depuis la réforme de la taxation de l’électricité en 2016, la TICFE ne finance plus les charges de service public de l’électricité ; à partir de la réforme de 2022, il n’existe plus de taxes locales et communales sur l’électricité.
 
 <!-- p. 28 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 Graphique n° 5 : Part du rendement de la fiscalité de l’énergie (hors TVA) dans le PIB et les recettes
 
@@ -714,7 +687,6 @@ Porté par la mise en place de la « composante carbone » en 2014, le rattrapag
 [^51]: 51 Rappel des codes pays :
 
 <!-- p. 29 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 ### 1.3 L’absence d’identification de l’outil de la fiscalité de l’énergie dans les documents stratégiques français
 
@@ -735,7 +707,6 @@ Dès 2012, le ministère chargé de la transition écologique54 a ainsi précis�
 [^54]: 54 « Feuille de route pour la transition écologique », septembre 2012. 55 L’exposé des motifs de l’article de la LFI 2014 indique que la composante carbone a vocation « à tenir compte de son impact sur l’effet de serre en en intégrant la valeur du CO2 contenu dans le produit ».
 
 <!-- p. 30 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 ###### 1.3.1 Les effets de la fiscalité de l’énergie dans les baisses des émissions de GES
 
@@ -756,7 +727,6 @@ En France, la corrélation entre l’évolution de fiscalité de l’énergie et
 [^56]: 56 INSEE, 2023, Éclairage – en 2022, face à la hausse des prix, les ménages ont changé leurs habitudes de consommation.
 
 <!-- p. 31 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 Graphique n° 6 : Comparaison du rendement de la fiscalité de l’énergie et des émissions de GES en
 
@@ -817,7 +787,6 @@ Ainsi, les documents stratégiques (cf. Annexe n° 8) qui font état de l’outi
 [^57]: 57 « Pour contribuer aux objectifs définis à l'article L. 100-1, la fiscalité des énergies tient compte de l'incidence de leur utilisation sur la compétitivité de l'économie, la santé publique, l'environnement ainsi que la sécurité d'approvisionnement et vise, au regard de ces objectifs, à un traitement équilibré des différents types d'énergie. Elle tient compte, par ailleurs, de la nécessité de rendre les énergies renouvelables compétitives, afin de favoriser leur développement. »
 
 <!-- p. 32 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 Le plan climat mentionne à deux reprises l’utilisation de la « fiscalité » de l’énergie : (1) pour « rendre la mobilité propre accessible à tous et développer l’innovation » notamment « en assurant la convergence de la fiscalité essence-diesel » ; (2) pour « renforcer la fiscalité écologique et donner au carbone son véritable prix » via « une augmentation accélérée du prix du carbone ». Cependant, hormis la convergence de la « fiscalité diesel-essence » qui fait référence aux tarifs de la fraction perçue en métropole sur les produits énergétiques, aucune mention explicite n’est faite d’un dispositif fiscal pesant sur l’énergie.
 
@@ -834,7 +803,6 @@ La prise de décision en matière de fiscalité de l’énergie fait intervenir 
 [^60]: 60 PPE, p. 339.
 
 <!-- p. 33 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 ###### 1.4.1 Un circuit de décision qui emprunte au droit commun
 
@@ -849,7 +817,6 @@ Le triple objectif de ces dernières était de permettre une meilleure maîtrise
 [^62]: 62 Cf. CPO, La fiscalité environnementale au défi de l’urgence climatique, 2019, p.138 63 Moindre utilisation du taux réduit de TICPE pour le GNR et pour l’outre-mer ainsi que le taux réduit de TICFE pour les « hyper- électro-intensifs » en 2020, du fait de la réduction de la consommation d’énergie.
 
 <!-- p. 34 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 Graphique n° 7 : Coût des dépenses fiscales de la fiscalité de l’énergie répertoriées (2012-2021, en
 
@@ -908,7 +875,6 @@ Ces éléments témoignent d’une difficulté pour l’administration à défin
 [^66]: 66 Cour des comptes, L’efficience des dépenses fiscales relatives au développement durable, 2016.
 
 <!-- p. 35 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 Des tentatives infructueuses de réduction des dépenses fiscales : l’exemple du gazole non routier
 
@@ -929,7 +895,6 @@ Dans tous les cas, l’administration ne rend pas compte des perspectives d’é
 [^67]: 67 Il existe d’autres dépenses fiscales concernant le GNR, pour les usages agricoles notamment : cf. infra. 68 Loi n° 2022-1157 du 16 août 2022 de finances rectificative pour 2022, article 22. 69 Présentation du projet de loi de finances pour 2024 | economie.gouv.fr 70 Ibid, article 130.
 
 <!-- p. 36 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 ###### 1.4.2 Un besoin de renforcement du suivi des engagements des ministères et du rôle de la fiscalité de l’énergie
 
@@ -946,7 +911,6 @@ Il serait par conséquent souhaitable de confier au SGPE le rôle de suivi trans
 [^74]: 74 Conseil de défense écologique du 27 novembre 2020. 75 Conseil de défense écologique du 25 septembre 2023. 76 Décret n° 2022-990 du 7 juillet 2022 relatif au secrétariat général à la planification écologique. 77 La planification écologique | gouvernement.fr 78 « Mieux se déplacer », « mieux se loger », « mieux se nourrir », « mieux préserver et valoriser nos écosystèmes », « mieux produire », « France Nation verte ».
 
 <!-- p. 37 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 Recommandation n° 2.  (SGPE, 2024) : Assurer un suivi transversal des dispositifs fiscaux liés à l’énergie afin de veiller à leur cohérence avec les objectifs de la politique énergétique et climatique
 
@@ -961,7 +925,6 @@ Si la fiscalité de l’énergie a été introduite avec une finalité initiale 
 Enfin, malgré les efforts entrepris pour stabiliser la prise de décision, les procédures de concertation habituelles de l’administration n’offrent pas une gouvernance claire et serrée permettant d’aborder les évolutions de la fiscalité de l’énergie. En particulier, les conférences fiscales réunies depuis 2013 n’ont pas permis de rationaliser le nombre ou de réduire le coût des dépenses fiscales liées à l’énergie. S’agissant du récent secrétariat général à la planification écologique, son rôle en matière de fiscalité de l’énergie pourrait être mieux affirmé, en lui confiant notamment le suivi transversal des dispositifs fiscaux liés à l’énergie pour garantir leur cohérence avec les objectifs de la planification écologique.
 
 <!-- p. 38 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 ## 2 UNE FISCALITÉ CONTRARIANT EN PARTIE L’ATTEINTE DES OBJECTIFS DE LA FRANCE
 
@@ -984,7 +947,6 @@ Pourtant, le recours à une fiscalisation du carbone pour atteindre les cibles c
 [^81]: 81 DG Trésor, Les enjeux économiques de la transition vers la neutralité carbone, rapport intermédiaire, 2023. 82 ccc-rapport-final.pdf (lecese.fr)
 
 <!-- p. 39 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 Afin de dépasser ces difficultés de mise en œuvre, le Conseil d’analyse économique (CAE)83 avait ainsi prôné, malgré un coût de mise en place et de fonctionnement plus élevé que celui des dispositifs fiscaux, l’utilisation conjointe de la norme et de la réglementation afin de rendre plus acceptable la trajectoire, prévue à la hausse, de la composante carbone de l’accise sur l’énergie. En 2022, le CPO84 a quant à lui considéré que « la création d’alternatives viables et l’investissement public dans des plans de réduction d’émission de grande ampleur apparaissent en dernière instance comme les conditions principales de l’acceptabilité de la fiscalité énergétique incitative. Une fiscalité énergétique forte est une condition nécessaire, mais non suffisante, de la réduction de nos émissions de gaz à effet de serre. »
 
@@ -1005,7 +967,6 @@ L’ADEME87 a relevé dès 2020 que, du fait du gel de la trajectoire de la comp
 [^87]: 87 Note de l’ADEME, Évaluation d’un scenario SNBC 2 sans hausse de taxe carbone et sans prix fictifs ad hoc, 2020.
 
 <!-- p. 40 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 Dans le cadre de son rapport annuel pour 2021, le Haut conseil pour le climat (HCC) a également évalué la cohérence des politiques et mesures mises en œuvre l’année précédente avec chacune des orientations sectorielles détaillées au sein de la SNBC II, donnant lieu à une classification : pleinement alignée ; potentiellement alignée ; ponctuellement alignée ; non alignée ou en retard. Parmi les quatre orientations sectorielles mentionnant des outils de la fiscalité de l’énergie, deux sont considérées comme non alignées, et une classée comme ponctuellement alignée.
 
@@ -1026,7 +987,6 @@ Dans le secteur de l’agriculture, le HCC ne relève pas d’amélioration dans
 [^88]: 88 Dans la note de l’ADEME, la modélisation d’un scénario dans lequel sont supprimés les prix fictifs non adossés à des mesures concrètes aboutit à des résultats reflétant des surconsommations d’énergie par rapport aux objectifs de la SNBC 2 : la France consommerait 8, 20 et 46 Mtep au-delà de ses cibles, respectivement aux échéances 2025, 2030 et 2050.
 
 <!-- p. 41 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 S’agissant des orientations dans le secteur des transports, le HCC ne relève pas davantage d’amélioration dans la fixation d’un signal-prix incitatif par rapport à 2020. Ainsi, l’absence d’évolution du montant de la composante carbone au sein des fractions de l’accise ne permet pas l’émergence de signaux favorables à la décarbonation du secteur des transports, qui a connu un dépassement de 1,7 Mt éqCO2 de son budget carbone indicatif en 2019.
 
@@ -1045,7 +1005,6 @@ Pour autant, aucun document ne permet aujourd’hui d’apprécier quelle est la
 [^90]: 90 ADEME, Pour un contrat social de transition, 2022.
 
 <!-- p. 42 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 En particulier, aucun document ne fait état de la capacité de l’outil fiscal à contribuer à un objectif particulier dans une proportion précise. D’ailleurs, comme souligné par le CPO91, l’exposé des motifs de l’article 9 du projet de loi de finances pour 2018, qui prévoyait une nouvelle trajectoire de hausse pour la composante carbone des TIC, ne mentionnait que l’objectif de rendement de la fiscalité carbone. Plus récemment, le rapport sur l’impact environnemental du budget de l’État publié en 2022 précise que les outils de politique publique qu’il récapitule ne sont pas animés par des lignes directrices établies 92. Par conséquent, il n’existe pas de document consolidant la place de la fiscalité environnementale, et a fortiori énergétique, dans l’atteinte des objectifs environnementaux.
 
@@ -1060,7 +1019,6 @@ La commission Quinet de 2019 a d’ailleurs réhaussé significativement la vale
 [^95]: 95 Fit for 55: Delivering on the proposals (europa.eu)
 
 <!-- p. 43 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 Graphique n° 9 :  La valeur de l’action pour le climat
 
@@ -1077,7 +1035,6 @@ L’analyse de l’impact ex ante d’une évolution de la fiscalité de l’én
 [^97]: 97 PPE 2019-2023 / 2023-2028, encadré 2, p.24
 
 <!-- p. 44 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 Ces analyses101 pourraient permettre d’évaluer l’impact d’une évolution de la fiscalité sur les consommations sectorielles, parfois en comparaison avec d’autres instruments de politique publique. Certains modèles sectoriels sont toutefois purement techniques et n’intègrent pas de prix.
 
@@ -1098,7 +1055,6 @@ Le ministère des finances ne s’est saisi que tardivement de la question des o
 [^104]: 104 PPE 2019-2023 / 2023-2028, encadré 18, p. 245. 105 Modèle développé par l’ADEME et l’OFCE et mis à disposition du MTE. 106 IGF, Enjeux macroéconomiques et budgétaires de la neutralité carbone, août 2022.
 
 <!-- p. 45 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 Les outils et exercices de modélisation évoquées supra devraient permettre d’expliciter les économies attendues des différentes mesures de politique publique, en mettant en exergue l’écart entre l’impact des mesures déjà définies et les cibles des politiques énergétiques et climatiques. La mise en évidence de cet écart, dans l’esprit de l’étude qu’avait réalisé l’ADEME en 2017108, permettrait d’apprécier le rôle qui pourrait ou devrait être joué par la fiscalité de l’énergie, en complémentarité avec d’autres mesures, pour garantir l’atteinte des cibles de la politique publique. Une telle présentation permettrait d’éclairer le débat sur le rôle de la fiscalité énergétique dans l’atteinte des cibles de la politique énergétique et climatique française.
 
@@ -1117,7 +1073,6 @@ La loi de finances pour 2023 a toutefois réduit certaines de ces dépenses fisc
 [^112]: 112 Evaluée à 432 M€ en dans le rapport sur l’impact environnemental du budget de l’Etat à l’appui du PLF 2023.
 
 <!-- p. 46 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 Un taux réduit est encore appliqué aux entreprises non assujetties à l’EU-ETS mais exerçant une activité considérée comme exposée à un risque important de fuite de carbone114. Si la dépense fiscale associée n’est pas très importante115, la justification du maintien de ces taux réduits pour les entreprises soumises à risque de fuite de carbone mériterait toutefois d’être réanalysée régulièrement au regard des conditions économiques de chaque secteur concerné, par équité avec les entreprises soumises à l’EU-ETS. Ceci se justifie d’autant plus que depuis 2014, les contraintes que l’EU-ETS fait peser sur les entreprises se sont accrues : le prix des quotas a augmenté116 et le nombre de quotas gratuit diminue, introduisant ainsi une rupture d’équité entre les entreprises soumises à l’EU-ETS et les autres. Toutefois le contexte récent de hausse des prix de l’énergie117 n’était pas favorable à une suppression ou à une diminution des dispositifs des taux réduits des accises énergétique dans l’industrie.
 
@@ -1132,7 +1087,6 @@ Source : MTE118
 [^116]: 116 Le système ETS a été réformé en 2022, introduisant la suppression progressive des quotas gratuits. 117 La facture énergétique augmente de 46 % dans l’industrie en 2021 - Insee Première - 1933 118 https://www.ecologie.gouv.fr/marches-du-carbone
 
 <!-- p. 47 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 En tout état de cause, la structure de la taxation effective de l’énergie et du carbone fait apparaître un écart de tarification entre ménages et entreprises. Ce choix d’une fiscalité moins pénalisante pour les entreprises est justifié par le ministère en charge de l’économie par la volonté d’éviter les « fuites de carbone » et la délocalisation hors d’Europe d’activités très consommatrices d’énergie.
 
@@ -1151,7 +1105,6 @@ Ces niveaux pourraient être questionnés dans la mesure où le parangonnage int
 [^122]: 122 PLF 2023
 
 <!-- p. 48 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 Graphique n° 11 :  Parts des différents secteurs dans la consommation finale d’énergie, et tarification
 
@@ -1170,7 +1123,6 @@ Cet écart repose toutefois sur une méthode consistant à valoriser, par hypoth
 [^125]: 125 « Ces quotas sont inclus, que ceux-ci aient été effectivement payés par une entreprise ou qu’ils aient été distribués gratuitement. En effet les quotas obtenus gratuitement appliquent en théorie une incitation économique à la réduction des émissions de CO₂ équivalente à celle appliquée par un quota payant étant donné que le quota gratuit peut être revendu dans le cas où il n’est pas consommé, et bien que des études indiquent que l’effet pourrait être moindre en pratique ».
 
 <!-- p. 49 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 ### 2.2 Des dépenses fiscales non-justifiées au regard de leur incidence sur l’environnement
 
@@ -1187,7 +1139,6 @@ Toutefois, certains écarts ont pu être initialement justifiés par l’écart 
 [^127]: 127 Il s’agit de la mise en œuvre de la théorie de couverture du coût marginal social de l’usage de la route. Voir calculs historiques du ministère de l’équipement : Rapport Tarification et couverture des coûts
 
 <!-- p. 50 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 Ainsi, une analyse du niveau optimal de la tarification des produits énergétiques selon leurs usages pourrait justifier des différences de tarifs entre produits et/ou usages. Toutefois les tarifs ne sont plus justifiés au regard de la constatation d’écarts de coûts pour la collectivité (incluant les externalités engendrées) entre produits/usages énergétiques et ne sont pas actuellement déterminés pour respecter ces écarts de coûts complets. Par exemple, comme l’a analysé la DG Trésor128, la tarification actuelle  à travers les accises énergétiques  ne permet pas de couvrir les externalités129 du transport routier : « En 2015, les prélèvements ne couvraient en moyenne qu'un tiers des externalités de la circulation. Cette sous-tarification concerne la grande majorité des véhicules et des milieux étudiés. Elle est particulièrement marquée en milieu urbain, où les coûts liés aux embouteillages et à la pollution de l'air sont plus importants. Les véhicules diesel présentent un bilan plus dégradé que les véhicules à essence car elles émettent davantage de polluants et bénéficient d'une fiscalité plus faible ».
 
@@ -1206,7 +1157,6 @@ d'infrastructure M (debatpublic.fr). Voir également l’étude de Laurent Meuni
 [^131]: 131 Taux réduit qui bénéficie au secteur du bâtiment et des travaux publics ainsi qu’à l’agriculture.
 
 <!-- p. 51 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 <!-- tableau id=p051-t104 pages=51 -->
 - **Titre** : Tableau n° 6 : Les cinq principales dépenses fiscales liées à l’énergie (en 2021)
@@ -1231,7 +1181,6 @@ Fait marquant, le coût de ces cinq dépenses fiscales a significativement augme
 [^132]: 132 Chiffre donné pour l’année 2019. 133 Chiffre donné pour l’année 2020. 134 Articles L.312-63, L.312-64 et L.312-66 du CIBS. Ces tarifs réduits s’inscrivent dans un ensemble de dispositifs de soutien en faveur de l’industrie communément appelé « boîte à outils électro-intensifs ».
 
 <!-- p. 52 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 En 2020, le tarif réduit applicable au gazole utilisé pour le transport routier de marchandises a pourtant été augmenté de 2 €/MWh pour le porter à 45,19 €/MWh. En outre, la loi issue de la convention citoyenne sur le climat135 prévoit que le tarif d’accises sur le transport de marchandises devra être aligné sur le tarif de dit « normal » à échéance 2030, sous réserve de la disponibilité de solutions technologiques alternatives. Dans les faits, ces technologies alternatives sont actuellement limitées au recours au gaz naturel. Toutefois la décarbonation du secteur du transport routier est aujourd’hui envisagée à travers l’électrification des véhicules. Or cette technologie est encore très peu développée pour ce type de véhicules136, ce qui rend très incertaine la mise en œuvre du rattrapage de fiscalité prévue par la loi.
 
@@ -1248,7 +1197,6 @@ Note : en 2022, les dépenses fiscales relative à l’outre-mer, aux électro-i
 [^137]: 137 CGAAER_21065_Rapport.pdf
 
 <!-- p. 53 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 La loi de finances pour 2024 a modifié les tendances associées à ces dépenses fiscales dans la mesure où elle138 prévoit d’une part l’augmentation progressive du tarif d’accise sur le gazole non routier à usage autre qu’agricole, qui s’élevait à 18,82 €/MWh en 2023,  de 5.99c€/L/an, en vue de l’application du tarif normal de 60,75 €/MWh au premier janvier 2030139 ;  et d’autre part l’augmentation progressive du tarif réduit pour les travaux agricoles, qui s’élevait à 3,86 €/MWh en 2023140, de 2,85 c€/L/an jusqu’au tarif réduit de 23,81 €/MWh en 2030. Toutefois le Gouvernement a annoncé vouloir abandonner la trajectoire de hausse du gazole non routier pour les travaux agricoles, le 26 janvier 2024.
 
@@ -1269,7 +1217,6 @@ D’autre part, au regard de l’objectif incitatif de l’accise sur l’énerg
 [^146]: 146 Ibid.
 
 <!-- p. 54 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 La Cour considère ainsi que le champ retenu par l’administration des dépenses fiscales liées à l’énergie est trop restreint et devrait être articulé autour d’une mesure de la performance environnementale et non plus d’une norme uniquement fiscale. Tout écart par rapport à ce qui résulterait de la prise en compte d’un niveau défini d’externalité environnementale (comme les émissions de GES) serait ainsi considéré comme une dépense fiscale. Concernant l’écart entre l’essence et le diesel par exemple, il s’agirait de rapporter l’écart de taxation entre les deux carburants à leur différentiel d’incidence environnementale147.
 
@@ -1284,7 +1231,6 @@ A contrario, dans le cadre des estimations conduites sur ces dépenses fiscales 
 [^149]: 149 I4CE, « Dépenses fiscales défavorables au climat : quelles sont-elles et combien coûtent-elles ? », juin 2022. 150 68,29 €/hl, ce qui représente un niveau de tarification de 294 €/tCO2. 151 Une trajectoire sur deux ans visant à aligner le tarif normal applicable aux carburéacteurs (42,131 €/MWh jusqu'au 31 décembre 2022) sur le tarif applicable aux essences routières (76,826 €/MWh) a été adoptée, ainsi qu’une trajectoire sur deux ans visant à aligner le tarif d'accise applicable à l'essence d'aviation sur le tarif applicable aux essences routières.
 
 <!-- p. 55 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 Tableau n° 7 : Les principales dépenses fiscales déclassées ou non-calculées dans les documents
 
@@ -1317,7 +1263,6 @@ Cette absence d’information sur les dépenses fiscales non référencées ne p
 [^157]: 157 Cour des comptes, Note thématique « apprécier la contribution de la dépense publique à la transition écologique », 2023.
 
 <!-- p. 56 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 Par souci d’information du Parlement et du citoyen, la Cour recommande à l’administration de prendre en compte ces différentes dépenses fiscales, calculées selon l’écart à une performance environnementale, dans les documents budgétaires  y compris dans le rapport sur l’impact environnemental du budget de l’État, au moins à titre d’information (cf. infra). Une mission pourrait être confiée à l’inspection générale de l’environnement et du développement durable (IGEDD) et au conseil général de l’économie (CGE), afin d’identifier les enjeux méthodologiques associés cette nouvelle définition159 et de proposer des conventions de calculs sur le sujet.
 
@@ -1330,7 +1275,6 @@ La Cour des comptes européenne a comparé, pour les pays de l’UE, les subvent
 [^158]: 158 Rapport sur l’impact environnemental du budget de l’État. 159 La question du traitement des produits biosourcés incorporés devra notamment être abordée. 160 Subventions entendues au sens large, y compris les dépenses fiscales. 161 Cour des comptes européenne, « Taxation de l’énergie, tarification du carbone et subventions à l’énergie », 2022, p. 33.
 
 <!-- p. 57 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 Graphique n° 13 :  Niveaux des subventions : comparaison entre les combustibles fossiles et les
 
@@ -1347,7 +1291,6 @@ La comparaison des subventions implicites162 aux combustibles fossiles propres a
 [^164]: 164 D’après les données du budget vert, notamment les dépenses en faveur du CEA et de l’IRSN. 165 Inventaire de l’OCDE des mesures de soutien pour les combustibles fossiles 2023, décembre 2023 : « Les estimations des dépenses fiscales peuvent donc croître dans le temps, sous l’effet d’une hausse de l’avantage fiscal accordé (par rapport aux systèmes de référence) ou de la valeur de référence proprement dite. Il pourrait aussi être mal avisé de comparer les dépenses fiscales de plusieurs pays sur cette base en raison des écarts existant entre leurs systèmes fiscaux de référence ».
 
 <!-- p. 58 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 Si certains écarts de taux entre usages et/ou consommateurs (ayant un usage spécifique du produit) peuvent être justifiés (cf. supra), le niveau global des dépenses fiscales sur les énergies fossiles ne l’est pas. La plupart d’entre elles, en ce qu’elles favorisent la consommation d’énergie carbonée par certains consommateurs ou secteurs, va à l’encontre des objectifs environnementaux associés à la fiscalité de l’énergie. Les taux réduits et exonérations ne permettent donc pas d’envoyer un signal-prix adéquat, clair et lisible.
 
@@ -1370,7 +1313,6 @@ Une démarche de réduction progressive des dépenses fiscales défavorables à 
 [^171]: 171 Notamment majoration de la taxe de solidarité sur les billets d’avion, dont les recettes sont affectées au financement de l’AFITF (2020) ; réduction de 2 ct€/L du remboursement partiel de TICPE dont bénéficient les transporteurs routiers sur le diesel routier (2020) ; programmation de la suppression du taux réduit dont bénéficie le gazole non routier (hors agriculture, et transports ferroviaire et fluvial) au 1er janvier 2024 ; hausse des taux
 
 <!-- p. 59 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 Une évaluation régulière de la pertinence du maintien des principales dépenses fiscales relatives à la fiscalité de l’énergie devrait être réalisée et reprise dans le cadre du rapport sur l’impact environnemental du budget de l’État.
 
@@ -1387,7 +1329,6 @@ réduits sur le charbon pour les entreprises soumises à l’ETS et les entrepri
 [^173]: 173 Cour des comptes, L’efficience des dépenses fiscales relatives au développement durable, 2016 174 L’article 15 du projet de LPFP dispose que : « En excluant les dépenses liées aux mesures de relance, le ratio entre, d’une part, les dépenses considérées comme défavorables au sens du rapport sur l’impact environnemental du budget, prévu au 6° du I de l’article 179 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020 et, d’autre part, les dépenses considérées comme favorables et mixtes au sens de ce même rapport diminue au moins de 30 % entre la loi n° 2021-1900 du 30 décembre 2021 de finances pour l’année 2022 et le projet de loi de finances pour 2027. Durant cette période, le Gouvernement procède à une évaluation des dépenses budgétaires et fiscales neutres ou non cotées. »
 
 <!-- p. 60 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 Recommandation n° 6. (SG MTECT et SG MEFSIN, 2024) Ajouter au rapport sur l’impact environnemental du budget de l’État, un volet relatif à l’évaluation du bien fondé et à l’évolution des principales dépenses fiscales ou assimilées relatives à l’énergie, incluant une estimation des volumes de gaz à effet de serre concernés.
 
@@ -1410,7 +1351,6 @@ Les moins aisés acquittent donc un impôt qui, en proportion de leur revenu, es
 [^177]: 177 Ce n’est pas le cas des autres produits soumis à des accises comme le tabac ou l’alcool comme la fiscalité est par suite fortement régressive par rapport au revenu.
 
 <!-- p. 61 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 Graphique n° 14 : Part de la fiscalité énergétique dans le revenu total des ménages en 2021 selon leur
 
@@ -1431,7 +1371,6 @@ S’agissant des ménages, les effets redistributifs de la fiscalité assise sur
 [^180]: 180 CPO, La fiscalité environnementale au défi de l’urgence climatique, 2019.
 
 <!-- p. 62 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 Le rapport sur l’impact environnemental du budget de l’État181 rend compte de la dispersion du ratio rapportant la part de la fiscalité énergétique dans le revenu des ménages (ou taux d’imposition énergétique), selon la catégorie de commune où réside le ménage : « La part de la fiscalité énergétique dans le revenu total moyen est de 2,6 % pour les ménages habitant les communes hors attraction des villes, contre 1,5 % pour les ménages résidant dans les communes-centres du pôles [..]. Globalement, les montants de fiscalité énergétique et leur part dans le revenu total sont en moyenne plutôt décroissants avec la proximité aux communes-centres ».
 
@@ -1446,7 +1385,6 @@ Les effets redistributifs relatifs aux autres facteurs d’hétérogénéité ho
 [^181]: 181 Projet de loi de finances 2024, Le projet de loi de finances et les documents annexés pour 2024 | budget.gouv.fr
 
 <!-- p. 63 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 ###### 2.3.1.3 La difficile compensation de ces effets hétérogènes
 
@@ -1463,7 +1401,6 @@ Si l’objectif d’un mécanisme de compensation était de limiter le nombre de
 [^185]: 185 Cour des comptes, Le chèque énergie, février 2022. 186 CPO, La fiscalité environnementale au défi de l’urgence climatique, 2019
 
 <!-- p. 64 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 Toutefois, ces compensations peuvent également prendre d’autres formes que celles d’un transfert de type forfaitaire aux ménages. En particulier peuvent être envisagés des subventions aux investissements destinés à favoriser la substitution d’énergies fossiles ou l’efficacité énergétique. Cette perspective, déjà amorcée dans le rapport sur l’impact environnemental du budget de l’État, mériterait d’être complétée, en particulier par une analyse du nombre des ménages les plus impactés par d’éventuelles évolutions de la fiscalité énergétique, que les dispositifs d’accompagnement à l’investissement permettraient de toucher.
 
@@ -1482,7 +1419,6 @@ La fiscalité de l’énergie, et plus généralement la fiscalité environnemen
 [^187]: 187 Les ménages concernés par ces préjudices étant communément appelé les « grands perdants » de l’augmentation de la fiscalité énergétique.
 
 <!-- p. 65 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 Le « double dividende »
 
@@ -1503,7 +1439,6 @@ Il apparait cependant qu’aucun exemple ne démontre la réalité du « double 
 [^189]: 189 CEDD, « Taxe carbone. Recyclage des recettes et double dividende », 2009. 190 CNTE, Délibération n° 2018-05 précitée, 13 novembre 2018. 191 Les émissions de GES ont été réduites de 25 % depuis 1991 tandis que le PIB a augmenté de 75 %.
 
 <!-- p. 66 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 Certains travaux d’économistes, sur le seul exemple des États-Unis, montrent par ailleurs que le « double dividende » peut avoir des effets négatifs sur les plus modestes. L’utilisation des ressources de la fiscalité de l’énergie pour baisser le coût du travail, par rapport à une politique prenant en compte l’hétérogénéité des agents, aurait ainsi conduit à une perte de bien-être aux États-Unis pour les quatre premiers déciles pendant soixante-dix ans, tandis que les quatre derniers déciles, soit les ménages les plus aisés, profiteraient d’une telle politique à court, moyen comme à long terme192.
 
@@ -1522,7 +1457,6 @@ Enfin, l’affectation d’une partie de la fiscalité énergétique à d’autr
 [^194]: 194 Depuis l’article 206 de la loi n°2018-1317 du 28 décembre 2018 de finances pour 2019 195 M. Mildenberg, E. Lachapelle, K. Harrison et I. Stadelmann-Steffen, „Limited Impacts of Carbon Tax Rebate Programs on Public Support for Carbon Pricing”, Nature Climate Change, 2022.
 
 <!-- p. 67 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 ###### 2.3.2.3 Les conditions pour une meilleure acceptabilité de la fiscalité de l’énergie
 
@@ -1547,7 +1481,6 @@ Ensuite, l’existence d’alternatives décarbonées à un coût abordable est 
 [^202]: 202 Loi n°2021-1104 du 22 aout 2021 portant lutte contre le dérèglement climatique et renforcement de la résilience face à ses effets.
 
 <!-- p. 68 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 Enfin, la question de la justice fiscale apparaît essentielle, notamment en matière climatique et énergétique. Cette demande s’est notamment exprimée lors du grand débat qui a suivi la crise des « gilets jaunes »203, et a été objectivée par une enquête de l’ADEME, dont il ressort que les Français privilégient une plus grande contribution des plus hauts revenus à la transition énergétique, la fin des dépenses fiscales ainsi qu’éventuellement une taxe carbone204, en lien étroit avec la présence de services publics sur le territoire205. Or, les Français les plus modestes émettent 2,18 fois moins de GES (en termes d’empreinte carbone) que les Français les plus aisés selon l’OFCE206 tandis que le poids de la fiscalité de l’énergie n’est qu’1,57 fois plus élevé entre le premier et le dernier quintile de revenus207. Il serait ainsi justifié que le taux effectif d’imposition lié à l’énergie soit au moins proportionnel, voire progressif au regard des revenus. Toutefois la mise en œuvre d’une tarification relative aux émissions de GES et à l’incidence environnementale des pratiques des individus, selon leurs revenus, poserait un certain nombre de difficultés opérationnelles, à l’instar du concept de « carte carbone »208. À défaut, une réflexion pourrait être menée pour la création d’une imposition exceptionnelle sur les plus hauts revenus et/ou plus hauts patrimoines, compensant les déséquilibres en termes d’incidence fiscale de la fiscalité de l’énergie, et permettant de financer les investissements en faveur de la transition énergétique, comme le suggère un rapport récent de France Stratégie209.
 
@@ -1566,7 +1499,6 @@ Les institutions publiques qui s’intéressent à l’atteinte des objectifs de
 [^207]: 207 Sans prendre en compte les mécanismes de compensation (par exemple le chèque énergie). 208 « La carte carbone peut-elle être simple, efficace et juste ? » | economie.gouv.fr 209 S. Mahfouz, J. Pisani-Ferry, op. cit., France Stratégie, mai 2023. Cet impôt permettrait de financer les dépenses à venir pour assurer la transition énergétique et « pourrait notamment prendre la forme d’un prélèvement exceptionnel, explicitement temporaire et calibré ex ante en fonction du coût anticipé de la transition pour les finances publiques, qui pourrait être assis sur le patrimoine financier des ménages les plus aisés ».
 
 <!-- p. 69 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 L’éclairage de la complémentarité de la fiscalité de l’énergie avec le dispositif de quotas carbone européen est par ailleurs nécessaire dans la mesure où 21,5 % de la consommation des entreprises est couverte par le système ETS, avec une tarification estimée à plus de 20 €/MWh, alors que les 78,5 % restant relèvent de la fiscalité de l’énergie, dont les taux moyens par secteur sont beaucoup plus faibles. Ainsi que la comparaison de son niveau avec le signal prix implicite du carbone que le marché des quotas fait peser sur certains secteurs pourrait également être améliorée.
 
@@ -1575,7 +1507,6 @@ Pourtant, la réflexion sur ces sujets est d’autant plus nécessaire que la st
 En revanche, l’incidence des taxes énergétiques sur les ménages et les entreprises est de mieux en mieux connue. Les ménages en 2022 s’acquittent notamment d’une tarification moyenne de 27 €/MWh, soit presque deux fois plus que le niveau moyen de 14 €/MWh valable pour les entreprises et l’administration. La fiscalité énergétique s’avère en outre régressive pour les ménages : la fiscalité acquittée atteint 3,9 % du revenu moyen du premier quintile de la distribution des revenus des ménages, tandis que ceux faisant partie des 20 % les plus aisés acquittent des taxes sur l’énergie représentant en moyenne 1,1 % de leurs revenus. Enfin, malgré des efforts en faveur d’une plus grande transparence dans l’utilisation des recettes, les décisions prises ont encore insuffisamment tenu compte de l’acceptabilité par la population des hausses de la fiscalité énergétique. Une meilleure prévisibilité des dispositifs fiscaux, le soutien aux alternatives décarbonées et l’accent mis sur la justice fiscale, devraient être davantage privilégiés.
 
 <!-- p. 70 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 ## 3 DES ORIENTATIONS STRUCTURANTES À DEFINIR POUR L’AVENIR
 
@@ -1600,7 +1531,6 @@ Enfin, les majorations régionales sur les essences et le gazole213 ne sont pas 
 [^212]: 212 Cour des comptes, La politique de développement des biocarburants, observations définitives, 2021. 213 Prévues à l’article L. 312-39 du CIBS. 214 En revanche, la minoration existant en Corse et prévue à l’article L. 312-41 du CIBS a été rendue possible par une décision d’exécution (UE) 2019/372 du Conseil du 5 mars 2019.
 
 <!-- p. 71 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 Rappel du droit n° 1 :  (DLF) Mettre les tarifs d’accise réduits ou particuliers en conformité avec la directive relative à la taxation de l’énergie (n°2003/96 CE), et, à la même fin, supprimer les majorations régionales sur les produits énergétiques.
 
@@ -1625,7 +1555,6 @@ Les pouvoirs publics devraient dans tous les cas inscrire ces évolutions dans u
 [^221]: 221 Cour des comptes, Le chauffage urbain : une contribution efficace à la transition énergétique insuffisamment exploitée, 2021.
 
 <!-- p. 72 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 Recommandation n° 7. (DGEC, DLF, 2025) : Établir et publier un calendrier d’unification des taux de TVA sur l’abonnement aux offres de gaz naturel, d’électricité et de chaleur avec ceux portant sur la consommation de ces produits, et de suppression du taux intermédiaire de TVA sur la livraison de bois de chauffage.
 
@@ -1646,7 +1575,6 @@ Ces évolutions se traduiraient par plusieurs obligations, qui auraient des cons
 [^223]: 223 Taxer les produits fossiles davantage que les biocarburants et ceux-ci davantage que l’électricité.
 
 <!-- p. 73 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 ###### 3.1.2.2 L’impact de la révision de la directive RED sur la TIRUERT
 
@@ -1663,7 +1591,6 @@ Cette révision est difficilement compatible avec le maintien tel quel de la TIR
 [^228]: 228 incluant le double comptage.
 
 <!-- p. 74 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 Le règlement RefuelEU Aviation229 fixe quant à lui, à l’instar du règlement Fuel EU Maritime230 pour les navires, des trajectoires d’utilisation d’énergies renouvelables durables pour les carburants aériens délivrés dans les plus importants aéroports de l’Union de 2025 à 2050. Il prévoit également que la pénalité applicable en cas de non-respect des objectifs par les opérateurs ne soit pas libératoire, ce qui rend le dispositif incompatible avec le fonctionnement actuel de la TIRUERT.
 
@@ -1686,7 +1613,6 @@ Dans le cadre du paquet Fit for 55233, la création d’un nouveau système euro
 [^235]: 235 Directive (EU) 2023/959 ayant amendé la directive 2003/97/EC
 
 <!-- p. 75 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 À l’inverse de l’ETS, il n’y a pas de quotas distribués gratuitement : tous les quotas mis sur le marché au sein de l’ETS 2 seront mis aux enchères. Parmi ces quotas, la Commission mettra aux enchères les quotas dont les recettes alimentent le Fonds Social Climat (FSC) pour le compte des États membres240. Le FSC servira à financer des mesures de réduction des émissions pour les secteurs concernés par l’ETS 2 ainsi qu’à mettre en place des mesures d’accompagnement pour limiter l’effet de l’ETS 2 sur les ménages et les entreprises vulnérables. Le reste des quotas bénéficiera directement aux États Membres selon une clé de répartition fondée sur les émissions historiques 2018 des secteurs de l’ETS BTR241.
 
@@ -1705,7 +1631,6 @@ Toutefois, en l’absence de mesure de compensation, y compris celles prévues a
 [^244]: 244 M. Maj, W. Rabiega, A. Szpor, S. Cabras, A. Marcu et D. Fazekas, “Impact on Households of the Inclusion of Transport and Residential Buildings in the EU ETS”, 2021. Le montant de 650 € mentionné correspond à une fourchette haute d’estimation, avec un prix de 175 €/tCO2.
 
 <!-- p. 76 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 ###### les recettes annuelles de l'ETS 2 s'élèveraient à 7,2 Md€/an en moyenne sur la période 2027-2030, hors modification du niveau actuel des accises et hors dispositifs de redistribution et d'accompagnement245.
 
@@ -1724,7 +1649,6 @@ Le contexte de prise de décision concernant les fractions des accises sur l’�
 [^245]: 245 Toujours selon niveau de prix de référence de 60 €/tCO2 sur la période
 
 <!-- p. 77 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 Une réflexion en profondeur sur l’évolution du niveau des différentes fractions des accises devrait ainsi être conduite en prenant en compte ce contexte, ces contraintes, les nouvelles cibles énergétiques et climatiques pour la France à l’horizon 2030 et le niveau de la valeur de l’action pour le climat sous-jacente, afin de clarifier la place des différents instruments de politique publique dans la poursuite des objectifs énergétiques et climatiques de la France. Dans les négociations européennes qui se sont ouvertes et qui vont largement déterminer la structure de la fiscalité énergétique des États membres, la France pourrait ainsi jouer un rôle proactif et volontariste.
 
@@ -1745,7 +1669,6 @@ Dans son rapport annuel 2023246, le Haut conseil pour le climat formule plusieur
 [^246]: 246 HCC, Acter l’urgence, engager les moyens, 2023.
 
 <!-- p. 78 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 ###### 3.2.1 La hausse des prix de l’énergie de 2021-2022 et ses conséquences sur la fiscalité
 
@@ -1768,7 +1691,6 @@ Au niveau européen, la hausse des prix de l’énergie a conduit plusieurs autr
 [^254]: 254 Tarif tenant compte de l’intégration de la taxe départementale de consommation finale sur l’électricité et de la taxe communale de consommation finale sur l’électricité.
 
 <!-- p. 79 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 0,5 €/MWh, pour un coût budgétaire de près de 2,75 Md€ en 2024.  L’Italie, l’Espagne et l’Allemagne ont appliqué à partir de la fin 2021 ou du premier semestre 2022 des taux réduits de TVA sur l’énergie (en général le gaz et l’électricité, parfois également le carburant). En République tchèque, la TVA sur l’électricité et le gaz a été supprimée pendant deux mois dès octobre 2021. Dans tous les cas, l’objectif était de limiter la hausse des prix de l’énergie et son impact sur les ménages et les entreprises. Un grand nombre de pays a donc mis en œuvre des mesures consistant à abaisser les prix de l’énergie, déclenchant un appel de l’OCDE à cibler davantage leur action255. Pour l’heure, les États concernés ont prolongé les dispositifs fiscaux mentionnés.
 
@@ -1789,7 +1711,6 @@ Ces estimations doivent dans tous les cas être affinées, dans la mesure où el
 [^258]: 258 Travail réalisé en lien avec la DGEC.
 
 <!-- p. 80 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 Les incidences économiques de l’action pour le climat
 
@@ -1808,7 +1729,6 @@ Recommandation n° 9. (SGPE, SG MTECT, SG MEFSIN, DB, 2024) : Conduire périodiq
 [^259]: 259 France stratégie, Les incidences économiques de l’action pour le climat, mai 2023. 260 Cf. infra (EU-ETS 2) 261 Office for Budget Responsability, Fiscal risks and sustainability, juillet 2023. 262 CPO, La fiscalité environnemental au défi de l’urgence climatique, 2019 263 Décret n° 2013-753 du 16 août 2013 relatif au Conseil national de la transition écologique.
 
 <!-- p. 81 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 Plus spécialisé, le comité pour la fiscalité écologique (CFE) est institué en 2012 en tant que « dispositif permanent de concertation et d’évaluation de la fiscalité écologique »266. Outre un rôle de veille comparative européenne, il a pour mission de proposer des mesures « adressant un signal-prix clair, lisible et progressif sur le long terme et compréhensible par tous », tout en intégrant à la réflexion les problématiques de « justice sociale », de « pouvoir d’achat des ménages » et de compétitivité des entreprises. Composé de parlementaires, de représentants d’élus locaux et des partenaires sociaux, d’ONG ou encore d’associations, et présidé par M. Christian de Perthuis, il a conduit à l’élaboration de la « composante carbone »267. Plus largement, le rapport remis en 2013 aux ministres chargés de l’écologie et de l’économie et des finances visait à esquisser une « réforme pluriannuelle de notre fiscalité énergétique couvrant la période 2014-2020 »268.
 
@@ -1827,7 +1747,6 @@ En parallèle, le conseil économique pour le développement durable (CEDD) a é
 [^272]: 272 CGDD, DG Trésor, CAE, HCC, IGEDD.
 
 <!-- p. 82 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 Expériences tirées des comparaisons européennes
 
@@ -1844,7 +1763,6 @@ Comme évoqué supra, le besoin de repenser en profondeur l’évolution du nive
 [^273]: 273 CEDD_Enjeux_et_recommandations_004.pdf (ecologie.gouv.fr) 274 Wissenschaftlicher Beirat beim BMWK, « Prix de l’énergie et politique énergétique efficace », juillet 2019. 275 Accord énergétique pour une croissance durable (Energieakkoord voor duurzame groei), 2013. 276 Klimaatakkoord, 2019.
 
 <!-- p. 83 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 Recommandation n° 10. (SG MTECT, SG MEFSIN, 2024) Clarifier les attributions des instances consultées pour avis sur la fiscalité de l’énergie.
 
@@ -1865,7 +1783,6 @@ En 2023, aux termes d’un exercice d’évaluation de la qualité de l’action
 [^278]: 278 Gouvernement, « Évaluation de la qualité de l’action publique », juillet 2023.
 
 <!-- p. 84 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 Tableau n° 8 : Récapitulatif des ajustements nécessaires ou souhaitables de la structure de la
 
@@ -1893,7 +1810,6 @@ Tableau n° 8 : Récapitulatif des ajustements nécessaires ou souhaitables de l
 [^280]: 280 La dépense fiscale se justifie par un objectif de maintien de la compétitivité des transporteurs français. Toutefois l’examen des données publiées par le comité national routier (CNR) permet de constater que l’Autriche (48,70 €/hL) et l’Allemagne (47,04 €/hL) présentent des tarifs supérieurs à celui appliqué en France, même si d’autres pays comme l’Italie (36,74 €/hL) ou l’Espagne (33 €/hL) proposent des tarifs moins élevés. La suppression de cette dépense fiscale se justifierait dans la cadre d’une anticipation de la mise en œuvre de la révision de la directive DTE. Cf. CNR, Comparatif des taxes et redevances routières appliquées aux poids lourds en 2022, mars 2023.
 
 <!-- p. 85 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 ###### 3.3.2 Scénario 2 dit « carbone » : fiscalité assise sur le contenu carbone, voire les autres externalités
 
@@ -1916,7 +1832,6 @@ Note sur les hypothèses :
 [^281]: 281 D’après la DLF, « l’accise ne peut donc structurellement pas contribuer à favoriser les produits ayant un faible contenu carbone » parce qu’elle « ne peut structurellement différencier les produits ayant des émissions différentes, mais relevant d’une même catégorie ».
 
 <!-- p. 86 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 Toutefois, la tarification d’autres externalités que les émissions de GES (comme les pollutions locales par exemple) pourrait justifier que la taxation relative des produits énergétiques ne reflète pas uniquement leur contenu carbone.
 
@@ -1935,7 +1850,6 @@ Dans ce scénario, il est mis fin à la « composante carbone », qui avait ét�
 [^282]: 282 Arrêté du 29 décembre 2023 fixant le tarif normal d'accise sur les gaz naturels en application de l'article L. 312-36 du code des impositions sur les biens et services - Légifrance (legifrance.gouv.fr)
 
 <!-- p. 87 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 Dans ce scénario dit « rendement », les dépenses fiscales qui mitent l’assiette et les recettes de la fiscalité de l’énergie ne sont pas justifiées et sont progressivement supprimées. Les subventions directes sont privilégiées pour soutenir, le cas échéant transitoirement, les secteurs économiques concernés. Ce scenario aurait le mérite d’apporter une lisibilité aujourd’hui inexistante sur l’évolution de la fiscalité de l’énergie. Il permettrait également un pilotage plus aisé des instruments de politique publique au regard des objectifs de la politique énergétique et climatique.
 
@@ -1948,7 +1862,6 @@ Dans tous les cas, la situation actuelle est propice à une réflexion en profon
 La Cour illustre à cet égard trois scénarios possibles. Le premier ne consiste qu’en des ajustements ponctuels associés à la suppression des dépenses fiscales les plus controversées. Le deuxième vise à rendre la fiscalité de l’énergie cohérente avec le contenu carbone des énergies, et permettre donc une différenciation des énergies en fonction de leur performance environnementale. Le troisième scénario recentre la fiscalité de l’énergie sur un objectif de rendement et réserve à d’autres outils la tarification du carbone.
 
 <!-- p. 88 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 # ANNEXES
 
@@ -1974,7 +1887,6 @@ La Cour illustre à cet égard trois scénarios possibles. Le premier ne consist
 <!-- /sommaire -->
 
 <!-- p. 89 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 <!-- tableau id=p089-t112 pages=89 -->
 - **Titre** : Annexe n° 1. Liste des acronymes.
@@ -2025,7 +1937,6 @@ La Cour illustre à cet égard trois scénarios possibles. Le premier ne consist
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 ##### Annexe n° 2. « La taxe carbone »
 
@@ -2040,7 +1951,6 @@ Une trajectoire pour cette composante avait été prévue par la loi de transiti
 [^285]: 285 Loi n° 2013-1278 du 29 décembre 2013 de finances pour 2014, article 32. 286 Loi n°2015-992 du 17 août 2015 287 Réponse à la question parlementaire n°24, PLF 2022, Sénat, Commission des affaires économiques.
 
 <!-- p. 91 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 ##### Annexe n° 3. Définition de la fiscalité de l’énergie
 
@@ -2055,14 +1965,12 @@ Source : Cour des comptes.
 [^288]: 288 CPO, La fiscalité environnementale au défi de l’urgence climatique, 2019.
 
 <!-- p. 92 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 Tableau n° 9 : Catégories des produits et usages énergétiques définis par la directive DTE
 
 Source : DLF
 
 <!-- p. 93 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 ##### Annexe n° 4. Précision sur les taxes relevant de la fiscalité de l’énergie et leurs taux
 
@@ -2086,7 +1994,6 @@ Le tableau ci-dessous récapitule les régimes favorables d’accises sur les é
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 <!-- tableau id=p094-t072 pages=94 -->
 | Activités concernées | Produits concernés | Commentaires |
@@ -2102,7 +2009,6 @@ Le tableau ci-dessous récapitule les régimes favorables d’accises sur les é
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 <!-- tableau id=p095-t072 pages=95 -->
 |  | Activités concernées |  | Produits concernés |  | Commentaires |
@@ -2122,7 +2028,6 @@ Le tableau ci-dessous récapitule les régimes favorables d’accises sur les é
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 <!-- tableau id=p096-t072 pages=96-97 -->
 | Activités concernées | Produits concernés | Commentaires |
@@ -2142,12 +2047,10 @@ Le tableau ci-dessous récapitule les régimes favorables d’accises sur les é
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 Source : Cour des comptes à partir de données du ministère de finances et du guide sur la fiscalité des énergies
 
 <!-- p. 98 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 ##### Annexe n° 5. Rendement des taxes relevant de la fiscalité de l’énergie
 
@@ -2196,7 +2099,6 @@ TICPE TICFE/ CSPE TICGN TICC TSC
 Source : Cour des comptes, d’après documentation budgétaire.
 
 <!-- p. 99 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 ##### Annexe n° 6. Tarification de l’énergie et du carbone dans l’Union européenne et l’OCDE
 
@@ -2243,7 +2145,6 @@ S’agissant du taux de taxation implicite des énergies non-fossiles, intégran
 [^290]: 290 311 €/tep. 291 322 €/tep. 292 Suède, Pays-Bas, Danemark, Islande, Finlande, Norvège.
 
 <!-- p. 100 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 Le taux de taxation implicite des énergies non-fossiles de la France est moindre que les taux appliqués en Allemagne (74,5 €/tep) et en Italie (88,5 €/tep), et très en-deçà du niveau de taxation de ces énergies aux Pays-Bas (422,3 €/tep).
 
@@ -2286,14 +2187,12 @@ Les comparaisons effectuées par l’OCDE293 ne font pas état d’une tarificat
 [^293]: 293 Tarification des émissions de gaz à effet de serre. Qu’est-ce qui a changé ? Qu’est-ce qui doit changer ? | READ online (oecd-ilibrary.org)
 
 <!-- p. 101 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 Graphique n° 21 :  Prix effectifs du carbone dans l’industrie, par pays
 
 Note : les prix effectifs du carbone sont des moyennes établies pour l’ensemble des émissions de CO2 d’origine fossile de chaque secteur, y compris celles échappant à tout dispositif de tarification du carbone. Les estimations concernant les subventions aux énergies fossiles pour 2021 reposent sur les données de 2020. Les prix sont arrondis au centime d’euros le plus proche. Source : OCDE, tarification des émissions de gaz à effet de serre, 2022
 
 <!-- p. 102 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 ##### Annexe n° 7. Impact de la fiscalité de l’énergie
 
@@ -2316,7 +2215,6 @@ Il est enfin à noter que la représentation graphique qui prendrait comme réf�
 [^295]: 295 OCDE, Tendances des impôts sur la consommation, 2021. 296 Cour des comptes, L’organisation des marchés de l’électricité, juillet 2022.
 
 <!-- p. 103 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 ###### Élasticités-prix de l’énergie (revue de littérature économique)
 
@@ -2339,7 +2237,6 @@ L’étude de Clerc et Marcus (2009) fait appel à deux méthodes d’estimation
 [^300]: 300 Nicolas Ruiz & Alain Trannoy. Le caractère régressif des taxes indirectes : les enseignements d’un modèle de micro-simulation. Économie et Statistique, 2008.
 
 <!-- p. 104 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 La première méthode permet d’obtenir des élasticités-prix moyennes de la demande pour le carburant significatives : -0,2 à court terme et -0,4 à long terme. Ces résultats de court terme sont cohérents avec les valeurs usuelles des estimations avec séries temporelles, généralement comprise entre -0,3 et -0,2. Toutefois, en matière d’énergie domestique, à court terme l’élasticité n’est pas significative et faible à long terme.
 
@@ -2360,7 +2257,6 @@ Ainsi, Douenne propose de mettre en place un dispositif supplémentaire pour red
 [^302]: 302 Thomas Douenns. The vertical and horizontal distributive effects of energy taxes: A case study of a french policy. The Energy Journal, 2020
 
 <!-- p. 105 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 Douenne étudie également l’impact de la taxe carbone sur la distribution horizontale des ménages, c’est-à-dire, au sein d’un groupe de ménages avec le même niveau de revenus. Ces effets redistributifs horizontaux sont tout autant - voire plus - importants que les effets sur la distribution verticale des ménages, puisqu’ils peuvent aussi affecter l’acceptabilité du mécanisme de taxation et qu’ils sont de plus grande ampleur. Le déterminant majeur expliquant les différences d’impact de la taxe entre les ménages de même niveau de revenu, est le type d’énergie consommée : les ménages consommant du gaz naturel ou du fioul pour leurs consommations résidentielles perdent plus de 70 € par unité de consommation que les autres ménages. Un autre facteur, moins important, est le fait de vivre dans une zone rurale ou des villes de petite taille. Pour les ménages dans ces situations, la taxe carbone avec le dispositif « flat recycling » revient à une perte de revenus.
 
@@ -2371,7 +2267,6 @@ Enfin, au niveau international, Labandeiraa et al. (2017)303 propose une méta-a
 [^303]: 303 Labandeira, X., Labeaga, J. M., & López-Otero, X., A meta-analysis on the price elasticity of energy demand. Energy policy, 2017
 
 <!-- p. 106 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 Source : Article de Labandeiraa et al. (2017)
 
@@ -2386,7 +2281,6 @@ Ils montrent que sept facteurs peuvent affecter l’estimation des élasticités
 L’appréciation du caractère incitatif de la taxe au regard de l’objectif de réduction des émissions de GES peut être évalué selon deux types de méthodes : une méthode dite « ex ante », qui vise à simuler les effets de la fiscalité de l’énergie en s’appuyant sur les données d’élasticité-prix des produits énergétiques ; une méthode dite « ex post », portant sur la comparaison d’observations avec des données synthétiques reconstituées, formant un contrefactuel.
 
 <!-- p. 107 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 Malgré un nombre de travaux restreint et une grande variabilité dans les méthodes et les résultats d’estimations obtenus, la littérature économique304 met en évidence les effets significatifs exercés par la tarification du carbone dans le secteur des transports et de l’industrie à l’échelle mondiale. Ainsi, deux études305 de la littérature économique, utilisant la méthode de l’analyse ex post, mettent en évidence une réduction, par an, de l’ordre de 0 % à 2 % des émissions agrégées de GES au niveau mondial, induite par la fiscalité pesant sur le carbone depuis 1990.
 
@@ -2405,7 +2299,6 @@ Toutefois, au regard du rendement des principaux impôts pesant sur les énergie
 [^310]: 310 CEDD, note de synthèse n° 30, 2017. 311 Chaire économie du climat, université Paris-Dauphine, Une évaluation quantifiée de la « taxe carbone » française, 2018.
 
 <!-- p. 108 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 ##### Annexe n° 8. Les objectifs de la politique énergétique et climatique française
 
@@ -2478,7 +2371,6 @@ Source : Cour des comptes. Note de lecture : En bleu, les accords internationaux
 [^314]: 314 Règlement 2018/842 du Parlement et du Conseil 315 Code de l'énergie - Légifrance (legifrance.gouv.fr)
 
 <!-- p. 109 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 - Objectifs de la politique énergétique et climatique dans le cadre européen énergie- climat
 
@@ -2501,7 +2393,6 @@ Les deux premiers objectifs répondent à la visée d’atténuation des effets 
 [^319]: 319 Journal officiel de l’UE, Dir. 2012/27/EU, Art. 1, 2012
 
 <!-- p. 110 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 Schéma n° 2 : Architecture du cadre climatique européen pour la période 2013-2020 et les objectifs
 
@@ -2518,7 +2409,6 @@ Source : MTE, Cadre européen énergie-climat, 2021
 Le cadre d’action de l’UE en matière de climat et d’énergie d’ici à 2030 vise à prolonger et renforcer les principaux objectifs de la politique climatique et énergétique de l’UE à l’horizon 2020 pour l’année 2030. Ce cadre d’action a été définit à l’issue des conclusions du Conseil européen du 23/24 octobre 2014320, et cible la période 2021-2030. Ainsi, les Etats membres de l’UE se sont engagés d’ici à 2030 à :
 
 <!-- p. 111 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 -réduire d’au moins 40 % les émissions de GES par rapport aux niveaux de 1990 ; - atteindre une part d’au moins 32 % d’énergie renouvelable dans leur mix énergétique ; - accroitre leur efficacité énergétique d’au moins 32,5 %.
 
@@ -2537,7 +2427,6 @@ De plus, des objectifs subsidiaires, dépendant des différents volets de la pol
 [^320]: 320 Conseil européen, Conclusions du Conseil européen du 24 octobre 2014, 2014 321 Commission européenne, Accroître les ambitions de l’Europe en matière climatique pour 2030, 2020
 
 <!-- p. 112 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 <!-- tableau id=p112-t405 pages=112-113 -->
 - **Titre** : Tableau n° 11 : Les objectifs de la France dans le PNIEC
@@ -2554,17 +2443,14 @@ De plus, des objectifs subsidiaires, dépendant des différents volets de la pol
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 <!-- p. 112 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 [^322]: 322 Journal officiel de l’UE, Règlement (EU) 2018/842 du Parlement européen et du Conseil du 30 mai 2018, 2018 323 Ibid., Annexe I 324 Journal officiel de l’UE, Directive (EU) 2018/2001 du Parlement européen et du Conseil du 11 décembre 2018, 2018
 
 [^325]: 325 MTE, Projet de PNIEC de la France, 2019
 
 <!-- p. 113 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 Source : Commission européenne, PNIEC de la France, 2019
 
@@ -2579,7 +2465,6 @@ Ci-après l’extrait de l’article 2 du règlement portant sur l’objectif de
 \2.   Les institutions compétentes de l’Union et les États membres prennent les mesures nécessaires, respectivement au niveau de l’Union et au niveau national, pour permettre la réalisation collective de l’objectif de neutralité climatique énoncé au paragraphe 1, en tenant compte de la nécessité de promouvoir tant l’équité et la solidarité entre les États membres que le rapport coût-efficacité dans la réalisation de cet objectif. »
 
 <!-- p. 114 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 - Objectifs de la politique énergétique dans le code de l’énergie
 
@@ -2606,7 +2491,6 @@ Ci-après l’extrait de l’article 2 du règlement portant sur l’objectif de
 Le plan climat a été élaboré en 2017, a pour ambition de définir les principaux axes de la politique climatique et énergétique de la France, afin de parvenir, conformément à l’Accord de Paris, à « maintenir le réchauffement de la planète en dessous de 1,5°C/2°C ». Il se divise en six thématiques déclinés en 23 axes, et se fixe pour principal objectif de d’atteindre la neutralité carbone à l’horizon 2050, en cohérence avec la feuille de route de la Commission, publiée en 2011.
 
 <!-- p. 115 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 Ce document annonce les grandes lignes de la transition écologique, mais ne rentre pas dans le détail précis des moyens d’action. Parmi ces 23 axes, seuls deux sont liés à la fiscalité de l’énergie :
 
@@ -2634,7 +2518,6 @@ Ci-après dans le tableau 2, sont listées les orientations de la SNBC, et les i
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 <!-- tableau id=p116-t086 pages=116 -->
 | Orientations | + | Points de vigilance | Indicateurs et suivi |  |
@@ -2654,7 +2537,6 @@ Ci-après dans le tableau 2, sont listées les orientations de la SNBC, et les i
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 <!-- tableau id=p117-t086 pages=117 -->
 | Orientations | Points de vigilance | Indicateurs et suivi |
@@ -2676,7 +2558,6 @@ La PPE est un document qui établit les priorités d’action du gouvernement en
 Au sein de ce document, seules quelques cibles sont indiquées pour la fiscalité de l’énergie. Or, donner un juste prix au carbone et d’avoir un mix énergétique plus équilibré vers des énergies propres semble devoir impliquer la fiscalité de l’énergie. Dans une approche sectorielle, pour les transports, il est noté, parmi les mesures complémentaires aux mesures transversales pour atteindre l’objectif de réduction de la consommation d’énergie finale, qu’il faudra :
 
 <!-- p. 118 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 -« Exonérer de TICPE toute la navigation fluviale pour favoriser la mobilité multimodale. Cette exonération était auparavant réservée au transport fluvial de marchandises. - Réduire le taux de TICFE pour les bateaux et navires qui stationnent à quai et s'approvisionnent directement en électricité. L’objectif poursuivi est de rendre plus compétitive l’utilisation de bornes électriques au regard d’autres modes de fourniture d’énergie (moteur et groupe électrogène) lorsque les navires et bateaux stationnent à quai ».
 
@@ -2685,7 +2566,6 @@ De nombreuses autres mesures sont aussi listées en vue de contribuer à baisser
 Toutefois, dans la PPE, l’accent est également mis sur les mesures pour la compétitivité des entreprises : « toute hausse future de la fiscalité portant sur les produits énergétiques s’inscrira dans une évolution de la fiscalité qui permettra de baisser le taux de prélèvements obligatoires de 1 point de PIB à horizon 2022 ».
 
 <!-- p. 119 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 ##### Annexe n° 9. Recensement des forces et faiblesse des différents outils de politique publique, selon la DG Trésor
 
@@ -2694,7 +2574,6 @@ Tableau n° 14 :  Analyse comparative des instruments de décarbonation
 Source : DG Trésor
 
 <!-- p. 120 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 ##### Annexe n° 10. Les différentes instances compétentes
 
@@ -2709,10 +2588,8 @@ Source : DG Trésor
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 <!-- p. 122 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 <!-- tableau id=p122-t071 pages=122 -->
 | INSTANCES CONSULTATIVES | INSTANCES CONSULTATIVES | INSTANCES CONSULTATIVES | INSTANCES CONSULTATIVES | INSTANCES CONSULTATIVES |
@@ -2722,7 +2599,6 @@ Source : DG Trésor
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 <!-- tableau id=p123-t071 pages=123 -->
 |  | 2020-auj. | - Administration : CGDD, DG Trésor, CAE ;<br>- HCC<br>- IGEDD (ex-CGEDD)<br>- 4 présidents des 4 formations permanentes (Energie-climat, Environnement, Logement, Transports) qui sont membres de l’IGEDD<br>- 15 membres nommés, provenant de l’administration, d’ONG, de fondations et associations, de fédérations professionnelles etc.<br>- 10 personnalités qualifiées (notamment chercheurs) | Assistée par quatre formations permanentes qui ont pour mission d’examiner les comptes et les indicateurs économiques dans ces domaines. |  | Éclairer « l’élaboration et l’évaluation des politiques publiques dans les domaines de l'environnement, de l'énergie et du climat, des transports et du logement. » Production chaque année d’un rapport d’ensemble sur l’économie de l’environnement. | MaPrimeRénov’ remplace le CITE en 2020 : ciblage plus efficace et prévient des effets d’aubaine. |
@@ -2732,7 +2608,6 @@ Source : DG Trésor
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 - Délivre chaque année un rapport sur : « le respect de la trajectoire de baisse des émissions de gaz à effet de serre, la bonne mise en œuvre des politiques et mesures pour réduire les émissions de gaz à effet de serre et développer les puits de carbone ».
 
@@ -2749,7 +2624,6 @@ Sortie du traité de la charte de l’énergie recommandée par le HCC
 Note : les instances figurant dans des lignes de couleur jaune ne sont plus actives. Source : Cour des comptes
 
 <!-- p. 125 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 ##### Annexe n° 11. Exemples étrangers de la gouvernance de la fiscalité de l’énergie
 
@@ -2771,7 +2645,6 @@ Note : les instances figurant dans des lignes de couleur jaune ne sont plus acti
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 <!-- tableau id=p126-t072 pages=126-131 -->
 | Pays | Instance liée à une réforme fiscale |  | Instance de suivi de la politique |  | Autres processus d’association de parties |
@@ -2810,12 +2683,10 @@ Note : les instances figurant dans des lignes de couleur jaune ne sont plus acti
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 Source : Cour des comptes
 
 <!-- p. 132 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 ##### Annexe n° 12. Fiscalité associée au gaz
 
@@ -2838,7 +2709,6 @@ Depuis, l’article 92 de la loi de finances initiale pour 2024 a prévu la capa
 [^328]: 328 Arrêté du 29 décembre 2023 fixant le tarif normal d'accise sur les gaz naturels en application de l'article L. 312-36 du code des impositions sur les biens et services - Légifrance (legifrance.gouv.fr)
 
 <!-- p. 134 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 ##### Annexe n° 13. Tarification des carburants de l’aviation
 
@@ -2865,7 +2735,6 @@ En France, la consommation de carburant d’aviation est exonérée d’accise p
 [^333]: 333 C’est le cas du Japon, du Brésil et du Danemark. 334 Directive 2003/96/CE. 335 Directive 2006/112/CE. 336 Art. L.312-58 du code des impositions des biens et services.
 
 <!-- p. 135 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 Par ailleurs, la TVA s’applique, au taux réduit (10 %), pour les vols intérieurs. Pour les vols internationaux notamment, la France a conclu des accords de service aériens (ASA) qui prévoient en général cette exonération.
 
@@ -2884,7 +2753,6 @@ Dans les documents budgétaires, cette absence d’impôt est comptabilisée com
 [^337]: 337 Mobilités : coûts externes et tarification du déplacement, CGDD, décembre 2020. 338 DF n° 800109.
 
 <!-- p. 136 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 Cette affirmation est incorrecte. Pour les vols intérieurs, aucune norme internationale ou européenne n’empêche l’application d’un tarif non-nul sur la livraison de kérosène. Pour les vols intra-européens, la norme de référence laisse la marge de manœuvre pour un État membre de taxer le kérosène utilisé sous réserve d’accord bilatéral. Sur le plan juridique, le Conseil des prélèvements obligatoires340 comme la Cour341 ont eu l’occasion de rappeler que le Gouvernement a consenti aux normes alléguées avant que le Parlement n’entérine la décision342, si bien qu’il ne saurait être exonéré de responsabilité dans ce choix : la norme ne « s’impose » pas à lui.
 
@@ -2905,7 +2773,6 @@ Des réflexions sont par ailleurs en cours au niveau européen pour taxer direct
 [^344]: 344 Chapitre « Rendre le transport durable pour tous ».
 
 <!-- p. 137 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 - Les impositions liées à l’aérien, visant notamment à compenser l’exonération de taxation du kérosène
 
@@ -2928,7 +2795,6 @@ En prenant en compte les différents dispositifs précisés ci-avant, censés co
 [^346]: 346 82% des quotas sont distribués gratuitement aux compagnies aériennes, et 3% conservés dans une réserve spéciale pour les « nouveaux entrants » notamment.
 
 <!-- p. 138 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 <!-- tableau id=p138-t108 pages=138 -->
 - **Titre** : Graphique n° 24 : Taxation du secteur aérien, avec et sans exonération (2021, Md€)
@@ -2947,7 +2813,6 @@ En prenant en compte les différents dispositifs précisés ci-avant, censés co
 [^347]: 347 Estimation DLF. 348 Il s’agit d’une estimation minimale, et qui ne prend pas en compte les changements de comportement : le taux de TVA à 10 % est actuellement appliqué sur environ 20 % des transits aériens. Le calcul le fait passer à 20 % et l’applique sur l’ensemble des transferts aériens. 349 D’après Greenpeace, étude citée, 2023. 350 En partant du principe que seuls 15 % des quotas sont mis aux enchères, et que la valeur afférente est de 220 M€, on aboutit à presque 1,5 Md€ si l’ensemble des quotas sont mis aux enchères.
 
 <!-- p. 139 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 ##### Annexe n° 14. Méthode d’estimation des dépenses fiscales déclassées :
 
@@ -2968,7 +2833,6 @@ Le coût de la dépense fiscale « maritime » (n° 800101) a été estimé en u
 La consommation annuelle de produits raffinés dans le transport maritime étant donnée dans le bilan énergétique en kilotonnes, des conversions ont été nécessaires pour obtenir son litrage : le facteur de conversion appliqué au fioul lourd est celui égal à sa densité, c’est-à-dire 0,985 kg/m3. Par ailleurs, pour faciliter le travail de parangonnage, le droit d’accise appliqué au fioul lourd est celui minimum applicable aux carburants, indiqué dans la directive européenne 2003/96/CE sur la taxation de l’énergie, et correspondant au carburant d’essence au plomb, qui représente 421 €/m3.
 
 <!-- p. 140 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 L’administration n’a pas indiqué quels étaient les sous-jacents de son estimation réalisée et présentée dans le tome II de « Voies et moyens » jusqu’en 2017. Pour retracer l’estimation à partir de 2018, principe a été posé qu’environ 80 % de la consommation de carburants pour le « maritime » était soumis au fioul lourd, et le reste au tarif « gazole ». Pour estimer le réel coût de la dépense fiscale, il a été appliqué le tarif normal de l’essence sur l’année considérée. Le différentiel constaté est en moyenne d’1 Md€ entre 2012 et 2021.
 
@@ -3000,7 +2864,6 @@ En appliquant cette méthode, mais en utilisant le tarif normal de l’essence e
 [^353]: 353 D’après l’AIE, 1 tep équivaut à 11,63 MWh.
 
 <!-- p. 141 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 Tableau n° 18 : Comparaison du coût de la dépense fiscale résultant de la non-taxation du kérosène,
 
@@ -3021,7 +2884,6 @@ Tableau n° 18 : Comparaison du coût de la dépense fiscale résultant de la no
 [^354]: 354 Et en moyenne de 1,6 Md€ sur la période considérée. 355 À partir de 2018, les chiffres indiqués proviennent non plus des annexes au PLF, mais des notes d’analyse de l’exécution budgétaire du budget annexe « contrôle et exploitation aériens » réalisées chaque année par la Cour. Les données sont alors celles transmises directement par la DGAC.
 
 <!-- p. 142 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 ##### Annexe n° 15. Différentiel de taxation entre le gazole et l’essence
 
@@ -3050,7 +2912,6 @@ Au regard de la définition de la norme par rapport à laquelle pourrait être d
 [^356]: 356 IGF, « Les prix, les marges et la consommation des carburants », novembre 2012. 357 IFPEN, « Etude Emissions Euro 6d-TEMP pour le MTE », Rapport de synthèse, 2020. 358 I4CE, « Dépenses fiscales défavorables au climat », 2022. 359 Cour des comptes, L’efficience des dépenses fiscales défavorables à l’environnement, 2016.
 
 <!-- p. 143 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 <!-- tableau id=p143-t185 pages=143 -->
 - **Titre** : Tableau n° 19 : Coût pour les finances publiques du différentiel gazole-essence (2012-2022)
@@ -3077,7 +2938,6 @@ Si l’on retient que le diesel émet 6 % de moins de GES que l’essence (dans 
 [^360]: 360 Les entreprises, elles, peuvent déduire la TVA ; leur consommation ne doit donc pas être prise en compte.
 
 <!-- p. 144 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 ##### Annexe n° 16. Dépenses fiscales liées à l’énergie et « budget vert »
 
@@ -3128,7 +2988,6 @@ Par ailleurs, en étendant le périmètre des dépenses fiscales à celles décl
 [^361]: 361 Les dépenses fiscales non-cotées représentent 10 % du nombre total dépenses fiscales classées, et 17 % de leur coût total. Elles sont au nombre de 4 en 2022, et concernent toutes le programme budgétaire 134 « Développement des entreprises et régulations ». Ainsi, selon le « budget vert » leur non-cotation tient du fait que « l’état actuel des connaissances scientifiques ne permet pas d’évaluer de manière consensuelle l’impact environnemental », en particulier pour les dépenses fiscales portant sur la consommation d’électricité dans les centres de stockage de données numériques et sur les sites électro-intensifs.
 
 <!-- p. 145 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 Graphique n° 26 : Nombre et coût des dépenses fiscales liées à l’énergie, classées ou non, en fonction
 
@@ -3167,7 +3026,6 @@ Défavorable Favorable Mixte NC Neutre
 Source : Cour des comptes, d’après le « budget vert » 2023.
 
 <!-- p. 146 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 ###### Annexe n° 17. Fiscalité des produits incorporant les biocarburants
 
@@ -3186,7 +3044,6 @@ S’agissant des essences, le SP95 est le carburant contenant le moins d’étha
 Il en résulte que par rapport au carburant SP95, le SP95E10 bénéficie d’une aide de 0,67 € par litre de biocarburant incorporé en remplacement d’un litre d’essence, de même que le carburant ED95. Le E85 bénéficie d’une aide de 0,83 € par litre d’éthanol substitué à un litre d’essence, sous la forme d’une diminution de taxe de 82,7 % (11,83 € au lieu de 68,29 €/hl).
 
 <!-- p. 147 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 Au surplus, pour un consommateur particulier, la baisse de prix du carburant permise par la diminution de taxe accordée au distributeur sous la forme de réduction de TICPE est mécaniquement augmentée de 20 % du fait de la réduction de l’assiette de la TVA qui en résulte, ce qui représente pour un consommateur final une aide totale de 0,80 € par litre de biocarburant pour le SP95 E10 et de 0,996 € pour le E85.
 
@@ -3205,12 +3062,10 @@ L’administration n’a pas non plus été en mesure de fournir des éléments 
 Dans un référé du 4 décembre 2009, la Cour avait déjà appelé l’attention sur le niveau de défiscalisation empirique dont bénéficiaient les biocarburants, faute d’une expertise de l’État sur les coûts de production. Un rapport de l’inspection générale des finances et du conseil général de l’agriculture en juillet 2008 avait d’ailleurs conclu à une large surcompensation pour l’éthanol. Ces observations sont confirmées : une application plus rigoureuse de la règlementation européenne sur les accises nécessiterait de réexaminer les réductions de TICPE prévues par la loi pour les carburants SP95 E10, E85, ED 95 et gazole B100, en tenant plus précisément compte des surcoûts liés à l’incorporation de biocarburants.
 
 <!-- p. 148 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 ###### Recommandation n° 3. (DGFIP, DGEC, 2022) : Proposer de fonder les réductions de tarif de TICPE accordées pour la mise à la consommation de carburants SP95 E10, E85, ED 95 et gazole B100 sur des données fiables et objectives de surcoûts. »
 
 <!-- p. 149 -->
-<!-- entete-page: LA PLACE DE LA FISCALITÉ DE L’ENERGIE DANS LA POLITIQUE ÉNERGÉTIQUE ET CLIMATIQUE FRANCAISE -->
 
 ##### Annexe n° 18. Évolution prévisionnelle du rendement de la fiscalité énergétique, selon la direction générale du trésor
 

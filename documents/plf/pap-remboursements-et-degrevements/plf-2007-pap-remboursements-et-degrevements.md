@@ -65,12 +65,10 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2007 RÉCAPITULATION DES CRÉDITS REMBOURSEMENTS ET DÉGRÈVEMENTS 7 -->
 
 ## RÉCAPITULATION DES CRÉDITS DE LA MISSION
 
 <!-- p. 8 -->
-<!-- entete-page: 8 REMBOURSEMENTS ET DÉGRÈVEMENTS RÉCAPITULATION DES CRÉDITS PLF 2007 -->
 
 ## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME
 
@@ -85,7 +83,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2007 RÉCAPITULATION DES CRÉDITS REMBOURSEMENTS ET DÉGRÈVEMENTS 9 -->
 
 ## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -108,7 +105,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 REMBOURSEMENTS ET DÉGRÈVEMENTS RÉCAPITULATION DES CRÉDITS PLF 2007 -->
 
 ## PRÉSENTATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -125,7 +121,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2007 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 13 -->
 
 ## PROGRAMME 200
 
@@ -142,7 +137,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -161,7 +155,6 @@ La stratégie du  programme est de permettre aux usagers de bénéficier de leur
 - INDICATEUR 1.2 : Taux de réclamations contentieuses en matière d’IR traitées dans le délai d’un mois.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2007 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) CRÉDITS DU PROGRAMME Programme n° 200 15 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -208,10 +201,8 @@ La stratégie du  programme est de permettre aux usagers de bénéficier de leur
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2007 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) CRÉDITS DU PROGRAMME Programme n° 200 17 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -272,10 +263,8 @@ La stratégie du  programme est de permettre aux usagers de bénéficier de leur
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2007 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) CRÉDITS DU PROGRAMME Programme n° 200 19 -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 <!-- tableau id=p020-t237 pages=20 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -289,7 +278,6 @@ La stratégie du  programme est de permettre aux usagers de bénéficier de leur
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2007 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 200 21 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -319,7 +307,6 @@ Action n°04 (66,19%)
 Action n°05 (10,11%)
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -338,7 +325,6 @@ Le programme a pour finalité générale d’identifier spécifiquement les dép
 - les versements opérés en application de conventions fiscales particulières. Les intérêts moratoires versés à titre accessoire de ces opérations figurent également dans ce programme. Les dépenses énumérées ci-dessus peuvent dans un certain nombre de cas être des dépenses d’ordre (c’est-à-dire sans opération de décaissement réelle) ayant pour contrepartie des recettes pour ordre (remises, annulations, admissions en non valeur, dégrèvements n’ayant pas donné lieu à paiement préalable). Ce programme est constitué en cinq actions retraçant respectivement les grandes catégories, par nature d’impôts et de produits, pour lesquelles les remboursements et dégrèvements interviennent. Le premier objectif de ce programme consiste à permettre progressivement l’identification précise et complète des dégrèvements ou remboursements concernés (avec en particulier la distinction entre les dégrèvements associés à des mesures législatives particulières et ceux liés à des opérations de dépenses pour ordre), grâce à la mise en œuvre des systèmes d’information futurs (programme COPERNIC et CHORUS). Au-delà de cet objectif premier, les administrations concernées se donnent, dans le cadre de ce programme, des objectifs cohérents avec ceux figurant dans leur programme de rattachement principal, et tout particulièrement la recherche d’une plus grande efficience. Cette démarche, déjà largement engagée, notamment avec la mise en œuvre des premiers contrats de performance dès 2000, se poursuivra durant les prochaines années. Elle est axée sur la recherche de simplifications, la réorganisation des processus mais aussi sur le recours aux nouvelles technologies, vecteur privilégié d’une meilleure qualité de service au meilleur coût. Cette démarche générale se traduit ici par le choix d’objectifs visant à assurer que les demandes de remboursements sont instruites et les paiements effectués dans les meilleures conditions de délais.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2007 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 200 23 -->
 
 ## RÉCAPITULATION DES ACTIONS
 
@@ -353,7 +339,6 @@ ACTION n° 04 : Taxe sur la valeur ajoutée
 ACTION n° 05 : Autres produits directs indirects et divers
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -380,7 +365,6 @@ L’action « Impôt sur le revenu » (IR) retrace :
 Cette action retrace les restitutions au titre de l’impôt sur les sociétés (IS) et impôts assimilés (contribution annuelle représentative du droit de bail, contributions additionnelles à l’IS). Les dépenses retracées correspondent aux seuls remboursements effectués au titre de ces impôts, qu’ils correspondent à la régularisation d’excédents de versement ou à l’imputation, au-delà de l’impôt dû, de divers crédits d’impôts (crédit impôt recherche, crédit pour investissement en Corse, crédit impôt formation… cf. articles 220 sexies, 220 septies et 244 quater B à 244 quater K du CGI) ou de créances nées du report en arrière de déficits (article 220 quinquies du CGI).
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2007 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 200 25 -->
 
 En outre, en l’état actuel des pratiques et des systèmes d’information, il est fait masse de l’ensemble des motifs de remboursement au titre de l’IS, ce qui donne lieu à des versements globaux. Ainsi par exemple, le mécanisme du crédit d’impôt recherche (CIR) conduit les sociétés à imputer, après autorisation des services de la DGI, leurs créances de CIR en réduction du paiement de leurs acomptes ou du solde de l’impôt sur les sociétés. Ce mécanisme ne conduit à un remboursement que dans le cas où l’imputation n’a pu être effectuée pendant une période qui dépend du type de crédit (3 ans dans le cas du crédit impôt recherche). ACTION n° 04 Taxe sur la valeur ajoutée
 
@@ -409,7 +393,6 @@ Cette action retrace diverses opérations de dépenses budgétaires dont la natu
 - les décharges de responsabilité et remises gracieuses accordées par le ministre chargé des finances aux comptables publics et assimilés du fait des opérations comptables pour lesquelles leur responsabilité a été engagée par le ministre compétent ou par les juridictions financières.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -438,7 +421,6 @@ L’objectif est d’améliorer le service à l’usager en réduisant le délai
 Précisions méthodologiques : Exprimé en taux, cet indicateur mesure le pourcentage de réclamations contentieuses traitées dans le délai d’un mois. Il comprend au numérateur le nombre de réclamations contentieuses traitées dans le délai d’un mois et au dénominateur le nombre de réclamations traitées sur l’année : le volume de demandes concerné atteignait 1 120 000 en 2003 ; il était en régression de 70 000 en 2004.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2007 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 27 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -483,10 +465,8 @@ Précisions méthodologiques : Exprimé en taux, cet indicateur mesure le pource
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2007 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 29 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -512,7 +492,6 @@ Précisions méthodologiques : Exprimé en taux, cet indicateur mesure le pource
 Les crédits du programme sont classés en dépenses d’intervention. La prime pour l’emploi (PPE) correspond à des transferts aux ménages. Après avoir augmenté depuis 2004, le nombre de foyers bénéficiaires de la PPE devrait se stabiliser aux alentours de 9 millions de foyers. La prime est versée dans près de 70% des cas à des personnes travaillant à temps plein. Le montant moyen de la prime est en augmentation depuis la création de la PPE. Elle atteint un niveau proche de 360 € en 2006. Le montant global de la prime pour l’emploi atteindrait 3,2 Md€ en 2006 puis 4,2 Md€ en 2007 en cohérence avec la réforme annoncée par le gouvernement et mise en œuvre dans le présent projet de loi de finances. Pour une partie, ce crédit d’impôt vient en déduction de l’impôt à payer par les redevables. Seule la part donnant lieu, dès l’envoi de l’avis d’imposition, à un remboursement (environ 78% chaque année) est comptabilisée budgétairement dans cette action. Elle devrait s’élever au final à environ 3,3 Md€ en 2007.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 9 600 000
 
@@ -592,7 +571,6 @@ Nombre de foyers bénéficiaires Montant moyen de l'aide
 Les crédits du programme sont classés en dépenses d’intervention. Les remboursements et dégrèvements en matière d’impôt sur le revenu correspondent à des transferts aux ménages. Les restitutions de crédits d’impôt effectuées au moment de l’envoi des avis d’imposition concernent principalement le crédit d’impôt en faveur du développement durable, le crédit d’impôt égal à 50% du dividende et le crédit d’impôt pour frais de garde des enfants. Les dépenses englobent par ailleurs les versements (119 M€) effectués en application de conventions fiscales bilatérales.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2007 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 31 -->
 
 Le reste des dépenses de cette action est consécutif aux opérations de dégrèvements effectuées pour rectifier l’imposition initiale. Après une stabilité des remboursements et dégrèvements en matière d’impôt sur le revenu entre 2002 et 2004, ceux-ci ont diminué en 2005 et se sont établis à environ 1,9 milliards d’euros. Ils atteindraient 2 000 M€ en 2006 et 2 200 M€ en 2007. ACTION n° 03 : Impôt sur les sociétés
 
@@ -616,7 +594,6 @@ Le reste des dépenses de cette action est consécutif aux opérations de dégr�
 Les crédits du programme sont classés en dépenses d’intervention. Les remboursements et restitutions au titre de l’impôt sur les sociétés correspondent à des transferts aux entreprises. Compte tenu des possibilités d’imputation des divers crédits d’impôts, la part des opérations de cette action qui a trait aux restitutions de crédits d’impôts est minoritaire (environ 5% du total). Pour l’essentiel, cette action enregistre donc les restitutions d’acomptes qui sont effectuées dès la liquidation de l’impôt lorsque l’impôt dû dépasse le montant des acomptes versés auparavant. Ces restitutions ont lieu quand bien même les entreprises ont la possibilité de cesser de verser des acomptes lorsqu’elles estiment que les sommes déjà acquittées dépassent l’impôt final calculé sur la base de leurs résultats. Du fait du mécanisme d’acomptes et de soldes, ces restitutions augmentent fortement en cas de ralentissement de la progression des bénéfices taxés ou en cas de progression des bénéfices fiscaux non uniforme, certaines sociétés versent un solde important en avril alors que d’autres demandent un remboursement. De 2001 à 2003, les restitutions en matière d’IS ont été majorées du fait de la comptabilisation de dépenses pour ordre liées au transfert d’acomptes versés par les entreprises nouvellement gérées par la direction des grandes entreprises (DGE). Par ailleurs le montant total des restitutions peut être affecté par des opérations ponctuelles de très forte amplitude. Ainsi en 2005, deux versements ont représenté 1,6 Md€. De même en 2006, quatre opérations exceptionnelles ont généré une dépense d’un montant total de 1,1 Md€ dont 0,3 Md€ au titre de report en arrière de déficit. Corrigées de ces deux éléments, les restitutions d’IS devraient se situer en 2007 légèrement au-dessus du niveau observé en 2003, année sensiblement comparable en termes d’évolution de la progression des bénéfices taxés. Elles s’établiraient à 9,3 Mds€.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 10.000
 
@@ -668,7 +645,6 @@ Restitutions hors transfert d'acomptes Transferts d'acomptes Opérations excepti
 Les crédits du programme sont classés en dépenses d’intervention. Les remboursements de taxe sur la valeur ajoutée correspondent à des transferts aux entreprises. L’évolution des montants de remboursements de crédits de TVA est affectée sur les dernières années par plusieurs facteurs. Elle a été majorée en particulier en 2004 en raison de la réaffectation au budget de l’État de la fraction de TVA anciennement attribuée au budget annexe des prestations agricoles (Bapsa). Elle s’inscrit par ailleurs depuis 2000 dans un contexte de raccourcissement des délais de remboursement cohérent avec les objectifs du programme. Ce facteur conduit d’une part à une accélération ponctuelle des remboursements effectués pendant ces années. Il a incité d’autre part davantage d’entreprises à demander des remboursements de crédits de TVA plutôt que d’imputer les sommes correspondantes sur leurs déclarations de paiement ultérieures. En 2007, l’impact des facteurs précédents devenant neutre, les remboursements de crédits de TVA retrouveraient une dynamique plus directement explicable par leurs déterminants habituels : investissement et exportations. Ces deux types d’opérations sont en effet à l’origine des principales demandes de remboursements des entreprises. Les remboursements de TVA atteindraient 41 300 M€, montant incluant par ailleurs les versements en application de la convention fiscale avec Monaco (138 M€).
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2007 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 33 -->
 
 1 000 000
 
@@ -737,7 +713,6 @@ Nombre de demandes (stats recalées) Montant moyen
 Les crédits du programme sont classés en dépenses d’intervention. Les dépenses de l’action correspondent pour 4 362 M€ à des transferts aux entreprises et pour 1 947 M€ à des transferts aux ménages. Cette action enregistre principalement des dégrèvements prononcés sur les impôts directs (1 714 M€ prévus pour 2007), des restitutions opérées dans le cadre de la taxation des revenus des capitaux mobiliers, que ce soit pour les résidents ou les non-résidents (ce poste en forte diminution du fait de la suppression de l’avoir fiscal devrait s’élever à 50 M€ en 2007), les dégrèvements spécifiques à la redevance, suite à son nouveau mode de prélèvement (pour 509 M€ en 2007), ainsi que les restitutions d’excédent de versement de contribution sociale sur les bénéfices (150 M€ en 2007). Les dégrèvements relatifs au plafonnement des impôts directs (bouclier fiscal, article 1er du code général des impôts) seront comptabilisés au sein de la sous-action 26 « Autres impôts directs » à hauteur de 400 M€.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 Elle enregistre, par ailleurs, les remboursements et dégrèvements ordonnancés par le réseau des Douanes, qui à titre principal correspondent à des remboursements de taxe intérieure sur les produits pétroliers, ainsi que divers dégrèvements et restitutions (droits d’enregistrement, remboursements du produit des amendes perçues en application de la loi sur les violences routières, taxe sur les logements vacants…) pour un montant global de 1 350 M€. Cette action enregistre en outre des écritures liées aux admissions en non-valeur, remises et décharges pour un montant total atteignant 2 250 M€. Ces opérations sont des dépenses pour ordre ayant comme contrepartie directe des recettes pour ordre. ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
 
@@ -748,7 +723,6 @@ Elle enregistre, par ailleurs, les remboursements et dégrèvements ordonnancés
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2007 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 37 -->
 
 ## PROGRAMME 201
 
@@ -765,7 +739,6 @@ Elle enregistre, par ailleurs, les remboursements et dégrèvements ordonnancés
 <!-- /sommaire -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -782,7 +755,6 @@ La stratégie du programme est de permettre aux usagers de bénéficier de leurs
 - INDICATEUR 1.1 : Taux de réclamations contentieuses relatives à la taxe d’habitation traitées dans le délai d’un mois.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2007 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) CRÉDITS DU PROGRAMME Programme n° 201 39 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -801,7 +773,6 @@ La stratégie du programme est de permettre aux usagers de bénéficier de leurs
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -818,7 +789,6 @@ La stratégie du programme est de permettre aux usagers de bénéficier de leurs
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2007 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) CRÉDITS DU PROGRAMME Programme n° 201 41 -->
 
 <!-- tableau id=p041-t237 pages=41 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -832,7 +802,6 @@ La stratégie du programme est de permettre aux usagers de bénéficier de leurs
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -859,7 +828,6 @@ Action n°03 (21,44%)
 Action n°04 (4,83%)
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2007 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 201 43 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -872,7 +840,6 @@ Le programme vise à retracer les dépenses résultant de l’application des r�
 - les admissions en non-valeur résultant de la constatation du caractère irrécouvrable des créances fiscales lié à la disparition du débiteur ou à l’absence de biens saisissables. Le programme est constitué en quatre actions. Les trois premières actions retracent les dégrèvements, remboursements et autres dépenses venant s’imputer respectivement : sur la taxe professionnelle (action 1) ; sur les taxes foncières (action 2) ; sur la taxe d’habitation (action 3). La quatrième action retrace les dépenses liées aux admissions en non-valeur (ANV) prononcées sur l’ensemble de ces trois taxes, le mode actuel de comptabilisation ne permettant en effet pas de distinguer les ANV par impôt, tout en permettant en revanche d’établir une distinction comptable entre les ANV sur impôts d’Etat (identifiées au sein de l’action 5 du programme « remboursements et dégrèvements d’impôts d’Etat ») et les ANV sur impôts locaux. Le premier objectif de ce programme consiste à permettre progressivement l’identification précise et complète des dégrèvements concernés (avec en particulier la séparation des dégrèvements associés aux différentes mesures législatives particulières ou des opérations de dépenses pour ordre), grâce à la mise en œuvre des systèmes d’information futurs (programme COPERNIC et CHORUS). Au-delà de cet objectif premier, les administrations concernées se donnent, dans le cadre de ce programme, des objectifs cohérents avec ceux figurant dans leur programme de rattachement principal, et tout particulièrement la recherche d’une plus grande efficience. Cette démarche, déjà largement engagée, notamment avec la mise en œuvre des premiers contrats de performance dès 2000, se poursuivra durant les prochaines années. Elle est axée sur la recherche de simplifications, la réorganisation des processus mais aussi sur le recours aux nouvelles technologies, vecteur privilégié d’une meilleure qualité de service au meilleur coût. Cette démarche générale se traduit ici par le choix d’objectifs visant à assurer que les demandes de remboursements sont instruites et les paiements effectués dans les meilleures conditions de délais.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## RÉCAPITULATION DES ACTIONS
 
@@ -885,7 +852,6 @@ ACTION n° 03 : Taxe d’habitation
 ACTION n° 04 : Admission en non valeur d’impôts locaux
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2007 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 201 45 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -910,7 +876,6 @@ L’action retrace les dégrèvements et crédits d’impôts effectués sur la 
 - le dégrèvement pour investissements nouveaux (article 1647 C quinquies du CGI – dégrèvement calculé sur rôle),
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 Les entreprises qui disposent pour les besoins de leur activité professionnelle d’immobilisations éligibles à l’amortissement dégressif au moment de leur création ou de leur première acquisition, lorsque celle-ci est intervenue entre le 1er janvier 2004 et le 31 décembre 2005, sont dégrevées de la part de taxe professionnelle correspondant à la valeur locative des biens concernés.
 
@@ -937,7 +902,6 @@ janvier 2001 qui ont souscrit un CTE (Contrat Territorial d’Exploitation) en b
 - Dégrèvements de taxe foncière sur les propriétés non-bâties pour pertes de récoltes liées aux situations exceptionnelles affectant le foncier (gel, inondations, tempêtes, sécheresses, pollutions - CGI articles 1397 et 1398). Le dégrèvement sur les impôts fonciers en raison des pertes de récolte liées à la sécheresse est appliqué de manière systématique sur toutes les parcelles agricoles du département et il est appliqué sur la totalité de l’impôt foncier. Ce dégrèvement peut être obtenu en cas de pertes de bétail résultant d’une épizootie ou de pertes de récoltes sur pied par suite de grêle, gelée, inondation, incendie ou autres événements extraordinaires (sécheresse, maladie...). Le dégrèvement peut être accordé pour les années suivantes au cours desquelles les effets du sinistre continuent de se faire sentir. Le dégrèvement est accordé au propriétaire, débiteur légal de l’impôt. Ce dernier devra en faire bénéficier le fermier par ristourne ou réduction du fermage. Figurent également dans cette action les dégrèvements en matière de taxe foncière destinés à rectifier une erreur ou suite à une procédure contentieuse non directement liée à un des dispositifs énumérés ci-dessus.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2007 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 201 47 -->
 
 ## ACTION n° 03 Taxe d’habitation
 
@@ -964,12 +928,10 @@ L’action retrace les dépenses consécutives aux constats d’irrecouvrabilit�
 - l’absence de gage du Trésor réalisable Le patrimoine constitue le gage que le Trésor public peut réaliser de manière forcée lorsque le redevable ne paie pas l’impôt. Ce patrimoine du redevable peut être constitué de biens immobiliers ou mobiliers et d’avoirs (comptes courants bancaires, valeurs mobilières). L’action de recouvrement forcé comporte donc une procédure d’identification des éléments patrimoniaux que le comptable saisit et fait vendre. Toutefois, le comptable peut être conduit à constater l’absence de biens réalisables (biens insaisissables par le fait de la loi, biens dont le produit de la vente ne couvrira pas, ou faiblement, le montant de l’impôt). Dans les deux cas, les comptables du Trésor enregistrent une opération dite « d’ordre » par laquelle ils constatent un apurement sans recouvrement de la créance fiscale et, en contrepartie, une dépense réelle du budget général venant compenser la recette fiscale préalablement comptabilisée.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 Cette action concerne les trois taxes locales (TP, TH, et TF), le mode actuel de comptabilisation ne permettant pas d’établir une distinction comptable, par impôt, au titre des admissions en non valeur prononcées sur les impôts locaux.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2007 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 201 49 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -988,7 +950,6 @@ L’objectif est d’améliorer le service à l’usager en réduisant le délai
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -1005,7 +966,6 @@ L’objectif est d’améliorer le service à l’usager en réduisant le délai
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2007 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 201 51 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -1038,7 +998,6 @@ Les crédits du programme sont classés en dépenses d’intervention. Les dégr
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1073,7 +1032,6 @@ Les crédits du programme sont classés en dépenses d’intervention. Les dégr
 Les crédits du programme sont classés en dépenses d’intervention. Les dégrèvements au titre de la taxe d’habitation correspondent à des transferts aux ménages. Ils intègrent d’une part les dégrèvements totaux qui sont effectués d’office pour les allocataires du RMI (345 M€ en 2007). Ils englobent d’autre part de manière prépondérante les dégrèvements liés au plafonnement de la taxe d’habitation par rapport au revenu. Ce mécanisme a été réformé en 2000. Il concerne plus de 8 millions de foyers fiscaux. Le dégrèvement moyen est en augmentation sur les années récentes et est proche de 250 euros. Au total, le coût du plafonnement devrait atteindre 2,32 Mds€ en 2007. Le reste des dégrèvements (355 M€) correspond à des rectifications d’impositions effectuées postérieurement à l’émission initiale.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2007 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 201 53 -->
 
 <!-- tableau id=p053-t151 pages=53 -->
 - **Titre** : ACTION n° 04 : Admission en non valeur d’impôts locaux
@@ -1116,7 +1074,6 @@ Montants en M euros
 Années
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p054-t147 pages=54 -->
 - **Titre** : ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2014
 
@@ -90,7 +89,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Aide publique au développement
 
@@ -106,7 +104,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Aide publique au développement Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2014 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -133,7 +130,6 @@ Le CICID est l’instance de coordination interministérielle de notre politique
 La secrétaire d’État au développement et à la francophonie coordonne, sous l’autorité du ministre des affaires étrangères et du développement international, l’action des acteurs relevant de son autorité en ce qui concerne la mise en œuvre des orientations, veille à la bonne réalisation des prévisions et informe régulièrement le Parlement et la société civile de la réalisation des objectifs.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2014 BILAN DE LA PROGRAMMATION PLURIANNUELLE Aide publique au développement Mission 9 -->
 
 La cohérence d’ensemble de la mission « Aide publique au développement », dans le cadre de la mise en œuvre de ces objectifs et des stratégies sectorielles et géographiques adoptées par le CICID, est en outre assurée par la participation des ministères concernés à plusieurs instances de coordination, dont les trois principales sont :
 
@@ -158,7 +154,6 @@ Concernant les AE, l’écart à la LFI a concerné les trois actions du program
 En 2014, l’exécution des crédits (hors titre 2) s’est élevée à 1 521 M€. Elle a été marquée par le versement de la contribution au Fonds européen de développement (640 M€), de celles aux organismes multilatéraux (317 M€ dont 214 M€ pour la part budgétaire du Fonds mondial de lutte contre le sida – complétée par des financements innovants – et 109 M€ pour les autres : Nations unies, Francophonie, etc.) et la mise en œuvre de la coopération bilatérale notamment à travers l’aide-projet (287 M€ en CP), les C2D (86 M€ versés à l’AFD), l’aide d’urgence et de sortie de crise (35 M€), l’aide alimentaire (34 M€), l’expertise, la coopération en matière de gouvernance démocratique et le volontariat.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Aide publique au développement Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2014 -->
 
 De plus, l’année 2014 a été marquée par deux crises majeures qui ont donné lieu à des réaffectations de crédits :
 
@@ -189,7 +184,6 @@ Cette grille est renseignée annuellement et a été publiée pour la 1 re fois 
 ### La loi sur le développement de juillet 2014 a prévu un « observatoire de la politique de développement et de solidarité internationale » qui devra assurer une évaluation neutre des politiques et programmes de développement menés par la
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2014 BILAN DE LA PROGRAMMATION PLURIANNUELLE Aide publique au développement Mission 11 -->
 
 France, tout en rationalisant les moyens consacrés à l’évaluation. L’observatoire – en cours de constitution – sera composé de 11 membres désignés pour un mandat de 3 ans renouvelable, au sein de chaque collège du CNDSI. La présidence en sera alternativement assurée par un député et un sénateur. Son secrétariat sera tenu conjointement par les services de l’évaluation  de la direction générale de la mondialisation, de la direction générale du trésor  et de l’AFD et aura notamment pour rôle de présenter pour avis à ses membres une programmation  annuelle d’évaluations ainsi que l’état des évaluations en cours.
 
@@ -226,7 +220,6 @@ Expertise France se positionne ainsi aux côtés de l’AFD, d’Atout France, d
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Aide publique au développement Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2014 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -260,7 +253,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2014 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Aide publique au développement Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -290,7 +282,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Aide publique au développement Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2014 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -332,7 +323,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 110 -->
 
 # Aide économique et financière au développement
 
@@ -351,7 +341,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Aide économique et financière au développement Programme n° 110 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -374,7 +363,6 @@ En complément de ces contributions destinées à financer l’activité des ins
 - d’autre part, dans un cadre bilatéral, en compensant à l’AFD les annulations de dettes décidées en Club de Paris ou au titre des accords de Dakar I et II.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2014 Aide économique et financière au développement RAPPORT ANNUEL DE PERFORMANCES Programme n° 110 17 -->
 
 Le programme reflète également les priorités sectorielles de la politique d’aide au développement, en intervenant dans les secteurs mis en avant lors du Comité interministériel à la coopération internationale et au développement (CICID) de juillet 2013 et par la loi d’orientation et de programmation du 7 juillet 2014 relative à la politique de développement et de solidarité internationale, notamment en matière d’environnement et de développement durable :
 
@@ -399,7 +387,6 @@ Enfin, le programme contribue aux actions de la France en faveur de la sécurit�
 ### INDICATEUR 2.2 Capacité de l'AFD, de la Banque mondiale et du FASEP à mener avec succès des projets compatibles avec la réalisation de leurs objectifs de développement
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Aide économique et financière au développement Programme n° 110 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -447,7 +434,6 @@ Les engagements (dons et prêts) sont pondérés par la contribution française 
 Les données de base proviennent des rapports d’activité des banques multilatérales de développement (Banque mondiale, Banque interaméricaine de développement, Banque africaine de développement, Banque asiatique de développement) et de leurs départements finances. Les données de fonds plus spécialisés (Fonds pour l’environnement mondial, Fonds multilatéral du protocole de Montréal relatif aux substances qui appauvrissent la couche d’ozone, Fonds international de développement agricole) sont également prises en compte dans l’indicateur 1.2. Toutefois, certains projets transnationaux (en particulier du Fonds multilatéral du protocole de Montréal et du Fonds africain de développement) ne sont pas pris en compte faute de précisions suffisantes sur leur ventilation sectorielle. La ventilation par secteur des financements de chacune des institutions prises en compte dans le périmètre de cet indicateur est fournie ci-dessous. Cette information de contexte permet de mieux suivre l’évolution géographique des projets et d’éviter que l’analyse de l’indicateur global soit réduite à la Banque mondiale, dont le poids financier est prépondérant.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Aide économique et financière au développement Programme n° 110 19 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -493,7 +479,6 @@ Pour 2014, la part des ressources subventionnées consacrées à l’Afrique sub
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Aide économique et financière au développement Programme n° 110 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Commentaires techniques
 
@@ -532,7 +517,6 @@ Outre le fait que l’indicateur porte sur un faible effectif et se montre donc 
 Le résultat 2014 en deçà de la cible fixée s’explique par la forte concurrence à laquelle sont confrontées les entre - prises françaises, qui ont participé aux appels d’offres faisant suite aux études FASEP en 2014 mais n’ont pas été sé-lectionnées dans la même proportion que les années antérieures. Ce résultat conduit à renforcer davantage l’exigence de préparation et d’association des entreprises pouvant mettre en œuvre les projets à l’issue d’une étude FASEP.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Aide économique et financière au développement Programme n° 110 21 -->
 
 ### Agence française de développement (AFD)
 
@@ -543,7 +527,6 @@ La diminution de l’effet de levier par rapport à 2013 est principalement due 
 En 2014, 90 % des projets notés ont été jugés satisfaisants ou très satisfaisants dans la réalisation de leurs objectifs de développement. Sur 273 projets achevés entre le 1er octobre 2010 et le 30 septembre 2013 et soumis à la prépara-tion d’un rapport d’achèvement, 109 projets ont fait l’objet d’une notation et 98 ont été notés au moins satisfaisants. L’AFD a mis en place, fin 2014, un plan d’action pour augmenter le taux de notation des projets achevés qui aujour - d’hui atteint environ 50 %, en incluant les projets pour lesquels les rapports d’achèvement sont en cours de validation.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Aide économique et financière au développement Programme n° 110 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -586,7 +569,6 @@ En 2014, 90 % des projets notés ont été jugés satisfaisants ou très satisfa
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Aide économique et financière au développement Programme n° 110 23 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -621,7 +603,6 @@ En 2014, 90 % des projets notés ont été jugés satisfaisants ou très satisfa
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Aide économique et financière au développement Programme n° 110 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p024-t237 pages=24 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -643,7 +624,6 @@ En 2014, 90 % des projets notés ont été jugés satisfaisants ou très satisfa
 (*) y.c. FDC et ADP
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Aide économique et financière au développement Programme n° 110 25 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -680,7 +660,6 @@ En 2014, 90 % des projets notés ont été jugés satisfaisants ou très satisfa
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Aide économique et financière au développement Programme n° 110 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -703,7 +682,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^2]: 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2014 ou 2013) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2014 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 27 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -742,7 +720,6 @@ Par ailleurs, dans les tableaux ci-dessus, sur la ligne consommation 2014, il y 
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p028-t150 pages=28 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -758,7 +735,6 @@ Par ailleurs, dans les tableaux ci-dessus, sur la ligne consommation 2014, il y 
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2014 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 29 -->
 
 <!-- tableau id=p029-t161 pages=29 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -794,7 +770,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -832,7 +807,6 @@ Pour des raisons techniques, les données Chorus utilisées et produites dans le
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2014 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 31 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -879,7 +853,6 @@ Une contribution de la France au Fonds fiduciaire de la Banque mondiale pour la 
 La France a décidé en 2014 de renouveler sa participation au financement d’un fonds fiduciaire dédié à la lutte contre le blanchiment de capitaux et le financement du terrorisme (LAB/LAT), créé par le FMI. Ce fonds finance les évaluations des dispositifs nationaux LAB/LAT effectuées par le FMI, ainsi que ses missions d’assistance technique en faveur des pays émergents qui rencontrent des difficultés à se conformer aux standards du Groupe d’action financière (GAFI). Un engagement portant sur un montant total de 1 000 000 $ (757 576 €) a été réalisé en 2014, soit 200 000 $ (environ 151 515 €) par an entre 2014 et 2018. En raison du taux de change applicable en 2014, l’exécution s’est révélée légèrement inférieure (740 000 € en AE et 144 000 € en CP).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p032-t178 pages=32 -->
 - **Titre** : Fonds multi-bailleurs pour l’assistance technique pour l’Ukraine hébergé par la Banque Européenne pour la Reconstruction et le Développement (BERD)
@@ -921,7 +894,6 @@ Le FMI a mis en place neuf centres régionaux d'assistance technique, dont les C
 Créé à Beyrouth (Liban) en 2004, le METAC dessert dix pays du Moyen-Orient (Afghanistan, Cisjordanie et bande de Gaza, Égypte, Irak, Jordanie, Liban, Libye, Soudan, Syrie, Yémen). Après avoir contribué au financement de ce centre à hauteur de 1 M€ sur la période 2008-2010 (AE engagées en 2008), la France a décidé d’apporter un financement au titre de la troisième phase d’activité du Centre (2011-2015), pour un montant de 1,8 M€ sur cinq ans. Le versement de 360 000 € de CP effectué en 2014 correspond au quatrième versement.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2014 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 33 -->
 
 <!-- tableau id=p033-t166 pages=33 -->
 - **Titre** : Africa Regional Technical Assistance Center (AFRITAC) Ouest et Centre
@@ -967,7 +939,6 @@ La cinquième reconstitution du FEM, finalisée en 2010, s’élève à 4,25 Mds
 Signé en 1987, le Fonds multilatéral du protocole de Montréal relatif à la réduction des substances qui appauvrissent la couche d’ozone a démarré ses activités en 1991. Son principal objectif est d’aider les pays en développement éligibles à se conformer à des mesures de contrôle de réduction du niveau des substances qui appauvrissent la couche d'ozone. La huitième reconstitution du fonds multilatéral du protocole de Montréal a été conclue en novembre 2011. La France, 4e bailleur de fonds du FMPM après les États-Unis, le Japon et l’Allemagne, s’est engagée pour un montant global de 22,51 M€ pour la période 2012-2014. Les AE ont été engagées en 2012. L’exécution 2014 en CP, soit 7,50 M€, correspond au paiement de la troisième annuité de notre engagement. Après l’élimination des chlorofluorocarbures (CFC), le Protocole vise aujourd’hui notamment à réduire l’utilisation des hydro chlorofluorocarbures (HCFC) qui les ont remplacés, gaz moins destructeurs que les CFC pour la couche d’ozone, mais contribuant par ailleurs à l’effet de serre.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### AIDE AU COMMERCE – APPUI AU SECTEUR PRIVÉ
 
@@ -1005,7 +976,6 @@ Le Fonds global d’affectation spéciale du programme de Doha pour le développ
 Contrairement au fonds de Doha, le fonds Cadre intégré renforcé, créé en 1997, est exclusivement dédié aux Pays les moins avancés (PMA) et vise à financer des projets d’aide au commerce. Le cadre intégré est une initiative internatio - nale par laquelle la Banque mondiale, le Centre du commerce international (CCI), la Conférence des Nations unies sur le commerce et le développement (CNUCED), le Fonds monétaire international (FMI), l'OMC et le Programme des Na - tions unies pour le développement (PNUD) joignent leurs efforts à ceux des donateurs et des PMA pour répondre aux besoins de ces derniers en matière de développement du commerce. Il a pour objectif d’aider les PMA à intégrer leur politique commerciale dans leur stratégie de développement national. Depuis 2009, pour accroître la prévisibilité de son aide, la France s’est engagée sur une période triennale (2009-2011) à hauteur de 3 M€ pour ce fonds. La France a renouvelé son engagement en 2012 pour la période 2012-2014. L’ab - sence d’exécution en CP (0 €) s’explique par le versement de la troisième et dernière tranche de la contribution fran - çaise en 2013 par anticipation pour l’année 2014, en application de la convention « Cadre intégré d’assistance tech-nique en faveur des Pays les moins avancés – UNOPS ».
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2014 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 35 -->
 
 ### SANTÉ
 
@@ -1042,7 +1012,6 @@ L’International Finance Facility for Immunisationest une initiative lancée co
 Les ressources de l'Association international de développement, guichet concessionnel de la Banque mondiale, sont reconstituées tous les trois ans. L’AID a pour mission d'octroyer des dons et des prêts à taux très bas (concessionnali - té d’environ 60 % pour les prêts classiques), accompagnés d’assistance technique aux pays en développement les plus pauvres. Les pays éligibles à ces financements doivent réunir trois critères : un Produit intérieur brut (PIB) par ha-bitant qui n’excède pas 1 205 $, un niveau de solvabilité qui ne permet pas de contracter des prêts au taux de marché et une « bonne performance » en matière de politiques publiques. Les ressources de l’AID sont allouées sur la base d’une formule qui prend en compte la performance des pays, leur niveau de pauvreté et leur population. La combinai - son prêts-dons est déterminée pour chaque pays par une analyse de soutenabilité de sa dette.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 #### Réalisations de l’AID
 
@@ -1063,7 +1032,6 @@ Sur l’année fiscale 2014 (1er juillet 2013 - 30 juin 2014), les engagements d
 La France a annoncé, en décembre 2010, le versement d’une contribution à l’AID à hauteur de 1,694 Md$ (autorisation d’engagement de 1,2 Md€ en 2011) sur la période 2012-2014 au titre de la seizième reconstitution du fonds (AID-16). Le paiement en CP effectué en 2014 (400 M€) correspond à la troisième échéance de cette contribution. Pour la reconstitution suivante, la France s’est engagée en décembre 2014 à verser à l’AID un montant global d’envi - ron 1,7 Md$ sur la période 2015-2017 au titre de la dix-septième reconstitution du fonds (AID-17), la contribution de la France se faisant non seulement via une contribution en dons mais aussi au moyen d’un prêt très concessionnel à l’AID. La France est le cinquième contributeur de l’AID, avec une quote-part de 4,09 %.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2014 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 37 -->
 
 Les crédits engagés en 2014 sur le programme 110 se sont élevés à 1 014,56 M€ en AE par rapport à 1 174,5 M€ pré-vus en loi de finances. Cela est lié à un changement de modalités de financement de la contribution de la France à l’AID : l’engagement pris en 2014 sur le programme 110 pour l’AID correspond, en effet, uniquement à la part de la contribution sous forme de dons pour la période 2015-2017. La contribution de la France à l’AID comporte par ailleurs un prêt très concessionnel à hauteur de 430 M€ (dont 180 M€ sont comptabilisés comme une contribution en don au titre de l’« élément-don » du prêt). Ce prêt concessionnel de la France à l’AID, qui devait initialement être financé par des bonifications de prêt portées par le programme 110 à hauteur de 160 M€ d’AE, sera finalement réalisé à partir d’un autre programme (le programme 853), ce qui explique la moindre consommation constatée d’AE au titre de l’AID en 2014 sur le programme 110. La contribution française à l’AID est libellée en dollars américains et fait l’objet d’une couverture en euros via le compte de commerce « Couverture des risques financiers » (programme 910). Reflétant la place de la France dans l’économie mondiale, le niveau de la contribution française à l’AID et son maintien constituent un enjeu de premier plan.
 
@@ -1091,7 +1059,6 @@ La France s’est engagée à contribuer à hauteur de 380,92 M€ à la treizi�
 [^3]: 3 L’Unité de compte (UC) est l’unité de mesure mise en place par la Banque africaine de développement, le taux de change de cette unité de mesure par rapport aux différentes monnaies des pays d’intervention ou actionnaires est disponible à l’adresse suivante : http://www.afdb.org/fr/documents/financial-information/exchange-rates/.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p038-t132 pages=38 -->
 - **Titre** : Fonds asiatique de développement (FAsD)
@@ -1131,7 +1098,6 @@ Le Fonds des opérations spéciales (FOS) est le guichet concessionnel de la Ban
 Le Fonds international de développement agricole est une institution financière internationale et une organisation spé - cialisée des Nations unies œuvrant en faveur des populations rurales pauvres. Depuis 1978, le FIDA a investi environ 15 milliards de dollars, sous forme de dons et de prêts à faible taux d'intérêt, octroyés à des pays en développement fi - nançant plus de 900 projets et permettant à environ 400 millions de personnes de sortir de la pauvreté. Il représente un partenariat unique entre les membres de l’Organisation des pays exportateurs de pétrole (OPEP), d’autres pays en dé-veloppement et des pays membres de l’Organisation de coopération et de développement économiques (OCDE), re-groupant 172 pays membres. La France soutient cette institution en tant que pièce essentielle du dispositif internatio - nal de prévention et de réponse aux crises alimentaires. Le FIDA a notamment contribué à l’élaboration de recomman - dations pour atténuer la volatilité des prix des denrées alimentaires et leur impact sur les populations vulnérables. Ces recommandations ont été adoptées par les chefs d’États au sommet G20 de Cannes et le FIDA a signé en octobre 2012 un accord de coopération avec l’AFD. La France a maintenu le niveau de sa contribution (35 M€ - 9e contributeur) aux ressources du Fonds lors de la 9e reconstitution (1,5 Md$ sur la période 2013-2015) en s’engageant à verser 11,7 M€ en 2013, 11,7 M€ en 2014, et 11,6 M€ en 2015. La consultation en vue de la dixième reconstitution du Fonds a eu lieu en 2014 et devrait prendre effet en 2015 pour des versements échelonnés sur 2016-2018. En 2014, le paiement en CP (11,7 M€) correspond à la deuxième tranche de la contribution française au titre de la 9e reconstitution.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2014 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 39 -->
 
 <!-- tableau id=p039-t346 pages=39 -->
 - **Titre** : ACTION N° 02 Aide économique et financière bilatérale
@@ -1167,7 +1133,6 @@ Prévision 2 800 000 3 200 000
 Exécution 1 980 043 2 435 043
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 La présente ligne couvre la rémunération de l’Agence française de développement (AFD) associée :
 
@@ -1203,7 +1168,6 @@ Cette dotation finance les évaluations rétrospectives des actions bilatérales
 La direction des activités institutionnelles de Natixis reçoit une rémunération au titre de l’activité de gestion des prêts de la Réserve pays émergents (RPE) et des dons aux États étrangers (Fonds d’études et d’aide au secteur privé - FA - SEP) qu’elle s’est vue confier, au nom et pour le compte de l’État. La rémunération est composée d’une partie fixe an - nuelle qui tient compte des charges globales de Natixis pour la gestion des procédures définies dans la convention et d’une partie variable basée sur le nombre de tirages des prêts et non plus sur le volume des prêts. Cette composition explique l’exécution en AE et CP légèrement inférieure aux crédits prévus en LFI.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2014 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 41 -->
 
 <!-- tableau id=p041-t178 pages=41 -->
 - **Titre** : Évaluation préalable de la Réserve pays émergents et appui au montage des projets
@@ -1245,7 +1209,6 @@ L’intervention de l’AFD dans les pays d’Outre-mer se fait essentiellement 
 Depuis l’exercice 2010, les AE ont été intégralement transférées au programme 123 « Conditions de vie Outre-mer » du ministère chargé de l’Outre-mer, de même que les CP, à l’exception de ceux qui sont appelés sur des AE engagées les années antérieures à 2010. La consommation de 17,26 M€ de CP correspond pour la totalité à des engagements antérieurs à 2010. Les bonifications au titre d’un prêt donné sont versées à l’AFD tout au long de la période d’amortis - sement de ce prêt.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### TRANSFERTS AUX AUTRES COLLECTIVITÉS
 
@@ -1271,7 +1234,6 @@ Exécution - 5 158 230
 Lors du sommet du G8 de juillet 2008, les chefs d’État et de gouvernement ont approuvé la création des Fonds d’investissement pour le climat, dont le Fonds pour les technologies propres (CTF), administrés par la Banque mondiale. A cette occasion, la France s’est engagée à contribuer à hauteur de l’équivalent en euros de 500 M$, cette contribution prenant d’une part, la forme d’un prêt très concessionnel mis en place par l’AFD et, d’autre part, d’un apport de projets par l’AFD (à hauteur de 200 M$). Le prêt de l’AFD, d’un montant de 203 M€ (équivalent de 300 M$ à la date de l’engagement) et d’une durée de vingt ans dont dix ans de différé du remboursement du principal, a été versé fin 2010. Le taux d’intérêt du prêt est fixé à 0,75 %, ce qui traduit le haut niveau de concessionnalité consenti au Fonds pour les technologies propres. Les bonifications d’intérêt versées par l’État à l’AFD au titre de la présente ligne ont pour objet de neutraliser le coût pour l’AFD de ce prêt. Une convention entre l’État et l’AFD a été signée le 10 octobre 2010 fixant les montants et l’échéancier de versement de la bonification d’intérêt ainsi que de la rémunération de l’opérateur. Au regard des conditions de financement obtenues au moment de l’émission, le coût budgétaire total étalé sur toute la durée de vie du prêt, initialement évalué à 135 M€, a finalement été revu à 76,1 M€ environ. Dès lors, les AE initiales ayant été engagées en 2009, un retrait d’AE d’un montant de 58,9 M€ a été opéré en 2011. L’exécution en CP correspond aux paiements de l’année 2014, conformément à l’échéancier de paiement. Suite à l’annonce de la contribution de la France à hauteur de 1 Md$ pour le Fonds Vert pour le climat en septembre 2014 pour la période 2015-2018, des autorisations d’engagement à hauteur de 95 M€, non consommées, seront repor-tées en vue de financer des bonifications pour le prêt en faveur du Fonds Vert (autorisations d’engagement dont 85 M€ avaient déjà été prévues et reportées de 2013 à 2014 pour la lutte contre le changement climatique).
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2014 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 43 -->
 
 <!-- tableau id=p043-t132 pages=43 -->
 - **Titre** : Fonds français pour l’environnement mondial (FFEM)
@@ -1310,7 +1272,6 @@ Les aides budgétaires globales (ABG) se distinguent des aides-projets ou des ai
 L’aide au renforcement des capacités des pays en développement passe notamment par des dons pour l’aide à la réa - lisation de projets d’investissement. Le Fonds d’étude et d’aide au secteur privé permet de financer des études de fai - sabilité en amont de projets d'investissement, des prestations d'assistance technique ou de coopération institutionnelle à finalité économique ou financière, ainsi que des dispositifs de soutien au secteur privé, faisant appel au savoir-faire français dans les pays en développement, émergents et en transition.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 En 2014, 12 opérations ont été engagées au titre du FASEP dans 11 pays pour un montant de 7 M€. Les données is-sues de CHORUS font état de 234 074 € d’AE. La correction de 6,9 M€ est liée à des apurements intervenus en cours d’année 2014 mais ne se rapportant pas à l’année 2014. L’écart par rapport aux AE prévues en LFI s’explique par le contexte international complexe en 2014 ainsi que par le retard dans l’instruction de certains projets. Les principales opérations ont été la mise en place au Kazakhstan d’un simulateur de ville durable (2 M€) et le développement des ser-vices et infrastructures d’une ville de Birmanie (1 M€). Les CP d’une année ne sont que marginalement liés aux AE de l’année en cours, ils correspondent à des paiements effectués sur des projets engagés les années antérieures, ce qui explique l’écart par rapport à la LFI. Le montant de CP exécuté en 2014 s’élève ainsi à 21,5 M€ et l’écart à la LFI est fi-nancé par les crédits reportés de 2013 à 2014.
 
@@ -1341,7 +1302,6 @@ L’ADETEF est un groupement d’intérêt public dont la tutelle est exercée p
 La France s’est engagée à soutenir le renforcement des capacités commerciales des pays en développement au tra - vers du Programme de renforcement des capacités commerciales (PRCC) géré par l’Agence française de développe - ment (AFD). Cet engagement découle de ceux pris par l’Union européenne en décembre 2005 à la conférence ministé-rielle de Hong Kong d’augmenter substantiellement l’aide au commerce des pays en développement. Un cadre straté - gique pour l’aide au commerce a été validé par le Comité interministériel de la coopération internationale et du déve - loppement (CICID) le 5 juin 2009. Le PRCC a été renouvelé pour une nouvelle période de trois ans en 2012 (PRCC 4 pour le triennal 2013-2015). Cette reconduction a été formalisée par la signature d’une nouvelle convention avec l’AFD. Le PRCC propose une grande flexibilité thématique et une ouverture en termes de partenariat. Le portefeuille d’activi - tés montre qu’un projet issu du PRCC est généralement multi-facettes (formation, organisation/support aux groupe-ments professionnels et structures institutionnelles), signe d’une démarche structurante.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2014 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 45 -->
 
 Le montant des CP pour 2014 (3 M€) correspond au paiement de la seconde tranche de cet engagement pris en AE en 2013 pour le triennal 2013-2015 (13,64 M€).
 
@@ -1387,7 +1347,6 @@ Conformément à l’une des propositions du rapport « Un partenariat pour l’
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### TRANSFERTS AUX AUTRES COLLECTIVITÉS
 
@@ -1428,7 +1387,6 @@ Les accords de Dakar I et II, ainsi que ceux de la Conférence de Paris, prévoi
 A l’occasion du sommet du G8 à Gleneagles (juillet 2005), il a été décidé d’annuler la dette des Pays pauvres très en - dettés (PPTE) envers l’AID. À l’instar de ses partenaires, la France s’est engagée à participer à la compensation au - près de l’AID du coût de cette annulation.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2014 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 47 -->
 
 Pour mémoire, un premier engagement budgétaire d’un montant de 346 810 000 € a été réalisé en 2006 afin de couvrir la période 2007-2016. Des engagements complémentaires ont été réalisés à hauteur de 265 840 000 € en décembre 2011 puis à hauteur de 67 510 000 € en janvier 2012 pour couvrir la période jusqu’en 2022, soit un total de 680 160 000 €. Afin d’avoir une meilleure visibilité de sa capacité d’engagement, l’AID a en effet demandé à ses bailleurs de s’engager sur une période glissante sur les montants correspondant à cette compensation d’annulation de dette. À cet effet, le montant de CP pour l’année 2014 s’est élevé à 40,34 M€ et correspond au huitième versement de la France. Compte tenu des sommes déjà engagées successivement en 2006, 2011 et 2012, il a été décidé de procéder à un en - gagement complémentaire de 223 550 000 € au titre de la gestion 2014 pour couvrir les engagements de la France vis-à-vis de l’AID au titre de l’Initiative d’annulation de la dette multilatérale (IADM) jusqu’en 2025 (période glissante de dix ans, en lien avec la dix-septième reconstitution de l’AID, cf. action 1). Le montant d’AE engagées est inférieur au montant initialement prévu en LFI en raison d’une actualisation de l’échéan - cier des besoins transmis par l’AID à la France en fin d’année 2014.
 
@@ -1444,7 +1402,6 @@ Pour mémoire, un premier engagement budgétaire d’un montant de 346 810 000 �
 La décision du sommet du G8 de Gleneagles (juillet 2005) d’annuler la dette des PPTE envers le FAD est mise en œuvre à travers l’Initiative d’annulation de la dette multilatérale (IADM). La France s’est engagée, comme ses parte - naires, à compenser auprès de la Banque africaine de développement (BAfD) le coût de cette annulation, de sorte que sa capacité d’intervention dans les pays pauvres soit maintenue. Le FAD a demandé à ses bailleurs de s’engager jusqu’en 2026. Compte-tenu des AE antérieurement engagées par la France à hauteur de 318,5 M€ couvrant la période 2006-2023 (AE engagées en 2006, 2011 et 2012), un engagement complémentaire de 68,2 M€ a été nécessaire en 2014 pour prolonger de trois ans la période de contribution de la France (jusqu’en 2026). L’écart par rapport au montant prévu en LFI s’explique par une actualisation de l’échéancier des besoins transmis par le FAD à la France en début d’année. S’agissant des CP, le montant exécuté en 2014 (9,2 M€) s’est également avéré inférieur au montant prévu en raison d’une actualisation du calendrier des versements transmis par le FAD après l’élaboration de la LFI pour 2014.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Aide économique et financière au développement Programme n° 110 ANALYSE DES COÛTS PLR 2014 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1471,7 +1428,6 @@ La comptabilité d’analyse des coûts est destinée à analyser les coûts des
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2014 Aide économique et financière au développement ANALYSE DES COÛTS Programme n° 110 49 -->
 
 ### PRÉSENTATION DES DÉPENSES COMPLÈTES
 
@@ -1524,7 +1480,6 @@ La méthodologie employée pour la LFI 2014 et le RAP 2013 a été reconduite :
 - Les mêmes règles de déversement ont été utilisées pour les dépenses de masse salariale en provenance du programme 305 « Stratégie économique et fiscale » et les dépenses en provenance du programme 218 « Conduite et pilotage des politiques économique et financière », qui est le programme « soutien » des ministères économiques et financiers.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Aide économique et financière au développement Programme n° 110 ANALYSE DES COÛTS PLR 2014 -->
 
 - Le programme 110 reçoit également un déversement en provenance du programme 309 « Entretien des bâtiments de l’État ».
 
@@ -1564,7 +1519,6 @@ En 2014, les dépenses directes comprennent par ailleurs un montant de 101 M€ 
 Il est à noter que les charges calculées entrant dans la composition des coûts directs ne comprennent pas la variation des dépréciations constituées sur les titres de participation dans certains organismes internationaux. En 2014, il s’agit d’une dotation cumulée de 585 M€ affectée historiquement à un domaine fonctionnel technique. Pour mémoire, les participations financières dans les organismes internationaux sont évaluées en comptabilité générale au coût d’acquisition déprécié à 100 % ou en fonction de leur situation nette selon les cas.
 
 <!-- p. 51 -->
-<!-- entete-page: PROGRAMME 209 -->
 
 # Solidarité à l'égard des pays en développement
 
@@ -1586,7 +1540,6 @@ Il est à noter que les charges calculées entrant dans la composition des coût
 <!-- /sommaire -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Solidarité à l'égard des pays en développement Programme n° 209 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1615,7 +1568,6 @@ En faisant de la promotion du développement durable et de la lutte contre la pa
 La part des engagements de l'AFD concourant directement à l'atteinte des OMD a atteint 55 % en 2013, puis s’est stabilisée à 56 % en 2014, avec 3,069 milliards d’euros d’engagements, contre 2,911 milliards d’euros en 2013.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2014 Solidarité à l'égard des pays en développement RAPPORT ANNUEL DE PERFORMANCES Programme n° 209 53 -->
 
 En matière d’environnement, la France est engagée aux côtés de ses partenaires internationaux et européens dans le domaine climatique. L’accueil de la conférence de la convention-cadre des Nations unies sur les changements climatiques, à Paris, fin 2015, renforce encore cet engagement. L’AFD est mobilisée pour la poursuite de cet objectif, notamment à travers son « cadre d’intervention transversal climat ». L’Agence vise à ce que 50 % de ses financements dans les pays tiers comportent des co-bénéfices « climat » dans l’ensemble des secteurs pertinents, y compris l’énergie.
 
@@ -1638,7 +1590,6 @@ Les pays fragiles et les pays en crise, notamment du Sahel, la RCA et le Moyen-O
 Au Mali, dès le 18 février 2013, la France a ainsi relancé son aide bilatérale et a mobilisé l’ensemble des bailleurs pour aboutir à la conférence de Bruxelles du 15 mai 2013, « Ensemble pour le renouveau du Mali », coprésidée par le président de la République, le président de la Commission européenne et le président par intérim du Mali. Exceptionnelle par le niveau de participation (treize chefs d’État et 107 délégations), elle a permis de recueillir 3,285 milliards d’euros de promesses d’aide de 55 bailleurs pour 2013-2014 pour le financement du plan d’urgence sur deux ans pour la stabilisation et le redressement du Mali.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Solidarité à l'égard des pays en développement Programme n° 209 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 La conférence de Bamako du 17 février 2015 a été la 5 ede suivi de ce cycle ouvert par celle de Bruxelles de mai 2013. La conférence a constaté que 94 % des montants annoncés à Bruxelles étaient engagés et 76 % décaissés. La France y a contribué en consacrant 330 millions d’euros à l’aide au Mali (au 31 décembre 2014), soit au-delà de sa part de 280 millions d’euros sur les deux ans, Lors de cette dernière conférence, les principaux partenaires du Mali, France et Union européenne en tête, ont réaffirmé leur soutien au développement de ce pays, notamment dans le cadre de l’application des accords d’Alger paraphés le 1er mars 2015 et de la nécessaire réconciliation des communautés maliennes.
 
@@ -1659,7 +1610,6 @@ Au niveau européen également, il faut noter la désignation en mars 2013 d’u
 Par ailleurs, 17,5 M€ ont été consacrés à la lutte contre le virus Ebola en 2014 (voir détail des projets sur crédits sortie de crise).
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2014 Solidarité à l'égard des pays en développement RAPPORT ANNUEL DE PERFORMANCES Programme n° 209 55 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1684,7 +1634,6 @@ Par ailleurs, 17,5 M€ ont été consacrés à la lutte contre le virus Ebola e
 INDICATEUR 4.2 Evaluation de la performance des organismes mettant en oeuvre cette politique par rapport aux engagements des contrats d'objectifs et de moyens (COM) ou contrats d'objectifs et de performance (COP)
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Solidarité à l'égard des pays en développement Programme n° 209 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1734,7 +1683,6 @@ Source des données : AFD.
 Le calcul de ce sous-indicateur se fonde sur une matrice de correspondance entre les cibles des OMD et la classification sectorielle du Comité d’Aide au Développement (CAD) de l’Organisation de coopération et de développement économique (OCDE) - codes-objet du Système de Notification des Pays Créanciers (SNPC) renseignés au niveau des projets. Les projets pris en compte concernent les activités de l’AFD dans les pays étrangers uniquement (hors Outre-mer).
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Solidarité à l'égard des pays en développement Programme n° 209 57 -->
 
 Sous-indicateur 1.1.4 « Part des projets de l’AFD jugés au moins satisfaisants à l'achèvement dans la réalisation de leurs objectifs (rapport d'achèvement de projets) »
 
@@ -1779,7 +1727,6 @@ L’année 2013 correspondait à la dernière année du 10 e FED (2008-2013) ce 
 À noter, l’année 2014 représentera une année atypique : le 11e FED dont l’accord interne nécessitait la ratification de tous les États membres n’était pas entré en vigueur. Afin de ne pas interrompre les programmes, une facilité de transition d’environ 1.4 Mds d’euros, constituée de reliquat des FED précédents, a été mise en place pour assurer le financement des mesures les plus importantes et les plus urgentes jusqu’à l’entrée en vigueur du 11 e FED. Ainsi le montant total des engagements en 2014 sera nettement inférieur aux années précédentes et la répartition sectorielle peu représentative des équilibres généraux du 11e FED.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Solidarité à l'égard des pays en développement Programme n° 209 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 #### Les objectifs du millénaire pour le développement (OMD) (sous-indicateur 1.1.3)
 
@@ -1802,7 +1749,6 @@ Pour 2014, il convient de noter que les données par secteur et pays ne sont pas
 Le cadre d’intervention sectoriel (CIS) Eau et assainissement 2011-2013 assignait à l’AFD un objectif de 2,4 millions de personnes gagnant un accès pérenne à une source d’eau améliorée sur 3 ans. Cet objectif a été très largement atteint avec des résultats escomptés sur la période se montant à 4,7 millions de personnes. En 2014, l’AFD a adopté un nouveau CIS pour la période 2014-2018, qui a permis d’ajuster à la hausse la cible de cet indicateur, avec un objectif de 1,5 million de personnes en moyenne annuelle. Les financements octroyés en 2014 devraient permettre de fournir un accès pérenne à un service d’eau potable à 2,2 millions de personnes, en nette hausse par rapport à 2013. Les principaux projets contributeurs sont en Ethiopie (1 million de personnes), au Niger (500 000 personnes) et en République Démocratique du Congo (400 000 personnes). Ce nouvel objectif a donc été atteint en 2014.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Solidarité à l'égard des pays en développement Programme n° 209 59 -->
 
 ### OBJECTIF N° 2 Préserver les Biens Publics Mondiaux
 
@@ -1858,7 +1804,6 @@ Introduit pour la première fois dans le PAP 2011, cet indicateur présente un c
 (*) Données 2014 provisoires. Les valeurs définitives sont connues au courant du deuxième semestre de l’année N+1.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Solidarité à l'égard des pays en développement Programme n° 209 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Sous-indicateur 2.1.2  « Part des engagements de l’AFD contribuant directement à la préservation des biens publics mondiaux »
 
@@ -1902,7 +1847,6 @@ Commentaires techniques
 (***) La LOI n° 2014-773 du 7 juillet 2014 d'orientation et de programmation relative à la politique de développement et de solidarité internationale, ne prévoit plus de cible chiffrée. Elle stipule «  Les interventions de la France dans ce groupe de pays [« pays en crise »] répondront prioritairement à leurs besoins en matière de développement humain, économique et d'approfondissement de l'Etat de droit et s'articuleront avec le rôle majeur de l'Union européenne dans la réponse aux crises et dans le soutien aux efforts des pays et des organisations régionales pour maintenir la paix. Des instruments souples, principalement des subventions, seront utilisés.»
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Solidarité à l'égard des pays en développement Programme n° 209 61 -->
 
 Source des données : AFD, ministère des Affaires étrangères et du Développement international / direction générale de la mondialisation, du développement et des partenariats (MAEDI/DGM), ministère des finances et des comptes publics.
 
@@ -1959,7 +1903,6 @@ En 2013, le ratio des subventions consacré aux pays pauvres prioritaires a augm
 Le montant total des décaissements de l’APD européenne a baissé en 2013 de plus de 200 millions d’euros passant ainsi de 9.535 milliards d’euros à 9.262 milliards d’euros.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Solidarité à l'égard des pays en développement Programme n° 209 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 La part de l’APD européenne allouée à l’Afrique sub-saharienne (sous indicateur 3.2.1) qui avait augmenté progressivement jusqu’en 2012 a légèrement baissé en 2013 pour s’établir à 38.49 %. Ce ratio dépend en grande partie du rythme de mise en œuvre des programmes et projets financés sur le fonds européen de développement (FED), par rapport aux autres instruments d’aide extérieure de la Commission européenne relevant de l’APD. Des raisons conjoncturelles justifient les variations d’une année sur l’autre. Le rythme des engagements et des paiements du FED, après avoir augmenté en 2012, s’est ralenti en 2013. En 2013, l’attention portée et la réponse de l’UE aux crises du Proche et Moyen orient ont notamment conduit à une hausse des décaissements de plus de 3 points dans cette région représentant 9.66 % de l’APD européenne totale (contre 6.23 % en 2012).
 
@@ -2006,7 +1949,6 @@ Mode de calcul : nombre de journées de travail effectivement passées sur place
 CFI, agence française de coopération médias, est l’opérateur de la coopération française en matière de médias. Son périmètre d’action comprend les pays d’Afrique, la Méditerranée, les Balkans, le Caucase et l’Asie. Filiale du groupe France Télévisions, CFI est subventionné par le MAEDI pour accompagner un réseau de partenaires du secteur des médias. L’expertise de CFI est mise au service de structures médiatiques étrangères afin d’encadrer ou d’orienter les efforts de perfectionnement de leurs équipes et de rationaliser leurs grilles. Jusqu’à 2014, CFI était par ailleurs mandaté par le MAE pour coordonner les activités des opérateurs de l’audiovisuel public français à l’international dans les pays d’intervention de CFI. Enfin, CFI développe de plus en plus de programmes en direction des acteurs des nouveaux médias.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Solidarité à l'égard des pays en développement Programme n° 209 63 -->
 
 L’indicateur évalue, de façon globalisée sur toutes les régions et selon tous les modes d’intervention, le nombre de journées où des professionnels des médias du Sud ont bénéficié d’un encadrement, d’une mission de conseil ou d’une formation de la part d’experts mandatés par CFI.
 
@@ -2072,7 +2014,6 @@ Le contrat d’objectifs et de performance (COP) triennal (2012-2014), signé le
 - développer une mission de service public au service de la promotion de l’expertise française.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Solidarité à l'égard des pays en développement Programme n° 209 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -2101,7 +2042,6 @@ In fine, les réductions ont impacté en premier lieu les actions génératrices
 Enfin, si jusqu’à présent la montée en puissance des programmes bilatéraux existants (Argentine, Maroc, Tunisie, Mexique par exemple) ou nouveaux pour la première année en 2014 (Inde, Chili) à cofinancements paritaires a contribué à la croissance de l'indicateur, il est sans doute trop tôt pour en connaître l'impact prévisionnel à moyen terme.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Solidarité à l'égard des pays en développement Programme n° 209 65 -->
 
 #### Soutien des médias : actions de Canal France International – CFI (sous-indicateur 4.1.3)
 
@@ -2134,7 +2074,6 @@ Il faut noter que l’indicateur des journées d’expertise a bien moins de per
 Dans le cadre de l’exercice de la tutelle, l’exécution des contrats d’objectifs et de moyens et celle des contrats d’objectifs et de performance conclus avec les opérateurs sont évaluées annuellement. Dans une démarche d’amélioration continue, la satisfaction du réseau vis-à-vis des opérateurs est également notée tous les ans. Depuis 2011, la notation est faite sur plusieurs critères afin de cibler les pistes de progrès à mettre en œuvre.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Solidarité à l'égard des pays en développement Programme n° 209 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 #### AFD (sous-indicateur 4.2.1)
 
@@ -2169,7 +2108,6 @@ Au niveau international, la plateforme s’est impliquée, dans le cadre de FORU
 Dans le cadre de sa mission d’envoi de volontaires, 282 missions de volontaires de solidarité internationale (VSI) ont été réalisées en 2014.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Solidarité à l'égard des pays en développement Programme n° 209 67 -->
 
 Le sous-indicateur 4.2.2 est valorisé à 90% pour 2014. Il s’agit pour l’instant d’une estimation, l’ensemble des données 2014 sur les indicateurs du COM n’ayant pas encore été établies.
 
@@ -2194,7 +2132,6 @@ La baisse comparée à l’an dernier s’explique uniquement par l’indicateur
 Enfin, FEI a progressé dans la démarche qualité de l’établissement en assurant un nombre important de formations à destination d’experts, dans le cadre des projets qu’il a mis en œuvre, remplissant l’objectif de développer une mission de service public au service de la promotion de l’expertise française.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Solidarité à l'égard des pays en développement Programme n° 209 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2245,7 +2182,6 @@ Enfin, FEI a progressé dans la démarche qualité de l’établissement en assu
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Solidarité à l'égard des pays en développement Programme n° 209 69 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2288,7 +2224,6 @@ Enfin, FEI a progressé dans la démarche qualité de l’établissement en assu
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Solidarité à l'égard des pays en développement Programme n° 209 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p070-t237 pages=70 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2328,7 +2263,6 @@ Enfin, FEI a progressé dans la démarche qualité de l’établissement en assu
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Solidarité à l'égard des pays en développement Programme n° 209 71 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2373,7 +2307,6 @@ Enfin, FEI a progressé dans la démarche qualité de l’établissement en assu
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Solidarité à l'égard des pays en développement Programme n° 209 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p072-t138 pages=72 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
@@ -2410,7 +2343,6 @@ Enfin, FEI a progressé dans la démarche qualité de l’établissement en assu
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2014 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 73 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2453,7 +2385,6 @@ Les crédits ouverts ont été réduits par la loi de finances rectificative d�
 - une économie de 4 M€ sur d’autres dispositifs du programme.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 #### 2/ Transferts en cours de gestion et reports (46 327 835 € en AE et 11 148 548 € en CP)
 
@@ -2506,7 +2437,6 @@ La LFI 2014 pour le titre 2 du ministère des affaires étrangères et du dével
 Pour un montant total de 0,6 M€, les transferts sur le programme 105 sont en provenance du ministère de la Défense (programme 144) pour la rémunération de ses personnels à l’étranger. Le transfert au bénéfice du programme 151 (0,01 M€) correspond à la contribution du ministère de l’Intérieur (programme 232) à l’organisation à l’étranger des élections européennes en mai 2014.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2014 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 75 -->
 
 Le décret d’annulation en date du 19 janvier 2015 a annulé la réserve légale des crédits du CAS pensions ainsi que les reliquats résultant de la gestion 2014 d'un total de 16,1 M€ ainsi répartis : -7 M€ pour le P105, -1,4 M€ pour le P151, -1,5 M€ pour le P185 et -6,2 M€ pour le P209.
 
@@ -2552,7 +2482,6 @@ En fin de gestion, 54 716 629 € en AE et 75 083 914 € en CP ont été dégel
 - 1,9 M€ en AE=CP pour finaliser le paiement de la rémunération de l’AFD ;
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 - 2,5 M€ pour finaliser les versements au titre des Contrats de développement et de désendettement (C2D) ;
 
@@ -2604,7 +2533,6 @@ Les principaux mouvements de fongibilité en cours de gestion concernent la dimi
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2014 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 77 -->
 
 <!-- tableau id=p077-t162 pages=77 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -2653,7 +2581,6 @@ La consommation d’ETPT s’établit en 2014 à 14 108 ETPT toutes catégories 
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 #### Par catégorie d'emplois
 
@@ -2685,7 +2612,6 @@ Les écarts constatés par catégorie s’expliquent de la façon suivante :
 - dans la catégorie G5, la sous-exécution à hauteur de 5 ETP du schéma d'emplois prévisionnel s’explique par la saisonnalité de la consommation des ETPT au titre des vacations qui est traditionnellement plus élevée au mois de décembre que sur la moyenne annuelle.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2014 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 79 -->
 
 ### RÉPARTITION PAR CORPS
 
@@ -2738,7 +2664,6 @@ La LFR de fin d’année a annulé -2,1 M€ pour le P209 correspondant à l'ann
 Le décret d’annulation en date du 19 janvier 2015 a annulé les reliquats résultant de la gestion 2014 d'un total de -6,2 M€ pour le P209.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -2787,7 +2712,6 @@ Le ratio global gérants/gérés, qui s’établit à 2,28 %, fait l’objet d�
 1/ Le périmètre des effectifs gestionnaires est limité à la Direction des ressources humaines, en administration centrale. A l’étranger, seuls quelques actes de gestion courante des agents expatriés sont assurés, ainsi que la gestion des personnels de recrutement local, par des agents dont la gestion administrative ne constitue le plus souvent qu’une fraction du temps de travail. Les effectifs consacrés au pilotage et à la politique des compétences relèvent de la sous-direction de la politique des ressources humaines. Les effectifs consacrés aux conditions de travail regroupent les agents de la Délégation pour la politique sociale. Les effectifs organisant la formation appartiennent à la sous-direction de la formation et des concours (comprenant notamment l’Institut de formation aux affaires administratives et consulaires, ainsi que l’Institut diplomatique et consulaire). Les autres agents de la DRH sont rassemblés dans les effectifs « administrants et gérants ».
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2014 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 81 -->
 
 2/ Le périmètre des effectifs partiellement gérés comprend les militaires et les policiers, gérés dans le cadre d’une convention de délégation de gestion avec les ministères de la défense et de l’intérieur. Dans ces deux cas, la gestion statutaire et une part significative de l’affectation sont assurées par les ministères d’origine. Les « autres agents » suscitent également tous les actes de gestion normale. Les agents détachés sur emploi ou sur contrat génèrent autant d’actes de gestion au MAEDI, même si leur carrière reste gérée par leur administration d’origine. Enfin, les gestionnaires assurent  également la gestion administrative des agents hors plafond d’emplois : 253 agents en disponibilité, 10 en congé parental, 152 détachés sortants et 173 agents affectés dans le cadre d’une convention de délégation de gestion. Ces agents suscitent tous une activité de gestion administrative et statutaire, ceux qui sont affectés au ministère de l’intérieur (Direction générale des étrangers en France) génèrent également au MAEDI des activités d’affectation.
 
@@ -2826,7 +2750,6 @@ Le socle de l’exécution 2013 hors CAS Pensions du programme 209 a fait l’ob
 L’impact du schéma d’emplois en masse salariale a permis de réaliser -6,48 M€ d’économies. Ce montant tient compte des suppressions réalisées en 2014 mais également de l’extension en année pleine (EAP) des suppressions effectuées en 2013. Sur l’ensemble des programmes du périmètre ministériel, l’impact du schéma d’emplois s'élève à -12,42 M€ pour une prévision en PAP 2014 de -9,8 M€.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Les mesures catégorielles ont représenté un coût de 3,2 M€ pour le ministère et de 0,38 M€ pour le programme 209, à mettre en regard d'une dotation ministérielle à hauteur de 3,5 M€. Cet écart résulte notamment de l'absence de mise en œuvre en 2014 de la deuxième phase de revalorisation de la rémunération servie à certains volontaires internationaux.
 
@@ -2859,7 +2782,6 @@ La comparaison entre prévision et réalisation doit en outre tenir compte de l'
 Pour les agents expatriés relevant des trois catégories d’emplois G2, G3 et G4, ces coûts intègrent les indemnités de résidence à l’étranger qui sont revues chaque trimestre, selon les évolutions monétaires de change et de prix de chaque pays, afin de maintenir constant le pouvoir d’achat des agents expatriés (en cas d’appréciation de l’euro, les indemnités sont diminuées pour neutraliser les effets d’aubaine, en cas de dépréciation, les indemnités sont augmentées pour compenser la perte de pouvoir d’achat). Par conséquent, les coûts sont susceptibles de varier d’une année sur l’autre de manière significative.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2014 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 83 -->
 
 Pour la catégorie d’emplois G5 des agents de droit local (non soumis au CAS pensions), il convient de préciser que les régimes sur lesquels reposent les charges patronales hors CAS évoluent sensiblement selon les législations et organismes locaux.
 
@@ -2903,7 +2825,6 @@ Les dépenses au titre de la garantie individuelle de pouvoir d’achat se sont 
 Les crédits prévus au titre des mesures catégorielles en LFI 2014 s’élevaient au niveau ministériel à 3,5 M€. Au terme de la gestion 2014, 3,2 M€ ont été consommés, la mesure de revalorisation des indemnités mensuelles servies aux volontaires internationaux n’ayant pu être menée à bien avant la fin de l’année comme prévu initialement.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 La ventilation de l’enveloppe dédiée aux différentes mesures mises en œuvre est la suivante pour le programme 209 :
 
@@ -2951,7 +2872,6 @@ Nota bene : les bénéficiaires indiqués dans le tableau supra sont des effecti
 De manière liminaire, il convient de préciser que les données relatives au nombre de bénéficiaires du RAP 2014 ne peuvent être comparées à celles du RAP 2013 suite à une modification du mode de calcul, notamment concernant les allocations pour perte d’emploi. Les données du RAP 2013 correspondaient au nombre total de dossiers traités dans l'année, alors que les données du RAP 2014 correspondent effectivement au nombre de bénéficiaires stricto sensu.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2014 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 85 -->
 
 Les dépenses au titre des prestations sociales s’élèvent à 8,52 M€ en 2014 pour l'ensemble des programmes du périmètre ministériel. Elles s'établissent à 2,32 M€ pour le programme 209, soit une diminution de -13,25 % par rapport à 2013. La rubrique « Autres » recouvre principalement des dépenses réalisées au bénéfice des agents de droit local. Pour cette catégorie d’agents, les prestations sociales sont déterminées par les postes à l’étranger et le nombre des bénéficiaires n’est pas connu.
 
@@ -2978,7 +2898,6 @@ Les subventions bénéficient notamment à
 - France Volontaires (6 445 000 €),
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Ainsi qu’à des partenariats :
 
@@ -3001,7 +2920,6 @@ Les crédits déconcentrés du Fonds social de développement (CD-FSD) et du Fon
 Les projets mobilisateurs (FSP Mob) et les projets inter États sont mis en œuvre par l’administration centrale et permettent de financer des actions intéressant un groupe de pays. Il s’agit notamment de la définition et du lancement de politiques sectorielles et d’opérations pilotes en matière de gouvernance et de sécurité, d’intégration régionale, de certains domaines de la santé ou de la recherche. Aucun projet Inter-état n’a été présenté en 2014.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2014 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 87 -->
 
 ### 2. Répartition des projets FSP par zone géographique (hors FSP Muskoka)
 
@@ -3016,7 +2934,6 @@ Légende : AFAUS = Afrique australe ; AFCENT = Afrique centrale ; AFOC = Afrique
 Le montant total des CP consommés en 2014 est de 21,9 M€ pour les FSP et Mobilisateurs auxquels il convient d’ajouter 25 M€ sur projets Muskoka soit un montant total de 46,9 M€.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 En 2014, hors FSP Muskoka et dépenses Centrale sur Mobilisateurs, les mises à disposition de CP opérées sur le FSP ont concerné 111 projets répartis dans 51 pays étrangers.
 
@@ -3059,7 +2976,6 @@ En 2014, hors FSP Muskoka et dépenses Centrale sur Mobilisateurs, les mises à 
 L’écart constaté entre le montant de la SCSP en réalisation (3 428 M€) inscrit dans le tableau ci-dessus et le montant inscrit dans CHORUS (3 515 M€) est dû à une erreur d’imputation.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2014 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 89 -->
 
 <!-- tableau id=p089-t161 pages=89 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -3095,7 +3011,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3139,7 +3054,6 @@ Les crédits de soutien, utilisés principalement par les postes, financent les 
 Ces crédits permettent notamment de payer des études sur les sujets qui relèvent de la politique française d’aide au développement et permettent d’appuyer le travail d’ETI (en matière de lutte contre la traite des êtres humains par exemple) ou encore de participer au renforcement de la société civile en matière de développement.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2014 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 91 -->
 
 La consommation supérieure à la loi de finances s’explique par les fongibilités qui ont été réalisées par les postes diplomatiques ainsi que par les directions sectorielles au sein de l’enveloppe dédiée à la coopération en matière de gouvernance. En effet, les différents instruments de cette enveloppe sont parfois substituables, par exemple lorsqu’il s’agit de soutenir l’action d’experts techniques à travers des déplacements il est possible d’imputer la dépense sur « soutien » ou « échanges d’expertise ».
 
@@ -3187,7 +3101,6 @@ CORRECTIONS D’IMPUTATION
 De nombreux échanges de compte budgétaire ont été opérés entre la présentation du PAP et l’enregistrement comptable des dossiers. Par exemple, l’aspect commercial de l’AFD (en tant qu’EPIC) a pu faire classer certains versements pour les dons-projets dans la catégorie des « transferts aux entreprises ». Pour une meilleure lecture, l’exécution corrigée reprend la présentation en PAP. Elle est récapitulée dans le tableau ci-dessous et dans les tableaux précédant chaque rubrique.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p092-t114 pages=92 -->
 |  | Autorisations d’engagement | Crédits de paiement |
@@ -3253,7 +3166,6 @@ Ces crédits ont financé les invitations et les missions de 1 396 bénéficiair
 - des personnalités étrangères invitées en France (personnalités de haut niveau invitées par leurs homologues français : ministres, parlementaires, hauts-fonctionnaires, avocats,…) ;
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2014 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 93 -->
 
 - ou d’experts français en mission à l’étranger (chargés de l’organisation de séminaires ou d’apporter leur expertise sur un secteur donné : droits de l’homme, modernisation de l’administration, création d’un « Barreau »,...).
 
@@ -3310,7 +3222,6 @@ La totalité des crédits consommés au titre de la coopération décentralisée
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Les crédits 2014 ont été exécutés conformément aux prévisions, l’écart entre le montant inscrit en LFI et la consommation 2014 s’expliquant par la déduction de la réserve de précaution (898 565 €). Le budget versé à l’opérateur a été revu à la baisse en cours d’année après un engagement initial de 12,1 M€, ce qui explique l’écart entre les AE et les CP en exécution.
 
@@ -3352,7 +3263,6 @@ L’ensemble « dons projet » regroupe les autorisations d’engagements et les
 La sous-exécution de ces crédits s’explique en grande partie en raison des annulations intervenues en cours et en fin de gestion (-28 M€ en AE, dont 23 M€ à partir de la réserve et -17,8 M€ en CP dont 1,7 M€ à partir de la réserve)
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2014 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 95 -->
 
 auxquels s’ajoutent des redéploiements (1,2 M€ en AE=CP pour le Fonds d’urgence humanitaire et 2 M€ en AE pour les actions de co-développement).
 
@@ -3402,7 +3312,6 @@ S’agissant des actions de coopération mises en œuvre par les postes (3,5 M�
 - 20 017 € ont été affectés au fonctionnement du pôle développement
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p096-t132 pages=96 -->
 - **Titre** : Aide alimentaire
@@ -3435,7 +3344,6 @@ La programmation des aides budgétaires 2014 a été décidée en fonction des u
 L’exécution 2014 a été marquée par la participation à la lutte contre le virus Ebola pour laquelle 14 M€ additionnels ont été débloqués, financés par un transfert de 4 M€ (à partir du programme 161 « Sécurité civile ») et un redéploiement de 10 M€ à partir de la contribution au Fonds mondial Sida.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2014 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 97 -->
 
 <!-- tableau id=p097-t136 pages=97 -->
 - **Titre** : Ci-dessous la liste des pays bénéficiaires des aides budgétaires versées en 2014 :
@@ -3480,7 +3388,6 @@ Ces crédits permettent au ministère des affaires étrangères de mettre en œu
 - pour ce qui relève des dépenses engagées par les postes : 10 postes ont consommé 50 % des crédits (par ordre d’importance décroissante : Algérie, Maroc, Madagascar, Chine, Tchad, RCA, Cameroun, Tunisie, Russie, Mauritanie) ; les 10 suivants, 20 % des crédits (Sénégal, Niger, Bénin, Guinée Conakry, Burkina, Roumanie, Brésil, Togo, Égypte, Burundi). Plus de la moitié de ces dépenses a servi à la mise en œuvre de projets de gouvernance (auprès d’administrations d’État, locales) ou via des ONG ; un petit tiers à renforcer les capacités des partenaires (via des programmes de formation en France) ; plus d’un dixième à mobiliser de l’expertise en appui aux partenaires.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p098-t136 pages=98 -->
 - **Titre** : Contrats de désendettement et de développement (C2D)
@@ -3536,7 +3443,6 @@ L’écart entre les AE et les CP s’explique par les reports obtenus en 2014 e
 L’année 2014 a été marquée par une augmentation significative les crises consécutives aux troubles politiques et aux conflits. Le bilan du Fonds d’urgence humanitaire en est le reflet : les crises en Syrie, en Irak et dans les pays voisins ou encore en République centrafricaine ont mobilisé largement les ressources du FUH. Enfin la réponse à la crise provoquée par le virus Ebola a également fait l’objet d’un soutien important (l’essentiel des crédits dédiés à la lutte contre Ebola n’a toutefois pas utilisé le canal du FUH).
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2014 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 99 -->
 
 Le canal multilatéral a fait l’objet d’un soutien moindre en 2014 au bénéfice des subventions accordées soit directement depuis le centre de crise du ministère, soit depuis les postes ayant sollicité des mises à disposition de ressources.
 
@@ -3549,7 +3455,6 @@ Au total 93 % des crédits du FUH ont été affectés en 2014 au Moyen-Orient, �
 Les subventions aux ONG ont représenté près de 68,6 % du FUH en 2014 (57,8 % en subventions et 10,8 % en délégations de crédits).
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p100-t132 pages=100 -->
 - **Titre** : Fonds Pacifique
@@ -3602,7 +3507,6 @@ France Volontaires, créée le 1er janvier 2010 sur le socle de l’Association 
 - tout en contribuant à la structuration et au renforcement des acteurs et au développement de démarches multi-acteurs innovantes.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2014 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 101 -->
 
 Une convention cadre et un contrat d’objectifs et de performance, signés en début d’année, déterminent ses relations avec le ministère des affaires étrangères et du Développement international pour la période 2014-2016. Ses principales missions sur cette période sont de :
 
@@ -3644,7 +3548,6 @@ CORRECTIONS D’IMPUTATION
 Le paiement du loyer de la maison de la Francophonie a été imputé par erreur sur l’action 2. Par souci de clarté, une version corrigée est présentée ici.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p102-t144 pages=102 -->
 - **Titre** : Loyer de la maison de la francophonie
@@ -3695,7 +3598,6 @@ Outre quelques dépenses relevant de l’aide bilatérale imputées à tort sur 
 Dans le logiciel comptable les réserves parlementaires ont été imputées sur l’action et la catégorie de dépense se rapprochant le plus de la nature de l’opération effectuée.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2014 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 103 -->
 
 ### TRANSFERTS AUX AUTRES COLLECTIVITÉS
 
@@ -3761,7 +3663,6 @@ Les contributions volontaires aux fonds et programmes des Nations unies ont voca
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 De plus, pour 2014, les fonds et programmes de l’ONU bénéficiant de l’enveloppe FSP dite Muskoka étaient les suivants : OMS (4,85 M€), ONU Femmes (0,95 M€), UNICEF (8,5 M€) et FNUAP (4,7 M€).
 
@@ -3811,7 +3712,6 @@ Au total, le programme des jeunes experts associés (JEA) de la direction géné
 Les deux premières années de contrat sont assumées à taux plein par le ministère. La troisième année est financée à coûts partagés (50/50) entre le ministère et l’organisation hôte. Une formation d’entrée au programme est également financée par le département au centre de formation des cadres des Nations unies à Turin. Ces 19 JEA sont répartis dans 9 agences différentes (BIT,  CEE-NU, OMS, PNUD, FAO, FNUAP, ONU Habitat, PAM, PNUE).
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2014 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 105 -->
 
 3 JEA sont également financés auprès de la Banque mondiale au titre des années 2012 et 2013. En outre douze volontaires des Nations unies spécialistes sont financés sur le programme 209, dont 5 financés pour une durée de deux ans et 7 financés pour un an sur les crédits 2014.
 
@@ -3851,7 +3751,6 @@ Les montants indiqués dans cette rubrique correspondent aux dépenses d’éval
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### TRANSFERTS AUX AUTRES COLLECTIVITÉS
 
@@ -3882,7 +3781,6 @@ Le rapport d’activité 2014 ne sera disponible qu’à l’été 2015, les gra
 Le FED soutient les actions menées dans les cinq domaines de coopération suivants : le développement économique ; le développement social et humain ; la coopération et l'intégration régionales. En 2013, l’intervention d’aide au développement réalisée à partir du Fonds s’est concentrée dans trois secteurs principaux : les infrastructures et services sociaux (29 %), les infrastructures et services économiques (22 %) et l’aide alimentaire (22 %).
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2014 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 107 -->
 
 (*) Les données sectorielles pour 2014 ne sont pas disponibles au moment de la rédaction de ce rapport.
 
@@ -3909,7 +3807,6 @@ européenne de créer et gérer des fonds fiduciaires européens au titre d’un
 diminution brutale des recettes d’exportation des États ACP (en remplacement du programme FLEX).
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 #### Le 11 e FED
 
@@ -3939,7 +3836,6 @@ En 2014, le premier fonds fiduciaire européen en faveur de la République centr
 [^5]: 5 Les contributions au fonds sont la Commission européenne (51 M€), la France (10 M€), l’Allemagne (10 M€) et les Pays Bas (3 M€).
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2014 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 109 -->
 
 <!-- tableau id=p109-t162 pages=109 -->
 - **Titre** : ACTION N° 09 Actions de co-développement
@@ -3996,7 +3892,6 @@ Dans le logiciel comptable les réserves parlementaires ont été imputées sur 
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 L’action 9 (« co-développement »), intégrée en 2013 au programme 209, a permis de soutenir la nouvelle politique migration et développement exposée dans la décision n° 15 du CICID du 31 juillet 20136 et reprise dans la d’orientation et de programmation sur la politique de développement et de solidarité internationale du 7 juillet 2014. Les crédits mobilisés en 2014 ont permis ainsi d’intervenir dans trois directions : i) soutenir le potentiel de solidarité et d’investissement des migrants – ii) renforcer les capacités des pays du Sud partenaire à intégrer la mobilité et la migration dans leurs stratégies de développement – iii) contribuer aux dialogues internationaux et à la production de connaissances en matière de mobilité, migration et développement.
 
@@ -4011,7 +3906,6 @@ Deux événements sont intervenus en gestion expliquant la consommation des cré
 [^6]: 6 “Le Gouvernement relève que politique de développement et politique migratoire doivent être en cohérence. Il reconnaît le rôle des migrations pour le développement des pays partenaires. Les migrants sont des acteurs du développement. Ils y contribuent par leurs apports financiers, techniques et culturels. L’articulation entre politique migratoire et politique de développement s’inscrit dans l’approche globale des migrations adoptée par le Conseil européen en 2005 et mise en œuvre par l’Union européenne. Cette méthodologie a vocation à s’appliquer à tous les pays concernés.”
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2014 Solidarité à l'égard des pays en développement OPÉRATEURS Programme n° 209 111 -->
 
 ## OPÉRATEURS
 
@@ -4053,7 +3947,6 @@ Deux événements sont intervenus en gestion expliquant la consommation des cré
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2014 fait référence aux plafonds votés en Loi de finances initiale 2014 ou, le cas échéant, en Loi de finances rectificative 2014.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Solidarité à l'égard des pays en développement Programme n° 209 OPÉRATEURS PLR 2014 -->
 
 <!-- tableau id=p112-t138 pages=112 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -4067,7 +3960,6 @@ Deux événements sont intervenus en gestion expliquant la consommation des cré
 (*) Source : plafond voté en LFI 2013 ou le cas échéant en LFR pour la prévision et RAP 2013 pour la réalisation
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2014 Solidarité à l'égard des pays en développement OPÉRATEURS Programme n° 209 113 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -4105,7 +3997,6 @@ Le conseil d’administration du 21 décembre 2011 a validé le schéma pluriann
 La différence entre le montant inscrit en LFI 2014 (3,6 M€) et la réalisation 2014 (3,4 M€) résulte de la réserve de précaution pour 218 373€.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Solidarité à l'égard des pays en développement Programme n° 209 OPÉRATEURS PLR 2014 -->
 
 ### COMPTE FINANCIER 2014 DE L’OPÉRATEUR
 
@@ -4165,7 +4056,6 @@ Avertissement
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) La prévision 2014 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2014 ou, le cas échéant, en Loi de finances rectificatives 2014.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2014 Solidarité à l'égard des pays en développement ANALYSE DES COÛTS Programme n° 209 115 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -4209,7 +4099,6 @@ RESSOURCES HUMAINES
 P309 Entretien des bâtiments de l’Etat
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Solidarité à l'égard des pays en développement Programme n° 209 ANALYSE DES COÛTS PLR 2014 -->
 
 <!-- tableau id=p116-t159 pages=116 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
@@ -4259,7 +4148,6 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2014 Solidarité à l'égard des pays en développement ANALYSE DES COÛTS Programme n° 209 117 -->
 
 <!-- tableau id=p117-t155 pages=117 -->
 - **Titre** : TABLEAU DE SYNTHÈSE DES RÉSULTATS
@@ -4298,7 +4186,6 @@ Cette variation s'explique principalement par la mise à jour des clés utilisé
 Une moindre consommation sur les crédits de rémunération et d'intervention doit également être notée.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Solidarité à l'égard des pays en développement Programme n° 209 ANALYSE DES COÛTS PLR 2014 -->
 
 ### PRÉSENTATION DES COÛTS DIRECTS COMPARÉS AUX DÉPENSES DIRECTES
 

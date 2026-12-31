@@ -33,7 +33,6 @@ Pour faire face à une croissance considérable du nombre des amendes engorgeant
 52) Les recettes budgétaires toutes amendes et condamnations pécuniaires confondues s’élèvent à 1,5 Md€
 
 <!-- p. 2 -->
-<!-- entete-page: 104 COUR DES COMPTES -->
 
 # I - Les principes et l’organisation des amendes, un dispositif complexe
 
@@ -48,7 +47,6 @@ En cas de non paiement dans ces délais de l'amende forfaitaire minorée, le con
 53) Sécurité publique, Préfecture de police de Paris, compagnies républicaines de sécurité (CRS), police aux frontières (PAF), gendarmerie nationale.
 
 <!-- p. 3 -->
-<!-- entete-page: LA GESTION DU PRODUIT DES AMENDES DE CIRCULATION ROUTIÈRE 105 -->
 
 ## B - Un processus de paiement complexe
 
@@ -67,7 +65,6 @@ L'officier du ministère public (OMP) tient ses attributions du code de procédu
 La situation de l'OMP est particulière sinon ambiguë. Ce n’est pas un magistrat. C’est en général un commissaire de police placé, pour ses activités autres que celles d’OMP, sous l'autorité du directeur départemental de la sécurité publique (DDSP) ou, à Paris, du préfet de police. Il est donc en relation avec les services verbalisateurs, dont il est souvent le supérieur hiérarchique. Mais, comme OMP, il agit au nom du 54) Centre d’encaissement des amendes de Rennes (CEA), centre d’encaissement de Rennes (CER), trésorerie du contrôle automatisé (TCA), centre d’encaissement de Lille (CEL). 55) Le CER et le CEL servent également à l’encaissement des impôts.
 
 <!-- p. 4 -->
-<!-- entete-page: 106 COUR DES COMPTES -->
 
 ministère public. Mais c’est le ministère de l’intérieur qui fournit la quasi totalité des moyens nécessaires au fonctionnement des OMP, notamment les personnels des secrétariats des OMP ainsi que la conception et la maintenance des applications de traitement des procédures.
 
@@ -84,7 +81,6 @@ Les exemples qui suivent présentent, de façon schématique, cette complexité 
 56) Article R 49-6 du code de procédure pénale.
 
 <!-- p. 5 -->
-<!-- entete-page: LA GESTION DU PRODUIT DES AMENDES DE CIRCULATION ROUTIÈRE 107 -->
 
 Quelques exemples illustrant la complexité des circuits des amendes Pour mieux illustrer cette complexité on peut prendre l’exemple d’un automobiliste résidant à Paris qui commettrait des infractions aux règles de stationnement ou de vitesse à Paris et dans une autre ville, au-delà de la petite couronne, et qui paierait uniquement par chèque.
 
@@ -109,7 +105,6 @@ En revanche si l’amende a été établie par la gendarmerie, le paiement est e
 - si l’excès de vitesse a été constaté par un radar non automatique de la gendarmerie : le paiement est envoyé au centre d’encaissement des amendes de Rennes (CEA), la requête en exonération à l’OMP auprès du tribunal d’instance compétent, l’amende forfaitaire majorée notifiée par le trésorier amende compétent pour cette ville.
 
 <!-- p. 6 -->
-<!-- entete-page: 108 COUR DES COMPTES -->
 
 # II - L’Etat ne dispose que de données approximatives sur les amendes
 
@@ -128,7 +123,6 @@ Les amendes forfaitaires qui résultent des infractions constatées par les gend
 57) La sécurité publique et certains services de la police aux frontières utilisent WinAF sauf la PAF de Roissy qui utilise un système construit à partir d’une base de donnée ACCESS. Les CRS ont développé les applications GEACPORO et STATPORO. La gendarmerie nationale utilise Bureautique Brigade 2000 (BB2000). La préfecture de police de Paris a développé un système spécifique. Les OMP disposent de l’application WinOMP et le Trésor public de l’application AMD.
 
 <!-- p. 7 -->
-<!-- entete-page: LA GESTION DU PRODUIT DES AMENDES DE CIRCULATION ROUTIÈRE 109 -->
 
 payer au même centre, le CEA de Rennes. La comparaison des données communiquées à la Cour par la DGGN avec celles issues du recensement réalisé par la DGCL ne révèle pas d’incohérence.
 
@@ -147,7 +141,6 @@ Les carences des systèmes d’information ne permettent pas de disposer pour l�
 Une information essentielle fait défaut : le nombre des amendes forfaitaires (AF) émises qui sont ensuite encaissées ou annulées parce que l’OMP les transforme en amendes forfaitaires majorées ou bien parce qu’il renonce à exercer des poursuites ou qu’il saisit le juge.
 
 <!-- p. 8 -->
-<!-- entete-page: 110 COUR DES COMPTES -->
 
 Sans cette information, les évolutions des montants des AF encaissés ne peuvent être interprétées. En effet, elles dépendent de plusieurs facteurs : nombre d’infractions ayant donné lieu à amendes ; structure des infractions, c'est-à-dire répartition en montant selon les différentes classes d’amendes ; nombre et montant des minorations (ainsi une baisse du montant des amendes forfaitaires encaissées peut être due au paiement immédiat des amendes et non à une diminution du nombre d’infractions) ; nombre et sort réservé aux réclamations ; comportement des contrevenants en matière de paiement spontané et rapide.
 
@@ -170,7 +163,6 @@ La direction générale des finances publiques (DGFiP) comptabilise les montants
 58) Elles sont comptabilisées avec l’ensemble des amendes et condamnations pécuniaires sur une même ligne de recette du budget de l’Etat.
 
 <!-- p. 9 -->
-<!-- entete-page: LA GESTION DU PRODUIT DES AMENDES DE CIRCULATION ROUTIÈRE 111 -->
 
 multiplié par deux en cinq ans du fait de la progression importante et rapide des amendes issue des « contrôles radar » qui représentent 47% du total en 2008.
 
@@ -209,7 +201,6 @@ Le montant des créances restant à recouvrer, pour les amendes forfaitaires maj
 Grâce au système d’information développé et centralisé du contrôle-radar, la direction du projet interministériel contrôle automatisé (DPICA) a communiqué à la Cour des données détaillées et relativement complètes.
 
 <!-- p. 10 -->
-<!-- entete-page: 112 COUR DES COMPTES -->
 
 Les radars ont transmis en 2007 14,9 millions de messages d’infractions (MIF) au centre national de traitement (CNT). Parmi ces MIF certains ne peuvent être exploités (présence de plusieurs véhicules, impossibilité de déchiffrer la plaque d’immatriculation, etc.). Les autres messages sont mis en attente de la consultation du fichier national des immatriculations (FNI). Lorsque la recherche du titulaire dans le FNI a abouti, le  centre automatisé de constatation des infractions routières (CACIR), en tant que service verbalisateur, se prononce en créant un avis de contravention (ACO). Leur nombre en 2007 a dépassé 7 millions.
 
@@ -228,7 +219,6 @@ La DGCL ne rapproche pas les résultats de son recensement avec des données d�
 La notion d’annulation n’est pas définie, ce qui en rend la gestion opaque et le contrôle approximatif. Des amendes sont de fait ou de droit annulées tout au long du processus contraventionnel avec des pratiques et des réalités très différentes selon les services et leur localisation.
 
 <!-- p. 11 -->
-<!-- entete-page: LA GESTION DU PRODUIT DES AMENDES DE CIRCULATION ROUTIÈRE 113 -->
 
 ### 1 - Les annulations par les OMP
 
@@ -249,7 +239,6 @@ Il y a aussi ce qu’il est d’usage d’appeler des « indulgences ». Le mini
 Le système d’information ne permet pas, là aussi, d’analyser ces pratiques qualifiées « d’annulations techniques » et autres « indulgences » et qui sont en marge de la loi.
 
 <!-- p. 12 -->
-<!-- entete-page: 114 COUR DES COMPTES -->
 
 ### 3 - Le cas de la préfecture de police de Paris
 
@@ -276,7 +265,6 @@ Aux motifs techniques stricto sensu (ratures, surcharges mentions erronées) son
 59) La Cour a par ailleurs disposé du rapport de synthèse sur l’évolution du stationnement payant (2005) - par MM. Andrieu et Gagneron (inspection générale de l’administration), MM. Mazard et Desportes (inspection des services judiciaires), Mme Bolliet et M. Clavreuil (inspection générale des finances) et MM. Hossard et Fedou (conseil général des ponts et chaussées). 60) WW : immatriculation provisoire ; CD : véhicules du corps diplomatique
 
 <!-- p. 13 -->
-<!-- entete-page: LA GESTION DU PRODUIT DES AMENDES DE CIRCULATION ROUTIÈRE 115 -->
 
 D’une manière générale, il n’y a aucune analyse des annulations faute de définition et de système d’information les répertoriant et les classant. C’est un sujet sensible ou le manque de transparence contribue à alimenter la confusion et toutes les suspicions. C’est là un dysfonctionnement important qui, au-delà de la qualité de l’information comptable, pose un réel problème de transparence et de justice entre les citoyens.
 
@@ -303,7 +291,6 @@ La DGFiP estime selon un indicateur mesurant l'activité globale du recouvrement
 Ce taux est le double du taux de 35 à 40 % communément avancé à cause d’une assimilation erronée entre le montant des amendes recouvrées dans la phase contentieuse et celui des amendes payées toutes phases confondues.
 
 <!-- p. 14 -->
-<!-- entete-page: 116 COUR DES COMPTES -->
 
 ### 2 - Les taux de paiement des amendes en nombre
 
@@ -322,7 +309,6 @@ Le processus de gestion des amendes reste très peu automatisé sauf pour les am
 61) Les données retenues sont issues des sources suivantes : pour le nombre d’AF, les données retenues sont celles fournies par les services ou celles de l’enquête de la DGCL ; pour le paiement des AF, les données sont celles du CEA de Rennes ; pour les prises en charges (PEC) des AFM, les données sont celles fournies par les services ou celles de la DGFiP ; - pour le recouvrement des AFM le taux est celui du recouvrement des AFM sur les prises en charge au 31 décembre de l’année N+1, les taux retenus sont les taux moyens en montants calculés par la DGFiP, les seuls connus pour les années 2004 à 2006 ; pour 2007, le taux de recouvrement en nombre d’amendes est également connu : 36 % ; il est peu différent de celui en montant (37,9 %) la même année.
 
 <!-- p. 15 -->
-<!-- entete-page: LA GESTION DU PRODUIT DES AMENDES DE CIRCULATION ROUTIÈRE 117 -->
 
 bureaux des contraventions, traitement par les OMP des amendes forfaitaires non payées.
 
@@ -350,7 +336,6 @@ Le rapport publié en décembre 2005, consacré à la modernisation du paiement 
 62) Dans cadre des audits de modernisation, le rapport sur la modernisation du paiement des amendes - MM. Brassens et Barilari, inspecteurs généraux des finances, M. Delbos, inspecteur général des services judiciaires, et M. Le Gallou, inspecteur général de l'administration. Les estimations étaient assises sur les données de 2004. Le rapport estimait à 19 millions le nombre d’amendes (hors radars) dont 12,5 millions au titre du stationnement. 63) PDA « personal digital assistant » ou assistant personnel ou terminal portatif
 
 <!-- p. 16 -->
-<!-- entete-page: 118 COUR DES COMPTES -->
 
 Le coût global du processus allant de la verbalisation à l’encaissement était estimé à environ 25 € par amende forfaitaire. Le coût d’un système de traitement automatisé était quant à lui évalué à 15 € par amende soit un gain de 40%. Ce gain reposerait sur un traitement automatisé des tâches administratives, la constatation continuant d’être effectuée par un agent verbalisateur à la différence du système radar ou le contrôle est lui-même automatique.
 
@@ -365,7 +350,6 @@ S’il est dans la mission des forces de l’ordre de procéder aux constatation
 Le projet « procès-verbal électronique » (PVe) et sa version « personal digital assistant » (PDA) est actuellement à l’étude et même en expérimentation64. L’agent verbalisateur saisit les données de l’infraction au moyen d’un terminal portatif. Les informations sont transmises directement par flux informatiques au centre national de traitement de Rennes (CNT) qui les traite ce qui évite à l’agent de retour au bureau des contraventions de saisir les informations sur un ordinateur. La chaîne de traitement est ensuite la même que pour le contrôle-sanction automatisé. L'avis de contravention parvient directement au propriétaire du véhicule dont le nom figure sur la carte grise. Le paiement se fait auprès d’un centre d’encaissement. Le CNT pourrait traiter une bonne partie de ce flux supplémentaire d’amendes car il est aujourd’hui surdimensionné : il 64) Un arrêté du 2 juin 2009 relatif à la procédure de l'amende forfaitaire, vient de préciser les conditions dans lesquelles la constatation d'une infraction ne permettant pas l'édition immédiate de l'avis de contravention en raison de l'utilisation d'un appareil électronique sécurisé, peut être réalisée, puis adressée au redevable.
 
 <!-- p. 17 -->
-<!-- entete-page: LA GESTION DU PRODUIT DES AMENDES DE CIRCULATION ROUTIÈRE 119 -->
 
 traite environ 8 millions d’amendes par an alors que sa capacité lui permettrait d’en traiter de l’ordre de 20 millions.
 
@@ -380,7 +364,6 @@ L’article L.2334-24 du CGCT dispose que l’État rétrocède aux communes et 
 65) Dans le projet de loi de finances pour 2010 les crédits prévus pour l’expérimentation du PVe ne sont que de 1,46 M€.
 
 <!-- p. 18 -->
-<!-- entete-page: 120 COUR DES COMPTES -->
 
 Le produit des amendes est donc réparti66 entre les communes au prorata des contraventions émises et non de celles qui, parmi elles, sont payées. Il est vrai qu’en l'état des systèmes d’information, le recensement des seules amendes payées est impossible.
 
@@ -402,7 +385,6 @@ La redistribution du produit des amendes entre les communes est donc déconnect�
 66) Les dotations versées par l’État aux collectivités bénéficiaires (article R.2334-10 du code général des collectivités territoriales) sont calculées sur la base des nombres de contraventions dressées l’année antérieure et du produit des amendes forfaitaires encaissé l’année antérieure également. Au cours de l’année, la DGCL divise le produit encaissé l’année précédente par le nombre de contraventions dressées : le résultat de cette division est la « valeur du point ». Cette valeur du point est appliquée au nombre de contraventions constatées sur le territoire de chaque collectivité pour déterminer le montant des dotations versées directement aux communes de plus de 10 000 habitants ou réparties par les conseils généraux entre les autres. Les communes doivent affecter ces fonds au financement d’investissements pour la sécurité routière ou les transports collectifs.
 
 <!-- p. 19 -->
-<!-- entete-page: LA GESTION DU PRODUIT DES AMENDES DE CIRCULATION ROUTIÈRE 121 -->
 
 #### __________CONCLUSION ET RECOMMANDATIONS ________
 
@@ -425,7 +407,6 @@ A l’issue de son contrôle sur la gestion des amendes elle est conduite à for
 - reconsidérer les modes de répartition du produit des amendes entre collectivités territoriales afin d’en réduire les effets pernicieux.
 
 <!-- p. 20 -->
-<!-- entete-page: 122 COUR DES COMPTES -->
 
 <!-- tableau id=p020-t193 pages=20 -->
 - **Titre** : Traitements selon le service verbalisateur (source: Cour des comptes)
@@ -447,7 +428,6 @@ A l’issue de son contrôle sur la gestion des amendes elle est conduite à for
 a : il est toujours possible de payer en numéraire dans une trésorerie, qui virera ensuite les fonds au CEA. b : l’OMP est compétent pour les retraits de points et l’émission des amendes forfaitaires majorées. c : les timbres amendes s’acquièrent chez les buralistes ou dans un service des finances ; une amende forfaitaire majorée ne peut être payée par timbre amende.
 
 <!-- p. 21 -->
-<!-- entete-page: LA GESTION DU PRODUIT DES AMENDES DE CIRCULATION ROUTIÈRE 123 -->
 
 <!-- tableau id=p021-t174 pages=21 -->
 | Police aux frontières (PAF) | Gendarmerie | Contrôle-sanction automatisé - CACIR | Polices municipales |
@@ -467,7 +447,6 @@ a : il est toujours possible de payer en numéraire dans une trésorerie, qui vi
 CEL: centre encaissement de Lille CER: centre encaissement de Rennes BC : bureau des contraventions du service verbalisateur TCA: trésorerie contrôle automatisé à Rennes CEA: centre encaissement des amendes de Rennes DDSP : direction départementale de la sécurité publique CNT: centre national de traitement (CSA)
 
 <!-- p. 22 -->
-<!-- entete-page: 124 COUR DES COMPTES -->
 
 #### RÉPONSE DU MINISTRE DU BUDGET, DES COMPTES PUBLICS,
 
@@ -490,7 +469,6 @@ Au demeurant, l’augmentation du taux de paiement spontané des amendes, comme 
 Je partage en revanche le constat de la Cour, relevant qu’une dépénalisation des amendes de stationnement ne corrigerait pas les défauts du système actuel de gestion des amendes.
 
 <!-- p. 23 -->
-<!-- entete-page: LA GESTION DU PRODUIT DES AMENDES DE CIRCULATION ROUTIÈRE 125 -->
 
 L’objectif devrait donc être désormais, comme le souhaite la Cour, le développement, sur la base du bilan des expérimentations en cours, de la procédure de procès-verbal électronique (PVe).
 

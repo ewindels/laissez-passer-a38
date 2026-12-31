@@ -30,7 +30,6 @@ errata: []
 # 2019
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Écologie, développement et mobilité durables
 
@@ -55,7 +54,6 @@ Graphique n° 1 : Mission EDMD - exécution 2019 (CP, en M€)
 Source : Cour des comptes, d’après Chorus. Données non retraitées.
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 3 -->
 
 ## Synthèse
 
@@ -72,7 +70,6 @@ Les moyens humains consacrés à la mission restent importants mais sont en dimi
 En dépit d’une légère inflexion en 2019, la tendance à la « déqualification » de la structure des emplois se poursuit et amène la Cour à s’interroger sur ses conséquences à long terme sur l’exercice des missions du ministère.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ##### Plus de la moitié des crédits de la mission sont des dépenses d’intervention
 
@@ -85,7 +82,6 @@ Les trois quarts des dépenses d’intervention de la mission sont destinées au
 Les crédits d’investissement exécutés s’établissent en 2019 à 1 175,9 M€ en AE (soit 21,5 % de plus qu’en 2018) et 1 028,3 M€ en CP (soit 25,6 % de moins qu’en 2018, mais un niveau proche de celui de 2017). La diminution de la consommation de CP s’explique par la dépense exceptionnelle sur le programme 203 en 2018, qui correspondait au remboursement de l’indemnité en une fois du contrat de l’écotaxe pour les poids lourds (295 M€ sur le titre 5). Les principales dépenses d’investissement sont consacrées aux opérations routières inscrites aux contrats de plans État-régions, à celles de régénération routière et à des grands projets routiers.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 5 -->
 
 ##### Un meilleur pilotage de la masse salariale
 
@@ -102,7 +98,6 @@ En 2019, les ressources sur crédits budgétaires en provenance des programmes d
 Le coût des 47 dépenses fiscales de la mission atteint 4,71 Md€ pour 2019. Sur la période 2008-2019, il s’est élevé de 42 %, soit une augmentation de 1,4 Md€. Deux des principales dépenses fiscales bénéficient aux entreprises et portent sur la taxe intérieure de consommation des produits énergétiques : le tarif réduit appliqué au gazole pour le transport routier de marchandises supérieur à 7,5 tonnes (1,6 Md€) et le tarif réduit pour les produits énergétiques utilisés dans les installations grandes consommatrices d’énergie et soumises au régime des quotas d’émission de gaz à effet de serre (903 M€). Le crédit d’impôt pour la transition énergétique, qui bénéficie aux ménages, s’élève à 1,1 Md€ en dépit des ajustements dont il a l’objet encore en 2019.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Les dépenses fiscales font l’objet de travaux d’évaluation et d’un pilotage insuffisants en interministériel. Certaines sont non conformes aux objectifs de politiques publiques de la mission (exonérations sectorielles de taxe intérieure de consommation des produits énergétiques notamment).
 
@@ -115,7 +110,6 @@ devrait permettre de répondre en partie à ce problème. La reprise, dans le bu
 [^1]: 1 Le CAS Aides à l’acquisition de véhicules propres est clos depuis le 1er janvier 2020 ; les dépenses afférentes relèvent du programme 174. Le CAS Transition énergétique sera clos au 1er janvier 2021 ; les dépenses afférentes relèveront du programme 345.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 7 -->
 
 Cette réflexion doit être complémentaire aux travaux menés sur le « budget vert », destinés à évaluer la compatibilité des budgets nationaux avec les objectifs environnementaux.
 
@@ -132,7 +126,6 @@ La trajectoire des dépenses du programme 345 demeure préoccupante. Entre 2017 
 La trajectoire de l’AFITF ou celle de la SGP justifient du maintien d’une vigilance approfondie en 2020.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 # RECOMMANDATIONS
 
@@ -149,7 +142,6 @@ Recommandation n° 3 (MTES et MACP) : Procéder à une évaluation des impacts e
 Recommandation n° 4 (MTES) : Avant le 30 juin 2021, réaliser pour chacun des fonds sans personnalité juridique gérés par la caisse des dépôts et consignations une évaluation détaillée des coûts et des économies qu’engendrerait la reprise en interne de la gestion des actions financées par ces fonds.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 9 -->
 
 ## Sommaire
 
@@ -172,14 +164,12 @@ SATISFAISANTE ................................................ 13
 3.1 Une évaluation plus que jamais indispensable des dépenses fiscales qui représentent plus du tiers des crédits de la mission ......................... 77 3.2 La nécessité d’un exercice effectif de la tutelle, renforcée par le poids important des opérateurs et des taxes affectées ....................................... 87
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 3.3 Le fonds de prévention des risques naturels majeurs, principal fonds sans personnalité juridique de la mission .................................... 97 3.4 L’accompagnement de la prime à la conversion et des rénovations d’infrastructures par le grand plan d’investissement.................................... 102 3.5 Une dépense totale croissante et fragmentée 105
 
 ANNEXES ............................................................. 115
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 11 -->
 
 ## Introduction
 
@@ -200,7 +190,6 @@ Les emplois autorisés du ministère représentent 39 373 ETPT. Ils ont été ex
 La mission EDMD porte des politiques publiques variées dans les domaines de transports, de l’écologie, de l’énergie et des risques naturels et technologiques, partagées avec les 37 opérateurs de l’État rattachés à titre principal à la mission. En complément des subventions et des transferts (1,75 Md€), plusieurs d’entre eux sont affectataires de ressources fiscales à hauteur de 5,1 Md€.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 La première partie analyse l’exécution budgétaire 2019 au niveau de la mission, à la fois au regard de la programmation initiale et de l’exécution 2018. Elle ébauche pour la première fois une analyse rétrospective sur dix ans et s’intéresse aux perspectives associées à la trajectoire budgétaire.
 
@@ -209,7 +198,6 @@ La deuxième partie analyse les principaux enjeux de l’exécution par programm
 La troisième partie vise à mettre l’exécution budgétaire en perspective par une présentation des autres moyens qui financent la politique publique portée par la mission et par une analyse rétrospective de l’ensemble de ces moyens sur moyenne période.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 13 -->
 
 1 UNE EXECUTION BUDGETAIRE SATISFAISANTE
 
@@ -244,7 +232,6 @@ Tableau n° 1 : Évolution des crédits initiaux à périmètre courant et à
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Le programme 113 – Paysages, eau et biodiversité, connaît, à périmètre constant, une hausse de 11,02 % en AE et 8,17 % en CP en LFI 2019, après une hausse en LFI 2018 de 2,37 %. Cette hausse est répartie sur l’ensemble des sous-actions de l’action 7 Gestion des milieux et biodiversité qui concentre 92,6 % des crédits ouverts en LFI.2
 
@@ -261,7 +248,6 @@ Le 13 mars 2019, le contrôleur budgétaire et comptable ministériel (CBCM) a �
 [^2]: 2 En LFI 2020, les crédits ouverts se stabilisent à périmètre constant. À périmètre courant, ils augmentent du fait d’une subvention pour charge de service public de 41,20 M€ à l’Office français de la biodiversité. 3 La LFI 2020 consacre un nouveau changement de périmètre en transférant le chèque énergie du programme 345 au programme 174.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 15 -->
 
 ### 1.2 Des crédits ouverts supérieurs aux crédits initiaux, un taux de consommation élevé
 
@@ -272,7 +258,6 @@ Source : Cour des comptes, d’après Chorus. Données non retraitées.
 L’importance des fonds de concours (principalement en provenance de l’AFITF) et des reports, néanmoins dans une bien moindre mesure depuis deux ans, explique que, comme les années précédentes, les crédits ouverts sont largement supérieurs aux crédits initiaux de la loi de finances.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 #### 1.2.1 Une deuxième année de mise en réserve initiale modérée
 
@@ -300,15 +285,12 @@ Tableau n° 2 : Montant et taux de mise en réserve initiale et de
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 17 -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 [^4]: 4 Cette différence et son ampleur ont été justifiées en s’appuyant sur le paragraphe I.c du la circulaire citée, applicable aux programmes « qui n'ont pas respecté les principes visant à garantir la qualité des gestions 2018 et 2019. »
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 17 -->
 
 Source : Cour des comptes.
 
@@ -335,7 +317,6 @@ Les reports de crédits de 2018 vers 2019 de la mission se sont élevés à 1 28
 -pour les crédits budgétaires : 545,85 M€ en AE (dont 446 M€ pour le programme 345 au titre des engagements non consommés depuis 2016 pour l’indemnisation de la fermeture de la centrale de Fessenheim, et 57,59 M€ pour le programme
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 203) et 65,43 M€ en CP (dont 17,88 M€ pour le programme 2035 et 18,33 M€ pour le programme 345) ; - pour les fonds de concours : 230,69 M€ en AE et 162,86 M€ en CP (dont 195,92 M€ en AE et 113,74 M€ en CP pour le programme 203) ; - pour les autorisations d’engagement affectées et non engagées (AENE) sur tranches fonctionnelles : 507,17 M€ en AE uniquement, dont 504,42 M€ pour le seul programme 203.
 
@@ -348,7 +329,6 @@ Les reports d’AE de 2018 sur 2019 poursuivent la tendance observée depuis que
 [^5]: 5 Sur ce programme, les annulations ont excédé la réserve initiale avec l’annulation partielle des reports de 2018 et des crédits pour le contrat d’exploitation CDG express et pour la compensation Fret.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 19 -->
 
 Les reports de CP résultent principalement de fonds de concours. Ils sont réduits de 2018 vers 2019 (1,3 % des crédits ouverts), les modalités de fin de gestion 2018 ayant permis une meilleure consommation des crédits. Les reports de 2019 sur 2020 devraient être encore plus réduits : dès la fin novembre, les services ont eu confirmation de l’absence de gel temporaire sur les crédits de fonds de concours6.
 
@@ -363,7 +343,6 @@ En gestion, les programmes de la mission ont été concernés par treize décret
 [^6]: 6 Cependant, les recettes de fonds de concours recouvrées dans la deuxième quinzaine de décembre n’ont pas fait l’objet de rattachement avant le 31 décembre 2019, pour un montant d’environ 30 M€. 7 Décret de virement n° 2019-845 8 Décret n° 2019-1165 du 12 novembre 2019
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 #### 1.2.4 Des annulations et ouvertures de crédits modestes
 
@@ -372,7 +351,6 @@ Les annulations en gestion en 2019 ont été portées par la LFR. Un décret de 
 [^9]: 9 Avec des décisions semblant parfois contradictoires mais sur des montants limités : le programme 113 a ainsi bénéficié de transferts positifs et négatifs au cours de l’année (dont + 0,8 M€ en AE et – 3 M€ en AE=CP le même jour par deux décrets distincts).
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 21 -->
 
 <!-- tableau id=p021-t147 pages=21 -->
 | Tableau n° 4 : Annulations et ouvertures par programme en LFR › En M€ et en % | Tableau n° 4 : Annulations et ouvertures par programme en LFR › Annulation ou ouverture (HT2) › AE | Tableau n° 4 : Annulations et ouvertures par programme en LFR › Annulation ou ouverture (HT2) | Tableau n° 4 : Annulations et ouvertures par programme en LFR › Annulation ou ouverture (HT2) › CP | Tableau n° 4 : Annulations et ouvertures par programme en LFR › Taux d'annulation ou d'ouverture/LFI (HT2) › AE |  | Tableau n° 4 : Annulations et ouvertures par programme en LFR › Taux d'annulation ou d'ouverture/LFI (HT2) | Tableau n° 4 : Annulations et ouvertures par programme en LFR › Taux d'annulation ou d'ouverture/LFI (HT2) › CP | Tableau n° 4 : Annulations et ouvertures par programme en LFR | Tableau n° 4 : Annulations et ouvertures par programme en LFR › Taux d’annulation ou d’ouverture /crédits disponibles (HT2) › AE | Tableau n° 4 : Annulations et ouvertures par programme en LFR › Taux d’annulation ou d’ouverture /crédits disponibles (HT2) | Tableau n° 4 : Annulations et ouvertures par programme en LFR › Taux d’annulation ou d’ouverture /crédits disponibles (HT2) › CP |
@@ -399,7 +377,6 @@ Ce niveau d’annulation est sans commune mesure par rapport aux années antéri
 En AE, tous les programmes ont supporté des annulations, à l’exception des programmes 217 et 345. En CP, tous les programmes ont supporté des annulations, à l’exception du programme 174.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Les principales ouvertures ont porté sur :
 
@@ -416,7 +393,6 @@ En 2019, la mission reçoit une nouvelle fois une grande part des fonds de conco
 [^10]: 10 Annexe au projet de loi de finances pour 2019 – État récapitulatif des crédits de fonds de concours et attributions de produits (2017/2018)
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 23 -->
 
 Presque entièrement imputables à ce programme, les montants concernés ont, dans l’ensemble, été évalués au mieux au stade du projet de loi de finances au regard des incertitudes qui affectent leur rattachement.
 
@@ -429,7 +405,6 @@ Recommandation n° 1. (MTES et MACP) : Poursuivre l’amélioration du suivi des
 Selon le ministère, les dépenses sur fonds de concours auraient représenté 2,2 Md€ en 2019, soit un taux de consommation des crédits ouverts de fonds de concours de 98 %.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Graphique n° 4 : Exécution des crédits de paiement de fonds de
 
@@ -444,7 +419,6 @@ La gestion infra-annuelle des crédits de la mission s’est encore améliorée 
 Les programmes de la mission ont globalement fait bon usage de l’auto-assurance face à des aléas divers.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 25 -->
 
 Cette appréciation se fonde en premier lieu sur le taux de consommation. Elle tient aussi compte des volumes financiers que peuvent réellement piloter les responsables de programme11.
 
@@ -459,7 +433,6 @@ En 2019, les dépenses de la mission s’élèvent à 15 Md€ en AE et 14,32 Md
 [^11]: 11 La part des subventions pour charges de service public ou les dépenses contraintes sont difficilement pilotables dans le cadre annuel. Leur inclusion dans le calcul de la réserve au taux de base peut donc être interrogée.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Tableau n° 5 : Consommation des AE et des CP en 2018 et 2019
 
@@ -478,7 +451,6 @@ Les risques de dépassement identifiés par la Cour des comptes dans le Rapport 
 [^12]: 12 CAS Aide à l’acquisition de véhicules propres. 13 Dont 295 M€ de titre 5 et 30 M€ de titre 3.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 27 -->
 
 À périmètre constant de 201914, les dépenses de la mission sont en hausse (+ 3,4 %) pour les mêmes raisons que celles précédemment évoquées.
 
@@ -505,7 +477,6 @@ Tableau n° 6 : Évolution des crédits consommés à périmètre courant
 14 Les retraitements opérés pour établir un périmètre constant sont les suivants : - les crédits 2018 du programme 174 ont été majorés du montant dépensé en 2018 pour la prime à la conversion par le CAS Aide à l’acquisition de véhicules propres (365 M€), minoré du transfert de 38 M€ du programme 174 vers le CAS pour le financement de cette prime ; - les crédits 2018 des programmes 159, 203, 205 et 217 ont été minorés d’un montant de 16,9 M€ correspondant au débasage des loyers budgétaires en 2019 ; - les crédits 2018 des programmes 203 et 217 ont été minorés du montant de divers transferts sortants en 2019 pour 5,3 M€ (4,7 M€ du programme 203 vers le programme 119 – Concours financiers aux collectivités territoriales et à leurs groupements dans le cadre de la compensation aux régions de la redevance de quai ; 0,6 M€ correspondant à divers transferts sortants du programme 217) et majorés de deux transferts entrants pour un montant de 0,3 M€.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Le total des crédits de paiement ouverts pour la mission a représenté 118,8 % des crédits inscrits en LFI, cette proportion s’élevant à 165,1 % pour le programme 203, 123,4 % pour le programme 174 et 110,9 % pour le programme 113.
 
@@ -524,7 +495,6 @@ Source : Cour des comptes, d’après données Chorus et RAP. Les dépenses d’
 [^15]: 15 Ce ratio prend en compte, au dénominateur, les autorisations d’engagement affectées et non engagées (AENE) qui concernent essentiellement des opérations d’investissement routier pluriannuelles.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 29 -->
 
 Les dépenses par titre détaillées par programme font l’objet d’une présentation graphique en annexe n° 3.
 
@@ -543,7 +513,6 @@ Les dépenses en crédits de paiement destinées aux entreprises16 représentent
 [^16]: 16 Catégorie 62. 17 Catégorie 61.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Tableau n° 7 : Répartition des dépenses d’intervention de la
 
@@ -572,7 +541,6 @@ Sur le programme 345 – Service public de l’énergie, les dépenses relatives
 Sur le programme 174 – Énergie, climat et après-mines, la prime à la conversion représente les trois-quarts des transferts aux ménages (823,5 M€), tandis que les subventions versées aux organismes servant des prestations sociales aux mineurs et aux anciens salariés des offices d’électricité et du gaz d’Algérie, du Maroc et de Tunisie, sont en nette diminution (271 M€).
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 31 -->
 
 La classification des dépenses d’intervention en fonction de leur degré de rigidité18 entre dépenses « de guichet »19 et dépenses « discrétionnaires »20 est complexe. Car même pour les dépenses de guichet, l’État dispose de leviers pour régler le niveau de la dépense (sous réserve d’évolutions législatives ou réglementaires). À l’inverse, des dépenses dites « discrétionnaires » peuvent être contraintes du fait même d’engagements de l’État vis-à-vis de tiers et donc difficilement pilotables dans un cadre annuel. Cette classification mérite donc une attention particulière en raison de ses conséquences en gestion, notamment sur le calcul du taux de mise en réserve.
 
@@ -583,7 +551,6 @@ Le titre 2 représente 19,5 % des CP consommés de la mission. Les dépenses de 
 [^18]: 18 Distinction opérée par le ministère de l’action et des comptes publics. Le rapport économique, social et financier pour 2015, dans la liste des « dépenses de guichet » qu’il dresse, n’en identifie aucune dans le périmètre de la mission Écologie, développement et mobilité durables. Il classe au contraire les dépenses d’intervention dans les secteurs des transports (comme les subventions de l’État au secteur ferroviaire) et de l’écologie comme des dépenses « discrétionnaires ». 19 Dépenses dont le paiement intervient automatiquement dès lors que les bénéficiaires potentiels remplissent les critères d'éligibilité, principalement de droits à prestations. 20 Dépenses donnant lieu à une décision attributive de paiement ou subvention, qui peut être un acte unilatéral ou une convention.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Tableau n° 8 : Évolution 2017-2019 des crédits de personnel et des
 
@@ -609,7 +576,6 @@ Graphique n° 7 : Plafond d’emplois et exécution
 Source : Cour des comptes. Pour les années 2015 à 2017 incluses, le plafond d’emplois au périmètre de gestion comprend les programmes 217, 181 et 337.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 33 -->
 
 Le plafond d’emplois du pôle ministériel a connu une diminution de 46,8 % depuis 2008 (73 986 ETPT), en raison notamment d’importantes modifications de son périmètre d’intervention. En exécution, les effectifs ont diminué de 44,2 % et se sont toujours situés en-dessous de ce plafond. Cette baisse des effectifs s’explique à la fois par la contrainte pesant sur les effectifs de la fonction publique d’État et par les transferts ou les abandons de missions, principalement portés par les services déconcentrés21.
 
@@ -629,7 +595,6 @@ Le plafond d’emplois du pôle ministériel a connu une diminution de 46,8 % de
 [^21]: 21 Fin de l’assistance technique fournie par l’État aux collectivités pour des raisons de solidarité et d’aménagement du territoire (ATESAT), retrait de la mise à disposition auprès des collectivités territoriales en matière d’application du droit des sols (ADS) – environ 2 130 ETP en tout –, abandon progressif des missions d’ingénierie publique concurrentielle (environ 1 660 ETP), mesures de décentralisation (environ 5 000 ETP), transfert des inspecteurs du permis de conduire et de la sécurité routière au ministère de l’intérieur (environ 1 330 ETP) et transfert des services de navigation à Voies navigables de France (pour plus de 4 300 ETPT) notamment.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Les principales raisons de la diminution du plafond d’emplois entre 201822 et 2019 (- 955 ETPT) sont :
 
@@ -650,7 +615,6 @@ La diminution du nombre de transferts en gestion résulte quant à elle principa
 [^22]: 22 La LFI 2018 avait fixé le plafond d’emplois à 40 805 ETPT. Une correction technique, réalisée en LFR 2018, a diminué ce plafond de 477 ETPT pour l’établir à 40 328 ETPT en application de l’article 11 de la loi de programmation des finances publiques. 23 Prise en compte de la diminution des effectifs mis à disposition des collectivités territoriales, non traduite en loi de finances 2018.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 35 -->
 
 ###### 1.3.2.2.2 La poursuite préoccupante de la déqualification de la structure des emplois du ministère en dépit d’une légère amélioration en 2019
 
@@ -678,7 +642,6 @@ La déqualification de la structure des emplois (ou « dépyramidage », corresp
 [^24]: 24 Si le ministère a bénéficié du report de 4 ETP de catégorie A en raison de la sur-exécution du schéma d'emploi de 2018, ces emplois ont été gagés au bénéfice de la création d’emplois à l’Anah pour la transformation du CITE en prime. L’allègement de 5 ETP porte uniquement sur des emplois de catégorie C (renfort d’agents d’exploitation de la direction interdépartementale des routes Nord au titre du Brexit). 25 Mais contrairement aux années précédentes où il était souvent exécuté au-delà de sa cible (par exemple, sur-exécution de 58 ETP en 2017).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 En 2019 comme en 2018, le ministère n’a recruté aucun ouvrier d’État. La Cour considère donc que la recommandation qu’elle formulait depuis plusieurs années en la matière est mise en œuvre, mais restera attentive à ses conséquences.
 
@@ -703,7 +666,6 @@ La Cour s’interroge à nouveau sur l’incidence que cette mesure peut avoir, 
 [^26]: 26 Suppression de 59 ETP sur les 88 prévus. 27 Suppression de 355 ETP sur les 296 prévus. 28 Suppression de 397 ETP sur les 422 prévus
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 37 -->
 
 Le recours à des marchés de prestations intellectuelles juridiques
 
@@ -720,7 +682,6 @@ Compte tenu de la particularité des emplois et de la masse salariale rattachés
 [^29]: 29 Sur la base de ce constat, la Cour a recommandé au ministère d’élaborer, au plus tard en 2020, un plan ministériel de gestion prévisionnelle des ressources humaines (GPRH), incluant la gestion prévisionnelle des emplois, des effectifs et des compétences (GPEEC) dans son rapport sur le bilan de l’organisation de l’administration central des ministères de la transition écologique et solidaire et de la cohésion des territoires (décembre 2018). 30 Après plusieurs mouvements de crédits pour un montant total de 2,5 M€ et des ouvertures de fonds de concours à hauteur de 12,3 M€.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ###### 1.3.2.3 Des dépenses de fonctionnement (titre 3) en baisse en crédits de paiement
 
@@ -749,7 +710,6 @@ L’augmentation de la consommation d’AE résulte de l’engagement de 407 M�
 En CP, les programmes 203 (financement de PPP, de frais d’études et de recherche, principalement dans le domaine de l’entretien routier), 217 (dépenses immobilières et de fonctionnement courant de l’administration centrale, dépenses informatiques et dépenses de fonctionnement de la commission de régulation de l’énergie), 174 (enveloppe spéciale de transition énergétique) et 181 (dépenses de fonctionnement de l’Autorité de sûreté nucléaire et des services de prévision des crues et des inondations) constituent plus de 85 % de ces dépenses.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 39 -->
 
 ###### 1.3.2.3.2 La stabilité des subventions pour charges de service public (SCSP)
 
@@ -764,7 +724,6 @@ La diminution de la consommation de CP s’explique par la dépense exceptionnel
 [^31]: 31 La subvention de 583,8 M€ à l’ADEME représente plus de 88 % des SCSP du programme. 32 Le programme 159 est composé à 94 % des SCSP versées aux opérateurs suivants : le Centre d’études et d’expertise sur les risques, l’environnement, la mobilité et l’aménagement (CEREMA, 199,5 M€), l’Institut national de l’information géographique et forestière (IGN, 88,9 M€) et Météo-France (164,6 M€). 33 La subvention pour charges de service public versée à Voies navigables de France (VNF) s’élève à 248,2 M€ en 2019.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Les dépenses d’investissement sont composées à plus de 99 % d’immobilisations incorporelles et se concentrent à plus de 97 % en CP sur le programme 203 – Infrastructures et services de transports. Elles financent principalement des infrastructures routières, soit au titre de l’entretien lourd, soit au titre du développement de nouvelles infrastructures. Une très grande partie de ces investissements est financée par des fonds de concours en provenance de l’AFITF.
 
@@ -777,7 +736,6 @@ Les dépenses d’opérations financières de la mission s’élèvent à 10,4 M
 [^34]: 34 Programme 217. 35 Programme 205. 36 Programme 181.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 41 -->
 
 #### 1.3.3 Une hausse des dépenses à périmètre courant liée à l’énergie
 
@@ -816,7 +774,6 @@ Source : Cour des comptes d'après les RAP de la mission et les données Chorus 
 À périmètre courant, les dépenses de la mission ont augmenté de 16 % entre 2009 et 2019. Elles ont diminué régulièrement entre 2009 et 2015, avant d’augmenter à nouveau à partir de 2016, à la faveur de la création du programme 345.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Graphique n° 9 : Exécution 2015-2019 (Mds €)
 
@@ -831,7 +788,6 @@ Une des caractéristiques de la mission réside dans le fait que les crédits ou
 [^37]: 37 Ainsi que, jusqu’en 2017, de l’importance des reports entrants et jusqu’en 2018, des transferts liés aux modalités de gestion de la masse salariale des personnels œuvrant pour les missions de cohésion territoriale et de sécurité routière.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 43 -->
 
 Graphique n° 10 : LFI et exécution 2015-2019 (AE, Mds €)
 
@@ -842,7 +798,6 @@ Graphique n° 11 : LFI et exécution 2015-2019 (CP, Mds €)
 Source : Cour des comptes. Les données des exercices 2015, 2016, 2017 et 2018 ont été retraitées des annulations intervenues au titre des redéploiements liés aux programmes d’investissements d’avenir (respectivement 160 M€, 232,6 M€, 50,8 M€ et 25 M€).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ### 1.4 Une trajectoire budgétaire partiellement menacée par quelques contentieux
 
@@ -863,7 +818,6 @@ Le montant total des charges à payer de la mission au titre de 2019 s’élève
 [^38]: 38 Les charges à payer automatiques correspondent aux services faits certifiés mais non payés au 31 décembre de l’année. 39 Les charges à payer complémentaires correspondent aux services faits qui ont été constatés avant le 31 décembre de l’année mais n’ont pas été certifiés avant cette date. 40 Les charges à payer supplémentaires correspondent à des biens et/ou des services réceptionnés dans l’année mais dont le service fait n’a pas été saisi dans Chorus.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 45 -->
 
 Tableau n° 13 : Montant total des charges à payer automatiques,
 
@@ -894,7 +848,6 @@ atteignent 5,81 Md€ contre 5,14 Md€ en 2018, soit une hausse de 13 % (après
 [^41]: 41 Les restes à payer correspondent à des autorisations d’engagement consommées et non soldées par un paiement. Les restes à payer permettent ainsi l’évaluation précise des paiements qui devront intervenir sur un exercice ultérieur et qui s’imputeront sur l’exécution des budgets futurs.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 <!-- tableau id=p046-t195 pages=46 -->
 - **Titre** : Tableau n° 14 : Évolution du montant des restes à payer
@@ -921,7 +874,6 @@ Les programmes 217 et 345 représentent respectivement 12,3 % et 11,8 % des rest
 [^42]: 42 Les restes à payer du programme 217 résultent du crédit-bail de la Tour Séquoia et du bail emphytéotique administratif de la paroi Sud de la Grande Arche à La Défense. 43 Bien que les restes à payer de l’ensemble du programme diminuent, ceux relatifs à l’action 14 (économie sociale et solidaire) restent stables à 7 M€, ce qui doit constituer un point de vigilance pour le responsable du programme.
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 47 -->
 
 #### 1.4.2 Des provisions pour litiges couvrant moins de la moitié des risques contentieux
 
@@ -934,7 +886,6 @@ La Cour relève que l’application des règles de provisionnement mentionnées 
 [^44]: 44 Le risque financier total est constitué de la somme des requêtes des contentieux provisionnés et non provisionnés.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Par ailleurs, les documents budgétaires (PAP et RAP) ne comportent pas d’informations relatives aux contentieux provisionnés. Eu égard aux enjeux financiers, une meilleure information du Parlement est nécessaire même si les montants provisionnés, qui apparaissent en comptabilité générale, ne se traduisent pas automatiquement par une inscription budgétaire.
 
@@ -949,7 +900,6 @@ La structuration du programme 203 est restée relativement stable en 2019 par ra
 [^45]: 45 Au cours du débat parlementaire, par amendement gouvernemental, deux lignes ont été revues à la baisse, portant l’essentiel de la baisse de crédit du programme : la sous action 41-04 « subvention SNCF réseau (fret) » (-10,1 M€), la sous action 44-03 « transports collectifs : tarifs sociaux » (-10,1 M€).
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 49 -->
 
 - + 29 M€ pour le dragage des ports 46;
 
@@ -970,7 +920,6 @@ Dans les précédentes NEB, la Cour avait mis en garde l’État sur un éventue
 [^46]: 46 Augmentation conforme aux suites du comité interministériel de la mer de novembre 2018. Un changement de calcul des frais généraux et une amélioration de la productivité auraient permis de couvrir d’autres dépenses régaliennes.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Par ailleurs, en cours d’année, 680 M€ d’AE ont été ajoutés au budget au titre du financement des rames des TET des lignes Paris-Clermont-Ferrand et Paris-Limoges-Toulouse. Il ne s’agit cependant que de l’anticipation de quelques mois d’une action prévue auparavant en 2020.
 
@@ -981,7 +930,6 @@ La pérennisation des ressources de l’agence reste un point d’attention au v
 [^47]: 47 Initialement attendues à hauteur de 500 M€, elles ont d’abord été estimées, lors de l’élaboration du budget 2019, à moins de 100 M€. D’une part, les recettes des radars avaient chuté et, d’autre part, l’AFITF ne se voit attribuer que le reliquat des recettes, d’autres programmes étant financés en priorité. Cette dernière règle a été partiellement remise en cause pour préserver au mieux les ressources de l’agence.
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 51 -->
 
 #### 2.1.2 Dans le domaine ferroviaire, des concours et des transferts croissants pour répondre au besoin d’entretien et de régénération du réseau
 
@@ -1010,7 +958,6 @@ Le concours fret n’a pas été versé en 2019 (comme de 2012 à 2017), à la d
 [^48]: 48 Ou 65 % des crédits d’intervention du programme.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 <!-- tableau id=p052-t289 pages=52 -->
 - **Titre** : Tableau n° 16 : Compensation fret, concours fret, évolution 2010-2019
@@ -1032,7 +979,6 @@ Cette subvention résulte de l’application du principe de réinvestissement de
 [^49]: 49 Montant mentionné dans le PAP 2020. Le montant de dividendes de SNCF Mobilités pris en compte dans le calcul de cette dotation est le montant perçu par la SNCF au cours des exercices budgétaires précédents 50 Qui prévoit, sur la durée du contrat, le versement de dotations à SNCF Réseau issues des dividendes de SNCF Mobilités et du produit de l’intégration fiscale du groupe public ferroviaire pour un montant cumulé de 4,65 Md€.
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 53 -->
 
 Elle est financée par un fonds de concours en provenance de l’EPIC SNCF, versé au programme 203, qui le reverse en intégralité à SNCF Réseau.
 
@@ -1053,7 +999,6 @@ La Commission européenne a approuvé la prolongation du régime pour la périod
 [^51]: 51 Cf. rapport de la Cour, L’EPIC SNCF – comptes et gestion – exercices 2015 à 2018, janvier 2020. 52 Et 8,8 M€ pour le services fluviaux et maritimes.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 #### 2.1.3 Les engagements en faveur de l’investissement routier augmentent légèrement par rapport à 2018
 
@@ -1064,7 +1009,6 @@ Ces évolutions confirment la reprise des dépenses en faveur du mode routier in
 [^53]: 53 Dans sa décision, la Commission constate que « les aides accordées sur la période 2013–2017 ont eu un effet incitatif puisque, selon les autorités françaises, les trafics du transport combiné aidé ont progressé de 9 % entre 2013 et 2017. Pour autant, le transport combiné peut encore progresser pour accroitre sa part dans l’offre de transport de marchandises car c’est un secteur qui n’a pas épuisé son potentiel de croissance. » 54 Projet annuel de performance, annexe au PLF 2019, p. 50. 55 1 797,8 M€ en incluant le remboursement du PPP de l’écotaxe poids lourds. 56 L’évolution des CP peut dépendre de l’avancement des travaux et de la disponibilité effective des crédits, rendant l’augmentation des efforts moins immédiate à constater que par l’examen des AE.
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 55 -->
 
 Les dépenses d’investissement en développement (203-01) sont en hausse en AE à 604 M€ et en baisse en CP à 559,6 M€ (contre 546,0 M€ en AE et 688,4 M€57 en CP en 2018).
 
@@ -1073,14 +1017,12 @@ Les dépenses en entretien routier et régénération routière, en titre 5, son
 [^57]: 57 983,4 M€ en incluant le remboursement du PPP de l’écotaxe poids lourds.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 Tableau n° 17 : Évolution de la structure des investissements d’entretien routier et régénération (en CP, titre 5 du programme 203)
 
 Source : Cour des Comptes, d’après restitution Chorus (au 15/01/2020). La modification de nomenclature appliquée au programme 203 en 2018 a conduit à une réduction du nombre de domaines fonctionnels. Pour l’essentiel, les dépenses relevant des anciens domaines précédemment identifiés sous les intitulés « régénération », « sécurité des tunnels », « aménagements de sécurité » et « trafic et information routière » sont regroupés sous l’intitulé « régénération routière ». Les autres domaines suivis sont regroupés sous l’intitulé « entretien routier ».
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 57 -->
 
 L’examen de l’évolution des dépenses tous titres confondus confirme la hausse des moyens du programme consacré à l’entretien du réseau routier national et à sa régénération par rapport à 2017. Dans le domaine routier, certaines dépenses annexes aux investissements sont classées en titre 3 ou 6 (études, conventions).
 
@@ -1104,7 +1046,6 @@ Tableau n° 18 : Dépenses en faveur de la route, hors développement
 Les efforts entrepris depuis 2012 ne se traduisent toujours pas dans l’indicateur composite de l’état des chaussées du réseau routier national. L’inertie de cet indicateur a été signalée dans les NEB précédentes : l’absence d’évolution positive de cet indicateur doit interroger à la fois sur le niveau suffisant des crédits consacrés et leur bonne utilisation.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 Tableau n° 19 : Indicateur de l’état du réseau routier national
 
@@ -1127,7 +1068,6 @@ En 2019, 3 248,61 M€ de crédits de paiement ont été consommés sur le progr
 La compensation des charges de service public de l’énergie est répartie entre le compte d’affectation spéciale Transition Énergétique (CAS TE) et le programme 345 – Service public de l’énergie, l’un comme l’autre créés en 2015.
 
 <!-- p. 59 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 59 -->
 
 Tableau n° 20 : Répartition des charges de service public entre le
 
@@ -1155,7 +1095,6 @@ Les charges de service public au titre de l’année 2019 ont été calculées p
 [^58]: 58 Les zones insulaires non interconnectées au réseau électrique métropolitain français (ZNI) désignent les îles françaises dont l’éloignement géographique empêche ou limite une connexion au réseau électrique continental : la Corse, la Guadeloupe, la Martinique, la Guyane, La Réunion, Mayotte, Saint-Pierre-et-Miquelon, Saint-Martin, Saint-Barthélemy, Wallis-et-Futuna et les îles du Ponant et Chausey. 59 Cette ligne connaît une diminution très importante en raison de la réduction massive des tarifs sociaux au profit du chèque énergie (directement versé par l’État aux bénéficiaires). Au-delà des tarifs sociaux maintenus pour Saint-Martin et Saint-Barthélemy, plusieurs charges sociales continueront néanmoins d’être prises en charge sur celle-ci sur l’ensemble du territoire national.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 Par le dispositif de soutien à la transition énergétique, l’État est juridiquement engagé sur une longue période envers les producteurs d’énergie renouvelable, soit en fonction de tarifs fixés réglementairement (installations mentionnées à l’article L. 314-1 du code de l’énergie), soit par des contrats conclus après mise en concurrence dans les conditions prévues aux articles L. 311-10 et suivants du même code. Dans ses notes relatives à l’exécution budgétaire du CAS Transition énergétique pour les exercices précédents, la Cour avait recommandé de mettre en œuvre un mécanisme d’autorisations d’engagement adapté aux soutiens aux énergies renouvelables (EnR) électriques, afin de faire approuver par le Parlement le volume d’engagement résultant de ce dispositif de soutien.
 
@@ -1170,7 +1109,6 @@ La présentation de ces charges hors bilan devrait toutefois être améliorée, 
 Le chèque énergie a été créé par l’article 201 de la loi n° 2015-992 du 17 août 2015 relative à la transition énergétique et pour la croissance verte60. C’est une aide sociale qui n’entre pas dans le périmètre des charges de service public, à la différence des tarifs sociaux. Attribué en tenant compte du niveau du revenu fiscal de référence (RFR) et de la composition des ménages, il varie entre 48 et 227 €61.
 
 <!-- p. 61 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 61 -->
 
 En 2019, ce sont 5 686 812 chèques qui ont été émis62, pour un montant de 839,6 M€ en AE, et envoyés en avril 2019 aux bénéficiaires sur la base des fichiers transmis par la DGFIP. Le montant moyen des chèques émis est de 147,65 €.
 
@@ -1185,7 +1123,6 @@ Dans la NEB 2017, la Cour avait relevé des pratiques manquant de rigueur comme 
 [^60]: 60 Codifiées aux articles L.124-1 et suivants du code de l’énergie. 61 Il peut être utilisé tant pour payer des factures de consommation que pour réaliser des travaux visant à réaliser des économies d’énergie. 62 En 2019, le chèque énergie a vu ses bénéficiaires augmenter de deux millions, après un relèvement du plafond de ressources. 63 4 046 451 pour la campagne 2019, 335 043 pour la campagne 2018, 289 pour la campagne 2017 et 23 pour la campagne 2016.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 En 2018, le ministère a apporté des modifications pour renforcer le pilotage du dispositif. Il avait également indiqué travailler à l’établissement d’une nouvelle convention avec l’ASP pour améliorer les délais de facturation et le suivi financier du dispositif. Dans le cadre de la NEB 2018, la Cour, estimant que ces éléments allaient dans le bon sens, n’avait pas réitéré sa recommandation.
 
@@ -1198,7 +1135,6 @@ Le 22 janvier 2020, deux protocoles transactionnels, pour une valeur totale de 6
 Pour les détails concernant cette partie, le lecteur se réfèrera à la NEB 2019 du CAS Transition énergétique. En 2019, cette action a été exécutée conformément aux modalités fixées par l’article 5 (I c) de la loi n° 2015-1786 du 29 décembre 2015 de finances rectificative pour 2015. Cette action se terminera en 2020.
 
 <!-- p. 63 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 63 -->
 
 #### 2.2.3 Des dépenses en augmentation sur la péréquation dans les zones non interconnectées
 
@@ -1219,7 +1155,6 @@ Le droit à injection créé par la loi Egalim va également inciter les product
 [^64]: 64 EDF Systèmes énergétiques insulaires (EDF SEI), Électricité de Mayotte (EDM) et Électricité et Eau de Wallis-et-Futuna (EEWF) 65 Surcoûts de production d’électricité et surcoûts d’achat d’électricité dans le cadre de contrats de gré à gré conclus entre un producteur tiers et un opérateur historique. 66 Les installations de cogénération permettent la production combinée de chaleur et d’électricité à partir de gaz naturel ou d’autres ressources.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 Néanmoins, les projections budgétaires pluriannuelles ne laissent apparaître qu’une inflexion à partir de 2020. Les dépenses continuent d’augmenter d’ici là, passant de 699 M€ en 2018, à 726 M€ en 2019 ; 748 M€ sont prévus en LFI 2020
 
@@ -1230,7 +1165,6 @@ Le protocole d’indemnisation prévoit plusieurs versements de l’État au pro
 [^67]: 67 77 M€ en 2020 ; 77,7 M€ en 2021 ; 77,9 M€ en 2022 ;87 M€ en 2023 ; 87 M€ en 2024. 68 Cour des comptes, Communication à la commission des finances du Sénat, L’arrêt et le démantèlement des installations nucléaires. Février 2020, 172 p, disponible sur www.ccomptes.fr.
 
 <!-- p. 65 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 65 -->
 
 ### 2.3 Programme 174 – Énergie, climat et après-mines
 
@@ -1247,7 +1181,6 @@ La prime à la conversion (823,5 M€ consommés pour 596 M€ en LFI) a fait l�
 La forte dynamique des dépenses a été constatée dès le début de l’année. Une révision du barème a ainsi été réalisée en cours d’année pour le rendre plus restrictif ; elle a effectivement ralenti le rythme de dépôt des demandes.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 La prime à la conversion en 2019
 
@@ -1268,7 +1201,6 @@ o 8,9 M€ de crédits budgétaires reportés de 2018 sur 2019 ; o 19,5 M€ cor
 [^69]: 69 Les crédits destinés au financement de la prime à la conversion relèvent du Grand plan d’investissement et ont été exonérés de mise en réserve. Le programme 174 a fait l’objet sur le reste des crédits d’une mise en réserve majorée.
 
 <!-- p. 67 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 67 -->
 
 o 19,9 M€ transférés du programme 345 – Service public de l’énergie ; o 77,2 M€ votés en loi de finances rectificative pour 2019 ; o 70 M€ de la dotation pour dépenses accidentelles et imprévisibles (programme 552) ;
 
@@ -1292,7 +1224,6 @@ La prévision de dépense sur ce dispositif est confrontée à la difficulté d�
 Recommandation n° 2. (DGEC) Subordonner toute modification des dispositifs de bonus-malus automobile et d’aide à la conversion à une étude d’impact et approfondir l’évaluation de l’efficacité environnementale des dispositifs.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 #### 2.3.2 La poursuite de la gestion extinctive de l’enveloppe spéciale transition énergétique
 
@@ -1311,7 +1242,6 @@ En 2019, 2 991,20 M€ des crédits de paiement ont été consommés en 2019 par
 [^70]: 70 La loi n° 2017-1775 du 28 décembre 2017 de finances rectificatives pour 2017 a modifié la rédaction de l’article 20 de la loi du 17 août 2015. 71 Fin 2018, il avait été constaté une accélération des paiements dans un contexte d’interrogation sur le niveau des CP effectivement nécessaires en 2019 ; une mission du CGEDD et du CGeFi avait recommandé une évaluation pour juin 2019.
 
 <!-- p. 69 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 69 -->
 
 #### 2.4.1 Hors titre 2, la prise en charge de la majorité des dépenses relatives au Grand débat national
 
@@ -1330,7 +1260,6 @@ S’agissant des ressources, les encaissements liés aux fonds de concours relat
 [^72]: 72 Les fonds de concours relatifs à la participation des collectivités locales (métropole et outre-mer) à la rémunération des personnels au titre des transferts de services représentent 99 % du montant total des fonds de concours de titre 2.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 La masse salariale des OPA mis à disposition des collectivités territoriales dans le cadre du transfert des parcs de l’équipement s’est élevée à 11,1 M€ en 2019. 9,27 M€ ont été rattachés sous forme de fonds de concours sur un total de titres émis de 11,1 M€, (auxquels s’ajoutent 1,9 M€ de reliquats de titres émis mais non mandatés en 2018, payés et rattachés en 2019 à hauteur de 1,71 M€), soit un taux de rattachement de 84,5 %, en baisse de plus d’un point par rapport à 2018 (et de près de neuf points par rapport à 2017). Le ministère continue de souligner la lourdeur du processus pour une assiette financière désormais réduite. En outre, quelques collectivités estiment être obligées de payer au 31 décembre, alors que les sommes attendues doivent être rattachées au plus tard le 10 décembre, afin de participer à la couverture des paies de décembre.
 
@@ -1345,7 +1274,6 @@ Le montant total des dépenses de personnel hors CAS augmente de 0,9 % par rappo
 [^73]: 73 Par exemple, la mise en place d’un dispositif de pilotage et de suivi des heures supplémentaires indemnisées dans les directions interdépartementales des routes (DIR) a permis de stabiliser les dépenses correspondantes entre 2018 et 2019.
 
 <!-- p. 71 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 71 -->
 
 - L’impact des mesures générales (garantie individuelle de pouvoir d’achat et mesure bas salaires), très faible (0,2 M€), est en diminution par rapport à 2018.
 
@@ -1360,7 +1288,6 @@ o la poursuite de la mise en œuvre du protocole « parcours professionnels, car
 [^74]: 74 Réponse à la question n°19 du questionnaire adressé à la DRH.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 o le rachat des jours de compte-épargne-temps (CET), à hauteur de 7,1 M€. L’augmentation de cette composante est en partie liée à la revalorisation de 10 € du montant des jours monétisés et à l’abaissement de 20 à 15 jours du seuil d’indemnisation ; o les dépenses couvertes par fonds de concours en 2019
 
@@ -1377,7 +1304,6 @@ En 2019, 811,54 M€ de crédits de paiement ont été consommés sur le program
 [^75]: 75 La refonte des outils de suivi des rétablissements de crédits d’indus de paye a conduit à résorber d’anciens encaissements d’indus qui n’avaient jusqu’alors pas fait l’objet d’un rétablissement de la part de certaines DDFIP.
 
 <!-- p. 73 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 73 -->
 
 En LFI, les crédits du programme ont été majorés de 7 M€ par un amendement parlementaire pour l’indemnisation des 75 copropriétaires de l’immeuble « Signal » en Gironde. Construit dans les années 1960 à 200 mètres de la mer, n’en est plus qu’à une dizaine de mètres aujourd’hui. Un arrêté de péril pris en 2014 a conduit à l’évacuation complète de l’immeuble. Un protocole d’indemnisation, serait en cours de finalisation. Les crédits correspondant n’ont donc pas été consommés en 2019 et font l’objet d’un report en 2020.
 
@@ -1390,7 +1316,6 @@ Un des faits marquants est la signature, le 11 mars 2019, d’un contrat plurian
 [^76]: 76 L’article 1 du contrat fixe ainsi précisément le montant de la subvention pour charges de service public versé par le programme 159 (avant déduction de la mise en réserve) pour les années 2018 à 2022 ainsi que celui de la dotation complémentaire versé par le même programme au titre du financement de l’augmentation des moyens de calcul pour les années 2019 à 2022. 77 Afin de mettre en œuvre son plan de transformation, Météo-France a en outre bénéficié d’une subvention issue du fond d’accompagnement interministériel des ressources humaines (FAIRH, pour 103 050 €).
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 L’action 14 (économie sociale et solidaire), qui avait fait l’objet d’une sous-consommation en 2018, voit ses dépenses augmenter de 5 M€ (17,46 M€) ; il s’agit de soutenir un programme d’action en croissance (financement de huit chantiers du label French Impact, appel à projets « Pionniers », appel à manifestation d’intérêt Territoires, création d’une plateforme numérique, contrats à impact social).
 
@@ -1405,7 +1330,6 @@ Il conviendra pour 2020 d’être attentif à la constitution du budget de l’O
 [^78]: 78 Météo-France, comptes et gestion, exercices 2010 à 2017. Rapport non public n°S2019-0570.
 
 <!-- p. 75 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 75 -->
 
 #### 2.5.4 Programme 205 – Affaires maritimes
 
@@ -1420,7 +1344,6 @@ Le rattachement tardif de fonds (au titre du FEAMP81 ou du FTAP82) a conduit à 
 [^79]: 79 Source : PAP 2020 80 Ce montant a été inscrit en loi de finances pour 2020. 81 Fonds européen pour les affaires maritimes et la pêche. 82 Fonds pour la transformation de l’action publique.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 Au final, le programme a supporté divers aléas se traduisant par des dépenses proches du montant mis en réserve.
 
@@ -1433,7 +1356,6 @@ Ce chapitre présente l’ensemble des moyens consacrés par l’État aux polit
 [^83]: 83 Les marges de manœuvre du responsable de programme sont réduites (et pèse sur la capacité d’investissement). En effet, la subvention à la Société nationale de sauvetage en mer (SNSM), selon la DAM, « ne sert en aucun cas de variable d’ajustement (…) ».
 
 <!-- p. 77 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 77 -->
 
 ### 3.1 Une évaluation plus que jamais indispensable des dépenses fiscales qui représentent plus du tiers des crédits de la mission
 
@@ -1452,7 +1374,6 @@ Source : Cour des comptes, d’après Chorus et Voies et moyens tome II annexé 
 Le montant total de l’ensemble des dépenses fiscales de la mission représente plus du tiers du montant des crédits de paiement consommés par la mission. Sur la période 2008-2019, cette proportion a, certaines années, été réduite de moitié.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 Graphique n° 13 : Évolution des dépenses budgétaires et fiscales de
 
@@ -1515,7 +1436,6 @@ Source : Cour des comptes, d’après Chorus et Voies et moyens tome II annexés
 54 % du montant des dépenses fiscales relèvent du programme 174 – Énergie, climat et après-mines (63 % en 2018), tandis que 45 % relèvent du programme 203 – Infrastructures et services de transports (33 % en 2018).
 
 <!-- p. 79 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 79 -->
 
 Graphique n° 14 : Dépenses budgétaires et fiscales par programme,
 
@@ -1528,7 +1448,6 @@ Sur la période 2008-2019, les dépenses fiscales de la mission ont toujours ét
 - la part croissante prise par deux dépenses fiscales relatives à la taxe intérieure de consommation des produits énergétiques (TICPE) : le tarif réduit appliqué au gazole pour le transport routier de marchandises supérieur à 7,5 tonnes, dont le coût est passé de 295 M€ en 2008 à 1 553 M€ en 2019 (+ 36 % entre 2018 et 2019, devenant ainsi la principale dépense fiscale de la mission), et le tarif réduit appliqué au gazole pour le transport public collectif de voyageurs, dont le coût est passé de 26 M€ en 2008 à 219 M€ en 2019 (+ 30 % entre 2018 et 2019) ;
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 - la création, en 2015, du taux réduit de taxe intérieure de consommation sur la fourniture d'électricité (TICFE) pour l'électricité consommée par les transports collectifs ferroviaires et routiers, dont le coût s’élève à 198 M€ en 2019 ;
 
@@ -1541,7 +1460,6 @@ Ainsi, en dépit du renoncement du Gouvernement aux hausses de la composante car
 [^84]: 84 ETS : emissions trading schemes, permis d’émissions négociables.
 
 <!-- p. 81 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 81 -->
 
 Graphique n° 15 : Part des dépenses fiscales par programme entre
 
@@ -1583,7 +1501,6 @@ Or le rapport de la mission IGF-CGEDD d’avril 201785 constatait que le CITE ne
 [^85]: 85 Aides à la rénovation énergétique des logements privés, IGF-CGEDD, Avril 2017.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 Il a été tenu compte de ces recommandations dans les lois de finances pour 2018 et 2019 : le CITE a été recentré sur les travaux les plus pertinents, en introduisant des conditions d’éligibilité ou des mécanismes de plafonnement pour éviter les effets d’aubaine87.
 
@@ -1594,7 +1511,6 @@ La réforme du CITE89, qui se déroulera en deux phases en 2020 et 2021, a pour 
 86 Dans son rapport sur les politiques de soutien au développement des énergies renouvelables à destination de la commission des finances du Sénat, la Cour recommandait également un recentrage du CITE vers les équipements les plus performants, en limitant ceux recourant aux énergies conventionnelles. 87 Les portes d’entrée, les volets isolants ainsi que les chaudières fioul ont été progressivement exclus du dispositif fiscal. Les conditions d’éligibilité des fenêtres ont évolué et certaines dépenses ont été plafonnées afin de limiter les risques de surfacturation. À l’inverse, les dépenses éligibles au CITE ont été élargies notamment aux dépenses d'audit énergétique, aux coûts de dépose de cuves à fioul et aux coûts de main d'œuvre pour l'installation d'équipement de chaleur (ou ECS) renouvelable pour les ménages aux revenus modestes et très modestes. 88 Avis rendu par le conseil d’évaluation de l’OAT verte, Dossier n° 1411-18-a du 29/11/2018. 89 Article 15 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020. Cette transformation donne lieu à une mesure de périmètre entrante de 450 M€ sur le budget de la mission Écologie, développement et mobilité durables en 2020, la baisse des dépenses envisagée au titre du crédit d’impôt se reportant sur le versement de la prime à partir du budget général.
 
 <!-- p. 83 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 83 -->
 
 Pour les ménages aux revenus modestes, cette aide sera versée par l’Agence nationale pour l’amélioration de l’habitat (Anah) sous forme de prime. Pour les ménages aux revenus intermédiaires, le CITE sera maintenu sous la forme d’un crédit d’impôt forfaitaire en 2020, avant d’être transformé en 2021 en prime distribuée par l’Anah. Les ménages aux revenus supérieurs (déciles de revenus 9 et 10) bénéficieront eux aussi d’un crédit d’impôt forfaitaire mais sur un périmètre réduit (isolation des parois opaques et installation de bornes de recharge pour véhicule électrique).
 
@@ -1609,7 +1525,6 @@ La « revue » progressive de ces dépenses, qu’elle a lancée en 2018 s’est
 [^90]: 90 Jaune budgétaire annexé au PLF pour 2020 intitulé Financement de la transition écologique : les instruments économiques, fiscaux et budgétaires au service de l’environnement et du climat (institué par l’article 206 de la loi n° 2018-1317 du 28 décembre 2018 de finances pour 2019). 91 L’efficience des dépenses fiscales relatives au développement durable, Communication à la commission des finances du Sénat, septembre 2016.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 Ces outils techniques d’aide à la décision, intéressants, mériteraient d’être complétés par une amélioration du chiffrage. En effet, le degré de fiabilité de la méthode de chiffrage n’est considéré comme bon ou très bon que pour moins de la moitié (21 sur 47) des dépenses fiscales, pour un montant représentant toutefois 71 % de l’évaluation actualisée dans le cadre du PLF 2020 (78 % en 2018, 81 % en 2017 et 86 % en 2016). De même, seules une quinzaine de dépenses fiscales sont « bornées » en matière d’incidence budgétaire.
 
@@ -1618,7 +1533,6 @@ L’amélioration de la qualité du chiffrage nécessite un travail conjoint ent
 92 Dans le cadre de la préparation des lois de finances, elle a vocation, selon le ministère de la transition écologique et solidaire, à « procéder à l’évaluation de l’efficience de dépenses lorsque cela semble nécessaire (par exemple si la prorogation d’un dispositif est proposée) ; proposer une simplification ou une amélioration des mesures ; inciter au rééquilibrage entre dispositifs favorables et défavorables en l’environnement ; éviter la création de dispositifs redondants ; apporter de la cohérence à l’ensemble en donnant une vision complète et transversale aux directions et non plus mono-sectorielle. » Réponse à la question n° 21 du questionnaire adressé à la direction des affaires financières. 93 La lecture du compte-rendu de la conférence fiscale témoigne également de l’amélioration de la qualité technique des travaux interservices. 94 Le ministère de la transition écologique et solidaire cite l’exemple des mesures fiscales de suppression du tarif réduit de TICPE sur le gazole non routier et de réduction du remboursement de TICPE de 2 c€/L sur le gazole utilisé par le transport routier de marchandises, adoptées dans la loi de finances pour 2020.
 
 <!-- p. 85 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 85 -->
 
 financiers et ceux des ministères techniques, chacun détenant une partie de l’information nécessaire.
 
@@ -1635,7 +1549,6 @@ Ainsi, la Cour constatait en en septembre 201695que 14 des dépenses fiscales re
 [^95]: 95 L’efficience des dépenses fiscales relatives au développement durable, rapport remis au Sénat en novembre 2016: 96 État des lieux de la fiscalité environnementale, Commissariat général au développement durable, janvier 2017.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 Enfin, dans son rapport de septembre 2019 sur la fiscalité environnementale97, le Conseil des prélèvements obligatoires (CPO) considère que la majorité des dépenses fiscales attachées à la TICPE « sont défavorables à l’environnement et peuvent être considérées comme des soutiens à la consommation d’énergies fossiles ». Il suggère qu’une réforme des dépenses fiscales les réoriente vers des objectifs favorables à l’environnement et propose la suppression des tarifs de remboursement de TICPE en faveur du transport routier de marchandises en vue d’élargir l’assiette de la fiscalité carbone.
 
@@ -1646,7 +1559,6 @@ Recommandation n° 3. (MTES et MACP) : Procéder à une évaluation des impacts 
 [^97]: 97 La fiscalité environnementale au service de l’urgence climatique, Conseil des prélèvements obligatoires, septembre 2019. 98 D’après le rapport L’efficience des dépenses fiscales relatives au développement durable, Communication à la commission des finances du Sénat, Cour des comptes, septembre 2016.
 
 <!-- p. 87 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 87 -->
 
 ### 3.2 La nécessité d’un exercice effectif de la tutelle, renforcée par le poids important des opérateurs et des taxes affectées
 
@@ -1659,7 +1571,6 @@ La SCSNE, établissement public à caractère industriel et commercial, créé p
 Par ailleurs, il convient de souligner l’impact de la loi n° 2019-773 du 24 juillet 2019 portant création au 1er janvier 2020 de l’OFB résultant du rapprochement de l’AFB et l’ONFCS ; l’OFB a d’ailleurs été financé dès 2019, en avance de phase, sur les budgets des deux établissements concernés. L’objectif général de cet opérateur unique est de contribuer, s'agissant des milieux terrestres, aquatiques et marins, à la surveillance, la préservation, la gestion et la restauration de la biodiversité ainsi qu'à la gestion équilibrée et durable de l'eau en coordination avec la politique nationale de lutte contre le réchauffement climatique. Cet objectif est décliné dans les cinq missions dévolues à l’établissement.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 Le parc national des Forêts (PNFor) a été créé par décret n° 2019-1132 du 6 novembre 2019 comme établissement public administratif et vient rejoindre les 10 parcs nationaux préexistants au sein de la catégorie d’opérateurs « Parcs Nationaux ».
 
@@ -1672,7 +1583,6 @@ La SGP (cf. annexe n°7) est l’opérateur de la mission qui investit et invest
 L’effort budgétaire de la mission Écologie, développement et mobilité durables au profit de ses opérateurs représente, en 2019, 4,4% % de l’effort budgétaire total de l’État en faveur de ses opérateurs (incluant les subventions pour charges de service public, les dotations en fonds propres et les dépenses de transferts99.
 
 <!-- p. 89 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 89 -->
 
 En 2019, les ressources sur crédits budgétaires en provenance des programmes de la mission représentent 1,75 Md€ en exécution (1,79 Md€ en LFI), en hausse de 2,09 % par rapport à 2018. À ces crédits, s’ajoutent 5,1 Md€ de recettes affectées (en l’absence de données sur l’exécuté 2019, ce sont les chiffres de la LFI 2019 qui ont été retenus).
 
@@ -1685,7 +1595,6 @@ Le montant des impôts et taxes affectés (ITAF) aux opérateurs représente 73,
 [^99]: 99 Source : Jaune opérateurs 2020. 100 Circulaire n°DF-2B2O-18-3117 relative à la gestion budgétaire et comptable publique des organismes et des opérateurs de l'État pour 2019, signée le 9 juillet 2018, laquelle prévoit entre autres l’ajustement des calendriers de versement des subventions aux prévisions de trésorerie des organismes et la pré-notification de la subvention nette de la réserve de précaution, calcul de cette réserve par application de taux différenciés pour la part de subvention couvrant des dépenses de personnels (0,5 %) et pour celle couvrant des dépenses de fonctionnement (3 %).
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 En vue de maîtriser les ressources allouées aux opérateurs, un mécanisme de plafonnement des produits des impôts et taxes affectées (ITAF) a été prévu par l’article 46 (modifié) de la loi de finances pour 2012. La réduction de ce plafond a été mise en œuvre pour plusieurs opérateurs de la mission en 2019. Le Conseil des prélèvements obligatoires a mis en évidence dans son rapport de juillet 2018, à la fois l’utilité et les limites du plafonnement à travers notamment, le cas des agences de l’eau : son impact sur les dépenses est réel au global, mais il touche essentiellement les dépenses d’intervention, soit l’objet même de l’activité de l’organisme affectataire. En revanche, les dépenses de fonctionnement courant et de personnel sont moins touchées par le dispositif.
 
@@ -1694,7 +1603,6 @@ Le plafond des taxes affectées aux agences de l’eau diminue de façon substan
 [^101]: 101 Taxe additionnelle à la taxe sur les installations nucléaires de base. 102 Taxe sur les titulaires d'ouvrages de prise d'eau, rejet d'eau ou autres ouvrages hydrauliques destinés à prélever ou à évacuer des volumes d'eau, dite "taxe hydraulique". 103 Le ministère précise que la taxe hydraulique qui bénéficiait à VNF est remplacée par la redevance de prise et de rejet d’eau (article L. 4316-1 du code des transports) à partir de 2020.
 
 <!-- p. 91 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 91 -->
 
 À l’inverse, concernant l’AFITF, le plafond de la fraction affectée du produit du relèvement de la taxe intérieure de consommation sur les produits énergétiques (TICPE) augmente de près de 178 M€ pour s’établir à 1,2 Md€ et la taxe d'aménagement du territoire (TAT) acquittée par les concessionnaires d'autoroute, à raison du nombre de kilomètres parcourus par les usagers, augmente, elle aussi, de 51 M€ (+ 10,8 %) pour atteindre 523 M€ en 2019 (hors frais d’assiette et de recouvrement).
 
@@ -1709,7 +1617,6 @@ D’après la présentation des dépenses par destination dans les rapports annu
 [^104]: 104 I de l’article 32 de la LFI pour 2015. 105 PAP 2019.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 Graphique n° 16 : Évolution des dépenses des opérateurs de la
 
@@ -1751,7 +1658,6 @@ En LFI 2019, le nombre maximal d’emplois rémunérés par les opérateurs de l
 [^106]: 106 Somme des effectifs sous plafond et hors plafond.
 
 <!-- p. 93 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 93 -->
 
 La création de la Société du canal Seine-Nord-Europe (SCSNE) s’est faite à plafond d’emplois constant pour les opérateurs relevant du programme 203 (transfert en base 2018 de 13 ETPT de VNF vers le nouvel opérateur). S’agissant du nouvel opérateur OFB, aucune information n’a été fournie et ne figure dans le jaune opérateurs 2020 concernant son plafond d’emplois. Il est vraisemblable qu’il est doté par redéploiement des effectifs de l’AFB et de l’ONCFS.
 
@@ -1760,7 +1666,6 @@ En ce qui concerne l’exécution, les effectifs totaux des opérateurs poursuiv
 [^107]: 107 À périmètre courant.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 Graphique n° 17 : Plafond d’emplois et exécution des opérateurs (en
 
@@ -1777,7 +1682,6 @@ Sur les 37 opérateurs que compte la mission, un tiers (12) seulement disposent 
 [^108]: 108 Dont l’adoption était fixée au plus tard au 15 mars.
 
 <!-- p. 95 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 95 -->
 
 2018-2020) et les parcs nationaux (COP 2019-2023) avec 9 COP signés sur 10 (le dernier étant à date en cours de signature), qui ont fait l’objet d’une harmonisation en termes de domaines d’activités mais également d’indicateurs. En outre, dans le cadre de la démarche « Action Publique 2022 », un contrat a été conclu en mars 2019 entre Météo France et l’État pour accompagner jusqu’en 2022 le projet de transformation de l’établissement, et particulièrement l’évolution de sa présence territoriale.
 
@@ -1790,7 +1694,6 @@ L’élaboration du COP du CEREMA paraît également avoir souffert des difficul
 Quatre opérateurs de la mission, dont deux opérateurs majeurs relevant du programme 203 (l’AFITF et la SGP), ne sont toujours pas dotés d’un contrat d’objectifs et de performance, en dépit de leur substantielle participation aux objectifs du programme 203 et de l’ampleur de leurs ressources. Les deux autres opérateurs sont le CITEPA et GEODERIS compte tenu de leur statut (respectivement GIP et association). S’agissant de l’AFITF, le ministère précise qu’une procédure de COP sera initiée en 2020 pour reprendre les objectifs de la LOM. La Cour ne partage pas l’avis de la direction du Budget qui considère que ce COP devrait porter essentiellement sur « l’amélioration des processus financiers de l’établissement » ; il conviendra que l’exercice soit plus complet et indique aussi les axes stratégiques envisagés.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 Il est d’autant plus surprenant que l’élaboration d’un COP pour la SGP ne soit toujours pas envisagée à ce stade, le ministère considérant que les comités de pilotage ministériels et interministériels permettent déjà un suivi resserré de l’établissement109, ce alors même que les derniers travaux de la Cour sur la SGP ont montré la nécessité de renforcer le rôle et la coordination des tutelles sur l’établissement ; par ailleurs, la démarche du COP nonobstant l’objectif fixé par le législateur permet de décliner à court ou moyen terme la stratégie et les moyens associés de l’opérateur.
 
@@ -1801,7 +1704,6 @@ Malgré une simplification relative du paysage des opérateurs, la Cour a observ
 [^109]: 109 Au travers notamment de tableaux de bord sur l’avancement des lignes ou les évolutions en coûts et délais, etc. 110 Bilan de l’organisation de l’administration centrale des ministères de la transition écologique et solidaire et de la cohésion des territoires, rapport non public, décembre 2018.
 
 <!-- p. 97 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 97 -->
 
 Enfin, sont suivis de manière plus resserrée 12 opérateurs de la mission identifiés comme prioritaires par les services du secrétariat général, qui fournissent un appui aux tutelles (version du guide d’élaboration des COP plus prescriptive, référentiel des établissements, fiches pratiques par exemple sur le rôle du commissaire du Gouvernement ou les limites de mandats des administrateurs et dirigeants).
 
@@ -1814,7 +1716,6 @@ Les principaux fonds relevant de la mission écologie sont : le Fonds « Envelop
 111 Ce fonds a été créé par le II de l’article 20 de la loi n° 2015-992 relative à la transition énergétique pour la croissance verte (LTECV). Il soutient les initiatives des territoires en matière de transition énergétique et peut aussi intervenir en bonifiant les aides publiques accordées à certains projets finançables par le fonds chaleur et le fonds déchets. Le dispositif est aujourd’hui clos et n’accueille plus de nouveaux projets. 112 Le FICE, institué par la loi du 12 juillet 1983, est chargé de verser aux commissaires enquêteurs les indemnités mentionnées à l’article L. 123-18 du code de l’environnement et à l’article R. 11-6-1 du code de l’expropriation pour cause d’utilité publique. 113 Ce fonds a été institué par l’article 58 de la loi n° 2013-1279 du 29 décembre 2013 de finances rectificatives pour 2013 et codifié à l’article L. 542-12-3 du code de l’environnement. Il a pour objet de financer les études nécessaires à la conception de Cigéo. Il est géré par l’ANDRA. 114 Le FNPRN, dit fonds Barnier, a été créé par la loi n° 95-101 du 2 février 1995 relative au renforcement de la protection de l’environnement. Il a d’abord permis de financer les indemnités d’expropriation de biens exposés à un risque naturel majeur, ainsi que les dépenses liées à la limitation de l’accès et à la et les trois Fonds liés au financement de la transition énergétique « Service public de l’énergie »115, « transition énergétique », « contribution au service public de l’énergie historique ».
 
 <!-- p. 98 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 Les fonds sans personnalité juridique116 ont donné lieu à des critiques récurrentes de la Cour, notamment dans le cadre des travaux de certification, ou encore dans le Rapport sur le budget de l’État en 2018.
 
@@ -1825,7 +1726,6 @@ démolition éventuelle de ces biens, afin d’en empêcher toute occupation fut
 [^117]: 117 Loi du 20 décembre 2014 relative à la simplification de la vie des entreprises et portant diverses dispositions de simplification et de clarification du droit et des procédures administratives
 
 <!-- p. 99 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 99 -->
 
 l’énergie », le lecteur se réfèrera utilement à la NEB du CAS Transition énergétique qui recommande de dénoncer la convention de gestion avec la Caisse des dépôts et consignations (CDC) relative au service public de l’énergie.
 
@@ -1848,7 +1748,6 @@ plus grande. Tout d’abord, le comité de gestion du fonds n’a qu’un rôle 
 [^118]: 118 Prélèvement sur le produit des primes ou cotisations annuelles relatives à la garantie contre le risque de catastrophe naturelle pour le fonds Barnier ; contributions des maîtres d’ouvrage pour le FICE ; contributions des producteurs de déchets nucléaires pour le Fonds de l’ANDRA. 119 Les décisions d’orientation dans le cadre de comités de pilotage (qui se traduisent par l’affectation d’enveloppes financières aux différentes actions) sont prises par les ministres chargés de l’écologie, de l’économie et du budget. Les décisions d’engagement sont prises par le ministre chargé de l’écologie. 120 Voir NEB sur le CAS TE. 121 Le barème des indemnisations des commissaires-enquêteurs est fixé par l’État et le volume des vacations relève de la compétence des tribunaux administratifs.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 Pour la plupart des fonds sans personnalité morale, les frais de gestion prélevés sont significatifs. Ainsi, au cours de l’instruction, la DGEC a indiqué des frais de la CDC de 1,05 M€ concernant l’ESTE123. Concernant les autres fonds, la Cour n’a pas eu communication des frais de gestion 2019. Elle demande que ces informations lui soient transmises.
 
@@ -1859,7 +1758,6 @@ La Cour note quelques évolutions positives dans la gestion de certains fonds. C
 [^122]: 122 Une partie des interventions du fonds est effectuée directement en substitution de crédits budgétaires, en particulier du programme 181. C’est notamment le cas pour les dépenses d’élaboration des plans de prévention des risques naturels et de celles liées à l’information préventive. Les subventions aux études et travaux des collectivités peuvent aussi être rattachées à cette catégorie d’intervention. 123 L’avenant n°2 de la convention fait apparaître un coût de jour-homme de 918 €. 124 Référé n° S2016-3768 du 5 décembre 2016, publié le 2 mars 2017.
 
 <!-- p. 101 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 101 -->
 
 Néanmoins, il n’est pas constaté d’évolution significative pour clarifier la situation de ces fonds, soit en les réintégrant au sein du budget de l’État, soit au contraire en en confiant la gestion pleine et entière à un organisme tiers. Si de telles évolutions n’ont pas vocation à s’appliquer à l’ESTE du fait de sa mise en extinction, la question se pose pour les autres fonds relevant du périmètre de la mission.
 
@@ -1874,7 +1772,6 @@ Compte tenu du caractère significatif des frais de gestion des fonds sans perso
 [^125]: 125 D’après le ministère, des travaux sont cependant en cours afin de définir le cadre conventionnel adéquat pour la gestion de ce fonds.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 COUR DES COMPTES -->
 
 Recommandation n° 4. (MTES) Avant le 30 juin 2021, réaliser pour chacun des fonds sans personnalité juridique gérés par la caisse des dépôts et consignations une évaluation détaillée des coûts et des économies qu’engendrerait la reprise en interne de la gestion des actions financées par ces fonds.
 
@@ -1889,7 +1786,6 @@ En 2017, l’ADEME a été désignée gestionnaire de trois nouvelles actions126
 [^126]: 126 Démonstrateurs et territoires d’innovation de grande ambition, volet Démonstrateurs de la transition écologique et énergétique (qui poursuit une action PIA 1-2), accélération du développement des écosystèmes d’innovation performants (volet Transport et mobilité durable), concours d’innovation (volet Transition écologique).
 
 <!-- p. 103 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 103 -->
 
 2019 (soit un montant disponible de 1 408 M€ – 1 657 M€ fin 2018)127.
 
@@ -1914,15 +1810,12 @@ Tableau n° 22 : Volets du Grand plan d’investissement relevant de la
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 COUR DES COMPTES -->
 
 <!-- p. 103 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 103 -->
 
 [^127]: 127 Précision apportée par le CBCM. 128 Le MTES est chef de file d’une vingtaine d’actions des volets « transports mobilité », « rénovation énergétique » ou « énergie environnement », sans être pour autant porteur de l’action ou opérateur (directement ou au travers d’un de ses établissements publics sous tutelle).
 
 <!-- p. 104 -->
-<!-- entete-page: 104 COUR DES COMPTES -->
 
 Source : MTES, Cour des comptes
 
@@ -1935,7 +1828,6 @@ Au titre de 2018, l’effort supplémentaire initialement visé pour le réseau 
 S’agissant de la prime à la conversion, le rythme d’attribution est très supérieur à celui envisagé fin 2017, puisqu’en deux ans, ce sont déjà 500 000 véhicules qui ont été primés (cf. supra, 2.3.1). Les comités de pilotage ne paraissent pas être intervenus dans les réorientations intervenues en cours d’année.
 
 <!-- p. 105 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 105 -->
 
 ### 3.5 Une dépense totale croissante et fragmentée
 
@@ -1950,7 +1842,6 @@ Une première approche avait consisté, dans les notes précédentes, à propose
 De plus, ce montant n’intégrait pas les dépenses des fonds sans personnalité juridique (FSPJ), gérés par différents organismes dont la Caisse des dépôts et consignations, pour des montants allant jusqu’à quelques dizaines de millions d’euros par an. Il n’intégrait pas non plus les dépenses du budget annexe relatif au contrôle et à l’exploitation aériens (BACEA) ou des comptes d’affectation spéciale (CAS) Services nationaux de transport conventionné de voyageurs, Véhicules propres,
 
 <!-- p. 106 -->
-<!-- entete-page: 106 COUR DES COMPTES -->
 
 Transition énergétique, Financement des aides aux collectivités pour l'électrification rurale, représentant de quelques centaines de millions à un milliard d’euros et qui sont pourtant connexes, au moins pour partie, aux politiques de développement durable portées par la mission.
 
@@ -1967,12 +1858,10 @@ Sur le premier périmètre129, le coût des politiques portées par la mission (
 [^129]: 129 Consolidation des crédits budgétaires, des dépenses des opérateurs et des dépenses fiscales.
 
 <!-- p. 107 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 107 -->
 
 dépenses fiscales) s’est établi à 24,83 Md€ en 2018 contre 15,64 Md€ en 2014. La création du programme 345 sous-tend cette progression (0 en 2015, 3,0 Md€ en 2018, 3,2 Md€ en 2019). La hausse des dépenses des opérateurs est notamment portée par la SGP, qui a vu ses dépenses fortement croître sur la période. La hausse des dépenses fiscales s’explique notamment par la montée en puissance du crédit d’impôt transition énergétique ou des différents régimes de réduction ou d’exonération de TICPE.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 COUR DES COMPTES -->
 
 En 2018, les dépenses des opérateurs sont toujours prépondérantes (43 %) par rapport aux dépenses budgétaires directes nettes (38 %), et le poids des dépenses fiscales progresse, pour atteindre 19 % du coût complet de la mission.
 
@@ -1985,7 +1874,6 @@ La croissance du poids des CAS est notable. Le saut entre 2015 et 2016 puis entr
 2019 voit se poursuivre la hausse des dépenses de la mission sur son premier périmètre (du fait du rattachement de la prime à la conversion au programme 174 notamment) et sur son périmètre élargi (poursuite des dépenses du CAS Transition énergétique, hausse des dépenses de la SGP, trajectoire de dépenses de l’AFITF soutenue par de nouvelles ressources).
 
 <!-- p. 109 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 109 -->
 
 #### 3.5.2 Quelques éléments de réflexionen vue d’améliorer la lisibilité des moyens consacrés aux politiques publiques liées à la mission
 
@@ -2004,7 +1892,6 @@ La Cour n’est pas favorable à la création d’une mission dédiée aux trans
 [^130]: 130 Rapport d’information déposé par la commission des finances, de l’économie générale et du contrôle budgétaire en conclusion des travaux d’une mission d’information relative à la mise en œuvre de la loi organique relative aux lois de finances, septembre 2019. 131 Proposition n°21.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 COUR DES COMPTES -->
 
 Par ailleurs, deux CAS vont disparaître à court ou moyen terme et les opérations qu’ils portaient relèveront du budget général :
 
@@ -2019,7 +1906,6 @@ La rebudgétisation, en 2020, du CAS Aides à l’acquisition de véhicules prop
 [^132]: 132 « Cette stratégie et cette programmation visent quatre objectifs : 1° Réduire les inégalités territoriales et contribuer à l'objectif de cohésion des territoires métropolitains et ultra-marins (…) tout en veillant à limiter la consommation d'espaces naturels et l'étalement urbain ; 2° Renforcer les offres de déplacements du quotidien, améliorer la qualité et la sécurité des réseaux routiers, ferroviaires et fluviaux et en assurer la pérennité, remédier à la saturation des villes et de leurs accès et améliorer les liaisons entre les territoires ruraux ou périurbains et les pôles urbains ; 3° Accélérer la transition énergétique, la diminution des émissions de gaz à effet de serre et la lutte contre la pollution et la congestion routière, (…) ; 4° Améliorer l'efficacité des transports de marchandises pour renforcer la compétitivité des territoires et des ports, accélérer le report modal et diminuer l'impact environnemental des transports de marchandises. », I de l’article 1er de la loi n° 2019-1428 du 24 décembre 2019 d'orientation des mobilités. 133 Article 90 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020. 134 Article 89 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020.
 
 <!-- p. 111 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 111 -->
 
 De plus, la transformation d’une partie du crédit d'impôt pour la transition énergétique (CITE) en prime attribuée aux ménages modestes en 2020 se traduit également par la création d’une action nouvelle au sein du programme 174 « Accompagnement transition énergétique », qui porte également une partie des crédits de l’action « protection des consommateurs en situation de précarité énergétique » (chèque énergie).
 
@@ -2034,7 +1920,6 @@ Le programme 174 portera, dès 2020, des actions de plus en plus disparates, com
 - les activités de l’État concourant à satisfaire les besoins des consommateurs en énergie (continuité de l’approvisionnement en énergie, renforcement de l’indépendance énergétique du pays, …) ;
 
 <!-- p. 112 -->
-<!-- entete-page: 112 COUR DES COMPTES -->
 
 - l’accompagnement de la transition énergétique auprès des ménages (dépenses de guichet telles que prime issue du CITE, chèque énergie) ;
 
@@ -2061,7 +1946,6 @@ Une réflexion doit être menée notamment sur la cohérence respective de chacu
 La question du rattachement du versement de diverses prestations aux retraités des mines fermées à la mission Écologie, développement et mobilité durables mérite également d’être posée.
 
 <!-- p. 113 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 113 -->
 
 3.5.2.2 Élaborer des documents plus transversaux et qualitatifs
 
@@ -2072,12 +1956,10 @@ Par ailleurs, une démarche menée en parallèle a abouti au jaune budgétaire a
 [^135]: 135 Paris collaborative on Green Budgeting, initiative lancée par l’OCDE, la France et le Mexique au « One Planet Summit » de décembre 2017. 136 Green budgeting: proposition de méthode pour une budgétisation verte, rapport de la mission IGF/CGEDD. 137 Lutte contre le changement climatique, adaptation au changement climatique, gestion durable des ressources en eau, transition vers une économie circulaire et prévention des risques, prévention de la pollution, préservation de la biodiversité et gestion durable des espaces naturels, agricoles et forestiers. 138 Les autres missions sont Cohésion des territoires, Agriculture, alimentation, pêche et sylviculture, et Recherche et enseignement supérieur.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 COUR DES COMPTES -->
 
 Suite au rapport de la mission conjointe IGF-CGEDD, un document annexe aux projets de lois de finances devrait remplacer le jaune Financement de la transition énergétique dès le projet de loi de finances 2021. Il devrait présenter les programmes du budget général selon la méthodologie proposée.
 
 <!-- p. 115 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 115 -->
 
 # ANNEXES
 
@@ -2112,7 +1994,6 @@ ANNEXE N° 7 : COMPLÉMENTS SUR LES
 OPÉRATEURS (2/2) – LA SGP ........................ 136
 
 <!-- p. 116 -->
-<!-- entete-page: 116 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : Liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -2135,7 +2016,6 @@ Février 2019, Rapport public annuel, tome 2 :
 -Les trains Intercités : une réforme à achever - La politique salariale à EDF SA : des réformes de fond qui restent à engager
 
 <!-- p. 117 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 117 -->
 
 Mars 2019, La valorisation des données de l’Institut national de l’information géographique et forestière (IGN), Météo France et du Centre d’études et d’expertise sur les risques, de l’environnement, la mobilité et l’aménagement (CEREMA) : l’enjeu de l’ouverture des données publiques (référé)
 
@@ -2164,7 +2044,6 @@ Décembre 2017 : La Société du Grand Paris (Communication à la commission des
 [^8]: 8 février 2017, Rapport public annuel, tome 1 :
 
 <!-- p. 118 -->
-<!-- entete-page: 118 COUR DES COMPTES -->
 
 - L’écotaxe poids lourds : un échec stratégique, un abandon coûteux - Les autoroutes ferroviaires : une ambition qui peine à se réaliser
 
@@ -2211,7 +2090,6 @@ dispositif spécifique a été réalisé dans ce domaine. En effet, et comme cel
 ** recommandations faisant partie du référé n°2017-2207 du 19 juillet 2017
 
 <!-- p. 121 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 121 -->
 
 ##### Annexe n° 3 : Présentation graphique globale de la mission
 
@@ -2220,7 +2098,6 @@ dispositif spécifique a été réalisé dans ce domaine. En effet, et comme cel
 COUR DES COMPTES 122
 
 <!-- p. 123 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 123 -->
 
 ##### Annexe n° 4 : Analyse rétrospective de l’exécution de la dépense sur longue période
 
@@ -2329,7 +2206,6 @@ COUR DES COMPTES 128
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 129 -->
 
 <!-- tableau id=p129-t148 pages=129 -->
 |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -2366,7 +2242,6 @@ L’augmentation des besoins de paiement de l’AFITF a été au cœur des réfl
 La programmation annexée à la loi d’orientation des mobilités (LOM) promulguée le 24 décembre 2019, prévoit que l'AFITF sera dotée de 13,4 milliards d'euros sur la période 2018-2022 pour investir dans les infrastructures de transport, soit un peu moins de 2,7 milliards d'euros par an, puis de 14,3 milliards d'euros sur la période 2023-2027, soit un peu moins de 2,9 milliards d'euros par an. Manqueront néanmoins 1,6 milliard d'euros pour atteindre le scénario du Conseil d’orientation des infrastructures qui prévoyait d’atteindre 60 milliards d’euros d'investissements en vingt ans, soit 15 milliards d'euros d'investissements sur la période 2018-2022. Les montants prévus par la LOM sont toutefois nettement supérieurs à ceux dont a effectivement bénéficié l'AFITF sur la période 2013-2017, à savoir 9,5 milliards d'euros. Les 13,4 milliards d'euros pour la période 2018-2022 correspondent de fait à un effort financier très significatif de la part de l'État, puisqu'ils représenteront une hausse de 40 % des crédits qu'il consacrera aux infrastructures de transport.
 
 <!-- p. 131 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 131 -->
 
 L’examen de l’activité de l’AFITF montre une hausse des engagements totaux de façon importante en 2019. Les engagements nouveaux ont été de 3 506 M€, soit 1 029 M€ de plus qu’en 2018 (+ 42 %). Les transports fluviaux concentrent l’essentiel de cette progression avec la passation de la convention le 22 novembre 2019 relative au financement et à la réalisation du canal Seine-Nord-Europe (1 063 M€ d’AE 2019) et environ 900 M€ d’engagements juridiques de dépenses des collectivités territoriales signataires (auxquels devront s’ajouter les engagements de la Région Île-de-France et d’autres collectivités territoriales, pour lesquels sont notamment pressenties diverses intercommunalités des Hauts-de-France, pour atteindre un total de 1 097 M€ en tenant compte des conventions préliminaires bilatérales), permettant ainsi d’engager le projet dans la durée.
 
@@ -2445,7 +2320,6 @@ Source : MTES
 Les ressources de l’agence marquent une progression de 10,36 % avec +231 M€. Cette hausse est principalement financée par le produit de la TICPE, pour un montant fixé à 1 205 M€ en 2019, soit une hausse de 177,6 M€ par rapport à 2018 (+ 17 %). Bien que la loi de finances pour 2019 prévoit bien une augmentation de cette fraction de la TICPE, son évolution en fait un sujet de soutenabilité à suivre notamment au regard des évolutions inscrites dans la LOM. Le produit des amendes perçues au titre du CAS radars est lui à nouveau en baisse (de 20 M€ soit -8%), l’agence ne percevant que le solde du produit des amendes radars (d’autres missions percevant en priorité cette ressource). La baisse reste néanmoins relative au regard des dégradations subies par les appareils tout au long de l’année 2019.
 
 <!-- p. 133 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 133 -->
 
 Par ailleurs, une nouveauté notable dans le financement de l’agence en LFI 2020 réside dans le fléchage d’une partie de la taxe sur les billets d’avion avec l'« éco contribution » sur le transport aérien prévue à l'article 72 de la de loi précitée qui devrait rapporter 230 M€ à l'agence en 2020141. Cette augmentation se traduira par une hausse des billets de 1,50 à 3 euros sur les vols en classe économique et de 9 à 18 euros pour les classes affaires. Cette prévision ne prend pas en compte l’impact négatif de la crise sanitaire mondiale sur le trafic aérien avec des recettes moindres.
 
@@ -2466,7 +2340,6 @@ COUR DES COMPTES 134
 Le principe d’universalité budgétaire s’oppose à l’affectation d’une recette à une dépense en dehors des situations évoquées à l’article 16 de la LOLF. Or l’AFITF reverse par voie de fonds de concours au programme 203 près des deux tiers de ses recettes constituées pour l’essentiel de ressources fiscales et non fiscales de l’État.
 
 <!-- p. 135 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 135 -->
 
 ###### Un contournement des articles 15 et 17 de la LOLF
 
@@ -2493,7 +2366,6 @@ Le 22 février 2018, le Gouvernement a annoncé un nouveau calendrier dans le ca
 [^142]: 142 Hors contributions financières, soit 3,4 Md€ de plus. 143 La Société du Grand Paris, communication à la commission chargée des finances, de l’Assemblée nationale, décembre 2017 144 Et 2 657 M€ exécutés en 2018.
 
 <!-- p. 137 -->
-<!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 137 -->
 
 Des premières mesures ont été mises en œuvre dans le cadre de la loi de finances pour 2019, pour un rendement évalué par la DGITM à 115 M€, et concernait la taxe sur les bureaux, la création d’une part régionale de la taxe de séjour, le reversement de la totalité de l’IFER (imposition forfaitaire sur les entreprises de réseau) et du surplus de la taxe additionnelle sur les surface de stationnement à la SGP145.
 

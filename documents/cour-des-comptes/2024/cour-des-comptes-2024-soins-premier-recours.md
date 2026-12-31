@@ -58,7 +58,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
 - Chapitre III Une politique publique à structurer en fonction de résultats attendus — p. 79
@@ -94,7 +93,6 @@ La contradiction implique que toutes les constatations et appréciations faites 
 Sauf pour les rapports réalisés à la demande du Parlement ou du Gouvernement, la publication d’un rapport est nécessairement précédée par la communication du projet de texte, que la Cour se propose de publier, aux ministres et aux responsables des organismes concernés, ainsi qu’aux autres personnes morales ou physiques directement intéressées. Dans le rapport publié, leurs réponses sont présentées en annexe du texte de la Cour.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 La collégialité intervient pour conclure les principales étapes des
 
@@ -141,7 +139,6 @@ La demande, quant à elle, augmente en raison de la fréquence croissante des pa
 [^1]: 1 Avec la Déclaration d’Alma-Ata de 1978 relative à la place des soins primaires dans les systèmes de santé, ces enjeux ont été identifiés il y a presque 50 ans par l’OMS. L’OCDE, quant à elle, a consacré de nombreux rapports appelant l’attention sur la nécessité de développer les soins primaires.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Plusieurs indicateurs quantitatifs traduisent ces tensions : les délais moyens pour obtenir des rendez-vous avec les médecins s’allongent, selon les données disponibles - même lacunaires. La part de patients sans médecin traitant s’accroît, de même que la part de médecins ne prenant plus de nouveaux patients. Les efforts réalisés pour « aller-vers » les patients les plus éloignés du soin se heurtent aux mêmes difficultés, liées à la saturation de l’offre médicale. Parmi les patients sans médecin traitant, la part des plus précaires (bénéficiant de l’assurance complémentaire santé solidaire - C2S), plus importante, s’accroît aussi proportionnellement plus vite.
 
@@ -174,7 +171,6 @@ La stratégie esquissée au niveau national, avec les lois de janvier 2016 puis 
 Qu’il s’agisse des aides directes aux professionnels de santé, destinées à favoriser leur installation ou leur maintien en zones fragiles, ou de celles visant à développer l’exercice coordonné entre professionnels ou à économiser le temps médical, la multiplication même de ces dispositifs dont certains sont encore en phase de montée en charge, et leur instabilité dans le temps rendent une consolidation globale des résultats très difficile. La pertinence de ces divers outils n’est pas garantie, d’autant moins que les aides proposées sont peu ciblées.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Des éléments positifs sont à noter, certes, par exemple s’agissant de la mise en place du service d’accès aux soins. Dans l’ensemble, cependant, du double point de vue de l’accès aux soins et de la réduction des inégalités territoriales et sociales de santé, les aides apportées, même en hausse, se révèlent insuffisantes si l’on en juge par leur faible impact.
 
@@ -229,7 +225,6 @@ En France, en effet, comme dans l’ensemble des pays développés, l’accès �
 [^3]: 3 Les urgences hospitalières constituent un autre point d’entrée mais elles relèvent des établissements sanitaires (hospitaliers, le plus souvent). Un enjeu important d’une bonne organisation des soins de premier recours est justement d’éviter un report injustifié vers ces services, report coûteux et dommageable à leur efficacité en raison de prises en charge plus lourdes.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 L’importance de cette « première ligne » de soins a été reconnue et promue depuis plus de quarante ans par l’Organisation mondiale de la santé (OMS) et par l’Organisation de coopération et de développement économiques (OCDE). Elle a été consacrée en France par plusieurs lois, en 2009 puis en 2016 et en 2019 notamment, qui ont cherché à améliorer la couverture des besoins en soins des patients par des équipes de professionnels de premier recours, disponibles et compétents, facteur reconnu comme décisif de l’efficacité du système de santé.
 
@@ -260,7 +255,6 @@ La demande de soins de premier recours augmente sous l’effet de la croissance 
 [^5]: 5 On désigne par ce terme le progrès induit par les techniques médicales qui ont permis d’augmenter l’espérance de vie, au prix du développement de maladies chroniques.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 #### A - Une demande de soins de premier recours importante et en progression
 
@@ -308,7 +302,6 @@ Une estimation fondée sur les seules dépenses remboursées conduit à des mont
 [^9]: 9 Le périmètre précis des « soins de premier recours » ne fait pas l’objet d’un consensus. Plusieurs regroupements sont effectués, l’OCDE proposant, dans ses travaux, de présenter plusieurs agrégats aux frontières plus ou moins larges (voir annexe n° 1). Certes, ces divergences limitent un peu la portée des données financières consolidées mais elles ne remettent pas en cause l’intérêt de l’approche fondée sur cette notion, qui souligne l’importance de coopérations, même si leurs contours peuvent être variables. 10 Au moins pour une partie de leur activité (les dépenses des spécialistes en accès direct ne sont pas retracées).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ##### 2 - Une demande de soins en augmentation
 
@@ -339,7 +332,6 @@ Le tableau qui suit présente les effectifs de professionnels de santé, tels qu
 [^15]: 15 Les données disponibles confirment cette estimation (voir infra).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 <!-- tableau id=p024-t210 pages=24 -->
 - **Titre** : Tableau n° 2 : effectif des professionnels de santé libéraux par catégorie professionnelle
@@ -386,7 +378,6 @@ Alors que l’effectif a légèrement diminué, l’activité globale des médec
 [^17]: 17 Voir la définition en annexe n° 2. 18 De 5 % environ au cours des 20 dernières années. Le comportement des médecins les plus jeunes (de moins de 40 ans) semble cependant refléter une accélération de cette tendance à la diminution du temps d’activité (voir en annexe n° 3).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 L’évolution la plus récente est cependant préoccupante : après avoir progressé de 2004 à 2015, l’activité globale des médecins généralistes libéraux a diminué nettement de 2015 à 2019, la pandémie de covid-19 amplifiant cette diminution, compensée en partie seulement en 2021.
 
@@ -419,7 +410,6 @@ En cas de problème imprévu ou pour le suivi de leur parcours de santé, les pa
 [^21]: 21 « La médiation en santé, un levier relationnel de lutte contre les inégalités sociales de santé, à consolider », rapport de l’Igas remis en juillet 2023. Ces médiateurs en santé assurent des tâches très diverses, notamment de soutien aux démarches administratives des patients ou d’aide à l’orientation dans les parcours de soins. 22 Par exemple, pour des troubles de santé mentale, le médecin généraliste peut prescrire huit séances de psychologues remboursées par l’assurance maladie (voir, notamment, le rapport Charges et produits de juillet 2022 sur ce point). 23 On ne peut pas décompter aussi les actes induits, ce qui serait plus significatif.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ###### La place des divers professionnels de santé dans les prises en charge de premier recours, à la lumière des ateliers d’acteurs
 
@@ -450,7 +440,6 @@ Les inégalités sont encore très marquées - même si elles sont moindres - si
 Source : Cnam
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Ces inégalités sont très anciennes et se sont aggravées dans les années récentes. Les départements qui ont gagné des praticiens sont ceux qui étaient déjà les plus avantagés : entre 2012 et 2022, alors que la densité des médecins généralistes a baissé de 8 % au niveau national, plusieurs départements déjà bien dotés ont vu la densité de ces praticiens progresser fortement, comme les Hautes-Alpes (20 %), la Savoie (17 %) ou le Morbihan (18%)24. Corrigée de la structure d’âge de la population, la surdensité médicale dans ces départements est atténuée mais demeure nette.
 
@@ -485,7 +474,6 @@ Les inégalités ne concernent pas seulement l’accès aux médecins. L’accè
 [^25]: 25 La prise en compte de la densité des médecins est exprimée sous la forme d’un indicateur dit « d’accessibilité potentielle localisée ». L’APL est un indicateur local, disponible au niveau de chaque commune, qui tient compte de l’offre et de la demande de soins issues de la commune et des communes environnantes. Il prend en compte le temps d’accès aux praticiens de la zone, l’activité de ces derniers et la structure d’âge de la population. Il est exprimé en nombre de consultations accessibles par an et par habitant standardisé. Cet indicateur a servi comme critère prépondérant dans la définition des zones éligibles à des aides (voir infra).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Ce constat vaut pour des territoires assez vastes, comme les départements : c’est le cas par exemple des habitants du département d’Eure-et-Loir. Il peut être décliné par territoires plus fins. À cette échelle, l’étude précitée de la Drees montre que 20 % des Français connaissent au moins une difficulté d’accès à un professionnel de santé, la moitié (soit 10 % des Français) rencontrant des difficultés d’accès à plusieurs professions de santé. Environ 3 % de la population, soit 1,7 million de personnes, est très défavorisée en termes d’accès, tout à la fois, aux médecins généralistes, aux infirmiers et aux masseurs-kinésithérapeutes.
 
@@ -516,7 +504,6 @@ Le délai d’obtention d’un rendez-vous est jugé essentiel par les Français
 [^27]: 27 La prévention est l’un des objectifs assignés à une bonne organisation des soins de premier recours mais elle a paru indissociable de chacun des trois aspects et n’est donc pas analysée ici de manière distincte. Les politiques de prévention ont fait l’objet d’un rapport public thématique de la Cour des comptes consacré à la prévention des grandes pathologies (novembre 2021). 28 Nguyen-Khac, A. (2017). Mesures de l’accès aux soins : l’apport d’enquêtes sur les pratiques et perceptions des patients, Revue française des affaires sociales, 187-195.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Selon une première étude publiée en 201829, les résultats étaient contrastés : un rendez-vous sur deux avec un médecin généraliste était obtenu en moins de deux jours (pour une moyenne de six jours). Pour certaines spécialités médicales, parfois en accès direct, le délai d’attente moyen était en revanche de plus de deux mois. C’est en ophtalmologie (80 jours en moyenne), en dermatologie (61 jours), en cardiologie, en gynécologie et en rhumatologie qu’il était le plus long.
 
@@ -551,7 +538,6 @@ Depuis 2004, chaque assuré doit s’inscrire dans un « parcours coordonné » 
 [^32]: 32 D’autres motifs de refus sont également révélateurs : pas de place, de manière définitive (8 %) ou temporaire (5 %). Les motifs liés à des formes diverses de saturation s’élèvent donc au total à près de 70 % des refus. On note aussi que le renvoi systématique vers Doctolib (pour 8,5 % des refus) constitue une autre forme de barrière. 33 Drees, Études et résultats n° 1267 de mai 2023 : « les 2/3 des généralistes déclarent être amenés à refuser de nouveaux patients comme médecin traitant ». 34 En revanche, les conditions d’accès aux soins chez les ophtalmologues semblent s’être améliorées car l’étude précitée faisait état d’un délai médian de 52 jours d’attente chez les ophtalmologues (contre 38 dans cette nouvelle étude). Toutefois, ces délais varient beaucoup d’une spécialité à l’autre et d’un professionnel à l’autre. Pour les ophtalmologues, toujours, dans un quart des cas le rendez-vous est obtenu plus de 79 jours après l’appel. À l’inverse, 50 % des rendez-vous sont donnés avant quatre jours chez les généralistes et à moins de deux semaines chez les pédiatres. Une forme double de régulation semble ainsi s’effectuer : tantôt (pour les médecins généralistes notamment) par un refus d’accès, qui permet de maintenir des délais acceptables, tantôt (pour les spécialistes le plus souvent) par des délais dégradés.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Au 30 septembre 2022, 6,7 millions de patients sont sans médecin traitant (soit 12 % de la population), dont 714 000 souffrant d’une affection longue durée.
 
@@ -580,7 +566,6 @@ Au sein même de chaque département, les différences entre territoires sont ma
 [^37]: 37 Les données, estimées par la chambre régionale des comptes, prennent en compte l’ensemble des assurés sans médecin traitant désigné en les rapportant à l’effectif total des assurés des deux principaux régimes - général et agricole - afin de donner un ordre de grandeur des écarts.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Bonneval et de 26 % dans celle de Dreux, écart qui ne s’explique que partiellement par la structure d’âge de la population. Dans de nombreux départements, on constate des situations de pénurie de médecins traitants.
 
@@ -617,7 +602,6 @@ Pour répondre à ces demandes, des structures spécialisées ont vu le jour : o
 [^39]: 39 Questionnaire réalisé en 2022 par l’Association départementale d’organisation de la permanence des soins en Loire-Atlantique auprès des médecins généralistes du département, auquel 215 médecins ont répondu. Selon cette enquête, 97,6 % des médecins réservaient des créneaux via leur intégration dans un agenda journalier. 40 Les samedis seraient assez souvent réservés aux soins programmés, d’après les témoignages recueillis. En outre, les horaires de mise en œuvre et de régulation de la PDSA sont de plus en plus souvent avancés en soirée à 19 h 00, voire parfois, selon les interlocuteurs rencontrés, à 18 h 00, au lieu de 20 h 00. Quand les professionnels des maisons médicales de garde prennent leurs fonctions, désormais souvent dès 19 h 00, ils constatent que la salle d’attente est déjà pleine. Un rapport récent de l’Institut Rousseau estime le report en soirée (ou le week-end) de soins qui n’ont pas trouvé de créneau dans les heures d’ouverture des cabinets en journée, à 30 % de la charge totale des soins pris en charge par la PDSA (rapport sur la PDSA publié le 7 juin 2023).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ##### 2 - Un accès aux soins non programmés moins aisé en France que dans d’autres grands pays occidentaux
 
@@ -644,7 +628,6 @@ Cependant, pour apprécier de manière synthétique les écarts entre les demand
 [^44]: 44 Voir le rapport (Cnam) Charges et produits de juillet 2023, pages 147 à 149.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 D’après l’observatoire régional des urgences (ORU) d’Occitanie, l’un des plus anciens mis en place en France, le taux de patients en CCMU 1 est stable autour de 15 % depuis 2010. Les données du « Panorama des observatoires régionaux des urgences », consolidées au niveau national46, confirment cette stabilité mais ce taux s’applique à un nombre global de passages aux urgences en forte croissance : plus de 21 millions de passages en 2019 contre 14 millions en 2002. En conséquence, le nombre des passages inadéquats progresse aussi fortement. En valeur absolue, le nombre de rendez-vous qui ont fait défaut « en ville » a ainsi sensiblement progressé, confirmant que l’écart entre l’offre et la demande concerne des effectifs croissants.
 
@@ -684,7 +667,6 @@ L’ampleur des écarts infra-départementaux témoigne du fait qu’il s’agit
 [^48]: 48 Les tableaux de bord RPU/CPTS (activité de services d’urgences pour les patients résidents dans les communes couvertes par les CPTS) ont été rendus accessibles sur le site Est-Rescue (https://www.est-rescue.fr/). 49 La notion de « performance » est un simple constat, souvent lié aux contraintes locales. La proximité du Luxembourg est ainsi un facteur de perte d’attractivité pour les professionnels de premier recours, du côté français de la frontière.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 #### C - Une capacité à « aller-vers » les patients vulnérables, elle aussi dégradée
 
@@ -717,7 +699,6 @@ Pour traduire de manière synthétique la diversité des catégories vulnérable
 [^51]: 51 Voir notamment Personnes suivies pour des troubles psychiques sévères : une espérance de vie fortement réduite et une mortalité prématurée quadruplée, de Magali Coldefy et Coralie Gandré (Irdes), in Questions d’économie de la santé, octobre 2018, n° 237. 52 Dans son récent rapport Charges et produits, de juillet 2023, la Cnam souligne les conséquences de ce différentiel, par exemple pour les seniors de 70 à 75 ans : la part de non-recours à un médecin traitant depuis plus de deux ans est de 13 % parmi les bénéficiaires de la C2S, contre 5 % pour les autres patients (p. 128).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 <!-- tableau id=p046-t206 pages=46 -->
 - **Titre** : Tableau n° 4 : évolution comparée des taux de patients sans médecin traitant (PSMT), de 2015 à 2022
@@ -757,7 +738,6 @@ Il est donc essentiel de pouvoir dresser un état des lieux plus détaillé des 
 Source : Cour des comptes
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ###### ______________________ CONCLUSION ______________________
 
@@ -782,7 +762,6 @@ Le principe d’une politique publique53 visant à « organiser les soins de pre
 [^53]: 53 On qualifie de « politique publique » un ensemble structuré d’objectifs finaux, traduits en objectifs opérationnels et destinés à produire un effet mesurable – ici sur l’accès aux soins et sur la réduction des difficultés constatées du fait de l’offre de soins. On parle ici de « mesures » ou de « plans », éléments trop restreints pour qu’il soit possible d’apprécier leur effet final.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 #### A - La reconnaissance de la nécessité d’une intervention publique
 
@@ -815,7 +794,6 @@ Plusieurs textes successifs ont renforcé la mission du médecin généraliste56
 [^56]: 56 Parallèlement, les médecins généralistes sont devenus des « spécialistes » et doivent désormais, comme les autres spécialistes, passer par un internat de trois ans.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 Le premier corollaire de cette priorité a été le soutien à l’installation et au maintien des médecins généralistes dans les territoires défavorisés du point de vue de l’accès aux soins. Une loi de 2005 a autorisé les collectivités territoriales à intervenir en ce sens58, puis les agences régionales de santé ont pris le relais par divers « contrats », intégrés ensuite dans les accords conclus entre l’assurance maladie et les professions de santé59.
 
@@ -838,7 +816,6 @@ Dans le cas général, la question de la coordination pluriprofessionnelle des s
 [^61]: 61 Ceux-ci doivent intégrer en leur sein les PTA et les réseaux territoriaux existants (cancérologie, gériatrie, soins palliatifs). Le mouvement est encore en cours, les conseils départementaux résistant parfois à l’intégration des dispositifs compétents pour la gériatrie (CLIC), qu’ils financent et organisent. 62 Qui ont fait l’objet d’une évolution législative en vue de simplifier et de faciliter leur fonctionnement et leur organisation, par une ordonnance du 12 janvier 2018. 63 Et 2 251 si on prend en compte celles qui n’adhérent pas à cet accord, selon les données relatives aux politiques gouvernementales prioritaires (voir infra). A la même date, près de 2 500 centres de santé avaient adhéré à l’accord national, parmi lesquels environ la moitié de centres médicaux ou polyvalents.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Tous ces dispositifs ont été encouragés sur le plan financier64 par les pouvoirs publics, agences régionales de santé, assurance-maladie ou collectivités territoriales, conjuguant leurs aides pour fixer une offre de soins structurée sur un territoire.
 
@@ -865,7 +842,6 @@ Pour répondre en partie à la première difficulté, d’autres dispositifs com
 [^67]: 67 Selon la Drees, 69 % des médecins exerçaient en groupe début 2022, contre 54 %fin 2010 et 61 % en 2019. L’exercice en groupe pluriprofessionnel, qui rassemble un ou plusieurs généralistes avec d’autres professionnels de santé, et pas seulement des professions médicales, progresse : il concerne 40 % de l’ensemble des médecins et 60 % des médecins exerçant en groupe. 68 La constitution de MSP « hors les murs » est possible, autorisant des coopérations renforcées sans nécessairement impliquer un regroupement physique sur un site des professionnels adhérents ou sociétaires. 69 Voir Études et résultats, Drees, n° 1268 de mai 2023, p. 3. 70 Expérimentation menée sur trois ans qui, depuis plusieurs années, promeut plus généralement cette formule des équipes « autour du patient » (Voir le rapport Charges et produits de juillet 2023, p.129)
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 Le développement progressif des communautés professionnelles territoriales de santé (CPTS)71 reflète aussi la recherche des moyens d’étendre le périmètre des coopérations : les missions de ces nouvelles structures sont très larges72 mais, sauf exceptions, elles n’agissent pas directement ; elles constituent plutôt un échelon de coordination destiné à favoriser l’émergence d’offres pluridisciplinaires ou pluriprofessionnelles. C’est à ce titre qu’elles apportent souvent un appui aux maisons de santé pluriprofessionnelle ou aux équipes de soins primaires.
 
@@ -894,7 +870,6 @@ Au total, la superposition des mesures crée un effet de halo qui rend peu lisib
 [^74]: 74 Les missions principales de ces hôpitaux de proximité consistent à apporter un soutien aux professionnels de premier recours, et à gérer des services médico-sociaux ou des lits de médecine. 75 Voir l’insertion du Rapport sur l’exécution des lois de financement de la sécurité sociale (Ralfss) de 2022, chapitre X. Voir aussi la description d’un service intégrant les deux volets dans le rapport Charges et produits de la Cnam, juillet 2023, qui confirme l’intérêt que représente une extension de la permanence des Sas aux horaires de PDSA. 76 Les deux filières participent à ce plateau de régulation : d’une part, la régulation médicale de l’aide médicale urgente (SAMU) et, d’autre part, une régulation de médecine générale en journée pour les soins non programmés. La disposition législative, insérée dans la loi de juillet 2019, prévoit d’intégrer la PDSA en soirée et les samedis après-midi, dimanches et jours fériés. Après une phase pilote menée par 22 SAS dans 13 régions différentes, une généralisation progressive du dispositif, pour cette première étape, est prévue pour 2024.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 Cependant, cette stratégie n’est pas assortie d’objectifs opérationnels, évaluables. La Drees a tenté en 2021 d’évaluer la stratégie nationale de santé. L’analyse de cette stratégie, confiée à des cabinets de conseil78, a confirmé l’absence d’objectif précis. Sur le thème des inégalités de santé, le rapport relève ainsi, à partir de plus de deux cents entretiens conduits, l’absence d’outils, de ressources, d’indicateurs, de priorité entre les différents objectifs (« tous les objectifs sont positionnés au même niveau, au risque de tomber dans un « effet catalogue »), l’absence de mention d’un horizon temporel (« dans les prochaines années »), ou le manque de cadre budgétaire.
 
@@ -919,7 +894,6 @@ Aucun bilan financier, même approximatif, ne totalise non plus le coût pour le
 [^80]: 80 Cette question ne relève pas, au sens strict, de l’offre de soins ; elle n’est donc pas traitée dans le présent rapport. Elle a fait d’ailleurs récemment l’objet de plusieurs travaux de la Cour des comptes, sur l’articulation entre assurance obligatoire et complémentaire (en 2017 et 2021) ou sur la mise en place du « 100 % santé » (en 2022). 81 Les promesses alors réitérées de garantir l’accès de tous les patients en ALD vers un médecin traitant ne s’appuyaient pas suffisamment sur une analyse des évolutions et des causes des difficultés d’accès. 82 En particulier dans les nombreux rapports parlementaires, des commissions des affaires sociales ou des délégations à l’aménagement du territoire, du Sénat comme de l’Assemblée nationale (de 2017 à 2022, environ trois par an en moyenne sur ce thème). 83 Selon l’expression employée dans un rapport du Sénat. Voir le chapitre 7 du RPA précité. 84 Le détail des estimations présentées ici est explicité en annexe n° 4.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 <!-- tableau id=p060-t210 pages=60 -->
 - **Titre** : Tableau n° 5 :  montant des aides publiques pour l’accès aux soins de premier recours (estimations de l’année pertinente)
@@ -963,7 +937,6 @@ Les protocoles de coopération, et donc de délégations exceptionnelles d’act
 [^86]: 86 Un des intérêts de la notion de « soins de premier recours » est d’attirer l’attention sur la nécessité d’inclure largement les différentes catégories de professionnels, en dépassant les routines qui ont parfois cantonné certains professionnels de santé dans un périmètre réduit. 87 Voir notamment le rapport de l’Igas, Trajectoires pour de nouveaux partages de compétences entre professionnels de santé, N. Bohic, A. Josselin, A.C. Sandeau-Gruber, H. Siahmed, C. D’Autume, novembre 2021
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 ###### Le dispositif Asalée
 
@@ -996,7 +969,6 @@ Pour autant, nombre de bilans ont montré que les délégations étaient, en Fra
 [^93]: 93 Fin juin 2023 on dénombrait 2 400 équipes ayant déclaré un protocole national : 65 % en ville, 18 % en établissement de santé et 17 % d’application mixte. 94 101 protocoles locaux sont actuellement déclarés, 72 en établissement de santé et en soins de ville. Puisqu’ils sont au seul usage de la structure promotrice, ils ne sont pas publiés. 95 Cf. rapport de l’Igas La trajectoire de nouveaux partages de compétences entre professionnels de santé, novembre 2021.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 D’autres voies que les délégations protocolisées ont été plus récemment explorées en vue de l’ouverture de certaines tâches à plusieurs exercices professionnels (médecin, infirmier, pharmacien, sage-femme...). L’accès aux soins est ainsi élargi, même en cas d’indisponibilité du médecin. Sans que puissent être examinées ici de manière détaillée les différentes pistes explorées de manière parallèle, certaines des expérimentations dites « de l’article 51 »96, en cours d’évaluation, qui couvrent des champs très divers d’autonomie accrue des pharmaciens ou des infirmiers97, s’annoncent prometteuses.
 
@@ -1029,7 +1001,6 @@ Il en va ainsi des trois grandes catégories d’aides : les aides directes aux 
 [^98]: 98 Selon l’audit flash précité de la Cour. De nombreuses infirmières IPA renoncent à l’exercice libéral par lequel elles pourraient soulager les médecins libéraux et se tournent vers l’exercice salarié. 99 Un premier travail en ce sens a été engagé par la HAS en 2007 mais il est demeuré assez général et n’a pas été actualisé depuis. 100 Protocole « porté » par l’association Pharma Système Qualité, sur appel à projets de l’ARS Bretagne ; voir note n° 101. 101 Une telle possibilité est d’ailleurs déjà prévue mais pour des indications plus limitées. Deux arrêtés du 14 mars 2023 permettent aux pharmaciens d’officine de prendre en charge « la pollakiurie et les brûlures mictionnelles non fébriles chez la femme de 16 à 65 ans », ainsi que les « patients de 6 à 45 ans se présentant pour odynophagie », selon des protocoles définis par les autorités de santé.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 #### A - Les aides à l’installation et au maintien des professionnels de santé en zones sous-denses
 
@@ -1058,7 +1029,6 @@ Le régime des aides accordées par l’assurance maladie résulte donc d’un e
 [^104]: 104 Les accords nationaux interprofessionnels (ANI) prévoient un « socle » : si celui-ci n’est pas atteint aucune aide n’est versée. Au-delà, le niveau de l’aide résulte du calcul d’un nombre de points variable selon les critères : ceux-ci et leur valorisation sont rediscutés chaque année en commissions paritaires nationales et font l’objet d’un suivi local, départemental ou régional.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 Non seulement le champ des bénéficiaires potentiels s’élargit mais les critères de sélectivité des aides s’allègent aussi. Ainsi, pour les médecins installés en zone d’intervention prioritaire (ZIP) : les territoires éligibles aux aides des ARS et de l’assurance maladie qui représentaient 18 % de la population nationale en représentent aujourd’hui 30 %.
 
@@ -1091,7 +1061,6 @@ Le bilan mitigé des aides qui se déduit de ces constats est corroboré par les
 [^108]: 108 Bilan quantitatif et qualitatif des dispositifs d’aide à l’installation des professionnels de santé, présenté en commission « gestion du risque » en juin 2022. 109 Le tableau de la page 17 mettait en évidence ces écarts à une échelle plus fine et leur aggravation de 2009 à 2016. L’évolution défavorable s’est donc poursuivie. 110 Hors prise en charge en totalité des cotisations sociales pour les jeunes médecins en ZIP, introduite par la LFSS pour 2020, pour un coût de 15 000 € par médecin. 111 Notamment, les analyses menées par Drees à partir du Panel d’observation des pratiques et conditions d’exercice en médecine générale, ainsi qu’une enquête réalisée en 2019 par l’Ordre des médecins auprès d’un échantillon de médecins installés, internes ou remplaçants.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 Les expériences internationales se rejoignent souvent, malgré la diversité des contextes géographiques. Dans plusieurs des études examinées112, il est souligné que « les conditions de travail anticipées dans les zones sous-médicalisées – isolement, charge de travail importante, mobilisation fréquente pour la permanence des soins, difficulté de remplacement – constituent une perspective peu attractive pour des jeunes médecins. De fait, les données objectives montrent qu’en zone rurale le nombre d’heures de travail est plus élevé, ainsi que la fréquence des gardes et astreintes ». D’autres études soulignent qu’à l’inverse, « l’autonomie, le champ étendu de la pratique clinique et des responsabilités (les médecins exerçant dans des zones où le recours au spécialiste est limité assurent eux-mêmes des actes qu’ils ne réalisent pas en milieu urbain) sont des sources de satisfaction professionnelle pour les praticiens qui ont ce type d’exercice ».
 
@@ -1120,7 +1089,6 @@ Les aides aux structures d’exercice coordonné, qui ne sont généralement pas
 [^113]: 113 Voir le chapitre 7 du RPA de la Cour des comptes, publiée en mars 2023 Mieux coordonner et hiérarchiser les interventions des collectivités territoriales dans l’accès aux soins de premier recours.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 Les communauté professionnelles territoriales de santé (CPTS) ne sont pas des structures de soins114 mais elles sont apparentées par certains de leurs traits à ces structures, en ce qu’elles visent à développer les coopérations sous diverses formes entre professionnels de santé et qu’elles doivent, elles aussi, établir à cette fin un projet médical. Elles sont aussi soutenues par les pouvoirs publics : d’une part, par les ARS, parfois à parité avec les régions qui contribuent ainsi à la phase de préfiguration de ces communautés, et, d’autre part, par l’assurance maladie qui a conclu un accord national destiné à financer leur fonctionnement, sous contrepartie de l’atteinte d’objectifs négociés avec les professionnels. Les aides peuvent être assez élevées puisqu’elles atteignent 300 000 € par an et par structure « pour un échantillon de 348 CPTS », comme l’indique la présentation à la commission paritaire de suivi de l’accord, en juin 2023115. Ces aides ne sont soumises à aucune sélectivité territoriale, les CPTS ayant vocation à couvrir l’ensemble du territoire national.
 
@@ -1143,7 +1111,6 @@ En 2021, une nouvelle étude publiée indique qu’exercer en MSP a un léger ef
 [^117]: 117 L’exercice regroupé pluriprofessionnel en maisons, pôles et centres de santé engendre des gains en matière de productivité et de dépenses - Résultats de l’évaluation des sites participant à l’ENMR, Julien Mousquès et Fabien Daniel, Irdes, Questions d’économie de santé, n° 210, juin 2015. 118 L’impact de l’exercice regroupé pluriprofessionnel sur la qualité des pratiques des médecins généralistes, Julien Mousquès (Irdes), en collaboration avec Fabien Daniel (Irdes). Questions d’économie de santé, n° 211, juillet 2015. 119 Exercer en maison de santé pluriprofessionnelle a un effet positif sur les revenus des médecins généralistes, Matthieu Cassou, Julien Mousquès, Carine Franc, IRDES. Questions d’économie de santé, n°258, mai 2021.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 En tout état de cause, les effets observés sont de faible amplitude. Certes, les enquêtes effectuées auprès des professionnels confirment leur satisfaction et, donc, un effet positif sur l’attractivité des activités mais ce type d’évaluation se heurte à des difficultés méthodologiques : disparité des structures évaluées en termes de taille, de mode d’organisation, de lieu d’implantation, d’ancienneté, et difficultés pour établir un groupe « témoin » comparable. Aussi, ces études ne permettent-elles pas de répondre à plusieurs questions importantes : dans quelle mesure ces MSP ou CdS permettent-ils de mieux couvrir le territoire, en termes d’accès à un médecin traitant ou de délais de rendez-vous ? Au regard des rémunérations supplémentaires reçues, sont-elles efficientes ?
 
@@ -1174,7 +1141,6 @@ L’aide à l’emploi d’assistants médicaux ayant fait l’objet d’un suiv
 [^122]: 122 En contrepartie, avait été instaurée pour un temps une forte conditionnalité des rémunérations forfaitaires liées à une implication dans un exercice coordonné (était exigée une dynamique de coopération sur un territoire, pas toujours sous-doté). En effet, dans cet avenant n° 9, la participation à une structure d’exercice collectif, a minima à une CPTS, avait été inscrite comme « condition » d’ouverture du droit à versement (en étant intégrée au volet 1, dit « socle »). En pratique, cela introduisait une quasi-obligation d’inscription des médecins aux CPTS (le montant moyen de ce forfait atteignant 7 000 € par professionnel en 2022). Dans le cadre des négociations avec les médecins, cette condition a été suspendue. Pour autant, aucune condition de zonage n’a été rétablie pour le droit à une aide à l’emploi d’un assistant médical. 123 Faute d’accord entre l’assurance maladie et les organisations représentatives des médecins, un arbitre a arrêté, conformément à la loi, le contenu des dispositions applicables aux médecins liés par convention individuelle avec l’assurance maladie.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 Il ressort des travaux des juridictions financières que les emplois de soutien (assistants médicaux, infirmiers de santé publique) peuvent avoir des effets positifs sur l’activité et le revenu des médecins. En effet, le passage à un rythme « pendulaire »124 dans les consultations permet de diminuer sensiblement le temps médical par patient, donc d’augmenter le nombre de patients examinés et donc le revenu des médecins.
 
@@ -1199,7 +1165,6 @@ Au total, ainsi, au terme d’efforts réels mais dispersés, les dispositifs pu
 Source : Cour des comptes
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 ###### ______________________ CONCLUSION ______________________
 
@@ -1222,7 +1187,6 @@ En matière d’amélioration de l’accès aux soins de premier recours et de r
 Dans quelques pays développés, les soins de premier recours sont l’un des maillons d’une chaîne de soins organisée et ils sont parfois assortis d’engagements de service. Ces modèles, peu duplicables sur le plan institutionnel, ne peuvent inspirer que des expérimentations (A) mais ils éclairent sur les avantages d’une stratégie d’intégration des diverses composantes de l’offre de soins, pouvant prendre la forme plus générale, en France, d’une contractualisation départementale (B), soutenue au niveau national (C).
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 #### A - Des modèles d’opérateurs de soins intégrés
 
@@ -1257,7 +1221,6 @@ En France, des expériences de soins de premier recours intégrés au sein d’e
 Dans le cadre de la réforme du financement des établissements sanitaires, il conviendrait de développer ces expérimentations et de pérenniser leur financement. On peut par exemple (voir supra) imaginer des centres de santé créés par des hôpitaux, intégrant éventuellement une part d’exercice libéral, avec des formules de rémunération globalisée comme au
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 Québec ou comme dans certaines expérimentations françaises127. Cependant, de telles organisations ne peuvent constituer qu’une réponse partielle et limitée, compte tenu de l’attachement des acteurs à la diversité de leurs statuts actuels128.
 
@@ -1290,7 +1253,6 @@ Ces principes vont dans le sens des évolutions récentes, comme le montrent les
 [^129]: 129 On peut par exemple compléter en ce sens l’article L 134-12 du code de la santé par une dernière phrase, qui préciserait que « ces contrats peuvent associer les conseils régionaux et départementaux, cosignataires avec l’ARS ». 130 Voir le cahier territorial consacré à l’organisation des soins de premier recours dans ce département.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 #### B - Une gouvernance à clarifier au niveau local
 
@@ -1323,7 +1285,6 @@ L’importance des facteurs locaux explique le choix du législateur, avec la lo
 [^133]: 133 Voir Cour des comptes, RPA 2023 précité, chapitre 7. 134 Après une première évaluation plutôt positive du dispositif Asalée (qui, elle-même, faisait ressortir de fortes différences au sein de la cohorte examinée), une deuxième évaluation de l’Irdes a conclu à un impact peu visible. Voir J. Gilles de la Londe, A. Afrite, J. Mousquès, La coopération entre médecins généralistes et infirmières améliore le suivi des patients diabétiques, Irdes, Questions d’économie de la santé, n° 264, décembre 2021.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 Les unions régionales des professions de santé (URPS) exercent, pour chaque profession d’exercice libéral, la mission de service public, financée par une cotisation obligatoire, « de contribuer à l’organisation des soins de premier recours ». Une enquête récente de la Cour de comptes135 a souligné que leurs interventions étaient très variables d’une profession à l’autre et d’une région à l’autre. Un de leurs apports les plus notables a été, et continue d’être, la contribution à la création des CPTS et des maisons de santé pluriprofessionnelles.
 
@@ -1356,7 +1317,6 @@ Il serait en effet logique de s’appuyer sur les outils existants, comme les «
 [^137]: 137 Son article 22 prévoit en effet que « le projet territorial de santé décrit les modalités d’amélioration de l’accès aux soins, de la continuité des soins et de la coordination des parcours de santé, notamment l’organisation de l’accès à la prévention, au dépistage, aux soins de proximité, aux soins non programmés et aux soins spécialisés, sur tout le territoire. Il peut également décrire les modalités de coopération interprofessionnelle relatives aux pratiques médicales ou de soins. ». 138 Dans son exposé des motifs, la proposition de loi dite « Valletoux », désormais adoptée en décembre 2023, en dresse un constat très critique : « la déclinaison dans les territoires des politiques de santé est illisible et manque d’efficience. Aujourd’hui, il existe 12 échelons territoriaux en lien avec la santé entre le cabinet du médecin et la région. […]. »
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 professionnels139, sans référence à un document de cadrage préparatoire qui devrait être établi à l’échelle d’un territoire suffisamment vaste.
 
@@ -1389,7 +1349,6 @@ Les associations de consommateurs, comme « UFC Que choisir ? » ou l’associat
 [^142]: 142 Outre l’APL notamment “médecins”, on estimerait ainsi : pour les soins programmés, le taux de personnes sans médecin traitant et le taux d’hospitalisations évitables ; pour les soins non programmés, le taux d’accès aux urgences en CCMU 1 ; pour l’aller-vers, la difficulté des personnes précaires à accéder à des médecins traitants et la part de personnes de plus de 50 ans sans consommation de soins dans l’année. 143 Plusieurs enquêtes ont ainsi été réalisées, au fil des années, sur ce thème de l’accès aux soins de médecine générale, avec des mesures périodiques des délais d’attente pour un rendez-vous médical, réalisées par les bénévoles de l’association.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 #### C - Au niveau national, un suivi consolidé à mettre en œuvre
 
@@ -1426,7 +1385,6 @@ Concentrer leur attribution sur les territoires les plus en difficulté suppose 
 Tout d’abord, une partie des aides conventionnelles servies par l’assurance maladie, comme les aides à l’emploi des assistants médicaux144, devrait être répartie de manière sélective, en fonction des spécificités territoriales.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 Une répartition entre les départements des emplois d’infirmières de santé publique (comme celles du réseau Asalée, par exemple) mériterait de même d’être soumise à une appréciation fine des priorités départementales (aujourd’hui, l’activité des infirmières de santé publique est très variable, selon les cabinets et la plus ou moins forte volonté des médecins de déléguer effectivement le suivi de patients).
 
@@ -1461,7 +1419,6 @@ Serait proposée une équipe de soins primaires (ESP) centrée sur les patients 
 [^147]: 147 Voir annexe n° 3.2 sur les ESP.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 L’initiative de proposer une prise en charge pluriprofessionnelle
 
@@ -1494,7 +1451,6 @@ En outre, ce rééquilibrage est plus facile quand le nombre de professionnels d
 [^151]: 151 Cet objectif, légitime, peut justifier d’autres modalités de conventionnement sélectif, envisagées dans le document précité de la Cour, mais ce n’est pas le même débat. 152 L’assurance-maladie a conclu des accords conventionnels en ce sens avec plusieurs professions de santé (infirmiers (2012), sages-femmes (2012) et masseurs-kinésithérapeutes (2018) ou avec les chirurgiens-dentistes (avec effet à partir de 2025). 153 Voir l’étude récente de l’Irdes sur le bilan du dispositif pour les IDE.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 Pour être acceptables par les professionnels, les mesures restrictives doivent s’accompagner de mesures incitatives. Une option pourrait consister à lier l’installation en zones sur-denses à des engagements de présence régulière154 dans des cabinets secondaires en zones sous-denses, cette présence étant soutenue par un plan d’équipement public pour la constitution de ces cabinets secondaires155. Cette activité, parfois dénommée aussi « en consultations avancées », permettrait en outre de développer une part d’activité en téléconsultation (la condition de contact préalable avec les patients et les équipes de soins locales étant vérifiée, un relèvement du plafond de 20 % autorisé pour l’activité de téléconsultation pourrait être envisagé).
 
@@ -1525,7 +1481,6 @@ Comme cela a été constaté en région Centre-Val de Loire, un centre de santé
 Un point d’attention doit cependant être signalé : comme la Cour l’a déjà indiqué à propos des centres de santé gérés par des collectivités territoriales156, un risque existe que les centres rattachés à un centre hospitalier ne soient pas suffisamment incités à une gestion efficiente. Dans l’exemple déjà cité des centres de santé créés par le centre hospitalier d’Issoudun, le total des consultations fait apparaître un ratio de 12,7 consultations par jour et un ratio de 1,6 consultations par heure d’ouverture alors que la moyenne des cabinets libéraux est supérieure à 3. L’argument d’une difficulté sociale plus forte de la patientèle, avancé par l’établissement, n’a pas paru véritablement documenté.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 ###### Des centres de santé aux missions et aux rattachements multiples
 
@@ -1556,7 +1511,6 @@ En tout état de cause, l’implantation d’un centre de santé rattaché à un
 [^158]: 158 Le développement de centres polyvalents, cadre potentiel de coopérations entre professionnels, suppose que des médecins généralistes y trouvent une activité attractive mais aussi que les moyens publics soient bien employés et que le niveau d’activité corresponde aux besoins non satisfaits. Contestée par certains conseils de l’ordre des médecins, la possibilité d’une rémunération mixte a été admise par la jurisprudence, dès lors que la part liée à l’activité ne dépasse pas la moitié du revenu des praticiens.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 ## III - Réguler la demande et mieux utiliser la télémédecine
 
@@ -1587,7 +1541,6 @@ Une autre cause de demandes sans justification médicale réelle est administrat
 [^161]: 161 L’étude a concerné 19 médecins généralistes pour un volume d’environ 3 000 consultations, parmi lesquelles 361 (soit 12,8 %) ne correspondait pas à un motif médical pertinent. 162 L’activité de consultations induite par des motivations non médicales est partiellement cyclique, notamment pour les certificats de pratique sportive (ou de dispenses de gymnastique scolaire) qui sont concentrées sur le début de l’année scolaire ou lors de la reprise des activités des clubs, en septembre. Selon les médecins rencontrés, sur ces semaines, la part de ces motifs peut s’élever jusqu’à la moitié des consultations.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 COUR DES COMPTES -->
 
 ##### 2 - Des voies d’amélioration à explorer
 
@@ -1616,7 +1569,6 @@ La question de l’auto-déclaration des arrêts de travail courts est un sujet 
 [^166]: 166 L’inscription de la chronique de ces absences dans l’espace numérique de santé de chaque assuré en permettrait le suivi, à l’occasion des rendez-vous avec le médecin traitant, l’aspect social étant quant à lui géré par l’employeur au niveau individuel (entretiens), collectif (primes individualisées intégrant le « présentéisme) ou de branches (négociations quant à la portée des dispositions relatives au « maintien de salaire » dans la prévoyance collective, introduction éventuelle d’un « jour de carence d’ordre public »…). 167 P.J. Taylor et al. Self-certification for Brief Spells of Sickness Absence, BMJ 1969, 1:144-147. 168 Lors de la pandémie de covid 19, la procédure a été modifiée temporairement pour passer de 7 à 28 jours.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 COUR DES COMPTES -->
 
 Un tel système d’auto-certification présente des risques d’abus en
 
@@ -1651,7 +1603,6 @@ Porteurs de gains, en efficacité et sans doute en efficience, ces nouveaux outi
 [^171]: 171 Code de la santé publique, art. L. 1111-1-1 :« Un service public, placé sous la responsabilité du ministère chargé de la santé, a pour mission la diffusion gratuite et la plus large des informations relatives à la santé et aux produits de santé, notamment à l’offre sanitaire, médico-sociale et sociale auprès du public. […] » Il répond à la volonté de l’État d’informer et d’accompagner les citoyens en favorisant leur participation aux choix de santé. Cela permet d’améliorer la prise en charge globale des personnes malades et de simplifier l’adoption de comportements de prévention, de faciliter la relation entre soignants et patients, de valoriser l’expérience des pairs. Le service public d’information en santé couvre un large périmètre d’information en santé : prévention, promotion de la santé, information sur les pathologies, offre de soin (publique, privée, institutionnelle, libérale, etc.), offre médico-sociale, sécurité et alertes sanitaires, produits de santé, droits des usagers en matière sanitaire. 172 https://www.ameli.fr/assure/sante/themes/a
 
 <!-- p. 106 -->
-<!-- entete-page: 106 COUR DES COMPTES -->
 
 « désintermédiation » qu’introduit le recours croissant à des plateformes de prise de rendez-vous. Celles-ci excluent en effet le dialogue entre les patients et les professionnels (ou leur secrétariat), et donc le conseil visant à reporter le soin ou à s’en dispenser lorsque celui-ci n’est pas utile ou pas urgent. Un exemple de ce risque est donné par le recours à des applications informatiques de gestion de rendez-vous, qui permettent aux médecins de fermer leur agenda à tout nouveau patient, sans même d’ailleurs que la mention en soit toujours explicite (le créneau affiché dans l’application ne peut pas être réservé). Ce système, de plus en plus répandu, entérine et légitime ainsi un déni de service de la part des professionnels, qui reporte les patients sur les autres médecins qui demeurent accessibles (et se plaignent de voir leur « fardeau » alourdi, comme l’ont confirmé les professionnels rencontrés), voire sur les maisons médicales de garde ou les urgences hospitalières.
 
@@ -1680,7 +1631,6 @@ Comment, dès lors, développer le recours à la télémédecine dans les zones 
 [^173]: 173 La télémédecine comprend plusieurs volets : la téléconsultation, la télé-expertise, la télésurveillance (entrée dans le droit commun plus récemment), la téléassistance. 174 J. Kamionka, M. Bergeat, Sept téléconsultations de médecine générale sur dix concernent des patients des grands pôles urbains en 2021, Études et résultats, n° 1249, décembre 2022. 175 En 2021, pour 58,6 % des consultations à distance, le médecin exerçait dans la commune de résidence du patient ou à moins de cinq kilomètres et, dans 69,1 % des cas, la consultation à distance a eu lieu avec le médecin traitant (contre 62,7 % des consultations en cabinet). 176 Mésusage de la télémédecine, rapport de l’Ordre national des médecins adopté en décembre 2020 et actualisé le 31 mars 2023.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 COUR DES COMPTES -->
 
 De telles règles avaient été inscrites dans l’avenant n° 6 de la convention signée entre l’assurance maladie et les médecins, qui imposait que le patient soit connu au préalable du médecin téléconsultant177, le suivi alternant consultations physiques et téléconsultations. Cependant, dans le contexte de la pandémie de covid-19, la condition de la connaissance préalable du patient par le médecin effectuant la téléconsultation a été assouplie par les décrets et avants ultérieurs178.
 
@@ -1699,7 +1649,6 @@ Pour que la télémédecine constitue un levier d’efficacité et d’efficienc
 En revanche, la règle de plafonnement de l’activité autorisée en télémédecine devrait être mieux vérifiée, dans le cas général. Elle pourrait être aménagée pour les zones sous-denses, dans le cadre d’un exercice en cabinet secondaire (de manière à donner plus de souplesse dans l’organisation de leur activité aux professionnels qui acceptent de partager leur exercice entre cabinets principal et secondaire).
 
 <!-- p. 110 -->
-<!-- entete-page: 110 COUR DES COMPTES -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -1748,7 +1697,6 @@ La construction d’une politique publique rigoureuse s’impose, avec des objec
 Il convient aussi de réorienter au moins partiellement les différents leviers disponibles, pour rendre leur usage sélectif et orienté vers les territoires sous-dotés en professionnels de santé. Il convient enfin de les compléter par des outils aujourd’hui peu mobilisés : régulation de la demande de soins, télémédecine ou développement des coopérations entre professionnels de santé.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 COUR DES COMPTES -->
 
 Les différentes évolutions préconisées devraient ainsi contribuer à réduire l’écart entre la demande de soins de premier recours et l’offre disponible, sous un double pilotage national et local visant à ajuster l’ampleur de l’effort, au service d’une trajectoire pluriannuelle de correction des inégalités et d’amélioration de l’accès aux soins.
 
@@ -1767,7 +1715,6 @@ Dit autrement, il doit être donné à une politique d’organisation des soins 
 ALD ............. Affection de longue durée ANI .............. Accords nationaux interprofessionnels APL .............. Accessibilité potentielle localisée ARS .............. Agence régionale de santé CdS ............... Centre de santé CH(U) .......... Centre hospitalier (universitaire) Cnam ............. Caisse nationale d’assurance maladie C2S ............... (assurance) complémentaire santé solidaire CTS .............. Conseils territoriaux de santé » CTPS ............ Communauté professionnelle territoriale de santé COG ............. Convention d’objectifs et de gestion CSP .............. Code de la santé publique DAC ............. Dispositifs d’appui à la coordination DGOS ........... Direction générale de l’offre de soins Drees ............ Direction de la recherche, des études et de l’évaluation, DSS ............... Direction de la sécurité sociale ESP ............... Équipe de soins primaires GHT ............. Groupements hospitaliers de territoire HAS .............. Haute autorité de santé Igas ............... Inspection générale des affaires sociales IDE(L) .......... Infirmiers diplômés d’État (libéraux) IPA ............... Infirmiers de pratique avancée IPP ................ Institut des politiques publiques Irdes .............. Institut de recherche et documentation en économie de la santé MCO ............ Médecine, chirurgie, obstétrique ORU ............. Observatoire régional des urgences OCDE ........... Organisation de coopération et de développement économiques OMS ............. Organisation mondiale de la santé Pass .............. Permanence d’accès aux soins de santé PDSA ........... Permanence des soins ambulatoires PMT ............. Patient médecin traitant
 
 <!-- p. 116 -->
-<!-- entete-page: 116 COUR DES COMPTES -->
 
 (P)LFSS ........ (projet de) loi de financement de la sécurité sociale PTA .............. Plateforme territoriale d’appui PTS ............... Projets territoriaux de santé » RPPS ............ Répertoire partagé des professionnels (intervenant dans le système)
 
@@ -1786,7 +1733,6 @@ de santé SAS .............. Service d’accès aux soins SNDS ........... Syst�
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 COUR DES COMPTES -->
 
 ### Annexe n° 1 : la notion de soins de premier recours et son extension
 
@@ -1805,7 +1751,6 @@ Comme on le voit, la définition oscille entre une approche descriptive (l’off
 [^184]: 184 Primary Care : America’Health in a new era, Washington DC, the National Academic Press, 1996. 185 Macinko et al., Renewing primary health care in the Americas: a position paper of the Pan American Health Organization, Pan American Health Organization, Washington DC, 2007.
 
 <!-- p. 119 -->
-<!-- entete-page: ANNEXES 119 -->
 
 Cette dimension programmatique paraît également marquée, en tout cas dans le contexte de son introduction dans la loi en France, à la fin des années 2000. Dans un article déjà assez ancien186, P.L. Bras soulignait le caractère « génétiquement » imprécis de ces termes. Selon lui, « la portée normative de ces définitions législatives n’apparaît pas clairement. Elles ont, pour l’essentiel, valeur de symbole. L’enjeu majeur semble être de reconnaître l’importance des soins primaires et le rôle éminent que jouent les généralistes dans leur dispensation. […] Le syndicat MG France (serait) pour une grande part à l’origine de ces dispositions qui s’inscrivent dans le prolongement de l’action qu’il mène depuis sa constitution pour affirmer les spécificités de la médecine générale. S’il est certainement regrettable que la loi soit utilisée non pour établir des droits ou fixer des normes, mais, de façon quelque peu incantatoire, pour témoigner d’une « reconnaissance », cet accent mis sur les soins de premier recours est en phase avec de nombreuses réflexions qui insistent sur leur rôle déterminant pour garantir l’efficacité et l’équité du système de soins dans sa globalité. La notion vient ainsi consacrer le besoin d’une politique de structuration de l’offre en ville, sans la fonder sur un périmètre rigoureux. »
 
@@ -1816,7 +1761,6 @@ Dans une première acception, peuvent être considérés comme des soins de prem
 [^186]: 186 Paru dans les Tribunes de la santé, 2011 (n° 30), p. 113 à 126. 187 La Drees et l’Irdes ont travaillé sur cette distance de vingt minutes pour des soins de médecine générale et de quarante minutes pour des soins spécialisés (voir le rapport de 2011 sur l’accès aux soins).
 
 <!-- p. 120 -->
-<!-- entete-page: 120 COUR DES COMPTES -->
 
 \2. Un périmètre imprécis
 
@@ -1829,7 +1773,6 @@ Enfin, concernant la médecine spécialisée, le HCAAM, dans son avis d’avril 
 [^188]: 188 Organiser la médecine spécialisée et le second recours : une pièce essentielle de la transformation de notre système de santé, Avis du Hcaam, 2020
 
 <!-- p. 121 -->
-<!-- entete-page: ANNEXES 121 -->
 
 ###### Tableau n° 6 : typologie des spécialités selon le HCAAM
 
@@ -1840,7 +1783,6 @@ Doit-on considérer au titre des soins de « premier recours » les seules spéc
 Autre question, de grande ampleur potentielle (en nombre de professionnels concernés et en dépenses induites) : faut-il inclure dans le périmètre des professionnels de premier recours des professions qui ne sont pas des professions de santé admises au remboursement par l’assurance maladie, comme les diététiciennes ou les psychologues ? Certes, leur activité est en dehors du champ du remboursement, sauf dans le cadre d’expérimentations ponctuelles ou de procédures assez délimitées ; pour autant, leurs interventions sont souvent substitutives de temps médical et elles s’intègrent de plus en plus souvent dans des parcours de soins intégrés. Dans le cas des assistantes dentaires ou des assistants médicaux, on attend justement de leur déploiement une capacité accrue des médecins généralistes ou des chirurgiens-dentistes à prendre de nouveaux patients.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 COUR DES COMPTES -->
 
 En outre, nombre de praticiens ont insisté sur le rôle très important des secrétaires médicales (formées pour cette tâche et connaissant la patientèle) dans la régulation des appels.
 
@@ -1861,7 +1803,6 @@ En réalité, cette notion de « soins de premier recours » vaut par le, ou les
 [^189]: 189 Voir le référé et les observations définitives sur les URPS, rendus publics le 5 février 2024.
 
 <!-- p. 123 -->
-<!-- entete-page: ANNEXES 123 -->
 
 ###### Coopérations entre professionnels de santé : éléments de définition
 
@@ -1882,7 +1823,6 @@ L’OCDE a tenté de préciser les montants des dépenses de soins primaires191.
 [^190]: 190 HAS et ONDPS Délégation, transfert, nouveaux métiers… Conditions des nouvelles formes de coopération entre professionnels de santé (janvier 2007). 191 Deriving preliminary estimates of primary care spending (under the SHA 2011 framework), OCDE 2019. La classification des dépenses combine des critères liés à la nature du service et au statut des offreurs de soins.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 COUR DES COMPTES -->
 
 Le calcul présenté par l’OCDE distingue plusieurs variantes : il exclut, ou non, les dépenses de médicaments mais intègre de manière générale les soins dentaires (même si ceux-ci, comme le reconnaît l’étude, peuvent inclure une part de chirurgie assez poussée, qui va au-delà de la notion intuitive de « soins primaires »).
 
@@ -1893,7 +1833,6 @@ Sous réserve de ces précautions de méthode, le résultat (présenté ci-desso
 Source : Statistiques de l’OCDE sur la santé 2021
 
 <!-- p. 125 -->
-<!-- entete-page: ANNEXES 125 -->
 
 Pour les 22 pays ayant participé à l’étude, la moyenne des dépenses identifiées « à dire d’experts » comme « de soins primaires » s’élevait en 2016 à environ 13 % de l’ensemble des dépenses de santé192 (le poste « médicaments » en ville représentant quant à lui environ 15 % de ces dépenses, selon l’étude). Comme le montre le graphique, plus de la moitié des soins primaires correspond aux soins généraux en ville (6,8 % des dépenses totales), 40 % aux soins dentaires.
 
@@ -1916,7 +1855,6 @@ Le tableau ci-dessous présente l’évolution du nombre de médecins générali
 [^192]: 192 L’étude de l’OCDE souligne que ces données confirment une évaluation antérieure, réalisée en 2016, pour le périmètre le plus restreint ; et qu’elle est similaire à des estimations réalisées sur des bases méthodologiques différentes pour les Etats-Unis (Koller and Khular, 2017).
 
 <!-- p. 126 -->
-<!-- entete-page: 126 COUR DES COMPTES -->
 
 Le nombre de médecins libéraux exclusifs a baissé de 11 % en dix ans. Pour ce qui est de la densité, on est passé de 98,3 médecins généralistes libéraux exclusifs pour 100 000 habitants en 2012 à 84,1 en 2022, soit une baisse de 14,5 %. Cette densité diminuera encore quelques années selon les projections de la Drees, avant de remonter au milieu des années 2030.
 
@@ -1946,7 +1884,6 @@ Les données du répertoire partagé des professionnels de santé (RPPS) fournis
 La Cnam dispose d’un niveau de détail plus fin sur les professionnels libéraux : elle a comptabilisé en 2021 (dernière année disponible) 57 156 omnipraticiens, France entière (exercices exclusifs et mixtes inclus), dont 52 291 généralistes et 4 865 médecins à exercice particulier (MEP)193, non inclus dans le champ des professionnels de premier recours dans le présent rapport. Parmi les généralistes « hors MEP », 48 541 sont libéraux exclusifs.
 
 <!-- p. 127 -->
-<!-- entete-page: ANNEXES 127 -->
 
 Dans cet effectif, lorsque l’assurance maladie considère les médecins « à part entière » (APE : âgé de moins de 65 ans et ayant exercé une activité du 1er janvier au 31 décembre de l’année considérée, dans un cadre conventionné avec l’assurance maladie, hors activité libérale à l’hôpital), on ne comptabilise plus que 41 139 généralistes, avec une patientèle moyenne de 1 766 patients.
 
@@ -1998,15 +1935,12 @@ Les effectifs des praticiens libéraux et en exercice mixte sont donnés dans le
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 COUR DES COMPTES -->
 
 <!-- p. 127 -->
-<!-- entete-page: ANNEXES 127 -->
 
 [^193]: 193 Dont en 2021 : 996 angiologues, 898 homéopathes, 985 en médecine d’urgence ou SOS médecins, 824 acupuncteurs, 281 en médecine physique, 175 allergologues, 128 gériatres, 96 nutritionnistes, 91 en échographie, 76 en médecine thermale, 56 en phlébologie…
 
 <!-- p. 128 -->
-<!-- entete-page: 128 COUR DES COMPTES -->
 
 Source : RPPS, données au 1er janvier
 
@@ -2017,7 +1951,6 @@ c) Les pharmaciens d’officine
 Le tableau suivant reprend les données du RPPS pour les pharmaciens. Les pharmaciens libéraux exclusifs sont en diminution régulière (- 10,5 % sur les dix ans) alors même que la profession a vu ses effectifs augmenter (+ 1,3 %) ; les postes hospitaliers et autres modes de salariat se sont fortement accrus.
 
 <!-- p. 129 -->
-<!-- entete-page: ANNEXES 129 -->
 
 <!-- tableau id=p129-t198 pages=129 -->
 - **Titre** : Tableau n° 9 : effectifs de pharmaciens, France entière, 2012-2022
@@ -2060,7 +1993,6 @@ La situation des chirurgiens-dentistes est très différente de ce point de vue,
 Les effectifs de libéraux exclusifs n’ont diminué que de 2 % sur les dix ans. La Cnam, pour sa part, à partir des données des remboursements, comptabilisait 37 458 chirurgiens-dentistes libéraux en 2021, France entière, dont 35 725 libéraux exclusifs ; 32 108 sont « APE » (« à part entière »), pour 903 patients en moyenne par praticien.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 COUR DES COMPTES -->
 
 e) Les sages-femmes
 
@@ -2084,7 +2016,6 @@ Les sages-femmes ont connu une évolution démographique plus favorable. Leur ef
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: ANNEXES 131 -->
 
 \2. Les autres professions de santé (non médicales)
 
@@ -2118,7 +2049,6 @@ Même si la frontière est parfois ténue, il importe d’établir une limite en
 [^194]: 194 La Drees recommande d’utiliser les effectifs de moins de 62 ans, le répertoire ADELI présentant des lacunes dans la déclaration des cessations d’activité
 
 <!-- p. 132 -->
-<!-- entete-page: 132 COUR DES COMPTES -->
 
 Comme le montre le tableau qui suit, on décompte environ 120 000 professionnels. Sont en effet à considérer les assistants dentaires, les assistants médicaux, les médiateurs en santé, les diététiciens, les psychologues et certains métiers du « care » (NB : pourraient être intégrées également, ce qui n’a pas été fait, les aides-soignantes, réputées par convention ne pas assurer de soins).
 
@@ -2146,7 +2076,6 @@ Une proposition de loi portée par Mme Stéphanie Rist a été adoptée au Parle
 [^195]: 195 Voir notamment l’insertion au Ralffs de 2020 sur les transports sanitaires. 196 Les effectifs sont mal connus. Par approximation, on a estimé leur nombre à celui des chirurgiens-dentistes. 197 Selon l’estimation faite par un rapport de l’Igas de juillet 2023.
 
 <!-- p. 133 -->
-<!-- entete-page: ANNEXES 133 -->
 
 Le métier d’assistant médical a été créé en 2019 par l’arrêté du 20 août 2019 qui approuve l’avenant n° 7 à la convention médicale du 20 juin 2019, afin d’alléger le travail des médecins et de leur permettre de prendre en charge davantage de patients. La disposition a été reprise dans le règlement arbitral de mai 2023. Leur champ de missions est large, chaque médecin pouvant adapter le contenu des tâches à l’organisation de son activité. Il peut prendre en charge trois types de missions :
 
@@ -2161,7 +2090,6 @@ Le recrutement de ces assistants fait l’objet d’un soutien conventionnel de 
 [^198]: 198 Cette orientation était proposée dans le rapport du député C. Isaac-Sibille (L’organisation des professions de santé : quelle vision dans dix ans et comment y parvenir ?) en juillet 2021.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 COUR DES COMPTES -->
 
 L’objectif initial était d’avoir 4 000 postes ainsi financés en 2022. En octobre 2022, le bilan d’étape s’établissait à 3 545 contrats signés (dont 1 797 en zone sous-dense) : 2 776 par des médecins généralistes, 769 par des spécialistes (en premier lieu des cardiologues et des ophtalmologues). L’objectif fixé par le ministre chargé de la Santé est maintenant de 10 000 contrats signés d’ici fin 2024.
 
@@ -2174,7 +2102,6 @@ Les actes des diététiciens ne font pas l’objet d’un remboursement par l’
 [^199]: 199 Voir le rapport précité de l’Igas (note n°20) et le dossier La médiation en santé : un nouveau métier pour lever les obstacles aux parcours de soin et de prévention, O. Bouchaud et coll, La Santé en action, Juin 2022, n° 460.
 
 <!-- p. 135 -->
-<!-- entete-page: ANNEXES 135 -->
 
 Dans le cadre de l’expérimentation dite « Obepedia » (de l’article 51 de la LFSS 2018)200, une prise en charge par l’assurance maladie des actes des diététiciens est prévue, dans certaines conditions. Un dispositif personnalisé de soins est proposé aux enfants et adolescents souffrant d’obésité sévère, dans neuf centres spécialisés obésité (CSO). Après un bilan initial, un projet de soins est établi, pouvant inclure : des bilans en hôpital de jour, des consultations du médecin traitant, un accompagnement personnalisé, des prises en charge dérogatoires par un diététicien et/ou un psychologue et/ ou un psychomotricien ou de l’activité physique adaptée. Des forfaits sont versés par l’assurance maladie aux professionnels (environ 3 000 € par parcours sur la durée de l’expérimentation). Le même type de dispositif, qui vise à prévenir le surpoids et l’obésité infantile, est développé par l’assurance maladie, avec la « Mission ; retrouve ton cap ».
 
@@ -2185,7 +2112,6 @@ Comme pour les diététiciens, une petite part des prestations des psychologues 
 [^200]: 200 Arrêté du 20 novembre 2019 relatif à l’expérimentation du parcours de soins pour les enfants et adolescents atteints d’obésité sévère (OBEPEDIA) 201 Une part significative des psychologues s’est opposée à ce dispositif, pour plusieurs raisons : obligation de passer par le médecin traitant, critères d’éligibilité jugés trop flous, nombre de séances annuel jugé insuffisant, tarifs qui seraient pénalisants pour les professionnels. La Cour des comptes avait pour sa part recommandé la généralisation de ce qui n’était alors encore qu’une expérimentation (voir L’organisation des soins en psychiatrie, Rapport public thématique publié en février 2021). Le Premier ministre vient d’annoncer, en février 2024, une évolution de ce dispositif.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 COUR DES COMPTES -->
 
 ### Annexe n° 2 : les évolutions de l'activité des médecins généralistes
 
@@ -2198,7 +2124,6 @@ Dans l’ensemble des soins de premier recours, les médecins généralistes jou
 La capacité des médecins à répondre aux demandes des patients dépend de facteurs divers, de leur nombre, bien entendu mais aussi du temps qu’ils consacrent à l’exercice libéral (parmi éventuellement d’autres tâches), de la durée moyenne des consultations, qui dépend elle-même des modes d’organisation retenus… Souvent, le débat public est nourri d’approximations : les médecins seraient moins nombreux qu’il y a dix ou vingt ans (ce n’est vrai que pour les généralistes), ils « produiraient beaucoup moins d’actes » (ce qui est inexact, même pour les généralistes)… Les éléments rassemblés ici visent à écarter ces simplismes en mesurant les enjeux et les risques liés aux modifications des comportements, compte tenu des modalités d’activité des médecins généralistes.
 
 <!-- p. 137 -->
-<!-- entete-page: ANNEXES 137 -->
 
 L’organisation du temps médical des médecins est en outre un sujet complexe : on dispose d’assez peu de données objectives et de beaucoup d’éléments déclaratifs (notamment au travers des différents panels de la Drees). Il est, de plus, difficile de faire des projections sur l’évolution des comportements des soignants et des patients. La simple comptabilisation des effectifs de médecins ou de leur activité peut être faussée, d’ailleurs, entre les différentes études car la population étudiée ou le type d’actes ne sont pas forcément les mêmes : tantôt les études portent sur les omnipraticiens (médecin généraliste et MEP), tantôt sur les médecins généralistes seuls. Dans certains documents, on parle des médecins généralistes (en général) dans d’autres des médecins généralistes actifs toute l’année. L’inclusion parmi ces effectifs des remplaçants est variable (alors que leur nombre a crû sensiblement). S’agissant des actes, parfois, on comptabilise les consultations et les visites mais pas les actes « autres » (qui représentent un peu plus de 3 % du nombre total d’actes).
 
@@ -2211,7 +2136,6 @@ Comme le relève le bulletin de l’ordre des médecins, « le nombre de médeci
 [^202]: 202 Les dossiers de la Drees, n° 76 mars 2021 Marie Anguis et alii.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 COUR DES COMPTES -->
 
 Les données retracées par la Drees, sans être aussi détaillées, rendent compte elles aussi de la complexité de la démographie médicale, l’érosion de la médecine générale se trouvant compensée, et au-delà, par les progrès des autres spécialités.
 
@@ -2228,7 +2152,6 @@ Ce sentiment de raréfaction du temps disponible s’explique ainsi surtout par 
 [^203]: 203 Selon le Bulletin de l’ordre national des médecins, n° 86, juillet-août 2023. Une étude, citée dans ce bulletin, a été réalisée par l’intersyndicale ReAGJIR (Regroupement autonome des généralistes jeunes installés et remplaçants) et présentée en juin 2023. Elle détaille le profil et l’activité de ces médecins remplaçants : plus de 70 % des remplaçants exerceraient en libéral, dont 78 % en cabinet de groupe. Leur âge moyen est de 33 ans. Un médecin intermittent remplacerait en moyenne six médecins réguliers. Ils travailleraient en moyenne 31 semaines sur l’année (à côté, certains travaillent par exemple pour SOS Médecins). Près de la moitié assurerait en outre des missions au titre de la permanence des soins. Malgré des critiques, la croissance du nombre de ces remplaçants correspond à un besoin. Selon l’Ordre, seule la moitié des journées d’absence des médecins réguliers sont réellement remplacées.
 
 <!-- p. 139 -->
-<!-- entete-page: ANNEXES 139 -->
 
 En conséquence, le nombre d’actes par patient a diminué de manière sensible, passant de 5,5 actes par an et par patient en 2004 à 4,2 en 2020.
 
@@ -2241,7 +2164,6 @@ Source : SNDS
 [^204]: 204 La pandémie de covid a ainsi conduit un nombre accru assurés à des contacts avec le système de soins mais pour un nombre de soins parfois limité. On remarque toutefois que l’augmentation du nombre de « bénéficiaires » avait précédé 2020.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 COUR DES COMPTES -->
 
 ##### D. Évolution du temps de travail des médecins généralistes sur les 20 dernières années
 
@@ -2264,14 +2186,12 @@ Note : Ici les calculs sont effectués sans utiliser les poids de redressements 
 [^205]: 205 CREDES, Mars 2001 Potentiel d’activité des omnipraticiens libéraux page 73, Caroline Fivaz et alii.
 
 <!-- p. 141 -->
-<!-- entete-page: ANNEXES 141 -->
 
 [^206]: 206 Études et résultats n° 797, mars 2012, Les emplois du temps des médecins généralistes. Steve Jakoubovitch (Drees) et alii.
 
 [^207]: 207 Dossier solidarité et santé, n° 15-2010, Julie Micheau et alii.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 COUR DES COMPTES -->
 
 ### Annexe n° 3 : quels indicateurs de suivi des soins de premier recours ?
 
@@ -2290,7 +2210,6 @@ Il est possible également d’identifier des modes d’organisation qui cherche
 [^208]: 208 Un exemple extrême en est donné par la pratique, ressentie comme obligatoire par les médecins généralistes new-yorkais - hommes, de toujours recevoir leur patientes femmes en présence d’une assistante - femme.
 
 <!-- p. 143 -->
-<!-- entete-page: ANNEXES 143 -->
 
 i) Au Royaume-Uni, les pouvoirs publics mènent régulièrement des enquêtes nationales d’une grande ampleur sur la qualité des services rendus par les médecins généralistes (General Practitioner) : sont ainsi mesurés le niveau de disponibilité des plages de rendez-vous dans la semaine, les délais, la qualité de l’écoute et de la relation de soins, etc. Les résultats sont publiés, y compris sous la forme de cartes.
 
@@ -2303,7 +2222,6 @@ Le Fonds du Commonwealth fait réaliser de manière périodique des enquêtes su
 [^209]: 209 Par la société Social Science Research Solutions (SSRS), avec la sous-traitance de sociétés de sondage dans les pays participants ; pendant 4 à 16 semaines selon les pays, de février à juin 2020, soit dans un contexte où le covid commençait à provoquer des confinements, mais portant sur une période précédente de 12 mois.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 COUR DES COMPTES -->
 
 5 300 au Canada (où un financement complémentaire a visé à régionaliser les résultats de l’enquête).
 
@@ -2318,7 +2236,6 @@ Le taux plus élevé de prise en charge moyenne des dépenses par l’assurance 
 Source : Fonds du Commonwealth
 
 <!-- p. 145 -->
-<!-- entete-page: ANNEXES 145 -->
 
 Cette bonne couverture par l’assurance maladie rend compte des bons résultats observés sur les critères suivants :
 
@@ -2329,7 +2246,6 @@ Source : Fonds du Commonwealth
 Sur certains items qui concernent les soins de premier recours, les résultats de la France sont proches ou légèrement supérieurs à la moyenne ; c’est notamment le cas pour la continuité des soins (présence d’un médecin dit « attitré »).
 
 <!-- p. 146 -->
-<!-- entete-page: 146 COUR DES COMPTES -->
 
 ###### Graphique n° 10 : répondants qui ont déclaré avoir un médecin ou un lieu de soins attitré
 
@@ -2338,7 +2254,6 @@ Source : Fonds du Commonwealth
 On a vu que la comparaison des réponses faisait apparaître des résultats relatifs décevants, par contre, s’agissant de l’accès aux soins non programmés (voir document principal). C’est aussi le cas pour l’effectivité et la complétude des conseils sur la prise de médicaments et de prévention, prodigués à l’occasion des consultations de médecine générale ou des soins infirmiers, ou encore des conseils des pharmaciens.
 
 <!-- p. 147 -->
-<!-- entete-page: ANNEXES 147 -->
 
 ###### Graphique n° 11 : objets de discussion avec le professionnel de santé
 
@@ -2347,7 +2262,6 @@ Note de lecture : le rapport Charges et produits de la Cnam a identifié ce thè
 Source : Fonds du Commonwealth
 
 <!-- p. 148 -->
-<!-- entete-page: 148 COUR DES COMPTES -->
 
 ##### B. Les indicateurs de cadrage
 
@@ -2366,7 +2280,6 @@ Peut-on utiliser ces indicateurs à des niveaux plus fins ? On peut, de fait, re
 Mais le lien entre ces indicateurs globaux et l’offre de soins est ténu, les déterminants principaux étant liés aux comportements à risque (consommation de tabac, d’alcool…) et à des facteurs environnementaux (conditions de travail, d’habitat, d’alimentation, pollution de l’air, etc.).
 
 <!-- p. 149 -->
-<!-- entete-page: ANNEXES 149 -->
 
 b) Les indicateurs tirés de l’interrogation des usagers
 
@@ -2381,7 +2294,6 @@ Autre enseignement, on constate depuis 2014 une baisse du taux de satisfaction, 
 [^210]: 210 Voir l’insertion sur les interventions des collectivités territoriales en faveur de l’accès aux soins, dans le RPA de mars 2023.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 COUR DES COMPTES -->
 
 ###### Graphique n° 13 : part des personnes satisfaites des soins médicaux offerts, selon le type de structure
 
@@ -2396,7 +2308,6 @@ Un autre indicateur parfois cité, mais difficile à décliner et à utiliser de
 [^211]: 211 L’état de santé de la population en France > Les dossiers de la DREES n° 102 > septembre 2022.
 
 <!-- p. 151 -->
-<!-- entete-page: ANNEXES 151 -->
 
 Il est encore plus difficile d’apprécier l’effet sur ces taux des facteurs liés à l’accès à l’offre de soins, d’autant que les différents facteurs se conjuguent. Les facteurs culturels, liés à la fois au revenu et au type de résidence, accroissent encore les effets différentiels sur le renoncement aux soins : « la peur du médecin, de l’hôpital, de l’examen ou du traitement retient de consulter 1,1 % des patients dont le niveau de vie est inférieur au premier quintile de niveau de vie. Cette proportion est quatre fois moindre parmi les 40 % de patients aux niveaux de vie les plus aisés », selon l’Insee.
 
@@ -2411,7 +2322,6 @@ L’évolution du nombre de consultations par an et par patient peut constituer 
 [^212]: 212 La faible densité médicale est un facteur aggravant pour les personnes pauvres Études et résultats n° 1200. Paru le 28/07/2021. 213 Dans les zones de faible densité médicale, le risque de renoncement aux soins est accru pour les personnes les plus défavorisées. Parmi les personnes qui ont renoncé à des soins, 6,9 % vivent dans une zone très sous-dotée en médecins généralistes (moins de 2 consultations accessibles par an et par habitant en moyenne), contre 4,4 % de celles ayant consulté autant que nécessaire (Legendre, 2021).
 
 <!-- p. 152 -->
-<!-- entete-page: 152 COUR DES COMPTES -->
 
 ###### Graphique n° 14 : nombre annuel de consultations de médecins par habitant 1990-2020
 
@@ -2428,7 +2338,6 @@ D’autres indicateurs, comme la part de la population déclarant avoir des beso
 [^214]: 214 Cet indicateur est décomposé en deux sous-indicateurs, mortalité évitable par la prévention et par le système de soins. Ce taux global est de 153 en France pour 100 000 habitants, contre 199 en moyenne dans l’OCDE, et 171 en Allemagne, par exemple (mais 141 en Espagne).
 
 <!-- p. 153 -->
-<!-- entete-page: ANNEXES 153 -->
 
 Belgique et 4,5 % en Grande Bretagne – mais 0,3 % en Allemagne) sont également plutôt rassurants (même s’ils s’expliquent sans doute plus par des facteurs relatifs à la prise en charge financière qu’à l’offre de soins).
 
@@ -2443,7 +2352,6 @@ Plusieurs indicateurs218 ont paru conjuguer deux qualités importantes, du point
 [^215]: 215 Ce « ressenti » est d’ailleurs peut-être en lien avec une inquiétude plus fréquente quant à l’accès aux soins, en raison de disparités territoriales accrues. 216 Les données relatives aux Etats-Unis d’Amérique témoignent ainsi d’un état de santé jugé très satisfaisant dans les enquêtes sur la perception, malgré des indicateurs souvent dégradés, entres autres de mortalité évitable, de prévalence du diabète, … 217 Précédemment dénommées Programmes de qualité et d’efficience, ces rapports étaient annexés au PLFSS. Ils doivent être désormais produits au printemps en même temps que le projet de loi dit « Placss », en l’occurrence pour 2022. 218 L’indicateur relatif au taux de PSMT vaut également pour l’indicateur dérivé, relatif à l’écart de ce taux entre la moyenne et le seul groupe de patients bénéficiant de la C2S.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 COUR DES COMPTES -->
 
 1) L’APL
 
@@ -2460,7 +2368,6 @@ L’indicateur APL, exprimé en nombre de consultations accessibles par an et pa
 [^219]: 219 Selon que l’on retient comme pertinente pour un médecin généraliste une distance maximale de 15 ou de 20 minutes, les résultats se modifient fortement, en termes de territoires sous-dotés. De même si au lieu d’appliquer une dégressivité linéaire, on applique un modèle fondé sur la probabilité pour un patient de faire ce déplacement, compte tenu des accès plus proches. Enfin, des seuils plafonds et planchers sont appliqués, pour ramener conventionnellement l’activité enregistrée à des seuils (selon une note de méthode de la Drees, près de 15 % des valeurs brutes sont ainsi corrigées),
 
 <!-- p. 155 -->
-<!-- entete-page: ANNEXES 155 -->
 
 La carte suivante présente pour l’année 2022 la situation des médecins généralistes libéraux ou exerçant en centre de santé, de 65 ans et moins (source DREES) : on relève que le territoire national est parsemé de zones denses et de zones peu denses, les unes et les autres n’étant pas forcément très éloignées, rendant possible pour un médecin un exercice dans deux zones, distantes de moins d’une heure.
 
@@ -2471,7 +2378,6 @@ Source : Drees
 Ainsi, par exemple, en réalisant un zoom sur la Loire-Atlantique, on observe des fortes disparités intra-départementales (le découpage présenté ici repose sur les territoires de vie-santé ou bassins de vie) :
 
 <!-- p. 156 -->
-<!-- entete-page: 156 COUR DES COMPTES -->
 
 L’APL de Nantes atteint 4,6, alors que Sainte-Pazanne, au Sud-Ouest, est à 2,3, cette commune étant située à 40 minutes du centre de Nantes. Vallons de l’Erdre, au Nord-Est du département, à 53 minutes de Nantes, a un APL MG de 2 seulement.
 
@@ -2484,7 +2390,6 @@ c) L’APL des diverses professions de premier recours
 La valeur qui concentre le plus l’attention est l’APL pour les médecins généralistes, qui présente de fait l’avantage de permettre une analyse, par territoires assez fins, de la capacité des médecins généralistes présents à répondre à la demande standardisée en soins. Mais cet indicateur est calculé pour de nombreuses professions, ce qui permet de rendre compte du cumul des difficultés d‘accès, situation qui se rencontre souvent, avec des proportions variables selon les professions examinées. Une étude de la Drees permet de présenter un ordre de grandeur de ces difficultés cumulées.
 
 <!-- p. 157 -->
-<!-- entete-page: ANNEXES 157 -->
 
 ###### Graphique n° 15 : part de la population concernée ou non par des difficultés d’accessibilité aux professionnels de santé selon le type de commune de résidence (en 2019)
 
@@ -2497,7 +2402,6 @@ Les données relatives au nombre de patients sans médecin traitant permettent d
 Pour le premier indicateur, une analyse récente, réalisée sur l’ensemble des départements, semble confirmer sa pertinence, en montrant que le taux de PSMT dépend de la densité des médecins, mais avec de fortes variations autour de la valeur attendue (selon la droite de régression expliquée par la densité).
 
 <!-- p. 158 -->
-<!-- entete-page: 158 COUR DES COMPTES -->
 
 ###### Graphique n° 16 : taux de patients sans médecin traitant en fonction de la densité de médecins généralistes libéraux
 
@@ -2510,7 +2414,6 @@ L’usage de cet indicateur suppose cependant qu’on en connaisse certaines lim
 Pour les patients en ALD eux aussi, qui peuvent apparaître comme les plus dépendants d’un médecin traitant pour leur suivi, la réalité est contrastée. Selon une étude récente des services de la Cnam, parmi les patients en ALD sans médecin traitant, 20 % environ n’auraient aucune consommation de soins, 25 % seraient vus de manière constante et parfois fréquente par leur médecin, non déclaré et reconnu comme « médecin traitant ».  Enfin, pour les 55 % restants, nombre de patients peuvent être suivis assez souvent par un spécialiste, cardiologue ou néphrologue, par exemple. Au total, il est difficile d’établir avec précision la part relative des patients qui ont un besoin avéré de suivi fréquent par un médecin de médecine générale et qui ne peuvent trouver de médecin traitant.
 
 <!-- p. 159 -->
-<!-- entete-page: ANNEXES 159 -->
 
 La Cnam a entrepris de rechercher une couverture exhaustive des patients en ALD par un médecin traitant. Une part au moins de l’effort consiste à convertir un patient vu en « file active » en patient inscrit auprès d’un médecin traitant. L’augmentation des forfaits versés pour l’inscription d’un patient ALD en PMT est un des leviers mobilisés, de même que la recherche systématique de possibilités « d’appariement » entre un patient et son médecin le plus fréquemment consulté. Le progrès est réel, mais il ne sera pas spectaculaire pour tous les patients qui même sans être jusque-là « PMT » étaient de facto suivis de manière régulière.
 
@@ -2523,7 +2426,6 @@ Selon une étude récente de la Drees222, 265 000 hospitalisations auraient pu �
 [^220]: 220 On parle aussi, d’ailleurs, « d’admissions pour des situations sensibles aux soins ambulatoires » (ACSC : « ambulatory care sensitive conditions »). Il a été montré que la France présentait en 2010 des taux d’ACSC plus élevés que la plupart des autres pays : W.B. Weeks, B. Ventelou, A. Paraponis. Rates of admission for ambulatory care sensitive conditions in France in 2009-2010 : trends, geographic variation, costs, and an international comparison, Eur J. Healt Econ, 2016, 17:453-470. 221 La liste de ces pathologies ne fait pas l’objet d’un consensus international mais la plupart des travaux retiennent la liste suivante : asthme (pour les patients de plus de 18 ans) ; insuffisance cardiaque (de plus de 40 ans) ; bronchopneumopathie chronique obstructive (BPCO) [âge ≥ 18 ans] ; déshydratation (âge ≥ 65 ans) ; complications du diabète à court terme (âge ≥ 40 ans) ; angine de poitrine sans infarctus du myocarde (âge ≥ 40 ans). Un guide établi en 2018 par la DGOS et l’ATIH présente la méthode. 222 A. Bergonzoni, B. Legendre, J. Richet., les hospitalisations potentiellement évitables touchent davantage les ouvriers et les agriculteurs, Drees, Études et résultats n° 1262, avril 2023.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 COUR DES COMPTES -->
 
 Le risque d’hospitalisation évitable est en effet cinq fois et demi plus élevé pour les patients n’ayant pas consulté leur médecin traitant au cours des 12 mois précédents que pour ceux ayant consulté une ou deux fois leur médecin traitant. L’analyse des taux d’hospitalisation évitable par territoire contribue donc à mettre en évidence les territoires où le suivi des patients en ville est insuffisant et la prévention de l’hospitalisation défaillante.
 
@@ -2538,7 +2440,6 @@ Un autre indicateur potentiel, susceptible de caractériser de manière pertinen
 Le stade CCMU 2 est constitué par les patients dont l’état est stable, mais qui ont eu besoin d’examens complémentaires et ne pourraient être pris en charge en dehors de l’hôpital qu’à condition d’avoir accès à des plages de consultation et d’examens complémentaires non programmés ou à des structures pratiquant la petite traumatologie. Il représente la majorité des recours223 (60 à 70 %).
 
 <!-- p. 161 -->
-<!-- entete-page: ANNEXES 161 -->
 
 Dans ce deuxième sous-ensemble, la part potentielle de patients pouvant être pris en charge en ville est loin d’être majoritaire, elle serait au maximum de l’ordre de 20 %224. Une analyse approfondie récente, menée sur les données d’une enquête ancienne de la Drees de juin 2013 (30 000 patients adultes inclus), estime la fourchette de ces recours inadéquats entre 13,5 % et 27,4 %225. La probabilité de recours inadéquat est diminuée chez les patients les plus âgés et ceux habitant à plus de 10 km ; elle est par contre augmentée pour les patients sans assurance complémentaire, sous CMU, ou porteurs de symptômes depuis plusieurs jours. Il n’y a pas d’impact observé de la densité de l’offre médicale.
 
@@ -2549,7 +2450,6 @@ Les informations élémentaires sont contenues dans les résumés de passages au
 [^223]: 223 Les autres patients, dans les classes les plus sévères, 3 (instables médicalement), 4 et 5 (mise en jeu du pronostic vital et réalisation de gestes de réanimation) doivent être pris en charge en environnement hospitalier dans un délai bref, mais représentent une petite proportion. Le taux d’hospitalisation des patients se rendant aux urgences est globalement de l’ordre de 20 %, avec de fortes variations selon la classe d’âge : au maximum de 10 % pour les moins de 15 ans (qui représentent de 20 à 25 % des passages) jusqu’à 40-50 % pour les plus de 75 ans (de l’ordre de 15 % des passages). 224 Cour des comptes, Rapport public annuel 2019, chap. 6, Les urgences hospitalières : des services toujours trop sollicités, février 2019. 225 D. Naouri et al. Factors associated with inappropriate use of emergency departments: findings for a cross-sectional national study in France, BMJ Qual Saf, 2020, 29:449-464.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 COUR DES COMPTES -->
 
 ### Annexe n° 4 : les aides ciblées attribuées aux professionnels de santé pour mieux organiser l’offre de soins de premier recours
 
@@ -2568,7 +2468,6 @@ On propose ici d’adopter une règle pragmatique et de considérer que ne const
 [^226]: 226 La même difficulté se rencontre pour définir par exemple les dépenses fiscales, qui supposent connue une norme de référence, délicate à établir précisément. 227 Le régime de cette majoration vient d’être modifié, dans le règlement arbitral rendu en mai 2023 : les patients en ALD de plus de 75 ans ne bénéficiaient jusqu’ici que d’une majoration forfaitaire annuelle (les deux majorations se cumuleront).
 
 <!-- p. 163 -->
-<!-- entete-page: ANNEXES 163 -->
 
 On peut prendre l’exemple du financement de la PDSA : l’organisation d’une permanence des soins efficace est une question essentielle pour l’ensemble du système des soins de premier recours, il s’agit même d’une de ses missions primordiales. Mais son financement, qui allie de manière complexe et d’ailleurs variable selon les territoires, des forfaits pour les astreintes, la rémunération des interventions et celle de la régulation téléphonique ne fait pas apparaître d’aide repérable228, indépendante de charges évidentes.
 
@@ -2583,7 +2482,6 @@ Des mesures beaucoup plus significatives au plan financier ont été mises en pl
 [^228]: 228 Sauf exceptions : lors d’un atelier organisé avec des acteurs du soin, la situation de la Lozère avait été signalée. Les permanences en nuit profonde, coûteuses, n’y mobilisaient que très rarement les médecins et pouvaient ainsi en partie s’apprécier comme une forme de soutien à l’exercice médical en zones peu denses. 229 Loi n° 2005-157 du 23 février 2005 relative au développement des territoires ruraux. L’article L. 1511-8 du code général des collectivités territoriales (CGCT) qui en est issu, autorise ainsi plusieurs formes d’interventions dans des « zones sous-dotées » : subventions d’investissement, mise à disposition de locaux construits et aménagés, prise en charge d’une partie des frais de fonctionnement (avec parfois la mise à disposition de personnel ou la prise en charge de salaires pour l’accueil ou la coordination) …
 
 <!-- p. 164 -->
-<!-- entete-page: 164 COUR DES COMPTES -->
 
 Pour les différentes professions soutenues en zones sous-denses, les aides de l’assurance maladie sont ainsi le levier principal, au moins par leur montant global.  Elles prennent la forme de contrats, conclus entre le professionnel et la caisse locale (Cpam) pour une durée déterminée, renouvelable par tacite reconduction : de cinq ans pour ceux (plus avantageux) qui soutiennent une installation professionnelle et de trois ans pour ceux relatifs à un maintien d’activité dans des zones sous-denses (en zone d’intervention prioritaire231). En contrepartie d’un engagement du professionnel à exercer en zone sous-dense pendant toute la durée de son contrat, à avoir un certain niveau d’activité et à remplir certaines conditions techniques d’informatisation et de télétransmission des justificatifs, il perçoit une aide forfaitaire de l’assurance maladie.
 
@@ -2592,7 +2490,6 @@ Le montant de ces aides est variable selon les professions, allant de 50 000€ 
 [^230]: 230 Ces aides en cours de formation versées par les ARS, regroupées désormais en un contrat unique dit « d’engagement », représentaient quant à elles, en 2022, un montant d’environ 20 M€ par an. D’autres aides plus ponctuelles sont également prévues pour aider les internes et les stagiaires à se loger, à se déplacer jusqu’à leur lieu de stage, enfin pour développer les lieux d’accueil, en soutenant les professionnels « maîtres de stages ». 231 Le périmètre des zonages a évolué de manière continue, les zones éligibles aux aides s’étendant parallèlement. 232 Le montant des aides accordées pour le maintien de l’activité est inférieur. Ces contrats incitatifs prévoient des majoration d’aides dans le cas où le professionnel exercerait des fonctions de maître de stage. Ils sont complétés pour les médecins et les orthophonistes de contrats dits « de transition », pour faciliter la reprise d’une activité en zone sous-dense au moment des départs en retraite. En contrepartie du soutien du professionnel déjà installé à un jeune qui reprendra son cabinet, le professionnel perçoit une majoration de ses honoraires d’activité, hors dépassement d’honoraires et rémunérations forfaitaires, pendant un an maximum, renouvelable une fois.
 
 <!-- p. 165 -->
-<!-- entete-page: ANNEXES 165 -->
 
 Cette dynamique est variable selon les professions. Au 31 décembre 2020, sur les 10 800 médecins libéraux conventionnés exerçant en zone sous-dense, 4 600 environ bénéficiaient d’un contrat conventionnel, pour un montant total d’aides de 28,7 M€ intégrant les majorations des ARS233. La montée en charge de ces dispositifs est plus limitée chez les infirmiers, le nombre de contrats étant passé de 2 019 en 2016 à 2 678 en 2020, avec en parallèle une augmentation de l’aide moyenne perçue.
 
@@ -2621,7 +2518,6 @@ Quant aux aides démographiques des collectivités territoriales, elles sont dif
 [^233]: 233 Il y avait 1 713 contrats d’aide à l’installation (CAIM, 196 en 2017), 2 676 contrats de stabilisation et de coordination (Coscom, 261 en 2017), 99 contrats de transition (Cotram, 16 en 2017) et 124 contrats de solidarité territoriale (CSTM, 35 en 2017).
 
 <!-- p. 166 -->
-<!-- entete-page: 166 COUR DES COMPTES -->
 
 On arrive donc à une estimation de 91 M € que l’on peut arrondir à 100 M € à ce stade.
 
@@ -2640,7 +2536,6 @@ Les ARS ont un rôle particulier en amont pour la mise en place de ce soutien pu
 [^234]: 234 Avec un règlement arbitral, d’avril 2015, puis un ACI d’avril 2017, pour les MSP ; avec un accord national, de juillet 2015, pour les Centres de santé, enfin avec un ACI d’octobre 2019 pour les CPTS.
 
 <!-- p. 167 -->
-<!-- entete-page: ANNEXES 167 -->
 
 En complément des rémunérations majorées qui peuvent être accordées à chacun des professionnels de santé235, l’aide versée de manière globale s’élevait en moyenne à 60 680 € par structure, pour un montant total de 55,6 M€ en 2019. Les montants consacrés à ce double objectif ont progressé de manière sensible, au cours des années récentes. Cette dépense devrait encore progresser dans les années futures, dans la mesure où un objectif de croissance volontariste a été réaffirmé par le gouvernement, avec une cible de 4 000 MSP soutenus par l’ACI en 2027.
 
@@ -2655,7 +2550,6 @@ Les aides au fonctionnement des CPTS sont souvent assimilées à des aides à l�
 [^235]: 235 S’agissant des médecins en particulier, l’appartenance à une structure d’exercice coordonné rend nettement plus aisé le bénéfice du forfait structure, par exemple. 236 Voir la loi du 19 mai 2023 visant à améliorer l’encadrement des centres de santé. 237 Voir l’insertion précitée au rapport public de mars 2023, Les interventions des collectivités territoriales en faveur de l’accès aux soins.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 COUR DES COMPTES -->
 
 Les aides à leur fonctionnement apportées par l’assurance maladie prennent la forme d’un forfait libre d’emploi, d’un montant qui varie entre 50 000 et 90 000 € par an, selon l’importance du territoire d’assiette de la communauté et l’étendue des missions. Au total, en 2022, le montant total versé aux CPTS atteignait un peu plus de 100 M € (ce montant devant également progresser, au fur et à mesure que le maillage territorial par les CPTS se poursuit et tend vers une couverture complète).
 
@@ -2674,7 +2568,6 @@ Enfin les dépenses nettes de recettes des collectivités territoriales, en dire
 [^238]: 238 Si on en juge par les bilans disponibles dans plusieurs ARS : Grand Est, Occitanie, Pays de la Loire, …
 
 <!-- p. 169 -->
-<!-- entete-page: ANNEXES 169 -->
 
 Le total des trois composantes, en direction des structures d’exercice coordonné, serait donc de 530 M € par an.
 
@@ -2691,7 +2584,6 @@ Le montant des dépenses de subvention versée par la Cnam à l’association As
 [^239]: 239 Le législateur est intervenu pour définir et encadrer cette profession nouvelle d’assistant médical, dans la loi OTSS, puis pour habiliter, par la LFSS pour 2019 (article 42), les partenaires conventionnels à définir les modalités de participation financière de l’assurance maladie. 240 Pour un équivalent temps plein, de 36 000€ la première année, de 27 000 € la deuxième et de 21 000 € à partir de la troisième année.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 COUR DES COMPTES -->
 
 Au total, les aides de la Cnam sous forme de mise à disposition d’emplois seraient de 200 M€ en 2022. Celles des collectivités territoriales peuvent être estimées à 20 M€ par an, celle des ARS à 30 M €, soit un total annuel de 250 M€.
 

@@ -77,12 +77,10 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2007 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS SÉCURITÉ SANITAIRE 7 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS DE LA MISSION
 
 <!-- p. 8 -->
-<!-- entete-page: 8 SÉCURITÉ SANITAIRE RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2007 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PAR PROGRAMME
 
@@ -95,7 +93,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2007 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS SÉCURITÉ SANITAIRE 9 -->
 
 ## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -118,7 +115,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 SÉCURITÉ SANITAIRE RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2007 -->
 
 ## PRÉSENTATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -144,7 +140,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2007 Veille et sécurité sanitaires Programme n° 228 13 -->
 
 ## PROGRAMME 228
 
@@ -163,7 +158,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Veille et sécurité sanitaires Programme n° 228 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -176,7 +170,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 De nombreuses mesures ont été prises au cours de ces dernières années pour renforcer la veille et la sécurité sanitaire en France, notamment dans le domaine du soin (produits de santé mais également modalités d’exercice…), des aliments, du travail et de l’environnement. Les pouvoirs publics disposent ainsi aujourd’hui d’établissements spécialisés que sont les agences sanitaires (AFSSAPS, AFSSA, ABM, AFSSET, InVS, IRSN notamment). Réussir une politique de sécurité sanitaire aujourd’hui suppose de conduire simultanément de nombreuses actions complémentaires. Il faut tout d’abord identifier les dangers le plus en amont possible, en quantifier l’exposition, les surveiller et informer. La prévention des risques implique aussi des actions d’investigation, de contrôle, d’inspection et de communication pour signaler les dangers potentiels et diffuser des messages simples de prévention autour du risque. Il revient aux autorités de santé d’élaborer le cas échéant une réglementation visant à maîtriser les risques, et à l’harmoniser avec le niveau européen ou international. Il faut enfin se préparer, par l’élaboration de plans mais également par la conduite d’exercices, à des circonstances exceptionnelles. Dans chacun de ces domaines des réalisations 2006 et des objectifs 2007 sont résumés ici. Un plan de préparation à une pandémie grippale a été élaboré, diffusé et décliné dans chaque région. Cette préparation prévoit des exercices à tous les niveaux : chaque point mérite d’être testé et les agents doivent se préparer. Le développement des menaces infectieuses pesant sur la sécurité publique, pandémie grippale, maladies infectieuses émergentes, risques bio-terroristes, les attentes de la population à l’égard des autorités publiques et l’expérience tirée des récentes crises sanitaires ont mis en exergue la nécessité d’ajuster le dispositif juridique et administratif sur lequel repose l’action des pouvoirs publics. Deux sujets prioritaires sont actuellement à l’étude pour 2007 : la constitution d’un corps de réserve sanitaire pour permettre en cas de crise le renforcement des équipes soignantes, la mise en place d’une structure nationale apte à mener la préparation aux crises (achat de produits, stockage et préparation de la logistique de distribution) et à les gérer. Enfin, nous devons continuer à renforcer notre capacité à détecter le démarrage des épidémies le plus tôt possible. L’année 2006 a montré, avec l’épidémie de Chikungunya, l’importance de la veille et de l’alerte. Ce point, ainsi que l’anticipation d’événements imprévisibles, et le développement de l’épidémiologique dans l’environnement général et au travail, sont des axes stratégiques du contrat d’objectif et de moyen préparé avec l’InVS. L’année 2007 est également l’année de pleine application du nouveau règlement sanitaire international qui impose des organisations renforcées des Etats, notamment en matière de contrôle sanitaire aux frontières. La sécurité sanitaire est également renforcée dans les contrats d’objectifs et de moyens préparés avec chacune des agences sanitaires (AFSSAPS, InVS, ABM, AFSSA, AFSSET). Certains des objectifs de ces contrats se trouvent inscrits directement comme objectifs du programme comme la réduction du délai de délivrance des AMM à qualité au moins égale ou bien le nombre de greffes opérées. D’autres priorités sont à noter: la lutte contre les épidémies de légionellose ou de méningites, en particulier celle qui touche la Seine-Maritime, par son extension et les caractéristiques de la souche, ou bien encore la lutte contre les arboviroses, notamment dans les départements d’outre-mer. La lutte contre les moustiques, incluant la réduction de l’insalubrité et des actions de prévention de proximité, sera renforcée, et tous les moyens seront mobilisés pour faire face à une éventuelle reprise de l’épidémie de Chikungunya à la Réunion et à Mayotte.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2007 PROJET ANNUEL DE PERFORMANCES Programme n° 228 Veille et sécurité sanitaires 15 -->
 
 Enfin, il s’agira de poursuivre le développement du programme national « santé environnement » (PNSE) qui arrivera dans sa quatrième année. Une des actions prioritaires concerne la définition et la mise en place des périmètres de protection autour des captages d’eau destinée à la consommation humaine, 80 % des périmètres devant être en place en 2008. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -205,7 +198,6 @@ Enfin, il s’agira de poursuivre le développement du programme national « san
 - INDICATEUR 6.1 : Evolution de la proportion de la population alimentée par de l’eau non conforme pour les paramètres microbiologiques et pesticides - INDICATEUR 6.2 : Evolution du pourcentage de captages d’eau destinée à la consommation humaine protégés par un périmètre de protection
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Veille et sécurité sanitaires Programme n° 228 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -236,7 +228,6 @@ Enfin, il s’agira de poursuivre le développement du programme national « san
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 228 Veille et sécurité sanitaires 17 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -265,7 +256,6 @@ Enfin, il s’agira de poursuivre le développement du programme national « san
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Veille et sécurité sanitaires Programme n° 228 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 <!-- tableau id=p018-t237 pages=18 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -284,7 +274,6 @@ Enfin, il s’agira de poursuivre le développement du programme national « san
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 228 Veille et sécurité sanitaires 19 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -311,14 +300,12 @@ Action n°03 (17,37%)
 Action n°04 (10,31%)
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Veille et sécurité sanitaires Programme n° 228 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
 Le programme poursuit cinq finalités générales. -Disposer de systèmes réactifs de veille, de surveillance, d’alerte et d’expertise sur les risques et les dangers menaçant la santé de la population. -Améliorer l’état des connaissances sur les risques et les dangers et sur les moyens d’y faire face. -Améliorer la maîtrise des risques sanitaires. -Renforcer la capacité à répondre aux urgences et aux situations exceptionnelles et à gérer les crises pouvant menacer la santé de la population. -Développer une culture partagée du risque sanitaire. Environnement dans lequel s’inscrit le programme : Des risques sanitaires collectifs d’une forme et d’une ampleur nouvelles ont conduit à une évolution sensible de la demande sociale en matière de protection de la santé collective. En réponse à cette situation, l’attention portée par les pouvoirs publics au concept de sécurité sanitaire s’est renforcée récemment de manière importante. Compte tenu de cette évolution, la sécurité sanitaire peut être définie comme l’ensemble des actions et des procédures permettant de réduire la probabilité des risques ou la gravité des dangers qui menacent la santé de la population, dont la responsabilité et la maîtrise échappent à la seule action individuelle et pour lesquelles l’action des pouvoirs publics est nécessaire. L’action de l’Etat dans le domaine de la veille et de la sécurité sanitaires se caractérise entre autres par : -l’importance de l’aspect régalien ; -la nécessité de prendre en compte la dimension collective des risques, ce qui implique des actions qui peuvent être de grande envergure sur des populations numériquement importantes ; -la nécessité de recourir à une expertise fiable et indépendante, qui se traduit par l’importance particulière du recours à une catégorie spécifique de partenaires (Haut Conseil de Santé Publique qui reprend les missions du Conseil Supérieur d’Hygiène Publique de France, réseau des centres nationaux de référence…) et d’opérateurs (Institut de Veille Sanitaire (InVS), Agence Française de Sécurité Sanitaire des Produits de Santé (AFSSAPS)…) ; -l’importance de la mise en place et du bon fonctionnement des opérateurs en charge de différents aspects de la sécurité sanitaire ; -le développement d’une capacité d’adaptation à des situations d’urgence qui peuvent être potentielles à une échéance inconnue (grippe aviaire) ou imprévisibles (syndrome respiratoire aigu sévère (SRAS) en 2003 par exemple) ; -la nécessité d’une démarche interministérielle. La Direction Générale de la Santé assure les missions de santé publique entrant dans le champ de la sécurité sanitaire en lien avec le niveau déconcentré, l’Institut National de Veille Sanitaire, les autres agences de sécurité sanitaire et les autres départements ministériels concernés. Acteurs et pilotage du programme : Le responsable du programme est le Directeur Général de la Santé en lien étroit avec les autres partenaires : directions du ministère (direction de l’hospitalisation et de l’organisation des soins (DHOS), direction générale de l’action sociale (DGAS), haut fonctionnaire de défense (HFD),…) ou d’autres départements ministériels (direction générale de l’alimentation (DGAL), la direction des relations du travail (DRT), la direction de la prévention des pollutions et des risques (DPPR), la direction générale de la concurrence de la consommation et de la répression des fraudes (DGCCRF), la direction des études économiques et de l’évaluation environnementale (DEEEE),…),  le réseau des centres nationaux de référence et le Conseil supérieur d’hygiène publique de France (dont les missions sont reprises par le Haut conseil de la santé publique institué par la loi relative à la politique de santé publique) au niveau national, les cellules interrégionales d’épidémiologie notamment, au niveau local ainsi qu’au travers des réunions du Comité National de Santé Publique et des réunions hebdomadaires de sécurité sanitaire regroupant autour du Directeur Général de la Santé (DGS), les directeurs des agences sanitaires et des représentants de la DHOS et de la DGAS. La délégation interministérielle à la lutte contre la grippe aviaire (décret n°2005-1057 du 30 août 2005) constitue également au travers de sa mission un acteur essentiel du programme.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 228 Veille et sécurité sanitaires 21 -->
 
 Modalités de gestion du programme : Ce programme est structuré autour d’un Budget Opérationnel de Programme (BOP) d’administration centrale intégrant les subventions aux opérateurs principaux (cf. infra) et des 26 BOP régionaux pour le niveau déconcentré (22 BOP métropolitains, 3 BOP pour la Martinique, la Guadeloupe et la Guyane, et 1 BOP pour la Réunion). Opérateurs : Au niveau national, les opérateurs visent à doter le champ de la veille et de la sécurité sanitaires d’une expertise plus indépendante et de la meilleure qualité possible ainsi que de moyens accrus d’inspection et de contrôle (pour ceux possédant cette compétence). Il s’agit de l’Agence Française de Sécurité Sanitaire des Aliments (AFSSA), Agence Française de Sécurité Sanitaire des Produits de Santé (AFSSAPS), Agence Française de Sécurité Sanitaire Environnementale et du Travail (AFSSET), Institut de Veille Sanitaire (InVS), Agence de la Biomédecine (ABM), sans oublier l’Etablissement français du sang (EFS) et  l’Institut National de Transfusion Sanguine (INTS). Politique réglementaire : La loi relative à la politique de santé publique et celle relative à la bioéthique, avec notamment la création de l’agence de la biomédecine, ont apporté l’une et l’autre des évolutions importantes sur le champ de la veille et de la sécurité sanitaires. Les lois relatives aux libertés et responsabilités locales et à l’assurance maladie, les lois de simplification administrative, les ordonnances associées ont également des répercussions sur ce programme. L’ordonnance du 1er septembre 2005 et le décret du 11 juin 2006 ont ainsi élargi les missions de l’AFSSE à la santé au travail pour créer ainsi l’AFSSET. On peut enfin citer le poids important des directives européennes et leur transposition en 2006 (notamment le projet de loi portant diverses dispositions d’adaptation au droit communautaire déposé au printemps 2006 au Parlement) ayant un impact en 2007, notamment en matière de politique des produits de santé. RÉCAPITULATION DES ACTIONS
 
@@ -331,7 +318,6 @@ ACTION n° 03 : Production et mise en oeuvre de règles, de recommandations, de 
 ACTION n° 04 : Information et formation
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Veille et sécurité sanitaires Programme n° 228 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -346,7 +332,6 @@ Les finalités propres de l’action. Cette action a pour finalité d’identifi
 - La surveillance. Sa finalité est d’organiser et de traiter les informations relatives aux risques sanitaires identifiés par la fonction de veille afin d’en évaluer avec précision la probabilité de survenue et l’impact sanitaire. La surveillance a pour objet essentiel de définir et contrôler la mise en œuvre de procédures de recueil continu de l’information et d’analyser cette information. Ainsi, en 2007 sont prévues des actions dans le domaine de la surveillance de l’air intérieur, des pollens, des légionelles et, des pesticides, des résidus médicamenteux et phytopharmaceutiques dans les eaux d’alimentation. Les vigilances sont des procédures définies par la loi ou le règlement qui s’appliquent aux risques de certaines catégories de produits et technologies de santé ou de produits dangereux. Elles visent notamment à garantir la sécurité des produits et technologies de santé après leur mise sur le marché, ainsi que celle des activités de soins. Organisées et formalisées, elles reposent sur des signalements obligatoires de la part des professionnels de santé et des responsables de la mise sur le marché ou des signalements par les personnes intoxiquées et ont pour objet de collecter et d’analyser les informations obtenues par ce moyen afin d’en déterminer l’imputabilité et de prendre le cas échéant les mesures de prévention nécessaires. Ainsi, en 2005, l’AFSSAPS a enregistré 19 528 signalements dans le cadre de la pharmacovigilance, 7 214 signalements au titre de l’hémovigilance, et 7 301 signalements au titre de la matériovigilance. Au titre de la toxicovigilance, près de 170 000 dossiers de cas ont été instruits par les centres antipoison. En 2007, le travail de consolidation de la toxicovigilance sera poursuivi, notamment par le développement d’outils informatiques et méthodologiques en lien avec l’InVS. Les systèmes de déclaration des infections nosocomiales et des autres événements indésirables graves liés aux soins, instaurés par la loi, visent à limiter les effets de ces événements et à en éviter la reproduction. Ils répondent à un objectif d’amélioration de la sécurité des patients et s’inscrivent dans une démarche de gestion des risques. C’est dans ce sens qu’interviennent, au titre de la surveillance, les 5 centres de coordination de lutte contre les infections nosocomiales (CCLIN). Ils apportent un appui technique et méthodologique pour la mise en place de la politique de lutte contre les infections nosocomiales. C’est également dans ce sens qu’une expérimentation concernant la déclaration et le suivi des événements indésirables graves a été lancée.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 228 Veille et sécurité sanitaires 23 -->
 
 - L’alerte. Elle a pour finalité de signaler le plus précocement possible la survenue d’un risque aux personnes à qui sa gestion incombe. Elle a pour objet de mettre en place des procédures garantissant que le repérage, le traitement et la transmission de l’information aux décisionnaires sont les plus rapides, les plus précis et les plus fiables possibles. Par exemple, 66 alertes ont été notifiées au bulletin quotidien des alertes de l’InVS pour 2005 dont :
 
@@ -371,7 +356,6 @@ Les finalités propres de l’action. Cette action a pour finalité de garantir 
 - constituer des stocks de précaution et organiser leur distribution en cas de crise ;
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Veille et sécurité sanitaires Programme n° 228 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 - coordonner au sein de la Direction générale de la santé les actions de lutte contre le terrorisme biologique et chimique. Cette action se décline en trois points :
 
@@ -386,7 +370,6 @@ Les finalités propres de l’action. Cette action a pour finalité de garantir 
 Les finalités propres de l’action. Cette action a pour finalité de mettre à l’abri de la survenance d’un danger ou d’en réduire l’amplitude. Elle a pour objet la définition de normes ainsi que la réglementation et l’orientation des activités humaines susceptibles d’avoir un impact sanitaire. Sont également intégrés dans cette action les moyens prévus au titre des indemnisations et contentieux. Cette action se décline en :
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 228 Veille et sécurité sanitaires 25 -->
 
 - Conception et préconisation d’actions protectrices. Sa finalité est d’orienter l’activité humaine dans un sens conforme aux objectifs de sécurité sanitaire. Elle a pour objet de préconiser, de conseiller, de mettre en place des solutions concrètes et de susciter des actions de la part des acteurs dont l’activité est susceptible d’avoir un impact sanitaire direct sur la population. C’est l’objet de l’élaboration de recommandations fondées sur des avis d’experts (telles que les recommandations faites pour la protection sanitaire de la population à la suite de la pollution du littoral par le Prestige ou des 6 recommandations qui ont été formulées suite à l’utilisation de certaines fibres de substitution à l’amiante), ou bien de l’élaboration de guides de bonnes pratiques à l’attention des professionnels (tel que le guide d’entretien des tours aéroréfrigérantes pour la prévention du risque « légionelles »). Ainsi 9 recommandations ou guides ont été préparés en 2003, 4 en 2004 et 8 en 2005.
 
@@ -407,7 +390,6 @@ Les finalités propres de l’action. Cette action a pour finalité d’informer
 - l’acquisition de compétences et la mise à disposition d’informations visant à développer une culture partagée du risque dans la société (professionnels, médias, citoyens,…). Il s’agit d’organiser des formations, de mettre en forme des informations (dossiers internet, par exemple) et de mettre en place, dans certains cas, des structures d’échanges entre les acteurs et les citoyens (conférence de consensus, conférences “ citoyennes ”, …).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Veille et sécurité sanitaires Programme n° 228 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 Présentation des partenaires. Les partenaires ministériels sont très nombreux car la politique de veille et de sécurité sanitaires ne s’applique pas qu’au seul domaine des soins : agriculture, environnement, consommation principalement, mais aussi travail, industrie, équipement (logement, transports), intérieur, affaires étrangères et Outre-Mer. Sont également partenaires des actions d’information et de formation : les industriels, le cas échéant par l’intermédiaire des organismes représentatifs de métiers ou de filières, les professionnels de santé (ordres, sociétés savantes, syndicats et associations professionnelles), l’Ecole nationale de santé publique, les établissements de santé, les médias et, bien entendu, les associations de consommateurs. Les opérateurs. En dehors de la Direction Générale de la Santé (DGS -communiqués de presse, site internet, messagerie « DGS Urgent ») et du Service de l’Information et de la Communication (SICOM -édition de documents, organisation de colloques et autres manifestations, mise en place d’une plate-forme de réponse téléphonique à l’urgence), les opérateurs sont les agences du ministère : Agence Française de Sécurité Sanitaire des Aliments (AFSSA), Agence Française de Sécurité Sanitaire de l’Environnement et du Travail (AFSSET), Agence Française de Sécurité Sanitaire des Produits de Santé (AFSSAPS), Institut National de Prévention et d’Education pour la Santé (INPES), Institut de Veille Sanitaire (InVS), Etablissement Français du sang (EFS), Agence de la Biomédecine (ABM), Institut National de Transfusion Sanguine (INTS) mais aussi occasionnellement une agence environnementale (IFEN). L’Ecole Nationale de la Santé Publique (ENSP), bientôt transformée en Ecole des Hautes Etudes en santé Publique, est également opérateur en matière de formation. Cette action se décline en :
 
@@ -416,7 +398,6 @@ Présentation des partenaires. Les partenaires ministériels sont très nombreux
 - Formations. Organisation de formations pour les professionnels (tant internes qu’externes au ministère) avec l’aide de l’ENSP et d’autres organismes de formation comme les universités. Organisation de réunions publiques destinées aux professionnels ou au public (colloques, conférences de consensus, …).
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 228 Veille et sécurité sanitaires 27 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -446,7 +427,6 @@ Précisions méthodologiques : Plans nationaux et procédures créées ou modifi
 Précisions méthodologiques : Rapport entre le nombre d’agents assurant les astreintes et le nombre d’agents ayant été formés à la gestion des alertes sanitaires (les opérateurs principaux “ agences sanitaires ” seront intégrées à compter de 2007). Sources des données : DGS, services déconcentrés (DRASS et DDASS ), agences de sécurité sanitaire.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Veille et sécurité sanitaires Programme n° 228 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 ## OBJECTIF n° 2 : Améliorer le niveau d’information des professionnels de santé et du public sur la gestion des risques (du point de vue du citoyen)
 
@@ -474,7 +454,6 @@ Précisions méthodologiques : La DGS dispose en temps réel du nombre d’inscr
 Précisions méthodologiques Le taux ambitieux de 50% a vocation à être pérenne. Il s’agit des communiqués de presse relatifs à la sécurité sanitaire émis par la DGS, les services déconcentrés et les agences sanitaires. L’indicateur est restreint dans un premier temps à 4 quotidiens nationaux et 2 agences de presse nationales. Les services déconcentrés et les agences sanitaires seront intégrés à compter de 2007 avec le quotidien régional le plus diffusé.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 228 Veille et sécurité sanitaires 29 -->
 
 Source de données : Administration centrale (DGS), services déconcentrés (préfectures / DRASS/ DDASS), agences de sécurité sanitaire. OBJECTIF n°3 : Améliorer les fonctions de contrôle et de police sanitaire (du point de vue du contribuable)
 
@@ -507,7 +486,6 @@ Précisions méthodologiques : Le délai de traitement s’entend entre la date 
 La pénurie de greffons est structurelle. Un des objectifs de l’Agence de la biomédecine, qui a repris toutes les missions de l’Etablissement français des greffes au début 2005, est de promouvoir le don d’organes et l’activité de greffe. Ses principaux moyens d’action sont l’information du public et des équipes médicales et la gestion de la liste nationale des malades en attente de greffe. L’objectif est de stabiliser durablement l’offre de greffons de 4 000 greffes d’organes par an pour atteindre l’objectif ambitieux de 5 000 greffes annuelles (donneurs décédés et donneurs vivants) au terme du contrat d’objectifs et de moyens de l’Agence de biomédecine en 2009.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Veille et sécurité sanitaires Programme n° 228 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 <!-- tableau id=p030-t205 pages=30 -->
 - **Titre** : INDICATEUR 5.1 : Nombre de greffes d’organes
@@ -533,7 +511,6 @@ En matière de sécurité sanitaire de l’eau destinée à la consommation huma
 Précisions méthodologiques : Evolution de la proportion de la population alimentée par de l’eau non conforme pour les paramètres microbiologiques et pesticides estimée par le rapport de la population ayant été alimentée par de l’eau non conforme sur la population alimentée par de l’eau ayant fait l’objet d’un contrôle sanitaire. L’anomalie correspond au dépassement des limites de qualité pour ces deux paramètres au niveau des réseaux de distribution de l’eau. Source de données : Les données sont contenues dans la base de données "SISE-Eaux" du ministère de la santé et ont également été obtenues auprès des Directions départementales des affaires sanitaires et sociales (DDASS). Mode de calcul : Il s’agit d’un taux avec : Numérateur : Population ayant été alimentée par de l’eau non-conforme pour les paramètres microbiologiques et pesticides Dénominateur : Population alimentée par de l’eau ayant fait l’objet d’un contrôle sanitaire.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 228 Veille et sécurité sanitaires 31 -->
 
 <!-- tableau id=p031-t155 pages=31 -->
 - **Titre** : INDICATEUR 6.2 : Evolution du pourcentage de captages d’eau destinée à la consommation humaine protégés par un périmètre de protection
@@ -546,7 +523,6 @@ Précisions méthodologiques : Evolution de la proportion de la population alime
 Précisions méthodologiques : Rapport du nombre de captages protégés (c’est-à-dire bénéficiant d’une procédure de déclaration d’utilité publique) sur le nombre de captages total du territoire national utilisés pour la production d'eau potable. Source de données : Les données proviennent du ministère chargé de la santé (base de données SISE-EAUX) et d’informations recueillies directement auprès des DDASS.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Veille et sécurité sanitaires Programme n° 228 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -577,7 +553,6 @@ Les crédits inscrits par la loi de finances sur ce programme sont essentielleme
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 228 Veille et sécurité sanitaires 33 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -618,7 +593,6 @@ Les crédits de fonctionnement courant inscrits sur cette action intègrent :
 - le financement des CCLIN (410.000€) : Au titre de la surveillance, interviennent les 5 centres de coordination de lutte contre les infections nosocomiales (CCLIN) qui apportent un appui technique et méthodologique pour la mise en place de la politique de lutte contre les infections nosocomiales. Lors de la parution du premier indicateur du tableau de bord des infections nosocomiales (IN) le 6 février 2006, le Ministre a réaffirmé l’importance de l’évaluation de la qualité et la sécurité des soins. La généralisation de cette démarche à l’ensemble des établissements et le développement de 4 nouveaux indicateurs a conduit à un renforcement dès 2006 des CCLIN dans leur rôle d’assistance technique. En 2007, cette assistance technique est poursuivie avec une attention particulière portée au CCLIN Sud Ouest qui est particulièrement impliqué dans la mise en place du tableau de bord des infections nosocomiales (vérifications de cohérence de l’indicateur). En 2007, la consolidation des antennes régionales des CCLIN est accrue.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Veille et sécurité sanitaires Programme n° 228 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 - Au titre des services déconcentrés :
 
@@ -671,7 +645,6 @@ Les crédits d’intervention inscrits sur cette action intègrent :
 - la surveillance des milieux de vie (eau, air intérieur, pollens) avec des études de terrain (crèches, écoles) menées concernant l'air intérieur, la définition d'une méthodologie d'essai pour évaluer les risques d’usage des purificateurs d’air et une première étude de la qualité des eaux de pluie utilisées dans l’habitat à des fins domestiques : 550 000 € ;
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 228 Veille et sécurité sanitaires 35 -->
 
 - le soutien au contrôle et à l’inventaire des perturbateurs endocriniens dans la ressource en eau et la surveillance des agents pathogènes (cryptosporidium, légionelles, cyanobactéries) dans l’eau de boisson pour réduire les risques d’épidémies : 1700 000 € ;
 
@@ -712,7 +685,6 @@ Au niveau national, les crédits visent au financement :
 - de la plate forme de gestion des alertes et des actions de formation à la gestion des crises sanitaires et retours d’expérience : 800.000 €.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Veille et sécurité sanitaires Programme n° 228 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ## SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -759,7 +731,6 @@ Au niveau central les financements demandés ont pour objet :
 - le développement des systèmes d’information SISE-EAUX et SISE HABITAT. Le premier permettra en 2007 de fournir aux professionnels comme aux particuliers une information sur la qualité des eaux pour la consommation humaine avec pour les personnels accrédités un accès aux cartes des périmètres de captage précisant leur sécurisation. Le second tend à offrir un outil rationnel des nombreuses procédures de suivi du contrôle des risques liés à l’habitat afin d’alléger les tâches des services déconcentrés et de disposer, par exemple pour l’amiante, d’une base de connaissance relative à l’ensemble du territoire : 1 400 000 € ;
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 228 Veille et sécurité sanitaires 37 -->
 
 - le soutien annuel du comité européen OMS pour la santé et l’environnement qui a pour mission la préparation de la prochaine conférence internationale de 2009 : 25 000 € ;
 
@@ -809,7 +780,6 @@ Au niveau central, les financements demandés ont pour objet :
 - des actions planifiées au niveau national : protection de la ressource en eau, de l’air, des polluants chimiques,
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Veille et sécurité sanitaires Programme n° 228 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 - mais aussi des actions spécifiques au milieu local telles que la concertation en matière des risques liés à la téléphonie mobile en Auvergne, la lutte contre l’ambroisie en Rhône-Alpes, la lutte contre les maladies entériques des populations vivant en sites isolés sur les fleuves en Guyane. ACTION n° 04 : Information et formation
 
@@ -862,7 +832,6 @@ Les crédits de subventions sur cette action se répartissent entre les agences 
 - 4 087 643 € : subvention à l’Agence de biomédecine (ABM).
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 228 Veille et sécurité sanitaires 39 -->
 
 <!-- tableau id=p039-t167 pages=39 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -885,7 +854,6 @@ Les crédits demandés concernent :
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Veille et sécurité sanitaires Programme n° 228 OPÉRATEURS PLF 2007 -->
 
 # OPÉRATEURS
 
@@ -925,7 +893,6 @@ La prévision 2007 des emplois a été calculée sur l’estimation d’une stab
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2007 OPÉRATEURS Programme n° 228 Veille et sécurité sanitaires 41 -->
 
 ## PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -934,7 +901,6 @@ La prévision 2007 des emplois a été calculée sur l’estimation d’une stab
 L'Agence française de sécurité sanitaire des produits de santé (AFSSAPS), établissement public de l'État, placé sous la tutelle du ministre chargé de la santé, s'est substituée depuis mars 1999 à l'Agence du médicament créée par la loi du n°94-43 du 18 janvier 1994. C’est une autorité sanitaire qui prend, au nom de l'État, des décisions  qui reposent sur des avis fondés et motivés élaborés en concertation selon deux principes essentiels : le processus contradictoire et la transparence. Une présentation synthétique des missions de l’opérateur. L'agence participe à l'application des lois et règlements relatifs à l'évaluation, aux essais, à la fabrication, à la préparation, à l'importation, à l'exportation, à la distribution en gros, au conditionnement, à la conservation, à l'exploitation, à la mise sur le marché, à la publicité, à la mise en service ou à l'utilisation des produits à finalité sanitaire destinés à l'homme et des produits à finalité cosmétique, et notamment : 1. Les médicaments, y compris les préparations magistrales, hospitalières et officinales, les substances stupéfiantes, psychotropes ou autres substances vénéneuses utilisées en médecine, les huiles essentielles et plantes médicinales, les matières premières à usage pharmaceutique ; 2. Les produits contraceptifs et contragestifs ; 3. Les biomatériaux et les dispositifs médicaux ; 4. Les dispositifs médicaux de diagnostic in vitro ; 5. Les produits sanguins labiles ; 6. Les organes, tissus, cellules et produits d'origine humaine ou animale, y compris lorsqu'ils sont prélevés à l'occasion d'une intervention chirurgicale ; 7. Les produits  cellulaires à finalité thérapeutique ; 8. Les produits destinés à l'entretien ou à l'application des lentilles de contact ; 9. Les produits insecticides, acaricides et antiparasitaires à usage humain ; 10. Les procédés et appareils destinés à la désinfection des locaux et des véhicules dans les cas prévus à l'article L. 3114-1 ; 11. Les produits thérapeutiques annexes ; 12. Les aliments diététiques destinés à des fins médicales spéciales qui, du fait de leur composition, sont susceptibles de présenter un risque pour les personnes auxquelles ils ne sont pas destinés ; 13. Les lentilles oculaires non correctrices ; 14. Les produits cosmétiques. 15. Les micro-organismes et toxines mentionnés à l'article L 5139-1; 16. Les produits de tatouage. L'agence a compétence pour procéder à l'évaluation des bénéfices et des risques liés à l'utilisation de ces produits et objets à tout moment opportun et notamment lorsqu'un élément nouveau est susceptible de remettre en cause l'évaluation initiale. Elle assure aussi la mise en œuvre des systèmes de vigilance et prépare la pharmacopée. Elle rend publique une synthèse des dossiers d'autorisation de tout nouveau médicament. Elle contrôle la publicité en faveur de tous les produits, objets, appareils et méthodes revendiquant une finalité sanitaire. Elle prend ou demande aux autorités compétentes de prendre les mesures de police sanitaire nécessaires lorsque la santé de la population est menacée. Le budget de l’ AFSSAPS est ventilé sur trois actions : Action 1 , veille , surveillance, expertise et alerte ; Action 3, production et mise en œuvre de règles de recommandations de décisions et autres  dispositifs ; Action 4 , information et formation. Un contrat d'objectifs et de moyens (COM) est en phase finalisation.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Veille et sécurité sanitaires Programme n° 228 OPÉRATEURS PLF 2007 -->
 
 Les orientations stratégiques retenues pour l’AFSSAPS dans le cadre de ce projet de COM sont :
 
@@ -990,7 +956,6 @@ La subvention 2007 s’établit à 5,354 M€, elle prend en compte une mobilisa
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2007 OPÉRATEURS Programme n° 228 Veille et sécurité sanitaires 43 -->
 
 <!-- tableau id=p043-t143 pages=43 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPERATEUR
@@ -1012,7 +977,6 @@ L’Institut de veille sanitaire (InVS), établissement public de l'État, plac�
 - d'étudier et de répertorier, pour chaque type de risque, les populations les plus fragiles ou menacées. Il peut également assurer des fonctions de veille sanitaire pour la Communauté européenne, des organisations internationales et des pays tiers, avec l'accord du ministre chargé de la santé. 3º L'alerte sanitaire. L'institut informe sans délai le ministre chargé de la santé en cas de menace pour la santé de la population ou de certaines de ses composantes, quelle qu'en soit l'origine, et il lui recommande toute mesure ou action appropriée pour prévenir la réalisation ou atténuer l'impact de cette menace. 4º Une contribution à la gestion des situations de crise sanitaire. A ce titre, l'institut propose aux pouvoirs publics toute mesure ou action nécessaire. L'institut participe, dans le cadre de ses missions, à l'action européenne et internationale de la France, et notamment à des réseaux internationaux de santé publique. En vue de l'accomplissement de ses missions, l'Institut de veille sanitaire : 1º Effectue, dans son domaine de compétence, toutes études, recherches, actions de formation ou d'information ; 2º Met en place les systèmes d'information lui permettant d'utiliser, dans les meilleurs délais, les données scientifiques, climatiques, sanitaires, démographiques et sociales, notamment en matière de morbidité et de mortalité, qui sont nécessaires à l'exercice de ses missions ; 3º Élabore des indicateurs d'alerte qui permettent aux pouvoirs publics d'engager des actions de prévention précoce en cas de menace sanitaire et des actions de gestion des crises sanitaires déclarées ; 4º Établit, chaque année, un rapport qui comporte, d'une part, la synthèse des données recueillies ou élaborées dans le cadre de ses missions d'observation, de veille et de vigilance sanitaires et, d'autre part, l'ensemble des propositions et des recommandations faites aux pouvoirs publics ; 5º Organise des auditions publiques sur des thèmes de santé publique ;
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Veille et sécurité sanitaires Programme n° 228 OPÉRATEURS PLF 2007 -->
 
 6º Met en œuvre, en liaison avec l'assurance maladie et les services statistiques des départements ministériels concernés, un outil permettant la centralisation et l'analyse des statistiques sur les accidents du travail, les maladies professionnelles, les maladies présumées d'origine professionnelle et de toutes les autres données relatives aux risques sanitaires en milieu du travail, collectées conformément à l'article L. 1413-4. Les orientations stratégiques de l’Institut sont : 1) Renforcer les capacités d’alerte et de réponse en situation d’urgence. 2) Structurer la veille prospective et anticiper les besoins d’expertise. 3) Articuler plus fortement la surveillance avec les plans de Santé Publique. 4) Développer la connaissance et la surveillance épidémiologique des risques professionnels et environnementaux. 5) Accentuer la régionalisation et la mise en réseau de la veille sanitaire. 6) S’inscrire fortement dans le développement européen et International. 7) Renforcer la transversalité pour une meilleure efficience. Ces orientations sont transposées dans le contrat d’objectif et de moyens (COM) 2006-2009 en cours de conclusion entre l’État et l’Institut.
 
@@ -1041,7 +1005,6 @@ La  progression de la subvention en 2007 est en grande partie liée au besoin de
 La dotation du ministère de la santé a été quasi stable de 2005 à 2006 passant de 41,719 M€ à 40,692 M€ (auxquels il convient d’ajouter 0,74 M€ lié au transfert de la toxicovigilance). Cette dotation a été complétée par une autorisation de prélèvement sur fonds de roulement de 15,334 M€ permettant de maintenir une base budgétaire de dépense comparable à celle de 2005, complétée par une subvention spécifique du ministère du travail correspondant à la participation de l’établissement au plan santé au travail à hauteur de 1,3 M€.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2007 OPÉRATEURS Programme n° 228 Veille et sécurité sanitaires 45 -->
 
 <!-- tableau id=p045-t132 pages=45 -->
 - **Titre** : Dépenses de l’opérateur (En milliers  d’euros)
@@ -1083,7 +1046,6 @@ L’agence de la biomédecine (ABM) est un établissement public administratif d
 - l’action 4 : Information et formation (l’ABM est chargée de promouvoir le don d’organes, de tissus, de cellules et de gamètes auprès du grand public et de contribuer à l’information et à la formation des professionnels de santé dans ses domaines de compétence). L’Agence de la biomédecine est placée sous la tutelle du ministre chargé de la santé. Elle disposera pour la période 2006-2009 d’un contrat d’objectifs et de moyens, qui sera finalisé à l’automne 2006. Il reflètera les orientations stratégiques que les tutelles assignent à l’ABM pour les années à venir et en particulier la montée en puissance de ses nouvelles attributions. Il fera l’objet d’une évaluation régulière.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Veille et sécurité sanitaires Programme n° 228 OPÉRATEURS PLF 2007 -->
 
 Les orientations stratégiques de l'agence de la biomédecine sont les suivantes : 1.1 Poursuivre l'amélioration de l'accès à la greffe. 1.2 Contribuer à l'amélioration des conditions de prise en charge de l'AMP, du diagnostic prénatal et des examens des caractéristiques génétiques. 2.  Développer et assurer la qualité, la sécurité et l'évaluation des activités et des pratiques. 3.  Assurer la police sanitaire. 4.  Contribuer à la réflexion éthique, à la diffusion et au respect des principes éthiques dans les activités relevant de son champ de compétence. 5.  Promouvoir la recherche dans les domaines de compétence de l'agence et une recherche éthique sur l'embryon. 6.  Assurer l'information des citoyens et des professionnels de santé. 7.  Apporter dans son champ de compétence une contribution efficace à l'activité réglementaire et internationale ainsi qu'aux politiques de santé publique. 8.  Structurer l'Agence de la biomédecine au meilleur coût. Comme pour chacune des agences pour lesquelles une démarche de contractualisation est conduite, le contrat d’objectifs et de moyens sera accompagné d’indicateurs d’activité et de performance pour chaque orientation stratégique. Leur suivi sera régulier mais devra prendre en compte le fait que la plupart des actions de l’ABM sont menées en association avec d’autres acteurs de la santé, notamment les établissements de santé et les praticiens (hospitaliers et libéraux).
 
@@ -1110,7 +1072,6 @@ Les mesures 2007 recouvrent :
 - la mise en œuvre du schéma directeur des systèmes d’information visant notamment à améliorer la gestion des listes d’attente de greffes et l’évaluation des activités relevant de l’agence. La subvention 2007 s’établit à 10,026 M€, elle prend en compte la mobilisation du fonds de roulement disponible et recréé en 2006 pour un montant de 1 M€.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2007 OPÉRATEURS Programme n° 228 Veille et sécurité sanitaires 47 -->
 
 2006 / BUDGET PREVISIONNEL DE L’OPERATEUR (BUDGET DE FONCTIONNEMENT)
 
@@ -1150,7 +1111,6 @@ L’AFSSA a été créée par la loi du 1er juillet 1998 afin de renforcer la ve
 L’agence enregistre environ 400 saisines par an. Trois secteurs d’expertise recouvrent les 2/3 des saisines, à savoir “ Alimentation animale ”, “ Eaux ” et “ Nutrition humaine ”. La complexité de certaines saisines s’illustre notamment dans le domaine des encéphalopathies subaiguës spongiformes transmissibles ( ESST). La Direction des évaluations des risques nutritionnels et sanitaires (DERNS)  a engagé en 2005 avec l’AFSSE et l’IFEN la construction de l’observatoire des résidus de pesticides. Elle a apporté le soutien de l’AFSSA aux programmes nationaux de santé publique (Plan national nutrition-santé, Plan cancer, Plan antibio-résistance).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Veille et sécurité sanitaires Programme n° 228 OPÉRATEURS PLF 2007 -->
 
 ## Une mission de recherche
 
@@ -1171,7 +1131,6 @@ Une réflexion interministérielle menée avec l’agence a permis de construire
 L’Agence française de sécurité sanitaire de l’environnement et du travail (AFSSET) est un établissement public administratif de l’Etat dont les missions ont été élargies par l’ordonnance 2005-1087 du 1er septembre 2005. Il s’agit désormais d’une agence publique d’évaluation des risques, fondée à partir des structures de l’Agence française de sécurité sanitaire environnementale (AFSSE), elle même créée par la loi 2001-398 du 9 mai 2001. Dans le but d’assurer la protection de la santé humaine, l’agence a pour mission de contribuer à assurer la sécurité sanitaire dans les deux domaines complémentaires de la protection des travailleurs et des milieux environnementaux. Dans la poursuite de cet objectif, elle est chargée de :
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2007 OPÉRATEURS Programme n° 228 Veille et sécurité sanitaires 49 -->
 
 - - procéder à l’expertise des risques sanitaires environnementaux et professionnels ;
 
@@ -1198,7 +1157,6 @@ L’Agence française de sécurité sanitaire de l’environnement et du travail
 Créé en application de l’article 18 de la loi du 1er juillet 1998 relative au renforcement de la veille sanitaire et du contrôle de la sécurité sanitaire des produits de santé, l’EFS, établissement public sous tutelle du ministère chargé de la santé, s’est substitué à l’Agence française du sang en janvier 2000. La loi du 1er juillet 1998 a séparé les missions de police sanitaire et d’évaluation des produits transférées à l’AFSSAPS des missions de production confiées à l’EFS, devenu opérateur unique de la transfusion sanguine en France. L’EFS est chargé de veiller à la satisfaction des besoins en matière de produits sanguins labiles (PSL) et à l’adaptation de l’activité transfusionnelle aux évolutions médicales, scientifiques et technologiques, dans le respect des principes éthiques. Il organise sur l’ensemble du territoire les activités de collecte du sang, de préparation et de qualification des PSL, ainsi que leur distribution aux établissements de santé, et leur délivrance aux patients dans le cas général. L’EFS est composé d’un siège social et de 18 établissements régionaux ou interrégionaux, les établissements de transfusion sanguine (ETS) au nombre de 14 en métropole et de 4 dans les DOM, établissements sans personnalité morale. Ils assurent les activités de transfusion sanguine et des activités annexes (laboratoires d’analyses de biologie médicale, banques de tissus, unités de préparation de produits de thérapie cellulaire, centres de soins, recherche).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Veille et sécurité sanitaires Programme n° 228 OPÉRATEURS PLF 2007 -->
 
 L’EFS est également le quasi unique fournisseur de plasma pour fractionnement pour le Laboratoire français du fractionnement et des biotechnologies (LFB). Le résultat d’exploitation pour 2005 a été excédentaire pour la 3ème année consécutive. Une réorganisation des fonctions financières et comptables au niveau du siège et des établissements devrait être terminée fin 2006, dans l’optique de la certification des comptes en 2006. L’EFS supporte la charge des contentieux transfusionnels, au titre de la loi du 1er juillet 1998, de la LFR 2000 et de l’ordonnance du 1er septembre 2005. Dans ce contexte, une subvention d’un montant de 4,509 M€ au titre de la LFI 2006 a été allouée, contribuant à la charge financière de l’EFS, le financement des contentieux étant progressivement opéré depuis 2006 au travers du prix des produits sanguins labiles. Un contrat d’objectifs et de moyens est en cours de finalisation entre la tutelle et l’établissement. Il porte sur la période 2006-2009. Il est assorti d’indicateurs de suivi portant à la fois sur des objectifs d’activité et des objectifs de performance. Une attention particulière est portée à l’efficience de la gestion.
 
@@ -1235,7 +1193,6 @@ L’EFS est également le quasi unique fournisseur de plasma pour fractionnement
 Les dépenses de l’opérateur sont retracées dans la section d’exploitation de l’EPRD qui fait apparaître un résultat d’exploitation prévisionnel excédentaire de 260 000 euros. Par ailleurs, le tableau de financement mentionne des investissements corporels et incorporels pour un montant de 40,6 millions d’euros.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2007 OPÉRATEURS Programme n° 228 Veille et sécurité sanitaires 51 -->
 
 <!-- tableau id=p051-t143 pages=51 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPERATEUR
@@ -1262,7 +1219,6 @@ L’Institut National de la Transfusion Sanguine (INTS) est issu de la Fondation
 - formation continue des personnels de l’activité transfusionnelle dans le cadre des règles de bonnes pratiques. L’INTS est financé en fonctionnement à hauteur des 2/3 par une dotation de la CNAMTS et d’un 1/3 par des ressources propres ; ces dernières sont constituées de recettes issues essentiellement de son activité de laboratoire, d’enseignement et de formation. Il ne reçoit pas de subvention de l’État. L'INTS dispose en 2006 d’un budget primitif de fonctionnement de 12,254 M€ dont 7,805 M€ reçus de l'Assurance-maladie. Le niveau des investissements se monte à 0,816 M€. Ses effectifs étaient en 2005 de 154 ETP (dont 35 personnels des universités, de l’INSERM et du CNRS).
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Veille et sécurité sanitaires Programme n° 228 ANALYSE DES COÛTS PLF 2007 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1313,7 +1269,6 @@ Information et formation
 Information et formation
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2007 ANALYSE DES COÛTS Programme n° 228 Veille et sécurité sanitaires 53 -->
 
 <!-- tableau id=p053-t168 pages=53 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -1338,7 +1293,6 @@ Information et formation
 Modalités de ventilation des dépenses du programme 1/ Le présent programme bénéficie de la ventilation des dépenses suivantes du programme “ Conduite et soutien des politiques sanitaires et sociales ” : La sous-action “ veille et sécurité sanitaires ” de l’action 4 “ gestion des politiques sanitaires ” selon une affectation directe. Les actions 2 “ statistiques, études et recherche ”, et 6 “ soutien de l’administration sanitaire et sociale ” au prorata des ETP travaillés par programme des différentes politiques sanitaires et sociales (sauf affectation directe de telle étude ou recherche) 2/ A l’intérieur du présent programme, les dépenses sont réparties entre les actions selon les mêmes critères : par affectation directe pour les personnels chargés de la gestion des politiques publiques, au prorata de ces effectifs pour les personnels chargés de la conduite et du soutien des ces politiques publiques (sauf affectation directe de telle étude ou recherche).
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2007 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 55 -->
 
 ## PROGRAMME 206
 
@@ -1357,7 +1311,6 @@ Modalités de ventilation des dépenses du programme 1/ Le présent programme b�
 <!-- /sommaire -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1382,7 +1335,6 @@ Les consommateurs, et plus largement les citoyens, exigent des productions agric
 - Des alertes alimentaires à l’échelle européenne dans le cadre du réseau d’alerte rapide communautaire (RASFF) dont la direction générale de l’alimentation est point de contact pour la France, voire à l’échelle mondiale du fait de l’internationalisation croissante des échanges agroalimentaires. Ainsi, dès 2002, la direction générale de l’alimentation a engagé, avec ses services déconcentrés, une réflexion stratégique pour guider l’action des services dans la réalisation des priorités d’action qui sont : gérer les crises, maîtriser les risques, améliorer l’efficacité des services de l’État ; cette réflexion s’est concrétisée par la Directive nationale d’orientation (DNO) en matière de sécurité sanitaire et phytosanitaire. La directive a réaffirmé la pertinence de l’approche par filière - “ du champ à l’assiette ” - dans le cadre des attributions du ministère chargé de l’agriculture, à savoir une mission qui s’exerce depuis le stade de la production jusqu’à celui de la remise au consommateur, en passant par toutes les étapes de l’élaboration des produits alimentaires. Cette directive reflète la volonté d’assurer une maîtrise globale des risques sanitaires et phytosanitaires sous les différents angles de la veille sanitaire, des contrôles, de la promotion de modes de production répondant aux attentes sociales, de l’information et de la modernisation des services. Cette même volonté inspire la finalité du programme “ sécurité et qualité sanitaires de l’alimentation ”, à savoir contribuer à l’amélioration de la qualité sanitaire des productions agricoles et de la santé des consommateurs.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2007 PROJET ANNUEL DE PERFORMANCES Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 57 -->
 
 La mise en œuvre de ce programme a été resserrée autours de 5 objectifs (alors que le projet annuel de performances 2006 en comportait 7) qui mobilisent toujours les trois principaux leviers d’action suivants :
 
@@ -1421,7 +1373,6 @@ La mise en œuvre de ce programme a été resserrée autours de 5 objectifs (alo
 - INDICATEUR 5.1 : Taux de services déconcentrés de la DGAL ayant été soumis à une évaluation favorable (EN17020)
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -1458,7 +1409,6 @@ La mise en œuvre de ce programme a été resserrée autours de 5 objectifs (alo
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2007 Sécurité et qualité sanitaires de l’alimentation CRÉDITS DU PROGRAMME Programme n° 206 59 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1493,7 +1443,6 @@ La mise en œuvre de ce programme a été resserrée autours de 5 objectifs (alo
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 <!-- tableau id=p060-t237 pages=60 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1519,7 +1468,6 @@ La mise en œuvre de ce programme a été resserrée autours de 5 objectifs (alo
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2007 Sécurité et qualité sanitaires de l’alimentation CRÉDITS DU PROGRAMME Programme n° 206 61 -->
 
 ## ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -1535,7 +1483,6 @@ La mise en œuvre de ce programme a été resserrée autours de 5 objectifs (alo
 [^1]: 1 Les dépenses fiscales sont décrites dans le tome II de l’annexe au projet de loi de finances intitulée « Évaluation des voies et moyens ». Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier et précisées dans le projet annuel de performances. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure, la lettre « å » signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de cette annexe, mais figure en revanche dans le tome II de l’annexe « Évaluation des voies et moyens ». Le cas échéant, les dépenses fiscales sur impôts locaux relatives au programme sont présentées dans un autre tableau. La catégorie de « dépenses fiscales sur impôts locaux », introduite pour la première fois dans les Bleus du PLF 2007, élargit la notion de « dépense fiscale » à certaines mesures présentant un impact direct sur les ressources et les charges de l'État (mesures applicables aux impôts directs locaux compensées par l’État, et dégrèvements d’impôts directs locaux).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -1571,7 +1518,6 @@ Action n°06 (51,61%)
 Action n°07 (0,00%)
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 63 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -1592,7 +1538,6 @@ ACTION n° 06 : Mise en oeuvre de la politique de sécurité et de qualité sani
 ACTION n° 07 : Mise en oeuvre des politiques pour le compte du ministère de l’environnement et du développement durable
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -1607,7 +1552,6 @@ Cette action a pour objectif principal de s’assurer que les conditions de prod
 - Contrôle des conditions de production des végétaux Dans le domaine des intrants, le contrôle des conditions de production des végétaux a pour principal objectif de vérifier les bonnes pratiques de distribution et d’utilisation des produits phytosanitaires ; les contrôles sont réalisés tant au niveau des utilisateurs que des distributeurs de ces produits. Les DRAF-SRPV sont également impliquées dans la réalisation d’essais officiels sur ces produits préalablement à leur mise sur le marché et dans les contrôles de post homologation demandés par le comité d’homologation des produits antiparasitaires pour l’acquisition de références complémentaires en matière d’effets non intentionnels (vis à vis de la qualité de l’eau, de phénomènes de résistance…).
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 65 -->
 
 Dans le domaine de la santé des végétaux, les contrôles portent sur les lieux de production de végétaux (pépinières) et au niveau des points d’entrée communautaire participant ainsi à l’action préventive. Des opérations d’éradication sont organisées suite à la détection d’organismes de quarantaine sur le territoire national (chrysomèle du maïs, sharka des arbres fruitiers à noyau, capricornes asiatiques…). Dans les domaine de la protection de la santé humaine et de l’environnement sur les denrées végétales et sur les essais OGM, ils s’appuient notamment sur des plans d’analyses de résidus de pesticides dans les végétaux.
 
@@ -1618,7 +1562,6 @@ Dans le domaine de la santé des végétaux, les contrôles portent sur les lieu
 Cette action vise à assurer la maîtrise des maladies animales dangereuses pour l’homme et pour l’économie de l’élevage, à surveiller la bonne utilisation des substances administrées à l’animal et à veiller à ce que les conditions de vie et d’utilisation respectent le “ bien-être ” des animaux de rente et de compagnie. Pour protéger la santé animale, une surveillance constante des grandes maladies animales est assurée. Toute suspicion ou déclaration par un vétérinaire ou un éleveur de ces maladies déclenche un dispositif opérationnel de lutte préétabli (plans d’urgence). En outre, un contrôle de l’état sanitaire des animaux importés est assuré ainsi que la certification sanitaire des animaux exportés. Pour surveiller l’utilisation des substances administrées à l’animal, des prélèvements sont réalisés dans le cadre de plans de surveillance ainsi que des contrôles dans les lieux de fabrication et de distribution de ces substances. Pour contrôler le “ bien-être ” des animaux, des visites inopinées sont réalisées dans les lieux de détention ou lors des transports d’animaux ainsi que dans le cadre de l’instruction des plaintes déposées par des particuliers et des associations. En outre des procédures d’agrément préalable de certaines installations ou de certaines personnes pour l’exercice d’activités particulières contribuent à cet objectif. Cette action est menée par les directions départementales des services vétérinaires (DDSV), qui travaillent en étroite relation avec les groupements de défense sanitaire (GDS), groupements d’éleveurs dont la vocation est de participer à la mise en œuvre des actions à caractère sanitaire dans les élevages (notamment concernant les maladies pour lesquelles les mesures de lutte sont réglementées et dirigées par l’Etat). Les DDSV travaillent aussi avec les groupements techniques vétérinaires qui animent le réseau des vétérinaires sanitaires, en particulier ruraux, en partenariat étroit avec les GDS. Enfin, un réseau de plus de 100 laboratoires spécialisés dépendant pour la plupart des conseils généraux, permet de réaliser dans des conditions réglementaires appropriées les analyses nécessaires à la mise en œuvre de cette action. La présente action est encadrée par un corpus législatif et réglementaire particulièrement harmonisé à l’échelle communautaire qui s’appuie sur des règles internationales (Office international des épizooties et Conseil de l’Europe). Les principaux textes sont repris dans le code rural (Livre II, titre I concernant “ la garde et la circulation des animaux et produits animaux ” notamment le chapitre IV relatif à “ la protection des animaux ” et le titre II concernant “ la lutte contre les maladies des animaux ”) ainsi que le code de la santé publique (5ème partie, titre IV du Livre I concernant le médicament vétérinaire). Les principaux axes d’intervention sont les suivants : -La lutte contre les Encéphalopathies Spongiformes Subaiguës Transmissibles (ESST) notamment l’Encéphalopathie Spongiforme Bovine (ESB), maladie dont la transmission à l’homme est possible par voie alimentaire, et la tremblante des petits ruminants. L’ESB est responsable chez l’homme du nouveau variant de la maladie de Creutzfeldt-Jakob incurable et d’issue fatale. Elle a fait "les gros titres" de l’actualité entre 1996 et 2000. La mise en évidence récente en France de l’agent de l’ESB sur une chèvre révèle le risque de passage de l’ESB chez les ovins et les caprins ce qui justifie une intensification de la surveillance des ESST chez les petits ruminants dans un cadre coordonné avec nos partenaires européens.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 -La lutte contre les maladies animales autres que les ESST dont l’impact sur la santé humaine ou l’économie de l’élevage est important. Les mesures de lutte visent la surveillance et l’élimination des grandes maladies contagieuses. Elles permettent d’attribuer et surtout de préserver la qualification sanitaire “ indemne ” des élevages français (tuberculose, brucellose bovine, ovine et caprine, maladie d’Aujeszky du porc) qui présente un intérêt à la fois sanitaire et économique notamment pour faciliter les flux d’échanges vers d’autres Etats membres (plus de 1,5 millions de jeunes bovins exportés par an). Par ailleurs, des programmes de surveillance d’autres maladies très contagieuses doivent être développés ou renforcés (influenza aviaire)  pour prévenir leur apparition et leur propagation sur le territoire. -L’élaboration des plans d’urgence contre les épizooties majeures s’articulant avec les plans d’urgence (type plan ORSEC) suivis par les services interministériels de défense et protection civiles des préfectures pour mobiliser tous les moyens interministériels nécessaires pour empêcher la diffusion sur le territoire de maladies très contagieuses. En effet, quatre maladies constituent d’ores et déjà des menaces particulièrement sérieuses pour la santé humaine (la rage), la santé animale et l’économie de l’élevage français (la peste porcine classique encore endémique dans les PECO, la fièvre catarrhale présente dans plusieurs pays du nord du bassin méditerranéen et l’influenza aviaire qui sévit  gravement dans les pays asiatiques depuis 2003 et atteint depuis 2005 l’Europe). La survenue de ces maladies en élevage paralyserait les échanges d’animaux et de produits animaux. -Le contrôle de l’identification des animaux et l’enregistrement de leur mouvement dont la réalisation parfaite conditionne l’effectivité de tous les dispositifs précédents d’une part et la traçabilité sanitaire des contaminations éventuelles d’animaux ou de produits animaux d’autre part. Une identification animale fiable est également indispensable pour développer des marchés en préservant la confiance des opérateurs commerciaux. -La protection des animaux de rente et de compagnie dont la sensibilité médiatique est reconnue et pour laquelle le citoyen est de plus en plus exigeant à l’égard de l’implication des pouvoirs publics dans ce domaine compte tenu de l’évolution constatée des rapports entre l’homme et l’animal. Aussi, les conditions d’élevage, d’abattage et de transport font l’objet de règles relatives au bien-être des animaux au travers de textes harmonisés à l’échelle européenne. -Le contrôle de l’alimentation animale et du médicament vétérinaire nécessite la mise en place de plans de contrôle pour la recherche et le dosage de résidus de substances interdites ou de médicaments vétérinaires afin de s’assurer de l’utilisation raisonnée des substances administrées aux animaux et de la maîtrise des risques toxicologiques pour le consommateur. ACTION n° 03 Prévention et gestion des risques sanitaires liés aux denrées alimentaires
 
@@ -1629,7 +1572,6 @@ Cette action vise à assurer une protection sanitaire optimale des consommateurs
 - diminuer les facteurs de risques des maladies animales transmissibles à l’homme par les aliments (zoonoses alimentaires), notamment les salmonelloses, -gérer les situations de non-conformité, voire de crise, grâce à un réseau d’alertes sanitaires efficace connecté au réseau d’alerte communautaire et capable de suivre les opérations de retrait et/ou de rappel mis en œuvre par les professionnels. Cette action est menée par les directions départementales des services vétérinaires (DDSV) qui exercent leurs missions en coordination avec les directions départementales des affaires sanitaires et sociales (DDASS) et les directions départementales de la concurrence, de la consommation et de la répression des fraudes (DDCCRF).
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 67 -->
 
 Les DDSV travaillent aussi avec plus d’une centaine de laboratoires spécialisés relevant pour la plupart des conseils généraux, permettant de réaliser dans de bonnes conditions les analyses nécessaires à la mise en œuvre de cette action. Celle-ci est encadrée par un corpus législatif et réglementaire découlant directement de la législation communautaire (les législations alimentaire et vétérinaire sont en effet une compétence exclusive de la communauté européenne) et s’inscrivant par ailleurs dans un contexte international précis (accord Sanitaire et Phyto-Sanitaire de l’Organisation Mondiale du Commerce et normes du Codex Alimentarius). Les principaux textes sont repris dans le code rural (titre III du livre II concernant "le contrôle sanitaire des animaux et des aliments") ainsi que le code de la consommation (article L. 214-1 et le Livre II Titre I chapitres 2 à 6 concernant la recherche de certaines infractions). Les principaux axes d’intervention sont les suivants : -L’inspection dans les abattoirs et les criées mobilise une part importante des moyens des DDSV (35 % des effectifs) affectés au contrôle de ces établissements en raison de leur place stratégique dans la chaîne alimentaire, avec notamment les 340 abattoirs d’animaux de boucherie qui traitent chaque année plus de 38 millions de têtes (bovins, ovins, caprins, porcins et équins pour 3,8 millions de tonnes équivalent carcasse). Il s’agit d’un point de passage obligé permettant la détection de zoonoses ou de lésions rendant la viande impropre à la consommation humaine, et garantissant la qualité sanitaire au premier stade de la transformation. Pour toutes ces raisons, et conformément à la réglementation sanitaire communautaire, l’inspection vétérinaire y est permanente et obligatoire ; elle mobilise des ressources importantes. -L’inspection dans les autres établissements de la « chaîne alimentaire » permet une approche globale qui suit la chaîne d’élaboration et de commercialisation des produits et tient compte des interférences entre les différents stades qui multiplient les risques. La diversité et le nombre de ces établissements (environ 27 000 bénéficient d’un agrément sanitaire pour la mise sur le marché communautaire) ont conduit la DGAL à expérimenter un système de programmation des inspections reposant sur une méthode d’analyse des risques permettant d’utiliser au mieux les moyens disponibles, une attention particulière étant accordée aux établissements pour lesquels l’Etat délivre un agrément sanitaire. -Les contrôles à l’importation en provenance des pays tiers sont imposés par des directives européennes très précises. Les animaux vivants, les produits animaux et d’origine animale en provenance des pays tiers doivent être introduits dans l’Union Européenne par des postes d’inspection frontaliers agréés où ils sont soumis à un contrôle vétérinaire. Ces contrôles (près de 60 000/an) conduisent à une décision d'autorisation d'introduction, de refoulement vers le pays de provenance, ou de destruction du lot lorsque celui-ci présente un risque pour la santé publique ou la santé animale. -La lutte contre les salmonelles revêt une importance particulière car celles-ci sont à l’origine de 60 % des foyers confirmés de toxi-infections alimentaires collectives (TIAC). Selon l’institut de veille sanitaire, le nombre annuel de malades confirmés atteints de Salmonellose serait de l’ordre de 35 000, ce chiffre étant vraisemblablement sous estimé par rapport au nombre réel de cas. L’origine de ces cas serait à 95 % alimentaire, les œufs ou les produits qui en contiennent étant souvent incriminés. Les 5 500 troupeaux de poules pondeuses et poulettes futures pondeuses (plus de 90 millions de têtes) font, pour cette raison, l’objet d’un programme de surveillance spécifique qui s’appuie sur la détection et l’élimination des troupeaux contaminés avec la participation financière de l’Etat. -La surveillance de la contamination des denrées et la gestion des alertes est un poste en forte expansion depuis quelques années pour répondre à la demande croissante des consommateurs mais aussi à celle des professionnels et des autorités européennes. Déclinée dans des plans spécifiques (dioxines, radionucléides…), cette surveillance est par ailleurs exigée pour garantir l’acceptation des produits agro-alimentaires français à l’exportation. Nonobstant les efforts de prévention qui sont réalisés, des « alertes sanitaires » peuvent être enregistrées. Certaines pathologies particulières, tels que les Escherichia coli producteurs de shigatoxines à l’origine de syndromes hémolytiques urémiques chez les jeunes enfants font par ailleurs l’objet de plans d’investigations spécifiques. Les cas de "non-conformités" des produits alimentaires mis sur le marché et les cas de pathologies humaines d’origine alimentaire identifiées doivent être traités avec toute la diligence et la réactivité nécessaires par l’administration et par les professionnels, chacun pour les responsabilités précises qui leur incombent. ACTION n° 04 Acquisition et mobilisation des moyens scientifiques et techniques pour maîtriser les risques sanitaires
 
@@ -1638,7 +1580,6 @@ Les DDSV travaillent aussi avec plus d’une centaine de laboratoires spécialis
 La finalité de cette action vise à permettre à l’Etat de disposer de la capacité d’expertise scientifique nécessaire à la maîtrise des risques sanitaires.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 Elle se traduit, d’une part, par la sollicitation d’instances compétentes et indépendantes d’évaluation des risques (dont principalement l’Agence française de sécurité sanitaire des aliments, Afssa), d’autre part, par la mobilisation d’experts et de structures spécialisées fournissant un appui scientifique et technique à l’Etat (Afssa et autres organismes scientifiques). Ces activités d’évaluation du risque et d’appui scientifique et technique sont essentielles afin qu’une réponse adaptée soit apportée au Gouvernement, pour la mise en œuvre des mesures de gestion des risques. L’évaluation des risques sanitaires consiste essentiellement  en : -l’évaluation des risques nutritionnels et sanitaires des aliments, l’évaluation et le contrôle des médicaments vétérinaires, missions assurées par l’Agence française de sécurité sanitaire des aliments, créée par la loi n°98-535 du 1er juillet 1998 relative au renforcement de la veille sanitaire et du contrôle de la sécurité sanitaire des produits destinés à l’homme ; -l’évaluation des risques pour l’environnement et la santé publique liés aux organismes génétiquement modifiés conduite par la Commission du génie biomoléculaire, instituée par la loi n°92-654 du 13 juillet 1992 relative au contrôle de l'utilisation et de la dissémination des organismes génétiquement modifiés, codifiée dans le Code de l’environnement (Livre V, Titre III). -l’évaluation des produits phytopharmaceutiques, nouveau champ de compétence de l’Afssa dans le domaine de l’évaluation prévu par la loi d’orientation agricole. Concernant le dernier point, l’Afssa est en effet chargée depuis le 1er juillet 2006 de l’évaluation sur les demandes d’autorisation de mise sur le marché des produits phytopharmaceutiques, matières fertilisantes et supports de culture. Il est prévu de financer cette activité au moyen d’une taxe fiscale affectée. L’appui scientifique et technique à la gestion des risques inclut : -le fonctionnement d’instances de consultation (Conseil national de l’alimentation), de normalisation (Association française de normalisation et Comité du Codex alimentarius sur les principes généraux), de gestion de la certification des produits alimentaires sous signes de qualité, ainsi que de la  qualification des exploitations pour l’agriculture raisonnée, -la mobilisation de compétences scientifiques et techniques, grâce à des contrats conclus avec des organismes tiers, -le développement et l’entretien d’outils et de connaissances dans les domaines de la sécurité alimentaire, des zoonoses ou des maladies animales ou végétales à fort impact économique et du bien-être des animaux, activités notamment exercées par les laboratoires placés au sein de l’Afssa par la loi du 1er juillet 1998 précitée, ainsi que la mise à jour et l’évolution de la base réglementaire "Galatée". Les besoins de l’Afssa en personnel, fonctionnement et investissement sont principalement financés par le MAP (41,75 millions d’€ de subventions en 2006). ACTION n° 05 Elimination des farines et des coproduits animaux
 
@@ -1653,7 +1594,6 @@ Cette action, qui constitue la fonction "support" du programme, regroupe des cr�
 - les directions départementales des services vétérinaires (DDSV) : tous moyens en personnels titulaires (4 045 ETPT en 2006) et agents contractuels (1 114 ETPT en 2006) ainsi que les moyens de fonctionnement les concernant.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 69 -->
 
 Il est à noter que les moyens humains des services régionaux de la protection des végétaux (action 1) ainsi que leurs moyens de fonctionnement courant figurent dans le programme " Conduite et pilotage des politiques de l’agriculture " au sein de la mission " Agriculture, pêche, forêt et affaires rurales ".
 
@@ -1664,7 +1604,6 @@ Il est à noter que les moyens humains des services régionaux de la protection 
 Cette action est mentionnée dans ce programme en référence à la mission “ Ecologie et développement durable ” pilotée par le ministère de l’écologie et du développement durable (MEDD). Les directions départementales des services vétérinaires sont chargées par le MEDD de réaliser des inspections des installations classées pour la protection de l’environnement (ICPE) dans les domaines de l’élevage et de l’agro-alimentaire ainsi que des missions dans le cadre de la protection de la faune sauvage. Des moyens humains et financiers du MAP sont ainsi consacrés à ces missions. Le montant de ces moyens figure dans la partie analyse des coûts du présent document. Les finalités, objectifs et indicateurs relatifs à cette action sont précisés par les programmes concernés figurant dans la mission du MEDD susmentionnée.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1689,7 +1628,6 @@ Précisions méthodologiques : Le contrôle de l’utilisation des produits est 
 Les actions conduites par les services sont destinées à assurer la lutte contre les principales maladies animales présentes sur le territoire national et faisant l’objet d’une réglementation sanitaire. L’Encéphalopathie Spongiforme Bovine (ESB) a actuellement un impact fort sur la santé publique, la santé animale et l’économie de l’élevage. Il convient donc d’améliorer la performance des services afin de terminer son  assainissement. Concernant les autres maladies (tuberculose et brucellose notamment) dont la situation épidémiologique est désormais satisfaisante grâce à l’action des services, il convient d’éviter leur résurgence à partir des foyers résiduels notamment par la maîtrise des mouvements d’animaux. Ce dernier point est pris en compte dans l’objectif 3 du présent document. L’indicateur n° 1 ci-dessous mesure donc pour l’instant les résultats obtenus dans la lutte contre  l’ESB et donc la performance des services de contrôle dans ce domaine. Les leviers d’action sont : la surveillance des cas cliniques par un réseau de vétérinaires régulièrement formés à cet effet, la réalisation de tests de dépistage systématiques en équarrissage (bovins>24 mois) et en abattoir (bovins>30 mois), le retrait des farines animales de l’alimentation des ruminants et leur destruction ainsi que le contrôle des établissements de fabrication d’aliments pour animaux. Le coût total s’élève (en AE pour 2007) à 61,5 millions d’euros (dont 29,2 financés par des fonds de concours communautaires) ; le détail de ces sommes figure dans la partie JPE du présent document. Lors de l’interdiction, dans un but de prévention de l’ESB, de l’utilisation des farines animales dans l’alimentation animale, à la fin de l’année 2000, les farines produites ont été prises en charge et stockées par l’État en l’absence de capacité d’élimination permettant de faire face au flux de production. Les capacités d’élimination ne permettent de faire face au flux que depuis le début de l’année 2004. Ce n’est donc qu’à partir de cette année qu’a pu être amorcée la résorption du stock. L’enjeu économique est donc aujourd’hui d’éliminer ce stock dans des conditions de coût et de délai optimales ; tel est l’objet de l’indicateur n°2. Enfin, les efforts déployés pour assurer l’éradication ou la surveillance des maladies présentes sur le territoire national doivent se conjuguer avec une opérationnalité parfaite des dispositifs destinés à faire disparaître, dès leur apparition éventuelle sur le territoire, d’autres maladies (fièvre aphteuse, influenza aviaire ou peste porcine) aux conséquences catastrophiques sur le plan de la santé publique pour certaines maladies, sur celui de l’économie de l’élevage (restriction des mouvements d’animaux et donc de leur commercialisation y compris à l’exportation) et des finances publiques (coûts des abattages massifs et indemnisations des éleveurs). La performance des DDSV qui s’exerce dans le cadre d’une coordination interministérielle dans ce domaine, mesurée par l’indicateur n°3 , est donc particulièrement stratégique.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 71 -->
 
 <!-- tableau id=p071-t459 pages=71 -->
 - **Titre** : INDICATEUR 2.1 : Taux d’incidence de l’encéphalopathie spongiforme bovine (ESB)
@@ -1712,7 +1650,6 @@ Précisions méthodologiques : L’incidence qui représente le nombre de nouvea
 Précisions méthodologiques : L’indicateur se définit comme le rapport entre la somme des dépenses engagées sur la période pour l’élimination des stocks et la quantité éliminée sur cette période. Il est calculé annuellement, sur la base des coûts réels. Cet indicateur ne peut être calculé pour les années antérieures à 2005, en l’absence d’élimination des stocks auparavant. Sources des données : comptage par suivi sur tableaux Excel de la Direction Générale des Politiques Economiques, Européennes et Internationales.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 <!-- tableau id=p072-t155 pages=72 -->
 - **Titre** : INDICATEUR 2.3 : Taux des régions disposant de plans d’urgence contre les épizooties majeures évalués avec les usagers
@@ -1753,7 +1690,6 @@ Le respect des normes de santé publique vétérinaire est :
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 73 -->
 
 Précisions méthodologiques :
 
@@ -1786,7 +1722,6 @@ Précisions méthodologiques : La première phase d’augmentation de l'indicate
 - Sources des données : Système automatisé à partir de 2007 (logiciel SIGAL = Système d’Information Généralisé de l’Alimentation, en cours d’élaboration). Avant 2007 : comptage par agrégation de tableaux Excel transmis par les DDSV.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 - Mode de calcul de l’indicateur : (nombre de troupeaux de poules pondeuses d’œufs de consommation dans lesquels un portage de Salmonella entéritidis a été identifié / Nombre total de troupeaux de poules pondeuses d’œufs de consommation) x 100. OBJECTIF n° 5 : S’assurer de la fiabilité des systèmes d’inspection dans le cadre d’une organisation efficiente (du point de vue du citoyen)
 
@@ -1807,7 +1742,6 @@ Précisions méthodologiques : L’indicateur mesure le taux d’évaluation qui
 - Mode de calcul de l’indicateur : (nombre de services déconcentrés : DDSV et SRPV des DRAF ayant été évalués favorablement / nombre total de services déconcentrés concernés : 122) x 100.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 75 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -1844,7 +1778,6 @@ Précisions méthodologiques : L’indicateur mesure le taux d’évaluation qui
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ## ÉLÉMENTS SUR LES EFFETS DE STRUCTURE
 
@@ -1895,7 +1828,6 @@ Le GVT positif est estimé à 1,77% ce qui représente une progression de la mas
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 77 -->
 
 ## ÉLÉMENTS SALARIAUX
 
@@ -1927,7 +1859,6 @@ Le coût de ces mesures est estimé à 0,11M€.
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 LA REPARTITION DES EFFECTIFS
 
@@ -1950,7 +1881,6 @@ Séjours en centre de vacances avec hébergement : allocation variable selon les
 Allocation aux parents d'enfants handicapés de moins de 20 ans : son montant est de 139,21€ par mois et par enfant ; Allocation les enfants infirmes poursuivant des études ou un apprentissage entre vingt et vingt sept ans : son montant est de 110,14€ par mois et par enfant ; Séjours en centre de vacances spécialisés : l’allocation est de 18,22€ par jour et par enfant.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 79 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -1990,7 +1920,6 @@ Les plans de surveillance sont opérés par le personnel des services régionaux
 Les activités de prospection se développent  afin de repérer et gérer de manière plus efficace les organismes nuisibles présents sur le territoire. Dans ce cadre, la participation des professionnels est encouragée et le ministère de l’agriculture finance les mesures de prospection au même niveau que les professionnels.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p080-t117 pages=80 -->
 | Activités de diagnostic et de mise au point de méthodes | AE | CP |
@@ -2026,7 +1955,6 @@ Dans le domaine des intrants, il s’agit de s’assurer que les pratiques de di
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 81 -->
 
 <!-- tableau id=p081-t113 pages=81 -->
 | Gestion des foyers | AE | CP |
@@ -2079,7 +2007,6 @@ Les bonnes pratiques agricoles font l’objet, au moyen des « avertissements ag
 Le différentiel de crédits de paiement pour les unités du laboratoire national s’explique par le paiement d’opérations engagées avant 2007.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p082-t141 pages=82 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -2127,7 +2054,6 @@ Le différentiel entre crédits de paiements et autorisations d’engagement rep
 Les mesures de lutte contre les encéphalopathies spongiformes transmissibles concernent deux maladies : l’ESB (maladie transmissible à l’homme) et la tremblante ovine et caprine qui font l’objet de programmes de lutte harmonisés par la réglementation européenne. Dans le cadre de la lutte contre la tremblante,  un programme communautaire de dépistage des EST sur les cervidés sera réalisé pour une durée initiale d’un an à partir de 2007. La lutte contre ces maladies comprend la surveillance des cas cliniques en élevage au travers d’un réseau de vétérinaires spécialisés, les tests de dépistage opérés dans les centres d’équarrissage sur les animaux morts ainsi que les tests en abattoir sur les bovins de plus de 30 mois et les ovins et caprins de plus de 18 mois.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 83 -->
 
 <!-- tableau id=p083-t131 pages=83 -->
 - **Titre** : Encéphalopathie Spongiforme bovine (ESB)
@@ -2186,7 +2112,6 @@ Les mesures visent la surveillance et l’élimination des grandes maladies cont
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ## Plans d’urgence contre les épizooties : AE = 12 834 941€ et CP = 10 834 941€
 
@@ -2220,7 +2145,6 @@ La maîtrise d’une épizootie se déclarant sur le territoire national nécess
 Le dispositif d’identification des bovins est harmonisé au plan européen depuis 1997. De nouveaux dispositifs d’identification sont en cours de mise en place pour les espèces porcine, ovine, caprine et avicole. Ces travaux sont menés dans le cadre d’une étroite coopération avec  les organisations professionnelles et les instituts techniques, soit pour la mise en œuvre de mesures de terrain, soit pour l’évaluation des mesures de gestion.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 85 -->
 
 <!-- tableau id=p085-t130 pages=85 -->
 |  | AE | CP |
@@ -2269,7 +2193,6 @@ Pour assurer la sécurité des aliments, l’Union Européenne a exigé des Etat
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 TRANSFERT AUX ENTREPRISES
 
@@ -2316,7 +2239,6 @@ TRANSFERT AUX COLLECTIVITÉS TERRITORIALES
 Une participation est accordée aux établissements départementaux de l’élevage (EDE) pour la saisie, le traitement d’informations, la confession des boucles et la délivrance de registres d’élevage. Le versement s’effectue à montant égal entre autorisations d’engagement et crédits de paiement.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 87 -->
 
 <!-- tableau id=p087-t118 pages=87 -->
 |  | AE | CP |
@@ -2364,7 +2286,6 @@ Ces établissements, en amont des chaînes alimentaires, bénéficient d’une i
 La visite sanitaire dans les élevages porcins est mise en place en 2007. En effet, en raison d'une nouvelle réglementation communautaire qui vise à renforcer le contrôle en matière trichine, la directive prévoit un test systématique chez les porcins. La position de la France est de mettre en place un dispositif alternatif avec la réalisation de tests uniquement sur les animaux à risque (porcins de plein air notamment).
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ## Inspection dans les autres établissements : AE=3 503 945 € et CP=3 503 945 €
 
@@ -2404,7 +2325,6 @@ D’après l’Institut national de veille sanitaire, les salmonelles sont à l�
 Outre l’inspection sanitaire, les denrées alimentaires font l’objet de plans annuels de contrôle et de surveillance de la présence éventuelle de contaminants biologiques, chimiques et physiques (phycotoxines marines, dioxines, radionucléides …). Ces plans correspondent, pour la plupart, à des obligations communautaires portant sur les denrées telles que les produits de la pêche ou les coquillages et sur les agents zoonotiques susceptibles d’être transmis par voie alimentaire. Cette surveillance est par ailleurs exigée pour garantir la qualité des produits français exportés vers les pays tiers ou échangés au sein de l’Union. Au surplus, les autorités françaises mettent en œuvre des programmes d’investigation spécifiques pour des pathogènes sensibles et/ou émergents. Malgré les efforts de prévention, des non conformités se traduisant par des alertes sanitaires nécessitent parfois la mise en œuvre d’analyses en complément de celles réalisées par les opérateurs. Il est possible de répartir les dépenses prévisibles selon que les alertes sont de faible ampleur - cas isolés ou groupés de toxi-infections alimentaires - ou de grande ampleur - alertes communautaires de contamination terrestre ou maritime par des dioxines ou par des phycotoxines par exemple.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 89 -->
 
 <!-- tableau id=p089-t156 pages=89 -->
 |  | AE | CP |
@@ -2447,7 +2367,6 @@ Les dépenses de l’espèce concernent exclusivement le dispositif d’indemnis
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2482,7 +2401,6 @@ Les 3 conventions pérennes ci-après ont été transférées à l’AFSSA et so
 activités de diagnostic, de recherche et de suivi épidémiologique des programmes de surveillance des EST étude de la résistance des bactéries aux antibiotiques maîtrise d’œuvre, et le fonctionnement des programmes d’épidémiosurveillance et de recherche en matière de lutte contre la rage, l’objectif étant la préservation du statut de pays indemne que possède la France
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 91 -->
 
 Production de connaissances scientifiques nécessaires à l’analyse des risques : AE=CP : 472 000 € Le MAP est amené par ailleurs à établir des conventions d’études et de recherche avec des organismes disposant des compétences scientifiques ou techniques requises (INRA, Institut Pasteur, …). En 2006, ces conventions seront réalisées dans les domaines suivants.
 
@@ -2502,7 +2420,6 @@ SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 Créée par la loi du 1er juillet 1998 afin de renforcer la veille et la sécurité sanitaires, l’Agence française de sécurité sanitaire des aliments (AFSSA) est un établissement public administratif. La dotation du MAP permet de financer les laboratoires de l’AFSSA ainsi que les deux tiers du fonctionnement des instances sous tutelle agriculture, consommation et santé - direction de l’évaluation des risques sanitaires et nutritionnels, secrétariat général - la moitié du fonctionnement de l’Agence nationale du médicament vétérinaire (ANMV) sous tutelle agriculture et santé et une partie des investissements des laboratoires consacrés à l’appui scientifique et technique et aux activités de recherche. A partir de juillet sur la base de l’article 70 de la loi n°2006-11 du 5 janvier 2006 d’orientation agricole, l’établissement a une nouvelle mission en matière d’évaluation des intrants pour le végétal (produits phytopharmaceutiques, adjuvants, matières fertilisantes et supports de culture), ceci afin de séparer l’évaluation de la gestion des risques et de renforcer la capacité d’expertise. Il est prévu de financer cette activité au moyen d’une taxe fiscale affectée. La dotation pour charge de service du MAP contribue à la rémunération des 994 ETP-T rémunérés par l’opérateur (y compris les 59,1 ETPT mis à disposition  par le MAP transférés en juillet 2006)
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ## Evaluation des risques sanitaires : AE=6 696 878 € et CP= 6 696 878 €
 
@@ -2547,7 +2464,6 @@ L’AFSSA fournit  l’expertise et l’appui scientifique et technique nécessa
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 93 -->
 
 ## Collecte et élimination des cadavres et sous produits animaux : AE : 0 € CP : 43 765 800 €
 
@@ -2575,7 +2491,6 @@ Stockage et élimination de farines animales accumulées jusqu’en 2003 : AE : 
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ## VENTILATION DES EFFECTIFS
 
@@ -2616,7 +2531,6 @@ Les crédits consacrés à la gestion immobilière des directions départemental
 La différence entre autorisations d’engagement et crédits de paiement correspond à la couverture pluriannuelle de certains baux. Les actions sanitaires et sociales menées en faveur des agents des DDSV concernent la mise en œuvre et le respect des mesures d’hygiène et de sécurité, l’insertion des personnes handicapées ainsi que l’action sociale classique. Ces dépenses sont de deux natures : les unes concernent la restauration sociale, les autres la surveillance médicale des agents. Les crédits prévus pour 2007 s’élèvent à 741 481 € en autorisations d’engagement et crédits de paiement.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 95 -->
 
 <!-- tableau id=p095-t113 pages=95 -->
 |  |  | AE | CP |
@@ -2652,7 +2566,6 @@ Ces dépenses concernent deux types d’équipements pour un montant se décompo
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p096-t172 pages=96 -->
 - **Titre** : ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
@@ -2663,7 +2576,6 @@ Ces dépenses concernent deux types d’équipements pour un montant se décompo
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2007 Sécurité et qualité sanitaires de l’alimentation OPÉRATEURS Programme n° 206 97 -->
 
 # OPÉRATEURS
 
@@ -2690,7 +2602,6 @@ Les crédits destinés à l’Agence française de sécurité sanitaire des alim
 La prévision d’emplois rémunérés par l’AFSSA pour 2007 est de 994,1 ETPT. Ce chiffrage correspond à la prévision des emplois rémunérés par l’AFSSA en 2006 (919,55 ETPT) à laquelle s’ajoutent les mises à disposition (MAD) du MAP,soit 29,55 ETPT supplémentaires à mi-année en 2006 et 45 ETPT intégrés à mi-année en 2006 pour les missions d’évaluation des intrants transférées au 1er juillet 2006 à l’AFSSA.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 OPÉRATEURS PLF 2007 -->
 
 ## PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -2707,7 +2618,6 @@ Créée par la loi du 1er juillet 1998 afin de renforcer la veille et la sécuri
 - en l’évaluation des risques que l’utilisation de ces produits peut présenter pour l’homme, l’animal et l’environnement, - l’évaluation de leur efficacité et l’absence d’effets inacceptables sur les végétaux et produits végétaux ainsi que celle de leurs autres bénéfices éventuels, - la réalisation d’une synthèse de ces évaluations assortie de recommandations portant notamment sur leurs conditions d’emploi. L’évaluation sera assumée par une structure spécialisée, dotée des moyens nécessaires grâce aux financements des professionnels de la protection des plantes.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2007 Sécurité et qualité sanitaires de l’alimentation OPÉRATEURS Programme n° 206 99 -->
 
 Il est prévu à partir du 1er juillet 2006 un flux de dépôt de l’ordre de 1 000 dossiers / an. Le stock des demandes d’autorisation aujourd’hui en souffrance relevant de la responsabilité de l’Etat se chiffre à environ 5 000 dossiers. Le financement de leur évaluation fera l’objet d’une contribution du MAP, dans le cadre d’une convention tri-partite impliquant les industriels. L’appui scientifique et technique L’agence s’appuie sur ses laboratoires qui exercent des activités de recherche et d’appui scientifique et technique principalement destinées au MAP. Ces activités d’expertise sont menées à l’appui de l’élaboration et de l’application de la réglementation sanitaire. Le réseau de laboratoires concentre des moyens importants qui ont permis la réalisation de 234 000 analyses et diagnostics et l’élaboration de 253 publications internationales à comités de lecture, ouvrages et chapitres d’ouvrage. La plupart de ces unités exercent un rôle de laboratoire national de référence, pour le compte du MAP, en ce qui concerne la sécurité sanitaire des aliments ou les maladies animales réglementées par le code rural : mise au point de méthodes officielles d’analyse, animation technique du réseau de laboratoires agréés, réalisation d’analyses officielles et, notamment, de confirmation de diagnostic, etc. Des activités d’évaluation et de gestion en matière de médicament vétérinaire Dans le cadre des missions de l’Agence nationale du médicament vétérinaire (ANMV), intégrée en son sein, l’AFSSA est chargée :
 
@@ -2731,15 +2641,12 @@ Il est prévu à partir du 1er juillet 2006 un flux de dépôt de l’ordre de 1
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 OPÉRATEURS PLF 2007 -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2007 Sécurité et qualité sanitaires de l’alimentation OPÉRATEURS Programme n° 206 99 -->
 
 [^2]: 2 Remarques : Ne sont pas pris en compte dans ce chiffrage : - 828 775 € de gel ont été appliqué à cette dotation ; - le versement complémentaire prévu en 2006 correspondant au report de crédits d’investissements 2005 sur 2006 ; - le versement de subventions complémentaires, correspondant au transfert des MAD à l’AFSSA et au transfert de l’évaluation des intrants pour le végétal en juillet 2006.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 OPÉRATEURS PLF 2007 -->
 
 (*) Budget Commun de Recherche et Développement
 
@@ -2762,7 +2669,6 @@ L’agence nationale du médicament vétérinaire (ANMV) créée par la loi du 1
 La taxe prélevée à l’occasion du dépôt des dossiers est actuellement l’une des plus faibles d’Europe. Les industriels sont donc prêts à augmenter leur contribution à un système qui permettra de traiter les demandes dans les normes européennes de délais, permettant ainsi l’autofinancement de la structure d’évaluation au sein de l’AFSSA. Actuellement la taxe est perçue par le budget de l’Etat et contribue au financement de l’évaluation, de la recherche (méthodologie, caractérisation des produits, méthodes alternatives…), des mesures de gestion du risque (notamment des contrôles effectués par les services régionaux de la protection des végétaux) ainsi que des essais sur les usages mineurs (intéressant des petites filières pas toujours rentables pour les firmes). Le fonds de concours auquel elle était rattachée a été budgétisé en 2006, mais les recettes sont toujours perçues par la régie existante au sein du MAP. 3,2 M€ seront versés à l’AFSSA au cours du deuxième semestre 2006 en complément de la subvention pour charge de service public permettant notamment de financer les 90 ETPT nécessaires à mi-année pour accomplir les nouvelles missions transférées en juillet 2006 à l’AFSSA.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2007 Sécurité et qualité sanitaires de l’alimentation OPÉRATEURS Programme n° 206 101 -->
 
 Le démarrage du dispositif sera assuré par un relèvement du montant de la taxe d’homologation actuellement en vigueur, qui devrait permettre une augmentation significative de la recette sur le deuxième semestre de l’année 2006 en fonction du nombre de nouveaux dossiers déposés par les industriels. Afin d’assurer la pérennisation du financement, la création d’une taxe fiscale affectée à l’AFSSA est proposée dans le présent PLF. Le montant correspondra à la charge de l’évaluation.
 
@@ -2794,7 +2700,6 @@ Sous réserve, d'ici la fin de l'année 2006, du dénombrement exact des dossier
 [^3]: 3 Exécution 2005 : Décompte en personnes physiques pour l’exercice 2005 4 Prévision 2006 et 2007 : décompte en équivalent temps plein travaillé . La forte variation des emplois en 2006 correspond, d’une part, au changement de présentation (passage personnes physiques à ETPT) , et d’autre part, à l’intégration d’une nouvelle mission « évaluation des intrants végétaux » à l’AFSSA au 1er juillet 2006 nécessitant le recrutement de 90 ETPT à mi-année (45 ETPT) pour le traitement du flux de dossiers. Ce nombre d’ETPT arrêté à fin juin 2006 ne tient pas compte des ETPT nécessaires au traitement partiel du stock de dossiers lié à cette nouvelle mission, d’ici la fin de l’année.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 ANALYSE DES COÛTS PLF 2007 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2909,7 +2814,6 @@ Mise en œuvre de la politique de sécurité et de qualité sanitaires de l’al
 ## POLLUTIONS
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2007 Sécurité et qualité sanitaires de l’alimentation ANALYSE DES COÛTS Programme n° 206 103 -->
 
 <!-- tableau id=p103-t168 pages=103 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -2944,7 +2848,6 @@ Mise en œuvre de la politique de sécurité et de qualité sanitaires de l’al
 Les actions de ce programme intègrent l’ensemble des dépenses de personnel, fonctionnement et intervention liées à l’élaboration et à la mise en œuvre de la politique de qualité et de sécurité sanitaires. Ce programme participe également à la mise en œuvre des politiques pour le compte du ministère de l’écologie et du développement durable, au programme « prévention des risques et lutte contre les pollutions » et au programme « gestion des milieux et biodiversité ». L’action « élimination des farines et des coproduits animaux » bénéficie des moyens de fonctionnement de l’office de l’élevage consacrés au service public de l’équarrissage, inscrits dans le programme « valorisation des produits, orientation et régulation des marchés ».
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 ANALYSE DES COÛTS PLF 2007 -->
 
 ## LES FONCTIONS DE SOUTIEN
 

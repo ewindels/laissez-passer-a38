@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -185,7 +184,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Solidarité, insertion et égalité des chances
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Solidarité, insertion et égalité des chances Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -214,7 +212,6 @@ Il finance le dispositif de protection juridique des majeurs (PJM), qui vise à 
 Dans le cadre de la protection et de l’accompagnement des enfants, des jeunes et des familles vulnérables , il est le support budgétaire du déploiement progressif de la Stratégie nationale pour la prévention et la protection de l’enfance 2020-2022 annoncée fin 2019, de la mise en œuvre de certaines des mesures issues du rapport de la commission Cyrulnik sur les 1000 premiers jours de l’enfant et du second plan de lutte contre les violences faites aux enfants.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Solidarité, insertion et égalité des chances Mission 9 -->
 
 Enfin, il finance l’aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d’origine, dispositif qui a été réformé afin d’en simplifier la mise en œuvre.
 
@@ -243,7 +240,6 @@ Le programme 124 a également été fortement impacté par la prolongation de la
 En administration centrale, le centre de crise sanitaire mis en place au début de l’année 2020 a poursuivi sa montée en charge avec le recrutement de profils de plus en plus spécialisés (coordination des actions en relation avec les ARS, marchés publics, anticipation pour l’acquisition de doses vaccinales, gestion des évacuations sanitaires et de l’acheminement des personnels médicaux, expertises diverses en matière sanitaire, éthique, juridique, etc.).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Solidarité, insertion et égalité des chances Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 Le nombre de recrutements dédiés au centre de crise a ainsi atteint, au cours de l’année 2021, plus d’une centaine d’emplois, avec un impact sur la masse salariale estimé à 95 ETPT et à 6 M€.
 
@@ -272,7 +268,6 @@ En matière d’aide alimentaire, si le montant des crédits ouverts en LFI 2021
 Enfin, la simplification de l’« Aide à la vie familiale et sociale » des anciens migrants dans leur pays d’origine (AVFS) s’est poursuivie. Depuis le 1er janvier 2021, l’aide est versée mensuellement, et non plus sous forme de capital annuel. Elle est attribuée de manière illimitée à ses bénéficiaires dès lors qu’ils continuent à remplir les conditions d’éligibilité. En conséquence, l’obligation de résider en foyer de travailleurs migrants ou en résidence sociale disparaît après l’attribution du droit. Enfin, il n’est plus exigé du bénéficiaire qu’il réside dans son pays d’origine plus de six mois sur une période de deux ans.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Solidarité, insertion et égalité des chances Mission 11 -->
 
 Sur le programme 157, l’accent a été mis en 2021 sur l’accès et le retour durable dans l’emploi notamment par le biais de la montée en charge du dispositif d’emploi accompagné. A ce titre, des travaux ont été menés visant à la transformation des dispositifs d’emploi accompagné en plateformes départementales ainsi que leur déploiement.
 
@@ -293,7 +288,6 @@ En matière d’autonomie économique des femmes, il s’est agi, en 2021, de mi
 Enfin, en ce qui concerne l’accès aux droits et la diffusion de la culture de l’égalité, le programme 137 a apporté un soutien budgétaire accru aux réseaux associatifs des « Espaces de vie affective, relationnelle et sexuelle » (EVARS, ex EICCF) ainsi qu’aux associations nationales ou de proximité intervenant en faveur de la promotion de la culture de l’égalité. Ce soutien a permis à ces acteurs de renforcer d’une part leur présence territoriale (quartiers prioritaires de la politique de la ville, zones rurales, périurbaines, territoires ultramarins), et d’autre part leur offre de services.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Solidarité, insertion et égalité des chances Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 ##### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -349,7 +343,6 @@ Le second sous-indicateur permet de mesurer la part des foyers bénéficiaires d
 Le troisième sous-indicateur permet d’appréhender la part des familles monoparentales, allocataires du RSA sans emploi, qui reprennent une activité et accèdent à la prime d’activité. La réalisation 2021 (5,9%) est certes supérieure à la prévision actualisée (5,8 %) mais encore loin de la cible du PAP 2023 (7,0 %).
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Solidarité, insertion et égalité des chances Mission 13 -->
 
 Le quatrième sous-indicateur permet de mesure le taux de maintien dans l’emploi. Ce taux est de 83,1% pour une prévision actualisée de 84%.
 
@@ -381,7 +374,6 @@ Les résultats de ces indicateurs montrent la poursuite de la politique de conve
 Le financement sous forme de dotation globale permet donc, grâce à la mise en place d’indicateurs tenant compte de la charge de travail des services, d’améliorer et d’optimiser l’allocation du financement public et de réduire les écarts entre les services les mieux dotés et les moins dotés. Les résultats de cette politique de convergence tarifaire doivent toutefois également s’apprécier au regard des évolutions respectives des budgets et de l’activité (nombre de points).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Solidarité, insertion et égalité des chances Mission Récapitulation des crédits et des emplois PLR 2021 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -431,7 +423,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2021 Récapitulation des crédits et des emplois Solidarité, insertion et égalité des chances Mission 15 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -505,12 +496,10 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Solidarité, insertion et égalité des chances Mission Récapitulation des crédits et des emplois PLR 2021 -->
 
 Cette présentation contrainte des crédits de 2020 est sans conséquence sur les tableaux et éléments financiers de l’année 2021.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2021 Récapitulation des crédits et des emplois Solidarité, insertion et égalité des chances Mission 17 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -574,7 +563,6 @@ Cette présentation contrainte des crédits de 2020 est sans conséquence sur le
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Solidarité, insertion et égalité des chances Mission Récapitulation des crédits et des emplois PLR 2021 -->
 
 <!-- p. 19 -->
 
@@ -583,7 +571,6 @@ Cette présentation contrainte des crédits de 2020 est sans conséquence sur le
 # PROGRAMME 304 : Inclusion sociale et protection des personnes
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Inclusion sociale et protection des personnes Programme n° 304 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -620,7 +607,6 @@ D’après les évaluations de l’Insee dans le Portrait social de la France de
 La stratégie nationale de prévention et de lutte contre la pauvreté a été lancée par le président de la République le 13 septembre 2018. Elle est déployée sur le territoire depuis 2019 et se poursuit en 2022. Les mesures de la stratégie pauvreté portées au sein de l’action 19 du programme 304 se déclinent en deux volets : le premier constitué par la contractualisation avec les collectivités locales (notamment les conseils départementaux), le second portant diverses mesures en faveur de la lutte contre la pauvreté et l’investissement social (infra pour des éléments plus détaillés).
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2021 Inclusion sociale et protection des personnes Bilan stratégique Programme n° 304 21 -->
 
 [1]Le seuil de pauvreté monétaire est par convention fixé à 60% du revenu médian, soit 1102 € pour une personne seule et 2314 € pour un couple avec deux enfants. Le seuil de pauvreté a ainsi progressé de 28 € entre 2018 et 2019.
 
@@ -643,7 +629,6 @@ Elle met en lumière une augmentation plus prononcée pour certains types de pub
 Le Fonds européen d’aide aux plus démunis (FEAD) contribue également à la mise en œuvre de cette politique. Pour la programmation 2014-2020 du FEAD, qui s’est prolongée en 2021, la France a bénéficié de 499 M€ de crédits européens complétés par 88 M€ de crédits du P304 à raison d’un taux de cofinancement européen de 85%[4] . Cette enveloppe totale de 587 M€ est utilisée pour financer chaque année des marchés centralisés d’achats de denrées passés par l’établissement public FranceAgrimer avec des livraisons dans quatre réseaux associatifs (Restos du cœur, Banques alimentaires, Croix-Rouge française, Secours populaire français).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Inclusion sociale et protection des personnes Programme n° 304 Bilan stratégique PLR 2021 -->
 
 Alors que le FEAD a financé pour la dernière fois en 2021 un marché d’achats de denrées pour un montant de 85  M€, complétés par la première tranche des 132 M€ de crédits européens issus de l'initiative REACT-EU, c'est le FSE+qui cofinancera les marchés d’achat de denrées passés par FranceAgrimer à compter de 2022 (total de 647  M€ sur 2022-2027 dont 582 M€ de crédits FSE+).
 
@@ -670,7 +655,6 @@ Après une expérimentation nationale[5] réussie dotée d’un million d’euro
 L’ensemble des politiques sociales parmi lesquelles la stratégie nationale de prévention et de lutte contre la pauvreté, le Plan d’action pour les métiers du grand âge et de l’autonomie lancé en octobre 2021, la loi du 7 février 2022 relative à la protection des enfants, et le Ségur de la santé élargi aux métiers du médico-social, ont un impact sur l’exercice et la formation des travailleurs sociaux. Par ailleurs, la crise sanitaire née de l’épidémie de la COVID 19 a montré avec acuité le rôle essentiel du travail social dans la continuité de la mise en œuvre des politiques de solidarité.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2021 Inclusion sociale et protection des personnes Bilan stratégique Programme n° 304 23 -->
 
 Ainsi, il y a un enjeu fort à accompagner les étudiants et les professionnels dans l’évolution de leurs savoirs, leurs compétences et leurs pratiques afin de leur permettre d’adapter les réponses aux évolutions des politiques publiques et des besoins des populations. La formation initiale des nouveaux professionnels (structurée autour de treize diplômes d’État portés par la DGCS) et la promotion des métiers du travail social, constituent un levier essentiel pour le ministère des solidarités et de la santé.
 
@@ -699,7 +683,6 @@ Enfin, le déploiement du dispositif d’information et de soutien aux tuteurs f
 La politique de la protection de l’enfance est organisée autour de trois axes principaux : mieux prévenir, mieux repérer et mieux prendre en charge. Elle fait intervenir de nombreux acteurs aux niveaux local et national  : départements, associations, institutions publiques (GIP Enfance en danger), État (ministères en charge de la famille, de la justice, de l’éducation nationale, etc.).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Inclusion sociale et protection des personnes Programme n° 304 Bilan stratégique PLR 2021 -->
 
 ##### La Stratégie nationale pour la prévention et la protection de l’enfance 2020-2022, lancée le 14 octobre 2019, s’articule autour de quatre grands engagements :
 
@@ -728,7 +711,6 @@ Les actions mises en œuvre en 2021 concernent principalement le développement 
 Afin d’encourager la traduction des 1000 premiers jours au plus près du terrain, et notamment d’identifier, de valoriser et d’impulser les démarches innovantes pour les jeunes enfants et leurs parents, un appel à projets « 1000 premiers jours » a également été lancé dans 15 régions et a permis de sélectionner près de 200 projets à fort potentiel et innovants et au plus proches des besoins dans les territoires.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2021 Inclusion sociale et protection des personnes Bilan stratégique Programme n° 304 25 -->
 
 Le « sac des 1000 premiers jours », quant à lui, est un sac de bienvenue dans la parentalité, comportant des articles de puériculture et un album de jeunesse, remis aux parents lors du séjour à la maternité. Il vise à transmettre aux (futurs) parents des informations fiables, simples et accessibles leur permettant d’être pleinement acteurs des 1000 premiers jours, au bénéfice du développement et de la santé de leur enfant. Son déploiement a démarré avec des travaux de prototypage et d’étude de faisabilité réalisés en 2021, en vue du lancement des marchés de fourniture et de logistique-distribution des sacs pour l’expérimentation dans les maternités des quartiers prioritaires de la politique de la ville et des zones de revitalisation rurales dès mars 2022.
 
@@ -751,7 +733,6 @@ Les travailleurs migrants arrivés en France dans les années 1960 et 1970 pour 
 L’aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d’origine (ARFS), créée dans ce but, est entrée en vigueur le 1er janvier 2016. Afin de mieux l’adapter à la situation des personnes concernées et ainsi de favoriser l’augmentation du nombre de bénéficiaires, le dispositif a été réformé par l’article 269 de la loi de finances initiale pour 2020.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Inclusion sociale et protection des personnes Programme n° 304 Bilan stratégique PLR 2021 -->
 
 Depuis le 1er janvier 2021, elle est remplacée par l’aide à la vie familiale et sociale (AVFS), versée mensuellement et non plus sous forme de capital annuel. Elle est attribuée de manière illimitée à ses bénéficiaires dès lors qu’ils continuent à remplir les conditions d’éligibilité. En conséquence, l’obligation de résider en foyer de travailleurs migrants ou en résidence sociale disparaît après l’attribution du droit. Enfin, il n’est plus exigé du bénéficiaire qu’il réside dans son pays d’origine plus de six mois sur une période de deux ans.
 
@@ -782,7 +763,6 @@ La mise en œuvre de la réforme doit permettre une montée en charge progressiv
 ##### INDICATEUR 4.1 : Coût moyen des mesures de protection exercées par les services tutélaires
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Inclusion sociale et protection des personnes Programme n° 304 27 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -825,7 +805,6 @@ Les résultats obtenus fin décembre 2021 témoignent du succès de ce renforcem
 - Au total, ce sont plus de 83 000 élèves qui déjeunent à la cantine avec une tarification adaptée aux revenus de leurs parents.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Inclusion sociale et protection des personnes Programme n° 304 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### OBJECTIF 2 – Inciter à l'activité et au maintien dans l'emploi
 
@@ -879,7 +858,6 @@ Au dénominateur : nombre de travailleurs (allocataires, conjoints, enfants à c
 Source des données : fichiers de la Caisse nationale des allocations familiales (CNAF)
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Inclusion sociale et protection des personnes Programme n° 304 29 -->
 
 #### INDICATEUR
 
@@ -946,7 +924,6 @@ Au dénominateur : nombre de foyers RSA et prime d’activité (payés et suspen
 Source des données  : fichiers de la Caisse nationale d’allocations familiales (CNAF)
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Inclusion sociale et protection des personnes Programme n° 304 Objectifs et indicateurs de performance PLR 2021 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -975,7 +952,6 @@ Les trois indicateurs ci-dessous permettent de porter une analyse générale sur
 La part des foyers bénéficiaires du RSA sans emploi dont au moins l’un des membres reprend une activité et accède à la prime d’activité (indicateur 1.1.1) est en hausse comme en 2019 et 2020. Le résultat obtenu en 2021 de 9,3% est largement supérieur à la prévision actualisée pour 2021 à 8,5% et tend vers l’objectif de 2023 fixé à 9,5%.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Inclusion sociale et protection des personnes Programme n° 304 31 -->
 
 Le second sous-indicateur permet de mesurer la part des foyers bénéficiaires du RSA sans emploi dont au moins l’un des membres reprenant une activité est une femme. Pour l’année 2021, ce taux de 30,7% se situe en dessous de la prévision actualisée 2021, fixée à 30,8%, lequel avait déjà été revu à la baisse par rapport au PAP 2021 (31,8%).
 
@@ -1015,7 +991,6 @@ Pour mémoire, la revalorisation exceptionnelle de la prime d’activité opér�
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Inclusion sociale et protection des personnes Programme n° 304 Objectifs et indicateurs de performance PLR 2021 -->
 
 Commentaires techniques
 
@@ -1057,7 +1032,6 @@ Source des données : informations collectées par les directions départementa
 Mode de calcul : total du budget des services mandataires / nombre de points des services mandataires (le point étant l’indice de mesure de la lourdeur de la prise en charge des mesures de protection judiciaire).
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Inclusion sociale et protection des personnes Programme n° 304 33 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -1074,7 +1048,6 @@ S’agissant des services bénéficiant d’un ratio inférieur à 10 % de la v
 Le financement sous forme de dotation globale permet donc, grâce à la mise en place d’indicateurs tenant compte de la charge de travail des services, d’améliorer et d’optimiser l’allocation du financement public et de réduire les écarts entre les services les mieux dotés et les moins dotés. Les résultats de cette politique de convergence tarifaire doivent toutefois également s’apprécier au regard des évolutions respectives des budgets et de l’activité (nombre de points).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Inclusion sociale et protection des personnes Programme n° 304 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1137,7 +1110,6 @@ Le financement sous forme de dotation globale permet donc, grâce à la mise en 
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Inclusion sociale et protection des personnes Programme n° 304 35 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1167,7 +1139,6 @@ Le financement sous forme de dotation globale permet donc, grâce à la mise en 
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Inclusion sociale et protection des personnes Programme n° 304 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p036-t136 pages=36 lignes="Prévision LFI 2020|Consommation 2020" -->
 - **Titre** : 2020 / CRÉDITS DE PAIEMENT
@@ -1220,7 +1191,6 @@ Le financement sous forme de dotation globale permet donc, grâce à la mise en 
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Inclusion sociale et protection des personnes Programme n° 304 37 -->
 
 <!-- tableau id=p037-t175 pages=37 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -1263,7 +1233,6 @@ Le financement sous forme de dotation globale permet donc, grâce à la mise en 
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Inclusion sociale et protection des personnes Programme n° 304 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p038-t136 pages=38 -->
 - **Titre** : DÉCRETS DE TRANSFERT
@@ -1302,7 +1271,6 @@ Le financement sous forme de dotation globale permet donc, grâce à la mise en 
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Inclusion sociale et protection des personnes Programme n° 304 39 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1337,7 +1305,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Inclusion sociale et protection des personnes Programme n° 304 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p040-t504 pages=40-41 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (5)
@@ -1354,10 +1321,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Inclusion sociale et protection des personnes Programme n° 304 41 -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Inclusion sociale et protection des personnes Programme n° 304 Justification au premier euro PLR 2021 -->
 
 ## Justification au premier euro
 
@@ -1404,7 +1369,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2021 Inclusion sociale et protection des personnes Justification au premier euro Programme n° 304 43 -->
 
 <!-- tableau id=p043-t161 pages=43 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -1418,7 +1382,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Inclusion sociale et protection des personnes Programme n° 304 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p044-t164 pages=44 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1452,7 +1415,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 +reports 2020 +mouvements réglementaires +FdC +AdP +fongibilité asymétrique +LFR
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2021 Inclusion sociale et protection des personnes Justification au premier euro Programme n° 304 45 -->
 
 ### Justification par action
 
@@ -1493,7 +1455,6 @@ Créée en janvier 2016 en remplacement de la prime pour l’emploi et du volet 
 La prime d’activité constitue un complément de revenus pour les travailleurs à faibles revenus et comporte une part d’intéressement. Les revenus d’activité professionnelle sont ainsi pris en compte dans son calcul et un bonus individuel, dont le montant est progressif entre 0,5 et 1 Smic, est versé à partir de 0,5 Smic et jusqu’à 1,5 Smic pour une personne célibataire. Les règles de calcul de la prime d’activité intègrent ainsi les variations de revenus des bénéficiaires, ce qui lui permet de s’adapter aux évolutions, à la hausse ou à la baisse, des revenus.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Inclusion sociale et protection des personnes Programme n° 304 Justification au premier euro PLR 2021 -->
 
 La revalorisation exceptionnelle de cette prestation en 2019 a conduit à une augmentation significative du nombre de foyers bénéficiaires qui est passé de 2,7 millions en décembre 2018 à 4,18 millions en décembre 2019. Si le confinement en 2020 a entraîné une diminution du nombre de foyers bénéficiaires, celui-ci s’est redressé avec la reprise économique pour atteindre 4,43 millions en décembre 2020 (cf. données définitives des caisses d’allocations familiales).
 
@@ -1530,7 +1491,6 @@ La communication par Pôle Emploi de son évaluation pour 2021 a conduit à ajus
 - Pôle emploi : 53,06 M€ pour 348 084 bénéficiaires estimés.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2021 Inclusion sociale et protection des personnes Justification au premier euro Programme n° 304 47 -->
 
 Le montant exécuté de 458,67 M€ intègre le remboursement d’un trop-perçu par Pôle emploi au titre des aides exceptionnelles de fin d’année et des aides exceptionnelles de solidarité versées en 2020 à hauteur de 15,44 M€.
 
@@ -1573,7 +1533,6 @@ Le montant des dépenses liées au RSA recentralisé s’est élevé en 2021 à 
 - La Réunion : 659 352 071 €.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Inclusion sociale et protection des personnes Programme n° 304 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p048-t161 pages=48 -->
 - **Titre** : ACTION 13 – Ingénierie, outils de la gouvernance et expérimentations
@@ -1616,7 +1575,6 @@ Pour atteindre ces publics, les actions en faveur des femmes précaires ont ét�
 - Sensibiliser sur les menstruations et le bon usage de protections périodiques pour les femmes précaires par les intervenants sociaux. (Actions d’accompagnement et de communication à l’hygiène, actions de sensibilisation et de lutte contre le tabou des règles).
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2021 Inclusion sociale et protection des personnes Justification au premier euro Programme n° 304 49 -->
 
 En outre, l’expérimentation à l’attention des femmes détenues est abondée de 80 000 €. Elle permet de poursuivre la distribution mensuelle et gratuite de protections périodiques, la mise en vente d’une gamme diversifiée de protections en cantine et l’organisation d’ateliers de sensibilisation sur les menstruations et la santé intime.
 
@@ -1665,7 +1623,6 @@ Afin de disposer d’outils collaboratifs visant à fluidifier les informations 
 - L’Agence nationale des solidarités actives (99 500 € en AE=CP).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Inclusion sociale et protection des personnes Programme n° 304 Justification au premier euro PLR 2021 -->
 
 La contribution de l’action 13 s’est élevée à près de 100 000 € en 2021. Ce financement permet de développer un programme d’accompagnement au service de l’innovation et de l’expérimentation sociale pour l’évolution des politiques et des pratiques dans le champ de la cohésion sociale.
 
@@ -1697,7 +1654,6 @@ Avec le programme national de l’alimentation, l’État soutient des projets q
 [^6]: [6] Après correction d’une erreur d’imputation entre l’action 19 et l’action 13, sans conséquence sur la mise en œuvre de la politique publique.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2021 Inclusion sociale et protection des personnes Justification au premier euro Programme n° 304 51 -->
 
 L’Union européenne est également partie prenante de la lutte contre la précarité alimentaire à travers le Fonds européen d’aide aux plus démunis (FEAD) qui sera intégré pour la période 2022-2027 au sein du Fonds social européen Plus (FSE+). Le programme 304 finance la part nationale des crédits FEAD ce qui représente 15 % de l’enveloppe finale (85 % pour la part UE), avec pour le FSE+une évolution du taux de cofinancement (10 % par le programme 304 / 90 % pour la part UE). Ces crédits financent l’achat, le stockage et le transport de denrées alimentaires pour un total de 587 M€ sur la période 2014-2021, avec un supplément de crédits via l’initiative REACT-EU lancée par la Commission en réponse à la crise sanitaire de 104 M€ en 2021, et pour la période 2022-2027 une enveloppe augmentée à 647 M€.
 
@@ -1726,7 +1682,6 @@ La moitié de cette enveloppe (6 M€) a été déléguée aux territoires les 
 Par ailleurs, une enveloppe de 3 M€ destinée à l’aide alimentaire d’urgence a pu être dégagée avec les crédits obtenus en report. Ces crédits ont permis de soutenir dès le début de l’année des territoires particulièrement fragilisés par la crise sanitaire et pour lesquels des mesures de confinement ont été prises en 2021.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Inclusion sociale et protection des personnes Programme n° 304 Justification au premier euro PLR 2021 -->
 
 Le montant consacré à l’aide alimentaire est de 78 789 309 € en AE et en 79 408 207 € en CP et se décompose de la manière suivante :
 
@@ -1743,7 +1698,6 @@ En complément des 85 M€ de la campagne FEAD 2021, les crédits du programme 
 - L’aide alimentaire déconcentrée (24,97 M€). Ces crédits sont dévolus à l’organisation de la distribution de l’aide alimentaire dans les territoires. Ils financent la distribution de l’aide alimentaire dans de bonnes conditions d’hygiène et de sécurité réglementaire, l’accueil et l’accompagnement des bénéficiaires (location de locaux, entretien, fluides, matériel…) et l’achat ponctuel de denrées. Cette ligne finance notamment à hauteur de 3,6 M€ le dispositif annoncé par le Président de la République le 16 janvier 2018 en vue de la prise en charge complète par l’État de la distribution de denrées alimentaires aux personnes migrantes à Calais. La prestation est réalisée dans le cadre d’un marché public pluriannuel, sur la base deux distributions quotidiennes de repas 7 j/7 organisés sur site, comprenant un petit déjeuner complet et un repas complet comprenant deux rations alimentaires.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2021 Inclusion sociale et protection des personnes Justification au premier euro Programme n° 304 53 -->
 
 L’enveloppe de 3 M€ destinée à l’aide alimentaire d’urgence obtenue en report de crédits 2020 a permis de soutenir dès le début de l’année 2021 des territoires particulièrement fragilisés par la crise sanitaire (PACA) et pour lesquels des mesures de confinement ont été prises en 2021 (Mayotte, Saint-Martin). Cette enveloppe a par ailleurs bénéficié d’un abondement complémentaire de 6 M€ obtenu en loi de finances rectificative pour répondre aux besoins des territoires les plus en tension (Bretagne, Île-de-France, Corse, Guyane, Martinique et Guadeloupe).
 
@@ -1783,7 +1737,6 @@ Le montant des crédits exécutés sur l’action 15 en 2021 s’élève à 5 0
 [^7]: [7] N°223/2014 relatif au Fonds européen d’aide aux plus démunis.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Inclusion sociale et protection des personnes Programme n° 304 Justification au premier euro PLR 2021 -->
 
 ##### Certification professionnelle : 3 822 178 € en AE et en CP (T2 et HT2)
 
@@ -1816,7 +1769,6 @@ Les crédits exécutés ont permis le financement d’actions locales d’appui 
 - Les actions de professionnalisation, destinées prioritairement aux membres des jurys de certification ainsi qu’aux formations de tuteurs référents de sites qualifiants pour l’accueil des étudiants en travail social en parcours d’alternance ;
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2021 Inclusion sociale et protection des personnes Justification au premier euro Programme n° 304 55 -->
 
 - L’animation au niveau local avec des séminaires sur des thématiques ciblées en fonction des sujets d’actualité.
 
@@ -1855,7 +1807,6 @@ Les mandataires individuels sont financés uniquement par l’État et les servi
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Inclusion sociale et protection des personnes Programme n° 304 Justification au premier euro PLR 2021 -->
 
 Les dépenses inscrites en fonctionnement correspondent à des erreurs d’imputation constatées sur la dépense locale de quatre régions et relèvent en fait de dépenses d’intervention (paiement de factures de mandataires individuels ou versement aux services tutélaires).
 
@@ -1884,7 +1835,6 @@ La mise en place d’indicateurs tenant compte de la charge de travail des servi
 ###### Tableau de synthèse des indicateurs :
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2021 Inclusion sociale et protection des personnes Justification au premier euro Programme n° 304 57 -->
 
 L’évolution de l’indicateur « poids moyen de la mesure du majeur protégé » montre que le poids des mesures gérées par les services tutélaires évolue peu, même si, depuis 2016, il est en légère progression.
 
@@ -1915,7 +1865,6 @@ En 2021, 164 services financés ont mis en place ce dispositif, qui mobilise au 
 - d’outils d’information et de conseil (plaquettes d’information, supports techniques et modèles de documents).
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Inclusion sociale et protection des personnes Programme n° 304 Justification au premier euro PLR 2021 -->
 
 Le tableau suivant montre la part des intervenants mettant en œuvre ces différentes actions en 2021 :
 
@@ -1939,7 +1888,6 @@ Les crédits de l’action 17 du programme 304 financent principalement :
 - Des frais de justice ;
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2021 Inclusion sociale et protection des personnes Justification au premier euro Programme n° 304 59 -->
 
 - Des mesures enfance, liées au déploiement du Plan des 1000 premiers jours et du Plan de lutte contre les violences faites aux enfants ;
 
@@ -1984,7 +1932,6 @@ Les dépenses de contentieux et de frais de justice se sont élevées en 2021 à
 Les frais de justice recouvrent principalement le paiement des honoraires d’avocats dans le cadre de l’accompagnement juridique ou la défense des intérêts des pupilles de l’État, lorsqu’ils sont mis en cause dans une procédure juridictionnelle ou victimes d’infractions et parties civiles à une action pénale. En 2021, les dossiers de 24 pupilles de l’État ont été pris en charge pour un montant total d’honoraires d’avocats et autre frais liés à leur défense, de 91 732,66€.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Inclusion sociale et protection des personnes Programme n° 304 Justification au premier euro PLR 2021 -->
 
 Les autres dépenses portent sur des contentieux divers représentant 163 206,79 € dont une somme totale de 18 383,29 € uniquement au titre de l’article L. 761-1 du code de justice administrative et plus largement des frais de procès.
 
@@ -2017,7 +1964,6 @@ Elles recouvrent à titre principal les contributions de l’État aux dispositi
 Le montant total des dépenses d’intervention sur cette action en 2021 s’élève à 136 891 433 € en AE et 135 425 750 € en CP, soit un taux d’exécution de 56,1 % en AE et de 55,5 % en CP. La différence par rapport à la LFI est liée, d’une part, à une exécution moindre des crédits alloués au dispositif MNA, plus particulièrement s’agissant de la prise en charge partielle par l’État des dépenses d’aide sociale à l'enfance (ASE) des départements compte-tenu du fort ralentissement des flux d’arrivées à compter du milieu d’année 2019, accentué par le contexte sanitaire en 2020 et 2021 ; d’autre part, à une sous-exécution des crédits de la contractualisation État / conseil départemental de la Stratégie nationale de prévention et de protection de l’enfance.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2021 Inclusion sociale et protection des personnes Justification au premier euro Programme n° 304 61 -->
 
 ##### 3/ Les crédits dépensés au niveau central
 
@@ -2048,7 +1994,6 @@ Une réforme des modalités de participation financière forfaitaire de l’Éta
 - 500 € par jeune ayant bénéficié d’une évaluation sociale et d’une première évaluation de ses besoins en santé ;
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Inclusion sociale et protection des personnes Programme n° 304 Justification au premier euro PLR 2021 -->
 
 - Auxquels s’ajoutent 90 € par jour de mise à l’abri pendant 14 jours, puis 20 € par jour pendant neuf jours maximum pour chaque jeune effectivement mis à l’abri.
 
@@ -2079,7 +2024,6 @@ Au niveau local, les crédits de l’action 17 ont permis de financer pour l’e
 L’exécution des dépenses locales s’élèvent ainsi à un total de 111 782 561 € en AE et 110 406 401 € en CP.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2021 Inclusion sociale et protection des personnes Justification au premier euro Programme n° 304 63 -->
 
 Par rapport à la LFI 2021, la sous-consommation de 28,2 M€ constatée sur la contractualisation avec les départements, est liée au contexte sanitaire et au renouvellement des instances départementales qui n’ont pas permis à 5 départements de s’engager en 2021 comme prévu initialement, et qui ont conduit d’autres départements à réviser à la baisse les actions prévues dans le cadre de la contractualisation.
 
@@ -2108,7 +2052,6 @@ Près de 200 projets lauréats ont été retenus, répartis dans 15 régions m�
 Deux expérimentations pour la lutte contre la prostitution des mineurs ont été lancées avec les départements de Seine-Saint-Denis et du Nord. Chaque département a été doté d’un montant de 1 M€ en AE et en CP, dans le cadre d’une convention identifiant des actions spécifiques à mettre en œuvre. Ainsi la convention partenariale conclue avec le département de Seine Saint-Denis permet le développement d’action autour de 3 grands axes : la prévention des conduites à risque prostitutionnelle (sensibilisation des mineurs à la vie personnelle, affective et sexuelle, sensibilisation sur les risques prostitutionnels auprès des parents) ; l’accompagnement des mineurs victimes ou en risque (renforcement de l’évaluation des situations à risque, mise en d’équipes dédiées pour intervenir au sein des lieux d’accueil par exemple) ; outiller les professionnels (formation des professionnels par exemple). Dans le département du Nord, l’appui de l’État permet d’impulser un dispositif global expérimental de prise en charge des mineurs en situation de prostitution.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Inclusion sociale et protection des personnes Programme n° 304 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p064-t161 pages=64 -->
 - **Titre** : ACTION 18 – Aide à la vie familiale et sociale des anciens migrants dans leur pays d'origine (AVFS)
@@ -2144,7 +2087,6 @@ Dépenses : 260 654,49 € versés au titre de l’aide et 3 909,82 € de 
 Au total, 40 personnes ont bénéficié de l’aide en 2021, pour un montant moyen s’élevant à 595 €.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2021 Inclusion sociale et protection des personnes Justification au premier euro Programme n° 304 65 -->
 
 <!-- tableau id=p065-t161 pages=65 -->
 - **Titre** : ACTION 19 – Stratégie interministérielle de Prévention et de Lutte contre la Pauvreté des Enfants et des Jeunes
@@ -2186,7 +2128,6 @@ L’écart entre les crédits inscrits en LFI et les crédits consommés est li�
 - Un virement de 150 k€ vers le programme 124 pour la réalisation d’études confiées à la Direction de la recherche, des études, de l’évaluation et des statistiques du ministère des solidarités et de la santé (DREES) ;
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Inclusion sociale et protection des personnes Programme n° 304 Justification au premier euro PLR 2021 -->
 
 - Une mauvaise imputation budgétaire des crédits dédiés à la contractualisation : la dépense d’un montant de 1 085 661 € a ainsi été exécutée sur l’action 13 « Autres expérimentations » au lieu de l’action 19 ;
 
@@ -2231,7 +2172,6 @@ Le principal dispositif est la tarification sociale des cantines (montant exécu
 Les points conseils budgets constituent une réussite puisque l’objectif de labelliser 400 structures a été atteint dès 2020. Les résultats obtenus ont conduit le Premier ministre à l’automne 2020 à annoncer la labellisation de 100 points supplémentaires à compter de 2021. Cet objectif a été atteint.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2021 Inclusion sociale et protection des personnes Justification au premier euro Programme n° 304 67 -->
 
 Certaines lignes non contractualisées ont connu une sous-exécution, en particulier :
 
@@ -2246,7 +2186,6 @@ Les crédits délégués au titre du 19-05 « Marge de manœuvre territoriale 
 Depuis 2021, le financement des actions de domiciliation (enveloppe déléguée de 7,5 M€) est imputé sur l’accès aux droits.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Inclusion sociale et protection des personnes Programme n° 304 Justification au premier euro PLR 2021 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2282,7 +2221,6 @@ Depuis 2021, le financement des actions de domiciliation (enveloppe déléguée 
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2021 Inclusion sociale et protection des personnes Justification au premier euro Programme n° 304 69 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -2318,7 +2256,6 @@ Depuis 2021, le financement des actions de domiciliation (enveloppe déléguée 
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Inclusion sociale et protection des personnes Programme n° 304 Opérateurs PLR 2021 -->
 
 ## Opérateurs
 
@@ -2339,7 +2276,6 @@ Dans ce contexte exceptionnel, l’AFA a poursuivi ses activités en adaptant se
 Par ailleurs, les travaux se sont poursuivis relativement à l’évolution de la gouvernance annoncée par le secrétaire d’État chargé de l’enfance et des familles, prévoyant notamment la création d’un nouvel organisme national de gouvernance de la protection de l’enfance, regroupant les secrétariats généraux du Conseil national de la protection de l’enfance (CNPE) et du Conseil national d’accès aux origines personnelles (CNAOP) ainsi que le groupement d’intérêt public « Enfance en danger » (GIPED) et l’AFA Ces travaux se sont concrétisés par l’examen du projet de loi relatif à la protection des enfants donnant également compétence à l’AFA pour appuyer les départements dans l’accompagnement et la recherche de familles en faveur de pupilles de l’État en attente d’une adoption d’une part, et la gestion de la base de données nationales des agréments en vue d’adoption d’autre part. Le texte a été adopté par la commission mixte paritaire le 11 janvier 2022. La loi n°2022-140 du 7 février 2022 relative à la protection des enfants a été publiée le 8 février 2022 au Journal officiel.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2021 Inclusion sociale et protection des personnes Opérateurs Programme n° 304 71 -->
 
 <!-- tableau id=p071-t149 pages=71 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -2380,7 +2316,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Inclusion sociale et protection des personnes Programme n° 304 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p072-t141 pages=72 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -2447,7 +2382,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2021 Inclusion sociale et protection des personnes Opérateurs Programme n° 304 73 -->
 
 <!-- tableau id=p073-t164 pages=73 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -2503,7 +2437,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 A l’instar des précédents exercices, l’AFA présente un taux d’exécution des dépenses restant à un niveau élevé (95  % pour les dépenses en AE et celles en CP), en légère diminution par rapport à l’année précédente (97 % et 95 % en 2020).
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Inclusion sociale et protection des personnes Programme n° 304 Opérateurs PLR 2021 -->
 
 En raison des effets de la crise sanitaire, les dépenses de fonctionnement courant (hors personnel) ont diminué, En effet, certaines actions prévues dans le budget initial ont été reportées ou annulées (déplacements, regroupement des correspondants étranger…) et la capacité de l’AFA à mener ses projets structurants a été réduite.
 
@@ -2550,7 +2483,6 @@ Contrairement à 2020, les vacances de poste ont été limitées et l’AFA a pr
 # PROGRAMME 157 : Handicap et dépendance
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Handicap et dépendance Programme n° 157 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -2571,7 +2503,6 @@ Le gouvernement a fait du handicap une priorité du quinquennat, comme cela a é
 Les Comités interministériels du handicap, ont permis de mettre en œuvre des actions concrètes pour simplifier la vie quotidienne des 10 millions de nos concitoyens en situation de handicap ou de perte d’autonomie et leurs 8 millions d’aidants. La feuille de route du gouvernement participe de la construction d’une société inclusive, plus juste et plus équitable, véritable garante de l’émancipation individuelle des personnes handicapées. Elle s’inscrit dans un travail de co-construction avec les personnes en situation de handicap, les services de l’État, les associations et les collectivités locales. Le développement du service public de l’école inclusive permet désormais la scolarisation de 400 000 enfants en situation de handicap à l’école ordinaire. Avec 40 000 étudiants en situation de handicap, l’enseignement supérieur s’ouvre à une diversité de parcours afin que chaque jeune soit en capacité de réaliser son choix d’études. Afin de développer un accompagnement toujours plus individualisé la coopération entre l’Éducation nationale et le secteur médico-social est renforcée. Le développement de solutions d’accompagnement de proximité et adaptées aux besoins, à l’image de l’habitat inclusif, permet aux personnes d’affirmer leur projet de vie. Différents leviers ont également été mobilisés pour soutenir l’emploi des personnes en situation de handicap et inciter les employeurs à développer des politiques RH inclusives. L’aide à l’embauche ouverte par l’État du 1er septembre 2020 au 31 décembre 2021 a permis le recrutement de 23 000 travailleurs handicapés. D’autres mesures ont été prises pour faciliter l’accès aux droits, avec le développement des droits à vie (150 000 personnes se sont vu attribuer l’AAH à vie entre janvier 2019 et octobre 2021 et 65 % des décisions d’attribution d’AAH des MDPH se sont faites sans limitation de durée au T4 2021) mais aussi l’amélioration de la compensation de tous les handicaps. L’environnement doit s’adapter aux personnes et non l’inverse, l’accessibilité dans tous les domaines de la vie sociale est développée : cadre bâti, transports, culture et loisirs, communication, accessibilité des élections.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2021 Bilan stratégique Handicap et dépendance Programme n° 157 77 -->
 
 Pour mieux accompagner les personnes avec autisme, une « Stratégie nationale pour l’autisme, au sein des troubles du neuro-développement 2018-2022 », prenant la suite du 3ème plan autisme, a été présentée le 6 avril 2018 par le Premier ministre. Dotée d’un budget de 490 M€ revu à la hausse de 146 M€ depuis son lancement, elle s’inscrit dans le cadre de la stratégie de transformation de l’offre médico-sociale avec l’objectif de développer davantage de services médico-sociaux et de solutions innovantes s’articulant avec la scolarisation, l’habitat ou l’emploi en milieu ordinaire. Pour les enfants et adolescents, comme pour les adultes, la totalité des mesures proposées sont inclusives.
 
@@ -2592,7 +2523,6 @@ Une deuxième revalorisation exceptionnelle a été mise en œuvre pour porter l
 Depuis le 1er octobre 2021, l'allocation pour adultes handicapés ouverte aux personnes présentant un taux d'incapacité permanent compris entre 50 % et 79 % (AAH-2) est étendue à Mayotte. Les critères appliqués par la MDPH pour l’attribution de l’AAH-2 à Mayotte sont identiques à ceux appliqués en métropole. Cette extension, qui met en œuvre l’un des engagements pris par l’État dans le cadre du plan d'actions pour l'avenir de Mayotte de mai 2018, fait suite à l’ouverture des compléments de ressource aux résidents mahorais en 2018.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Handicap et dépendance Programme n° 157 Bilan stratégique PLR 2021 -->
 
 Le programme finance également l’« aide au poste » versée par l'État aux établissements et services d’aide par le travail (ESAT), au titre de la garantie de rémunération des travailleurs handicapés (GRTH). Cette aide bénéficie à quelque 120 000 personnes accompagnées par 1400 ESAT.
 
@@ -2615,7 +2545,6 @@ La prévention et la lutte contre la maltraitance et la promotion de la bientrai
 Le programme 157 finance également le numéro national 3977 dédié aux victimes et témoins (proches, professionnels) de maltraitances envers des personnes âgées et adultes en situation de handicap, dont la Fédération 3977 contre les maltraitances, est l’actuel gestionnaire. Le dispositif se compose d’une plateforme d’écoute nationale (7 écoutants salariés formés) assurant une première écoute et transmettant, avec l’accord de l’appelant, les dossiers pour maltraitance au réseau territorial des centres départementaux et interdépartementaux (600 bénévoles et 22 partenaires institutionnels). Ces derniers assurent une écoute approfondie et orientent les appelants vers les dispositifs et autorités administratives et judiciaires aptes à résoudre la situation. La Fédération 3977 exerce aussi des missions de sensibilisation et de formation à la prévention et à la lutte contre la maltraitance.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2021 Bilan stratégique Handicap et dépendance Programme n° 157 79 -->
 
 Une nouvelle convention pluriannuelle d’objectifs (CPO) 2021-2023 signée en 2021 a permis d’actualiser les objectifs prioritaires de la Fédération pour permettre une montée en charge de son dispositif (accessibilité, visibilité, renforcement de la plateforme, évolution du réseau territorial, fiabilisation des données et de leurs exploitations, meilleure articulation avec les partenaires institutionnels). Depuis fin 2020 – début 2021, le numéro est accessible 7j/7, gratuit, et ne peut plus être identifié sur les relevés téléphoniques. Il dispose également d’un accès via le site internet pour les personnes sourdes et malentendantes.
 
@@ -2640,7 +2569,6 @@ Suite aux recommandations du rapport Guedj, un partenariat entre l’État et la
 [1]Algava É., Blanpain N., « Projections de population 2021-2070 pour la France », Insee Résultats, novembre 2021.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Handicap et dépendance Programme n° 157 Bilan stratégique PLR 2021 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -2661,7 +2589,6 @@ Suite aux recommandations du rapport Guedj, un partenariat entre l’État et la
 ##### INDICATEUR 4.1 : Taux d'appels téléphoniques traités par le dispositif d'accueil téléphonique, de suivi et de traitement des situations de maltraitance envers les personnes âgées et les adultes handicapés
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Handicap et dépendance Programme n° 157 81 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2703,7 +2630,6 @@ Les sous-indicateurs font apparaître des écarts type qui mesurent la dispersio
 Pour atteindre les cibles et réduire les disparités d’attribution de l’AAH, le pilotage renforcé de l’allocation fait l’objet d’une réorientation. Le réseau des référents AAH en services déconcentrés a été mobilisé à compter de 2019 afin de siéger en CDAPH et d’assurer la juste attribution du droit et la réduction des inégalités territoriales. Désormais, et conformément aux circulaires du Premier ministre de juillet 2018 et de juin 2019 relatives à la réforme de l’organisation territoriale de l’État et à sa mise en œuvre, le pilotage de la politique du handicap – plus spécifiquement de l’AAH – passera par une revue des modalités de représentation de l’État au sein des MDPH et par la création envisagée d’une mission nationale de contrôle et d’audit des MDPH.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Handicap et dépendance Programme n° 157 Objectifs et indicateurs de performance PLR 2021 -->
 
 Par lettre de mission d’avril 2019, la secrétaire d’État chargée des personnes handicapées a chargé l’IGAS d’une mission relative à l’élaboration de scénarios de création de cette mission nationale d’évaluation. Le rapport de fin de mission a été publié en février 2020 mais la mise en œuvre des propositions formulées a été retardée du fait de la crise sanitaire. Cette mission nationale, qui devrait être portée par la CNSA dans le cadre de sa prochaine COG, aura pour objet d’assurer l’égalité de traitement entre les bénéficiaires, l’équité territoriale dans l’attribution de ces droits et l’efficience de la gestion des demandes par les MDPH. Elle serait particulièrement attentive à la juste attribution des prestations attribuées par les MDPH et financées par le budget de l’État, comme l’AAH.
 
@@ -2744,7 +2670,6 @@ Source  : extranet Esat de l’Agence de services et de paiement
 Mode de calcul : nombre de femmes travailleuses handicapées ayant intégré un ESAT durant l’année N / nombre de travailleurs ayant intégré un ESAT sur la même année.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Handicap et dépendance Programme n° 157 83 -->
 
 Sous-indicateur 2.1.3
 
@@ -2790,7 +2715,6 @@ Il s’agit d’un indicateur créé en 2019. La cible a été décidée afin d�
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Handicap et dépendance Programme n° 157 Objectifs et indicateurs de performance PLR 2021 -->
 
 Commentaires techniques
 
@@ -2831,7 +2755,6 @@ Après une baisse continue observée de cet indicateur depuis 2015, les prévisi
 La rénovation de l’obligation d’emploi des travailleurs handicapés (OETH) dans le cadre de la loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel, l’enrichissement de l’offre de services notamment par le développement du dispositif de l’emploi accompagné et la meilleure intégration de ces enjeux dans les objectifs de responsabilité sociale des entreprises devraient permettre une amélioration de la situation des travailleurs handicapés en milieu ordinaire de travail.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Handicap et dépendance Programme n° 157 85 -->
 
 La loi du 5 septembre 2018 a créé le cadre propice à l’expérimentation en entreprises adaptées de mesures visant à favoriser l’emploi et le maintien en emploi des personnes en situation de handicap en milieu ordinaire de travail. Une expérimentation a ainsi été mise en place afin de créer des contrats de travail à durée déterminée dits «  tremplin » pour les personnes en situation de handicap particulièrement éloignées de l’emploi, tels que les bénéficiaires de l’AAH, visant à favoriser leur insertion pérenne vers le milieu ordinaire de travail. Mise en place depuis janvier 2019, cette expérimentation a été reconduite jusqu’au 31 décembre 2023 à la suite du CIH de juillet 2021. Les publics cibles pour les embauches en contrats à durée déterminée d’insertion sont les bénéficiaires de l’AAH (objectif de 30% parmi les publics cibles).
 
@@ -2862,7 +2785,6 @@ Source des données  : système d’information du dispositif national d’éco
 Mode de calcul : nombre d’appels traités dans l'année de référence / nombre d’appels reçus dans l'année de référence. Nombre d’appels traités  : appels décrochés et ayant donné lieu à une information ou à une orientation de l’appelant, notamment vers le centre d’écoute et de suivi de proximité associé.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Handicap et dépendance Programme n° 157 Objectifs et indicateurs de performance PLR 2021 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -2873,7 +2795,6 @@ En outre, le numéro 3977 est accessible 7 jours sur 7 de 9h à 19h et dispose d
 Ainsi, l’ensemble de ces données n’est à ce jour pas totalement comptabilisé, ne permettant pas encore de préciser le taux d’appels traités. Toutefois, la Fédération est en train de finaliser son rapport d’activité 2021 pour pouvoir préciser l’ensemble de ces données, le taux d’appel téléphonique traité en 2020 ayant quant à lui été consolidé à 78 %. La refonte du système d’information de la Fédération est un axe prioritaire de la nouvelle convention pluriannuelle d’objectifs (CPO) 2021-2023.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Handicap et dépendance Programme n° 157 87 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -2912,7 +2833,6 @@ Ainsi, l’ensemble de ces données n’est à ce jour pas totalement comptabili
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Handicap et dépendance Programme n° 157 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2962,7 +2882,6 @@ Ainsi, l’ensemble de ces données n’est à ce jour pas totalement comptabili
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Handicap et dépendance Programme n° 157 89 -->
 
 <!-- tableau id=p089-t172 pages=89 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -3004,7 +2923,6 @@ Ainsi, l’ensemble de ces données n’est à ce jour pas totalement comptabili
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Handicap et dépendance Programme n° 157 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p090-t136 pages=90 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -3024,7 +2942,6 @@ Ainsi, l’ensemble de ces données n’est à ce jour pas totalement comptabili
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Handicap et dépendance Programme n° 157 91 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -3067,7 +2984,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Handicap et dépendance Programme n° 157 93 -->
 
 <!-- tableau id=p093-t372 pages=93 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (4)
@@ -3083,7 +2999,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Handicap et dépendance Programme n° 157 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p094-t149 pages=94 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (6)
@@ -3101,7 +3016,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Handicap et dépendance Programme n° 157 95 -->
 
 <!-- tableau id=p095-t149 pages=95 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (4)
@@ -3117,7 +3031,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Handicap et dépendance Programme n° 157 Justification au premier euro PLR 2021 -->
 
 ## Justification au premier euro
 
@@ -3163,7 +3076,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Handicap et dépendance Programme n° 157 97 -->
 
 <!-- tableau id=p097-t164 pages=97 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -3197,7 +3109,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 +reports 2020 +mouvements réglementaires +FdC +AdP +fongibilité asymétrique +LFR
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Handicap et dépendance Programme n° 157 Justification au premier euro PLR 2021 -->
 
 ### Justification par action
 
@@ -3235,7 +3146,6 @@ Les crédits de l’action 12 financent très majoritairement l’allocation aux
 Les dépenses d’AAH ici retracées comprennent le financement de l’allocation dans son ensemble ainsi que de ses compléments, à savoir, la majoration pour la vie autonome (MVA) et le complément de ressources des personnes handicapées (CR). Depuis le 1er décembre 2019, le complément de ressources a été supprimé pour les nouveaux demandeurs. Il continue néanmoins d’être versé, y compris à l’occasion d’une demande de renouvellement, pendant une durée maximale de dix ans, pour les personnes qui en bénéficiaient avant cette date, tant qu’elles continuent d’en remplir les conditions.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Handicap et dépendance Programme n° 157 99 -->
 
 La dotation en LFI 2021 au titre de l’AAH s'élevait à 11 220,35 M€ en AE = CP. L’exécution des crédits de l’allocation aux adultes handicapés s’est élevée à 11 399,83 M€ en AE = CP. Le coût des dépenses d’allocation s’établit à environ 11 268 M€. Le reliquat de 132 M€ a été versé à la CNAF au titre de l’apurement de la dette de l’État vis-à-vis de la sécurité sociale, l’État étant désormais créditeur net au titre de cette prestation.
 
@@ -3273,7 +3183,6 @@ Données CNAF – rupture de série en 2016
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Handicap et dépendance Programme n° 157 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p100-t146 pages=100 -->
 - **Titre** : Le tableau ci-dessous permet de constater les évolutions sur un an entre mars 2020 et mars 2021.
@@ -3316,7 +3225,6 @@ Les crédits de l’action 12 permettent le financement de l’aide au poste pri
 En complément de la part directement financée par l’ESAT qui doit être au moins égale à 5 % du SMIC, l’aide au poste a vocation à permettre la compensation par l’État des charges supportées par les ESAT au titre de la rémunération, des cotisations sociales afférentes, du financement partiel de la formation professionnelle continue et du compte personnel de formation ainsi que de la prévoyance collective des travailleurs handicapés admis dans ces établissements et services, dans les conditions définies par les articles L. 243-4 et suivants du code de l’action sociale et des familles.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Handicap et dépendance Programme n° 157 101 -->
 
 La rémunération directement financée par les ESAT à partir de la valeur ajoutée dégagée sur le budget annexe de l’activité de production et de commercialisation (BAPC) est en moyenne égale à 9,88  % du SMIC au 31/12/2021 (source des données : Extranet ESAT de l’ASP).
 
@@ -3355,7 +3263,6 @@ L’action 13 « Pilotage du programme et animation des politiques inclusives 
 [^1]: [1] Hors-refacturation à l’État de 50% des indus non recouvrés.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Handicap et dépendance Programme n° 157 Justification au premier euro PLR 2021 -->
 
 Le programme 157 concourt au financement de l’offre d’accompagnement, via un soutien au fonctionnement des instituts nationaux de jeunes déficients sensoriels (sourds, aveugles) dont la DGCS assure la tutelle technique. Ces subventions sont affectées à la rémunération des enseignants. Elles permettent également de financer la banque de données de l’édition adaptée (BDEA) maintenue par l’INJA.
 
@@ -3391,7 +3298,6 @@ L’action 13 vise enfin à assurer l’accompagnement de l’ensemble des actio
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Handicap et dépendance Programme n° 157 103 -->
 
 ##### Fonds départementaux de compensation du handicap – FDCH (5,0 M€ en AE et 4,96 M€ en CP)
 
@@ -3420,7 +3326,6 @@ La montée en charge du dispositif s’est faite de manière progressive entre 2
 En 2021, les structures d’emploi accompagné ont évolué en plateformes départementales de services intégrés mutualisant les moyens et savoir-faire des acteurs du médico-social et de l’emploi, sur un même territoire, pour l’accompagnement des personnes handicapées vers et dans l’emploi ordinaire. Cette évolution, combinée à l’extension au service public de l’emploi de la possibilité de prescrire le dispositif emploi accompagné depuis 2020, vise à atteindre, à l’horizon 2022, l’objectif de 10 000 personnes accompagnées au titre du dispositif.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Handicap et dépendance Programme n° 157 Justification au premier euro PLR 2021 -->
 
 La circulaire DGCS/SD3B/SD5A/DGEFP/METH/2021/237 du 31 décembre 2021 relative au fonctionnement et au déploiement des dispositifs emploi accompagné en mode plateforme accompagne les agences régionales de santé (ARS) et les directions régionales de l’économie, de l’emploi, du travail et des solidarités (DREETS) dans cette évolution. Elle cadre la phase transitoire, rénove la gouvernance territoriale qu’elle dote notamment d’un nouvel outil de remontée des données et de pilotage dont elle présente la première version.
 
@@ -3449,7 +3354,6 @@ Le Centre national de formation des enseignants intervenant auprès des déficie
 Les crédits consommés dans le cadre de la lutte contre la maltraitance se sont élevés pour l’année 2021 à 4  539 152 € en AE et 1 867 152 € en CP. Ils regroupent la subvention nationale allouée à la Fédération 3977 contre les maltraitances dans le cadre de la nouvelle convention pluriannuelle d’objectifs (CPO) 2021-2023, les crédits déconcentrés destinés au financement des centres départementaux et interdépartementaux d’écoute qui composent le réseau territorial de la Fédération et enfin, des projets ponctuels de prévention et de lutte contre la maltraitance et de promotion de la bientraitance.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Handicap et dépendance Programme n° 157 105 -->
 
 ##### Au niveau national :
 
@@ -3488,7 +3392,6 @@ En 2021, le 3977 constate :
 - Augmentation également des maltraitances liées à des restrictions de droit depuis 2019 (604 situations en 2021, +14% de signalements)
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Handicap et dépendance Programme n° 157 Justification au premier euro PLR 2021 -->
 
 - 60 000€ AE = CP pour subventionner des projets ponctuels dédiés à la prévention et à la lutte contre la maltraitance et la promotion de la bientraitance
 
@@ -3521,7 +3424,6 @@ Depuis 2017, la répartition des subventions locales se fait selon la règle sui
 Les crédits de paiement non consommés en 2021 (19 500 €) sont reportés sur l’exercice budgétaire 2022.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Handicap et dépendance Programme n° 157 107 -->
 
 ##### Les centres régionaux d’études, d’actions et d’informations en faveur des personnes en situation de vulnérabilité – CREAI (0,61 M€)
 
@@ -3552,7 +3454,6 @@ Il s’agit de permettre de répondre rapidement aux condamnations de l’État 
 Ces crédits financent des dépenses d’ingénierie et d’évaluation des politiques publiques relatives au P157 (« Observation et recherche »). Il s’agit de marchés et d’études notamment. En 2021, la gestion de la plateforme « 360 »  mise en œuvre dans le cadre de la gestion de la crise sanitaire et visant à renforcer le soutien à domicile, lutter contre l’isolement et les ruptures de parcours et affirmer le soutien aux aidants a été transférée à la CNSA ; les crédits nécessaires à son financement lui ont été versés en 2021.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Handicap et dépendance Programme n° 157 Justification au premier euro PLR 2021 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -3579,7 +3480,6 @@ Ces crédits financent des dépenses d’ingénierie et d’évaluation des poli
 # PROGRAMME 137 : Égalité entre les femmes et les hommes
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Égalité entre les femmes et les hommes Programme n° 137 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -3616,7 +3516,6 @@ L’ensemble des actions portées par le programme sont conduites dans le cadre 
 La lutte contre les violences faites aux femmes constitue une priorité du président de la République et de son gouvernement, s’inscrivant dans le cadre de la grande cause du quinquennat en faveur de l’égalité entre les femmes et les hommes.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2021 Égalité entre les femmes et les hommes Bilan stratégique Programme n° 137 111 -->
 
 Cette priorité s’est notamment concrétisée au cours des trois dernières années par l a loi n° 2018-703 du 3 août 2018 relative à la lutte contre les violences sexistes et sexuelles, par les mesures adoptées lors du Grenelle contre les violences conjugales dont découlent l’adoption des lois du 29 décembre 2019 et du 31 juillet 2020 renforçant la prévention mais également la répression à l’encontre des actes de violences au sein du couple.
 
@@ -3641,7 +3540,6 @@ Il s’est agi, en 2021, de mieux faire connaître l’Index, tant auprès des c
 Le ministère en charge de l’Égalité a donné une nouvelle dimension au label Égalité en l’ouvrant à de nouveaux champs d’intervention. En lien avec toutes les parties prenantes, une réforme de ce label a été lancée pour réinterroger ses critères d’attribution, ainsi que le contenu du cahier des charges en intégrant de nouvelles thématiques comme : les salariés aidants, l’intelligence artificielle dans les processus de recrutement, les nouveaux modes d’organisation du travail, la prise en compte des violences conjugales etc. Environ une centaine d’organismes sont labellisés à fin 2021, dont un quart de structures publiques dans le cadre d’une démarche exemplaire de l’État en matière d’égalité professionnelle.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Égalité entre les femmes et les hommes Programme n° 137 Bilan stratégique PLR 2021 -->
 
 La crise sanitaire qu’a connue le pays au premier semestre 2020 a renforcé la mise en lumière de la répartition sexuée des métiers dans la sphère professionnelle et la part importante des femmes dans des métiers insuffisamment valorisés socialement et financièrement. Le ministère de l’égalité a contribué aux actions conduites par le gouvernement, qui a engagé un processus de valorisation avec le Ségur de la santé.
 
@@ -3660,7 +3558,6 @@ La diffusion de la culture de l’égalité s’inscrit également dans le cadre
 Dans le champ des médias, le Conseil supérieur de l’audiovisuel (CSA) a lancé le 6 mars 2018, en lien avec l’union des annonceurs, les agences de publicité et l’autorité de régulation professionnelle de la publicité, une charte d’engagements pour la lutte contre les stéréotypes sexistes, sexuels et sexués dans la publicité. De même, le 13 mars 2019 a été signée la charte " Pour les femmes dans les médias ", portée par l’association éponyme, pour lutter contre le harcèlement et les agissements sexistes dans les médias avec 18 grands médias, ainsi que le soutien du ministère de la culture et de celui en charge de l’Égalité. Parallèlement, des actions de terrain ont été mises en œuvre via des associations. Suite à la remise du rapport remis le 9 septembre 2020 par Mme Calvez portant sur la place des femmes dans les media en période de crise, le ministère en charge de l’égalité, en lien avec le ministère de la culture, a lancé des travaux d’expertise technique et pratique avec les différentes parties prenantes, dont le CSA sur le sujet.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2021 Égalité entre les femmes et les hommes Bilan stratégique Programme n° 137 113 -->
 
 Les thématiques relatives aux enjeux de l’égalité femmes-hommes sont désormais pleinement inscrites parmi les objectifs de l’État et des collectivités territoriales tant pour l’outre-mer dans les contrats de convergence et de transformation pour l’outre-mer que dans les mandats contractuels en cours de négociation entre l’État et les régions dans le cadre des CPER 2021-2027. Quatre priorités ont ainsi été retenues : observer son territoire et évaluer les politiques publiques à l’aune de l’égalité entre les femmes et les hommes, lever les freins à l'amélioration de la place des femmes dans la sphère économique et l’emploi, faire des grands projets structurants des leviers de l’égalité femmes hommes, lutter contre les violences faites aux femmes et prévenir les passages à l’acte violent par une meilleure prise en charge des auteurs de ces violences (CPCA).
 
@@ -3687,7 +3584,6 @@ Le pilotage du programme 137 est assuré au niveau national par la direction gé
 Les déclinaisons locales du programme relèvent des directrices régionales aux droits des femmes et leurs équipes placées auprès des secrétariats généraux aux affaires régionales (SGAR) et les délégués départementaux aux droits des femmes et à l’égalité, positionnés au sein des préfectures de département, des directions départementales de l’emploi, du travail et des solidarités (DDETS) ou des directions départementales de l’emploi, du travail et des solidarités et de la protection des populations (DDETSPP). Ces services coordonnent et animent la déclinaison locale des politiques nationales et mettent en place des mesures adaptées aux besoins locaux. Pour ce faire, ils mobilisent différents leviers, budgétaires (plus de 73 % des crédits du programme 137 ont été déconcentrés en 2021), partenariaux, avec les collectivités locales et les réseaux associatifs. Le réseau des hauts fonctionnaires à l’égalité des droits (HFE) constitue également un relais efficace dans tous les ministères pour la mise en œuvre des politiques d’égalité.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Égalité entre les femmes et les hommes Programme n° 137 Bilan stratégique PLR 2021 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -3706,7 +3602,6 @@ Les déclinaisons locales du programme relèvent des directrices régionales aux
 ##### INDICATEUR 3.1 : Développement de la culture de l'égalité
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Égalité entre les femmes et les hommes Programme n° 137 115 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3757,7 +3652,6 @@ Mode de calcul : l’indicateur est calculé à partir du nombre de personnes re
 Source : FNCIDFF – Information collectée à partir d'Applistat, outil statistique national permettant aux CIDFF de saisir les fiches de renseignement normalisées établies pour chaque personne reçue par les CIDFF et les annexes financières des CIDFF.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Égalité entre les femmes et les hommes Programme n° 137 Objectifs et indicateurs de performance PLR 2021 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -3805,7 +3699,6 @@ On notera également la création d’un CIDFF à Mayotte en 2021.
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Égalité entre les femmes et les hommes Programme n° 137 117 -->
 
 Commentaires techniques
 
@@ -3856,14 +3749,12 @@ Source : Enquête DGCS auprès du réseau des DRDFE
 Cet indicateur repose principalement sur un état des lieux des activités d’information et de sensibilisation du réseau et de ses partenaires dans les différentes régions. Il comporte à la fois les actions directement mises en œuvre par le personnel du réseau des droits des femmes et celles assurées par des associations spécialisées financées sur le programme 137.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Égalité entre les femmes et les hommes Programme n° 137 Objectifs et indicateurs de performance PLR 2021 -->
 
 La cible envisagée a été doublée au regard de l’état des lieux de 2018. Ceci correspond aux objectifs importants inscrits dans les engagements du comité interministériel à l’égalité entre les femmes et les hommes qui peuvent être atteints grâce à une stratégie de communication renforcée dans le cadre de la grande cause du quinquennat.
 
 La réalisation 2021 est légèrement supérieure à la prévision actualisée, ce qui traduit la bonne implication du réseau des DRDFE et de ses partenaires dans la politique de formation et de sensibilisation du public à la culture de l’Égalité. Dans un contexte encore marqué par les conséquences de la crise sanitaire, certaines sessions initialement prévues ont dû être reportées.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Égalité entre les femmes et les hommes Programme n° 137 119 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -3906,7 +3797,6 @@ La réalisation 2021 est légèrement supérieure à la prévision actualisée, 
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Égalité entre les femmes et les hommes Programme n° 137 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3961,7 +3851,6 @@ La réalisation 2021 est légèrement supérieure à la prévision actualisée, 
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Égalité entre les femmes et les hommes Programme n° 137 121 -->
 
 <!-- tableau id=p121-t289 pages=121 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -3994,7 +3883,6 @@ La réalisation 2021 est légèrement supérieure à la prévision actualisée, 
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Égalité entre les femmes et les hommes Programme n° 137 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p122-t136 pages=122 -->
 - **Titre** : ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
@@ -4041,7 +3929,6 @@ La réalisation 2021 est légèrement supérieure à la prévision actualisée, 
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Égalité entre les femmes et les hommes Programme n° 137 123 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -4071,7 +3958,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Égalité entre les femmes et les hommes Programme n° 137 Justification au premier euro PLR 2021 -->
 
 ## Justification au premier euro
 
@@ -4119,7 +4005,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Égalité entre les femmes et les hommes Programme n° 137 125 -->
 
 <!-- tableau id=p125-t164 pages=125 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -4153,7 +4038,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 +reports 2020 +mouvements réglementaires +FdC +AdP +fongibilité asymétrique +LFR
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Égalité entre les femmes et les hommes Programme n° 137 Justification au premier euro PLR 2021 -->
 
 ### Justification par action
 
@@ -4188,7 +4072,6 @@ L’exécution au 31 décembre 2021 sur l’action 21 s’élève à 42 083 577
 L’écart avec la LFI, de 2,8 M€ en AE et 3,4 M€ en CP, s’explique notamment par l’ouverture de crédits de fonds de concours à hauteur de +0,8 M€, par des reports de crédits (+0,2 M€ en AE et +0,5 M€ en CP), ainsi que par différents mouvements internes réalisés en gestion.
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Égalité entre les femmes et les hommes Programme n° 137 127 -->
 
 Au niveau central, la consommation des crédits s’élève à 17 271 286 € en AE et 10 700 412 € en CP correspondant principalement :
 
@@ -4247,7 +4130,6 @@ Les actions conduites par les 98 CIDFF agréés, ayant pour mission principale d
 Les domaines d’information portent plus particulièrement sur le droit de la famille (rupture de couple, modalités d’exercice de l’autorité parentale, pensions alimentaires…) et la lutte contre les violences sexistes et sexuelles.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Égalité entre les femmes et les hommes Programme n° 137 Justification au premier euro PLR 2021 -->
 
 Les crédits alloués aux Établissements d’information, de consultation et de conseil familial (EICCF) - Espaces de vie affective, relationnelle et sexuelle (EVARS), ont été consommés à hauteur de 3,2 M€. Les EICCF-EVARS sont des services spécifiques contribuant, aux côtés des centres de planification et d’éducation familiale (CPEF) placés sous la compétence des conseils départementaux, à informer et à accompagner les personnes en matière de vie affective, relationnelle et sexuelle. Une enquête menée au niveau national permet de recenser 154 structures agréées ou en préfiguration ainsi que leur financement. Son exploitation permet de disposer de données chiffrées plus fines pour les financements octroyés ainsi que d’une cartographie des associations agréées et d’un diagnostic en matière de maillage territorial.
 
@@ -4270,7 +4152,6 @@ Les crédits consacrés à la problématique de lutte contre la prostitution et 
 Parmi le public pris en charge par les associations, certaines personnes ont pu s’inscrire dans un parcours de sortie de la prostitution et d’insertion sociale et professionnelle autorisé par le préfet et mis en œuvre par des associations agréées à cet effet. La personne en situation de prostitution bénéficie d’un accompagnement et d’une prise en charge globale ayant pour finalité l’accès à des alternatives à la prostitution. L’entrée dans le dispositif conditionne l’ouverture de droits spécifiques en matière d’accès au séjour pour les personnes étrangères et la perception, le cas échéant, d’une aide financière (AFIS). Au 31 décembre 2021, 119 associations étaient agréées pour la mise en œuvre du parcours de sortie de la prostitution. 88 commissions départementales étaient en activité sous l’autorité des préfets et 446 parcours de sortie de la prostitution ont été autorisés par décision préfectorale, contre 400 en décembre 2020. En 2021, 456 personnes ont bénéficié de l’AFIS, aide financière accordée sous certaines conditions dans le cadre des parcours de sortie de la prostitution. Des fonds ont été aussi alloués à diverses autres actions de lutte contre la prostitution à hauteur de 0,7 M€ (actions de formation des professionnels intervenant sur ce champ, actions de sensibilisation des jeunes en établissement scolaire ou actions de communication auprès du grand public…).
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Égalité entre les femmes et les hommes Programme n° 137 129 -->
 
 [1] A noter, la FNCIDFF ayant modifié en 2020 son outil statistique, les données d’activité de l’année 2021 ne peuvent être comparées à celles des années précédentes. La nouvelle application statistique permet de mesurer plus précisément l’activité quantitative et qualitative des CIDFF. Cinq indicateurs sont récoltés : le nombre de personnes informées individuellement, le nombre d’entretiens effectués, le nombre de demandes traitées, le nombre de femmes accompagnées dans le cadre d’un suivi violences ou dans le cadre d’un suivi à l’emploi et le nombre d’informations collectives organisées par le CIDFF.
 
@@ -4309,7 +4190,6 @@ Les dépenses de l’action 22 s’élèvent à 5 598 736 € en AE et 5 577 
 Un montant de 1,1 M€ a été consacré à la mixité et l’entreprenariat des femmes en 2021.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Égalité entre les femmes et les hommes Programme n° 137 Justification au premier euro PLR 2021 -->
 
 Ces crédits contribuent au financement d’associations favorisant l’égalité professionnelle entre les femmes et les hommes, en termes d’insertion sur le marché de l’emploi, d’accès à la formation, de déroulement de carrière ou encore d’articulation entre les temps de vie professionnelle et personnelle. Ces crédits visent également à soutenir des actions de lutte contre les stéréotypes de sexe à l’école, dans l’enseignement supérieur et sur le marché du travail, à favoriser la mixité femmes-hommes dans les métiers à prédominance féminine ou masculine et à accroître le nombre de femmes créatrices d’entreprise.
 
@@ -4352,7 +4232,6 @@ Dans le but de dynamiser la déclinaison territoriale de l’accord-cadre signé
 - Faciliter le retour à l’emploi des femmes en agissant sur les freins spécifiques.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Égalité entre les femmes et les hommes Programme n° 137 131 -->
 
 Par ailleurs, dans l’objectif de faire progresser le nombre de femmes entrepreneures en France, l’accord-cadre en faveur de l’entrepreneuriat des femmes a été renouvelé en février 2021 pour une durée de 3 ans. Ce plan mobilise les acteurs territoriaux à travers les plans d’actions régionaux à l’entrepreneuriat par les femmes, ainsi que les associations et les banques, autour de quatre ambitions :
 
@@ -4393,7 +4272,6 @@ Des actions variées sont mises en œuvre telles que :
 - Un projet « Héroïnes » réalisé en faveur des femmes des quartiers politique de la ville est porté par l’association Noyon’ Elles ;
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Égalité entre les femmes et les hommes Programme n° 137 Justification au premier euro PLR 2021 -->
 
 - Des actions de maraude via une expérimentation de l’application App-elles réalisée en Seine-Maritime ;
 
@@ -4428,7 +4306,6 @@ Des actions en faveur de la santé des femmes sont mises en œuvre, notamment :
 - Pour mettre fin aux mutilations sexuelles féminines via la prévention et la sensibilisation (ex. : Orchidées rouges, Nouvelle-Aquitaine ; Association Acza, Bretagne) ;
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Égalité entre les femmes et les hommes Programme n° 137 133 -->
 
 - En soutien à des actions d’informations en matière de santé sexuelle, complémentaires aux EVARS ou dans les départements non pourvus (ex. : Ton plan à toi, FR MFPF Nouvelle-Aquitaine ; promotion de la prévention et du bien-être pour les femmes précaires ou victimes de violences, Normandie, Occitanie) ;
 
@@ -4476,7 +4353,6 @@ Dans le domaine des responsabilités partagées :
 Cette action finance les dépenses de communication et de sensibilisation portées par le programme.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Égalité entre les femmes et les hommes Programme n° 137 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p134-t152 pages=134 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4505,7 +4381,6 @@ L’exécution 2021 sur cette action, qui s’élève à 838 315 € en AE et 
 - Au titre des dépenses de fonctionnement courant des délégations régionales aux droits des femmes et à l’égalité (DRDFE) les dépenses s’élèvent à 59 295 € en AE et 72 542 € en CP.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Égalité entre les femmes et les hommes Programme n° 137 135 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -4543,7 +4418,6 @@ L’exécution 2021 sur cette action, qui s’élève à 838 315 € en AE et 
 # PROGRAMME 124 : Conduite et soutien des politiques sanitaires et sociales
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -4582,7 +4456,6 @@ Cette réforme de grande ampleur a induit des transferts d’emplois nombreux ve
 Or, pour différentes raisons, et notamment compte tenu de l’absence d’obligation faite aux agents de suivre leurs missions dans les ministères d’accueil, tous les agents concernés n’ont pas rejoint leur poste pourtant transféré budgétairement vers les ministères précités.
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2021 Conduite et soutien des politiques sanitaires et sociales Bilan stratégique Programme n° 124 139 -->
 
 C’est pourquoi des arbitrages interministériels ont été sollicités et ont permis que le plafond d’emplois (et la masse salariale afférente) soit abondé à hauteur de 116 ETPT pour permettre au programme 124 d’absorber ces sureffectifs et ces inadéquations budgétaires.
 
@@ -4613,7 +4486,6 @@ Ils ont également permis le financement de dépenses supplémentaires de commun
 Enfin, les moyens informatiques ont également été abondés, le déploiement du travail à distance en particulier (téléphonie, audio et web conférences, achat de matériel nomade, etc.) ayant généré un surcoût évalué à environ 4  M€ en AE et presque 6 M€ en CP.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Bilan stratégique PLR 2021 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -4638,7 +4510,6 @@ Enfin, les moyens informatiques ont également été abondés, le déploiement d
 ##### INDICATEUR 3.1 : Écart moyen entre les dates de mise à disposition ayant fait l'objet d'un engagement et les dates effectives de mise à disposition de statistiques
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2021 Conduite et soutien des politiques sanitaires et sociales Objectifs et indicateurs de performance Programme n° 124 141 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -4694,7 +4565,6 @@ Source des données :
 Direction des ressources humaines (DRH) / Département de la qualité de vie au travail, santé sécurité au travail et médecine de prévention / Mission accidents, maladies et instances médicales
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Objectifs et indicateurs de performance PLR 2021 -->
 
 Mode de calcul :
 
@@ -4725,7 +4595,6 @@ Les ministères sociaux poursuivent leur politique volontariste en matière d’
 La cible légale fixée à 6% reste la cible prévisionnelle à atteindre, a minima, pour la DRH.
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2021 Conduite et soutien des politiques sanitaires et sociales Objectifs et indicateurs de performance Programme n° 124 143 -->
 
 L’atteinte de cette cible repose notamment sur l’action des référents handicap, nommés dans chaque direction d’administration centrale ou dans les  directions régionales. Ils sont  en charge du suivi personnalisé des personnes déclarées en situation de handicap. Ils ont également la mission de mettre en œuvre le plan d’action et de renseigner et guider tout agent en vue de faciliter la cohésion des équipes grâce à des actions de sensibilisation sur les différents handicaps. Cette dernière action pourrait également améliorer la compréhension du dispositif  « reconnaissance de la qualité de travailleurs handicapés » (RQTH) et donc d’en augmenter le nombre. Elle se fonde également sur une politique de recrutements via la voie dérogatoire de l’art 27 de la loi du 11 janvier 1984. Ainsi, chaque année, 6% des postes ouverts par concours sont accessibles aux personnes en situation de handicap par voie contractuelle. Le recrutement des apprentis ou alternants a fait également l’objet de mesures spécifiques en faveur des personnes handicapées.
 
@@ -4767,7 +4636,6 @@ Le numérateur couvre également les coûts internes (titre 2) de support et de 
 Conformément à la méthodologie interministérielle, le dénominateur est établi à partir de l’inventaire des comptes nominatifs de messagerie.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### INDICATEUR
 
@@ -4838,7 +4706,6 @@ A compter de 2016, les règles appliquées pour la mesure des économies achats 
 La conférence des achats de l’État du 19 novembre 2018 a validé de nouvelles modalités d’imputation des résultats d’efficience économique des achats publics. Le principe retenu consiste désormais à comptabiliser des économies achat réalisées selon une logique de valorisation de la performance de l’acheteur (imputation au profit du service porteur de la démarche achat concernée) et d’abandonner la logique de suivi budgétaire qui prévalait jusqu’à présent (imputation au profit du service effectuant la dépense). Ainsi, une économie achat réalisée sur un marché interministériel porté par la Direction des achats de l’État (DAE) sera enregistrée sur le compte de la DAE et non plus sur les comptes des ministères utilisant le dit marché.
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2021 Conduite et soutien des politiques sanitaires et sociales Objectifs et indicateurs de performance Programme n° 124 145 -->
 
 #### INDICATEUR
 
@@ -4890,7 +4757,6 @@ Ainsi, la réalisation 2021 du ratio d’efficience bureautique s’établit à 
 Hors crise sanitaire, le ratio 2021 s’établit à 1869€. Ce niveau a augmenté du fait de la pérennisation de certaines dépenses initiées à l’occasion de la crise sanitaire, afin de permettre un télétravail quasi-généralisé. Désormais, les PC fixes (environ 300 € l’unité) sont remplacés par des PC portables (environ 950 € l’unité) dans le cadre du travail à distance, et le parc de smartphones à remplacer est plus important compte-tenu du nombre d’agents maintenant équipés. Par conséquent le cycle du renouvellement standard du parc bureautique présente un coût plus important qu’avant la crise.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Objectifs et indicateurs de performance PLR 2021 -->
 
 Dans une moindre mesure, le ratio hors crise sanitaire a par ailleurs été impacté sur l’exercice 2021 de restes à payer 2020 sur des dépenses de téléphonie mobile suite à un litige avec le fournisseur.
 
@@ -4921,7 +4787,6 @@ En 2020, la DAE a engagé une nouvelle réflexion pour identifier les potentiels
 En outre, le système d’information des achats de l’État a été déployé en pleine crise sanitaire. Initier des sessions de formation sans disposer des outils e-formations adaptés n’a pas permis de sécuriser au mieux l’appropriation de l’application des achats de l’État (APPACH). La professionnalisation est toujours en cours dans un contexte de contraintes sanitaires sans disposer de supports mis à jour au regard des nombreuses évolutions déployées pour enrichir le noyau applicatif et pour corriger des imperfections transactionnelles ou des dysfonctionnements dans les flux d’interface entre l’application Plateforme des achats de l’État (PLACE) et l’application de gestion financière de l’État CHORUS.
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2021 Conduite et soutien des politiques sanitaires et sociales Objectifs et indicateurs de performance Programme n° 124 147 -->
 
 L’attente des conclusions du PAE et le besoin de sécuriser l’appropriation du système d’information n’ont pas permis de collecter les données utiles sur la période 2021.
 
@@ -4964,7 +4829,6 @@ En 2021, la cible de 0 jour entre la date prévue et la date réelle de mise à 
 Pour un quart des livrables, la date prévue initialement n’a pu être respectée, en raison notamment de la crise sanitaire qui a perturbé les opérations de production. Le retard n’excède pas en général deux à trois semaines. Les utilisateurs ont été informés des modifications du calendrier de diffusion.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ## Présentation des crédits
 
@@ -5007,7 +4871,6 @@ Pour un quart des livrables, la date prévue initialement n’a pu être respect
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Conduite et soutien des politiques sanitaires et sociales Programme n° 124 149 -->
 
 <!-- tableau id=p149-t136 pages=149 lignes="Prévision LFI 2021|Consommation 2021" -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -5081,7 +4944,6 @@ Pour un quart des livrables, la date prévue initialement n’a pu être respect
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p150-t433 pages=150 lignes="Prévision LFI 2020|Consommation 2020" -->
 - **Titre** : 2020 / CRÉDITS DE PAIEMENT
@@ -5117,7 +4979,6 @@ Pour un quart des livrables, la date prévue initialement n’a pu être respect
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Conduite et soutien des politiques sanitaires et sociales Programme n° 124 151 -->
 
 <!-- tableau id=p151-t152 pages=151 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -5157,7 +5018,6 @@ Pour un quart des livrables, la date prévue initialement n’a pu être respect
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -5209,7 +5069,6 @@ Pour un quart des livrables, la date prévue initialement n’a pu être respect
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Conduite et soutien des politiques sanitaires et sociales Programme n° 124 153 -->
 
 <!-- tableau id=p153-t164 pages=153 -->
 - **Titre** : ARRÊTÉS DE REPORT DE FDC
@@ -5259,7 +5118,6 @@ Pour un quart des livrables, la date prévue initialement n’a pu être respect
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p154-t136 pages=154 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -5270,7 +5128,6 @@ Pour un quart des livrables, la date prévue initialement n’a pu être respect
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2021 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 155 -->
 
 ## Justification au premier euro
 
@@ -5325,7 +5182,6 @@ Pour un quart des livrables, la date prévue initialement n’a pu être respect
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLR 2021 -->
 
 Aucun changement n’est intervenu entre le PLF 2021 et la LFI 2021 sur les crédits du Programme 124.
 
@@ -5362,7 +5218,6 @@ Le solde des mouvements intervenus au titre de l’exercice 2021 s’élève à 
 - du programme 219 « Sport » de la mission « Sport, jeunesse et vie associative », destiné au financement des délégués syndicaux Jeunesse et Sport, pour un montant de -151 548€. Ce transfert n'a pas donné lieu à des mouvements d'ETPT dans la mesure où le programme cible n'accueille pas de titre 2 (conseillers techniques sportifs et agence du sport);
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2021 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 157 -->
 
 - du programme 214 « Soutien de la politique de l’éducation nationale », destiné au financement de la prise en charge par le ministère de l’éducation nationale, de la jeunesse et des sports, d’agents relevant des ministères sociaux pour -14 ETPT et un montant de – 1 175 155€.
 
@@ -5401,7 +5256,6 @@ Tout d’abord, des transferts sont intervenus dans le cadre de refacturations d
 - 199 266 € en AE et CP au titre des liens réseaux capillaires DDI et d’autres prestations du Réseau interministériel de l’État (RIE) des sites mutualisés ;
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLR 2021 -->
 
 - un transfert de 45 571 € en AE et CP au titre du projet « démarches simplifiées »visant à faciliter la dématérialisation des démarches à faible et moyenne volumétrie sous la forme d’une application Open source ;
 
@@ -5454,7 +5308,6 @@ Les décrets 2021-830 et 2021-831 du 28 juin 2021 ont porté transfert ou vireme
 - 60 000 € en AE et CP en provenance du programme 175 « Patrimoines » au titre du cofinancement du projet Archifiltre) ;
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2021 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 159 -->
 
 - 15 000 € en provenance du programme 218 « Conduite et pilotage des politiques économique, financière et industrielle » au titre de la mise à jour de l’intranet des D(R)EETS ;
 
@@ -5497,7 +5350,6 @@ Le programme 124 a en outre bénéficié en 2021 du report de crédits budgétai
 A été rattaché par voie de fonds de concours un total de 1 890 803€ en AE et CP. Le détail par fonds de concours est précisé dans la partie « origine et emploi des fonds de concours et attributions de produits ».
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLR 2021 -->
 
 ###### Hors titre 2
 
@@ -5548,7 +5400,6 @@ En 2021, sept fonds de concours destinés à financer des dépenses hors titre 2
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2021 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 161 -->
 
 <!-- tableau id=p161-t174 pages=161 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -5590,7 +5441,6 @@ En fin de gestion 2021, la réserve de précaution a fait l’objet d’un dége
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p162-t127 pages=162 -->
 - **Unité** : (en ETPT)
@@ -5634,7 +5484,6 @@ La correction technique de 425 ETPT correspond à l’écart entre l’incidenc
 L’écart au plafond 2021 consolidé (après LFR et transferts en gestion) s’établit donc à -26  ETPT, soit 0,5 % du plafond autorisé.
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2021 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 163 -->
 
 <!-- tableau id=p163-t149 pages=163 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -5685,7 +5534,6 @@ Plusieurs facteurs expliquent cette sur exécution du schéma d'emplois:
 De manière générale, en 2021, comme en 2020, les processus de mobilité (recrutements) ont été fortement limités par l’effet de la crise sanitaire.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLR 2021 -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -5727,7 +5575,6 @@ La cellule de crise du ministère des solidarités et de la santé a été maint
 Les effectifs inscrits dans la catégorie « Autres » correspondent aux élèves des métiers sanitaires et sociaux inscrits en formation initiale à l’École des hautes études en sante publique (EHESP).
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2021 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 165 -->
 
 <!-- tableau id=p165-t136 pages=165 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -5771,7 +5618,6 @@ Nombre d’apprentis pour l’année scolaire 2020-2021 : 99.
 Le ministère a encore augmenté sa participation à la politique de formation en matière d’apprentissage, avec 99 apprentis pour l'année scolaire 2020-2021, contre 88 durant la période précédente.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p166-t136 pages=166 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -5831,7 +5677,6 @@ Les prestations sociales et allocations diverses versées en 2021 s'élèvent à
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2021 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 167 -->
 
 ##### Socle Exécution 2020 retraitée
 
@@ -5878,7 +5723,6 @@ Le coût global correspond au coût moyen par agent, hors catégorie 23, constat
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLR 2021 -->
 
 Une seule mesure catégorielle a été exécutée en 2021, il s'agit de la mise en œuvre du protocole relatif aux parcours professionnels, aux carrières et aux rémunérations (PPCR) au titre de 2021, pour un montant de 0,17 M€ hors CAS Pensions.
 
@@ -5912,7 +5756,6 @@ Ces dépenses se décomposent selon le schéma suivant :
 - 439 362 € pour le poste Autres qui correspond à l’accompagnement et l’amélioration des conditions de travail des travailleurs handicapés (par exemple frais de transport et aménagement des postes de travail) et aux autres dépenses d’action sociale.
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2021 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 169 -->
 
 <!-- tableau id=p169-t164 pages=169 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -5946,7 +5789,6 @@ Ces dépenses se décomposent selon le schéma suivant :
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 +reports 2020 +mouvements réglementaires +FdC +AdP +fongibilité asymétrique +LFR
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLR 2021 -->
 
 ### Justification par action
 
@@ -5994,7 +5836,6 @@ L’action 10 a en effet dû porter deux dépenses qui n’étaient pas budgét�
 - +7 M€ en AE et +1 M€ en CP au titre du Ségur du numérique, financés exclusivement par des crédits issus de fonds de concours.
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2021 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 171 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -6037,7 +5878,6 @@ En effet, l’essentiel des crédits de fonctionnement courant des services déc
 - en premier lieu, en 2017, les crédits de fonctionnement courant des DR(D)JSCS de métropole ont été transférés en base au programme 333 « Moyens mutualisés des administrations déconcentrées », dans le cadre de la mutualisation des moyens de fonctionnement généraux des services de l’État placés sous l’autorité des préfets ;
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLR 2021 -->
 
 - en second lieu, les crédits de fonctionnement courant des DJSCS de la Martinique, de la Guadeloupe, de Mayotte et de la Réunion ont été transférés en base en LFI 2020 au nouveau programme 354 « Administration territoriale de l’État » (fusionné avec l’ex-programme 333) ;
 
@@ -6091,7 +5931,6 @@ En administration centrale, les dépenses de contentieux s’élèvent en 2021 �
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2021 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 173 -->
 
 En 2021 les dépenses concourant à améliorer la performance de la sécurité sociale s’élèvent à 250 047€ en AE et 297 933€ en CP. Il s’agit notamment :
 
@@ -6139,7 +5978,6 @@ Depuis 2018, les crédits destinés aux infrastructures, ainsi qu’à la bureau
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLR 2021 -->
 
 ##### Les dépenses inscrites sur l’action 11 en 2021 s’élèvent à 70,98 M€ en AE et 66,11 M€ en CP, supérieure de +12,5 M€ en AE et +7,6 M€ en CP aux crédits prévus en LFI. Cet écart a été couvert par divers mouvements en gestion :
 
@@ -6182,7 +6020,6 @@ Enfin, la DNUM a été en appui permanent à la gestion opérationnelle de la cr
 - la Plateforme de suivi des médicaments en tension.
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2021 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 175 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -6227,7 +6064,6 @@ Les dépenses d’intervention sur l’action n° 11 s’élèvent en 2021 à 1 
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLR 2021 -->
 
 L’action n°12 porte l’ensemble des dépenses immobilières de l’administration centrale des secteurs santé/solidarités et travail/emploi (y compris des cabinets ministériels des ministères sociaux) et de la DCSTEP de Saint-Pierre et Miquelon.
 
@@ -6268,7 +6104,6 @@ L’écart constaté (-49 M€ en AE et -8,9 M€ en CP) par rapport aux créd
 Ces crédits couvrent les dépenses de loyers et de charges locatives prévues dans le cadre de baux privés. En 2021, elles concernent exclusivement l’administration centrale.
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2021 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 177 -->
 
 Comme expliqué ci-dessus, le transfert au 01/01/2021 du bail des locaux de l’avenue de France, site hébergeant les services chargés de la jeunesse et des sports, vers le programme 214 « Soutien de la politique de l’éducation nationale, de la jeunesse et des sports » du ministère de l’Éducation nationale, de la Jeunesse et des Sports a conduit à un désengagement du bail sur le programme 124 et a généré des retraits d'engagement à hauteur de – 33 M  € en AE.
 
@@ -6316,7 +6151,6 @@ La consommation constatée concerne :
 L’action n°14 couvre les dépenses de communication des services de l’administration sanitaire et sociale. Elles sont effectuées par la Délégation à l’information et à la communication (DICOM) des ministères sociaux.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p178-t172 pages=178 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6355,7 +6189,6 @@ Il s'agit des prestations nécessaires à la continuité de l’activité : la p
 L’essentiel de la dépense sur le champ sanitaire a eu pour objet l’accompagnement de la crise liée au COVID-19. La communication de crise sur les gestes barrières et stratégie TAP (tester, alerter, protéger) s’est poursuivie en 2021. Cette communication vise à faire adopter aux Français les comportements qui permettent de lutter contre l’épidémie. En 2021, le ministère a donné la priorité à la communication pour inciter les Français à se faire vacciner, en s’adaptant au rythme de la stratégie vaccinale et à l’état de l’opinion. Parallèlement aux campagnes médias, le ministère déploie en continu une stratégie d’information sur les réseaux sociaux afin de faire la pédagogie de la vaccination et de la stratégie vaccinale. Les surcoûts bruts directement liés à la crise sanitaire ont été estimés pour la DICOM à 8,9 M€ en AE et 7,5 M€ en CP. Leur chiffrage aurait considérablement été accru si une réquisition des médias publics n’avait pas pu être mise en œuvre pour assurer la diffusion des spots télé et radio et si les médias non assujettis à la réquisition n’avaient pas participé volontairement à leur diffusion.
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2021 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 179 -->
 
 Le reste de la dépense a porté principalement sur l’organisation d’évènements comme les "Assises de la santé mentale et de la psychiatrie" des 27 et 28 septembre 2021 et le Sommet mondial sur la santé mentale accueilli à Paris les 5 et 6 octobre 2021.
 
@@ -6392,7 +6225,6 @@ Une campagne de sensibilisation et de lutte contre l’exposition des mineurs à
 Une campagne média et hors média a été menée pour accompagner et faire connaître l'action de la Commission indépendante sur l’inceste et les violences sexuelles faites aux enfants (CIIVISE). La CIIVISE a pour mission d’identifier et préconiser des solutions pour améliorer la protection des enfants à partir du vécu des victimes et de leurs proches.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLR 2021 -->
 
 Une campagne média et hors-média de sensibilisation au syndrome du bébé secoué a été préparée au dernier trimestre 2021 pour un lancement en janvier 2022. Cette campagne, ciblant principalement les parents de nouveau-nés, ainsi que les professionnels de la sphère médico-sociale et du secteur de la petite enfance a reposé sur la diffusion d’un film.
 
@@ -6436,7 +6268,6 @@ Ces crédits sont portés exclusivement par la Délégation aux affaires europé
 - un arrêt quasi total des déplacements à l’étranger, ainsi que des colloques, séminaires et réunions en présentiel.
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2021 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 181 -->
 
 Durant l’exercice 2021, la DAEI a poursuivi son activité prioritaire axée sur les enjeux / les effets / les impacts de cette crise sanitaire à l’international à la demande notamment des deux cabinets ministériels (travail – santé), de la Task-Force « vaccins » et de la direction de crise placée auprès du secrétaire général.
 
@@ -6485,7 +6316,6 @@ L’écart constaté (-0,65 M€ en AE et CP) sur les crédits d’intervention
 S’agissant des autres dépenses d’intervention exécutées sur l’action n°15, pour un montant de 2 762 066 € en CP, la consommation des crédits se situe à un niveau très proche des montants inscrits en LFI 2021, réserve de précaution déduite.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLR 2021 -->
 
 Elles correspondent au financement de contributions volontaires à différents programmes de coopération prévus par des conventions pluriannuelles, à savoir principalement :
 
@@ -6533,7 +6363,6 @@ Cette action regroupe les dépenses de production de statistiques, études et re
 La consommation s’est élevée en 2021 à 13 459 883€ en AE et 13 871 196€ en CP.
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2021 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 183 -->
 
 L’écart constaté (+1,3 M€ en AE et 2,5 M€ en CP) par rapport aux crédits prévus en LFI se justifie notamment par l’exécution de projets financés par des crédits fonds de concours (FDC). Il s’agit principalement :
 
@@ -6586,7 +6415,6 @@ En administration centrale, ces dépenses ont concerné :
 - recueillir des indicateurs sur la mise en œuvre des politiques nationales et le suivi des activités de soins soumises à autorisation.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLR 2021 -->
 
 - la réalisation d’une étude qualitative basée sur un corpus d’entretiens semi-directifs auprès de personnes éligibles à la complémentaire santé solidaire (C2S), en articulant deux problématiques de recherche :
 
@@ -6630,7 +6458,6 @@ Les dépenses d’intervention des services déconcentrés s’élèvent quant �
 Cette action recouvre la subvention pour charges de service public versée aux agences régionales de santé (ARS).
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2021 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 185 -->
 
 <!-- tableau id=p185-t152 pages=185 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6674,7 +6501,6 @@ Constitués des personnels mettant en oeuvre les politiques sociales et de sant�
 <!-- /tableau -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p186-t178 pages=186 -->
 - **Titre** : ACTION 20 – Personnels mettant en oeuvre les politiques pour les droits des femmes
@@ -6711,7 +6537,6 @@ Constitués des personnels mettant en oeuvre les politiques pour les droits des 
 Constitués des personnels mettant en oeuvre les politiques de la ville, du logement et de l’hébergement, les effectifs de l’action 21 s’élèvent à 688 ETPT annuels, soit 13,5% des emplois consommés en 2021.
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2021 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 187 -->
 
 <!-- tableau id=p187-t152 pages=187 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6749,7 +6574,6 @@ Constitués des personnels transversaux et de soutien, les effectifs de l’acti
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p188-t161 pages=188 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 23 – Politique des ressources humaines
@@ -6795,7 +6619,6 @@ Le dispositif d’accompagnement des services déconcentrés initialement prévu
 Le chiffre de 15 283 € est une erreur d’imputation. Il s’agit en réalité d’une dépense relevant du titre 3.
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2021 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 189 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -6840,7 +6663,6 @@ Un dispositif d’appui aux réorganisations et aux évolutions managériales en
 Les dépenses d’intervention s’élèvent en 2021 à 33 132 € en AE et 33 132 € en CP et correspondent à des subventions versées à diverses associations culturelles et sportives au titre de l’action sociale, par les services déconcentrés.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Justification au premier euro PLR 2021 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -6885,7 +6707,6 @@ Les dépenses d’intervention s’élèvent en 2021 à 33 132 € en AE et 33 
 L'exercice 2021, comme l’exercice 2020, a été marqué par la crise sanitaire qui a fortement mobilisé les ARS. Le renfort de 500 ETP attribué fin 2020, initialement prévu pour durer jusqu’en juillet 2021 a finalement été prolongé jusqu’à la fin de l’année 2021. Le plafond d’emplois a été porté à 8 473 ETPT en loi de finances rectificative sous l’effet du prolongement des renforts Covid (+184 ETPT).
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2021 Conduite et soutien des politiques sanitaires et sociales Justification au premier euro Programme n° 124 191 -->
 
 En exécution, le plafond d’emplois des ARS est sous-exécuté à hauteur de 174 ETPT. Au-delà d’une vacance frictionnelle liée aux mouvements de personnel, cette sous-exécution du plafond d’emplois s’explique également par les effets de la crise en termes de mouvement de personnel, et notamment en termes de recrutements. Les renforts obtenus pour la gestion de la crise COVID ont en revanche été exécutés à 100 %.
 
@@ -6910,7 +6731,6 @@ A noter que l’effectif inscrit dans la colonne « ETPT rémunérés par ce pr
 La réalisation du schéma d’emplois tient compte de la prolongation des 500 ETP obtenus en renforts pour la gestion de la crise sanitaire. Ces emplois, souvent en CDD, peuvent être interrompus en fin d’année (avant d’être renouvelés en début d’année suivante), ce qui peut conduire à une baisse faciale des effectifs au 31 décembre, et donc expliquer une partie du schéma d’emploi négatif constaté.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Opérateurs PLR 2021 -->
 
 ## Opérateurs
 
@@ -6933,7 +6753,6 @@ En 2021 comme en 2020, du fait de la nature de leurs missions et en lien avec le
 Par ailleurs, les ARS sont très impliquées dans la mise en œuvre du Ségur de la santé lancé en 2020. L’ambition du Ségur de la santé se veut à la hauteur du rôle essentiel des soignants et des difficultés qu’ils rencontrent, que l’épidémie a une nouvelle fois mises en lumière. Le Ségur de la santé pose ainsi des objectifs ambitieux qui devront trouver leur application dans tous les territoires : valorisation des soignants et des carrières en santé, politique d’investissement et de financement au service de la qualité de l’offre de soins, simplification des organisations et du quotidien des équipes de santé pour qu’elles se consacrent en priorité aux patients, fédération et coordination des acteurs de la santé dans les territoires, au service des usagers.
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2021 Conduite et soutien des politiques sanitaires et sociales Opérateurs Programme n° 124 193 -->
 
 Pour le financement de leurs dépenses de fonctionnement, les ARS perçoivent une subvention pour charges de service public de l’État inscrite à l’action 17 du programme 124 ainsi que des contributions des régimes obligatoires d’assurance maladie déterminées par arrêté des ministres chargés de la santé, de la sécurité sociale et de l’agriculture. Ces recettes permettent de couvrir les dépenses de personnel (85 % des dépenses), ainsi que celles de fonctionnement et d’investissement (15 %).
 
@@ -6970,7 +6789,6 @@ Dans le cadre de ces contrats, le partenariat avec les acteurs extérieurs à l�
 Enfin, le suivi des CPOM a également été adapté dès 2021 pour permettre un suivi de certains indicateurs liés à la crise (par exemple : doublement des capacités de réanimation…).
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Opérateurs PLR 2021 -->
 
 Le secrétariat général des ministères sociaux réunit mensuellement l’ensemble des acteurs du réseau des ARS dans le cadre d’un séminaire des directeurs généraux d’ARS. Par ailleurs, un dialogue budgétaire semestriel avec les ARS a été mis en œuvre ainsi qu’un contrôle de gestion visant à optimiser la répartition et l’utilisation des crédits budgétaires. Le renforcement du niveau départemental des agences, afin de permettre un meilleur maillage de leur action et une plus grande proximité avec les citoyens, a été traduit en objectifs stratégiques dans le cadre de la nouvelle génération de contrats pluriannuels d’objectifs et de moyens et par des mesures visant à valoriser fonctionnellement le positionnement des directeurs des délégations départementales des ARS.
 
@@ -6993,7 +6811,6 @@ La circulaire du Premier ministre datée du 13 novembre 2020 relative à la gest
 Opérationnel depuis janvier 2019 avec l’appui  du référent ministériel des achats des ministères sociaux, le groupement de commande regroupant les 18 ARS porte des marchés mutualisés pour des besoins spécifiques aux agences. Cette action vient en complément du travail en réseau des acheteurs. Cette structuration des achats constitue un réel levier de performance : par des gains d’achats sur certains marchés ; par une économie dans les moyens consacrés aux marchés (avec le lancement d’un marché pour 18 agences et non d’un marché par chacune d’entre elles) ; par une sécurisation des procédures au moyen d’un travail collaboratif inter-ARS ; par le traitement en commun de thématiques transversales. Deux dossiers majeurs ont été initiés en 2021 : l’appui des acheteurs au choix d’un nouveau système d’information budgétaire et comptable des ARS et la participation aux travaux dans le cadre de la coopération inter-ARS portés par les directeurs Généraux d’ARS.
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2021 Conduite et soutien des politiques sanitaires et sociales Opérateurs Programme n° 124 195 -->
 
 <!-- tableau id=p195-t149 pages=195 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -7040,7 +6857,6 @@ Le programme 162 finance des actions menées par les ARS :
 Le programme 157 finance deux dispositifs d’intervention (le dispositif « emplois accompagnés » et une partie des Centres Régionaux pour l’enfance et l’adolescence -CREAI) qui étaient inscrits, jusqu’au 1er janvier 2019, dans les budgets principaux des ARS. Désormais ces crédits sont intégrés au Fonds d’intervention régionale et pilotés via le budget annexe des ARS.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Opérateurs PLR 2021 -->
 
 Le programme 362 « Écologie » bénéficie à certaines ARS au titre du plan de relance pour la réalisation des travaux de rénovation thermique des bâtiments publics et principalement à l’ARS Occitanie (Bâtiment de la Délégation départementale du Gard).
 
@@ -7077,7 +6893,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2021 Conduite et soutien des politiques sanitaires et sociales Opérateurs Programme n° 124 197 -->
 
 <!-- tableau id=p197-t141 pages=197 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -7136,7 +6951,6 @@ En dehors de la subvention pour charges de service public versée par le program
 <!-- /tableau -->
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p198-t130 pages=198 -->
 - **Unité** : (en milliers d'euros)
@@ -7194,7 +7008,6 @@ En dehors de la subvention pour charges de service public versée par le program
 <!-- /tableau -->
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2021 Conduite et soutien des politiques sanitaires et sociales Opérateurs Programme n° 124 199 -->
 
 <!-- tableau id=p199-t127 pages=199 -->
 - **Unité** : (en milliers d'euros)
@@ -7251,7 +7064,6 @@ A noter que l’effectif inscrit  au niveau de la ligne " rémunérés par l'É
 # PROGRAMME 371 : Prise en charge par l'État du financement de l'indemnité inflation
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Prise en charge par l'Etat du financement de l'indemnité inflation Programme n° 371 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -7284,7 +7096,6 @@ Des indicateurs de performance ont été créés afin de suivre l’accès des p
 ##### INDICATEUR 2.1 : Nombre de bénéficiaires de l'indemnité inflation
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2021 Prise en charge par l'Etat du financement de l'indemnité inflation Objectifs et indicateurs de performance Programme n° 371 203 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -7316,7 +7127,6 @@ En application de l'article 13 du décret n°2021-1623 relatif aux modalités de
 200 M€ ont été reportés sur l’exercice 2022 afin notamment de permettre le versement à des bénéficiaires qui ne sont couverts par aucun organisme verseur identifié (en particulier certains travailleurs frontaliers, ou les artistes-auteurs) ou à des personnes éligibles qui n’en n’auraient pas bénéficié.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Prise en charge par l'Etat du financement de l'indemnité inflation Programme n° 371 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### OBJECTIF 2 – Contribuer à l'atténuation du choc d'inflation pour les ménages les plus modestes
 
@@ -7343,7 +7153,6 @@ Pour bénéficier de l’indemnité inflation, il est nécessaire de résider en
 Au 31 décembre 2021, l'indemnité inflation a été versée à 12 millions de bénéficiaires.   Cependant, les crédits consommés en 2021 visent également à prendre en charge les versements effectués entre janvier et mars 2022. Début mars, le total provisoire du nombre de bénéficiaires dans le champ du P371 était de 28 millions. Par ailleurs, seuls les bénéficiaires pour lesquels les versements ont été compensés par l’ACOSS sont ici comptabilisés. Les versements effectués par les caisses des régimes spéciaux de retraite ou par Pôle emploi sont ainsi pris en charge par d'autres programmes budgétaires.
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2021 Prise en charge par l'Etat du financement de l'indemnité inflation Présentation des crédits et des dépenses fiscales Programme n° 371 205 -->
 
 ## Présentation des crédits
 
@@ -7378,7 +7187,6 @@ Au 31 décembre 2021, l'indemnité inflation a été versée à 12 millions de b
 <!-- /tableau -->
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Prise en charge par l'Etat du financement de l'indemnité inflation Programme n° 371 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -7413,7 +7221,6 @@ Au 31 décembre 2021, l'indemnité inflation a été versée à 12 millions de b
 <!-- /tableau -->
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2021 Prise en charge par l'Etat du financement de l'indemnité inflation Présentation des crédits et des dépenses fiscales Programme n° 371 207 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -7435,7 +7242,6 @@ Au 31 décembre 2021, l'indemnité inflation a été versée à 12 millions de b
 <!-- /tableau -->
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Prise en charge par l'Etat du financement de l'indemnité inflation Programme n° 371 Justification au premier euro PLR 2021 -->
 
 ## Justification au premier euro
 
@@ -7472,7 +7278,6 @@ Au 31 décembre 2021, l'indemnité inflation a été versée à 12 millions de b
 Le programme 371 n’a pas été abondé par la LFI 2021 mais par la LFR2, à hauteur de 3,2  Md€. 0,2 Md€ ont été reportés sur l’exercice 2022 afin de couvrir la totalité des besoins de compensation mais aussi de permettre le versement à des bénéficiaires qui ne sont couverts par aucun organisme verseur identifié (en particulier certains travailleurs frontaliers).
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2021 Prise en charge par l'Etat du financement de l'indemnité inflation Justification au premier euro Programme n° 371 209 -->
 
 <!-- tableau id=p209-t164 pages=209 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -7506,7 +7311,6 @@ Le programme 371 n’a pas été abondé par la LFI 2021 mais par la LFR2, à ha
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 +reports 2020 +mouvements réglementaires +FdC +AdP +fongibilité asymétrique +LFR
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Prise en charge par l'Etat du financement de l'indemnité inflation Programme n° 371 Justification au premier euro PLR 2021 -->
 
 ### Justification par action
 

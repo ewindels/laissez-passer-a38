@@ -130,7 +130,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Plan de relance
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -149,7 +148,6 @@ Le programme 363 « Compétitivité » a pour ambition de servir la reconquête 
 ##### Si la responsabilité des deux programmes est centralisée sous l’autorité du ministre de l’Économie, des Finances et de la Souveraineté Industrielle, Énergétique et Numérique, la mise en œuvre effective des mesures qu’ils portent
 
 <!-- p. 9 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 9 -->
 
 relève in fine des services prescripteurs de la dépense. À ce titre, les différents ministères associés à la définition des dispositifs et à leur pilotage ont joué un rôle majeur, tout comme les opérateurs impliqués dans la mise en œuvre du plan ; l’échelon territorial a par ailleurs été mobilisé pour assurer la mise en œuvre d’une part importante des mesures en répondant au mieux aux besoins identifiés localement. Afin de garantir le déploiement rapide des dispositifs de relance, des délégations de gestion ont été établies entre les responsables de programme et les acteurs de la dépense, selon des modalités permettant à la fois d’exécuter les crédits de façon fluide, pour un impact rapide, et de rendre compte de l’utilisation des crédits, pour une traçabilité fine. La mission « Plan de relance » est, depuis 2024, tournée vers sa mise en extinction.
 
@@ -181,7 +179,6 @@ Les taux de consommation présentés correspondent, sur l’ensemble de la missi
 En propos liminaire, il est rappelé que l’exécution réelle constatée en 2025 se situe nécessairement en écart à la ressource totale ouverte sur l’ensemble de la mission, compte tenu de la spécificité des modalités de gestion de celle-ci et du choix politique qui a été fait d’ouvrir massivement les crédits de paiement dès 2021-2022 afin de ne pas entraver le bon déploiement du Plan. Ceci a conduit à un financement des annuités suivantes majoritairement par reports de crédits à partir de ces ouvertures en lois de finances, avec des reports dépassant le strict besoin projeté de l’année.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLRG – RAP – Budget général / Budget annexe -->
 
 En 2025, la ressource totale de la mission s’est établie à 144,9 M€ en AE et 3 953,4 M€ en CP, pour une exécution finale de -132,5 M€ en AE et 1 486,4 M€ en CP. L’exécution 2025 a été conforme aux prévisions et se caractérise par :
 
@@ -220,7 +217,6 @@ Les résultats de cette évaluation ex ante sont confirmés par l’évaluation 
 Le plan France relance aurait contribué à une reprise plus rapide de l’emploi en France en période post-covid, avec un effet concentré sur 2022-2023, qui s’estomperait progressivement à l’horizon 2027 : les créations d’emplois auraient atteint un pic en 2022, avec 350 000 emplois créés, avant de redescendre à 250 000 emplois créés en 2023. D’après le comité d’évaluation, les canaux « aides à l’emploi » et « aides à l’investissement » ont été les principaux contributeurs à ces créations d’emploi.
 
 <!-- p. 11 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 11 -->
 
 ##### [1] ce modèle offre une représentation synthétique des principales interactions économiques entre les agents institutionnels nationaux (ménages, entreprises et administrations publiques) et le reste, du monde en tenant compte des implications énergétiques ou climatiques
 
@@ -253,7 +249,6 @@ L’évaluation ex post de la réduction des émissions de CO2 liée à l’int�
 - s’agissant des soutiens à la décarbonation de l’industrie, une évaluation ex post des appels à projets de soutien à l’investissement en facteur de la chaleur renouvelable (BCIAT) montre que, sur la période 2009-2019 (où BCIAT existait déjà), les projets soutenus auraient effectivement mené à des investissements et les émissions des entreprises bénéficiaires auraient diminué (de 0,015 MtCO2eq par an et par établissement concerné).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -287,7 +282,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 13 -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION
 
@@ -331,7 +325,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE
 
@@ -373,7 +366,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 362 : Écologie
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -390,7 +382,6 @@ La rénovation énergétique constitue une première action majeure. Elle passe 
 La relance de l’investissement dans les infrastructures et mobilités vertes constitue un autre axe central de la relance de l’économie et de sa transformation vers une économie moins carbonée. Les infrastructures moins polluantes sont ainsi encouragées, avec une attention particulière portée sur les mobilités du quotidien : aménagements de réseaux cyclables, soutien au secteur ferroviaire et développement de transports collectifs constituent les trois piliers des nouvelles infrastructures financées dans le cadre du plan de relance. Le développement de la part modale des modes alternatifs à la route constitue un objectif en soi qui fait l’objet d’un suivi dédié. En outre, l’achat de véhicules propres est soutenu de façon accrue, grâce au bonus automobile et à la prime à la conversion. L’effort de renouvellement du parc automobile de l’État engagé dès 2020 est également amplifié et poursuivi sur ce programme (police nationale, gendarmerie, pénitentiaire et douanes), afin qu’il soit moins polluant. Il est attendu de l’ensemble de ces mesures une accélération de la réduction des émissions moyennes de CO2 des véhicules neufs. Par ailleurs, pour répondre au besoin du maintien en bon état des écosystèmes terrestres, littoraux, maritimes et aquatiques, de manière à permettre aux territoires de s’adapter aux effets du changement climatique et d’être plus résilients, le programme « Écologie » intervient en faveur de la biodiversité et de la lutte contre l’artificialisation des sols. Cette action a pour objectif de réaliser des opérations de réparation écologique et d’aider les territoires et les filières dans leur transition écologique. Ces projets peuvent comprendre l’adaptation d’infrastructures routières et ferroviaires, des conurbations ou des barrages, des actions de désimperméabilisation et de désartificialisation. Un fonds en particulier finance des opérations de recyclage des friches urbaines et industrielles. L’objectif de cette action est également d’aider les collectivités territoriales à construire plus dense en versant une prime aux maires accordant des permis de construire permettant de limiter l’artificialisation et l’étalement urbain. Si l’Outre-mer peut bénéficier de l’ensemble des mesures, une partie des moyens de cette action est spécifiquement consacrée à l’Outre-mer, au titre du renforcement des infrastructures antisismiques aux Antilles (en priorité les hôpitaux et bâtiments publics), ou encore de la modernisation des réseaux d’eau.
 
 <!-- p. 17 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 17 -->
 
 Dans un contexte où les enjeux environnementaux et climatiques sont majeurs pour notre agriculture, il importe également d’accélérer la transition de notre modèle agricole vers des systèmes plus résilients : l’importance de notre souveraineté alimentaire, qui se traduit notamment par le plan protéines, ou encore les demandes pour des produits locaux, qui se retrouvent dans le développement d’une alimentation saine, sûre, durable, de qualité et locale dans les cantines scolaires des petites communes, ou encore au travers des projets alimentaires territoriaux (PAT), n’ont fait que confirmer ce besoin. L’effort d’investissement dans le renouvellement des agroéquipements ainsi que sur le secteur forestier vise à contribuer à une modernisation et une transformation durable du secteur ainsi qu’à la réduction de la pollution. Une attention particulière est enfin portée sur l’élevage et le bien-être animal. Le renforcement de la performance environnementale et sociale du secteur agricole s’étend aux activités de pêche et de culture marine, avec des mesures spécifiques intégrées à une action dédiée à la mer. Celle-ci vise également à soutenir le développement de solutions vertueuses dans l’ensemble des dimensions du développement durable, par une action ciblée sur la modernisation d’infrastructures et d’équipements portuaires ainsi que la flotte de navires des affaires maritimes. Enfin, les moyens déployés par ce programme ont pour objectif d’appuyer le développement d’énergies et de technologies vertes : la stratégie hydrogène incarne cet investissement dans les énergies de demain ; cet appui se traduit aussi par le soutien apporté à des filières stratégiques telles que le nucléaire, l’aéronautique et l’automobile. L’accompagnement des entreprises dans la transition écologique passe aussi par la décarbonation de l’industrie, avec un accompagnement dans l’électrification et la transition vers l’utilisation de procédés moins énergivores par le biais d’appels à projets, ou encore le soutien à l’économie circulaire et aux circuits courts. L’année 2025 est la dernière année d’existence de la mission « Plan de relance » au sein du budget général de l’État. A compter de 2026, le programme 362, nommé « Écologie – mise en extinction du plan de relance », sera rattaché à la mission « Écologie, développement et mobilités durables » jusqu’à son extinction définitive.
 
@@ -413,7 +404,6 @@ Dans un contexte où les enjeux environnementaux et climatiques sont majeurs pou
 ##### INDICATEUR 4.1 : Émissions moyennes de CO2 des véhicules neufs
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -445,7 +435,6 @@ En 2025, la ressource totale du programme 362 s’est établie à 21,1 M€ en A
 En AE, l’exécution négative affichée sur le programme est essentiellement liée à la comptabilisation de retraits d’engagements liés à la constatation de taux de chute. Ont notamment été concernés l’Ademe et l’ASP au titre de la décarbonation de l’industrie (-93 M€), l’Agence nationale du sport au titre de la dotation de rénovation énergétique des équipements sportifs (-3,5 M€), et l’Anru au titre des jardins partagés (-2 M€). Par ailleurs, d’autres retraits d’engagements ont été comptabilisés par la DGCL sur la rénovation énergétique des collectivités territoriales et la dotation régionale d’investissement, pour 32 M€, en raison d’abandon de projets et de dossiers soldés en sous-exécution par rapport à la prévision initiale. En CP, l’exécution 2025 est conforme à la prévision, et résulte d’un pilotage resserré des mises à disposition de crédits et d’une meilleure anticipation des appels de fonds des principaux opérateurs relance (AFITF, Ademe, ASP, BPiFrance, FranceAgrimer), permise par le renforcement du dialogue de gestion avec les ministères responsables de BOP.
 
 <!-- p. 19 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 19 -->
 
 #### OBJECTIF 2 – Assurer la transition énergétique des bâtiments publics
 
@@ -483,7 +472,6 @@ Les économies d’énergie prévues dans les projets immobiliers lauréats sont
 La prévision d’économie d’énergie attendue a été estimée de manière prudente. Fin 2021, l’ensemble des projets a été validé. Elle est maintenue de 2022 à 2025, la réalisation des chantiers ne conduisant pas à réviser à la baisse les objectifs.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLRG – RAP – Budget général / Budget annexe -->
 
 Les cibles 2026 sont également maintenues au même niveau que les prévisions 2025, dans la logique du programme qui repose sur des prévisions correspondant aux résultats attendus une fois l’ensemble des opérations réalisées. Le respect de ces objectifs fait l’objet d’un suivi par la direction de l’immobilier de l’État et les préfets de région au travers de l’outil de suivi, mais également dans le cadre du dispositif du suivi renforcé pour accompagner les projets complexes à enjeux. Le montant définitif sera arrêté à la clôture du programme, une fois l’ensemble des opérations réalisées.
 
@@ -521,7 +509,6 @@ Cet indicateur, créé en 2006, permet d’apprécier le rééquilibrage, pour l
 Pour l’année 2025, la part modale des transports collectifs est estimée à 17,5 % de l’ensemble des voyageurs-kilomètres des modes terrestres (17,2 % en 2024, 16,5 % en 2023). Cette estimation 2025 est notamment fondée par les annonces de niveau élevé de fréquentation des services ferroviaires. Le résultat 2025 ne sera connu qu’en septembre 2026. La cible (≥ 19,9 %) n’est toutefois pas atteinte.
 
 <!-- p. 21 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 21 -->
 
 S’agissant du transport terrestre de marchandises, les premières estimations indiquent une relative stabilité de l’activité globale, qui se décline en des dynamiques différentes selon les modes :
 
@@ -558,7 +545,6 @@ Les chiffres portés dans le tableau s’entendent par rapport à la norme WLPT 
 Ces quatre dernières années ont été marquées par une forte baisse des émissions moyennes de CO2 des voitures particulières neuves grâce d’une part, au durcissement progressif du barème du malus, visant à maintenir son effet incitatif (baisse de son seuil de déclenchement de 5 g/km par an et relèvement de son plafond de montant de 10 000 € par an), et, d’autre part, à l’application de l’objectif européen contraignant de réduction des émissions moyennes de CO2 des voitures particulières neuves s’appliquant aux constructeurs automobiles qui, combinés aux aides mises en place, ont entraîné une augmentation des ventes de véhicules électrifiés, jusqu’à atteindre le record de 25 % de part de marché au cours du mois de novembre 2025 et de 20 % sur l’ensemble de l’année 2025.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits
 
@@ -625,7 +611,6 @@ Ces quatre dernières années ont été marquées par une forte baisse des émis
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 23 -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -657,7 +642,6 @@ Ces quatre dernières années ont été marquées par une forte baisse des émis
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p024-t136 pages=24 lignes="Prévision LFI 2024|Consommation 2024" -->
 - **Titre** : 2024 / CREDITS DE PAIEMENT
@@ -712,7 +696,6 @@ Ces quatre dernières années ont été marquées par une forte baisse des émis
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 25 -->
 
 ##### RECAPITULATION DES MOUVEMENTS DE CREDITS (HORS DECRET DE SERVICES VOTES)
 
@@ -746,7 +729,6 @@ Ces quatre dernières années ont été marquées par une forte baisse des émis
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p026-t136 pages=26 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -757,7 +739,6 @@ Ces quatre dernières années ont été marquées par une forte baisse des émis
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 27 -->
 
 ## Justification au premier euro
 
@@ -806,7 +787,6 @@ Ces quatre dernières années ont été marquées par une forte baisse des émis
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -842,7 +822,6 @@ Ces quatre dernières années ont été marquées par une forte baisse des émis
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 29 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 29 -->
 
 ##### Dans la continuité des actions mises en œuvre en 2024, l’exécution 2025 traduit les efforts de mise en extinction des programmes de la mission « Plan de relance ».
 
@@ -853,7 +832,6 @@ En AE, l’exécution négative résulte d’un pilotage resserré des principau
 Au 31 décembre 2025, les restes-à-payer du programme 362 s’élèvent à 2,7 Md€ et relèvent de dispositifs dont les clés de décaissement sont pluriannuelles en raison même de leur nature d’investissement. Le montant de CP affiché comme nécessaire post-2026 pour couvrir les engagements réalisés (1,9 Md€) est un montant maximal théorique, qui n’intègre à ce stade aucune hypothèse future de taux de chute, alors même que ceux-ci apparaissent de façon croissante à mesure que s’approche la fermeture des dispositifs.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -898,7 +876,6 @@ L’action rénovation énergétique regroupe les dépenses du plan de relance e
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 31 -->
 
 ##### Rénovation thermique des bâtiments publics, pilotée par la DIE : 3,3 M€ en AE et 134,9 M€ en CP en 2025
 
@@ -929,7 +906,6 @@ Aides forfaitaires pour les actions d’écoconception des PME : Dans le cadre d
 - L’appel à projets « PERFECTO » : 26 projets de recherche et développement ont été retenus pour un montant de 5,4 M€. Ces projets sont en cours de réalisation et s’étalent sur plusieurs années ;
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLRG – RAP – Budget général / Budget annexe -->
 
 - L’offre « Tremplin » : plus de 460 projets ont bénéficié d’aides pour les pré-diagnostics en écoconception et la communication environnementale (« Affichage environnemental », « Écolabel européen »), pour un montant total de 2,8 M€. Tous les projets sont désormais terminés ;
 
@@ -961,7 +937,6 @@ Aides forfaitaires pour les actions d’écoconception des PME : Dans le cadre d
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 33 -->
 
 <!-- tableau id=p033-t157 pages=33 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -990,7 +965,6 @@ Fonds de recyclage des friches - Friches recyclées ou mobilisées dans le cadre
 Quelques projets ont été abandonnés ou pour d’autres le montant de la subvention a été revu à la baisse du fait d’un déficit inférieur aux prévisions initiales. Pour ces raisons, 17 M€ de CP ne seront jamais versés aux porteurs de projet ce qui représente un taux de chute de 2,3 %. En parallèle de l’avancement des projets, le Cerema poursuit son travail d’appui aux services instructeurs et de capitalisation des données issues du fonds friches par la mise à disposition via ses outils d’accompagnement (Cartofriches principalement).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLRG – RAP – Budget général / Budget annexe -->
 
 Fonds de recyclage des friches - Enveloppe anciens sites industriels pollués à responsable défaillant : Ce dispositif, sous la responsabilité de l’ADEME vise à la dépollution des sites pollués tels que les sites industriels et miniers. Il permet de réduire le rythme d’artificialisation des sols et de concilier développement économique et protection de l’environnement. Les 79 projets financés permettront d’éviter l’artificialisation de l’équivalent de 784 terrains de football d’espaces agricoles, naturels ou forestiers. Ils amélioreront l’attractivité de nombreux territoires locaux en y réhabilitant et/ou dépolluant 272 hectares de friches. Ils rendront possible la réalisation de projets économiques : 537 866 m² de logements, 866 541 m² d’activités économiques tels que des activités artisanales et industrielles (41 %), de la logistique (25 %) ou encore des bureaux et des commerces, ainsi que plus de 91 676 de m² d’équipements publics seront construits sur ces friches. 28 % des terrains reconvertis seront dédiés à des espaces verts publics et 36 % à d’autres espaces publics afin d’améliorer le cadre de vie et la place de la nature en ville.
 
@@ -1019,7 +993,6 @@ Cet axe contribue directement à la valorisation des territoires, à l’amélio
 Les opérations terminées en 2025 ont contribué à la restauration écologique des milieux, à la préservation d’habitats et d’espèces à fort enjeu patrimonial ainsi qu’à la gestion durable des usages, participant ainsi à la résilience des territoires littoraux face aux pressions climatiques et anthropiques
 
 <!-- p. 35 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 35 -->
 
 - Services déconcentrés (Dreal et Deal) : les paiements ont représenté 0,3 M€, soit 17,9 M€ depuis 2021 (97 % des paiements réalisés, par rapport aux AE nettes, retraits d’engagement déduis). Des retraits d’engagement ont été effectués à hauteur de 0,6 M€ liés à des projets abandonnés ou dont les montants finaux ont été minorés par rapport aux prévisions initiales. Le rythme de ces désengagements (REJB) s’est réduit en 2025 par rapport à 2024, illustrant la fin progressive des projets (cumul de 3,5 M€ entre 2022 et 2025). Sur 297 projets, 6 projets sont engagés fin 2025 (-99 par rapport à 2024), 285 sont terminés budgétairement (+97 par rapport à 2024), 6 projets sont annulés, et 287 sont clos sur le terrain (+31 par rapport à 2024). Il est à noter que fin 2025, cinq régions et DOM ont toujours des EJ actifs et des paiements à venir.
 
@@ -1044,7 +1017,6 @@ Les opérations terminées en 2025 ont contribué à la restauration écologique
 Les projets terminés budgétairement en 2025 traduisent une stratégie d’intervention des Agences de l’eau centrée sur la continuité écologique et complétée par la restauration hydromorphologique, la renaturation des zones humides et la gestion à la source des eaux pluviales, au service des objectifs de la Directive-cadre sur l’eau et des politiques nationales de biodiversité et d’adaptation au changement climatique. Deux orientations ressortent nettement : la reconquête de la continuité écologique (poissons migrateurs, sédiments) par traitement des ouvrages, effacements et aménagements, ainsi que la restauration des fonctionnalités hydrologiques (zones humides, reméandrage, renaturation) et la gestion à la source des eaux pluviales via la désimperméabilisation et la végétalisation.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLRG – RAP – Budget général / Budget annexe -->
 
 - Office Français de la Biodiversité (OFB) : ce volet regroupe notamment le programme « Atlas de la biodiversité communale » mis en œuvre sous forme d’appels à projets nationaux, indiquant un engagement envers la planification écologique territoriale et la mobilisation directe des collectivités, ainsi que le financement d’actions spécifiques
 
@@ -1080,7 +1052,6 @@ Sur 290 projets recensés fin 2025, 3 sont annulés et 287 sont terminés (et cl
 Les projets ont été menés dans les aires protégées gérées par l’OFB : Parcs naturels marins, sanctuaire Agoa, réserve naturelle nationale (RNN), réserves de chasse et de faune sauvage (RCFS) et réserves nationales de chasse et de faune sauvage (RNCFS) pour des projets concernant des travaux (ouverture et entretien de milieux et d’habitats, aménagements, etc.) et la mise en œuvre des plans de gestion.
 
 <!-- p. 37 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 37 -->
 
 NB : Certains projets ont été répartis par département pour les besoins de l’outil de suivi interne, ce qui explique le décalage entre le chiffre ci-dessus et le chiffre du tableau ci-dessous, qui représente le nombre total de projets quel que soit sa répartition territoriale :
 
@@ -1121,7 +1092,6 @@ Le Cerema (centre d’études et d’expertise sur les risques, l’environnemen
 Le dispositif des projets partenariaux d’aménagement (PPA) consacré au recul du trait de côte vise à accompagner la recomposition des territoires littoraux soumis à l’érosion. Trois territoires (Gouville-sur-mer/Agon-Coûtainville, Lacanau Océan et Saint-Jean-de-Luz) ont été sélectionnés après appel à manifestation d’intérêt au regard de la maturité des projets, de la solidité de la gouvernance locale et de la compatibilité des projets avec l’outil des PPA. Ces projets sont les premiers à bénéficier des outils juridiques mis en place par la loi « Climat et Résilience ». La consommation s’établit à 1,6 M€ en CP en 2025.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Abris de survie en Polynésie française : 0,7 M€ de CP en 2025
 
@@ -1156,7 +1126,6 @@ Fin 2025, sur 841 projets recensés, 22 projets sont annulés, 685 sont terminé
 Ce volet concerne le soutien financier apporté aux investissements des collectivités territoriales en outre-mer (DOM) pour rétablir un accès fiable et continu à l’eau potable et à l’assainissement dans des territoires marqués par des déficits d’infrastructures, une forte vulnérabilité des ressources et des réseaux très dégradés.
 
 <!-- p. 39 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 39 -->
 
 <!-- tableau id=p039-t140 pages=39 -->
 - **Titre** : Les crédits alloués pour le plan Eau-DOM sont présentés dans le tableau ci-dessous pour chaque structure :
@@ -1193,7 +1162,6 @@ En 2025, aucun versement du BOP vers l’OFB n’a été effectué. A partir de 
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p040-t167 pages=40 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 03 – Décarbonation de l'industrie
@@ -1229,7 +1197,6 @@ Alors que les activités industrielles représentent près de 17 % des émission
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 41 -->
 
 ##### Soutien à l’efficacité énergétique et à l’adaptation des procédés des entreprises industrielles : -34,2 M€ en AE et 62,8 M€ en CP
 
@@ -1255,7 +1222,6 @@ Sur l’ensemble des dispositifs de soutien à des entreprises industrielles, le
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p042-t157 pages=42 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -1294,7 +1260,6 @@ L’intégralité des dispositifs d’aide de l’Ademe pour ce volet est déplo
 - Le dispositif d’aide à la réparation, au réemploi et à la réutilisation pour les produits autres que les emballages en matières plastiques a été ouvert en mars 2021 et connaît un fort succès auprès de l’économie sociale et solidaire (ESS), des collectivités mais aussi des entreprises innovantes du secteur. 325 projets ont été engagés pour près de 27 M€ sur 2021-2022 ;
 
 <!-- p. 43 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 43 -->
 
 - Le dispositif d’aide au réemploi, à la réduction et à la substitution d’emballages en matières plastiques est en croissance, après un démarrage assez lent : plus de 500 projets ont été engagés pour 37 M€ sur 2021-2022 ;
 
@@ -1336,7 +1301,6 @@ L’action Transition agricole du plan de relance vise à accélérer la transfo
 - Accompagner l’adaptation de l’agriculture et de la forêt françaises aux conséquences du changement climatique.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p044-t157 pages=44 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -1383,7 +1347,6 @@ Ce dispositif a consommé -0,3 M€ en AE et 0,4 M€ de CP en 2025. Il est dest
 Ce dispositif a consommé -1,8 M€ en AE et 3 M€ de CP en 2025.
 
 <!-- p. 45 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 45 -->
 
 Concernant le volet A, la consommation correspond à des retraits d’engagement et en CP à un transfert complémentaire versé à l’ANRU dans le cadre du deuxième appel de fonds pour le financement des projets Quartiers fertiles. Au 31/12/2025, 46 dossiers sur un total de 55 avaient fait l’objet d’un paiement pour 5,16 M€.
 
@@ -1422,7 +1385,6 @@ Structurer les filières locales notamment au travers des Projets alimentaires t
 Des versements intermédiaires et/ou des soldes ont été réalisés pour 16 dossiers pour un montant de 969 033 €. En revanche, les soldes minorés ont conduit à des retraits d’engagements juridiques basculés pour 581 561 €.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Favoriser le développement de jardins partagés
 
@@ -1461,7 +1423,6 @@ Ce dispositif est donc soldé. Filières graines et plants
 La consommation de ce dispositif a été de -28 € en AE (REJB). Les retraits d’engagement correspondent à la clôture des engagements juridiques et à leur ajustement au niveau des paiements.
 
 <!-- p. 47 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 47 -->
 
 <!-- tableau id=p047-t167 pages=47 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 06 – Mer
@@ -1500,7 +1461,6 @@ L’action Mer vise à soutenir le développement de solutions vertueuses dans l
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Verdissement des ports et de la flotte Verdissement des ports
 
@@ -1528,7 +1488,6 @@ La consommation de ce dispositif, en 2025, s’élève à 185 000 € en CP (don
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 49 -->
 
 <!-- tableau id=p049-t157 pages=49 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -1568,7 +1527,6 @@ Les 50 M€ de crédits dédiés à la résilience des réseaux électriques gé
 AFITF : Le P362 verse des subventions à l’AFITF pour financer les mesures liées aux transports. La totalité des AE a été versée en 2021 et 2022. En 2025, l’AFITF a financé ces mesures à hauteur de 311 M€ en CP sur le périmètre de l’action 7 du P362 :
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p050-t128 pages=50 -->
 - **Titre** : Consommation des CP de l’AFITF au titre de 2025 sur le périmètre de l’action 7 (montants en M€)
@@ -1615,7 +1573,6 @@ Modernisation des CROSS Les crédits relance ont permis de financer l’amélior
 - Équipements numériques de communication. A ce titre, les dépenses exécutées en 2025 se sont élevées à 4,47 M€ en CP.
 
 <!-- p. 51 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 51 -->
 
 S’agissant de la transformation numérique, l’ensemble des engagements ont été soldés lors des précédents exercices.
 
@@ -1641,7 +1598,6 @@ Depuis 2021, les crédits du « Plan de relance » ont permis l’acquisition de
 L’action « Énergie et technologies vertes » vise à positionner la France à la pointe des technologies de production d’hydrogène renouvelable, à soutenir les innovations au service de la transition écologique (via le PIA), à renforcer la compétitivité des entreprises dans la filière nucléaire tout en développant des solutions innovantes pour la gestion des déchets radioactifs et à aider les secteurs aéronautique et automobile.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p052-t157 pages=52 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -1680,7 +1636,6 @@ Les dispositifs de soutien aux secteurs « Aéronautique » et « Automobile »,
 A titre illustratif, le plan ligne « Automobile » recense un bilan cumulé de 444 projets lauréats pour un total de près de 420 M€ de soutien avec une subvention moyenne de 0,9 M€ par projet. Le fonds de modernisation aéronautique a quant à lui été doté d’environ 300 M€, consacrés à l’accompagnement de plus de 400 projets portés par plus de 380 entreprises (qui sont à plus de 70 % des TPE/PME). Dans un contexte de chute d’activité, cette aide publique a permis de mobiliser les entreprises autour de projets améliorant la compétitivité coût et hors coût de la filière. Le fonds a notamment financé des projets de modernisation de l’outil de production (lignes d’usinage, traitement de surface, achat d’imprimantes 3D, robotisation de lignes de production…), des efforts de digitalisation et de numérisation ou bien la relocalisation de certaines productions.
 
 <!-- p. 53 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 53 -->
 
 La consommation constatée en 2025 correspond aux versements intermédiaires conformément aux contrats de subventionnements intervenus au titre des deux dispositifs « Automobile » (58,44 M€ en CP) et « Aéronautique » (23,37 M€ en CP).
 
@@ -1699,7 +1654,6 @@ Les projets lauréats soutenus par ce dispositif visent à améliorer la compét
 L’actuelle programmation pluriannuelle de l’énergie (PPE) maintient la stratégie de traitement-recyclage du combustible jusqu’à l’horizon des années 2040. Dans ce contexte, le Gouvernement a demandé aux industriels d’engager des actions de recherche et développement (R&D) nécessaires à l’approfondissement de la faisabilité industrielle des solutions de multi-recyclage du combustible dans les réacteurs à eau sous pression de troisième génération, en tant que solution transitoire dans l’attente de la fermeture aboutie du cycle à l’aide de réacteurs de quatrième génération. Les différents acteurs de la filière nucléaire (CEA, EDF, FRAMATOME et Orano) ont engagé un projet de multi recyclage en réacteur à eau pressurisé (MRREP) à cet effet. Le soutien de l’État au projet MRREP a été inscrit à l’avenant au contrat stratégique de la filière nucléaire signé en avril 2021. Initialement prévu dans le cadre du plan France Relance, il a été transféré du champ du 4e programme d’investissements d’avenir (PIA4) vers celui du plan France 2030.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLRG – RAP – Budget général / Budget annexe -->
 
 A la fin de l’année 2020, Orano, EDF et Framatome, ont déposé auprès de Bpifrance un dossier de demande d’aide pour le projet MRREP, pour un montant de 19 M€.
 
@@ -1737,7 +1691,6 @@ Au sein du projet MRREP, le CEA doit intervenir majoritairement sur les simulati
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 55 -->
 
 <!-- tableau id=p055-t157 pages=55 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -1760,7 +1713,6 @@ Pour rappel, aucun engagement nouveau n’a été mis en œuvre en 2024 au titre
 Par ailleurs, un montant total de 10,9 M€ est constaté pour les retraits d’engagement compte tenu de projets abandonnés ou soldés avec une dépense finale minorée par rapport à la dépense prévisionnelle.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1837,7 +1789,6 @@ Par ailleurs, un montant total de 10,9 M€ est constaté pour les retraits d’
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 57 -->
 
 Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025, leur réalisation 2024 est sans objet.
 
@@ -1846,7 +1797,6 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025
 # PROGRAMME 363 : Compétitivité
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1867,7 +1817,6 @@ En outre, les crédits du plan de relance pour le financement de fonds d’étud
 La mise à niveau numérique de l’État, des territoires et des entreprises (action n° 4), ainsi que la modernisation des administrations régaliennes, constituent un enjeu central de modernisation au service de l’objectif de compétitivité porté par le programme. Un grand plan d’action pour moderniser les infrastructures numériques de L’État, des territoires et des entreprises a ainsi été financé, notamment par le biais d’appels à projets, avec deux objectifs distincts : monter en gamme pour les TPE, PME et ETI, grâce à un accompagnement vers les technologies de l’industrie du futur ou encore les solutions d’intelligence artificielle ; améliorer le service public pour l’État et les collectivités, à la fois par la qualité de vie au travail, par l’efficacité de l’action publique et par l’amélioration de la relation entre les usagers et ces services, par le biais d’un effort sans précédent en faveur des infrastructures et des équipements sur tous les territoires pour le confort des agents et des usagers. Enfin, le secteur culturel a fait l’objet de mesures spécifiques de soutien et d’investissement à la hauteur de l’impact de la crise et de l’enjeu que représente le secteur pour l’économie et l’attractivité de la France. Les aides au secteur culturel ont consisté en des mesures de soutien aux opérateurs culturels, au secteur du cinéma, de la presse et du livre, de la musique et du patrimoine, notamment sur le chantier de restauration de Villers-Cotterêts et en faveur des cathédrales.
 
 <!-- p. 61 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 61 -->
 
 Entre 2021 et 2025, la consommation totale de la cinquantaine de dispositifs exécutée directement sur le programme 363 s’établit à 6,7 Md€ en AE et 6,4 Md€ en CP. Au 31 décembre 2025, le programme 363 « Compétitivité » a été clôturé, entraînant la suppression de la mission « Plan de relance » du budget général de l’État. Des bascules d’engagements juridiques encore vivants ont été réalisées sur 13 programmes ordinaires du budget général partageant la spécialité des dispositifs relance, et l’intégralité des restes-à-payer justifiés par les ministères a été couverte en 2026 par reports croisés.
 
@@ -1898,7 +1847,6 @@ Entre 2021 et 2025, la consommation totale de la cinquantaine de dispositifs ex�
 ##### INDICATEUR 5.1 : Rang de la France au sein de l’UE en matière d’intégration des technologies dans les entreprises
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1930,7 +1878,6 @@ En 2025, la ressource totale du programme 363 s’est établie à 123,8 M€ en 
 En CP, l’exécution est portée à près de 90 % par les dispositifs pilotés par le Ministère de l’Économie, des Finances et de la Souveraineté industrielle et numérique de France (BOP 0363-MEFR). Outre les versements en AE=CP à l’ACOSS et au CAS PFE, au titre des fonds régionaux d’investissement, préalablement cités, l’exécution s’est caractérisée par des versements à opérateurs (94,8 M€ et 37,5 M€ versés à BPiFrance au titre des relocalisations et de la garantie du label relance respectivement ; 17,4 M€ versés à l’ASP au titre de l’industrie du futur) et par une consommation dynamique sur la facturation électronique (18,7 M€) liée à l’extinction du dispositif relance. Le programme 363 « Compétitivité » a été clôturé au 31 décembre 2025.
 
 <!-- p. 63 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 63 -->
 
 #### OBJECTIF 2 – Assurer la contribution des garanties publiques au soutien de la compétitivité
 
@@ -1973,7 +1920,6 @@ La reconstitution de l’échantillon contrefactuel s’appuie sur une méthodol
 Les bons résultats de l’indicateur 1.3 se reflètent à travers le taux de pérennité à trois ans des entreprises aidées. Le taux de survie à trois ans des entreprises créées et soutenues par Bpifrance par le passé est d’environ 5,9 points supérieurs à celui des entreprises comparables (chiffre globalement stable sur les dernières cohortes).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLRG – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -2006,7 +1952,6 @@ L’année 2024, bien qu’inscrite dans un contexte de ralentissement des levé
 Au 31 décembre 2025, le portefeuille cumulé atteint 1,06 Md€ d’investissements garantis, pour un encours de 907 M€ et un risque porté de 494 M€.
 
 <!-- p. 65 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 65 -->
 
 #### OBJECTIF 3 – Sécuriser nos approvisionnements dans les secteurs stratégiques et soutenir l’emploi industriel
 
@@ -2039,7 +1984,6 @@ Relocalisations sectorielles : les projets sont en cours de réalisation et les 
 Relocalisations territoriales : les projets sont également en cours de réalisation. Le dispositif ayant été déployé sur la période 2021-2024, les indicateurs renseignés correspondent, pour chaque année, à l’objectif de nombre d’emplois créés ou confortés pour les entreprises bénéficiaires du dispositif sur l’année concernée. Le nombre d’emplois effectivement créés ou confortés sera à constater sur l’ensemble des projets en fin de réalisation, à comparer aux objectifs affichés sur la période.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLRG – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 4 – Soutenir les entreprises à l’export
 
@@ -2096,7 +2040,6 @@ Modalités de calcul : Nombre d’entreprises ayant bénéficié d’un CRE et d
 Aucune cible n’est prévue pour les années 2023 et suivantes, la mesure étant déployée de 2020 à 2022.
 
 <!-- p. 67 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 67 -->
 
 #### OBJECTIF 5 – Accompagner les entreprises dans la transition numérique et moderniser l’Etat
 
@@ -2129,7 +2072,6 @@ La digitalisation des entreprises françaises progresse, mais reste en-deçà de
 La feuille de route de la France est composée de 33 mesures avec un budget de 18,6 milliards d’euros, soit 11,1 milliards d’euros provenant des budgets publics (équivalent à 0,38 % du PIB).
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits
 
@@ -2184,7 +2126,6 @@ La feuille de route de la France est composée de 33 mesures avec un budget de 1
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 69 -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -2231,7 +2172,6 @@ La feuille de route de la France est composée de 33 mesures avec un budget de 1
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p070-t152 pages=70 -->
 - **Titre** : PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
@@ -2277,7 +2217,6 @@ La feuille de route de la France est composée de 33 mesures avec un budget de 1
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 71 -->
 
 <!-- tableau id=p071-t164 pages=71 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -2288,7 +2227,6 @@ La feuille de route de la France est composée de 33 mesures avec un budget de 1
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -2331,7 +2269,6 @@ La feuille de route de la France est composée de 33 mesures avec un budget de 1
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 73 -->
 
 ### Dépenses pluriannuelles
 
@@ -2367,7 +2304,6 @@ La feuille de route de la France est composée de 33 mesures avec un budget de 1
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Dans la continuité des actions mises en œuvre en 2024, l’exécution 2025 traduit les efforts de mise en extinction des programmes de la mission « Plan de relance ».
 
@@ -2380,7 +2316,6 @@ Au 31 décembre 2025, le programme 363 « Compétitivité » a été clôturé, 
 Des bascules d’engagements juridiques encore vivants ont été réalisées sur 13 programmes ordinaires du budget général partageant la spécialité des dispositifs relance. L’intégralité des restes-à-payer justifiés par les ministères a été couverte en 2026 par reports croisés du P363, pour un montant total de 55 M€ en AE et 286 M€ de CP (dont 55 M€ en AE et 188 M€ de CP sur le P134 au titre de l’ensemble des dispositifs pilotés par la DGE, et 68 M€ sur le P152 au titre des commandes aéronautiques).
 
 <!-- p. 75 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 75 -->
 
 ### Justification par action
 
@@ -2423,7 +2358,6 @@ Des bascules d’engagements juridiques encore vivants ont été réalisées sur
 Ces crédits alimentent le compte d’affectation spéciale « Participations financières de l’État » pour des prises de participations dans les fonds d’investissement mis en place par les Régions, qui permettent de renforcer le capital des PME dans les territoires.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLRG – RAP – Budget général / Budget annexe -->
 
 Le dispositif, initialement doté de 250 M€ en AE et CP en LFI 2021, a vu son enveloppe diminuer de 35,2 M€ en AE et en CP dans le cadre de redéploiements arbitrés en 2023, puis de 25 M€ en AE en et en CP au titre de mesures de freinage de la dépense de l’État arbitrées en 2024 pour s’établir à 189,8 M€.
 
@@ -2444,7 +2378,6 @@ Ce dispositif a été soldé en 2025 sur le programme 363. Moyens dédiés à la
 Le dispositif a donné lieu à la consommation de 0,3 M€ en CP sur le titre 3 (dépenses de fonctionnement) en 2025. Ces crédits permettent le défraiement des opérateurs et partenaires de l’État, notamment Bpifrance, chargés de la mise en œuvre (par de nouveaux moyens humains et par le développement de systèmes d’information) des outils de soutien aux entreprises déployés depuis le début de la crise de la Covid-19 et dans le cadre du Plan de relance (PGE, prêts participatifs du Fonds de développement économique et social, etc.). Les restes-à-payer de ce dispositif s’élèvent à 1 M€ au 31 décembre 2025 permettant de couvrir les facturations jusqu’en 2029. Les crédits correspondants (1 M€ en CP) ont été reportés en 2026 sur le programme 134 « Développement des entreprises et régulation » de la mission « Économie ».
 
 <!-- p. 77 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 77 -->
 
 <!-- tableau id=p077-t167 pages=77 -->
 - **Titre** : ACTION 02 – Souveraineté technologique et résilience
@@ -2486,7 +2419,6 @@ La consommation enregistrée au titre du volet « Relocalisation » se décline 
 - 28,84 M€ en CP au titre des subventions versées aux bénéficiaires du fonds d’accélération des investissements industriels dans les territoires. Ce dispositif a pour objectif de soutenir les projets industriels qui font l’objet d’un consensus local et qui maximisent les retombées socioéconomiques pour les territoires. Un premier versement de 50 % de l’aide a lieu à la signature du contrat d’aide, le solde à la fin des investissements. Sur les 1 820 projets aidés, 1 620 sont terminés. Les 200 derniers projets devraient prendre fin en 2026 (projets de 2 ans signés au plus tard en 2024). Au 31 décembre 2025, les restes à payer sur le dispositif s’élèvent à 68,3 M€.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p078-t245 pages=78 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 03 – Plan de soutien à l'export
@@ -2526,7 +2458,6 @@ La consommation constatée en 2025 s’est élevée à 3 M€ en CP sur le titre
 Les crédits du programme 363 ont permis la mise en place de quarante-sept FASEP au total, visant à accroître le soutien aux exportateurs qui souhaitent se positionner sur les projets d’infrastructures dans les pays émergents, dans un contexte de concurrence accrue. Ces FASEP ont financé des démonstrateurs de technologies innovantes en matière de transition écologique portés par des PME françaises
 
 <!-- p. 79 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 79 -->
 
 Les restes à payer au 31 décembre 2025 s’élèvent à 4,1 M€. Les crédits correspondants (4,1 M€ en CP) ont été reportés en 2026 sur le programme 110 « Aide économique et financière au développement » de la mission « Aide publique au développement » afin de permettre les décaissements afférents aux derniers FASEP encore en cours d’exécution.
 
@@ -2566,7 +2497,6 @@ Les restes à payer au 31 décembre 2025 s’élèvent à 4,1 M€. Les crédits
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Ministères chargés de l’éducation nationale, de l’enseignement supérieur, de la recherche, des sports, de la jeunesse et de la vie associative :
 
@@ -2600,7 +2530,6 @@ Les crédits du programme 363 ont joué un rôle de levier pour un renforcement 
 - L’AAP SNEE a financé 6 887 conventions couvrant 12 733 écoles, 80 778 classes et plus de 1,7 million d’élèves, avec des taux de cofinancement de 50 % à 70 % pour les équipements, services et accompagnements.
 
 <!-- p. 81 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 81 -->
 
 - 100 % des processus (candidatures, conventionnements, versements) ont été entièrement dématérialisés via démarches-simplifiées.fr, avec un dispositif d’accompagnement complet (FAQ, kits, classes virtuelles, outils de simulation, appui aux instructeurs).
 
@@ -2642,7 +2571,6 @@ Les effets sur les écoles et les lycées :
 - La généralisation des équipements pour le travail à distance (8 775 PC déployés, équipements de visioconférence, UEM) a permis de stabiliser des pratiques de travail hybride pour les personnels. Tous les jalons de la mesure « Continuité administrative » ont été atteints et le comité stratégique d’octobre 2024 en a prononcé la bonne réalisation.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### MINISTÈRE DE L’ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE : Facturation électronique : -0,2 M€ en AE et 18,8 M€ en CP
 
@@ -2671,7 +2599,6 @@ Le dispositif de « Soutien à l’innovation et à la transformation numérique
 La partie du FITN orientée uniquement sur les collectivités territoriales comportait 3 volets :
 
 <!-- p. 83 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 83 -->
 
 - Volet 1 : un dispositif prévu pour accompagner les petites et moyennes collectivités dans le développement de projets numériques, en lien avec la vie quotidienne des citoyens et leurs relations avec l’administration locale. Ce dispositif a permis notamment de financer des panneaux numériques d’information des citoyens ou des portails de gestion des cantines ;
 
@@ -2714,7 +2641,6 @@ Les retraits d’engagement constatés à la fin de l’exercice 2025 sur le BOP
 Ces restes-à-payer résultent essentiellement de décalages entre l’exécution des prestations et leur facturation, ce qui conduit à reporter une partie des paiements sur 2026. Ils concernent notamment l’augmentation des débits et le déploiement de la fibre optique, la migration du parc de la DGFiP du marché de collecte V1 vers V2, ainsi que les opérations de sécurisation du système d’information du RIE. Une part de ces montants résulte également de retards de migration (SOI) et de retards de facturation imputables au prestataire.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLRG – RAP – Budget général / Budget annexe -->
 
 ###### Bilan des opérations financées depuis sa création sur chaque périmètre ministériel :
 
@@ -2762,7 +2688,6 @@ Dans le cadre des objectifs de la mesure « Mise à niveau numérique de l’Ét
 - 280 entreprises bénéficiaires de la commande publique, dont 62 % de PME ;
 
 <!-- p. 85 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 85 -->
 
 - 95,56 % des agents publics sont outillés pour le travail à distance, soit 373 930 agents sur 391 322 (Donnée de Mars 2024).
 
@@ -2796,7 +2721,6 @@ L’exécution 2025 s’est matérialisée par des retraits d’engagement afin 
 [^1]: 1 S’agissant de la continuité administrative, les montants exprimés relatifs à la prévision et à l’exécution comprennent le transfert réalisé par le décret n° 2021-831 du 28 juin 2021, à destination du programme 129 « Coordination du travail gouvernemental » de la mission « Direction de l’action du Gouvernement » à hauteur de 6,4 M€ en AE et CP et destiné au financement du stock stratégique d’ordinateurs portables du ministère chargé de l’éducation nationale.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p086-t197 pages=86 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -2840,7 +2764,6 @@ Ces deux mesures étant des dispositifs de soutien à l’investissement dont le
 En 2025,des crédits ont été consommés à hauteur de 5 565 € en CP pour couvrir des restes à payer dans le cadre du soutien à la découvrabilité en ligne des contenus culturels francophones, au titre de la conception d’un Mooc (formation en ligne ouverte à tous) opéré par l’Institut national de l’audiovisuel (INA). Il s’agissait des derniers restes à payer du plan en faveur des ICC, celui-ci ne disposant donc plus de crédits.
 
 <!-- p. 87 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 87 -->
 
 ##### Direction générale des patrimoines et de l’architecture Plan cathédrales
 
@@ -2861,7 +2784,6 @@ Le dispositif « Autres équipements patrimoniaux » a bénéficié de 3,8 M€ 
 En 2025, le dispositif « Fonds de transition écologique – Institutions de la Création en région » a donné lieu à la consommation de 0,8 M€ en CP sur le titre 6 au bénéfice de 5 structures et à des retraits d’AE comptabilisées à hauteur de 0,2 M€. Ces opérations ont permis de réduire les restes à payer sur l’ensemble de ce dispositif à un montant de 0,1 M€ pour un projet d’investissement qui sera clôturé en 2026.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p088-t167 pages=88 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 06 – Commandes militaires
@@ -2903,7 +2825,6 @@ Le programme d’acquisition de 10 hélicoptères H-160 pour la gendarmerie nati
 -2028 : 8 M€
 
 <!-- p. 89 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 89 -->
 
 ##### BOP CRSC : -0,02 M€ en AE et 0,14 M€ en CP
 
@@ -2912,7 +2833,6 @@ Le « Plan de relance » a également permis de financer l’acquisition de deux
 Ainsi, au titre de l’exercice 2025, la consommation des crédits réalisée par la DGA des Armées s’élève à -21 456 € en AE et 142 053,12 € en CP. Le retrait d’autorisation d’engagement découle de la clôture d’une tranche fonctionnelle.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 

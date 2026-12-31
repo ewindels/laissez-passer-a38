@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2011
 
@@ -96,7 +95,6 @@ Conformément aux dispositions de la LOLF, cette annexe, relative à un compte d
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2011 Prêts à des États étrangers Mission 7 -->
 
 ### COMPTE DE CONCOURS FINANCIERS
 
@@ -135,7 +133,6 @@ La première section est :
 - créditée des remboursements en capital effectués par les gouvernements étrangers.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Prêts à des États étrangers Mission PLF 2011 -->
 
 ### La troisième section est :
 
@@ -152,7 +149,6 @@ La première section est :
 Nature des crédits inscrits : Les programmes inscrits à ce compte sont dotés de crédits évaluatifs (article 24 de la LOLF).
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2011 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission Prêts à des États étrangers 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -180,7 +176,6 @@ Nature des crédits inscrits : Les programmes inscrits à ce compte sont dotés 
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Prêts à des États étrangers Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2011 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR SECTION ET LIGNE
 
@@ -209,7 +204,6 @@ Dans le cadre du Club de Paris, la France met en œuvre des traitements de dette
 Est également constaté en recettes de la section le remboursement en capital des prêts résultant des opérations de refinancement au fil de la tombée des échéances en principal.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2011 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission Prêts à des États étrangers 11 -->
 
 ### Justification des prévisions de recettes de la section n° 3 :
 
@@ -220,7 +214,6 @@ Provenant uniquement des remboursements en capital de prêts à taux fixe compor
 Aucune recette ne sera constatée au cours de l’année 2011 sur le compte. En effet, le prêt accordé à la Grèce est remboursable avec un délai de grâce de trois ans. Le premier remboursement du capital interviendra le 15 mai 2013. Les intérêts et les commissions sont, pour leur part, versés trimestriellement au budget général.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Prêts à des États étrangers Mission RÉCAPITULATION DES CRÉDITS PLF 2011 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -244,7 +237,6 @@ Aucune recette ne sera constatée au cours de l’année 2011 sur le compte. En 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2011 RÉCAPITULATION DES CRÉDITS Mission Prêts à des États étrangers 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
@@ -270,7 +262,6 @@ Aucune recette ne sera constatée au cours de l’année 2011 sur le compte. En 
 # PROGRAMME 851
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2011 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure Programme n° 851 15 -->
 
 ### PROGRAMME 851
 
@@ -287,7 +278,6 @@ Aucune recette ne sera constatée au cours de l’année 2011 sur le compte. En 
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure Programme n° 851 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -304,7 +294,6 @@ Ce programme a pour objet la mise en œuvre d’une aide économique et financi�
 INDICATEUR 1.1 Pourcentage de protocoles de prêt signés au cours de l’année n-2 ayant donné lieu à l’imputation d’un contrat dans les deux ans après la signature.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2011 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 851 17 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -331,7 +320,6 @@ INDICATEUR 1.1 Pourcentage de protocoles de prêt signés au cours de l’année
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure Programme n° 851 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -356,7 +344,6 @@ INDICATEUR 1.1 Pourcentage de protocoles de prêt signés au cours de l’année
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2011 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 851 19 -->
 
 <!-- tableau id=p019-t237 pages=19 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -369,7 +356,6 @@ INDICATEUR 1.1 Pourcentage de protocoles de prêt signés au cours de l’année
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure Programme n° 851 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -383,7 +369,6 @@ INDICATEUR 1.1 Pourcentage de protocoles de prêt signés au cours de l’année
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2011 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 851 21 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -396,7 +381,6 @@ Ces financements sont comptabilisés dans l’aide publique au développement fr
 ACTION n° 01 : Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure Programme n° 851 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -413,7 +397,6 @@ Sur la période 1999-2009, le volume de prêts consentis au titre de la Réserve
 Sur le plan sectoriel la prédominance des transports s’explique pour une large part par le montant unitaire très élevé des investissements pour ce type d’infrastructures, avec, de plus, en 2008, l’importance du financement engagé au titre du projet de LGV au Maroc.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2011 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 851 23 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -450,7 +433,6 @@ Explication sur la construction de l’indicateur : la période de deux ans a é
 Source des données : Secrétariat du Comité interministériel d’examen des projets.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure Programme n° 851 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -464,7 +446,6 @@ Source des données : Secrétariat du Comité interministériel d’examen des p
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2011 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure JUSTIFICATION AU PREMIER EURO Programme n° 851 25 -->
 
 <!-- tableau id=p025-t173 pages=25 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -502,12 +483,10 @@ Source des données : Secrétariat du Comité interministériel d’examen des p
 Le chiffre des autorisations d’engagement sur années antérieures non couvertes par des crédits de paiement au 31 décembre 2008 correspond à la totalité des protocoles signés ; il s’agit d’un majorant de ce qui donnera effectivement lieu à crédits de paiement. Certaines offres de financement ne se concrétiseront pas, soit, dans le cadre d’un financement lié, parce que le contrat commercial aura été remporté par des industriels non français, soit, de manière générale, parce que l’État receveur aura choisi d’autres formes de financement (y compris banques de développement). De plus, après mise en vigueur du prêt, certaines opérations pourront être abandonnées ou voir leur format réduit.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure Programme n° 851 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 Par ailleurs, il faut noter que la plupart de ces opérations s’exécutent sur plusieurs années ce qui explique l’importance du volant d’autorisations d’engagement non couvertes par des crédits de paiement.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2011 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure JUSTIFICATION AU PREMIER EURO Programme n° 851 27 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -547,7 +526,6 @@ Pour les AE comme pour les CP, il est important de garder en mémoire que la con
 # PROGRAMME 852
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2011 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 29 -->
 
 ### PROGRAMME 852
 
@@ -564,7 +542,6 @@ Pour les AE comme pour les CP, il est important de garder en mémoire que la con
 <!-- /sommaire -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -581,7 +558,6 @@ Ce programme contribue à la politique transversale d’Aide publique au dévelo
 INDICATEUR 1.1 Pourcentage des pays qui ont bénéficié, avec succès, de l’initiative en faveur des pays pauvres très endettés, et pour lesquels la France faisait partie des cinq plus importants créanciers
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2011 Prêts à des États étrangers pour consolidation de dettes envers la France PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 852 31 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -606,7 +582,6 @@ INDICATEUR 1.1 Pourcentage des pays qui ont bénéficié, avec succès, de l’i
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -629,7 +604,6 @@ INDICATEUR 1.1 Pourcentage des pays qui ont bénéficié, avec succès, de l’i
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2011 Prêts à des États étrangers pour consolidation de dettes envers la France PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 852 33 -->
 
 <!-- tableau id=p033-t237 pages=33 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -642,7 +616,6 @@ INDICATEUR 1.1 Pourcentage des pays qui ont bénéficié, avec succès, de l’i
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -656,7 +629,6 @@ INDICATEUR 1.1 Pourcentage des pays qui ont bénéficié, avec succès, de l’i
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2011 Prêts à des États étrangers pour consolidation de dettes envers la France PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 852 35 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -683,7 +655,6 @@ S'agissant des opérations d'annulation de créances, des crédits budgétaires 
 ACTION n° 01 : Prêts résultant de l’exécution d’accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -692,7 +663,6 @@ ACTION n° 01 : Prêts résultant de l’exécution d’accords conclus avec les
 La présentation du programme, à la page précédente, vaut pour l’unique action qui lui est attachée.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2011 Prêts à des États étrangers pour consolidation de dettes envers la France OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 852 37 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -725,7 +695,6 @@ La soutenabilité de la dette du pays considéré est évaluée à partir des an
 Pour mémoire, du fait du changement en 2010 du mode de calcul de cet indicateur, les réalisations 2008 et 2009 ont été recalculées, ce qui explique les différences avec les présentations antérieures.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -739,7 +708,6 @@ Pour mémoire, du fait du changement en 2010 du mode de calcul de cet indicateur
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2011 Prêts à des États étrangers pour consolidation de dettes envers la France JUSTIFICATION AU PREMIER EURO Programme n° 852 39 -->
 
 <!-- tableau id=p039-t173 pages=39 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -783,7 +751,6 @@ Pour mémoire, du fait du changement en 2010 du mode de calcul de cet indicateur
 - Haïti : 1,2 M€.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -815,7 +782,6 @@ Les prévisions de dépenses sont établies au vu des accords susceptibles d'êt
 # PROGRAMME 853
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2011 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États Programme n° 853 étrangers 43 -->
 
 ### PROGRAMME 853
 
@@ -831,7 +797,6 @@ Les prévisions de dépenses sont établies au vu des accords susceptibles d'êt
 <!-- /sommaire -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -848,7 +813,6 @@ Les dépenses du programme 853 contribuent, à travers le financement de l'Agenc
 - la création des conditions de la croissance et de la réduction de la pauvreté dans ces pays. Dans la mesure où le présent programme du compte spécial participe au financement d’instruments d’intervention similaires à ceux mis en place par l’AFD à partir du programme 110 « Aide économique et financière au développement » de la mission « Aide publique au développement » du budget général, voire dans certains cas cofinancés par le programme 110, ses performances ne peuvent être isolées. De ce fait, il a été décidé que les objectifs structurants définis dans le cadre du programme 110 « Aide économique et financière au développement » du budget général, ainsi que les indicateurs de performance correspondants, seraient communs aux deux programmes et intégrés en totalité dans le projet annuel de performances (PAP) du programme 110.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2011 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 853 étrangers 45 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -873,7 +837,6 @@ Les dépenses du programme 853 contribuent, à travers le financement de l'Agenc
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -896,7 +859,6 @@ Les dépenses du programme 853 contribuent, à travers le financement de l'Agenc
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2011 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 853 étrangers 47 -->
 
 <!-- tableau id=p047-t237 pages=47 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -909,7 +871,6 @@ Les dépenses du programme 853 contribuent, à travers le financement de l'Agenc
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -923,7 +884,6 @@ Les dépenses du programme 853 contribuent, à travers le financement de l'Agenc
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2011 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 853 étrangers 49 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -950,7 +910,6 @@ Ce programme participe, par le biais du financement de l’AFD, à l’action de
 ACTION n° 01 : Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -959,7 +918,6 @@ ACTION n° 01 : Prêts à l’Agence française de développement en vue de favo
 Cette action, l’unique du compte, correspond à la mise à disposition de l'AFD, par la DG Trésor, d'une ressource très concessionnelle,  la RCS, sous forme de prêts d’une durée de 30 ans dont 10 ans de différé du remboursement du principal et assortis d’un taux d'intérêt de 0,25 %. L’AFD utilise les crédits du programme 853 conjointement avec les crédits du programme 110 « Aide économique et financière au développement » du budget général pour octroyer à la fois des prêts souverains et non souverains concessionnels.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2011 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États JUSTIFICATION AU PREMIER EURO Programme n° 853 étrangers 51 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -973,7 +931,6 @@ Cette action, l’unique du compte, correspond à la mise à disposition de l'AF
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p052-t173 pages=52 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1009,7 +966,6 @@ Cette action, l’unique du compte, correspond à la mise à disposition de l'AF
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2009 « solde des engagements non couverts par des paiements au 31/12/2009 ». En cas de changement de maquette entre 2009 et 2010 et entre 2010 et 2011, le montant sera saisi par les ministères. ** Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2011 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2010. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2011 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États JUSTIFICATION AU PREMIER EURO Programme n° 853 étrangers 53 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1053,7 +1009,6 @@ Compte tenu de la pluriannualité des engagements du programme 853 évoquée ci-
 # PROGRAMME 854
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2011 Prêts aux États membres de l’Union européenne dont la monnaie est l’euro Programme n° 854 55 -->
 
 ### PROGRAMME 854
 
@@ -1070,7 +1025,6 @@ Compte tenu de la pluriannualité des engagements du programme 853 évoquée ci-
 <!-- /sommaire -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Prêts aux États membres de l’Union européenne dont la monnaie est l’euro Programme n° 854 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1097,7 +1051,6 @@ Le niveau de participation de chaque État membre est calculé au prorata de la 
 ### INDICATEUR 1.1 Taux de participation de la France, dans le cadre d’une action coordonnée, au versement des tranches acceptées par les États membres de la zone euro
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2011 Prêts aux États membres de l’Union européenne dont la monnaie est l’euro PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 854 57 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1124,7 +1077,6 @@ Le niveau de participation de chaque État membre est calculé au prorata de la 
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Prêts aux États membres de l’Union européenne dont la monnaie est l’euro Programme n° 854 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1146,7 +1098,6 @@ Numéro et intitulé de l’action / sous-action Prévisions FDC et ADP
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2011 Prêts aux États membres de l’Union européenne dont la monnaie est l’euro PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 854 59 -->
 
 <!-- tableau id=p059-t237 pages=59 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1159,7 +1110,6 @@ Numéro et intitulé de l’action / sous-action Prévisions FDC et ADP
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Prêts aux États membres de l’Union européenne dont la monnaie est l’euro Programme n° 854 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -1173,7 +1123,6 @@ Numéro et intitulé de l’action / sous-action Prévisions FDC et ADP
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2011 Prêts aux États membres de l’Union européenne dont la monnaie est l’euro PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 854 61 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1192,7 +1141,6 @@ Le niveau de participation de chaque État membre est calculé au prorata de la 
 ACTION n° 01 : Soutien financier aux États membres de l’Union européenne dont la monnaie est l’euro
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Prêts aux États membres de l’Union européenne dont la monnaie est l’euro Programme n° 854 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1229,7 +1177,6 @@ Précisions méthodologiques
 Source des données : Direction générale du Trésor.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2011 Prêts aux États membres de l’Union européenne dont la monnaie est l’euro JUSTIFICATION AU PREMIER EURO Programme n° 854 63 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1243,7 +1190,6 @@ Source des données : Direction générale du Trésor.
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Prêts aux États membres de l’Union européenne dont la monnaie est l’euro Programme n° 854 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p064-t173 pages=64 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1271,7 +1217,6 @@ Source des données : Direction générale du Trésor.
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2009 « solde des engagements non couverts par des paiements au 31/12/2009 ». En cas de changement de maquette entre 2009 et 2010 et entre 2010 et 2011, le montant sera saisi par les ministères. ** Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2011 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2010. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2011 Prêts aux États membres de l’Union européenne dont la monnaie est l’euro JUSTIFICATION AU PREMIER EURO Programme n° 854 65 -->
 
 ### JUSTIFICATION PAR ACTION
 

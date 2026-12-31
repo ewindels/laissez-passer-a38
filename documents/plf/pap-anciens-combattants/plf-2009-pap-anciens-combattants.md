@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2009
 
@@ -97,7 +96,6 @@ Les emplois sont exprimés en équivalents temps plein travaillé (ETPT). On dis
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2009 Anciens combattants, mémoire et liens avec la nation Mission 7 -->
 
 ### MISSION
 
@@ -108,7 +106,6 @@ Présentation de la programmation pluriannuelle 8
 Récapitulation des crédits 10
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Anciens combattants, mémoire et liens avec la nation Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2009 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -134,12 +131,10 @@ Pour conduire sa politique, le secrétaire d’État à la défense chargé des 
 Les actions engagées sont conduites en optimisant les crédits budgétaires alloués par le Parlement et en tenant compte des orientations arrêtées par le Président de la République. Aussi, conformément à l'esprit de la RGPP, la mission "Anciens combattants, mémoire et lien avec la Nation" est, comme l’ensemble des missions des autres ministères, placée sous le signe de l'efficacité à travers deux axes majeurs : l'amélioration de la qualité du service et la maîtrise des coûts par une meilleure organisation de ses services et de ses procédures.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Anciens combattants, mémoire et liens avec la nation 9 -->
 
 En conséquence, le programme 169 « Mémoire, reconnaissance et réparation en faveur du monde combattant » va se voir profondément modifié dans les trois prochaines années. Conformément à la décision du Conseil de modernisation des politiques publiques du 12 décembre 2007, la direction des statuts, des pensions et de la réinsertion sociale (DSPRS) sera supprimée à l'horizon 2011. Pour l’essentiel, ses missions relèveront désormais de la responsabilité de l'Office national des anciens combattants (ONAC) qui, avec les deux autres opérateurs du programme, l'Institut national des Invalides et la Caisse nationale militaire de sécurité sociale, mettra en place un service de proximité à guichet unique capable d'offrir l'ensemble des prestations aux ayants droits. Cette réforme, qui simplifiera les relations des anciens combattants et de leurs ayants-droits avec l'administration, répond donc à la nécessité d'améliorer la qualité des prestations fournies et notamment de réduire encore le délai moyen de traitement des demandes des pensionnés. Le pilotage de la performance est également au cœur de la démarche du programme 167, « Lien entre la nation et son armée). Suite aux décisions du Conseil de modernisation des politiques publiques, la Direction du service national reverra l'implantation de ses structures déconcentrées à partir de 2009. Les marges de manœuvre financières qui seront dégagées du fait de ce redéploiement serviront notamment au financement de l'intégration des notions de sécurité intérieure et de solidarité intergénérationnelle dans le programme de la JAPD, conformément aux orientations du Livre Blanc sur la défense et la sécurité nationale. Dans le même esprit, les actions 'communication' et 'promotion et valorisation du patrimoine culturel', dont l’objet est plus large que celui de la seule politique de mémoire, seront rattachées à partir de 2009 au programme 212 "Soutien de la politique de la défense" de la mission « défense ». Ainsi, le ministère de la défense, à travers la mission "Anciens combattants, mémoire et lien avec la Nation" contribue à la réforme de l'État en recherchant tout à la fois le maintien de la haute qualité des services fournis et l’optimisation des ressources budgétaires.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Anciens combattants, mémoire et liens avec la nation Mission RÉCAPITULATION DES CRÉDITS PLF 2009 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -165,7 +160,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2009 Anciens combattants, mémoire et liens avec la nation RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -187,7 +181,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Anciens combattants, mémoire et liens avec la nation Mission RÉCAPITULATION DES CRÉDITS PLF 2009 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -225,7 +218,6 @@ Avertissement
 # PROGRAMME 167
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2009 Liens entre la nation et son armée Programme n° 167 15 -->
 
 ### PROGRAMME 167
 
@@ -243,7 +235,6 @@ Avertissement
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Liens entre la nation et son armée Programme n° 167 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -256,7 +247,6 @@ Avertissement
 Le programme « Liens entre la nation et son armée » couvre les politiques concourant à l'esprit de défense et à la relation entre la nation et les forces armées. Par rapport au projet annuel de performance 2008, deux actions ont été transférées du programme 167 vers le programme 212 « Soutien de la politique de la défense », il s'agit des actions "communication" et "promotion et valorisation du patrimoine culturel" dont les crédits participent au soutien de la communication du ministère de la défense et de son patrimoine muséographique. Dorénavant, le programme couvre deux grands domaines : l'organisation de la journée d'appel de préparation à la défense (JAPD) et la politique de mémoire. Son action vise une vaste cible, à la fois des jeunes, dans le cas de la JAPD et potentiellement toute la population à travers les actions de mémoire. Le poids des deux actions qui fondent le programme est d'importance inégale. Rapportées à la gestion 2007, les dépenses de l'action JAPD représentent plus de 96 % des dépenses contre un peu plus de 3% pour l'action politique de mémoire. La démarche de performance est actuellement principalement axée sur l'action JAPD dont l’organisation est confiée à la direction du service national (DSN). La mesure de la performance de l’action politique de mémoire est à l’étude. Elle intégrera à partir de fin 2008 les résultats des travaux de la commission Kaspi dont la mission est de réfléchir à l’avenir et à la modernisation des commémorations et célébrations publiques. La réflexion sur le système de performance prendra également en compte les actions pédagogiques qui ont pour but de sensibiliser les jeunes à la mémoire et à l’esprit de défense. Dans le cadre des décisions prises par le conseil de modernisation des politiques publiques, la DSN connaîtra  à partir de 2009 une phase de réorganisation visant à l’optimisation de ses structures déconcentrées de la chaîne service national et à un recentrage sur la mission « appel de préparation à la défense » élargie à la sécurité nationale. La JAPD est pérennisée dans un esprit d’ouverture aux grands problèmes de société, notamment aux notions de sécurité et de solidarité intergénérationnelle. Les spécificités du programme « Liens entre la nation et son armée » conduisent à une orientation forte vers les usagers et le public. Cette exigence implique que les efforts soient essentiellement portés sur la qualité et l'efficience des prestations offertes. L'ambition du programme est de promouvoir l'esprit de défense et de renforcer le lien entre la nation et les forces armées en offrant des prestations et des produits de qualité tout en maîtrisant les coûts. Afin de réaliser cette ambition deux types d'objectifs ont été fixés pour la journée d’appel de préparation à la défense, dernière étape du parcours de citoyenneté, instauré par la loi du 28 octobre 1997. Ils portent d'une part sur la qualité du service offert aux usagers et d'autre part sur l'efficience par l'optimisation des moyens mis en œuvre.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2009 PROJET ANNUEL DE PERFORMANCES Programme n° 167 Liens entre la nation et son armée 17 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -267,7 +257,6 @@ Le programme « Liens entre la nation et son armée » couvre les politiques con
 ### INDICATEUR 1.2 Coût moyen par participant
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Liens entre la nation et son armée Programme n° 167 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -294,7 +283,6 @@ Le programme « Liens entre la nation et son armée » couvre les politiques con
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 167 Liens entre la nation et son armée 19 -->
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE RETRAITÉE)
 
@@ -319,7 +307,6 @@ Le programme « Liens entre la nation et son armée » couvre les politiques con
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Liens entre la nation et son armée Programme n° 167 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 <!-- tableau id=p020-t237 pages=20 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -343,7 +330,6 @@ Le programme « Liens entre la nation et son armée » couvre les politiques con
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 167 Liens entre la nation et son armée 21 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -364,7 +350,6 @@ Action n°01 (96,51%)
 Action n°02 (3,49%)
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Liens entre la nation et son armée Programme n° 167 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -375,7 +360,6 @@ ACTION n° 01 : Journée d’appel de préparation à la défense
 ACTION n° 02 : Politique de mémoire
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 167 Liens entre la nation et son armée 23 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -400,14 +384,12 @@ La mémoire des conflits du XXe siècle éclaire la réflexion sur les valeurs d
 - la production de documents pédagogiques en lien avec l'actualité commémorative ;
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Liens entre la nation et son armée Programme n° 167 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 - la publication ou le soutien d'ouvrages et l'aide à la production audiovisuelle ;
 
 - la mise en valeur du patrimoine commémoratif par le développement du tourisme de mémoire, qui se traduit, notamment, par des aides financières versées dans le cadre des contrats de projet État-région. La politique de mémoire comporte un volet international afin de promouvoir les échanges avec les pays et les peuples dont l'histoire militaire a croisé celle de la France. La mise en œuvre de la politique de mémoire est du ressort de la direction de la mémoire, du patrimoine et des archives (DMPA), sous l’autorité du secrétaire général pour l’administration. A l'échelon local, cette politique est relayée par les services départementaux de l'Office national des anciens combattants et victimes de guerre (ONAC) dans le cadre d'un partenariat avec les services du ministère.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 167 Liens entre la nation et son armée 25 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -432,7 +414,6 @@ La JAPD constitue la mission principale de la DSN. L'objectif consistant à sens
 Cet indicateur permet de mesurer la satisfaction de l’usager et donc d’apprécier le niveau de la prestation fournie par la DSN et par les armées. Mesuré depuis la création de la JAPD, le taux de satisfaction est relativement stable. Précisions méthodologiques : Ce taux peut être calculé pour chaque site, pour une période donnée. Le questionnaire porte sur les différents éléments de la JAPD (qualité des repas, date ou lieu de convocation, contact avec les militaires ou civils de la défense, etc.) et comporte un indice de satisfaction globale. Source des données : Extraction issue de la numérisation des questionnaires de satisfaction remplis par les jeunes Françaises et Français au terme de la JAPD. Données agrégées dans la base de données de la DSN. Explications sur la construction de l’indicateur : Le numérateur ne prend en compte que les réponses « satisfait » ou « très satisfait ». Depuis 2006, le questionnaire de satisfaction a été rénové et est désormais plus sélectif. De plus, le dénominateur prend désormais en compte l’ensemble des jeunes présents, qu’ils aient rempli ou non le questionnaire de satisfaction. Pour 2010, l'indicateur pourrait être composé de deux sous-indicateurs, l'un mesurant la qualité de la prestation offerte par la DSN, l'autre mesurant l'impact de la JAPD sur l'image de la Défense et des armées.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Liens entre la nation et son armée Programme n° 167 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 ### INDICATEUR 1.2 : Coût moyen par participant
 
@@ -447,7 +428,6 @@ Cet indicateur permet de mesurer la satisfaction de l’usager et donc d’appr�
 Précisions méthodologiques : Il s'agit du coût JAPD (coût DSN hors coût de recensement et coût d'archivage). Il comprend la totalité des paiements directement imputables à la JAPD de titre 3, 5 et 6, la totalité de l'évaluation du coût d'une journée de rémunérations et cotisations sociales (RCS) et de l'indemnité de JAPD des intervenants des armées mais également 77% des charges indirectes de la DSN. Ainsi dans le coût JAPD figurent des crédits du BOP 16774C-DSN (titres 2, 3 et 5), des crédits du BOP 21270C-SIAG (titre 5) et du BOP 21270-SID (titre 5) et des crédits des BOP des armées pour ce qui concerne l'évaluation du coût de rémunération d'une journée d'un intervenant des armées JAPD (titre 2). Source des données : Le numérateur est extrait de l'infocentre ACCORD LOLF avec un retraitement de la part de la DSN. Le dénominateur (nombre de présents) est extrait de la base de données de la DSN. Explications sur la construction de l’indicateur : Le numérateur peut être affecté par des dépenses exceptionnelles et/ou nouvelles dues à l’évolution de la JAPD (exemples : introduction du secourisme en 2004, la refonte d'un module pour introduire la notion de défense européenne et l'intégration future d'un module "sécurité"…). Compte tenu de l’importance des charges fixes (notamment RCS), le résultat brut peut être également affecté par une variation importante du nombre de participants.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la nation et son armée 27 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -507,7 +487,6 @@ Précisions méthodologiques : Il s'agit du coût JAPD (coût DSN hors coût de 
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Liens entre la nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 Les crédits demandés au titre des rémunérations d’activités pour l’année 2009, mentionnés dans le tableau ci-dessus, intègrent le schéma d’emplois fixé à – 844 ETPT pour l’année 2009. Ils excluent les crédits non liés directement aux effectifs en activité, à différentes prestations sociales, aux dépenses du personnel de réserve et à la non-activité (cf. tableau infra relatif aux dépenses non directement liées aux effectifs en activité).
 
@@ -568,7 +547,6 @@ a) économies de 173 ETPT :
 - 70 ETPT (28 ETPT civils et 42 ETPT militaires) dans le cadre de l'effet report des suppressions de 2008 (70 ETPT) en lien principalement avec le non-remplacement d'un départ à la retraite sur deux ;
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la nation et son armée 29 -->
 
 - 103 ETPT (28 ETPT civils et 75 ETPT militaires) dans le cadre des premières applications de la révision générale des politiques publiques. b) un solde de transferts négatif de 671 ETPT composé de :
 
@@ -615,7 +593,6 @@ Le personnel civil du programme 167 représente 2,2% des effectifs du personnel 
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Liens entre la nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p030-t139 pages=30 -->
 - **Titre** : 4 – 1 Prévisions de sorties en 2009.
@@ -660,7 +637,6 @@ Le personnel civil du programme 167 représente 2,2% des effectifs du personnel 
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la nation et son armée 31 -->
 
 (1) Les autres entrées correspondent notamment aux réintégrations à la suite des détachements, des retours de congés de non-activité, des retours de congés non rémunérés et des transferts entre les programmes. Les flux présentés au titre de 2009 concernent la seule DSN, tandis que ceux présentés au titre de 2008 incluent également la DICOD et le SHD, dont les effectifs sont transférés au programme 212 à compter du 1er janvier 2009. S’agissant du personnel civil, les autres entrées comprennent 21 arrivées au titre de la requalification du personnel de catégorie B et C en catégorie A et B. Le recrutement prévu correspond à l’affectation d’un lauréat du concours de secrétaire administratif, initialement prévue sur 2008.
 
@@ -703,7 +679,6 @@ Le personnel civil du programme 167 représente 2,2% des effectifs du personnel 
 (2) Les coûts HP correspondent aux catégories 21 et 22HP hors réservistes, non-activité et indemnités liées à l’activité des forces. Il est à noter que, pour le personnel militaire, les entrées et les sorties du programme 167 « Liens entre la nation et son armée », s’effectuant majoritairement au sein du programme 178 « Préparation et emploi des forces », les coûts moyens sont ceux de ce programme.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Liens entre la nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ### AUTRES EFFETS DE STRUCTURE
 
@@ -755,7 +730,6 @@ Le PLF 2009 a été construit avec l’hypothèse d’une valeur du point foncti
 Un effort particulier en matière de reconnaissance professionnelle du personnel civil est engagé depuis la loi de finances initiale pour 2003. Le projet de loi de finances pour 2009 s'inscrit dans la continuité de cet effort avec la mise en place de mesures de requalification de la filière administrative (requalification d'adjoints administratifs en secrétaires administratifs et de secrétaires administratifs en attachés).
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la nation et son armée 33 -->
 
 Le personnel militaire bénéficie de mesures statutaires générales avec la mise en œuvre d'un nouvel échelonnement indiciaire. Cette mesure se conjugue avec l'entrée en vigueur au 1er janvier 2009 des nouveaux statuts particuliers. Les grilles indiciaires associées vont alors être progressivement mises en œuvre pour l'ensemble des catégories de militaires à compter de 2009 (pour un montant de 65,5 M€ au niveau ministériel), dans le cadre d'un plan triennal. 2.2 - Mesures indemnitaires
 
@@ -791,7 +765,6 @@ Afin de permettre l'adaptation du ministère de la défense aux nouvelles missio
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Liens entre la nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 Taux applicables en 2009 :
 
@@ -838,7 +811,6 @@ Il s’agit de dépenses, qui n’étant pas directement liées aux effectifs en
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la nation et son armée 35 -->
 
 ### GRANDS PROJETS TRANSVERSAUX ET CRÉDITS CONTRACTUALISÉS
 
@@ -891,7 +863,6 @@ pour 2009
 [^360]: 360 000 318 777 Le ministère de la défense participera aux contrats de projets État-Région (CPER) avec la région Lorraine à hauteur de 1,5 M€ d’autorisations d’engagement pour la période 2007-2013. Ce projet vise à donner aux visiteurs et touristes, dans la perspective du centième anniversaire de la bataille de Verdun en 2016, la lisibilité et les outils pour la compréhension de la Grande Guerre et des lieux qu’elle a marqués de son empreinte. Les paiements s’élèveront respectivement à :
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Liens entre la nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ### COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
@@ -980,7 +951,6 @@ Total 31,78 Après 2011 Total
 1,11 31,78
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la nation et son armée 37 -->
 
 <!-- tableau id=p037-t151 pages=37 -->
 - **Titre** : AU TITRE DE L’EXERCICE 2009 Engagements 2009
@@ -995,7 +965,6 @@ Total 31,78 Après 2011 Total
 Les informations relatives à l’indicateur bureautique seront fournies dans le PAP du programme 212.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Liens entre la nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p038-t173 pages=38 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1018,7 +987,6 @@ Les informations relatives à l’indicateur bureautique seront fournies dans le
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la nation et son armée 39 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1067,7 +1035,6 @@ L'année 2009 verra le début de la phase de réorganisation de la DSN, suite au
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Liens entre la nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 - Entretien du personnel :
 
@@ -1082,7 +1049,6 @@ L'année 2009 verra le début de la phase de réorganisation de la DSN, suite au
 " Changements de résidence " Compte tenu de la spécificité de ce poste de dépense, l’enveloppe a été calculée à partir d’états statistiques. " Transport et déplacement du personnel DSN " Cette enveloppe permet de couvrir les besoins liés aux missions du personnel de l’administration centrale, des organismes de la chaîne du service national et des  intervenants JAPD issus des différentes armées. Une mesure d’économie est prévue par le biais d’une rationalisation des déplacements réalisés (limitation des déplacements, développement de la visioconférence et des conférences téléphoniques). 2. Crédits liés à la structure
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la nation et son armée 41 -->
 
 <!-- tableau id=p041-t190 pages=41 -->
 | Catégorie de coûts | Sous-catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Coût unitaire (en CP) |
@@ -1136,7 +1102,6 @@ Ne sont concernés par cette dépense que trois organismes de la chaîne (BSN de
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Liens entre la nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 - Activité JAPD :
 
@@ -1155,7 +1120,6 @@ Ne sont concernés par cette dépense que trois organismes de la chaîne (BSN de
 " Frais postaux " Les dépenses de cette sous-catégorie sont centralisées et couvrent principalement les frais relatifs aux correspondances avec les jeunes des JAPD, les convocations à JAPD et les dépenses du bureau central d'archives administratives militaires (BCAAM). Les surcoûts liés à la fermeture des bureaux de poste inter-armées ont été intégrés dans les montants demandés. " Relations publiques – objets promotionnels " L’achat de crayons de papier en substitution des porte-mines a été repris dans la sous-catégorie « achat et location de matériels informatiques et consommables et de fournitures générales ». " Relations publiques – frais de représentation et manifestation " Ces crédits sont destinés à pourvoir l’administration centrale et les organismes de la chaîne du service national d’objets de représentation et/ou des frais relatifs aux dépenses d’alimentation lors de manifestations officielles ou de cohésion. Les crédits (60 000 €)  de dépenses de représentation à caractère alimentaire sont désormais positionnés sur cette sous-catégorie de coûts. " Relations publiques – autres services et prestations extérieures de communication " Cette enveloppe permet de financer les évènements liés à la JAPD (stand, salon, forum, publicité) et l’achat de médailles pour le personnel civil. Tenant compte de la spécificité de la mission, le nombre d’évènements (stand, salon, forum) prévu en 2009 reste identique à celui de 2008. " Production - impressions " Ces crédits sont destinés à financer les imprimés au profit de la JAPD. Le montant présenté est en baisse de 5% par rapport au PLF 2008 ; cette baisse résulte de la mise en place de MOPATE. " Documentation - Abonnements" Cette sous-catégorie de dépense recouvre les dépenses liées aux abonnements spécifiques et journaliers de la chaîne SN. La baisse de l'enveloppe annuelle par rapport aux années 2007 et 2008 est la conséquence de l'effort de rationalisation des dépenses.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la nation et son armée 43 -->
 
 - Achat, location et entretien des matériels
 
@@ -1171,7 +1135,6 @@ Ne sont concernés par cette dépense que trois organismes de la chaîne (BSN de
 Ces crédits correspondent au produit des cessions de véhicules de la DSN.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Liens entre la nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p044-t139 pages=44 -->
 - **Titre** : 4. Crédits spécifiques
@@ -1232,7 +1195,6 @@ Paiement des livraisons de matériels audiovisuels au profit de la JAPD. A titre
 Il s’agit des prévisions de ventes des matériels divers de la chaîne SN.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la nation et son armée 45 -->
 
 <!-- tableau id=p045-t150 pages=45 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1292,7 +1254,6 @@ Engagements 2008
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Liens entre la nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 AU TITRE DE L’EXERCICE 2009 Engagements 2009
 
@@ -1340,7 +1301,6 @@ La politique de mémoire conduite par l'Etat vise à conserver le souvenir des c
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la nation et son armée 47 -->
 
 Les crédits de fonctionnement de cette action financent les actions de mémoire. Ces crédits correspondent à 1 476 000 € d'autorisations d'engagement et de crédits de paiement. Dans l'éventail des moyens mis en œuvre pour entretenir la mémoire des conflits du XXe siècle - actions pédagogiques, expositions, publications, soutien aux initiatives locales - la commémoration occupe une place privilégiée. Elle est, en effet, l'occasion de mobiliser l'attention sur un événement, notamment en associant les médias, et d'exprimer la cohésion de la communauté nationale par le biais de son histoire. Le programme de l'année 2009 devrait notamment s'articuler autour des thèmes suivants :
 
@@ -1381,7 +1341,6 @@ Les crédits liés à l'activité couvrent le champ des actions de mémoire, l'e
 - Frais de communication, documentation et relations publiques «Production» Les crédits de fonctionnement permettent de financer la revue Les chemins de la mémoire. Cette revue mensuelle a été créée en 1990. Elle vise à préserver et transmettre la mémoire des grands conflits du XXe siècle (Première et Seconde guerre mondiale, Indochine, Résistance, déportation…). Tirée actuellement à 264 000 exemplaires annuels, elle est diffusée gratuitement auprès de certains organismes (notamment du ministère de la Défense, élus, associations d'anciens combattants, centres de documentation et d’information de lycées et collèges, etc.), de particuliers et de certains médias.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Liens entre la nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 «Relations publiques» Les dépenses de relations publiques concernent les actions de mémoire, dont les commémorations. L'hétérogénéité des actions entreprises dans ce cadre rend le calcul du coût unitaire par opération inopérant. Deux types de cérémonies sont mises en œuvre : Les cérémonies légales, pour un total d'environ 700 000 €: Neuf journées nationales commémoratives sont arrêtées par des textes législatifs ou réglementaires :
 
@@ -1412,7 +1371,6 @@ Outre les cérémonies légales et l'hommage traditionnel à Jean Moulin au Pant
 - installation le long du parcours du souvenir d’une signalétique informative. Le Mémorial des guerres en Indochine À Fréjus, le réaménagement de la salle historique du Mémorial des guerres en Indochine a été entrepris et permettra de fournir en 2009 une information plus attractive pour les jeunes générations, notamment grâce aux moyens audiovisuels. Le Mémorial du Mont Faron La modernisation de la muséographie du Mémorial du Débarquement a débuté par une réfection complète de l'étanchéité de cet ouvrage. Le camp du Struthof Les activités pédagogiques et culturelles organisées par le Centre européen du résistant déporté permettent d'accueillir et de sensibiliser à la déportation et au système concentrationnaire un public européen de 180 000 à 200 000 visiteurs chaque année. En 2009 sera entreprise la restauration complète de la baraque qui abrite le four crématoire de l'ancien camp, grâce à un fonds de concours apporté par la Commission exécutive du Struthof.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la nation et son armée 49 -->
 
 <!-- tableau id=p049-t153 pages=49 -->
 - **Titre** : A titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des ressources extrabudgétaires par catégorie de coûts est la suivante :
@@ -1458,7 +1416,6 @@ Les crédits d’investissement sont consacrés aux travaux d'entretien des sép
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Liens entre la nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 Ces crédits proviennent du remboursement par la Belgique des dépenses d’entretien des sépultures militaires belges en France.
 
@@ -1500,7 +1457,6 @@ Les dépenses d'intervention, matérialisées par  les crédits de transferts au
 - sensibiliser, avec les associations régionales des auditeurs de l'Institut des hautes études de défense nationale, les professeurs stagiaires, dès leur formation initiale, aux problématiques de mémoire et de défense. L’ONAC poursuivra en 2009 le développement de ses actions pédagogiques grâce au concours de l’Etat (225 000 €) : participation à l’organisation dans chaque département du concours national de la Résistance et de la Déportation, pédagogie autour des cérémonies patriotiques, actions de mémoire rendant hommage aux combattants et victimes de tous les conflits.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la nation et son armée 51 -->
 
 L'accent sera mis sur l'actualisation, en liaison avec la DMPA de l’exposition « La Citoyenneté » diffusée dans tous les services départementaux pour être présentée aux scolaires et au grand public, ainsi que sur la nouvelle édition du concours Les petits artistes de la mémoire. Des partenariats ont été établis avec les principales fondations qui, à terme, auront la charge de suppléer les nombreuses associations d'anciens combattants, résistants, internés ou déportés : Fondation de la France Libre, Fondation de la Résistance, Fondation pour la mémoire de la Déportation, Fondation Charles de Gaulle, Fondation pour la mémoire de la Shoah, Fondation Maréchal de Lattre. COÛTS SYNTHÉTIQUES
 
@@ -1539,7 +1495,6 @@ Une partie des paiements 2009 (360 000€) et les paiements 2010 et 2011 corresp
 Le reste à payer sur engagements 2009 correspond aux engagements relatifs aux travaux de rénovation des sépultures.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Liens entre la nation et son armée Programme n° 167 ANALYSE DES COÛTS PLF 2009 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1600,7 +1555,6 @@ Politique de mémoire
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2009 ANALYSE DES COÛTS Programme n° 167 Liens entre la nation et son armée 53 -->
 
 ### OBSERVATIONS
 
@@ -1623,7 +1577,6 @@ La contribution du programme "Soutien de la politique de la défense" représent
 # PROGRAMME 169
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2009 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 55 -->
 
 ### PROGRAMME 169
 
@@ -1642,7 +1595,6 @@ La contribution du programme "Soutien de la politique de la défense" représent
 <!-- /sommaire -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1659,7 +1611,6 @@ Le dispositif déployé en faveur du monde combattant concerne pour l'essentiel 
 - la mise en œuvre des droits et avantages accordés aux pensionnés et anciens combattants et victimes de guerre, qu'ils relèvent du CPMIVG ou d'autres législations (code de la mutualité, code de la sécurité sociale…). Il comprend aussi bien le service fourni par la direction des statuts, des pensions et de la réinsertion sociale (DSPRS) que par les deux opérateurs, l’office national des anciens combattants (ONAC) et l’institution nationale des invalides (INI). Afin de renforcer la coordination de l’action avec ces opérateurs la DSPRS exerce la tutelle sur ces derniers. Un contrat d’objectifs et de moyens est en cours de négociation entre l’ONAC et ses tutelles pour la période 2009-2013. L’Institution Nationale des Invalides, certifiée par la Haute Autorité de Santé, s’est engagée dans un projet stratégique interne, qui sera suivi, également, d’un contrat d’objectifs et de moyens. Le premier Conseil de modernisation des politiques publiques a décidé, le 12 décembre 2007, "la mise en œuvre de la rationalisation de l’administration au service des anciens combattants". Cette réforme vise à adapter l’ensemble des moyens à la réduction du nombre de bénéficiaires, et a pour objectif de faire offrir, par l'ONAC, l’ensemble des prestations aux anciens combattants, dans le cadre d’un service départemental de proximité en maintenant la qualité des prestations rendues. La réforme induit la disparition de la DSPRS (administration centrale et services déconcentrés) au plus tard le 31 décembre 2011.Cette réforme affectera le programme et sa structure essentiellement à compter de 2010. Elle permettra d'une part, de donner aux opérateurs du ministère (Office national des anciens combattants et victimes de guerre, Institution nationale des Invalides et Caisse nationale militaire de sécurité sociale) un rôle accru dans l’action menée en faveur des anciens combattants ; d'autre part, de renforcer l'expertise des directions du secrétariat général pour l’administration par le transfert à leur profit de certaines missions de la DSPRS. Ainsi, pour l’année 2009, le programme reste globalement stable et couvre deux grands domaines métiers, la reconnaissance et la réparation d'une part, environ 80% de l'activité, la mémoire d'autre part, environ 20% de l'activité. Il agit au profit de trois grands types de bénéficiaires ou d'activités : les anciens combattants, considérés dans leur acception la plus large (toutes générations confondues), les titulaires d'une pension militaire d'invalidité et leurs ayant causes et enfin l'entretien des nécropoles. Le poids des dépenses de personnels et de fonctionnement du programme représente 3% des crédits, les 97% restants sont constitués par le versement des différentes prestations. L'ambition du programme est de garantir à ses bénéficiaires des prestations de qualité tout en assurant aux contribuables l'efficience de l'activité. Afin de réaliser l'ambition du programme, deux objectifs stratégiques ont été fixés et assignés à la DSPRS et ses opérateurs. Le premier objectif stratégique porte sur l'adéquation entre les dépenses de soutien et le niveau d'activité. Cet objectif sera in fine atteint avec la mise en œuvre de la décision du Conseil de modernisation des politiques publiques visant à rationaliser le soutien administratif au service des anciens combattants.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2009 Mémoire, reconnaissance et réparation en faveur du monde combattant PROJET ANNUEL DE PERFORMANCES Programme n° 169 57 -->
 
 Le second objectif stratégique porte sur la qualité du service. Il a notamment pour but de réduire les délais de traitement des dossiers et de renforcer encore la coordination entre les acteurs, lorsqu'il s'agit d'une mise en œuvre par processus.  La simplification des procédures et la modernisation des outils ont été identifiées comme facteurs clés de succès. Le pilotage par la performance a permis de constater qu’en 2004, en moyenne 479 jours s'écoulaient entre la date de la demande et la notification de la pension militaire d’invalidité. La mise en œuvre des recommandations de l’audit de modernisation, conduit en 2006, se traduit par une forte réduction du délai de traitement, estimé à 340 jours en 2008. Pour atteindre les objectifs stratégiques du programme, deux types d'indicateurs ont été mis en place :
 
@@ -1694,7 +1645,6 @@ Le second objectif stratégique porte sur la qualité du service. Il a notamment
 ### INDICATEUR 4.1 Coût de la journée d’un pensionnaire de l’INI
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1727,7 +1677,6 @@ Le second objectif stratégique porte sur la qualité du service. Il a notamment
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 169 Mémoire, reconnaissance et réparation en faveur du monde combattant 59 -->
 
 <!-- tableau id=p059-t254 pages=59 -->
 - **Titre** : 2009 / CRÉDITS DE PAIEMENT
@@ -1756,7 +1705,6 @@ Le second objectif stratégique porte sur la qualité du service. Il a notamment
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1787,7 +1735,6 @@ Le second objectif stratégique porte sur la qualité du service. Il a notamment
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 169 Mémoire, reconnaissance et réparation en faveur du monde combattant 61 -->
 
 <!-- tableau id=p061-t254 pages=61 -->
 - **Titre** : 2008 / CRÉDITS DE PAIEMENT
@@ -1816,7 +1763,6 @@ Le second objectif stratégique porte sur la qualité du service. Il a notamment
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 <!-- tableau id=p062-t237 pages=62 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1841,7 +1787,6 @@ Le second objectif stratégique porte sur la qualité du service. Il a notamment
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 169 Mémoire, reconnaissance et réparation en faveur du monde combattant 63 -->
 
 ### DÉPENSES FISCALES1
 
@@ -1884,7 +1829,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable. 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2008 ou 2007) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -1914,7 +1858,6 @@ Action n°04 (0,37%)
 Action n°05 (1,55%)
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2009 Mémoire, reconnaissance et réparation en faveur du monde combattant PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 169 65 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1945,7 +1888,6 @@ ACTION n° 04 : Entretien des lieux de mémoire
 ACTION n° 05 : Soutien
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -1958,7 +1900,6 @@ La dette viagère recouvre les dépenses relatives au paiement des pensions mili
 L'administration centrale de la DSPRS exerce les attributions relatives à la législation et la réglementation relevant du droit à pensions et à la retraite du combattant, contrôle l'activité des services qui lui sont rattachés et centralise les éléments statistiques. Elle entretient des relations au niveau central avec la Commission consultative médicale, organisme rattaché au secrétaire général pour l’administration, qui intervient dans la procédure d'instruction des pensions. Les directions interdépartementales instruisent les demandes de pensions des ayants droit et ayants cause (premières concessions, révisions et aggravations) et liquident les pensions. Elles assurent le fonctionnement des centres de réforme, organisent les expertises médicales et gèrent le contentieux des PMI. Lorsque le demandeur est un militaire de carrière, le dossier est transmis pour décision (rejet ou proposition de concession) à la sous-direction des pensions de la direction des ressources humaines du ministère de la défense (SDRH/DRH-MD). La décision de concession est prise par le service des pensions du ministère du budget, des comptes publics et de la fonction publique sur proposition des directions interdépartementales ou de la SDRH/DRH-MD (militaires de carrière). La notification de la décision est dans tous les cas à la charge de la DI. L’instruction des demandes de retraite du combattant est effectuée par les directions interdépartementales, après visa de l’ONAC. Le paiement des pensions et de la retraite du combattant est assuré par l'intermédiaire du compte d'affectation spéciale "pensions" supporté par le programme 743.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2009 Mémoire, reconnaissance et réparation en faveur du monde combattant PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 169 67 -->
 
 ### ACTION n° 02 Gestion des droits liés aux pensions militaires d’invalidité
 
@@ -1977,7 +1918,6 @@ Cette action concerne les droits ouverts à des titulaires d'une pension militai
 La DSPRS gère les crédits et propose la politique. Elle assure, grâce au CERAH, un rôle d’information, de formation, de normalisation, d’évaluation technique qui a une portée interministérielle. Les directions interdépartementales des anciens combattants assurent la gestion financière et le remboursement aux prestataires de santé et hôpitaux des dépenses liées aux soins médicaux gratuits après avis d’un médecin conseil sur le lien entre les infirmités pensionnées et les prescriptions. Il en va de même pour les cures thermales, pour les soins et le forfait d’hébergement. Elles fournissent, par leurs centres d’appareillage, les prestations nécessaires : consultation d’appareillage, vérification de la prescription, commande du matériel, réception et vérification, liquidation et mandatement.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 Les crédits correspondants leur sont délégués à cet effet. Enfin, l’Institution nationale des Invalides dispose d’un atelier d’appareillage spécifique qui développe une coopération avec celui du CERAH. ACTION n° 03 Solidarité
 
@@ -1996,7 +1936,6 @@ Outre les actions décrites ci-dessus, cette rubrique recouvre les subventions p
 - l’INI a pour objet d’accueillir dans un centre de pensionnaires, à titre permanent ou temporaire, les invalides bénéficiaires du code des pensions militaires d’invalidité et des victimes de guerre satisfaisant à certaines conditions et de dispenser dans un centre médico-chirurgical des soins en hospitalisation ou en consultation aux malades et blessés en vue de leur réadaptation fonctionnelle, professionnelle et sociale.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2009 Mémoire, reconnaissance et réparation en faveur du monde combattant PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 169 69 -->
 
 ### ACTION n° 04 Entretien des lieux de mémoire
 
@@ -2011,7 +1950,6 @@ Cette action regroupe les dépenses directes de soutien des actions 1, 2 et 3 et
 -les rémunérations et charges sociales des personnels civils et le fonctionnement des services déconcentrés et assimilés de la DSPRS ; - les rémunérations et charges sociales des personnels civils de l'administration centrale de la DSPRS et de la Commission consultative médicale.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2046,7 +1984,6 @@ Précisions méthodologiques : l'indicateur est mesuré trimestriellement et con
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2009 Mémoire, reconnaissance et réparation en faveur du monde combattant OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 169 71 -->
 
 Précisions méthodologiques : L'indicateur est mesuré trimestriellement et consolidé annuellement. L’objectif fixé (prévision) représente la charge annuelle qu’un agent doit pouvoir assurer sans que la qualité ne s’en ressente. Cette norme établie à partir des conclusions d’un rapport sur l’évolution de l’activité et de l’organisation des directions interdépartementales des anciens combattants permet également de définir l’effectif nécessaire ; elle a été établie en prenant en compte la réduction de la durée annuelle du travail. Le résultat atteint une année ne remet pas en cause cette cible. A partir de 2008, tous les militaires et appelés qui ont servi en Afrique du Nord auront atteint 65 ans et en principe fait valoir leur droit à la retraite du combattant. La baisse du nombre de dossiers reçus explique la baisse du nombre de dossiers traités par agent. Après 2010, le nombre des entrées devrait devenir marginal. L'indicateur ne sera alors plus significatif, ce qui justifie l'absence de cible à cette échéance. Sources des données : DSPRS (directions interdépartementales des anciens combattants). Explications sur la construction de l’indicateur :
 
@@ -2073,7 +2010,6 @@ Précisions méthodologiques : cet indicateur permet de mesurer le délai moyen 
 L’objectif porte sur le règlement des soins médicaux gratuits et les prestations d'appareillage. Le nombre de prestations de soins gratuits est tendanciellement orienté à la baisse même s’il n'est pas proportionnel au nombre de pensionnés. L’activité relative à l'appareillage est plus fluctuante, compte tenu de l'évolution des techniques et parce que ces prestations sont également offertes aux ressortissants des autres régimes de sécurité sociale. L’objectif de performance consiste à améliorer la qualité du service en recherchant le meilleur coût. Pour mesurer la réalisation de ces objectifs, deux types d'indicateurs ont été retenus : deux indicateurs relatifs au nombre de dossiers traités par agent et un indicateur de délai de traitement. Les principaux facteurs d'amélioration résident dans l'amélioration de la prévision et l'adaptation des effectifs à l'activité et la maîtrise des processus. Après la décision prise dans le cadre de la RGPP, le maintien et la continuité de la qualité des prestations feront l'objet d'attentions particulières pour assurer, le transfert des activités, dès 2010, vers les organismes qui en prendront la responsabilité.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 ### INDICATEUR 2.1 : Nombre moyen de dossiers de soins médicaux gratuits traités par agent
 
@@ -2120,7 +2056,6 @@ Précisions méthodologiques : L'indicateur est mesuré trimestriellement et con
 Précisions méthodologiques : La saisie des données nécessaires à la mesure de l'indicateur a démarré au 1er janvier 2005. La mesure des délais est effectuée sur la base des seuls appareillages fabriqués sur mesure (ortho prothèses, chaussures orthopédiques et prothèses oculaires). La moyenne est effectuée sur l'ensemble des directions interdépartementales. L'indicateur est calculé trimestriellement et consolidé annuellement. L'indicateur manquait de données historiques, ainsi la cible 2008 a été initialement fixée à 69 jours au vu des résultats 2005. Après deux années de gestion une cible à 74 jours apparaît plus réaliste. Sources des données : DSPRS (directions interdépartementales des anciens combattants). Explications sur la construction de l’indicateur :
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2009 Mémoire, reconnaissance et réparation en faveur du monde combattant OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 169 73 -->
 
 - Le numérateur donne la durée totale des délais de traitement des dossiers clos dans l'année. Le délai de traitement d'un dossier est le temps écoulé entre la réception de la demande à la direction interdépartementale et la livraison de l'appareillage au demandeur (date d'expédition ou de remise à l'intéressé par la direction ou par le fournisseur).
 
@@ -2153,7 +2088,6 @@ Précisions méthodologiques : les actes de solidarité revêtent une grande div
 L'activité cartes et titres connaît une forte décroissance, ce qui explique la baisse de la prévision actualisée pour 2007. Cette tendance devrait se confirmer à l'avenir. Affecté du biais observé dans la réalisation 2007, les ETP pris en compte instruisant également  tous les autres dossiers du domaine "Titres et statuts", cet indicateur n'aura plus vocation à être suivi en 2010 dans ses modalités de calcul actuelles. La procédure de refonte pour le rendre plus pertinent est en cours d'étude.  Elle est intégrée dans le nouveau contrat d'objectifs et de moyens en cours d'élaboration. Précisions méthodologiques : les dossiers traités sont ceux qui ont fait l'objet de la délivrance d'un titre d'ancien combattant ou de victime de guerre dans l'année ainsi que toutes les pièces établies dans l'année valant certificat ou attestation sur la situation des demandeurs.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 L'indicateur est mesuré annuellement. Sources des données : services départementaux de l'ONAC. Explications sur la construction de l’indicateur :
 
@@ -2180,7 +2114,6 @@ La cible fixée prend en compte l'évolution des rémunérations et charges soci
 - Au dénominateur : nombre de journées réalisées au Centre des pensionnaires au cours de l'exercice.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2009 Mémoire, reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 75 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2211,7 +2144,6 @@ La cible fixée prend en compte l'évolution des rémunérations et charges soci
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p076-t143 pages=76 -->
 - **Titre** : DÉPENSES DE PERSONNEL
@@ -2275,7 +2207,6 @@ Catégorie C
 67,7%
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2009 Mémoire, reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 77 -->
 
 ### 2 - Commentaires sur le schéma d'emplois 2009
 
@@ -2314,7 +2245,6 @@ Le personnel civil du programme 169 « Mémoire, reconnaissance et réparation e
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p078-t131 pages=78 -->
 - **Titre** : 4 – 1 Prévisions de sorties en 2009.
@@ -2359,7 +2289,6 @@ Il est prévu des sorties nettement supérieures aux entrées. Cette évolution 
 (1) Les coûts moyens prévisionnels présentés ci-dessus sont des coûts issus de l’exécution 2007 (RAP 2007) revalorisés de manière uniforme et selon les hypothèses retenues en construction budgétaire (1,6% par an). (2) Les coûts moyens prévisionnels ci-dessus intègrent la contribution employeur des ouvriers de l’Etat (27%) conformément aux règles de construction budgétaire. (3) Les coûts moyens par catégorie d’emplois sont des coûts moyens indiciaire, indemnitaire et de cotisations sociales hors compte d’affectation spéciale « Pensions » et hors prestations sociales et allocations diverses.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2009 Mémoire, reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 79 -->
 
 <!-- tableau id=p079-t131 pages=79 -->
 - **Titre** : 5 – 2 - Coûts moyens prévisionnels annuels des recrutements et des sorties définitives 2009
@@ -2409,7 +2338,6 @@ Le programme 169 regroupe le personnel de la direction des statuts, des pensions
 Le PLF 2009 a été construit avec l’hypothèse d’une valeur du point fonction publique de 54,8474 € le 1er janvier 2009. L’impact en 2009 de la hausse du point fonction publique intervenue le 1er mars 2008 (0,5%) et le 1er octobre 2008 (0,3%) est estimé à 0,108 M€ au titre de l’extension en année pleine. Les hausses du point fonction publique de 0,5% au 1er juillet 2009 et de 0,3% au 1er octobre 2009 sont évaluées à 0,114 M€.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ### 2 - Mesures catégorielles
 
@@ -2455,7 +2383,6 @@ Taux applicables en 2009 :
 -contribution employeur personnel civil                   :    60,44 % - contribution allocation temporaire d’invalidité         :     0,32 % - contribution employeur ouvriers d’Etat                   :    27,00 % La subvention d’équilibre au Fonds spécial des pensions des ouvriers des établissements industriels de l’Etat (FSPOEIE) est positionnée pour l’ensemble du ministère sur le programme 146 « Equipement des forces ». Par ailleurs, le montant de la cotisation employeur au Fonds national d’aide au logement (FNAL) est de 0,13 M€.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2009 Mémoire, reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 81 -->
 
 ### 2 - Les prestations sociales (catégorie 23)
 
@@ -2484,7 +2411,6 @@ Il s’agit de dépenses, qui n’étant pas directement liées aux effectifs en
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ### COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
@@ -2581,7 +2507,6 @@ Dette viagère (action 1)
 [^200]: 200 000
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2009 Mémoire, reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 83 -->
 
 ### ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS – PÉRIMÈTRE HORS T2
 
@@ -2610,7 +2535,6 @@ Les échéanciers de paiement ci-dessous associés aux hypothèses d'engagements
 Les informations relatives à l'indicateur bureautique sont fournies dans le PAP du programme 212.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p084-t126 pages=84 -->
 | SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS | SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS | SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS |  |  |  |  |  |
@@ -2636,7 +2560,6 @@ Les informations relatives à l'indicateur bureautique sont fournies dans le PAP
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2009 Mémoire, reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 85 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2681,7 +2604,6 @@ La sous-action 10 recouvre les dépenses relatives au paiement des pensions mili
 Les prévisions reposent sur une diminution des effectifs des pensionnés, estimée à 5,5% en 2008 et 2009. Elles intègrent l'entrée de nouveaux ayants cause dans le dispositif à la suite des mesures de décristallisation de 2007. Ainsi, la dotation pour le PLF 2009 intègre d’une part l’économie liée à la baisse des effectifs et d’autre part des crédits supplémentaires, à hauteur de 15 M€, destinés au financement de l’effet en 2009 des revalorisations du point fonction publique 2008 et 2009. A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par catégorie de coûts est la suivante : NEANT
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p086-t143 pages=86 -->
 - **Titre** : Évolution des effectifs et des crédits consacrés aux pensions militaires d'invalidité et des victimes de la guerre : (consommation et nombre de pensionnés prévisionnels pour 2008 et 2009)
@@ -2723,7 +2645,6 @@ Diminution de 46 M€ pour tenir compte de la diminution du nombre de bénéfici
 L'année 2007 a été marquée par l'arrivée à l'âge de 65 ans des appelés des derniers contingents ayant servi en Afrique du Nord. La diminution des effectifs amorcée en 2007 se poursuit en 2008 et s'accentue en 2009, mais elle reste encore atténuée par de nouvelles entrées correspondant à des ressortissants, qui ont soit obtenu récemment la carte du combattant, soit ont fait valoir leur droit à retraite du combattant avec retard. Des entrées sont attendues, plus particulièrement de ressortissants Algériens domiciliés en Algérie qui n'avaient pu à ce jour bénéficier de la carte du combattant en raison de la fermeture du service d'Alger. Les sorties seront de l’ordre de 66 000, ce qui entraîne une diminution nette de la dotation de 11 M€. Celle-ci permettra toutefois la prise en charge de 10 000 entrées, qui pour la plupart bénéficieront d'un rappel sur plusieurs années. A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par catégorie de coûts est la suivante : NEANT
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2009 Mémoire, reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 87 -->
 
 <!-- tableau id=p087-t143 pages=87 -->
 - **Titre** : Évolution des effectifs et des crédits consacrés à la retraite du combattant: (consommation et nombre de pensionnés prévisionnels pour 2008 et 2009)
@@ -2773,7 +2694,6 @@ AU TITRE DES EXERCICES ANTÉRIEURS A 2009
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p088-t151 pages=88 -->
 - **Titre** : ACTION n° 02 : Gestion  des droits liés aux pensions militaires d’invalidité
@@ -2830,7 +2750,6 @@ Pour suivre l'évolution des coûts de santé, la dotation prend en compte une r
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2009 Mémoire, reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 89 -->
 
 ### SOUS-ACTION n° 21 : Appareillage des mutilés
 
@@ -2867,7 +2786,6 @@ Les bénéficiaires de l'appareillage sont les invalides pensionnés atteints d'
 Les directions interdépartementales des anciens combattants et, à l'étranger, le service des anciens combattants du Maroc, interviennent également pour l'appareillage des assurés d'autres régimes de protection sociale. A ce titre, ils sont remboursés des avances consenties par la voie du fonds de concours "remboursements par les divers régimes d'assurance et d'assistance et par les handicapés de toutes dépenses afférentes à l'appareillage des mutilés". Les prévisions de rattachement pour 2009 sont de 200 000 €.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 Le CERAH est financé également par des attributions de produits résultant de son activité. Celles-ci concernent le produit des cessions de travaux d'études ou de recherche et de résultats d'essais, des concessions de licences ou des cessions de droits de propriété industrielle, et la rémunération d'actions de formation. Pour 2009 elles sont estimées à 350 000 €. Evolution des crédits consacrés à l'appareillage des mutilés (y compris les crédits dédiés au CERAH)
 
@@ -2923,7 +2841,6 @@ Les réductions accordées par la SNCF représentent 50 % ou 75 % des tarifs de 
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2009 Mémoire, reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 91 -->
 
 NB : Les effectifs communiqués dans les précédents documents budgétaires concernaient la totalité des détenteurs d'une carte d'invalidité. Seuls sont comptabilisés dans ce tableau ceux qui sont pris en charge sur le programme 169, comme cela était déjà le cas dans le RAP 2007. SOUS-ACTION n° 23 : Remboursement des prestations de sécurité sociale aux invalides
 
@@ -2974,7 +2891,6 @@ La situation déficitaire des exercices précédents ayant été apurée, la dot
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ### ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS
 
@@ -3025,7 +2941,6 @@ AU TITRE DES EXERCICES ANTÉRIEURS A 2009 Reste à payer fin 2007 *
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2009 Mémoire, reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 93 -->
 
 ### SOUS-ACTION n° 30 : Fonds de solidarité pour les anciens combattants d’Afrique du Nord et d’Indochine
 
@@ -3071,7 +2986,6 @@ Les crédits du fonds de solidarité sont en diminution de 1,790 M€, soit de p
 (* : prévision)
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ### SOUS-ACTION n° 31 : Majoration des rentes mutualistes des anciens combattants et victimes de guerre
 
@@ -3119,7 +3033,6 @@ Cette sous-action concerne le versement de subventions à des associations du mo
 Reconduction de la dotation 2008.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2009 Mémoire, reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 95 -->
 
 ### DÉPENSES D'INTERVENTION
 
@@ -3166,7 +3079,6 @@ Les crédits sont en diminution de 35 224 € afin de s'ajuster aux consommation
 -le second, doté de 185 000 €, concerne la prise en charge par l’État des frais de pèlerinage des familles sur les tombes des "Morts pour la France" au lieu d’inhumation faite par l’autorité militaire et sur les lieux de déportation. Un permis de transport gratuit en chemin de fer (1ère classe) est accordé aux bénéficiaires, sur réquisition de l'administration, par la SNCF. Ces titres sont remboursés au vu des mémoires et factures adressés semestriellement au ministère de la défense (DSPRS). Lorsque la tombe est située en Corse ou en Afrique du Nord et que la famille réside en métropole, ou inversement, le voyage peut être effectué par voie aérienne ou maritime. Ce dispositif ne concerne toutefois pas les voyages sur les tombes des militaires décédés durant la Première Guerre mondiale, dont les frais sont intégralement supportés par la SNCF.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par catégorie de coûts est la suivante : NEANT.
 
@@ -3209,7 +3121,6 @@ La subvention attribuée à l’Office national des anciens combattants et victi
 -aux subventions destinées à couvrir les dépenses d’action sociale de 16 États africains et malgache en faveur de leurs ressortissants nationaux relevant du code des pensions militaires d’invalidité et des victimes de guerre. L'augmentation de 0,5 M€ de la subvention d'action sociale de l'ONAC dotera l'établissement public des capacités financières nécessaires à la poursuite de sa mission de solidarité. La politique de développement d’interventions en faveur du maintien à domicile des ressortissants âgés et/ou dépendants sera poursuivie. Par ailleurs, la dotation de 5 M€ destinée au financement du dispositif en faveur des conjoints survivants est reconduite. Compte tenu des résultats constatés au terme du 1er semestre 2008 et des projections réalisées, le montant du plafond mensuel de ressources sera porté à 750 € et le montant mensuel des allocations personnalisées au logement sera neutralisé dans la détermination des ressources prises en compte. Ces deux mesures sont mises en œuvre par les services départementaux de l’ONAC à compter du 1er septembre 2008 avec effet  rétroactif au 1er janvier 2008.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2009 Mémoire, reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 97 -->
 
 <!-- tableau id=p097-t164 pages=97 -->
 - **Titre** : A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par catégorie de coûts est la suivante : NEANT.
@@ -3261,7 +3172,6 @@ Cette sous-action finance la subvention pour charges de service public allouée 
 - Majoration de la subvention de fonctionnement de 0,34 M€ - Diminution de la subvention d'investissement de 600 000 € en AE et de 131 500 € en CP
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -3319,7 +3229,6 @@ Engagements 2008
 Le décalage constaté entre engagements 2008 et paiements associés résulte de la nature particulière du reste à payer fin 2007. Ce dernier, lié à des crédits de la catégorie 32, implique une dépense en AE=CP. C’est pourquoi il est nécessaire de le couvrir avec des AE en 2008. Ce décalage est corrigé en PLF 2009 (les engagements sont désormais égaux aux paiements associés). AU TITRE DE L’EXERCICE 2009
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2009 Mémoire, reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 99 -->
 
 <!-- tableau id=p099-t180 pages=99 -->
 | Engagements 2009 Total Paiements associés | 312 892 119 2009 2010 2011 Après 2011 Total | 312 892 119 2009 2010 2011 Après 2011 Total | 312 892 119 2009 2010 2011 Après 2011 Total | 312 892 119 2009 2010 2011 Après 2011 Total | 312 892 119 2009 2010 2011 Après 2011 Total |
@@ -3355,7 +3264,6 @@ Les crédits de l'action 4 recouvrent l'ensemble des dépenses opérationnelles 
 - Augmentation de la dotation de titre 3 de 134 500 € - Création d'une dotation de titre 5 de 110 000 €.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31)
 
@@ -3390,7 +3298,6 @@ Les crédits liés à l'homme représentent 12,9 % des dépenses de l'action 4. 
 Les coûts d'infrastructure de l'action 4 représentent 3,40 % de l'action 4. Ils ne concernent que des locaux servant de bases techniques pour les équipes d'entretien des sépultures de guerre et les dépenses de FOD (fuel oil domestique) correspondantes. Les loyers sont majorés de 15 000 € en 2009 pour tenir compte des dépenses constatées.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2009 Mémoire, reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 101 -->
 
 <!-- tableau id=p101-t131 pages=101 -->
 - **Titre** : 3. Autres crédits de fonctionnement
@@ -3424,7 +3331,6 @@ Il s'agit des fonds de concours et attributions de produits suivants :
 -"Produit des droits d’entrée pour la visite de l’ancien camp de Struthof-Natzwiller, affecté à son entretien", dont les rattachements prévisionnels sont de 390 000 € en 2009 ;
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 -"Remboursement par l’Allemagne des dépenses d’entretien des sépultures militaires allemandes en France", dont les rattachements prévisionnels sont de 19 000 € en 2009 ;
 
@@ -3481,7 +3387,6 @@ Total 0
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2009 Mémoire, reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 103 -->
 
 AU TITRE DE L’EXERCICE 2009
 
@@ -3529,7 +3434,6 @@ Les dépenses de l'action 5 recouvrent les frais de fonctionnement courant des s
 Les dépenses de fonctionnement de l'action 5 s'élèvent pour 2009 à 4 560 000 € en AE et en CP. Les crédits de l'action 5 représentent 70,2% des crédits de fonctionnement des services déconcentrés de la DSPRS.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p104-t131 pages=104 -->
 - **Titre** : 1. Crédits liés à l'homme
@@ -3570,7 +3474,6 @@ Les crédits liés à l'homme sont en augmentation de 50 960 € par rapport à 
 Les crédits de structure représentent près de la moitié (49,7 %) des crédits de l'action 5, dont 29 % pour les seuls loyers. 18 services des anciens combattants sont répartis sur le territoire national et 3 sont implantés en Afrique du Nord (Algérie, Maroc et Tunisie). Ces crédits bénéficient d'une augmentation de 33 359 € pour tenir compte de la hausse des coûts et charges correspondants.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2009 Mémoire, reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 105 -->
 
 <!-- tableau id=p105-t131 pages=105 -->
 - **Titre** : 3. Autres crédits de fonctionnement
@@ -3613,7 +3516,6 @@ Deux fonds de concours alimentent les autres crédits de fonctionnement de l’a
 Une dotation de titre 5 est créée en 2009. Elle s'élève à 10 000 €. Elle a pour objet notamment de financer l'achat de matériels et, dans les services d'Afrique du Nord, les véhicules administratifs non externalisés.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ### COÛTS SYNTHÉTIQUES
 
@@ -3649,7 +3551,6 @@ AU TITRE DES EXERCICES ANTÉRIEURS A 2009 Reste à payer fin 2007 *
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2009 Mémoire, reconnaissance et réparation en faveur du monde combattant OPÉRATEURS Programme n° 169 107 -->
 
 ## OPÉRATEURS
 
@@ -3684,7 +3585,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 OPÉRATEURS PLF 2009 -->
 
 ### EMPLOIS DES OPÉRATEURS
 
@@ -3703,7 +3603,6 @@ Avertissement
 (1) Emplois des opérateurs inclus dans le plafond d’emplois du ministère. (3) Emplois (ETP) sous plafond d'emplois des opérateurs. (2) Emplois rémunérés par les opérateurs présentés à titre indicatif pour 2008 selon les modalités prévues pour 2009. (4) Emplois (ETP) hors plafond d'emplois des opérateurs.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2009 Mémoire, reconnaissance et réparation en faveur du monde combattant OPÉRATEURS Programme n° 169 109 -->
 
 ### PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -3720,7 +3619,6 @@ Enfin, l'établissement public mène, en liaison avec la direction de la mémoir
 La tutelle de l'ONAC est assurée par le ministère de la défense. Le contrat d'objectif et de moyens (COM) qui liait l'établissement public à ses autorités de tutelle pour la période 2002-2007 comportait les grandes lignes suivantes : adaptation des effectifs des services départementaux à leurs charges, rénovation des établissements conservés pour atteindre l'équilibre d'exploitation, introduction du contrôle de gestion, et repositionnement des écoles de reconversion professionnelle. Les objectifs de ce COM ont été globalement atteints dans des conditions satisfaisantes: l'ONAC a été conforté dans ses missions (développement des actions mémoires, augmentation du nombre d'actions sociales diligentées) et ses structures ont été modernisées (signature des conventions tripartites entre les établissements de l'ONAC – écoles et maisons de retraite – et leurs tutelles locales); par ailleurs, la cible en effectif en poste dans les services départementaux a été globalement atteinte. Le conseil de modernisation des politiques publiques du 12 décembre 2007 a décidé de remanier en profondeur l'organisation administrative en charge de la conduite des politiques et des prestations au profit des anciens combattants et victimes de guerre. Les missions et attributions de la DSPRS seront reprises par d'autres structures, dont l'ONAC, auquel il est demandé de mettre en place progressivement un "service unique d'accueil" de niveau départemental pour servir les prestations offertes aux anciens combattants. Les années 2008 et 2009 devraient être consacrées au transfert progressif de la partie des activités de la DSPRS qui sera dévolue à l'ONAC. Au delà, un nouveau COM devra être formalisé entre l'ONAC et ses autorités de tutelle. Dans le cadre de la stratégie de performance du programme 169, l'ONAC a reçu pour objectif de fournir ses prestations au meilleur coût et avec la meilleure efficacité possible. Il est mesuré au moyen de deux indicateurs qui portent sur les activités principales de l'Office. Le premier porte sur le coût moyen par dossier de secours. Il a pour but de maintenir au niveau utile les effectifs affectés au traitement des dossiers compte tenu des variations de la charge de travail. Le second donne le nombre moyen de dossiers de cartes et titres traités par agent et permet de mesurer l'adéquation des effectifs à la charge de travail.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 OPÉRATEURS PLF 2009 -->
 
 Cet opérateur est financé par le programme 169 « Mémoire, reconnaissance et réparation en faveur du monde combattant », action 3, sous-actions 34 (transferts au titre de l’action sociale en faveur du monde combattant) et 35 (subvention pour charges de service public). Il est également mentionné qu’en vertu des décrets instituant les trois dispositifs d’indemnisations retracés au sein du programme 158 « Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale », l’ONAC assure le paiement de ces indemnisations et bénéficie de crédits mis à disposition par l’État au titre de ressources affectées.
 
@@ -3756,7 +3654,6 @@ Cet opérateur est financé par le programme 169 « Mémoire, reconnaissance et 
 1°/ Les chiffres mentionnés ci-dessus sont issus de la première décision modificative du budget pour l'année 2008 ( adoptée par le conseil d'administration le 29 avril 2008). 2°/ Les crédits d'intervention mentionnés sont ceux relatifs à la seule action sociale diligentée par l'ONAC. Ceux relatifs à l'indemnisation des orphelins et des spoliés, victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale, ne sont pas retracés dans le tableau ci-dessus qui s'en tient au budget de l'ONAC stricto-sensu. A titre d'information, ces crédits sont suivis en ressources affectées; ils représentent 153 M€ en 2007 et 164,5 M€ en 2008. Les décisions d'indemnisation, signées par le Premier ministre, sont transmises à l'ONAC, qui en assure le paiement. 3°/ Le poids relatif important des ressources propres s'explique par le chiffre d'affaire réalisé par les établissements sociaux et médico-sociaux relevant de l'Office (maisons de retraite et écoles de reconversion professionnelle).
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2009 Mémoire, reconnaissance et réparation en faveur du monde combattant OPÉRATEURS Programme n° 169 111 -->
 
 <!-- tableau id=p111-t131 pages=111 -->
 - **Titre** : Tableau de financement abrégé (En milliers d’euros)
@@ -3784,7 +3681,6 @@ Cet opérateur est financé par le programme 169 « Mémoire, reconnaissance et 
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 ANALYSE DES COÛTS PLF 2009 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3859,7 +3755,6 @@ SECONDE GUERRE MONDIALE
 SECONDE GUERRE MONDIALE
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2009 Mémoire, reconnaissance et réparation en faveur du monde combattant ANALYSE DES COÛTS Programme n° 169 113 -->
 
 <!-- tableau id=p113-t171 pages=113 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -3906,7 +3801,6 @@ Le programme ''Mémoire, reconnaissance et réparation en faveur du monde combat
 Par delà ces retraitements internes, toutes les actions de politique publique bénéficient des prestations du programme "Soutien de la politique de la défense", qui regroupe les fonctions transverses du ministère : fonctions de gestion centrale, de politique immobilière, de systèmes d'information, d’administration et de gestion, d'accompagnement des politiques de ressources humaines, de promotion et valorisation du patrimoine culturel, de communication et de restructurations. Les modalités de cette contribution sont précisées dans le projet annuel de performance du programme "Soutien de la politique de la défense".
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 ANALYSE DES COÛTS PLF 2009 -->
 
 ### En provenance du programme "Equipement des forces"
 
@@ -3925,7 +3819,6 @@ Le programme ''Mémoire, reconnaissance et réparation en faveur du monde combat
 # PROGRAMME 158
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2009 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 117 -->
 
 ### PROGRAMME 158
 
@@ -3945,7 +3838,6 @@ Le programme ''Mémoire, reconnaissance et réparation en faveur du monde combat
 <!-- /sommaire -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3964,7 +3856,6 @@ Le programme « Indemnisation des victimes de persécutions antisémites et des 
 ### INDICATEUR 1.2 Délai moyen de paiement des dossiers d’indemnisation des victimes de spoliations (non résidents) après émission de la recommandation
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2009 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 158 119 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3991,7 +3882,6 @@ Le programme « Indemnisation des victimes de persécutions antisémites et des 
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -4016,7 +3906,6 @@ Le programme « Indemnisation des victimes de persécutions antisémites et des 
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2009 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 158 121 -->
 
 <!-- tableau id=p121-t237 pages=121 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -4035,7 +3924,6 @@ Le programme « Indemnisation des victimes de persécutions antisémites et des 
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -4056,7 +3944,6 @@ Action n°01 (55,57%)
 Action n°02 (44,43%)
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2009 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 158 123 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -4071,7 +3958,6 @@ ACTION n° 01 : Indemnisation des orphelins de la déportation et des victimes d
 ACTION n° 02 : Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -4090,7 +3976,6 @@ Cette action recouvre les dispositifs mis en place par les décrets de 1999 et 2
 Cette action concerne la mise en œuvre du décret n° 2004-751 du 27 juillet 2004 qui prévoit une aide financière en reconnaissance des souffrances endurées par les orphelins dont les parents ont été victimes d'actes de barbarie durant la seconde guerre mondiale. Au titre de ce dispositif, est indemnisée toute personne, dont le père ou la mère, de nationalité française ou étrangère, a été déporté, à partir du territoire national, durant l’Occupation dans les conditions prévues aux articles L. 272 et L. 286 du code des pensions militaires d’invalidité et des victimes de la guerre. Le bénéfice de cette indemnisation est également ouvert aux personnes, mineures de moins de vingt-et-un ans au moment des faits, dont le père ou la mère, de nationalité française, a, durant l’Occupation, été exécuté dans les circonstances définies aux articles L. 274 et L. 290 du code des pensions militaires d’invalidité et des victimes de la guerre. Sont exclues du bénéfice de ce décret les personnes qui perçoivent une indemnité viagère versée par la République fédérale d’Allemagne ou par la République d’Autriche à raison des mêmes faits. Pour ces orphelins, l'aide financière prend la forme, au choix du bénéficiaire, d'une indemnité en capital de 27 440,82 € ou d'une rente viagère mensuelle de 457,35 €.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2009 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 158 125 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4113,7 +3998,6 @@ Précisions méthodologiques :
 Sources des données : les données sont issues de la DSAF et de l’ONAC. Ne sont pas pris en compte les dossiers rendus complexes par des procédures notariales ou juridictionnelles pour lesquels les délais sont importants et non maîtrisables ; ces dossiers représentent 5% de l’ensemble des dossiers donnant lieu à paiement. Modalités de calcul du délai moyen : Délai moyen de paiement des dossiers d’indemnisation des victimes de spoliations après émission de la recommandation : somme des trois délais ci-dessous : Délai moyen de transmission des dossiers par la CIVS Nombre global de mois comptabilisés entre les dates d’émission des recommandations et les dates de transmission de celles-ci au Premier ministre (SGG / DSAF) / nombre total de recommandations proposant que l’État prenne à sa charge une mesure d’indemnisation Délai moyen de traitement des dossiers par la DSAF Nombre global de mois comptabilisés entre les dates de réception des recommandations et les dates de notification à l’ONAC des décisions d’indemnisations prises par le Premier ministre (SGG) / nombre total de décisions d’indemnisation Délai moyen de paiement des dossiers par l’ONAC Nombre global de mois comptabilisés entre les dates de réception des décisions et les dates de versement des indemnités / nombre total de décisions d’indemnisation
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 ### INDICATEUR 1.2 : Délai moyen de paiement des dossiers d’indemnisation des victimes de spoliations (non résidents) après émission de la recommandation
 
@@ -4130,7 +4014,6 @@ Précisions méthodologiques :
 Sources des données : les données sont issues de la DSAF et de l’ONAC. Ne sont pas pris en compte les dossiers rendus complexes par des procédures notariales ou juridictionnelles pour lesquels les délais sont importants et non maîtrisables ; ces dossiers représentent 5% de l’ensemble des dossiers donnant lieu à paiement. Modalités de calcul du délai moyen : Délai moyen de paiement des dossiers d’indemnisation des victimes de spoliations après émission de la recommandation : somme des trois délais ci-dessous : Délai moyen de transmission des dossiers par la CIVS Nombre global de mois comptabilisés entre les dates d’émission des recommandations et les dates de transmission de celles-ci au Premier ministre (SGG / DSAF) / nombre total de recommandations proposant que l’État prenne à sa charge une mesure d’indemnisation Délai moyen de traitement des dossiers par la DSAF Nombre global de mois comptabilisés entre les dates de réception des recommandations et les dates de notification à l’ONAC des décisions d’indemnisations prises par le Premier ministre (SGG) / nombre total de décisions d’indemnisation Délai moyen de paiement des dossiers par l’ONAC Nombre global de mois comptabilisés entre les dates de réception des décisions et les dates de versement des indemnités / nombre total de décisions d’indemnisation
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2009 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale JUSTIFICATION AU PREMIER EURO Programme n° 158 127 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4165,7 +4048,6 @@ Sources des données : les données sont issues de la DSAF et de l’ONAC. Ne so
 Les seuls emplois figurant au programme 158 sont ceux de la commission pour l’indemnisation des victimes de spoliation instituée par le décret n°99-778 du 10 septembre 1999. La gestion des agents de la CIVS est intégralement assurée par la direction des services administratifs et financiers du Premier ministre, y compris la définition de la politique salariale. Les données relatives aux coûts moyens et aux éléments salariaux sont celles pertinentes pour l’ensemble des agents gérés dans le cadre du budget opérationnel de programme « soutien » du programme 129.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 Le programme 158 comprend 37 ETPT dont 9 agents titulaires et 28 agents contractuels qui représentent plus de 75 % des effectifs. Ces agents contractuels sont majoritairement en CDD, le nombre de CDI diminuant progressivement. Les titulaires sont répartis comme suit :
 
@@ -4208,7 +4090,6 @@ Coûts calculés sur les données statistiques observées les années précéden
 Nombre de créations d’emplois : 0 Nombre de suppressions d’emplois : 4
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2009 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale JUSTIFICATION AU PREMIER EURO Programme n° 158 129 -->
 
 L’activité de la CIVS est appelée à décroître progressivement, du fait du nombre moindre de dépôt de requêtes. Les effectifs sont, sur la période, stabilisés à 37 ETPT pour laisser à la commission ses moyens d’instructions, notamment pour l’indemnisation de patrimoines importants et complexes dans leur composition.
 
@@ -4225,7 +4106,6 @@ Les éléments d’évolution de la masse salariale pour 2009 ne sont pas signif
 Les prestations sociales sont budgétées pour un montant de 10 569 €. La gestion de ces prestations est totalement mutualisée avec le budget de prestations sociales du BOP soutien du programme 129.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p130-t170 pages=130 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -4262,7 +4142,6 @@ non couverts par des paiements au 31/12/2007
 * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Les 600 000 € de prévision du solde des engagements non couverts par des CP au 31/12/2009 (8) correspondent au paiement des loyers des années 2010 et 2011.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2009 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale JUSTIFICATION AU PREMIER EURO Programme n° 158 131 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4302,7 +4181,6 @@ Les crédits prévus sont destinés à couvrir les dépenses suivantes :
 - les dépenses de fonctionnement de la CIVS qui s’élèvent à 300 000 €, et se répartissent entre la CIVS à Paris (235 000 €) et l’antenne de la CIVS à Berlin (65 000 €). Les crédits de fonctionnement de la CIVS à Paris sont destinés à couvrir les postes de dépenses suivants :
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p132-t116 pages=132 -->
 | CIVS – Paris | AE = CP |
@@ -4352,7 +4230,6 @@ Les crédits de fonctionnement de l’antenne de la CIVS à Berlin comprennent n
 Les crédits demandés au titre de l’exercice 2009 sont inférieurs de 38,23 % en AE et de 41,25 % en CP par rapport à la LFI 2008. L’action 01 recouvre deux séries d’indemnisation : celle des victimes de spoliations et celle des orphelins de parents victimes de persécutions antisémites.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2009 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale JUSTIFICATION AU PREMIER EURO Programme n° 158 133 -->
 
 <!-- tableau id=p133-t139 pages=133 -->
 - **Titre** : Justification des éléments de la dépense par nature (en AE = CP)
@@ -4374,7 +4251,6 @@ Les crédits demandés au titre de l’exercice 2009 sont inférieurs de 38,23 %
 La dernière fraction du protocole transactionnel conclu entre l’Etat français et les ayants droit d’un collectionneur d’art spolié a été réglée en 2008 ; chaque fraction représentait en principal une somme de 4 583 333 euros augmentée des intérêts légaux ; Le coût moyen prévisionnel par dossier s’élève à 15 469 euros (21 100 en 2008). Cette baisse s’explique par le fait qu’une part croissante des dossiers transmis aux services du Premier ministre concerne des levées de parts réservées, les montants alloués dans ce cas étant généralement plus faibles que ceux alloués aux ayants droit directs ou aux ayants cause au 1er degré. Ce coût moyen traduit mal la très grande diversité des patrimoines spoliés et donc, les disparités considérables entre les indemnités accordées. Il est enfin difficile de déterminer la date à laquelle arrivera à terme l’instruction de dossiers concernant des patrimoines importants, actuellement encore en cours d’instruction à la commission. Du 1er janvier au 30 juin 2008, le Premier ministre, sur la base des avis émis par la commission pour l’indemnisation des victimes de spoliations, a traité 1 210 recommandations qui, compte tenu des partages successoraux, ont concerné 2 540 bénéficiaires.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p134-t151 pages=134 -->
 - **Titre** : ACTION n° 02 : Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale
@@ -4409,7 +4285,6 @@ Les crédits demandés au titre de l’exercice 2009 sont en diminution de 13,20
 Les prévisions 2009 sont établies sur la base des arrérages en année pleine des 7 908 crédirentiers attendus au 31 décembre 2008, soit un montant de 43 400 686 euros et du coût de 244 nouveaux dossiers attendus sur l’exercice. Compte tenu de l’évolution des pourcentages de répartition entre capital (140 dossiers, soit 57 % des dossiers) et rente (104 rentes, soit 43 %), le coût des dossiers nouveaux représenterait une dépense de 4 317 362 euros. La différence observée entre le coût unitaire des dossiers instruits à l’année N-1 et le coût des dossiers de rente l’année de leur première mise en paiement s’explique par le fait d’une rétroactivité moyenne de 10 mois lors du premier paiement. C’est le délai nécessaire à l’instruction et à la mise en forme des dossiers. De nouvelles demandes pourraient être encore déposées au titre de ce dispositif, aucune forclusion n’étant, à ce jour, prononcée.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2009 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale ANALYSE DES COÛTS Programme n° 158 135 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -4468,7 +4343,6 @@ FAVEUR DU MONDE COMBATTANT
 ### DEFENSE
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 ANALYSE DES COÛTS PLF 2009 -->
 
 <!-- tableau id=p136-t171 pages=136 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE

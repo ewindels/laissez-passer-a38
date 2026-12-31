@@ -64,7 +64,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
   - C - La traçabilité insuffisante des recettes liées aux investissements d’avenir — p. 87
@@ -131,7 +130,6 @@ Ces rapports ainsi que l’acte de certification des comptes de l’État s’ap
 Ces travaux et leurs suites sont réalisés par les six chambres que comprend la Cour, le pilotage et la synthèse étant assurés par une formation commune associant les six chambres.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Trois principes fondamentaux gouvernent l’organisation et l’activité
 
@@ -182,7 +180,6 @@ La réponse est publiée à la suite du rapport. Elle engage la seule responsabi
 Ont participé au délibéré : M. Moscovici, Premier président, MM. Morin, Andréani, Terrien, Mme Podeur, MM. Charpy, Gautier, Mme Camby, présidents de chambre, M. Briet, Mme Moati, présidents de chambre maintenus en activité, MM. Perrot,  Barbé, Bertucci, Tournier, Mme Darragon, MM. Courtois, Lefebvre, Martin, Ténier, Lair, Mme Trupin, MM. Guibert, Guaino, Mme Carrère-Gée, Urgin, Ory-Lavollée, Antoine, Mousson, Guéroult, Mme Bouygard, MM. Feller, Viola, Frentz, Clément, Le Mer, Rousselot, Geoffroy, Glimet, Mmes Latare, Dardayrol, MM. Perrin, Rabaté, de la Guéronnière, Albertini, Guillot, Berthomier, Potton, Mme   de Coincy, Périn, MM. Miller, Saudubray, Rolland, Cabourdin, Chatelain, Mmes Bouzanne des Mazery, Soussia, MM. Basset, Fulachier, Soubeyran, Mmes Coudurier, Faugère, MM. Belluteau, Appia, Mmes Fontaine, Gravière-Troadec, MM. Homé, Drouet, de Combles de Nayves, Samaran, Dubois, Chailland, Mmes Toraille, Latournarie-Willems, MM. Kruger,  Giannesini, Mmes Hamayon, Mondolini, M. Bouvard, Mme Riou-Canals, MM. Levionnois, Lejeune, Vught, Mme Pailot-Bonnetat, MM. Feltesse, Sciacaluga, Mme de Mazières, MM. Sitbon, Montarnal, Boullanger, Seiller, Mme Mercereau, MM. Courson, Michelet, Duguépéroux, Colin de Verdière, Mme Deletang, M. Savy, Mme Lignot-Leloup, MM. Thomas, Le Goff, Tricaud, Lion, Berger, Burckel, Fourrier, Delmas, Turenne, conseillers maîtres, MM. Collin, Guégano, Guéné, Bouvier, Mme Prost , Reynier, M. Baert, conseillers maître en service extraordinaire.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Ont été entendus :
 
@@ -215,7 +212,6 @@ D’autres mesures en faveur des ménages ont été décidées, comme des aides 
 S’agissant des aides aux entreprises, l’État est également intervenu en apportant sa garantie à des prêts accordés par des établissements de crédits à des entreprises immatriculées en France, avec un plafond d’encours maximum de plus de 300 Md€. Des plans de soutien sectoriels ont été mis en place (tourisme, automobile, aéronautique, culture).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Enfin, l’État a apporté des aides financières aux collectivités territoriales, afin de compenser leurs pertes de recettes fiscales. Il a également contribué au financement du plan de soutien mis en place par l’Union européenne.
 
@@ -254,7 +250,6 @@ Les interventions de l’État en réponse à la crise sanitaire ont été port�
 [^1]: 1 Hors mission Remboursements et dégrèvements.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 - la prévision de solde des comptes spéciaux, quasi nulle en loi de finances initiale, a été progressivement dégradée jusqu’à ‑ 9,9 Md€ dans la quatrième loi de finances rectificative.
 
@@ -291,7 +286,6 @@ Dans la poursuite de cette dynamique, et en tenant compte des crédits reportés
 Comme l’an dernier, la Cour a étendu son analyse des dépenses, au-delà du seul budget général, à l’ensemble des moyens financiers que l’État consacre aux politiques publiques. Ces moyens, qui ne bénéficient pas systématiquement de la même attention, doivent faire l’objet d’un meilleur suivi et être mieux pris en compte dans l’analyse des dépenses de l’État.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Cet ensemble compte les budgets annexes et les comptes spéciaux, dont les dépenses représentent 19,6 Md€ en 2020 (après déduction des doubles comptes), en légère baisse par rapport à 2019 à la suite de la suppression de deux comptes spéciaux. Ils ne bénéficient pas d’un examen parlementaire aussi approfondi que le budget général, et le pilotage de leurs dépenses n’est que partiel.
 
@@ -334,7 +328,6 @@ Une analyse détaillée de l’exécution budgétaire en 2020 est présentée da
 [^3]: 3 L’analyse d’ensemble des finances publiques fera l’objet d’une publication de la Cour en mai 2021, en réponse à la saisine du Premier ministre, qui sera suivie en juin 2021 par celle du rapport sur la situation et les perspectives des finances publiques. 4 Hors mission Remboursements et dégrèvements.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Le premier chapitre analyse les résultats de l’année. Il examine l’évolution du solde budgétaire et de ses grandes composantes, recettes et dépenses du budget général, budgets annexes et comptes spéciaux. Il propose une évaluation du coût budgétaire de la crise en 2020. Conséquence du niveau élevé du déficit budgétaire, la dette de l’État progresse fortement en 2020, ce qui augmentera significativement les besoins de financement au cours des 10 prochaines années.
 
@@ -355,7 +348,6 @@ Ces développements conduisent la Cour à formuler au cours du rapport cinq reco
 Le déficit budgétaire de l’État s’est élevé à 178,0 Md€ en 2020. Sa forte augmentation (+ 85,3 Md€) par rapport à 2019 provient principalement de l’accroissement des dépenses, mais aussi de la diminution des recettes et de la dégradation du solde des comptes spéciaux (I). Le niveau très élevé du déficit s’est traduit par une forte augmentation de la dette, la charge d’intérêts diminuant néanmoins en raison du niveau actuel des taux d’intérêt (II).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 <!-- tableau id=p024-t198 pages=24 -->
 - **Titre** : Tableau n° 1 : formation du solde budgétaire 20205 (en Md€)
@@ -411,7 +403,6 @@ En 2019, deux évènements avaient contribué à dégrader temporairement le sol
 [^6]: 6 Dans la loi de finances rectificative de fin d’année 2019, le déficit prévu était de 97,7 Md€.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Plutôt que de contribuer à réduire le déficit budgétaire, cette augmentation des recettes était toutefois en grande partie utilisée pour financer de nouvelles baisses d’impôts, accroître les dépenses du budget général (+ 6,5 Md€ selon la loi de finances initiale pour 2020, malgré une baisse de la charge de la dette de 1,9 Md€), financer un transfert de TVA aux régimes de sécurité sociale, et prendre en charge l’augmentation attendue du coût des contentieux fiscaux et la dégradation du solde des comptes spéciaux.
 
@@ -448,7 +439,6 @@ Dans son projet de loi, le Gouvernement prévoyait une diminution du PIB de 1,0 
 [^9]: 9 Le projet de loi a été déposé à l’Assemblée nationale le 18 mars ; la loi a été votée le 23 mars. 10 cf. Cour des comptes, note d’analyse de l’exécution budgétaire de la mission Engagements financiers de l’État en 2020, avril 2021.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 10,7 Md€, et le solde des comptes spéciaux de 2,5 Md€11, ces révisions étant partiellement compensées par l’augmentation des recettes non fiscales de 3,5 Md€12.
 
@@ -485,7 +475,6 @@ Des plans d’aides sectoriels ont été mis en place, au bénéfice notamment d
 [^13]: 13 Haut conseil des finances publiques, Avis n° HCFP-2020-2 relatif aux prévisions macroéconomiques associées au programme de stabilité pour l’année 2020 et au deuxième projet de loi de finances rectificative pour 2020, 14 avril 2020. 14 Ce montant recouvre une nouvelle avance de 0,7 Md€ au budget annexe Contrôle et exploitation aériens, un abondement de 0,9 Md€ du Fonds de développement économique et social pour financer par des prêts la restructuration financière et commerciale des entreprises dont les perspectives de redressement sont avérées, et 0,5 Md€ d’avances à des PME (50 à 250 salariés) fragiles ou en difficulté. 15 5 Md€ au total avec la contribution de l’Unédic.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Des aides aux collectivités territoriales ont également été prévues, visant à compenser les pertes de recettes fiscales. Quatre nouveaux prélèvements sur recettes exceptionnels ont mis été en place, à destination respectivement des collectivités du bloc communal, des régions d’outre-mer, de la collectivité de Corse et des collectivités d’outre-mer. Les montants versés devaient compenser les pertes sur un panier de recettes constatées en 2020 par rapport à la moyenne sur la période 2017-2019. Par ailleurs, un nouveau programme du compte de concours financiers Avances aux collectivités territoriales a été créé pour permettre le versement d’avances (à hauteur de 2 Md€ en 2020) aux départements dont la situation financière était fragilisée par la perte de recettes de droits de mutation à titre onéreux (DMTO) en 2020. Ces avances seront remboursables par prélèvements de douzième de fiscalité sur une période de trois ans à compter du moment où la recette de DMTO aura dépassé son niveau de 2019.
 
@@ -514,7 +503,6 @@ Au total, les ouvertures de crédits sur le budget général s’élevaient à 1
 [^18]: 18 En raison de l’augmentation du nombre de bénéficiaires des aides personnelles au logement et du report de la réforme des APL « en temps réel » au 1er janvier 2021.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Dans ce projet de quatrième loi de finances rectificative, la prévision d’évolution du PIB en 2020 était de ‑ 11 %, comme dans la troisième loi de finances rectificative19. La prévision de recettes a été toutefois nettement réévaluée, à hauteur de 23,2 Md€, dont 22,0 Md€ pour les recettes fiscales20. Cette amélioration faisait plus que compenser les ouvertures de crédits (18,7 Md€) et la nouvelle dégradation du solde des comptes spéciaux21 (‑2,7 Md€). Le déficit du budget de l’État était ainsi légèrement revu à la baisse, de 1,8 Md€.
 
@@ -565,7 +553,6 @@ un niveau du déficit plus élevé
 Après avoir lentement régressé entre les années 2010 et 2017, le déficit budgétaire de l’État avait connu deux augmentations successives en 2018 (+ 8,3 Md€) et en 2019 (+ 16,7 Md€), cette dernière hausse étant en grande partie liée à des facteurs temporaires (cf. supra). La progression du déficit budgétaire en 2020 est d’une ampleur bien supérieure, puisqu’il s’accroît de 85,3 Md€, passant de 92,7 Md€ en 2019 à 178,0 Md€ en 2020. Il s’agit de la plus forte augmentation depuis celle constatée en 2009 (+ 81,8 Md€), lors de la crise financière de 2008. À cette date, le déficit s’était élevé à 138,0 Md€.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ###### Graphique n° 1 : solde budgétaire de l’État 2007-2020 (Md€)
 
@@ -612,7 +599,6 @@ Le déficit budgétaire est toutefois en retrait de 45,3 Md€ par rapport à la
 [^22]: 22 Le montant des recettes en exécution bénéficie d’une forte augmentation des fonds de concours par rapport à la prévision initiale (+ 5,9 Md€), notamment du fait d’un rattachement intervenu en fin d’année, d’un montant de 4 Md€. Or la dépense correspondant à ce fonds de concours n’a pas été réalisée en 2020. Ce décalage temporel induit une amélioration artificielle du solde budgétaire de l’État en 2020, qui aura pour contrepartie une dégradation du solde budgétaire de 2021 à 2023, années au cours desquelles il est prévu de dépenser ces crédits (cf. infra). 23 Insee, Informations rapides n° 051, 26 février 2021.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ##### 4 - Le résultat de l’État en comptabilité nationale et en comptabilité générale
 
@@ -647,7 +633,6 @@ Le résultat de l’État en 2020 en comptabilité générale (qui fait l’obje
 [^27]: 27 Il s’agit notamment du prêt accordé au groupe Air France-KLM (3,0 Md€), des avances à Île-de-France Mobilités (1,1 Md€), de la souscription d’obligations émises par EDF (1,0 Md€), de la dotation de 1,9 Md€ au fonds pour l’innovation et l’industrie. 28 Solde budgétaire mentionné dans le compte général de l’État, très légèrement différent de la valeur définitive (-178,0 Md€). 29 Dont 12,1 Md€ au titre des acquisitions d’immobilisations incorporelles et corporelles, dont 16,0 Md€ au titre des opérations sur immobilisations financières et 6,2 Md€ pour les opérations sur comptes de tiers. 30 Le compte général de l’État enregistre notamment en produits un montant de 11,4 Md€ au titre des restes à recouvrer sur les produits de l’année courante qui, par nature, n’ont pas constitué des recettes budgétaires en 2020. 31 Les dotations et reprises sur provisions, amortissements et dépréciations diminuent le résultat comptable de 12,6 Md€.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 #### B - Des recettes du budget général nettement inférieures à la prévision initiale
 
@@ -690,7 +675,6 @@ En réponse à la crise, plusieurs mesures ont été prises pour soulager la tr�
 L’évolution des recettes fiscales au cours de l’année 2020 a été marquée par d’importantes mesures nouvelles, dont l’effet global s’élève à ‑ 2,4 Md€. La poursuite de la réduction du crédit d’impôt en faveur de la compétitivité et de l’emploi et la montée en charge du prélèvement à la source ont eu un effet positif sur les recettes de plus de 20 Md€. Mais ces marges ont été pour l’essentiel recyclées dans de nombreuses mesures nouvelles qui ont pesé négativement sur les recettes fiscales. Les principales concernent la réforme du barème de l’impôt sur le revenu (‑ 5 Md€), la dernière étape de la suppression de la taxe d’habitation pour 80 % des foyers (‑ 3,7 Md€) et un nouveau transfert de TVA à la sécurité sociale en compensation de l’élargissement des exonérations de sécurité sociale (‑ 6,6 Md€).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Sous l’effet de la conjoncture économique, les recettes fiscales ont connu une baisse « spontanée » (c’est-à-dire hors effets des mesures nouvelles) de 8,2 %, soit 1,3 fois plus rapide que le PIB. Cette élasticité est légèrement supérieure à l’élasticité moyenne des recettes fiscales nettes au PIB depuis 2001 (1,03). Cette évolution d’ensemble masque toutefois des disparités fortes entre impôts : certains ont été particulièrement sensibles à la crise, comme l’impôt sur les sociétés (avec notamment un 5ème acompte très inférieur à son niveau de 2019) et la TICPE (sous l’effet des restrictions de circulation) ; la TVA a connu une évolution spontanée proche de celle du PIB ; à l’inverse l’impôt sur le revenu a été peu affecté par la crise, notamment du fait des mesures de soutien au revenu des ménages.
 
@@ -729,7 +713,6 @@ Dans le contexte de crise, quatre lois de finances rectificatives ont été vot�
 [^34]: 34 Les dépenses sont nettes des remboursements et dégrèvements. Ce périmètre est retenu pour l’ensemble de la sous-partie. 35 Les fonds de concours et les attributions de produits sont compris dans le périmètre de comparaison d’exécution à exécution. 36 Le montant des dépenses du budget général en 2019, 336,1 Md€, est corrigé du montant des mesures de périmètre et de transfert intervenues en 2020, + 1,3 Md€.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ##### 1 - Une augmentation considérable des dépenses
 
@@ -766,7 +749,6 @@ En exécution, la consommation de crédits sur le budget général (hors fonds d
 [^38]: 38 Voir Annexe n° 11 : pour la justification de ce montant.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 En dépit d’une accélération de 50,4 % de la consommation de crédits en décembre 2020 par rapport au même mois de 2019 et de 2018, la sous-exécution des crédits de la LFR de fin de gestion représente 8,3 % des dépenses nettes du budget général. Sans méconnaître les incertitudes liées à la situation sanitaire de l’automne, la budgétisation associée à la quatrième LFR publiée un mois avant la fin de l’exécution, dont l’ampleur ne peut se justifier par le seul motif de prudence, était peu réaliste.
 
@@ -797,7 +779,6 @@ Les dépenses pilotables ont finalement atteint 285,8 Md€. Elles s’établiss
 LPFP : loi de programmation des finances publiques de janvier 2018. LFI : loi de finances initiale Source : Cour des comptes. Toutes les données sont affichées à périmètre constant de 2020
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 #### D - Une forte dégradation du solde des comptes spéciaux
 
@@ -849,7 +830,6 @@ La forte dégradation du solde des comptes spéciaux par rapport à 2019 (-9,5 M
 Les évaluations de l’incidence de la crise sanitaire sur les différentes composantes du budget de l’État conduisent à estimer qu’elle aurait pesé pour 92,7 Md€ sur le solde budgétaire en 2020.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 <!-- tableau id=p048-t210 pages=48 -->
 - **Titre** : Tableau n° 6 : estimation de l’incidence de la crise sanitaire sur le solde budgétaire de l’État en 2020 (Md€)
@@ -905,7 +885,6 @@ Au terme de l’année 2020, la dette de l’État a dépassé la barre symboliq
 Le besoin de financement de l’État s’est situé en 2020 à un niveau exceptionnellement élevé (309,5 Md€), en très forte hausse (+ 89,0 Md€) par rapport à 2019. Entre 2010 et 2019, il avait assez peu varié, en s’établissant en moyenne à 191 Md€ au cours de cette période. Le besoin de financement se situe en 2020 à un niveau nettement supérieur à celui atteint lors de la crise de 2009 (246,4 Md€). Il a été fortement révisé à la hausse par rapport à celui prévu en LFI (230,5 Md€).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 ###### Graphique n° 7 : besoin de financement de l’État (en Md€)
 
@@ -946,7 +925,6 @@ En exécution, le besoin de financement a été nettement plus élevé (de 85 Md
 En cours d’année 2020, les ressources de financement ont en conséquence dû être fortement revues à la hausse par rapport à la LFI. La hausse du besoin de financement a été principalement couverte par une hausse des émissions de dette, répartie entre la dette de court terme (BTF) et la dette de moyen et long terme (OAT). En particulier, le programme d’émission de moyen-long terme prévu en LFI a été revu à plusieurs reprises : l’évaluation du montant des émissions de dette à moyen et long termes nettes des rachats est passée de 205 Md€ en LFI à 210 Md€ en LFR 1, 245 Md€ en LFR 2 puis 260 Md€ en LFR 3. Ce montant d’émission de dette à moyen et long termes n’a pas été révisé au moment de la LFR 4.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 Le surcroît de besoin de financement a également été financé par une forte émission de titres d’État de court terme : l’encours prévu de bons du Trésor à taux fixe (BTF)49 devait augmenter de 82,9 Md€ en LFR 2 (contre une hausse de 10 Md€ envisagée en LFI). L’augmentation a été révisée à la baisse en LFR 4 à 54,7 Md€ du fait de ressources de financement plus élevées que prévu en provenance de la variation des dépôts des correspondants et des autres ressources de trésorerie.
 
@@ -979,7 +957,6 @@ Source : Cour des Comptes à partir de données de l’Agence France Trésor Lec
 [^50]: 50 Sur un total de 30,5 Md€ de rachats y compris sur des titres à échéance de l’année en cours (2020).
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ###### Une durée de vie moyenne de la dette en augmentation au cours des cinq dernières années
 
@@ -1010,7 +987,6 @@ Enfin, le déficit budgétaire a excédé de 287,1 Md€ (12,5 points de PIB) le
 [^51]: 51 La part de la dette détenue par la Banque de France dans le cadre des programmes d’achats de la BCE est classée dans la dette détenue par les résidents. Elle comprend des titres qui auparavant étaient détenus par des résidents ou des non-résidents. Les achats de dette par la Banque de France font donc mécaniquement diminuer la part détenue par des non-résidents. 52 Le ratio de la dette de l’État rapporté au PIB est passé de 74,8 point de PIB en 2019 à 87,4 points en 2020.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 ###### Graphique n° 11 : solde budgétaire et solde budgétaire stabilisant le poids de la dette dans le PIB (Md€)
 
@@ -1043,7 +1019,6 @@ En raison de la baisse tendancielle des taux d’intérêt au cours des dernièr
 [^54]: 54 Dominic Kini, « Green Bond Insights: Green bonds in 2020 – great deal more ? », HSBC Global Research, 27 janvier 2020. 55 L’encaissement de primes par l’État a pour contrepartie une augmentation de la charge d’intérêts sur toute la durée de vie des obligations. 56 Le taux de coupon du titre est déterminé à l’émission inaugurale, au plus près de l’environnement de marché existant. Comme ces taux de marché ont baissé au cours des dernières années, les taux de coupons des titres de souches anciennes sont plus élevés que les taux de marché qui ont prévalu en 2020.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 En 2020, 30,9 Md€ de primes et 0,2 Md€ de décotes ont ainsi été enregistrés à l’émission de titres de moyen-long terme, pour un total net reçu de 30,7 Md€. Le nouveau recul des taux d’intérêt survenu en 2020 est à l’origine de la remontée des primes à l’émission.
 
@@ -1096,7 +1071,6 @@ Les primes et décotes résultent de l’attention accordée par l’AFT à la l
 [^58]: 58 Encadré réalisé à partir d’informations de l’Insee et de l’AFT.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 Le montant des primes et décotes représente, pour la seule année 2020, 1,3 point de PIB. À la fin 2020, l’ensemble des primes reçues par l’État depuis 2015 diminue l’encours de la dette publique d’environ 3,2 points de PIB.
 
@@ -1133,7 +1107,6 @@ La charge totale de gestion de la dette et de la trésorerie, portée par la mis
 [^59]: 59 Programme 117 – Charge de la dette et trésorerie de l’État.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 ##### 2 - Une sensibilité accrue en cas de remontée des taux d’intérêt
 
@@ -1164,7 +1137,6 @@ L’augmentation du déficit budgétaire par rapport à la prévision initiale (
 En lien avec la diminution du PIB en 2020, les recettes fiscales ont connu une évolution spontanée négative (-22,7 Md€, soit - 8,2 %) qui explique l’essentiel de leur baisse par rapport à 2019. Les mesures nouvelles et de périmètre ont eu un effet limité en 2020 (- 2,4 Md€). Un surcoût important de remboursements d’impôts à la suite de décisions contentieuses par rapport à 2019 (environ 5 Md€) a toutefois pesé sur l’évolution des recettes fiscales.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 Au-delà de la forte augmentation résultant de la crise, les dépenses ont connu une évolution dynamique en 2020. Les plafonds prévus par la loi de programmation des finances publiques sur les périmètres des normes de dépenses (dépenses pilotables, objectif de dépenses totales de l’État) ont été nettement dépassés. Les ouvertures de crédits des lois de finances rectificatives ont excédé les dépenses effectives dans des proportions très élevées (+31,6 Md€), ce qui donne lieu à des reports de crédits sur 2021 d’un montant inédit et en contradiction avec le principe d’annualité budgétaire.
 
@@ -1204,7 +1176,6 @@ Les recettes du budget général de l’État en 2020 se sont établies à 217,0
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 Les recettes du budget général de l’État en 2020 sont en retrait de 33,7 Md€ par rapport à la prévision de la loi de finances initiale. Cet écart résulte de recettes fiscales moins élevées qu’attendu et d’un accroissement des prélèvements sur recettes. Ces évolutions, qui s’expliquent pour l’essentiel par la crise sanitaire, ont été partiellement compensées par des fonds de concours plus élevés que prévu.
 
@@ -1243,7 +1214,6 @@ Les recettes fiscales nettes se calculent en déduisant des recettes fiscales br
 [^62]: 62 Cour des comptes, Les finances publiques : pour une réforme du cadre organique et de la gouvernance, Rapport public thématique, novembre 2020 – disponible sur www.ccomptes.fr. 63 cf. Cour des comptes, Note d’analyse de l’exécution budgétaire de la mission Remboursements et dégrèvements, avril 2021, disponible sur www.ccomptes.fr.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 La TVA est restée en 2020 la première ressource fiscale de l’État (44,5 %), bien qu’en forte baisse en raison de la crise sanitaire et de transferts successifs aux autres sous-secteurs des administrations publiques. Il faut remonter au début des années 2000 pour retrouver un niveau de TVA encaissé par l’État aussi faible.
 
@@ -1289,7 +1259,6 @@ En particulier, les encaissements d’impôt sur les sociétés à la fin juin c
 Sans méconnaître le contexte d’incertitude qui a prévalu tout au long de l’année, ces aléas dans les prévisions de recettes fiscales renforcent l’intérêt d’une expertise distincte de celle du Gouvernement qui permette un examen ex ante du réalisme des prévisions de recettes et de dépenses des administrations publiques dans les lois financières annuelles. Dans son récent rapport sur la gouvernance des finances publiques64, la Cour a ainsi recommandé d’élargir le mandat du Haut Conseil des finances publiques à l’appréciation du réalisme des prévisions de recettes et de dépenses.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 S’il apparaît très élevé (37,0 Md€, soit 12,6 %), l’écart entre la loi de finances initiale et l’exécution est toutefois inférieur à celui relevé lors de la dernière récession en 2009 (45,1 Md€, soit 17,4 %) alors que le PIB a davantage reculé en 2020 (- 6,1 % en valeur contre - 2,8 %).
 
@@ -1324,7 +1293,6 @@ Les remboursements anticipés de crédits de TVA et d’impôt sur les société
 [^65]: 65 Source : rapport économique, social et financier annexé au projet de loi de finances pour 2021.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 #### B - Un repli spontané des recettes fiscales plus rapide que celui du PIB mais moins fort qu’en 2009
 
@@ -1374,7 +1342,6 @@ LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 En neutralisant ces mesures nouvelles, les recettes fiscales nettes se seraient repliées « spontanément68 » de 8,2 %, soit 1,3 fois plus vite que le PIB. L’élasticité des recettes fiscales nettes au PIB est beaucoup plus faible en 2020 qu’en 2009 (3,4), dernière année de recul du PIB. Cela s’explique par un recul spontané de l’IS moins rapide, et une progression spontanée de l’IR alors qu’il avait reculé en 2009.
 
@@ -1409,7 +1376,6 @@ Source : ministère de l’économie, des finances et de la relance
 La forte baisse de l’encaissement du cinquième acompte, réservé aux grandes entreprises, laisse entrevoir un fort repli des bénéfices fiscaux en 2020 qui pourrait avoir un impact sur le solde de l’imposition pour 2020 versé en 2021.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 ###### Graphique n° 23 : montant du cinquième acompte brut de l’IS (Md€)
 
@@ -1440,7 +1406,6 @@ Première recette fiscale de l’État, la TVA s’est établie à 113,8 Md€69
 [^69]: 69 Les chiffres mentionnés ici sont obtenus sur le champ de la comptabilité budgétaire. Les résultats en comptabilité nationale, qui rattache à l’année N les recettes dont le fait générateur est la consommation ou l’investissement de l’année N, sont légèrement différents.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 La baisse du produit de TVA nette est la conséquence de la réduction des encaissements (- 3,5 %) et de la hausse des remboursements de crédits (+ 5,6 %).
 
@@ -1486,7 +1451,6 @@ D’autres produits fiscaux ont été pénalisés par la crise sanitaire. Les re
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 ##### 4 - Une bonne résistance de l’impôt sur le revenu et des impôts assis sur le capital
 
@@ -1534,7 +1498,6 @@ Après avoir nettement diminué au début de la décennie 2010, les recettes non
 [^71]: 71 Les versements de l’État à des contribuables à la suite de contentieux font partie des « remboursements et dégrèvements », qui sont déduits des recettes fiscales brutes lors du calcul des recettes fiscales nettes.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 ###### Graphique n° 26 : évolution des recettes non fiscales de l’État
 
@@ -1587,7 +1550,6 @@ Enfin, le changement d’imputation comptable du reversement à l’État d’un
 [^72]: 72 Convention du 29 janvier 2020 entre le Parquet national financier et Airbus. L’article 41-1-2 du code de procédure pénale permet au procureur de la République de conclure, avec une personne morale mise en cause ou mise en examen pour certaines infractions, une convention comprenant une ou des obligations déterminées (notamment des amendes) dont l’exécution éteint l’action publique. 73 Décision n° 20-D-04 du 16 mars 2020. 74 Décision n° 19-D-25 du 17 décembre 2019.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 #### B - Un niveau stable de recettes non fiscales qui masque des variations importantes
 
@@ -1618,7 +1580,6 @@ Les dividendes des entreprises financières se sont élevés à 4,1 Md€, un ni
 La Banque de France et la Caisse des dépôts et consignations (CDC) sont, respectivement, à l’origine de 82 % et de 16 % des dividendes versés à l’État en 2020 par les entreprises financières (au nombre de six, au total).
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 La Banque de France a payé à l’État un dividende de 3,6 Md€75, montant supérieur à celui versé en 2019 (3,3 Md€) et à ce qui était prévu en LFI (2,2 Md€). Cette hausse résulte, notamment, de la modification de la clef de répartition76 du résultat entre l’État et la Banque de France.
 
@@ -1659,7 +1620,6 @@ Il est attendu de la mise en œuvre des programmes d’investissements d’aveni
 [^80]: 80 Les cessions de titres de participation et les plus ou moins-values constatées à cette occasion, sont retracées par le compte d’affectation spéciale (CAS) Participations financières de l’État. 81 Uniquement pour ceux d’entre eux qui n’entrent pas dans le champ d’un compte de concours financier ou du CAS précité.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 Les données d’exécution de ces retours financiers sont publiées depuis le PLF 2015 dans le document d’information (« jaune ») relatif aux investissements d’avenir. Il s’agit toutefois des retours enregistrés chez les opérateurs concernés (133 M€ en 2020, 649 M€ depuis 2011) et non par l’État auquel ces derniers, qui agissent en tant qu’intermédiaires, les reversent ensuite.
 
@@ -1702,7 +1662,6 @@ Après un accroissement modéré en 2018 et en 2019, l’exécution 2020 a été
 Le budget de l’UE a subi tout au long de l’année des ajustements quasiment permanents qui ont conduit à un ajustement symétrique des contributions basées sur le revenu national brut (RNB) des États membres. Le budget européen a fait l’objet de neuf budgets rectificatifs en 2020 (huit en 2019) : d’une part pour ouvrir les crédits nécessaires au soutien apporté par l’UE aux économies européennes frappées par la crise ; d’autre part, pour compenser les pertes de ressources propres et, notamment, de droits de douane du fait de l’impact de la pandémie sur les flux commerciaux avec les pays hors UE. La hausse des paiements, phénomène logique en fin de programmation financière, a joué un rôle secondaire dans la gestion 2020.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 Les moyens mis en œuvre par l’UE en réponse à la pandémie expliquent en fait l’essentiel de l’écart de 2,2 Md€ constaté entre la prévision initiale de PSR-UE et son exécution.
 
@@ -1739,7 +1698,6 @@ Ce plan est couvert par une capacité d’emprunt sur les marchés de capitaux c
 [^83]: 83 Sur la base d’un PIB de l’UE-27 à 13 964 Md€ en 2019 (source : Eurostat).
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 La décision ressources propres (DRP) 2021-202784, adoptée le même jour que le plan, dispose que le remboursement des fonds empruntés est financé par le budget de l’Union. Afin de garantir que celle-ci sera toujours en mesure de remplir ses obligations juridiques à l’égard de tiers, des règles spéciales autorisent la Commission européenne à appeler en dernier ressort les États membres à mettre provisoirement à disposition des liquidités correspondantes. Cette décision prévoit par ailleurs que si un État membre n’honore pas à temps un appel, la Commission est autorisée de manière provisoire à effectuer des appels supplémentaires auprès d’autres États membres. La nature et la portée financière de l’engagement de la France afin de garantir que l’Union puisse remplir ses obligations de remboursement d’emprunts ainsi que son traitement budgétaire et comptable au regard de la loi organique relative aux lois de finances appellent une clarification.
 
@@ -1770,7 +1728,6 @@ Jusqu’en 2018, les PSR à destination des collectivités territoriales avaient
 La hausse observée en 2020 résulte à nouveau de la croissance des dépenses de FCTVA (6,4 Md€ contre 5,9 Md€ en 2019) en fin de cycle d’investissement local, en partie anticipée en loi de finances initiale. En dépit des incertitudes relatives à la fin d’exercice, la sous-budgétisation de la LFI pour 2020 aurait pu être ajustée par les LFR 3 et 4 sur la base des données alors disponibles sur l’investissement local.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 Les mesures exceptionnelles de soutien aux collectivités ont également contribué à la hausse des dépenses en 2020 (+ 0,6 Md€). En effet, la crise sanitaire a conduit à la mise en place de plusieurs dispositifs de soutien aux collectivités territoriales. La troisième loi de finances rectificative du 30 juillet 2020 (LFR 3) a ainsi créé quatre PSR exceptionnels à destination respectivement des collectivités du bloc communal, des régions d’outre-mer, de la collectivité de Corse et des collectivités d’outre-mer.
 
@@ -1803,7 +1760,6 @@ Hors effets de périmètre liés en particulier à la réforme de l’apprentiss
 Source : Cour des comptes
 
 <!-- p. 96 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 ##### 3 - Une fragmentation des transferts financiers aux collectivités préjudiciable à la lisibilité d’ensemble de ces financements
 
@@ -1836,7 +1792,6 @@ En neutralisant le surcoût des principaux contentieux par rapport à la LFI (4,
 Les recettes non fiscales se sont établies à 14,8 Md€ en 2020, un niveau proche de la prévision initiale (14,4 Md€) et légèrement supérieur à celui de 2019 (14,0 Md€). Ce rendement global résulte d’un ensemble d’évolutions à la baisse dues à la crise (-2,2 Md€), plus que compensées par plusieurs encaissements exceptionnels, pour un montant total de 3,7 Md€, issus d’une convention judiciaire d’intérêt public signée par Airbus et d’amendes prononcées par l’Autorité de la concurrence.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 Le prélèvement sur recettes au profit de l’Union européenne s’est élevé à 23,7 Md€, soit 2,2 Md€ au-dessus de la prévision initiale. Cet écart correspond à une augmentation du financement de l’Union européenne pour ses mesures d’intervention en réponse à la crise sanitaire.
 
@@ -1863,7 +1818,6 @@ Source : Cour des comptes. L’exercice 2019 est indiqué à périmètre constan
 [^88]: 88 Les dépenses sont nettes des remboursements et dégrèvements. Ce périmètre est retenu pour l’ensemble du chapitre III. 89 cf. Annexe n° 11 :.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 Cette forte augmentation du niveau global de dépenses s’explique principalement par les mesures de soutien mises en œuvre au cours de la crise sanitaire dans le cadre de quatre lois de finances rectificatives. Les dépenses s’établissent ainsi à un niveau supérieur de 44,1 Md€ à la loi de finances initiale pour 2020, qui prévoyait une hausse des dépenses de 3,7 Md€ à champ constant par rapport à la loi de finances initiale pour 2019.
 
@@ -1912,7 +1866,6 @@ Hors effet de la crise et économies constatées sur la charge de la dette (- 4,
 Source : Cour des comptes (données direction du budget) Note de lecture : taux de variation des dépenses d’une année sur l’autre, à périmètre constant n/n-1, sans retraitement des dépenses exceptionnelles.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 COUR DES COMPTES -->
 
 La hausse de l’ensemble des dépenses est avant tout portée par les dépenses d’urgence décidées dans le contexte de crise sanitaire (A). Les dépenses ordinaires poursuivent néanmoins leur hausse à un rythme relativement soutenu, ce qui se traduit par des dépenses « pilotables » excédant la programmation pluriannuelle, même en neutralisant les effets de la crise (B).
 
@@ -1961,7 +1914,6 @@ La mission comportait à sa création deux programmes destinés à financer le d
 [^93]: 93 La mission est maintenue par la loi de finances pour 2021.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 COUR DES COMPTES -->
 
 Les dépenses de la mission se sont établies à 41,8 Md€. Elles correspondent pour 33,5 Md€ à des dépenses d’intervention liées au fonds de solidarité, aux exonérations de cotisations et aux dépenses d’activité partielle. La mission comporte également des crédits de fonctionnement du programme 358, destinés à abonder le compte d’affectation spéciale Participations financières de l’État94 (ces dépenses sont donc in fine des opérations financières).
 
@@ -1998,7 +1950,6 @@ Toutes périodes confondues, la consommation totale de crédits du dispositif s�
 [^95]: 95 Du 17 mars au 30 septembre 2020, les dépenses du fonds de solidarité ont ainsi représenté 6,6 Md€ pour des ressources totales de 9 Md€, dont 8 Md€ financés par l’État, 467 M€ par les régions et 398 M€ par les sociétés d’assurance.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 COUR DES COMPTES -->
 
 Les importantes ouvertures de crédits dans les lois de finances rectificatives ont accompagné la montée en charge des dispositifs. Au total, les quatre LFR de l’année ont ouvert 69,6 Md€ de crédits sur la mission, dont 60 % ont été réellement consommés en cours d’année. À titre d’illustration, la mise en place très rapide du dispositif d’activité partielle s’est accompagnée d’une ouverture totale de 22,6 Md€ de crédits, pour 17,8 Md€ consommés.
 
@@ -2052,7 +2003,6 @@ Selon l’estimation réalisée par la Cour, le surcroît total de dépenses li�
 [^98]: 98 En application des dispositions combinées des articles L.131-7 et LO. 111-3 du code de la sécurité sociale, toute mesure d’abattement, d’exonération ou de réduction de cotisations ou de contributions sociales donne lieu à compensation intégrale aux régimes concernés par le budget de l'État pendant toute la durée de son application, à moins qu’une loi de financement de la sécurité sociale déroge à cette obligation. En l’espèce, la LFSS pour 2021 n’a pas prévu de dérogation.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 COUR DES COMPTES -->
 
 La mission Solidarité, insertion et égalité des chances porte 2,4 Md€ de crédits de crise, tenant principalement à l’aide exceptionnelle de solidarité (2 Md€, voir ci-dessous). Par ailleurs, les dépenses liées à la crise sont également portées par la mission Cohésion des territoires (2 Md€), en raison notamment d’une contribution majorée au fonds national d'aide au logement (Fnal, 1,6 Md€) du fait du report de la réforme du calcul des aides personnelles au logement99, de la baisse du produit des cotisations employeurs au Fnal et de la hausse des allocations générée par l'impact social de la crise.
 
@@ -2095,7 +2045,6 @@ Pour 2021, les crédits ouverts au titre de cette mission s’élèvent à 22 Md
 [^101]: 101 La part État se décompose de crédits budgétaires à hauteur de 64 Md€, d’une baisse de 20 Md€ d’impôts de production et d’une mesure de garantie de 2 Md€ relative à l’octroi de prêts participatifs. Le reste du plan de relance (14 Md€) serait mis en œuvre par les administrations de sécurité sociale, la Caisse des dépôts et consignations et Bpifrance.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 COUR DES COMPTES -->
 
 b) De moindres dépenses spontanées liées au contexte de crise
 
@@ -2144,7 +2093,6 @@ Le dynamisme des crédits du budget général est également soutenu par la miss
 Les dépenses de la mission Écologie, développement et mobilités durables connaissent une progression hors crise de 1,5 Md€, du fait notamment du versement intégral à EDF du dédommagement lié à la fermeture de la centrale nucléaire de Fessenheim (0,4 Md€) et de la charge d’intérêts résultant de la reprise partielle de la dette de SNCF Réseau par l’État (0,4 Md€).
 
 <!-- p. 112 -->
-<!-- entete-page: 112 COUR DES COMPTES -->
 
 Par ailleurs, la mission la mission Enseignement scolaire enregistre une hausse (+ 1,3 Md€), principalement portée par les dépenses de personnel (+ 0,9 Md€), et la mission Investissements d’avenir (+ 1,3 Md€ hors crise) poursuit sa montée en charge (voir infra).
 
@@ -2189,7 +2137,6 @@ L’objectif de « dépenses pilotables » fixé en LFI pour 2020 était de 279,
 [^102]: 102 Certains contournements de la norme de dépense ont néanmoins contribué à minorer l’ampleur du dépassement. À titre d’illustration, l’augmentation du financement de Pôle emploi par l’Unédic à hauteur de 0,3 Md€ pour des actions auparavant portées par la mission Travail et emploi (financement de la rémunération de fin de formation et du contrat de sécurisation professionnelle) diminue le montant des dépenses pilotables, mais ne représente pas une réelle économie puisque la dépense est transférée à une autre administration publique.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 COUR DES COMPTES -->
 
 272,5 Md€ en 2019 à champ constant (+ 13,4 Md€). Moins de la moitié de cette hausse est effectivement imputable aux mesures d’urgence décidées en cours d’année puisque la LFI pour 2020 prévoyait déjà une hausse soutenue des dépenses pilotables par rapport à 2019 (+ 7 Md€, soit + 2,6 %).
 
@@ -2220,7 +2167,6 @@ La hausse des dépenses du budget général (y compris fonds de concours et attr
 [^104]: 104 Cour des comptes, Les finances publiques : pour une réforme du cadre organique et de la gouvernance, 18 novembre 2020, La Documentation française, disponible sur www.ccomptes.fr. 105 L’analyse des dépenses par titre est fragilisée par la classification de certaines dépenses sans lien avec leur nature : par exemple, les prises de participations financées à partir du budget général – dont celles de la mission Plan d’urgence face à la crise sanitaire en 2020 - sont classées en dépenses de fonctionnement et non pas en opérations financières.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 COUR DES COMPTES -->
 
 ###### Graphique n° 40 : évolution des dépenses du budget général (Md€, (y compris fonds de concours et attributions de produits)
 
@@ -2264,7 +2210,6 @@ Par ailleurs, deux autres missions ont connu une augmentation des dépenses d’
 Pour la mission Médias, livre et industries culturelles (+ 0,5 Md€), la crise sanitaire explique les hausses de dépenses du programme 334 « Livres et industries culturelles » (+ 0,3 Md€), transitant notamment à travers les divers fonds de soutien portés par le programme. Le programme 180 « Presse et médias » a également été concerné par des dépenses d’urgence (+ 0,2 Md€) à destination des éditeurs et marchands de journaux, ainsi que des chaînes de télévision et des services de radiodiffusion locale.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 COUR DES COMPTES -->
 
 Inversement, quatre missions budgétaires107 ont enregistré une légère baisse des dépenses d’intervention, d’un montant cumulé de - 0,3 Md€. Cette diminution, en très net retrait par rapport aux évolutions constatées en 2019 (- 1,1 Md€) et 2018 (- 2,5 Md€)108, n’a pas permis de compenser les fortes augmentations observées sur les autres missions.
 
@@ -2293,7 +2238,6 @@ LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 En exécution, 2 801 emplois ont été créés en 2020, soit 2 602 de plus que le schéma prévu en LFI. Ces créations de postes supplémentaires se concentrent essentiellement sur le ministère de l’éducation nationale et de la justice (cf. infra). Ces créations décidées en cours d’année font repartir significativement à la hausse le nombre d’emplois, ce qui marque un changement significatif par rapport aux efforts de stabilisation, voire de réduction entrepris en 2018 et 2019. À l’inverse, le ministère de l’action et des comptes publics a supprimé plus de postes qu’attendu, et le ministère des outre-mer a procédé à des suppressions d’emplois non prévues en LFI. L’exercice 2020 vient ainsi quasiment annuler les effets des réductions de postes effectuées en 2019, où 3 601 emplois avaient été supprimés.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 COUR DES COMPTES -->
 
 ##### 2 - Une masse salariale hors CAS Pensions en progression
 
@@ -2324,7 +2268,6 @@ Le reste de l’évolution de la masse salariale en 2020 s’explique par des me
 [^112]: 112 Le protocole PPCR signé en novembre 2015, prévoit une refonte progressive des grilles indiciaires et l’incorporation dans le traitement principal (et donc la soumission aux cotisations sociales) de certaines primes. 113 Le calcul du GVT négatif suppose un remplacement systématique des départs en retraite. L’effet sur la masse salariale de l’écart entre le nombre des départs et celui des recrutements est mesuré par le schéma d’emploi.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 COUR DES COMPTES -->
 
 ###### Graphique n° 43 : facteurs d’évolution de la masse salariale de l’État, au périmètre de l’année précédente
 
@@ -2359,7 +2302,6 @@ En 2020, les effectifs du ministère de l’éducation nationale sont repartis �
 [^114]: 114 Certains emplois du ministère sont en outre financés par des crédits ne relevant pas des dépenses de personnel (dits « hors Titre 2 ») et ne sont donc pas pris en compte dans cette analyse. Il s’agit des assistants d’éducation et d’une partie des accompagnants des élèves en situation de handicap (AESH), rémunérés sur des crédits d’intervention (Titre 6).
 
 <!-- p. 124 -->
-<!-- entete-page: 124 COUR DES COMPTES -->
 
 La masse salariale du ministère de l’éducation nationale a augmenté de 16,0 % entre 2012 et 2020. Cette progression tient en partie à l’augmentation des effectifs entre 2012 et 2017 (+ 46 292 ETP en 5 ans), mais également aux mesures salariales, notamment la mise en place du protocole PPCR.
 
@@ -2390,7 +2332,6 @@ Source : direction du budget - retraitement Cour des comptes
 Au ministère de l’intérieur, les créations nettes d’emplois en 2020 ont été proches de celles prévues par le schéma d’emplois de la mission Sécurités (+ 1 914 ETP contre + 1 900 prévus en LFI), tout comme en 2019. Toutefois, s’agissant de la Police, la crise sanitaire a conduit à réduire nettement le volume et le rythme des incorporations des adjoints de sécurité et des cadets de la République : les entrées ont été décalées et compensées par le prolongement des contrats en cours.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 COUR DES COMPTES -->
 
 Les créations nettes d’emplois de la mission Justice ont atteint 2 419 ETP, soit 999 emplois de plus que prévu en LFI pour 2020. Cet écart s’explique principalement par la création en fin d’année de 950 emplois supplémentaires au titre de la « justice de proximité », à la suite des annonces gouvernementales et, dans une moindre mesure, par une nette diminution des flux sortants de surveillants pénitentiaires par rapport aux années précédentes.
 
@@ -2423,7 +2364,6 @@ Pendant la période récente, les ministères économiques et financiers sont pa
 Le CAS Pensions retrace l’ensemble des recettes et des dépenses des régimes de retraite et d’invalidité dont l’État a la charge. En recettes, il comptabilise notamment les cotisations employeurs, acquittées par les administrations et organismes employant des fonctionnaires civils ou militaires relevant du régime des pensions civiles et militaires de retraite, et les cotisations salariales.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 COUR DES COMPTES -->
 
 Le rythme de progression des contributions au CAS Pensions versées en fonction de la masse salariale atteint 1,0 % en 2020, en ralentissement par rapport à 2019 (+ 1,4 %). Cette évolution tient notamment à la croissance de la masse salariale de l’État par rapport à 2019, ainsi qu’à l’évolution de la répartition des effectifs entre titulaires et contractuels et entre catégories.
 
@@ -2464,7 +2404,6 @@ En particulier, la LOLF prévoit que les dotations en fonds propres et prises de
 De même, le titre 3 du budget général comprend également les subventions pour charges de service public versées aux opérateurs de l’État. Or, celles-ci intègrent les dépenses de masse salariale des opérateurs (titre 2). Cette logique vaut aussi pour la mission Investissements d’avenir, qui concentre 1,1 Md€ de dépenses de fonctionnement en 2020, mais dont la nature finale de la dépense peut relever du titre 5, soit des dépenses d’investissement.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 COUR DES COMPTES -->
 
 Les autres facteurs explicatifs de la hausse des dépenses de fonctionnement varient en fonction de leur nature. En isolant les dépenses liées à la mission Plan d’urgence face à la crise sanitaire, les dépenses de fonctionnement « courant » de l’État hors personnel (catégorie 31) augmentent de 2,4 Md€ en 2020.
 
@@ -2511,7 +2450,6 @@ Les évolutions de la consommation de crédits de fonctionnement des missions Ad
 [^118]: 118 Les dépenses « mixtes » sont celles qui sont favorables sur certains indicateurs environnementaux et défavorables sur d’autres. 119 Le périmètre analysé est celui présenté dans le dossier de presse du 3 septembre 2020, qui inclut toutes les dépenses, qu’elles soient engagées en 2021 ou au-delà. Les dépenses financées par l’État n’en représentent qu’une partie. 120 Il s’agit soit des dépenses qui sont favorables à l’environnement sur au moins un critère (lutte contre le changement climatique, par exemple) sans jamais être défavorables, soit des dépenses mixtes, qui peuvent être favorables sur un axe et défavorables sur un autre.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 COUR DES COMPTES -->
 
 Les crédits notamment destinés aux opérateurs (catégorie 32) sont en légère augmentation (+ 0,7 Md€). Cette évolution est notamment portée par la mission Recherche et enseignement supérieur (+ 0,3 Md€), sous l’effet de la création de places dans l’enseignement supérieur dans le cadre du « plan étudiants », ainsi que du soutien financier exceptionnel apporté au réseau des œuvres universitaires et scolaires.
 
@@ -2561,7 +2499,6 @@ Ces écarts à la prévision concernent d’une année sur l’autre les mêmes 
 S’agissant de la mission Écologie, développement et mobilités durables, la sous-consommation des crédits atteint 23,2 % (0,3 Md€) en 2020, se rapprochant ainsi du niveau moyen de 29 % des exercices 2017, 2018 et 2019. Cette situation s’explique pour partie par la crise sanitaire, qui a pu ralentir les procédures de traitement administratif des projets routiers, portés par le programme 203 « Infrastructures et services de transports ».
 
 <!-- p. 134 -->
-<!-- entete-page: 134 COUR DES COMPTES -->
 
 Les missions Justice et Action et transformation publiques, en dépit de progressions (modestes) d’un exercice à l’autre (+ 53 M€ et + 31 M€), maintiennent en 2020 un niveau de sous-consommation des crédits très élevé : 34,4 % pour la mission Justice (33 % en 2019) ; 83,7 % s’agissant de la mission Action et transformation publiques (95 % en 2019) dont les retards de mise en œuvre persistent depuis 2018.
 
@@ -2596,7 +2533,6 @@ Les dépenses nettes du budget général (hors fonds de concours et attributions
 [^124]: 124 Au cours de la Vème République, seules six exécutions budgétaires ont connu quatre LFR : 1969, 1975, 1981, 2010, 2011 et donc 2020. 125 Quatre projets de LFR ont été déposés en 2020. Le premier a été déposé le 18 mars 2020 et promulgué le 23 mars 2020, suivi par le deuxième PLFR déposé le 15 avril 2020 et promulgué le 25 avril 2020. Le troisième a été déposé le 10 juin 2020 et promulgué le 30 juillet 2020, précédant le quatrième PLFR déposé le 4 novembre 2020, et promulgué le 30 novembre 2020, avec quelques jours d’avance par rapport à 2019.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 COUR DES COMPTES -->
 
 Dans un contexte de fortes incertitudes126, les ouvertures successives de crédits au cours de l’exécution 2020 présentent un caractère exceptionnel. Ainsi, entre 2007 et 2019, le solde des crédits ouverts et annulés en cours d’exécution par les lois de finances rectificative a oscillé entre - 4,4 Md€ en 2014 et + 33,6 Md€ en 2010, année exceptionnelle puisqu’elle porte l’ouverture de crédits en cours d’année pour le premier programme d’investissements d’avenir (35 Md€), dont les financements ont ensuite été répartis sur plusieurs années.
 
@@ -2627,7 +2563,6 @@ Source : Cour des comptes (données Chorus)
 [^127]: 127 Tandis que les crédits ouverts en 2018 et 2019 se rapprochaient des crédits effectivement consommés, la budgétisation en 2020 est qualifiée d’insincère par la Cour dans sa note exécution budgétaire sur la mission Solidarité, insertion et égalité des chances. 128 Les exercices 2010 et 2013 sont exclus du calcul en raison de leur sur-exécution.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 COUR DES COMPTES -->
 
 Les crédits non consommés se concentrent principalement sur la mission Plan d’urgence face à la crise sanitaire où ils s’élèvent à 28,7 Md€, soit 90,8 % du total.
 
@@ -2683,7 +2618,6 @@ Une partie des crédits mis en réserve provient également des gels supplément
 [^130]: 130 Cette évolution est à comparer à la hausse annuelle des dépenses de l’ordre de 15 %. 131 Cette réduction du taux concerne les programmes 109 « Aide à l’accès au logement », 157 « Handicap et dépendance » et 304 « Inclusion sociale et protection des personnes ».
 
 <!-- p. 140 -->
-<!-- entete-page: 140 COUR DES COMPTES -->
 
 <!-- tableau id=p140-t222 pages=140 -->
 - **Titre** : Graphique n° 51 : mise en réserve (CP, budget général hors titre 2, en Md€)
@@ -2722,7 +2656,6 @@ Source : Cour des comptes
 [^132]: 132 Cette procédure est prévue à l’article 11 de la LOLF. 133 Cour des comptes, Le budget de l’État en 2019 (résultats et gestion), avril 2020, La Documentation française. Document disponible sur www.ccomptes.fr.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 COUR DES COMPTES -->
 
 Cinq décrets de répartition ont été pris pour répondre aux besoins les plus urgents. Ainsi, par décret du 17 avril 2020, une première répartition de crédits est intervenue en abondant le programme 357 « Fonds de solidarité pour les entreprises suite à la crise sanitaire » à hauteur de 0,1 Md€. Par la suite, des crédits de la dotation ont été utilisés pour un total de 0,5 Md€, au profit de quatre missions : Économie ; Culture ; Médias, livres et industrie culturelle et Sport, jeunesse et vie associative134. En fin de gestion, la 4ème LFR a procédé à l’annulation de crédits à hauteur de 1,0 Md€ ; parallèlement un montant correspondant de crédits a été alloué à la mission Solidarité, insertion et égalité des chances.
 
@@ -2761,7 +2694,6 @@ Ces reports concernent 29 missions. Si la mission Plan d’urgence face à la cr
 [^136]: 136 Les reports de crédits constituent un aménagement au principe d’annualité. Selon l’article 15 de la LOLF, les crédits de paiement disponibles sur un programme à la fin de l’année peuvent être reportés sur le même programme ou, à défaut sur un programme poursuivant les mêmes objectifs, dans une limite de 3 % des crédits inscrits sur ce programme en loi de finances initiale. L’article 15 précise que, pour les crédits hors dépenses de personnel, le plafond de 3 % peut être majoré par une disposition de loi de finances.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 COUR DES COMPTES -->
 
 Après une diminution et une stabilisation du montant des reports de 2017 à 2020, il convient de souligner l’augmentation particulièrement forte des reports des crédits fin 2020. Si la crise sanitaire s’accompagne de fortes incertitudes, elle n’est pas de nature à justifier de tels montants de reports de crédits pour l’année 2021, pour laquelle l’ouverture de crédits par la voie législative était, comme chaque année, possible. Ainsi, il aurait été possible de ne pas reporter les crédits excédentaires pour l’exercice 2020, tandis que les crédits nécessaires en 2021 auraient dû être ouverts en loi de finances initiale. En effet, des amendements du Gouvernement portant des ouvertures significatives de crédits auraient pu être présentés en cours de débat parlementaire sur le PLF pour 2021 jusqu’au 15 décembre 2020137.
 
@@ -2794,7 +2726,6 @@ En sens inverse, les restes à payer de la mission Investissements d’avenir (-
 [^140]: 140 Les prêts accordés à des « conditions concessionnelles » portent des intérêts faibles ou nuls et les remboursements sont étalés sur des périodes longues.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 COUR DES COMPTES -->
 
 Les restes à payer ne constituent pas un ensemble homogène. Il convient de distinguer, parmi ces engagements, ceux qui sont susceptibles d’être soldés à court terme (moins d’un an) de ceux qui ne sont exigibles qu’à plus long terme.
 
@@ -2829,7 +2760,6 @@ Une telle évolution introduit le risque d’un « effet cliquet »141, c’est-
 [^141]: 141 « L’effet cliquet » a été pour la première fois énoncé par James Duesenberry dans son ouvrage Income, Saving and the Theory of Consumer Behavior (1949). Selon l’auteur, « une consommation atteinte est difficilement réduite du fait des habitudes et des engagements qui ont été pris », phénomène qui empêche donc le retour en arrière d’un processus une fois un certain stade dépassé. 142 Bien qu’à vocation non reconductible, les mesures d’urgence relevant des missions ordinaires risquent d’être consolidées.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 COUR DES COMPTES -->
 
 ###### ______________________ CONCLUSION ______________________
 
@@ -2864,7 +2794,6 @@ En outre, les moyens consacrés par l’État à la conduite de politiques publi
 [^143]: 143 Somme des dépenses des budgets annexes et comptes spéciaux (données direction du budget, hors Pensions, Avances aux collectivités territoriales, Avances à divers services de l’État ou organismes chargés d’un service public, Participation de la France au désendettement de la Grèce, Participations financières de l’État, Gestion de la dette et de la trésorerie de l’État, Cantine et travail des détenus dans le cadre pénitentiaire, Exploitations industrielles des ateliers aéronautiques de l’État). 144 Source : PLF pour 2021. 145 Il s’agit de la somme des impôts et taxes affectées à des tiers autres que les collectivités territoriales et les organismes de sécurité sociale. On trouve notamment parmi ces tiers les opérateurs de l’État. À noter qu’en 2020, les opérateurs de l’État ont bénéficié de 65,6 Md€ de crédits provenant du budget général (LFI pour 2020), dont 29,4 Md€ sous forme de subventions pour charges de service public pour couvrir leurs dépenses de personnel et de fonctionnement, 35,4 Md€ sous forme de transferts pour leurs dépenses d’interventions, et 0,8 Md€ de dotations en fonds propres destinées à financer leurs investissements.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 COUR DES COMPTES -->
 
 ###### Schéma n° 1 : les moyens de l’État au service des politiques publiques
 
@@ -2909,7 +2838,6 @@ Cette situation a conduit la Cour, dans son récent rapport relatif à la réfor
 [^147]: 147 Cour des comptes, Les finances publiques : pour une réforme du cadre organique et de la gouvernance, rapport publique thématique, La Documentation française, novembre 2020, disponible sur www.ccomptes.fr.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 COUR DES COMPTES -->
 
 ###### Schéma n° 2 : moyens financiers associés à la mission Économie en 2020 (en Md€)
 
@@ -2936,7 +2864,6 @@ Les budgets annexes et comptes spéciaux représentent un enjeu financier signif
 [^148]: 148 Ce sont des opérations résultant d’une activité de production de biens ou de prestation de services donnant lieu au paiement de redevances (cf. article 18 de la LOLF). 149 Neuf comptes spéciaux sont à exclure du champ d’analyse : deux retracent des flux financiers temporaires (Avances aux collectivités territoriales et Avances à divers services de l’État ou organismes chargés d’un service public) ; quatre sont très majoritairement financés par le budget général (Pensions, Gestion de la dette et de la trésorerie de l’État, Participations financières de l’État et Exploitations industrielles des ateliers aéronautiques de l'État) ; deux ne peuvent être considérés comme retraçant de véritables dépenses (Participation de la France au désendettement de la Grèce, Cantine et travail des détenus dans le cadre pénitentiaire).
 
 <!-- p. 154 -->
-<!-- entete-page: 154 COUR DES COMPTES -->
 
 <!-- tableau id=p154-t210 pages=154 -->
 - **Titre** : Tableau n° 26 : dépenses des budgets annexes et des comptes spéciaux en 2020 (Md€)
@@ -2977,7 +2904,6 @@ L’exécution 2020 prolonge les progrès réalisés en 2019 en termes de pilota
 [^151]: 151 Le compte d’affectation spéciale Participations financières de l’État est le vecteur de cette politique et ses dépenses s’élèvent à 11,7 Md€ en 2020. 152 Le budget annexe Contrôle et exploitation aériens est responsable de cette politique et s’élève à 2,0 Md€ en 2020. 153 Le compte de commerce Soutien financier au commerce extérieur est responsable de cette politique et s’élève à 0,7 Md€ en 2020.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 COUR DES COMPTES -->
 
 ###### Graphique n° 58 : dépenses des budgets annexes et des comptes spéciaux sous normes en 2020 (en Md€)
 
@@ -3008,7 +2934,6 @@ Néanmoins, les recommandations de la Cour, formulées dans les NEB pour 2019 ou
 [^156]: 156 Établissement public créé par l’article 36 de la loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel, à compter du 1er janvier 2018. 157 Cour des comptes, Compte d’affectation spéciale Transition énergétique, note d’analyse de l’exécution budgétaire 2017, La Documentation française, mai 2018, disponible sur www.ccomptes.fr. 158 La Cour recommandait de longue date cette suppression, notamment dans sa note d’analyse de l’exécution budgétaire du compte en 2019, publiée en avril 2020, disponible sur www.ccomptes.fr. 159 Cour des comptes, Les finances publiques : pour une réforme du cadre organique et de la gouvernance, rapport publique thématique, La Documentation française, novembre 2020, disponible sur www.ccomptes.fr.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 COUR DES COMPTES -->
 
 ## II - Un encadrement des taxes affectées à renforcer
 
@@ -3049,7 +2974,6 @@ La Cour souligne162 que l’État doit se doter d’une capacité à s’assurer
 [^161]: 161 Annexe Voies et moyens du PLF 2021, tome I. Le PLF pour 2020 intègre notamment des mesures de transfert et de périmètre pour un montant total de 9,47 Md€ dont 9,45 Md€ en raison du plafonnement de la nouvelle contribution à la formation professionnelle et à l’alternance affectée à France Compétences. 162 Cour des comptes, Les relations entre l’État et ses opérateurs, janvier 2021, rapport demandé par le comité d’évaluation et de contrôle des politiques publiques de l’Assemblée nationale. Document disponible sur www.ccomptes.fr.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 COUR DES COMPTES -->
 
 Les opérateurs de l’État, qui perçoivent 16,8 Md€163 d’impôts et taxes affectés en 2020 (+ 9,3 Md€ par rapport à 2019164), sont principalement concernés par le mécanisme de plafonnement de la fiscalité. Une majorité des impôts et taxes plafonnés (15,3 Md€165 sur 18,5 Md€ au total) leur sont effectivement destinés et ils représentent une part significative de leurs moyens166.
 
@@ -3080,7 +3004,6 @@ Les propositions169 du Conseil des prélèvements obligatoires visant à mieux e
 [^168]: 168 Dans le cas des taxes comportementales, l’objectif premier n’est pas le rendement mais la modification des comportements qui, si elle se réalise, induit une baisse du rendement de la taxe. Le Conseil des prélèvements obligatoires note toutefois que, s’agissant des taxes affectées aux agences de l’eau, l’objectif de rendement reste encore très présent aux dépens de la logique pollueur-payeur. 169 Conseil des prélèvements obligatoires, Les taxes affectées : un instrument à mieux encadrer, 2018. 170 Cour des comptes, Les finances publiques : pour une réforme du cadre organique et de la gouvernance, rapport public thématique, novembre 2020.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 COUR DES COMPTES -->
 
 ## III - Les dépenses fiscales
 
@@ -3123,7 +3046,6 @@ Source : PLF pour 2020 et 2021 et DLF, retraitement Cour des comptes
 [^172]: 172 Le chiffrage des dépenses fiscales d’une année n est réalisé à trois reprises, dans le projet de loi de finances de l’année n (publié en n-1) et dans ceux des deux années suivantes (publiés en n et n+1). Les deux premiers chiffrages sont des prévisions, le troisième chiffrage (réalisé au cours de l’année n+1) mesure l’exécution.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 COUR DES COMPTES -->
 
 La baisse de 10,8 Md€ des dépenses fiscales en 2020 est essentiellement due à la transformation du CICE en allègement pérenne de cotisations sociales.
 
@@ -3172,7 +3094,6 @@ Le nombre de dépenses fiscales ayant eu un impact budgétaire en 2020 est estim
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 COUR DES COMPTES -->
 
 En 2020, 26 dépenses fiscales sur les 475 recensées étaient d’un montant supérieur à 1 Md€ (contre 25 en 2019). La concentration du coût des dépenses fiscales ne doit pas occulter la multitude de petits dispositifs, dont l’efficacité, la pertinence ou l’impact ne sont pas toujours établis : en 2020, 227 dispositifs représentent ainsi moins de 50 M€, pour un coût cumulé estimé à 2,2 Md€ en PLF pour 2021. Ces dispositifs sont par ailleurs très hétérogènes, notamment en ce qui concerne le nombre de bénéficiaires.
 
@@ -3203,7 +3124,6 @@ Source : Cour des comptes d’après PLF Tome II, Voies et moyens depuis 2011 * 
 Outre les difficultés liées au chiffrage, le nombre de bénéficiaires n’est disponible que pour un peu plus de la moitié des dépenses fiscales recensées dans le tome II de l’annexe Voies et moyens pour 2021 (soit 253 dispositifs sur 475), et ce, que les dispositifs ciblent les entreprises ou les ménages. En outre, les dépenses fiscales dont le coût est le plus élevé ne sont pas systématiquement les mieux connues. Dans le même temps, un nombre significatif de dispositifs ne concernent qu’un nombre très réduit de bénéficiaires (voire aucun bénéficiaire) pour un coût très faible, ce qui pose la question de la pertinence de la mesure.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 COUR DES COMPTES -->
 
 ##### 2 - Une programmation des évaluations à conduire, une efficience des dépenses fiscales mal connue
 
@@ -3232,7 +3152,6 @@ La Cour relève depuis plusieurs années que la cohérence entre les dépenses f
 Le choix des indicateurs de performance peut se révéler mal adapté aux dépenses fiscales. En effet, certaines dépenses fiscales, en particulier lorsque leur montant est élevé ou le nombre de leurs bénéficiaires important, peuvent contribuer à des objectifs dont la portée est plus large que ceux figurant dans le volet performance des PAP, voire différente de ces derniers. Un tel décalage entre les objectifs affichés et le contenu réel du dispositif est notamment observé s’agissant de la mission Économie ou de la mission Écologie, développement et mobilité durables (cf. encadré infra).
 
 <!-- p. 170 -->
-<!-- entete-page: 170 COUR DES COMPTES -->
 
 ###### Les dépenses fiscales défavorables à l’environnement
 
@@ -3271,7 +3190,6 @@ Les fonds sans personnalité juridique (FSPJ) sont des véhicules financiers con
 [^177]: 177 Cour des comptes, Les finances publiques : pour une réforme du cadre organique et de la gouvernance, novembre 2020 (recommandation n° 13).
 
 <!-- p. 172 -->
-<!-- entete-page: 172 COUR DES COMPTES -->
 
 Depuis 2017, la Cour souligne que ces fonds contribuent à la fragmentation du pilotage des finances publiques et préconise leur remise en ordre178. La rationalisation du recours aux FSPJ fait partie depuis cette date des objectifs généraux de la préparation des lois de finances.
 
@@ -3300,7 +3218,6 @@ La Cour 185 appelle la Direction générale des outre-mer (DGOM) à exercer la p
 [^183]: 183 Rapport annuel de performance de la mission Outre-mer pour 2019, p 78. 184 Ces deux territoires représentant plus du tiers des autorisations accordées au titre du fonds outre-mer. 185 Cour des comptes, note d’analyse de l’exécution budgétaire 2020 de la mission Outre-mer, avril 2021, disponible sur www.ccomptes.fr.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 COUR DES COMPTES -->
 
 #### B - Le fonds pour l’innovation et l’industrie
 
@@ -3329,7 +3246,6 @@ La programmation du FII a dû être ajustée à la baisse en 2020 du fait de la 
 [^189]: 189 Arrêté relatif à l’ouverture d’un compte rémunéré au nom de l’établissement public Bpifrance dans le cadre de la constitution du FII. 190 Pour l’OAT à 30 ans, maturité la plus élevée pour laquelle la Banque de France publie chaque jour les taux indicatifs, le taux est à 0,4180 % au 26 janvier 2021. 191 Cf. note d’analyse de l’exécution budgétaire du compte d’affectation spéciale Participations financières de l’État. 192 75,9 M€ ont ainsi été ouverts en AE pour le financement du plan batteries en loi de finances rectificative n°3 pour 2020 sur le programme 192 - Recherche et enseignement supérieur en matière économique et industrielle (la mission Recherche et enseignement supérieur), complétés par 5 M€ de redéploiements internes au programme, et par 1,7 M€ issus de la réserve de précaution.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 COUR DES COMPTES -->
 
 Depuis 2018, le FII n’a donc engagé que 582,1 M€ et décaissé que 295,9 M€, contre une programmation initiale de 750 M€ sur trois ans, ajustée à 662,4 M€ en 2020. De même qu’en 2019, les objectifs de dépenses de fonds ne sont donc pas atteints en 2020. Par ailleurs, les disponibilités non utilisées s’élèvent à 367 M€ à fin 2020, entraînant une charge financière supplémentaire pour l’État193. La contribution du FII au financement de l’innovation demeure donc marginale et ne présente aucune particularité justifiant le recours à ce dispositif complexe, dont la lenteur génère des charges financières pour l’État.
 
@@ -3358,7 +3274,6 @@ Comme les années précédentes, la Cour fait le constat d’un pilotage insuffi
 Enfin, les ressources et les dépenses des fonds sans personnalité juridique, véhicules financiers contrôlés par l’État et dont la gestion est confiée à des tiers, échappent le plus souvent au contrôle de l’État, du Parlement et même parfois des instances de décision des organismes qui en sont pourtant gestionnaires. Ces fonds ne font l’objet ni d’un suivi précis, ni d’une stratégie de remise en ordre.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 COUR DES COMPTES -->
 
 À l’issue de l’examen des différents moyens autres que les crédits du budget général, la Cour formule les recommandations suivantes :
 
@@ -3397,7 +3312,6 @@ Le suivi porte sur la mise en œuvre des douze recommandations formulées dans l
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 COUR DES COMPTES -->
 
 ##### 1 - Recommandations relatives à la présentation des lois de finances
 
@@ -3434,7 +3348,6 @@ La recommandation n° 8 du RBDE pour 2019 (même n° dans le RBDE pour 2018) sur
 [^196]: 196 Cour des comptes, rapport public thématique Les finances publiques : pour une réforme du cadre organique et de la gouvernance, novembre 2020.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 COUR DES COMPTES -->
 
 ##### 3 - Recommandations relatives aux dépenses
 
@@ -3483,7 +3396,6 @@ AE ....................... Autorisation d'engagement AFITF ................. Age
 aux lois de finances
 
 <!-- p. 186 -->
-<!-- entete-page: 186 COUR DES COMPTES -->
 
 <!-- tableau id=p186-t178 pages=186 -->
 | LPFP ................... Loi de programmation des finances publiques |  |
@@ -3526,7 +3438,6 @@ aux lois de finances
 <!-- /sommaire -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 COUR DES COMPTES -->
 
 ### Annexe n° 1 : les subventions exceptionnelles accordées aux communes
 
@@ -3581,7 +3492,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 190 -->
-<!-- entete-page: 190 COUR DES COMPTES -->
 
 <!-- tableau id=p190-t195 pages=190 -->
 - **Titre** : Tableau n° 33 : les principales prestations de sécurité sociale prises en charge par l’État (coût* et compensation) et subventions
@@ -3635,7 +3545,6 @@ ANNEXES
 * Le coût 2020 est celui supporté par les régimes au titre des mesures faisant l’objet d’une compensation. Les versements budgétaires de l’État au titre de 2020 permettent d’apprécier le respect du principe de neutralité en trésorerie fixé par l’art. L. 139-2 du code de la sécurité sociale Source : Cour des comptes à partir de l’état semestriel des relations financières entre l’État et la sécurité sociale au 31 décembre 2020 (champ : tous régimes de base)
 
 <!-- p. 192 -->
-<!-- entete-page: 192 COUR DES COMPTES -->
 
 ### Annexe n° 3 : les normes de dépenses
 
@@ -3666,7 +3575,6 @@ Le montant annuel des rattachements de crédits via les procédures de FDC et AD
 [^197]: 197 Cour des comptes, Rapport sur le budget de l’État en 2018, mai 2019, disponible sur www.ccomptes.fr.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 COUR DES COMPTES -->
 
 ###### Graphique n° 63 : rattachements de fonds de concours et attributions de produits et écarts à la prévision (Md€)
 
@@ -3693,7 +3601,6 @@ Cette dynamique, conjuguée à des défauts dans le suivi et l’utilisation des
 [^198]: 198 Les crédits ouverts sont rattachés aux programmes des ministères concernés par un arrêté hebdomadaire et rendus disponibles dans Chorus. À cette occasion, l’identité des parties versantes n’est que rarement renseignée dans le progiciel. Lors de la consommation des crédits, la saisie du numéro de fonds de concours auquel ils se rattachent est possible, mais facultative et, là encore, assez rare.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 COUR DES COMPTES -->
 
 ### Annexe n° 5 : les propositions du Conseil des prélèvements obligatoires en matière de fiscalité affectée
 
@@ -3748,7 +3655,6 @@ En 2020, plus de 130 impositions de toutes natures sont affectées à des tiers 
 [^199]: 199 Les chiffres qui suivent sont prévisionnels, issus du PLF 2021 (Voies et moyens, Tome I).
 
 <!-- p. 198 -->
-<!-- entete-page: 198 COUR DES COMPTES -->
 
 <!-- tableau id=p198-t224 pages=198 -->
 - **Titre** : Annexe n° 7 : surcroîts et moindres dépenses par mission du budget général en lien avec la crise (M€)
@@ -3829,7 +3735,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 COUR DES COMPTES -->
 
 <!-- tableau id=p200-t208 pages=200 -->
 - **Titre** : Annexe n° 9 : soldes des budgets annexes et comptes spéciaux en 2020 (M€)
@@ -3889,7 +3794,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- entete-page: 202 COUR DES COMPTES -->
 
 ### Annexe n° 10 : rythme mensuel de décaissement des crédits
 
@@ -3916,7 +3820,6 @@ Le groupe, recapitalisé par cette opération, a toutefois reversé cette somme 
 [^200]: 200 Cf. NEB 2020 du CAS Participations financières de l’État.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 COUR DES COMPTES -->
 
 ###### Schéma n° 3 : soutien financier au groupe SNCF
 
@@ -3953,7 +3856,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 206 -->
-<!-- entete-page: 206 COUR DES COMPTES -->
 
 <!-- p. 207 -->
 
@@ -3993,7 +3895,6 @@ En définitive, sur le périmètre de la norme de dépenses pilotables, la dépe
 Nous partageons de nombreux constats et appréciations faits par la Cour dans son rapport.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 COUR DES COMPTES -->
 
 Ainsi, la Cour confirme pour 2020 1'amélioration de la gestion budgétaire grâce notamment au maintien d'un faible taux de mise en réserve, en particulier sur les dépenses jugées peu modulables, qui participe, comme le souligne la Cour, de l'amélioration de la sincérité des textes budgétaires. Nous tenons à rappeler également que les progrès de gestion, réalisés depuis 2017 et salués par la Cour et les gestionnaires, ont été maintenus et défendus malgré la crise économique : dégels très limités au 1er semestre et presque exclusivement liés à l'urgence immédiate, publication d'une loi de finances rectificative de fin de gestion promulguée dès le 29 novembre sans qu'un décret d'avance ait été nécessaire.
 
@@ -4014,7 +3915,6 @@ Nous ne partageons pas l'analyse de la Cour selon laquelle le « recours excessi
 Nous souhaitons nuancer l'appréciation portée par la Cour sur les reports croisés depuis les programmes 356 « Activité partielle » et 360 « Compensation des exonérations » vers le financement en 2021 du programme 357 « Fonds de solidarité qui, selon la Cour constituerait une entorse au principe de spécialité budgétaire, Aux termes de l'article 15 de la LOLF, « les crédits de paiement disponibles sur un programme à la fin de l'année peuvent être reportés sur le même programme ou, à défaut, sur un programme poursuivant les mêmes objectifs, par arrêté conjoint du ministre chargé des finances et du ministre intéressé ». En considérant un objectif comme une politique publique, et donc comme une mission, en l'occurrence les dépenses afférentes à la gestion de la crise, ces reports peuvent être légitimement rattachés au programme « Fonds de solidarité », qui poursuit un même objectif de soutien aux entreprises en réponse à la crise sanitaire et qui est lui-même rattaché à la mission « Plan d'urgence face à la crise sanitaire ».
 
 <!-- p. 214 -->
-<!-- entete-page: 214 COUR DES COMPTES -->
 
 S'agissant de l'opération de recapitalisation de la SNCF, nous ne jugeons pas fondé son retraitement pour estimer l'exécution totale du plan de relance. D'une part, il est indéniable que le compte d'affectation spéciale « Participations financières de l'État » a enregistré, en décembre 2020, une dépense de 4,05 Md€ au bénéfice direct de la holding SNCF. D'autre part, cette opération ayant restauré, dès le précédent exercice budgétaire, la capacité du groupe SNCF à sécuriser un plan d'investissement, nous estimons pleinement justifié de la comptabiliser parmi les mesures du plan de relance ayant donné lieu à des dépenses ou des moindres recettes en 2020.
 

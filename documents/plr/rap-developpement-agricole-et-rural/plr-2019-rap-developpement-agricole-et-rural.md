@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2019
 
@@ -99,7 +98,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Développement agricole et rural
 
@@ -115,7 +113,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Développement agricole et rural Mission PRÉSENTATION DU COMPTE PLR 2019 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -126,7 +123,6 @@ Ce compte d’affectation spéciale retrace :
 - en dépenses : les opérations relatives au développement agricole et rural.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2019 BILAN DE LA PROGRAMMATION PLURIANNUELLE Développement agricole et rural Mission 9 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -157,7 +153,6 @@ S'agissant des dépenses, l'exécution budgétaire 2019 du CAS DAR est conforme 
 Pour ce qui concerne la recette effective du CAS DAR, pour 2019, elle s’élève à 142 894 952 €, soit +6,9 M€ par rapport à la LFI. La taxe qui alimente le CAS DAR est calculée en fonction du chiffre d'affaires de l'année N-1 des exploitations agricoles. Le chiffre d'affaires de l'agriculture de l'année N, par essence volatile, n'est estimé par l'INSEE qu'au mois de décembre de l'année N, soit très tardivement par rapport au calendrier d'élaboration de la LFI. C'est ce qui explique les différences qui peuvent être constatées entre la prévision retenue en loi de finances initiale et la réalisation.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Développement agricole et rural Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2019 -->
 
 <!-- tableau id=p010-t202 pages=10 -->
 - **Titre** : CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
@@ -191,7 +186,6 @@ L'objectif principal de la mission est ainsi décliné par programme :
 - s'agissant des appels à projets, la « part des financements impliquant une unité mixte technologique (UMT) ou un réseau mixte thématique (RMT) » s'établit à 66 %.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2019 ÉQUILIBRE DU COMPTE ET RECETTES Développement agricole et rural Mission 11 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -216,7 +210,6 @@ L'objectif principal de la mission est ainsi décliné par programme :
 L’exercice 2019 est marqué par des recettes perçues dépassant de 6,97 M€ la prévision de loi de finances, fixée à 136 M€, conjuguées à une exécution en crédits de paiements inférieure à ce qui avait été programmé. Ces deux facteurs expliquent l’augmentation du solde d’exécution de 12,41 M€ en 2019, pour un total cumulé de 80,0 M€ au 31 décembre 2019.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Développement agricole et rural Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2019 -->
 
 ### RECETTES CONSTATÉES ET JUSTIFICATION DES ÉCARTS
 
@@ -231,7 +224,6 @@ L’exercice 2019 est marqué par des recettes perçues dépassant de 6,97 M€ 
 En raison d’une conjoncture économique favorable aux exploitations agricoles en 2019, le montant de recettes perçu s’élève à 142,9 M€, dépassant de 6,9 M€ la prévision fixée en LFI
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2019 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Développement agricole et rural Mission 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -265,7 +257,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Développement agricole et rural Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2019 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -287,7 +278,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2019 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Développement agricole et rural Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -315,7 +305,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PROGRAMME 775 -->
 
 # Développement et transfert en agriculture
 
@@ -331,7 +320,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Développement et transfert en agriculture Programme n° 775 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -358,7 +346,6 @@ Pour la programmation 2014-2020, l’objectif stratégique poursuivi par le pro
 A cet objectif est associé l’indicateur unique suivant : « Pourcentage d'ETP consacrés aux thématiques « conception et conduite de systèmes de production basés sur les principes de l’agroécologie » et « anticipation et adaptation aux dynamiques globales de changement » du Programme national de développement agricole et rural, par les organismes bénéficiaires du programme 775 ».
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2019 Développement et transfert en agriculture BILAN STRATÉGIQUE Programme n° 775 19 -->
 
 Il faut noter :
 
@@ -375,7 +362,6 @@ OBJECTIF 1 Orienter les structures chargées du conseil aux agriculteurs vers le
 INDICATEUR 1.1 Pourcentage d'ETP consacrés aux thématiques "Conception et conduite de systèmes de production basés sur les principes de l'agro-écologie", "Anticipation et adaptation aux dynamiques globales de changement" du Programme national de développement agricole et rural, par les organismes bénéficiaires du programme 775
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Développement et transfert en agriculture Programme n° 775 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -404,7 +390,6 @@ La prévision 2019 de l'indicateur a été permise par les données communiquée
 L’objectif d’affecter plus de 65% des effectifs financés par le programme 775 à des actions en faveur de l’agro-écologie traduit la volonté du ministre en charge de l’agriculture et de l'alimentation, de mobiliser les moyens du programme au service du projet agro-écologique pour la France.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Développement et transfert en agriculture Programme n° 775 21 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -443,7 +428,6 @@ L’objectif d’affecter plus de 65% des effectifs financés par le programme 7
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Développement et transfert en agriculture Programme n° 775 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -474,7 +458,6 @@ L’objectif d’affecter plus de 65% des effectifs financés par le programme 7
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Développement et transfert en agriculture Programme n° 775 23 -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
@@ -515,7 +498,6 @@ L’objectif d’affecter plus de 65% des effectifs financés par le programme 7
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Développement et transfert en agriculture Programme n° 775 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -552,7 +534,6 @@ L’objectif d’affecter plus de 65% des effectifs financés par le programme 7
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Développement et transfert en agriculture Programme n° 775 25 -->
 
 <!-- tableau id=p025-t157 pages=25 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -586,7 +567,6 @@ L’objectif d’affecter plus de 65% des effectifs financés par le programme 7
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Développement et transfert en agriculture Programme n° 775 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 La majorité des dossiers financés par le programme 775 est payée en deux ans, à hauteur de 85 % l'année d'engagement et de 15 % l'année suivante, ce qui génère des restes à payer d'une année sur l'autre.
 
@@ -595,7 +575,6 @@ Plus d’un tiers du montant des restes à payer concerne des projets pluriannue
 Près de deux tiers du solde des restes à payer proviennent du solde des subventions des programmes annuels 2019 (programmes de développement agricole et rural des chambres d’agriculture, organismes nationaux à vocation agricole et rural, Génétique animale) qui ne seront versés qu'au deuxième semestre 2020, au regard des compte-rendus de réalisation.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Développement et transfert en agriculture Programme n° 775 27 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -647,7 +626,6 @@ Les crédits (en AE) ont été exécutés de la façon suivante :
 - Appel à projets « Cohérence des actions de développement des chambres d'agriculture » (REFLEX) : 1 831 754 €.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Développement et transfert en agriculture Programme n° 775 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Action 02
 
@@ -678,7 +656,6 @@ Les crédits de cette sous-action financent les frais de logistique afférents �
 Les engagements effectués en 2019 sur la fonction support du programme 775 s’élèvent à 146 250 €, soit 97,5 % du montant programmé en début d'année. L'écart s'explique par la mobilisation de crédits européens dans le cadre du Réseau rural en lieu et place de crédits du CAS DAR pour la réalisation d'un séminaire sur le Conseil agricole.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Développement et transfert en agriculture Programme n° 775 29 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -705,7 +682,6 @@ L'exécution des crédits en AE est conforme à la prévision pour l'ensemble de
 Quant à l'exécution des crédits en CP, l'écart correspond au solde à payer pour FranceAgriMer et au paiement, pour l'essentiel, des AE reportées de 2018 vers 2019.
 
 <!-- p. 31 -->
-<!-- entete-page: PROGRAMME 776 -->
 
 # Recherche appliquée et innovation en agriculture
 
@@ -721,7 +697,6 @@ Quant à l'exécution des crédits en CP, l'écart correspond au solde à payer 
 <!-- /sommaire -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Recherche appliquée et innovation en agriculture Programme n° 776 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -754,7 +729,6 @@ De façon détaillée, en 2019, la programmation a financé des actions de reche
 - une ATT dont l’ACTA est chef de file et qui comporte cinq volets : « biodiversité et bio-contrôle », « économie circulaire », « mise au point et évaluation de systèmes de production performants et respectueux de l’environnement (SYPPRE) », « élevage demain », et « lever les verrous techniques en agriculture biologique » ;
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2019 Recherche appliquée et innovation en agriculture BILAN STRATÉGIQUE Programme n° 776 33 -->
 
 - une ATT dont l’Institut de l’élevage est chef de file, qui s’intitule « réseaux d’élevage et acquisition de référence en élevage ». Cette action a été mise en œuvre en 2016 en vue de regrouper les activités d’acquisition de références en élevage et leur financement auparavant dispersés entre les programmes annuels de l’Idele, de l’IFIP, de l’ITAVI et le programme « expérimentation- réseaux et outils » de FranceAgriMer (FAM). Cette ATT a pour objectif une meilleure coordination et rationalisation des actions et de leur financement ;
 
@@ -781,7 +755,6 @@ Le programme 776 est piloté avec un objectif de rigueur et de transparence.
 La conduite du programme est assurée dans le cadre de la commission technique spécialisée du conseil supérieur d'orientation et de coordination de l'économie agricole et alimentaire. Les échanges contribuent notamment à arrêter les orientations pour les programmes annuels et pour les thématiques des appels à projets. Les travaux d’évaluation font l’objet d’une présentation devant cette commission.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Recherche appliquée et innovation en agriculture Programme n° 776 BILAN STRATÉGIQUE PLR 2019 -->
 
 Les contrôles et les évaluations sont réalisés sur la base de plans d’échantillonnage arrêtés annuellement. Les contrôles existent sous deux formes complémentaires : des contrôles dits « sur pièce et sur place », effectués par la direction générale de l’enseignement supérieur et de la recherche avant solde, examinant à la fois les comptes et l’effectivité des actions ; et des contrôles effectués par le conseil général de l’alimentation, de l’agriculture et des espaces ruraux (CGAAER) après solde des projets.
 
@@ -794,7 +767,6 @@ Les évaluations sont conduites par le CGAAER et par des consultants extérieurs
 ### INDICATEUR 1.1 Part des financements correspondant aux priorités retenues pour l'évolution qualitative
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Recherche appliquée et innovation en agriculture Programme n° 776 35 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -826,7 +798,6 @@ Pour les travaux financés par les appels à projets, l’amélioration de la qu
 - le RMT est porté par un organisme de développement (chambre d'agriculture, institut ou centre technique, autre organisme national) et implique au minimum cinq organismes parmi lesquels figurent nécessairement des partenaires de la recherche et de la formation. Il a pour objet un thème transversal, et doit inciter ses membres à mutualiser leur expertise et leurs compétences afin de répondre à des questions d'intérêt commun. D’une durée de trois à cinq ans, pouvant être prorogée, son programme de travail, réactualisé régulièrement, doit notamment définir les outils à élaborer (bases de données, observatoires, outils d'aide à l'expertise ou à la décision, etc.) et les modalités de construction collective pour les projets de recherche, les programmes de formation, les actions de diffusion et transfert.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Recherche appliquée et innovation en agriculture Programme n° 776 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 Les RMT actifs en 2019 ont été agréés pour la période 2014-2018 lors d’un appel à projets lancé en 2013. Leur activité a été prorogée d'un an en 2019. De nouveaux RMT ont été agréés fin 2019 pour la période 2020-2024, suite à un appel à propositions lancés fin 2018.
 
@@ -845,7 +816,6 @@ L’axe principal retenu pour l’évolution qualitative de la recherche appliqu
 De nouveaux indicateurs seront proposés dans le cadre du prochain PNDAR, à partir de 2021.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Recherche appliquée et innovation en agriculture Programme n° 776 37 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -884,7 +854,6 @@ De nouveaux indicateurs seront proposés dans le cadre du prochain PNDAR, à par
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Recherche appliquée et innovation en agriculture Programme n° 776 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -915,7 +884,6 @@ De nouveaux indicateurs seront proposés dans le cadre du prochain PNDAR, à par
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Recherche appliquée et innovation en agriculture Programme n° 776 39 -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
@@ -956,7 +924,6 @@ De nouveaux indicateurs seront proposés dans le cadre du prochain PNDAR, à par
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -995,7 +962,6 @@ La LFI 2019 prévoyait des crédits à hauteur de 71 000 000 € en AE et en CP 
 A ces crédits sont venus s’ajouter des reports de crédits 2018 d’un montant de 6,0 M€ en AE et 45,5 M€ en CP.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2019 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 41 -->
 
 <!-- tableau id=p041-t157 pages=41 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1029,12 +995,10 @@ A ces crédits sont venus s’ajouter des reports de crédits 2018 d’un montan
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Les restes à payer correspondent aux soldes, aux seconds versements de programmes et aux projets engagés en 2019 et antérieurement. Sur les 49,8 M€ de restes à payer, 8,9 M€ concernent le solde des programmes annuels et ATT engagés en 2019. Ces soldes seront versés en 2020. Le reste correspond aux soldes et seconds versements de projets de recherche appliquée en cours (pour la majorité) ou terminés mais dont les soldes sont en cours d’instruction (les projets de recherche se déroulent sur 3,5 ans et peuvent faire l’objet d’avenant de prolongation ; les porteurs ont un an pour remonter les documents permettant de solder le projet, ces documents pouvant ensuite faire l’objet de demandes de compléments par l’administration).
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2019 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 43 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1076,7 +1040,6 @@ La sous consommation apparente des CP s'explique par le caractère pluriannuel d
 Les crédits de l’action 1 peuvent être imputées en titre 3 (3 234 720 €) lorsqu’il s’agit de subventions pour charges de service public aux opérateurs que sont l’ACTA et l’INRA. Elles sont autrement imputées en titre 6 (69 107 216 €).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Les autorisations d’engagements et crédits de paiements se répartissent comme suit :
 
@@ -1111,7 +1074,6 @@ Une sixième ATT a été mise en place en 2016 pour mieux coordonner les réseau
 Une septième ATT « lutte contre le dépérissement du vignoble » a été mise en place en 2017. Elle correspond à la partie « Recherche et développement » du plan national de lutte contre le dépérissement du vignoble coordonné par le Conseil national des interprofessions des vins à appellation d’origine et à indication géographique (CNIV) et l’État. Elle a pour objectif de renforcer l’unicité du pilotage des actions financées par le CAS DAR et portant sur cette thématique.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2019 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 45 -->
 
 Elle a été financée en 2019 à hauteur d’1,5 M€ par le CAS DAR par redéploiement de crédits alloués au programme annuel de l’IFV (0,60 M€) et au programme « expérimentations » de FAM sur la filière viticole (0,9 M€).
 
@@ -1134,7 +1096,6 @@ En 2019, les appels à projets suivants ont été financés :
 - « lutte contre le dépérissement du vignoble : cet appel à propositions, mis en œuvre par FranceAgriMer dans le cadre de l’ATT correspondante et conduit sous l’expertise d’un comité scientifique qui a également expertisé l’action conduite par l’IFV, vise à lutter contre les différents facteurs qui interviennent dans le dépérissement du vignoble. Il est financé en 2019 à hauteur de 0,90 M€ par le CAS DAR par redéploiement de crédits alloués au programme « expérimentations » de FAM sur la filière viticole. Un comité scientifique spécifique, dont le secrétariat est assuré par la DGER, a été mis en place pour expertiser les projets déposés dans le cadre de cet appel à propositions. 5 projets ont été financés par le CAS DAR pour 0,9 M€ en AE (engagements réels) et 0,72 M€ en CP qui représente 80 % de l'engagement tel que prévu par la convention.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 - « l'enseignement agricole au service des transitions agro-écologiques » (TAE) : il vise a soutenir les initiatives des établissements d'enseignement agricole technique et supérieur qui contribuent de façon significative à la transition agro-écologique. L'objectif est la mise en place et la diffusion d’innovations contribuant à améliorer significativement et collectivement le développement d'une agriculture agro-écologique et multi-performante du point de vue économique, environnemental, sanitaire et social, en lien direct avec les autres acteurs du développement agricole et rural. 11 projets ont été engagés en 2019 pour 0,55 M€ d'AE (engagements réels) . Les CP (0,2 M€) correspondent aux premiers paiements des projets engagés en 2019 et aux seconds versements et soldes de projets lauréats des années antérieures.
 
@@ -1160,7 +1121,6 @@ Les appels à projets "Innovation et partenariat", "Recherche technologique", "E
 Les autorisations d’engagement ont été conformes aux prévisions de la LFI. Les crédits de paiement correspondent à 30 % des AE pour les appels à projets « Innovation et Partenariat » et « Recherche Technologique » qui sont gérés directement par la DGER (conventionnement direct avec chaque chef de file et premier versement de 30  % des AE) et à 80 % pour les appels à projets "Expérimentation" et "Lutte contre le dépérissement du vignoble" dont la gestion est déléguée à FAM. En ce qui concerne les crédits de paiement, l'écart correspond aux versements à venir.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2019 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 47 -->
 
 ### Action 02
 
@@ -1203,7 +1163,6 @@ La gestion de la fonction support du programme 776 est réalisée par la DGER. C
 La sous-exécution de 164 200 € en AE et 191 848 € en CP s'explique principalement par l’absence de coût d’adaptation du logiciel DARWIN et l’absence de prestations d’évaluation externe en 2019.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 

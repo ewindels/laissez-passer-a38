@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2023
 
@@ -110,7 +109,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Financement des aides aux collectivités pour l'électrification rurale
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLF 2023 -->
 
 Mission Présentation stratégique de la mission
 
@@ -146,7 +144,6 @@ L’indicateur se décline en deux sous-indicateurs.
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2023 9 -->
 
 Présentation stratégique de la mission Mission
 
@@ -163,7 +160,6 @@ Le nombre d’année(s) de restes à payer, c’est-à-dire de crédits engagés
 La part des départements disposant d’un stock de subventions non décaissées représentant plus de 2 années de dotation moyenne devrait s’établir à 17 % en 2022 et 2023. L’effet des nouvelles mesures d’accélération de la consommation des crédits sera perceptible dès que les effets de la crise sanitaire seront complètement résorbés.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Financement des aides aux collectivités pour l'électrification rurale Mission Équilibre du compte et évaluation des recettes PLF 2023 -->
 
 ## Équilibre du compte et évaluation des recettes
 
@@ -186,7 +182,6 @@ La part des départements disposant d’un stock de subventions non décaissées
 (+ : excédent ; - : charge)
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2023 Financement des aides aux collectivités pour l'électrification rurale Équilibre du compte et évaluation des recettes Mission 11 -->
 
 ##### ÉVALUATION ET JUSTIFICATION DES RECETTES
 
@@ -205,7 +200,6 @@ Afin d’assurer la résorption du déficit structurel du CAS résultant de la p
 Le montant des dépenses du CAS étant estimé à 360 M€ pour l’exercice 2023, cet écart entre les recettes et les dépenses permet au CAS d’atteindre chaque année un solde positif de 17 M€, ce qui permet de résorber progressivement son déséquilibre financier.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Financement des aides aux collectivités pour l'électrification rurale Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -247,7 +241,6 @@ Le montant des dépenses du CAS étant estimé à 360 M€ pour l’exercice 20
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2023 Financement des aides aux collectivités pour l'électrification rurale Récapitulation des crédits et des emplois Mission 13 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2022, 2023, 2024 ET 2025
 
@@ -281,7 +274,6 @@ Le montant des dépenses du CAS étant estimé à 360 M€ pour l’exercice 20
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Financement des aides aux collectivités pour l'électrification rurale Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2022
 
@@ -308,7 +300,6 @@ Le montant des dépenses du CAS étant estimé à 360 M€ pour l’exercice 20
 ##### MINISTRE CONCERNÉ : CHRISTOPHE BECHU, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET DE LA COHÉSION DES TERRITOIRES
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Électrification rurale Programme n° 793 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -339,7 +330,6 @@ Le décret n° 2020-1561 du 10 décembre 2020 relatif aux aides pour l’élect
 ##### INDICATEUR 1.2 : Sécurisation des réseaux basse tension en fils nus
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Électrification rurale Programme n° 793 17 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -377,7 +367,6 @@ Il est prévu en 2023 que 19 % des DMA soient résorbés grâce aux subventions
 L’évolution à la baisse de l’indicateur en 2020 (données au 31/12/2018 de l’inventaire 2019) est liée à celle de la méthode de comptabilisation des DMA. En effet l’évaluation probabiliste des défauts prend en compte des nouveaux paramètres et met dorénavant en exergue davantage de contraintes sur le réseau basse tension en zone rurale. Par exemple la méthode prend désormais en compte le raccordement des producteurs d’électricité et s’adapte aux profils individuels des consommateurs.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Électrification rurale Programme n° 793 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -403,7 +392,6 @@ Les données portant sur le stock de fils nus et le nombre de fils nus déposés
 L’indicateur mesure la diminution du linéaire de fils nus, élément de fragilité de la distribution électrique rurale. Il est prévu de maintenir un rythme de résorption assez constant jusqu’à ce que les fils nus résiduels ne soient plus courants. Le soutien pourra alors prendre la forme d’une aide par projet.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Électrification rurale Programme n° 793 19 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -456,7 +444,6 @@ L’indicateur mesure la diminution du linéaire de fils nus, élément de fragi
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Électrification rurale Programme n° 793 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p020-t226 pages=20 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -495,7 +482,6 @@ L’indicateur mesure la diminution du linéaire de fils nus, élément de fragi
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Électrification rurale Programme n° 793 21 -->
 
 ## Justification au premier euro
 
@@ -519,7 +505,6 @@ L’indicateur mesure la diminution du linéaire de fils nus, élément de fragi
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Électrification rurale Programme n° 793 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -561,7 +546,6 @@ Les restes à payer au 31 décembre 2022 sont estimés à 664,9 M€ et prennen
 - une prévision d’exécution 2022 en AE de 373,8 M€ et de 375,4 M€ en CP, qui s’explique par le report sur les exercices suivants de la majeure partie des CP ouverts au titre des engagements 2022 en raison de la nature pluriannuelle des travaux financés.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Électrification rurale Programme n° 793 23 -->
 
 ### Justification par action
 
@@ -608,7 +592,6 @@ Les aides relevant de cette action ont pour objet d’aider à l’extension des
 La dotation 2022 est en baisse par rapport à la LFI 2021. Les travaux relatifs à l'extension des réseaux relèvent de l'application des dispositions de l'article L.342-11 du code de l'énergie.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Électrification rurale Programme n° 793 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p024-t156 pages=24 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -652,7 +635,6 @@ Cette action a pour objet d’aider les travaux réalisés pour des raisons esth
 Dans certains départements, le sous-programme rencontre un grand succès et permet de réaliser des aménagements de centre bourg. La mesure est en augmentation par rapport à la LFI 2022.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Électrification rurale Programme n° 793 25 -->
 
 <!-- tableau id=p025-t161 pages=25 -->
 - **Titre** : ACTION 06 – Sécurisation des fils nus (hors faible section)
@@ -696,7 +678,6 @@ En 2022, est en cours le développement d’un volet de numérisation optimisée
 En 2023 seront développées des fonctionnalités gérant les données techniques des opérations financées par dotations. Les opérations financées par projet pourront être instruites en ligne et des renseignements techniques compléteront aussi la phase projet et la phase réalisation. La gestion des crédits pourra connaître des optimisations. D’une manière générale l’ergonomie et la visibilité seront largement améliorées avec notamment la mise en place d’une messagerie intégrée aux opérations. Enfin seront envisagés des contrôles de cohérence techniques et financiers, en phase projet et en phase réalisation, notamment une vérification de l’éligibilité territoriale et une géolocalisation des projets.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Électrification rurale Programme n° 793 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p026-t177 pages=26 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -738,7 +719,6 @@ Les demandes d’aides au titre de cette action doivent être présentées par l
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Électrification rurale Programme n° 793 27 -->
 
 #### ACTION (2,8 %)
 
@@ -783,7 +763,6 @@ Les aides financées par cette action visent à la sécurisation des départs de
 La mesure regroupe les deux anciens sous-programmes respectivement relatifs aux fils nus et aux fils nus à faible section.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Électrification rurale Programme n° 793 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p028-t156 pages=28 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -806,7 +785,6 @@ Sont éligibles aux aides relevant de cette action, les travaux portant sur des 
 ##### MINISTRE CONCERNÉ : CHRISTOPHE BECHU, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET DE LA COHÉSION DES TERRITOIRES
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées Programme n° 794 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -825,7 +803,6 @@ Le montant des aides du programme est arrêté annuellement par le ministre char
 Les aides sont attribuées au cas par cas, par décision du ministre chargé de l’énergie après analyse d’un comité restreint, conformément aux dispositions du décret n° 2020-1561 du 10 décembre 2020 relatif aux aides pour l’électrification rurale et à son arrêté d’application du 13 avril 2021 .
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2023 d'électricité par des énergies renouvelables ou de production de proximité Opérations de maîtrise de la demande d'électricité, de production Présentation des crédits et des dépenses fiscales dans les zones non interconnectées Programme n° 794 31 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -870,7 +847,6 @@ Les aides sont attribuées au cas par cas, par décision du ministre chargé de 
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées Programme n° 794 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p032-t226 pages=32 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -903,7 +879,6 @@ Les aides sont attribuées au cas par cas, par décision du ministre chargé de 
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2023 d'électricité par des énergies renouvelables ou de production de proximité Opérations de maîtrise de la demande d'électricité, de production Justification au premier euro dans les zones non interconnectées Programme n° 794 33 -->
 
 ## Justification au premier euro
 
@@ -925,7 +900,6 @@ Les aides sont attribuées au cas par cas, par décision du ministre chargé de 
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées Programme n° 794 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -956,7 +930,6 @@ Les aides sont attribuées au cas par cas, par décision du ministre chargé de 
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2023 d'électricité par des énergies renouvelables ou de production de proximité Opérations de maîtrise de la demande d'électricité, de production Justification au premier euro dans les zones non interconnectées Programme n° 794 35 -->
 
 Les restes à payer au 31 décembre 2022 sont estimés à 22,5 M€ et prennent en compte :
 
@@ -967,7 +940,6 @@ Les restes à payer au 31 décembre 2022 sont estimés à 22,5 M€ et prennent
 La répartition des CP afférents aux AE 2023 prend pour hypothèse que la consommation de CP se concentre traditionnellement sur les années N+2 et N+3.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées Programme n° 794 Justification au premier euro PLF 2023 -->
 
 ### Justification par action
 
@@ -1005,7 +977,6 @@ Le bénéficiaire de l’installation verse au gestionnaire du réseau de distri
 La justification économique de chaque opération de production décentralisée envisagée est appréciée à partir des éléments fournis au moyen d’un dossier-type, qui inclut notamment un plan de financement du projet, un devis détaillé des travaux, un engagement de prise en concession de l’installation par le gestionnaire du réseau de distribution concerné, un engagement du propriétaire des lieux sur les conditions d’installation des équipements et un engagement du bénéficiaire de l’électricité produite sur les conditions de fonctionnement et de participation aux frais de l’installation.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2023 d'électricité par des énergies renouvelables ou de production de proximité Opérations de maîtrise de la demande d'électricité, de production Justification au premier euro dans les zones non interconnectées Programme n° 794 37 -->
 
 #### ACTION (35,3 %)
 
@@ -1048,7 +1019,6 @@ Les installations concernées ne doivent pas dépasser le seuil de puissance fix
 Cette action a pour objet d’aider à la réalisation d’opérations de maîtrise de la demande en énergie, susceptibles, dans de bonnes conditions économiques, d’éviter ou de différer durablement le renforcement du réseau public de distribution.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées Programme n° 794 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p038-t156 pages=38 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1087,7 +1057,6 @@ La dotation prévue se situe à la même hauteur que celle de 2022.
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2023 d'électricité par des énergies renouvelables ou de production de proximité Opérations de maîtrise de la demande d'électricité, de production Justification au premier euro dans les zones non interconnectées Programme n° 794 39 -->
 
 #### ACTION (23,5 %)
 
@@ -1130,7 +1099,6 @@ L’action est reconduite au niveau de 2022 en attendant une éventuelle évolut
 Cette action a pour objet d’aider à la réalisation d’opérations exceptionnelles présentant un caractère innovant pour la distribution en électricité et développées en partenariat avec le ou les gestionnaires de réseau de distribution concernés. Ces opérations doivent présenter un intérêt certain pour améliorer la qualité de service des réseaux en basse tension, pouvoir être dupliquée sur plusieurs parties du territoire et s’appuyer sur un modèle économique pertinent. En particulier, le coût des opérations, exploitation et entretien inclus, ne doit pas excéder celui d’une opération de raccordement de référence, telle que définie à l’article 1er de l’arrêté du 28 août 2007, ou s’il l’excède, le surcoût doit être proportionné à l’amélioration de la qualité de service.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées Programme n° 794 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p040-t179 pages=40 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE

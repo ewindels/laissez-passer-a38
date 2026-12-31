@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: DBGNORMALMSNOA.doc 30/09/05 09:01 -->
 
 # Projet de loi de finances
 
@@ -105,12 +104,10 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: PLF 2006 Mission : Outre-mer -->
 
 # Récapitulations des crédits et des emplois de la mission
 
 <!-- p. 6 -->
-<!-- entete-page: PLF 2006 Mission : Outre-mer -->
 
 <!-- tableau id=p006-t163 pages=6 -->
 - **Titre** : Récapitulation des crédits et des emplois par programme
@@ -124,7 +121,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2006 Mission : Outre-mer -->
 
 <!-- tableau id=p007-t153 pages=7 -->
 - **Titre** : Récapitulation des crédits par programme et action
@@ -148,7 +144,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: PLF 2006 Mission : Outre-mer -->
 
 <!-- tableau id=p008-t154 pages=8 -->
 - **Titre** : Présentation des crédits par programme et titre
@@ -181,14 +176,12 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2006 Programme 138 : Emploi outre-mer -->
 
 # Programme 138 :
 
 # Emploi outre-mer
 
 <!-- p. 10 -->
-<!-- entete-page: PLF 2006 Programme 138 : Emploi outre-mer -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
@@ -215,7 +208,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2006 Programme 138 : Emploi outre-mer -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -240,7 +232,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: PLF 2006 Programme 138 : Emploi outre-mer -->
 
 <!-- tableau id=p012-t131 pages=12 -->
 - **Titre** : Présentation des crédits par titre et catégorie
@@ -267,7 +258,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2006 Programme 138 : Emploi outre-mer -->
 
 #### Évaluation des dépenses fiscales1
 
@@ -295,7 +285,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 [^1]: 1 Les dépenses fiscales sont décrites dans le tome II de l’annexe au projet de loi de finances intitulée « Évaluation des voies et moyens ». Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier et précisées dans le projet annuel de performances. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure, la lettre « ε »signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de cette annexe, mais figure en revanche dans le tome II de l’annexe « Évaluation des voies et moyens ».
 
 <!-- p. 14 -->
-<!-- entete-page: PLF 2006 Programme 138 : Emploi outre-mer -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
@@ -316,7 +305,6 @@ Action n°01 (52,95%)
 Action n°02 (47,05%)
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2006 Programme 138 : Emploi outre-mer -->
 
 ### Présentation du programme
 
@@ -375,7 +363,6 @@ Cette action inclut pour l’essentiel des mesures d’aides à l’emploi dans 
 L’aide fiscale à l’investissement doit également contribuer au développement et à la modernisation des économies ultramarines et, par voie de conséquence, au maintien et à la croissance de l’emploi dans les entreprises locales.
 
 <!-- p. 16 -->
-<!-- entete-page: PLF 2006 Programme 138 : Emploi outre-mer -->
 
 ### Présentation des actions
 
@@ -422,7 +409,6 @@ Cette action vise à favoriser l'insertion professionnelle et l'accès à l'empl
 Parmi les dispositifs mis en œuvre pour les jeunes, il faut signaler l'action du service militaire adapté (SMA) à destination des jeunes de moins de 25 ans. Cette action se caractérise par l’association, au sein d’un encadrement et d’une structure militaire, d'une formation à caractère éducatif et citoyen, nécessaire à l'acquisition d'un « référentiel de comportement », avec une formation professionnelle aussi concrète que possible, afin de ne pas replacer les jeunes dans un système éducatif où ils ont déjà échoué. Elle est renforcée par l'accompagnement permanent des volontaires, basé en partie sur l'internat et sur un suivi individualisé.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2006 Programme 138 : Emploi outre-mer -->
 
 Le SMA s'inscrit également dans les missions d'intervention lors de catastrophes naturelles, dans le cadre des plans de secours et d'aide aux services publics ; il doit à ce titre préserver ses capacités d'intervention. Enfin, par le biais de chantiers menés en application des formations dispensées, il contribue au développement local.
 
@@ -495,7 +481,6 @@ La réflexion et le choix des objectifs et des indicateurs de performance pour l
 \1. La prise en compte des caractéristiques structurelles atypiques de l’outre-mer légitime la mise en œuvre d’une politique publique clairement identifiée au sein de l’action gouvernementale. A ce titre, la structure du programme est homogène. Néanmoins, il a été préféré un rattachement des objectifs et des indicateurs aux actions, et non pas au niveau du programme. En effet, l’action 1 relève d’une logique davantage macro-économique (réduction du coût du travail par les exonérations de cotisations sociales et primes à l’embauche) au bénéfice des entreprises dont l’effet sur l’emploi sera évalué tous les trois ans, tandis que la seconde relève plus d’une logique d’aides directes à l’emploi destinées à faciliter l’insertion des publics les plus éloignés de l’emploi et qui ont un effet immédiat sur le marché du travail. Il n’aurait donc pas été opportun de déterminer des objectifs et des indicateurs de performance globaux du programme, d’autant plus que le programme « emploi outre-mer » comprend le dispositif du service militaire adapté, qui suit une logique de mise en œuvre spécifique et dont il appartenait de rendre compte. D’une façon plus générale, l’évolution du taux de chômage outre-mer, de sa structure et de son écart avec la métropole pourrait être un bon indicateur de cette politique.
 
 <!-- p. 18 -->
-<!-- entete-page: PLF 2006 Programme 138 : Emploi outre-mer -->
 
 \2. Il a également fallu être particulièrement attentif à déterminer des objectifs et des indicateurs qui rendent compte de la performance du programme et des services qui le mettent en œuvre sur un périmètre maîtrisé par le ministère de l’outre-mer. Une des particularités de celui-ci est en effet de ne pas disposer de services déconcentrés en propre, ce qui le conduit à intervenir en collaboration avec d’autres ministères.
 
@@ -534,7 +519,6 @@ L’indicateur retenu est destiné à mesurer l’impact de la politique du mini
 La prévision pour 2006 est établie à partir de données fournies par des études générales sur la durée de vie des entreprises.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2006 Programme 138 : Emploi outre-mer -->
 
 <!-- tableau id=p019-t097 pages=19 -->
 - **Titre** : Indicateur n° 1 : Taux de pérennisation des entreprises après 3 ans
@@ -597,7 +581,6 @@ Explications sur la construction de l’indicateur : Il s’agit de la part des 
 ###### Sources des données : Syracuse (système d’information du ministère de l’emploi, de la cohésion sociale et du logement)
 
 <!-- p. 20 -->
-<!-- entete-page: PLF 2006 Programme 138 : Emploi outre-mer -->
 
 Explications sur la construction de l’indicateur : il s’agit de la part des publics allocataires du RMI recensés dans le nombre total des bénéficiaires de chaque type de contrats aidés ciblés dans l’indicateur.
 
@@ -646,7 +629,6 @@ L'action du SMA se caractérise par l'association d'une formation à caractère 
 Le ministère a défini un indicateur afin de mesurer l’insertion des volontaires du SMA dans chacune des collectivités d’outre-mer où il est présent.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2006 Programme 138 : Emploi outre-mer -->
 
 <!-- tableau id=p021-t097 pages=21 -->
 - **Titre** : Indicateur n° 1 : Taux d’insertion des volontaires en fin de contrat.
@@ -663,7 +645,6 @@ Source des données : Source interne : tableau de suivi des corps SMA.
 Explications sur la construction de l’indicateur : Par volontaires, il faut entendre volontaires stagiaires et techniciens. L'insertion se concrétise par un emploi en entreprise ou une entrée dans un autre dispositif de formation à la sortie du SMA (fin de contrat).
 
 <!-- p. 22 -->
-<!-- entete-page: PLF 2006 Programme 138 : Emploi outre-mer -->
 
 ## Projet annuel de performances :
 
@@ -706,7 +687,6 @@ Dans un environnement qui leur est entièrement dédié (logement et alimentatio
 Compte tenu des modalités d’affectation du personnel militaire du SMA, le GVT retenu pour le SMA est nul.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2006 Programme 138 : Emploi outre-mer -->
 
 ##### Éléments salariaux
 
@@ -756,7 +736,6 @@ Pour le personnel civil et militaire du SMA, les principales mesures catégoriel
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: PLF 2006 Programme 138 : Emploi outre-mer -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -815,7 +794,6 @@ Ces crédits correspondent au montant des compensations d’exonérations de cot
 ###### La compensation des exonérations de cotisations patronales de sécurité sociale – article 1
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2006 Programme 138 : Emploi outre-mer -->
 
 Une dotation de 672 M€ est prévue afin d’assurer le financement de l’ensemble des exonérations de cotisations patronales de sécurité sociale, celles prévues par l’article 1 de la loi du 21 juillet 2003 de programme pour l’outre-mer, ainsi que celles afférentes aux contrats d’accès à l’emploi (article 832-2 du code du travail) et aux contrats de retour à l’emploi.
 
@@ -863,7 +841,6 @@ Le fonctionnement des services du SMA (métropole, DOM, COM et Nouvelle-Calédon
 AE=CP  15 600 000 €
 
 <!-- p. 26 -->
-<!-- entete-page: PLF 2006 Programme 138 : Emploi outre-mer -->
 
 ###### - Les frais de changement de résidence et les frais de transport
 
@@ -908,7 +885,6 @@ Dans cet esprit, le PLF 2006 prévoit :
 Les différentes mesures d’insertion et aides directes à l’emploi, qui visent à favoriser l’insertion professionnelle des publics les plus menacés par la précarité, comprennent des aides à l’emploi dans le secteur marchand et dans le secteur non marchand, ainsi que des aides à la qualification professionnelle et à l’adaptation à l’emploi.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2006 Programme 138 : Emploi outre-mer -->
 
 ###### A - Les aides à l’emploi dans le secteur marchand
 
@@ -955,7 +931,6 @@ Le contrat emploi-consolidé (CEC) :- créé par article L. 322-4-8-1 du code du
 Ce contrat sera également remplacé au 1er janvier 2006 par le contrat d’accompagnement dans l’emploi (CAE non marchand)
 
 <!-- p. 28 -->
-<!-- entete-page: PLF 2006 Programme 138 : Emploi outre-mer -->
 
 La durée de ce contrat est de trois ans, aussi, le montant total des CP nécessaires pour assurer au cours de l’exercice 2006, le financement des contrats déjà conclus et des nouveaux contrats s’élève à 29,76 M€.
 
@@ -1008,7 +983,6 @@ La FIM est dotée de 6 356 209 € d’AE et de 5 095 502 € de CP.
 Le premier de ces dispositifs, le programme « cadres avenir » a été mis en place lors des Accords de Matignon de 1988 puis, maintenu par les accords de Nouméa de 1998. Il tend à assurer la formation en métropole de cadres d’origine mélanésienne et, à leur permettre d’intégrer par la suite des postes de responsabilité en participant activement au développement de la Nouvelle-Calédonie.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2006 Programme 138 : Emploi outre-mer -->
 
 Le second programme, les 40 cadres des îles Wallis et Futuna a été mis en place par l’instruction n° 511 du 9 décembre 2003 du ministère de l’outre-mer. Il est également destiné à assurer la formation en métropole de cadres d’origine wallisienne ou de Futuna, en vue de leur participation au développement de leur collectivité d’origine.
 
@@ -1042,7 +1016,6 @@ Les autorisations d’engagement correspondantes aux mesures engagées les anné
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: PLF 2006 Programme 138 : Emploi outre-mer -->
 
 ## Projet annuel de performances :
 
@@ -1069,7 +1042,6 @@ Les autorisations d’engagement correspondantes aux mesures engagées les anné
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2006 Programme 138 : Emploi outre-mer -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -1111,7 +1083,6 @@ Mesures d’insertion et aides directes à l’emploi
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: PLF 2006 Programme 138 : Emploi outre-mer -->
 
 ##### Observations
 
@@ -1152,14 +1123,12 @@ Le programme « Intégration et Valorisation de l’outre-mer » regroupe trois 
 Cette dernière regroupe d’une part les moyens de soutien de l’ensemble du ministère (hors fonctionnement et ressources humaines du SMA, compris dans l’action  « Mesures d’insertion et aides directes à l’emploi » du programme « Emploi ») et d’autre part, les crédits des services de l’Etat dans les haut-commissariats de Nouvelle-Calédonie et de Polynésie française, dans les administrations supérieures des îles Wallis et Futuna et des T.A.A.F. et à la préfecture de Mayotte.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2006 Programme 123 : Conditions de vie outre-mer -->
 
 # Programme 123 :
 
 # Conditions de vie outre-mer
 
 <!-- p. 34 -->
-<!-- entete-page: PLF 2006 Programme 123 : Conditions de vie outre-mer -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
@@ -1192,7 +1161,6 @@ Cette dernière regroupe d’une part les moyens de soutien de l’ensemble du m
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2006 Programme 123 : Conditions de vie outre-mer -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -1225,7 +1193,6 @@ Cette dernière regroupe d’une part les moyens de soutien de l’ensemble du m
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: PLF 2006 Programme 123 : Conditions de vie outre-mer -->
 
 <!-- tableau id=p036-t131 pages=36 -->
 - **Titre** : Présentation des crédits par titre et catégorie
@@ -1249,7 +1216,6 @@ Cette dernière regroupe d’une part les moyens de soutien de l’ensemble du m
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2006 Programme 123 : Conditions de vie outre-mer -->
 
 #### Évaluation des dépenses fiscales2
 
@@ -1272,7 +1238,6 @@ Cette dernière regroupe d’une part les moyens de soutien de l’ensemble du m
 [^2]: 2 Les dépenses fiscales sont décrites dans le tome II de l’annexe au projet de loi de finances intitulée « Évaluation des voies et moyens ». Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier et précisées dans le projet annuel de performances. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure, la lettre « ε »signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de cette annexe, mais figure en revanche dans le tome II de l’annexe « Évaluation des voies et moyens ».
 
 <!-- p. 38 -->
-<!-- entete-page: PLF 2006 Programme 123 : Conditions de vie outre-mer -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
@@ -1302,7 +1267,6 @@ Action n°04 (16,56%)
 Action n°05 (0,56%)
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2006 Programme 123 : Conditions de vie outre-mer -->
 
 ### Présentation du programme
 
@@ -1349,7 +1313,6 @@ Le présent programme se décline en cinq actions :
 Pour mieux prendre en compte les particularités de chaque collectivité territoriale d’outre-mer, l’action de l’Etat dans le domaine du logement et de la résorption de l’habitat insalubre relève, depuis 1997, de la responsabilité du ministère de l’outre-mer.
 
 <!-- p. 40 -->
-<!-- entete-page: PLF 2006 Programme 123 : Conditions de vie outre-mer -->
 
 Le ministère développe et finance sur son budget des actions spécifiques d’aide à la pierre, d’amélioration de l’habitat et de résorption de l’habitat insalubre. L’objectif est de promouvoir un habitat décent et adapté aux populations ultramarines, et notamment les plus modestes d’entre elles, par des mesures spécifiques en faveur de la construction et de l’amélioration de logements et par une action forte en vue de l’éradication de l’insalubrité de l’habitat.
 
@@ -1416,7 +1379,6 @@ Il participe, sous forme de subventions, à la mise à niveau de ce parc.
 -de subventions en faveur de la recherche,
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2006 Programme 123 : Conditions de vie outre-mer -->
 
 -de l’animation des politiques et du suivi des fonds structurels européens.
 
@@ -1475,7 +1437,6 @@ Il s’agit également d’aider les jeunes de moins de 30 ans qui doivent se re
 -les fonds de transport déconcentrés : à destination des quatre DOM et de Saint-Pierre-et-Miquelon, ces crédits déconcentrés consistent en des aides au transport (paiement d’une partie des billets) pour les scolaires, sportifs et artistes qui se déplacent dans la zone régionale ou vers la métropole pour participer, dans le cadre d’une association, à des manifestations ou compétitions. Un fonds similaire a été inscrit dans la convention de développement de décembre 2002 relative aux îles Wallis et Futuna.
 
 <!-- p. 42 -->
-<!-- entete-page: PLF 2006 Programme 123 : Conditions de vie outre-mer -->
 
 -des conventions particulières sur la mobilité des sportifs.
 
@@ -1534,7 +1495,6 @@ Cela se traduit par les interventions suivantes :
 D’autres part, à compter de 2006, des crédits sont transférés de la direction générale de l’action sociale (DGAS) pour le financement de la protection sociale dans les collectivités d’outre-mer, principalement le régime de solidarité territorial de Polynésie française.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2006 Programme 123 : Conditions de vie outre-mer -->
 
 ###### Action sociale
 
@@ -1589,7 +1549,6 @@ La réflexion et le choix des objectifs et des indicateurs de performance pour l
 \1. Les disparités et les spécificités des collectivités territoriales outre-mer ont conduit le ministère de l’outre-mer à regrouper au sein de ce programme les politiques publiques liées au logement et à l’habitat, à la continuité territoriale, à la circulation des biens et des personnes, aux équipements publics et aux infrastructures ainsi que celles relevant des actions sanitaires, sociales et culturelles. Il s’agit de regrouper les politiques qui prennent en compte les besoins particuliers de l’outre-mer pour améliorer les conditions de vie des populations.
 
 <!-- p. 44 -->
-<!-- entete-page: PLF 2006 Programme 123 : Conditions de vie outre-mer -->
 
 \2. Compte tenu du caractère polyvalent de ce programme, le choix a été fait de rattacher les objectifs et les indicateurs aux actions, et non pas au niveau du programme lui-même, ce qui aurait conduit à déterminer des objectifs trop vastes, peu lisibles et ne rendant pas compte des priorités stratégiques des politiques menées.
 
@@ -1642,7 +1601,6 @@ Précisions méthodologiques :
 Explications sur la construction de l’indicateur : Le délai part de la date d’engagement de subvention, pour se terminer à la date de réception des travaux ouvrant droit à la subvention.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2006 Programme 123 : Conditions de vie outre-mer -->
 
 ###### Objectif n° 2 (du point de vue du contribuable) : Optimiser l’efficience des dispositifs favorisant la continuité territoriale.
 
@@ -1691,7 +1649,6 @@ Dans la mesure où la part essentielle de l’action est consacrée à la contri
 Explications sur la construction de l’indicateur : Cet indicateur socio-économique est le rapport entre le nombre de personnes bénéficiaires de la CMU complémentaire du fait de la majoration du plafond et le total des bénéficiaires de minima sociaux. Par minima sociaux, il faut entendre : l’allocation parent isolé ; l’allocation adulte handicapé ; le revenu minimum d’insertion ; l’allocation de solidarité spécifique ; l’allocation d’insertion ; le minimum vieillesse ; le minimum invalidité ; l’assurance veuvage. Dans la mesure où les bénéficiaires du RMI ont droit à la CMU, il convient de déduire cette population du nombre de personnes éligibles à la CMU complémentaire pour apprécier le nombre de personnes entrées dans les critères d’éligibilité de la CMU complémentaire du fait du relèvement du plafond.
 
 <!-- p. 46 -->
-<!-- entete-page: PLF 2006 Programme 123 : Conditions de vie outre-mer -->
 
 ## Projet annuel de performances :
 
@@ -1744,7 +1701,6 @@ Transferts aux entreprises  72 252 000 €
 Transferts aux collectivités locales 35 700 000 €
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2006 Programme 123 : Conditions de vie outre-mer -->
 
 ###### Catégorie 61 – Transferts aux ménages
 
@@ -1793,7 +1749,6 @@ Les dispositifs de LLS et LLTS sont régis par le « code de la construction et 
 Le logement locatif social recouvre des financements complémentaires aux prêts de la Caisse des Dépôts et Consignations, sous forme de subventions directes aux opérateurs.
 
 <!-- p. 48 -->
-<!-- entete-page: PLF 2006 Programme 123 : Conditions de vie outre-mer -->
 
 S’agissant du nombre des logements concernés par les dispositifs de LLS, LLTS, le traitement des urgences est estimé à 4 500, dont 500 reconstructions de logements détruits dans le cadre du traitement des risques sismiques aux Antilles. Le coût moyen de l’opération est de 25 200 € par logement.
 
@@ -1845,7 +1800,6 @@ A Mayotte, l’Etat participe à l’aménagement urbain en participant au finan
 ###### CP 30 490 €
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2006 Programme 123 : Conditions de vie outre-mer -->
 
 Le ministère gère l’enveloppe globale des fonds structurels inscrits dans les DOCUP des 4 départements d’outre-mer au titre du volet national de l’assistance technique pour la période 2000-2006. Cette dotation représente la contrepartie nationale aux fonds communautaires.
 
@@ -1900,7 +1854,6 @@ Ces crédits correspondent au financement de la 4ème tranche du Plan de dévelo
 Le montant total de ce plan est de 41 000 000 €, dont 33 000 000 € sont à la charge de l’Etat, répartis à parts égales entre le ministère de l’outre-mer et le ministère de l’agriculture et de la pêche.
 
 <!-- p. 50 -->
-<!-- entete-page: PLF 2006 Programme 123 : Conditions de vie outre-mer -->
 
 ###### Catégorie 62 - Transferts aux entreprises
 
@@ -1955,7 +1908,6 @@ Un montant de 44 300 000 € est prévu en AE : 35 500 000 € pour les contrats
 En crédits de paiement, 43 672 000 € sont prévus, dont 42 272 000 € au titre des contrats de plan (38 222 000 € pour les contrats de développement, 1 000 000 € pour l’équipement des communes de Polynésie française, 1 250 000 € pour le FIP Nouvelle-Calédonie, 600 000 € pour les contrats de village des îles Wallis et Futuna, 300 000 € pour l’action de développement rural en Nouvelle-Calédonie et 900 000 € pour l’Institut calédonien des participations) et 1 400 000 € au titre des crédits hors contrats de plan.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2006 Programme 123 : Conditions de vie outre-mer -->
 
 ###### 2) Les conventions de développement
 
@@ -2008,7 +1960,6 @@ La dotation 2006 vise à aider à la création des offices de l’eau de la Guya
 Les crédits qui leur sont consacrés s’élèvent à 250 000 €  en AE et en CP.
 
 <!-- p. 52 -->
-<!-- entete-page: PLF 2006 Programme 123 : Conditions de vie outre-mer -->
 
 ###### 4) Subvention à l’agence pour le développement rural et l’aménagement foncier (ADRAF)
 
@@ -2068,7 +2019,6 @@ La réglementation appliquée pour le dispositif concernant les étudiants du Pa
 Les montants 2005 :
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2006 Programme 123 : Conditions de vie outre-mer -->
 
 - Pour Mayotte : 332 692 €
 
@@ -2119,7 +2069,6 @@ AE= CP 14 839 502 €
 Fondé par le décret n°2004-163 du 18 février 2004 et régi par les circulaires du 08 août 2002 et du 16 septembre 2003, le passeport mobilité est mis en œuvre sur la base d’un conventionnement avec le centre national des œuvres universitaires et scolaires (CNOUS) (23 octobre 2002), l'agence nationale pour l’insertion et la promotion des travailleurs de l’outre-mer (ANT) et le comité national d’accueil et d’actions pour les Réunionnais en mobilité (CNARM).
 
 <!-- p. 54 -->
-<!-- entete-page: PLF 2006 Programme 123 : Conditions de vie outre-mer -->
 
 ###### 2) Fonds d’échanges éducatifs, culturels et sportifs des DOM et de Saint-Pierre-et-Miquelon
 
@@ -2175,7 +2124,6 @@ Cette participation est versée conformément à l’avenant au contrat de déve
 Il s’agit pour le ministère de l’outre-mer de participer de façon forfaitaire au financement de l’allocation aux personnes âgées défavorisées des îles Wallis et Futuna.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2006 Programme 123 : Conditions de vie outre-mer -->
 
 ###### 2) Financement de l’allocation vieillesse à Saint-Pierre-et-Miquelon
 
@@ -2226,7 +2174,6 @@ Une convention avec la Caisse de Sécurité Sociale de Mayotte est en cours d'é
 Le montant proposé est une estimation et le nombre de bénéficiaires dépendra du seuil de ressources non encore fixé réglementairement.
 
 <!-- p. 56 -->
-<!-- entete-page: PLF 2006 Programme 123 : Conditions de vie outre-mer -->
 
 ###### 4) Couverture maladie universelle complémentaire (CMU-C)
 
@@ -2278,7 +2225,6 @@ Le dispositif se fonde sur une décision du Premier Ministre (1998) portant sur 
 Il consiste à verser à l’Agence de Développement de la Culture Kanak (ADCK) une subvention de fonctionnement annuelle.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2006 Programme 123 : Conditions de vie outre-mer -->
 
 ###### 2) « culture »
 
@@ -2322,7 +2268,6 @@ Il participe également au financement de grandes manifestations sportives ultra
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: PLF 2006 Programme 123 : Conditions de vie outre-mer -->
 
 ## Projet annuel de performances :
 
@@ -2349,7 +2294,6 @@ Il participe également au financement de grandes manifestations sportives ultra
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2006 Programme 123 : Conditions de vie outre-mer -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -2397,7 +2341,6 @@ Ventilation des crédits de soutien et/ou polyvalents vers (+) ou en provenance 
 d’autres programmes - 13 229 478
 
 <!-- p. 60 -->
-<!-- entete-page: PLF 2006 Programme 123 : Conditions de vie outre-mer -->
 
 INTEGRATION ET VALORISATION DE L’OUTRE-MER (MISSION OUTRE-MER) -13 229 478
 
@@ -2440,14 +2383,12 @@ Le programme « Intégration et Valorisation de l’outre-mer » regroupe trois 
 Cette dernière regroupe d’une part les moyens de soutien de l’ensemble du ministère (hors fonctionnement et ressources humaines du SMA, compris dans l’action  « Mesures d’insertion et aides directes à l’emploi » du programme « Emploi ») et d’autre part, les crédits des services de l’Etat dans les haut-commissariats de Nouvelle-Calédonie et de Polynésie française, dans les administrations supérieures des îles Wallis et Futuna et des T.A.A.F. et à la préfecture de Mayotte.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2006 Programme 160 : Intégration et valorisation de l’outre-mer -->
 
 # Programme 160 :
 
 # Intégration et valorisation de l’outre-mer
 
 <!-- p. 62 -->
-<!-- entete-page: PLF 2006 Programme 160 : Intégration et valorisation de l’outre-mer -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
@@ -2476,7 +2417,6 @@ Cette dernière regroupe d’une part les moyens de soutien de l’ensemble du m
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2006 Programme 160 : Intégration et valorisation de l’outre-mer -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -2503,7 +2443,6 @@ Cette dernière regroupe d’une part les moyens de soutien de l’ensemble du m
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: PLF 2006 Programme 160 : Intégration et valorisation de l’outre-mer -->
 
 <!-- tableau id=p064-t131 pages=64 -->
 - **Titre** : Présentation des crédits par titre et catégorie
@@ -2530,7 +2469,6 @@ Cette dernière regroupe d’une part les moyens de soutien de l’ensemble du m
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2006 Programme 160 : Intégration et valorisation de l’outre-mer -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
@@ -2554,7 +2492,6 @@ Action n°02 (1,08%)
 Action n°03 (21,86%)
 
 <!-- p. 66 -->
-<!-- entete-page: PLF 2006 Programme 160 : Intégration et valorisation de l’outre-mer -->
 
 ### Présentation du programme
 
@@ -2607,7 +2544,6 @@ Le ministère de l’outre-mer contribue enfin à l’effort de péréquation de
 Ces crédits permettent d’apporter une aide financière et humaine d’urgence aux populations et aux collectivités touchées par une catastrophe naturelle.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2006 Programme 160 : Intégration et valorisation de l’outre-mer -->
 
 Les CTOM sont soumises à de nombreux aléas naturels de nature cyclonique, sismique, volcanique, à des pluies et inondations de forte intensité, ainsi qu’à des risques technologiques accrus par une population de plus en plus concentrée dans les zones urbaines. Ces catastrophes naturelles d’une violence parfois extrême peuvent avoir des conséquences graves sur les infrastructures, l’environnement, voire la vie humaine et s’avérer ainsi déstabilisantes pour les populations et l’équilibre économique et social des collectivités concernées.
 
@@ -2662,7 +2598,6 @@ En outre, l’action a pour objectif d’apporter les moyens humains et matérie
 Le pilotage de l’activité s’opère en central et en local, au moyen de 11 budgets opérationnels de programme (BOP).
 
 <!-- p. 68 -->
-<!-- entete-page: PLF 2006 Programme 160 : Intégration et valorisation de l’outre-mer -->
 
 L’action recouvre deux domaines :
 
@@ -2717,7 +2652,6 @@ La réflexion et le choix des objectifs et des indicateurs de performance pour l
 \4. Les fonctions support gérées par le programme (Action « Soutien et état major ») sont au service des autres programmes et actions de la mission outre-mer. Elles doivent ainsi offrir des prestations de conseil et d’assistance. Afin d’optimiser l’adéquation des moyens mobilisés aux besoins, la priorité est accordée à des objectifs et indicateurs de qualité et d’efficience de gestion.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2006 Programme 160 : Intégration et valorisation de l’outre-mer -->
 
 ###### Objectif n° 1 (du point de vue de l’usager) : Optimiser les procédures de notification des montants des dotations aux collectivités territoriales.
 
@@ -2762,7 +2696,6 @@ Cet objectif est rattaché à l’action « Soutien et état-major ».
 L’objectif reconnaît le ministère de l’outre-mer dans son rôle stratégique pour définir et adapter le cadre institutionnel et juridique de l'outre-mer et de représentation de l'Etat outre-mer. L’indicateur de performance associé mesure la qualité des prestations du ministère de l’outre-mer et sa réactivité en matière juridique au regard notamment de son positionnement interministériel quant au contexte institutionnel et juridique des CTOM.
 
 <!-- p. 70 -->
-<!-- entete-page: PLF 2006 Programme 160 : Intégration et valorisation de l’outre-mer -->
 
 <!-- tableau id=p070-t097 pages=70 -->
 - **Titre** : Indicateur n° 1 : Taux de textes d’application des lois publiés dans les délais.
@@ -2811,7 +2744,6 @@ Explications sur la construction de l’indicateur : Sur l’ensemble des postes
 L’objectif est de réduire au maximum le temps de vacance des postes. La cible de 3 mois est l’objectif pertinent.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2006 Programme 160 : Intégration et valorisation de l’outre-mer -->
 
 ###### Objectif n° 4 (du point de vue du contribuable) : Optimiser les processus de gestion.
 
@@ -2834,7 +2766,6 @@ Source des données : données budgétaires du Projet de Loi de Finances Initial
 Explications sur la construction de l’indicateur : rapport entre montant du titre III et le nombre d’ETP du programme Intégration et valorisation de l’outre-mer.
 
 <!-- p. 72 -->
-<!-- entete-page: PLF 2006 Programme 160 : Intégration et valorisation de l’outre-mer -->
 
 ## Projet annuel de performances :
 
@@ -2886,7 +2817,6 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 Sur la base des effectifs réels au 31 décembre 2004 y compris les vacataires mais sans les 972 emplois supprimés au titre de la globalisation des préfectures des départements d’outre-mer en 2005 (source : Etat « amorce » des dépenses de personnels pour 2005).
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2006 Programme 160 : Intégration et valorisation de l’outre-mer -->
 
 La moyenne des rémunérations ne tient pas compte des majorations de traitement dont les taux sont variables selon l’affectation des agents : il est nul en administration centrale et à Mayotte, mais, en moyenne, de 1,79 en Nouvelle-Calédonie, de 1,92 en Polynésie française, de 2,05  aux îles Wallis et Futuna et de 1,60 dans les Terres Australes et Antarctiques Françaises (1,53 au siège à Saint-Pierre-et-Miquelon et de 1,71 en moyenne dans les districts). Il a été calculé sur la base de la valeur du point au 1er janvier 2005.
 
@@ -2927,7 +2857,6 @@ En 2006 la valeur du point fonction publique sera de 53,7110 €, ce qui représ
 La réforme de la grille des agents de catégorie C intervenant à partir de 2005 représente un coût de 356 633 € en 2006 et concernera directement 340 agents (fusion des échelles 2 et 3).
 
 <!-- p. 74 -->
-<!-- entete-page: PLF 2006 Programme 160 : Intégration et valorisation de l’outre-mer -->
 
 Le montant de la cotisation employeur à la Caisse nationale d’allocations familiales (taux 5,4 %) et de la cotisation employeur au Fonds national d’aide au logement (taux 0,1 %) s’élève à 182 680 €.
 
@@ -2973,7 +2902,6 @@ Pour l’administration centrale, les collectivités d’outre-mer et la Nouvell
 Les principales prestations interministérielles sont les séjours aux enfants et l’aide aux familles. L’aide aux familles est attribuée aux agents dont l’indice est inférieur à 480 = 7 000 € (35 agents concernés)
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2006 Programme 160 : Intégration et valorisation de l’outre-mer -->
 
 ### Justification par action
 
@@ -3025,7 +2953,6 @@ La contribution de l’État a été rendue obligatoire par le législateur (loi
 Le principe a été repris par la loi organique sur la Polynésie française (loi n° 2004-193 du 27 février 2004 portant statut d’autonomie de la Polynésie française). La revalorisation de ce fonds est annuelle et indexée sur le taux de la dotation globale de fonctionnement (DGF).
 
 <!-- p. 76 -->
-<!-- entete-page: PLF 2006 Programme 160 : Intégration et valorisation de l’outre-mer -->
 
 ###### 4) Dotation globale de compensation versée à la Nouvelle-Calédonie au titre des services et établissements publics transférés
 
@@ -3084,7 +3011,6 @@ Le montant est versé suivant le contrat de développement (article 210 de la lo
 L’ADECAL est une association créée le 20 janvier 1995. L’article 9 de ses statuts prévoit que son fonctionnement est alimenté par une subvention de l’Etat.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2006 Programme 160 : Intégration et valorisation de l’outre-mer -->
 
 ###### 10) Dotation de rattrapage et de premier équipement des communes de Mayotte
 
@@ -3132,7 +3058,6 @@ AE=CP 150 000 €
 Ces crédits sont destinés à financer l’organisation des réunions, notamment les conférences de coopération régionale prévues à l’article L 4433-4-7 du code général des collectivités territoriales.
 
 <!-- p. 78 -->
-<!-- entete-page: PLF 2006 Programme 160 : Intégration et valorisation de l’outre-mer -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -3180,7 +3105,6 @@ Les crédits de fonctionnement courants de cette action s’élèvent à un mont
 ###### 1) Moyens de sécurité civile : 166 314 €
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2006 Programme 160 : Intégration et valorisation de l’outre-mer -->
 
 2) Autres dépenses d’action sociale : 288 574 € (restaurant administratif,  action sociale,  sportive et culturelle, subventions aux services médicaux-sociaux, subventions aux sociétés mutualistes)
 
@@ -3225,7 +3149,6 @@ Une importante opération immobilière est en cours en Nouvelle-Calédonie et la
 Ratio : 80 €/ par m².
 
 <!-- p. 80 -->
-<!-- entete-page: PLF 2006 Programme 160 : Intégration et valorisation de l’outre-mer -->
 
 <!-- tableau id=p080-t125 pages=80 -->
 - **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
@@ -3240,7 +3163,6 @@ Ratio : 80 €/ par m².
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2006 Programme 160 : Intégration et valorisation de l’outre-mer -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -3288,7 +3210,6 @@ CONDITIONS DE VIE OUTRE-MER
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: PLF 2006 Programme 160 : Intégration et valorisation de l’outre-mer -->
 
 ##### Observations
 

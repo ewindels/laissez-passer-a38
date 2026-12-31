@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2008
 
@@ -93,7 +92,6 @@ Intègre le Rapport annuel de performances (RAP), qui comporte les éléments su
 # PRÉSENTATION DU COMPTE
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2008 PRÉSENTATION DU COMPTE Mission Développement agricole et rural 7 -->
 
 ### PRÉSENTATION DU COMPTE
 
@@ -104,7 +102,6 @@ Ce compte d’affectation spéciale retrace :
 - en dépenses : les opérations relatives au développement agricole et rural.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Développement agricole et rural Mission PRÉSENTATION DU COMPTE PLR 2008 -->
 
 ### ÉQUILIBRE DU COMPTE PRÉVU EN LFI
 
@@ -137,7 +134,6 @@ Ce compte d’affectation spéciale retrace :
 (+ : excédent ;   - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2008 PRÉSENTATION DU COMPTE Mission Développement agricole et rural 9 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -157,7 +153,6 @@ Le niveau de collecte de la taxe constaté annuellement est étroitement lié à
 Le montant des recettes était légèrement sous-évalué, le montant collecté en 2008 étant supérieur de 4,34 millions € aux prévisions de la LFI.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Développement agricole et rural Mission PRÉSENTATION DU COMPTE PLR 2008 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME
 
@@ -181,7 +176,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2008 PRÉSENTATION DU COMPTE Mission Développement agricole et rural 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -197,7 +191,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Développement agricole et rural Mission PRÉSENTATION DU COMPTE PLR 2008 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -218,7 +211,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 # PROGRAMME 775
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2008 Développement agricole et rural pluriannuel Programme n° 775 15 -->
 
 ### PROGRAMME 775
 
@@ -235,7 +227,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Développement agricole et rural pluriannuel Programme n° 775 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -278,7 +269,6 @@ OBJECTIF 1 Orienter les structures chargées du conseil vers l’adaptation des 
 ### INDICATEUR 1.1 Nombre d’engagements formalisés portant une démarche d’agriculture durable
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2008 Développement agricole et rural pluriannuel CRÉDITS DU PROGRAMME Programme n° 775 17 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -321,7 +311,6 @@ OBJECTIF 1 Orienter les structures chargées du conseil vers l’adaptation des 
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Développement agricole et rural pluriannuel Programme n° 775 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -356,7 +345,6 @@ OBJECTIF 1 Orienter les structures chargées du conseil vers l’adaptation des 
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2008 Développement agricole et rural pluriannuel CRÉDITS DU PROGRAMME Programme n° 775 19 -->
 
 <!-- tableau id=p019-t236 pages=19 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -376,7 +364,6 @@ OBJECTIF 1 Orienter les structures chargées du conseil vers l’adaptation des 
 (*) y.c. FDC et ADP
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Développement agricole et rural pluriannuel Programme n° 775 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -397,7 +384,6 @@ OBJECTIF 1 Orienter les structures chargées du conseil vers l’adaptation des 
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2008 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 775 Développement agricole et rural pluriannuel 21 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -418,7 +404,6 @@ Action n°01 (99,70%)
 Action n°02 (0,30%)
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Développement agricole et rural pluriannuel Programme n° 775 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2008 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -447,7 +432,6 @@ ACTION n° 01 : Développement agricole et rural pluriannuel
 ACTION n° 02 : Fonction support
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 775 Développement agricole et rural pluriannuel 23 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -488,12 +472,10 @@ L’indicateur retenu pour mesurer l’efficacité de la politique financée par
 L’entrée en vigueur en 2007 du nouveau règlement communautaire relatif au développement rural, dit « RDR 2 » constituait un enjeu fort pour l’agriculture française et les organismes d’appui. Les dispositifs prévus dans le cadre du RDR 2 exigeant une bonne maîtrise des pratiques technico-économiques, les exploitations peuvent avoir besoin d’une période d’adaptation allant jusqu’à deux ans avant de s’engager dans ce type de démarches. Les orientations définies avec les organismes d’appui, et rappelées dans la présentation stratégique du programme, ont permis de préparer les évolutions attendues en 2008.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Développement agricole et rural pluriannuel Programme n° 775 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 En tenant compte de la révision de la méthodologie de calcul de l’indicateur (cf. supra), le nombre de contrats d’engagements formalisés portant sur une démarche d’agriculture durable connaît une hausse de 80 % entre 2007 et 2008. La majeure partie de cette hausse (78 %) est due à la mise en œuvre des mesures du RDR 2 ; les 2 % restants correspondent à la hausse des engagements liés à l’agriculture biologique et à l’agriculture raisonnée.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 775 Développement agricole et rural pluriannuel 25 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -518,7 +500,6 @@ En tenant compte de la révision de la méthodologie de calcul de l’indicateur
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Développement agricole et rural pluriannuel Programme n° 775 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p026-t170 pages=26 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -552,7 +533,6 @@ Le solde des engagements non couverts par des paiements au 31/12/2008 (30,254 M�
 Compte-tenu du changement de périmètre des deux programmes composant le CAS DAR, 714 822 € en AE et 9 876 712 € en CP ont fait l’objet d’un report de 2008 sur 2009 pour le programme 775. Par ailleurs, 586 577 € en AE=CP correspondants aux excédents de recettes enregistrés en 2008 feront l’objet d’une demande d’ouverture de crédit sur le programme 775 à l’occasion de la prochaine loi de finances rectificative.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 775 Développement agricole et rural pluriannuel 27 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -591,7 +571,6 @@ Les crédits exécutés en 2008 au titre du dispositif « Développement agricol
 - autres projets et actions de développement agricole : 8 446 275 € (AE=CP), correspondant au financement de 32 projets.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Développement agricole et rural pluriannuel Programme n° 775 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 Les projets mis en œuvre en accompagnement des programmes de développement agricole et rural des chambres d’agriculture et de l’APCA, des instituts techniques agricoles et de l’ACTA et des organismes nationaux à vocation agricole ont notamment permis de renforcer les actions menées dans le domaine de l’agriculture biologique.
 
@@ -635,7 +614,6 @@ Cela explique que la totalité des crédits n’ait pas été utilisée comme pr
 # PROGRAMME 776
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2008 Innovation et partenariat Programme n° 776 31 -->
 
 ### PROGRAMME 776
 
@@ -652,7 +630,6 @@ Cela explique que la totalité des crédits n’ait pas été utilisée comme pr
 <!-- /sommaire -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Innovation et partenariat Programme n° 776 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -685,7 +662,6 @@ OBJECTIF 1 Développer et renforcer les partenariats entre les organismes de rec
 ### INDICATEUR 1.1 Financements impliquant une unité mixte technologique (UMT) ou un réseau mixte thématique (RMT), rapportés aux financements du programme « Innovation et prospective »
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 776 Innovation et partenariat 33 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -722,7 +698,6 @@ OBJECTIF 1 Développer et renforcer les partenariats entre les organismes de rec
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Innovation et partenariat Programme n° 776 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -753,7 +728,6 @@ OBJECTIF 1 Développer et renforcer les partenariats entre les organismes de rec
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 776 Innovation et partenariat 35 -->
 
 <!-- tableau id=p035-t236 pages=35 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -775,7 +749,6 @@ OBJECTIF 1 Développer et renforcer les partenariats entre les organismes de rec
 (*) y.c. FDC et ADP
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Innovation et partenariat Programme n° 776 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -796,7 +769,6 @@ OBJECTIF 1 Développer et renforcer les partenariats entre les organismes de rec
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2008 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 776 Innovation et partenariat 37 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -817,7 +789,6 @@ Action n°01 (100,00%)
 Action n°02 (0,00%)
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Innovation et partenariat Programme n° 776 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2008 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -854,7 +825,6 @@ ACTION n° 01 : Innovation et partenariat
 ACTION n° 02 : Fonction support
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 776 Innovation et partenariat 39 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -881,7 +851,6 @@ En poussant plus loin l’analyse, on observe que cette augmentation importante 
 Pour 2009, l’exigence en ce qui concerne le lien entre le projet et l’UMT ou le RMT sera renforcée, en examinant des critères complémentaires portant précisément sur le mode d’organisation en commun.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Innovation et partenariat Programme n° 776 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -903,7 +872,6 @@ Pour 2009, l’exigence en ce qui concerne le lien entre le projet et l’UMT ou
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 776 Innovation et partenariat 41 -->
 
 <!-- tableau id=p041-t173 pages=41 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -935,7 +903,6 @@ Le solde des engagements non couverts par des paiements au 31/12/2008 se déclin
 Compte-tenu du changement de périmètre des deux programmes composant le CAS DAR, 13 767 029 € en AE et 24 564 343 € en CP ont fait l’objet d’un report de 2008 sur 2009 pour le programme 776. Par ailleurs, 3 202 032 € en AE=CP correspondants aux excédents de recettes en 2008 feront l’objet d’une demande d’ouverture de crédits sur le programme 776 à l’occasion de la prochaine loi de finances rectificative.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Innovation et partenariat Programme n° 776 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -978,7 +945,6 @@ La différence avec la LFI s’explique par les reports de crédits 2007, soit 8
 Les crédits non consommés en 2008 ont été reportés en 2009, soit 10,801 M€ en AE et 17,065 M€ en CP, hors excédents de recettes. À noter qu’une partie des crédits non consommés du programme 775 (2,966 M€ en AE et 7,498 M€ en CP) ont été reportés sur le programme 776 afin de tenir compte du changement de périmètre opéré entre les deux programmes du CAS DAR en 2009.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 776 Innovation et partenariat 43 -->
 
 <!-- tableau id=p043-t176 pages=43 -->
 - **Titre** : ACTION n° 02 : Fonction support

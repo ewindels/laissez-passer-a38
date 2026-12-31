@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2007
 
@@ -100,7 +99,6 @@ Le rapport annuel de performances qui regroupe - Le bilan stratégique du progra
 # ÉTATS RÉCAPITULATIFS
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2007 RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS Mission Aide publique au développement 7 -->
 
 ##### RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS DE LA MISSION
 
@@ -132,7 +130,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Aide publique au développement Mission RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS PLR 2007 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -164,7 +161,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2007 RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS Mission Aide publique au développement 9 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -213,7 +209,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 # PROGRAMME 110
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2007 Aide économique et financière au développement Programme n° 110 11 -->
 
 ##### PROGRAMME 110
 
@@ -232,7 +227,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Aide économique et financière au développement Programme n° 110 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -249,7 +243,6 @@ Le programme 110 « Aide économique et financière au développement » partici
 - A la Banque africaine, le FAD alloue par définition l’intégralité de ses ressources aux pays d’Afrique sub-saharienne. Mais là aussi, plusieurs innovations ont été introduites dans le système d’allocation des ressources et devraient bénéficier aux pays de la Zone de Solidarité Prioritaire (ZSP). La principale innovation réside dans la création d’une facilité consacrée aux Etats fragiles à l’intérieur du FAD, qui permettra d’augmenter substantiellement l’enveloppe de neuf pays éligibles dont la situation de fragilité ou de sortie de crise correspond généralement à une faible performance institutionnelle et donc à des allocations plus réduites. Ces neuf pays, qui font tous partie de la ZSP (Togo, Comores,
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2007 RAPPORT ANNUEL DE PERFORMANCES Programme n° 110 Aide économique et financière au développement 13 -->
 
 République Démocratique du Congo (RDC), Cote d’Ivoire, Libéria, Burundi, Sierra Leone, République Centrafricaine (RCA), Guinée Bissau), verront ainsi leurs enveloppes FAD augmenter de 80% à 180% entre le précédent cycle du FAD et le cycle  2008-2010. A cela s’ajoute l’augmentation de la part des ressources du FAD réservée pour le financement des opérations d’intégration régionale (infrastructures transnationales par exemple), qui passera de 15% des ressources du FAD X à 17,5% des ressources du FAD XI, et qui bénéficie traditionnellement plus à l’Afrique de l’Ouest pour des raisons géographiques évidentes. Sur le plan bilatéral, l’Agence française de développement (AFD) a poursuivi le développement de son activité, conformément à son deuxième Plan d’Orientation Stratégique (POS), qui fixe pour la période 2007-2011 des objectifs ambitieux à la fois en termes de croissance en volume mais en aussi en termes de diversification des interventions. L’activité financière s’est ainsi accrue de 6% par rapport à 2006, les engagements atteignant un montant total de 3 302 M€. Cette croissance a été particulièrement soutenue dans les pays étrangers (+12%), notamment au niveau des financements non souverains (+45% pour l’AFD et +62% pour sa filiale Proparco). L’Afrique sub-saharienne reste la zone prioritaire d’intervention : elle a bénéficié de 752 M€ d’engagements en prêts et subventions (soit +33% par rapport à 2006 et l’équivalent de 51% du total des engagements et 75% des subventions de l’AFD). La reprise des prêts souverains dans certains pays dont la soutenabilité de la dette a été rétablie par l’initiative Pays pauvres très endettés (PPTE), au travers d’un instrument de prêt innovant à la fois très concessionnel et contra-cyclique, permettra de consolider cet objectif. S’agissant des aides budgétaires globales (ABG), la validation d’une doctrine d’emploi en mai 2007 a permis d’en clarifier les conditions d’éligibilité et d’application : outre l’ABG régionale destinée à appuyer le Programme Economique Régional de l’Union Economique et Monétaire Ouest-africaine (UEMOA), les ABG pays seront désormais distinguées entre celles visant la stabilisation macroéconomique des Etats fragiles (typiquement : Centrafrique, Niger) et celles visant à accompagner les stratégies de réduction de la pauvreté de pays plus stables, si possible à travers des engagements pluriannuels (typiquement : Burkina Faso et Mali). En matière de traitement de la dette des pays pauvres, les principales négociations, ayant impacté le programme 110, ont concerné le Cameroun (traitement de stock) et Haïti dans le cadre de l’initiative PPTE ainsi que l’île de la Grenade. Enfin, une partie des crédits du programme est consacrée au renforcement des capacités des pays bénéficiaires de l’aide française dans le domaine du développement durable, en matière de gestion des finances publiques, de développement économique et d’intégration commerciale. Cette aide au renforcement des capacités passe notamment par des dons (en particulier via l’instrument FASEP-Etudes) pour l’aide à la réalisation de projets d’investissement faisant appel au savoir-faire et aux technologies françaises. L’année 2007 a enregistré des opérations stratégiques comme le partenariat avec la BERD dans le cadre de l’initiative pour l’énergie durable, les opérations en Amérique latine (où les demandes d’interventions du FASEP se développent) dans les transports et l’environnement, ou encore une nouvelle opération en partenariat avec la Banque mondiale en Asie. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -268,14 +261,12 @@ République Démocratique du Congo (RDC), Cote d’Ivoire, Libéria, Burundi, Si
 - INDICATEUR 3.2 : Capacité de l’AFD et de la Banque mondiale à mener avec succès des projets compatibles avec la réalisation de leurs objectifs de développement
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Aide économique et financière au développement Programme n° 110 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ##### OBJECTIF 4 : Promouvoir l’expertise française dans le domaine du développement durable et de la gouvernance économique et financière
 
 - INDICATEUR 4.1 : Nombre de jours consacrés à l’assistance technique internationale par le MINEFI par million d’euros de crédit budgétaire - INDICATEUR 4.2 : Part des études FASEP terminées ayant donné lieu à la réalisation de projet.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2007 Aide économique et financière au développement CRÉDITS DU PROGRAMME Programme n° 110 15 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -318,7 +309,6 @@ République Démocratique du Congo (RDC), Cote d’Ivoire, Libéria, Burundi, Si
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Aide économique et financière au développement Programme n° 110 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ##### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -353,7 +343,6 @@ République Démocratique du Congo (RDC), Cote d’Ivoire, Libéria, Burundi, Si
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2007 Aide économique et financière au développement CRÉDITS DU PROGRAMME Programme n° 110 17 -->
 
 ##### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -371,7 +360,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Aide économique et financière au développement Programme n° 110 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p018-t237 pages=18 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -395,7 +383,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 (*) y.c. FDC et ADP
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2007 Aide économique et financière au développement CRÉDITS DU PROGRAMME Programme n° 110 19 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -442,7 +429,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Aide économique et financière au développement Programme n° 110 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p020-t137 pages=20 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -453,7 +439,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2007 Aide économique et financière au développement CRÉDITS DU PROGRAMME Programme n° 110 21 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -476,7 +461,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε »: coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc »: non chiffrable. Le « Coût total des dépenses fiscales chiffrées » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs non chiffrables ou inférieurs à 0,5 million d’euros. Sa portée s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Aide économique et financière au développement Programme n° 110 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -500,7 +484,6 @@ Action n°02 (28,17%)
 Action n°03 (8,83%)
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 110 Aide économique et financière au développement 23 -->
 
 ##### PRÉSENTATION DU PROGRAMME
 
@@ -513,7 +496,6 @@ ACTION n° 02 : Aide économique et financière bilatérale
 ACTION n° 03 : Traitement de la dette des pays pauvres
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Aide économique et financière au développement Programme n° 110 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -550,7 +532,6 @@ En outre, des effets de calendrier ont joué à la marge car une partie des enga
 L’année 2008 devrait donc permettre de revenir à une situation plus normale, d’autant plus que les allocations par pays de l’AID sont déterminées pour l’ensemble du cycle triennal et que l’Inde comme le Pakistan, ayant consommé une grande partie de leur enveloppe, ne devraient plus bénéficier d’engagements aussi importants sur l’exercice fiscal 2008. Par ailleurs, on peut aussi noter que les PMA restent incontestablement les principaux bénéficiaires des dons
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 110 Aide économique et financière au développement 25 -->
 
 (93% du volume des dons leur est attribué ; 66% pour l’Afrique  sub-saharienne). Au-delà de 2008, les négociations abouties pour la 15ème reconstitution de l’AID prévoient d’augmenter la part de l’Afrique, sous l’impulsion de la France.
 
@@ -594,7 +575,6 @@ Un autre élément conjoncturel explique le taux relativement faible de concentr
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Aide économique et financière au développement Programme n° 110 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -630,7 +610,6 @@ En 2007, sur 89 M€ d'autorisations d'engagement, 60 M€ ont été affectés �
 Les indicateurs associés à l’objectif 3 permettent d’apprécier la qualité de la gestion des actions menées par la Banque Mondiale et l’AFD. Les résultats obtenus au titre de l’année 2007 confirment le bon niveau de la démarche qualité suivie par ces deux institutions.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 110 Aide économique et financière au développement 27 -->
 
 S’agissant de l’AFD : L’indicateur permettant d’évaluer l’efficacité en termes budgétaires des crédits consacrés aux subventions à l’AFD (indicateur 3.1) a continué d’évoluer favorablement.
 
@@ -659,7 +638,6 @@ Les projets donnant lieu à des difficultés d’exécution (indicateur 3-3) ont
 Commentaires techniques : L’indicateur 4-1 a été abandonné dans le PAP 2008.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Aide économique et financière au développement Programme n° 110 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ##### INDICATEUR 4.2 : Part des études FASEP terminées ayant donné lieu à la réalisation de projet.
 
@@ -685,7 +663,6 @@ Le sous-indicateur relatif à la part de ces projets dont la réalisation s'est 
 Ces résultats doivent s’apprécier en tenant compte des aléas inhérents au caractère très en amont des études, à l’évolution de l’environnement des pays d’intervention et à la très forte compétition internationale. Ces éléments constituent autant de facteurs exogènes dont l’évolution ne peut être maîtrisée par les acteurs français du programme, ce qui explique une certaine volatilité des résultats annuels
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2007 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 29 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -710,7 +687,6 @@ Ces résultats doivent s’apprécier en tenant compte des aléas inhérents au 
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p030-t170 pages=30 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -739,7 +715,6 @@ Ces résultats doivent s’apprécier en tenant compte des aléas inhérents au 
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2007 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 31 -->
 
 ##### JUSTIFICATION PAR ACTION
 
@@ -787,7 +762,6 @@ L’AID, guichet concessionnel de la Banque Mondiale, est reconstitué tous les 
 A l’occasion du sommet du G8 à Gleneagles (juillet 2005), il a été décidé d’annuler la dette des pays pauvres très endettés (PPTE) envers l’AID. A l’instar de ses partenaires, la France s’est engagée à participer à la compensation auprès de l’AID du coût de cette annulation, à hauteur de 346,81M€ à verser sur les dix prochaines années. A cette fin, les AE correspondantes ont été engagées en 2006. Le montant de 15,83 M€ pour l’année 2007 correspond au premier versement de l’échéancier convenu avec l’AID. FMI – bonification FRPC
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p032-t181 pages=32 -->
 |  | AE | CP |
@@ -832,7 +806,6 @@ Le Fonds africain de développement constitue le guichet concessionnel de la Ban
 Dans le prolongement des conclusions du Sommet du G8 de Gleneagles en 2005, l’Initiative pour l’annulation de la dette multilatérale (IADM) a été mise en œuvre en 2006. La France, qui s’est engagée à financer une partie du coût de l’initiative conformément au principe de compensation intégrale, a transmis des instruments d’engagement inconditionnel pour les dix années à venir. La participation française s’élève à 145,09 M€, les AE correspondantes ont été engagées en 2006. En 2007, la France a procédé au versement de la deuxième échéance dont le montant initialement prévu à 13 M€ a été ramené à 8,58 M€, en effet, l’échéancier de versement de fonds revu par le FAD, a conduit à une majoration de la première annuité et une minoration de la seconde.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2007 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 33 -->
 
 <!-- tableau id=p033-t156 pages=33 -->
 - **Titre** : Fonds asiatique de développement (FAsD)
@@ -868,7 +841,6 @@ Le fonds multilatéral d’investissement (MIF ou FOMIN) de la banque interamér
 Le FIDA a pour objectif de lutter contre la pauvreté en milieu rural. Il cible son action sur les plus pauvres et finance des projets pour leur assurer un revenu stable, appuyé sur le développement de la filière agricole. Dans le cadre de la 7ème reconstitution de ce fonds, la France s'est engagée à verser 24 M€ payables en trois annuités égales de 2007 à 2009. L’exécution 2007 se traduit donc par un engagement de 24 M€ en AE et un paiement de 8 M€ en CP correspondant à la première annuité. Les négociations sur la 8ème reconstitution pour les trois années de reconstitution (2010-2012) aboutiront en décembre 2008. Le FIDA intervient dans une quarantaine de pays. Depuis l’introduction du système d’allocation des ressources par la performance et l’introduction dans sa formule de calcul de la population rurale, la part de l’Afrique est passée de 38% du total des ressources à près de 43%. L’Asie est le 2ème grand bénéficiaire des ressources du FIDA (Pakistan, Vietnam, Chine en tout premier lieu). Le montant total des prêts accordés en 2007 s’élève à près de 500 M$.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p034-t169 pages=34 -->
 - **Titre** : COOPERATION TECHNIQUE METAC
@@ -911,7 +883,6 @@ La France participe au fonctionnement de l’Unité de Soutien du Forum pour le 
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2007 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 35 -->
 
 La Facilité financière internationale pour la vaccination est une initiative lancée conjointement par le Royaume Uni et la France, qui doit permettre de lever 4 milliards de dollars à travers 9 émissions obligataires, afin de financer des programmes de vaccination et de renforcement des capacités des systèmes sanitaires dans 72 pays pauvres. Selon l’OMS, le surcroît d'investissement de 4 milliards de dollars sur dix ans qu’apportera l’IFFIm devrait permettre d’éviter le décès de plus de cinq millions d'enfants d'ici 2015, assurant ainsi la réalisation de plus de la moitié du 4ème objectif du millénaire : la réduction de 2/3 du taux de mortalité des enfants de moins de 5 ans.
 
@@ -947,7 +918,6 @@ Cette initiative de la Banque africaine de développement a pour objectif premie
 Créé en décembre 2001, le fonds NDEP a pour objet de conduire des projets de dépollution dans le Nord-Ouest de la Russie, notamment en matière d’assainissement d’eau, de traitement des déchets ménagers et d'efficacité énergétique (volet environnemental), mais surtout de démantèlement des sous-marins nucléaires russes en mer de Barents (volet nucléaire). L'engagement de 40 M€ au titre du fonds NDEP, qui concerne le seul volet nucléaire, a été fait en deux tranches de 20 M€ en 2003 et 2004 (AE issues d’AP reconstituées engagées en 2006 à hauteur de 35 M€). La France est le premier contributeur avec la Commission européenne. Par souci d'éviter les trésoreries dormantes, le calendrier de décaissement suit les besoins de financement du fonds. Un premier versement de 5 M€ est intervenu en 2005 et 3,6 M€ ont été payés en 2006. En 2007, pour faire face à la montée en puissance des activités financées par le fonds et l’accélération des décaissements, 8 M€ de CP avaient été inscrits en LFI 2007. La mise en œuvre des projets ayant pris du retard, seuls 5 M€ de CP ont été nécessaires in fine.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p036-t143 pages=36 -->
 - **Titre** : Fonds du sarcophage de Tchernobyl (Chernobyl Shelter Fund -CSF)
@@ -992,7 +962,6 @@ Un accord pour la quatrième reconstitution du Fonds pour l’Environnement mond
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2007 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 37 -->
 
 Le Fonds multilatéral du protocole de Montréal a démarré ses activités en 1991. Son principal objectif est d’aider les pays en développement éligibles à se conformer aux mesures de contrôle du protocole de Montréal (signé en 1987) qui vise à réduire de moitié des substances qui appauvrissent la couche d'ozone. La reconstitution du fonds multilatéral du Protocole de Montréal a été conclue en décembre 2005, la France s’engageant pour un montant global de 24,36 M€ pour la période 2006-2008. Les AE correspondantes ont été engagées en 2006. 8,12 M€ de CP ont été versés au titre de la 2ème annuité.
 
@@ -1038,7 +1007,6 @@ La Société interaméricaine d'investissement (SII) est un des principaux levie
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ##### 1 - Interventions d’aide bilatérale relevant de l’Agence française de développement (AFD)
 
@@ -1082,7 +1050,6 @@ La rémunération de l'AFD est établie suivant un taux lié au type d'intervent
 Cette dotation vise à financer des évaluations rétrospectives de différentes initiatives bilatérales, notamment celles financées par la réserve pays émergents (RPE) et des contributions de la France aux institutions financières multilatérales. Elle permet également la réalisation d’évaluations conjointes avec d’autres bailleurs de fonds. Il n’y a pas eu en 2007 de rattachements sur le fonds de concours dédié à ces évaluations (cofinancement d’études par des partenaires extérieurs). L’écart de consommation des crédits en 2007 correspond au retard pris dans l’organisation des deux derniers comités de pilotage des évaluations de projets financés sur la Réserve Pays Emergents en Chine (Chongqing et Xian) et de l’évaluation relative au suivi de la Déclaration de Paris qui se sont tenus tout début janvier 2008. Par conséquent, la mise en paiement de ces évaluations n’a été réalisée que début 2008. Enfin, une étude conjointe avec l’AFD (évaluation du programme pour le renforcement des capacités commerciales pour un montant de 100 000 € environ) devait être lancée au dernier trimestre 2007 ; elle ne l’a été qu’au début 2008.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2007 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 39 -->
 
 ##### 2 - Gestion des opérations de prêts RPE
 
@@ -1124,7 +1091,6 @@ L’ADETEF (Assistance au Développement des Échanges en Technologies Économiq
 La Fondation pour l’agriculture et la ruralité dans le monde (FARM), dont l’objectif est d’apporter un appui technique aux pays les plus pauvres et d’organiser la réflexion sur les stratégies agricoles de développement, a été lancée officiellement à l’occasion du sommet France-Afrique de Cannes en février 2007. La quote-part de la France a été fixée à 100 000 €  (AE=CP) pour l’année 2007. Cette participation a été financée par redéploiement.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 L’ADETEF assure par ailleurs la gestion du Mécanisme international temporaire au profit des territoires palestiniens qui permet depuis juillet 2006 d’acheminer une aide aux territoires palestiniens. Des AE ont été ouvertes en 2007 pour un montant de 1 M€, les CP seront acquittés en 2008.
 
@@ -1171,7 +1137,6 @@ Les bonifications accordées par l'État visent à abaisser le taux d'intérêt 
 Le total des engagements sur des prêts à des Etats étrangers s’est élevé à 227 M€ (AE), soit près de 26 M€ en-dessous des prévisions. Cet écart s’explique principalement par une sous-consommation de prêts souverains au profit des prêts dits très concessionnels dont la ressource est fournie par le programme 853.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2007 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 41 -->
 
 Conformément aux indications du PLF 2007, les appels en CP effectués par l’AFD, d’un montant total de 117,9 M€, ont été en majeure partie financés par les ressources provenant de l’AFD (dividende 2006 et reversement de garantie). D’autre part, un redéploiement des crédits du programme, tenant compte notamment de la sous-consommation des CP sur les prêts en Outre-mer, a permis d’abonder le financement budgétaire de cette ligne. Fonds français pour l’environnement mondial (FFEM)
 
@@ -1199,7 +1164,6 @@ Une doctrine d'emploi des aides budgétaires globales (ABG) a été validée au 
 L’année 2007 a été marquée par l’engagement tri-annuel de la subvention de 20 M€ allouée annuellement à la Commission de l’UEMOA depuis 2005 suite à la réforme de la convention du compte d’opérations (soit 60 M€ en AE), par le démarrage de l’initiative méso-finance, mise en œuvre par l’AFD (10 M€ sur trois ans dont 3 M€ en 2007), ainsi que par la contribution française à l’apurement des arriérés des Comores vis-à-vis de la BAfD dans le cadre d’une conférence des donateurs organisée à Paris (1,6 M€). Le reste des crédits (34,5 M€) est réparti entre une demi-douzaine de pays : Burkina Faso, Burundi, Bénin, Centrafrique, Mali, Niger.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ##### 2 - Coopération technique et ingénierie
 
@@ -1231,7 +1195,6 @@ Le PRCC est un dispositif bilatéral d'assistance technique qui découle des eng
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2007 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 43 -->
 
 Lancé sous l'impulsion des États-Unis par le G8 au Sommet de Kananaskis des 26 et 27 juin 2002, le "Partenariat mondial de lutte contre la prolifération des armes de destruction massive et des matières connexes", également appelé partenariat mondial du G8 contre la prolifération (PMG8) rassemble un ensemble de programmes et de projets multilatéraux et/ou bilatéraux de réduction de la menace nucléaire, biologique, radiologique et chimique. Le partenariat, qui concernait initialement la Russie, a été élargi à l'Ukraine.
 
@@ -1264,7 +1227,6 @@ L’Initiative Nationale de Développement Humain (INDH) a été lancée en 2005
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ##### TRANSFERTS AUX AUTRES COLLECTIVITES
 
@@ -1290,7 +1252,6 @@ Le montant des échéances AFD annulées en 2007 se décompose comme suit :
 - 95,05 M€ en AE et 95,02 M€ en CP au titre de l’accord Dakar II ;
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2007 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 45 -->
 
 - 0,61 M€ (AE=CP) au titre de la Conférence de Paris. Par ailleurs, l’AFD a été indemnisée au titre des annulations de dettes intervenues en Club de Paris (1,14 M€ en AE et 1,13 M€ en CP). Les différences entre les montants AE et CP, sont liées au fait qu’une facture du 31 décembre 2007 sera payée sur les crédits 2008.
 
@@ -1312,7 +1273,6 @@ L’initiative « PPTE renforcée » adoptée en 1999 lors des Assemblées annue
 - en deuxième lieu la signature d’un instrument d’engagement en deux tranches (une partie de l’engagement français ayant été rendue exigible seulement en 2009, c’est-à-dire à une date à laquelle cette deuxième tranche de notre engagement devrait être couverte par la contribution de l’UE, en partie imputable à la France).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Aide économique et financière au développement Programme n° 110 OPÉRATEURS PLR 2007 -->
 
 ## OPÉRATEURS
 
@@ -1350,7 +1310,6 @@ L’initiative « PPTE renforcée » adoptée en 1999 lors des Assemblées annue
 (1) Emplois des opérateurs inclus dans le plafond d’emplois du ministère. (3) Emplois hors plafond d’emplois du ministère, à défaut de chiffrage en ETPT. (2) Emplois hors plafond d’emplois du ministère. (4) Emplois hors plafond d’emplois du ministère, à défaut de chiffrage en ETPT et en ETP.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2007 Aide économique et financière au développement OPÉRATEURS Programme n° 110 47 -->
 
 ##### PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -1392,7 +1351,6 @@ La répartition de l’effort de coopération des ministères économiques et fi
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Aide économique et financière au développement Programme n° 110 OPÉRATEURS PLR 2007 -->
 
 ##### DÉPENSES DE L’OPÉRATEUR
 
@@ -1433,7 +1391,6 @@ La répartition de l’effort de coopération des ministères économiques et fi
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2007 Aide économique et financière au développement ANALYSE DES COÛTS Programme n° 110 49 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1500,7 +1457,6 @@ DEVELOPPEMENT DES ENTREPRISES
 DEVELOPPEMENT DES ENTREPRISES
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Aide économique et financière au développement Programme n° 110 ANALYSE DES COÛTS PLR 2007 -->
 
 <!-- tableau id=p050-t184 pages=50 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -1542,7 +1498,6 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2007 Aide économique et financière au développement ANALYSE DES COÛTS Programme n° 110 51 -->
 
 <!-- tableau id=p051-t138 pages=51 -->
 |  |  |
@@ -1558,7 +1513,6 @@ Le programme « Aide économique et financière au développement » supporte la
 L’analyse des écarts et des résultats des opérations de déversements correspondant aux programmes « Conduite et pilotage des politiques économiques, financières et industrielles » « Stratégie économique et financière et réforme de l’Etat » ou « Développement des entreprises » est détaillée dans les fascicules de la mission « Gestion et contrôle des finances publiques », de la mission « Stratégie économique et pilotage des finances publiques » et dans celui de la mission « Développement et régulation économique ». Il peut à ce titre être observé que les ventilations croisées des dépenses de soutien ou polyvalentes entre les programmes politique ou soutien au prorata des ressources affectées à la réalisation de chaque action parait pertinente et que les écarts constatés dans le compte-rendu de la CAC s’expliquent en gestion mais ne sont pas imputables à des évolutions des modalités de déversements.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Aide économique et financière au développement Programme n° 110 ANALYSE DES COÛTS PLR 2007 -->
 
 ##### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -1597,7 +1551,6 @@ Les charges comptabilisées en coûts complets sont issues des restitutions de l
 # PROGRAMME 209
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2007 Solidarité à l’égard des pays en développement Programme n° 209 55 -->
 
 ##### PROGRAMME 209
 
@@ -1616,7 +1569,6 @@ Les charges comptabilisées en coûts complets sont issues des restitutions de l
 <!-- /sommaire -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Solidarité à l’égard des pays en développement Programme n° 209 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1631,14 +1583,12 @@ En 2007, le programme 209 « solidarité à l’égard des pays en développemen
 [^2]: 2 Le DCP constitue un instrument majeur de l’aide française permettant d’améliorer l’efficacité de l’aide, d’accompagner les stratégie nationales, d’intégrer tous les acteurs français et de s’assurer de la complémentarité de nos actions avec les autres bailleurs bi et multilatéraux et ,in fine, d’éviter la dispersion des moyens en vue d’une amélioration de l’impact de nos politiques.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2007 RAPPORT ANNUEL DE PERFORMANCES Programme n° 209 Solidarité à l’égard des pays en développement 57 -->
 
 - le renforcement de la gouvernance démocratique, et notamment l’appui à la définition de politiques publiques ambitieuses pour une croissance durable et partagée, en adéquation avec le cadrage macro-économique global ;
 
 - la promotion d’un environnement favorable aux filières créatrices d’emploi, sur les plans du droit des affaires, de l’information, des technologies, de l’accès aux marchés et aux services financiers. Il y a ainsi confirmation d’une vocation assez généraliste de notre aide dans une géographie choisie (en 2007, 49% de l’aide gérée par le MAEE a bénéficié aux pays d’Afrique sub-saharienne), laquelle s’accompagne aussi d’une évolution du prisme d’analyse qui voit la montée en puissance des questions globales (changement climatique, bio-diversité, lutte contre les pandémies, sécurité, immigration) et transversales (développement durable et gouvernance démocratique, y compris sur la question de défense et promotion des droits humains). C’est autour de cette nouvelle vision de la diplomatie du développement que s’articulent les synergies entre les différents services de la DGCID. En matière universitaire et scientifique, l’accent a été mis sur le soutien aux pôles régionaux d’excellence et la mise en réseau des laboratoires travaillant sur les problématiques transversales du développement. En outre, les efforts menés dans les domaines de la recherche en sciences sociales permettent de documenter la connaissance de l’autre et participent ainsi du succès des opérations de développement stricto sensu. La DGCID s’est attachée à faire du français la langue du développement économique et social et de l’intégration régionale en axant ses interventions tant sur la formation de formateurs et le développement de pôles pédagogiques de référence, que sur l’appui à des filières bilingues d’excellence destinées à favoriser le renouvellement des élites francophones. La coopération avec les grands pays émergents a aussi bénéficié d’une amélioration de la définition des concepts et la clarification de l’implication de la montée en puissance de ces acteurs. En droite ligne avec la doctrine du Processus d’Heiligendamm (dialogue de haut niveau entre les pays du G8 et l'Afrique du Sud, le Brésil, la Chine, l'Inde et le Mexique), la DGCID traduit sa stratégie selon le double prisme de l’influence et de la promotion de l’excellence française. Ainsi, 2007 a vu la mise en production des nouveaux partenariats bilatéraux et de collèges doctoraux avec la Chine, le Brésil et le Chili, couronnant ainsi les efforts du MAEE et du ministère de l'éducation nationale destinés à nous inscrire dans une dynamique positive de coopération universitaire et de recherche avec les pays émergents. Cette implication dans les cycles de formation de professeurs et de chercheurs s’accompagne aussi d’une politique volontariste de renforcement de l’attractivité des études françaises, relayée sur le terrain par le dispositif des espaces CampusFrance et des Centres d’Etudes en France (CEF), dont l’excellent bilan financier semble témoigner, en première lecture, de leur efficience. Etroitement associée au dispositif de promotion de l’enseignement supérieur, l’action en faveur de la langue française a été orientée sur la formation des élites, maximisant ainsi l’objectif de recherche d’influence, notamment au travers d’une attention plus particulière donnée aux formations linguistiques liées au développement de nos échanges économiques et commerciaux. Le mandat donné à l’AFD dans les pays émergents (financés par les crédits du programme 110) est à la croisée de la double orientation donnée à notre politique de coopération avec ces pays. Elle trouve une forte illustration dans la problématique des Biens Publics Mondiaux qui est abordée par l’Agence au travers de projets d’efficacité énergétique, de lutte contre les nouvelles pandémies et de préservation de la bio-diversité, sujets qui constituent des enjeux majeurs pour le positionnement de la France dans les débats internationaux sur le développement durable. De la même façon, la participation du programme 209 à la problématique des enjeux globaux est aussi relayée par des actions directement menées par les services de la DGCID, au travers notamment de la mobilisation des partenariats scientifiques Nord-Sud. De par leur nature première, le traitement des enjeux globaux passe par le renforcement de notre influence sur l’aide européenne et multilatérale. Notre contribution au FED, instrument principal de l’Europe en la matière, devrait garantir notre influence en matière de détermination des points d’application de l’aide européenne, tout en permettant de bénéficier des économies d’échelle et du profil politique que cet instrument multilatéral autorise. En 2007, le MAEE s’est donc concentré sur l’amélioration de l’intégration de la vision française dans l’élaboration des Programmes Indicatifs Nationaux financés par cet instrument en accentuant la coopération in-situ entre les services de coopération et d'action culturelle (SCAC), les agences de l’AFD et les délégations de la Commission européenne. Maintenant étroitement associées à l’instruction de ces programmes, les émanations déconcentrées de notre dispositif de coopération doivent encore aller plus loin pour désormais influer en amont sur les choix d’opportunité sectoriels et thématiques des programmes nationaux européens, sans se départir pour autant des règles qui émergent en matière de code de conduite des bailleurs communautaires. A l’heure d’un relatif retour de nos partenaires sur les dynamiques multilatérales, notre politique en matière de contributions volontaires aux agences du système des Nations Unies relève d’un intérêt renouvelé pour affirmer la vision et la présence française au sein de ces institutions. Enfin, en mobilisant, par redéploiements, des sommes supérieures à celles qui avaient été initialement budgétées, le programme 209 aura confirmé son rôle de vecteur de la solidarité de la France envers les populations touchées par les crises et les conflits armés (Soudan, Darfour, Territoires palestiniens, Afghanistan, Irak, Guinée, Tchad, Haïti, République centrafricaine, République démocratique du Congo, Somalie). Il convient de souligner par ailleurs les insuffisances du système d’information comptable qui n’a pas permis la restitution de données fiables sur la consommation des AE. Ces difficultés techniques et comptables ne doivent toutefois pas remettre en cause la pertinence de ces lignes de crédits pluriannuels qui, du fait de leur visibilité et de leur prévisibilité, sont appelées à occuper une place accrue dans le dispositif budgétaire de l’aide publique au développement. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Solidarité à l’égard des pays en développement Programme n° 209 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ##### OBJECTIF 1 : Contribuer à la réalisation des Objectifs du Millénaire (OMD) adoptés par les Nations Unies concernant la lutte contre la pauvreté et le développement durable
 
@@ -1649,7 +1599,6 @@ En 2007, le programme 209 « solidarité à l’égard des pays en développemen
 - INDICATEUR 2.1 : Amélioration de la gouvernance de certains pays - INDICATEUR 2.2 : Part des projets associant des ONG françaises à des partenaires étrangers non gouvernementaux
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2007 RAPPORT ANNUEL DE PERFORMANCES Programme n° 209 Solidarité à l’égard des pays en développement 59 -->
 
 - INDICATEUR 2.3 : Efficience de la procédure de financement des projets de coopération des ONG françaises soutenues par le MAE
 
@@ -1666,7 +1615,6 @@ En 2007, le programme 209 « solidarité à l’égard des pays en développemen
 - INDICATEUR 5.1 : Taux d’autofinancement des établissements culturels - INDICATEUR 5.2 : Ratio d’efficience du réseau de coopération et d’action culturelle
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Solidarité à l’égard des pays en développement Programme n° 209 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1697,7 +1645,6 @@ En 2007, le programme 209 « solidarité à l’égard des pays en développemen
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2007 Solidarité à l’égard des pays en développement CRÉDITS DU PROGRAMME Programme n° 209 61 -->
 
 <!-- tableau id=p061-t254 pages=61 lignes="Prévision LFI 2007|Consommation 2007" -->
 - **Titre** : 2007 / CRÉDITS DE PAIEMENT
@@ -1724,7 +1671,6 @@ En 2007, le programme 209 « solidarité à l’égard des pays en développemen
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Solidarité à l’égard des pays en développement Programme n° 209 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ##### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1771,7 +1717,6 @@ En 2007, le programme 209 « solidarité à l’égard des pays en développemen
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2007 Solidarité à l’égard des pays en développement CRÉDITS DU PROGRAMME Programme n° 209 63 -->
 
 ##### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -1792,7 +1737,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Solidarité à l’égard des pays en développement Programme n° 209 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p064-t237 pages=64 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1833,7 +1777,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2007 Solidarité à l’égard des pays en développement CRÉDITS DU PROGRAMME Programme n° 209 65 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1876,7 +1819,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Solidarité à l’égard des pays en développement Programme n° 209 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p066-t137 pages=66 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
@@ -1916,7 +1858,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 209 Solidarité à l’égard des pays en développement 67 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1949,7 +1890,6 @@ Action n°05 (43,55%)
 Action n°06 (3,73%)
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Solidarité à l’égard des pays en développement Programme n° 209 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ##### PRÉSENTATION DU PROGRAMME
 
@@ -1968,7 +1908,6 @@ ACTION n° 05 : Participation aux débats sur les enjeux globaux et aux disposit
 ACTION n° 06 : Aide aux populations touchées par les crises
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 209 Solidarité à l’égard des pays en développement 69 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2006,7 +1945,6 @@ Source des données : Déclaration d’Aide Publique au Développement (APD) fra
 Source de données : Institut des Statistiques de l'Unesco (ISU) pour les réalisations, documents nationaux et bureau régional de l’UNESCO (Pôle de Dakar)  pour les prévisions et les cibles Commentaires techniques : (*) L’ISU fournit les données statistiques avec un décalage de deux ans. Les données 2006 (rentrée scolaire 2005-2006) et 2007 ne sont pas encore publiées
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Solidarité à l’égard des pays en développement Programme n° 209 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -2030,7 +1968,6 @@ Les actions de Solidarité à l’égard des pays en voie de développement men�
 Source des données : Banque mondiale. Commentaires techniques : La Banque mondiale détermine l’allocation de ressources en faveur des pays bénéficiaires de son guichet concessionnel en référence à un indice, le CPIA (Country performance and institutional assessment), qui comprend quatre composantes. Cet indicateur repose sur la composante « gestion publique et institutions » qui prend en compte les critères suivants : droits de propriété et règles de gouvernance, qualité de la gestion budgétaire et financière ; efficience de l’utilisation des recettes ; qualité de l’administration publique ; transparence, « redevabilité », corruption dans le secteur public. Les données CPIA ont été rendues publiques pour la première fois pour l’année 2005. Il a été décidé pour le projet annuel de performance (PAP) 2007 de présenter les indices CPIA pour un échantillon de six États sub-saharien dans lesquels la France intervient de façon préférentielle en matière de gouvernance. (*) Les données 2007 ne sont pas encore disponibles.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 209 Solidarité à l’égard des pays en développement 71 -->
 
 ##### INDICATEUR 2.2 : Part des projets associant des ONG françaises à des partenaires étrangers non gouvernementaux
 
@@ -2065,12 +2002,10 @@ Source des données : DGCID. Commentaires techniques : L’indicateur tient comp
 Le rôle de la France est d’accompagner l’évolution démocratique des sociétés fragilisées par des conflits ethniques, religieux ou politiques. Cette consolidation de l’Etat de droit passe notamment par le soutien du MAEE à l’amélioration de la gouvernance et par un appui solide aux actions menées par les organisations non gouvernementales des pays en voie de développement.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Solidarité à l’égard des pays en développement Programme n° 209 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 En matière d’amélioration de la gouvernance dans certains pays : En République Centre Africaine (RCA), l’indice CPIA était de 2,2 en 2005 et en 2006. Dans ce pays, les axes principaux de notre intervention sont la reconstruction de l’État (gouvernance démocratique et réforme des politiques publiques), le renforcement de l’ancrage régional (notamment par la dynamisation de la Francophonie) et la promotion des droits de l’homme ainsi que la réalisation de projets de terrain de lutte contre l’extrême pauvreté, en partenariat avec la société civile. En matière de projets associant des ONG françaises à des partenaires étrangers non gouvernementaux : Le Ministère des Affaires étrangères et européennes a clairement affiché depuis 2 ans une volonté de soutenir l’action des ONG françaises dans un souci permanent de renforcement des sociétés civiles du sud et a beaucoup communiqué sur ce point dans son dialogue avec les ONG. Il a également durci ses critères de sélection des projets, ce qui explique que la réalisation 2007 ait été supérieure à la prévision (PAP 2007). Ce travail se poursuivra en 2008 et permettra d'atteindre progressivement l'objectif de 90 %. Les 10 % restants correspondent à des actions de sensibilisation de l'opinion publique en France, de plaidoyer international ou de terrain menés dans des pays en crise ou post-crise où la société civile est quasi inexistante (Afghanistan notamment). Au Sénégal, le Ministère des Affaires étrangères a consacré plus de 5,5 millions d’euros depuis 10 ans au financement de projets de terrain portés par des Associations de Solidarité Internationale françaises, en partenariat avec des organisations de la société civile sénégalaises. Chaque année, en moyenne 5 nouveaux projets sont cofinancés pour un montant total de plus de 600.000 € . En 2007, ce dispositif a notamment permis la mise en place d’un dispositif de formation des artisans et apprentis aux métiers du bois et du fer (avec La Kora), le renforcement institutionnel d’organisations paysannes et d’appui au secteur de l’élevage (AVSF), le soutien de l’intervention du Samu social auprès des enfants des rues… Les programmes concertés pluri-acteurs sont une parfaite illustration des actions portées par des ONG françaises dont le but principal est le renforcement des sociétés civiles du sud : ainsi au Maroc, en Algérie, en Guinée, au Congo ou au Cameroun, ce sont plusieurs dizaines voire centaines d’ONG locales de toutes tendances et composition (associations, syndicats, organisations professionnelles..) qui sont partie prenante à ces projets et qui participent pleinement à toutes les instances de gouvernance du programme. Le but est d’offrir à ces partenaires un cadre de travail concerté, de renforcer leur mise en réseau, de leur permettre d’élaborer des positions et des projets communs et d’être ainsi en capacité de dialoguer avec leurs pouvoirs publics sur les politiques publiques de leur pays. En matière d’efficience de la procédure de financements des projets de coopération des ONG françaises soutenues par le MAEE : 1er sous-indicateur : Pour améliorer sa performance, le Département informe les ONG déposant des dossiers de financement sur la décision et le montant accordé le plus rapidement possible. Le délai moyen d’instruction est de 3 mois en moyenne. Il a pu être maintenu à trois mois malgré une hausse (de + 43%) des projets déposés en 2007 grâce à des gains de productivité, une plus grande fluidité dans les modalités d’instruction et de décision et un pilotage général accru. Compte-tenu des procédures nécessaires à une instruction rigoureuse des projets soumis, ce délai peut difficilement être réduit davantage. 2ème sous-indicateur : La Direction Générale de la Coopération Internationale et du Développement procède à une sélection en amont des projets en préparation chez les ONG. Grâce aux contacts téléphoniques, à l’information sur les priorités du MAEE pour l’année en cours et aux réunions de travail en amont, peu d’ONG présentent des dossiers sans vérifier au préalable leur éligibilité par-rapport aux choix sectoriels et géographiques. Ceci permet de réduire le nombre de dossiers soumis et explique le taux élevé de projets retenus sur le nombre de projets reçus. Au regard du réalisé 2007, il convient d’ajuster la cible. 3ème sous-indicateur : La Direction Générale de la Coopération Internationale et du Développement a mis en place depuis plusieurs années des processus exigeants d’évaluation des projets cofinancés. Les projets les plus importants sont évalués à un rythme triennal (c’est à dire en fin de phase d’une durée généralement de 3 ans). Les Conventions-programmes, Programmes concertés pluri-acteurs (PCPA) et Programmes inter-associatifs (PIA) obligent contractuellement à une évaluation finale. Enfin, toute nouvelle phase de financement d’un projet, quel qu’en soit le montant, doit impérativement  avoir donné lieu à une évaluation de la phase précédente et à une analyse de l’impact du projet par rapport aux objectifs visés. L’évaluation est un processus qui demande l’acquisition de techniques et d’une méthodologie rigoureuse que les ONG maîtrisent de mieux en mieux car elles ont compris l’enjeu de cet exercice. Les évaluations de projets sont donc de plus en plus nombreuses, de plus en plus rigoureuses et la DGCID intensifie son degré d’exigence dans ce domaine vis à vis des ONG dont elle soutient l’action dans un souci d’une meilleure lisibilité de l’action non-gouvernementale. La cible devrait être revue, compte tenu du réalisé 2007. OBJECTIF n° 3 : Promouvoir le développement par la culture, la formation et la recherche
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 209 Solidarité à l’égard des pays en développement 73 -->
 
 ##### INDICATEUR 3.1 : Nombre d’élèves et d’étudiants inscrits dans les sections scolaires bilingues, dans les filières universitaires francophones et dans les établissements culturels
 
@@ -2090,7 +2025,6 @@ En matière d’amélioration de la gouvernance dans certains pays : En Républi
 Sources des données : Services de coopération et d’action culturelle et des EAF Commentaires techniques : Par enseignement  bilingue, on entend un enseignement d'une ou plusieurs Disciplines Non Linguistiques (DNL) en langue française dans un pays où le français n'est pas la langue officielle d'enseignement. A noter que les établissements relevant de l'Agence pour l’Enseignement Français à l’Etranger ne sont pas concernés. Par section bilingue, on entend un cursus (plusieurs niveaux successifs, par exemple dans le système français : 6ème, 5ème, 4ème...) qui dans un même établissement propose au moins une DNL en français. Dans le cadre des travaux préparatoires au PLF 2008, il a été accepté d’écarter la notion de « section » de cet indicateur afin de ne plus comptabiliser que le nombre d’élèves, et ce en raison de la difficulté d'une définition unique de la "section". Filières universitaires francophones et Etudiants inscrits. Les «filières francophones d’enseignement supérieur » sont des formations supérieures menant en principe à une « co-diplomation », implantées au sein d’une institution locale et dont les enseignements sont dispensés intégralement ou partiellement en français dans des pays où il n’est pas la langue dominante pour l’enseignement supérieur. Les données en réalisé 2007 font apparaître un chiffre inférieur aux prévisions, en raison d’un mode de calcul différent, d’un périmètre plus restreint et également d’un nombre de fermetures de filières conséquent (le Département ayant en effet souhaité procéder à des fermetures de filières qui ne remplissaient pas complètement les critères académiques requis). Ainsi, les données du réalisé 2005 et 2006 englobaient les filières d’enseignement supérieur bilingues, tandis que les données 2007 ne concernent plus que les filières d’enseignement supérieures totalement ou partiellement francophones, et qui débouchent strictement sur une double diplomation et non plus une simple certification. Pour cette raison, à périmètre constant la donnée du réalisé 2007 serait de 27 filières. Il en va de même pour le nombre d’étudiants inscrits : à périmètre constant le réalisé 2007 serait de   1715 étudiants. Enfin, il convient de préciser que les prévisions du PAP 2007 auraient dû être de 20 filières et 1800 étudiants et les cibles 2008 respectives de 20 filières et 1600 étudiants Les établissements culturels sont des structures dotées de l'autonomie financière qui ont une vocation dans le domaine linguistique au sens de l'arrêté de 30 avril 1999, mis à jour chaque année. S’y ajoutent les 5 établissements binationaux (Guinée Conakry, Guinée-Bissao, Mozambique, Namibie, Niger). Cela n'inclut pas les Alliances françaises. Les élèves inscrits sont les élèves ayant payé leur inscription. On considère que l'établissement est fermé au 1er janvier de l'année N si aucune subvention ne lui ait versée au cours de l'année N. Ainsi l’écart de 1 entre le réalisé 2007 et le réalisé 2006 marque la fermeture du CCF de Lagos. Le chiffre du réalisé 2005 de 107 829 élèves est issu de documents budgétaires (décisions modificatives) qui restent des documents prévisionnels. En revanche, le chiffre de 181 295 inscriptions est un chiffre réalisé, à mettre en rapport avec le réalisé de l’exercice 2006 (146 037) qui faisait déjà apparaître une nette progression par rapport à l’exécuté 2005. La tendance ascendante s’est confirmée en 2007, grâce notamment à la communication en 2007 de résultats par des postes n’ayant pas répondu en 2006 (Tunisie : 12.786 inscriptions), à la reprise progressive des cours dans les établissements d’Algérie et aux excellents résultats en 2007 des réseaux marocain (+3000), turc (+5600), cambodgien (+11000) et indonésien (+2500). Il serait sans doute opportun, à la lumière de ces résultats, de rectifier à la hausse la cible 2008 et de l’amener à 180 000 inscriptions.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Solidarité à l’égard des pays en développement Programme n° 209 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ##### INDICATEUR 3.2 : Nombre de candidats aux certifications et tests de langue française
 
@@ -2130,7 +2064,6 @@ Sources des données : Centre international d’études pédagogiques (CIEP) et 
 Sources des données : EGIDE Commentaires techniques : L’indicateur est calculé en divisant le nombre de projets éligibles les mieux notés par le nombre total de projets éligibles. L'objectif affiché dans le cadre du programme 209 - pour les pays d'Afrique et d'Asie du Sud-Est - est de promouvoir la recherche pour le développement et la formation par la recherche, ainsi que de permettre aux pays émergents de la zone géographique concernée de rejoindre rapidement le peloton des pays industrialisés. Ainsi, les Partenariats Hubert Curien sont des programmes destinés à soutenir la mobilité des chercheurs entre deux pays, et plus particulièrement celle des jeunes chercheurs. Ces programmes sont d'autant plus appréciés de nos partenaires qu'ils permettent à leurs équipes de recherche de s'ouvrir à l'international avec peu de moyens. Ils sont cofinancés à parité sur la base d'arrangements administratifs intergouvernementaux.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 209 Solidarité à l’égard des pays en développement 75 -->
 
 Cet indicateur reflète la qualité des demandes reçues par le MAEE et la forte compétitivité des équipes en lice pour les programmes Hubert Curien ainsi que l’attractivité de ces programmes de mobilité. L’indicateur est fortement corrélé à la qualité des dossiers scientifiques déposés. De nombreux pays du programme ne sont pas couverts, ne bénéficiant pas de programmes conjoints de recherche. En outre, beaucoup de ces programmes sont biennaux. En 2007, les 20 pays concernés étaient : Afrique du Sud, Algérie, Argentine, Brésil, Chili, Chine, Colombie, Egypte, Iran, Liban, Macédoine, Maroc, Mexique, Monténégro, Serbie, Thaïlande, Tunisie, Turquie, Venezuela et le Vietnam. ANALYSE DES RÉSULTATS
 
@@ -2141,7 +2074,6 @@ Un volet caractéristique de la politique française d’aide publique au dével
 Concernant les cours de langue dans les établissements culturels, une remarquable hausse est enregistrée dans les établissements du Maghreb et notamment au Maroc, avec plus de 60.000 étudiants inscrits dans les 8 établissements à autonomie financière en 2007, en hausse de près de 10%, en particulier à l’Institut Français de Casablanca (26.000 inscrits). Il faut également relever les scores élevés des Centres Culturels de Phnom Penh et du Caire, comptant respectivement 17.000 et 13.500 inscrits. L’objectif d’une progression du nombre de candidats aux certifications et tests de langue française  de 5 % fixée antérieurement a été largement dépassé, notamment grâce à la montée en puissance du DELF scolaire et des tests (TEF et surtout TCF). La généralisation du DELF et du DALF, adossés au cadre européen de référence pour les langues depuis 2005, qui se substituent progressivement aux diplômes propres à l’Alliance française est profitable à une meilleure lisibilité des résultats de l’apprentissage du français langue étrangère (FLE) hors cadre scolaire (dans le supérieur ou en formation continue). La création d’un nouveau DELF pour jeunes enfants, actuellement expérimentée, devrait permettre de continuer à progresser dans les mêmes proportions qu’en 2007. Il est à souligner que la procédure CEF a eu un impact sur le nombre de candidats au TCF dans les pays concernés. Au Mexique, le Centre culturel et de Coopération (fusion du SCAC et de l’EAF) a adopté une stratégie à plusieurs volets : d’une part, le nombre de centres d’examen DELF-DALF et TCF est passé de 34 en 2006 à 36 en 2007 (et la prévision pour 2008 est de 50).  D’autre part, la relance de la coopération avec la direction des enseignements de la Chambre de Commerce et d’Industrie de Paris va permettre la mise en place des diplômes délivrés par cette institution, plus qu’anecdotique jusque là (1 en 2006 et 2 en 2007). Enfin, le DELF junior et le DAPEFLE (diplôme pour enseignants de français) se développent rapidement. Ces efforts portent également leur fruit en termes d’autofinancement du CCC et des Alliances concernées. En chiffre, le nombre d’inscrits aux examens (DELF, DALF, TCF, DAPEFLE et CCIP) est passé de 4644 en 2006 à 5941 en 2007. Il devrait progresser d’au moins autant en 2008. Nombre d’étudiants étrangers inscrits en master et doctorat de l’enseignement supérieur français : Les mesures adoptées récemment notamment dans le cadre du dernier séminaire gouvernemental sur l’attractivité de la France, commencent à produire leurs effets et concourent à l’attractivité de notre pays comme espace de formation des jeunes élites mondiales. On peut retenir parmi ces dispositifs la charte de qualité pour l’accueil des boursiers du gouvernement français, l’allègement des mesures administratives liées à l’entrée au séjour et à l’emploi des étudiants étrangers en France, introduit par la loi du 24 juillet 2006 et enfin le lancement de CampusFrance, agence pour la mobilité internationale universitaire et scientifique. Ainsi, l’augmentation des espaces CampusFrance actuellement au nombre de 104 dans 74 pays et plus particulièrement l’accroissement des espaces à procédure CEF, aujourd’hui au nombre de 27 permettent de renforcer la promotion des études en France, l’accueil et l’orientation des étudiants étrangers et de leur offrir un parcours de qualité. Le nombre total d’étudiants étrangers inscrits dans les universités françaises a chuté de 1% entre 2005 et 2006, cependant cette baisse porte sur le niveau Licence, les niveaux Maîtrise et Doctorat ayant quant à eux progressé de près de 5%, étant en cela conforme aux priorités gouvernementales. Si cette hausse se poursuit en 2007 dans les mêmes proportions, on peut à ce stade estimer que le nombre d’étudiants issus des pays en développement sera supérieur à 93 500 en 2007. La progression des étudiants issus des pays cibles : Brésil, Inde, Chine, Mexique et Russie, devrait quant à elle se poursuivre (pratiquement + 13% entre 2005 et 2006), ces pays faisant l’objet d’attention particulière notamment dans le cadre de partenariats avec les entreprises privées comme Thalès, France Telecom et selon les recommandations de l’IMINIDCO. Par ailleurs, il est semble-t-il important de mentionner les échanges dynamiques qui existent avec l’Asie. Ainsi, le nombre d'étudiants chinois en France s'élevait à près de 18 000, contre 16 500 en 2006. Compte tenu de l'émergence de l'économie chinoise et de ses capacités de R&D, cette progression s'inscrit dans une tendance durable (+330% au cours des 6 dernières années). Nos actions s’appuient sur un dispositif de promotion de l’enseignement supérieur français ainsi que sur un programme de bourses dynamique. La Chine constitue un champ d’expérimentation pour de nouveaux programmes, comme par exemple celui des bourses d’entreprises Thales qui suscitent un grand intérêt auprès des étudiants chinois et de prestigieuses universités. En 2007, 912 étudiants ont bénéficié d'une bourse du gouvernement français (dont près de 50% en sciences ou ingénierie et 90% au niveau master ou doctorat).
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 209 Solidarité à l’égard des pays en développement 77 -->
 
 Le nombre d‘étudiants indiens en France en 2007/08 est de 1700, dont 601 dans les universités françaises et établissements dépendants de l’Education nationale. 65% sont au niveau master et doctorat, dans les disciplines sciences fondamentales pour 30%,  sciences de la vie pour 8% et pour la filière de la santé 6%. Le poste mène une politique volontariste pour renforcer l’attractivité des universités françaises auprès des étudiants indiens notamment en privilégiant, en matière de  bourses, l’excellence et les filières des sciences et de la gestion (23% des bourses sont accordées à des étudiants de haut niveau préparant  un 3ème cycle ou à des post doctorants). En 2007, une « semaine de l’enseignement supérieur du français » a été organisée avec le concours d’EduFrance. Cette campagne a contribué à accroître encore l’attractivité vers la France des meilleurs étudiants indiens. Enfin, un accord franco-indien pour la reconnaissance mutuelle des masters et doctorats devrait être mis en place en 2008. Ce projet permettrait de fluidifier encore davantage les échanges en facilitant les équivalences. Au Mexique, le nombre d’étudiants partant étudier en France est passé de 1883 en 2005 à 2007 en 2006 et à 2178 en 2007 (pour une population totale de 107 millions d’habitants dont 2,4 millions d’étudiants). La refonte de la carte des espaces CampusFrance au Mexique (un bureau national et 5 espaces régionaux à partir de mars 2008), la mise au point d’un annuaire des filières co-diplômantes ainsi que leur augmentation récente (deux créées depuis le 1er janvier 2008 grâce aux efforts menés en 2007), la création en cours d’un réseau doctoral et  les nouveaux partenariats publics-privés en matière de doctorants devraient permettre une augmentation substantielle de ces chiffres en 2008. Qualité des projets éligibles aux programmes scientifiques bilatéraux : Les résultats atteints en 2007 font apparaître une progression de 6,3 % par rapport à la prévision 2007. Ces chiffres confirment ainsi l’attractivité constante et croissante de ce programme pour les pays de la zone 209. La croissance de l’indicateur traduit l'augmentation continue de la qualité des équipes de recherche des pays de la zone concernée. Pays à fort potentiel scientifique, la Croatie se donne les moyens de progresser dans ce domaine et recherche activement les opportunités de faire valoir ses laboratoires et ses chercheurs sur la scène internationale. Le Programme Hubert Curien "Cogito" se révèle être un outil apprécié. Les appels à projets sont émis tous les deux ans et une progression est perceptible entre les appels 2004 et 2006. Si le nombre de projets soumis ne varie pas (31 déposés en 2004 et 30 en 2006, pour 13 et 14 retenus), la qualité progresse considérablement : en 2004, 7 étaient classés A1 (note maximale) et le classement descendait jusqu'à D, tandis qu'en 2006, 14 étaient classés A1, avec un classement qui ne descend que jusqu'à B. La progression qualitative des projets soumis est donc réelle, augmentant la crédibilité internationale et bilatérale du programme. En Afrique du Sud, le niveau élevé des établissements de recherche, l'implication du Ministère des Sciences et Technologie sud-africain et la forte présence scientifique française dans le pays permettent la mise en place de nombreux projets de recherche conjoints, qui favorisent la mobilité des chercheurs. 11 projets soutenus au titre du programme Hubert Curien ont vu le jour entre 2005-2007 (142 depuis 1997) et 2 programmes d'excellence dans les domaines des sciences et technologie (S&T) de l'eau et S&T de l'Information et la Communication ont été lancés en 2007. OBJECTIF n° 4 : Faire valoir les thèses françaises en matière de développement durable et de biens publics mondiaux au sein des organisations et des conférences internationales
 
@@ -2161,7 +2093,6 @@ Le nombre d‘étudiants indiens en France en 2007/08 est de 1700, dont 601 dans
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Solidarité à l’égard des pays en développement Programme n° 209 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 Sources des données : Base de données du Comité d’aide au développement  (CAD) de l’OCDE. Commentaires techniques : (*) Les prévisions 2007 ont été révisées à la hausse dans le PAP 2008. Les données ne seront disponibles qu’en décembre 2008 lorsque le CAD de l’OCDE aura établi la synthèse des données de tous les bailleurs. ANALYSE DES RÉSULTATS
 
@@ -2180,7 +2111,6 @@ Les données 2007 ne sont pas encore disponibles. L’analyse porte sur les rés
 Sources des données : Établissements culturels et DAF. Commentaires techniques : Numérateur : Le chiffre d'affaires, soit les ventes de biens et services et produits divers provenant de l'activité courante hors dotations de fonctionnement (titre 3) et d’intervention (titre 6) versées par le MAEE. Dénominateur : Les charges de fonctionnement courant, soit les charges salariales des recrutés locaux, achats divers, charges locatives, dépenses d'énergie, etc. auxquelles on ajoute les charges salariales des expatriés. Les établissements culturels sont les établissements dotés de l'autonomie financière (EAF). C'est le décret de 1976 pose le principe fondamental des autonomies financières dont la mission est "la diffusion de la langue et de la culture française, au dialogue et aux échanges entre la culture française et la (ou les) culture(s) du pays d'accueil, à la diffusion de l'information et de le documentation sur la France et à la promotion des biens culturels français". Tout ceci figure dans la M 9 - 7.(instruction codificatrice qui réglemente les établissements ou organismes de diffusion culturelle à l'étranger). La liste des établissements est fixée par le décret de 1999, revu en 2002. Les Alliances françaises ne sont pas concernées par cet indicateur. Il convient, dans l'interprétation de cet indicateur, de tenir compte de la diversité des domaines de compétence des établissements culturels. En particulier, les centres culturels et de coopération linguistique (CCCL) et les centres culturels et de coopération (CCC) mettent en oeuvre des actions régaliennes dans les domaines linguistique, universitaire, audiovisuel, etc. dont certaines n'ont pas vocation à s'autofinancer.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 209 Solidarité à l’égard des pays en développement 79 -->
 
 ##### INDICATEUR 5.2 : Ratio d’efficience du réseau de coopération et d’action culturelle
 
@@ -2198,7 +2128,6 @@ Sources de données : DAF,DCM, DGCID et réseau d’action et de coopération cu
 Assurer un service de coopération et d’action culturelle efficient et de qualité, c’est avant tout développer la culture du résultat et le suivi de la performance. C’est également dynamiser les effets de levier, en favorisant notamment la recherche de cofinancements. Taux d’autofinancement des établissements culturels: Ce taux, bien supérieur aux prévisions, est à mettre en parallèle avec les très bons résultats constatés dans le domaine des inscriptions aux cours de langue (cf Indicateur 3.1), lesquels ont un impact direct et logique sur le taux d’autofinancement des établissements qui ont su générer des recettes supplémentaires tout en contenant leurs dépenses de fonctionnement. Ainsi, la prévision initiale de 32,5%, déjà actualisée à hauteur de 35% lors de la rédaction du PAP 2008 a-t-elle pu être dépassée pour atteindre 37,83%, chiffre traduisant les efforts sans cesse renouvelés des établissements du programme 209 et notamment de la ZSP pour trouver des cofinancements et partenariats pour financer leurs activités. Il convient, à cet égard, de noter le taux d’autofinancement global des instituts français de Casablanca (84,6%, en raison du grand nombre d’élèves inscrits aux cours), d’Alger (72,2%), d’Istanbul (65,8%) ou de Pékin, (62,5%), en remarquant, dans ce dernier cas, qu’un établissement ne dispensant pas de cours de langue peut trouver d’autres financements pour se donner les moyens nécessaires à son activité culturelle.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Solidarité à l’égard des pays en développement Programme n° 209 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 Ratio d’efficience du réseau de coopération et d’action culturelle : Pour les cinq pays retenus, le ratio d’efficience sans les cofinancements s’élève à 60,2 %. Il monte à 89,2 % en tenant compte des cofinancements (53 millions d’euros). Ces résultats doivent être nuancés d’une part,  parce que le panel est trop étroit et d’autre part, car les pays retenus ne sont pas représentatifs de l’ensemble des pays du programme.
 
@@ -2215,7 +2144,6 @@ Dans le cadre du plan d’action franco-thaïlandais 2004-2008 signé par les de
 La coopération franco-mexicaine, qui fait du cofinancement le principe structurel du partenariat qu’elle initie et entretient, a atteint en 2007 un ratio moyen de 11€ levés pour 1€ de crédits engagés. Les services de coopération et d’action culturelle au Mexique sont particulièrement attentifs à la mise en place d’une culture de la performance et du résultat. A cet effet, le Centre de Coopération Culturelle suit une batterie d’outils liés au contrôle de gestion permettant de mesurer le rapport qualité/coût des 15 objectifs qui structurent sa programmation depuis fin 2007. Cette mesure opère par cinq indicateurs : appropriation par les partenaires, cofinancement, communication, délais et montant des décaissements/budget programmé, coût analytique (T2 + T3 + T6 + auto- et cofinancements).  L’ambition est de connaître l’efficience réelle et ainsi d’opérer des choix politiques fondés sur le rapport investissements/impact/intérêt de la France à moyen et long terme. Ces outils seront opérationnels à l’été 2008 et participent de l’amélioration du pilotage et de l’efficience dans la gestion des crédits octroyés au poste et plus largement au MAEE.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 81 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2269,7 +2197,6 @@ Observations : La restitution des consommations d’AE en 2007 dont dispose le M
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p082-t302 pages=82 -->
 - **Titre** : Autorisations d’engagement Crédits de paiement
@@ -2310,7 +2237,6 @@ Observations : La restitution des consommations d’AE en 2007 dont dispose le M
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 83 -->
 
 <!-- tableau id=p083-t113 pages=83 -->
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
@@ -2343,7 +2269,6 @@ Le rapport entre la consommation et la répartition initiale du plafond d’empl
 MP : ministre plénipotentiaire
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 CAE : conseiller des affaires étrangères SAE : secrétaire des affaires étrangères ASIC : attaché des systèmes d’information et de communication SCH : secrétaire de chancellerie SESIC : secrétaire des systèmes d’information et de communication ADJCH : adjoint de chancellerie ADJTEC : adjoint technique Par catégorie d’emplois : Les effectifs titulaires et CDI à l’administration centrale (catégorie G1) sont inférieurs de plus de 100 ETP à la répartition initiale du plafond d’emploi (soit une consommation de la dotation à hauteur de 96,8%), en particulier sur les programmes 105 et 151 ; en revanche, les programmes 185 et 209 emploient un nombre plus important de titulaires que ce qui était anticipé au moment de la construction du plafond d’emploi, et que ce qui figure dans la LFI 2007. La Direction des ressources humaines envoie des agents en renfort temporaire dans les postes à l’étranger pour pallier les vacances exceptionnelles de poste ou faire face à un surcroît temporaire de travail. Du fait de contraintes de gestion, ces ETPT sont décomptés en catégorie G1 (administration centrale). Un décompte dans la bonne catégorie accentuerait la sous-consommation de la catégorie G1 et la sur-consommation de la catégorie G2.
 
@@ -2362,7 +2287,6 @@ CAE : conseiller des affaires étrangères SAE : secrétaire des affaires étran
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 85 -->
 
 La consommation de militaires hors budget, catégorie G4, (coopération militaire et de défense, gendarmes gardes de sécurité) est extrêmement proche de la répartition initiale du plafond (soit une consommation de 99,8% de la dotation). Enfin, comme en 2006, la consommation d’agents de droit local (catégorie G5) est supérieure à la répartition initiale du plafond d’emploi (soit une consommation de 102,8% de la dotation) en raison d’une sur-évaluation de l’impact attendu du temps partiel. L’effectif permanent est cependant en nette décroissance au cours de l’année (de l’ordre de 110 ETP supprimés entre janvier et décembre). S’y ajoutent des vacations, partiellement saisonnières, qui représentent près de 4% de la consommation d’ETP de cette catégorie. La population d’ADL a diminué en 2007 en raison des externalisations de certains emplois et de la rationalisation du réseau (notamment en Amérique centrale et en Afrique). La surconsommation est plus marquée aux programmes 105 et 151, elle est inexistante au programme 185 et le programme 209 est en sous-consommation ; au-delà des questions de calibrage au moment du passage à la LOLF (et donc de l’intégration dans les effectifs budgétaires d’une population précédemment rémunérée sur des crédits de fonctionnement des services), des transferts sont intervenus à la faveur de mutualisations de moyens des services, le plus souvent vers le programme 105 (pool de chauffeurs, services administratifs et financiers uniques etc) depuis les autres programmes. Ce mouvement de transfert a vocation à se poursuivre. Certains agents (agents de service, d’accueil …) sont partagés entre les différents ministères au sein d’une même ambassade. Les quote-parts de ces personnels de droit local pris en charge par d’autres ministères sont de l’ordre d’une centaine en 2006 et d’environ 70 en 2007.
 
@@ -2397,7 +2321,6 @@ La LFI 2007 pour le Ministère des affaires étrangères et européennes était 
 - transfert vers le Ministère de l’intérieur au titre des dépenses de fonctionnement du cabinet du Ministère de l’immigration, de l’intégration, de l’identité nationale et du co-dévelopement : - 0,85 M€.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 - fonds de concours perçus au titre du programme Phare sur le programme 185 : + 0,40 M€.
 
@@ -2430,7 +2353,6 @@ Selon les catégories d’emplois LOLF, la prévision d’exécution du T2 est e
 - Le mécanisme coût-vie : ce dispositif, destiné à corriger les effets de l’inflation, a engendré une dépense supplémentaire de 1,77 M€ en 2007. Le mécanisme « coût-vie » est destiné à compenser, dans la limite des moyens disponibles, l’inflation constatée l’année N-1 dans les pays disposant d’un cadre salarial fixé en monnaie locale. L’importance de ce chiffre s’explique par la reprise générale de l’inflation comme par l’augmentation du nombre de postes éligibles à ce mécanisme ; cette mesure était, dans la LFI 2007, budgétisée à hauteur de 0,70 M€.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 87 -->
 
 - Les revalorisations individuelles (au titre de l’ancienneté ou du mérite) sont le second facteur d’augmentation des salaires en 2007 : + 0,81 M€ ; cette mesure était, dans la LFI 2007, budgétisée à hauteur de 0,44 M€.
 
@@ -2469,7 +2391,6 @@ Pour pallier les erreurs de calibrage, entre les programmes, rencontrées en 200
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Les coûts moyens ministériels ont peu varié entre 2006 et 2007, de –1,04 %  (catégorie G5) à +2,74 % (catégorie G3). Pour mémoire, le coût moyen des agents de droit local intègre le coût des prestations sociales (charges patronales et indemnités de fin de fonction).
 
@@ -2499,7 +2420,6 @@ La consommation des crédits du titre 2 s’établit à 99,58 % des crédits ouv
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 89 -->
 
 <!-- tableau id=p089-t137 pages=89 -->
 - **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
@@ -2533,7 +2453,6 @@ Le ratio RH a été élaboré en 2006 dans le cadre d’un groupe de travail de 
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Les corrections apportées en cours d’année aux erreurs d’imputation de certains agents en paie entre les différentes catégories d’emplois (notamment les catégories G1et G2) sont à l’origine de l’essentiel des écarts constatés entre 2006 et 2007. Le coût moyen de ces catégories se trouve à un niveau plus cohérent avec le coût moyen de ces mêmes catégories dans les autres programmes. Il est toutefois à noter que le coût moyen de la catégorie G2 du programme 209 reste structurellement supérieur à celui des programmes 151 et 185 (pays non-OCDE et conditions de vie plus difficiles, entraînant des indemnités de résidence plus élevées). Concernant la catégorie G3, le coût moyen tient compte pour la première fois cette année de la pondération des différentes populations au sein de cette catégorie, aux éléments salariaux très hétérogènes (CDD en administration centrale, CDD à l’étranger, volontaires internationaux…). Le coût moyen de cette catégorie est près de deux fois supérieur à celui des programmes 105 et 151. Cela s’explique d’une part par le fait que la proportion de CDD à l’étranger est très nettement supérieure à celle des autres programmes (en particulier l’assistance technique) ; d’autre part par leur indice de rémunération (experts) et l’indemnité de résidence (pays difficiles) qui leur est attribuée, plus élevés que pour le reste du ministère.
 
@@ -2561,7 +2480,6 @@ Pour 2007, une enveloppe pour les mesures catégorielles de 3,8 M€ (hors CAS p
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 91 -->
 
 ##### CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS ET PRESTATIONS SOCIALES
 
@@ -2609,7 +2527,6 @@ Inter-Etats
 5%
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Un FSP mobilisateur est un projet mis en œuvre par les directions sectorielles, qui concerne la plupart du temps plusieurs pays. Le pourcentage de FSP mobilisateurs reste encore élevé cette année car il procède d’une démarche transversale notamment en faveur des ONG. Ainsi, 44% des FSP mobilisateurs mis en œuvre en 2007 l’ont été en faveur des ONG.
 
@@ -2636,7 +2553,6 @@ REPARTITION DES PROJETS FSP IMPUTES SUR 2007 PAR REGION
 La confirmation d’une vocation assez généraliste de notre aide dans une géographie choisie (en 2007, 49% de l’aide gérée par le MAEE a bénéficié aux pays d’Afrique sub-saharienne) s’accompagne aussi d’une évolution du prisme d’analyse qui voit la montée en puissance des questions globales (changement climatique, bio-diversité, lutte contre les pandémies, sécurité, immigration) et transversales (développement durable et gouvernance démocratique).
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 93 -->
 
 Promouvoir la langue française
 
@@ -2701,7 +2617,6 @@ Contribution à la gouvernance démocratique et à la consolidation de l'Etat de
 taux de décaissement des CP 2007 en fonction de l'année d'adoption du projet
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 \2. L’Agence française de développement (AFD) En AE, 194 178 666 € ont été notifiées à l’Agence.
 
@@ -2744,7 +2659,6 @@ Environnement et ressources naturelles
 L’Agence Française de Développement confirme en 2007 son rôle pivot en matière de mise en œuvre de politiques sectorielles en faveur de l’atteinte des OMD (éducation, santé, infrastructures concourant à la lutte contre la pauvreté) tout en concentrant son activité sur dons projets dans un nombre restreint de pays, maximisant ainsi le souci d’efficacité de nos concours. La totalité des crédits votés en LFI ont été versés, à savoir 163 M€. Ce montant a été porté à 239,3 M€, par adjonction de ressources issues de l’AFD (70,3 M€ issus du dividende 2006 de l’AFD et 6 M€ provenant de levée de provision). L’AFD en a consommé 220,8 M€.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 95 -->
 
 taux de consommation des CP versés en 2007
 
@@ -2818,7 +2732,6 @@ La totalité des crédits consacrés aux contributions volontaires ONU (réparti
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ##### LES BOURSES
 
@@ -2868,7 +2781,6 @@ Ces deux lignes (réparties sur l’action 4 dans les opérations de transfert e
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 97 -->
 
 <!-- tableau id=p097-t141 pages=97 -->
 - **Titre** : Pour les interventions sorties de crises 33 686 012 €
@@ -2890,7 +2802,6 @@ Ces deux lignes (réparties sur l’action 4 dans les opérations de transfert e
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p098-t170 pages=98 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -2921,7 +2832,6 @@ Ces deux lignes (réparties sur l’action 4 dans les opérations de transfert e
 Observations : La restitution des consommations d’AE en 2007 dont dispose le MAEE ne se superpose pas parfaitement à celle du système d’infomration, notamment en raison des opérations de retrait d’engagement. Il conviendrait donc de prendre en compte les restitutions d’AE et de CP qui sont données dans le tableau de suivi des crédits de paiements associés à la consommation des autorisations d’engagement modifié ci-dessous :
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 99 -->
 
 AE ouvertes en 2007 (**)
 
@@ -2984,7 +2894,6 @@ sur 2008
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ##### JUSTIFICATION PAR ACTION
 
@@ -3029,7 +2938,6 @@ Le principe de fongibilité a été utilisé pour augmenter les dépenses consé
 - Partenariat des forêts du Bassin du Congo 22-26 octobre : dossier de presse sur le thème du développement durable 500 invités. Publications : 71 titres publiés dont 44 dans les collections du ministère et 27 brochures grand public -Valorisation des stratégies et actions de la DgCiD
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 101 -->
 
 -Version papier et version électronique (mise en ligne sur le site internet du ministère) Internet : Alimentation du site internet du MAEE -Traduction des textes produits par la DDCiD en anglais, espagnol et allemand Evaluation
 
@@ -3072,7 +2980,6 @@ En 2007, le HCCI a connu une baisse de son activité compte tenu de la cessation
 Une imputation erronée a conduit à attribuer à cette action 1 394 512 € (CP) de crédits dédiés au FSP, ces dépenses concourant à des réalisations effectives prévues sur les actions 2 à 6.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Enfin, 962 825 € qui n’avaient pas été prévus lors de la programmation ont été consommés sur l’action 1 par les postes et les directions sectorielles pour diverses dépenses de fonctionnement comme des dépenses liées à la communication notamment.
 
@@ -3119,7 +3026,6 @@ Les AE négatives concernent des retraits d’engagements. Les 237 803 € (CP) 
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 103 -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -3165,7 +3071,6 @@ Dans les pays en voie de développement, la fusion de l’Alliance française et
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 La subvention pour charges de service public destinée à CulturesFrance au sein du programme 209 au titre de 2007 s'est élevée à 5 309 996 € (montant LFI déduction faite de la réserve de précaution). 3 539 997 € ont été versés et le reliquat, à savoir 1 769 999 €, bien qu’engagé en 2007 n’a été payé qu’au 31 janvier 2008 en crédits de reports, du fait de délais de paiement trop courts en fin de gestion. C’est la raison pour laquelle l’opérateur, en exécution de son budget 2007 dans sa partie ressources, affiche la totalité de la subvention MAEE sur le programme 209 qui a été engagée au titre de 2007, soit 5 309 996 €. L’écart de 410 €  (AE=CP) entre les chiffres du MAEE et la restitution Farandole, vient de commandes d’ouvrages effectuées par les postes et imputées à tort sur cette ligne.
 
@@ -3214,7 +3119,6 @@ Un nombre supérieur de bourses a été accordé en 2007 (+ 3 740 677 € par ra
 Cf.supra bourses
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 105 -->
 
 <!-- tableau id=p105-t169 pages=105 -->
 - **Titre** : TRANSFERTS AUX ENTREPRISES FSP
@@ -3246,7 +3150,6 @@ Les décaissements sur les projets FSP en action 2 ont été plus rapides que pr
 Les conditions de mise en œuvre d’opérations de transfert (organisation d’un festival culturel, missions archéologiques, partenariats hospitaliers…) dépendent assez fortement du domaine d’intervention. Ainsi, dans les domaines de la gouvernance et de la lutte contre la pauvreté, la mise en place peut prendre plus de temps du fait de la nécessité d’une coordination importante avec les autorités locales, de la sensibilité du sujet de l’opération aux périodes de crises ou de tensions politiques. A l’inverse, une opération dans le domaine culturel peut être plus aisée à organiser car moins sensible politiquement. Ces facteurs sont difficilement prévisibles au moment de la programmation, ce qui explique les des écarts entre prévision et réalisation, qui voit plus de crédits consommés sur l’action 2 (affirmation de la dimension culturelle du développement) et moins sur d’autres actions. Dans les grands pays émergents (Afrique du Sud, Brésil, Chine, Inde, Indonésie, Mexique), notre action en faveur de la langue française est, bien évidemment, étroitement associée à notre stratégie d’influence auprès des futurs décideurs, en faisant porter nos efforts sur la formation des élites, principalement dans l’enseignement supérieur. Une attention particulière a été donnée à la formation des professeurs de français et aux formations linguistiques liées au développement de nos échanges économiques et commerciaux. Dans les pays du Maghreb, au Liban, en Egypte, en Haïti et en Afrique subsaharienne francophone, ont été privilégiées les actions visant à faire du français la langue du développement économique et social et de l’intégration régionale, en particulier dans les domaines de l’éducation et de la formation. Cette priorité donnée à l’amélioration de l’enseignement du et en français est mise en œuvre par la création de pôles pédagogiques de référence qui permettent une meilleure formation des professeurs. Cette priorité est également donnée au développement d’un enseignement bilingue dans les pays du Maghreb en liaison avec nos réseaux scolaires, et, dans une moindre mesure, du Proche-Orient, ainsi qu’au Cambodge, au Laos et au Vietnam. Le soutien de la présence française dans le débat d’idées a été renforcé. Un fonds spécifique, le fonds d’Alembert, a permis de financer 27 projets de conférences et de colloques dans les pays du Sud. L’aide à la professionnalisation des acteurs de la chaîne du livre et au développement de la lecture publique s’est poursuivie. Ces actions reposent sur la conviction qu'il n'y a pas de dynamisme éditorial et de commerce du livre sans dynamisme de la lecture publique, et inversement. Ces actions ont permis la modernisation des médiathèques des établissements culturels et 70 ouvrages  publiés avec le soutien du Programme d’Appui à la publication (PAP). Dans les pays émergents, les évènements majeurs ont confirmé notre priorité de développer un partenariat avec des institutions locales.  L’exposition « Africa Remix » présentée à la Johannesburg Art Gallery et qui a attiré plus de 20 000 visiteurs, en est une parfaite illustration. Enfin l’organisation de la saison culturelle « Arménie mon amie » a permis à un très grand nombre de personnes de découvrir la richesse de la culture arménienne. En poursuivant le calendrier de ces saisons (Brésil, Russie, Turquie), la France montre ainsi tout son engagement en faveur de la diversité culturelle. Les subventions aux Alliances Françaises:
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p106-t577 pages=106 -->
 |  | AE | CP |
@@ -3265,7 +3168,6 @@ Dans les pays émergents, parallèlement à la création de deux nouvelles allia
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 107 -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -3312,7 +3214,6 @@ Les crédits consommés (947 757 € en AE 920 215 € en CP) au titre du soutie
 En 2007, Campus France a reçu du MAEE une subvention d’un montant total de 1 590 000 €:. Il s’agit du montant prévu par la convention signée entre l’opérateur et le MAEE, se répartissant entre le programme 185 (0,49 M€) et le programme 209 (1,1 M€, montant LFI déduction faite de la réserve de précaution). L’écart de 4 696 € entre la subvention versée à l’opérateur et la consommation provient de l’imputation erronée de quelques commandes par les postes sur cette ligne.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p108-t150 pages=108 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -3367,7 +3268,6 @@ Les PHC prévus initialement dans la rubrique « transferts aux autres collectiv
 Le rythme des décaissements a été un peu moins rapide que prévu. Plusieurs nouveaux projets FSP en 2007 ont vu le jour sur cette action :
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 109 -->
 
 A Madagascar par exemple, un nouveau projet FSP « Appui à la rénovation de l'enseignement supérieur (MADES)» a été lancé en 2007 pour un montant de 1 900 000 €. Un autre au Laos « Appui à l'enseignement supérieur médical » pour un montant de 1 950 000 €. Sur l’ensemble de l’action 3, ce sont, en réalité, 24 827 520 € de CP qui ont été consommée, au titre du FSP : 2 643 928 € ont été imputés dans la rubrique « transferts aux entreprises » et 22 183 592 € dans la rubrique « transferts aux autres collectivités ». Pour les AE, voir éléments transversaux. Les opérations de transfert hors FSP
 
@@ -3401,7 +3301,6 @@ Les AE négatives concernent des retraits d’engagements antérieurs. Les trans
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -3456,7 +3355,6 @@ Observations : La restitution des consommations d’AE en 2007 dont dispose le M
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 111 -->
 
 Par rapport aux prévisions, davantage de bourses ont été imputées sur l’action 4 (+ 9 964 564 € en CP). Cette hausse compense en fait la baisse « apparente » sur l’action 3. L’imputation par destination (bourse dans le domaine du développement durable, de la lutte contre la pauvreté…) a ici été privilégiée à l’imputation par nature (bourse de l’enseignement supérieur). Les missions et invitations
 
@@ -3485,7 +3383,6 @@ En 2007, les crédits dans le domaine de la coopération décentralisée ont not
 - Département de la Vienne : Projet de formation et d’appui institutionnel aux élus et responsables administratifs locaux. Renforcement des capacités locales (Burkina Faso) : 115 000 € - Ville de Paris : Phnom Penh, objectifs 2020, contributions à un développement urbain maîtrisé : 90 000 € - Région Auvergne : Appui du développement durable dans la région du Vakinankaratra (district d’Ambatolampy) à Madagascar : 110 000 € - Région Rhône Alpes : coopération décentralisée entre la ville de Lyon/Le Grand Lyon et la ville d’Erevan : 95 000 € - Département des Hautes-Pyrénées : Projet d’appui institutionnel et technique pour un développement durable du territoire de l’Association des Municipalités du Bassin Versant du Rio Santo Tomas (AMSAT) au Pérou : 50 400 € Le reste des crédits prévus pour la coopération décentralisée a été imputé sur d’autres actions (dans la rubrique « transferts aux autres collectivités ») à hauteur de 839 000 €.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p112-t169 pages=112 -->
 - **Titre** : TRANSFERTS AUX AUTRES COLLECTIVITÉS Le FSP
@@ -3524,7 +3421,6 @@ Des frais de gestion pour opérations de l’AFD ont été imputés à hauteur d
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 113 -->
 
 286 M€ ont été versés au fonds dont 11,250 M€ au titre du solde 2006, la différence avec les prévisions étant due à l’impact de la réserve de précaution. Le Fonds mondial de lutte contre le VIH-SIDA, la tuberculose et le paludisme a été créé en janvier 2002, pour augmenter considérablement les ressources visant à lutter contre trois des maladies les plus dévastatrices du monde, et pour diriger ces ressources vers les régions les plus nécessiteuses. En tant que partenariat entre gouvernements, société civile, secteur privé et communautés affectées, le Fonds mondial constitue une approche novatrice de financement international de santé. En tant que mécanisme financier, le Fonds mondial travaille en étroite collaboration avec des organisations multilatérales et bilatérales concernées par les questions de santé et de développement, pour s'assurer que les nouveaux programmes financés sont coordonnés avec ceux déjà en place. A titre d’exemple, on peut citer les programmes suivants :
 
@@ -3557,7 +3453,6 @@ Des frais de gestion pour opérations de l’AFD ont été imputés à hauteur d
 #### Asie du sud, Moyen-Orient et Afrique du Nord
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ## Destination des fonds par type de pathologie
 
@@ -3602,7 +3497,6 @@ Les crédits consacrés à l’aide alimentaire ont été utilisés dans leur to
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 115 -->
 
 ##### Répartition par zone géographique
 
@@ -3656,7 +3550,6 @@ ZONE ANMO ZONE AMERIQUE ZONE AFRIQUE DIVERS
 L’ensemble ces crédits ouverts au titre de la coopération avec les ONG a été consommé. Conformément aux orientations du CICID et aux engagements présidentiels de doublement des crédits d’APD mis en œuvre par les ONG, la coopération non-gouvernementale a été renforcée en 2007, l’AFD a été invitée, de son côté, à accroître de manière significative son soutien aux actions non-gouvernementales. Le dialogue politique entre la DGCID et les ONG françaises s’est poursuivi durant l’année 2007 à travers la Commission Coopération Développement, des concertations thématiques ont également été lancées dans le cadre de la révision de certaines stratégies sectorielles (éducation, genre, santé, climat…) enfin les ONG ont été plus étroitement associées à l’élaboration des Documents cadre de partenariat (DCP). Parallèlement et conformément aux recommandations des parlementaires et de la Cour des Comptes de nouvelles procédures de partenariat entre la DGCID et les ONG ont été initiées ou renforcées en 2007 :
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 - deux appels à initiatives ont ainsi été lancés en 2007 sur l’assainissement et le sida, priorités sectorielles de la DGCID ; deux nouveaux appels seront lancés en 2008 sur les Droits de l’Homme et la jeunesse, - la déconcentration des crédits de la MAAIONG (Mission d’appui à l’action internationale des ONG) au profit des SCAC pour soutenir l’initiative des ONG a été renforcée en 2007 au profit de cinq pays pour une enveloppe globale de près de 3,4 M€ (contre 2,1 M€ en 2006). Cette procédure sera étendue en 2008 à huit pays pour une enveloppe globale de 7 M€. Poursuivant son objectif principal de renforcement des sociétés civiles du sud à travers son soutien à l’action des ONG françaises partenaires des ONG du sud, la DGCID a également augmenté son soutien aux projets structurants visant à renforcer les capacités des organisations issues des sociétés civiles du sud à travers des programmes concertés pluri-acteurs (PCPA) associant ONG du sud et du nord, syndicats, collectivités locales et pouvoirs publics locaux (Congo, Algérie, Maroc, Roumanie, Cameroun). Des travaux d’évaluation, de capitalisation et de communication ont été initiés en 2007 pour favoriser la mutualisation de ces programmes. De même, la volonté affirmée de la DGCID d’une plus grande présence et d’une meilleure visibilité des ONG françaises dans les instances internationales s’est manifestée à travers un appui spécifique à la structuration du milieu associatif français et de ses instances collectives (plates-formes et collectifs d’associations), pour plus d’1 M€, mais également à travers la négociation et le financement de conventions programmes ambitieuses et multi-pays visant à renforcer les ONG françaises les plus importantes. Enfin, la DGCID a volontairement maintenu son effort au titre de sa politique de soutien au volontariat de solidarité internationale et lui a consacré 17 M€ en 2007, tout comme elle a maintenu son soutien aux actions de sensibilisation de l’opinion publique française aux questions de développement et de solidarité internationale dans le cadre des OMD. L’Association française des volontaires du progrès (AFVP)
 
@@ -3681,7 +3574,6 @@ En 2007, plusieurs projets significatifs ont été menés et notamment:
 - 140 000 € pour la plate-forme régionale du vivant en biologie moléculaire à Nouméa - 70 000 € pour une étude sur la stratégie de développement de l'industrie du tourisme au Vanuatu - 120 000 € pour la reconduction du poste de chargé de mission pour la recherche à l'East-West Center à Hawaï
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 117 -->
 
 <!-- tableau id=p117-t169 pages=117 -->
 - **Titre** : TRANSFERTS AUX ENTREPRISES FSP
@@ -3727,7 +3619,6 @@ Les frais de voyage pour installation, les indemnités de changement de résiden
 Les crédits concernant les bourses AUF prévus dans la rubrique « transferts aux ménages » ont, par erreur, été imputés en gestion dans la rubrique « transferts aux autres collectivités » à hauteur de 8 744 607 €.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p118-t169 pages=118 -->
 - **Titre** : TRANSFERTS AUX AUTRES COLLECTIVITÉS Le FSP
@@ -3769,7 +3660,6 @@ Les crédits ont servi notamment à :
 - 76 450 € au profit de l'UNESCO dans le cadre de la convention de coopération signée le 16 octobre 1997 entre l'UNESCO et le gouvernement français, les deux parties se sont engagées à renforcer leur coopération en matière de protection et de mise en valeur du patrimoine monumental urbain et naturel mondial. Pour ce faire, le département a mis en place un fonds fiduciaire en matière de protection et mise en valeur du patrimoine monumental urbain et naturel mondial. Les moyens financiers sont gérés dans le cadre d'un fonds fiduciaire permettant de concrétiser cette coopération par la réalisation de missions d'études ou d'expertises de courtes ou moyennes durée dans les Etats bénéficiaires.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 119 -->
 
 <!-- tableau id=p119-t181 pages=119 -->
 - **Titre** : Le reste des crédits a été utilisé pour financer la prise en charge des jeunes experts dans les institutions internationales. Le fonds européen du développement (FED)
@@ -3807,7 +3697,6 @@ Les crédits ont servi notamment à :
 ### Réserve Revue en fin de parcours
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ### Répartition géographique des paiments (CP) du FED en 2007
 
@@ -3860,7 +3749,6 @@ L’ensemble des crédits ouverts au titre de la Francophonie a été consommé.
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 121 -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -3894,7 +3782,6 @@ Ces dépenses de fonctionnement à hauteur de 603 644 €, non prévues lors de 
 Cette ligne, mise en œuvre par la Délégation à l’Action Humanitaire (DAH), a été abondée, par redéploiement, en fin de gestion pour répondre aux interventions d’urgence en faveur du Bangladesh. Ainsi ont été mis en oeuvre 7 542 209 € pour des financements à des organismes multilatéraux tel que le Programme alimentaire mondial (PAM), le Fonds des Nations unies pour l'enfance (UNICEF) et des ONG œuvrant dans l’humanitaire. Une somme de 1 548 659 € a en outre fait l’objet de délégation aux postes pour des actions mise en œuvre directement par les SCAC. Enfin 405 453 € ont été utilisés pour la reconstitution du stock de matériel humanitaire, soit un total de 9 496 321 € (dont 603 644 € imputés en dépenses de fonctionnement, cf. supra). A noter que l’année 2007 n’a pas connu de crise majeure contrairement aux années 2005 et 2006.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p122-t140 pages=122 -->
 - **Titre** : Les 10 pays les plus aidés par la DAH ont été les suivants :
@@ -3940,7 +3827,6 @@ La totalité des crédits consacrés aux contributions volontaires ONU (à savoi
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 123 -->
 
 Le choix du ministère, affirmant son rôle de vecteur de la solidarité des français en faveur des populations touchées par les crises, se décline par une forte augmentation des moyens redirigés vers ce dispositif. Cela a notamment pris la forme d’un dégel destiné à mobiliser une aide budgétaire additionnelle de 10 M€ pour le Darfour. Voir la partie « éléments transversaux » pour davantage d’éléments. Le FSP
 
@@ -3954,7 +3840,6 @@ Le choix du ministère, affirmant son rôle de vecteur de la solidarité des fra
 Les montants FSP imputés sur l’action 6 correspondent à la fin des décaissements de projets, qui ont été moins rapides que prévus, tels que : -FSP Côte d’Ivoire « Appui à la sortie de crise » de 2003 ; -FSP Burundi « Sortie de crise » de 2004 ; -FSP Post crise République Centrafricaine de 2005.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Solidarité à l’égard des pays en développement Programme n° 209 OPÉRATEURS PLR 2007 -->
 
 ## OPÉRATEURS
 
@@ -3993,7 +3878,6 @@ Précisions méthodologiques : En exécution 2007, la subvention de fonctionneme
 Précisions méthodologiques : Pour le GIP FCI, la colonne « rémunérés par le programme » du tableau ci-dessous en réalisation 2007 (4,3 ETPT) ne comprend que les MAD du MAEE.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2007 Solidarité à l’égard des pays en développement OPÉRATEURS Programme n° 209 125 -->
 
 <!-- tableau id=p125-t143 pages=125 -->
 - **Titre** : EMPLOIS DES OPERATEURS
@@ -4012,7 +3896,6 @@ Précisions méthodologiques : Pour le GIP FCI, la colonne « rémunérés par l
 (2) Emplois hors plafond d’emplois du ministère. (4) Emplois hors plafond d’emplois du ministère, à défaut de chiffrage en ETPT et en ETP.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Solidarité à l’égard des pays en développement Programme n° 209 OPÉRATEURS PLR 2007 -->
 
 ##### PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -4057,7 +3940,6 @@ Les montants repris dans le total en exécution 2007 comprennent la subvention d
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2007 Solidarité à l’égard des pays en développement OPÉRATEURS Programme n° 209 127 -->
 
 Commentaires sur les écarts :
 
@@ -4116,7 +3998,6 @@ Commentaires sur les écarts :
 L’écart entre les prévisions et les réalisations 2007 des emplois rémunérés par le GIP (+1,3 ETPT) résulte du tableau d’emplois adopté par le conseil d’administration en cours d’exercice 2007.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Solidarité à l’égard des pays en développement Programme n° 209 OPÉRATEURS PLR 2007 -->
 
 ##### EGIDE - CENTRE FRANÇAIS POUR L’ACCUEIL ET LES ÉCHANGES INTERNATIONAUX
 
@@ -4166,7 +4047,6 @@ Commentaires sur les écarts :
 La différence de ressources résulte principalement d’une baisse des recettes d’exploitation (MAEE, mandants publics et mandants privés) à hauteur de 873 K€, partiellement compensée par une hausse des produits financiers (+90 K€) et des produits exceptionnels (+244 K€).
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2007 Solidarité à l’égard des pays en développement OPÉRATEURS Programme n° 209 129 -->
 
 ##### DÉPENSES DE L’OPÉRATEUR
 
@@ -4208,7 +4088,6 @@ Commentaires sur les écarts :
 L’écart résulte de l’équivalent ETPT (+ 4,6 ETPT) de dépassement d’heures en raison de la préparation à la bascule informatique au cours du premier semestre 2007.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Solidarité à l’égard des pays en développement Programme n° 209 ANALYSE DES COÛTS PLR 2007 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -4277,7 +4156,6 @@ Aide aux populations touchées par les crises
 Aide aux populations touchées par les crises
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2007 Solidarité à l’égard des pays en développement ANALYSE DES COÛTS Programme n° 209 131 -->
 
 <!-- tableau id=p131-t168 pages=131 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -4314,7 +4192,6 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Solidarité à l’égard des pays en développement Programme n° 209 ANALYSE DES COÛTS PLR 2007 -->
 
 Au global pour le programme « Solidarité à l’égard des pays en développement, l’écart entre la prévision de la LFI 2007 (2 115 M€) et l’exécution 2007 (2 071 M€), après ventilation interne s’élève à - 44 M€. Cet écart s'explique notamment par les raisons suivantes : Concernant les crédits de personnel du titre 2, on constate une légère sous-consommation des crédits de rémunération des personnels de droit local et une sur-évaluation prudentielle de l’exécution liée à la difficulté de disposer d’une prévision fiable. S’agissant des crédits hors titre 2, l’exécution 2007 en crédits de paiements représente 99,58% des crédits ouverts. L'exécution a été affectée par les mouvements de crédits suivants :
 
@@ -4346,7 +4223,6 @@ Les mêmes règles de déversement sont  appliquées en  exécution qu’en LFI.
 - Celles consacrées à la gestion des ressources humaines et à la formation sont ventilées sur toutes les actions politiques au prorata des ETP analytiques.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2007 Solidarité à l’égard des pays en développement ANALYSE DES COÛTS Programme n° 209 133 -->
 
 - Les dépenses d’investissement et d’équipement immobilier sont réparties au prorata des montants des projets en cours. La répartition par programme de ce prorata est fonction de la destination de ces projets. Lorsque ceux-ci concernent plusieurs actions, la répartition est réalisée au prorata des effectifs. La proportion relative aux projets communs est répartie sur l’ensemble des programmes.
 
@@ -4355,7 +4231,6 @@ Les mêmes règles de déversement sont  appliquées en  exécution qu’en LFI.
 Les dépenses par action, notamment leur lien avec l’activité et la performance, font l’objet de commentaires détaillés dans la partie JPE du présent document. On note une baisse de 47,2 M€ de la dépense complète du programme en exécution budgétaire par rapport à la LFI. Cet écart entre la prévision et l’exécution 2007 du programme est notamment lié, en plus des explications déjà fournies dans la partie ci-dessus (dépenses exécutées du programme en baisse de 44 M€), au déversement externe reçu du programme « Action de la France en Europe et dans le monde » qui est passé de 57,1 M€ en LFI à 54,1 M€ en exécution complète, soit une baisse complémentaire de 3 M€. Cette baisse du déversement externe est mécanique, les clefs de répartition étant restées figées. En effet, les dépenses exécutées en 2007 à repartir émanant du programme « Action de la France en Europe et dans le monde », action « Soutien » et action « Réseau diplomatique » sont inférieures aux crédits votés en LFI, générant ainsi des variations à la baisse dans les déversements. Il est à noter également que le temps de travail de certains agents du P209 dépasse parfois le strict cadre du P 209. Néanmoins, ce temps consacré aux autres programmes n’a pas été chiffré dans cette analyse. Ainsi, dans certains gros postes, les conseillers de coopération et d’action culturelle sont affectés sur le P209 alors qu'ils peuvent aussi accomplir des tâches politiques en liaison avec la chancellerie : organisation de visites de parlementaires, rencontres avec les responsables politiques locaux.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Solidarité à l’égard des pays en développement Programme n° 209 ANALYSE DES COÛTS PLR 2007 -->
 
 ##### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -4388,7 +4263,6 @@ Action de la France en Europe et dans le monde (Mission « Action extérieure de
 Les coûts directs du programme comprennent des charges décaissées (personnel, fonctionnement, intervention) auxquelles sont ajoutées les charges calculées en fin d’exercice (dotations et reprises aux amortissements, charges à payer, charges constatées d’avance, etc.). Le périmètre d’analyse des coûts complets diffère de celui des dépenses complètes, car le premier intègre les dotations aux amortissements et aux provisions dans l’action « Animation et coordination de l’aide au développement», d’une part, et les autres écritures comptables de fin d’exercice (charges rattachées) ainsi que les charges des EAF dans les actions « Affirmation de la dimension culturelle du développement » et « Promotion de l’enseignement supérieur et recherche au service du développement », d’autre part. Les charges directes du programme « Solidarité à l’égard des pays en développement » intègrent environ 33,3 M€ de charges provenant des EAF (subvention du MAEE déduite). Les principaux postes de charges sont les suivants :
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2007 Solidarité à l’égard des pays en développement ANALYSE DES COÛTS Programme n° 209 135 -->
 
 - Charges d’intervention : 1700 M€ ;
 

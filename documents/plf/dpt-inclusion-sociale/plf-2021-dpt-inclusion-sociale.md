@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -78,7 +77,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ANNEXES
 
 <!-- p. 7 -->
-<!-- entete-page: LA POLITIQUE TRANSVERSALE -->
 
 # Inclusion sociale
 
@@ -87,7 +85,6 @@ ANNEXES
 ### INCLUSION SOCIALE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Inclusion sociale DPT LA POLITIQUE TRANSVERSALE PLF 2021 -->
 
 ### LISTE DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -127,10 +124,8 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2021 LA POLITIQUE TRANSVERSALE Inclusion sociale DPT 9 -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Inclusion sociale DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE
 
@@ -157,7 +152,6 @@ Après une première enveloppe de 130M€ en 2019, 175M€ ont été consacré
 - Mettre l’accent sur l’insertion des bénéficiaires du revenu de solidarité active ;
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Inclusion sociale DPT 11 -->
 
 - Refonder et revaloriser le travail social au service de toutes les familles, en particulier en généralisant les démarches de premier accueil social inconditionnel de proximité et de référent de parcours.
 
@@ -186,7 +180,6 @@ Cette revalorisation a ainsi conduit à une augmentation importante du nombre de
 La montée en charge rapide de la prime d’activité qui bénéficie en décembre 2019 à 4,2 millions de foyers, dont 17% de foyers jeunes (contre 2,61 millions de foyers, en 2018) atteste de son succès. Le rapport d’évaluation sur la prime d’activité réalisé en juillet 2017 a montré par ailleurs qu’elle a contribué, avant les revalorisations mentionnées ci-dessus, à une diminution de 0,4% du taux de pauvreté monétaire. Comme le soulignent les analyses de l’Insee (Insee première n°1710 paru le 11/09/2018 sur les niveaux de vie en 2016), la prime d’activité cible davantage les ménages les plus modestes en leur assurant un gain plus important en cas d’activité : en 2016, 61,2 % des ménages bénéficiaires se situent en deçà du troisième décile de niveau de vie contre 50,7 % des ménages bénéficiaires du RSA activité ou de la PPE en 2015. La revalorisation exceptionnelle de la prime d’activité, engagée en 2018, a continué à produire ses effets en 2019. Ainsi, le rapport d’évaluation de la revalorisation de la prime d’activité a montré qu’elle a contribué à une diminution du taux de pauvreté de 0,5 points.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Inclusion sociale DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2021 -->
 
 Outre les revalorisations exceptionnelles des prestations, le gouvernement a engagé deux chantiers pour lesquels il a lancé deux concertations, l’un portant sur la création du revenu universel d’activité (RUA), l’autre sur un service public de l’insertion et de l’emploi (SPIE), dans le prolongement de l’engagement renouvelé de l’État en matière d’accès à l’emploi et d’insertion porté par le Plan d’investissement dans les compétences et la stratégie de prévention et de lutte contre la pauvreté.
 
@@ -207,7 +200,6 @@ Dans le cadre du plan France relance, 100 M€ seront dédiés à cette politiqu
 Au-delà de ces actions qui prolongent les orientations portées par le gouvernement, la crise sanitaire de la COVID 19 et ses effets économiques et sociaux majeurs, touchant en premier lieu les foyers les plus vulnérables, a nécessité la mobilisation de moyens dédiés. Le gouvernement a mis en place différentes mesures, entre les mois de mars et d’août, pour y répondre : 144 M€ de crédits exceptionnels ont été mobilisés pour aider les associations d’aide alimentaire à faire face à l’augmentation des besoins et pour financer l’achat de chèques-services qui ont été délivrés aux personnes hébergées et aux personnes situées dans des territoires en tension d’autre part, En outre, il a été confié aux préfets de département un rôle de coordination des acteurs locaux, afin de s’assurer que chacun ait accès aux biens essentiels sur le territoire. Au niveau national, un dialogue régulier a été mené avec les réseaux associatifs afin d’échanger sur l’évolution de la situation tout au long de la crise, et a conduit à la création d’un comité national de coordination de la lutte contre la précarité alimentaire interministériel, incluant les réseaux associatifs et les collectivités locales.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Inclusion sociale DPT 13 -->
 
 Enfin 100 millions d’euros seront déployés sur deux ans pour soutenir des projets structurants portés par les associations de lutte contre la pauvreté. Ces crédits ont vocation à développer des services innovants, la modernisation des dispositifs d’accès aux biens essentiels aux personnes précaires, et l’optimisation des systèmes d’information et des infrastructures des associations.
 
@@ -270,7 +262,6 @@ culturelle
 OBJECTIF DPT-438 : Corriger les inégalités d'accès à la pratique sportive
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Inclusion sociale DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2021 -->
 
 ### MIEUX ACCOMPAGNER LES PERSONNES EN DIFFICULTÉ ET LES ENCOURAGER DANS UN PARCOURS D'INSERTION
 
@@ -335,7 +326,6 @@ populaire
 OBJECTIF DPT-2146 : Favoriser l'engagement et la mobilité des jeunes
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2021 PRÉVENIR LES DIFFICULTÉS ET LES RUPTURES Inclusion sociale DPT 15 -->
 
 ## AXE 1 : PRÉVENIR LES DIFFICULTÉS ET LES RUPTURES
 
@@ -364,7 +354,6 @@ Enfin, les résultats positifs obtenus par l’accroissement de l’offre de log
 S’agissant du parc privé, la politique de l’habitat est principalement orientée vers la lutte contre l’habitat indigne, la lutte contre la précarité énergétique, ainsi que vers la prévention et le traitement des copropriétés dégradées ou fragiles. En s’attachant à traiter les situations de logement les plus complexes et difficiles, elle contribue très directement à la mise en œuvre des objectifs nationaux en matière d’efficacité énergétique et environnementale tout en améliorant les conditions de vie des ménages.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Inclusion sociale DPT PRÉVENIR LES DIFFICULTÉS ET LES RUPTURES PLF 2021 -->
 
 La loi n° 2000-1208 du 13 décembre 2000 relative à la solidarité et au renouvellement urbains (loi « SRU ») a défini la notion de logement décent et fait de la lutte contre l’habitat indigne un objectif fort de la politique du logement. La loi n° 2009-323 du 25 mars 2009 de mobilisation pour le logement et de la lutte contre les exclusions a précisé la définition juridique de l'habitat indigne et renforcé les dispositifs d'action de l'Anah. La lutte contre l‘habitat indigne est mise en œuvre grâce à l'articulation de procédures coercitives et d'actions incitatives : traitement de l’habitat insalubre ou dangereux et du risque de saturnisme infantile, mise en sécurité des équipements communs, amélioration de l'habitat très dégradé, lutte contre le surpeuplement accentué et les hôtels meublés vétustes que leurs services effectifs et leurs conditions d’occupation rendent indignes, réalisation de travaux d'office, actions foncières, etc.
 
@@ -385,7 +374,6 @@ Les aides personnelles au logement visent à diminuer les dépenses de logement 
 L’article 55 de la loi n° 2000-1208 du 13 décembre 2000 relative à la solidarité et au renouvellement urbains (dite loi « SRU »), modifié par la loi n° 2013-61 du 18 janvier 2013 relative à la mobilisation du foncier public en faveur du logement et au renforcement des obligations de production de logement social, vise à promouvoir la mixité sociale au sein des agglomérations et établissements publics à coopération intercommunale (EPCI), ainsi que dans les communes isolées hors EPCI ou agglomérations de plus de 15 000 habitants et en forte croissance démographique.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2021 PRÉVENIR LES DIFFICULTÉS ET LES RUPTURES Inclusion sociale DPT 17 -->
 
 A cet effet, la loi susvisée fait obligation aux communes d’au moins 3 500 habitants (1 500 dans l’agglomération parisienne), membres d’agglomérations ou d’EPCI de plus de 50 000 habitants comprenant au moins une commune de plus de 15 000 habitants, de disposer d’un taux minimal de 25 % de logements sociaux, sauf pour certaines communes dont la situation ne justifie pas un effort de production supplémentaire et pour lesquelles le taux légal est fixé à 20 %. Les communes isolées, lorsque leur situation justifie un effort de production supplémentaire, devront disposer d’un taux minimal de 20% de logements sociaux. Par ailleurs, la loi du 18 janvier 2013 a fixé à 2025 l'échéance assignée aux communes pour respecter leur obligation en la matière. L’application de ces dispositions renforcées doit permettre d’augmenter l’offre locative sociale et d’en rééquilibrer la répartition entre les communes.
 
@@ -406,7 +394,6 @@ Le programme national de rénovation urbaine (PNRU), mis en œuvre par l’Agenc
 La loi n° 2014-173 du 21 février 2014 de programmation pour la ville et la cohésion urbaine de la vie a confirmé le lancement d'un nouveau programme national de renouvellement urbain (NPNRU) dans les quartiers situés dans la nouvelle géographie prioritaire de la politique de la ville, afin de prendre en compte des sites insuffisamment ou non encore traités par l'actuel PNRU.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Inclusion sociale DPT PRÉVENIR LES DIFFICULTÉS ET LES RUPTURES PLF 2021 -->
 
 Sont identifiés, dans le cadre de ce nouveau programme, 200 quartiers d’intérêt national (correspondant du fait des découpages à 216 QPV) et 250 (264 QPV) quartiers d’intérêt régional.
 
@@ -443,7 +430,6 @@ L’action 02 du programme 145 « Instruments de financement du logement » retr
 Cette action finance principalement des bonifications de prêts à l’accession individuelle et des commissions de gestion du secteur aidé et de la SGFGAS.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2021 PRÉVENIR LES DIFFICULTÉS ET LES RUPTURES Inclusion sociale DPT 19 -->
 
 ### 8) Les mineurs sous protection judiciaire, cible du plan logement
 
@@ -472,7 +458,6 @@ Le portail mesdroitssociaux.gouv.fr a vocation à être le lieu naturel d’impl
 Ce portail numérique s'inscrit dans la démarche engagée par l’État visant à développer le numérique pour faciliter l’accès aux droits, via l'information des usagers et la simplification de leurs démarches. A moyen terme, avec la montée en charge progressive du contenu et des services offerts, le portail a pour ambition de devenir un véritable point d'entrée unique, permettant une gestion intégrée de l'ensemble des dossiers, sans obligatoirement passer par une réorientation.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Inclusion sociale DPT PRÉVENIR LES DIFFICULTÉS ET LES RUPTURES PLF 2021 -->
 
 Une téléprocédure de demande de RSA a été progressivement déployée à partir de l’été 2017. Généralisée depuis 2018, ce service en ligne permet aux demandeurs de connaître très rapidement le montant de RSA auquel ils peuvent prétendre et de formuler la demande d’ouverture de droit de manière dématérialisée. Cette nouvelle modalité de demande du RSA n’a pas vocation à se substituer aux demandes classiques réalisées via un formulaire papier ou une rencontre physique avec un professionnel. Une évaluation de la téléprocédure a permis de souligner les constats suivants :
 
@@ -497,7 +482,6 @@ En complément des dispositifs d’inclusion bancaire, et afin de mieux orienter
 L’objectif est de déployer le label sur 400 structures dotées d’un forfait financier de 15 000€ par an chacune. 150 structures ont été labellisées en 2019, 250 le seront en 2020.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2021 PRÉVENIR LES DIFFICULTÉS ET LES RUPTURES Inclusion sociale DPT 21 -->
 
 La trajectoire annoncée de déploiement est donc mise en œuvre conformément aux ambitions de la stratégie nationale de prévention et de lutte contre la pauvreté.
 
@@ -540,7 +524,6 @@ Au moment de l’entrée en détention, le séjour dans le quartier arrivant est
 Un premier diagnostic est établi dès l’arrivée du détenu au sein de l’établissement. Les entretiens « arrivant » effectués par les personnels d’insertion et de probation et les autres personnels de l’établissement (direction, personnel de surveillance et service médical notamment), en application de l’article D. 285 du code de procédure pénale contribuent au repérage des personnes en difficulté.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Inclusion sociale DPT PRÉVENIR LES DIFFICULTÉS ET LES RUPTURES PLF 2021 -->
 
 Lors de ces entretiens, des informations sont délivrées concernant :
 
@@ -579,7 +562,6 @@ Par ailleurs, la Stratégie nationale de prévention et de protection de l’enf
 La majorité de ces actions repose sur la mise en place de contrats locaux tripartites préfet/ARS/départements portant sur la prévention et la protection de l’enfance qui devront être signés avant le 15 octobre 2020 avec les 30 conseils départementaux concernés dès cette année. Cette démarche sera étendue à de nouveaux départements en 2021.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2021 PRÉVENIR LES DIFFICULTÉS ET LES RUPTURES Inclusion sociale DPT 23 -->
 
 ### 3) Améliorer la qualité et l'efficience du service rendu en matière d'accès au droit et à la justice
 
@@ -604,7 +586,6 @@ L’UVF est un appartement meublé, de type F2 ou F3, situé dans l’enceinte p
 Tous les établissements pénitentiaires à construire sont désormais dotés de ces dispositifs. Concernant les établissements déjà en fonctionnement, la priorité est donnée aux établissements pour peines.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Inclusion sociale DPT PRÉVENIR LES DIFFICULTÉS ET LES RUPTURES PLF 2021 -->
 
 ### FAVORISER LA RÉUSSITE SCOLAIRE – RÉUSSITE ÉDUCATIVE ET ACTION DE L’ÉTAT EN FAVEUR DES FAMILLES ET DES ENFANTS
 
@@ -631,7 +612,6 @@ Au cours des dernières années, le lycée s’est fortement ouvert à tous les 
 La réforme du lycée général et technologique (fin des séries L, ES et S dans la voie générale pour permettre des choix diversifiés d’enseignements de spécialités) et la transformation de la voie professionnelle (2nde professionnelle organisée par familles de métiers, CAP en 1, 2 ou 3 ans, choix en terminale entre un module insertion professionnelle et un module poursuite d’études, apprentissage dans tous les LP), ont été mises en œuvre depuis la rentrée 2019 en classes de première générale et technologique et en première année des cursus de la voie professionnelle. Ces réformes s’accompagnent, dans l’emploi du temps des élèves, d’horaires dédiés à l’orientation pour permettre à chacun de construire progressivement un projet professionnel ou de poursuite d’études
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2021 PRÉVENIR LES DIFFICULTÉS ET LES RUPTURES Inclusion sociale DPT 25 -->
 
 La loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel, dont la mise en application est effective depuis le 1er janvier 2019, a confié aux régions la responsabilité de l’information des élèves et des établissements sur les métiers et les formations et le décret n° 2019-218 du 21 mars 2019 relatif aux nouvelles compétences des régions en matière d'information sur les métiers et les formations est venu préciser les rôles respectifs de l’État et des régions. Elles sont désormais chargées d’organiser des actions d’information en direction des élèves et des étudiants, notamment dans les établissements scolaires.
 
@@ -660,7 +640,6 @@ La loi de développement et de modernisation des services touristiques de juille
 S’agissant du soutien financier aux opérateurs et réseaux du tourisme, la contribution cible, en particulier les populations fragilisées soutenues par la fédération Vacances & Familles et l’association Vacances Ouvertes. En outre, un soutien financier est dédié aux marques liées au développement du tourisme accessible (« Tourisme & handicap », « Destination pour tous ») qui favorisent l’accès aux vacances pour tous.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Inclusion sociale DPT PRÉVENIR LES DIFFICULTÉS ET LES RUPTURES PLF 2021 -->
 
 ### 2) Favoriser un accès équitable à la culture grâce à la généralisation de l'éducation artistique et culturelle et la démocratisation de la culture
 
@@ -693,7 +672,6 @@ L’accès aux droits essentiels des enfants doit être soutenu par les différe
 Les travaux d’élaboration d’une « licence sociale » se sont poursuivis et pourraient en 2020/2021 – sous réserve de discussions en cours – permettre d’accompagner 1,2 millions d’enfants issus de familles monoparentales pauvres. Le sport participe à la construction des compétences psycho-sociales notamment pour les jeunes en situation de fragilité et à l’émancipation des jeunes filles et des femmes. Il s’agit ainsi de répondre à une inégalité d’accès constatée mais également de renforcer la cohésion et la mixité sociales et d’assurer la prise en compte des enjeux de santé publique en sensibilisant aux bienfaits de la pratique du sport.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2021 PRÉVENIR LES DIFFICULTÉS ET LES RUPTURES Inclusion sociale DPT 27 -->
 
 - Développer les centres sociaux dans tous les quartiers politique de la Ville
 
@@ -712,7 +690,6 @@ Par ailleurs, à partir de 2019 et dans le cadre du C2I, le ministère des sport
 ### LOGEMENT-HÉBERGEMENT: SORTIR DE LA GESTION D'URGENCE DE L'HÉBERGEMENT ET DÉVELOPPER LES SOLUTIONS PÉRENNES DE LOGEMENT
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Inclusion sociale DPT PRÉVENIR LES DIFFICULTÉS ET LES RUPTURES PLF 2021 -->
 
 ### OBJECTIF DPT-540
 
@@ -763,7 +740,6 @@ En conséquence, il y a un accroissement net de la tension sur le logement socia
 La poursuite de la mobilisation des contingents réservés de l’État et des autres réservataires en faveur des publics reconnus DALO, la mise en œuvre de la réforme des attributions prévue dans le cadre de la loi Égalité et Citoyenneté ainsi que la généralisation de la cotation de la demande et de la gestion en flux prévues par la loi ELAN devraient permettre d’augmenter le nombre de relogements et donc le nombre de personnes n’étant plus à reloger ce qui devrait au moins d’améliorer la réalisation de l’objectif en 2020.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2021 PRÉVENIR LES DIFFICULTÉS ET LES RUPTURES Inclusion sociale DPT 29 -->
 
 ### INDICATEUR P135-1006-2593
 
@@ -823,7 +799,6 @@ Sous-indicateur « Pression de la demande sur le logement social »
 Source des données  : application nationale sur le numéro unique.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Inclusion sociale DPT PRÉVENIR LES DIFFICULTÉS ET LES RUPTURES PLF 2021 -->
 
 Mode de calcul : l’indicateur de l’année n est calculé à partir du ratio suivant :
 
@@ -879,7 +854,6 @@ Sous-indicateur 1.1.1 « Nombre de demandeurs en attente d’un logement pour 
 Le sous-indicateur se calcule de la manière suivante : N1/N2
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2021 PRÉVENIR LES DIFFICULTÉS ET LES RUPTURES Inclusion sociale DPT 31 -->
 
 N1 = Nombre de demandeurs de logement social à la fin de l’année n (hors demandes de mutations internes et dont la demande est active, non radiée).
 
@@ -935,7 +909,6 @@ Numérateur : nombre annuel de logements aidés par l’Anah via une subvention 
 Dénominateur : nombre annuel de logements LHI/TD financés aux syndicats de copropriété ou aide individuelle aux copropriétaires occupants (PO) ou bailleurs (PB) tous secteurs confondus la même année
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Inclusion sociale DPT PRÉVENIR LES DIFFICULTÉS ET LES RUPTURES PLF 2021 -->
 
 Sous-indicateur « Gain énergétique moyen pour les logements financés par le programme Habiter Mieux »
 
@@ -988,7 +961,6 @@ Précisions méthodologiques
 Source des données  : CNAF – FILEAS aux 31 décembre 2018 et 2019; prévisions DGALN/DHUP
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2021 PRÉVENIR LES DIFFICULTÉS ET LES RUPTURES Inclusion sociale DPT 33 -->
 
 Mode de calcul  : Le taux d’effort net (TEN) représente la part du revenu des allocataires effectivement consacrée à la dépense de logement une fois prises en compte les aides personnelles au logement. Il est calculé selon le ratio suivant :
 
@@ -1033,7 +1005,6 @@ En complément de leur action de solvabilisation des ménages, les aides personn
 ### Améliorer la qualité et l'efficience de l’offre de services pour les personnes les plus vulnérables
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Inclusion sociale DPT PRÉVENIR LES DIFFICULTÉS ET LES RUPTURES PLF 2021 -->
 
 ### INDICATEUR P177-2229-11147
 
@@ -1079,7 +1050,6 @@ Une évolution positive par rapport à 2019 est attendue compte tenu des places 
 La prévision 2020 a été calculée à partir d’un taux d’évolution appliqué sur le réalisé 2019. Le taux d’évolution est calculé à partir de l’évolution attendue des parcs d’hébergement et de logement adapté. Ainsi, les pérennisations de places hivernales ont augmenté le parc total de 3,8 % par rapport à 2019, une augmentation similaire concernant l’indicateur est attendue pour 2020. De même, en ce qui concerne le logement adapté, les créations de places réalisées dans le cadre du plan logement d’abord en 2020 devraient augmenter le parc de 4,6% par rapport à 2019.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2021 PRÉVENIR LES DIFFICULTÉS ET LES RUPTURES Inclusion sociale DPT 35 -->
 
 ### INDICATEUR P177-2229-11148
 
@@ -1127,7 +1097,6 @@ Pour 2020, une partie des crédits de pérennisation sera affectée à des créa
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Inclusion sociale DPT PRÉVENIR LES DIFFICULTÉS ET LES RUPTURES PLF 2021 -->
 
 Précisions méthodologiques
 
@@ -1179,7 +1148,6 @@ Mode de calcul : le numérateur est constitué du nombre de personnes de plus d
 Sous-indicateur 1  :
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2021 PRÉVENIR LES DIFFICULTÉS ET LES RUPTURES Inclusion sociale DPT 37 -->
 
 Numérateur : nombre total de personnes de plus de 18 ans sorties de CHRS vers un logement adapté dans l'année de référence
 
@@ -1212,7 +1180,6 @@ Cependant, ces facteurs positifs supposent un niveau soutenu de production de lo
 ### Mieux répartir les logements sociaux au sein des agglomérations
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Inclusion sociale DPT PRÉVENIR LES DIFFICULTÉS ET LES RUPTURES PLF 2021 -->
 
 ### INDICATEUR P135-1008-2619
 
@@ -1248,7 +1215,6 @@ Les prévisions du tableau intègrent les effets de ce décret, ainsi que la mis
 ### Favoriser l'investissement dans le logement en préservant l'équilibre financier du fonds d'épargne
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2021 PRÉVENIR LES DIFFICULTÉS ET LES RUPTURES Inclusion sociale DPT 39 -->
 
 ### INDICATEUR P145-299-14048
 
@@ -1294,7 +1260,6 @@ S’agissant du sous-indicateur relatif à l’avantage de taux consenti par le 
 ### LUTTER CONTRE LE NON-RECOURS, SÉCURISER LES AIDES ET FAVORISER L'ACCÈS AUX DROITS ET À LA JUSTICE
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Inclusion sociale DPT PRÉVENIR LES DIFFICULTÉS ET LES RUPTURES PLF 2021 -->
 
 ### OBJECTIF DPT-435
 
@@ -1345,7 +1310,6 @@ Mode de calcul  : l’indicateur est calculé à partir du nombre de personnes 
 Un travail est en cours avec la Fondation antionale des CIDFF afin d'améliorer l'indicateur, notamment pour afiner les données relatives aux ETP au regard des différentes catégories d'emploi. L'objectif est de ne retenir, à terme, que les ETP correspondant aux agents apportant une ou des réponses aux personnes reçues (juristes, travailleurs sociaux, ...).
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2021 PRÉVENIR LES DIFFICULTÉS ET LES RUPTURES Inclusion sociale DPT 41 -->
 
 Source : Fondation nationale des CIDFF – Informations collectées à partir des fiches de renseignement normalisées établies pour chaque personne reçue par les CIDFF et les annexes financières des CIDFF.
 
@@ -1391,7 +1355,6 @@ Second sous-indicateur : nombre d’appels transmis aux conseils départementau
 Le sous-indicateur (taux d’appels traités par un écoutant du SNATED pour 100 appels décrochés par le pré-accueil) dépend de la nature des appels décrochés. Certains appels décrochés ne sont en effet pas en lien direct avec l’objet du service et ne sont donc pas traités par les écoutants. Les résultats atteints ne dépendent donc pas uniquement de la performance du personnel du SNATED. Suite à la période de confinement qui a entraîné une hausse des appels au 119, la prévision a été ajustée à 15,5% pour 2020. Cet indicateur se maintiendrait à ce niveau jusqu’en 2023.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Inclusion sociale DPT PRÉVENIR LES DIFFICULTÉS ET LES RUPTURES PLF 2021 -->
 
 Le second sous-indicateur permet de mesurer la proportion d’appels reçus par le SNATED qui peuvent donner lieu à une action des conseils départementaux au titre de leur compétence en matière de protection de l’enfance. Suite à la période de confinement qui a entraîné une hausse des appels au 119, la prévision a été ajustée à 50,5% pour 2020. La cible 2023 confirme la stabilisation du niveau de cet indicateur.
 
@@ -1439,7 +1402,6 @@ Précisions méthodologiques
 Mode de calcul : le taux d’occupation des unités de vie familiale (UVF) comptabilise au numérateur le nombre de journées où l’UVF est occupée au cours de l’année et au dénominateur, le nombre de journées où l’UVF est accessible au cours de l’année (nombre de journées d’ouverture).
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2021 PRÉVENIR LES DIFFICULTÉS ET LES RUPTURES Inclusion sociale DPT 43 -->
 
 Le taux d’utilisation des parloirs familiaux est calculé avec au numérateur le nombre de ½ journées où le parloir est occupé au cours de l’année et au dénominateur le nombre de ½ journées où le parloir est accessible au cours de l’année (nombre de ½ journées d’ouverture).
 
@@ -1479,7 +1441,6 @@ En revanche, les prévisions et cibles à plus long terme sont données dans le 
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Inclusion sociale DPT PRÉVENIR LES DIFFICULTÉS ET LES RUPTURES PLF 2021 -->
 
 Précisions méthodologiques
 
@@ -1520,7 +1481,6 @@ Dans le cadre du cycle triennal des évaluations 2017-2019, la réalisation 2017
 Ces résultats, insatisfaisants, justifient pleinement les efforts consacrés aux élèves de l’éducation prioritaire et la priorité accordée aux premières années de la scolarité à travers la mesure de dédoublement des classes de CP et de CE1 en REP+ et en REP, progressivement mise en œuvre depuis la rentrée scolaire 2017 ; elle doit permettre de renforcer la solidité des apprentissages fondamentaux et de réduire la proportion d’élèves en difficulté. Cette mesure a donné lieu, au cours de l’année 2017-2018, à une étude de la DEPP qui fait État de résultats encourageants : les élèves de classes dédoublées ont en fin de CP des résultats supérieurs aux élèves issus de classes ayant des caractéristiques similaires mais n’ayant pas étudié dans des classes de taille réduite. Toutefois, l’enquête souligne que, pour être pleinement efficace, le dédoublement des classes doit s’accompagner d’une transformation en profondeur des pratiques pédagogiques : or celle-ci ne pourra s’accomplir que dans la durée. Par ailleurs, les élèves de REP soumis à la prochaine évaluation de CE2, qui aura lieu en 2020, n’auront pas bénéficié de la mesure de dédoublement. Ces différents éléments justifient de réviser à la baisse, pour l’ensemble des sous-indicateurs, les prévisions 2020 par rapport aux cibles 2020 fixées au PAP 2018.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2021 PRÉVENIR LES DIFFICULTÉS ET LES RUPTURES Inclusion sociale DPT 45 -->
 
 ### INDICATEUR P139-359-10098
 
@@ -1554,7 +1514,6 @@ Dans le cadre du cycle triennal des évaluations 2017-2019, la première réalis
 Ces écarts confirment le besoin de poursuivre le renforcement de l'apprentissage des fondamentaux : dès le début de l'école primaire grâce aux évaluations repères de début de CP, de mi-CP et de début de CE1, tout au long des cycles 2 et 3 par une pratique quotidienne de la lecture et des mathématiques, par des heures d’accompagnement pour résorber les difficultés de lecture et de compréhension de l’écrit (activités pédagogiques complémentaires dans le 1er degré et heures d’accompagnement personnalisé pour les élèves de 6ème), et par des stages de réussite au cours des vacances de printemps et d’été pour les élèves en difficulté en fin de CM2 avant leur entrée en 6ème. Mises en place depuis la rentrée 2017, ces mesures doivent concourir à l’amélioration des résultats des évaluations de fin de cycle 3. Les effets attendus des mesures déployées depuis la rentrée scolaire 2017 autorisent des prévisions ambitieuses pour 2021.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Inclusion sociale DPT PRÉVENIR LES DIFFICULTÉS ET LES RUPTURES PLF 2021 -->
 
 La deuxième réalisation de l’évaluation de fin de sixième aura lieu en 2021. Donc, la prévision actualisée 2020 et la cible 2023 restent sans objet.
 
@@ -1596,7 +1555,6 @@ Les prévisions actualisées 2020 sont identiques aux prévisions initiales 2020
 Les effets attendus des mesures déployées depuis la rentrée scolaire 2017 autorisent des cibles ambitieuses pour 2023 comparables à celles de l’enseignement public.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2021 PRÉVENIR LES DIFFICULTÉS ET LES RUPTURES Inclusion sociale DPT 47 -->
 
 ### INDICATEUR P140-314-309
 
@@ -1648,7 +1606,6 @@ Cette modification introduit une rupture de série : les réalisations pour les
 Cet indicateur mesure les efforts spécifiques en faveur des écoles de l’éducation prioritaire (EP) du fait de l’allègement des effectifs dans les classes et en vue d’une plus grande stabilité des équipes d’enseignants, devant permettre une meilleure prise en charge des spécificités en termes d’apprentissage. L’amélioration des résultats scolaires des élèves les plus fragiles réside dans l’apport de moyens supplémentaires, mais également dans la transformation des pratiques pédagogiques, comme l’ont démontré de nombreux travaux de recherche.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Inclusion sociale DPT PRÉVENIR LES DIFFICULTÉS ET LES RUPTURES PLF 2021 -->
 
 Le sous-indicateur qui mesure les écarts du nombre d’élèves par classe entre EP et hors EP ne rend pas compte de la totalité des efforts consentis en faveur de l’éducation prioritaire : il n’intègre ni les décharges supplémentaires de direction, ni les moyens de remplacement pour les 18 demi-journées dédiées au travail en équipe, à la concertation avec les enseignants du second degré, aux relations avec les parents et à la formation, ni la création de postes de formateurs REP+ dans le premier degré.
 
@@ -1679,7 +1636,6 @@ Ces mesures commencent à produire leurs effets : en 2019, la « proportion d�
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2021 PRÉVENIR LES DIFFICULTÉS ET LES RUPTURES Inclusion sociale DPT 49 -->
 
 Précisions méthodologiques
 
@@ -1726,7 +1682,6 @@ Champ : enseignement privé sous contrat, France métropolitaine + DROM
 Mode de calcul :
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Inclusion sociale DPT PRÉVENIR LES DIFFICULTÉS ET LES RUPTURES PLF 2021 -->
 
 - numérateur : élèves venant d’une école privée, entrant en 6e hors SEGPA (section d’enseignement général et professionnel adapté) dans les établissements publics et privés, dont l’âge est supérieur à l’âge « normal » ;
 
@@ -1778,7 +1733,6 @@ L’application du décret n° 2014-1377 du 18 novembre 2014 relatif au suivi e
 Par ailleurs, le développement des « stages de réussite », en particulier pour les élèves de CM2, la redéfinition des cycles, notamment le cycle 3 « CM1-CM2-sixième », et le renforcement du conseil école-collège constituent de puissants leviers pour favoriser la continuité des apprentissages et renforcer la cohérence éducative entre l’école et le collège, leviers qui produisent progressivement leurs effets.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2021 PRÉVENIR LES DIFFICULTÉS ET LES RUPTURES Inclusion sociale DPT 51 -->
 
 Les réalisations pour l’année 2019 font État d’une nouvelle baisse de la proportion d’élèves en retard à l’entrée en sixième quel que soit le sous-indicateur considéré, notamment en éducation prioritaire (- 2,2 points à 12,6 % « en REP+ » et - 2 points à 9,4 % « en REP »). Cette tendance continue justifie, d’une part, d’actualiser à la baisse les prévisions pour 2020 et, d’autre part, de fixer des cibles volontaristes pour 2023, à savoir : 3,5 % au « total », 8 % « en REP+ », 5 % « en REP » et 3 % « hors REP+/REP ».
 
@@ -1824,7 +1778,6 @@ La loi du 11 février 2005 pour l’égalité des droits et des chances, la part
 Les élèves orientés dans les unités localisées pour l’inclusion scolaire (ULIS) sont ceux qui, en plus des aménagements et adaptations pédagogiques et des mesures de compensation mis en œuvre par les équipes éducatives, nécessitent un enseignement adapté dans le cadre de regroupements et dont le handicap ne permet pas d’envisager une scolarisation individuelle continue dans une classe ordinaire.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Inclusion sociale DPT PRÉVENIR LES DIFFICULTÉS ET LES RUPTURES PLF 2021 -->
 
 Les ULIS sont des dispositifs d’appui qui doivent permettre, lorsque cela est possible, des temps d’inclusion au sein des classes ordinaires où les élèves en situation de handicap peuvent effectuer des apprentissages à un rythme proche de celui des autres élèves.
 
@@ -1847,7 +1800,6 @@ Le décret n° 2017-169 du 10 février 2017 relatif au certificat d'aptitude pr
 Outre le renforcement de l'homogénéisation des pratiques et la revalorisation des carrières, ces nouvelles modalités de formation et de certification permettent de choisir des compléments de formation, ce qui est favorable à une gestion mieux adaptée du vivier des enseignants spécialisés pour améliorer la couverture de besoins parfois difficiles à prévoir. Elles devraient, dans la durée, renforcer l’attractivité de cette certification et permettre de mieux pourvoir les postes proposés : en effet, avec environ 2 500 candidats au CAPPEI et un taux de réussite de 70 %,  ce sont quelque 1 750 enseignants spécialisés supplémentaires qui sont certifiés chaque année et qui pourraient donc couvrir les besoins, le problème résidant, pour le premier degré, dans l’attractivité des postes, en comparaison de l’exercice en ULIS dans le second degré.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2021 PRÉVENIR LES DIFFICULTÉS ET LES RUPTURES Inclusion sociale DPT 53 -->
 
 Dans ce contexte, la prévision pour 2020 a été revue à la baisse (70 % au lieu de 74%) ; la prévision 2021 et la cible 2023 ont été fixées respectivement à 72 % et 76 %.
 
@@ -1891,7 +1843,6 @@ c : (Nombre d’admis au DNB dans les établissements hors EP) / (nombre de pr�
 *EP : éducation prioritaire.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Inclusion sociale DPT PRÉVENIR LES DIFFICULTÉS ET LES RUPTURES PLF 2021 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1927,7 +1878,6 @@ Champ  : enseignement public, hors SEGPA (section d’enseignement général et
 Mode de calcul :
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2021 PRÉVENIR LES DIFFICULTÉS ET LES RUPTURES Inclusion sociale DPT 55 -->
 
 Indicateur construit à partir du stock d’élèves en 3e à la rentrée N dans les établissements publics, dont l’âge est supérieur à l’âge « normal » (14 ans à l’entrée en troisième) :
 
@@ -1970,7 +1920,6 @@ Mode de calcul : indicateur construit à partir du nombre d’élèves en 3e d
 Total : élèves de 3e dans le privé sous contrat et ayant au moins un an de retard / entrant en 3e dans le privé sous contrat.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Inclusion sociale DPT PRÉVENIR LES DIFFICULTÉS ET LES RUPTURES PLF 2021 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2017,7 +1966,6 @@ Cet indicateur mesure la capacité des lycées d’enseignement général et tec
 Il ne s’agit pas du taux d’accès au baccalauréat d’une promotion d’élèves de seconde, mais d’un taux d’accès transversal, produit des taux d’accès de seconde en première, de première en terminale et de terminale au baccalauréat, l’année scolaire considérée. Par exemple, un élève de seconde générale et technologique en 2017-2018 a 90,4 % de chances d’obtenir le baccalauréat général ou technologique, en appliquant à sa scolarité au lycée les mêmes taux de passage en classe supérieure et de redoublement que ceux constatés en 2017 et 2018, ainsi que les mêmes taux de réussite au baccalauréat que ceux de la session 2018.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2021 PRÉVENIR LES DIFFICULTÉS ET LES RUPTURES Inclusion sociale DPT 57 -->
 
 Taux d’accès à un CAP, un baccalauréat professionnel ou un BTS des élèves et apprentis de première année des cycles de formation correspondants
 
@@ -2055,7 +2003,6 @@ Les taux d’accès des élèves de 1ère année de BTS au diplôme, que ce soit
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Inclusion sociale DPT PRÉVENIR LES DIFFICULTÉS ET LES RUPTURES PLF 2021 -->
 
 Précisions méthodologiques
 
@@ -2084,7 +2031,6 @@ Malgré des taux de couverture élevés, les réalisations 2019, tant pour le pr
 La prise en compte de plusieurs facteurs peut expliquer cette situation :  l’augmentation rapide et continue du nombre des notifications d’affectation des élèves en situation de handicap en « ULIS »  peut entraîner des délais et des discontinuités au niveau du taux de couverture des notifications ; ces notifications sont prononcées tout au long de l’année scolaire par la commission des droits et de l’autonomie des personnes handicapées (CDAPH), alors que l’ouverture des dispositifs collectifs ne peut être décidée que pour une mise en œuvre effective à la rentrée scolaire suivante ;  les besoins ne sont pas totalement couverts malgré la création d’ULIS supplémentaire à chaque rentrée scolaire et les élèves en situation d’handicap bénéficiant d’une notification d’affectation en ULIS, faute de places disponibles, sont scolarisés en classe ordinaires.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2021 PRÉVENIR LES DIFFICULTÉS ET LES RUPTURES Inclusion sociale DPT 59 -->
 
 Les prévisions actualisées pour 2020 et les prévisions pour 2021 tiennent compte de ces facteurs en projetant une hausse maîtrisée du taux comme dans l’enseignement public. Ainsi, la cible 2023 demeure volontariste afin que les progrès constatés soient amplifiés et consolidés en ancrant durablement le principe d’une école inclusive.
 
@@ -2120,7 +2066,6 @@ Taux de couverture des notifications d’affectation en ULIS :
 Le taux de couverture des notifications d’affectation en unités localisées d’intégration scolaire (ULIS) des commissions des droits et de l’autonomie des personnes handicapées (CDAPH) est calculé à partir d’une enquête en ligne DEPP – DGESCO sur la scolarisation des élèves handicapés, renseignée par les enseignants référents de ces élèves. Cette enquête est arrêtée au 15 novembre de l’année N.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Inclusion sociale DPT PRÉVENIR LES DIFFICULTÉS ET LES RUPTURES PLF 2021 -->
 
 Le calcul de ce taux de couverture est obtenu en rapportant le nombre d’élèves scolarisés en ULIS avec prescription au 15 novembre de l’année N au nombre total de notifications d’affectation en ULIS à cette date, à temps complet ou temps partiel, et est exprimé en pourcentage : 100 x nombre d’élèves en situation de handicap scolarisés en ULIS au 15 novembre de l’année N / nombre de notifications d’affectation en ULIS au 15 novembre de l’année N.
 
@@ -2145,7 +2090,6 @@ Ces créations d'ULIS répondent au besoin croissant de continuité des parcours
 Le « pourcentage de postes spécialisés en ULIS occupés par des enseignants spécialisés ou en cours de spécialisation », qui avait diminué entre 2017 et 2018, est de nouveau en augmentation (+ 1 point soit 81,2 % en 2019). À cet égard, la formation au certificat d'aptitude professionnelle aux pratiques de l'éducation inclusive (CAPPEI), bien que récente (décret n° 2017-169 du 10 février 2017), est en cours d’ajustement pour permettre d’offrir une équivalence aux enseignants disposants du 2C-ASH au CAPPEI sans passage d’épreuve supplémentaire et d’ouvrir l’accès à cette certification par la voie de la validation des acquis de l’expérience.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2021 PRÉVENIR LES DIFFICULTÉS ET LES RUPTURES Inclusion sociale DPT 61 -->
 
 ### INDICATEUR P141-345-330
 
@@ -2194,7 +2138,6 @@ Dans les REP+, le temps enseignant est organisé différemment grâce à une pon
 Aux niveaux national et académique, des actions ont été engagées depuis la rentrée 2015 pour stabiliser ces équipes au travers de mesures de revalorisation notable du régime indemnitaire spécifique des personnels exerçant dans les écoles et collèges de l’éducation prioritaire (REP+ et REP) prévues par le décret n° 2015-1087 du 28 août 2015  ; par ailleurs, depuis 2017, un nouveau grade a été créé – la classe exceptionnelle – qui est « prioritairement accessible » aux enseignants ayant exercé pendant au moins huit ans en éducation prioritaire. Enfin, une prime supplémentaire de
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Inclusion sociale DPT PRÉVENIR LES DIFFICULTÉS ET LES RUPTURES PLF 2021 -->
 
 3 000 euros nets annuels a été déployée progressivement pour les agents des réseaux d’éducation prioritaire renforcés (REP+) : après un premier complément de 1 000 euros par rapport au régime antérieur perçu en 2018-2019, les personnels exerçant en REP+ se sont vu octroyer 1 000 euros nets supplémentaires pour l’année 2019-2020 et l’effort de revalorisation sera poursuivi.
 
@@ -2234,7 +2177,6 @@ Le taux de couverture des notifications de mise à disposition de matériels pé
 Pour les deux ensembles de sous-indicateurs, l’année 2019 correspond à l’année scolaire 2019-2020.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2021 PRÉVENIR LES DIFFICULTÉS ET LES RUPTURES Inclusion sociale DPT 63 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2253,7 +2195,6 @@ La rénovation importante du dispositif d'accompagnement, par une approche plus 
 La mise à disposition de matériels pédagogiques adaptés, après avis de la CDAPH, contribue également à l’amélioration de la qualité de vie à l’école d’élèves en situation de handicap. Le ministère de l’éducation nationale, de la jeunesse et des sports soutient le développement de nombreuses ressources numériques adaptées, accessibles aux élèves à besoins spécifiques et couvrant les divers champs du handicap, notamment dans le cadre du programme investissements d’avenir (PIA). La rénovation du dispositif d'accompagnement doit également permettre d’améliorer progressivement la couverture des notifications de matériels pédagogiques adaptés. La prévision du taux de couverture est ainsi ajustée à 80 % pour 2020 et fixée à 82 % pour 2021, avec une cible à 85 % pour 2023.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Inclusion sociale DPT PRÉVENIR LES DIFFICULTÉS ET LES RUPTURES PLF 2021 -->
 
 ### OBJECTIF DPT-732
 
@@ -2307,7 +2248,6 @@ Les prévisions sont basées sur les hypothèses de calcul suivantes :
 - Prise en compte, d’une part, des places dont l’ouverture est prévue dans le cadre du programme gouvernemental de construction de 60 000 logements étudiants sur 5 ans (Plan 2018-2022), et, d’autre part des pertes de capacité liées aux réhabilitations (augmentation de la taille moyenne du logement) et à la restitution de logements (adaptation géographique de l’offre à la demande, optimisation des dépenses locatives).
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2021 PRÉVENIR LES DIFFICULTÉS ET LES RUPTURES Inclusion sociale DPT 65 -->
 
 - Hypothèse d'augmentation de 1,03 % à la rentrée 2020 des boursiers MESRI sur critères sociaux. Le développement du logement étudiant est une priorité en matière de vie étudiante. L’objectif est de permettre au plus grand nombre d’étudiants qui en font la demande – et prioritairement aux étudiants boursiers - d’accéder à un hébergement de qualité et à un moindre coût. A ce titre, le réseau des CROUS est fortement mobilisé pour l’atteinte des objectifs du plan 60 000.
 
@@ -2353,7 +2293,6 @@ De même, de nombreux étudiants ont restitué dès mars et de manière anticip�
 Enfin, la mise en œuvre du repas social à un euro au profit des étudiants boursiers va encore minorer le montant des ressources propres dans le domaine de la restauration, ce qui dégradera mécaniquement le taux de couverture de cette activité (le différentiel de coût étant compensé via un abondement de la subvention pour charges de service public).
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Inclusion sociale DPT PRÉVENIR LES DIFFICULTÉS ET LES RUPTURES PLF 2021 -->
 
 Les cibles affichées sont donc établies pour une grande part sur des données estimatives, sur la base d’hypothèses dont la réalisation reste pour une bonne part incertaine.
 
@@ -2402,7 +2341,6 @@ L‘indicateur résulte donc :
 - au dénominateur, du montant total des crédits de l'action 2 du programme 224.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2021 PRÉVENIR LES DIFFICULTÉS ET LES RUPTURES Inclusion sociale DPT 67 -->
 
 Source des données :  OPUS
 
@@ -2441,7 +2379,6 @@ Source des données : Base de données OSIRIS hors Corse, Wallis et Futuna et Po
 - Sous-indicateur 1.2.1 : Statistique OSIRIS « personnes handicapées » dans la rubrique « statuts des personnes ». S’agissant des crédits alloués en faveur des personnes en situation de handicap, il a été décidé, à partir du PAP 2019 et conformément au contrat de performance liant l’État à l’Agence nationale du Sport, de cumuler la totalité des crédits attribués aux 2 fédérations spécifiques (handisport et sport adapté) mais aussi les crédits attribués pour le développement des actions des autres fédérations (valides) à destination des personnes en situation de handicap afin d’avoir une vision plus exhaustive des actions réalisées en la matière.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Inclusion sociale DPT PRÉVENIR LES DIFFICULTÉS ET LES RUPTURES PLF 2021 -->
 
 - Sous-indicateur 1.2.2 : Statistique OSIRIS « Féminin » dans la rubrique « Genre du public bénéficiaire ». Il a été décidé, à partir du PAP 2019 et conformément au contrat de performance liant l’État à l’Agence nationale du sport, de ne plus se limiter aux 2 seules modalités « développement de la pratique féminine » et « formation des dirigeantes » (trop réducteur) mais d’élargir le périmètre à toutes les actions (quelle que soit la modalité) dont les bénéficiaires sont les femmes et les jeunes filles.
 
@@ -2492,7 +2429,6 @@ Pour l’année 2021, les crédits de l’Agence nationale du Sport dédiés aux
 [^2]: [2] En 2020 le montant total de la part territoriale est de 129,1M€ dont 3,1 M€ pour les transferts indirects de la Corse, Wallis et Futuna et de la Polynésie Française
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2021 PRÉVENIR LES DIFFICULTÉS ET LES RUPTURES Inclusion sociale DPT 69 -->
 
 Précisions méthodologiques
 
@@ -2527,12 +2463,10 @@ Les prévisions actualisées pour 2020 et la cible 2021 sont identiques à celle
 En raison des travaux de rénovation du Handiguide – rouvert en décembre 2019 -   et des impacts de la crise épidémique du COVID -19, la déclaration des structures garantissant l’accueil de personnes en situation de handicap s’est faite de manière très progressive ce qui conduit à une baisse importante mais conjoncturelle du volume total de lieux d’accueil et de pratique d’APS pour les personnes en situation de handicap.  Ce volume est estimé à 2300 en aout 2020.  Pour 2021, la prévision est maintenue à 7 000, la refonte du Handiguide s'accompagne d'une forte mobilisation du Comité paralympique et sportif français,  des fédérations sportives et de l’appui de l’Agence nationale du sport.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Inclusion sociale DPT PRÉVENIR LES DIFFICULTÉS ET LES RUPTURES PLF 2021 -->
 
 Le nombre de clubs garantissant l’accueil de personnes en affection de longue durée est identifié à 5 940 pour 2020. Cette identification résulte d'une consolidation, effectuée sur la base des données transmises par les DR(D)JSCS et prenant appui sur la nouvelle base méthodologique harmonisée pour le recueil de cet indicateur fin 2019 conformément aux objectifs de la Stratégie nationale sport santé 2019 – 2024. Toutefois, la campagne de sensibilisation continue auprès des fédérations sportives prévue en 2019/2020 a été reportée pour la saison 2020/2021 et devrait permettre d’affiner le recueil des données et de faire progresser sensiblement l’indicateur en 2021.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2021 MIEUX ACCOMPAGNER LES PERSONNES EN DIFFICULTÉ ET LES ENCOURAGER DANS UN PARCOURS D'INSERTION Inclusion sociale DPT 71 -->
 
 ## AXE 2 : MIEUX ACCOMPAGNER LES PERSONNES EN DIFFICULTÉ ET LES ENCOURAGER DANS UN PARCOURS D'INSERTION
 
@@ -2559,7 +2493,6 @@ En 2017, en dépit des revalorisations du montant forfaitaire du RSA de 2% le 1e
 Au 31 décembre 2018, 379 700 personnes perçoivent l’ASS. Après deux années de forte croissance en 2012 et 2013 (respectivement +11,2 % et +10,3 %), la hausse du nombre d’allocataires de l’ASS était moindre en 2014 (+4,2 %), puis quasi nulle en 2015 (+0,2 %). Depuis, le nombre d’allocataires ne cesse de diminuer, de manière plus soutenue chaque année : -3,9 % en 2016, -6,0 % en 2017 et -11,1 % en 2018. Au total, entre fin 2015 et fin 2018, le nombre d’allocataires a baissé de 93 000 (-19,7 %).
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Inclusion sociale DPT MIEUX ACCOMPAGNER LES PERSONNES EN DIFFICULTÉ ET LES ENCOURAGER DANS UN PARCOURS D'INSERTION PLF 2021 -->
 
 La prime d’activité n’est pas un minimum social mais une prestation sociale destinée aux travailleurs modestes dès 18 ans, qu’ils soient salariés ou qu’ils exercent une activité indépendante. Elle a été créée par la loi n°2015-994 du 17 août 2015 relative au dialogue social et à l’emploi, en remplacement de la prime pour l’emploi (PPE) et du volet « activité » du revenu de solidarité active (RSA). Elle vise tant à soutenir le pouvoir d’achat des travailleurs modestes qu’à inciter au maintien dans l’emploi ou à la reprise d’activité. Dès sa mise en œuvre, on a pu constater son succès avec 2,58 millions de foyers bénéficiaires en décembre 2016 et un taux de recours dépassant 70% en moyenne par trimestre (alors qu’à l’inverse, l’ancien RSA activité souffrait d’un fort taux de non-recours estimé à 68%).
 
@@ -2586,7 +2519,6 @@ Depuis le mois d’avril 2018, de nombreux travaux ont été engagés sur l’or
 - Mission confiée à Christine CLOREC, députée d’Ille-et-Vilaine, et Julien DAMON, sur « La juste prestation – Pour des prestations et un accompagnement ajusté » ;
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2021 MIEUX ACCOMPAGNER LES PERSONNES EN DIFFICULTÉ ET LES ENCOURAGER DANS UN PARCOURS D'INSERTION Inclusion sociale DPT 73 -->
 
 - Mission de préparation du volet insertion des conventions de lutte contre la pauvreté et d’accès à l’emploi, confiée à Frédéric BIERRY, président du Conseil départemental du Bas-Rhin, menée avec la DITP, la DGCS, la DGEFP, la CNAF et Pôle emploi.
 
@@ -2625,7 +2557,6 @@ Enfin, les données fournies par la CNAF sur l’ancienneté dans le dispositif 
 En contrepartie des mesures prises par les collectivités territoriales pour accélérer l’orientation et la mise en accompagnement, et pour garantir un accompagnement de qualité, les allocataires du RSA devront s’engager pleinement dans leur parcours d'insertion.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Inclusion sociale DPT MIEUX ACCOMPAGNER LES PERSONNES EN DIFFICULTÉ ET LES ENCOURAGER DANS UN PARCOURS D'INSERTION PLF 2021 -->
 
 C’est dans cette dynamique que la Délégation interministérielle à la prévention et à la lutte contre la pauvreté (DIPLP) et la Haut-commissariat à l’inclusion dans l’emploi et à l’engagement des entreprises (HCIEEE) mènent actuellement une concertation autour du futur service public de l’insertion (SPIE) dont l’État sera le garant.
 
@@ -2668,7 +2599,6 @@ La politique de l’emploi doit donc maintenir ses objectifs et amplifier son ac
 Dans le champ de l’emploi et de l’insertion, des aides d’urgence forfaitaires et des aides à l’accompagnement à la transformation ont été versées aux structures de l’emploi de l’insertion (insertion par l’activité économique, entreprises adaptées). Ces mesures doivent permettre de sécuriser les trajectoires d’inclusion dans l’emploi initialement prévues et faire face à l’augmentation du taux de chômage en 2021.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2021 MIEUX ACCOMPAGNER LES PERSONNES EN DIFFICULTÉ ET LES ENCOURAGER DANS UN PARCOURS D'INSERTION Inclusion sociale DPT 75 -->
 
 Par ailleurs, le Gouvernement a choisi d’investir massivement dans la formation des jeunes éloignés de l’emploi, notamment les jeunes décrocheurs et les jeunes peu ou pas qualifiés, au travers de la stratégie nationale de prévention et de lutte contre la pauvreté, de la réforme de l’apprentissage et du plan d’investissement dans les compétences. C’est pourquoi, dans le cadre de la crise sanitaire et économique, le Premier ministre a présenté le 23 juillet dernier les mesures du plan « #1 jeune, 1 solution » qui met l’accent sur plusieurs dispositifs mis en œuvre dans le programme 102. Dans le cadre de ce plan, le nombre de contrats aidés, c’est-à-dire les Contrats d’accompagnement dans l’emploi (CAE) - Parcours emploi compétences (PEC) dans le secteur non-marchand et de Contrats initiative emploi (CIE) dans le secteur marchand augmentera pour atteindre 130 000 contrats dédiés au public Jeune en 2021.
 
@@ -2687,7 +2617,6 @@ Des travaux interministériels et partenariaux ont été engagés à partir de 
 Ces travaux ont été prolongés par la stratégie nationale de prévention et de lutte contre la pauvreté qui renforce les crédits de l’État en soutien à ces structures : le budget annuel consacré aux structures passe ainsi de 5 M€ en 2018 à 9 M€/an à partir de 2019 et jusqu’en 2022.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Inclusion sociale DPT MIEUX ACCOMPAGNER LES PERSONNES EN DIFFICULTÉ ET LES ENCOURAGER DANS UN PARCOURS D'INSERTION PLF 2021 -->
 
 Intervenant auprès des jeunes en situation notamment de mal être ou de décrochage scolaires, les PAEJ constituent en effet un appui important dans le cadre du deuxième engagement de la stratégie visant à garantir un parcours de formation pour tous les jeunes, puisque l’un des principaux enjeux identifiés est d’aller vers les jeunes les plus fragiles pour les remobiliser dans un parcours d’insertion.
 
@@ -2714,7 +2643,6 @@ Par ailleurs, cette ambition est confortée par la réforme de l’obligation d�
 Ces avancées pour une politique de l’emploi des travailleurs handicapés plus inclusive, offre un environnement plus cohérent de soutien et de valorisation des actions des employeurs en faveur de l’accès, des personnes en situation de handicap, à un emploi durable et de qualité.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2021 MIEUX ACCOMPAGNER LES PERSONNES EN DIFFICULTÉ ET LES ENCOURAGER DANS UN PARCOURS D'INSERTION Inclusion sociale DPT 77 -->
 
 ### 4) Favoriser les conditions d’insertion professionnelle des détenus
 
@@ -2737,7 +2665,6 @@ Dans ce contexte, l’agence du travail d’intérêt général et de l’insert
 En parallèle, l’agence du travail d’intérêt général et de l’insertion professionnelle œuvre à la valorisation des activités du service général, notamment par le biais d’un programme d’implantation de nouvelles boulangeries au sein de plusieurs établissements pénitentiaires. Ces boulangeries permettront non seulement de proposer une production alimentaire artisanale de proximité aux personnes détenues et aux personnels de ces établissements, mais aussi de former et d’offrir des postes de boulanger à des personnes détenues, particulièrement valorisables à l’extérieur s’agissant d’un métier en tension.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Inclusion sociale DPT MIEUX ACCOMPAGNER LES PERSONNES EN DIFFICULTÉ ET LES ENCOURAGER DANS UN PARCOURS D'INSERTION PLF 2021 -->
 
 Par ailleurs, en collaboration avec la délégation générale à l’emploi et à la formation professionnelle (DGEFP) et Pôle emploi, l’agence coordonne la mise en œuvre de l’insertion par l’activité économique en détention. Une phase pilote d’implantation de structures d’insertion par l’activité économique (SIAE) a d’abord été initiée dans six établissements pénitentiaires depuis 2016, pour une durée de 3 ans, au bénéfice de 60 équivalents temps plein d’opérateurs en insertion, soit 10 équivalents temps plein par établissement pilote. Le dispositif concerne des ateliers et chantiers d’insertion (ACI). Suite à une évaluation conduite par un cabinet privé dont les résultats ont été rendus en 2019, il été décidé en lien avec la DGEFP et le Haut-commissariat à l’inclusion dans l'emploi et à l'Engagement des entreprises de déployer plus largement les SIAE en détention dès 2020.
 
@@ -2752,7 +2679,6 @@ Par ailleurs, la DG Pôle emploi met à disposition de la DAP un chargé de miss
 La convention cadre nationale 2017-2019 a permis de consolider les acquis de la convention précédente en renforçant la coopération entre les partenaires en charge de l’insertion sociale et professionnelle des PPSMJ durant leur période de détention. Dans la perspective d’améliorer l’employabilité des PPSMJ tout au long de leur parcours d’exécution de peine, le dispositif Clea a été déployé (premier niveau de certification professionnelle établi par les partenaires sociaux), un partenariat en région a été renforcé dans le cadre du PIC (plan d’investissement compétences) et l’articulation « dedans-dehors » a été développé afin d’accélérer le retour à l’emploi et lutter contre la récidive. Dans ce cadre, deux expérimentations sont suivies tout particulièrement au niveau national :
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2021 MIEUX ACCOMPAGNER LES PERSONNES EN DIFFICULTÉ ET LES ENCOURAGER DANS UN PARCOURS D'INSERTION Inclusion sociale DPT 79 -->
 
 - « accompagnement PPSMJ par un psychologue Pôle emploi » (Pays-de-la-Loire) :
 
@@ -2783,7 +2709,6 @@ La formation professionnelle par la voie de l’alternance facilite l’insertio
 La loi du 5 septembre 2018 a concrétisé cet engagement en renforçant l’attractivité de l’apprentissage et en simplifiant les démarches administratives associées tant pour l’ouverture d’un centre de formation que pour la conclusion d’un contrat d’apprentissage. Ainsi, la loi pour la liberté de choisir son avenir professionnel simplifie le recours à l’apprentissage pour les entreprises par le rapprochement du cadre d’exécution du contrat d’apprentissage avec le droit commun et par la création d’une aide unique pour les entreprises de moins de 250 salaries concluant un contrat d’apprentissage pour la préparation d’un diplôme équivalent au plus au baccalauréat.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Inclusion sociale DPT MIEUX ACCOMPAGNER LES PERSONNES EN DIFFICULTÉ ET LES ENCOURAGER DANS UN PARCOURS D'INSERTION PLF 2021 -->
 
 Les choix d’orientation vers l’apprentissage pour les jeunes et leur famille sont sécurisés avec la mise en place d’une prépa apprentissage dans le cadre du plan d’investissement dans les compétences et de l’aide au permis de conduire à hauteur de 500 euros. L’accès à l’apprentissage est enfin désormais ouvert jusqu’à l’âge de 30 ans.
 
@@ -2814,7 +2739,6 @@ Il comprend des mesures mises en œuvre dès décembre 2017 en classe de termina
 La loi n° 2018-166 du 8 mars 2018 relative à l'orientation et à la réussite des étudiants conforte la procédure nationale de préinscription mais celle-ci voit son fonctionnement totalement remanié pour plus d’équité et de transparence et pour favoriser la réussite des étudiants. Dans ce cadre, la plateforme Parcoursup s’est substituée au portail Admission Post-Bac (APB).
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2021 MIEUX ACCOMPAGNER LES PERSONNES EN DIFFICULTÉ ET LES ENCOURAGER DANS UN PARCOURS D'INSERTION Inclusion sociale DPT 81 -->
 
 ### 7) Contribuer à promouvoir l'égalité des chances pour l'accès aux formations de l'enseignement supérieur des différentes classes sociales.
 
@@ -2845,7 +2769,6 @@ D’autres aides sont accordées aux étudiants. Il s’agit :
 La politique du Gouvernement en faveur de la santé est pilotée au niveau du Comité interministériel pour la santé (CIS). Le Premier ministre a rappelé lors du CIS du 26 mars 2018 que « la prévention doit devenir centrale dans toutes les actions qui visent à améliorer la santé de tous nos concitoyens ». Pour la première fois en France, l'ensemble du Gouvernement s'est engagé résolument pour que la promotion en santé et la prévention soient au cœur des priorités de la politique de santé.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Inclusion sociale DPT MIEUX ACCOMPAGNER LES PERSONNES EN DIFFICULTÉ ET LES ENCOURAGER DANS UN PARCOURS D'INSERTION PLF 2021 -->
 
 Avec la parution du premier Plan national de santé publique (PNSP) « Priorité prévention », l'ensemble des acteurs et décideurs du monde de la santé et des autres secteurs sont conviés à un projet d'envergure pour améliorer la santé de la population. Au-delà du ministère des Solidarités et de la Santé, des agences sanitaires et de la Caisse nationale d'assurance maladie, la rédaction du PNSP a impliqué tous les ministères. Ce plan aborde tous les sujets de prévention selon une approche chronologique des âges de la vie, des « 1 000 premiers jours » au « bien vieillir ». Plan dynamique, il est mis à jour chaque année lors de la réunion du CIS.
 
@@ -2866,7 +2789,6 @@ La direction de l’administration pénitentiaire (DAP) se fixe pour objectif d�
 L’article 27 de la loi pénitentiaire prévoit que toute personne détenue condamnée participe au moins à l’une des activités qui lui est proposée dès lors qu’elle a pour finalité la réinsertion. Afin d’accompagner la mise en œuvre concrète de l’article 27, l’article R.57-9-1 du Code de procédure pénale (CPP), modifié par le décret n° 2014-442 du 24 avril 2014, dispose que « la personne détenue condamnée remplit l’obligation qui lui incombe en vertu de l’article 27 de la loi n° 2009-1436 du 24 novembre 2009 lorsqu’elle exerce au moins l’une des activités relevant de l’un des domaines suivants : travail, formation professionnelle, enseignement, activités éducatives, culturelles, socioculturelles, sportives et physiques. ».
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2021 MIEUX ACCOMPAGNER LES PERSONNES EN DIFFICULTÉ ET LES ENCOURAGER DANS UN PARCOURS D'INSERTION Inclusion sociale DPT 83 -->
 
 Ces activités excluent celles relevant des droits civils (culte, maintien des liens familiaux, parloirs, unités de vie familiale, consultations juridiques, etc.) et sociaux (consultations médicales, points d’écoute, notamment avec les visiteurs de prison) ou des droits humains (promenades, etc.).
 
@@ -2889,7 +2811,6 @@ Le numérique aussi présente des opportunités majeures dans la mesure où il p
 Concernant les soins en addictologie, la circulaire N°DHOS/02/2008/299 du 26 septembre 2008 relative à la filière hospitalière de soins en addictologie précise l’organisation hospitalière et conforte la place des équipes de liaison et de soins en addictologie (ELSA) dans leur rôle de liaison. La filière, constituée d’un ou plusieurs établissements de santé, comprend 3 niveaux (proximité, recours sur un territoire, recours régional) :
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Inclusion sociale DPT MIEUX ACCOMPAGNER LES PERSONNES EN DIFFICULTÉ ET LES ENCOURAGER DANS UN PARCOURS D'INSERTION PLF 2021 -->
 
 - Le niveau 1 correspondant à la proximité et réalisant des consultations, une activité de liaison et permettant un accès à des lits pour sevrages simples ;
 
@@ -2930,7 +2851,6 @@ Par ailleurs, le dispositif de fongibilité partielle de l’enveloppe financi�
 Eu égard aux besoins exprimés sur les territoires, la stratégie nationale de prévention et de lutte contre la pauvreté prévoit la création de 1 450 places nouvelles d’ici 2022, pour atteindre un niveau d’équipement très supérieur au niveau actuel. Afin de permettre une répartition territoriale équilibrée, deux clés de répartition décrivant la précarité de la population ont été déterminées, (faute d’indicateurs de santé des personnes en situation de précarité (la part des personnes en dessous du seuil de pauvreté monétaire à 50% et la part des places de l’hébergement de la région dans le total de la France entière).
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2021 MIEUX ACCOMPAGNER LES PERSONNES EN DIFFICULTÉ ET LES ENCOURAGER DANS UN PARCOURS D'INSERTION Inclusion sociale DPT 85 -->
 
 Une étude portant sur les parcours des personnes dans ces structures visant à caractériser l’efficience des LAM et LHSS en termes d’inclusion sociale des personnes accueillies a été publiée. Un apport important des LAM et des LHSS est l’amélioration tendent vers l’action de l’articulation entre les acteurs de l’insertion, de l’accueil et de l’hébergement et du secteur médico-social afin d’éviter les retours à la rue en sortie de dispositif, dans une logique de parcours plus fluide.
 
@@ -2953,7 +2873,6 @@ Par ailleurs, une gestion rigoureuse de ce dispositif est mise en œuvre grâce 
 Ainsi, les services de l’agent comptable de la CNAM effectuent des contrôles sur un échantillon représentatif des dossiers de demandes d’AME, selon un plan de contrôle visant à vérifier tant la procédure d’instruction que le contenu du dossier (justification de l'identité, de la résidence et des ressources).
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Inclusion sociale DPT MIEUX ACCOMPAGNER LES PERSONNES EN DIFFICULTÉ ET LES ENCOURAGER DANS UN PARCOURS D'INSERTION PLF 2021 -->
 
 L’objectif de 10 % de dossiers contrôlés fixé pour l’année 2019, qui garantit le contrôle d’un échantillon significatif de demandes, a été dépassé avec 11,4 % de dossiers contrôlés. 227 dossiers ont ainsi révélé des anomalies avec une incidence financière (soit 0,95 % des dossiers contrôlés) pour un montant d’indus de 30 414 €.
 
@@ -2986,7 +2905,6 @@ La lutte contre la précarité alimentaire bénéficie ainsi de financements pub
 Les crédits budgétaires de l’aide alimentaire proviennent du Programme 304 action 14 (en AE, 59,1M€ et 58,7M€ en CP en 2019) et du Fonds européen d’aide aux plus démunis (FEAD, 73,4M€ en 2019).  Pour la programmation 2014-2020, la France bénéficie d’une enveloppe financière d’un montant total de 587,4 M€ .
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2021 MIEUX ACCOMPAGNER LES PERSONNES EN DIFFICULTÉ ET LES ENCOURAGER DANS UN PARCOURS D'INSERTION Inclusion sociale DPT 87 -->
 
 Au sein de la stratégie nationale de prévention et de lutte contre la pauvreté, les mesures financées ont également une portée interministérielle. Il s’agit de :
 
@@ -3013,7 +2931,6 @@ Au sein de la stratégie de prévention et de lutte contre la pauvreté des enfa
 ### VERS DES DROITS SOCIAUX PLUS ACCESSIBLES, PLUS ÉQUITABLES ET PLUS INCITATIFS À L'ACTIVITÉ - SOUTENIR L'INCITATION À L'ACTIVITÉ ET LE POUVOIR D'ACHAT PAR LA PRIME D'ACTIVITÉ
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Inclusion sociale DPT MIEUX ACCOMPAGNER LES PERSONNES EN DIFFICULTÉ ET LES ENCOURAGER DANS UN PARCOURS D'INSERTION PLF 2021 -->
 
 ### OBJECTIF DPT-423
 
@@ -3077,7 +2994,6 @@ Au numérateur : nombre de couples bénéficiaires de la prime d’activité don
 Au dénominateur : nombre de foyers en couple et bénéficiaires de la PA.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2021 MIEUX ACCOMPAGNER LES PERSONNES EN DIFFICULTÉ ET LES ENCOURAGER DANS UN PARCOURS D'INSERTION Inclusion sociale DPT 89 -->
 
 Source des données  : fichiers de la Caisse nationale des allocations familiales (CNAF)
 
@@ -3128,7 +3044,6 @@ Au dénominateur : nombre de travailleurs (allocataires, conjoints, enfants à c
 Source des données  : fichiers de la Caisse nationale des allocations familiales (CNAF).
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Inclusion sociale DPT MIEUX ACCOMPAGNER LES PERSONNES EN DIFFICULTÉ ET LES ENCOURAGER DANS UN PARCOURS D'INSERTION PLF 2021 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -3176,7 +3091,6 @@ Compte tenu du nombre croissant de bénéficiaires de l’AAH, du développement
 Ce sous-indicateur mesure le retour à l’emploi et le développement de la part du revenu dans les ressources des allocataires de l’AAH.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2021 MIEUX ACCOMPAGNER LES PERSONNES EN DIFFICULTÉ ET LES ENCOURAGER DANS UN PARCOURS D'INSERTION Inclusion sociale DPT 91 -->
 
 Après une baisse continue observée depuis 2015, il est attendu en hausse compte tenu des efforts menés pour faire progresser l’insertion professionnelle des personnes en situation de handicap. L’emploi en milieu ordinaire est une priorité pour le Gouvernement au regard de ses objectifs de développement d’une société inclusive.
 
@@ -3223,14 +3137,12 @@ Dénominateur :
 Nombre total de sortants de contrats aidés interrogés au cours de l’année.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Inclusion sociale DPT MIEUX ACCOMPAGNER LES PERSONNES EN DIFFICULTÉ ET LES ENCOURAGER DANS UN PARCOURS D'INSERTION PLF 2021 -->
 
 Pour les travailleurs handicapés, le Cerfa permet d’identifier les personnes qui déclarent être bénéficiaires d’une allocation pour adulte handicapé (AAH) ou qui déclarent être bénéficiaires de l’obligation d’emploi des travailleurs handicapés (BOETH).
 
 Point d'attention: Suite à la conférence de performance tenue en mai 2021, il a été convenu qu'à partir de l'exercice 2021, les données de "réalisation" affichées chaque année correspondraient aux données de l'année N-1. A titre d'exemple, lors de la rédaction du RAP 2021, la réalisation 2020 correspondra à la réalisation 2019. Cette modification a pour but de tenir compte du calendrier des PAP/RAP et de mettre fin aux problèmes de disponibilité de la donnée.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2021 MIEUX ACCOMPAGNER LES PERSONNES EN DIFFICULTÉ ET LES ENCOURAGER DANS UN PARCOURS D'INSERTION Inclusion sociale DPT 93 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -3272,7 +3184,6 @@ Remarque  : La série longue a été reprise en 2019 et tient compte des nouvell
 Les taux de sortie en emploi sont plus élevés dans les entreprises de travail temporaire (ETTI) et les associations intermédiaires (AI) que dans les entreprises d’insertion (EI) et les ateliers et chantiers d’insertion (ACI). Ces structures emploient d’une manière générale des publics moins éloignés de l’emploi et souvent plus autonomes qui se trouvent dans des situations de mise à disposition auprès d’entreprises ou de particuliers. Les ateliers et chantiers d’insertion (ACI) accueillent des publics plus éloignés de l’emploi ce qui explique des taux de sortie dans l’emploi moins importants. On note une amélioration des taux d’insertion dans l’emploi particulièrement dans l’emploi durable sur les 4 dernières années pour toutes les catégories de SIAE et notamment les ETTI pour lesquelles le taux de sortie en emploi a progressé de près de 12 points dont 9 points pour l’emploi durable. Le calcul d’une part modulée en fonction de la performance des SIAE s’est en effet accompagné d’une vigilance renforcée portée à la saisie des motifs de sortie, ce qui favorise une meilleure connaissance du devenir des salariés en insertion à leur sortie du dispositif.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Inclusion sociale DPT MIEUX ACCOMPAGNER LES PERSONNES EN DIFFICULTÉ ET LES ENCOURAGER DANS UN PARCOURS D'INSERTION PLF 2021 -->
 
 Compte tenu du rythme d’évolution constaté lors des années précédentes, malgré l’impact de la crise économique liée à l’épidémie de Covid-19, les prévisions 2020-2021 sont maintenues à la hausse par rapport aux cibles initialement retenues, en cohérence avec les objectifs fixés par la stratégie de prévention et de lutte contre la pauvreté du Gouvernement et le pacte d’ambition pour l’IAE présenté par le Conseil de l’inclusion dans l’emploi, qui visent à faire de l’IAE un levier important de l’inclusion des personnes éloignées de l’emploi. La trajectoire de croissance ambitieuse est maintenue pour le secteur, qui a bénéficié d’une aide d’urgence destinée à lui permettre de traverser cette crise en poursuivant sa transformation.
 
@@ -3317,7 +3228,6 @@ Mode de calcul  : nombre de travailleurs handicapés ayant bénéficié d’un 
 Les prévisions pour 2018,  2021 (cible) intègrent une montée en charge progressive du nombre de travailleurs handicapés en ESAT qui bénéficient d’une action de formation professionnelle. Cette progression s’inscrit dans le cadre de la mise en œuvre des deux conventions 2017-2021 conclues avec l’organisme UNIFAF (pour les ESAT associatifs) et l’Association nationale pour la formation permanente du personnel hospitalier – ANFH (pour les ESAT publics). Ces conventions visent tout particulièrement à renforcer la qualité de la démarche de formation et définissent des priorités nationales qui visent notamment à faciliter les passerelles avec le milieu ordinaire de travail (en particulier reconnaissance et validation des acquis de l’expérience, bilans de compétences...).
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2021 MIEUX ACCOMPAGNER LES PERSONNES EN DIFFICULTÉ ET LES ENCOURAGER DANS UN PARCOURS D'INSERTION Inclusion sociale DPT 95 -->
 
 La collecte des organismes paritaires collecteurs agréés (OPCO), en progression constante d’une année sur l’autre en raison notamment d’une augmentation du nombre des ESAT qui cotisent, est de nature à permettre d’accompagner cette montée en charge du nombre de bénéficiaires d’actions de formation.
 
@@ -3364,7 +3274,6 @@ Ainsi, la prévision actualisée pour 2020 du pourcentage de détenus travaillan
 La direction de l’administration pénitentiaire reste néanmoins pleinement mobilisée pour dynamiser le travail en détention dans un contexte difficile de reprise économique. Pour cela, elle s’appuie sur l'ATIGIP, notamment compétente pour piloter les politiques publiques de la formation professionnelle et du travail en milieu fermé.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Inclusion sociale DPT MIEUX ACCOMPAGNER LES PERSONNES EN DIFFICULTÉ ET LES ENCOURAGER DANS UN PARCOURS D'INSERTION PLF 2021 -->
 
 ### INDICATEUR P107-498-498
 
@@ -3406,7 +3315,6 @@ La convention nationale signée entre la direction de l’administration pénite
 Il est à noter que la compétence de la formation professionnelle a été transférée depuis le 15 juin 2019 à l’ATIGIP.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2021 MIEUX ACCOMPAGNER LES PERSONNES EN DIFFICULTÉ ET LES ENCOURAGER DANS UN PARCOURS D'INSERTION Inclusion sociale DPT 97 -->
 
 ### INDICATEUR P107-498-494
 
@@ -3456,7 +3364,6 @@ Sources de données : statistiques mensuelles agrégées/DAP, infocentre APPI.
 Fréquence : mensuelle
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Inclusion sociale DPT MIEUX ACCOMPAGNER LES PERSONNES EN DIFFICULTÉ ET LES ENCOURAGER DANS UN PARCOURS D'INSERTION PLF 2021 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -3499,7 +3406,6 @@ Dénominateur :nombre de sortants du dispositif (en y incluant ruptures et éch
 Point d'attention: A partir de l'exercice 2021, les données de "réalisation" affichées chaque année correspondraient aux données de l'année N-1. A titre d'exemple, lors de la rédaction du RAP 2021, la réalisation 2020 correspondra à la réalisation 2019. Cette modification a pour but de tenir compte du calendrier des PAP/RAP et de mettre fin aux problèmes de disponibiltés de la donnée.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2021 MIEUX ACCOMPAGNER LES PERSONNES EN DIFFICULTÉ ET LES ENCOURAGER DANS UN PARCOURS D'INSERTION Inclusion sociale DPT 99 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -3542,7 +3448,6 @@ En raison de la crise sanitaire et des conséquences économiques qu’elle enge
 ### Favoriser la poursuite d’études ou l’insertion professionnelle des jeunes à l’issue de leur scolarité secondaire
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Inclusion sociale DPT MIEUX ACCOMPAGNER LES PERSONNES EN DIFFICULTÉ ET LES ENCOURAGER DANS UN PARCOURS D'INSERTION PLF 2021 -->
 
 ### INDICATEUR P141-336-337
 
@@ -3598,7 +3503,6 @@ Indicateur : est considéré comme en emploi dans l’enquête IVA toute person
 Modalités d’interprÉtation : plus l’indicateur est proche de 0, plus les chances d’être en emploi 7 mois après la sortie du lycée sont proches de celles des 25-49 ans (0 : égalité des taux d’emploi entre entrants sur le marché du travail et population des 25-49 ans).
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2021 MIEUX ACCOMPAGNER LES PERSONNES EN DIFFICULTÉ ET LES ENCOURAGER DANS UN PARCOURS D'INSERTION Inclusion sociale 101 DPT -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -3641,7 +3545,6 @@ Cet indicateur permet d’apprécier l’adéquation des moyens mis en œuvre av
 Les ratios obtenus montrent un taux de réussite supérieur chez les étudiants boursiers à celui des non boursiers. Des statistiques développées par quelques établissements aboutissent à la même constatation. Cependant, ces résultats doivent être pris avec précaution : ils portent sur un vivier d’étudiants en troisième année de licence et ne tiennent pas compte des événements, tels que les réorientations, survenus dans les années d’études antérieures.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Inclusion sociale DPT MIEUX ACCOMPAGNER LES PERSONNES EN DIFFICULTÉ ET LES ENCOURAGER DANS UN PARCOURS D'INSERTION PLF 2021 -->
 
 Plusieurs facteurs d’explication sont possibles : la proportion de sorties du système universitaire au cours des deux premières années est peut-être plus importante chez les étudiants boursiers que chez les non boursiers, ce qui entraînerait une présence plus forte des meilleurs éléments en troisième année de licence. Ensuite, le calcul du taux de réussite n’est pas établi à partir des présents aux examens mais à partir du nombre d’inscrits. Or, les étudiants boursiers sont soumis à une obligation d’assiduité qui favorise la réussite. Enfin, un certain nombre d’étudiants non boursiers, variable suivant les filières et le niveau d’études, travaillent en parallèle de leurs études.
 
@@ -3678,7 +3581,6 @@ Ainsi, le dispositif des cordées de la réussite met en place un partenariat en
 Les cordées visent à aider ces élèves à s’engager dans une formation d’enseignement supérieur et à y réussir, en levant les barrières, notamment psychologiques et culturelles et en créant un engouement et une motivation pour la poursuite d’études. Elles proposent des actions diversifiées incluant tutorat, accompagnement scolaire mais aussi culturel et, si possible, des solutions d’hébergement.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2021 MIEUX ACCOMPAGNER LES PERSONNES EN DIFFICULTÉ ET LES ENCOURAGER DANS UN PARCOURS D'INSERTION Inclusion sociale 103 DPT -->
 
 En  2019-2020, on recense 423 « cordées de la réussite ».
 
@@ -3722,7 +3624,6 @@ Les prévisions et cibles, actualisées à partir des données constatées, tien
 Pierre angulaire du « Plan Étudiants », la plateforme d’affectation dans les formations du premier cycle de l’enseignement supérieur, Parcoursup a évolué en 2020 par rapport à 2019 pour répondre aux recommandations des usagers sollicités par le ministère de l’Enseignement supérieur, de la Recherche et de l’Innovation. Les améliorations apportées concernent tant les fonctionnalités proposées que le périmètre des formations inscrites sur Parcoursup ou encore les services multicanaux d’information et de conseil assurés à l’usager. Des simplifications ont également été réalisées (répondeur automatique ou vert dès le début de la procédure ; 1 seul point d’étape).
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Inclusion sociale DPT MIEUX ACCOMPAGNER LES PERSONNES EN DIFFICULTÉ ET LES ENCOURAGER DANS UN PARCOURS D'INSERTION PLF 2021 -->
 
 Un accès plus aisé, complet et bien documenté sur les formations a conduit à une plus forte attractivité   de la plateforme. Entre 2017 et 2019 Parcoursup a su attirer un plus grand nombre de lycéens de terminale (98,3 % des lycéens inscrits en Terminale en 2019, contre 96,3 en 2019 et 94,8 % en 2017) et a également rencontré une forte croissance des effectifs d’étudiants en réorientation et de publics en reprise d’études. En 2018, à la fin de la phase principale, un nouveau bachelier candidat avait reçu en moyenne 3,6 propositions avec 8 jours d'attente avant la première proposition. En 2019, un nouveau bachelier candidat a reçu en moyenne 4,2 propositions avec seulement 4,5 jours d’attente pour la première.
 
@@ -3747,7 +3648,6 @@ Ces « quotas », qui visent à réduire des inégalités de départ, sont des
 Limité par la loi aux formations publiques relevant du périmètre MENJ-MESRI, la politique des taux minimum boursiers a été élargie aux formations publiques relevant des autres départements ministériels et aux formations privées dans le cadre de démarches conventionnelles : en 2019 pour les établissements d'enseignement supérieur privé d'intérêt général (EESPIG) et en 2020 pour les lycées privés sous contrat de l’enseignement catholique et les lycées privés sous contrat laïcs (relevant du MENJS et du MAA).
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2021 MIEUX ACCOMPAGNER LES PERSONNES EN DIFFICULTÉ ET LES ENCOURAGER DANS UN PARCOURS D'INSERTION Inclusion sociale 105 DPT -->
 
 Dans le cadre des mesures pour la jeunesse prises en application de la loi pour l’égalité et la citoyenneté, une expérimentation a été mise en place à la rentrée 2017-2018 pour faciliter l’accès des bacheliers professionnels en STS en remplaçant la décision d’admission de l’établissement d’accueil par celle d’orientation du conseil de classe de l’établissement d’origine. Cette expérimentation s’est accompagnée d’une hausse générale des candidatures en STS par les bacheliers professionnels et par une augmentation des acceptations de candidatures en STS. Pour confirmer l’efficacité de ce dispositif, il sera proposé au Parlement, dans le cadre du projet de loi pluriannuelle pour la recherche (LPPR) de prolonger l’expérimentation pour atteindre une durée totale 6 ans.
 
@@ -3782,7 +3682,6 @@ Afin d’atteindre cet objectif, le MESRI a demandé aux recteurs d’académie 
 La loi du 18 mars 2018 relative à l’orientation et à la réussite des étudiants prévoit que, lorsque le nombre de candidatures excède les capacités d’accueil d’une formation, que la formation soit sélective ou pas, le recteur fixe un pourcentage minimal de bacheliers retenus bénéficiaires d’une bourse nationale de lycée afin de préserver la présence d’étudiants issus de milieu social modeste. En 2018-2019, 28,8 % des étudiants de CPGE étaient boursiers sur critères sociaux. Ce taux est relativement faible au regard de celui des universités (40 %) et des STS (54,6 %). A l’issue de la campagne Parcoursup 2019, 634 lycéens boursiers supplémentaires ont reçu une proposition d’admission en CPGE, soit + 8,6 % par rapport à 2018.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Inclusion sociale DPT MIEUX ACCOMPAGNER LES PERSONNES EN DIFFICULTÉ ET LES ENCOURAGER DANS UN PARCOURS D'INSERTION PLF 2021 -->
 
 Les résultats des taux boursiers doivent nécessairement être appréciés dans la durée et en regard d’analyses plus étayées sur les sous-jacents des décisions prises par les lycéens boursiers, dans un contexte tout à fait différent d’APB : la qualité de boursier n’était pas prise en compte par l’algorithme ; Parcoursup permet de recevoir plusieurs propositions au fil de l’eau.
 
@@ -3824,7 +3723,6 @@ L’indicateur est issu d’une enquête spécifique auprès des académies. L�
 *** A compter de la rentrée 2020 (réalisation 2021), la visite médicale de la 6e année, qui permet en particulier un dépistage des troubles spécifiques du langage et des apprentissages, sera organisée conformément à l'arrêté d'application de la loi du 26 juillet 2019 pour une école de la confiance : analyse des dossiers de tous les élèves et bilan en présentiel pour les élèves en situation de besoin.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2021 MIEUX ACCOMPAGNER LES PERSONNES EN DIFFICULTÉ ET LES ENCOURAGER DANS UN PARCOURS D'INSERTION Inclusion sociale 107 DPT -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -3875,7 +3773,6 @@ Les SUMPPS ont réalisé 553 052 consultations pour 2 061 540 étudiants en 20
 Le calcul du nombre total de consultations assurées par les SUMPPS prend en compte la globalité de l’activité du service, en réponse  aux besoins des étudiants sur les champs préventif et curatif. Cet indicateur prend ainsi en compte la réalisation de la mission obligatoire du SUMPPS : l’examen de santé prévu par le code de l’éducation, ainsi que la possibilité qui est offerte aux étudiants de choisir le service comme médecin traitant (17 601 étudiants l’ont fait à ce jour). Cet indicateur répond également à l’évolution du besoin des étudiants particulièrement en matière de santé mentale par la création de consultations spécialisées.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Inclusion sociale DPT MIEUX ACCOMPAGNER LES PERSONNES EN DIFFICULTÉ ET LES ENCOURAGER DANS UN PARCOURS D'INSERTION PLF 2021 -->
 
 Le nombre de consultations par étudiant constaté en 2019 reflète l’activité d’un réseau de 56 SUMPPS, dont 26 centres de santé, dans une année universitaire.
 
@@ -3916,7 +3813,6 @@ Mode de calcul : Moyenne des délais enregistrés dans les caisses primaires d�
 En raison des réorganisations nécessaires à la centralisation de l’instruction des demandes d’AME en métropole dans les trois caisses d’assurance maladie de Paris, Bobigny et Marseille et des grèves contre la réforme des retraites, l’instruction des demandes d’AME a pris du retard à la fin de l’année 2019, ce qui a conduit à augmenter le volume de dossiers à traiter au début de l’année 2020. La conjonction de ces évènements ainsi que le ralentissement de l’activité des caisses lié à l’épidémie du COVID 19 expliquent l’allongement du délai moyen d’instruction des demandes d’AME, estimé à 33 jours pour l’année 2020. En effet, même si les droits AME en cours ont été prolongés de trois mois à compter de leur date d’échéance pour tous les droits arrivant à expiration entre le 12 mars et le 31 juillet par l’article 1 er de l’ordonnance n° 2020-312 du 25 mars 2020 relative à la prolongation de droits sociaux, le traitement des primo-demandes a du être poursuivi, alors que le fonctionnement des caisses d’assurance-maladie a été perturbé pendant le confinement.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2021 MIEUX ACCOMPAGNER LES PERSONNES EN DIFFICULTÉ ET LES ENCOURAGER DANS UN PARCOURS D'INSERTION Inclusion sociale 109 DPT -->
 
 Compte tenu de ce retard, la cible pour l’année 2021 a été revue à 28 jours, afin de tenir compte du traitement du stock de dossiers en retard et d’un retour progressif vers la cible de 20 jours.
 
@@ -3959,7 +3855,6 @@ L'indicateur suit la part des départements français comprenant au moins un pro
 24 PAT ont été lauréats de l'appel à projet national du PNA 2019-2020. Sur ces projets, 13 PAT se situent dans des départements où n'existait pas encore de PAT reconnu ou financé par le ministère. Par ailleurs, 13 dossiers de demande de reconnaissance (dont 4 dans des départements jusqu'alors sans PAT) sont en cours de traitement et devraient faire l'objet d'un avis favorable aboutissant à une reconnaissance d'ici la fin de l'année 2020. Au total, 17 nouveaux départements devraient comporter un PAT financé ou reconnu par le ministère en 2020, portant la couverture géographique des PAT prévue à 67 départements sur 101, soit un taux de 66%.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Inclusion sociale DPT MIEUX ACCOMPAGNER LES PERSONNES EN DIFFICULTÉ ET LES ENCOURAGER DANS UN PARCOURS D'INSERTION PLF 2021 -->
 
 Alors qu'une moindre augmentation de la couverture départementale des PAT à partir de 2020 était anticipée, certains départements en comptant déjà plusieurs, la dynamique de progression a été plus forte que prévue. Par ailleurs, les remontées d'information indiquent que les territoires dotés de projets alimentaires territoriaux se sont montrés plus résilients durant la période de confinement lié à l'épidémie de Covid-19, notamment grâce à la constitution de réseaux d'acteurs locaux.
 
@@ -3998,7 +3893,6 @@ Mode de calcul
 L’insertion professionnelle à laquelle l’indicateur fait référence est une solution durable au regard de l’emploi et se comprend donc au sens large  : il peut s’agir d’un CDI, d’un CDD de plus de six mois ou d’une action de formation qualifiante. L’indicateur est calculé pour les jeunes ayant bénéficié du dispositif de formation professionnelle en mobilité, 6 mois après la sortie de la mesure. Le calcul du taux d’insertion professionnelle est établi à partir des données disponibles pour les sortants d’action de formation au cours de la période du 1er janvier au 31 décembre de l'année concernée.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2021 MIEUX ACCOMPAGNER LES PERSONNES EN DIFFICULTÉ ET LES ENCOURAGER DANS UN PARCOURS D'INSERTION Inclusion sociale 111 DPT -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -4048,7 +3942,6 @@ Mode de calcul
 Rapport entre le nombre de volontaires stagiaires insérés et le nombre de volontaires stagiaires ayant atteint leur fin de contrat (hors fin de contrat pour abandon).
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Inclusion sociale DPT MIEUX ACCOMPAGNER LES PERSONNES EN DIFFICULTÉ ET LES ENCOURAGER DANS UN PARCOURS D'INSERTION PLF 2021 -->
 
 Sous-indicateur 2.1.2 « Taux d’insertion des volontaires stagiaires féminines du SMA en fin de contrat »
 
@@ -4095,7 +3988,6 @@ Précisions méthodologiques
 Mode de calcul  : ratio entre le nombre de mineurs pris en charge par les services du secteur public de la PJJ, en milieu ouvert et en hébergement, et inscrits dans un dispositif d’insertion de la PJJ ou de formation ou d’insertion de droit commun (Éducation nationale, formation professionnelle, accompagnements proposés par les missions locales…) et le nombre total de jeunes pris en charge par ces services et établissements.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2021 MIEUX ACCOMPAGNER LES PERSONNES EN DIFFICULTÉ ET LES ENCOURAGER DANS UN PARCOURS D'INSERTION Inclusion sociale 113 DPT -->
 
 TIG : travaux d’intérêt général
 
@@ -4120,7 +4012,6 @@ Enfin, conservant sa compétence pour préparer les jeunes les plus éloignés d
 À cet effet, le développement des partenariats est un des facteurs de réussite des actions conduites. Ainsi, en déclinaison des préconisations et chantiers interministériels en faveur des jeunes, plusieurs textes signés par les ministres de l’éducation nationale et de la justice témoignent d’une volonté de rapprochement interinstitutionnel.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Inclusion sociale DPT MIEUX ACCOMPAGNER LES PERSONNES EN DIFFICULTÉ ET LES ENCOURAGER DANS UN PARCOURS D'INSERTION PLF 2021 -->
 
 Les relations régulières s’organisent actuellement autour d’une réflexion sur le public multi exclu.
 
@@ -4152,7 +4043,6 @@ Mode de calcul :
 - Sous-indicateur 1 : nombre moyen de jours entre la date de réception de la décision nouvelle de milieu ouvert au service (date d’arrivée du courrier au service) et la prise en charge effective par le service (désignation d’un éducateur référent).
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2021 MIEUX ACCOMPAGNER LES PERSONNES EN DIFFICULTÉ ET LES ENCOURAGER DANS UN PARCOURS D'INSERTION Inclusion sociale 115 DPT -->
 
 - Sous-indicateur 2 : nombre moyen de jours entre la date de réception de la décision nouvelle de MJIE au service (date d’arrivée du courrier au service) et la prise en charge effective par le service (désignation d’un éducateur référent).
 
@@ -4175,7 +4065,6 @@ Compte tenu du contexte sanitaire conjuguant fermeture des services de mars à m
 Compte tenu du contexte déjà exposé ci-dessus et des délais moyens observés au premier semestre 2020, les prévisions sont également en nette augmentation. Une cible à 9 jours est néanmoins toujours souhaitée pour une plus grande rapidité de prise en charge des mineurs confiés aux services et de soutien à l’aide à la décision des magistrats. Il est en effet souhaitable que le délai entre l’ordonnance de MJIE et sa réalisation soit le plus court possible afin d’éviter toute dégradation de la situation du jeune et de sa famille et d’aider le magistrat dans sa prise de décision dans les meilleurs délais. Dans cette optique, l’un des objectifs du plan stratégique national est de s’adapter aux besoins tant des mineurs que des magistrats, mais aussi des territoires. C’est à ce titre que les services déconcentrés veilleront à garantir la complémentarité entre le secteur public et le SAH pour une mise en œuvre plus rapide des MJIE.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Inclusion sociale DPT AGIR ENSEMBLE AU PLUS PRÈS DES TERRITOIRES ET DES PERSONNES PLF 2021 -->
 
 ## AXE 3 : AGIR ENSEMBLE AU PLUS PRÈS DES TERRITOIRES ET DES PERSONNES
 
@@ -4200,7 +4089,6 @@ Le contrat de sécurisation professionnelle (CSP) est applicable dans les entrep
 Le programme 103 permet la poursuite des démarches d’accompagnement des branches professionnelles et des entreprises afin de répondre aux enjeux sur les besoins en compétences, à court et à moyen termes compte tenu de l’impact des transitions numérique et écologique – engagements de développement de l’emploi et des compétences (EDEC) nationaux ou territoriaux, lesquels ont été renforcés – dans le cadre du Plan d’investissement dans les compétences (PIC). Il conforte également les TPE/PME dans leur processus de recrutement via notamment la prestation « conseil en ressources humaines des TPE/PME », cofinancée par l’État. Ces démarches sont souvent innovantes, partenariales et constituent un ciment territorial pour des projets qui ne se réaliseraient pas sans l’appui ou l’incitation de l’État. Dans le contexte de la crise actuelle, un travail de priorisation des actions contenues dans les EDEC est en cours afin de mettre l’accent sur les travaux permettant de répondre aux enjeux RH nés de la crise.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2021 AGIR ENSEMBLE AU PLUS PRÈS DES TERRITOIRES ET DES PERSONNES Inclusion sociale 117 DPT -->
 
 Par ailleurs, aux accords EDEC s’ajoute depuis juin 2020, dans le contexte de la crise sanitaire, un accompagnement des branches professionnelles en termes de diagnostic RH. L’objectif de ces diagnostics est de leur permettre d’établir rapidement un État des lieux de la situation de leurs entreprises en termes d’emploi et de formation, afin que des actions répondant aux enjeux identifiés puissent être mises en œuvre à brève échéance.
 
@@ -4221,7 +4109,6 @@ Par ailleurs, les contrats de ruralités, présents dans l’action 14 « Prime
 Le programme 112 participe au renforcement de la mixité fonctionnelle des territoires urbains prioritaires par son financement de MSAP et de structures France Services situées dans une commune dont une partie du territoire est classée en quartier prioritaire de la politique de la ville. Renforçant l’accessibilité physique à une vaste gamme de services à l’attention de tous les publics, le déploiement des structures France Services aujourd’hui fournit un maillage complémentaire qui correspond aux caractéristiques des territoires et aux besoins exprimés localement par les usagers.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Inclusion sociale DPT AGIR ENSEMBLE AU PLUS PRÈS DES TERRITOIRES ET DES PERSONNES PLF 2021 -->
 
 ### II) APPUYER LES INITIATIVES ASSOCIATIVES ET LES ENGAGEMENTS CITOYENS
 
@@ -4244,7 +4131,6 @@ L’éducation populaire vise à assurer à chacun une formation tout au long de
 Si en temps normal, environ 1 enfant sur 3 ne part pas en vacance, cette proportion pourrait être plus importante avec la crise économique, notamment dans les quartiers prioritaires de la ville. Le Gouvernement a donc porté, avec les collectivités et les associations, l’opération « Vacances apprenantes » pour un million d’enfants. Il s’agit de faire de l’été une période de découverte, apprenante et solidaire pour tous les enfants que la crise aura pu fragiliser.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2021 AGIR ENSEMBLE AU PLUS PRÈS DES TERRITOIRES ET DES PERSONNES Inclusion sociale 119 DPT -->
 
 ### OBJECTIFS CONCOURANT À LA POLITIQUE TRANSVERSALE DE CET AXE
 
@@ -4302,7 +4188,6 @@ Concernant l’émission de titre de perception, les prévisions actualisées po
 Concernant le taux de recours, la cible est à la baisse afin d’accentuer encore la sécurisation des décisions prises par les services de l’État et les échanges continus avec les entreprises.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Inclusion sociale DPT AGIR ENSEMBLE AU PLUS PRÈS DES TERRITOIRES ET DES PERSONNES PLF 2021 -->
 
 ### INDICATEUR P112-2130-4511
 
@@ -4351,7 +4236,6 @@ Point d’attention : Depuis janvier 2020, le CSP n’est plus financé par le 
 La prévision actualisée pour 2020 du taux de reclassement en emploi durable est revue à la baisse, compte tenu des effets de la crise sanitaire. En effet, la conjoncture économique influence directement les possibilités de reclassement des bénéficiaires du CSP, particulièrement s’agissant de l’emploi durable (CDI, CDD de plus de 6 mois et création-reprise d’entreprise). Pour ces raisons, la prévision 2021 est fixée à 30 %  tandis que l’objectif cible est fixé à 32 %.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2021 AGIR ENSEMBLE AU PLUS PRÈS DES TERRITOIRES ET DES PERSONNES Inclusion sociale 121 DPT -->
 
 ### OBJECTIF DPT-414
 
@@ -4394,7 +4278,6 @@ La réalisation de ce sous-indicateur illustre qu’une part croissante de la po
 De plus, la qualité de service est un critère central dans la démarche France Services. L’homologation de chaque structure est ainsi conditionnée au respect de 30 critères obligatoires de qualité de service, prévus par la charte d’engagement France Services.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Inclusion sociale DPT AGIR ENSEMBLE AU PLUS PRÈS DES TERRITOIRES ET DES PERSONNES PLF 2021 -->
 
 Ainsi, le deuxième sous-indicateur relatif à l’offre de services permet de mesurer le taux de démarches que les agents France Services sont en capacité de réaliser intégralement sans que l’usager n’ait à revenir dans un espace France Services ou à prendre un rendez-vous avec un opérateur.
 
@@ -4438,7 +4321,6 @@ numérateur : nombre d’associations employant au plus deux salariés parmi cel
 dénominateur : nombre total d’associations ayant bénéficié d’une subvention au titre du FDVA dans le cadre du soutien au fonctionnement et aux innovations des associations.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2021 AGIR ENSEMBLE AU PLUS PRÈS DES TERRITOIRES ET DES PERSONNES Inclusion sociale 123 DPT -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -4489,7 +4371,6 @@ Sous-indicateur 1.1.2
 Source des données : les données sont issues de la base de données « Elisa » alimentée par l’Agence des services et de paiement (ASP) sur la base des informations fournies lors de l’établissement du contrat avec pièces justificatives.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Inclusion sociale DPT AGIR ENSEMBLE AU PLUS PRÈS DES TERRITOIRES ET DES PERSONNES PLF 2021 -->
 
 Mode de calcul : nombre de missions démarrant en année n, réalisées par des volontaires bénéficiant de l’indemnité complémentaire /nombre de missions démarrant en année n.
 
@@ -4536,7 +4417,6 @@ Précisions méthodologiques
 Source des données  : OFAJ, OFQJ, AEFJS
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2021 AGIR ENSEMBLE AU PLUS PRÈS DES TERRITOIRES ET DES PERSONNES Inclusion sociale 125 DPT -->
 
 Mode de calcul : nombre de jeunes bénéficiaires ayant moins d’opportunité (JAMO) / nombre total de jeunes bénéficiaires soutenus par l’Office franco-allemand pour la Jeunesse (OFAJ), l’Office franco-québécois pour la Jeunesse (OFQJ) et l’Agence Erasmus+ France jeunesse&sport (AEFJS). La qualification est opérée par les Offices. Par JAMO on entend des jeunes peu ou pas diplômés, des jeunes issus des quartiers prioritaires ou de zones rurales enclavées ou encore des jeunes scolarisés en réseaux d’éducation prioritaires. La notion de jeunes ayant moins d’opportunités est tirée du droit communautaire : elle est appréciée par rapport à leurs pairs dans une situation réputée comparable. La définition en est donnée dans le guide du programme européen Erasmus+ Jeunesse : « les jeunes ayant moins d’opportunités sont ceux qui se trouvent dans une situation dévalorisée par rapport à leurs pairs, parce qu’ils sont confrontés à une ou plusieurs situations ou obstacles ne leur permettant pas d’accéder de façon satisfaisante à l’éducation formelle et non formelle, à la mobilité transnationale et à la participation, la citoyenneté active, l’épanouissement personnel et l’intégration dans la société dans son ensemble. »
 
@@ -4547,7 +4427,6 @@ La politique de mobilité européenne et internationale des jeunes a notamment p
 La réalisation observée en 2019 (29 %) conduit à actualiser la prévision pour 2020 à cette même hauteur et à fixer la prévision pour 2021 à hauteur de 29,5 %. En effet, une proportion de l'ordre de 30 % (cible 2023) est analysée comme un palier, autour duquel la trajectoire devrait se stabiliser.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 ## PRÉSENTATION DES CRÉDITS PAR PROGRAMME
 
@@ -4651,10 +4530,8 @@ La réalisation observée en 2019 (29 %) conduit à actualiser la prévision pou
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 129 DPT -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 ### PRÉSENTATION DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -4683,7 +4560,6 @@ L’enjeu primordial est  de faciliter le plus rapidement possible l’accès a
 23 territoires ont été sélectionnés pour mettre en œuvre de façon accélérée des mesures du «  logement d’abord », en proposant des solutions opérationnelles adaptées aux besoins au niveau local.  Un nouvel appel à manifestation d’intérêt (AMI) permettant d’identifier de nouveaux territoires de mise en œuvre accélérée du logement d’abord sera lancé en 2021.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 131 DPT -->
 
 La mise en place du « logement d’abord » nécessite des investissements avec la montée en charge progressive du logement ordinaire et du logement adapté (logement social et très social, intermédiation locative, pensions de famille…) et le maintien d’un parc de places d’hébergement de qualité. Le principal objectif est de faciliter l’accès au logement et d’améliorer la fluidité du passage des dispositifs d’hébergement au logement, en apportant l’accompagnement nécessaire aux personnes aux faibles ressources ou en difficulté sociale en vue de leur maintien pérenne dans le logement.
 
@@ -4700,7 +4576,6 @@ L’amélioration du repérage des personnes hébergées ou à la rue pouvant ac
 En dépit des différents dispositifs développés depuis la loi d’orientation relative à la lutte contre l’exclusion de 1998 pour améliorer l’accès effectif des personnes aux droits fondamentaux et promouvoir un traitement global et personnalisé de chaque situation, les personnes en situation de pauvreté demeurent confrontées à un ensemble de difficultés, principalement d’accès au logement et aux soins, mais aussi d’accès à l’emploi et de participation à la vie sociale. L’action du gouvernement dans le cadre de la stratégie de prévention et de lutte contre la pauvreté 2018-2022 vise à endiguer la reproduction de la pauvreté en intervenant aux racines de celles-ci notamment par des actions à destination des enfants et des jeunes. Cette Stratégie favorise également l’accès aux droits et soutien les politiques d’insertion sociale et professionnelle dans un cadre global de retour à l’emploi.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 ### ACTEURS ET PILOTAGE DU PROGRAMME
 
@@ -4739,7 +4614,6 @@ Les dépenses 2019 s'élèvent à 74 108 447 €. L’exécution 2019 est en ha
 Pour 2020, 32 M€ ont été inscrits au titre de l’aide sociale. Ce montant intègre la baisse tendancielle du nombre de bénéficiaires toutes prestations confondues. Le montant exécuté des dépenses d’aide sociale de l’État n’est pas encore connu.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 133 DPT -->
 
 En 2021, les crédits destinés à cette dépense restent budgétés à hauteur de 32 M€.
 
@@ -4772,7 +4646,6 @@ Ils ont vocation à :
 Dans un contexte économique particulièrement dégradé, et malgré l’augmentation des capacités d’accueil, la pression sur le parc d’hébergement d’urgence s’est maintenue en 2020 à un niveau très élevé en raison notamment  :de l’application du principe de l’inconditionnalité de l’accueil et de l’accroissement des besoins en prise en charge de familles avec des enfants en bas âge qui exigent une adaptation du dispositif et de personnes déboutées de la demande d’asile.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Pour faire face à la hausse des besoins en matière d’hébergement d’urgence et de mettre en œuvre la politique « logement d’abord », les crédits prévus pour 2020 sur l’action 12 sont en hausse de 5,2% par rapport à la LFI 2019 soit une progression de 95 M€. Ils permettront :
 
@@ -4819,7 +4692,6 @@ Il s’articule autour de huit actions qui permettent de financer :
 - la protection et l’accompagnement des enfants, des jeunes et des familles vulnérables (Action 17) ;
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 135 DPT -->
 
 - l’aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d’origine – ARFS (Action 18)
 
@@ -4846,7 +4718,6 @@ Ce chantier répond à un triple objectif :
 - alléger au maximum les déclarations des bénéficiaires à terme ;
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 - avoir une seule déclaration pour un maximum de prestations, en cohérence avec l’objectif du « ditesle nous une fois ».
 
@@ -4881,7 +4752,6 @@ Elle a été présentée par le Président de la République le 13 septembre 201
 - Rendre les minima sociaux plus simples, plus lisibles et plus incitatifs à l’activité.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 137 DPT -->
 
 Elle s’appuie sur trois leviers de transformation :
 
@@ -4924,7 +4794,6 @@ De plus, une enveloppe de 2M€ offre un soutien supplémentaire à certains ter
 En 2020, des crédits ont permis afin de soutenir les territoires démonstrateurs de la contractualisation.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 En 2020, s’est déroulé l’évaluation de la première année de l’exécution de la contractualisation de la Stratégie pauvreté. Les objectifs et indicateurs adossés aux mesures de la contractualisation font l’objet d’un suivi et d’une évaluation annuelle et infra-annuelle.
 
@@ -4947,7 +4816,6 @@ Selon l’étude INCA3 publiée en 2017, 8 millions de personnes se déclarent e
 La lutte contre la précarité alimentaire est menée selon une approche interministérielle, l’action du Ministère des solidarités et de la santé étant complémentaire des mesures portées par le programme national pour l’alimentation, le programme national nutrition santé ainsi que par la stratégie nationale de prévention et de lutte contre la pauvreté. L’action du ministère vise à agir à la fois sur la prévention de la précarité alimentaire et sur le soutien à l’aide d’urgence, pour répondre à toutes les situations de fragilité et éviter la dégradation de santé d’une part importante de la population. La crise montre l’importance de poursuivre dans cette voie, en particulier avec la direction générale de l’alimentation - par exemple sur les problématiques d’approvisionnement et de logistique - ;
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 139 DPT -->
 
 Le rapport de l’IGAS portant sur l’évolution du soutien public à la lutte contre la précarité alimentaire, publié en décembre 2019, a également mis en évidence la nécessité de mettre en œuvre une politique systémique en la matière, en s’appuyant notamment sur les territoires. Le programme national de l’alimentation prévoit quant à lui que soient identifiées les priorités de chaque région sur cette politique - en s'appuyant sur les comités régionaux de l’alimentation - et que soient soutenues les initiatives incluant la lutte contre la précarité alimentaire dans le cadre des projets alimentaires territoriaux.
 
@@ -4980,7 +4848,6 @@ Cette mesure a eu pour effet d’ouvrir le bénéfice de la prime d’activité 
 La prime d’activité a été versée en mars 2019 à 4 118 730 foyers allocataires. Cela correspond à une progression de +52% des effectifs par rapport au mois de mars 2018, du fait de la réforme.  En décembre 2019, on comptabilise 4,50 millions de foyers bénéficiaires, soit 8,9 millions de personnes couvertes.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 ### Action n°14 : Aide alimentaire
 
@@ -5017,7 +4884,6 @@ Le gouvernement a été amené à déclencher 2 plans d’urgence.
 D’une part, pour répondre aux alertes des collectivités, des services de l’État et des acteurs associatifs, dès avril, le gouvernement a mobilisé un plan de soutien à l’aide alimentaire de 39 millions d’euros (programme 304) qui a permis la compensation, à hauteur de 25 millions d’euros, des surcouts supportés par les associations d’aide alimentaire et engendrés par la crise. Une autre enveloppe de 4 millions d’euros a été consacrée à des mesures spécifiques pour les outre-mer. 10 millions d’euros ont été initialement fléchés vers l’achat de chèques d’urgence alimentaire qui ont été distribués, pour pallier l’urgence de la situation de territoires en tension, principalement en direction des habitants des
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 141 DPT -->
 
 QPV de 18 départements. Au total, ce sont 8 754 900 € qui ont été engagés pour acquérir 2  501 400 chèques d’une valeur faciale de 3,50€.
 
@@ -5050,7 +4916,6 @@ Depuis 2015, l’action intègre également les dépenses liées au processus de
 - ainsi que sa rémunération au titre des tâches administratives et logistiques liées à l’organisation des certifications professionnelles par VAE dans le champ social.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 ### Action n°16 : Protection juridique des majeurs
 
@@ -5073,7 +4938,6 @@ Par ailleurs, la Stratégie nationale de prévention et de protection de l’enf
 La majorité de ces actions repose sur la mise en place de contrats locaux tripartites préfet/ARS/départements portant sur la prévention et la protection de l’enfance qui devront être signés avant le 15 octobre 2020 avec les 30 conseils départementaux concernés dès cette année. Cette démarche sera étendue à de nouveaux départements en 2021.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 143 DPT -->
 
 Des crédits d’intervention sont également mobilisés pour venir en appui aux associations nationales intervenant dans le domaine de l’enfance et de la jeunesse : aide au départ en vacances, maintien des liens entre enfants et parents lorsqu’un des parents est détenu, lutte contre la maltraitance, information sur la contraception et prévention des grossesses adolescentes, maintien du lien entre parents et enfants après la séparation du couple parental, prévention des dangers liées aux technologies d'information et de communication, etc.
 
@@ -5102,7 +4966,6 @@ Intervenant auprès des jeunes en situation notamment de mal être ou de décroc
 Les moyens supplémentaires déployés dans le cadre de la stratégie pauvreté doivent permettre aux PAEJ de pérenniser leur action en répondant au cahier des charges rénové en 2017 et de couvrir, dès 2020, des «  zones blanches » actuellement non couvertes. Les territoires dans lesquels les jeunes sont nombreux à être exposés à la pauvreté seront plus particulièrement priorisés, notamment les quartiers prioritaires de la politique de la ville.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 ### Action n°18 : Aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d’origine (ARFS)
 
@@ -5129,7 +4992,6 @@ Une enveloppe de 135M€ y était ainsi consacrée dès 2019. En 2020, la monté
 Les études disponibles montrent que les jeunes ayant connu un placement durant leur enfance ont un risque accru de basculer dans la pauvreté, car la fin de la mesure de placement signifie, très souvent, la fin de tout accompagnement. C’est pourquoi, une mesure visant à prévenir les ruptures de parcours lors du passage à la majorité des jeunes pris en charge au titre de la protection de l’enfance est déployée dans le cadre de la contractualisation de la stratégie nationale de prévention et de lutte contre la pauvreté. 10 M€ par an y sont consacrés.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 145 DPT -->
 
 L’objectif de la mesure n’est pas de proposer un prolongement systématique de la prise en charge par l’ASE, mais de soutenir les conseils départementaux afin qu’ils mettent en place :
 
@@ -5164,7 +5026,6 @@ Un guide d’appui à la structuration du premier accueil social inconditionnel 
 Dans le cadre de la contractualisation 9M€ ont été exécutés en 2019, 10M€ pour les années suivantes sont prévus pour la mise en œuvre et le déploiement d’actions sur cette mesure.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Concrètement, les départements ont souvent décidé de recourir à une étude de la situation en cartographiant les structures existantes. En fonction de cet aperçu, des départements envisagent la création et/ou la réorganisation de « Structure d’accueil et d’information » notamment afin de combler les éventuelles zones blanches. Enfin, la communication et l’information sur les points d’accueil existants se voit accentuée avec des envois de mails plus réguliers, la création d’un portail d’information, l’installation de points d’accès au numérique et la formation des usagers à ces outils. Il faut noter à cet égard une forte dominance des dispositifs de type numérique au sein de cette mesure.
 
@@ -5195,7 +5056,6 @@ Au sein des conventions, les actions de « Maraudes mixtes » se caractérisent 
 Cette mesure vise le renforcement des actions d’« aller-vers » les jeunes de 18 à 25 ans en grande difficulté sociale, afin de faciliter leur remobilisation et leur orientation vers un parcours d’insertion. Une enveloppe de 3,9M€ a été utilisée en 2019 pour financer ces actions, y compris celles menées dans des quartiers de reconquête républicaine. 5M€ sont prévus pour la mise en place de ces actions en 2020.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 147 DPT -->
 
 Deux nouvelles actions intègrent le socle de la contractualisation en 2020 :
 
@@ -5230,7 +5090,6 @@ Cette mesure vise à permettre aux élèves issus de familles défavorisées de 
 - Les parents seront associés à la mise en œuvre.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Lors de la rentrée de septembre 2019, la mesure a été mise en place dans tous les territoires, sur la base d’un recensement des besoins par les DSDEN (directions des services départementaux de l’éducation nationale). Depuis septembre 2019, c’est plus de 100 000 enfants qui doivent bénéficier de la mesure.
 
@@ -5271,7 +5130,6 @@ Le financement est partagé avec les partenaires sociaux (à travers les OPCO). 
 La stratégie prévoit la généralisation des PCB avec à terme le déploiement de 400 structures dotées d’un forfait financier de 15 000€.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 149 DPT -->
 
 En 2019, avec l’appui d’une enveloppe de 2,2M€, 150 structures ont été labellisées PCB.A partir de 2020, un nouvel appel à manifestation d’intérêt a été lancé pour une enveloppe de 6M€ afin d’atteindre ‘l’objectif de 400 PCB fin 2020. En raison de la crise sanitaire, et des incidences sur les ménages , 1,5M€ ont été accordés dans le cadre du projet de loi de finances 2021 pour labelliser 100 structures supplémentaires ce qui permettra d’atteindre, a minima, un total de 500 structures labellisées en 2021.
 
@@ -5310,7 +5168,6 @@ Les besoins d’aide à l’autonomie, qu’ils soient liés au handicap ou au g
 L’objectif global du programme « Handicap et dépendance », piloté par la Direction générale de la cohésion sociale, est de permettre aux personnes handicapées et aux personnes âgées en perte d’autonomie de choisir librement leur mode de vie en leur facilitant l’accès au droit commun et en leur offrant des dispositifs adaptés à leurs besoins évalués de façon individualisée.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 La stratégie gouvernementale de prise en compte du handicap a pour objectif de créer une société inclusive. Elle s’appuie sur deux moyens complémentaires et indissociables pour y parvenir : la recherche d’une accessibilité universelle et la prise en compte des spécificités d’un parcours de vie d’une personne en situation de handicap.
 
@@ -5351,7 +5208,6 @@ Lors de la conférence nationale du handicap du 11 février 2020, le Gouvernemen
 S’agissant des personnes âgées, la stratégie « Vieillir en bonne santé » dévoilée en janvier 2020 met également l’accent sur la prévention à tous les âges pour reculer la perte d’autonomie. Afin de répondre au souhait de vieillir chez soi, l’offre de services à domicile est soutenue par le déploiement de SSIAD renforcés à partir de 2020 et la prolongation de l’expérimentation des SPASAD intégrés jusqu’en 2021. Le Pacte de refondation des urgences annoncé en septembre 2019 a donné une nouvelle impulsion aux mesures engagées pour garantir la continuité des parcours de santé des personnes âgées et réduire les hospitalisations évitables, à travers le déploiement des astreintes infirmières de nuit en EHPAD et de l’hébergement temporaire en sortie d’hospitalisation. L’année 2020 sera également consacrée à la mise en œuvre de la stratégie « Agir pour les aidants », qui vise à amplifier le soutien aux proches aidants de personnes âgées, de personnes en situation de handicap et de personnes atteintes de maladies chroniques.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 151 DPT -->
 
 Par ailleurs, l’année 2020 est celle de la fondation d’une nouvelle branche de la Sécurité sociale dédiée à l’autonomie faisant l’objet de mesures spécifiques dans le cadre du projet de loi de financement de la sécurité sociale pour 2021.
 
@@ -5372,7 +5228,6 @@ Depuis le 1er avril 2020 et l’entrée en vigueur du décret n° 2020-492 du 22
 En outre, l’article 266 de la loi n° 2018-1317 du 28 décembre 2019 de finances pour 2019 a simplifié les compléments à l’AAH. La coexistence de deux compléments à l’AAH – la majoration pour la vie autonome et le complément de ressources – dont l’objectif de soutien à l’autonomie dans le logement était similaire mais qui présentaient des conditions et des modalités d’attribution distinctes, était source de complexité et d’illisibilité pour les personnes. Ainsi, le complément de ressources a été supprimé depuis le 1 er décembre 2019 pour les nouveaux bénéficiaires, au profit de la majoration pour la vie autonome. Les droits des bénéficiaires actuels du complément sont toutefois maintenus pendant une durée de dix ans tant qu’ils continuent d’en remplir les anciennes conditions d’attribution, y compris à l’occasion d’une demande de renouvellement.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 En matière de simplification de l’articulation entre prestations, l’article L. 351-7-1 A du code de la sécurité sociale introduit par l’article 82 de la loi n° 2019-1446 du 24 décembre 2019 de financement de la sécurité sociale pour 2020 prévoit désormais que, sauf opposition de l’assuré ou dans l’hypothèse où il exerce une activité professionnelle à l’âge légal de départ à la retraite, la liquidation de la pension de retraite des bénéficiaires de l’AAH est automatisée, sans démarche supplémentaire de leur part. Cette mesure est entrée en vigueur le 1er juillet 2020.
 
@@ -5395,7 +5250,6 @@ Le II du même texte a permis aux CAF et aux caisses de la MSA de faire des avan
 La politique mise en place par l’État pour lutter contre ce phénomène vise à protéger les personnes vulnérables en raison de leur âge ou de leur handicap en facilitant le signalement des faits de maltraitance et en renforçant les contrôles opérés au sein des établissements sociaux ou médico-sociaux. Elle cherche également à prévenir et à repérer les risques de maltraitance en accompagnant les institutions et les professionnels dans la mise en œuvre d’une politique active de bientraitance.
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 153 DPT -->
 
 Afin d’offrir un dispositif d’écoute téléphonique adapté aux victimes (personnes âgées et adultes handicapés) et aux témoins de faits de maltraitance, le programme finance un numéro national unique d’accueil téléphonique et de traitement des appels : le 3977, mis en place en 2008.
 
@@ -5438,7 +5292,6 @@ Les crédits de l’action 2 permettent le financement de la part compensée à 
 En complément de la part directement financée par l'ESAT qui doit être supérieure à 5 % du SMIC, la GRTH a vocation à permettre la compensation par l’État d’une partie des charges supportées par les ESAT au titre de la rémunération des travailleurs handicapés admis dans ces établissements et services, dans les conditions définies par les textes régissant le régime des ESAT et la rémunération des travailleurs handicapés (art. L. 243-4 et suivant du code de l’action sociale et des familles).
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 La rémunération garantie varie en fonction du caractère à temps plein ou à temps partiel de l’activité exercée par la personne handicapée. Elle est d’autant plus importante que le niveau de participation financière de la structure est élevé afin de jouer un rôle d’incitation. En effet, le montant de l'aide au poste s'élève à 50,7 % du salaire minimum de croissance (SMIC) lorsque la part de la rémunération financée par l’ESAT est supérieure ou égale à 5 % et inférieure ou égale à 20 % du salaire minimum de croissance. Lorsque la part de la rémunération garantie qui est financée par l'établissement dépasse le seuil de 20 % du SMIC, le pourcentage de 50,7 % (part État) est ensuite réduit de 0,5 % pour chaque hausse de 1 % de la part de la rémunération financée par l'ESAT. A contrario, lorsque la part versée par l’ESAT diminue, la part de remboursement de l’État augmente.
 
@@ -5469,7 +5322,6 @@ Le soutien financier au fonctionnement des ESAT, apporté par les crédits de l�
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 155 DPT -->
 
 Par ses enjeux et ses objectifs, la politique des droits des femmes et de l’égalité entre les femmes et les hommes participe à la politique d’inclusion sociale pour permettre à chaque citoyen et citoyenne, y compris les plus défavorisés, de participer pleinement à la société, et notamment d'exercer un emploi. Elle vise à obtenir des changements dans les pratiques et comportements. Son enjeu est de rendre effectif dans les faits le principe d’égalité inscrit dans les lois de la République.
 
@@ -5492,7 +5344,6 @@ Ainsi, compte tenu du contexte très particulier du confinement, avec un risque 
 - La création des premiers 15 centres de prise en charge pour les auteurs de violences conjugales dont l’ouverture avait été annoncée à l’issu du Grenelle des violences conjugales en novembre 2019 (0,8M€)
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Pour 2021, les moyens du programme devraient être fortement augmentés : +11,3M€ par rapport à la LFI 2020, soit un budget de 41,5M€.
 
@@ -5537,7 +5388,6 @@ L’un des enjeux de la lutte contre toutes les formes d’agissements sexistes 
 . Depuis 2017, le Gouvernement s’est engagé résolument à lutter contre toutes les formes de violences sexistes et sexuelles, premier pilier de la Grande Cause du quinquennat pour l’égalité entre les femmes et les hommes. Les 25 annonces du Président de la République, le 25 novembre 2017, engageant l’ensemble des ministères ont ainsi été complétées des mesures spécifiques sur les violences du comité interministériel pour l’égalité entre les femmes et les hommes du 8 mars 2018. Parallèlement la loi du 3 août 2018 relative aux violences sexistes et sexuelles vient renforcer le cadre répressif en allongeant le délai de prescription pour les crimes sur mineurs, en réprimant davantage les infractions sexuelles sur mineurs et en créant de nouvelles infractions.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 157 DPT -->
 
 Enfin, face à l’ampleur et à la gravité des violences conjugales, une nouvelle impulsion de cette politique a été donnée lors du Grenelle de lutte contre les violences conjugales, le 25 novembre 2019, qui a donné lieu à l’annonce par le Premier ministre de 46 mesures structurées autour de trois axes : « Prévenir les violences », « Renforcer la protection des victimes », « Punir les auteurs tout en prévenant la récidive ».
 
@@ -5562,7 +5412,6 @@ Cela se traduit par une série de mesures portées notamment en interministérie
 - La mise en œuvre active d’une diplomatie des droits des femmes au sein des enceintes des internationales et communautaires.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 ### ACTIONS SUR LESQUELLES LES CRÉDITS SONT IMPUTÉS
 
@@ -5595,7 +5444,6 @@ Parmi ces têtes de réseaux ou ces grandes associations nationales, peuvent êt
 - La Fédération Nationale Solidarité Femmes (FNSF). La FNSF gère un service téléphonique national (3919 – Violences Femmes Info) qui a pour objet d'écouter, de conseiller et d'orienter les femmes victimes de violences, leur entourage et les professionnels concernés. Elle anime le réseau des associations membres spécialisées dans l’accueil, l’accompagnement et l’hébergement des femmes victimes de violences au sein du couple. Les écoutantes du 3919 assurent un diagnostic des besoins des victimes, une réponse aux questions simples et un transfert d’appels, sur la base de protocoles définis, vers les acteurs locaux. Il est à noter que des mutualisations ont été opérées avec les associations partenaires (AVFT, FNCIDFF, CFCV, MFPF, Voix de Femmes, Femmes Solidaires, le GAMS) afin d’assurer un premier accueil pour ces femmes et organiser les prises de relais au niveau national ou local si nécessaire ;
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 159 DPT -->
 
 - Le Collectif féminin contre le viol (CFCV). L’association gère la permanence téléphonique « Viols-Femmes-Informations », numéro vert ouvert du lundi au vendredi, de 10 h à 19 h. Cette permanence téléphonique est destinée aux femmes victimes de violences sexuelles, à leur entourage et aux professionnels concernés ;
 
@@ -5614,7 +5462,6 @@ Une convention triennale (2016-2018) avait été signée sur l’entrepreneuriat
 France active a été subventionnée à hauteur de 30 000 euros en 2019 pour mettre en place des actions de soutien à l’entrepreneuriat au féminin.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 <!-- tableau id=p160-t152 pages=160 -->
 - **Titre** : P109 AIDE À L'ACCÈS AU LOGEMENT
@@ -5648,7 +5495,6 @@ Outre les concours financiers qu’il apporte, l’État veille à la cohérence
 Enfin, l’État, garant de la mise en œuvre du droit au logement, veille tout particulièrement à la mobilisation de l’ensemble des contingents de logements sociaux des différents réservataires (préfets, Action logement...), afin de faciliter l’accès à un logement aux personnes déclarées prioritaires par les commissions de médiation DALO et aux sortants d’hébergement. Le fonds national d’accompagnement vers et dans le logement (FNAVDL), créé en 2011, permet de financer les actions d’accompagnement social et de gestion locative adaptée à destination de ces ménages.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 161 DPT -->
 
 ### ACTIONS SUR LESQUELLES LES CRÉDITS SONT IMPUTÉS
 
@@ -5677,7 +5523,6 @@ Le rôle des associations, au côté de celui joué par les pouvoirs publics, es
 Avec la garantie des risques locatifs (GRL), le programme participe également à l’amélioration de l’accès au logement des locataires dont le taux d’effort pour le paiement du loyer, supérieur aux critères habituellement retenus par les bailleurs du parc privé, exclut de fait du marché de la location. L’État contribue ainsi à la réalisation de l’une des priorités du programme visant à favoriser l’insertion par le logement des personnes en difficulté. Conformément à la convention quinquennale État-UESL–Action Logement du 2 décembre 2014, la GRL a été remplacée début  2016 par un nouveau dispositif de garantie entièrement financé par Action Logement, appelé VISALE (Visa pour le Logement et l’Emploi). Depuis le 1er janvier 2016, aucun nouveau contrat GRL ne peut plus être souscrit. Toutefois, l’État continue à intervenir pour les contrats GRL en cours.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 <!-- tableau id=p162-t152 pages=162 -->
 - **Titre** : P135 URBANISME, TERRITOIRES ET AMÉLIORATION DE L'HABITAT
@@ -5706,7 +5551,6 @@ Le programme 135 apporte également un concours à la rénovation des cités min
 Par ailleurs, l’agence nationale de l’habitat (Anah) a vocation, quant à elle, à intervenir sur le parc privé. Les aides qu’elle accorde, versées sous forme de subventions, sont destinées à faciliter le financement de travaux de réhabilitation et d’amélioration des logements. Ces aides sont notamment destinées à accompagner la mise en œuvre des politiques de lutte contre l’habitat indigne, soit dans le cadre de procédures coercitives (police de l’insalubrité et traitement du risque plomb), soit dans le cadre de procédures incitatives (opérations programmées d’amélioration de l’habitat).
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 163 DPT -->
 
 En outre, l’agence anime le programme « Habiter mieux » destiné à aider les propriétaires occupants modestes de logements énergivores à mener à bien des travaux d’amélioration de la performance énergétique de leur logement.
 
@@ -5733,7 +5577,6 @@ L’action 3 du programme 135 vise principalement à financer les diagnostics pr
 Le dispositif de l’astreinte administrative créé par la loi n°2014-366 du 24 mars 2014 pour l’accès au logement et un urbanisme rénové (ALUR) permettait de renforcer la portée des arrêtés de police administrative spéciale de lutte contre l’habitat indigne. Le dispositif était alors facultatif, relativement complexe à mettre en œuvre et limité aux procédures prescrivant la réalisation de travaux.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 L’article 194 de la loi n°2018-1021 du 23 novembre 2018 portant évolution du logement de l’aménagement et du numérique (ELAN) généralise et systématise le dispositif à l’ensemble des procédures de police administrative spéciale de lutte contre l’habitat indigne (sauf urgence) ainsi qu’à la lutte contre le saturnisme en procédant également à sa simplification. Sa mise en œuvre repose nécessairement sur une concertation avec les délégations départementales des agences régionales de santé (ARS). Par ailleurs, la loi permet de tenir compte de situations pour lesquelles une exonération peut être consentie.
 
@@ -5757,7 +5600,6 @@ La géographie prioritaire, les contrats de ville 2014-2020 et les diverses disp
 Le plan de mobilisation nationale en faveur des habitants des quartiers se décline depuis 2019 dans tous les champs de l’action publique, notamment, au titre du programme 147, à travers l’amplification du nouveau programme de rénovation urbaine (NPNRU) doté de 10 Mds d’euros pour 480 projets, le lancement de nouvelles cités éducatives, le financement de 44 associations pour essaimer des actions innovantes à travers l’appel à manifestation d’intérêt « Tremplin Asso », le déploiement de 1.000 nouveaux postes d’adultes relais et de 760 nouveaux postes FONJEP ou encore le développement d’une plate-forme destinée à faciliter l’accès aux stages de 3 e.
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 165 DPT -->
 
 Ces mesures ont permis de s’appuyer sur des acteurs et des dispositifs réactifs pour répondre aux enjeux éducatifs, de santé, d’emploi et de lien social dans les quartiers au moment de la crise sanitaire du coronavirus en 2020, notamment par le déploiement de crédits exceptionnels pour financer l’achat de tablettes et lutter contre la fracture numérique, par le soutien aux petites associations de proximité essentielles au maintien du lien social ou au travers du programme Vacances Apprenantes décliné dans Quartiers d’été, dont les actions ont touché près d’un jeune sur trois dans les quartiers, et qui a vocation à être prolongé jusqu’à l’automne.
 
@@ -5792,7 +5634,6 @@ Ces contrats reposent sur trois piliers :
 L’action 2 regroupe les crédits dédiés à la compensation aux régimes de sécurité sociale des exonérations de charges sociales en zones franches urbaines-territoires entrepreneurs et la participation du ministère chargé de la ville à l’établissement pour l’insertion dans l’emploi (EPIDE). Cet établissement contribue à l’insertion sociale et professionnelle de jeunes adultes volontaires, de 18 à 25 ans, sans qualification ni emploi et en voie de marginalisation. Une deuxième chance est ainsi offerte à des jeunes désireux de consacrer les efforts nécessaires à leur inclusion dans la vie sociale et le marché du travail.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 La prise en charge s’inspire d’un modèle militaire (uniforme, levé de drapeau, horaires) qui vise à leur donner un cadre structurant. Sous le mode de l’internat, l’EPIDE conjugue une formation civique et comportementale, une remise à niveau des fondamentaux scolaires et une orientation débouchant sur un projet professionnel.
 
@@ -5827,7 +5668,6 @@ La validation par l’agence de 85% des projets va de pair avec la montée en pu
 Au niveau local, le pilotage relève des préfets qui s’appuient, en fonction des territoires concernés, sur les préfets délégués pour l’égalité des chances ou les sous-préfets chargés de la politique de la ville, sur les services de l’État concernés et sur les délégués du préfet.
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 167 DPT -->
 
 <!-- tableau id=p167-t152 pages=167 -->
 - **Titre** : P145 ÉPARGNE
@@ -5859,7 +5699,6 @@ Cette action finance principalement :
 Les partenaires de l’État sont le Crédit Foncier, la Compagnie de financement foncier (société de crédit foncier créée en application des articles L.515-13 et suivants du Code monétaire et financier, filiale du Crédit Foncier), qui reçoit les bonifications et commissions de gestion de l’État pour mener à bien ses actions, ainsi que la SGFGAS pour les frais de contrôle des prêts conventionnés. L’État peut également verser d’éventuelles dotations d’équilibre au fonds de garantie du secteur aidé géré par le Crédit Foncier.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 <!-- tableau id=p168-t152 pages=168 -->
 - **Titre** : P183 PROTECTION MALADIE
@@ -5891,7 +5730,6 @@ L’AME couvre les dépenses de santé des bénéficiaires à hauteur de 100 % 
 Les personnes majeures qui ne peuvent bénéficier de l’AME (condition de résidence et/ou de ressources non remplie) peuvent être prises en charge au titre des « soins urgents » mentionnés à l’article L. 254-1 du code de l’action sociale et des familles. Ce dispositif permet la prise en charge des soins réalisés en établissement hospitalier, dont l’absence mettrait en jeu le pronostic vital ou pourrait conduire à une altération grave et durable de l’État de santé de la personne ou de l’enfant à naître, les soins de la femme-enceinte et du nouveau-né, ainsi que les soins destinés à éviter la propagation d’une pathologie. Ces soins sont réglés aux établissements de santé par l’assurance maladie et font l’objet d’un remboursement forfaitaire par l’État à l’assurance-maladie.
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 169 DPT -->
 
 Enfin, des admissions pour soins hospitaliers ponctuels en France de personnes françaises ou étrangères ne résidant pas en France sont également possibles par décision individuelle prise par le ministre chargé de l'action sociale. Cette AME, dite « humanitaire », n’a pas le caractère d’un droit pour lesdites personnes. Ces prises en charge au titre de l’aide médicale de l’État sont très limitées, et représentent chaque année moins d’une centaine d’admissions.
 
@@ -5939,7 +5777,6 @@ Le dispositif des « soins urgents », géré également par la CNAM, est fina
 Les dépenses des autres dispositifs de l’action AME, financées par délégation aux services déconcentrés, se sont élevées à 1,4 M€ en 2019.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 ### Réformes en cours
 
@@ -5977,7 +5814,6 @@ L’impact de ces mesures exceptionnelles, ainsi que l’impact de la crise sur 
 Le programme « Prévention, sécurité sanitaire et offre de soins » est piloté par le directeur général de la santé. Ce programme est structuré autour des trois axes des politiques de santé conduites par l’État  : la modernisation de l’offre de soins, la prévention et la sécurité sanitaire.
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 171 DPT -->
 
 Le programme poursuit les finalités suivantes :
 
@@ -6018,7 +5854,6 @@ Le plan national de mobilisation contre les addictions 2018-2022 vise à propose
 - les personnes souffrant de handicap, dont de troubles psychiatriques.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Plusieurs actions qui visent à agir sur les déterminants comportementaux de santé concernent ces populations :
 
@@ -6035,7 +5870,6 @@ Chaque année, à l’occasion de la journée mondiale de sensibilisation au syn
 Le tabac génère 75 000 décès chaque année et constitue la première cause de mortalité évitable. Pour faire face à ce fléau, une politique ambitieuse et cohérente a été mise en place et commence à porter ses fruits. Les derniers chiffres sur l’usage de tabac par la population française, publiés par Santé publique France, mettent en exergue la continuité remarquée depuis plusieurs années dans la baisse du nombre de fumeurs en France. En 2019, un peu moins d’un quart (24%) des 18-75 ans fumaient quotidiennement, alors qu’ils étaient 25.4% en 2018. Il s’agit d’une diminution nette de 4.6 points depuis 2014. La prévalence est également en baisse significative entre 2018 et 2019 parmi les femmes pour le tabagisme quotidien (de 22,9% à 20,7%). Sur le plan des inégalités sociales de santé, la baisse du tabagisme quotidien était significative entre 2014 et 2019 parmi les personnes non diplômées (de 39,6% à 32,0%), parmi les titulaires du baccalauréat (de 28,9% à 22,4%) et parmi celles ayant un diplôme supérieur au baccalauréat (de 20,1% à 17,7%).
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 173 DPT -->
 
 De nombreuses mesures ont en effet été déployées dans le cadre du Programme National de Réduction du Tabagisme 2014-2019 afin de prévenir et lutter contre le tabagisme et plus particulièrement chez les jeunes. Ainsi, depuis le 1er juillet 2015, il est interdit de fumer dans les aires collectives de jeux. De plus, plusieurs mesures votées dans le cadre de la loi de modernisation de notre système de santé ont visé à éviter l’entrée des jeunes dans le tabac : l’interdiction des arômes dans les produits du tabac, l’obligation pour le vendeur d’exiger une preuve de la majorité de l’acheteur de produit du tabac ; la possibilité pour les polices municipales de contrôler le respect de l’interdiction de vente aux mineurs ; l’interdiction en 2016 de la publicité sur les lieux de vente ; l’interdiction de fumer dans un véhicule en présence d’un mineur ; rendre obligatoire la détermination de zones autour des établissements accueillant des mineurs dans lesquelles aucun nouveau débit de tabac ne puisse s’installer.
 
@@ -6052,7 +5886,6 @@ Dans ce contexte, le Programme National de Lutte contre le Tabac 2018-2022, appu
 Il est donc prévu de développer des actions d’accompagnement et d’aide à l’arrêt du tabac au sein des structures accueillant des publics spécifiques, en délivrant notamment des traitements de substituts nicotiniques (TSN). Les personnes bénéficiaires de la CMU complémentaire représentaient 13% des bénéficiaires de TSN en 2018 contre 7,5% en 2017, et leur effectif avait triplé.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Il est aussi prévu d’intensifier les actions pour mieux prévenir et repérer la consommation du tabac pendant la grossesse et pour protéger les jeunes enfants, en soutenant et renforçant par exemple l’engagement des conseils départementaux dans le champ de la prévention des conduites addictives par le financement de projets portés par les services départementaux de Protection Maternelle et Infantile et les services de l’Aide Sociale à l’Enfance.
 
@@ -6079,7 +5912,6 @@ Le Plan national de mobilisation contre les addictions 2018-2022 cible notamment
 Les principaux enjeux concernent aussi l’amélioration des pratiques de prise en charge (incluant la prise charge des comorbidités : psychiatriques, infectieuses en particulier hépatites), l’amélioration de l’accessibilité aux soins (en particulier s’agissant des traitements de substitution aux opiacés), l’amélioration de l’accès aux structures, l’amélioration de l’accès aux matériels et outils de RDRD et l’adaptation de la politique à l’évolution des pratiques d’usages et des populations. Les trousses de prévention (matériel d’injection stérile), les programmes d’échanges de seringues mais également les interventions de prévention et RDRD en milieux festifs sont, notamment, financés dans ce cadre. La mise en œuvre de cette politique s’inscrit dans le plan national de mobilisation contre les addictions 2018-2022, qui fixe notamment comme priorités l’amélioration de l’accessibilité des actions de RDRD pour les usagers de drogues et l’amélioration des pratiques professionnelles. Dans cette optique, la loi de modernisation de notre système de santé a reprécisé les objectifs et les modalités d’actions de la politique de RDRD, en spécifiant son application auprès des personnes détenues, et en autorisant l’expérimentation des salles de consommation à moindre risques pour les injecteurs de drogues. A l’automne 2016, deux SCMR ont été ouvertes : l’une à Paris et l’autre à Strasbourg. Outre un espace de consommation sécurisé, ces lieux proposent des soins de base, des dépistages de pathologies infectieuses. Ils favorisent aussi l’orientation des usagers vers des structures de soins et de traitement de la dépendance. Un arrêté, publié le 15 juillet 2019, adapte ces dispositifs aux besoins et pratiques des usagers  : il permet notamment l’ouverture des salles à des usagers autres que les usagers injecteurs et le recours aux médiateurs pairs.
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 175 DPT -->
 
 La palette des outils de RDRD proposés aux usagers s’enrichit avec la mise à disposition de formes de naloxone prête à l’emploi, médicament antidote destiné au traitement des intoxications aigues par surdose d’opiacés. L’intérêt de ces nouvelles formes est de pouvoir être utilisées par toute personne témoin d’une surdose et de gagner du temps dans l’attente des secours. Cela peut sauver la vie de la victime. Les ARS ont été destinataires d’instructions afin de favoriser la formation des professionnels et la mise à disposition de kits de naloxone par les professionnels intervenant auprès d’usagers à risque, sortant d’une hospitalisation, des urgences, suivis en structures d’addictologie (CSAPA, CAARUD), ou en unités sanitaires (prévention des surdoses à la sortie de prison). Entre 2016 et 2019 près de 20  000 kits de naloxone ont été délivrés à des personnes à risque. L’amélioration de l’accès à ce traitement doit se poursuivre.
 
@@ -6102,7 +5934,6 @@ Pour répondre à ces différents enjeux, le gouvernement a lancé en septembre 
 Avec l’alimentation, la promotion de l’activité physique est la seconde priorité donnée par le Comité interministériel pour la santé en 2019. Les mesures stratégiques en matière de promotion de l’activité physique, de lutte contre la sédentarité et de développement de l’activité physique adaptée sont portées conjointement par la Stratégie nationale sport santé (SNSS) lancée le 3 octobre 2019 et le PNNS 4 le 20 septembre 2019.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Le PNNS 4 2019 -2023 a pour objectif d’améliorer la santé de chacun en agissant sur l’un de ses déterminants majeurs, la nutrition. Il vise, d’une part, à améliorer l’environnement afin de rendre les choix santé plus aisés, ce qui constitue une priorité pour réduire les inégalités sociales et, d’autre part, à rendre les comportements individuels plus favorables à la santé. Mieux manger en situation de précarité alimentaire est un objectif du PNNS 4.
 
@@ -6136,7 +5967,6 @@ Les projets alimentaires territoriaux (PAT) visent à rapprocher les acteurs loc
 Les acteurs locaux témoignent un intérêt croissant pour le dispositif des PAT qui constitue un espace propice à la concertation et à la construction collective des conditions de la transition agricole et alimentaire. La feuille de route 2018-2022 pour la politique de l'alimentation, issue des États généraux de l'alimentation, prend acte du potentiel de ce dispositif et prévoit d'accélérer le déploiement des PAT dans les territoires.
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 177 DPT -->
 
 Cet objectif est repris dans le nouveau Programme national pour l'alimentation (PNA3) défini pour la période 2019-2023. Les actions de soutien technique et financier au développement de PAT, ainsi que les actions de promotion des PAT, seront renforcées.
 
@@ -6172,7 +6002,6 @@ Il se caractérise par une forte dimension interministérielle tant dans les ré
 - assurer la cohésion et l’équilibre des territoires et favoriser leur développement.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Depuis le 1er janvier 2020, le programme 112 est placé sous la responsabilité de la direction générale des collectivités locales (DGCL) et géré par la nouvelle sous-direction de la cohésion et de l’aménagement du territoire (SDCAT). Pour mener à bien son action, la DGCL travaille étroitement avec l’Agence nationale de la cohésion des territoires (ANCT) et s’appuie, en région, sur les secrétaires généraux aux affaires régionales (SGAR) ainsi que sur les commissaires de massifs.
 
@@ -6207,7 +6036,6 @@ L’action gouvernementale en faveur de l’accessibilité des services publics 
 Le Président de la République a annoncé le 25 avril 2019 la mise en place d’un réseau France Services. Outre l’ouverture de nouvelles implantations, cette mise en place s’appuiera sur une refonte complète du réseau existant des MSAP, l’objectif étant de renforcer le maillage territorial du réseau tout en renforçant et homogénéisant l’offre de services proposée par chaque structure pour une montée en gamme de la qualité du réseau. Depuis le début de l’année 2020, plus de 80 structures supplémentaires, labellisées France Services, sont financées par le programme 112 pour permettre le déploiement des structures sur tout le territoire. L’objectif pour 2021 est la présence de plus de 2 500 structures France services sur tout le territoire.
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 179 DPT -->
 
 D’autre part, la mise en œuvre des « contrats de redynamisation des sites de défenses » (CRSD) et des « plans locaux de redynamisation » (PLR) participe à la transition des territoires concernés par le plan de modernisation de la défense. Au 1er janvier 2019, 8 CRSD sont en cours de mise en œuvre. Le dispositif a pour but de recréer un volume d’emplois et d’activités comparable à celui supprimé localement, par des actions adaptées au tissu socio-économique local : équipements structurants, aide aux entreprises, relocalisation d’emplois publics, ingénierie et prospection d’investissements. Ce travail partenarial s’appuie sur des études préalables d’impact (INSEE) et des diagnostics territoriaux (observatoire des territoires de l’ANCT et prestations de cabinets spécialisés).
 
@@ -6235,7 +6063,6 @@ Par ailleurs, l’Agence nationale de la cohésion des territoires (ANCT), opér
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Favoriser l’accès ou le retour à l’emploi des demandeurs d’emploi, notamment ceux d’entre eux qui en sont les plus éloignés, chômeurs de longue durée, jeunes sans qualification, travailleurs handicapés, et tous ceux qui rencontrent des difficultés spécifiques d’accès et/ou de maintien sur le marché du travail, constitue le principal objectif du programme 102.
 
@@ -6260,7 +6087,6 @@ Cette recherche de complémentarité sera amplifiée en 2021. En particulier, il
 - élargir les expérimentations du SPIE initiées en 2020 pour favoriser, en 2021, une modélisation et un déploiement plus important de territoires où l’ensemble des professionnels de l’insertion coopèrent pour construire, avec les personnes en difficulté particulière, des parcours les plus denses et efficaces possibles. Leur capacité renforcée à travailler ensemble prendra appui sur des solutions numériques et un accompagnement au développement de ces coopérations interprofessionnelles, pour déployer l’accompagnement « sans couture ».
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 181 DPT -->
 
 Le renouvellement du cadre conventionnel de l’intervention de la plupart des acteurs du SPE, en particulier Pôle emploi, les missions locales et le réseau des Cap emploi, a permis d’inscrire cette impulsion nouvelle dans les objectifs pluriannuels de chacun de ces réseaux pour la période 2019-2022 et de leur fixer les orientations majeures en termes de politiques publiques pour cette période. Le nouveau cadre de performance 2019-2022 des missions locales, expérimenté en 2019 pour la 1ère année, a ainsi pour objectif de faciliter le dialogue entre les acteurs, en tenant compte des particularités socioéconomiques territoriales. La convention quinqua partite entre l’État, Pôle emploi, Chéops, l’Agefiph et le Fiphfp, signée le 4 septembre 2020 et s’achevant au plus tard le 31 octobre 2023, porte les orientations, fixe les objectifs, précise les engagements et moyens associés s’agissant de l’accompagnement vers l’emploi des personnes en situation de handicap et de l’appui aux employeurs publics et privés dans leurs recrutements et dans l’insertion dans l’emploi des nouveaux salariés et agents publics. Elle prévoit à compter de 2021 une évolution de la gouvernance avec un pilotage des Cap emploi par les résultats, Pôle emploi étant en charge des dialogues budgétaires et de performance.
 
@@ -6281,7 +6107,6 @@ En 2021, dans le cadre du Plan « #1jeune1solution », destiné à lutter cont
 Le volet qualitatif se renforcera également en 2021 avec le déploiement de la prestation «  Compétences PEC » lancée en 2019 dans une phase expérimentale, prévue dans le cadre du Plan d'investissement dans les compétences (PIC), qui sera systématiquement proposé aux salariés en PEC. Cette prestation propose une valorisation des acquis de l’expérience, permettant d’obtenir tout ou partie d’une certification professionnelle. Elle confirme ainsi les compétences acquises par le bénéficiaire en situation de travail avant ou pendant la durée d’exécution du contrat, et permet de ce fait de considérer le poste de travail occupé pendant le PEC comme lui-même générateur de compétences potentiellement certifiables dans une démarche de validation des acquis de l’expérience (VAE).
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Insertion par l’activité économique
 
@@ -6306,7 +6131,6 @@ Entreprises adaptées
 La période inédite liée à la crise sanitaire a rappelé le rôle pivot dans les territoires des entreprises adaptées pour accompagner vers l’emploi, les travailleurs en situation de handicap les plus éloignés du marché du travail ou ceux qui risquent de perdre leur emploi en raison de leur handicap. Face à un risque plus important de restriction de l’accès au marché du travail en période de ralentissement économique, le Gouvernement veille à maintenir la capacité des entreprises adaptées à proposer des parcours individualisés d’accès à l’emploi et de formation. Il s’agit d’une part de consolider ces entreprises inscrites dans des réseaux de sous-traitance afin de préserver les postes qu’elles proposent et d’autre part, d’accompagner leur changement d’échelle notamment en soutenant des filières porteuses de nouveaux relais de développement. Cette période offre une opportunité et un défi, celui de renouveler dans chaque bassin d’emploi, le pacte productif entre les entreprises adaptées et les autres employeurs.
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 183 DPT -->
 
 C’est le sens de la réforme lancée en 2019 et de l’engagement national signé avec l’Union nationale des entreprises adaptées (UNEA), APF handicap et l’Union nationale des associations de parents, de personnes handicapées mentales, et de leurs amis (UNAPEI) pour 40 000 mises en emploi supplémentaires d’ici 2022). Ces emplois peuvent concourir à une économie plus solidaire et résiliente.
 
@@ -6331,7 +6155,6 @@ Plusieurs programmes du Plan d'investissement dans les compétences (PIC) renfor
 Enfin, dans le contexte de crises sanitaire et économique, le 23 juillet 2020, le Premier ministre a présenté les mesures du plan « #1jeune1solution » qui renforce plusieurs dispositifs mis en œuvre dans le programme 102. Ainsi, à la suite de la création des aides exceptionnelles à l’alternance, lancées au 1er juillet 2020 et  à l’embauche des jeunes de moins de 26 ans, mise en œuvre depuis le 1er août 2020, de nombreux moyens supplémentaires vont être alloués à divers dispositifs, dont la création d’une nouvelle prestation d’accompagnement pour les jeunes décrocheurs de 16 à 18 ans (dans le cadre de l’obligation de formation) portée par l’Afpa « #Promo16-18, la route des possibles », le PACEA, la Garantie jeunes ou le volontariat territorial en entreprises (VTE). L’ensemble des mesures liées au plan #1jeune1solution est décrit et financé dans la mission budgétaire dédiée au plan France Relance. Ces crédits viennent ainsi accroître les financements dédiés à ces mesures au sein du programme 102.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 <!-- tableau id=p184-t172 pages=184 -->
 - **Titre** : P103 ACCOMPAGNEMENT DES MUTATIONS ÉCONOMIQUES ET DÉVELOPPEMENT DE L'EMPLOI
@@ -6360,7 +6183,6 @@ Le dispositif d’activité partielle, porté jusque là par le programme 103, a
 Dès les annonces de déconfinement progressif, synonyme de reprise d’activité, le Gouvernement a décidé de réformer le dispositif d’activité partielle en deux volets : d’une part, le resserrement progressif de l’activité partielle « de droit commun », d’autre part la création du dispositif d’activité partielle de longue durée (APLD) pour soutenir l’emploi à moyen terme. L’APLD est un dispositif de soutien à l’activité économique qui offre la possibilité à une entreprise - confrontée à une réduction durable de son activité et ayant des perspectives de maintien de son activité - de diminuer l’horaire de travail de ses salariés, et de recevoir pour les heures non travaillées une allocation en contrepartie d’engagements, notamment en matière d’emploi et de formation. L’accès à ce dispositif est conditionné à la signature d’un accord collectif, au niveau de l’entreprise ou de la branche. Pour 2021, il sera financé intégralement dans le cadre de France relance sur la mission « Plan de relance » (programme 364), de même que la formation des salariés placés en activité partielle (via le FNE-formation).
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 185 DPT -->
 
 - Anticiper et accompagner les conséquences des mutations économiques sur l’emploi
 
@@ -6383,7 +6205,6 @@ Annoncé en 2017 et lancé au cours de l’année 2018, le plan d’investisseme
 Un rattrapage est en cours qui devrait permettre de résorber une grande partie du retard, d’ici la fin de l’année. En lien avec le Plan de relance qui permet de financer des parcours supplémentaires à destination des jeunes , les objectifs pour l’année 2021 sont en cours de révision avec l’ensemble des Régions ; ils seront finalisés au quatrième trimestre 2020.  Au plan national, les phases de sélection des appels à projets du Plan d’investissement dans les compétences se sont poursuivies durant toute l’année 2020, Il s’agit des projets 100 % inclusion – la fabrique de la remobilisation (remobilisation et d’accompagnement social et à l’emploi ou à la formation pour 54 000 demandeurs d’emploi et chômeurs de longue durée et bénéficiaires du RSA), Intégration professionnelle des réfugiés, Repérage des invisibles (capter remobiliser les jeunes de 16 à 29 ans dits invisibles), Prépa’Apprentissage (préparer 100 000 jeunes souhaitant accéder à l’apprentissage, via un accompagnement en amont de la formation et dans l’entreprise) et Insertion par l’activité économique (permettre aux bénéficiaires des SIAE d’accéder à la formation).
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Face à la hausse prévisionnelle des entrées au chômage à venir, ces différentes actions sont essentielles car  la formation professionnelle des personnes en recherche d’emploi représente un levier pertinent de lutte contre le chômage en période basse du cycle économique. Les formations seront à la fois adaptées aux caractéristiques des publics accueillis et aux priorités sectorielles du Plan de relance. Le PIC bénéficiera, outre les financements prévus en PLF 2021 sur le programme 103, de financements supplémentaires financés sur la mission « Plan de relance » (programme 364).
 
@@ -6408,7 +6229,6 @@ Toutefois, la crise sanitaire et économique que traverse le pays fragilise cet 
 Afin de simplifier et rendre plus transparent le système de formation professionnelle, y compris dans la répartition et l’usage des fonds, l’établissement public France compétences a été créé au 1 er janvier 2019.
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 187 DPT -->
 
 Au-delà de ses missions de répartition des fonds, France compétences dispose d’un pouvoir de recommandations visant à assurer la convergence des niveaux de prise en charge des contrats d’apprentissage fixés par les branches professionnelles et à assurer une harmonisation dans les modalités et règles de prise en charge des projets de transition professionnelle par les commissions paritaires interprofessionnelles régionales.
 
@@ -6434,7 +6254,6 @@ L’école joue un rôle déterminant dans la réussite des élèves : elle con
 La scolarité à l’école primaire doit contribuer à l’égalité des chances et à la lutte contre les inégalités sociales et territoriales.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 L’école maternelle, spécifiquement centrée sur le développement affectif, social, sensoriel, moteur et cognitif des enfants pour les préparer progressivement aux apprentissages fondamentaux dispensés à l’école élémentaire, joue un rôle majeur dans la prévention des difficultés scolaires et la réduction des inégalités sociales. Une importance toute particulière y est donnée aux apprentissages langagiers.
 
@@ -6455,7 +6274,6 @@ Dans les REP+, le travail collectif des personnels est facilité et développé 
 Par ailleurs depuis la rentrée 2015, les régimes indemnitaires des personnels en éducation prioritaire ont évolué. L’indemnité a été doublée dans les REP+ et augmentée de 50 % dans les REP. Pour les enseignants en REP+ ces indemnités ont été progressivement augmentées de 3 000€, depuis la rentrée 2018.
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 189 DPT -->
 
 ### ACTION SUR LAQUELLE LES CRÉDITS SONT IMPUTÉS
 
@@ -6490,7 +6308,6 @@ Les données de l’année 2013-2014 ne sont pas disponibles, du fait de la refo
 Les enfants issus de familles itinérantes et de voyageurs sont, comme tous les autres enfants de trois à seize ans présents sur le territoire national, quelle que soit leur nationalité, soumis à l’obligation d’instruction et d’assiduité scolaire. Ils ont droit à une scolarisation et à une scolarité dans les mêmes conditions que les autres élèves, quelles que soient la durée et les modalités du stationnement et de l’habitat. L’inclusion dans la classe ordinaire constitue la modalité principale de scolarisation. Ces élèves peuvent également, le cas échéant, être pris en charge dans le cadre d’unités pédagogiques spécifiques (UPS) ou accompagnés par des antennes scolaires mobiles (ASM). Aucune enquête ne permet d’établir un chiffre précis des élèves ayant été pris en charge en UPS. Enfin, les enfants en situation de grande itinérance peuvent bénéficier d’un enseignement à distance avec le Centre national d’enseignement à distance (CNED). En 2019-2020, 1 079 élèves de l'école primaire ont bénéficié d'une inscription au CNED, dont 76 au niveau de l’école maternelle, dans le cadre de l'instruction obligatoire.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 ### ACTION SUR LAQUELLE LES CRÉDITS SONT IMPUTÉS
 
@@ -6521,7 +6338,6 @@ La loi n° 2005-102 du 11 février 2005 pour l’égalité des droits et des 
 La loi n°2019-791 pour une « école de la confiance » consacre la totalité du  chapitre IV à la question de l’école inclusive. L'objectif est, dans le cadre d'un service public de l'école inclusive, d'assurer une scolarisation de qualité à tous les élèves de la maternelle au lycée et de prendre en compte leurs singularités et leurs besoins éducatifs particuliers. La mise en œuvre de ces évolutions est portée par la circulaire n° 2019-088 du 5-6-2019 « rentrée inclusive ».
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 191 DPT -->
 
 Ce texte présente les actions et moyens à mettre en œuvre, dès cette rentrée 2019, en faveur des élèves en situation de handicap et à besoins éducatifs particuliers. Ainsi, cette rentrée scolaire a permis:
 
@@ -6554,7 +6370,6 @@ La scolarisation des élèves en situation de handicap repose aujourd’hui sur 
 \6. Pour les élèves atteints de troubles de santé sur une longue période, la circulaire n° 98-151 du 17 juillet 1998, précise les conditions pour bénéficier d’une assistance pédagogique à domicile.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 #### Nombre d’élèves en situation de handicap scolarisés en milieu ordinaire
 
@@ -6596,7 +6411,6 @@ Pour assurer, dans ou hors de l’école, les soins et/ou les rééducations né
 - Secteur associatif.
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 193 DPT -->
 
 <!-- tableau id=p193-t152 pages=193 -->
 - **Titre** : P141 ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ
@@ -6631,7 +6445,6 @@ La voie professionnelle se doit de former ses élèves aux compétences professi
 Les mesures « famille des métiers », « réalisation du chef d’œuvre » et « co-intervention » viennent proposer des réponses aux ambitions d’une meilleure corrélation à l’emploi et d’une plus grande adaptabilité aux évolutions des métiers de demain.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Depuis la rentrée 2018, un test de positionnement numérique est proposé aux élèves de seconde de la voie professionnelle afin de leur permettre d’identifier leurs acquis et leurs besoins en maîtrise de la langue française et en mathématiques. Ce test a permis aux enseignants de mieux cibler et organiser l’accompagnement personnalisé.
 
@@ -6675,7 +6488,6 @@ L’accompagnement à l’orientation est renforcé dans le cadre des transforma
 En outre, la nouvelle organisation pédagogique du lycée général et technologique (fin des séries générales et choix diversifiés d’enseignements de spécialités) ainsi que la transformation de la voie professionnelle (2nde professionnelle organisée par familles de métiers, CAP en 1, 2 ou 3 ans, apprentissage dans tous les lycées professionnels) permettent à chaque élève de vivre un parcours de formation personnalisé qui correspond à ses appétences.
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 195 DPT -->
 
 - Un accompagnement renforcé pour l’élaboration de choix d’orientation éclairés
 
@@ -6696,7 +6508,6 @@ Un cadre national de référence, signé le 28 mai 2019 avec l’association Ré
 Afin de renforcer l’ambition scolaire et soutenir la poursuite d’études dans l’enseignement supérieur, les cordées de la réussite et les parcours d’excellence offrent un accompagnement personnalisé des élèves depuis le collège jusqu’à la fin du lycée. A la rentrée 2020, une nouvelle génération de cordées de la réussite verra le jour, par fusion des dispositifs antérieurs des cordées de la réussite et des parcours d’excellence afin de créer un continuum d’accompagnement dès la classe de 4ème et de manière plus articulée avec l’accompagnement à l’orientation. Le dispositif, destiné en priorité aux élèves scolarisés en éducation prioritaire ou en quartier politique de la ville, aux collégiens et lycéens de zone rurale et isolée et aux lycéens professionnels, vise à faire de l’accompagnement à l’orientation un réel levier d’égalité des chances. A la rentrée 2020, le nombre d’élèves bénéficiaires sera doublé à l’échelle du territoire national. De même, conformément aux engagements pris dans le cadre de l’Agenda rural, le nombre d’élèves « encordés » qui résident loin des métropoles devra doubler.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 ### L’éducation prioritaire
 
@@ -6725,7 +6536,6 @@ La loi n°2019-791 pour une école de la confiance modifie les articles L. 332-4
 Chaque enseignant accueillant dans sa classe un élève à haut potentiel a à sa disposition sur Eduscol un module de formation à cette problématique.
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 197 DPT -->
 
 L’article L. 332-4 du code de l’éducation est le pendant, pour le second degré, de l’article L.  321-4 qui concerne le premier degré. Ces deux articles sont complétés respectivement par l’article D. 332-6 du même code. Ces articles visent à permettre aux équipes pédagogiques, au sein des établissements scolaires, la mise en place d’aménagements individualisés pour les élèves à haut potentiel, en fonction de leurs besoins.
 
@@ -6752,7 +6562,6 @@ Dans le cas où la dispersion des élèves ne leur permet pas de bénéficier du
 Les élèves allophones nouvellement arrivés (EANA), non scolarisés antérieurement (NSA), ou très peu, dans leur pays d’origine, sont inscrits dans des unités pédagogiques pour élèves allophones arrivants non scolarisés antérieurement (UPE2A-NSA) pour acquérir dans un premier temps le français oral courant, puis des bases en lecture et écriture. Certains nouveaux arrivants âgés de 16 ans à 18 ans, avec un niveau scolaire trop faible pour suivre un cursus de lycée général ou professionnel, peuvent être accueillis dans le cadre de la Mission de lutte contre le décrochage scolaire (MLDS) dans des dispositifs spécifiques visant l’apprentissage du français langue seconde et un parcours de pré-insertion professionnelle. En 2017-2018, 33 965 élèves allophones étaient scolarisés dans le second degré : 27 110 en collège et 6 855 en lycée d’enseignement général et technologique ou en lycée professionnel, soit des augmentations respectives de 10 % et 6 % par rapport à 2016-2017; parallèlement, 1 983 EANA âgés de 16 à 18 ans et de tout petit niveau scolaire[Ac4]  (soit + 10% par rapport à 2016-2017) ont pu être pris en charge et suivis par la mission de lutte contre le décrochage scolaire (MLDS).
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Les données de l’enquête 2018-2019, en cours de traitement, ne sont pas encore stabilisées.
 
@@ -6789,7 +6598,6 @@ La réglementation concernant la scolarisation des élèves en situation de hand
 - soit l’affectation dans une unité externalisée d’enseignement, qui est dispositif de scolarisation des établissements ou services médico-sociaux (ESMS) implanté dans une école ou un établissement ordinaire.
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 199 DPT -->
 
 La scolarisation en milieu ordinaire est en effet recherchée prioritairement pour tout élève en situation de handicap, afin de favoriser l’autonomie, les progrès scolaires, la sociabilisation et l’inclusion des élèves.
 
@@ -6820,7 +6628,6 @@ L’article L. 122-2 du code de l’éducation répond à cette double exigence
 L’obligation de formation concernant les jeunes âgés de 16 à 18 ans, inscrite dans « la loi pour une école de la confiance » du 26 juillet 2019 (L.114-1 code de l’éducation) s’inscrit dans le prolongement de l’instruction obligatoire dès l’âge de trois ans.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Il faut dorénavant poursuivre la mobilisation à tous les niveaux pour contribuer de manière significative à réduire l’échec scolaire, éviter l’abandon de scolarité précoce et faciliter l’insertion professionnelle des jeunes, ce qui passe avant tout par la réussite de tous les élèves.
 
@@ -6845,7 +6652,6 @@ Aujourd'hui, le repérage des jeunes décrocheurs s'effectue par l'intermédiair
 Les réseaux « Formation Qualification Emploi » (FOQUALE), intégrés dans les PSAD, viennent renforcer l’offre de formation proposée par l’éducation nationale aux jeunes décrocheurs et préparer leur retour en formation initiale (circulaire n° 2013-035 du 29 mars 2013). Ils interviennent en complémentarité avec l’ensemble des partenaires sollicités dans le cadre des plates-formes (collectivités territoriales, missions locales, tissu associatif, CFA, GRETA, services sociaux, entreprises…).
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 201 DPT -->
 
 Plusieurs mesures ont été mises en place pour renforcer la lutte contre le décrochage scolaire :
 
@@ -6874,7 +6680,6 @@ Une enquête menée tous les ans par la direction générale de l’enseignement
 Les missions et les compétences des personnels impliqués dans la lutte contre le décrochage scolaire ont été redéfinies notamment dans le cadre d’un nouveau référentiel national d’activités et de compétences (référentiel). Les conditions d’exercice de ces personnels, en particulier leur régime d’obligation de service (ORS) et de rémunération, sont clarifiées et améliorées afin de mieux prendre en compte l’évolution de leurs missions ainsi que la diversité de leurs fonctions (circulaire du 30 décembre 2016).
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 ### PARTENAIRES PARTICIPANT À LA MISE EN ŒUVRE DU PROGRAMME
 
@@ -6917,7 +6722,6 @@ La réalisation des objectifs du programme implique particulièrement les person
 Le statut d’accompagnant des élèves en situation de handicap (AESH), prévu par les dispositions de l’article  L. 917-1 du code de l’éducation  et de son décret d’application (décret n° 2018-666 du 27 juillet 2018 modifiant le décret n° 2014-724 du 27 juin 2014 relatif aux conditions de recrutement et d'emploi des accompagnants des élèves en situation de handicap), offre aux personnels chargés d’apporter une aide humaine une reconnaissance de leurs compétences et des garanties professionnelles sur le long terme dans ce métier. Ainsi ces personnels, recrutés en qualité d’AESH, accèdent à un contrat de trois ans, renouvelable une fois, qui débouche éventuellement sur un contrat à durée indéterminée. Ils pourront également s’engager dans une démarche de validation des acquis de l’expérience (VAE) débouchant sur le diplôme d'État d'accompagnant éducatif et social, créé par le décret n° 2016-74 du 29 janvier 2016.
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 203 DPT -->
 
 La circulaire n° 2019-090 parue au BOEN n°23 du 5 juin 2019 prévoit le cadre de gestion des personnels exerçant des missions d'accompagnement d'élèves en situation de handicap (AESH). Conformément à l'article 2 du décret du 27 juin 2014 précité, peuvent être recrutés en tant qu'AESH :
 
@@ -6946,7 +6750,6 @@ Les réussites observées montrent que c’est principalement dans le quotidien 
 L’internat offre à de nombreux élèves la possibilité de poursuivre la formation de leur choix sans contrainte géographique dans un cadre favorable à leur réussite scolaire et à leur épanouissement personnel. Il peut représenter un atout déterminant pour la réussite scolaire et l'intégration sociale de nombreux enfants et adolescents. Grâce à l’expérience acquise depuis presque vingt ans pour redynamiser la politique de l’internat public, nous développons aujourd’hui des principes reconnus pour rendre plus attractifs certains internats, pour assurer un accompagnement efficace de projets pédagogiques et éducatifs ambitieux dans tous les internats et pour favoriser la réussite des élèves qui bénéficient de l’internat. Les académies se sont d’ores et déjà mobilisées en vue d’optimiser les places  disponibles avec des modalités de travail adaptées à chacun des territoires : accompagnement des établissements avec internats en vue de les rendre plus attractifs, continuité pédagogique entre le secondaire et le supérieur et mise en réseau des lycées entre eux autour d’un internat. Les internats de collège, notamment en milieu rural, font l’objet d’un effort particulier de revitalisation.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 ### La lutte contre l’absentéisme
 
@@ -6975,7 +6778,6 @@ De plus, des outils sont proposés aux académies afin d’évaluer le climat à
 En ce qui concerne la question de la prévention des violences, le ministère de l’Éducation nationale et de la jeunesse a pris la mesure de l’extrême sensibilité de la problématique du harcèlement entre pairs et des mutations technologiques amplifiant ces phénomènes. Il met en œuvre, à ce titre, une politique publique d’envergure qui doit permettre la détection précoce de ces situations et l’assurance d’une meilleure prise en compte. Quatre grands axes structurent l’action publique SENSIBILISER FORMER INFORMER PRENDRE EN CHARGE. Il s’agit de construire l’école de la confiance et du respect d’autrui. La mission anime le réseau des référents harcèlement départementaux et académiques et propose également des outils afin de généraliser la mise en place des plans de prévention des violences et du harcèlement en mettant en place des actions ciblées grâce à la démarche climat scolaire.
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 205 DPT -->
 
 En terme de formation, la Mission organise chaque année différents séminaires nationaux à l’IH2EF ( institut des hautes études de l’éducation et de la formation) destinés aux membres des groupes académiques climat scolaire, aux référents harcèlement et aux pilotes des équipes mobiles de sécurité. Elle a en charge la gestion de quatre réseaux :
 
@@ -7010,7 +6812,6 @@ Lieu d’acquisition de savoirs, l’école constitue aussi un espace de sociali
 Le socle commun de connaissances, de compétences et de culture concrétise cette approche éducative globale qui concerne tous les élèves jusqu’à la fin de l’enseignement obligatoire. Les dispositifs spécifiques mis en œuvre pour un suivi plus individualisé des élèves, en particulier dans l’éducation prioritaire, traduisent la volonté d’offrir à tous les mêmes chances de réussite.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Ce programme et les objectifs qui y sont associés s’attachent à décrire l’ensemble des actions et moyens qui contribuent, en complément des enseignements, à la réussite scolaire des élèves, ainsi que les dispositifs mis en œuvre pour assurer les conditions de scolarisation les plus satisfaisantes, notamment à ceux qui rencontrent des difficultés spécifiques.
 
@@ -7043,7 +6844,6 @@ La circulaire n° 2019-090 parue au BOEN n°23 du 5 juin 2019 prévoit le cadre 
 3- les candidats justifiant d'un titre ou diplôme classé au moins au niveau IV, ou d'une qualification reconnue au moins équivalente à l'un de ces titres ou diplôme.
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 207 DPT -->
 
 ### « Devoirs faits »
 
@@ -7066,7 +6866,6 @@ Elle est poursuivie et reste une priorité qui mobilise tous les acteurs du syst
 La loi n° 2016-297 du 14 mars 2016 prévoit l’information par le directeur d’école ou le chef d’établissement des collectivités territoriales et des autorités concernées par la protection de l'enfance des mesures prises pour lutter contre l'absentéisme et le décrochage scolaire dans l’établissement d’enseignement. En retour, il doit être informé du soutien dont il peut bénéficier afin de mener à bien les missions d'accompagnement des personnes responsables de l'enfant et de prévention de l'absentéisme.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Le dispositif réglementaire mis en place par le décret n° 2014-1376 du 18 novembre 2014 relatif à la prévention de l'absentéisme scolaire et la circulaire interministérielle n° 2014-159 du 24 décembre 2014 s'articule autour de deux principes :
 
@@ -7095,7 +6894,6 @@ En terme de formation, la Mission organise chaque année différents séminaires
 - celui des référents harcèlement ;
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 209 DPT -->
 
 - celui des pilotes des équipes mobiles de sécurité ;
 
@@ -7122,7 +6920,6 @@ Pour répondre plus efficacement aux violences les plus graves, les conventions 
 Plusieurs modalités d’accompagnement des élèves hautement perturbateurs et poly-exclus sont possibles. Elles doivent intervenir de manière adaptée et graduée selon la situation, sans remettre en cause les règles disciplinaires à l’école. A la demande du chef d’établissement et en accord avec les autorités académiques, une équipe mobile mixte d’intervention scolaire déclinée dans le cadre des conventions rectorats/ARS peut intervenir pour soutenir l’équipe pédagogique, et associer les familles dans le cadre d’un contrat et pour une durée limitée.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Le décret n° 2019-909 du 30 août 2019 relatif à la faculté pour l’autorité académique d’inscrire dans une classe relais un élève ayant fait l’objet d’une exclusion définitive d’un établissement scolaire du second degré relevant du ministère chargé de l’éducation nationale permet désormais à l’autorité académique d’inscrire un élève exclu définitivement de son établissement dans une classe-relais sans le consentement préalable de ses représentants légaux. Il revient à chaque DASEN d’identifier dans le département les classes relais susceptibles d’accueillir les élèves hautement perturbateurs et poly-exclus qu’il pourra y affecter directement.
 
@@ -7159,7 +6956,6 @@ L’action relative à la santé des élèves porte particulièrement sur les po
 - prévention précoce : repérage, dépistage, diagnostic des troubles de santé physique ou mentale et des troubles neurodéveloppementaux, notamment ceux qui sont susceptibles d’entraver les apprentissages et ceux relevant de la protection de l’enfant ;
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 211 DPT -->
 
 - suivi de l'État de santé des élèves du premier et du second degré en complément des visites médicales et de dépistage obligatoires, en vue de repérer les difficultés éventuelles de santé et d’accompagner les élèves fragilisés accueil des enfants atteints de maladies chroniques et porteurs de handicap ;
 
@@ -7192,7 +6988,6 @@ Cette politique éducative s’inscrit dans le cadre des objectifs énoncés par
 Concernant le parcours santé-éducation, la loi pour une Ecole de la confiance a abaissé l’âge de l’instruction obligatoire à 3 ans et a parallèlement renforcé les visites médicales obligatoires à 3-4 ans par les services de la protection maternelle et infantile et lors de la sixième année par l’éducation nationale (article L-541-1 du code de l’éducation). Un arrêté en précisera les modalités et contenus.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 La deuxième mesure consiste à développer des écoles promotrices de santé. Cette mesure a été impulsée par la diffusion d’un vade-mecum en février 2020 et la mise à jour du portail « École promotrice de santé » d’Eduscol.
 
@@ -7213,7 +7008,6 @@ L’éducation à la sexualité est aussi mise en œuvre dans les écoles, coll�
 Elle vise à l'acquisition de connaissances dans l’ensemble des dimensions de la sexualité (biologique, psycho-émotionnelle et sociale), au questionnement et à l'élaboration de réponses adaptées à la vie en société.
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 213 DPT -->
 
 La question des comportements sexistes et des violences sexuelles est particulièrement traitée et permet de sensibiliser et d’aborder l’égalité femmes/hommes, la lutte contre les stéréotypes, les relations interpersonnelles, la notion de consentement et de respect d’autrui et les relations loi et sexualité. Cette question s’inscrit dans le cadre d’une démarche interministérielle, notamment au travers du Grenelle des violences conjugales et du plan de mobilisation et lutte contre les violences faites aux enfants impulsés en 2019.
 
@@ -7250,7 +7044,6 @@ Le dispositif poursuit deux objectifs: la réduction des inégalités alimentair
 Sur le plan financier, l’école joue aussi un rôle grâce aux bourses et fonds sociaux qu’elle alloue.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Les bourses de l’enseignement scolaire ont connu des revalorisations successives : de 10 % pour les bourses de lycée à la rentrée 2016, et de 25 % pour les bourses de collèges à la rentrée 2017. La demande de bourse peut s’effectuer en ligne depuis 2017 pour tous les établissements publics ou par la voie papier. Les équipes d’acteurs des établissements sont mobilisés pour accompagner les familles afin de limiter le non recours au droit à bourse.
 
@@ -7289,7 +7082,6 @@ Le renforcement du lien famille-école est un axe prioritaire de la politique é
 L’école doit faciliter la participation des parents, La confiance préfigure le dialogue entre l’institution scolaire et les parents pour construire, dans la confiance, un accompagnement personnalisé de chaque élève qui tienne compte de sa situation spécifique. Elle mène aussi à une action éducative collective, qui doit être portée par l’ensemble de la communauté éducative.
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 215 DPT -->
 
 Facteur de réussite scolaire, le lien école-famille doit être dynamisé et renforcé en associant les parents dans tous les dispositifs mis en place, impliquant la participation de tous les parents et plus particulièrement les parents les plus éloignés de l’institution.
 
@@ -7318,7 +7110,6 @@ Un label « internat du XXIème siècle » permettra d’identifier et de reco
 La qualité de la vie scolaire est essentielle pour permettre aux élèves de bénéficier pleinement des enseignements qui leur sont dispensés. Les activités éducatives qui leur sont proposées impliquent, dans un cadre partenarial, un nombre important d’acteurs externes au système éducatif. Collectivités territoriales, en particulier au niveau communal et intercommunal, services déconcentrés de l’État, associations agréées au titre des actions complémentaires, contribuent ou participent à la mise en œuvre de nombreux dispositifs éducatifs.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 ### Sport scolaire
 
@@ -7353,7 +7144,6 @@ Le ministère de l’éducation nationale, de la jeunesse et des sports travaill
 Lancée en 1991, l’opération « Ecole ouverte » permet aux établissements volontaires (collèges, lycées) d'ouvrir pendant les vacances scolaires ainsi que les mercredis et samedis afin d'offrir à des jeunes situés dans des zones socialement défavorisées, et qui ne partent pas en vacances, un programme d'activités éducatives diversifiées. L’opération contribue depuis  29 ans à la politique d’égalité des chances.
 
 <!-- p. 217 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 217 DPT -->
 
 L’objectif est d’augmenter le taux de participation des établissements relevant de la politique de la ville et/ou de l’éducation prioritaire et ceux situés dans les zones rurales. Pour l’année scolaire 2015-2016, 534 établissements ont participé à l’opération. 1793 semaines d'ouverture ont déjà été organisées afin d'accueillir plus de 86 000 élèves ( les données des années ultérieures ne sont pas encore disponibles). 70 % des établissements participants sont situés en éducation prioritaire et/ou zones urbaines sensibles ont participé à l’opération permettant ainsi aux élèves de prendre part à des activités scolaires, culturelles, sportives   et de loisirs.
 
@@ -7400,7 +7190,6 @@ Champ : Enseignement public. France métropolitaine et DOM, bilan social
 Titulaires des corps concernés  (hors contractuels et personnels rémunérés à la vacation) au mois de janvier.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 L’action relative à la santé des élèves porte particulièrement sur les points suivants :
 
@@ -7443,7 +7232,6 @@ Le ministère de l’éducation nationale et de la jeunesse est notamment concer
 Il s’agit d’une démarche visant à développer des écoles, collèges et lycées promoteurs de santé, intégrant systématiquement un plan pour la santé et le bien être des élèves et des personnels afin de favoriser un environnement bienveillant, un climat de confiance et de réussite et de développer les compétences psychosociales de chacun lui permettant de faire des choix éclairés en matière de santé et d’avoir confiance en sa capacité à réussir et à progresser.
 
 <!-- p. 219 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 219 DPT -->
 
 Dans le cadre du plan national de sante publique (PNSP), outil opérationnel de la stratégie nationale de santé 2018-2022, deux mesures sont engagées.
 
@@ -7470,7 +7258,6 @@ Elle vise à l'acquisition de connaissances, au questionnement et à l'élaborat
 La question des comportements sexistes et des violences sexistes et sexuelles est particulièrement traitée et permet de sensibiliser et d’aborder l’égalité femmes/hommes, la lutte contre les stéréotypes, les relations interpersonnelles, la notion de consentement et de respect d’autrui et les relations loi et sexualité. Cette démarche s’inscrit dans le cadre de la feuille de route interministérielle sur la lutte contre les violences sexistes et sexuelles.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Dans chacun de ces domaines il existe des « éducation à », qui sont des repères indispensables aux élèves comme aux adultes. C'est pourquoi le MENJ diffuse largement des outils informatifs ou méthodologiques élaborés, le cas échéant, en partenariat avec d'autres instances publiques :
 
@@ -7521,7 +7308,6 @@ Il concourt à l'égalité des chances et à la réduction des inégalités soci
 - la prévention de la violence et du harcèlement entre élèves ;
 
 <!-- p. 221 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 221 DPT -->
 
 - la protection de l’enfance et des mineurs en danger ou susceptibles de l’être ;
 
@@ -7550,7 +7336,6 @@ La confiance se construit aussi par la régularité des échanges et des rencont
 Fort des recommandations formulées par la Cour des comptes dans son rapport public annuel 2014 concernant les internats d’excellence, une nouvelle politique de l’internat de la réussite pour tous a été arrêtée. Il s’agit désormais de passer d’une action partielle au bénéfice de quelques-uns à une action publique au bénéfice de la réussite scolaire et éducative de tous les élèves accueillis en internat. Concernant le public, l’internat de la réussite pour tous offre des places à des élèves qui en ont besoin selon des critères d’abord familiaux et sociaux. Tout élève, quel que soit son niveau scolaire, peut y accéder dès lors qu’il est volontaire ainsi que sa famille. La priorité est donnée aux élèves défavorisés qui en font la demande.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 S’agissant de la programmation, il s’agit de répondre aux besoins existants au sein des académies. Des orientations nationales sont ainsi données pour développer les places là où les carences sont les plus criantes. L’effort doit porter plus particulièrement sur les collèges et les lycées professionnels ainsi que sur certains territoires : en zone urbaine dense, en milieu rural isolé et  dans les territoires ultra marins. La circulaire n° 2016-076 du 18 mai 2016, relative aux internats de la réussite pour tous, et son référentiel précisent cette politique.
 
@@ -7589,7 +7374,6 @@ Le ministère de l’éducation nationale travaille en partenariat avec le minis
 Lancée en 1991, l’opération « Ecole ouverte » permet aux établissements volontaires (collèges, lycées) d'ouvrir pendant les vacances scolaires ainsi que les mercredis et samedis afin d'offrir à des jeunes situés dans des zones socialement défavorisées, et qui ne partent pas en vacances, un programme d'activités éducatives diversifiées. L’opération contribue depuis  26 ans à la politique d’égalité des chances.
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 223 DPT -->
 
 ### PARTENAIRES PARTICIPANT À LA MISE EN ŒUVRE DU PROGRAMME
 
@@ -7643,7 +7427,6 @@ Le Plan étudiants lancé en octobre 2017 traduit la volonté gouvernementale de
 ### Action n°1 : Aides directes
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Le dispositif d’aides sociales est destiné à permettre aux étudiants d’entreprendre des études du baccalauréat au master auxquelles ils auraient été contraints de renoncer sans l’existence de ces aides. Il est principalement fondé sur une logique de rattachement de l’étudiant à sa famille et d’aide complémentaire à celle que la famille est en mesure d’apporter.
 
@@ -7674,7 +7457,6 @@ Il existe également un dispositif complémentaire pour l’aide sociale d’urg
 - Des prêts étudiants : un système de prêts bancaires garantis par l’État est ouvert aux étudiants. D’un montant maximum de 15 000 €, ce prêt est ouvert aux étudiants sans condition de ressources et sans caution parentale ou d’un tiers. Le risque de défaillance est garanti par l’État à hauteur de 70%. Par ailleurs, ce dispositif bénéficie d'une dotation supplémentaire dans le cadre du plan de relance. Grâce à l'effet de levier, le montant des prêts mis en place par les banques partenaires pourrait passer de 135 millions d'euros en 2020 (12 000 bénéficiaires potentiels) à 675 millions d'euros en 2021 (60 000 bénéficiaires potentiels).
 
 <!-- p. 225 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 225 DPT -->
 
 - De l’aide à la mobilité master : accordée aux étudiants titulaires du diplôme national de licence et primo-entrants en première année de formation conduisant au diplôme national de master qui changent de région académique entre la troisième année de licence et la première année de master.
 
@@ -7705,7 +7487,6 @@ Le suivi de la protection de la santé des étudiants est assuré par les servic
 La santé est un enjeu clé de l'amélioration des conditions de vie des étudiants. Créée par la loi 2018-166 du 8 mars 2018 concernant l’orientation et la réussite des étudiants, la conférence de prévention étudiante contribue à la définition de la stratégie de protection de la santé des étudiants. Les services de santé universitaires mènent des actions de prévention en lien avec les axes prioritaires définis en conférence de prévention étudiante, à savoir   la lutte contre les addictions, la prévention de l'alcoolisation massive et des risques festifs, la santé sexuelle et la santé mentale.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Le rôle et les missions des services de santé universitaires ont été élargis par les dispositions du décret n°2019-112 du 18 février 2019 relatif aux services universitaires et interuniversitaires de médecine préventive et de promotion de la santé. Répondant aux priorités en matière de préservation de la santé, les services de santé universitaires effectuent des prescriptions en matière de maîtrise de la fécondité (contraception), de dépistage et de traitement des maladies sexuellement transmissibles. La prescription de traitements de substitution nicotinique, de radiographies du thorax, la prescription et la réalisation des vaccinations, contribuent à l’accès à la santé et à l’inclusion sociale. Afin de faciliter l’accès aux soins et le remboursement des actes, les services de santé universitaires peuvent être choisis comme médecin traitant.
 
@@ -7722,7 +7503,6 @@ Les orientations nationales de la politique de prévention des conduites à risq
 En 2020, les services de santé universitaires se sont fortement impliqués dans le cadre de la crise sanitaire. De nouvelles missions leur ont été conférées par le décret du 18 mars 2020 relatif aux missions des services de santé universitaires dans le cadre de la lutte contre le virus covid-19. Les services de santé universitaires   ont ainsi mobilisé leurs ressources pour accompagner les étudiants en danger et mobilisé des partenariats et de outils (téléconsultation, ERS à distance, portage de médicament, télé soin, des permanences téléphoniques et des lignes d’écoute dédiées pour les difficultés d’ordre psychologique). Des aides ponctuelles ont été déployées ainsi que des dispositifs visant à la mise à disposition de cours en ligne d’accompagnement sanitaire et de prévention (cours de sophrologie, séance d’apprentissage à la gestion du stress, du sommeil...). Des partenariats avec le CROUS et les ARS, et des dispositifs ont été mis en place pour soutenir les étudiants isolés ou placés en quatorzaine dans leur vie quotidienne.
 
 <!-- p. 227 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 227 DPT -->
 
 Le temps des études doit être aussi celui de l'enrichissement de la personnalité et de l'exercice autonome de la citoyenneté. Il a été donné un signal fort aux établissements pour encourager les étudiants à s’engager dans la vie citoyenne avec la loi du 27 janvier 2017 relative à l’égalité et à la citoyenneté.
 
@@ -7751,7 +7531,6 @@ L’objectif est d’assurer des moyens financiers supplémentaires aux établis
 La création de cette contribution s’inscrit dans un contexte de diminution des coûts de la rentrée universitaire pour les étudiants et donc d’augmentation de leur pouvoir d’achat puisque la cotisation sécurité sociale et le droit de médecine préventive universitaire sont supprimés depuis la rentrée 2018-2019.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Enfin, afin de promouvoir l’égalité des chances et la réussite des jeunes face à l’entrée dans l’enseignement supérieur, le ministère chargé de l’enseignement supérieur poursuit le développement des « cordées de la réussite », dispositif mis en place en 2008, en collaboration avec le ministère chargé de la politique de la ville.
 
@@ -7780,7 +7559,6 @@ Le CNOUS et les CROUS ont pour mission d'améliorer et de faciliter les conditio
 Les principaux champs d'action de ces établissements sont : le logement, la restauration, les bourses et les aides sociales, ainsi que la culture. Les CROUS gèrent notamment le dossier social étudiant (DSE) permettant aux étudiants d'effectuer simultanément leur demande de bourse et de logement en accédant à un guichet unique sur internet.
 
 <!-- p. 229 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 229 DPT -->
 
 <!-- tableau id=p229-t152 pages=229 -->
 - **Titre** : P139 ENSEIGNEMENT PRIVÉ DU PREMIER ET DU SECOND DEGRÉS
@@ -7814,7 +7592,6 @@ Les fonds sociaux attribués aux collèges et lycées sont destinés à faire fa
 Le montant des fonds sociaux versés aux établissements privés sous contrat a progressé de près de 50 % depuis 2015 permettant ainsi de faire face à l’accroissement du nombre de familles touchées par des difficultés économiques, aux changements de situations ou aux arrivées d’élèves en cours d’année scolaire, que le calendrier d’examen des demandes des bourses ne permet pas toujours de prendre en charge.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Par ailleurs, depuis le 1er janvier 2018, le dispositif « Devoirs faits » est entré en vigueur dans les collèges privés sous contrat. Il est proposé aux élèves sur le principe du volontariat pour un temps de l’ordre de quatre heures par semaine. Des enseignants volontaires, rémunérés en heures supplémentaires, sont mobilisés autour de ce dispositif.
 
@@ -7847,7 +7624,6 @@ En complément de la mission de formation, le législateur a assigné à l’ens
 L’appareil de formation du ministère chargé de l’agriculture s’est ainsi positionné pour mettre en œuvre les nouveaux outils de travail collaboratif développés dans le cadre de la politique de lutte contre le décrochage scolaire. L’application interministérielle SIECLE-SDO est utilisée pour le repérage et le suivi des jeunes décrocheurs afin de leur offrir une solution de formation ou d’insertion. Dans le cadre de la prévention, l’action « Ancrochage scolaire » poursuit son essor pour toujours mieux accompagner les établissements dans la mise en œuvre de démarches pédagogiques et organisationnelles permettant d’améliorer la persévérance scolaire, la réussite aux examens et l’insertion professionnelle.
 
 <!-- p. 231 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 231 DPT -->
 
 L’accompagnement des jeunes mobilise également des savoir-faire qui sont propres aux établissements d'enseignement agricole, et contribuent à l’insertion sociale et scolaire du public accueilli dans les différentes voies de formation (voie scolaire, formation par apprentissage, formation en alternance, formation continue pour adultes ou pour des jeunes ayant interrompu leurs études).
 
@@ -7872,7 +7648,6 @@ Le fonds social lycéen (FSL) est destiné à faire face à des situations diffi
 Enfin, cette action inclut également le financement des mesures en faveur des élèves handicapés. Le dispositif s'appuie notamment sur le projet personnalisé de scolarisation (PPS) qui constitue le volet scolaire permettant de définir et mettre en œuvre le parcours professionnel du jeune. Ce document doit être validé par une Maison Départementale pour les Personnes Handicapées (MDPH). Celle-ci notifie aux familles et aux établissements les mesures de compensation qui doivent être mises en œuvre techniquement et financièrement.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 En 2019, 2 325 élèves en situation de handicap ont bénéficié d’aides humaine et/ou matérielle. Le ministère constate une forte augmentation du nombre de PPS pour les élèves en situation de handicap scolarisés dans les établissements d’enseignement agricole.
 
@@ -7904,7 +7679,6 @@ Pour diversifier les réponses qu’elles peuvent apporter en termes d’offre d
 Des actions de communication et d’information sont conduites pour accroître la lisibilité et l’attractivité de l’offre de formation et de ses différentes formules. Une nouvelle brochure « L’enseignement supérieur agronomique, vétérinaire et de paysage » est notamment parue en 2019. Parallèlement, plusieurs plaquettes ont été actualisées, notamment sur l’accès aux formations d’ingénieurs par la voie de l’apprentissage. . Ces supports de communication sont régulièrement actualisés, et la parution du site internet « l'aventure du vivant » et l'utilisation croissante des réseaux sociaux, par le ministère et par les écoles, visent à toucher de nouveaux publics jeunes et leur faire connaître les formations.
 
 <!-- p. 233 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 233 DPT -->
 
 Par ailleurs, la rénovation des concours aux écoles d'ingénieurs et vétérinaires destinée à privilégier une sélection sur des « compétences » plutôt que sur des connaissances, et de promouvoir l’ouverture sociale des grandes écoles, la diversité des profils recrutés.  Les passerelles entre l’enseignement technique et l’enseignement supérieur sont effectives depuis 2016.  À noter que les concours agronomique, vétérinaire et du paysage sont gratuits pour les candidats boursiers.
 
@@ -7935,7 +7709,6 @@ Autres établissements d’enseignement supérieur, organismes de recherche, Con
 <!-- /tableau -->
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 ### ÉVALUATION DES CRÉDITS CONSACRÉS À LA POLITIQUE TRANSVERSALE
 
@@ -7964,7 +7737,6 @@ Le soutien à la médiation familiale et aux espaces de rencontre parent(s) / 
 La loi n° 2016-1541 du 18 novembre 2016 de modernisation de la justice dispose que, dans plusieurs tribunaux judiciaires et à titre expérimental, toute saisine du juge aux affaires familiales aux fins de modification des modalités de l’exercice de l’autorité parentale, de la contribution à l’entretien de l’enfant ou d’une convention d’accord parental homologuée devra être précédée d’une tentative de médiation familiale. Onze tribunaux judiciaires participent à cette expérimentation, d’une durée initiale de trois ans et prorogée jusqu’au 31 décembre 2020. Une nouvelle prorogation est envisagée assortie d’une extension à de nouveaux tribunaux judiciaires.
 
 <!-- p. 235 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 235 DPT -->
 
 ### PARTENAIRES PARTICIPANT À LA MISE EN ŒUVRE DU PROGRAMME
 
@@ -8011,7 +7783,6 @@ L’ensemble des dépenses précédemment mentionnées relève des missions de r
 En outre, cette évaluation couvre l’ensemble des établissements pénitentiaires, que ceux-ci soient en gestion publique ou en gestion déléguée. Ceci explique que les montants en AE soient différents des montants en CP, les prestations effectuées par les gestionnaires délégués étant couvertes par des AE engagées en début de marché sur toute leur durée.
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -8038,7 +7809,6 @@ Dans l’esprit des unités de vie familiale, il est apparu utile de créer des 
 Les PF sont des studios fermés à clé par l’administration, d’une superficie variant de 12 à 15 m². Ils sont pourvus de sanitaires, d’un mobilier modulable et de la possibilité de prendre une boisson chaude. Les personnes détenues peuvent en bénéficier, pour une durée maximale de 6 heures, en journée. Au 1er juin 2020, 128 parloirs familiaux répartis dans 35 établissements pénitentiaires (dont 29 également dotés d’UVF) sont en fonctionnement.
 
 <!-- p. 237 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 237 DPT -->
 
 Tous les établissements pénitentiaires à construire sont désormais dotés de ces dispositifs. Concernant les établissements déjà en fonctionnement, la priorité est donnée aux établissements pour peines où sont incarcérées les personnes détenues condamnés à des longues peines.
 
@@ -8065,7 +7835,6 @@ Dès la fin d’année 2019, une stratégie 2020-2023 « mieux lutter contre la
 Depuis la loi du 5 mars 2014, la formation professionnelle des personnes détenues est une compétence des régions. Le transfert s’est achevé le 1er janvier 2018 et une convention nationale a été conclue entre la Direction de l’Administration Pénitentiaire et Régions de France le 20 avril 2018. Elle a été déclinée au niveau local. En parallèle des dispositifs de formation professionnelle, le ministère de la justice continue de mener des actions complémentaires pour accroitre le niveau de qualification des personnes détenues. D’abord, il maintient son action spécifique d’accompagnement à l’insertion par la formation professionnelle à travers la mise en œuvre du programme personnalisé d’accompagnement à l’insertion professionnelle (PPAIP). Ensuite, il a élaboré un répertoire des formations professionnelles proposées dans les établissements pénitentiaires afin d’en faciliter l’identification au moment de l’orientation. Pour stimuler le lien entre formation professionnelle et travail, une expérimentation de l’apprentissage en détention a été permise par l’article 12 de la loi du 5 septembre 2018 pour la liberté de choisir son avenir professionnel. Cette expérimentation, qui débutera au second semestre 2020, durera trois ans et vise l’obtention par les détenus jeunes – moins de 29 ans –  d’une qualification professionnelle sanctionnée par un diplôme ou d’un titre à finalité professionnelle. Le décret d’application n° 2019-1463 relatif à l'expérimentation des actions de formation par apprentissage dans les établissements pénitentiaires a été publié le 26 décembre 2019. Un guide relatif la mise en œuvre de l’expérimentation de l’apprentissage en détention a été diffusé début 2020.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 S’agissant du travail en détention, l’agence du travail d’intérêt général et de l’insertion professionnelle des personnes placées sous main de justice, a pour objectif d’évaluer et repenser la gouvernance des activités rémunérées en détention et de proposer au garde des sceaux les évolutions nécessaires du cadre, notamment juridique, du travail des personnes détenues. Dans ce contexte, l’agence du travail d’intérêt général et de l’insertion professionnelle et la DAP mènent actuellement, en collaboration avec la Fondation M6, un projet visant à ouvrir trois établissements pénitentiaires, InSERRE (innover par des structures expérimentales de responsabilisation et de réinsertion par l’emploi, spécifiquement axés sur la formation, le travail et l’insertion professionnelle des personnes détenues. En parallèle, l’agence du travail d’intérêt général et de l’insertion professionnelle œuvre à la valorisation des activités du service général, notamment par le biais d’un programme d’implantation de nouvelles boulangeries au sein de plusieurs établissements pénitentiaires. Ces boulangeries permettront non seulement de proposer une production alimentaire artisanale de proximité aux personnes détenues et aux personnels de ces établissements, mais aussi de former et d’offrir des postes de boulanger à des personnes détenues, particulièrement valorisables à l’extérieur s’agissant d’un métier en tension.  Par ailleurs, en collaboration avec la délégation générale à l’emploi et à la formation professionnelle (DGEFP) et Pôle emploi, l’agence coordonne la mise en œuvre de l’insertion par l’activité économique en détention. Une phase pilote d’implantation de structures d’insertion par l’activité économique (SIAE) a d’abord été initiée dans six établissements pénitentiaires depuis 2016, pour une durée de 3 ans, au bénéfice de 60 équivalents temps plein d’opérateurs en insertion, soit 10 équivalents temps plein par établissement pilote. Le dispositif concerne des ateliers et chantiers d’insertion (ACI). Suite à une évaluation conduite par un cabinet privé dont les résultats ont été rendus en 2019, il été décidé en lien avec la DGEFP et le Haut-commissariat à l’inclusion dans l'emploi et à l'Engagement des entreprises de déployer plus largement les SIAE en détention dès 2020.
 
@@ -8074,7 +7843,6 @@ Concernant le travail des personnes handicapées, depuis 2014, à titre expérim
 S’agissant de l’insertion des jeunes placés sous-main de justice âgés de 18 à 25 ans, un accord-cadre de partenariat pour l’insertion sociale et professionnelle des jeunes sous main de justice a été signé le 7 mars 2017 entre le ministère de la Justice (DAP et DPJJ), le ministère du Travail (DGEFP) et l’Union nationale des missions locales (UNML), en présence du Délégué ministériel aux missions locales (DMML). Il a pour objectif de renforcer le partenariat entre les signataires et d’apporter les solutions les plus adaptées aux besoins des jeunes sous main de justice selon leur situation spécifique au regard de la Justice et de leur parcours socio-professionnel. Cet accord-cadre facilite ainsi l’instauration de passerelles d’accès aux dispositifs de droit commun en évitant les ruptures dans les parcours de réinsertion des jeunes sous main de justice. Par ailleurs, le renforcement de ces partenariats se traduit par une déclinaison de l’accord-cadre au niveau régional et au niveau départemental. Dans ce contexte, un comité de pilotage stratégique composé de la DGEFP, de la DAP, de la DPJJ, de l’Union nationale des missions locales (UNML), du délégué ministériel aux missions locales (DMML) et du Secrétariat général du comité interministériel de prévention de la délinquance et de la radicalisation (SG-CIPDR) a été installé le 28 avril 2017. Ce comité stratégique assure l’animation de l’accord-cadre de partenariat et a un rôle de soutien aux acteurs régionaux et locaux concernant la déclinaison de l’accord-cadre au niveau régional ;
 
 <!-- p. 239 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 239 DPT -->
 
 - l’accès aux droits sociaux (accès aux prestations sociales, accès à l’hébergement et au logement) constitue un facteur déterminant pour assurer une réinsertion sociale effective des personnes sous-main de justice. Les services de l’État, les collectivités territoriales et les organismes de droit public et de droit privé s’assurent de l’accès des PPSMJ aux droits et aux dispositifs de droit commun. Des conventions doivent être conclues entre l’administration pénitentiaire et les services de droit commun pour déterminer les conditions d’accès aux droits des PPSMJ. A ce titre, une convention DAP CNAF relative à l’accès des personnes détenues aux prestations sociales est cours de finalisation. Cette convention, visant à renforcer l’information des personnes détenues sur leurs droits et à améliorer la coordination entre les SPIP et les CAF, devra ensuite être décliné entre les SPIP et les CAF. Un guide des droits sociaux accessibles aux personnes placées sous-main de justice, à l’usage des personnels pénitentiaires est par ailleurs actualisé et diffusé annuellement aux SPIP, afin de les accompagner dans les démarches à entreprendre et dans les partenariats à constituer. En matière d’accès à l’hébergement et au logement, la circulaire interministérielle du 13 mai 2016 relative aux modalités de coordination entre les services intégrés d’accueil et d’orientation pour l’hébergement et l’accès au logement des personnes sortant de détention ou faisant l’objet d’un placement à l’extérieur, définit les modalités à mettre en œuvre sur chaque territoire pour améliorer l’accès aux dispositifs d’hébergement et de logement des sortants de prison. Cette circulaire a fait l’objet d’une évaluation par la réalisation d’une enquête interministérielle, en lien avec la délégation interministérielle pour l’hébergement et l’accès au logement (DIHAL), auprès des SPIP et des associations membres du réseau de Citoyens et Justice, de la Fédération des acteurs de solidarité et de la Croix-Rouge française. Il en ressort notamment que la déclinaison de la circulaire n’est pas aboutie partout (48% de conventions signées ou en cours de signature), même si des partenariats non formalisés existent le cas échéant. Bien que les pratiques divergent d’un département à l’autre, la dynamique engagée entre les SPIP et les acteurs du logement a permis une acculturation commune et la mise en place de projets favorisant l’accès et le maintien dans le logement, tel que des permanences hébergement/logement, qui consistent en l’intervention du SIAO ou d’une autre association en détention afin d’évaluer les besoins et orienter les personnes détenues vers les dispositifs adaptés. Par ailleurs, le plan logement d’abord, qui constitue la feuille de route du gouvernement en matière d’accès au logement des personnes défavorisées, comprend un axe sur la prévention des ruptures des sortants d’institution, parmi lesquels les sortants de prison. Les actions portent sur le maintien dans le logement des personnes détenues condamnées à une courte peine, sur l’accès des personnes atteintes d’une pathologie aux structures sociales et médico-sociales à l’issue de leur détention et sur la mobilisation des acteurs du logement dans le cadre des structures d’accompagnement vers la sortie (SAS). Enfin, des groupes de travail interministériels sont mis en place en lien avec la DIHAL (maintien dans le logement des courtes peines, accès au logement des personnes atteintes d’une pathologie, accès à l’hébergement et au logement dans le cadre des réquisitions judiciaires) ;
 
@@ -8083,7 +7851,6 @@ S’agissant de l’insertion des jeunes placés sous-main de justice âgés de 
 En matière de lutte contre la pauvreté en détention, l’article 31 de la loi pénitentiaire du 24 novembre 2009 dispose que les personnes reconnues sans ressources suffisantes reçoivent de l’État des aides en nature et en numéraire destinées à améliorer leurs conditions matérielles d'existence. La direction de l’administration pénitentiaire a diffusé à ses services une circulaire datée du 17 mai 2013 relative à la lutte contre la pauvreté en détention. Le repérage des personnes sans ressources suffisantes doit être effectué au plus tôt à l’arrivée des personnes et une vigilance continue doit être portée à cette question tout au long de la détention comme à la sortie. La circulaire rappelle les aides matérielles permettant de lutter contre la pauvreté en détention.  Au 1er avril 2020, on comptabilisait 13 715 personnes détenues sans ressources suffisantes soit 21% de la population carcérale. Par ailleurs, une enquête a été lancée en décembre 2018 auprès des établissements pénitentiaires afin d’évaluer les pratiques. Il en ressort notamment des pratiques divergentes quant à la temporalité de la commission pluridisciplinaire unique ou à l’application des critères de versement de l’aide en numéraire établi par le code de procédure pénale. La délivrance des kits qui composent l’aide en nature n’est pas encore mise en place dans l’intégralité des établissements pénitentiaires (95% des établissements pénitentiaires en moyenne). Enfin, les principales difficultés mises en exergue par les établissements pénitentiaires concernent l’insuffisance des aides en numéraire et en nature qui ne permettent pas d’endiguer les situations de précarité, le manque d’offre de travail pénitentiaire impactant le manque de ressources ou encore le manque de partenariats associatifs. Afin de remédier, les travaux d’actualisation de la circulaire ont été lancés pour une diffusion de la circulaire courant 2020 ;
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 - l’administration pénitentiaire renforce et diversifie l’offre concernant la pratique sportive et culturelle à destination des PPSMJ, pour structurer une offre de qualité réévaluée chaque année. Cet objectif est réalisé en partenariat avec les services déconcentrés des ministères, les collectivités territoriales et le secteur associatif.
 
@@ -8100,7 +7867,6 @@ PARTENAIRES PARTICIPANT À LA MISE EN ŒUVRE DU PROGRAMME
 Des partenaires institutionnels (État, collectivités territoriales, Pôle emploi, institutions culturelles, etc.) et associatifs (missions locales et structures d’insertion par l’activité économique) collaborent à la mise en œuvre de ce programme aux côtés de l’administration pénitentiaire. Ainsi, la loi du 15 août 2014 relative à l’individualisation des peines et renforçant l’efficacité des sanctions pénales dispose dans son article 30 que des conventions sont conclues entre l’administration pénitentiaire et les autres services de l’État, les collectivités territoriales, les associations et d’autres personnes publiques ou privées. Ces conventions ont pour objet de définir les conditions et les modalités d'accès des personnes condamnées aux droits et dispositifs de droit commun destinés à faciliter leur réinsertion. En outre, la circulaire du 26 septembre 2014 de présentation des dispositions applicables le 1er octobre 2014 de la loi n°2014-896 du 15 août 2014 relative à l’individualisation des peines et renforçant l’efficacité des sanctions pénales précise les conditions d’accès  aux droits sociaux et à la protection sociale, aux soins et à la prévention pour la santé, au logement et à l’hébergement, à l’enseignement et à la formation professionnelle et  à la culture et aux actions sportives. Des protocoles nationaux seront signés à cette fin et déclinés par les services déconcentrés de l’administration pénitentiaire.
 
 <!-- p. 241 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 241 DPT -->
 
 Partenariat avec Pôle emploi
 
@@ -8123,7 +7889,6 @@ La convention cadre nationale 2017-2019 formalise la volonté des deux parties d
 - destination emploi » (Auvergne-Rhône-Alpes, AURA) : la prestation « Destination emploi » a été conçue comme un accompagnement destiné à prendre en compte les difficultés spécifiques auxquelles les PPSMJ sont confrontées dans leur démarche de retour à l’emploi. Financée entièrement par la direction régionale AURA de Pôle emploi, elle a fait l’objet d’une concertation approfondie avec la DISP de Lyon.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Les appels d’offres afférents aux modules composant cette prestation ont été lancés au second semestre 2017 et le démarrage effectif des prescriptions a commencé au premier trimestre 2018. Un premier bilan pourra être envisagé début 2019.
 
@@ -8152,7 +7917,6 @@ Le PACEA est un droit à l’accompagnement dont la mise en œuvre est confiée 
 La Garantie Jeunes devenue un droit est une mesure qui s’inscrit dans le parcours d’insertion ou de réinsertion des jeunes et contribue ainsi à la prévention de la récidive.  En outre, elle peut constituer un levier susceptible de développer les aménagements de peine.
 
 <!-- p. 243 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 243 DPT -->
 
 <!-- tableau id=p243-t152 pages=243 -->
 - **Titre** : P182 PROTECTION JUDICIAIRE DE LA JEUNESSE
@@ -8192,7 +7956,6 @@ Elle positionne le service intervenant dans l’environnement naturel du mineur 
 [^2]: [2] Décret n° 2017-634 du 25 avril 2017 modifiant le décret n° 2008-689 du 9 juillet 2008 relatif à l'organisation du ministère de la justice
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 <!-- tableau id=p244-t213 pages=244 -->
 - **Titre** : P224 SOUTIEN AUX POLITIQUES DU MINISTÈRE DE LA CULTURE
@@ -8227,7 +7990,6 @@ Chaque enfant ou jeune, de la naissance à 25 ans, doit pouvoir accéder et part
 [^5]: [5] Note du 22 septembre 2016 dite note « organisation territoriale ».
 
 <!-- p. 245 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 245 DPT -->
 
 Si l’EAC cible les enfants et les jeunes, c’est en prenant en compte les spécificités propres à cet âge de la vie, et donc en lien avec leur environnement familial et éducatif. L’EAC cible ainsi un public élargi, dans un souci de partage des savoirs et des expériences. Ainsi, la politique forte engagée avec le ministère en charge de la famille pour l’éveil culturel et artistique des enfants de moins de trois ans est-elle conçue dans la perspective de sa contribution au lien enfants/ accompagnants, et notamment familial.
 
@@ -8258,7 +8020,6 @@ Dans le cadre de la feuille de route gouvernementale « Mobilisation nationale 
 - le déploiement de 1000 Micro-Folies sur l’ensemble du territoire d’ici à 2022, notamment sur les territoires les plus prioritaires (politique de la ville, villes moyennes dont celles du Plan « Action Cœur de ville » et les territoires ruraux). Ces espaces modulables de démocratie culturelle facilitent l’accès à une offre artistique et culturelle riche, grâce au Musée numérique composé d’œuvres de 12 grands établissements publics nationaux. Simple à installer et peu onéreuse, la Micro-Folie s’adapte aux besoins de chaque territoire, elle peut s’implanter dans une structure déjà existante (médiathèque, centre culturel et social, lieu patrimonial, centre commercial, etc.) ou être intégrée à un programme neuf. A ce jour, sur 238 Micro-Folies en cours de lancement et/ou ouvertes (hors déploiement à l’international), 143 concernent des territoires de la politique de la ville, 77 des territoires Action Cœur de ville et 54 des territoires ruraux ;
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 - le développement de la pratique musicale des jeunes à travers le soutien aux dispositifs DEMOS (hors temps scolaire) qui se déploie majoritairement dans les quartiers de la politique de la ville, et Orchestre à l’école/OAE (temps scolaire) qui privilégie les territoires où l’offre est plus rare (QPV, ruralité, villes moyennes). A la rentrée 2019/2020, on dénombrait 55 orchestres DEMOS (pour 46 en 2018) et 334 OAE sur 1 394 étaient inscrits en QPV ou jouxtant un QPV.
 
@@ -8297,7 +8058,6 @@ Concernant l'accès à la culture des personnes en situation de handicap, le min
 Son action est mise en œuvre grâce au déploiement d’outils de formation et d’accompagnement des professionnels de la culture. À ce titre en 2020 pour sa troisième édition, un fonds d’1 M€ pour l’accessibilité a permis de poursuivre le soutien aux structures labellisées du spectacle vivant, aux scènes conventionnées. En 2020, ce fonds a élargi son périmètre de soutien aux structures du domaine du patrimoine.
 
 <!-- p. 247 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 247 DPT -->
 
 Le ministère de la Culture mobilise également les établissements publics culturels réunis dans le cadre de la Réunion des établissements culture pour l'accessibilité (RECA), sous le pilotage d’Universcience : plus d'une trentaine d’établissements publics proposent des mesures concrètes visant à améliorer, à court terme, l’accueil des personnes handicapées dans les établissements culturels. Le réseau a également vocation à communiquer auprès des personnes handicapées et leurs relais sur son offre d’accessibilité.
 
@@ -8330,7 +8090,6 @@ Concernant les jeunes sous-main de justice, particulièrement fragiles et davant
 \2. CPO, ont été renouvelées pour la période 2019-2021. Elles sont structurées autour de différents axes  de travail (appui aux expressions artistiques et culturelles, pratiques amateurs, éducation artistique et culturelle, animation des territoires, responsabilité citoyenne) et intègrent également la question des droits culturels.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 \3. soutien apporté par le ministère de la Culture à ces différents acteurs de la Solidarité et d’Education populaire vise à accompagner la structuration de politiques culturelles au sein même des projets associatifs de ces têtes de réseaux nationales. Elle vise également à leur permettre d’insuffler ces politiques culturelles au sein de leurs réseaux respectifs, au plus près des territoires et auprès d’une très large diversité de populations tout en portant une attention première aux plus démunis.
 
@@ -8364,7 +8123,6 @@ En complément de ces conventions pluriannuelles d’objectifs, le ministère de
 <!-- /tableau -->
 
 <!-- p. 249 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 249 DPT -->
 
 ### ÉVALUATION DES CRÉDITS CONSACRÉS À LA POLITIQUE TRANSVERSALE
 
@@ -8395,7 +8153,6 @@ Plus spécifiquement l’engagement et l’action des bénévoles, qui contribue
 Par ailleurs, depuis la loi de finances pour 2018 qui a confié le Fonds pour le développement de la vie associative (FDVA) permet, via les subventions allouées, d’accompagner les petites associations de tous les secteurs et le développement d’un maillage associatif.  La répartition des crédits accordés par le FDVA est déterminée par le décret n°2018-460 du 8 juin 2018 relatif au Fonds pour le développement de la vie associative. Ils sont répartis pour moitié de façon parfaitement égale entre tous les départements (et collectivités d’outre-mer) pour que les territoires notamment ruraux ou d’outre-mer ne soient pas lésés au profit des grands départements et pour moitié en tenant compte de critères de population (critère utilisé pour la dotation globale de fonctionnement des communes) et d’activité associative locale (mesurée à l’aune des créations d’associations et de celles en activité). Le FDVA était doté de 25 M€ en LFI 2020. La « fourchette » de subvention est fixée entre 1 000 € et 15 000 €, celle-ci pouvant néanmoins être franchie (à la hausse ou à la baisse) de manière ponctuelle et justifiée par les spécificités territoriales. Une partie est octroyée aux associations relevant de la politique d’inclusion sociale, à l’exclusion de la politique relevant purement de l’emploi bénéficiant par exemple du Parcours Emploi Compétences. En 2019, 13,5 % des associations bénéficiaires de ces subventions relevaient du secteur social (au sens large cohésion sociale – famille – handicap – inclusion sociale).
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Par ailleurs, les subventions aux associations nationales de jeunesse et d’éducation populaire (subventions annuelles et triennales), soutiennent des projets associatifs qui correspondent aux orientations politiques inscrites dans le programme 163. Les pratiques d’éducation populaire, notamment innovantes, font l’objet d’une attention particulière. Le renforcement du vivre ensemble est favorisé, de même que l’accès des jeunes, des femmes et des personnes issues de la diversité à tous les niveaux de responsabilité des associations. Par leurs actions éducatives, les associations agrées JEP contribuent à l’inclusion sociale. D’une part, l’éducation populaire encourage la mixité sociale. D’autre part, des associations agréées JEP travaillent à l’inclusion sociale des publics « en difficultés » en développant des démarches d’éducation populaire. Ainsi, les partenariats associatifs mis en œuvre par l'État visent à toucher un public significatif, notamment les jeunes les plus éloignés des dispositifs soutenus par les politiques publiques.   En 2019, dans le cadre des partenariats pluriannuels 2019-2021, 12 associations ont été soutenues financièrement à cet effet pour près de 1 530 000 €. Ce soutien est donc reconduit en 2020 au même niveau.
 
@@ -8414,7 +8171,6 @@ En collaboration avec les « têtes de réseaux », la CNAF, l’ANCV et les p
 En 2020, la crise sanitaire a bouleversé le quotidien des enfants, limitant les réponses à leurs besoins sociaux, moteurs, psychologiques et cognitifs. Le programme « vacances apprenantes » a été réfléchi et mis en œuvre durant l’été 2020 pour pouvoir proposer aux enfants et aux jeunes doivent des activités concrètes leur permettant de mener des expériences en collectivité, d’exercer leurs aptitudes, de découvrir des domaines très variés. Ils ont tout particulièrement cette année la possibilité de bénéficier d’un renforcement de leurs compétences et de leurs apprentissages afin de les aider pour réussir la prochaine rentrée scolaire 2020-2021. Cogéré au titre de 3 programmes ministériels (163, 147, 304), ce programme a pour objectif de financer le départ en colonies de vacances d’au moins 100 000 mineurs, relevant de publics prioritaires, principalement issus des QPV. Une attention est aussi portée aux mineurs de l’ASE.
 
 <!-- p. 251 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 251 DPT -->
 
 Dans le cadre des « vacances apprenantes » une aide aux accueils de loisirs est également apportée. Doté de 30 M€, ce dispositif vise à accompagner les organisateurs d’accueils de loisirs aux fin de permettre une augmentation du nombre de places au regard d’une anticipation de besoins importants.
 
@@ -8441,7 +8197,6 @@ Dispositif d’engagement volontaire au service de l’intérêt général repos
 - Secteur associatif
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 <!-- tableau id=p252-t183 pages=252 -->
 - **Titre** : P219 SPORT
@@ -8477,7 +8232,6 @@ La promotion de la vie associative dans le domaine des activités physiques ou s
 ### Action n°1 : Promotion du sport pour le plus grand nombre
 
 <!-- p. 253 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 253 DPT -->
 
 Il s’agit d’accroître la pratique d’activités physiques et sportives, tout particulièrement au sein des associations sportives en renforçant la dimension éducative et le rôle du sport en matière de santé, d’insertion et de cohésion sociale. Par l'attribution de subventions et par l'action structurante des personnels en matière d’analyse de l’offre et de la demande sportive, le ministère des sports et l’agence nationale du sport accompagnent les associations sportives (fédérations ou autres) pour mettre en place de nouvelles offres de pratiques, plus diversifiées et adaptées, pour les différents publics.
 
@@ -8498,7 +8252,6 @@ A partir de 2019 et dans le cadre du Comité interministériel à l’intégrati
 Depuis 2015, le ministère des sports se positionne comme un des acteurs centraux de la politique de la Ville.   En 2019, le ministère des sports et le ministère de la cohésion des territoires et des relations avec les collectivités territoriales, chargé de la ville et du logement ont renouvelé les modalités de mise en œuvre de cette politique auprès de ses services dans la circulaire N° DS/DIR/2019/108 du 19 avril 2019 relative à l’intégration du sport dans les contrats de ville faisant suite et abrogeant la circulaire DSB 2015-93 du 25 mars 2015 relative à l’intégration des enjeux et de la place du sport au sein des contrats de ville.
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Cette circulaire a amorcé le renforcement de la collaboration interministérielle en faveur d’une reconnaissance effective et systématique du sport ainsi que  des acteurs socio-sportifs et de leurs actions, sur les territoires inscrits en géographie prioritaire et en direction de leurs résidents.
 
@@ -8557,7 +8310,6 @@ Le maintien et la création d’emplois ainsi que l’amélioration de l’emplo
 <!-- /tableau -->
 
 <!-- p. 255 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 255 DPT -->
 
 Source : enquêtes emploi INSEE en continu 2019 [1]
 
@@ -8594,7 +8346,6 @@ L’accès à l’emploi des jeunes est ainsi facilité par des actions de forma
 Conformément aux dispositions de la loi pour le développement économique des outre-mer du 27 mai 2009 (LODEOM), le passeport pour la mobilité de la formation professionnelle (PMFP) - volet formation - prend en charge les dépenses de formation (frais pédagogiques), une aide à l’installation, un complément éventuel de rémunération ainsi qu’un accompagnement à l’emploi et un suivi individualisé effectué par les agents de LADOM. Cette action est un vecteur important du développement économique et social des collectivités et départements d’outre-mer, dans la mesure où la proportion des jeunes actifs de 15-29 ans sans diplôme est 2 fois plus élevée outre-mer qu’en hexagone. Pour 2019, le nombre de prescriptions financées par LADOM s’est élevé à 2962 mesures. Le montant des crédits consommés en 2019 dans le cadre de ce dispositif s’est élevé à 22,1 M€ en AE et 18,3 M€ en CP. 23,5 M€ en AE et 24,2 M€ en CP ont été ouverts en LFI 2020.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Afin de mener à bien les missions qui lui sont confiées, l’agence bénéficie d’une subvention pour charge de service public (7,1 M€ en AE=CP en 2019), afin de couvrir une partie des charges de personnel et des frais de structure. 7,2 M€ en AE=CP ont été ouverts en LFI 2020.
 
@@ -8623,7 +8374,6 @@ En 2019, 5787 volontaires de 18 à 25 ans ont été accueillis par le SMA.
 Par ailleurs, afin de maintenir le taux d’insertion des volontaires stagiaires (indicateur stratégique) à un niveau élevé (81%), le SMA est engagé dans une politique partenariale dynamique envers les entreprises, les organismes de formation pour adultes et tous les acteurs territoriaux voire nationaux de l’orientation, de la formation et de l’emploi. Ce réseau SMA est ainsi structuré et formalisé en partenariats de performance, d’influence, de compétences institutionnelles ou de rayonnement, à la fois dans les outre-mer mais aussi dans l’hexagone.
 
 <!-- p. 257 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 257 DPT -->
 
 En 2019, hors dépenses de titre 2, les dispositifs SMA ont consommé 71,3 M€ en AE et 77,3 M€ en CP. La LFI 2020 prévoit 45,7 M€ en AE et 49,2 M€ en CP en HT2 et 160,6 M€ en AE/CP sur le T2.
 
@@ -8669,7 +8419,6 @@ Ces quatre actions du programme 123 contribuent à l’ensemble des axes du DPT 
 L’action n°01 « Logement » vise à accroître qualitativement et quantitativement l’offre de logements sociaux, à accompagner les politiques urbaines d’aménagement et de rénovation, à résorber l’habitat insalubre, à améliorer la sécurité du parc social antillais à l’égard du risque sismique et à mener des opérations d’amélioration et de réhabilitation au sein des parcs privé et public.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 La nécessité de dynamiser la politique du logement outre-mer a conduit les ministres des outre-mer et du logement à lancer, au cours du 1er semestre 2019, une conférence associant l’ensemble des acteurs concernés. L’objectif de cette consultation, à la fois au niveau national et au plan local, visait à consacrer de nouvelles orientations et identifier, en ce sens, des solutions afin de mieux répondre quantitativement et qualitativement aux besoins des territoires ultra-marins : les propositions recueillies à l’occasion de cette conférence ont ainsi permis d’alimenter l’élaboration d’un plan logement outre-mer n°2 pour la période 2019-2022 dont il sera fait une déclinaison pour chaque territoire en fonction de ses spécificités.
 
@@ -8702,7 +8451,6 @@ Au total, 147,7 M€ en AE et 171,6 M€ en CP ont été consommés sur cette a
 L’action n°2 du P123 « Aménagement du territoire » apporte son soutien à l’inclusion sociale  grâce à des opérations financées dans le cadre des Contrats de convergence et de transformation (CCT), prévus par la loi n° 2017-256 du 28 février 2017 de programmation relative à l’égalité réelle outre-mer, et les contrats de développement (CDEV), dans les collectivités d’outre-mer de Polynésie française et de Nouvelle Calédonie.
 
 <!-- p. 259 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 259 DPT -->
 
 Le secteur de l’inclusion sociale est doté d’une enveloppe de 219,5 M€ sur la durée des contrats[1]. 36,9 M € et  21,8 M€ ont été consommées au titre de 2019, dont 25,6 M€ en AE 21,3 M€ en CP pour les seuls territoires de la Nouvelle-Calédonie et de la Polynésie française. La signature des CCT est intervenue le 08 juillet 2019 entre l’État et les collectivités territoriales, entraînant par voie de conséquence une programmation plus tardive en 2019.
 
@@ -8745,7 +8493,6 @@ Enfin, cette action permet également de soutenir financièrement les collectivi
 Cette action conduit à la mise en œuvre de dispositifs de prévention et d’éducation en matière sanitaire (lutte contre les conduites addictives, nutrition-obésité, santé sexuelle et reproductive/prévention des infections sexuellement transmissibles (IST), maladies rares, cancer, etc.) et sociale (égalité femmes-hommes, violences faites aux femmes, lutte contre les discriminations, etc.), ainsi que d’aides à destination des populations les plus vulnérables notamment aux personnes âgées, handicapées et/ou en situation d’exclusion. En matière de protection sociale, l’action vise notamment à prendre en charge partiellement l’aide apportée aux personnes âgées et aux personnes handicapées à Wallis-et-Futuna. Le dispositif d’accès aux soins pour les plus démunis à Mayotte est désormais pris en charge par la sécurité sociale (LFSS 2019). L’action regroupe également les interventions en faveur de la jeunesse, de l’éducation, de la culture et du sport tels que des festivals culturels et musicaux. Elle intègre les subventions versées aux associations intervenant dans tous ces domaines.
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Dans le cadre d’une convention triennale 2015-2017, prolongée d’un an en 2018, l’État a participé au financement du régime de solidarité de Polynésie française (RSPF) à hauteur de 12 M€ par an depuis 2015 (programme 123). Pour l’année 2019, cette participation a été maintenue sous la forme d’une convention qui a été signée afin d’attribuer par l’État une dotation de 12 M€ à la Polynésie française.
 
@@ -8783,7 +8530,6 @@ La politique touristique française s’appuie sur trois priorités :
 Pour satisfaire ce dernier objectif, la loi de développement et de modernisation des services touristiques de juillet 2009 renforce l’action de l’Agence nationale pour les chèques-vacances (ANCV) en faveur du tourisme social : le plan d’action de meilleure diffusion du chèque-vacances dans les PME lève les obstacles techniques à la diffusion des chèques-vacances dans les entreprises de moins de 50 salariés, afin de soutenir la demande au profit des professionnels du tourisme français en métropole et outre-mer. L’ordonnance n° 2015-333 portant diverses mesures de simplification et d'adaptation dans le secteur touristique étend l’utilisation des chèques-vacances, en particulier aux salariés des particuliers employeurs non concernés jusqu’ici.
 
 <!-- p. 261 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Inclusion sociale 261 DPT -->
 
 S’agissant du soutien financier aux opérateurs et réseaux du tourisme, la contribution cible, en particulier les populations fragilisées soutenues par la fédération Vacances & Familles et l’association Vacances Ouvertes. En outre, un soutien financier est dédié aux marques liées au développement du  tourisme accessible (« Tourisme & handicap », « Destination pour tous ») qui favorisent l’accès aux vacances pour tous.
 
@@ -8806,7 +8552,6 @@ L’ANCV développe les actions en faveur des départs en vacances des publics t
 En 2018, les aides attribuées par l’ANCV ont représenté 22,4 millions d’euros pour les aides à la personne et 1,9 million d’euros pour les aides aux équipements. 258 309 personnes ont bénéficié des programmes d’action sociale (dont 103 000 personnes pour les aides aux projets vacances, 65 563 pour les aides à la pratique sportive, 76 611 seniors partis dans le cadre de Seniors en Vacances, 10 671 bénéficiaires de bourses « solidarité vacances », et 23 525 jeunes avec le programme « Départ 18-25 »).
 
 <!-- p. 263 -->
-<!-- entete-page: ANNEXES -->
 
 # Inclusion sociale
 
@@ -8815,7 +8560,6 @@ En 2018, les aides attribuées par l’ANCV ont représenté 22,4 millions d’e
 ### INCLUSION SOCIALE
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Inclusion sociale DPT ANNEXES PLF 2021 -->
 
 De nombreuses mesures en matière d’inclusion sociale sont financées sur des budgets qui ne relèvent pas directement de celui de l’État. L’articulation avec le document de politique transversale Inclusion sociale permet de préciser l’ampleur des actions conduites en la matière sur les territoires.
 
@@ -8844,7 +8588,6 @@ L’assurance maladie finance les établissements de santé qui en sont porteurs
 Les PASS offrent un accueil et une prise en charge sociale et soignante à toute personne dont l’État de santé nécessite des soins externes, mais qui ne peut avoir recours au dispositif des consultations en ville ou en établissement de santé du fait du manque ou du caractère incomplet de leur couverture sociale, et nécessitant un accompagnement dans leur parcours de soins. L’accès en est direct sans intermédiaire, par repérage et sur orientation d’un professionnel de santé.
 
 <!-- p. 265 -->
-<!-- entete-page: PLF 2021 Inclusion sociale ANNEXES 265 DPT -->
 
 Les médecins, les personnels soignants et les travailleurs sociaux se complètent et échangent afin de pouvoir assurer une prise en charge globale et adaptée aux patients nécessitant une aide pour accéder aux soins.
 
@@ -8875,7 +8618,6 @@ Le premier point vise donc l’identification des besoins non repérés ou non p
 En janvier 2014, la feuille de route du plan pluriannuel contre la pauvreté et pour l’inclusion sociale a rappelé toute l’importance de « la prise en charge des personnes précaires atteintes de troubles psychiques » et souligné l’intérêt de s’appuyer sur des dispositifs spécifiques. Cette feuille de route a annoncé alors le démarrage de l’évaluation des EMPP. Cette évaluation a permis d’observer le fonctionnement de près de 120 EMPP en France métropolitaine et en Outre-mer. Une grande partie a été créée entre 2007 et 2010 et est, en majorité, attachée à un ES. Dans la plupart des cas, l’équipe est composée d’au moins un infirmier et/ou d’un psychiatre et/ou d’un psychologue. Concernant la zone d’intervention des EMPP, un peu plus de la moitié est localisée dans des territoires urbains, 40 % exercent sur des territoires mixtes (urbain et rural). Les équipes interviennent majoritairement hors des locaux.
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Inclusion sociale DPT ANNEXES PLF 2021 -->
 
 La DGOS souhaite d’une manière générale développer l’aller vers pour l’ensemble des structures de soins. La mobilité des équipes est globalement encouragée à travers notamment les orientations qui seront données pour l’attribution de crédits en pédopsychiatrie (incluant les équipes de psychiatrie périnatale) ou les crédits relatifs au fonds d’innovation.
 
@@ -8894,7 +8636,6 @@ L’expérimentation ayant fait la preuve de son efficience, il a été décidé
 Le dispositif est financé à part égale par l’ONDAM médico-social (public à difficulté spécifique) pour le volet accompagnement et par le programme 177 (intermédiation locative) pour le volet logement. Chaque site est calibré pour accompagner 100 personnes avec un budget global de 1,4M€ (700 K€ ONDAM et 700 K€ Programme 177). Le gestionnaire du dispositif est un groupement social et médico-social créé spécifiquement et composé d’au moins d’un hôpital, d’une structure médico-sociale et d’un gestionnaire de logement facilitant le décloisonnement des pratiques professionnelles sur le territoire. Chaque personne intégrée dans le dispositif se voit proposer un logement diffus dans la cité. L’équipe médico-sociale assure des visites au domicile au moins une fois par semaine et une astreinte H24 7j/7 pour répondre aux situations de crise. L’ensemble des partenaires du territoire sont sollicités et l’insertion dans le quartier facilite l’accès à la citoyenneté ; dès que la personne a retrouvé suffisamment d’autonomie, elle est accompagnée pas les dispositifs du droit commun.
 
 <!-- p. 267 -->
-<!-- entete-page: PLF 2021 Inclusion sociale ANNEXES 267 DPT -->
 
 Dans le cadre de la Stratégie nationale de prévention et de lutte contre la pauvreté, une expérimentation « Un chez-soi jeunes » portant sur 100 jeunes adultes (18/25 ans) sera conduite à partir de 2019 en lien avec les services de l’aide sociale à l’enfance. Il s’agira de déterminer les spécificités d’accompagnement de ce public pour faciliter la transition vers l’âge adulte en réduisant les risques de récidive des situations de sans-abrisme et de rupture de soins.
 
@@ -8935,7 +8676,6 @@ Les CJC assurent dans le cadre de leurs missions un ensemble d’activités :
 - Actions d’information et de promotion du dispositif vers les partenaires pour se faire connaître.
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Inclusion sociale DPT ANNEXES PLF 2021 -->
 
 On dénombre actuellement 540 points d’accueil.
 
@@ -8972,7 +8712,6 @@ Ces mesures nouvelles 2019 sont destinées :
 - à l’amélioration de l'offre en matière de prise en charge et de réduction des risques et des dommages pour les usagers de drogues illicites.
 
 <!-- p. 269 -->
-<!-- entete-page: PLF 2021 Inclusion sociale ANNEXES 269 DPT -->
 
 ### Les appartements de coordination thérapeutique (ACT)
 
@@ -9015,7 +8754,6 @@ Sur le plan opérationnel, cet accompagnement se veut multidimensionnel. Il s’
 - -soutien psychologique.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Inclusion sociale DPT ANNEXES PLF 2021 -->
 
 ### §.3. Les ACT psychiatriques :
 
@@ -9038,7 +8776,6 @@ Les travailleurs sociaux présents au sein de ces équipes assurent, sous la res
 Les structures LHSS et LAM signent une convention avec un ou plusieurs établissements de santé assurant les soins somatiques et psychiatriques. Cette convention précise les conditions de mise en œuvre des interventions des professionnels de santé de ces établissements au sein des LAM/LHSS. Elle indique également les modalités selon lesquelles les structures LAM/LHSS peuvent avoir, s’il y a lieu, accès aux plateaux techniques et à la pharmacie à usage intérieur et recours à des consultations hospitalières, et à des hospitalisations pour les personnes accueillies par la structure dont l’État sanitaire l’exige, notamment dans les situations d’urgence.
 
 <!-- p. 271 -->
-<!-- entete-page: PLF 2021 Inclusion sociale ANNEXES 271 DPT -->
 
 Ces structures peuvent également conclure des conventions, contrats ou protocoles avec des partenaires publics ou privés afin que soient réalisés les actes ne pouvant être entrepris par ses personnels, une convention peut être conclue avec une structure d’hospitalisation à domicile afin de répondre aux besoins sanitaires d’un patient tout en le maintenant dans la structure.
 
@@ -9061,7 +8798,6 @@ Les Caisses sont d’abord mobilisées pour verser des aides personnelles, en pa
 Au-delà, les Caisses jouent un rôle clef pour lutter contre le non recours aux droits sociaux des usagers en particulier avec les « rendez-vous des droits » mis en place depuis 2014 et élargis depuis 2017.
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Inclusion sociale DPT ANNEXES PLF 2021 -->
 
 Les Caisses soutiennent par ailleurs l’accès des familles socio-économiquement fragiles aux modes d’accueil du jeune enfant. D’une part la prestation de service unique permet d’offrir un reste à charge très faible pour les familles en difficulté. D’autre part l’introduction d’un bonus Mixité sociale et d’un bonus Territoires prévus par la COG 2018-2022 permet de renforcer le soutien aux établissements accueillant des enfants issues de familles socialement défavorisées, afin de lever les freins économiques à leur accueil. Parallèlement les Caisses soutiennent le développement de l’offre d’accueil collectif, en particulier dans les quartiers de la politique de la ville, conformément aux objectifs fixés par la Stratégie nationale de prévention et de lutte contre la pauvreté, mobilisant en particulier dans ce but le Fonds Publics et Territoires. De plus les Caisses soutiennent le développement de services innovants permettant d’articuler insertion socio-professionnelle, retour à l’emploi et modes d’accueil du jeune enfant, en particulier par la multiplication de crèches AVIP (à vocation d’insertion professionnelle) et la diffusion du service MaCigogne[MJ(DPSEMS1]  .fr permettant aux parents d’identifier les possibilités d’accueil occasionnel des établissements de leur territoire de vie afin de leur offrir des solutions d’accueil le temps d’entretiens d’embauche ou de formation. On notera enfin que pour mieux connaître les publics accueillis en EAJE, la CNAF déploie l’outil Statistique FILOUE (Fichier Localisé des Utilisateurs d’Eaje) qui permet de connaître avec précision la situation sociale des familles fréquentant ces établissements.
 
@@ -9084,7 +8820,6 @@ La Caisse nationale et les Caisses d’allocations familiales jouent par ailleur
 Enfin les Caisses d’allocations familiales sont appelées à poursuivre et renforcer leur rôle d’animateurs départementaux des actions à destination des familles et en particulier celles en difficultés socio-économiques. Cette priorité d’accès des établissements d’accueil pour les familles vulnérables est déclinée dans le nouveau modèle de gouvernance territoriale des services aux familles. Les schémas départementaux des services aux familles (SDSF), expérimentés en 2014 dans 16 départements et généralisés par la circulaire du 22 janvier 2015, ont pour objectif de mieux coordonner les différents acteurs territoriaux de l’accueil de la petite enfance et du soutien à la parentalité. Les CAF sont chargées d’animer cette démarche dans les départements sous l’égide du préfet. Dans ce cadre, l’État et la branche Famille partagent l’objectif de soutenir l’accès aux services des familles vulnérables, qu’elles soient monoparentales, en situation de pauvreté, d’insertion ou confrontées au handicap. Les différents partenaires sont notamment invités à réfléchir à la question de l’adaptation de l’offre aux besoins spécifiques de ces familles (accueil en horaires atypiques, adaptations nécessaires pour les personnes porteuses de handicap, etc.). Fin 2017, l’ensemble du territoire est couvert par un Sdsf.
 
 <!-- p. 273 -->
-<!-- entete-page: PLF 2021 Inclusion sociale ANNEXES 273 DPT -->
 
 Les CAF proposent également des dispositifs spécifiques à destination des gens du voyage. Pour soutenir ces familles dans leurs besoins spécifiques, la branche Famille apporte un soutien financier à la création et à la réhabilitation des aires d’accueil. Elle poursuit et adapte les actions de promotion de la vie sociale auprès du public des gens du voyage.
 
@@ -9107,7 +8842,6 @@ Effectifs au 31 décembre - France métropolitaine et DROM, hors Mayotte
 Rupture de série : En 2016, la Caisse nationale des allocations familiales (CNAF) a amélioré son système de production statistique sur les bénéficiaires de prestations légales. Aussi, les données à partir de 2016 ne sont pas comparables avec les données des années précédentes. Afin de permettre l'étude des évolutions, les données 2016 (ancienne série) comparables à l'ancien système de production statistique sont également présentées.
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Inclusion sociale DPT ANNEXES PLF 2021 -->
 
 2-Les bénéficiaires de l’allocation compensatrice pour tierce personne (ACTP) et de la prestation de compensation du handicap (PCH) qui sont âgés de 60 ans ou plus sont comptabilisés dans les bénéficiaires de l'aide aux personnes handicapées.
 
@@ -9142,7 +8876,6 @@ Sources : DREES, enquêtes Aide sociale.
 En 2018, les dépenses nettes[2] d’allocation et d’insertion liées au RSA et au RSO constituent le principal poste des dépenses nettes d’aide sociale des départements, représentant 34 % de l’ensemble des quatre grandes catégories de dépenses. Les dépenses nettes d’aide sociale à l’enfance en représentent 23 %, l’aide sociale aux personnes handicapées 22 % et l’aide sociale aux personnes âgées 21 %.
 
 <!-- p. 275 -->
-<!-- entete-page: PLF 2021 Inclusion sociale ANNEXES 275 DPT -->
 
 En France métropolitaine et dans les DROM (hors Mayotte), les dépenses nettes liées au RSA sont de 11,8 milliards d’euros en 2018. Elles sont stables par rapport à 2017 (0,0 % euros constants[3]), mais progresse à un rythme annuel moyen de 2,9 % entre 2013 et 2018. Le versement de l’allocation du RSA représente 93 % de ces dépenses, soit 11,0 milliards d’euros. Ce montant augmente de 1,1 % en un an (en euros constants).
 

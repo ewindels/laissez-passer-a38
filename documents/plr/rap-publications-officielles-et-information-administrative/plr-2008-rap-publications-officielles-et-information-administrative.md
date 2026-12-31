@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2008
 
@@ -97,7 +96,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 # ÉTATS RÉCAPITULATIFS
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2008 Publications officielles et information administrative TABLEAU D’ÉQUILIBRE Budget annexe 7 -->
 
 ### TABLEAU D’ÉQUILIBRE
 
@@ -134,7 +132,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Publications officielles et information administrative Budget annexe RECETTES CONSTATÉES PLR 2008 -->
 
 ### RECETTES CONSTATÉES
 
@@ -193,7 +190,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 La prévision initiale en recettes avait été établie en partant de la réalisation de l’exercice 2007. De fait, les demandes de travaux faites à la Documentation française ont été moins importantes qu’en 2007.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2008 Publications officielles et information administrative RECETTES CONSTATÉES Budget annexe 9 -->
 
 ### Recettes de la Direction des Journaux officiels
 
@@ -212,7 +208,6 @@ Les recettes encaissées par la Direction des Journaux officiels se sont élevé
 Les autres recettes s’élèvent à 24,87 millions d’euros intégrant 10,9 millions d’euros de recettes à classer, dont l’imputation comptable et l’analyse n’ont pu être réalisées avant la clôture de l’exercice.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Publications officielles et information administrative Budget annexe RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS PLR 2008 -->
 
 ### RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS
 
@@ -240,7 +235,6 @@ Les autres recettes s’élèvent à 24,87 millions d’euros intégrant 10,9 mi
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2008 RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS Publications officielles et information administrative Budget annexe 11 -->
 
 ### PRÉSENTATION DES CRÉDITS PAR PROGRAMME ET SECTION
 
@@ -265,7 +259,6 @@ Les autres recettes s’élèvent à 24,87 millions d’euros intégrant 10,9 mi
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Publications officielles et information administrative Budget annexe RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS PLR 2008 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -291,7 +284,6 @@ Les autres recettes s’élèvent à 24,87 millions d’euros intégrant 10,9 mi
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2008 RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS Publications officielles et information administrative Budget annexe 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS CONSOMMÉS SELON LA NOMENCLATURE COMPTABLE
 
@@ -333,7 +325,6 @@ Les autres recettes s’élèvent à 24,87 millions d’euros intégrant 10,9 mi
 # PROGRAMME 621
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2008 Accès au droit, publications officielles et annonces légales Programme n° 621 15 -->
 
 ### PROGRAMME 621
 
@@ -350,7 +341,6 @@ Les autres recettes s’élèvent à 24,87 millions d’euros intégrant 10,9 mi
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Accès au droit, publications officielles et annonces légales Programme n° 621 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -389,7 +379,6 @@ En 2008, la Direction des Journaux officiels a poursuivi sa recherche d’améli
 ### INDICATEUR 3.2 Efficience de la gestion des ressources humaines
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2008 Accès au droit, publications officielles et annonces légales CRÉDITS DU PROGRAMME Programme n° 621 17 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -434,7 +423,6 @@ En 2008, la Direction des Journaux officiels a poursuivi sa recherche d’améli
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Accès au droit, publications officielles et annonces légales Programme n° 621 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ### 2008 / PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
@@ -461,7 +449,6 @@ En 2008, la Direction des Journaux officiels a poursuivi sa recherche d’améli
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2008 Accès au droit, publications officielles et annonces légales CRÉDITS DU PROGRAMME Programme n° 621 19 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -479,7 +466,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Accès au droit, publications officielles et annonces légales Programme n° 621 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ### 2007 / PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
@@ -506,7 +492,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2008 Accès au droit, publications officielles et annonces légales CRÉDITS DU PROGRAMME Programme n° 621 21 -->
 
 ### PRÉSENTATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
@@ -538,7 +523,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Accès au droit, publications officielles et annonces légales Programme n° 621 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -559,7 +543,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2008 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 621 Accès au droit, publications officielles et annonces légales 23 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -583,7 +566,6 @@ Action n°02 (34,55%)
 Action n°03 (24,87%)
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Accès au droit, publications officielles et annonces légales Programme n° 621 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2008 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -594,7 +576,6 @@ La Direction des Journaux officiels (DJO), service du Premier ministre non doté
 - « édition publique et information administrative » (programme 622, dont la Direction de la Documentation Française est responsable). Organisée en deux sous-directions, la Direction des Journaux officiels comprend une dizaine de services qui mobilisaient 540 personnes environ au 31 décembre 2008. S’y ajoutent 310 salariés-actionnaires de la SACI-JO, société anonyme de composition et d’impression liée à l’État par convention du 31/12/1945 modifiée et implantée dans les mêmes locaux que la Direction des Journaux officiels. Les Journaux officiels remplissent deux missions principales de service public : d’une part, mettre à la disposition de tous les normes juridiques françaises (lois, décrets et conventions collectives) ainsi que les débats parlementaires et les décisions du Conseil constitutionnel, et, d’autre part, publier les annonces légales ou économiques et financières. La finalité du programme est de développer des moyens pour acquérir, traiter et diffuser ces données sous forme imprimée et/ou par voie électronique, dans des conditions garantissant leur intégrité, dans les meilleurs délais et à moindre coût. En plus du Journal officiel Lois et Décrets paraissant 6 jours sur 7, y compris les jours fériés, sont ainsi notamment publiées les éditions des travaux parlementaires (débats, questions et documents), du Conseil économique et social et certains bulletins ministériels. Depuis 1993, les Journaux officiels sont également chargés de la production et de la diffusion des bases de données juridiques officielles mises en ligne sur le site Internet legifrance.gouv.fr. Elles constituent, dans le cadre du projet gouvernemental de mise à disposition du citoyen des données juridiques essentielles, la pierre angulaire du service public de l’accès gratuit au droit, disponible depuis septembre 2002. Les Journaux officiels assurent enfin la publication des annonces légales. Il s’agit des annonces de création, de modification ou de dissolution d’associations ou de fondations d’entreprises, publiées au Journal officiel Associations et Fondations d’entreprise, des avis d’appel public à la concurrence publiés au Bulletin officiel des annonces des marchés publics (BOAMP), des annonces des sociétés cotées en bourse ou faisant appel à l’épargne publique, publiées au Bulletin des annonces légales obligatoires (BALO), et des informations légales sur les entreprises, publiées au Bulletin officiel des annonces civiles et commerciales (BODACC). En regroupant ces annonces au niveau national et en les publiant sur support papier et informatique, les Journaux officiels assurent, en toute transparence, la publicité légale de ces informations nécessaires au bon fonctionnement de la vie économique et sociale. Le découpage du programme s'appuie sur les métiers exercés, en distinguant les opérations de collecte et de traitement des données (action n° 1), les opérations de diffusion (action n° 2) et les activités de soutien (action n°3). Dans l'exercice de ces trois types de métiers, la Direction des Journaux officiels s'est fixée des objectifs pluriannuels ambitieux. Entrée résolument dans la révolution du numérique, elle s'est également engagée dans une stratégie de modernisation sociale et intensifie sa démarche de collaboration avec la Direction de la Documentation Française. Service régalien par excellence, la Direction des Journaux officiels ne peut qu’être exemplaire dans son engagement au profit de la modernisation de l’État et de contribution à la diminution des charges publiques. Dans ce cadre général, ses spécificités (activités industrielles et commerciales, statut privé de la quasi-totalité de ses personnels…) continuent à justifier l’existence d’un budget annexe. L’élargissement du budget annexe en 2007 aux activités de la Documentation Française a renforcé les possibilités d’action commune en matière de gestion. C’est donc dans ce cadre réaffirmé d’une certaine autonomie de gestion que la Direction des Journaux officiels a élaboré son projet de budget pour l’année 2008, qui a concrétisé les actions mises en place les années précédentes du point de vue de la gestion des outils de production et de la gestion des personnels. Les objectifs fixés pour 2006 et 2007 restent inchangés. Les indicateurs de performance ont fait l’objet de réajustements, plutôt que de modifications profondes, pour mieux mettre en valeur les marges de performance supplémentaire à acquérir. RÉCAPITULATION DES ACTIONS
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2008 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 621 Accès au droit, publications officielles et annonces légales 25 -->
 
 ACTION n° 01 : Intégration et édition des données
 
@@ -603,7 +584,6 @@ ACTION n° 02 : Diffusion des données
 ACTION n° 03 : Soutien technique, administratif et commercial
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Accès au droit, publications officielles et annonces légales Programme n° 621 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -642,7 +622,6 @@ Commentaires techniques
 Précisions méthodologiques : L'objectif est de publier les annonces au BOAMP (Bulletin officiel des annonces des marchés publics) dans des délais les plus courts possibles et inférieurs au délai légal (6 jours). La qualité des prestations de la DJO constitue en effet un gage de la pérennité de sa présence dans un secteur désormais largement ouvert à la concurrence. Le choix a été fait de suivre le délai de publication des seul avis initiaux de marchés publics au BOAMP en raison de l’importance de ces avis en termes de réactivité et d'enjeu économique (point de départ de la procédure des marchés publics) ; le délai examiné est celui entre la date de dépôt de l’annonce par l’annonceur et la date de parution aux Journaux officiels. Seuls les avis d’appels publics à la concurrence (AAPC) publiés au BOAMP sont concernés et non les avis d’attribution du BOAMP ou les avis du BODACC (Bulletin officiel des annonces civiles et commerciales) ou du BALO (Bulletin des annonces légales obligatoires), la publication dans ces derniers cas n’étant pas toujours soumise à des délais réglementaires ou ceux-ci étant non homogènes. Analyse des résultats : Des mesures d’organisation ont été prises, dont la mise en place d’une certaine polyvalence entre les agents du service permettant de mieux gérer les pics de production et l’automatisation de certaines procédures allégeant les contrôles de cohérence favorisant ainsi des gains de productivité. L’ensemble de la chaîne de publication des avis d’attribution a été accélérée ; en outre, la bascule de l’édition dans la Nouvelle Plate-Forme Editoriale (NPPE), dont on avait craint qu’elle perturberait le début d’exercice 2008, a été reportée sur 2009, d’où une réalisation de 91,68% très supérieure à la prévision 2008 et même à la valeur cible espérée pour 2011 (90%) . La DJO, en maintenant cet indicateur sur les années ultérieures, entend ne pas relâcher son effort dans un secteur phare de ses activités.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 621 Accès au droit, publications officielles et annonces légales 27 -->
 
 ### INDICATEUR 1.3 : Coût moyen de traitement de la page pondérée
 
@@ -673,7 +652,6 @@ Analyse des résultats : Les chiffres définitifs s’établissent comme suit :
 - La production des codes et conventions collectives a été fortement contrariée par le report de la mise en place des outils de la nouvelle plate-forme éditoriale (NPPE) et de la publication assistée par ordinateur (PAO). Le nombre de pages pondérées, attendu à 580 000 pour 2008, n’a donc été que de 511 615 (-12%). Concernant le coût du traitement : celui-ci a, au contraire évolué dans un sens favorable ; le nombre d'opérateurs dédiés à la production éditoriale est en nette diminution ainsi que la sous-traitance assurant le traitement des annonces des publications des BODACC et du JOAFE. Le coût direct de la photocomposition et de la correction (SACI-JO) a notamment baissé dans le cadre des mesures RECAPS. Toutefois, la rémunération de collaborateurs divers a augmenté (au niveau des concentrateurs d’annonces). Le coût de traitement est passé globalement de 49,5M€ en 2007 à 46,8M€ en 2008, soit – 6%. Une prévision réactualisée à 90 pour 2009 est envisagée. Cette meilleure performance est attendue d’un volume pondéré supérieur, grâce à la réalisation d’une production plus importante de brochures et l'arrivée de l'archivage des circulaires ministérielles.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Accès au droit, publications officielles et annonces légales Programme n° 621 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 ### OBJECTIF n° 2 : Diffuser les données le plus largement possible en ayant recours aux vecteurs appropriés
 
@@ -709,7 +687,6 @@ Commentaires techniques
 Précisions méthodologiques : enquête de satisfaction auprès d'un échantillonnage de visiteurs du site, permettant de déterminer le nombre de visiteurs attribuant une note comprise entre 8 et 10.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 621 Accès au droit, publications officielles et annonces légales 29 -->
 
 Analyse des résultats : Le résultat de 64%, supérieur de 3% aux prévisions, s’explique notamment par le très bon taux réalisé au dernier trimestre 2008, période pendant laquelle la page d’accueil du site Journal officiel a été enrichie de bandeaux annonçant de nouveaux sites; ainsi, en décembre a été ouvert le site Boamp.fr, permettant d’accéder en ligne gratuitement aux marchés publiés au BOAMP, et bénéficiant d’une excellente appréciation des usagers.
 
@@ -756,12 +733,10 @@ Commentaires techniques
 Précisions méthodologiques : effectifs gérants (en ETPT) consacrant la majeure partie de leur temps à la gestion des RH (formation, conditions de travail, pilotage, administration, paye, gestion des pensions et prévoyance), rapportés aux effectifs gérés (effectif physique moyen présent en fin de mois).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Accès au droit, publications officielles et annonces légales Programme n° 621 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 Analyse des résultats : valeur très proche, et même légèrement inférieure en réalisation (2,98%) par rapport aux prévisions réactualisées. Il est à noter que cet indicateur ne rend pas totalement compte de la complexité de gestion des ressources humaines dans le cadre de mesures de modernisation nécessitant un accompagnement particulier des personnels. Il faut également souligner le fait que la DJO gère intégralement ses personnels et leurs carrières : recrutement, avancement, départ en retraite et paye.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2008 Accès au droit, publications officielles et annonces légales JUSTIFICATION AU PREMIER EURO Programme n° 621 31 -->
 
 <!-- tableau id=p031-t127 pages=31 -->
 - **Titre** : JUSTIFICATION AU PREMIER EURO
@@ -799,7 +774,6 @@ Analyse des résultats : valeur très proche, et même légèrement inférieure 
 A la fin 2008, les effectifs réalisés à la Direction des journaux officiels s’établissent à 540 ETPT toutes catégories d’emplois confondues. L’écart de 60 ETPT par rapport à la LFI 2008 s’explique principalement par l’application du plan CAAPAT (cessation anticipée d’activité des personnels administratifs et techniques) à la DJO qui est fondé sur le volontariat des agents. Par principe de prudence, seuls les agents ayant signé ce plan ont été pris en compte dans le calcul des effectifs donnés lors de l’établissement de la LFI. Le nombre élevé des sorties (109) s’explique par le volume important des CDD (contrats à durée déterminée) en particulier de courte durée employés en 2008. Le mode de calcul retenu neutralise le nombre de contrats dont a pu bénéficier l’agent au cours de l’année : le nombre de mois comptabilisés correspond au nombre de mois non travaillés par cet agent sur l’année.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Accès au droit, publications officielles et annonces légales Programme n° 621 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -846,7 +820,6 @@ Les effectifs réalisés par action sont réalisés à hauteur de 90% de la pré
 La consommation des crédits du titre 2 s’élève à 49 ,6 millions d’euros : 37,7 sont consacrés aux rémunérations (voir tableau ventilant les dépenses par catégorie d’emploi), les 11,9 millions d’euros sont composés des indemnisations et allocations du plan CAAPAT (2,9 millions d’euros) des versements à la caisse des pensions (8,5 millions d’euros) et de diverses autres dépenses (action sociale, allocations chômage). L’exécution 2008 laisse un solde de 1,2 million d’euros soit 2,3% de la prévision.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2008 Accès au droit, publications officielles et annonces légales JUSTIFICATION AU PREMIER EURO Programme n° 621 33 -->
 
 <!-- tableau id=p033-t163 pages=33 -->
 - **Titre** : CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS ET PRESTATIONS SOCIALES
@@ -881,7 +854,6 @@ Une baisse des frais d’affranchissement de 1,4 million d’euros. Une diminuti
 Une moindre réalisation de 0,6 million d’euros sur les 1,6 millions prévus au budget du marché d’hébergement du site public de la diffusion du droit par Internet Légifrance. Le titre 5 n’est réalisé que partiellement  notamment sur des opérations d’envergure que sont la fiabilisation du courant et le regroupement des services et redistribution des surfaces. Ces 2 opérations accusent un retard sur l’exécution prévisionnelle.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Accès au droit, publications officielles et annonces légales Programme n° 621 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p034-t170 pages=34 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -912,7 +884,6 @@ Une moindre réalisation de 0,6 million d’euros sur les 1,6 millions prévus a
 La consommation des AE et des CP pour les titres 2 et 3 a été  globalement conforme à la prévision budgétaire : Titre 2 : en AE et en CP : 98% (49,6M€ sur 50,7M€ prévus en LFI) Titre 3 : en AE : 83,4M€ sur 82,9M€ prévus soit +0,6%, par recours à la fongibilité du titre 5 ; en CP : à 93% (79,8M€ sur 85,9M€) La consommation en titre 5 des AE comme des CP a, en revanche, été inférieure à la prévision : En AE : 5,3M€ consommés sur AE 2008 (9,6M€) soit 55%, laissant subsister un stock d’AE affectées mais non engagées de 14,5M€ dont le report a été demandé sur 2009 pour permettre une programmation étalée sur l’ensemble du budget triennal 2009/20011. En CP : 8M€ consommés sur 13,4M€ prévus soit 59% de taux de réalisation. En effet, le déroulement de certaines opérations (Nouvelle plate-forme éditoriale, fiabilisation des installations électriques, restructuration des locaux) a dû être revu pour l’ensemble de la période triennale 2008/2011, afin de prendre en compte des difficultés techniques ou des contraintes nouvelles sans remettre en question l’équilibre du budget annexe sur ces quatre années: future fusion DJO/DDF, élargissement des prestations informatiques à la DGME notamment. Le  nouveau phasage des opérations d’investissement sur cette période implique un report intégral  des AE affectées mais non engagées fin 2008 (14,5M€).
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2008 Accès au droit, publications officielles et annonces légales JUSTIFICATION AU PREMIER EURO Programme n° 621 35 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -945,7 +916,6 @@ Les crédits d’investissements s’élèvent à 0,86 millions d’euros en aut
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Accès au droit, publications officielles et annonces légales Programme n° 621 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ### EFFECTIFS
 
@@ -971,7 +941,6 @@ Les dépenses d’investissement s’établissent à 3,1 millions d’euros en a
 Les effectifs regroupés dans l’action 3 « soutien technique, administratif et commercial » sont affectés dans les services dits de soutien : ressources humaines, comptable, gestion économique et pilotage, informatique, moyens généraux.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2008 Accès au droit, publications officielles et annonces légales JUSTIFICATION AU PREMIER EURO Programme n° 621 37 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1002,7 +971,6 @@ Les autres charges de gestion courante s’élèvent à 0,58 million d’autoris
 # PROGRAMME 622
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2008 Édition publique et information administrative Programme n° 622 39 -->
 
 ### PROGRAMME 622
 
@@ -1019,7 +987,6 @@ Les autres charges de gestion courante s’élèvent à 0,58 million d’autoris
 <!-- /sommaire -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Édition publique et information administrative Programme n° 622 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1040,7 +1007,6 @@ Les orientations stratégiques 2008 avaient été élaborées conformément aux 
 ### INDICATEUR 2.1 Satisfaction des visiteurs du portail "service-public.fr"
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2008 RAPPORT ANNUEL DE PERFORMANCES Programme n° 622 Édition publique et information administrative 41 -->
 
 ### INDICATEUR 2.2 Indicateur de qualité de service du renseignement administratif par téléphone
 
@@ -1055,7 +1021,6 @@ Les orientations stratégiques 2008 avaient été élaborées conformément aux 
 ### INDICATEUR 4.2 Efficience de la gestion des ressources humaines
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Édition publique et information administrative Programme n° 622 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1100,7 +1065,6 @@ Les orientations stratégiques 2008 avaient été élaborées conformément aux 
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2008 Édition publique et information administrative CRÉDITS DU PROGRAMME Programme n° 622 43 -->
 
 ### 2008 / PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
@@ -1127,7 +1091,6 @@ Les orientations stratégiques 2008 avaient été élaborées conformément aux 
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Édition publique et information administrative Programme n° 622 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ### 2007 / PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
@@ -1154,7 +1117,6 @@ Les orientations stratégiques 2008 avaient été élaborées conformément aux 
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2008 Édition publique et information administrative CRÉDITS DU PROGRAMME Programme n° 622 45 -->
 
 ### PRÉSENTATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
@@ -1186,7 +1148,6 @@ Les orientations stratégiques 2008 avaient été élaborées conformément aux 
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Édition publique et information administrative Programme n° 622 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1207,7 +1168,6 @@ Les orientations stratégiques 2008 avaient été élaborées conformément aux 
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2008 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 622 Édition publique et information administrative 47 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1231,7 +1191,6 @@ Action n°02 (20,43%)
 Action n°03 (19,08%)
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Édition publique et information administrative Programme n° 622 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2008 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1244,7 +1203,6 @@ ACTION n° 02 : Renseignement administratif
 ACTION n° 03 : Soutien
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 622 Édition publique et information administrative 49 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1266,7 +1224,6 @@ Commentaires techniques
 Le coût unitaire du renseignement administratif sur le portail « Service-Public.fr » est établi à partir des données détaillées de comptabilité analytique, hors contributions aux contenus venant d’autres services ministériels. Le coût unitaire du renseignement administratif par téléphone « Allo 39-39 » est établi à partir des données de comptabilité analytique et budgétaires de l’action 2 du programme 622, incluant les coûts de la plateforme téléphonique externalisée (1er niveau de réponse) et l’ensemble des coûts des 9 centres CIRA (2e niveau), hors prise en charge des réponses par d’autres plateformes ministérielles. Les données de calcul sont extraites des systèmes de comptabilité générale et analytique de la Documentation française. Le coût unitaire du renseignement administratif sur le portail internet est obtenu à partir du ratio : coût complet annuel de « Service-Public.fr » divisé par le nombre de visites. Le coût complet répond aux critères de l’analyse des coûts et inclut l’ensemble des coûts de conception, développement, production, hébergement, diffusion, promotion du portail, ainsi que l’ensemble des coûts de personnel imputables. Le coût unitaire 2008 s’établit à 6 centimes par visite (pour une prévision de 7 centimes), soit un coût annuel de 2,9 millions d’euros, divisé par plus de 48,4 millions de visites. Les coûts complets ont été bien maîtrisés, tandis que le nombre de visites a augmenté de 21%. Le coût unitaire du renseignement administratif par téléphone est obtenu à partir du ratio : coût complet annuel du service « Allo 39-39 » divisé par le nombre d’appels traités à partir de la plateforme téléphonique. La totalité des coûts de l’action 2 du programme 622 (cf. supra) sont retenus. Analyse des résultats : Le coût unitaire du renseignement administratif par téléphone avait progressé en 2007 à 4,96 € en raison des dépenses non récurrentes d’installation et de lancement de la nouvelle plateforme téléphonique (représentant environ 15% des dépenses totales 2007 des CIRA à l’action 2). Le coût unitaire 2008 s’établit à 4,81 € par appel traité (pour une prévision de 5€), soit un coût annuel de 6,6 millions d’euros, divisé par près de 1,4 millions d’appels. Malgré les surcoûts entrainés par l’extension des horaires d’accès et la diminution du coût de l’appel téléphonique pour l’usager, le coût unitaire a diminué de 3% par rapport à 2007 (4,96). Ces 2 mesures décidées lors du Conseil de modernisation des politiques publiques de décembre 2007 ont pu être mises en œuvre dès le mois de mai 2008 et se sont accompagnées d’une progression de plus de 20% du nombre d’appels. Il n’y a pas de comparaison possible, au sens strict, entre les 2 ratios, du fait que le coût du contact humain lors de chaque appel téléphonique est naturellement plus élevé (et peu dégressif), mais permet une meilleure personnalisation de la réponse, une meilleure transmission de l’information et une meilleure explicitation (par le dialogue).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Édition publique et information administrative Programme n° 622 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 ### OBJECTIF n° 2 : Améliorer l’information administrative du public diffusée par la Documentation française et les CIRA
 
@@ -1301,7 +1258,6 @@ Commentaires techniques
 L’indicateur proposé est une mesure de la qualité du service rendu à l’usager sur « Allo 39-39 ». La mesure doit être effectuée au moins annuellement au moyen d’une enquête portant sur un échantillon d’au moins 1000 usagers, permettant de qualifier sur la forme (courtoisie, rapidité de traitement, compréhension de la question, pertinence de l’orientation) et sur le fond (pertinence de la réponse) le service rendu à l’usager et à l’administration. Analyse des résultats : N’ayant pas pu conclure le marché pour faire effectuer une enquête d’opinion par une société spécialisée (antinomie entre l’anonymat des usagers et le questionnement par un prestataire), la Documentation française avait retenu – faute de mieux – le taux d’appels décrochés pour l’année 2007. Une enquête interne a été réalisée à l’automne 2008 par le Secrétariat général des CIRA, pour laquelle près de 1700 usagers ont accepté de répondre à un questionnaire après avoir utilisé les services du 39-39. Il ressort des 12 questions posées à ces usagers que 98% se sont déclarés satisfaits de la réponse fournie, ce qui situe l’enjeu à un niveau très élevé, alors que les CIRA vont connaître en 2009 et 2010 une période de transition importante, lors du regroupement à Metz des neuf centres CIRA (suite à une décision du Conseil de modernisation des politiques publiques de décembre 2007).
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 622 Édition publique et information administrative 51 -->
 
 ### OBJECTIF n° 3 : Assurer la progression de la diffusion des publications éditées par la Documentation française
 
@@ -1337,7 +1293,6 @@ Commentaires techniques
 L’indicateur comprend la somme des coûts bureautiques de la DDF au numérateur et le nombre de postes informatiques au dénominateur. Deux particularités à signaler : les postes informatiques des neuf centres CIRA ne sont pas pris en compte (car acquis par les Services généraux du Premier ministre antérieurement au rattachement des CIRA en 2006) ; le nombre de postes informatiques mentionnés ci-dessus (385) inclut 20 postes en libre accès pour le public au Centre France Europe Monde (29 quai Voltaire, à Paris). Comme cela avait été anticipé lors du projet annuel de performance pour 2008, un rajeunissement du parc informatique a été entrepris fin 2007 (comptabilisé début 2008) et poursuivi en cours d’année 2008, avec l’acquisition de près de 150 nouveaux postes au total. L’effet de ces investissements fait progresser mécaniquement le coût moyen annuel à 610 € par poste, un peu au dessus de la prévision 2008 (0588 K€), sans toutefois dépasser le plafond cible. Nota : Cet indicateur ne sera plus suivi de façon distincte pour la DDF en 2009, suite à la fusion des services informatiques DJO et DDF.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Édition publique et information administrative Programme n° 622 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 ### INDICATEUR 4.2 : Efficience de la gestion des ressources humaines
 
@@ -1355,7 +1310,6 @@ Commentaires techniques
 L’indicateur retenu est du type : effectif gérant sur effectif géré. Numérateur : nombre des gestionnaires RH à la direction de la Documentation française. Dénominateur : effectif géré (nombre d’agents compris dans le plafond d’emplois). En application d’une convention de gestion, la direction des Services administratifs et financiers (DSAF) continue d’assurer certaines tâches de gestion relatives à sa compétence statutaire, mais l’effectif correspondant n’est pas précisément évalué. Dans le même temps, le département des ressources humaines de la Documentation française assure la « gestion de proximité » pour environ 80 agents mis à disposition des 9 centres CIRA (non inclus dans le plafond d’emplois). Il n’est pas tenu compte de ces 2 spécificités pour le calcul du ratio. Commentaires des résultats 2008 : Le résultat de l’indicateur est de 2% en 2008, soit un pourcentage inférieur à la prévision, en raison du départ d’un gestionnaire RH au premier trimestre, non remplacé précisément dans ses fonctions.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 622 Édition publique et information administrative 53 -->
 
 <!-- tableau id=p053-t127 pages=53 -->
 - **Titre** : JUSTIFICATION AU PREMIER EURO
@@ -1402,7 +1356,6 @@ La consommation du plafond d’emploi en 2008 est de 363 ETPT, dont 3 A+, 101 A,
 21 mouvements d’entrées ont été constatés en 2008, dont 5 A, 3 B, 6 C et 7 contractuels. Les flux constatés ne concernent pas les contractuels occasionnels ou saisonniers recrutés sur la base de l’article 6 de la loi du 11 janvier 1984, en raison du caractère très variable de ces recrutements.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Édition publique et information administrative Programme n° 622 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -1447,7 +1400,6 @@ La consommation du plafond d’emploi en 2008 est de 363 ETPT, dont 3 A+, 101 A,
 Les hausses de la valeur du point fonction publique (+0,5 % à compter du 01/03/08 et +0,3% à compter du 01/10/08) représentent un surcoût estimé à 0,08 M€ chargés (avec un effet report de 0,05 M€ chargés en 2009). La Garantie Individuelle du Pouvoir d’Achat (GIPA) n’a impacté que marginalement la DDF, soit un peu moins de 0,02M€ chargés.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 622 Édition publique et information administrative 55 -->
 
 <!-- tableau id=p055-t162 pages=55 -->
 - **Titre** : PRINCIPALES MESURES CATÉGORIELLES
@@ -1489,7 +1441,6 @@ Le total du titre 2 en 2008, CAS Pensions inclus, s’élève à 20,64 M€. La 
 Le montant de la contribution employeur au compte d’affectation spéciale des pensions a été en 2008 de 3,59 M€ (fonctionnaires civils y compris ATI). Ce montant inclus la part employeur versée à la CNRACL au titre des agents détachés des fonctions publiques territoriales et hospitalières (soit 0,075 M€) Le montant de la cotisation employeur au Fonds national d’aide au logement est d’environ 0,05 M€ en 2008.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Édition publique et information administrative Programme n° 622 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p056-t170 pages=56 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1521,7 +1472,6 @@ Le montant de la contribution employeur au compte d’affectation spéciale des 
 Le solde des engagements non couverts par des paiements au 31/12/2008 tient compte : Des engagements dont l’exécution a été transférée le 1er janvier 2009 au programme 621 dans le cadre de la création d’une division des systèmes informatiques commune aux deux directions DDF/DJO. Des montants non consommés sur des engagements soldés qui n’ont pas fait l’objet de reprise dans l’application ORACLE en 2009. Par conséquent, il faut retrancher de ce solde la somme de 1 232 791 euros correspondant à ce qui est expliqué plus haut. Le solde réel des engagements non couverts par des paiements au 31/12/2008 sur le programme 622 est de 9 472 591 euros ce qui correspond à 1 812 073 euros au titre des charges à payer et à 7 660 518 euros au titre des restes à payer.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 622 Édition publique et information administrative 57 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1558,7 +1508,6 @@ En 2008, les achats et les services extérieurs ont consommés 7 177 331 euros d
 Les autres charges de gestion courante sont les dépenses relatives aux droits d’auteurs et de reproduction ainsi qu’aux frais de redevances, concessions, brevets et licences. Elles s’élèvent en 2008 à 612 621 euros en AE et 626 507 euros en CP. La prévision budgétaire initiale au PLF 2008 de cette charge par nature a été faite, comme au PLF 2007, compte tenu de l’imputation budgétaire de certaines dépenses effectuées sur l’ancien Compte de commerce de la DDF, notamment pour les dépenses des administrations sur avoirs (chapitre 32 jusqu’en 2006), les redevances dues au CIGPC ainsi que les constitutions d’avoirs par ordonnances (chapitre 33 « dépenses diverses et accidentelles »).
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Édition publique et information administrative Programme n° 622 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 Les dépenses des administrations effectuées sur leurs comptes d’avoirs, dans le cadre de l’exécution du budget annexe à compter de 2007, n’entrainant pas de consommation d’AE et de CP, il en résulte un déséquilibre entre prévision initiale et exécution. Les dépenses enregistrées dans l’axe par nature « autres charges de gestion courante » sont bien imputées dans les comptes prévus à cet effet, alors que, jusqu’en 2006, ces dépenses étaient enregistrées en « services extérieurs » et « autres services extérieurs ». Ce changement de nomenclature comptable entre celle du Budget général et du Compte de commerce, et celle en vigueur au sein du budget annexe commun en 2007 a été également une source de difficultés pour la DDF afin d’élaborer des prévisions de dépenses par nature cohérentes par rapport à un périmètre budgétaire élargi. Cette difficulté est écartée en 2009. ACTION n° 02 : Renseignement administratif
 
@@ -1589,7 +1538,6 @@ Les dépenses des administrations effectuées sur leurs comptes d’avoirs, dans
 Les achats et services extérieurs ont été engagés à hauteur de 5 568 690 euros d’AE et mobilisés 4 618 434 euros de CP en 2007 sur l’activité des CIRA et du 3939. Les achats représentent les besoins en petites fournitures ainsi que les consommations de fluides pour le Secrétariat général des CIRA, le CIRA de Paris ainsi que les huit CIRA de province. Les services extérieurs enregistrent principalement les engagements et les dépenses effectuées au titre du coût de premier niveau du renseignement administratif par téléphone confié à un prestataire extérieur et de la promotion de « ALLO 3939 ». Les loyers payés par certains CIRA de province et les dépenses de documentation générale et technique viennent compléter ce poste.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 622 Édition publique et information administrative 59 -->
 
 <!-- tableau id=p059-t173 pages=59 -->
 - **Titre** : ACTION n° 03 : Soutien

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -103,7 +102,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Culture
 
@@ -117,7 +115,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Culture Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -146,7 +143,6 @@ Le programme 224 « Transmission des savoirs et démocratisation de la culture�
 - de poursuivre l’effort engagé pour l’irrigation culturelle du territoire, au plus près des réalités locales et dans un souci constant de meilleure prise en compte des zones les plus éloignées de l’offre culturelle, grâce au plan de déploiement des Microfolies (3M€) et un soutien accru au volet « Offrir plus » du plan bibliothèques (4 M€) ;
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Culture Mission 9 -->
 
 - d’améliorer l’attractivité de l’enseignement supérieur culture, son insertion dans le paysage de l’enseignement supérieur et de la recherche, en France et à l’international, ainsi que l’insertion professionnelle des jeunes diplômés ;
 
@@ -185,7 +181,6 @@ Le programme 175 « Patrimoines » finance les politiques de préservation et 
 - mieux articuler les politiques patrimoniales et les politiques en faveur du tourisme avec notamment la promotion de la richesse des collections des musées et de la diversité des monuments auprès des publics touristiques, la mise en valeur des labels patrimoniaux et d’offres diversifiées et la sécurisation des conditions de visite des établissements.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Culture Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 ### ÉVOLUTION DES CRÉDITS
 
@@ -229,7 +224,6 @@ Le programme 175 « Patrimoines » finance les politiques de préservation et 
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Culture Mission 11 -->
 
 ### OBJECTIF: Favoriser un accès équitable à la culture notamment grâce au développement de l'éducation artistique et culturelle (P224)
 
@@ -244,7 +238,6 @@ Le programme 175 « Patrimoines » finance les politiques de préservation et 
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Culture Mission RÉCAPITULATION DES CRÉDITS PLF 2020 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -299,10 +292,8 @@ Le programme 175 « Patrimoines » finance les politiques de préservation et 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2020 RÉCAPITULATION DES CRÉDITS Culture Mission 13 -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Culture Mission RÉCAPITULATION DES CRÉDITS PLF 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -365,10 +356,8 @@ Le programme 175 « Patrimoines » finance les politiques de préservation et 
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2020 RÉCAPITULATION DES CRÉDITS Culture Mission 15 -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Culture Mission RÉCAPITULATION DES CRÉDITS PLF 2020 -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -382,7 +371,6 @@ Le programme 175 « Patrimoines » finance les politiques de préservation et 
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PROGRAMME 175 -->
 
 # Patrimoines
 
@@ -401,7 +389,6 @@ Le programme 175 « Patrimoines » finance les politiques de préservation et 
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Patrimoines Programme n° 175 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -440,7 +427,6 @@ Les orientations stratégiques pour l’année 2020 s’articulent autour des pr
 - lancer le chantier de restauration de la cathédrale Notre-Dame de Paris, après l’incendie qui a détruit en totalité la couverture et la charpente des parties hautes (nef, transept, chœur) et la flèche le 15 avril 2019. Ce chantier sera lancé dès l’achèvement de la phase de mise en sécurité et de consolidation de l’édifice sera achevée. Le ministère de la Culture assurera la tutelle de l’établissement public administratif créé par la loi du 29 juillet 2019 pour la conservation et la restauration de la cathédrale Notre-Dame de Paris et instituant une souscription nationale à cet effet. Un plan de mise en sécurité des cathédrales sera par ailleurs mis en place.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE Programme n° 175 Patrimoines 19 -->
 
 - valoriser les savoir-faire patrimoniaux et architecturaux français, sur le plan national, dans le cadre de l’opération « Chantiers de France » destinée à développer l’attractivité des métiers du patrimoine et à les mettre en valeur, mais aussi sur le plan international en s’appuyant sur la convention signée en mai 2017 entre le ministère de la Culture et Expertise France, qui offre un nouveau cadre opérationnel à la mobilisation et à la promotion de l’expertise patrimoniale française ;
 
@@ -469,7 +455,6 @@ Les institutions patrimoniales sont enfin particulièrement engagées pour offri
 Le ministère de la Culture élabore des règles communes et s’assure de la cohérence scientifique et technique de la politique menée dans les différents domaines du patrimoine (archives publiques, archives privées protégées, musées de France, opérations archéologiques, monuments historiques, espaces protégés, opérations d’inventaire général du patrimoine culturel), qu'il s'agisse de patrimoine immobilier ou mobilier, ancien ou plus récent, matériel ou immatériel.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Patrimoines Programme n° 175 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 Compte tenu de la très grande diversité des acteurs de ces politiques, le contrôle scientifique et technique exercé par les directions régionales des affaires culturelles (DRAC) et les Archives départementales pour le domaine des archives permet d’assurer la cohérence des politiques de conservation et de transmission des patrimoines aux générations futures.
 
@@ -502,7 +487,6 @@ Très largement territorialisées et cofinancées, les politiques patrimoniales 
 La priorité est donnée à la consolidation de la politique d’investissements en faveur des monuments historiques, du réseau des musées de France et des archives départementales en faisant porter les efforts sur des projets irriguant l’ensemble du territoire et permettant le développement de l’accueil des publics et la valorisation des patrimoines.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE Programme n° 175 Patrimoines 21 -->
 
 Le fonds incitatif et partenarial pour les monuments historiques situés dans les communes à faibles ressources créé en 2018 est, conformément à la stratégie pluriannuelle en faveur du patrimoine, pérennisé pour l’ensemble du quinquennat. Son objectif est de permettre une intervention financière accrue, d’une part, de l’État au travers de taux de subventions majorés et, d’autre part, des régions en les incitant à participer à hauteur de 15% minimum aux travaux de restauration sur des monuments historiques. Doté de 15 M€ d’AE par an, il a déjà permis, en 2018 et 2019, le lancement de plus de 230 opérations et impliqué 12 régions métropolitaines.
 
@@ -529,7 +513,6 @@ Outre la direction générale des patrimoines dont la mission est de concevoir, 
 - le réseau des établissements publics : les Arts décoratifs, le Centre des monuments nationaux (CMN), la Cité de l’architecture et du patrimoine (CAPA), le Centre national d’art et de culture - Georges Pompidou (CNAC-GP), l'établissement public du château de Fontainebleau, l’Opérateur du patrimoine et des projets immobiliers de la culture (OPPIC), l’Établissement public du château, du musée et du domaine national de Versailles
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Patrimoines Programme n° 175 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 (EPV), l'Institut national d'histoire de l'art (INHA), l’Institut national de recherches archéologiques préventives (INRAP), le musée national des arts asiatiques Guimet, le musée Rodin, l’établissement public du musée Gustave Moreau et du musée Jean-Jacques Henner, le musée du Louvre, le musée du Quai Branly – Jacques Chirac, le musée Picasso-Paris, le musée des civilisations de l'Europe et de la Méditerranée, l’Établissement public du musée d'Orsay et du musée de l’Orangerie, l’Établissement public de la Réunion des musées nationaux et du Grand Palais des Champs- Élysées, le domaine national de Chambord, l’établissement public du palais de la Porte Dorée et l’établissement public créé en 2019 pour assurer la conduite du chantier de restauration de la cathédrale Notre-Dame de Paris après l’incendie du 15 avril 2019 ;
 
@@ -553,7 +536,6 @@ Outre la direction générale des patrimoines dont la mission est de concevoir, 
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 175 Patrimoines 23 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -574,7 +556,6 @@ En matière d’archéologie préventive, deux principes guident les activités 
 Enfin, le ministère s’engage à améliorer la qualité de la maîtrise d’ouvrage État en suivant le respect des coûts des opérations réalisées pour son compte par l’Opérateur du patrimoine et des projets immobiliers de la culture (OPPIC).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Patrimoines Programme n° 175 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 L’indicateur 1.3 mesure la qualité de la maîtrise d’ouvrage déléguée à l’OPPIC sous convention de mandat.
 
@@ -630,7 +611,6 @@ N2 = nombre de dossiers d’aménagement reçus dans les DRAC pour instruction a
 2ᵉ ligne : I = N3 / N2, exprimé en %, où :
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 175 Patrimoines 25 -->
 
 N3 = nombre d’arrêtés de prescription de fouilles préventives pris par le préfet au cours de l’année n suite à l’instruction par les DRAC, déduction faite des actes abrogés au cours de l’année n ;
 
@@ -677,7 +657,6 @@ Le ministère s’engage sur le respect des coûts des opérations immobilières
 La diffusion et la transmission du savoir relatif aux œuvres patrimoniales constituent un axe fondamental de la politique patrimoniale de l’État et passent par l’accès des publics aux œuvres qui constituent notre mémoire collective. C’est pourquoi les indicateurs retenus mesurent l’accessibilité physique aux collections, le niveau et la diversification de la fréquentation physique, la satisfaction du public accueilli et l’effort de mise en ligne de nouveaux documents archivistiques.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Patrimoines Programme n° 175 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Le ministère de la Culture s’engage à accroître l’accessibilité du patrimoine au public en portant à sa connaissance une part croissante de ses collections. Quant à l’accessibilité physique des collections, le ministère s’engage à maintenir un taux d’ouverture très élevé des salles de ses musées nationaux. Il convient d’indiquer que l’indicateur de « coût de la surveillance par m² de salles ouvertes » est supprimé dans le cadre du PLF 2020, cette donnée ne reflétant pas le taux d’accessibilité physique des collections.
 
@@ -692,7 +671,6 @@ Si ce premier sous-indicateur mesure la fréquentation en valeur absolue, il con
 Tout en veillant à maintenir une fréquentation élevée de ses institutions, le ministère s’engage à apporter aux visiteurs des institutions et des sites patrimoniaux une offre de qualité et cherche sans cesse à améliorer leur satisfaction. La mesure de cette dernière fait l’objet d’une enquête organisée par la direction générale des patrimoines dans les établissements sous sa tutelle, afin d’analyser l’appréciation que les visiteurs ont des apports culturels, des aides à la visite, du confort et des services proposés. Il convient d’indiquer qu’à compter de 2020, les deux sous-indicateurs du PAP portant sur la satisfaction des publics sont simplifiés et fusionnés au sein d’un même indicateur. Le nouveau sous-indicateur 2.3.1 rend ainsi compte de la satisfaction des publics via la mesure du « Taux de visiteurs ayant déclaré être « très satisfaits » de leur visite ».
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 175 Patrimoines 27 -->
 
 ### INDICATEUR mission Fréquentation des institutions patrimoniales et architecturales
 
@@ -741,7 +719,6 @@ Les données ont été actualisées en fonction des actualisations faites par le
 Le ministère entend consolider le niveau de fréquentation de ses institutions patrimoniales et architecturales observé au cours des dernières années (plus de 40 millions de visites et un niveau record de plus de 46 millions en 2018) en améliorant constamment les conditions d’accueil et la qualité de la visite. Il attache également une attention toute particulière à la diversification des publics. Ainsi, il vise, d’une part, à renforcer la part de fréquentation des moins de 18 ans dans la fréquentation totale des lieux culturels avec une cible de réalisation supérieure ou égale à 16% en
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Patrimoines Programme n° 175 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 2018, et, d’autre part, à maintenir à plus de 10% la fréquentation des 18-25  ans, résidents de l’Union européenne, dans les collections permanentes des institutions patrimoniales et architecturales grâce aux mesures de gratuité en faveur de ce public et grâce aux actions de communication et de programmation ciblées des établissements à destination des jeunes publics, dans le cadre de la politique globale du ministère en faveur de l’éducation artistique et culturelle.
 
@@ -795,7 +772,6 @@ L’objectif est d’aboutir à ce que plus de 95% des surfaces de présentatio
 Parallèlement à l’accessibilité physique des collections, le ministère veille à la capacité des Archives nationales à développer la mise en ligne des documents d’archives numérisés, tant pour les services d’archives nationales que pour les services d’archives départementales.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 175 Patrimoines 29 -->
 
 ### INDICATEUR Taux de satisfaction du public des institutions et des sites patrimoniaux
 
@@ -838,7 +814,6 @@ S’agissant des travaux de restauration des monuments historiques, il convient 
 L’enjeu de l’augmentation de l’effet de levier de la participation financière de l’État concerne également les 1 220 musées de France, essentiellement musées de collectivités locales. Comme en matière de monuments historiques, le ministère encourage l'inscription des projets de musées dans les politiques contractuelles locales (contrats de plan État-Région (CPER), contrats de ville, contrats d’agglomération, etc.), les axes de financement du fonds national d’aménagement et du développement du territoire (FNADT) attribué par le Comité interministériel d’aménagement et de compétitivité du territoire (CIACT), ainsi que du fonds européen de développement régional (FEDER) accordé par l’Union européenne. L’élaboration d’un projet scientifique et culturel validé conditionne en outre la mise en œuvre des partenariats.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Patrimoines Programme n° 175 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Le ministère s’engage également à encourager le développement du taux de ressources propres dans le financement de ses institutions patrimoniales et architecturales (droits d’entrée, mécénat, recettes domaniales, valorisation de la marque, etc.). Les leviers d’action pour y parvenir sont la politique tarifaire dans le respect de l’objectif essentiel de démocratisation de l’accès à la culture, une promotion active des actions culturelles entreprises, la recherche de mécénat, le développement de la fréquentation (voir ci-dessus) et des activités connexes (concessions, location d’espaces, éditions, diffusions, travail approfondi sur la protection des marques et définition d’éléments de négociation pour le droit et la tarification d’utilisation de celles-ci, etc.)
 
@@ -889,7 +864,6 @@ Comptes financiers des musées nationaux suivants : CNAC-GP, Louvre, Versailles
 Mode de calcul :
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 175 Patrimoines 31 -->
 
 A compter du PAP 2019, les modalités de calcul de l’indicateur 3.2 ont évolué. Le taux de ressources propres est dorénavant assis sur la comptabilité budgétaire incluant dès lors dans l'assiette de calcul les recettes d'investissement et non plus les seules ressources de fonctionnement. Ce changement d’assiette de calcul a induit une réactualisation des données d’exécution 2016 et 2017, bien que cette évolution n’emporte qu’un effet très marginal sur les résultats par rapport au calcul retenu au titre des précédents exercices.
 
@@ -934,7 +908,6 @@ N7 = CAF
 Le ministère vise à faire progresser le taux de ressources propres de ses établissements culturels  : l’objectif est de développer les ressources propres pour arriver graduellement à un taux de 53% en 2022 (selon la nouvelle méthode de calcul présentée ci-dessus) pour l’ensemble des institutions patrimoniales et architecturales. Afin d’y parvenir, et outre les ressorts traditionnels de gouvernance de ses établissements (lettre d’objectifs des dirigeants, contrat de performance des opérateurs, etc.), le ministère pourra s’appuyer sur les conclusions du rapport d’évaluation de la politique de développement des ressources propres des établissements publics culturels de l’État rendu public en juin 2015.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Patrimoines Programme n° 175 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -969,7 +942,6 @@ Le ministère vise à faire progresser le taux de ressources propres de ses éta
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 175 Patrimoines 33 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1002,7 +974,6 @@ Le ministère vise à faire progresser le taux de ressources propres de ses éta
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Patrimoines Programme n° 175 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- tableau id=p034-t226 pages=34 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1023,7 +994,6 @@ Le ministère vise à faire progresser le taux de ressources propres de ses éta
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 175 Patrimoines 35 -->
 
 ### DÉPENSES FISCALES
 
@@ -1064,10 +1034,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 175 Patrimoines 37 -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1116,7 +1084,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 Transferts entrants
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 39 -->
 
 <!-- tableau id=p039-t114 pages=39 -->
 |  | Prog Source / Cible | ETPT ministériels | ETPT hors État |
@@ -1167,7 +1134,6 @@ Les transferts se décomposent comme suit :
 - 2 ETPT du programme 175 « Patrimoines » (hors T2) vers le programme 224 « Transmission des savoirs et démocratisation de la culture » (titre 2) au titre du transfert de 1 ETPT respectivement du CMN et de la RMN-GP.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p040-t161 pages=40 -->
 - **Titre** : MESURES DE PÉRIMÈTRE
@@ -1188,7 +1154,6 @@ Une mesure de périmètre de 5,4 M€ est prévue en PLF 2020 afin de compenser 
 ### RATIO D'EFFICIENCE BUREAUTIQUE
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 41 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1237,7 +1202,6 @@ Les coûts du PPP se répartissent comme suit :
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p042-t222 pages=42 -->
 - **Titre** : Génération CPER 2015-2020
@@ -1277,7 +1241,6 @@ Cette génération de CPER s’inscrit dans une volonté de renforcer la mise en
 L’ensemble des contrats a été signé en septembre 2015 pour un montant de 100,2 M€. Un premier ajustement est intervenu en 2016 conformément à la circulaire du Premier ministre du 8 mars 2016 adressée aux préfets de région afin d’ajuster le contenu des contrats aux nouvelles priorités avec d’éventuelles modifications de programmation et de répartition des crédits dans un cadre budgétaire global inchangé. Dans le cadre de cette révision, des crédits complémentaires ont été arbitrés par le Premier Ministre en septembre et novembre 2016, augmentant ainsi le montant de l’enveloppe contractualisée (11,02 M€).
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 43 -->
 
 Un second ajustement est intervenu en 2018 afin d’ajuster les montants de certaines opérations inscrites au titre des CPER 2015-2020 (5,7 M€) notamment pour intégrer le montant de l’opération relative au Musée Savoisien de Chambéry dont le montant n’était pas connu au moment de la conclusion des CPER (3,5 M€).
 
@@ -1292,7 +1255,6 @@ Les exemples suivants peuvent être cités parmi les principales opérations qui
 - pour les archives : les archives du site de Rémire-Montjoly dans le cadre du projet de la Maison des cultures et des mémoires de la Guyane (MCMG).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
@@ -1327,7 +1289,6 @@ La prévision de consommation de CP en 2020 sur AE engagées antérieurement s�
 - 22,52 € (10 %) sont consacrés aux schémas directeurs de Versailles (6,50 M€), du Grand-Palais (9 M€), de Fontainebleau (5,02 M€) et aux investissements du CNAC GP (2 M€).
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 45 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1363,7 +1324,6 @@ Chaque propriétaire a la responsabilité de la conservation de son monument et 
 Dans le cadre de la stratégie pluriannuelle en faveur du patrimoine, lancée en novembre 2017 par le ministère de la Culture, il a été créé un fonds incitatif et partenarial pour les monuments historiques situés dans les collectivités à faibles ressources, qui concentrent sur leur territoire la majorité des monuments historiques sans, le plus souvent, disposer seules de ressources suffisantes pour en assurer l’entretien, la restauration et la mise en valeur nécessaires. Ce nouveau mécanisme permet de financer une intervention accrue, d’une part de l’État au travers de taux de subventions majorés, et d’autre part des régions en les incitant à participer à hauteur de 15 % minimum aux travaux de restauration. Ce taux a été abaissé à 5 % pour les territoires ultra-marins à compter de 2019.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Les directions régionales des affaires culturelles (DRAC) et les directions des affaires culturelles des départements ultramarins, en étroite relation avec les régions, ont identifié les projets pouvant être éligibles aux interventions du fonds. En deux années d’existence ce dispositif a permis la réalisation de plus de 230 opérations qui n’auraient pu démarrer faute de moyens suffisants.
 
@@ -1382,7 +1342,6 @@ Une politique de diversification des publics est systématiquement conduite dans
 Cette mission d’ouverture à un large public est partagée par le Centre des monuments nationaux (CMN), mais également par les établissements comme Versailles, le Louvre, la Cité de l’architecture et du patrimoine, Fontainebleau, Chambord, ainsi que les services à compétence nationale de Saint-Germain-en-Laye, de Compiègne ou de Pau, qui assurent eux-mêmes l’accueil du public. La Médiathèque de l’architecture et du patrimoine (MAP) assure quant à elle la collecte, la conservation et la communication au public et aux chercheurs d’une documentation très riche sur les monuments historiques.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 47 -->
 
 <!-- tableau id=p047-t152 pages=47 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1413,7 +1372,6 @@ Les prévisions de fonds de concours n’intègrent pas les mouvements prévisio
 ### A) ENTRETIEN ET RESTAURATION DES MONUMENTS HISTORIQUES
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### 1) CRÉDITS MONUMENTS HISTORIQUES « HORS GRANDS PROJETS »
 
@@ -1444,7 +1402,6 @@ Les dépenses d’investissement, 92,07 M€ en AE et 71,80 M€ en CP, sont 
 Les crédits de restauration des monuments historiques appartenant à L’État, prévus à hauteur de 18,79 M€ en AE et 15,18 M€ en CP, concernent les bâtiments situés en région parisienne dont la maîtrise d’ouvrage est assurée par l’Opérateur du patrimoine et des projets immobiliers de la culture (OPPIC). Il s’agit en 2020, par exemple, de la restauration des corniches en couronnement des façades du Palais de Chaillot, de la poursuite des travaux sur la manufacture des Gobelins du Mobilier National et sur le bâtiment des Moulins de la manufacture de Sèvres, ou encore des suites d’opérations de restauration sur les châteaux de Malmaison et Bois-Préau et de Saint-Germain-en-Laye et sur les musées de Compiègne et d’Ecouen.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 49 -->
 
 Par ailleurs, l’OPPIC et certaines DRAC assurent la maîtrise d’ouvrage d’opérations de restauration du patrimoine historique affecté au ministère des Armées. La participation du ministère de la Culture à ces opérations s’élève à 4,0 M€ en AE=CP, auxquels s’ajoute la participation du ministère des Armées.
 
@@ -1477,7 +1434,6 @@ Les dépenses d’intervention déconcentrées se décomposent de la façon suiv
 - 129,74 M€ en AE et 132,60 M€ en CP de subventions d’investissement pour les opérations de restauration engagées par les collectivités territoriales ou les propriétaires privés, qui assurent eux-mêmes la maîtrise d’ouvrage. Le montant de la participation de l’État est généralement compris entre 30 et 50 % du coût des travaux pour les monuments historiques classés et entre 10 et 20 % pour les monuments inscrits.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - 15,0 M€ en AE et 10,0 M€ en CP au titre du fonds partenarial et incitatif pour les monuments historiques des collectivités à faibles ressources. Ce fonds permet, dès lors que la collectivité régionale s’engage, de bonifier les interventions de l’Etat au-delà des taux habituels d’intervention, et jusqu’à 80 % pour les monuments classés.
 
@@ -1510,7 +1466,6 @@ En 2020, la poursuite des deux projets d’investissement suivants est assurée 
 - 15,0 M€ en AE et 11,0 M€ en CP destinés au Château et domaine national de Versailles pour le financement de son schéma directeur d’investissement avec la poursuite de la deuxième phase de travaux, notamment la rénovation des réseaux, le traitement climatique du corps central sud et nord et la rénovation du château d’eau.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 51 -->
 
 - 9,0 M€ en CP pour la Réunion des musées nationaux – Grand Palais (Rmn-GP) afin de soutenir le financement du schéma directeur de rénovation et d’aménagement du Grand Palais, pour couvrir les travaux à réaliser au titre du programme 175 dans le cadre du grand projet de rénovation de cet ensemble patrimonial.
 
@@ -1539,7 +1494,6 @@ Ces crédits correspondent à la subvention de fonctionnement du Centre des monu
 - Les financements de l’État au bénéfice du Centre des monuments nationaux (CMN) et de l’établissement public du musée et du domaine national de Versailles sont présentés, de manière détaillée, dans le volet « Opérateurs » du PAP 2020.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### DÉPENSES D’INVESTISSEMENT
 
@@ -1575,7 +1529,6 @@ La politique menée en faveur de l’architecture et du patrimoine urbain et pay
 Cette stratégie nationale pour l’architecture sera actualisée et donc complétée de nouvelles mesures issues de propositions formulées par la « Mission valeurs de l’architecture ». Cette réflexion conduite sur la base de larges auditions, vise à renforcer l’attractivité de l’architecture, à consolider son rayonnement et sa reconnaissance comme levier de développement culturel, social, économique, environnemental et territorial ainsi qu’à renforcer encore le désir d’architecture chez tous les citoyens.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 53 -->
 
 Cette stratégie nationale de l’architecture renforcée fera partie intégrante des trois grands axes de politique publique qui structurent l’action 02.
 
@@ -1606,7 +1559,6 @@ La politique du ministère de la Culture en matière de protection, de préserva
 - Le label « Architecture contemporaine remarquable » signale les édifices et productions de moins de 100 ans non protégés au titre des monuments historiques avec comme objectif de montrer l’intérêt de constructions récentes que tout un chacun peut habiter et fréquenter, de faire le lien entre le patrimoine ancien et la production architecturale actuelle et d’inciter à leur réutilisation en les adaptant aux attentes d’aujourd’hui (écologique, mémorielle, sociétale, économique…).
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - Les politiques portées par le ministère en faveur du patrimoine et de l’architecture s’inscrivent aussi dans l’accompagnement du plan national « Action cœur de ville » lancé par le Gouvernement en faveur des villes moyennes en déclin. Le ministère est également partenaire des politiques de revitalisation des centre-bourgs et de l’expérimentation « villes patrimoniales ».
 
@@ -1636,7 +1588,6 @@ Le plan national « Action cœur de ville », lancé le 17 avril 2018, est des
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 55 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -1675,7 +1626,6 @@ Cette politique s’attache également à renforcer les réseaux régionaux de p
 Les « sites patrimoniaux remarquables » (SPR), qui remplacent et intègrent les anciens secteurs sauvegardés, les zones de protection du patrimoine architectural, urbain et paysager et les aires de mise en valeur de l’architecture et du patrimoine, sont destinés à préserver des sites urbains ou ruraux remarquables dans plus de 800 communes en France et participent à leur revitalisation. À la fin de l’année 2018, 880 SPR ont été recensés. Dans ces SPR, les plans de sauvegarde et de mise en valeur (PSMV) ou les plans de valorisation de l’architecture et du patrimoine (PVAP) sont élaborés dans le cadre d’un partenariat étroit entre l’État et les collectivités territoriales. Par ailleurs, le ministère de la Culture poursuit son soutien aux collectivités pour la revitalisation des centres anciens des «  villes patrimoniales » et pour la préservation des espaces protégés, dans le prolongement du rapport d’Yves Dauge, désormais couplée avec le plan gouvernemental Action « cœur de ville ». Les crédits prévus pour les études et travaux en espaces protégés (sites patrimoniaux remarquables, abords, patrimoine mondial) et la mise en œuvre de l’expérimentation préconisée dans le rapport Dauge représentent ainsi un montant de 8,90 M€ en AE=CP.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Les crédits d’intervention de l’État sont également complétés par la mise en œuvre du dispositif fiscal dit « Malraux » qui octroie une réduction d’impôt sur le revenu au titre des dépenses de restauration d’immeubles bâtis situés notamment dans les « sites patrimoniaux remarquables » (SPR) créés par la loi relative à la liberté de la création, à l’architecture et au patrimoine (loi LCAP) ou dans des quartiers d’habitat ancien dégradé faisant l’objet d’une convention avec l’ANRU.
 
@@ -1711,7 +1661,6 @@ La conservation des collections à des fins d’étude, de présentation au publ
 Ces objectifs conduisent à la mise en œuvre d’une action planifiée dans l’ensemble des musées de France en matière de récolement et d’informatisation, de mise aux normes des équipements, de conservation-restauration et de conservation préventive.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 57 -->
 
 L’inventaire et le récolement, obligatoire et décennal, permettent de s’assurer de la localisation et de l’état des biens des collections nationales. L’État soutient également l’informatisation et la numérisation des collections des musées de France.
 
@@ -1744,7 +1693,6 @@ La politique territoriale des musées vise à irriguer les régions de projets c
 - une politique d’investissement partenariale avec les collectivités territoriales qui se traduit par le soutien apporté aux projets de rénovation des musées de France (soit une centaine d’opérations accompagnées financièrement et/ou sous la forme d’une assistance/conseil scientifique et technique) ;
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - une politique d’accompagnement de l’excellence des musées de France, tant sur le plan scientifique que sur le plan de la médiation qui s’incarne notamment par le soutien des DRAC aux projets structurants par le label d’exposition d’intérêt national ;
 
@@ -1777,7 +1725,6 @@ La politique territoriale des musées vise à irriguer les régions de projets c
 - 2,90 M€ en CP sont par ailleurs consacrés en 2018 à la location d’espaces pour le gardiennage des biens culturels, pour assurer la reconduction du bail.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 59 -->
 
 - 0,04 M€ en AE=CP sont prévus par ailleurs au titre des dépenses liées à l’attribution du label « Maison des Illustres » destinées à valoriser les maisons historiques qui conservent et transmettent la mémoire de femmes et d’hommes qui y ont vécus et qui se sont illustrés dans l’histoire politique, sociale et culturelle de la France. Ces crédits sont déconcentrés à compter de 2020.
 
@@ -1798,7 +1745,6 @@ Les missions principales de ces opérateurs sont de trois ordres :
 Les subventions pour charges de service public de ces opérateurs s’élèvent à 168,79 M€ en AE=CP répartis comme suit :
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### Transferts internes à la mission Culture
 
@@ -1819,7 +1765,6 @@ Les crédits de fonctionnement pour charges de service public de ces opérateurs
 - -120 420 € en AE=CP du programme 175 « Patrimoines » (hors T2) vers le programme 224 « Transmission des savoirs et démocratisation de la culture » (titre 2) au titre de la consolidation du transfert en rémunération et en emplois des agents titularisés Sauvadet pour l’établissement public du palais de la porte Dorée.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 61 -->
 
 ### c) Les opérateurs non « musées » : Institut national d’histoire de l’art et Réunion des musées nationaux– Grand- Palais
 
@@ -1856,7 +1801,6 @@ Sur ces mêmes crédits, une enveloppe sera réservée à l’attribution du pri
 - Crédits déconcentrés (investissement) : 14,42 M€ en AE et 13,42 M€ en CP
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 14 M€ en AE et 13 M€ en CP sont consacrée au financement de suites d’opérations ainsi que de nouvelles phases de travaux, principalement dans le cadre du CPER 2015-2020 dont l’objectif est d’assurer un rééquilibrage territorial, de renforcer la conservation et la mise en valeur des collections exceptionnelles des musées de France en région et de renforcer l’attractivité et le développement des territoires.
 
@@ -1893,7 +1837,6 @@ Par ailleurs, des subventions spécifiques à hauteur de 4,10 M €en AE et CP 
 - -125 000 € en AE=CP en provenance du programme 175 « Patrimoines » (hors T2) vers le programme 224 « Transmission des savoirs et démocratisation de la culture » (hors T2) au titre du transfert de la participation du programme 175 au financement de l’établissement public de coopération culturelle Mémorial Acte afin de faire porter la contribution du ministère intégralement sur le programme 224 ;
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 63 -->
 
 ### DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
@@ -1927,7 +1870,6 @@ Le patrimoine archivistique est indispensable à la connaissance de l’histoire
 Afin d’y répondre, le ministère de la Culture pilote et assure le financement des trois SCN Archives nationales (le SCN Archives nationales implanté sur le site de Pierrefitte-sur-Seine et sur son site historique de Paris, le site de Fontainebleau devant fermer début 2021 ; le SCN Archives nationales d’Outre-mer situé à Aix-en-Provence ; le SCN Archives nationales du monde du travail situé à Roubaix) ; il anime le réseau des archives territoriales (municipales, départementales et régionales) sur lequel il exerce le contrôle scientifique et technique de l’État.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Il soutient les archives territoriales en mettant à disposition des services départementaux d’archives des personnels scientifiques (directeurs et adjoints), en accordant des subventions aux collectivités territoriales, notamment pour la construction de bâtiments d’archives, le développement de plates-formes d’archivage numérique, des actions de restauration et de numérisation ou encore, ponctuellement, l’acquisition d’archives privées, et en apportant son expertise scientifique, technique et juridique sur le traitement des archives, leur conservation et leur accès.
 
@@ -1948,7 +1890,6 @@ Les actions prioritaires sont les suivantes :
 - Le ministère cherche également à faciliter et à accroître l’accès du public au patrimoine archivistique en ligne dans le cadre du respect de la réglementation afférente à la protection des données à caractère personnel et à l’ouverture des données publiques, notamment à travers le développement du portail interministériel FranceArchives, point d’accès unique aux ressources nationales et locales. Il favorise ainsi l’accès du public aux archives portant sur des périodes sensibles de notre histoire notamment celles portant sur la guerre d’Algérie ou sur le génocide rwandais.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 65 -->
 
 <!-- tableau id=p065-t152 pages=65 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1987,7 +1928,6 @@ Ces crédits permettent également de poursuivre la mise en œuvre du projet de 
 Les crédits destinés aux charges de fonctionnement courant des AN, ANMT, ANOM et du CNMN sont répartis comme suit :
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Les crédits de subventions pour charges de service public, prévus à hauteur de 0,17 M€ en AE=CP, concernent la prise en charge du traitement des archives d’architectes déposées à la Cité de l’architecture et du patrimoine (CAPA).
 
@@ -2028,7 +1968,6 @@ Ces crédits sont majoritairement des crédits de fonctionnement consacrés à d
 4,0 M€ en AE=CP sont destinés aux services d’archives départementales (AD) et municipales (AM) afin d’aider à la construction ou à la rénovation des bâtiments. Ces crédits sont destinés en priorité à financer des opérations déjà engagées. La participation de l’État représente au maximum 30 % du montant total des travaux éligibles à une subvention. En 2020, ces crédits d’investissement permettront de participer, par exemple, au financement de suites d’opérations telles que la poursuite de la construction du nouveau bâtiment des AD de l’Isère en Auvergne-Rhône-Alpes, la rénovation et l’extension des AD de la Haute-Vienne en Nouvelle Aquitaine, l’extension des archives municipales d’Amiens en Hauts-de-France.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 67 -->
 
 ### ACTION n° 08 1,0%
 
@@ -2060,7 +1999,6 @@ Pour remplir ces objectifs, l’État s’est doté d’un ensemble de moyens d�
 Afin de conforter l’attractivité des musées de France sur le territoire, le ministère de la Culture favorise également les politiques d’acquisition des collectivités territoriales, par des actions de veille et d’expertise technique, ainsi que par un soutien financier apporté aux projets les plus significatifs. Ce soutien passe, dans toutes les régions, par les Fonds régionaux d’acquisition pour les musées (FRAM), abondés conjointement par l’État et les Régions. Les projets d’acquisition les plus remarquables peuvent quant à eux bénéficier du fonds du patrimoine.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p068-t192 pages=68 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2096,7 +2034,6 @@ Les crédits d’investissement s’élèvent à 2,55 M€ en AE=CP. Ils se com
 - le fonds du patrimoine qui bénéficie à tous les domaines d’intervention du programme (patrimoine, architecture, musées, archives). Il est réservé aux acquisitions d’œuvres qui ont une grande importance patrimoniale, en particulier les œuvres qualifiées de trésor national et les œuvres dites d’intérêt patrimonial majeur, notamment lorsque ces dernières sont destinées à intégrer les collections des musées des collectivités territoriales.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 69 -->
 
 ### DÉPENSES D’INTERVENTION
 
@@ -2121,7 +2058,6 @@ Les dotations en fonds propres des établissements publics au titre de l’enric
 Dans les musées nationaux ayant le statut d’opérateur, d’autres sources de financement viennent compléter ces crédits : parts des recettes de droits d’entrée, mécénat, contributions des sociétés d’amis, dons et legs, etc. qui participent à la poursuite du programme d’acquisition d’œuvres pour le compte de l’État.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ACTION n° 09 14,1%
 
@@ -2167,7 +2103,6 @@ La recherche archéologique s ‘inscrit dans le cadre de la programmation scie
 Ces missions sont assurées par les services régionaux de l'archéologie (SRA), placés sous l'autorité des directeurs régionaux des affaires culturelles et des préfets de région et par le Département des Recherches Archéologiques Subaquatiques et Sous-marines (DRASSM), service à compétence nationale, en charge de la protection du patrimoine subaquatique et maritime français qui s’étend sur plus de 11 millions de km2.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 71 -->
 
 ### Dans ce cadre, les efforts de l’État en matière d’archéologie visent notamment à :
 
@@ -2212,7 +2147,6 @@ Les crédits de l’action 09 « Patrimoine archéologique » se répartissent
 Ces crédits, à hauteur de 117,79 M€ en AE=CP, sont destinés à financer les opérations d’archéologie préventive.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -2239,7 +2173,6 @@ Une dotation en fonds propres est allouée à l’INRAP pour un montant de 1,60�
 - 7,50 M€ en AE=CP sont prévus en faveur de l’INRAP en subvention pour charges de service public au titre de la compensation des charges de service public spécifiques qui lui incombent en tant qu’opérateur national d’archéologie préventive dans le champ concurrentiel, en particulier : obligation de présence sur l’ensemble du territoire ; compétence sur l’ensemble des spécialités ; traitement, exploitation et valorisation des données de fouilles.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 73 -->
 
 ### DÉPENSES D’INTERVENTION
 
@@ -2264,7 +2197,6 @@ Les dépenses d’intervention en investissement s’élèvent à 8,92 M€ en 
 Les crédits d’intervention centraux sont constitués de 0,60 M€ en AE=CP et sont destinés à soutenir des opérations de promotion et de diffusion du patrimoine archéologique (aides à l’édition).
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -2342,12 +2274,10 @@ Les crédits d’intervention centraux sont constitués de 0,60 M€ en AE=CP
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 75 -->
 
 Le montant 2020 des dotations en fonds propres comprend 0,19 M€ en AE=CP de crédits à répartir ainsi que 2,4 M€ en AE=CP versées au Domaine National de Chambord qui n'est plus opérateur depuis 2019.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### CONSOLIDATION DES EMPLOIS
 
@@ -2378,7 +2308,6 @@ Le montant 2020 des dotations en fonds propres comprend 0,19 M€ en AE=CP de cr
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 77 -->
 
 <!-- tableau id=p077-t139 pages=77 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
@@ -2398,7 +2327,6 @@ Le montant 2020 des dotations en fonds propres comprend 0,19 M€ en AE=CP de cr
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Patrimoines Programme n° 175 OPÉRATEURS PLF 2020 -->
 
 ## OPÉRATEURS
 
@@ -2437,7 +2365,6 @@ L’établissement présente annuellement en conseil d’administration un plan 
 L’établissement poursuivra son action visant à faire de la Cité une « maison commune » ouverte à l’ensemble des disciplines, métiers et écoles de pensées, qui doit contribuer à « susciter chez les Français un désir d’architecture ». Il inscrira son action en soutien des recommandations qui seront formulées dans le cadre de la mission sur les « Valeurs de l’architecture ».  Il poursuivra le développement de la fréquentation de la Cité par une programmation ouverte et attractive, ainsi que la mise en œuvre du projet scientifique et culturel du musée des monuments français, en renouvelant progressivement les salles d’exposition permanente. Il amplifiera ses collaborations avec les réseaux nationaux.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2020 OPÉRATEURS Programme n° 175 Patrimoines 79 -->
 
 La programmation sera principalement marquée, en mai 2020, par deux expositions :
 
@@ -2471,7 +2398,6 @@ La promotion 2020 des AJAP, Album des jeunes architectes et Paysagistes, fera l�
 En PLF 2020, la subvention pour charges de service public est en reconduction par rapport à 2019 (17 522 k€). Le niveau de la dotation en fonds propres est également reconduit (810 k€).
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Patrimoines Programme n° 175 OPÉRATEURS PLF 2020 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -2513,7 +2439,6 @@ Un contrat d’objectifs et de performance (COP), en renouvellement du COP 2015-
 Le schéma pluriannuel de stratégie immobilière (SPSI) a été approuvé par le conseil d'administration du 29 septembre 2011. Ce SPSI est en cours de renouvellement dans le cadre de la démarche transversale pilotée par la direction de l’immobilier de l’Etat.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2020 OPÉRATEURS Programme n° 175 Patrimoines 81 -->
 
 Le CMN dispose d'un plan d’actions achats pour la période 2018-2021 structuré autour de quatre thématiques : les conditions de travail des agents ; l’informatique ; le développement économique ; les opérations de restauration ou d’entretien des monuments.
 
@@ -2551,7 +2476,6 @@ En termes de ressources humaines, le CMN a bénéficié en 2019 de la déconcent
 En PLF 2020, la subvention pour charges de service public augmente de 7 471 k€. Elle se décompose en :
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Patrimoines Programme n° 175 OPÉRATEURS PLF 2020 -->
 
 - +180 k€ dans le cadre de la mise en œuvre du plan de rattrapage indemnitaire ministériel concernant les agents titulaires affectés dans l’établissement ;
 
@@ -2596,7 +2520,6 @@ En conséquence des mouvements précités, le plafond des emplois du CMN rémun�
 Le Centre National d’Art et de Culture Georges Pompidou (CNAC-GP) est un établissement public à vocation pluridisciplinaire. Il réunit, dans un lieu unique, le musée national d’art moderne (MNAM), qui assure des missions de conservation, protection, étude et valorisation des collections nationales et présente une programmation diversifiée d’expositions temporaires d’art moderne et contemporain ; la bibliothèque Kandinsky, centre de documentation et de recherche axé sur les arts visuels des XXème et XXIème siècles ; des salles de cinéma et de spectacle vivant ; ainsi qu’un institut de recherche.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2020 OPÉRATEURS Programme n° 175 Patrimoines 83 -->
 
 Deux établissements publics et une association lui sont par ailleurs associés : la Bibliothèque publique d'information (BPI), située dans le même bâtiment et présentée comme opérateur du programme 334, le Centre Pompidou Metz, et l'Institut de recherche et de coordination acoustique/musique (IRCAM).
 
@@ -2652,7 +2575,6 @@ Le Centre poursuivra également en 2020 les efforts engagés afin de maîtriser 
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Patrimoines Programme n° 175 OPÉRATEURS PLF 2020 -->
 
 En PLF 2020, la subvention pour charges de service public est en reconduction par rapport à la LFI 2019 (70 171 k€).
 
@@ -2682,7 +2604,6 @@ En PLF 2020, le plafond des emplois rémunérés par l’opérateur, en reconduc
 Placé sous la double tutelle du ministre chargé de l'Enseignement supérieur, de la recherche et de l’innovation, et du ministère chargé de la Culture, qui le financent à parité, l’établissement public du musée du quai Branly-Jacques Chirac est chargé de donner leur juste place, dans les institutions muséographiques et scientifiques françaises, aux collections nationales d’œuvres représentatives des arts et des civilisations d'Afrique, d'Asie, d'Océanie et des Amériques et aux connaissances scientifiques qui s'y rapportent.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2020 OPÉRATEURS Programme n° 175 Patrimoines 85 -->
 
 Dans ce but, il conçoit, réalise et gère un ensemble culturel original à caractère muséologique et scientifique, chargé de conserver et de présenter au public des biens culturels représentatifs des arts et des civilisations d'Afrique, d'Asie, d'Océanie et des Amériques, de développer la recherche fondamentale et appliquée, d'expertiser, de rassembler, d'enseigner, de valoriser et de diffuser des connaissances relatives à ces arts, aux sociétés et civilisations qui les ont produits ou qui en sont les héritières, et de participer à l'effort national et international de préservation du patrimoine matériel et immatériel de ces sociétés.
 
@@ -2726,7 +2647,6 @@ En outre, le musée engagera en 2020 un programme de documentation des provenanc
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Patrimoines Programme n° 175 OPÉRATEURS PLF 2020 -->
 
 En PLF 2020, la subvention pour charges de service public (22 659 k€) et la dotation en fonds propres (285 k€) versées par le programme 175 « Patrimoines » sont en reconduction par rapport à 2019.
 
@@ -2757,7 +2677,6 @@ Les missions de l’établissement public du château, du musée et du domaine n
 - conserver, protéger, restaurer pour le compte de l'État et présenter au public le domaine national de Versailles et ses dépendances, les châteaux de Versailles et de Trianon et leurs collections, inscrits par l'UNESCO sur la liste du patrimoine mondial de l'humanité, ainsi que le domaine national de Marly ;
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2020 OPÉRATEURS Programme n° 175 Patrimoines 87 -->
 
 - contribuer à l'enrichissement des collections nationales par l'acquisition de biens culturels, pour le compte de l'État, à titre onéreux ou gratuit ;
 
@@ -2803,7 +2722,6 @@ L’EPV continuera en 2020 la restauration de la Chapelle royale, financée par 
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Patrimoines Programme n° 175 OPÉRATEURS PLF 2020 -->
 
 En PLF 2020, la subvention pour charges de service public augmente de 35 197 k€ dont :
 
@@ -2845,7 +2763,6 @@ Témoin de huit siècles d’histoire de France, le château présente des déco
 Les missions principales de l’établissement sont de conserver, restaurer, gérer, mettre en valeur et présenter au public le domaine, le château et les biens culturels faisant partie des collections dont il a la garde. L’établissement contribue à l’enrichissement des collections nationales par l'acquisition de biens culturels, pour le compte de l'Etat, à titre onéreux ou gratuit. Il veille au développement de la fréquentation du château et du domaine et assure l'accueil du public le plus large. Il favorise la connaissance du château, de ses collections et des jardins, et en assure l'étude scientifique. Il concourt à l’éducation, à la formation et à la recherche dans les domaines de l’histoire, de l'histoire de l’art de la muséographie, de la musique et des autres arts de la scène. Il organise des spectacles (notamment musicaux, de théâtre ou de danse) dans le château, le musée et le domaine.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2020 OPÉRATEURS Programme n° 175 Patrimoines 89 -->
 
 ### Gouvernance et pilotage stratégique
 
@@ -2883,7 +2800,6 @@ L’établissement poursuivra la mise en œuvre du schéma directeur de rénovat
 En PLF 2020, la subvention pour charges de service public (2 694 k€) et la dotation en fonds propres (12 002 k€ en AE et 11 002 k€ en CP) sont en reconduction par rapport à 2019.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Patrimoines Programme n° 175 OPÉRATEURS PLF 2020 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -2923,7 +2839,6 @@ L’établissement dispose d’un contrat de performance couvrant la période 20
 Le schéma pluriannuel de stratégie immobilière (2019-2023) a été approuvé au conseil d’administration du 15 mars 2019.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2020 OPÉRATEURS Programme n° 175 Patrimoines 91 -->
 
 L’établissement est doté d’un plan d’action achat pour l’année 2018 et a présenté les bases d’un plan d’action triennal pour la période 2019-2021.
 
@@ -2969,7 +2884,6 @@ Les enjeux de l’année 2020 seront les suivants :
 En PLF 2020, le niveau des subventions pour charges de service public (79 500 k€ en AE = CP sur le programme 175 « Patrimoines » et 489 k€ en AE = CP sur le programme 186 « Recherche culturelle et culture scientifique ») et de la dotation en fonds propres (1 600 k€ en AE = CP) est reconduit par rapport à 2019.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Patrimoines Programme n° 175 OPÉRATEURS PLF 2020 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -3009,7 +2923,6 @@ En PLF 2020, le niveau des subventions pour charges de service public (79 500 k
 En PLF 2020, la subvention pour charges de service public (15 170 k€) et la dotation en fonds propres (1 155 k€) sont en reconduction par rapport à 2019.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2020 OPÉRATEURS Programme n° 175 Patrimoines 93 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -3048,7 +2961,6 @@ Le projet scientifique et culturel du MuCEM a été adopté par la commission sc
 Le musée dispose d’un contrat d’objectifs et de performance 2017-2019 approuvé par le conseil d’administration du 20 novembre 2017.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Patrimoines Programme n° 175 OPÉRATEURS PLF 2020 -->
 
 Un plan d'action achats et un point d’étape sur l’élaboration de la stratégie numérique ont été présentés au conseil d'administration du 12 mars 2018.
 
@@ -3084,7 +2996,6 @@ En PLF 2020, la subvention pour charges de service public diminue de 110 k€ à
 La dotation en fonds propres (381 k€) est en reconduction par rapport à 2019.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2020 OPÉRATEURS Programme n° 175 Patrimoines 95 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -3126,7 +3037,6 @@ Le projet scientifique et culturel a fait l’objet d’une validation par le co
 L’établissement dispose d’un contrat d’objectifs et de performance couvrant la période 2018-2021.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Patrimoines Programme n° 175 OPÉRATEURS PLF 2020 -->
 
 Depuis 2013, un plan d'action achat est présenté chaque année au conseil d'administration de l'établissement.
 
@@ -3168,7 +3078,6 @@ En PLF 2020, la subvention pour charges de service public augmente de 26 024 k�
 - + 2 254 k€ afin de compenser le surcoût induit par la mise en œuvre de la déconcentration des actes de gestion relatifs aux personnels actuellement rémunérés par le ministère (notamment assujettissement à la taxe sur les salaires) ;
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2020 OPÉRATEURS Programme n° 175 Patrimoines 97 -->
 
 - + 10 k€ dans le cadre de la mise en œuvre du plan de rattrapage indemnitaire ministériel concernant les agents titulaires affectés dans l’établissement.
 
@@ -3212,7 +3121,6 @@ L’établissement dispose d’un contrat de performance pour la période 2015-2
 Le musée du Louvre présente annuellement un bilan et un plan d’action achats.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Patrimoines Programme n° 175 OPÉRATEURS PLF 2020 -->
 
 Le schéma pluriannuel de stratégie immobilière (SPSI) 2018-2023 a été approuvé lors du conseil d’administration du 26 juin 2019.
 
@@ -3244,7 +3152,6 @@ Par ailleurs, en 2020 sera opéré le transfert des œuvres situées dans les r�
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2020 OPÉRATEURS Programme n° 175 Patrimoines 99 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -3289,7 +3196,6 @@ En PLF 2020, la subvention pour charges de service public est ajustée à la bai
 La dotation en fonds propres (1 165 k€) est reconduite.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Patrimoines Programme n° 175 OPÉRATEURS PLF 2020 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -3335,7 +3241,6 @@ A la suite de la titularisation de quatre agents en 2019 dans le cadre du dispos
 En PLF 2020, la subvention pour charges de service public et la dotation en fonds propres sont en reconduction par rapport à 2019. Elles s’élèvent respectivement à 789 k€ et 50 k€.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2020 OPÉRATEURS Programme n° 175 Patrimoines 101 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -3380,7 +3285,6 @@ Le plafond des emplois rémunérés par l’opérateur est fixé à 4 ETPT, en r
 En PLF 2020, la subvention pour charges de service public (3 609 k€) est reconduite par rapport à 2019, de même que la dotation en fonds propres (288 k€).
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Patrimoines Programme n° 175 OPÉRATEURS PLF 2020 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -3431,7 +3335,6 @@ La présidence de l’établissement est assurée par Chris Dercon qui a pris se
 L’établissement dispose d’un contrat d’objectifs et de performance couvrant la période 2017-2020, approuvé par le conseil d'administration du 29 juin 2017. Il présente annuellement un plan d’action et un bilan de sa politique d’achats en conseil d’administration.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2020 OPÉRATEURS Programme n° 175 Patrimoines 103 -->
 
 Le premier schéma pluriannuel de stratégie immobilière (SPSI) de l’établissement a été présenté au conseil d’administration du 13 décembre 2012. Il a vocation à être renouvelé dans le cadre de la démarche transversale pilotée par la direction de l’immobilier de l’État (DIE).
 
@@ -3475,7 +3378,6 @@ L’établissement poursuivra en 2020 sa politique de maîtrise des dépenses et
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Patrimoines Programme n° 175 OPÉRATEURS PLF 2020 -->
 
 En PLF 2020, la subvention pour charges de service public (21 681 k€ en AE = CP) est en reconduction par rapport à 2019.
 
@@ -3513,7 +3415,6 @@ Le plafond des emplois rémunérés par l’établissement enregistre une diminu
 Depuis le 1er janvier 2012 (décret n°2011-2008 du 28 décembre 2011), le Musée national de l'histoire de l'immigration (ancienne Cité nationale de l’histoire de l’immigration) et l’Aquarium tropical ont été réunis dans un établissement culturel public de l’État.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2020 OPÉRATEURS Programme n° 175 Patrimoines 105 -->
 
 L’Etablissement public du Palais de la Porte Dorée est chargé de développer chacun des deux projets scientifiques et culturels des structures qui le composent et de mettre en valeur l’ensemble patrimonial du Palais de la Porte Dorée.
 
@@ -3550,7 +3451,6 @@ La programmation de l’établissement sera complétée par la réédition de pl
 Afin de sécuriser le niveau de ses ressources financières en cette année atypique, du fait de la fermeture au public de nombreux espaces pour cause de travaux, l’établissement prévoit d’appliquer une tarification spécifique à l’année 2020, qui sera présentée en conseil d’administration.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Patrimoines Programme n° 175 OPÉRATEURS PLF 2020 -->
 
 <!-- tableau id=p106-t178 pages=106 -->
 - **Titre** : FINANCEMENT DE L'ÉTAT
@@ -3603,14 +3503,12 @@ La dotation en fonds propres (650 k€) est en reconduction par rapport à 2019.
 En PLF 2020, le plafond des emplois rémunérés par l’opérateur et le plafond des emplois rémunérés par l’Etat sont en reconduction. Ils font néanmoins l’objet de deux transferts :
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2020 OPÉRATEURS Programme n° 175 Patrimoines 107 -->
 
 - à la suite de la titularisation de trois agents dans le cadre du dispositif Sauvadet, 3 ETPT sont transférés du plafond T3 vers le plafond T2 ;
 
 - inversement, 3 ETPT correspondant à des agents contractuels sont transférés du plafond T2 vers le plafond T3.
 
 <!-- p. 109 -->
-<!-- entete-page: PROGRAMME 131 -->
 
 # Création
 
@@ -3629,7 +3527,6 @@ En PLF 2020, le plafond des emplois rémunérés par l’opérateur et le plafon
 <!-- /sommaire -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Création Programme n° 131 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3670,7 +3567,6 @@ De nouveaux dispositifs d’insertion professionnelle seront développés et une
 La professionnalisation des carrières se pose également en matière d’égalité professionnelle entre les femmes et les hommes. Le ministère s’est engagé de façon concrète dans la mise en œuvre de la parité avec l’adoption d’une feuille de route sur l’égalité femmes / hommes débattue au sein du comité ministériel pour l’égalité dans la culture et la communication. Actualisée pour la période 2019-2022, cette feuille de route propose un ensemble de mesures pour lutter contre les stéréotypes auprès des plus jeunes dans la formation artistique, pour faire progresser la part des femmes à la tête et dans la programmation des institutions de la création artistique et pour mobiliser pleinement les établissements d’enseignement supérieur sur le sujet.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE Programme n° 131 Création 111 -->
 
 Le programme 131 a par ailleurs été retenu comme programme expérimentateur pour tester la mise en place d’un budget intégrant l’égalité (BIE). Un indicateur composite a été créé afin de mesurer la progression de l’égalité entre les femmes et les hommes dans le secteur de la création artistique. Il permettra de contribuer à l’évaluation en matière d’égalité entre les sexe des subventions de l’Etat versées aux opérateurs et labels relevant de la DGCA.
 
@@ -3701,7 +3597,6 @@ Le soutien aux entreprises de la création (métiers d'art, arts appliqués, des
 ### La présence des artistes et des œuvres sera renforcée sur l’ensemble du territoire en poursuivant la labellisation de structures de la création et en développant la mise en réseau des différents acteurs de la création. A cet égard, la
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Création Programme n° 131 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 politique de développement des contrats de filière régionaux de musiques actuelles sera poursuivie, de même que la généralisation des « schémas d’orientation pour le développement des arts visuels » (SODAVI). L’action des directions régionales des affaires culturelles sera renforcée dans l’instruction et la prise des décisions pour rapprocher le ministère des citoyens et des usagers. La poursuite du chantier de déconcentration des procédures et des crédits viendra accroître la proximité avec les territoires. En application des deux circulaires du Premier ministre du 5 juin et du 12 juin 2019 la première relative à la transformation des administrations centrales et aux nouvelles méthodes de travail et la seconde portant sur à la mise en œuvre de la réforme de l’organisation territoriale de l’Etat, 8,5  M€ en en AE et en CP sont ainsi transférés au PLF 2020 des crédits centraux aux crédits déconcentrés, par redéploiement par rapport à 2019.
 
@@ -3730,7 +3625,6 @@ La mise en œuvre de la politique en faveur de la création s’appuie sur :
 - un réseau dense de structures de création et de diffusion sur l’ensemble du territoire, financé en partenariat avec les collectivités territoriales (structures labellisées et création indépendante, compagnies, ensembles).
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE Programme n° 131 Création 113 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3755,7 +3649,6 @@ La mise en œuvre de la politique en faveur de la création s’appuie sur :
 ### INDICATEUR Intensité de représentation et de diffusion des spectacles
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Création Programme n° 131 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3802,7 +3695,6 @@ Cette activité de création doit cependant être conciliée, dans le cadre du p
 La prévision 2020 est fixée à plus de 42% de créations dans la programmation au regard du résultat observé en 2018 (supérieur à 44 %) pour maintenir l’effort en faveur du soutien à la création. Cet effort devant être cependant articulé avec l’importance de diffuser également plus longtemps les œuvres, la prévision 2020 ne progresse que d’un seul point par rapport à la prévision actualisée 2019.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 131 Création 115 -->
 
 ### OBJECTIF
 
@@ -3854,7 +3746,6 @@ Concernant le premier sous-indicateur, le nouveau mode de calcul établit le niv
 Par ailleurs, les structures sont encouragées à développer la part de l’autofinancement au sein de leurs recettes, notamment en recherchant de nouveaux mécènes, afin d’améliorer leur taux de ressources propres. Cependant, certains établissements connaissent des difficultés à mobiliser de nouvelles ressources et ce pour plusieurs raisons : la nécessité de ne pas pratiquer de trop fortes hausses de tarifs pour continuer de satisfaire aux objectifs de démocratisation culturelle, une mobilisation moins aisée du mécénat dans le secteur de la création, un plafonnement de la fréquentation et, enfin, des difficultés croissantes à lever des recettes de coproductions extérieures du fait des contraintes pesant sur les budgets artistiques des structures de production et de diffusion.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Création Programme n° 131 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 La prévision supérieure à 42% fixée au PAP 2019 est légèrement révisée à la hausse au regard du résultat observé en 2018 (plus de 43%). L’indicateur est porté à +50% par l’Opéra national de Paris et des leviers ont été identifiés pour atteindre la prévision 2020 : effort supplémentaire en matière de mécénat et révision de la politique tarifaire, sous réserve à ce stade des orientations qui pourront être prises par la nouvelle direction de l’établissement.
 
@@ -3898,7 +3789,6 @@ Dans le secteur des arts visuels, les acquisitions des FRAC sont cofinancées pa
 Avec l’ouverture des FRAC dits « de nouvelle génération » (création d'équipements réunissant sur un même site des réserves adaptées à la conservation, au développement et à une meilleure circulation des collections et des espaces dédiés aux expositions, à la médiation et aux événements), les dépenses de fonctionnement des structures augmentent plus vite que les budgets d’acquisition, venant réduire par conséquent la part relative des acquisitions. Le projet de déménagement du CNAP vient par ailleurs accroître les dépenses de fonctionnement au détriment des commandes artistiques.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 131 Création 117 -->
 
 La prévision 2020 est revue à la baisse par rapport à celle initialement fixée au PAP 2019, au regard de la diminution enregistrée en 2018.
 
@@ -3947,7 +3837,6 @@ N1 = nombre de places vendues dans le cadre du tarif "public jeune" pour la sais
 N2 =nombre total de places vendues au siège des lieux de spectacles subventionnés de la saison n-1 / n.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Création Programme n° 131 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 4e ligne : N1 = Nombre cumulé de visiteurs dans les murs et hors les murs des lieux de création et de diffusion des arts plastiques subventionnés de l’année civile n.
 
@@ -3984,7 +3873,6 @@ Dans le secteur des arts visuels, la prévision 2020 est fixée à 16,5%, au-des
 La France est aujourd’hui bien équipée en lieux de diffusion. En partenariat avec les collectivités territoriales, l’État doit veiller à ce que le public bénéficie d'une offre de spectacles diversifiée, sur l'ensemble du territoire, fidèle à la vitalité de la création, dans un contexte de concentration accrue de l’offre et des opérateurs culturels. Les indicateurs retenus permettent d’évaluer l’irrigation territoriale des institutions subventionnées ainsi que le niveau de diffusion et de représentation des œuvres produites dans le secteur du spectacle vivant.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 131 Création 119 -->
 
 ### INDICATEUR Effort de diffusion territoriale
 
@@ -4040,7 +3928,6 @@ Le second sous-indicateur mesure et évalue la capacité des FRAC à remplir deu
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Création Programme n° 131 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Précisions méthodologiques
 
@@ -4063,7 +3950,6 @@ L’indicateur mesure la durée d’exploitation moyenne des spectacles sur une 
 L’augmentation du nombre moyen de représentations observé en 2018 doit encore être confirmée dans les années à venir, d’où une prévision 2020 fixée légèrement au-dessus de la cible à 3,4 représentations par spectacle au siège. Les CDN et SN portent 90 % de l’indicateur et devront fournir l’essentiel de l’effort.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 131 Création 121 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4092,7 +3978,6 @@ L’augmentation du nombre moyen de représentations observé en 2018 doit encor
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Création Programme n° 131 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -4117,7 +4002,6 @@ L’augmentation du nombre moyen de représentations observé en 2018 doit encor
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 131 Création 123 -->
 
 <!-- tableau id=p123-t226 pages=123 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -4140,7 +4024,6 @@ L’augmentation du nombre moyen de représentations observé en 2018 doit encor
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Création Programme n° 131 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ### DÉPENSES FISCALES
 
@@ -4176,7 +4059,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 131 Création 125 -->
 
 <!-- tableau id=p125-t597 pages=125-126 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
@@ -4192,10 +4074,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Création Programme n° 131 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 127 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4234,7 +4114,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p128-t136 pages=128 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -4267,7 +4146,6 @@ Le solde des transferts sortant dans le programme concerne :
 495 000 € en AE et en CP sont transférés vers les crédits du programme 334 « Livres et industries culturelles » de la mission Médias, livre et industries culturelles au titre de la création du Centre national de la musique.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 129 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -4313,14 +4191,12 @@ Sur l’action 02, 0,2 M€ en CP est prévu pour solder les opérations de la 
 [^16]: 16 000 000 24 539 258
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Sur l’action 01, 14,60 M€ en AE et 13,1 M€ en CP sont prévus pour permettre à l’État d’accompagner des projets d’investissements structurants en région avec la finalisation des travaux de la scène nationale de Bourges en région Centre – Val de Loire et du Phénix à Valenciennes dans les Hauts de France ou encore la construction d’une salle mutualisée pour le centre chorégraphique national et la scène nationale du Havre en Normandie, ainsi que la réhabilitation de la scène nationale le Quartz à Brest en Bretagne ou le second lieu de diffusion de la scène nationale LU à Nantes en Pays de la Loire.
 
 Sur l’action 02, 3,0 M€ en AE et 1,9 M€ en CP sont prévus afin de poursuivre les opérations du centre régional de la photographie de Douchy-les-Mines dans les Hauts-de-France, pour l’implantation du FRAC de Limoges en cœur de ville en Nouvelle Aquitaine et l’installation des réserves du FRAC Île-de-France à Romainville.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 131 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
@@ -4357,14 +4233,12 @@ Aussi, sur une estimation des engagements non couverts par des paiements au 31 d
 Pour ce qui concerne les crédits centraux, les CP demandés au titre d’AE d’années antérieures concernent principalement les grands projets d’investissement du programme (cf. ci-dessus) ainsi que les importantes opérations d’investissement du Mobilier National (1,8 M€) dont celles menées sur son site de Lodève.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Pour ce qui concerne les crédits d’investissement déconcentrés, on estime qu’en moyenne, près de 60 % des CP consommés sur une année correspondent à l’apurement des AE engagées sur les années antérieures.
 
 En 2020, 48 % des restes à payer en région concernent des investissements financés dans le cadre de CPER.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 133 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4394,7 +4268,6 @@ En termes de diffusion, le maillage du territoire par des réseaux de référenc
 Le ministère intervient également dans le champ du spectacle vivant par l’adaptation du cadre législatif et réglementaire national, le cas échéant en application de normes européennes ou internationales : règles de la propriété littéraire et artistique, transposition de la directive européenne sur l’harmonisation de certains aspects du droit d’auteur et des droits voisins dans la société de l’information, transposition de la directive dite « services », etc.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p134-t152 pages=134 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4443,7 +4316,6 @@ Les dépenses de fonctionnement s’élèvent à 274,39 M€ en AE et en CP et 
 Deux établissements ne sont plus opérateurs du programme : l’Orchestre de Paris intégré à la Cité de la musique – Philharmonie de Paris depuis le 1er janvier 2019 et le Centre national de la chanson, des variétés et du jazz (CNV) dont les missions seront reprises par le Centre national de musique sur le programme 334 Livre et industries culturelles de la mission Médias, livre et industries culturelles à compter du 1er janvier 2020.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 135 -->
 
 À périmètre constant, les dotations des opérateurs du programme sont en hausse de 1 M€ en AE et en CP par rapport à 2019 :
 
@@ -4496,7 +4368,6 @@ Les crédits nécessaires en 2020 pour cette opération sont estimés à 22,5 M
 ### Centre national de la danse (CND)
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 L’opération de réfection des façades en béton est prioritaire malgré les interventions qui ont pu prévenir les risques de chutes de béton au droit du bâtiment (par sécurité, des filets restent posés sur toutes les surfaces abîmées).
 
@@ -4539,7 +4410,6 @@ Les dépenses d’intervention représentent près de 55 % des dépenses de l�
 Les transferts aux ménages concernent uniquement les crédits d’administration centrale relatifs aux aides à l’écriture d’œuvres musicales.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 137 -->
 
 ### Transferts aux entreprises : 85,87 M€ en AE et 86,76 M€ en CP
 
@@ -4588,7 +4458,6 @@ AE=CP
 Aides à la création et aux nouvelles écritures 3 722 000
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p138-t114 pages=138 -->
 |  |  |
@@ -4633,7 +4502,6 @@ Ces crédits portent également la subvention versée à l’association pour le
 Par ailleurs, l’Office national de diffusion artistique (ONDA) est soutenu à hauteur de 3,8  M€ au titre de sa mission de diffusion des œuvres théâtrales, musicales et chorégraphiques sur le territoire national et de médiateur entre professionnels français et étrangers dans le cadre européen.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 139 -->
 
 ### Recherche, ressource et valorisation du patrimoine du spectacle vivant (11,69 M€ en AE et en CP)
 
@@ -4674,7 +4542,6 @@ Les opérations conduites par l’association pour le soutien du théâtre priv�
 Une enveloppe globalisée de 1,27 M€ en AE et en CP est prévue pour soutenir les besoins d’équipement les plus urgents des lieux subventionnés en administration centrale : mise en sécurité et accessibilité, renouvellement et remise à niveau des équipements en lien avec la ville de Paris pour des établissements comme les théâtres du site de la Cartoucherie de Vincennes, l’aménagement de nouveaux locaux pour le Théâtre Ouvert, la poursuite de travaux de mise à niveau de la Chartreuse à Villeneuve-lez-Avignon, les travaux de la bibliothèque Mahler ou le parc instrumental de l’ensemble inter contemporain.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### 3) Crédits déconcentrés – intervention – fonctionnement : 325,25 M€ en AE et en CP
 
@@ -4683,7 +4550,6 @@ Les crédits déconcentrés d’intervention en fonctionnement sont consacrés a
 Les crédits d’intervention déconcentrés en fonctionnement de l’action 01 se répartissent comme suit :
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Des moyens complémentaires à hauteur de 1,91 M€ en AE et en CP viendront accompagner et consolider les structures labellisées existantes par un renforcement des marges artistiques et financer les labellisations en cours.
 
@@ -4712,7 +4578,6 @@ Ce dispositif de soutien intègre également les ateliers de fabrique artistique
 Les aides aux équipes et ensembles artistiques indépendantes dans les domaines du théâtre, de la musique et de la danse ont été actualisées par le décret n°2015-641 du 8 juin 2015 relatif à l’attribution des aides déconcentrées au spectacle vivant et l’arrêté du 22 décembre 2015 que précisait la circulaire ministérielle du 4 mai 2016. Ces textes sont appelés à être réformés selon des modalités en cours de définition avec les partenaires sociaux. Enfin, il convient de noter que le dispositif créé en 2016 visant au soutien des compagnies et ensembles à rayonnement national et international (CERNI) rejoint le droit commun dès le 1er janvier 2020.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 143 -->
 
 #### Les festivals
 
@@ -4753,7 +4618,6 @@ Il est à noter que les crédits CPER concernant les territoires ultra-marins so
 Ces crédits permettront de financer des opérations ayant fait l’objet d’engagements de tous les partenaires publics. Il s’agira principalement de soutenir des opérations de réhabilitation ou des mises en sécurité telles que le centre chorégraphique national de Tours en région Centre-Val de Loire, La Maison de la danse à Lyon en Auvergne Rhône-Alpes ou le centre des arts de Papeete.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
@@ -4799,7 +4663,6 @@ En matière de soutien aux créateurs, la politique du ministère de la Culture 
 Aux côtés de la procédure de la « commande publique » d’œuvres d'art, la politique dite du « 1 % artistique » constitue un instrument essentiel du développement de projets artistiques dans les lieux publics. Le ministère veille ainsi au respect de l’obligation réglementaire par les maîtres d'ouvrages publics qui y sont soumis, à la promotion du dispositif, et en assure l’observation sur le plan national. Il accompagne aussi les initiatives privées qui rendent possible la présence des œuvres dans l’espace public (Nouveaux commanditaires, 1 immeuble, 1 œuvre).
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 145 -->
 
 Afin de favoriser la diffusion de la création sur tout le territoire, le ministère concourt avec les collectivités territoriales au développement et à la diversité des lieux de présentation, d’acquisition et de production d’œuvres plastiques contemporaines en soutenant en région 50 centres d’art contemporain, 22 FRAC, des lieux de résidences, des ateliers de fabrique artistique (AFA) etc. La politique de labellisation inscrite dans la loi relative à la liberté de la création, à l’architecture et au patrimoine permet de renforcer la structuration de ces réseaux qui favorisent l’accès du plus large public aux œuvres présentant les formes actuelles des arts visuels.
 
@@ -4834,7 +4697,6 @@ Les dépenses de fonctionnement s’élèvent à 16,66 M€ en AE et 15,97 M�
 #### Dépenses de fonctionnement autres que celles de personnel : 4,99 M€ en AE et 4,30 M€ en CP
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Ces crédits correspondent à la dotation de fonctionnement du service à compétence nationale (SCN) du Mobilier national et des Manufactures des Gobelins, Beauvais et de la Savonnerie.
 
@@ -4877,7 +4739,6 @@ DÉPENSES D’INVESTISSEMENT
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 147 -->
 
 #### Investissement entretien des bâtiments
 
@@ -4926,7 +4787,6 @@ Les transferts aux ménages correspondent aux crédits déconcentrés alloués a
 Les transferts aux entreprises portent sur les crédits centraux relatifs à la dotation de la société en charge du Palais de Tokyo, au fonds de soutien aux galeries ainsi que sur des projets réalisés dans le cadre de la commande publique déconcentrée.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 #### Transferts aux collectivités territoriales : 5,87 M€ en AE et 6,45 M€ en CP
 
@@ -4972,7 +4832,6 @@ PLF 2020 des crédits centraux aux crédits déconcentrés de l’action 02. Ces
 Au-delà du financement des Fonds de garantie pour les industries culturelles et créatives, ces crédits permettent de mettre en place des dispositifs de soutien aux entreprises de la création. L’objectif de ces actions est de maintenir une diversité de l’offre et le développement du tissu de galeries indépendantes en capacité de promouvoir la scène artistique française, notamment à l'international. Ils ont vocation à renforcer l’économie de ces secteurs. Les grandes manifestations, ainsi que les actions de valorisation et de promotion de la scène française sont financées dans le cadre de cette dotation.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 149 -->
 
 Ces crédits contribuent également à développer les liens avec le monde de l’entreprise. À ce titre, 0,13 M€ permet de reconduire le dispositif « Résidence en entreprise » et de promouvoir le programme « Un immeuble, une œuvre » par lequel des promoteurs immobiliers signataires de la charte éponyme s’engagent à commander ou acquérir une œuvre d’art auprès d’un artiste pour tout programme d’immeuble à construire ou à rénover.
 
@@ -5005,7 +4864,6 @@ Le design et la mode représentent des enjeux culturels et économiques forts. T
 À ce titre, le ministère de la culture, en lien avec le ministère de l'économie et des finances et les professionnels du secteur a mis en place le forum de la mode, dont la quatrième édition a lieu en décembre 2019 et les assises du design en décembre 2019
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p150-t147 pages=150 -->
 - **Titre** : 2) Crédits centraux – intervention – investissement : 4,20 M€ en en AE et en CP
@@ -5033,7 +4891,6 @@ Enfin une enveloppe de 0,75 M€ en en AE et en CP est destinée à soutenir le
 Les crédits d’intervention déconcentrés en fonctionnement de l’action 02 se répartissent comme suit :
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 151 -->
 
 #### Les labels (15,01 M€)
 
@@ -5062,7 +4919,6 @@ Ces dispositifs visent à territorialiser les politiques publiques dans ce secte
 L’action en faveur de la photographie est également menée en DRAC avec la consolidation des moyens pour les lieux de photographies et la mise en œuvre d’un programme expérimental de résidences intitulé « Capsules ».
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### 4) Crédits déconcentrés – intervention – investissement : 7,33 M€ en AE et 5,47 M€ en CP
 
@@ -5101,7 +4957,6 @@ En reconduction par rapport à 2019, les dépenses d’opérations financières 
 Concernant le CNAP, la dotation en fonds propres correspond d’une part au budget d’acquisitions d’œuvres de l’établissement pour un montant de 2,25 M€ et d’autre part à l’enveloppe d’équipement courant pour 0,3 M€.
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 153 -->
 
 ### ACTION n° 06 4,5%
 
@@ -5141,7 +4996,6 @@ Le ministère intervient dans la structuration de la profession dans le domaine 
 Les aides aux organismes professionnels et syndicaux contribuent à la structuration professionnelle du secteur notamment par leur participation aux instances de dialogue social (Conseil national des professions du spectacle) et par le rôle de conseil juridique, économique, social et culturel envers leurs adhérents.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Le ministère accompagne la structuration des différentes professions également dans le champ des arts visuels, en soutenant les associations professionnelles. L’amélioration des conditions d’exercice des professions artistiques est une des priorités visant à permettre une plus grande sécurité des rémunérations, des conditions d’activité et des situations sociales et fiscales des professionnels du monde de l'art. Ces questions sont l’objet des concertations en cours depuis juin 2018 avec les professionnels des arts visuels et seront l’objet du Conseil national des professions des arts visuels installée le 18 juin 2019. L'action du ministère porte aussi sur les questions relatives aux statuts des créateurs et à la reconnaissance des professions. Le ministère a confié une mission à Bruno Racine sur la place des artistes auteurs dans la société et dont les conclusions seront rendues en novembre 2019. Le ministère favorise par ailleurs la structuration des relations entre les créateurs et leurs diffuseurs par son soutien aux organisations professionnelles dans leur travail d’information et de conseil et dans l’élaboration d’outils de professionnalisation favorisant l’instauration de relations contractuelles équilibrées.
 
@@ -5184,7 +5038,6 @@ La mise en place de cette mesure pérenne est rendue possible par le transfert d
 Il s’agit d’une véritable amélioration du versement de l’aide pour l’ensemble des artistes-auteurs qui en bénéficieront de manière automatique et contemporaine alors qu’en 2018 et 2019 la mesure était versée sous réserve d’une manifestation de leur part (envoi d’un relevé d’identité bancaire et, le cas échéant, de pièces justificatives).
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 155 -->
 
 #### Transferts aux autres collectivités : 20,02 M€ en AE et 20,02 M€ en CP
 
@@ -5221,7 +5074,6 @@ Le nouveau dispositif qui entrera en vigueur le 1er octobre 2019 répondra à un
 - Le reste du dispositif demeure inchangé, à savoir la mesure 9 (Dispositif de soutien à l’emploi dans le secteur de l’édition phonographique (ADEP) (décret n°2017-1046 du 10 mai 2017) qui favorise l’emploi dans le secteur de l’édition phonographique, la mesure 5 (Aide à la garde de jeunes enfants pour les artistes et les techniciens intermittents du spectacle (AGEDATI), ainsi que l’Accord EDEC signé le 30 septembre 2018 qui constituent des mesures surtout d’accompagnement pour favoriser l’emploi, et la mesure 7 (Dispositif de soutien dans le secteur des cafés-culture (cafés et restaurants) qui tend à soutenir l’organisation de spectacles vivants dans les établissements appliquant la convention collective des HCR.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Par convention de mandat de gestion, l’agence de services et paiement (ASP) gère les mesures actuelles 1, 2, 3, 4, 8 et 9. Le GIP Café Culture gère la mesure 7 et AUDIENS gère la mesure 5.
 
@@ -5234,7 +5086,6 @@ Les aides aux organismes professionnels et syndicaux sont au bénéfice de toute
 - pour les arts visuels : Fédération des réseaux d’artistes auteurs plasticiens, structures associatives « ressources » telles que le congrès interprofessionnel de l’art contemporain (CIPAC), l’association nationale des arts de la mode, les associations PLATFORM pour les FRAC ou DCA (association française de développement des centres d’art).
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 157 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -5296,7 +5147,6 @@ Les aides aux organismes professionnels et syndicaux sont au bénéfice de toute
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 La caisse nationale de retraite de l’Opéra national de Paris ainsi que la caisse nationale de retraite de la Comédie-Française sont également financées en subvention pour charges de service public (catégorie 32), respectivement à hauteur de 14 403 382 € en AE=CP et 3 511 774 € en AE=CP.
 
@@ -5326,7 +5176,6 @@ La caisse nationale de retraite de l’Opéra national de Paris ainsi que la cai
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 159 -->
 
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
@@ -5348,7 +5197,6 @@ La caisse nationale de retraite de l’Opéra national de Paris ainsi que la cai
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Création Programme n° 131 OPÉRATEURS PLF 2020 -->
 
 ## OPÉRATEURS
 
@@ -5382,7 +5230,6 @@ Au PLF 2020, le niveau de la subvention pour charges de service public s’élè
 La dotation en fonds propres est également maintenue, à hauteur de 430 k€.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2020 OPÉRATEURS Programme n° 131 Création 161 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -5425,7 +5272,6 @@ Perspectives 2020
 La programmation 2019-2020 ancre dans la durée les orientations qui ont guidé le projet de la Philharmonie de Paris, nourries par l’objectif d’initier un décloisonnement dans la vie musicale, et met à l’honneur l’Orchestre de Paris intégré au début de l’année 2019. La saison 2019-2020 est marquée par les points forts suivants : l’attention apportée à la présence des femmes cheffes d’orchestre (un week-end leur sera dédié avec la finale du concours Maestra), un week-end hommage à Pierre Henry, le développement des propositions de musique à l’image (Charlie Chaplin, Danny Elfman/Tim Burton, les Dents de la mer…). L’année 2020 mettra également l’accent sur le compositeur Ludwig van Beethoven, dans le cadre du 250 e anniversaire de sa naissance.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Création Programme n° 131 OPÉRATEURS PLF 2020 -->
 
 Les musiques actuelles sont également présentes au cours de week-ends thématiques consacrés aux Rita Mitsouko, à Max Richter et à Pat Metheny. En outre, la programmation 2019-2020 comprend deux festivals : Jazz à la Villette, coproduit avec l’établissement public du parc et de la grande halle de la Villette (EPPGHV), et Days Off, qui présente les tendances des musiques actuelles.
 
@@ -5461,7 +5307,6 @@ En PLF 2020, la subvention pour charges de service public s’élève à 42 069
 La dotation en fonds propres est reconduite, à hauteur de 2 150 k€.
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2020 OPÉRATEURS Programme n° 131 Création 163 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -5513,7 +5358,6 @@ Cette évolution s’explique de la manière suivante :
 En PLF 2020, la subvention pour charges de service public versée par le programme 131 «  Création » augmente de 200 k€ par rapport à la LFI 2019, pour s’établir à 7 617 k€. Cette augmentation correspond à la pérennisation de la dotation complémentaire versée à l’opérateur en gestion depuis 2017, afin de financer des aides en faveur des professionnels de l’art contemporain.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Création Programme n° 131 OPÉRATEURS PLF 2020 -->
 
 La dotation en fonds propres est reconduite à hauteur de 2 550 k€.
 
@@ -5559,7 +5403,6 @@ Lors de la saison 2019-2020, la salle Richelieu présentera trois créations et 
 Les « Greniers des acteurs » (propositions artistiques autour d’un acteur, d’un auteur, d’un poète ou d’un maître par un comédien de la troupe) se poursuivront. La stratégie de diffusion de pièces emblématiques auprès d’un public large et non parisien se traduira par la captation de deux spectacles télévisés (La puce à l’oreille et Le malade imaginaire) et la poursuite de la collaboration avec Pathé-Live pour la diffusion dans les salles de cinéma en France et à l’étranger de quatre spectacles (La puce à l’oreille, Les fourberies de Scapin, Le petit maître corrigé et Le malade imaginaire). Deux expositions seront présentées à Richelieu : « Enluminures – Christian Lacroix/Stéphane Lavoué », ainsi que « Le cothurne et le marteau : la Comédie-Française en travaux ».
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2020 OPÉRATEURS Programme n° 131 Création 165 -->
 
 Le travail de transmission se poursuit avec l’Académie, qui accueille chaque année neuf jeunes issus des écoles supérieures d’art, qui prendront part à la création des productions de la saison 2019-2020, et présenteront en fin de saison au public une pièce travaillée tout au long de leur année de résidence.
 
@@ -5595,7 +5438,6 @@ En PLF 2020, le montant de la subvention pour charges de service public versée 
 La dotation en fonds propres est également maintenue, à hauteur de 356 k€.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Création Programme n° 131 OPÉRATEURS PLF 2020 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -5633,7 +5475,6 @@ Le plafond des emplois rémunérés par la Comédie-Française s’élève à 39
 Le montant de la subvention pour charges de service public s’établit à 3 970 k€. Il est en hausse de 100 k€ par rapport au montant voté en LFI 2019 (3 870 k€), afin de soutenir la reprise de l’activité et d’encourager les réformes structurelles mises en oeuvre.
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2020 OPÉRATEURS Programme n° 131 Création 167 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -5682,7 +5523,6 @@ En matière de propositions artistiques et culturelles, l’établissement pours
 La programmation pour la saison 2019-2020 compte plus de soixante spectacles en danse, théâtre, cirque, magie nouvelle, musique. Après «  Team Lab » en 2018 et « Toutankhamon » en 2019, la nouvelle saison accueillera une exposition consacrée à l’idéalisme et l’optimisme de la fin des années 60. La Grande Halle accueillera également l’installation de l’artiste Xavier Veilhan, Compulsory Figures. Les festivals qui rythment l’année seront de nouveau au rendez-vous : Jazz à la Villette, Pitchfork music Festival Paris, 100%, Villette sonique…
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Création Programme n° 131 OPÉRATEURS PLF 2020 -->
 
 En matière de politique immobilière, après l’achèvement en 2019 des travaux de modernisation et d’isolation acoustique du Zénith, l’année 2020 sera marquée par le démarrage de l’opération de construction du nouveau bâtiment d’exploitation du parc. Cette opération, labélisée en juillet 2019 par la conférence nationale de l’immobilier public (CNIP), doit permettre le relogement des salariés travaillant dans les locaux de la Cité Jardin.
 
@@ -5730,7 +5570,6 @@ La dotation en fonds propres est également maintenue, à hauteur de 3 300 k€.
 Le plafond des emplois rémunérés par l’EPPGHV est maintenu pour 2020, à hauteur de 207 ETPT.
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2020 OPÉRATEURS Programme n° 131 Création 169 -->
 
 ### ETABLISSEMENT PUBLIC CITÉ DE LA CÉRAMIQUE - SÈVRES ET LIMOGES
 
@@ -5779,7 +5618,6 @@ La programmation de l’année 2020 sera marquée par le deuxième volet de la s
 L’année 2020 verra aussi le lancement du centre de formation de la manufacture de Sèvres, dans la continuité des actions menées jusqu’à présent. Ainsi, à la rentrée 2019, cinq apprentis ont été accueillis dans le cadre d’une unité de formation d’apprentis en partenariat avec le rectorat.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Création Programme n° 131 OPÉRATEURS PLF 2020 -->
 
 <!-- tableau id=p170-t150 pages=170 -->
 - **Titre** : FINANCEMENT DE L'ÉTAT
@@ -5834,7 +5672,6 @@ Le décret n°2004-1232 du 20 novembre 2004, assigne au Théâtre national de l�
 Pour l'accomplissement de ces missions, le Théâtre national de l’Opéra-Comique assure la gestion artistique et financière de la salle Favart. Il poursuit une politique de collaboration avec les autres structures lyriques et musicales en France ou à l’étranger et présente également des spectacles en tournées. Afin de mener à bien des travaux de rénovation et de mise en conformité, l’Opéra-Comique a fermé ses portes du 1 er juillet 2015 au 26 avril 2017 (22 mois).
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2020 OPÉRATEURS Programme n° 131 Création 171 -->
 
 Gouvernance et pilotage stratégique
 
@@ -5872,7 +5709,6 @@ En PLF 2020, la subvention pour charges de services public est reconduite par ra
 La dotation en fonds propres est également en stabilité et s’élève à 300 k€.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Création Programme n° 131 OPÉRATEURS PLF 2020 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -5923,7 +5759,6 @@ Perspectives 2020
 L’année 2020 verra la poursuite du projet déployé par Stéphane Lissner depuis sa prise de fonction. Elle sera marquée par la programmation d’une Tétralogie de Wagner, confiée au metteur-en-scène Calixto Bieito. Un temps festivalier en fin d’année 2019 permettra de découvrir sur une semaine les quatre œuvres du cycle, qui seront à nouveau proposées au public d’avril 2020 à novembre 2020.
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2020 OPÉRATEURS Programme n° 131 Création 173 -->
 
 L’année verra également le lancement de différents chantiers d’investissement. En 2020, les efforts budgétaires seront principalement fléchés sur des travaux d’entretien et de maintenance, indispensables au fonctionnement de l’établissement. D’importantes opérations sont notamment prévues à Garnier en vue de la restauration du clos et du couvert et de la salle.
 
@@ -5975,7 +5810,6 @@ La dotation en fonds propres est également maintenue, à hauteur de 1 500 k€.
 Le plafond des emplois rémunérés par l’Opéra national de Paris est en reconduction au PLF 2020. Il s’établit à 1509 ETPT.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Création Programme n° 131 OPÉRATEURS PLF 2020 -->
 
 ### THÉÂTRE NATIONAL DE CHAILLOT
 
@@ -6019,7 +5853,6 @@ La dotation en fonds propres est également maintenue, à hauteur de 725 k€.
 Le plafond des emplois rémunérés par l’opérateur s’élève à 138 ETPT au PLF 2020. Ce niveau est en baisse d’un ETPT par rapport à la LFI 2019 (139 ETPT), correspondant à la contribution de l’opérateur à la maîtrise de l’emploi public.
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2020 OPÉRATEURS Programme n° 131 Création 175 -->
 
 ### THÉÂTRE NATIONAL DE LA COLLINE
 
@@ -6063,7 +5896,6 @@ La dotation en fonds propres est reconduite, à hauteur de 560 k€.
 En PLF 2020, le plafond des emplois rémunérés par l’opérateur s’élève à 95 ETPT, en hausse de 2 ETPT par rapport au plafond d’emplois voté en LFI 2019, afin de permettre la consolidation au régime général de deux postes d’intermittents.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Création Programme n° 131 OPÉRATEURS PLF 2020 -->
 
 ### THÉÂTRE NATIONAL DE L'ODÉON
 
@@ -6107,7 +5939,6 @@ La dotation en fonds propres est également maintenue, à hauteur de 445 k€.
 En PLF 2020, le plafond des emplois rémunérés par l’opérateur (131 ETPT) est reconduit par rapport à la LFI 2019.
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2020 OPÉRATEURS Programme n° 131 Création 177 -->
 
 ### TNS - THÉÂTRE NATIONAL DE STRASBOURG
 
@@ -6151,7 +5982,6 @@ La dotation en fonds propres est reconduite à hauteur de 400 k€.
 En PLF 2020, le plafond des emplois rémunérés par l’opérateur (97 ETPT) est en reconduction par rapport à 2019.
 
 <!-- p. 179 -->
-<!-- entete-page: PROGRAMME 224 -->
 
 # Transmission des savoirs et démocratisation de la culture
 
@@ -6170,7 +6000,6 @@ En PLF 2020, le plafond des emplois rémunérés par l’opérateur (97 ETPT) es
 <!-- /sommaire -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Transmission des savoirs et démocratisation de la culture Programme n° 224 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -6209,7 +6038,6 @@ En 2020 le ministère s’attachera à :
 - assurer le bon fonctionnement du CNESERAC, instance consultative créée par le décret n° 2017-778 du 4 mai 2017 suite au vote de la loi n° 2016-925 du 7 juillet 2016 relative à la liberté de la création, à l’architecture et au patrimoine, dite « loi LCAP » et mise en place au format plénier le 6 novembre 2018. Cette instance permettra notamment de mieux faire entendre et partager les spécificités des différents secteurs de formation et de recherche du secteur culturel et d’élaborer de façon concertée, entre administration et professionnels, des orientations stratégiques communes ;
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2020 Transmission des savoirs et démocratisation de la culture PRÉSENTATION STRATÉGIQUE Programme n° 224 181 -->
 
 - poursuivre les actions visant à renforcer la diversité sociale et culturelle des élèves de l’ESC (mise en place de classes préparatoires intégrées) et à resserrer les liens entre création, innovation et entreprise par le soutien aux étudiants en fin de parcours et aux diplômés de l’ESC à travers un accès facilité à des dispositifs tels que les ateliers de fabrication (fablab), les incubateurs, les couveuses d’entreprises, les pépinières, les espaces de co-travail (coworking) et les junior-entreprises ;
 
@@ -6232,7 +6060,6 @@ En ce qui concerne l’EAC, le ministère de la Culture renforcera son soutien a
 ### Concernant la priorité territoriale, le ministère approfondira ses efforts en direction des habitants des territoires les plus éloignés de l’offre culturelle, notamment les zones prioritaires de la politique de la ville, le milieu rural isolé et les
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Transmission des savoirs et démocratisation de la culture Programme n° 224 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 territoires ultramarins. Ainsi le ministère déploiera des projets et dispositifs en faveur de ces territoires (poursuite du déploiement des Microfolies, renforcement des partenariats entre les institutions culturelles et les quartiers politique de la ville, résidences d’artistes, multiplication des Contrats territoire lecture et des nouveaux Contrats départementaux lecture itinérance, actions hors les murs des institutions culturelles...).
 
@@ -6255,7 +6082,6 @@ Le ministère poursuivra son action dédiée aux professionnels pour les aider �
 ### L’accueil et la formation de professionnels culturels et d’artistes étrangers continueront d’être soutenus par le ministère dans l’objectif de constituer des réseaux durables et de nouvelles coopérations structurantes, gage de rayonnement
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2020 Transmission des savoirs et démocratisation de la culture PRÉSENTATION STRATÉGIQUE Programme n° 224 183 -->
 
 culturel.
 
@@ -6292,7 +6118,6 @@ Par ailleurs, le ministère poursuivra en 2020 la mise en œuvre des objectifs m
 - la dématérialisation de 100 % des démarches et procédures, des aides des usagers ainsi que le traitement de ces demandes par les agents du ministère ;
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Transmission des savoirs et démocratisation de la culture Programme n° 224 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 - la modernisation de l’environnement de travail numérique des agents du ministère, en veillant notamment à l’accessibilité de l’ensemble des outils et des applications ;
 
@@ -6323,7 +6148,6 @@ Jusqu’en 2019, le programme 224 bénéficiait des crédits permettant au minis
 ### INDICATEUR Taux d'insertion professionnelle des diplômés de l'enseignement supérieur Culture
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2020 Transmission des savoirs et démocratisation de la culture PRÉSENTATION STRATÉGIQUE Programme n° 224 185 -->
 
 ### OBJECTIF Favoriser un accès équitable à la culture notamment grâce au développement de l'éducation artistique et culturelle
 
@@ -6346,7 +6170,6 @@ Jusqu’en 2019, le programme 224 bénéficiait des crédits permettant au minis
 ### INDICATEUR Indicateur transversal d'efficience de la fonction achats
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Transmission des savoirs et démocratisation de la culture Programme n° 224 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6386,7 +6209,6 @@ Le taux d’insertion présenté ici calcule donc :
 - au numérateur : le nombre de diplômés (n-3) ayant un emploi en rapport avec la formation reçue ;
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2020 Transmission des savoirs et démocratisation de la culture OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 224 187 -->
 
 - au dénominateur : le nombre de diplômés (n-3) ayant un emploi en rapport ou non avec la formation reçue + le nombre de diplômés (n-3) en recherche d’emploi.
 
@@ -6417,7 +6239,6 @@ Dans le secteur du cinéma, le calcul de l’indicateur se base uniquement sur l
 Pour 2020 et les années suivantes, les différentes prévisions et cibles ont été revues à la hausse pour tenir compte des évolutions de croissance calculées et l’ambition d’un taux à 84% en PAP 2020.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Transmission des savoirs et démocratisation de la culture Programme n° 224 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Compte tenu de ces éléments, la prévision 2019 est actualisée à 84%. La prévision 2020 est fixée à 84 % et la cible 2021 actualisée au même niveau.
 
@@ -6468,7 +6289,6 @@ Source des données :
 - Échantillon d'écoles et de collèges représentatifs de la démographie scolaire et de la diversité des offres éducatives (pour la première enquête réalisée en 2018 : 368 collèges et 500 écoles) (perspectives : 700 collèges et 1000 écoles)
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2020 Transmission des savoirs et démocratisation de la culture OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 224 189 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -6525,7 +6345,6 @@ La politique du ministère en faveur de l’EAC vise à renforcer la capacité d
 Les actions d'EAC soutenues par le ministère bénéficient à un nombre croissant de jeunes, dépassant ainsi les objectifs fixés. Ces résultats satisfaisants résultent du renforcement de pratiques et d'actions partenariales qui peuvent prendre la forme de résidences d'artistes assorties de projets communs avec les étudiants, de jumelages, de conventions locales d'éducation artistique (CLEA), de contrats éducatifs locaux, des parcours, etc. Le ministère s’attache à promouvoir une politique éducative et culturelle globale et partagée.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Transmission des savoirs et démocratisation de la culture Programme n° 224 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### OBJECTIF
 
@@ -6571,7 +6390,6 @@ Le ministère de la Culture poursuit ses efforts de rationalisation des dépense
 <!-- /tableau -->
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2020 Transmission des savoirs et démocratisation de la culture OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 224 191 -->
 
 Précisions méthodologiques
 
@@ -6623,7 +6441,6 @@ Source des données  : sous-direction des systèmes d’information.
 Conformément aux nouvelles lignes directrices de la DINSIC, l'objectif d'équipement en postes nomades a été revu à la hausse. La cible n'est plus une stabilisation à 20 % du parc, mais à 80 % a minima. A la vitesse de renouvellement du parc informatique, soit un accroissement de 20 points par année, la cible sera atteinte en 2021. Pour tenir compte de cette évolution, la prévision est actualisée pour 2019 à 972 € et fixée à 931 € pour 2020. La cible 2021 est également actualisée à 832 €.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Transmission des savoirs et démocratisation de la culture Programme n° 224 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 L’augmentation prévue entre 2019 et 2020 est liée à la nouvelle convention Adobe, à la licence W10 entreprise pour le ministère de la Culture et aux achats d’ordinateurs portables en vue de développer le travail en mobilité.
 
@@ -6678,7 +6495,6 @@ Le taux d’emploi est en progression constante depuis la loi de 2005.
 En 2018, le ministère de la Culture a atteint son obligation d’emploi de 6 % de travailleurs handicapés, passant de 5,69 % en 2017 à 6,01 % en 2018. Cependant, compte tenu de la parution récente de nouveaux textes qui modifient les modalités de calcul de l’indicateur, une diminution du taux d’emploi direct est à prévoir.
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2020 Transmission des savoirs et démocratisation de la culture OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 224 193 -->
 
 ### INDICATEUR Indicateur transversal d'efficience de la fonction achats
 
@@ -6715,7 +6531,6 @@ Source des données  : DAE et mission achats du ministère.
 La DAE n’a pas encore fixé d’objectif pour 2019, 2020 et 2021 à ce jour pour l’ensemble des ministères. Le ministère de la Culture n’est donc pas en mesure d’indiquer les cibles en matière de gains.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Transmission des savoirs et démocratisation de la culture Programme n° 224 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -6748,7 +6563,6 @@ La DAE n’a pas encore fixé d’objectif pour 2019, 2020 et 2021 à ce jour po
 <!-- /tableau -->
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Transmission des savoirs et démocratisation de la culture Programme n° 224 195 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -6781,7 +6595,6 @@ La DAE n’a pas encore fixé d’objectif pour 2019, 2020 et 2021 à ce jour po
 <!-- /tableau -->
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Transmission des savoirs et démocratisation de la culture Programme n° 224 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- tableau id=p196-t226 pages=196 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -6809,7 +6622,6 @@ La DAE n’a pas encore fixé d’objectif pour 2019, 2020 et 2021 à ce jour po
 <!-- /tableau -->
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2020 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 197 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6862,7 +6674,6 @@ La DAE n’a pas encore fixé d’objectif pour 2019, 2020 et 2021 à ce jour po
 <!-- /tableau -->
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p198-t326 pages=198 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -6900,7 +6711,6 @@ La DAE n’a pas encore fixé d’objectif pour 2019, 2020 et 2021 à ce jour po
 - 444 000€ en AE = CP (intégralement hors CAS « Pensions ») à destination du programme 175 « Patrimoines » au titre de la consolidation du plan catégoriel des établissements publics patrimoniaux (Louvre/EPMOO/CMN) ;
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2020 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 199 -->
 
 - 456 000€ en AE = CP (intégralement hors CAS « Pensions ») à destination du programme 334 « Livre et industries culturelles » au titre de la consolidation du plan catégoriel pour l’établissement public de la Bibliothèque nationale de France ;
 
@@ -6941,7 +6751,6 @@ La DAE n’a pas encore fixé d’objectif pour 2019, 2020 et 2021 à ce jour po
 - 10 000 € en AE = CP (intégralement hors CAS « Pensions ») en provenance du programme 224 « Transmission des savoirs et démocratisation de la culture » T2 au titre de la consolidation du plan catégoriel du Conservatoire national supérieur musique et danse de Lyon (CNSMDL) ;
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - 125 000€ en AE = CP en provenance du programme 175 « Patrimoines » au titre de la création d’un établissement public de coopération culturelle (EPCC) pour le Memorial Acte Guadeloupe.
 
@@ -6985,7 +6794,6 @@ Le plafond d'emploi du ministère s'établit pour 2020 à 9 593 ETPT, en recul
 Les transferts ayant une incidence sur le plafond d'emplois sont les suivants :
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2020 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 201 -->
 
 Les transferts sortants représentent 1 176 ETPT et se décomposent de la manière suivante :
 
@@ -7045,7 +6853,6 @@ Ce quantum se décompose de la manière suivante:
 - 50 ETP supprimés du fait de la transformation de l’administration centrale (AC) ;
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - 20 ETP créés dans les DRAC du fait de la déconcentration de certaines missions programmée pour 2020 en vertu de la circulaire primo-ministérielle du 6 juin 2020 ;
 
@@ -7104,7 +6911,6 @@ La ligne « Autres » intègre notamment :
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2020 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 203 -->
 
 ### RECENSEMENT DU NOMBRE D'APPRENTIS
 
@@ -7126,7 +6932,6 @@ Nombre d'apprentis pour l'année scolaire 2019-2020 :  91
 Le taux de cotisation employeur au titre des pensions de retraite des personnels civils est fixé pour 2020 à 74,60  %, dont 0,32 % au titre du financement des allocations temporaires d'invalidité. Le montant prévisionnel de l’allocation d’aide au retour à l’emploi (ARE) est de 1,3 M€ pour 300 bénéficiaires.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ÉLÉMENTS SALARIAUX
 
@@ -7159,7 +6964,6 @@ Pour 2020, le taux de glissement vieillesse technicité (GVT) positif est évalu
 Le GVT solde s’établit à 4 402 921 euros, après prise en compte d’une économie de 2 482 801 euros liée au GVT négatif ou « effet de noria ».
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2020 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 205 -->
 
 <!-- tableau id=p205-t136 pages=205 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -7197,7 +7001,6 @@ Le financement des mesures catégorielles en faveur des agents du ministère de 
 - La poursuite du plan de rattrapage indemnitaire et les mesures de revalorisation indemnitaire afin de poursuivre la convergence entre les rémunérations des agents du ministère et ceux d’autres départements ministériels, pour un montant de 6,69 M€. L’effort 2020 sera principalement porté sur l’harmonisation ministérielle et interministérielle des socles indemnitaires, la valorisation de la mobilité, la continuation de la politique d’égalité entre les sexes et la consolidation du CIA.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p206-t136 pages=206 -->
 - **Titre** : ACTION SOCIALE - HORS TITRE 2
@@ -7216,7 +7019,6 @@ Le financement des mesures catégorielles en faveur des agents du ministère de 
 La ligne « Autres » comprend notamment le soutien aux associations du personnel et la contribution FIPHP et aménagements de poste. La ligne « prévention » comprend les honoraires médicaux, les dépenses de médecine de prévention et autres dépenses du bureau de l’action sociale et du bureau de la santé et sécurité au travail (BSST). Les « effectifs concernés » mentionnent le nombre théorique de bénéficiaires éligibles.
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2020 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 207 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -7258,7 +7060,6 @@ Les achats précédemment envisagés pour compléter l’infrastructure sont rep
 Évolution du coût et de la durée
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p208-t114 pages=208 -->
 |  | Au lancement | Actualisation | Écarts en % |
@@ -7373,7 +7174,6 @@ En 2020, plusieurs opérations au titre de la génération de contrats de plan �
 [^9]: 9 870 871 17 416 959
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2020 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 209 -->
 
 - les divers projets d’équipement en matériel numérique au service des pratiques culturelles et artistiques notamment en Guyane ;
 
@@ -7384,7 +7184,6 @@ Sur cette même période, la participation de l’État se poursuivra également
 Enfin, il est à noter qu'à ce stade, les montants d'AE et CP renseignés au 31/12/2019 sont prévisionnels et dépendent des différentes contraintes liées à la poursuite des opérations en cours.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
@@ -7420,7 +7219,6 @@ Ce chiffre est conforme à la poursuite de grandes opérations d’investissemen
 Les CP demandés au titre d’AE d’années antérieures concernent principalement des opérations déjà lancées, dont les travaux vont soit démarrer soit se poursuivre : écoles d’architecture de Marseille et de Toulouse, école d’art de Toulon Chalucet pour 1,2 M€, pôle culturel de Micheville pour 1 M€ ou encore le solde de la subvention d'investissement de l'école supérieure des beaux-arts de Nantes Métropole (ENSBANM) pour 0,8 M€, etc.
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2020 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 211 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -7454,7 +7252,6 @@ Les deux premiers niveaux du schéma Licence-Master-Doctorat sont largement adop
 - mettre en œuvre les recommandations du rapport IGAC/IGAENR sur l’impact des politiques de site sur les établissements d’enseignement supérieur Culture qu’il a soutenus depuis 2014 afin de favoriser leur rapprochement avec les communautés d'universités et établissements (ComUE) ou d’autres types de regroupement ;
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - contribuer à la structuration d’un champ académique autour des questions culturelles en alimentant les sciences sociales avec des projets mobilisateurs de recherche. Le ministère de la Culture, via son service d’études et de recherche (DEPS), finance et encadre directement des projets de recherche, sur lesquels il intervient comme coproducteur, assurant ainsi une actualisation des problématiques qu’il suit au sein de la communauté académique. Ces initiatives permettent de renouveler les forces disponibles du côté de la recherche et d’inciter la communauté à travailler sur les sujets qui font l’actualité du ministère.
 
@@ -7491,7 +7288,6 @@ Plusieurs mesures sont mises en œuvre :
 - l’éligibilité aux bourses sur critères sociaux pour les étudiantes et étudiants des classes publiques préparatoires aux écoles supérieures d’arts plastiques, d’art dramatique, de patrimoine ou de cirque ;
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2020 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 213 -->
 
 - l’élargissement de programmes égalité des chances dans les domaines de l’architecture et des arts visuels en partenariat avec des lycées de zone prioritaire ;
 
@@ -7531,7 +7327,6 @@ Les fonds de concours attendus en 2020 sur l’action 1 (5,9 M€ en AE et en C
 Les subventions versées aux établissements publics d’enseignement supérieur Culture au titre de leurs dépenses de fonctionnement courant se répartissent comme suit :
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Les moyens des établissements publics consolidés dans le cadre du PLF 2020 sont impactés par les mouvements de transfert suivants :
 
@@ -7558,7 +7353,6 @@ L’exécution avant 2020 indiquée dans les tableaux ci-dessous est prévisionn
 Les dépenses d’investissement des ENSA s’élèvent à 1 M€ en CP, destinés aux travaux de construction-réhabilitation à entreprendre sur l’école de Toulouse.
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2020 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 215 -->
 
 #### Travaux de construction-réhabilitation de l’ENSA de Toulouse (1 M€ en CP) :
 
@@ -7587,7 +7381,6 @@ Parallèlement, les travaux de sécurité et d’accessibilité tant pour l’é
 Les études du schéma directeur, issu des études préalables, mettent en lumière, au-delà des opérations de stricte urgence réglementaire financées en 2018 sur la convention cadre OPPIC, un besoin de travaux urgents de mise en sécurité des personnes à hauteur de 6 M€. Les études ont été conduites en 2019 et les travaux seront lancés à compter de 2020.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 #### Travaux de restauration des bétons sur le site de Villa Arson (0,25 M€ en AE et 0,08 M€ en CP ) :
 
@@ -7618,7 +7411,6 @@ Les travaux de remise aux normes démarrés fin 2015 se poursuivront en 2020. La
 Les dépenses d’intervention de l’action 1 s’élèvent à 88,80 M€ en AE et 87,20 M€ en CP et se répartissent de la manière suivante :
 
 <!-- p. 217 -->
-<!-- entete-page: PLF 2020 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 217 -->
 
 ### 1. Transfert aux ménages (catégorie 61) : 26,86 M€ en AE et en CP
 
@@ -7629,7 +7421,6 @@ Les bourses et aides inscrites en catégorie 61 « transferts aux ménages » 
 - les bourses sur critères sociaux (22,06 M€) versées par les CROUS aux étudiants des établissements d’enseignement supérieur relevant du ministère de la Culture : écoles d’art nationales et écoles territoriales devenues des établissements publics de coopération culturelle, écoles nationales supérieures d’architecture (ENSA), École du Louvre, conservatoires nationaux supérieurs de musique et de danse de Lyon (CNSMDL) et Paris (CNSMDP), Conservatoire national supérieur d’art dramatique (CNSAD), établissements d'enseignement supérieur du spectacle vivant habilités à délivrer les diplômes d’interprètes et/ou d’enseignants (pôles supérieurs, centres de formation des enseignants de musique et danse - CEFEDEM), École nationale supérieure de l’image et du son (ENSMIS). La dépense prévisionnelle est calculée à partir des montants unitaires des bourses, déterminés par le ministère de l’Enseignement supérieur de la Recherche et de l’Innovation (MESRI) et d’une estimation du nombre de boursiers pour l’année scolaire ayant démarré en septembre de l’année n-1. Ces crédits permettent également la prise en charge de l’aide au mérite pour les bacheliers obtenant une mention très bien. À ces crédits s’ajoutent les frais de gestion du CNOUS (0,45 M€) qui représentent environ 2 % du montant des bourses et aides gérées par le CNOUS via les CROUS ;
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - les aides spécifiques destinées aux déplacements des étudiants d’Outre-mer (0,21 M€) ;
 
@@ -7660,7 +7451,6 @@ L’État représente environ 14 % du financement de ces écoles territoriales,
 L’ensemble des établissements forme des artistes plasticiens, graphistes, designers, photographes, etc. dans le cadre de cursus sanctionnés par des diplômes nationaux et désormais intégrés au schéma Licence-Master-Doctorat (LMD). Tous les diplômes à Bac + 5 confèrent le grade de master, sur décision du ministre chargé de l'enseignement supérieur après une évaluation périodique. Suite à cette intégration au processus de Bologne, la plupart des établissements d'arts plastiques ont développé des parcours de recherche, soit vers des post-diplômes, soit vers des troisièmes cycles ou des formations doctorales élaborées avec des partenaires universitaires. C’est ainsi que le premier doctorat en art a accueilli une première promotion en octobre 2012 au sein du Pôle de recherche et d'enseignement supérieur Paris Sciences et Lettres.
 
 <!-- p. 219 -->
-<!-- entete-page: PLF 2020 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 219 -->
 
 1 M€ est consacré à la structuration de la recherche dans les écoles d’art afin de répondre aux recommandations du Haut conseil de l’évaluation, de la recherche et de l’enseignement supérieur (HCERES) et du Conseil national de l’enseignement supérieur et de la recherche (CNESER).
 
@@ -7683,7 +7473,6 @@ Les crédits destinés à la formation continue des architectes (0,21 M€ en A
 Enfin, 2,71 M€ en AE et en CP sont dédiés en partie à des actions de formation de demandeurs d’emplois ainsi qu’à des créations d’emplois de formateurs (0,2 M€). Ce soutien passe par des moyens apportés à des structures comme le fonds de coopération de la jeunesse et de l’éducation populaire (FONJEP) ou l’association organisation pour les projets alternatifs des entreprises (OPALE). Une grande partie de ces crédits (2,6 M€) sera consacrée à la pérennisation des mesures mises en place dès 2015 par le ministère de la Culture, à la suite des Assises de la jeune création, en faveur de l’ESC. Ces mesures visent à soutenir les étudiants, avant, pendant et après leur cursus et ainsi contribuer au renouvellement des formes et des professions et à l'émergence de nouveaux talents à travers une diversification sociale et culturelle de ses étudiants, un renforcement de l’intégration des écoles de l’ESC dans le paysage de l'enseignement supérieur et de la recherche et enfin un soutien à l'entrepreneuriat pour une meilleure insertion professionnelle (mise en place de monitorat et tutorat, classes préparatoires aux écoles supérieures d’art et de spectacle vivant, fab labs, incubateurs et pépinières).
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - Crédits centraux d’intervention en investissement : 0,2 M€ en CP
 
@@ -7712,7 +7501,6 @@ Sur le territoire, quinze établissements dans le domaine de la musique, treize 
 Le budget apporté par le ministère de la Culture à ces structures s’élève à 12 M€ en AE et en CP destinés principalement aux formations aux métiers d’interprètes et d’enseignants dans les domaines de la musique et de la danse, du théâtre et du cirque.
 
 <!-- p. 221 -->
-<!-- entete-page: PLF 2020 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 221 -->
 
 Outre ces actions de formation, le ministère de la Culture soutient un processus de structuration juridique, administrative, financière et scientifique avec dans certains cas la mise en place d'établissements d’enseignement supérieur du spectacle vivant sous forme de « Pôles d’enseignement supérieur » constitués en établissements publics de coopération culturelle (EPCC) régionaux ou interrégionaux tels que le pôle supérieur d'enseignement artistique Paris/Boulogne Billancourt (PSPBB), le pôle d'enseignement supérieur Seine Saint-Denis/Île-de-France, le pôle d'enseignement supérieur spectacle vivant Bretagne/Pays de la Loire, ainsi que des établissements pluridisciplinaires cités plus haut (l’ISDAT, la HEAR, l’école supérieure d’art de Lorraine). Ces établissements complètent aujourd’hui le paysage de l’enseignement supérieur du spectacle vivant au côté des opérateurs nationaux. Le processus d’habilitation des établissements pour la délivrance du diplôme d’État de professeur de théâtre, de professeur de cirque, de professeur de danse ainsi que pour la délivrance du certificat d’aptitude (CA) aux fonctions de professeur de musique et de professeur de danse sera étudié sur la base de la publication des nouveaux textes relatifs à ces diplômes.
 
@@ -7729,7 +7517,6 @@ Les dotations en fonds propres, relatives à l’investissement courant des éta
 Afin de faire face à ces besoins en investissement courant, le Conservatoire national supérieur de musique et de danse de Paris bénéficie d’un plan de revalorisation pluriannuel de sa dotation sur 3 ans à hauteur de 0,5 M€ par an jusqu’à 2022. Hormis cette revalorisation, les crédits en fonds propres des établissements d’ESC sont globalement en reconduction par rapport à 2019 avec quelques mesures de redéploiements entre écoles.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ACTION n° 02 16,9%
 
@@ -7765,7 +7552,6 @@ La mise en œuvre de cette ambition globale en faveur de l’accès à la cultur
 - de compenser les inégalités géographiques d’accès à la culture entre les citoyens par une intervention accrue dans les quartiers prioritaires de la politique de la ville, les zones rurales, les départements et territoires ultramarins ;
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2020 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 223 -->
 
 - d’accroître l’attractivité et le développement économique et touristique des territoires en mettant en valeur leurs atouts dans le domaine culturel ;
 
@@ -7802,7 +7588,6 @@ Ce soutien s’inscrit dans une démarche de contractualisation avec les collect
 Les moyens des conservatoires seront maintenus en 2020 à leur niveau de 2019 afin de faciliter l’accès de tous les jeunes à un apprentissage exigeant de la musique et du chant choral (en lien avec l’objectif d’une chorale par établissement scolaire), de la danse, du théâtre ou des arts plastiques en temps scolaire ou sur le temps de loisirs.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 21,17 M€, montant consolidé sur la base du soutien programmé en 2019, seront destinés à renforcer les actions des conservatoires classés en faveur de la jeunesse et de la diversité ; une attention particulière sera portée en 2020 à l’expérimentation en cours sur l’évolution des critères de classement des conservatoires et des modalités de partenariat avec les collectivités.
 
@@ -7833,7 +7618,6 @@ En ce sens dans le cadre de la généralisation de l’éducation artistique et 
 Aux niveaux central et déconcentré, le ministère poursuit son soutien aux pôles de ressources pour l'éducation artistique et culturelle (PREAC). Ces pôles assurent une mission de constitution et de diffusion de ressources ainsi que de conception et de mise en œuvre de formations initiales et continues de l’ensemble des acteurs de l’EAC. En 2020, l’intervention du ministère de la Culture  hors intervention des structures culturelles pour les PREAC s’élèvera à plus de 0,2 M€.
 
 <!-- p. 225 -->
-<!-- entete-page: PLF 2020 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 225 -->
 
 Au niveau déconcentré, les DRAC soutiennent les formations conjointes d’acteurs (professionnels de la culture et de l’éducation, futurs professionnels en formation au sein d’établissements d’enseignement supérieur culture), par le biais notamment des financements apportés aux centres de formation de musiciens intervenants (CFMI). Les moyens mobilisés à l’échelon déconcentré contribuent également à la mise en œuvre de partenariats avec les Écoles supérieures du professorat.
 
@@ -7860,7 +7644,6 @@ Le ministère poursuivra son action en direction des territoires et des populati
 Dans le cadre des partenariats conclus avec les ministères chargés de la justice, de la santé, du handicap, de la cohésion sociale, l’administration centrale soutient les associations nationales ayant une vocation de centres de ressources, des actions nationales d’animation, d’information et de mise en réseau, des actions de formation à destination des professionnels chargés de mettre en œuvre ces politiques au profit des personnes en situation de handicap, des personnes âgées, des personnes hospitalisées, des personnes sous main de justice.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Plus particulièrement, au niveau déconcentré :
 
@@ -7889,7 +7672,6 @@ Au niveau central, le ministère accompagne les fédérations et les association
 Les services déconcentrés mobilisent les structures culturelles en faveur d’actions hors les murs des équipes artistiques, de dispositifs mobiles (Concerts de poche...) ou favorisent la mise en place de partenariats entre structures culturelles et quartiers politique de la ville. Les conventions de développement culturel avec les collectivités territoriales, en particulier avec les intercommunalités, se poursuivront en 2020, ainsi que le déploiement des actions autour du livre, notamment à travers le volet « Offrir plus » du plan Bibliothèques. Sur ce point, la conclusion de contrats territoires lecture (CTL) avec les collectivités territoriales sera confortée en 2020 (3  M€) en associant en premier lieu les bibliothèques, les associations, les centres de loisirs, les maisons de quartier, etc.
 
 <!-- p. 227 -->
-<!-- entete-page: PLF 2020 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 227 -->
 
 1 M€ supplémentaire sera déployé vers le développement des contrats départementaux lecture itinérance (CDLI). Enfin, les DRAC accompagneront les organismes départementaux pour le développement des arts vivants, ainsi que les agences régionales pour le développement des arts vivants tant pour leur fonctionnement que pour des projets spécifiques à destination des amateurs et des professionnels.
 
@@ -7914,7 +7696,6 @@ Le ministère de la Culture finance (0,40 M€), à parts égales avec le minis
 En administration centrale, ces crédits sont destinés au :
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - soutien des grandes fédérations nationales de praticiens amateurs en musique, danse ou théâtre telle que la confédération musicale de France (CMF), la fédération française de danse (FFD), et la fédération nationale des compagnies de théâtre amateur et d’animation (FNCTA) ;
 
@@ -7947,7 +7728,6 @@ La rapidité des évolutions et innovations engendrées par la transition numér
 Le ministère de la Culture s’attachera également à resserrer les liens entre les acteurs culturels et l’écosystème de l’innovation numérique, acteurs de la recherche et développement comme des entreprises de l’économie numérique. Il soutiendra à ce titre la structuration du tissu économique culturel ainsi que le financement de projets expérimentaux en partenariat avec des institutions culturelles, l’accompagnement des établissements publics dans la mise en œuvre de projets innovants en matière de données et les partenariats avec des pôles de compétitivité ou des incubateurs au travers, notamment, de la convention-cadre liant le ministère avec l’Institut national de recherche en informatique et en automatique (Inria).
 
 <!-- p. 229 -->
-<!-- entete-page: PLF 2020 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 229 -->
 
 En termes de diffusion des données publiques culturelles (1,7 M€)
 
@@ -7976,7 +7756,6 @@ Ce fonds, doté de 2 M€, contribuera au renforcement de la sécurité des li
 Au-delà, cette mesure contribuera à améliorer l’attractivité touristique du secteur culturel et des territoires.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### DEPENSES DE FONCTIONNEMENT
 
@@ -8002,7 +7781,6 @@ L’action européenne et internationale du ministère de la Culture comprend qu
 - Accueillir les professionnels de la culture et les artistes étrangers en France. Avec l’objectif de constituer des réseaux durables et de nouvelles coopérations structurantes, gage du rayonnement culturel de la France, le ministère soutient des programmes d’accueil de professionnels de la culture et d’artistes étrangers. S’agissant de l’accueil des professionnels étrangers, le programme « Courants du monde » prévoit trois types de dispositifs d’accueil : les « Itinéraires culture », séminaires d’une dizaine de jours accueillant une quinzaine de professionnels étrangers sur une thématique culturelle qui les conduit à rencontrer des acteurs de l’administration centrale et des services déconcentrés du ministère de la Culture ainsi que des opérateurs culturels nationaux et locaux ; les « Résidences Culture » qui permettent à des professionnels étrangers d’être immergés au sein d’un opérateur culturel ; et les « Séjours culture » qui proposent un accueil autour d’un projet professionnel nécessitant notamment des mises en réseau. Par ailleurs, des programmes de résidence pour les artistes sont proposés comme le programme « Odyssée » en liaison avec les centres culturels de rencontres. D’autres lieux de résidence existent comme la Cité internationale des arts de Paris.
 
 <!-- p. 231 -->
-<!-- entete-page: PLF 2020 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 231 -->
 
 - Valoriser l’expertise et le savoir-faire français, à la fois par la participation à des réseaux de professionnels susceptibles d’accroître l’influence et le rayonnement de la culture française dans le monde grâce à des organisations internationales telles que le Conseil international des monuments et des sites (ICOMOS), et par une offre d’accompagnement, de conseil et de formation des partenaires étrangers au service de projets de développement culturel. La mise en place en 2018 de la Mission expertise culturelle internationale au sein du ministère a en effet permis de mieux répondre à la demande grandissante de porteurs de projets étrangers, désireux de bénéficier de l’expertise culturelle française. Peuvent être mentionnés les récents projets de mise en valeur du Palais impérial du Jubilé à Addis-Abeba, en Ethiopie, et le programme d’appui au développement du tourisme culturel durable en Tunisie. Les séminaires d’expertise Malraux à l’étranger participent également de cette expertise.
 
@@ -8029,7 +7807,6 @@ Le soutien aux industries culturelles françaises à l'étranger se déploie not
 ### Renforcement de la coopération technique et des échanges entre institutions culturelles : 2,51 M€ en AE=CP
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Le ministère de la Culture soutient plusieurs organisations internationales actives dans le domaine culturel mettant en place des projets d'aide au développement ou de coopération technique entre les États membres :
 
@@ -8056,7 +7833,6 @@ Depuis l’adoption de la loi du 7 juillet 2016 relative à la liberté de créa
 Les politiques de soutien à la diffusion des cultures étrangères en France sont également mises en œuvre par l’Office national de la diffusion artistique (ONDA), notamment au niveau européen. En complément du financement par le programme 131 « Création », principal contributeur, le programme 224 « Transmission des savoirs et démocratisation de la culture » versera 0,29 M€ au titre des échanges européens et internationaux, soit 0,05 M€ complémentaires destinés aux actions spécifiques menées en direction des territoires ultramarins.
 
 <!-- p. 233 -->
-<!-- entete-page: PLF 2020 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 233 -->
 
 Accueil des professionnels de la culture et des artistes étrangers en France (2,51 M€ en AE=CP)
 
@@ -8094,7 +7870,6 @@ En matière de systèmes d’information (SI), le plan de transformation numéri
 - l’accompagnement à la transformation des politiques culturelles.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Pour l’année 2020, les principaux chantiers prévus dans le domaine interministériel portent sur la création d’un centre de service interministériel sur l’archivage numérique, avec notamment le portage du dispositif de maintenance et d’amélioration continue de la solution d’archivage électronique Vitam (Valeurs Immatérielles Transmises aux Archives Pour Mémoire) et la réalisation du projet VaaS (Vitam as a Service) avec le ministère de la Transition Écologique et Solidaire, projet inscrit au programme TECH.GOUV. L’effort portera par ailleurs sur les projets lancés dans le cadre du programme 100% DEMAT, dont la dématérialisation des dossiers d’urbanisme, ainsi que sur les actions liées au plan de modernisation de l’informatique des DRAC, tant sur les aspects matériels que logiciels. Le poste nomade devient progressivement la norme au ministère de la Culture, en cohérence notamment avec le projet de rationalisation immobilière CAMUS. La stratégie numérique ministérielle sera mise en œuvre et pilotée suivant trois axes :
 
@@ -8119,7 +7894,6 @@ L’engagement du ministère de la Culture se matérialise enfin par des travau
 En 2020, la mission des Archives du ministère de la Culture poursuit la définition et la mise en œuvre d'une politique de gestion et d’archivage des documents électroniques, en relation avec la sous-direction des systèmes d’information, le département de la stratégie et de la modernisation et l'équipe projet VITAM, afin d'améliorer la gestion de leurs documents par les services producteurs. Ainsi, un des facteurs de réussite du programme « 100 % DEMAT » réside dans le déploiement d’une plateforme d’archivage électronique intermédiaire au ministère. Dans ce cadre, la Mission est partenaire du programme interministériel, Vaas, ayant pour objet la mise en production en 2020 d’un système d’archivage électronique intermédiaire. Plusieurs chantiers sont en outre poursuivis : transfert et suivi du traitement des fonds historiques vers les Archives nationales, résorption de l'arriéré, sensibilisation et responsabilisation des opérateurs et de l'administration centrale par le biais de formations et d'actions d'expertise, ainsi que par la mise en place d'une politique d'archivage adaptée à chaque établissement. Enfin, dans le cadre du projet CAMUS, la mission des Archives est sollicitée sur de volumineux chantiers d’archivage. Elle achève le chantier archives du service interministériel des Archives de France (SIAF) et débute celui des services localisés sur le site de Valois.
 
 <!-- p. 235 -->
-<!-- entete-page: PLF 2020 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 235 -->
 
 Après les inondations survenues sur le site des Bons-Enfants en juillet 2017, les premières caisses d’archives reviennent de désinfection et nécessitent un travail d’identification, afin de pouvoir les prendre en compte dans le système informatisé de gestion des archives (SIAM).
 
@@ -8158,7 +7932,6 @@ Les dépenses de fonctionnement, s’élèvent à 53,49 M€ en AE et 51,62 M�
 Des efforts de rationalisation ont été accomplis sur ces postes au cours des précédents exercices et seront poursuivis en 2020. Il convient également de souligner qu’une partie des crédits de fonctionnement courant des DRAC a fait l’objet de transferts vers des BOP interministériels (crédits à destination du programme 354 à partir du PLF 2020, qui fusionne les programmes 333 « Moyens mutualisés des administrations déconcentrées » et 307 « Administration territoriale »), dans le cadre de la mutualisation des moyens de l’État. Pour le programme 333, l’extension aux DRAC métropolitains est effectif depuis 2017 et l’extension aux directions des affaires culturelles (DAC) en outre-mer sera effective en 2020.
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - Crédits centraux : 39,90 M€ en AE et 38,03 M€ en CP
 
@@ -8183,7 +7956,6 @@ Ces crédits permettent la mise en place d'actions de formation continue pour l'
 Ces crédits serviront également à prendre en charge la formation des apprentis dans le cadre du plan de développement de l’apprentissage dans la fonction publique de l’État. Par ailleurs, conformément à la loi dite
 
 <!-- p. 237 -->
-<!-- entete-page: PLF 2020 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 237 -->
 
 « Sauvadet », le ministère poursuivra la mise en place de formations et de concours spécifiques pour les agents non titulaires remplissant les critères fixés par la loi et désireux d’intégrer la fonction publique.
 
@@ -8208,7 +7980,6 @@ Cette dotation permet de faire fonctionner et évoluer le système d’informati
 Ces crédits sont également destinés à maintenir et à faire évoluer les logiciels métiers en exploitation, ainsi qu’à poursuivre les projets déjà engagés, tels que la refonte de la gestion des dossiers d’urbanisme ou l’observatoire du spectacle vivant. Enfin, ils sont employés à préparer de nouvelles applications (études préalables, assistance à la conduite de projet, aides au déploiement)inhérentes à la gestion électronique des documents et à la poursuite du programme 100 % DEMAT.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Communication : 2,84 M€ en AE=CP
 
@@ -8237,7 +8008,6 @@ La totalité de la subvention est destinée à l'opérateur du patrimoine et des
 La justification au premier euro des crédits de l’OPPIC est détaillée dans la partie opérateurs du PAP.
 
 <!-- p. 239 -->
-<!-- entete-page: PLF 2020 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 239 -->
 
 En application d’un principe de destination des crédits, ceux relatifs aux opérations d’investissement sous convention de mandat sont ventilés entre les différentes actions concourant à chacun des trois programmes de la mission « Culture » et au programme 334 « Livre et industries culturelles » de la mission « Médias, livres et industries culturelles » (cf. actions concernées).
 
@@ -8272,7 +8042,6 @@ Ces crédits correspondent au plan de rénovation du parc des logements de fonct
 Le ministère de la Culture dispose d’un parc de logements important, le plus souvent domanial, réparti sur de nombreux immeubles tels que le Château de Versailles ou la manufacture des Gobelins à Paris. La plupart des musées et châteaux disposent d’un ou plusieurs logements, permettant un gardiennage et une conservation des biens mobiliers et immobiliers qualitatifs.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Compte tenu de l’état sanitaire, parfois très dégradé, dans certains établissements, le ministère a procédé à une évaluation afin de pouvoir disposer d’une bonne connaissance de l’état du parc. Le plan pluriannuel de rénovation ainsi engagé en 2017 sera poursuivi en 2020.
 
@@ -8310,7 +8079,6 @@ S’agissant du plurilinguisme, les actions mises en œuvre par la DGLFLF visent
 - favoriser la diversité linguistique : le ministère de la Culture met l’accent sur la sensibilisation du public aux bénéfices sociaux, culturels et économiques du plurilinguisme. Il s’attache également à favoriser la traduction dans tous les secteurs de la société, notamment les sciences, et à valoriser son rôle majeur dans la circulation des œuvres et des idées en Europe et dans le monde ;
 
 <!-- p. 241 -->
-<!-- entete-page: PLF 2020 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 241 -->
 
 - promouvoir et valoriser les langues de France : le ministère de la Culture contribue à promouvoir ce patrimoine immatériel vivant et créatif reconnu par la Constitution. Il poursuit ses efforts pour renforcer la présence de ces langues partout où notre cadre constitutionnel permet des marges de progression, notamment l’espace public, les expressions culturelles, les médias et les réseaux numériques. Une attention particulière est donnée à la valorisation du patrimoine linguistique ultra-marin ;
 
@@ -8339,7 +8107,6 @@ Les moyens alloués à la politique linguistique contribuent à faire du frança
 - une langue moderne et présente dans l’univers numérique, en lui permettant d'évoluer et de désigner en permanence les réalités contemporaines ;
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - une langue maîtrisée, facteur clé de l’insertion sociale et de la réussite professionnelle, en recourant notamment aux ressources artistiques et culturelles ;
 
@@ -8366,7 +8133,6 @@ Pour ce faire, différentes mesures seront mises en œuvre, parmi lesquelles :
 - le développement de l’accessibilité des contenus scientifiques en langue française sur internet.
 
 <!-- p. 243 -->
-<!-- entete-page: PLF 2020 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 243 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -8453,12 +8219,10 @@ Pour ce faire, différentes mesures seront mises en œuvre, parmi lesquelles :
 <!-- /tableau -->
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Les subventions pour charge de service public des opérateurs sont complétées par des crédits, budgétés en catégorie 32 "subvention pour charges de service public des opérateurs" qui recouvrent :
 
 <!-- p. 245 -->
-<!-- entete-page: PLF 2020 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 245 -->
 
 - la compensation de la gratuité enseignante : 4 M€ en AE=CP ;
 
@@ -8491,7 +8255,6 @@ Les subventions pour charge de service public des opérateurs sont complétées 
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p246-t139 pages=246 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
@@ -8511,7 +8274,6 @@ Les subventions pour charge de service public des opérateurs sont complétées 
 <!-- /tableau -->
 
 <!-- p. 247 -->
-<!-- entete-page: PLF 2020 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 247 -->
 
 ## OPÉRATEURS
 
@@ -8541,7 +8303,6 @@ Au PLF 2020, la subvention pour charges de service public (4 817 k€) et la do
 L’établissement bénéficie également d’une dotation en fonds propres du programme 175 «  Patrimoines », au titre des Monuments historiques pour le financement des travaux de clos et couverts de la Villa Médicis, reconduite pour un montant de 855 k€.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLF 2020 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -8581,7 +8342,6 @@ En PLF 2020, la subvention pour charges de service public s’élève à 3 268 k
 La dotation en fonds propres est reconduite pour un montant de 69 k€ hors mise en réserve.
 
 <!-- p. 249 -->
-<!-- entete-page: PLF 2020 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 249 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -8621,7 +8381,6 @@ En PLF 2020, la subvention pour charges de service public s’élève à 3 837 k
 La dotation en fonds propres est reconduite pour un montant de 98 k€ hors mise en réserve.
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLF 2020 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -8661,7 +8420,6 @@ Le conservatoire organise également, dans le cadre de l’apprentissage réguli
 La présidence de l’établissement est assurée par Catherine Tsékénis depuis le 13 mars 2017, mais suite à sa prise de fonction récente en tant que directrice générale du Centre National de la Danse (CND), la nomination d’une nouvelle présidence est en cours.
 
 <!-- p. 251 -->
-<!-- entete-page: PLF 2020 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 251 -->
 
 Par ailleurs, Mathieu Ferey a été nommé directeur de l’établissement pour un premier mandat de trois ans par arrêté ministériel du 2 janvier 2019. Il a pris ses fonctions le 1er février 2019.
 
@@ -8705,7 +8463,6 @@ Le montant de la subvention pour charges de service public s’établit à 13 36
 La dotation en fonds propres relative aux investissements est reconduite à hauteur de 735 k€ hors mise en réserve.
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLF 2020 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -8746,7 +8503,6 @@ L’année 2020 sera marquée par la poursuite des travaux de rénovation des f
 En matière d’organisation pédagogique, le Conservatoire confortera l’inscription dans le schéma LMD, en poursuivant notamment la structuration du second cycle en danse. L’offre pédagogique globale du CNSMDP sera évaluée lors de la prochaine campagne d‘accréditation qui s’achèvera en juin 2020.
 
 <!-- p. 253 -->
-<!-- entete-page: PLF 2020 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 253 -->
 
 <!-- tableau id=p253-t150 pages=253 -->
 - **Titre** : FINANCEMENT DE L'ÉTAT
@@ -8793,7 +8549,6 @@ Les emplois sous plafond de l’opérateur sont reconduits au PLF 2020 à hauteu
 Les emplois rémunérés par l’Etat sont également maintenus au niveau de la LFI 2019 (93 ETPT).
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLF 2020 -->
 
 ### ECOLE DU LOUVRE
 
@@ -8842,7 +8597,6 @@ A la suite de la titularisation de cinq agents dans le cadre du dispositif Sauva
 Les  vingt  écoles  nationales  supérieures  d’architecture (ENSA) sont  des  établissements  publics  à  caractère administratif placés sous la tutelle conjointe du ministre de la Culture et de la ministre de l’Enseignement supérieur, de la recherche et de l’innovation.
 
 <!-- p. 255 -->
-<!-- entete-page: PLF 2020 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 255 -->
 
 Les ENSA sont régies par le décret n° 2018-109 du 15 février 2018 relatif aux écoles nationales supérieures d'architecture, ainsi que par les dispositions du code de l'éducation, notamment les articles L. 752-1 et L. 752-2.
 
@@ -8867,7 +8621,6 @@ La place de l’enseignement de l’architecture dans le paysage national et int
 Les écoles d’architecture sont également des acteurs scientifiques et économiques des territoires dans la mise en œuvre de la stratégie nationale pour l’architecture (SNA) et de la stratégie nationale pour le patrimoine en favorisant les rapprochements entre formation-recherche-métiers, en adaptant leur formation pour relever les défis sociétaux et en apportant leur expertise aux collectivités territoriales.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLF 2020 -->
 
 ### Gouvernance et pilotage stratégique
 
@@ -8917,7 +8670,6 @@ Les écoles travailleront à améliorer leur visibilité et leur rayonnement aus
 <!-- /tableau -->
 
 <!-- p. 257 -->
-<!-- entete-page: PLF 2020 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 257 -->
 
 En PLF 2020, la subvention pour charges de service public versée par le programme 224 « Transmission des savoirs et démocratisation de la culture » évolue de -1 896 k€ en AE=CP par rapport à la LFI 2019. Cette évolution résulte :
 
@@ -8955,7 +8707,6 @@ En PLF 2020, le plafond des emplois rémunérés par les écoles (871 ETPT) et l
 - 38 ETPT au titre du plan de titularisation des enseignants-chercheurs.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLF 2020 -->
 
 ### ECOLES D'ART EN RÉGION
 
@@ -8989,7 +8740,6 @@ En PLF 2020, la subvention pour charges de service public des écoles nationales
 La dotation en fonds propres est de 2 990 k€. Ce montant est en augmentation de 44 k€ par rapport à la LFI 2019. Cette augmentation correspond à un recalibrage de la subvention au niveau des besoins pérennes des établissements.
 
 <!-- p. 259 -->
-<!-- entete-page: PLF 2020 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 259 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -9036,7 +8786,6 @@ En PLF 2020, la subvention pour charges de service public s’établit à 11 25
 - une baisse de 206 k€ au titre d’une régularisation en base, à la suite de la suppression de 18 ETPT sous plafond en 2019 et dont les conséquences n’avaient pas été appliquées pour la subvention pour charges de service public votée en LFI 2019.
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLF 2020 -->
 
 La dotation en fonds propres est de 418 k€. Ce montant est en diminution de 50 k€ par rapport à la LFI 2019. Cette augmentation correspond à un recalibrage de la subvention au niveau des besoins pérennes de l’établissement.
 
@@ -9076,7 +8825,6 @@ Jean de Loisy a été nommé directeur de l'Ecole nationale supérieure des beau
 Le contrat d’objectifs et de performance pour la période 2017-2020 a été adopté par le conseil d’administration du 6 juillet 2017.
 
 <!-- p. 261 -->
-<!-- entete-page: PLF 2020 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 261 -->
 
 ### Perspectives 2020
 
@@ -9129,7 +8877,6 @@ La dotation en fonds propres est reconduite pour un montant de 392 k€.
 (1) LFI ou LFR le cas échéant
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLF 2020 -->
 
 Les emplois sous plafond de l’opérateur sont reconduits au PLF 2020 à hauteur de 112 ETPT.
 
@@ -9177,7 +8924,6 @@ La dotation en fonds propres est reconduite pour un montant de 271 k€.
 Les emplois sous plafond rémunérés par l’opérateur sont reconduits au PLF 2020 à hauteur de 68 ETPT.
 
 <!-- p. 263 -->
-<!-- entete-page: PLF 2020 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 263 -->
 
 ### ENSMIS - ECOLE NATIONALE SUPÉRIEURE DES MÉTIERS DE L'IMAGE ET DU SON
 
@@ -9215,7 +8961,6 @@ L’ENSMIS ne perçoit pas de subvention pour charges de service public. Ses sub
 En PLF 2020, le plafond des emplois rémunérés par l’opérateur (62 ETPT) est en reconduction par rapport à 2019.
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLF 2020 -->
 
 ### INP - INSTITUT NATIONAL DU PATRIMOINE
 
@@ -9262,7 +9007,6 @@ La dotation en fonds propres en PLF 2020 (98 k€) est en reconduction par rapp
 Compte tenu de la titularisation d’un agent dans le cadre du dispositif Sauvadet, le plafond des emplois rémunérés par l’établissement enregistre le transfert de 1 ETPT vers le plafond des emplois rémunérés par l’Etat.
 
 <!-- p. 265 -->
-<!-- entete-page: PLF 2020 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 265 -->
 
 ### OPPIC - OPÉRATEUR DU PATRIMOINE ET DES PROJETS IMMOBILIERS DE LA CULTURE
 
@@ -9299,7 +9043,6 @@ Dans le cadre du COP, l’opérateur maintient sa stratégie d’achat qui repos
 - la recherche d’économies en recourant, chaque fois que possible, aux marchés mutualisés de l’UGAP et en réexaminant chaque année les besoins de l’établissement à des fins de rationalisation de la dépense ;
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLF 2020 -->
 
 - la mise en concurrence des soumissionnaires aux commandes publiques passées dans le cadre de son activité de maîtrise d’ouvrage publique ;
 
@@ -9341,7 +9084,6 @@ Les opérations de rénovation du Théâtre national de Chaillot, d’aménageme
 En PLF 2020, la subvention pour charges de service public est en reconduction par rapport à 2019. Cette stabilisation tient compte du modèle économique de l’opérateur, afin de le conforter dans le respect d’une trajectoire financière à l’équilibre.
 
 <!-- p. 267 -->
-<!-- entete-page: PLF 2020 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 267 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 

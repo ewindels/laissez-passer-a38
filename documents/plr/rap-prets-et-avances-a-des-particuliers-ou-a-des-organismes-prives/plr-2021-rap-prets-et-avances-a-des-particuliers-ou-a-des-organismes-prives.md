@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -154,7 +153,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Prêts et avances à des particuliers ou à des organismes privés
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Prêts et avances à des particuliers ou à des organismes privés Mission Présentation du compte PLR 2021 -->
 
 ## Présentation du compte
 
@@ -187,7 +185,6 @@ La troisième section comporte une unique action : « Prêts à la société con
 La quatrième section comporte une unique action : « Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la Covid-19 » (programme 877).
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2021 Prêts et avances à des particuliers ou à des organismes privés Équilibre du compte et recettes Mission 9 -->
 
 ## Équilibre du compte et recettes
 
@@ -236,7 +233,6 @@ Le solde constaté est positif, en l'absence de dépenses sur le programme 861 e
 Le solde exécuté est négatif, contrairement à la prévision LFI : si le montant des recettes est proche de la prévision (avec notamment le remboursement de 500 M€ au titre du prêt accordé à OSEO en 2011 sur le programme 864), les dépenses ont été nettement supérieures aux crédits inscrits en LFI, le programme 862 ayant  consommé une partie des crédits ouverts en 2020 et reportés en 2021 pour poursuivre le soutien aux entreprises dans le contexte de la crise sanitaire. Les dépenses des programmes 876 et 878 ont été conformes aux prévisions.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Prêts et avances à des particuliers ou à des organismes privés Mission Équilibre du compte et recettes PLR 2021 -->
 
 ##### Section « Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle »
 
@@ -247,7 +243,6 @@ Le déficit constaté a été nettement inférieur à la prévision initiale. Au
 Le programme 877 fait partie des dispositifs financiers mis en place en urgence au printemps 2020 par le gouvernement pour aider les entreprises faisant face à des difficultés de liquidités. Dans le contexte de poursuite de la crise sanitaire, la section présente un solde négatif, en l'absence d'encaissement des recettes initialement prévues  et en raison de la reprise des dépenses sur le programme.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2021 Prêts et avances à des particuliers ou à des organismes privés Équilibre du compte et recettes Mission 11 -->
 
 ##### RECETTES CONSTATÉES ET JUSTIFICATION DES ÉCARTS
 
@@ -285,14 +280,12 @@ Les recettes correspondent :
 - sur la ligne 07 au remboursement de prêts accordés à la filière automobile sur le programme 863 entre 2010 et 2015.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Prêts et avances à des particuliers ou à des organismes privés Mission Équilibre du compte et recettes PLR 2021 -->
 
 ##### Section « Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle » et section « Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la Covid-19 »
 
 Aucune recette n'a été comptabilisée en 2021 sur ces deux sections.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2021 Prêts et avances à des particuliers ou à des organismes privés Récapitulation des crédits et des emplois Mission 13 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -347,10 +340,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Prêts et avances à des particuliers ou à des organismes privés Mission Récapitulation des crédits et des emplois PLR 2021 -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2021 Prêts et avances à des particuliers ou à des organismes privés Récapitulation des crédits et des emplois Mission 15 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -388,7 +379,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Prêts et avances à des particuliers ou à des organismes privés Mission Récapitulation des crédits et des emplois PLR 2021 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -434,7 +424,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 861 : Prêts et avances pour le logement des agents de l'État
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prêts et avances pour le logement des agents de l'État Programme n° 861 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -449,7 +438,6 @@ Le programme 861 permet le financement des prêts et avances aux agents de l’�
 Le dispositif « Avances aux agents de l’État à l’étranger pour la prise en location d’un logement  » (action n° 04) vise à faciliter et accélérer la prise de fonction des agents servant à l’étranger par l’attribution d’une aide financière.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Prêts et avances pour le logement des agents de l'État Programme n° 861 19 -->
 
 ## Présentation des crédits
 
@@ -482,7 +470,6 @@ Le dispositif « Avances aux agents de l’État à l’étranger pour la pris
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prêts et avances pour le logement des agents de l'État Programme n° 861 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -522,7 +509,6 @@ Le dispositif « Avances aux agents de l’État à l’étranger pour la pris
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2021 Prêts et avances pour le logement des agents de l'État Justification au premier euro Programme n° 861 21 -->
 
 ## Justification au premier euro
 
@@ -555,7 +541,6 @@ Le dispositif « Avances aux agents de l’État à l’étranger pour la pris
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prêts et avances pour le logement des agents de l'État Programme n° 861 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p022-t164 pages=22 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -589,7 +574,6 @@ Le dispositif « Avances aux agents de l’État à l’étranger pour la pris
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2021 Prêts et avances pour le logement des agents de l'État Justification au premier euro Programme n° 861 23 -->
 
 ### Justification par action
 
@@ -625,7 +609,6 @@ Aucune avance n'a été accordée en 2021.
 # PROGRAMME 862 : Prêts pour le développement économique et social
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Prêts pour le développement économique et social Programme n° 862 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -652,7 +635,6 @@ Plus spécifiquement, la typologie des prêts du Fonds pour le développement é
 - Enfin, un fonds de transition a été mis en place en 2021, prolongé sur le 1er semestre 2022, qui vise à répondre à des enjeux de renforcement des fonds propres d’entreprises affectées par la crise du COVID. Ce fonds peut prendre la forme de prêts participatifs octroyés par le CIRI au titre du programme 862.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2021 Prêts pour le développement économique et social Bilan stratégique Programme n° 862 27 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -663,7 +645,6 @@ Plus spécifiquement, la typologie des prêts du Fonds pour le développement é
 ##### INDICATEUR 1.2 : Pérennité des entreprises soutenues, à n+3, mesurée par le taux de remboursement des prêts pour le développement économique et social accordés en n-3
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Prêts pour le développement économique et social Programme n° 862 Objectifs et indicateurs de performance PLR 2021 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -714,7 +695,6 @@ Source des données  : CODEFI et CIRI.
 Mode de calcul  : nombre de prêts consentis en année n-3 sans incident de paiement au cours des années n-3 à n, rapporté au nombre total de prêts consentis en année n-3.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2021 Prêts pour le développement économique et social Objectifs et indicateurs de performance Programme n° 862 29 -->
 
 - Sous-indicateur 1 : l'effet de levier est apprécié hors prêts participatifs pour le développement économique et social.
 
@@ -735,7 +715,6 @@ Le 1er sous-indicateur mesure la pérennité des entreprises soutenues, trois an
 Le 2e sous-indicateur est sans objet pour 2021. Il ne pourra être renseigné qu'en 2023 pour les premiers prêts, dans la mesure où il comptabilise le taux de pérennité des entreprises trois ans après l'octroi du prêt.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Prêts pour le développement économique et social Programme n° 862 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ## Présentation des crédits
 
@@ -774,7 +753,6 @@ Le 2e sous-indicateur est sans objet pour 2021. Il ne pourra être renseigné q
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Prêts pour le développement économique et social Programme n° 862 31 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -817,7 +795,6 @@ Le 2e sous-indicateur est sans objet pour 2021. Il ne pourra être renseigné q
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Prêts pour le développement économique et social Programme n° 862 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -848,7 +825,6 @@ Le 2e sous-indicateur est sans objet pour 2021. Il ne pourra être renseigné q
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2021 Prêts pour le développement économique et social Justification au premier euro Programme n° 862 33 -->
 
 ## Justification au premier euro
 
@@ -889,7 +865,6 @@ Le programme 862 a bénéficié de reports à hauteur de 594 328 500 € en AE 
 Par ailleurs, la loi n° 2021-953 du 19 juillet 2021 de finances rectificative pour 2021 a ouvert 600  M€ en AE et en CP pour accroître la capacité de financement du fonds de transition dont l'objectif est de soutenir, par des prêts et des instruments de quasi-fonds propres, les entreprises qui ont besoin de liquidités ou de renforcer leur haut de bilan, du fait de leur endettement et de la dégradation de leur solvabilité.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Prêts pour le développement économique et social Programme n° 862 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p034-t164 pages=34 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -923,12 +898,10 @@ Par ailleurs, la loi n° 2021-953 du 19 juillet 2021 de finances rectificative p
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2021 Prêts pour le développement économique et social Justification au premier euro Programme n° 862 35 -->
 
 Les prêts du FDES peuvent être constitués de plusieurs tranches dont le paiement peut être prévu sur plusieurs années et par ailleurs conditionné à la réalisation d’événements en fonction du plan de restructuration envisagé. Le versement de l’intégralité du montant peut également être suspendu si l’entreprise a trouvé une solution à ses difficultés (cession d’actifs, nouveaux actionnaires…) ou si elle est entrée en procédure collective. Ainsi, certaines tranches ne sont pas encore tirées par les entreprises alors qu’elles ont été engagées.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Prêts pour le développement économique et social Programme n° 862 Justification au premier euro PLR 2021 -->
 
 ### Justification par action
 
@@ -954,7 +927,6 @@ Initialement fixée à 75 M€ pour 2021, la dotation budgétaire du FDES a bé
 Cette augmentation de la dotation budgétaire s’est accompagnée d’une refonte temporaire de la doctrine d’utilisation à la suite de l’adoption par la Commission européenne d’un Encadrement temporaire des mesures d’aide d’État visant à soutenir l’économie dans le contexte de pandémie. Cet Encadrement temporaire autorise les États membres, jusqu’au 30 juin 2022, à accorder aux entreprises touchées par la crise des prêts à taux bonifiés dans la limite de 25  % de leur chiffre d’affaires 2019. Cette mesure vise à contenir le risque de credit crunch inhérent aux périodes de graves et brutales crises économiques, et permet ainsi d’offrir un accès à la liquidité à des entreprises structurellement viables mais rencontrant des difficultés ponctuelles de trésorerie.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2021 Prêts pour le développement économique et social Justification au premier euro Programme n° 862 37 -->
 
 <!-- tableau id=p037-t172 pages=37 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -994,7 +966,6 @@ Jusqu’au 30 juin 2022, les CODEFI ont ainsi la possibilité d’utiliser l’e
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Prêts pour le développement économique et social Programme n° 862 Justification au premier euro PLR 2021 -->
 
 Ces prêts participatifs ont pour finalité d’améliorer la structure de bilan des entreprises bénéficiaires, et de leur permettre de disposer d'un volant de trésorerie nécessaire à la reprise d’activité. L’aide peut couvrir des besoins en investissements et des besoins en fonds de roulement. D'une durée de 7 ans, le prêt participatif admet un différé d'amortissement total de 12 mois à partir du décaissement. Son taux est de 3,5 %.
 
@@ -1007,7 +978,6 @@ Au 31 décembre 2021, 473 prêts participatifs pour le développement économiqu
 # PROGRAMME 868 : Prêts et avances pour le développement du commerce avec l'Iran
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Prêts et avances pour le développement du commerce avec l'Iran Programme n° 868 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1024,7 +994,6 @@ Les gouvernements français, britannique et allemand ont décidé de recourir à
 Le programme 868 pourra être abondé à l’avenir si les sanctions américaines sont levées, pour accompagner un éventuel retour des entreprises françaises en Iran.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2021 Prêts et avances pour le développement du commerce avec l'Iran Présentation des crédits et des dépenses fiscales Programme n° 868 41 -->
 
 ## Présentation des crédits
 
@@ -1057,7 +1026,6 @@ Le programme 868 pourra être abondé à l’avenir si les sanctions américaine
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Prêts et avances pour le développement du commerce avec l'Iran Programme n° 868 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1078,7 +1046,6 @@ Le programme 868 pourra être abondé à l’avenir si les sanctions américaine
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2021 Prêts et avances pour le développement du commerce avec l'Iran Justification au premier euro Programme n° 868 43 -->
 
 ## Justification au premier euro
 
@@ -1101,7 +1068,6 @@ Le programme 868 pourra être abondé à l’avenir si les sanctions américaine
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Prêts et avances pour le développement du commerce avec l'Iran Programme n° 868 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p044-t164 pages=44 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1135,7 +1101,6 @@ Le programme 868 pourra être abondé à l’avenir si les sanctions américaine
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2021 Prêts et avances pour le développement du commerce avec l'Iran Justification au premier euro Programme n° 868 45 -->
 
 ### Justification par action
 
@@ -1157,7 +1122,6 @@ Aucune structure financière adéquate n’ayant encore été rendue opérationn
 # PROGRAMME 878 : Soutien à la filière nickel en Nouvelle Calédonie
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Soutien à la filière nickel en Nouvelle Calédonie Programme n° 878 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1176,7 +1140,6 @@ Les mesures de soutien financier de l’État, qui respectent les règles europ�
 Le prêt a été accordé fin mars 2021 après le remboursement du précédent prêt du même montant qui avait été accordé en 2016 (programme 867).
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Soutien à la filière nickel en Nouvelle Calédonie Programme n° 878 49 -->
 
 ## Présentation des crédits
 
@@ -1209,7 +1172,6 @@ Le prêt a été accordé fin mars 2021 après le remboursement du précédent p
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Soutien à la filière nickel en Nouvelle Calédonie Programme n° 878 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1243,7 +1205,6 @@ Le prêt a été accordé fin mars 2021 après le remboursement du précédent p
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2021 Soutien à la filière nickel en Nouvelle Calédonie Justification au premier euro Programme n° 878 51 -->
 
 ## Justification au premier euro
 
@@ -1276,7 +1237,6 @@ Le prêt a été accordé fin mars 2021 après le remboursement du précédent p
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Soutien à la filière nickel en Nouvelle Calédonie Programme n° 878 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p052-t164 pages=52 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1310,7 +1270,6 @@ Le prêt a été accordé fin mars 2021 après le remboursement du précédent p
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2021 Soutien à la filière nickel en Nouvelle Calédonie Justification au premier euro Programme n° 878 53 -->
 
 ### Justification par action
 
@@ -1342,7 +1301,6 @@ Le groupe brésilien Vale a cédé en décembre 2020 son site minier de Nouvelle
 # PROGRAMME 876 : Prêts octroyés dans le cadre des programmes des investissements d'avenir
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Prêts octroyés dans le cadre des programmes des investissements d'avenir Programme n° 876 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1379,7 +1337,6 @@ Le soutien public à ce plan entraînera de nombreux effets positifs pour les é
 - le soutien à l’innovation et à la compétitivité des filières situées en aval, ainsi que la sécurisation de leur approvisionnement en composants.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2021 Prêts octroyés dans le cadre des programmes des investissements d'avenir Présentation des crédits et des dépenses fiscales Programme n° 876 57 -->
 
 ## Présentation des crédits
 
@@ -1412,7 +1369,6 @@ Le soutien public à ce plan entraînera de nombreux effets positifs pour les é
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Prêts octroyés dans le cadre des programmes des investissements d'avenir Programme n° 876 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1453,7 +1409,6 @@ Le soutien public à ce plan entraînera de nombreux effets positifs pour les é
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2021 Prêts octroyés dans le cadre des programmes des investissements d'avenir Justification au premier euro Programme n° 876 59 -->
 
 ## Justification au premier euro
 
@@ -1486,7 +1441,6 @@ Le soutien public à ce plan entraînera de nombreux effets positifs pour les é
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Prêts octroyés dans le cadre des programmes des investissements d'avenir Programme n° 876 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p060-t164 pages=60 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1520,7 +1474,6 @@ Le soutien public à ce plan entraînera de nombreux effets positifs pour les é
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2021 Prêts octroyés dans le cadre des programmes des investissements d'avenir Justification au premier euro Programme n° 876 61 -->
 
 ### Justification par action
 
@@ -1553,7 +1506,6 @@ Ce prêt d'un montant de 200 M€ ouvert en loi de finances pour 2020 a pour bu
 # PROGRAMME 869 : Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle Programme n° 869 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1584,7 +1536,6 @@ Le besoin de financement global de ce projet, de 2,2 Md€, est couvert :
 Une part substantielle des investissements, d’environ 530 M€, contribuera directement à l’amélioration de l’infrastructure existante, notamment parcourue par le RER B, le transilien K et les TER Paris-Laon. Le RER B verra par ailleurs sa fréquentation allégée d’une partie de sa clientèle, notamment aux heures de pointe, grâce à la création de la liaison CDG Express.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2021 Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle Bilan stratégique Programme n° 869 65 -->
 
 En période d’exploitation, le service de la dette sera assuré grâce aux recettes du concessionnaire qui comprennent :
 
@@ -1603,7 +1554,6 @@ Ce retard a un impact significatif sur l’ordonnancement des projets prévus su
 L’ensemble des conséquences de ces évènements (crise sanitaire et décalage de la mise en service commercial) font actuellement l’objet de discussions entre le concédant et le concessionnaire et se traduiront dans un avenant qui devrait être finalisé en 2023.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle Programme n° 869 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ## Présentation des crédits
 
@@ -1638,7 +1588,6 @@ L’ensemble des conséquences de ces évènements (crise sanitaire et décalage
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2021 Prêts à la société concessionnaire de la liaison express entre Paris et Présentation des crédits et des dépenses fiscales l'aéroport Paris-Charles de Gaulle Programme n° 869 67 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1679,7 +1628,6 @@ L’ensemble des conséquences de ces évènements (crise sanitaire et décalage
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle Programme n° 869 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1710,7 +1658,6 @@ L’ensemble des conséquences de ces évènements (crise sanitaire et décalage
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2021 Prêts à la société concessionnaire de la liaison express entre Paris et Justification au premier euro l'aéroport Paris-Charles de Gaulle Programme n° 869 69 -->
 
 ## Justification au premier euro
 
@@ -1743,7 +1690,6 @@ L’ensemble des conséquences de ces évènements (crise sanitaire et décalage
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle Programme n° 869 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p070-t164 pages=70 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1777,7 +1723,6 @@ L’ensemble des conséquences de ces évènements (crise sanitaire et décalage
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2021 Prêts à la société concessionnaire de la liaison express entre Paris et Justification au premier euro l'aéroport Paris-Charles de Gaulle Programme n° 869 71 -->
 
 ### Justification par action
 
@@ -1814,7 +1759,6 @@ Conformément aux dispositions du contrat de crédit signé le 20 décembre 2018
 La loi de finances rectificative pour 2019 a ouvert 100 M€ d’autorisations d’engagement nouvelles sur le programme 869. Cette augmentation doit permettre de tirer les conséquences du report de la mise en service de l’infrastructure au 1er décembre 2025, contre le 1er janvier 2024 dans le contrat de concession signé en février 2019. Le projet d’avenant correspondant étant toujours en cours de discussion entre l’État et le concessionnaire, les 100 M€ d’autorisations d’engagement ont été reportés en 2022.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle Programme n° 869 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p072-t172 pages=72 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1833,7 +1777,6 @@ La loi de finances rectificative pour 2019 a ouvert 100 M€ d’autorisations 
 # PROGRAMME 877 : Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la Covid-19
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 Programme n° 877 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1860,7 +1803,6 @@ Le programme, qui devait prendre fin au 31/12/2020, a été prolongé par trois 
 En 2021, ce sont 128 aides dont 88 prêts à taux bonifié et 40 avances remboursables qui ont été octroyées pour un montant total de 123,4 M€ en AE et CP. Plus de 11 700 emplois ont ainsi pu être sauvegardés. Ces réalisations d’aide sont en deçà des prévisions (350), en particulier parce que les avances remboursables et prêts à taux bonifié du programme 877 sont mobilisés une fois toutes les solutions de droit commun épuisées, Or certaines de ces solutions, le PGE principalement, ainsi que des dispositifs subventionnels du plan de relance, ont été très largement déployés. Par ailleurs, le dispositif a souvent permis de boucler des tours de table financiers, s’inscrivant ainsi en cofinancement avec des fonds privés (banques, actionnaires), permettant à l’État de ne pas intervenir seul et d’avoir un effet de levier maximal (plus de 30 % alors que la prévision était de 20 %) et de limiter l’intervention directe de l’État.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2021 Avances remboursables et prêts bonifiés aux entreprises touchées par la Bilan stratégique crise de la covid-19 Programme n° 877 75 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -1883,7 +1825,6 @@ En 2021, ce sont 128 aides dont 88 prêts à taux bonifié et 40 avances rembour
 ##### INDICATEUR 2.3 : Nombre d’emplois soutenus
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 Programme n° 877 Objectifs et indicateurs de performance PLR 2021 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1936,7 +1877,6 @@ Périmètre : Financement privé ou des collectivités territoriales. Source des
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2021 Avances remboursables et prêts bonifiés aux entreprises touchées par la Objectifs et indicateurs de performance crise de la covid-19 Programme n° 877 77 -->
 
 Commentaires techniques
 
@@ -1983,7 +1923,6 @@ Cet indicateur de 41,4 % est inférieur à la prévision de 75 % pour 3 raison
 - la situation sanitaire a particulièrement fragilisé certains secteurs non industriels S1 et S1bis (tourisme, traiteurs…) pour lesquels le dispositif a été sollicité.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 Programme n° 877 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### OBJECTIF 2 – Contribuer à la pérennité des entreprises les plus affectées par la crise sanitaire
 
@@ -2036,7 +1975,6 @@ Commentaires techniques
 Périmètre : Salariés des entreprises bénéficiaires. Source des données : Reporting interne de la mission de restructuration des entreprises, service de l'industrie, DGE. Mode de calcul : Nombre de salariés employés dans les entreprises bénéficiaires, emplois liés inclus (ex. pigistes).
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2021 Avances remboursables et prêts bonifiés aux entreprises touchées par la Objectifs et indicateurs de performance crise de la covid-19 Programme n° 877 79 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -2061,7 +1999,6 @@ Le caractère stratégique des entreprises bénéficiaires s’apprécie notamm
 A la création du dispositif, le nombre de bénéficiaires a été estimé à 500 entreprises. Le dispositif a été prolongé en 2021 et élargi aux ETI.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 Programme n° 877 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ## Présentation des crédits
 
@@ -2096,7 +2033,6 @@ A la création du dispositif, le nombre de bénéficiaires a été estimé à 50
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2021 Avances remboursables et prêts bonifiés aux entreprises touchées par la Présentation des crédits et des dépenses fiscales crise de la covid-19 Programme n° 877 81 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2137,7 +2073,6 @@ A la création du dispositif, le nombre de bénéficiaires a été estimé à 50
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 Programme n° 877 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2168,7 +2103,6 @@ A la création du dispositif, le nombre de bénéficiaires a été estimé à 50
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2021 Avances remboursables et prêts bonifiés aux entreprises touchées par la Justification au premier euro crise de la covid-19 Programme n° 877 83 -->
 
 ## Justification au premier euro
 
@@ -2209,7 +2143,6 @@ Les crédits (500 M€ en AE et CP) ont été ouverts pour 2020 par la loi de f
 Le programme a été prorogé une première fois jusqu’au 30 juin 2021 par décret n° 2020-1653 du 23 décembre 2020, puis une deuxième fois jusqu'au 31 décembre 2021 par décret n°2021-839 du 29 juin 2021. Il a fonctionné sur la base des crédits reportés de 2020 sur 2021.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 Programme n° 877 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p084-t164 pages=84 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2245,7 +2178,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 Les dépenses du programme sont en AE=CP (versements à BPI), aucun reste à payer n'est donc à constater au 31 décembre de chaque année.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2021 Avances remboursables et prêts bonifiés aux entreprises touchées par la Justification au premier euro crise de la covid-19 Programme n° 877 85 -->
 
 ### Justification par action
 
@@ -2275,6 +2207,5 @@ Le programme couvre le versement d'avances remboursables et de prêts à taux bo
 Par décret n° 2020-1140 du 15 septembre 2020, le dispositif a été ouvert aux petites et moyennes entreprises (PME) et entreprises de taille intermédiaire (ETI). Une attention toute particulière est portée au plan d’affaires de la société afin de juger de son caractère réaliste ou non en comparaison des exercices précédents, et surtout au prévisionnel de trésorerie qui est le meilleur indicateur des besoins de la société et de sa gestion des liquidités. Les entreprises en plan de sauvegarde ou de redressement sont éligibles au dispositif. Pour chaque dossier, les éléments suivants sont également pris en compte par le service instructeur : positionnement économique et industriel ou service de l’entreprise, comprenant son caractère stratégique, son savoir-faire reconnu et à préserver, sa position critique dans une chaîne de valeur et l’importance sociale de l’entreprise au sein d’un territoire ; ainsi que sa capacité de retournement. Il ne peut être opposé aux services instructeurs un droit à bénéficier de ce dispositif. Les décisions d’octroi ont fait l’objet d’un arrêté du ministre chargé de l’économie.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 Programme n° 877 Justification au premier euro PLR 2021 -->
 
 La sous-exécution par rapport aux crédits disponibles en 2021 est liée à une forte mobilisation par les entreprises des premiers dispositifs d’urgence déployée par l’État, dont le prêt garanti par l’État (PGE), qui a eu des résultats supérieurs aux estimations. Les entreprises se sont donc moins tournées vers le dispositif d’avances remboursables et prêts bonifiés du programme 877, sollicité une fois toutes les demandes au titre des dispositifs dits « génériques » non abouties.

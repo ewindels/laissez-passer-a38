@@ -48,7 +48,6 @@ errata:
 # 2015
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Recherche et enseignement supérieur
 
@@ -97,7 +96,6 @@ Montants en exécution hors PIA (en Md€) :
 AE CP
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 3 -->
 
 Passage de la LFI à l'exécution budgétaire (en Md€ de CP) :
 
@@ -142,7 +140,6 @@ dépenses d’opérations financières dépenses de fonctionnement
 dépenses de personnel
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 Dépenses fiscales et budgétaires (en Md€) :
 
@@ -205,7 +202,6 @@ opérateurs
 [^13]: 13 354 12 310
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 5 -->
 
 ## Synthèse
 
@@ -224,7 +220,6 @@ Malgré une légère baisse des crédits de paiement de la mission par rapport �
 Le constat d’une budgétisation plus sincère des bourses sur critères sociaux sur le programme 231 peut être renouvelé. Un dérapage sur les aides au mérite, anticipé par la Cour, a toutefois nécessité l’ouverture de crédits supplémentaires, par décret d’avance du 27 novembre 2015.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Sur le programme 142, la « dette » de l’État vis-à-vis des établissements d’enseignement supérieur agricole privés s’est réduite, mais un report de charges demeure à hauteur de 0,46  M€ en autorisations d’engagement (AE) et 0,89 M€ en crédits de paiement (CP).
 
@@ -249,7 +244,6 @@ La gestion des autorisations d’engagement des fonds de concours provenant d’
 La mission n’a pas connu de dépassement en exécution.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 7 -->
 
 Les appels de contributions des OSI, en particulier au titre de l’agence spatiale européenne (ESA) pourraient soulever, à moyen terme, des difficultés de financement. Une augmentation de la « dette » de la France vis-à-vis de l’ESA est attendue au cours des cinq prochaines années, un apurement des arriérés étant désormais envisagé à horizon 2024.
 
@@ -273,7 +267,6 @@ Recommandation n° 1 : veiller à ce que les documents prévisionnels de gestion
 Recommandation n° 2 : appliquer pour le programme 191 les dispositions de l’article 95 du décret du 7 novembre 2012 sur l’identification des dépenses inéluctables et obligatoires.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Recommandation n° 3 : réduire les impasses constatées, au titre des crédits disponibles, pour les dépenses de contributions aux organisations scientifiques internationales.
 
@@ -290,7 +283,6 @@ Recommandation n° 8 : étudier la rationalisation du dispositif de dépenses fi
 Recommandation n° 9 : produire un plan de financement des 40 000 logements à construire intégrant les ressources consolidées du MENESR et du ministère chargé du logement.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 9 -->
 
 ## Sommaire
 
@@ -318,7 +310,6 @@ Recommandation n° 9 : produire un plan de financement des 40 000 logements à c
 <!-- /sommaire -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ## Introduction
 
@@ -333,7 +324,6 @@ En revanche, la recherche participe, comme l’année dernière, à l’effort d
 [^1]: 1 Sur ces 30 Md€, 70,8 % (21,9 Md€) relèvent du PIA1, 17,3 % (5,34 Md€) du PIA2, et 12 % (3,7 Md€) du Plan Campus.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 11 -->
 
 # 1 Les dépenses et la gestion des crédits
 
@@ -398,7 +388,6 @@ Comme en 2014, la consommation d’AE dans Chorus est minorée. Une différence 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 13 -->
 
 ### 1.2 La programmation des crédits
 
@@ -415,7 +404,6 @@ Hormis la fusion de l’ancien programme 187 et du programme 172 (cf. ci-dessus)
 [^4]: 4 11 actions contre 20 dans les deux programmes 172 et 187 en LFI 2014. 5 Pour tenir compte du fait que l’Observatoire des sciences et des techniques (OST), jusqu’à présent opérateur figurant à l’action 1 du programme 172, est désormais rattaché au Haut conseil de l'évaluation de la recherche et de l'enseignement supérieur (HCERES). 6 Dédiée à la délégation aux usages de l’internet, suite au rattachement de ce dispositif, en cours de gestion 2013, au ministère de l’économie, de l’industrie et du numérique.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ##### 1.2.2 Les hypothèses de budgétisation
 
@@ -466,7 +454,6 @@ L’un des faits marquants de la budgétisation initiale 2015 est le prélèveme
 [^7]: 7 Un prélèvement sur le FDR de 18 des 30 chancelleries a été réalisé (1,77 M€ en AE=CP). Les montants prélevés excédant le montant de la SCSP, celles-ci ont restitué des crédits au moyen de quatre fonds de concours ouverts en décembre 2015. 8 Seuls les établissements dont le FDR représentait plus de 65 jours de fonctionnement décaissable (plus de deux fois le seuil prudentiel) ont été concernés. Un retraitement a été effectué pour les établissements ne bénéficiant pas des RCE.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 15 -->
 
 Un nouveau prélèvement, d’un montant de 100 M€, était inscrit dans le projet de loi de finances pour 2016. Il a été retiré en cours de discussion au Parlement, par un amendement du Gouvernement gagé, à titre principal, sur la diminution des crédits alloués à la recherche spatiale (-70 M€)11 et au programme 172 (-20 M€)12.
 
@@ -477,7 +464,6 @@ Le code de l’éducation prévoit que le recteur, selon les modalités précis�
 [^9]: 9 La Cour a évalué à 1,53 Md€ le fonds de roulement à la fin de l’exercice 2014 (Rapport sur le bilan de l’autonomie des universités, juin 2015). L’IGF et l’IGAENR estiment le FDR mobilisable entre 25 % et 35 % d’un montant lui-même évalué à 1,397 Md€ en 2013 (La situation financière des universités, mars 2015). 10 « 24 M€ prélevés sur le fonds de roulement de l’université d’Artois : trois questions à Francis Marcoin, son président », dépêche de l’agence AEF, 23 avril 2015. 11 Cette diminution porte sur la contribution à l’agence spatiale européenne (ESA), dont le montant est ajusté pour tenir compte de l’appel à contribution prévisionnel de l’ESA au titre de 2016. 12 Cette diminution est permise par la révision à la baisse du besoin de trésorerie d’ITER, au regard des dernières prévisions connues. 13 La situation financière des universités, rapport IGF n° 2014-m-072-02 - IGAENR n° 2015-012, p. 30.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 La mise en place d’échanges entre les contrôleurs budgétaires académiques et les contrôleurs budgétaires régionaux est un point de vigilance pour l’avenir. Il serait contraire aux principes de bonne gestion budgétaire que le responsable de programme continue à élaborer, de façon non partagée, un diagnostic de la situation financière des opérateurs concernés.
 
@@ -492,7 +478,6 @@ Les crédits de masse salariale notifiés aux opérateurs du programme 150 bén�
 [^14]: 14 Article 19 de l’arrêté du 26 décembre 2013 relatif au cadre de la gestion budgétaire et au contrôle budgétaire des ministères chargés de l’éducation nationale, de l’enseignement supérieur et de la recherche pris en application des articles 88-III et 105 du décret no 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 17 -->
 
 Ajustements opérés sur certains sujets récurrents de financement des établissements d’enseignement supérieur relevant du régime de RCE
 
@@ -507,7 +492,6 @@ Ces différents sujets concernent des montants relativement réduits eu égard a
 [^15]: 15 Le MENESR identifie
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ###### 1.2.2.4 Une sous-budgétisation chronique des contributions aux organisations scientifiques internationales (OSI)
 
@@ -518,7 +502,6 @@ La question, récurrente, de l’insoutenabilité des crédits disponibles pour 
 [^16]: 16 Hors très grandes infrastructures de recherche internationales (TGIR) : ITER, HFSPO, ESRF, ESS, ILL. Le périmètre inclut donc : CERN, CEPMMT, LEBM, CEBM, OEBM, CIRC, ESO, ESA et EUMETSAT, soit 1 Md€ en LFI 2015, contre 137 M€ pour l’ensemble TGIR internationales précité. 17 Le recul a été accentué, lors du vote de la loi de finances, par un amendement, venu minorer de 35 M€ ces crédits. Cette évolution est contrastée : l’effort porte exclusivement sur le programme 172 (-14,9 %), la dotation à l’ESA, sur le programme 193, progressant même légèrement. 18 Au terme de la gestion 2015, le responsable des programmes 172 et 193, évalue l’impasse OSI à un peu plus de 100 M€ par rapport à la LFI, et près de 200 M€ par rapport aux crédits disponibles.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 19 -->
 
 ###### 1.2.2.5 Une programmation qui ne respecte pas l’article 95 du décret GBCP sur le programme 191, portant la recherche duale
 
@@ -531,7 +514,6 @@ La dotation du programme 142 – Enseignement supérieur et recherche agricoles,
 [^19]: 19 « Art. 95 - Les dépenses obligatoires sont les dépenses pour lesquelles le service fait a été certifié au cours de l’exercice précédent et dont le paiement n’est pas intervenu. Les dépenses inéluctables sont les restes à payer à échoir au cours de l’exercice, les dépenses afférentes au personnel en fonction, les dépenses liées à la mise en œuvre des lois, règlements et accords internationaux, ainsi que les dépenses strictement nécessaires à la continuité des services. »
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 AE et 8 M€ en CP, en augmentation notable (+ 9 M€ en AE et + 5,5 M€ en CP). Une enveloppe est spécifiquement consacrée au financement des travaux d’envergure nécessaires à la rationalisation et à la rénovation du site de l'École nationale vétérinaire d’Alfort (ENVA).
 
@@ -552,7 +534,6 @@ Hors MENESR, sur le programme 190, seuls les crédits destinés au financement d
 [^20]: 20 Dont 93 500 € de majoration en AE et CP, à la suite de deux amendements au PLF.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 21 -->
 
 Recommandation n° 3 : réduire les impasses constatées, au titre des crédits disponibles, pour les dépenses de contributions aux organisations scientifiques internationales.
 
@@ -571,7 +552,6 @@ Les besoins de financement du plan de lutte contre le terrorisme annoncé le 21 
 Au titre de la loi n° 2015-1786 du 29 décembre 2015 de finances rectificative pour 2015, 51 M€ de crédits (préalablement rétablis au titre du PIA) ont été annulés en AE et CP sur le programme 172, 0,31 M€ sur le programme 192 et 0,5 M€ sur le programme 142. À l’inverse, 200 000 € ont été ouverts sur le programme 186. Ce montant correspond à une réimputation, au bénéfice de programmes relevant du ministère de la culture et de la communication (MCC), de la réserve parlementaire fixée en LFI pour 2015.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 b) Les principaux fonds de concours et attributions de produits
 
@@ -584,7 +564,6 @@ Le programme 190 a bénéficié d’ouverture de crédits par fonds de concours2
 [^21]: 21 Département des recherches archéologiques subaquatiques et sous-marines, service à compétence nationale rattaché à la direction générale des patrimoines du Ministère de la culture et de la communication. 22 Au titre de participation de la Commission européenne à des projets ERA-NET. 23 Au titre de la participation de la Commission européenne au financement de projets ERA-NET et la vente de publications, d'espaces publicitaires et de l'organisation ou la participation à des colloques, conférences, salons et locations de salles ou d'espaces. 24 Une ouverture de crédits de fonds de concours de 250 M€ en AE (et 0 € en CP) par un arrêté du 8 décembre 2015 (NOR : FCPB1530232A), complétée par : - une ouverture de crédits de fonds de concours de 20 M€ en AE (et 0 € en CP) par un arrêté du 15 décembre 2015 (NOR : FCPB1531059A), que le directeur de programme comme le CBCM expliquent comme étant « des AE non consommables en mesure technique CHORUS pour permettre l’ouverture des CP correspondants » ; - et une ouverture de crédits de fonds de concours de 270 M€ en CP (et 0 € en AE) par arrêté du 17 décembre 2015 (NOR : FCPB1531577A)
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 23 -->
 
 Le programme 192 a bénéficié du rattachement d’un fonds de concours de 98,2 M€ en AE=CP au titre du programme « Nano2017 » conformément à la convention du 22 décembre 2014 signée entre l’État et la Caisse des dépôts et consignations.
 
@@ -605,7 +584,6 @@ Le montant de la mise en réserve applicable aux subventions pour charge de serv
 Le taux de droit commun de mise en réserve de 8 % est appliqué aux bourses et aides versées sur le programme 231. Le CBCM a souligné la faible pertinence d’un tel mécanisme s’agissant de dépenses inéluctables (car liées à la mise en œuvre des lois et règlements) au sens du décret GBCP (article 95). Pour autant, le principe de mise en réserve est inscrit dans le droit budgétaire et il ne serait pas soutenable, au regard de la norme de dépense de l’État, d’en écarter l’ensemble des dépenses dites « de guichet » dont les bourses de l’enseignement supérieur ne représentent au demeurant qu’une fraction.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 La mise en réserve globale des programmes 172 et 193 s’élève à 246,58 M€ en AE et 246,97 M€ en CP. Après une forte progression observée en 2014 (+ 30 %), ce montant global n’augmente que de 6,6 % en AE et 6,8 % en CP, conformément à la stabilisation des taux réduits25, appliqués aux opérateurs : établissements publics à caractère scientifique et technologique (EPST) et établissements publics à caractère industriel et commercial (EPIC). De surcroît, contrairement à ce que prévoit la circulaire relative au cadre budgétaire et comptable des organismes publics et des opérateurs de l’État26, le taux de 0,35 %, prévu pour les dépenses de masse salariale, est appliqué à une masse salariale dite « limitative ». Celle-ci représente une proportion de la SCSP souvent bien supérieure à la part de la masse salariale dans le budget de l’établissement27. Cela contribue à minorer encore davantage les crédits des opérateurs finalement mis en réserve. Une assiette de référence alternative au budget initial, semble donc être retenue, au terme d’un accord entre le responsable de programme et la direction du budget. Il conviendrait toutefois de s’assurer que, pour les opérateurs multi-imputés, la réduction de la réserve soit effectivement répartie proportionnellement entre les programmes financeurs, ce qui ne semble pas le cas, par exemple, pour l’INRA.
 
@@ -614,7 +592,6 @@ Au demeurant, la réserve des opérateurs de la recherche est quasi-stable. Si, 
 [^25]: 25 0,35 % sur les crédits de masse salariale et 4,85 % sur les autres crédits (contre respectivement 0,25 et 3 % en 2013). 26 Celle-ci prévoit que la part des dépenses de personnel est calculée en rapportant l’enveloppe de personnel dans le budget total de l’opérateur. Ce budget est obtenu en considérant l’assiette de référence suivante : budget initial approuvé pour 2014, hors charges calculées, hors dépenses d’investissement financées par des crédits de catégorie 72. 27 Par exemple, environ 83,3 % pour le CNRS, contre 72,5 % dans le budget initial 2014 de l’établissement ; et, respectivement, 86 et 70,3 % pour l’INRA. 28 Pour cette dernière, le calcul a été effectué avec les taux normés, retenus par l’exposé général des motifs du PLF 2015 : 0,5 % sur les crédits de SCSP (titre 3, catégorie 32) ; 8 % pour les crédits d’intervention (titre 6, catégorie 64).
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 25 -->
 
 Les modalités de constitution de la réserve de précaution des autres programmes n’ont pas évolué en 201529. Le programme 190, après mise en réserve initiale et surgel, a constitué, pour ses opérateurs, une réserve de précaution de 46,05 M€ en AE et CP. Pour le programme 186, elle s’est élevée à 5,53 M€ en AE et 5,52 M€ en CP, dont près de 90 % au titre des opérateurs (essentiellement Universcience). Le programme 142 a supporté une mise en réserve de 9,15 M€ en AE et 8,87 M€ en CP, dont 1 M€ de titre 2 en AE et CP. Les crédits mis en réserve s’élèvent à 14,4 M€ en AE=CP pour le programme 191 et à 57,9 M€ en AE et 100,3 M€ en CP pour le programme 192.
 
@@ -644,7 +621,6 @@ Le programme 231 a bénéficié en fin de gestion d’un dégel intégral de sa 
 Comme en 2014, les insuffisances de financement observées pour les contributions appelées par des organismes internationaux ont pu être comblées en mobilisant une partie de la réserve (125,7 M€ en CP, cf. ci-dessus)30. Les opérateurs et les dispositifs d’intervention de l’action 1 du 29 Application des taux normés (0,5 % et 8 %) modulés selon la destination des crédits (notamment la proportion de rémunération de personnel par les opérateurs). 30 127,66 M€ d’AE et 125,66 M€ de CP sur le programme 172 ; 65,03 M€ en AE et CP sur le programme 193.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 programme 172 ont également bénéficié de crédits dégelés31. Pour le reste, un dégel à hauteur de 82 M€ correspond à des reports de charges du CNRS (procédure dite des CP « pilotés », cf. ci-dessous, partie 1.3.4).
 
@@ -665,7 +641,6 @@ Des reports de dépenses sur l’exercice 2016 ont été décidés, sur le progr
 [^31]: 31 En AE=CP : 1 M€ pour les EPST (hors TGIR), 2,08 M€ pour les autres opérateurs et assimilés, 2,01 M€ au titre du financement des TGIR et 2,91 M€ pour l’action 1. 32 Décrets d’avance puis d’annulation des 9 avril et 9 juin 2015, pour 2,7 M€ en AE=CP à chaque reprise. L’annulation du résidu (0,1 M€), par décret d’avance du 23 octobre 2015, a été complétée, dans le cadre du schéma de fin de gestion, par un surgel de 0,98 M€ en AE et 0,77 M€ en CP, afin de contribuer au respect de la norme de dépense de l’État. Ces crédits, correspondant à des opérations reportables d’Universcience, devraient faire l’objet d’un report sur l’exercice 2016.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 27 -->
 
 Ceux-ci font l’objet d’une demande de report33. Fin 2015, la procédure a mobilisé 82 M€, exclusivement sur les crédits du CNRS, dont la trésorerie a permis de gager l’opération. Le ministère anticipe un report de la totalité des crédits correspondants. Une telle pratique mobilise astucieusement les fonds de roulement parfois importants de certains organismes34 (cf. graphique n° 9, p. 115). Elle conduit toutefois à biaiser le respect effectif de la norme de dépense en CP. En outre, ainsi que la Cour l’avait anticipé, elle tend à se renouveler, compte tenu de difficultés récurrentes pour boucler les schémas de fin de gestion.
 
@@ -682,7 +657,6 @@ Recommandation n° 4 : décider et construire un schéma de résorption des repo
 [^33]: 33 Avec, le cas échéant, un versement anticipé aux opérateurs concernés en tout début de gestion. Utilisée début 2015, cette modalité n’a pas été retenue pour le CNRS. 34 L’ANR en 2014, le CNRS en 2014 et 2015.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 # 2 Les grandes composantes de la dépense
 
@@ -713,7 +687,6 @@ Des changements de périmètre expliquent les hausses des plafonds d’autorisat
 De façon récurrente, on observe une sous-exécution des plafonds d’emploi. Sa principale explication, concernant le programme 150 (qui représente 63 % des emplois autorisés chez l’ensemble des opérateurs de la mission) a été formulée par la Cour, en 2015, dans son rapport sur le bilan de l’autonomie des universités : « […] les libertés de gestion laissées aux universités entraînent mécaniquement une déconnexion entre le plafond de masse salariale et celui des « emplois État ». Ce plafond « n’est plus utilisé comme un instrument de pilotage pour les universités […]. Il [tend] à ne devenir qu’une limite au recrutement de fonctionnaires sur ressources propres ».35 La Cour a en effet constaté, lors de ses contrôles, que les opérateurs RCE se montraient prudents quant aux recrutements de nouveaux agents titulaires. Ils peuvent utiliser les crédits associés aux créations d’emplois pour recruter des agents contractuels, prendre en charge le CAS Pensions ou le GVT solde.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 29 -->
 
 Corroborant ce constat, les données de paye à façon transmises par la DGFIP, via le CBCM, font apparaître, pour les opérateurs RCE, une augmentation de 803 ETP des effectifs payés entre décembre 2014 et décembre 2015. Celle-ci résulte :
 
@@ -756,7 +729,6 @@ Source : Cour des comptes d’après LFI et lois de règlement.
 [^35]: 35 L’autonomie financière des universités : une réforme à poursuivre, communication à la commission des finances du Sénat, juin 2015, 152 p. (citation p. 47).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Le constat précédent peut être transposé en partie aux organismes de recherche, opérateurs des programmes 172 et 193. L’autofinancement de la progression tendancielle et mécanique de la masse salariale (du fait notamment du GVT), est ainsi assuré, à ce stade, par la sous-exécution chronique et croissante du plafond d’emploi. Le niveau du plafond, durablement supérieur à l’exécution, constitue à cet égard une marge mobilisable en gestion, reconduite chaque année en LFI.
 
@@ -784,7 +756,6 @@ De même, l’exécution est inférieure au plafond d’autorisation d’emploi 
 Les données d’exécution d’emplois, partielles et provisoires dans l’attente de la parution des RAP,  font état d’un recul presque systématique des emplois sous plafond des grands opérateurs de recherche des programmes 172, 192 et 193. Parallèlement, une augmentation des emplois hors plafond, financés sur ressources propres, est souvent observée (cf. détail par opérateur en annexe n° 2).
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 31 -->
 
 L’exécution du PAE du programme 142, pour sa partie concernant les emplois État affectés dans les opérateurs, est quasi-stable, à 2 694 ETPT.
 
@@ -801,7 +772,6 @@ Avec l’intégration d’une vingtaine d’emplois supplémentaires en provenan
 [^36]: 36 La hausse des prélèvements dus au titre des cotisations vieillesse a été financée selon un forfait annuel (catégorie A : 15 096 € ; cat. B : 11 057 € ; cat. C : 10 123 €). 37 Cette baisse génère une moindre de dépense d’environ 15 M€ par an.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ### 2.2 Les autres dépenses de fonctionnement
 
@@ -835,7 +805,6 @@ Les crédits inscrits en LFI 2015 n’ont pas permis de couvrir intégralement l
 Des reports de charge d’une année sur l’autre sont constatés de façon récurrente (43 M€ en prévision de report 2015 sur 2016). Ils correspondent à des charges à payer sur les dossiers de bourses traités avant la fin de l’exercice et à des dossiers validés après le 31 décembre.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 33 -->
 
 Pour l’aide au mérite, contrairement aux bourses sur critères sociaux, un écart important est constaté entre la prévision et l’exécution +38,24 M€, soit + 136 %). Le budget 2015 faisait l’hypothèse d’une extinction progressive, à compter de la rentrée 2015, de cette aide d’un montant annuel de 1 800 €. Or celle-ci a été maintenue tout en voyant son montant réduit. Un ajustement a été opéré en LFI 2016 (+22,75 M€).
 
@@ -854,7 +823,6 @@ Contrairement à la tendance 2013-2014, l’exécution 2015 montre une augmentat
 En effet, à la différence de 2014, les crédits de l’ANR n’ont pas donné lieu à d’importantes annulations en fin de gestion. Le potentiel de trésorerie de l’agence, qui avait permis de gager annulations et reports de CP au cours des années précédentes, apparaît désormais épuisé (cf. graphiques n° 8, 9 et tableau n° 32 pp. 114-115 en annexe 13). La LFI 2015 a prolongé le mouvement de baisse, engagé en 2012, des crédits d’intervention de l’agence (cf. graphique n° 10 p. 116, annexe 13). La dotation 2016 marque une stabilisation des moyens alloués, ainsi que la confirmation d’une budgétisation en AE≠CP, préconisée par la Cour (555,2 M€ en AE et 560 M€ en CP). Dans ce contexte de réduction des capacités d’intervention de l’agence, on relève une baisse régulière des montants moyens d’engagements ainsi que des taux de succès sur appels à projets (cf. graphique n° 11 p. 117, annexe 13).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Compte tenu de la baisse des moyens d’intervention et de l’épuisement du potentiel de trésorerie, une gestion fine des prévisions d’engagements et de décaissements est requise, afin notamment d’apurer les engagements les plus anciens. À cet égard, une mission conjointe de l’inspection générale de l’administration de l’éducation nationale et de la recherche (IGAENR) et du contrôle général économique et financier (CGEFi), a été chargée, en 2015, de conduire une analyse de l’encours d’engagements de l’agence. Au regard des préconisations attendues de la mission, l’ANR devrait définir, en lien avec le ministère et avec le contrôleur général de l’établissement, les objectifs d’apurement à moyen terme, et le processus à mettre en place afin d’éteindre rapidement les engagements les plus anciens. Il conviendra donc d’observer, en 2016, l’efficacité de telles mesures.
 
@@ -878,7 +846,6 @@ Recommandation n° 5 : fiabiliser les prévisions de décaissement de l’ANR, c
 Il s’agit principalement de dépenses des programmes 150, 231 et 186, correspondant à des opérations immobilières CPER et hors CPER. Sur le programme 150, qui représente l’essentiel des dépenses,  les CP sont en légère augmentation en 2015, après avoir diminué de 2012 à 2014. Les AE, qui augmentaient depuis 2012, sont divisées par deux entre 2014 et 2015.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 35 -->
 
 Le Commissariat général à l’investissement recense les projets d’investissement dont le financement apporté par l’État ou ses établissements publics est au moins égal à 20 M€. Il mène une contre-expertise des projets excédant 100 M€ (décret n° 2013-2011 du 23 décembre 2013, pris en application de l'article 17 de la LPFP 2012-2017). Ces projets, lorsqu’ils dépassent 100 M€, doivent également être soumis au CGI qui conduit une contre-expertise. Pour le périmètre MIRES, 44 projets d'investissements, dont 7 ont été soumis au CGI, sont recensés.
 
@@ -907,7 +874,6 @@ Le volet « immobilier universitaire » du CPER 2015-2020 représente un engagem
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ##### 2.4.2 Les opérations réalisées dans le cadre du plan campus
 
@@ -924,7 +890,6 @@ Les constats faits dans la NEB portant sur l’exercice 2014 restent d’actuali
 [^38]: 38 Il s’agit des projets « campus » de Lille (110 M€), de Lorraine (90 M€), de Paris Est (55 M€), de chacun des quatre campus « prometteurs » (30 M€ X 4), de chacun de quatre campus « innovants » (20 M€ X 4) et de Toulouse - Le Mirail (175 M€). 39 La LPFP 2012-2017 permet aux universités d’emprunter auprès de la BEI pour accélérer le lancement des opérations.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 37 -->
 
 du programme 15040, nécessité d’y ajouter les fonds de concours apportés par des tiers dans le cadre du CPER41, caractère artificiel de l’imputation d’une part de la SCSP des opérateurs aux dépenses immobilières et de maintenance (du fait notamment de l’adoption d’une définition variable, selon les opérateurs, de la notion de « maintenance »).
 
@@ -939,7 +904,6 @@ Le paysage des opérateurs évolue chaque année. L’exercice 2015 est marqué 
 [^40]: 40 Ceux-ci regroupent des crédits d’investissement (titre 5), des dotations en fonds propres versées aux établissements (titre 7), des dépenses de fonctionnement courant (catégorie 31) et divers crédits versés au titre de la maintenance, de la sécurité ou de la contribution aux universités bénéficiant de la dévolution du patrimoine (catégorie 32). 41 Les fonds de concours CPER s’élèvent en 2015 à 3,22 M€ en AE / 21,08 M€ en CP pour le programme 150 et à 3 M€ en AE / 8,86 M€ en CP pour le programme 231.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Cinq grandes écoles accèdent aux RCE42, ce qui porte à 109 le nombre d’opérateurs RCE dans le périmètre du programme 150. Il reste, dans ce même périmètre, 102 opérateurs hors RCE, mais ceux-ci ne perçoivent que 2,7 % du montant total des SCSP versées aux opérateurs du programme en 2015.
 
@@ -956,7 +920,6 @@ Pour le programme 231 où l’effort financier porte principalement sur les bour
 [^42]: 42 L’Institut national des sciences appliquées de Rennes, l’École nationale supérieure de chimie de Rennes, l’École nationale supérieure des arts et métiers, l’École nationale supérieure d’informatique pour l’industrie et l’entreprise et l’École nationale supérieure de la nature et du paysage de Blois. 43 Compte-tenu de l’accession de divers opérateurs aux RCE, depuis 2012, et des fusions ou suppressions d’opérateurs, depuis cette même année, la comparaison entre les crédits 2012 et 2015 s’effectue en retenant les seuls opérateurs qui bénéficiaient des RCE en 2012 et qui continuent à recevoir une SCSP en 2015 (93 opérateurs).
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 39 -->
 
 Pour les établissements d’enseignement supérieur agricole (programme 142), la SCSP retrouve en 2015 son niveau de 2013, soit 63 M€ (l’année 2014 ayant été marquée par un ressaut de 5 M€ s’expliquant par le versement d’une subvention exceptionnelle à l’École nationale vétérinaire d’Alfort). Les crédits du titre 7, de 15 M€ en exécution 2015, sont en revanche dynamiques (+ 83 % depuis 2013)
 
@@ -971,7 +934,6 @@ En ce qui concerne le programme 186, la reconduction, en 2015, de la subvention 
 [^44]: 44 En raison de la poursuite de l’augmentation de l’enveloppe des fonds dédiés : aux charges nucléaires de long terme du CEA, pour les installations en exploitation ou à l'arrêt au 31 décembre 2009 ; ainsi qu’au financement des opérations de démantèlement et assainissement en cours. Sans cette augmentation, les crédits de SCSP exécutés du CEA seraient à la baisse de 35,1M€.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ###### 2.5.1.3 La notification des crédits
 
@@ -988,7 +950,6 @@ La Cour avait adressé le 3 novembre 2014 un référé sur l’allocation des mo
 Un modèle rénové d’allocation des moyens, baptisé MODAL, s’applique depuis 2015 aux écoles d’ingénieur. Il intègre la masse salariale en sanctuarisant 70 % de celle-ci, afin de ne pas remettre en cause différences historiques de dotation. L’application de ce modèle aux 45 L’autonomie financière des universités : une réforme à poursuivre, op. cit., p. 85 universités s’est heurtée à une opposition de la CPU. Le MENESR indique que la réflexion se poursuit. En 2015, les données fournies par le modèle SYMPA, concernant le nombre d’étudiants inscrits, ont été utilisées pour répartir entre différentes universités 314 emplois sur les 1 000 créés au cours de cet exercice.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 41 -->
 
 Le dispositif de compensation de l’exonération des étudiants boursiers évolue depuis 2014 afin d’aboutir, d’ici 2016, à une compensation au coût réel. La perte de recette liée à l’exonération des enseignants-stagiaires des ESPE fait l’objet d’une compensation spécifique.
 
@@ -1001,7 +962,6 @@ Cette recommandation reste d’actualité. En effet, si l’infocentre déployé
 [^46]: 46 Le MENESR indique que « des échanges sont en cours avec l’ANR pour que ces données, destinées à déterminer précisément de quelles ressources chacun des opérateurs de l’État concerné dispose au titre des investissements d’avenir, soient incluses dans les extractions de son infocentre PIA qu’elle fournit régulièrement à l’administration du MENESR » (réponse à la Cour).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Recommandation n° 6 : intensifier le travail engagé pour assurer la traçabilité de l'utilisation des crédits extrabudgétaires et des bénéficiaires finaux de ces crédits.
 
@@ -1014,7 +974,6 @@ Le nombre d’opérateurs RCE ayant accusé un déficit en 2014 continue à se r
 [^47]: 47 Résultat net comptable, EBE, CAF, CAF / produits encaissables, FRNG, FR en jours de charges décaissables, BFR, durée moyenne du crédit client, durée moyenne du crédit fournisseur, trésorerie, trésorerie en jours de charges décaissables, ressources propres / produits encaissables.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 43 -->
 
 <!-- tableau id=p043-t205 pages=43 -->
 - **Titre** : Tableau n° 9 : opérateurs RCE en déficit entre 2011 et 2014
@@ -1034,7 +993,6 @@ La grille d’alerte renseignée par MENESR48, depuis 2012, permet en outre d’
 [^48]: 48 Le CBCM s’est également doté d’une grille d’alerte, dont les résultats ne recoupent pas exactement ceux de la grille de la DGESIP (ce qui s’explique par la prise en compte, par le CBCM, des services interuniversitaires). 49 Niveau 1 : situation très dégradée, insoutenabilité ; Niveau 2 : situation dégradée avec risque d’insoutenabilité à moyen terme ; Niveau 3 : situation fragile ; Niveau 4 : un indicateur dégradé. 50 Antilles, Clermont-Ferrand 2, Grenoble 1, Guyane, INP Grenoble, Marne-la-Vallée, Paris 13 - Paris Nord Villetaneuse, Pau - Pays de l'Adour, Toulouse 3.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ##### 2.5.3 L’allocation des moyens et le suivi des autres opérateurs
 
@@ -1055,7 +1013,6 @@ Le programme 191, recherche duale civile et militaire, finance les activités de
 [^51]: 51 Les contrats d’Agro Paris Tech et Bordeaux Sciences Agro avaient pu être signés en 2013. 52 Avec la signature des contrats de l’ENVT et de l’ENGEES.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 45 -->
 
 Le périmètre des opérateurs rattachés au programme 192¸ recherche et enseignement supérieur en matière économique et industrielle, a été modifié par le rattachement du Laboratoire national de métrologie et d’essais (LNE) et la création, à compter du 1er janvier 2015, de CentraleSupélec, par fusion de Supélec et de l’École centrale : ce grand établissement autonome pour la gestion de sa masse salariale est désormais rattaché au programme 150 (il a perçu une SCSP de 38 M€ en 2015). Compte-tenu de ces reconfigurations, les opérateurs du programme 192 représentent une dépense de 324,8 M€ en exécution 2015 (CP). Celle-ci est répartie entre des crédits du titre 2 (102,1 M€ pour les six écoles des mines et le groupement des écoles nationales d’économie et statistique - GENES) du titre 3 (215,3 M€ pour les écoles des Mines, l’institut Mines-Télécom, le GENES et le LNE) et du titre 6 (bourses sociales à hauteur de 5,5 M€ pour les écoles des mines, l’IMT et le GENES). Les dépenses de fonctionnement sont en légère diminution, ce qui soulève les mêmes difficultés que celles mentionnées à propos de certains établissements d’enseignement supérieur (cf. ci-dessous).
 
@@ -1072,7 +1029,6 @@ Comme en 2014, la MIRES compte 24 dépenses fiscales : 16 lui sont rattachées �
 [^53]: 53 Actualisé à 10,03 Md€ en PAP 2015. L’estimation pour 2015 est de 9,6 Md€.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Au titre de l’article 18 de la loi de programmation des finances publiques (LPFP) pour les années 2012 à 2017, des évaluations ont été conduites jusqu’en 201454. Cet article a été abrogé avec l’adoption d’une nouvelle LPFP. Néanmoins, deux évaluations sont prévues, en 2016, concernant le programme 19255.
 
@@ -1085,7 +1041,6 @@ Le crédit d’impôt en faveur de la recherche (CIR), deuxième dépense fiscal
 [^54]: 54 Trois études avaient été effectuées en 2014, exclusivement sur le programme 192. Par ailleurs, trois études ont été effectuées, depuis l’entrée en vigueur de la loi, pour les dispositifs rattachés aux programmes du MENESR (231 et 172, mais hors CIR). 55 Pour le crédit d’impôt innovation (CII), de création récente et le dispositif d’exonération totale ou partielle des bénéfices réalisés par les jeunes entreprises innovantes (JEI), qui doit prendre fin au 31 décembre 2016.
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 47 -->
 
 En 2015, a été créée une instance de conciliation  visant à sécuriser les conditions de sa mise en œuvre, par les contribuables (le champ de cette instance inclut également le crédit d'impôt innovation)56.
 
@@ -1110,7 +1065,6 @@ Dépense fiscale
 [^56]: 56 Cette instance intervient, avant la fin d'un contrôle fiscal, sur les désaccords, notifiés dans le cadre d'une procédure contradictoire, portant sur la réalité de l'affectation, à la recherche ou à l'innovation, des dépenses prises en compte pour la détermination du CIR et du CII. Elle a pour objectif d’améliorer les relations entre l’administration fiscale et les contribuables en diminuant les recours contentieux contre les expertises fiscales. Elle sera compétente pour les litiges qui lui seront soumis à partir du 1er juillet 2016.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Source : Cour des comptes à partir de données DGRI, DLF et des LFI.
 
@@ -1129,7 +1083,6 @@ Comme chaque année, le périmètre de ces mesures est arrêté pour 2016  entre
 [^57]: 57 Par des précisions méthodologiques relatives à l’indicateur 3.3 du programme 172 « Mesures de l’impact du crédit d’impôt-recherche » et par la création d’un second sous-indicateur, relatif à l’accroissement de l’intensité en R&D (secteurs marchands). 58 Rapport de synthèse, Développement et impact du crédit d’impôt recherche : 1983-2011, MENESR/DGRI, avril 2014. 59 Ce qui signifie qu’un euro de CIR reçu par les entreprises est investi dans des dépenses de recherche supplémentaires. 60 Ce qui signifie qu’un euro de CIR reçu par les entreprises est investi dans des dépenses de recherche supplémentaires allant au-delà de la simple addition : il y a effet multiplicateur.
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 49 -->
 
 Ces évaluations concernent les principales dépenses du programme 192, les autres dépenses ayant un coût considéré comme non significatif. Par ailleurs, l’impact de la plupart d’entre elles pose question. Plusieurs dispositifs fiscaux se cumulent en matière de financement en fonds propres des PME, sans qu’il soit aisé de relier l’impact des mesures fiscales aux résultats.
 
@@ -1152,7 +1105,6 @@ Les éléments de suivi financier actualisés font apparaître, pour les actions
 [^61]: 61 Le PIA 2 a ouvert 5,33 Md€ de crédits au titre de la MIRES, et répartis ainsi : 4,11 Md€ initialement prévu sur le programme 409 – Écosystèmes d’excellence, ramenés à 3,99 Md€ ; 1,22 Md€ au titre du programme 410 - Recherche dans le domaine de l’aéronautique. 62 Dont 4,99 Md€ au titre du PIA 2, à la suite de divers redéploiements de crédits internes au PIA 2, validés par la LFR n° 2014-1655 du 29 décembre 2014.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 42 % des ressources PIA 1, et 4 % des ressources PIA 2 (cf. annexe n° 10).
 
@@ -1163,7 +1115,6 @@ Fin 2015, les dossiers d’évaluation de fin de période probatoire ont été d
 [^63]: 63 Le jaune « investissements d’avenir », annexé au PLF 2016, précise que « cette décision fait suite au départ de cinq établissements majeurs de la communauté d’universités qui mettait fortement en cause la nature même et le caractère collectif du projet en le privant de forces conséquentes ». 64 Le jaune « investissements d’avenir », annexé au PLF 2015, mentionnait, à ce titre, la modification du périmètre de l’IDEX Sorbonne Université, le retard dans le déploiement des projets, les effets de dilution issus de la reformulation des objectifs et, concernant les COMUE, le risque lié au « mécano institutionnel qui peut parfois se substituer à la réflexion sur l’ambition réelle pour le site ». 65 Le jaune « investissements d’avenir », annexé au PLF 2016, mentionne « l’instabilité des périmètres des IDEX […] », les effets de dilution déjà signalés en PLF 2015 et « le risque lié au fait que la création des COMUE ne suffit pas en soi à fédérer dans les établissements publics les compétences suffisantes pour obtenir une visibilité comparable aux meilleures universités mondiales. »
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 51 -->
 
 Par ailleurs, les 36 « initiatives d’excellence en formation innovantes » (IDEFI) ont été auditées en novembre 2015 : 4 sont classées en difficulté et font l’objet d’un suivi particulier. Concernant les laboratoires d’excellence (LABEX), pour dix d’entre eux, les audits PIA1 réalisés en 2015 ont donné lieu à recommandations et demande d’un plan d’action à transmettre à l’ANR, avant une visite de site. Deux LABEX ont en outre été auditionnés par le comité de pilotage. Enfin, quatre conventions relatives à des projets de recherche hospitalo-universitaire sont en voie de finalisation dans le cadre du PIA2.
 
@@ -1178,7 +1129,6 @@ Par ailleurs, les 36 « initiatives d’excellence en formation innovantes » (I
 Des retours de crédits issus des PIA vers la MIRES ont été opérés pour des actions qui ne correspondent pas à des investissements d’avenir et auraient dû être financés à partir de crédits budgétaires. C’est le cas du programme 150, dans le cadre d’appels à projets visant la transition numérique de l’État66, cette action relevant des dépenses budgétaires de modernisation des systèmes d’information de l’État. Des crédits PIA ont été également utilisés pour subventionner des opérations initialement 66 Ainsi, par arrêté de rattachement de crédits de fonds de concours du 3 décembre 2015, 150 000 € ont été ouverts en AE et CP sur le programme 150. Ces crédits proviennent du fonds « Transition numérique de l’État et modernisation de l’action publique », doté de 150 M€ issus du PIA, et géré par la Caisse des dépôts et consignations. Dans le cadre d’un appel à projet du 22 décembre 2014, le MENESR a été déclaré bénéficiaire d’une subvention de 150 000 €, au titre du projet « data ESR ». Une convention de financement prévoit le versement de cette subvention par création d’un fonds de concours ad hoc.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 financées sur crédits budgétaires, comme c’est le cas du programme A350XWB.
 
@@ -1205,7 +1155,6 @@ Toutefois, ce programme composite de soutien à l’A350, lancé à partir d’A
 [^67]: 67 Cour des comptes, Rapport public thématique, Le programme d’investissements d’avenir, Une démarche exceptionnelle, des dérives à corriger, décembre 2015, 187 pages, disponible sur www.ccomptes.fr. 68 Arrêté du 15 décembre 2015 portant ouverture de crédits de fonds de concours. 69 Réponse de la DRI à la Cour, confirmée en entretien par le CBCM.
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 53 -->
 
 L’explication de cette opération se comprend à partir des quatre premières lignes du tableau n° 10 qui distinguent les AE et CP du budget général (BG) des fonds de concours (FDC) provenant de l’Onera (lui-même financé par le PIA1 puis le PIA2). Alors que pour les années précédentes il y avait égalité entre AE et CP du FDC, le tableau montre qu’en 2015 les CP du FDC excèdent de 20 M€ les AE du FDC. La cause de ce décalage est que 290 M€ d’AE reportées depuis 2012, car résultant d’une convention, existent bien, mais dans la ligne des AE du BG.
 
@@ -1216,7 +1165,6 @@ La création d’AE qualifiées de « non consommables » serait donc aussi à p
 [^70]: 70 Réponse complémentaire de la DRI du 19 février 2016
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 La Cour, dans son RPT de décembre 2015 sur les investissements d’avenir avait déjà commenté cette utilisation d’un fonds de concours pour faire transiter les crédits d’un PIA vers le budget général pour le financement des avances pour l’A350, et considéré que l’Onera servait en fait de « paravent » à la DGAC. Aussi avait-elle émis la recommandation de « proscrire le recours à des opérateurs « écrans » dont l’intervention est sans utilité par rapport à la gestion budgétaire habituelle des opérations concernées ».
 
@@ -1231,14 +1179,12 @@ Le programme 192 portant la recherche en matière économique et industrielle a 
 [^71]: 71 Art. 17 LOLF : « L’emploi des fonds doit être conforme à l’intention de la partie versante ». 72 La convention mentionne uniquement la direction du transport aérien (DTA) de la DGAC. La DGAC est par ailleurs le signataire de la convention avec l’ONERA engageant ce dernier à ses versements annuels au FDC pour le soutien à l’A350.
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 55 -->
 
 2013 à 2015 (de 716,3 M€ à 604 M€). À compter de 2015, en application d’une convention signée en 2014 entre la Caisse des dépôts et l’État73 ce programme se voit rattacher par voie de fonds de concours, à hauteur de la baisse des dépenses d’intervention observée (soit, pour 2015, 98,2 M€ en AE=CP) les crédits destinés à un projet financé par le PIA2 (« Nano2017 » relatif à l’industrie des semi-conducteurs, dont la société STMicroelectronics est le chef de file).
 
 [^73]: 73 Convention du 22 décembre 2014 entre l'État et la Caisse des dépôts.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 # 3 Régularité, soutenabilité et performance budgétaires
 
@@ -1273,7 +1219,6 @@ Sur le programme 190, la soutenabilité du BOP 5 est à surveiller. Ce BOP prés
 Faute de crédits de paiement suffisants, l’exercice 2015 s’est soldé par 19,2 M€ de restes à payer – soit près de 30 % des crédits, hors fonds de concours, de ce BOP. Une légère réduction de ce déséquilibre est espérée en 2016 (le montant des impayés pourrait être ramené en fin d’année à une quinzaine de millions d’euros) mais la situation financière de ce BOP reste en tout état de cause très tendue.
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 57 -->
 
 ##### 3.2.2 Les enjeux de soutenabilité
 
@@ -1300,7 +1245,6 @@ Sous réserve de fiabilité des données figurant dans le jaune « opérateurs �
 La NEB 2014 avait souligné que le plan de construction de 40 000 logements aura pour effet d’accroître encore ces engagements, qui doivent être surveillés, et recommandait la réalisation d’un plan de financement intégrant les ressources consolidées du MENESR et du ministère du logement. En réponse à cette recommandation, le MENESR indique qu’une mission dédiée au suivi de ce plan effectue « […] une mise à jour annuelle des opérations inscrites dans les objectifs du plan […] en lien avec le ministère du logement, de l'égalité des territoires et de la ruralité. » Pour autant, on relève toujours l’absence de document présentant de façon consolidée le montant et les modes de financements prévus par ces deux ministères, pour conduire ce plan de construction devant mobiliser des subventions d’investissement et des prêts aidés.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 Recommandation n° 9 : produire un plan de financement des 40 000 logements à construire intégrant les ressources consolidées du MENESR et du ministère chargé du logement.
 
@@ -1317,7 +1261,6 @@ On constate un report de dépenses, à ce stade non soutenables, sur les crédit
 -une première dotation des programmes 172 et 193 de 126 M€ (soit une annuité théorique de 21 M€) ; - mais également une « rallonge » annoncée par le Premier ministre et estimée par le MENESR, pour le secteur de la recherche, à 79 M€ (soit 16 M€ par an, sur cinq annuités, à compter de 2016). À ce jour, cette enveloppe supplémentaire n’est financée ni dans le cadre du schéma de fin de gestion 2015, ni en LFI 2016.
 
 <!-- p. 59 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 59 -->
 
 ###### 3.2.2.5 Les contributions aux OSI
 
@@ -1336,7 +1279,6 @@ Une telle anticipation ne peut qu’être entourée, au vu des révisions succes
 [^74]: 74 De l’ordre de 0,9€ contre 1 CHF. 75 De l’ordre de 0,8€ contre 1 CHF. 76 0,71€ contre 1 CHF.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 ###### Graphique n° 4 : évolution prévisionnelle des transferts en LFI vers l’ESA et de la « dette » de financement de la France (en M€)
 
@@ -1359,7 +1301,6 @@ Le MENESR souligne la démarche de simplification des indicateurs de performance
 Pour le programme 150, celle-ci conduit à en réduire le nombre de 20 en 2014 à 18 en 2015. En pratique, cette réduction s’est effectuée en fusionnant certains indicateurs. Or ces fusions conduisent non à créer un nouvel indicateur mais à agréger, dans des tableaux enrichis, les données hétérogènes correspondant aux indicateurs fusionnés : en 2015, le nouvel indicateur 3.1 « production scientifique des opérateurs du programme », agrège des données des anciens indicateurs 3.1 (« production scientifique », mesurant le pourcentage des publications des opérateurs dans la production scientifique européenne et mondiale) et 3.2 (« reconnaissance scientifique », mesurant l’audience bibliométrique moyenne d’une publication des opérateurs, exprimée en « facteur d’impact »). De même, le nouvel indicateur 5.3 « coopération internationale » juxtapose des données afférentes aux deux indicateurs dont il est issu : nombre d’inscrits en thèses en cotutelle et pourcentage des articles co-publiés avec un pays membre de l’Union européenne. Il ne s’agit donc pas d’une véritable simplification.
 
 <!-- p. 61 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 61 -->
 
 Le constat déjà fait à plusieurs reprises par la Cour d’une absence de rémunération à la performance des universités, en termes d’insertion professionnelle77, et plus généralement dans les divers domaines pour lesquels sont renseignés les indicateurs de performance, reste d’actualité.
 
@@ -1372,7 +1313,6 @@ Pour le programme 191 « recherche duale civile et militaire », la Cour avait r
 [^77]: 77 Référé du 3 novembre 2014 sur l’allocation des moyens de l’État aux universités, rapport sur le bilan de l’autonomie financière des universités, juin 2015, op. cit. 78 Projets annuels de performances MIRES annexés au PLF pour 2014, p. 33. 79 8,5 % d’ici 2015 selon le PAP 2014 ; 8,2 % d’ici 2017 selon le PAP 2016. 80 2,5 % d’ici 2015 selon le PAP 2014 ; 2,3 % d’ici 2017 selon le PAP 2016.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 # 4 Les recommandations de la Cour
 
@@ -1393,7 +1333,6 @@ Pour le programme 191 « recherche duale civile et militaire », la Cour avait r
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 63 -->
 
 ### 4.2 Récapitulatif des recommandations formulées au titre de la gestion 2015
 
@@ -1418,7 +1357,6 @@ Recommandation n° 8 : étudier la rationalisation du dispositif de dépenses fi
 Recommandation n° 9 : produire un plan de financement des 40 000 logements à construire intégrant les ressources consolidées du MENESR et du ministère chargé du logement.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : principaux mouvements réalisés par voie réglementaire (reports, transferts, virements)
 
@@ -1437,7 +1375,6 @@ Recommandation n° 9 : produire un plan de financement des 40 000 logements à c
 -Report de 3,5 M€ en AE et 16,2 M€ en CP au titre de divers reports anticipés ;
 
 <!-- p. 65 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 65 -->
 
 -Annulation de 8 M€ en AE=CP pour le financement du plan de lutte contre le terrorisme (décret du 9 avril 2015) ;
 
@@ -1462,7 +1399,6 @@ Recommandation n° 9 : produire un plan de financement des 40 000 logements à c
 -Report de 32 671 € en AE et 500 150 € en CP par arrêté du 27 mars 2015 portant report de crédits ; - Annulation de 5,48 M€ en AE et CP par décret n° 2015-402 du 9 avril 2015 ; - une mise en réserve de précaution complémentaire de 5 658 045 € en AE et en CP ; - Annulation de 6,82 M€ en AE et CP par décret d’annulation n° 2015-639 du 9 juin 2015, ainsi qu’une annulation de crédits mis en réserve de 11,75 M€ en AE et CP par le même décret ; - Annulation de crédits mis en réserve pour 7,78 M€ en AE et CP, par décret d’avance n° 2015-1347 du 23 octobre 2015 ;
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 -Annulation du reste des crédits mis en réserve, soit 34,79 M€ en AE et 35,43 M€ en CP, par décret d’avance n° 2015-1545 du 27 novembre 2015.
 
@@ -1485,7 +1421,6 @@ Recommandation n° 9 : produire un plan de financement des 40 000 logements à c
 - Transfert sortant vers le programme 191 « Recherche Duale (civile et militaire) » à hauteur d’1,25 M€, afin de financer une partie des contrats de recherche passés par le commissariat à l’énergie atomique et aux énergies alternatives (CEA) (décret de transfert n° 2015-867 du 15 juillet 2015) - Annulations (- 62,6 M€ en AE, dont 44,2 M€ sur la réserve de précaution, et - 66,4 M€ en CP, dont 48,0 M€ sur la réserve de précaution).
 
 <!-- p. 67 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 67 -->
 
 ###### Programme 186
 
@@ -1573,7 +1508,6 @@ MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR
 Cf. données d’exécution 0 ci-dessous.
 
 <!-- p. 71 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 71 -->
 
 <!-- tableau id=p071-t241 pages=71 -->
 - **Titre** : Annexe n° 3 : évolution des autres dépenses de fonctionnement courant hors PIA (en €)
@@ -1606,7 +1540,6 @@ Cf. données d’exécution 0 ci-dessous.
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 <!-- tableau id=p072-t202 pages=72 -->
 - **Titre** : Annexe n° 4 : dépenses d’intervention par catégorie (en €)
@@ -1649,7 +1582,6 @@ Cf. données d’exécution 0 ci-dessous.
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 73 -->
 
 <!-- tableau id=p073-t228 pages=73 -->
 - **Titre** : Annexe n° 5 : : versements effectués en 2015 au titre des opérations Campus financées sur crédits budgétaires
@@ -1689,7 +1621,6 @@ Cf. données d’exécution 0 ci-dessous.
 Aucun financement n’était programmé en 2015 pour les projets Campus non cités.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 <!-- tableau id=p074-t216 pages=74 -->
 - **Titre** : Annexe n° 6 : plan campus : état récapitulatif de l’allocation et de l’emploi des fonds (en M€)
@@ -2032,7 +1963,6 @@ MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 ###### III. Établissements d’enseignement supérieur agricole (programme 142)
 
@@ -2076,7 +2006,6 @@ Source : Cour des comptes d’après données DGER.
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 85 -->
 
 Une augmentation des consommations de dotations en fonds propres, destinées à couvrir les opérations d’investissement, est observée depuis 2013 et prévue pour 2016. Elle correspond aux enjeux immobiliers de l’établissement, à court et moyen terme. En effet, des travaux urgents supplémentaires sont rendus nécessaires par les conséquences d’un incendie ayant fortement endommagé, fin août 2015, des espaces en chantier de la Cité des sciences et de l’industrie. En outre, la réhabilitation envisagée pour la Cité, nécessite une série d’études de programmation, portant principalement sur la structure du bâtiment. À ce titre, 2,5 M€ d’AE ont été ouvertes en 2014 et 2015.
 
@@ -2097,7 +2026,6 @@ CP
 Source : Cour des comptes d’après LFI et Chorus. Pour 2016, les données prévisionnelles sont tirées du PLF
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 ##### Annexe n° 9 : les dépenses fiscales de la MIRES
 
@@ -2236,7 +2164,6 @@ MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 ###### 2. Le crédit d’impôt en faveur de la recherche (CIR)
 
@@ -2259,7 +2186,6 @@ La LFI pour 2014 a introduit deux modifications du dispositif du CIR, concernant
 La LFI pour 2015 porte le taux de 30 %  à 50 % pour les dépenses de recherche exposées dans des exploitations situées dans un département d’outre-mer, et le taux de 20 % est porté à 40 % pour leur dépenses d’innovation, à compter du 1er janvier 2015
 
 <!-- p. 95 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 95 -->
 
 b) Les améliorations apportées au chiffrage depuis 2011
 
@@ -2285,7 +2211,6 @@ Comme le montre le tableau ci-dessous, les projets de lois de finances initiales
 [^81]: 81 Communication à la commission des finances de l’Assemblée nationale au titre de l’article 58-2 de la LOLF, Rapport sur l’évolution et les conditions de maîtrise du crédit d’impôt recherche (CIR), 265 p., juillet 2013, disponible sur www.ccomptes.fr.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 La première source d’incertitude dans le calcul et la prévision de la dépense fiscale du CIR, réside dans le décalage temporel entre le fait générateur de la créance et son chiffrage définitif. La seconde réside dans l’estimation du passage de la créance à la dépense fiscale, et notamment dans le chiffrage du dispositif de remboursement immédiat du CIR, pérennisé au profit des PME à compter du 1er janvier 2011.
 
@@ -2307,7 +2232,6 @@ La LFI pour 2015 a confirmé les nouveaux ordres de grandeur cible estimés (5,5
 [^82]: 82 L’annexe au PLF 2014 a également été enrichie par des précisions méthodologiques relatives à l’indicateur 3.3 du programme 172 « Mesures de l’impact du crédit d’impôt-recherche » et par la création d’un second sous-indicateur.
 
 <!-- p. 97 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 97 -->
 
 c) Détail des hypothèses et modalités de chiffrage
 
@@ -2344,7 +2268,6 @@ Pour chaque année, est appliquée la dernière clé de consommation calculée e
 - 6,3 % la 2ème année d’imputation ;
 
 <!-- p. 98 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 - 1,7 % la 3ème année d’imputation ;
 
@@ -2363,7 +2286,6 @@ Par ailleurs, six millésimes de créances ont un impact sur le coût budgétair
 [^83]: 83 Un coût de 43 M€ au titre des millésimes antérieurs à 2010 ayant encore été observé en 2014 alors que les créances auraient déjà pu être restituées dès 2010 dans le cadre du plan de relance, un coût fixe de 43 M€ a été reconduit en 2015, et réduit à 20 M€ en 2016 au titre de ces anciens millésimes. 84 Tout montant de créance non imputé est restitué la 4ème année. 85 À hauteur de 4 % en 2015 et de 2,5 % en 2016.
 
 <!-- p. 99 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 99 -->
 
 ###### 4. Chiffrage du coût des dépenses fiscales du programme 192
 
@@ -2392,7 +2314,6 @@ Comme pour l’ensemble des mesures fiscales présentées en PLF, le niveau de f
 [^86]: 86 Ce chiffrage a été révisé, dans le PLF 2016, à environ 360 M€, soit un montant plus de 40% inférieur au chiffrage du PLF 2015.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 ##### Annexe n° 10 : suivi financier et redéploiements de crédits des PIA 1 et 2 (périmètre MIRES en 2015)
 
@@ -2403,7 +2324,6 @@ Comme pour le PIA 1, le suivi des crédits du PIA2 est effectué conjointement p
 Par ailleurs, l’ANR a bénéficié, pour renforcer ses capacités de gestion, de la création de neuf emplois supplémentaires, dans le cadre de la LFI 2015. L’agence est en outre autorisée, aux termes d’une convention avec l’État du 4 janvier 2011, à prélever, sur les produits financiers des dotations PIA qui lui sont confiées, un montant annuel, pour financer ses dépenses de fonctionnement liées à l’organisation du processus de sélection ainsi qu’au suivi des projets et des rapports. Ce prélèvement s’élève à 17 M€ pour les années 2011 à 2015 (PIA 1 et 2).
 
 <!-- p. 101 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 101 -->
 
 ###### 2. Les sommes engagées depuis 2010 au profit d’actions rattachées à la MIRES
 
@@ -2447,7 +2367,6 @@ Par ailleurs, l’ANR a bénéficié, pour renforcer ses capacités de gestion, 
 Les actions Equipex et Technologies-clés génériques (KETs) ont financé, en 2015, le lancement de deux actions nouvelles au titre des investissements d’avenir, pour un total de 246 M€ (dont 81 M€ de dotations consomptibles (DC) et 165 M€ de dotations non consomptibles (DNC)).
 
 <!-- p. 102 -->
-<!-- entete-page: 102 COUR DES COMPTES -->
 
 <!-- tableau id=p102-t200 pages=102 -->
 - **Titre** : Tableau n° 27 : Redéploiements de crédits PIA (périmètre MIRES)
@@ -2469,7 +2388,6 @@ Dans le détail, 51 M€ ont ainsi été réalloués vers l’action « innovati
 [^87]: 87 Après une ouverture en AE et CP au titre du décret d’avance du 27 novembre 2015, les crédits ont fait l’objet, le 29 décembre 2015, d’une annulation en loi de finances rectificative pour 2015. 88 107,85 M€ ont ainsi été ouverts en AE et CP par la loi de finances rectificative pour 2015. Ces crédits ont permis de gager une partie des financements PIA (158 M€ de subventions et 10 M€ de fonds propres), prévus par la convention du 29 décembre 2015 entre l’État et la Caisse des dépôts et consignations, relative au PIA (action: « Innovation numérique pour l’excellence éducative »).
 
 <!-- p. 103 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 103 -->
 
 ###### Tableau n° 28 : Mouvements de rétablissements de crédits (programmes MIRES sous responsabilité MENESR, 2013-2015)
 
@@ -2488,7 +2406,6 @@ Créée par le PIA2 et dotée de 400 M€, l’action RHU complète l’action �
 [^89]: 89 Audition du secrétaire d’État chargé de l’enseignement supérieur et de la recherche, le 12 janvier 2016, devant la commission des affaires économiques de l’Assemblée nationale. 90 Idem.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 COUR DES COMPTES -->
 
 ###### 2. Les données d’exécution financière des actions des PIA 1 et 2
 
@@ -2563,7 +2480,6 @@ Source : MENESR. La DNC est présentée pour information. Hormis quelques action
 [^14]: 14 498 460 915 € 13 737 995 661 € 8 653 073 012 € 7 419 888 790 € 5 411 394 077 € 37%
 
 <!-- p. 105 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 105 -->
 
 ##### Annexe n° 11 : Historique 2009-2015 du soutien à l’A350
 
@@ -2585,7 +2501,6 @@ Le programme 190 est en charge de la recherche aéronautique et donc initialemen
 [^91]: 91 Ces conventions sont l’objet d’une grande attention de la concurrence internationale et souvent l’objet de litiges. Dans ce mode de soutien, l'État couvre une partie des dépenses de recherche et de développement à la charge de l'industriel, à l'exclusion de toute dépense de production. Cette avance est ensuite remboursée durant toute la vie commerciale du produit, ici jusqu’en 2050, sur la base d'un taux unitaire prédéfini ou d'un pourcentage du chiffre d'affaires généré. Le taux de soutien est actuellement limité à 33% par l'accord euro-américain de 1992 pour les avions de plus de 100 places, accord qui a été dénoncé en 2004 par les États-Unis avant que ces derniers ne dénoncent les avances remboursables devant l'OMC comme contraires aux règles de celle-ci. Il est limité à 40% par l'encadrement communautaire européen pour tous les autres produits. Par ce système, l'État accepte de prendre à sa charge une partie des risques auxquels l'industriel s'expose: risque technique, risque commercial. En cas d'échec l'aide reçue s'assimile à une subvention; en cas de succès, l'État est remboursé de son avance, et même au-delà dans la mesure où des redevances sont prévues après remboursement du montant versé.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 COUR DES COMPTES -->
 
 ###### II. L’intervention des investissements d’avenir a été une perturbation non anticipée du programme 190
 
@@ -2604,7 +2519,6 @@ C’est ainsi qu’en 2012 et 2013, respectivement 150 M€ et 200 M€ d’avan
 [^92]: 92 L’action « Aéronautique » du Programme d’Investissements d’Avenir a bénéficié d’une enveloppe de 1,5 Md€. L’opérateur de cette action est l’ONERA. L’action était scindée en deux volets. Le premier volet qui concerne le soutien aux aéronefs de nouvelle génération finance l’A350XWB. Un second volet concerne des démonstrateurs technologiques. Le total des montants attribués au 31/07/2013 par ce PIA étant de 1,47 Md€ sur les 1,5 Md€ du programme (Source : PLF2014, Rapport relatif à la mise en œuvre et au suivi des investissements d’avenir, p. 72), le CGI avait prévu en 2014 de redéployer 250 M€ (Communication orale du 27 février 2014 de M. F. Rosenfeld (CGI). Les 280 M€ en AE restant à attribuer de 2015 à 2016 étaient prévus pour être pris sur la deuxième vague des programmes d’investissement.
 
 <!-- p. 107 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 107 -->
 
 La programmation était la suivante, le programme 190 devant, à partir de 2014, financer à nouveau l’A350 :
 
@@ -2632,7 +2546,6 @@ Toutefois, Airbus n'ayant pas lancé au 31 décembre 2014 deux des cinq versions
 Les NEB précédentes avaient mentionné la complexité de ce dispositif résultant de l’incorporation partielle et impromptue du projet de l’A350 dans les investissements d’avenir. 93« L'ONERA est autorisée à contractualiser sur le projet A350-XWB, via un fonds de concours de l'État et au titre des exercices 2014 à 2017, dans la limite d'une participation des investissements d'avenir à hauteur de 790 000 000 € ».
 
 <!-- p. 108 -->
-<!-- entete-page: 108 COUR DES COMPTES -->
 
 Le tableau ci-dessous, mis à jour, montre la nouvelle programmation 2015-2016 en AE de 280 M€ et en CP de 540 M€ :
 
@@ -2661,7 +2574,6 @@ A partir de 2011, l’ONERA a abondé, à partir des crédits du PIA1 puis du PI
 [^94]: 94 Extrait de la réponse du MEDDE à la Question N°104 de la Commission des finances de l’Assemblée nationale lors de la préparation du PLF 2016.
 
 <!-- p. 109 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 109 -->
 
 Comme le reconnait le DGAC96 en parlant du PIA aéronautique « Il y a un cas de la substitution : le financement de l’A350. [..]. Des autorisations d'engagement ont permis de lancer le projet et 30 millions de crédits de paiement budgétaires ont été trouvés la première année. Mais il fallait atteindre la somme de 1,4 milliard : j’ai donc été soulagé par l’arrivée du PIA ! S’agit-il d’une substitution ou d’une débudgéti-sation ? Dans ce dernier cas, c’est une débudgétisation d’un argent dont nous ne nous disposions pas, à un moment crucial de la vie de l’industrie aéronautique.
 
@@ -2674,7 +2586,6 @@ C’est bien la question de procédure qui est examinée dans cette NEB.
 [^95]: 95 Il est utile de rappeler l’Article 17 de la LOLF : « Les fonds de concours sont constitués, d’une part, par des fonds à caractère non fiscal versés par des personnes morales ou physiques pour concourir à des dépenses d’intérêt public et, d’autre part, par les produits de legs et donations attribués à l’État […]. L’emploi des fonds doit être conforme à l’intention de la partie versante. A cette fin, un décret en Conseil d’État définit les règles d’utilisation des crédits ouverts par voie de fonds de concours. ». 96 Intervention de M. Gandil, DGAC, devant la Mission d’évaluation et de contrôle (MEC) sur la gestion des programmes d’investissements d’avenir relevant de la mission Recherche et enseignement supérieur (Rapport enregistré à la Présidence de l’Assemblée nationale le 18 mars 2015),
 
 <!-- p. 110 -->
-<!-- entete-page: 110 COUR DES COMPTES -->
 
 ##### Annexe n° 12 : Contributions de l’État aux organismes scientifiques internationaux (OSI)
 
@@ -2759,7 +2670,6 @@ Marge pour risques et opportunités Marge pour risques et opportunités
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 113 -->
 
 ##### Annexe n° 13 : évolution des dotations et problématiques associées de l’agence nationale de la recherche (ANR)
 
@@ -2798,7 +2708,6 @@ Source : données MENESR et Chorus.
 En 2015, l’écart de consommation entre AE et CP est conforme à la programmation. Si l’exécution reste nettement inférieure à la LFI, cela traduit surtout la non-consommation des crédits mis en réserve (45 M€, 8 % de la dotation). Le ministère signale cependant que l’articulation AE/CP pourrait présenter des difficultés, dans ce cadre, dès lors que l’agence est confrontée à une problématique de sécurisation et d’apurement de ses engagements les plus anciens.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 COUR DES COMPTES -->
 
 II. Une trésorerie abondante jusqu’en 2012, a permis de gager des annulations de crédits et des reports de charges
 
@@ -2839,7 +2748,6 @@ Source : lois de finances initiales, lois de règlement des comptes et données 
 Outre les annulations de CP, la trésorerie abondante de l’agence, comme celle d’autres opérateurs du programme 172, a permis de financer des reports de CP, dans le cadre des schémas de fin de gestion (procédure dite des « CP pilotés », cf. 1.3.4 Les reports de crédits et de charges, en page 26 ci-dessus).
 
 <!-- p. 115 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 115 -->
 
 ###### Graphique n° 9 : CP pilotés et trésorerie des opérateurs des programmes recherche du MENESR (en M€)
 
@@ -2884,7 +2792,6 @@ L’épuisement du potentiel de trésorerie de l’agence, constaté fin 2015, i
 Le MENESR et le ministère des finances et des comptes publics ont sollicité, début 2015, une mission conjointe de l’inspection générale de l’administration de l’éducation nationale et de la recherche (IGAENR) et du contrôle général économique et financier (CGEFi), pour l’analyse de l’encours d’engagements de l’agence.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 COUR DES COMPTES -->
 
 Cette mission, dont les conclusions devraient être prochainement connues, doit :
 
@@ -2909,7 +2816,6 @@ Source : Cour des comptes d’après lois de finances initiales et données MENE
 Dans ce contexte,  les taux de succès sur appels à projets continuent à se dégrader et les montants moyens de projets financés à décroître.
 
 <!-- p. 117 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 117 -->
 
 ###### Graphique n° 11 : évolution des financements moyens et taux de succès sur appels à projets de l’ANR
 

@@ -46,7 +46,6 @@ La Cour a examiné le coût et l’efficacité de ces dépenses fiscales au rega
 [^2]: 2 Périssol (1996-1999), Besson, neuf et ancien, (1999-2002), Robien et Robien recentré (2003-2008), Borloo, neuf et ancien, (2006-2008), Scellier et Scellier intermédiaire (2009-2012), Duflot (2012), Pinel (2014).
 
 <!-- p. 2 -->
-<!-- entete-page: Cour des comptes – Référé n° S2017-4080 2 / 5 -->
 
 À l’issue de son contrôle, la Cour m’a demandé, en application des dispositions de l’article R. 143-11 du code des juridictions financières, d’appeler votre attention sur les observations suivantes relatives au coût élevé de ces dépenses fiscales, au regard de leur faible efficacité mesurable, et aux insuffisances de leur gestion par les administrations concernées.
 
@@ -71,7 +70,6 @@ De fait, les études économiques disponibles, trop peu nombreuses au regard des
 [^3]: 3 L’avantage peut aussi être octroyé à des ménages qui souscrivent à des parts de sociétés civiles de placement immobilier (SCPI). 4 De l’ordre de 10 %.
 
 <!-- p. 3 -->
-<!-- entete-page: Cour des comptes – Référé n° S2017-4080 3 / 5 -->
 
 En réalité, il ressort de l’enquête de la Cour que les opérateurs - constructeurs, promoteurs, banques - ont désormais intégré la pérennité de ces aides dans leur stratégie. Cela conduit plusieurs experts consultés par la Cour à évoquer un phénomène d’« accoutumance », voire d’« addiction » des acteurs à ces aides fiscales. On peut observer, au demeurant, que celles-ci sont par ailleurs très peu pratiquées dans les autres États européens.
 
@@ -100,7 +98,6 @@ Pour corriger les risques de surproduction en zone détendue, ces aides fiscales
 [^6]: 6 Entre 2013 et 2015, un tiers seulement des logements aidés ont été construits en zone « très tendue » (30 % en zone A et 3 % en zone Abis) contre 50 % en zone « tendue » (B) et 15 % en zone « relativement détendue » (B2).
 
 <!-- p. 4 -->
-<!-- entete-page: Cour des comptes – Référé n° S2017-4080 4 / 5 -->
 
 En effet, les ménages bénéficiaires des aides fiscales ont une moindre propension à investir dans ces zones car la rentabilité locative espérée y est plus faible, en raison de coûts d’acquisition élevés et du plafonnement des loyers imposés en contrepartie de l’avantage fiscal.
 
@@ -127,7 +124,6 @@ L’insuffisance des données permettant de mesurer l’efficacité de ces dépe
 [^8]: 8 Comme indiqué supra, les données informatiques correspondantes détenues par l’administration fiscale ne sont pas exploitées techniquement.
 
 <!-- p. 5 -->
-<!-- entete-page: Cour des comptes – Référé n° S2017-4080 5 / 5 -->
 
 Ainsi, l’appel aux investisseurs institutionnels n’a jamais été véritablement envisagé comme une alternative à ces dispositifs pour soutenir le financement de la construction de logements locatifs privés, en dépit de la moindre complexité que cette orientation représenterait pour mieux gérer et contrôler les effets des aides de l’État.
 

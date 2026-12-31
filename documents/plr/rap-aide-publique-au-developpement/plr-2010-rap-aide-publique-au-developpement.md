@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2010
 
@@ -87,7 +86,6 @@ Le rapport annuel de performances de chaque programme qui regroupe - Le bilan st
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2010 Aide publique au développement Mission 7 -->
 
 #### MISSION
 
@@ -98,7 +96,6 @@ Bilan de la deuxième année de la programmation pluriannuelle 8
 Récapitulation des crédits et des emplois 13
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Aide publique au développement Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2010 -->
 
 ## BILAN DE LA DEUXIÈME ANNÉE DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -119,7 +116,6 @@ reste au centre des préoccupations comme l’a rappelé le récent sommet des N
 - -la stabilité et l’État de droit, comme facteurs de développement La mission « Aide publique au développement » est une mission interministérielle qui regroupe les crédits des trois principaux programmes concourant à la politique française d’aide publique au développement. Il s’agit du programme « Aide économique et financière au développement », mis en œuvre par le ministère de l’Economie, des Finances et de l’Industrie (MINEFI), du programme « Solidarité à l’égard des pays en développement », mis en œuvre par le ministère des Affaires étrangères et européennes (MAEE) et du programme « Développement solidaire et migrations », mis en œuvre par le ministère de l’Intérieur, de l’Outre-mer, des Collectivités territoriales et de l’Immigration. Ces trois programmes contribuent, de manière complémentaire, à la mise en œuvre des objectifs stratégiques de la politique française d’aide publique au développement, en tenant compte des spécificités de l’action de chacun de ces trois ministères. Les crédits regroupés au sein des trois programmes de la mission APD transitent par plusieurs canaux : bilatéral (aide directe à un pays partenaire), européen (aide mise en œuvre par la Commission européenne) et multilatéral hors UE (aide mise en œuvre par les organisations internationales). Les crédits d’aide bilatérale viennent alimenter plusieurs types d’instruments complémentaires : aide projet, aide budgétaire sectorielle ou globale, prêts concessionnels, coopération technique et subventions à des opérateurs, ou l’allègement de la dette des pays en développement. Une partie de ces crédits d’aide bilatérale est mise en œuvre par l’Agence française de développement (AFD), opérateur pivot de l’APD française, dans le cadre de son plan d’orientation stratégique (POS 2) couvrant la période 2007-2011. Les crédits de l’aide multilatérale permettent de participer pleinement à l’effort international répondant aux quatre enjeux précités, au travers notamment des contributions au Fonds européen de développement (FED), aux fonds concessionnels des Institutions financières multilatérales et aux fonds sectoriels ainsi qu’à des mécanismes de financement innovant, notamment au travers d’émissions obligataires (IFFIm - International Finance Facility for Immunisation). La cohérence d’ensemble de la mission « Aide publique au développement », dans le cadre de la mise en œuvre de ces objectifs et des stratégies sectorielles adoptées par le CICID, est assurée par la participation des trois ministères concernés à plusieurs instances de coordination.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2010 BILAN DE LA PROGRAMMATION PLURIANNUELLE Mission Aide publique au développement 9 -->
 
 Il s’agit, tout d’abord, du co-secrétariat du CICID, qui est assuré par ces trois ministères. Il se réunit régulièrement, pour préparer les CICID, échanger sur les orientations de la politique française d’APD et valider certains documents stratégiques. Celui-ci prépare également une Conférence d’orientation stratégique et de programmation (COSP) annuelle, qui établit une programmation indicative des ressources allouées par pays et par secteur. La programmation de l’aide bilatérale est établie à partir des Documents cadre de partenariat (DCP), négociés avec les pays partenaires. Les dotations inscrites dans le programme « Développement solidaire et migrations », notamment dans leur volet relatif aux accords de gestion concertée des flux migratoires, participent également de l’effort français en matière d’aide publique au développement. Enfin, les prises de position de la France en matière de développement au sein des instances européennes et de l’OCDE sont coordonnées par le Secrétariat Général des Affaires Européennes (SGAE), placé sous l’autorité du Premier ministre.
 
@@ -140,7 +136,6 @@ En 2010, l’exécution des crédits (hors titre 2) s’est élevée à 2 183 85
 - le séisme en Haïti et le besoin consécutif d’aide humanitaire d’urgence, financée d’une part par un décret d’avance de dépenses accidentelles et imprévisibles (DDAI) de 10M€ et, d’autre part, par une loi de finances rectificative (LFR) de 30 M€ d’AE et 20M€ de CP pour la mise en œuvre de projets de reconstruction qui se poursuivent en 2011.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Aide publique au développement Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2010 -->
 
 - La budgétisation, pour la première année, des contrats de désendettement et de développement (C2D) sur le programme 209 a marqué la gestion du programme en raison du poids de cet engagement obligatoire (98 M€) et des besoins de financements complémentaires apparus en cours d’année (18 M€), lié au C2D Congo et à la reprise de la coopération avec la Mauritanie. En 2010, le Fonds européen de développement a atteint un pic de décaissement à hauteur de 909 M€, qui a nécessité le dégel de 78,3 M€ et de 2,2 M€ de CP.
 
@@ -151,7 +146,6 @@ En 2010, l’exécution des crédits (hors titre 2) s’est élevée à 2 183 85
 Le programme 301 est doté de 97,6 M€ pour la période 2009-2011. La consommation de crédits 2010 s'est élevée à 24,98 M€ en AE et 23,31 M€ en CP, soit respectivement 94,9 % et 95 % de l’enveloppe annuelle. Contribuant à la réalisation, au niveau bilatéral des objectifs de “l'Approche globale des migrations”, adoptée sous présidence française de l’Union européenne, treize accords relatifs à la gestion concertée des flux migratoires et au développement solidaire ont été signés avec le Bénin, le Burkina Faso, le Cameroun, le Cap-Vert, la République du Congo, le Gabon, le Liban, la Macédoine, Maurice, le Monténégro, la Serbie, le Sénégal et la Tunisie. Ces accords, qui s'inscrivent dans la politique transversale d’APD, coordonnée par le CICID et en cohérence avec les orientations définies par la Déclaration de Paris sur l’efficacité de l'aide, prévoient un volet spécifique consacré au développement solidaire. Les axes d’intervention du développement solidaire mettent l'accent sur les actions sectorielles d'aide au développement et sur la nécessaire implication des migrants dans les projets. Les nombreux comités de suivi des accords et les groupes de travail installés dans un cadre bilatéral ont permis d'évaluer la mise en œuvre qualitative et quantitative de ce volet et d’identifier les programmes et projets bénéficiant de l’appui de la France. Le programme 301 a pu également mobiliser plusieurs niveaux d’opérateurs. L'Office français de l'immigration et de l'intégration (OFII) qui a soutenu 1 383 nouveaux projets de réinstallation en 2010, intervient par des aides à la réinstallation au bénéfice de migrants souhaitant créer des activités économiques génératrices de revenus dans leurs pays d'origine, accentuant ainsi l'effort consenti au travers des aides au retour. L’Agence française de développement (AFD) s’est vue confiée la mise en œuvre de projets au titre des accords signés (Tunisie, Burkina Faso, envoidargent.fr) ou de l’élargissement géographique du développement solidaire (Maroc). Dans l’objectif de placer la mobilité des jeunes au cœur de l’Union Pour la Méditerranée (UPM), la création d’un Office Méditerranéen de la Jeunesse a fait l’objet d’un appui mobilisant CampusFrance. Le programme a poursuivi le soutien aux associations de migrants afin de les appuyer dans le développement de leur pays d'origine. C’est le cas particulièrement au Sénégal et au Cap Vert, mais également pour les actions post-séismes à Haïti. De leur côté, les collectivités territoriales sont mobilisées sur les enjeux spécifiques du développement solidaire dans le cadre de l’appel à projet de la Commission nationale de la Coopération décentralisée ou de programmes spécifiques. Au niveau multilatéral, le programme a poursuivi son soutien à l’initiative “Migration et Développement” de la Banque Africaine de Développement (BAfD) et du Fonds africain de développement (FAD). Le plan d’investissement stratégique retenu lors du premier comité de supervision de l’initiative prévoit l'amélioration des connaissances disponibles sur les transferts de fonds, la mise à niveau des opérateurs intervenant dans ce champ, l'appui aux réformes des cadres réglementaires, le développement de nouveaux produits financiers, l'appui à l’investissement productif et l'appui au développement local. Les instances issues des dialogues développés depuis 2006 (4ème Forum Mondial sur la migration et le développement, Dialogue sur la migration de transit en Méditerranée, Organisation de Coopération et de Développement Economiques, suivi de la conférence de Rabat) ont reconnu, au travers des résultats du programme 301 qui leur ont été présentés, la qualité de l’approche et l’effort de la France dans la promotion du lien migration/développement.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2010 BILAN DE LA PROGRAMMATION PLURIANNUELLE Mission Aide publique au développement 11 -->
 
 #### BILAN DES REFORMES
 
@@ -166,7 +160,6 @@ Les 27 chantiers et actions prévus par le CICID de 2009 ont avancé et sont fin
 - la stabilité et l’Etat de droit, comme facteurs de développement Ces enjeux se déclinent en objectifs de façon distincte dans quatre partenariats différenciés en fonction des objectifs poursuivis, des moyens mobilisés et des instruments privilégiés. Il confirme ainsi la priorité à l’Afrique et pose pour la première fois une priorité à la Méditerranée, en cohérence avec l’Union pour la Méditerranée. Il explicite en outre les raisons de nos engagements dans les pays émergents (promouvoir les biens publics mondiaux et une croissance verte et solidaire ; nouer un dialogue avec ces pays sur la coopération internationale). D’autres mesures importantes ont été prises, relatives à l’amélioration du dispositif de tutelle de l’AFD et la meilleure répartition des rôles notamment à travers la création d'un Comité d'orientation stratégique (COS), présidé par le Ministre de la Coopération, et la simplification comme la rationalisation des relations entre l'AFD et ses tutelles, à travers la création d'un Contrat d'objectifs et de moyens (COM) unique. Le COS s’est déjà réuni à trois reprises et a démontré sa pertinence comme lieu d’articulation de notre politique étrangère avec les instruments techniques et financiers mis en œuvre par l’AFD. Le pilotage de l’aide est renforcé par la mise en place d’outils de suivi que sont le tableau de bord consolidé de l’aide française et l’élaboration d’indicateurs de résultats. Ces travaux seront essentiels en termes de communication et redevabilité de l’aide française. L’importance de ces actions a été reconnue notamment par le Comité d’aide au développement (CAD) de l’OCDE qui a mené, le 16 septembre dernier, une revue à mi-parcours de la politique d’aide au développement de la France et qui a félicité l’ensemble des instances du pilotage de l’aide pour les orientations prises et les changements opérés dans la conduite de la politique française depuis 2008.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Aide publique au développement Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2010 -->
 
 #### INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -203,7 +196,6 @@ Les 27 chantiers et actions prévus par le CICID de 2009 ont avancé et sont fin
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2010 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Aide publique au développement 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -240,7 +232,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Aide publique au développement Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2010 -->
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -278,7 +269,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2010 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Aide publique au développement 15 -->
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -326,7 +316,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 # PROGRAMME 110
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2010 Aide économique et financière au développement Programme n° 110 17 -->
 
 #### PROGRAMME 110
 
@@ -344,7 +333,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Aide économique et financière au développement Programme n° 110 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -357,7 +345,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 Le programme 110 « Aide économique et financière au développement » participe, aux côtés du programme 209 « Solidarité à l’égard des pays en développement » du ministère des Affaires étrangères et européennes et du programme « Développement solidaire » du ministère de l’intérieur, de l’outre-mer, des collectivités territoriales et de l’immigration, à la politique transversale de l’Aide publique au développement (APD). L’objectif principal de cette politique consiste à réduire la pauvreté et à participer à l’atteinte des objectifs du millénaire pour le développement à l’horizon 2015. Cette politique contribue à l’effort français global d’APD. L’enquête préliminaire faite auprès des différents contributeurs établit le montant préliminaire (déclaration définitive à l'été) d’APD pour 2010, à 9,7 Mds€ soit 0,50 % du revenu national brut contre 9 Mds€ en 2009 soit 0,47 % du RNB. En 2010, les instruments multilatéraux et bilatéraux financés sur le programme ont joué, grâce à leur réactivité, un rôle déterminant de réponse à la crise. La France a veillé à ce que des moyens financiers supplémentaires soient fournis aux pays en développement, en particulier les plus pauvres. Ainsi, les banques multilatérales ont accéléré le décaissement des fonds concessionnels et fortement augmenté leurs engagements. Pour préserver leur solidité, les pays du G20 les ont appelées à procéder à des revues de leur capital, susceptibles de déboucher sur des augmentations de capital, dans la limite du juste besoin. Le FMI a également augmenté ses prêts aux pays à faible revenu, notamment grâce aux ressources concessionnelles que la France, via l’AFD, a mis à sa disposition. L’orientation des crédits du programme s’est inscrite dans le cadre des orientations françaises en matière d’aide publique au développement (APD) fixées par le Comité interministériel de la coopération internationale et du développement (CICID) tout en intégrant les spécificités de l’action du ministère de l’Économie, des finances et de l’industrie. Le programme traduit en premier lieu la priorité géographique de la France en faveur de l’Afrique subsaharienne : au plan multilatéral, l’Association internationale du développement (AID) et le Fonds africain de développement (FAD), qui sont respectivement les guichets de financement concessionnel de la Banque mondiale et de la Banque africaine de développement, représentent 46,5 % des crédits du programme. Sur la pression de la France lors de la reconstitution de l’AID en décembre 2007, celle-ci consacre désormais plus de la moitié de ses ressources à l’Afrique subsaharienne, et 60 % en élément don. Sur le plan bilatéral, les moyens du groupe AFD ont été renforcés afin de respecter l’objectif du Président de la République de doubler les engagements du Groupe AFD en Afrique subsaharienne sur la période 2008-2012. Le programme 110 contribue à cet effort au travers de la bonification de ses prêts, pour lesquels 248 M€ ont été engagés. L’aide à l’Afrique, et en particulier aux partenaires de la Zone franc, passe également par les aides budgétaires globales, qui ont représenté plus de 73 M€ en 2010. Ces aides constituent un outil efficace pour renforcer l’appropriation de l’aide par les pays partenaires, l’harmonisation entre bailleurs et l’alignement sur les procédures locales. Elles permettent des décaissements rapides et ciblés en fonction des besoins, réactivité qui a été mise à profit en 2010 suite au séisme du 12 janvier en Haïti.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2010 RAPPORT ANNUEL DE PERFORMANCES Programme n° 110 Aide économique et financière au développement 19 -->
 
 Le programme traduit également les priorités sectorielles définies par le CICID. S’agissant de l’environnement, les engagements au profit du Fonds pour l’Environnement mondial (FEM), du Fonds français pour l’environnement mondial (FFEM) plus spécialement ciblé sur l’Afrique, du fonds pour le protocole de Montréal, ainsi que des fonds de sûreté nucléaire de la BERD ont été honorés. Le FASEP contribue également à cet effort en matière environnementale : depuis 2009, son champ d’action a été élargi pour promouvoir l’accès des pays en développement aux technologies françaises dans le domaine du développement durable et de la lutte contre le changement climatique. Le programme contribue également aux actions de la France en faveur de la sécurité alimentaire, via le Fonds international pour le développement agricole, et de la santé, au moyen de la facilité financière internationale pour la vaccination (IFFIM). Enfin, le programme a contribué au traitement de la dette des pays en développement, que ce soit dans un cadre multilatéral, conformément à l’engagement pris en 2005 au G8 de Gleneagles, que dans un cadre bilatéral au titre des annulations décidées en Club de Paris ou au titre des engagements de Dakar. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -374,7 +361,6 @@ Le programme traduit également les priorités sectorielles définies par le CIC
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Aide économique et financière au développement Programme n° 110 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -417,7 +403,6 @@ Le programme traduit également les priorités sectorielles définies par le CIC
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2010 Aide économique et financière au développement CRÉDITS DU PROGRAMME Programme n° 110 21 -->
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -452,7 +437,6 @@ Le programme traduit également les priorités sectorielles définies par le CIC
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Aide économique et financière au développement Programme n° 110 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 #### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -470,7 +454,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2010 Aide économique et financière au développement CRÉDITS DU PROGRAMME Programme n° 110 23 -->
 
 <!-- tableau id=p023-t236 pages=23 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -492,7 +475,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 (*) y.c. FDC et ADP
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Aide économique et financière au développement Programme n° 110 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -536,7 +518,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2010 Aide économique et financière au développement CRÉDITS DU PROGRAMME Programme n° 110 25 -->
 
 #### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -560,7 +541,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2010 ou 2009) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Aide économique et financière au développement Programme n° 110 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -584,7 +564,6 @@ Action n°02 (62,83%)
 Action n°03 (12,00%)
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2010 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 110 Aide économique et financière au développement 27 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -621,7 +600,6 @@ ACTION n° 02 : Aide économique et financière bilatérale
 ACTION n° 03 : Traitement de la dette des pays pauvres
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Aide économique et financière au développement Programme n° 110 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -653,7 +631,6 @@ Le calcul de l’indicateur intègre les dons et comptabilise les prêts accord�
 Pour 2010, la répartition de l’aide en faveur de l’Afrique subsaharienne (56,6%) et des Pays les moins avancés (PMA) (58,4%) a atteint et même dépassé les cibles prévues. La part consacrée à l’Afrique sub-saharienne a légèrement baissé par rapport à 2009 (57,1%), contrecoup de l’accélération des décaissements dans la zone en 2009, tandis que celle consacrée aux PMA a fortement augmenté (52,3% en 2009), principalement en raison de financements plus importants de la part de l’AID en faveur des PMA. L’Inde et le Vietnam (entre 1,5 Md$ et 2 Mds $ chacun) ont été les principaux bénéficiaires des prêts de l’AID en 2010 ainsi que le Nigeria (890 M$), suivis par trois PMA, la Tanzanie, le Bangladesh et l’Ethiopie. En termes de dons, la République démocratique du Congo, l’Ethiopie, le Yémen ainsi que le Rwanda restent les principaux bénéficiaires. Le FIDA a fortement augmenté la part de ses financements vers l’Afrique subsaharienne. La part des PMA dans chacune des institutions a progressé (à l’exception du FAsD) faisant, remonter la part globale de l’ensemble à 58,4%. Concernant les fonds environnementaux, la part consacrée à l’Afrique subsaharienne et aux PMA a baissé en raison essentiellement des importants montants engagés en 2009 (projets en 2009 par le Fonds pour l’Environnement Mondial – FEM -  en faveur de la biodiversité, de la forêt du bassin du Congo et en faveur de l’énergie en Afrique de l’Ouest).
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 110 Aide économique et financière au développement 29 -->
 
 <!-- tableau id=p029-t139 pages=29 -->
 - **Titre** : En 2009 et 2010, la répartition géographique des interventions de chaque institution s’est établie comme suit :
@@ -711,7 +688,6 @@ Communauté économique et monétaire d’Afrique centrale (CEMAC) ;
 L’écart de la réalisation 2010 (83,7%) par rapport à la prévision du PAP 2010 (75%) s’explique notamment par les aides budgétaires exceptionnelles de 20 millions d’euros accordées à Haïti suite au séisme de janvier 2010, aides qui s’inscrivent (via notamment un fonds multi-bailleurs) dans un processus de coordination et d’harmonisation entre les bailleurs.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Aide économique et financière au développement Programme n° 110 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 #### OBJECTIF n° 3 : Assurer une gestion efficace et rigoureuse des crédits octroyés à l’aide au développement
 
@@ -754,7 +730,6 @@ Source des données : DG Trésor / AFD / Banque mondiale
 Mode de calcul : S’agissant des deux premiers sous-indicateurs, afin de disposer d’une cohorte de projets suffisante, l’indicateur est calculé de manière glissante sur la base des projets achevés dans le courant des deux années précédentes. Sont retenus les projets jugés satisfaisants ou très satisfaisants dans la réalisation de leurs objectifs de développement.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 110 Aide économique et financière au développement 31 -->
 
 S’agissant du sous-indicateur relatif aux projets de la Banque mondiale : La part des projets de l’AID terminés en année fiscale 2010 qui sont jugés satisfaisants dans la réalisation de leurs objectifs par l’Independant Evaluation Group (IEG) de la Banque mondiale (indicateur 3-2) est de 71%. A fin mars 2011, les résultats d’évaluation sur 76 projets (soit environ 30 % des projets terminés en année fiscale 2010) étaient disponibles. L’évaluation des autres projets se poursuit et leurs résultats seront disponibles ultérieurement. L’évaluation des projets de l’année fiscale 2009 s’est poursuivie et a concerné en tout 203 projets avec un taux de satisfaction de 74% (dans le RAP 2009, l’évaluation avait porté sur 77 projets et le taux de satisfaction avait été de 75%). L’engagement de l’AID dans les pays les plus difficiles et les États fragiles (conformément aux priorités françaises) pèse naturellement sur le taux de réussite des projets, néanmoins, l’objectif ambitieux d’atteindre un taux de satisfaction de 80 % des projets est maintenu.
 
@@ -769,7 +744,6 @@ Les modalités de calcul de l’indicateur permettant d’évaluer l’effet de 
 Dans le cadre général des finalités françaises de l’aide publique au développement française, il est cohérent d’aider les maîtres d’ouvrage des pays destinataires à faire aboutir leurs projets d’investissement grâce à des études en amont plus complètes et plus conformes aux standard internationaux, tout en recherchant lorsque cela est possible et pertinent, une forte implication des technologies et du savoir-faire français. Pour 2010 l’indicateur concernant la part des études FASEP terminées ayant donné lieu à la réalisation du projet étudié avec la participation d’au moins une entreprise française s’est établi à 81%. Ces résultats doivent s’apprécier en tenant compte des aléas liés au caractère très en amont des études, à l’évolution de l’environnement des pays d’intervention, et à la très forte compétition internationale. Ces éléments constituent autant de facteurs exogènes qui expliquent l’évolution des résultats annuels.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -794,7 +768,6 @@ Dans le cadre général des finalités françaises de l’aide publique au déve
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2010 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 33 -->
 
 <!-- tableau id=p033-t184 pages=33 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -832,7 +805,6 @@ Dans le cadre général des finalités françaises de l’aide publique au déve
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -871,7 +843,6 @@ Dans le cadre général des finalités françaises de l’aide publique au déve
 Les AE figurant sur les lignes BAsD et BDEAC seront annulées en cours de gestion 2011 car les dépenses afférentes à ces lignes seront supportées à compter de 2011 par le CAS n°731 « Opérations en capital intéressant les participations financières de l’Etat »
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2010 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 35 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -916,7 +887,6 @@ L’AID s’est dotée d’un nouveau cadre de mesure des résultats qui analyse
 En matière d’éducation, l’AID a aidé, dans les dix dernières années, les gouvernements à recruter et former près de 3 millions d’instituteurs, à acheter près de 300 millions de manuels scolaires et à construire ou réhabiliter plus de 2 millions de salles de classe au bénéfice de plus de 105 millions d’élèves chaque année.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 En matière de santé, sur la même période, plus de 47 millions de personnes ont pu bénéficier de services de base dans les secteurs de la santé, de la nutrition grâce aux réalisations de l’AID. 310 millions d’enfants ont été vaccinés, 33 millions de moustiquaires antipaludiques achetées et distribuées, 23 000 établissements de soins construits, rénovés ou équipés et 1,8 million d'agents de santé formés pour améliorer la qualité des services de santé.
 
@@ -950,7 +920,6 @@ Les besoins prévisionnels de crédits au titre de la présente ligne sont assor
 Le besoin de crédits pour 2010 était estimé à 20 M€ en AE et à 19,62 M€ en CP. L’exécution s’est finalement élevée à 10,36 M€ (AE=CP). Cette différence s’explique par les incertitudes mentionnées ci-dessus.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2010 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 37 -->
 
 #### 2 - Participation aux groupes des Banques régionales
 
@@ -984,7 +953,6 @@ Intégration et commerce à l’échelle régionale La valeur des échanges entr
 Agriculture, eau, forêts Indice concernant les cultures vivrières de base : augmentation de 8 % du rendement moyen des céréales par hectare sur la période 2002-2008. Construction ou réhabilitation de 11 202 kilomètres de routes de desserte pour assurer la liaison avec 6 212 centres de production et de commercialisation de produits agricoles. Construction ou réhabilitation de 1 080 forages, puits et infrastructures Amélioration de l’utilisation de 263 143 hectares de terres
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 Secteur social Amélioration de l’accès aux services de santé essentiels pour 16,3 millions de personnes. Construction de 1 557 centres de santé primaires, secondaires et tertiaires. Équipement de 375 établissements de santé, et formation de 17 200 agents de santé. Construction ou réhabilitation de 5 985 salles de classe. Formation de 63 753 enseignants ; inscription de plus de 266 736 nouveaux élèves ; fourniture de 3,8 millions de manuels scolaires. Création de 37 fonds sociaux et institutions de microfinance, octroi de microcrédits à 237 563 personnes. Création de 49 704 microentreprises. Fonds asiatique de développement (FAsD)
 
@@ -1028,7 +996,6 @@ La France a décidé d’apporter son soutien :
 Fund – ARTF). Alimenté par 24 donateurs (1,3 Md$ d’engagements à ce jour), ce fonds, qui permet d’abonder le budget récurrent de l’État, est aussi un instrument de coordination et de concentration de l’aide internationale sur les programmes prioritaires identifiés par le gouvernement afghan. La France s’est engagée dans le cadre du Document Cadre de Partenariat 2008-2010 à verser, en 2010, 4 M€ (AE=CP) à l’Afghanistan à travers l’ARTF, sur deux programmes thématiques (micro-finance en faveur de la réduction de la pauvreté, réforme du secteur de la justice) ;
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2010 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 39 -->
 
 - au Fonds fiduciaire de la Banque mondiale pour le développement des Territoires Palestiniens (Palestinian Recovery and Development Program Trust Fund – PRDP-TF). Le PRDP-TF a été créé par la Banque mondiale pour soutenir financièrement la mise en œuvre du programme triennal de réformes présenté par l’Autorité palestinienne dans le cadre de la Conférence internationale des donateurs de Paris du 17 décembre 2007. Après avoir versé 4 M€ au total en 2008 et 2009, le ministère de l’économie, des finances et de l’industrie a plus que doublé son engagement par une contribution de 10 M€ (AE=CP) qui a été versée en juin 2010 et a alimenté l’enveloppe globale de 25 M€ débloquée par la France en faveur des Territoires Palestiniens.
 
@@ -1066,7 +1033,6 @@ La France s’est engagée au printemps 2005 à contribuer à hauteur de 15 M$ s
 S’inscrivant dans le cadre de l’initiative pour le secteur privé en Afrique approuvée par le Comité Interministériel pour la coopération internationale et le développement de juin 2006, la contribution française au FIAS (Foreign Investment Advisory Services) vise à permettre l’amélioration de l’environnement des affaires en Afrique, notamment en Afrique francophone. Il existe en effet dans cette région de nombreux obstacles et contraintes au développement du secteur privé. Le fonds finance des actions d’assistance technique et de conseil à la levée des contraintes transversales (réglementation des marchés, fiscalité, douanes) mais également spécifiques aux filières industrielles à fort potentiel (certification des produits, la formation des acteurs et la mise en place d’infrastructures spécialisées et d’un cadre concurrentiel). Le fonds est rattaché au sein de la Société Financière Internationale de la Banque mondiale. Après avoir participé au fonds à hauteur de 2 M€ (AE engagées en 2008), la France contribue, pour un montant de 2 M€ en 2010 et 2011, au programme de modernisation du droit des affaires engagé par le FIAS en appui au Secrétariat permanent de l’OHADA.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p040-t135 pages=40 -->
 - **Titre** : Fonds Doha
@@ -1108,7 +1074,6 @@ Le FIDA est une institution financière internationale fondée en 1977, à l’i
 Dans le cadre de la huitième reconstitution de ce fonds, la France a maintenu son rang de 11ème contributeur, tout en faisant augmenter sa part à 4,9 % contre 4,1 % auparavant, en s’engageant à verser 35 M€ sur la période 2010-2012, soit 11,6 M€ en 2010, 11,7 M€ en 2011, et 11,7 M€ en 2012. La France a obtenu en contrepartie de sa contribution un renforcement de la part de l’Afrique dans le cadre de la modification du système d’allocation des ressources que le FIDA est en train de mettre en place. Les AE correspondantes ont été engagées en 2009. Le montant de 11,6 M€ en CP versés en 2010 correspond à la première tranche de notre engagement.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2010 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 41 -->
 
 COOPERATION TECHNIQUE
 
@@ -1148,7 +1113,6 @@ La Facilité financière internationale pour la vaccination est une initiative l
 L’IFFIm n’est cependant qu’un instrument de financement : les opérations de vaccination sont conduites par la Global Alliance for Vaccination and Immunisation (GAVI) et les fonctions de gestion sont confiées à la Banque mondiale. En outre, la durée de fonctionnement de l’IFFIm est limitée à 20 ans à compter de son lancement en 2006. L’engagement de la France à financer ce mécanisme innovant de financement de l’aide publique au développement (à hauteur de 30 % du montant total des émissions de l’IFFIM au cours des 20 prochaines années) a été pris en marge de la Conférence de Paris sur les financements innovants du développement (28 février - 1er mars 2006). Notre pays est ainsi le deuxième plus important contributeur à cette initiative après le Royaume-Uni, les autres contributeurs étant l’Italie, l’Espagne, la Norvège et la Suède.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 La première émission obligataire est financée par la contribution de solidarité sur les billets d’avion dans la limite de 10 % de ses recettes. La seconde émission, réalisée en 2007 par l’IFFIM est financée par les contributeurs. La participation de la France s’élève à 867,16 M€ en AE, engagés en 2007. L’exécution en CP, soit 22,81 M€ en CP, correspond à la tranche 2010 de cet engagement, conformément au calendrier de versement agréé entre les autorités françaises et le GAVI. Au 31 décembre 2010, il reste à couvrir un montant de 804 M€ courant jusqu’en 2026.
 
@@ -1194,7 +1158,6 @@ Le compte pour la sûreté nucléaire (Nuclear Security Account, NSA), géré pa
 La reconstitution des fonds NSA et CSF était par ailleurs prévue en 2010. Au regard des besoins de financement estimés et des clés de partage historiques entre les pays contributeurs, les sommes de respectivement 14 et 25,35 M€ d’AE avaient été prévues en LFI 2010. Au final, la reconstitution de ces fonds n’interviendra qu’au printemps 2011, à l’occasion des cérémonies du 25ème anniversaire de la catastrophe de Tchernobyl.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2010 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 43 -->
 
 ENVIRONNEMENT
 
@@ -1232,7 +1195,6 @@ Sur l’action 1, suite à une modification de la nomenclature 2009, un transfer
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p044-t165 pages=44 -->
 - **Titre** : De plus, sur l’action 1, suite à la modification précitée, un transfert d’AE engagées en 2006 est opéré vers l’action 3 pour les opérations de compensation des annulations de la dette multilatérale des pays pauvres très endettés (PPTE) envers le Fonds africain de développement
@@ -1278,7 +1240,6 @@ Lors de la visite de Mme Lagarde au Liban en décembre 2009, la Ministre s’est
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2010 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 45 -->
 
 #### 1 - Interventions d’aide bilatérale relevant de l’Agence française de développement (AFD)
 
@@ -1323,7 +1284,6 @@ A compter de l’exercice 2010, sur proposition du Comité interministériel d�
 [^3]: 3 Au titre de la convention-cadre État-AFD de 2007, l’AFD ne peut engager d’opération concernant une aide budgétaire globale tant que les crédits n’ont pas été mis à sa disposition par l’État. Il arrive donc qu’il y ait un décalage entre l’année de versement des crédits de paiement par l’État et celle de décaissement des aides correspondantes par l’AFD, et l’assiette de calcul de la rémunération de l’AFD.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 La différence d’exécution entre AE et CP s’explique par le fait que les AE relatives à la rémunération du PRCC ont été engagées en 2009 pour la période 2009-2011.
 
@@ -1365,7 +1325,6 @@ La Direction des Activités Institutionnelles de Natixis reçoit une rémunérat
 Les crédits concernés par cette ligne servent principalement à rémunérer les missions d'expertise réalisées par des experts indépendants dans le cadre de l’évaluation préalable des dossiers soumis au Comité interministériel d'examen des projets pour un financement au titre des prêts aux États étrangers de la RPE ou des dons du FASEP. L’exécution 2010 s’élève à 0,09 M€ en AE et 0,16 M€ en CP. En effet, un retrait d’AE engagées antérieurement à 2010 a été fait à hauteur de 68 k€.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2010 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 47 -->
 
 <!-- tableau id=p047-t150 pages=47 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1418,7 +1377,6 @@ L’intervention de l’AFD dans l’Outre-mer se fait essentiellement par le bi
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 Les bonifications de taux d’intérêt versées par l'État à l’Agence française de développement (AFD) permettent d’abaisser les taux proposés par l’AFD aux bénéficiaires de ses prêts dans les États étrangers. Le niveau de bonification consenti dépend du niveau de développement du pays considéré, du niveau de son endettement et, le cas échéant, du type de projet financé. La bonification est versée par l’État tout au long de la durée d’amortissement du prêt considéré, ce qui fait que la demande d’AE d’une année donnée se traduit par un besoin de CP étalé sur les 15 à 20 années suivantes, selon une courbe en cloche culminant sept années environ après le décaissement du prêt. Le besoin de CP d’une année donnée résulte donc essentiellement des engagements pris les années antérieures et n’est lié que marginalement aux engagements de l’année en cours.
 
@@ -1442,7 +1400,6 @@ Le FFEM, créé en 1994, est un instrument majeur de la coopération bilatérale
 La reconstitution du FFEM pour 2007-2010 a été décidée en 2006. Les AE nécessaires ont été ouvertes et engagées en 2007 pour un montant de 70,2 M€. En CP, des versements de 5,2 M€ en 2007, de 13,3 M€ en 2008 et de 25,2 M€ en 2009 ont été effectués. En 2010, les dotations de CP sont restées élevées pour couvrir les décaissements et apurer le solde des engagements liés à la reconstitution pour 2007-2010 : un montant de 24,5 M€ a donc été versé au FFEM. En AE, dans le cadre de la loi de finances rectificatives de 2010, un montant de 91,47 M€ a été ouvert et engagé au titre de la régularisation technique des AE relatives aux 2ème et 3ème reconstitutions du FFEM. Ces dernières auraient dû faire l’objet d’une ouverture en 2006 lors de l’entrée en vigueur de la LOLF.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2010 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 49 -->
 
 <!-- tableau id=p049-t133 pages=49 -->
 - **Titre** : Aides budgétaires globales
@@ -1488,7 +1445,6 @@ ADETEF (Assistance au Développement des Échanges en Technologies Économiques 
 Elle intervient dans les pays émergents, en transition ou en développement sous de multiples formes : conseil, assistance à court, moyen et long terme, méthodologie et ingénierie pédagogique et audit dans des domaines tels que la procédure budgétaire, l'optimisation des systèmes budgétaires, fiscaux, de la prévision économique et de l’information statistique. La dotation 2010 s’est élevée à 4,4 M€ (AE=CP), permettant d’assurer l’équilibre budgétaire d’ADETEF.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p050-t135 pages=50 -->
 - **Titre** : Institut des Finances du Liban
@@ -1530,7 +1486,6 @@ Conformément à la convention du 29 octobre 2008 entre l’État et l’AFD « 
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2010 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 51 -->
 
 #### TRANSFERTS AUX AUTRES COLLECTIVITÉS
 
@@ -1581,7 +1536,6 @@ Le montant total de ces traitements s’établit donc au total à 42,85 M€ en 
 A l’occasion du sommet du G8 à Gleneagles (juillet 2005), il a été décidé d’annuler la dette des pays pauvres très endettés envers l’AID. A l’instar de ses partenaires, la France s’est engagée à participer à la compensation auprès de l’AID du coût de cette annulation, à hauteur de 346,8 M€ à verser sur les dix prochaines années. A cette fin, les AE correspondantes ont été engagées en 2006 sur l’action 1. Un mouvement comptable en 2010, suite à une modification de la nomenclature 2009, a conduit à les transférer sur l’action 3. Le montant de 30,28 M€ pour l’année 2010 correspond au quatrième versement de l’échéancier convenu avec l’AID et qui court jusqu’en 2016.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p052-t153 pages=52 -->
 - **Titre** : Compensation des annulations de la dette multilatérale des pays pauvres très endettés (PPTE) envers le Fonds africain de développement
@@ -1595,7 +1549,6 @@ A l’occasion du sommet du G8 à Gleneagles (juillet 2005), il a été décidé
 La décision du sommet du G8 de Gleneagles (juillet 2005) d’annuler la dette de PPTE envers le FAD est mise en œuvre à travers l’Initiative d’annulation de la dette multilatérale (IADM). La France s’est engagée comme ses partenaires à compenser auprès de la Banque africaine de développement le coût de cette annulation, de sorte que sa capacité d’intervention dans les pays pauvres soit maintenue. Les AE correspondantes à cette charge, estimées à 145 M€ sur les dix prochaines années, ont été engagées en 2006. Un mouvement comptable en 2010, suite à une modification de la nomenclature 2009, a conduit à les transférer sur l’action 3. Le montant de l’annuité de la tranche 2010, soit 10,59 M€ en CP, est conforme à l’estimation. Il restera à couvrir un montant de 104,14 M€ en CP payables selon un échéancier prévisionnel fourni par le Fonds africain de développement et qui s’étend à ce stade jusqu’à 2015.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2010 Aide économique et financière au développement ANALYSE DES COÛTS Programme n° 110 53 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1675,7 +1628,6 @@ CONDUITE ET PILOTAGE DES POLITIQUES
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Aide économique et financière au développement Programme n° 110 ANALYSE DES COÛTS PLR 2010 -->
 
 #### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -1718,7 +1670,6 @@ Modalités de déversement
 LES MOYENS DE GESTION DE POLITIQUE ET MODALITES DE VENTILATION DES CREDITS Le programme « Aide économique et financière au développement » supporte la très grande majorité des crédits de l’aide publique au développement pilotée par le ministère de l’économie, de l’industrie et de l’emploi, mais il a été convenu, pour des motifs de rationalisation et de souplesse de gestion, de rattacher au programme « Stratégie économique et fiscale » les effectifs de la direction générale du Trésor (DGT) mettant en œuvre cette politique. La part de la masse salariale de la DGT inscrite sur le programme « Stratégie économique et fiscale » et contribuant au programme « Aide économique et financière au développement » est répartie sur les actions de ce dernier programme au prorata des ETP.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2010 Aide économique et financière au développement ANALYSE DES COÛTS Programme n° 110 55 -->
 
 FONCTIONS DE SOUTIEN MINISTERIELLES ET MODALITES DE VENTILATION Le programme « Conduite et pilotage des politiques économique et financière » a porté en 2010 les fonctions de soutien mutualisées des ministères économique et financier. Pour ce faire, il est structuré en cinq actions :
 
@@ -1737,7 +1688,6 @@ FONCTIONS DE SOUTIEN MINISTERIELLES ET MODALITES DE VENTILATION Le programme « 
 S’agissant des résultats de la CAC, il peut être observé que les ventilations croisées des dépenses de soutien ou polyvalentes entre les programmes politique ou de soutien au prorata des ressources affectées à la réalisation de chaque action parait pertinente et que les écarts constatés en CAC s’expliquent par l’exécution budgétaire mais ne sont pas imputables à des évolutions des modalités de déversements.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Aide économique et financière au développement Programme n° 110 ANALYSE DES COÛTS PLR 2010 -->
 
 #### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -1775,7 +1725,6 @@ Les charges comptabilisées en coûts complets sont issues des restitutions de l
 # PROGRAMME 209
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2010 Solidarité à l’égard des pays en développement Programme n° 209 59 -->
 
 #### PROGRAMME 209
 
@@ -1796,7 +1745,6 @@ Les charges comptabilisées en coûts complets sont issues des restitutions de l
 <!-- /sommaire -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Solidarité à l’égard des pays en développement Programme n° 209 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1823,7 +1771,6 @@ La stratégie française propose également une réflexion sur les nouvelles mod
 Ce document a fait l’objet d’une très large consultation. Il est le fruit de huit mois d’un travail interministériel piloté par la nouvelle DGM. Il s’est appuyé sur les réflexions d’un groupe consultatif rassemblant chercheurs spécialisés, opérateurs de notre coopération, syndicats professionnels, représentants du monde de l’entreprise et de la coopération décentralisée, administrateurs du sénat et de l’assemblée.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2010 RAPPORT ANNUEL DE PERFORMANCES Programme n° 209 Solidarité à l’égard des pays en développement 61 -->
 
 - La stratégie française pour la politique européenne de développement :
 
@@ -1856,7 +1803,6 @@ Depuis 2009, le Ministère des Affaires étrangères et européennes est engagé
 - La fusion SCAC/EAF et la création d’un EAF unique par pays, par rapprochement des services de coopération et d’action culturelle (SCAC) avec les établissements à autonomie financière (EAF) que sont nos centres et instituts culturels, concerne l’ensemble des postes dotés à la fois d’un SCAC et d’un EAF, soit 94 postes au total (programmes 185 et 209). Elle constitue l’une des mesures phares de la RGPP1, confirmée par la RGPP2. Sa généralisation a été prévue pour le 1er janvier 2011, avec un report à 2012 voire 2013 pour une vingtaine de pays du fait de la complexité locale de la mise en œuvre de cette fusion. 64 pays relevant du programme 209 sont concernés par cette fusion.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Solidarité à l’égard des pays en développement Programme n° 209 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 - L’élaboration d’un plan 2011-2013 d’évolution du réseau culturel, dit « cartographie » du réseau. Cet exercice, engagé à l’automne 2010, vise à renforcer l’adéquation de notre réseau avec nos priorités sectorielles et géographiques en conduisant une réflexion sur les missions de notre dispositif de coopération selon les axes suivants :
 
@@ -1873,7 +1819,6 @@ Depuis 2009, le Ministère des Affaires étrangères et européennes est engagé
 En considérant la pauvreté comme un des quatre grands défis auxquels la communauté internationale, et plus particulièrement la politique française de développement, devait répondre, le dernier CICID a pleinement confirmé comme objectif majeur la poursuite des actions en faveur de l’atteinte des OMD, mais aussi le soutien direct à la croissance économique et la création d’emplois, notamment en Afrique. Le sommet de New-York sur les OMD en septembre 2010 a permis à la France de réaffirmer son implication dans le soutien aux pays les plus vulnérables, illustrée par la concentration thématique et géographique de l’aide publique au développement française. En ce sens, la contribution française au Partenariat Mondial pour l'agriculture, la sécurité alimentaire et la nutrition financée à hauteur de 1,5 milliard d’euros sur la période 2009-2011 témoigne de cet engagement. En outre, comme annoncé en juin 2010 au sommet du G8 de Muskoka au Canada, la France prolonge son effort en matière de santé maternelle et infantile en s’engageant à contribuer pour 500 millions d’euros sur la période 2011-2015 en faveur de ces objectifs. Par ailleurs, soucieuse de soutenir les pays les plus pauvres dans l’ensemble de leurs points de vulnérabilité, la France contribue au programme de financement « fast start » dans le cadre de l’accord de Copenhague à hauteur de 420 millions d’euros par an sur trois ans (2010, 2011, 2012) pour venir en aide aux pays en développement, notamment les plus vulnérables.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2010 RAPPORT ANNUEL DE PERFORMANCES Programme n° 209 Solidarité à l’égard des pays en développement 63 -->
 
 En outre le soutien au secteur privé, pilier indispensable de la lutte contre la pauvreté, constitue également un point fort de la coopération française. Dans le cadre de l’initiative du Cap, la France œuvre depuis 2008 à un soutien du secteur privé par la mobilisation de 2,5 milliards d’euros en 5 ans qui devraient générer un soutien à 1 900 entreprises, petites et moyennes principalement, avec à terme la création de plus de 300 000 emplois et une mobilisation de financements complémentaires auprès des investisseurs de plus de 8 milliards d’euros. Dans le même objectif, le sommet Afrique-France de juin 2010 a été l’occasion, pour plus de 200 entreprises françaises et africaines, de s’engager à nouer des partenariats respectant une charte de valeurs communes centrée sur la responsabilité sociale et environnementale. Axe 2 : Coopération avec les pays émergents
 
@@ -1888,7 +1833,6 @@ Le programme 209 permet également d’abonder le Fonds européen de développem
 Le 10e FED, d’un montant de 22,7 Md€, couvre la période 2008-2013. La contribution de la France au 10ème FED s’élèvera à 4.434 milliards €. La France occupe ainsi le deuxième rang des contributeurs (après l’Allemagne) avec une quote-part de 19.55% (Elle demeure néanmoins le premier sur–contributeur par rapport à sa clé RNB). Si la France contribue en 2010 à hauteur de 909M€, le passage à la clé de contribution du 10ème FED et les négociations menées en octobre ont permis de ramener notre effort à 804M€ en 2011.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Solidarité à l’égard des pays en développement Programme n° 209 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 #### Axe 4 : Répondre aux besoins des populations touchées par les crises
 
@@ -1921,7 +1865,6 @@ INDICATEUR 3.2 Dynamisation des ressources externes.
 INDICATEUR 3.3 Evaluation de la performance des organismes mettant en oeuvre cette politique par rapport aux engagements des contrats d’objectifs et de moyens.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2010 Solidarité à l’égard des pays en développement CRÉDITS DU PROGRAMME Programme n° 209 65 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1972,7 +1915,6 @@ INDICATEUR 3.3 Evaluation de la performance des organismes mettant en oeuvre cet
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Solidarité à l’égard des pays en développement Programme n° 209 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2015,7 +1957,6 @@ INDICATEUR 3.3 Evaluation de la performance des organismes mettant en oeuvre cet
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2010 Solidarité à l’égard des pays en développement CRÉDITS DU PROGRAMME Programme n° 209 67 -->
 
 #### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -2035,7 +1976,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Solidarité à l’égard des pays en développement Programme n° 209 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 <!-- tableau id=p068-t236 pages=68 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2075,7 +2015,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2010 Solidarité à l’égard des pays en développement CRÉDITS DU PROGRAMME Programme n° 209 69 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2148,7 +2087,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Solidarité à l’égard des pays en développement Programme n° 209 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 <!-- tableau id=p070-t494 pages=70 -->
 - **Titre** : LOI DE FINANCES RECTIFICATIVE
@@ -2170,7 +2108,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2010 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 209 Solidarité à l’égard des pays en développement 71 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -2200,7 +2137,6 @@ Action n°05 (56,27%)
 Action n°06 (2,12%)
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Solidarité à l’égard des pays en développement Programme n° 209 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -2217,7 +2153,6 @@ ACTION n° 05 : Coopération multilatérale
 ACTION n° 06 : Aide humanitaire et alimentaire
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 209 Solidarité à l’égard des pays en développement 73 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2273,7 +2208,6 @@ L’annexe sur la ventilation sectorielle du FED du rapport annuel sur les polit
 7/ autres (ONG).
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Solidarité à l’égard des pays en développement Programme n° 209 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 A défaut d’indicateur d’impact global, les sous-indicateurs « Part des engagements du FED sur les services sociaux et infrastructures » et « Part des engagements du FED sur les services et infrastructures économiques et les secteurs productifs» permettent de rendre compte de la part des engagements du FED qui s’inscrivent dans les priorités du développement économique, en particulier celles relatives au secteur privé.
 
@@ -2318,7 +2252,6 @@ Toutefois, introduit dans le projet annuel de performances 2010, ce sous-indicat
 Aussi, ce sous-indicateur a-t-il été supprimé dans le PAP 2011 et remplacé par le sous-indicateur suivant : « Nombre de personnes gagnant un accès pérenne à une source d’eau potable améliorée chaque année».
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 209 Solidarité à l’égard des pays en développement 75 -->
 
 #### INDICATEUR 1.2 : Amélioration de la gouvernance de certains pays
 
@@ -2362,7 +2295,6 @@ Le nombre d’étudiants ressortissant des 14 pays prioritaires, inscrits dans c
 L’indicateur « Amélioration de la gouvernance de certains pays » ayant été supprimé, ce sous-indicateur a été écarté du PAP 2011.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Solidarité à l’égard des pays en développement Programme n° 209 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 #### INDICATEUR 1.3 : Contribution à la préservation des Biens Publics Mondiaux
 
@@ -2412,7 +2344,6 @@ Afin d’améliorer la transparence de sa communication sur son action en matiè
 - un projet permettant de limiter la vulnérabilité des biens, personnes, écosystèmes aux conséquences du changement climatique est considéré comme concourant à l’adaptation au changement climatique.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 209 Solidarité à l’égard des pays en développement 77 -->
 
 Les autorisations de financement contribuant à la lutte contre le changement climatique sont en légère hausse par rapport à 2009. Celle-ci est due à trois facteurs principaux : la montée en puissance des appuis sectoriels en soutien aux stratégies nationales climat, aux nombreuses lignes de crédit accordées à des banques locales pour le développement des énergies renouvelables et de l’efficacité énergétique et à l’intégration de la problématique climat au sein d’un nombre croissant de projets de développement financés par l’AFD. L’ensemble de ces financements répondent à une finalité première de développement (promotion de la croissance, réduction de la pauvreté,…) et intègrent le climat comme un bénéfice induit. Cela démontre la capacité d’un opérateur comme l’AFD de répondre spécifiquement aux besoins de développement sobre en carbone dans les pays du Sud.
 
@@ -2458,7 +2389,6 @@ Formule de calcul : Montant total des projets/Montant des financements DGM dans 
 Le sous-indicateur défini pour le soutien à la coopération décentralisée est l’effet de levier, c’est-à-dire le rapport entre le montant total des projets aidés et le financement du MAEE. Un euro investi par le ministère dans le soutien à la coopération décentralisée génère ainsi en moyenne plus de cinq euros d’aide publique au développement.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Solidarité à l’égard des pays en développement Programme n° 209 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 L’appui du ministère s’effectue par le lancement d’un appel à projet annuel et triennal (tous les 3 ans, 2010-2012). Ce dispositif permet de définir des priorités pour l’État, là où la coopération des collectivités est la plus spécifique : l’appui institutionnel et la gouvernance locale, la mobilisation des acteurs des territoires en faveur du développement économique. En 2010, 235 dossiers ont été déposés pour l’appel à projet 2010/2012 et 173 ont été retenus. La forte progression de l’indicateur s'explique par la règle nouvelle incluse dans l’appel à projet d'une subvention limitée à 25% du dossier (la règle précédente était que la subvention ne pouvait dépasser la part de la collectivité), part pouvant monter à 35% pour les projets mutualisés ; cette règle nouvelle a mécaniquement augmenté l'effet de levier de nos cofinancements. A noter que pour les pays émergents qui donnent lieu à des appels à projets bilatéraux en s'appuyant sur une parité de financements avec le pays partenaire, l'indicateur est encore plus élevé (entre 7 et 8 selon le pays).
 
@@ -2489,12 +2419,10 @@ Avec la création de la Direction Générale de la Mondialisation, du Développe
 L’action du ministère est en premier lieu dirigée vers les enceintes où s’élaborent les décisions stratégiques en matière d’aide au développement. En 2010, le MAEE, et en particulier la DGM, a négocié l’adoption, d’abord au niveau européen, puis international, d’un texte majeur en faveur des Objectifs du Millénaire pour le Développement, en vue du Sommet des Nations Unies sur les Objectifs du Millénaire pour le Développement - OMD en septembre 2010.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 209 Solidarité à l’égard des pays en développement 79 -->
 
 L’action du Ministère se traduit également par l’intervention de l’Agence Française du Développement en tant qu’opérateur pivot de l’aide au développement et par le pilotage des grands instruments financiers dont le Fonds mondial de lutte contre le Sida, la tuberculose et le paludisme et les instruments européens d’aide au développement. Cette politique est au cœur de l’ambition européenne de la France de peser sur les affaires d’un monde globalisé. Elle constitue un outil efficace de développement et un catalyseur de l’action des Etats membres. Pour les états d’Afrique, des Caraïbes et du Pacifique, cette politique est financée par le Fonds Européen de Développement (FED), auquel le MAEE a contribué en 2010 à hauteur de 872 millions d’euros. Le MAEE, sous la supervision du Secrétariat Général des Affaires Européennes, est impliqué au premier chef dans le pilotage de cette politique. Chargé avec la Direction générale du Trésor de représenter la France au Comité du FED, la DGM, en liaison avec la Direction de l’Union Européenne, participe à l’élaboration des positions françaises dans les instances du Conseil de l’Union et les autres Comités de gestion. Le MAEE a formalisé en 2010 une « stratégie française pour la politique européenne de développement » qui établit un cadre de référence stratégique pour l’élaboration des positions françaises en matière de politique européenne de développement. Ces propositions ont été activement promues par la DGM dans les enceintes européennes et auprès de la Commission. En 2010, la Commission européenne a, à son tour, lancé une réflexion sur l’avenir de sa politique de développement. Les orientations proposées par la Commission dans son livre vert sur «la politique de développement de l’Union européenne en faveur de la croissance inclusive et du développement durable » sont en ligne avec les propositions françaises sur l’importance de la croissance inclusive dans l’atteinte des OMD, la promotion de partenariats différenciés et adaptés aux niveaux de développement de nos partenaires, la modernisation des instruments financiers de l’aide européenne et la recherche d’un impact accru des politiques d’aide. La participation du Ministre chargé de la coopération aux Conseils Affaires étrangères (segment développement) a également permis à la France de faire entendre sa voix sur des dossiers stratégiques tels que les financements innovants du développement (création d’une « task force» au sein de la Commission), les OMD et les conditions de mise en œuvre de l’initiative OMD, dans le cadre de la préparation du Sommet OMD de septembre. Les postes diplomatiques français sont invités à tirer tous les bénéfices de la mobilisation d'outils communautaires variés et à inscrire leurs actions en complémentarité avec les interventions de la Délégation européenne. En Mauritanie, par exemple, la gouvernance est une des priorités du 10ème FED. Il s'agit d'un secteur d'intervention récent pour la délégation européenne qui s'appuie sur l'expertise de la coopération française. Un projet commun est mis en œuvre sur le secteur de la décentralisation (programme Périclès qui associe également les coopérations allemande et espagnole). Le poste apporte son expertise et la Délégation européenne 20 millions d'euros programmés sur le 10ème FED. Trois assistants techniques français doivent appuyer à ce titre les autorités mauritaniennes dans la mise en œuvre du programme Périclès. De même, concernant la gouvernance économique et financière, 4 assistants techniques français (positionnés au sein des Ministères des Finances et des Affaires Economiques) inscrivent leur action  dans le cadre de la mise en œuvre de l'aide budgétaire globale de 45 millions d'euros programmée sur le 10ème FED. Dans la perspective d’une aide européenne plus efficace, la Commission a développé en 2010 un mécanisme de « délégation de gestion », par lequel elle confie à un opérateur d’un Etat membre mieux positionné sur le terrain la mise en œuvre d’un projet et les fonds programmés pour celui-ci. La France est étroitement associée à ce processus auquel l’AFD prend une part active. L’Agence française de développement a ainsi été délégataire de plus de 50 M€ en 2010 dans une variété de secteurs ou de pays : agriculture au Mali, sécurité alimentaire en Haïti et au Sénégal, soutien aux accords de partenariat économique (APE) au Sénégal. L’opérateur France Expertise Internationale est également en passe d’obtenir l’agrément de la Commission Européenne qui doit lui permettre de s’inscrire dans ce processus de division du travail. La France a fait le choix de privilégier la coopération internationale multilatérale avec le Fonds mondial de lutte contre le Sida, la tuberculose et le paludisme. Deuxième contributeur au Fonds Mondial, et premier à UNITAID, la France confirme son effort à destination des deux grands fonds qui luttent contre le VIH. En 2010, 6 millions de patients ont eu accès à un traitement antirétroviral grâce à ces deux fonds. La clé de répartition des actions du Fonds Mondial et de UNITAID entre les trois maladies (VIH/Sida, Tuberculose et Paludisme) est variable d’une année sur l’autre. En 2010, le financement des programmes de lutte contre le VIH a été conséquent (près de 60%), tant au niveau du Fonds Mondial que d’UNITAID.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Solidarité à l’égard des pays en développement Programme n° 209 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 La coopération décentralisée permet d’amplifier les efforts des acteurs français. Ainsi, parmi les 49 projets soutenus par le ministère dans le domaine de l’eau et de l'assainissement, on peut citer l’extension de l'accès à l'eau potable dans plusieurs collectivités d’Afrique subsaharienne (par exemple Bopa au Bénin avec la commune de Crosne, de Dapaong au Togo avec Issy les Moulineaux) en mobilisant non seulement les cofinancements mais aussi le financement innovant sur le prix de l'eau de la loi Oudin/Santini. A Madagascar, l’ambassade de France a établi en 2010 un corpus d’informations par secteurs d’intervention sur les actions de coopération décentralisée dans ce pays. Cette étude montre que l’accompagnement du MAEE a entraîné une augmentation considérable de l’effort des collectivités françaises à Madagascar, qui est passé de 4 millions à plus de 7 millions entre 2007 et 2010. De plus, cette montée en puissance s’accompagne d’une mutation quantitative qui a permis de développer, en partenariat avec les collectivités malgaches, des projets de coopération au bénéfice des populations vulnérables.
 
@@ -2507,7 +2435,6 @@ L’aide bilatérale française permet d’affirmer les priorités sectorielles 
 - La promotion et la protection des droits de l’homme et des processus de démocratisation L’approche française de la gouvernance démocratique dépasse la seule question des institutions. Elle s’attache au processus d’élaboration des décisions, à leur mise en œuvre et à la participation des acteurs en vue de promouvoir l’Etat de droit et de protéger et défendre les libertés individuelles. Ayant pour corollaire les objectifs du millénaire pour le développement, cette stratégie vise à une protection du droit de vie décente, à la lutte contre les discriminations et à la pleine jouissance des droits économiques, sociaux et culturels. Ainsi, l’ambassade de France en Mauritanie met en œuvre le projet « justice et sécurité en région sahélo-saharienne (JUSSEC) » d’un montant de 4 millions d’euros et d’une durée de 36 mois, qui s’inscrit dans le cadre d’un plan d’action pour la sécurité en zone sahélo-saharienne. Cette opération a pour finalité de renforcer les capacités des Etats de la zone (Mali, Mauritanie, Niger) pour répondre aux menaces liées au terrorisme et aux grands trafics. En 2010, le poste de Kaédi, frontière sénégalo-mauritanienne, a été construit pour un coût de 55.000 euros. L’action du poste pour le renfort des contrôles aux frontières terrestres a convaincu la Commission de l'UE de prendre en charge, sur l’exercice 2011, la construction et l’équipement de huit postes frontières en mettant à profit l’étude technique financée par la France dans le cadre de la construction du poste de Kaédi. La coopération de la France est parvenue à créer une synergie et un partenariat qui permettront de construire et d’équiper les 17 postes frontières jugés prioritaires par les autorités mauritaniennes. L’Ambassade de France au Burundi, pays qui a connu un cycle de 5 scrutins électoraux en 2010 sans troubles majeurs, a initié un plan d’appui au média. Cette action a pour objectif de renforcer la professionnalisation du secteur média par la mise en œuvre d'une synergie (programme commun à 15 radios) pendant les campagnes et les scrutins. Le financement apporté par le poste est de 330 000 euros et celui des autres bailleurs (UE, coopération britannique, suédoise, américain, ambassade de Suisse, Nations-Unies) s’élève à près d’1,7 millions d’euros. Ce projet a permis le respect de la déontologie tout en évitant les dérapages type "médias de la haine", grâce à la mise en place d’une rédaction commune de différents médias (public, privé, confessionnel).
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 209 Solidarité à l’égard des pays en développement 81 -->
 
 En 2010, CFI a su relever les défis posés par les Objectifs du Millénaire pour le Développement (OMD) en favorisant l’accès de jeunes femmes journalistes au Moyen-Orient dans le débat public. CFI a par ailleurs montré son expertise en matière de bonne gouvernance en se spécialisant dans l’appui aux médias en période électorale (au Tchad, en Côte d’Ivoire, au Bénin, etc.). Cet opérateur a ainsi montré qu’il pouvait contribuer au respect du droit fondamental de la liberté d’expression et à la consolidation des médias dans leur rôle de 4ème pouvoir. Enfin, CFI prend pleinement part à la mondialisation en accompagnant les médias dans leur mutation technologique sur l’internet.
 
@@ -2540,7 +2467,6 @@ Par « enseignement bilingue », on entend un apprentissage de français renforc
 L’évolution entre 2009 et 2010 s’explique par un recensement plus exhaustif des effectifs. Ainsi, un comptage précis des effectifs de l’enseignement bilingue francophone au Liban (567 081 élèves en 2010 contre une estimation de 650 000 en 2009, soit 82 919 élèves en moins) explique à elle seule la baisse affichée de 6 % (66 627 élèves en moins). Cette correction statistique mise à part, les effectifs sont en hausse de 16 292 élèves sur les pays de la zone considérée (+ 1,3 %).
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Solidarité à l’égard des pays en développement Programme n° 209 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 L’engagement de notre réseau culturel en faveur des dispositifs d’enseignement bilingue assure une stabilité, voire une hausse des effectifs dans la quasi-totalité des pays. Les effectifs de l’enseignement bilingue francophone se maintiennent dans 50 % des pays de la zone, malgré la baisse démographique qu’ils connaissent et sont en progression dans 40 % de ces pays. Les augmentations les plus importantes sont constatées en Tunisie (6 500 élèves supplémentaires, soit + 1 %) et en Thaïlande (92 élèves supplémentaires, soit + 38 %). Au Mexique, les premières sections bilingues ont été créées à l’initiative du poste en accord avec les autorités éducatives locales en septembre 2010 (90 élèves) ; d’autres verront le jour dès 2011. L'enseignement du français est une des priorités de l’ambassade de France au Laos, qui soutient la réforme de l'enseignement menée par le Ministère de l'éducation nationale en ce qui concerne l'enseignement des langues vivantes étrangère (la deuxième langue vivante enseignée dès le début du collège est le français) et les classes bilingues (3150 élèves à la rentrée 2010, répartis dans 13 établissements de 4 provinces).
 
@@ -2581,7 +2507,6 @@ En 2010, 469 200 inscriptions aux cours de langue ont été comptabilisées d’
 L’écart entre le réalisé 2010 (562 000) et la prévision 2010 (469 200) s’explique par la nature même de la prévision, établie à partir de la référence 2009 assortie d’un taux de croissance annuelle de 2,5%. Ce résultat doit néanmoins être relativisé par le fait que le nombre de retour en 2010 est moins important qu’en 2009.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 209 Solidarité à l’égard des pays en développement 83 -->
 
 Sous-indicateur 5 « Nombre de candidats aux certifications et tests de langue française » :
 
@@ -2624,7 +2549,6 @@ Source des données : AEFE et Admission Post-bac : Le nombre de bacheliers étra
 Admission Post-bac est une procédure informatisée nationale de gestion des inscriptions dans l’enseignement supérieur français. Les élèves des lycées français de l'étranger déposent leur dossier de candidature dans le cadre de cette application depuis l’année scolaire 2008/2009. L'examen de leur candidature relevait auparavant de la procédure papier dite des « Dossiers Bleus ».  Cette procédure, qui a intégré pour la campagne 2010 de nouvelles filières (écoles d’architecture, quelques écoles d’ingénieur…), a permis d’améliorer la visibilité de l'offre de formation. La mission d’information et de conseil en orientation de l'AEFE à destination des élèves du réseau d’enseignement français à l’étranger et sa contribution au renforcement de l’attractivité de l’enseignement supérieur français ont ainsi été plus efficaces. Ces fonctions de gestion à distance de l'application Admission Post-bac ont accru sa capacité d'accompagnement des établissements et des familles.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Solidarité à l’égard des pays en développement Programme n° 209 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 Admission Post-bac gère une grande majorité des formations supérieures, mais certaines formations n’y participent pas, notamment Sciences Po, Dauphine, les écoles paramédicales et sociales. Certaines inscriptions dans les établissements non gérés par Admission Post-bac ne sont donc pas comptabilisées ici. Par ailleurs, la réponse affirmative des candidats sur Admission Post-bac est déclarative, l'inscription définitive est enregistrée directement auprès des établissements d’enseignement supérieur. Certains bacheliers étrangers peuvent ne pas avoir confirmé leur déclaration.
 
@@ -2653,12 +2577,10 @@ Fondés sur les mêmes sources, les résultats 2010 du sous-indicateur 3 souffre
 L’importance que prennent désormais les enjeux globaux et la multiplication des acteurs à l’échelle internationale transforment la façon dont la diplomatie française doit agir : il convient de passer à un traitement plus transversal, partant des défis auxquels le ministère doit faire face en opérant avec des acteurs divers. Le vaste réseau de coopération dans le monde (161 services de coopération et d’action culturelle, 16 services scientifiques, 132 centres, instituts culturels et 77 antennes dans 89 pays, 445 alliances françaises subventionnées, 5 centres franco-nationaux, 27 instituts de recherche à l’étranger, 98 correspondants environnement, près de 1000 assistants techniques), les partenariats qu’il a noués avec les décideurs, les chercheurs, les artistes et les futures élites que sont les étudiants, sont des atouts majeurs pour prendre la pleine mesure des changements en cours et à venir. Le MAEE s’efforce d’en démultiplier les synergies pour en accroître l’efficacité et l’influence. Le renforcement de l’influence de la France dans le monde passe à la fois par la promotion des échanges artistiques et les débats d’idées (1), par l’apprentissage du français et en français (2), et par le développement d’une politique d’attractivité pour faire de la France un carrefour mondial de l’enseignement (3) et de la recherche (4).
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 209 Solidarité à l’égard des pays en développement 85 -->
 
 1) Pour promouvoir les échanges artistiques et les débats d’idées, le réseau de coopération et d’action culturelle organise près de 50 000 événements chaque année. En Chine, le Festival « Croisements » est devenu l'outil privilégié de communication de la France développé par le poste. Il fédère autour de lui les acteurs français dans le pays. Il s’appuie sur un nombre croissant de partenaires chinois, qu'il s'agisse de l'administration, d'institutions culturelles, d'entreprises mécènes et de groupes de médias. Entre avril et juin 2010, il y a eu 92 événements, 850 artistes français et chinois se sont produits et plus de 500 000 spectateurs ont été accueillis. La valeur média de la revue de presse a été établie à 29 millions d’euros. A travers une centaine d'événements dans de nombreux domaines, la France a été l'un des pays les plus présents dans les manifestations organisées autour « d'Istanbul, Capitale Européenne de la Culture 2010 ». Parmi les événements majeurs, l'exposition « La belle peinture est derrière nous » a accueilli plus de 50 000 visiteurs. En 2010, quatorze Etats d’Afrique subsaharienne ont célébré le cinquantième anniversaire de leur accession à l’indépendance. La France s’est associée à cette commémoration en organisant de nombreuses manifestations. Ainsi, les Centres Culturels Français de Ndjamena et de Brazzaville ont réalisé un recueil de témoignages et de portraits photographiques d’anciens combattants et de leurs proches. L’ambassade de France au Congo Brazzaville a organisé une table ronde dédiée au processus d’accession à l’indépendance du Congo, de 1945 à 1960. Au Cameroun, avec le concours du poste, l’Institut français de l’audio-visuel (INA) a remis à la Radio-télévision camerounaise l’ensemble de ses archives numérisées radiodiffusées et cinématographiques sur toute la période précédant l’indépendance du Cameroun, libres de droit pour une période de 3 ans. Ces commémorations furent l’occasion, pour les ambassades, de soutenir des conférences, comme au Bénin, où s’est tenu un colloque international intitulé "L'Audace, unique défi pour une Afrique nouvelle" ou au Sénégal, où  une série de conférences a été organisée autour des thèmes "la relation de la France avec l'Afrique"; "la décolonisation de l'Afrique ex-française" et un bilan sur la culture en Afrique après 50 ans d'indépendance. En outre, en matière d’échanges intellectuels, le fonds d’Alembert permet d’organiser des séminaires autour de grands thèmes de réflexion contemporains, dans des pays où la notion de débat d'idées reste encore très marginale. Ainsi en Biélorussie, le poste a initié un colloque consacré à la condition des femmes dans la société contemporaine en Europe occidentale et orientale. Cette rencontre s'inscrivait également dans la perspective de la naissance formelle de la nouvelle structure des Nations unies « ONU femmes ». 2/ La langue française est un atout majeur de notre influence dans le monde. Alors qu’elles étaient presque inexistantes il y a une vingtaine d’années, les sections scolaires bilingues accueillent en 2010 plus de 1 200 000 élèves. Cet instrument de renforcement de l’influence de la France et du français est complémentaire du réseau d’enseignement français à l’étranger et de celui des Instituts français. En Algérie, le système scolaire algérien propose le français comme langue vivante première à 8 millions d'élèves, complété par le réseau des Centres d'enseignements intensifs des langues (un par Université) qui représente 15 000 apprenants et celui des écoles privées (23 000 apprenants). Dans ce cadre de francophonie vivante, le poste apporte son soutien à travers des actions de coopération éducative et linguistique. 3) La promotion de l’attractivité de l’enseignement supérieur français et de la recherche est essentiel pour créer des liens forts avec les futures élites étrangères et développer l’influence de la France à l’étranger. C’est un des objectifs assignés aux établissements de l’AEFE. Le dispositif de bourses « excellence-major » offre la possibilité aux meilleurs bacheliers étrangers de l’enseignement français de venir en France poursuivre des études supérieures. L’AEFE a réuni en novembre 2010 à Paris 176 de ses boursiers, de 57 nationalités différentes et issus d’établissements AEFE de 51 pays. L’accueil des étudiants étrangers est un des moteurs du renforcement de l’influence de la France dans le monde. La France est le troisième pays d’accueil d’étudiants étrangers (derrière les Etats-Unis et le Royaume-Uni mais devant l’Allemagne). Le nombre total d'étudiants étrangers atteint   278 213 en 2009-2010, en hausse de 4,4% par rapport à 2008-2009. La population étudiante étrangère représente désormais 12% (contre 11,9% l'année précédente) des étudiants inscrits dans l'enseignement supérieur français, chiffre jamais atteint à ce jour. Cette augmentation est confortée par des actions de promotion de notre enseignement supérieur, qui s’appuie sur des plateformes de services destinées aux candidats à des études en France. Dans près de 70 pays, les Espaces CampusFrance, placés sous l’autorité des ambassades, accueillent et conseillent les candidats dans leur choix de formation.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Solidarité à l’égard des pays en développement Programme n° 209 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 Dans 26 de ces pays, ce dispositif est complété par une procédure spécifique « Centres pour les Etudes en France » offrant une procédure dématérialisée de préinscription. Ainsi, afin de  promouvoir notre enseignement supérieur, l’ambassade de France au Pérou a publié grâce au soutien d’universités un numéro spécial du journal national El Comercio dédié au Salon CampusFrance. Cette publication a permis de communiquer sur les études en France, les universités françaises se déplaçant au Pérou et les opportunités de bourses, tout en mettant en valeur les acteurs du Réseau français de coopération universitaire et scientifique au Pérou (IFEA, IRD, Lycée Franco-Péruvien, AF...). L’offre de bourses constitue un levier essentiel de l’attractivité. Les bourses du gouvernement français accordées en 2010 pour les niveaux Master et Doctorat représentent 64% de l’ensemble des bourses d’études pour les pays relevant du programme 209. 54 % des bénéficiaires des bourses d’excellence Eiffel sont des ressortissants des pays de ce programme. Le MAEE développe des projets en cofinancement avec différents partenaires : gouvernements, collectivités territoriales, entreprises. A titre d’exemple, les programmes de bourses cofinancées avec Thales, Orange ou Air Liquide, faisant partie du dispositif Quai d’Orsay / Entreprises ont permis en 2010 l’accueil en France d’un nombre important d’étudiants d’élite originaires d’Inde, de Chine, du Brésil, ou encore de Côte d’Ivoire, du Maroc ou de Madagascar. Afin de permettre la consolidation de la chaîne d’accueil des étudiants étrangers allant de la promotion de l’enseignement supérieur français à la gestion par un guichet unique de la mobilité et de leur accueil, le Parlement a adopté le 27 juillet 2010 la loi sur l’action extérieure de l’État créant l’EPIC Campus France. Issu de la fusion de l’association Egide et de l’actuel GIP CampusFrance, il reprendra également toutes les activités internationales du CNOUS. Ce dispositif devrait améliorer encore les conditions d’accueil des étudiants étrangers et contribuer à servir au mieux la politique d’attractivité de notre pays et la « demande de France » en termes d’enseignement supérieur français. En ce qui concerne les BRIC, le MAEE porte un effort particulier pour favoriser la formation en France des étudiants issus de ces pays :
 
@@ -2671,12 +2593,10 @@ triplement des étudiants d’ici 2012/2013. Dans le cadre du dispositif « Quai
 - en Chine, un dispositif structurant est mis en place par CampusFrance afin de mieux encadrer la mobilité étudiante chinoise vers la France. Il s’agit de créer une chaîne intégrée d’accueil et de mettre en œuvre un dispositif permettant aux étudiants chinois en mobilité individuelle de présenter leur candidature à une inscription dans des programmes offrant des garanties de suivi et d’encadrement des étudiants. Afin d’illustrer le renforcement des partenariats Nord /Sud, qui favorisent la mobilité vers la France au niveau Doctorat, on peut citer la consolidation de pôles d’excellence en Afrique comme le 2IE à Ouagadougou. Au Ghana, la mise en place d’un mécanisme de coûts partagés a permis de réduire le budget alloué aux bourses de 30%, tout en augmentant le nombre de bourses. Les secteurs de pointe comme le nucléaire, la génétique, les mathématiques, les biotechnologies et l’environnement sont favorisés et répondent à une forte demande, la France étant le seul partenaire au développement du Ghana à proposer des bourses dans ce secteur. Le poste envisage la création d’écoles doctorales, qui permettront d’améliorer l’efficience des budgets en combinant valorisation des expertises locales, promotion de savoir-faire français et influence.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 209 Solidarité à l’égard des pays en développement 87 -->
 
 Nos ambassades s’attachent à renforcer les partenariats universitaires bilatéraux. Damas, par exemple, soutient 19 formations menant à des masters ou à des diplômes de 3ème cycle entre universités françaises et syriennes (Master en droit des affaires avec Paris II, Master en sécurité industrielle avec Poitiers, Master en télécom avec l’ENST de Brest…). Ces diplômes concernent près de 1 000 étudiants syriens. De la même manière, notre coopération avec l’Algérie est exemplaire : un ambitieux programme de bourses de près de 2 millions d’euros est fondé sur des engagements financiers également partagés entre les deux pays, et participe de la modernisation du système d’enseignement supérieur et de la nécessaire prise en compte de ce volet fondamental qu’est la formation des formateurs. Le projet Haïti Bourses 2010 répond à une annonce présidentielle relative à l'accueil en France de 700 étudiants et enseignants haïtiens. Il s'est concrétisé, pour l'année universitaire 2010/2011, par l'octroi de 450 bourses réparties comme suit : 231 étudiants boursiers des universités françaises, 70 étudiants boursiers de l'Agence Universitaire de la Francophonie, 10 du Ministère français de l'Agriculture, 10 de la Fondation Elle, 5 du consortium Agrenium, 28 élèves-magistrats et enseignants, 57 étudiants financés par des institutions ou des collectivités territoriales, 39 étudiants financés par le poste. 4) Les échanges entre scientifiques et chercheurs sont un des axes fort d’action en faveur du renforcement de l’influence de la France dans le monde. Les rencontres franco-chinoises de Chengdu ont pris place dans le cadre d’une manifestation annuelle sino-européenne, la « China-EU Business Fair » organisée par EUPIC (European Project Innovation Center). Pour la première fois, un pays européen, la France, était à l’honneur dans le cadre de cette conférence, qui a réuni près de 1000 congressistes chinois et européens, dont une quinzaine des plus grands parcs technologiques Chinois. Les témoignages de trois entreprises ayant bénéficié du programme COOPOL, qui consiste à l’organisation de rencontres prises en charge par le service scientifique de l’ambassade, ont été appréciés par l’assistance. En Iran, après les évènements de 2009 qui ont conduit à la mise en veille de quasiment tous les programmes institutionnalisés de coopération universitaire, la politique du poste a consisté à intensifier ses actions en direction de la société civile et donc de favoriser l’envoi de professeurs iraniens dans les universités françaises. Enfin, le maintien d’un contact régulier avec les ressortissants du pays de résidence ayant effectué des études en France ou ayant bénéficié d'une bourse est essentiel en matière d’influence. Les services de coopération et d’action culturelle mettent en place des dispositifs variés de suivi des étudiants : constitution d’associations d’anciens, annuaires, pages Internet dédiées. Le Club France-Maroc, lancé en 2010, regroupe les anciens étudiants marocains diplômés en France et les principaux acteurs économiques marocains, soit plus de 2000 personnes. Le suivi des étudiants constitue la trame du développement à la fois académique et de recherche des établissements. Le 2IE (Ouagadougou) en est un bon exemple, le réseau des anciens étudiants, souvent boursiers de notre coopération, assure la trame scientifique et de recherche de l’établissement. Au Laos, un annuaire regroupe les contacts de 650 anciens étudiants laotiens qui ont fait leurs études en France et permet de les contacter à l'occasion d'événements susceptibles de les intéresser. Créé à l’initiative de l’Ambassade de France en Chine, Club France est le réseau des anciens étudiants et stagiaires chinois en France et des anciens étudiants et professionnels diplômés d'un établissement français en Chine. Ce réseau compte plus de 8000 inscrits. Depuis 2009, le réseau est étendu dans toute la Chine, en particulier dans les villes de Shanghai, Wuhan, Chengdu et Canton. De nombreux anciens du réseau AEFE sont devenus des personnalités influentes de la vie politique, économique, et culturelle mondiale, tels Boutros Boutros Ghali, Tahar Ben Jelloun, Marjane Satrapi. Afin de valoriser ces réussites, une association mondiale des anciens élèves du réseau, l’ALFM (« Association des Lycées Français du Monde ») a été créée en avril 2010 à la faveur des premières rencontres mondiales de l’AEFE célébrant le vingtième anniversaire de l’Agence. L’ALFM, qui vise à fédérer toutes les associations locales d’anciens élèves (notamment par la création d'un annuaire mondial), organisera fin avril 2011 avec le soutien de l’AEFE le second Forum Mondial des Anciens élèves du réseau (FOMA). Ce FOMA se tiendra à Casablanca – en écho au premier FOMA organisé en mars 2009 à Paris par l’AEFE – et réunira notamment le maire de Casablanca Mohammed Sajid et l’ancien ministre marocain Adil Douiri, tous deux anciens du Lycée Lyautey.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Solidarité à l’égard des pays en développement Programme n° 209 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 #### OBJECTIF n° 3 : Améliorer le pilotage et l’efficience dans la gestion des crédits
 
@@ -2724,7 +2644,6 @@ La prévision 2010 portant sur la part relative de l’APD européenne accordée
 - Par ailleurs, la revue à mi-parcours du FED, engagée à l’été 2009, marque une pause dans la programmation dans la mesure où les délégations de l’Union européenne attendent de connaître les orientations fixées à l’issue du processus en termes de réallocations géographiques et sectorielles des enveloppes. Ces ajustements sont actuellement en cours et devraient conduire à une reprise des programmations à un rythme plus soutenu au cours du premier semestre 2011.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 209 Solidarité à l’égard des pays en développement 89 -->
 
 - Enfin, les situations politiques de certains partenaires africains de l’UE ont également conduit à des variations de rythme dans l’acheminement de l’aide européenne : l’Union européenne a ainsi officialisé la suspension de son aide (hors aide humanitaire et aide d’urgence) en Guinée (juillet 2009) et à Madagascar (juin 2010), en vertu de l’Article 96 de l’Accord de Cotonou, eu égard à la situation politique dans ces pays. A l’inverse, la reprise de la coopération prévue en 2011 avec le Niger et la Guinée devrait se traduire par une hausse des engagements FED et pourrait conduire de ce fait à une hausse de la part relative de l’Afrique dans l’aide européenne.
 
@@ -2772,7 +2691,6 @@ Ce sous-indicateur est calculé selon les modalités suivantes :
 - Dénominateur : les charges de fonctionnement courant, soit les charges salariales des recrutés locaux, achats divers, charges locatives, dépenses d’énergie, auxquelles sont ajoutées les charges salariales des personnels expatriés.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Solidarité à l’égard des pays en développement Programme n° 209 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 Commentaires :
 
@@ -2819,7 +2737,6 @@ Le Contrat d’objectifs et de moyens entre le MAEE et l’AFD signé en octobre
 5) Contribuer à la mise en œuvre des engagements souscrits par la France dans le cadre du processus d’harmonisation et d’amélioration de l’efficacité de l’aide (Déclaration de Paris) : près de 80% des engagements de l’AFD bénéficiant aux États et aux collectivités locales s’inscrivent dans une approche programme satisfaisant aux quatre critères d’éligibilité du CAD de l’OCDE (objectif de la déclaration de Paris : 66%). (10/10)
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 209 Solidarité à l’égard des pays en développement 91 -->
 
 6) S’assurer de la prise en compte dans toutes les opérations de l’AFD des dimensions environnementales et sociales liées au développement durable : Tous les projets soumis par le groupe AFD à ses instances décisionnaires comportent maintenant une analyse environnementale (analyse d’impact a priori, en général produite par une expertise indépendante) et une analyse des effets sociaux. La prise en compte des effets en matière de genre gagnerait cependant à être systématisée. (9/10)
 
@@ -2846,7 +2763,6 @@ Sous-indicateur 3 « GIP – Esther » :
 Le GIP Esther est rattaché au MAEE depuis le 1er janvier 2009. Le nouveau contrat d’objectifs et de performance a été signé le 3 juin 2010. Le COP comporte en annexe le document de performance (plan d’action reproduit ci-dessous), qui permet d’évaluer la performance de cet opérateur.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Solidarité à l’égard des pays en développement Programme n° 209 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 <!-- tableau id=p092-t117 pages=92 -->
 | Modalités | Objectifs proposés | Indicateur | Prévision › 2010 | Réalisé › 2010 |
@@ -2892,19 +2808,16 @@ Sur les 17 sous-indicateurs, 3 n'atteignent pas les prévisions, dont un seul si
 Ces résultats permettent d’évaluer la performance du GIP Esther au regard des engagements du contrat d'objectifs et de performance à 95%.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 209 Solidarité à l’égard des pays en développement 93 -->
 
 #### ANALYSE DES RÉSULTATS
 
 La Direction Générale de la Mondialisation, du Développement et des Partenariats (DGM) s’est engagée à piloter et à évaluer la mise en œuvre de ses politiques, à optimiser son organisation, à maîtriser ses ressources financières et à anticiper leurs évolutions. Dans ce contexte, le renforcement du pilotage stratégique est une priorité tant pour l’administration centrale, que dans le réseau, ou auprès des opérateurs. En centrale, cette priorité s’est traduite par la création au sein de la DGM d’un secteur Performance destiné à impulser un mode de fonctionnement fondé sur la culture de résultat. L’évaluation, le contrôle de gestion et l’audit constituent les trois volets d’une démarche globale qui vise à renforcer le pilotage et l’efficience dans la gestion des crédits. L'évaluation concerne des projets, des stratégies, des instruments, et concourt à rendre l’action de la DGM et de ses opérateurs encore plus efficace. Une coopération régulière existe entre services d’évaluation, que ce soit avec celui du Ministère de l’Economie (DG Trésor), de l’Agence française de développement (AFD), ou de la Commission européenne, certaines études étant menées conjointement. Le contrôle de gestion s’inscrit dans la logique de la LOLF. A l’instar des documents budgétaires (Projet Annuel de Performance - PAP et Rapport Annuel de Performances - RAP) l’exercice nécessite de s’engager sur des cibles, de rendre compte des résultats obtenus et éventuellement de mettre en place des actions correctrices. La démarche est déployée en centrale, dans le réseau et auprès des opérateurs. Les différents tableaux de bord utilisés sont destinés à rendre compte, à contrôler mais aussi à piloter au mieux l’activité. En 2010, 87 postes de coopération (dont 45 pour le programme « Solidarité à l’égard des pays en développement ») ont renseigné la Fiche Budget Pays. Ce tableau dresse un panorama du poids financier de la coopération française (fonds engagés dans le pays tant par le ministère que les opérateurs et les grands instruments financiers, FED, FMS), tout en offrant un aperçu de l’utilisation des crédits. Encadré par une charte, l’audit contribue à la sécurisation du pilotage financier des opérateurs et des Établissements à Autonomie Financière (EAF) et à leur efficience globale. La cellule d’audit s’attache plus particulièrement à identifier les risques inhérents à l’organisation et à l’activité des EAF par une cartographie des risques, à préserver la sécurité financière et à veiller à la soutenabilité budgétaire des programmes par des études financières sur le réseau des EAF (restructuration d’instituts culturels) et sur les opérateurs. Ainsi, l’audit de l’Association Culturesfrance en 2010 s’est attaché à évaluer la situation financière de l’association, à apprécier son système de contrôle interne et à identifier les risques associés à sa transformation en Etablissement Public Industriel et Commercial (EPIC). Dans le réseau, ainsi que le souligne l’indicateur 3.2, la mobilisation des ressources externes constitue un enjeu majeur du dispositif de coopération et d’action culturelle du MAEE. Le réseau doit en effet s’appuyer sur ce type de financement pour mener au mieux ses missions. Au-delà des chiffres en valeur absolue qui seront définitivement connus au cours du deuxième trimestre 2011, il convient, afin de mieux prendre en compte l'efficience du dispositif, de mesurer l'évolution des cofinancements levés et les actions mises en place pour dynamiser la levée de fonds auprès de nos partenaires. Ces actions sont réalisées sous forme de  sensibilisation, de formation, de création d'un forum sur le site Intranet du ministère avec la mise en ligne de fiches projets pour diffuser les bonnes pratiques. Le MAEE monte de nombreux projets en partenariats ou cofinancés dans les domaines les plus divers. A titre d’exemple, au Brésil, la coopération en matière de bourse d’études passe par des programmes bilatéraux (Capes/cofecub - Brafitec, Brafagri, Refeb), qui ont permis de lever plus de 11,5 millions d’euros de cofinancements. Lors de la réunion régionale au Kazakhstan dédiée à la Performance, le responsable de la filiale de Schneider Electric au Kazakhstan a présenté le partenariat entre son entreprise et l'ambassade de France dans le cadre de l’implantation d’un centre de formation professionnelle à Almaty, où seront formés chaque année 400 techniciens supérieurs aux métiers de l'électricité et des automatismes. Ce projet d’un coût de 550 000 € a été rendu possible grâce à l’implication de la Fondation Schneider Electric, de l'université polytechnique d'Almaty et des ministères français des Affaires étrangères et de l’éducation supérieure et de la recherche (mise à disposition d’un assistant technique).
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Solidarité à l’égard des pays en développement Programme n° 209 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 Au Congo Brazzaville, reconnaissant le rôle majeur joué localement par l’Institut culturel dans les secteurs culturel, artistique et de la formation, la filiale congolaise de Total a choisi, dans le cadre de sa politique de développement durable, d'apporter chaque année son soutien financier au programme d'activités culturelles. Ainsi, cette société finance à hauteur de plus de 100 000 € des événements culturels, des actions de renforcement des capacités des artistes locaux, et la mise en place d’un réseau de centres de lecture et d'animation culturelle dans la ville de Pointe-Noire, en collaboration avec la municipalité de cette ville. Pour l’organisation du festival culturel annuel « La Fête », en Thaïlande, le démarchage des sponsors s’étale sur une durée de 9 mois et fait l’objet de contrats précis en termes de retour médiatique. 68 partenaires ont soutenu l’édition 2010 du festival, à hauteur de 880 000 €, l’ambassade contribuant pour 120 000 €. En 2010, « la Fête » comptait 26 projets pour une fréquentation estimée à 400 000 spectateurs, dont 70% de jeunes thaïlandais. Les manifestations les plus emblématiques furent une exposition franco-thaïlandaise de 2 mois au Musée d'art contemporain de la ville sur le thème de la photographie de mode, ainsi que de nombreux spectacles illustrant la diversité française en matière d’arts de la scène, dont plusieurs soutenus par CulturesFrance.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 95 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2946,7 +2859,6 @@ Au Congo Brazzaville, reconnaissant le rôle majeur joué localement par l’Ins
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p096-t113 pages=96 -->
 | Catégorie | Prévision LFI (AE = CP) | Consommation (AE = CP) |
@@ -2979,7 +2891,6 @@ Nota bene : le nombre de départs en retraite mentionnés dans le tableau ci-des
 Le décompte des effectifs titulaires et contractuels de droit français (catégories G1 à G3) est cohérent avec les données issues de l’outil de décompte des emplois (ODE). Il prend en compte un certain nombre de retraitements (limités à une quarantaine d’ETPT sur le périmètre ministériel), actés suite à la comparaison avec les données issues des applications RH du ministère des Affaires étrangères et européennes et nécessités par  les conventions de décompte des effectifs utilisées dans l’application ODE. S’agissant des militaires hors budget (catégorie G4), les éléments sont communiqués par les deux services utilisateurs (direction de la coopération de sécurité et de défense et service de la sécurité diplomatique). Enfin, la consommation liée aux agents de droit local (catégorie G5), dont la gestion et la paye sont largement déconcentrées, s’appuie sur les données communiquées mensuellement par chacun des postes à l’étranger et sur le suivi de gestion à l’administration centrale. La consommation d’ETPT du MAEE s’établit en 2010 à 15 150 ETPT, soit 97,34 % du plafond d’emplois ministériel (15 564 ETPT), contre 97,80 % en 2009. Cette moyenne résulte d’une consommation qui connaît une hausse conjoncturelle au cours de l’été (vacations saisonnières, tuilage entre certains agents) et un point d’arrivée en fin d’année nettement inférieur au point d’entrée en début d’année.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 97 -->
 
 La répartition des agents par corps des effectifs titulaires du MAEE (soit le tiers de l’effectif) en janvier 2011 est la suivante (elle inclut les agents détachés dans les corps du MAEE et les titulaires du MAEE en position de détachement ou de disponibilité) :
 
@@ -3010,7 +2921,6 @@ La consommation des effectifs titulaires et CDI à l’administration centrale (
 - les effets du processus engagé de fusion des Services de coopération et d’action culturelle et des établissements dotés de l’autonomie financière. Le schéma d’emplois réalisé en 2010, hors mesures de transfert, s’établit à -22 ETP, sur un total de +60 ETP attendu pour 2010 pour les raisons mentionnées supra.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 La consommation de militaires hors budget, catégorie G4 (coopération militaire et de défense, gendarmes gardes de sécurité), est inférieure d’environ 43 ETPT à la répartition initiale du plafond (soit une consommation de 94,08 % de la dotation), qui s’explique essentiellement par une réduction des congés de fin de campagne, en partie liée à un nombre inférieur de mutations en 2010 et par les aléas des projets de coopération dans le domaine défense/armement. Le schéma d’emplois réalisé en 2010, hors mesures de transfert, s’établit à -24 ETP, sur un total de +7 ETP attendu. Enfin, la consommation d’agents de droit local (catégorie G5) est inférieure d’environ 167 ETPT à la répartition initiale du plafond d’emploi (soit une consommation de 96,92 % de la dotation). L’effectif permanent est en nette décroissance au cours de l’année (de l’ordre de 130 ETP supprimés). S’y ajoutent des vacations, partiellement saisonnières, qui représentent environ 3% de la consommation d’ETPT de cette catégorie. Le schéma d’emplois réalisé en 2010, hors mesures de transfert, s’établit à -152 ETP, sur un total de -51 ETP attendu pour 2010. Il était en effet nécessaire, pour cette catégorie d’emplois, d’anticiper sur la trajectoire triennale, compte tenu des contraintes du droit local et de l’incertitude qui pèse sur les délais de mise en œuvre des réductions d’emplois.
 
@@ -3045,7 +2955,6 @@ Le taux de consommation des ETPT par rapport au plafond fixé en LFI 2010 est de
 La consommation des crédits s’élève à 1 065,23 M€. Le solde de fin de gestion s’établit à 1,10 M€. Le taux de consommation sur le titre 2 par rapport aux crédits inscrits en LFI n’est pas totalement pertinent, compte tenu de l’impact financier des variations de change et de prix intervenues en gestion 2010, qui ont fait l’objet d’un financement en gestion. Le taux de consommation par rapport à la totalité des crédits ouverts en 2010 (LFI ajustée des ouvertures et annulations) est de 99,9%.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 99 -->
 
 Le reliquat de 1,1 M€ de crédits non utilisés résulte :
 
@@ -3087,7 +2996,6 @@ La consommation des crédits du titre 2 s’établit à 99,86% des crédits ouve
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 #### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -3139,7 +3047,6 @@ Le ratio global gérants/gérés, qui s’établit à 2,22%, fait l’objet d’
 La gestion administrative des agents du ministère des Affaires étrangères et européennes est très centralisée, et s’opère par corps et par catégorie du plafond d’emploi ministériel. Tous les gestionnaires appartiennent au programme 105 ; les effectifs gérés se répartissent entre tous les programmes. Il n’est donc pas pertinent de distinguer un ratio différent pour chaque programme. Aussi, les ratios ci-dessus s’appliquent-ils à l’ensemble du plafond d’emploi ministériel.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 101 -->
 
 Le périmètre des effectifs gestionnaires est limité à la Direction des ressources humaines, en centrale. A l’étranger, seuls quelques actes de gestion courante des agents expatriés sont assurés, ainsi que la gestion des effectifs de recrutement local, par des agents dont la gestion administrative ne constitue le plus souvent qu’une fraction du travail.
 
@@ -3179,7 +3086,6 @@ Toutes les données sont exprimées en ETP, et supposent que la proportion de ch
 Le retraitement de l’exécution 2009 hors CAS Pensions correspond aux changements de périmètre liés aux transferts intervenus en PLF 2010 et en gestion 2010, soit -3,6 M€. Les dépenses non reconductibles intervenues en 2009 (-0,1 M€) sont également débasées et concernent les dispositifs tels que la garantie individuelle du pouvoir d’achat (GIPA) le compte épargne-temps (CET), le dispositif de fin d’activité (DFA) et les mesures de restructurations.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 Dans le cadre de ce programme, l’impact du schéma d’emplois (extension en année pleine des suppressions réalisées en 2009 et impact des suppressions réalisées en gestion 2010) a permis de réaliser une économie évaluée à 2,7 M€. Les diverses mesures de revalorisation des rémunérations ont, quant à elles, relevé à la fois de mesures catégorielles et générales. Ces dernières concernent, pour l’essentiel, l’augmentation de la valeur du point d’indice de la fonction publique intervenue le 1er juillet 2010. Les effets report des revalorisations des 1er juillet 2009 et 1er octobre 2009 ont également été comptabilisés. Enfin le GVT solde permet de mesurer les effets de structure liés à la fois à l’augmentation de la rémunération des agents (GVT positif lié aux lavancements d’échelon et au changement de grade ou de corps) et à l’économie de masse salariale induite par le renouvellement des effectifs. La ligne « Autres » regroupe l’impact des variations de change-prix sur l’indemnité de résidence à l’étranger, l’évolution de la dépense de rémunération des agents de droit local ainsi que la dépense liée au CET et la variation des prestations sociales. L’évolution des dépenses de prestations sociales entre 2009 et 2010 montre une diminution de 0,09 M€. Nota sur les coûts d’entrée et de sortie : les outils à disposition du ministère ne permettent que très imparfaitement de retracer les coûts des entrants et des sortants. Ce chiffrage est encore rendu plus compliqué par la nomenclature de catégories d’emplois, sachant que les changements d’affectation entre l’administration centrale et les postes à l’étranger entraînent de fréquent changements de catégorie d’emplois d’un même agent (les durées moyennes d’affectation étant de trois ans). Retraiter ces flux pour ne retenir que les entrants et sortants « définitifs » du ministère nécessite des outils de gestion administrative et de paie coordonnés qui sont en cours d’élaboration mais pas encore opérationnels au sein du ministère. La comparaison entre prévision et réalisation est en outre faussée par la très grande hétérogénéité des personnels (ainsi par exemple, si une année le ministère recrute une proportion plus grande de volontaires internationaux par rapport aux contractuels expatriés que prévu statistiquement, le coût moyen des contractuels entrants s’en trouvera diminué ; inversement si davantage d’agents A que d’agents C partent en retraite, le coût moyen des titulaires sortants s’en trouvera augmenté). Il importe enfin de préciser que ces coûts prennent en compte les indemnités de résidence à l’étranger qui varient sensiblement d’un pays et à l’autre et qui, au sein de chaque pays, sont réajustés en cours d’année pour tenir compte des évolutions de change et de prix dans le pays par rapport à l’euro (à la hausse comme à la baisse). Ces éléments soumis à d’importantes variations rendent difficile un suivi stable de ces données. Dans le cadre du futur décompte des ETPT via le logiciel Chorus, le MAEE a engagé un important travail sur les méthodes de décompte utilisées par ODE. En confrontant les travaux effectués par les services RH avec les données générées par ODE, il a été possible de cibler les principales divergences entre les deux sources de données. Un travail conjoint avec la direction du budget sera réalisé en 2011 afin de faire concorder les décomptes ministériels et d’ODE, dans la perspective de la prise en charge de ce décompte par Chorus en 2012.
 
@@ -3200,7 +3106,6 @@ Dans le cadre de ce programme, l’impact du schéma d’emplois (extension en a
 La hausse de la valeur du point fonction publique au 1er juillet 2010 (+0,5%) a représenté pour l’ensemble du ministère une dépense de 3,2 M€. L’extension en année pleine de l’augmentation de 2009 s’est élevée à 2,12 M€. Pour le seul programme 209, le coût est estimé à 0,5 M€ au titre de l’extension en année pleine de l’augmentation 2009 et à 0,3 M€ au titre de la hausse intervenue en 2010. L’indemnité dite de garantie individuelle de pouvoir d’achat, prévue par le décret n°2008-539 du 6 juin 2008 a été versée à 60 agents du ministère pour un coût de 0,06 M€, dont 0,01 M€ pour le seul programme 209.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 103 -->
 
 <!-- tableau id=p103-t135 pages=103 -->
 - **Titre** : PRINCIPALES MESURES CATÉGORIELLES
@@ -3250,7 +3155,6 @@ Le montant de la contribution au CAS Pensions s’élève à 22 758 600 €  sur
 Nota bene : les bénéficiaires indiqués dans le tableau supra sont des effectifs physiques. Les dépenses au titre des prestations sociales ont représenté un montant de 2,6 M€ pour 2010 pour la seule PSOP et la HPSOP « traditionnelle » (ex : chômage). La baisse de plus de 6% de cette catégorie de dépenses se répartit sur l’ensemble des sous-rubriques (à l’exception du capital décès), et en particulier des congés de longue durée dont le niveau de dépenses diminue de plus de 70 %.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 La rubrique « Autres » comprend l’ensemble des dépenses non listées dans le tableau. Elles correspondent entre autres à des prestations facultatives (aides individuelles au logement, allocations pour enfants handicapés) mais également aux dépenses réalisées pour les militaires et les agents de droit local. Pour ces deux catégories d’agents, les prestations sociales sont déterminées par les postes à l’étranger et le nombre des bénéficiaires n’est pas connu. S’y ajoute le remboursement par les agents de trop-perçus, ce qui explique le solde négatif affiché dans cette rubrique. COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
@@ -3291,7 +3195,6 @@ Le montant moyen des subventions accordées sur le programme 209 est de 225 487 
 Des bourses sont programmées et consommées sur les actions 02 et 03 du programme 209, pour un montant total de 52 630 417 € en 2010 (y compris les bourses Eiffel), montant auquel il convient d’ajouter celui des bourses du programme « Excellence major » destinées aux meilleurs bacheliers étrangers issus de lycées français de l’étranger, qui a représenté 2 580 894 € en 2010.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 105 -->
 
 En matière de répartition géographique, 12 916 bourses du gouvernement français (BGF), soit 84 % du nombre total des BGF, sont attribuées à des ressortissants des pays du programme 209. Le quart des bénéficiaires provient des pays du Maghreb, les pays d’Afrique sub-saharienne (22,6 %) venant en seconde position devant l’Asie-Océanie (19,4 %), le Proche et Moyen-Orient (12,7 %), l’Amérique du Sud (11,9 %) et l’Europe hors Union européenne (8 %).
 
@@ -3332,7 +3235,6 @@ ANNEE 2010 :REPARTITION PAR DISCIPLINES DES BOURSIERS DU P 209
 0,00%
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 32,9 % de ces boursiers sont inscrits au niveau Master, 18,6 % au niveau Doctorat, 7,7 % au niveau Licence et 41,5 % suivent des stages, certifiant ou non.
 
@@ -3377,7 +3279,6 @@ Pour l’année académique 2010-2011, la répartition géographique des lauréa
 - Le programme de bourses cofinancées Crédit Agricole S.A. / MAEE, créé en 2010 a permis l’accueil en France de deux étudiants chinois (Hong Kong).
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 107 -->
 
 Outre les programmes initiés par le Département, quatorze autres programmes de bourses cofinancés localement avec des entreprises et mis en œuvre directement par les Ambassades dans les pays du programme 209 ont été recensés en 2010 pour un nombre total de 95 boursiers. Ils s’appliquent essentiellement pour des études au niveau master 2, master spécialisé et doctorat. En dehors de ces programmes, pour ce qui concerne les bourses mises en œuvre directement par nos ambassades, 248 bourses ont été attribuées à des ressortissants des pays du programme 209, majoritairement du Vietnam (83 bourses) et de Thaïlande (122 bourses). Il est à noter parmi ces chiffres que différents pays d’Afrique et d’Asie cofinancent un certain nombre de bourses avec AREVA, bourses qui vont dès 2011 être labellisées et regroupées selon une convention globale signée par le Département et le siège de l’entreprise. La gestion du programme restera cependant à la charge des postes.
 
@@ -3404,7 +3305,6 @@ En 2010, le programme 209 a disposé de 11,4 M€ afin de soutenir les industrie
 En 2010, 23,75 M€ d’AE ont été affectées en comité interministériel du FSP à la réalisation de nouveaux projets, dont 17,5 M€ ont été engagés sur des projets pays incluant 7,6 M€ sur des crédits déconcentrés du FSD.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 Répartition par type de projet des AE affectées en 2010 :
 
@@ -3473,7 +3373,6 @@ Amérique, Caraibes
 16% 9%
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 109 -->
 
 #### Les crédits de paiements (CP)
 
@@ -3576,7 +3475,6 @@ RD CONGO BURKINA FASO
 Pays bénéficiaires
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p110-t144 pages=110 -->
 - **Titre** : Les 10 premiers pays bénéficiaires totalisent 19,55 M€ des crédits de paiement et sont les suivants :
@@ -3614,7 +3512,6 @@ CP versés à l’AFD (conformément à l’article 2.2 de la convention du 16/0
 178,4 M€ d’AE ont été notifiés à l’AFD au titre de la gestion 2010 pour les subventions-projets et des projets en appui aux PRCC. En termes de crédits de paiement, 195,9 M€ ont été versés sur crédits budgétaires par le MAEE à l’AFD au titre de 2010, dont 10 M€ en LFR. Ces montants incluent la nouvelle vague de transfert de l’assistance technique à l’Agence, conformément aux décisions issues de la RGPP, à hauteur de 22,8 M€ d’AE et de 4,3 M€ de CP.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 111 -->
 
 Les autorisations d’engagement : La répartition géographique des AE comprend l’ensemble des AE pour le PRCC mis à la disposition de l’AFD, y compris ceux en provenance du programme 110, soit un total d’AE de 182,25 M€ en 2010.
 
@@ -3681,7 +3578,6 @@ TERRITOIRES AUTONOMES PALESTINIENS
 montant en €
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 Les crédits de paiement : La ventilation géographique comprend aussi bien les subventions-projets que le PRCC, y compris pour ces derniers les versements financés sur programme 110. Au total, 280,7 M€ ont été décaissés au bénéfice de divers projets (y compris PRCC).
 
@@ -3732,7 +3628,6 @@ montant en €
 En 2010, les versements de CP opérés par l'AFD ont concerné 722 projets, répartis dans 48 pays étrangers. Haïti est le premier bénéficiaire de ces versements avec un total de 43,6 M€, le plus petit bénéficiaire étant le Cap Vert avec 61 000€.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 113 -->
 
 La moyenne des versements par pays s'établit à 4,9 M€ avec un écart type de 7,7 M€, traduisant une forte dispersion. La médiane des versements, établie à 1,5 M€, démontre que la dispersion est essentiellement le fait d'une forte concentration des versements dans un nombre restreint de pays.
 
@@ -3755,7 +3650,6 @@ La moyenne des versements par pays s'établit à 4,9 M€ avec un écart type de
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p114-t184 pages=114 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -3805,7 +3699,6 @@ Ce tableau fiabilisé apparaîtra en loi de finances et intégrera :
 Francophonie, Fast Track initiative.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 115 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -3854,7 +3747,6 @@ SCAC entrant dans l’expérimentation ont été consommés sur la ligne « dota
 - enfin, la consommation en CP supérieure aux AE correspond à l’utilisation des reports de crédits 2009 pour le paiement d’évaluations engagées en 2009.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p116-t135 pages=116 -->
 - **Titre** : Dotations de fonctionnement des Établissements à autonomie financière (EAF) :
@@ -3902,7 +3794,6 @@ Une convention liant l’OIF à l’État relative à la mise à disposition de 
 - la participation de l’OIF au financement de l’opération à hauteur du produit de la cession de ses immeubles.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 117 -->
 
 L’Assemblée nationale (9 avril 2009) puis le Sénat (20 juillet 2009) ont autorisé l’approbation de la convention. Cette opération fait l’objet d’un portage par la Société de valorisation foncière et immobilière (SOVAFIM), détenue par l’État : l’immeuble a été acheté par cette société pour 59 M€ en septembre 2008, celle-ci procède à des travaux de remise en état et d’adaptation, puis le loue à l’État (ministère des Affaires étrangères et européennes), lequel le met à la disposition de l’OIF.
 
@@ -3954,7 +3845,6 @@ Les crédits versés se sont élevés à :
 Créé en 2002, le groupement d’intérêt public « Ensemble pour une solidarité thérapeutique hospitalière en réseau » (GIP ESTHER) est l’un des outils majeurs de la France pour favoriser l’accès au traitement des patients atteints par le VIH SIDA et ses co-infections dans les pays en développement. Il est actif dans 18 pays.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p118-t135 pages=118 -->
 - **Titre** : Subvention pour charge de service public au GIP ENA
@@ -4001,7 +3891,6 @@ Il s’agit d’un achat de mobilier destiné à la maison de la francophonie. E
 Le montant prévisionnel correspondait à une réserve parlementaire, qui a été imputée en « transfert aux entreprises » sur l’action 3 (cf. infra).
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 119 -->
 
 <!-- tableau id=p119-t159 pages=119 -->
 - **Titre** : ACTION n° 02 : Politiques et stratégies sectorielles bilatérales dans les pays émergents et à revenu intermédiaire
@@ -4058,7 +3947,6 @@ Les dépenses d’échanges d’expertise ont été légèrement inférieures au
 Cette baisse s’explique principalement par la pratique de certains postes qui subventionnent directement certaines opérations de mobilité sans passer par un opérateur. Ce montant n’est alors pas comptabilisé sur la rubrique « échanges d’expertise » cf. infra « autres transferts aux ménages ».
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p120-t131 pages=120 -->
 - **Titre** : Partenariats Hubert Curien (PHC)
@@ -4115,7 +4003,6 @@ La légère surconsommation sur cette ligne s’explique par le changement d’i
 La sous-consommation de ces crédits s’explique par le transfert de compétences de certains SCAC vers les EAF (cf. supra « dotations pour opérations aux EAF »).
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 121 -->
 
 Ces crédits de coopération sont utilisés pour diverses opérations à forte visibilité locale, en particulier dans le domaine de la coopération scientifique (partenariats entre universités, entre établissements hospitaliers, organisations de séminaires, de colloques, de débats d’idées…). De nombreuses actions sont également organisées dans le domaine culturel (dans le secteur du livre et de la traduction en Irak, fêtes de la musique dans la quasi-totalité des postes, évènements artistiques…), pour la promotion de la francophonie (opération « Allons en France » à destination des meilleurs jeunes apprenants en langue française…) ou en faveur de la préservation des biens publics mondiaux (dans le domaine des compétences managériales des personnels hospitaliers au Cambodge, par exemple) .
 
@@ -4169,7 +4056,6 @@ En PLF 2010, les crédits consacrés à la coopération décentralisée ont ét�
 - l’intégration des jeunes dans l’action internationale.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 En 2010, 244 dossiers ont été déposés dans le cadre de l’appel à projet triennal et 173 ont été retenus.
 
@@ -4213,7 +4099,6 @@ La différence entre les AE et les CP correspond à des opérations de clôture 
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 123 -->
 
 <!-- tableau id=p123-t135 pages=123 -->
 - **Titre** : SUBVENTIONS POUR CHARGE DE SERVICE PUBLIC
@@ -4266,7 +4151,6 @@ Par ailleurs, les SCAC ont mis en place des projets qui ne correspondent pas au 
 Le niveau de consommation de cet instrument est légèrement supérieur aux prévisions, notamment car il intègre 884 792 € (AE=CP) de crédits sortie de crise et 68 787 € de crédits « LFR Haïti ».
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p124-t135 pages=124 -->
 - **Titre** : Partenariats Hubert Curien (PHC)
@@ -4321,7 +4205,6 @@ La sous-consommation de ces crédits s’explique par la réallocation de la ral
 1,8 M€ initialement alloués sur cette ligne au titre de l’enveloppe de la direction des biens publics mondiaux ont été versés à des organismes multilatéraux (notamment FAO, PNUD, ONU Habitat, appui logistique à des assistants techniques placés auprès de l’OMS et de la CNUCED) et exécutés sur la ligne contributions volontaires (cf. infra action 5).
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 125 -->
 
 Enfin, les besoins apparus en cours d’année à la suite de la signature de nouveaux C2D non budgétés n’ayant pas été entièrement couverts par la LFR, 1,3 M€ ont du être redéployés, en fin d’année (cf. infra ligne C2D). Montants consommés sur la rubrique « autres moyens bilatéraux d’influence » (40,8 M€ en CP) :
 
@@ -4361,7 +4244,6 @@ Le FONJEP, avec lequel est signé une convention cadre sur trois ans (2009-2011)
 Le volontariat d’initiation et d’échange concerne, pour l’essentiel, les jeunes et toute personne vivant ses premières expériences de découverte des réalités internationales, par des séjours d’étude ou des chantiers.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 Le volontariat de solidarité internationale, mis en œuvre dans le cadre de la loi de février 2005, donne lieu à un contrat passé entre l’association d’envoi et chaque volontaire, spécifiant les missions et les conditions dans lesquelles il est envoyé.
 
@@ -4405,7 +4287,6 @@ Par ailleurs, d’autres opérations ont été exceptionnellement imputées sur 
 - 15,8 M€ en AE=CP de crédits issus de « l’enveloppe AFPAK » : afin de poursuivre les actions débutées en 2009, la zone Afghanistan/Pakistan a fait l'objet d'un abondement de 20 M€ (AE=CP) en PLF 2010, destinés principalement au financement de projets de développement socio-économique et en matière de gouvernance dans les zones de déploiement des troupes françaises en Afghanistan (Kapisa et Surobi).
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 127 -->
 
 Les projets qui sont ainsi financés portent sur le renouvellement de programmes agricoles et de développement rural
 
@@ -4452,7 +4333,6 @@ En raison des difficultés techniques liées au passage à Chorus et de la clôt
 Les opérations techniques de bascule des AE expliquent la différence entre le montant d’AE effectivement consommé en 2010 et le chiffre enregistré dans le système d’information comptable interministériel. En effet, une partie des AE basculées techniquement de 2009 à 2010 n’a pas fait l’objet d’un retrait d’engagement en fin d’année et figure donc comme « une consommation négative ».
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p128-t135 pages=128 -->
 - **Titre** : Contrats de désendettement et de développement (C2D)
@@ -4496,7 +4376,6 @@ Des concours ont été votés pour 71 projets au comité directeur de 2010. La t
 La programmation des aides budgétaires 2011 est décidée par le cabinet du Ministre d’Etat en fonction des urgences politiques signalées par les Directions géographiques.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 129 -->
 
 884 792 € (AE=CP) ont été décaissés sur la ligne « échanges d’expertises » de cette action pour la mise en œuvre de missions ou d’invitations.
 
@@ -4538,7 +4417,6 @@ La programmation des aides budgétaires 2011 est décidée par le cabinet du Min
 Conformément aux prévisions, après déduction de la réserve légale, 47,5 M€ d’AE ont été ouvertes, pour des décaissements qui s’échelonneront à compter de 2011, en adéquation avec les rythmes d’octroi des nouveaux concours aux pays bénéficiaires. L’Initiative Fast Track (FTI) ou  « initiative de mise en œuvre accélérée de l’éducation pour tous » vise à appuyer la réalisation de l’objectif du Millénaire de scolarisation primaire universelle d’ici 2015. Cette initiative est la première tentative de rendre opérationnel le consensus de Monterrey, qui appelle à une responsabilité partagée des pays en développement et de leurs partenaires dans la lutte contre la pauvreté et les inégalités. Elle se veut également une réponse concrète à l’engagement que la communauté internationale avait pris lors du forum de Dakar sur l’éducation en 2000 : « aucun pays qui a pris un engagement sérieux en faveur de l’éducation de base ne verra ses efforts contrariés par le manque de ressources ». Pour bénéficier de l’initiative, les pays candidats présentent au groupe local des bailleurs leurs politiques sectorielles et une estimation de leurs besoins en financement extérieur. Le processus d’endossement s’appuie sur des critères de performance. L’ensemble des financements est mis en œuvre en conformité avec la Déclaration de Paris, selon des modalités qui privilégient l’aide budgétaire et les fonds communs de programme, rompant avec une approche projet plus traditionnelle. En permettant de dégager des référentiels et un suivi de performance des pays en matière de politique éducative, l’initiative « Fast Track » facilite les engagements des bailleurs sur un financement à plus long terme et pour des montants plus élevés.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 L’initiative prend la forme de deux fonds fiduciaires administrés par la Banque Mondiale :
 
@@ -4579,7 +4457,6 @@ Les interventions de coopération sont en général cofinancées, même de faço
 Au-delà de l’apport des bénéficiaires, CFI cherche à diversifier les financements par des bailleurs locaux ou internationaux en s’associant à des projets répondant à leurs objectifs. Ces apports s’élèvent à 3,62% du budget d’exploitation de CFI mais correspondent à 23,32% du coût des interventions de coopération.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 131 -->
 
 CFI poursuit son appui aux télévisions africaines en leur permettant d’accéder aux images de l’actualité internationale et aux grands événements sportifs, tout en favorisant la circulation des productions africaines sur les écrans de télévision du continent. A l’inverse, dans la mesure où le secteur s’est largement ouvert aux mécanismes de marché dans le monde arabe et en Europe de l’est, CFI a mis un terme définitif depuis 2009 à toute activité de cet ordre pour se concentrer sur des interventions qui répondent plus directement aux besoins des partenaires de ces régions.
 
@@ -4617,7 +4494,6 @@ Concernant les CP consommés, il s’agit d’un FSP mobilisateur géré par la 
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 #### TRANSFERT AUX AUTRES COLLECTIVITÉS
 
@@ -4654,7 +4530,6 @@ Aujourd’hui, 2,5 millions de personnes sont sous traitement anti retro viral g
 En octobre 2010, M. Ban Ki-moon, Secrétaire général de l’ONU, a présidé la réunion de reconstitution du Fonds mondial, où les donateurs ont pris des engagements financiers pour la période allant de 2011 à 2013.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 133 -->
 
 Destination des fonds par type de pathologie sur l'ensemble
 
@@ -4695,7 +4570,6 @@ Enfin, le groupement d’intérêt public « Ensemble pour une solidarité thér
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p134-t142 pages=134 -->
 - **Titre** : Ci-dessous la liste des contributions par thème versées en 2010 :
@@ -4745,7 +4619,6 @@ Le montant inclut l’exécution des « bourses AUF ». Celles-ci étaient initi
 Sur le plan multilatéral, l’activité de la France en faveur de la défense de la francophonie s’articule principalement autour de l’OIF et de ses opérateurs La programmation quadriennale de l’OIF (2010-2013) élaborée sur la base des engagements pris lors du Sommet de Québec a été adoptée lors de la Conférence ministérielle de Paris en décembre 2009. La France et de nombreux États insistent sur deux orientations essentielles : la mission politique de la francophonie et les outils novateurs de promotion du français. Le Sommet, qui s’est tenu à Montreux en Suisse, a donné une nouvelle impulsion quant à l’affirmation du rôle de la Francophonie comme acteur de la mondialisation.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 135 -->
 
 <!-- tableau id=p135-t141 pages=135 -->
 - **Titre** : Ci-dessous la liste des contributions versées en 2010 :
@@ -4796,7 +4669,6 @@ Les crédits de cette ligne concourent également au financement de fonds fiduci
 - du fonds fiduciaire France-PNUD, destiné à soutenir les activités du PNUD à travers le financement et la réalisation d'études, d'expertises, de séminaires portant sur des réflexions sur des thématiques, stratégiques et géographiques communes ;
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 - de fonds fiduciaires basés à l’OCDE, qui assurent la participation de la France à plusieurs organismes de développement appartenant à l’organisation ou hébergées par elle : le Club du Sahel et de l’Afrique de l’ouest, le forum pour le partenariat avec l’Afrique, le Centre de développement, le Comité d’aide au développement ;
 
@@ -4846,7 +4718,6 @@ Ces crédits de fonctionnement ont été dépensés par le Centre de crise et fo
 Ces dépenses ont notamment été financées par le fonds de concours (1,6 M€), par une partie des « crédits AFPAK » destinés à l’aide d’urgence à la suite des inondations au Pakistan. (250 000 €) ainsi que par la réallocation de crédits initialement destinés à d’autres opérations.
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 137 -->
 
 <!-- tableau id=p137-t150 pages=137 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -4904,7 +4775,6 @@ La majorité des crédits a transité par des ONG. Les versements aux organisati
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 En 2010, 22 pays ont bénéficié de l’aide alimentaire. Les cinq premiers pays bénéficiaires (Afghanistan, Haïti, Niger, Tchad, Territoires palestiniens) représentent en tendance habituellement constatée environ la moitié du budget total comme les années précédentes. Les pays du Sahel reçoivent 30% de l'aide alimentaire et la moitié du budget est allouée à l’Afrique sub-saharienne.
 
@@ -5039,7 +4909,6 @@ Burkina-Togo)
 La part relative des opérations d’urgence dans le budget d’aide alimentaire (23%) double par rapport à 2009. Cette nette augmentation s’explique en premier lieu par le séisme en Haïti, les inondations au Pakistan et la crise nutritionnelle dans le Sahel. Pour autant, une part conséquente des actions soutenues relève toujours des situations de crise prolongée (51 % du budget), ainsi que des opérations de réhabilitation (26 % du budget) qui les accompagnent.
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 139 -->
 
 Répartition par type d'activité
 
@@ -5087,7 +4956,6 @@ UNWRA
 Il s’agit d’une commande à une entreprise exécutée sur les crédits centraux.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Solidarité à l’égard des pays en développement Programme n° 209 OPÉRATEURS PLR 2010 -->
 
 ## OPÉRATEURS
 
@@ -5119,7 +4987,6 @@ La totalité des crédits de transferts pour un montant de 75 039 751 € concer
 (1) La réalisation 2009 reprend la présentation du RAP 2009. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2010 fait référence aux plafonds votés en Loi de finances initiale 2010 ou, le cas échéant, en Loi de finances rectificative 2010.
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2010 Solidarité à l’égard des pays en développement OPÉRATEURS Programme n° 209 141 -->
 
 #### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -5165,7 +5032,6 @@ Le montant total des transferts du titre 6 correspond pour EGIDE à des comptes 
 (1) soumis à certification du commissaire aux comptes
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Solidarité à l’égard des pays en développement Programme n° 209 OPÉRATEURS PLR 2010 -->
 
 <!-- tableau id=p142-t131 pages=142 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -5212,7 +5078,6 @@ Le montant total des dépenses de fonctionnement n’inclut pas les charges non 
 (1) La réalisation 2009 reprend la présentation du RAP 2009. (2) La prévision 2010 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2010 ou, le cas échéant, en Loi de finances rectificatives 2010.
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2010 Solidarité à l’égard des pays en développement OPÉRATEURS Programme n° 209 143 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -5247,7 +5112,6 @@ Sur l’exercice, Egide enregistre une perte de 1 864 000 euros, en raison de l�
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Solidarité à l’égard des pays en développement Programme n° 209 OPÉRATEURS PLR 2010 -->
 
 #### COMPTES FINANCIERS 2010 DE L’OPÉRATEUR
 
@@ -5298,7 +5162,6 @@ Sur l’exercice, Egide enregistre une perte de 1 864 000 euros, en raison de l�
 La répartition a été faite en tenant compte uniquement des charges décaissables, hors compte 68 (60 K€ en prévision 2010 et 61 K€ en exécution).
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2010 Solidarité à l’égard des pays en développement OPÉRATEURS Programme n° 209 145 -->
 
 <!-- tableau id=p145-t137 pages=145 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -5327,7 +5190,6 @@ Analyse des écarts : Recettes : L’écart provient de 12 K€ supplémentaires
 Analyse des écarts : Le prélèvement sur le fonds de roulement provient de la différence entre les 1 750 K€ de dépenses supplémentaires sur l’enveloppe intervention et le supplément de recettes de 855 K€.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Solidarité à l’égard des pays en développement Programme n° 209 ANALYSE DES COÛTS PLR 2010 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -5397,7 +5259,6 @@ Aide humanitaire et alimentaire
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2010 Solidarité à l’égard des pays en développement ANALYSE DES COÛTS Programme n° 209 147 -->
 
 #### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -5429,7 +5290,6 @@ Ainsi, sur environ 111 M€ de l’action 1 « Animation et coordination de l’
 Pour le programme 209 « Solidarité à l’égard des pays en développement », l’écart entre la prévision de la LFI 2010 ( 2 294 M€) et l’exécution 2010 ( 2 357 M€), s’élève à 63 M€, après ventilation interne.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Solidarité à l’égard des pays en développement Programme n° 209 ANALYSE DES COÛTS PLR 2010 -->
 
 <!-- tableau id=p148-t143 pages=148 -->
 - **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
@@ -5470,7 +5330,6 @@ Ces crédits sont répartis entre programmes et actions au prorata des «ETPT an
 Les dépenses par action, notamment leur lien avec l’activité et la performance, font l’objet de commentaires détaillés dans la partie JPE du présent document. S’agissant des évolutions constatées après ventilation externe, on note un écart de 68 M€ de la dépense complète du programme entre l’exécution budgétaire et la LFI.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2010 Solidarité à l’égard des pays en développement ANALYSE DES COÛTS Programme n° 209 149 -->
 
 Le déversement du programme 105 « Action de la France en Europe et dans le monde » sur le programme 209 s’élève à 93,1 M€ et se décompose de la façon suivante :
 
@@ -5506,7 +5365,6 @@ L'appropriation progressive de la comptabilité générale conditionne égalemen
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Solidarité à l’égard des pays en développement Programme n° 209 ANALYSE DES COÛTS PLR 2010 -->
 
 <!-- tableau id=p150-t126 pages=150 -->
 |  |  |
@@ -5542,7 +5400,6 @@ Pour mémoire, les clés de déversement ont été revues lors de la constructio
 # PROGRAMME 301
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2010 Développement solidaire et migrations Programme n° 301 153 -->
 
 #### PROGRAMME 301
 
@@ -5562,7 +5419,6 @@ Pour mémoire, les clés de déversement ont été revues lors de la constructio
 <!-- /sommaire -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Développement solidaire et migrations Programme n° 301 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -5579,7 +5435,6 @@ Le programme 301, créé au sein de la mission interministérielle "Aide publiqu
 A la fin 2010, treize accords relatifs à la gestion concertée des flux migratoires et au développement solidaire ont été signés avec le Bénin, le Burkina Faso, le Cameroun, le Cap-Vert, la République du Congo, le Gabon, le Liban, la Macédoine, Maurice, le Monténégro, la Serbie, le Sénégal et la Tunisie. En plus des volets consacrés à l’organisation de la migration légale et à la lutte contre l’immigration illégale, les accords prévoient un volet spécifique consacré au développement solidaire. Les axes d’intervention de ce volet ont été déterminés en accord avec les États partenaires. Ils mettent tout particulièrement l'accent sur les actions sectorielles d'aide au développement et sur la nécessaire implication des migrants dans les projets. Les nombreux comités de suivi des accords et les groupes de travail installés dans un cadre bilatéral ont permis d'évaluer la mise en œuvre qualitative et quantitative de ce volet et d’identifier les programmes et projets bénéficiant de l’appui de la France.
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2010 RAPPORT ANNUEL DE PERFORMANCES Programme n° 301 Développement solidaire et migrations 155 -->
 
 #### L'APPUI DU PROGRAMME 301 AU CODEVELOPPEMENT ET AUX PROJETS SECTORIELS DE DEVELOPPEMENT
 
@@ -5592,7 +5447,6 @@ C’est sur le soutien au volet développement solidaire de ces accords qu’a p
 #### INDICATEUR 1.2 Taux de projets ciblant les secteurs privilégiés de développement solidaire
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Développement solidaire et migrations Programme n° 301 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5634,7 +5488,6 @@ C’est sur le soutien au volet développement solidaire de ces accords qu’a p
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 301 Développement solidaire et migrations 157 -->
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -5669,7 +5522,6 @@ C’est sur le soutien au volet développement solidaire de ces accords qu’a p
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Développement solidaire et migrations Programme n° 301 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 #### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -5687,7 +5539,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 301 Développement solidaire et migrations 159 -->
 
 <!-- tableau id=p159-t236 pages=159 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -5718,7 +5569,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Développement solidaire et migrations Programme n° 301 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -5764,7 +5614,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 301 Développement solidaire et migrations 161 -->
 
 <!-- tableau id=p161-t137 pages=161 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -5775,7 +5624,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Développement solidaire et migrations Programme n° 301 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 #### ÉVALUATION DES DÉPENSES FISCALES4
 
@@ -5806,7 +5654,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^4]: 4 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable 5 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2010 ou 2009) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2010 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 301 Développement solidaire et migrations 163 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -5830,7 +5677,6 @@ Action n°02 (20,40%)
 Action n°03 (79,17%)
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Développement solidaire et migrations Programme n° 301 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -5847,7 +5693,6 @@ ACTION n° 02 : Aides à la réinstallation des migrants dans leur pays d’orig
 ACTION n° 03 : Autres actions bilatérales de développement solidaire
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 301 Développement solidaire et migrations 165 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5896,7 +5741,6 @@ Commentaires techniques
 Source des données : Ministère de l'intérieur, de l'outre-mer, des collectivités territoriales et de l'immigration – service des affaires internationales et du développement solidaire (SAIDS).
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Développement solidaire et migrations Programme n° 301 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 Mode de calcul :
 
@@ -5913,7 +5757,6 @@ L’affichage explicite de cet indicateur permettra d’atteindre progressivemen
 Après un rythme soutenu de conclusion d’accords (3 en 2007, 4 en 2008, 5 en 2009), l’année 2010 a vu la cadence de signature ralentir. Sur les quatre accords prévus pour l'année, un seul a pu être signé avec le Liban le 26 juin 2010. Il convient de noter à ce sujet que quatre textes d'accords (avec les Territoires palestiniens, la Géorgie, l'Albanie et la Bosnie Herzégovine) ont été négociés avec les pays partenaires et n'ont pu, pour des raisons conjoncturelles, faire l'objet d'une signature au dernier trimestre 2010. L'objectif de conclure 20 accords d'ici 2012, marquant la contribution active de la France dans le Pacte européen sur l’immigration et l’asile, n'est pas pour autant remis en cause, même si un effort particulier devra être fourni en 2011, notamment vers des pays partenaires de la région Méditerranée, des Balkans et de l’Afrique sub-saharienne. En 2010, sur la base des 13 accords signés, 10 pays ont bénéficié de financements liés à la mise en œuvre de projets de développement solidaire, pour un montant dépassant 18 M€, soit près de 60 % des crédits mobilisés par le programme 301. Ce résultat est conforme aux conclusions du Comité interministériel de la coopération internationale et du développement (CICID) portant sur le traitement préférentiel en matière d'APD pour les pays ayant conclu un accord de gestion concertée des flux migratoires et de développement solidaire. L’année 2010 a également permis d’évaluer les accords existants et de s’appuyer sur l’expérience acquise pour de nouvelles négociations. Le suivi bilatéral des accords ratifiés a ainsi été effectué par les comités réunis tout au long de l'année, en particulier avec les pays suivants : Gabon, Tunisie, Maurice, Sénégal. De nombreux groupes de travail ont également été mis en place et réunis pour préparer ou mettre en œuvre les accords avec la Macédoine, le Monténégro, la Serbie, le Cameroun, le Burkina Faso et le Bénin. Si les actions du programme sont conçues pour garantir une mobilisation des migrants dans leur mise en œuvre, l’action 3 les mobilise maintenant à hauteur de 58 %, chiffre correspondant à 95 % de la cible prévue. Ce résultat témoigne de l'effort continu d'associer les migrants dans la réalisation des projets. L'écart à la cible est lié d’une part à la forte incidence des projets concernant la formation professionnelle en Tunisie qui n'impliquent pas les migrants et, d’autre part, au report sur 2011 de quelques projets impliquant les migrants dans des actions de développement au Cameroun et au Cap Vert.
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 301 Développement solidaire et migrations 167 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5964,7 +5807,6 @@ Le programme 301 « Développement solidaire et migrations » comporte exclusive
 (*) décret d’avance
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Développement solidaire et migrations Programme n° 301 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 #### ECARTS ENTRE LE PLF ET LA LFI 2010
 
@@ -6003,7 +5845,6 @@ L’écart, par action du programme, entre les crédits consommés et la LFI (2,
 Un montant de 100 000 € figurant en consommation (AE/CP) sur l'action 1 résulte d’une d'erreur d'imputation : il aurait dû être imputé sur l'action 3.
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 301 Développement solidaire et migrations 169 -->
 
 <!-- tableau id=p169-t180 pages=169 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -6051,7 +5892,6 @@ Un montant de 100 000 € figurant en consommation (AE/CP) sur l'action 1 résul
 (1) hors reports de crédits
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Développement solidaire et migrations Programme n° 301 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -6083,7 +5923,6 @@ Compte tenu du cadre d’entente et de l’avancement des procédures de mise en
 -en 2008,  l’opération a été engagée à hauteur de 6,00 M€ et 0,50 M€ ont été payés ; - en 2009, 2,60 M€ ont été payés ; - en 2010, 2,10 M€ de crédits de paiement ont été versés à la demande de la BAD afin que soit lancé le premier appel à projets en décembre 2010, portant la couverture à 5,20 M€ en CP.
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 301 Développement solidaire et migrations 171 -->
 
 Les restes à payer, qui s’élèvent à 0,80 M€ au 31 décembre 2010, seront décaissés en 2011.
 
@@ -6116,7 +5955,6 @@ Suite à une erreur d’imputation, une consommation de 0,10 M€ en AE/CP, rela
 LFI 2010 (hors fonds de concours)  : 2,50 M€ en AE et 3,50 M€ en CP Prévision de fonds de concours       : 0,63 M€ en AE/CP Consommation  (hors fonds de concours  : 4,50 M€ en AE et 3,00 M€ en CP La mise en œuvre des aides à la réinsertion des migrants dans leur pays d’origine est gérée directement par l'OFII ou par ses délégataires conventionnés (notamment dans le cadre de la convention de l’Aide au retour et à la réinstallation (ARER) signée entre l'OFII et l’Organisation internationale pour les migrations (OIM) en avril 2009). Le régime des aides à la réinsertion est fixé, depuis avril 2010, par l’instruction OFII 2010/03 du 15 mars 2010 sur les aides au retour et à la réinsertion. Ces aides sont versées à des opérateurs locaux, à l’issue des délibérations de comités de sélection des projets, composés de représentants de l'ambassade de France et d'acteurs institutionnels et économiques des pays concernés. Les opérateurs sont chargés d’accompagner la réalisation des projets et de garantir la bonne utilisation des dépenses engagées.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Développement solidaire et migrations Programme n° 301 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 L’OFII prend également en charge la rémunération des opérateurs techniques pour l’accompagnement et la formation professionnelle. Au Sénégal, c'est le programme bilatéral d’appui aux initiatives de solidarité pour le développement (PAISD, financé par l’UB 4 du programme 301) qui assure le recrutement et le paiement des opérateurs. Le nombre de projets validés s’est accru, passant de 347 en 2007 à 1 383 projets validés en 2010 (561 projets en 2009). Ce sont 27 pays qui sont concernés, le montant moyen par projet étant de 5 095 €. Ce montant moyen englobe l'accompagnement (étude de faisabilité et suivi du projet économique pendant une année) et l'aide financière au démarrage du projet pour la réinstallation dans le pays d'origine. Le montant de l'aide financière varie selon les pays alors que les coûts d'accompagnement restent relativement constants. Les résultats 2010 se trouvent dans le tableau ci-dessous : Tableau 1 : Répartition par pays des projets validés en 2010
 
@@ -6203,7 +6041,6 @@ Implantation OFII Convention de réinsertion OFII/OIM
 Tableau 2 : répartition par secteur d’activité des projets validés en 2010
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 301 Développement solidaire et migrations 173 -->
 
 ### répartition par secteur d’activité des projets validés en 2010
 
@@ -6272,7 +6109,6 @@ En 2010, il a été retenu d’anticiper la mise en œuvre de la convention 2011
 FONDS DE CONCOURS Prévision LFI 2010      : 0,63 M€ en AE/CP Consommation           : 0,27 M€ en AE et 0,17 M€ en CP Un montant de 0,10 M€ en provenance du Fonds européen pour les réfugiés (FER) a été rattaché au titre du solde du programme de 2006 et a fait l’objet d’une convention avec l’OFII. Cette convention n’a pu être payée avant la clôture de la gestion. Par ailleurs, deux conventions ont été financées pour un total de 0,17 M€ (AE/CP) sur des fonds en provenance du programme FER de 2007 au profit de l’OFII ainsi qu’au bénéfice de l’association arménienne d’aide sociale dans le cadre de la prise en charge des déboutés du droit d’asile en Arménie.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Développement solidaire et migrations Programme n° 301 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p174-t147 pages=174 -->
 - **Titre** : ACTION n° 03 : Autres actions bilatérales de développement solidaire
@@ -6307,7 +6143,6 @@ Ces crédits correspondent à la rémunération (taux forfaitaire applicable de 
 FINANCEMENT AU TITRE DES PROJETS FONDS DE SOLIDARITE PRIORITAIRE (FSP) ANTÉRIEURS LFI 2010 : 0,54 M€ en CP Consommation 2010   : 0,77 M€ en CP S’agissant des crédits relatifs aux projets du Fonds de solidarité prioritaire (FSP), antérieurement portés par le ministère des Affaires étrangères et européennes, l’année 2010 a permis de décaisser, par redéploiement des ressources du programme, l’ensemble des CP restant à ouvrir sur cette sous-action (0,77 M€). Sur l’année 2010, le montant des restes à payer (0,77 M€) a été consacré aux dernières tranches de CP pour les actions avec les Comores (0,67 M€ pour le Programme de codéveloppement avec l’Union des Comores) et 0,11 M€ pour l’association ENDA EUROPE qui a pour but de lutter contre la pauvreté et de promouvoir le développement durable.
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 301 Développement solidaire et migrations 175 -->
 
 #### ELARGISSEMENT DU CHAMP GÉOGRAPHIQUE AUX PAYS PRIORITAIRES LFI 2010 : 2,99 M€ en AE et 7,29 M€ en CP Consommation 2010 : 3,54 M€ en AE et 7,32 M€ en CP
 
@@ -6324,7 +6159,6 @@ Les engagements au titre de l’année 2010 sont par exemple :
 ACCOMPAGNEMENT DES ACCORDS DE GESTION CONCERTÉE DES FLUX MIGRATOIRES LFI 2010 : 20,81 M€ en AE et 21,46 M€ en CP Consommation 2010     : 14,97 M€ en AE et 17,74 M€ en CP Le volet “accompagnement des accords” représente les interventions principales au titre des actions bilatérales de développement solidaire (81 % des AE et 69 % des CP). S’agissant de la mise en œuvre de projets dans le cadre des accords relatifs à la gestion concertée des flux migratoires et au développement solidaire, la répartition par pays met en avant les quatre principaux bénéficiaires que sont la Tunisie, le Bénin, le Sénégal et le Cameroun. Les actions transversales concernent la mise à disposition d’une expertise sous-régionale en développement solidaire et l’appui à la politique française liée aux transferts d'argent des migrants.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Développement solidaire et migrations Programme n° 301 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 AE et CP en faveur des pays signataires d'un accord relatif à la gestion concertée des flux migratoires et au
 
@@ -6419,7 +6253,6 @@ Pour la mise en œuvre de l’action 3 du programme, le ministère a poursuivi l
 [^2]: 2 000 000
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2010 Développement solidaire et migrations ANALYSE DES COÛTS Programme n° 301 177 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -6511,7 +6344,6 @@ Autres actions bilatérales de développement solidaire
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Développement solidaire et migrations Programme n° 301 ANALYSE DES COÛTS PLR 2010 -->
 
 #### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -6552,7 +6384,6 @@ Modalités de déversement
 Le programme 301 « Développement solidaire et migrations » bénéficie du déversement de l'action « soutien » du programme 303 « immigration et asile » pour les moyens en personnel et en fonctionnement nécessaires à la mise en œuvre des actions portées par le programme.
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2010 Développement solidaire et migrations ANALYSE DES COÛTS Programme n° 301 179 -->
 
 #### ANALYSE DES RÉSULTATS
 

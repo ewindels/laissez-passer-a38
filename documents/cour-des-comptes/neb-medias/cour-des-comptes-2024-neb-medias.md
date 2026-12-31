@@ -77,7 +77,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
   - A - Les taxes affectées au CNM — p. 55
@@ -117,7 +116,6 @@ Pour autant, ces annulations n’ont pas remis en cause la mise en œuvre des gr
 D’une part, les annulations de crédits se sont concentrées sur les dépenses discrétionnaires, en particulier celles du programme 334 Livre et lecture exécutées à hauteur de seulement 70%. Sur le programme 180 Presse et médias, elles ont notamment porté sur les aides à la modernisation de la presse, traditionnellement surcalibrées en loi de finances initiale.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 La sous-consommation observée sur ces dispositifs a cependant été amortie par la mobilisation de reliquats de crédits issus du plan de relance. En outre, unique abondement de crédits intervenu en gestion, une enveloppe de 2,3 M€ a été transférée sur le programme 180 depuis le programme France 2030 pour financer une mesure en faveur des radios associatives locales qui entrait dans le cadre du plan culture et ruralité lancé par le ministère en juillet 2024.
 
@@ -162,7 +160,6 @@ Aux 711,5 M€ de crédits budgétaires consommés en 2024, s’ajoutent 15 dép
 Le montant consommé des crédits de relance (7,8 M€) est quant à lui stable par rapport à l’exercice 2023.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ###### Mission Médias, livre et industries culturelles
 
@@ -203,7 +200,6 @@ Les crédits de paiement (CP) suivent une évolution similaire, à 735,94 M€ e
 Les CP 2024 du programme Presse et médias, augmentent de 5,65 M€ par rapport à 2023 (+1,5%), et ceux du programme Livre et industries culturelles de 25,43 M€ (+7,6%).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ### I - La programmation initiale
 
@@ -234,7 +230,6 @@ Les aides à la presse représentaient 195,8 M€ en LFI 2024 (196,5 M€ en LFI
 Les aides « de guichet » octroyées sous enveloppe fermée, à savoir les aides au portage, à la modernisation de la distribution de la presse quotidienne nationale, ou au pluralisme sont intégralement consommées chaque année. Elles sont calibrées en prenant compte l’évolution prévisible du nombre de bénéficiaires. Les exonérations de charges patronales pour les vendeurs-colporteurs et porteurs de presse sont évaluées par l’Agence Centrale des Organismes de Sécurité Sociale (ACOSS), organisme gestionnaire (-0,25 M€ en AE et CP 2024 par rapport à 2023).
 
 <!-- p. 13 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 13 -->
 
 Parmi les aides au pluralisme, l’aide aux publications nationales d’information politique et générale à faibles ressources publicitaires (PFRP) a vu sa dotation augmenter en LFI 2024 de 2,7 M€, passant à 17,05 M€, afin de financer une éventuelle éligibilité des quotidiens jeunesse de l’éditeur Playbac tout en maintenant au niveau des années antérieures l’aide apportée aux autres principaux quotidiens bénéficiaires1.
 
@@ -253,7 +248,6 @@ Pour le programme 334 - Livre et industries culturelles, 364,2 M€ en AE et 359
 [^1]: 1 Cette enveloppe de 2,7 M€ en AE=CP a été mise en réserve conformément à la lettre plafond du 3 août 2023. 2 Décret n° 2023-132 du 24 février 2023 instituant une aide à l'exemplaire pour les titres de presse postés ou portés. 3 Dans le cadre de ce protocole, il a été convenu avec les coopérateurs de Presstalis que l’aide à la distribution de la presse quotidienne nationale serait portée de 18 à 27 M€ jusqu’en 2021 (puis prolongée en 2022, 2023 et 2024), par redéploiement de crédits issus du FSDP habituellement consommés par les éditeurs membres des coopératives actionnaires de Presstalis, en contrepartie de l’engagement de ces éditeurs à ne pas bénéficier du fonds pendant cette même période.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 L’enveloppe budgétaire du programme est relativement rigide compte tenu du poids des subventions versées aux opérateurs, au premier rang desquels la BnF. Au total, ces subventions augmentent de 14 M€ en AE = CP en LFI 2024, selon la répartition suivante :
 
@@ -272,7 +266,6 @@ Dans le domaine du soutien à la lecture, le ministère a abondé de 0,3 M€ en
 Enfin, le calibrage des enveloppes du programme est également tributaire, en investissement, de l’état d’avancement des opérations immobilières (cf. chapitre I-III-E infra). Ainsi, pour la BnF, l’opération de construction de son centre de conservation et de stockage à Amiens est abondée en 2024 de 4 M€ en CP pour couvrir des AE ouvertes en LFI 2021. Le projet de création d’une Maison du dessin de presse à Paris a conduit à programmer en LFI 2024 une enveloppe de 13,9 M€ en AE et 2,6 M€ en CP afin de finaliser les études et lancer les travaux. Des crédits ont également été prévus en 2024 pour le projet de relogement de la Bibliothèque publique d’information (Bpi).
 
 <!-- p. 15 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 15 -->
 
 #### C - L’articulation AE = CP
 
@@ -301,7 +294,6 @@ Pour le programme 180 – Presse et médias, les reports sur 2024 (12,14 M€ en
 [^4]: 4 Arrêté du 13 mars 2024 portant report de crédits – JO du 14 mars 2024.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Sur le programme 334 – Livre et industries culturelles, 0,39 M€ en CP ont été reportés de 2023 sur 2024, dont 0,19 M€ au titre des restes à payer constatés en fin d’exercice et 0,19 M€ à verser à l’OPPIC afin de solder l’opération de restructuration du quadrilatère Richelieu.
 
@@ -330,7 +322,6 @@ En juillet 2024, des cibles d’exécution de dépenses ont été notifiés au m
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 17 -->
 
 Le respect de ces cibles d’exécution impliquait de ne pas consommer l’intégralité des crédits mis en réserve.
 
@@ -355,7 +346,6 @@ La mission MLIC a été mise à contribution pour compenser ces annulations à t
 Ces mouvements de crédits, représentant 2 % des crédits ouverts par la LFI 2024 sur chacun des deux programmes, ont eu pour effet de saturer le plafond de virement annuel autorisé sur le programme 180 et sur le programme 334, conformément au I de l’article 12 de la LOLF.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 En fin de gestion, le décret de transfert n° 2024-1077 du 28 novembre 2024 portant transfert de crédits a, entre autres, permis de transférer 2,4 M€ depuis le programme 424 Financement des investissements stratégiques vers la mission MLIC afin de financer les mesures du plan ministériel en faveur de la ruralité mises en œuvre dès 2024, soit :
 
@@ -394,7 +384,6 @@ Pour le programme 334 – Livre et industries culturelles, les mouvements interv
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 19 -->
 
 <!-- tableau id=p019-t315 pages=19 -->
 | CP | P180 | P334 | Total mission |
@@ -414,7 +403,6 @@ Pour le programme 334 – Livre et industries culturelles, les mouvements interv
 À l’échelle de la mission, le taux de consommation 2024 des crédits de la mission atteint 99 % pour les AE et CP, niveau stable par rapport à ceux des exercices précédents : 98 % en 2023, 97 % en 2022, 95 % en 2021, 96 % en 2020, 99 % en 2019, 98,4 % en 2018 et 98 % en 2017.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ### III - Analyse de l’évolution de la dépense et de ses composantes
 
@@ -427,7 +415,6 @@ Source : Cour des comptes à partir des données du ministère de la culture
 Source : Cour des comptes à partir des données du ministère de la culture
 
 <!-- p. 21 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 21 -->
 
 ###### Graphique n° 6 : LFI et exécution 2019-2024 (CP, M€)
 
@@ -451,7 +438,6 @@ Comme en 2023, l’exercice 2024 se caractérise par une prépondérance des dé
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ###### Graphique n° 7 : dépenses 2019-2024 de la mission par titre (CP, en M€)
 
@@ -468,7 +454,6 @@ Ce plafond 2024 a été exécuté à hauteur de 97 %, avec 3033 ETPT consommés,
 [^5]: 5 Les crédits de titre 2 du ministère de la culture sont regroupés sur le programme 224 Soutien aux politiques du ministère de la culture.
 
 <!-- p. 23 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 23 -->
 
 ###### Graphique n° 8 : plafond d’emplois des opérateurs et exécution (ETPT)
 
@@ -509,7 +494,6 @@ Pour l’année 2025, le plafond d’emplois global des opérateurs du programme
 En 2024, la part des crédits d’intervention (titre 6) dans le total des crédits de la mission diminue légèrement par rapport à 2023, passant de 53 à 51 % des crédits de paiement. Cette baisse résulte notamment des annulations de crédits, qui ont conduit à taux d’exécution de 94 % des dépenses d’intervention sur l’ensemble de la mission, contre 103 % en 2023 (95 % hors aide exceptionnelle aux éditeurs de presse). Cette baisse est plus marquée pour le programme 334, avec un taux d’exécution de seulement 69 %, que pour le programme 180 (96 %).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 <!-- tableau id=p024-t133 pages=24 -->
 - **Titre** : dépenses d’intervention (CP – M€)
@@ -544,7 +528,6 @@ Ainsi, la dotation allouée à l’aide à l’exemplaire pour les titres de pre
 [^6]: 6 Créée par le décret n° 2023-132 du 24 février 2023, à la suite de de la décision de la Commission européenne du 5 décembre 2022 déclarant les compensations versées à La Poste compatibles avec les règles européennes en matière d’aides d’État.
 
 <!-- p. 25 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 25 -->
 
 La Poste concluant à un besoin total de 70,1 M€ sur ce dispositif, un complément de 1, 9 M€ a dû être mobilisé via un redéploiement interne de crédits. Ce montant est toutefois légèrement inférieur par rapport à 2023 (73,7 M€). Pour la deuxième année, ce dépassement résulte d’un recours à ce dispositif supérieur aux prévisions, dans un contexte où la transition du transport de la presse du postal vers le portage mise en œuvre dans le cadre de la réforme n’atteint pas encore les volumes attendus. Dans la mesure où le ralentissement attendu de la dépense tarde à se concrétiser, une modification des paramètres de coût (montants de l’aide et tarifs postaux) devrait être engagée dans le cadre du bilan intermédiaire prévu par le protocole d’accord relatif à la réforme du transport postal de la presse signé le 14 février 2022. À défaut, la dotation annuelle programmée sur ce dispositif gagnerait à être établie selon une approche en enveloppe fermée.
 
@@ -557,7 +540,6 @@ Les aides au pluralisme ont été consommées à hauteur de 23,8 M€ (contre 23
 [^7]: 7 Régime d’aide temporaire aux réseaux de portage de la presse SA.106898 et décret n°2024-220 du 13 mars 2024. 8 Les modalités de compensation à l’Agence centrale des organismes de sécurité sociale (ACOSS), gestionnaire de l’exonération, ainsi que le montant de cette compensation, sont encadrés par une convention financière du 27 juin 2013. L’article 3 de cette convention stipule que le versement est unique et doit avoir lieu le 30 juin de chaque année. Dans sa réponse aux observations de la Cour, le ministère indique le versement à l’ACOSS s’effectue désormais en deux échéances afin d’être au plus proche de l’exécuté.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Les aides à la modernisation ont été consommées au total à hauteur de 41,6 M€ en CP, soit un montant légèrement inférieur à celui de 2023 (44,7 M€9). En effet, à l’exception de l’aide à la modernisation de la distribution de la presse quotidienne nationale, consommée en intégralité à hauteur de 27,85 M€, les trois autres dispositifs d’aide à la modernisation ont été exécutés à hauteur de 50% de leur dotation initiale en LFI 2024 :
 
@@ -576,7 +558,6 @@ Ainsi, la dotation du fonds de soutien à l’expression radiophonique locale (F
 [^9]: 9 Ce montant ne prend pas en compte l’aide exceptionnelle aux éditeurs de presse, versée uniquement en 2023 et consommée à hauteur de 29,95 M€.
 
 <!-- p. 27 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 27 -->
 
 Le dispositif de soutien aux auteurs de podcasts et de création radiophonique, expérimenté depuis 2021, n’a pas été doté en crédits en LFI 2024. Pour autant, une enveloppe de 0,5 M€ reportée de 2023 sur 2024 a permis de financer le dernier appel à projets lancé par le ministère ; elle a été entièrement consommée.
 
@@ -597,7 +578,6 @@ Les dépenses de fonctionnement du programme 180 – Presse et médias sont cons
 [^10]: 10 Décret n°2024-1077 du 28 novembre 2024 portant transfert de crédits. 11 Les décisions d’attribution et la gestion du fonds sont désormais déconcentrées au niveau des DRAC, conformément aux dispositions du décret n° 2024-993 du 6 novembre 2024 modifiant le décret n° 2016-511 du 26 avril 2016 relatif au fonds de soutien aux médias d'information sociale de proximité.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 (+1,08 M€ par rapport à 2023), en application de la convention d’abonnement entre l’État et l’AFP signée en 2015 pour quatre ans, ensuite tacitement renouvelable par périodes de cinq ans.
 
@@ -618,7 +598,6 @@ Le programme de rénovation des espaces dédiés à la Bpi (bloc 4 du schéma di
 [^12]: 12 0,28 M€ en 2019, 0,61 M€ en 2020 et 0,39 M€ en 2021, 0,51 M€ en 2022, 0,92 M€ en 2023. 13 126 994 € prévus en LFI 2024 soit 0,12% des crédits votés pour ce dispositif, au regard d’une exécution à hauteur de 53 623 € en CP. 14 À compter de l’exercice 2023, la SCI (cat. 53) prend la suite de la dotation en fonds propres (DFP - cat. 72) et devient le vecteur de financement de l’investissement des opérateurs par l’État.
 
 <!-- p. 29 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 29 -->
 
 Le montant des travaux, estimé à 19,5 M€ fin 202015, est financé sur les crédits du programme 334 via un apport exceptionnel à la dotation d’investissement de l’établissement, ainsi que par une participation du Centre Pompidou et un prélèvement sur le fonds de roulement de la Bpi16. Au 31 décembre 2022, la totalité des 19,5 M€ en AE et CP a été versée à la Bpi, incluant une enveloppe destinée à financer le surcoût des travaux induit par le changement de calendrier17.
 
@@ -650,7 +629,6 @@ Afin de construire ce pôle avec des collectivités territoriales partenaires, u
 [^15]: 15 Avenant n° 3 approuvé au CA de l’OPPIC du 10 novembre 2020. 16 16,2 M€ (État), 0,7 M€ (CNAC-GP), 2,4 M€ (Bpi). 17 À cette fin, une enveloppe supplémentaire de 3,45 M€ en AE et 2,3 M€ en CP a été ouverte en LFI 2022. 18 Fin 2022, la subvention dédiée au relogement provisoire de l’établissement, initialement imputée en investissement, a été réimputée en fonctionnement, afin de prendre en compte son objet, destiné à financer des dépenses de fonctionnement (bail de relogement, loyers, charges et taxes).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 La BnF a délégué la maîtrise d’ouvrage du projet à l’OPPIC19 pour les phases de concours et de conception. Le lauréat du concours de maîtrise d’œuvre a été désigné en mars 2024. Les travaux devraient se dérouler de 2026 à 2029 pour une mise en service fin 2029.
 
@@ -679,7 +657,6 @@ Une enveloppe de 30 M€ d’AE a été ouverte en 2021 sur le programme 334. Un
 [^19]: 19 La maîtrise d’ouvrage déléguée devait initialement être portée par la Région qui s’est finalement retirée. En contrepartie, elle s’est engagée à verser à la BnF une subvention forfaitaire de 4,1 M€, venant en sus de sa contribution initiale de 33,6 M€ à la réalisation de l’équipement. 20 Le schéma directeur immobilier prévoit la libération de 8 sites actuellement occupés par la BnF, dont 3 situés dans le 1er arrondissement de Paris. La vente de l’immeuble du 8, rue Colbert, réalisée en 2023 pour 1,25 M€, n’a rapporté à la BnF que 0,67 M€, la moitié du produit de cession étant conservée au budget du programme 723 (compte d’affectation spéciale immobilier).
 
 <!-- p. 31 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 31 -->
 
 <!-- tableau id=p031-t172 pages=31 -->
 - **Titre** : échéancier de l’opération Centre de conservation BnF d’Amiens pour le P 334
@@ -709,7 +686,6 @@ L’enveloppe financière de l’opération est fixée à 15,6 M€ TTC TDC dont
 [^21]: 21 Enveloppe financée sur crédits de fonctionnement.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 <!-- tableau id=p032-t138 pages=32 -->
 - **Titre** : échéancier de l’opération Maison du dessin de presse pour le P 334
@@ -747,7 +723,6 @@ Le projet de création du portail national du livre accessible et adapté, déci
 La contribution du ministère de la culture à son financement (5 M€ sur la période 2023-2027) et l’échéancier prévisionnel des paiements sont détaillés dans la convention pluriannuelle relative à l’amélioration de l’accès aux livres adaptés et à la construction du portail national de l’édition accessible et adaptée du 14 novembre 2023.
 
 <!-- p. 33 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 33 -->
 
 Le CBCM avait accompagné son visa de cette convention d’une note d’observation demandant de prévoir dès le début de la gestion 2024 les autorisations d’engagement complémentaires (1,44 M€), la totalité des autorisations d’engagement devant être engagée en une seule fois. Il a en outre relevé le caractère complexe du montage du projet, qui fait intervenir deux ministères et deux établissements (la BnF et l’Institut national des jeunes aveugles).
 
@@ -778,7 +753,6 @@ En fin de gestion 2024, 2,2 M€ supplémentaires ont été mobilisés afin d’
 [^22]: 22 Dont + 0,97 M€ sous l’effet d’un changement de périmètre (cf. chapitre I-I-A supra). 23 Pour 2023, en dépit de leur caractère pérenne, les dépenses supplémentaires liées à la revalorisation du point d’indice n’avaient pas été soclées dans la LFI 2023. Pour 2024, il n’est en revanche pas prévu de compensation en pour l’impact des mesures salariales annoncées par le ministre de la transformation et de la fonction publique en juin 2023, conformément à un arbitrage interministériel.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 - Une subvention complémentaire (0,3 M€ en CP) a été accordée à la Bpi afin de couvrir les coûts supplémentaires induits par la gestion simultanée de plusieurs sites (bâtiment Lumière, immeuble de bureaux de la rue du Renard, déploiement d’actions de diffusion hors les murs) ;
 
@@ -805,7 +779,6 @@ Au total, les dotations globales aux opérateurs du programme 334 auront été q
 Source : rapports annuels de performance du ministère de la culture, CNM pour les années 2023 et antérieures ; données du ministère de la culture pour 2024 ; projet annuel de performances du programme 334 pour l’année 2025.
 
 <!-- p. 35 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 35 -->
 
 ### IV - Perspectives associées à la trajectoire budgétaire
 
@@ -826,7 +799,6 @@ Les restes à payer présentés dans le graphique suivant ne prennent pas en com
 Au global, ces restes à payer sont sans conséquence pour la soutenabilité à court et moyen terme de la mission.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 #### B - Reports sur 2025
 
@@ -901,7 +873,6 @@ En dépit d’une enveloppe de crédits reportables plus limitée en raison des 
 Selon le classement effectué dans le cadre du rapport consacré à l’impact environnemental du budget de l’État annexé au PLF 2025, les crédits budgétaires et dépenses fiscales rattachés à la mission Médias, livre et industries culturelles auraient un impact majoritairement neutre sur l’environnement, à l’exception de certaines aides à la presse (pour un montant total de 128,5 M€ en PLF 2025).
 
 <!-- p. 37 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 37 -->
 
 Si dans le rapport 202224, les aides à la presse étaient considérées dans leur ensemble comme ayant un impact défavorable sur l’environnement, un travail de révision des cotations en distinguant selon les types d’aides a été engagé en 2023 et s’est poursuivi en 2024.
 
@@ -934,7 +905,6 @@ Ainsi, en 2024, 4,9 M€ en AE et 3 M€ en CP de crédits exceptionnels ont ét
 Au global, en 2024, dans le secteur de la musique, des crédits exceptionnels d’urgence et de relance ont continué d’être attribués, à hauteur de 18 M€, selon une logique de crédits de droit commun, ce qui n’était manifestement pas leur vocation initiale. Pour 2025, la refonte des programmes d’aides sélectives, sectorielles et transversales du CNM devrait permettre de prendre en compte le redimensionnement budgétaire post-crise sanitaire des interventions de l’établissement (66,8 M€ hors reports en 2024 contre 47,2 M€ en 2025).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 #### B - Un taux d’exécution des crédits de relance qui reste faible pour le secteur de la presse
 
@@ -986,7 +956,6 @@ Certaines dotations du plan de relance en faveur de la filière presse ont en ef
 De même, certains dispositifs comme les aides à la modernisation attribuées dans le cadre du FSDP ont été financés à la fois sur crédits de relance et sur crédits budgétaires de droit commun, ce qui a pu entraîner des sous-consommations ou des reports de crédits d’un montant élevé. Comme en 2023, la dotation de CP de droit commun a été sous-consommée pour ce dispositif (8,15 M€ contre 16,27 M€ prévus en LFI 2024), alors que 6,5 M€ ont été exécutés au titre du plan de relance. Même en prenant en compte les modalités particulières de décaissements du FSDP qui peuvent s’étaler sur plusieurs années, les moyens financiers mobilisés au global apparaissent décorrélés du rythme d’investissement des entreprises bénéficiaires.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 En ce qui concerne le programme 334, il peut être observé que deux mesures financées dans le cadre du plan de relance ont été pérennisées sur crédits de droit commun. D’une part, le dispositif de soutien à la découvrabilité des contenus numériques francophones, financé à hauteur de 2 M€ dans le cadre du plan de relance, avait fait l’objet d’une mesure nouvelle en LFI 2023 (0,95 M€ en AE=CP), reconduite et renforcée en LFI 2024 (1,85 M€ en AE = CP). D’autre part, le dispositif Jeune en librairie a fait l’objet d’une mesure nouvelle en 2024 à hauteur de 1,5 M€ en AE=CP.
 
@@ -1033,7 +1002,6 @@ Cependant, l’exécution définitive du schéma d’emploi de la BnF au titre d
 La BnF a par ailleurs reçu du ministère, en fin de gestion, un abondement de sa SCSP de 1,8 M€ afin de couvrir l’impact des mesures salariales de la fonction publique annoncées en 2023. Le freinage des recrutements nécessaire pour respect le schéma d’emplois aurait dû permettre de financer ces mesures sans crédits supplémentaires de masse salariale en gestion 2024.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Au final, compte tenu d’une part de l’écart à la cible 2024 de -5 ETP, et d’autre part du schéma d’emplois négatif de -10 ETP applicable pour 2025, la BnF se retrouve soumise à un schéma d’emplois négatif de -15 ETP pour l’exercice 2025.
 
@@ -1060,7 +1028,6 @@ Au final, compte tenu d’une part de l’écart à la cible 2024 de -5 ETP, et 
 Source : Cour des comptes à partir de données du ministère de la culture et documents budgétaires
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 ### I - Les dépenses fiscales
 
@@ -1108,7 +1075,6 @@ Elles représentaient 165 M€ en 2019 (pour 6 dépenses fiscales) puis 491 M€
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Source : Cour des comptes d’après l’annexe au PLF 2025 « Évaluation des voies et moyens » (tome 2)
 
@@ -1149,7 +1115,6 @@ En 201533, à la suite des attentats survenus dans les locaux de Charlie Hebdo e
 [^31]: 31 Selon le ministère de la culture, le nombre de diffuseurs de presse diminue chaque année de façon relativement continue (baisse de 5,5% entre 2021 et 2023) et devrait s’établir à environ 19 100 en fin d’année 2024 (soit -2,4 % en glissement annuel). 32 Art. 39 de la loi de finances pour 2024. 33 La loi n° 2015-433 du 17 avril 2015 portant diverses dispositions tendant à la modernisation du secteur de la presse. 34 Art 200 f bis) du CGI « Les donateurs peuvent affecter leurs dons au financement d'une entreprise de presse ou d'un service de presse en ligne en particulier, à condition qu'il n'existe aucun lien économique et financier, direct ou indirect, entre le donateur et le bénéficiaire. » 35 Article 199 terdecies-0 C du CGI (DF n° 110263).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Enfin, en 2020, en réponse à la crise sanitaire, ont été institués :
 
@@ -1198,7 +1163,6 @@ Comme la Cour l’a rappelé dans son rapport de 2023 sur les comptes et la gest
 [^40]: 40 « Les dépenses fiscales ne peuvent être prorogées que pour une période maximale de trois ans et à la condition d'avoir fait l'objet d'une évaluation, présentée par le Gouvernement au Parlement, des principales caractéristiques des bénéficiaires des mesures, qui précise l'efficacité et le coût de celles-ci. » 41 Rapport d’évaluation des crédits d’impôt 2023 | CNC 42 Seul le CIAC n’est pas géré par le CNC. Les données relatives aux dépenses fiscales relevant du CNC ne sont pas tirées exclusivement des Voies et moyens 2025 mais aussi des réponses du CNC au questionnaire, qui dispose de données plus récentes. 43 Observations définitives Le Centre national du cinéma et de l’image animée
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 Pour les trois crédits d’impôt destinés à soutenir la production cinématographique et audiovisuelle en France, le coût fiscal est estimé à 586 M€ en 2024, contre 472 M€ en 2023. Pour 2025, un montant de 499 M€ est attendu :
 
@@ -1239,7 +1203,6 @@ Le CIPP et le CIEM48 sont rattachés au programme 334, le CISV étant rattaché 
 [^48]: 48 Le CIEM a été rattaché au programme 334 à compter du PLF 2023, il était auparavant rattaché à la mission Culture.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 <!-- tableau id=p054-t138 pages=54 -->
 - **Titre** : dépenses fiscales du programme 334 – secteur musique (M€)
@@ -1300,7 +1263,6 @@ Le CNM bénéficie du produit de deux taxes :
 [^51]: 51 Rapport portant sur une entreprise publique Le Centre national de la musique 52 La Cinémathèque française reçoit une subvention du CNC (19,4 M€ en 2023). 53 Article 76 de la loi de finances rectificative pour 2003 (n° 2003-1312 du 30 décembre 2003).
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 Pour 2023, le montant de perception de la taxe sur les spectacles de variété, évalué à plus de 49 M€, soit un niveau proche du plafond, a largement dépassé le niveau de 2019, antérieur à la crise sanitaire, qui s’élevait à 36 M€. Cette évolution se confirme en 2024 avec une nouvelle hausse du produit attendue à 55,6 M€, dépassant le plafond législatif de 50 M€.
 
@@ -1349,7 +1311,6 @@ Le financement du CNC (qui subventionne la Cinémathèque française) est en pri
 [^55]: 55 Article 53 de la loi de finances pour 2024, codifié à l’article 1609 sexdecies C du code général des impôts. Le taux de cette taxe est fixé à 1,2% du chiffre d’affaire. Les plateformes ayant un chiffre d’affaire de moins de 20 M€ ne seront pas assujetties.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 Actuellement, le CNC recouvre et contrôle directement trois de ces taxes56 : la taxe sur les entrées en salle de cinéma (TSA) et la taxe sur les services de télévision (TST) qui comprend une fraction éditeurs (TST-E), assise sur les recettes de publicité et de parrainage, et une fraction distributeurs (TST-D) assise sur les abonnements télévisions et offres groupées.
 
@@ -1408,7 +1369,6 @@ La réalisation de cette ambition se décline selon trois volets :
 [^57]: 57 La fréquentation des salles de cinéma s’est établie à 181,3 millions d’entrées à la fin de l’année 2024, en progression de près d’un million d’entrées par rapport à 2023 et en recul d’à peine 12,8 % par rapport à l’avant crise. 58 Selon le CNC, plus d’un foyer sur deux est équipé d’un abonnement à un service de vidéo à la demande par abonnement. 59 Article n°125-VII de la loi n° 2025-127 du 14 février 2025 de finances pour 2025. 60 Ces crédits sont inscrits sur la mission – Investir pour la France de 2030, programmes 424 – Financement des investissements stratégiques et 425 – Financement structurel des écosystèmes d’innovation.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 - un volet en cours d’élaboration consacré aux applications culturelles des technologiques immersives.
 
@@ -1445,7 +1405,6 @@ Source : Cour des comptes à partir de données ministère de la culture, CNC, C
 En 2024, malgré les annulations de crédits, les moyens de la mission se maintiennent, comme en 2023, à un niveau très supérieur à celui de 2019 (+755 M€), sous l’effet de la croissance du produit des taxes affectées et du coût des dépenses fiscales. La fin de la mobilisation des crédits de relance est contrebalancée par la montée en charge progressive du plan France 2030. Les crédits budgétaires de droit commun ne représentant plus que 28 % de la totalité des différents moyens mobilisés.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 #### B - Une vision consolidée des crédits concourant à la mission
 
@@ -1506,7 +1465,6 @@ Parmi les indicateurs de performance du programme 180, un indicateur relatif au 
 [^62]: 62 Il est à noter que le taux de TVA réduit à 5,5 % sur les livres n’est pas classé comme une dépense fiscale, et n’est donc pas chiffré par l’administration fiscale dans le tome 2 des Évaluations des Voies et Moyens, ni rattaché à un programme.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 Il est à noter que la signature d’un nouveau contrat d’objectifs et de moyens avec l’Agence France-Presse en 2024 n’a pas conduit, dans le cadre de la préparation du PLF 2025, à modifier les deux indicateurs de performances qui s’y rapportent.
 
@@ -1541,7 +1499,6 @@ MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DES MÉDIAS, DU LIVRE ET DES IND
 ## Annexes
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -1600,7 +1557,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 <!-- tableau id=p070-t161 pages=70 -->
 - **Titre** : Annexe n° 3 :  consommation détaillée des crédits du volet culture du plan d’investissement France 2030 (M€)
@@ -1645,7 +1601,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 <!-- tableau id=p072-t114 pages=72 -->
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2023 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |

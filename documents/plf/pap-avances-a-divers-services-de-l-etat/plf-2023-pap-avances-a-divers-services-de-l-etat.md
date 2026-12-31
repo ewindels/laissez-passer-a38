@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2023
 
@@ -160,7 +159,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Prêts et avances à divers services de l'État ou organismes gérant des services publics
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Prêts et avances à divers services de l'État ou organismes gérant des services publics Mission Présentation du compte PLF 2023 -->
 
 ## Présentation du compte
 
@@ -195,7 +193,6 @@ Ce compte de concours financiers retrace :
 Il est débité du montant des avances accordées et crédité des remboursements obtenus.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2023 Prêts et avances à divers services de l'État ou organismes gérant des Présentation stratégique de la mission services publics Mission 9 -->
 
 ## Présentation stratégique de la mission
 
@@ -240,7 +237,6 @@ L’indicateur donne le nombre de prêts et avances ayant donné lieu à :
 - constatation d’une perte probable faisant l’objet d’une disposition particulière en loi de finances.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Prêts et avances à divers services de l'État ou organismes gérant des services publics Mission Présentation stratégique de la mission PLF 2023 -->
 
 L’objectif est le strict respect de la durée initiale pour toutes les prêts et avances accordés.
 
@@ -281,7 +277,6 @@ Source des données  : Direction générale du Trésor
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2023 Prêts et avances à divers services de l'État ou organismes gérant des Présentation stratégique de la mission services publics Mission 11 -->
 
 Précisions méthodologiques (a) Sur le programme 824, les prêts successivement accordés au BACEA ne constituent pas un renouvellement. En effet, les prêts servent à financer de nouveaux projets ; de plus, jusqu’en 2019, le stock de prêts accordés était sur une trajectoire décroissante.
 
@@ -294,7 +289,6 @@ Les prêts accordés entre 2020 et 2022, en complément du financement des inves
 Source des données  : Direction générale du Trésor.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Prêts et avances à divers services de l'État ou organismes gérant des services publics Mission Équilibre du compte et évaluation des recettes PLF 2023 -->
 
 ## Équilibre du compte et évaluation des recettes
 
@@ -333,7 +327,6 @@ Source des données  : Direction générale du Trésor.
 (+ : excédent ; - : charge)
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2023 Prêts et avances à divers services de l'État ou organismes gérant des Équilibre du compte et évaluation des recettes services publics Mission 13 -->
 
 ##### ÉVALUATION ET JUSTIFICATION DES RECETTES
 
@@ -371,7 +364,6 @@ Le montant des recettes attendues en 2023 s’élève à 186,4 M€. Il compren
 - Un remboursement de 3,8 M€ de la Cité de la Musique au titre de l’avance accordée en 2009, correspondant au montant inscrit dans le nouvel échéancier à la suite de la décision de rééchelonnement de mars 2020.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Prêts et avances à divers services de l'État ou organismes gérant des services publics Mission Équilibre du compte et évaluation des recettes PLF 2023 -->
 
 Par ailleurs, il est fait l’hypothèse que l’enveloppe d’avance de 100 M€ destinée aux situations d’urgence sera décaissée et remboursée dans l’année. Cette hypothèse est conventionnelle, concernant la dépense, qui pourra être inférieure.
 
@@ -412,7 +404,6 @@ Le montant des recettes prévu en 2025 correspond au remboursement par le BACEA 
 Il est fait l’hypothèse que l’enveloppe d’avance de 15 M€ destinée aux remboursements des avances octroyées en 2023, 2024 et 2025 au titre de l’indemnisation des victimes du Benfluorex seront décaissées et remboursées au cours du même exercice budgétaire. Cette hypothèse est conventionnelle, à la fois concernant la dépense, qui pourra être inférieure et concernant le remboursement qui peut intervenir pendant une ou sur plusieurs années.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2023 Prêts et avances à divers services de l'État ou organismes gérant des Équilibre du compte et évaluation des recettes services publics Mission 15 -->
 
 ###### Ligne n° 6 :
 
@@ -433,7 +424,6 @@ Un remboursement de 10 M€ par FranceAgrimer est attendu en 2024 au titre d’
 Un remboursement de 20 M€ par FranceAgrimer est attendu en 2025 au titre d’un prêt accordé en 2022 dans le cadre du préfinancement du Fonds social européen (FSE+).
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Prêts et avances à divers services de l'État ou organismes gérant des services publics Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -473,7 +463,6 @@ Un remboursement de 20 M€ par FranceAgrimer est attendu en 2025 au titre d’
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2023 Prêts et avances à divers services de l'État ou organismes gérant des Récapitulation des crédits et des emplois services publics Mission 17 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2022, 2023, 2024 ET 2025
 
@@ -537,10 +526,8 @@ Un remboursement de 20 M€ par FranceAgrimer est attendu en 2025 au titre d’
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prêts et avances à divers services de l'État ou organismes gérant des services publics Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2023 Prêts et avances à divers services de l'État ou organismes gérant des Récapitulation des crédits et des emplois services publics Mission 19 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2022
 
@@ -590,7 +577,6 @@ Un remboursement de 20 M€ par FranceAgrimer est attendu en 2025 au titre d’
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -619,7 +605,6 @@ Les taux d’intérêt des titres d’État de maturité à court et moyen terme
 L’Agence France Trésor est chargée de mettre en œuvre les avances ayant fait l’objet d’un vote par le Parlement et d’une décision d’ouverture de crédits par le ministre chargé des finances.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2023 Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Présentation des crédits et des dépenses fiscales Programme n° 821 23 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -648,7 +633,6 @@ L’Agence France Trésor est chargée de mettre en œuvre les avances ayant fai
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p024-t226 pages=24 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -679,7 +663,6 @@ L’Agence France Trésor est chargée de mettre en œuvre les avances ayant fai
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2023 Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Justification au premier euro Programme n° 821 25 -->
 
 ## Justification au premier euro
 
@@ -695,7 +678,6 @@ L’Agence France Trésor est chargée de mettre en œuvre les avances ayant fai
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -731,7 +713,6 @@ L’Agence France Trésor est chargée de mettre en œuvre les avances ayant fai
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2023 Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Justification au premier euro Programme n° 821 27 -->
 
 ### Justification par action
 
@@ -769,7 +750,6 @@ Compte tenu des besoins identifiés pour l’exercice 2023, l’ouverture de 10 
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Avances à des organismes distincts de l'État et gérant des services publics Programme n° 823 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -792,7 +772,6 @@ Les avances de moyen terme doivent financer exclusivement des dépenses d’inve
 L’Agence France Trésor (AFT) est chargée de la mise en œuvre des avances. Elle veille dans la limite de ses prérogatives au respect des règles d’utilisation des avances du Trésor, notamment leur remboursement à la date prévue. Cependant, elle n’assure pas la tutelle des organismes bénéficiaires de l’avance.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2023 Avances à des organismes distincts de l'État et gérant des services publics Présentation des crédits et des dépenses fiscales Programme n° 823 31 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -821,7 +800,6 @@ L’Agence France Trésor (AFT) est chargée de la mise en œuvre des avances. E
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Avances à des organismes distincts de l'État et gérant des services publics Programme n° 823 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p032-t226 pages=32 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -852,7 +830,6 @@ L’Agence France Trésor (AFT) est chargée de la mise en œuvre des avances. E
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2023 Avances à des organismes distincts de l'État et gérant des services publics Justification au premier euro Programme n° 823 33 -->
 
 ## Justification au premier euro
 
@@ -868,7 +845,6 @@ L’Agence France Trésor (AFT) est chargée de la mise en œuvre des avances. E
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Avances à des organismes distincts de l'État et gérant des services publics Programme n° 823 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -900,7 +876,6 @@ L’Agence France Trésor (AFT) est chargée de la mise en œuvre des avances. E
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2023 Avances à des organismes distincts de l'État et gérant des services publics Justification au premier euro Programme n° 823 35 -->
 
 ### Justification par action
 
@@ -944,7 +919,6 @@ Il est proposé d’ouvrir des crédits pour un montant plafonné à 208,8 M€
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Prêts et avances à des services de l'État Programme n° 824 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -975,7 +949,6 @@ L’Agence France Trésor est chargée de mettre en œuvre les prêts et les ava
 Le volet performance retrace la conformité de la mise en œuvre aux règles applicables en matière de prêts et avances, fixées par l’article 24 de la loi organique relative aux lois de finances. Le respect de la règle de neutralité budgétaire des opérations pour l’État et le respect des conditions de durée des prêts et avances constituent les deux mesures de la performance de ce programme.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Prêts et avances à des services de l'État Programme n° 824 39 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1004,7 +977,6 @@ Le volet performance retrace la conformité de la mise en œuvre aux règles app
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Prêts et avances à des services de l'État Programme n° 824 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p040-t226 pages=40 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -1033,7 +1005,6 @@ Le volet performance retrace la conformité de la mise en œuvre aux règles app
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Prêts et avances à des services de l'État Programme n° 824 41 -->
 
 ## Justification au premier euro
 
@@ -1049,7 +1020,6 @@ Le volet performance retrace la conformité de la mise en œuvre aux règles app
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Prêts et avances à des services de l'État Programme n° 824 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -1085,7 +1055,6 @@ Le volet performance retrace la conformité de la mise en œuvre aux règles app
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Prêts et avances à des services de l'État Programme n° 824 43 -->
 
 ### Justification par action
 
@@ -1129,7 +1098,6 @@ Pour 2023, les prévisions du trafic aérien se situent légèrement en deçà d
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex Programme n° 825 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1158,7 +1126,6 @@ En outre, conformément à l’article 24 de la loi organique relative aux lois 
 L’Agence France Trésor est chargée de mettre en œuvre les avances ayant fait l’objet d’un vote par le Parlement et d’une décision d’ouverture de crédits par le ministre chargé des finances.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2023 Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de Présentation des crédits et des dépenses fiscales l'indemnisation des victimes du Benfluorex Programme n° 825 47 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1187,7 +1154,6 @@ L’Agence France Trésor est chargée de mettre en œuvre les avances ayant fai
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex Programme n° 825 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p048-t226 pages=48 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -1218,7 +1184,6 @@ L’Agence France Trésor est chargée de mettre en œuvre les avances ayant fai
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2023 Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex Justification au premier euro Programme n° 825 49 -->
 
 ## Justification au premier euro
 
@@ -1234,7 +1199,6 @@ L’Agence France Trésor est chargée de mettre en œuvre les avances ayant fai
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex Programme n° 825 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -1270,7 +1234,6 @@ L’Agence France Trésor est chargée de mettre en œuvre les avances ayant fai
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2023 Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex Justification au premier euro Programme n° 825 51 -->
 
 ### Justification par action
 
@@ -1306,7 +1269,6 @@ Le montant inscrit correspond à une estimation du plafond permettant de finance
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Prêts aux exploitants d'aéroports touchés par la crise de covid-19 au titre des dépenses de sûreté-sécurité Programme n° 826 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1335,7 +1297,6 @@ L’Agence France Trésor est chargée de mettre en œuvre les prêts votés par
 Les prêts font l’objet de décisions du ministre chargé des finances. Chaque décision détermine le bénéficiaire, le taux de l’avance, sa durée maximale et le montant des sommes avancées, ainsi que, le cas échéant, les modalités pluriannuelles de remboursement.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2023 Prêts aux exploitants d'aéroports touchés par la crise de covid-19 au titre Présentation des crédits et des dépenses fiscales des dépenses de sûreté-sécurité Programme n° 826 55 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1364,7 +1325,6 @@ Les prêts font l’objet de décisions du ministre chargé des finances. Chaque
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Prêts aux exploitants d'aéroports touchés par la crise de covid-19 au titre des dépenses de sûreté-sécurité Programme n° 826 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p056-t226 pages=56 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -1386,7 +1346,6 @@ Les prêts font l’objet de décisions du ministre chargé des finances. Chaque
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2023 Prêts aux exploitants d'aéroports touchés par la crise de covid-19 au titre Justification au premier euro des dépenses de sûreté-sécurité Programme n° 826 57 -->
 
 ## Justification au premier euro
 
@@ -1402,7 +1361,6 @@ Les prêts font l’objet de décisions du ministre chargé des finances. Chaque
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Prêts aux exploitants d'aéroports touchés par la crise de covid-19 au titre des dépenses de sûreté-sécurité Programme n° 826 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -1438,7 +1396,6 @@ Les prêts font l’objet de décisions du ministre chargé des finances. Chaque
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2023 Prêts aux exploitants d'aéroports touchés par la crise de covid-19 au titre Justification au premier euro des dépenses de sûreté-sécurité Programme n° 826 59 -->
 
 ### Justification par action
 
@@ -1466,7 +1423,6 @@ Il n’est pas prévu d’ouvrir des crédits en 2023 au regard des perspectives
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Prêts destinés à soutenir Île-de-France Mobilités à la suite des conséquences de l'épidémie de la covid-19 Programme n° 827 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1491,7 +1447,6 @@ Les conditions de recours à un prêt du Trésor tiennent :
 - à la neutralité financière du prêt pour l’État ; cette neutralité étant assurée par la facturation d’un taux d’intérêt au moins égal à celui du titre de dette de l’État de même échéance, conformément à l’article 24 de la LOLF qui prévoit que : « [Les prêts et avances] sont assortis d’un taux d’intérêt qui ne peut être inférieur à celui des obligations ou bons du Trésor de même échéance ou, à défaut, d’échéance la plus proche ». Cet article précise toutefois qu’il peut être dérogé à ce principe de neutralité budgétaire par décret en Conseil d’État. Par exception, le choix d’un taux d’intérêt nul est inscrit dans le protocole liant l’État et IDFM.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2023 Prêts destinés à soutenir Île-de-France Mobilités à la suite des conséquences de l'épidémie de la covid-19 Présentation stratégique Programme n° 827 63 -->
 
 ##### Pilotage et acteurs
 
@@ -1500,7 +1455,6 @@ L’Agence France Trésor est chargée de mettre en œuvre les prêts ayant fait
 Chaque décision détermine le bénéficiaire, le taux du prêt, sa durée maximale et le montant des sommes prêtées, ainsi que, le cas échéant, les modalités pluriannuelles de remboursement du prêt.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Prêts destinés à soutenir Île-de-France Mobilités à la suite des conséquences de l'épidémie de la covid-19 Programme n° 827 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1525,7 +1479,6 @@ Chaque décision détermine le bénéficiaire, le taux du prêt, sa durée maxim
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2023 Prêts destinés à soutenir Île-de-France Mobilités à la suite des Présentation des crédits et des dépenses fiscales conséquences de l'épidémie de la covid-19 Programme n° 827 65 -->
 
 <!-- tableau id=p065-t226 pages=65 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -1546,7 +1499,6 @@ Chaque décision détermine le bénéficiaire, le taux du prêt, sa durée maxim
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Prêts destinés à soutenir Île-de-France Mobilités à la suite des conséquences de l'épidémie de la covid-19 Programme n° 827 Justification au premier euro PLF 2023 -->
 
 ## Justification au premier euro
 
@@ -1562,7 +1514,6 @@ Chaque décision détermine le bénéficiaire, le taux du prêt, sa durée maxim
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2023 Prêts destinés à soutenir Île-de-France Mobilités à la suite des conséquences de l'épidémie de la covid-19 Justification au premier euro Programme n° 827 67 -->
 
 ### Dépenses pluriannuelles
 
@@ -1598,7 +1549,6 @@ Totaux 0 0 0 0
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Prêts destinés à soutenir Île-de-France Mobilités à la suite des conséquences de l'épidémie de la covid-19 Programme n° 827 Justification au premier euro PLF 2023 -->
 
 ### Justification par action
 
@@ -1624,7 +1574,6 @@ La quatrième loi de finances rectificative pour 2020 a ouvert des crédits pour
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Prêts destinés à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de l'épidémie de la covid-19 Programme n° 828 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1649,7 +1598,6 @@ Le prêt octroyé a fait l’objet d’une convention signée entre l’AOM, le 
 ##### INDICATEUR 1.2 : Taux de remboursement des crédits par les AOM bénéficiaires au 31/12/2021, 31/12/2022 et suivant jusqu'à la date limite de remboursement du 31/12/2030
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2023 Prêts destinés à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de l'épidémie de la covid-19 Objectifs et indicateurs de performance Programme n° 828 71 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1694,7 +1642,6 @@ Les dépenses de ce programme temporaire ayant fait l’objet d’un versement e
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Prêts destinés à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de l'épidémie de la covid-19 Programme n° 828 Objectifs et indicateurs de performance PLF 2023 -->
 
 Précisions méthodologiques
 
@@ -1707,7 +1654,6 @@ Le rythme de remboursement dépend donc de l’activation de la clause de retour
 Seules 12 AOM ont activé la clause de retour à meilleure fortune au 1er septembre 2022. Les taux de remboursement par années ne peuvent donc pas être calculés de manière significative.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2023 Prêts destinés à soutenir les autorités organisatrices de la mobilité à la Présentation des crédits et des dépenses fiscales suite des conséquences de l'épidémie de la covid-19 Programme n° 828 73 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1732,7 +1678,6 @@ Seules 12 AOM ont activé la clause de retour à meilleure fortune au 1er septem
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Prêts destinés à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de l'épidémie de la covid-19 Programme n° 828 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p074-t226 pages=74 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -1753,7 +1698,6 @@ Seules 12 AOM ont activé la clause de retour à meilleure fortune au 1er septem
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2023 Prêts destinés à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de l'épidémie de la covid-19 Justification au premier euro Programme n° 828 75 -->
 
 ## Justification au premier euro
 
@@ -1769,7 +1713,6 @@ Seules 12 AOM ont activé la clause de retour à meilleure fortune au 1er septem
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Prêts destinés à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de l'épidémie de la covid-19 Programme n° 828 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -1805,7 +1748,6 @@ Seules 12 AOM ont activé la clause de retour à meilleure fortune au 1er septem
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2023 Prêts destinés à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de l'épidémie de la covid-19 Justification au premier euro Programme n° 828 77 -->
 
 ### Justification par action
 
@@ -1831,7 +1773,6 @@ Les dépenses de ce programme temporaire ayant fait l’objet d’un versement a
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Prêts destinés au financement des infrastructures de transports collectifs du quotidien de la métropole d'Aix-Marseille-Provence Programme n° 829 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1860,7 +1801,6 @@ L’Agence France Trésor est chargée de mettre en œuvre les prêts ayant fait
 Chaque décision détermine le bénéficiaire, le taux du prêt, sa durée maximale et le montant des sommes prêtées, ainsi que, le cas échéant, les modalités pluriannuelles de remboursement du prêt.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2023 Prêts destinés au financement des infrastructures de transports collectifs Présentation des crédits et des dépenses fiscales du quotidien de la métropole d'Aix-Marseille-Provence Programme n° 829 81 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1889,7 +1829,6 @@ Chaque décision détermine le bénéficiaire, le taux du prêt, sa durée maxim
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Prêts destinés au financement des infrastructures de transports collectifs du quotidien de la métropole d'Aix-Marseille-Provence Programme n° 829 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p082-t226 pages=82 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -1920,7 +1859,6 @@ Chaque décision détermine le bénéficiaire, le taux du prêt, sa durée maxim
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2023 Prêts destinés au financement des infrastructures de transports collectifs du quotidien de la métropole d'Aix-Marseille-Provence Justification au premier euro Programme n° 829 83 -->
 
 ## Justification au premier euro
 
@@ -1936,7 +1874,6 @@ Chaque décision détermine le bénéficiaire, le taux du prêt, sa durée maxim
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Prêts destinés au financement des infrastructures de transports collectifs du quotidien de la métropole d'Aix-Marseille-Provence Programme n° 829 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -1972,7 +1909,6 @@ Chaque décision détermine le bénéficiaire, le taux du prêt, sa durée maxim
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2023 Prêts destinés au financement des infrastructures de transports collectifs du quotidien de la métropole d'Aix-Marseille-Provence Justification au premier euro Programme n° 829 85 -->
 
 ### Justification par action
 
@@ -2008,7 +1944,6 @@ Il est proposé d’ouvrir des crédits de paiement pour un montant de 100,0 M�
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Prêts à FranceAgriMer au titre des préfinancements de fonds européens Programme n° 830 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -2039,7 +1974,6 @@ Les taux d’intérêt des titres d’État de maturité à court et moyen terme
 L’Agence France Trésor (AFT) est chargée de la mise en œuvre de ces prêts. Elle veille dans la limite de ses prérogatives au respect des règles d’utilisation des prêts de ce programme, notamment leur remboursement à la date prévue. Cependant, elle n’assure pas la tutelle de l’organisme bénéficiaire du prêt.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2023 Prêts à FranceAgriMer au titre des préfinancements de fonds européens Présentation des crédits et des dépenses fiscales Programme n° 830 89 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -2068,7 +2002,6 @@ L’Agence France Trésor (AFT) est chargée de la mise en œuvre de ces prêts.
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Prêts à FranceAgriMer au titre des préfinancements de fonds européens Programme n° 830 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p090-t226 pages=90 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -2094,7 +2027,6 @@ L’Agence France Trésor (AFT) est chargée de la mise en œuvre de ces prêts.
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2023 Prêts à FranceAgriMer au titre des préfinancements de fonds européens Justification au premier euro Programme n° 830 91 -->
 
 ## Justification au premier euro
 
@@ -2110,7 +2042,6 @@ L’Agence France Trésor (AFT) est chargée de la mise en œuvre de ces prêts.
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Prêts à FranceAgriMer au titre des préfinancements de fonds européens Programme n° 830 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -2146,7 +2077,6 @@ L’Agence France Trésor (AFT) est chargée de la mise en œuvre de ces prêts.
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2023 Prêts à FranceAgriMer au titre des préfinancements de fonds européens Justification au premier euro Programme n° 830 93 -->
 
 ### Justification par action
 

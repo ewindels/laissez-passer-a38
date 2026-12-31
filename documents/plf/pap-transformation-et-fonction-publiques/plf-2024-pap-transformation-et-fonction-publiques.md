@@ -164,7 +164,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Transformation et fonction publiques
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Transformation et fonction publiques Mission Présentation stratégique de la mission PLF 2024 -->
 
 ## Présentation stratégique de la mission
 
@@ -187,7 +186,6 @@ Elle exerce également la tutelle budgétaire des instituts régionaux d’admin
 3/ Le programme 352 « Innovation et transformation numériques », piloté par la direction interministérielle du numérique (DINUM), favorise la transformation numérique de l’État en développant des produits et des services numériques innovants. Avec ce programme, la DINUM soutient les projets portés par des agents publics témoins d’irritants dans la relation que les usagers peuvent avoir avec l’administration ou par des agents publics ayant identifié des améliorations potentielles relatives aux méthodes de travail interne ou à la qualité du travail. Elle cofinance également le recrutement des experts numériques de la société civile pour diffuser une culture de l’innovation numérique au sein de l’État. Elle assure enfin l’accompagnement des ministères pour accélérer sur deux sujets majeurs : l’accessibilité des services numériques et l’accompagnement numérique de la transition écologique.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la mission Transformation et fonction publiques Mission 9 -->
 
 4/ Le programme 368 « Conduite et pilotage de la transformation et de la fonction publiques », piloté par le secrétariat général des ministères économiques et financiers depuis sa création en 2022, regroupe les moyens humains nécessaires à la conception, à l’animation et à la mise en œuvre des politiques de dimension interministérielle en portant les effectifs et les crédits de masse salariale correspondant aux missions exercées par la DGAFP, le CISIRH et la DITP.
 
@@ -210,7 +208,6 @@ Enfin, la DGAFP continuera de promouvoir l’apprentissage dans la fonction publ
 Le programme 348 poursuit la modernisation du parc immobilier de l’État et de ses opérateurs engagée les années précédentes pour offrir aux agents publics un environnement professionnel de qualité, intégrant les évolutions multiples en matière de mode de travail. Les travaux programmés sur les 36 cités administratives, sélectionnées selon la performance des investissements en matière de gains énergétiques, de rationalisation de l’utilisation des surfaces de bureau et d’efficience, se poursuivent avec des livraisons prévues en 2023 pour 9 sites et en 2024 et 2025 pour les 27 autres.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Transformation et fonction publiques Mission Présentation stratégique de la mission PLF 2024 -->
 
 Déjà doté en 2023 d’une enveloppe budgétaire spécifique de 150 M€ pour la réduction de la dépendance des bâtiments publics aux énergies fossiles, le programme 348 bénéficie à compter de 2024 de 300 M€ de crédits de paiement pour co-financer les dépenses interministérielles de rénovation énergétique, en réponse au contexte de crise énergétique et climatique.
 
@@ -239,7 +236,6 @@ Les administrations pourront s’appuyer sur différents leviers de transformati
 - La transformation numérique de la fonction ressources humaines de l’État se poursuivra également avec le déploiement par le CISIRH de l’outil interministériel de gestion des ressources humaines RenoiRH qui gère plus de 400 000 agents de l’État depuis la fin de l’année 2022 et dont l’élargissement de périmètre se poursuivra en 2024 et 2025 avec l’arrivée de 55 000 agents supplémentaires et plusieurs milliers d’agents d’établissements publics. Par ailleurs, de nouvelles étapes de développement entre 2023 et 2025 devraient permettre à terme de disposer d’un système d’information dédié au suivi des compétences des agents « SI compétences ».
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2024 Récapitulation des crédits et des emplois Transformation et fonction publiques Mission 11 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -294,7 +290,6 @@ Les administrations pourront s’appuyer sur différents leviers de transformati
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Transformation et fonction publiques Mission Récapitulation des crédits et des emplois PLF 2024 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2023, 2024, 2025 ET 2026
 
@@ -379,10 +374,8 @@ Les administrations pourront s’appuyer sur différents leviers de transformati
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2024 Récapitulation des crédits et des emplois Transformation et fonction publiques Mission 13 -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Transformation et fonction publiques Mission Récapitulation des crédits et des emplois PLF 2024 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2023
 
@@ -418,7 +411,6 @@ Les administrations pourront s’appuyer sur différents leviers de transformati
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2024 Récapitulation des crédits et des emplois Transformation et fonction publiques Mission 15 -->
 
 ##### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -442,7 +434,6 @@ Les administrations pourront s’appuyer sur différents leviers de transformati
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Performance et résilience des bâtiments de l'Etat et de ses opérateurs Programme n° 348 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -463,7 +454,6 @@ Le programme « performance et résilience des bâtiments de l’État » cibl
 Le périmètre du programme 348 inclut l’ensemble des services de l’État (pouvoirs publics, administrations centrales et services déconcentrés, etc.), les opérateurs de l’État (qu’ils aient ou non le statut d’établissement public) et les établissements publics nationaux (qu’ils soient ou non opérateurs) relevant du décret n° 2012-1346 du 7 novembre 2012 modifié relatif à la gestion budgétaire et comptable public, à l’exception des établissements publics de santé, de ceux du champ de la sécurité sociale et des chambres consulaires. Les dépenses concernent des biens immobiliers dont sont propriétaires ces personnes morales ou qu’ils contrôlent comptablement en exerçant un rôle de propriétaire.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2024 Performance et résilience des bâtiments de l'Etat et de ses opérateurs Présentation stratégique Programme n° 348 19 -->
 
 L’amélioration de la performance du parc immobilier de l’État et des opérateurs a un effet d’impulsion pour le parc immobilier dans son ensemble. Un tel investissement a également un retour durable en matière de structuration de la fonction immobilière de l’État.
 
@@ -484,7 +474,6 @@ Ces 300 M€ seront essentiellement consacrés au cofinancement i/ de travaux �
 ##### INDICATEUR 2.1 : Efficience énergétique - Coût du kwhep économisé
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Performance et résilience des bâtiments de l'Etat et de ses opérateurs Programme n° 348 Objectifs et indicateurs de performance PLF 2024 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -517,7 +506,6 @@ Source des données : Dossiers de labellisation des cités sélectionnées apr�
 Mode de calcul : L’indicateur, répondant pleinement à l’objectif de transition énergétique dans le cadre de la politique immobilière de l’État, est la somme des économies d’énergie primaire (gains exprimés en kWh d’énergie primaire) identifiées dans les dossiers de labellisation des cités lauréates du volet rénovation des cités administratives. Il ne se prête pas à une mesure annuelle, mais à une estimation en début de programme (objectif retenu), actualisée en fonction de l’évolution des projets. L’objectif est de maintenir les gains prévisionnels par projet estimés lors de leur élaboration, car ceux-ci ont directement conduit à leur sélection. Le suivi du maintien des objectifs par projet définis dans les dossiers présentés par les préfets de département, est assuré au cours de la mise en œuvre des projets dans le cadre du dispositif de suivi mis en place par la DIE avec les porteurs de projets (formalisés par l’échange régulier de documents de suivi et conformément à la circulaire du 13 mai 2019 relative à la mise en œuvre opérationnelle du Programme 348 et au suivi de la performance des projets immobiliers de rénovation des cités administratives). Les résultats réels par projet, et incidemment l’atteinte concrète de l’objectif fixé ci-dessus, ne peuvent être mesurés qu’après la mise en service effective des cités rénovées ou construites.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2024 Performance et résilience des bâtiments de l'Etat et de ses opérateurs Objectifs et indicateurs de performance Programme n° 348 21 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -560,7 +548,6 @@ Les diminutions observées tiennent :
 - dans une moindre mesure, aux variations de performance énergétique observables sur chacune des 36 opérations en cours, qui tiennent en particulier aux modifications qui peuvent leur être apportées, comme dans le cas de l’opération de Bourges en 2023.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Performance et résilience des bâtiments de l'Etat et de ses opérateurs Programme n° 348 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### OBJECTIF 2 – S'assurer de l'efficience des projets financés
 
@@ -595,7 +582,6 @@ L’indicateur est déterminé par une estimation en début de programme (object
 Les retraits ou modifications de certaines opérations (cf. supra, objectif 1), intervenus à enveloppe budgétaire inchangée, se traduisent par une diminution du seul dénominateur de ce ratio, et donc par l’augmentation de celui-ci.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2024 Performance et résilience des bâtiments de l'Etat et de ses opérateurs Présentation des crédits et des dépenses fiscales Programme n° 348 23 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -636,7 +622,6 @@ Les retraits ou modifications de certaines opérations (cf. supra, objectif 1), 
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Performance et résilience des bâtiments de l'Etat et de ses opérateurs Programme n° 348 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p024-t227 pages=24 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -673,7 +658,6 @@ Les retraits ou modifications de certaines opérations (cf. supra, objectif 1), 
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2024 Performance et résilience des bâtiments de l'Etat et de ses opérateurs Justification au premier euro Programme n° 348 25 -->
 
 ## Justification au premier euro
 
@@ -704,7 +688,6 @@ L’action 14 regroupe des opérations dont la mise en œuvre se veut rapide, au
 Les crédits ouverts permettront ainsi de reconduire en 2024 ces appels à projets.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Performance et résilience des bâtiments de l'Etat et de ses opérateurs Programme n° 348 Justification au premier euro PLF 2024 -->
 
 ### Dépenses pluriannuelles
 
@@ -746,7 +729,6 @@ Les engagements non couverts par des paiements à fin 2023 (estimés 239 M€) 
 - et les opérations lourdes de rénovation énergétique (351 M€), habituellement décaissées en 4 ou 5 ans.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2024 Performance et résilience des bâtiments de l'Etat et de ses opérateurs Justification au premier euro Programme n° 348 27 -->
 
 ### Justification par action
 
@@ -783,7 +765,6 @@ Pour le volet relatif aux cités administratives, étant donné l’avancement d
 La plupart des études réalisées peuvent donner lieu à immobilisations et sont donc des dépenses d’investissements, enregistrées, selon les cas en dépenses de l’État ou en subventions pour charges d’investissement lorsqu’elles bénéficient à des opérateurs ou établissements publics.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Performance et résilience des bâtiments de l'Etat et de ses opérateurs Programme n° 348 Justification au premier euro PLF 2024 -->
 
 #### ACTION (47,8 %)
 
@@ -819,7 +800,6 @@ Au total, 12,9 M€ d’autorisations d’engagement et 141,8 M€ de crédits
 Après le volet de rénovation des cités administratives, une nouvelle mesure est lancée à compter de 2024 afin de poursuivre les projets immobiliers de nature similaire afin de moderniser le parc de l’État et de ses opérateurs pour contribuer à la transition environnementale. Ces crédits, qui donneront lieu à des cofinancements d’autres programmes budgétaires ou d’opérateurs, représentent 300,4 M€ en AE et 86 M€ en CP.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2024 Performance et résilience des bâtiments de l'Etat et de ses opérateurs Justification au premier euro Programme n° 348 29 -->
 
 <!-- tableau id=p029-t157 pages=29 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -868,7 +848,6 @@ En 2024, est prévu :
 L’ensemble des dépenses de l’action acquisitions, construction correspondent à des dépenses d’investissement.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Performance et résilience des bâtiments de l'Etat et de ses opérateurs Programme n° 348 Justification au premier euro PLF 2024 -->
 
 #### ACTION (45,3 %)
 
@@ -896,7 +875,6 @@ Suite à la réussite de ce volet en 2023, un nouvel appel à projets va lui suc
 Enfin, pour améliorer la gestion énergétique des sites et bâtiments de l’État, l’Agence de gestion de l’immobilier de l’État (AGILE), apporte une force opérationnelle territorialisée d’énergéticiens et techniciens supplémentaires aux gestionnaires de sites afin d’optimiser le fonctionnement et l’usage du bâtiment et ainsi baisser les consommations énergétiques. Ils interviennent également en appui des gestionnaires de bâtiments dans la préconisation de petits travaux d’investissements prioritaires à plus forte efficience énergétique. Cet appui a fait l’objet d’une convention avec l’État en 2023, financée sur cette action du programme 348 pour 9 M€ de CP en 2024.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2024 Performance et résilience des bâtiments de l'Etat et de ses opérateurs Justification au premier euro Programme n° 348 31 -->
 
 <!-- tableau id=p031-t157 pages=31 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -922,7 +900,6 @@ Les dépenses de fonctionnement correspondent à la convention signée avec l’
 ##### MINISTRE CONCERNÉ : STANISLAS GUERINI, MINISTRE DE LA TRANSFORMATION ET DE LA FONCTION PUBLIQUES
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Transformation publique Programme n° 349 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -957,7 +934,6 @@ La DITP est également chargée du suivi de l’exécution des politiques priori
 Les outils de pilotage des politiques prioritaires par la donnée, combinant le tableau de bord interministériel « PILOTE » et le baromètre des résultats de l’action publique, présentés pour la première fois le 13 janvier 2021 permettent d’afficher les objectifs des politiques prioritaires dans chaque territoire ainsi que les résultats obtenus.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2024 Présentation stratégique Transformation publique Programme n° 349 35 -->
 
 Il s’agit d’une innovation importante dans la conduite de l’action publique pour mesurer l’avancement des politiques prioritaires et lever les blocages rencontrés par les parties prenantes.
 
@@ -984,7 +960,6 @@ La DITP est chargé du centre interministériel de la participation citoyenne (C
 La DITP est également chargé de la participation de la France au partenariat pour un Gouvernement ouvert (PGO).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Transformation publique Programme n° 349 Présentation stratégique PLF 2024 -->
 
 ##### 4. Accélérer les projets à fort impact des administrations avec l’appui de ses équipes de consultants internes et d’experts, ainsi que du fonds pour la transformation de l’action publique (FTAP)
 
@@ -1005,7 +980,6 @@ Le portefeuille global des projets portés par ce programme doit permettre un re
 L’enveloppe prévisionnelle initiale de 700 M€ a été complétée en 2022 par une enveloppe de 80 M€, puis à partir de 2023, le fonds a bénéficié d’une nouvelle enveloppe de 330 M€, avec un bilan prévu en 2025 pour apprécier l’effet levier de ces crédits. Ces financements seront attribués aussi bien en administration centrale qu’en services déconcentrés.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2024 Présentation stratégique Transformation publique Programme n° 349 37 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -1034,7 +1008,6 @@ L’enveloppe prévisionnelle initiale de 700 M€ a été complétée en 2022 
 ##### INDICATEUR 5.1 : Note d’appréciation des interventions mises en œuvre par les consultants internes de la DITP auprès des autres administrations
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Transformation publique Programme n° 349 Objectifs et indicateurs de performance PLF 2024 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1070,7 +1043,6 @@ Mode de calcul : nombre de lauréats pour lesquels le contrat est signé dans l
 À compter de 2022, le comité d’investissement a inscrit dans le cahier des charges du FTAP l’obligation de signature du contrat dans les deux mois suivant la décision de financement.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Transformation publique Programme n° 349 39 -->
 
 #### OBJECTIF 2 – S'assurer de l'efficacité des projets financés
 
@@ -1121,7 +1093,6 @@ L’atteinte de la cible de cet indicateur,aussi bien au niveau du service aux u
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Transformation publique Programme n° 349 Objectifs et indicateurs de performance PLF 2024 -->
 
 Précisions méthodologiques
 
@@ -1162,7 +1133,6 @@ Mode de calcul : Nombre de visiteurs des pages du baromètre des résultats de 
 L’objectif d’une hausse de la fréquentation du baromètre des résultats de l’action publique est maintenu. Néanmoins, les perspectives de communication lors de l’année 2026 seront limitées par les périodes de réserve liées aux élections municipales (mars) et sénatoriales (septembre).
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Transformation publique Programme n° 349 41 -->
 
 #### INDICATEUR
 
@@ -1211,7 +1181,6 @@ Mode de calcul : nombre de visiteurs uniques sur le site Internet https ://plu
 En 2022, plus de 3 millions de visiteurs uniques ont été comptabilisés. Selon les premières projections, ce nombre devrait être équivalent en 2023. Dans ces conditions, une cible est fixée à 3,5 millions pour l’année 2026.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Transformation publique Programme n° 349 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### OBJECTIF 5 – Proposer une offre de service de conseil interne à l’Etat adaptée aux besoins des administrations
 
@@ -1238,7 +1207,6 @@ Mode de calcul : Moyenne des notes (/5) attribuées en fin de mission par les a
 Dans sa mission d’accompagnement de la transformation publique, la DITP est en mesure de proposer aux administrations un appui à leur transformation, prenant en compte leurs spécificités et leurs besoins. L’intervention des consultants internes de la DITP auprès des administrations peut être complétée par l’appui de consultants externes (besoin d’une expertise complémentaire, augmentation de la capacité à déployer un projet). L’appui de consultants externes dans un format dit d’ « équipe intégrée » fait partie de l’offre de service de la DITP. Une note maximale de satisfaction des administrations accompagnées directement par les experts de la DITP ou en équipe intégrée dans la durée est ainsi recherchée.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Transformation publique Programme n° 349 43 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1279,7 +1247,6 @@ Dans sa mission d’accompagnement de la transformation publique, la DITP est en
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Transformation publique Programme n° 349 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p044-t227 pages=44 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -1309,7 +1276,6 @@ Dans sa mission d’accompagnement de la transformation publique, la DITP est en
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Transformation publique Programme n° 349 45 -->
 
 <!-- tableau id=p045-t225 pages=45 lignes="LFI 2023|PLF 2024" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
@@ -1339,7 +1305,6 @@ Dans sa mission d’accompagnement de la transformation publique, la DITP est en
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Transformation publique Programme n° 349 Justification au premier euro PLF 2024 -->
 
 ## Justification au premier euro
 
@@ -1375,7 +1340,6 @@ Un transfert en PLF 2024 prévoit l’ouverture des crédits dédiés au finance
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Transformation publique Programme n° 349 47 -->
 
 ### Dépenses pluriannuelles
 
@@ -1413,7 +1377,6 @@ Un transfert en PLF 2024 prévoit l’ouverture des crédits dédiés au finance
 Les engagements restant à couvrir par des paiements correspondent à la pluriannualité des projets financés en partie par le programme 349 au titre du FTAP. Le retour d’expérience des précédents exercices, ainsi que l’évolution des règles d’attribution des crédits et de suivi des projets favorisent une accélération des décaissements en CP dès la première année, dans un contexte également marqué par la finalisation de la première enveloppe du FTAP.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Transformation publique Programme n° 349 Justification au premier euro PLF 2024 -->
 
 ### Justification par action
 
@@ -1443,7 +1406,6 @@ Parallèlement, une partie des crédits du fonds a été déconcentrée pour acc
 Les modalités de sélection ont évolué à l’été 2022 : les projets ne sont plus sélectionnés par vagues d’appels à projets (AAP) mais font l’objet d’une instruction « en mode guichet ». Cette disposition, expérimentée dans le cadre des fonds « Plan de relance », permet un temps de réponse plus court. Afin de pouvoir comparer les projets entre eux et d’optimiser la sélection, les projets sont examinés par un comité d’investissement, une instance de décision et de suivi ayant remplacé le comité de pilotage du FTAP. Le comité d’investissement est présidé soit par le Ministre de la transformation et de la fonction publiques, soit par le Délégué interministériel à la transformation publique, en présence de la direction du budget (DB) et de la direction interministérielle du numérique (DINUM). Les financements supérieurs à 3 M€ sont toujours validés par le ministre.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Transformation publique Programme n° 349 49 -->
 
 L’éligibilité des projets fait l’objet d’un premier examen de présélection par le comité : ils doivent être portés par l’État ou un de ses opérateurs ; avoir une taille adaptée pour avoir un impact en termes de modernisation de l’action publique ; être cofinancés par le ou les porteurs de projet à hauteur de 50 % (sauf cas exceptionnel) ; présenter un retour sur investissement et des bénéfices clairs pour les usagers ou agents, en cohérence avec le cahier des charges du FTAP. Une fois présélectionné, les porteurs de projets sont accompagnés dans l’instruction de leur dossier pour clarifier les bénéfices, le retour sur investissement (ROI) et le calendrier attendus du projet. Le projet est ensuite présenté une deuxième fois au comité d’investissement pour décider du financement.
 
@@ -1470,7 +1432,6 @@ Le FTAP est également doté d’une capacité à financer en crédits de T2 à 
 Depuis le début de l’année 2023, de nouvelles exigences ont été fixées au niveau de la contractualisation des projets et leur exécution, afin d’augmenter la qualité de l’accompagnement mais aussi de garantir un niveau d’engagement maximal des porteurs de projets et de leurs interlocuteurs, préciser le retour sur investissement escompté et s’assurer de la définition d’objectifs bénéficiant aux usagers et aux agents du service public. Ainsi, il est attendu que le contrat de transformation soit signé au plus tard deux mois après la notification d’attribution du financement FTAP. Ce contrat qui est au cœur de la coopération entre les porteurs du projet et celles du ministère de la transformation et de la transformation publiques et fixe les jalons et les indicateurs permettant le suivi régulier du projet pour sa bonne réalisation et la bonne exécution des crédits. Concernant l’exécution des crédits, la DITP attend des projets qu’ils commencent leur consommation d’AE dans les six mois suivant cette signature.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Transformation publique Programme n° 349 Justification au premier euro PLF 2024 -->
 
 ###### Suivi des projets
 
@@ -1502,7 +1463,6 @@ Les lauréats mettent le plus souvent en œuvre des projets de transformation nu
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Transformation publique Programme n° 349 51 -->
 
 #### ACTION (14,2 %)
 
@@ -1546,7 +1506,6 @@ En 2024, la DITP poursuivra la mise en œuvre de deux projets à forte valeur in
 - la poursuite du déploiement de la plateforme « Services publics + » qui vise à améliorer la qualité des services publics au travers de huit engagements pris vis-à-vis des usagers. Cette plateforme s’adresse à près de 47 millions de Français et à 2,5 millions d’agents mobilisés. Il fait suite à l’ambition fixée dès 2017 par le président de la République que 100 % des administrations puissent rendre compte de leurs résultats, et créer une relation basée sur la confiance entre les usagers et leurs administrations (loi ESSOC). Il s’agira en 2024 de donner une nouvelle dimension aux fonctionnalités offertes par la plateforme, avec l’appui d’outils plus robustes de manipulation et d’exposition de données à grande échelle, à travers la mise en place de tableaux de bord de suivi de la qualité du service rendu notamment, et le recours l’intelligence artificielle (https ://www.plus.transformation.gouv.fr/) ;
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Transformation publique Programme n° 349 Justification au premier euro PLF 2024 -->
 
 - la poursuite du déploiement des outils de pilotage des politiques prioritaires par la donnée, combinant le tableau de bord interministériel « PILOTE » et le baromètre des résultats de l’action publique prévus par la circulaire du Premier ministre du 18 novembre 2020. Fondés sur l’exploitation et la visualisation de données, ces outils sont à même de rendre compte à la maille départementale de la mise en œuvre et des résultats des réformes ayant un impact sur la vie des français, et constituent en soi un puissant levier de transformation (https ://www.gouvernement.fr/politiques-prioritaires).
 
@@ -1586,7 +1545,6 @@ Le CIPC déploie son action au niveau interministériel :
 - Acculturer, conseiller et accompagner les administrations. Le CIPC conseille et accompagne les administrations dans la conception, la mise en œuvre et le suivi de leurs démarches de participation citoyenne. Il est tout particulièrement chargé d’assurer la qualité, la transparence et la rigueur des démarches. Il pilote aussi la mise en œuvre du devoir de suite à l’issue des concertations.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Transformation publique Programme n° 349 53 -->
 
 - Soutenir le développement de l’expertise publique de la participation citoyenne. Le CIPC s’appuie sur un réseau de référents ministériels de la participation citoyenne, désignés en septembre 2021. Les référents sont chargés de développer la participation citoyenne dans leur ministère :
 
@@ -1617,7 +1575,6 @@ Le CIPC déploie son action au niveau interministériel :
 ##### MINISTRE CONCERNÉ : STANISLAS GUERINI, MINISTRE DE LA TRANSFORMATION ET DE LA FONCTION PUBLIQUES
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Innovation et transformation numériques Programme n° 352 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1650,7 +1607,6 @@ Enfin, les crédits 2024 intègrent une dotation de 50 M€ dédiée à l’acc
 L’enveloppe totale de crédits hors titre 2 s’élève à 71,1 M€ en autorisations d’engagement et crédits de paiements, et de 3 M€ de titre 2.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2024 Innovation et transformation numériques Présentation stratégique Programme n° 352 57 -->
 
 ##### STRATÉGIE DE PERFORMANCE
 
@@ -1693,7 +1649,6 @@ La mise en œuvre de « France nation verte » nécessite de nombreux chantier
 ##### INDICATEUR 1.3 : Nombre de produits lancés par la DINUM selon l’approche Startup d’État
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Innovation et transformation numériques Programme n° 352 Présentation stratégique PLF 2024 -->
 
 ##### OBJECTIF 2 : Développer des méthodes de recrutement innovantes pour résoudre des défis publics
 
@@ -1704,7 +1659,6 @@ La mise en œuvre de « France nation verte » nécessite de nombreux chantier
 ##### INDICATEUR 2.3 : Nombre de nouveaux agents publics impliqués dans la diffusion de l'approche Startup d'État
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Innovation et transformation numériques Programme n° 352 59 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1743,7 +1697,6 @@ Cet indicateur mesure un flux et non un stock : ainsi un service numérique qui
 Le programme beta.gouv.fr est jalonné de quatre phases. Ainsi, chaque service numérique qui suit l’approche « Startup d’État » passe par une phase d’investigation, de construction, d’accélération et enfin de pérennisation. En moyenne, le programme dure 3 ans avant la pérennisation. Il est donc possible de prévoir le nombre de services publics numériques à impact national de l’année suivante, en analysant le portefeuille de produits numériques s’inscrivant dans la démarche beta.gouv.fr et en dénombrant les services publics numériques à plus grand potentiel d’impact parmi les services en « phase d’accélération » . Compte tenu de la croissance actuelle du programme beta.gouv.fr (plus de 200 services numériques en ligne, dont 65 en phase d’accélération à l’été 2022), il est prévu que le nombre de produits répondant aux critères de « service public numérique à impact national » augmente dans les prochaines années.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Innovation et transformation numériques Programme n° 352 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR
 
@@ -1796,7 +1749,6 @@ Mode de calcul :  cet indicateur compte le nombre de produits lancés dans l’
 La DINUM incube certains produits financés sur le programme 352 afin de proposer des innovations numériques en interministériel. La cible est établie en fonction des fonds d’investissement prévus sur le programme 352 dans les prochaines années. La DINUM peut engager des moyens pour lancer elle-même un nouveau produit, ou bien renforcer une initiative ministérielle pour la transformer en produit interministériel. Elle l’intègre dans son offre de service, en assurant un niveau de qualité similaire a tout produit. Le financement sert à modifier le code du produit pour l’ouvrir à tous les agents et, le cas échéant, renforcer la qualité de l’existant pour correspondre aux standards de la DINUM.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Innovation et transformation numériques Programme n° 352 61 -->
 
 La DINUM peut également lancer des produits pour le compte de ministères, en finançant une investigation ou une phase de construction de produit. Cette année, la DINUM a lancé par exemple 3 produits dans ce cas, le CNR, la valorisation des stages pro et « Tous à bord ».
 
@@ -1830,7 +1782,6 @@ Mode de calcul : comptage manuel effectué chaque année à la suite de l’ap
 Le programme « Entrepreneurs d’intérêt général » et la brigade d’intervention numérique ont été fortement refondus suite à la réorganisation de la DINUM. Par conséquent, il y aura très peu d’entrées en 2023 et le programme sera véritablement relancé fin 2023/début 2024. Le programme « Entrepreneurs d’intérêt général » sera maintenant ciblé sur des profils de haut niveau sur des fonctions de pilotage de produits prioritaires du gouvernement.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Innovation et transformation numériques Programme n° 352 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR
 
@@ -1877,14 +1828,12 @@ Source des données : https ://beta.gouv.fr/communaute
 Mode de calcul : nombre de nouveaux agents publics ayant été formés à la méthode Startups d’État en année N
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Innovation et transformation numériques Programme n° 352 63 -->
 
 ##### JUSTIFICATION DES CIBLES
 
 Le programme interministériel beta.gouv.fr a pour objectif de faire monter en compétences des agents publics au rôle d’intrapreneurs dans des Startups d’État, mais aussi de favoriser le recrutement et la formation d’agents publics développeurs, designers, chargés de déploiement, etc. La trajectoire de croissance du nombre de nouveaux agents publics formés reste en hausse sur la période 2022-2025.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Innovation et transformation numériques Programme n° 352 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1917,7 +1866,6 @@ Le programme interministériel beta.gouv.fr a pour objectif de faire monter en c
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Innovation et transformation numériques Programme n° 352 65 -->
 
 <!-- tableau id=p065-t227 pages=65 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -1956,7 +1904,6 @@ Le programme interministériel beta.gouv.fr a pour objectif de faire monter en c
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Innovation et transformation numériques Programme n° 352 Justification au premier euro PLF 2024 -->
 
 ## Justification au premier euro
 
@@ -1973,7 +1920,6 @@ Le programme interministériel beta.gouv.fr a pour objectif de faire monter en c
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Innovation et transformation numériques Programme n° 352 67 -->
 
 ### Dépenses pluriannuelles
 
@@ -2013,7 +1959,6 @@ Les restes à payer constatés au 31 décembre 2022 s’élevaient à 4,6 M€.
 Dans l’échéancier récapitulatif des CP, le montant de CP programmés en 2024 permet de couvrir environ 95 % des engagements de 2024. Ce niveau de paiement s’explique par le lancement en 2024 de la feuille de route pour l’accompagnement numérique de la transition écologique à hauteur de 50 M€ : les engagements correspondants ne devraient être que partiellement couverts en 2024. Les restes à payer devraient toutefois être soldés en totalité en 2025.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Innovation et transformation numériques Programme n° 352 Justification au premier euro PLF 2024 -->
 
 ### Justification par action
 
@@ -2065,7 +2010,6 @@ Le co-financement et l’accompagnement des produits numériques du programme be
 - l’accompagnement à l’investigation de problèmes de politiques publiques sur demande des administrations qui souhaitent lancer une startup d’État, par la mobilisation de coachs à profils d’entrepreneurs du numérique ;
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Innovation et transformation numériques Programme n° 352 69 -->
 
 - l’accompagnement à l’accélération des startups d’État par la mobilisation de coachs à profils d’entrepreneurs du numérique, spécialisés dans la croissance de produits numériques, via un appel interne tous les six mois (« programme Gamma ») ;
 
@@ -2098,7 +2042,6 @@ Ces crédits s’inscrivent dans le cadre de la feuille de route « numérique 
 - la création d’un guichet de co-financement piloté par la DINUM pour déployer l’accessibilité numérique dans les administrations et les opérateurs (7 M€).
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Innovation et transformation numériques Programme n° 352 Justification au premier euro PLF 2024 -->
 
 #### ACTION (4,5 %)
 
@@ -2140,7 +2083,6 @@ Les crédits de fonctionnement (0,3 M€) correspondent aux dépenses d’accom
 ##### MINISTRE CONCERNÉ : STANISLAS GUERINI, MINISTRE DE LA TRANSFORMATION ET DE LA FONCTION PUBLIQUES
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Fonction publique Programme n° 148 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -2163,7 +2105,6 @@ La DGAFP est à la fois garante de la cohérence statutaire et de l’animation 
 - appuyer les transformations : la DGAFP, en sa qualité de DRH de l’État, est pleinement mobilisée pour accompagner les transformations en travaillant à l’évolution des dispositifs existants et en proposant de nouveaux outils sur le processus de recrutement, le développement de la mobilité, l’accompagnement des reconversions et des parcours professionnels, le développement du mentorat, la mise en place du mécénat de compétences dans la fonction publique, le renforcement de l’attractivité avec le déploiement de la marque employeur Choisir le service public, la formation tout au long de la vie (notamment via la plateforme interministérielle de formation Mentor), les dispositifs favorisant la diversité et l’égalité des chances.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2024 Présentation stratégique Fonction publique Programme n° 148 73 -->
 
 - élaborer et déployer des politiques RH interministérielles : la DGAFP accompagne de nombreux projets portés par les administrations. Au-delà de son travail de coordination interministérielle elle s’appuie également sur le fonds interministériel pour l’amélioration des conditions de travail (FIACT) et le fonds en faveur de l’égalité professionnelle (FEP).
 
@@ -2194,7 +2135,6 @@ En second lieu, la DGAFP poursuit en 2023-2024 la mise en œuvre des réformes p
 ##### S’agissant de l’encadrement supérieur, les réformes engagées par l’ordonnance n° 2021-702 du 2 juin 2021 et les textes réglementaires dédiés, ont été finalisées notamment sur les questions de rémunération, avec la publication des décrets et arrêtés le 23 novembre 2022. Cette réforme, applicable depuis le 1er janvier 2023, en plus de créer un régime indemnitaire harmonisé, permettra d’accompagner chaque étape du parcours professionnel des administrateurs de l’État.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Fonction publique Programme n° 148 Présentation stratégique PLF 2024 -->
 
 En matière de politiques sociales, la DGAFP poursuit ses chantiers à plusieurs niveaux :
 
@@ -2243,7 +2183,6 @@ la création du code général de la fonction publique entré en vigueur le 1er 
 ##### INDICATEUR 5.3 : Taux de mobilité structurelle : changement d'employeur
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Fonction publique Programme n° 148 75 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2280,7 +2219,6 @@ Source des données : DGAFP : Département des carrières et des rémunératio
 Mode de calcul : le nombre de corps actifs est obtenu par soustraction du nombre de corps supprimés (cumul du nombre de corps de fonctionnaires ayant fait l’objet de mesures de fusion, d’intégration ou de mise en extinction) au nombre de corps comptabilisés au 1 er janvier 2005.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Fonction publique Programme n° 148 Objectifs et indicateurs de performance PLF 2024 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -2327,7 +2265,6 @@ Cet objectif porte sur l’action du ministère en matière de formation des fon
 La dimension « recrutement » inclut depuis 2009 les classes préparatoires intégrées (CPI), remplacées depuis 2021 par un nouveau dispositif plus ambitieux lancé par le Président de la République dans le cadre du plan Talents du service public, les Prépas Talents. Les Prépas Talents sont destinées aux étudiants les plus méritants de l’enseignement supérieur pour préparer les concours externes, voire les 3e concours, de catégorie A ou B donnant accès à certaines écoles de service public.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Fonction publique Programme n° 148 77 -->
 
 Ces classes préparatoires sont présentes sur tout le territoire et intégrées soit à des écoles de service public, soit à des universités dont des instituts de préparation à l’administration générale (IPAG) ou à des instituts d’études politiques dont des centres de préparation à l’administration générale (CPAG).
 
@@ -2364,7 +2301,6 @@ Pour les IRA, la méthode retenue consiste à identifier, à partir du compte fi
 Le coût complet annuel moyen d’un élève IRA fluctue autour de 46 000 € compte tenu, pour l’essentiel, du profil des attachés recrutés et affectés en qualité d’élève au sein des IRA. Cette fluctuation s’explique au regard des profils recrutés et de l’existence, le cas échéant et dans des proportions variables, d’un parcours professionnel plus ou moins long au sein de la fonction publique et dans des cadres plus ou moins favorables en termes de rémunération.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Fonction publique Programme n° 148 Objectifs et indicateurs de performance PLF 2024 -->
 
 En effet, conformément à l’article 34 du décret n° 2019-86 du 8 février 2019, dès leur nomination en qualité d’élève, les élèves perçoivent une rémunération et pour ceux qui avaient avant leur nomination la qualité de fonctionnaire ou de militaire, sous réserve de dispositions plus favorables, peuvent opter pour le traitement indiciaire auquel ils avaient droit dans leur situation antérieure.
 
@@ -2397,7 +2333,6 @@ Source des données : enquêtes annuelles de satisfaction réalisées par le se
 Mode de calcul : le taux de satisfaction résulte du nombre de bénéficiaires de la prestation CESU garde d’enfant 0-6 ans satisfait rapporté au nombre de bénéficiaires de la prestation ayant répondu à l’enquête réalisée annuellement sur un échantillon défini préalablement
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Fonction publique Programme n° 148 79 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -2432,7 +2367,6 @@ Source de données : Les rapports annuels des ministères relatifs à l’égal
 Afin d’objectiver les écarts de rémunération entre les femmes et les hommes, la DGAFP a élaboré dès 2019 une méthodologie d’auto-diagnostic des écarts de rémunération, mise à disposition des employeurs publics des trois versants. Cet outil de mesure des inégalités de rémunération permet à chaque employeur public de calculer l’écart sexué de rémunération brute des fonctionnaires, ainsi que de décomposer précisément les sources de cet écart, au niveau employeur et par corps. L’outil a ainsi permis de mettre en évidence plusieurs causes aux écarts de rémunération constatés avec par ordre d’importance :
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Fonction publique Programme n° 148 Objectifs et indicateurs de performance PLF 2024 -->
 
 - Effet temps partiel : les écarts sont en partie liés au temps de travail : les femmes sont plus souvent à temps partiel.
 
@@ -2451,7 +2385,6 @@ Il s’agit d’un outil visant à mesurer de façon objective les écarts de r�
 L’index égalité professionnelle s’appliquera dès la fin de l’année 2023 pour les administrations de l’État et d’ici à l’automne 2024 pour la fonction publique territoriale et hospitalière.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Fonction publique Programme n° 148 81 -->
 
 #### OBJECTIF 5 – Transformation de la fonction publique - Politique RH
 
@@ -2484,7 +2417,6 @@ Source des données :  Fichiers de gestion des contrats d’apprentissage-Ari@ne
 Mode de calcul :  nombre d’enregistrements de nouveaux contrats d’apprentissage au cours de l’année.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Fonction publique Programme n° 148 Objectifs et indicateurs de performance PLF 2024 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -2531,14 +2463,12 @@ Source des données : Siasp Insee. Traitement DGAFP - SDessi. Champ : Agents c
 Mode de calcul : Un changement d’établissement est observé quand l’identifiant de l’établissement (Siret) d’un agent change d’une année sur l’autre. Cependant, un établissement peut changer d’identifiant notamment quand l’entreprise modifie les contours de ses activités ou de ses emplois (restructuration). Dans ce cas de figure l’agent ne change pas à priori d’établissement. En analysant les flux entre Siret d’une année sur l’autre il est possible d’isoler des flux quasi systématiques entre deux identifiants et donc de corriger l’indicateur des restructurations « probables ».
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Fonction publique Programme n° 148 83 -->
 
 ##### JUSTIFICATION DES CIBLES
 
 Au cours de ces dernières années, de nombreux chantiers ont été engagés, notamment dans le cadre de la loi de transformation de la fonction publique du 6 août 2019, pour rénover le cadre juridique de la mobilité et moderniser les outils mis à disposition des agents publics et des employeurs afin de favoriser la mobilité des agents que ce soit en interministériel ou inter-versants de la fonction publique. C’est pourquoi, l’objectif affiché est d’avoir un taux de mobilité qui évolue sensiblement à la hausse au cours des prochaines années.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Fonction publique Programme n° 148 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -2575,7 +2505,6 @@ Au cours de ces dernières années, de nombreux chantiers ont été engagés, no
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Fonction publique Programme n° 148 85 -->
 
 <!-- tableau id=p085-t227 pages=85 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -2605,7 +2534,6 @@ Au cours de ces dernières années, de nombreux chantiers ont été engagés, no
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Fonction publique Programme n° 148 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p086-t225 pages=86 lignes="LFI 2023|PLF 2024" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
@@ -2636,7 +2564,6 @@ Au cours de ces dernières années, de nombreux chantiers ont été engagés, no
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Fonction publique Programme n° 148 87 -->
 
 ## Justification au premier euro
 
@@ -2698,10 +2625,8 @@ La dotation du titre 2 prévue au PLF 2024 sur l’action 1 « Formation des fo
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Fonction publique Programme n° 148 Justification au premier euro PLF 2024 -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Fonction publique Programme n° 148 89 -->
 
 <!-- tableau id=p089-t164 pages=89 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -2724,7 +2649,6 @@ Le transfert de l’Institut national du service public (INSP) du programme 148 
 Le programme 148 ne fait l’objet d’aucune mesure de périmètre pour 2024.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Fonction publique Programme n° 148 Justification au premier euro PLF 2024 -->
 
 ### Dépenses pluriannuelles
 
@@ -2774,7 +2698,6 @@ Les engagements prévisionnels non couverts par des paiements au 31 décembre 20
 En 2025, 4,6 M€ de CP seront nécessaires pour couvrir le solde des engagements antérieurs à 2024 au titre des travaux de rénovation, construction des restaurants inter-administratifs.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Fonction publique Programme n° 148 91 -->
 
 ### Justification par action
 
@@ -2814,7 +2737,6 @@ En outre, la DGAFP assure le financement des Prépas Talents du service public e
 Ces prépas sont présentes sur l’ensemble du territoire et intégrées soit à des écoles de service public, soit à des universités depuis 2021, dont des instituts de préparation à l’administration générale (IPAG) ou à des instituts d’études politiques dont des centres de préparation à l’administration générale (CPAG).
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Fonction publique Programme n° 148 Justification au premier euro PLF 2024 -->
 
 Elles reçoivent au titre du programme 148 une subvention de 6 500 euros par élève effectivement accueilli. A cet égard, les 5 IRA font partie des structures hébergeant des Prépas Talents depuis 2021 et reçoivent à ce titre une subvention. Les étudiants sont sélectionnés sous conditions de ressources et de mérite, sur la base d’un dossier et d’un entretien tenant compte du parcours du candidat, de ses aptitudes, de sa motivation et de son potentiel. A aptitude égale, priorité est donnée aux candidats qui résident ou ont obtenu leur baccalauréat ou tout diplôme de niveau supérieur dans un QPV (Quartier Politique de la Ville), une zone de revitalisation rurale ou dans une collectivité d’outre-mer.
 
@@ -2858,7 +2780,6 @@ Pour mémoire :
 - en 2023, la première session de recrutement a rassemblé 7314 candidats.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Fonction publique Programme n° 148 93 -->
 
 Le coût de l’organisation des concours (locations de salle, impression des copies, sujets et autres documents, formation des jurys, surveillance des épreuves), qui comprend la mise en œuvre de la dématérialisation des copies des épreuves écrites, est prévu à hauteur de 0,5 M€ en AE et CP.
 
@@ -2889,7 +2810,6 @@ Lorsque la préparation est suivie en dehors d’une Prépa Talents, avec un org
 Dans le cadre de la convention d’objectifs et de moyens 2023 - 2025, signée entre l’État et le Centre national de la fonction publique territoriale (CNFPT), le programme bénéficie de 15 M€ de crédits en PLF 2024 au titre de l’apprentissage dans la fonction publique territoriale. Ces crédits seront versés sous forme de subvention au CNFPT.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Fonction publique Programme n° 148 Justification au premier euro PLF 2024 -->
 
 ##### 3. Subventions diverses : 2,3 M€ en AE et en CP
 
@@ -2921,7 +2841,6 @@ Les prestations interministérielles d’action sociale sont de nature soit indi
 Depuis une modification intervenue en 2012, le décret n° 2006-21 du 6 janvier 2006 relatif à l’action sociale au bénéfice des agents de l’État permet aux établissements publics nationaux et aux établissements publics locaux d’enseignement d’intégrer le champ de l’action sociale interministérielle, sous réserve du règlement d’une contribution financière à due concurrence des effectifs bénéficiaires. Ainsi, l’adhésion d’établissements publics dans l’action sociale interministérielle a conduit au transfert en PLF 2024 de 0,07 M€ en provenance de 11 programmes différents.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Fonction publique Programme n° 148 95 -->
 
 <!-- tableau id=p095-t157 pages=95 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2968,7 +2887,6 @@ La dotation consacrée au dispositif en 2024 s’élève à 40,1 M€ en AE et 
 Le dispositif d’aide à l’installation des personnels est destiné à accompagner l’accès au logement locatif des agents entrant dans la fonction publique de l’État en prenant en charge une partie des dépenses rencontrées lors de la conclusion du bail (premier mois de loyer, frais d’agence, dépôt de garantie et frais de déménagement).
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Fonction publique Programme n° 148 Justification au premier euro PLF 2024 -->
 
 La prestation est attribuée sous conditions de ressources, son barème étant aligné sur celui du chèque-vacances. Les agents affectés dans les départements d’outre-mer (DOM) bénéficient d’un barème spécifique.
 
@@ -3005,7 +2923,6 @@ Les réservations interministérielles de logements sociaux ont vocation à rép
 Cette activité est également dotée de 1 M€ complémentaire afin d’accroître la recherche et la production de logements pour les agents publics en Île-de-France.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Fonction publique Programme n° 148 97 -->
 
 ##### DÉPENSES D’INVESTISSEMENT
 
@@ -3049,7 +2966,6 @@ Par ailleurs, les crédits d’études et de communication, également portés p
 Depuis 2022, les moyens de fonctionnement et d’investissement du centre interministériel de services informatiques relatifs aux ressources humaines (CISIRH) font partie de l’action 03, en cohérence avec le périmètre du ministère de la transformation et de la fonction publiques.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Fonction publique Programme n° 148 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p098-t175 pages=98 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3085,7 +3001,6 @@ Le CPF présente deux caractéristiques principales : les droits sont universel
 Pour l’application de l’ensemble de ces dispositions législatives, une convention relative à la mise en œuvre du compte personnel d’activité et du compte personnel de formation pour les agents publics a été conclue en octobre 2017 et une nouvelle convention a été conclue pour la période courant de janvier 2021 à décembre 2022. Cette convention a permis l’intégration des agents publics dans le SI-CPF et la gestion des comptes CPF et CPA des agents publics. Elle a été renouvelée en 2023 pour une période de 3 ans, le montant total prévisionnel s’élève à hauteur de 2,3 M€.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Fonction publique Programme n° 148 99 -->
 
 Les crédits inscrits sur la ligne budgétaire FSIRH visent à assurer la réalisation des missions ci-dessous pour le CPF des agents publics :
 
@@ -3120,7 +3035,6 @@ Cette brique regroupe quatre activités (« Colloques et manifestations autres
 - la participation de la DGAFP à des salons grand public sur l’orientation, l’apprentissage, l’emploi ou la mobilité pour présenter les métiers de la fonction publique, les opportunités d’emploi et les voies de recrutement à des publics en recherche d’une alternance, d’un premier emploi ou en reconversion professionnelle (salon national Choisir le service public) ;
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Fonction publique Programme n° 148 Justification au premier euro PLF 2024 -->
 
 - des dépenses informatiques, notamment le développement, la maintenance, la tierce maintenance évolutive et le fonctionnement du portail de la fonction publique. La refonte du portail finalisée en 2023 implique des coûts plus importants pour la tierce maintenance évolutive ;
 
@@ -3147,7 +3061,6 @@ Le CISIRH contribue à la modernisation de la fonction « ressources humaines 
 Ces orientations sont également reprises dans le cadre du contrat d’objectifs et de moyens (COM) signé par le CISIRH et ses directions de rattachement et le secrétariat général des ministères économiques et financiers le 28 juillet 2022. La nouvelle instance de gouvernance du CISIRH, le comité de programmation, mise en place par ce COM, autour du directeur du service, réunit depuis septembre 2023 les représentants des trois directions de rattachement, le secrétariat général des MEF ainsi que trois DRH utilisateurs d’applications du CISIRH, en l’occurrence pour la période 2022-2024, les DRH des ministères chargés de l’Écologie, des Affaires Sociales et de l’Intérieur.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Fonction publique Programme n° 148 101 -->
 
 Le CISIRH présente à l’examen et la validation de ce nouveau comité, les nouveaux projets que ses partenaires souhaitent lui confier ou les évolutions importantes des applications déjà mises en production, qui nécessiteraient une réorientation des moyens alloués au service dans le cadre de la Loi de Finance.
 
@@ -3176,7 +3089,6 @@ Les moyens attribués en 2024 permettent la mise en œuvre des projets intermini
 - A cela s’est ajoutée la réforme de la protection sociale complémentaire (PSC) qui nécessite une importante évolution des SIRH et du concentrateur-traducteur pour transmettre les informations utiles aux organismes qui auront été choisis par les ministères au titre de la PSC.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Fonction publique Programme n° 148 Justification au premier euro PLF 2024 -->
 
 \3. En matière d’application numériques spécifiques :
 
@@ -3203,7 +3115,6 @@ Les travaux liés à ces applications, dont Estève, nécessiteront 3,1 M€ en
 \6. L’appui aux projets du CISIRH, ainsi que les activités support des missions du service (formations techniques, frais de publication des marchés, communication, assistance juridique, outils de pilotage) entraîneront une consommation prévisionnelle de 0,4 M€ en AE et 0,7 M€ en CP.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Fonction publique Programme n° 148 103 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -3240,7 +3151,6 @@ Les crédits alloués aux opérateurs sur le programme 148 s’élèvent à 47 
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Fonction publique Programme n° 148 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p104-t140 pages=104 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -3266,7 +3176,6 @@ Le plafond d’emplois 2024 des IRA s’élève à 651 ETPT contre 1 100 ET
 - d’une hausse de +5 ETPT du plafond d’emplois des IRA par rapport à 2023 (soit 646 ETPT en 2023 et 651 ETPT en 2024) car il intègre le schéma d’emplois positif des IRA (+10 ETP) pour 2024. Ces recrutements de personnels permanents permettront d’accompagner l’augmentation des effectifs des promotions à compter de 2025.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2024 Opérateurs Fonction publique Programme n° 148 105 -->
 
 ## Opérateurs
 
@@ -3305,7 +3214,6 @@ L’année 2024 permettra :
 - de poursuivre le renforcement de la convergence des actions entre IRA en passant notamment par la mise en place d’un système d’information commun aux cinq instituts ;
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Fonction publique Programme n° 148 Opérateurs PLF 2024 -->
 
 - de continuer de mettre en œuvre l’ensemble des préparations aux concours et des actions de formation continue susvisées, et de mettre en œuvre le dispositif « Passerelles » en réponse à la commande pluriannuelle du ministère de l’Éducation nationale, de la jeunesse et des sports.
 
@@ -3353,7 +3261,6 @@ Le plafond d’emploi 2024 s’élève à 651 ETPT, en hausse par rapport à l
 ##### MINISTRE CONCERNÉ : STANISLAS GUERINI, MINISTRE DE LA TRANSFORMATION ET DE LA FONCTION PUBLIQUES
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Conduite et pilotage de la transformation et de la fonction publiques Programme n° 368 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -3390,7 +3297,6 @@ La transformation numérique de la fonction RH, portée par le centre interminis
 ##### L’année 2024 sera clé dans la mise en œuvre de la feuille de route de la stratégie de transformation numérique de la fonction ressources humaines de l’État établie entre la DGAFP, les ministères et le CISIRH pour la période 2023-2027.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage de la transformation et de la fonction publiques Présentation stratégique Programme n° 368 109 -->
 
 Le CISIRH a anticipé sa prise en compte dans sa trajectoire de développement, de déploiement et d’exploitation de systèmes d’information RH. Les projets engagés et mis en production, dont les deux grands projets informatiques - l’outil interministériel de gestion des ressources humaines (RenoiRH) et la déclaration sociale nominative (DSN) - sont confortés pour les prochaines années. L’extension de périmètre auprès de nouveaux partenaires est déjà inscrite dans les calendriers de conception et de déploiement du service :
 
@@ -3421,14 +3327,12 @@ La DITP est en charge du déploiement du programme de transformation défini par
 La DITP conduit également des projets interministériels innovants en s’appuyant sur une offre de service adaptée et sur les ressources du « Lieu de la transformation publique », qui incarne la dynamique de transformation publique en se mettant au service des projets interministériels.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Conduite et pilotage de la transformation et de la fonction publiques Programme n° 368 Présentation stratégique PLF 2024 -->
 
 Dans la continuité des actions entreprises en 2023, les moyens humains dévolus à la DITP sont renforcés en 2024 pour constituer une capacité de conseil interne permettant aux administrations de tenir l’engagement de réduction de leurs dépenses de conseil, renforcer la capacité de pilotage des politiques prioritaires du gouvernement et poursuivre leur modernisation.
 
 Les indicateurs de performance du programme attachés à ces moyens sont ceux des programmes 349 et 148.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage de la transformation et de la fonction publiques Présentation des crédits et des dépenses fiscales Programme n° 368 111 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -3465,7 +3369,6 @@ Les indicateurs de performance du programme attachés à ces moyens sont ceux de
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Conduite et pilotage de la transformation et de la fonction publiques Programme n° 368 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p112-t227 pages=112 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -3500,7 +3403,6 @@ Les indicateurs de performance du programme attachés à ces moyens sont ceux de
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage de la transformation et de la fonction publiques Justification au premier euro Programme n° 368 113 -->
 
 ## Justification au premier euro
 
@@ -3541,7 +3443,6 @@ Le plafond d’emplois a été construit sur les hypothèses suivantes :
 - la création de 27 ETPT correspondant, compte tenu de la quotité de travail des agents et de leur durée de présence sur l’année civile, aux 48 créations en ETP du PLF 2024.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Conduite et pilotage de la transformation et de la fonction publiques Programme n° 368 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p114-t151 pages=114 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -3594,7 +3495,6 @@ Les autres entrées prévues, au nombre de 35, sont constituées de détachement
 Les dates moyennes d’entrées sont estimées comme intervenant au mois de juin pour l’ensemble des agents de catégories A+, A, B et C.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage de la transformation et de la fonction publiques Justification au premier euro Programme n° 368 115 -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -3651,7 +3551,6 @@ Le programme comprend 514 ETPT :
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Conduite et pilotage de la transformation et de la fonction publiques Programme n° 368 Justification au premier euro PLF 2024 -->
 
 Le recensement correspond au nombre d’apprentis relevant du T2 du ministère pour le programme donné au titre du recrutement pour l’année scolaire 2023-2024.
 
@@ -3713,7 +3612,6 @@ Il est prévu le versement de 0,29 M€ au titre de l’allocation de retour à
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage de la transformation et de la fonction publiques Justification au premier euro Programme n° 368 117 -->
 
 La ligne « Autres » de la rubrique « Débasage de dépenses au profil atypique – hors GIPA » à hauteur de -0,53 M€ comprend :
 
@@ -3753,7 +3651,6 @@ Les tableaux ci-dessus font état des estimations des coûts moyens d’entrées
 Les coûts liés aux rémunérations d’activité s’entendent hors charges patronales, hors CAS « Pensions » et hors prestations sociales.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Conduite et pilotage de la transformation et de la fonction publiques Programme n° 368 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p118-t136 pages=118 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -3793,7 +3690,6 @@ Les coûts liés aux rémunérations d’activité s’entendent hors charges pa
 L’action sociale ministérielle (aide aux familles, logement, restauration, secours, etc.) est portée par le secrétariat général du ministère de l’économie, des finances et de la souveraineté industrielle et numérique. Les principaux dispositifs, montants et bénéficiaires sont présentés dans la JPE du programme 218 « Conduite et pilotage des politiques économiques et financières ».
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage de la transformation et de la fonction publiques Justification au premier euro Programme n° 368 119 -->
 
 ### Dépenses pluriannuelles
 
@@ -3829,7 +3725,6 @@ Totaux 0 0 0 0
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Conduite et pilotage de la transformation et de la fonction publiques Programme n° 368 Justification au premier euro PLF 2024 -->
 
 ### Justification par action
 
@@ -3886,7 +3781,6 @@ Cette action regroupe les moyens affectés :
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage de la transformation et de la fonction publiques Justification au premier euro Programme n° 368 121 -->
 
 <!-- tableau id=p121-t140 pages=121 -->
 - **Titre** : EFFECTIFS

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: P.L.F. 2008 Voies et Moyens II 1 -->
 
 <!-- tableau id=p001-t155 pages=1 -->
 - **Titre** : Table des matières
@@ -42,12 +41,10 @@ errata: []
 Le contrôle fiscal 275
 
 <!-- p. 3 -->
-<!-- entete-page: P.L.F. 2008 Voies et Moyens II 3 -->
 
 # Les dépenses fiscales
 
 <!-- p. 5 -->
-<!-- entete-page: P.L.F. 2008 Voies et Moyens II 5 -->
 
 En application de l'article 32 de la loi de finances pour 1980, les dépenses fiscales sont publiées chaque année dans le fascicule budgétaire des « Voies et moyens » annexé au projet de loi de finances. Ce document destiné au Parlement et à l'ensemble des citoyens indique la nature et le coût des dispositions dérogatoires en matière fiscale qui impliquent un coût pour le budget de l'État. Le présent fascicule recense les dépenses fiscales et comporte : ¾ une présentation générale ; ¾ une liste des dépenses fiscales par nature d'impôt ; ¾ un regroupement synthétique des dépenses fiscales :
 
@@ -56,7 +53,6 @@ En application de l'article 32 de la loi de finances pour 1980, les dépenses fi
 - par catégorie de bénéficiaires : ménages et/ou entreprises
 
 <!-- p. 6 -->
-<!-- entete-page: P.L.F. 2008 6 -->
 
 ## 1. Présentation générale
 
@@ -75,7 +71,6 @@ Les dépenses fiscales s’analysent comme « des dispositions législatives ou 
 La notion de dépense fiscale doit être distinguée de celles de « remboursements et dégrèvements » et de « dépenses en atténuation de recette ». Alors que la première renvoie à un écart de la norme fiscale, les secondes portent sur des modalités de recouvrement de l’impôt. A titre d’exemple, la dépense fiscale « Prime pour l’emploi », qui constitue un crédit d’impôt, se traduit pour une part par une minoration des recettes d’IR au regard de la quotité d’impôt qui aurait résulté de l’application de la norme. Cette minoration n’est pas retracée par la comptabilité budgétaire. La PPE donne lieu d’autre part, pour la part de crédit d’impôt excédant l’impôt effectivement dû, à un remboursement en numéraire au profit de contribuables. Seul ce remboursement, à l’instar de l’ensemble des remboursements et dégrèvements sur impôts d’État, constitue une « dépense en atténuation de recette » imputée sur les recettes fiscales brutes de l’État. Le coût de la dépense fiscale constitue la somme de ces deux composantes.
 
 <!-- p. 7 -->
-<!-- entete-page: P.L.F. 2008 Voies et Moyens II 7 -->
 
 ### La mise à jour de la liste des dépenses fiscales
 
@@ -104,7 +99,6 @@ Un travail permanent est effectué pour fiabiliser les chiffrages des dépenses.
 Depuis le PLF 2006, le nombre de bénéficiaires des dépenses est indiqué au regard des mesures chaque fois qu’il est connu. Dans le cas contraire, l’abréviation « nd » (« non déterminé ») est mentionnée. S’agissant des dépenses fiscales en matière de TVA, les nombres indiqués concernent les entreprises bénéficiaires des dispositifs.
 
 <!-- p. 8 -->
-<!-- entete-page: P.L.F. 2008 8 -->
 
 #### 10. Les années de création et de dernière modification substantielle des dépenses fiscales
 
@@ -121,7 +115,6 @@ Les précisions apportées sont les mêmes que celles introduites pour les dépe
 S’agissant des mesures compensées, les coûts indiqués correspondent aux montants des allocations compensatrices versées par l'État.
 
 <!-- p. 9 -->
-<!-- entete-page: P.L.F. 2008 Voies et Moyens II 9 -->
 
 ### La présentation des dépenses fiscales
 
@@ -164,7 +157,6 @@ Préparation et emploi des forces
 Développement des entreprises, des services et de l'activité touristique
 
 <!-- p. 10 -->
-<!-- entete-page: P.L.F. 2008 10 -->
 
 #### Direction de l’action du Gouvernement
 
@@ -227,7 +219,6 @@ Gendarmerie nationale
 Coordination des moyens de secours Intervention des services opérationnels
 
 <!-- p. 11 -->
-<!-- entete-page: P.L.F. 2008 Voies et Moyens II 11 -->
 
 #### Sécurité sanitaire
 
@@ -262,7 +253,6 @@ France Télévisions ARTE-France Radio France Radio France Internationale Instit
 Industries cinématographiques Industries audiovisuelles
 
 <!-- p. 12 -->
-<!-- entete-page: P.L.F. 2008 12 -->
 
 #### 13. La codification des dépenses fiscales
 
@@ -932,15 +922,12 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: P.L.F. 2008 Voies et Moyens II 25 -->
 
 <!-- p. 27 -->
-<!-- entete-page: Voies et moyens II 27 -->
 
 # Dépenses fiscales classées par nature d'impôt
 
 <!-- p. 29 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 29 -->
 
 <!-- tableau id=p029-t139 pages=29 -->
 - **Titre** : Classement des dépenses fiscales par nature d'impôt
@@ -980,7 +967,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: P.L.F 30 2008 -->
 
 <!-- tableau id=p030-t139 pages=30 -->
 - **Titre** : Classement des dépenses fiscales par nature d'impôt
@@ -1018,8 +1004,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 31 -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ## Impôt sur le revenu
 
@@ -1094,9 +1078,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 32 -->
-<!-- entete-page: P.L.F 2008 32 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 10 01 06 Déduction des souscriptions en numéraire au capital de sociétés anonymes agréées ayant pour seule activité le financement d'oeuvres cinématographiques ou audiovisuelles
 
@@ -1166,9 +1147,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 33 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 33 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 10 01 11 Déduction des investissements productifs réalisés dans les départements, territoires et collectivités territoriales d'outre-mer
 
@@ -1237,9 +1215,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 34 -->
-<!-- entete-page: P.L.F 2008 34 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 #### Abattements
 
@@ -1288,9 +1263,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 35 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 35 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 #### Calcul de l'impôt
 
@@ -1363,9 +1335,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 36 -->
-<!-- entete-page: P.L.F 2008 36 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 11 01 07 Maintien du quotient conjugal pour les contribuables veufs ayant des enfants à charge
 
@@ -1435,9 +1404,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 37 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 37 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 #### Réductions d'impôt
 
@@ -1510,9 +1476,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 38 -->
-<!-- entete-page: P.L.F 2008 38 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 11 02 05 Réduction d'impôt au titre des primes des contrats de rente survie et des contrats d'épargne handicap
 
@@ -1582,9 +1545,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 39 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 39 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 11 02 13 Réduction d'impôt au titre des frais de dépendance et d'hébergement pour les personnes dépendantes accueillies en établissement spécialisé
 
@@ -1655,9 +1615,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 40 -->
-<!-- entete-page: P.L.F 2008 40 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 11 02 16 Réduction d'impôt au titre de l'ensemble des souscriptions en numéraire au capital initial ou aux augmentations de capital de sociétés
 
@@ -1726,9 +1683,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 41 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 41 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 11 02 22 Crédit d'impôt pour dépenses d'équipements de l'habitation principale en faveur des économies d'énergie et du développement durable
 
@@ -1798,9 +1752,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 42 -->
-<!-- entete-page: P.L.F 2008 42 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 11 02 25 Crédit d'impôt pour dépenses d'acquisition d'un véhicule fonctionnant au moyen du gaz de pétrole liquéfié (GPL) ou de gaz naturel véhicule (GNV) ou de l'énergie électrique, ou pour dépenses de transformation d'un véhicule de moins de trois ans destinées à permettre son fonctionnement au moyen du GPL
 
@@ -1869,9 +1820,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 43 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 43 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 11 02 28 Réduction d'impôt au titre de la souscription de parts de fonds d'investissement de proximité (FIP)
 
@@ -1940,9 +1888,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 44 -->
-<!-- entete-page: P.L.F 2008 44 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 11 02 31 Réduction d'impôt au titre des intérêts payés en 2004 et 2005 au titre de prêts à la consommation conclus entre le 1er mai 2004 et le 31 mai 2005
 
@@ -2012,9 +1957,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 45 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 45 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 11 02 34 Crédit d'impôt prime d'assurance contre les impayés de loyers
 
@@ -2084,9 +2026,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 46 -->
-<!-- entete-page: P.L.F 2008 46 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 11 02 37 Crédit d'impôt en cas de déménagement pour reprise d'une activité salariée
 
@@ -2155,9 +2094,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 47 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 47 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 11 02 40 Crédit d'impôt au titre des dépenses engagées par les exploitants agricoles pour assurer leur remplacement
 
@@ -2227,9 +2163,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 48 -->
-<!-- entete-page: P.L.F 2008 48 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 11 02 43 Réduction d'impôt sur le revenu au titre des investissements dans les résidences hôtelières à vocation sociale
 
@@ -2301,9 +2234,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 49 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 49 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 11 02 46 Crédit d'impôt au titre de l'emploi d'un salarié à domicile pour les contribuables exerçant une activité professionnelle ou demandeurs d'emploi depuis au moins trois mois
 
@@ -2374,9 +2304,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 50 -->
-<!-- entete-page: P.L.F 2008 50 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 11 03 07 Imposition des salaires ou des bénéfices des écrivains, des artistes et des sportifs selon une moyenne triennale ou quinquennale
 
@@ -2399,9 +2326,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 51 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 51 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 #### Traitements, salaires, pensions et rentes viagères
 
@@ -2474,9 +2398,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 52 -->
-<!-- entete-page: P.L.F 2008 52 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 12 01 09 Exonération du salaire des apprentis
 
@@ -2547,9 +2468,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 53 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 53 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 12 01 12 Exonération de la contribution patronale au financement des chèques vacances
 
@@ -2619,9 +2537,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 54 -->
-<!-- entete-page: P.L.F 2008 54 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 12 01 15 Exonération des indemnités de départ en retraite ou en préretraite
 
@@ -2690,9 +2605,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 55 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 55 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 12 01 21 Exonération des primes et indemnités versées par l'Etat aux agents publics et aux salariés dans le cadre de la délocalisation
 
@@ -2761,9 +2673,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 56 -->
-<!-- entete-page: P.L.F 2008 56 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 12 01 26 Exonération de la retraite du combattant, des pensions militaires d'invalidité, des retraites mutuelles servies aux anciens combattants et aux victimes de guerre et de l'allocation de reconnaissance servie aux anciens membres des formations supplétives de l'armée française en Algérie (harkis) et à leurs veuves
 
@@ -2833,9 +2742,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 57 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 57 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 12 01 29 Exonération de l'aide financière versée par l'Etat aux créateurs ou repreneurs d'entreprises (prime EDEN)
 
@@ -2905,9 +2811,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 58 -->
-<!-- entete-page: P.L.F 2008 58 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 12 01 32 Exonération des salaires perçus par les jeunes exerçant une activité pendant leurs congés scolaires ou universitaires
 
@@ -2977,9 +2880,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 59 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 59 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 12 01 35 Exonération des indemnités de départ volontaire versées aux salariés dans le cadre d’un accord de gestion prévisionnelle des emplois et des compétences (GPEC)
 
@@ -3049,9 +2949,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 60 -->
-<!-- entete-page: P.L.F 2008 60 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 12 02 02 Exonération des prestations familiales, de l'allocation aux adultes handicapés ou des pensions d'orphelin, de l'aide à la famille pour l'emploi d'une assistante maternelle agréée, de l'allocation de garde d'enfant à domicile, et, depuis le 1er janvier 2004, la prestation d'accueil du jeune enfant
 
@@ -3121,9 +3018,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 61 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 61 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 12 02 05 Exonération de l'allocation personnalisée d'autonomie (APA)
 
@@ -3192,9 +3086,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 62 -->
-<!-- entete-page: P.L.F 2008 62 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 12 02 08 Exonération d'impôt sur le revenu de l'aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d'origine
 
@@ -3265,9 +3156,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 63 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 63 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 12 03 07 Déduction des intérêts d'emprunt contractés par les salariés dans le cadre du rachat de leur entreprise
 
@@ -3340,9 +3228,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 64 -->
-<!-- entete-page: P.L.F 2008 64 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 12 05 03 Application du régime fiscal des plus-values de cession de valeurs mobilières aux gains sur options de souscription ou d'achat d'actions levées depuis le 1er janvier 1990
 
@@ -3409,9 +3294,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 65 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 65 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 12 05 06 Imposition au taux forfaitaire de 30 % de l'avantage (« gain d'acquisition ») résultant de l'attribution d'actions gratuites : Dispositif BALLADUR
 
@@ -3479,9 +3361,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 66 -->
-<!-- entete-page: P.L.F 2008 66 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 #### Revenus fonciers
 
@@ -3555,9 +3434,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 67 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 67 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 13 02 04 Déduction dégressive sur les revenus des logements neufs loués à usage d'habitation principale (sous conditions de loyer et de ressources du locataire à compter du 01/01/1999) : Dispositif PERISSOL
 
@@ -3626,9 +3502,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 68 -->
-<!-- entete-page: P.L.F 2008 68 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 13 02 07 Déduction des dépenses spécifiques exposées dans les secteurs sauvegardés et les zones de protection du patrimoine architectural, urbain et paysager, et imputation sur le revenu global sans limitation de montant du déficit foncier résultant de l'ensemble des charges, à l'exclusion des intérêts d'emprunt : Dispositif MALRAUX
 
@@ -3697,9 +3570,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 69 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 69 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 13 02 11 Déduction sur les revenus des logements loués à usage d'habitation principale dans les zones de revitalisation rurale : Dispositif ROBIEN ZRR
 
@@ -3766,9 +3636,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 70 -->
-<!-- entete-page: P.L.F 2008 70 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 13 02 14 Déduction spécifique sur les revenus des logements neufs à usage d'habitation principale (sous conditions de loyer et de ressources du locataire) : Dispositif BORLOO populaire
 
@@ -3837,9 +3704,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 71 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 71 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 #### Régimes spéciaux d'imposition
 
@@ -3886,9 +3750,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 72 -->
-<!-- entete-page: P.L.F 2008 72 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 #### Revenus de capitaux mobiliers
 
@@ -3961,9 +3822,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 73 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 73 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 14 01 04 Exonération des intérêts des CODEVI puis des livrets de développement durable
 
@@ -4033,9 +3891,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 74 -->
-<!-- entete-page: P.L.F 2008 74 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 14 01 07 Exonération des lots d'obligations et primes de remboursement attachées à des emprunts négociables émis avant le 1er janvier 1992
 
@@ -4102,9 +3957,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 75 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 75 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 14 01 13 Exonération de retenue à la source pour les dividendes et autres produits distribués par les sociétés immobilières d'investissement et par les sociétés immobilières de gestion
 
@@ -4173,9 +4025,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 76 -->
-<!-- entete-page: P.L.F 2008 76 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 14 01 20 Exonération des produits attachés à certains contrats d'assurance investis en actions
 
@@ -4240,9 +4089,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 77 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 77 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 14 01 23 Exonération des produits des plans d'épargne populaire
 
@@ -4311,9 +4157,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 78 -->
-<!-- entete-page: P.L.F 2008 78 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 #### Abattements
 
@@ -4384,9 +4227,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 79 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 79 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 #### Dispositions diverses
 
@@ -4456,9 +4296,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 80 -->
-<!-- entete-page: P.L.F 2008 80 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 #### Plus-values des particuliers
 
@@ -4531,9 +4368,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 81 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 81 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 15 01 19 Exonération des plus-values immobilières réalisées à l'occasion des cessions d'immeubles au profit des collectivités territoriales en vue de leur cession par celles-ci à des organismes de logements sociaux
 
@@ -4604,9 +4438,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 82 -->
-<!-- entete-page: P.L.F 2008 82 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 #### Plus-values réalisées lors de la cession de biens meubles, de droits sociaux ou gains de cession de valeurs mobilières : Modalités de calcul
 
@@ -4678,9 +4509,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 83 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 83 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 15 05 15 Abattement pour durée de détention applicable aux cessions de titres ou droits par les dirigeants de PME partant à la retraite
 
@@ -4750,9 +4578,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 84 -->
-<!-- entete-page: P.L.F 2008 84 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 15 07 02 Exonération des gains réalisés lorsque le montant annuel des cessions ne dépasse pas un certain montant
 
@@ -4837,9 +4662,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 85 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 85 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 15 07 07 Exonération des gains de cessions de valeurs mobilières et des profits réalisés par les non-résidents sur les marchés à terme et d'options négociables, sur les bons d'option et sur les parts de fonds communs d'intervention sur les marchés à terme
 
@@ -4904,9 +4726,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 86 -->
-<!-- entete-page: P.L.F 2008 86 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 15 07 10 Exonération, sous certaines conditions, des gains nets réalisés lors des cessions à titre onéreux de titres de sociétés de capital-risque (SCR)
 
@@ -4951,9 +4770,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 87 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 87 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 #### Bénéfices non commerciaux
 
@@ -5021,9 +4837,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 88 -->
-<!-- entete-page: P.L.F 2008 88 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 #### Exonérations
 
@@ -5092,9 +4905,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 89 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 89 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 16 02 05 Exonération, dans la limite de 14,5% d'un plafond révisable chaque année, des sommes perçues par les arbitres et juges sportifs
 
@@ -5165,9 +4975,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 90 -->
-<!-- entete-page: P.L.F 2008 90 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 16 03 03 Déduction des dépenses exposées par les sportifs en vue de l'obtention d'un diplôme ou d'une qualification pour leur insertion ou conversion professionnelle
 
@@ -5233,9 +5040,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 91 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 91 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 16 04 06 Abattement de 50% sur le bénéfice imposable des jeunes artistes de la création plastique
 
@@ -5260,9 +5064,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 92 -->
-<!-- entete-page: P.L.F 2008 92 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 #### Bénéfices agricoles
 
@@ -5338,9 +5139,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 93 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 93 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 #### Abattements
 
@@ -5413,9 +5211,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 94 -->
-<!-- entete-page: P.L.F 2008 94 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 #### Exonérations
 
@@ -5442,9 +5237,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 95 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 95 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 #### Bénéfices industriels et commerciaux
 
@@ -5513,9 +5305,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 96 -->
-<!-- entete-page: P.L.F 2008 96 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 #### Dispositions diverses
 
@@ -5588,9 +5377,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 97 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 97 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 18 03 07 Provision pour dépenses de mise en conformité en matière de sécurité alimentaire et pour mise aux normes dans les hôtels, cafés et restaurants
 
@@ -5639,9 +5425,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 98 -->
-<!-- entete-page: P.L.F 2008 98 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 #### Dispositions communes aux bénéfices industriels et commerciaux, bénéfices agricoles et bénéfices non commerciaux
 
@@ -5695,9 +5478,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 99 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 99 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 19 02 04 Exonération totale ou partielle des plus-values réalisées par les entreprises dont les recettes n'excèdent pas 350 000 € s'il s'agit d'entreprises d'achat-revente, de restauration et fourniture de logement, ou d'entreprises agricoles, et 126 000 € s'il s'agit d'autres entreprises ou de titulaires de bénéfices non commerciaux
 
@@ -5764,9 +5544,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 100 -->
-<!-- entete-page: P.L.F 2008 100 -->
-<!-- entete-page: Impôt sur le revenu -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 19 02 07 Taxation réduite des plus-values professionnelles à long terme et de certains produits de la propriété industrielle
 
@@ -5836,8 +5613,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 101 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 101 -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ## Impôt sur le revenu et impôt sur les sociétés
 
@@ -5911,9 +5686,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 102 -->
-<!-- entete-page: P.L.F 2008 102 -->
-<!-- entete-page: Impôt sur le revenu et impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 20 02 06 Amortissement exceptionnel des immeubles à usage industriel ou commercial construits dans les zones de revitalisation rurale ou de redynamisation urbaine, ainsi que des travaux de rénovation réalisés dans ces immeubles
 
@@ -5983,9 +5755,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 103 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 103 -->
-<!-- entete-page: Impôt sur le revenu et impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 20 02 13 Amortissement exceptionnel des immeubles et des investissements destinés à l'épuration des eaux industrielles et à la lutte contre la pollution atmosphérique
 
@@ -6056,9 +5825,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 104 -->
-<!-- entete-page: P.L.F 2008 104 -->
-<!-- entete-page: Impôt sur le revenu et impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 #### Dispositions diverses
 
@@ -6127,9 +5893,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 105 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 105 -->
-<!-- entete-page: Impôt sur le revenu et impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 20 03 04 Exonération plafonnée à 61 000 € de bénéfice pour les entreprises qui exercent des activités en Corse
 
@@ -6194,9 +5957,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 106 -->
-<!-- entete-page: P.L.F 2008 106 -->
-<!-- entete-page: Impôt sur le revenu et impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 20 03 07 Application du taux réduit d'imposition aux répartitionsd'actifs effectuées pour certains fonds communs de placement à risques (FCPR)
 
@@ -6265,9 +6025,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 107 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 107 -->
-<!-- entete-page: Impôt sur le revenu et impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 #### Dispositions communes à l'impôt sur le revenu (bénéfices industriels et commerciaux, bénéfices agricoles et bénéfices non commerciaux) et à l'impôt sur les sociétés
 
@@ -6339,9 +6096,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 108 -->
-<!-- entete-page: P.L.F 2008 108 -->
-<!-- entete-page: Impôt sur le revenu et impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 21 01 09 Amortissement exceptionnel des terminaux permettant l'accès à l'internet haut débit par satellite acquis entre le 1er janvier 2004 et le 31 décembre 2006
 
@@ -6413,9 +6167,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 109 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 109 -->
-<!-- entete-page: Impôt sur le revenu et impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 21 03 03 Crédit d'impôt en faveur de la formation
 
@@ -6483,9 +6234,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 110 -->
-<!-- entete-page: P.L.F 2008 110 -->
-<!-- entete-page: Impôt sur le revenu et impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 21 03 06 Réduction de l'impôt au titre des sommes consacrées par les entreprises à l'achat d'un trésor national
 
@@ -6553,9 +6301,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 111 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 111 -->
-<!-- entete-page: Impôt sur le revenu et impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 21 03 09 Réduction d'impôt au titre des dons faits par les entreprises à des œuvres ou organismes d'intérêt général
 
@@ -6625,9 +6370,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 112 -->
-<!-- entete-page: P.L.F 2008 112 -->
-<!-- entete-page: Impôt sur le revenu et impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 21 03 13 Crédit d'impôt au titre d'une avance remboursable ne portant pas intérêt
 
@@ -6696,9 +6438,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 113 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 113 -->
-<!-- entete-page: Impôt sur le revenu et impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 21 03 16 Crédit d'impôt en faveur des entreprises agricoles utilisant le mode de production biologique
 
@@ -6767,9 +6506,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 114 -->
-<!-- entete-page: P.L.F 2008 114 -->
-<!-- entete-page: Impôt sur le revenu et impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 21 03 19 Exonération des plus-values professionnelles réalisées à l'occasion de la transmission d'une entreprise individuelle ou d'une branche complète d'activité
 
@@ -6794,9 +6530,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 115 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 115 -->
-<!-- entete-page: Impôt sur le revenu et impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 #### Dispositions communes à l'impôt sur le revenu (bénéfices industriels et commerciaux et bénéfices non commerciaux) et à l'impôt sur les sociétés
 
@@ -6848,9 +6581,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 116 -->
-<!-- entete-page: P.L.F 2008 116 -->
-<!-- entete-page: Impôt sur le revenu et impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 #### Plus-values
 
@@ -6902,9 +6632,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 117 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 117 -->
-<!-- entete-page: Impôt sur le revenu et impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 #### Dispositions communes à l'impôt sur le revenu (bénéfices industriels et commerciaux) et à l'impôt sur les sociétés
 
@@ -6977,9 +6704,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 118 -->
-<!-- entete-page: P.L.F 2008 118 -->
-<!-- entete-page: Impôt sur le revenu et impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 23 02 03 Crédit d'impôt en faveur des maîtres-restaurateurs
 
@@ -7051,9 +6775,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 119 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 119 -->
-<!-- entete-page: Impôt sur le revenu et impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 23 03 04 Amortissement exceptionnel pour dépenses de mise aux normes dans les hôtels, cafés et restaurants
 
@@ -7129,9 +6850,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 120 -->
-<!-- entete-page: P.L.F 2008 120 -->
-<!-- entete-page: Impôt sur le revenu et impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 23 04 05 Provision pour reconstitution des gisements de substances minérales solides
 
@@ -7203,9 +6921,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 121 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 121 -->
-<!-- entete-page: Impôt sur le revenu et impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 23 04 10 Provision pour charges exceptionnelles ou pour risques afférents aux opérations d'assurance crédit des entreprises d'assurance et de réassurance
 
@@ -7275,9 +6990,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 122 -->
-<!-- entete-page: P.L.F 2008 122 -->
-<!-- entete-page: Impôt sur le revenu et impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 23 05 03 Etalement sur 10 ans des plus-values à court terme réalisées à l'occasion d'opérations de reconversion
 
@@ -7343,9 +7055,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 123 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 123 -->
-<!-- entete-page: Impôt sur le revenu et impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 23 05 07 Taxation au taux réduit de 6 % libératoire de l'impôt sur le revenu, ou de 8 % libératoire de l'impôt sur les sociétés, des plus-values réalisées à l'occasion d'apports à un groupement forestier
 
@@ -7416,9 +7125,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 124 -->
-<!-- entete-page: P.L.F 2008 124 -->
-<!-- entete-page: Impôt sur le revenu et impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 23 06 02 Exonération totale ou partielle des bénéfices réalisés par les entreprises nouvelles qui se créent entre le 1er janvier 1995 et le 31 décembre 2009 dans les zones prioritaires d'aménagement du territoire
 
@@ -7486,9 +7192,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 125 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 125 -->
-<!-- entete-page: Impôt sur le revenu et impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 #### Contribution représentative du droit de bail et contribution sur les revenus locatifs
 
@@ -7515,8 +7218,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 126 -->
-<!-- entete-page: P.L.F 2008 126 -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ## Impôt sur les sociétés
 
@@ -7587,9 +7288,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 127 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 127 -->
-<!-- entete-page: Impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 30 01 05 Exonération des sociétés de développement régional pour la partie des bénéfices provenant des produits nets de leur portefeuille ou des plus-values qu'elles réalisent sur la vente des titres ou parts sociales faisant partie de ce portefeuille
 
@@ -7656,9 +7354,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 128 -->
-<!-- entete-page: P.L.F 2008 128 -->
-<!-- entete-page: Impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 30 01 10 Exonération des unions d'économie sociale
 
@@ -7727,9 +7422,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 129 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 129 -->
-<!-- entete-page: Impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 30 02 02 Exonération des produits retirés par les sociétés immobilières d'investissement de leurs participations dans des sociétés civiles constituées en vue de la construction et de la gestion d'immeubles affectés à l'habitation
 
@@ -7794,9 +7486,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 130 -->
-<!-- entete-page: P.L.F 2008 130 -->
-<!-- entete-page: Impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 30 02 05 Exonération des établissements publics et des sociétés d'économie mixte chargés de l'aménagement par une convention contractée, en application du deuxième alinéa de l'article L. 300-4 du code de l'urbanisme ainsi que des sociétés d'habitations à loyer modéré régies par l'article L. 411-2 du code de la construction et de l'habitation, pour les résultats provenant des opérations réalisées dans le cadre d'une zone d'aménagement concerté
 
@@ -7863,9 +7552,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 131 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 131 -->
-<!-- entete-page: Impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 30 02 08 Exonération des établissements publics de recherche, des établissements publics d'enseignement supérieur, des personnes morales créées pour la gestion d'un pôle de recherche et d'enseignement supérieur et des fondations d'utilité publique du secteur de la recherche pour leurs revenus tirés d'activités relevant d'une mission de service public
 
@@ -7936,9 +7622,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 132 -->
-<!-- entete-page: P.L.F 2008 132 -->
-<!-- entete-page: Impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 30 03 03 Exonération, sur agrément, des bénéfices réinvestis dans l'entreprise pour les sociétés de recherche et d'exploitation minière dans les départements d'outre-mer
 
@@ -7963,9 +7646,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 133 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 133 -->
-<!-- entete-page: Impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 #### Provisions et amortissements
 
@@ -8021,9 +7701,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 134 -->
-<!-- entete-page: P.L.F 2008 134 -->
-<!-- entete-page: Impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 31 02 02 Amortissement exceptionnel égal à 50 % du montant des sommes versées pour la souscription au capital des sociétés agréées pour le financement de la pêche artisanale (SOFIPECHE)
 
@@ -8095,9 +7772,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 135 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 135 -->
-<!-- entete-page: Impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 31 02 05 Amortissement exceptionnel égal à 25 % du montant des sommes versées pour la souscription au capital des sociétés d'investissement régional et des sociétés d'investissement pour le développement rural
 
@@ -8123,9 +7797,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 136 -->
-<!-- entete-page: P.L.F 2008 136 -->
-<!-- entete-page: Impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 #### Modalités particulières d'imposition
 
@@ -8198,9 +7869,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 137 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 137 -->
-<!-- entete-page: Impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 32 01 06 Franchise et décote applicables à l'impôt dû par les organismes sans but lucratif
 
@@ -8270,9 +7938,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 138 -->
-<!-- entete-page: P.L.F 2008 138 -->
-<!-- entete-page: Impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 32 01 09 Crédit d'impôt à la société créée par les membres du personnel d'une entreprise soumise à l'impôt sur les sociétés, pour reprendre le capital de cette dernière afin d'en assurer la direction. Ces dispositions s'appliquent aux rachats effectués avant le 31 décembre 1991
 
@@ -8341,9 +8006,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 139 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 139 -->
-<!-- entete-page: Impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 32 01 15 Non-assujetissement à l'impôt sur les sociétés des résultats des activités des associations conventionnées (art L 322-4-16-3 du code du travail) et des associations agréées de services aux personnes (art L 129-1 du code du travail) et taxation au taux réduit des revenus de leur patrimoine foncier, agricole et mobilier
 
@@ -8412,9 +8074,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 140 -->
-<!-- entete-page: P.L.F 2008 140 -->
-<!-- entete-page: Impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 32 01 19 Détermination du résultat imposable des entreprises de transport maritime en fonction du tonnage de leurs navires
 
@@ -8484,9 +8143,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 141 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 141 -->
-<!-- entete-page: Impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 32 01 22 Déduction pour les groupements d'employeurs des sommes inscrites à un compte d'affectation spéciale et destinées à couvrir leur responsabilité solidaire pour le paiement des dettes salariales
 
@@ -8555,9 +8211,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 142 -->
-<!-- entete-page: P.L.F 2008 142 -->
-<!-- entete-page: Impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 32 01 25 Imposition au taux réduit de 16,5 % de la plus-value réalisée lors de la cession de biens immobiliers bâtis ou non bâtis à des bailleurs sociaux réalisée avant le 31 décembre 2008
 
@@ -8626,9 +8279,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 143 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 143 -->
-<!-- entete-page: Impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 32 01 28 Crédit d'impôt pour la production phonographique
 
@@ -8698,9 +8348,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 144 -->
-<!-- entete-page: P.L.F 2008 144 -->
-<!-- entete-page: Impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 32 01 31 Réduction d'impôt en faveur des sociétés de presse
 
@@ -8770,9 +8417,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 145 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 145 -->
-<!-- entete-page: Impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 32 01 34 Crédit d'impôt pour le rachat des entreprises par les salariés
 
@@ -8842,9 +8486,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 146 -->
-<!-- entete-page: P.L.F 2008 146 -->
-<!-- entete-page: Impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 #### Régimes spéciaux
 
@@ -8871,9 +8512,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 147 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 147 -->
-<!-- entete-page: Impôt sur les sociétés -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 #### Dispositions relatives à la contribution sur les revenus locatifs
 
@@ -8900,8 +8538,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 148 -->
-<!-- entete-page: P.L.F 2008 148 -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ## Autres impôts directs
 
@@ -8974,9 +8610,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 149 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 149 -->
-<!-- entete-page: Autres impôts directs -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 40 01 09 Exonération des objets d'antiquité, d'art ou de collection, des droits de propriété littéraire et artistique et des droits de propriété industrielle pour leur inventeur
 
@@ -9043,9 +8676,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 150 -->
-<!-- entete-page: P.L.F 2008 150 -->
-<!-- entete-page: Autres impôts directs -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 40 01 12 Exonération partielle des titres détenus par les salariés et mandataires sociaux
 
@@ -9115,9 +8745,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 151 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 151 -->
-<!-- entete-page: Autres impôts directs -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 40 02 03 Réduction d'impôt au titre de certains dons
 
@@ -9166,9 +8793,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 152 -->
-<!-- entete-page: P.L.F 2008 152 -->
-<!-- entete-page: Autres impôts directs -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 #### Taxe sur les salaires
 
@@ -9221,9 +8845,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 153 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 153 -->
-<!-- entete-page: Autres impôts directs -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 41 01 03 Exonération de certains employeurs agricoles
 
@@ -9293,9 +8914,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 154 -->
-<!-- entete-page: P.L.F 2008 154 -->
-<!-- entete-page: Autres impôts directs -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 41 01 08 Exonération de taxe sur les salaires de l'aide versée, soit par le comité d'entreprise soit directement par l'entreprise à défaut de celui-ci, pour les emplois de service aux particuliers
 
@@ -9364,9 +8982,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 155 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 155 -->
-<!-- entete-page: Autres impôts directs -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 41 01 11 Exonération partielle de la prise en charge par l'employeur des frais de transport entre le domicile et le lieu de travail
 
@@ -9433,9 +9048,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 156 -->
-<!-- entete-page: P.L.F 2008 156 -->
-<!-- entete-page: Autres impôts directs -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 41 01 14 Exonération des établissements d'enseignement supérieurs visés au livre VII du code de l'éducation qui organisent des formations conduisant à la délivrance au nom de l'Etat d'un diplôme sanctionnant cinq années d'étude après le baccalauréat
 
@@ -9485,9 +9097,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 157 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 157 -->
-<!-- entete-page: Autres impôts directs -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 #### Imposition forfaitaire annuelle
 
@@ -9558,9 +9167,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 158 -->
-<!-- entete-page: P.L.F 2008 158 -->
-<!-- entete-page: Autres impôts directs -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 #### Retenues à la source
 
@@ -9587,8 +9193,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 159 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 159 -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ## Droits d'enregistrement et de timbre
 
@@ -9639,9 +9243,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 160 -->
-<!-- entete-page: P.L.F 2008 160 -->
-<!-- entete-page: Droits d'enregistrement et de timbre -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 #### Dispositions communes aux mutations à titre gratuit et à titre onéreux
 
@@ -9668,9 +9269,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 161 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 161 -->
-<!-- entete-page: Droits d'enregistrement et de timbre -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 #### Mutations à titre gratuit
 
@@ -9740,9 +9338,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 162 -->
-<!-- entete-page: P.L.F 2008 162 -->
-<!-- entete-page: Droits d'enregistrement et de timbre -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 52 01 08 Exonération de droits de mutation pour les successions des victimes d'opérations militaires ou d'actes de terrorisme
 
@@ -9809,9 +9404,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 163 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 163 -->
-<!-- entete-page: Droits d'enregistrement et de timbre -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 52 01 11 Exonération des dons et legs consentis à des associations d'utilité publique de protection de l'environnement et de la défense des animaux
 
@@ -9881,9 +9473,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 164 -->
-<!-- entete-page: P.L.F 2008 164 -->
-<!-- entete-page: Droits d'enregistrement et de timbre -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 52 01 15 Exonération totale des dons de sommes d'argent dans la limite de 30 000 € consentis au profit d'un enfant ou d'un petit enfant entre le 1er juin 2004 et le 31 décembre 2005
 
@@ -9952,9 +9541,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 165 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 165 -->
-<!-- entete-page: Droits d'enregistrement et de timbre -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 52 01 18 Exonération, sous certaines conditions, de droits de mutation à titre gratuit, à concurrence des trois quarts de leur montant, en faveur des successions et donations intéressant les propriétés non bâties qui ne sont pas de nature de bois et forêts et situées dans les sites NATURA 2000, les zones centrales des parcs nationaux, les réserves naturelles, les sites classés et les espaces naturels remarquables du littoral
 
@@ -10021,9 +9607,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 166 -->
-<!-- entete-page: P.L.F 2008 166 -->
-<!-- entete-page: Droits d'enregistrement et de timbre -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 52 01 21 Exonération au bénéfice du donataire des dons ouvrant droit, pour le donateur, de la réduction d'impôt de solidarité sur la fortune
 
@@ -10094,9 +9677,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 167 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 167 -->
-<!-- entete-page: Droits d'enregistrement et de timbre -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 52 02 03 Abattement sur les donations consenties au profit des petits-enfants
 
@@ -10165,9 +9745,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 168 -->
-<!-- entete-page: P.L.F 2008 168 -->
-<!-- entete-page: Droits d'enregistrement et de timbre -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 52 02 08 Application d’un abattement à certaines successions entre frères et sœurs lorsque le successible est célibataire, veuf ou divorcé, âgé de plus de cinquante ans ou infirme et a été domicilié avec le défunt dans les cinq ans qui précédent le décès.
 
@@ -10239,9 +9816,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 169 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 169 -->
-<!-- entete-page: Droits d'enregistrement et de timbre -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 52 03 05 Réduction de droits pour les donations
 
@@ -10288,9 +9862,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 170 -->
-<!-- entete-page: P.L.F 2008 170 -->
-<!-- entete-page: Droits d'enregistrement et de timbre -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 #### Mutations à titre onéreux - Taxe de publicité foncière
 
@@ -10362,9 +9933,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 171 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 171 -->
-<!-- entete-page: Droits d'enregistrement et de timbre -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 53 02 03 Exonération des cessions de parts de fonds communs de placement à risques
 
@@ -10433,9 +10001,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 172 -->
-<!-- entete-page: P.L.F 2008 172 -->
-<!-- entete-page: Droits d'enregistrement et de timbre -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 53 02 06 Exonération du droit budgétaire de 4 % de mutation pour les acquisitions de fonds de commerce dans certaines zones prioritaires d'aménagement du territoire
 
@@ -10504,9 +10069,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 173 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 173 -->
-<!-- entete-page: Droits d'enregistrement et de timbre -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 53 02 09 Exonération du droit d'enregistrement de 1,10% pour les ventes publiques d'objet d'art, d'antiquité ou de collection réalisées au profit de certains organismes d'intérêt général ayant une vocation humanitaire d'assistance ou de bienfaisance
 
@@ -10555,9 +10117,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 174 -->
-<!-- entete-page: P.L.F 2008 174 -->
-<!-- entete-page: Droits d'enregistrement et de timbre -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 #### Actes soumis à un droit fixe d'enregistrement ou à une taxe fixe de publicité foncière
 
@@ -10584,9 +10143,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 175 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 175 -->
-<!-- entete-page: Droits d'enregistrement et de timbre -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 #### Partages et opérations assimilées
 
@@ -10657,9 +10213,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 -->
-<!-- entete-page: Droits d'enregistrement et de timbre -->
-<!-- entete-page: Résultat Chiffrage Chiffrage estimé pour pour 2007 pour 2008 2006 (en (en M€) (en M€) M€) -->
 
 #### Taxe sur les conventions d'assurances
 
@@ -10706,9 +10259,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 177 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 177 -->
-<!-- entete-page: Droits d'enregistrement et de timbre -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 #### Droits dus par les sociétés
 
@@ -10777,9 +10327,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 178 -->
-<!-- entete-page: P.L.F 2008 178 -->
-<!-- entete-page: Droits d'enregistrement et de timbre -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 57 02 04 Enregistrement gratis des constitutions et dissolutions : - de sociétés de bains-douches et organismes de jardins familiaux ; - de sociétés coopératives artisanales ; - de sociétés mutualistes
 
@@ -10802,9 +10349,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 179 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 179 -->
-<!-- entete-page: Droits d'enregistrement et de timbre -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 #### Prélèvement de 20% sur l'assurance vie
 
@@ -10831,9 +10375,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 180 -->
-<!-- entete-page: P.L.F 2008 180 -->
-<!-- entete-page: Droits d'enregistrement et de timbre -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 #### Impôt sur les opérations de bourse
 
@@ -10858,8 +10399,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 181 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 181 -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ## Taxe sur la valeur ajoutée
 
@@ -10908,9 +10447,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 182 -->
-<!-- entete-page: P.L.F 2008 182 -->
-<!-- entete-page: Taxe sur la valeur ajoutée -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 #### Régimes des départements d'Outre-Mer
 
@@ -10980,9 +10516,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 183 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 183 -->
-<!-- entete-page: Taxe sur la valeur ajoutée -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 71 01 04 Régime particulier des départements d'outre-mer. Déductibilité de la TVA afférente à certains produits exonérés
 
@@ -11007,9 +10540,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 184 -->
-<!-- entete-page: P.L.F 2008 184 -->
-<!-- entete-page: Taxe sur la valeur ajoutée -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 #### Exonérations
 
@@ -11081,9 +10611,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 185 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 185 -->
-<!-- entete-page: Taxe sur la valeur ajoutée -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 72 01 07 Exonération des services rendus aux personnes physiques par les associations agréées en application de l'article L. 129-1 du code du travail
 
@@ -11132,9 +10659,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 186 -->
-<!-- entete-page: P.L.F 2008 186 -->
-<!-- entete-page: Taxe sur la valeur ajoutée -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 #### Autres exonérations
 
@@ -11206,9 +10730,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 187 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 187 -->
-<!-- entete-page: Taxe sur la valeur ajoutée -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 72 02 06 Exonération des produits de leur pêche vendus par les marins-pêcheurs et armateurs à la pêche en mer
 
@@ -11233,9 +10754,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 188 -->
-<!-- entete-page: P.L.F 2008 188 -->
-<!-- entete-page: Taxe sur la valeur ajoutée -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 #### Assiette et taux
 
@@ -11308,9 +10826,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 189 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 189 -->
-<!-- entete-page: Taxe sur la valeur ajoutée -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 73 02 06 Taux de 5,5 % applicable à la fourniture de logement dans les terrains de camping classés
 
@@ -11380,9 +10895,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 190 -->
-<!-- entete-page: P.L.F 2008 190 -->
-<!-- entete-page: Taxe sur la valeur ajoutée -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 73 02 09 Taux de 5,5 % applicable aux prestations réalisées par les avocats et les avoués dans le cadre de l'aide juridictionnelle
 
@@ -11451,9 +10963,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 191 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 191 -->
-<!-- entete-page: Taxe sur la valeur ajoutée -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 73 02 13 Taux de 5,5 % pour les travaux d'amélioration, de transformation, d'aménagement et d'entretien portant sur des logements achevés depuis plus de deux ans
 
@@ -11523,9 +11032,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 192 -->
-<!-- entete-page: P.L.F 2008 192 -->
-<!-- entete-page: Taxe sur la valeur ajoutée -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 73 02 16 Taux de 5,5 % applicable aux logements en accession sociale à la propriété dans les quartiers en rénovation urbaine
 
@@ -11596,9 +11102,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 193 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 193 -->
-<!-- entete-page: Taxe sur la valeur ajoutée -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 73 03 02 Taux de 2,10 % applicable aux ventes d'animaux de boucherie et de charcuterie à des personnes non assujetties à la TVA
 
@@ -11667,9 +11170,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 194 -->
-<!-- entete-page: P.L.F 2008 194 -->
-<!-- entete-page: Taxe sur la valeur ajoutée -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 73 03 06 Taux particuliers applicables à divers produits et services consommés ou utilisés en Corse
 
@@ -11694,9 +11194,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 195 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 195 -->
-<!-- entete-page: Taxe sur la valeur ajoutée -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 #### Régimes particuliers
 
@@ -11766,9 +11263,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 196 -->
-<!-- entete-page: P.L.F 2008 196 -->
-<!-- entete-page: Taxe sur la valeur ajoutée -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 74 01 06 Déduction intégrale de la TVA par les organismes du service public de la communication audiovisuelle consécutive à la soumission de la redevance au taux de TVA de 2,10%
 
@@ -11794,8 +11288,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 197 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 197 -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ## Taxe intérieure de consommation sur les produits pétroliers
 
@@ -11869,9 +11361,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 198 -->
-<!-- entete-page: P.L.F 2008 198 -->
-<!-- entete-page: Taxe intérieure de consommation sur les produits pétroliers -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 80 01 04 Exonération de TIPP pour les carburants utilisés par certains commerçants sédentaires qui effectuent des ventes ambulantes, dans la limite de 1500 litres par an
 
@@ -11940,9 +11429,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 199 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 199 -->
-<!-- entete-page: Taxe intérieure de consommation sur les produits pétroliers -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 80 01 09 Exonération de TIPP pour les carburéacteurs utilisés à bord des aéronefs
 
@@ -12009,9 +11495,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 200 -->
-<!-- entete-page: P.L.F 2008 200 -->
-<!-- entete-page: Taxe intérieure de consommation sur les produits pétroliers -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 #### Taux réduit
 
@@ -12082,9 +11565,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 201 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 201 -->
-<!-- entete-page: Taxe intérieure de consommation sur les produits pétroliers -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 80 02 06 Taux réduit de TIPP applicable aux émulsions d'eau dans du gazole utilisé sous conditions d'emploi
 
@@ -12157,9 +11637,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 202 -->
-<!-- entete-page: P.L.F 2008 202 -->
-<!-- entete-page: Taxe intérieure de consommation sur les produits pétroliers -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 80 04 02 Remboursement de la taxe intérieure de consommation sur le gaz naturel et sur le gaz de pétrole liquéfié carburant aux exploitants de transport public et de bennes de ramassage des déchets ménagers dans la limite d'un contingent annuel
 
@@ -12228,9 +11705,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 203 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 203 -->
-<!-- entete-page: Taxe intérieure de consommation sur les produits pétroliers -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 80 04 05 Remboursement partiel de la TIPP et de la TICGN en faveur des agriculteurs
 
@@ -12277,8 +11751,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 204 -->
-<!-- entete-page: P.L.F 2008 204 -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ## Autres droits indirects
 
@@ -12306,9 +11778,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 205 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 205 -->
-<!-- entete-page: Autres droits indirects -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 #### Droit annuel de francisation et de navigation
 
@@ -12355,8 +11824,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 206 -->
-<!-- entete-page: P.L.F 2008 206 -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ## Impôts locaux
 
@@ -12431,9 +11898,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 207 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 207 -->
-<!-- entete-page: Impôts locaux -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 05 01 04 Exonération en faveur des immeubles situés dans les ZFU créées en 2003
 
@@ -12502,9 +11966,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 208 -->
-<!-- entete-page: P.L.F 2008 208 -->
-<!-- entete-page: Impôts locaux -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 05 01 07 Abattement en faveur des immeubles anti-sismiques DOM
 
@@ -12575,9 +12036,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 209 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 209 -->
-<!-- entete-page: Impôts locaux -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 05 02 02 Dépenses pour faciliter l'accessibilité pour personnes handicapées
 
@@ -12640,9 +12098,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 210 -->
-<!-- entete-page: P.L.F 2008 210 -->
-<!-- entete-page: Impôts locaux -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 #### Taxe foncière sur les propriétés non bâties
 
@@ -12715,9 +12170,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 211 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 211 -->
-<!-- entete-page: Impôts locaux -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 06 01 04 Exonération totale en faveur des terres agricoles situées en Corse
 
@@ -12786,9 +12238,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 212 -->
-<!-- entete-page: P.L.F 2008 212 -->
-<!-- entete-page: Impôts locaux -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 06 01 07 Exonération en faveur de certains terrains situés dans le coeur d'un parc national sis dans un DOM
 
@@ -12855,9 +12304,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 213 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 213 -->
-<!-- entete-page: Impôts locaux -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 06 02 03 Dégrèvement d'office jeunes agriculteurs
 
@@ -12882,9 +12328,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 214 -->
-<!-- entete-page: P.L.F 2008 214 -->
-<!-- entete-page: Impôts locaux -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 #### Taxe d'habitation
 
@@ -12959,9 +12402,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 215 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 215 -->
-<!-- entete-page: Impôts locaux -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 #### Taxe professionnelle
 
@@ -13034,9 +12474,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 216 -->
-<!-- entete-page: P.L.F 2008 216 -->
-<!-- entete-page: Impôts locaux -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 08 01 05 Exonération en faveur des établissements dans la Zone Franche Corse
 
@@ -13105,9 +12542,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 217 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 217 -->
-<!-- entete-page: Impôts locaux -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 08 01 08 Abattement dégressif en faveur des établissements situés dans la Zone Franche Corse et ayant préalablement fait l’objet d’une exonération totale
 
@@ -13176,9 +12610,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 218 -->
-<!-- entete-page: P.L.F 2008 218 -->
-<!-- entete-page: Impôts locaux -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 08 01 11 Exonération en faveur des établissements existants ou créés entre le 1er janvier 2006 et le 31 décembre 2011 dans la première ou la deuxième ou la troisième génération de ZFU
 
@@ -13249,9 +12680,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 219 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 219 -->
-<!-- entete-page: Impôts locaux -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 08 02 03 Dégrèvement en faveur des entreprises d'armement au commerce
 
@@ -13320,9 +12748,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 220 -->
-<!-- entete-page: P.L.F 2008 220 -->
-<!-- entete-page: Impôts locaux -->
-<!-- entete-page: Numéro Résultat Chiffrage Chiffrage de la Mesure estimé pour pour 2007 pour 2008 mesure 2006 (en (en M€) (en M€) M€) -->
 
 ##### 08 02 06 Crédit d'impôt "anti-délocalisation" pour les entreprises implantées dans des zones d'emploi en grande difficulté
 
@@ -13369,12 +12794,10 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /champs -->
 
 <!-- p. 221 -->
-<!-- entete-page: Voies et moyens II 221 -->
 
 # Dépenses fiscales par missions et programmes concernés
 
 <!-- p. 223 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 223 -->
 
 <!-- tableau id=p223-t140 pages=223 -->
 - **Titre** : Mesures par missions et programmes concernés
@@ -13412,7 +12835,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /tableau -->
 
 <!-- p. 224 -->
-<!-- entete-page: P.L.F 224 2008 -->
 
 <!-- tableau id=p224-t137 pages=224 -->
 - **Titre** : Mesures par missions et programmes concernés
@@ -13445,7 +12867,6 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- /tableau -->
 
 <!-- p. 225 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 225 -->
 
 <!-- tableau id=p225-t140 pages=225 -->
 - **Titre** : Mesures par missions et programmes concernés
@@ -13493,7 +12914,6 @@ Déduction plafonnée des sommes versées annuellement sur un compte épargne co
 <!-- /tableau -->
 
 <!-- p. 226 -->
-<!-- entete-page: P.L.F 226 2008 -->
 
 <!-- tableau id=p226-t137 pages=226 -->
 - **Titre** : Mesures par missions et programmes concernés
@@ -13532,7 +12952,6 @@ Déduction plafonnée des sommes versées annuellement sur un compte épargne co
 <!-- /tableau -->
 
 <!-- p. 227 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 227 -->
 
 <!-- tableau id=p227-t137 pages=227 -->
 - **Titre** : Mesures par missions et programmes concernés
@@ -13566,7 +12985,6 @@ Déduction plafonnée des sommes versées annuellement sur un compte épargne co
 <!-- /tableau -->
 
 <!-- p. 228 -->
-<!-- entete-page: P.L.F 228 2008 -->
 
 <!-- tableau id=p228-t137 pages=228 -->
 - **Titre** : Mesures par missions et programmes concernés
@@ -13599,7 +13017,6 @@ Déduction plafonnée des sommes versées annuellement sur un compte épargne co
 <!-- /tableau -->
 
 <!-- p. 229 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 229 -->
 
 <!-- tableau id=p229-t137 pages=229 -->
 - **Titre** : Mesures par missions et programmes concernés
@@ -13632,7 +13049,6 @@ Déduction plafonnée des sommes versées annuellement sur un compte épargne co
 <!-- /tableau -->
 
 <!-- p. 230 -->
-<!-- entete-page: P.L.F 230 2008 -->
 
 <!-- tableau id=p230-t137 pages=230 -->
 - **Titre** : Mesures par missions et programmes concernés
@@ -13667,7 +13083,6 @@ Déduction plafonnée des sommes versées annuellement sur un compte épargne co
 <!-- /tableau -->
 
 <!-- p. 231 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 231 -->
 
 <!-- tableau id=p231-t137 pages=231 -->
 - **Titre** : Mesures par missions et programmes concernés
@@ -13702,7 +13117,6 @@ Déduction plafonnée des sommes versées annuellement sur un compte épargne co
 <!-- /tableau -->
 
 <!-- p. 232 -->
-<!-- entete-page: P.L.F 232 2008 -->
 
 <!-- tableau id=p232-t137 pages=232 -->
 - **Titre** : Mesures par missions et programmes concernés
@@ -13737,7 +13151,6 @@ Déduction plafonnée des sommes versées annuellement sur un compte épargne co
 <!-- /tableau -->
 
 <!-- p. 233 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 233 -->
 
 <!-- tableau id=p233-t137 pages=233 -->
 - **Titre** : Mesures par missions et programmes concernés
@@ -13776,7 +13189,6 @@ Déduction plafonnée des sommes versées annuellement sur un compte épargne co
 <!-- /tableau -->
 
 <!-- p. 234 -->
-<!-- entete-page: P.L.F 234 2008 -->
 
 <!-- tableau id=p234-t140 pages=234 -->
 - **Titre** : Mesures par missions et programmes concernés
@@ -13821,7 +13233,6 @@ Déduction plafonnée des sommes versées annuellement sur un compte épargne co
 <!-- /tableau -->
 
 <!-- p. 235 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 235 -->
 
 <!-- tableau id=p235-t137 pages=235 -->
 - **Titre** : Mesures par missions et programmes concernés
@@ -13857,7 +13268,6 @@ Déduction plafonnée des sommes versées annuellement sur un compte épargne co
 <!-- /tableau -->
 
 <!-- p. 236 -->
-<!-- entete-page: P.L.F 236 2008 -->
 
 <!-- tableau id=p236-t137 pages=236 -->
 - **Titre** : Mesures par missions et programmes concernés
@@ -13891,7 +13301,6 @@ Déduction plafonnée des sommes versées annuellement sur un compte épargne co
 <!-- /tableau -->
 
 <!-- p. 237 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 237 -->
 
 <!-- tableau id=p237-t137 pages=237 -->
 - **Titre** : Mesures par missions et programmes concernés
@@ -13928,7 +13337,6 @@ Déduction plafonnée des sommes versées annuellement sur un compte épargne co
 <!-- /tableau -->
 
 <!-- p. 238 -->
-<!-- entete-page: P.L.F 238 2008 -->
 
 <!-- tableau id=p238-t137 pages=238 -->
 - **Titre** : Mesures par missions et programmes concernés
@@ -13967,7 +13375,6 @@ Déduction plafonnée des sommes versées annuellement sur un compte épargne co
 <!-- /tableau -->
 
 <!-- p. 239 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 239 -->
 
 <!-- tableau id=p239-t140 pages=239 -->
 - **Titre** : Mesures par missions et programmes concernés
@@ -14007,7 +13414,6 @@ Déduction plafonnée des sommes versées annuellement sur un compte épargne co
 <!-- /tableau -->
 
 <!-- p. 240 -->
-<!-- entete-page: P.L.F 240 2008 -->
 
 <!-- tableau id=p240-t137 pages=240 -->
 - **Titre** : Mesures par missions et programmes concernés
@@ -14042,7 +13448,6 @@ Déduction plafonnée des sommes versées annuellement sur un compte épargne co
 <!-- /tableau -->
 
 <!-- p. 241 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 241 -->
 
 <!-- tableau id=p241-t140 pages=241 -->
 - **Titre** : Mesures par missions et programmes concernés
@@ -14083,7 +13488,6 @@ Déduction plafonnée des sommes versées annuellement sur un compte épargne co
 <!-- /tableau -->
 
 <!-- p. 242 -->
-<!-- entete-page: P.L.F 242 2008 -->
 
 <!-- tableau id=p242-t137 pages=242 -->
 - **Titre** : Mesures par missions et programmes concernés
@@ -14117,7 +13521,6 @@ Déduction plafonnée des sommes versées annuellement sur un compte épargne co
 <!-- /tableau -->
 
 <!-- p. 243 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 243 -->
 
 <!-- tableau id=p243-t137 pages=243 -->
 - **Titre** : Mesures par missions et programmes concernés
@@ -14154,7 +13557,6 @@ Déduction plafonnée des sommes versées annuellement sur un compte épargne co
 <!-- /tableau -->
 
 <!-- p. 244 -->
-<!-- entete-page: P.L.F 244 2008 -->
 
 <!-- tableau id=p244-t137 pages=244 -->
 - **Titre** : Mesures par missions et programmes concernés
@@ -14187,7 +13589,6 @@ Déduction plafonnée des sommes versées annuellement sur un compte épargne co
 <!-- /tableau -->
 
 <!-- p. 245 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 245 -->
 
 <!-- tableau id=p245-t137 pages=245 -->
 - **Titre** : Mesures par missions et programmes concernés
@@ -14221,12 +13622,10 @@ Déduction plafonnée des sommes versées annuellement sur un compte épargne co
 <!-- /tableau -->
 
 <!-- p. 247 -->
-<!-- entete-page: Voies et moyens II 247 -->
 
 # Dépenses fiscales classées par bénéficiaires
 
 <!-- p. 249 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 249 -->
 
 <!-- tableau id=p249-t138 pages=249 -->
 - **Titre** : Bénéficiaires : Entreprises
@@ -14261,7 +13660,6 @@ Déduction plafonnée des sommes versées annuellement sur un compte épargne co
 <!-- /tableau -->
 
 <!-- p. 250 -->
-<!-- entete-page: P.L.F 2008 250 -->
 
 <!-- tableau id=p250-t138 pages=250 -->
 - **Titre** : Bénéficiaires : Entreprises
@@ -14293,7 +13691,6 @@ Déduction plafonnée des sommes versées annuellement sur un compte épargne co
 <!-- /tableau -->
 
 <!-- p. 251 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 251 -->
 
 <!-- tableau id=p251-t138 pages=251 -->
 - **Titre** : Bénéficiaires : Entreprises
@@ -14322,7 +13719,6 @@ Déduction plafonnée des sommes versées annuellement sur un compte épargne co
 <!-- /tableau -->
 
 <!-- p. 252 -->
-<!-- entete-page: P.L.F 2008 252 -->
 
 <!-- tableau id=p252-t138 pages=252 -->
 - **Titre** : Bénéficiaires : Entreprises
@@ -14353,7 +13749,6 @@ Déduction plafonnée des sommes versées annuellement sur un compte épargne co
 <!-- /tableau -->
 
 <!-- p. 253 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 253 -->
 
 <!-- tableau id=p253-t138 pages=253 -->
 - **Titre** : Bénéficiaires : Entreprises
@@ -14385,7 +13780,6 @@ Déduction plafonnée des sommes versées annuellement sur un compte épargne co
 <!-- /tableau -->
 
 <!-- p. 254 -->
-<!-- entete-page: P.L.F 2008 254 -->
 
 <!-- tableau id=p254-t138 pages=254 -->
 - **Titre** : Bénéficiaires : Entreprises
@@ -14414,7 +13808,6 @@ Déduction plafonnée des sommes versées annuellement sur un compte épargne co
 <!-- /tableau -->
 
 <!-- p. 255 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 255 -->
 
 <!-- tableau id=p255-t138 pages=255 -->
 - **Titre** : Bénéficiaires : Entreprises
@@ -14443,7 +13836,6 @@ Déduction plafonnée des sommes versées annuellement sur un compte épargne co
 <!-- /tableau -->
 
 <!-- p. 256 -->
-<!-- entete-page: P.L.F 2008 256 -->
 
 <!-- tableau id=p256-t138 pages=256 -->
 - **Titre** : Bénéficiaires : Entreprises
@@ -14474,7 +13866,6 @@ Déduction plafonnée des sommes versées annuellement sur un compte épargne co
 <!-- /tableau -->
 
 <!-- p. 257 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 257 -->
 
 <!-- tableau id=p257-t138 pages=257 -->
 - **Titre** : Bénéficiaires : Entreprises
@@ -14506,7 +13897,6 @@ Déduction plafonnée des sommes versées annuellement sur un compte épargne co
 <!-- /tableau -->
 
 <!-- p. 258 -->
-<!-- entete-page: P.L.F 2008 258 -->
 
 <!-- tableau id=p258-t138 pages=258 -->
 - **Titre** : Bénéficiaires : Entreprises
@@ -14534,7 +13924,6 @@ Déduction plafonnée des sommes versées annuellement sur un compte épargne co
 <!-- /tableau -->
 
 <!-- p. 259 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 259 -->
 
 <!-- tableau id=p259-t138 pages=259 -->
 - **Titre** : Bénéficiaires : Entreprises
@@ -14564,7 +13953,6 @@ Déduction plafonnée des sommes versées annuellement sur un compte épargne co
 <!-- /tableau -->
 
 <!-- p. 260 -->
-<!-- entete-page: P.L.F 2008 260 -->
 
 <!-- tableau id=p260-t138 pages=260 -->
 - **Titre** : Bénéficiaires : Entreprises
@@ -14595,7 +13983,6 @@ Déduction plafonnée des sommes versées annuellement sur un compte épargne co
 <!-- /tableau -->
 
 <!-- p. 261 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 261 -->
 
 <!-- tableau id=p261-t138 pages=261 -->
 - **Titre** : Bénéficiaires : Entreprises
@@ -14624,7 +14011,6 @@ Déduction plafonnée des sommes versées annuellement sur un compte épargne co
 <!-- /tableau -->
 
 <!-- p. 262 -->
-<!-- entete-page: P.L.F 2008 262 -->
 
 <!-- tableau id=p262-t138 pages=262 -->
 - **Titre** : Bénéficiaires : Entreprises, Ménages
@@ -14657,7 +14043,6 @@ Déduction plafonnée des sommes versées annuellement sur un compte épargne co
 <!-- /tableau -->
 
 <!-- p. 263 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 263 -->
 
 <!-- tableau id=p263-t138 pages=263 -->
 - **Titre** : Bénéficiaires : Entreprises, Ménages
@@ -14679,7 +14064,6 @@ Déduction plafonnée des sommes versées annuellement sur un compte épargne co
 <!-- /tableau -->
 
 <!-- p. 264 -->
-<!-- entete-page: P.L.F 2008 264 -->
 
 <!-- tableau id=p264-t138 pages=264 -->
 - **Titre** : Bénéficiaires : Ménages
@@ -14713,7 +14097,6 @@ Déduction plafonnée des sommes versées annuellement sur un compte épargne co
 <!-- /tableau -->
 
 <!-- p. 265 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 265 -->
 
 <!-- tableau id=p265-t138 pages=265 -->
 - **Titre** : Bénéficiaires : Ménages
@@ -14745,7 +14128,6 @@ Déduction plafonnée des sommes versées annuellement sur un compte épargne co
 <!-- /tableau -->
 
 <!-- p. 266 -->
-<!-- entete-page: P.L.F 2008 266 -->
 
 <!-- tableau id=p266-t138 pages=266 -->
 - **Titre** : Bénéficiaires : Ménages
@@ -14778,7 +14160,6 @@ Déduction plafonnée des sommes versées annuellement sur un compte épargne co
 <!-- /tableau -->
 
 <!-- p. 267 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 267 -->
 
 <!-- tableau id=p267-t138 pages=267 -->
 - **Titre** : Bénéficiaires : Ménages
@@ -14810,7 +14191,6 @@ Déduction plafonnée des sommes versées annuellement sur un compte épargne co
 <!-- /tableau -->
 
 <!-- p. 268 -->
-<!-- entete-page: P.L.F 2008 268 -->
 
 <!-- tableau id=p268-t138 pages=268 -->
 - **Titre** : Bénéficiaires : Ménages
@@ -14840,7 +14220,6 @@ Déduction plafonnée des sommes versées annuellement sur un compte épargne co
 <!-- /tableau -->
 
 <!-- p. 269 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 269 -->
 
 <!-- tableau id=p269-t138 pages=269 -->
 - **Titre** : Bénéficiaires : Ménages
@@ -14874,7 +14253,6 @@ Déduction plafonnée des sommes versées annuellement sur un compte épargne co
 <!-- /tableau -->
 
 <!-- p. 270 -->
-<!-- entete-page: P.L.F 2008 270 -->
 
 <!-- tableau id=p270-t138 pages=270 -->
 - **Titre** : Bénéficiaires : Ménages
@@ -14905,7 +14283,6 @@ Déduction plafonnée des sommes versées annuellement sur un compte épargne co
 <!-- /tableau -->
 
 <!-- p. 271 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 271 -->
 
 <!-- tableau id=p271-t138 pages=271 -->
 - **Titre** : Bénéficiaires : Ménages
@@ -14937,7 +14314,6 @@ Déduction plafonnée des sommes versées annuellement sur un compte épargne co
 <!-- /tableau -->
 
 <!-- p. 272 -->
-<!-- entete-page: P.L.F 2008 272 -->
 
 <!-- tableau id=p272-t138 pages=272 -->
 - **Titre** : Bénéficiaires : Ménages
@@ -14966,7 +14342,6 @@ Déduction plafonnée des sommes versées annuellement sur un compte épargne co
 <!-- /tableau -->
 
 <!-- p. 273 -->
-<!-- entete-page: P.L.F 2008 Voies et Moyens II 273 -->
 
 <!-- tableau id=p273-t138 pages=273 -->
 - **Titre** : Bénéficiaires : Ménages
@@ -14985,12 +14360,10 @@ Déduction plafonnée des sommes versées annuellement sur un compte épargne co
 <!-- /tableau -->
 
 <!-- p. 275 -->
-<!-- entete-page: P.L.F. 2008 Voies et Moyens II 275 -->
 
 # Les résultats du contrôle fiscal
 
 <!-- p. 276 -->
-<!-- entete-page: P.L.F. 2008 276 -->
 
 # Les résultats du contrôle fiscal
 
@@ -14999,7 +14372,6 @@ _____________
 L'article 66 de la loi de finances pour 1976 prévoit que les résultats du contrôle fiscal seront publiés en annexe du fascicule des voies et moyens. Comme les années précédentes, le bilan de l'action menée par les services en 2006 en matière de lutte contre la fraude fiscale est donné dans le présent document. Il traite successivement : ¾ des résultats des opérations de contrôle ; ¾ du recouvrement des impositions émises ; ¾ des poursuites pénales ; ¾ des plaintes pour escroquerie fiscale ; ¾ des procédures d’opposition à fonction.
 
 <!-- p. 277 -->
-<!-- entete-page: P.L.F. 2008 Voies et Moyens II 277 -->
 
 ## I. Résultats des opérations de contrôle.
 
@@ -15061,7 +14433,6 @@ Le tableau ci-après fait apparaître les résultats obtenus en matière de cont
 (1)  Les chiffres indiqués sont nets des réductions de déficits pour l'impôt sur les sociétés et l'impôt sur le revenu. (2) A compter de 2005, la comptabilisation s’effectue en nombre de dossiers et non plus en termes d’articles. (3) Contrôle sur pièces de TVA immobilière et prélèvement sur les profits immobiliers, et plus-values immobilières à compter de 2005. (4) Y compris la relance des défaillants à compter de 2005
 
 <!-- p. 278 -->
-<!-- entete-page: P.L.F. 2008 278 -->
 
 La direction générale des impôts, dans son contrat de performance pour la période 2006-2008, réaffirme, dans le prolongement des précédents contrats, sa volonté d’améliorer le civisme fiscal.
 
@@ -15100,9 +14471,8 @@ Les droits nets rappelés se sont stabilisés en 2006 après deux années de bai
 La répartition des résultats entre les différents impôts sur 2006, traduit le maintien d’une forte présence sur la fraude à la TVA, avec une évolution en hausse de près de 4 %, avec une part dans les rappels totaux qui s’élève toujours à 33 %. Les rappels d'impôt sur les sociétés sont en repli (- 8 %), après la hausse observée en 2005, tout comme les droits d’enregistrement (- 9 %) ou l'impôt sur le revenu (- 8 %) alors que les impôts locaux progressent fortement (+ 41 %) à la faveur d’une affaire représentant plus de 10 % du montant total annuel.
 
 <!-- p. 279 -->
-<!-- entete-page: P.L.F. 2008 Plus du tiers des rappels effectués provient de la vérification de grandes Voies et Moyens II 279 -->
 
-entreprises (chiffre d'affaires supérieur à 152,4 millions d'euros). C'est ce qui explique également que l'impôt sur les sociétés reste l'impôt prédominant dans les résultats, avec 36 % des rappels.
+Plus du tiers des rappels effectués provient de la vérification de grandes entreprises (chiffre d'affaires supérieur à 152,4 millions d'euros). C'est ce qui explique également que l'impôt sur les sociétés reste l'impôt prédominant dans les résultats, avec 36 % des rappels.
 
 La part des directions nationales, qui contrôlent les grandes entreprises et les contribuables disposant de revenus et/ou d’un patrimoine importants, et des DIRCOFI, qui contrôlent les entreprises de taille intermédiaire, est prépondérante dans les résultats. Ainsi, en 2006, ces directions réalisaient 35 % des opérations de contrôle, pour 74 % des droits nets rappelés.
 
@@ -15153,10 +14523,9 @@ La procédure de régularisation mise en place en 2005 continue de progresser pu
 
 En outre, s’agissant des délais d’intervention sur place, la part des contrôles dont la durée est inférieure à 9 mois a encore progressé ce qui contribue à l’allégement des contraintes pour les contribuables vérifiés.
 
-Enfin, conformément aux engagements de la “ Charte du contribuable ”, l’administration mesure depuis 2005 la perception des contrôles fiscaux auprès d’un panel de contribuables vérifiés. Les conclusions de la seconde enquête menée en 2006 confirment les bons résultats du premier sondage. Ainsi le dialogue est estimé satisfaisant satisfaites des explications données en début de contrôle, 84 % de l'information donnée en cours de contrôle et 79 % des explications données sur les rappels envisagés. Plus de 80 % estiment qu’elles ont pu exposer leur point de vue et qu’elles ont fait l’objet d’une écoute attentive. Pour près de 90 % des entreprises, le contrôle se déroule dans un climat serein et dans un délai raisonnable. Enfin, près des deux tiers des entreprises disent mieux connaître leurs obligations fiscales après le contrôle. La satisfaction exprimée massivement par les contribuables témoigne de la qualité des travaux réalisés par l’ensemble des acteurs du contrôle fiscal.
+Enfin, conformément aux engagements de la “ Charte du contribuable ”, l’administration mesure depuis 2005 la perception des contrôles fiscaux auprès d’un panel de contribuables vérifiés. Les conclusions de la seconde enquête menée en 2006 confirment les bons résultats du premier sondage. Ainsi le dialogue est estimé satisfaisant ou très satisfaisant à tous les stades du contrôle par une très grande majorité : 90 % des entreprises sont satisfaites des explications données en début de contrôle, 84 % de l'information donnée en cours de contrôle et 79 % des explications données sur les rappels envisagés. Plus de 80 % estiment qu’elles ont pu exposer leur point de vue et qu’elles ont fait l’objet d’une écoute attentive. Pour près de 90 % des entreprises, le contrôle se déroule dans un climat serein et dans un délai raisonnable. Enfin, près des deux tiers des entreprises disent mieux connaître leurs obligations fiscales après le contrôle. La satisfaction exprimée massivement par les contribuables témoigne de la qualité des travaux réalisés par l’ensemble des acteurs du contrôle fiscal.
 
 <!-- p. 280 -->
-<!-- entete-page: P.L.F. 2008 280 ou très satisfaisant à tous les stades du contrôle par une très grande majorité : 90 % des entreprises sont -->
 
 L’amélioration de la relation administration-contribuable s’inscrit dans une démarche de qualité. La charte du contribuable mise à jour régulièrement régit ces relations autour des principes de simplicité, de respect et d’équité. Elle synthétise les obligations de l’administration et les devoirs des usagers.
 
@@ -15185,7 +14554,6 @@ Pour les impôts professionnels, l’objectif est de combiner amélioration de l
 En matière d’activité de contrôle sur l'impôt sur les sociétés, la hausse en volume d’activité et en résultat financier (droits + 65,8 % et pénalités + 24,1 %) est due aux régularisations automatiques découlant de l’application ACIS, qui représentent 73 % du montant total. Toutefois l’évolution positive des droits rappelés observée pour les inspections et pôles de contrôle et d’expertise en matière de procédure contradictoire traduit une montée en puissance de ces structures qui devrait s’accompagner d’une professionnalisation accrue du contrôle sur pièces.
 
 <!-- p. 281 -->
-<!-- entete-page: P.L.F. 2008 Voies et Moyens II 281 -->
 
 Le contrôle de la TVA est stable en terme de nombre de rectifications et en baisse pour les droits rappelés (- 6,2 %). Cette diminution est notamment due à une activité plus réduite de la taxation suite à relance qui représente plus de la moitié des droits rappelés.
 
@@ -15194,7 +14562,8 @@ Le contrôle de la TVA est stable en terme de nombre de rectifications et en bai
 Les droits rappelés sont en légère augmentation (+ 1 %) grâce à l’amélioration de la sélectivité des contrôles. Confirmant la tendance régulièrement observée, le contrôle des patrimoines accentue encore sa prépondérance : il représente 91 % des droits rappelés et se trouve à l’origine de 85 % des rappels. Ces résultats sont soutenus par la progression du contrôle de l’impôt sur la fortune et plus largement par la relance effectuée pour faire déposer les déclarations de succession. L’impact de la nouvelle législation en matière de plus-values des particuliers (LFI 2005) s’accentue sensiblement, le volume des rappels est en baisse de 44 % mais le montant moyen des rappels progresse témoignant de la meilleure sélection des contrôles.
 
 <!-- p. 282 -->
-<!-- entete-page: P.L.F. 2008 282 4. Résultats du contrôle fiscal par compétence territoriale des services fiscaux -->
+
+## 4. Résultats du contrôle fiscal par compétence territoriale des services fiscaux
 
 Le contrôle fiscal externe est organisé depuis 2000 par interrégions, dans lesquelles les contrôles sont assurés par les Directions des services fiscaux et les DIRCOFI (directions interrégionales de contrôle fiscal), dans le cadre des plans interrégionaux de contrôle fiscal. Les tableaux ci-après présentent les résultats par interrégion.
 
@@ -15267,7 +14636,6 @@ Le contrôle fiscal externe est organisé depuis 2000 par interrégions, dans le
 (1) Les chiffres indiqués sont nets pour l’impôt sur les sociétés et l’impôt sur le revenu des réductions de déficits.
 
 <!-- p. 283 -->
-<!-- entete-page: P.L.F. 2008 Voies et Moyens II 283 -->
 
 <!-- tableau id=p283-t137 pages=283 -->
 - **Titre** : 5. Résultats du contrôle fiscal par compétence départementale des services fiscaux (départements de plus de 1 million d'habitants)
@@ -15297,7 +14665,6 @@ Le contrôle fiscal externe est organisé depuis 2000 par interrégions, dans le
 <!-- /tableau -->
 
 <!-- p. 284 -->
-<!-- entete-page: P.L.F. 2008 284 -->
 
 ## II. Recouvrement des impositions de contrôle fiscal sur place.
 
@@ -15321,7 +14688,6 @@ Sont présentées les situations du recouvrement sur contrôle fiscal sur place 
 [^1]: 1 DGCP : impôt sur le revenu, et impôt sur les sociétés (hors entreprises relevant de la DGE à compter du 1er janvier 2002) jusqu'en novembre 2004 (date du transfert à la DGI) DGI : TVA et autres impôts (droits d’enregistrement, …)
 
 <!-- p. 285 -->
-<!-- entete-page: P.L.F. 2008 Voies et Moyens II 285 -->
 
 ### B. Impôts directs dont le recouvrement incombe à la Direction générale de la comptabilité publique
 
@@ -15359,7 +14725,8 @@ Au cours de l'année 2006, le taux de recouvrement brut sur les émissions des a
 - de 4,26 points globalement (91,34 % contre 87,07 %) Le montant des paiements effectifs au 31 décembre 2006 progresse de 122 M€ par rapport à celui observé au 31 décembre 2005.
 
 <!-- p. 286 -->
-<!-- entete-page: P.L.F. 2008 286 Réclamations suspensives de paiement, redressements et liquidations judiciaires. -->
+
+### Réclamations suspensives de paiement, redressements et liquidations judiciaires.
 
 La fraction des émissions en suspension légale de poursuites représente environ au 31 décembre 2006 :
 
@@ -15388,7 +14755,6 @@ Le poids des restes à recouvrer dans les émissions est plus important en monta
 - pour l'impôt sur les sociétés environ 19 % des cotes, en montant, restent à recouvrer ce qui représente un peu plus de 11 % du nombre des émissions.
 
 <!-- p. 287 -->
-<!-- entete-page: P.L.F. 2008 Voies et Moyens II 287 -->
 
 #### Les émissions effectuées au cours des années 2005 et 2006.
 
@@ -15418,7 +14784,6 @@ Le poids des restes à recouvrer dans les émissions est plus important en monta
 <!-- /tableau -->
 
 <!-- p. 288 -->
-<!-- entete-page: P.L.F. 2008 288 -->
 
 <!-- tableau id=p288-t093 pages=288 -->
 - **Titre** :  Les émissions de 2006.
@@ -15446,7 +14811,6 @@ Le poids des restes à recouvrer dans les émissions est plus important en monta
 <!-- /tableau -->
 
 <!-- p. 289 -->
-<!-- entete-page: P.L.F. 2008 Voies et Moyens II 289 -->
 
 #### ANNEXE I
 
@@ -15484,7 +14848,6 @@ Taux bruts de recouvrement obtenus sur les émissions de contrôle fiscal :
 <!-- /tableau -->
 
 <!-- p. 290 -->
-<!-- entete-page: P.L.F. 2008 290 -->
 
 #### ANNEXE II
 
@@ -15514,7 +14877,6 @@ Proportion en nombre des impositions entièrement soldées (en % des articles é
 <!-- /tableau -->
 
 <!-- p. 291 -->
-<!-- entete-page: P.L.F. 2008 Voies et Moyens II 291 -->
 
 ### C. Impôts dont le recouvrement est assuré par la Direction générale des impôts
 
@@ -15550,7 +14912,6 @@ Le tableau suivant retrace le recouvrement des rappels d’IS et de TS pris en c
 <!-- /tableau -->
 
 <!-- p. 292 -->
-<!-- entete-page: P.L.F. 2008 292 -->
 
 ## III. Poursuites pénales pour fraude fiscale.
 
@@ -15593,7 +14954,6 @@ La commission des infractions fiscales a examiné, au cours de l'année 2006, 99
 <!-- /tableau -->
 
 <!-- p. 293 -->
-<!-- entete-page: P.L.F. 2008 Voies et Moyens II 293 -->
 
 ### B. Décisions de justice rendues depuis 2000
 
@@ -15617,7 +14977,8 @@ La commission des infractions fiscales a examiné, au cours de l'année 2006, 99
 (1) Peines complémentaires, rendues par application de l'article 1750 du code général des impôts.
 
 <!-- p. 294 -->
-<!-- entete-page: P.L.F. 2008 294 III. Plaintes pour escroquerie fiscale -->
+
+## III. Plaintes pour escroquerie fiscale
 
 ## IV. Plaintes pour escroquerie fiscale.
 

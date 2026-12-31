@@ -18,7 +18,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: - 1 - -->
 
 # N° 304
 
@@ -49,7 +48,6 @@ Sénat : 279 (1999-2000).
 Urbanisme.
 
 <!-- p. 2 -->
-<!-- entete-page: - 2 - -->
 
 # SOMMAIRE
 
@@ -81,7 +79,6 @@ Urbanisme.
 <!-- /sommaire -->
 
 <!-- p. 3 -->
-<!-- entete-page: - 3 - -->
 
 <!-- sommaire -->
 - • Article L.122-3 du code de l’urbanisme - Initiative de l’élaboration et périmètre du SCT — p. 64
@@ -116,7 +113,6 @@ Urbanisme.
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: - 4 - -->
 
 <!-- sommaire -->
   - • Article L.123-12 du code de l’urbanisme - Révision du PLU — p. 105
@@ -153,7 +149,6 @@ Urbanisme.
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: - 5 - -->
 
 <!-- sommaire -->
 - • Article 11 - Assouplissement des conditions d’utilisation des biens acquis par préemption — p. 135
@@ -191,7 +186,6 @@ Urbanisme.
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- entete-page: - 6 - -->
 
 <!-- sommaire -->
 - • Article additionnel après l’article 20 sexies - (Article L.146-6 du code de l’urbanisme) - Plan de gestion des sites dans les zones relevant de la loi « littoral » — p. 166
@@ -229,7 +223,6 @@ Urbanisme.
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: - 7 - -->
 
 <!-- sommaire -->
 - • Article L.271-2 du code de la construction et de l’habitation - Interdiction d’un dépôt d’argent avant l’expiration d’un délai de rétractation — p. 204
@@ -266,7 +259,6 @@ Urbanisme.
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: - 8 - -->
 
 <!-- sommaire -->
 - • Article 37 - (Article 28-1 de la loi n° 79-1193 du 27 décembre 1973) - Stationnement public et privé — p. 227
@@ -301,7 +293,6 @@ Urbanisme.
 <!-- /sommaire -->
 
 <!-- p. 9 -->
-<!-- entete-page: - 9 - -->
 
 - Article additionnel après l’article 52 - Exonération de taxe professionnelle sur les véhicules ferroviaires destinés au transport régional de voyageurs ............................................ 255
 
@@ -364,7 +355,6 @@ Urbanisme.
 - Article L.411-6 (nouveau) du code de la construction et de l’habitation - Conventions d’objectifs signées entre l’Etat et les organismes d’HLM..................................... 17
 
 <!-- p. 10 -->
-<!-- entete-page: - 10 - -->
 
 <!-- sommaire -->
 - • Article 62 - Statut des offices publics d’aménagement et de construction (OPAC) — p. 18
@@ -395,7 +385,6 @@ Urbanisme.
 <!-- /sommaire -->
 
 <!-- p. 11 -->
-<!-- entete-page: - 11 - -->
 
 <!-- sommaire -->
 - • Article L.452-2 du code de la construction et de l’habitation - Composition du Conseil d’administration — p. 41
@@ -433,7 +422,6 @@ Urbanisme.
 <!-- /sommaire -->
 
 <!-- p. 12 -->
-<!-- entete-page: - 12 - -->
 
 <!-- sommaire -->
 - • Article 81 - (Article L.123-3 (nouveau) du code de la construction et de l’habitation) - Exécution d’office des travaux dans un immeuble menaçant ruine — p. 59
@@ -473,7 +461,6 @@ Urbanisme.
 <!-- /sommaire -->
 
 <!-- p. 13 -->
-<!-- entete-page: - 13 - -->
 
 <!-- sommaire -->
 - • Article 44 de la loi n° 86-1290 du 23 décembre 1986 - Représentants des associations de locataires — p. 78
@@ -505,7 +492,6 @@ Urbanisme.
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: - 14 - -->
 
 principales propositions de la commission
 
@@ -536,7 +522,6 @@ Pour renforcer les droits des collectivités locales, la commission a prévu que
 - la carte communale serait élaborée par la seule commune (article 4, article L.124-2) ;
 
 <!-- p. 15 -->
-<!-- entete-page: - 15 - -->
 
 - l’Etat fournirait aux communes les études techniques dont il dispose en matière de prévention des risques et de protection de l’environnement (article 1er, article L.121-2) ;
 
@@ -565,7 +550,6 @@ Pour adapter la loi aux spécificités de la montagne, la commission a :
 - prévu que les constructions appartenant au patrimoine montagnard pourront être plus aisément réhabilitées (article 10 ter et additionnel après l’article 19 bis) ;
 
 <!-- p. 16 -->
-<!-- entete-page: - 16 - -->
 
 - reconnu, en zone de montagne, l’existence de zones caractérisées par un habitat individuel discontinu dans lesquelles les constructions nouvelles sont possibles (après l’article 19 bis) ;
 
@@ -590,7 +574,6 @@ La commission a tenu à assurer une compensation équitable des charges qui sero
 - une dotation de compensation pour la modernisation des gares régionales (article L.1614-8-1 du code général des collectivités territoriales) ;
 
 <!-- p. 17 -->
-<!-- entete-page: - 17 - -->
 
 - la compensation du manque à gagner généré par les tarifs sociaux décidés et mis en œuvre par l’Etat (article L.1614-8-1 du code général des collectivités territoriales) ;
 
@@ -611,7 +594,6 @@ Votre commission vous propose :
 - de donner compétence à cette caisse pour gérer deux fonds distincts, l’un relatif à la garantie des prêts locatifs et l’autre chargé de garantir les risques financiers prix par les organismes HLM (article 67 du projet de loi).
 
 <!-- p. 18 -->
-<!-- entete-page: - 18 - -->
 
 # INTRODUCTION
 
@@ -634,7 +616,6 @@ Quant aux délais impartis au Sénat pour étudier ce texte, ils sont extraordin
 C’est donc le 5 avril, soit deux semaines après l’adoption du projet de loi par les députés, que votre commission, désireuse de laisser aux membres de la Haute Assemblée le temps de prendre réellement connaissance de son rapport, a été appelée à examiner ce texte essentiel. C’est dérisoire, eu égard à la longueur (136 pages) de ce dispositif, à la variété et à la technicité de son contenu.
 
 <!-- p. 19 -->
-<!-- entete-page: - 19 - -->
 
 Que reste-t-il, en vérité, des engagements pris, en 1997, par la nouvelle majorité ? Que reste-t-il des instructions données explicitement à tous les ministres -et en particulier au ministre chargé des relations avec le Parlement- par le chef du Gouvernement lors de son arrivée aux affaires, dans une circulaire du 6 juin 1997 publiée au Journal Officiel ?
 
@@ -659,7 +640,6 @@ Il modifie également d’autres textes majeurs, notamment :
 [^1]: 1 Circulaire du 6 juin 1997 relative à l’organisation du travail gouvernemental - Journal officiel du 7 juin 1997.
 
 <!-- p. 20 -->
-<!-- entete-page: - 20 - -->
 
 - la loi n° 82-1153 du 30 décembre 1982 d’orientation des transports intérieurs ;
 
@@ -674,7 +654,6 @@ Un tel procédé a, au demeurant, déjà été utilisé par le Gouvernement qui 
 On ne légifère pas à marche forcée. Votre rapporteur craint que le temps, selon l’adage, n’épargne guère ce que les auteurs de ce projet de loi ont voulu faire sans lui...
 
 <!-- p. 21 -->
-<!-- entete-page: - 21 - -->
 
 # PREMIÈRE PARTIE -
 
@@ -703,7 +682,6 @@ Si, en apparence, ce texte bouleverse l’économie générale du code de l’ur
 L’article 1er du projet de loi modifie le contenu de l’article L.121-1 du code de l’urbanisme qui détaille désormais les principes généraux applicables à tous les documents d’urbanisme (respect de la notion d’« aménagement durable », « économie du territoire » notamment).
 
 <!-- p. 22 -->
-<!-- entete-page: - 22 - -->
 
 Il est si peu normatif qu’en apparence, il semble inoffensif. Il traduit cependant la vision « duale » du territoire, caractéristique de la loi « Voynet », qui oppose les espaces « urbains » aux espaces « naturels » sans reconnaître la spécificité de l’espace « rural ». En outre, il ne change rien au principe « d’économie du territoire » qui fonde, bien souvent, l’interprétation souvent extensive que les services déconcentrés de l’Etat font du principe de « constructibilité limitée ».
 
@@ -718,7 +696,6 @@ Le plan local d’urbanisme (PLU) se substitue, dans le texte initial, au POS. C
 Le régime des « cartes communales » est aussi modifié. Le texte prévoit en effet, qu’une commune dotée d’une carte communale pourra délivrer les permis de construire en son nom propre, comme celles dotées d’un POS. On notera cependant que, comme par le passé, la carte communale sera, selon le texte, élaborée d’un commun accord par la commune et la DDE, cette dernière pouvant, de ce fait, « verrouiller » ce document.
 
 <!-- p. 23 -->
-<!-- entete-page: - 23 - -->
 
 l La modification du régime des opérations d’aménagement est plus symbolique que réelle. La transformation du régime des taxes d’urbanisme est, quant à elle, beaucoup plus technique. Il convient cependant d’observer que la diminution du produit de certaines taxes locales (articles 23 et 24) ne fait l’objet d’aucune compensation.
 
@@ -741,7 +718,6 @@ La Commission des Affaires économiques a affirmé un droit à une constructibil
 D’un point de vue général, votre commission a cherché à renforcer les modalités de concertation, qu’il s’agisse de la concertation avec le public lors de l’élaboration d’un projet urbain, ou lors de la mise en œuvre des dispositions de la loi d’orientation pour la ville.
 
 <!-- p. 24 -->
-<!-- entete-page: - 24 - -->
 
 Dans le même esprit, elle a renforcé les pouvoirs de la commission de conciliation en lui donnant le droit d’opérer en matière de délivrance de permis de construire au nom de l’Etat. De la sorte, l’administration ne pourra plus opposer des refus péremptoires aux demandes des habitants.
 
@@ -768,7 +744,6 @@ En ce qui concerne la montagne, votre commission a tout d’abord conservé l’
 - la création de zones NB permettant le développement d’un habitat individuel lorsque les zones de montagne sont historiquement mitées.
 
 <!-- p. 25 -->
-<!-- entete-page: - 25 - -->
 
 En ce qui concerne la loi « littoral », plusieurs amendements vous seront proposés afin de protéger l’environnement et de permettre une gestion dynamique des sites. La loi est, en effet, si restrictive qu’elle n’autorise même pas l’installation de sanitaires sur le littoral.
 
@@ -793,7 +768,6 @@ l On peut brièvement rappeler que cette loi prévoyait des dispositions spécif
 La commune pouvait remplir cette obligation soit sur la base d’un programme local de l’habitat (PLH) adopté en prenant un engagement triennal de réalisation d’actions foncières et d’acquisitions immobilières nécessaires à la réalisation d’un certain nombre de logements sociaux, soit par le versement d’une contribution financière à un -ou des- organismes désignés par le préfet et habilités à réaliser des acquisitions foncières et immobilières ou des logements sociaux sur le territoire de la commune.
 
 <!-- p. 26 -->
-<!-- entete-page: - 26 - -->
 
 Cet engagement triennal devait être renouvelé si le taux de logement social restait inférieur à 20 %.
 
@@ -812,7 +786,6 @@ S’agissant des objectifs de construction de logements sociaux, les objectifs q
 - les obligations de réaliser des logements sociaux pour la période 1995-1997 étaient de 22.400 logements dont 10.600 à Paris et 7.300 pour le reste de la région. Sur cette base, 70 % ont atteint leurs objectifs dont 80 % en Ile de France, mais 27 communes n’ont réalisé aucun logement social.
 
 <!-- p. 27 -->
-<!-- entete-page: - 27 - -->
 
 <!-- tableau id=p027-t136 pages=27 -->
 - **Titre** : Au total, 28.340 logements sociaux ont été réalisés qui se répartissent ainsi :
@@ -839,7 +812,6 @@ Ceci a pour conséquence, notamment, de faire disparaître tout le parc social d
 Le projet de loi supprime le dispositif alternatif laissant le choix aux communes de construire ou de verser une participation financière, en rendant obligatoire le versement d’une contribution qui devra accompagner la réalisation de logements sociaux selon des objectifs calculés sur une période triennale. Le montant de cette contribution est diminué des sommes engagées par la commune pour la réalisation desdits logements sociaux.
 
 <!-- p. 28 -->
-<!-- entete-page: - 28 - -->
 
 Le projet de loi, en outre, renforce considérablement le dispositif de substitution, qui autorise le préfet, après avoir constaté la carence d’une commune à faire construire des logements sociaux en lieu et place des collectivités locales.
 
@@ -864,7 +836,6 @@ S’agissant des articles 25 à 29 eux-mêmes, le dispositif qui vous est propos
 - fait le choix d’un développement diversifié du logement social en prenant en compte l’accession sociale à la propriété. Elle récuse ainsi le principe d’un parcours résidentiel uniforme et standardisé n’autorisant aux populations modestes ou défavorisées que l’unique solution d’un logement locatif social.
 
 <!-- p. 29 -->
-<!-- entete-page: - 29 - -->
 
 Ce souci est partagé par beaucoup d’élus et d’acteurs locaux intervenant en matière d’habitat et on peut citer les propos de Mme Marie-Thérèse Lienemann, présidente du Comité national de l’habitat lors de la réunion plénière du 13 janvier 2000, au cours de laquelle le projet de loi a été examiné :
 
@@ -885,7 +856,6 @@ Le Titre III du projet de loi comporte quatre sections.
 Il s’agit, tout d’abord, de mettre la politique des déplacements en cohérence avec les nouveaux mécanismes d’urbanisme.
 
 <!-- p. 30 -->
-<!-- entete-page: - 30 - -->
 
 La première section du titre III (articles 35 à 40 quater) traite ainsi des plans de déplacements urbains dont les auteurs de la réforme souhaitent qu’ils s’articulent avec les nouveaux schémas de cohérence territoriale.
 
@@ -902,7 +872,6 @@ La troisième section du titre III (articles 44 à 50) a pour principal objet de
 Cette ouverture de l’actuel STP à la région ne manquera pas de susciter une petite « révolution culturelle » au sein d’un organisme qui associe jusqu’à présent, sur un pied d’égalité, représentants de l’Etat d’une part, départements de l’Ile-de-France et ville de Paris d’autre part, à l’exclusion de la région qui, pourtant, participe au financement des infrastructures de transport dans le cadre du contrat de plan Etat-région.
 
 <!-- p. 31 -->
-<!-- entete-page: - 31 - -->
 
 Il convenait donc de revenir sur une anomalie historique. La région Ile-de-France participera désormais au conseil d’administration du syndicat (sur un pied d’égalité avec la ville de Paris) et contribuera, en corollaire, aux charges d’exploitation.
 
@@ -929,7 +898,6 @@ Présidé par le président du conseil régional d’Ile-de-France ou son repré
 - des collectivités participant au financement des services de transport de voyageurs en Ile-de-France et non membres du syndicat.
 
 <!-- p. 32 -->
-<!-- entete-page: - 32 - -->
 
 Enfin, la section 4 du titre III du projet de loi (articles 51 à 59 bis) porte sur la régionalisation des transports collectifs d’intérêt régional et principalement des services ferroviaires.
 
@@ -952,7 +920,6 @@ La LOTI a prévu que l’organisation des liaisons ferroviaires inscrites au pla
 [^1]: 1 Rapport de la commission d’enquête chargée d’examiner l’évolution de la situation financière de la SNCF, les conditions dans lesquelles cette société remplit ses missions de service public, les relations qu’elle entretient avec les collectivités locales et son rôle en matière d’aménagement du territoire, crééé en vertu d’une résolution adoptée par le Sénat le 20 décembre 1992.
 
 <!-- p. 33 -->
-<!-- entete-page: - 33 - -->
 
 Cette faculté a constitué le premier engagement des régions dans le domaine ferroviaire.
 
@@ -981,7 +948,6 @@ Le transport ferroviaire régional peut être, aujourd’hui, résumé en quelqu
 - 300 entreprises routières associées ;
 
 <!-- p. 34 -->
-<!-- entete-page: - 34 - -->
 
 - 80 gares desservies par taxi TER ;
 
@@ -1012,7 +978,6 @@ On estime que l’expérimentation a permis une augmentation de 6 % du nombre de
 - la région Alsace : 8 allers/retours supplémentaires par jour sur la ligne Strasbourg-Mulhouse, depuis le 30 août 1998, soit 16 dessertes quotidiennes ;
 
 <!-- p. 35 -->
-<!-- entete-page: - 35 - -->
 
 - la région Nord-Pas-de-Calais : 15 trains supplémentaires par jour sur la ligne Lille-Aulnoye-Jeumont/Hirson, depuis le 29 novembre 1998 ; l’offre est accentuée globalement de 43 % et comprend désormais 18 dessertes quotidiennes ;
 
@@ -1031,7 +996,6 @@ Votre commission juge, tout d’abord, raisonnable le choix de la date du 1er ja
 Cette échéance a été acceptée par l’association représentative de toutes nos régions. Le Gouvernement et l’Assemblée nationale en sont tombés d’accord. Il n’y a plus lieu d’y revenir.
 
 <!-- p. 36 -->
-<!-- entete-page: - 36 - -->
 
 En revanche, votre commission a estimé que la ressource prévue par le projet de loi au titre de la compensation financière des régions était très insuffisante.
 
@@ -1050,7 +1014,6 @@ Tous les amendements de votre commission s’inscrivent dans une volonté de com
 Ne pas donner aux régions les moyens véritables de leurs ambitions pourrait déboucher sur l’échec pur et simple de la régionalisation.
 
 <!-- p. 37 -->
-<!-- entete-page: - 37 - -->
 
 ### IV. L’HABITAT
 
@@ -1065,7 +1028,6 @@ S’agissant des articles relatifs aux compétences des organismes d’HLM, les 
 La commission a, enfin, étudié toutes ces mesures dans un état d’esprit constructif en cherchant, autant que faire se peut, à simplifier les procédures, renforcer la cohérence interne des dispositifs, et responsabiliser les acteurs locaux compétents en matière de logements.
 
 <!-- p. 38 -->
-<!-- entete-page: - 38 - -->
 
 # DEUXIÈME PARTIE -
 
@@ -1084,7 +1046,6 @@ La Commission des Affaires économiques vous propose d’adopter un amendement t
 ### ainsi modifié.
 
 <!-- p. 39 -->
-<!-- entete-page: - 39- -->
 
 Section 1 -
 
@@ -1099,7 +1060,6 @@ Cet article a pour objet de donner une nouvelle rédaction aux articles L.121-1,
 La Commission des Affaires économiques considère que la transformation de l’appellation des plans d’occupation des sols en plans locaux d’urbanisme est inopportune. Elle constate, en effet, que nos concitoyens en général et les élus locaux, en particulier, se sont accoutumés à l’appellation « POS » et que la modification de leur dénomination est de nature à induire des confusions. C’est pourquoi, elle vous propose un amendement tendant à substituer la référence au POS à celle faite au PLU dans l’intitulé du chapitre Ier du titre « du livre Ier » du code de l’urbanisme et, par coordination, dans l’ensemble du texte.
 
 <!-- p. 40 -->
-<!-- entete-page: - 40- -->
 
 Article L.121-1 du code de l’urbanisme -
 
@@ -1130,7 +1090,6 @@ Pour ce faire, ces documents tiennent compte :
 - de l’équilibre entre emploi et habitat ;
 
 <!-- p. 41 -->
-<!-- entete-page: - 41- -->
 
 - des moyens de transport ;
 
@@ -1171,7 +1130,6 @@ Les dispositions de cet article sont, à l’évidence, peu normatives. Elles re
 - à la limitation de la circulation automobile.
 
 <!-- p. 42 -->
-<!-- entete-page: - 42- -->
 
 L’Assemblée nationale n’a apporté que des compléments au texte initial, en particulier :
 
@@ -1192,7 +1150,6 @@ Si nul ne peut être défavorable à la poursuite des objectifs généraux défi
 [^1]: 1 Cf. Jean Ménanteau « Les « accourus » repeuplent les campagnes » dans Le Monde des 24 et 25 octobre 1999, page 13.
 
 <!-- p. 43 -->
-<!-- entete-page: - 43- -->
 
 Quant au 3° du même texte, il met, en apparence, sur un même pied l’utilisation économe de l’espace urbain et celle de l’espace naturel, expression dont la signification est doublement confuse.
 
@@ -1213,7 +1170,6 @@ Seul un souci d’harmonisation terminologique justifie que le texte ait recours
 C’est donc par un raccourci que l’on vise les espaces naturels en les opposant aux espaces urbains. Votre Commission des Affaires économiques souhaite obtenir des précisions du Gouvernement sur l’ensemble de ces définitions.
 
 <!-- p. 44 -->
-<!-- entete-page: - 44- -->
 
 Votre rapporteur constate, au demeurant, que les communes qui devaient déjà trouver un « équilibre » entre les diverses préoccupations contradictoires mentionnées à l’article L.110 du code de l’urbanisme risquent de se trouver contraintes à un exercice « d’équilibrisme », voire de « funambulisme » pour parvenir à respecter l’ensemble des principes énumérés par le nouvel article L.121–1 (nouveau).
 
@@ -1228,7 +1184,6 @@ l Il convient également de bien distinguer les différents aspects du « contin
 l Comme l’a montré la proposition de loi n° 160 (Sénat, 1999-2000) de M. Jean-Paul Hugot, et comme l’a souligné le rapport du groupe de travail précité sur la modernisation du droit de l’urbanisme, il est souhaitable de mieux prendre en compte le sous-sol dans le droit de l’urbanisme. Il doit, lui aussi, être préservé, au même titre que les écosystèmes et les espaces verts. (amendement au (3°) de l’article L.121-1 du code de l’urbanisme).
 
 <!-- p. 45 -->
-<!-- entete-page: - 45- -->
 
 l La Commission des Affaires économiques juge enfin souhaitable de soumettre les directives territoriales d’aménagement (DTA), qui sont élaborées par l’Etat, à l’ensemble des dispositions de l’article L.121-1 (nouveau) du code de l’urbanisme. Dans le texte transmis au Sénat, le chapitre Ier du code de l’urbanisme ne concerne que les SCT, les PLU et les cartes communales, tous documents élaborés par les collectivités locales. Or, on ne voit pas pourquoi l’Etat s’affranchirait des règles qu’il impose aux collectivités locales. (amendement à la fin de l’article L.121-1 du code de l’urbanisme).
 
@@ -1247,7 +1202,6 @@ Il prévoit, en outre, que le préfet, organe de l’Etat dans le département, 
 [^1]: 1 On trouvera leur définition aux articles R.121-13 et R.490-5 du code de l’urbanisme.
 
 <!-- p. 46 -->
-<!-- entete-page: - 46- -->
 
 - les servitudes d’utilité publique affectant l’utilisation des sols ;
 
@@ -1264,7 +1218,6 @@ Votre Commission des Affaires économiques souhaiterait obtenir du Gouvernement 
 La procédure du « porter à connaissance » est aujourd’hui théoriquement mise en œuvre dans un délai de deux mois à compter de la transmission de la délibération portant élaboration d’un schéma directeur de trois mois pour un POS1. En pratique, il n’est pas rare que ces délais ne soient pas respectés. Du fait de cet article, elle sera désormais permanente, le préfet devant porter à connaissance les informations dont il dispose et qui seraient de nature à faciliter la préparation d’un document d’urbanisme.
 
 <!-- p. 47 -->
-<!-- entete-page: - 47- -->
 
 L’Assemblée nationale n’a adopté qu’un seul amendement à cet article, aux termes duquel les porter à connaissance seront tenus à la disposition du public.
 
@@ -1279,7 +1232,6 @@ Il semble également souhaitable de prévoir que l’Etat établira une synthès
 [^1]: 1 Articles R..122-6 et R.123-5 du code de l’urbanisme.
 
 <!-- p. 48 -->
-<!-- entete-page: - 48- -->
 
 Article L.121-4 du code de l’urbanisme -
 
@@ -1310,7 +1262,6 @@ L’Assemblée nationale n’a pas apporté de modifications à cet article.
 Votre commission ne vous propose aucune modification à cet article.
 
 <!-- p. 49 -->
-<!-- entete-page: - 49- -->
 
 Article L.121-5 du code de l’urbanisme -
 
@@ -1331,7 +1282,6 @@ Les modalités d’accès au projet de schéma ou de plan sont déterminées par
 A cet article, la Commission des Affaires économiques vous propose d’adopter un amendement tendant à prévoir que le Conservatoire du littoral dans les zones littorales et les Conseils d’architecture, d’urbanisme et de l’environnement, lorsqu’ils existent, puissent, s’ils le souhaitent, être consultés lors de l’élaboration des documents d’urbanisme.
 
 <!-- p. 50 -->
-<!-- entete-page: - 50- -->
 
 Article L.121-6 du code de l’urbanisme -
 
@@ -1354,7 +1304,6 @@ Le texte dispose, enfin, que les propositions de la commission sont rendues publ
 A cet article, l’Assemblée nationale n’a adopté qu’un seul amendement qui tend à permettre au préfet, aux communes et à leurs groupements de saisir la commission de conciliation pour qu’elle formule des propositions concernant la localisation d’équipements publics relevant de la législation des installations classées, lorsque ces collectivités ne parviennent pas à un accord quant à cette localisation.
 
 <!-- p. 51 -->
-<!-- entete-page: - 51- -->
 
 l La Commission des Affaires économiques vous propose d’étendre la compétence de la Commission de conciliation aux autorisations d’occupation du sol délivrées au nom de l’Etat.
 
@@ -1369,7 +1318,6 @@ l La première tend à permettre aux demandeurs de permis de construire et d’a
 l La seconde vise à proroger, lorsqu’un particulier saisit la commission de conciliation au sujet d’un permis de construire, tant le délai de validité de cet acte que le délai du recours pour excès de pouvoir, à proportion de la durée de l’instance devant la commission de conciliation. Faute d’une telle précision, les requérants n’auraient aucun intérêt à s’adresser à la commission de conciliation lorsque celle-ci rendrait sa décision, le recours pour excès de pouvoir serait frappé de forclusion et le délai de validité du permis de construire (deux ans) serait, en partie, entamé (amendement au deuxième alinéa de l’article L.121-6 du code de l’urbanisme).
 
 <!-- p. 52 -->
-<!-- entete-page: - 52- -->
 
 l Il vous est enfin proposé de revenir sur la modification adoptée par l’Assemblée nationale afin d’étendre la compétence de la commission de conciliation à la localisation des équipements publics relevant de la législation applicable aux installations classées (amendement supprimant le dernier alinéa de l’article L.121-6 du code de l’urbanisme).
 
@@ -1388,7 +1336,6 @@ L’Assemblée nationale n’a adopté à cet article qu’un amendement de port
 Votre commission ne vous propose pas de modification à cet article.
 
 <!-- p. 53 -->
-<!-- entete-page: - 53- -->
 
 Article L.121-8 du code de l’urbanisme -
 
@@ -1415,7 +1362,6 @@ Article L.121-9 du code de l’urbanisme -
 Cet article, que l’Assemblée nationale a adopté en l’état, prévoit que des décrets en Conseil d’Etat détermineront, en tant que de besoin, les conditions d’application du chapitre 2. Ils préciseront notamment la nature des projets d’intérêt général dont la définition figure à l’article R.121-13 du code de l’urbanisme, qui doivent présenter un caractère d’utilité publique et arrêteront la liste des opérations d’intérêt national mentionnées à l’article L.121-2.
 
 <!-- p. 54 -->
-<!-- entete-page: - 54- -->
 
 L’Assemblée nationale a également adopté, à la fin de l’article premier, un amendement de Madame Bricq qui tend à prendre en compte les problèmes spécifiques posés dans des territoires périurbains voisins des agglomérations soumises à une forte pression foncière. En effet, ceux-ci ne peuvent prétendre recevoir l’appellation de parc naturel régional. L’amendement précité vient après un amendement du même auteur, adopté à l’article 25 de la loi d’orientation n° 99-533 du 23 juin 1999, lequel tendait à permettre qu’une charte de pays vise à préserver et requalifier le patrimoine naturel, paysager et culturel et à conforter les espaces agricoles et forestiers de territoires soumis à une forte pression d’urbanisation et d’artificialisation).
 
@@ -1434,7 +1380,6 @@ Article additionnel après l’article premier -
 Les lois « montagne » et « littoral » conduisent souvent quasiment à interdire tout développement à des communes sur le territoire desquelles elles sont conjointement applicables. C’est pourquoi, sans les modifier, il serait souhaitable de préciser leur champ d’application en astreignant l’Etat à produire, lorsqu’une commune voit son développement presque totalement entravé par l’une de ces lois, une étude sur la constructibilité résiduelle. En théorie, une telle étude peut d’ores et déjà être réalisées aux frais des communes. Cependant, en pratique, son élaboration est très coûteuse. Le Gouvernement lui-même est conscient des difficultés rencontrées, en montagne, pour l’application des lois précitées. M. Le secrétaire d’Etat au logement a d’ailleurs reconnu, devant l’Assemblée nationale, que « pour définir les espaces dans lesquels la loi littoral et la loi montagne pourraient se superposer, un travail d’identification s’impose »1
 
 <!-- p. 55 -->
-<!-- entete-page: - 55- -->
 
 Il vous est proposé d’adopter un article additionnel tendant à modifier l’article L.110 du code de l’urbanisme afin d’instituer un droit à une constructibilité minimale, exercé sur la base d’une étude de constructibilité résiduelle.
 
@@ -1457,7 +1402,6 @@ Cet article détermine le régime juridique des schémas de cohérence territori
 [^1]: 1 JORF, Assemblée nationale, 2ème séance du 14 mars 2000, page 1900.
 
 <!-- p. 56 -->
-<!-- entete-page: - 56- -->
 
 ###  Contenu du projet de loi initial l Contenu des SCT
 
@@ -1488,7 +1432,6 @@ Dans le domaine des transports, les SCT ont une incidence déterminante puisqu�
 En matière d’équipement commercial, le SCT détermine des orientations relatives à la « localisation préférentielle des commerces dans l’agglomération » et les conditions de réalisation des aires de stationnement.
 
 <!-- p. 57 -->
-<!-- entete-page: - 57- -->
 
 ### l Effets des SCT et place dans la hiérarchie des normes
 
@@ -1515,7 +1458,6 @@ Par comparaison avec le droit actuellement applicable aux schémas directeurs, l
 [^1]: 1 Rapport sur l’exécution de la loi n° 73-1193 pour 1998, page 75.
 
 <!-- p. 58 -->
-<!-- entete-page: - 58- -->
 
 - du PLH (qui doit désormais être « compatible » avec lui alors qu’il ne devait que « tenir compte » des options d’aménagement déterminées par le schéma directeur en vertu de l’article L.302-1 du code de la construction et de l’habitation) ;
 
@@ -1536,7 +1478,6 @@ La principale modification apportée par l’Assemblée nationale à cet article
 Alors que le sixième alinéa du texte initial disposait que le chapitre du SCT relatif à l’équipement commercial devait être compatible avec le SDEC, le texte transmis prévoit que le SDEC sera, comme le PLU, compatible avec le SCT. Désormais le SCT prime donc sur le SDEC, comme en dispose l’alinéa 10. Une modification analogue a été introduite pour régler le problème posé par la portée des autorisations d’exploitation commerciale. Selon le texte initial, celles-ci devaient « prendre en compte » les orientations des SCT. Cette rédaction n’indiquait pas clairement que ces autorisations occupaient une place inférieure, par rapport au SCT, dans la hiérarchie des normes d’urbanisme.
 
 <!-- p. 59 -->
-<!-- entete-page: - 59- -->
 
 Pour remédier à cette incertitude, l’Assemblée nationale a supprimé toute référence à la « prise en compte » des orientations en supprimant le neuvième alinéa, et en précisant, au dernier alinéa, que les autorisations d’exploitation commerciale doivent, elles aussi, être compatibles avec le SCT.
 
@@ -1559,7 +1500,6 @@ Il est, en effet, souhaitable que le plan d’occupation des sols repose sur un 
 Il importe que le rapport de présentation cesse d’être un constat pour devenir l’expression claire d’un projet débattu au sein de la commune, car l’urbanisme a bel et bien une dimension politique.
 
 <!-- p. 60 -->
-<!-- entete-page: - 60- -->
 
 [...] En outre, il n’est, semble-t-il, pas rare que certaines dispositions du POS soient élaborées, avec l’aide des services déconcentrés de l’Etat sur la base de « modèles-types » inadaptés aux réalités locales et sources de conflits d’interprétation ultérieurs ».
 
@@ -1580,7 +1520,6 @@ Alors que l’Assemblée nationale avait adopté un texte prévoyant que le SCT 
 L’amendement reprend sans modification les règles de compatibilité adoptées par l’Assemblée nationale. La mention des arrondissements de Paris, Marseille et Lyon pour l’élaboration des schémas de secteur, est, quant à elle, supprimée.
 
 <!-- p. 61 -->
-<!-- entete-page: - 61- -->
 
 Article L.122-2 du code de l’urbanisme -
 
@@ -1599,7 +1538,6 @@ Le troisième alinéa permet cependant d’ouvrir des zones « NA » à la const
 L’ensemble de ces dispositions ne serait applicable qu’à compter du 1er janvier 2002.
 
 <!-- p. 62 -->
-<!-- entete-page: - 62- -->
 
 Cet article prévoit enfin de donner valeur de SCT :
 
@@ -1626,7 +1564,6 @@ On notera, en outre, que cet article n’a pas pour effet d’abroger les dispos
 Ä L’Assemblée nationale a également adopté un amendement tendant à assouplir le dispositif de cet article dont les conséquences sont difficilement mesurables. Constatant que l’application du projet de loi initial aurait pour effet d’interdire l’urbanisation nouvelle sur toutes les parties du territoire qui ne sont pas couvertes par un SCT, les députés ont souhaité limiter les conséquences d’une mesure aussi funeste qu’irréaliste. Aussi ont-ils adopté un amendement tendant à excepter de l’application de cet article « les communes situées à plus de quinze kilomètres de la périphérie d’une agglomération de plus de 15.000 habitants au sens du recensement général de la population, et à plus de quinze kilomètres du rivage de la mer » (nouvel alinéa 5). »
 
 <!-- p. 63 -->
-<!-- entete-page: - 63- -->
 
 Cette modification montre que le texte initial présentait l’inconvénient de s’appliquer à l’ensemble du territoire. La mise en œuvre de la solution retenue par l’Assemblée nationale rencontre, quant à elle, dans sa brutalité, de sérieuses difficultés. En premier lieu, elle ne précise pas clairement si l’interdiction s’applique aux communes, dont le territoire est en partie ou en totalité traversé par la limite extérieure de la bande de quinze kilomètres.
 
@@ -1639,7 +1576,6 @@ Enfin, n’est-il pas quelque peu singulier, dans un texte ou l’on souhaite as
 Pour toutes les raisons ci-dessus exposées, votre commission vous demande de supprimer cet article.
 
 <!-- p. 64 -->
-<!-- entete-page: - 64- -->
 
 Article L.122-3 du code de l’urbanisme -
 
@@ -1674,7 +1610,6 @@ Le SCT couvre un territoire « d’un seul tenant et sans enclave », à l’ins
 - des schémas de développement commercial ;
 
 <!-- p. 65 -->
-<!-- entete-page: - 65- -->
 
 - des programmes locaux de l’habitat ;
 
@@ -1707,7 +1642,6 @@ L’Assemblée nationale a apporté quatre modifications à cet article :
 - elle a prévu la notification de la délibération qui prescrit l’élaboration du SCT au préfet, au président du conseil régional, au président du conseil général, aux représentants de l’autorité compétente en matière d’organisation des transports urbains et aux organismes associés à l’élaboration du SCT en vertu de l’article L.121-4 (premier paragraphe) ;
 
 <!-- p. 66 -->
-<!-- entete-page: - 66- -->
 
 - elle a souhaité souligner que le SCT est préparé en concertation avec les populations concernées ;
 
@@ -1728,7 +1662,6 @@ l La Commission des Affaires économiques estime souhaitable de garantir les dro
 - d’éviter que le jeu des majorités qualifiées n’aboutisse à intégrer contre son gré dans le périmètre du schéma de cohérence territoriale un établissement public de coopération intercommunale à fiscalité propre qui souhaiterait faire prévaloir une autre cohérence territoriale dans le cadre d’un autre SCT. La détermination du périmètre du SCT ne saurait servir de prétexte pour remettre en cause une organisation intercommunale existante (amendement au III de l’article L.122-3 du code de l’urbanisme) ;
 
 <!-- p. 67 -->
-<!-- entete-page: - 67- -->
 
 Il vous est, en outre proposé :
 
@@ -1747,7 +1680,6 @@ Enfin, la dissolution de l’établissement public compétent emporte abrogation
 [^1]: 1 Article L. 122-1-1 du code de l’urbanisme.
 
 <!-- p. 68 -->
-<!-- entete-page: - 68- -->
 
 L’Assemblée nationale n’a apporté que deux modifications à cet article afin de prévoir :
 
@@ -1768,7 +1700,6 @@ La Commission des Affaires économiques vous proposera, outre un amendement de c
 [^1]: 1 Conseil d’Etat : L’urbanisme, pour un droit plus efficace, Paris, 1992, page 139.
 
 <!-- p. 69 -->
-<!-- entete-page: - 69- -->
 
 Article L.122-5 du code de l’urbanisme -
 
@@ -1785,7 +1716,6 @@ L’Assemblée nationale a adopté cet article sans modification.
 Votre commission ne vous propose aucune modification à cet article.
 
 <!-- p. 70 -->
-<!-- entete-page: - 70- -->
 
 Article L.122-6 du code de l’urbanisme -
 
@@ -1814,7 +1744,6 @@ Les schémas directeurs sont actuellement élaborés par les EPCI ou les syndica
 [^1]: 1 Articles L.122–1–1 alinéa 6, L.121-4, L.121-7 du code de l’urbanisme.
 
 <!-- p. 71 -->
-<!-- entete-page: - 71- -->
 
 - les chambres de commerce et d’industrie ;
 
@@ -1839,7 +1768,6 @@ L’Assemblée nationale a adopté un amendement rédactionnel à cet article (1
 La Commission des Affaires économiques vous propose d’y adopter un amendement tendant à permettre d’une part, la consultation, à leur demande, des maires des communes voisines (limitrophes ou non, ce concept étant d’ores et déjà utilisé à l’article L.123-3-2 1er alinéa) et des EPCI voisins et, d’autre part, la consultation d’instances qui ne le sont, actuellement, pas (amendement aux alinéas de l’article L.122-7 du code de l’urbanisme).
 
 <!-- p. 72 -->
-<!-- entete-page: - 72- -->
 
 Article L.122-8 du code de l’urbanisme -
 
@@ -1880,7 +1808,6 @@ En outre, le dernier alinéa prévoit que sont consultées à leur demande sur l
 [^1]: 1 Article L.122-1-2 du code de l’urbanisme.
 
 <!-- p. 73 -->
-<!-- entete-page: - 73- -->
 
 - les associations agréées de protection de l’environnement dont le régime résulte de l’article L.252-1 du code rural.
 
@@ -1899,7 +1826,6 @@ Cet article apporte plusieurs modifications au mécanisme destiné à permettre 
 [^1]: 1 CE commune de Savenay, 13 février 1992.
 
 <!-- p. 74 -->
-<!-- entete-page: - 74- -->
 
 Ces dispositions ne sont pas applicables aux communautés urbaines, aux communautés d’agglomérations et aux communautés de communes dont les modalités de retrait sont fixées par la loi n° 99-586 du 12 juillet 1999 relative au renforcement et à la simplification de la coopération intercommunale.
 
@@ -1916,7 +1842,6 @@ Les principales modifications de la procédure visée à l’article L.122-1-3 a
 - le délai imparti au conseil municipal est allongé, puisqu’il dispose désormais de trois mois au lieu de quinze jours pour faire part de son désaccord (est en outre abrogé le délai de six mois à l’issue duquel, si la modification n’est pas acquise, la commune se retire du schéma directeur).
 
 <!-- p. 75 -->
-<!-- entete-page: - 75- -->
 
 Comme on le verra ci-après, si le conflit persiste après l’avis du préfet, l’article L.122-12 nouveau donne aux communes, dont les intérêts essentiels sont menacés et qui n’obtiennent pas satisfaction, le droit de se retirer du SCT, même si ce départ crée une enclave dans le SCT, par dérogation à la règle selon laquelle celui-ci est « d’un seul tenant et sans enclave ».
 
@@ -1937,7 +1862,6 @@ Désormais, la procédure prévue par la loi n° 83-630 du 12 juillet 1983 relat
 [^1]: 1 Article L.122-1-2.
 
 <!-- p. 76 -->
-<!-- entete-page: - 76- -->
 
 Le SCT, les avis des personnes consultées et, le cas échéant, la délibération de la commune estimant qu’un de ses intérêts essentiels est lésé, sont soumis à une véritable enquête publique, alors que le schéma directeur « arrêté » était seulement « mis à la disposition » pendant un mois en vertu de l’article L.122-1-2, premier alinéa.
 
@@ -1968,7 +1892,6 @@ Une fois approuvé, le SCT est transmis :
 Les modalités d’entrée en vigueur du SCT sont, dans leurs grandes lignes, analogues à celles du schéma directeur, prévues par l’article L.122-1-3 du code de l’urbanisme, moyennant quelques simplifications. Le principe de base demeure inchangé : le schéma est exécutoire à l’issue d’un délai de deux mois1 suivant la transmission au représentant de l’Etat de la délibération par laquelle il est approuvé. Cette règle connaît cependant une exception puisque le préfet conserve, comme par le passé, la faculté de demander, par lettre motivée, des modifications lorsque les dispositions du schéma :
 
 <!-- p. 77 -->
-<!-- entete-page: - 77- -->
 
 - ne sont pas compatibles avec les DTA ou les dispositions particulières des lois « montagne » ou « littoral » ;
 
@@ -1989,7 +1912,6 @@ Le régime de droit commun applicable au retrait d’une commune d’un SCT rés
 [^1]: 1 Soixante jours actuellement.
 
 <!-- p. 78 -->
-<!-- entete-page: - 78- -->
 
 Lorsqu’une commune a, en application de l’article L.121-9 (nouveau), demandé des modifications du projet de SCT et que sa demande a reçu l’avis favorable du préfet, son conseil municipal jouit, dans les deux mois de la notification de la délibération portant approbation du SCT, de la faculté d’opter pour le retrait de la commune. La même règle est applicable à un EPCI qui aurait émis une demande de modification à des fins analogues. Dans ce cas, le préfet a compétence liée pour constater le retrait, par dérogation au droit commun qui résulte du code général des collectivités locales.
 
@@ -2002,7 +1924,6 @@ L’Assemblée nationale -qui, rappelons-le, a prévu que toute commune, quelle 
 Votre commission ne vous propose aucune modification à cet article.
 
 <!-- p. 79 -->
-<!-- entete-page: - 79- -->
 
 Article L.122-13 du code le l’urbanisme -
 
@@ -2021,7 +1942,6 @@ Cet article, que l’Assemblée nationale a adopté dans la rédaction initiale,
 L’introduction de cette « clause de rendez-vous » constitue une innovation en droit de l’urbanisme, puisqu’actuellement, la validité des schémas directeurs n’est soumise à aucun délai par le même code et qu’il était même interdit par le droit en vigueur d’abroger un plan d’occupation des sols (article L.123-4-1 du code de l’urbanisme). Cette situation est dommageable car la plupart des schémas directeurs vieillissent sans être modifiés, puis demeurent obsolètes sans être abrogés. Sur 219 schémas directeurs, au moins 150 mériteraient d’être révisés. Pire, il arrive qu’un POS étant annulé, on doive, en vertu de l’article L.125-5 du code de l’urbanisme, faire application du document antérieurement en vigueur qui peut être un schéma directeur d’aménagement et d’urbanisme (SDAU) vieux de plusieurs dizaines d’années, dont le contenu est matériellement inapplicable.
 
 <!-- p. 80 -->
-<!-- entete-page: - 80- -->
 
 Désormais, l’organe délibérant du syndicat ou de l’EPCI chargé de l’élaboration du schéma directeur sera tenu, avant l’expiration d’un délai de dix ans suivant son approbation ou sa dernière révision, de « procéder à son analyse » et de « délibérer sur son maintien en vigueur ou sa mise en révision ». Faute de quoi, le schéma de cohérence territoriale sera caduc, ce qui aura notamment pour effet d’interdire l’ouverture à la construction des zones d’urbanisation future délimitées figurant au PLU, en application de l’article L.122-2 nouveau.
 
@@ -2044,7 +1964,6 @@ Cette dernière consiste en :
 - un examen conjoint du dossier par l’Etat, l’établissement public chargé de l’élaboration du SCT, les collectivités locales et organismes qui participent à son élaboration ;
 
 <!-- p. 81 -->
-<!-- entete-page: - 81- -->
 
 - un avis des communes et des groupements situés dans le périmètre du SCT.
 
@@ -2075,7 +1994,6 @@ Cette règle s’applique notamment :
 Cette règle est d’autant plus nécessaire que plusieurs des documents appartenant à une des catégories précitées peuvent être établis, chacun pour un territoire spécifique, dans le périmètre du SCT. Ainsi compte-t-on douze PDU différents dans l’aire métropolitaine de Marseille, chacun d’entre eux étant élaboré par une autorité organisatrice du transport, étant entendu que le territoire d’une commune ne peut être inclus que dans un seul PDU.
 
 <!-- p. 82 -->
-<!-- entete-page: - 82- -->
 
 Votre commission ne vous propose aucune modification à cet article.
 
@@ -2096,7 +2014,6 @@ Cet article a pour objet d’instituer un régime transitoire entre les schémas
 Il soumet les schémas directeurs approuvés avant l’entrée en vigueur de la loi « SRU » au même régime que les SCT. Ces schémas demeurent en vigueur jusqu’à leur prochaine révision. En conséquence, le délai de dix ans à l’issue duquel le SCT doit être réexaminé leur est applicable. Si l’établissement public qui a établi le schéma directeur est dissous, les communes concernées sont tenues d’en constituer un nouveau avant le 1er janvier 2002, faute de quoi le schéma directeur est caduc.
 
 <!-- p. 83 -->
-<!-- entete-page: - 83- -->
 
 Dans le cas où une opération incompatible avec le contenu du schéma doit être menée à bien, sous réserve de l’enquête publique prévue par l’article L.122-15 nouveau, l’examen des dispositions proposées par l’Etat pour assurer la mise en compatibilité du schéma est effectuée « avec l’ensemble des communes concernées ».
 
@@ -2113,7 +2030,6 @@ Outre un amendement rédactionnel au quatrième alinéa, l’Assemblée national
 Le régime transitoire applicable aux schémas directeurs en cours de révision ou de modification est inspiré de celui prévu pour les PLU par l’article L.123-17 dernier alinéa. Il prévoit que l’acte portant élaboration, modification ou révision d’un schéma directeur vaut prescription d’un SCT, élaboré dans les conditions prévues par la loi « SRU ».
 
 <!-- p. 84 -->
-<!-- entete-page: - 84- -->
 
 Quant aux schémas directeurs en cours de modification dont l’application anticipée a été décidée avant l’entrée en vigueur de la loi, ils demeurent en vigueur jusqu’à l’approbation de la révision du SCT et au plus tard jusqu’à l’expiration du délai de trois ans prévu par l’article L.122-6 du code de l’urbanisme avant le terme duquel le nouveau schéma doit être approuvé (alinéas 6 et 7).
 
@@ -2138,7 +2054,6 @@ Votre commission ne vous propose aucune modification à cet article.
 ### Votre commission vous demande d’adopter l’ensemble de cet article 2 ainsi amendé.
 
 <!-- p. 85 -->
-<!-- entete-page: - 85- -->
 
 Article 3 -
 
@@ -2163,7 +2078,6 @@ Ces règles sont au nombre de trois, puisque le PLU :
 - présente le projet de développement de la commune et fixe les règles générales et servitudes d’utilisation du sol, qui peuvent comporter l’interdiction de construire ;
 
 <!-- p. 86 -->
-<!-- entete-page: - 86- -->
 
 - doit être compatible avec des documents de portée normative supérieure : SCT, charte d’un PNR, PDU et PLH ;
 
@@ -2184,7 +2098,6 @@ L’innovation tient au fait que, désormais, les PLU devront aussi être compat
 [^1]: 1 Ces chartes fixent « les orientations de protection, de mise en valeur et de développement du territoire et les mesures permettant leur mise en œuvre. Elles comportent un plan élaboré à partir d’un inventaire du patrimoine indiquant les différentes zones du parc et leur vocation ». Elles sont élaborées par la région avec l’accord de l’ensemble des collectivités locales intéressées et adoptées par décret portant classement en PNR pour dix ans (cf article.L.244-1 précité).
 
 <!-- p. 87 -->
-<!-- entete-page: - 87- -->
 
 Outre ces différences essentielles par rapport à celui des POS, le régime juridique des PLU s’en distingue également à plusieurs titres :
 
@@ -2213,7 +2126,6 @@ Aux termes de l’alinéa 4, le PLU peut « exposer les actions et opérations d
 Pour mettre en œuvre ces dispositions, l’article L.123-1 dresse une liste de douze types de dispositions susceptibles de figurer dans le PLU. La majorité d’entre elles sont reprises sans modification du texte actuellement en vigueur. Il en va ainsi de :
 
 <!-- p. 88 -->
-<!-- entete-page: - 88- -->
 
 - la détermination des règles concernant l’aspect extérieur des constructions, leurs dimensions et l’aménagement de leurs abords (ancien alinéa 5 (3°)) ;
 
@@ -2236,7 +2148,6 @@ Certaines dispositions du texte ont, en revanche été substantiellement modifi�
 Le cinquième alinéa (1°) dispose que le PLU peut « préciser l’affectation des sols selon les usages principaux qui peuvent en être faits ou la nature des activités qui peuvent y être exercées ». Il figurait, dans la version en vigueur du code de l’urbanisme, parmi les dispositions que le POS doit prévoir. Rien n’explique cette « translation », qui ne manquera pas d’être source de confusion. De même, le libellé de cet alinéa a-t-il été modifié1:
 
 <!-- p. 89 -->
-<!-- entete-page: - 89- -->
 
 Le sixième alinéa (2°) précise que les règles concernant l’implantation des constructions seront définies en fonction des « situations locales ».
 
@@ -2257,7 +2168,6 @@ Le nouvel alinéa 16 (12°) modifie le droit applicable au coefficient d’occup
 [^1]: 1 Alors que le texte en vigueur vise « l’usage principal » susceptible d’être fait des sols, la nouvelle rédaction mentionne « les usages principaux ». En conséquence, le verbe « devoir » est remplacé par le verbe « pouvoir » dans la formule qui évoque la faculté d’affecter le sol à plusieurs usages principaux. Enfin, la notion « d’activités dominantes » disparaît au profit de la notion « d’activités qui peuvent y être exercées » dans ces zones.
 
 <!-- p. 90 -->
-<!-- entete-page: - 90- -->
 
 Le nouvel alinéa 16 (12°) distingue désormais entre les coefficients d’occupation des sols qui fixent la densité de construction dans trois types de zones, à savoir :
 
@@ -2282,7 +2192,6 @@ Est enfin abrogé, par coordination avec le dernier alinéa de l’article L.121
 ###  Modifications adoptées par l’Assemblée nationale
 
 <!-- p. 91 -->
-<!-- entete-page: - 91- -->
 
 l’Assemblée nationale a apporté plusieurs modifications importantes à cet article, notamment afin de préciser le contenu du PLU et de compléter la liste des dispositions susceptibles d’y figurer à titre facultatif.
 
@@ -2313,7 +2222,6 @@ La liste des dispositions facultatives du PLU est également étendue aux :
 - à l’identification des dispositions relatives à la signalétique et à la publicité (cinquième alinéa, (6° bis, nouveau) ;
 
 <!-- p. 92 -->
-<!-- entete-page: - 92- -->
 
 - à l’identification, en zone de montagne, des hameaux à partir desquels l’urbanisation peut se réaliser en continuité (douzième alinéa (6° ter nouveau)) ;
 
@@ -2344,7 +2252,6 @@ Le projet doit s’intéresser aux objectifs de la commune en matière :
 - de localisation des espaces ayant une fonction de centralité, qu’ils soient à créer ou à développer ;
 
 <!-- p. 93 -->
-<!-- entete-page: - 93- -->
 
 - et de renforcement de la qualité architecturale et paysagère.
 
@@ -2373,7 +2280,6 @@ A cet article, l’Assemblée nationale n’a apporté que des modifications ré
 - déplacer, par coordination, le dernier alinéa relatif à l’exercice du droit de délaissement, à l’article L. 123-15, consacré à ce sujet ;
 
 <!-- p. 94 -->
-<!-- entete-page: - 94- -->
 
 l Il vous est proposé d’adopter un amendement au deuxième alinéa de l’article L.123-1 du code de l’urbanisme afin, d’une part, de modifier la position respective de ce document et du PLH dans la hiérarchie des normes. La Commission des Affaires économiques considère, en effet, que le POS doit prendre en compte le PLH, comme tel est le cas actuellement, et non pas être, stricto sensu, « compatible » avec lui, comme le prévoit le projet de loi. Cette dernière notion est en effet beaucoup trop contraignante pour le PLU.
 
@@ -2388,7 +2294,6 @@ Conformément à une recommandation du groupe de travail sur la modernisation de
 Enfin, il vous est demandé d’adopter six amendements rédactionnels aux troisième, quatrième, neuvième, dixième, quatorzième, et dix-huitième alinéas de cet article.
 
 <!-- p. 95 -->
-<!-- entete-page: - 95- -->
 
 Article L.123-3 (nouveau) du code de l’urbanisme -
 
@@ -2413,7 +2318,6 @@ Votre commission ne vous propose pas de modification à cet article.
 [^1]: 1 La surface de plancher hors œuvre nette est calculée à partir de la surface de plancher hors œuvre brute (somme des surfaces de plancher à chaque niveau de la construction) dont sont déduites les surfaces de plancher hors œuvre des combles et des sous-sols non aménagés pour l’habitation ou pour des activités à caractère professionnel, artisanal, industriel ou commercial ; les surfaces de plancher hors œuvre des toitures-terrasses, des balcons, des loggias ainsi que des surfaces non closes situées au rez-de-chaussée ; les surfaces de plancher hors œuvre des bâtiments ou des parties de bâtiments aménagés en vue du stationnement des véhicules ; les surfaces de planchers hors œuvre des bâtiments affectés au logement des récoltes, des animaux ou du matériel agricole ainsi que des surfaces des serres de production ; une surface égale à 5 % des surfaces hors œuvre affectées à l’habitation (article R. 112-2 du code de l’urbanisme).
 
 <!-- p. 96 -->
-<!-- entete-page: - 96- -->
 
 Article L.123-4 (nouveau) du code de l’urbanisme -
 
@@ -2432,7 +2336,6 @@ Article L.123-5 (nouveau) du code de l’urbanisme -
 Aux termes des dispositions en vigueur, le projet de plan d’occupation des sols rendu public à l’issue de son élaboration -c’est à dire avant l’enquête publique- est opposable à toute personne publique ou privée, pour l’exécution de tous travaux, constructions, plantations, affouillement ou exhaussements des sols, pour la création de lotissements et l’ouverture des installations classées appartenant aux catégories déterminées dans le plan, comme en dispose le quatrième alinéa de l’article L.123-5 du code de l’urbanisme.
 
 <!-- p. 97 -->
-<!-- entete-page: - 97- -->
 
 Cette formulation est en partie reprise dans l’article L.123-5 (nouveau), moyennant une modification essentielle puisque désormais le PLU n’est opposable que lorsqu’il a été approuvé par l’organe délibérant de l’autorité compétente, c’est-à-dire après que la procédure d’enquête publique a eu lieu.
 
@@ -2451,7 +2354,6 @@ A l’instar de l’article L.123-3 du code de l’urbanisme en vigueur qui est 
 Selon le second alinéa, qui reprend l’essentiel de l’actuel article L.123-7 du code de l’urbanisme, lorsque la délibération prescrivant l’élaboration d’un PLU est publiée, l’autorité compétente pour délivrer des autorisations de réaliser des constructions ou installations, peut surseoir à statuer. La seule innovation tient à ce que le recours au sursis à statuer est limité au cas où les constructions ou installations nouvelles sont de nature à compromettre ou à rendre plus onéreuse l’exécution du futur PLU, conditions qui n’étaient pas posées par le texte en vigueur. Conformément aux dispositions de l’article L.111-8 du code de l’urbanisme, le sursis à statuer, qui est motivé, ne peut excéder deux ans.
 
 <!-- p. 98 -->
-<!-- entete-page: - 98- -->
 
 Compte tenu de ces innovations, est supprimé le troisième alinéa de l’article L.123-3 du code de l’urbanisme qui prévoyait que le représentant de l’Etat :
 
@@ -2474,7 +2376,6 @@ Votre Commission des affaires économiques souhaiterait savoir si les décrets d
 A cet article, l’Assemblée nationale n’a adopté qu’un amendement tendant à ce que la délibération prescrivant l’élaboration du PLU précise les modalités de la concertation, dans les conditions prévues à l’article L. 300-2 aux termes duquel : « le conseil municipal délibère sur les objectifs poursuivis et sur les modalités d’une concertation associant, pendant toute la durée du projet, les habitants, les associations locales et les autres personnes concernées, dont les représentants de la profession agricole ».
 
 <!-- p. 99 -->
-<!-- entete-page: - 99- -->
 
 Votre commission vous propose d’adopter, au premier alinéa de l’article L.123-6 du code de l’urbanisme, un amendement tendant à prévoir que la commune organise, selon les procédures qui lui semblent les plus appropriées, la concertation relative à l’élaboration du POS.
 
@@ -2487,7 +2388,6 @@ Adopté sans modification par l’Assemblée nationale, cet article prévoit, to
 Cette rédaction n’apporte qu’une modification de faible portée par rapport au droit existant. L’article L.123-3 alinéa 3 prévoit, en effet, actuellement que l’Etat est associé à l’élaboration du projet POS. Désormais, l’Etat pourrait donc n’être plus associé à l’élaboration du projet de PLU dans le cas où ni le préfet ni le maire ne le souhaiteraient. Mais l’abstention de la première de ces deux autorités n’est pas envisageable puisque l’article L.121-2 (nouveau) du code de l’urbanisme prévoit que le « porter à connaissance » s’effectuera désormais « en continu ». De ce fait, cette disposition semble n’avoir qu’une portée déclaratoire. L’étude d’impact indique, cependant, qu’elle serait susceptible de limiter les annulations qui résultent de la mise en œuvre de la procédure actuelle d’association des services de l’Etat. Celle-ci repose sur la publication d’un « arrêté de mise en œuvre » qui, selon la même source : « impose de publier, dès le début de la procédure, la liste totale des services associés et le nom de l’organisme chargé des études. Il en résulte des risques importants de contentieux, notamment en cas de convocation à une réunion d’association d’un service dont la consultation apparaît utile, mais qui ne figurait pas dans le texte initial, ou lorsque la commune souhaite changer de bureau d’études. En outre, elle conduit à formaliser juridiquement les groupes de travail. La présence de tous les services à toutes les réunions n’est pas toujours utile, mais elle est toujours légalement nécessaire. Il en résulte une très grande difficulté à atteindre le quorum et de très nombreux vices de procédure ».
 
 <!-- p. 100 -->
-<!-- entete-page: - 100- -->
 
 Article L.123-8 (nouveau) du code de l’urbanisme -
 
@@ -2516,7 +2416,6 @@ On notera que, par rapport aux alinéas 2 et 3 de l’article L.123-3 du code de
 L’Assemblée nationale a adopté un amendement de précision au premier alinéa de cet article, afin de prévoir que le président de la communauté d’agglomération nouvelle ou le président du syndicat d’agglomération nouvelle, si ces entités existent, sont entendus à leur demande, et un amendement rétablissant la formule selon laquelle le maire peut recueillir l’avis de tout organisme ou association ayant compétence en matière d’habitat, d’urbanisme, de déplacement, d’aménagement ou d’environnement.
 
 <!-- p. 101 -->
-<!-- entete-page: - 101- -->
 
 La Commission des Affaires économiques vous propose d’adopter un amendement tendant à modifier le premier alinéa de l’article L.123-8 du code de l’urbanisme, pour préciser que les communes et les EPCI voisins auxquels la décision de lancer la concertation ne sera pas notifiée puissent faire valoir leurs vues. Cette procédure semble, en effet, de nature à favoriser le dialogue entre ces collectivités.
 
@@ -2535,7 +2434,6 @@ Au premier alinéa de cet article, votre commission vous proposera un amendement
 [^1]: 1 Prévue par l’article L.123-3 dernier alinéa.
 
 <!-- p. 102 -->
-<!-- entete-page: - 102- -->
 
 Article L.123-10 du code de l’urbanisme -
 
@@ -2556,7 +2454,6 @@ Votre Commission des Affaires économiques souhaiterait savoir si le Gouvernemen
 L’Assemblée nationale a supprimé le troisième alinéa de cet article, qui instituait une procédure spécifique de modification du PLU dans les opérations d’intérêt national.
 
 <!-- p. 103 -->
-<!-- entete-page: - 103- -->
 
 Article L.123-11 du code de l’urbanisme -
 
@@ -2579,7 +2476,6 @@ En pratique, l’acte portant approbation du POS est exécutoire un mois après 
 Les motifs pour lesquels le représentant de l’Etat peut demander une modification du PLU approuvé sont désormais plus détaillés. Il convient de distinguer ici entre les motifs qui sont repris de l’article L.123-3-2 pour figurer dans l’article L.123-11, de ceux qui y apparaissent pour la première fois, et enfin de ceux auxquels il n’est plus fait référence.
 
 <!-- p. 104 -->
-<!-- entete-page: - 104- -->
 
 ### Comme par le passé, le préfet peut invoquer :
 
@@ -2604,7 +2500,6 @@ Votre commission ne vous propose aucune modification à cet article.
 [^1]: 1 Il résulte dans la rédaction actuelle du code de l’urbanisme du dernier alinéa de l’article L.123-3-2.
 
 <!-- p. 105 -->
-<!-- entete-page: - 105- -->
 
 Article L.123-12 du code de l’urbanisme -
 
@@ -2627,7 +2522,6 @@ Cet article prévoit également la possibilité d’effectuer une révision d’
 ### l Modification
 
 <!-- p. 106 -->
-<!-- entete-page: - 106- -->
 
 La possibilité de procéder à une modification du POS, actuellement prévue par le deuxième alinéa de l’article L.123-4, demeure ouverte, dès lors que le Conseil municipal adopte une délibération à cette fin, après enquête publique et sous réserve qu’il ne soit pas porté atteinte à l’économie générale du POS.
 
@@ -2638,7 +2532,6 @@ Le dernier alinéa du texte prévoit enfin que le projet de modification est not
 Cet article supprime également la procédure destinée à modifier ou à réduire un emplacement réservé prévue par l’article L.123-4, alinéa 3 du code de l’urbanisme, car elle était dispensée de l’enquête publique, à laquelle le projet de loi entend soumettre tous les documents d’urbanisme.
 
 <!-- p. 107 -->
-<!-- entete-page: - 107- -->
 
 ### l Suppression de la procédure d’application par anticipation
 
@@ -2655,7 +2548,6 @@ Cet article rend applicable aux PLU la procédure actuellement prévue par l’a
 [^1]: 1 L’urbanisme : pour un droit plus efficace, Paris, 1992, page 82.
 
 <!-- p. 108 -->
-<!-- entete-page: - 108- -->
 
 L’économie générale de cet article est la suivante : lorsqu’il le juge nécessaire, le préfet informe la commune, que le PLU doit être révisé ou modifié pour être rendu compatible avec :
 
@@ -2682,7 +2574,6 @@ Article L.123-13-1 (nouveau) du code de l’urbanisme -
 Résultant d’un amendement adopté par l’Assemblée nationale, cet article tend à donner au président d’une communauté d’agglomération ou d’une communauté de communes des compétences analogues à celles du préfet pour contraindre une commune à modifier un PLU incompatible avec la réalisation d’une zone d’aménagement concerté d’intérêt communautaire.
 
 <!-- p. 109 -->
-<!-- entete-page: - 109- -->
 
 La commune dispose d’un mois après la mise en demeure qui lui a été adressée par la communauté de communes ou d’agglomération pour faire savoir si elle entend opérer la révision ou la modification nécessaire. Faute de réponse, ou si la réponse est négative, ou encore si, malgré une réponse positive, ces opérations ne sont pas achevées six mois après la mise en demeure adressée par la commune, le président de la structure intercommunale effectuerait lui-même la révision ou la modification au nom de cette dernière.
 
@@ -2701,7 +2592,6 @@ Le texte proposé pour l’article L.123-14 ne se distingue de celui de l’arti
 - la référence au « préfet » au lieu de celle au « représentant de l’Etat » ;
 
 <!-- p. 110 -->
-<!-- entete-page: - 110- -->
 
 - la substitution de la référence au POS par la référence au PLU ;
 
@@ -2728,7 +2618,6 @@ On notera que les alinéas 2 à 10 et dernier de l’article L.123-9 en vigueur 
 A cet article, l’Assemblée nationale n’a adopté qu’un seul amendement tendant, par coordination, à rétablir le contenu d’un alinéa supprimé à l’article L.123-2 (nouveau) du code de l’urbanisme.
 
 <!-- p. 111 -->
-<!-- entete-page: - 111- -->
 
 Votre commission vous proposera un amendement rédactionnel au premier alinéa de l’article L.123-15 du code de l’urbanisme.
 
@@ -2745,7 +2634,6 @@ L’Assemblée nationale a adopté, contre l’avis du Gouvernement, un amendeme
 Votre commission ne vous propose aucune modification à cet article.
 
 <!-- p. 112 -->
-<!-- entete-page: - 112- -->
 
 Article L.123-17 du code de l’urbanisme -
 
@@ -2764,7 +2652,6 @@ Aux termes des articles L.123-3 et R.123-14, L.1213-3-2, le POS rendu public est
 Le deuxième alinéa de l’article L.123-17 dispose que le POS rendu public avant l’entrée en vigueur de la loi demeure applicable jusqu’à son approbation, dans les conditions définies par les articles L.123-3 et L.123-4 de la rédaction antérieure au projet de loi.
 
 <!-- p. 113 -->
-<!-- entete-page: - 113- -->
 
 ### l POS mis en révision avant l’entrée en vigueur de la loi
 
@@ -2789,7 +2676,6 @@ L’Assemblée nationale a adopté trois modifications à cet article afin de pr
 Votre commission ne vous propose aucune modification à cet article.
 
 <!-- p. 114 -->
-<!-- entete-page: - 114- -->
 
 Article L.123-18 du code de l’urbanisme -
 
@@ -2812,7 +2698,6 @@ L’implantation des lignes électriques faisant l’objet d’une procédure sp
 ### Votre commission vous demande de supprimer cet article.
 
 <!-- p. 115 -->
-<!-- entete-page: - 115 - -->
 
 Article 4 -
 
@@ -2831,7 +2716,6 @@ Adopté par l’Assemblée nationale sans modification, cet article reconnaît a
 [^1]: 1 Ce terme est apparu avec la pratique, mise en œuvre par certaines DDE, de préciser dans un document cartographique les conditions d’application du règlement national d’urbanisme.
 
 <!-- p. 116 -->
-<!-- entete-page: - 116 - -->
 
 Article L.124-2 du code de l’urbanisme -
 
@@ -2854,7 +2738,6 @@ Sur deux points essentiels, le régime des cartes communales fixé par cet artic
 [^1]: 1 Celle-ci résulte de l’article L.111-1-2 du code de l’urbanisme. 2 CE, Section, 22 juillet 1992, Syndicat viticole de Pessac et de Léognan.
 
 <!-- p. 117 -->
-<!-- entete-page: - 117 - -->
 
 S’agissant de cette dernière règle, on peut s’interroger sur le risque d’une interprétation restrictive, par les services déconcentrés de l’Etat de l’article L.12-1 nouveau.
 
@@ -2869,7 +2752,6 @@ On notera qu’une difficulté subsiste cependant en ce qui concerne la définit
 Votre Commission des Affaires économiques souhaiterait, en outre, obtenir du Gouvernement l’assurance que le changement d’affectation des constructions est autorisé, assimilé à l’« adaptation » visée au deuxième paragraphe de cet article. Les conclusions du groupe de travail sur l’urbanisme ont, en effet, montré que l’autorisation du changement d’affectation était juridiquement souvent difficile à obtenir.
 
 <!-- p. 118 -->
-<!-- entete-page: - 118 - -->
 
 Les deux innovations du texte tiennent à ce que :
 
@@ -2892,7 +2774,6 @@ Le second tend à renforcer la décentralisation en matière d’élaboration de
 [^1]: 1 Cf. TA Lyon, 15 juin 1990, Tersigny ; CE 13 mai 1992, Fernandez.
 
 <!-- p. 119 -->
-<!-- entete-page: - 119 - -->
 
 Comme le territoire communal fait partie du territoire départemental et du territoire régional dont la région et le département sont les garants, aux termes de l’article L.110 alinéa premier du code de l’urbanisme, il convient de leur donner, comme en matière de POS, la faculté de faire connaître leur avis si elles le souhaitent. Doivent, de même, être entendues à leur demande les personnes visées à l’article L.121-4 (cf. article L.123-7 pour le POS) et les communes voisines.
 
@@ -2915,7 +2796,6 @@ Cet article, adopté sans modifications par l’Assemblée nationale, prévoit q
 ### Votre commission vous propose d’adopter l’article 4 ainsi amendé.
 
 <!-- p. 120 -->
-<!-- entete-page: - 120 - -->
 
 Article 5 -
 
@@ -2944,7 +2824,6 @@ Les alinéas deux à six de l’article L.311-1 du code de l’urbanisme, prévo
 La compétence pour délimiter le périmètre de la ZAC relève :
 
 <!-- p. 121 -->
-<!-- entete-page: - 121 - -->
 
 - du conseil municipal dans les communes dotées d’un POS ;
 
@@ -2969,7 +2848,6 @@ Le dernier alinéa prévoit qu’une même ZAC peut être créée sur plusieurs 
 L’Assemblée nationale n’a adopté qu’un amendement au troisième alinéa du 1° de cet article afin de prévoir que, lorsque le préfet a compétence pour déterminer le périmètre d’une ZAC, il est tenu de consulter l’EPCI compétent, s’il existe.
 
 <!-- p. 122 -->
-<!-- entete-page: - 122 - -->
 
 Article 5 - 2° - (Article L.311-2 du code de l’urbanisme) -
 
@@ -2986,7 +2864,6 @@ Cet article, adopté par l’Assemblée nationale sans modification, abroge le r
 Est modifiée, à cette fin, la numérotation de l’article L.311-4-1, consacré aux dépenses mises à la charge des constructeurs au titre du coût des équipements réalisés dans les ZAC, qui devient l’article L.311-4 (nouveau).
 
 <!-- p. 123 -->
-<!-- entete-page: - 123 - -->
 
 Cet article dispose que :
 
@@ -3005,7 +2882,6 @@ Cette formulation permet de bien distinguer les rôles respectifs :
 - de l’autre, du constructeur qui réalise les travaux.
 
 <!-- p. 124 -->
-<!-- entete-page: - 124 - -->
 
 Article 5 - 4° -
 
@@ -3034,7 +2910,6 @@ Il limite donc les modalités de réalisation d’une ZAC au recours à la régi
 Votre commission ne vous propose aucun amendement à ce dispositif.
 
 <!-- p. 125 -->
-<!-- entete-page: - 125 - -->
 
 Article L.311-6 du code de l’urbanisme -
 
@@ -3053,7 +2928,6 @@ En principe, le cahier des charges est caduc lorsque la ZAC est supprimée. Cepe
 Votre commission vous propose d’adopter cette disposition sans modification.
 
 <!-- p. 126 -->
-<!-- entete-page: - 126 - -->
 
 Article L.311-7 du code de l’urbanisme -
 
@@ -3076,7 +2950,6 @@ L’Assemblée nationale y a adopté une modification déterminant le régime ap
 ### Votre commission vous propose d’adopter l’article 5 ainsi amendé.
 
 <!-- p. 127 -->
-<!-- entete-page: - 127 - -->
 
 Article 6 -
 
@@ -3097,7 +2970,6 @@ L’Assemblée nationale a ajouté un nouvel alinéa à la fin de cet article, l
 [^1]: 1 Projet de loi n° 2131, page 14. 2 Etude d’impact n° 2131 (annexe) page 26.
 
 <!-- p. 128 -->
-<!-- entete-page: - 128 - -->
 
 A cet article, la Commission des Affaires économiques vous propose d’indiquer clairement la spécificité des conventions dénommées concessions publiques d’aménagement au sens du droit en vigueur en y substituant l’appellation de « convention publique d’aménagement ». Cette dénomination permet d’éviter toute confusion. Elle vous présentera, à cette fin, outre un amendement modifiant les deuxième et troisième alinéa, un amendement de coordination.
 
@@ -3112,7 +2984,6 @@ L’Assemblée nationale a adopté cet amendement, qui modifie le 6° bis de l�
 ### Votre commission vous propose d’adopter cet article sans modification.
 
 <!-- p. 129 -->
-<!-- entete-page: - 129 - -->
 
 Article 7 - (Article L.300-4-1 (nouveau) du code de l’urbanisme) -
 
@@ -3135,7 +3006,6 @@ Il est nécessaire d’apporter des précisions au contenu de cet article. En ef
 ### Votre commission vous propose d’adopter cet article ainsi amendé.
 
 <!-- p. 130 -->
-<!-- entete-page: - 130 - -->
 
 Article 8 - (Article L.111-1-1 du code de l’urbanisme) -
 
@@ -3162,7 +3032,6 @@ En outre, cet article remplace les quatrième et cinquième alinéas de l’arti
 - que les PLU, les cartes communales et les documents en tenant lieu doivent être compatibles avec les orientations des SCT et des schémas de secteur lorsqu’ils existent ou, lorsqu’ils n’existent pas, avec les DTA.
 
 <!-- p. 131 -->
-<!-- entete-page: - 131 - -->
 
 La référence aux « documents en tenant lieu » ne vise plus désormais que les plans de sauvegarde et de mise en valeur, puisque le projet de loi supprime les plans d’aménagement de zone (PAZ) applicables dans les ZAC. Ainsi, désormais, la hiérarchie des normes est-elle simplifiée.
 
@@ -3183,7 +3052,6 @@ Article 8 bis -
 L’article L.111-1-4 du code de l’urbanisme institue une règle d’inconstructibilité le long des autoroutes et routes express. Il résulte d’un amendement déposé par notre collègue Ambroise Dupont, lors du vote de la loi n° 95-101 du 2 février 1995 relative au renforcement de la protection de l’environnement. Cet texte prévoit cependant que l’interdiction de construire qu’il édicte ne s’applique pas lorsque les règles spécifiques du POS ou du document en tenant lieu sont motivées et justifiées, notamment au regard des nuisances, de la sécurité, de la qualité architecturale et de la qualité des paysages.
 
 <!-- p. 132 -->
-<!-- entete-page: - 132 - -->
 
 Un amendement de la Commission de la Production et des Echanges adopté avec l’avis favorable du Gouvernement tend à préciser que les règles d’inconstructibilité édictées par l’article L.111-1-4 ne s’appliquent pas dans les communes non dotées d’un PLU lorsqu’une étude attestant de la prise en compte des nuisances, de la sécurité, de la qualité architecturale, ainsi que de l’urbanisme et des paysages, ayant reçu l’accord de la commission départementale des sites, est jointe à la demande de projet.
 
@@ -3200,7 +3068,6 @@ L’évolution du règlement des lotissements dans le temps pose des problèmes 
 ### C’est pourquoi cet article, adopté par l’Assemblée nationale sans modifications, précise que la reproduction ou la mention d’un document d’urbanisme ou d’un règlement de lotissement dans un cahier des charges, un acte ou une promesse de vente ne confère pas à ces documents un caractère contractuel.
 
 <!-- p. 133 -->
-<!-- entete-page: - 133 - -->
 
 Il supprime également l’obligation d’obtenir un certificat d’urbanisme destiné à contrôler la nature des droits de construire afférents à une partie détachée d’un terrain situé dans une ZAC ou dans une zone affectée d’un coefficient d’occupation des sols, avant la conclusion d’une convention relative à ces terrains. Est enfin supprimée, dans un souci de simplification, la procédure, rarement utilisée, par laquelle l’autorité compétente pour délivrer le certificat d’urbanisme pouvait demander à l’autorité judiciaire de constater la nullité de cette convention.
 
@@ -3215,7 +3082,6 @@ Cet article, adopté sans modification par l’Assemblée nationale, tend, par c
 ### Votre commission vous demande d’adopter cet article sans modification.
 
 <!-- p. 134 -->
-<!-- entete-page: - 134 - -->
 
 Article 10 bis (nouveau) -
 
@@ -3230,7 +3096,6 @@ Le dispositif élaboré par l’Assemblée nationale prévoit un avis de la cham
 ### Votre commission vous demande d’adopter cet article additionnel sans modification.
 
 <!-- p. 135 -->
-<!-- entete-page: - 135 - -->
 
 Article 10 ter (nouveau) -
 
@@ -3253,7 +3118,6 @@ Cet amendement indique, en outre, clairement que l’amendement « chalets d’a
 Article 11 -
 
 <!-- p. 136 -->
-<!-- entete-page: - 136 - -->
 
 ### Assouplissement des conditions d’utilisation des biens acquis par préemption
 
@@ -3280,7 +3144,6 @@ La Commission des Affaires économiques vous propose d’adopter un amendement d
 ## Votre commission vous demande d’adopter cet article ainsi amendé.
 
 <!-- p. 137 -->
-<!-- entete-page: - 137 - -->
 
 Article 11 bis (nouveau) - (Article L.213-1 du code de l’urbanisme) -
 
@@ -3297,7 +3160,6 @@ Article 12 -
 Cet article tend, d’une part, à modifier la numérotation de l’actuel article L.230-1 du code de l’urbanisme, consacré aux mesures d’adaptation aux départements d’outre-mer, qui devient l’article L.221-3 du même code. Il modifie, d’autre part, le titre III en vigueur (composé du seul article L.230-1 précité), afin de le remplacer par six articles relatifs au droit de délaissement (L.230-1 à L.230-6).
 
 <!-- p. 138 -->
-<!-- entete-page: - 138 - -->
 
 Article L.230-1 du code de l’urbanisme -
 
@@ -3312,7 +3174,6 @@ La procédure de délaissement permet au propriétaire d’un bien frappé d’u
 - la date de référence d’évaluation du prix des biens.
 
 <!-- p. 139 -->
-<!-- entete-page: - 139 - -->
 
 <!-- tableau id=p139-t100 pages=139 -->
 | Fondement du droit de délaissement | Date à compter de laquelle le droit peut être exercé | Délai ouvert à la commune pour se prononcer | Délai ouvert à la commune pour se prononcer | Date de référence pour l’évaluation du prix du terrain |
@@ -3324,7 +3185,6 @@ La procédure de délaissement permet au propriétaire d’un bien frappé d’u
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: - 140 - -->
 
 Le projet de loi tend à unifier l’ensemble de ces procédures.
 
@@ -3351,7 +3211,6 @@ Article L.230-2 (nouveau) du code de l’urbanisme -
 Adopté par l’Assemblée nationale dans la rédaction initiale, cet article fixe un régime particulier applicable aux terrains pour lesquels le droit de délaissement est invoqué par les ayants droit du propriétaire décédé. Sa rédaction reprend, sous réserve d’une modification rédactionnelle, le texte du deuxième alinéa de l’article L.123-9 du code de l’urbanisme en vigueur.
 
 <!-- p. 141 -->
-<!-- entete-page: - 141 - -->
 
 Si un terrain susceptible de faire l’objet du droit de délaissement est compris dans une succession, les ayants droit du propriétaire décédé peuvent exiger un sursis au recouvrement des droits de mutation afférents à la succession tant que le prix du terrain n’a pas été payé. Le texte pose une double condition au dépôt de cette demande de sursis puisqu’il est nécessaire que les ayants droit :
 
@@ -3370,7 +3229,6 @@ Cet article fixe les règles relatives à la détermination du prix d’acquisit
 Faute d’accord entre les parties, le juge de l’expropriation, saisi par l’une d’entre elles, prononce le transfert de propriété et fixe le prix du terrain, qui comprend une indemnité de réemploi. Pour déterminer le montant du prix, le juge suit les principes posés par le code de l’expropriation, sous réserve que la « date de référence », à laquelle il arrête ce prix soit fixée au jour où le POS ou le PLU est entrée en vigueur. Le terrain est évalué au prix qui aurait été le sien si l’emplacement réservé n’avait pas été créé.
 
 <!-- p. 142 -->
-<!-- entete-page: - 142 - -->
 
 Le texte du projet de loi apporte une précision au texte en vigueur en fixant la date de l’évaluation à :
 
@@ -3391,7 +3249,6 @@ Cet article, auquel l’Assemblée nationale a adopté un amendement rédactionn
 La modification réside dans la suppression de la procédure de mise en demeure de procéder à la levée de la réserve, prévue par le texte en vigueur. En effet, le code dispose actuellement que ce n’est qu’après un mois à compter de la mise en demeure que lui adresse le propriétaire que la réserve devient opposable en cas d’inaction de la collectivité.
 
 <!-- p. 143 -->
-<!-- entete-page: - 143 - -->
 
 Votre commission ne vous propose pas d’amendement à cet article.
 
@@ -3416,7 +3273,6 @@ La personne qui s’est rendue acquéreur d’une réserve foncière en assure l
 - d’aucune cession en pleine propriété ;
 
 <!-- p. 144 -->
-<!-- entete-page: - 144 - -->
 
 - que de concession temporaires ne conférant au preneur aucun droit de renouvellement, ni aucun titre à se maintenir dans les lieux.
 
@@ -3441,7 +3297,6 @@ L’article L.300-1 du code de l’urbanisme, qui définit les opérations d’a
 Cet article additionnel tend à faire figurer la notion de « renouvellement urbain » qui est mentionnée dans le titre du projet de loi et au quatrième alinéa de l’article L.123-1 (nouveau) du code de l’urbanisme, parmi les opérations d’aménagement, au même titre que la « restructuration urbaine ».
 
 <!-- p. 145 -->
-<!-- entete-page: - 145 - -->
 
 ### Votre commission vous demande d’adopter cet article additionnel.
 
@@ -3458,7 +3313,6 @@ La Commission des Affaires économiques souhaiterait obtenir du Gouvernement l�
 ### Votre commission vous demande d’adopter cet article sans modification.
 
 <!-- p. 146 -->
-<!-- entete-page: - 146 - -->
 
 Article 14 -
 
@@ -3491,7 +3345,6 @@ L’Assemblée nationale a adopté deux amendements tendant respectivement :
 - à mentionner explicitement, à côté des opérations de renouvellement urbain visées au C du I, les opérations de renouvellement urbain.
 
 <!-- p. 147 -->
-<!-- entete-page: - 147 - -->
 
 Cette dernière modification est susceptible d’entraîner une équivoque. En effet, les opérations de renouvellement urbain relèvent de la catégorie générale des opérations d’aménagement visées à l’article L.300-1 du code de l’urbanisme sous l’appellation d’opérations « tendant à permettre la restructuration urbaine ». Dès lors, la formule « opérations d’aménagement ou de renouvellement urbain » est impropre.
 
@@ -3514,7 +3367,6 @@ Créé par la loi du 4 août 1962 dite loi « Malraux » le secteur sauvegardé 
 Le premier paragraphe de cet article tend à préciser que les immeubles susceptibles d’appartenir à un secteur sauvegardé peuvent être
 
 <!-- p. 148 -->
-<!-- entete-page: - 148 - -->
 
 « bâtis ou non », ce qui permet, par exemple, de faire entrer un square dans un secteur sauvegardé.
 
@@ -3537,7 +3389,6 @@ Le cinquième paragraphe supprime, quant à lui, la modification d’un plan de 
 - une enquête publique ;
 
 <!-- p. 149 -->
-<!-- entete-page: - 149 - -->
 
 - l’avis de la commission nationale des secteurs sauvegardés ;
 
@@ -3558,7 +3409,6 @@ Article 16 -
 Cet article introduit deux modifications au régime des autorisations et actes relatifs aux lotissements. La première tend, par coordination, à faire référence au PLU et non plus au POS. La seconde prévoit que désormais, la demande d’autorisation de lotir précisera le projet architectural et paysager du futur lotissement, dès lors que le nombre de lots sera supérieur à un seuil fixé par décret. Outre un amendement rédactionnel, l’Assemblée nationale a modifié cet article sur deux points. Tout d’abord, elle a généralisé l’obligation de joindre un projet architectural et paysager à la demande d’autorisation de lotir, quelle que soit la taille du lotissement, sans plus faire référence à la fixation d’un seuil par décret. Elle a souhaité, d’autre part, préciser que ce projet comprendrait des dispositions relatives à l’environnement et à la collecte de déchets.
 
 <!-- p. 150 -->
-<!-- entete-page: - 150 - -->
 
 Votre Commission des Affaires économiques estime que la première de ces modifications crée une sujétion trop lourde pour les lotissements composés d’un seul lot. Elle vous propose donc, outre une clarification rédactionnelle au dernier alinéa de cet article, de prévoir que la demande d’autorisation de lotir ne devra comporter un volet spécifique que si le nombre de lots est supérieur à cinq.
 
@@ -3577,7 +3427,6 @@ La loi d’orientation n°91-662 du 13 juillet1991 pour la ville (LOV) a créé 
 - du produit de dons et legs.
 
 <!-- p. 151 -->
-<!-- entete-page: - 151 - -->
 
 Cet article, auquel l’Assemblée nationale n’a adopté qu’une modification rédactionnelle, tend, par coordination avec les dispositions figurant à l’article 25 du projet de loi, à inclure parmi les ressources précitées le versement prévu au dernier alinéa de l’article L.302-6 du code de la construction et de l’habitation, c’est-à-dire le prélèvement effectué sur les communes où les logements sociaux représentent moins de 20 % des résidences principales.
 
@@ -3594,7 +3443,6 @@ Le certificat d’urbanisme précise l’état des règles d’occupation du sol
 Le projet de loi tend à améliorer la rédaction du premier alinéa précité en indiquant que le certificat mentionnera les dispositions d’urbanisme et les limitations administratives au droit de propriété ainsi que les taxes et participations d’urbanisme applicables. Le certificat d’urbanisme ne fera donc plus référence à la constructibilité du terrain, mention qui accréditait chez certains demandeurs, l’idée qu’ils avaient le « droit » d’obtenir un permis de construire.
 
 <!-- p. 152 -->
-<!-- entete-page: - 152 - -->
 
 Son deuxième alinéa dispose que lorsque la demande indique la nature de l’opération projetée, le certificat précise si le terrain peut être utilisé pour cette opération.
 
@@ -3621,7 +3469,6 @@ Le régime de la déclaration de travaux résulte des articles L.422-2 et R.422-
 La déclaration de travaux est obligatoire pour toutes les constructions ou travaux exemptés du permis de construire, à l’exception de ceux couverts par le secret de la défense nationale. L’autorité compétente a un mois pour manifester son opposition ou ses réserves.
 
 <!-- p. 153 -->
-<!-- entete-page: - 153 - -->
 
 Selon l’enquête d’impact, la coexistence du régime du permis de construire et de celui de la déclaration de travaux est « source de confusion, de difficultés juridiques et de mauvaise application de la réglementation »1. La suppression de la déclaration de travaux serait susceptible d’alléger les formalités administratives, 300.000 de ces documents étant élaborés chaque année. Il convient cependant de noter que, selon la même source, certains travaux relevant actuellement du régime déclaratif seront ultérieurement soumis à délivrance d’un permis de construire du fait de la suppression de la déclaration de travaux.
 
@@ -3638,7 +3485,6 @@ Le 2° de cet article prévoit la décentralisation de la délivrance du permis 
 Le « 3° » de cet article abroge enfin les mesures transitoires prévues pour l’application de la loi n° 83-8 du 7 janvier 1983 figurant à l’article L.421-2-7 du code de l’urbanisme, et précise qu’en cas d’annulation d’un PLU, d’un POS, ou d’une carte communale, le permis de construire est délivré 1 Etude d’impact précitée page 40. 2 Rapport n° 2.229, page 166.
 
 <!-- p. 154 -->
-<!-- entete-page: - 154 - -->
 
 après avis conforme du représentant de l’Etat, conformément aux dispositions de l’article L.421-2-2-b.
 
@@ -3655,7 +3501,6 @@ L’Assemblée nationale a donné une nouvelle rédaction aux dispositions relat
 ### Votre commission vous demande d’adopter cet article sans modification.
 
 <!-- p. 155 -->
-<!-- entete-page: - 155 - -->
 
 Article additionnel après l’article 19 bis -
 
@@ -3676,7 +3521,6 @@ La réalisation de constructions à usage industriel et artisanal rencontre des 
 [^1]: 1 Cf. CCA Lyon, 25 juin 1996, Chatroux, et CE, SCI « les peupliers », 25 février 1998.
 
 <!-- p. 156 -->
-<!-- entete-page: - 156 - -->
 
 - indiquer que les DTA pourront préciser les modalités d’application de ces dispositions pour chaque massif.
 
@@ -3695,7 +3539,6 @@ Tel est l’objet d’un article additionnel qui prévoit que dans les parties d
 Tout comme les actuelles zones « NB » ces zones seront desservies partiellement par des équipements qu’il n’est pas prévu de renforcer. Enfin, les caractéristiques, le périmètre, les prescriptions architecturales et paysagères, le coefficient d’occupation des sols, seront déterminés après avis conforme de la commission départementale des sites.
 
 <!-- p. 157 -->
-<!-- entete-page: - 157 - -->
 
 ### La commission vous demande d’adopter cet article additionnel.
 
@@ -3714,7 +3557,6 @@ Toute autorisation d’occupation du sol délivrée en application de cette disp
 ### La commission vous demande d’adopter cet article additionnel.
 
 <!-- p. 158 -->
-<!-- entete-page: - 158 - -->
 
 Article 20 -
 
@@ -3743,7 +3585,6 @@ Outre un amendement rédactionnel, l’Assemblée nationale a adopté deux modif
 - de prévoir que lorsque la réalisation de places de stationnement par le pétitionnaire est impossible, celui-ci est tenu de verser, si le conseil municipal l’a décidé, une participation d’un montant maximum de 80.000 francs par place de stationnement ;
 
 <!-- p. 159 -->
-<!-- entete-page: - 159 - -->
 
 - d’étendre le régime prévu par cet article aux travaux qui ne sont pas soumis à la délivrance d’un permis de construire tels que la division d’une maison individuelle suffisamment vaste en appartements.
 
@@ -3766,7 +3607,6 @@ La Commission des Affaires économiques vous proposera un amendement au IV de ce
 Il permet, en outre, aux grandes surfaces de s’affranchir de cette règle arithmétique si elles réalisent une étude paysagère approuvée par la Commission des sites.
 
 <!-- p. 160 -->
-<!-- entete-page: - 160 - -->
 
 Cet amendement supprime, en outre, toute référence aux multiplexes qui ne sont plus visés au IV de l’article 20.
 
@@ -3783,7 +3623,6 @@ Le plan d’exposition au bruit est, en vertu des articles L.147-1 et suivants d
 Cet article additionnel, qui résulte d’un amendement de M. Jean-Pierre Blazy, tend à supprimer la dernière phrase du cinquième alinéa de l’article L.147-5 du code de l’urbanisme, qu’a introduite l’article 5 de la loi n° 99-588 du 12 juillet 1999 portant création de l’Autorité de contrôle des nuisances sonores aéroportuaires. Cette disposition interdit les constructions à usage d’habitation à l’exception, notamment, des « constructions d’immeubles collectifs à usage d’habitation si elles s’accompagnent d’une réduction équivalente, dans un délai n’excédant pas un an, de la capacité d’accueil d’habitants dans des constructions existantes situées dans la même zone ». Elle prévoit, en outre, que dans les zones de bruit modéré (zones C) le plan d’exposition peut délimiter des secteurs où, pour « permettre le renouvellement urbain des quartiers ou villages existants, des opérations de réhabilitation et de réaménagement urbain » peuvent être autorisées, si elles n’entraînent pas « d’augmentation significative » de la population soumise aux nuisances sonores.
 
 <!-- p. 161 -->
-<!-- entete-page: - 161 - -->
 
 La Commission des Affaires économiques vous propose, à cet article, un amendement tendant à ne plus faire référence, au dernier alinéa, à l’adjectif « significatif », et à ne rendre ainsi possibles que les opérations n’entraînant pas d’augmentation de la population soumise aux nuisances sononres.
 
@@ -3800,7 +3639,6 @@ Cette disposition, recommandée par le groupe de travail sur la modernisation de
 La Commission des Affaires économiques vous proposera, à cet article, un amendement tendant à préciser que le juge statue « en l’état du dossier », afin de ne pas donner aux requérants le sentiment que la décision juridictionnelle vaut « attestation de légalité » de l’acte en question.
 
 <!-- p. 162 -->
-<!-- entete-page: - 162 - -->
 
 ### Votre commission vous demande d’adopter cet article ainsi modifié.
 
@@ -3813,7 +3651,6 @@ Cet article étend la procédure des biens vacants et sans maître prévue par l
 ### Votre commission ne vous propose pas d’amendement à cet article, sous réserve des observations et propositions de la Commission des Lois, saisie pour avis.
 
 <!-- p. 163 -->
-<!-- entete-page: - 163 - -->
 
 Article 20 quinquies -
 
@@ -3828,7 +3665,6 @@ L’article 20 quinquies tend à ce que, lors de l’élaboration ou de la révi
 [^1]: 1 Article 13 bis de la loi du 31 décembre 1913.
 
 <!-- p. 164 -->
-<!-- entete-page: - 164 - -->
 
 Article 20 sexies -
 
@@ -3849,7 +3685,6 @@ La Commission des Affaires économiques vous propose d’adopter cet article add
 Article additionnel après l’article 20 sexies - (Article L.160-6-2 du code de l’urbanisme) -
 
 <!-- p. 165 -->
-<!-- entete-page: - 165 - -->
 
 ### Servitudes de passage au voisinage des plans d’eau de plus de 1.000 hectares
 
@@ -3872,7 +3707,6 @@ Le Conseil d’Etat reconnaît, sous certaines conditions, aux POS la possibilit
 [^1]: 1 CE Ministre de l’aménagement du territoire contre Schwetzoff, 30 mars 1973, rec.p.264.
 
 <!-- p. 166 -->
-<!-- entete-page: - 166 - -->
 
 Des espaces boisés classés peuvent être créés par le département au titre de la politique de protection des espaces naturels sensibles, dans les conditions prévues par l’article L.142-11 du code de l’urbanisme. Un usage plus fréquent de cette faculté appliquée aux herbiers de Posidonies et de Cymodocées serait de nature à faciliter la protection des espèces précitées. Tel est l’objet d’un amendement qui vous a sera présenté après l’article 20 sexies.
 
@@ -3891,7 +3725,6 @@ Les communes ou le Conservatoire du littoral ne peuvent, par exemple, créer des
 Le groupe de travail sur la modernisation de l’urbanisme a considéré que sous réserve de l’établissement d’un plan de gestion du site concerné, qui traduirait les objectifs poursuivis eu égard à la fréquentation des lieux pour les touristes et moyennant l’avis de la Commission des sites, il serait souhaitable de permettre la réalisation d’équipements modestes tels que des parkings intégrés à l’environnement ainsi que tous les équipements qui permettent de protéger le site en accueillant les visiteurs (chemins de randonnée ou pistes de VTT, observatoires ornithologiques notamment). Tel est l’objet d’un article additionnel après l’article L.146-6 du code de l’urbanisme que la Commission des Affaires économiques vous demande d’adopter.
 
 <!-- p. 167 -->
-<!-- entete-page: - 167 - -->
 
 ### Votre commission vous demande d’adopter cet article additionnel.
 
@@ -3910,7 +3743,6 @@ Le régime de la participation pour réalisation des réseaux des services publi
 Celle-ci est applicable de plein droit dans les communes de plus de 10.000 habitants, sauf décision contraire du conseil municipal, et à la discrétion de celui-ci dans celles de moins de 10.000 habitants. Elle est due sur la construction, la reconstruction et l’agrandissement des bâtiments de toute nature, dès la délivrance du permis de construire. En sont exonérées les constructions affectées à un service public ou d’utilité publique et celles édifiées dans les ZAC.
 
 <!-- p. 168 -->
-<!-- entete-page: - 168 - -->
 
 ### l Des contributions aux dépenses d’équipements publics
 
@@ -3939,7 +3771,6 @@ Le conseil municipal est compétent pour instituer une participation des riverai
 ### l Mode de calcul
 
 <!-- p. 169 -->
-<!-- entete-page: - 169 - -->
 
 Cette participation est due au titre :
 
@@ -3962,7 +3793,6 @@ L’Assemblée nationale a adopté deux amendements à cet article afin :
 Votre commission ne vous propose aucun amendement à ce dispositif.
 
 <!-- p. 170 -->
-<!-- entete-page: - 170 - -->
 
 Article L.332-11-2 du code de l’urbanisme -
 
@@ -3991,7 +3821,6 @@ Cette convention est approuvée par délibération du conseil municipal et crée
 Faute de réaliser la voie dans le délai prévu par la convention, les sommes versées par le propriétaire lui sont restituées, sans préjudice des indemnités éventuelles fixées par les tribunaux.
 
 <!-- p. 171 -->
-<!-- entete-page: - 171 - -->
 
 Cet article prévoit enfin de modifier, par coordination avec les articles L.332-11-1 et 2 nouveaux, l’article L.332-6-1 du code de l’urbanisme. Il dispose également que l’abrogation du prélèvement pour dépassement du plafond légal de densité (PLD) prend effet lors de la suppression du PLD intervenue dans les conditions fixées par l’article 22-II.
 
@@ -4008,7 +3837,6 @@ L’article additionnel après l’article 21 a pour effet de limiter à 400 fra
 ### Votre commission vous demande d’adopter cet article sans modification.
 
 <!-- p. 172 -->
-<!-- entete-page: - 172 - -->
 
 Article 21 ter-
 
@@ -4035,7 +3863,6 @@ Article 22 -
 Cet article, adopté sans modification par l’Assemblée nationale, tend à supprimer le plafond légal de densité (PLD).
 
 <!-- p. 173 -->
-<!-- entete-page: - 173 - -->
 
 A cette fin, il remplace le chapitre II du titre Ier du livre Ier du code de l’urbanisme, consacré au PLD, par un chapitre consacré à la surface hors œuvre nette des constructions.
 
@@ -4064,7 +3891,6 @@ Cet article, adopté sans modification par l’Assemblée nationale, tend à all
 - taxe complémentaire à la TLE en Ile-de-France.
 
 <!-- p. 174 -->
-<!-- entete-page: - 174 - -->
 
 Le nouveau mode de calcul tend à :
 
@@ -4089,7 +3915,6 @@ Le maire dresserait la liste des terrains concernés et la communiquerait à l�
 Au cours de la discussion à l’Assemblée nationale, le secrétaire d’Etat au logement a indiqué que cette mesure tendait à donner une valeur plus significative à la majoration de taxation actuellement autorisée. En effet, celle-ci permet de quintupler le taux de la taxe, qui s’applique à une base qui est faible voire nulle, la valeur locative des terrains à bâtir étant inexistants.
 
 <!-- p. 175 -->
-<!-- entete-page: - 175 - -->
 
 Cette mesure pourrait permettre, selon le Gouvernement, d’inciter les propriétaires à remettre leurs biens sur le marché. En réalité, elle pose un problème technique puisque le maire peut imposer une sujétion particulière aux propriétaires de certains terrains alors même qu’ils ne pourront pas être construits faute d’acheteurs.
 
@@ -4108,7 +3933,6 @@ Les articles de la présente section modifient en profondeur les dispositions de
 Il convient de souligner que les articles L.302-5 à L.302-9 du code de la construction et de l’habitation, issus de la loi du 13 juillet 1991, ont été modifiés par des lois successives visant à assouplir leur procédure de mise en œuvre, afin d’en faciliter l’application. Il s’agit des lois n° 92-722 du 29 juillet 1992, n° 94-112 du 9 février 1994, n° 95-74 du 21 janvier 1995, n° 95-1347 du 30 décembre 1995, n° 96-241 du 26 mars 1996 et enfin n° 98-657 du 29 juillet 1998. Néanmoins, et à l’inverse des lois précédentes, cette dernière relative à la lutte contre les exclusions a renforcé les contraintes du dispositif en instaurant un seuil d’application distinct, selon que les communes sont situées ou non en région d’Ile-de-France.
 
 <!-- p. 176 -->
-<!-- entete-page: - 176 - -->
 
 Article 25 -
 
@@ -4133,7 +3957,6 @@ a) Le premier porte sur les communes à travers un faisceau de paramètres cumul
 Il s’agit des critères retenus par l’article L.5216-1 du code général des collectivités territoriales pour définir le périmètre des communautés d’agglomérations, et qui résultent de la loi n° 99-586 du 12 juillet 1999 relative au renforcement et à la simplification de la coopération intercommunale. Selon les informations contenues dans l’étude d’impact, 114 aires urbaines, dans le découpage de 1990, de plus de 50.000 habitants répondent à ces critères et on recense 1.113 communes de moins de 1.500 habitants comprises dans ces agglomérations et ne disposant pas de 20 % de logements sociaux.
 
 <!-- p. 177 -->
-<!-- entete-page: - 177 - -->
 
 L’actuelle rédaction du premier alinéa de l’article L.302-5 du code de la construction et de l’habitation visait exclusivement :
 
@@ -4158,14 +3981,12 @@ La date de référence à prendre en compte pour le décompte des logements soci
 w des logements locatifs appartenant aux organismes d’HLM, w des logements conventionnés, ouvrant droit au bénéfice de l’aide personnalisée au logement et qui appartiennent aux sociétés d’économie mixte et aux filiales de la Société centrale immobilière de la Caisse des dépôts et consignations, w des logements appartenant aux sociétés d’économie mixte des départements d’outre-mer, w des logements appartenant à l’Entreprise minière et chimique et aux sociétés dans lesquelles ladite entreprise a des participations majoritaires, w des logements appartenant aux houillères de bassin et aux sociétés dans lesquelles les houillères ont des participations majoritaires, w des logements appartenant aux sociétés à participation majoritaire des Charbonnages de France, w des logements-foyers dénommés résidences sociales. Cette catégorie inclut, selon l’article R.351-55 du code de la construction et de l’habitation , les logements-foyers destinés aux personnes ou familles éprouvant des difficultés particulières pour accéder à un logement décent et indépendant, au sens de l’article 1er de la loi n° 90-449 du 31 mai 1990 visant à la mise en œuvre du droit au logement.
 
 <!-- p. 178 -->
-<!-- entete-page: - 178 - -->
 
 A contrario, ne sont pas pris en compte dans le décompte des logements sociaux les autres catégories de logements-foyers, à savoir ceux hébergeant à titre principal des personnes handicapées, des personnes, âgées, des jeunes travailleurs ou des travailleurs-migrants.
 
 l La définition des logements sociaux, telle qu’elle résulte de la nouvelle rédaction de l’article L.302-5 du code de la construction et de l’habitation proposée par l’article 25 du projet de loi, diffère sur de nombreux points de l’actuelle définition et elle est beaucoup plus restrictive. Tout d’abord, elle ne prend plus en compte le logement social de fait, notamment tous les logements privés conventionnés à l’aide personnalisée au logement. En effet, jusqu’à présent, l’insuffisance de logements sociaux sur le territoire d’une commune était appréciée à travers l’application de deux critères cumulatifs : l’un portant sur le logement social de droit, avec un seuil minimum de 20 % et l’autre portant sur le logement social de fait, avec un seuil de 18 %. Il était nécessaire que l’un et l’autre de ces critères soient satisfaits pour qu’une commune soit considérée comme insuffisamment pourvue en logements sociaux.
 
 <!-- p. 179 -->
-<!-- entete-page: - 179 - -->
 
 L’importance du logement social de fait était appréciée à travers le nombre des personnes résidant sur le territoire de la commune et bénéficiaires de l’aide personnalisée au logement visée à l’article L.351-1 du code de la construction et de l’habitation, de l’allocation logement visée à l’article L.542-2 du code de la sécurité sociale, soit de l’allocation de logement des personnes âgées et des infirmes visée à l’article L.831-1 du même code.
 
@@ -4184,7 +4005,6 @@ Pour neutraliser les effets du nouveau décompte, l’article 43 de la loi du 26
 - tenait compte, à l’article L.302-5 du code de la construction et de l’habitation des logements sociaux en accession à la propriété définis par décret en Conseil d’Etat ; l’article R.302-27 du code de la construction et de l’habitation énumère les logements sociaux occupés par leurs propriétaires et financés par un prêt aidé à l’accession à la propriété (PAP), ainsi que ceux financés par un prêt à taux zéro ;
 
 <!-- p. 180 -->
-<!-- entete-page: - 180 - -->
 
 - instaurait , à l’article L.302-5-1 du code de la construction et de l’habitation, une majoration égale à la différence entre le nombre de logements sociaux dénombrés en 1994 sur la base de l’ancien code des communes et celui résultant des nouvelles règles fixées par la loi du 26 mars 1996 et codifiées à l’article L.2334-17 du code général des collectivités territoriales.
 
@@ -4199,7 +4019,6 @@ Sont également exclues « les communes comprises dans une agglomération dont l
 l Votre Commission des Affaires économiques vous propose un dispositif qui repose sur deux principes, qu’elle juge essentiels, et qui ne remettent pas en cause l’objectif de mixité sociale défendu par ce texte. Ainsi, tout en s’accordant sur un objectif affiché de 20 % de logements sociaux à atteindre à moyen terme, votre commission entend souligner qu’au-delà de cet affichage, le dispositif retenu n’est pas pertinent pour mettre en œuvre une réelle mixité sociale au niveau local, car il ne tient pas compte de l’existant ou des spécificités du tissu urbain.
 
 <!-- p. 181 -->
-<!-- entete-page: - 181 - -->
 
 - Votre commission vous propose donc un amendement rédigeant le premier alinéa de l’article L.302-5 afin de privilégier les périmètres existants en matière d’intercommunalité, dès lors que les établissements publics de coopération intercommunale (EPCI) mis en place sont compétents en matière de politique de l’habitat. A défaut, il sera fait application du périmètre de l’aire urbaine au sens de l’INSEE.
 
@@ -4212,7 +4031,6 @@ Au sein de ces EPCI, le principe général en matière de logement social reste 
 - S’agissant de la définition des logements sociaux à prendre en compte, votre commission vous propose un amendement tendant à intégrer les logements construits en accession sociale à la propriété. Elle récuse, ainsi, avec la plus grande fermeté la vision réductrice du parcours résidentiel traduite par le projet de loi, qui refuse toute liberté de choix aux personnes défavorisées puisque celles-ci ne pourraient prétendre qu’à un logement locatif social. Votre commission vous propose donc d’intégrer dans la liste des logements sociaux à prendre en compte, les logements acquis et occupés par leur propriétaire grâce à l’obtention d’un prêt à l’accession sociale (PAS). Ce prêt, créé en 1993, est un prêt conventionné spécifique, garanti par le fonds de garantie de l’accession sociale à la propriété (FGAS) et réservé à des ménages ne dépassant pas des plafonds de ressources déterminés en fonction de la composition du ménage, du nombre d’actifs et du lieu d’implantation du logement, présentés dans le tableau ci-après :
 
 <!-- p. 182 -->
-<!-- entete-page: - 182 - -->
 
 <!-- tableau id=p182-t100 pages=182 -->
 | Nombre de personnes composant le ménage | Nombre d’actifs du ménage | Ile-de-France | Zone II (1) hors Ile-de-France | Zone III (1) |
@@ -4245,7 +4063,6 @@ En revanche, votre commission ne vous propose pas de prendre en compte les opér
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: - 183 - -->
 
 Il est précisé que ces logements acquis en accession-sociale seront comptabilisés pendant les dix années suivant leur acquisition, car on peut ensuite admettre que le profil des occupants a changé et que le logement a perdu son caractère social.
 
@@ -4262,7 +4079,6 @@ Votre commission reconnaît l’intérêt d’un tel dispositif qui, au-delà de
 Elle vous propose d’adopter cinq amendements précisant le contenu de cet inventaire, afin que les communes soient effectivement en mesure de vérifier l’exactitude de l’inventaire transmis par le préfet, et aménageant le calendrier retenu afin que la commune dispose de deux mois et non pas d’un mois pour répondre et présenter ses observations.
 
 <!-- p. 184 -->
-<!-- entete-page: - 184 - -->
 
 Article L.302-6 du code de la construction et de l’habitation -
 
@@ -4283,7 +4099,6 @@ Ce mode de calcul diffère profondément du dispositif actuel prévu à l’arti
 S’agissant du nouveau prélèvement institué par l’article 25 du projet de loi, dont le montant dépend très directement du nombre de logements sociaux manquants, le troisième alinéa de l’article L.302-6 du code de la construction et de l’habitation  tient cependant compte, pour son calcul, des actions engagées par les communes en vue de la réalisation de logements sociaux. Viennent ainsi en déduction du prélèvement les dépenses correspondant aux subventions foncières accordées pour réaliser des logements sociaux ainsi que les moins-values résultant de la différence entre le prix de cession de terrains en vue de la réalisation des logements sociaux et la valeur vénale de ces terrains estimée par le service du domaine.
 
 <!-- p. 185 -->
-<!-- entete-page: - 185 - -->
 
 L’alinéa suivant organise les modalités de paiement du prélèvement dû par les communes. Celui-ci sera imputé sur le montant du produit des taxes foncières sur les propriétés bâties et non bâties, de la taxe d’habitation et de la taxe professionnelle inscrit au budget de la commune. Dans la pratique, il devrait être prélevé mensuellement, puisqu’il est prévu de le déduire du montant des attributions mensuelles correspondant au douzième des taxes et impositions perçues pour le compte des communes.
 
@@ -4300,7 +4115,6 @@ l L’Assemblée nationale a adopté plusieurs dispositions d’inégale importa
 Elle a prévu, malgré l’avis défavorable du Gouvernement, que pourrait être déduite du montant du prélèvement une somme calculée au prorata du nombre de logements ayant reçu un avis favorable des services de l’Etat, mais n’ayant pas encore fait l’objet du financement correspondant.
 
 <!-- p. 186 -->
-<!-- entete-page: - 186 - -->
 
 Elle a ensuite adopté un amendement de la commission de la production et des échanges et du groupe communiste modulant, pour les communes disposant de ressources financières élevées, la progressivité de la pénalité en fonction du potentiel fiscal. Le seuil retenu pour appliquer cette modulation est un potentiel fiscal supérieur à 5.000 francs par habitant, seuil qui sera actualisé chaque année en fonction du taux moyen de progression du potentiel fiscal par habitant de l’ensemble des communes de plus de 1.500 habitants.
 
@@ -4317,7 +4131,6 @@ Sur le fond, l’amendement qu’elle vous propose d’adopter, précise que la 
 Cette convention peut être conclue par un établissement public de coopération intercommunale à fiscalité propre compétent en matière de programme local de l’habitat (compétence obligatoire des communautés urbaines et des communautés d’agglomération) et elle est « encadrée » selon les règles envisagées par le projet de loi.
 
 <!-- p. 187 -->
-<!-- entete-page: - 187 - -->
 
 Ainsi, sont intégrées dans le cadre conventionnel diverses précisions (échéancier, conditions de réalisation...) que le projet de loi inscrivait dans le programme local de l’habitat. Mais la convention devra s’appuyer sur la programmation arrêtée dans le cadre du programme local de l’habitat, lequel doit être compatible avec le schéma de cohérence territoriale. S’il n’y a pas de schéma, le plan d’aménagement et d’urbanisation des sols servira de base à la convention. Il doit lui-même être compatible avec le programme local de l’habitat.
 
@@ -4336,7 +4149,6 @@ Le deuxième alinéa de l’article L.302-7 précise que si une commune appartie
 L’objectif doit alors permettre d’augmenter le nombre de logements locatifs sociaux par rapport au nombre de résidences principales, sans nécessairement atteindre le seuil de 20 % dans chacune des communes concernées.
 
 <!-- p. 188 -->
-<!-- entete-page: - 188 - -->
 
 Pour une meilleure répartition spatiale et compte tenu des circonstances locales, le PLH peut ainsi décider d’implanter des logements sociaux dans une commune de moins de 3.500 habitants -ou 1.500 habitants s’il s’agit de l’Ile-de-France-, membre de la communauté. Dans certains cas, l’implantation des logements sociaux manquants pourra se faire dans une commune qui en recense plus de 20 %.
 
@@ -4355,7 +4167,6 @@ Actuellement, l’obligation de réalisation prend en compte non seulement les l
 L’objectif minimum de réalisation est fixé à 1 % du nombre de résidences principales et à 9 % du nombre de logements construits sur la commune au cours des dix dernières années précédant l’engagement de construire.
 
 <!-- p. 189 -->
-<!-- entete-page: - 189 - -->
 
 Le calcul du nombre de logements à construire se fait actuellement sur la base des flux des constructions alors que le projet de loi détermine le nombre de logements à construire en fonction du stock de logements existants sans tenir compte des flux de construction annuels qui peuvent varier considérablement d’une commune à l’autre.
 
@@ -4374,7 +4185,6 @@ Elle a ajouté à la liste des EPCI compétents pour définir l’objectif de r�
 En ce qui concerne la faculté offerte au PLH intercommunal de moduler la répartition des logements sociaux à construire sur l’ensemble du périmètre de l’EPCI, l’Assemblée nationale a précisé que, néanmoins, chaque commune devait s’efforcer de se rapprocher du seuil de 20 %. Ceci réduit singulièrement la liberté de manoeuvre des instances de coopération intercommunale et traduit une défiance à leur encontre.
 
 <!-- p. 190 -->
-<!-- entete-page: - 190 - -->
 
 Il a également été précisé qu’une commune non soumise au prélèvement ne pouvait se voir imposer par l’EPCI, contre sa volonté, la réalisation de logements sociaux. Il s’agit soit de communes de moins de 1.500 habitants -ou moins de 3.500 habitants en région d’Ile-de-France-membres d’un EPCI ou d’une commune, sur le territoire de laquelle on recense déjà plus de 20 % de logements sociaux.
 
@@ -4389,7 +4199,6 @@ l Votre commission vous propose, compte tenu de l’inversion du contenu des art
 Outre une précision rédactionnelle sur l’année de référence à prendre en compte pour le décompte des logements sociaux, votre commission vous propose de supprimer la mention ajoute par l’Assemblée nationale tendant à prendre en compte des logements sociaux acceptés par l’administration, mais n’ayant pas encore fait l’objet d’un financement. Il convient d’en rester à la seule prise en compte des dépenses effectivement réalisées par les communes pour la réalisation de logements sociaux, pour venir en déduction de la contribution.
 
 <!-- p. 191 -->
-<!-- entete-page: - 191 - -->
 
 Enfin, pour les communes ne relevant pas d’une structure intercommunale compétente en matière de logement, votre commission vous propose de ne retenir qu’une seule solution alternative, à savoir le versement à un fonds d’aménagement urbain. En effet, force est de reconnaître que l’établissement public foncier (EPF), dont la loi d’orientation pour la ville souhaitait faire un outil efficace pour les politiques de diversification de l’habitat est un échec. A ce jour, deux EPF ont été créés, dont un par simple transformation d’une structure existante.
 
@@ -4406,7 +4215,6 @@ Article L.302-8 du code de la construction et de l’habitation -
 Cet article fixe le principe d’un bilan à l’issue de chaque période triennale, établi par la collectivité ou l’établissement public de coopération intercommunale ayant élaboré le PLH. Ce bilan est communiqué au conseil départemental de l’habitat, et donc au préfet qui en est le président.
 
 <!-- p. 192 -->
-<!-- entete-page: - 192 - -->
 
 Si, au vu de ce bilan, il apparaît que les engagements en matière de construction de logements sociaux n’ont pas été tenus, le préfet, après avis du conseil départemental de l’habitat, prend un arrêté motivé constatant la carence de la commune.
 
@@ -4425,7 +4233,6 @@ l L’Assemblée nationale a adopté ce dispositif en le renforçant sur deux po
 Cette disposition est inacceptable, car elle porte gravement atteinte à la liberté des communes. Elle pénalise les entreprises qui souhaitent s’implanter sur le territoire de la commune et en définitive les habitants de celle-ci qui pourraient y trouver un emploi. Indirectement, elle induit une certaine forme de spécialisation spatiale, alors même que le projet de loi entend lutter contre cette forme d’urbanisme.
 
 <!-- p. 193 -->
-<!-- entete-page: - 193 - -->
 
 l Votre Commission des Affaires économiques vous propose d’adopter trois amendements qui, outre des modifications rédactionnelles, prévoient dans le contenu même de la convention signée par l’EPCI, un mécanisme de sanctions gradué qui s’appliquerait si la commune ne respecte pas les engagements fixés par la convention.
 
@@ -4442,7 +4249,6 @@ Le représentant de l’Etat pourra ainsi -il s’agit d’une faculté et non d
 Dans ce  cas, lorsque l’Etat verse une subvention foncière, une dépense égale est mise à la charge de la commune, qui vient s’ajouter au montant du prélèvement majoré. Cette disposition paraît également largement porter atteinte au principe de libre administration des communes, car elle relève du pouvoir d’appréciation discrétionnaire du préfet, et qu’elle n’est soumise à aucun encadrement, à la différence de ce qui est prévu par l’article R.331-24 s’agissant de la prise en charge par une collectivité locale d’une fraction de la subvention foncière versée par l’Etat pour certaines opérations. La fraction prise en charge par les collectivités locales est limitée en fonction des critères très précis limitant le montant de la subvention de l’Etat.
 
 <!-- p. 194 -->
-<!-- entete-page: - 194 - -->
 
 Tel n’est pas le cas du dispositif introduit par l’article L.302-9 du code de la construction et de l’habitation.
 
@@ -4463,7 +4269,6 @@ Votre commission vous propose d’adopter cet article, sous réserve d’une sup
 ### Votre commission vous propose d’adopter l’article 25 ainsi modifié.
 
 <!-- p. 195 -->
-<!-- entete-page: - 195 - -->
 
 Article 25 bis (nouveau) -
 
@@ -4484,7 +4289,6 @@ Cet article additionnel apporte une précision à l’article L.441-1-4 du code 
 Cet article additionnel précise que ces conférences rassemblent également les représentants des EPCI concernés dès lors qu’ils sont compétents en matière de programme local de l’habitat.
 
 <!-- p. 196 -->
-<!-- entete-page: - 196 - -->
 
 ### Votre commission vous propose d’adopter cet article sans modification.
 
@@ -4501,7 +4305,6 @@ Tout en partageant totalement le souci exprimé par les auteurs de l’amendemen
 Enfin, il lui paraît difficile de prévoir que cette exonération soit définitive, dès lors que l’immeuble aura été réhabilité. On sait qu’après de telles opérations, les organismes d’HLM peuvent augmenter les loyers des logements, et qu’au gré de la procédure d’attribution des ménages ayant des ressources plus importantes peuvent intégrer ces immeubles.
 
 <!-- p. 197 -->
-<!-- entete-page: - 197 - -->
 
 ### Votre commission vous demande de supprimer cet article.
 
@@ -4520,7 +4323,6 @@ Il énumère les différentes actions qu’elles doivent mener :
 - actions ou opérations d’aménagement menées ou autorisées par elles, pour mettre en œuvre une politique locale de l’habitat ou un projet urbain en application de l’article L.300-1 du code de l’urbanisme, modifié par l’article 13 du projet de loi ;
 
 <!-- p. 198 -->
-<!-- entete-page: - 198 - -->
 
 - octroi de subventions foncières.
 
@@ -4541,7 +4343,6 @@ De la même manière, l’Assemblée nationale n’a pas voulu imposer le rattac
 ### Votre commission vous propose d’adopter l’article 26 sans modification.
 
 <!-- p. 199 -->
-<!-- entete-page: - 199 - -->
 
 Article 26 bis -
 
@@ -4562,7 +4363,6 @@ Cet article additionnel, qui résulte également d’un amendement du Gouverneme
 Il a été ainsi décidé de compenser les charges d’activité des petites et très petites entreprises dues à leur implantation dans ces quartiers en difficulté, par la création d’un fonds de soutien doté de 50 millions de francs dès cette année, et de 250 millions de francs à partir de 2001.
 
 <!-- p. 200 -->
-<!-- entete-page: - 200 - -->
 
 De plus, le comité interministériel a aussi proposé un allégement de fiscalité pour les entreprises de ces quartiers dont la surface dépasse 300 mètres carrés, soumises à la taxe d’aide au commerce et à l’artisanat. Le présent article a donc pour objet de leur offrir une franchise de 10.000 francs sur cet impôt.
 
@@ -4579,7 +4379,6 @@ l Le premier paragraphe de l’article 27 du projet de loi modifie l’article L
 Selon le cinquième alinéa de cet article, l’exercice du droit de préemption ne peut s’exercer dans un certain nombre de cas limitativement énumérés, à savoir sur les immeubles appartenant aux organismes d’HLM, les immeubles faisant l’objet d’un contrat de vente d’immeuble à construire, sur les parts en actions de sociétés d’attribution cédées avant l’achèvement de l’immeuble, sur les immeubles cédés au locataire dans le cadre d’un contrat de crédit-bail immobilier, ainsi que sur les immeubles faisant l’objet d’une expropriation, pour cause d’utilité publique. Le dernier alinéa de l’article L.213-1 du code de l’urbanisme mentionne également, dans le cas des communes ayant moins de 20 % de logements sociaux, les immeubles dont l’aliénation est agréée par le représentant de l’Etat dans le département en vue d’accroître l’offre de logements sociaux. La commune ne peut donc pas bloquer l’opération d’acquisition en vue de la réalisation de logements sociaux en faisant usage de son droit de préemption.
 
 <!-- p. 201 -->
-<!-- entete-page: - 201 - -->
 
 La nouvelle rédaction proposée intègre les modifications proposées par l’article 25 du projet de loi, en visant les communes n’ayant pas rempli leurs obligations et faisant l’objet d’un arrêté préfectoral constatant leur carence. Celles-ci ne peuvent pas faire usage de leur droit de préemption pour s’opposer à l’aliénation d’un immeuble dans le cadre d’une opération de réalisations de logements sociaux, ayant fait l’objet d’une convention signée entre le représentant de l’Etat dan le département et un organisme HLM.
 
@@ -4596,7 +4395,6 @@ l Le paragraphe III de l’article complète les dispositions de l’article L.5
 Cet agrément est obligatoire pour toute installation envisagée en région d’Ile-de-France depuis le 1er janvier 1995.
 
 <!-- p. 202 -->
-<!-- entete-page: - 202 - -->
 
 Le deuxième alinéa du paragraphe I de l’article L.510-1 précise que la décision d’agrément prend en compte les orientations de la politique d’aménagement et de développement du territoire et de la politique de la ville.
 
@@ -4617,7 +4415,6 @@ Article 27 bis (nouveau) - (Article L.441-1-6 du code de la construction et de l
 Cet article prévoit que dans la conférence régionale du logement mise en place pour la région d’Ile-de-France par la loi du 29 juillet 1998 d’orientation relative à la lutte contre les exclusions, il soit intégré des représentant des associations de locataires affiliées à une organisation siégeant à la commission nationale de concertation instituée par la loi du 23 décembre 1986.
 
 <!-- p. 203 -->
-<!-- entete-page: - 203 - -->
 
 Cette conférence est chargée d’élaborer un schéma d’orientation en vue d’harmoniser les politiques du logement social et il paraît tout à fait légitime que les associations de locataires participant à la commission nationale de concertation, y soient également représentés.
 
@@ -4638,7 +4435,6 @@ TITRE VII -
 ### PROTECTION DE L’ACQUEREUR IMMOBILIER
 
 <!-- p. 204 -->
-<!-- entete-page: - 204 - -->
 
 Article L.271-1 du code de la construction et de l’habitation -
 
@@ -4663,7 +4459,6 @@ Article 271-4 (nouveau) du code de la construction et de l’habitation -
 ### Diagnostic technique du bâtiment et de ses équipements
 
 <!-- p. 205 -->
-<!-- entete-page: - 205 - -->
 
 Cet article rend obligatoire un diagnostic du bâtiment et de ses équipements en cas de mise en copropriété d’immeubles construits depuis plus de quinze ans.
 
@@ -4684,7 +4479,6 @@ Article 28 bis - (Article L.316-3-1 (nouveau) du code de l’urbanisme) -
 Cet article permet aux lotisseurs de consentir une promesse unilatérale de vente à compter de la délivrance de l’autorisation de lotir.
 
 <!-- p. 206 -->
-<!-- entete-page: - 206 - -->
 
 ### Votre commission ne vous propose pas d’amendement à cet article, sous réserve des observations et propositions de la Commission des Lois, saisie pour avis.
 
@@ -4703,7 +4497,6 @@ Le paragraphe II de cet article constitue une mesure de coordination, les dispos
 ### Votre commission ne vous propose pas d’amendement à cet article, sous réserve des observations et propositions de la Commission des Lois, saisie pour avis.
 
 <!-- p. 207 -->
-<!-- entete-page: - 207 - -->
 
 Article 30 -
 
@@ -4728,7 +4521,6 @@ Article 14-3 de la loi n° 65-557 du 10 juillet 1965 -
 ### Plan comptable applicable aux copropriétés
 
 <!-- p. 208 -->
-<!-- entete-page: - 208 - -->
 
 Cet article prévoit que les comptes du syndicat, ainsi que ses annexes, devront respecter un plan comptable, dont le contenu sera fixé par décret. La présentation des comptes devra être accompagnée du bilan de l’exercice précédent, approuvé.
 
@@ -4747,7 +4539,6 @@ Cet article exige que les copropriétés soient désormais munies d’un carnet 
 ### Votre commission ne vous propose pas d’amendement à cet article, dans l’attente des observations et propositions de la Commission des Lois, saisie pour avis.
 
 <!-- p. 209 -->
-<!-- entete-page: - 209 - -->
 
 Article 31 -
 
@@ -4770,7 +4561,6 @@ Cet article accélère les procédures de recouvrement des impayés de charges d
 L’article 31 précise également le délai dans lequel le notaire doit adresser au syndic l’avis de mutation d’un lot ; il assouplit les règles de majorité requises pour décider des modalités de réalisation et d’exécution des travaux prescrits par un arrêté d’insalubrité ou un arrêté de péril. Il ajoute de nouvelles rubriques concernant l’installation de compteurs d’eau froide divisionnaires, d’une part, et l’adoption ou l’abandon par la copropriété du mode de gestion coopératif, d’autre part.
 
 <!-- p. 210 -->
-<!-- entete-page: - 210 - -->
 
 Article 28 de la loi n° 65-557 du 10 juillet 1965 -
 
@@ -4791,7 +4581,6 @@ Article 29-4 de la loi n° 65–557 du 10 juillet 1965 -
 Cet article permet au président du tribunal de grande instance de charge l’administrateur provisoire d’une copropriété en difficulté de prendre les mesures nécessaires au retrait d’un ou plusieurs bâtiments de la copropriété initiale pour constituer une propriété ou une copropriété séparée.
 
 <!-- p. 211 -->
-<!-- entete-page: - 211 - -->
 
 Article 29-5 (nouveau) de la loi n° 65–557 du 10 juillet 1965 -
 
@@ -4810,7 +4599,6 @@ Article 32 -
 Le présent article élargit les modalités d’intervention des organismes d’HLM dans les copropriétés en difficulté, afin, selon les termes de l’étude d’impact, de « faciliter le portage immobilier provisoire de lots de copropriétaires en difficulté ». Cette étude précise qu’« afin de maintenir dans les lieux des occupants copropriétaires, dont le maintien dans leur statut de copropriétaire n’est pas souhaitable ni pour eux ni pour la communauté de vie que forment les copropriétaires , il leur est proposé de devenir locataires moyennant un rachat de leur logement par un organisme HLM, chargé de réhabiliter l’immeuble ».
 
 <!-- p. 212 -->
-<!-- entete-page: - 212 - -->
 
 Cet élargissement ne concerne que les seules copropriétés où un plan de sauvegarde a été mis en place par le représentant de l’Etat dans le département selon une procédure qui est modifiée par le paragraphe III de cet article.
 
@@ -4827,7 +4615,6 @@ L’Assemblée nationale a limité les possibilités offertes aux organismes d�
 Votre commission considère que pour offrir le maximum d’efficacité à cette procédure du portage provisoire de logements par les organismes d’HLM, il convient de revenir au texte du projet de loi qui leur laisse plus de latitude sur les options de gestion à prendre, et les autorise, in fine, à revendre ces logements, éventuellement à leur propriétaire initial, revenu à meilleure fortune. Il convient de rappeler que cette procédure ne s’exercera que dans des copropriétés en difficulté faisant l’objet d’un plan de sauvegarde.
 
 <!-- p. 213 -->
-<!-- entete-page: - 213 - -->
 
 l Le paragraphe II de l’article 32 reconnaît également, dans les mêmes conditions cette nouvelle compétence, aux sociétés anonymes d’habitation à loyer modéré, en insérant une disposition identique à l’article L.422-2 du code de la construction et de l’habitation ainsi qu’aux sociétés anonymes coopératives de production d’habitation à loyer modéré, en modifiant dans les mêmes termes l’article L.422-3 du même code.
 
@@ -4846,7 +4633,6 @@ Sans modifier les règles de mise en œuvre de cette procédure -le représentan
 Le paragraphe IV de l’article 25 allonge la durée du plan de sauvegarde, fixée à l’article L.615-2 du code de la construction et de l’habitation en la portant de deux à cinq ans. Cet allongement devrait permettre de trouver des solutions dans le cas des grands ensembles immobiliers, ou pour les copropriétés très dégradées, mais il convient de souligner qu’il s’agit d’une durée maximum. Il reste tout à fait possible de prévoir, quand cela est réalisable, la mise en œuvre d’un plan de sauvegarde sur deux ans.
 
 <!-- p. 214 -->
-<!-- entete-page: - 214 - -->
 
 ### Votre commission vous propose d’adopter l’article 32 ainsi modifié.
 
@@ -4865,7 +4651,6 @@ La loi rend ainsi obligatoire l’élaboration d’un plan départemental d’ac
 D’autres collectivités et organismes peuvent participer volontairement au financement du FSL. En pratique, les autres principaux contributeurs sont les caisses d’allocations familiales, les communes et les organismes d’HLM. Depuis 1998, les ASSEDIC sont également les premiers financeurs des FSL, en raison de la réforme des fonds sociaux de l’UNEDIC décidée en juillet 1997, qui ne servent plus au versement d’aides directes aux ménages chômeurs en difficulté mais viennent abonder des dispositifs spécifiques, notamment les FSL pour les aides au logement.
 
 <!-- p. 215 -->
-<!-- entete-page: - 215 - -->
 
 La compétence initiale des FSL portait exclusivement sur les personnes en difficulté ayant du mal à se maintenir dans ou à avoir accès à un logement locatif, qu’il relève du parc public ou privé, à travers le versement de prêts et/ou de subventions en cas d’impayés de loyers, de prêts et/ou couvrant certaines dépenses d’installation dans un nouveau logement, des garanties de paiement du loyer et des charges locatives pendant une certaine durée.
 
@@ -4882,7 +4667,6 @@ Depuis 1990, les compétences des FSL n’ont donc cessé de s’accroître ce q
 Les départements versent donc une dotation équivalente à celle de l’Etat, et compte tenu des dotations internes et des ressources, internes le total des ressources des FSL est passé de 1,15 milliard de francs en 1993 à 1,8 milliard de francs en 1998.
 
 <!-- p. 216 -->
-<!-- entete-page: - 216 - -->
 
 Le projet de loi -de la même manière que la loi du 14 novembre 1996 relative à la mise en œuvre du pacte de relance pour la ville- élargit les compétences du FSL pour les faire coïncider avec le champ d’application modifié par l’article 32 du projet de loi, du dispositif de plan de sauvegarde dans les copropriétés en difficulté.
 
@@ -4901,7 +4685,6 @@ Compte tenu du fait que l’extension obligatoire de la compétence du FSL ne po
 [^1]: 1 Décision n° 90-274 DC du 29 mai 1990, JO du 1er juin 1990, page 6518.
 
 <!-- p. 217 -->
-<!-- entete-page: - 217 - -->
 
 ### Votre commission vous propose d’adopter l’article 33 sans modification.
 
@@ -4920,7 +4703,6 @@ Article 34 bis -
 La loi n° 96-987 du 14 novembre 1996 relative à la mise en œuvre du pacte de relance pour la ville a prévu diverses exonérations fiscales et sociales afin d’encourager l’implantation d’entreprises dans les zones franches urbaines et de faciliter la création d’emplois.
 
 <!-- p. 218 -->
-<!-- entete-page: - 218 - -->
 
 Par un arrêt du 31 mars 1999, le Conseil d’Etat a annulé le périmètre de la zone franche urbaine de Grigny, privant de fondement légal les exonérations qui avaient été accordées depuis la création de la ZFU.
 
@@ -4943,7 +4725,6 @@ Son deuxième paragraphe tend à diminuer de 100 à 50 % l’exonération des ch
 [^1]: 1 JORF, Assemblée nationale, première séance du 16 mars 2000, page 2131.
 
 <!-- p. 219 -->
-<!-- entete-page: - 219 - -->
 
 Ce paragraphe tend, en outre, à astreindre les employeurs à adresser à l’administration une déclaration des mouvements de main d’œuvre intervenus au cours de l’année précédente, ainsi que chaque embauche, faute de quoi l’exonération ne serait pas applicable. De la sorte, selon le ministre délégué à la ville, les services de l’Etat se doteront d’un « véritable suivi statistique de ces mesures sur une base déclarative et sans instaurer un régime d’autorisation préalable ».
 
@@ -4960,7 +4741,6 @@ Article 34 quater(nouveau) -
 ### Individualisation des contrats de fourniture d’eau
 
 <!-- p. 220 -->
-<!-- entete-page: - 220 - -->
 
 L’Assemblée nationale a adopté cet article, résultant d’un amendement parlementaire, qui prévoit que les organismes prestataires en distribution d’eau ne puissent pas refuser de procéder à l’individualisation des contrats d’abonnement dès lors que la demande leur en a été faite par les gestionnaires de l’immeuble.
 
@@ -4975,7 +4755,6 @@ Tel qu’il est rédigé, le texte ne met pas suffisamment l’accent sur les co
 D’un strict point de vue social, cette mesure va alléger les charges des collectivités que l’organisme bailleur ou le syndicat de copropriété doit récupérer, mais elle ne règle pas le problème des locataires ou propriétaires, ayant des difficultés financières et qui seront plus exposés à des coupures d’eau. Or, les interventions du FSL en ce domaine ne sont pas adaptées et force est de convenir que la charte « solidarité-eau » signée en 1996 par le ministère du logement avec l’Association des maires de France, le syndicat professionnel des entreprises de service d’eau et d’assainissement, et enfin la Fédération nationale des collectivités concédantes et régies ne fonctionne pas correctement.
 
 <!-- p. 221 -->
-<!-- entete-page: - 221 - -->
 
 Il appartiendra, dans le cadre de la future loi d’orientation sur l’eau, d’aménager des dispositifs efficaces pour protéger ceux de nos concitoyens les plus défavorisés.
 
@@ -4998,7 +4777,6 @@ L’article 35 du projet de loi propose de modifier l’article 28 de la loi n°
 Selon les dispositions en vigueur, le plan de déplacements urbains (PDU) définit les principes de l’organisation des transports de personnes et de marchandises, de la circulation et du stationnement, dans le périmètre de transports urbains et doit être compatible avec les orientations des schémas directeurs et des schémas de secteur, des directives territoriales d’aménagement définies par le code de l’urbanisme, ainsi qu’avec le plan régional pour la qualité de l’air s’il existe.
 
 <!-- p. 222 -->
-<!-- entete-page: - 222- -->
 
 Le PDU couvre l’ensemble du territoire compris à l’intérieur du périmètre et vise à assurer un équilibre durable entre les besoins en matière de mobilité et de facilité d’accès, d’une part, et la protection de l’environnement et de la santé, d’autre part.
 
@@ -5017,7 +4795,6 @@ Le 2° du premier paragraphe de l’article 35 dispose que le PDU n’aura d’o
 Les députés ont, ensuite, pris en compte la singularité de la région d’Île-de-France, dans laquelle le plan de déplacements urbains doit être compatible avec les orientations du schéma directeur de la région d’Île-de-France prévu par l’article L.141-1 du code de l’urbanisme.
 
 <!-- p. 223 -->
-<!-- entete-page: - 223- -->
 
 Le PDU de la région d’Ile-de-France recouvrant le territoire de la région tout entière, il convenait de préciser que l’obligation de compatibilité avec les schémas de cohérence territoriale et les schémas de secteur ne lui était pas applicable. Tel fut l’objet du dernier amendement adopté par l’Assemblée nationale à cet article (paragraphe II).
 
@@ -5034,7 +4811,6 @@ L’Assemblée nationale a inséré après l’article 35 un article additionnel
 ### Votre commission vous demande d’adopter cet article sans modification.
 
 <!-- p. 224 -->
-<!-- entete-page: - 224- -->
 
 Article 36 -
 
@@ -5061,7 +4837,6 @@ L’Assemblée nationale a préféré faire figurer au début du texte une dispo
 En second lieu, elle a souhaité indiquer que les PDU doivent englober des infrastructures routières nationales et départementales dans la réflexion pour un usage plus efficace du réseau de voirie.
 
 <!-- p. 225 -->
-<!-- entete-page: - 225- -->
 
 Le texte adopté par les députés pour le paragraphe II de l’article 28-1 conforte le rôle des PDU pour l’organisation et la gestion du stationnement sur voirie et dans les parcs publics de stationnement.
 
@@ -5078,7 +4853,6 @@ Les députés ont ensuite adopté un amendement tendant à compléter le 6e alin
 L’Assemblée nationale a encore adopté un amendement complétant l’article par un 7° indiquant que les PDU devront favoriser la recherche d’une tarification et d’une billetique intégrées pour l’ensemble des déplacement, incluant le stationnement en périphérie, favorisant l’utilisation des transports collectifs par les familles et les groupes.
 
 <!-- p. 226 -->
-<!-- entete-page: - 226- -->
 
 A cet article, votre commission vous proposera tout d’abord un amendement d’ordre rédactionnel qui supprime la référence à l’article 52 de la loi du 30 juin 1975 d’orientation en faveur des personnes handicapées dans l’alinéa proposé pour l’article 28-1 de la loi n° 82-1153 du 30 décembre 1982 d’orientation des transports intérieurs et précisant que les plans de déplacements urbains porteront, au niveau de l’organisation du stationnement, sur les emplacements réservés aux personnes handicapées ou à mobilité réduite. Il n’est pas apparu pertinent qu’une disposition législative paraisse annoncée comme appliquant une autre disposition législative, surtout que cette dernière (la loi sur les handicapés) prévoit pour son application des dispositions réglementaires.
 
@@ -5091,7 +4865,6 @@ Enfin, la commission a adopté à l’article 36 un troisième amendement d’or
 ### Votre commission vous demande d’adopter cet article ainsi amendé.
 
 <!-- p. 227 -->
-<!-- entete-page: - 227- -->
 
 Article 36 bis - (Article 28 de la loi n° 79-1193 du 27 décembre 1973) -
 
@@ -5118,7 +4891,6 @@ Après l’article 28-1 de la loi du 30 décembre 1982, le projet de loi propose
 Tout d’abord, un article  28-1-1, aux termes duquel les actes pris au titre du pouvoir de police du stationnement, ainsi que les actes relatifs à la gestion du domaine public routier devront être rendus compatibles avec les dispositions prévues au 4° de l’article 28-1 dans les délais prévus par le plan de déplacements urbains.
 
 <!-- p. 228 -->
-<!-- entete-page: - 228- -->
 
 Le texte ajoute, dans un second alinéa, que ces actes pourront prescrire des obligations plus contraignantes en matière de stationnement sur voirie, notamment pour des motifs de sécurité publique ou en considération d’événements ou de travaux présentant un caractère temporaire.
 
@@ -5137,7 +4909,6 @@ Article 37 bis - (Article 28-2 de la loi n 82-1153 du 30 décembre 1982) -
 ### Compétences en matière de lancement de l’enquête publique
 
 <!-- p. 229 -->
-<!-- entete-page: - 229- -->
 
 L’article 28-2 de la LOTI prévoit que le plan de déplacements urbains est élaboré ou révisé à l’initiative de l’autorité compétente pour l’organisation des transports urbains sur le territoire qu’il couvre.
 
@@ -5156,7 +4927,6 @@ A cet article, la commission a adopté un amendement de clarification soulignant
 ### Votre commission vous demande d’adopter cet article ainsi amendé.
 
 <!-- p. 230 -->
-<!-- entete-page: - 230- -->
 
 Article 37 ter - (Article 28-2 de la loi n° 82-1153 du 30 décembre 1982) -
 
@@ -5177,7 +4947,6 @@ Article 38 - (Article 28-2-1 nouveau de la loi n° 82-1153 du 30 décembre 1982)
 L’objectif du nouvel article 28-2-1 de la LOTI, dont l’article 38 du projet de loi propose la création, est de permettre l’extension des compétences de l’établissement public mentionné à l’article L122-4 du code de l’urbanisme tout en préservant les droits des autorités organisatrices de transports urbains.
 
 <!-- p. 231 -->
-<!-- entete-page: - 231- -->
 
 Le texte adopté par l’Assemblée nationale dispose, ainsi, que la compétence de l’établissement public, mentionné à l’article L.122-4 du code de l’urbanisme pourra, s’il y a lieu, être élargie à l’élaboration d’un plan de déplacements urbains couvrant l’ensemble du périmètre de la compétence de cet établissement public, sous réserve que ce périmètre inclue la totalité du ou des périmètres de transport urbain qu’il recoupe.
 
@@ -5198,7 +4967,6 @@ Après l’article 38, l’Assemblée nationale a adopté un article additionnel
 Aux termes de ce texte, l’élaboration des plans de déplacements urbains non encore approuvés à la date de l’entrée en vigueur de la réforme se poursuivra suivant les modalités de la nouvelle loi, sans qu’il y ait lieu de renouveler les actes de la procédure d’élaboration intervenus dans les conditions prévues par la législation en vigueur.
 
 <!-- p. 232 -->
-<!-- entete-page: - 232- -->
 
 ### La commission des Affaires économiques vous demande d’adopter cet article sans modification.
 
@@ -5217,7 +4985,6 @@ Article 39 bis - (Article 30 de la loi n° 82-1153 du 30 décembre 1982) -
 Après l’article 39, l’Assemblée nationale a adopté un article additionnel insérant un nouvel article 30-2 au sein de la LOTI afin de permettre aux autorités organisatrices de transport d’Ile-de-France de confier une partie de leurs compétences d’organisation à des autorités organisatrices de second rang pour des besoins de desserte de proximité par les transports publics.
 
 <!-- p. 233 -->
-<!-- entete-page: - 233- -->
 
 En Ile-de-France, certaines villes, les syndicats d’agglomération nouvelle, des communautés, districts ou syndicats passent des conventions et organisent, dans la pratique, les services de transports publics sur leur territoire. Le nouveau texte permet au syndicat des transports d’Ile-de-France de leur déléguer une partie de l’organisation des transports sur leur territoire par une convention qui délimite les prérogatives de ces autorités organisatrices de second rang.
 
@@ -5236,7 +5003,6 @@ Le paragraphe II de l’article 40 modifie le second alinéa de l’article 46 d
 - 27-1, créé par l’article 43 du projet de loi ;
 
 <!-- p. 234 -->
-<!-- entete-page: - 234- -->
 
 - 28, modifié par l’article 35 du projet de loi ;
 
@@ -5263,7 +5029,6 @@ Article 40 ter - (article L.2333-87 du code général des collectivités territo
 A l’initiative du Gouvernement l’Assemblée nationale a inséré dans le chapitre III du titre III du livre III de la deuxième partie du code général des collectivités territoriales, une section 12 intitulée : « Stationnement payant à durée limitée sur voirie », comprenant un article L.2333-87 qui précise que sans préjudice de l’application des dispositions relatives aux pouvoirs du préfet de police à Paris, le conseil municipal ou l’organe délibérant de l’établissement public de coopération intercommunale ou du syndicat mixte compétents pour l’organisation des transports urbains, lorsqu’il y est autorisé par ses statuts, pourra établir sur des voies qu’il détermine une redevance de stationnement, compatible avec les dispositions du plan de déplacements urbains s’il existe.
 
 <!-- p. 235 -->
-<!-- entete-page: - 235- -->
 
 Dans le cas où le domaine public concerné relève d’une autre collectivité, l’avis conforme de cette dernière sera requis hors agglomération.
 
@@ -5280,7 +5045,6 @@ Le Gouvernement a encore fait valoir que ce transfert de compétence pourrait ê
 ### Votre commission vous demande d’adopter cet article sans modification.
 
 <!-- p. 236 -->
-<!-- entete-page: - 236- -->
 
 Article 40 quater - (Article 5-1 de la loi n° 82-684 du 4 août 1982) -
 
@@ -5301,7 +5065,6 @@ Article 40 quinquies -
 Après l’article 40, l’Assemblée nationale a adopté un quatrième article additionnel qui complète le premier alinéa de l’article 28-2 de la LOTI afin de permettre aux départements, à la fois en tant qu’autorités organisatrices de transport et en tant que gestionnaires d’un réseau routier, d’être associés à l’élaboration des plans de déplacements urbains.
 
 <!-- p. 237 -->
-<!-- entete-page: - 237- -->
 
 Tout en approuvant la nouvelle disposition, votre commission vous proposera, dans un souci de clarification, une rédaction du premier alinéa de l’article 28-2 de la loi n° 82-1153 du 30 décembre 1982 d’orientation des transports intérieurs qui prend en compte la préoccupation exprimée par les auteurs de l’amendement.
 
@@ -5310,7 +5073,6 @@ Aux termes de la rédaction proposée, les services de l’Etat, de même que le
 ### Votre commission vous demande d’adopter cet article ainsi amendé.
 
 <!-- p. 238 -->
-<!-- entete-page: - 238- -->
 
 Section 2 -
 
@@ -5331,7 +5093,6 @@ Le projet de loi initial proposait, à l’intérieur d’une aire urbaine d’a
 La rédaction adoptée par l’Assemblée nationale à cet article ne fait plus référence à « l’aire urbaine ». Elle énonce seulement que la région et le département pourront s’associer au sein d’un syndicat mixte de transport, auquel pourront également adhérer une ou plusieurs autorités compétentes pour l’organisation des transports urbains, afin de coordonner les services qu’ils organisent, mettre en place un système d’information à l’intention des usagers et rechercher la création d’une tarification coordonnée et de titres de transport uniques ou unifiés.
 
 <!-- p. 239 -->
-<!-- entete-page: - 239- -->
 
 Le texte ajoute que le syndicat pourra organiser, en lieu et place de ses membres, des services publics réguliers ainsi que des services à la demande. Il aura la faculté d’assurer, en lieu et place de ses membres, la réalisation et la gestion d’équipements et d’infrastructures de transport.
 
@@ -5350,7 +5111,6 @@ En coordination, il vous sera proposé plus loin de supprimer cet article 55, qu
 ### Votre commission vous propose d’adopter cet article additionnel.
 
 <!-- p. 240 -->
-<!-- entete-page: - 240- -->
 
 Article 42 - (Article L.5722-7 du code général des collectivités territoriales) -
 
@@ -5377,7 +5137,6 @@ Aux termes du texte proposé par l’Assemblée nationale pour le nouvel article
 Le taux de ce versement ne pourra excéder 0,5 %.
 
 <!-- p. 241 -->
-<!-- entete-page: - 241- -->
 
 A l’intérieur d’un périmètre de transport urbain, ce taux sera, le cas échéant, réduit de sorte que le total de ce taux et du taux maximum susceptible d’être institué par l’autorité compétente au titre de l’article L.2333-67 n’excédera pas le taux maximum qui serait autorisé au titre de ce même article dans un périmètre de transport urbain qui coïnciderait avec l’espace à dominante urbaine concerné par le prélèvement du syndicat.
 
@@ -5394,7 +5153,6 @@ En particulier elle établira un compte « déplacements » dont l’objet est d
 ### Votre commission vous demande d’adopter cet article sans modification.
 
 <!-- p. 242 -->
-<!-- entete-page: - 242- -->
 
 Section 3 -
 
@@ -5417,7 +5175,6 @@ Article 45 - (Article 1er de l’ordonnance n° 59-151 du 7 janvier 1959) -
 Aux termes de l’article 1er de l’ordonnance n° 59-151 du 7 janvier 1959 relative à l’organisation des transports de voyageurs dans la région parisienne : il est constitué entre l’Etat, la ville de Paris, les départements des Hauts-de-Seine, de la Seine-Saint-Denis, de l’Essonne, du Val d’Oise, des Yvelines et de Seine-et-Marne, un syndicat doté de la personnalité morale, chargé de l’organisation des transports en commun des voyageurs dans la région dite « Région des transports parisiens », telle qu’elle est définie par décret.
 
 <!-- p. 243 -->
-<!-- entete-page: - 243- -->
 
 L’entrée de la région Ile-de-France et sa participation aux charges d’exploitation des services de transport (elle ne contribue actuellement qu’au financement des infrastructures -dans le cadre du contrat de plan Etat-région-et de certaines mesures tarifaires ou de qualité de service) exigeait une modification de l’article 1er de l’ordonnance n° 59-151 du 7 janvier 1959, du fait d’une décision du Conseil constitutionnel du 31 mai 1999 qui a estimé que « relevait de la compétence du législateur l’entrée d’une nouvelle catégorie de collectivités territoriales dans le Syndicat des transports parisiens ».
 
@@ -5434,7 +5191,6 @@ Article 46 - (Article 1 bis (nouveau)de l’ordonnance n° 59-151 du 7 janvier 1
 L’article 2 du décret n° 59-1090 du 23 septembre 1959, pris en application de l’ordonnance n° 59-151 du 7 janvier 1959, relative à l’organisation des transports de voyageurs dans la région parisienne, fixe la liste des recettes du syndicat des transports parisiens.
 
 <!-- p. 244 -->
-<!-- entete-page: - 244- -->
 
 L’article 46 du projet de loi propose de créer dans l’ordonnance du 7 janvier 1959 un article 1 bis afin d’énumérer l’ensemble des recettes que le syndicat des transports d’Ile-de-France pourra inscrire à son budget.
 
@@ -5459,7 +5215,6 @@ Cette réforme devrait permettre de mettre en place une relation contractuelle p
 Article 47 - (Article 2 bis (nouveau) de l’ordonnance n° 59-151 du 7 janvier 1959) -
 
 <!-- p. 245 -->
-<!-- entete-page: - 245- -->
 
 ### Consultation des partenaires du transport public en Ile-de-France
 
@@ -5484,7 +5239,6 @@ Les députés ont, en outre, adopté une disposition selon laquelle le comité s
 ### Votre commission vous demande d’adopter cet article sans modification.
 
 <!-- p. 246 -->
-<!-- entete-page: - 246- -->
 
 Article 48 - (Article L. 2531-5 du code général des collectivités territoriales) -
 
@@ -5507,7 +5261,6 @@ Article L. 4322-5 du code général des collectivités territoriales) -
 La participation de l’Ile-de-France aux charges d’exploitation du nouveau syndicat des transports d’Ile-de-France entraîne pour cette région un surcoût (aux termes de l’article 1er de l’ordonnance n° 59-151 du 7 janvier 1959, les charges résultant de l’exploitation des services de transports en Ile-de-France, sont réparties entre les membres du syndicat) que l’article 49 du projet de loi, en insérant un nouvel article 1er-2 dans l’ordonnance précitée, propose de compenser.
 
 <!-- p. 247 -->
-<!-- entete-page: - 247- -->
 
 Le premier alinéa du texte proposé dispose aussi qu’en contrepartie des charges résultant de l’application de l’article 1er, la région Ile-de-France recevra chaque année de l’Etat une compensation forfaitaire indexée.
 
@@ -5526,7 +5279,6 @@ Article 50 -
 Par coordination avec les modifications adoptées à l’article 1er de l’ordonnance n° 59-151 du 7 janvier1959 qui remplacent le terme d’Ile-de-France par celui de région des transports parisiens, l’article 50 du projet de loi propose de transposer cette nouvelle rédaction dans l’ensemble des textes de nature législative concernant les transports de voyageurs en Ile-de-France, ainsi, par exemple, à l’article L.2531-5 du code général des collectivités territoriales.
 
 <!-- p. 248 -->
-<!-- entete-page: - 248- -->
 
 Il substitue aussi le nom du syndicat des transports parisiens à celui de Syndicat des Transports d’Ile-de-France.
 
@@ -5549,7 +5301,6 @@ A la fin du débat sur le titre III, l’Assemblée nationale a adopté, contre 
 Rappelons qu’aux termes de l’article 2 de la LOTI, la mise en œuvre progressive du droit au transport permet aux usagers de se déplacer dans des conditions raisonnables d’accès, de qualité et de prix ainsi que de coût pour la collectivité, notamment par l’utilisation d’un moyen de transport ouvert du public.
 
 <!-- p. 249 -->
-<!-- entete-page: - 249- -->
 
 Dans cet esprit, des mesures particulières peuvent être prises en faveur des personnes à mobilité réduite.
 
@@ -5570,7 +5321,6 @@ L’amendement adopté par l’Assemblée nationale est, d’autre part, bien si
 Pour l’ensemble de ces raisons, votre commission vous propose de supprimer l’article 50 bis.
 
 <!-- p. 250 -->
-<!-- entete-page: - 250- -->
 
 ### Votre commission vous propose de supprimer cet article.
 
@@ -5595,7 +5345,6 @@ Le troisième alinéa souligne que le transfert concernera, en revanche, les ser
 L’avant dernier alinéa de cet article énonce que la région décidera sur l’ensemble de son ressort territorial, le contenu du service public de transport régional de voyageurs et notamment les dessertes, la tarification, la qualité du service et l’information de l’usager, en tenant compte du schéma national multimodal de services collectifs de transport de voyageurs et du schéma régional de transport, dans le respect des compétences des départements, des communes et de leurs groupements, ainsi que de la cohérence et de l’unicité du système ferroviaire dont l’Etat reste le garant, et du système tarifaire national.
 
 <!-- p. 251 -->
-<!-- entete-page: - 251- -->
 
 Ces références à la garantie par l’Etat de l’unicité du « système » ferroviaire et au « système » tarifaire national ont été ajoutés par l’Assemblée nationale au dispositif initial.
 
@@ -5612,7 +5361,6 @@ Il convient de rappeler que d’autres articles de la loi du 30 décembre 1982 d
 L’article 4 de ce texte dispose ainsi que l’élaboration et la mise en œuvre de la politique globale des transports sont assurées conjointement par l’Etat et les collectivités territoriales concernées dans le cadre d’une planification décentralisée, contractuelle et démocratique avec la participation des représentants de tous les intéressés.
 
 <!-- p. 252 -->
-<!-- entete-page: - 252- -->
 
 L’article 5 énonce que le service public des transports comporte l’ensemble des missions qui incombent aux pouvoirs publics en vue d’organiser et de promouvoir le transport des personnes et des biens. Le texte ajoute, plus loin, que l’exécution de ces missions est assurée par l’Etat, les collectivités territoriales et les établissements publics en liaison avec les entreprises privées ou publiques qui en sont chargées.
 
@@ -5631,7 +5379,6 @@ Pour votre commission aucune ambiguïté ne doit subsister sur le rôle fondamen
 ### Votre commission vous demande d’adopter cet article ainsi amendé.
 
 <!-- p. 253 -->
-<!-- entete-page: - 253- -->
 
 Article 52 - (Article L. 1614-8-1 du code général des collectivités territoriales) -
 
@@ -5654,7 +5401,6 @@ Le texte ajoute que, pour l’année 2002, le montant de cette compensation sera
 La dotation totale serait revalorisée en appliquant le taux de croissance de la dotation globale de fonctionnement fixés pour 2001 et 2002.
 
 <!-- p. 254 -->
-<!-- entete-page: - 254- -->
 
 Elle serait constatée pour chaque région, pour l’année 2002, par arrêté conjoint du ministre chargé de l’intérieur, du ministre chargé du budget et du ministre chargé des transports, après avis de la région.
 
@@ -5675,7 +5421,6 @@ Par ailleurs, votre commission n’a pas accepté l’argument selon lequel les 
 Cette logique n’est pas apparue comme pertinente. La mise en place d’un véritable service public ferroviaire régional, sous l’autorité et la responsabilité des régions, implique manifestement d’importants investissements afin de permettre à ces collectivités territoriales de relever le défi du transport collectif dans un environnement qui ne sera pas forcément facile.
 
 <!-- p. 255 -->
-<!-- entete-page: - 255- -->
 
 Ces constats impliquent une vision dynamique du transport ferroviaire régional qui ne peut s’accommoder d’une compensation au rabais.
 
@@ -5696,7 +5441,6 @@ Après l’article 52 votre commission a adopté un article additionnel destiné
 Votre commission a, en effet, estimé qu’il était illogique de conserver un système qui génère, par le biais de la taxe professionnelle, des recettes au profit des autres collectivités territoriales, chaque fois que la région, autorité organisatrice en matière de transport ferroviaire régional, investira dans le matériel roulant.
 
 <!-- p. 256 -->
-<!-- entete-page: - 256- -->
 
 Il vous sera donc proposé dans un amendement tendant à insérer un article additionnel, d’exonérer de taxe professionnelle les véhicules ferroviaires destinés au transport régional de voyageurs dont l’acquisition sera financée par la région.
 
@@ -5715,7 +5459,6 @@ L’article 53 dispose, enfin, qu’un décret en Conseil d’Etat précisera le
 A cet article, la commission a adopté un amendement de clarification rédactionnelle remplaçant les deuxième et troisième alinéas du texte proposé pour l’article 21-2 de la loi n° 82-1153 du 30 décembre 1982 d’orientation sur les transports intérieurs par un alinéa unique selon lequel un décret en Conseil d’Etat précisera le contenu de la convention, les modalités de règlement des litiges entre les régions et la société nationale des chemins de fer français ainsi que les conditions dans lesquelles le ministre chargé des transports tranchera les différends relatifs à l’attribution des sillons ferroviaires.
 
 <!-- p. 257 -->
-<!-- entete-page: - 257- -->
 
 ### Votre commission vous demande d’adopter cet article ainsi amendé.
 
@@ -5740,7 +5483,6 @@ Après l’article 53, l’Assemblée nationale a adopté un autre article addit
 Pour ce faire, le texte proposé énonce qu’afin de permettre aux régions d’assurer leur responsabilité dans le maintien de la pérennité du service public de transport ferroviaire de voyageurs d’intérêt régional, l’Etat et Réseau ferré de France les informeront de tout projet de modification de la consistance ou des caractéristiques du réseau ferré national dans leur ressort territorial, de tout projet de réalisation d’une nouvelle infrastructure, de modification, d’adaptation de l’infrastructure existante ainsi que de tout changement dans les conditions d’exploitation du Réseau ferré national dans leur ressort territorial.
 
 <!-- p. 258 -->
-<!-- entete-page: - 258- -->
 
 La nouvelle disposition ajoute qu’un décret en Conseil d’Etat fixera les conditions d’application de l’article.
 
@@ -5757,7 +5499,6 @@ La détermination de la tarification d’usage de l’infrastructure ferroviaire
 Il apparaît logique que les régions soient, désormais, associées, le plus en amont possible, à l’élaboration de cette tarification, afin de pouvoir assurer, au mieux, les interventions de cohérence susceptibles, notamment, de favoriser le développement de l’intermodalité. Il importe que l’élaboration de cette tarification puisse aussi tenir compte des investissements que les régions réaliseront en faveur du développement et de la modernisation du réseau ferré, notamment dans le cadre des contrats de plan Etat-régions.
 
 <!-- p. 259 -->
-<!-- entete-page: - 259- -->
 
 Telles sont les motivations du texte adopté par les députés.
 
@@ -5778,7 +5519,6 @@ L’article 54 du projet de loi insère après l’article 21 de la LOTI, un nou
 Notons qu’entre les deux régions Centre et Pays de la Loire, une liaison interrégionale relie d’ores et déjà Nantes, Tours et Orléans. Au niveau transfrontalier, on relève l’existence de lignes reliant la Lorraine et le
 
 <!-- p. 260 -->
-<!-- entete-page: - 260- -->
 
 Luxembourg, le Nord-Pas-de-Calais et la Belgique, ainsi que Sarreguemines et Sarrebrück entre la France et l’Allemagne.
 
@@ -5797,7 +5537,6 @@ Article 55 - (Article 30-2 de la loi n° 82-1153 du 30 décembre 1982) -
 Dans la logique des nouvelles dispositions prévues à l’article 30-1 de la LOTI, telles qu’énoncées par l’article 41 du projet de loi, relatif à la coopération entre autorités organisatrices de transport pour la desserte périurbaine, l’article 55 du projet de loi propose d’insérer, après l’article 30 de la loi d’orientation, un article 30-2 qui permet à une région ou à un département, en l’absence d’un syndicat mixte entre un département et une région, de passer une convention avec une autorité organisatrice de transport.
 
 <!-- p. 261 -->
-<!-- entete-page: - 261- -->
 
 En permettant la coordination des différents services de transports, ces conventions devraient faciliter, notamment, les projets tramway/train reliant les centres d’agglomération au tramway périurbain.
 
@@ -5822,7 +5561,6 @@ Article 57 - (Article L. 4332-5 du code général des collectivités territorial
 ### Coordination
 
 <!-- p. 262 -->
-<!-- entete-page: - 262- -->
 
 L’article 57 du projet de loi insère, dans l’article L.4332-5 du code général des collectivités territoriales, un dispositif qui assure la neutralité financière du transfert de compétentes, dans la limite de la compensation versée par l’Etat, en ce qui concerne les versements dus au fonds de correction des déséquilibres régionaux.
 
@@ -5841,7 +5579,6 @@ Il convient donc de substituer la référence au 1er janvier 2004 à la référe
 ### Votre commission vous demande d’adopter cet article ainsi amendé.
 
 <!-- p. 263 -->
-<!-- entete-page: - 263- -->
 
 Article 58 - (Article 22 de la loi n° 82-1153 du 30 décembre 1982) -
 
@@ -5860,7 +5597,6 @@ L’avant dernier alinéa dispose que toute création ou suppression de la desse
 Enfin, le dernier alinéa du texte proposé pour l’article 22 énonce que toute création ou suppression de la desserte d’un itinéraire par un service régional de voyageurs ou de la desserte d’un point d’arrêt par un service régional de voyageurs sera soumise pour avis aux départements et aux communes concernés.
 
 <!-- p. 264 -->
-<!-- entete-page: - 264- -->
 
 ### Votre commission vous demande d’adopter cet article sans modification.
 
@@ -5883,7 +5619,6 @@ Ce comité serait consulté sur l’ensemble des questions liées au transfert d
 Parmi ceux-ci, on peut évoquer l’attribution des sillons, les péages sur les infrastructures ou la tarification. Le comité serait composé de représentants des régions, de l’Etat, de Réseau ferré de France et de la Société nationale des chemins de fer français.
 
 <!-- p. 265 -->
-<!-- entete-page: - 265- -->
 
 Le texte adopté ajoute qu’un décret en Conseil d’Etat précisera les conditions d’application de l’article.
 
@@ -5904,14 +5639,12 @@ Article 59 bis -
 Après l’article 59, l’Assemblée nationale a, enfin, adopté un dispositif prévoyant que cinq ans après la date du transfert de compétences visée à l’article 21-1 de la loi n° 82-1153 du 11 décembre 1982, le Gouvernement déposera un rapport au Parlement portant bilan de ce transfert établi sur la base d’une évaluation conjointe diligentée par l’Etat et les régions.
 
 <!-- p. 266 -->
-<!-- entete-page: - 266- -->
 
 Ce bilan portera, notamment, sur l’évolution quantitative et qualitative des services ainsi que leur financement, les relations entre les régions et la Société nationale des chemins de fer français, le développement de l’intermodalité, la tarification et, enfin, le maintien de la cohérence du système ferroviaire.
 
 ### Votre commission vous demande d’adopter cet article sans modification.
 
 <!-- p. 267 -->
-<!-- entete-page: — 3 — -->
 
 TITRE IV -
 
@@ -5940,7 +5673,6 @@ Dans son avis sur les crédits consacrés au logement par la loi de finances pou
 Le tableau ci-dessous retrace les évolutions entre 1989 et 2000
 
 <!-- p. 268 -->
-<!-- entete-page: — 4 — -->
 
 <!-- tableau id=p268-t126 pages=268 -->
 - **Unité** : (en millions de francs)
@@ -5968,7 +5700,6 @@ En effet, il est précisé que les pouvoirs publics doivent favoriser une offre 
 S’agissant des actions menées pour adapter les dépenses de logement aux ressources des occupants, il n’est plus fait mention du taux d’effort de ceux-ci. Cette suppression entraîne-t-elle la reconnaissance d’un droit à un logement gratuit entièrement pris en charge par l’Etat à travers le mécanisme des aides au logement ? Afin d’éviter toute ambiguïté, votre commission vous propose, dans ce texte qui fonde la politique de l’Etat en matière d’aide au logement, d’adopter un amendement précisant que la prise en charge des dépenses de logement par les aides publiques ne saurait être totale.
 
 <!-- p. 269 -->
-<!-- entete-page: — 5 — -->
 
 De plus, l’Assemblée nationale a souhaité préciser qu’en conséquence la politique d’aide au logement veille à rehausser les plafonds de ressources définis à l’article L.111-7 du code de la construction et de l’habitation.
 
@@ -5987,7 +5718,6 @@ La nouvelle rédaction proposée pour l’article L.301-2 du code de la construc
 - les aides à l’investissement pour la réalisation de logements locatifs, qu’il s’agisse de construction, d’acquisition-réhabilitation ou de restructuration urbaine, étant précisé que les logements servant à l’intégration de personnes en difficultés font l’objet d’aides majorées.
 
 <!-- p. 270 -->
-<!-- entete-page: — 6 — -->
 
 Il s’agit, en définitive, de l’ensemble des prêts que l’Etat consent aux bailleurs sociaux pour la construction de logements, notamment du nouveau prêt dénommé « prêt locatif à usage social » mis en place en septembre 1999. Ce nouveau prêt, qui se substitue aux prêts locatifs aidés ordinaires (PLA) et aux PLA à loyers minorés, permet en particulier aux bailleurs sociaux de répondre aux exigences de mixité sociale en finançant la construction d’immeubles pouvant accueillir des ménages ayant des ressources différentes.
 
@@ -6009,7 +5739,6 @@ Le tableau ci-dessous récapitule les différents types de prêts aidés par l�
 <!-- /tableau -->
 
 <!-- p. 271 -->
-<!-- entete-page: — 7 — -->
 
 <!-- tableau id=p271-t171 pages=271 -->
 - **Titre** : ACQUISITION-AMÉLIORATION
@@ -6038,7 +5767,6 @@ Il s’agit également :
 - des aides personnelles au logement, c’est-à-dire l’aide personnelle au logement mais également l’allocation de logement à caractère familial (ALF) et l’allocation de logement social (ALS) financées, la première, par les cotisations allocations familiales des employeurs et la seconde, à travers le Fonds national d’aide au logement (FNAL), par une cotisation des employeurs et une subvention de l’Etat. Toutes les trois sont versées sous conditions de ressources.
 
 <!-- p. 272 -->
-<!-- entete-page: — 8 — -->
 
 Article L.301-4 du code de la construction et de l’habitation -
 
@@ -6061,7 +5789,6 @@ L’Assemblée nationale, sur proposition de la commission de la production et d
 Ce comité est chargé de définir les priorités régionales en matière d’habitat, les priorités régionales en matière d’habitat, les priorités de cohésion sociale, les aides foncières accordées à travers la création d’un fonds régional d’aménagement foncier, les moyens nécessaires au développement de l’offre de logements en faveur des personnes défavorisées.
 
 <!-- p. 273 -->
-<!-- entete-page: — 9 — -->
 
 Votre commission vous propose de supprimer ce dispositif, car il ne lui semble pas que l’échelon régional soit le plus pertinent à privilégier pour mettre en place une politique cohérente et coordonnée en matière d’habitat. Compte tenu de la diversité des situations constatées dans les départements, qui composent une région, il lui semble que le niveau du bassin d’habitat offre de meilleures possibilités de concertation ou encore les périmètres des schémas de cohérence territoriale. En outre, sur le plan des principes, elle s’oppose à la création d’une structure consultative supplémentaire, considérant qu’elles sont déjà beaucoup trop nombreuses.
 
@@ -6080,7 +5807,6 @@ Cet article fonde la légitimité de tout le secteur associatif oeuvrant avec un
 ### Votre commission vous demande d’adopter l’article 60 bis sans modification.
 
 <!-- p. 274 -->
-<!-- entete-page: — 10 — -->
 
 Article 60 ter (nouveau) -
 
@@ -6095,7 +5821,6 @@ Compte tenu de l’entrée en vigueur des dispositions les plus importantes du p
 ### La Commission des Affaires économiques vous demande d’adopter l’article 60 ter ainsi modifié.
 
 <!-- p. 275 -->
-<!-- entete-page: — 11 — -->
 
 Section 1
 
@@ -6116,7 +5841,6 @@ Article 61 -
 L’article 61 du projet de loi vient compléter le titre I du livre IV du code de la construction et de l’habitation consacré aux habitations à loyer modéré, intitulé « Dispositions générales » et composé d’un chapitre unique. Il confirme la vocation des organismes d’HLM à participer à la mise en œuvre du droit au logement des personnes ayant des revenus moyens ou défavorisées.
 
 <!-- p. 276 -->
-<!-- entete-page: — 12 — -->
 
 Article L.411-2 du code de la construction et de l’habitation -
 
@@ -6139,7 +5863,6 @@ Cette superposition de textes -tous codifiés- nuit à la lisibilité du disposi
 - enfin, l’ajout proposé par le présent projet de loi à l’article L.411-2 parle de « logements locatifs destinés à des personnes dont les revenus sont inférieurs à des plafonds ».
 
 <!-- p. 277 -->
-<!-- entete-page: — 13 — -->
 
 l Dans un souci de cohérence, votre commission vous propose un amendement modifiant l’article L.411, qui fonde la légitimité de l’action des organisations d’HLM, afin d’y faire référence, d’une part, à la notion de service d’intérêt général et, d’autre part, d’y inscrire les opérations d’accession à la propriété.
 
@@ -6158,7 +5881,6 @@ Par ailleurs, les métiers de bailleur social et de promoteur en accession socia
 - par ailleurs, le dynamisme d’un organisme n’est évidemment pas sectorisé. Les statistiques démontrent, notamment, pour les coopératives à activité mixte, que les plus performantes en accession sont également celles qui se sont le plus engagées dans la relance de la construction de locatif social.
 
 <!-- p. 278 -->
-<!-- entete-page: — 14 — -->
 
 De plus, on peut relever que les organismes d’HLM concernés produisent environ 3.000 logements par an en maîtrise d’ouvrage, et qu’ils interviennent sur un segment où le secteur marchand ne s’investit pas : social et très social, rural, mixité des quartiers.
 
@@ -6177,7 +5899,6 @@ L’article 61 introduit ensuite un nouvel article L.411-3 dans le code de la co
 l Le champ d’application de l’article englobe tous les logements appartenant aux organismes d’HLM, destinés à des personnes dont les ressources sont inférieures à des plafonds. Il est prévu qu’en cas de transfert de propriété, les règles d’attribution sous condition de ressources ainsi que la détermination des loyers respectant un montant maximum et minimum restent applicables au logement, objet du transfert de propriété.
 
 <!-- p. 279 -->
-<!-- entete-page: — 15 — -->
 
 En définitive, cet article repose sur l’idée que le caractère social du logement ne dépend pas de ses propriétaires successifs, mais qu’il est acquis du fait de son financement d’origine et qu’en conséquence il reste attaché au bien lui-même. Cette spécificité ne s’attache qu’au patrimoine des organismes d’habitations à loyer modéré énumérées à l’article L.411-2 du code de la construction et de l’habitat, et est censée éviter la sortie du patrimoine social de logements à l’occasion de cession volontaire, mais aussi en cas de vente à la barre, lors d’une liquidation judiciaire. Rien n’est dit en cas de revente successive.
 
@@ -6200,7 +5921,6 @@ l Le dernier alinéa de l’article L.411-3 énumère les cas où ce dispositif 
 - à la vente ou mise en location de logements vacants afin d’assurer l’équilibre économique et social d’un quartier, après accord du représentant de l’Etat dans le département (article L.443-11 du code de la construction et de l’habitat, 5e alinéa) ;
 
 <!-- p. 280 -->
-<!-- entete-page: — 16 — -->
 
 - à la vente de logements construits dans le cadre d’un bail à construction ou d’un bail emphytéotique après l’expiration du bail ;
 
@@ -6217,7 +5937,6 @@ L’octroi de l’aide personnalisée au logement suppose qu’une convention a 
 L’article L.411-4 précise, dans le même souci d’assurer la pérennité du caractère social d’un logement HLM -notamment à travers son mode de location-, qu’aux termes de la convention octroyant l’APL, l’ensemble des dispositions relatives aux habitations à loyer modéré sont applicables notamment les dispositions des articles L.441-1 à L.444-1 sur les conditions d’attributions des logements, les plafonds de ressources et le calcul des loyers.
 
 <!-- p. 281 -->
-<!-- entete-page: — 17 — -->
 
 Article L.411-5 (nouveau) du code de la construction de l’habitat
 
@@ -6240,7 +5959,6 @@ Votre commission vous propose d’approuver cet article sous réserve d’un ame
 ### Votre commission vous demande d’adopter l’article 61 ainsi modifié.
 
 <!-- p. 282 -->
-<!-- entete-page: — 18 — -->
 
 Article 62 -
 
@@ -6261,7 +5979,6 @@ En réalité, cette compétence en matière d’opérations d’accession à la 
 Les règles ainsi fixées doivent éviter de créer une situation de concurrence déloyale dont pourrait alors pâtir le secteur privé de la construction et de la promotion immobilière. Les logements seront vendus sous des plafonds de prix fixés par l’autorité administrative et à des personnes dont les ressources ne devront pas dépasser certains montants. De plus, cette activité ne pourra avoir lieu, que si géographiquement, l’offre privée est défaillante sur ce segment du marché. Enfin, l’article 68 du projet de loi fixe des règles financières, qui confère à cette activité des OPAC un caractère accessoire afin de garantir l’équilibre financier des opérations.
 
 <!-- p. 283 -->
-<!-- entete-page: — 19 — -->
 
 l L’Assemblée nationale a voulu préciser que cette activité de construction en vue de l’accession sociale devait répondre aux objectifs du renouvellement urbain.
 
@@ -6282,7 +5999,6 @@ D’autre part, le deuxième alinéa prévoit que le changement de collectivité
 Ces nouvelles dispositions ne remettent pas en cause les règles actuelles relatives à la transformation par voie de fusion de plusieurs offices publics d’HLM en OPAC.
 
 <!-- p. 284 -->
-<!-- entete-page: — 20 — -->
 
 Article L.421-4 du code de la construction et de l’habitation -
 
@@ -6297,7 +6013,6 @@ S’agissant des procédures de rattachement de changement d’appellation ou de
 ### Votre commission vous demande d’adopter l’article 62 ainsi modifié.
 
 <!-- p. 285 -->
-<!-- entete-page: — 21 — -->
 
 Articles 62 bis - (Article 15 de la loi n°84-53 du 26 janvier 1984) -
 
@@ -6318,7 +6033,6 @@ Il confirme, notamment, que ces agents continuent à bénéficier des possibilit
 ### Votre commission ne vous propose pas d’amendement à cet article, sous réserve des observations et propositions de la commission des lois saisie pour avis.
 
 <!-- p. 286 -->
-<!-- entete-page: — 22 — -->
 
 Article 63 -
 
@@ -6337,7 +6051,6 @@ Cette activité ne pourra s’exercer que sous les mêmes contraintes, à savoir
 Votre commission vous propose un amendement reprenant la même formule que celle proposée pour les OPAC à l’article 62 revenant au texte du projet de loi, auquel serait ajoutée la mention précisant que cette compétence s’exerce en complément de leur activité locative.
 
 <!-- p. 287 -->
-<!-- entete-page: — 23 — -->
 
 Article L.422-7 du code de la construction et de l’habitation -
 
@@ -6358,7 +6071,6 @@ Article L.422-8 du code de la construction et de l’habitation -
 ### Administration provisoire d’une société d’HLM
 
 <!-- p. 288 -->
-<!-- entete-page: — 24 — -->
 
 l L’article L.422-8 du code de la construction et de l’habitation, dans sa rédaction actuelle, aménage un dispositif alternatif à la dissolution pure et simple de l’organisme ayant commis des fautes de gestion. Il prévoit la suspension des organes de direction de l’organisme concerné et la nomination, par le ministre en charge du logement, d’un administrateur provisoire, pendant une durée d’un an renouvelable une fois.
 
@@ -6379,7 +6091,6 @@ Votre commission vous propose de modifier par amendement la nature des pouvoirs 
 En outre, votre commission vous propose un amendement rédactionnel indiquant que le projet d’augmentation du capital social doit être soumis à l’assemblée général extraordinaire.
 
 <!-- p. 289 -->
-<!-- entete-page: — 25 — -->
 
 Article L.422-8-1 (nouveau) du code de la construction et de l’habitation -
 
@@ -6402,7 +6113,6 @@ L’Assemblée nationale a adopté un amendement déposé par M. Jean-Louis Dumo
 - le troisième alinéa fait référence à un type particulier de contrat de vente, à savoir la location-accession ;
 
 <!-- p. 290 -->
-<!-- entete-page: — 26 — -->
 
 - enfin, l’amendement supprime le 3° de l’article L.422-3 qui autorise ces sociétés coopératives à faire de la prestation de service auprès des personnes physiques ou morales pour la réalisation de travaux sur des immeubles existants.
 
@@ -6423,7 +6133,6 @@ S’agissant de l’activité de gestion locative, il convient de rappeler qu’
 En pratique, c’est dans la plupart des cas à travers cette procédure de l’accord tacite que les sociétés coopératives obtiennent l’autorisation de faire de la gestion locative d’immeubles ce qui rend la première partie du dispositif quasiment inopérante.
 
 <!-- p. 291 -->
-<!-- entete-page: — 27 — -->
 
 Tirant les conséquences de cette situation de fait, l’Assemblée nationale reconnaît une compétence de droit commun aux sociétés coopératives de production d’HLM en matière de gestion locative. Les conditions et les garanties liées à l’exercice de cette activité seront néanmoins précisées dans les statuts des sociétés.
 
@@ -6442,7 +6151,6 @@ Il est intéressant de noter que, deux ans plus tard, le Gouvernement reprend à
 Votre commission, fidèle aux positions adoptées par le Haute Assemblée, ne peut que se féliciter de l’adoption de ce dispositif, d’autant plus qu’il semblerait que dans la région d’Ile-de-France, les conférences intercommunales n’aient pas été instaurées.
 
 <!-- p. 292 -->
-<!-- entete-page: — 28 — -->
 
 Elle vous propose néanmoins, à travers trois amendements, d’apporter quelques précisions à ce dispositif en prévoyant notamment la participation du Conseil général. Elle vous propose également de supprimer la disposition prévoyant que la conférence délibère à la majorité de ses membres afin que les débats puissent se dérouler de manière consensuelle. La conférence locale du logement pourra ainsi décider des règles d’adoption de ses décisions, que ce soit à l’unanimité ou selon une règle de majorité simple ou qualifiée.
 
@@ -6461,7 +6169,6 @@ Article 64 - (Article L.442-9 du code de la construction et de l’habitation) -
 L’article L. 442-9 dans sa rédaction actuelle pose un principe général interdisant à l’ensemble des organismes d’HLM de mettre leurs immeubles en gérance, sauf autorisation particulière délivrée par l’autorité administrative de tutelle.
 
 <!-- p. 293 -->
-<!-- entete-page: — 29 — -->
 
 L’article 64 du projet de loi se propose de compléter ce dispositif en indiquant que lorsque une mise en gérance d’immeubles est autorisée, le gérant peut bénéficier de toutes les délégations nécessaires à l’exercice de sa mission. Il s’agit a priori de gérances confiées à un organisme d’HLM ou à une société d’économie mixte de construction et de gestion de logements locatifs sociaux.
 
@@ -6480,7 +6187,6 @@ Les mêmes difficultés se retrouvent, en ce qui concerne la passation des march
 Votre commission vous propose de modifier la rédaction du premier alinéa proposé afin d’assurer une certaine cohérence avec le texte en vigueur de l’article L. 442-9. Il s’agit de prévoir que le gérant bénéficie effectivement des délégations nécessaires à l’exercice de ses missions et enfin de renvoyer à un décret pour préciser les conditions d’exercice de cette gérance notamment les problèmes soulevés par la coexistence de régimes juridiques différents.
 
 <!-- p. 294 -->
-<!-- entete-page: — 30 — -->
 
 ### Votre commission vous propose d’adopter l’article 64 ainsi modifié.
 
@@ -6501,7 +6207,6 @@ Article 64 ter (nouveau) - (Article L.443-7 du code de la construction et de l�
 l L’Assemblée nationale a adopté cet article additionnel pour faciliter la réglementation applicable aux locataires d’HLM souhaitant acquérir leur logement, en leur ouvrant le bénéfice de la location-accession. La législation initiale, qui remonte à 1965, a été entièrement refondue par la loi n° 83-953 du 8 novembre 1983, puis modifiée à nouveau par la loi n° 94-624 du 21 juillet 1994 afin de simplifier les procédures et de faciliter les opérations de cession de logements sociaux. Le champ d’application de la législation a été notamment étendu au patrimoine des sociétés d’économie mixte.
 
 <!-- p. 295 -->
-<!-- entete-page: — 31 — -->
 
 Selon la loi n° 84-595 du 12 juillet 1984, le régime de la location-accession induit la signature d’un contrat entre l’organisme d’HLM -vendeur du logement- et l’accédant - en l’occurrence le locataire du logement- qui désire avoir la faculté, après une période de jouissance à titre onéreux, d’acquérir la propriété de son logement.
 
@@ -6518,7 +6223,6 @@ Article 64 quater (nouveau) - (Article L.443-11 du code de la construction et de
 Cet article additionnel modifie l’article L. 443-11 du code de la construction et de l’habitation définissant les catégories des bénéficiaires possibles pour l’achat d’un logement HLM. Ainsi, à défaut du locataire lui-même ou de son conjoint , ses ascendants ou ses descendants peuvent prétendre à l’achat de ce logement si leurs ressources ne dépassent pas un certain niveau.
 
 <!-- p. 296 -->
-<!-- entete-page: — 32 — -->
 
 Est aussi supprimé, pour l’évaluation de ce plafond de ressources, la référence désormais obsolète aux prêts en accession  à la propriété (PAP), afin de confier à l’autorité administrative le soin de fixer ces plafonds.
 
@@ -6537,7 +6241,6 @@ L’article L. 431-1 du code de la construction et de l’habitation organise le
 L’article 65 du projet de loi précise qu’à compter de l’entrée en vigueur de la loi, aucune nouvelle inscription d’hypothèque légale ne pourra être demandée au profit du fonds de garantie, mais qu’il appartiendra à la caisse des dépôts et consignations de solliciter ce type d’hypothèque sur les immeubles faisant l’objet du prêt. Cette faculté concerne également le stock de prêts en cours.
 
 <!-- p. 297 -->
-<!-- entete-page: — 33 — -->
 
 ### Votre commission vous propose d’adopter l’article 65 sans modification.
 
@@ -6552,7 +6255,6 @@ Outre le contrôle de la cour des Comptes sur des organismes -qu’ils soient pr
 L’article 66 se propose de modifier le régime juridique de ce contrôle. Les articles 67 et 68 du projet de loi ajoutant ensuite deux chapitres supplémentaires relatifs, l’un à la Caisse de garantie du logement locatif social et de redressement des organismes, l’autre à la garantie des opérations d’accession à la propriété, les intitulés du titre V du Livre IV du code de la construction et de l’habitation et de son chapitre unique sont modifiés en conséquence.
 
 <!-- p. 298 -->
-<!-- entete-page: — 34 — -->
 
 Article L.451-1 du code de la construction et de l’habitation -
 
@@ -6573,7 +6275,6 @@ L’article L. 451-1 du code de la construction et de l’habitation est ensuite
 S’agissant du déroulement de la procédure de contrôle, l’organisme vérifié est informé, préalablement, de ce contrôle, et il peut se faire assister d’un conseil. Les agents effectuant le contrôle ont accès entre 8 heures et 20 heures à tous les locaux professionnels et immeubles construits, hormis les locaux affectés au domicile. Ils n’auront donc pas accès aux parties privatives des immeubles, c’est à dire aux logements proprement dits.
 
 <!-- p. 299 -->
-<!-- entete-page: — 35 — -->
 
 Les agents peuvent consulter et photocopier aux frais de l’organisme contrôle tout document, pièce ou justificatif.
 
@@ -6596,7 +6297,6 @@ De plus, lorsqu’il s’avère qu’un organisme ne respecte pas les règles d�
 Ce régime de sanctions vient compléter les autres mesures prévues par le code de la construction et de l’habitation , notamment l’obligation de restituer les aides de l’Etat rattachables au logement considéré. Cette disposition, prévue à l’article L. 441-2-1 du code de la construction et de l’habitation, sanctionne ainsi la non attribution du numéro départemental unique d’enregistrement.
 
 <!-- p. 300 -->
-<!-- entete-page: — 36 — -->
 
 ### Votre commission vous propose d’adopter l’article 66 ainsi modifié.
 
@@ -6615,7 +6315,6 @@ S’agissant de son rôle en matière de prévention des difficultés des organi
 [^1]: 1 La CGLS a également exercé une activité de financement en reprenant à sa création l’encours de la Caisse des prêts aux organismes d’HLM, mais cet encours a été repris, par étapes successives par la Caisse des dépôts et consignations.
 
 <!-- p. 301 -->
-<!-- entete-page: — 37 — -->
 
 De 1990 à 1998, la CGLS a examiné 145 dossiers et participé pour 1.834,6 millions de francs au redressement de 106 organismes d’HLM. Les apports totaux nécessaires se sont élevés à 5.814 millions de francs, dont 2.419,5 millions ont été versés par des collectivités locales. Les aides de la CGLS ont été accordées sous forme de subventions pour 1.393,9 millions et de prêts pour 571,9 millions aux organismes d’HLM dont :
 
@@ -6642,7 +6341,6 @@ S’agissant des ressources de la CGLS pour faire face à ces nouvelles compéte
 Mais cette dotation étant épuisée depuis fin 1998, les plans de redressement sont désormais financés sur les ressources propres de la caisse de garantie, ce qui ne permet plus de faire face à l’augmentation de l’activité de redressement des organismes.
 
 <!-- p. 302 -->
-<!-- entete-page: — 38 — -->
 
 Le Gouvernement a tout d’abord procédé à un apurement de la situation financière de la caisse de garantie à travers deux mesures de recapitalisation, respectivement 300 millions de francs versés fin 199 et 600 millions, à verser pour la caisse des dépôts et consignations à la fin du 1er trimestre 2000.
 
@@ -6661,7 +6359,6 @@ Ainsi, sur dix années d’intervention de la Caisse de Garantie du Logement Soc
 Sur huit années de fonctionnement du Fonds de Garantie de l’accession sociale (FGAS), le rapport entre les encours de cotisations et les sinistres se situe dans une fourchette de 0,1 % à 0,3 % et le sinistre le plus important en matière de promotion immobilière que les finances publiques aient eu à assumer directement ou indirectement concerne les conséquences de l’éclatement de la « bulle immobilière » au début des années 90, dans lequel aucun organisme d’HLM n’était impliqué.
 
 <!-- p. 303 -->
-<!-- entete-page: — 39 — -->
 
 Il n’en demeure pas moins que le risque financier propre aux opérations d’accession sociale est réel, à l’instar, d’ailleurs des autres activités.
 
@@ -6682,7 +6379,6 @@ Article L.452-1 du code de la construction et de l’habitation -
 Cet article précise que la Caisse de garantie du logement locatif social succède à l’actuelle Caisse de garantie du logement social, tout en conservant les mêmes caractéristiques puisqu’il s’agit également d’un établissement public national à caractère administratif. Ceci implique donc que la nouvelle entité se trouve subrogée dans les droits et obligations de l’ancienne caisse de garantie, y compris pour les hypothèques prises au titre des prêts consentis. Des mesures identiques avaient été prévues lorsqu’au 1er janvier 1986 la Caisse de garantie du logement social avait repris les prêts accordés par la Caisse de prêts aux organismes d’HLM.
 
 <!-- p. 304 -->
-<!-- entete-page: — 40 — -->
 
 Cet article reprend également des dispositions, jusque là inscrites à l’article L.451-3 du code de la construction et de l’habitat, qui autorisent la Caisse de garantie à participer aux frais de fonctionnement de l’Union et des fédérations regroupant les organismes d’HLM et à financer des actions en faveur du logement social et tendant à prévenir les difficultés des organismes. Elle peut également aider à financer des actions d’information sur le logement social. Selon les informations transmises à votre rapporteur, l’actuelle CGLS verse, chaque année, 60 millions de francs à l’Union des HLM et 10 millions de francs à la fédération des SEM.
 
@@ -6699,7 +6395,6 @@ Par ailleurs, votre commission vous propose d’intégrer un article additionnel
 Le choix de faire gérer par la CGLS ce fonds de garantie ne dispense pas de prendre toutes les mesures nécessaires à son équilibre financier. Il précise, notamment, que la CGLS garantit l’équilibre financier de ce fonds, ce qui est une manière de responsabiliser davantage les organismes d’HLM.
 
 <!-- p. 305 -->
-<!-- entete-page: — 41 — -->
 
 Article L.452-2 du code de la construction et de l’habitation -
 
@@ -6720,7 +6415,6 @@ Votre commission vous propose de préciser que la personnalité qualifiée doit 
 [^1]: 1 Les sept représentants de l’administration sont : un conseiller d’Etat ou un conseiller maître à la Cour des comptes ; un inspecteur général des finances ou un inspecteur des finances ; deux représentants du ministre chargé des finances ; deux représentants du ministre chargé de la construction et de l’habitation ; le directeur général de la Caisse des dépôts et consignations ou son représentant.
 
 <!-- p. 306 -->
-<!-- entete-page: — 42 — -->
 
 Article L.452-3 du code de la construction et de l’habitation -
 
@@ -6741,7 +6435,6 @@ Le présent article substitue au mécanisme de la redevance assise sur les empru
 Selon les estimations contenues dans l’étude d’impact, la réforme, qui s’appliquera à compter du 1er janvier 2001, concerne 292 offices HLM, 331 SA d’HLM et 293 SEM de construction ou de logements sociaux et SEM d’outre-mer. Sachant que la masse des loyers perçus en 1997 était de 70 milliards de francs et compte tenu du taux maximum de 1,5 %, la cotisation pourrait s’élever à 1,05 milliard de francs. Après application de la réduction, sur une base envisagée de 300 francs par allocataire, soit environ 600 millions de francs, le montant global maximum pourrait atteindre 600 millions de francs.
 
 <!-- p. 307 -->
-<!-- entete-page: — 43 — -->
 
 L’Assemblée nationale a apporté deux précisions concernant la base de calcul de la cotisation dans le cas des logements-foyers en indiquant que l’assiette de cotisation porte sur la partie de la redevance équivalente au loyer seul et, s’agissant des SEM situées en métropole, que la cotisation ne porte que sur les logements conventionnés à l’aide personnalisée au logement.
 
@@ -6758,7 +6451,6 @@ Article L.452-5 du code de la construction et de l’habitation
 L’article L.452-5 prévoit que la cotisation doit être acquittée spontanément par les organismes d’HLM redevables sur la base d’une déclaration dont le modèle sera établi par l’administration. Il s’agit d’alléger les procédures administratives et des coûts de gestion supplémentaires pour la caisse de garantie du logement locatif social. Cette cotisation est recouvrée dans les mêmes conditions que la taxe sur la valeur ajoutée et les organismes qui ne s’acquitteront pas de cette cotisation seront soumis aux mêmes sanctions.
 
 <!-- p. 308 -->
-<!-- entete-page: — 44 — -->
 
 ### Votre commission vous propose une modification de conséquence rectifiant l’intitulé de la Caisse de garantie.
 
@@ -6777,7 +6469,6 @@ L’article L.452-7 renvoie à un décret en Conseil d’Etat pour fixer les mod
 ## Votre Commission des Affaires économiques vous propose d’adopter l’article 67 ainsi modifié.
 
 <!-- p. 309 -->
-<!-- entete-page: — 45 — -->
 
 Article 68 -
 
@@ -6800,7 +6491,6 @@ La structure de ce fonds présente -et ceci en toute logique- beaucoup d’analo
 « Ces PAS sont des prêts conventionnés spécifiques, garantis par le FGAS et réservés à des ménages dont les revenus ne dépassent pas des plafonds de ressources déterminés en fonction de la composition du ménage, du nombre d’actifs et du lieu d’implantation du logement. Les autres conditions d’octroi sont celles des prêts conventionnés en ce qui concerne les plafonds de coût d’opérations au mètre carré et les normes minimales de surface et d’habitabilité.
 
 <!-- p. 310 -->
-<!-- entete-page: — 46 — -->
 
 Le FGAS, créé en application de la loi de finances pour 1993 par le décret n° 92-1376 du 30 décembre 1992, est alimenté par l’Etat et les établissements de crédit affiliés et il est géré par la Société de gestion du FGAS, société anonyme au capital de 5,5 millions de francs.
 
@@ -6827,7 +6517,6 @@ La rédaction de cet article soulève plusieurs questions juridiques importantes
 D’une part, il n’est pas précisé si ce fonds est pas doté ou non de la personnalité morale. D’autre part, s’agissant du choix du type de société retenu par le projet de loi, il ne peut s’agir d’une société anonyme, car celle-ci doit comprendre au minimum sept actionnaires. Or la composition de la société de gestion n’en prévoit que six, à savoir l’Union et les cinq fédérations d’organismes d’HLM.
 
 <!-- p. 311 -->
-<!-- entete-page: — 47 — -->
 
 Compte tenu des options qu’elle a retenues pour l’article 67 du projet de loi, notamment l’adoption de deux fonds distincts gérés par la Caisse de garantie, votre commission vous propose de supprimer cet article qui n’a plus lieu d’être.
 
@@ -6846,7 +6535,6 @@ Plutôt que de multiplier les contraintes réglementaires, il vaut mieux s’en 
 ### Votre commission vous propose une simple rectification, par coordination avec l’introduction de l’article L.452-1-1 relatif au fonds de garantie de l’accession sociale géré par la Caisse de Garantie du logement social.
 
 <!-- p. 312 -->
-<!-- entete-page: — 48 — -->
 
 Article L.453-3 du code de la construction et de l’habitation -
 
@@ -6869,7 +6557,6 @@ De plus, les organismes d’HLM seront tenus de fournir la garantie d’achèvem
 Compte tenu de cette application du droit commun en matière de contrat de promotion immobilière, il y a lieu de supprimer les exceptions relatives aux organismes d’HLM qui figuraient dans le code de la construction et de l’habitation. Seules restent en vigueur les exceptions s’appliquant aux sociétés d’économie mixte dont le capital appartient pour plus de 50 % à des personnes de droit public.
 
 <!-- p. 313 -->
-<!-- entete-page: — 49 — -->
 
 l Outre un amendement de coordination, votre commission vous propose, par voie de conséquence, d’abroger également les dispositions du code imposant aux sociétés anonymes coopératives de production d’habitation à loyer modéré de souscrire pour leurs opérateurs d’accession à la propriété une garantie de financement ainsi qu’une garantie d’acquisition des locaux non vendus.
 
@@ -6888,7 +6575,6 @@ Il prévoit de même que ces sociétés cotisent à la Caisse de garantie du log
 ### Votre commission des Affaires économiques vous propose d’adopter l’article 69 sous réserve d’un amendement de coordination.
 
 <!-- p. 314 -->
-<!-- entete-page: — 50 — -->
 
 Article 70 -
 
@@ -6911,7 +6597,6 @@ Article 71 -
 l Cet article propose un certain nombre d’abrogations justifiées par les dispositions nouvelles introduites par le projet de loi et relatives notamment à la cotisation versée à la CGLS.
 
 <!-- p. 315 -->
-<!-- entete-page: — 51 — -->
 
 En contrepartie de la mise en place de cette cotisation assise sur les salaires, la contribution annuelle perçue par logement assujettie au supplément de loyer de solidarité est supprimée à compter du 31 décembre 2000. Cette contribution est due lorsque les ressources des personnes vivant dans le logement excèdent de 40 % les plafonds de ressources fixés pour l’attribution des logements sociaux. Ce tarif est majoré de 50 % lorsque les ressources excèdent de plus de 60 % les plafonds de ressources. Le tarif de la contribution varie selon la localisation géographique des immeubles et il s’applique par logement :
 
@@ -6934,7 +6619,6 @@ l L’Assemblée nationale a adopté, le Gouvernement s’y étant opposé, un a
 Selon les auteurs de l’amendement, cette disposition tend à encourager la mixité sociale dans les logements sociaux en ne pénalisant pas les personnes ayant des revenus corrects et qui souhaitent y rester. Néanmoins, le supplément de loyer de solidarité répond à un souci d’équité sociale qu’il convient de défendre, d’autant plus que les mesures adoptées lors du vote de la loi d’orientation relative à la lutte contre l’exclusion ont déjà très largement atténué l’impact de ce dispositif.
 
 <!-- p. 316 -->
-<!-- entete-page: — 52 — -->
 
 Il convient, en outre, de relever que le seuil de déclenchement facultatif a déjà été porté à 20 % par l’article 56 de la loi d’orientation relative à la lutte contre l’exclusion. De plus, les barèmes de supplément de loyer fixés par les organismes ont été encadrés avec la fixation  de maxima pour ne pas pénaliser les locataires dépassant de peu les plafonds.
 
@@ -6955,7 +6639,6 @@ Article L.26 du code de la santé publique -
 ### Constat d’insalubrité
 
 <!-- p. 317 -->
-<!-- entete-page: — 53 — -->
 
 L’article 72 propose des modifications au mécanisme d’alerte des pouvoirs publics en matière d’insalubrité des immeubles.
 
@@ -6978,7 +6661,6 @@ Article L.30 du code de la santé publique -
 ### Exécution d’office des travaux
 
 <!-- p. 318 -->
-<!-- entete-page: — 54 — -->
 
 Cet article insère un paragraphe II (nouveau) qui modifie l’article L.30 du code de la santé publique et prévoit l’exécution d’office des travaux de salubrité après mise en demeure demeurée infructueuse.
 
@@ -6999,7 +6681,6 @@ La nouvelle rédaction de l’article L.28 du code de la santé publique durcit 
 ### Votre commission ne vous propose pas d’amendement à cet article, dans l’attente des observations et propositions de la Commission des Affaires sociales, saisie pour avis.
 
 <!-- p. 319 -->
-<!-- entete-page: — 55 — -->
 
 Article 75 -
 
@@ -7020,7 +6701,6 @@ Article L.28-2 (nouveau) du code de la santé publique -
 L’article L.28-2 renvoie aux dispositions du code de la construction et de l’habitation, qui sont communes au péril et à l’insalubrité en ce qui concerne les contrats à usage d’habitation.
 
 <!-- p. 320 -->
-<!-- entete-page: — 56 — -->
 
 Article L.28-3 (nouveau) du code de la santé publique -
 
@@ -7043,7 +6723,6 @@ Le paragraphe II (nouveau) de l’article 75 prévoit de soumettre au vote de l�
 ### Votre commission ne vous propose pas d’amendement à cet article, dans l’attente des observations et propositions de la Commission des Affaires sociales, saisie pour avis.
 
 <!-- p. 321 -->
-<!-- entete-page: — 57 — -->
 
 Article 76 - (Article L.30 du code de la santé publique) -
 
@@ -7062,7 +6741,6 @@ Cet article complète l’article L.31 du code de la santé publique, en garanti
 ### Votre commission ne vous propose pas d’amendement à cet article, dans l’attente des observations et propositions de la commission des affaires sociales, saisie pour avis.
 
 <!-- p. 322 -->
-<!-- entete-page: — 58 — -->
 
 Article 78 - (Article L.32 du code de la santé publique) -
 
@@ -7081,7 +6759,6 @@ Cet article créé une section 3 au chapitre IV du livre Ier du code de la sant�
 ### Votre commission ne vous propose pas d’amendement à cet article, dans l’attente des observations et propositions de la commission des affaires sociales, saisie pour avis.
 
 <!-- p. 323 -->
-<!-- entete-page: — 59 — -->
 
 Article 80 -
 
@@ -7104,7 +6781,6 @@ Ce nouvel article est relatif à l’exécution d’office de travaux rendus né
 ### Votre commission ne vous propose pas d’amendement à cet article, dans l’attente des observations et propositions de la commission des lois, saisie pour avis.
 
 <!-- p. 324 -->
-<!-- entete-page: — 60 — -->
 
 Article 82 -
 
@@ -7129,7 +6805,6 @@ Article L.511-3 du code de la construction et de l’habitation -
 L’article L.511-3 complète les dispositions spécifiques en cas de péril imminent, en prévoyant que la personne tenue d’exécuter les travaux prescrits peut se libérer de cette obligation en les réalisant dans le cadre d’un bail à réhabilitation.
 
 <!-- p. 325 -->
-<!-- entete-page: — 61 — -->
 
 Article L.511-4 du code de la construction et de l’habitation -
 
@@ -7152,7 +6827,6 @@ L’article 511-6 sanctionne l’impossibilité de louer ou mettre à dispositio
 ### Votre commission ne vous propose pas d’amendement à cet article, dans l’attente des observations et propositions de la commission des lois, saisie pour avis.
 
 <!-- p. 326 -->
-<!-- entete-page: — 62 — -->
 
 Article 83 -
 
@@ -7171,7 +6845,6 @@ Article L.521-2 (nouveau) du code de la construction et de l’habitation -
 Cet article pose le principe de la suspension des obligations contractuelles pendant la période au cours de laquelle l’immeuble est indisponible.
 
 <!-- p. 327 -->
-<!-- entete-page: — 63 — -->
 
 Article L521-3 (nouveau) du code de la construction et de l’habitation -
 
@@ -7194,7 +6867,6 @@ Article 83 bis (nouveau) - (Article L.314-1 du code de l’urbanisme) -
 Le deuxième alinéa de l’article L.314-1 du code de l’urbanisme dresse la liste des occupants au sens du Chapitre IV de ce même code.
 
 <!-- p. 328 -->
-<!-- entete-page: — 64 — -->
 
 ### Votre commission ne vous propose pas d’amendement à cet article, dans l’attente des observations et propositions de la commission des lois, saisie pour avis.
 
@@ -7215,7 +6887,6 @@ En 1980, l’extension de la TADB au taux de 0,5 % au parc locatif construit ent
 En 1987, la TADB est budgétisée et perçue directement par le budget de l’Etat qui verse en contrepartie une subvention d’intervention à l’ANAH dont le montant est fixé chaque année en loi de finances.
 
 <!-- p. 329 -->
-<!-- entete-page: — 65 — -->
 
 A partir de 1992, la loi de finances unifie au taux de 2,5 % la TADB, qui devient applicable à tous les logements locatifs achevés depuis plus de quinze ans, ce qui assure de facto une hausse régulière de la collecte de la TADB. Entre 1992 et 1997, celle-ci progresse de 2,34 milliards à 3 ,53 milliards de francs.
 
@@ -7246,7 +6917,6 @@ Le tableau ci-dessous montre que les écarts constatés n’ont cessé de croît
 <!-- /tableau -->
 
 <!-- p. 330 -->
-<!-- entete-page: — 66 — -->
 
 En 1999, le montant des subventions engagées par l’ANAH s’est élevé à 2,5 milliards de francs qui se  répartissent pour 50 % dans le secteur diffus, 32,6 % dans le cadre d’opérations programmées pour l’amélioration de l’habitat (OPAH) et 17,4 % dans des programmes sociaux thématiques (PST).
 
@@ -7267,7 +6937,6 @@ L’Assemblée nationale, sur proposition de sa commission de la production et d
 l Le paragraphe III complète l’article L. 321-1 du code de la construction et de l’habitation pour élargir la compétence de l’ANAH aux propriétaires-occupants à qui elle distribuera désormais la prime à l’amélioration de l’habitat. Les conditions de versement de cette prime sont définies aux articles R. 322-1 et les propriétaires occupants ne doivent pas disposer de ressources dépassant un certain niveau de ressources. Ces plafonds, en règle générale, correspondent à 70% des plafonds de ressources applicables aux anciens prêts en accession à la propriété et en pratique, en raison de l’extinction du PAP, la dernière revalorisation au barème des plafonds date d’un arrêté du 21 décembre 1993, applicable au 1er janvier 1994. Il convient de noter que le barème des plafonds de ressources est relevé lorsque les travaux financés sont effectués dans le cadre d’une OPAH, d’un plan de sauvegarde ou qu’ils portent sur l’accessibilité du logement à des personnes handicapées.
 
 <!-- p. 331 -->
-<!-- entete-page: — 67 — -->
 
 La dotation budgétaire inscrite en loi de finances pour 2000 s’est élevée à 800 millions de francs et, en 1998, le montant total des primes versées s’est élevé à 761,8 millions de francs, correspondant à 69.419 primes accordées, d’un montant unitaire de 10.974 francs.
 
@@ -7282,7 +6951,6 @@ Dans cet article de portée générale, elle considère qu’il n’est pas oppo
 Enfin, s’agissant des bénéficiaires potentiels de la PAH, il convient de renvoyer à un décret pour définir les catégories d’ayants droit occupant un logement, qui sont actuellement visés à l’article R.322-1 du code de la construction et de l’habitation.
 
 <!-- p. 332 -->
-<!-- entete-page: — 68 — -->
 
 l Le paragraphe IV de l’article 84 prévoit à l’article L. 321-2 que l’ANAH peut prononcer des sanctions administratives donnant ainsi une base légale au dispositif actuellement en vigueur. Ces sanctions concernent les bénéficiaires des aides n’ayant pas respecté les règles ou conventions conclues. Il peut s’agir soit de sanctions pécuniaires, dont le montant ne peut excéder la moitié du montant de l’aide accordée, soit de mesures interdisant pour une durée maximale de cinq ans l’octroi d’une nouvelle aide de l’ANAH. La procédure mise en œuvre est contradictoire, puisque les personnes ou organismes concernés doivent pouvoir présenter leurs observations avant le prononcé de la sanction.
 
@@ -7299,7 +6967,6 @@ A cet effet, il crée un chapitre VI nouveau dans le titre II du livre III du co
 L'article L. 326-1 précise que pourront bénéficier d'une aide financière publique les travaux de rénovation permettant la mise en conformité du bâti ancien avec les objectifs définis et institués par les opérations programmées de réhabilitation de l'immobilier de loisir. Cette aide est allouée à un propriétaire ou à un opérateur chargé de la réhabilitation et de la mise en marché dans la mesure où un engagement contractuel est pris pour une durée égale ou supérieure à neuf ans en vue d'une mise en marché locatif auprès d'un professionnel ou d'un organisme local agréé. Pourront également bénéficier d'une aide financière les copropriétés réalisant des travaux de réhabilitation de leurs parties communes, sous réserve d'avoir signé avec la collectivité une convention précisant la conformité des travaux avec les normes inscrites à l'opération de réhabilitation de l'immobilier de loisir.
 
 <!-- p. 333 -->
-<!-- entete-page: — 69 — -->
 
 L'article L. 326-2 précise qu'en cas de non-respect des engagements par le bénéficiaire de l'aide, celui-ci devra les rembourser selon les modalités en vigueur prévues pour les aides à l'habitat sur le fondement des articles L. 322-2 et L.321-3 du code de la construction et de l'habitation.
 
@@ -7318,7 +6985,6 @@ Votre commission vous propose, à travers cet article additionnel, d’introduir
 L'ORIL est défini comme le cadre général de la réhabilitation de l'immobilier de loisir et de tourisme, cadre obligatoire pour la mise en œuvre des dispositions de l'article 264 D du code général des impôts (village résidentiel de tourisme), tout comme pour l'habilitation des collectivités territoriales à s'engager financièrement.
 
 <!-- p. 334 -->
-<!-- entete-page: — 70 — -->
 
 L'ORIL est directement inspirée de la procédure d'opérations programmées d'amélioration de l'habitat (OPAH) définie à l'article L. 303-1 du code de la construction et de l'habitation. En effet, la procédure OPAH a fait ses preuves pour organiser, initier et inciter un ensemble d'actions concourant, sous l'égide de la commune ou d'un groupement à la requalification de l'immobilier et des espaces urbains en impliquant l'ensemble des acteurs concernés.
 
@@ -7327,7 +6993,6 @@ Bien que l'ORIL corresponde à la transposition des principes de l'OPAH à la r�
 ### Votre commission vous propose d’adopter cet article additionnel ainsi rédigé.
 
 <!-- p. 335 -->
-<!-- entete-page: — 71 — -->
 
 Section V -
 
@@ -7348,7 +7013,6 @@ Articles 20-1, 24-1 et 41-1 de la loi n° 89-462 du 6 juillet 1989 -
 L’article 85 A du projet de loi consacre la notion de décence dans la loi du 6 juillet 1989 et prévoit des obligations à la charge du bailleur.
 
 <!-- p. 336 -->
-<!-- entete-page: — 72 — -->
 
 Diverses dispositions du code de la sécurité sociale -
 
@@ -7371,7 +7035,6 @@ L’article 85 étend le champ des compétences de la commission départementale
 Article 40 de la loi n° 89-462 du 6 juillet 1989 -
 
 <!-- p. 337 -->
-<!-- entete-page: — 73 — -->
 
 Les 3° et 4°de l’article 85 tirent les conséquences de la modification rédactionnelle affectant l’article 20 de la loi du 6 juillet 1989.
 
@@ -7390,7 +7053,6 @@ Ce présent article rend les notifications ou signification faites par le baille
 ### Votre commission ne vous propose pas d’amendement à cet article, dans l’attente des observations et propositions de la Commission des Lois saisie pour avis.
 
 <!-- p. 338 -->
-<!-- entete-page: — 74 — -->
 
 Article 85 ter (nouveau) - (Article 15 de la loi n°89-462 du 6 juillet 1989) -
 
@@ -7413,7 +7075,6 @@ Initialement constitué par les Houillères pour loger les mineurs et leurs ayan
 Outre sa vocation sociale, ce parc structure profondément le paysage des communes du bassin minier dont il constitue souvent un élément prépondérant du développement urbain. A cet titre, il fait l’objet d’importants travaux de réhabilitation pour lesquels l’Etat s’est engagé au titre du contrat de plan 2000-2006 à mobiliser les enveloppes annuelles de crédits ANAH et GIRZOM (réfection des voiries) nécessaires pour permettre l’achèvement du programme de réhabilitations lourdes à l’horizon de 2006.
 
 <!-- p. 339 -->
-<!-- entete-page: — 75 — -->
 
 Compte tenu de l’importance des enjeux sociaux et d’aménagement régional du territoire attachés à ce patrimoine, son évolution ne peut s’envisager que dans un cadre public. Or l’Etat n’a pas vocation à gérer un parc de logements et la solution d’un transfert de ce patrimoine aux organismes HLM locaux ne permet pas de prendre parfaitement en compte sa spécificité et son unité.
 
@@ -7430,7 +7091,6 @@ Sous-Section 2 -
 ### La concertation dans le parc social
 
 <!-- p. 340 -->
-<!-- entete-page: — 76 — -->
 
 Article 86 -
 
@@ -7449,7 +7109,6 @@ Les premiers résultats des élections des administrateurs représentant les loc
 S’agissant de la concertation avec les habitants -qui est devenue une nécessité impérative, compte tenu de la complexité croissante des situations à traiter, des difficultés de gestion et de l’obsolescence de certains quartiers-, les solutions à trouver sont loin d’être évidentes et elles doivent impérativement tenir compte du contexte local. Il faut ainsi savoir articuler les niveaux de concertation pour associer les habitants directement, mais aussi les associations de projet et les associations de locataires lorsqu’elles sont présentes. Cette concertation doit aussi s’insérer à un moment adéquat, dans l’élaboration du projet de réhabilitation ou de restructuration et à une bonne échelle géographique, qui peut aller du micro-local au niveau global.
 
 <!-- p. 341 -->
-<!-- entete-page: — 77 — -->
 
 Article 42 de la loi n° 86-1290 du 23 décembre 1986 -
 
@@ -7468,7 +7127,6 @@ Outre le fait que cet ajout rend encore plus difficile la compréhension de cet 
 S’agissant d’accords locatifs locaux pouvant porter sur les loyers, les suppléments de loyers, la maîtrise de l’évolution des charges récupérables, la grille de vétusté ou l’entretien des logements et des parties communes qui sont des éléments de proximité importants pour l’amélioration de la vie quotidienne des habitants, votre commission considère qu’il vaut mieux
 
 <!-- p. 342 -->
-<!-- entete-page: — 78 — -->
 
 ### en rester aux dispositions actuelles de l’article 42, qui privilégie les associations regroupant les locataires concernés.
 
@@ -7489,7 +7147,6 @@ Ce critère de représentativité paraît difficilement pouvoir s’appliquer à
 ## Votre Commission des Affaires économiques vous propose donc de supprimer cet ajout de l’Assemblée nationale.
 
 <!-- p. 343 -->
-<!-- entete-page: — 79 — -->
 
 l L’Assemblée nationale a ensuite complété l’article 44 pour préciser, au niveau législatif, les conditions que doivent respecter les associations de locataires. Cet article reprend -quasiment dans les mêmes termes- le dispositif de l’article 61 de la loi n° 98-657 du 29 juillet 1998 d’orientation relative à la lutte contre l’exclusion, qui complète l’article L. 421-8 du code de la construction et de l’habitation.
 
@@ -7506,7 +7163,6 @@ D’une part, le droit positif tel qu’il résulte de la loi du 1er juillet 190
 Pour une meilleure information de l’ensemble des locataires, il est prévu que les décisions prises par l’assemblée des copropriétaires relatives à l’entretien de l’immeuble et aux travaux sont affichées dans les parties communes et il est précisé que le tableau d’affichage sera également à la disposition des groupements de locataires.
 
 <!-- p. 344 -->
-<!-- entete-page: — 80 — -->
 
 Article 44 bis de la loi n° 86-1290 du 23 décembre 1986 -
 
@@ -7533,7 +7189,6 @@ Elle a en outre adopté un amendement de M. Alain Cacheux, précisant que le pla
 - logements appartenant aux autres catégories de bailleurs.
 
 <!-- p. 345 -->
-<!-- entete-page: — 81 — -->
 
 ### participants à la rédaction du plan. Cette disposition relève du domaine réglementaire, voire même plus simplement de la volonté des parties, et votre commission vous propose, en conséquence, de la supprimer.
 
@@ -7554,7 +7209,6 @@ l L’Assemblée nationale a souhaité que les dispositifs en place soient valab
 l Il est enfin précisé que, dans des conditions fixées par le plan de concertation, les membres du conseil peuvent se faire assister et que ce conseil doit se réunir au moins une fois par an et pour la première fois au plus tard six mois après l’élaboration du plan de concertation locative.
 
 <!-- p. 346 -->
-<!-- entete-page: — 82 — -->
 
 Article 44 quater (nouveau) de la loi n° 86-1290 du 23 décembre 1986 -
 
@@ -7571,7 +7225,6 @@ l L’article prévoit également que, dans le cas d’une opération d’améli
 Compte tenu des conséquences importantes -tant sur le plan psychologique que matériel- qu’une opération de construction-démolition peut avoir pour les locataires concernés, votre commission vous propose qu’un bilan de la concertation menée pour ce type d’opérations soit également élaboré par le bailleur.
 
 <!-- p. 347 -->
-<!-- entete-page: — 83 — -->
 
 Article 44 quinquies (nouveau) de la loi n° 86-1290 du 23 décembre 1986 -
 
@@ -7594,7 +7247,6 @@ Dans la loi n° 98-657 du 29 juillet 1998 d’orientation relative à la lutte c
 Le présent article, à la suite de ce chapitre, propose donc la création d’un nouveau chapitre relatif aux logements-foyers.
 
 <!-- p. 348 -->
-<!-- entete-page: — 84 — -->
 
 Pour répondre à la demande de nombreuses personnes défavorisées, souvent isolées, qui ont difficilement accès aux circuits traditionnels du logement, il a été décidé en 1994 de modifier par décret la réglementation relative aux logements-foyers et de créer les résidences sociales.
 
@@ -7615,7 +7267,6 @@ L’article L. 633-1 donne une définition du logement-foyer, qui est destiné �
 La principale différence entre un logement et un logement-foyer ou résidence sociale réside dans le paiement d’une redevance et non d’un loyer. La redevance payée par le résident est constituée de trois éléments : un élément loyer, un élément charges et un élément prestations. Seuls les deux premiers éléments sont pris en compte pour le calcul du montant de l’APL.
 
 <!-- p. 349 -->
-<!-- entete-page: — 85 — -->
 
 ### Votre commission ne vous propose à cet article qu’une précision rédactionnelle.
 
@@ -7634,7 +7285,6 @@ l Le troisième alinéa précise les conditions de résiliation de ce contrat en
 Compte tenu de l’importance de ce type de dispositions pour préserver les droits des résidents, votre commission pense qu’il conviendrait de les préciser au niveau législatif en indiquant notamment que la résiliation du contrat par le gestionnaire ne peut intervenir que pour trois motifs limitativement énumérés. S’agissant des droits du résident, plutôt que de fixer un délai de préavis, il vous est proposé de préciser que le contrat est conclu pour une durée d’un mois, tacitement reconductible par le résident, disposition contenue dans la circulaire du 19 avril 1995.
 
 <!-- p. 350 -->
-<!-- entete-page: — 86 — -->
 
 Article L. 633-3 du code de la construction et de l’habitation -
 
@@ -7651,7 +7301,6 @@ L’article L. 633-4 du code de la construction et de l’habitation rend obliga
 Outre une rectification rédactionnelle, il vous est proposé de préciser que le conseil de concertation est consulté sur l’élaboration et la révision du règlement intérieur, qui est un élément très important dans ce type d’établissement et pour les personnes qui y hébergées.
 
 <!-- p. 351 -->
-<!-- entete-page: — 87 — -->
 
 Article L. 633-5 du code de la construction et de l’habitation -
 
@@ -7676,7 +7325,6 @@ En effet, les SEM immobilières, conformément aux dispositions de la loi du 7 j
 Il apparaît souhaitable que les représentants des locataires n’aient pas un droit de vote plein et entier sur ces autres activités.
 
 <!-- p. 352 -->
-<!-- entete-page: — 88 — -->
 
 Par ailleurs, les collectivités locales doivent détenir la majorité du capital et donc des voix au conseil d’administration ; l’octroi du droit de vote aux représentants des associations de locataires pourrait avoir comme conséquence directe de la leur faire perdre.
 
@@ -7695,7 +7343,6 @@ Il s’agit de la reprise, sans modification, de l’article 5 de la proposition
 ### Votre commission vous propose d’adopter l’article 86 quater (nouveau) sans modification.
 
 <!-- p. 353 -->
-<!-- entete-page: — 89 — -->
 
 Article 86 quinquies (nouveau) - (Article 19 de la loi n° 86-1290 du 23 décembre 1986) -
 
@@ -7718,7 +7365,6 @@ Cet article, issu d’un amendement de la commission de la production et des éc
 L’organisation des secteurs locatifs en quatre secteurs telle qu’elle résulte de l’article 41 ter de la loi du 23 décembre 1986 tendant à favoriser l’investissement locatif, l’accession à la propriété des logements sociaux et le développement de l’offre foncière, se traduit par la répartition du secteur locatif privé appartenant aux personnes morales entre le secteur 3 et le secteur 4, lequel comprend également les bailleurs personnes physiques.
 
 <!-- p. 354 -->
-<!-- entete-page: — 90 — -->
 
 Dans un souci de clarification, il est nécessaire de regrouper dans un même secteur -le secteur 3- les bailleurs du secteur privé professionnels de l’immobilier qui ont des modes de gestion identiques et de limiter le secteur 4 aux seuls bailleurs personnes physiques, dont le plus grand nombre ne possède qu’un ou deux logements et aux SCI familiales.
 
@@ -7737,7 +7383,6 @@ Les organisations signataires de l’accord sont :
 - au titre des organisations représentatives des bailleurs, la Fédération nationale des sociétés d’économie mixte, la Société centrale immobilière de la Caisse des dépôts, l’Association des propriétaires sociaux, la Fédération des sociétés immobilières et foncières, la Fédération française des sociétés d’assurances ;
 
 <!-- p. 355 -->
-<!-- entete-page: — 91 — -->
 
 - au titre des organisations nationales représentatives des locataires, les organisations signataires de l’accord sont la Confédération générale du logement, la Confédération syndicale des familles, la Confédération syndicale du cadre de vie et l’association Force ouvrière consommateurs.
 
@@ -7754,7 +7399,6 @@ L’article 86 septies insère ainsi un nouvel article 11-1 dans la loi du 6 jui
 Article 86 octies (nouveau) - (Article 15 de la loi n° 89-462 du 6 juillet 1989) -
 
 <!-- p. 356 -->
-<!-- entete-page: — 92 — -->
 
 ### Délai de préavis du locataire
 
@@ -7775,7 +7419,6 @@ Ainsi, à travers les « Fonds de sécurisation du 1 % locatif » les organismes
 Article 86 nonies (nouveau) - (Article 15 de la loi n° 89-462 du 6 juillet 1989) -
 
 <!-- p. 357 -->
-<!-- entete-page: — 93 — -->
 
 ### Dissociation dans le cadre du congé-vente
 
@@ -7794,7 +7437,6 @@ Votre commission, tout en soulignant l’intérêt de toute disposition permetta
 Par ailleurs, il est également prévu à l’article L. 441-2-5 du code de la construction et de l’habitation, créé par la même loi que « le représentant de l’Etat dans le département soumette au moins une fois par an au conseil départemental de l’habitat les principaux résultats des informations recueillies » sur les logements réservés dans le contingent préfectoral et les résultats obtenus par les bailleurs sociaux en application des accords départementaux, assortis d’informations statistiques détaillées.
 
 <!-- p. 358 -->
-<!-- entete-page: — 94 — -->
 
 Compte tenu de l’existence de ces circuits d’information, il vous est proposé de ne pas en rajouter un.
 
@@ -7811,7 +7453,6 @@ Les ADIL participent, avec une efficacité reconnue par tous les partenaires con
 Pour leur financement, ces associations reçoivent de l’Etat une participation annuelle de fonctionnement. Cette participation de l’Etat est égale à la somme des subventions de l’ensemble des collectivités locales, plafonnées à 25 % du total des subventions et cotisations reçues par l’ADIL. Elles sont également financées par l’ensemble des organismes intéressés au logement, notamment les Comités interprofessionnels du Logement, les Caisses d’Allocations Familiales, les organismes d’HLM, les organismes de professionnels de la construction.
 
 <!-- p. 359 -->
-<!-- entete-page: — 95 — -->
 
 En moyenne, l’Etat assure le financement d’un quart du budget d’une ADIL, les collectivités locales un tiers et l’ensemble des organismes concernés par le logement le reste, notamment les organismes collecteurs du 1 %. Pour 2000, une dotation de 33,5 millions de francs a été inscrite dans le projet de loi de finances initiale, soit la reconduction de la dotation obtenue en 1999, inscrite sur le chapitre 44-30 (article 30).
 
@@ -7820,7 +7461,6 @@ Votre commission vous propose de codifier cet article en l’insérant dans un n
 ### Votre commission vous propose d’adopter l’article 86 undecies (nouveau) ainsi modifié.
 
 <!-- p. 360 -->
-<!-- entete-page: — 96 — -->
 
 TITRE V -
 
@@ -7843,7 +7483,6 @@ Tel n’est pas le cas des agents des organismes d’HLM, qui ne disposent d’a
 En toute hypothèse, le juge saisi de poursuites pour des violences commises sur de tels agents ne manquera pas de tenir compte de cette qualité ainsi que des circonstances de la commission des faits pour prononcer, dans le cadre de l’individualisation des peines, la sanction la plus adaptée.
 
 <!-- p. 361 -->
-<!-- entete-page: — 97 — -->
 
 ### Votre commission vous propose de supprimer l’article 87 A.
 
@@ -7874,10 +7513,8 @@ Article 87 -
 <!-- /tableau -->
 
 <!-- p. 362 -->
-<!-- entete-page: — 98 — -->
 
 <!-- p. 363 -->
-<!-- entete-page: — 99 — -->
 
 ### Votre commission vous propose d’adopter l’article 87 sans modification.
 
@@ -7896,7 +7533,6 @@ A cet article, votre rapporteur vous proposera d’adopter un amendement tendant
 [^1]: 1 JORF, Assemblée nationale, troisième séance du 16 mars 2000, page 2298.
 
 <!-- p. 364 -->
-<!-- entete-page: — 100 — -->
 
 ### Votre commission vous propose d’adopter l’article 88 ainsi modifié.
 
@@ -7915,7 +7551,6 @@ La Commission des Affaires économiques, attachée au déroulement d’une conce
 ### Votre commission vous propose de supprimer l’article 89.
 
 <!-- p. 365 -->
-<!-- entete-page: — 101 — -->
 
 # *
 
@@ -7924,7 +7559,6 @@ La Commission des Affaires économiques, attachée au déroulement d’une conce
 Sous le bénéfice de ces observations et sous réserve des amendements qu’elle vous soumet, la Commission des Affaires économiques vous propose d’adopter le présent projet de loi.
 
 <!-- p. 366 -->
-<!-- entete-page: — 102 — -->
 
 ### I. TABLEAU COMPARATIF
 
@@ -7955,7 +7589,6 @@ Sous le bénéfice de ces observations et sous réserve des amendements qu’ell
 <!-- /tableau -->
 
 <!-- p. 367 -->
-<!-- entete-page: — 103 — -->
 
 <!-- tableau id=p367-t116 pages=367 -->
 | Texte en vigueur |  | Texte du projet de loi | Texte adopté par |  | Propositions | Propositions |
@@ -7996,7 +7629,6 @@ Sous le bénéfice de ces observations et sous réserve des amendements qu’ell
 <!-- /tableau -->
 
 <!-- p. 368 -->
-<!-- entete-page: — 104 — -->
 
 <!-- tableau id=p368-t116 pages=368 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -8034,7 +7666,6 @@ Sous le bénéfice de ces observations et sous réserve des amendements qu’ell
 <!-- /tableau -->
 
 <!-- p. 369 -->
-<!-- entete-page: — 105 — -->
 
 <!-- tableau id=p369-t116 pages=369 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -8070,7 +7701,6 @@ Sous le bénéfice de ces observations et sous réserve des amendements qu’ell
 <!-- /tableau -->
 
 <!-- p. 370 -->
-<!-- entete-page: — 106 — -->
 
 <!-- tableau id=p370-t116 pages=370 -->
 | Texte en vigueur | Texte du projet de loi | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -8086,7 +7716,6 @@ Sous le bénéfice de ces observations et sous réserve des amendements qu’ell
 <!-- /tableau -->
 
 <!-- p. 371 -->
-<!-- entete-page: — 107 — -->
 
 <!-- tableau id=p371-t116 pages=371 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -8121,7 +7750,6 @@ Sous le bénéfice de ces observations et sous réserve des amendements qu’ell
 <!-- /tableau -->
 
 <!-- p. 372 -->
-<!-- entete-page: — 108 — -->
 
 <!-- tableau id=p372-t116 pages=372-374 -->
 | Texte en vigueur | Texte du projet de loi | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -8195,10 +7823,8 @@ Sous le bénéfice de ces observations et sous réserve des amendements qu’ell
 <!-- /tableau -->
 
 <!-- p. 374 -->
-<!-- entete-page: — 110 — -->
 
 <!-- p. 375 -->
-<!-- entete-page: — 111 — -->
 
 <!-- tableau id=p375-t116 pages=375 -->
 | Texte en vigueur |  | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -8226,7 +7852,6 @@ Sous le bénéfice de ces observations et sous réserve des amendements qu’ell
 <!-- /tableau -->
 
 <!-- p. 376 -->
-<!-- entete-page: — 112 — -->
 
 <!-- tableau id=p376-t116 pages=376-377 -->
 | Texte en vigueur | Texte du projet de loi |  | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -8294,10 +7919,8 @@ Sous le bénéfice de ces observations et sous réserve des amendements qu’ell
 <!-- /tableau -->
 
 <!-- p. 377 -->
-<!-- entete-page: — 113 — -->
 
 <!-- p. 378 -->
-<!-- entete-page: — 114 — -->
 
 <!-- tableau id=p378-t116 pages=378-380 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -8384,10 +8007,8 @@ Sous le bénéfice de ces observations et sous réserve des amendements qu’ell
 <!-- /tableau -->
 
 <!-- p. 380 -->
-<!-- entete-page: — 116 — -->
 
 <!-- p. 381 -->
-<!-- entete-page: — 117 — -->
 
 Texte en vigueur
 
@@ -8416,7 +8037,6 @@ II. - Le cinquième alinéa de l’article 2 de la loi n° 95-115 du 4 février 
 ......................................... .....
 
 <!-- p. 382 -->
-<!-- entete-page: — 118 — -->
 
 <!-- tableau id=p382-t116 pages=382 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -8436,7 +8056,6 @@ II. - Le cinquième alinéa de l’article 2 de la loi n° 95-115 du 4 février 
 <!-- /tableau -->
 
 <!-- p. 383 -->
-<!-- entete-page: — 119 — -->
 
 <!-- tableau id=p383-t116 pages=383 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -8452,7 +8071,6 @@ II. - Le cinquième alinéa de l’article 2 de la loi n° 95-115 du 4 février 
 <!-- /tableau -->
 
 <!-- p. 384 -->
-<!-- entete-page: — 120 — -->
 
 <!-- tableau id=p384-t116 pages=384 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -8488,7 +8106,6 @@ II. - Le cinquième alinéa de l’article 2 de la loi n° 95-115 du 4 février 
 <!-- /tableau -->
 
 <!-- p. 385 -->
-<!-- entete-page: — 121 — -->
 
 <!-- tableau id=p385-t116 pages=385 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -8514,7 +8131,6 @@ II. - Le cinquième alinéa de l’article 2 de la loi n° 95-115 du 4 février 
 <!-- /tableau -->
 
 <!-- p. 386 -->
-<!-- entete-page: — 122 — -->
 
 Texte en vigueur
 
@@ -8534,7 +8150,6 @@ Texte en vigueur
 ___
 
 <!-- p. 387 -->
-<!-- entete-page: — 123 — -->
 
 <!-- tableau id=p387-t116 pages=387 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Propositions de la Commission | Propositions de la Commission |
@@ -8561,7 +8176,6 @@ ___
 <!-- /tableau -->
 
 <!-- p. 388 -->
-<!-- entete-page: — 124 — -->
 
 <!-- tableau id=p388-t116 pages=388-389 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -8598,10 +8212,8 @@ ___
 <!-- /tableau -->
 
 <!-- p. 389 -->
-<!-- entete-page: — 125 — -->
 
 <!-- p. 390 -->
-<!-- entete-page: — 126 — -->
 
 <!-- tableau id=p390-t116 pages=390 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale |  | Propositions de la Commission | Propositions de la Commission |  |
@@ -8631,7 +8243,6 @@ ___
 <!-- /tableau -->
 
 <!-- p. 391 -->
-<!-- entete-page: — 127 — -->
 
 <!-- tableau id=p391-t116 pages=391 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission | Propositions de la Commission |
@@ -8651,7 +8262,6 @@ ___
 <!-- /tableau -->
 
 <!-- p. 392 -->
-<!-- entete-page: — 128 — -->
 
 Texte en vigueur
 
@@ -8682,7 +8292,6 @@ Le périmètre est arrêté par le représentant de l'Etat, sur proposition des 
 ... membres.
 
 <!-- p. 393 -->
-<!-- entete-page: — 129 — -->
 
 <!-- tableau id=p393-t116 pages=393 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Propositions de la Commission |  |
@@ -8715,7 +8324,6 @@ Le périmètre est arrêté par le représentant de l'Etat, sur proposition des 
 <!-- /tableau -->
 
 <!-- p. 394 -->
-<!-- entete-page: — 130 — -->
 
 <!-- tableau id=p394-t116 pages=394 -->
 |  | Texte en vigueur | Texte en vigueur | Texte du projet de loi | Texte du projet de loi |  | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -8733,7 +8341,6 @@ Le périmètre est arrêté par le représentant de l'Etat, sur proposition des 
 <!-- /tableau -->
 
 <!-- p. 395 -->
-<!-- entete-page: — 131 — -->
 
 <!-- tableau id=p395-t116 pages=395 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -8748,7 +8355,6 @@ Le périmètre est arrêté par le représentant de l'Etat, sur proposition des 
 <!-- /tableau -->
 
 <!-- p. 396 -->
-<!-- entete-page: — 132 — -->
 
 <!-- tableau id=p396-t116 pages=396 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -8774,7 +8380,6 @@ Le périmètre est arrêté par le représentant de l'Etat, sur proposition des 
 <!-- /tableau -->
 
 <!-- p. 397 -->
-<!-- entete-page: — 133 — -->
 
 <!-- tableau id=p397-t116 pages=397 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -8808,7 +8413,6 @@ Le périmètre est arrêté par le représentant de l'Etat, sur proposition des 
 <!-- /tableau -->
 
 <!-- p. 398 -->
-<!-- entete-page: — 134 — -->
 
 <!-- tableau id=p398-t116 pages=398 -->
 | Texte en vigueur | Texte du projet de loi | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -8820,7 +8424,6 @@ Le périmètre est arrêté par le représentant de l'Etat, sur proposition des 
 <!-- /tableau -->
 
 <!-- p. 399 -->
-<!-- entete-page: — 135 — -->
 
 <!-- tableau id=p399-t116 pages=399-402 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -8892,10 +8495,8 @@ Le périmètre est arrêté par le représentant de l'Etat, sur proposition des 
 <!-- /tableau -->
 
 <!-- p. 402 -->
-<!-- entete-page: — 138 — -->
 
 <!-- p. 403 -->
-<!-- entete-page: — 139 — -->
 
 <!-- tableau id=p403-t116 pages=403-404 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -8946,10 +8547,8 @@ Le périmètre est arrêté par le représentant de l'Etat, sur proposition des 
 <!-- /tableau -->
 
 <!-- p. 404 -->
-<!-- entete-page: — 140 — -->
 
 <!-- p. 405 -->
-<!-- entete-page: — 141 — -->
 
 <!-- tableau id=p405-t116 pages=405-407 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -8973,10 +8572,8 @@ Le périmètre est arrêté par le représentant de l'Etat, sur proposition des 
 <!-- /tableau -->
 
 <!-- p. 407 -->
-<!-- entete-page: — 143 — -->
 
 <!-- p. 408 -->
-<!-- entete-page: — 144 — -->
 
 <!-- tableau id=p408-t116 pages=408 -->
 | Texte en vigueur | Texte du projet de loi | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -8998,7 +8595,6 @@ Le périmètre est arrêté par le représentant de l'Etat, sur proposition des 
 <!-- /tableau -->
 
 <!-- p. 409 -->
-<!-- entete-page: — 145 — -->
 
 <!-- tableau id=p409-t116 pages=409 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -9010,7 +8606,6 @@ Le périmètre est arrêté par le représentant de l'Etat, sur proposition des 
 <!-- /tableau -->
 
 <!-- p. 410 -->
-<!-- entete-page: — 146 — -->
 
 <!-- tableau id=p410-t116 pages=410 -->
 |  | Texte en vigueur | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Propositions de la Commission | Propositions de la Commission |  |
@@ -9035,7 +8630,6 @@ Le périmètre est arrêté par le représentant de l'Etat, sur proposition des 
 <!-- /tableau -->
 
 <!-- p. 411 -->
-<!-- entete-page: — 147 — -->
 
 <!-- tableau id=p411-t116 pages=411-412 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -9053,10 +8647,8 @@ Le périmètre est arrêté par le représentant de l'Etat, sur proposition des 
 <!-- /tableau -->
 
 <!-- p. 412 -->
-<!-- entete-page: — 148 — -->
 
 <!-- p. 413 -->
-<!-- entete-page: — 149 — -->
 
 <!-- tableau id=p413-t116 pages=413 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -9075,7 +8667,6 @@ Le périmètre est arrêté par le représentant de l'Etat, sur proposition des 
 <!-- /tableau -->
 
 <!-- p. 414 -->
-<!-- entete-page: — 150 — -->
 
 <!-- tableau id=p414-t116 pages=414 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -9092,7 +8683,6 @@ Le périmètre est arrêté par le représentant de l'Etat, sur proposition des 
 <!-- /tableau -->
 
 <!-- p. 415 -->
-<!-- entete-page: — 151 — -->
 
 <!-- tableau id=p415-t116 pages=415 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -9104,7 +8694,6 @@ Le périmètre est arrêté par le représentant de l'Etat, sur proposition des 
 <!-- /tableau -->
 
 <!-- p. 416 -->
-<!-- entete-page: — 152 — -->
 
 <!-- tableau id=p416-t116 pages=416 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -9118,7 +8707,6 @@ Le périmètre est arrêté par le représentant de l'Etat, sur proposition des 
 <!-- /tableau -->
 
 <!-- p. 417 -->
-<!-- entete-page: — 153 — -->
 
 <!-- tableau id=p417-t116 pages=417 -->
 | Texte en vigueur | Texte du projet de loi | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -9138,7 +8726,6 @@ Le périmètre est arrêté par le représentant de l'Etat, sur proposition des 
 <!-- /tableau -->
 
 <!-- p. 418 -->
-<!-- entete-page: — 154 — -->
 
 <!-- tableau id=p418-t116 pages=418 -->
 | Texte en vigueur | + |  | Texte du projet de loi |  | Texte adopté par | Propositions |
@@ -9180,7 +8767,6 @@ Le périmètre est arrêté par le représentant de l'Etat, sur proposition des 
 <!-- /tableau -->
 
 <!-- p. 419 -->
-<!-- entete-page: — 155 — -->
 
 <!-- tableau id=p419-t116 pages=419-420 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -9198,10 +8784,8 @@ Le périmètre est arrêté par le représentant de l'Etat, sur proposition des 
 <!-- /tableau -->
 
 <!-- p. 420 -->
-<!-- entete-page: — 156 — -->
 
 <!-- p. 421 -->
-<!-- entete-page: — 157 — -->
 
 <!-- tableau id=p421-t116 pages=421 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par | Texte adopté par | Propositions |
@@ -9229,7 +8813,6 @@ Le périmètre est arrêté par le représentant de l'Etat, sur proposition des 
 <!-- /tableau -->
 
 <!-- p. 422 -->
-<!-- entete-page: — 158 — -->
 
 <!-- tableau id=p422-t116 pages=422 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -9240,7 +8823,6 @@ Le périmètre est arrêté par le représentant de l'Etat, sur proposition des 
 <!-- /tableau -->
 
 <!-- p. 423 -->
-<!-- entete-page: — 159 — -->
 
 <!-- tableau id=p423-t116 pages=423 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -9269,7 +8851,6 @@ Le périmètre est arrêté par le représentant de l'Etat, sur proposition des 
 <!-- /tableau -->
 
 <!-- p. 424 -->
-<!-- entete-page: — 160 — -->
 
 <!-- tableau id=p424-t116 pages=424 -->
 | Texte en vigueur |  | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -9297,7 +8878,6 @@ Le périmètre est arrêté par le représentant de l'Etat, sur proposition des 
 <!-- /tableau -->
 
 <!-- p. 425 -->
-<!-- entete-page: — 161 — -->
 
 <!-- tableau id=p425-t116 pages=425-426 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -9366,10 +8946,8 @@ Le périmètre est arrêté par le représentant de l'Etat, sur proposition des 
 <!-- /tableau -->
 
 <!-- p. 426 -->
-<!-- entete-page: — 162 — -->
 
 <!-- p. 427 -->
-<!-- entete-page: — 163 — -->
 
 <!-- tableau id=p427-t116 pages=427 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -9407,7 +8985,6 @@ Le périmètre est arrêté par le représentant de l'Etat, sur proposition des 
 <!-- /tableau -->
 
 <!-- p. 428 -->
-<!-- entete-page: — 164 — -->
 
 <!-- tableau id=p428-t116 pages=428-429 -->
 |  | Texte en vigueur |  | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -9450,10 +9027,8 @@ Le périmètre est arrêté par le représentant de l'Etat, sur proposition des 
 <!-- /tableau -->
 
 <!-- p. 429 -->
-<!-- entete-page: — 165 — -->
 
 <!-- p. 430 -->
-<!-- entete-page: — 166 — -->
 
 <!-- tableau id=p430-t116 pages=430 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -9482,7 +9057,6 @@ Le périmètre est arrêté par le représentant de l'Etat, sur proposition des 
 <!-- /tableau -->
 
 <!-- p. 431 -->
-<!-- entete-page: — 167 — -->
 
 <!-- tableau id=p431-t116 pages=431 -->
 |  | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -9518,7 +9092,6 @@ Le périmètre est arrêté par le représentant de l'Etat, sur proposition des 
 <!-- /tableau -->
 
 <!-- p. 432 -->
-<!-- entete-page: — 168 — -->
 
 <!-- tableau id=p432-t116 pages=432-433 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -9586,10 +9159,8 @@ Le périmètre est arrêté par le représentant de l'Etat, sur proposition des 
 <!-- /tableau -->
 
 <!-- p. 433 -->
-<!-- entete-page: — 169 — -->
 
 <!-- p. 434 -->
-<!-- entete-page: — 170 — -->
 
 <!-- tableau id=p434-t116 pages=434-435 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -9634,12 +9205,10 @@ Le périmètre est arrêté par le représentant de l'Etat, sur proposition des 
 <!-- /tableau -->
 
 <!-- p. 435 -->
-<!-- entete-page: — 171 — -->
 
 . .  . .  . .  . .  . .  . .  . .  . .  . . .
 
 <!-- p. 436 -->
-<!-- entete-page: — 172 — -->
 
 <!-- tableau id=p436-t116 pages=436 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -9671,7 +9240,6 @@ Lorsque le projet de plan d'occupation des sols est arrêté par l'organe délib
 Le projet de plan d'occupation des sols est rendu public par le maire ou le président de l'établissement public compétent avec en annexe les avis ou les accords des personnes publiques consultées.
 
 <!-- p. 437 -->
-<!-- entete-page: — 173 — -->
 
 <!-- tableau id=p437-t116 pages=437 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -9701,7 +9269,6 @@ Le projet de plan d'occupation des sols est rendu public par le maire ou le pré
 <!-- /tableau -->
 
 <!-- p. 438 -->
-<!-- entete-page: — 174 — -->
 
 <!-- tableau id=p438-t116 pages=438 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -9757,7 +9324,6 @@ Le projet de plan d'occupation des sols est rendu public par le maire ou le pré
 <!-- /tableau -->
 
 <!-- p. 439 -->
-<!-- entete-page: — 175 — -->
 
 <!-- tableau id=p439-t116 pages=439 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -9792,7 +9358,6 @@ Le projet de plan d'occupation des sols est rendu public par le maire ou le pré
 <!-- /tableau -->
 
 <!-- p. 440 -->
-<!-- entete-page: — 176 — -->
 
 <!-- tableau id=p440-t116 pages=440 -->
 |  | Texte en vigueur |  | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -9831,7 +9396,6 @@ Le projet de plan d'occupation des sols est rendu public par le maire ou le pré
 <!-- /tableau -->
 
 <!-- p. 441 -->
-<!-- entete-page: — 177 — -->
 
 <!-- tableau id=p441-t116 pages=441-446 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -9902,10 +9466,8 @@ Le projet de plan d'occupation des sols est rendu public par le maire ou le pré
 <!-- /tableau -->
 
 <!-- p. 446 -->
-<!-- entete-page: — 182 — -->
 
 <!-- p. 447 -->
-<!-- entete-page: — 183 — -->
 
 <!-- tableau id=p447-t116 pages=447 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission | Propositions de la Commission |
@@ -9937,7 +9499,6 @@ Le projet de plan d'occupation des sols est rendu public par le maire ou le pré
 <!-- /tableau -->
 
 <!-- p. 448 -->
-<!-- entete-page: — 184 — -->
 
 <!-- tableau id=p448-t116 pages=448 -->
 | Texte en vigueur | + |  | Texte du projet de loi | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -9962,7 +9523,6 @@ Le projet de plan d'occupation des sols est rendu public par le maire ou le pré
 <!-- /tableau -->
 
 <!-- p. 449 -->
-<!-- entete-page: — 185 — -->
 
 <!-- tableau id=p449-t116 pages=449 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -10009,7 +9569,6 @@ Le projet de plan d'occupation des sols est rendu public par le maire ou le pré
 <!-- /tableau -->
 
 <!-- p. 450 -->
-<!-- entete-page: — 186 — -->
 
 <!-- tableau id=p450-t116 pages=450 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -10030,7 +9589,6 @@ Le projet de plan d'occupation des sols est rendu public par le maire ou le pré
 <!-- /tableau -->
 
 <!-- p. 451 -->
-<!-- entete-page: — 187 — -->
 
 <!-- tableau id=p451-t116 pages=451-452 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -10047,10 +9605,8 @@ Le projet de plan d'occupation des sols est rendu public par le maire ou le pré
 <!-- /tableau -->
 
 <!-- p. 452 -->
-<!-- entete-page: — 188 — -->
 
 <!-- p. 453 -->
-<!-- entete-page: — 189 — -->
 
 <!-- tableau id=p453-t116 pages=453 -->
 | Texte en vigueur | Texte du projet de loi | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -10069,7 +9625,6 @@ Le projet de plan d'occupation des sols est rendu public par le maire ou le pré
 <!-- /tableau -->
 
 <!-- p. 454 -->
-<!-- entete-page: — 190 — -->
 
 <!-- tableau id=p454-t116 pages=454 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -10091,7 +9646,6 @@ Le projet de plan d'occupation des sols est rendu public par le maire ou le pré
 <!-- /tableau -->
 
 <!-- p. 455 -->
-<!-- entete-page: — 191 — -->
 
 <!-- tableau id=p455-t116 pages=455 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -10114,7 +9668,6 @@ Le projet de plan d'occupation des sols est rendu public par le maire ou le pré
 <!-- /tableau -->
 
 <!-- p. 456 -->
-<!-- entete-page: — 192 — -->
 
 <!-- tableau id=p456-t116 pages=456 -->
 | Texte en vigueur | Texte du projet de loi | Texte du projet de loi | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission | Propositions de la Commission |
@@ -10137,7 +9690,6 @@ Le projet de plan d'occupation des sols est rendu public par le maire ou le pré
 <!-- /tableau -->
 
 <!-- p. 457 -->
-<!-- entete-page: — 193 — -->
 
 <!-- tableau id=p457-t116 pages=457 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -10163,7 +9715,6 @@ Le projet de plan d'occupation des sols est rendu public par le maire ou le pré
 <!-- /tableau -->
 
 <!-- p. 458 -->
-<!-- entete-page: — 194 — -->
 
 <!-- tableau id=p458-t116 pages=458-459 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -10217,10 +9768,8 @@ Le projet de plan d'occupation des sols est rendu public par le maire ou le pré
 <!-- /tableau -->
 
 <!-- p. 459 -->
-<!-- entete-page: — 195 — -->
 
 <!-- p. 460 -->
-<!-- entete-page: — 196 — -->
 
 <!-- tableau id=p460-t116 pages=460 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -10243,7 +9792,6 @@ Le projet de plan d'occupation des sols est rendu public par le maire ou le pré
 <!-- /tableau -->
 
 <!-- p. 461 -->
-<!-- entete-page: — 197 — -->
 
 <!-- tableau id=p461-t116 pages=461 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -10280,7 +9828,6 @@ Le projet de plan d'occupation des sols est rendu public par le maire ou le pré
 <!-- /tableau -->
 
 <!-- p. 462 -->
-<!-- entete-page: — 198 — -->
 
 <!-- tableau id=p462-t116 pages=462-466 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -10329,10 +9876,8 @@ Le projet de plan d'occupation des sols est rendu public par le maire ou le pré
 <!-- /tableau -->
 
 <!-- p. 466 -->
-<!-- entete-page: — 202 — -->
 
 <!-- p. 467 -->
-<!-- entete-page: — 203 — -->
 
 <!-- tableau id=p467-t116 pages=467 -->
 | Texte en vigueur | Texte du projet de loi | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -10344,7 +9889,6 @@ Le projet de plan d'occupation des sols est rendu public par le maire ou le pré
 <!-- /tableau -->
 
 <!-- p. 468 -->
-<!-- entete-page: — 204 — -->
 
 <!-- tableau id=p468-t116 pages=468 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -10364,7 +9908,6 @@ Le projet de plan d'occupation des sols est rendu public par le maire ou le pré
 <!-- /tableau -->
 
 <!-- p. 469 -->
-<!-- entete-page: — 205 — -->
 
 <!-- tableau id=p469-t116 pages=469-470 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -10399,10 +9942,8 @@ Le projet de plan d'occupation des sols est rendu public par le maire ou le pré
 <!-- /tableau -->
 
 <!-- p. 470 -->
-<!-- entete-page: — 206 — -->
 
 <!-- p. 471 -->
-<!-- entete-page: — 207 — -->
 
 <!-- tableau id=p471-t116 pages=471-472 -->
 | Texte en vigueur | Texte du projet de loi | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -10444,10 +9985,8 @@ Le projet de plan d'occupation des sols est rendu public par le maire ou le pré
 <!-- /tableau -->
 
 <!-- p. 472 -->
-<!-- entete-page: — 208 — -->
 
 <!-- p. 473 -->
-<!-- entete-page: — 209 — -->
 
 <!-- tableau id=p473-t116 pages=473-474 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -10480,10 +10019,8 @@ Le projet de plan d'occupation des sols est rendu public par le maire ou le pré
 <!-- /tableau -->
 
 <!-- p. 474 -->
-<!-- entete-page: — 210 — -->
 
 <!-- p. 475 -->
-<!-- entete-page: — 211 — -->
 
 <!-- tableau id=p475-t116 pages=475 -->
 | Texte en vigueur | + | Texte du projet de loi | Texte adopté par | Texte adopté par | Propositions |
@@ -10509,7 +10046,6 @@ Le projet de plan d'occupation des sols est rendu public par le maire ou le pré
 <!-- /tableau -->
 
 <!-- p. 476 -->
-<!-- entete-page: — 212 — -->
 
 <!-- tableau id=p476-t116 pages=476 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -10533,7 +10069,6 @@ Le projet de plan d'occupation des sols est rendu public par le maire ou le pré
 <!-- /tableau -->
 
 <!-- p. 477 -->
-<!-- entete-page: — 213 — -->
 
 <!-- tableau id=p477-t116 pages=477-478 -->
 | Texte en vigueur | Texte du projet de loi | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission | Propositions de la Commission |
@@ -10583,10 +10118,8 @@ Le projet de plan d'occupation des sols est rendu public par le maire ou le pré
 <!-- /tableau -->
 
 <!-- p. 478 -->
-<!-- entete-page: — 214 — -->
 
 <!-- p. 479 -->
-<!-- entete-page: — 215 — -->
 
 <!-- tableau id=p479-t116 pages=479 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -10618,7 +10151,6 @@ Le projet de plan d'occupation des sols est rendu public par le maire ou le pré
 <!-- /tableau -->
 
 <!-- p. 480 -->
-<!-- entete-page: — 216 — -->
 
 <!-- tableau id=p480-t116 pages=480 -->
 | Texte en vigueur | Texte du projet de loi | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -10638,7 +10170,6 @@ Le projet de plan d'occupation des sols est rendu public par le maire ou le pré
 <!-- /tableau -->
 
 <!-- p. 481 -->
-<!-- entete-page: — 217 — -->
 
 <!-- tableau id=p481-t116 pages=481 -->
 | Texte en vigueur | Texte du projet de loi | Texte du projet de loi | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -10658,7 +10189,6 @@ Le projet de plan d'occupation des sols est rendu public par le maire ou le pré
 <!-- /tableau -->
 
 <!-- p. 482 -->
-<!-- entete-page: — 218 — -->
 
 <!-- tableau id=p482-t116 pages=482 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -10684,7 +10214,6 @@ Le projet de plan d'occupation des sols est rendu public par le maire ou le pré
 <!-- /tableau -->
 
 <!-- p. 483 -->
-<!-- entete-page: — 219 — -->
 
 <!-- tableau id=p483-t116 pages=483 -->
 | Texte en vigueur | Texte du projet de loi | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -10708,7 +10237,6 @@ Le projet de plan d'occupation des sols est rendu public par le maire ou le pré
 <!-- /tableau -->
 
 <!-- p. 484 -->
-<!-- entete-page: — 220 — -->
 
 <!-- tableau id=p484-t116 pages=484 -->
 | Texte en vigueur | Texte du projet de loi | Texte du projet de loi | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -10741,7 +10269,6 @@ Le projet de plan d'occupation des sols est rendu public par le maire ou le pré
 <!-- /tableau -->
 
 <!-- p. 485 -->
-<!-- entete-page: — 221 — -->
 
 <!-- tableau id=p485-t116 pages=485-486 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -10767,14 +10294,12 @@ Le projet de plan d'occupation des sols est rendu public par le maire ou le pré
 <!-- /tableau -->
 
 <!-- p. 486 -->
-<!-- entete-page: — 222 — -->
 
 Elle ne s'applique pas non plus à l'adaptation, la réfection ou l'extension de constructions existantes.
 
 Les dispositions des alinéas précédents ne s'appliquent pas dès lors que les règles concernant ces zones, contenues dans le plan d'occupation des sols, ou dans un document d'urbanisme en tenant lieu, sont justifiées et motivées au regard notamment des nuisances, de la sécurité, de la qualité architecturale, ainsi que de la qualité de l'urbanisme et des paysages.
 
 <!-- p. 487 -->
-<!-- entete-page: — 223 — -->
 
 <!-- tableau id=p487-t116 pages=487-492 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -10866,10 +10391,8 @@ Les dispositions des alinéas précédents ne s'appliquent pas dès lors que les
 <!-- /tableau -->
 
 <!-- p. 492 -->
-<!-- entete-page: — 228 — -->
 
 <!-- p. 493 -->
-<!-- entete-page: — 229 — -->
 
 <!-- tableau id=p493-t116 pages=493 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -10885,7 +10408,6 @@ Les dispositions des alinéas précédents ne s'appliquent pas dès lors que les
 <!-- /tableau -->
 
 <!-- p. 494 -->
-<!-- entete-page: — 230 — -->
 
 <!-- tableau id=p494-t116 pages=494-495 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -10899,10 +10421,8 @@ Les dispositions des alinéas précédents ne s'appliquent pas dès lors que les
 <!-- /tableau -->
 
 <!-- p. 495 -->
-<!-- entete-page: — 231 — -->
 
 <!-- p. 496 -->
-<!-- entete-page: — 232 — -->
 
 <!-- tableau id=p496-t116 pages=496 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -10933,7 +10453,6 @@ Les dispositions des alinéas précédents ne s'appliquent pas dès lors que les
 <!-- /tableau -->
 
 <!-- p. 497 -->
-<!-- entete-page: — 233 — -->
 
 <!-- tableau id=p497-t116 pages=497 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -10947,7 +10466,6 @@ Les dispositions des alinéas précédents ne s'appliquent pas dès lors que les
 <!-- /tableau -->
 
 <!-- p. 498 -->
-<!-- entete-page: — 234 — -->
 
 <!-- tableau id=p498-t116 pages=498 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par | Texte adopté par | Propositions |
@@ -10981,7 +10499,6 @@ Les dispositions des alinéas précédents ne s'appliquent pas dès lors que les
 <!-- /tableau -->
 
 <!-- p. 499 -->
-<!-- entete-page: — 235 — -->
 
 <!-- tableau id=p499-t116 pages=499 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -11008,7 +10525,6 @@ Les dispositions des alinéas précédents ne s'appliquent pas dès lors que les
 <!-- /tableau -->
 
 <!-- p. 500 -->
-<!-- entete-page: — 236 — -->
 
 <!-- tableau id=p500-t128 pages=500 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -11030,7 +10546,6 @@ Les dispositions des alinéas précédents ne s'appliquent pas dès lors que les
 <!-- /tableau -->
 
 <!-- p. 501 -->
-<!-- entete-page: — 237 — -->
 
 (1) TEXTE
 
@@ -11069,7 +10584,6 @@ Art. L. 123-9.– Le propriétaire d'un terrain bâti ou non bâti réservé par
 (Alinéa sans modification)
 
 <!-- p. 502 -->
-<!-- entete-page: — 238 — -->
 
 <!-- tableau id=p502-t116 pages=502 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -11104,7 +10618,6 @@ Art. L. 123-9.– Le propriétaire d'un terrain bâti ou non bâti réservé par
 <!-- /tableau -->
 
 <!-- p. 503 -->
-<!-- entete-page: — 239 — -->
 
 <!-- tableau id=p503-t116 pages=503 -->
 | (1) TEXTE | Texte du projet de loi | Texte | adopté par | adopté par | Propositions | Propositions |
@@ -11126,7 +10639,6 @@ Art. L. 123-9.– Le propriétaire d'un terrain bâti ou non bâti réservé par
 <!-- /tableau -->
 
 <!-- p. 504 -->
-<!-- entete-page: — 240 — -->
 
 <!-- tableau id=p504-t116 pages=504 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par | Texte adopté par | Propositions |
@@ -11157,7 +10669,6 @@ Art. L. 123-9.– Le propriétaire d'un terrain bâti ou non bâti réservé par
 <!-- /tableau -->
 
 <!-- p. 505 -->
-<!-- entete-page: — 241 — -->
 
 <!-- tableau id=p505-t116 pages=505-506 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -11210,10 +10721,8 @@ Art. L. 123-9.– Le propriétaire d'un terrain bâti ou non bâti réservé par
 <!-- /tableau -->
 
 <!-- p. 506 -->
-<!-- entete-page: — 242 — -->
 
 <!-- p. 507 -->
-<!-- entete-page: — 243 — -->
 
 <!-- tableau id=p507-t116 pages=507 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par | Texte adopté par | Propositions | Propositions |
@@ -11248,7 +10757,6 @@ Art. L. 123-9.– Le propriétaire d'un terrain bâti ou non bâti réservé par
 <!-- /tableau -->
 
 <!-- p. 508 -->
-<!-- entete-page: — 244 — -->
 
 <!-- tableau id=p508-t116 pages=508 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par | Propositions | Propositions |
@@ -11280,7 +10788,6 @@ Art. L. 123-9.– Le propriétaire d'un terrain bâti ou non bâti réservé par
 <!-- /tableau -->
 
 <!-- p. 509 -->
-<!-- entete-page: — 245 — -->
 
 <!-- tableau id=p509-t116 pages=509 -->
 | (1) TEXTE | Texte du projet de loi | Texte du projet de loi | Texte du projet de loi | Texte adopté par | Propositions |
@@ -11302,7 +10809,6 @@ Art. L. 123-9.– Le propriétaire d'un terrain bâti ou non bâti réservé par
 <!-- /tableau -->
 
 <!-- p. 510 -->
-<!-- entete-page: — 246 — -->
 
 <!-- tableau id=p510-t116 pages=510 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par | Texte adopté par | Propositions |
@@ -11329,7 +10835,6 @@ Art. L. 123-9.– Le propriétaire d'un terrain bâti ou non bâti réservé par
 <!-- /tableau -->
 
 <!-- p. 511 -->
-<!-- entete-page: — 247 — -->
 
 <!-- tableau id=p511-t116 pages=511-512 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -11365,10 +10870,8 @@ Art. L. 123-9.– Le propriétaire d'un terrain bâti ou non bâti réservé par
 <!-- /tableau -->
 
 <!-- p. 512 -->
-<!-- entete-page: — 248 — -->
 
 <!-- p. 513 -->
-<!-- entete-page: — 249 — -->
 
 <!-- tableau id=p513-t116 pages=513-516 -->
 | (1) TEXTE | Texte du projet de loi | Texte | adopté par | Propositions |
@@ -11463,10 +10966,8 @@ Art. L. 123-9.– Le propriétaire d'un terrain bâti ou non bâti réservé par
 <!-- /tableau -->
 
 <!-- p. 516 -->
-<!-- entete-page: — 252 — -->
 
 <!-- p. 517 -->
-<!-- entete-page: — 253 — -->
 
 <!-- tableau id=p517-t116 pages=517-520 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -11552,10 +11053,8 @@ Art. L. 123-9.– Le propriétaire d'un terrain bâti ou non bâti réservé par
 <!-- /tableau -->
 
 <!-- p. 520 -->
-<!-- entete-page: — 256 — -->
 
 <!-- p. 521 -->
-<!-- entete-page: — 257 — -->
 
 <!-- tableau id=p521-t116 pages=521 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par | Texte adopté par | Propositions |
@@ -11587,7 +11086,6 @@ Art. L. 123-9.– Le propriétaire d'un terrain bâti ou non bâti réservé par
 <!-- /tableau -->
 
 <!-- p. 522 -->
-<!-- entete-page: — 258 — -->
 
 <!-- tableau id=p522-t116 pages=522 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -11611,7 +11109,6 @@ Art. L. 123-9.– Le propriétaire d'un terrain bâti ou non bâti réservé par
 <!-- /tableau -->
 
 <!-- p. 523 -->
-<!-- entete-page: — 259 — -->
 
 <!-- tableau id=p523-t116 pages=523 -->
 | (1) TEXTE | Texte du projet de loi | Texte du projet de loi | Texte adopté par | Propositions |
@@ -11631,7 +11128,6 @@ Art. L. 123-9.– Le propriétaire d'un terrain bâti ou non bâti réservé par
 <!-- /tableau -->
 
 <!-- p. 524 -->
-<!-- entete-page: — 260 — -->
 
 <!-- tableau id=p524-t116 pages=524 -->
 | (1) TEXTE | Texte du projet de loi | Texte du projet de loi | Texte adopté par |  | Propositions |
@@ -11658,7 +11154,6 @@ Art. L. 123-9.– Le propriétaire d'un terrain bâti ou non bâti réservé par
 <!-- /tableau -->
 
 <!-- p. 525 -->
-<!-- entete-page: — 261 — -->
 
 <!-- tableau id=p525-t116 pages=525-534 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -11775,10 +11270,8 @@ Art. L. 123-9.– Le propriétaire d'un terrain bâti ou non bâti réservé par
 <!-- /tableau -->
 
 <!-- p. 534 -->
-<!-- entete-page: — 270 — -->
 
 <!-- p. 535 -->
-<!-- entete-page: — 271 — -->
 
 (1) TEXTE
 
@@ -11817,7 +11310,6 @@ Art. L. 145-7. - I - Les directives territoriales d'aménagement prévues par l'
 ................................. 3° Préciser en fonction des particularités de chaque massif et dans les conditions prévues à l'article L111-1-1 les modalités d'application du paragraphe III de l'article L 145-3 du présent code.
 
 <!-- p. 536 -->
-<!-- entete-page: — 272 — -->
 
 <!-- tableau id=p536-t116 pages=536-537 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -11838,10 +11330,8 @@ Art. L. 145-7. - I - Les directives territoriales d'aménagement prévues par l'
 <!-- /tableau -->
 
 <!-- p. 537 -->
-<!-- entete-page: — 273 — -->
 
 <!-- p. 538 -->
-<!-- entete-page: — 274 — -->
 
 <!-- tableau id=p538-t116 pages=538 -->
 | (1) TEXTE | Texte du projet de loi | Texte du projet de loi | Texte du projet de loi |  | Texte adopté par | Propositions |
@@ -11859,7 +11349,6 @@ Art. L. 145-7. - I - Les directives territoriales d'aménagement prévues par l'
 <!-- /tableau -->
 
 <!-- p. 539 -->
-<!-- entete-page: — 275 — -->
 
 <!-- tableau id=p539-t116 pages=539 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par | Propositions | Propositions |
@@ -11872,7 +11361,6 @@ Art. L. 145-7. - I - Les directives territoriales d'aménagement prévues par l'
 <!-- /tableau -->
 
 <!-- p. 540 -->
-<!-- entete-page: — 276 — -->
 
 (1) TEXTE
 
@@ -11903,7 +11391,6 @@ Lorsque le pétitionnaire ne peut satisfaire lui-même aux obligations imposées
 . ..réalisation.
 
 <!-- p. 541 -->
-<!-- entete-page: — 277 — -->
 
 <!-- tableau id=p541-t116 pages=541-544 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -11985,10 +11472,8 @@ Lorsque le pétitionnaire ne peut satisfaire lui-même aux obligations imposées
 <!-- /tableau -->
 
 <!-- p. 544 -->
-<!-- entete-page: — 280 — -->
 
 <!-- p. 545 -->
-<!-- entete-page: — 281 — -->
 
 <!-- tableau id=p545-t116 pages=545 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par | Propositions | Propositions |
@@ -12003,7 +11488,6 @@ Lorsque le pétitionnaire ne peut satisfaire lui-même aux obligations imposées
 <!-- /tableau -->
 
 <!-- p. 546 -->
-<!-- entete-page: — 282 — -->
 
 <!-- tableau id=p546-t116 pages=546 -->
 | (1) TEXTE | Texte du projet de loi |  | Texte adopté par | Texte adopté par | Propositions |
@@ -12028,7 +11512,6 @@ Lorsque le pétitionnaire ne peut satisfaire lui-même aux obligations imposées
 <!-- /tableau -->
 
 <!-- p. 547 -->
-<!-- entete-page: — 283 — -->
 
 <!-- tableau id=p547-t116 pages=547 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -12042,7 +11525,6 @@ Lorsque le pétitionnaire ne peut satisfaire lui-même aux obligations imposées
 <!-- /tableau -->
 
 <!-- p. 548 -->
-<!-- entete-page: — 284 — -->
 
 <!-- tableau id=p548-t116 pages=548 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par |  | Propositions |  |
@@ -12073,7 +11555,6 @@ Lorsque le pétitionnaire ne peut satisfaire lui-même aux obligations imposées
 <!-- /tableau -->
 
 <!-- p. 549 -->
-<!-- entete-page: — 285 — -->
 
 <!-- tableau id=p549-t116 pages=549 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -12089,7 +11570,6 @@ Lorsque le pétitionnaire ne peut satisfaire lui-même aux obligations imposées
 <!-- /tableau -->
 
 <!-- p. 550 -->
-<!-- entete-page: — 286 — -->
 
 <!-- tableau id=p550-t116 pages=550 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par | Texte adopté par | Propositions |
@@ -12105,7 +11585,6 @@ Lorsque le pétitionnaire ne peut satisfaire lui-même aux obligations imposées
 <!-- /tableau -->
 
 <!-- p. 551 -->
-<!-- entete-page: — 287 — -->
 
 <!-- tableau id=p551-t116 pages=551-558 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -12176,14 +11655,12 @@ Lorsque le pétitionnaire ne peut satisfaire lui-même aux obligations imposées
 <!-- /tableau -->
 
 <!-- p. 558 -->
-<!-- entete-page: — 294 — -->
 
 2° La communauté de villes doit par ailleurs exercer dans les mêmes conditions les compétences relevant d'au moins un des quatre groupes suivants :
 
 a) Protection et mise en valeur de l'environnement, politique du cadre de vie, lutte contre la pollution des eaux et de l'air, lutte contre le bruit, assainissement, collecte, traitement et élimination des déchets dans le cadre des schémas départementaux les concernant lorsqu'ils
 
 <!-- p. 559 -->
-<!-- entete-page: — 295 — -->
 
 <!-- tableau id=p559-t116 pages=559-566 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -12248,10 +11725,8 @@ a) Protection et mise en valeur de l'environnement, politique du cadre de vie, l
 <!-- /tableau -->
 
 <!-- p. 566 -->
-<!-- entete-page: — 302 — -->
 
 <!-- p. 567 -->
-<!-- entete-page: — 303 — -->
 
 <!-- tableau id=p567-t116 pages=567 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par | Texte adopté par | Texte adopté par | Propositions |
@@ -12278,7 +11753,6 @@ a) Protection et mise en valeur de l'environnement, politique du cadre de vie, l
 <!-- /tableau -->
 
 <!-- p. 568 -->
-<!-- entete-page: — 304 — -->
 
 <!-- tableau id=p568-t116 pages=568 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -12297,7 +11771,6 @@ Article additionnel après
 l’article 20 sexies
 
 <!-- p. 569 -->
-<!-- entete-page: — 305 — -->
 
 <!-- tableau id=p569-t116 pages=569 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par |  | Propositions |
@@ -12321,7 +11794,6 @@ l’article 20 sexies
 <!-- /tableau -->
 
 <!-- p. 570 -->
-<!-- entete-page: — 306 — -->
 
 <!-- tableau id=p570-t116 pages=570 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -12344,7 +11816,6 @@ l’article 20 sexies
 <!-- /tableau -->
 
 <!-- p. 571 -->
-<!-- entete-page: — 307 — -->
 
 <!-- tableau id=p571-t116 pages=571-572 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par | Texte adopté par | Texte adopté par | Propositions |
@@ -12380,10 +11851,8 @@ l’article 20 sexies
 <!-- /tableau -->
 
 <!-- p. 572 -->
-<!-- entete-page: — 308 — -->
 
 <!-- p. 573 -->
-<!-- entete-page: — 309 — -->
 
 <!-- tableau id=p573-t116 pages=573 -->
 | (1) TEXTE | Texte du projet de loi | Texte du projet de loi | Texte adopté par | Propositions |
@@ -12404,7 +11873,6 @@ l’article 20 sexies
 <!-- /tableau -->
 
 <!-- p. 574 -->
-<!-- entete-page: — 310 — -->
 
 <!-- tableau id=p574-t116 pages=574 -->
 | ) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -12418,7 +11886,6 @@ l’article 20 sexies
 <!-- /tableau -->
 
 <!-- p. 575 -->
-<!-- entete-page: — 311 — -->
 
 <!-- tableau id=p575-t116 pages=575 -->
 |  | (1) TEXTE | (1) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -12440,7 +11907,6 @@ l’article 20 sexies
 <!-- /tableau -->
 
 <!-- p. 576 -->
-<!-- entete-page: — 312 — -->
 
 <!-- tableau id=p576-t116 pages=576-577 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -12475,10 +11941,8 @@ l’article 20 sexies
 <!-- /tableau -->
 
 <!-- p. 577 -->
-<!-- entete-page: — 313 — -->
 
 <!-- p. 578 -->
-<!-- entete-page: — 314 — -->
 
 <!-- tableau id=p578-t116 pages=578 -->
 | (1) TEXTE | Texte du projet de loi | Texte du projet de loi | Texte du projet de loi | Texte adopté par | Propositions |
@@ -12501,7 +11965,6 @@ l’article 20 sexies
 <!-- /tableau -->
 
 <!-- p. 579 -->
-<!-- entete-page: — 315 — -->
 
 <!-- tableau id=p579-t116 pages=579-582 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -12542,10 +12005,8 @@ l’article 20 sexies
 <!-- /tableau -->
 
 <!-- p. 582 -->
-<!-- entete-page: — 318 — -->
 
 <!-- p. 583 -->
-<!-- entete-page: — 319 — -->
 
 <!-- tableau id=p583-t116 pages=583 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par | Texte adopté par | Texte adopté par | Propositions |
@@ -12580,7 +12041,6 @@ l’article 20 sexies
 <!-- /tableau -->
 
 <!-- p. 584 -->
-<!-- entete-page: — 320 — -->
 
 (1) TEXTE
 
@@ -12621,7 +12081,6 @@ II.- Les articles L. 112-1 à L. 112-6, L. 113-1 et L. 113-2 et les articles L. 
 II.- (Sans modification)
 
 <!-- p. 585 -->
-<!-- entete-page: — 321 — -->
 
 <!-- tableau id=p585-t116 pages=585 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -12650,7 +12109,6 @@ II.- (Sans modification)
 <!-- /tableau -->
 
 <!-- p. 586 -->
-<!-- entete-page: — 322 — -->
 
 <!-- tableau id=p586-t116 pages=586 -->
 |  |  | Art. 1585 D.–. . . . . . | (1) TEXTE › EN VIGUEUR › ___ › Art. 1585 D.–. . . . . . | Texte du projet de loi › ___ › Les 5° et 7° du tableau | Texte du projet de loi › ___ › Les 5° et 7° du tableau | Texte adopté par l’Assemblée nationale › ___ › Les 5°... | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Propositions de la Commission › ___ › Supprimé |
@@ -12668,7 +12126,6 @@ II.- (Sans modification)
 <!-- /tableau -->
 
 <!-- p. 587 -->
-<!-- entete-page: — 323 — -->
 
 (1) TEXTE
 
@@ -12733,7 +12190,6 @@ Supprimé
 .... par deux alinéas ainsi rédigés :
 
 <!-- p. 588 -->
-<!-- entete-page: — 324 — -->
 
 <!-- tableau id=p588-t116 pages=588-590 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -12800,10 +12256,8 @@ Supprimé
 <!-- /tableau -->
 
 <!-- p. 590 -->
-<!-- entete-page: — 326 — -->
 
 <!-- p. 591 -->
-<!-- entete-page: — 327 — -->
 
 (1) TEXTE
 
@@ -12848,7 +12302,6 @@ janvier de la pénultienne année précédente, moins de 20 % des résidences pr
 « Les dispositions du deuxième alinéa ne sont pas applicables lorsque le nombre d’habitants de la communauté a diminué entre les deux derniers recensements de la
 
 <!-- p. 592 -->
-<!-- entete-page: — 328 — -->
 
 <!-- tableau id=p592-t116 pages=592 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -12893,7 +12346,6 @@ janvier de la pénultienne année précédente, moins de 20 % des résidences pr
 <!-- /tableau -->
 
 <!-- p. 593 -->
-<!-- entete-page: — 329 — -->
 
 <!-- tableau id=p593-t116 pages=593 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par | Propositions | Propositions |
@@ -12912,7 +12364,6 @@ janvier de la pénultienne année précédente, moins de 20 % des résidences pr
 <!-- /tableau -->
 
 <!-- p. 594 -->
-<!-- entete-page: — 330 — -->
 
 <!-- tableau id=p594-t116 pages=594-596 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -12970,10 +12421,8 @@ janvier de la pénultienne année précédente, moins de 20 % des résidences pr
 <!-- /tableau -->
 
 <!-- p. 596 -->
-<!-- entete-page: — 332 — -->
 
 <!-- p. 597 -->
-<!-- entete-page: — 333 — -->
 
 <!-- tableau id=p597-t116 pages=597 -->
 |  | (1) TEXTE |  | Texte du projet de loi | Texte du projet de loi | Texte adopté par | Propositions |
@@ -13009,7 +12458,6 @@ janvier de la pénultienne année précédente, moins de 20 % des résidences pr
 <!-- /tableau -->
 
 <!-- p. 598 -->
-<!-- entete-page: — 334 — -->
 
 <!-- tableau id=p598-t116 pages=598-600 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -13075,10 +12523,8 @@ janvier de la pénultienne année précédente, moins de 20 % des résidences pr
 <!-- /tableau -->
 
 <!-- p. 600 -->
-<!-- entete-page: — 336 — -->
 
 <!-- p. 601 -->
-<!-- entete-page: — 337 — -->
 
 <!-- tableau id=p601-t116 pages=601 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté | par | Propositions |
@@ -13100,7 +12546,6 @@ janvier de la pénultienne année précédente, moins de 20 % des résidences pr
 <!-- /tableau -->
 
 <!-- p. 602 -->
-<!-- entete-page: — 338 — -->
 
 <!-- tableau id=p602-t116 pages=602-604 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -13151,10 +12596,8 @@ janvier de la pénultienne année précédente, moins de 20 % des résidences pr
 <!-- /tableau -->
 
 <!-- p. 604 -->
-<!-- entete-page: — 340 — -->
 
 <!-- p. 605 -->
-<!-- entete-page: — 341 — -->
 
 (1) TEXTE
 
@@ -13187,7 +12630,6 @@ ___
 …communes, chacune de ces dernières devant se rapprocher de l’objectif de 20 %. Les communes non soumises au prélèvement prévu au premier alinéa de l’article L. 302-6 ne peuvent se voir imposer la construction de logements sociaux supplémentaires sans leur accord.
 
 <!-- p. 606 -->
-<!-- entete-page: — 342 — -->
 
 <!-- tableau id=p606-t116 pages=606-607 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -13223,10 +12665,8 @@ ___
 <!-- /tableau -->
 
 <!-- p. 607 -->
-<!-- entete-page: — 343 — -->
 
 <!-- p. 608 -->
-<!-- entete-page: — 344 — -->
 
 (1) TEXTE
 
@@ -13265,7 +12705,6 @@ Art. L. 302-8.– Les dispositions de l'article L. 302-7 ne sont pas appli-cable
 ... motivé.
 
 <!-- p. 609 -->
-<!-- entete-page: — 345 — -->
 
 <!-- tableau id=p609-t116 pages=609-610 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -13296,10 +12735,8 @@ Art. L. 302-8.– Les dispositions de l'article L. 302-7 ne sont pas appli-cable
 <!-- /tableau -->
 
 <!-- p. 610 -->
-<!-- entete-page: — 346 — -->
 
 <!-- p. 611 -->
-<!-- entete-page: — 347 — -->
 
 <!-- tableau id=p611-t116 pages=611-612 -->
 | (1) TEXTE | + | Texte du projet de loi | Texte adopté par | Propositions |
@@ -13346,10 +12783,8 @@ Art. L. 302-8.– Les dispositions de l'article L. 302-7 ne sont pas appli-cable
 <!-- /tableau -->
 
 <!-- p. 612 -->
-<!-- entete-page: — 348 — -->
 
 <!-- p. 613 -->
-<!-- entete-page: — 349 — -->
 
 <!-- tableau id=p613-t116 pages=613-614 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -13392,10 +12827,8 @@ Art. L. 302-8.– Les dispositions de l'article L. 302-7 ne sont pas appli-cable
 <!-- /tableau -->
 
 <!-- p. 614 -->
-<!-- entete-page: — 350 — -->
 
 <!-- p. 615 -->
-<!-- entete-page: — 351 — -->
 
 <!-- tableau id=p615-t116 pages=615 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par | Texte adopté par | Propositions |
@@ -13415,7 +12848,6 @@ Art. L. 302-8.– Les dispositions de l'article L. 302-7 ne sont pas appli-cable
 <!-- /tableau -->
 
 <!-- p. 616 -->
-<!-- entete-page: — 352 — -->
 
 <!-- tableau id=p616-t116 pages=616-617 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -13456,10 +12888,8 @@ Art. L. 302-8.– Les dispositions de l'article L. 302-7 ne sont pas appli-cable
 <!-- /tableau -->
 
 <!-- p. 617 -->
-<!-- entete-page: — 353 — -->
 
 <!-- p. 618 -->
-<!-- entete-page: — 354 — -->
 
 <!-- tableau id=p618-t116 pages=618-619 -->
 | (1) | TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -13508,10 +12938,8 @@ Art. L. 302-8.– Les dispositions de l'article L. 302-7 ne sont pas appli-cable
 <!-- /tableau -->
 
 <!-- p. 619 -->
-<!-- entete-page: — 355 — -->
 
 <!-- p. 620 -->
-<!-- entete-page: — 356 — -->
 
 <!-- tableau id=p620-t116 pages=620 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -13529,7 +12957,6 @@ Art. L. 302-8.– Les dispositions de l'article L. 302-7 ne sont pas appli-cable
 <!-- /tableau -->
 
 <!-- p. 621 -->
-<!-- entete-page: — 357 — -->
 
 <!-- tableau id=p621-t116 pages=621 -->
 | (1) TEXTE | Texte du projet de loi | Texte du projet de loi | Texte adopté par | Propositions |
@@ -13547,7 +12974,6 @@ Art. L. 302-8.– Les dispositions de l'article L. 302-7 ne sont pas appli-cable
 <!-- /tableau -->
 
 <!-- p. 622 -->
-<!-- entete-page: — 358 — -->
 
 <!-- tableau id=p622-t116 pages=622-624 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -13588,10 +13014,8 @@ Art. L. 302-8.– Les dispositions de l'article L. 302-7 ne sont pas appli-cable
 <!-- /tableau -->
 
 <!-- p. 624 -->
-<!-- entete-page: — 360 — -->
 
 <!-- p. 625 -->
-<!-- entete-page: — 361 — -->
 
 <!-- tableau id=p625-t116 pages=625 -->
 | (1) TEXTE | Texte du projet de loi | Texte du projet de loi | Texte adopté par | Texte adopté par | Propositions |
@@ -13619,7 +13043,6 @@ Art. L. 302-8.– Les dispositions de l'article L. 302-7 ne sont pas appli-cable
 <!-- /tableau -->
 
 <!-- p. 626 -->
-<!-- entete-page: — 362 — -->
 
 <!-- tableau id=p626-t116 pages=626-627 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -13647,10 +13070,8 @@ Art. L. 302-8.– Les dispositions de l'article L. 302-7 ne sont pas appli-cable
 <!-- /tableau -->
 
 <!-- p. 627 -->
-<!-- entete-page: — 363 — -->
 
 <!-- p. 628 -->
-<!-- entete-page: — 364 — -->
 
 (1) TEXTE
 
@@ -13681,7 +13102,6 @@ Tout locataire peut adresser à l'organisme propriétaire une demande d'acquisit
 Lorsque l'organisme d'habitations à loyer modéré met en vente un logement vacant, il doit l'offrir en priorité à l'ensemble des locataires de logements de l'organisme dans le département par voie d'une publicité dont les modalités sont fixées par décret en Conseil d'Etat. A défaut d'acquéreur prioritaire, le logement peut être offert à toute autre personne physique ou à une collectivité locale ou un groupement de collectivités locales ou un organisme sans but lucratif qui s'engage à mettre ce logement pendant au moins quinze ans à la disposition de personnes défavorisées mentionnées à l'article 1er de la loi n° 90-449 du 31 mai 1990 visant à la mise en uvre du droit au logement et qui est agréé à
 
 <!-- p. 629 -->
-<!-- entete-page: — 365 — -->
 
 <!-- tableau id=p629-t116 pages=629 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -13708,7 +13128,6 @@ Lorsque l'organisme d'habitations à loyer modéré met en vente un logement vac
 <!-- /tableau -->
 
 <!-- p. 630 -->
-<!-- entete-page: — 366 — -->
 
 <!-- tableau id=p630-t116 pages=630 -->
 | (1) TEXTE | Texte du projet de loi | Texte du projet de loi | Texte adopté par | Propositions |
@@ -13744,7 +13163,6 @@ Lorsque l'organisme d'habitations à loyer modéré met en vente un logement vac
 <!-- /tableau -->
 
 <!-- p. 631 -->
-<!-- entete-page: — 367 — -->
 
 <!-- tableau id=p631-t116 pages=631-632 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -13769,10 +13187,8 @@ Lorsque l'organisme d'habitations à loyer modéré met en vente un logement vac
 <!-- /tableau -->
 
 <!-- p. 632 -->
-<!-- entete-page: — 368 — -->
 
 <!-- p. 633 -->
-<!-- entete-page: — 369 — -->
 
 <!-- tableau id=p633-t116 pages=633 -->
 | (1) TEXTE | Texte du projet de loi | Texte | adopté par | adopté par | Propositions |
@@ -13797,7 +13213,6 @@ Lorsque l'organisme d'habitations à loyer modéré met en vente un logement vac
 <!-- /tableau -->
 
 <!-- p. 634 -->
-<!-- entete-page: — 370 — -->
 
 <!-- tableau id=p634-t116 pages=634-635 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -13836,10 +13251,8 @@ Lorsque l'organisme d'habitations à loyer modéré met en vente un logement vac
 <!-- /tableau -->
 
 <!-- p. 635 -->
-<!-- entete-page: — 371 — -->
 
 <!-- p. 636 -->
-<!-- entete-page: — 372 — -->
 
 <!-- tableau id=p636-t116 pages=636 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par | Texte adopté par | Texte adopté par | Propositions |
@@ -13874,7 +13287,6 @@ Lorsque l'organisme d'habitations à loyer modéré met en vente un logement vac
 <!-- /tableau -->
 
 <!-- p. 637 -->
-<!-- entete-page: — 373 — -->
 
 <!-- tableau id=p637-t116 pages=637-639 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -13926,10 +13338,8 @@ Lorsque l'organisme d'habitations à loyer modéré met en vente un logement vac
 <!-- /tableau -->
 
 <!-- p. 639 -->
-<!-- entete-page: — 375 — -->
 
 <!-- p. 640 -->
-<!-- entete-page: — 376 — -->
 
 <!-- tableau id=p640-t116 pages=640 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par | Texte adopté par | Propositions |
@@ -13956,7 +13366,6 @@ Lorsque le contrat définitif est précédé d'un contrat préliminaire, les dis
 L'acte est adressé par lettre recommandée avec demande d'avis de réception à l'acquéreur *conditions de forme*. Le délai de rétractation mentionné au premier alinéa court à compter de la réception de cette lettre par l'acquéreur *point de départ*. Celui-ci peut exercer sa faculté de rétractation avant l'expiration de ce délai par lettre recommandée avec demande d'avis de réception.
 
 <!-- p. 641 -->
-<!-- entete-page: — 377 — -->
 
 <!-- tableau id=p641-t116 pages=641 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -13970,7 +13379,6 @@ L'acte est adressé par lettre recommandée avec demande d'avis de réception à
 <!-- /tableau -->
 
 <!-- p. 642 -->
-<!-- entete-page: — 378 — -->
 
 <!-- tableau id=p642-t116 pages=642 -->
 | (1) TEXTE | Texte du projet de loi | Texte du projet de loi | Texte adopté par | Propositions |
@@ -13991,7 +13399,6 @@ L'acte est adressé par lettre recommandée avec demande d'avis de réception à
 <!-- /tableau -->
 
 <!-- p. 643 -->
-<!-- entete-page: — 379 — -->
 
 <!-- tableau id=p643-t116 pages=643-645 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -14029,10 +13436,8 @@ L'acte est adressé par lettre recommandée avec demande d'avis de réception à
 <!-- /tableau -->
 
 <!-- p. 645 -->
-<!-- entete-page: — 381 — -->
 
 <!-- p. 646 -->
-<!-- entete-page: — 382 — -->
 
 (1) TEXTE
 
@@ -14063,7 +13468,6 @@ Article Ier. - Sont interdites, à peine de nullité : Toute division par appart
 Toute vente ou apport de tels immeubles aux sociétés ayant pour objet l'attribution, par voie de partage total ou partiel, de logements à leurs membres. Jusqu'au 31 décembre 1980 *date* est interdite à peine de nullité toute division par appartements d'immeubles ayant fait l'objet d'une acquisition à titre onéreux, d'un échange ou d'un apport en société, depuis la publication de la présente loi et qui, lors de l'acquisition, de l'échange ou de l'apport en société, comportaient pour le quart au moins de leur superficie totale, des logements loués ou occupés classés dans la catégorie IV pour l'application de la loi du 1er septembre 1948. Cette interdiction ne s'applique pas lorsque l'immeuble a été acquis par une collectivité publique, un organisme d'HLM ou une société d'économie mixte.
 
 <!-- p. 647 -->
-<!-- entete-page: — 383 — -->
 
 <!-- tableau id=p647-t116 pages=647 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -14085,7 +13489,6 @@ Toute vente ou apport de tels immeubles aux sociétés ayant pour objet l'attrib
 <!-- /tableau -->
 
 <!-- p. 648 -->
-<!-- entete-page: — 384 — -->
 
 <!-- tableau id=p648-t116 pages=648 -->
 |  |  | (1) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -14110,7 +13513,6 @@ Toute vente ou apport de tels immeubles aux sociétés ayant pour objet l'attrib
 <!-- /tableau -->
 
 <!-- p. 649 -->
-<!-- entete-page: — 385 — -->
 
 <!-- tableau id=p649-t116 pages=649 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -14137,7 +13539,6 @@ Toute vente ou apport de tels immeubles aux sociétés ayant pour objet l'attrib
 <!-- /tableau -->
 
 <!-- p. 650 -->
-<!-- entete-page: — 386 — -->
 
 <!-- tableau id=p650-t116 pages=650 -->
 | (1) TEXTE |  | Texte du projet de loi | Texte adopté par | Propositions |
@@ -14157,7 +13558,6 @@ Toute vente ou apport de tels immeubles aux sociétés ayant pour objet l'attrib
 <!-- /tableau -->
 
 <!-- p. 651 -->
-<!-- entete-page: — 387 — -->
 
 <!-- tableau id=p651-t116 pages=651 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -14191,7 +13591,6 @@ Toute vente ou apport de tels immeubles aux sociétés ayant pour objet l'attrib
 <!-- /tableau -->
 
 <!-- p. 652 -->
-<!-- entete-page: — 388 — -->
 
 <!-- tableau id=p652-t116 pages=652 -->
 | (1) TEXTE | Texte du projet de loi | Texte du projet de loi | Texte adopté par | Propositions |
@@ -14212,7 +13611,6 @@ Toute vente ou apport de tels immeubles aux sociétés ayant pour objet l'attrib
 <!-- /tableau -->
 
 <!-- p. 653 -->
-<!-- entete-page: — 389 — -->
 
 <!-- tableau id=p653-t116 pages=653-659 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -14319,10 +13717,8 @@ Toute vente ou apport de tels immeubles aux sociétés ayant pour objet l'attrib
 <!-- /tableau -->
 
 <!-- p. 659 -->
-<!-- entete-page: — 395 — -->
 
 <!-- p. 660 -->
-<!-- entete-page: — 396 — -->
 
 <!-- tableau id=p660-t116 pages=660-661 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par | Texte adopté par | Propositions |
@@ -14393,10 +13789,8 @@ Toute vente ou apport de tels immeubles aux sociétés ayant pour objet l'attrib
 <!-- /tableau -->
 
 <!-- p. 661 -->
-<!-- entete-page: — 397 — -->
 
 <!-- p. 662 -->
-<!-- entete-page: — 398 — -->
 
 <!-- tableau id=p662-t116 pages=662-665 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -14440,10 +13834,8 @@ Toute vente ou apport de tels immeubles aux sociétés ayant pour objet l'attrib
 <!-- /tableau -->
 
 <!-- p. 665 -->
-<!-- entete-page: — 401 — -->
 
 <!-- p. 666 -->
-<!-- entete-page: — 402 — -->
 
 <!-- tableau id=p666-t116 pages=666 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par | Texte adopté par |  | Propositions | Propositions |
@@ -14468,7 +13860,6 @@ Toute vente ou apport de tels immeubles aux sociétés ayant pour objet l'attrib
 <!-- /tableau -->
 
 <!-- p. 667 -->
-<!-- entete-page: — 403 — -->
 
 <!-- tableau id=p667-t116 pages=667-670 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -14508,10 +13899,8 @@ Toute vente ou apport de tels immeubles aux sociétés ayant pour objet l'attrib
 <!-- /tableau -->
 
 <!-- p. 670 -->
-<!-- entete-page: — 406 — -->
 
 <!-- p. 671 -->
-<!-- entete-page: — 407 — -->
 
 <!-- tableau id=p671-t116 pages=671 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par |  | Propositions | Propositions | Propositions |
@@ -14541,7 +13930,6 @@ Toute vente ou apport de tels immeubles aux sociétés ayant pour objet l'attrib
 <!-- /tableau -->
 
 <!-- p. 672 -->
-<!-- entete-page: — 408 — -->
 
 <!-- tableau id=p672-t116 pages=672-673 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -14566,10 +13954,8 @@ Toute vente ou apport de tels immeubles aux sociétés ayant pour objet l'attrib
 <!-- /tableau -->
 
 <!-- p. 673 -->
-<!-- entete-page: — 409 — -->
 
 <!-- p. 674 -->
-<!-- entete-page: — 410 — -->
 
 <!-- tableau id=p674-t116 pages=674 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par |  | Propositions |
@@ -14588,7 +13974,6 @@ Toute vente ou apport de tels immeubles aux sociétés ayant pour objet l'attrib
 <!-- /tableau -->
 
 <!-- p. 675 -->
-<!-- entete-page: — 411 — -->
 
 (1) TEXTE
 
@@ -14623,7 +14008,6 @@ Art. L. 615-1.– Le représentant de l’Etat dans le département peut confier
 Le projet de plan est soumis à l’avis du maire de la commune et à l’approbation du représentant de l’Etat dans le département.
 
 <!-- p. 676 -->
-<!-- entete-page: — 412 — -->
 
 <!-- tableau id=p676-t116 pages=676 -->
 | (1) TEXTE |  | Texte du projet de loi | Texte du projet de loi | Texte du projet de loi | Texte adopté par | Propositions |
@@ -14647,7 +14031,6 @@ Le projet de plan est soumis à l’avis du maire de la commune et à l’approb
 <!-- /tableau -->
 
 <!-- p. 677 -->
-<!-- entete-page: — 413 — -->
 
 <!-- tableau id=p677-t116 pages=677-689 -->
 | (1) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -14800,10 +14183,8 @@ Le projet de plan est soumis à l’avis du maire de la commune et à l’approb
 <!-- /tableau -->
 
 <!-- p. 689 -->
-<!-- entete-page: — 425 — -->
 
 <!-- p. 690 -->
-<!-- entete-page: — 426 — -->
 
 <!-- tableau id=p690-t128 pages=690-691 -->
 |  | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -14844,10 +14225,8 @@ Le projet de plan est soumis à l’avis du maire de la commune et à l’approb
 <!-- /tableau -->
 
 <!-- p. 691 -->
-<!-- entete-page: — 427 — -->
 
 <!-- p. 692 -->
-<!-- entete-page: — 428 — -->
 
 <!-- tableau id=p692-t116 pages=692 -->
 | Texte en vigueur › ___ |  | Texte du projet de loi › II.- Il est ajouté, entre le premier et le second alinéas, | Texte du projet de loi › ___ › II.- Il est ajouté, entre le premier et le second un alinéa ainsi | Texte du projet de loi › II.- Il est ajouté, entre le premier et le second un alinéa ainsi | Texte adopté par l’Assemblée nationale › ___ › 2° - Il est inséré, après le premier alinéa, un alinéa ainsi rédigé : | Texte adopté par l’Assemblée nationale › 2° - Il est inséré, après le premier alinéa, un | Propositions de la Commission › ___ |
@@ -14877,7 +14256,6 @@ Le projet de plan est soumis à l’avis du maire de la commune et à l’approb
 <!-- /tableau -->
 
 <!-- p. 693 -->
-<!-- entete-page: — 429 — -->
 
 <!-- tableau id=p693-t116 pages=693 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -14897,7 +14275,6 @@ Le projet de plan est soumis à l’avis du maire de la commune et à l’approb
 <!-- /tableau -->
 
 <!-- p. 694 -->
-<!-- entete-page: — 430 — -->
 
 <!-- tableau id=p694-t116 pages=694-695 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Propositions de la Commission | Propositions de la Commission |
@@ -14941,10 +14318,8 @@ Le projet de plan est soumis à l’avis du maire de la commune et à l’approb
 <!-- /tableau -->
 
 <!-- p. 695 -->
-<!-- entete-page: — 431 — -->
 
 <!-- p. 696 -->
-<!-- entete-page: — 432 — -->
 
 <!-- tableau id=p696-t116 pages=696 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission | Propositions de la Commission |
@@ -14980,7 +14355,6 @@ Le projet de plan est soumis à l’avis du maire de la commune et à l’approb
 <!-- /tableau -->
 
 <!-- p. 697 -->
-<!-- entete-page: — 433 — -->
 
 <!-- tableau id=p697-t116 pages=697 -->
 | Texte en vigueur | + | Texte du projet de loi | Texte adopté par l’Assemblée nationale |  | Propositions de la Commission | Propositions de la Commission | Propositions de la Commission |
@@ -15022,7 +14396,6 @@ Le projet de plan est soumis à l’avis du maire de la commune et à l’approb
 <!-- /tableau -->
 
 <!-- p. 698 -->
-<!-- entete-page: — 434 — -->
 
 <!-- tableau id=p698-t116 pages=698 -->
 | Texte en vigueur | Texte en vigueur | Texte du projet de loi | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -15042,7 +14415,6 @@ Le projet de plan est soumis à l’avis du maire de la commune et à l’approb
 <!-- /tableau -->
 
 <!-- p. 699 -->
-<!-- entete-page: — 435 — -->
 
 <!-- tableau id=p699-t116 pages=699-700 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -15080,10 +14452,8 @@ Le projet de plan est soumis à l’avis du maire de la commune et à l’approb
 <!-- /tableau -->
 
 <!-- p. 700 -->
-<!-- entete-page: — 436 — -->
 
 <!-- p. 701 -->
-<!-- entete-page: — 437 — -->
 
 <!-- tableau id=p701-t116 pages=701-702 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |  |
@@ -15118,10 +14488,8 @@ Le projet de plan est soumis à l’avis du maire de la commune et à l’approb
 <!-- /tableau -->
 
 <!-- p. 702 -->
-<!-- entete-page: — 438 — -->
 
 <!-- p. 703 -->
-<!-- entete-page: — 439 — -->
 
 <!-- tableau id=p703-t116 pages=703 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -15145,7 +14513,6 @@ Eventuellement modifié pour tenir compte des résultats de l'enquête publique,
 Au terme d'une période de cinq ans, le plan fait l'objet d'une évaluation et est révisé le cas échéant.
 
 <!-- p. 704 -->
-<!-- entete-page: — 440 — -->
 
 Texte en vigueur
 
@@ -15180,7 +14547,6 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 « - les autorités compétentes en matière de transport urbain sont asso-ciées à cette élaboration et le projet de plan leur est soumis pour avis dans les conditions prévues au deuxième alinéa de l’article 28-2 ;
 
 <!-- p. 705 -->
-<!-- entete-page: — 441 — -->
 
 <!-- tableau id=p705-t116 pages=705 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -15196,7 +14562,6 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 706 -->
-<!-- entete-page: — 442 — -->
 
 <!-- tableau id=p706-t116 pages=706 -->
 | Texte en vigueur | Texte du projet de loi | Texte du projet de loi | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -15221,7 +14586,6 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 707 -->
-<!-- entete-page: — 443 — -->
 
 <!-- tableau id=p707-t116 pages=707 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -15254,7 +14618,6 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 708 -->
-<!-- entete-page: — 444 — -->
 
 <!-- tableau id=p708-t116 pages=708 -->
 | Texte en vigueur | + |  | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -15278,7 +14641,6 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 709 -->
-<!-- entete-page: — 445 — -->
 
 <!-- tableau id=p709-t116 pages=709 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par | Propositions |
@@ -15294,7 +14656,6 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 710 -->
-<!-- entete-page: — 446 — -->
 
 <!-- tableau id=p710-t116 pages=710 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par |  | Propositions |
@@ -15319,7 +14680,6 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 711 -->
-<!-- entete-page: — 447 — -->
 
 <!-- tableau id=p711-t116 pages=711 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -15355,7 +14715,6 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 712 -->
-<!-- entete-page: — 448 — -->
 
 <!-- tableau id=p712-t116 pages=712 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Propositions de la Commission |  |
@@ -15377,7 +14736,6 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 713 -->
-<!-- entete-page: — 449 — -->
 
 <!-- tableau id=p713-t116 pages=713-714 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -15418,10 +14776,8 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 714 -->
-<!-- entete-page: — 450 — -->
 
 <!-- p. 715 -->
-<!-- entete-page: — 451 — -->
 
 <!-- tableau id=p715-t116 pages=715-716 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -15483,10 +14839,8 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 716 -->
-<!-- entete-page: — 452 — -->
 
 <!-- p. 717 -->
-<!-- entete-page: — 453 — -->
 
 <!-- tableau id=p717-t116 pages=717 -->
 | Texte en vigueur |  | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -15517,7 +14871,6 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 718 -->
-<!-- entete-page: — 454 — -->
 
 <!-- tableau id=p718-t116 pages=718-719 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -15568,10 +14921,8 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 719 -->
-<!-- entete-page: — 455 — -->
 
 <!-- p. 720 -->
-<!-- entete-page: — 456 — -->
 
 <!-- tableau id=p720-t116 pages=720 -->
 | Texte en vigueur | Texte en vigueur | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -15600,7 +14951,6 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 721 -->
-<!-- entete-page: — 457 — -->
 
 <!-- tableau id=p721-t116 pages=721 -->
 |  | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -15624,7 +14974,6 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 722 -->
-<!-- entete-page: — 458 — -->
 
 <!-- tableau id=p722-t116 pages=722 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -15647,7 +14996,6 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 723 -->
-<!-- entete-page: — 459 — -->
 
 <!-- tableau id=p723-t116 pages=723 -->
 | Texte en vigueur | Texte du projet de loi | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -15670,7 +15018,6 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 724 -->
-<!-- entete-page: — 460 — -->
 
 <!-- tableau id=p724-t116 pages=724 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -15693,7 +15040,6 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 725 -->
-<!-- entete-page: — 461 — -->
 
 <!-- tableau id=p725-t116 pages=725 -->
 | Texte en vigueur | Texte du projet de loi | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -15714,7 +15060,6 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 726 -->
-<!-- entete-page: — 462 — -->
 
 <!-- tableau id=p726-t116 pages=726-728 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -15760,10 +15105,8 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 728 -->
-<!-- entete-page: — 464 — -->
 
 <!-- p. 729 -->
-<!-- entete-page: — 465 — -->
 
 <!-- tableau id=p729-t116 pages=729-730 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -15807,10 +15150,8 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 730 -->
-<!-- entete-page: — 466 — -->
 
 <!-- p. 731 -->
-<!-- entete-page: — 467 — -->
 
 <!-- tableau id=p731-t116 pages=731 -->
 | Texte en vigueur | Texte du projet de loi | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -15837,7 +15178,6 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 732 -->
-<!-- entete-page: — 468 — -->
 
 <!-- tableau id=p732-t116 pages=732 -->
 | Texte en vigueur | Texte du projet de loi | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -15858,7 +15198,6 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 733 -->
-<!-- entete-page: — 469 — -->
 
 <!-- tableau id=p733-t116 pages=733 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par |  | Propositions |
@@ -15882,7 +15221,6 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 734 -->
-<!-- entete-page: — 470 — -->
 
 <!-- tableau id=p734-t116 pages=734 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -15898,7 +15236,6 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 735 -->
-<!-- entete-page: — 471 — -->
 
 <!-- tableau id=p735-t116 pages=735 -->
 | Texte en vigueur | Texte du projet de loi | Texte du projet de loi | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission | Propositions de la Commission |
@@ -15928,7 +15265,6 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 736 -->
-<!-- entete-page: — 472 — -->
 
 <!-- tableau id=p736-t116 pages=736 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -15949,7 +15285,6 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 737 -->
-<!-- entete-page: — 473 — -->
 
 <!-- tableau id=p737-t116 pages=737 -->
 |  | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -15973,7 +15308,6 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 738 -->
-<!-- entete-page: — 474 — -->
 
 <!-- tableau id=p738-t116 pages=738 -->
 | Texte en vigueur | Texte du projet de loi | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -16011,7 +15345,6 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 739 -->
-<!-- entete-page: — 475 — -->
 
 <!-- tableau id=p739-t116 pages=739 -->
 | Texte en vigueur |  | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -16048,7 +15381,6 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 740 -->
-<!-- entete-page: — 476 — -->
 
 <!-- tableau id=p740-t116 pages=740 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -16069,7 +15401,6 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 741 -->
-<!-- entete-page: — 477 — -->
 
 <!-- tableau id=p741-t116 pages=741-743 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -16116,10 +15447,8 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 743 -->
-<!-- entete-page: — 479 — -->
 
 <!-- p. 744 -->
-<!-- entete-page: — 480 — -->
 
 <!-- tableau id=p744-t116 pages=744 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -16153,7 +15482,6 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 745 -->
-<!-- entete-page: — 481 — -->
 
 <!-- tableau id=p745-t116 pages=745 -->
 | Texte en vigueur |  | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -16176,7 +15504,6 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 746 -->
-<!-- entete-page: — 482 — -->
 
 <!-- tableau id=p746-t116 pages=746 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par | Propositions | Propositions |
@@ -16200,7 +15527,6 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 747 -->
-<!-- entete-page: — 483 — -->
 
 <!-- tableau id=p747-t116 pages=747 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -16218,7 +15544,6 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 748 -->
-<!-- entete-page: — 484 — -->
 
 <!-- tableau id=p748-t116 pages=748 -->
 |  | Texte en vigueur | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -16235,7 +15560,6 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 749 -->
-<!-- entete-page: — 485 — -->
 
 <!-- tableau id=p749-t116 pages=749 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -16260,7 +15584,6 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 750 -->
-<!-- entete-page: — 486 — -->
 
 <!-- tableau id=p750-t116 pages=750 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |  |
@@ -16292,7 +15615,6 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 751 -->
-<!-- entete-page: — 487 — -->
 
 <!-- tableau id=p751-t116 pages=751 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -16310,7 +15632,6 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 752 -->
-<!-- entete-page: — 488 — -->
 
 <!-- tableau id=p752-t116 pages=752 -->
 | Texte en vigueur | + | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -16338,7 +15659,6 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 753 -->
-<!-- entete-page: — 489 — -->
 
 <!-- tableau id=p753-t116 pages=753 -->
 | Texte en vigueur | + |  | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -16366,7 +15686,6 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 754 -->
-<!-- entete-page: — 490 — -->
 
 <!-- tableau id=p754-t116 pages=754-756 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -16439,10 +15758,8 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 756 -->
-<!-- entete-page: — 492 — -->
 
 <!-- p. 757 -->
-<!-- entete-page: — 493 — -->
 
 <!-- tableau id=p757-t116 pages=757 -->
 | Texte en vigueur | Texte du projet de loi | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission | Propositions de la Commission |
@@ -16462,7 +15779,6 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 758 -->
-<!-- entete-page: — 494 — -->
 
 <!-- tableau id=p758-t116 pages=758 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -16494,7 +15810,6 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 759 -->
-<!-- entete-page: — 495 — -->
 
 <!-- tableau id=p759-t116 pages=759 -->
 | Texte en vigueur | Texte du projet de loi | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |  |
@@ -16514,7 +15829,6 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 760 -->
-<!-- entete-page: — 496 — -->
 
 <!-- tableau id=p760-t116 pages=760-761 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -16542,10 +15856,8 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 761 -->
-<!-- entete-page: — 497 — -->
 
 <!-- p. 762 -->
-<!-- entete-page: — 498 — -->
 
 <!-- tableau id=p762-t116 pages=762 -->
 | Texte en vigueur | Texte en vigueur |  | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -16568,7 +15880,6 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 763 -->
-<!-- entete-page: — 499 — -->
 
 <!-- tableau id=p763-t116 pages=763 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -16591,7 +15902,6 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 764 -->
-<!-- entete-page: — 500 — -->
 
 <!-- tableau id=p764-t116 pages=764 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -16610,7 +15920,6 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 765 -->
-<!-- entete-page: — 501 — -->
 
 <!-- tableau id=p765-t116 pages=765 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -16638,7 +15947,6 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 766 -->
-<!-- entete-page: — 502 — -->
 
 <!-- tableau id=p766-t116 pages=766 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -16658,7 +15966,6 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 767 -->
-<!-- entete-page: — 503 — -->
 
 <!-- tableau id=p767-t116 pages=767 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par | Propositions |
@@ -16671,7 +15978,6 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 768 -->
-<!-- entete-page: — 504 — -->
 
 <!-- tableau id=p768-t116 pages=768 -->
 | Texte en vigueur | + | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Propositions de la Commission | Propositions de la Commission |
@@ -16701,7 +16007,6 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 769 -->
-<!-- entete-page: — 505 — -->
 
 <!-- tableau id=p769-t116 pages=769-770 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -16720,10 +16025,8 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 770 -->
-<!-- entete-page: — 506 — -->
 
 <!-- p. 771 -->
-<!-- entete-page: — 507 — -->
 
 <!-- tableau id=p771-t116 pages=771-772 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale |  | Propositions de la Commission |
@@ -16764,10 +16067,8 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 772 -->
-<!-- entete-page: — 508 — -->
 
 <!-- p. 773 -->
-<!-- entete-page: — 509 — -->
 
 <!-- tableau id=p773-t116 pages=773 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par | Texte adopté par | Propositions |
@@ -16797,7 +16098,6 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 774 -->
-<!-- entete-page: — 510 — -->
 
 <!-- tableau id=p774-t116 pages=774 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Propositions de la Commission | Propositions de la Commission |
@@ -16814,7 +16114,6 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 775 -->
-<!-- entete-page: — 511 — -->
 
 <!-- tableau id=p775-t116 pages=775 -->
 | Texte en vigueur | Texte du projet de loi | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -16826,7 +16125,6 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 776 -->
-<!-- entete-page: — 512 — -->
 
 <!-- tableau id=p776-t116 pages=776 -->
 | Texte | en vigueur | en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -16844,7 +16142,6 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 777 -->
-<!-- entete-page: — 513 — -->
 
 <!-- tableau id=p777-t116 pages=777-781 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -16902,10 +16199,8 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 781 -->
-<!-- entete-page: — 517 — -->
 
 <!-- p. 782 -->
-<!-- entete-page: — 518 — -->
 
 <!-- tableau id=p782-t116 pages=782 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |  |
@@ -16929,7 +16224,6 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 783 -->
-<!-- entete-page: — 519 — -->
 
 <!-- tableau id=p783-t116 pages=783-784 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -16967,10 +16261,8 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 784 -->
-<!-- entete-page: — 520 — -->
 
 <!-- p. 785 -->
-<!-- entete-page: — 521 — -->
 
 <!-- tableau id=p785-t128 pages=785 -->
 | (2) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -17001,7 +16293,6 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 786 -->
-<!-- entete-page: — 522 — -->
 
 <!-- tableau id=p786-t116 pages=786 -->
 |  | (2) TEXTE | Texte du projet de loi | Texte adopté par |  | Propositions |
@@ -17028,7 +16319,6 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 787 -->
-<!-- entete-page: — 523 — -->
 
 <!-- tableau id=p787-t116 pages=787 -->
 | (2) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -17055,7 +16345,6 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 <!-- /tableau -->
 
 <!-- p. 788 -->
-<!-- entete-page: — 524 — -->
 
 <!-- tableau id=p788-t116 pages=788 -->
 | (2) TEXTE | Texte du projet de loi | Texte du projet de loi | Texte adopté par | Propositions |
@@ -17073,7 +16362,6 @@ Il est inséré, après l’article 28-2 de la loi n° 82-1153 du 30 décembre 1
 La radiation de l'hypothèque est effectuée sur mainlevée selon le cas, de l'autorité administrative, ou du représentant légal de l'établissement prêteur.
 
 <!-- p. 789 -->
-<!-- entete-page: — 525 — -->
 
 (2) TEXTE
 
@@ -17098,7 +16386,6 @@ La caisse de garantie du logement social est subrogée, à compter du 1er janvie
 Lorsque le fonds de garanti géré par la caisse de garantie du logement social apporte sa garantie aux opérations de construction ou d'acquisition et d'amélioration réalisées par les organismes d'habitations à loyer modéré ou les sociétés d'économie mixte en application du 3° de l'article L. 351-2, il peut demander que soit inscrite à son profit une hypothèque légale qui s'étend aux biens immobiliers acquis ou édifiés à l'aide de prêts qu'il a garantis.
 
 <!-- p. 790 -->
-<!-- entete-page: — 526 — -->
 
 <!-- tableau id=p790-t116 pages=790 -->
 | (2) TEXTE | Texte du projet de loi | Texte adopté par |  | Propositions |
@@ -17121,7 +16408,6 @@ Lorsque le fonds de garanti géré par la caisse de garantie du logement social 
 <!-- /tableau -->
 
 <!-- p. 791 -->
-<!-- entete-page: — 527 — -->
 
 <!-- tableau id=p791-t116 pages=791 -->
 | (2) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -17147,7 +16433,6 @@ Lorsque le fonds de garanti géré par la caisse de garantie du logement social 
 <!-- /tableau -->
 
 <!-- p. 792 -->
-<!-- entete-page: — 528 — -->
 
 (2) TEXTE
 
@@ -17176,7 +16461,6 @@ Les organismes mentionnés au chapitre II du titre III, sont soumis au même con
 Il en est de même pour les groupements d'intérêt économique constitués en application de l'ordonnance n° 67-821 du 23 septembre 1967, qui comprennent au moins un organisme d'habitations à loyer modéré parmi leurs membres et pour les personnes privées mandataires d'organismes d'habitations à loyer modéré dans le cadre du contrat de promotion immobilière prévu au livre II, titre II, du présent code relatif à la promotion immobilière.
 
 <!-- p. 793 -->
-<!-- entete-page: — 529 — -->
 
 <!-- tableau id=p793-t116 pages=793-794 -->
 | (2) TEXTE | Texte du projet de loi | Texte adopté par |  | Propositions |
@@ -17199,10 +16483,8 @@ Il en est de même pour les groupements d'intérêt économique constitués en a
 <!-- /tableau -->
 
 <!-- p. 794 -->
-<!-- entete-page: — 530 — -->
 
 <!-- p. 795 -->
-<!-- entete-page: — 531 — -->
 
 <!-- tableau id=p795-t116 pages=795 -->
 |  | (2) TEXTE | Texte du projet de loi | Texte adopté par |  | Propositions |
@@ -17230,7 +16512,6 @@ Il en est de même pour les groupements d'intérêt économique constitués en a
 <!-- /tableau -->
 
 <!-- p. 796 -->
-<!-- entete-page: — 532 — -->
 
 <!-- tableau id=p796-t116 pages=796 -->
 |  |  |  | (2) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -17250,7 +16531,6 @@ Il en est de même pour les groupements d'intérêt économique constitués en a
 <!-- /tableau -->
 
 <!-- p. 797 -->
-<!-- entete-page: — 533 — -->
 
 <!-- tableau id=p797-t116 pages=797 -->
 | ) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -17281,7 +16561,6 @@ Il en est de même pour les groupements d'intérêt économique constitués en a
 <!-- /tableau -->
 
 <!-- p. 798 -->
-<!-- entete-page: — 534 — -->
 
 <!-- tableau id=p798-t116 pages=798 -->
 | (2) TEXTE | Texte du projet de loi | Texte adopté par |  | Propositions |
@@ -17294,7 +16573,6 @@ Il en est de même pour les groupements d'intérêt économique constitués en a
 <!-- /tableau -->
 
 <!-- p. 799 -->
-<!-- entete-page: — 535 — -->
 
 <!-- tableau id=p799-t116 pages=799-801 -->
 | (2) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -17358,10 +16636,8 @@ Il en est de même pour les groupements d'intérêt économique constitués en a
 <!-- /tableau -->
 
 <!-- p. 801 -->
-<!-- entete-page: — 537 — -->
 
 <!-- p. 802 -->
-<!-- entete-page: — 538 — -->
 
 <!-- tableau id=p802-t116 pages=802 -->
 | (2) TEXTE | Texte du projet de loi |  | Texte adopté par | Texte adopté par | Propositions |
@@ -17376,7 +16652,6 @@ Il en est de même pour les groupements d'intérêt économique constitués en a
 <!-- /tableau -->
 
 <!-- p. 803 -->
-<!-- entete-page: — 539 — -->
 
 <!-- tableau id=p803-t116 pages=803 -->
 | (2) TEXTE | Texte du projet de loi | Texte adopté par |  | Propositions |
@@ -17403,7 +16678,6 @@ Il en est de même pour les groupements d'intérêt économique constitués en a
 <!-- /tableau -->
 
 <!-- p. 804 -->
-<!-- entete-page: — 540 — -->
 
 <!-- tableau id=p804-t116 pages=804 -->
 | (2) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -17426,7 +16700,6 @@ Il en est de même pour les groupements d'intérêt économique constitués en a
 <!-- /tableau -->
 
 <!-- p. 805 -->
-<!-- entete-page: — 541 — -->
 
 <!-- tableau id=p805-t116 pages=805 -->
 | (2) TEXTE | Texte du projet de loi | Texte adopté par |  | Propositions |
@@ -17448,7 +16721,6 @@ Il en est de même pour les groupements d'intérêt économique constitués en a
 <!-- /tableau -->
 
 <!-- p. 806 -->
-<!-- entete-page: — 542 — -->
 
 <!-- tableau id=p806-t116 pages=806-807 -->
 | (2) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -17477,10 +16749,8 @@ Il en est de même pour les groupements d'intérêt économique constitués en a
 <!-- /tableau -->
 
 <!-- p. 807 -->
-<!-- entete-page: — 543 — -->
 
 <!-- p. 808 -->
-<!-- entete-page: — 544 — -->
 
 <!-- tableau id=p808-t116 pages=808 -->
 | (2) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |  |
@@ -17502,7 +16772,6 @@ Elles ne sont pas non plus obligatoires lorsque la personne qui s'oblige envers 
 Les sociétés des chapitres Ier, II et III du titre précédent qui, lors de l'achat d'une fraction de terrain sur lequel elles construiront, s'obligent à l'égard du vendeur, lequel conserve le surplus du terrain, à faire édifier pour son compte les immeubles correspondant audit surplus et à assumer la charge de leur coût ne sont pas tenues de passer un contrat de promotion avec ledit vendeur.
 
 <!-- p. 809 -->
-<!-- entete-page: — 545 — -->
 
 <!-- tableau id=p809-t116 pages=809 -->
 | (2) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -17535,7 +16804,6 @@ Les sociétés des chapitres Ier, II et III du titre précédent qui, lors de l'
 <!-- /tableau -->
 
 <!-- p. 810 -->
-<!-- entete-page: — 546 — -->
 
 (2) TEXTE
 
@@ -17594,7 +16862,6 @@ II.- Il est créé un article L. 472-1-5 ainsi rédigé :
 TITRE VIII
 
 <!-- p. 811 -->
-<!-- entete-page: — 547 — -->
 
 <!-- tableau id=p811-t116 pages=811 -->
 | (2) TEXTE | Texte du projet de loi | Texte adopté par |  | Propositions |
@@ -17622,7 +16889,6 @@ TITRE VIII
 <!-- /tableau -->
 
 <!-- p. 812 -->
-<!-- entete-page: — 548 — -->
 
 <!-- tableau id=p812-t116 pages=812 -->
 | (2) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -17644,7 +16910,6 @@ TITRE VIII
 <!-- /tableau -->
 
 <!-- p. 813 -->
-<!-- entete-page: — 549 — -->
 
 (2) TEXTE
 
@@ -17667,7 +16932,6 @@ ___
 II.– Le tarif de la contribution est fixé par logement à : 2 500 F pour les logements situés à Paris et dans les communes limitrophes ; 2 100 F pour les logements situés dans les autres communes de l'agglomération de Paris, les communes des zones d'urbanisation et des villes nouvelles de la région d'Ile-de-France ; 1 700 F pour les logements situés dans le reste de la région d'Ile-de-France, les agglomérations et commu-nautés urbaines de plus de 100 000 habitants, les zones d'urbanisation et les villes nouvelles hors de la région d'Ile-de-France ; 400 F pour les logements situés dans les départements d'outre-mer et sur le reste du territoire national. Le tarif de la contribution est majoré de 50 % pour les logements occupés au 1er janvier de l'année d'imposition lorsque les revenus nets imposables au titre de l'avant-dernière année précédant l'année d'imposition de l'ensemble des personnes vivant au foyer excèdent de plus de 60 % les plafonds visés au I. Lorsque ces revenus excèdent de plus de 80 % les plafonds visés au I, le tarif de la contribution est majoré de 100 %.
 
 <!-- p. 814 -->
-<!-- entete-page: — 550 — -->
 
 (2) TEXTE
 
@@ -17690,7 +16954,6 @@ ___
 III.– Les bailleurs sont tenus de demander chaque année avant le 28 février, aux locataires de logements mentionnés au I, les avis d'imposition à l'impôt sur le revenu de l'ensemble des personnes vivant au foyer et les renseignements permettant de déterminer si les ressources du locataire cumulées avec celles des autres personnes vivant au foyer excèdent le plafond de ressources d'au moins 40 % et, le cas échéant, de calculer l'importance du dépassement du plafond de ressources. Le locataire est tenu de répondre à leur demande dans le délai d'un mois. (Les bailleurs ne sont tenus de présenter cette demande ni aux locataires bénéficiant de l'aide person-nalisée au logement mentionnée à l'article L. 351-1 du code de la construction et de l'habitation, ni aux locataires bénéficiant de l'allocation de logement prévue à l'article L. 542-1 du code de la sécurité sociale ou de l'allocation de logement prévue à l'article L. 831-1 du même code). Faute d'avoir demandé dans les délais les renseignements visés au premier alinéa, les bailleurs acquittent la contribution au tarif majoré de 100 %. Lorsque la demande de renseignements a été adres-sée dans les délais au locataire mais que ce dernier n'y a pas répondu, le bailleur acquitte la contribution au tarif normal à titre de provision.
 
 <!-- p. 815 -->
-<!-- entete-page: — 551 — -->
 
 <!-- tableau id=p815-t116 pages=815 -->
 |  | (2) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -17708,7 +16971,6 @@ III.– Les bailleurs sont tenus de demander chaque année avant le 28 février,
 <!-- /tableau -->
 
 <!-- p. 816 -->
-<!-- entete-page: — 552 — -->
 
 (2) TEXTE
 
@@ -17737,7 +16999,6 @@ V.– Un décret fixe les conditions d'application du présent article, notammen
 .
 
 <!-- p. 817 -->
-<!-- entete-page: — 553 — -->
 
 <!-- tableau id=p817-t116 pages=817 -->
 | (2) TEXTE | Texte du projet de loi |  | Texte adopté par | Propositions |
@@ -17760,7 +17021,6 @@ V.– Un décret fixe les conditions d'application du présent article, notammen
 <!-- /tableau -->
 
 <!-- p. 818 -->
-<!-- entete-page: — 554 — -->
 
 <!-- tableau id=p818-t116 pages=818 -->
 | (2) TEXTE | Texte du projet de loi | Texte du projet de loi | Texte adopté par | Propositions |  |
@@ -17782,7 +17042,6 @@ Le montant de cette redevance ne peut toutefois excéder 0,15 p 100 des capitaux
 Le produit de cette redevance, perçu par la caisse de prêts aux organismes d'habitations à loyer modéré jusqu'au 31 décembre 1985 et par la caisse de garantie du logement social à compter du 1er janvier 1986, est destiné à couvrir les dépenses du contrôle prévu à l'article L 451-1, les frais d'administration desdites caisses ainsi que ceux de la caisse des dépôts et consignations pour la gestion des prêts consentis en application du 3° de l'article L 451-1 et les frais de liquidation des organismes défaillants.
 
 <!-- p. 819 -->
-<!-- entete-page: — 555 — -->
 
 (2) TEXTE
 
@@ -17807,7 +17066,6 @@ Une fraction de la redevance est, en outre, affectée au fonds de garantie gér�
 Le produit de cette redevance peut contribuer également aux frais de l'union et des fédérations groupant les organismes d'habitations à loyer modéré, en vue d'assurer leur meilleur fonctionnement, la coordination de leurs activités, leurs investissements pour le développement des actions en faveur du logement social. Les condition et l'importance de cette contribution sont déterminées par décision administrative.
 
 <!-- p. 820 -->
-<!-- entete-page: — 556 — -->
 
 <!-- tableau id=p820-t116 pages=820-821 -->
 | (2) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -17829,10 +17087,8 @@ Le produit de cette redevance peut contribuer également aux frais de l'union et
 <!-- /tableau -->
 
 <!-- p. 821 -->
-<!-- entete-page: — 557 — -->
 
 <!-- p. 822 -->
-<!-- entete-page: — 558 — -->
 
 (2) TEXTE
 
@@ -17857,7 +17113,6 @@ Le produit de cette redevance est destiné à participer à la couverture des fr
 Cette redevance est due également par les sociétés d'économie mixte de construction agréées en application des dispositions de l'article L. 472-1-1 pour les emprunts qu'elles contractent en application du livre IV du présent code.
 
 <!-- p. 823 -->
-<!-- entete-page: — 559 — -->
 
 <!-- tableau id=p823-t116 pages=823-825 -->
 | (2) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -17924,10 +17179,8 @@ Cette redevance est due également par les sociétés d'économie mixte de const
 <!-- /tableau -->
 
 <!-- p. 825 -->
-<!-- entete-page: — 561 — -->
 
 <!-- p. 826 -->
-<!-- entete-page: — 562 — -->
 
 <!-- tableau id=p826-t116 pages=826 -->
 | (2) TEXTE | Texte du projet de loi | Texte adopté par |  | Propositions |
@@ -17943,7 +17196,6 @@ Cette redevance est due également par les sociétés d'économie mixte de const
 <!-- /tableau -->
 
 <!-- p. 827 -->
-<!-- entete-page: — 563 — -->
 
 <!-- tableau id=p827-t116 pages=827 -->
 | (2) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -17967,7 +17219,6 @@ Cette redevance est due également par les sociétés d'économie mixte de const
 <!-- /tableau -->
 
 <!-- p. 828 -->
-<!-- entete-page: — 564 — -->
 
 <!-- tableau id=p828-t116 pages=828 -->
 | (2) TEXTE |  | Texte du projet de loi | Texte du projet de loi | Texte adopté par | Propositions |
@@ -17992,7 +17243,6 @@ Cette redevance est due également par les sociétés d'économie mixte de const
 <!-- /tableau -->
 
 <!-- p. 829 -->
-<!-- entete-page: — 565 — -->
 
 <!-- tableau id=p829-t116 pages=829 -->
 | (2) TEXTE | Texte du projet de loi | Texte adopté par |  | Propositions |
@@ -18016,7 +17266,6 @@ Cette redevance est due également par les sociétés d'économie mixte de const
 <!-- /tableau -->
 
 <!-- p. 830 -->
-<!-- entete-page: — 566 — -->
 
 <!-- tableau id=p830-t116 pages=830 -->
 |  |  |  | (2) TEXTE | Texte du projet de loi | Texte adopté par | Texte adopté par | Propositions |
@@ -18033,7 +17282,6 @@ Cette redevance est due également par les sociétés d'économie mixte de const
 <!-- /tableau -->
 
 <!-- p. 831 -->
-<!-- entete-page: — 567 — -->
 
 <!-- tableau id=p831-t116 pages=831-832 -->
 | (2) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -18092,7 +17340,6 @@ Cette redevance est due également par les sociétés d'économie mixte de const
 <!-- /tableau -->
 
 <!-- p. 832 -->
-<!-- entete-page: — 568 — -->
 
 rapport.
 
@@ -18101,7 +17348,6 @@ Si, au jour indiqué, le propriétaire n'a point fait cesser le péril et s'il n
 Le tribunal administratif, après avoir entendu les parties dûment convoquées conformément à la loi, statue sur le litige de l'expertise, fixe, s'il y a lieu, le délai pour l'exécution des travaux ou pour la démolition. Il peut autoriser le maire à y faire procéder d'office et aux frais du propriétaire si cette exécution n'a pas eu lieu à l'époque prescrite.
 
 <!-- p. 833 -->
-<!-- entete-page: — 569 — -->
 
 <!-- tableau id=p833-t116 pages=833 -->
 | (2) TEXTE |  | Texte du projet de loi | Texte adopté par | Propositions |
@@ -18121,7 +17367,6 @@ Le tribunal administratif, après avoir entendu les parties dûment convoquées 
 <!-- /tableau -->
 
 <!-- p. 834 -->
-<!-- entete-page: — 570 — -->
 
 <!-- tableau id=p834-t116 pages=834 -->
 |  |  |  | (2) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -18140,7 +17385,6 @@ Le tribunal administratif, après avoir entendu les parties dûment convoquées 
 <!-- /tableau -->
 
 <!-- p. 835 -->
-<!-- entete-page: — 571 — -->
 
 <!-- tableau id=p835-t116 pages=835 -->
 | (2) TEXTE | Texte du projet de loi | Texte adopté par | Texte adopté par | Propositions |
@@ -18182,7 +17426,6 @@ Le tribunal administratif, après avoir entendu les parties dûment convoquées 
 <!-- /tableau -->
 
 <!-- p. 836 -->
-<!-- entete-page: — 572 — -->
 
 <!-- tableau id=p836-t116 pages=836 -->
 | (2) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -18219,7 +17462,6 @@ Le tribunal administratif, après avoir entendu les parties dûment convoquées 
 <!-- /tableau -->
 
 <!-- p. 837 -->
-<!-- entete-page: — 573 — -->
 
 <!-- tableau id=p837-t116 pages=837 -->
 | (2) TEXTE | Texte du projet de loi | Texte adopté par | Texte adopté par | Propositions |
@@ -18241,7 +17483,6 @@ Le tribunal administratif, après avoir entendu les parties dûment convoquées 
 <!-- /tableau -->
 
 <!-- p. 838 -->
-<!-- entete-page: — 574 — -->
 
 <!-- tableau id=p838-t116 pages=838-839 -->
 | (2) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -18269,10 +17510,8 @@ Le tribunal administratif, après avoir entendu les parties dûment convoquées 
 <!-- /tableau -->
 
 <!-- p. 839 -->
-<!-- entete-page: — 575 — -->
 
 <!-- p. 840 -->
-<!-- entete-page: — 576 — -->
 
 <!-- tableau id=p840-t116 pages=840 -->
 | (2) | TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -18300,7 +17539,6 @@ Le tribunal administratif, après avoir entendu les parties dûment convoquées 
 <!-- /tableau -->
 
 <!-- p. 841 -->
-<!-- entete-page: — 577 — -->
 
 <!-- tableau id=p841-t116 pages=841 -->
 | (2) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -18332,7 +17570,6 @@ Le tribunal administratif, après avoir entendu les parties dûment convoquées 
 <!-- /tableau -->
 
 <!-- p. 842 -->
-<!-- entete-page: — 578 — -->
 
 (2) TEXTE
 
@@ -18371,7 +17608,6 @@ Si les mesures prescrites à l'article L. 28 n'ont pas été exécutées dans le
 .
 
 <!-- p. 843 -->
-<!-- entete-page: — 579 — -->
 
 <!-- tableau id=p843-t128 pages=843-849 -->
 | (3) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -18462,10 +17698,8 @@ Si les mesures prescrites à l'article L. 28 n'ont pas été exécutées dans le
 <!-- /tableau -->
 
 <!-- p. 849 -->
-<!-- entete-page: — 585 — -->
 
 <!-- p. 850 -->
-<!-- entete-page: — 586 — -->
 
 <!-- tableau id=p850-t116 pages=850 -->
 | (3) TEXTE | Texte du projet de loi | Texte du projet de loi | Texte du projet de loi | Texte adopté par | Propositions |
@@ -18494,7 +17728,6 @@ Champ d’application du présent titre
 <!-- /tableau -->
 
 <!-- p. 851 -->
-<!-- entete-page: — 587 — -->
 
 <!-- tableau id=p851-t116 pages=851-853 -->
 | (3) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -18548,10 +17781,8 @@ Champ d’application du présent titre
 <!-- /tableau -->
 
 <!-- p. 853 -->
-<!-- entete-page: — 589 — -->
 
 <!-- p. 854 -->
-<!-- entete-page: — 590 — -->
 
 <!-- tableau id=p854-t116 pages=854 -->
 | (3) TEXTE | Texte du projet de loi | Texte du projet de loi | Texte adopté par |  | Propositions |
@@ -18580,7 +17811,6 @@ Champ d’application du présent titre
 <!-- /tableau -->
 
 <!-- p. 855 -->
-<!-- entete-page: — 591 — -->
 
 <!-- tableau id=p855-t116 pages=855 -->
 | (3) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -18592,7 +17822,6 @@ Champ d’application du présent titre
 <!-- /tableau -->
 
 <!-- p. 856 -->
-<!-- entete-page: — 592 — -->
 
 <!-- tableau id=p856-t116 pages=856-857 -->
 | (3) TEXTE | Texte du projet de loi | Texte adopté par |  | Propositions |
@@ -18634,10 +17863,8 @@ Champ d’application du présent titre
 <!-- /tableau -->
 
 <!-- p. 857 -->
-<!-- entete-page: — 593 — -->
 
 <!-- p. 858 -->
-<!-- entete-page: — 594 — -->
 
 <!-- tableau id=p858-t116 pages=858-859 -->
 | (3) TEXTE |  | Texte du projet de loi | Texte adopté par | Texte adopté par | Propositions |
@@ -18671,10 +17898,8 @@ Champ d’application du présent titre
 <!-- /tableau -->
 
 <!-- p. 859 -->
-<!-- entete-page: — 595 — -->
 
 <!-- p. 860 -->
-<!-- entete-page: — 596 — -->
 
 <!-- tableau id=p860-t116 pages=860-861 -->
 | (3) TEXTE | Texte du projet de loi | Texte adopté par | Texte adopté par | Propositions |
@@ -18711,10 +17936,8 @@ Champ d’application du présent titre
 <!-- /tableau -->
 
 <!-- p. 861 -->
-<!-- entete-page: — 597 — -->
 
 <!-- p. 862 -->
-<!-- entete-page: — 598 — -->
 
 <!-- tableau id=p862-t116 pages=862 -->
 | (3) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -18742,7 +17965,6 @@ Champ d’application du présent titre
 <!-- /tableau -->
 
 <!-- p. 863 -->
-<!-- entete-page: — 599 — -->
 
 <!-- tableau id=p863-t116 pages=863-864 -->
 | (3) TEXTE | Texte du projet de loi | Texte adopté par |  | Propositions |
@@ -18797,10 +18019,8 @@ Champ d’application du présent titre
 <!-- /tableau -->
 
 <!-- p. 864 -->
-<!-- entete-page: — 600 — -->
 
 <!-- p. 865 -->
-<!-- entete-page: — 601 — -->
 
 <!-- tableau id=p865-t116 pages=865 -->
 | (3) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -18818,7 +18038,6 @@ Champ d’application du présent titre
 <!-- /tableau -->
 
 <!-- p. 866 -->
-<!-- entete-page: — 602 — -->
 
 <!-- tableau id=p866-t116 pages=866-867 -->
 | (3) TEXTE | Texte du projet de loi | Texte adopté par |  | Propositions |
@@ -18857,10 +18076,8 @@ Champ d’application du présent titre
 <!-- /tableau -->
 
 <!-- p. 867 -->
-<!-- entete-page: — 603 — -->
 
 <!-- p. 868 -->
-<!-- entete-page: — 604 — -->
 
 <!-- tableau id=p868-t116 pages=868 -->
 |  |  |  | (3) TEXTE | Texte du projet de loi | Texte adopté par |  | Propositions |
@@ -18881,7 +18098,6 @@ Champ d’application du présent titre
 <!-- /tableau -->
 
 <!-- p. 869 -->
-<!-- entete-page: — 605 — -->
 
 <!-- tableau id=p869-t116 pages=869 -->
 | (3) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -18898,7 +18114,6 @@ Champ d’application du présent titre
 <!-- /tableau -->
 
 <!-- p. 870 -->
-<!-- entete-page: — 606 — -->
 
 <!-- tableau id=p870-t116 pages=870 -->
 |  | (3) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -18930,7 +18145,6 @@ Champ d’application du présent titre
 <!-- /tableau -->
 
 <!-- p. 871 -->
-<!-- entete-page: — 607 — -->
 
 <!-- tableau id=p871-t116 pages=871-872 -->
 | (3) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -18990,10 +18204,8 @@ Champ d’application du présent titre
 <!-- /tableau -->
 
 <!-- p. 872 -->
-<!-- entete-page: — 608 — -->
 
 <!-- p. 873 -->
-<!-- entete-page: — 609 — -->
 
 <!-- tableau id=p873-t116 pages=873 -->
 |  | (3) TEXTE | (3) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -19017,7 +18229,6 @@ Champ d’application du présent titre
 <!-- /tableau -->
 
 <!-- p. 874 -->
-<!-- entete-page: — 610 — -->
 
 <!-- tableau id=p874-t116 pages=874 -->
 |  |  |  | (3) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -19036,7 +18247,6 @@ Champ d’application du présent titre
 <!-- /tableau -->
 
 <!-- p. 875 -->
-<!-- entete-page: — 611 — -->
 
 <!-- tableau id=p875-t116 pages=875-882 -->
 | (3) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -19147,10 +18357,8 @@ Champ d’application du présent titre
 <!-- /tableau -->
 
 <!-- p. 882 -->
-<!-- entete-page: — 618 — -->
 
 <!-- p. 883 -->
-<!-- entete-page: — 619 — -->
 
 <!-- tableau id=p883-t116 pages=883 -->
 | (3) TEXTE › EN VIGUEUR › ___ | VIGUEUR | Texte du projet de loi › ___ | Texte adopté par l’Assemblée nationale › ___ › 3° Le sixième alinéa de l’article L. 553-4 est ainsi | Propositions de la Commission › ___ |
@@ -19175,7 +18383,6 @@ Champ d’application du présent titre
 <!-- /tableau -->
 
 <!-- p. 884 -->
-<!-- entete-page: — 620 — -->
 
 <!-- tableau id=p884-t116 pages=884-885 -->
 | (3) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -19234,10 +18441,8 @@ Champ d’application du présent titre
 <!-- /tableau -->
 
 <!-- p. 885 -->
-<!-- entete-page: — 621 — -->
 
 <!-- p. 886 -->
-<!-- entete-page: — 622 — -->
 
 <!-- tableau id=p886-t116 pages=886 -->
 | (3) TEXTE | Texte du projet de loi | Texte du projet de loi | Texte | adopté par | Propositions |
@@ -19266,7 +18471,6 @@ Champ d’application du présent titre
 <!-- /tableau -->
 
 <!-- p. 887 -->
-<!-- entete-page: — 623 — -->
 
 <!-- tableau id=p887-t116 pages=887-894 -->
 | (3) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -19386,10 +18590,8 @@ Champ d’application du présent titre
 <!-- /tableau -->
 
 <!-- p. 894 -->
-<!-- entete-page: — 630 — -->
 
 <!-- p. 895 -->
-<!-- entete-page: — 631 — -->
 
 <!-- tableau id=p895-t116 pages=895 -->
 |  |  |  | (3) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -19405,7 +18607,6 @@ Champ d’application du présent titre
 <!-- /tableau -->
 
 <!-- p. 896 -->
-<!-- entete-page: — 632 — -->
 
 <!-- tableau id=p896-t116 pages=896-897 -->
 | (3) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -19451,10 +18652,8 @@ Champ d’application du présent titre
 <!-- /tableau -->
 
 <!-- p. 897 -->
-<!-- entete-page: — 633 — -->
 
 <!-- p. 898 -->
-<!-- entete-page: — 634 — -->
 
 <!-- tableau id=p898-t116 pages=898-899 -->
 | (3) TEXTE | Texte du projet de loi | Texte adopté par | Propositions | Propositions |
@@ -19508,10 +18707,8 @@ Champ d’application du présent titre
 <!-- /tableau -->
 
 <!-- p. 899 -->
-<!-- entete-page: — 635 — -->
 
 <!-- p. 900 -->
-<!-- entete-page: — 636 — -->
 
 <!-- tableau id=p900-t116 pages=900-903 -->
 | (3) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -19592,10 +18789,8 @@ Champ d’application du présent titre
 <!-- /tableau -->
 
 <!-- p. 903 -->
-<!-- entete-page: — 639 — -->
 
 <!-- p. 904 -->
-<!-- entete-page: — 640 — -->
 
 <!-- tableau id=p904-t116 pages=904 -->
 | (3) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |  |
@@ -19610,7 +18805,6 @@ Champ d’application du présent titre
 <!-- /tableau -->
 
 <!-- p. 905 -->
-<!-- entete-page: — 641 — -->
 
 <!-- tableau id=p905-t116 pages=905 -->
 |  |  |  | (3) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -19639,7 +18833,6 @@ Champ d’application du présent titre
 <!-- /tableau -->
 
 <!-- p. 906 -->
-<!-- entete-page: — 642 — -->
 
 <!-- tableau id=p906-t116 pages=906 -->
 | (3) TEXTE | Texte du projet de loi | Texte adopté par |  | Propositions |
@@ -19660,7 +18853,6 @@ Champ d’application du présent titre
 <!-- /tableau -->
 
 <!-- p. 907 -->
-<!-- entete-page: — 643 — -->
 
 <!-- tableau id=p907-t116 pages=907 -->
 | (3) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -19685,7 +18877,6 @@ Champ d’application du présent titre
 <!-- /tableau -->
 
 <!-- p. 908 -->
-<!-- entete-page: — 644 — -->
 
 <!-- tableau id=p908-t116 pages=908 -->
 | (3) TEXTE | Texte du projet de loi | Texte adopté par |  | Propositions |
@@ -19707,7 +18898,6 @@ Champ d’application du présent titre
 <!-- /tableau -->
 
 <!-- p. 909 -->
-<!-- entete-page: — 645 — -->
 
 <!-- tableau id=p909-t116 pages=909 -->
 | (3) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -19728,7 +18918,6 @@ Champ d’application du présent titre
 <!-- /tableau -->
 
 <!-- p. 910 -->
-<!-- entete-page: — 646 — -->
 
 <!-- tableau id=p910-t116 pages=910-911 -->
 | (3) TEXTE | Texte du projet de loi | Texte adopté par | Propositions | Propositions |
@@ -19763,10 +18952,8 @@ Champ d’application du présent titre
 <!-- /tableau -->
 
 <!-- p. 911 -->
-<!-- entete-page: — 647 — -->
 
 <!-- p. 912 -->
-<!-- entete-page: — 648 — -->
 
 <!-- tableau id=p912-t116 pages=912 -->
 | (3) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -19781,7 +18968,6 @@ Champ d’application du présent titre
 <!-- /tableau -->
 
 <!-- p. 913 -->
-<!-- entete-page: — 649 — -->
 
 <!-- tableau id=p913-t116 pages=913-914 -->
 | (3) TEXTE | Texte du projet de loi | Texte adopté par | Texte adopté par | Propositions |
@@ -19822,10 +19008,8 @@ Champ d’application du présent titre
 <!-- /tableau -->
 
 <!-- p. 914 -->
-<!-- entete-page: — 650 — -->
 
 <!-- p. 915 -->
-<!-- entete-page: — 651 — -->
 
 <!-- tableau id=p915-t116 pages=915-925 -->
 | (3) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -19953,12 +19137,10 @@ Champ d’application du présent titre
 <!-- /tableau -->
 
 <!-- p. 925 -->
-<!-- entete-page: — 661 — -->
 
 5° Sur un témoin, une victime ou une partie civile, soit pour l'empêcher de dénoncer les faits, de porter plainte ou de déposer en justice, soit en raison de sa dénonciation, de sa plainte ou de sa déposition.
 
 <!-- p. 926 -->
-<!-- entete-page: — 662 — -->
 
 <!-- tableau id=p926-t116 pages=926 -->
 |  |  | (3) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -19985,7 +19167,6 @@ Champ d’application du présent titre
 <!-- /tableau -->
 
 <!-- p. 927 -->
-<!-- entete-page: — 663 — -->
 
 <!-- tableau id=p927-t116 pages=927 -->
 |  | (3) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -20020,7 +19201,6 @@ Champ d’application du présent titre
 <!-- /tableau -->
 
 <!-- p. 928 -->
-<!-- entete-page: — 664 — -->
 
 <!-- tableau id=p928-t116 pages=928 -->
 | (3) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -20033,7 +19213,6 @@ Champ d’application du présent titre
 <!-- /tableau -->
 
 <!-- p. 929 -->
-<!-- entete-page: — 665 — -->
 
 (3) TEXTE
 
@@ -20062,7 +19241,6 @@ IV.- (Sans modification)
 Les dispositions de l'alinéa précédent sont applicables dans les parties des communes identifiées comme nécessitant une protection particulière en raison de la qualité des sites, des milieux naturels et des paysages.
 
 <!-- p. 930 -->
-<!-- entete-page: — 666 — -->
 
 <!-- tableau id=p930-t116 pages=930 -->
 | (3) TEXTE | Texte du projet | de loi | Texte adopté par | Propositions |
@@ -20085,7 +19263,6 @@ Les dispositions de l'alinéa précédent sont applicables dans les parties des 
 <!-- /tableau -->
 
 <!-- p. 931 -->
-<!-- entete-page: — 667 — -->
 
 <!-- tableau id=p931-t116 pages=931 -->
 | (3) TEXTE | Texte du projet de loi | Texte du projet de loi | Texte du projet de loi | Texte adopté par | Propositions |
@@ -20109,7 +19286,6 @@ Les dispositions de l'alinéa précédent sont applicables dans les parties des 
 <!-- /tableau -->
 
 <!-- p. 932 -->
-<!-- entete-page: — 668 — -->
 
 <!-- tableau id=p932-t116 pages=932-938 -->
 | (3) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -20211,10 +19387,8 @@ Les dispositions de l'alinéa précédent sont applicables dans les parties des 
 <!-- /tableau -->
 
 <!-- p. 938 -->
-<!-- entete-page: — 674 — -->
 
 <!-- p. 939 -->
-<!-- entete-page: — 675 — -->
 
 <!-- tableau id=p939-t116 pages=939 -->
 | (3) TEXTE | Texte du projet de loi | Texte du projet de loi | Texte adopté par | Propositions |
@@ -20241,7 +19415,6 @@ Les dispositions de l'alinéa précédent sont applicables dans les parties des 
 <!-- /tableau -->
 
 <!-- p. 940 -->
-<!-- entete-page: — 676 — -->
 
 <!-- tableau id=p940-t116 pages=940 -->
 | (3) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -20268,7 +19441,6 @@ Les dispositions de l'alinéa précédent sont applicables dans les parties des 
 <!-- /tableau -->
 
 <!-- p. 941 -->
-<!-- entete-page: — 677 — -->
 
 <!-- tableau id=p941-t116 pages=941-942 -->
 | (3) TEXTE | Texte du projet de loi | Texte adopté par | Texte adopté par | Propositions |
@@ -20313,10 +19485,8 @@ Les dispositions de l'alinéa précédent sont applicables dans les parties des 
 <!-- /tableau -->
 
 <!-- p. 942 -->
-<!-- entete-page: — 678 — -->
 
 <!-- p. 943 -->
-<!-- entete-page: — 679 — -->
 
 <!-- tableau id=p943-t116 pages=943 -->
 |  |  |  | (3) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -20343,7 +19513,6 @@ Les dispositions de l'alinéa précédent sont applicables dans les parties des 
 <!-- /tableau -->
 
 <!-- p. 944 -->
-<!-- entete-page: — 680 — -->
 
 <!-- tableau id=p944-t116 pages=944-945 -->
 | (3) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -20388,10 +19557,8 @@ Les dispositions de l'alinéa précédent sont applicables dans les parties des 
 <!-- /tableau -->
 
 <!-- p. 945 -->
-<!-- entete-page: — 681 — -->
 
 <!-- p. 946 -->
-<!-- entete-page: — 682 — -->
 
 <!-- tableau id=p946-t128 pages=946-948 -->
 | (4) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -20462,10 +19629,8 @@ Les dispositions de l'alinéa précédent sont applicables dans les parties des 
 <!-- /tableau -->
 
 <!-- p. 948 -->
-<!-- entete-page: — 684 — -->
 
 <!-- p. 949 -->
-<!-- entete-page: — 685 — -->
 
 <!-- tableau id=p949-t116 pages=949 -->
 |  |  |  | (4) TEXTE | Texte du projet de loi | Texte adopté par | Propositions |
@@ -20478,7 +19643,6 @@ Les dispositions de l'alinéa précédent sont applicables dans les parties des 
 <!-- /tableau -->
 
 <!-- p. 950 -->
-<!-- entete-page: - 686 - -->
 
 ### ANNEXE 1 -
 
@@ -20509,7 +19673,6 @@ Les dispositions de l'alinéa précédent sont applicables dans les parties des 
 - M. Franck Claeys, conseiller technique à l’Agence nationale des élus de la montagne. l Mercredi 8 mars 2000
 
 <!-- p. 951 -->
-<!-- entete-page: - 687 - -->
 
 - M. Olivier Marembaud, Directeur du transport public régional et local à la SNCF ;
 
@@ -20550,7 +19713,6 @@ Les dispositions de l'alinéa précédent sont applicables dans les parties des 
 - M. Gilles Carrez, vice-Président de l’Association des maires de France ;
 
 <!-- p. 952 -->
-<!-- entete-page: - 688 - -->
 
 - M. Jean-Louis Mons, vice-Président de la Fédération nationale des Sociétés d’Economie Mixte ;
 
@@ -20585,7 +19747,6 @@ Les dispositions de l'alinéa précédent sont applicables dans les parties des 
 - M. Desjuzeur, Directeur de l’Union Nationale de la propriété immobilière ;
 
 <!-- p. 953 -->
-<!-- entete-page: - 689 - -->
 
 - M. Samuel Cazenave, chargé de mission à l’Union Nationale de la propriété immobilière ;
 
@@ -20622,7 +19783,6 @@ Les dispositions de l'alinéa précédent sont applicables dans les parties des 
 - M. Philippe Roux, vice-Président de l’union nationale des syndicats français d’architectes ;
 
 <!-- p. 954 -->
-<!-- entete-page: - 690 - -->
 
 - M. Christian Louis-Victor, Président du Conseil national des professions immobilière (CNAPI) et de l’Union nationale des constructeurs de maisons individuelles ;
 
@@ -20659,7 +19819,6 @@ Les dispositions de l'alinéa précédent sont applicables dans les parties des 
 - M. Alain Chausson, Secrétaire général adjoint de la Confédération de la consommation, du logement et du cadre de vie ;
 
 <!-- p. 955 -->
-<!-- entete-page: - 691 - -->
 
 - M. François Rosso, responsable du secteur habitat à la Confédération de la consommation, du logement et du cadre de vie.
 
@@ -20672,7 +19831,6 @@ Les dispositions de l'alinéa précédent sont applicables dans les parties des 
 - M. Jean-Michel Vercollier, conseiller technique à la Fédération des coopératives HLM.
 
 <!-- p. 956 -->
-<!-- entete-page: - 692 - -->
 
 ### ANNEXE 2 -
 
@@ -20715,7 +19873,6 @@ Les dispositions de l'alinéa précédent sont applicables dans les parties des 
 <!-- /tableau -->
 
 <!-- p. 957 -->
-<!-- entete-page: - 693 - -->
 
 <!-- tableau id=p957-t077 pages=957 -->
 | ZAC | Zone d’aménagement concerté |

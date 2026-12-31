@@ -44,7 +44,6 @@ Sénateurs
 (2) Cette commission est composée de : M. Philippe Bas, président ; MM. François-Noël Buffet, Jean-Pierre Sueur, Mme Catherine Di Folco, MM. Jacques Bigot, André Reichardt, Mme Sophie Joissains, M. Arnaud de Belenet, Mme Nathalie Delattre, MM. Pierre-Yves Collombat, Alain Marc, vice-présidents ; M. Christophe-André Frassa, Mme Laurence Harribey, M. Loïc Hervé, Mme Marie Mercier, secrétaires ; Mme Esther Benbassa, MM. François Bonhomme, Philippe Bonnecarrère, Mmes Agnès Canayer, Maryse Carrère, Josiane Costes, MM. Mathieu Darnaud, Marc-Philippe Daubresse, Mme Jacky Deromedi, MM. Yves Détraigne, Jérôme Durain, Mme Jacqueline Eustache-Brinio, MM. Jean-Luc Fichet, Pierre Frogier, Mmes Françoise Gatel, Marie-Pierre de la Gontrie, M. François Grosdidier, Mme Muriel Jourda, MM. Patrick Kanner, Éric Kerrouche, Jean-Yves Leconte, Henri Leroy, Mme Brigitte Lherbier, MM. Didier Marie, Hervé Marseille, Jean Louis Masson, Thani Mohamed Soilihi, Alain Richard, Vincent Segouin, Simon Sutour, Mmes Lana Tetuanui, Claudine Thomas, Catherine Troendlé, M. Dany Wattebled.
 
 <!-- p. 3 -->
-<!-- entete-page: - 3 - -->
 
 # SOMMAIRE
 
@@ -84,7 +83,6 @@ Sénateurs
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: - 4 - -->
 
 <!-- sommaire -->
   - 2. Un contentieux en forte baisse notamment en raison de la baisse du nombre de licenciements et du recours croissant à la rupture conventionnelle — p. 33
@@ -127,7 +125,6 @@ Sénateurs
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: - 5 - -->
 
 <!-- sommaire -->
     - 3. Donner à la justice prud’homale les moyens de remplir sa mission au service des justiciables — p. 55
@@ -164,7 +161,6 @@ Sénateurs
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: - 7 - -->
 
 # AVANT-PROPOS
 
@@ -189,7 +185,6 @@ Dans ce contexte, le groupe de travail commun à la commission des affaires soci
 [^2]: 2 Le principe est en effet que « les juges statuent en nombre impair » (article L. 121-2 du code de l’organisation judiciaire). 3 Loi n° 2015-990 du 6 août 2015 pour la croissance, l’activité et l’égalité des chances économiques. 4 Décret n° 2016-660 du 20 mai 2016 relatif à la justice prud’homale et au traitement judiciaire du contentieux du travail.
 
 <!-- p. 8 -->
-<!-- entete-page: - 8 - -->
 
 Ces travaux prennent place dans la continuité de ceux conduits par la mission d’information de la commission des lois sur le redressement de la justice1, présidée par notre collègue Philippe Bas, dont les conclusions ont été remises le 4 avril 2017. Cette mission a abordé le fonctionnement de la justice prud’homale sous l’angle du nombre de conseillers prud’hommes et de leur répartition entre les sections, mais également sous l’angle de la simplification de la carte de ces juridictions et du regroupement des plus petites d’entre elles, dans un objectif de recherche de taille critique, relevant « les difficultés de fonctionnement de très petits conseils de prud’hommes », à la condition toutefois de maintenir l’exigence de proximité, « car les litiges liés au contrat de travail relèvent du contentieux de la vie courante ». Elle renvoyait néanmoins à des travaux ultérieurs « une réflexion sur les moyens de remédier aux longs délais de traitement des affaires prud’homales », appuyée sur « une évaluation des effets de la récente réforme de la procédure prud’homale », ainsi que sur le taux d’appel « très élevé » des jugements, « signe de la situation difficile de ces juridictions ». Ces travaux ont ainsi pu être conduits par vos rapporteurs dans le cadre du présent groupe de travail.
 
@@ -200,7 +195,6 @@ Le groupe de travail s’est aussi rendu en Belgique, afin d’étudier le fonct
 [^1]: 1 Cinq ans pour sauver la justice ! Rapport d’information (n° 495, 2016-2017) de M. Philippe BAS, président-rapporteur, Mme Esther Benbassa, MM. Jacques Bigot, François-Noël Buffet, Mme Cécile Cukierman, MM. Jacques Mézard et François Zocchetto, fait au nom de la commission des lois, déposé le 4 avril 2017. Ce rapport est consultable à l’adresse suivante : https://www.senat.fr/notice-rapport/2016/r16-495-notice.html 2 Le groupe de travail a rencontré des conseillers prud’hommes du ressort des cours d’appel de Paris, Versailles, Bordeaux, Rouen, Douai, Amiens, Aix-en-Provence et Bourges. 3 Le groupe de travail a visité les conseils de prud’hommes de Paris, Nanterre, Bordeaux, Poissy, Louviers, Saint-Quentin, Péronne, Arras, Douai, Martigues, Digne-les-Bains, Aix-en-Provence et Bourges. Il a rencontré des représentants des CPH de Versailles, Dieppe, Évreux, Rouen, Bernay, Fréjus, Arles, Marseille, Toulon, Draguignan, Cannes, Châteauroux et Nevers. 4 Cette étude de législation comparée est consultable à l’adresse suivante : http://www.senat.fr/lc/lc284/lc284_mono.html#toc50
 
 <!-- p. 9 -->
-<!-- entete-page: - 9 - -->
 
 Ces travaux ont conduit vos rapporteurs à un certain nombre de constats.
 
@@ -215,7 +209,6 @@ Il ressort des statistiques nationales, par-delà les disparités locales et en 
 Les conseils de prud’hommes pâtissent d’abord des problèmes dont souffre d’une manière générale le service public de la justice, à commencer par le manque de moyens humains et matériels, problème sans doute accentué du fait du rôle plus important des greffiers auprès des conseillers par rapport aux autres juridictions. Alors qu’ils doivent être des juges à part entière, cette qualité est parfois insuffisamment reconnue aux conseillers prud’hommes par les autres acteurs de la justice du travail, justiciables, avocats ou encore magistrats. Il est vrai toutefois que certains conseils de prud’hommes peinent à fonctionner comme des juridictions à part entière et tendent à reproduire au sein de ce qui devrait être un lieu de justice impartial les tensions sociales voire politiques locales.
 
 <!-- p. 10 -->
-<!-- entete-page: - 10 - -->
 
 L’ancrage des conseils de prud’hommes dans l’institution judiciaire mérite donc d’être renforcé.
 
@@ -232,7 +225,6 @@ Le groupe de travail propose par ailleurs de tirer les conclusions de l’échec
 [^1]: 1 Ces 46 propositions sont partagées par les membres du groupe du travail, à l’exception ’de celle portant sur le changement de dénomination des conseils de prud’hommes.
 
 <!-- p. 11 -->
-<!-- entete-page: - 11 - -->
 
 Enfin, le groupe de travail propose plusieurs expérimentations pour des réformes plus profondes, afin d’en évaluer préalablement les effets avant d’en envisager l’éventuelle généralisation. Il s’agirait, d’une part, de permettre au président et au vice-président du conseil de prud’hommes de modifier la structure des sections afin de l’adapter aux réalités locales et, d’autre part, de prévoir le renvoi obligatoire de certaines affaires devant une formation de jugement comprenant un magistrat professionnel et de mettre en place des formations de jugement, en première instance comme en appel, composées de conseillers prud’hommes et de magistrats professionnels.
 
@@ -241,7 +233,6 @@ Ainsi, affirmant leur profond attachement à la justice prud’homale, vos rappo
 L’ensemble des propositions du groupe du travail s’inscrivent dans la perspective de ces deux grands objectifs.
 
 <!-- p. 13 -->
-<!-- entete-page: - 13 - -->
 
 # LISTE DES 46 RECOMMANDATIONS
 
@@ -268,7 +259,6 @@ Recommandation n° 9 : Favoriser la médiation et le règlement amiable des liti
 Recommandation n° 10 : En cas d’orientation vers un bureau de jugement, prévoir une orientation de droit vers un bureau de jugement restreint ou un bureau de jugement présidé par un magistrat professionnel si les parties le demandent.
 
 <!-- p. 14 -->
-<!-- entete-page: - 14 - -->
 
 Recommandation n° 11 : Appliquer plus strictement les règles de la mise en état, sous l’autorité du président et du vice-président du conseil.
 
@@ -299,7 +289,6 @@ Recommandation n° 23 : Instaurer une obligation de déclaration d’intérêts 
 Recommandation n° 24 : Instaurer une limitation dans le temps du nombre de mandats consécutifs de président ou de vice-président de conseil de prud’hommes, comme c’est le cas pour les juges des tribunaux de commerce.
 
 <!-- p. 15 -->
-<!-- entete-page: - 15 - -->
 
 Recommandation n° 25 : Demander aux chefs de cour d’accorder la même attention au bon fonctionnement des conseils de prud’hommes de leur ressort qu’au bon fonctionnement des autres juridictions, en vue de favoriser le sentiment d’appartenance des conseillers prud’hommes à l’institution judiciaire, avec les responsabilités et les exigences que cela implique.
 
@@ -324,7 +313,6 @@ Recommandation n° 34 : Ouvrir aux conseillers prud’hommes les formations cont
 Recommandation n° 35 : Accroître les moyens informatiques des conseils de prud’hommes, développer l’accès aux ressources juridiques en ligne internes au ministère de la justice et mettre à disposition des conseillers prud’hommes des outils d’aide à la motivation et à la rédaction des jugements.
 
 <!-- p. 16 -->
-<!-- entete-page: - 16 - -->
 
 Recommandation n° 36 : Accroître les prérogatives du président et du vice-président du conseil de prud’hommes pour en faire de vrais chefs de juridiction, notamment pour organiser la juridiction, rappeler la procédure et harmoniser les pratiques entre les sections, et adapter en conséquence leur statut matériel.
 
@@ -349,7 +337,6 @@ Recommandation n° 45 : Expérimenter, dans plusieurs conseils de prud’hommes,
 Recommandation n° 46 : Expérimenter, dans le ressort de plusieurs cours d’appel, la mise en place de formations de jugement composées de conseillers prud’hommes et de magistrats professionnels, tant en première instance qu’en appel, permettant de conjuguer connaissance du monde du travail et compétence juridique et juridictionnelle.
 
 <!-- p. 17 -->
-<!-- entete-page: - 17 - -->
 
 ## I. SINGULARITÉ FRANÇAISE, LA JUSTICE PRUD’HOMALE A FAIT
 
@@ -378,7 +365,6 @@ Dans ce contexte, la loi du 18 décembre 2014 relative à la désignation des co
 [^1]: 1 Ordonnance n° 2016-388 du 31 mars 2016 relative à la désignation des conseillers prud’hommes. 2 Décret n° 2016-1359 du 11 octobre 2016 relatif à la désignation des conseillers prud’hommes.
 
 <!-- p. 18 -->
-<!-- entete-page: - 18 - -->
 
 Aux termes de l’article L. 1441-1 du code du travail, les conseillers prud’homaux sont nommés conjointement par le garde des sceaux, ministre de la justice, et le ministre chargé du travail tous les quatre ans par conseil de prud’hommes, collège et section, sur proposition des organisations syndicales et professionnelles. Les listes présentées par les organisations syndicales et professionnelles doivent être composées alternativement de candidats de chaque sexe. Cette nomination a lieu l’année suivant chaque cycle de mesure de l’audience, et après que les ministères compétents ont arrêté le nombre de sièges attribués à chaque organisation par conseil et par section.
 
@@ -393,7 +379,6 @@ Il existe au moins un CPH dans le ressort de chaque tribunal de grande instance3
 [^1]: 1 À l’issue du renouvellement 48% des conseillers prud’hommes étaient des femmes, contre 28,4 % lors de la mandature précédente. 2 CE, 24 avril 2019, n° 405793. 3 Art. L. 1422-1 du code du travail. 4 La réforme de la carte judiciaire menée en 2017 avait entraîné la fermeture de 62 CPH. 5 Il existe deux CPH en Guadeloupe, un en Martinique, deux à La Réunion, un en Guyane, et un à Saint-Pierre-et-Miquelon. 6 Il existe trois tribunaux du travail en Polynésie française, un en Nouvelle-Calédonie, un à Wallis-et-Futuna et un à Mayotte qui a vocation à devenir un conseil de prud’hommes à horizon 2022.
 
 <!-- p. 19 -->
-<!-- entete-page: - 19 - -->
 
 b) Les CPH dans l’ordre judiciaire
 
@@ -416,7 +401,6 @@ Enfin, le juge administratif est compétent pour les recours contre les décisio
 [^1]: 1 Cette compétence étant exclusive et d’ordre public, toute clause d’un contrat de travail qui l’écarterait serait réputée non-écrite. 2 Art. L. 1411-1 du code du travail. Un conseil de prud’hommes peut également être saisi par l’autorité administrative à titre consultatif (art. L. 1411-5). 3 Art. R. 4162-1 du code du travail.
 
 <!-- p. 20 -->
-<!-- entete-page: - 20 - -->
 
 ## 2. Une juridiction ancienne qui constitue une singularité parmi les juridictions françaises et une exception française en Europe
 
@@ -441,7 +425,6 @@ b) Une singularité parmi les juridictions françaises
 L’ordre judiciaire français connaît d’autres formations de jugement faisant intervenir des juges non professionnels auprès d’un magistrat de carrière.
 
 <!-- p. 21 -->
-<!-- entete-page: - 21 - -->
 
 C’est par exemple le cas du tribunal pour enfants, au sein duquel deux assesseurs assistent le juge pour enfants. C’est également le cas du tribunal paritaire des baux ruraux, composé d’un juge d’instance, de deux représentants des bailleurs et de deux représentants des exploitants preneurs de baux.
 
@@ -464,7 +447,6 @@ On peut noter à cet égard que la Belgique, qui était proche du modèle franç
 [^1]: 1 Le groupe de travail s’est rendu en Belgique et a visité le tribunal du travail de Mons.
 
 <!-- p. 22 -->
-<!-- entete-page: - 22 - -->
 
 Tableau comparatif de l’organisation du contentieux du travail
 
@@ -485,12 +467,10 @@ Tableau comparatif de l’organisation du contentieux du travail
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: - 23 - -->
 
 Source : Sénat, Direction de l’initiative parlementaire et des délégations, division de la législation comparée
 
 <!-- p. 24 -->
-<!-- entete-page: - 24 - -->
 
 B. LA JUSTICE PRUD’HOMALE A FAIT L’OBJET DEPUIS 2015 DE
 
@@ -515,7 +495,6 @@ Elle a également créé une commission nationale de discipline des conseillers 
 [^1]: 1 Alain Lacabarats, L’avenir des juridictions du travail : Vers un tribunal prud’homal du XXIème siècle, Rapport à Madame la Garde des Sceaux, Ministre de la Justice, juillet 2014. 2 Loi n° 2015-990 du 6 août 2015 pour la croissance, l’activité et l’égalité des chances économiques. 3 Décret n° 2016-660 du 20 mai 2016 relatif à la justice prud’homale et au traitement judiciaire du contentieux du travail. 4 Art. L. 1421-2 du code du travail. 5 Art. L. 1442-11 du même code. 6 Le premier président et le procureur général de chaque cour d’appel exercent des fonctions d’inspection des juridictions de leur ressort, dont les CPH, afin notamment de s’assurer de la bonne administration des services judiciaires et de l’expédition normale des affaires (art. R. 312-68 du code de l’organisation judiciaire). 7 Art. L. 1442-13-1 du code du travail.
 
 <!-- p. 25 -->
-<!-- entete-page: - 25 - -->
 
 Il ressort des auditions menées par vos rapporteurs au cours de leurs déplacements que les obligations déontologiques d’impartialité et d’indépendance ne sont pas toujours respectées aussi scrupuleusement qu’elles devraient l’être par les conseillers prud’hommes.
 
@@ -548,7 +527,6 @@ De nouvelles campagnes de formation ont été ouvertes le 1er juin 2018 pour les
 [^1]: 1 Décret n° 2017-684 du 28 avril 2017 relatif à la formation initiale et continue des conseillers prud’hommes.
 
 <!-- p. 26 -->
-<!-- entete-page: - 26 - -->
 
 Selon les informations communiquées à vos rapporteurs par l’ENM, le taux de satisfaction moyen est de 89 % s’agissant de la formation en ligne et de 77,4 % s’agissant des deux jours d’atelier, ce qui confirme les témoignages globalement très positifs recueillis lors de leurs déplacements.
 
@@ -565,7 +543,6 @@ Par ailleurs, la mise en place de la réforme résultant de la loi de 2015 s’e
 [^1]: 1 Certains conseillers prud’hommes en fonction avant 2017 ont toutefois pu accéder à ce module en partageant les identifiants de connexion de leurs collègues novices. 2 Cours d’appel d’Angers, Montpellier, Pau, et Toulouse. 3 Conseils de prud’hommes de Marseille, Martigues, Lyon, Bobigny, Créteil, Meaux, Montmorency et Nanterre.
 
 <!-- p. 27 -->
-<!-- entete-page: - 27 - -->
 
 c) Une réorganisation de la procédure prud’homale par la création d’un
 
@@ -590,7 +567,6 @@ Si le ministère de la justice n’est pas en mesure de fournir de chiffres à c
 [^1]: 1 Art. L. 1454-1-1 du code du travail.
 
 <!-- p. 28 -->
-<!-- entete-page: - 28 - -->
 
 (2) La mise en état
 
@@ -615,7 +591,6 @@ La loi de 2015 a créé le statut de défenseur syndical, qui s’est substitué
 [^1]: 1 En appel, la loi du 6 août 2015 a instauré la représentation obligatoire. 2 La liste des personnes habilitées à assister ou représenter le justiciable est fixée à l’article L. 1453-1 A du code du travail. Cet article est issu de la loi de programmation pour la justice qui a notamment inscrit, à droit constant, dans la partie législative du code du travail des dispositions qui figurent par ailleurs à l’article R. 1453-2.
 
 <!-- p. 29 -->
-<!-- entete-page: - 29 - -->
 
 Le statut de défenseur syndical
 
@@ -640,7 +615,6 @@ Il n’existe aucune donnée précise permettant de quantifier l’activité des
 [^1]: 1 Dans une décision n° 2017-626 QPC du 7 avril 2017, le Conseil constitutionnel a jugé que « sont assurées aux parties, qu’elles soient représentées par un avocat ou par un défenseur syndical, des garanties équivalentes quant au respect des droits de la défense et de l’équilibre des droits des parties ». 2 La création du statut de défenseur syndical est intervenue alors que le nombre de salariés protégés devrait diminuer du fait de la fusion des institutions représentatives du personnel. 3 Cette condition s’applique à toute personne autorisée à assister ou représenter une partie devant un CPH (art. L. 1453-2 du code du travail).
 
 <!-- p. 30 -->
-<!-- entete-page: - 30 - -->
 
 Le caractère limité de l’activité des défenseurs syndicaux pourrait s’expliquer, selon plusieurs des interlocuteurs rencontrés par le groupe de travail, par l’insuffisance des moyens, notamment en heures de délégation, dont ils disposent.
 
@@ -663,7 +637,6 @@ Un nouveau barème a été fixé par l’ordonnance du 22 septembre 20173 et fig
 [^1]: 1 L’encadrement ne s’applique pas lorsque le licenciement est frappé de nullité, par exemple en cas de discrimination ou d’atteinte à une liberté fondamentale. 2 Conseil constitutionnel, décision n° 2015-715 DC du 5 août 2015. 3 Ordonnance n° 2017-1387 du 22 septembre 2017 - art. 2.
 
 <!-- p. 31 -->
-<!-- entete-page: - 31 - -->
 
 Par une décision du 7 décembre 20171, le Conseil d’État a refusé de suspendre le barème créé par l’ordonnance du 22 septembre 2017, jugeant qu’il n’existait pas de doute sérieux quant à sa conformité au droit international et aux principes constitutionnels.
 
@@ -684,7 +657,6 @@ La loi de sécurisation de l’emploi de 2013 avait déjà visé à sécuriser l
 [^1]: 1 Conseil d’Etat, 7 décembre 2017, n° 415243. 2 Conseil constitutionnel, 21 mars 2018, n° 2018-761 DC. 3 Dans ses réponses adressées le 13 juin 2019, la DGT identifiait 11 CPH ayant écarté l’application du barème et 6 ayant jugé en sens inverse. 4 Art. L. 1232-6 du code du travail. 5 Art. L. 1235-2. 6 Loi n° 2013-504 du 14 juin 2013 relative à la sécurisation de l’emploi. 7 Le juge prud’homal demeure compétent pour apprécier la régularité de la procédure individuelle, le caractère réel et sérieux du licenciement et l’application des mesures du PSE.
 
 <!-- p. 32 -->
-<!-- entete-page: - 32 - -->
 
 ## 3. Le regroupement des greffes des conseils de prud’hommes et des futurs tribunaux judiciaires
 
@@ -705,7 +677,6 @@ Bien que les CPH soient compétents pour connaître des litiges entre salariés,
 [^1]: 1 Loi n° 2019-222 du 23 mars 2019 de programmation 2018-2022 et de réforme pour la justice. 2 Les tribunaux judiciaires seront issus du regroupement de chaque tribunal de grande instance avec les tribunaux d’instance de son ressort, ces derniers sous forme de chambres de proximité pour ceux dont le siège se situe en dehors de la commune du siège du tribunal de grande instance, sans suppression de sites judiciaires. 3 Art. L. 123-1 du code de l’organisation judiciaire.
 
 <!-- p. 33 -->
-<!-- entete-page: - 33 - -->
 
 Cette évolution s’est accompagnée d’une complexification du droit du travail dont témoigne le recours croissant à des avocats par les justiciables. ‘
 
@@ -742,7 +713,6 @@ Si la baisse du nombre d’affaires nouvelles semble devoir principalement s’e
 [^50]: 50 000
 
 <!-- p. 34 -->
-<!-- entete-page: - 34 - -->
 
 a) Une baisse qui s’explique en grande partie par le recours croissant à la
 
@@ -823,7 +793,6 @@ Cette mesure vise à mettre à la disposition des conseillers, dès l’introduc
 [^1]: 1 Loi n° 2008-596 du 25 juin 2008 portant modernisation du marché du travail. 2 Art. R. 1452-2 du code du travail. Dans sa rédaction antérieure au 20 mai 2016, cet article ne mentionnait que les chefs de demande.
 
 <!-- p. 35 -->
-<!-- entete-page: - 35 - -->
 
 Afin de permettre aux justiciables de se conformer à cette exigence, l’administration a édité un formulaire Cerfa, dont l’utilisation n’est pas obligatoire. Même s’il a été simplifié en 2017, la complexité de ce formulaire conduirait, selon certains interlocuteurs rencontrés par vos rapporteurs, à un renoncement par certains justiciables à faire valoir leurs droits et imposerait une charge de travail excessive aux greffes, chargés d’accueillir les justiciables et de recueillir les demandes.
 
@@ -846,7 +815,6 @@ Il y a aujourd’hui 14 512 postes de conseillers prud’hommes1 pour un nombre 
 [^1]: 1 Un certain nombre de postes sont vacants, qu’ils n’aient pas pu être pourvus, faute de candidats, à l’occasion de la désignation initiale ou des désignations complémentaires ou que ces vacances résultent des démissions intervenues, pour diverses raisons, en cours de mandat. À l’issue du dernier renouvellement général, un peu plus de 1 000 sièges étaient vacants. 2 Ce ratio n’est qu’indicatif et ne permet pas de déduire le nombre d’affaires traitées par chaque conseiller dans la mesure où quatre conseillers siègent dans chaque formation de jugement.
 
 <!-- p. 36 -->
-<!-- entete-page: - 36 - -->
 
 b) Le maintien du nombre de conseillers malgré les réformes récentes
 
@@ -857,7 +825,6 @@ Le renouvellement des mandats de conseillers prud’hommes intervenu en 2017 n�
 Lors du renouvellement général des conseils de prud’hommes, en décembre 2017, 13 482 conseillers ont été nommés, pour 14 512 sièges à pourvoir, laissant vacants 1 030 sièges, soit 7,1 %. La première désignation complémentaire, en avril 2018, a permis de nommer 564 conseillers, 1 207 sièges étant à pourvoir, compte tenu de démissions intervenues depuis le début du mandat. La deuxième désignation complémentaire, en décembre 2018, a permis de nommer 312 conseillers, 991 sièges étant à pourvoir. Les opérations relatives à la troisième désignation complémentaire viennent de commencer, en juin 2019. Selon le ministère de la justice, 1 377 sièges seraient à pourvoir, soit 9,5 %. Vos rapporteurs déplorent un tel taux de vacance, quasi structurel, qui ne peut que peser sur le bon fonctionnement des CPH.
 
 <!-- p. 37 -->
-<!-- entete-page: - 37 - -->
 
 II. LA JUSTICE DU TRAVAIL CONNAÎT DES DIFFICULTÉS PERSISTANTES
 
@@ -890,7 +857,6 @@ Surtout, les délais de jugements ne semblent pas encore, au niveau national du 
 [^1]: 1 Donnée 2017.
 
 <!-- p. 38 -->
-<!-- entete-page: - 38 - -->
 
 Durée des affaires terminées en mois (hors référés)
 
@@ -921,7 +887,6 @@ Le graphique et le tableau ci-après montrent en effet que, si les CPH ayant des
 Par ailleurs, s’il est parfois soutenu que le jugement porté sur l’ensemble de la juridiction prud’homale est influencé par la situation observée à Paris, on constate qu’un certain nombre de CPH (18 en 2017) connaissent des délais de jugement nettement plus élevés tout en traitant nettement moins d’affaires.
 
 <!-- p. 39 -->
-<!-- entete-page: - 39 - -->
 
 Répartition des CPH en fonction du nombre d'affaires nouvelles en 2017
 
@@ -985,7 +950,6 @@ pour les 20 CPH ayant les délais de jugement les plus courts
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: - 40 - -->
 
 Source : Groupe de travail, d’après les statistiques du ministère de la justice
 
@@ -1004,7 +968,6 @@ b) Des facteurs explicatifs propres au contentieux prud’homal
 Le taux d’appel élevé qui caractérise les décisions des conseils des prud’hommes pourrait en partie s’expliquer par plusieurs facteurs liés à la nature du contentieux prud’homal.
 
 <!-- p. 41 -->
-<!-- entete-page: - 41 - -->
 
 Premièrement, compte tenu du choc économique mais également social et psychologique que représente la perte de son emploi, le salarié qui estime que son licenciement a été irrégulier peut avoir tendance à épuiser les voies de recours qui s’offrent à lui.
 
@@ -1029,7 +992,6 @@ En tout état de cause, vos rapporteurs ont constaté que passer d’un délibé
 [^1]: 1 Dans les faits, un petit nombre de conseillers dans chaque CPH exercent effectivement les fonctions de rédacteur, les autres siégeant sans jamais rédiger de jugement. La pratique selon laquelle le jugement était rédigé par le greffier ne semble plus avoir cours aujourd’hui.
 
 <!-- p. 42 -->
-<!-- entete-page: - 42 - -->
 
 Or, un justiciable aura d’autant plus souvent tendance à faire appel d’une décision qui lui est défavorable que sa motivation lui semblera insuffisante ou incompréhensible.
 
@@ -1054,7 +1016,6 @@ Deuxièmement, il a été indiqué à vos rapporteurs que la tentative de concil
 Troisièmement, la présence des parties devant le BCO étant devenue facultative, leur représentation par des avocats ne favoriserait pas la conciliation.
 
 <!-- p. 43 -->
-<!-- entete-page: - 43 - -->
 
 Enfin, les conseillers prud’hommes ne disposent pas de formation spécifique à ce mode de règlement des différends et, ne bénéficiant ni d’autorisation d’absence ni de défraiement à ce titre, ‘manqueraient de temps pour préparer les auditions de conciliation
 
@@ -1081,7 +1042,6 @@ b) Les locaux et les moyens matériels
 Vos rapporteurs ont pu constater au cours de leurs déplacements la grande diversité des conditions matérielles des conseils de prud’hommes. Si certains conseils, comme celui de Martigues, bénéficient de locaux neufs, parfois dans un bâtiment partagé avec une autre juridiction, d’autres se trouvent dans des locaux plus ou moins vétustes.
 
 <!-- p. 44 -->
-<!-- entete-page: - 44 - -->
 
 Tous les CPH ne disposent pas d’une salle d’audience permettant de rendre la justice dans les conditions de solennité qui seraient souhaitables.
 
@@ -1108,7 +1068,6 @@ Toutefois vos rapporteurs ont pu constater que le rôle de juge départiteur est
 [^1]: 1 Art. L. 1442-2 du code du travail.
 
 <!-- p. 45 -->
-<!-- entete-page: - 45 - -->
 
 b) Des relations souvent difficiles entre conseillers prud’hommes et
 
@@ -1123,7 +1082,6 @@ Les conseillers prud’hommes considèrent parfois, de manière erronée, que le
 À l’inverse, les juges professionnels peuvent parfois manquer de considération à l’égard des conseillers prud’hommes et renoncer à établir avec eux le même dialogue que celui qu’ils entretiennent avec leurs collègues magistrats.
 
 <!-- p. 46 -->
-<!-- entete-page: - 46 - -->
 
 ## III. LES CONSTATS DU GROUPE DE TRAVAIL APPELLENT DES
 
@@ -1144,7 +1102,6 @@ Dans ses conclusions présentées, le 4 avril 2017, la mission d’information d
 [^1]: 1 Cinq ans pour sauver la justice ! Rapport d’information (n° 495, 2016-2017) de M. Philippe BAS, président-rapporteur, Mme Esther BENBASSA, MM. Jacques BIGOT, François-Noël BUFFET, Mme Cécile CUKIERMAN, MM. Jacques MÉZARD et François ZOCCHETTO, fait au nom de la commission des lois, déposé le 4 avril 2017. Ce rapport est consultable à l’adresse suivante : https://www.senat.fr/notice-rapport/2016/r16-495-notice.html
 
 <!-- p. 47 -->
-<!-- entete-page: - 47 - -->
 
 Si vos rapporteurs partagent cette position, estimant que la spécificité et l’autonomie de la juridiction prud’homale doivent être affirmées, elles n’ignorent pas les réflexions, évoquées lors des auditions, tendant à proposer le rattachement des CPH au pôle social des futurs tribunaux judiciaires, comme cela a pu être fait pour les tribunaux des affaires de sécurité sociale (TASS) et les tribunaux du contentieux de l’incapacité (TCI), dont les compétences ont été absorbées par certains TGI spécialement désignés à compter du 1er janvier 2019.
 
@@ -1161,7 +1118,6 @@ Recommandation n° 1 : Affirmer la spécificité et l’autonomie de la juridict
 La responsabilité ministérielle des CPH, juridictions judiciaires à part entière, est aujourd’hui partagée entre le ministère de la justice, en particulier la direction des services judiciaires (DSJ) pour la gestion des juridictions et la direction des affaires civiles (DACS) pour la définition de la procédure, et la direction générale du travail (DGT) du ministère du travail. Par exemple, les crédits destinés au financement de la formation initiale obligatoire des conseillers par l’École nationale de la magistrature (ENM)
 
 <!-- p. 48 -->
-<!-- entete-page: - 48 - -->
 
 relèvent logiquement du budget du ministère de la justice, alors que les crédits destinés au financement de la formation continue facultative, délivrée par des organismes agréés relevant des organisations professionnelles et syndicales, relèvent du budget du ministère du travail.
 
@@ -1180,7 +1136,6 @@ De même, le conseil supérieur de la prud’homie devrait être rattaché aupr�
 [^1]: 1 Art. L. 1441-1 du code du travail. 2 Art. L. 1441-2 du même code. 3 Décret n° 2018-813 du 26 septembre 2018 modifiant la répartition des compétences en matière de désignation des conseillers prud’hommes.
 
 <!-- p. 49 -->
-<!-- entete-page: - 49 - -->
 
 Les crédits de la formation continue des conseillers prud’hommes devraient également être transférés à la DSJ. Selon les informations communiquées à vos rapporteurs, ils représentent de l’ordre de 45 millions d’euros pour le mandat 2018-2022 des conseillers. Il en serait de même pour la gestion des défenseurs syndicaux.
 
@@ -1205,7 +1160,6 @@ Dans un premier temps, toute affaire nouvelle -hormis les référés qui conserv
 Si l’affaire semble le justifier, le BO pourrait, par une mesure d’administration judiciaire, décider de l’orienter vers un bureau de conciliation (BC),. Il pourrait également décider de l’orienter vers un mode alternatif de règlement en dehors de la juridiction, s’il l’estime pertinent.
 
 <!-- p. 50 -->
-<!-- entete-page: - 50 - -->
 
 Le CPH pourrait ainsi continuer à concilier, si l’affaire le justifie à ses yeux, ou faire appel à un mode amiable extérieur, pouvant faire intervenir un médiateur inscrit auprès de la cour d’appel, des avocats ou encore un conciliateur de justice.
 
@@ -1220,7 +1174,6 @@ Recommandation n° 3 : Rendre la conciliation facultative et mettre en place un 
 [^1]: 1 L’article R. 1454-1 du code du travail prévoit simplement la faculté pour une partie de demander au BCO une dispense de présence pour une audience ultérieure du BCO.
 
 <!-- p. 51 -->
-<!-- entete-page: - 51 - -->
 
 ## Procédure proposée par le groupe de travail
 
@@ -1236,7 +1189,6 @@ Le bureau de conciliation ayant vocation à ne traiter que les affaires pour les
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: - 52 - -->
 
 La dispense de comparution en personne apparaît de l’avis général comme un obstacle à la conciliation. En effet, en l’absence de leur client, les avocats ont peu tendance à accepter une offre de conciliation.
 
@@ -1257,7 +1209,6 @@ Dans le cadre du nouveau schéma procédural proposé par le groupe de travail, 
 [^1]: 1 Art. R. 1452-2 du code du travail. 2 Art. R. 1452-4 du même code n’ouvrant aujourd’hui qu’une simple faculté.
 
 <!-- p. 53 -->
-<!-- entete-page: - 53 - -->
 
 Pour autant, il serait souhaitable que le mode de rémunération des avocats soit également de nature à favoriser la conciliation. S’il n’est pas possible d’encadrer les honoraires fixés par les avocats eux-mêmes, en revanche le barème de l’aide juridictionnelle pourrait être modifié afin que la conciliation, si elle réussit, puisse être rémunérée autant qu’une procédure prud’homale au stade du jugement, de façon à supprimer toute distorsion.
 
@@ -1278,7 +1229,6 @@ Vos rapporteurs ont observé que les conseillers prud’hommes ne se sont que tr
 [^1]: 1 Art. R. 1471-1 du code du travail, issu du décret n° 2016-660 du 20 mai 2016 relatif à la justice prud’homale et au traitement judiciaire du contentieux du travail. 2 Art. R. 1471-2 du même code, issu du même décret.
 
 <!-- p. 54 -->
-<!-- entete-page: - 54 - -->
 
 Recommandation n° 10 : En cas d’orientation vers un bureau de jugement, prévoir une orientation de droit vers un bureau de jugement restreint ou un bureau de jugement présidé par un magistrat professionnel si les parties le demandent.
 
@@ -1293,7 +1243,6 @@ Vos rapporteurs ont pu constater au cours de leurs déplacements que la mise en 
 ## Recommandation n° 12 : Favoriser la conclusion par les conseils de prud’hommes de conventions de partenariat avec les barreaux, afin de définir des bonnes pratiques impliquant les avocats.
 
 <!-- p. 55 -->
-<!-- entete-page: - 55 - -->
 
 ## 3. Donner à la justice prud’homale les moyens de remplir sa mission au service des justiciables
 
@@ -1310,7 +1259,6 @@ En tout état de cause, l’accroissement des crédits du ministère de la justi
 [^1]: 1 Rapport (n° 11, 2018-2019) de MM. François-Noël Buffet et Yves Détraigne, fait au nom de la commission des lois, sur le projet de loi de programmation 2018-2022 et de réforme pour la justice et sur le projet de loi organique relatif au renforcement de l’organisation des juridictions, déposé le 3 octobre 2018. Ce rapport est consultable à l’adresse suivante : http://www.senat.fr/rap/l18-011-1/l18-011-1.html 2 Proposition de loi d’orientation et de programmation pour le redressement de la justice, adoptée par le Sénat le 24 octobre 2017, texte n° 7 (2017-2018). Le dossier législatif de cette proposition de loi est consultable à l’adresse suivante : https://www.senat.fr/dossier-legislatif/ppl16-641.html
 
 <!-- p. 56 -->
-<!-- entete-page: - 56 - -->
 
 La mission d’information de la commission des lois sur le redressement de la justice a proposé de « réduire le nombre de conseillers prud’hommes dans les conseils de prud’hommes, lorsqu’il n’est pas justifié par un nombre important d’affaires, pour renforcer l’efficacité juridictionnelle et la qualité des décisions, sans dégrader les délais de jugement ». Vos rapporteurs souscrivent pleinement à cette proposition, que les déplacements du groupe de travail ont confortée.
 
@@ -1327,7 +1275,6 @@ Dans ces conditions, en dehors d’ajustements ponctuels pouvant résulter de ci
 Recommandation n° 14 : Adapter le nombre de conseillers par conseil de prud’hommes, sans remise en cause de la carte judiciaire prud’homale, afin de tenir compte des évolutions démographiques, économiques et contentieuses.
 
 <!-- p. 57 -->
-<!-- entete-page: - 57 - -->
 
 Dans le cadre de la déclinaison de l’objectif de mise à niveau des moyens budgétaires de la justice prud’homale, vos rapporteurs insistent tout particulièrement sur les effectifs des magistrats professionnels, chargés des fonctions de juge départiteur auprès des CPH et de conseiller des chambres sociales des cours d’appel, mais également sur les effectifs de fonctionnaires de greffe.
 
@@ -1348,7 +1295,6 @@ Comme pour les magistrats, des recrutements supplémentaires de greffiers sont p
 [^1]: 1 En cas de renvoi en départage, les délais de jugement moyens dépassaient 30 mois en 2017.
 
 <!-- p. 58 -->
-<!-- entete-page: - 58 - -->
 
 La mission d’information précitée sur le redressement de la justice avait formulé une série de propositions sur l’immobilier judiciaire : assurer un financement régulier et suffisant de la programmation de l’immobilier judiciaire ; définir et mettre en œuvre un programme pluriannuel de maintenance et d’entretien adapté aux spécificités de l’immobilier judiciaire ; engager un travail interministériel de diagnostic des enjeux et objectifs en matière d’immobilier judiciaire, qui pourrait être formalisé par un contrat d’objectifs entre les ministères de l’économie et des finances et de la justice ; renforcer le pilotage de la fonction immobilière du ministère de la justice ; renforcer les compétences et l’expertise du ministère de la justice et de l’agence publique pour l’immobilier de la justice, afin d’assurer un suivi performant des partenariats public-privé.
 
@@ -1363,7 +1309,6 @@ Depuis les années 1990, outre les personnels de greffe, experts de la procédur
 [^1]: 1 Art. 20 de la loi n° 95-125 du 8 février 1995 relative à l’organisation des juridictions et à la procédure civile, pénale et administrative et décret n° 96-513 du 7 juin 1996 relatif aux assistants de justice.
 
 <!-- p. 59 -->
-<!-- entete-page: - 59 - -->
 
 Fonctions plus pérennes et conçues pour des personnes souhaitant préparer le concours de la magistrature, les juristes assistants ont été créés par la loi n° 2016-1547 du 18 novembre 2016 de modernisation de la justice du XXIème siècle1, pour apporter leur concours aux magistrats des mêmes juridictions : ils doivent avoir un doctorat en droit ou un diplôme de droit sanctionnant au moins cinq années d’études supérieures assorti de deux ans au moins d’expérience professionnelle dans le domaine juridique et ils sont recrutés par contrat de trois ans renouvelable une fois, pour un temps partiel ou un temps plein.
 
@@ -1378,7 +1323,6 @@ Recommandation n° 19 : Permettre le recrutement au sein des conseils de prud’
 [^1]: 1 Loi n° 2016-1547 du 18 novembre 2016 de modernisation de la justice du XXIe siècle. Art. L. 123-4 et R. 123-30 et suivants du code de l’organisation judiciaire. 2 Le ministère de la justice a indiqué que les juges départiteurs auprès de certains gros conseils de prud’hommes bénéficiaient du concours de juristes assistants.
 
 <!-- p. 60 -->
-<!-- entete-page: - 60 - -->
 
 \4. Conforter le caractère juridictionnel des conseils de prud’hommes
 
@@ -1401,7 +1345,6 @@ Prévoir le port d’une robe, ou à tout le moins donner aux conseillers la pos
 [^1]: 1 Les conseillers prud’hommes siègent en tenue de ville et portent autour du cou une médaille distinctive.
 
 <!-- p. 61 -->
-<!-- entete-page: - 61 - -->
 
 Deuxièmement, il importe pour qu’elle soit respectée que la justice soit rendue dans un lieu qui s’y prête. Vos rapporteurs ont pu constater au cours de leurs déplacements que si un certain nombre de CPH disposent d’une salle d’audience digne de ce nom, parfois partagée avec d’autres juridictions, d’autres sont contraints d’organiser les audiences dans des salles ne permettant pas le respect d’un minimum de solennité.
 
@@ -1418,7 +1361,6 @@ La loi organique du 8 août 20161 a prévu pour les magistrats professionnels un
 [^1]: 1 Loi organique n° 2016-1090 du 8 août 2016 relative aux garanties statutaires, aux obligations déontologiques et au recrutement des magistrats ainsi qu’au Conseil supérieur de la magistrature. 2 Art. 7-2 de l’ordonnance n° 58-1270 du 22 décembre 1958 portant loi organique relative au statut de la magistrature. 3 Art. L. 722-21 du code de commerce.
 
 <!-- p. 62 -->
-<!-- entete-page: - 62 - -->
 
 Vos rapporteurs considèrent qu’une telle obligation contribuerait à mieux identifier en amont les risques de conflit d’intérêts et à faire une meilleure application des règles de déport.
 
@@ -1435,7 +1377,6 @@ c) Réaffirmer la place des CPH parmi les autres juridictions
 Vos rapporteurs ont pu constater que l’implication des premiers présidents varie d’un ressort à l’autre et est souvent plus faible pour les CPH géographiquement éloignés du siège de la cour d’appel. Or, il ressort des échanges menés par vos rapporteurs qu’une implication forte, passant par une responsabilisation des conseillers prud’hommes en tant que juges et une sensibilisation aux enjeux que représente leur fonction, peut avoir des effets bénéfiques. L’expérience semble montrer qu’une telle implication est de nature à vaincre les réticences des conseillers prud’hommes qui sont parfois avancées pour justifier une certaine distance des premiers présidents de cours d’appel.
 
 <!-- p. 63 -->
-<!-- entete-page: - 63 - -->
 
 Recommandation n° 25 : Demander aux chefs de cour d’accorder la même attention au bon fonctionnement des conseils de prud’hommes de leur ressort qu’au bon fonctionnement des autres juridictions, en vue de favoriser le sentiment d’appartenance des conseillers prud’hommes à l’institution judiciaire, avec les responsabilités et les exigences que cela implique.
 
@@ -1448,7 +1389,6 @@ Recommandation n° 26 : Demander aux chefs de cour d’organiser des échanges r
 Plus spécifiquement, vos rapporteurs ont pu constater lors de leurs déplacements que les relations entre les conseillers prud’hommes et les magistrats exerçant les fonctions de juge départiteur étaient très variables et inégales. Lorsqu’elles sont bonnes, le magistrat peut aider les conseillers à mieux exercer leurs fonctions. Ces relations sont néanmoins trop souvent limitées, voire inexistantes, ou teintées d’une méfiance réciproque.
 
 <!-- p. 64 -->
-<!-- entete-page: - 64 - -->
 
 Ainsi, la valorisation des conseillers prud’hommes passe non seulement par le développement des échanges avec les cours d’appel, mais aussi avec les juges départiteurs. Il est vrai que les conseillers prud’hommes et les juges départiteurs ont rarement l’occasion d’entretenir des relations, les premiers manquant de temps et les seconds étant occupés par leurs autres fonctions. En outre, en raison du principe d’indépendance résultant de l’exercice de fonctions juridictionnelles, il n’est pas possible de prévoir une obligation de dialogue ou de réunion régulière entre eux.
 
@@ -1463,7 +1403,6 @@ Or, pour la qualité du délibéré comme pour des raisons pédagogiques, il ser
 Il faudrait pour cela que les présidents de CPH et les premiers présidents de cours d’appel soient le relais de cette nécessité et que les juges départiteurs associent suffisamment les conseillers prud’hommes à leurs délibérations. Il faudrait également que cette exigence soit prise en compte dans l’organisation des rôles.
 
 <!-- p. 65 -->
-<!-- entete-page: - 65 - -->
 
 <!-- tableau id=p065-t100 pages=65 -->
 |  |
@@ -1486,7 +1425,6 @@ Recommandation n° 30 : Réévaluer les conditions d’indemnisation et d’auto
 [^1]: 1 Les conseillers salariés bénéficient d’autorisations d’absence pour exercer leurs fonctions, l’employeur étant remboursé par l’Etat des salaires maintenus. 2 Vos rapporteurs soulignent que les fonctions de juge consulaire sont exercées à titre bénévole. 3 Seul le président ou un conseiller qu’il désigne peut bénéficier d’une indemnisation ou d’une autorisation d’absence au titre de l’étude préparatoire d’un dossier, à raison de 30 minutes par audience au stade du BCO ou en référé et de 1 heure au stade du bureau de jugement. 4 Les dépenses liées à l’indemnisation des conseillers prud’hommes et au remboursement des salaires maintenus représentent environ 16 millions d’euros par an.
 
 <!-- p. 66 -->
-<!-- entete-page: - 66 - -->
 
 Vos rapporteurs jugent en outre indispensable de mettre en place une application informatique permettant d’automatiser la gestion administrative de cette indemnisation. Actuellement, elle est assurée par les greffes des CPH, ce qui constitue une tâche matérielle fastidieuse et chronophage, source de tension voire de conflit avec les conseillers eux-mêmes – comme ce fut le cas ces derniers mois, en raison de retards importants –, dont les greffes doivent vérifier le service fait pour pouvoir en demander le paiement, quelle qu’en soit la modalité. Pour éviter toute saisie inutile et gagner du temps, les conseillers pourraient directement déclarer leurs heures dans une application informatique et le greffe les valider.
 
@@ -1507,7 +1445,6 @@ Recommandation n° 32 : Mettre en place une obligation de formation continue, as
 [^1]: 1 Vos rapporteurs considèrent par ailleurs qu’une partie des 100 millions d’euros par mandature économisés du fait des nouvelles modalités de désignation des conseillers pourraient être mobilisés pour améliorer leur formation.
 
 <!-- p. 67 -->
-<!-- entete-page: - 67 - -->
 
 L’instauration d’une obligation de formation continue ne fait pas obstacle à ce que les conseillers suivent par ailleurs des formations facultatives, dispensées par les organismes aujourd’hui compétents pour la formation des conseillers prud’hommes1. Ces organismes doivent respecter un programme dont le contenu n’a pas été actualisé depuis 1981 et qui comprend notamment « la réforme du 18 janvier 1979, sa portée »2.
 
@@ -1524,7 +1461,6 @@ Lors des déplacements du groupe de travail, vos rapporteurs ont pu constater la
 [^1]: 1 Aux termes de l’article D. 1442-1 du code du travail, ces organismes sont notamment des organismes privés à but non lucratif rattachés aux organisations syndicales et patronales agréés par le ministre du travail. 2 Arrêté du 11 décembre 1981 relatif au contenu des dossiers de demande d’agrément des stages de formation des conseillers de prud’hommes prévus aux art. D. 514-2 et D. 514-3 du code du travail, ainsi qu’à l’organisation de ces stages.
 
 <!-- p. 68 -->
-<!-- entete-page: - 68 - -->
 
 Selon le ministère de la justice, chaque conseiller dispose d’un accès à la base en ligne LexisNexis, mais l’information ne semble pas avoir été correctement diffusée auprès des greffes de tous les CPH, ce à quoi il convient de remédier.
 
@@ -1543,7 +1479,6 @@ Les travaux du groupe de travail ont permis à vos rapporteurs de constater que 
 [^2]: 2 Le projet Portalis a trois objectifs : améliorer le service rendu au justiciable en le rendant plus lisible et plus accessible ; moderniser la justice en dématérialisant les procédures judiciaires avec les justiciables et les auxiliaires de justice ; unifier en une seule chaîne applicative informatique au sein des juridictions le traitement de l’ensemble des procédures civiles, aujourd’hui gérées par des outils informatiques hétérogènes. Le calendrier du projet prévoit une mise en œuvre en six étapes, pour un déploiement complet prévu en 2022.
 
 <!-- p. 69 -->
-<!-- entete-page: - 69 - -->
 
 Dans les juridictions judiciaires de droit commun, si le président de la juridiction n’a pas d’autorité hiérarchique sur les magistrats du siège, qui sont indépendants dans l’exercice de leurs fonctions juridictionnelles, il dispose d’un pouvoir d’organisation de la juridiction et du travail des magistrats.
 
@@ -1560,7 +1495,6 @@ Les fonctions de chef de juridiction supposent également des relations réguli�
 [^1]: 1 Art. R. 1423-31 du code du travail.
 
 <!-- p. 70 -->
-<!-- entete-page: - 70 - -->
 
 Il conviendrait de tirer les conséquences d’une telle évolution, en améliorant le statut matériel des présidents et vice-présidents de CPH, en particulier sous l’angle des règles d’indemnisation, celle-ci pouvant être plus élevée que pour les autres conseillers.
 
@@ -1575,7 +1509,6 @@ Recommandation n° 37 : Instaurer une conférence des présidents au sein de cha
 Si les modalités de transfert temporaire d’un conseiller vers une autre section ont été assouplies, des rigidités demeurent. Une telle question relève de façon éminente de la responsabilité d’un chef de juridiction.
 
 <!-- p. 71 -->
-<!-- entete-page: - 71 - -->
 
 Pour tenir compte de l’activité de chaque section, laquelle peut être « affectée par des tendances de long terme (…), mais également par des contentieux de masse liés au contexte local (fermeture d’un site industriel...) » ou encore par « des éventuelles vacances de mandat de conseiller », la mission d’information de la commission des lois sur le redressement de la justice avait recommandé de « revoir la répartition des conseillers entre les sections de chaque conseil de prud’hommes et permettre de la modifier en cours de mandat, pour l’adapter à l’évolution de l’activité contentieuse au sein de chaque section ».
 
@@ -1588,7 +1521,6 @@ Vos rapporteurs considèrent donc comme particulièrement opportun de permettre 
 [^1]: 1 Art. L. 1423-10 du code du travail. Il s’agit d’une mesure d’administration judiciaire, prise par ordonnance du président du conseil de prud’hommes et non susceptible de recours. 2 Art. 2 de la loi n° 2014-1528 du 18 décembre 2014 relative à la désignation des conseillers prud’hommes. 3 Chaque année, le président de la juridiction répartit les magistrats du siège dans les différents services de la juridiction, avant le début de l’année judiciaire, par une ordonnance dite de roulement, qui constitue une mesure d’administration judiciaire (art. L. 121-3 et R. 121-1 du code de l’organisation judiciaire). Cette ordonnance peut être modifiée en cours d’année, notamment pour « prendre en compte un changement dans la composition de la juridiction ».
 
 <!-- p. 72 -->
-<!-- entete-page: - 72 - -->
 
 Une telle répartition prendrait évidemment en compte l’expérience professionnelle et juridictionnelle de chaque conseiller, mais également l’exigence de bonne administration de la justice, en répartissant les conseillers en fonction des besoins de la juridiction.
 
@@ -1605,7 +1537,6 @@ Le renouvellement des mandats de conseillers prud’hommes intervenu en 2017 a m
 Vos rapporteurs ont rappelé qu’ils ne souhaitaient pas remettre en cause la carte judiciaire prud’homale, sous réserve d’ajustements ponctuels pouvant être localement nécessaires (petite taille des juridictions, meilleure organisation de l’immobilier judiciaire…).
 
 <!-- p. 73 -->
-<!-- entete-page: - 73 - -->
 
 Toutefois, l’accessibilité de la justice prud’homale ne repose pas sur la seule proximité géographique, mais aussi sur la facilité de saisine pour des justiciables parfois fragiles. La formalisation de la requête introductive visait à faciliter le traitement des affaires en objectivant dès son introduction la demande du requérant, permettant aux conseillers prud’hommes de disposer d’éléments suffisamment précis et détaillés pour comprendre le sens et le contexte de la demande et ainsi améliorer son traitement. Aussi, plutôt que de revenir sur cette réforme, dont les objectifs demeurent valables au regard de l’exigence de bon fonctionnement de la justice prud’homale, il convient d’accompagner les justiciables dans leurs démarches de saisine, dans le cadre de la politique d’accès au droit, coordonnée par les conseils départementaux d’accès au droit (CDAD) qui regroupent différents acteurs locaux, dont les magistrats, les barreaux, les services de l’État et les élus locaux, sous la présidence du président du tribunal de grande d’instance.
 
@@ -1618,7 +1549,6 @@ Recommandation n° 40 : Développer les partenariats entre les conseils de prud�
 S’agissant de l’accessibilité au sens géographique, le dense maillage territorial des CPH pourrait être complété par la tenue d’audiences foraines, dans les lieux de justice existants -en particulier un tribunal d’instance, demain chambre de proximité du tribunal judiciaire- mais dépourvus de CPH, lorsqu’un bassin d’emplois peut le justifier, compte tenu du nombre d’affaires. La dématérialisation de la procédure civile, le moment venu, grâce au projet Portalis, devrait permettre de simplifier l’organisation matérielle de telles audiences.
 
 <!-- p. 74 -->
-<!-- entete-page: - 74 - -->
 
 Il appartient aux premiers présidents, à l’échelle de leur ressort et en fonction des particularités locales, d’encourager cette modalité d’organisation quelque peu tombée en désuétude en dehors de quelques juridictions dont les présidents ou les magistrats sont convaincus de l’intérêt.
 
@@ -1639,7 +1569,6 @@ Depuis 1976, les avis rendus par le médecin du travail quant à l’aptitude m�
 Dans un souci de regroupement du contentieux du travail, la loi du 8 août 2016 a transféré ce contentieux aux conseils de prud’hommes. Depuis l’ordonnance du 22 septembre 2017, les CPH peuvent ainsi rendre des décisions au fond, se substituant le cas échéant à l’avis médical.
 
 <!-- p. 75 -->
-<!-- entete-page: - 75 - -->
 
 Ce transfert a entraîné des difficultés qui ne sauraient s’expliquer uniquement par l’insuffisance du nombre de médecins-inspecteurs.
 
@@ -1664,7 +1593,6 @@ En outre, les évolutions sociales et économiques de nos territoires peuvent co
 [^1]: 1 Loi n° 2011-939 du 10 août 2011 sur la participation des citoyens au fonctionnement de la justice pénale et le jugement des mineurs. 2 Relèvent notamment de la section activité diverses les salariés des particuliers employeurs, les sportifs professionnels, les salariés de chaînes de télévision, les salariés d’établissement d’hospitalisation privé à but lucratif ou encore les salariés de la Comédie française ou du diocèse de Paris.
 
 <!-- p. 76 -->
-<!-- entete-page: - 76 - -->
 
 Dans ce contexte, il pourrait être pertinent de confier aux présidents et vice-présidents la possibilité de moduler l’organisation de leur CPH en supprimant ou regroupant certaines sections.
 
@@ -1683,7 +1611,6 @@ Recommandation n° 45 : Expérimenter, dans plusieurs conseils de prud’hommes,
 [^1]: 1 Art. L. 1454-1-1 du code du travail.
 
 <!-- p. 77 -->
-<!-- entete-page: - 77 - -->
 
 ## 3. Introduction de juges professionnels en première instance et de conseillers prud’hommes en appel
 
@@ -1698,7 +1625,6 @@ Il semble à vos rapporteurs qu’un système s’approchant du modèle belge m�
 Recommandation n° 46 : Expérimenter, dans le ressort de plusieurs cours d’appel, la mise en place de formations de jugement composées de conseillers prud’hommes et de magistrats professionnels, tant en première instance qu’en appel, permettant de conjuguer connaissance du monde du travail et compétence juridique et juridictionnelle.
 
 <!-- p. 79 -->
-<!-- entete-page: - 79 - -->
 
 # EXAMEN EN COMMISSION
 
@@ -1721,7 +1647,6 @@ Nous n’avons toutefois pas limité nos travaux aux conseils de prud’hommes, 
 Nos déplacements ont même dépassé le cadre de l’hexagone, puisque nous nous sommes rendus en Belgique afin d’y étudier l’ordre juridictionnel du travail.
 
 <!-- p. 80 -->
-<!-- entete-page: - 80 - -->
 
 Les conseils de prud’hommes font l’objet de critiques. Certaines sont assises sur des préjugés infondés. On entend parfois que tel conseil de prud’hommes donnerait systématiquement raison aux employeurs, tel autre aux salariés, ou que les décisions rendues seraient aléatoires, non motivées ou infondées en droit.
 
@@ -1742,7 +1667,6 @@ Troisièmement, les causes de ces difficultés sont multiples. Les conseils de p
 Enfin, le rôle de juge à part entière des conseillers prud’hommes est trop souvent insuffisamment intériorisé par les magistrats professionnels, les justiciables, les avocats, mais également par les conseillers prud’hommes eux-mêmes. Nous avons ainsi pu constater que certains conseils de prud’hommes peinent à fonctionner comme de vraies juridictions et tendent à reproduire au sein de ce qui devrait être un lieu de justice impartial les tensions sociales, voire politiques, locales.
 
 <!-- p. 81 -->
-<!-- entete-page: - 81 - -->
 
 Mme Corinne Féret, rapporteure. – Notre rapport formule une série de propositions de nature à améliorer le fonctionnement de la justice prud’homale.
 
@@ -1763,7 +1687,6 @@ En parallèle, les modes amiables de règlement des différends, notamment la m�
 Par ailleurs, nous avons pu constater que les conseils de prud’hommes ne se sont pas emparés de la possibilité qui leur a été offerte par la loi du 6 août 2015 d’orienter les affaires les plus complexes directement devant une formation de départage ou un bureau de jugement restreint. Nous proposons que l’orientation vers une formation de jugement présidée par un magistrat soit de droit si les parties le demandent.
 
 <!-- p. 82 -->
-<!-- entete-page: - 82 - -->
 
 De bonnes relations entre le conseil de prud’hommes et les avocats du ressort permettent d’accélérer les procédures, en fluidifiant les échanges de pièces et en limitant le nombre de renvois. Il convient donc d’encourager les conseils de prud’hommes à conclure des conventions avec les barreaux locaux.
 
@@ -1786,7 +1709,6 @@ Il convient enfin d’assurer dans chaque conseil de prud’hommes l’existence
 Il semble souhaitable que les fonctions de président ou de vice-président de conseil ne soient pas toujours confiées aux mêmes personnes durant des décennies. Nous proposons donc d’instaurer une limitation dans le temps du nombre de mandats consécutifs de président ou de vice-président de conseil de prud’hommes.
 
 <!-- p. 83 -->
-<!-- entete-page: - 83 - -->
 
 En outre, les magistrats professionnels et les juges consulaires se sont vu imposer une obligation de déclaration d’intérêts pour prévenir en amont les risques de conflits d’intérêts. Il nous semble que cette obligation devrait être étendue aux conseillers prud’hommes.
 
@@ -1805,7 +1727,6 @@ Les conseillers prud’hommes doivent être en mesure d’exercer au mieux leur 
 Nous recommandons également la mise en place d’une obligation de formation continue, assurée par l’école nationale de la magistrature (ENM). Cette formation continue obligatoire ne remettrait pas en cause la possibilité pour les organismes agréés relevant des organisations syndicales et professionnelles de proposer des formations aux conseillers prud’hommes, mais le programme de ces formations, défini par un arrêté datant de 1981, devra en tout cas être actualisé. En complément, il nous semble souhaitable que les formations dispensées par l’ENM aux magistrats professionnels, et qui sont déjà ouvertes à d’autres publics, soient également rendues accessibles aux conseillers prud’hommes, dans la limite des places disponibles.
 
 <!-- p. 84 -->
-<!-- entete-page: - 84 - -->
 
 Enfin, il est indispensable d’accroître les moyens informatiques des conseils de prud’hommes, ne serait-ce que pour développer l’accès aux ressources juridiques en ligne internes au ministère de la justice et mettre à disposition des conseillers prud’hommes des trames de jugement et de motivation. Ces outils font cruellement défaut à ce jour.
 
@@ -1822,7 +1743,6 @@ La justice prud’homale est, et doit rester, une justice de proximité. La ques
 À cet égard, le nouveau formulaire de saisine mis en place depuis 2016 a fait l’objet de nombreuses critiques. Toutefois, il convient de rappeler que ce formulaire n’est pas obligatoire, mais qu’il vise uniquement à aider le justiciable à rédiger une demande comportant tous les éléments nécessaires à sa recevabilité. Plutôt que de revenir sur ce formulaire, nous considérons qu’il est nécessaire que les conseils de prud’hommes développent des partenariats avec les différentes structures d’accès au droit que sont notamment les conseils départementaux d’accès au droit et les maisons de la justice et du droit, afin que les justiciables soient mieux accompagnés.
 
 <!-- p. 85 -->
-<!-- entete-page: - 85 - -->
 
 Dans le cadre de la carte judiciaire actuelle, il pourrait par ailleurs être intéressant de développer les audiences foraines afin de renforcer la proximité de la justice du travail dans des sites judiciaires dépourvus de conseil de prud’hommes. Nous l’avons, par exemple, vu en Belgique, où la réduction du nombre de juridictions, opérée il y a quelques années, s’est accompagnée d’un maintien des lieux de justice.
 
@@ -1843,7 +1763,6 @@ La répartition des sections des conseils de prud’hommes apparaît parfois ina
 Certains litiges complexes pourraient justifier l’intervention d’un magistrat professionnel, non pas pour décider à la place des conseillers prud’hommes, mais pour les aider à décider. Nous recommandons donc que soit expérimenté, dans le ressort de deux ou trois cours d’appel, le renvoi systématique devant une formation de départage de certaines affaires. Il pourrait s’agir, par exemple, des affaires portant sur un montant supérieur à un certain seuil ou des licenciements dont la nullité est alléguée.
 
 <!-- p. 86 -->
-<!-- entete-page: - 86 - -->
 
 Enfin, notre déplacement en Belgique nous a permis d’étudier le modèle belge, qui nous a paru particulièrement intéressant. La Belgique avait jusqu’aux années 1970 un système proche du nôtre, mais l’a réformé en introduisant, d’une part, des magistrats professionnels en première instance et, d’autre part, des juges non professionnels en appel. Ce système semble donner satisfaction à tous les acteurs de la justice du travail, chacun constatant la complémentarité que l’autre peut lui apporter. Nous recommandons donc d’expérimenter, dans le ressort de deux ou trois cours d’appel, la présence systématique de magistrats professionnels dans les formations de jugement des conseils de prud’hommes et, dans le même temps, l’introduction de conseillers prud’hommes au sein des cours d’appel, quand elles ont à connaître de recours contre des jugements de conseils de prud’hommes, permettant de combiner la connaissance du monde du travail et les compétences juridiques et juridictionnelles.
 
@@ -1862,7 +1781,6 @@ Nous avons constaté une incompréhension mutuelle entre les conseillers et les 
 Mme Pascale Gruny, rapporteur. – Les demandes portent surtout sur la formation, que les anciens réclament – les nouveaux conseillers prud’hommes reçoivent une formation initiale minimale par l’ENM. C’est pourquoi le rapport d’information insiste sur la formation, qui permettrait des échanges plus faciles entre les juges professionnels et les juges du monde du travail.
 
 <!-- p. 87 -->
-<!-- entete-page: - 87 - -->
 
 M. André Reichardt. – La mission d’information s’est rendue en Belgique, où les modalités de fonctionnement sont différentes.
 
@@ -1885,7 +1803,6 @@ Mme Cathy Apourceau-Poly. – La loi de programmation 2018-2022 et de réforme p
 En matière prud’homale, les délais sont souvent longs. En 2004, une procédure durait environ douze mois et demi, contre seize mois et demi en 2018. La fusion ne va-t-elle pas aggraver ces délais ? Nombreux sont les conseillers prud’homaux qui craignent cette fusion, laquelle anticipe selon nous la fin des conseils de prud’hommes. Or il s’agit d’une juridiction composée paritairement par des conseillers salariés et employeurs. La loi de programmation constitue-t-elle une étape vers la professionnalisation de la justice prud’homale ? Cette situation ne va-t-elle pas créer plus d’inégalités pour les salariés ?
 
 <!-- p. 88 -->
-<!-- entete-page: - 88 - -->
 
 M. Pierre-Yves Collombat. – Ce rapport d’information conserve l’idée fondamentale de ce qu’est la justice prud’homale et de ce qui constitue sa particularité. J’approuve cette lecture.
 
@@ -1904,7 +1821,6 @@ Sur la question des motifs de contestation des jugements, le problème, c’est 
 Ce constat s’explique aussi par le fait que les situations qui arrivent devant les conseils de prud’hommes sont souvent très conflictuelles et n’ont pu se résoudre par le biais d’une rupture conventionnelle.
 
 <!-- p. 89 -->
-<!-- entete-page: - 89 - -->
 
 Mme Pascale Gruny, rapporteur. – On note une baisse du contentieux de l’ordre de 43 % entre 2005 et 2018. Cependant, on constate une grande disparité entre les conseils de prud’hommes. La réforme de 2015 est encore trop récente pour se traduire dans les chiffres, mais je pense que ceux-ci vont s’améliorer.
 
@@ -1929,7 +1845,6 @@ Un certain nombre de raisons expliquent la baisse du contentieux : la diminution
 La fusion des greffes, qui n’a pas été acceptée par le Sénat, est aujourd’hui prévue par la loi. Nous recommandons que des moyens suffisants soient assurés pour que cette évolution puisse se faire dans de bonnes conditions.
 
 <!-- p. 90 -->
-<!-- entete-page: - 90 - -->
 
 Nous sommes très attachées à la spécificité de la justice prud’homale à la française et au paritarisme. Notre rapport d’information ne remet absolument pas en cause cette particularité. Nous tenons à ce que le monde de l’entreprise soit présent au sein de la justice du travail.
 
@@ -1952,7 +1867,6 @@ Certains conseils de prud’hommes fonctionnent bien, d’autres non. Des adapta
 Selon nous, la fusion des TGI et des TI n’entraînera pas une spécialisation plus importante des juges départiteurs. Il n’y a pas une grande marge de manœuvre à attendre de ce côté-là, pour répondre à Philippe Bonnecarrère.
 
 <!-- p. 91 -->
-<!-- entete-page: - 91 - -->
 
 Mme Frédérique Puissat. – Loin de moi l’idée de me faire le porte-parole du Gouvernement, mais force est pourtant de constater que la position de certains conseillers prud’homaux sur le plafond des indemnités prud’homales pour licenciement abusif, issu des ordonnances réformant le code du travail, a posé un certain nombre de questions. Certains conseillers prud’homaux se sont opposés aux ordonnances en appliquant leur propre barème, ce qui n’est pas allé sans poser un problème d’image pour les prud’hommes.
 
@@ -1975,7 +1889,6 @@ Lors de nos rencontres, nous nous sommes rendu compte que les avocats étaient l
 La barémisation est un sujet d’actualité, qui montre la différence d’appréciation entre les conseils de prud’hommes. Chaque conseil applique comme il l’entend les lois ou la jurisprudence. Certains ne tiennent pas compte de la jurisprudence, considérant que c’est leur interprétation de la loi qui compte.
 
 <!-- p. 92 -->
-<!-- entete-page: - 92 - -->
 
 Certains font de la barémisation un objet de réaction fort. Le conseil de prud’hommes de Louviers a saisi la Cour de cassation ; elle doit rendre son avis le 17 juillet prochain. Nous saurons alors ce qu’il en est de l’harmonisation des pratiques, puisque cette interprétation devrait s’imposer à tous les conseils de prud’hommes.
 
@@ -1994,7 +1907,6 @@ Mme Nathalie Delattre, rapporteure. – Je veux aussi insister sur l’archaïsm
 Certes, les magistrats professionnels se plaignent de l’absence de motivation ou de la mauvaise qualité des décisions rendues, mais de quels moyens disposent les conseillers prud’homaux pour rendre des décisions de meilleure qualité ? Il y a une vraie différence de traitement entre les magistrats professionnels et les conseillers prud’homaux dans les moyens informatiques alloués. Il y a une révolution considérable à faire en la matière ; c’est urgent.
 
 <!-- p. 93 -->
-<!-- entete-page: - 93 - -->
 
 Comme le disait Agnès Canayer, il est nécessaire que les conseillers prud’hommes aient le même statut que les magistrats, qu’ils portent la robe, voire changent de nom pour s’appeler juges de prud’hommes, dans un tribunal de prud’hommes, pour être considérés et reconnus par l’institution judiciaire. Actuellement, les conseillers sont écartelés entre le ministère de la justice et celui des affaires sociales ; le ministère de la justice doit prendre son entière responsabilité. Les justiciables veulent souvent demander des conseils, or les conseillers sont là pour juger, et non conseiller. Le changement de nom leur permettrait d’asseoir leur rôle.
 
@@ -2005,7 +1917,6 @@ M. Gérard Dériot, président. – Merci et félicitations pour ce travail dét
 Les commissions autorisent la publication du rapport d’information.
 
 <!-- p. 95 -->
-<!-- entete-page: - 95 - -->
 
 # LISTE DES PERSONNES ENTENDUES
 
@@ -2056,7 +1967,6 @@ Direction générale du travail
 - Gaëlle Florin, consultante (société mc2i Groupe)
 
 <!-- p. 96 -->
-<!-- entete-page: - 96 - -->
 
 Cour de cassation
 
@@ -2097,7 +2007,6 @@ Cour de cassation
 - Daniel Fontanaud, président de chambre à la cour d’appel de Paris
 
 <!-- p. 97 -->
-<!-- entete-page: - 97 - -->
 
 UNSa Services judiciaires
 
@@ -2138,7 +2047,6 @@ UNSa Services judiciaires
 - Armand Suicmez, chargé de mission à la direction des affaires publiques
 
 <!-- p. 98 -->
-<!-- entete-page: - 98 - -->
 
 Confédération des petites et moyennes entreprises (CPME)
 
@@ -2181,7 +2089,6 @@ Confédération des petites et moyennes entreprises (CPME)
 - Grégoire Jaquemet, médiateur, vice-président de section au conseil de prud’hommes de Chartres
 
 <!-- p. 99 -->
-<!-- entete-page: - 99 - -->
 
 Centre Yvelines Médiation (CYM)
 
@@ -2202,7 +2109,6 @@ Centre Yvelines Médiation (CYM)
 - Christine Rostand, magistrate honoraire, auteur du rapport au Premier ministre de la mission de soutien et d’accompagnement à la réforme de la justice prud’homale (avril 2017)
 
 <!-- p. 101 -->
-<!-- entete-page: - 101 - -->
 
 # LISTE DES DÉPLACEMENTS
 
@@ -2213,7 +2119,6 @@ Déplacement du mercredi 18 avril 2018 (Paris) Conseil de prud’hommes de Paris
 Conseil de prud’hommes de Nanterre Bernard Keime-Robert-Houdin, premier président de la cour d’appel de Versailles Jacques Cholet, avocat général près la cour d’appel de Versailles Anne Beauvois, première vice-présidente au tribunal de grande instance de Nanterre Mireille Semeriva, première vice-présidente au tribunal de grande instance de Nanterre, chef du pôle social Auriane Le Quellec, directrice des services de greffe Michel André, président du conseil de prud’hommes de Nanterre Pascale Morelle, vice-présidente du conseil de prud’hommes de Nanterre Anne Terchel-Saadi, directrice de greffe Georges Chasseuil, conseiller prud’homme Jean-Denis Dumont, conseiller prud’homme Fabrice Gourlay, conseiller prud’homme Jean-Paul Imhoff, conseiller prud’homme Geneviève Laurens, conseiller prud’homme Marc-Antoine Marcantoni, conseiller prud’homme
 
 <!-- p. 102 -->
-<!-- entete-page: - 102 - -->
 
 Rencontre avec des avocats du barreau de Nanterre :
 
@@ -2224,7 +2129,6 @@ Geneviève Alessandri Brigitte Batejat Nathalie Brandon Marie-Paule Descamps Pau
 Conseil de prud’hommes de Bordeaux Yves Manin, président Laurence Gautier, vice-présidente Brigitte Cros, directrice de greffe Rencontre avec des conseillers prud’hommes Rencontre avec des avocats du barreau de Bordeaux Cour d’appel de Bordeaux Gracieuse Lacoste, première présidente Catherine Pignon, procureure générale Éric Veyssière, président de chambre, référent du pôle social de la cour d’appel Isabelle Lauqué, secrétaire générale de la première présidence Anne Marie Lacour-Rivière, greffier à chambre sociale de la cour d’appel Pierre Petriat, premier vice-président, en charge du tribunal d’instance de Bordeaux, magistrat coordonnateur Sylvie Heras de Pedro, vice-présidente, juge départiteur, magistrat référent du conseil de prud’hommes de Bordeaux Corinne Jacquemin, vice-présidente, juge départiteur École nationale de la magistrature Olivier Leurent, directeur Alysse Daudet, service e-formation
 
 <!-- p. 103 -->
-<!-- entete-page: - 103 - -->
 
 ## Déplacement du lundi 25 juin 2018 (Poissy)
 
@@ -2235,7 +2139,6 @@ Conseil de prud’hommes de Poissy Laurent Devimes, président Daniel Saubois, v
 Cour d’appel de Versailles Bernard Keime-Robert-Houdin, premier président Estelle Jond-Necand, secrétaire générale de la première présidence Jean-François de Chanville président de chambre sociale Philippe Flores, président de chambre sociale Hélène Prud’homme président de chambre sociale Olivier Fourmy président de chambre sociale Luc Leblanc, président de chambre sociale Eurydice Chabant, directrice de greffe Anne Morel, directrice de greffe, responsable du service des chambres sociales Myriam Boudjerra, greffière, en charge de la médiation sociale Alain Delangle, président du conseil de prud’hommes de Versailles Catherine Mary, vice-président du conseil de prud’hommes de Versailles Frédéric Aussedat, président de la section encadrement Jean-Claude Jaillot, président de la section industrie
 
 <!-- p. 104 -->
-<!-- entete-page: - 104 - -->
 
 Christophe Mackowiak, président du tribunal de grande instance de Versailles Marie-Françoise Zanchetta, directrice de greffe Valérie de Larminat, juge départiteur Christine Blanchard-Masi, bâtonnier de Versailles David Métin, président de la commission du droit du travail du barreau de Versailles Pascale Loue-Williaume, conseiller, déléguée régionale de l’Union syndicale des magistrats Sylvie Borrel, conseiller, déléguée régionale du Syndicat de la magistrature Catherine Assioma, directrice de greffe, UNSa Services judiciaires Alain Richard, adjoint administratif, UNSa Services judiciaires
 
@@ -2244,7 +2147,6 @@ Christophe Mackowiak, président du tribunal de grande instance de Versailles Ma
 Cour d’appel de Rouen Marie-Christine Leprince-Nicolay, première présidente Frédéric Benet-Chambellan, procureur général Bruno Poupet, président de chambre Laurence de Surirey, conseillère Anne Roger-Minne, conseillère Anne Denisse, vice-présidente au tribunal de grande instance du Havre, juge départiteur Catherine Boisard, juge au tribunal de grande instance de Dieppe, juge départiteur Julien Février, juge au tribunal de grande instance d’Évreux, juge départiteur Anne-Laure Renault, juge au tribunal de grande instance de Rouen, juge départiteur Véronique Aguilo, directrice du greffe du conseil de prud’hommes d’Évreux Sandrine Belhache-Diet, directrice du greffe du conseil de prud’hommes de Rouen Marie-Noëlle Bernard, directrice du greffe du conseil de prud’hommes de Bernay Catherine Cheneau, directrice du greffe du tribunal de grande instance d’Évreux Corinne Dussard, directrice du greffe du conseil de prud’hommes du Havre Carole Tozzo, directrice du greffe du conseil de prud’hommes de Louviers Julie Veniat, chef de service au greffe du tribunal de grande instance de Rouen Pascale Guérard-Berquer, bâtonnier du Havre Xavier d’Halescourt, avocat au barreau du Havre Anita Mallet, bâtonnier d’Évreux Thierry Brulard, avocat au barreau d’Évreux Linda Mechantel, bâtonnier de Rouen Marie-Pierre Ogel, bâtonnier de Dieppe Laure Cobert, avocat au barreau de Dieppe Mariette Vinas, Union syndicale des magistrats Guilaine Lefebvre, UNSa Services judiciaires Sandrine Belhache-Diet, CGT Chancellerie et Services judiciaires
 
 <!-- p. 105 -->
-<!-- entete-page: - 105 - -->
 
 Conseil de prud’hommes de Louviers Didier Lager, président du conseil de prud’hommes de Rouen Nathalie Marie, vice-présidente du conseil de prud’hommes de Rouen Bernard Louart, vice-président du conseil de prud’hommes de Dieppe Gilles Sapin, vice-président du conseil de prud’hommes d’Évreux Frédéric Savary, vice-président du conseil de prud’hommes de Bernay Thierry Philippot, conseiller au conseil de prud’hommes de Louviers Carole Tozzo, directrice du greffe du conseil de prud’hommes de Louviers
 
@@ -2253,7 +2155,6 @@ Conseil de prud’hommes de Louviers Didier Lager, président du conseil de prud
 Conseil de prud’hommes d’Arras Christian Estadieu, président du conseil de prud’hommes Martine Kunc, directrice de greffe Claudine Delattre, juge départiteur Rencontre avec des avocats du barreau d’Arras Cour d’appel de Douai Guy Pasquier de Franclieu, premier président de la cour d’appel Marie-Suzanne Le Quéau, procureure générale près la cour d’appel Philippe Dupriez, directeur délégué à l’administration interrégionale judiciaire Rencontre avec des magistrats de la chambre sociale Rencontre avec des organisations syndicales de magistrats et de fonctionnaires de greffe Céline Syska,  juge départiteur Conseil de prud’hommes de Douai Bruno Adamo, président du conseil de prud’hommes Salvatore Di Prima, vice-présidente du conseil de prud’hommes Nadine Faidherbe, directrice de greffe Rencontre avec des avocats du barreau de Douai
 
 <!-- p. 106 -->
-<!-- entete-page: - 106 - -->
 
 ## Déplacement du vendredi 23 novembre 2018 (Mons, Belgique)
 
@@ -2266,7 +2167,6 @@ Tribunal de grande instance de Saint-Quentin Olivier Michelet, président Sabine
 Jérôme Lavalois, bâtonnier Dorothée Delvallez Alexia Delvienne Aude Gilbert-Carlier Pierre Lombard Stéphane Fabing Nathalie Carpentier Conseil de prud’hommes de Péronne Bruno Eliot, président Mireille Fabre, directrice de greffe Rencontre avec des conseillers prud’hommes Jean-Marie Camus, avocat honoraire au barreau d’Amiens
 
 <!-- p. 107 -->
-<!-- entete-page: - 107 - -->
 
 ## Déplacement des lundi 4 et mardi 5 mars 2019 (Martigues, Digne-les-Bains et Aix-en-Provence)
 
@@ -2275,7 +2175,6 @@ Conseil de Prud’hommes de Martigues Claudette Montoya, présidente Jean-Paul S
 Francis Alba Mounir Ali Abdou Nadia Belaïd Serge Bodrero Cécile Boniface Jean-André Bordarampe Patrick Bouhnik Dominique Capela Jean-Marie Casartelli Mrius Garoiu Norma Marzio Franck Millo Marc Nicaise Annette Nussac Jacqueline Peleyrol Émile Rodriguez Maryse Roussat Anne Seneclauze Faïza Sontag Marc Terpant Frédéric Tuech Conseil de Prud’hommes de Digne-les-Bains Sylvain Raspail, président François Labourdette, vice-président Lise Frison, cheffe de greffe Gaëlle Martin, juge au tribunal d’instance de Digne-les-Bains, juge départiteur Tribunal de grande instance de Digne-les-Bains Jean-Paul Risterucci, président Cour d’appel d’Aix-en-Provence Éric Négron, premier président Robert Gelli, procureur général
 
 <!-- p. 108 -->
-<!-- entete-page: - 108 - -->
 
 Rencontre avec des représentants des conseils de prud’hommes du ressort de la cour d’appel :
 
@@ -2288,26 +2187,22 @@ Agnès Michel, présidente de chambre Jean-Luc Thomas, président de chambre Cat
 Françoise Gaudin, première vice-présidente au tribunal de grande instance d’Aix-en-Provence Antoine Leperchey, vice-président au tribunal de grande instance de Draguignan Conseil de Prud’hommes  d’Aix-en-Provence Gilbert Magnan, président Muriel Sassi, vice-présidente Christine Allard, directrice de greffe Rencontre avec des conseillers prud’hommes
 
 <!-- p. 109 -->
-<!-- entete-page: - 109 - -->
 
 Déplacement du lundi 1er avril 2019 (Bourges) Conseil de prud’hommes de Bourges Jean-Paul Vadrot, président du conseil de prud’hommes de Bourges Reine Aletti, vice-présidente du conseil de prud’hommes de Bourges Marc Dufond, président du conseil de prud’hommes de Châteauroux Laurence Barrière, vice-présidente du conseil de prud’hommes de Châteauroux Olivier Gaultier, directeur du greffe Elisabeth Grenin, présidente du conseil de prud’hommes de Nevers Eric Guegueniat, chef du greffe Dominique de Montalivet, président de la section agriculture du conseil de prud’hommes de Bourges Didier Martinet vice-président de la section agriculture Philippe Texier, président de la section commerce Jean-Michel Damien, vice-président de la section commerce Xavier Bensac, président de la section encadrement Yves Martin, vice-président de la section encadrement Simon Fouassier, président de la section agriculture du conseil de prud’hommes de Châteauroux Xavier Courtin, président de la section encadrement Christine Pépin, vice-présidente de la section industrie Dominique Lamotte, vice-président de la section activités diverses Laurence Mieszala, greffière principale au conseil de prud’hommes de Bourges Martine Pouget, greffière principale Karine Proust, adjointe administrative Cour d’appel de Bourges Mauricette Danchaud première présidente Dominique Le Bas de Bouclans avocat général Fabienne Pouget, conseillère à la chambre sociale Stéphane Benmimoune, juge au tribunal d’instance de Nevers, juge départiteur Anne-France Lusseau-Perrinetti, juge au tribunal d’instance de Bourges, juge départiteur Florence Pillet, juge au tribunal d’instance de Bourges, juge départiteur Yannick Gressot, président du tribunal de grande instance de Bourges Jean-Marc Acolas, directeur de greffe du tribunal de grande instance de Bourges Stéphanie Jamet, bâtonnier de Bourges Christel Jousse, bâtonnier de Châteauroux
 
 <!-- p. 110 -->
-<!-- entete-page: - 110 - -->
 
 ## Déplacement du mardi 18 juin 2019 (Paris)
 
 École nationale de la magistrature Sophie Parmantier, magistrate, adjointe à la sous-directrice du département des formations professionnelles spécialisées, chef du pôle de formation des conseillers prud’hommes, coordonnatrice de formation Céline Hildenbrandt, magistrate, coordonnatrice de formation Myriam Segond, magistrate, coordonnatrice de formation Corinne Boucher, directrice des services de greffe judiciaires, coordonnatrice de formation Marie-Bernard Breton, présidente de chambre honoraire à la cour d’appel de Paris, formatrice de conseillers prud’hommes
 
 <!-- p. 111 -->
-<!-- entete-page: - 111 - -->
 
 # LISTE DES CONTRIBUTIONS ÉCRITES
 
 Fédération des particuliers employeurs (FEPEM) Union des employeurs de l’économie sociale et solidaire (UDES) Union syndicale Solidaires
 
 <!-- p. 113 -->
-<!-- entete-page: - 113 - -->
 
 # CONTRIBUTION DU GROUPE COMMUNISTE
 

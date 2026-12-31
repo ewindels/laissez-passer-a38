@@ -40,7 +40,6 @@ SESSION ORDINAIRE DE 2024-2025
 # Présidence de M. Frédéric Valletoux, président
 
 <!-- p. 2 -->
-<!-- entete-page: — 2 — -->
 
 La réunion commence à neuf heures trente.
 
@@ -67,7 +66,6 @@ M. le rapporteur général. Ce sujet avait fait l’objet d’un autre amendemen
 M. Thibault Bazin (DR). L’addiction aux jeux en ligne est un fléau, notamment pour les jeunes générations, susceptibles de perdre la notion du temps et de se marginaliser socialement, voire de développer d’autres addictions. Cependant, les courses hippiques sont également visées par cet amendement : pourrait-il être rédigé de façon à ne pas affecter la filière équine – éleveurs, agriculteurs, hippodromes présents dans soixante-huit départements, fonds Éperon en partenariat avec les collectivités locales ? J’ai la chance d’avoir été maire d’une commune comportant un haras et j’ai pu en constater les multiples effets bénéfiques, y compris sur le sport et la formation. Lors des jeux Olympiques, nous avons tous été émerveillés par l’apport de la filière équine. Soyons prudents.
 
 <!-- p. 3 -->
-<!-- entete-page: — 3 — -->
 
 M. Jérôme Guedj (SOC). Je note que vous faites une différence de traitement selon les amendements, monsieur le rapporteur général. L’amendement AS123 portait sur un sujet aussi essentiel et j’aurais préféré que vous arguiez pour le rejeter de l’adoption hier d’un amendement ayant le même objectif et rendant obligatoire le nutri-score pour les industriels, sous peine de sanction financière : il donne un signal extrêmement important et j’espère qu’il tiendra jusqu’à la fin de la discussion en séance publique, même après le 49.3.
 
@@ -88,7 +86,6 @@ L’amendement AS80 vise pour sa part à moduler la TSA de façon à favoriser l
 M. Sébastien Peytavie (EcoS). Mon amendement me permet de lancer un débat important sur la question de la santé mentale et le dispositif Mon soutien psy : l’enjeu est de taille, puisque son coût est de 170 millions d’euros. L’état des centres médico-psychologiques (CMP) et des centres médico-psycho-pédagogiques (CMPP) est connu : les psychologues manquent, les délais sont très longs – il faut un an à un an et demi pour avoir un rendez-vous. Les gens n’ont pas accès à ces dispositifs, qui concernent des troubles plus légers, quand ils en ont besoin, et ne bénéficient pas de séances suffisamment longues. L’amendement vise donc à minorer de 5 % la TSA sur les contrats de complémentaires prévoyant des prises en charge spécifiques pour ce type de consultations. L’enveloppe actuelle de 170 millions d’euros pourrait être fléchée vers les CMP, ce qui permettrait de créer 800 équivalents temps plein (ETP).
 
 <!-- p. 4 -->
-<!-- entete-page: — 4 — -->
 
 M. le rapporteur général. Messieurs Guedj et Peytavie, ne me faites pas dire ce que je n’ai pas dit : je soutiens la promotion de la pratique sportive, en prévention primaire ou secondaire. Je connais les difficultés de mise en application dans les territoires : lorsque j’étais président d’une intercommunalité, j’ai financé une politique sportive visant à accompagner les problématiques de santé.
 
@@ -111,7 +108,6 @@ M. Jérôme Guedj (SOC). Notre amendement mentionne les thérapies non médicame
 Par ailleurs, comme l’a évoqué Stéphanie Rist, un débat sur l’articulation entre organismes complémentaires et de base est nécessaire. D’après le dossier de presse, le PLFSS comporte une disposition sur l’augmentation du ticket modérateur – 5 milliards d’euros dits de « rationalisation » –, mais nous n’en débattrons pas, puisque cela relève de l’objectif national de dépenses d’assurance maladie (Ondam). Les conséquences de cette hausse sur les mutuelles et sur le reste à charge pour les patients et les usagers mériteraient pourtant d’être évoquées.
 
 <!-- p. 5 -->
-<!-- entete-page: — 5 — -->
 
 M. le président Frédéric Valletoux. Le ticket modérateur relevant du domaine réglementaire, il nous échappe.
 
@@ -136,7 +132,6 @@ Amendement AS901 de M. Benjamin Lucas-Lundy
 Suivant l’avis du rapporteur général, la commission rejette l’amendement.
 
 <!-- p. 6 -->
-<!-- entete-page: — 6 — -->
 
 # TITRE II CONDITIONS GÉNÉRALES DE L’ÉQUILIBRE FINANCIER DE LA SÉCURITÉ SOCIALE
 
@@ -157,7 +152,6 @@ M. Hadrien Clouet (LFI-NFP). Le groupe LFI-NFP votera les amendements de suppres
 Comment combiner le refus de piller les ressources de la sécurité sociale avec votre politique, qui fait l’inverse ? Des mesures comme l’allégement de contribution sociale généralisée (CSG) pour les ruptures collectives des fonctionnaires, la réduction du taux de cette même contribution de 9,2 % à 6,6 %, le « bandeau famille », les allégements généraux de cotisations, les exonérations sur les heures supplémentaires et sur les suppléments d’intéressement ou l’abattement sur la contribution sociale de solidarité des sociétés, sont totalement ou partiellement non compensées, pour un coût total faramineux à la charge de la sécurité sociale.
 
 <!-- p. 7 -->
-<!-- entete-page: — 7 — -->
 
 La suppression de l’article vise à demander au Gouvernement de cesser enfin de priver volontairement la sécurité sociale de ses ressources.
 
@@ -176,7 +170,6 @@ Nous pouvons débattre de la prise en charge de certaines mesures qui ont pesé 
 Mme Joëlle Mélin (RN). La démarche de séparation des branches reste inachevée. Devons-nous finir cette tâche ou non ? Devons-nous continuer de mélanger les budgets de l’État, de la sécurité sociale et des collectivités territoriales, alors que leur essence, leur philosophie, les prélèvements qui les abondent, les personnes qui en bénéficient et les modes de leur contrôle et de leur gestion diffèrent ? Ce sont les transferts et les compensations permanents qui dispensent les responsables de ces comptes d’assurer une gestion parfaite car il y a toujours quelqu’un pour payer. Il y a lieu de conduire une réforme structurelle de la pensée et des usages pour que chacun prenne ses responsabilités et que disparaissent les déficits chroniques.
 
 <!-- p. 8 -->
-<!-- entete-page: — 8 — -->
 
 M. le rapporteur général. Monsieur Guedj, votre amendement à l’article 11 ouvre des crédits pour compenser des exonérations, mais une telle disposition relève du projet de loi de finances (PLF). Je reste défavorable à ces amendements.
 
@@ -199,7 +192,6 @@ M. Damien Maudet (LFI-NFP). Nous présentons également un amendement AS972 de s
 M. Hendrik Davi (EcoS). Nous avons effectivement un problème de recettes et non de dépenses. Nous souhaitons supprimer l’article car, depuis le début de l’examen du PLFSS, nous avons proposé de nouvelles ressources : 12,3 milliards d’euros générés par un calibrage différent des exonérations de cotisations sociales, 3 milliards grâce à l’augmentation de la CSG sur les revenus du capital, 3 milliards grâce au prélèvement des superprofits, 2,2 milliards récupérés sur les exonérations de cotisations sociales sur les heures supplémentaires, 2 milliards grâce à l’adoption, dont nous pouvons nous féliciter, de la taxe sur les milliardaires. Le total représente 22,5 milliards de recettes supplémentaires, de quoi couvrir le déficit de 17 milliards et d’engager 5,5 milliards de dépenses supplémentaires pour les infirmières, les hôpitaux et les retraites.
 
 <!-- p. 9 -->
-<!-- entete-page: — 9 — -->
 
 M. le rapporteur général. Vous avez le droit de proposer la suppression de cet article, mais mon devoir est de vous rappeler son caractère juridiquement obligatoire.
 
@@ -222,7 +214,6 @@ Mme Émeline K/Bidi (GDR). Si l’objectif du PLFSS est de contenir dans l’imm
 Notre amendement AS1566 devance cet appel puisqu’il vise à réaffecter à la branche maladie l’objectif d’amortissement de la dette sociale par la Caisse d’amortissement de la dette sociale (Cades) en 2025. Grâce à cette mesure, la sécurité sociale disposerait d’un budget apte à répondre aux besoins sociaux et de santé en affectant à la branche maladie les 16,8 milliards d’euros qui lui font cruellement défaut.
 
 <!-- p. 10 -->
-<!-- entete-page: — 10 — -->
 
 M. Damien Maudet (LFI-NFP). L’amendement AS1513 est défendu.
 
@@ -253,7 +244,6 @@ M. Damien Maudet (LFI-NFP). L’amendement AS1513 est défendu.
 Suivant l’avis du rapporteur général, la commission rejette l’amendement.
 
 <!-- p. 11 -->
-<!-- entete-page: — 11 — -->
 
 Article 12 : Objectif d’amortissement de la dette sociale et prévisions sur les recettes du Fonds de réserve pour les retraites et du Fonds de solidarité vieillesse pour 2025
 
@@ -280,7 +270,6 @@ Amendements AS691 de M. Yannick Monnet, AS148 de M. Jérôme Guedj, AS1357 de M.
 Mme Émeline K/Bidi (GDR). Vous nous reconnaîtrez une certaine cohérence car notre amendement AS691 s’inscrit dans la même logique que ceux déposés à l’article 11.
 
 <!-- p. 12 -->
-<!-- entete-page: — 12 — -->
 
 Nous souhaitons annuler l’objectif d’amortissement pour 2025. L’enveloppe de 16,28 milliards d’euros doit abonder les branches de la sécurité sociale pour répondre aux besoins sociaux et de santé. Face à l’effondrement de notre système de soins, il est scandaleux de détourner ces milliards des caisses de la sécurité sociale pour nourrir les marchés financiers.
 
@@ -309,7 +298,6 @@ La logique de capitalisation dans laquelle s’inscrit le FRR, qui a réalisé u
 M. le rapporteur général. Vous voulez abonder le FRR par une majoration des accises sur le tabac. Votre proposition est un peu étrange : le lien entre l’assiette de la ressource et la finalité des missions du FRR n’est pas évident. J’en déduis qu’il s’agit d’un amendement d’appel.
 
 <!-- p. 13 -->
-<!-- entete-page: — 13 — -->
 
 En tout état de cause, tout alourdissement de la fiscalité doit être modéré. Les recettes afférentes doivent en priorité réduire les déficits des régimes de retraite plutôt qu’abonder le FRR. Telle est la démarche que j’ai proposée dans les amendements visant à alourdir la fiscalité du tabac adoptés hier.
 
@@ -328,7 +316,6 @@ M. le rapporteur général. Madame Mélin, nous sommes d’accord sur le fond, p
 La commission rejette l’amendement.
 
 <!-- p. 14 -->
-<!-- entete-page: — 14 — -->
 
 Article 13 : Liste et plafonds de trésorerie des régimes et organismes habilités à recourir à des ressources non permanentes et allongement de la durée des ressources non permanentes auxquelles l’Agence centrale des organismes de sécurité sociale peut recourir
 
@@ -351,7 +338,6 @@ Toutefois, le financement à court terme n’est pas tout. Si nous nous privons 
 La commission rejette l’amendement.
 
 <!-- p. 15 -->
-<!-- entete-page: — 15 — -->
 
 Amendement AS976 de Mme Zahia Hamdane
 
@@ -372,7 +358,6 @@ M. le rapporteur général. Monsieur Davi, je vous remercie de prendre soin de m
 Au demeurant, sans vouloir dramatiser la situation, le simple fait que vous preniez la parole montre que le sujet vous préoccupe et que vous pensez comme moi, indépendamment de notre désaccord de fond, qu’il faut faire attention. Je ne sais pas qui, de votre camp qui présente un amendement de suppression de l’article ou de moi, agite le plus les peurs. Si cet amendement n’avait pas été déposé, je ne serais pas obligé d’en présenter clairement les conséquences pratico-pratiques, sous deux mois, sur nos assurés sociaux, le fonctionnement de l’hôpital et les retraites.
 
 <!-- p. 16 -->
-<!-- entete-page: — 16 — -->
 
 La commission rejette l’amendement.
 
@@ -399,7 +384,6 @@ Elle a des conséquences sur l’Ondam, notamment sur l’Ondam hospitalier. Les
 En 2025, le déficit de la CNRACL s’élèvera à 4,8 milliards d’euros. Il dépasserait 11 milliards en 2030. Ce qui est sûr, c’est qu’il faut régler le problème – nous ne pouvons pas laisser un régime de retraites présenter un tel déficit – sans nuire aux dépenses de santé.
 
 <!-- p. 17 -->
-<!-- entete-page: — 17 — -->
 
 Or la hausse du taux des cotisations versées à la CNRACL a pour effet de réduire la hausse de l’Ondam hospitalier de 3,1 % à 2,1 %, son coût étant de 1,1 milliard d’euros sur les 3,3 milliards supplémentaires alloués aux établissements de santé – hôpitaux, cliniques, centres de soins contre le cancer. Il ne faut pas compenser un déficit de cotisations en prélevant des ressources allouées aux soins. Nous n’avons pas à choisir entre les soins et le niveau de retraite des agents hospitaliers. Il faut donc répartir la charge.
 
@@ -418,7 +402,6 @@ M. Nicolas Turquois (Dem). Ce sujet est emblématique des difficultés auxquelle
 La réforme des retraites un temps envisagée visant à appliquer le même système à tous les bénéficiaires et à faire en sorte que tout le monde cotise pour tout le monde était sensée. On s’offusque à juste titre des difficultés dans lesquelles se trouveront les collectivités locales et les hôpitaux, mais il ne faut pas oublier que notre système de retraites aux nombreuses cases n’est plus adapté au monde d’aujourd’hui.
 
 <!-- p. 18 -->
-<!-- entete-page: — 18 — -->
 
 La commission adopte les amendements identiques.
 
@@ -443,7 +426,6 @@ Amendement AS737 de M. Paul-André Colombani
 M. Paul-André Colombani (LIOT). L’article 23 décale de façon pérenne la revalorisation annuelle des pensions de retraite du 1er janvier au 1er juillet. Cette mesure est très gênante en ce qu’elle concernera tout le monde, sans distinction du montant de la retraite. Or dans un contexte de baisse du pouvoir d’achat, faire toujours peser les efforts sur les plus fragiles n’est pas acceptable. Nous proposerons donc la suppression de l’article 23. Par cohérence cet amendement vise à supprimer la référence à cette mesure dans l’annexe.
 
 <!-- p. 19 -->
-<!-- entete-page: — 19 — -->
 
 Suivant l’avis du rapporteur général, la commission rejette l’amendement.
 
@@ -472,7 +454,6 @@ M. Christophe Bentz (RN). Il me semble qu’une majorité se dégageait en faveu
 M. le président Frédéric Valletoux. Il aurait fallu me le signaler au moment du vote. Qui plus est chaque nouveau vote auquel nous avons procédé hier a montré que mon œil n’avait jamais été pris en défaut.
 
 <!-- p. 20 -->
-<!-- entete-page: — 20 — -->
 
 M. Hadrien Clouet (LFI-NFP). Si des collègues ont été inattentifs lors du vote de l’amendement AS737, je leur suggère de prendre leur revanche en votant celui-ci.
 
@@ -505,7 +486,6 @@ M. le rapporteur général. Je vous invite à interpeller le Gouvernement en sé
 Nous partageons les mêmes inquiétudes. Les chiffres présentés dans votre exposé sommaire ne peuvent laisser insensible : 6 millions de Français n’ont pas de médecin traitant, alors même qu’il joue un rôle important.
 
 <!-- p. 21 -->
-<!-- entete-page: — 21 — -->
 
 Il est donc nécessaire de former plus de médecins. Tel était l’objet de ma proposition de loi, votée à l’Assemblée au mois de décembre 2023 et en navette au Sénat, dont, j’espère qu’elle sera adoptée. Au-delà des clivages politiques, nous devons travailler ensemble pour régler ce problème fondamental. Quels que soient les gouvernements, depuis trente ans l’enjeu est de former davantage de médecins pour tenir compte des besoins de la population, de son vieillissement et, surtout, des départs à la retraite des médecins, qui ne sont toujours pas compensés – il faut 2,3 médecins pour en remplacer un, ce qui ne facilite pas la lutte contre les déserts médicaux.
 
@@ -530,7 +510,6 @@ M. Jérôme Guedj (SOC). Je ne le retire pas. La force du symbole est importante
 La commission adopte l’amendement.
 
 <!-- p. 22 -->
-<!-- entete-page: — 22 — -->
 
 Amendement AS163 de Mme Chantal Jourdan
 
@@ -561,7 +540,6 @@ Amendement AS109 de M. Jérôme Guedj
 M. Jérôme Guedj (SOC). L’amendement vise à compenser à l’euro près l’exonération des cotisations sociales sur les heures supplémentaires. Le voter permettrait de solenniser la position de la commission des affaires sociales.
 
 <!-- p. 23 -->
-<!-- entete-page: — 23 — -->
 
 L’annexe au PLFSS donne les orientations des politiques, ce qui lui confère une certaine force. Ce n’est pas un simple dossier de presse de l’exécutif et le législateur a bien la faculté de l’amender.
 
@@ -588,7 +566,6 @@ Ce texte est une forfaiture parlementaire et une trahison du plus grand nombre q
 Les ouvriers vivent jusqu’à 59 ans sans problème sensoriel et physique ; en revanche 40 % des personnes âgées de 62 ans n’ont plus le droit de partir à la retraite et ne sont plus au travail car elles sont cassées ou subissent des discriminations à l’embauche. Vous les avez livrées au patronat et condamnées aux minima sociaux. Tout le monde doit pouvoir profiter de la vie après une vie de travail, il faut donc abroger votre réforme.
 
 <!-- p. 24 -->
-<!-- entete-page: — 24 — -->
 
 Mme Sandrine Runel (SOC). Chez nous, pas d’escroquerie : notre amendement AS158 vise à abroger le report de l’âge légal de départ à la retraite de 62 à 64 ans et la hausse accélérée de la durée de cotisation. La réforme des retraites est injuste car elle pèse sur ceux qui devront travailler plus longtemps qu’espéré, jusqu’à 64 ans, tandis que les cadres et les professions intellectuelles auraient de toute façon travaillé au-delà de cet âge pour atteindre 43 annuités. Elle frappe celles et ceux qui occupent les métiers les plus pénibles, souvent des femmes, grandes perdantes de la réforme puisque la majeure partie du bénéfice de leur congé maternité leur est retirée.
 
@@ -607,7 +584,6 @@ Mme Sandrine Rousseau (EcoS). Par l’amendement AS971, nous proposons égalemen
 C’est un fait : la réforme des retraites a été imposée par un coup de force. Il reste à savoir si la nouvelle assemblée possède une majorité pour l’abroger. Le vote de ces amendements le démontrera.
 
 <!-- p. 25 -->
-<!-- entete-page: — 25 — -->
 
 Mme Béatrice Bellay (SOC). Comme nos collègues, nous demandons par l’amendement AS159 l’abrogation de la réforme des retraites décidée par le Gouvernement, en particulier du report de l’âge de départ à 64 ans. Cette réforme est au bénéfice de quelques-uns, mais surtout au détriment de l’immense majorité de nos concitoyens, dont l’espérance de vie en bonne santé est de 63 ans. Plus d’un an après son entrée en vigueur, elle n’est toujours pas acceptée par les Français ; elle est d’ailleurs probablement à l’origine de la crise politique que nous vivons. En usant des artifices d’une Ve République à bout de souffle, à coup de 49.3 à répétition, le Gouvernement a dénié la volonté des Français. Cette volonté, nous voulons la respecter ; c’est l’objet de notre amendement.
 
@@ -622,7 +598,6 @@ M. Christophe Bentz (RN). Je ne comprends pas pourquoi la gauche n’a pas retir
 M. Louis Boyard (LFI-NFP). Je ne comprends rien à la position du Rassemblement National. Dans la campagne des législatives, M. Bardella a dit qu’il ne voulait pas abroger la réforme des retraites ; vous avez ensuite affirmé que vous étiez pour la retraite à 62 ans, mais dans votre programme, elle est passée à 66 ans. Quand nous avons proposé un amendement avec la conférence de financement, vous ne l’avez pas voté afin de ne pas augmenter les cotisations. En définitive, vous nous avez soumis un texte qui entend financer une réforme en faisant travailler certains jusqu’à 64 ans pour financer la retraite à 62 ans...
 
 <!-- p. 26 -->
-<!-- entete-page: — 26 — -->
 
 En vérité, le Rassemblement National ne veut pas abroger la réforme des retraites ; sinon, il saurait comment le financer, il n’aurait pas bégayé pendant la campagne des législatives, et il ne proposerait pas de faire travailler des gens jusqu’à 66 ou 67 ans. Les Français n’ont pas la mémoire courte ; ce vote révélera si vous avez des convictions ou si vous êtes des Bardella en puissance.
 
@@ -645,7 +620,6 @@ Votent pour :
 Mme Ségolène Amiot, Mme Béatrice Bellay, M. Christophe Bentz, M. Théo Bernhardt, M. Louis Boyard, M. Hadrien Clouet, M. Paul-André Colombani, M. Hendrik Davi, Mme Sandra Delannoy, M. Gaëtan Dussausaye, Mme Karen Erodi, M. Guillaume
 
 <!-- p. 27 -->
-<!-- entete-page: — 27 — -->
 
 Florquin, M. Thierry Frappé, Mme Océane Godard, M. Jérôme Guedj, Mme Zahia Hamdane, Mme Florence Herouin-Léautey, Mme Chantal Jourdan, Mme Émeline K/Bidi, Mme Katiana Levavasseur, M. René Lioret, Mme Christine Loir, M. Benjamin Lucas-Lundy, M. Damien Maudet, Mme Joëlle Mélin, M. Thomas Ménagé, M. Serge Muller, M. Sébastien Peytavie, Mme Lisette Pollet, Mme Angélique Ranc, M. Jean-Hugues Ratenon, Mme Sandrine Rousseau, Mme Sandrine Runel, Mme Sabrina Sebaihi, M. Emmanuel Taché de la Pagerie, Mme Céline Thiébault-Martinez et Mme Mélanie Thomin.
 
@@ -672,7 +646,6 @@ M. le rapporteur général. Nous avons tous défendu cette bonification, elle a 
 M. Thibault Bazin (DR). Cette bonification faisait partie des avancées de la fameuse loi de financement rectificative de la sécurité sociale sur laquelle nos collègues veulent revenir. Il est d’ailleurs étonnant qu’une majorité souhaite abroger la réforme des retraites qu’elle contient, sans s’accorder sur des solutions de financement. Le vote qui vient d’avoir lieu met en péril la protection sociale : il en coûtera 17 milliards d’euros au système de retraites. Vous me répondrez que vous avez prévu toutes les taxes et cotisations nécessaires dans votre exposé sommaire ; les dettes d’aujourd’hui seront donc les cotisations demain, et le pouvoir d’achat des Français en pâtira. Si l’on y ajoute les problèmes de financement du Fonds de solidarité vieillesse (FSV) et du FRR, le dérapage est inacceptable. À force d’augmenter les taxes et les cotisations, vous mènerez le pays dans une direction très dangereuse ; les Français les plus vulnérables en seront les premières victimes
 
 <!-- p. 28 -->
-<!-- entete-page: — 28 — -->
 
 M. Thomas Ménagé (RN). Nous voterons l’amendement. Puisque la bonification de la retraite des sapeurs-pompiers volontaires a été votée, son décret d’application doit être pris sans attendre. Je note que les décrets d’application relatifs au report de l’âge légal ont, pour leur part, été pris très rapidement. Faut-il soupçonner une mauvaise volonté ?
 
@@ -701,7 +674,6 @@ M. Paul-André Colombani (LIOT). Cela a été dit, mais ce n’est écrit nulle 
 M. Jérôme Guedj (SOC). Lors de sa campagne électorale de 2022, le Président de la République s’était engagé à créer 50 000 postes à l’horizon de 2027. À l’époque, la
 
 <!-- p. 29 -->
-<!-- entete-page: — 29 — -->
 
 Fédération hospitalière de France et toutes les fédérations expliquaient qu’il fallait en créer 100 000 pour avoir un ratio d’encadrement suffisant. En cours de route, lors d’un débat sur le PLFSS, Élisabeth Borne a fait glisser de 2027 à 2030 l’horizon de création de ces 50 000 postes. Non seulement les créations ont été notoirement insuffisantes – 3 000 en 2023 et 6 000 en 2024 –, mais ces postes n’ont probablement pas été tous pourvus. Que l’on arrête cette communication qui tend à nous faire croire que c’est ce qui va sauver les Ephad. Il serait bon d’apporter la précision demandée par cet amendement – je nous trouve même conciliants face à l’effacement de l’ampleur des besoins évalués par les professionnels.
 
@@ -718,7 +690,6 @@ M. le rapporteur général. J’aurais tendance à demander le retrait de cet am
 M. Thibault Bazin (DR). Cher collègue Jérôme Guedj, nous étions et nous restons unis dans ce combat en faveur d’une loi de programmation pour le grand âge. Pour relever le grand défi que représente le vieillissement de la population, il faut que l’on redresse nos comptes pour dégager des moyens. Mais votre amendement propose d’écrire un engagement qui figure déjà dans un article de loi... non appliqué. L’inscrire une nouvelle fois dans un autre texte reviendrait à afficher une certaine forme d’impuissance politique un peu lamentable. Ce n’est d’ailleurs pas le seul exemple de mesure adoptée et non appliquée. Depuis l’adoption en 2016 de la « loi Claeys-Leonetti » sur la fin de vie, nous n’avons reçu qu’une seule fois le rapport sur le déploiement des soins palliatifs, qui devait nous être remis tous les ans. Monsieur le président, je vous invite à demander ces rapports. La pluriannualité serait problématique. Pour ma part, je pense qu’il faut travailler chaque année sur tous les aspects pluriannuels pour éventuellement faire évoluer le cadre organique. Quoi qu’il en soit, il ne me semble ni judicieux ni crédible de demander une deuxième fois au Gouvernement de présenter cette loi de programmation avant le 31 décembre.
 
 <!-- p. 30 -->
-<!-- entete-page: — 30 — -->
 
 M. Sébastien Peytavie (EcoS). Nous avons déjà mené de longues batailles sur le sujet et le message adressé ici est essentiel. Regardez dans quel état se trouve l’hôpital, faute d’avoir pris en temps utile les mesures nécessaires, notamment en ce qui concerne la formation de médecins. Au vu du manque de moyens et de l’accroissement du nombre de personnes dépendantes, nous risquons d’assister à une explosion terrible. Ce n’est peut-être pas le cadre idoine pour le faire, mais nous devons envoyer un message très fort parce que nous ne sommes pas à la hauteur du défi qui nous attend, et il va falloir l’être.
 
@@ -731,7 +702,6 @@ M. François Gernigon (HOR). Quel que soit notre groupe d’appartenance, nous s
 M. le rapporteur général. Les échanges montrent que tous les groupes ressentent la nécessité d’une loi sur le sujet. Néanmoins, monsieur Guedj, je ne pense pas qu’il faille prévoir le dépôt d’un tel texte dans l’annexe du PLFSS. Référons-nous, dans ce domaine, à l’article 39 de la Constitution. Comme le suggère Thibault Bazin, je vais dédier ces échanges à Monique Iborra, grande défenseuse de la loi sur le grand âge, et émettre un avis favorable à cet amendement, en espérant que cela permettra au Gouvernement d’anticiper.
 
 <!-- p. 31 -->
-<!-- entete-page: — 31 — -->
 
 M. le président Frédéric Valletoux. Pour rebondir sur l’interpellation de Thibault Bazin à propos des rapports qui n’arrivent jamais, je dirais que les membres de la commission devraient sans doute s’interroger, à un moment ou l’autre, sur le caractère bavard ou incantatoire de certains textes. Nous participons parfois à une dérive que nous sommes les premiers à critiquer sur les plateaux de télévision.
 
@@ -762,7 +732,6 @@ Amendement AS727 de M. Yannick Monnet
 Mme Émeline K/Bidi (GDR). Nous contestons la progression de l’Ondam. Il n’est pas sérieux d’envisager 4,9 milliards d’euros d’économies à un moment où notre système de soins se trouve dans un état désastreux. Le déficit de la sécurité sociale n’est pas dû au dérapage des dépenses sociales et de santé. Le conseil d’administration de la Caisse nationale de l’assurance maladie a d’ailleurs massivement désapprouvé ce PLFSS dans son ensemble, et se montre plutôt sévère à l’égard des pouvoirs publics auxquels il reproche de prendre des mesures court-termistes et inefficaces au lieu d’engager une réforme structurelle pour résorber le déficit. Selon nous, l’Ondam pour 2025 traduit une surdité et une cécité devant l’effondrement de notre système de santé.
 
 <!-- p. 32 -->
-<!-- entete-page: — 32 — -->
 
 M. le rapporteur général. Pour faire gagner du temps, je vais éviter de répéter des arguments que j’ai déjà soulevés. Avis défavorable.
 
@@ -783,7 +752,6 @@ M. le rapporteur général. Pour gagner du temps, je vais me contenter d’émet
 M. Thibault Bazin (DR). Sur le budget de l’Agefiph, il y a eu un problème de communication : par le biais d’un jeu de vases communicants, l’association devrait conserver ses moyens pour l’emploi et l’insertion professionnelle des personnes handicapées. Plus préoccupant est le déficit structurel des établissements qui, dans nos territoires, sont en charge de personnes en situation d’handicap, et dont le financement n’a pas été revu depuis la crise du covid-19. Actuellement, ils ont recours à des crédits non reconductibles qui les déresponsabilisent. Il est urgent que les agences régionales de santé revoient les contrats pluriannuels d’objectifs et de moyens de ces établissements, afin de leur redonner des perspectives, notamment en matière d’investissements.
 
 <!-- p. 33 -->
-<!-- entete-page: — 33 — -->
 
 M. Sébastien Peytavie (EcoS). Merci, monsieur Guedj, de poser cette question, même si elle relève plutôt du PLF. M. Bazin parle de garder les moyens, mais ne faudrait-il pas chercher plutôt à les augmenter pour remédier notamment à la situation des malvoyants, par exemple, qui rencontrent le plus de difficultés ? Les contrats de travail sont complexes, les remboursements insuffisants. Il serait pertinent de supprimer ce plafond.
 
@@ -812,7 +780,6 @@ M. Louis Boyard (LFI-NFP). En quelque sorte, madame Rist, vous découvrez la dé
 Dans cette commission, mais aussi dans l’hémicycle, où est examiné le PLF, une majorité est en train de se dégager. Plus solide que le fameux socle commun de Michel Barnier, cette majorité approuve une politique qui, si elle ne vous plaît pas, est légitimée par les Françaises et les Français.
 
 <!-- p. 34 -->
-<!-- entete-page: — 34 — -->
 
 Vous vous opposez à cette deuxième partie du PLFSS, mais vous opposerez-vous aussi à l’usage d’un 49.3 qui risquerait de saboter les merveilleux débats et les merveilleux votes auxquels nous assistons depuis quelques jours ?
 
@@ -839,7 +806,6 @@ De plus, vous venez de rejeter l’annexe, alors que nous y avions fait ajouter 
 Ainsi allons-nous assister à une situation ubuesque – j’ai conscience que tout l’est en ce moment – où une très large majorité des membres de la commission des affaires sociales va rejeter, certes pour des raisons différentes, les recettes de la sécurité sociale. Nous expliquerez-vous ensuite, monsieur le rapporteur général, que ce choix n’est pas constitutionnel ?
 
 <!-- p. 35 -->
-<!-- entete-page: — 35 — -->
 
 M. Christophe Bentz (RN). Chers collègues, il n’y a pas lieu de s’énerver. Nos échanges ont beau être parfois fructueux et constructifs, nos prises de position et nos votes n’ont qu’une portée symbolique, étant donné que la version initiale du texte sera quoi qu’il arrive celle examinée en séance publique. C’est à ce moment que les décisions politiques importantes seront prises.
 
@@ -850,7 +816,6 @@ La commission rejette à l’unanimité la deuxième partie du projet de loi de 
 La réunion s’achève à douze heures cinquante-six.
 
 <!-- p. 36 -->
-<!-- entete-page: — 36 — -->
 
 # Présences en réunion
 

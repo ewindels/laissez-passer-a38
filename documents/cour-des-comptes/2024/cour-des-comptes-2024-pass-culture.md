@@ -55,7 +55,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
   - A - Des dispositifs de recommandation multiples, mais non structurés autour d’une véritable politique éditoriale — p. 59
@@ -97,7 +96,6 @@ Sauf pour les rapports réalisés à la demande du Parlement ou du Gouvernement,
 [^1]: 1 La Cour comprend aussi une chambre contentieuse, dont les arrêts sont rendus publics.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Le présent rapport est issu d’une enquête conduite sur le fondement
 
@@ -140,7 +138,6 @@ Le projet de rapport a été préparé, puis délibéré, le 7 octobre 2024, par
 Il a ensuite été examiné et approuvé, le 14 octobre 2024, par le comité du rapport public et des programmes de la Cour des comptes, composé de M. Pierre Moscovici, Premier président, M. Rolland, rapporteur général du comité, M. Meddah, Mme Mercereau, M. Lejeune, présidentes et présidents de chambre de la Cour, M. Oseredczuk, doyen des présidents de section, président par intérim de la cinquième chambre, M. Tournier, président de section, représentant le président de la quatrième chambre et M. Boudy, président de section, représentant la présidente de la première chambre, M. Serre, Mme Daussin-Charpantier, Mme Renet et M. Strassel, présidentes et présidents de chambre régionale des comptes, Mme  Hamayon, Procureure générale, entendue en ses avis.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Les rapports publics de la Cour des comptes sont accessibles en ligne sur le site internet de la Cour et des chambres régionales et territoriales des comptes : www.ccomptes.fr.
 
@@ -163,7 +160,6 @@ Tous les jeunes sont éligibles à la part individuelle du pass Culture en fonct
 Ce réel succès en termes de couverture globale ne saurait toutefois occulter le fait que le pass Culture n’a que partiellement réussi à toucher les jeunes les moins familiers des pratiques culturelles. Parmi les jeunes issus des classes populaires, c’est-à-dire dont les parents sont peu ou pas diplômés et exercent une profession d’ouvrier ou d’employé, seul 68 % ont activé leur pass. L’objectif d’inscrire un nombre maximum de jeunes a, jusqu’à présent prévalu sur l’objectif de démocratisation de l’accès à l’offre culturelle. Partant de ce constat, la ministre de la culture a demandé en mai 2024 au président de la société « pass Culture » de lui proposer un plan d’actions visant à renforcer, dès 2025, l’impact du dispositif sur certains publics prioritaires et notamment les jeunes non scolarisés.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ##### Le livre reste plébiscité tandis que le cinéma et la musique progressent légèrement
 
@@ -192,7 +188,6 @@ Le sondage commandé par la Cour a également mis en évidence la difficulté de
 D’une façon générale, le ministère de la culture ne s’est pas donné les moyens de pouvoir évaluer l’évolution des pratiques des jeunes avant et après l’utilisation du pass Culture. Il n’a en effet ni réalisé d’étude de pratiques avant son lancement, ni rendu obligatoire le renseignement du questionnaire sur ces pratiques avant l’inscription sur l’application. Cette omission rend difficile l’évaluation de l’impact du pass Culture et a conduit la Cour à commander un sondage auprès de 5 000 jeunes sur les pratiques culturelles. Le ministère de la culture et la société pass Culture, dans leurs réponses aux observations de la Cour, s’engagent à rendre obligatoire, d’ici à la fin de 2024, pour pouvoir bénéficier du pass, le questionnaire sur les pratiques initiales. Cette première étape devra être complétée par la conception d’études en suivi de cohortes afin d’évaluer sur la durée l’impact du dispositif sur les pratiques des jeunes.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 À plus long terme, la réussite du dispositif repose sur une articulation renforcée entre la part individuelle et la part collective, alors que ces deux volets fonctionnent aujourd’hui de façon séparée. Les prochaines cohortes de jeunes ne bénéficieront, en effet, de la part individuelle qu’à l’issue d’un parcours d’éducation artistique et culturelle démarré dès la classe de 6ème. La part individuelle deviendra ainsi le point d’aboutissement de ce parcours qui aura permis de sensibiliser les jeunes à la diversité des offres culturelles auxquelles ils pourront par la suite prétendre de façon autonome. Ce n’est qu’une fois que les jeunes auront suivi l’ensemble de ce parcours que les effets du dispositif pourront être pleinement évalués.
 
@@ -265,7 +260,6 @@ La part individuelle du  pass Culture prend la forme d’une application géoloc
 [^2]: 2 Les établissements relevant des ministères de l’agriculture et des armées, ainsi que du secrétariat d’État à la mer, sont également intégrés au dispositif.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 L’activité peut être directement choisie et réservée depuis
 
@@ -326,7 +320,6 @@ Ce premier bilan porte sur :
 Le dispositif est susceptible d’évoluer dans un avenir proche. La ministre de la culture fait part dans un courrier en date du 14 mai 2024 au président de la société pass Culture de sa crainte que « le pass culture ne fasse que conforter la reproduction des habitudes de consommation des jeunes aux dépens de la diversité culturelle ». Elle lui a demandé de lui proposer un plan d’actions en ce sens, afin que les premiers résultats soient perceptibles dès la rentrée 2025.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ###### Les chiffres clefs du pass Culture – part individuelle (septembre 2024) Jeunes bénéficiaires :
 
@@ -387,7 +380,6 @@ Lancé en 2019 et généralisé en mai 2021, le pass Culture a connu une mise en
 Pour autant, ces résultats satisfaisants concernant la couverture globale ne doivent pas occulter le fait qu’une part significative des bénéficiaires potentiels reste en dehors du dispositif. D’après le sondage commandé par la Cour et l’Inspection générale des affaires culturelles (IGAC), 16 % des jeunes éligibles interrogés n’ont pas téléchargé l’application pass Culture, et 9 % l’ont téléchargée sans avoir débloqué leurs crédits. Ces chiffres apparaissent cohérents avec les données de la société pass Culture qui estime qu’à la fin août 2024, 16  % des bénéficiaires potentiels de 18 ans et plus n’ont pas adhéré au dispositif. Si le profil sociologique de ces non-utilisateurs reste difficile à établir à partir des données disponibles dans l’application, une analyse plus détaillée des motifs du non recours exprimés dans le sondage révèle que cette proportion de jeunes non utilisateurs correspond aux publics les moins familiers des pratiques culturelles.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 #### A - Un taux de recours élevé qui masque des disparités territoriales et selon l’âge des utilisateurs
 
@@ -431,7 +423,6 @@ Tous âges confondus, le nombre d’utilisateurs est un peu plus élevé chez le
 [^5]: 5 Département choisi par le bénéficiaire au moment de son inscription, ce qui ne permet pas de prendre en compte les éventuels changements de lieux de résidence du jeune bénéficiaire, par exemple dans le cadre de ses études.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ###### Carte n° 1 : taux de couverture par département pour les 15-17 ans
 
@@ -456,7 +447,6 @@ Comme pour le taux de couverture, ce taux d’utilisation à trois mois augmente
 [^6]: 6 Pour les jeunes en zones rurales, voir Insee Première, Entre ville et campagne, les parcours des enfants qui grandissent en zone rurale, janvier 2022. Pour les quartiers prioritaires en politique de la ville (QPV), selon l’Insee, en 2018, en France, 5,4 millions d’habitants, soit 8% de la population, y vivent. La population des 15-24 ans est estimée à 14 % en 2019 (cf. Insee, Données sur les quartiers 2015 de la politique de la ville, Estimations démographiques en 2019). 7 Le taux d’utilisation est calculé au niveau du crédit et non du bénéficiaire : un jeune crédité une première fois à 17 ans de 30 €, puis une seconde fois de 300 € à ses 18 ans aura donc un taux d’utilisation calculé pour chacun de ses deux crédits. Le calcul est effectué en divisant le nombre de bénéficiaires ayant fait une réservation dans les trois mois suivant la réception de leur crédit (annulée ou non) par le nombre total de jeunes bénéficiaires ayant reçu leur crédit il y a plus de trois mois. 8 Société pass Culture, Publics ruraux : mode de vie, représentations et pratiques culturelles, novembre 2022.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 #### B - Un déploiement facilité par la simplicité d’accès au dispositif
 
@@ -489,7 +479,6 @@ Face au risque de fraude à l’inscription, des contrôles renforcés ont été
 Le graphique n° 2 ci-dessous présente les principaux facteurs sociaux-démographiques du non recours, tels qu’ils ressortent du sondage commandé par la Cour et l’IGAC.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ###### Graphique n° 2 : proportion d'individus ayant débloqué leurs crédits pass Culture au regard des grandes variables sociodémographiques
 
@@ -522,7 +511,6 @@ Parmi les motifs de non-recours, les jeunes interrogés évoquent également une
 [^12]: 12 Encourager le recours au Culture des jeunes éloignés de l’offre culturelle, DITP, juin 2023.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 #### D - La difficulté de toucher les jeunes les moins familiers des pratiques culturelles
 
@@ -557,7 +545,6 @@ Dans le même esprit, dans la région Grand Est, une lettre cosignée par le rec
 [^15]: 15 S.A.S pass Culture, Stratégie pour toucher les non-inscrits, avril 2024. 16 Les Ecoles de la deuxième chance permettent à des jeunes de 16 à 25 ans déscolarisés de construire un projet d’insertion sociale et professionnelle.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 La mobilisation de tous les relais d’information (parents, enseignants, réseaux socio-éducatifs, collectivités territoriales, etc.) est nécessaire pour toucher les jeunes les plus éloignés de la culture, qui constituent les publics prioritaires du pass Culture.
 
@@ -603,7 +590,6 @@ Cependant, en comparant l’arrêté du 20 mai 2021 portant application du décr
 [^17]: 17 Les escape games ne sont d’ailleurs pas éligibles à la part collective du pass Culture.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Les offres de la part individuelle sont créées directement par les acteurs ; elles ne sont que dans de très rares cas co-construites avec les équipes en charge de la programmation de la société pass Culture .
 
@@ -638,7 +624,6 @@ Le graphique n° 4 présente une ventilation des réservations effectuées par l
 [^21]: 21 Le catalogue d’offres proposées reste dominé par le livre, les données analysées par le DEPS sur le stock d’offres entre le 29 juin 2018 et le 30 août 2023 montrent que 98,6 % des offres sur cette période étaient des livres. 22 La synchronisation des logiciels de gestion de stock est directement connectée à l’interface de programmation d’application (API) pass Culture.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ###### Graphique n° 4 : répartition des réservations du pass Culture selon les catégories de biens culturels – évolution entre 2021 et 2024
 
@@ -659,7 +644,6 @@ Les livres représentent entre 42 et 55 % des montants dépensés entre 2021 et 
 Si les mangas représentaient près de 40 % des achats de livres dans le pass Culture au 3ème trimestre 2021, ils ne représentent début 2024 plus que 20 % des montants réservés dans la catégorie du livre. La littérature est, quant à elle, passée de 10 à 30 %.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ###### Graphique n° 6 : réservation de livres sur le pass Culture par catégorie (%, montant)
 
@@ -688,7 +672,6 @@ L’absence de billetterie centralisée dans ce secteur ajoute une difficulté s
 [^23]: 23 Selon une étude de la société pass Culture sur les jeunes et les musées, 44 % d'entre eux ne connaissent pas le dispositif de gratuité pour les moins de 26 ans dont ils sont pourtant les bénéficiaires. 24 Près de 57% des personnes interrogées déclarent s’être rendues dans un musée au cours des 12 derniers mois.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Une piste de réforme envisagée par le ministère consisterait à mettre en place au sein du panier disponible pour chaque jeune une sous-enveloppe fléchée sur les seules offres de spectacle vivant, afin d’inciter les utilisateurs à les réserver davantage qu’ils ne le font aujourd’hui.
 
@@ -729,7 +712,6 @@ est légèrement supérieure à celle en milieu rural (260 €). Les jeunes en m
 [^27]: 27 Les crédits alloués annuellement au bénéficiaire de quinze à dix-sept ans sont consommables jusqu’à la date de son dix-huitième anniversaire. Le crédit obtenu à compter de la création de leur compte pour les utilisateurs de dix-huit ans doit être consommé dans les 24 mois. Les bénéficiaires dont le crédit est arrivé à expiration conservent le droit de réserver l’ensemble des offres gratuites proposées.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ###### Carte n° 3 : dépense moyenne du pass Culture par jeune et par département (en €)
 
@@ -766,7 +748,6 @@ D’après la société pass Culture, 36 000 offreurs culturels publics et priv�
 Sur les 36 000 offreurs référencés dans l’application (mai 2024), 24 000 considérés comme actifs. Trois ans après la généralisation du pass Culture, encore 24 % des offreurs restent inactifs. Le taux d’activation le plus faible est celui des associations et des auto-entrepreneurs, respectivement 69 % et 74 %.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Tous les opérateurs publics du patrimoine et du spectacle vivant ne sont pas pleinement engagés dans le pass Culture. Ainsi, dans le domaine du spectacle vivant, si la quasi-totalité des offreurs issus de lieux labelisés par l’État sont inscrits sur le pass Culture, ces derniers ne proposent que 6 000 offres environ sur les 60 000 répertoriées par an. Peu actifs également sur le pass Culture, les musées et les bibliothèques n’y inscrivent qu’un nombre limité d’offres, gratuites pour la plupart. Sur les 7 000 musées existant en France, 55 % sont inscrits dans l’application et seuls 1 200 y ont déjà présenté une offre. De même, les monuments et des centres d’art apparaissent marginalement dans l’application. Pour les bibliothèques, seules 1 200 sont inscrites au pass Culture en juin 2024, soit moins d’une sur dix.
 
@@ -812,7 +793,6 @@ Partant de ce constat, la ministre de la culture a indiqué dans un courrier adr
 [^30]: 30 En moyenne, près de 80 000 places à l’Opéra national de Paris sont vendues chaque année à des jeunes de moins de 28 ans.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Les jeunes assistent souvent aux représentations grâce à la part collective du pass Culture, dans le cadre de l’éducation artistique et culturelle. Cependant, les jeunes réservent peu de places dans les théâtres sur leur part individuelle : seulement 400 en 2022 et 368 en 2023, soit une baisse de 8 %.
 
@@ -858,7 +838,6 @@ En 2023, les grands réseaux de cinéma ont obtenu de bénéficier de ces nouvea
 [^33]: 33 Des contributions forfaitaires sont proposées au secteur du cinéma depuis septembre 2022 avec les taux suivants : 17,5% pour les cartes d’abonnement illimité, 10% pour les cartes d’abonnement multiplaces et 5% pour les séances à l’unité.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 La totale autonomie laissée aux jeunes pour choisir les offres vaut également pour les lieux d’achat ou de retraits des biens réservés. Les offreurs du secteur marchand qui bénéficient le plus de cet outil sont généralement ceux qui sont bien implantés au plan national et à même de proposer un large panel d’offres plébiscitées par les utilisateurs, souvent sensibles aux effets de mode propres à chaque génération.
 
@@ -900,7 +879,6 @@ En 2023, le taux moyen de contributions, tous offreurs confondus, s’établissa
 D’une manière générale, le taux de contribution moyen des offreurs restant faible, il pourrait être pertinent d’encourager plus vivement ces offreurs à apporter d’autres formes de contributions au financement et à l’attractivité du dispositif.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 ###### ______________________ CONCLUSION ______________________
 
@@ -925,7 +903,6 @@ En l’absence de définition explicite de la diversification de la part du mini
 Affiché comme l’une des finalités du dispositif pass Culture, l’atteinte de l’objectif de diversification des pratiques culturelles est difficile à mesurer. D’une part, le pass Culture a été déployé en l’absence de référentiel des pratiques culturelles des jeunes existantes avant son lancement34. De plus, dans la mesure où le pass Culture touche désormais 80 % d’une classe d’âge, la reconstitution d’un scénario contrefactuel n’est plus possible.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 D’autre part, considérant qu’imposer un référentiel autour des pratiques culturelles représentatives de la culture « légitime » serait contraire à la philosophie du dispositif, le ministère de la culture ne s’est pas positionné sur ce sujet et n’a pas proposé de définition pour cet objectif qu’il a pourtant lui-même fixé. Tout au plus, les offres proposées dans le cadre du pass Culture doivent s’inscrire dans les cadres normatifs existants définis par le ministère35. Compte tenu de cette position de neutralité à l’égard des types de consommation culturelle, la poursuite de la diversification telle que conçue par la société pass Culture pourrait conduire à mettre sur le même plan un « escape game » (cf. point I.II.4 supra) avec un livre.
 
@@ -962,7 +939,6 @@ Enfin, la mesure de la diversification implique un suivi des pratiques culturell
 [^38]: 38 Unité mixte de recherche du Centre national de la recherche scientifique (CNRS) – Ecole normale supérieure – Paris Sciences et Lettres et Ecole des hautes études en sciences sociales.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Une étude de la société pass Culture39 a permis de réaliser une mesure des indices moyens de diversification des utilisateurs inscrits au moment de la généralisation, comme le reflète la carte n°4 ci-dessous élaborée à partir d’un échantillon d’utilisateurs plus large :
 
@@ -997,7 +973,6 @@ Néanmoins, le croisement et l’exploitation des données de la société pass 
 [^41]: 41 8 % des bénéficiaires inscrits entre le 21 mai 2021 et le 30 août 2023 ont déclaré, au moment de leur inscription, une adresse localisée en quartier prioritaire de la politique de la ville (QPV), sachant qu’on estime à 11 % environ la part des jeunes de moins de 25 ans vivant en QPV (source Institut national de la jeunesse et de l'éducation populaire (INJEP), Cour des comptes, calcul DEPS).
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 - Les revenus disponibles : le sondage CSA indique que l’utilisation du pass Culture pour financer les loisirs est nettement plus élevée chez les étudiants et les jeunes issus de milieux favorisés ; 36 % des jeunes dont le parent de référence est diplômé de l’enseignement supérieur, contre 22 % de ceux dont ce parent n’a aucun diplôme ;
 
@@ -1024,7 +999,6 @@ En moyenne, les montants dépensés sont relativement proches, mais le score moy
 [^43]: 43 La sélection des villes a été effectuée selon deux critères : le revenu moyen et le type de zone (urbaine ou rurale). 44 Par ailleurs, ces villes sont généralement celles où le nombre de lieux et d’offres culturelles sont les plus nombreux, pouvant ainsi conduire à une diversité accrue des propositions réservées.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 <!-- tableau id=p058-t210 pages=58 -->
 - **Titre** : Tableau n° 7 : niveaux de consommation du pass Culture dans un échantillon de dix villes
@@ -1070,7 +1044,6 @@ Les recommandations algorithmiques représentent 30 % des réservations issues d
 Dans la mesure où dans sa configuration actuelle, la recommandation algorithmique favorise plutôt l’intensification des pratiques de jeunes, la société pass Culture travaille en partenariat avec l’Institut national de recherche en informatique et en automatique (INRIA) pour développer un algorithme plus adapté à l’objectif de diversification des pratiques.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 Les grandes priorités de la politique éditoriale du pass Culture ne sont actuellement pas formalisées dans un document cadre qui pourrait également rappeler les grands principes déontologiques applicables45. Les équipes de la société réalisent en complète autonomie leur travail d’éditorialisation manuelle des offres qu’elles souhaitent mettre en avant sur l’application. De même, les acteurs culturels offreurs doivent approuver une « charte de qualité », qui ne concerne toutefois pas la politique éditoriale.
 
@@ -1110,7 +1083,6 @@ Le graphique n° 8 montre une augmentation substantielle de la part des réserva
 Champ : ensemble des utilisateurs depuis la généralisation. Source : données d’utilisation de la SAS pass Culture Note de lecture : au premier trimestre 2024, 12 % des réservations effectuées par les 15 à 17 ans concernaient des offres découvertes sur la page d’accueil éditorialisée.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 La question se pose dès lors de savoir si, pour les réservations découvertes par le biais des outils éditoriaux, un effet substantiel sur la diversité des biens consommés peut être observé. Les résultats sont ici plus probants, quelle que soit la composante de la diversité considérée. Ainsi, la réservation d’une offre découverte sur la page d’accueil concernera dans 30 % des cas un bien d’une catégorie que l’utilisateur n’a jamais réservé auparavant. Par comparaison, la fonctionnalité de recherche ne permet une diversification équivalente que dans 10 % des cas.
 
@@ -1135,7 +1107,6 @@ Champ : ensemble des utilisateurs depuis la généralisation Source : données d
 Les fonctionnalités de recommandations éditoriales apparaissent ainsi efficaces pour favoriser une diversification des pratiques, mais elles restent peu utilisées. Pour les 18 à 20 ans qui bénéficient du montant de crédit le plus élevé, le dispositif peine encore à se distinguer d’un chèque culture. Dans la majorité des cas, ces utilisateurs savent avant de se connecter ce qu’ils veulent faire, et se dirigent directement vers l’offre la plus adaptée à leur besoin, en mobilisant les fonctionnalités de recherche de l’application. Le pass Culture s’apparente davantage dans cette configuration à un simple portail de réservation plutôt qu’à un véritable espace de découverte.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 #### C - Un effet d’intensification des pratiques culturelles des jeunes difficile à mesurer sur la durée
 
@@ -1168,7 +1139,6 @@ En outre, cet effet d’intensification des pratiques établies apparaît relati
 [^47]: 47 Société pass Culture, Crédit pass Culture et pouvoir d’achat des utilisateurs, février 2023 (échantillon de 2 365 utilisateurs ayant activé leur crédit entre mai 2021 et janvier 2023).
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 Dès lors, et en l’absence de suivi de cohorte des bénéficiaires sortis du dispositif, se pose la question du caractère durable de cette intensification des pratiques permise par le pass Culture, d’autant que 78 % des jeunes interrogés indiquent ne plus utiliser l’application, une fois les crédits consommés.
 
@@ -1199,7 +1169,6 @@ En 2023, 283 offres spéciales ou exclusives (dont 216 organisées au niveau loc
 Parce qu’elle fait jouer un rôle prépondérant aux enseignants, la partie collective du pass Culture permet de fait une plus grande diversité des pratiques que la seule part individuelle.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 #### A - Une part collective qui mobilise les établissements scolaires
 
@@ -1238,7 +1207,6 @@ Les choix d’offres culturelles varient entre la part individuelle, plus axée 
 La principale différence réside dans le travail de médiation réalisé par les enseignants. Un tiers des actions sont réalisées au sein des établissements scolaires (accueil d’artistes en résidence, d’écrivains, de troupes de théâtre, etc.).
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 ###### Graphique n° 12 : domaines artistiques ayant l’objet de réservations en 2023-24 sur la part collective
 
@@ -1279,7 +1247,6 @@ Sur le plan budgétaire, le pass Culture s’apparente à une dépense de guiche
 La dépense budgétaire pour la part individuelle du pass Culture s’établissait à 93 M€ en 2021 et est prévue à hauteur de 244 M€ en 2024. L’enveloppe correspondant à 800 000 jeunes et au crédit individuel de 300 € se situerait, d’après les simulations de la direction du budget, tendanciellement aux alentours de 240 M€. La société pass Culture estime, quant à elle, que le budget annuel nécessaire devrait se stabiliser, en prenant en compte les hypothèses d’un pourcentage incompressible de non-recours, autour de 210 M€. Ce chiffrage manque sans doute de réalisme : si des actions de sensibilisation sont menées auprès des jeunes afin qu’ils soient plus nombreux à activer l’application, puis à utiliser leurs crédits, la part individuelle représentera toutes choses égales par ailleurs et, en régime de croisière, une dépense oscillant entre 220 et 250 M€.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 Ces montants représentent 25% des crédits du programme 361, ce qui n’est pas sans poser des difficultés de soutenabilité50.
 
@@ -1322,7 +1289,6 @@ Le tableau ci-après retrace les montants des enveloppes inscrits dans les lois 
 La dotation initiale en 2024 s’est élevée à 210,5 M€, inférieure de 30 M€ au montant constaté l’année précédente, ce qui n’est pas cohérent et pose un problème de sincérité budgétaire. En effet, les prévisions sont réalisées selon plusieurs variables : la quantité de bénéficiaires inscrits, le taux de transformation52, et enfin, le panier moyen qui correspond au montant dépensé par les utilisateurs. Les hypothèses retenues pour 2024 auraient dû conduire à une augmentation de l’enveloppe dès la loi de finances initiale, puisque le nombre de bénéficiaires inscrits était estimé à 749 000 (+ 3,4 % par rapport à 2023) sur une génération de 870 000 jeunes, plus nombreuse qu’en 2023 (850 000). De plus, la société pass Culture prévoit une amélioration continue du recrutement de bénéficiaires grâce aux campagnes de communication, à la mise en place de partenariats et à l’impact de la part collective sur la notoriété du dispositif. De plus, la dépense moyenne des bénéficiaires de 18 ans dotés de 300 € sur l’ensemble du cycle de vie du dispositif était estimée à 267 € en mai 2024.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 <!-- tableau id=p076-t379 pages=76 -->
 - **Titre** : Tableau n° 11 :  le taux d’inscription des jeunes de 18 ans au pass Culture en 2023-2024
@@ -1366,7 +1332,6 @@ Cette solution a déjà été appliquée en Allemagne et en Italie. Au regard de
 - une mise sous conditions de ressources. Partant du constat que l’universalité du pass Culture conduit à la fois à des effets d’aubaine pour les jeunes les plus aisés et à la reproduction des inégalités en laissant de côté précisément ceux qui en auraient le plus besoin, le pass serait, dans cette hypothèse, réservé aux jeunes issus de familles à revenus modestes selon d’autres modalités à définir (quotient familial, ou ciblage sur les jeunes boursiers).
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 - le ciblage des bénéficiaires selon des critères sociaux (jeunes boursiers) ou géographiques (quartiers de la politique de la ville, etc.).
 
@@ -1405,7 +1370,6 @@ Enfin, les coûts agrégés de fonctionnement, en pourcentage des dépenses tota
 [^54]: 54 Commission d’homologation du 6 janvier 2023, réalisée par le pass Culture ; obtention d’une homologation pleine de 18 mois, valable jusqu’au 5 juillet 2024, clause de réexamen à six mois.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 <!-- tableau id=p080-t259 pages=80 -->
 - **Titre** : Tableau n° 12 :  évolution des produits et des charges de la société pass Culture (M€)
@@ -1452,7 +1416,6 @@ Plus de 170 salariés ont été recrutés en quatre ans. La masse salariale atte
 [^55]: 55 La société est organisée de façon agile : la plupart des directions fonctionnent à l’aide de « squads », équipes transverses de six à douze personnes se concentrant sur un domaine d’action précis.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 La société pass Culture justifie cette évolution par l’internalisation de certaines compétences et l’intégration de prestations extérieures (dont les développeurs informatiques) et l’extension progressive des missions et des activités de la société. À la fin de l’année 2024, l’objectif en matière d’effectif pourrait avoisiner 186 ETP et 6 apprentis (représentant un coût supérieur à 14 M€). Les évolutions des années suivantes dépendront des projets et de la validation des besoins.
 
@@ -1505,7 +1468,6 @@ Hormis l’indicateur relatif à la progression du score de diversification, tou
 En outre, au regard du rythme de déploiement rapide du dispositif, les indicateurs fixés dans le COP pour la période 2023-2025 apparaissent peu ambitieux. À l’exception du taux d’activation par les jeunes de moins de 18 ans, les cibles 2025 ont toutes été atteintes, voire dépassées dès la fin de l’année 2023, année de signature du contrat. Certains de ces indicateurs gagneraient désormais à être déclinés à un niveau plus fin, pour mieux appréhender par exemple l’utilisation du pass dans les quartiers de la politique de la ville ou dans les zones rurales.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 Au-delà de ces indicateurs quantitatifs, il conviendrait d’ajouter quelques indicateurs de nature plus qualitative, permettant par exemple de suivre le nombre d’offres gratuites ou comprenant un volet de médiation, le nombre de partenariats noués par la société pass Culture avec des acteurs de l’insertion et du champ socio-éducatif.
 
@@ -1546,7 +1508,6 @@ Dans un second temps, pour donner plus de lisibilité à cette politique publiqu
 Le ministère de la culture a pleinement vocation à mettre en place, suivre et orienter les dispositifs mis en place à l’échelle du pays et s’adressant aux cohortes de l’ensemble d’une classe d’âge. La pleine réappropriation du pass Culture par le ministère permettrait au minimum de résoudre deux difficultés identifiées : d’une part, la mise à disposition inachevée des données de la société pass Culture au ministère et, d’autre part, la bonne articulation entre les équipes territoriales du pass culture et celles déployées au sein des DRAC.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 ##### 1 - Des données devant être mises à la disposition du ministère de la culture, sécurisées et préservées
 
@@ -1581,7 +1542,6 @@ Ces équipes territorialisées travaillent en lien étroit avec les DRAC et sont
 [^57]: 57 Dans les trois régions Auvergne Rhône Alpes, Provence Alpes Côte d’Azur et Grand, les équipes sont composées de deux chargés de développement. L’équipe couvrant l’Île-de-France est composée de chargés de développement d’un chargé d’animation. Un chargé de développement couvre Mayotte et La Réunion, tandis que les autres territoires d’outre-mer sont couverts par un chargé de développement et un chargé d’animation.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 Si les relations de travail entre les équipes des DRAC et celles du pass Culture ne soulèvent pas de difficulté particulière sur le plan opérationnel, la coexistence de ces deux équipes pose la question de l’unicité et la cohérence de la politique culturelle de l’État à l’échelle du territoire régional, notamment vis-à-vis des collectivités territoriales :
 
@@ -1612,7 +1572,6 @@ En Bretagne, les acteurs ayant le plus bénéficié des réservations demeurent 
 Cependant, des disparités territoriales importantes existent dans ces régions. Les grandes villes et métropoles concentrent l’essentiel des offres proposées et des réservations effectuées. En région Grand Est, l’initiative « Caravelle » est ainsi à souligner : une coopération expérimentale est actuellement menée entre les services de l’État (DRAC et rectorat), la société pass Culture, le conseil régional et plusieurs conseils départementaux, visant à faciliter la prise en charge des coûts de transport et de déplacement des jeunes bénéficiaires d’une action d’éducation artistique et culturelle (part collective) : ainsi, en Haute Marne, le conseil régional s’est engagé à attribuer une dotation par lycée au prorata du nombre d’élèves, le conseil département également pour les collèges.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -1650,7 +1609,6 @@ ASE .............. Aide sociale à l’enfance API ............... Application p
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 ### Annexe n° 1 : le déploiement du pass Culture dans les territoires d’outre-mer
 
@@ -1682,7 +1640,6 @@ ANNEXES
 Compte tenu du faible taux d’inscription constaté (7%) en octobre 2023 des jeunes de 15 à 17 ans de Mayotte, deux chargés de missions ont été recrutés par la société  pass Culture en renfort temporaire à compter de mars 2024 pour accroître les inscriptions sur la part individuelle du pass à partir d’interventions en milieu scolaire.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 ### Annexe n° 2 : les dix offres les plus réservées sur le pass Culture depuis son lancement (juin 2024)
 
@@ -1744,7 +1701,6 @@ Les tableaux ci-après indiquent le volume d’affaires généré par le pass Cu
 [^58]: 58 En 2022, le spectacle seul a bénéficié de 6 102 384,47€ de remboursements avec la part collective du pass Culture.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 <!-- tableau id=p098-t210 pages=98 -->
 - **Titre** : Tableau n° 18 : volumes d’affaires, contributions et remboursements nets des offreurs (2023)
@@ -1776,7 +1732,6 @@ Or dans le cas du pass Culture, il est impossible de comparer les bénéficiaire
 Pour parvenir à proposer un raisonnement contrefactuel robuste, plutôt que d’effectuer une comparaison entre les utilisateurs et les non-utilisateurs, il est proposé d’observer la différence, parmi les utilisateurs actifs, entre le fait d’avoir dépensé une large part de son crédit et le fait de n’avoir dépensé que quelques euros. Cette méthode permet d’observer une population beaucoup plus homogène, à savoir les individus qui ont débloqué leurs crédits, et qui montrent donc par là-même un intérêt pour le dispositif. La comparaison effectuée va permettre d’estimer l’effet, parmi les bénéficiaires, « d’avoir dépensé ses crédits » plutôt que « de ne pas les avoir dépensés ». Le groupe de ceux qui ont activé leur pass, mais ont peu dépensé, fera office de groupe témoin pour le groupe de ceux qui ont dépensé la majorité de leur crédit.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 Cette méthode présente cependant elle aussi un risque de biais de sélection : le fait de dépenser plus rapidement ses crédits pourrait être lié à un intérêt plus grand pour la culture. Serait ainsi mesurée non pas tant l’effet de la dépense des crédits, mais plutôt une disposition générale à la culture des individus qui se traduirait une dépense rapide de leur crédit. Une façon de se prémunir de ce biais est de tester l’effet d’avoir dépensé ses crédits sur une pratique culturelle pour laquelle il est établi que le pass Culture n’a pas d’impact, par exemple la visite d’un musée. En effet, les jeunes n’utilisent quasiment jamais leur pass Culture pour aller au musée, du fait de la gratuité pour cette tranche d’âge. Par ailleurs, la pratique des visites muséales étant très liée aux dispositions culturelles générales, la mesure d’un effet sur cette pratique révèlera un biais de sélection lié au capital culturel.
 
@@ -1805,7 +1760,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 COUR DES COMPTES -->
 
 ### Annexe n° 5 : résultats du sondage de l’Institut CSA commandé par la Cour et l’IGAC
 

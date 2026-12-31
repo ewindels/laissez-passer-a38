@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -79,7 +78,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: LA POLITIQUE TRANSVERSALE -->
 
 # Politique maritime de la France
 
@@ -88,7 +86,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## POLITIQUE MARITIME DE LA FRANCE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Politique maritime de la France DPT LA POLITIQUE TRANSVERSALE PLF 2021 -->
 
 ## LISTE DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -129,10 +126,8 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2021 LA POLITIQUE TRANSVERSALE Politique maritime de la France DPT 9 -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Politique maritime de la France DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2021 -->
 
 # PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE
 
@@ -169,7 +164,6 @@ Les actions menées dans le cadre de ces orientations générales mobilisent, no
 Ces actions concernent directement la protection sociale et la formation des marins, la sécurité et la sureté de la navigation maritime, mais également les milieux littoraux et marins pour viser leur protection, la réalisation ou le maintien de leur bon État écologique, l’utilisation durable des ressources marines et la gestion intégrée et concertée des activités qui s'y déploient.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique maritime de la France DPT 11 -->
 
 ## Les principales contributions budgétaires des ministères (AE LFI 2020) à la politique maritime de la France sont :
 
@@ -208,7 +202,6 @@ Il est à noter que ce document de politique transversale ne prend pas en compte
 De plus, depuis le 1er janvier 2018, sont exonérés de TICPE les carburants livrés pour « la construction, le développement, la mise au point, les essais et l’entretien des navires et de leurs moteurs ». Cette mesure représente une dépense fiscale de 31 millions d’euros en 2019, mais englobant le transport aérien et le transport maritime.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Politique maritime de la France DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2021 -->
 
 ## RÉCAPITULATION DES AXES, SOUS-AXES ET OBJECTIFS DE PERFORMANCE
 
@@ -243,7 +236,6 @@ OBJECTIF DPT-39 : Développer la part des modes alternatifs à la route: l'activ
 OBJECTIF P302-253 : Améliorer l'efficacité de la collecte et des contrôles en matière douanière et fiscale
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2021 S'APPUYER SUR LA CONNAISSANCE ET L'INNOVATION Politique maritime de la France DPT 13 -->
 
 # AXE 1 : S'APPUYER SUR LA CONNAISSANCE ET L'INNOVATION
 
@@ -268,7 +260,6 @@ Le programme 172 (Ministère de l'Enseignement supérieur, de la Recherche et de
 Ce programme comporte plusieurs actions qui ont un volet maritime et littoral important (172-12 – Diffusion, valorisation et transfert des connaissances et des technologies; 172-13 – Grandes infrastructures de recherche; 172-14 – Moyens généraux et d'appui à la recherche; 172-17 – Recherches scientifiques et technologiques dans le domaine de l'énergie;  172-18 – Recherches scientifiques et technologiques dans le domaine de l'environnement; 172-19 – Recherches scientifiques et technologiques en sciences humaines et sciences sociales), s'appuyant sur les principaux opérateurs de la recherche scientifique  travaillant dans le domaine maritimes, soutenus par ce programme 172 : le Centre national de la recherche scientifique (CNRS), l’Institut français de recherche pour l'exploitation de la mer (Ifremer), l’Institut de recherche pour le développement (IRD) et l’Institut polaire français Paul-Émile Victor (IPEV).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Politique maritime de la France DPT S'APPUYER SUR LA CONNAISSANCE ET L'INNOVATION PLF 2021 -->
 
 Les subventions pour charges de service public versées à ces opérateurs se répartissent sur les actions suivantes :
 
@@ -303,7 +294,6 @@ La SNML prévoit de « bâtir une société de la connaissance marine et maritim
 De même, le programme 212 « Soutien de la politique de la défense » soutient le musée national de la marine (MNM) sur l’action 8 « Politique culturelle et éducative », et le Service hydrographique et océanographique de la marine (SHOM) sur l’action 11 « Pilotage, soutien et communication », pour ses missions de connaissance sur l’environnement physique marin et ses relations avec l’atmosphère, les fonds marins et les zones littorales.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2021 S'APPUYER SUR LA CONNAISSANCE ET L'INNOVATION Politique maritime de la France DPT 15 -->
 
 Par ailleurs, le programme 217 du ministère de la transition écologique porte des crédits dédiés au financement du partenariat associatif, pour l’information des citoyens adultes et leur participation au débat public, en particulier sur la préservation de la biodiversité, et la lutte contre le réchauffement climatique.
 
@@ -342,7 +332,6 @@ En effet, les plans de contrôle sont liés à une suspicion de contamination et
 A l’inverse, les plans de surveillance, pris en compte ici, concernent l’ensemble des denrées alimentaires produites ou mises sur le marché. Ils peuvent cependant être orientés sur une région susceptible de produire des aliments contaminés, les plans de surveillance ayant aussi pour objectif d’identifier les facteurs de risque de contamination et les mesures de prévention adaptées. Une baisse du taux de non-conformité traduira donc a priori une diminution du risque de mise sur le marché d’aliments fortement contributeurs de l’exposition des populations, ce qui correspond à l’objectif de l’action.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Politique maritime de la France DPT S'APPUYER SUR LA CONNAISSANCE ET L'INNOVATION PLF 2021 -->
 
 ## JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -388,7 +377,6 @@ Sous-indicateur 4.1.2  :
 Cet indicateur exprimé en pourcentage mesure la concordance entre les mesures réalisées par des stations automatiques au sol et la prévision numérique à échelle fine Arome de courte échéance (forcée par Arpège) à proximité de ces stations. Il tient compte de l’occurrence de quatre types de conditions météorologiques (rafales d’au moins 40 km/h, cumul de pluie sur 6h d’au moins 0,5mm, 2mm, et 5mm) et sur quatre échéances de prévision (6h, 12h, 18h, 24h).
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2021 S'APPUYER SUR LA CONNAISSANCE ET L'INNOVATION Politique maritime de la France DPT 17 -->
 
 ## JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -411,7 +399,6 @@ La progression de cet indicateur de performance devrait se poursuivre en 2020 gr
 Pour 2023, cet indicateur pourra être enrichi avec l’introduction de nouvelles variables, en plus du vent et des précipitations (seuils de nébulosité ou de températures par exemple). La prise en compte de la version probabiliste du modèle Arome, PEAROME, est également en cours d’étude.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Politique maritime de la France DPT DÉVELOPPER DES TERRITOIRES MARITIMES ET LITTORAUX DURABLES ET RÉSILIENTS PLF 2021 -->
 
 # AXE 2 : DÉVELOPPER DES TERRITOIRES MARITIMES ET LITTORAUX DURABLES ET RÉSILIENTS
 
@@ -434,7 +421,6 @@ Le programme 162 « Interventions territoriales de l'État » contribue à cet e
 Le programme 205 « Affaires maritimes » du ministère de la mer, intervient également pour renforcer la protection de l'environnement maritime, avec un indicateur « Taux d’identification des sources à l’origine de rejets illicites et polluants en mer », ainsi que le programme 178 « Préparation et emploi des forces » qui contribue à la lutte contre les pollutions en mer, mission confiée au ministère des armées (marine nationale), qui peut ainsi affréter des bâtiments de soutien, d’assistance et de dépollution (BSAD) mis à disposition de l’autorité maritime, du matériel de lutte du centre d’expertises pratiques de lutte contre les pollutions de la marine nationale et du stock initial POLMAR MER (Pollution maritime). L'objectif P205-857 (Renforcer la protection de l'environnement maritime" est affecté au programme 205.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2021 DÉVELOPPER DES TERRITOIRES MARITIMES ET LITTORAUX DURABLES ET RÉSILIENTS Politique maritime de la France DPT 19 -->
 
 L'organisation et la mise en œuvre de la surveillance des activités et des milieux marins sont soutenues par les actions de plusieurs programmes :
 
@@ -487,7 +473,6 @@ l’indicateur est calculé par le ratio suivant :
 - Dénominateur : surface totale du territoire national et des eaux sous juridiction française.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Politique maritime de la France DPT DÉVELOPPER DES TERRITOIRES MARITIMES ET LITTORAUX DURABLES ET RÉSILIENTS PLF 2021 -->
 
 ## JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -534,7 +519,6 @@ Cet indicateur est soumis à des variations aléatoires dues à l’intervention
 L’indicateur mesure le ratio entre le nombre de personnes saines et sauves et le nombre de personnes impliquées, sur la base du total annuel d’opérations de sauvetage coordonnées par les centres régionaux opérationnels de surveillance et de sauvetage (CROSS).
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2021 DÉVELOPPER DES TERRITOIRES MARITIMES ET LITTORAUX DURABLES ET RÉSILIENTS Politique maritime de la France DPT 21 -->
 
 La cible est maintenue à un niveau égal ou supérieur à 98 % mais n’a pas vocation à être augmentée. Il n’apparaît en effet pas réaliste d’augmenter ce taux car, outre les cas exceptionnels marqués par un grand nombre de victimes, certaines alertes parviennent aux CROSS alors même que les personnes sont déjà probablement décédées (alertes pour des personnes disparues).
 
@@ -582,7 +566,6 @@ Pour le sous-indicateur n°2 , le renforcement des contrôles environnementaux d
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Politique maritime de la France DPT DÉVELOPPER DES TERRITOIRES MARITIMES ET LITTORAUX DURABLES ET RÉSILIENTS PLF 2021 -->
 
 Précisions méthodologiques
 
@@ -635,7 +618,6 @@ Les connaissances scientifiques et analyses dont dispose le Centre d’Études e
 Par conséquent, dans le cadre du second plan de lutte contre les algues vertes (PLAV2) 2017-2021, des objectifs différenciés de concentration en nitrates dans les bassins versants algues vertes ont été validés pour 2021, avec un horizon à 2027, échéance du SDAGE (Schéma directeur d’aménagement et de gestion des eaux).
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2021 DÉVELOPPER DES TERRITOIRES MARITIMES ET LITTORAUX DURABLES ET RÉSILIENTS Politique maritime de la France DPT 23 -->
 
 A compter de 2018, le calcul de l’indicateur est effectué en deux temps : moyenne par baie des concentrations en nitrates des 18 principaux cours d’eau contributeurs puis, moyenne globale des concentrations obtenues dans les huit baies. Les valeurs 2017 et 2018 ont été retraitées au vu des nouvelles modalités de calcul .
 
@@ -679,7 +661,6 @@ Les données relatives aux contrôles effectués sur la pêche de loisir (à pie
 Par « infraction », il faut entendre un procès verbal d’infraction, un même procès-verbal pouvant traiter de plusieurs infractions.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Politique maritime de la France DPT DÉVELOPPER DES TERRITOIRES MARITIMES ET LITTORAUX DURABLES ET RÉSILIENTS PLF 2021 -->
 
 ## JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -711,7 +692,6 @@ La mise en œuvre du plan national de contrôle revêt un caractère impératif.
 Maintenir une réalisation à 100% est un enjeu majeur dans le cadre de la PCP, et nécessite la mobilisation de l'ensemble des acteurs interministériels (Direction Affaires Maritimes, Marine nationale, gendarmerie maritime) dans un contexte de tension croissante de la ressource budgétaire.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2021 SOUTENIR VALORISER LES INITIATIVES ET LEVER LES FREINS Politique maritime de la France DPT 25 -->
 
 # AXE 3 : SOUTENIR, VALORISER LES INITIATIVES ET LEVER LES FREINS
 
@@ -736,7 +716,6 @@ A cette dépense fiscale s’ajoute, depuis le 1er janvier 2018, l’exonératio
 La LFI 2019 (article 56) a également créé un régime de sur-amortissement pour les navires et bateaux de transport de marchandises ou de passagers qui utilisent des modes de propulsion décarbonée.  Cette mesure est codifiée à l'article 39 decies C du CGI (dépense fiscale 2020 non encore estimée)
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Politique maritime de la France DPT SOUTENIR VALORISER LES INITIATIVES ET LEVER LES FREINS PLF 2021 -->
 
 Le programme 205 « Affaires maritimes » du ministère de la mer est consacré principalement au développement de l’économie maritime. Ce programme consacre plus de 40% de ses ressources budgétaires au soutien économique, notamment par des exonérations de charges patronales visant à renforcer l’attractivité du pavillon dans un contexte de concurrence internationale exacerbée, tout en maintenant l’employabilité et la protection des marins français. L’innovation en est un des grands enjeux. Il s’agit notamment de concevoir, construire et utiliser des navires propres et sûrs, avec comme conséquence un effort important sur la réduction des rejets et déchets. Par les actions 205 -03 – Flotte de commerce, 205-04 – Action interministérielle de la mer, 205-05 – Soutien au programme, ce programme concourt à promouvoir la flotte de commerce et l’emploi maritime (Objectif n°8 du DPT référencé P205-861).
 
@@ -761,7 +740,6 @@ L’ENIM développe également une action sanitaire et sociale en direction du m
 Pour 2020, le chiffrage des mesures considérées comme des "modalités de calcul de l’impôt" *dans le PLF 2020 ne figure plus dans le tome II des Voies et Moyens du PLF 2020 https://www.performance-publique.budget.gouv.fr/sites/performance_publique/files/farandole/ressources/2020/pap/pdf/ VM_2_2020-W.pdf
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2021 SOUTENIR VALORISER LES INITIATIVES ET LEVER LES FREINS Politique maritime de la France DPT 27 -->
 
 ## OBJECTIFS CONCOURANT À LA POLITIQUE TRANSVERSALE DE CET AXE
 
@@ -811,7 +789,6 @@ Les prévisions de 2020 et 2021 ont été calculées à partir des trafics de 20
 Les cibles 2023 fixées à 13 % et 6,5 % ont été mises à jour pour prendre en compte les conséquences de la crise de la covid-19 et le contexte du Brexit.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Politique maritime de la France DPT SOUTENIR VALORISER LES INITIATIVES ET LEVER LES FREINS PLF 2021 -->
 
 ## OBJECTIF P205-861
 
@@ -849,7 +826,6 @@ Par ailleurs, la formation implique une constante adaptation aux attentes des ac
 La situation du marché de l’emploi incite à actualiser le taux des actifs maritimes issus des lycées professionnels maritimes (LPM) à 80 % pour 2020. La réforme des baccalauréats professionnels et certificats d’aptitude professionnelle (CAP) des spécialités maritimes, menée en concertation avec l’ensemble des acteurs (employeurs, enseignants, …) est entrée en vigueur à la rentrée scolaire de septembre 2019 pour les classes de seconde et les premières années de CAP. Elle devrait améliorer l’employabilité des élèves issus de ces filières, grâce au renforcement des matières techniques et au développement de la polyvalence « filière pont/filière machine », pour les CAP mais aussi pour les bacheliers, avec l’expérimentation dans deux lycées d’un baccalauréat « polyvalent ».
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2021 SOUTENIR VALORISER LES INITIATIVES ET LEVER LES FREINS Politique maritime de la France DPT 29 -->
 
 ## INDICATEUR P205-861-4425
 
@@ -895,7 +871,6 @@ Le portail du marin est ouvert depuis la fin de l'année 2016. Le portail armate
 La cible fin 2020 est fixée à 80 % des marins et des armateurs. La dématérialisation de nouvelles démarches (titre de sécurité des navires, titres des marins), directement disponibles sur les portails, constituent des leviers essentiels à leur pleine appropriation par les usagers et à l'amélioration de la relation usager-administration.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Politique maritime de la France DPT SOUTENIR VALORISER LES INITIATIVES ET LEVER LES FREINS PLF 2021 -->
 
 ## OBJECTIF P197-11084
 
@@ -934,7 +909,6 @@ L’objectif de la cible 2020 fixé à 705 € a été établi sur la base des e
 La prévision 2020 tient compte d'une actualisation du nombre de primo-liquidation 2020, d'effectifs en légère diminution du montant défini par la COG en termes de dépenses de personnel.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2021 DÉVELOPPER LES ACTIONS DE LA FRANCE AU NIVEAU INTERNATIONAL Politique maritime de la France DPT 31 -->
 
 # AXE 4 : DÉVELOPPER LES ACTIONS DE LA FRANCE AU NIVEAU INTERNATIONAL
 
@@ -955,7 +929,6 @@ Le programme 176 « Police nationale » porte, dans son action 176-04 – Police
 Le programme 178 « Emploi des forces » du ministère des Armées contribue, par son action 178 -03 – Préparation des forces navales, en dehors de la préparation et de l’emploi des forces dans un cadre strictement militaire, à l'action de la marine nationale (et de la gendarmerie maritime) aux 10 domaines d’intervention de l’action de l’État en mer, y compris outre-mer. Elle contribue ainsi tout à la fois à la défense et à la protection des intérêts de la France en mer et à partir de la mer, en particulier pour la lutte contre la pêche illicite et du contrôle des pêches, notamment en outre-mer.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Politique maritime de la France DPT DÉVELOPPER LES ACTIONS DE LA FRANCE AU NIVEAU INTERNATIONAL PLF 2021 -->
 
 Le programme 302 « Facilitation et sécurisation des échanges » du ministère de l'action et des comptes publics porte, dans ses actions 302-03 – Préservation de la sécurité et de la sûreté de l'espace national et européen et 302-04 – Promotion des échanges internationaux et qualité du dédouanement, l'action de la douane, qui exerce l’ensemble des missions garde-côtes dévolues aux services de l’État dans ce cadre. À compter du 1er juillet 2019, la création de la Direction nationale garde-côtes des douanes (DNGCD), service à compétence nationale regroupant sous une même autorité l'ensemble des moyens maritimes et aériens de l'administration des douanes, permettra de dynamiser l’action et la gestion de son dispositif garde-côtes ; cette nouvelle organisation permettra de consolider notamment la participation de la douane à l’action de l’État en mer (AEM). Ce programme 302 permet l'exercice de la police douanière, fiscale et économique en mer et la lutte contre les activités maritimes illicites (trafic de stupéfiants, d’armes, de biens à double usage, etc.). Elle participe à la protection des frontières extérieures notamment au titre des opérations menées sous l’égide de l’Agence européenne pour la gestion de garde-frontières et de garde-côtes FRONTEX. Ce programme supporte l'objectif du DPT « Améliorer l'efficacité de la gestion et des contrôles douaniers et fiscaux » (Ref. P302-253).
 
@@ -1003,7 +976,6 @@ Mode de calcul : Ce sous-indicateur est un ratio reprenant :
 - au dénominateur : le nombre total de contrôles en matière de fiscalité et de dédouanement (hors prohibitions) réalisés sur prescription du SARC.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2021 DÉVELOPPER LES ACTIONS DE LA FRANCE AU NIVEAU INTERNATIONAL Politique maritime de la France DPT 33 -->
 
 ## JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1020,7 +992,6 @@ La prévision 2021 a été établie à 5 % en tenant compte de la performance d
 Dans ce cadre, la création au PAP 2021 du sous-indicateur « part des contrôles réalisés à l’aide de la cellule datamining sur le total des prescriptions du SARC » permettra de mieux prendre en compte la montée en charge du datamining comme outil d’orientation des contrôles douaniers. La prévision pour ce sous-indicateur a été fixée à 50 % pour l’année 2021, avec une cible de 55 % à horizon 2023. Cette prévision tient compte de la réalisation actuelle, estimée à 40 %, et propose un accroissement significatif du ratio retenu, en conformité avec le souhait de la DGDDI d’exploiter les possibilités offertes par la science des données dans le cadre de son action de contrôle.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Politique maritime de la France DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 # PRÉSENTATION DES CRÉDITS PAR PROGRAMME
 
@@ -1109,14 +1080,12 @@ Dans ce cadre, la création au PAP 2021 du sous-indicateur « part des contrôl
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Politique maritime de la France DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 ## AUTRES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
 Programme supprimé de la nomenclature 2021
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique maritime de la France DPT 37 -->
 
 ## PRÉSENTATION DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -1165,7 +1134,6 @@ Au titre du PLF 2021, la France est partie des organisations internationales sui
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Politique maritime de la France DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Le programme 110 « Aide économique et financière au développement » du ministère de l’économie et des finances participe au financement du Fonds français pour l’environnement mondial (FFEM) qui cofinance dans les pays émergents et en développement des projets liés à la prévention du changement climatique, à la protection de la biodiversité et à la gestion des eaux internationales. Suite à la dernière reconstitution du FFEM, il a été décidé de fixer un volume d’engagements de 120 M€ pour la période 2019-2022.
 
@@ -1203,7 +1171,6 @@ Il se caractérise par une forte dimension interministérielle tant dans les ré
 Depuis le 1er janvier 2020, le programme 112 est placé sous la responsabilité de la direction générale des collectivités locales (DGCL) et géré par la nouvelle sous-direction de la cohésion et de l’aménagement du territoire (SDCAT). Pour mener à bien son action, la DGCL travaille étroitement avec l’Agence nationale de la cohésion des territoires (ANCT) et s’appuie, en région, sur les secrétaires généraux aux affaires régionales (SGAR) ainsi que sur les commissaires de massifs.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique maritime de la France DPT 39 -->
 
 MANIÈRE DONT LE PROGRAMME PARTICIPE À LA POLITIQUE TRANSVERSALE
 
@@ -1243,7 +1210,6 @@ La contribution du programme 113 « Paysages, eau et biodiversité » à l’a
 La directive-cadre « stratégie pour les milieux marins » (DCSMM) (2008/56/CE du 17 juin 2008) engage la France à prendre toutes les mesures nécessaires pour réaliser ou maintenir un bon État écologique de ce milieu au plus tard en 2020. Elle constitue le volet environnemental de la politique maritime européenne intégrée.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Politique maritime de la France DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 La transposition de cette directive s’effectue au travers des quatre plans d’action pour le milieu marin – PAMM (Manche-mer du Nord, Mer Celtique, Golfe de Gascogne et Méditerranée) qui comprennent chacun cinq volets :
 
@@ -1272,7 +1238,6 @@ Par ailleurs, le Plan biodiversité du 4 juillet 2018, dans la perspective de co
 Le programme 113 « Paysages, eau et biodiversité » est ainsi très actif dans l’amélioration de la connaissance sur la biodiversité. Il s’agit d’une action identifiée dans la stratégie nationale pour la biodiversité (SNB) comme un élément clé de succès pour atteindre les objectifs de conservation et de restauration de la biodiversité et des services rendus.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique maritime de la France DPT 41 -->
 
 En effet, pour mener l’ensemble des actions de conservation et de gestion de la biodiversité et pouvoir suivre les différents projets et programmes (y compris la mise en œuvre des directives européennes), les acteurs doivent disposer de connaissances sur l’État de la biodiversité et ses tendances d’évolution, connaissances qui méritent d’être régulièrement actualisées, disponibles et structurées.
 
@@ -1319,7 +1284,6 @@ Il s’agit d’une approche intégrée de la gestion du milieu marin s’appuya
 Ces travaux seront conduits grâce aux partenariats que le ministère a noués avec les partenaires historiques en matière de milieux marins, outre l’Office français de la biodiversité – OFB, l’IFREMER, le SHOM, le CEDRE, le CNRS le MNHN, le CEREMA, le BRGM, etc.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Politique maritime de la France DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Cette politique est en déploiement pour atteindre une phase de croisière en 2020.
 
@@ -1342,7 +1306,6 @@ En complément des moyens du budget de l’État, les opérations visant à favo
 La stratégie de création en faveur des aires protégées : à la suite des Grenelles de l’environnement et de la mer en 2007 puis en 2009, la France s’est dotée de deux stratégies en matière d’aires protégées qui arrivent prochainement à échéance : la stratégie de création des aires protégées (SCAP) qui prévoit de couvrir 2 % du territoire terrestre métropolitain par des protections réglementaires d’ici fin 2019 et la stratégie nationale de création et de gestion des aires marines protégées (SAMP) qui vise à protéger au moins 20% des eaux françaises d’ici 2020. Les aires marines protégées couvrent 40,65 % des eaux métropolitaines (où se trouvent 4 % des eaux sous juridiction française), tandis qu’en outre-mer cette proportion est d’environ 32 %. Le président de la République a annoncé porter à 30 % la part des aires marines et terrestres protégées dont un tiers d’aires protégées en pleine naturalité d’ici 2022 (soit 10 % du territoire). À ce titre, un projet phare de protection maritime dans les Terres Australes et Antarctiques Françaises (TAAF) a été présenté lors de la première réunion du conseil de défense écologique. Il prévoit la création d’une zone de protection forte dans la zone économique exclusive de St-Paul et Amsterdam et la transformation du parc naturel marin des Glorieuses en réserve naturelle nationale (RNN).
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique maritime de la France DPT 43 -->
 
 Les travaux de révision de la SAMP sont avancés (la méthode et le rétroplanning sont déjà définis, et la phase de bilan est en cours) et ceux de la SCAP sont en phase d’initiation. D’ores et déjà des enjeux communs émergent, qui seront au cœur des réflexions à venir :
 
@@ -1375,7 +1338,6 @@ De plus, pour assurer la préservation des espèces, un certain nombre de mesure
 Outre les plans d’action des espèces terrestres et marines, un important programme d’actions a été mis en place visant la préservation et la gestion durable des récifs coralliens placés sous la juridiction de la France dans tous les océans.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Politique maritime de la France DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 A cet égard, Le ministère finance depuis 15 ans l’IFRECOR (Initiative française pour les récifs coralliens) qui est une plate-forme de mise en réseau des acteurs pour la mise en œuvre d’un programme d’actions pour la gestion durable des récifs coralliens (10 % des récifs coralliens mondiaux) et de leurs écosystèmes associés (mangroves, herbiers). Dans le cadre de son plan quinquennal 2016-2021, le programme 113 finance notamment :
 
@@ -1408,7 +1370,6 @@ Trois leviers d’actions sont privilégiés :
 - perfectionner les processus partenariaux aptes à produire des consensus et à intégrer la préservation de la biodiversité dans les politiques publiques. De tels processus assurent la mise en œuvre de la SNB et permettent de mobiliser davantage les partenaires, y compris les collectivités territoriales et les entreprises privées.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique maritime de la France DPT 45 -->
 
 S’agissant des espaces et milieux marins, les actions conduites renvoient en grande partie :
 
@@ -1453,7 +1414,6 @@ Les montants 2019 correspondent aux crédits liés à la gestion des aires prot�
 - L’AFB fusionnée dans l’OFB au 1er janvier 2020 est chargée d’apporter un appui aux politiques publiques décrites ci-dessus pour la constitution et la gestion d’un réseau d’aires marines protégées au niveau national et international.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Politique maritime de la France DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 L’action de l’OFB vise à permettre à la France, qui possède le deuxième espace maritime sous juridiction avec 11 millions de km² et des enjeux très importants en termes de biodiversité marine, de respecter les engagements pris au niveau international et européen. A ce titre, la France dispose d’un réseau de parcs naturels marins, espaces protégés spécifiquement dédiés aux milieux marins et dont l’objectif est d’allier préservation des écosystèmes et développement durable des activités (dont certaines dépendent justement de la qualité des écosystèmes). Ce réseau comporte 9 parcs au 31 décembre 2019. Leur gestion est assurée par l’AFB (cf. tableau ci-dessus).   L’OFB assure également la gestion des sites Natura 2000 en mer dont elle assure l’animation depuis 2012 pour le compte de l’État et sous l’autorité des préfets. L'AFB accompagne également les services de l’État pour l’élaboration et la mise en œuvre des documents d’objectifs de ces sites.
 
@@ -1492,7 +1452,6 @@ L’action des parcs nationaux repose sur la mise en œuvre d’une charte, proj
 Par la mise en œuvre de ces missions sur leur cœur marin et leur aire maritime adjacente, les parcs nationaux contribuent pleinement à la cohérence et l’efficacité du réseau français d’aires marines protégées, en lien avec la mise en œuvre du programme de mesures de la DCSMM.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique maritime de la France DPT 47 -->
 
 - Surveillance du territoire et lutte contre le braconnage : les 3 parcs marins mettent en œuvre des actions de police générale, en particulier police de l’environnement, à la fois sur un plan administratif (relevé des infractions) et judiciaire (poursuites pénales).
 
@@ -1513,7 +1472,6 @@ Le parc national de Port-Cros assure également le secrétariat du sanctuaire ma
 Parc national de la Guadeloupe : le parc national a poursuivi la mise en œuvre de nombreux protocoles scientifiques visant à acquérir des connaissances et à assurer le suivi de certaines espèces et espaces: tortues marines, sur le pourtour du Grand Cul-de-Sac Marin et sur l’îlet Kahouanne, suivi de l’évolution temporelle des communautés récifales benthiques autour des ilets Pigeon, suivi de l’écosystème récifal, des herbiers et des communautés ichtyologiques dans le GCSM (Grand Cul-de-Sac Marin) dans le cadre du réseau des AMP (Aires Marines Protégées) des Antilles Françaises, des invertébrés dans les herbiers de Phanérogames marines, des oiseaux dans le Grand Cul-de-Sac Marin (sternes, ardéidés, pélicans, frégate, noddi brun).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Politique maritime de la France DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Parc national des Calanques : un État zéro de l’ichtyofaune (et espèces associées) et du corail rouge a été réalisé en 2013 (environ un an et demi après la création du Parc national), afin de constituer une référence de l’État initial des peuplements de poissons et de corail rouge, avant que la mise en place de l’interdiction de pêche, à l’intérieur des périmètres des ZNP, ne produise les effets positifs attendus (effet réserve). En 2018-2019, le suivi du corail rouge, réalisé par le groupement COMEX/Septentrion, a consisté à réaliser des opérations de surveillance approfondie des peuplements de corail rouge dans la zone des 0-50m afin de quantifier l’évolution dans les temps des colonies. Les premières analyses du suivi 2019 des poissons montrent que l’augmentation globale de l’abondance et de la biomasse de poissons se poursuit très nettement au sein du Parc national des Calanques. L’étude des espèces cibles de la pêche montre que leur biomasse a été multipliée par 2.5 en zone de non prélèvement alors qu’elle reste stable hors zone de non prélèvement, révélant l’efficacité de l’effet réserve de ces zones.
 
@@ -1528,7 +1486,6 @@ Parc national des Calanques : la pêche est une activité historique qui se dér
 Parc national du Port-Cros : le parc national met en œuvre depuis 2000 une charte de pêche professionnelle pour les eaux de Port-Cros. Suite aux constats réalisés en 2019 mettant en évidence une diminution des captures, les professionnels de pêche et le parc national ont décidé d’instaurer des nouvelles dispositions à la charte. Pour l'édition 2019, le numerus clausus limité à 10 pêcheurs évoqué en 2018 a bien été mis en place et le nombre de filets calés en journée a été réduit. Ainsi l'ambition de réduire l'effort de pêche en saison estivale (ainsi que limiter les conflits d'usages) a été atteinte.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique maritime de la France DPT 49 -->
 
 L'année 2019 a vu se concrétiser la mise en place de la charte de partenariat de la pêche professionnelle dans les eaux du cœur marin de Porquerolles. De la même manière que pour Port-Cros, les professionnels sont liés au dispositif par un arrêté préfectoral qui définit une liste de pêcheurs autorisés pour l'année. Ce premier arrêté précise les dérogations attribuées aux navires de plus de 10 mètres ayant une antériorité.
 
@@ -1551,7 +1508,6 @@ Initiée en 2016, la démarche “capacité de charge” réunit le parc nationa
 Plus de 60 000 visiteurs ont fréquenté le siège du parc, les points information et maisons de parc en 2019. Les interventions à destination des scolaires de l’enseignement primaire et secondaire ont porté sur la faune, la flore, les milieux forestiers et la plage. Les interventions à destination de l’enseignement supérieur ont porté entres autres sur la gestion, les transects de végÉtation et analyse, l’érosion.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Politique maritime de la France DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 De plus, des animations des sentiers sous-marins ont été réalisées auprès de quatre collèges et un lycée. Des animations ont également été proposées lors d’événements tels que la Fête de la Nature, les rencontres littéraires « sur les traces des écrivains » et la Fête du patrimoine, les Points rencontres hebdomadaires (randonnée palmée et découverte de la biodiversité) qui ont affiché complet à chaque sortie en juillet-août. Des animations à destination des publics scolaires ont été réalisées auprès de cinq écoles primaires, un lycée et une université (Aix-Marseille).
 
@@ -1576,7 +1532,6 @@ La gestion courante des terrains est confiée en priorité aux collectivités te
 Le Conservatoire intervient également pour favoriser des espaces de libre évolution du trait de côte et pour préserver le continuum terre-mer grâce notamment au programme « Adapto » qui bénéficie sur la période 2018-2021 d’un soutien financier de l’Union européenne de 3 M€ au titre du « Life changement climatique ». Ainsi, en 2019, des démarches de gestion souple se sont concrétisées sur plusieurs sites comme par exemple le désenrochement et la renaturation du cordon dunaire des Vieux Salins d’Hyères (Var). Deux projets portés par le Conservatoire du littoral ont également été retenus dans le cadre de l’appel à projets lancé en 2019 par le MTES « Des solutions fondées sur la nature pour des territoires littoraux résilients ».
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique maritime de la France DPT 51 -->
 
 L’action du Conservatoire participe ainsi à la mise en œuvre de la stratégie nationale de création et de gestion des aires protégées (en cours de révision) et de la stratégie nationale de gestion intégrée du trait de côte. Il contribue également à la mise en œuvre du plan biodiversité (plus spécifiquement à l’action 35c. qui vise à « étendre d’ici 2022 son domaine protégé d’au moins 10 000 hectares supplémentaires » mais aussi d’autres actions notamment l’atteinte de l’objectif « zéro artificialisation nette », le déploiement des solutions fondées sur la nature, ou le développement de l’agroécologie) et du plan national d’adaptation au changement climatique (PNACC-2).
 
@@ -1604,7 +1559,6 @@ L'EPMP participe à une convention de collaboration de recherche (ONCFS/LPO/EPMP
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Politique maritime de la France DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Axe 3  P119 Concours financiers aux collectivités territoriales et à leurs groupements (MCTRCT)
 
@@ -1641,7 +1595,6 @@ Par ailleurs, l’article 22 de la loi n° 2015-991 du 07 août 2015 portant nou
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique maritime de la France DPT 53 -->
 
 La finalité du programme 123 « Conditions de vie outre-mer » est d’améliorer les conditions de vie des populations outre-mer en facilitant leur accès au logement, à la santé et à l’éducation, en contribuant avec les collectivités territoriales à l’aménagement des territoires ultramarins en termes d’équipements et d’infrastructures ainsi qu’en mettant en œuvre le principe de continuité territoriale notamment pour les jeunes ultramarins poursuivant leurs études ou leur formation professionnelle.
 
@@ -1686,7 +1639,6 @@ Au titre du CCT 2019-2022 de Wallis-et-Futuna, le programme 123 contribue à hau
 Par ailleurs, une opération a été inscrite sur le CCT de Mayotte, visant à créer sept points de débarquements équipés de manière identique et répartis équitablement sur le territoire ; l’objectif étant de garantir aux professionnels de la pêche des conditions de travail répondant aux normes d’hygiène et à la réglementation du travail. 3  M€ sont prévus. 1 M€ en AE et 0,15 M€ en CP ont été consommées en 2019.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Politique maritime de la France DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Enfin, le fonds européen pour les affaires maritimes et la pêche (FEAMP) est l’instrument financier de la Politique Commune des Pêches (PCP) et de la politique maritime intégrée (PMI). Programmé pour la période 2014-2020, il promeut une économie de la pêche et de l’aquaculture plus compétitive, et soutient le développement économique durable de la pêche et de l’aquaculture. Au sein du FEAMP, les régions ultrapériphériques (RUP) de l’Union (la Guadeloupe, la Guyane, la Réunion, la Martinique, Mayotte et Saint-Martin) disposent d’un dispositif spécifique afin de maintenir la compétitivité de certains produits de la pêche et de l’aquaculture originaires de ces régions par rapport à celle de produits similaires provenant d’autres régions de l’Union. Il s’agit de mesures visant à compenser les surcoûts liés à l’éloignement, via la mise en œuvre de plans de compensation des surcoûts (PCS).
 
@@ -1717,7 +1669,6 @@ Le CCT de Martinique prévoit le financement d’un projet visant à développer
 Le CCT de Mayotte finance la modernisation et l’extension du port de commerce de Longoni. Le projet consiste en l’augmentation significative des surfaces des zones logistiques et opérationnelles du port, notamment des aires de stockage, mais également à mettre en place les moyens fonctionnels et de sureté indispensables à l’exercice des différentes activités portuaires. Ce projet s’inscrit dans la volonté de faire du port de Longoni un hub de transbordement de référence en Afrique de l’est et plus particulièrement dans le canal du Mozambique. Le programme 123 contribue à hauteur de 4 000 000 € sur la durée du contrat. Pour l’année 2019, il n’y a pas eu de consommation.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique maritime de la France DPT 55 -->
 
 - Protection de la biodiversité marine et notamment des récifs coralliens
 
@@ -1750,7 +1701,6 @@ Ainsi, au titre du FEI 2019, ont été engagés :
 - 50 000 € pour les études préalables à la construction d’un chaland de débarquement pour les îles Eparses et Crozet.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Politique maritime de la France DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 <!-- tableau id=p056-t152 pages=56 -->
 - **Titre** : P129 COORDINATION DU TRAVAIL GOUVERNEMENTAL
@@ -1781,7 +1731,6 @@ Le programme 146 « Équipement des forces » contribue à l’action de l’Ét
 Les bâtiments de soutien et d’assistance hauturiers (BSAH), désormais désignés bâtiments de soutien et d’assistance métropolitain (BSAM) s’inscrivent dans le schéma directeur « sauvegarde maritime ». Outre leurs missions de soutien des forces, ils permettent également d’assurer les missions de soutien de région, de surveillance et d’interventions maritimes dans le cadre de l’action de l’État en mer (remorquages d’engins, ancrages, relevages, sauvetage, assistance à la protection des biens, protection de l’environnement, lutte contre les pollutions maritimes, investigation sous-marine, etc..). Commandés en 2015 et 2016, quatre bâtiments ont été réceptionnés respectivement en mars et juillet 2018 et en mars et juillet 2019. Ils sont déployés dans les ports de Toulon et Brest.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique maritime de la France DPT 57 -->
 
 Les patrouilleurs Antilles-Guyane (PAG), anciennement appelés patrouilleurs légers guyanais (PLG) et intégrés dans l’activité « Patrouilleur futur », ont été commandés en 2014 pour être déployés dans la zone économique exclusive (ZEE) guyanaise. Ils assureront les missions d’action de l’État en mer (police des pêches, lutte contre les trafics illicites, sauvegarde des personnes), de souveraineté et de protection des intérêts nationaux dans la ZEE. Deux patrouilleurs, réceptionnés en février et septembre 2017, ont été admis au service actif en avril et septembre 2017. Un troisième patrouilleur destiné à la Martinique a été commandé en décembre 2017 et a été livré en octobre 2019.
 
@@ -1809,7 +1758,6 @@ Le programme 149 pilote les actions visant l’amélioration de la performance �
 Le programme 149 porte les contre-parties nationales nécessaires à la mobilisation de ces crédits européens. En effet, le financement FEAMP 2014-2020 représente pour la France un potentiel d’environ 83 M€ par année en provenance de l’Union Européenne avec 27 M€ /an de contreparties (nationale et régionale).
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Politique maritime de la France DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 La répartition de ces 83 M€ annuels, inscrite dans le Programme opérationnel initial du FEAMP 2014-2020, était globalement la suivante :
 
@@ -1858,7 +1806,6 @@ DÉPENSES BUDGÉTAIRES DES PROGRAMMES
 Les crédits mobilisés par la DPMA sur le programme 149 financent le développement et le maintien en conditions opérationnelles des Systèmes d’informations pêche et aquaculture (SIPA) permettant la collecte, le traitement et les échanges de données et informations géographiques nécessaires au suivi et au contrôle des activités de pêche ou d’aquaculture. Ils financent également des formations liées aux nouvelles obligations européennes.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique maritime de la France DPT 59 -->
 
 Par ailleurs il faut retenir que l’enveloppe dédiée au contrôle des pêches dans le FEAMP (fonds européen pour les affaires maritimes et la pêche) pour la France s’établit à 56 millions d’euros pour la période 2014-2020. Quatre axes stratégiques sont poursuivis dans la mise en œuvre de cette enveloppe : la réforme du système de suivi informatisé du respect des obligations déclaratives, la mise en œuvre de l’obligation de débarquement liée à la nouvelle politique commune de la pêche, la lutte contre la pêche illégale, non déclarée et non réglementée (INN) et le maintien d’un niveau de contrôle proportionné et suffisant sur l’ensemble du territoire français dans un contexte budgétaire et sécuritaire particulièrement rigoureux.
 
@@ -1899,7 +1846,6 @@ DÉPENSES BUDGÉTAIRES DES PROGRAMMES
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Politique maritime de la France DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Les actions d’accompagnement des secteurs de la pêche et de l’aquaculture se traduisent par des dispositifs d’interventions économiques cofinancées par l’UE. Les interventions économiques cofinancées par l’UE portent principalement les contreparties nationales (CPN) du fonds européen pour les affaires maritimes et la pêche (FEAMP), dont le programme opérationnel de la France a été validé par la Commission européenne en décembre 2015. Ces contreparties correspondent, dans le cadre du FEAMP, aux priorités de l’Union Européenne :
 
@@ -1940,7 +1886,6 @@ Cette sous-action supporte également le financement des contributions de la Fra
 Dans le cadre de la préparation du futur fonds européen pour les affaires maritimes et la pêche (FEAMP post 2020), il est fait appel à un marché de prestation qui porte sur un "appui à l'autorité de gestion (DPMA)". Cette prestation engagée fin 2019 à hauteur de 0,45 M€, d’une durée de 24 mois, consommera 0,23 M€ sur 2020 et sur 2021.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique maritime de la France DPT 61 -->
 
 <!-- tableau id=p061-t152 pages=61 -->
 - **Titre** : P152 GENDARMERIE NATIONALE
@@ -1979,7 +1924,6 @@ L'OCLAESP dirige la mise en œuvre opérationnelle de la priorité sur la crimin
 L’une de ces actions, dirigée par le Portugal, concerne la pêche illégale. L’OCLAESP lutte activement dans ce cadre, en lien avec les unités compétentes de la gendarmerie, le Service National de la Douane Judiciaire (SNDJ) et donc l’AFB, contre les trafics d’espèces protégées, notamment les civelles (Anguilla anguilla) qui se reproduisent sur les côtes atlantiques. Ces enquêtes judiciaires, qui sont menées dans le cadre de la Juridiction Interrégionale Spécialisée (JIRS) de Bordeaux, font l’objet de nombreux échanges de renseignements opérationnels, notamment avec EUROPOL et les services d’enquête espagnols et portugais. Les JIRS sont compétentes en matière de criminalité organisée et les trafics dans le domaine de l’environnement, dont les déchets et les espèces protégés, ont été introduits dans le champ de la criminalité organisée (art 706-73-1 du CPP) par la loi biodiversité de 2016, grâce à l’action de l’OCLAESP.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Politique maritime de la France DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Par ailleurs, l’opération internationale baptisée «30 days at sea», destinée à lutter contre les pollutions maritimes, est reconduite cette année, toujours dans le cadre de l’EMPACT «EnviCrime».
 
@@ -2018,7 +1962,6 @@ Les ETPT correspondent principalement :
 Les crédits dédiés à la politique transversale par le programme 152 correspondent à une partie des  actions 01 « Ordre et sécurité publics » et 03 « Missions de police judiciaire et concours à la justice ».
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique maritime de la France DPT 63 -->
 
 ## DÉPENSES BUDGÉTAIRES DES PROGRAMMES
 
@@ -2054,7 +1997,6 @@ La période 2019-2020 a vu les travaux préparatoires au déploiement du disposi
 La troisième phase du projet HOMONIM a démarré en 2020. Elle doit permettre une amélioration significative des modèles côtiers sur la façade Atlantique-Manche-Mer du Nord, avec la mise en place de modèles plus fins et plus réalistes sur les zones à enjeux (Pertuis Charentais, Bassin d’Arcachon). Ces nouvelles capacités permettront d’affiner la vigilance « vagues-submersion » à une échelle infra-départementale, d’alimenter les systèmes de prévision des débordements et de fournir aux chargés de mission Référent Départemental Inondation des DDTM les éléments utiles pour informer les préfets en situation de crise.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Politique maritime de la France DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Par ailleurs, l’établissement poursuit sa contribution au service européen de surveillance des océans (CMEMS), mis en place par la Communauté Européenne, en mettant à disposition gratuitement sur le portail dédié (http://marine.copernicus.eu) les résultats de son modèle global d’États de mer : les prévisions ont été prolongées de 5 à 10 jours en juin 2019. Une réanalyse de vagues sur le domaine global, bénéficiant de la richesse des données spatiales disponibles sur les 3 dernières décennies, a été produite par Météo- France en collaboration avec Mercator Ocean International, et mise en ligne sur le portail CMEMS en 2020, ouvrant ainsi des perspectives d’exploitation dans le domaine de la climatologie marine.
 
@@ -2088,7 +2030,6 @@ En 2019 ces bases ont réalisé 9 507 missions pour 8 133 heures de vol dont 2 5
 Les opérations en mer (excluant les missions sur les îles, dans les ports et estuaires, les interventions sur phares en falaise, plage et les vols dits de « marée »), représentent 720 heures de vol, qui se répartissent en 229 heures de vol de secours au profit de 36 victimes et 492 heures de vol d’entraînement et de formation au profit des équipages et des partenaires secouristes.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique maritime de la France DPT 65 -->
 
 Les coûts relatifs à la préparation et aux interventions en mer des appareils représentent une dépense d’environ 2,78 M€.
 
@@ -2126,7 +2067,6 @@ L'action 09 "Plan Littoral 21" traduit la mobilisation de l’État en faveur du
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Politique maritime de la France DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 La reconquête de la qualité des eaux constitue un objectif prioritaire de la région Bretagne, pour lequel des politiques publiques fortes ont été engagées dans le cadre du programme 162.
 
@@ -2167,7 +2107,6 @@ Le plan chlordécone IV (2021-2027) s’articulera autour des stratégies propos
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique maritime de la France DPT 67 -->
 
 Le littoral d’Occitanie, aménagé par l’État dans les années 1960 dans le cadre de la mission Racine, est une destination touristique de premier ordre. Le vieillissement des stations touristiques, l’inadaptation des infrastructures aux nouveaux usages, le réchauffement climatique et l’urbanisation qui menacent l’intégrité des espaces naturels, sont autant de facteurs susceptibles d’affaiblir, à terme, la compétitivité de ce territoire, dans un environnement touristique fortement concurrentiel et volatil.
 
@@ -2204,7 +2143,6 @@ Ces objectifs ont, pour la plupart, un volet maritime et littoral, mais sans que
 Seules , les subventions pour charges de service public versées aux principaux opérateurs (voir ci-après) du programme 172 contribuant à la politique maritime sont évaluées et se répartissent sur les actions suivantes du programme 172 :
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Politique maritime de la France DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 <!-- tableau id=p068-t147 pages=68 -->
 - **Titre** : Action 12 : Diffusion, valorisation et transfert des connaissances et des technologies
@@ -2249,7 +2187,6 @@ Cette action concerne les moyens confiés aux opérateurs de recherche pour gér
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique maritime de la France DPT 69 -->
 
 Cette action a pour objectifs le développement tout autant des connaissances sur les lois fondamentales dans les sciences de la matière et sur les procédés que de leurs applications dans les domaines des énergies alternatives, des technologies bas carbone, de l’ingénierie des nouveaux matériaux, des systèmes et des interfaces notamment avec les biotechnologies et la chimie. Elle prépare les ruptures technologiques de demain.
 
@@ -2276,7 +2213,6 @@ L’alliance pour l’environnement ALLENVI (alimentation, eau, climat, territoi
 Membres fondateurs d’ALLENVI, l’Ifremer, le CNRS et l’IRD développent un partenariat académique fort avec les universités et les autres opérateurs de recherche, par la participation à des unités mixtes de recherche (UMR) et à plusieurs Labex dont le Labex Mer « L’océan dans le changement » coordonné par l’Université de Bretagne occidentale et le Labex Cote « Evolution, adaptation et gouvernance des écosystèmes continentaux et côtiers » coordonné par l’Université de Bordeaux.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Politique maritime de la France DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 L’action repose largement sur de grandes infrastructures de recherche nationales, européennes (notamment celles inscrites dans feuille de route du Forum pour la Stratégie Européenne en matière d’Infrastructures de  Recherche (ESFRI)) et internationales pour toutes les observations et expérimentations des enveloppes terrestres : terre interne, atmosphère, océans, eaux, surfaces continentales, écosystèmes et biodiversité, et sur des programmes de recherche internationaux (World Climate Research Program (WCRP) et le programme mondial «  Future Earth » dont une partie du secrétariat exécutif est porté par la France).
 
@@ -2313,7 +2249,6 @@ Au niveau français, il s’implique dans les différentes instances de coordina
 Le CNRS participe à de nombreuses infrastructures de recherche, à l’échelle française et européenne, dans le domaine de l’observation de l’océan, de l’océanographie opérationnelle, de la collecte et du traitement de données ou encore des ressources marines, et pilote certaines d’entre elles. Il est particulièrement impliqué dans les ERIC suivantes : EMBRC, EMSO, Euro-ARGO, ICOS. S’y ajoutent l’IR JERICO, les IR françaises Data Terra et CORIOLIS ainsi que la TGIR FOF (Flotte océanographique française).
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique maritime de la France DPT 71 -->
 
 <!-- tableau id=p071-t161 pages=71 -->
 - **Titre** : Institut français de recherche pour l’exploration de la mer (Ifremer)
@@ -2350,7 +2285,6 @@ Ouverts sur la communauté scientifique européenne et internationale, ses 1500 
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Politique maritime de la France DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 L’Institut de recherche pour le développement (IRD) est un établissement public scientifique et technologique, créé par le décret n° 84-430 du 5 juin 1984 et placé sous la double tutelle du Ministère de l’Enseignement Supérieur, de la Recherche et de l’Innovation (MESRI) et de celui de l’Europe et des Affaires Étrangères (MEAE).
 
@@ -2379,7 +2313,6 @@ Au cœur de l’agenda international pour le développement durable, l’IRD con
 Acteur majeur de la sécurité, la police nationale (programme 176) a pour missions d’assurer la sécurité des personnes et des biens, la protection du territoire et celle des institutions ainsi que de veiller au respect de la loi, aussi bien dans les zones terrestres que maritimes qui relèvent de sa compétence. Elle contribue ainsi à la politique maritime de la France dans le cadre de la sauvegarde et la surveillance maritime.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique maritime de la France DPT 73 -->
 
 Trois directions de la police nationale sont particulièrement concernées par la politique maritime : la direction centrale de la police aux frontières (DCPAF), la direction centrale de la sécurité publique (DCSP) et la direction centrale des compagnies républicaines de sécurité (DCCRS).
 
@@ -2414,7 +2347,6 @@ Sur l’activité de sauvetage, 11 209 navigateurs, véliplanchistes et baigneur
 S’agissant de l’activité judiciaire, 1 894 infractions ont été constatées (contre 1 823 en 2018 soit une augmentation de 4 %), parmi lesquelles 472 infractions de droit commun (603 en 2018), 423 infractions maritimes (457 en 2018), 175 de police générale (147 en 2018) et 824 contraventions (616 en 2018).
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Politique maritime de la France DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Sur l’ensemble de ces infractions, 552 ont conduit à des mises à disposition judiciaires soit une diminution de 24  % par rapport à 2018 (724 l’année passée).
 
@@ -2450,7 +2382,6 @@ La marine nationale met en œuvre un dispositif de surveillance et d’intervent
 Le montant important d’AE inscrit en LFI 2020 correspond à la programmation budgétaire pluriannuelle appuyant le renouvellement des marchés RIAS (remorqueur d’intervention, d’assistance et de sauvetage) et l’écart de 10M€ entre les CP 2019 et les CP 2020 s’explique par les modalités du nouveau contrat relatif aux RIAS programmé pour cette année.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique maritime de la France DPT 75 -->
 
 ## Renforcer le contrôle des activités maritimes et en particulier de la pêche
 
@@ -2491,7 +2422,6 @@ La marine nationale contribue également à la sécurité maritime avec :
 1 Lutte contre les activités illicites, gestion du patrimoine marin et des ressources publiques marines, protection de l’environnement, gestion des espaces protégés, sûreté maritime, police économique en mer, contrôle sanitaire et conditions de travail en mer, souveraineté et protection des intérêts nationaux, sauvegarde des personnes et des biens en mer, sécurité maritime.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Politique maritime de la France DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 <!-- tableau id=p076-t172 pages=76 -->
 - **Titre** : P181 PRÉVENTION DES RISQUES
@@ -2527,7 +2457,6 @@ Le programme 186  du  Ministère de la Culture contribue à la politique marit
 Un fonds de concours spécifique a été créé en 2013 pour permettre au DRASSM de percevoir les recettes issues des éventuelles locations temporaires de son navire l’André Malraux. Ces produits sont notamment destinés au financement d’opérations diverses réalisées en mer.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique maritime de la France DPT 77 -->
 
 <!-- tableau id=p077-t164 pages=77 -->
 - **Titre** : P190 RECHERCHE DANS LES DOMAINES DE L'ÉNERGIE, DU DÉVELOPPEMENT ET DE LA MOBILITÉ DURABLES
@@ -2561,7 +2490,6 @@ Par ailleurs, le ministère de l’intérieur développe les systèmes d’alert
 Le programme 193 « Recherche spatiale » (Ministère de l’Enseignement supérieur, de la Recherche et de l’Innovation) a pour finalité d’assurer à la France et à l’Europe la maîtrise des technologies et des systèmes spatiaux nécessaires pour faire face aux défis de recherche, de sécurité, de développement économique, d’aménagement du territoire ou encore d’environnement qui se posent ou qui sont susceptibles de se poser à elles. Ce programme alimente trois organismes : le Centre national d’études spatiales (CNES) pour ses activités nationales et bilatérales (également financées par le P191, « recherche duale »), la contribution française à l’Agence spatiale européenne (ESA), et la contribution française à l'organisation européenne pour l'exploitation des satellites météorologiques Eumetsat.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Politique maritime de la France DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 L’ESA assure également, pour le compte de l’Union Européenne, la maîtrise d’ouvrage des satellites de navigation Galileo et des satellites Sentinelles du programme Copernicus et, pour le compte d’Eumetsat, celle des satellites météorologiques Meteosat en orbite géostationnaire, Metop en orbites polaires et Jason-CS pour l’altimétrie océanique de précision. La contribution française à Eumetsat issue du P193 transite par Météo-France qui assure la représentation française au sein du Conseil.
 
@@ -2584,7 +2512,6 @@ Au niveau international, les principaux partenaires de la France sur des mission
 Au niveau européen, l’Union Européenne joue désormais un rôle majeur dans le secteur spatial en finançant notamment le programme Copernicus. Ce programme européen d'observation et de surveillance de la Terre repose sur des satellites dédiés (Sentinel) et des missions contributrices. Les maitres d’œuvres français sont très bien positionnés sur les missions en cours notamment celle en lien avec l’océan (maitrise d’œuvre et instruments Sentinel 3 réalisés par Thales Alenia Space). L’évolution de la composante spatiale du programme Copernicus a été très largement souscrite lors de la conférence ministérielle de l’ESA de 2019 afin de développer les prototypes des 6 futures missions Sentinel dont les satellites récurrents seront ensuite financés par la Commission Européenne. La France a remporté de nombreux contrats pour ces futures missions comme celui pour l’instrument de la mission CRISTAL (Copernicus Polar Ice and Snow Topography Altimeter) qui permettra de mesurer et de surveiller les changements dans la hauteur des calottes glaciaires et des glaciers dans le monde entier. Ces mesures serviront aux opérations maritimes dans les océans polaires et, à plus long terme, aideront à la planification d’activités dans les régions polaires. Le programme
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique maritime de la France DPT 79 -->
 
 Copernicus inclut également des services de base chargés d’élaborer les produits génériques pour faciliter le développement de services applicatifs spécialisés. Parmi ces services Copernicus, celui dédié à l’océan, le Copernicus Marine Environment Monitoring Service (CMEMS) est piloté par la France (Mercator Ocean - société civile regroupant le CNRS, l’Ifremer, l’IRD, Meteo France et le SHOM). Ce service fournit des informations de référence régulières et systématiques sur l'État physique et biogéochimique, la variabilité et la dynamique de l'océan et des écosystèmes marins pour l'océan mondial et les mers régionales européennes. Ces observations offrent de multiples applications dans le domaine maritime (amélioration des services de navigation maritime, support aux opérations de recherche et de sauvetage, protection et gestion durable des ressources marines vivantes, surveillance de la qualité de l'eau, évaluation de l'érosion côtière, prévision météorologique, climatique et saisonnière…). Ce service a enregistré plus de 11 000 nouveaux utilisateurs ces deux dernière années.
 
@@ -2599,7 +2526,6 @@ Ce système de localisation et de collecte de données par satellite permet de 
 Enfin, plusieurs services commerciaux reposant sur des données satellitaires sont également fournis par des acteurs français. On peut notamment citer le service Trimaran (Airbus Defence and Space – Telespazio) pour la Marine Nationale, le service OceanFinder (Airbus Defence & Space) qui combine images satellitaires type Pléiades et données d’identification (AIS) pour repérer et identifier rapidement un navire. Pour accélérer le développement du marché des applications spatiales, le COSPACE (Comité de concertation État-Industrie sur l’Espace) a lancé en janvier 2016 des structures appelées « Boosters » qui regroupent des acteurs du spatial, du numérique et des domaines applicatifs. Celui porté par le pôle Mer Bretagne atlantique, le Booster Morespace, est dédié au domaine maritime et a accompagné des dizaines de startups depuis sa création comme e-odyn, Open Ocean, i-Sea, HyTech imaging, Securitag, qui ont ainsi pu développer des nouveaux services pour, entre autres, la surveillance des milieux naturels littoraux, la fourniture de données météo-océaniques en temps réel, la cartographie des fonds marins de faible profondeur, etc.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Politique maritime de la France DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 <!-- tableau id=p080-t172 pages=80 -->
 - **Titre** : P197 RÉGIMES DE RETRAITE ET DE SÉCURITÉ SOCIALE DES MARINS
@@ -2629,7 +2555,6 @@ De plus, l’année 2021 constituera une année particulière compte tenu de l�
 L’ENIM dispose, par la durée de cinq ans que couvre la convention aujourd’hui en application, d’un cadre favorable pour la mise en œuvre des réformes attendues et la préparation de celles encore à venir. La branche vieillesse est financée par une subvention du programme 197 au titre de la solidarité nationale (régime spécial déséquilibré) et qui représente environ 80% des ressources, et également par d'autres ressources (20%) : cotisations sociales, compensations de sécurité sociale (Fonds Solidarité Vieillesse, etc.), compensations d'exonérations de charges sociales.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique maritime de la France DPT 81 -->
 
 <!-- tableau id=p081-t152 pages=81 -->
 - **Titre** : P203 INFRASTRUCTURES ET SERVICES DE TRANSPORTS
@@ -2664,7 +2589,6 @@ En outre-mer, les GPM de Guadeloupe, Guyane et La Réunion ont renouvelé leurs 
 Au-delà de grands projets d’infrastructures, les grands ports maritimes (GPM) sont engagés dans le financement des opérations contribuant à une diminution de l’empreinte carbone de l’activité portuaire tels que des projets de recherche sur les énergies alternatives (projet PIICTO) au GPM de Marseille, une démarche d’écologie industrielle et territoriale au travers du projet MER (Matières Énergies Rochelaises) au GPM de La Rochelle ou encore le recyclage d’hydrogène industriel au GPM de Bordeaux. Enfin l’installation de branchements d’électricité à quai pour les navires de servitude (GPM de Rouen) et les ferries (GPM Marseille) est maintenant une réalité dans les ports français.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Politique maritime de la France DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Les crédits consacrés à cette sous-action sont issus de fonds de concours (FDC) versés par l’AFITF sur le programme 203 pour l’investissement dans les infrastructures portuaires. Ils recouvrent les aspects suivants :
 
@@ -2707,7 +2631,6 @@ Par ailleurs, afin de renforcer le niveau d’information sur l’exploitation p
 L’État est également engagé au titre du protocole d’accord relatif au financement des dispositifs conventionnels de prise en compte de la pénibilité spécifique aux métiers portuaires et de cessation anticipée d’activité dans les métiers portuaires.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique maritime de la France DPT 83 -->
 
 ## Ce protocole d’accord, pris en application de la convention collective nationale « ports et manutention » et signé le 14 novembre 2013, contractualise le versement d’une contribution forfaitaire de l’État au compartiment « manutention » du dispositif commun de branche, de 5 M€ par an pendant 10 ans.
 
@@ -2747,7 +2670,6 @@ En matière de lutte contre les pollutions marines accidentelles (marées noires
 Le dispositif de contrôle et de surveillance (DCS) des affaires maritimes participe à la mise en œuvre de 40 des 45 missions de l’action de l’État en mer (AEM) et dispose pour cela d’unités littorales, de vedettes régionales et de patrouilleurs hauturiers. A cet égard, la modernisation de cette flotte dans le cadre du plan de modernisation AM2022 constitue un enjeu métier et budgétaire important pour la DAM, en particulier en 2019, où elle achève de renouveler son patrouilleur pour les terres australes et antarctiques françaises (TAAF) et entame l’acquisition d’un nouveau patrouilleur pour la mer Méditerranée. En 2020, la DAM envisage également l’acquisition d’un patrouilleur, éventuellement sur le marché de l’occasion. Avec ces moyens et au sein de l’AEM, le DCS est particulièrement impliqué dans le contrôle des activités maritimes au titre de l’environnement marin, notamment pour la recherche et la constatation des pollutions marines et la surveillance des espaces protégés en mer, mais aussi dans la police des pêches maritimes.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Politique maritime de la France DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Il réalise ainsi, au bénéfice de la direction des pêches maritimes et de l’aquaculture (DPMA) du ministère de l’agriculture et de l’alimentation (MAA) la majorité des contrôles des pêches maritimes effectués dans les eaux françaises et au débarquement. Par son action le DCS participe de manière déterminante à une gestion durable des stocks halieutiques aussi bien qu’au développement durable du secteur de la pêche. L’activité du DCS est appelée à se développer, notamment en outre-mer. Par ailleurs, de nombreux domaines de réglementation et d’inspection des navires participent directement ou indirectement à la protection de l’environnement : contrôle des émissions atmosphériques, contrôle du traitement des eaux de ballast, sécurité constructive des navires afin de limiter les accidents qui ont un impact fort sur l’environnement.
 
@@ -2760,7 +2682,6 @@ Le programme porte enfin l’action sociale et médicale en faveur des marins et
 - Action 1 « Sécurité et sûreté maritime » : la sécurité maritime est, dans toutes ses composantes, une priorité forte du programme. Elle a pour objectif la préservation de la vie humaine et la protection de l’environnement. Pour mener à bien chaque année les missions qui leur sont confiées, en particulier pour faire face à plus de 20 000 demandes d’interventions de secours en mer, les centres régionaux opérationnels de surveillance et de sauvetage (CROSS) font l’objet d’un programme de modernisation, particulièrement par le déploiement d’un nouveau logiciel de recherche en mer, SEAMIS, et par le lancement d’un projet de système d’information pour la surveillance de la navigation maritime, SurNav, qui permettra d’améliorer la prédictibilité des collisions en mer et, de ce fait, de prévenir la survenance d’accidents entre navires.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique maritime de la France DPT 85 -->
 
 Composante essentielle du sauvetage en mer, la Société Nationale de Sauvetage en Mer (SNSM) bénéficie, entre autres moyens financiers, d’une subvention du programme 205. Ses 7 000 bénévoles en font un acteur majeur de la sécurité maritime dont il convient de pérenniser l’action. Le drame survenu aux Sables d’Olonne en 2019 ont démontré le dévouement des bénévoles.
 
@@ -2793,7 +2714,6 @@ Les crédits de l’action 03 concernent les entreprises qui emploient des perso
 - la compensation à l’Établissement national des invalides de la marine (ENIM) de l’exonération des charges sociales maladie, vieillesse et accidents du travail pour les marins en application de la loi du 3 mai 2005 sur le registre international français (RIF) ;
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Politique maritime de la France DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 - les compensations à l’Agence centrale des organismes de sécurité sociale (ACOSS) et à Pôle-emploi des exonérations de charges sociales des marins relatives à la famille (CAF) et à l’assurance chômage (UNEDIC), dans certains cas.
 
@@ -2818,7 +2738,6 @@ Ces évolutions représentent un changement de posture vers une administration q
 Cette action 5, qui finance notamment les actions de simplification, représente le soutien aux services déconcentrés des affaires maritimes et à l’administration centrale de la direction des affaires maritimes. Il s’agit principalement du soutien logistique aux services, en métropole (directions interrégionales de la mer DIRM), et pour l’outre-mer (directions de la mer DM), pour le fonctionnement courant et immobilier des sièges (direction générale, secrétariat général, missions et directions techniques), la formation des agents, les frais de missions, le renouvellement des véhicules, les dépenses d’infrastructures techniques (serveurs, réseaux) et la modernisation transversale des applications informatiques.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique maritime de la France DPT 87 -->
 
 Si les sous-jacents de cette action tendent à l’inscrire dans une recherche permanente d’efficience, notamment par la déclinaison d’une politique des achats rénovée impliquant une plus grande mutualisation, la rigidité et la nécessité des dépenses concernées (loyers marchands, fluides et énergies, frais de missions et de changement de résidence, restauration, etc.), de même que les ratios actuels par agent, témoignent d’une démarche d’optimisation engagée.
 
@@ -2853,7 +2772,6 @@ Activité 20.01: Gestion des maladies animales (hors ESST)/ contrôles officiels
 On distingue dans cette activité, les mesures qui visent à la prévention, la surveillance et la lutte contre les maladies animales autres que les ESST, dont les maladies des poissons, des mollusques et des crustacés.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Politique maritime de la France DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 La filière aquacole s’inscrit dans un contexte réglementaire complexe et très international. Elle est souvent considérée comme une filière d’avenir mais elle est encore fragile sur sa capacité à faire face aux enjeux sanitaires. C’est dans ce contexte et à la suite d’un rapport du Conseil général de l’alimentation, de l’agriculture et des espaces ruraux (CGAAER) sur la filière piscicole continentale, qu’un plan d’actions a été adopté en vue d’améliorer significativement la santé des poissons à l’horizon 2020.
 
@@ -2892,7 +2810,6 @@ Le programme 212 « Soutien de la politique de la défense » attribue des sub
 Par ailleurs, le musée de la marine reçoit du programme 212 une dotation en fonds propres.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique maritime de la France DPT 89 -->
 
 ### Action n°8 – Politique culturelle et éducative
 
@@ -2947,7 +2864,6 @@ L’activité du SHOM sur la période 2017-2020 est guidée par sa vision strat�
 - adapter les métiers et développer les compétences des agents du SHOM pour accompagner la stratégie.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Politique maritime de la France DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Fin 2018, la ministre des armées a décidé la reprise des recherches du sous-marin Minerve, disparu en mer en 1968 et mandaté le SHOM via la société « Océan infinity ». L’épave de la Minerve a été retrouvée au large de Toulon en juillet 2019, mettant un terme à plus de cinquante années de recherches.
 
@@ -2980,7 +2896,6 @@ Concernant les crédits de fonctionnement ils s’élèvent 212 675 € (hors co
 Le programme 217 (action 11) soutient les personnels œuvrant pour les politiques du programme « Affaires maritimes » sont affectés en métropole et en outre-mer, en direction interrégionale de la mer (DIRM), en direction départementale des territoires et de la mer (DDTM), en direction de la mer (DM) ou service des affaires maritimes (SAM) outre-mer, ainsi qu’en administration centrale (direction des affaires maritimes, inspection générale des affaires maritimes (IGAM), bureau d’enquête sur les événements de mer (BEA mer) et dans deux services à compétence nationale (armement de phares et balises (APB) et école nationale de sécurité et d’administration de la mer (ENSAM).
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique maritime de la France DPT 91 -->
 
 Ces personnels sont répartis entre les BOP par le responsable du programme « Affaires maritimes ».
 
@@ -3017,7 +2932,6 @@ La douane est un acteur majeur de la protection du milieu marin. À ce titre, el
 La douane dispose également de moyens navals (patrouilleurs de haute mer, vedettes garde-côtes et vedettes de surveillance côtière) qui sont régulièrement engagés par les autorités administratives maritimes françaises pour assurer les missions de répression (collecte des preuves) ou de lutte (nettoyage par brassage des zones maritimes polluées).
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Politique maritime de la France DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 L’expertise des agents des douanes est mise à disposition de ses partenaires AEM pour le recueil et la qualification des éléments de preuve qui aboutissent à la condamnation des armateurs lorsque les navires pollueurs peuvent être identifiés. L’expert POLMAR de la douane a à ce titre participé au vol de détection de pollution avec la Marine nationale, après le naufrage du navire de commerce GRANDE AMERICA du 12 mars 2019 à l’Ouest de La Rochelle.
 
@@ -3054,7 +2968,6 @@ Au titre de ses missions, la DGDDI assure la protection des frontières maritime
 Au titre de ses missions, la DGDDI assure la protection des frontières maritimes nationales mais également des frontières extérieures de l’Union européenne.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique maritime de la France DPT 93 -->
 
 Elle intervient notamment, dans le cadre des opérations conjointes coordonnées par l’Agence FRONTEX afin de faire face à l’immigration illégale ou à la criminalité transfrontalière aux frontières extérieures, via le déploiement de moyens navals et aériens. Dans le cadre des opérations conjointes, la DGDDI projette trois types de moyens : le patrouilleur « Jean-François Deniau » DFP3 ; la vedette garde-côtes de Nice « Levante » DF33 ; l’avion Beechcraft KA350 ER , et les personnels qui les arment, les marins des BGC de Toulon La Seyne et de Nice, les pilotes, les personnels navigants techniques et les personnels non-navigants techniques.
 
@@ -3085,7 +2998,6 @@ Le programme 354 regroupe :
 - d’une part, les crédits de masse salariale et les emplois du réseau des préfectures et des sous-préfectures, des hauts-commissariats et des services des administrations supérieures des outre-mer (y compris les membres du corps préfectoral en affectation territoriale), des directeurs d’administration territoriale de l’État (DATE) en SGAR et en DDI, des hauts commissaires délégués à la pauvreté, des emplois en SGAR (hors DATE), des emplois des SIDSIC ;
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Politique maritime de la France DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 - d’autre part, les crédits de fonctionnement et d’investissement du réseau des préfectures et des sous-préfectures (hors Paris), des hauts commissariats et des services des administrations supérieures d’outre-mer, des SGAR, des directions régionales et des DDI en France métropolitaine et dans les départements, régions et collectivités uniques d’outre-mer de Guadeloupe (y compris Saint Barthélémy et Saint Martin), la Réunion, Guyane, Martinique et Mayotte.
 
@@ -3117,7 +3029,6 @@ A partir de 2021, les politiques de l’État ayant pour objet de produire des c
 Cette action 4 « Recherche culturelle et culture scientifique et technique » vise, d’une part, à soutenir des actions de recherche spécifiques à la culture, et, d’autre part, à promouvoir auprès du public le plus large la culture scientifique et technique afin de conforter la position d’excellence que la France occupe en la matière dans l’espace européen et international. Les actions menées concernent tant le patrimoine culturel national (archéologie, histoire de l’art, ethnologie, etc) dans ses aspects de connaissance et de conservation, que de la création, en lien avec le réseau de « l’enseignement supérieur Culture » (architecture, arts plastiques, spectacle vivant, audiovisuel etc.) et les industries culturelles, vues principalement sous l’angle de la sociologie et de l’économie.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique maritime de la France DPT 95 -->
 
 Ce programme contribue à la politique maritime de la France à travers les actions menées par le département des recherches archéologiques subaquatiques et sous-marines (DRASSM). Implanté sur l’ancien stade de l’Estaque à Marseille, ce service à compétence nationale du ministère de la Culture est chargé de la recherche culturelle en milieu maritime. Il a pour vocation de gérer le patrimoine archéologique subaquatique et sous-marin. Il est compétent pour toutes les recherches archéologiques nécessitant le recours à la plongée. Ses missions consistent à mener des expertises et constituer un inventaire des biens culturels maritimes, à gérer l’archéologie préventive dans le domaine public maritime (soit plus de 10 000 km de côtes) et à diffuser ses connaissances par le biais d’expositions et de publications. Il est également chargé de la réglementation sur les recherches et découvertes archéologiques sous-marines et de la mise en œuvre de la loi sur les biens culturels maritimes.
 

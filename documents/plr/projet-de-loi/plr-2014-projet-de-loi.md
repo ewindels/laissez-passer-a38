@@ -76,7 +76,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: 5 -->
 
 PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2014
 
@@ -85,14 +84,12 @@ EXPOSÉ GÉNÉRAL DES MOTIFS
 # EXPOSÉ GÉNÉRAL DES MOTIFS
 
 <!-- p. 6 -->
-<!-- entete-page: 6 -->
 
 PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNEE 2014
 
 EXPOSÉ GÉNÉRAL DES MOTIFS
 
 <!-- p. 7 -->
-<!-- entete-page: 7 -->
 
 PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2014
 
@@ -113,7 +110,6 @@ Enfin, dans les principales économies émergentes, la croissance a continué de
 Dans cet environnement économique, le commerce mondial a progressé en 2014 (+ 3,5 % après + 3,2 %), de même que la demande étrangère adressée à la France (+ 3,3 % après + 3,1%).
 
 <!-- p. 8 -->
-<!-- entete-page: 8 -->
 
 PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNEE 2014
 
@@ -130,7 +126,6 @@ Les exportations ont de nouveau progressé en 2014 (+ 2,4 % en moyenne annuelle 
 Les prix à la consommation ont enregistré un ralentissement en 2014, inscrivant une hausse de + 0,5 % en moyenne annuelle après + 0,9 % en 2013, sous l’effet notamment du nouveau recul des prix des biens manufacturés (- 0,9 % en 2014 après - 0,4 % en 2013), de la baisse des prix des produits énergétiques avec la baisse du prix du pétrole à partir de l’été (- 0,9 % après + 0,8 %) ainsi que des produits alimentaires (- 0,6 % après + 1,4 %).
 
 <!-- p. 9 -->
-<!-- entete-page: 9 -->
 
 PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2014
 
@@ -179,7 +174,6 @@ Le déficit public de 4,0 % du PIB (84,8 milliards €) a connu une amélioratio
 Les résultats d’exécution pour 2014 ont confirmé la maîtrise de la dépense publique : son taux de croissance s’établit à 0,9 % en valeur hors crédits d’impôts, après 1,8 % en 2013. Ils s’expliquent par une sous-exécution de la dépense de l’ensemble des administrations publiques et reflètent la priorité donnée à la dépense dans la consolidation des comptes publics.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 -->
 
 PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNEE 2014
 
@@ -220,7 +214,6 @@ Cette amélioration pérenne des finances publiques ne s’est toutefois pas ent
 Le tableau ci-après récapitule l’ensemble des éléments expliquant la réduction du déficit nominal en 2014 et détaille les différentes composantes expliquant celle du déficit structurel.
 
 <!-- p. 11 -->
-<!-- entete-page: 11 -->
 
 PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2014
 
@@ -255,7 +248,6 @@ Les principaux écarts par rapport aux prévisions de la loi de finances rectifi
 [^1]: 1 Le solde structurel est le solde public nominal corrigé des variations conjoncturelles et déduction faite des mesures ponctuelles et temporaires. 2 Le solde nominal (ou solde effectif) correspond au solde public au sens du traité de Maastricht, non corrigé des fluctuations liées à la conjoncture économique.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 -->
 
 PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNEE 2014
 
@@ -287,7 +279,6 @@ La charge de la dette est en diminution de 1,7 milliard € par rapport à l’e
 Les recettes fiscales nettes (274,3 milliards €) sont en diminution de 9,7 milliards € par rapport à 2013 (284,0 milliards €) en lien principalement avec la diminution du produit de l’impôt sur les sociétés, elle-même liée notamment à l’entrée en vigueur du crédit d’impôt en faveur de la compétitivité et de l’emploi (CICE). Les encaissements de recettes fiscales nettes sont supérieurs de 1,9 milliard € aux prévisions de la 2ème loi de finances rectificative pour 2014, notamment du fait de meilleures recettes d’impôt sur le revenu (+ 0,9 milliard €), d’impôt sur les sociétés (+ 0,8 milliard €) et de taxe sur la valeur ajoutée (+ 0,7 milliard €), atténuées par une légère moins-value constatée sur les autres recettes fiscales nettes. Ces plus-values confirment la prudence des prévisions retenues dès le dépôt du PLF 2015 puis adoptées dans le cadre de la LFR de fin d’année.
 
 <!-- p. 13 -->
-<!-- entete-page: 13 -->
 
 PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2014
 
@@ -298,7 +289,6 @@ EXPOSÉ GÉNÉRAL DES MOTIFS Les recettes fiscales nettes se sont toutefois éta
  pour - 0,3 milliard €, les comptes d’affectation spéciale pour lesquels la prévision rectifiée indiquait un excédent de 0,5 milliard €. Ils présentent finalement un solde d’exécution de + 0,2 milliard €, imputable au compte « Participations financières de l’État ». Prévu en équilibre, ce compte présente un déficit de - 0,4 milliard € du fait de l’achat de titres AREVA.  pour + 0,3 milliard €, les comptes de concours financiers présentant un déficit de - 0,3 milliard € (pour une prévision rectifiée de - 0,6 milliard €) imputable essentiellement au solde du compte de « Prêts à des États étrangers », en amélioration de + 0,4 milliard €.  les comptes de commerce et les comptes d’opérations monétaires (hors FMI) présentent un solde en excédent de 0,1 milliard € par rapport aux dernières prévisions.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 -->
 
 PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNEE 2014
 
@@ -336,7 +326,6 @@ SYNTHÈSE DE LA PRÉVISION A L’EXÉCUTION
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: 15 -->
 
 PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2014
 
@@ -391,7 +380,6 @@ COMPTES SPÉCIAUX DE LA PRÉVISION A L’EXÉCUTION
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNEE 2014 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 #### 3. UNE SITUATION COMPTABLE REFLÉTANT LES MESURES GOUVERNEMENTALES ET LES MÉCANISMES D’ASSISTANCE AU NIVEAU EUROPÉEN EN 2014
 
@@ -404,12 +392,10 @@ La France est le seul État de la zone euro dont les comptes sont certifiés. L�
 [^3]: 3 Dont 9,8 milliards € au titre de l’impôt sur les sociétés et 0,4 milliard € au titre de l’impôt sur le revenu.
 
 <!-- p. 17 -->
-<!-- entete-page: PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2014 EXPOSÉ GÉNÉRAL DES MOTIFS 17 -->
 
 - Par ailleurs, au niveau européen, les mécanismes d’assistance ont permis d’apporter une assistance financière à cinq pays européens : l’Irlande, le Portugal et la Grèce, l’Espagne, et Chypre. Principalement, on note dans les comptes de l’État en 2014, le versement par la France, au 1er semestre 2014, de la dernière tranche du capital souscrit du Mécanisme européen de stabilité (MES) vient diminuer les dettes non financières, au passif du bilan, pour 3,3 milliards €. Le montant du capital appelé et versé de 16,3 milliards € en 2014 contre 13 milliards € au 31 décembre 2013 figure en immobilisations financières, à l’actif du bilan. De plus, le montant total des versements de la France au titre des prêts bilatéraux dans le cadre du plan de soutien à la Grèce est de 11,4 milliards €. L’engagement hors bilan de l’État est de 126,4 milliards € au titre du capital appelable du Mécanisme Européen de Stabilité. Enfin, la garantie accordée par la France au titre du FESF est de 75,0 milliards € au 31 décembre 2014.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNEE 2014 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 COMPTE DE RÉSULTAT 2014
 
@@ -467,7 +453,6 @@ PRINCIPAUX ENGAGEMENTS HORS BILAN 2014
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2014 EXPOSÉ GÉNÉRAL DES MOTIFS 19 -->
 
 #### 4. ÉLEMENTS DE SYNTHÈSE SUR LES FINANCES PUBLIQUES
 
@@ -535,7 +520,6 @@ L’ÉVOLUTION DE LA DETTE (1) DES AMINISTRATIONS PUBLIQUES
 (1) Dette notifiée Source : Insee, Comptes Nationaux publiés le 13 mai 2015 selon les principes du système européen des comptes 2010.
 
 <!-- p. 20 -->
-<!-- entete-page: PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2014 EXPOSÉ GÉNÉRAL DES MOTIFS 20 -->
 
 <!-- tableau id=p020-t079 pages=20 -->
 | III. ÉLÉMENTS D’ANALYSE DE L’EXÉCUTION BUDGÉTAIRE |
@@ -567,7 +551,6 @@ Par rapport à la première loi de finances rectificative, cette nouvelle évalu
  une révision à la baisse des recettes fiscales nettes (- 6,7 milliards €), afin notamment de tenir compte d’une dégradation de leur évolution spontanée, et des recettes non fiscales (- 0,2 milliard €) ;  une hausse des prélèvements sur recettes de l’État de 0,3 milliard € ;  une amélioration du solde du compte d’avances aux collectivités territoriales de 0,7 milliard €.
 
 <!-- p. 21 -->
-<!-- entete-page: PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNEE 2014 EXPOSÉ GÉNÉRAL DES MOTIFS 21 -->
 
 <!-- tableau id=p021-t130 pages=21 -->
 - **Titre** : Au total, les prévisions de recettes rectifiées au 31 décembre 2014 ont évolué comme suit :
@@ -606,7 +589,6 @@ Par rapport à la première loi de finances rectificative, cette nouvelle évalu
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNEE 2014 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 <!-- tableau id=p022-t104 pages=22 -->
 - **Titre** : 2- ÉVOLUTION DES CREDITS
@@ -657,7 +639,6 @@ La loi de finances rectificative du 29 décembre 2014 a procédé à des ajustem
 S’agissant du budget général, les modifications de crédits nettes des R&D s’établissent à - 1,6 milliard € en AE et - 1,0 milliard € en CP. Les ouvertures de crédits supplémentaires, nettes des ouvertures de R&D (0,2 milliard € en AE et en CP) ont porté sur un montant total de 1,8 milliard € en AE et 1,7 milliard € en CP.
 
 <!-- p. 23 -->
-<!-- entete-page: PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNEE 2014 EXPOSÉ GÉNÉRAL DES MOTIFS 23 -->
 
 Les annulations de crédits, nettes des annulations de R&D (1,7 milliard € en AE et en CP) associées à cette loi de finances rectificative ont atteint un montant de 3,4 milliards € en AE et de 2,7 milliards € en CP sur le budget général.
 
@@ -678,7 +659,6 @@ Les ouvertures de crédits de la mission « Défense », hors dépenses de perso
 Les annulations de crédits de même montant ont gagé ces ouvertures, concernant 12 missions et 36 programmes, principalement les missions « Défense », « Recherche et enseignement supérieur », « Travail et emploi », « Écologie, développement et mobilité durables » et « Sécurités ».
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNEE 2014 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 <!-- tableau id=p024-t134 pages=24 -->
 - **Titre** : 3- ÉVOLUTION DES SOLDES
@@ -715,7 +695,6 @@ Aux mesures législatives exposées précédemment se sont ajoutées des mesures
 Ces mesures ne modifient pas le montant net des crédits de l’ensemble du budget général, mais seulement leur ventilation entre les ministères ou à l’intérieur d’un même ministère. C’est le cas, notamment, des transferts, des répartitions de dotation globale et des virements.
 
 <!-- p. 25 -->
-<!-- entete-page: PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNEE 2014 EXPOSÉ GÉNÉRAL DES MOTIFS 25 -->
 
 ##### 2. LES MODIFICATIONS AFFECTANT- EN AUGMENTATION OU EN DIMINUTION - LE VOLUME DES CRÉDITS
 
@@ -728,7 +707,6 @@ Le projet de loi de règlement comporte diverses mesures d’ouvertures et d’a
 * *   * Le tableau qui suit récapitule les modifications apportées aux lois de finances initiale et rectificatives par les mesures réglementaires et la loi de règlement. Le détail de ces mouvements ventilé entre le titre 2 « Dépenses de personnel » et les autres titres « Autres dépenses » est développé dans les annexes jointes à la loi de règlement conformément au 2° de l’article 54 de la LOLF.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNEE 2014 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 <!-- tableau id=p026-t134 pages=26 -->
 - **Titre** : MODIFICATIONS APPORTÉES AUX LOIS DE FINANCES INITIALE ET
@@ -766,7 +744,6 @@ Le projet de loi de règlement comporte diverses mesures d’ouvertures et d’a
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNEE 2014 EXPOSÉ GÉNÉRAL DES MOTIFS 27 -->
 
 <!-- tableau id=p027-t138 pages=27 -->
 - **Titre** : RECTIFICATIVES PAR LES MESURES RÉGLEMENTAIRES ET LA LOI DE RÈGLEMENT
@@ -791,7 +768,6 @@ Le projet de loi de règlement comporte diverses mesures d’ouvertures et d’a
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNEE 2014 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 #### 2. ANALYSE DE L’EXÉCUTION A - LE DÉFICIT BUDGÉTAIRE 2014 S’EST AMELIORÉ PAR RAPPORT À LA
 
@@ -826,7 +802,6 @@ Cette évolution recouvre :
 Pour leur part, les fonds de concours (3,7 milliards €) augmentent de 4,8 % par rapport à 2013 (3,5 milliards €).
 
 <!-- p. 29 -->
-<!-- entete-page: PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNEE 2014 EXPOSÉ GÉNÉRAL DES MOTIFS 29 -->
 
 <!-- tableau id=p029-t146 pages=29 -->
 - **Titre** : 1.2 Les recettes fiscales, nettes des R&D, s'établissent à 274,3 milliards € contre 284,0 milliards € en 2013 (- 3,4 %).
@@ -852,7 +827,6 @@ Pour leur part, les fonds de concours (3,7 milliards €) augmentent de 4,8 % pa
 (1) Recettes nettes des remboursements et des dégrèvements (2) IR net = IR brut - remboursements et dégrèvements d'IR et restitutions relatives à la prime pour l'emploi (PPE) (3) Hors CSB L'impôt sur le revenu net évolue de 67,0 milliards € en 2013 à 69,2 milliards € en 2014, soit une augmentation de 3,3 %. Les recettes nettes d'impôt sur les sociétés, hors contribution sociale sur les bénéfices, s’établissent à 35,3 milliards € au lieu de 47,2 milliards € en 2013, en baisse de - 25,1 % en raison des effets conjugués de la baisse des recettes brutes (57,3 milliards € contre 60,6 milliards € en 2013) et de la hausse des remboursements et dégrèvements (22,0 milliards € contre 13,5 milliards € en 2013) qui s’explique en particulier par l’entrée en vigueur du crédit d’impôt en faveur de la compétitivité et de l’emploi (CICE). La taxe sur la valeur ajoutée nette passe de 136,3 milliards € en 2013 à 138,4 milliards € en 2014, soit une plus-value de 0,7 milliard € par rapport à la prévision de la deuxième loi de finances rectificative. La taxe intérieure de consommation sur les produits énergétiques s'élève à 13,2 milliards € contre 13,8 milliards € en 2013, en moins-value de 0,1 milliard € par rapport à la prévision rectifiée de décembre. Le montant des autres recettes fiscales nettes s'élève à 18,2 milliards € contre 19,9 milliards € en 2013. Parmi celles-ci, les retenues à la source et prélèvements sur les revenus de capitaux mobiliers et le prélèvement sur les bons anonymes enregistrent une diminution de 18,6 % (3,5 milliards € au lieu de 4,3 milliards € en 2013) due notamment à la suppression du prélèvement forfaitaire libératoire et à la suppression de la taxation des OPCVM étrangers.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNEE 2014 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ##### 1.3 Les recettes non fiscales sont en augmentation par rapport à 2013
 
@@ -867,7 +841,6 @@ les sociétés : 0,3 milliard € contre 0,5 milliard € en 2013 ;  les produit
  les reversements de la Compagnie française d’assurance pour le commerce extérieur (0,7 milliard €) ;  les prélèvements sur les fonds d’épargne gérés par la Caisse des dépôts et consignations (0,7 milliard €) ;  divers produits de la rémunération de la garantie de l’État (0,1 milliard €) ;  des recouvrements sur admissions en non-valeurs (0,2 milliard €) ;  les reversements de Natixis (0,1 milliard €) ;  les produits divers (0,3 milliard €) et les autres produits divers (0,4 milliard €).
 
 <!-- p. 31 -->
-<!-- entete-page: PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNEE 2014 EXPOSÉ GÉNÉRAL DES MOTIFS 31 -->
 
 \2. LES DÉPENSES 2.1 En 2014, les dépenses du budget général nettes des R&D y compris les fonds de concours et attributions de produits s’élèvent à 302,9 milliards € se situant à un niveau inférieur à la prévision initiale (309,2 milliards €), témoignant ainsi de la maîtrise des dépenses publiques. Hors dépenses du nouveau programme d’investissements d’avenir (PIA), les dépenses nettes du budget général augmentées des prélèvements sur recettes s’établissent à 366,7 milliards €, en baisse de 10 milliards € par rapport à 2013.
 
@@ -922,7 +895,6 @@ Défense
 13%
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNEE 2014 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ##### DÉPENSES DU BUDGET GÉNÉRAL PAR TITRE (Y COMPRIS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS, HORS R&D, HORS DOTATION MES ET PROGRAMMES D’INVESTISSEMENT)
 
@@ -973,7 +945,6 @@ Le montant des dépenses de fonctionnement hors R&D et dépenses exceptionnelles
 Les dépenses d’investissement (titre 5), hors PIA, s’établissent en 2014 à 9,3 milliards € après 10 milliards € en 2013. Elles sont constituées pour la quasi-totalité (7,9 milliards €) par des dépenses pour immobilisations corporelles de l’État.
 
 <!-- p. 33 -->
-<!-- entete-page: PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNEE 2014 EXPOSÉ GÉNÉRAL DES MOTIFS 33 -->
 
 Les dépenses d’intervention, hors PIA, (66,2 milliards € hors R&D après 65,7 milliards € en 2013) constituent le deuxième poste de dépenses après les dépenses de personnel et augmentent de 0,8 % après la diminution de 0,7 % en 2013. Cette augmentation concerne principalement les transferts aux entreprises. Le programme d’investissements d’avenir, portant 11 milliards € de dépenses sur 13 programmes dédiés du budget général est à l’origine du dynamisme des dépenses d’intervention et d’investissement en 2014. Les dépenses enregistrées en 2014 concernent les versements aux opérateurs du programme. Elles ne sont pas intégrées dans la norme de dépenses compte tenu de leur caractère exceptionnel.
 
@@ -1020,7 +991,6 @@ Cet écart s’explique principalement par deux évolutions contraires : le sold
 Les comptes de commerce présentent un solde excédentaire de 0,2 milliard € contre 0,1 milliard € en 2013.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNEE 2014 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Les opérations des comptes de commerce sont concentrées sur le compte « Gestion de la dette et de la trésorerie de l’État » qui s’élèvent à 45,5 milliards € en dépenses et 45,6 milliards € en recettes soit un excédent de 0,1 milliard €. En recettes de ce compte, le montant de l’abondement du budget général s’élève à 43,2 milliards € contre 44,9 milliards € en 2013.
 
@@ -1069,7 +1039,6 @@ dont :
 En 2014, le budget de l’État compte deux budgets annexes : « Contrôle et exploitation aériens » (BACEA) et « Publications officielles et information administrative » (BAPOIA). En ce qui concerne la mission « Publications officielles et information administrative », sa gestion est assurée depuis 2010 par la Direction de l’information légale et administrative issue de la fusion de la Direction des Journaux officiels et la Direction de la Documentation française. Le montant des recettes courantes de ce budget annexe s’élève à 197,3 millions € pour une dépense de 172,3 millions € (hors opérations en capital) soit un excédent d’exploitation de 25 millions € constaté en fin de gestion au lieu de 35,5 millions € en 2013. Les recettes sont en effet en baisse de 4,3 millions € (- 2,1 %) du fait d’une diminution du produit des ventes de 2,4 %. Les dépenses pour leur part ont augmenté de 6,2 millions € (+ 3,7 %). S’agissant de la mission « Contrôle et exploitation aériens », l’exercice 2014 s’achève sur un excédent d’exploitation de 23 millions € contre 11,3 millions € en 2013. Cette évolution provient essentiellement d’une augmentation de 61,2 millions € des recettes (+ 3,3 %). Les dépenses pour leur part, sont en baisse de 49,4 millions € (- 2,7 %).
 
 <!-- p. 35 -->
-<!-- entete-page: PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNEE 2014 EXPOSÉ GÉNÉRAL DES MOTIFS 35 -->
 
 <!-- tableau id=p035-t123 pages=35 -->
 - **Titre** : E - LES EFFECTIFS
@@ -1113,7 +1082,6 @@ Le plafond des autorisations d’emplois en loi de finances initiale pour 2014 s
 L’écart entre la consommation des emplois et le plafond d’emplois autorisé par le Parlement est analysé de manière détaillée, programme par programme, dans les rapports annuels de performances.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNEE 2014 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ## IV. LA SITUATION PATRIMONIALE
 
@@ -1200,7 +1168,6 @@ Le solde des opérations de l’exercice (résultat comptable ou patrimonial) s�
 [^301]: 301 446
 
 <!-- p. 37 -->
-<!-- entete-page: PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNEE 2014 EXPOSÉ GÉNÉRAL DES MOTIFS 37 -->
 
 L’ensemble des charges nettes hors opérations d’inventaire diminuent pour leur part de 5,0 milliards € (- 1 %), atténuant ainsi la baisse des produits fiscaux (- 5,4 milliards €, - 2 %) suite aux mesures fiscales de soutien à l’économie, et notamment la mise en oeuvre du CICE.
 
@@ -1247,7 +1214,6 @@ Le total des produits régaliens nets atteint 277,5 milliards € soit une dimin
 Les produits régaliens sont composés essentiellement par des produits fiscaux (290,1 milliards € soit 97,4 % des produits régaliens avant déduction des contributions au budget de l’Union européenne). Les produits fiscaux sont présentés nets des remboursements et dégrèvements et enregistrent une diminution de 5,4 milliards € (soit - 1,8 %). Parmi les évolutions les plus importantes, on note :
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNEE 2014 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
  le produit net de l’impôt sur le revenu qui passe de 65,8 milliards € en 2013 à 70 milliards €
 
@@ -1318,7 +1284,6 @@ d'investissement notamment), mais retracées au bilan (+ 22,5 milliards €) ;
 générale (- 17 milliards €).
 
 <!-- p. 39 -->
-<!-- entete-page: PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2014 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 39 -->
 
 DISPOSITIONS DE LA LOI ORGANIQUE RELATIVE AUX LOIS DE FINANCES DU 1ER AOUT 2001 La loi organique n° 2012-1403 du 17 décembre 2012 r elative à la programmation et à la gouvernance des finances publiques et la loi organique n° 2013-906 du 11 octobre 2013 relative à la transparence de la vie publique ont modifié les dispositions de la loi organique relative aux lois de finances du 1er août 2001 en ce qu’elles concernent la loi de règlement dans ses articles 37 et 54. Articles du projet de loi : Conformément à l’article 37 modifié de la loi organique relative aux lois de finances du 1er août 2001, la loi de règlement :
 
@@ -1341,7 +1306,6 @@ V – […] peut également comporter toutes dispositions relatives à l’infor
 3 – Une annexe explicative présentant les recettes et les dépenses effectives du budget de l’État selon les conventions prévues au 3° de l’article 51 et compor tant pour chaque programme, les justifications des circonstances ayant conduit à ne pas engager les dépenses correspondant aux crédits destinés à financer les dépenses visées au 5° du I de l’article 5 : recettes et dépenses du budget de l’État par section ;
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNEE 2014 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 4 – Les rapports annuels de performances, faisant connaître, par programme, en mettant en évidence les écarts avec les prévisions des lois de finances de l’année considérée, ainsi qu’avec les réalisations constatées dans la dernière loi de règlement : a) les objectifs, les résultats attendus et obtenus, les indicateurs et les coûts associés ; b) la justification, pour chaque titre, des mouvements de crédits et des dépenses constatées, en précisant, le
 
@@ -1362,12 +1326,10 @@ pour charges de service public prévue au II de l'article 5 ; e) Le montant des 
 ministère de l’Intérieur ; b) l’ensemble des subventions versées à des associations. Elle indique, pour chaque subvention, le nom du bénéficiaire, le montant versé, la nature du projet financé, le programme concerné et le nom du membre du Parlement, du groupe politique ou de la présidence de l’assemblée qui a proposé la subvention.
 
 <!-- p. 41 -->
-<!-- entete-page: PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2014 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 41 -->
 
 # ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE
 
 <!-- p. 43 -->
-<!-- entete-page: PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2014 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 43 -->
 
 # PROJET DE LOI
 
@@ -1386,7 +1348,6 @@ ministère de l’Intérieur ; b) l’ensemble des subventions versées à des a
 Le présent projet de loi de règlement du budget et d’approbation des comptes de l’année 2014, délibéré en Conseil des ministres, après avis du Conseil d’État, sera présenté à l’Assemblée nationale par le ministre des finances et des comptes publics et le secrétaire d’État, chargé du budget qui seront chargés d’en exposer les motifs et d’en soutenir la discussion.
 
 <!-- p. 45 -->
-<!-- entete-page: PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2014 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 45 -->
 
 #### Article liminaire :
 
@@ -1424,7 +1385,6 @@ L’ajustement structurel 2014 est amélioré de 0,5 point de PIB par rapport à
 [^1]: 1 mais qui ne sera retracé dans la comptabilité budgétaire de l'État qu'en 2015.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNEE 2014 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 Au final, le solde structurel pour 2014 s’élève à - 2,1 % du PIB, contre - 2,4 % prévu par la LPFP et - 2,6 % en 2013.
 
@@ -1445,7 +1405,6 @@ Ainsi dans la méthodologie utilisée lors de la construction de la LFI 2014, le
 [^1]: 1 A savoir (cf annexe 3 du rapport annexé à la loi de programmation des finances publiques 2014-2019) :  le traitement des crédits d’impôts restituables et remboursables comme des moindres recettes pour le montant budgétaire de la baisse d’impôt générée ;  la comptabilisation des soultes comme une recette publique au moment de leur versement ;  une correction du solde maastrichtien au titre des gains et pertes sur swaps. 2 En LPFP 2014-2019, la méthodologie a été modifiée comme détaillé en annexe 4, afin de ne plus tenir compte de retards sur l’impôt sur le revenu et l’impôt sur les sociétés ; et afin d’utiliser les nouvelles semi-élasticités des impôts à l’activité telles que validées par la Commission européenne à l’été 2014.
 
 <!-- p. 47 -->
-<!-- entete-page: PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2014 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 47 -->
 
 #### Article 1er
 
@@ -1500,7 +1459,6 @@ I – Le résultat budgétaire de l’État en 2014, hors opérations avec le Fo
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNEE 2014 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 Exposé des motifs :
 
@@ -1509,7 +1467,6 @@ Le I de l’article 37 de la loi organique n° 2001-69 2 du 1er août 2001 relat
 Les résultats définitifs de l’exécution de la loi de finances de l’année 2014 présentés dans le présent article sont à rapprocher de l’article 60 de la loi de finances initiale « Dispositions relatives à l’équilibre des ressources et des charges ».
 
 <!-- p. 49 -->
-<!-- entete-page: PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2014 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 49 -->
 
 #### Article 2
 
@@ -1552,7 +1509,6 @@ Conformément au II de l’article 37 de la loi organique n° 2001-692 du 1er ao
 Le tableau de financement évalue le besoin de financement de l’État et les ressources mobilisées pour y répondre. Il retrace les flux de trésorerie ayant concouru à l'équilibre financier de l'État et non son équilibre comptable tel qu'il ressort de la comptabilité générale et budgétaire de l'État. Depuis la loi de finances initiale pour 2014, le tableau de financement est présenté selon une nouvelle maquette, permettant notamment de mieux rendre compte des opérations ayant trait aux investissements d’avenir (elles contribuent désormais à accroître le besoin de financement au rythme des décaissements effectifs plutôt que des dotations budgétaires, celles-ci étant déposées auprès de l'État par les opérateurs du programme).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNEE 2014 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 Le besoin de financement de l’État s’établit in fine à 179,1 milliards € en 2014. Les amortissements de titres d’État à moyen et long termes se sont élevés à 103,8 milliards €, le déficit à financer a atteint 73,6 milliards € (hors dotations au deuxième Programme d’Investissements d’Avenir (PIA)) et les autres besoins de financement, qui retracent notamment les sommes effectivement décaissées dans le cadre des PIA, sont de 1,5 milliard €.
 
@@ -1561,7 +1517,6 @@ Les ressources de financement comprennent, en premier lieu, 172,0 milliards € 
 Enfin, la variation nette, appréciée en fin d’année, de la dette négociable de l’État d’une durée supérieure à un an s’établit à 68,1 milliards € en 2014, soit en-deçà du plafond fixé à 69,2 milliards € par la loi de finances initiale et maintenu inchangé dans les lois de finances rectificatives du 8 août 2014 et du 29 décembre 2014.
 
 <!-- p. 51 -->
-<!-- entete-page: PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2014 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 51 -->
 
 #### Article 3
 
@@ -1621,7 +1576,6 @@ Charges nettes
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNEE 2014 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p052-t105 pages=52 -->
 - **Titre** : Produits régaliens nets
@@ -1664,7 +1618,6 @@ II. – Le résultat comptable de l’exercice 2014 est affecté au bilan à la 
 3
 
 <!-- p. 53 -->
-<!-- entete-page: PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2014 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 53 -->
 
 III - Le bilan, après affectation du résultat comptable, s’établit comme suit :
 
@@ -1729,7 +1682,6 @@ IV – L’annexe du compte général de l’État de l’exercice 2014 est appr
 6
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNEE 2014 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 Exposé des motifs :
 
@@ -1760,7 +1712,6 @@ Le compte de résultat et le bilan font l’objet d’analyses détaillées dans
 Le compte général de l’État, défini au 7° de l’arti cle 54 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, comprend des états financiers dont les données antérieures sont retraitées des changements de méthodes comptables et de corrections d’erreurs intervenus pendant l’exercice afin d’assurer leur comparabilité. Il est soumis à une procédure de certification par la Cour des comptes.
 
 <!-- p. 55 -->
-<!-- entete-page: PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2014 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 55 -->
 
 #### Article 4
 
@@ -1813,7 +1764,6 @@ I. Le montant des autorisations d’engagement consommées sur le budget génér
 2
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNEE 2014 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p056-t076 pages=56-58 -->
 | Désignation des missions et des programmes | Autorisations d'engagement consommées (en euros) | Ajustements de la loi de règlement (en euros) › Ouvertures d'autorisations d'engagement complémentaires | Ajustements de la loi de règlement (en euros) › Annulations d'autorisations d'engagement non consommées et non reportées |
@@ -1957,10 +1907,8 @@ I. Le montant des autorisations d’engagement consommées sur le budget génér
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNEE 2014 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 <!-- p. 59 -->
-<!-- entete-page: PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2014 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 59 -->
 
 II. Le montant des dépenses relatives au budget général au titre de l’année 2014 est arrêté par mission et programme aux sommes mentionnées dans le tableau ci-après. Les crédits de paiement ouverts sont modifiés comme indiqué dans ce tableau.
 
@@ -2145,7 +2093,6 @@ II. Le montant des dépenses relatives au budget général au titre de l’anné
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNEE 2014 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 Exposé des motifs :
 
@@ -2158,7 +2105,6 @@ Des ouvertures de crédits complémentaires, sur plusieurs programmes, à hauteu
 La présente loi contient des données relatives aux autorisations d'engagement consommées durant l'année qui peuvent différer à la marge avec celles contenues dans les rapports annuels de performances. Ces derniers, en raison du temps nécessaire à leur confection, se basent en effet sur des données d’exécution qui peuvent, s’agissant uniquement des autorisations d’engagement, encore varier très faiblement en raison des derniers travaux techniques de bascule des engagements.
 
 <!-- p. 63 -->
-<!-- entete-page: PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2014 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 63 -->
 
 #### Article 5
 
@@ -2205,7 +2151,6 @@ II. Les résultats relatifs aux budgets annexes au titre de l’année 2014 sont
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNEE 2014 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 Exposé des motifs :
 
@@ -2226,7 +2171,6 @@ En ce qui concerne les budgets annexes et conformément au 5° de l’article 54
 Les ouvertures et annulations de crédits complémentaires liées à la fongibilité entre titres ne sont pas présentées dans le présent article. Ces mouvements apparaissent dans les comptes des budgets annexes développés dans l’annexe « Comptes des recettes et des dépenses des budgets annexes ».
 
 <!-- p. 65 -->
-<!-- entete-page: PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2014 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 65 -->
 
 #### Article 6
 
@@ -2276,7 +2220,6 @@ I. Le montant des autorisations d’engagement consommées sur les comptes spéc
 2
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNEE 2014 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p066-t076 pages=66 -->
 | Désignation des comptes spéciaux | Autorisations d'engagement consommées (en euros) | Ajustements de la loi de règlement (en euros) › Ouvertures d'autorisations d'engagement complémentaires | Ajustements de la loi de règlement (en euros) › Annulations d'autorisations d'engagement non consommées et non reportées |
@@ -2326,7 +2269,6 @@ I. Le montant des autorisations d’engagement consommées sur les comptes spéc
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2014 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 67 -->
 
 II. Les résultats des comptes spéciaux dont les opérations se poursuivent en 2015 sont arrêtés, au 31 décembre 2014, par mission et programme aux sommes mentionnées dans les tableaux ci-après. Les crédits de paiement ouverts et les découverts autorisés sont modifiés comme indiqué dans ces tableaux.
 
@@ -2376,7 +2318,6 @@ II. Les résultats des comptes spéciaux dont les opérations se poursuivent en 
 4
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNEE 2014 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p068-t076 pages=68 -->
 | Désignation des comptes spéciaux | Opérations de l'année (en euros) › Dépenses | Opérations de l'année (en euros) › Recettes | Ajustements de la loi de règlement (en euros) › Ouvertures de crédits complémentaires | Ajustements de la loi de règlement (en euros) › Annulations de crédits non consommés et non reportés |
@@ -2421,7 +2362,6 @@ II. Les résultats des comptes spéciaux dont les opérations se poursuivent en 
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2014 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 69 -->
 
 <!-- tableau id=p069-t076 pages=69 -->
 | Désignation des comptes spéciaux | Opérations de l'année (en euros) › Dépenses | Opérations de l'année (en euros) › Recettes | Ajustements de la loi de règlement (en euros) › Majorations du découvert |
@@ -2458,7 +2398,6 @@ III. Les soldes des comptes spéciaux dont les opérations se poursuivent en 201
 6
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNEE 2014 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 IV. Les soldes arrêtés au III sont reportés à la gestion 2015 à l’exception :
 
@@ -2494,7 +2433,6 @@ Le solde créditeur de 4 290 233,79 € concernant le compte d’opérations mon
 Par ailleurs, en ce qui concerne les comptes spéciaux et conformément au 5° de l’article 54 de la loi organique n° 2001-692 du 1 er août 2001 relative aux lois de finances, « le montant définitif des recettes et des dépenses constatées, des crédits ouverts, ainsi que les modifications de crédits demandés » font l’objet de l’annexe explicative jointe à la présente loi.
 
 <!-- p. 71 -->
-<!-- entete-page: PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2014 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 71 -->
 
 #### Article 7
 
@@ -2525,7 +2463,6 @@ Cette suppression est source de simplification en gestion, et n’a aucun impact
 Conformément au 4° du IV de l’article 37 de la loi organique relative aux lois de finances, le présent article arrête le solde débiteur du compte de concours financiers intitulé «  Avances aux organismes de sécurité sociale » à un montant de 34 081 292,84 € apuré par la présente loi.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNEE 2014 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 #### Article 8
 
@@ -2552,7 +2489,6 @@ En effet, en Nouvelle-Calédonie, dans les îles Wallis et Futuna et dans les Te
 L’article proposé tient compte de cette exception.
 
 <!-- p. 73 -->
-<!-- entete-page: PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2014 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 73 -->
 
 Fait à Paris, le 27 mai 2015
 

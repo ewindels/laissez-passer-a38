@@ -73,7 +73,6 @@ Alors que l’évolution spontanée des recettes fiscales brutes est restée tr�
 Les remboursements et dégrèvements ont augmenté en 2022, pour atteindre 132,8 Md€, après 130,4 Md€ en 2021 (+3,5 Md€ sur les impôts d’État et -1,1Md€ sur les impôts locaux). La croissance des remboursements et dégrèvements d’impôts d’État trouve surtout son origine dans la hausse des remboursements de crédits de TVA, en cohérence avec la bonne tenue de l’activité des entreprises et donc l’augmentation des recettes brutes de TVA ; en revanche, les restitutions d’excédents d’IS diminuent compte-tenu d’un bénéfice fiscal 2021 très dynamique.  Le coût des crédits d’impôt sur les sociétés diminue, sous l’effet de la disparition progressive des créances de CICE, tandis que celui des crédits d’impôt sur le revenu augmente légèrement avec la contemporanéisation du crédit d’impôt pour les services à la personne. La suppression de la contribution à l’audiovisuel public explique la disparition des versements réalisés depuis le programme 200 aux organismes audiovisuels, désormais financés par un transfert de TVA. Concernant les impôts locaux, le dégrèvement barémique de CVAE baisse, conséquence de la division par deux du taux de CVAE dans le cadre de la baisse des impôts de production. La prise en charge par l’État de la suppression progressive de la taxe d’habitation sur les résidences principales, après avoir pris la forme d’un dégrèvement jusqu’en 2020, constitue désormais depuis 2021 une exonération et n’a plus d’impact sur les remboursements et dégrèvements d’impôts locaux.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ##### La disparition complète des dispositifs de crise n’a pas eu d’impact majeur en 2022, son effet ayant été concentré sur 2021
 
@@ -128,7 +127,6 @@ Cette dernière catégorie gestion de l’impôt rassemble également les situat
 - les « dations en paiement » qui dispensent un contribuable du paiement en numéraire de son impôt.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Le programme 201, qui recense des opérations de même nature que celles du programme 200 mais relatives aux impôts locaux, conserve une ventilation des dépenses par impôt (contribution économique territoriale, taxes foncières, taxe d’habitation) ainsi qu’une action retraçant les admissions en non-valeur.
 
@@ -225,7 +223,6 @@ Remboursements et dégrèvements Recettes brutes
 Source : DGFiP
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Les crédits ouverts sur la mission Remboursements et dégrèvements en LFI (130,6 Md€) ont été relevés en LFR 1 (134,0 Md€) afin d’intégrer une hausse des demandes de remboursements de TVA liée à la prise en compte d’une activité plus dynamique que prévu, ainsi que 1,5 Md€ dépenses supplémentaires de remboursements de TICFE dans le cadre de la mise en place du bouclier tarifaire. Les prévisions de remboursements et dégrèvements ont de nouveau ensuite été revues en hausse en LFR 2 pour s’établir à 136,6 Md€ (+2,6 Md€ dont +2.7 Md€ au titre des remboursements et dégrèvements d’impôts d’État, notamment des remboursements de crédits de TVA, et -0,1 Md€ au titre des remboursements et dégrèvements d’impôts locaux). Finalement, les crédits exécutés (132,8 Md€) sont inférieurs de 3,8 Md€ à la dernière prévision de LFR 2.
 
@@ -290,7 +287,6 @@ Les révisions sur l’action politiques publiques s’expliquent tout d’abord
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Les révisions sur l’action gestion des produits de l’État s’expliquent principalement par un coût des contentieux de série moins élevé qu’anticipé1.  Ceci est partiellement compensé par des dépenses liées à la gestion de la TVA plus importantes que prévues, conséquence d’une erreur déclarative induisant une recette et une dépense d’ordre, ainsi que par le remboursement par l’État d’une amende de l’Autorité de la concurrence qui a fait l’objet d’une annulation en 2022.  Enfin, la LFR 1 avait aussi pris en compte une admission en non-valeur de 0,8 Md€ (compensée par une recette pour ordre) suite au décalage de 2021 sur 2022 du jugement d’un contentieux individuel concernant une fraude de type carrousel. La société incriminée ayant formé un pourvoi devant le Conseil d’État, aucune décision définitive n’est intervenue en 2022, expliquant l’exécution plus faible que les prévisions.
 
@@ -340,7 +336,6 @@ MALGRÉ DES INCERTITUDES IMPORTANTES, UN NIVEAU DE CONSOMMATION DES CRÉDITS PRO
 En 2021, l’administration fiscale n’avait pas reconduit les dispositifs de crise consistant à accélérer les remboursements d’IS et de TVA : seules des consignes avaient été données au réseau des impôts pour répondre favorablement en cas de demandes ponctuelles formulées spontanément par les entreprises. Ainsi, alors que la chronique mensuelle des restitutions de TVA avait été particulièrement chahutée en 2020, avec des contrecoups en 2021, leur évolution en 2022 est proche de celle de 2021, sans à-coup particulier par rapport aux années précédentes. En 2022, les remboursements et dégrèvements n’ont pas été impacté significativement par des modifications dans les rythmes de traitement des dossiers ou les comportements des contribuables.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ###### Graphique n° 3 : évolution mensuelle des remboursements de crédits de TVA par rapport au même mois des années 2020 et 2021
 
@@ -381,7 +376,6 @@ Les remboursements et dégrèvements ont augmenté, mais modérément en 2022 pa
 La hausse des dépenses de remboursements et dégrèvements d’impôts d’État entre 2021 et 2022 (+3,5 Md€) s’explique principalement par la hausse sur l’action mécanique de l’impôt (+3,3 Md€), et dans une moindre mesure sur l’action gestion des produits de l’État (+1,0 Md€). Les dépenses de l’action politiques publiques diminuent (- 0,8 Md€).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 <!-- tableau id=p020-t148 pages=20 -->
 - **Titre** : Tableau n° 7 : crédits exécutés du programme 200 – Remboursements et dégrèvements d’impôts d’État (Md€)
@@ -453,7 +447,6 @@ Les remboursements de l’action politiques publiques ont diminué (- 0,8 Md€)
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Les remboursements de crédits d’impôt à l’IR (+0,3 Md€) ont cru principalement sous l’effet de la hausse des dépenses de crédit d’impôt pour l’emploi d’un salarié à domicile, traduisant un retour à la tendance normale de l’emploi de salarié à domicile après la baisse liée au Covid. La dépense afférente au CITE a en revanche diminué : elle est résiduelle en 2022, conséquence de la suppression du CITE au 1er janvier 2021 et de son remplacement par la prime de transition énergétique MaPrimeRénov.
 
@@ -521,7 +514,6 @@ Les remboursements et dégrèvements d’IR ont baissé de plus de 20 % (2,4 Md�
 Le coût du contentieux OPCVM est un peu inférieur (1,1 Md€ y compris intérêts moratoires) en 2022 au coût observé en 2020 (2,2 Md€) et en 2021 (2,1 Md€), car les enjeux unitaires des dossiers traités en 2022 sont plus faibles que les années passées. Pour autant, et malgré des décaissements importants ces dernières années, les provisions dans les comptes de l’État sont encore élevées.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Alors que des dépenses en hausse étaient attendues sur le contentieux précompte, notamment au titre du volet indemnitaire4 (1,1 Md€), les remboursements in fine constatés en 2022 sont nuls (contre un peu moins de 50 M€ en 2021). Le renvoi par le Conseil d’État d’une question prioritaire de constitutionnalité, susceptible d’accroître le coût du volet indemnitaire de 1,2 Md€ puis la décision qui s’en est suivie à l’automne 2022 ont ralenti le traitement des dossiers. Au total, le coût des contentieux de série diminue donc légèrement, ce qui explique la baisse des remboursements et dégrèvements d’autres impôts directs (-0,5 Md€) et d’intérêts moratoires (-0,3 Md€). Deux nouveaux contentieux de série ont toutefois été identifiés en 2022, sans qu’ils induisent des dépenses significatives au cours de l’année et pour lesquels les provisions dans le compte général de l’État sont contenues (0,1 Md€ au total pour les deux contentieux). Ces provisions s’ajoutent aux provisions constituées au titre de nouveaux contentieux identifiés en 2021, et tout particulièrement le contentieux TEOM 5(provision de 0,2 Md€ à fin 2022) et le contentieux IFER (provision de 0,2 Md€ à fin 2022)6.
 
@@ -586,7 +578,6 @@ La dépense relative à la première sous-action « Taxe professionnelle et cont
 Tout d’abord, la suppression de la part régionale de CVAE à compter de 2021 s’est traduite par l’affectation au budget général de l’État de la moitié des encaissements relatifs à des millésimes antérieurs et, par cohérence à la moitié des restitutions qui y étaient liées (+0,7 Md€). En 2022, ces restitutions disparaissent, ce qui engendre une diminution de 0,7 Md€ des dégrèvements d’impôts locaux professionnels.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Le taux de CVAE ne change pas en 2022 et s’établit à 0,75 % comme en 2021 (contre 1,5 % en 2020 avant la réforme) : par conséquent, le dégrèvement barémique versé par l’État aux collectivités locales, qui correspond à la différence entre la CVAE calculée au taux de 0,75 % et la CVAE effective, est stable (2,5 Md€ en 2022 après 2,3 Md€ en 2021).
 
@@ -649,7 +640,6 @@ Sur longue période, les dépenses de la mission ont très fortement progressé.
 Les nouvelles modalités de financement des collectivités locales en 2021 ont porté un coût d’arrêt à cette tendance. En 2022, les dépenses de la mission ne représentent plus que 5,4 % du PIB et 29,1 % des recettes fiscales brutes.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ###### Graphique n° 7 : croissance comparée des remboursements et dégrèvements, des recettes fiscales brutes et du PIB (base 100 en 2006)
 
@@ -706,7 +696,6 @@ Les remboursements d’impôts d’impôt sur les sociétés, liés à la mécan
 Les remboursements d’impôts liés à des politiques publiques devraient en revanche décroître malgré la poursuite de la transformation du crédit d’impôt services à la personne en dispositif contemporain qui devrait induire des coûts supplémentaires en 2023. En effet, la disparition des dernières créances de CICE (7,7 Md€ détenus par les entreprises au 31 décembre 2021) devrait encore réduire substantiellement les décaissements de l’État.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 <!-- tableau id=p032-t138 pages=32 -->
 - **Titre** : Tableau n° 15 : restitutions attendues de créance de CICE en l’absence d’imputation (en Md€)
@@ -757,7 +746,6 @@ L’indicateur 1.1 du programme 200 « Part des demandes de remboursement de cr�
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ###### Graphique n° 9 : part des restitutions de crédit de TVA et de trop versé d’IS ayant reçu une suite favorable ou partiellement favorable traitées dans un délai égal ou inférieur à 30 jours
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2017
 
@@ -98,7 +97,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Anciens combattants, mémoire et liens avec la nation
 
@@ -113,7 +111,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Anciens combattants, mémoire et liens avec la nation Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2017 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -140,7 +137,6 @@ Ce budget conforte également la dynamique engagée depuis 2013 d’amélioratio
 En outre, à la suite des attentats perpétrés sur le territoire national en 2015 et en 2016, les jeunes générations sont plus que jamais au cœur de l’attention des pouvoirs publics. La journée « défense et citoyenneté » (JDC) permet ainsi de sensibiliser les jeunes aux enjeux de notre sécurité et au défi du renforcement de la cohésion nationale. Parallèlement, la JDC continue d’innover dans le contenu qu’elle offre aux nouvelles générations : depuis 2016, la formation au secourisme est ainsi remplacée par un module de prévention à la sécurité routière. Par ailleurs, la dématérialisation des procédures administratives continue de progresser.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Anciens combattants, mémoire et liens avec la nation Mission 9 -->
 
 Enfin, les actions de promotion et de développement du tourisme de mémoire seront poursuivies en 2017, année qui sera également riche en commémorations liées au centenaire de la première guerre mondiale (bataille du Chemin des Dames, entrée en guerre des États-Unis notamment), et qui verra la pose de la première pierre du monument en hommage aux soldats morts en OPEX.
 
@@ -178,7 +174,6 @@ Les dispositifs d’indemnisation des victimes de la Seconde Guerre mondiale, po
 La mission « Anciens combattants, mémoire et liens avec la Nation » poursuit ses efforts de modernisation, de rationalisation et d’optimisation de ses actions et de ses structures, conformément aux décisions prises dans le cadre du troisième comité interministériel de la modernisation de l’action publique (CIMAP).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Anciens combattants, mémoire et liens avec la nation Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2017 -->
 
 Ainsi, la direction du service national (DSN) confirme son engagement dans la numérisation de l’administration : après l’expérimentation réussie et la future généralisation du recensement citoyen en ligne, il s’agit désormais de finaliser d’ici la fin 2017 la dématérialisation de l’ensemble des procédures administratives concernant les jeunes (projet PRESAJe).
 
@@ -216,7 +211,6 @@ Pour les indicateurs de programme, sauf exception mentionnée dans les commentai
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2017 Anciens combattants, mémoire et liens avec la nation RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -239,7 +233,6 @@ Pour les indicateurs de programme, sauf exception mentionnée dans les commentai
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Anciens combattants, mémoire et liens avec la nation Mission RÉCAPITULATION DES CRÉDITS PLF 2017 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -267,7 +260,6 @@ Pour les indicateurs de programme, sauf exception mentionnée dans les commentai
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2017 Anciens combattants, mémoire et liens avec la nation RÉCAPITULATION DES CRÉDITS Mission 13 -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -280,7 +272,6 @@ Pour les indicateurs de programme, sauf exception mentionnée dans les commentai
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Anciens combattants, mémoire et liens avec la nation Mission ANALYSE DES COÛTS PLF 2017 -->
 
 ## ANALYSE DES COÛTS
 
@@ -297,7 +288,6 @@ La comptabilité d’analyse des coûts est destinée à analyser les coûts des
 Dans le cadre du PAP 2017, les crédits prévisionnels des programmes relevant du ministère de la défense (167 « Liens entre la Nation et son armée » et 169 « Reconnaissance et réparation en faveur du monde combattant ») présentent, après répartition des politiques de soutien, un total de 2,5 Md€, en diminution de 3,2 % par rapport au PAP 2016.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2017 Anciens combattants, mémoire et liens avec la nation ANALYSE DES COÛTS Mission 15 -->
 
 Ils comprennent 97,7 M€ de crédits de soutien issus uniquement de la mission « Défense » et essentiellement consacrés au programme 167 « Liens entre la Nation et son armée » :
 
@@ -337,7 +327,6 @@ Ce déversement augmente par rapport au PLF 2016 de 0,8 point. Cette évolution 
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Anciens combattants, mémoire et liens avec la nation Mission ANALYSE DES COÛTS PLF 2017 -->
 
 <!-- tableau id=p016-t287 pages=16 -->
 - **Unité** : (en milliers d’euros)
@@ -360,7 +349,6 @@ Le modèle de déversement des crédits en comptabilité d’analyse des coûts 
 Les programmes 167 « Liens entre la Nation et son armée » et 169 « Reconnaissance et réparation en faveur du monde combattant » sont exclusivement constitués d’actions de politiques publiques et bénéficient de déversements en provenance d’actions de soutien de programmes relevant de la mission « Défense ». Pour le titre 2, les déversements dont bénéficient les actions de ces programmes sont majoritairement réalisés au prorata des effectifs des actions bénéficiaires. Ce principe doit cependant être nuancé pour la subvention au Fonds spécial des pensions des ouvriers des établissements industriels de l’État (FSPOEIE), portée par le programme 212 « Soutien de la politique de la défense » de la mission « Défense », dont le déversement reste réalisé au prorata des effectifs des ouvriers d’État relevant des actions de politiques publiques soutenues.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2017 Anciens combattants, mémoire et liens avec la nation ANALYSE DES COÛTS Mission 17 -->
 
 #### Programme 158 « Indemnisations des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale », relevant des services du Premier ministre
 
@@ -375,7 +363,6 @@ Les crédits sont déversés via une clef ETPT sur l’action 01 « Indemnisatio
 L’action 02 « Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale » ne bénéficie pas de déversement du programme 129 « Coordination du travail gouvernemental » car le versement des indemnisations des victimes d’actes de barbarie durant la seconde guerre mondiale est assuré par l’office national des anciens combattants et des victimes de guerre (ONAC).
 
 <!-- p. 19 -->
-<!-- entete-page: PROGRAMME 167 -->
 
 # Liens entre la Nation et son armée
 
@@ -393,7 +380,6 @@ L’action 02 « Indemnisation des victimes d’actes de barbarie durant la seco
 <!-- /sommaire -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Liens entre la Nation et son armée Programme n° 167 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -424,7 +410,6 @@ Grâce aux partenariats interministériels, la JDC se présente également comme
 [^1]: 1 La responsabilité des JDC hors de nos frontières incombe au ministère des affaires étrangères et du développement international.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2017 PROJET ANNUEL DE PERFORMANCES Liens entre la Nation et son armée Programme n° 167 21 -->
 
 Le second défi majeur que doit relever la DSN est de continuer à améliorer le service rendu à nos jeunes concitoyens grâce au projet de dématérialisation des actes administratifs concernant les appelés « PRESAJe2 » qui devrait aboutir fin 2017. Ce projet est primordial, aussi bien pour l’exécution des missions que pour le maintien d’une organisation dé-concentrée, fiable et réactive, au contact direct avec les jeunes.
 
@@ -447,7 +432,6 @@ Enfin, le ministère continuera à développer une véritable politique de touri
 [^2]: 2 Plateforme référence d’échanges sécurisés d’administration du jeune .
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Liens entre la Nation et son armée Programme n° 167 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -493,7 +477,6 @@ Source des données : les données sont issues des réponses des jeunes Françai
 Explications sur la construction de l’indicateur : en fin de JDC, il est demandé aux jeunes de réagir à l’affirmation : « La JDC m’a donné une meilleure image de la défense et des armées » : les réponses « d’accord » ou « plutôt d’accord » sont prises en compte au numérateur de l’indicateur. Le dénominateur prend en compte le nombre de réponses enregistrées dans MOPATE pour cette question.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Liens entre la Nation et son armée Programme n° 167 23 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -532,12 +515,10 @@ Limites et biais connus : le numérateur peut être affecté par des dépenses e
 En tant que responsable de budget opérationnel de programme, la DSN n’est responsable que d’une partie des dépenses de fonctionnement (notamment alimentation et transport des jeunes) et d’intervention (subvention à l’agence nationale de lutte contre l’illettrisme) de la JDC. Ainsi, la DSN gère directement 15,29 millions d’euros en 2016, soit 19 euros par jour et par jeune effectuant sa JDC (800 000 jeunes prévus en 2016). Toutefois, depuis la mise en place de la nouvelle architecture budgétaire du titre 2, la DSN est en mesure de calculer également les dépenses de masse salariale de la JDC. Cela lui permet de mesurer, avec fiabilité, près de 93 % du coût total de la JDC.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Liens entre la Nation et son armée Programme n° 167 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 Le reliquat, représentant environ 7 % du coût de la JDC, est une estimation des coûts de fonctionnement supportés par le programme 178 et des coûts d’investissement supportés par le programme 212. La prévision actualisée 2016 et la prévision 2017 du coût moyen par participant (<140 €) ont été établies en prenant compte dans un premier temps, les efforts de professionnalisation de la JDC, la bonne maîtrise des coûts (T2 et hors T2) et la réduction de la masse salariale, et dans un deuxième temps, l’augmentation du nombre de jeunes participant à la JDC (de 760 000 en 2014 à 800 000 en 2017). L’ensemble de ces facteurs expliquent l’évolution constatée depuis 2013 et attendue pour 2017.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Liens entre la Nation et son armée Programme n° 167 25 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -564,7 +545,6 @@ Le reliquat, représentant environ 7 % du coût de la JDC, est une estimation de
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Liens entre la Nation et son armée Programme n° 167 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -589,7 +569,6 @@ Le reliquat, représentant environ 7 % du coût de la JDC, est une estimation de
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Liens entre la Nation et son armée Programme n° 167 27 -->
 
 <!-- tableau id=p027-t237 pages=27 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -607,7 +586,6 @@ Le reliquat, représentant environ 7 % du coût de la JDC, est une estimation de
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Liens entre la Nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -626,7 +604,6 @@ Le reliquat, représentant environ 7 % du coût de la JDC, est une estimation de
 REPARTITION PAR OPERATIONS STRATEGIQUES DES CREDITS DU PROGRAMME 167 « LIENS ENTRE LA NATION ET SON ARMEE » EN AUTORISATIONS D’ENGAGEMENTS ET CREDITS DE PAIEMENT
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Liens entre la Nation et son armée Programme n° 167 29 -->
 
 <!-- tableau id=p029-t163 pages=29 -->
 - **Titre** : SYNTHÈSE PAR OS ET PAR TITRE (M€)
@@ -674,7 +651,6 @@ Les échéanciers de paiement ci-dessous (ventilés ensuite à l’action) assoc
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Liens entre la Nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -708,7 +684,6 @@ Les échéanciers de paiement ci-dessous (ventilés ensuite à l’action) assoc
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Liens entre la Nation et son armée Programme n° 167 31 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -756,7 +731,6 @@ Les crédits de l’OB « Prestations JDC » regroupent les dépenses liées au 
 Les crédits de l’OB « Soutien métier de la DSN » comprennent les dépenses de fonctionnement de la DSN qui ne sont pas directement liées à la JDC, à savoir les dépenses de service, les frais de déplacement du personnel hors JDC, les dépenses de formation, les frais de mutation et de réalisation et de maintien en condition des matériels techniques.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Liens entre la Nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 Les crédits des OB « transports JDC » et « alimentation » couvrent respectivement les dépenses de déplacement et d’alimentation des jeunes convoqués aux sessions des JDC ainsi que celles relatives aux intervenants et encadrants. Les enveloppes intègrent notamment la hausse prévisionnelle du nombre de jeunes convoqués en JDC.
 
@@ -802,7 +776,6 @@ Enfin, les crédits de subvention correspondent au versement de 0,03 M€ à l�
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Liens entre la Nation et son armée Programme n° 167 33 -->
 
 ACTION N° 02 58,9 %
 
@@ -844,7 +817,6 @@ La politique de mémoire est conçue et conduite, pour le ministère de la défe
 La politique de mémoire est composée de deux opérations stratégiques (OS) « Mémoire » et « Sépultures de guerre et lieux de mémoire » qui distinguent dans des opérations budgétaires (OB) différentes les crédits de titre 3 (dépenses de fonctionnement) et de titre 6 (dépenses d’intervention).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Liens entre la Nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### PRINCIPALES MESURES DE L’ANNÉE
 
@@ -889,7 +861,6 @@ L’enveloppe des autres actions de mémoire (actions et expositions pédagogiqu
 - favoriser le lien défense-jeunesse, l’égalité des chances et la lutte contre le décrochage scolaire.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Liens entre la Nation et son armée Programme n° 167 35 -->
 
 ### Subventions et transferts
 
@@ -928,7 +899,6 @@ Ce budget de 11,96 M€ recouvre les subventions versées à l’ONAC-VG et cell
 L’enveloppe prévue au bénéfice de l’ONAC-VG s’élève à 9,96 M€. Ces crédits sont destinés à l’entretien des hauts lieux de la mémoire nationale et des sépultures de guerre en France et en Afrique du Nord (2,3 M€), aux travaux de rénovation des sites (7 M€) et à leur valorisation (0,46 M€). Ils intègrent une subvention de 0,2 M€ afin d’apporter un soutien aux rénovations de monuments aux morts engagées par les communes.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Liens entre la Nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 Le programme pluriannuel de rénovation des nécropoles et carrés militaires doit permettre l’achèvement des opérations avant les manifestations qui s’y déroulent dans le cadre du calendrier commémoratif du centenaire. Sont également réalisés en priorité les travaux nécessaires dans les nécropoles figurant sur la liste des sites funéraires et mémoriels de la Première Guerre mondiale proposée à l’inscription au titre du patrimoine mondial de l’Humanité de l’UNESCO.
 
@@ -966,7 +936,6 @@ Ce fonds de concours provient du remboursement par la Belgique des dépenses d�
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PROGRAMME 169 -->
 
 # Reconnaissance et réparation en faveur du monde combattant
 
@@ -985,7 +954,6 @@ Ce fonds de concours provient du remboursement par la Belgique des dépenses d�
 <!-- /sommaire -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1016,7 +984,6 @@ En 2017, les premiers travaux de rénovation des bâtiments de l’Institution n
 Les ressources du programme 169 resteront mobilisées en 2017, comme elles l’ont été en 2015 et 2016, pour accompagner les victimes du terrorisme, qui ont la qualité de victimes civiles de guerre. Ces personnes peuvent bénéficier d’une pension militaire d’invalidité et des droits auxquels elle donne accès, notamment les soins médicaux gratuits, après consolidation des blessures et indemnisation par le fonds de garantie des victimes des actes de terrorisme et d’autres infractions (FGTI). Elles peuvent également être accueillies à l’Institution nationale des invalides (INI) qui a d’ores et déjàreçu en long séjour ou en ambulatoire de nombreuses victimes des attentats du 13 novembre 2015.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2017 Reconnaissance et réparation en faveur du monde combattant PROJET ANNUEL DE PERFORMANCES Programme n° 169 39 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1037,7 +1004,6 @@ Les ressources du programme 169 resteront mobilisées en 2017, comme elles l’o
 ### INDICATEUR 4.1 Coût de la journée d'un pensionnaire de l'INI
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1078,7 +1044,6 @@ En matière de PMI, l’expertise médicale consiste à décrire et à évaluer 
 La diminution des délais observée depuis 2015 repose en premier lieu sur la montée en compétence des agents nouvellement affectés, qui devrait permettre une amélioration de la productivité du service.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2017 Reconnaissance et réparation en faveur du monde combattant OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 169 41 -->
 
 En outre, des mesures engagées en 2015 et concrétisées en 2016 porteront leurs fruits en 2017 en termes de réduction des délais de traitement. Il s’agit principalement :
 
@@ -1127,7 +1092,6 @@ Le mode de calcul utilisé est un ratio : nombre de dossiers de soins médicaux 
 3Circulaire n° 230472/DEF/SGA/DRH-MD/SR-RH/FM4 du 18 août 2015 relative aux demandes de renouvellement de pension militaire d’invalidité temporaire et aux demandes de révision pour aggravation d’infirmités faites par les militaires.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 Limites et biais connus :
 
@@ -1174,7 +1138,6 @@ Mode de calcul : - le numérateur représente le nombre de demandes de cartes, t
 Sources des données : services départementaux, d’outre-mer et d’Afrique du Nord de l'ONAC-VG.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2017 Reconnaissance et réparation en faveur du monde combattant OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 169 43 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1217,7 +1180,6 @@ Sources des données : département achats finances, « patientèle » et systè
 Le coût moyen prévisionnel de la journée d’un pensionnaire de l’INI a été actualisé à 401 € pour 2016 et 2017, en diminution par rapport à l’objectif initial du PAP 2016. Ces nouvelles prévisions ont été calculées à partir du coût issu de la comptabilité analytique pour l’année 2014 dans la mesure où la comptabilité analytique de l’année 2015 concernant le centre des pensionnaires n’est pas encore clôturée. La diminution prévisionnelle du coût journalier s’explique, d’une part, par les efforts poursuivis pour maîtriser les dépenses de fonctionnement et, d’autre part, par une augmentation du nombre de journées réalisées pour optimiser le taux d’occupation du centre des pensionnaires (prévision de 800 journées supplémentaires en réalisation par rapport à l’exercice 2015).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1248,7 +1210,6 @@ Le coût moyen prévisionnel de la journée d’un pensionnaire de l’INI a ét
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Reconnaissance et réparation en faveur du monde combattant Programme n° 169 45 -->
 
 <!-- tableau id=p045-t256 pages=45 -->
 - **Titre** : 2017 / CRÉDITS DE PAIEMENT
@@ -1275,7 +1236,6 @@ Le coût moyen prévisionnel de la journée d’un pensionnaire de l’INI a ét
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1304,7 +1264,6 @@ Le coût moyen prévisionnel de la journée d’un pensionnaire de l’INI a ét
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Reconnaissance et réparation en faveur du monde combattant Programme n° 169 47 -->
 
 <!-- tableau id=p047-t256 pages=47 -->
 - **Titre** : 2016 / CRÉDITS DE PAIEMENT
@@ -1331,7 +1290,6 @@ Le coût moyen prévisionnel de la journée d’un pensionnaire de l’INI a ét
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 <!-- tableau id=p048-t237 pages=48 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1352,7 +1310,6 @@ Le coût moyen prévisionnel de la journée d’un pensionnaire de l’INI a ét
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Reconnaissance et réparation en faveur du monde combattant Programme n° 169 49 -->
 
 ### DÉPENSES FISCALES4
 
@@ -1376,20 +1333,16 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Reconnaissance et réparation en faveur du monde combattant Programme n° 169 49 -->
 
 [^4]: 4 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 [^5]: 5 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2016 ou 2015) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2017 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 51 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1418,7 +1371,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
@@ -1449,7 +1401,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2017 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 53 -->
 
 <!-- tableau id=p053-t373 pages=53 -->
 - **Titre** : Evolution des effectifs des pensionnés et de la retraite du combattant
@@ -1486,7 +1437,6 @@ Les échéanciers de paiement ci-dessous (ventilés ensuite à l’action) assoc
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -1519,7 +1469,6 @@ Les échéanciers de paiement ci-dessous (ventilés ensuite à l’action) assoc
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2017 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 55 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1553,7 +1502,6 @@ Les échéanciers de paiement ci-dessous (ventilés ensuite à l’action) assoc
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1599,7 +1547,6 @@ La sous-action 10 recouvre les dépenses relatives au paiement des pensions mili
 La dotation au PLF 2017 s’établit à 1 147,35 M€, soit une diminution de 42,37 M€ par rapport à la loi de finances pour 2016 (1 189,72 M€). Cette évolution est la conséquence d’une baisse prévisionnelle des effectifs de pensionnés.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2017 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 57 -->
 
 Cette dotation prend en compte une mesure nouvelle en faveur des conjoints ou partenaires survivants de militaires. En effet, il est prévu en PLF 2017 de supprimer la condition d’âge de 40 ans pour l’octroi du supplément de pension accordé aux conjoints ou partenaires survivants de militaires ayant au moins un enfant à charge.
 
@@ -1646,7 +1593,6 @@ La dotation inscrite au projet de budget pour 2017 s’élève à 748,5 M€, so
 La dotation comporte également une mesure nouvelle portant sur le nombre de points d’indice de la retraite du combattant, fixé à 48 points depuis le 1 er juillet 2012. En effet, il est prévu en PLF 2017 d’augmenter ce nombre de deux points au 1er janvier 2017 (50 points) puis de deux points au 1 er septembre 2017 (52 points), pour un coût estimé à 27,4 M€ en 2017 et une valeur moyenne du point PMI à 14,36€.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 <!-- tableau id=p058-t136 pages=58 -->
 - **Titre** : OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
@@ -1702,7 +1648,6 @@ Les conséquences financières de la baisse du nombre de bénéficiaires restent
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2017 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 59 -->
 
 ACTION N° 02 6,0 %
 
@@ -1748,7 +1693,6 @@ La sous-action 21 retrace les crédits nécessaires à la prise en charge de ces
 Enfin, depuis 2016, la sous-action prend en compte le remboursement des frais de soins en milieu civil des militaires ayant été reconnus victimes d’une affection présumée imputable au service (APIAS).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
@@ -1793,7 +1737,6 @@ La dotation des soins médicaux gratuits en 2017 (32,6 M€) diminue de 0,9 M€
 Les bénéficiaires potentiels des soins gratuits sont les titulaires d’une pension militaire d’invalidité. Les demandeurs ou « bénéficiaires actifs » (utilisateurs du carnet de soins) sont estimés au tiers des invalides pensionnés (hors ayants cause).
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2017 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 61 -->
 
 #### 2) Appareillage des mutilés
 
@@ -1835,7 +1778,6 @@ La dotation 2017, fixée à 10,4 M€, est quasiment stable par rapport à celle
 À titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des ressources extra-budgétaires par opération budgétaire est la suivante :
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 Cette attribution de produits correspond aux remboursements prévus par les accords entre la France et le gouvernement marocain sur les modalités de prise en charge des appareillages des anciens combattants du Maroc.
 
@@ -1891,7 +1833,6 @@ La sous-action 23 a vocation à financer la section « Invalides de guerre » du
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2017 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 63 -->
 
 La dotation 2017, fixée à 85,2 M€, s’inscrit en diminution de 8,3 M€ par rapport à la loi de finances 2016 (93,5 M€).
 
@@ -1940,7 +1881,6 @@ Cette dotation tient compte d’un trop versé prévisionnel constitué en 2016 
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ACTION N° 03 14,7 %
 
@@ -1981,7 +1921,6 @@ Ce dispositif leur ouvre droit à une majoration légale et, dans la limite d’
 Les organismes mutualistes versent les majorations aux souscripteurs et sont remboursés l’année suivante par l’État.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2017 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 65 -->
 
 ### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
@@ -2038,7 +1977,6 @@ La dotation demeure inchangée par rapport à 2016.
 Ces subventions de fonctionnement sont accordées chaque année à une cinquantaine d’associations d’anciens combattants et victimes de guerre dont les réalisations et objectifs sont liés au monde combattant afin de les aider à faire face à leurs frais de gestion et les soutenir dans leur action. Des associations de victimes du terrorisme bénéficient également de ces subventions.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### SOUS-ACTION 33 : INDEMNITÉS, PÉCULES ET FRAIS DE VOYAGE SUR LES TOMBES
 
@@ -2097,7 +2035,6 @@ Les crédits d’action sociale concourent :
 - aux subventions destinées à couvrir les dépenses d’action sociale en faveur de ressortissants de l’étranger.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2017 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 67 -->
 
 ### SOUS-ACTION 35 : OFFICE NATIONAL DES ANCIENS COMBATTANTS (ONAC-VG) : SUBVENTION
 
@@ -2149,7 +2086,6 @@ La subvention pour charge de service public (titre 3) versée à l’INI est mai
 Cette dotation de l'INI comprend également le budget de fonctionnement du centre d’étude et de recherche sur l’appareillage des handicapés (CERAH). Le CERAH est chargé des recherches, des évaluations techniques et de la normalisation en matière d’appareillage et d’aides techniques. Il assure également une mission d’information, de conseil et d’accompagnement des personnes handicapées et des professionnels de santé. Enfin, il réalise des appareillages pour les cas médicaux ou chirurgicaux complexes.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### COUTS SYNTHETIQUES
 
@@ -2206,7 +2142,6 @@ Les crédits retracés à l’action 7 financent, d’une part, l’allocation d
 - les autres mesures en faveur des rapatriés comprennent des dispositifs variés tels que des aides à la formation professionnelle, des aides au désendettement, des aides spécifiques aux conjoints survivants, des remboursements de cotisations retraites complémentaires, des mesures de sauvegarde du toit familial.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2017 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 69 -->
 
 L’ONAC-VG prend en charge le versement de ces prestations depuis 2015, à partir de deux subventions : l’une versée par le programme 743 (CAS « Pensions ») s’agissant de l’allocation de reconnaissance (à partir des crédits du programme 169), et les autres dispositifs en faveur des rapatriés versés directement par le programme 169.
 
@@ -2253,7 +2188,6 @@ L’enveloppe consacrée aux autres dispositifs en faveur des rapatriés demeure
 - subventions aux associations de harkis : 0,24M€.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### COUTS SYNTHETIQUES
 
@@ -2279,7 +2213,6 @@ L’enveloppe consacrée aux autres dispositifs en faveur des rapatriés demeure
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2017 Reconnaissance et réparation en faveur du monde combattant OPÉRATEURS Programme n° 169 71 -->
 
 ## OPÉRATEURS
 
@@ -2308,7 +2241,6 @@ L’ONAC-VG pourra ainsi poursuivre et renforcer son effort de rééquilibrage d
 La ligne « transferts » comprend, par ailleurs, les prestations en faveur des rapatriés et des harkis. Il s’agit de l’allocation de reconnaissance et des autres mesures pérennes en faveur des harkis (désendettement, aides à la formation, aide aux conjoints survivants, remboursement de cotisations de retraites complémentaires, mesures de sauvegarde du toit familial, secours pour l’accueil et la réinstallation des Français d’outre-mer, subventions aux associations de harkis). Le projet de loi de finances pour 2017 est marqué par une disposition majorant de 100 € l’allocation de reconnaissance et l’allocation viagère versée aux conjoints et ex-conjoints des anciens membres des formations supplétives. Le coût de cette mesure s’élève à 0,57 M€ et bénéficiera à 5 700 harkis et veuves.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 OPÉRATEURS PLF 2017 -->
 
 ### CONSOLIDATION DES EMPLOIS
 
@@ -2345,7 +2277,6 @@ Les plafonds d’emplois évoluent conformément aux arbitrages de la programmat
 Rappel du schéma d’emplois 2017 en ETP -6
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2017 Reconnaissance et réparation en faveur du monde combattant OPÉRATEURS Programme n° 169 73 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -2374,7 +2305,6 @@ L’objectif de performance attribué à l’opérateur est la maîtrise des co�
 Des indicateurs internes à l’opérateur mesurent la valorisation des compétences de l’INI et l’utilisation de ses capacités cliniques.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 OPÉRATEURS PLF 2017 -->
 
 <!-- tableau id=p074-t146 pages=74 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -2428,7 +2358,6 @@ Le budget initial 2016 est celui adopté par le conseil d’administration du 26
 Les dépenses de rémunération et de charges sociales (RCS) s’élèvent à 25,79 M€, soit une augmentation de 0,77 M€ par rapport à l’exécution 2015. Le principal poste d’augmentation est lié à des frais attachés aux pensions civiles et à la transformation de 27 postes de contractuels (infirmiers, techniciens paramédicaux, aides-soignants) en postes de titulaires.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2017 Reconnaissance et réparation en faveur du monde combattant OPÉRATEURS Programme n° 169 75 -->
 
 Par ailleurs, les enveloppes réservées aux mesures nouvelles reconductibles se décomposent comme suit :
 
@@ -2482,7 +2411,6 @@ Le tableau des autorisations budgétaires présente un solde budgétaire défici
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 OPÉRATEURS PLF 2017 -->
 
 <!-- tableau id=p076-t148 pages=76 -->
 - **Titre** : DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
@@ -2527,7 +2455,6 @@ De plus, l’établissement public mène, en liaison avec la direction de la mé
 6Cet établissement public disposed’une crèche ouverte à ses employés.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2017 Reconnaissance et réparation en faveur du monde combattant OPÉRATEURS Programme n° 169 77 -->
 
 Pour l’entretien, la rénovation et la valorisation des lieux de mémoire que l’établissement public assure depuis le 1er janvier 2010 pour le compte du ministère de la défense, une subvention lui est versée à partir de l’action 2 « Politique de mémoire » du programme 167 « liens entre la Nation et son armée » sur la base de la programmation arrêtée par la DMPA en concertation avec l’établissement.
 
@@ -2554,7 +2481,6 @@ L’année 2017 sera marquée par plusieurs temps forts :
 - la poursuite de la mise en œuvre du nouveau contrat d’objectifs et de performance (COP) de l’Office dont l’exécution s’étalera jusqu’en 2018. L’Office dispose désormais grâce à un rapport du contrôle général des armées de 2014 d’une connaissance précise et prospective du nombre de ses ressortissants. Tout en continuant à accompagner les anciennes générations de combattants et leurs ayants droit, l’Office améliorera donc, en concertation avec les armées et les services du ministère de la défense, la prise en compte et l’accompagnement des combattants des OPEX, et en particulier des blessés. Les plus démunis des ressortissants feront l’objet d’une attention toute particulière. La mise en œuvre de la nouvelle politique d’action sociale de l’Office décidée par son conseil d’administration y concourra ;
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 OPÉRATEURS PLF 2017 -->
 
 - l’Office parachèvera le transfert de ses établissements médico-sociaux à d’autres établissements du secteur public spécialisés dans le domaine du handicap et de la prise en charge des personnes âgées dépendantes prévu par l’article 74 de la loi de finances initiale (LFI) pour 2016 ;
 
@@ -2590,7 +2516,6 @@ En 2017, les dépenses de transfert de l’ONAC-VG font l’objet de plusieurs �
 - le projet de loi de finances pour 2017 est marqué par une disposition majorant de 100 €, d’une part, l’allocation de reconnaissance dont le montant est fixé au I de l’article 6 de la loi n° 2005-158 du 23 février 2005 portant reconnaissance de la Nation et contribution nationale en faveur des Français rapatriés et, d’autre part, l’allocation viagère, au profit des conjoints et ex-conjoints des anciens membres des formations supplétives, instituée par l’article 133 de la loi de finances pour 2016. Le coût de cette mesure s’élève à 0,57 M€ et bénéficiera à 5 700 harkis et veuves.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2017 Reconnaissance et réparation en faveur du monde combattant OPÉRATEURS Programme n° 169 79 -->
 
 ### BUDGET INITIAL 2016 DE L’OPÉRATEUR
 
@@ -2635,7 +2560,6 @@ Les charges de fonctionnement prennent en compte les crédits d’entretien, de 
 Les crédits d’intervention relatifs à l’action sociale mis en œuvre par l’ONAC-VG, compris dans la ligne subventions de l’État, n’incluent pas les crédits relatifs au programme 158. Ces crédits sont gérés en effet en compte de tiers et n’apparaissent donc pas dans le compte de résultat de l’Office.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 OPÉRATEURS PLF 2017 -->
 
 Le budget principal comprend des ressources propres constitués notamment de recettes émanant de régies constituées pour les hauts lieux de la mémoire nationale (0,5 M€), de prestations de service prévues par des conventions (0,9 M€), des frais de gestion facturés aux établissements médico-sociaux (2,5 M€) et du Bleuet de France (1,1 M€).
 
@@ -2687,7 +2611,6 @@ Les financements de l’État fléchés regroupent, notamment, la subvention de 
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2017 Reconnaissance et réparation en faveur du monde combattant OPÉRATEURS Programme n° 169 81 -->
 
 Pour mémoire, l’ONAC-VG met également en œuvre les dépenses d’indemnisation du programme 158 (98,22 M€) dans le budget initial 2016. Retracées en comptes de tiers, elles n’apparaissent pas dans le compte de résultat et ne figurent pas dans les dépenses par destination.
 
@@ -2727,7 +2650,6 @@ Le plafond des emplois est en diminution de 6 ETPT en 2017, conformément à la 
 Les emplois hors plafond et l’essentiel des contrats aidés correspondent aux emplois au sein des établissements médico-sociaux gérés par l’ONAC-VG (écoles de reconversion professionnelle et maisons de retraite). Leur réalisation tient compte des emplois financés en gestion par les agences régionales de santé et les conseils départementaux. Compte tenu du transfert programmé des EMS, ces effectifs pourraient être amenés à évoluer.
 
 <!-- p. 83 -->
-<!-- entete-page: PROGRAMME 158 -->
 
 # Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale
 
@@ -2745,7 +2667,6 @@ Les emplois hors plafond et l’essentiel des contrats aidés correspondent aux 
 <!-- /sommaire -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2774,7 +2695,6 @@ Les dispositifs d’indemnisation des victimes de la Seconde Guerre mondiale por
 ### INDICATEUR 1.1 Délai moyen de paiement des dossiers d'indemnisation des victimes de spoliations (résidents français et non résidents) après émission de la recommandation
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2017 Indemnisation des victimes des persécutions antisémites et des actes de OBJECTIFS ET INDICATEURS DE PERFORMANCE barbarie pendant la seconde guerre mondiale Programme n° 158 85 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2812,7 +2732,6 @@ Précisions méthodologiques
 Sources des données : les données sont issues de la DSAF et de l’ONACVG. Ne sont pas pris en compte les dossiers rendus complexes par des procédures notariales ou juridictionnelles pour lesquels les délais sont importants et non maîtrisables ; ces dossiers représentent 5 % de l’ensemble des dossiers donnant lieu à paiement.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 Modalités de calcul : le délai moyen de paiement des dossiers d’indemnisation des victimes de spoliations après émission de la recommandation est la somme des trois délais suivants :
 
@@ -2833,7 +2752,6 @@ Les délais moyens constatés sont stables mais difficilement compressibles, com
 Toutes ces raisons expliquent la stabilité des résultats depuis 2014, ainsi que leur report en 2016 puis en cible 2017.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2017 Indemnisation des victimes des persécutions antisémites et des actes de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES barbarie pendant la seconde guerre mondiale Programme n° 158 87 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2860,7 +2778,6 @@ Toutes ces raisons expliquent la stabilité des résultats depuis 2014, ainsi qu
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2885,7 +2802,6 @@ Toutes ces raisons expliquent la stabilité des résultats depuis 2014, ainsi qu
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2017 Indemnisation des victimes des persécutions antisémites et des actes de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES barbarie pendant la seconde guerre mondiale Programme n° 158 89 -->
 
 <!-- tableau id=p089-t237 pages=89 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2904,7 +2820,6 @@ Toutes ces raisons expliquent la stabilité des résultats depuis 2014, ainsi qu
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 ### DÉPENSES FISCALES7
 
@@ -2927,7 +2842,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^8]: 8 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2016 ou 2015) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2017 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale JUSTIFICATION AU PREMIER EURO Programme n° 158 91 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2975,7 +2889,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 <!-- tableau id=p092-t158 pages=92 -->
 - **Titre** : EMPLOIS ET DÉPENSES DE PERSONNEL
@@ -3017,7 +2930,6 @@ Les seuls emplois figurant au programme 158 sont ceux de la Commission d'indemni
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2017 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale JUSTIFICATION AU PREMIER EURO Programme n° 158 93 -->
 
 <!-- tableau id=p093-t138 pages=93 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -3074,7 +2986,6 @@ Les seuls emplois figurant au programme 158 sont ceux de la Commission d'indemni
 Le rebasage des dépenses au profil atypique comprend uniquement l'indemnisation des jours de CET pour 770 €.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 <!-- tableau id=p094-t136 pages=94 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -3131,7 +3042,6 @@ Les prestations sociales et allocations diverses s’élèvent en 2017 à 10 006
 L'action sociale du programme 158 (en hors titre 2) est également prise en charge par l'action 10 « Soutien » du programme 129 « Coordination du travail gouvernemental ».
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2017 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale JUSTIFICATION AU PREMIER EURO Programme n° 158 95 -->
 
 <!-- tableau id=p095-t168 pages=95 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -3164,7 +3074,6 @@ Pour chaque décision individuelle, négative ou positive, le service instructeu
 Au titre de cette mission, l’ONAC-VG reçoit des services du Premier ministre les crédits nécessaires au paiement des indemnisations, ainsi que des frais de gestion. Ainsi, en 2017, l'ONAC-VG devrait percevoir 98,3 M€ de crédits de titre 6, pour le paiement des indemnisations, et 0,5 M€ pour les frais de gestion (inscrits en catégorie 31) des dossiers d’indemnisation des orphelins. Ces crédits de titre 3 ne sont pas retracés dans le tableau en raison de leur nature (crédits de catégorie 31).
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -3201,7 +3110,6 @@ Le montant des engagements non couverts par des paiements au 31 décembre 2015 s
 Aucun reste à payer au 31 décembre 2016 n’est attendu. Ainsi, l’ensemble des restes à payer au 31 décembre 2015 sera couvert en 2016 et toutes les dépenses engagées au cours de 2016 devrait être payées avant la fin de l’exercice. Ces dépenses correspondent aux indemnisations versées au titre des trois dispositifs réglementaires, aux frais de gestion des dossiers d’indemnisation et aux dépenses de fonctionnement courant.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2017 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale JUSTIFICATION AU PREMIER EURO Programme n° 158 97 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3247,7 +3155,6 @@ Les crédits de fonctionnement s’élèvent à 473 586 € en AE et CP, répart
 - les crédits destinés au fonctionnement de la CIVS s’élèvent à 273 586 € en AE et CP. Ils se répartissent entre la CIVS à Paris (238 586 € en AE et CP) et l’antenne de la CIVS à Berlin (35 000 € en AE et CP).
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 <!-- tableau id=p098-t140 pages=98 -->
 - **Titre** : Les crédits de fonctionnement courant de la CIVS à Paris sont destinés à couvrir les postes de dépenses suivants :
@@ -3288,7 +3195,6 @@ Les crédits de fonctionnement s’élèvent à 473 586 € en AE et CP, répart
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2017 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale JUSTIFICATION AU PREMIER EURO Programme n° 158 99 -->
 
 DEPENSES D’INTERVENTION
 
@@ -3321,7 +3227,6 @@ Le coût moyen par recommandation, calculé sur l’ensemble des indemnités all
 Toutefois, le coût moyen traduit mal la grande diversité des patrimoines spoliés et donc, les disparités considérables entre les indemnités accordées. Il est par ailleurs difficile de déterminer la date à laquelle doit arriver à terme l’instruction de dossiers concernant des patrimoines importants, toujours en cours à la commission. De même, il est difficile d’évaluer la date à laquelle les parts réservées vont être levées par les bénéficiaires.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ACTION N° 02 53,9 %
 
@@ -3359,7 +3264,6 @@ DEPENSES D’INTERVENTION
 L’ouverture du dispositif par le décret du 27 juillet 2004 a suscité un afflux de demandes d’indemnisation qui ont pris, à plus de 60 %, la forme d’une demande de versement d’un capital. C’est ce qui explique le coût particulièrement élevé supporté les trois premières années de mise en place du dispositif. Toutefois, le versement en capital n’est pas renouvelable et seul pèse ensuite le coût des arrérages des rentes concédées.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2017 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale JUSTIFICATION AU PREMIER EURO Programme n° 158 101 -->
 
 <!-- tableau id=p101-t114 pages=101 -->
 | Catégorie de coûts | Destination | Unités d’œuv re | Volume | Coût moy en unitaire annuel | TOTAL |

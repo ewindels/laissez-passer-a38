@@ -34,7 +34,6 @@ Le coût total de la dépense fiscale, non précisément chiffré mais dont l’
 [^209]: 209 La loi n° 2005-102 du 11 février 2005 pour l'égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées donne la définition suivante du handicap : « Constitue un handicap, au sens de la présente loi, toute limitation d'activité ou restriction de participation à la vie en société subie dans son environnement par une personne en raison d'une altération substantielle, durable ou définitive, d'une ou plusieurs fonctions physiques, sensorielles, mentales, cognitives ou psychiques, d'un polyhandicap ou d'un trouble de santé invalidant. ». 210 Selon l’enquête de l’INSEE « Handicap et santé » de 2008, 11,5 millions de personnes, âgées déclarent au moins une incapacité, soit parce qu’elles bénéficient d’une reconnaissance administrative de leur handicap, soit parce qu’elles considèrent souffrir d’un handicap.
 
 <!-- p. 2 -->
-<!-- entete-page: 292 COUR DES COMPTES -->
 
 L’enquête de la Cour sur la fiscalité liée au handicap, s’inscrit dans un ensemble de travaux consacrés par la juridiction aux dépenses fiscales, plus particulièrement dans le domaine social. La partie de la fiscalité liée au handicap se distingue, toutefois, par le nombre particulièrement élevé des mesures concernées, leur accumulation historique non maîtrisée, leur grande hétérogénéité et la difficulté à les relier aux objectifs de la politique en faveur du handicap, telle qu’elle a été définie par la loi du 11 février 2005.
 
@@ -53,7 +52,6 @@ Dans ce cadre, la Cour a analysé l’articulation de ces mesures fiscales avec 
 Organisée principalement par catégorie d’impôt, la présentation budgétaire des dépenses fiscales ne permet pas toujours de répondre au besoin d’une répartition par public visé ou par politique publique. Dans le cas de la fiscalité liée au handicap, l’inadéquation de la présentation budgétaire par mission et par programme est particulièrement marquée : ces mesures d’allègement fiscal sont dispersées entre plusieurs programmes et ne sont présentées que de façon partielle.
 
 <!-- p. 3 -->
-<!-- entete-page: LA FISCALITÉ LIÉE AU HANDICAP : UN EMPILEMENT DE MESURES SANS COHÉRENCE 293 -->
 
 a) Le périmètre trop restreint des dépenses fiscales répertoriées
 
@@ -72,7 +70,6 @@ D’autres dépenses fiscales rattachées au programme 157 visent un public plus
 [^211]: 211 Articles 6 et 196 du code général des impôts. 212 Article 197-I-2 du code général des impôts. 213 Article 796-0 ter du code général des impôts.
 
 <!-- p. 4 -->
-<!-- entete-page: 294 COUR DES COMPTES -->
 
 En définitive, pour les dépenses fiscales applicables à des impôts d’État et figurant au programme 157-Handicap et dépendance, au moins la moitié du coût estimé de 6 Md€ ne concerne pas le handicap. A contrario, d’autres pourtant significatives sont absentes de ce programme. Ainsi, la mesure d’exonération des primes versées au titre des contrats de rente-survie et des contrats d’assurance-handicap est  rattachée au programme 145, consacré à l’épargne. De même, les deux dépenses fiscales relatives aux indemnités et pensions servies aux victimes d’accidents du travail et de maladies professionnelles figurent au programme 183 - Protection maladie, au motif que l’invalidité résultant d’un accident du travail ou d’une maladie professionnelle ne relève pas du même régime de protection sociale que le handicap stricto sensu.
 
@@ -93,7 +90,6 @@ condition modeste, personnes dépendantes et handicapées, dans le cas notamment
 Elles peuvent également constituer un élément d’une politique plus large. La prise en compte des personnes handicapées intervient alors comme un aménagement ou une dérogation à une mesure de portée plus générale : politique familiale (majoration du plafond du quotient familial), accès à la propriété (majoration de la déduction des intérêts d’emprunt pour l’acquisition de la résidence principale) ou emploi à domicile (majoration du plafond des dépenses prises en compte pour les emplois à domicile). Mais, à aucun moment, elles ne sont présentées comme le volet fiscal de la politique globale en faveur des personnes handicapées.
 
 <!-- p. 5 -->
-<!-- entete-page: LA FISCALITÉ LIÉE AU HANDICAP : UN EMPILEMENT DE MESURES SANS COHÉRENCE 295 -->
 
 L’identification et la visibilité des dépenses fiscales liées au handicap sont par ailleurs contrariées par le fait qu’elles s’appliquent à une grande variété de dispositifs fiscaux et de catégories d’impôt : impôt sur le revenu, impôt sur les sociétés, taxe sur la valeur ajoutée, droits d’enregistrement et de timbre relatifs aux mutations à titre gratuit, taxe d’habitation, taxe foncière, et diverses taxes comme le malus applicable aux véhicules les plus polluants ou la taxe sur les résidences mobiles. Elles se traduisent, selon les cas, par une exonération, un abattement sur le revenu, une mesure de quotient familial, une réduction ou un crédit d’impôt.
 
@@ -114,7 +110,6 @@ cotisation pour les accidents du travail et les maladies professionnelles) pour 
 [^214]: 214 Article 1417 du code général des impôts : au 1er janvier 2013, plafond de 10 224 € pour la première part de quotient familial majoré de 2 730 € par demi-part supplémentaire
 
 <!-- p. 6 -->
-<!-- entete-page: 296 COUR DES COMPTES -->
 
 ## B - Des mesures souvent déconnectées de la politique du
 
@@ -137,7 +132,6 @@ Pour la grande majorité des mesures fiscales, les seuils et plafonds prévus pa
 En revanche, quelques dépenses fiscales n’ont pas fait l’objet d’un effort suffisant d’actualisation. L’exemple le plus marquant est celui de la réduction de moitié des droits de mutation dus par les mutilés de guerre, créée en 1949, dont le plafond de réduction, fixé à 305 €, n’a pas été revalorisé depuis 1960. Sans atteindre une situation aussi extrême, l’absence de mise à jour régulière des listes d’équipement et de matériel auxquelles s’appliquent le crédit d’impôt pour l’équipement de la résidence principale ou bien le taux réduit de TVA (5,5 %) pour l’appareillage des personnes handicapées est pénalisante pour les personnes concernées, alors que les progrès techniques dans ce domaine devraient normalement appeler une actualisation fréquente et précise. L’arrêté fixant la liste des travaux d’aménagement de l’habitation n’a ainsi pas été revu depuis la création de la mesure en 2004.
 
 <!-- p. 7 -->
-<!-- entete-page: LA FISCALITÉ LIÉE AU HANDICAP : UN EMPILEMENT DE MESURES SANS COHÉRENCE 297 -->
 
 c) Des objectifs sans lien avec  la loi de 2005
 
@@ -164,7 +158,6 @@ L’examen détaillé des dispositifs fiscaux permettrait pourtant d’organiser
 Ce reclassement ferait apparaître que la moitié des mesures étudiées visent à garantir un revenu d’existence aux personnes handicapées ou à aider financièrement leur famille ; un quart ont pour objectif d’aider au maintien à domicile ; un cinquième concerne l’aide  à la constitution d’un patrimoine ; le reste a pour objet de faciliter un accueil en établissement spécialisé.
 
 <!-- p. 8 -->
-<!-- entete-page: 298 COUR DES COMPTES -->
 
 ### 2 - Le manque de coordination entre fiscalité, exonérations de charges et allocations
 
@@ -183,7 +176,6 @@ permettent le rattachement au foyer fiscal des parents d’un enfant handicapé 
 d’habitation et celle de la taxe foncière sur les propriétés bâties, dont les critères de handicap sont également différents. 215 Article 1414 du code général des impôts. 216 Article 779-II du code général des impôts. 217 Article 199 quindecies du code général des impôts.
 
 <!-- p. 9 -->
-<!-- entete-page: LA FISCALITÉ LIÉE AU HANDICAP : UN EMPILEMENT DE MESURES SANS COHÉRENCE 299 -->
 
 Dans le premier cas sont exonérés les titulaires de l’allocation de solidarité aux personnes âgées et de l’allocation supplémentaire d’invalidité, ainsi que, sous conditions de ressources, les contribuables de plus de 60 ans, les titulaires de l’allocation aux adultes handicapés (AAH) et les contribuables atteints « d’une infirmité ou d’une invalidité les empêchant de subvenir par leur propre travail aux nécessités de l’existence ».
 
@@ -196,7 +188,6 @@ b) Le défaut de cohérence avec les niches sociales
 Trois niches sociales accordant l’exonération totale des cotisations patronales pour les aides à domicile auprès des personnes fragiles (hors cotisations liées aux accidents du travail et aux maladies professionnelles) viennent en complément des dépenses fiscales qui permettent aux foyers fiscaux comprenant une personne handicapée de bénéficier d’une majoration du crédit d’impôt ou de la réduction d’impôt au titre des emplois à domicile.
 
 <!-- p. 10 -->
-<!-- entete-page: 300 COUR DES COMPTES -->
 
 ### Tableau n° 1 : mesures fiscales et niches sociales relatives à l’aide à
 
@@ -230,7 +221,6 @@ Bien que l’objet de ces différentes mesures soit le même (aide au maintien �
 En effet, l’article 199 sexdecies du code général des impôts renvoie à l’article L. 541-1 du code de la sécurité sociale pour les enfants handicapés bénéficiant du complément d’allocation d’éducation, et pour les adultes, à l’article L. 341-4 du même code, plus précisément la troisième catégorie d’invalidité (« invalides qui, étant absolument incapables d'exercer une profession, sont, en outre, dans l'obligation d'avoir recours à l'assistance d'une tierce personne pour effectuer les actes ordinaires de la vie »). Les dispositions concernant l’exonération des cotisations patronales font en revanche référence à l’article L. 241-10 du code de la sécurité sociale, qui fixe plus précisément les conditions de handicap permettant de bénéficier de l’exonération de charges sociales218.
 
 <!-- p. 11 -->
-<!-- entete-page: LA FISCALITÉ LIÉE AU HANDICAP : UN EMPILEMENT DE MESURES SANS COHÉRENCE 301 -->
 
 En revanche, en incluant les personnes valides de plus de 70 ans, les mesures d’exonération de charges sociales ont un périmètre plus large que celui du handicap, et donc que celui des mesures fiscales.
 
@@ -265,7 +255,6 @@ Les mesures fiscales n’ont pas été réexaminées au fur et à mesure que se 
 [^218]: 218 En application des articles L. 241-10 et D. 241-5 du code de la sécurité sociale, peuvent bénéficier des exonérations de charges patronales pour l’emploi d’une aide à domicile, soit directement, soit par l’intermédiaire d’une entreprise ou d’une association : les personnes âgées de 70 ans ou plus ; les parents d’un enfant handicapé ouvrant droit au complément de l’allocation d’éducation de l’enfant handicapé (AEEH) ; les personnes percevant une majoration pour tierce personne au titre d’une invalidité ; les personnes bénéficiant de la prestation spécifique dépendance (prestation versée avant la mise en place de l’allocation personnalisée d’autonomie (APA)) et les personnes remplissant la condition de perte d’autonomie (APA) indépendamment de l’âge et des ressources.
 
 <!-- p. 12 -->
-<!-- entete-page: 302 COUR DES COMPTES -->
 
 Plusieurs dispositifs fiscaux interviennent ainsi dans le même champ que les prestations sociales :
 
@@ -282,7 +271,6 @@ comme la prestation de compensation du handicap (PCH), servent en particulier à
 même façon, pour les particuliers, à l’ensemble des dépenses fiscales liées à l’appareillage des personnes handicapées, de l’aménagement du domicile et, de façon générale, de l’accessibilité et de la mobilité. Créée en 2005, la PCH est une aide financière, versée par les conseils généraux et destinée à couvrir les besoins liés à la perte d’autonomie. Ces besoins sont définis par une équipe pluridisciplinaire de la maison départementale des personnes handicapées (MDPH), sur la base du projet de vie de la personne handicapée. Dans ce cadre, on peut s'interroger sur la coexistence des deux systèmes, fiscal et social, ayant exactement le même objet mais dont l'un, la PCH, a été conçu pour être personnalisé et adapté aux besoins de la personne concernée, alors que l’autre s’appuie uniquement sur des listes non actualisées de matériels ou d’aménagements.
 
 <!-- p. 13 -->
-<!-- entete-page: LA FISCALITÉ LIÉE AU HANDICAP : UN EMPILEMENT DE MESURES SANS COHÉRENCE 303 -->
 
 Enfin, la question peut être posée du bénéfice final du taux réduit de TVA sur les matériels destinés aux personnes handicapées, dont le coût pour l’État est estimé à 1,1 Md€. En effet, cette mesure interagit en définitive avec la prestation de compensation du handicap (PCH) : pour les achats remboursés par l'assurance-maladie ou financés par la PCH, le dispositif bénéficie en dernier lieu à l'assurance-maladie et aux conseils généraux qui versent la prestation.
 
@@ -309,7 +297,6 @@ Pour les accidents du travail, il n’est pas fixé de taux minimum d’incapaci
 [^219]: 219 Article. R. 341-2 du code de la sécurité sociale.
 
 <!-- p. 14 -->
-<!-- entete-page: 304 COUR DES COMPTES -->
 
 − si le taux d’incapacité permanente partielle est inférieur à 10 %, le
 
@@ -340,7 +327,6 @@ Dans son rapport sur l'état d'invalidité220, l’inspection générale des aff
 [^220]: 220 IGAS. L’évaluation de l’état d’invalidité en France : réaffirmer les pratiques et refondre le pilotage du risque. Mai 2012.
 
 <!-- p. 15 -->
-<!-- entete-page: LA FISCALITÉ LIÉE AU HANDICAP : UN EMPILEMENT DE MESURES SANS COHÉRENCE 305 -->
 
 Lors de la discussion de la loi du 9 novembre 2010 portant réforme des retraites, le gouvernement s’est déclaré favorable à un « rapprochement des critères dans le cadre des définitions de l’invalidité, des accidents du travail et du handicap ».  L'article 80 de cette loi prévoit qu’il déposera au Parlement un rapport en ce sens avant le 1er janvier 2012, sans que cette obligation ait encore été respectée à ce jour.
 
@@ -355,7 +341,6 @@ De même, dans un rapport de 2010222, le Sénat a relevé, pour l'allocation aux
 [^221]: 221 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale 2010, Chapitre XV. L'invalidité et l'inaptitude dans le régime général. La Documentation française, septembre 2010, p. 416, disponible sur www.ccomptes.fr 222 Sénat. Rapport d'information n° 36. octobre 2010.
 
 <!-- p. 16 -->
-<!-- entete-page: 306 COUR DES COMPTES -->
 
 Pour cette raison, le législateur a fixé pour mission à la Caisse nationale de solidarité pour l'autonomie (CNSA)223 « d’assurer un échange d’expérience et d’information entre les maisons départementales des personnes handicapées (MDPH) » et de « diffuser les bonnes pratiques d’évaluation individuelle des besoins et de veiller à l’équité du traitement des demandes de compensation ». Il conviendra le moment venu, de mesurer les résultats de l’action de la CNSA dans ce domaine.
 
@@ -382,7 +367,6 @@ En s'appuyant ainsi sur les décisions prises par les différents régimes et pa
 Le risque d’interprétation n’est pas moins grand lorsque le code général des impôts a lui-même recours à ses propres définitions du 223 Article L. 14-10-1 du code de l’action sociale et des familles.
 
 <!-- p. 17 -->
-<!-- entete-page: LA FISCALITÉ LIÉE AU HANDICAP : UN EMPILEMENT DE MESURES SANS COHÉRENCE 307 -->
 
 handicap, tant les critères et les conditions énoncées sont hétérogènes et imprécis.
 
@@ -417,7 +401,6 @@ Pour des raisons non explicitées, les pensions civiles d’invalidité sont les
 [^224]: 224 Dépenses fiscales n° 120202, n° 120205, n° 120206, n° 120117 et n° 120126.
 
 <!-- p. 18 -->
-<!-- entete-page: 308 COUR DES COMPTES -->
 
 b) Des conditions variables d’incapacité
 
@@ -439,7 +422,6 @@ Les conditions d’incapacité étant différentes pour l’attribution des diff
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: LA FISCALITÉ LIÉE AU HANDICAP : UN EMPILEMENT DE MESURES SANS COHÉRENCE 309 -->
 
 En outre, pour bénéficier de la demi-part supplémentaire et de l’abattement forfaitaire sur le revenu, les contribuables doivent répondre à des conditions d’incapacité différentes de celles qui sont fixées pour l’attribution de la prestation d’invalidité ou de handicap. Ainsi, le code général des impôts prévoit, pour les titulaires d’une pension militaire d’invalidité ou d’une rente d’accident du travail, un taux d’incapacité spécifique de 40 %, tout en maintenant pour les autres contribuables handicapés les conditions fixées par le code de l'action sociale et des familles pour la délivrance de la carte d’invalidité.
 
@@ -452,7 +434,6 @@ Ces différences rendent le dispositif des dépenses fiscales liées à l’imp�
 Cette simplicité n’est toutefois qu’apparente. Outre les différentes situations de handicap que les contribuables concernés doivent correctement identifier (invalidité d’au moins 40 % pour le titulaire d’une pension d’invalidité militaire ou d’une pension d’accident du travail, carte d’invalidité d’au moins 80 % pour les autres adultes handicapés et pour les enfants), il leur est également nécessaire de connaître l’ensemble des dispositions applicables, selon l’origine du handicap, aux différents types de revenus.
 
 <!-- p. 20 -->
-<!-- entete-page: 310 COUR DES COMPTES -->
 
 Cette complexité explique que certaines associations de handicapés investissent tout particulièrement le champ de la fiscalité et mettent à disposition des renseignements, sur leur site internet ou sous forme de guide, qui constituent actuellement l’information la plus complète et la plus synthétique sur les mesures fiscales dont peuvent bénéficier les personnes handicapées.
 
@@ -467,7 +448,6 @@ Si l’on compare la situation d’un contribuable handicapé ayant une carte d�
 En sens inverse, pour un foyer fiscal ayant un revenu annuel imposable de 150 000 €, avec deux enfants mineurs à charge, dont un handicapé titulaire de la carte d’invalidité, les seules mesures de quotient familial (demi-part supplémentaire et réduction supplémentaire au-delà du plafond) représentent une différence de 2 997 €. De plus, contrairement aux situations précédentes, ce foyer fiscal peut déduire de son impôt sur le revenu jusqu’à 9 781 € supplémentaires au titre des mesures fiscales liées au handicap.
 
 <!-- p. 21 -->
-<!-- entete-page: LA FISCALITÉ LIÉE AU HANDICAP : UN EMPILEMENT DE MESURES SANS COHÉRENCE 311 -->
 
 En effet, pour les personnes handicapées seules les réductions d’impôt au titre de l’aménagement du logement et des aides à domicile (sous réserve toutefois qu’elles exercent une activité professionnelle) peuvent donner lieu à crédit d’impôt et non à simple réduction. Bénéficier des autres mesures de réduction d’impôt spécifiques au handicap, comme la réduction à hauteur de 25 % des dépenses d’hébergement et de soins dans un établissement spécialisé ou celle qui est accordée au titre des contrats de rente survie et d’épargne handicap, implique pour le contribuable d’être soumis à un niveau d’impôt suffisant, et donc de disposer de revenus substantiels.
 
@@ -478,7 +458,6 @@ En outre, le dispositif des prestations accordées aux personnes handicapées ne
 Pour mesurer de façon encore plus précise l’impact de la fiscalité sur le revenus des personnes handicapées et de leur famille, il serait nécessaire de prendre également en compte les effets induits des dépenses fiscales sur l’attribution d’autres prestations, notamment les aides locales soumises à conditions de ressources, et surtout de disposer d'une enquête permettant de mieux appréhender les composantes du revenu des ménages comportant une personne handicapée. Ces outils d’analyse font actuellement défaut.
 
 <!-- p. 22 -->
-<!-- entete-page: 312 COUR DES COMPTES -->
 
 # III - Un instrument de politique publique
 
@@ -501,7 +480,6 @@ b) Des bénéficiaires potentiels mal identifiés par les statistiques
 Toutefois, ce chiffre ne donne pas d’indication sur le nombre exact des  bénéficiaires potentiels répondant aux conditions fixées par le code général des impôts : certains d’entre eux ont pu, en effet, ne pas cocher les cases correspondant à leur situation dans la déclaration de revenu.
 
 <!-- p. 23 -->
-<!-- entete-page: LA FISCALITÉ LIÉE AU HANDICAP : UN EMPILEMENT DE MESURES SANS COHÉRENCE 313 -->
 
 En outre, si les relevés statistiques permettent d’identifier le nombre de bénéficiaires des différentes rentes ou allocations, ils ne peuvent les distinguer en fonction de leur taux d’incapacité.
 
@@ -516,7 +494,6 @@ Le nombre des bénéficiaires théoriques figurant dans les documents budgétair
 Ainsi, dans le cas de la demi-part supplémentaire pour les contribuables invalides, le nombre de contribuables ayant coché les cases P ou F de la déclaration de revenu s’élève à 1 359 000, mais les bénéficiaires réels ne sont qu'au nombre de 474 000. À peine plus du tiers des contribuables déclarant un handicap ou une invalidité pour eux-mêmes ou pour leur conjoint voit donc leur impôt sur le revenu diminuer du fait de l'attribution de la demi-part supplémentaire.
 
 <!-- p. 24 -->
-<!-- entete-page: 314 COUR DES COMPTES -->
 
 ### Tableau n° 4 : bénéficiaires théoriques (A) et bénéficiaires réels
 
@@ -544,7 +521,6 @@ De même, pour la dépense fiscale permettant la réduction d’impôts sur le r
 En définitive, pour mesurer la portée exacte des dispositifs fiscaux, il serait nécessaire d’indiquer dans les documents budgétaires le nombre de bénéficiaires réels à partir d’un retraitement des données des déclarations de revenu. Cette plus grande précision constitue un enjeu important du point de vue de la sincérité budgétaire.
 
 <!-- p. 25 -->
-<!-- entete-page: LA FISCALITÉ LIÉE AU HANDICAP : UN EMPILEMENT DE MESURES SANS COHÉRENCE 315 -->
 
 ### 2 - Des conditions de cumul peu fréquemment réunies
 
@@ -555,7 +531,6 @@ Dans ces conditions, si les foyers qui tirent un avantage des mesures d'abatteme
 L'effet cumulatif des dépenses fiscales est donc trompeur : en réalité, peu de contribuables peuvent bénéficier de l'ensemble des mesures prévues en matière d'impôt sur le revenu. Ainsi, il n'y a que 6 050 foyers fiscaux cumulativement bénéficiaires de l'abattement forfaitaire sur les revenus, de la demi-part supplémentaire pour les contribuables handicapés et de la réduction d'impôt au titre des emplois à domicile. De la même façon, on ne comptabilise que 956 foyers à la fois bénéficiaires effectifs de l'abattement forfaitaire, de la demi-part supplémentaire pour les contribuables handicapés et de la réduction d'impôt au titre de l'hébergement dans un établissement spécialisé. Le nombre de bénéficiaires est d'autant plus faible que cette dernière dépense fiscale n'est pas un crédit d'impôt et ne peut donc donner lieu à restitution aux ménages les plus modestes.
 
 <!-- p. 26 -->
-<!-- entete-page: 316 COUR DES COMPTES -->
 
 ## B - Des coûts mal connus
 
@@ -572,7 +547,6 @@ Dans l’ensemble de ces documents, les dépenses fiscales ne sont pas comptabil
 En définitive, en rapprochant les données du projet de loi de financement de la sécurité sociale et de la direction de la recherche, des études, de l’évaluation et des statistiques sur la base d’un périmètre harmonisé incluant à la fois l’invalidité (civile, militaire, pour accidents du travail et maladies professionnelles), le handicap et la dépendance, on peut estimer que l'État, les collectivités territoriales et les autres organismes publics consacrent environ 60 Md€ par an (hors dépenses fiscales et niches sociales) au titre du handicap au sens large. Face à l'importance de ces sommes, les avantages fiscaux peuvent ne représenter qu'un enjeu de second rang. Pour autant, ils peuvent ne pas être négligeables. Pour le mesurer, il faudrait, toutefois, pouvoir disposer d'estimations fiables de leur coût réel.
 
 <!-- p. 27 -->
-<!-- entete-page: LA FISCALITÉ LIÉE AU HANDICAP : UN EMPILEMENT DE MESURES SANS COHÉRENCE 317 -->
 
 ### 2 - Une estimation incertaine du coût des mesures fiscales
 
@@ -589,7 +563,6 @@ En ce qui concerne l’exonération des prestations sociales, en appliquant la m
 [^225]: 225 Article 196 du code général des impôts. 226 Projet annuel de performances de la mission Solidarité, insertion et égalité des chances - Projet de loi de finances 2013.
 
 <!-- p. 28 -->
-<!-- entete-page: 318 COUR DES COMPTES -->
 
 Enfin, dans le cas du crédit ou de la réduction d’impôt sur le revenu au titre des emplois à domicile, on constate que 3,7 millions de foyers fiscaux ont déclaré en 2011 les sommes qu’ils avaient engagées à ce titre l’année précédente pour un montant total de 3,2 Md€. Or,  parmi eux, seulement 121 000 foyers comportaient une personne handicapée, soit moins de 3,3 % de l’ensemble des bénéficiaires potentiels de la mesure.
 
@@ -606,7 +579,6 @@ Les différents responsables des programmes (11 au total) auxquels sont rattach�
 La direction générale de la cohésion sociale (DGCS) du ministère chargé des affaires sociales explique cette situation par le fait qu’il n’existe pas de volet fiscal mis au point en accompagnement de la politique du handicap, comme c’est le cas pour beaucoup d’autres domaines : logement, recherche, agriculture, créations d’entreprise notamment. En outre, compte tenu de la nature de ces dépenses fiscales, les mesures fiscales portant sur le handicap n'ont pas réellement besoin d'être défendues par le responsable de programme, les parlementaires se chargeant  souvent seuls de leur promotion.
 
 <!-- p. 29 -->
-<!-- entete-page: LA FISCALITÉ LIÉE AU HANDICAP : UN EMPILEMENT DE MESURES SANS COHÉRENCE 319 -->
 
 Le rapporteur spécial de la commission des finances de l’Assemblée nationale pour la mission Solidarité, insertion et égalité des chances a ainsi écrit, à l’occasion de l’examen du projet de loi de finances 2013 : « (…) les dépenses fiscales, malgré le rôle majeur qu'elles jouent dans les politiques publiques des différents programmes, ne sont guère prises en compte par le ministère, qui indique que « les dépenses fiscales ne sont pas à ce jour corrélées au processus de budgétisation des dépenses des programmes ». Dans le cadre des multiples conférences qui rythment celui-ci, entre les responsables de programme et la direction du budget, ce type de sujet est rarement évoqué. »
 
@@ -619,7 +591,6 @@ Quels que soient les efforts déployés, une implication de la direction génér
 L’article 12 de la loi de programmation des finances publiques du 9 février 2009 a posé pour obligation nouvelle au gouvernement de présenter au Parlement une évaluation de l’efficacité et du coût de toute nouvelle dépense fiscale ou niche sociale dans les trois ans qui suivent son entrée en vigueur. Le législateur a également prévu une évaluation de même nature pour toutes les mesures dérogatoires préexistantes.
 
 <!-- p. 30 -->
-<!-- entete-page: 320 COUR DES COMPTES -->
 
 C’est avec cet objectif qu’a été mis en place, en avril 2010, le comité d’évaluation sur les dépenses fiscales et les niches sociales. Sur les 37 dépenses fiscales recensées par les rapporteurs de la Cour et intéressant les personnes handicapées, 30 ont fait l’objet d'une notation : dix ont été jugées inefficaces, quinze efficaces mais non efficientes, et enfin cinq seulement sont été estimées à la fois efficientes et adaptées à l’objectif recherché.
 
@@ -630,7 +601,6 @@ Dans une lettre du 1er octobre 2012, le ministre chargé du budget a demandé au
 La loi de programmation des finances publiques pour 2012-2017 a reconduit le processus d’évaluation des dépenses fiscales et niches sociales, qui devront être évaluées par cinquième chaque année. Selon la direction du budget, ces évaluations devront être conduites par les responsables de programme. La direction générale de la cohésion sociale (DGCS)  a indiqué qu’aucune mesure n’avait encore été prise pour mettre en place un tel dispositif, pour ce qui relève du handicap. Plus globalement, à l’exception du pilotage de l’allocation aux adultes handicapés, l’évaluation de la politique en direction des personnes handicapées n’a pas non plus été inscrite au programme de la modernisation de l’action publique.
 
 <!-- p. 31 -->
-<!-- entete-page: LA FISCALITÉ LIÉE AU HANDICAP : UN EMPILEMENT DE MESURES SANS COHÉRENCE 321 -->
 
 ### __________ CONCLUSION ET RECOMMANDATIONS _________
 
@@ -647,7 +617,6 @@ Le présent constat la conduit à les renouveler et à ajouter les recommandatio
 \1. mieux appréhender le nombre et la situation des personnes handicapées, notamment en améliorant la connaissance de leurs revenus par les enquêtes de l'INSEE et de la direction de la recherche, des études, de l'évaluation et des statistiques – du ministère chargé des affaires sociales ;
 
 <!-- p. 32 -->
-<!-- entete-page: 322 COUR DES COMPTES -->
 
 \2.  rationaliser la présentation des dépenses fiscales participant à la politique en faveur des personnes handicapées, notamment par leur regroupement au sein du programme 157 et une meilleure articulation de leur présentation avec celles des dépenses budgétaires relevant de la même politique ; 3.  fiabiliser et compléter les estimations existantes de façon à mesurer l'impact global des mesures fiscales, tant en termes de bénéficiaires que de coût ; 4.  actualiser périodiquement  les listes de matériels concernés (appareillages, équipements du logement, etc.) selon les évolutions techniques ; 5.  procéder à un réexamen d'ensemble des mesures fiscales et sociales dans le but d'améliorer leur articulation - suppression des doublons, incohérences et complexités inutiles ; renforcement des complémentarités ;  prise en compte des effets sur les disparités de revenus entre personnes handicapées, en révisant en priorité :
 
@@ -686,7 +655,6 @@ patrimoine.
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 324 COUR DES COMPTES -->
 
 RÉPONSE COMMUNE DU MINISTRE DE L’ÉCONOMIE ET DES FINANCES ET DU MINISTRE DÉLÉGUÉ AUPRÈS DU MINISTRE DE L’ÉCONOMIE ET DES FINANCES, CHARGÉ DU
 
@@ -703,7 +671,6 @@ Toutefois, une démarche de rationalisation de la structure des dépenses fiscal
 De manière générale, nous partageons le souci de la Cour d'améliorer la sincérité des documents budgétaires, notamment en améliorant l’identification des bénéficiaires et l’estimation des coûts se rapportant aux dépenses fiscales étudiées.
 
 <!-- p. 35 -->
-<!-- entete-page: LA FISCALITÉ LIÉE AU HANDICAP : UN EMPILEMENT DE MESURES SANS COHÉRENCE 325 -->
 
 Par ailleurs, s'agissant des recommandations sur l'actualisation périodique de la liste des matériels concernés par certaines dépenses fiscales, notamment le taux réduit de TVA pour l'appareillage des personnes handicapées, il conviendrait d'appréhender cette question en étudiant l'articulation de ces dispositifs avec d'autres prestations, en particulier la prestation de compensation du handicap (PCH), comme cela est d'ailleurs recommandé plus généralement par la Cour (« révision des mesures portant sur compensation du handicap »).
 
@@ -714,7 +681,6 @@ A ce titre, nous insistons sur le caractère novateur de la mise en œuvre de co
 Ces conférences fiscales, qui seront poursuivies et amplifiées dans le cadre de la préparation du prochain budget pluriannuel, seront l'occasion d'aborder l'absence d'articulation entre certains dispositifs, pouvant renforcer des inégalités de traitement entre contribuables en situation de handicap et d'en tirer les conséquences pour y remédier.
 
 <!-- p. 36 -->
-<!-- entete-page: 326 COUR DES COMPTES -->
 
 RÉPONSE DE LA MINISTRE DES AFFAIRES SOCIALES ET DE LA
 
@@ -729,12 +695,10 @@ En effet, la publication du décret n° 2011-974 du 16 août 2011 relatif à l'a
 Il reste que je suis particulièrement sensible à la démonstration de la Cour des comptes relative aux difficultés d’articulation entre les dispositifs fiscaux et d’exonérations sociales et les allocations sociales qui sont déployées dans le champ de la politique du handicap. L’année 2014, en lien avec le chantier de remise à plat de la fiscalité souhaité par le gouvernement, pourra être l’occasion de repenser une meilleure articulation, que ce soit en termes de finalités ou en termes juridiques, entre les dispositifs d’exonérations fiscales et sociales et les politiques d’action sociale auxquelles ils sont rattachés.
 
 <!-- p. 37 -->
-<!-- entete-page: LA FISCALITÉ LIÉE AU HANDICAP : UN EMPILEMENT DE MESURES SANS COHÉRENCE 327 -->
 
 Pour conclure, il ne peut qu’être souscrit aux recommandations de la Cour et plus particulièrement à la première d’entre elles relative aux études à faire diligenter par l’Insee et la Drees qui permettrait d’obtenir une vision globale et complète de l’effort de la Nation en direction de la politique du handicap. Elle permettrait aussi de mieux cibler a priori l’impact et les bénéficiaires potentiels des mesures fiscales que le Gouvernement entend proposer.
 
 <!-- p. 38 -->
-<!-- entete-page: 328 COUR DES COMPTES -->
 
 ### RÉPONSE DU PRÉSIDENT DE L’ASSEMBLÉE DES
 
@@ -747,7 +711,6 @@ En effet, comme vous le soulignez, la multiplicité d’interventions des acteur
 Par ailleurs, et plus précisément s’agissant de l’allocation relative aux adultes handicapés, je tenais à souligner l’action conjointe menée actuellement par l’Inspection Générale des Affaires Sociales (IGAS) et le Secrétariat général de la modernisation de l’action publique afin d’améliorer le pilotage de cette dernière, notamment concernant les disparités territoriales dans les taux et les procédures d’attribution de cette prestation que vous mentionnez.
 
 <!-- p. 39 -->
-<!-- entete-page: LA FISCALITÉ LIÉE AU HANDICAP : UN EMPILEMENT DE MESURES SANS COHÉRENCE 329 -->
 
 RÉPONSE DU PRÉSIDENT DE L’ASSOCIATION DES PARALYSÉS
 
@@ -772,7 +735,6 @@ Or, ces dispositifs répondent, tous, à des conditions de ressources différent
 Tous ces dispositifs reposent sur une entrée « médicalisée » qui n’est pas appréciée de la même façon selon les régimes juridiques applicables (guide barème de 1993 et système de taux d’incapacité pour l’allocation aux adultes handicapés, absence de barème d’évaluation pour l’invalidité).
 
 <!-- p. 40 -->
-<!-- entete-page: 330 COUR DES COMPTES -->
 
 Chaque dispositif est gouverné par ses propres règles sur le plan socio fiscal.
 
@@ -793,7 +755,6 @@ Aussi, afin d’assurer à ce système une plus grande cohérence et permettre q
 - que les réductions d’impôt (pour l’emploi d’un salarié à domicile, les primes des contrats « rente survie » et contrat « d’épargne handicap » et les dépenses afférentes à la dépendance pour les personnes hébergées dans certains établissements) soient désormais des crédits d’impôts afin que les foyers fiscaux à faible revenu imposable puissent en bénéficier ;
 
 <!-- p. 41 -->
-<!-- entete-page: LA FISCALITÉ LIÉE AU HANDICAP : UN EMPILEMENT DE MESURES SANS COHÉRENCE 331 -->
 
 - que la liste des matériels concernés par le crédit d’impôt relatif à l’acquisition d’équipements spécialement conçus pour les personnes âgées ou handicapées soit régulièrement actualisée.
 
@@ -804,7 +765,6 @@ Il est écrit « Enfin, la question peut être posée du bénéfice final du tau
 Il est indiqué, page suivante, « pour des raisons non explicitées, les pensions civiles d’invalidité sont les seules à être imposables ». o S’il est vrai effectivement que la pension civile d’invalidité versée dans la fonction publique est imposable, c’est également le cas, en principe et en vertu de l’article 79 du code général des impôts, de la pension d’invalidité servie par le régime général. Par exception, si la pension d'invalidité servie au titre de l'assurance invalidité par le régime général de sécurité sociale est d’un montant inférieur à celui de l'allocation aux vieux travailleurs salariés et si les ressources de l'intéressé ne dépassent pas le plafond prévu pour l'attribution de cette allocation, la pension ne sera pas soumise à l'impôt.
 
 <!-- p. 42 -->
-<!-- entete-page: 332 COUR DES COMPTES -->
 
 RÉPONSE DU PRÉSIDENT DE LA FÉDÉRATION DES AVEUGLES
 
@@ -821,12 +781,10 @@ Toutefois, je puis faire les observations suivantes :
 - Enfin, je tiens cependant à signaler que le handicap reste encore dans notre pays synonyme de graves désavantages en matière économique et sociale. C’est ainsi qu’actuellement, 50 % des personnes aveugles se trouvent sans emploi, chiffre évidemment très sensiblement supérieur à la moyenne nationale. Les diverses mesures sociales et fiscales se sont attachées au fil des ans à compenser ce désavantage, et c’est ce qui produit le phénomène d’empilement si souvent signalé dans le projet de rapport.
 
 <!-- p. 43 -->
-<!-- entete-page: LA FISCALITÉ LIÉE AU HANDICAP : UN EMPILEMENT DE MESURES SANS COHÉRENCE 333 -->
 
 Ainsi, si l’on aborde la question du matériel, on peut comprendre que les pouvoirs publics souhaitent compenser par diverses mesures le caractère extrêmement coûteux de celui-ci. Prenons l’exemple d’une embosseuse braille de base (imprimante) : son coût est actuellement de l’ordre de 3 500 euros alors que celui d’une imprimante de base pour tout un chacun est de l’ordre de 50 euros. Si une personne aveugle achète pour ses besoins personnels ce type de matériel, elle absorbera pratiquement en une seule fois le forfait aide technique prévu dans le cadre de la PCH et n’aura pratiquement plus de droits de tirage sur cette prestation durant 3 ans. Elle ne pourra donc pas par exemple pourvoir au remplacement de sa plage tactile braille dont le modèle de base coûte 2000 euros, ou sur le remplacement du logiciel JAWS de reconnaissance de caractères, qui coûte 1680 euros. Ces tarifs extrêmement élevés peuvent expliquer que l’on est tout à la fois tenté d’agir au travers de l’attribution de prestations mais aussi sur l’application de taux de TVA réduits voire nuls. En conséquence, il me semble qu’un large débat réunissant des acteurs du monde du handicap disposant de réelles compétences dans les domaines des politiques sociales et fiscales devraient être initié afin d’aboutir à une simplification des dispositifs existant visant tout à la fois à rendre plus lisible l’ensemble de la politique appliquée aux personnes handicapées et à en réduire les inégalités.
 
 <!-- p. 44 -->
-<!-- entete-page: 334 COUR DES COMPTES -->
 
 RÉPONSE DE LA PRÉSIDENTE DE L’UNION NATIONALE DES ASSOCIATIONS DE PARENTS DE PERSONNES HANDICAPÉES
 
@@ -845,7 +803,6 @@ S’agissant de la recommandation visant à procéder à un réexamen d’ensemb
 A ce sujet, il nous semble que cette présentation met en avant la notion de doublons et de superposition entre les dispositifs sociaux et fiscaux sans suffisamment relever les limites des prestations visant, notamment, à assurer la compensation des conséquences du handicap. Or, les réponses mises en place par la réforme de 2005 sont malheureusement loin d’assurer la couverture totale des besoins liée à cette compensation. Aussi et comme évoqué d’ailleurs par cette étude, il nous semble primordial d’étudier et d’assurer les complémentarités entre les mécanismes existants.
 
 <!-- p. 45 -->
-<!-- entete-page: LA FISCALITÉ LIÉE AU HANDICAP : UN EMPILEMENT DE MESURES SANS COHÉRENCE 335 -->
 
 Deux remarques pour finir : nous sommes interpellés par la recommandation tendant à la révision des mesures relatives à l’accessibilité et la transmission du patrimoine, alors que ces sujets ne sont quasiment pas abordés en amont, dans le corps du projet. Aussi, nous souhaiterions comprendre plus précisément en quoi consisterait une telle révision.
 

@@ -86,7 +86,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2006 TABLEAU D’ÉQUILIBRE Monnaies et médailles Budget annexe 7 -->
 
 ## TABLEAU D’ÉQUILIBRE
 
@@ -124,7 +123,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Monnaies et médailles Budget annexe RECETTES CONSTATÉES PLR 2006 -->
 
 ## RECETTES CONSTATÉES
 
@@ -172,7 +170,6 @@ Totaux recettes nettes y.c. FDC et ADP 105 684 614 107 022 435 +1 337 821 Prése
 Le chiffre d’affaires global a été de 88,7 M€. Les produits liés aux activités régaliennes se sont élevés à 36,1 M€ (38 M€ prévus), soit 41 % du total des recettes, tandis que le chiffre d’affaires commercial a atteint 52,2 M€ (44,3 prévus), soit 59 % du total des recettes. Le produit des activités concurrentielles représente, en 2006, un pourcentage proche de celui qu’assuraient traditionnellement les activités régaliennes avant 2002. Les chiffres d’affaires des trois composantes des activités commerciales sont, à l’exception du secteur des médailles, largement supérieurs aux prévisions, à hauteur de :
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2006 RECETTES CONSTATÉES Monnaies et médailles Budget annexe 9 -->
 
 - 8,9 M€ d’excédents de recettes pour les monnaies étrangères, conséquence d’une politique volontariste de démarchage systématique auprès des banques centrales. En 2006, La Monnaie de Paris a poursuivi l’exécution des contrats passés avec la BCEAO, le Yémen, obtenu des commandes de clients traditionnels tels que l’Arabie Saoudite, mais aussi de nouveaux clients tels que Malte, la Géorgie, la Lettonie et l’Uruguay ;
 
@@ -213,12 +210,10 @@ En dépit de ses excellents résultats commerciaux et de la permanence de ses ef
 - au coût des mouvements sociaux intervenus notamment en fin d’année et évalué à 3,5 M€.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Monnaies et médailles Budget annexe RECETTES CONSTATÉES PLR 2006 -->
 
 Il est à noter par ailleurs que l’évolution des cours de métaux observée en 2006, les perspectives de résorption des pièces de 2 et 1 € ainsi que la refonte prévue en 2007 de l’intégralité du stock de flans de 50 centimes d’euros aux fins de frapper des pièces de 5 et 10 francs C.F.A. commandées par la BEAC permettent la reprise d’une provision pour dépréciation des stocks constituée en 2005.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2006 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Monnaies et médailles Budget annexe 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -244,7 +239,6 @@ Il est à noter par ailleurs que l’évolution des cours de métaux observée e
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Monnaies et médailles Budget annexe RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2006 -->
 
 ## RÉCAPITULATION DES CRÉDITS PAR SECTION ET PROGRAMME
 
@@ -269,7 +263,6 @@ Il est à noter par ailleurs que l’évolution des cours de métaux observée e
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2006 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Monnaies et médailles Budget annexe 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -294,7 +287,6 @@ Il est à noter par ailleurs que l’évolution des cours de métaux observée e
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Monnaies et médailles Budget annexe RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2006 -->
 
 ## PRÉSENTATION DES CRÉDITS CONSOMMÉS SELON LA NOMENCLATURE COMPTABLE
 
@@ -332,7 +324,6 @@ Il est à noter par ailleurs que l’évolution des cours de métaux observée e
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2006 Activités régaliennes Programme n° 631 17 -->
 
 ## PROGRAMME 631
 
@@ -347,7 +338,6 @@ Il est à noter par ailleurs que l’évolution des cours de métaux observée e
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Activités régaliennes Programme n° 631 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 # BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -366,12 +356,10 @@ Le programme « Activités régaliennes » de la mission « Monnaies et médaill
 - la volonté d’optimiser les coûts de production et l’utilisation des deniers publics fonde les objectifs n°2 (améliorer la gestion de la production) et 4 (accroître la productivité).
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2006 RAPPORT ANNUEL DE PERFORMANCES Programme n° 631 Activités régaliennes 19 -->
 
 Au cours de l’année 2006, des résultats significatifs ont été atteints dans la mise en œuvre de cette stratégie. En matière d’amélioration de la gestion de la production, il importe d’observer que, fixé à 818 millions de pièces, le programme de frappe des monnaies métalliques en euros pour la métropole et les départements d’Outre Mer a été exécuté conformément aux prévisions avec la délivrance effective de 818 459 800 pièces. Par ailleurs, les achats de flans ont fait l’objet de la passation de plusieurs marchés qui ont donné toute satisfaction en termes d’approvisionnement et qui ont permis d’assurer la qualité des prestations délivrées. A l’identique, les commandes passées par l’I.E.O.M. pour la frappe des monnaies métalliques pour les autres collectivités d’Outre Mer ont été intégralement exécutées et 9 550 000 pièces ont été délivrées. En outre, dans le cadre de l’organisation de prestations de services liées à l’activité monétaire dans le souci de la qualité des prestations rendues, La Monnaie a poursuivi le retraitement et le reconditionnement des sachets premiers euros confectionnés dans le cadre de l’introduction de l’euro : 85 % des kits ont été ouverts et 78 % des pièces récupérées ont été triées et reconditionnées. Dans le domaine de la lutte contre la contrefaçon, le Centre National d’Analyse des Pièces français a, en 2006, analysé et enregistré dans la base de données européennes environ 23 000 pièces en euro contrefaites (50 centimes, 1 et 2 euros), trouvées en circulation en France principalement lors des opérations de tri automatique effectuées par les centres travaillant avec la Banque de France. Ce chiffre représente plus du double de celui correspondant à l’année 2005 (10 000). Parallèlement, le CNAP assure la formation des agents de la Banque de France chargés d’auditer les centres de tri. Pour 2006, le chiffre correspond, en France, à environ 14 % (10 % en 2005) de la quantité totale de contrefaçons trouvées en circulation dans l’Union européenne et en dehors de celle-ci : 163 822 en 2006 comparé à 100 491 contrefaçons en 2005 (chiffre officiel communiqué par l’Office de Lutte Anti-Fraude (O.L.A.F.) et le Centre Technique et Scientifique Européen situé à Pessac). Par ailleurs, une coopération appropriée, initiée par l’OLAF et le CTSE, a été développée durant l’année 2006 avec l’industrie des validateurs de pièces. Y collaborent également étroitement le C.N.A.P. français, ainsi que les autorités policières, Europol et Interpol. S’agissant de l’objectif régalien de conservation des collections du Musée et de présentation au public, il convient de noter que des monnaies remarquables (dont un des premiers  statères d’or de la population gauloise des parisii et un parisis d’or de Philippe VI) ainsi qu’un fonds autographe provenant d’un des principaux graveurs généraux du 19ème siècle (Barre) ont été acquis alors qu’un don généreux d’un particulier a permis d’accroître le patrimoine de machines anciennes de La Monnaie de Paris. S’agissant de la démarche de valorisation des prestations délivrées par la direction, les travaux de rénovation et d’extension du Musée entrepris en 2006 s’inscrivent dans la perspective volontariste d’optimiser la présentation des collections historiques de La Monnaie au public. Cet objectif se double d’une volonté d’optimiser la gestion du patrimoine de l’Etat et dans ce cadre, la poursuite de la politique de location des salons de l’Hôtel du Quai de Conti a permis, au-delà de la recette (233 K€) de mettre en valeur La Monnaie de Paris au travers de manifestations organisées par des organismes institutionnels (couturiers, parfumeurs, sociétés bancaires, etc). A l’identique, la gestion du patrimoine et entretien de l’Hôtel de La Monnaie a été valorisée. D’importantes réalisations ont ainsi été menées en matière d’investissement pour développer et faire mieux connaître le Musée de La Monnaie. Enfin, dans la perspective du changement de statut, un effort important a été également consenti dans le cadre de l’entretien courant de l’Hôtel du Quai de Conti (agencement d’ateliers et de bureaux, consolidation de structures portantes, interventions sur les toitures, etc).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Activités régaliennes Programme n° 631 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 ## RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -392,7 +380,6 @@ Au cours de l’année 2006, des résultats significatifs ont été atteints dan
 - INDICATEUR 4.1 : Chiffre d’affaires/effectifs
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 631 Activités régaliennes 21 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -422,7 +409,6 @@ Au cours de l’année 2006, des résultats significatifs ont été atteints dan
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Activités régaliennes Programme n° 631 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- tableau id=p022-t280 pages=22 -->
 - **Titre** : 2006 / CRÉDITS DE PAIEMENT
@@ -448,7 +434,6 @@ Au cours de l’année 2006, des résultats significatifs ont été atteints dan
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 631 Activités régaliennes 23 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
@@ -483,7 +468,6 @@ Au cours de l’année 2006, des résultats significatifs ont été atteints dan
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Activités régaliennes Programme n° 631 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## PRÉSENTATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
@@ -519,7 +503,6 @@ Au cours de l’année 2006, des résultats significatifs ont été atteints dan
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 631 Activités régaliennes 25 -->
 
 <!-- tableau id=p025-t237 pages=25 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -532,7 +515,6 @@ Au cours de l’année 2006, des résultats significatifs ont été atteints dan
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Activités régaliennes Programme n° 631 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -545,7 +527,6 @@ Au cours de l’année 2006, des résultats significatifs ont été atteints dan
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 631 Activités régaliennes 27 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -584,7 +565,6 @@ Action n°07 (2,27%)
 Action n°08 (8,79%)
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Activités régaliennes Programme n° 631 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -607,7 +587,6 @@ ACTION n° 07 : Conservation des collections du musée et présentations au publ
 ACTION n° 08 : Gestion du patrimoine et entretien de l’Hôtel de la monnaie
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 631 Activités régaliennes 29 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -639,7 +618,6 @@ Les programmes annuels des pièces Euros ont été délivrés avant la fin des a
 Commentaires techniques : 1 Calcul : nombre de coupures d’euros produites non délivrées mais conditionnées, rapporté au nombre de coupures d’euros commandées. 2 Unité : % 3 Source : Monnaie de Paris, outil G.P.A.O
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Activités régaliennes Programme n° 631 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 ## ANALYSE DES RÉSULTATS
 
@@ -672,14 +650,12 @@ En 2006, le CNAP français a analysé et enregistré dans la base de données eu
 Commentaires techniques : Calculé avec les valeurs suivantes : 2004 21 708 024 / 192,5 2005 28 777 244 / 181 2006 32 695 012 / 124,2 Précisions méthodologiques : Calcul : chiffre d’affaires généré par la frappe de monnaies métalliques en euros destinées à la métropole et aux départements d’outre-mer rapporté aux effectifs (ETP) nécessaires à la réalisation de cette action. Unité : K€ par ETP Source : Monnaie de Paris, comptabilité analytique.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 631 Activités régaliennes 31 -->
 
 ## ANALYSE DES RÉSULTATS
 
 Ce ratio est fortement influencé par le plan de charge et la répartition entre monnaies Euro et monnaies étrangères voire par la composition métallique des pièces produites. La baisse des effectifs employés pour l’activité monnaies métalliques en euros conjuguée à l’augmentation de chiffre d’affaires sur cette même activité explique le doublement du résultat de ce rapport.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Activités régaliennes Programme n° 631 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p032-t127 pages=32 -->
 - **Titre** : JUSTIFICATION AU PREMIER EURO
@@ -709,7 +685,6 @@ Il faut rappeler qu’en raison du caractère industriel et commercial de la Mon
 - 3 licenciements
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 631 Activités régaliennes 33 -->
 
 <!-- tableau id=p033-t150 pages=33 -->
 - **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
@@ -760,7 +735,6 @@ Toutes catégories confondues, 35 départs (au lieu de 6 dans le PAP) sont inter
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Activités régaliennes Programme n° 631 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 Toutes catégories confondues, aucune entrée n’est intervenue dans le programme 631 en 2006 alors que le PAP en prévoyait 6. Le solde entrées/sorties s’établit donc -35 ETP en 2006.
 
@@ -798,7 +772,6 @@ Les dépenses liées aux principales cotisations se sont élevées pour le progr
 - 388 230 € au titre de la cotisation employeur à la Caisse nationale d’allocations familiales, - 13 233 € au titre de la cotisation employeur au Fonds national d’aide au logement (FNAL), - 181 745 € au titre de la cotisation transport, - 1 167 832 € au titre de la cotisation de sécurité sociale, - 863 180 € au titre de la contribution employeur au compte d’affectation spéciale « pensions » et de l’allocation temporaire d’invalidité,
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 631 Activités régaliennes 35 -->
 
 Les cotisations au Fonds spécial de pension des ouvriers des établissements industriels de l’Etat (FSPOEIE) se sont élevées à 1 270 873 € (non compris la contribution de la Monnaie à l’équilibre du Fonds 5 017 000 € pour l’ensemble des 2 programmes).
 
@@ -811,7 +784,6 @@ Les prestations sociales et allocations diverses distribuées aux agents ont rep
 Consécutivement au départ, en 2006, des deux contrôleurs de gestion recrutés par la direction des Monnaies et médailles, les résultats déclinés dans le présent document répondent à une analyse budgétaire extraite du progiciel SIR-EPA (système d’information relationnel des établissements publics et administrations) et non pas aux résultats de la comptabilité analytique étant précisé qu’il existe une réelle difficulté d’appréhension des coûts au regard des 18 900 articles référencés dans le cadre des activités commerciales.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Activités régaliennes Programme n° 631 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p036-t170 pages=36 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -841,7 +813,6 @@ Consécutivement au départ, en 2006, des deux contrôleurs de gestion recrutés
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 631 Activités régaliennes 37 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -884,7 +855,6 @@ MONNAIES FRANCAISES COURANTES 2006
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Activités régaliennes Programme n° 631 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p038-t152 pages=38 -->
 - **Unité** : (en milliers de pièces)
@@ -930,7 +900,6 @@ Les achats de flans ont fait l’objet de la passation de plusieurs marchés qui
 Le chiffre d’affaires s’est élevé à 0,882 M€, en nette progression par rapport à 2005 (+ 60 %). Les commandes passées par l’I.E.O.M. ont été exécutées et 9 550 000 pièces ont été délivrées.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 631 Activités régaliennes 39 -->
 
 <!-- tableau id=p039-t147 pages=39 -->
 - **Titre** : ACTION n° 03 : Fabrication de flans utilisés pour la frappe de certaines monnaies
@@ -974,7 +943,6 @@ Le chiffre d’affaires s’est élevé à 0,882 M€, en nette progression par 
 Conformément aux accords passés avec la Direction Générale du Trésor et des Participations de l’Etat, La Monnaie a poursuivi le retraitement et le reconditionnement des sachets premiers euros confectionnés dans le cadre de l’introduction de l’euro : 85 % des kits ont été ouverts et 78 % des pièces récupérées ont été triées et reconditionnées. Ces opérations n’ont pas donné lieu à facturation sur 2006 dans la mesure où celle-ci est basée sur un nombre total de boîtes (et non pas de kits) entièrement traitées. Au terme de cette opération dont l’achèvement est prévu en 2007, 132 672 000 pièces auront été triées et reconditionnées.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Activités régaliennes Programme n° 631 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p040-t187 pages=40 -->
 - **Titre** : ACTION n° 05 : Lutte contre la contrefaçon
@@ -1004,7 +972,6 @@ Conformément aux accords passés avec la Direction Générale du Trésor et des
 En 2006, le Centre National d’Analyse des Pièces français a analysé et enregistré dans la base de données européennes environ 23 000 pièces en euro contrefaites (50 centimes, 1 et 2 euros), trouvées en circulation en France principalement lors des opérations de tri automatique effectuées par les centres travaillant avec la Banque de France. Ce chiffre représente plus du double de celui correspondant à l’année 2005 (10 000). Parallèlement, le CNAP assure la formation des agents de la Banque de France chargés d’auditer les centres de tri. Le chiffre 2006 correspond, en France, à environ 14 % (10 % en 2005) de la quantité totale de contrefaçons trouvées en circulation dans l’Union européenne et en dehors de celle-ci : 163 822 en 2006 comparé à 100 491 contrefaçons en 2005 (chiffre officiel communiqué par l’Office de Lutte Anti-Fraude (O.L.A.F.) et le Centre Technique et Scientifique Européen situé à Pessac (CSTE). La pièce en euro la plus contrefaite reste la pièce de 2 €, pour environ 80 % du total des contrefaçons en 2006. Les contrefaçons avec une face nationale allemande sont les plus diffusées ; toutes les autres faces nationales des pays de la zone euro sont également répertoriées. En 2006, une coopération appropriée, initiée par l’OLAF et le CTSE, a été développée avec l’industrie des validateurs de pièces. Y collaborent également étroitement le C.N.A.P. français, ainsi que les autorités policières, Europol et Interpol.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 631 Activités régaliennes 41 -->
 
 <!-- tableau id=p041-t147 pages=41 -->
 - **Titre** : ACTION n° 06 : Fabrication d’instruments de marque et de garantie
@@ -1053,7 +1020,6 @@ La réforme de la Garantie Française étant finalisée, une baisse sensible du 
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Activités régaliennes Programme n° 631 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1093,14 +1059,12 @@ D’importantes réalisations ont été menées en matière d’investissement p
 - la création de la salle des monnaies du monde qui propose au public toutes les pièces circulant dans plus de 110 pays différents, ce qui en fait la plus grande collection de ce type au monde. En Mai 2006, La Monnaie de Paris a accueilli la 24ème édition de la Conférence des quarante cinq monnayeurs du monde entier (Mint Directors Conference). Pour cette occasion a été créée cette salle où sont exposées toutes les monnaies courantes en circulation de par le monde collectées par le Coin Registration Office (C.R.O.) dont la responsabilité a été confiée à la France. Ce bureau d’enregistrement des pièces collecte les monnaies courantes en circulation dans le monde entier pour en recenser les caractéristiques techniques et pour faire éviter aux utilisateurs et aux opérateurs économiques des Etats des dysfonctionnements qu’entraînerait l’usage de pièces aux caractéristiques techniques identiques mais de valeurs faciales différentes. Cet espace récupéré sur une partie de l’atelier des frappes spéciales redimensionné a été inauguré par le Président Jacques Chirac le 4 février 2006 ;
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 631 Activités régaliennes 43 -->
 
 - le nouvel agencement de la bibliothèque historique ;
 
 - réaménagement d’une partie du sous-sol du Musée autrefois dédiée au classement des outils de frappe en une salle d’exposition permanente des machines et techniques. Dans la perspective du changement de statut, un effort important a été également consenti dans le cadre de l’entretien courant de l’Hôtel du Quai de Conti (agencement d’ateliers et de bureaux, consolidation de structures portantes, interventions sur les toitures, etc).
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2006 Activités commerciales Programme n° 632 45 -->
 
 ## PROGRAMME 632
 
@@ -1115,7 +1079,6 @@ D’importantes réalisations ont été menées en matière d’investissement p
 <!-- /sommaire -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Activités commerciales Programme n° 632 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 # BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1132,7 +1095,6 @@ Le programme « Activités commerciales » de la mission « Monnaies et médaill
 - la volonté d’optimiser les coûts de production et l’utilisation des deniers publics fonde les objectifs n°2 (améliorer la gestion de la production), 4 (améliorer le taux de marge sur les activités commerciales) et 5 (accroître la productivité). Dans ce cadre et conformément aux objectifs qu’elle s’est fixé en 2002, La Monnaie de Paris a poursuivi en 2006 le redéploiement du chiffre d’affaires vers des clients autres que l’Etat Français. C’est ainsi que le chiffre d’affaires commercial représente 59 % du total des recettes, un pourcentage proche de celui qu’assuraient traditionnellement les activités régaliennes avant 2002. Les objectifs assignés au programme ont ainsi pu être globalement atteints. L’amélioration de la qualité de production et du service rendus aux clients a ainsi permis d’augmenter le nombre de pièces de monnaies métalliques frappées pour le compte d’Etats étrangers et la Monnaie de Paris a frappé, en 2006, plus de pièces étrangères que d’euros français. Afin de respecter ses engagements et d’optimiser ses capacités de production, La Monnaie de Paris s’est par ailleurs dotée d’une presse verticale à haut rendement ainsi que d’une ligne de conditionnement supplémentaire. Par ailleurs, en matière de frappe de monnaies de collection françaises et étrangères, la politique d’assainissement du marché entreprise depuis 2004 par La Monnaie de Paris a porté ses fruits. C’est ainsi que le chiffre d’affaires des monnaies de collection françaises et étrangères a atteint 15 M€ pour une estimation fixée à 13 M€ en L.F.I et le mouvement devrait s’amplifier. Les établissements de Paris et de Pessac ont ainsi été dotés chacun d’une nouvelle presse monétaire de 360 tonnes dans la perspective d’une amélioration sensible du processus de fabrication. Si la frappe des jetons de casino a subi un net ralentissement, celle des jetons touristiques a fait l’objet d’un développement remarqué. Dans la perspective d’une plus grande maîtrise de la commercialisation des jetons touristiques, La Monnaie de Paris a fait réaliser des distributeurs. Le Musée d’Orsay et un certain nombre d’hôpitaux de l’A.P.-H.P., dans le cadre d’une convention passée avec la Fondation des Hôpitaux de Paris, en sont aujourd’hui équipés. Grâce à l’amélioration de la gestion de la production et de la politique clientèle, les secteurs des médailles, décorations et bijoux ont évolué favorablement en termes de chiffre d’affaires. Par ailleurs, les résultats 2006 de la fabrication d’instruments de marque et de garantie correspondent aux prévisions budgétaires étant précisé que ce secteur concerne essentiellement des clients étrangers traditionnels. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2006 RAPPORT ANNUEL DE PERFORMANCES Programme n° 632 Activités commerciales 47 -->
 
 ## OBJECTIF 1 : Améliorer la qualité de la production
 
@@ -1155,7 +1117,6 @@ Le programme « Activités commerciales » de la mission « Monnaies et médaill
 - INDICATEUR 5.1 : Chiffre d’affaires/effectif
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Activités commerciales Programme n° 632 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1183,7 +1144,6 @@ Le programme « Activités commerciales » de la mission « Monnaies et médaill
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 632 Activités commerciales 49 -->
 
 <!-- tableau id=p049-t280 pages=49 -->
 - **Titre** : 2006 / CRÉDITS DE PAIEMENT
@@ -1207,7 +1167,6 @@ Le programme « Activités commerciales » de la mission « Monnaies et médaill
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Activités commerciales Programme n° 632 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
@@ -1238,7 +1197,6 @@ Le programme « Activités commerciales » de la mission « Monnaies et médaill
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 632 Activités commerciales 51 -->
 
 ## PRÉSENTATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
@@ -1274,7 +1232,6 @@ Le programme « Activités commerciales » de la mission « Monnaies et médaill
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Activités commerciales Programme n° 632 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- tableau id=p052-t237 pages=52 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -1287,7 +1244,6 @@ Le programme « Activités commerciales » de la mission « Monnaies et médaill
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 632 Activités commerciales 53 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1317,7 +1273,6 @@ Action n°04 (34,60%)
 Action n°05 (0,77%)
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Activités commerciales Programme n° 632 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -1334,7 +1289,6 @@ ACTION n° 04 : Fabrication de médailles, décorations, bronzes d’art, bijoux
 ACTION n° 05 : Fabrication d’instruments de marque et de garantie
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 632 Activités commerciales 55 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1369,7 +1323,6 @@ Le retard dans le délai de production des monnaies métalliques livrées pour l
 Commentaires techniques :
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Activités commerciales Programme n° 632 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 Calcul  du premier sous-indicateur : nombre de coupures de monnaies métalliques pour le compte d’états étrangers produites non délivrées, rapporté au nombre de coupures de monnaies métalliques pour le compte d’états étrangers commandées. Calcul  du second sous-indicateur : valeur du stock de monnaies de collection françaises et étrangères produites non vendues, rapportées à la valeur du carnet de commandes de monnaies de collection françaises et étrangères. Unité : % Source : Monnaie de Paris, outil G.P.A.O ANALYSE DES RÉSULTATS
 
@@ -1399,7 +1352,6 @@ Commentaires techniques :
 Calcul : Nombre de retours constatés (moyenne mensuelle) concernant les monnaies de collection françaises et étrangères. Unité : Nombre de retours Source : Monnaie de Paris, outil G.P.A.O.et outil commercial
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 632 Activités commerciales 57 -->
 
 ## ANALYSE DES RÉSULTATS
 
@@ -1418,7 +1370,6 @@ Commentaires techniques : Calcul : montant de la marge nette dégagée rapporté
 Le départ des contrôleurs de gestion senior et junior en cours d’année 2006 a entraîné un retard dans la mise en place d’une comptabilité analytique qui devrait permettre l’obtention d’indicateurs pertinents. Les mouvements sociaux à la veille du changement de statut ont par ailleurs profondément obéré les estimations prévisionnelles.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Activités commerciales Programme n° 632 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 ## OBJECTIF n° 5 : Accroître la productivité (du point de vue du contribuable)
 
@@ -1435,7 +1386,6 @@ Commentaires techniques : Calculé avec les valeurs suivantes : 2005 11 673 644 
 Le niveau de ce taux dépend principalement de la capacité de la Monnaie de Paris à ajuster le niveau des effectifs à celui des ventes de monnaies de collection. En 2005, le chiffre d’affaires des monnaies de collection s’est effondré pour remonter de plus de 28% en 2006 tandis que l’effectif dédié s’adapte toujours avec un léger temps de retard : -10% entre 2006 et 2005 soit un ETP moyen de 145 pour l’année 2006.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 632 Activités commerciales 59 -->
 
 <!-- tableau id=p059-t127 pages=59 -->
 - **Titre** : JUSTIFICATION AU PREMIER EURO
@@ -1478,7 +1428,6 @@ Il faut rappeler qu’en raison du caractère industriel et commercial de la Mon
 La structure des emplois du programme se caractérise ainsi par une prédominance des agents de catégorie C (les ouvriers de la Monnaie représentent 76,5% de l’effectif).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Activités commerciales Programme n° 632 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 Pour l’année 2006, les flux d’effectifs sont retracés dans les tableaux ci-après. Dans le PAP 2006, ces variations étaient  renseignées en effectifs physiques. Cette même unité est retenue pour la présentation du RAP 2006. LES SORTIES REALISEES EN 2006
 
@@ -1509,7 +1458,6 @@ Toutes catégories confondues, 6 entrées sont intervenues en 2006 dont 1 en cat
 - 5 ouvriers de catégorie C ont été transférés (répartition analytique) en provenance du programme 631 « Activités régaliennes » Le solde entrées/sorties s’établit donc à - 8 en 2006.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 632 Activités commerciales 61 -->
 
 ## ÉLÉMENTS SALARIAUX
 
@@ -1544,7 +1492,6 @@ Les dépenses liées aux principales cotisations se sont élevées pour le progr
 - 1 167 832 € au titre de la cotisation de sécurité sociale, - 1 176 125 € au titre de la contribution employeur au compte d’affectation spéciale « pensions » et de l’allocation temporaire d’invalidité,
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Activités commerciales Programme n° 632 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 Les cotisations au Fonds spécial de pension des ouvriers des établissements industriels de l’Etat (FSPOEIE) se sont élevées à 1 744 246 € (non compris la contribution de la Monnaie à l’équilibre du Fonds 5 017 000 € pour l’ensemble des 2 programmes).
 
@@ -1557,7 +1504,6 @@ Les prestations sociales et allocations diverses distribuées aux agents ont rep
 Conformément aux objectifs qu’elle s’est fixée en 2002, la Monnaie de Paris a poursuivi en 2006 le redéploiement du chiffre d’affaires vers des clients autres que l’Etat Français. C’est ainsi que le chiffre d’affaires commercial représente 59% du total des recettes, un pourcentage proche de celui qu’assuraient traditionnellement les activités régaliennes avant 2002.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 632 Activités commerciales 63 -->
 
 ## SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
@@ -1620,7 +1566,6 @@ sur 2007
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Activités commerciales Programme n° 632 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -1659,7 +1604,6 @@ La majeure partie des pièces frappées et délivrées a concerné l’exécutio
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 632 Activités commerciales 65 -->
 
 <!-- tableau id=p065-t175 pages=65 -->
 - **Titre** : VENTILATION DES EFFECTIFS
@@ -1699,7 +1643,6 @@ La politique d’assainissement du marché entreprise depuis 2004 par La Monnaie
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Activités commerciales Programme n° 632 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1733,7 +1676,6 @@ Si la frappe des jetons de casino a subi un net ralentissement, celle des jetons
 Malgré un chiffre d’affaires inférieur aux estimations arrêtées en L.F.I. (15,3 M€ pour 17 M€ inscrits), les résultats demeurent satisfaisants dans la mesure où la vente des produits dégageant de la marge a été volontairement privilégiée. Les secteurs des médailles, décorations et bijoux ont évolué favorablement en termes de chiffre d’affaires. Le total des délivrances de médailles s’est élevé à 174 775 unités, soit + 24 % par rapport à 2005. L’activité de la fonderie d’art a été réduite. En revanche, le temps fort de l’année a été la réalisation d’une des plus grosses pièces jamais fondues par l’atelier : un buste de Baluze de près de 70 centimètres de hauteur.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 632 Activités commerciales 67 -->
 
 <!-- tableau id=p067-t147 pages=67 -->
 - **Titre** : ACTION n° 05 : Fabrication d’instruments de marque et de garantie

@@ -30,7 +30,6 @@ errata: []
 # 2017
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Mission Crédits non répartis
 
@@ -39,7 +38,6 @@ errata: []
 ##### Programme 552 - Dépenses accidentelles et imprévisibles
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION CRÉDITS NON RÉPARTIS 3 -->
 
 ## Synthèse
 
@@ -52,7 +50,6 @@ Les crédits destinés aux prises à bail urgentes de l’administration sont de
 En 2017, les crédits de paiement pour dépenses imprévisibles prévus en LFI et exécutés s’inscrivent dans une tendance générale à la baisse depuis 2006. En 2018, la loi de finances rehausse nettement le niveau des crédits, qui passent de 24 à 124 M€, afin de constituer une réserve dans le cadre de la diminution du taux de la réserve des autres missions du budget (de 8 à 3 %).
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 Les dépenses au profit des services de renseignement avaient diminué de 2015 à 2016 corrélativement à une hausse de leurs fonds spéciaux dans la mission Direction de l’action du gouvernement, ce qui pouvait traduire une meilleure budgétisation. En 2017, ces dépenses issues de la mission crédits non répartis ont augmenté alors que les fonds spéciaux de la mission Direction de l’action du gouvernement sont restés stables. Cela traduit une budgétisation moins exacte et un cumul des dépenses au profit des services spécialisés de renseignement plus élevé en 2017. En outre les décrets répartissant des crédits au profit des fonds spéciaux ne sont pas publiés, ce qui n’est pas conforme à l’article 56 de la LOLF qui établissait pourtant un nouveau régime juridique sur ce point à partir de 2006.
 
@@ -69,7 +66,6 @@ Le recours à la mission Crédits non répartis pour ce programme, au titre des 
 En 2017, aucune AE n’a été consommée sur l’enveloppe prudentielle de 300 M€ reconduite depuis 2012. Cette enveloppe n’a jamais été consommée au-delà de 109 M€ sur une année. Une année sur deux elle n’est pas consommée. Une budgétisation mieux proportionnée serait souhaitable. Elle serait en outre davantage responsabilisante au regard de la nécessité d’inscrire les opérations immobilières dans le droit commun de la gestion de l’immobilier de l’État. La direction du budget souhaite néanmoins conserver une marge prudentielle élevée, sans pour autant pouvoir justifier le niveau retenu.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION CRÉDITS NON RÉPARTIS 5 -->
 
 ##### Recommandations au titre de la gestion 2017
 
@@ -78,7 +74,6 @@ En 2017, aucune AE n’a été consommée sur l’enveloppe prudentielle de 300 
 \2. Réduire le niveau des AE pour les prises à bail à un montant proche du maximum exécuté au cours des cinq derniers exercices (recommandation 2016 renouvelée).
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ## Sommaire
 
@@ -95,7 +90,6 @@ Introduction ...................................................................
 ###### 3.1 Suivi des recommandations au titre de la gestion 2016 ........ 14 3.2 Recommandations au titre de la gestion 2017 ...................... 14
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION CRÉDITS NON RÉPARTIS 7 -->
 
 ## Introduction
 
@@ -116,7 +110,6 @@ Jusqu’en 2015, cette mission était utilisée pour budgétiser en PLF la prati
 [^1]: 1 Conformément à la recommandation de la Cour des comptes, la mission Provision a été renommée Crédits non répartis en LFI pour 2015.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 # 1 EXÉCUTION DES DEPENSES
 
@@ -139,7 +132,6 @@ La mission a fait l’objet d’une annulation de 112,6 M€ en AE uniquement, s
 L’exercice 2017 a donné lieu à deux opérations de répartition de crédits sur la mission Direction de l’action du Gouvernement au moyen de l’annulation de crédits sur la présente mission. Les décrets des 9 février et 13 novembre 2017 ont respectivement annulé sur la mission et ouvert 10,7 M€ et 6,5 M€ en AE et en CP au profit des fonds spéciaux du programme 129 « Coordination du travail gouvernemental ».
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION CRÉDITS NON RÉPARTIS 9 -->
 
 # 2 QUALITÉ DE LA GESTION
 
@@ -154,7 +146,6 @@ Source : Cour des comptes d’après LFI et LR
 L’utilisation de la mission crédits non répartis comme réserve en exécution est prévue par la LPFP 2018-2022. Cette disposition reprend celle de la LPFP 2009-2011. La réserve instituée en 2009 n’avait toutefois été maintenue que jusqu’en 2010. Depuis 2011, la doctrine était celle de l’auto-assurance : les autres missions ont d’abord vocation à autofinancer leurs besoins exceptionnels en gestion, la mission crédits non répartis n’intervenant qu’en ultime recours, après mobilisation de la réserve et des transferts éventuels, et pour des montants minimes.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 À partir de 2018, la mission crédits non répartis devrait retrouver une vocation prudentielle plus importante, ses crédits passant de 24 M€ à 124 M€.
 
@@ -171,7 +162,6 @@ Source : Cour des comptes d’après LFI et Chorus
 [^2]: 2 Les fonds sans personnalité juridique sont des véhicules financiers contrôlés par l’État ou d’autres personnes publiques et dont la gestion administrative et financière est confiée à un tiers. Ces fonds permettent d’isoler comptablement des moyens (subventions, taxes affectées) affectés à un objet particulier. Cet outil n’est toutefois pas prévu par la LOLF ni par le décret du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique. 3 Cf. Cour des comptes, Notes d’exécution budgétaire de la mission Agriculture et Cour des comptes, relevé d’observations définitives sur l’assurance récolte et le FNGRA, exercices 2012 à 2015, novembre 2016
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION CRÉDITS NON RÉPARTIS 11 -->
 
 Cette contribution est relativement élevée et contribue à faire augmenter de manière significative le montant total des fonds spéciaux par rapport à 2016, ceux-ci ayant augmenté de 20 M€ en LFI pour 2017.
 
@@ -182,7 +172,6 @@ Source : Cour des comptes d’après LFI et LR
 En 2017, la contribution de la mission Crédits non répartis au financement de la sous-budgétisation des fonds spéciaux est exceptionnellement élevée (95%), contre 49 % en moyenne depuis 2010, cf. graphique ci-dessous. En effet, les autres années, la sous-budgétisation était également financée par des transferts en provenance d’autres programmes, ce qui n’a pas été le cas en 2017, contrairement à la doctrine d’emploi de la mission crédits non répartis, qui en fait un ultime recours.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ###### Graphique n° 4 : Contribution de la mission Crédits non répartis au financement de la sous-budgétisation des fonds spéciaux
 
@@ -199,7 +188,6 @@ Dans le programme 552 - Dépenses accidentelles et imprévisibles, 300 M€ d’
 [^4]: 4 François Logerot, Premier président de la Cour des comptes, Note à l’attention de Monsieur le Premier ministre relative au régime des fonds spéciaux, 10 octobre 2001
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION CRÉDITS NON RÉPARTIS 13 -->
 
 ###### Graphique n° 1 : Exécution des AE de prise à bail (M€)
 
@@ -208,7 +196,6 @@ Source : Cour des comptes
 [^5]: 5 Comme le notent également MM. Bouvard et Carcenac dans le rapport fait au nom de la commission des finances du Sénat sur le PLF 2017
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 # 3 RECOMMANDATIONS DE LA COUR
 

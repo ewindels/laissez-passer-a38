@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2019
 
@@ -69,7 +68,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Pouvoirs publics
 
@@ -80,7 +78,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 Récapitulation des crédits 8
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Pouvoirs publics PLF 2019 -->
 
 Mission RÉCAPITULATION DES CRÉDITS
 
@@ -113,7 +110,6 @@ Mission RÉCAPITULATION DES CRÉDITS
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2019 RÉCAPITULATION DES CRÉDITS Pouvoirs publics 9 -->
 
 Mission
 
@@ -152,7 +148,6 @@ Mission
 ### PRÉSIDENCE DE LA RÉPUBLIQUE
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Présidence de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2019 -->
 
 Les dispositions de l'article 115 de la loi n° 2001-1275 du 28 décembre 2001 de finances pour 2002 prévoient que la présidence de la République produit un document budgétaire destiné à l'information du Parlement.
 
@@ -177,7 +172,6 @@ Comme l’an dernier, le budget dont le détail vous est présenté ci-après es
 - l’administration de la présidence ensuite : ressources humaines et administration générale, gestion immobilière, moyens généraux, télécommunications et informatique, sécurité, action sociale ...
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2019 ÉLÉMENTS RELATIFS AUX DOTATIONS Présidence de la République 13 -->
 
 <!-- tableau id=p013-t166 pages=13 -->
 - **Titre** : Présentation du budget 2019
@@ -228,7 +222,6 @@ Comme l’an dernier, le budget dont le détail vous est présenté ci-après es
 (2) hors recettes calculées
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Présidence de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2019 -->
 
 ### DÉPENSES
 
@@ -268,7 +261,6 @@ Cette évolution s’explique par un rebasage nécessaire des prévisions initia
 L’actualisation des prévisions 2018 conduit à estimer la masse salariale 2019 à 71,5 M€, compte tenu à la fois de l’incidence de la réorganisation des services et de l’extension en année pleine du comblement des vacances d’emploi réalisées au cours du 2e semestre 2018 et de l’évolution mécanique de la masse salariale.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2019 ÉLÉMENTS RELATIFS AUX DOTATIONS Présidence de la République 15 -->
 
 ### FONCTIONNEMENT (14 853 500 € EN AE ET 15 534 500 € EN CP)
 
@@ -311,7 +303,6 @@ L’année 2019 connaîtra deux facteurs d’évolution de la dépense :
 \2. le second facteur réside dans l’actualisation du barème des tarifs des avions à usage gouvernemental (AUG) qui devrait entraîner une majoration de 300 k€ des frais de transport aérien militaire.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Présidence de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2019 -->
 
 Une meilleure anticipation des déplacements ainsi que la création d’un pôle « opérationnel » dans le cadre du plan de transformation devraient permettre un pilotage plus précis du budget consacré aux déplacements.
 
@@ -346,7 +337,6 @@ Afin de maintenir les capacités opérationnelles des systèmes informatiques et
 1Plan de reprise d’activité
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2019 ÉLÉMENTS RELATIFS AUX DOTATIONS Présidence de la République 17 -->
 
 ### La communication numérique (400 k€)
 
@@ -397,7 +387,6 @@ En conclusion, la dotation de l’État pour 2019 est stable par rapport à 2018
 ### ASSEMBLÉES PARLEMENTAIRES
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2019 -->
 
 Les Questeurs de l’Assemblée nationale et du Sénat, réunis le 18 juillet 2018 en Commission commune, sous la présidence de M. Christian Babusiaux, président de chambre honoraire à la Cour des comptes, ont arrêté les crédits nécessaires au fonctionnement des Assemblées parlementaires et des chaînes parlementaires à inscrire dans le projet de loi de finances pour 2019, respectivement à :
 
@@ -430,7 +419,6 @@ Les nomenclatures budgétaires (contenu des différentes lignes de compte) peuve
 S’agissant des dotations destinées aux deux chaînes télévisuelles La Chaîne parlementaire-Assemblée nationale (LCP-AN) et Public Sénat, en application de l’article 45-2 de la loi du 30 septembre 1986 relative à la liberté de communication, « chaque société de programme conclut annuellement avec l’assemblée dont elle relève une convention précisant les modalités d’exécution de sa mission, ainsi que le montant de la participation financière dont elle est dotée par cette assemblée ».
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2019 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 21 -->
 
 Dans les faits, les crédits destinés aux deux chaînes font aujourd’hui l’objet, en loi de finances, d’une dotation distincte des dotations affectées à chaque assemblée. Les dotations au titre des chaînes sont cependant bien versées par l’État à chacune des assemblées. Leur reversement aux chaînes est ensuite inscrit en charges dans les comptes des assemblées.
 
@@ -443,7 +431,6 @@ Elles ont également choisi, comme lors des exercices antérieurs, d’effectuer
 [^2]: 2 Sur la base de l’inflation constatée par l’INSEE pour les années 2012 à 2017 et des prévisions du gouvernement figurant dans le programme de stabilité pour 2018 (+1,1 %) et 2019 (+1,2 %).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2019 -->
 
 ## ASSEMBLÉE NATIONALE
 
@@ -485,7 +472,6 @@ Le tableau ci-après donne les principaux postes du budget et leur évolution de
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2019 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 23 -->
 
 ### CHARGES
 
@@ -516,7 +502,6 @@ L’Assemblée nationale ne fait pas de programmation budgétaire pluriannuelle.
 Source : Commission commune des crédits de l’Assemblée nationale et du Sénat
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2019 -->
 
 Dépenses de l’Assemblée nationale en budget initial et en exécution
 
@@ -543,7 +528,6 @@ Ils comprennent :
 - Le reste, soit 9,1 % (29 723 410 €), correspond au coût prévisionnel des offices parlementaires, des charges de représentation de l’Assemblée, des autres activités parlementaires et des autres charges liées au mandat des députés (équipement téléphonique et informatique, « dotation matérielle des députés » mise en place en 2018 pour la prise en charge des dépenses de communication, d’affranchissement et de taxi).
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2019 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 25 -->
 
 L’augmentation globale des charges parlementaires prévue pour 2019 provient d’une évolution très marquée des charges sociales (+5,85 % soit 4 106 950 €) et dans une moindre mesure des contributions aux frais de secrétariat (+0,80 % soit 1 350 312 €), des charges de représentation (+9,08 % soit 468 238 €) et des voyages et déplacements des députés (+4,70 % soit 290 000 €), évolution que ne compense pas la stabilité ou la légère baisse des autres postes (offices parlementaires : 0 % ; indemnités parlementaires : -0,18 % ; autres activités parlementaires : -2,36 % ; autres charges liées au mandat : -0,47 %).
 
@@ -574,7 +558,6 @@ Les autres hypothèses significatives s’agissant du personnel statutaire sont 
 En sens inverse, les charges relatives au personnel contractuel devraient augmenter de 23,55 % (2 599 400 €) en 2019, ce qui correspond au recrutement de contractuels nouveaux qui viendraient en partie compenser la diminution de fonctionnaires en poste.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2019 -->
 
 L’économie résultant de la réduction de l’effectif des personnels statutaires (9,5 M€ environ) serait cependant en 2019 très supérieure à la charge liée au recrutement de contractuels supplémentaires (2,6 M€ environ).
 
@@ -605,7 +588,6 @@ Prévues à 27 254 000 €, les dépenses d’investissement de 2019 sont en bai
 Il convient de rappeler que 2017 avait connu une forte progression des dépenses d’investissement (+9,92 %) en raison de travaux immobiliers de grande ampleur entrepris à la faveur de la longue période de suspension des travaux parlementaires liée aux échéances électorales (élections présidentielle et législatives). Malgré le retour à des circonstances plus habituelles, le budget d’investissement 2019 reste donc significativement supérieur aux dépenses des années antérieures à 2017, du fait notamment de la poursuite de certaines opérations entamées en 2017.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2019 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 27 -->
 
 Au sein des dépenses d’investissement, les investissements immobiliers 3  représentent 18 000 000 € contre 19 665 000 € dans le budget révisé pour 2018 (-8,47 %, soit 1 665 000 €). Il s’agit pour une partie de la poursuite d’opérations déjà lancées, notamment les travaux relatifs à l’emmarchement du Palais-Bourbon, dont ce serait la dernière tranche (1,25 M€ en 2019, après 3,91 M€ en 2017 et 4,85 M€ en budget 2018) ainsi que la rénovation des Grands murs et celle de la couverture des salons Pujol et Delacroix (3,8 M€ en 2019). Les autres opérations significatives prévues sont la réfection des locaux de l’Office parlementaire d’évaluation des choix scientifiques et technologiques (2,0 M€), le remplacement du sol des cuisines de l’immeuble Jacques Chaban-Delmas (1,3 M€) et le lancement du réaménagement de l’ensemble immobilier de Broglie (2,5 M€).
 
@@ -638,7 +620,6 @@ Les variations des autres postes de produits divers (produits d’activité anne
 [^6]: 6 La provision de 1 500 000 € a été consommée à hauteur de 1 011 259 € en 2017
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2019 -->
 
 ### PRÉLÈVEMENT SUR LES DISPONIBILITÉS
 
@@ -663,7 +644,6 @@ A plus long terme, la question de l’équilibre du budget devra être reconsid�
 [^8]: 8 En 2017, il s’agit de la dotation reçue de l’État pour financer La Chaîne parlementaire – Assemblée nationale, de la valeur immobilisée de la production interne de logiciels, des reprises sur provisions pour charges et amortissement, des intérêts des prêts consentis aux députés et au personnel et des revenus des valeurs mobilières de placement tirés du placement en produits monétaires de la dotation de l’exercice.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2019 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 29 -->
 
 ## SÉNAT
 
@@ -702,7 +682,6 @@ L’exercice 2017 a été marqué par un effort d’investissement de grande amp
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2019 -->
 
 Dépenses du Sénat en budget initial et en exécution
 
@@ -727,7 +706,6 @@ La baisse des dépenses de 2018 marque une rupture (-3,29 %) par rapport à 2017
 [^9]: 9 Le « budget réparti » représente les crédits de la LFI effectivement répartis entre les directions, conformément à l’article 3 du règlement budgétaire et comptable du Sénat. Il se distingue du « budget » qui représente le projet de répartition de crédits proposé au vote du Parlement et du « budget exécuté » qui traduit la consommation réelle des crédits.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2019 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 31 -->
 
 Compte tenu du montant des produits attendus en 2018 (5,4 M€) et de la stabilité de la dotation de l’État, le Sénat prévoit d’opérer un prélèvement sur ses disponibilités plus faible qu’en 2017 à hauteur de 22,2 M€ (-24% par rapport à 2017). Le niveau définitif de ce prélèvement dépend du montant des produits et du résultat de l’exécution des dépenses, dont le rythme est incertain en période de grands travaux.
 
@@ -764,7 +742,6 @@ Dans ce projet le total des dépenses (354,1 M€) progresse de 0,8 %.
 Les investissements s’établissent à 26,5 M€ (contre 28 M€ en 2018 et 35,05 M€ en 2017), traduisant la poursuite d’une volonté de baisse des crédits votés sur ce poste de dépenses. L’exécution des dépenses d’investissement en 2017 a été significativement inférieure aux crédits de la LFI (-30,3%) en raison d’aléas techniques. Les crédits prévus pour 2019 représentent une quasi-stabilité par rapport aux crédits consommés en 2017.  Les charges de fonctionnement augmentent de 1,34 % par rapport à 2018, afin de renforcer les moyens de travail des Sénateurs. Hors ces mesures nouvelles, les dépenses de fonctionnement diminuent de 0,4 %. Les contours de la réforme institutionnelle ne sont pas encore définis. Il n’est donc pas possible à ce stade d’en évaluer les impacts budgétaires pour 2019 et les années suivantes.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2019 -->
 
 Évolution du budget du Sénat depuis 2012 (ensemble des trois actions)
 
@@ -787,12 +764,10 @@ Source : Commission commune des crédits de l’Assemblée nationale et du Séna
 [^10]: 10 Les produits budgétaires regroupent les ventes de produits et services réalisés par le Sénat (principalement revenus des immeubles loués, redevances annuelles de gestion versées par les caisses autonomes de sécurité sociale et de retraites),
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2019 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 33 -->
 
 L’action n° 1 (Sénat) représente 96,6 % des dépenses et recettes de la mission, pourcentage très légèrement supérieur au précédent exercice (96,4 %). L’action n° 2 (Jardin du Luxembourg) en représente 3,3 % et l’action n° 3 (Musée du Luxembourg) moins de 0,1 %. Entre 2018 et 2019, la dotation de l’État pour le jardin du Luxembourg connaît une baisse de 600 000 €, qui est compensée par une augmentation du même montant de la dotation de l’action Sénat.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2019 -->
 
 ### ACTION n° 01 : Sénat
 
@@ -811,7 +786,6 @@ Les crédits de fonctionnement du budget 2019, arrêtés à 316 202 518 €, son
 Les deux principaux postes de la section de fonctionnement sont les dépenses en faveur des sénateurs et les dépenses de personnel.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2019 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 35 -->
 
 ### Les dépenses liées au mandat parlementaire
 
@@ -848,7 +822,6 @@ Dorénavant, la prise en charge des frais de mandat des sénateurs repose sur un
 - La subvention aux groupes politiques du Sénat est en baisse de 2,61 %. Cette évolution est due à la modification du nombre des groupes et à la variation de leurs effectifs.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2019 -->
 
 ### Les dépenses de personnel
 
@@ -885,7 +858,6 @@ Depuis 2017, le Sénat conduit des opérations d’investissement de grande ampl
 [^11]: 11 Le Sénat utilise la somme des points rémunérés sur l’exercice (masse indiciaire) pour calculer les traitements et indemnités, et les charges qui s’y rapportent.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2019 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 37 -->
 
 L’exercice 2017 a été marqué, par un décalage significativement plus important (-30 %) qu’en 2015 et 2016 (-10 %) entre crédits inscrits et crédits consommés traduisant un étalement des travaux programmés.
 
@@ -922,7 +894,6 @@ En raison du ressaut du programme de travaux, le budget 2017 prévoyait, en plus
 Les immobilisations financières mobilisables du Sénat (Réserve Spéciale d’intervention) représentent 124,6 M€ à la fin de l’exercice 2017. Les prélèvements sur disponibilités prévus par les projets de budgets 2018 et 2019 représentent plus de 47 M€. Il est rappelé que la notion de prélèvements sur disponibilité diffère du résultat comptable en termes de périmètre et de conventions comptables (charges et produits ne figurant pas au budget).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2019 -->
 
 ### ACTION n° 02 : Jardin du Luxembourg
 
@@ -941,7 +912,6 @@ Les dépenses de fonctionnement s’établissent à 11 374 400 €, en baisse de
 Les produits, qui avaient progressé de 23,7 % dans le budget 2018 (287 000 €) en raison de l’évolution favorable attendue des redevances domaniales versées par les 17 exploitants titulaires de concessions dans le Jardin du Luxembourg (augmentation de la part fixe), s’établissent à 382 000 € (+33,1 %), évolution correspondant aux recettes attendues au titre de défilés de mode organisés dans l’Orangerie Férou et à deux expositions de photos sur les grilles du jardin.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2019 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 39 -->
 
 ### ACTION n° 03 : Musée du Luxembourg
 
@@ -960,7 +930,6 @@ Les dépenses de fonctionnement consistent en travaux de gros et petit entretien
 Pour le Sénat, le budget du musée du Luxembourg est structurellement excédentaire sauf en cas de gros travaux incombant au propriétaire. Il a été excédentaire de 120 848 € en exécution 2017. L’excédent a été estimé à 79 300 € dans le budget 2018 et à 67 300 € dans le projet de budget pour 2019. Cet excédent vient atténuer à la marge le prélèvement sur disponibilités nécessaire à l’action Sénat.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2019 -->
 
 ### LES PERSPECTIVES
 
@@ -979,7 +948,6 @@ En conclusion, les prévisions contenues dans le budget pour 2019 s’agissant d
 À plus long terme, le total des charges et des investissements du Sénat se situant, compte tenu du niveau actuel des investissements, sensiblement au-dessus des ressources dont il bénéficie (dotation de l’État et produits divers propres), une réflexion sur les conditions futures de l’équilibre deviendra nécessaire. Les paramètres de cet équilibre devront prendre en compte les conséquences de la réforme institutionnelle, le niveau des réserves et le programme des investissements.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2019 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 41 -->
 
 ## LA CHAÎNE PARLEMENTAIRE
 
@@ -1018,7 +986,6 @@ Les dépenses de fonctionnement s’élèvent à 15 483 900 € en 2019, contre 
 Les dépenses de production interne s’établissent à 6 660 019 € en 2019, contre 6 694 828 en 2018 (-34 809 €, soit -0,52 %), les économies étant liées à la suppression de certaines émissions qui généraient des coûts directs significatifs.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2019 -->
 
 Les dépenses de production externalisée (achats de programmes) s’établissent, pour leur part, à 1 723 114 €, en progression de 237 912 € (+16,02 %) par rapport au budget 2018, conformément à la nouvelle politique de programmation. Ces dépenses couvrent les achats de programmes au sens strict et les achats de droits de diffusion (ou part antenne). En revanche, les investissements en coproduction sont comptabilisés dans les dépenses d’investissement.
 
@@ -1063,7 +1030,6 @@ Le budget d’investissement s’établit à un total inchangé de 530 000 € e
 [^12]: 12 Prestataire de services médias regroupant Cognacq Jay Image et d’autres opérateurs européens.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2019 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 43 -->
 
 ### ENSEMBLE DES BUDGETS DES ASSEMBLÉES PARLEMENTAIRES
 
@@ -1089,7 +1055,6 @@ Le tableau suivant récapitule les crédits demandés pour 2019 par l’Assembl�
 ### CONSEIL CONSTITUTIONNEL
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Conseil constitutionnel ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2019 -->
 
 La dotation budgétaire à prévoir dans le projet de loi de finances initiale pour 2019 s’élève à 11,719 M€, identique à celle de 2018.
 
@@ -1125,7 +1090,6 @@ Les dépenses d’investissement correspondent en particulier à des investissem
 ### COUR DE JUSTICE DE LA RÉPUBLIQUE
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Cour de justice de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2019 -->
 
 Les prévisions budgétaires pour l’année 2019 sont identiques aux sommes allouées pour l’exercice 2018.
 
@@ -1168,7 +1132,6 @@ Un second dossier, mettant en cause deux anciens ministres, est en cours à la c
 Il convient donc de maintenir la somme de 71 500 euros, budgétée les années précédentes.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2019 ÉLÉMENTS RELATIFS AUX DOTATIONS Cour de justice de la République 49 -->
 
 ### OBSERVATIONS COMPLÉMENTAIRES
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2013
 
@@ -93,7 +92,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Avances à l’audiovisuel public
 
@@ -128,7 +126,6 @@ Le ministre chargé du budget est l'ordonnateur principal de ce compte, qui repr
 - le programme 844 : « Contribution au financement de l’action audiovisuelle extérieure » retrace les crédits alloués à la société Audiovisuel extérieur de la France ;
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Avances à l’audiovisuel public Mission PLF 2013 -->
 
 - le programme 845 : « Institut national de l’audiovisuel » retrace les crédits alloués à l’Institut national de l’audiovisuel.
 
@@ -147,7 +144,6 @@ Unité Prévision 2013
 Audience des chaînes % > 75 (*)
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2013 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission Avances à l’audiovisuel public 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -173,7 +169,6 @@ Audience des chaînes % > 75 (*)
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Avances à l’audiovisuel public Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2013 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
@@ -197,7 +192,6 @@ Au total, les ressources allouées par cette mission aux organismes de l’audio
 Des ressources additionnelles à destination des organismes de l’audiovisuel sont en outre inscrites sur la mission « Médias, livre et industries culturelles » du budget général. France Télévisions bénéficiera ainsi d’une dotation budgétaire de 256,4 M€ en 2013, inscrite au programme 313 : « Contribution à l’audiovisuel et à la diversité radiophonique ». L’audiovisuel extérieur de la France (AEF) bénéficiera également, avec TV5 Monde, d’une dotation budgétaire à hauteur de 148,4 M€, inscrite au programme 115 : « Action audiovisuelle extérieure ».
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2013 RÉCAPITULATION DES CRÉDITS Mission Avances à l’audiovisuel public 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -219,7 +213,6 @@ Des ressources additionnelles à destination des organismes de l’audiovisuel s
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Avances à l’audiovisuel public Mission RÉCAPITULATION DES CRÉDITS PLF 2013 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -239,7 +232,6 @@ Des ressources additionnelles à destination des organismes de l’audiovisuel s
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 841 -->
 
 # France Télévisions
 
@@ -257,7 +249,6 @@ Des ressources additionnelles à destination des organismes de l’audiovisuel s
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 France Télévisions Programme n° 841 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -288,7 +279,6 @@ Le programme 841 vise à financer la société France Télévisions. La loi n° 
 - être exemplaire dans les relations avec le secteur de la production cinématographie et audiovisuelle, les publics et les équipes, en veillant à défendre la pluralisme, la diversité et le sens de la responsabilité ;
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2013 PROJET ANNUEL DE PERFORMANCES Programme n° 841 France Télévisions 15 -->
 
 - achever la mise en place de l'entreprise commune afin d’améliorer son efficacité opérationnelle et d’inscrire la stratégie du groupe dans un contexte de développement rapide des nouvelles technologies. L'objectif de retour à l’équilibre des finances publiques a conduit le Gouvernement, dans le cadre de la préparation du projet de loi de finances 2013 et de la loi de programmation budgétaire, à notifier à la société une trajectoire de ressource publique sensiblement inférieure à celle que prévoyait le plan d'affaires du COM. Cette réduction de dotation publique, conjuguée à la révision à la baisse des prévisions de recettes publicitaires par l'entreprise, nécessite l'ouverture d'une nouvelle négociation entre l’État et France Télévisions, pour redéfinir le périmètre de ses objectifs. Dès lors, étant donné que ces négociations n'ont pas été ouvertes au moment de la rédaction de ce présent PAP, il ne paraît pas possible de définir des valeurs cibles au-delà des reprévisions 2012. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -310,7 +300,6 @@ Le programme 841 vise à financer la société France Télévisions. La loi n° 
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2013 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -335,7 +324,6 @@ La ressource publique affectée à France Télévisions doit être prioritaireme
 L’indicateur retenu pour mesurer la réalisation de cet objectif est défini par la part des dépenses de programmes dans les dépenses totales. L’objectif inscrit dans le COM 2011-2015 est de dépasser 85 % dès l'année 2012. Ceci est d’autant plus ambitieux que les coûts techniques liés aux nouveaux médias ne sont pas pris en compte dans les coûts de grille. En 2012, la part des dépenses de programmes dans les dépenses totales devrait progresser par rapport au réalisé 2011. Aucune prévision n’est fixée à ce stade pour l’année 2013, dans l’attente de la négociation d'un avenant au COM.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 841 France Télévisions 17 -->
 
 ### PART DE L'OFFRE PROPOSÉE EN DÉLINÉARISÉ
 
@@ -376,7 +364,6 @@ A compter de l’exercice 2011, on entend par « investissements dans la créati
 Sources des données : France Télévisions et COM 2011-2015.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2013 -->
 
 <!-- tableau id=p018-t130 pages=18 -->
 - **Titre** : Indicateur de suivi 1-1-1 : Part des investissements dans la création consacrés à l’écriture et au développement
@@ -447,7 +434,6 @@ Le COM 2011-2015 ne fixe plus d'objectif en nombre de programmes audiodécrits d
 Sources des données : France Télévisions et avenant au COM pour 2009-2012.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 841 France Télévisions 19 -->
 
 ### OBJECTIF n° 2 : S’adresser au public le plus large dans un environnement numérique
 
@@ -480,7 +466,6 @@ Paradoxalement, même si les chaînes en clair financées exclusivement par la p
 Le déploiement d'une stratégie numérique complète constitue un axe central du COM 2011-2015. Il s'agit à la fois d'étendre l'offre délinéarisée (gratuite et payante), mais également de faciliter son accès et d'éditorialiser son contenu, à travers le lancement de deux plateformes consacrées à l'information et au sport. Cet effort de développement du groupe est évalué, dans le COM 2011-2015, par un ensemble d’indicateurs (1.3 et suivants) permettant de mesurer la performance de France Télévisions dans l’univers numérique (Internet fixe ou mobile, télévision connectée, développement d’offres transversales…).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2013 -->
 
 Les résultats enregistrés en 2011 et 2012 matérialisent les réalisations et la progression de France Télévisions dans ce domaine, avec notamment, pour 2011, le lancement de la plateforme Francetv.info et la très forte croissance de la consommation de vidéos et du nombre de visiteurs uniques sur les sites France Télévisions, favorisée par une actualité politique et sportive particulièrement dense. Il convient de noter que l’indicateur retenu dans le PAP à partir de 2012 (nombre de pages vues sur les sites internet du Groupe) minimise les progrès réalisés par la société car, comme le précise le texte du COM, il est sujet à d’importantes variations mécaniques. Ainsi, en 2011, la cible du COM n’est pas atteinte, en raison d’un changement des paramètres techniques de décompte des pages vues sur les jeux en ligne, genre particulièrement contributif à l’indicateur Ces modifications se poursuivant en 2012, la prévision actualisée pour 2012 tient compte de leur impact mécanique défavorable sur l’indicateur.
 
@@ -556,7 +541,6 @@ Sources des données : Médiamétrie et France Télévisions.
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 841 France Télévisions 21 -->
 
 Précisions méthodologiques
 
@@ -591,7 +575,6 @@ C’est un nouvel indicateur du PAP 2013. L'entreprise commune, dont la mise en 
 Depuis 2009, le modèle économique de France Télévisions a évolué, puisque la publicité en soirée a été supprimée sur les services nationaux. Le niveau de l’indicateur en tient compte. Néanmoins, ces recettes demeurent un enjeu majeur pour l'entreprise. Depuis le PAP 2009, un indicateur de suivi, le montant des ressources propres hors publicité, vient compléter l’indicateur des ressources propres pour mettre l’accent sur l’optimisation des ressources propres hors recettes publicitaires. L’évolution observée, tant par rapport au réalisé 2011 que par rapport à la prévision PAP 2012, tient à la forte diminution des prévisions de ressources publicitaires. Aucune prévision n’est fixée à ce stade pour l’année 2013, dans l’attente de la négociation d'un avenant au COM.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2013 -->
 
 ### RESSOURCES PROPRES HORS PUBLICITÉ
 
@@ -658,7 +641,6 @@ Source des données : France Télévisions et COM 2011-2015.
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 841 France Télévisions 23 -->
 
 Précisions méthodologiques
 
@@ -683,7 +665,6 @@ En cohérence avec l’indicateur 3-3, les ressources propres hors publicité so
 Source des données : France Télévisions.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 France Télévisions Programme n° 841 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -708,7 +689,6 @@ Source des données : France Télévisions.
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 841 France Télévisions 25 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -731,7 +711,6 @@ Source des données : France Télévisions.
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 France Télévisions Programme n° 841 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
 <!-- tableau id=p026-t237 pages=26 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -744,7 +723,6 @@ Source des données : France Télévisions.
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 841 France Télévisions 27 -->
 
 ### DÉPENSES FISCALES1
 
@@ -782,7 +760,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable. 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2012 ou 2011) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 France Télévisions Programme n° 841 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -796,7 +773,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 841 France Télévisions 29 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -871,7 +847,6 @@ Totaux 2 243 117 423 0 0 0
 Les crédits ouverts en LFI sont intégralement consommés en année N. Il n’y a donc pas d’engagements sur années antérieures non couverts par des paiements.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 France Télévisions Programme n° 841 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -907,7 +882,6 @@ S’agissant de l'exercice 2013, les prévisions de ressources sont à ce stade 
 - En ce qui concerne les ressources de France Télévisions, le plan d’affaires du COM prévoyait d’une part une dotation publique globale de 2 579 M€ HT en 2013 et d’autre part, des ressources de publicité et de parrainage de 433,5 M€.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 841 France Télévisions 31 -->
 
 Au titre de la participation du secteur audiovisuel au plan de redressement des finances publiques, il est proposé d’allouer à France Télévisions une dotation totale de ressources publiques de 2 453,3 M€ HT, en baisse de 2,3 % par rapport à la LFI 2012.
 
@@ -940,7 +914,6 @@ Compte tenu de cette  modification importante de la trajectoire de ressources, F
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PROGRAMME 842 -->
 
 # ARTE France
 
@@ -958,7 +931,6 @@ Compte tenu de cette  modification importante de la trajectoire de ressources, F
 <!-- /sommaire -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 ARTE France Programme n° 842 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -977,7 +949,6 @@ Le programme 842 a pour objet le financement de la société ARTE France, défin
 - Faire évoluer l'offre de services grâce aux nouveaux médias Les nouveaux médias constituent une opportunité de développement pour ARTE. La chaîne, qui a acquis au cours du précédent COM une forte notoriété dans le domaine numérique, souhaite poursuivre ces développements et renforcer sa position de leader de la télévision en ligne. La chaîne entend explorer les nouvelles possibilités d'Internet : une meilleure circulation des œuvres grâce aux nouveaux vecteurs de diffusion comme la télévision de rattrapage et la télévision connectée, l'expérimentation des créations audiovisuelles ou encore l'enrichissement des plate-formes thématiques sur Internet.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2013 PROJET ANNUEL DE PERFORMANCES Programme n° 842 ARTE France 35 -->
 
 - Continuer à améliorer et moderniser la gestion L'amélioration et la modernisation de la gestion consistent en la poursuite d'une gestion rigoureuse du personnel, ce qui implique pour la société un effort important de formation professionnelle, afin d'assurer les développements numériques. Il s'agit d'appuyer le pilotage de la société sur des tableaux de bord de gestion enrichis et des systèmes d'information rénovés afin, à la fois, de rechercher une meilleure coordination avec ARTE GEIE et ARTE Deutschland et de réduire les délais de production des programmes. En 2013, malgré une dotation publique inférieure aux prévisions du COM, les priorités stratégiques d'ARTE France sont les suivantes :
 
@@ -1003,7 +974,6 @@ Le programme 842 a pour objet le financement de la société ARTE France, défin
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 ARTE France Programme n° 842 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2013 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1030,7 +1000,6 @@ L’innovation et la diversité des programmes diffusés sont valorisées par le
 Les chaînes de télévision peuvent être freinées dans leurs efforts de programmation d’œuvres françaises et européennes par des contraintes de rentabilité, s’agissant notamment de la fiction française qui pâtit de coûts de rediffusion non compétitifs. Au contraire, le financement public d'ARTE France doit lui permettre d’être particulièrement volontariste sur le pourcentage de diffusion de programmes français et européens.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 842 ARTE France 37 -->
 
 ### PART DES DÉPENSES DE PROGRAMMES DANS LES DÉPENSES TOTALES
 
@@ -1093,7 +1062,6 @@ Sources des données : ARTE France, COM 2007-2011 et COM 2012-2016
 Précisions méthodologiques
 
 <!-- p. 38 -->
-<!-- entete-page: 38 ARTE France Programme n° 842 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2013 -->
 
 Part des investissements dans la création audiovisuelle et cinématographique française et européenne (fiction, cinéma, animation, documentaire, spectacle vivant) consacrés aux conventions de développement.
 
@@ -1154,7 +1122,6 @@ Précisions méthodologiques Le périmètre de calcul jusqu'en 2011 intégrait d
 Ce deuxième objectif décline les différents résultats d'audience, à la fois sur les canaux de diffusion traditionnels et sur les supports numériques ; il permet ainsi de mesurer l'impact de la politique éditoriale auprès du public. Il est renseigné par deux indicateurs. Ces indicateurs sont, le cas échéant, complétés par des indicateurs de suivi supplémentaires, non assortis de cibles mais dont le suivi de l’évolution permet de mieux éclairer le Parlement :
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 842 ARTE France 39 -->
 
 ### AUDIENCE DE L'ANTENNE
 
@@ -1217,7 +1184,6 @@ Cet indicateur n’existait pas dans le COM précédent et les données ne sont 
 Sources des données : Médiamétrie, GfK et chaînes publiques partenaires en Belgique, en Suisse et en Autriche.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 ARTE France Programme n° 842 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2013 -->
 
 ### INDICATEUR 2.2 : Audience multimédia d’Arte
 
@@ -1278,7 +1244,6 @@ Il s'agit de l'effectif moyen pondéré de l'année (permanents + occasionnels).
 Sources des données : ARTE France - rapports de gestion
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 842 ARTE France 41 -->
 
 ### INDICATEUR 3.2 : Part des frais généraux dans les charges d’exploitation
 
@@ -1301,7 +1266,6 @@ A partir de 2013, du fait de la modification de la trajectoire financière, suit
 Sources des données : ARTE France
 
 <!-- p. 42 -->
-<!-- entete-page: 42 ARTE France Programme n° 842 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1326,7 +1290,6 @@ Sources des données : ARTE France
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 842 ARTE France 43 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1349,7 +1312,6 @@ Sources des données : ARTE France
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 ARTE France Programme n° 842 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
 <!-- tableau id=p044-t237 pages=44 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1362,7 +1324,6 @@ Sources des données : ARTE France
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 842 ARTE France 45 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1376,7 +1337,6 @@ Sources des données : ARTE France
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 ARTE France Programme n° 842 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1451,7 +1411,6 @@ Totaux 268 358 731 0 0 0
 Les crédits ouverts en LFI sont intégralement consommés en année N. Il n’y a donc pas d’engagements sur années antérieurs non couverts par des paiements.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 842 ARTE France 47 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1493,7 +1452,6 @@ Ainsi, le total des crédits disponibles diminuera de 0,6 % en 2013 par rapport 
 Le budget des programmes (intégrant les droits d'auteurs, compte de soutien et artistes-interprètes) marquera une baisse significative de 8,7 M€ par rapport au budget  2012 (soit une diminution de 5,8 %) et de 11,7 M€ par rapport aux prévisions du COM pour 2013.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 ARTE France Programme n° 842 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 Les priorités stratégiques d'ARTE France sont les  suivantes :
 
@@ -1525,7 +1483,6 @@ Pour l’année 2013, les ajustements nécessaires pour tenir compte de la hauss
 * Compte tenu de la part de la dotation d'équipement dans le financement public d'ARTE France (45 %), les besoins de la société sont présentés non en compte de résultat mais en tableau budgétaire.
 
 <!-- p. 49 -->
-<!-- entete-page: PROGRAMME 843 -->
 
 # Radio France
 
@@ -1543,7 +1500,6 @@ Pour l’année 2013, les ajustements nécessaires pour tenir compte de la hauss
 <!-- /sommaire -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Radio France Programme n° 843 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1568,7 +1524,6 @@ Le programme 843 est celui sur lequel est inscrite la dotation publique destiné
 - Développer l'offre de Radio France dans un environnement multimédia : La stratégie retenue vise en premier lieu à diffuser les programmes des antennes sur tous les supports, en développant les écoutes en direct et en différé, à la demande ou en téléchargement (« podcast »). Les contenus de Radio France seront ainsi davantage exposés, et les premières mesures ont montré que l'intérêt du public était important en la matière. Les contenus feront également l’objet d’enrichissements, même si la priorité restera donnée au son. Leur dissémination, leur partage et la relation avec le public seront également développés, grâce aux possibilités offertes par le numérique. Afin de mettre en œuvre cette stratégie, la diffusion sera large : supports fixes et mobiles, par diffusion hertzienne (analogique ou numérique) ou réseaux de télécommunications (3G et Internet).
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2013 PROJET ANNUEL DE PERFORMANCES Programme n° 843 Radio France 51 -->
 
 - Améliorer et moderniser la gestion des ressources : Sur la période 2010-2014, la politique de ressources humaines de Radio France sera essentiellement orientée vers l'adaptation de l'entreprise à l'évolution de l'environnement (qui passera par l'évolution des métiers notamment grâce à la formation), la maîtrise de l'emploi et des coûts salariaux, la négociation d'un nouvel accord collectif pour les personnels et la garantie et la promotion de l'égalité des chances. D'une façon générale, les moyens techniques et l'organisation du travail seront modernisés. Enfin, le chantier de réhabilitation de la Maison de Radio France sera poursuivi. Son achèvement est prévu à l'été 2016. Le respect des délais et des coûts sera suivi.
 
@@ -1609,7 +1564,6 @@ Le programme 843 est celui sur lequel est inscrite la dotation publique destiné
 ### INDICATEUR 3.3 Part des ressources propres dans les ressources totales
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Radio France Programme n° 843 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2013 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1649,7 +1603,6 @@ La part de l’offre des antennes de Radio France proposée en délinéarisé pr
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 843 Radio France 53 -->
 
 Précisions méthodologiques
 
@@ -1689,7 +1642,6 @@ L’objectif fixé au COM 2010-2014 est globalement de maintenir ou augmenter le
 Pour la reprévision 2012 et pour 2013, et à la lumière des niveaux constatés en 2011, il est prévu que Radio France remplisse les objectifs fixés par le COM 2010-2014 et listés ci-dessus, à l'exception du Mouv'. En effet, la refonte de la grille du Mouv’ à la rentrée de septembre 2011 ne se traduit pas à ce stade par un succès d'audience. Les résultats sont très en deçà des attentes à ce jour. L'objectif pour l’audience du Mouv’, dont le format a été modifié en 2010, est de connaître une augmentation entre 2012 et 2013 pour atteindre au minimum le niveau de 1 % d'audience cumulée, ce qui constitue, compte tenu de ce qui précède sur l'audience actuelle du Mouv', une cible plus réaliste que celle du COM (1,5%).
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Radio France Programme n° 843 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2013 -->
 
 ### PART DE L’AUDIENCE DES STATIONS GÉNÉRALISTES DE RADIO FRANCE AU SEIN DE L’AUDIENCE DES STATIONS GÉNÉRALISTES
 
@@ -1730,7 +1682,6 @@ Radio France s'est engagée dans son COM 2010-2014 à attirer un plus large publ
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 843 Radio France 55 -->
 
 Précisions méthodologiques
 
@@ -1814,7 +1765,6 @@ Précisions méthodologiques
 La fréquentation des concerts des formations musicales  constitue un nouvel indicateur du projet annuel de performance. Les données sur les années 2010,
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Radio France Programme n° 843 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2013 -->
 
 2011 et 2012 sont communiquées à titre indicatif.
 
@@ -1855,7 +1805,6 @@ Précisions méthodologiques
 Les charges salariales totales, comprenant personnels permanents, occasionnels et intermittents (de sorte que les intégrations n’ont pas d’effet sur ce ratio) sont rapportées au total des charges d'exploitation (y compris amortissements et provisions). La cible 2015 a été revue à la hausse par rapport à celle du COM 2010-2014 compte tenu de l’effort à réaliser en 2013 sur les charges d’exploitation hors masse salariale. La prévision 2013 et la cible 2015 sont ici données à titre indicatif et devront être mises à jour au moment de la construction du budget primitif 2013 et du plan d’affaires pluriannuel par l’entreprise, et de leur vote par le conseil d’administration.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 843 Radio France 57 -->
 
 Sources des données : Radio France, comptes 2010 et 2011, rapports d’exécution du COM 2010-2014.
 
@@ -1908,7 +1857,6 @@ Les ressources propres, constituées des ressources publicitaires et de parraina
 Sources des données : Radio France, comptes 2010 et 2011, rapports d’exécution du COM 2010-2014.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Radio France Programme n° 843 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1933,7 +1881,6 @@ Sources des données : Radio France, comptes 2010 et 2011, rapports d’exécuti
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 843 Radio France 59 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1956,7 +1903,6 @@ Sources des données : Radio France, comptes 2010 et 2011, rapports d’exécuti
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Radio France Programme n° 843 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
 <!-- tableau id=p060-t237 pages=60 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1969,7 +1915,6 @@ Sources des données : Radio France, comptes 2010 et 2011, rapports d’exécuti
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 843 Radio France 61 -->
 
 ### DÉPENSES FISCALES3
 
@@ -1995,7 +1940,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^3]: 3 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable. 4 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2012 ou 2011) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Radio France Programme n° 843 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2009,7 +1953,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 843 Radio France 63 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -2084,7 +2027,6 @@ Totaux 624 555 910 0 0 0
 Les crédits ouverts en LFI sont intégralement consommés en année N. Il n’y a donc pas d’engagements sur années antérieures non couverts par des paiements.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Radio France Programme n° 843 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2126,7 +2068,6 @@ De même, le chantier de réhabilitation de la Maison de Radio France se poursui
 Ces efforts devront se traduire par une accélération de la modernisation de l'entreprise au travers du dialogue social, et par des économies structurelles qui porteront en priorité sur les achats et charges externes. Ils conduiront par conséquent Radio France à revoir très sensiblement certains objectifs du COM 2010-2014.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 843 Radio France 65 -->
 
 ### FONCTIONNEMENT
 
@@ -2139,7 +2080,6 @@ En ce qui concerne les charges d’exploitation, celles-ci seront évaluées au 
 Le chantier de réhabilitation de la Maison de Radio France se poursuivra en 2013, et le niveau de subvention d’investissement ne sera pas affecté.
 
 <!-- p. 67 -->
-<!-- entete-page: PROGRAMME 844 -->
 
 # Contribution au financement de l’action audiovisuelle extérieure
 
@@ -2156,7 +2096,6 @@ Le chantier de réhabilitation de la Maison de Radio France se poursuivra en 201
 <!-- /sommaire -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Contribution au financement de l’action audiovisuelle extérieure Programme n° 844 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2189,7 +2128,6 @@ Les objectifs du groupe AEF seront formalisés dans un contrat d’objectifs et 
 Les objectifs et indicateurs de performance relatifs à l'AEF fusionnée et à TV5 Monde sont décrits, comme en PLF 2012, au sein du programme 115 « Action audiovisuelle extérieure ».
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 844 Contribution au financement de l’action audiovisuelle extérieure 69 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2214,7 +2152,6 @@ Les objectifs et indicateurs de performance relatifs à l'AEF fusionnée et à T
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Contribution au financement de l’action audiovisuelle extérieure Programme n° 844 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2237,7 +2174,6 @@ Les objectifs et indicateurs de performance relatifs à l'AEF fusionnée et à T
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 844 Contribution au financement de l’action audiovisuelle extérieure 71 -->
 
 <!-- tableau id=p071-t237 pages=71 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2250,7 +2186,6 @@ Les objectifs et indicateurs de performance relatifs à l'AEF fusionnée et à T
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Contribution au financement de l’action audiovisuelle extérieure Programme n° 844 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2264,7 +2199,6 @@ Les objectifs et indicateurs de performance relatifs à l'AEF fusionnée et à T
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2013 Contribution au financement de l’action audiovisuelle extérieure JUSTIFICATION AU PREMIER EURO Programme n° 844 73 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -2339,7 +2273,6 @@ Totaux 169 243 179 0 0 0
 Les crédits ouverts en LFI sont intégralement consommés en année N. Il n’y a donc pas d’engagements sur années antérieures non couverts par des paiements.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Contribution au financement de l’action audiovisuelle extérieure Programme n° 844 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2379,7 +2312,6 @@ Créée en 1984, la chaîne généraliste francophone est l’expression d’un 
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2013 Contribution au financement de l’action audiovisuelle extérieure JUSTIFICATION AU PREMIER EURO Programme n° 844 75 -->
 
 La dotation publique allouée au groupe AEF via le programme 844 s'élève en PLF 2013 à 165,8 M€ HT (169,2 M€ TTC). Elle complète les crédits budgétaires du programme 115 « Action audiovisuelle extérieure ». Au total, il est proposé d’allouer à AEF et à TV5 Monde une dotation totale de ressources publiques de 314,2 M€ HT, stable par rapport à la LFI 2012.
 
@@ -2416,7 +2348,6 @@ Les priorités stratégiques de France 24 en 2013 sont les suivantes :
 - consolider la couverture de France 24 ;
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Contribution au financement de l’action audiovisuelle extérieure Programme n° 844 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 - accentuer la présence et étendre la distribution des contenus de France 24 sur les nouveaux médias (réseaux sociaux, sites webs partenaires, terminaux mobiles, nouvelles tablettes, etc.) ;
 
@@ -2465,7 +2396,6 @@ Le compte de résultat prévisionnel 2013 présenté ci-dessous n’est qu’ind
 La dotation publique allouée au groupe AEF comprend la dotation allouée à la chaîne multilatérale TV5 Monde, à titre conservatoire. Ce compte de résultat prévisionnel se fonde sur une hypothèse de dotation publique allouée à TV5 Monde de 75 M€, égale à 2012. Cette hypothèse reste soumise aux  engagements qui seront pris avec les partenaires francophones lors de la conférence précitée.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2013 Contribution au financement de l’action audiovisuelle extérieure JUSTIFICATION AU PREMIER EURO Programme n° 844 77 -->
 
 <!-- tableau id=p077-t130 pages=77 -->
 |  | Compte de résultat Groupe AEF › (en millions d’euros Hors Taxes) |  | Budget 2012 › CA 21/12/2011 |  | PLF 2013 | Evolution 2013/2012 › Écart | Evolution 2013/2012 › Évolution |
@@ -2501,7 +2431,6 @@ Les charges d'exploitation sont prévues à 334,9 M€. La faible augmentation d
 Le résultat net de l'exercice 2013 est prévu à l’équilibre.
 
 <!-- p. 79 -->
-<!-- entete-page: PROGRAMME 845 -->
 
 # Institut national de l’audiovisuel
 
@@ -2519,7 +2448,6 @@ Le résultat net de l'exercice 2013 est prévu à l’équilibre.
 <!-- /sommaire -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Institut national de l’audiovisuel Programme n° 845 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2556,7 +2484,6 @@ Par ailleurs, en vertu de la loi n°2006-961 du 1er août 2006 relative au droit
 - assurer la conservation et la valorisation du patrimoine audiovisuel - constituer et transmettre les savoirs et les compétences - assurer la maîtrise de l'emploi et de la masse salariale et optimiser la gestion
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2013 PROJET ANNUEL DE PERFORMANCES Programme n° 845 Institut national de l’audiovisuel 81 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2579,7 +2506,6 @@ Par ailleurs, en vertu de la loi n°2006-961 du 1er août 2006 relative au droit
 ### INDICATEUR 3.3 Part des ressources propres rapportées aux ressources totales
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Institut national de l’audiovisuel Programme n° 845 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2013 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2626,7 +2552,6 @@ Nombre d’heures disponibles sur Internet pour les particuliers. Sources des do
 Cet objectif répond à un nouvel axe fort du développement de l'INA détaillé dans le COM 2010-2014 : explorer et diffuser de nouveaux savoirs sur l'audiovisuel et le monde de l'image, afin de s'affirmer comme un pôle de renommée internationale pour l'enseignement et la recherche sur les médias. L’indicateur retenu mesure l'efficacité des formations d'enseignement supérieur de l'établissement (l’indicateur sur le nombre de doctorants est abandonné, car peu pertinent pour mesurer la qualité des activités de recherche menées à l'institut).
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 845 Institut national de l’audiovisuel 83 -->
 
 2.1 - Taux d'insertion professionnelle des diplômés : Deux cursus de niveau Bac+5 (« Production audiovisuelle » et « Gestion de patrimoine audiovisuel ») ont été ouverts en 2007, et un cursus de niveau Bac+3 en 2010 (« Documentaliste multimédia »). L'INA doit garantir l'adéquation de ses formations professionnelles avec les besoins des recruteurs. Le taux d'insertion professionnelle des diplômés d'INAsup permet d'apprécier l'efficacité de la formation délivrée par l'école. Le taux est désormais établi en rapportant le nombre de diplômés bénéficiant d’un contrat de travail quel qu’il soit en lien avec la formation nombre d’étudiants ayant reçu un diplôme.
 
@@ -2669,7 +2594,6 @@ Précisions méthodologiques
 Coût du personnel permanent, rapporté aux charges d'exploitation (somme des coûts de personnels et des coûts de fonctionnement).
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Institut national de l’audiovisuel Programme n° 845 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2013 -->
 
 Sources des données : INA, rapports d’exécution du COM 2005-2009 et COM 2010-2014. Les charges de personnel permanent rapportées aux charges d’exploitation sont en hausse. Le taux passe de 56,8 % (prévision 2012) à 57,5 % (prévisions 2013). En effet, les charges de personnel permanent intègrent l’effet année pleine des recrutements 2012 et les effets attendus de la mise en œuvre du nouvel accord collectif. Le personnel permanent bien que maîtrisé connaît donc une augmentation. A contrario, les charges de personnel non permanent et les charges externes sont très fortement contraintes en 2013 (en diminution respectivement de -7,2 % et -1,5 %). Ainsi la progression du numérateur et la baisse du dénominateur se traduisent par une variation de +0,4 point de l’indicateur.
 
@@ -2721,7 +2645,6 @@ La part des ressources propres rapportées aux ressources totales est prévue à
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 845 Institut national de l’audiovisuel 85 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2746,7 +2669,6 @@ La part des ressources propres rapportées aux ressources totales est prévue à
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Institut national de l’audiovisuel Programme n° 845 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2769,7 +2691,6 @@ La part des ressources propres rapportées aux ressources totales est prévue à
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 845 Institut national de l’audiovisuel 87 -->
 
 <!-- tableau id=p087-t237 pages=87 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2782,7 +2703,6 @@ La part des ressources propres rapportées aux ressources totales est prévue à
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Institut national de l’audiovisuel Programme n° 845 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
 ### DÉPENSES FISCALES5
 
@@ -2808,7 +2728,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^5]: 5 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable. 6 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2012 ou 2011) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 845 Institut national de l’audiovisuel 89 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2822,7 +2741,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Institut national de l’audiovisuel Programme n° 845 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -2897,7 +2815,6 @@ Totaux 92 405 809 0 0 0
 Les crédits ouverts en LFI sont intégralement consommés en année N. Il n’y a donc pas d’engagements sur années antérieures non couverts par des paiements.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 845 Institut national de l’audiovisuel 91 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2923,7 +2840,6 @@ Les crédits ouverts en LFI sont intégralement consommés en année N. Il n’y
 Pour 2013, il est proposé d’allouer à l’Institut national de l’audiovisuel (INA) une dotation totale de ressources publiques de 90,5 M€ HT, en baisse de 0,5 % par rapport à la LFI 2012. Dans ce contexte de réduction de la dotation publique, l'INA va revoir le dimensionnement de l'ensemble de ses projets en 2013 pour absorber l'effort d'économie demandé, tout en maintenant l’ensemble de ses missions prévues par la loi. L’institut concentrera ainsi ses moyens sur ses grandes orientations : la sauvegarde des archives, la valorisation des collections et la transmission des savoirs et des compétences. L’Institut poursuivra en 2013 le Plan de sauvegarde et de numérisation (PSN) initié en 1999, ainsi que la migration des archives déjà numérisées vers un nouveau format informatique, le JPEG 2000, garantissant la pérennité des images sur le long terme de même que leur déclinaison en différents formats d’exploitation adaptés aux usages actuels. Grâce aux nouveaux financements obtenus en 2012 à travers le Fonds national pour la société numérique, dans le cadre des Investissements d’avenir, l’INA sera en mesure d’élargir le périmètre du PSN à des fonds radiophoniques particulièrement menacés, dont les archives de RFO. L’Institut intensifiera sa politique de prise de mandats commerciaux, consistant à numériser et commercialiser des fonds audiovisuels appartenant à des détenteurs privés. Il s’agit ainsi pour l’INA de renforcer et compléter son fonds historique, dans un contexte où les droits audiovisuels qui lui sont dévolus par la loi tendent à se restreindre (baisse des activités de production des chaînes de l’audiovisuel public, extinction après un délai de cinquante ans des droits de producteur transmis à l’Ina). Dans le domaine de la valorisation des collections auprès du grand public, le lancement d’une nouvelle version du site Ina.fr fin 2012 permettra de rester au plus près des nouveaux usages des internautes, dans le cadre d’une stratégie de déclinaison de l’offre sur tous les écrans, du téléphone mobile à la télévision connectée. Avec l’opération « Mémoires partagées », l’INA a également expérimenté un élargissement de son travail de mise en valeur des images aux archives dites « amateurs », en lançant un appel à contributions, sur une région et / ou par grandes thématiques nationales. Cette démarche collaborative viserait à permettre de mettre les images personnelles des Français en regard des archives professionnelles dont dispose l’INA, dans un dialogue inédit visant à enrichir la mémoire audiovisuelle collective. Elle est conçue pour s’appuyer largement sur les initiatives déjà prises au plan régional ou local en termes de collecte et de restitution d’images amateurs, et ce en coopération étroite avec les acteurs locaux concernés dont notamment les collectivités territoriales et les médiathèques régionales. Concernant la transmission des savoirs et des compétences, l’INA poursuivra en 2013 le développement de son activité de formation professionnelle, en veillant toujours à proposer une offre répondant de manière optimale à l’évolution des besoins des professionnels. Dans le domaine de la formation initiale, un accent particulier sera mis sur l’intégration professionnelle des diplômés. En 2013, l’Institut souhaite également développer l’offre  « Ina Expert » à l’international : forte de ses expériences passées dans de nombreux pays tels que l’Arabie Saoudite, le Cambodge, ou plus récemment Cuba, l’entreprise valorisera de manière volontariste l’ensemble de ses expertises, qu’il s’agisse de la conservation et de la numérisation des images, de la valorisation et de la commercialisation des droits associés, ou encore de la formation aux métiers de l’audiovisuel. Enfin, l’Institut poursuivra sa réflexion sur l’évolution des ses emprises immobilières et finalisera ses études de son projet immobilier à Bry-sur-Marne.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Institut national de l’audiovisuel Programme n° 845 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 ### LES COMPTES PREVISIONNELS DE L’INA EN 2013
 
@@ -2942,7 +2858,6 @@ Pour 2013, il est proposé d’allouer à l’Institut national de l’audiovisu
 Les charges de personnel affichent une hausse de 2,5 % par rapport au budget prévisionnel 2012. Ce taux intègre l’effet année pleine des recrutements 2012, l’augmentation structurelle de la masse salariale (effet « glissement, vieillesse, technicité ») et la mise en place de l’accord collectif (le positionnement des métiers dans une nouvelle grille de classification entraînant inévitablement des coûts de transition et d'harmonisation salariale). Des efforts importants seront faits sur le personnel non permanent, dont notamment les « intermittents » (relevant des annexes VIII et X de la convention UNEDIC de l'assurance chômage) en diminution de 7,2 %. Les charges de personnel représentent 53,9 % des charges d’exploitation de l’INA. Les autres charges d’exploitation sont estimées à 41,0 M€, en retrait de 1,5 %. L’INA a déjà fortement puisé dans sa capacité de réduction des dépenses (notamment par une optimisation des procédures d'achats) en 2011, en économie de 3,7% par rapport au budget et 3,9% par rapport au COM. Cette nouvelle contraction de 1,5 % en 2013 est un objectif ambitieux pour l’INA, car une part importante des charges correspond à des marchés ou contrats conclus pour plusieurs années. Le résultat 2013 vise l’équilibre.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 845 Institut national de l’audiovisuel 93 -->
 
 <!-- tableau id=p093-t127 pages=93 -->
 |  | Compte de résultat de l'INA › (en millions d’euros hors taxes) | 2011 › Réalisé | 2012 › Budget | 2013 › PLF | PLF 2013 / Réalisé 2011 › Écart | PLF 2013 / Réalisé 2011 › Évolution | PLF 2013 / Budget 2012 › Écart | PLF 2013 / Budget 2012 › Évolution |

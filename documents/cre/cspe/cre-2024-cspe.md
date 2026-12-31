@@ -51,7 +51,6 @@ L’annexe 3 de la présente délibération contient par ailleurs la liste des c
 [^4]: 4 Les trois opérateurs concernés sont : Régie électrique de Fontaine au Pire, Oui Energy et BULB France.
 
 <!-- p. 2 -->
-<!-- entete-page: Délibération n°2024-216 5 décembre 2024 -->
 
 ## 1. Mise à jour des charges de service public de l’énergie liées aux boucliers tarifaires et amortisseurs au titre de 2023
 
@@ -85,7 +84,6 @@ Les modalités d’évaluation des charges sont détaillées dans l’annexe 6 d
 [^5]: 5 Voir annexe 1.
 
 <!-- p. 3 -->
-<!-- entete-page: Délibération n°2024-216 5 décembre 2024 -->
 
 ## 2. Réévaluation par la CRE du montant total des charges à compenser en 2024
 
@@ -119,7 +117,6 @@ Le détail par opérateur figure à l’annexe 1.
 [^6]: 6 Délibération de la CRE n° 2023-200 du 13 juillet 2023, telle que modifiée par la délibération n°2023-293 du 21 septembre 2023.
 
 <!-- p. 4 -->
-<!-- entete-page: Délibération n°2024-216 5 décembre 2024 -->
 
 La répartition des charges à compenser en 2024 est détaillée par action dans le Tableau 3. Seul le détail de l’action 8 est modifié par la présente délibération par rapport à la répartition présentée dans la délibération du 11 juillet 2024.
 
@@ -158,7 +155,6 @@ La répartition des charges à compenser en 2024 est détaillée par action dans
 (1) Les frais d’intermédiation sont composés des frais de gestion de la Caisse des dépôts et consignations et de ceux de Powernext pour la mise aux enchères des garanties d’origine en électricité.
 
 <!-- p. 5 -->
-<!-- entete-page: Délibération n°2024-216 5 décembre 2024 -->
 
 ## 3. Réévaluation par la CRE du montant total des charges à compenser en 2025
 
@@ -224,7 +220,6 @@ La répartition des charges à compenser en 2025 est détaillée par action dans
 (1) Les frais d’intermédiation sont composés des frais de gestion de la Caisse des dépôts et consignations et de ceux de Powernext pour la mise aux enchères des garanties d’origine en électricité.
 
 <!-- p. 8 -->
-<!-- entete-page: Délibération n°2024-216 5 décembre 2024 -->
 
 ## 4. Obligation de se présenter à la déclaration de reliquats au titre des amortisseurs 2023 avant le 31 mars 2025
 
@@ -239,7 +234,6 @@ Les fournisseurs d’énergie ayant bénéficié des amortisseurs électricité 
 [^7]: 7 Délibération de la Commission de régulation de l’énergie du 18 juillet 2024 portant communication sur l’organisation du guichet obligatoire de septembre 2024 de déclaration finale de charges de service public au titre du dispositif d’amortisseurs prévu par la loi de finances pour 2023
 
 <!-- p. 9 -->
-<!-- entete-page: Délibération n°2024-216 5 décembre 2024 -->
 
 ## Décision de la CRE
 

@@ -73,7 +73,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2008 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Direction de l’action du Gouvernement Mission 7 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS DE LA MISSION
 
@@ -90,7 +89,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Direction de l’action du Gouvernement Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2008 -->
 
 ## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -118,7 +116,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2008 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Direction de l’action du Gouvernement Mission 9 -->
 
 ## PRÉSENTATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -143,7 +140,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2008 Coordination du travail gouvernemental Programme n° 129 11 -->
 
 ## PROGRAMME 129
 
@@ -162,7 +158,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Coordination du travail gouvernemental Programme n° 129 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -187,7 +182,6 @@ Le programme « coordination du travail gouvernemental » rassemble, sous la res
 - le soutien. Huit autorités administratives indépendantes - dont la haute autorité de lutte contre les discriminations et pour l’égalité (HALDE) à compter de 2008 - intervenant dans divers secteurs et que le législateur a entendu rattacher au budget des services du Premier ministre, relèvent également de ce programme. Par ailleurs, les subventions versées par l’État à l’Ordre de la Légion d’Honneur et à l’Ordre de la Libération, rattachées précédemment au programme 213 de la mission « Justice », sont désormais intégrées au sein du programme à compter de 2008. Les principales priorités de ce projet de budget visent à poursuivre les efforts entrepris en matière de renforcement des fonctions de stratégie et de prospective, de garantie de la qualité de la réglementation et de progression de la sécurité des systèmes d’information. La progression des moyens en faveur de la lutte contre les discriminations confiée à la HALDE figure également désormais parmi les priorités du programme. La spécificité de ce programme rend difficile l’élaboration d’une véritable stratégie d’ensemble englobant des objectifs et indicateurs s’inscrivant dans une perspective pluriannuelle. Une amélioration tant quantitative que qualitative a cependant été apportée pour l’année 2008. Ainsi la plupart des objectifs et indicateurs arrêtés a fait l’objet de modifications substantielles par rapport à 2007 afin d’être véritablement pertinents, utiles, solides, vérifiables et pouvant être audités, et répondant de manière équilibrée aux attentes des citoyens, des contribuables et des usagers. Par ailleurs, le secrétariat général du Gouvernement a retenu comme objectif stratégique la nécessité de s’assurer de la publication, dans les meilleurs délais, des décrets d’application des lois, qui sera dorénavant suivie à travers deux indicateurs. D’une façon générale, 2008 doit marquer une progression dans l’appropriation de la démarche de performance au sein des services du Premier ministre.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2008 PROJET ANNUEL DE PERFORMANCES Programme n° 129 Coordination du travail gouvernemental 13 -->
 
 ## RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -224,7 +218,6 @@ Le programme « coordination du travail gouvernemental » rassemble, sous la res
 - INDICATEUR 8.1 : Nombre de réclamations traitées par an et par un ETP d’agent traitant
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Coordination du travail gouvernemental Programme n° 129 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -252,7 +245,6 @@ Le programme « coordination du travail gouvernemental » rassemble, sous la res
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2008 CRÉDITS DU PROGRAMME Programme n° 129 Coordination du travail gouvernemental 15 -->
 
 <!-- tableau id=p015-t254 pages=15 -->
 - **Titre** : 2008 / CRÉDITS DE PAIEMENT
@@ -276,7 +268,6 @@ Le programme « coordination du travail gouvernemental » rassemble, sous la res
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Coordination du travail gouvernemental Programme n° 129 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -302,7 +293,6 @@ Le programme « coordination du travail gouvernemental » rassemble, sous la res
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2008 CRÉDITS DU PROGRAMME Programme n° 129 Coordination du travail gouvernemental 17 -->
 
 <!-- tableau id=p017-t254 pages=17 -->
 - **Titre** : 2007 / CRÉDITS DE PAIEMENT
@@ -326,7 +316,6 @@ Le programme « coordination du travail gouvernemental » rassemble, sous la res
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Coordination du travail gouvernemental Programme n° 129 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 <!-- tableau id=p018-t237 pages=18 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -353,7 +342,6 @@ Le programme « coordination du travail gouvernemental » rassemble, sous la res
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2008 CRÉDITS DU PROGRAMME Programme n° 129 Coordination du travail gouvernemental 19 -->
 
 ## PRÉSENTATION DES DÉPENSES FISCALES1
 
@@ -374,7 +362,6 @@ Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules
 [^1]: 1 Les dépenses fiscales sont décrites dans le tome II de l’annexe au projet de loi de finances intitulée « Évaluation des voies et moyens ». Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier et précisées dans le projet annuel de performances. Lorsqu’aucun montant ne figure, la lettre « ε » signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que le chiffrage de cette mesure fiscale n’est pas disponible lors de la mise sous presse de cette annexe, mais figure en revanche dans le tome II de l’annexe « Évaluation des voies et moyens ». Le cas échéant, les dépenses fiscales sur impôts locaux relatives au programme sont présentées dans un autre tableau. La catégorie de « dépenses fiscales sur impôts locaux » élargit la notion de « dépense fiscale » aux mesures dérogatoires applicables aux impôts directs locaux présentant un impact direct sur les ressources et les charges de l'État (mesures compensées par l’État, et dégrèvements d’impôts directs locaux).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Coordination du travail gouvernemental Programme n° 129 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -428,7 +415,6 @@ Action n°13 (5,30%)
 Action n°14 (0,20%)
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 129 Coordination du travail gouvernemental 21 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -445,7 +431,6 @@ Les services du Premier ministre constituent un ensemble administratif diversifi
 -optimiser la gestion budgétaire et financière du programme en bénéficiant des marges de manœuvre offertes par la LOLF, - mettre en œuvre une politique transversale de gestion des ressources humaines applicable à toutes les directions et services regroupés dans le programme, - développer une mutualisation progressive des moyens de fonctionnement.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Coordination du travail gouvernemental Programme n° 129 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 ## Acteurs et pilotage du programme
 
@@ -486,7 +471,6 @@ ACTION n° 13 : Ordre de la Légion d’honneur
 ACTION n° 14 : Ordre de la Libération
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 129 Coordination du travail gouvernemental 23 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -533,7 +517,6 @@ Les crédits inscrits au titre de cette action permettent aussi le financement d
 - la Commission des Archives constitutionnelles de la Vème République (créée par le décret n° 2002-581 du 25 avril 2002).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Coordination du travail gouvernemental Programme n° 129 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 ## ACTION n° 02 Coordination de la sécurité et de la défense
 
@@ -552,7 +535,6 @@ Le rôle du Secrétariat général de la Défense nationale est orienté autour 
 Cette action regroupe les crédits de rémunérations et certains crédits de fonctionnement du Secrétariat général des affaires européennes (SGAE). Administration de mission placée sous l'autorité directe du Premier ministre, le SGAE couvre l'ensemble des domaines définis par le traité sur l'Union, à l'exception de la politique étrangère et de sécurité commune (PESC) qui reste de la seule compétence du ministère des Affaires étrangères, pour autant que cette politique ne fasse pas appel à des instruments communautaires. Le SGAE est également compétent pour les questions traitées dans le cadre de l'Organisation de coopération et de développement économiques (OCDE) et, depuis quelques années, du Codex alimentarius ; il en va de même pour les questions traitées dans le cadre d'autres institutions ou organisations internationales, lorsqu'elles relèvent de la compétence communautaire et font, à ce titre, l'objet d'une coordination communautaire (Organisation mondiale du commerce, Conférence des Nations Unies sur le commerce et le développement, etc.).
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 129 Coordination du travail gouvernemental 25 -->
 
 ## ACTION n° 04 Coordination sectorielle
 
@@ -579,7 +561,6 @@ La commission d’accès aux documents administratifs, créée par la loi n° 78
 - de prononcer des sanctions à l’encontre de l’auteur d’une infraction aux prescriptions en matière de réutilisation d’informations publiques ;
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Coordination du travail gouvernemental Programme n° 129 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 - d’établir, chaque année, un rapport qui est rendu public ;
 
@@ -608,7 +589,6 @@ Au sein de cette action, trois autorités administratives indépendantes partici
 La commission nationale de contrôle des interceptions de sécurité est chargée de veiller au respect des dispositions du titre II « des interceptions de sécurité » de la loi n° 91-646 du 10 juillet 1991 relative au secret des correspondances émises par la voie des télécommunications. Elle est également chargée, conformément à l’article 6 de la loi n° 2006-64 du 23 janvier 2006 relative à la lutte contre le terrorisme, du contrôle des opérations de communications de données prévues par l’article L34-1-1 du Code des postes et des communications électroniques.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 129 Coordination du travail gouvernemental 27 -->
 
 ## 2. Commission consultative du secret de la Défense nationale
 
@@ -633,7 +613,6 @@ Créé par la loi du 17 janvier 1989, le Conseil supérieur de l'audiovisuel (CS
 La direction des services administratifs et financiers du Premier ministre assure les missions d’administration générale destinées à fournir à l’ensemble des services du Premier ministre les moyens de leur fonctionnement et de leur activité. Dans ce cadre, la direction des services administratifs et financiers assure la fonction de soutien dans les domaines suivants :
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Coordination du travail gouvernemental Programme n° 129 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 -ressources humaines ; - programmation, budget, gestion financière et commande publique ; - systèmes d’information ; - patrimoine et logistique.
 
@@ -652,7 +631,6 @@ Les attributions déléguées au secrétaire d’État chargé de la prospective
 Institué par le décret n° 2006-260 du 6 mars 2006, le Centre d’analyse stratégique a été créé auprès du Premier ministre pour apporter, dans des délais compatibles avec l’action gouvernementale, une expertise pluridisciplinaire et de haut niveau, et pour contribuer à la définition et à la mise en œuvre des orientations stratégiques du Gouvernement. Il fait appel, pour nourrir ses travaux et analyses, à des compétences extérieures à l’administration, en particulier des universitaires, chercheurs et représentants de la société civile. Il travaille en étroite association avec les institutions homologues de nos principaux partenaires étrangers, en particulier au sein de l’Union européenne. Dans cette perspective, le Centre d’analyse stratégique réalise des missions de veille, d’expertise et d’aide à la décision pour la mise en œuvre des politiques publiques. A cette fin, il élabore, à la demande du Premier ministre ou de sa propre initiative, dans le cadre d’un programme de travail, des rapports, recommandations ou avis. Dans la définition des options stratégiques de la France, il prend notamment en compte celles définies au niveau communautaire et contribue, en lien avec le secrétariat général des affaires européennes, à la préparation des programmes de mise en œuvre des objectifs de long terme fixés par les organes communautaires compétents. Sont notamment visés les « programmes nationaux de réforme » élaborés dans le cadre de la stratégie de Lisbonne. Le Centre d’études prospectives et d’informations internationales constitue un service à part entière du Centre d’analyse stratégique tout en bénéficiant d’un statut particulier fixé par le décret n° 78-353 du 20 mars 1978. Il suit les questions relatives aux échanges internationaux et les principales économies étrangères. Principal centre français d’étude et de recherche en économie internationale, il est régulièrement consulté par les grands organismes internationaux (Commission européenne, Organisation mondiale du commerce, Fonds monétaire international, Banque mondiale).
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 129 Coordination du travail gouvernemental 29 -->
 
 ## 3. Conseil de l'emploi, des revenus et de la cohésion sociale
 
@@ -685,7 +663,6 @@ Cette action comprend les subventions allouées à trois organismes :
 -l’Institut de recherches économiques et sociales (IRES) est une association régie par la loi de 1901 dont la fonction est de répondre aux besoins exprimés par les organisations syndicales représentatives dans le domaine de la recherche économique et sociale ; - l’Institut français des relations internationales (IFRI) est un centre indépendant de recherche, d’information et de débat sur les grandes questions internationales. Créé en 1979, l’IFRI est une association régie par la loi de 1901 reconnue d’utilité publique, en partie financée par une subvention d’État ;
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Coordination du travail gouvernemental Programme n° 129 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 -l’Institut des relations internationales et stratégiques (IRIS) est une association régie par la loi de 1901 ayant pour vocation de participer au débat stratégique français et de contribuer à le vivifier. ACTION n° 12 Haute autorité de lutte contre les discriminations et pour l’égalité
 
@@ -700,7 +677,6 @@ Les finalités propres de l'action sont les suivantes :
 -l’origine demeure le critère le plus souvent invoqué par les personnes qui s’estiment victimes de discrimination (33%); le second critère regroupe « santé » et « handicap » (18%) ; - l’emploi est toujours le domaine dans lequel le plus grand nombre de réclamations s’expriment (43%). Par ailleurs, 30 954 appels ont été enregistrés sur le n° Azur 08 1000 5000 entre le 1er janvier et le 31 décembre 2006 : les appelants ont été conseillés et orientés. En 2005, la HALDE avait enregistré 1 410 dossiers dont 363 étaient clos au 31 décembre ; la HALDE a, en 2006, traité 2 143 dossiers. Le délai moyen de traitement des dossiers est passé de 91 jours à 113 jours fin 2006. En 2006, le Collège a ordonné 344 mesures parmi lesquelles 151 recommandations adressées au gouvernement, aux collectivités publiques ou aux entreprises. Le Collège a fait usage au cours de cet exercice des nouveaux pouvoirs que lui a confiés le législateur : 20 transactions ont été proposées parmi lesquelles, au 31 décembre, 16 étaient acceptées et transmises aux parquets pour homologation. Dans les autres hypothèses, quand la gravité des faits l’exigeait, il a transmis les dossiers aux procureurs de la République : 42 dossiers ont été transmis à ce titre en 2006. Il a également procédé à des rappels à la loi. Le Collège a eu recours à la médiation lorsque celle-ci paraissait le mieux à même de résoudre le problème soulevé. Par ailleurs, toujours au titre des nouveaux pouvoirs, le Collège a décidé de présenter des observations devant des juridictions dans 48 dossiers (art. 13 nouveau de la loi du 30 décembre 2004). Le nombre de réclamations qui ont trouvé une issue au cours de l’instruction par la HALDE avant même une présentation au Collège a plus que triplé en 2006 par rapport à 2005, ce qui confirme la reconnaissance du rôle régulateur de la HALDE et son autorité. d) Principales actions à conduire :
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 129 Coordination du travail gouvernemental 31 -->
 
 1 - Le traitement des réclamations individuelles dont elle aura été saisie par les victimes ainsi que les réclamations dont elle se sera saisie d'office. 2 - La poursuite des actions de sensibilisation et de présentation en direction des entreprises, des collectivités locales, des professionnels et institutionnels dans le secteur du logement. 3 - L’engagement d’une politique de partenariats avec les responsables de l’éducation nationale. 4 - L’approfondissement des coopérations avec les homologues canadiens, anglais, belges et allemands dans le cadre de la lutte contre les discriminations et pour l’égalité. ACTION n° 13 Ordre de la Légion d’honneur
 
@@ -715,7 +691,6 @@ Cette action comprend trois missions qui se rapportent à la gestion des ordres 
 Cette action regroupe les crédits en faveur du budget de l’Ordre de la Libération. Les moyens de cet Ordre, dont le chancelier est l'ordonnateur principal, sont essentiellement constitués d’une subvention pour charges de service public.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -736,7 +711,6 @@ Dans l’exercice de sa mission de coordination interministérielle, le secréta
 Précisions méthodologiques : Sources des données : les données sont fournies par le service de documentation du secrétariat général du Gouvernement Cet indicateur vise à mesurer le taux d’exécution des lois promulguées depuis le début de la législature, compte tenu d’un délai raisonnable de six mois entre la promulgation d’une loi et la publication des décrets d’application. Modalités de calcul : nombre de décrets d’application des lois promulguées entre le début de la 13ème législature et le 30 juin de l’année N qui sont effectivement publiés entre le début de la 13ème législature et le 31 décembre de l’année N / nombre total de décrets nécessaires à l’application des lois promulguées entre le début de la 13ème législature et le 30 juin de l’année N
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 129 Coordination du travail gouvernemental 33 -->
 
 ## INDICATEUR 1.2 : Taux d’exécution des lois promulguées au cours de la dernière session parlementaire
 
@@ -765,7 +739,6 @@ Cet objectif vise à mesurer la performance du Service d’Information du Gouver
 Précisions méthodologiques : Sources des données : les données sont fournies par le département production multimédia du SIG. L’audience est fournie par l’outil de mesure disponible Stat@gouv. La société @t Internet (Xiti) fournit l’outil utilisé (Xiti est labellisé par Diffusion Contrôle, ex-OJD, organisme certificateur) ; Médiamétrie fournit le nombre d’internautes français (Observatoire des Usages Internet). Cet indicateur résulte d’une consolidation de données fournies par les indicateurs dont dispose chacun des ministères pour calculer l’audience de leurs sites dans le cadre du projet mis en place par le SIG, Stat@gouv. Le taux de pénétration des sites gouvernementaux au sein de la population internaute française est représentatif d’une activité de coordination et de conception interministérielle croissante du SIG. Le site du Premier ministre joue d’abord un rôle de portail des sites publics. Après le développement de Stat@gouv, le département multimédia du SIG s’est aussi engagé dans la mise en œuvre de E-regie, dispositif de mutualisation des bannières de campagnes de communication sur les sites gouvernementaux. Le développement d’un dispositif de syndication de contenus, l’animation du club webmestres où se diffuse le savoir-faire Internet du SIG permettent enfin de considérer que se développe désormais un véritable réseau des sites publics où la fonction de coordination prend tout son sens et produit des résultats susceptibles de mesure. Le taux de pénétration des sites gouvernementaux au sein de la population internaute française permet ainsi une approche interministérielle de l’audience des sites Internet gouvernementaux rapportée à l’évolution de la population internaute française donc sans bénéficier mécaniquement de sa progression continue. Modalités de calcul : moyenne du nombre de visiteurs uniques mensuels sur l’ensemble des sites gouvernementaux sur l’année / moyenne mensuelle du nombre d’internautes français sur l’année X 100
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 ## OBJECTIF n° 3 : Maîtriser le coût de la fonction de soutien assurée par la direction des services administratifs et financiers (DSAF)
 
@@ -809,7 +782,6 @@ Précisions méthodologiques : Sources des données : les données seront issues
 - origine de la mesure des surfaces : relevées AUTOCAD des bâtiments.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 129 Coordination du travail gouvernemental 35 -->
 
 Remarque : l’écart entre 2005 et 2006 pour le coût d’exploitation provient de la part des "menues réparations" évaluée à 300 K€ environ en 2005 et 1 200 K€ en 2006. Le chiffre 2005 provient des tableaux de synthèse du SPSI, le chiffre 2006 de la comptabilité : dépenses 2006 du compte PCE "entretien des bâtiments" (n°611531). Le chiffre 2005 est donc probablement sous-évalué. Il conviendra à l’avenir de se référer au compte PCE cité pour mesurer la part des menues réparations dans l’exploitation.
 
@@ -840,7 +812,6 @@ L’accès au droit, la pédagogie du droit, la reconnaissance des droits, l’a
 Précisions méthodologiques : Sources des données : service informatique / direction des affaires administratives et financières (DAAF)
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 Le Médiateur de la République, par l’accès au droit, vise à mettre à la disposition des citoyens des lieux où ils peuvent obtenir une information générale sur leurs droits et obligations ainsi qu’une assistance et un accompagnement dans leurs relations avec l’administration. Cela passe entre autres choses par des délais d’instruction raisonnables. Modalités de calcul : calcul des écarts entre 2 dates (unité : jour). A noter que le chiffre de prévision PAP 2007 correspond à l’indicateur « pourcentage des dossiers traités en moins de 130 jours » qui est modifié pour le PAP 2008. OBJECTIF n° 5 : Eclairer la décision politique en offrant une expertise reconnue
 
@@ -872,7 +843,6 @@ Précisions méthodologiques : Sources des données : le suivi des publications 
 Précisions méthodologiques : Sources des données : les données de fréquentation du site sont issues des statistiques de consultation livrées par une société prestataire; le taux de satisfaction est mesuré par une enquête auprès des abonnés de la Note de veille. Outre la participation dans la définition et la mise en œuvre des orientations stratégiques du Gouvernement, l’activité du Centre d’analyse stratégique se caractérise par la réalisation d’un programme de travail annuel. Cet indicateur permet de mesurer l’intérêt porté aux travaux réalisés par le Centre, qui doit se signaler par la qualité de son expertise. Modalités de calcul : l’indicateur rend compte du nombre de visites du site du Centre d’analyse stratégique : www.strategie.gouv.fr. Le taux de satisfaction est calculé comme suit : au numérateur figure le nombre d’abonnés à la Note de veille s’étant déclarés satisfaits des travaux du CAS ; au dénominateur, le nombre total des abonnés à la « Note de veille » ayant répondu à l’enquête.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 129 Coordination du travail gouvernemental 37 -->
 
 ## OBJECTIF n° 6 : Améliorer la sécurité des systèmes d’information de l’Etat
 
@@ -893,7 +863,6 @@ Précisions méthodologiques Source de données : Les données de base sont les 
 L’année 2005 a été marquée par le lancement, le 31 mars, de la télévision numérique terrestre (TNT), avec une desserte qui a atteint 50 % de la population métropolitaine dès octobre 2005. Fruit des multiples travaux conduits au cours des années antérieures, notamment par le Conseil supérieur de l’audiovisuel (CSA), ce triplement de l’offre de chaînes gratuites a donné lieu à un vif engouement dans les zones desservies et ce succès a suscité de fortes attentes dans le reste du territoire. Dans ce contexte, l’accès rapide de l’ensemble de nos concitoyens aux programmes de la TNT, dont les conditions ont été identifiées en octobre 2005 dans un rapport établi à la demande du Premier ministre conjointement par le CSA et par la Direction du développement des médias (DDM), constitue un objectif prioritaire du Gouvernement. Même si l’atteinte des cibles fixées dépend désormais pour une large part des coordinations internationales de fréquences conduites sous l’égide du ministre chargé de l’Industrie, cet objectif a été retenu comme objectif transversal pour le programme 129 « coordination du travail gouvernemental », dès lors que sa poursuite continue à mobiliser fortement les effectifs et les crédits du CSA et, au titre notamment de la préparation de la législation et de la réglementation nécessaires, ceux de la DDM.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 ## INDICATEUR 7.1 : Déploiement de la télévision numérique terrestre (TNT) sur le territoire métropolitain
 
@@ -913,7 +882,6 @@ L’année 2005 a été marquée par le lancement, le 31 mars, de la télévisio
 Les missions de la HALDE sont de lutter contre les discriminations prohibées par la loi et les engagements internationaux souscrits par la France, d'accompagner les victimes dans la constitution de leur dossier et de les informer de la procédure adaptée à leur cas, d'identifier et  de promouvoir les bonnes pratiques pour faire entrer dans les faits le principe d'égalité. La haute autorité a également pour mission de formuler des avis auprès du Gouvernement, du Parlement et des autorités publiques pour faire progresser la lutte contre les discriminations en proposant des évolutions du droit et des pratiques. Comme l'indique le rapport de la haute autorité pour 2005, son Collège a estimé, dès son installation, que sa première mission était de traiter les réclamations dont il était saisi. Son souci a été de les traiter de façon efficace, dans l’intérêt des victimes. Cet objectif rejoint celui des pouvoirs publics, puisque la loi du 31 mars 2006 pour l'égalité des chances donne à la HALDE un nouveau pouvoir de transaction amiable, assorti d'amendes transactionnelles pouvant atteindre 3 000 € pour une personne physique et 15 000 € pour une personne morale. C'est pourquoi l'objectif stratégique retenu dans le projet annuel de performance pour 2008 par la haute autorité est d’assurer la prise en charge efficace des dossiers de réclamations qui lui sont adressés.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 129 Coordination du travail gouvernemental 39 -->
 
 ## INDICATEUR 8.1 : Nombre de réclamations traitées par an et par un ETP d’agent traitant
 
@@ -929,7 +897,6 @@ Les missions de la HALDE sont de lutter contre les discriminations prohibées pa
 Précisions méthodologiques : le nombre de réclamations en cours de traitement par an par un ETP d'agent traitant peut varier d'une année à la suivante en fonction d'une part d'une hausse ou d'une baisse du nombre de nouvelles réclamations et, d'autre part, de la plus ou moins grande complexité des réclamations reçues (effet report sur l'année suivante des dossiers complexes toujours en cours d'instruction).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -973,7 +940,6 @@ Précisions méthodologiques : le nombre de réclamations en cours de traitement
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 41 -->
 
 ## ÉVOLUTION DES EMPLOIS
 
@@ -1007,7 +973,6 @@ L’ancienneté moyenne n’est globalement pas très élevée. Ce phénomène e
 La plus grande part des flux identifiés provient d’agents faisant des passages relativement brefs dans les services du Premier ministre qui font un appel massif à l’accueil en détachement. Les chiffres ci-dessous ne tiennent pas compte des recrutements de contractuels occasionnels lors de la période estivale. Hypothèses de sorties : - Sorties définitives (départs à la retraite, fins de contrats …) : 78 - Autres départs (promotions, détachement, disponibilité, CLD, congé formation et congé parental ...) : 82 Total des sorties : 160 Date moyenne de sortie : - Titulaires : juillet - Contractuels : août Hypothèses d’entrées : - Entrées directes externes (concours, contrat ...) : 109 - Autres entrées (promotions, retour de détachement ou de disponibilité et accueil en détachement) : 117 Total des entrées : 226
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 Date moyenne d’entrée : - Titulaires : juin - Contractuels : juin En 2008, les modifications de la structure d’emploi du programme « coordination du travail gouvernemental » résultent de l’intégration de la Haute autorité de lutte contre les discriminations et pour l’égalité (HALDE), précédemment rattachée au programme « accueil des étrangers et intégration », ainsi que de la création du secrétariat d’Etat auprès du Premier ministre chargé de la prospective et de l’évaluation des politiques publiques, rattaché à l’action 11 « stratégie et prospective ». S’agissant de la HALDE, le transfert porte sur 80 ETPT, incluant 7 créations d’ETPT qui correspondent à des « extensions en années pleines » de mesures de créations d’emplois réalisées en 2007. Par ailleurs, 10 ETPT sont créés au secrétariat d’Etat auprès du Premier ministre chargé de la prospective et de l’évaluation des politiques publiques et rattachés à l’action 11.
 
@@ -1033,7 +998,6 @@ Date moyenne d’entrée : - Titulaires : juin - Contractuels : juin En 2008, le
 Créations et suppressions d’emplois : Dans le cadre des travaux préparatoires au projet de loi de finances pour 2008, 34 suppressions d’emploi et 33 créations ont été décidées pour le programme. Par ailleurs, 12 mesures d’ordre et 7 « extensions année pleine » ont été réalisées. Enfin, la suppression de 25 ETPT correspondant à la correction technique du plafond d’emplois a été répartie entre les différents services du programme 129. La ventilation des créations et suppressions d’emplois par catégorie est détaillée dans la justification au premier euro de chaque action. Transferts sortants : 9 ETPT, dont 1 contractuel catégorie A, un agent titulaire de catégorie A, 5 agents de catégorie B et 2 de catégorie C, appartenant au  Services du Premier ministre travaillant pour le Contrôleur budgétaire et comptable ministériel sont transférés vers le ministère du budget, des comptes publics et de la fonction publique (MBCPFP), ainsi que les crédits correspondant. Transferts entrants : Le SGDN bénéficie de 2 transferts d’emplois, l’un provenant du ministère des affaires étrangères, l’autre de la direction générale des douanes et des droits indirects (TRACFIN) dans le cadre de la participation de ces entités au bon fonctionnement de l’équipe du haut responsable à l’intelligence économique.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 43 -->
 
 Mesures exceptionnelles inscrites en loi de finances pour 2008 : La création de 6 postes a été intégrée dans le schéma d’emploi et attribuée au SGAE pour permettre l’élaboration, l’alimentation et la maintenance du site Internet consacré à la « Présidence française de l’Union européenne ». Activité des services : Au sein du programme se distinguent d’une part, l’ensemble des services concourant directement aux missions constitutionnelles dévolues au Premier ministre, d’autre part, des instances qui lui sont rattachées mais qui jouissent d’une large autonomie fonctionnelle. Cette deuxième catégorie regroupe chacune des autorités administratives indépendantes (notamment le Conseil supérieur de l’audiovisuel, Médiateur de la République, et la Haute autorité de lutte contre les discriminations et pour l’égalité), les instances liées à l’action de défense et protection des libertés et, dans un moindre degré d’autonomie, le Centre d’analyse stratégique et le Secrétariat général de la Défense nationale. Répartition en % des catégories d’emplois au sein du programme 129.
 
@@ -1057,7 +1021,6 @@ Mesures exceptionnelles inscrites en loi de finances pour 2008 : La création de
 L’effectif comporte une forte majorité de fonctionnaires (74,15 %). S’écarte de ce schéma l’action 11 « stratégie et prospective » (30,70 %) où la forte proportion des contractuels tient au fait que les organismes qui la composent doivent rechercher des compétences extrêmement ciblées en rapport avec l’objet des études qui leur sont confiées. Dans les autres services, les contractuels exercent leurs fonctions en majorité dans des métiers pour lesquels n’existe pas de filière organisée au sein de la fonction publique et notamment les métiers de la communication, de la publication et l’informatique de haut niveau. La répartition par catégorie de fonctionnaires fait ressortir un taux de catégories A+ et A supérieur au quart de l’effectif (30,10 %). La proportion particulièrement forte de catégories A+ et A observée dans l’action 04 « coordination sectorielle » s’explique par les activités réglementaires ou de pilotage de projet essentielles dans les missions qui sont confiées aux services qui la compose. Les autorités administratives indépendantes que sont le Médiateur de la République,  le Conseil supérieur de l’audiovisuel et la Haute autorité de lutte contre les discriminations et pour l’égalité présentent une caractéristique similaire, leur activité de régulation et de médiation étant également fortement porteuse pour les catégories supérieures de la fonction publique. A l’inverse, présentent un fort taux de catégorie C, l’action 01 « coordination du travail gouvernemental » dans laquelle pèse le personnel de soutien de l’activité des cabinets (secrétariats et intendance), l’action 08 « défense et protection des libertés » qui est essentiellement composée d’instances consultatives dont les membres sont rémunérés sur des collaborations. L’action 10 « soutien », enfin, répond à une logique de mutualisation des services au nombre desquels l’accueil, l’entretien mobilier et immobilier ainsi que la gestion et le fonctionnement du parc automobile.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 <!-- tableau id=p044-t193 pages=44 -->
 - **Titre** : Ventilation des emplois - Plafond 2008
@@ -1105,7 +1068,6 @@ L’effectif comporte une forte majorité de fonctionnaires (74,15 %). S’écar
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 45 -->
 
 <!-- tableau id=p045-t151 pages=45 -->
 - **Titre** : Ventilation des crédits * - Plafond 2008
@@ -1161,7 +1123,6 @@ L’effectif comporte une forte majorité de fonctionnaires (74,15 %). S’écar
 * La ventilation des crédits de titre 2 est indicative
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 ## ÉLÉMENTS SALARIAUX
 
@@ -1174,7 +1135,6 @@ Mesures générales : Le PLF 2008 a été construit avec l'hypothèse d'une vale
 Le montant global des prestations sociales relatives aux services soutenus par l’action 10 « soutien », s’élève à 1 910 000 €.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 47 -->
 
 <!-- tableau id=p047-t165 pages=47 -->
 - **Titre** : Prestations sociales prises en charge par l’Etat (hors famille) : Ces prestations se répartissent comme suit :
@@ -1193,7 +1153,6 @@ Ces prestations sont calculées sur la base de la moyenne observée les années 
 - les autres prestations : Des aides financières non remboursables (plafonnée à 1 500 € par agent) sont accordées après enquête sociale et examen des dossiers par la commission sociale qui se réunit chaque mois. Elles sont destinées à aider les agents à résoudre une difficulté financière ponctuelle. Le montant de ces aides est évalué sur la base des dépenses constatées les années précédentes à 40 000 €. Des aides exceptionnelles sont versées aux retraités, aux veufs et aux orphelins pour un montant de 18 200 €, elles concernent une cinquantaine d’agents. Ces sommes sont versées au moment des fêtes de Noël. Pour les veufs et les retraités, le montant alloué est de 330 € par bénéficiaire disposant d’une faible pension de retraite. L’aide versée aux orphelins est réservée aux enfants de moins de 21 ans dont le parent est décédé alors qu’il était en activité, elle s’élève à 580 € par bénéficiaire.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 Action sociale du ministère :
 
@@ -1221,7 +1180,6 @@ Commentaires : La hausse du ratio bureautique entre 2006 et 2008 conduit aux obs
 - cette baisse est toutefois contrebalancée par une augmentation significative des crédits de fonctionnement (+ 617 715 €) et d’investissement (+ 1 719 632 € correspondant à l’achat de logiciels, de matériels informatiques notamment) sur la période retenue.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 49 -->
 
 ## VENTILATION DES CREDITS DEMANDES PAR DESTINATION ET TITRE
 
@@ -1275,7 +1233,6 @@ PAP 2008 / Programme : COORDINATION DU TRAVAIL GOUVERNEMENTAL
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 PAP 2008 / Programme : COORDINATION DU TRAVAIL GOUVERNEMENTAL
 
@@ -1327,7 +1284,6 @@ PAP 2008 / Programme : COORDINATION DU TRAVAIL GOUVERNEMENTAL
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 51 -->
 
 <!-- tableau id=p051-t173 pages=51 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1350,7 +1306,6 @@ PAP 2008 / Programme : COORDINATION DU TRAVAIL GOUVERNEMENTAL
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -1390,7 +1345,6 @@ PAP 2008 / Programme : COORDINATION DU TRAVAIL GOUVERNEMENTAL
 - Service d’information du Gouvernement (SIG) Les crédits de fonctionnement s’élèvent à 5,96 M€ en AE et en CP. Ce montant de crédits se décompose en quatre actions correspondant à la structure du service après sa réorganisation : 1 - Action analyse : 2,9 M€ en AE et CP. Il s'agit d'honorer les montants minima des marchés pluriannuels du SIG dans ce domaine (1,8 M€), et d'être en mesure de répondre aux demandes complémentaires d'études du cabinet du Premier ministre.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 53 -->
 
 2 - Action stratégie : 1,2 M€. Il s’agit de faire fonctionner la coordination interministérielle de l'achat d'espace dans le cadre du marché coordonné par le SIG, de poursuivre l'exécution des autres marchés à vocation interministérielle (media training, assistance à la communication de crise) pour 0,8 M€ et d’être en mesure d'assurer directement une ou deux campagnes de communication de faible envergure en liaison avec l'actualité. 3 - Action conception : 1,5 M€. Il s’agit d’assurer le soutien et le fonctionnement technique des sites Internet gérés par le SIG (premier-ministre.gouv.fr ; grippeaviaire.gouv.fr ; etc...), de poursuivre l'exécution des marchés de gestion interministériels des sites Internet (statistiques de trafic, mutualisation des campagnes de bannières) et de poursuivre la publication du "mensuel du Gouvernement". 4 - Ressources : 0,36 M€. Il s’agit de poursuivre l'exécution des marchés de sous-traitance des revues de presse.
 
@@ -1418,7 +1372,6 @@ Les crédits d’intervention sont destinés aux subventions aux fondations et a
 Le plafond d’emplois du SGDN augmente de 1 ETPT par rapport à 2007, soit 363,5 ETPT, uniquement en raison des transferts d’emplois. Deux transferts d’emplois sont effectués au profit du SGDN, l’un provenant du ministère des affaires étrangères, l’autre de la direction générale des douanes et droits indirects (TRACFIN) dans le cadre de la participation de ces entités au bon fonctionnement de l’équipe du haut responsable à l’intelligence économique. Un transfert d’emploi du SGDN est effectué au profit du ministère du budget, des comptes publics et de la fonction publique dans le cadre de la mesure transversale de transfert des personnes des départements de contrôle budgétaire.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1456,7 +1409,6 @@ Le plafond d’emplois du SGDN augmente de 1 ETPT par rapport à 2007, soit 363,
 - Les besoins en matériel informatique courant s’élèvent à 1 610 000 € (AE=CP), ce qui représente un coût annuel par agent de 4 429 €. Ce montant prend en compte les consommables informatiques, les postes informatiques ainsi que les périphériques. Les impératifs de sécurité mais aussi l’activité de la direction centrale de la sécurité des systèmes d’information expliquent le montant du coût par agent.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 55 -->
 
 ## SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -1482,7 +1434,6 @@ Secrétariat général de la défense nationale (SGDN) : Le budget d’investiss
 -la recherche et le développement dans la prévention des risques nucléaires, radiologiques, biologiques et chimiques ; - les transmissions et réseaux sécurisés ; - la sécurité des systèmes d’information ; - l’intelligence économique. 3 140 000 € en AE et 3 282 000 € en CP permettront de financer l’acquisition de matériels spécifiques ainsi que la recherche et le développement dans le domaine de la prévention des risques nucléaires, radiologiques, biologiques et chimiques. En 2008, un programme spécifique au détachement central interministériel sera lancé. 15 351 000 € en AE et 11 818 000 € en CP seront consacrés aux transmissions et réseaux sécurisés. L’importance de ce montant s’explique par la poursuite de deux projets fondamentaux, SIMS et ISIS. Le projet SIMS, lancé en 2005, correspond au renouvellement de la passerelle de messagerie du Centre de transmissions gouvernemental. Le projet ISIS correspond à la conception et au déploiement dans l’ensemble des ministères d’un intranet sécurisé et dédié. Au delà de ces deux projets, plusieurs opérations liées notamment au réseau Rimbaud sont prévues. 2 920 000 € en AE et 2 791 000 € en CP sont prévus pour des opérations liées à la sécurité des systèmes d’information. Une partie sera consacrée à la réalisation d’études. Une autre partie sera consacrée à l’acquisition de matériels spécifiques nécessaires à la direction centrale de la sécurité des systèmes d’information dans le cadre de son activité.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 29 000 €  (AE=CP) sont destinés à la réalisation d’études dans le domaine de l’intelligence économique. 1 800 000 € (AE=CP) seront consacrés à un programme de rénovation des locaux du SGDN et l’acquisition de matériels informatiques et de télécommunications. 18 300 000 € en AE et 10 300 000 € en CP seront consacrés à deux projets interministériels. Produits de sécurité. L’année 2008 sera en outre marquée par la poursuite d’un programme de développement des produits de sécurité informatique.  15 000 000 € (AE) et 4 200 000 € (CP) serviront à financer ce programme à vocation interministérielle qui profitera à l’ensemble des systèmes d’information gouvernementaux. ACTION n° 03 : Coordination de la politique européenne
 
@@ -1526,7 +1477,6 @@ Le Secrétariat général des affaires européennes (SGAE) a bénéficié de la 
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 57 -->
 
 ## Secrétariat général des affaires européennes (SGAE)
 
@@ -1568,7 +1518,6 @@ Les crédits de fonctionnement consacrés aux dépenses immobilières couvrent l
 - contractuels : 35 ETPT .
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1602,7 +1551,6 @@ Le départ de la commission d’indemnisation des victimes de spoliation du prog
 - contractuels : 3 ETPT . Le plafond des crédits de personnels est fixé à 1 089 000 €.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 59 -->
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1646,7 +1594,6 @@ Les dépenses de fonctionnement de la CADA (55 000 €) sont consacrées au trai
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 ## EFFECTIFS
 
@@ -1695,7 +1642,6 @@ Les crédits consacrés au fonctionnement courant couvrent :
 - les achats non liés aux locaux : 62 500 € - les services extérieurs : 1 296 500 € Ces crédits correspondent à 1 359 000 € d’AE et 1 359 000 € de CP.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 61 -->
 
 <!-- tableau id=p061-t154 pages=61 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -1741,7 +1687,6 @@ Le plafond d’ETPT des quatre AAI composant l’action 08 « défense et protec
 L’action « Défense et protection des libertés » regroupe les crédits de fonctionnement des trois autorités administratives indépendantes suivantes :
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 - Commission nationale de contrôle des interceptions de sécurité (CNCIS) : 82 000 € Les crédits de fonctionnement de la CNCIS se déclinent selon les natures de dépenses suivantes : les charges immobilières (21 000 €), les télécommunications (13 500 €), les missions de contrôle (14 000 €), les frais d'édition du rapport public d'activité (5 000 €) ainsi que des dépenses diverses (fournitures, locations de matériel, entretien,…) évaluées à 28 500 €.
 
@@ -1777,7 +1722,6 @@ Les nouvelles missions confiées au CSA par la loi du 5 mars 2007 relative à la
 Par ailleurs le plafond d’autorisation d’emploi est rehaussé de 2 unités suite aux détachements de deux agents de France Telecom.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 63 -->
 
 5 - Le GVT solde s’élève à + 1,5 %.
 
@@ -1830,7 +1774,6 @@ Les crédits de fonctionnement prévus pour le CSA dans le projet de loi de fina
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 <!-- tableau id=p064-t228 pages=64 -->
 - **Titre** : Les crédits d’investissement demandés pour le CSA dans le projet de loi de finances pour 2008 s’élèvent à 30 000 euros en AE et CP, correspondant au remplacement d’un véhicule. ACTION n° 10 : Soutien
@@ -1868,7 +1811,6 @@ Les services soutenus par la direction des services administratifs et financiers
 - les cabinets du Premier ministre et des ministres rattachés, - le haut commissariat aux solidarités actives contre la pauvreté, - le secrétariat général du Gouvernement, - le service d’information du Gouvernement (SIG), - la direction générale de l’administration et de la fonction publique (DGAFP), - la direction du développement des médias (DDM), - la commission nationale consultative des droits de l’homme (CNCDH), - la commission d’accès aux documents administratifs (CADA), - le comité stratégique pour le numérique (CSN), - des services administratifs : Secrétariat général de la mer, Mission interministérielle de vigilance et de lutte contre les dérives sectaires (MIVILUDES),
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 65 -->
 
 - plusieurs commissions consultatives rattachées aux services centraux : comité d’enquête sur le coût et le rendement des services publics, commission supérieure de codification, commission des archives constitutionnelles de la Vème République, - le centre d’analyse stratégique (CAS), pour des prestations concernant les secteurs des ressources humaines, du patrimoine, de la logistique et des systèmes d’information définies dans le cadre d’une convention de gestion, - la direction des services administratifs et financiers (DSAF). Les crédits prévus sont destinés à couvrir les dépenses suivantes :
 
@@ -1917,7 +1859,6 @@ Les dépenses d’exploitation - qui comprennent le nettoyage, la maintenance, l
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 - les loyers : 16 386 974 € en AE et en CP Les loyers sont de deux natures :
 
@@ -1961,7 +1902,6 @@ L’hôtel Matignon, résidence du Premier ministre, ne fait pas l’objet d’u
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 67 -->
 
 - les frais de représentation : 1 200 000 € (AE et CP) Ces dépenses concernent principalement les cabinets du Premier ministre et des ministres rattachés (885 000 €).
 
@@ -1994,7 +1934,6 @@ L’hôtel Matignon, résidence du Premier ministre, ne fait pas l’objet d’u
 - les permanences en économie sociale et familiale et juridique (3 200 €) ;
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 - les frais de gestion des dossiers de prêts accordés aux agents des services du Premier ministre au Crédit Municipal de Paris (6 200 €) ;
 
@@ -2030,7 +1969,6 @@ Les crédits d’investissement  sont destinés à couvrir :
 - la rénovation des portes et fenêtres des cours des hôtels ministériels (800 000 € en AE et 200 000 € en CP) ;
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 69 -->
 
 - la restauration du clos et du couvert de l’hôtel de Broglie au 35 rue Saint Dominique (750 000 € en AE et 200 000 € en CP) ;
 
@@ -2076,7 +2014,6 @@ Les crédits d’investissement  sont destinés à couvrir :
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 ## 1. L’évaluation des politiques publiques
 
@@ -2105,7 +2042,6 @@ Les crédits de fonctionnement du Centre d’analyse stratégique et des organis
 - les dépenses d’entretien immobilier s’élèvent à 0,44 M€. Les dépenses informatiques et de télécommunications (0,74 M€) sont consacrées à l’acquisition de matériels, périphériques et consommables (0,22 M€), à l’acquisition et la maintenance logicielle (0,14 M€), à la téléphonie (0,22 M€) et aux autres dépenses informatiques (0,16 M€).
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 71 -->
 
 <!-- tableau id=p071-t154 pages=71 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -2134,7 +2070,6 @@ L'IRIS est un des principaux animateurs du débat stratégique en France et s'at
 - de nombreuses études pour les institutions françaises et européennes sur les questions stratégiques et internationales. L'IRIS a une politique de publication très active avec un annuaire "L'Année Stratégique", une revue trimestrielle "La revue internationale et stratégique", une collection d'ouvrages "Enjeux stratégiques", une lettre hebdomadaire envoyée à 12 000 abonnés ainsi que son site internet (www.iris-france.org) visité par 85 000 internautes individualisés par mois. La subvention à l’IRIS se décompose en dépenses de fonctionnement, pour la prise en charge de deux salaires et d’un responsable des publications (0,075 M€) et en dépenses pour l’organisation de colloques, forums et séminaires (0,141 M€).
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 <!-- tableau id=p072-t151 pages=72 -->
 - **Titre** : ACTION n° 12 : Haute autorité de lutte contre les discriminations et pour l’égalité
@@ -2168,7 +2103,6 @@ Les effectifs prévus pour la Haute autorité de lutte contre les discrimination
 La haute autorité de lutte contre les discriminations et pour l'égalité a été créée par la loi n° 2004-1486 du 30 décembre 2004. Au titre de 2007, son budget global y compris les crédits de personnel a été autorisé à 11,6 M€ (6,2 M€ de crédits de personnel et 5,4 M€ de crédits de fonctionnement). En 2007, la HALDE a atteint son rythme de croisière et consolide ses procédures. Durant le premier semestre, 3 500 réclamations ont été enregistrées par la haute autorité. La discrimination liée à l'origine est de loin la première cause de saisine (33 %) et les discriminations à l'emploi sont les plus nombreuses. Pour 2008, 6,4 M€ sont demandés pour les dépenses de fonctionnement hors personnel.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 73 -->
 
 <!-- tableau id=p073-t151 pages=73 -->
 - **Titre** : ACTION n° 13 : Ordre de la Légion d’honneur
@@ -2210,7 +2144,6 @@ Il est prévu une subvention pour charges de service public à la Grande Chancel
 Il est prévu une subvention pour charges de service public à la Chancellerie de l’Ordre de la Libération d’un montant de 869 000 € en autorisations d’engagement et en crédits de paiement. Des éléments complémentaires figurent dans la partie « Opérateurs » du projet annuel de performance.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLF 2008 -->
 
 # OPÉRATEURS
 
@@ -2251,7 +2184,6 @@ Il est prévu une subvention pour charges de service public à la Chancellerie d
 (2) Emplois hors plafond d’emplois du ministère. (4) Emplois hors plafond d’emplois du ministère, à défaut de chiffrage en ETPT et en ETP.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2008 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 75 -->
 
 ## PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -2296,7 +2228,6 @@ La ressource 2008 (6,53 M€) correspond à la dotation 2007 (6,29 M€) simplem
 Les 79 ETPT pour 2008 correspondent à un maintien de la situation existante auquel s’ajoute un transfert d’un poste (un catégorie A+ estimé à 150 K€) provenant du ministère de la Défense.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLF 2008 -->
 
 L’évolution constatée en 2007 des emplois de l’IHEDN (+3 postes) s’explique par le transfert de 3 ETPT en provenance du ministère de l’éducation nationale (position statutaire de détachement auprès de l’IHEDN et dotation budgétaire correspondante). Les 79 ETPT se décomposent en 35 militaires et 44 civils, dont 34 titulaires et 10 contractuels. Par ailleurs, 7 emplois supplémentaires correspondent à des mises à disposition non remboursées en provenance de différents ministères. CHANCELLERIE DE L’ORDRE DE LA LIBÉRATION
 
@@ -2307,7 +2238,6 @@ L’Ordre de la Libération, deuxième ordre national après celui de la Légion
 Le site de l’Ordre de la Libération a eu 589 000 visiteurs cette année soit 40% de plus qu’en 2005, et enregistre déjà 290 000 visiteurs pour les 5 premiers mois de 2007. Le site a, cette année, été partiellement traduit en espagnol. La fréquentation du Musée de l’Ordre de la Libération est de 160 000 visiteurs pour l’année, dont 64 groupes ayant fait la demande d’un conférencier. Il s’agit essentiellement de groupes scolaires, d’associations d’anciens combattants, d’associations diverses, d’unités militaires, mais aussi à l’occasion d’interviews, de tournages et documentaires. L’Ordre de la Libération a attribué 27 secours aux Compagnons ou familles de Compagnons, aux Médaillés de la Résistance française, pour un montant annuel moyen de 2 309 euros.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2008 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 77 -->
 
 <!-- tableau id=p077-t157 pages=77 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -2355,7 +2285,6 @@ Les objectifs de la grande chancellerie, du musée national et des maisons d'éd
 - l'efficacité socio-économique : les orientations posées par le Président de la République relatives aux ordres nationaux doivent permettre de veiller à ce que tous les milieux socio-professionnels soient représentés, à l'équilibre géographique des promotions, à ce qu'à tous les niveaux hiérarchiques, chacun soit récompensé et à ce que les femmes y soient davantage présentes.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLF 2008 -->
 
 - l'efficacité de la gestion en optimisant la fiabilisation des fichiers : la grande chancellerie de la Légion d'honneur a achevé la mise en place de l'informatisation des fichiers des décorés (Légion d'honneur, médaille militaire et ordre national du Mérite). La consultation du répertoire national d'identification des personnes physiques (R.N.I.P.P.) de l'I.N.S.E.E. a lieu tous les ans, de sorte que les effectifs connus à la grande chancellerie sont bien les effectifs réels.
 
@@ -2403,7 +2332,6 @@ Total
 [^25]: 25 364 Les prévisions des ressources propres pour 2007 représentent 1 594 K€ en AE/CP ; en 2006, le montant des produits constatés s’élèvent à 2 017 K€ en AE/CP dont 496 K€ de recettes en capital constituées de dons et legs. Pour 2008, les ressources propres sont prévues à hauteur de 1 611 K€ en AE/CP.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2008 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 79 -->
 
 <!-- tableau id=p079-t176 pages=79 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2414,7 +2342,6 @@ Total
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Coordination du travail gouvernemental Programme n° 129 ANALYSE DES COÛTS PLF 2008 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2489,7 +2416,6 @@ Ordre de la Libération
 AMENAGEMENT DU TERRITOIRE
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2008 Coordination du travail gouvernemental ANALYSE DES COÛTS Programme n° 129 81 -->
 
 <!-- tableau id=p081-t184 pages=81 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -2542,7 +2468,6 @@ Au sein du programme « Coordination du travail gouvernemental », l’action «
 - Stratégie et prospective.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Coordination du travail gouvernemental Programme n° 129 ANALYSE DES COÛTS PLF 2008 -->
 
 Pour ces actions, la DSAF assure la fonction de soutien dans les domaines suivants :
 
@@ -2595,7 +2520,6 @@ a) - La masse salariale est répartie en fonction du nombre d’équivalents tem
 - frais de déplacement, représentation et études : en fonction des crédits alloués par sous-action.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2008 Coordination du travail gouvernemental ANALYSE DES COÛTS Programme n° 129 83 -->
 
 ## 2) Ventilation des crédits vers d’autres programmes :
 
@@ -2612,7 +2536,6 @@ Les crédits après ventilation sont globalement supérieurs de 42,9 M€ à ceu
 - « Stratégie et prospective » (+ 2,2 M€).
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2008 Présidence française de l’Union européenne Programme n° 306 85 -->
 
 ## PROGRAMME 306
 
@@ -2629,7 +2552,6 @@ Les crédits après ventilation sont globalement supérieurs de 42,9 M€ à ceu
 <!-- /sommaire -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Présidence française de l’Union européenne Programme n° 306 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2652,7 +2574,6 @@ La France assurera la Présidence du Conseil de l’Union européenne du 1er jui
 -de coordonner la définition de la liste des événements, réunions et manifestations relevant de la PFUE arrêtée par le Premier ministre ; - d’évaluer le coût de ces événements et manifestations, en liaison avec les administrations concernées et d’en coordonner la mise en œuvre ; - d’arrêter, en liaison avec les administrations concernées, la programmation des crédits correspondants, de coordonner leur gestion et d’en rapporter l’exécution devant le Parlement ; - d’organiser les événements, manifestations et réunions relevant de la Présidence de la République, du Premier ministre et du ministère des affaires étrangères et européennes ; - de la communication, du mécénat, des modalités d’accréditation et de la définition des moyens d’associer la société civile aux événements et activités de la PFUE ; - d’assurer la coordination avec la saison culturelle européenne qui comprendra des manifestations artistiques et culturelles chez nos vingt-six partenaires, ainsi qu’un programme d’accueil des cultures européennes en France et de circulation des artistes et des œuvres en Europe.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2008 PROJET ANNUEL DE PERFORMANCES Programme n° 306 Présidence française de l’Union européenne 87 -->
 
 Pour la première fois, le Gouvernement a décidé que le SGPFUE sera placé sous l’autorité du Premier ministre, ce qui souligne son caractère interministériel et son importance au sein de l’action du Gouvernement. Ce choix, conforme à l’esprit de la LOLF, fait également suite aux recommandations de la Cour des comptes qui a préconisé le regroupement de l’ensemble des dépenses occasionnées par l’exercice de cette Présidence, pour donner plus de visibilité et de transparence dans l’autorisation parlementaire puis dans l’exécution budgétaire et pour faciliter les économies d’échelle. Le succès de notre Présidence est d’autant plus important que, étant donné l’entrée en vigueur souhaitée du traité modificatif en 2009, la France sera l’un des derniers pays – si ce n’est le dernier – à assurer une présidence semestrielle du Conseil européen et du Conseil des Relations extérieures de l’Union. Ces instances devraient en principe être présidées, après l’entrée en vigueur du nouveau traité, respectivement par un Président du Conseil européen, dont le mandat sera de deux ans et demi renouvelable une fois, et par un Haut représentant de l’Union pour les Affaires étrangères et la politique de sécurité. Pendant son semestre de Présidence, l’État-membre en charge se doit de laisser sa marque sur les dossiers prioritaires qu’il fera avancer, mais aussi sur l’image qu’il donne de lui-même et de sa culture, de sa modernité, de sa créativité et de sa capacité organisationnelle. Le programme 306 regroupe l’ensemble des crédits nécessaires aux manifestations qui engagent la France pendant sa Présidence de l’Union, soit en raison du calendrier européen, soit à la suite d’engagements politiques de notre pays, soit au motif des priorités qu’elle s’est fixées. Il comprend trois actions, qui retracent les dépenses additionnelles occasionnées par l’exercice de la Présidence de l’Union européenne et les travaux préparatoires :
 
@@ -2667,7 +2588,6 @@ Pour la première fois, le Gouvernement a décidé que le SGPFUE sera placé sou
 - INDICATEUR 1.1 : Perception de l’organisation de la présidence par les autres Etats membres de l’Union européenne
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Présidence française de l’Union européenne Programme n° 306 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2698,7 +2618,6 @@ Pour la première fois, le Gouvernement a décidé que le SGPFUE sera placé sou
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2008 Présidence française de l’Union européenne CRÉDITS DU PROGRAMME Programme n° 306 89 -->
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2725,7 +2644,6 @@ Pour la première fois, le Gouvernement a décidé que le SGPFUE sera placé sou
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Présidence française de l’Union européenne Programme n° 306 CRÉDITS DU PROGRAMME PLF 2008 -->
 
 <!-- tableau id=p090-t237 pages=90 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2738,7 +2656,6 @@ Pour la première fois, le Gouvernement a décidé que le SGPFUE sera placé sou
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 306 Présidence française de l’Union européenne 91 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -2762,7 +2679,6 @@ Action n°02 (43,16%)
 Action n°03 (10,00%)
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Présidence française de l’Union européenne Programme n° 306 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2008 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -2781,7 +2697,6 @@ ACTION n° 02 : Manifestations correspondant à l’initiative propre de la Pré
 ACTION n° 03 : Activités interministérielles ("Biens collectifs")
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2008 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 306 Présidence française de l’Union européenne 93 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -2800,7 +2715,6 @@ Les crédits de cette action sont destinés au financement des manifestations ou
 Il s’agit de dépenses interministérielles correspondant à des « biens collectifs » : les frais de fonctionnement du Secrétariat général de la Présidence française de l’Union européenne (SGPFUE), la communication, les accréditations et les frais de représentation de la Présidence.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Présidence française de l’Union européenne Programme n° 306 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2829,7 +2743,6 @@ Sources des données : des questionnaires anonymes seront systématiquement remi
 - mode de calcul : perception de l’organisation de la Présidence par les autres Etats membres (indice de satisfaction) = cumul des notes constatées / nombre de questionnaires renseignés au cours de la Présidence française de l’Union européenne.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 306 Présidence française de l’Union européenne 95 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -2851,7 +2764,6 @@ Sources des données : des questionnaires anonymes seront systématiquement remi
 Le programme 306 ne comporte que des dépenses de titre 3. Il ne comprend pas de crédits de titre 2, les effectifs du SGPFUE étant tous mis à disposition par les administrations concernées.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Présidence française de l’Union européenne Programme n° 306 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 <!-- tableau id=p096-t126 pages=96 -->
 | SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS | SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS | SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS |  |  |  |  |  |
@@ -2876,7 +2788,6 @@ Le programme 306 ne comporte que des dépenses de titre 3. Il ne comprend pas de
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 306 Présidence française de l’Union européenne 97 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -2910,7 +2821,6 @@ Il s’agit principalement de réunions ministérielles préparatoires, de réun
 -du transport, - de l’hébergement et des repas, - des interprètes, - de la location de la salle, si la réunion ne se déroule pas à Bruxelles, - des journalistes, - de la part des dépenses de sécurité revenant aux organisateurs des réunions.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Présidence française de l’Union européenne Programme n° 306 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 ## a) Dépenses liées au coût des manifestations imposées par le calendrier européen et le règlement intérieur du Secrétariat général du Conseil de l’Union européenne
 
@@ -2968,7 +2878,6 @@ Il s’agit de : a) manifestations ou événements correspondant à des initiati
 Ces manifestations correspondent à des initiatives de la France pendant son semestre de présidence. Sont prévues une quarantaine de manifestations ou événements, dont des réunions ministérielles ou avec la société civile, sur la Méditerranée, la Saison culturelle européenne, le 60e anniversaire de la Déclaration universelle des droits de l’Homme, le suivi de la Conférence de Rabat sur les migrations, les Journées européennes du développement, les États généraux du multilinguisme, les dix ans du Processus de Bologne, etc. Le total envisagé est de 42 M€.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 306 Présidence française de l’Union européenne 99 -->
 
 <!-- tableau id=p099-t151 pages=99 -->
 |  | Nombre de manifestations | Coût moyen par manifestation (M€) | AE (M€) | CP (M€) › 2008 | CP (M€) › 2009 |
@@ -3008,7 +2917,6 @@ L’ensemble des ministères a également fait état de besoins pour l’organis
 Il s’agit de dépenses interministérielles correspondant à des « biens collectifs » : les frais de fonctionnement du Secrétariat général de la Présidence française de l’Union européenne, la communication, les accréditations et les frais de représentation de la Présidence.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Présidence française de l’Union européenne Programme n° 306 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 <!-- tableau id=p100-t113 pages=100 -->
 | « Biens collectifs » | AE (M€) | CP (M€) › 2008 | CP (M€) › 2009 |

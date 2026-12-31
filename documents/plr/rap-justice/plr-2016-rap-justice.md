@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2016
 
@@ -119,7 +118,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Justice
 
@@ -134,7 +132,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Justice Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2016 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -161,7 +158,6 @@ S’agissant des emplois, le plafond d’emplois autorisés en loi de finances, 
 Pour l’ensemble de la mission, l’exécution s’établit à 280,24 M€ en AE et 237,18 M€ en CP, soit respectivement 66,80 % et 67,11 % des crédits ouverts. Sur le titre 2, la création de 1 546 emplois et la mise en œuvre de plusieurs mesures catégorielles ont consommé 65,80 M€.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2016 BILAN DE LA PROGRAMMATION PLURIANNUELLE Justice Mission 9 -->
 
 Concernant le hors titre 2, la consommation des crédits s’élève à 214,44 M€ en AE et 171,38 M€ en CP, soit 69,71 % des AE et 70,95 % des CP ouverts.
 
@@ -196,7 +192,6 @@ En augmentation de 14,6 % entre la LFI 2015 et la LFI 2016 en raison de l’impa
 L’exécution de l'aide juridictionnelle s’établit à 370,2 M€, en hausse de 4,5 % par rapport à l’exécution 2015 (354,4 M€). La réforme de l’aide juridictionnelle a été poursuivie, avec le relèvement de 6,3 % du plafond d’admission le 1er janvier 2016. Ce relèvement a permis une hausse importante du nombre d’admissions et l'amélioration significative de l'accès à la justice. Le relèvement de l’unité de valeur de référence qui sert au calcul de la rétribution des avocats de 22,5 € hors taxes à 26,5 € hors taxes à compter du 1er janvier 2016 et la réduction simultanée de la modulation géographique ont fait passer l'unité de valeur modulée moyenne de 24,09 € HT à 27,23 € HT, soit une progression de 13 %. Au bilan, grâce à ces mesures, tout en continuant à n’exclure du champ de l’aide aucune procédure judiciaire ou juridictionnelle, existante ou nouvelle, près de 10 % de nouveaux justiciables bénéficient de l’aide juridictionnelle et la rétribution des avocats pour leurs interventions dans le domaine juridictionnel augmente d’environ 15 %.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Justice Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2016 -->
 
 ### Aider les victimes
 
@@ -227,7 +222,6 @@ S'agissant de l'immobilier pénitentiaire, l'objectif majeur de l’amélioratio
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2016 BILAN DE LA PROGRAMMATION PLURIANNUELLE Justice Mission 11 -->
 
 ### OBJECTIF MJA.2 (P107.1) : Favoriser la réinsertion
 
@@ -266,7 +260,6 @@ S'agissant de l'immobilier pénitentiaire, l'objectif majeur de l’amélioratio
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Justice Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2016 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -323,7 +316,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2016 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Justice Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -394,10 +386,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Justice Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2016 -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2016 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Justice Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -485,10 +475,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Justice Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2016 -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2016 ANALYSE DES COÛTS Justice Mission 17 -->
 
 ## ANALYSE DES COÛTS
 
@@ -511,7 +499,6 @@ Pour la mission « Justice », les actions soutien se déversent vers les action
 - du programme 310 « Conduite et pilotage de la politique de la justice » vers les autres programmes de la mission « Justice » à l’exception du programme 335 « Conseil supérieur de la magistrature » pour lequel il n’y a pas de soutien mesurable en termes d’enjeu pour l’analyse des coûts. Au RAP 2016, 89 % des crédits du programme 310 (296 M€) se déversent ainsi au bénéfice des programmes 107 « Administration pénitentiaire », 166 « Justice judiciaire », 182 « Protection judiciaire de la jeunesse » et 101 « Accès au droit et à la justice » ;
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Justice Mission ANALYSE DES COÛTS PLR 2016 -->
 
 - au sein de chaque programme disposant d’actions support : les programmes 166, 107, 182 et 310 disposent chacun d’actions support (soutien et formation principalement) qui sont redéployées, en interne, au sein des actions de politiques publiques concernées. Pour le RAP 2016, ces déversements représentent la majorité des variations constatées ci-dessus : 36 % des crédits du programme 166 (1 146 M€) ; 10 % des crédits du programme 107 (339 M€) ; 17 % des crédits du programme 182 (138 M€) ; 4 % des crédits du programme 310 (14 M€) ;
 
@@ -522,7 +509,6 @@ Enfin les programmes 166, 107 et 182 bénéficient du versement de crédits ext�
 ### COMPARAISON PAR ACTION DES DÉPENSES COMPLÈTES ET DES CRÉDITS LFI COMPLETS
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2016 ANALYSE DES COÛTS Justice Mission 19 -->
 
 ### ANALYSE DES ÉCARTS ENTRE DÉPENSES COMPLÈTES ET CRÉDITS LFI COMPLETS
 
@@ -559,7 +545,6 @@ Pour le programme 101 « Accès au droit et à la justice », l’écart à la b
 - un solde négatif des mouvements budgétaires réalisés en gestion (arrêtés de reports, rattachements de fonds de concours et attributions de produits, décret d’annulation, décrets de transfert) qui ont minoré les crédits disponibles de 27,6 M€, les faisant passer de 366,6 M€ à 339 M€ ;
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Justice Mission ANALYSE DES COÛTS PLR 2016 -->
 
 - le déversement moindre effectué par les programmes 166 et 310 par rapports à la prévision (30 M€ contre 34,7 M€ prévus), soit un différentiel de 4,7 M€ (-14 %), s’expliquant principalement par la consommation moindre des ETPT (435 contre 525 prévus) servant de base de calcul des déversements pour frais de personnel.
 
@@ -612,7 +597,6 @@ Pour le programme 310 « Conduite et pilotage de la politique de la justice », 
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2016 ANALYSE DES COÛTS Justice Mission 21 -->
 
 <!-- tableau id=p021-t291 pages=21 -->
 - **Unité** : (en milliers d’euros)
@@ -648,7 +632,6 @@ La comptabilité patrimoniale est une comptabilité en droits constatés qui ref
 Les données relatives aux dépenses directes représentent la consommation des crédits de paiements (décaissements effectifs) au cours de l’exercice 2016, tant en matière de fonctionnement et de rémunération que d’investissement. La notion de coûts directs est, quant à elle, à la fois plus restrictive, car elle exclut les opérations d’investissement, et plus large car elle prend en compte les charges constatées en 2016, mais n’ayant pas donné lieu à décaissement ou n’ayant pas d’impact budgétaire en consommation de crédits de paiement sur ce même exercice.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Justice Mission ANALYSE DES COÛTS PLR 2016 -->
 
 ### Programme 166 « Justice Judiciaire »
 
@@ -689,7 +672,6 @@ Autres écritures sans impact budgétaire
 Des admissions en non valeur de titres de recettes irrécouvrables, ayant notamment été émis afin de récupérer des pénalités de retard envers un fournisseur dans l’exécution d’un marché public ont été prononcées par le ministère, pour un montant total de 2 M€.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2016 ANALYSE DES COÛTS Justice Mission 23 -->
 
 ### Programme 182 « Protection judiciaire de la jeunesse »
 
@@ -722,7 +704,6 @@ La diminution de 30 % du montant de cette avance traduit la volonté du ministè
 - Écritures de remises gracieuses ou admissions en non valeurs de 2 M€ venant solder des titres de perception irrécouvrables. En effet, la partie condamnée aux dépens qui ne bénéficie pas elle-même de l’aide juridictionnelle est tenue, sauf dispense totale ou partielle accordée par le juge, de rembourser au Trésor, dans la proportion des dépens mis à sa charge, les sommes avancées par l’État au titre de l’aide juridictionnelle. Ces créances sont recouvrables sur titres de perception, mais la situation financière des redevables ne leur permet pas toujours de s’en acquitter.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Justice Mission ANALYSE DES COÛTS PLR 2016 -->
 
 ### Programme 310 « Conduite et pilotage de la politique de la Justice »
 
@@ -753,7 +734,6 @@ Les autres opérations sans impact budgétaire, de 10 M€, comprennent des d’
 Les coûts directs, d’un montant de 4,1 M€ sont inférieurs de 0,2 M€ aux dépenses directes, cela est dû aux montants des opérations d’investissement, ces dernières se rapportant aux immobilisations incorporelles (réalisation de sites internet et intranet).
 
 <!-- p. 25 -->
-<!-- entete-page: PROGRAMME 166 -->
 
 # Justice judiciaire
 
@@ -770,7 +750,6 @@ Les coûts directs, d’un montant de 4,1 M€ sont inférieurs de 0,2 M€ aux 
 <!-- /sommaire -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Justice judiciaire Programme n° 166 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -799,7 +778,6 @@ L'année 2016 a été marquée en mai par la mise en ligne du portail d'informat
 Le SAUJ est à la fois un accueil centralisé et un point d’entrée sur le plan procédural. A terme, et lorsque les systèmes d'information, notamment en matière civile, seront modernisés dans le cadre du projet PORTALIS, tout justiciable s’y présentant pourra non seulement y être accueilli, mais il pourra également recevoir une information précise, introduire une demande ou une requête (autres que celles effectuées par voie d’assignation avec ministère d’avocat obligatoire) et être renseigné sur le déroulement de la procédure qui le concerne ou encore former un recours.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2016 RAPPORT ANNUEL DE PERFORMANCES Justice judiciaire Programme n° 166 27 -->
 
 S’agissant du domaine pénal, pour l’application CASSIOPÉE, l’année 2016 a vu naître un nouveau module « scellés », consacré à la gestion des pièces à conviction. Ce module est destiné à rationaliser la gestion des scellés. Par ailleurs, d'importants travaux techniques ont été engagés sur CASSIOPÉE en 2016 retardant certaines évolutions programmées, mais permettant de consolider l'applicatif.
 
@@ -820,7 +798,6 @@ Enfin, 75 emplois d’attachés ont été créés pour renforcer les cabinets de
 S’agissant des personnels qui collaborent à l’action de la justice : le paiement des cotisations sociales des collaborateurs occasionnels (COSP) du ministère de la Justice est effectif depuis la fin 2016 : en application du décret du 30 décembre 2015 modifié par le décret du 2 juin 2016 relatif à l'affiliation au régime général de sécurité sociale des personnes participant de façon occasionnelle à des missions de service public, le ministère de la justice a pris en charge, depuis le 1er janvier 2016, le paiement des cotisations sociales (parts salariale et patronale) des prestataires payés sur frais de justice et dont l'activité relève du statut des COSP, dans le cadre d'une solution transitoire, également applicable en 2017 et 2018, consistant en un versement centralisé des cotisations, sur la base des paiements réalisés sur l'année. Un premier versement de 23,1 M€ correspondant à une partie des mémoires payés du 1er janvier au 30 septembre 2016 aux collaborateurs occasionnels a été effectué en décembre 2016 auprès des organismes sociaux concernés.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Justice judiciaire Programme n° 166 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 L'objectif de maîtrise des frais de justice s’est enfin poursuivi en 2016 avec le suivi d’expérimentations innovantes et l'instauration d'outils de pilotage budgétaire : le ministère de la justice a lancé une expérimentation de recrutement d’une cinquantaine d’interprètes – traducteurs sur l’ensemble des cours d'appel, pour une période d’un an. Outre la réalisation d’économies, cette expérimentation vise à garantir un équilibre entre la qualité de la prestation, son coût, et ses délais de réalisation. La mise en place d’un logiciel de traduction dédié « sécurisé » avec la création d'un pôle de traducteurs internalisés en charge de la post édition est également en cours de réalisation.
 
@@ -829,7 +806,6 @@ De la même manière, l’instauration d’une réflexion achat permet de maîtr
 Parallèlement, avec le déploiement du portail CHORUS Portail Pro, les mémoires de frais de justice sont saisis par les prestataires sur le portail et traités intégralement depuis leur dépôt jusqu’au paiement, sous format dématérialisé. Ce nouveau circuit permet d'assurer une meilleure traçabilité et une connaissance précise de la dépense, à la maille « type de prestation ».
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2016 RAPPORT ANNUEL DE PERFORMANCES Justice judiciaire Programme n° 166 29 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -866,7 +842,6 @@ Parallèlement, avec le déploiement du portail CHORUS Portail Pro, les mémoire
 ### INDICATEUR 3.2 Nombre d'échanges dématérialisés des juridictions avec leurs partenaires
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -917,7 +892,6 @@ Pour le juge des enfants, il n’y a pas de mesure évaluative en février n+1, 
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 31 -->
 
 Commentaires techniques
 
@@ -982,7 +956,6 @@ Pour la Cour de cassation, il s'agit du délai moyen entre la date d'enregistrem
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 Commentaires techniques
 
@@ -1039,7 +1012,6 @@ Devant les tribunaux de grande instance, pour le parquet, au numérateur, il s�
 Pour l’ensemble des juridictions hors Cour de cassation, le dénominateur est constitué des ETPT traitant les activités affichées au numérateur. L'infocentre IRHIS ne peut pas encore fournir une mesure fiable des ETPT. Cet outil est en cours de développement pour traiter les données du système d'information des ressources humaines ministériel Harmonie. Pendant cette période transitoire les ETPT proviennent des déclaratifs demandés aux juridictions du programme dans le cadre des dialogues de gestion annuels. Les ETPT pour l’année N sont disponibles au mois de juin de l’année N+1. Dès lors, la valeur des sous-indicateurs n’est disponible que pour le PAP N+1.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 33 -->
 
 ### INDICATEUR 1.6 Nombre d’affaires civiles et pénales traitées par fonctionnaire
 
@@ -1092,7 +1064,6 @@ Source des données : les données sont traitées par le greffe de la Cour de ca
 Mode de calcul : il s’agit du nombre d’affaires civiles et pénales faisant l’objet d’une cassation partielle ou totale, avec ou sans renvoi, rapporté au nombre total de décisions rendues par les cours d’appel en matière civile et pénale et non plus rapporté aux seuls pourvois portés devant la Cour de cassation.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1123,7 +1094,6 @@ Nonobstant cette dégradation de l'indicateur, l'analyse des données statistiqu
 Il ressort de l'ensemble de ces éléments que la Cour de cassation a renoué en 2016 avec une activité soutenue dont les résultats devraient avoir un impact favorable sur l'indicateur en 2017.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 35 -->
 
 ### 1.1.2. Cours d’appel
 
@@ -1156,7 +1126,6 @@ S'agissant des cours d'appel de Paris et Versailles pour lesquelles des contrats
 Ainsi la Cour d’appel de Paris couvre pratiquement ses affaires nouvelles. Son stock ne s’est accru que de +300 affaires en 2016. Pour les années 2014 et  2015 le stock avait connu une hausse cumulée de +6 000 affaires.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 Le délai moyen de traitement, encore élevé à 22,3 mois fin 2016, était de 23 mois les deux années précédentes.
 
@@ -1189,7 +1158,6 @@ Ces premiers éléments laissent présager un accroissement sensible de l’acti
 Pour mémoire, l'activité civile du juge des libertés et de la détention a déjà connu une forte augmentation à la suite de la loi n° 2011-803 du 5 juillet 2011, relative aux droits et protection des personnes faisant l’objet de soins psychiatriques et aux modalités de leur prise en charge, modifiée par celle n° 2013-869 du 27 septembre 2013 (entrée en vigueur de la réforme au 1er septembre 2014). À ce titre l'activité constatée en 2013 et 2014 était de 70 000 affaires. Elle est passée à 79 000 en 2015 et 2016, soit une augmentation de +13 %.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 37 -->
 
 On rappellera que ces contentieux nécessitent une prise de décision dans des délais contraints ce qui est de nature à perturber le bon fonctionnement des tribunaux, notamment quand les contentieux des hospitalisations d’office et ceux relevant de la législation des étrangers y représentent des volumes conséquents.
 
@@ -1222,7 +1190,6 @@ Le délai moyen de traitement est stable à 5,8 mois.
 Concernant les tutelles « majeurs, » on constate une augmentation régulière des affaires nouvelles (191 000 en 2014, 201 000 en 2015 et 211 000 en 2016, soit +10 000 affaires chaque année). Le nombre d’ordonnances de gestion patrimoniale rendues dans le cadre des tutelles en cours est également en augmentation croissante, passant de 306 000 en 2014 à 320 000 en 2016 (+4,5 %). La gestion des dossiers de tutelles reste une activité extrêmement chronophage pour les tribunaux d’instance et dont la gestion est rendue complexe du fait d’un stock de dossiers en cours en hausse régulière (pas de données fin 2016, mais à fin 2015 les tribunaux déclaraient 707 000 dossiers en cours pour 695 000 en 2014 soit +2 %).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 Le nombre d’injonctions de payer connaît une diminution régulière ces dernières années, avec 466 000 procédures reçues en 2016 pour 492 000 en 2015 et 534 000 en 2014. Les procédures traitées couvrent les procédures reçues.
 
@@ -1255,7 +1222,6 @@ Au terme de l’année 2016, il est cependant encore prématuré de mesurer les 
 -la mise en œuvre de la réforme nécessite de la part des juridictions la mise en place de nouvelles organisations (création d’audiences, définition de calendriers de procédure…), à la fois dans le cadre d’une concertation interne à la juridiction, mais également d’échanges avec les chefs de cour et les acteurs locaux (barreaux, associations…) ;
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 39 -->
 
 -les juridictions doivent traiter deux stocks : celui des affaires antérieures au 1er août 2016 et celui des affaires enregistrées depuis cette date.
 
@@ -1292,7 +1258,6 @@ Par ailleurs, dans le cadre de la réforme portant sur le contentieux prud'homal
 Une quatrième cour va bénéficier d’un type de contrat équivalent (Angers) courant 2017.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### 1.2.2. Tribunaux de grande instance
 
@@ -1335,7 +1300,6 @@ Deux points contrarient néanmoins légèrement ces perspectives :
 - les dossiers de tutelles qui augmentent, et dont le suivi et le contrôle génèrent une charge lourde pour les greffes.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 41 -->
 
 ### INDICATEUR 1.3 : Délai moyen de traitement des procédures pénales
 
@@ -1374,7 +1338,6 @@ La situation évolue peu en 2015, avec un délai stable à 12,7 mois.
 Ce sont les tribunaux correctionnels qui jugent les affaires les plus complexes, dont la complexité moyenne est en hausse. Ainsi la plupart des procédures affiche des délais en hausse.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 Compte tenu des moyens dont disposent les juridictions, la part des affaires complexes jugées en audience correctionnelle « classique » se réduit. Depuis 2005 le nombre de jugements rendus est en baisse continue, passant de 389 000 en 2005 à 282 000 en 2015 au profit des procédures simplifiées (ordonnances pénales et comparution en reconnaissance préalable de culpabilité – CRPC -) dont le nombre évolue en moindre proportion depuis 2008 (190 000 à 220 000 décisions par an). Les jugements rendus par les tribunaux correctionnels ne représentent plus que 52 % de l'ensemble des décisions correctionnelles contre 65 % et plus avant 2010.
 
@@ -1403,7 +1366,6 @@ Une étude portée par la sous-direction de la statistique sur les chiffres de l
 La procédure la plus fréquemment utilisée à l’encontre des mineurs (92 % des mineurs jugés en 2013) est la « convocation aux fins de mise en examen », qui comporte une phase d’instruction menée par le juge des enfants. Cette phase nécessaire à un examen approfondi de la personnalité du mineur et offrant la possibilité de prendre des mesures pré-sententielles explique la durée longue de ces affaires. On relève le poids important des mesures pré-sententielles, stables en volume depuis 2010 (environ 35 000 par an) mais qui, au vu de la baisse du nombre de décisions, représentent 40 % de celles-ci en 2014 pour 30 % entre 2007-2009.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 43 -->
 
 ### INDICATEUR 1.4 : Nombre d'affaires civiles traitées par magistrat du siège
 
@@ -1446,7 +1408,6 @@ Toutefois, une procédure de remontée centralisée des activités des tribunaux
 Il convient cependant de souligner que le périmètre de l’activité des tribunaux d’instance a été profondément remanié à plusieurs reprises et le sera de nouveau à la faveur de la mise en œuvre de la loi du 18 novembre 2016 de modernisation de la justice du 21e siècle (contentieux des tutelles mineurs, surendettement, justice de proximité…), ce qui pose un problème de cohérence des indicateurs dans le temps.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### INDICATEUR 1.5 : Nombre d'affaires pénales traitées par magistrat du siège et du parquet
 
@@ -1491,7 +1452,6 @@ La ventilation des ETPT disponibles en 2016 pour le traitement des affaires civi
 Les données d’activité pénale des cours d’appel ne sont pas encore disponibles à ce jour.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 45 -->
 
 Le nombre d’affaires civiles traitées par les cours d’appel en 2016 a augmenté de +1,7 % alors que ETPT globaux de fonctionnaires sont restés stables. Au vu de cette tendance le ratio pourrait augmenter légèrement.
 
@@ -1530,7 +1490,6 @@ Comme pour le volet civil, la Cour de cassation a vu son nombre d’affaires nou
 Le calcul sur le volet pénal 2016 sera plus tardif car les données d’activité pénale des cours d’appel ne sont connues que vers fin avril.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### OBJECTIF N° 2
 
@@ -1594,7 +1553,6 @@ Le délai moyen de transmission des décisions, calculé entre la date à laquel
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 47 -->
 
 Commentaires techniques
 
@@ -1633,7 +1591,6 @@ Le nombre d’affaires poursuivables traité en 2016 est en forte augmentation (
 Les tribunaux de grande instance proposent une structuration de la réponse pénale proche de celle de 2014, avec une part équivalente des alternatives et des poursuites. Le surplus d’affaires entre ces deux années étant orienté en classement pour inopportunité.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 Le constat s’applique également aux mesures hors rappels à la loi, qui suivent une tendance identique à celle des affaires poursuivables. Le volume de ces mesures retrouve un niveau comparable à celui de 2014 (261 000 environ), et les mesures à « valeur ajoutée » restent à un niveau équivalent à celui des années précédentes.
 
@@ -1672,7 +1629,6 @@ Une réflexion est menée pour proposer un indicateur qui mesurera toujours le t
 À ce jour, le SID n'est pas encore en mesure de calculer des indicateurs de taux et délai d’exécution des peines. Il ne le sera que dans sa version 2.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 49 -->
 
 ### OBJECTIF N° 3
 
@@ -1722,7 +1678,6 @@ Pénal : procédures pénales
 Les services de gendarmerie nationale et de police nationale enregistrent leurs procédures sur l’outil d’échange, lequel transfère les données sur une base de stockage (base tampon). Les juridictions doivent ensuite accéder à cette base tampon pour créer ces affaires dans l’application pénale CASSIOPÉE.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1759,7 +1714,6 @@ Pour l’année à venir, on devrait ressentir les effets modérateurs qu’entr
 La mise en œuvre de ces leviers d’action permet d’établir une prévision de dépense par affaire de l’ordre de 310 € à l’horizon 2017. En comparaison d’une valeur cible à 280 €, cet objectif a été revu à la hausse en raison du contexte actuel nécessitant des enquêtes plus coûteuses et pour tenir compte de revalorisations tarifaires liées à la réforme des collaborateurs occasionnels du service public.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 51 -->
 
 Pour rester à périmètre identique, le calcul de ce ratio n’intègre pas le paiement des cotisations sociales salariales et patronales lié au statut des collaborateurs occasionnels du service public intervenu à la fin de l’année 2016.
 
@@ -1790,7 +1744,6 @@ C’est pour cette raison que les évolutions futures du nombre d’échanges se
 À horizon 2018 environ il faudra envisager de renouveler l’indicateur, car le taux de réalisation n’évoluera plus de façon significative.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Justice judiciaire Programme n° 166 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1823,7 +1776,6 @@ C’est pour cette raison que les évolutions futures du nombre d’échanges se
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Justice judiciaire Programme n° 166 53 -->
 
 <!-- tableau id=p053-t256 pages=53 lignes="Prévision LFI 2016|Consommation 2016" -->
 - **Titre** : 2016 / CRÉDITS DE PAIEMENT
@@ -1852,7 +1804,6 @@ C’est pour cette raison que les évolutions futures du nombre d’échanges se
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Justice judiciaire Programme n° 166 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1903,7 +1854,6 @@ C’est pour cette raison que les évolutions futures du nombre d’échanges se
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Justice judiciaire Programme n° 166 55 -->
 
 <!-- tableau id=p055-t237 pages=55 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1944,7 +1894,6 @@ C’est pour cette raison que les évolutions futures du nombre d’échanges se
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Justice judiciaire Programme n° 166 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1988,7 +1937,6 @@ C’est pour cette raison que les évolutions futures du nombre d’échanges se
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Justice judiciaire Programme n° 166 57 -->
 
 <!-- tableau id=p057-t138 pages=57 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
@@ -2037,7 +1985,6 @@ C’est pour cette raison que les évolutions futures du nombre d’échanges se
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2088,7 +2035,6 @@ Les moyens alloués se répartissaient ainsi :
 - une enveloppe de 10,6 M€ destinée à couvrir l’élévation du niveau de gardiennage des sites.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 59 -->
 
 Les crédits ont été consommés intégralement.
 
@@ -2141,7 +2087,6 @@ L'exercice 2016 se caractérise par :
 - un dégel intégral et anticipé de la réserve de précaution assorti d'un décret d'avance de 40 M€.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Sur la base de ces mouvements budgétaires, les dépenses de frais de justice se sont élevées à 550,5 M€ en CP en 2016, soit une progression de 15 % par rapport à l’année 2015 (475,4 M€).
 
@@ -2188,7 +2133,6 @@ Les montants des crédits imputés en titre 5 s'élèvent à 147,8 M€ en AE et
 Les montants des crédits imputés en titre 6 s'élèvent à 1,9 M€ en AE et en CP. Ces crédits sont en baisse de 37 % par rapport à 2015.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 61 -->
 
 Cette diminution s’explique notamment par l’absence de participation de la direction des services judiciaires au financement des dépenses de fonctionnement de l’établissement public d’exploitation du livre foncier informatisé (EPELFI), initialement prévue dans le PAP. La convention de financement de cet établissement couvrant la période 2009 à 2018 a fait l’objet d’un avenant réduisant la participation des collectivités territoriales et de l’État.
 
@@ -2233,7 +2177,6 @@ Entre le PLF et la LFI, les ressources du programme 166 ont augmenté de 75,17 M
 - l'amendement AN n° 252 de majoration correspondant à l’allocation de crédits au titre de la réserve parlementaire, pour un montant de 1 K€ en AE et en CP.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -2268,7 +2211,6 @@ L’arrêté de report du 1er mars a permis le report des autorisations d’enga
 Les arrêtés de report du 30 mars ont permis le report de 55,7 M€ en AE et 8,7 M€ en CP, ainsi que de 2,9 M€ de crédits de fonds de concours 2015 non consommés.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 63 -->
 
 ### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -2302,7 +2244,6 @@ Les arrêtés de report du 30 mars ont permis le report de 55,7 M€ en AE et 8,
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### CRÉDITS DE TITRE 2
 
@@ -2354,7 +2295,6 @@ dégels :
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 65 -->
 
 La colonne « Corrections techniques » retrace, pour chaque catégorie :
 
@@ -2404,7 +2344,6 @@ L’exécution du schéma d’emplois des juristes assistants et assistants spé
 - 12 créations d’assistants spécialisés autorisées dans le cadre du PLAT décidé en 2015, mais non réalisés sur l'exercice 2015. Ces créations ont pu être financées en 2016 à la faveur de la sous-exécution du schéma d’emplois des magistrats.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -2453,7 +2392,6 @@ Outre l'effet d'une sur-dotation du programme en ETPT, on constate ainsi, s'agis
 Une partie des crédits rendus ainsi disponibles a été redéployée sur l'emploi de contractuels saisonniers, en soutien à l'activité des juridictions, la consommation d'ETPT sur l'action n° 6 – « Soutien » étant ainsi amplifiée.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 67 -->
 
 <!-- tableau id=p067-t138 pages=67 -->
 - **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
@@ -2495,7 +2433,6 @@ Cependant, ont été exclus de ce décompte les personnels faisant l’objet d�
 Ont en outre été exclus les auditeurs de justice qui, bien que rémunérés sur le budget de l’État, sont gérés par des personnels de l’École nationale de la magistrature, établissement public dont le plafond d’emplois est distinct de celui du programme.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### Analyse de l'évolution
 
@@ -2571,7 +2508,6 @@ Au sein des prestations sociales, l'évolution des dépenses d'allocations de re
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 69 -->
 
 L’exécution 2016 Hors CAS s’établit à 1 531,68 M€, la sous exécution par rapport à la LFI s'établissant à -26,52 M€.
 
@@ -2600,7 +2536,6 @@ La ligne « Autres » comprend :
 - des variations ponctuelles de la dépense constatées sur les astreintes et les indemnités liées à la mobilité (0,64 M€) ;
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 - le rattrapage des vacations et des salaires maintenus des conseillers prud'homaux(0,58 M€) ;
 
@@ -2654,7 +2589,6 @@ Les coûts d’entrée et de sortie présentés sont issus de l’infocentre Ind
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 71 -->
 
 En 2016, la DSJ a poursuivi la mise en œuvre de la réforme des greffes pour un montant total de 7,68 M€. Elle a également mis en application la réforme PPCR pour les secrétaires administratifs pour un montant de 0,07 M€. La publication des textes permettant la mise en application de la réforme PPCR pour les greffiers ayant pris du retard, la mise en paiement des mesures interviendra en 2017 avec un effet rétroactif au 1 er janvier 2016, pour un montant de l'ordre de 1,91 M€ (impact indiciaire : 1,31 M€ et impact indemnitaire : 0,6 M€).
 
@@ -2687,7 +2621,6 @@ La construction du futur Palais de justice de Paris, anciennement désigné comm
 À la signature intervenue le 15 février 2012 du contrat de partenariat public-privé destiné au financement de ce projet immobilier, la somme de 986,1 M€ a été engagée. Les premiers versements de CP interviendront courant 2017, lors de la prise de possession du bâtiment. À la suite de la fixation contractuelle des taux du contrat de partenariat, intervenue le 28 mai 2014, un retrait de 96,6 M€ € d’autorisations d’engagement a été effectué, ramenant la somme des AE de la part d'investissement du contrat de partenariat à 889,5 M€.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 À compter de la date de prise de possession, une partie des AE (164,0 M€), correspondant aux indemnités de dédit et aux aléas après signature prévus dans le contrat, bien que restant actuellement engagée, sera retraitée et ne fera donc pas, en principe, l’objet d’une couverture en CP (cf. la partie « suivi des crédits de paiement associés à la consommation des autorisations d’engagements (hors titre 2) »).
 
@@ -2722,7 +2655,6 @@ La prise de possession du bâtiment est intervenue comme prévu le 16 juillet 20
 En 2016, 0,15 M€ (0,06 M€ en 2015) d’AE ont ainsi été désengagées pour la part d'investissement.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 73 -->
 
 ### COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
@@ -2758,7 +2690,6 @@ Entre les données du RAP 2015 et du RAP 2016, les évolutions de surface consta
 On constate une légère hausse de la consommation au titre des dépenses d'entretien courant. Cette augmentation, à l'instar de ce qui avait été constaté dans le RAP 2015, résulte de l'enveloppe complémentaire de crédits consacrés à la mise en œuvre du plan de lutte contre le terrorisme qui a permis de financer des dépenses en matière de sécurité et de sûreté.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### Entretien lourd
 
@@ -2793,7 +2724,6 @@ La lisibilité des données d'exécution des crédits alloués aux opérateurs e
 Par conséquent, une fois retraité, le montant des crédits alloués au titre de la subvention à l’ENM est de 31 096 200 € en AE et CP. L'écart entre le montant indiqué en LFI et l'exécution s'explique par le fait que le budget initial est élaboré en amont de la notification du montant exact de la subvention de l'année N, soit en octobre de l'année N-1, et par le versement d'un complément de subvention en cours de gestion.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 75 -->
 
 <!-- tableau id=p075-t161 pages=75 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -2829,7 +2759,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -2874,7 +2803,6 @@ Le montant des engagements juridiques en cours non couverts par des crédits de 
 Cette hausse s’observe sur le fonctionnement courant et l’immobilier occupant mais c'est en matière d’immobilier du propriétaire qu'elle est la plus significative. En revanche, on constate une diminution du niveau des restes à payer au titre des frais de justice.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 77 -->
 
 <!-- tableau id=p077-t114 pages=77 -->
 | Briques de budgétisation | 2016 * › M€ | 2016 * › % | 2015 › M€ | 2015 › % |
@@ -2917,7 +2845,6 @@ Les restes à payer trouvent essentiellement leur origine dans la conclusion de 
 Le montant des restes à payer 2016 (115,8 M€) est en légère hausse (+6 %) par rapport au montant constaté lors de l’exercice précédent (109,2 M€). Cette augmentation globale montre des évolutions contrastées lorsque l’analyse est affinée au niveau des activités.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p078-t114 pages=78 -->
 | Activités | 2016 | 2015 | Evolution 2016/2015 › € | Evolution 2016/2015 › % |
@@ -2946,7 +2873,6 @@ Le palais de justice de Caen a été livré le 15 juillet 2015. Le BOP immobilie
 Une partie des AE, estimée à 167 M€, ne fera peut-être pas l’objet d’une couverture effective en CP. En effet, en raison des caractéristiques spécifiques des PPP, l’engagement ferme initial en AE comprend une indemnité de dédit et un montant engagé au titre des aléas dans l’exécution du PPP (1,5 % du coût de l’investissement pour ce dernier). L’indemnité de dédit la plus forte n’est due qu’en cas d’une résiliation intervenant après prise de possession de l’ouvrage et cette indemnité (comme les aléas) diminue au fur et à mesure de l’exécution du contrat. Les AE correspondantes sont retraitées à chaque fin d’exercice. Pour le PPP de Caen, les retraitements effectués à ce titre en 2015 et 2016 représentent 0,2 M€ d’AE, portant le total engagé au titre de la part « investissement » de ce contrat à 39,9 M€.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 79 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2984,7 +2910,6 @@ Sur l'action commerciale, les dépenses sont en forte progression de +40,4 % (50
 Ce constat s’explique en grande partie par les difficultés d'appropriation de l'outil Chorus Portail Pro par les greffiers de commerce, avec des retards importants dans le dépôt des mémoires notamment en raison des différents taux de TVA applicables. D'autant qu'avec des déploiements du portail en fin d'année 2015, les tribunaux de grande instance franciliens ont contribué à un report de la saisie sur le début de l'année 2016, et donc à une minoration de la dépense 2015 et à une surestimation de la dépense 2016. Est également à souligner une conjoncture difficile liée à un contentieux commercial en hausse au cours du premier semestre, avec un nombre d'affaires commerciales terminées au fond en augmentation de +5 % par rapport à 2015.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### Frais de justice civile
 
@@ -3025,7 +2950,6 @@ Cette présentation de la dépense imputée sur l’action n° 2 ne prend pas en
 Si on regroupe l’ensemble des frais de justice pénale, ce bloc de dépense représente 79,4 % de la dépense en 2016. Le montant de ces frais est passé de 404,1 M€ en 2015 à 437,2 M€ en 2016, soit une augmentation de +8,2 %.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 81 -->
 
 ### Frais médicaux (90,4 M€, +12,5 % par rapport à 2015)
 
@@ -3060,7 +2984,6 @@ Enfin les réquisitions transmises aux OCE par l'intermédiaire de la PNIJ, pour
 Les frais d’huissiers de justice recouvrent les indemnités allouées pour le service des audiences et des frais de remise d’actes (citations et significations). La rémunération des huissiers est en 2016 d’un montant de 16,7 M€ et évolue de +15,2 % par rapport à 2015 (14,5 M€).
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### Frais de jurés, témoins et parties civiles (16,6 M€, +3,4 % par rapport à 2015)
 
@@ -3103,7 +3026,6 @@ L’action couvre l’ensemble des moyens humains permettant à la Cour de cassa
 L’action couvre l’ensemble des moyens humains permettant le fonctionnement du casier judiciaire national, service à compétence nationale installé à Nantes. Rattaché au directeur des affaires criminelles et des grâces, il a notamment en charge l’administration et la gestion des condamnations pénales et la délivrance des bulletins du casier judiciaire aux juridictions, aux administrations et aux particuliers qui en font la demande. Ses moyens sont constitués de crédits de rémunération. Ses dépenses de fonctionnement courant sont inscrites sur l’action support du programme (action n° 06).
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 83 -->
 
 <!-- tableau id=p083-t175 pages=83 -->
 - **Titre** : ACTION N° 06 Soutien
@@ -3148,7 +3070,6 @@ Sont imputés à ce titre les moyens qui ne se rattachent directement à aucune 
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### Frais de justice
 
@@ -3189,7 +3110,6 @@ La dépense constatée est de 5,7 M€ en 2016 et est en légère diminution de 
 ### Autres dépenses diverses (1,1 M€)
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 85 -->
 
 ### Fonctionnement courant
 
@@ -3230,7 +3150,6 @@ Télécommunication
 ### Action 6 – Dépenses de fonctionnement courant (hors dépenses de l’occupant)
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### L’évolution entre 2015 et 2016 des dépenses de fonctionnement de l’action n° 6 par opération programmée et par opération budgétaire est la suivante :
 
@@ -3251,7 +3170,6 @@ Cette fonction intègre trois opérations budgétaires. L'augmentation (+2,7 M�
 Cette fonction comprend les dépenses liées à l’informatique et aux télécommunications. Cette fonction présente des dépenses en hausse de 27 % par rapport à 2015 (+4,8 M€).Cette augmentation se concentre sur le poste « informatique » (+34 %) en raison notamment de l'allocation d'une enveloppe pour l'achat de matériels informatiques destiné aux conseils de prud'hommes (CPH) afin d'accompagner la réforme prud’homale issue de la mise en œuvre de la loi de modernisation de la justice du 21e siècle.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 87 -->
 
 ### Immobilier occupant
 
@@ -3286,7 +3204,6 @@ Les dépenses en matière de fluides baissent de 1 % par rapport à 2015 grâce 
 Les dépenses immobilières du propriétaire sont imputées principalement sur le titre 5. Néanmoins des dépenses relèvent également du titre 3 : ces dépenses correspondent aux dépenses de fonctionnement liées directement à des investissements immobiliers.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p088-t150 pages=88 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -3333,7 +3250,6 @@ Enfin concernant les opérations partenariats public-privé (PPP), la consommati
 La ressource ouverte en LFI s’élevait à 120 M€. Un montant de 5 M€ d’AE a été reporté de 2015 sur 2016 et 25 M€ d’AE ont été redéployées à la fin de l’exercice pour financer les travaux modificatifs relatifs au tribunal de Paris. Ce financement complémentaire fait suite aux modifications du projet initial consécutives aux attentats survenus en 2015. L’ampleur des modifications nécessaires a induit le dépassement du compte de réserve prévu à cet effet dans le cadre du contrat. Les engagements correspondants seront effectués en 2017 au fur et à mesure de la validation définitive des fiches modificatives.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 89 -->
 
 Par ailleurs, un transfert net de 1,1 M€ a été effectué du titre 3 vers le titre 5, pour financer le démarrage anticipé de travaux . et 1,7 M€ ont été perçus au titre des crédits de fonds de concours.
 
@@ -3376,7 +3292,6 @@ Par ailleurs, 6 M€ ont été consacrés à la mise en œuvre du plan antiterro
 Enfin, 2,6 M€ ont permis le paiement des échéances 2016 du contrat de partenariat public-privé relatif au nouveau palais de justice de Caen. Il s’agit de la première année de pleine exécution de ce contrat, le bâtiment ayant été livré en juin 2015.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p090-t150 pages=90 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -3424,7 +3339,6 @@ Ces dépenses s'élèvent à 1,7 M€ en AE et en CP et correspondent :
 Au total, les dépense de fonctionnement imputées sur l'action n° 7 se sont élevées à 37,2 M€ en AE et en CP, soit une augmentation de 27 % par rapport à 2015(+8 M€ ).
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 91 -->
 
 ### Fonctionnement courant
 
@@ -3447,7 +3361,6 @@ En 2016, le montant global des dépenses de formation s’élève à 0,88 M€ e
 Les dépenses de formation dispensées par les cours d’appel se sont élevées en 2016 à 5,2 M€ en CP. Elles sont en hausses par rapport à l’exercice précédent de 23 % (+1 M€). La hausse s’explique essentiellement par l'augmentation des dépenses liées aux formations initiales de 232 % liée à la hausse des effectifs.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### Subventions pour charges de service public
 
@@ -3467,7 +3380,6 @@ Depuis 2007, les personnels du service de l’accès au droit et à la justice a
 L’action porte sur la mise en œuvre de la politique de l’accès au droit et à la justice, qui se traduit notamment par le fonctionnement des bureaux d’aide juridictionnelle, des maisons de la justice et du droit, ainsi que par la gestion et l’animation des conseils départementaux de l’accès au droit.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Justice judiciaire Programme n° 166 93 -->
 
 ## OPÉRATEURS
 
@@ -3501,7 +3413,6 @@ Cf. Partie « Subventions aux opérateurs » de la « Justification au premier e
 (1) La réalisation 2015 reprend la présentation du RAP 2015. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2016 fait référence aux plafonds votés en Loi de finances initiale 2016 ou, le cas échéant, en Loi de finances rectificative 2016.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Justice judiciaire Programme n° 166 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p094-t138 pages=94 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -3524,7 +3435,6 @@ Prévision Réalisation
 Schéma d’emplois 2016 en ETP 31 29
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Justice judiciaire Programme n° 166 95 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -3575,7 +3485,6 @@ Les dépenses de l’année 2016, investissement compris, s’élèvent à 31,6 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Justice judiciaire Programme n° 166 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p096-t130 pages=96 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -3638,7 +3547,6 @@ Précisions méthodologiques :il est indiqué que :
 - les crédits du plan antiterrorisme ont été répartis sur les actions, ils ont ensuite fait l’objet d’ajustement de gestion en fonction des besoins ;
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Justice judiciaire Programme n° 166 97 -->
 
 - les dépenses d’activité (fournitures, télécommunications, prestations diverses…) et de structure (fluides, nettoyage, maintenance) sont enregistrées sur l’action « soutien » ;
 
@@ -3685,7 +3593,6 @@ Les crédits dédiés à l’action n°2 couvrent l’ensemble des moyens humain
 Les moyens humains se composent de l’ensemble des personnels des services études, stages, recherche et documentation pour la part consacrée aux auditeurs de justice. Les directeurs de centre de stage, les intervenants, les magistrats enseignants associés et le département des langues pour la formation des auditeurs de justice ainsi que les étudiants en droit rémunérés par l’ENM participent à cette action. Les coordonnateurs régionaux de formation pour la part consacrée à la validation des compétences des auditeurs de justice, et les magistrats évaluateurs associés font également partie de ces moyens ainsi que les intégrés directs payés par l’ENM. La masse salariale comprend les salaires des personnels magistrats et non magistrats ainsi que les vacations versées aux intervenants, aux magistrats enseignants associés et évaluateurs associés, les bourses aux intégrés directs et les indemnités des directeurs de centres de stage.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Justice judiciaire Programme n° 166 OPÉRATEURS PLR 2016 -->
 
 L’écart entre la prévision et la réalisation (+85 104 €) résulte de la consommation de l’abondement de crédits au titre du plan de lutte contre le terrorisme (vacations aux MEA et intervenants). Ces crédits ont fait l’objet en cours d’exécution budgétaire d’ajustements de gestion entre les actions.
 
@@ -3719,7 +3626,6 @@ Les dépenses de fonctionnement comprennent les frais liés aux sessions de form
 L’écart entre la prévision et la réalisation (-346 173 €) résulte d’une consommation partielle de l’abondement de crédits au titre du plan de lutte contre le terrorisme imputé sur l’action pour la réalisation de sessions de formation supplémentaires (présentielles et e-learning). Il s’agissait d’une imputation évaluative qui a fait l’objet en cours d’exécution budgétaire d’ajustements de gestion vers les autres actions.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Justice judiciaire Programme n° 166 99 -->
 
 <!-- tableau id=p099-t148 pages=99 -->
 - **Titre** : ACTION N° 4 : ASSURER LA FORMATION INTERNATIONALE DES MAGISTRATS ET DÉVELOPPER LA COOPÉRATION INTERNATIONALE.
@@ -3770,7 +3676,6 @@ L’écart entre la prévision et la réalisation (+971 977 €) résulte :
 Les crédits dédiés à l’action n° 5 couvrent l’ensemble des moyens humains et budgétaires permettant d’assurer la formation initiale et continue des juges non professionnels. Il s’agit des juges de proximité, des juges consulaires, des délégués du procureur et des conciliateurs de justice en formation initiale ou en formation continue et la formation des formateurs.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Justice judiciaire Programme n° 166 OPÉRATEURS PLR 2016 -->
 
 ### dépenses de personnel
 
@@ -3812,7 +3717,6 @@ L’écart entre la prévision et la réalisation (+354 913 €) s’explique pa
 Les dépenses d’investissement ont été entièrement engagées et réalisées à hauteur de 780 828 €.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Justice judiciaire Programme n° 166 101 -->
 
 <!-- tableau id=p101-t149 pages=101 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -3870,7 +3774,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 2 200
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Justice judiciaire Programme n° 166 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p102-t126 pages=102 -->
 - **Unité** : (en milliers d’euros)
@@ -3913,7 +3816,6 @@ La hausse des ETPT en prévision 2016 par rapport à 2015 résulte des plans de 
 La différence de 22 ETPT entre le prévisionnel 2016 et le réalisé 2016 s’explique essentiellement par un fort décalage temporel en ce qui concerne les recrutements pour pourvoir les emplois du plan de lutte contre le terrorisme. La consommation moyenne annuelle du Plan de lutte contre le terrorisme 1 est de 14,8 ETPT et celle du plan de lutte contre le terrorisme 2 seulement de 8,3 ETPT. La différence s’explique également par une forte rotation des personnels qui se traduit très souvent par une vacance de poste d’environ 3 mois (notamment chez les magistrats détachés où une commission de recrutement doit être réunie pour effectuer les recrutements).
 
 <!-- p. 103 -->
-<!-- entete-page: PROGRAMME 107 -->
 
 # Administration pénitentiaire
 
@@ -3930,7 +3832,6 @@ La différence de 22 ETPT entre le prévisionnel 2016 et le réalisé 2016 s’e
 <!-- /sommaire -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Administration pénitentiaire Programme n° 107 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3961,7 +3862,6 @@ De plus, l’administration pénitentiaire a renforcé son accompagnement des SP
 1Chiffre provisoire, infocentre APPI
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2016 RAPPORT ANNUEL DE PERFORMANCES Administration pénitentiaire Programme n° 107 105 -->
 
 La direction de l’administration pénitentiaire a également assuré et ce depuis la fin 2015, la décentralisation de la formation professionnelle des personnes détenues (loi du 5 mars 2014), levier majeur pour favoriser les conditions d’insertion professionnelle des détenues, en concertation avec l’association des régions de France (ARF) et l’appui de la direction générale des collectivités locales (DGCL) et de la délégation générale à l’emploi et la formation professionnelle (DGEFP). Enfin, dans le cadre du développement du travail pénitentiaire, une réflexion est menée sur les outils permettant de confier aux personnes détenues des tâches à la fois plus nombreuses et plus qualitatives.
 
@@ -3990,7 +3890,6 @@ Par ailleurs, la loi n° 2016-731 du 3 juin 2016 renforçant la lutte conte le c
 Ainsi au 1er janvier 2017, sur 78 796 personnes écrouées détenues, près de 1 247 personnes sont identifiées comme radicalisées.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Administration pénitentiaire Programme n° 107 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 Dans un contexte plus général de surpopulation carcérale propice aux incidents, l’année 2016 a vu la poursuite du renforcement de la sécurisation des établissements pénitentiaires dans la suite du plan de juin 2013 et grâce aux moyens mobilisés dans le cadre du PLAT (dispositifs anti-projections, radiocommunication, brouilleurs, portiques de détections, etc.), la mise en œuvre d’une circulaire visant une prise en charge améliorée des détenus particulièrement signalés (définition de pratiques professionnelles adaptées, efficaces et harmonisées) ou encore un encadrement renforcé de la prise en charge des détenus radicalisés.
 
@@ -4029,7 +3928,6 @@ Enfin, l’administration pénitentiaire a poursuivi son engagement contre le su
 ### INDICATEUR 3.2 Taux d’incidents pour 10 000 détenus
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration pénitentiaire Programme n° 107 107 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4070,7 +3968,6 @@ LC : libération conditionnelle
 Fréquence : mensuelle
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Administration pénitentiaire Programme n° 107 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### INDICATEUR 1.2 Mesure de l'activité des services pénitentiaires d'insertion et de probation
 
@@ -4110,7 +4007,6 @@ SPIP : service pénitentiaire d’insertion et de probation
 Fréquence : annuelle
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration pénitentiaire Programme n° 107 109 -->
 
 ### INDICATEUR 1.3 Pourcentage de détenus bénéficiant d'une formation générale ou professionnelle
 
@@ -4163,7 +4059,6 @@ Sources de données : statistique établie par les établissements (moyenne de d
 Fréquence : mensuelle
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Administration pénitentiaire Programme n° 107 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### INDICATEUR 1.5 Pourcentage de personnes condamnées à un SME ayant respecté l'obligation d'indemniser les victimes
 
@@ -4208,7 +4103,6 @@ Le nombre moyen de personnes écrouées en aménagement de peine au premier jour
 La part de chaque aménagement de peine sous écrou dans le total des personnes bénéficiant d’un aménagement de peine reste stable. En effet, le PSE continue de représenter la part la plus importante des aménagements de peine sous écrou en cours sur l’année (80,2 %), suivi de la SL (12,9 %) et du PE (7,0 %).
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration pénitentiaire Programme n° 107 111 -->
 
 Même si cette baisse est à mettre en parallèle avec le nombre de personnes écrouées condamnées et éligibles à un aménagement de peine au cours de l’année 2016 qui subit également la même tendance, elle peut tout de même s’expliquer par :
 
@@ -4249,7 +4143,6 @@ Sur l’année 2016, le PSE représente en moyenne la part la plus importante de
 * les données relatives à l’année 2015 sont calculées sur 11 mois (le 1er janvier 2015 étant le jour de l’entrée en vigueur de la libération sous contrainte).
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Administration pénitentiaire Programme n° 107 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### INDICATEUR 1.2 : Mesure de l'activité des services pénitentiaires d'insertion et de probation
 
@@ -4278,7 +4171,6 @@ Plusieurs actions conduites par les services et par la DAP permettent d’expliq
 À plus long terme, c’est la stabilité de l’indicateur qui sera recherchée. En effet, le taux de 85 % apparaît comme un niveau maximum compte tenu des cas, non nuls, où les PPSMJ ne se présentent pas au SPIP à la date de convocation initiale.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration pénitentiaire Programme n° 107 113 -->
 
 ### INDICATEUR 1.3 : Pourcentage de détenus bénéficiant d’une formation générale ou professionnelle
 
@@ -4309,7 +4201,6 @@ L’indicateur de contexte relatif à la masse salariale des activités en produ
 L’indicateur de contexte relatif à la masse salariale du service général fait référence au régime du service général dans les établissements en gestion publique. Il était de 24,5 M€ en 2015 (donnée recalculée depuis le RAP 2015) et passe à 24,3 M€ en 2016. Dans ce contexte et dans le cadre de la mise en œuvre de la rémunération horaire au service général, des estimations sont en cours pour le budget triennal du service général en gestion publique et en gestion déléguée, pour partie.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Administration pénitentiaire Programme n° 107 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### INDICATEUR 1.5 : Pourcentage de personnes condamnées à un sursis avec mise à l’épreuve ayant respecté l’obligation d’indemniser les victimes
 
@@ -4340,7 +4231,6 @@ Commentaires techniques
 Source des données : agrégation de données mensuelles du bureau de l’immobilier et du bureau des statistiques et des études
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration pénitentiaire Programme n° 107 115 -->
 
 Mode de calcul : le taux d’occupation comprend au numérateur le nombre de détenus en maison d’arrêt et quartiers maison d’arrêt au 1 er janvier de l’année N + nombre de détenus en maison d’arrêt et quartiers maison d’arrêt au 1 er janvier de l’année N +1. Le dénominateur est calculé en prenant le nombre de places (capacité opérationnelle) en maison d’arrêt et en quartiers maison d’arrêt au 1 er janvier de l’année N + le nombre de places en maison d’arrêt et en quartiers maison d’arrêt au 1er janvier de l’année N+1.
 
@@ -4386,7 +4276,6 @@ Mode de calcul : le taux d’établissements pénitentiaires labellisés compren
 Fréquence : annuelle
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Administration pénitentiaire Programme n° 107 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### INDICATEUR 2.4 Taux de places spécialisées créées depuis 2008
 
@@ -4438,7 +4327,6 @@ Le taux moyen d'occupation de l'ensemble des maisons d’arrêt (MA) et quartier
 Cette augmentation est notamment liée à la croissance rapide en 2016 du nombre de personnes prévenues en détention (+7,4 %), cette catégorie de personnes ne pouvant être détenues qu’en maison d’arrêt. Le nombre de places opérationnelles (+193 places en moyenne par rapport à l’année précédente) s’accroît moins vite que le nombre de détenus en maison d’arrêt (+1 260 détenus en moyenne par rapport à l’année précédente). Le taux d’occupation observé passe ainsi de 133,5 % au 1er janvier 2016 à 138,5 % au 1er janvier 2017 (respectivement 135,5 % et 140,4 % en excluant les quartiers mineurs).
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration pénitentiaire Programme n° 107 117 -->
 
 ### INDICATEUR 2.2 : Nombre de détenus par cellule
 
@@ -4475,7 +4363,6 @@ Néanmoins, en considérant l’extension du label de façon globale, le but est
 Le programme de places spécialisées 2016 a été respecté par la création de 65 places (QSL de Bois-d’Arcy +20 places de SL au CP de Riom – 16 places suite à la fermeture de la MA de Riom dans laquelle figurait des places de semi-liberté et de courte peine).
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Administration pénitentiaire Programme n° 107 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 Le taux stagne par rapport à celui du 2015 du fait d’un nombre d’ouvertures de places concomitamment à l’ouverture de places spécialisées important. La réalisation 2016 est légèrement inférieure à la prévision actualisée du PAP 2016 du fait du décalage d’une année de l’ouverture des 50 places du CSL de Saint-Martin-Lès-Boulogne.
 
@@ -4504,7 +4391,6 @@ Deux facteurs doivent également être mis en exergue pour l’année 2016 :
 -l’augmentation du nombre d’UVF ou PF mis en service durant l’année : en 2015, deux établissements pénitentiaires (le CP de Vendin-le-Viel et le CP de Valence) avaient mis en service des UVF alors qu’en 2016, neuf établissements étaient concernés (le CD d’Eysses, la MC de Saint-Maur, le CD de Bapaume, le CP de Beauvais, le CP de Riom, le CP de Nouméa, le CD de Saint-Mihiel, le CD de Toul, le CP de Lannemezan). En 2015, deux établissements pénitentiaires (le CD de Ducos et du CP de Valence) avaient mis en service des PF alors qu’en 2016, sept établissements étaient concernés (le CD de Joux-la-Ville, le CD de Bapaume, le CP de Beauvais, le CP de Riom, le CP de Meaux Chauconin, le CD de Saint-Mihiel et le CD de Toul). Ces dispositifs ayant ouvert en cours d’année et montant progressivement en charge, ils présentent pour la plupart des taux d’occupation annuels particulièrement bas, faisant chuter le taux national ;
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration pénitentiaire Programme n° 107 119 -->
 
 -la hausse du taux d’accessibilité de ces structures : le taux d’accessibilité 2015 des UVF et PF était, respectivement, de 65,57 % et 34,21 % contre 88 % et 45 % en 2016. Or, ce taux d’accessibilité influe sur le taux d’occupation (cf. mode de calcul précisé sous le tableau de l’indicateur 2.5). En effet, si ce taux d’accessibilité augmente, améliorant ainsi l’offre faite aux bénéficiaires, il provoque un abaissement mathématique du taux d’occupation des dispositifs si cette augmentation n’est pas accompagnée d’un afflux de demandes de visite en UVF ou PF. Ce constat est réalisé, pour 2016, dans de nombreuses structures dotées d’UVF ou de PF. La baisse du taux d’occupation ne peut donc pas être assimilée à une diminution du nombre de demandes.
 
@@ -4552,7 +4438,6 @@ Mode de calcul : selon le sous-indicateur concerné, le numérateur comprend le 
 Fréquence : annuelle
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Administration pénitentiaire Programme n° 107 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -4581,7 +4466,6 @@ L’augmentation conséquente de cet indicateur en 2016 (+23 %) traduit le renfo
 Elle peut également être la résultante de différentes causes, telles que l’augmentation réelle de la violence, l’augmentation de la population incarcérée aux profils difficiles et la sur-occupation importante des établissements.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Administration pénitentiaire Programme n° 107 121 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4624,7 +4508,6 @@ Elle peut également être la résultante de différentes causes, telles que l�
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Administration pénitentiaire Programme n° 107 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4659,7 +4542,6 @@ Elle peut également être la résultante de différentes causes, telles que l�
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Administration pénitentiaire Programme n° 107 123 -->
 
 <!-- tableau id=p123-t237 pages=123 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4693,7 +4575,6 @@ Elle peut également être la résultante de différentes causes, telles que l�
 (*) y.c. FDC et ADP
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Administration pénitentiaire Programme n° 107 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p124-t237 pages=124 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -4706,7 +4587,6 @@ Elle peut également être la résultante de différentes causes, telles que l�
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Administration pénitentiaire Programme n° 107 125 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4749,7 +4629,6 @@ Elle peut également être la résultante de différentes causes, telles que l�
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Administration pénitentiaire Programme n° 107 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p126-t138 pages=126 -->
 - **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
@@ -4801,7 +4680,6 @@ Elle peut également être la résultante de différentes causes, telles que l�
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Administration pénitentiaire Programme n° 107 127 -->
 
 <!-- tableau id=p127-t138 pages=127 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -4812,7 +4690,6 @@ Elle peut également être la résultante de différentes causes, telles que l�
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4849,7 +4726,6 @@ La dépense globale s’élève à  69,9 M€ en AE et 50,4 M€ en CP.Ce taux d
 - les difficultés rencontrées par l’administration pénitentiaire à mettre en place les différents programmes d’actions et d’activités prévus au titre de la gestion publique, notamment du fait de la capacité limitée de mobilisation du secteur associatif, qui en est un acteur essentiel, et des contraintes d’organisation en milieu pénitentiaire (disponibilité des lieux adaptés et du personnel de surveillance nécessaire). En outre, en cas de recours à des conventions, la consommation de CP intervient fréquemment à l’issue de la convention, parfois sur l’exercice suivant.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 129 -->
 
 #### Gestion publique (y/c crédits d'intervention)
 
@@ -4896,7 +4772,6 @@ Pour la brique « Opérateur », l'enveloppe ouverte est d'un montant total de 9
 En 2016, les créations d’emplois ont été réalisées à 99 % en ce qui concerne les emplois liés à la lutte contre le terrorisme (668 emplois ont été créés sur 672 autorisés). La totalité des recrutements de surveillants pénitentiaires a été réalisée (+425 ETP). Cette exécution repose néanmoins pour partie sur des recrutements d’agents en contrats de courte durée (dont des moniteurs de sport affectés dans les centres de détention) qui seront ultérieurement remplacés par des agents titulaires. Seuls 2 emplois d’éducateurs, sur les 13 emplois arbitrés dans le cadre des binômes de soutien, et deux emplois d’analystes veilleurs, sur les 4 ouverts, n’ont pas été pourvus.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 La plupart des mesures catégorielles budgétisées lors de l’élaboration du plan ont été adoptées et sont entrées en vigueur au cours de l’exercice :
 
@@ -4945,7 +4820,6 @@ Le décret n° 2016-674 du 25 mai 2016 portant transfert de crédits depuis le p
 Le décret n° 2016-1100 du 11 août 2016 portant transfert de crédits a minoré les crédits du titre 2 pour un montant de 0,1 M€ au profit du programme 333 « Moyens mutualisés des administrations déconcentrées » pour la mise en place des plates-formes régionales des achats de l’État (PFRA).
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 131 -->
 
 Le décret de transfert n° 2016-1653 du 2 décembre 2016 a majoré les crédits du titre 2 pour un montant de 0,7 M€ correspondant au remboursement par le programme 147 « Politique de la ville » des rémunérations des agents mis à disposition dans le cadre du dispositif des délégués du préfet.
 
@@ -4998,7 +4872,6 @@ Les attributions de produits ouvertes en 2016 s’élèvent à 190 140 € et co
 - des recettes diverses pour 1 205 €.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p132-t150 pages=132 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -5044,7 +4917,6 @@ En fin de gestion, un surgel et une annulation supplémentaire ont été réalis
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 133 -->
 
 <!-- tableau id=p133-t126 pages=133 -->
 - **Unité** : (en ETPT)
@@ -5071,7 +4943,6 @@ Les ETPT restitués par l’outil Chorus (37 637 ETPT) ont été retraités afin
 Une mesure de transfert de 192 ETPT de la police et de la gendarmerie nationales a été réalisée au profit du programme 107 « Administration pénitentiaire » pour assurer la reprise des missions d’extractions judiciaires. Par ailleurs, 7 ETPT ont été transférés du programme Administration pénitentiaire au profit du programme 310 « Conduite et pilotage de la politique de la justice » au titre du déménagement vers le site du Millénaire 3 et des régularisations d’emplois mis à disposition.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p134-t150 pages=134 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -5117,7 +4988,6 @@ Les entrées d’aumôniers (catégorie C administratifs et techniques) ne sont 
 Les services régionaux regroupent les sièges des directions interrégionales, les établissements et les services pénitentiaires d’insertion et de probation. Ils regroupent la majorité des emplois du programme.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 135 -->
 
 <!-- tableau id=p135-t136 pages=135 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -5171,7 +5041,6 @@ Les services régionaux regroupent les sièges des directions interrégionales, 
 (1) mise à disposition (MAD) (2) congé de longue durée (CLD), congé de fin d’activité (CFA)
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p136-t138 pages=136 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -5232,7 +5101,6 @@ Le montant de la ligne « Prestations sociales et allocations diverses » de 9,5
 La ligne « Autres » de la rubrique « Débasage de dépenses au profil atypique » d’un montant de +0,1 M€ hors CAS Pensions intègre : le rebasage des remboursements des rémunérations des agents mis à disposition des plates-formes interrégionales par le programme 310 (+0,4 M€) et des rémunérations des agents mis à disposition de la régie industrielle des établissements pénitentiaires (RIEP) par le programme (+1,3 M€) intervenus sur la gestion 2015, le débasage du coût du financement des contrats d’apprentissage (-0,2 M€) et  des augmentations des congés de longue durée (-0,2 M€), de diverses indemnités (-0,7 M€) et des cotisations employeurs notamment le coût du versement transport (-0,5 M€).
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 137 -->
 
 Le montant de 0,6 M€ de la ligne « Autres » de la rubrique « Rebasage de dépenses au profil atypique – hors GIPA » comprend les remboursements des rémunérations des agents mis à disposition des plates-formes interrégionales par le programme 310 (-0,9 M€) et des rémunérations des agents mis à disposition de la régie industrielle des établissements pénitentiaires (RIEP) par le programme (-1 M€) intervenus sur la gestion 2016, le financement des contrats d’apprentissage (+0,9 M€) et les augmentations des congés de longue durée (+0,1 M€), de diverses indemnités (+0,9 M€) et des cotisations employeurs notamment le versement transport (+0,6 M€).
 
@@ -5268,7 +5136,6 @@ Il est précisé que la titularisation des agents non titulaires dans le corps d
 Les coûts du tableau ci-dessus ne prennent pas en compte le coût des agents contractuels ventilés dans les catégories d’emplois. Le coût d’entrée-sortie des agents contractuels hors aumôniers s’élève à 34 956 €.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p138-t135 pages=138 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -5299,7 +5166,6 @@ Les réformes  suivantes, inscrites au PLF 2016, n’ont pu être mises en œuvr
 L’action sociale ministérielle est portée par le secrétariat général ; les principaux dispositifs, montants et bénéficiaires sont présentés dans le RAP du programme 310 « Conduite et pilotage de la politique de la Justice ».
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 139 -->
 
 ### MARCHÉS DE PARTENARIAT
 
@@ -5350,7 +5216,6 @@ Ce dernier lot inclut dans le contrat de partenariat, outre l’exploitation et 
 Fin 2009, l’ensemble des autorisations d’engagement correspondant aux lots 1 à 3 a été engagé, soit 1 399,8 M€ dont 451,8 M€ d’AE de dédit.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Les marchés s’exécutant depuis plusieurs années, le montant de ces AE de dédit et de garantie est progressivement diminué. À la fin de l’année 2016, 16,8 M€ ont été soustraits et ces AE ne représentent plus que 338,3 M€.
 
@@ -5413,7 +5278,6 @@ En 2014, 264,7 M€ d'AE ont été engagés lors de la signature du dernier cont
 Les montants affichés sont arrondis au million d’euros. Le montant des loyers est susceptible d'évoluer en fonction du taux d'occupation et de la prise en compte des indices de révision.
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 141 -->
 
 ### COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
@@ -5468,7 +5332,6 @@ Les sites centraux occupés par les services de la DAP sont gérés par le progr
 La subvention effectivement versée à l’ENAP pour 2016 s’élève à 28,5 M€ dont 2 M€ de dotation en fonds propres. L’écart constaté sur la catégorie 32 correspond à des erreurs d’imputation.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p142-t161 pages=142 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -5504,7 +5367,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 143 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -5546,7 +5408,6 @@ Les autres AE immobilière non couvertes par des CP au 31 décembre 2016 ont ét
 Enfin il convient de rajouter à ces montants 24,3 M€ d'AE non couvertes par des CP au titre de la santé déconcentrée (et qui sont entièrement constituées de charges à payer), 98,7 M€ d'AE sur la gestion publique de titre 3 (charges à payer ou marchés pluriannuels) et 68,7 M€ sur les autres moyens de fonctionnement (charges à payer ou baux pluriannuels des SPIP et marchés pluriannuels PSE).
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5587,7 +5448,6 @@ Le nombre de personnes placées sous surveillance électronique et sous surveill
 La mise en œuvre des placements sous surveillance électronique fait l’objet d’un marché national dont le déploiement est terminé depuis 2014 et qui couvre la mise en œuvre de la solution logicielle CMOE, la location du système d’information CMSI (3 M€) et les locations de bracelets et dépenses annexes (17,7 M€ en AE et 12,9 M€ en CP). Un nouveau marché sera lancé en 2017 pour démarrage effectif au 1er semestre 2019.
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 145 -->
 
 b) Le placement à l’extérieur (PE)
 
@@ -5631,7 +5491,6 @@ LOYERS DES ETABLISSEMENTS CONSTRUITS ET EXPLOITES EN PPP (138,5 M€ AE, 122,8 M
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Des erreurs d’imputation ont été relevées : la part investissement de Riom a été engagée en titre 3 pour 66,5 M€, tandis qu’un retraitement de l’engagement juridique de Valence a entraîné un désengagement de 37 M€ d’AE sur le titre 3.
 
@@ -5670,7 +5529,6 @@ Ce poste inclut l’entretien du gros œuvre bâtimentaire et les mises aux norm
 - rénovation et maintenance lourde des établissements pénitentiaires : 26,9 M€ en CP ;
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 147 -->
 
 - sécurisation des établissements : 21,9 M€ en CP (sécurisation des établissements par l’installation de dispositifs anti-projections, de la vidéo-surveillance, la pose de filins anti-hélicoptère,…).
 
@@ -5725,7 +5583,6 @@ Cette enveloppe de crédits (5,7 M€ en CP) a été consommée en titre 3 comme
 - paiement du protocole transactionnel entre l’État et la société Hélios A suite au contentieux du non-affermissement de la tranche conditionnelle portant sur la construction du CP de Lutterbach du contrat de partenariat dit du lot A pour 2,8 M€ ;
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 - paiement de mobiliers RIEP afin de fournir le CP de Marseille – Baumettes 2 et la MA de Fleury-Mérogis pour 2,9 M€.
 
@@ -5770,7 +5627,6 @@ Ainsi, la consommation négative de 35 M€ en AE s'explique principalement par:
 Les AE concernant la maison d’arrêt de Paris – La Santé (MAPLS) ont été engagées par l’APIJ en 2014 à hauteur de 259,4 M€. 5,2 M€ supplémentaires (titre 3) ont été engagés pour le fonctionnement du quartier semi-liberté (QSL) dans l’attente de la mise en service des autres bâtiments, puis ont été désengagés en 2015. La consommation de CP en titre 5 n’interviendra qu’à partir de 2018 pour cet établissement.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 149 -->
 
 <!-- tableau id=p149-t138 pages=149 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -5816,7 +5672,6 @@ Une circulaire interministérielle DAP/DGOS du 13 mars 2006 a prévu la réalisa
 Le nombre de personnes détenues s’est élevé en moyenne mensuelle sur l’année 2016 à 68 321. Il est passé de 66 678 personnes détenues au 1er janvier 2016 à 68 432 personnes détenues au 1er janvier 2017. Contrairement aux années antérieures où la population pénale était restée stable, la tendance observée en 2016 est une hausse de la population pénale de janvier à juillet avant une inflexion pendant l’été et une nouvelle hausse jusqu’à la fin de l’année.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Le taux d’occupation des établissements pénitentiaires était en moyenne en 2016 de 114 % sur l’ensemble du parc (gestion publique et gestion déléguée). Ce chiffre est en hausse par rapport à 2015, où le taux d’occupation moyen sur l’année était de 112,8 %. La situation des établissements en gestion publique est la plus préoccupante puisque le taux d’occupation moyen passe de 115,1 % en 2015 à 118,5 % en 2016.
 
@@ -5871,7 +5726,6 @@ De plus, plusieurs facteurs sont venus modifier l’exécution 2016 au regard de
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 151 -->
 
 Le MGD 04 Une partie de ce marché a été intégrée au MGD 2015, les lots restants (2, 3, 7 et 8) ont pour échéance le 31 décembre 2017 et seront intégrés au MGD 2017. Les crédits consommés pour ces établissements s’élèvent à 95,3 M€.
 
@@ -5908,7 +5762,6 @@ Le marché B est un marché multiservice qui concerne 7 établissements en métr
 Le marché C est un marché multiservice et multi-technique qui concerne pour ses lots 1 et 2 le CP de Saint-Denis de la Réunion et la restauration du CD du Port, également à la Réunion. Les crédits nécessaires au paiement des prestations se sont élevés à 5,4 M€, pour une enveloppe de 6,9 M€ en LFI.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Les crédits d’ouverture et d’accompagnement (hors marchés) Sur les crédits d’ouverture et d’accompagnement, l’exécution s’est traduite par une consommation de 12,2 M€ en AE et 13,9 M€ en CP plus élevée que la prévision de 13,8 M€ en AE=CP. Ce constat traduit les besoins des établissements non pris en charge dans le cadre des marchés (uniformes, logements de fonction, rémunération des détenus employés au service général, etc.) et la hausse des dégradations individuelles volontaires commises par les personnes détenues, par ailleurs très difficiles à anticiper.
 
@@ -5931,7 +5784,6 @@ Hors cotisation ACOSS, la consommation au titre de la santé des détenus s’es
 Le service général (23,2 M€ en AE et 22,4 M€ en CP) Ces dépenses permettent de couvrir la rémunération des détenus travaillant au fonctionnement et à l’entretien de l’établissement (buanderie, cuisines, entretien, bibliothèque, etc.). Elles permettent de développer le travail en détention et sont nécessaires au bon fonctionnement des établissements pénitentiaires. En 2016, 23,2 M€ en AE et 22,4 M€ en CP ont été versés au titre des rémunérations et cotisations sociales des personnes détenues classées au service général dans les établissements en gestion publique, pour une dotation initiale de 24,4 M€, soit une légère progression par rapport à l’année passée.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 153 -->
 
 La formation professionnelle des détenus (2,1 M€ en AE et 1,6 M€ en CP) La compétence de droit en matière de formation professionnelle des personnes détenues relève désormais des régions depuis la loi n°2014-288 du 5 mars 2014 relative à la formation professionnelle, à l’emploi et à la démocratie sociale. Les dépenses de formation professionnelle qui demeurent à la charge de l’État concernent l’investissement dans les plateaux-techniques et l’accueil et l’évaluation des personnes entrant dans le dispositif de formation. La mise en place des marchés d’orientation et d’accompagnement des personnes détenues au cours de l’année 2016 s’est faite progressivement et correspond à un point bas en terme d’exécution.
 
@@ -5968,7 +5820,6 @@ Il s’agit du paiement dont l’État doit s’acquitter auprès de l’Agence 
 En 2016, la DAP a versé 90 M€ en AE=CP.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### PRÉVENTION DE LA RÉCIDIVE ET RÉINSERTION DES PERSONNES PLACÉES SOUS MAIN DE JUSTICE (7,2 M€ AE, 7 M€ CP)
 
@@ -6012,7 +5863,6 @@ Le montant de ces aides s’élève à 0,2 M€ en AE=CP. Ces aides permettent a
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 155 -->
 
 Les dépenses imputées en titre 3 sur cette action regroupent la subvention pour charges de service public versée à l’École nationale d’administration pénitentiaire (ENAP) et les dépenses de fonctionnement liées au fonctionnement de l’administration centrale, du siège des directions interrégionales des services pénitentiaires (DISP) et des services pénitentiaires d’insertion et de probation (SPIP).
 
@@ -6043,7 +5893,6 @@ L’écart de consommation entre les AE et CP s’explique par l’engagement de
 La consommation en crédits de paiement est contrainte par le poids important et croissant des loyers des services. Les dépenses de fonctionnement des SPIP comprennent en effet 10,1 M€ au titre des loyers (hors plan de lutte contre le terrorisme) et les dépenses de fonctionnement courant pour 11,4 M€ d’AE et 9,6 M€ de CP (informatique, frais de déplacement, formation, réparations civiles).
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Les crédits consommés en 2016 comprennent également des crédits alloués au titre du plan de lutte contre le terrorisme qui ont permis de financer une partie des déménagements ainsi que l’aménagement des nouveaux locaux.
 
@@ -6079,7 +5928,6 @@ Ces dépenses correspondent à des subventions versées au niveau central à des
 Ces dépenses correspondent au versement de 2 M€ réalisé au profit de l’ENAP au titre du plan de lutte contre le terrorisme pour la réalisation de travaux structurants : une clôture périmétrique, l’extension de la salle de musculation et l’extension du stand de tir. Ces crédits étaient initialement inscrits en titre 5 sur l’action n° 1 car au moment du vote de la LFI le porteur des travaux (l’État ou l'ENAP) n'était pas encore déterminé.
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Administration pénitentiaire Programme n° 107 157 -->
 
 ## OPÉRATEURS
 
@@ -6117,7 +5965,6 @@ En 2016, la subvention versée à l’ENAP s’est élevée à 28,5 M€ en AE=C
 (1) La réalisation 2015 reprend la présentation du RAP 2015. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2016 fait référence aux plafonds votés en Loi de finances initiale 2016 ou, le cas échéant, en Loi de finances rectificative 2016.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Administration pénitentiaire Programme n° 107 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p158-t138 pages=158 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -6142,7 +5989,6 @@ Schéma d’emplois 2016 en ETP -3 -3
 Le nombre d'emplois sous plafond au 31 décembre 2015 indiqué en prévision 2016 était erroné (239 ETPT et non 230).
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Administration pénitentiaire Programme n° 107 159 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -6181,7 +6027,6 @@ L’école a participé à la mise en œuvre du premier volet du plan de lutte c
 Sur la période 2016-2020, le coût du schéma pluriannuel de stratégie immobilière (SPSI) est estimé à 2,3 M€ annuels. Il prévoit de prendre en compte plus largement le développement durable lors de la réalisation de travaux, ainsi que les travaux de maintenance du bâtiment administratif.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Administration pénitentiaire Programme n° 107 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p160-t157 pages=160 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -6236,7 +6081,6 @@ En 2016, les charges de fonctionnement et de personnel s’élèvent à 28,3 M�
 À ce titre, les crédits du plan de lutte contre le terrorisme à hauteur de 3,4 M€, dont 2,9 M€ pour les dépenses de fonctionnement et 0,5 M€ pour les dépenses de personnels, ont permis à l’ENAP de faire face aux coûts supplémentaires liés à cette augmentation des charges.
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Administration pénitentiaire Programme n° 107 161 -->
 
 L’exécution 2016 fait néanmoins apparaître un apport au fonds de roulement de 2,25 M€ qui s’explique par :
 
@@ -6291,7 +6135,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Administration pénitentiaire Programme n° 107 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p162-t125 pages=162 -->
 - **Unité** : (en milliers d’euros)
@@ -6348,7 +6191,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 3 387
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Administration pénitentiaire Programme n° 107 163 -->
 
 <!-- tableau id=p163-t148 pages=163 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -6367,7 +6209,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 3 387
 En 2016, l’ENAP a consommé 234 ETPT, soit un niveau proche de son plafond initial à 236 ETPT. Ce plafond tient compte des 9 ETP supplémentaires notifiés à l’école au titre du plan de lutte contre le terrorisme, minoré de 3 ETP tel que prévu dans le cadre du triennal.
 
 <!-- p. 165 -->
-<!-- entete-page: PROGRAMME 182 -->
 
 # Protection judiciaire de la jeunesse
 
@@ -6383,7 +6224,6 @@ En 2016, l’ENAP a consommé 234 ETPT, soit un niveau proche de son plafond ini
 <!-- /sommaire -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Protection judiciaire de la jeunesse Programme n° 182 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -6410,7 +6250,6 @@ En 2016, la DPJJ a poursuivi son objectif de concertation entre les institutions
 Pour conforter la dynamique engagée par la note d’orientation du 30 septembre 2014, dont les axes clés sont l’individualisation de la prise en charge, la cohérence et la continuité du parcours éducatif du jeune, la DPJJ a continué de mobiliser en 2016 l’ensemble de ses composantes autour de projets territoriaux et de services.
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2016 RAPPORT ANNUEL DE PERFORMANCES Protection judiciaire de la jeunesse Programme n° 182 167 -->
 
 L’individualisation de la prise en charge suppose d’améliorer la capacité d’accueil, d'adapter la réponse éducative aux évolutions de la situation du jeune et de sa famille. Il s’agit de privilégier la cohérence du parcours éducatif du jeune en assurant une continuité au sein des différents dispositifs institutionnels.
 
@@ -6437,7 +6276,6 @@ En outre, la DPJJ a poursuivi en 2016 la mise en œuvre des actions ciblées de 
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Protection judiciaire de la jeunesse Programme n° 182 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6483,7 +6321,6 @@ Commentaires techniques
 Source des données : les items relatifs à l’alimentation des données servant à la construction de l’indicateur vont être intégrés dans le logiciel GAME 2010 qui permettra la gestion et le suivi des mesures éducatives. Après la formation aux nouveaux modes de saisie, la DPJJ sera en mesure d’assurer un suivi chiffré de cet indicateur.
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection judiciaire de la jeunesse Programme n° 182 169 -->
 
 Mode de calcul : ratio entre le nombre de mineurs pris en charge par les services du secteur public de la PJJ, en milieu ouvert et en hébergement, et inscrits dans un dispositif d’insertion de la PJJ ou de formation de droit commun (Éducation nationale, formation professionnelle, formations proposées par les missions locales…) et le nombre total de jeunes pris en charge par ces services et établissements.
 
@@ -6518,7 +6355,6 @@ Les délais de mise en œuvre des mesures judiciaires prononcées à l’encontr
 Ce sous-indicateur est un agrégat qui porte sur une quinzaine de mesures dont certaines sont mises en œuvre plus rapidement que d’autres. Les délais de prise en charge sont conformes à la cible pour les mises sous protection judiciaire, contrôle judiciaire, liberté surveillée, ainsi que les sursis avec mise à l’épreuve, suivis socio-judiciaires, travaux d'intérêt général, aménagements de peine et mesures d’activité de jour. Ils dépassent la cible pour les libertés surveillées préjudicielles, les réparations, sanctions éducatives et stages. La mise en œuvre des mesures permettant de respecter les délais prévus à l’article 12-3 de l’ordonnance de 1945 n’a pas encore produit tous ses effets. Les délais de mise à exécution des décisions des juges des enfants doivent encore être améliorés notamment en fluidifiant le circuit de transmission des décisions aux services, ce qui requiert un outil informatique en cours de développement.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Protection judiciaire de la jeunesse Programme n° 182 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 L’indicateur 1.2 vise à évaluer l’objectif d’amélioration de la qualité des prises en charge par le biais des activités de formation scolaire et professionnelle. Ces activités, inscrites dans un parcours éducatif individualisé, ont pour objectif le maintien ou la réinscription du jeune dans les dispositifs de droit commun de formation et d’insertion professionnelle. Les données issues de GAME permettent de mieux appréhender les efforts entrepris en faveur des mineurs pris en charge mais restent encore à consolider en assurant l’exhaustivité des saisies. Le travail de formation des agents et de fiabilisation des données est en cours. La prévention de la réitération et de la récidive, indicateur 1.3, est un des buts essentiels poursuivis par l’action éducative menée auprès des mineurs délinquants. Les résultats ne peuvent être mesurés que pour une période transitoire, l’alimentation du panel des mineurs étant arrêtée et les fonctionnalités requises dans CASSIOPEE (qui regroupe les données pénales des juridictions) n’étant plus disponibles.
 
@@ -6554,7 +6390,6 @@ Mode de calcul : croisement des journées réalisées avec les journées théori
 EPE : établissement de placement éducatif UEHC : unité éducative d’hébergement collectif
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection judiciaire de la jeunesse Programme n° 182 171 -->
 
 ### INDICATEUR 2.2 Prix des mesures judiciaires par journée
 
@@ -6588,14 +6423,12 @@ En 2016, les taux d’occupation des unités éducatives d’hébergement collec
 Concernant plus particulièrement les CEF, la DPJJ, que ce soit dans le secteur public ou dans le secteur associatif habilité, est confrontée à un fort taux de rotation des équipes éducatives et à des difficultés de recrutement, tant des éducateurs que des cadres (directeurs, responsables d’unité, chefs de service) qui peuvent entraîner d’importants problèmes d’organisation et de fonctionnement. L’écart à la cible est notamment dû à quelques établissements qui ont connu des dysfonctionnements graves dans l’année. Aussi, face à ces difficultés récurrentes qui pèsent fortement sur la performance globale de ce dispositif, et dans le prolongement des recommandations du deuxième rapport IGAS-IGSJ sur les CEF de juillet 2015, la DPJJ a défini un plan d’action ambitieux comportant plusieurs mesures dont les plus importantes concernent la politique des ressources humaines. Ces mesures visent à rendre les équipes plus cohérentes et solidaires pour assurer une bonne prise en charge des jeunes accueillis et afin de mieux les accompagner en cas d’incident. Elles visent en outre à engager une démarche de professionnalisation des équipes par la mise en œuvre de formations d’adaptation systématiques à destination des nouveaux arrivants, tant titulaires que contractuels.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Protection judiciaire de la jeunesse Programme n° 182 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 Plus globalement, la DPJJ a arrêté un plan d’action fin 2015 visant l’amélioration des conditions de travail en structures de placement. Les prix de journées connaissent une augmentation plus ou moins sensible selon l’activité considérée. Les variations observées d’une année sur l’autre s’expliquant essentiellement par l’incidence du niveau d’activité déployé, mais également par l’évolution spontanée de la dépense et en particulier du glissement vieillesse technicité (GVT). La masse salariale représente en effet 70 % (pour les CEF et les CER) à 85 % (pour les services d’investigation et de milieu ouvert) des charges dans le secteur public et dans le secteur associatif habilité.
 
 Dans la mesure notamment où les taux d’occupation n’ont pas été à hauteur des valeurs prévues, les cibles en termes de prix de journées n’ont pu mécaniquement être atteintes.
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Protection judiciaire de la jeunesse Programme n° 182 173 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -6638,7 +6471,6 @@ Dans la mesure notamment où les taux d’occupation n’ont pas été à hauteu
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Protection judiciaire de la jeunesse Programme n° 182 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -6673,7 +6505,6 @@ Dans la mesure notamment où les taux d’occupation n’ont pas été à hauteu
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Protection judiciaire de la jeunesse Programme n° 182 175 -->
 
 <!-- tableau id=p175-t237 pages=175 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -6712,7 +6543,6 @@ Dans la mesure notamment où les taux d’occupation n’ont pas été à hauteu
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Protection judiciaire de la jeunesse Programme n° 182 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -6757,7 +6587,6 @@ Dans la mesure notamment où les taux d’occupation n’ont pas été à hauteu
 <!-- /tableau -->
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Protection judiciaire de la jeunesse Programme n° 182 177 -->
 
 <!-- tableau id=p177-t138 pages=177 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
@@ -6795,7 +6624,6 @@ Dans la mesure notamment où les taux d’occupation n’ont pas été à hauteu
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6842,7 +6670,6 @@ Les dépenses dédiées au second volet du plan regroupent les dépenses  :
 Les dépenses totales rattachées au second volet du plan de lutte contre le terrorisme sont inférieures à l'enveloppe initiale (-0,6 M€). Cet écart s'explique par la non-réalisation de l'expérimentation sur l’Île-de-France de prise en charge tardive de jeunes filles radicalisées.
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 179 -->
 
 <!-- tableau id=p179-t150 pages=179 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -6885,7 +6712,6 @@ En LFI, les crédits sont donc portés à 809,2 M€ en AE et 803,9 M€ en CP.
 - annulé 0,4 M€ en AE de crédits hors titre 2.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### DÉCRETS DE VIREMENT
 
@@ -6936,7 +6762,6 @@ En fin de gestion, la réserve en AE a été entièrement dégelée et celle en 
 Des fongibilités internes entre les budgets opérationnels de programme ont été opérées par les directions interrégionales et par transferts entre opérations budgétaires. Ces transferts ont été neutres sur la ressource hors titre 2 mais ont eu pour effet de modifier les masses des opérations programmées concernées.
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 181 -->
 
 <!-- tableau id=p181-t157 pages=181 -->
 - **Titre** : EMPLOIS ET DÉPENSES DE PERSONNEL
@@ -6986,7 +6811,6 @@ La colonne « Transferts de gestion 2016 » intègre les emplois transférés pa
 Le schéma d'emplois inscrit au PAP 2016 prévoyait la création de 60 ETP dont 6 psychologues au titre du plan de lutte anti-terrorisme (PLAT 1), auxquels se sont ajoutés 75 ETP dans le cadre du plan de lutte anti-terrorisme (PLAT 2) portant le schéma d’emplois 2016 à 135 ETP.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Les créations d'emplois réalisées en 2016 s'élèvent à 138 ETP hors apprentis, à comparer aux 135 ETP prévus en LFI 2016.
 
@@ -7039,7 +6863,6 @@ L’écart constaté sur l’action 3 entre les réalisations de 2015 et de 2016
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 183 -->
 
 <!-- tableau id=p183-t150 pages=183 -->
 - **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
@@ -7097,7 +6920,6 @@ Une légère augmentation du nombre de gérés est constatée, en revanche le no
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Les montants LFI n’intègrent pas le décret de transfert obtenu en cours de gestion au titre des délégués du préfet à hauteur de 1 674 300 €, dont 1 200 138 € hors CAS.
 
@@ -7166,7 +6988,6 @@ La ligne « Autres » correspond à diverses allocations et avantages familiaux,
 <!-- /tableau -->
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 185 -->
 
 La rubrique « Débasage des dépenses au profil atypique » intègre le coût de la GIPA (-0,48 M€), l'indemnisation des jours de compte épargne-temps (-0,65 M€), le montant des différentes primes de restructuration de services (-0,14 M€) et la rémunération des apprentis (-0,16 M€). La ligne « Autres » de la rubrique « Rebasage de dépenses au profil atypique » correspond à la rémunération des apprentis (0,74 M€).
 
@@ -7202,7 +7023,6 @@ L’indemnité de garantie individuelle de pouvoir d’achat, prévue par le dé
 <!-- /tableau -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### ACTION SOCIALE – HORS TITRE 2
 
@@ -7236,7 +7056,6 @@ L'action sociale ministérielle est portée par le secrétariat général : les 
 La PJJ optimise le patrimoine qu’elle utilise, en aliénant les biens immobiliers qui ne lui sont plus nécessaires (remises à la direction de l’immobilier de l’État). Elle consacre également une part importante de sa ressource à entretenir et à mettre son immobilier aux normes aussi bien techniques (accessibilité, performance énergétique) qu’éducatives afin d’accueillir les mineurs dans les meilleures conditions possibles.
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 187 -->
 
 La mission de la PJJ nécessite des moyens immobiliers de natures très variées :
 
@@ -7253,7 +7072,6 @@ La mission de la PJJ nécessite des moyens immobiliers de natures très variées
 Il est, dans le cas des services de la PJJ, peu pertinent d’appliquer indifféremment à ces locaux une seule et même norme et d’évaluer leur bonne utilisation au regard de la cible relative aux seuls immeubles de bureau. Ainsi, le ratio théorique SUN/SUB de 0,67 fixé peut difficilement s’appliquer à un établissement de placement dans lequel l’essentiel des surfaces ne sert pas à des bureaux d’agents de l’État mais à accueillir les mineurs placés ou des personnes extérieures comme les familles. Ainsi, les unités éducatives comprenant des surfaces dédiées aux mineurs pris en charge ou aux stagiaires, telles que les chambres, ateliers ou salles de cours, n’ont pas vocation à respecter les 12 m 2 par personne. En effet, environ 80 % des surfaces utiles brutes de la PJJ sont utilisées par les unités éducatives, 10 % par les directions déconcentrées et 10 % pour des usages tels que la formation (ENPJJ, PTF) et les logements de fonction.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p188-t161 pages=188 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -7289,7 +7107,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 189 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -7302,7 +7119,6 @@ Les engagements non couverts par les CP au 31 décembre 2016 s'élèvent à 63,9
 Les 25,6 M€ de CP 2017 correspondent aux restes à payer sur le secteur public hors immobilier et dépenses d'intervention (6,7 M€), l'immobilier propriétaire et occupant (14,6 M€) et le secteur associatif habilité (4,3 M€).
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -7347,7 +7163,6 @@ Il convient de préciser que les dépenses totales en AE de la brique secteur as
 Ces dépenses correspondent au financement direct de la prise en charge des jeunes, notamment ceux placés en hébergement (alimentation, vêture, formation, loisirs, etc.) et au financement des dépenses indirectes qui sont assimilables à des charges de structures (charges de déplacement du personnel, charges de télécommunication et informatique, etc.). Elles comprennent également les dépenses liées aux actions de formation autres que celles organisées par l’École nationale de protection judiciaire de la jeunesse (ENPJJ). En revanche, elles ne prennent pas en compte les charges salariales et les frais de gestion des directions territoriales ou interrégionales et de l’administration centrale.
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 191 -->
 
 Les dépenses directes liées à la prise en charge des jeunes s’élèvent à 12,2 M€ et sont constituées par :
 
@@ -7392,7 +7207,6 @@ Pour le nettoyage et le gardiennage, les dépenses de 2,6 M€ en AE et 2,5 M€
 Ces dépenses correspondent à des études préalables au lancement d’opérations d’investissement et à des travaux de maintenance lourde.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### SECTEUR ASSOCIATIF HABILITÉ : 217,4 M€ EN AE ET 217,1 M€ EN CP
 
@@ -7443,7 +7257,6 @@ L'augmentation de l'activité sur à peu près tous les dispositifs a empêché 
 L’activité des centres éducatifs fermés (CEF) est en augmentation par rapport à 2015 de près de 3 %. Cette hausse s’explique en partie par le renforcement des effectifs courant 2015, comme suite aux recommandations du rapport conjoint de l’Inspection générale des affaires sociales (IGAS) et de l’Inspection générale des services judiciaires (IGSJ) de 2013. Un renfort de 1,5 ETP de professionnel de santé avait été attribué aux CEF pour améliorer la prise en charge des mineurs placés qui se trouvent en grande difficulté sociale et psychologique. Il a permis de constituer une équipe pluridisciplinaire à hauteur de 26,5 ETP, d'optimiser le parc existant et d’éviter des fermetures provisoires. La charge a augmenté de 2,96 %, effet en année pleine de ce renforcement.
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 193 -->
 
 Le prix de journée calculé compte tenu de la DGF est en hausse de 0,03 %. L’activité des centres éducatifs renforcés (CER) est en hausse par rapport à 2015 (+4,5 %) mais inférieure aux prévisions de la LFI 2016 en raison de l’ouverture différée du CER 05 prévue depuis 2015 et de la délocalisation provisoire du CER de Mende. Le prix de journée est en baisse de 15 euros par rapport à 2015. L’activité dans les autres hébergements comprend des établissements non spécialisés dans la prise en charge des mineurs délinquants et relevant de la tarification conjointe de l’État et du conseil départemental. Elle est en baisse par rapport à l’exécution 2015 (-2 %). Elle comprend également l’activité d’établissements tarifés exclusivement par l’État pour la prise en charge des mineurs délinquants et qui ne sont ni des CEF, ni des CER, comme les centres de placement immédiat (CPI) de la direction interrégionale Grand Nord, plus spécifiquement dédiés à l’accueil d’urgence. Concernant plus précisément le financement de l’hébergement dit « traditionnel », la consommation 2016 (19,02 M€) diminue par rapport à 2015 (20,4 M€ en CP).
 
@@ -7473,7 +7286,6 @@ L’estimation de la charge de l’année 2016 (1) est établie à partir des d�
 - auxquelles sont ajoutées les dépenses engagées en 2016 mais qui ne seront payées qu’en 2017 et les reports de charges de 2016 vers 2017 (5).
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 La mise en œuvre de la DGF pour les CEF remonte à 2013. Cette forme de tarification, avec un paiement par douzième, se traduit par une charge égale à la ressource. La budgétisation initiale porte bien sur les douze mois de l’exercice et non du 1er décembre de l’année N au 30 novembre N+1 comme pour les autres établissements. Il n’y a plus de report de charges 2016 sur 2017. En conséquence, la situation financière des CEF est budgétairement maîtrisée.
 
@@ -7508,7 +7320,6 @@ Les dépenses en CP ont été contraintes par le schéma de fin de gestion.
 Ces montants de dépenses n’incluent pas 0,3 M€ en AE et 1,7 M€ en CP concernant l’EPEI du Lamentin (Guadeloupe) qui ont été imputés par erreur sur l’action 3.
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 195 -->
 
 ### IMMOBILIER DÉPENSES DE L'OCCUPANT : 0,3 M€ EN AE ET 0,1 M€ EN CP
 
@@ -7550,7 +7361,6 @@ Les dépenses d'interventions du programme concernent les natures de dépenses c
 Les subventions versées aux associations pour un montant de 1,4 M€ : ces dépenses correspondent au financement d'actions spécifiques en lien avec les missions de la PJJ, notamment en matière d'insertion, d'éducation, de santé ou de sport (« transfert aux autres collectivités »). Cette catégorie de dépenses intègre des dépenses liées à la mise en œuvre d'actions ayant pour objet la déradicalisation dans le cadre du plan de lutte contre le terrorisme pour un montant de 0,4 M€.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p196-t162 pages=196 -->
 - **Titre** : ACTION N° 03 Soutien
@@ -7603,7 +7413,6 @@ Sur les 1,5 M€ restants :
 - 0,8 M€ correspondent aux dépenses dites de « sac-à-dos » liées aux créations d'emplois dans le cadre du plan de lutte contre le terrorisme (référents laïcité et citoyenneté et psychologues).
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 197 -->
 
 ### IMMOBILIER DÉPENSES DE L’OCCUPANT : 8,5 M€ EN AE ET 7,5 M€ EN CP
 
@@ -7647,7 +7456,6 @@ Elles correspondent, pour l'essentiel, à des travaux réalisés sur le CEF de M
 Les dépenses liées aux subventions auraient dû être imputées sur l’action 1. En effet, ces dépenses sont relatives au financement d’actions spécifiques en lien avec les missions de la PJJ.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p198-t162 pages=198 -->
 - **Titre** : ACTION N° 04 Formation
@@ -7687,7 +7495,6 @@ Les dépenses sont globalement conformes aux prévisions, avec une consommation 
 L'ENPJJ a réalisé des travaux de sécurisation de l'entrée du site central de Roubaix, dans le cadre du plan de lutte anti-terrorisme (PLAT).
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 199 -->
 
 <!-- tableau id=p199-t150 pages=199 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -7702,7 +7509,6 @@ L'ENPJJ a réalisé des travaux de sécurisation de l'entrée du site central de
 Ces dépenses correspondent à l'engagement de travaux sur le PTF de Marseille.
 
 <!-- p. 201 -->
-<!-- entete-page: PROGRAMME 101 -->
 
 # Accès au droit et à la justice
 
@@ -7718,7 +7524,6 @@ Ces dépenses correspondent à l'engagement de travaux sur le PTF de Marseille.
 <!-- /sommaire -->
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Accès au droit et à la justice Programme n° 101 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -7747,7 +7552,6 @@ Pour financer les rétributions des avocats, l’article 42 de la loi du 29 déc
 Auparavant réservées à la rétribution des avocats pour leurs interventions devant les juridictions, les ressources extrabudgétaires servent désormais à rétribuer la totalité des interventions de la profession. Cette extension de leur champ écarte le risque de retards de paiement résultant du cloisonnement des financements.
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2016 RAPPORT ANNUEL DE PERFORMANCES Accès au droit et à la justice Programme n° 101 203 -->
 
 Par ailleurs, le PAP pour 2016 réaffirmait l’attention à accorder aux deux principales démarches de performance : l’uniformisation de la performance des bureaux d’aide juridictionnelle (BAJ) en matière de traitement des demandes d’aide juridictionnelle, d’une part, et la consolidation du recouvrement des frais avancés par l’État, d'autre part. Concernant la première action, les résultats obtenus en 2016 révèlent une meilleure homogénéité de l’action des BAJ puisque seulement 10,4 % d’entre eux contre 14 % en 2015 ne respectent pas la cible d’un délai moyen de traitement des demandes en moins de 40 jours. Concernant la seconde action, l’impulsion donnée par l’administration centrale et l’effort des juridictions au quotidien se sont traduits par la stabilisation du taux de mise en recouvrement en 2016 alors que l’apurement des stocks de décisions recouvrables anciennes en 2014 et 2015 laissait craindre un fléchissement de ce taux. Il est possible que le traitement administratif ne soit pas éloigné du régime nominal.
 
@@ -7766,7 +7570,6 @@ La survenance d’une vague d’attentats a renforcé l’importance de ce derni
 Les BAV, qui continuent d’accueillir un nombre croissant de personnes (environ 77 200 en 2015), ont étendu progressivement leur action aux victimes en cause d’appel et aux victimes lors de procès d’assises. Leurs dépenses ont progressé de 43 % par rapport à 2015. Leur déploiement dans les tribunaux de grande instance et de première instance est achevé avec l’ouverture en 2016 des cinq derniers BAV restant à créer.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Accès au droit et à la justice Programme n° 101 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 Le processus de généralisation du dispositif EVVI a progressé en 2016 comme en témoigne la croissance de la dépense de 29 % par rapport à 2015.
 
@@ -7799,7 +7602,6 @@ Le PAP pour 2016 soulignait l’importance primordiale du réseau associatif rel
 ### INDICATEUR 3.1 Taux des victimes d'infractions pénales accueillies par les bureaux d'aide aux victimes (BAV)
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accès au droit et à la justice Programme n° 101 205 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -7836,7 +7638,6 @@ Mode de calcul : rapport du nombre de BAJ dépassant 60 jours de traitement au n
 Les bureaux d’aide juridictionnelle (BAJ) sont chargés de traiter les demandes d’aide juridictionnelle relatives aux instances et procédures portées devant les juridictions de toutes natures ainsi qu’à l’exécution des décisions de justice. Ils se prononcent au regard du niveau de ressources du demandeur et du caractère manifestement recevable et fondé de l’action en justice. Il existe un BAJ dans chaque tribunal de grande instance. Des BAJ sont également institués auprès de la Cour de cassation, du Conseil d’État et de la Cour nationale du droit d’asile (CNDA). L’admission à l’aide juridictionnelle conditionne l’ouverture du droit à la prise en charge par l’État de la représentation ou de l’assistance ainsi que des frais de procédure. Le délai de traitement de la demande a une incidence sur le déroulement de l’instance. En effet, une réponse trop tardive à une demande d’aide juridictionnelle peut constituer pour le justiciable un motif de non-poursuite des procédures auxquelles il a droit. L’amélioration des délais de traitement facilite ainsi l’accès à la justice. Au terme de l’année 2016, le délai moyen de traitement des demandes d’aide juridictionnelle au plan national est de 39 jours ; on retrouve le niveau de 2014 après le léger fléchissement de 2015 (43 jours). En outre, la cible correspondant à moins de 10 % des BAJ affichant en 2016 un délai de traitement des demandes supérieur à 2 mois est quasiment atteinte : la réalisation est inférieure de 1,6 point par rapport à la prévision actualisée et l'amélioration est de 3,6 points entre 2015 et 2016. Deux actions ont contribué à améliorer la performance : la refonte des formulaires remplis par les justiciables, dont la clarté a été améliorée avec, pour corollaire, la réduction du nombre d'allers et retours lors de la constitution des dossiers ; l'effort des juridictions pour honorer les effectifs nécessaires au bon fonctionnement des BAJ. Sur les 23 BAJ qui dépassaient en 2015 la valeur-plafond de 60 jours, 13 s’inscrivent en 2016 au-dessous de cette valeur. En revanche, 6 BAJ qui, en 2015, présentaient un délai de traitement inférieur à la valeur-plafond franchissent celle-ci.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Accès au droit et à la justice Programme n° 101 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### OBJECTIF N° 2
 
@@ -7889,7 +7690,6 @@ Mode de calcul : rapport du montant des titres validés dans CHORUS pour transmi
 Deux indicateurs ont été retenus afin d’améliorer l'allocation des ressources, budgétaires et humaines, consacrées à l'aide juridictionnelle. Le premier indicateur mesure le coût du traitement d’un dossier d’aide juridictionnelle par les BAJ, à compter du dépôt de la demande jusqu’à la décision, quelle que soit sa nature (admission, rejet, caducité, retrait). En 2016, le coût de traitement moyen d’une décision est de 14,06 €. Ce coût, inférieur de 4,4 % à celui mesuré en 2015, permet d'atteindre la cible pour la quatrième année consécutive. Ce résultat découle d'un mouvement de hausse du montant de la masse salariale de 0,9 % seulement alors que le nombre de décisions rendues augmentait de 5,5 %, du fait, pour l'essentiel, du relèvement du plafond d'admission à l'aide juridictionnelle le 1 er janvier 2016. Comme pour le délai de traitement, le gain de performance résulte de mesures d'ordre matériel (refonte de formulaires) ou humain (attention portée au respect des effectifs, à la stabilité et à la formation des agents affectés). Le second indicateur porte sur la mise en recouvrement des sommes avancées par l’État au titre de l’aide juridictionnelle, qui répond au souci d’une bonne gestion des deniers de l’État et d'un traitement équitable des justiciables. L’indicateur mesure le taux des dépenses mises en recouvrement contre la partie condamnée aux dépens ou qui perd son procès dès lors que celle-ci n’est pas bénéficiaire de l’aide juridictionnelle, ou contre le bénéficiaire de l’aide juridictionnelle lorsque cette aide lui a été retirée par décision du BAJ ou de la juridiction saisie. Comme en 2015, le taux de mise en recouvrement (TMR) est de 6,9 % en 2016. Intervenant après la forte réduction du stock de décisions recouvrables anciennes lors des deux années précédentes, cette stabilité constitue un résultat satisfaisant qui tient à la diffusion régulière de notes de sensibilisation aux bonnes pratiques, au recensement annuel des stocks, à l'utilisation des outils informatiques centraux et locaux de suivi et de pilotage de demandes de recouvrement. Le processus entre les différents acteurs du processus, juridictions, services administratifs régionaux, pôles Chorus est désormais fluide. Du point de vue des sommes recouvrées, leur augmentation passe par celle du nombre des décisions donnant lieu à recouvrement. La mise en place de l'outil d'aide à la rédaction des magistrats (OARM) en matière familiale y contribue, mais le gain attendu demeure modeste.
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accès au droit et à la justice Programme n° 101 207 -->
 
 ### OBJECTIF N° 3
 
@@ -7921,7 +7721,6 @@ Mode de calcul : premier et second sous-indicateurs : rapport des deux nombres.
 La remontée d'information en provenance des tribunaux de grande instance et des 134 associations ayant tenu des permanences dans les bureaux d'aide aux victimes n'est pas assez fluide pour disposer de données fiables et statistiquement significatives au moment de la rédaction du rapport annuel de performance. Les réalisations précises et définitives des deux sous-indicateurs pour 2016 seront connues en mai 2017 au plus tard.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Accès au droit et à la justice Programme n° 101 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -7970,7 +7769,6 @@ La remontée d'information en provenance des tribunaux de grande instance et des
 <!-- /tableau -->
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Accès au droit et à la justice Programme n° 101 209 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -8011,7 +7809,6 @@ La remontée d'information en provenance des tribunaux de grande instance et des
 <!-- /tableau -->
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Accès au droit et à la justice Programme n° 101 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p210-t237 pages=210 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -8032,7 +7829,6 @@ La remontée d'information en provenance des tribunaux de grande instance et des
 (*) y.c. FDC et ADP
 
 <!-- p. 211 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Accès au droit et à la justice Programme n° 101 211 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -8071,7 +7867,6 @@ La remontée d'information en provenance des tribunaux de grande instance et des
 <!-- /tableau -->
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Accès au droit et à la justice Programme n° 101 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES2
 
@@ -8094,7 +7889,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^3]: 3 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2016 ou 2015) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 213 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Accès au droit et à la justice Programme n° 101 213 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -8148,7 +7942,6 @@ L'amendement gouvernemental n° 252 Assemblée nationale du 10 décembre 2015 a 
 - 14 500 € pour le Sénat.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -8183,7 +7976,6 @@ L'annulation de 13 000 000 € en AE et en CP par le décret d'avance du 2 juin 
 En fin de gestion, 6 558 769 € en AE et 4 207 024 € en CP ont été dégelés.
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Accès au droit et à la justice Programme n° 101 215 -->
 
 <!-- tableau id=p215-t161 pages=215 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -8219,7 +8011,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -8267,7 +8058,6 @@ La somme de 2 100 € imputée en « transfert aux collectivités territoriales 
 3 – les dotations versées à des barreaux ayant conclu des protocoles d’amélioration de la défense ;
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Accès au droit et à la justice Programme n° 101 217 -->
 
 4 – les subventions versées aux barreaux ayant conclu des conventions relatives à l’organisation matérielle des gardes à vue ;
 
@@ -8311,7 +8101,6 @@ La ressource budgétaire a été de 229 288 658 € contre 233 567 400 € en 20
 L’article 54 de la loi n° 2011-900 du 29 juillet 2011 de finances rectificative pour 2011 avait inséré dans le code général des impôts (CGI) un article 1635 bis Q instaurant une contribution pour l’aide juridique (CPAJ) dont le montant était fixé à 35 €. Le produit de la CPAJ était affecté au Conseil national des barreaux (CNB), qui le répartissait entre les barreaux et confiait, dans le cadre d’une convention, à l’Union nationale des caisses des règlements pécuniaires des avocats (UNCA) la gestion du versement du produit aux CARPA pour paiement ultérieur des avocats. L’article 128 de la loi n° 2013-1278 de finances pour 2014 a abrogé l’article 1635 bis Q du CGI : la CPAJ n’est plus due pour les instances introduites après le 31 décembre 2013.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Fin 2016, le CNB disposait de 75 684 € de produit résiduel de CPAJ, correspondant à des instances introduites avant le 1er janvier 2014 ; il prévoyait de verser cette somme aux barreaux en 2017.
 
@@ -8349,7 +8138,6 @@ Pour la Nouvelle-Calédonie, le montant des règlements définitifs a été en 2
 Au total, en 2016, les avocats ont reçu 302 388 154 € (301 866 047 + 30 238 + 486 211 + 5 658) pour rétribution de leurs missions d'aide juridictionnelle, contre 284 695 949 € en 2015.
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Accès au droit et à la justice Programme n° 101 219 -->
 
 ### 1.1.3 – Différentiel entre la ressource et la dépense des CARPA (8,29 M€)
 
@@ -8392,7 +8180,6 @@ Selon les données de l’UNCA pour 2016, le montant total des rétributions re�
 <!-- /tableau -->
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Le montant total des rétributions reçues par les avocats de Nouvelle-Calédonie a été de 28 603 €.
 
@@ -8433,7 +8220,6 @@ La dépense budgétaire pour ce type d’intervention d’avocat a été en 2016
 Le montant des rétributions reçues par les avocats de Nouvelle-Calédonie a été de 4 805 €. Ainsi, en 2016, les avocats ont reçu 4 556 308 € pour rétribution de leurs interventions d’assistance à des détenus.
 
 <!-- p. 221 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Accès au droit et à la justice Programme n° 101 221 -->
 
 En 2016, la dépense des CARPA a excédé leur ressource de 449 913 €. Le 31 décembre 2015, les CARPA bénéficiaient de 1 330 322  € disponibles pour pouvoir payer les avocats pour ce type d’interventions dès le début de l’année 2015, sans attendre le premier versement de crédits budgétaires. Le 31 décembre 2016, les disponibilités des CARPA pour le paiement des interventions d’avocats en matière d’assistance aux détenus étaient donc de 1 330 322 € – 449 913 € = 880 409 €.
 
@@ -8481,7 +8267,6 @@ Pour sa contribution à la remontée d'information sur le coût et la nature des
 <!-- /tableau -->
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Entre 2015 et 2016, les versements aux acteurs de l'aide juridique ont crû de 22,2 M€, principalement en raison de l'augmentation du montant de l'unité de valeur de référence servant à calculer la rétribution des avocats et du relèvement du plafond d'admission à l'aide juridictionnelle. Les dépenses sur crédits budgétaires ont néanmoins légèrement diminué du fait de l'accroissement des ressources extra-budgétaires (+29,5 M€) et des prélèvements sur les disponibilités des CARPA. Ces prélèvements ont été rendus possibles par la mise en place d'un processus de gestion anticipée ayant permis de procéder à un premier versement aux CARPA dans les tout premiers jours de 2017. Ainsi, en fin d'année 2016, ces dernières sont en recul de 11,4 M€ par rapport à fin 2015 et s’élèvent à 28,5 M€, montant correspondant à 25 jours moyens de rétribution des avocats en 2016.
 
@@ -8525,7 +8310,6 @@ Les crédits consommés se répartissent ainsi :
 - 6 268 € pour la réalisation de plaquettes relatives aux MJD.
 
 <!-- p. 223 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Accès au droit et à la justice Programme n° 101 223 -->
 
 <!-- tableau id=p223-t150 pages=223 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -8569,7 +8353,6 @@ En l'absence de structure équivalente à un CDAD en Nouvelle-Calédonie, une as
 248 700 € en AE et CP (contre 132 600 € en 2015) ont été dépensés pour subventionner 12 associations nationales et 23 associations locales au titre de la réserve parlementaire.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p224-t175 pages=224 -->
 - **Titre** : ACTION N° 03 Aide aux victimes
@@ -8613,7 +8396,6 @@ Les dépenses concernent uniquement l'équipement des BAV. En effet, la conclusi
 <!-- /tableau -->
 
 <!-- p. 225 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Accès au droit et à la justice Programme n° 101 225 -->
 
 ### Prévisions de la loi de finances pour 2016
 
@@ -8658,7 +8440,6 @@ Sur les 24 404 750 € d'AE et de CP inscrits en loi de finances initiale pour 2
 - 476 000 € ont été dépensés pour la constitution d’un réseau départemental de 119 référents « victimes d’acte de terrorisme » au sein de 112 associations locales d'aide aux victimes. Formés avec le concours de l'INAVEM, ces référents sont chargés d'identifier les partenaires locaux appelés à intervenir auprès des victimes de terrorisme, de créer et d'animer le réseau de contacts dédiés au niveau départemental.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### Soutien des fédérations et associations intervenant au niveau national et des actions de niveau national (1,97 M€ en AE et 2,08 M€ en CP)
 
@@ -8705,7 +8486,6 @@ Sur les 3 552 500 € en AE et en CP inscrits en loi de finances initiale pour 2
 - 2 276 200 € en AE et CP pour les associations locales d’espaces de rencontre ;
 
 <!-- p. 227 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Accès au droit et à la justice Programme n° 101 227 -->
 
 - 94 200 € en AE et CP étaient prévus pour le partenariat avec les fédérations et les associations nationales de médiation familiale et/ou d’espaces de rencontre,
 
@@ -8730,7 +8510,6 @@ Ont été dépensés 110 000 € en AE et en CP (contre 105 000 € en 2015, soi
 Ont été dépensés 2 500 € en AE et en CP pour soutenir, au titre de la réserve parlementaire, une association d'espace de rencontre (contre 13 500 € en 2015 pour une association de médiation familiale et deux associations d'espace de rencontre).
 
 <!-- p. 229 -->
-<!-- entete-page: PROGRAMME 310 -->
 
 # Conduite et pilotage de la politique de la justice
 
@@ -8747,7 +8526,6 @@ Ont été dépensés 2 500 € en AE et en CP pour soutenir, au titre de la rés
 <!-- /sommaire -->
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Conduite et pilotage de la politique de la justice Programme n° 310 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -8778,7 +8556,6 @@ L'installation sur le site du Millénaire (nord de Paris) s'est accompagnée de 
 La loi du 18 novembre 2016 relative à la modernisation de la Justice du 21e siècle, a notamment affirmé l'importance du portail d'accès unique du justiciable première étape du volet numérique porté par le projet PORTALIS. Ce projet ambitieux de transformation et de modernisation de la justice civile et pénale se développe au bénéfice d'une large gamme de publics : justiciables, auxiliaires de justice et personnels des juridictions. C'est un des 50 projets informatiques majeurs du ministère porté par le P310.
 
 <!-- p. 231 -->
-<!-- entete-page: PLR 2016 Conduite et pilotage de la politique de la justice RAPPORT ANNUEL DE PERFORMANCES Programme n° 310 231 -->
 
 La mise en œuvre de la loi n° 2016-731 du 3 juin 2016 renforçant la lutte contre le crime organisé, le terrorisme et leur financement, et améliorant l'efficacité et les garanties de la procédure pénale, a nécessité l’accélération du développement de la plateforme nationale des interceptions judiciaires(PNIJ). Alors que la PNIJ fournissait environ 3 000 interceptions simultanées, la capacité a été portée à 10 000 interceptions simultanées. Les négociations techniques et budgétaires ont été menées en fin d'année pour permettre une mise ne œuvre opérationnelle courant 2017.
 
@@ -8805,7 +8582,6 @@ La mise en œuvre de la loi n° 2016-731 du 3 juin 2016 renforçant la lutte con
 ### INDICATEUR 1.7 Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Conduite et pilotage de la politique de la justice Programme n° 310 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -8855,7 +8631,6 @@ Calcul du taux d'écart budgétaire : le coût effectif ou prévisionnel pris en
 <!-- /tableau -->
 
 <!-- p. 233 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage de la politique de la justice Programme n° 310 233 -->
 
 Commentaires techniques
 
@@ -8919,7 +8694,6 @@ La durée totale du projet est évaluée jusqu’à la mise en service permettan
 Les indicateurs rendent compte des dépassements (respectivement de coûts et de délais) en mesurant le taux d’écart agrégé pour l’ensemble des projets concernés. Ainsi le taux d’écart budgétaire est la moyenne pondérée des écarts entre les budgets réactualisés et les budgets prévus initialement. Le taux d’écart calendaire reflète la moyenne pondérée des écarts entre les durées réactualisées et les durées prévues initialement.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Conduite et pilotage de la politique de la justice Programme n° 310 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 <!-- tableau id=p234-t141 pages=234 -->
 - **Titre** : INDICATEUR 1.5 transversal Performance des SIC
@@ -8967,7 +8741,6 @@ Mode de calcul :il s’agit du ratio entre les effectifs gérants en ETP (les pe
 <!-- /tableau -->
 
 <!-- p. 235 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage de la politique de la justice Programme n° 310 235 -->
 
 Commentaires techniques
 
@@ -9004,7 +8777,6 @@ Les projets pénitentiaires en retard ou en dépassement de coût à l’issue d
 -projets en dépassement de coût : maison d’arrêt de Fleury-Mérogis (surcoût suite à la liquidation judiciaire d’une entreprise chargée des travaux du bâtiment central et à l’incendie de la tripale D5), extension du centre pénitentiaire de Ducos (appel d’offres infructueux et travaux complémentaires).
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Conduite et pilotage de la politique de la justice Programme n° 310 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 La baisse du taux d’écart budgétaire agrégé est principalement liée à un phénomène statistique. Les opérations pénitentiaires qui avaient originellement accusé un décalage budgétaire sortent du périmètre parce qu’elles ont été livrées (rénovation de la MAF et du CJD de Fleury-Mérogis, Faa’a, Baie-Mahault et Lille-Loos).
 
@@ -9037,7 +8809,6 @@ Une légère augmentation du ratio peut être attendue pour les trois années à
 -de l’équipement de nouveaux sites qui engendrent des coûts supplémentaires, notamment en matière de téléphonie.
 
 <!-- p. 237 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage de la politique de la justice Programme n° 310 237 -->
 
 ### INDICATEUR 1.6 :Ratio d'efficience de la gestion des ressources humaines
 
@@ -9060,7 +8831,6 @@ Ces évolutions sont, bien entendu, d’une part, le résultat de l’effort imp
 Les efforts conduits jusque-là seront maintenus et peuvent laisser envisager un dépassement des 5,5 % en moyenne pour la mission justice dès la réalisation 2017.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Conduite et pilotage de la politique de la justice Programme n° 310 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -9115,7 +8885,6 @@ Les efforts conduits jusque-là seront maintenus et peuvent laisser envisager un
 <!-- /tableau -->
 
 <!-- p. 239 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conduite et pilotage de la politique de la justice Programme n° 310 239 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -9162,7 +8931,6 @@ Les efforts conduits jusque-là seront maintenus et peuvent laisser envisager un
 <!-- /tableau -->
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Conduite et pilotage de la politique de la justice Programme n° 310 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p240-t237 pages=240 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -9202,7 +8970,6 @@ Les efforts conduits jusque-là seront maintenus et peuvent laisser envisager un
 <!-- /tableau -->
 
 <!-- p. 241 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conduite et pilotage de la politique de la justice Programme n° 310 241 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -9245,7 +9012,6 @@ Les efforts conduits jusque-là seront maintenus et peuvent laisser envisager un
 <!-- /tableau -->
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Conduite et pilotage de la politique de la justice Programme n° 310 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p242-t138 pages=242 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
@@ -9285,7 +9051,6 @@ Les efforts conduits jusque-là seront maintenus et peuvent laisser envisager un
 <!-- /tableau -->
 
 <!-- p. 243 -->
-<!-- entete-page: PLR 2016 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 243 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -9326,7 +9091,6 @@ Le second volet du plan a par ailleurs autorisé la création de 120 emplois, do
 Sur les 121 postes ouverts en LFI (1 au titre du premier plan de lutte contre le terrorisme et 120 au titre du second), 95 ont été pourvus, soit 79 %. Il convient de préciser que 34 contrats de courte durée conclus dans l’attente des prises de fonction définitives des agents présélectionnés sont comptabilisés parmi ces postes. Il s’agit principalement d’informaticiens et d’adjoints administratifs. Les 26 postes non pourvus à la fin de l’année 2016 le seront en 2017.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### Crédits « autres titres »
 
@@ -9379,7 +9143,6 @@ Au PLF 2016, les crédits du titre 2 s'élevaient à 137,2 M€ en AE et en CP.
 Le total des crédits de titre 2 ouverts en LFI 2016 est de 141,9 M€.
 
 <!-- p. 245 -->
-<!-- entete-page: PLR 2016 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 245 -->
 
 #### Les crédits autres titres
 
@@ -9430,7 +9193,6 @@ L’arrêté de report du 1er mars a permis le report des autorisations d’enga
 Au cours de la gestion 2016, le programme 310 a bénéficié de rattachements de crédits par voie de fonds de concours pour 3,6 M€ dont 2,4 M€ versés par le FIPHFP pour le financement des adaptations des postes de travail des agents handicapés, 1,1 M€ versés par l'AGRASC pour le financement de projets contribuant à lutte contre la délinquance et la criminalité et 0,1 M€ autres.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
 
@@ -9479,7 +9241,6 @@ Le schéma de fin de gestion s’est traduit par un dégel du solde des AE  pour
 <!-- /tableau -->
 
 <!-- p. 247 -->
-<!-- entete-page: PLR 2016 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 247 -->
 
 <!-- tableau id=p247-t126 pages=247 -->
 - **Unité** : (en ETPT)
@@ -9529,7 +9290,6 @@ Les 26 ETP sous-consommés concernent :
 Les services pour lesquels des créations d’emplois ont été prévues dans le cadre du PLAT (notamment la délégation aux interceptions judiciaires, la sous-direction de l’informatique et des télécommunications du secrétariat général, la direction des affaires criminelles et des grâces)ont bénéficié, sur la période octobre – décembre, de l’appui de 34 contractuels recrutés pour une courte durée, dans l’attente d’un recrutement pérenne.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Les 12 transferts prévus en LFI ont été réalisés et sont répartis de la manière suivante :
 
@@ -9586,7 +9346,6 @@ Tous les magistrats sont classés dans la catégorie 1036 « Magistrats de l’o
 Les effectifs des unités opérationnelles délocalisées (les départements des ressources humaines et de l’action sociale, les départements de l’immobilier, les départements de l’informatique et des télécommunications, les départements de l’exécution budgétaire et comptable) sont gérés par l’administration centrale et donc comptabilisés dans ce service.
 
 <!-- p. 249 -->
-<!-- entete-page: PLR 2016 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 249 -->
 
 <!-- tableau id=p249-t164 pages=249 -->
 - **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
@@ -9636,7 +9395,6 @@ Effectifs gérés : seuls les effectifs consommant le plafond d'autorisation d'e
 <!-- /tableau -->
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Le montant de la contribution employeur au compte d’affectation spéciale des pensions au titre des personnels civils est de 32,14 M€ et de 0,81 M€ au titre des personnels militaires (taux de 74,60 % dont 0,32 % d’allocations temporaires d’invalidité et 126,07 % pour les militaires).
 
@@ -9691,7 +9449,6 @@ La mise en œuvre des mesures prévues par le protocole relatif à l’avenir de
 Le coût de l’indemnité de garantie individuelle du pouvoir d’achat, prévue par le décret n° 2008-539 du 6 juin 2008, a été de 0,03 M€. L’augmentation du point d’indice de +0,6 % au 1er juillet 2016 a été financée pour un coût de 0,26 M€.
 
 <!-- p. 251 -->
-<!-- entete-page: PLR 2016 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 251 -->
 
 ### Glissement-Vieillesse-Technicité
 
@@ -9747,7 +9504,6 @@ Les coûts moyens retenus pour l’exécution 2016 sont les coûts moyens INDIA 
 <!-- /tableau -->
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p252-t150 pages=252 -->
 - **Titre** : ACTION SOCIALE – HORS TITRE 2
@@ -9800,7 +9556,6 @@ L'action sociale ministérielle et interministérielle est portée par le secré
 Le projet PORTALIS s'inscrit pleinement dans le cadre des projets de modernisation de la Justice du XXI e siècle. Ses principaux objectifs sont de placer le citoyen au cœur d’une justice moderne, capable de s’adapter à ses attentes tout en tenant compte des besoins « métier » des juridictions, de dématérialiser les procédures judiciaires avec les justiciables et les auxiliaires de justice, depuis la prise en charge d'une affaire jusqu'à sa clôture, et enfin d'unifier en une seule chaîne applicative le traitement de l'ensemble des procédures civiles des tribunaux de première instance (TI, TGI, CPH) et des cours d'appel, qui sont aujourd’hui gérées par des outils informatiques épars et devenus obsolètes.
 
 <!-- p. 253 -->
-<!-- entete-page: PLR 2016 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 253 -->
 
 PORTALIS est donc le vecteur d’une réforme d'ampleur de l’organisation judiciaire, en ce qu’il permet la mise en œuvre d'un greffe civil commun à tous les services et la généralisation des services d'accueil unique du justiciable (SAUJ).
 
@@ -9843,7 +9598,6 @@ Dans ce contexte, il convient de répondre à une double préoccupation: amélio
 Le choix d’une architecture centralisée est apparu le plus performant pour répondre à ces exigences, notamment d’une part en facilitant l’adaptation à l’évolution technique, d’autre part en permettant de substituer, grâce à l'automatisation de certaines tâches, une rémunération forfaitaire à une rémunération à l’acte. Le système fonctionne comme un guichet unique transmettant par voie électronique les réquisitions judiciaires reçues des enquêteurs et les réponses fournies par les opérateurs. Il comprend également des outils d’aide à l’investigation. Des précautions ont naturellement été prises pour répondre aux exigences de protection des données personnelles, le décret en Conseil d’État ayant autorisé l'ouverture du service en fin d'année 2014 ayant préalablement été soumis à la CNIL.
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Le portage interministériel de ce projet a été renforcé par la signature en 2010 d’un protocole entre le secrétariat général du ministère de la justice, le secrétariat général du ministère de l’intérieur, la direction générale de la police nationale et la direction générale de la gendarmerie nationale.
 
@@ -9890,7 +9644,6 @@ L’application CASSIOPEE (Chaîne applicative supportant le système d’inform
 Cette extension permettra la complétude du traitement des données judiciaires pénales en alimentant le Bureau d’Ordre Pénal National des informations relevant des juridictions de deuxième degré.
 
 <!-- p. 255 -->
-<!-- entete-page: PLR 2016 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 255 -->
 
 Les objectifs sont d’assurer une meilleure maîtrise du processus pénal, d’optimiser les temps de traitement procéduraux, de fiabiliser les informations enregistrées et de fournir une meilleure visibilité sur toute la chaîne pénale aux magistrats et fonctionnaires de greffes. À terme, ce projet permettra le décommissionnement de sept applications.
 
@@ -9933,7 +9686,6 @@ Les origines du constat de la nécessité de refonte de GIDE, ancienne applicati
 Le projet GENESIS a donc été lancé pour refondre cette application, en permettant la mise en œuvre complète de la loi pénitentiaire de 2012, de la loi pénale de 2014 et des règles pénitentiaires européennes. Après une expérimentation lancée fin 2013, le déploiement s'est déroulé de début 2014 à fin 2016. En parallèle, diverses évolutions sont intervenues en 2016, notamment sur le module de gestion des commissions des aménagements de peine, qui a été révisé afin de fluidifier leur organisation, et avec l’ajout d’un « requêteur » permettant d’effectuer des recherches complexes, notamment au profit du renseignement pénitentiaire. Il reste maintenant à intégrer à ce requêteur les fonctionnalités que le fichier national des détenus (FND, interconnecté à GENESIS) offre aujourd’hui aux services judiciaires et aux services enquêteurs, afin de pouvoir abandonner ce fichier devenu totalement obsolète. Par la suite, le ministère engagera le développement d'échanges inter-applicatifs de GENESIS avec d'autres systèmes d'information de la chaîne pénale, notamment Cassiopée et l'application de gestion des transfèrements (ROMEO) qui est en production depuis début 2017. Des études sont également prévues concernant les possibilités d'échanges avec le secteur médical et hospitalier en vue d'optimiser la distribution de médicaments en milieu carcéral, et pour tenir compte de l’introduction du numérique en détention (interfaces destinées aux personnes placées sous main de justice et à leurs ayant-droits).
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p256-t214 pages=256 -->
 - **Titre** : ASTREA (REFONTE DU CASIER JUDICIAIRE)
@@ -9976,7 +9728,6 @@ La refonte du casier judiciaire constitue donc à la fois une nécessité et un 
 Toutefois, les travaux afférents ont été ralentis du fait de la nécessité de prendre en compte les effets de la réforme pénale du 15 août 2014, tant dans le casier existant que dans les spécifications du nouveau, et ceux résultant d’une évolution technique de l’implémentation de référence ECRIS de l’Union Européenne. Les travaux de spécification ayant repris en 2015, la phase de développement a été engagée en 2016, avec un découpage en versions intermédiaires pour un aboutissement en 2020. Un coût supplémentaire est à prévoir pour le remplacement de la solution d'éditique et la sécurisation de l'architecture.
 
 <!-- p. 257 -->
-<!-- entete-page: PLR 2016 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 257 -->
 
 <!-- tableau id=p257-t167 pages=257 -->
 - **Titre** : ENRICHISSEMENT DU SI HARMONIE ET FUSION DES MÉTIERS RH
@@ -10013,7 +9764,6 @@ Avec le déploiement d'H@rmonie, achevé depuis 2013 pour l'ensemble des agents,
 En effet, comme suite à l’arrêt de l'opérateur national de paie (ONP), il a été décidé de procéder à l’interconnexion du logiciel H@RMONIE au SI-Paie de la DGFiP, en vue de permettre quand même la mise en place de l’organisation qui renforcera la professionnalisation et la polyvalence des agents en rassemblant la gestion administrative et financière, aujourd'hui disjointes, et le renforcementdu contrôle interne et donc au final la fiabilisation de la chaîne RH-Paie. Ce projet est dorénavant identifié comme un projet à part entière conformément aux préconisations de la DINSIC. Cette réorientation du projet supposait toutefois en premier lieu de développer une solution de pré-liquidation intégrée dans le SIRH H@rmonie en remplacement de l'application actuelle Winpaie, ce qui a été fait en 2015-2016. A l’issue d’une opération intensive de fiabilisation des données, pilotée par la direction de projet avec le concours de services gestionnaires, des tests avec la DGFiP sous la forme d’une paie en double « à blanc » ont ensuite été conduits pendant 6 mois sur le périmètre de la Chancellerie, qui a été délibérément choisi parce qu’il était le plus complexe de tous, eu égard à la grande diversité des situations administratives qu’on y trouve. Ces tests ayant été totalement concluants, la bascule de la paie en réel sur cette chaîne pour ce périmètre a été validée à compter du mois de février 2017, et l’extension aux directions métier est prévue en 2017 pour les services territoriaux de la DAP et de la DPJJ, et en 2018 pour les services judiciaires. Cette évolution nécessite toutefois un accompagnement très resserré, eu égard à l’ampleur des travaux préalables de redressement des dossiers à accomplir, et à la nécessité de faire converger les missions de gestionnaire RH et de gestionnaire de paie, qui sont aujourd’hui très distincts.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### MARCHÉS DE PARTENARIAT
 
@@ -10062,7 +9812,6 @@ Une avance preneur initiale de 21 M€ a été versée suite à la vente du bât
 2 M€ ont été positionnés en subvention pour charge de service publique (catégorie 32 ) sur l'action 9 « Action informatique ministérielle » en loi de finances initiales par erreur, cette action ne supportant le financement d'aucun opérateur.
 
 <!-- p. 259 -->
-<!-- entete-page: PLR 2016 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 259 -->
 
 <!-- tableau id=p259-t161 pages=259 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -10098,7 +9847,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -10121,7 +9869,6 @@ Les restes à payer au 31/12/2016, d’un montant de 346,8 M€, portent princip
 - -pour le solde (2 % des restes à payer soit 7,2 M€) des engagements sur l'action sociale pour des réservations de logement.
 
 <!-- p. 261 -->
-<!-- entete-page: PLR 2016 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 261 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -10169,7 +9916,6 @@ Ces dépenses correspondent aux subventions attribuées par le garde des Sceaux 
 Le réalisé est inférieur à la prévision LFI de 0,2 M€, l'écart correspondant à la subvention non versée au titre de l'exercice 2016-2017 de la Conférence de la Haye de droit international privé (CODIP).
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p262-t162 pages=262 -->
 - **Titre** : ACTION N° 02 Activité normative
@@ -10213,7 +9959,6 @@ Cette action regroupe les fonctions d’inspection générale et d’évaluation
 <!-- /tableau -->
 
 <!-- p. 263 -->
-<!-- entete-page: PLR 2016 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 263 -->
 
 Les dépenses de fonctionnement courant rattachées à l'action 3 sont réparties de la manière suivante:
 
@@ -10255,7 +10000,6 @@ Les personnels (784 ETPT) de l’action 04 se répartissent entre :
 Les crédits d’accompagnement des magistrats de liaison correspondant à la rémunération des secrétariats de ces personnels à l’étranger et les effectifs afférents (6.50 ETPT représentant 13 agents à 50 %) sont inscrits sur cette action.
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Les effectifs de cette action sont pour l’essentiel sur statut d’administration centrale comme la plupart des effectifs du programme 310. Les personnels de la sous-direction de l’immobilier exercent leur activité au sein de la sous-direction et dans les plates-formes interrégionales de services.
 
@@ -10299,7 +10043,6 @@ Le bail a été visé le 9 décembre 2016 pour une période de 9 ans (dont 6 ans
 Les 87 postes de travail de l'ex-IGSJ actuellement sur le site de Thoréton et la trentaine de postes des autres inspections pourront être installés dans la configuration nécessaire à une inspection (majorité de bureaux individuels, salle d’audition, site à proximité mais permettant une gestion discrète des visiteurs).
 
 <!-- p. 265 -->
-<!-- entete-page: PLR 2016 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 265 -->
 
 ### 4 - Les dépenses au titre du projet de regroupement des services parisiens (AE 5,26 M€ – CP 14,69 M€)
 
@@ -10354,7 +10097,6 @@ En 2016, 1,15 M€ ont été consacrés au renouvellement partiel du parc automo
 <!-- /tableau -->
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Il s'agit principalement du versement aux organisations syndicales, en application des conventions signées entre les organisations syndicales et le ministère de la Justice.
 
@@ -10391,7 +10133,6 @@ En 2016 comme en 2015, le ministère a été bénéficiaire de crédits ouverts 
 <!-- /tableau -->
 
 <!-- p. 267 -->
-<!-- entete-page: PLR 2016 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 267 -->
 
 Ces dépenses se décomposent de la manière suivante :
 
@@ -10428,7 +10169,6 @@ Ces prestations concernent principalement la Chancellerie, les centres de produc
 Dans ce segment de dépenses figurent également des prestations de support à l’utilisation d’applications. En effet, plusieurs applications importantes du ministère, notamment au civil, font l’objet d’un support de premier niveau externalisé.
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Ce poste couvre également les dépenses relatives à l’acquisition des droits d’usage et au maintien à niveau technique des progiciels en service au sein du ministère de la justice qui permettent le fonctionnement de la plupart des applications nationales, dont en particulier ceux d’Oracle, SAP, Citrix, Microsoft, Bull, HP et RedHat.
 
@@ -10455,7 +10195,6 @@ Le programme 310 assure, sur la base d’une organisation nationale dénommée �
 Sont également financées sur ce poste, les prestations de proximité pilotées par les départements de l'informatique et télécommunications (DIT): support téléphonique, renouvellement de matériels...
 
 <!-- p. 269 -->
-<!-- entete-page: PLR 2016 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 269 -->
 
 Cette activité inclut également les dépenses liées à la maintenance standard des applications (hors PNIJ) du système d'information justice. Cette partie de l'activité explique l'augmentation conséquente constatée en 2016 au travers de l'accroissement du nombre et du volume des applications mises en production au cours de l'année ou en 2015. Ainsi l'année 2016 a successivement vu les mises en service de la première version de PORTALIS, du FIJAIT ou des logiciels métiers du Parquet ainsi que l'ouverture du Portail OPM.
 
@@ -10491,7 +10230,6 @@ Comme indiqué supra, ces dépenses en titre 5 se voient complétées de dépens
 En 2016, les principales étapes franchies ont été la mise en service de la première version projet PORTALIS de refonte des chaînes civiles, la réalisation et la mise en production du fichier des auteurs d'infractions terroristes (FIJAIT) dans son périmètre initial et la poursuite des travaux de la PNIJ en commençant à intégrer les exigences de la loi n° 2016-731 du 3 juin 2016 renforçant la lutte contre le crime organisé, le terrorisme et leur financement, et améliorant l'efficacité et les garanties de la procédure pénale. S'agissant des grands projets, cette année est aussi celle de l'achèvement du déploiement de l'application pénitentiaire GENESIS au sein des établissements pénitentiaires.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Par ailleurs, l’extension des interconnexions de CASSIOPEE avec les applications informatiques utilisées par les autres acteurs de la chaîne pénale au sens large a été poursuivie, de même que le développement du nouveau module de gestion des scellés.
 
@@ -10522,7 +10260,6 @@ L'année 2016 a vu la continuation des travaux visant l'ouverture du SID à un p
 HARMONIE: 5,6 M€ en AE et 4,6 M€ en CP Voir commentaires supra dans la partie relative aux grands projets informatiques.
 
 <!-- p. 271 -->
-<!-- entete-page: PLR 2016 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 271 -->
 
 ### AUTRES GRANDS PROJETS: 3,8 M€ en AE et 2,3 M€ en CP
 
@@ -10563,7 +10300,6 @@ Par ailleurs, elle inclut la réalisation de projets de moindre ampleur mais tou
 - de premiers outils logiciels métier au profit du Parquet avec la mise en œuvre d'une démarche agile.
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### 4°) L’assistance à maîtrise d’ouvrage et à maîtrise d’œuvre: 0,8 M€ d’AE et 3,3 M€ de CP
 
@@ -10604,7 +10340,6 @@ En 2016, le montant total des dépenses d'action sociale y compris les dépenses
 La dotation initialement prévue à 9,4 M€ a été revue à la baisse lors du Comité national de l'action sociale (CNAS) de juin 2016 pour s’établir à 9 M€. Cette diminution des crédits affectés correspond à la baisse des demandes sur certaines  activités, notamment les aides aux séjours de vacances jeunes et la restauration. Actuellement, pour répondre aux objectifs fixés par le ministère et après négociation syndicale, la fondation prospecte pour acquérir de nouveaux sites de vacances destinés à correspondre à l'évolution des aspirations des agents.
 
 <!-- p. 273 -->
-<!-- entete-page: PLR 2016 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 273 -->
 
 La répartition des crédits par poste de dépense en AE/CP pour 2016 est la suivante :
 
@@ -10649,7 +10384,6 @@ Les transferts de solidarité correspondent à la différence entre les prestati
 1,02 M€ en AE et 1,05 M€ en CP ont été versés au bénéfice à la fois de 247 associations régionales et locales socioculturelles (0,85 M€ en AE et 0,88 M€ en CP et de l’association sportive du ministère de la Justice (0,17 M€ AE/CP).
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### Médecine de prévention
 
@@ -10698,7 +10432,6 @@ Le fonds est principalement destiné à :
 L'exécution 2016 atteint ainsi 2,32 M€ en AE et 2,48 M€ en CP.
 
 <!-- p. 275 -->
-<!-- entete-page: PLR 2016 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 275 -->
 
 <!-- tableau id=p275-t138 pages=275 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -10721,7 +10454,6 @@ En 2016, 21 556 € en AE/CP ont été consacrés aux dépenses d'investissement
 La somme de 56 443 € en AE/CP inscrite en crédits d'intervention est relative à des dépenses de restauration. Ces dépenses auraient dû être imputées au titre des dépenses de fonctionnement et une écriture corrective est en cours.
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Conduite et pilotage de la politique de la justice Programme n° 310 OPÉRATEURS PLR 2016 -->
 
 ## OPÉRATEURS
 
@@ -10751,7 +10483,6 @@ La somme de 56 443 € en AE/CP inscrite en crédits d'intervention est relative
 (1) La réalisation 2015 reprend la présentation du RAP 2015. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2016 fait référence aux plafonds votés en Loi de finances initiale 2016 ou, le cas échéant, en Loi de finances rectificative 2016.
 
 <!-- p. 277 -->
-<!-- entete-page: PLR 2016 Conduite et pilotage de la politique de la justice OPÉRATEURS Programme n° 310 277 -->
 
 <!-- tableau id=p277-t138 pages=277 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -10776,7 +10507,6 @@ Schéma d’emplois 2016 en ETP -2 0
 La valeur du schéma d'emplois indiquée en prévision 2016 était erronée (0 ETP et non -2).
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Conduite et pilotage de la politique de la justice Programme n° 310 OPÉRATEURS PLR 2016 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -10830,7 +10560,6 @@ La valeur du schéma d'emplois indiquée en prévision 2016 était erronée (0 E
 (1) voté
 
 <!-- p. 279 -->
-<!-- entete-page: PLR 2016 Conduite et pilotage de la politique de la justice OPÉRATEURS Programme n° 310 279 -->
 
 La baisse des charges par rapport à l’exercice précédent traduit d’une part l’effort de maîtrise de la dépense de fonctionnement engagée par l’établissement (avec réduction des charges fixes du loyer et des charges et réduction des frais de déplacement, et réduction des frais divers du compte 628) et d’autre part, sur l’enveloppe personnel, les vacances relatives de postes.
 
@@ -10873,7 +10602,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Conduite et pilotage de la politique de la justice Programme n° 310 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p280-t125 pages=280 -->
 - **Unité** : (en milliers d’euros)
@@ -10933,7 +10661,6 @@ Le solde budgétaire de l’exercice 2016 est excédentaire. Il s’établit à 
 <!-- /tableau -->
 
 <!-- p. 281 -->
-<!-- entete-page: PLR 2016 Conduite et pilotage de la politique de la justice OPÉRATEURS Programme n° 310 281 -->
 
 <!-- tableau id=p281-t148 pages=281 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -10991,7 +10718,6 @@ La gestion 2016 a été essentiellement marquée par une vague de départs très
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Conduite et pilotage de la politique de la justice Programme n° 310 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p282-t138 pages=282 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -11052,7 +10778,6 @@ Avertissement
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 283 -->
-<!-- entete-page: PLR 2016 Conduite et pilotage de la politique de la justice OPÉRATEURS Programme n° 310 283 -->
 
 <!-- tableau id=p283-t175 pages=283 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -11107,7 +10832,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 95
 <!-- /tableau -->
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Conduite et pilotage de la politique de la justice Programme n° 310 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p284-t126 pages=284 -->
 - **Unité** : (en milliers d’euros)
@@ -11159,7 +10883,6 @@ Quatre appels d’offres ont été programmés en 2016 :
 Ces appels d’offres ont donné lieu à la mise en place de 5 recherches lancées en 2016.
 
 <!-- p. 285 -->
-<!-- entete-page: PLR 2016 Conduite et pilotage de la politique de la justice OPÉRATEURS Programme n° 310 285 -->
 
 <!-- tableau id=p285-t157 pages=285 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -11215,7 +10938,6 @@ Au cours des exercices 2015 et 2016, la subvention en AE versée par le Ministè
 En effet, si le principe du soutien financier du ministère de la Justice au GIP MRDJ n’est pas remis en cause, le ministère, en concertation avec le GIP, a souhaité modifier temporairement le montant de la subvention, afin que celle-ci ne vienne couvrir que les seuls besoins de décaissements de l’année. L’objectif poursuivi porte à réduire le fonds de roulement de la structure sur 3 ans (2015-2017).
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Conduite et pilotage de la politique de la justice Programme n° 310 OPÉRATEURS PLR 2016 -->
 
 Par ailleurs, en 2016, les crédits alloués au GIP ont été scindés en deux parts : une subvention pour charges de service public en AE=CP de 200 000 € dont 50 000 € pour le fonctionnement et 150 000 € pour les interventions (financement sur projet) d'une part, et une subvention destinée à engager d’autres dépenses d'intervention (659 347 € en AE à couvrir en CP ultérieurement) d'autre part. À l’avenir, toutes les dépenses d’intervention seront financées sur crédits de titre 6.
 
@@ -11258,7 +10980,6 @@ Avertissement
 (1) La réalisation 2015 reprend la présentation du RAP 2015. (2) La prévision 2016 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2016 ou, le cas échéant, en Loi de finances rectificatives 2016.
 
 <!-- p. 287 -->
-<!-- entete-page: PROGRAMME 335 -->
 
 # Conseil supérieur de la magistrature
 
@@ -11274,7 +10995,6 @@ Avertissement
 <!-- /sommaire -->
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Conseil supérieur de la magistrature Programme n° 335 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -11311,7 +11031,6 @@ En 2016, ces commissions ont enregistré 250 nouveaux dossiers et rendu 252 déc
 L'année 2016 a, en outre, confirmé les bons résultats enregistrés l'an passé pour ce qui concerne le temps de traitement de ces dossiers, qui se maintient à une moyenne de 67 jours.
 
 <!-- p. 289 -->
-<!-- entete-page: PLR 2016 RAPPORT ANNUEL DE PERFORMANCES Conseil supérieur de la magistrature Programme n° 335 289 -->
 
 ### La déontologie et les avis
 
@@ -11340,7 +11059,6 @@ Une refonte des sites internet et intranet du Conseil a été opérée en 2016 a
 ### INDICATEUR 1.1 Délai utile d'examen des propositions de nomination du garde des Sceaux
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Conseil supérieur de la magistrature Programme n° 335 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -11378,7 +11096,6 @@ Des contraintes demeurent cependant, tenant à la gestion du calendrier des nomi
 Cela posé, le délai utile d’examen par le Conseil supérieur des propositions de nomination de magistrats formulées par le garde des Sceaux s’est maintenu, en 2016, à un niveau particulièrement attractif.
 
 <!-- p. 291 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conseil supérieur de la magistrature Programme n° 335 291 -->
 
 Pour la formation compétente à l’égard des magistrats du siège, la durée totale moyenne d’examen est inférieure de deux points à celles constatée en 2015. Pour la formation compétente à l’égard des magistrats du parquet, la réduction est de six points. Dans les deux cas, la réalisation est inférieure au seuil de prévision du PAP 2016.
 
@@ -11387,7 +11104,6 @@ Ces résultats trouvent leur explication dans la forte mobilisation des membres 
 L'année 2017 sera marquée par un surcroît de saisines, du fait notamment de l'obligation faite au Conseil de statuer sur plus de 600 mouvements supplémentaires, en conséquence de la réforme du statut des magistrats à titre temporaire opérée par la loi organique n°2016-1090 du 8 août 2016. La définition de la cible pour cette nouvelle période de référence prend en considération cette contrainte.
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Conseil supérieur de la magistrature Programme n° 335 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -11422,7 +11138,6 @@ L'année 2017 sera marquée par un surcroît de saisines, du fait notamment de l
 <!-- /tableau -->
 
 <!-- p. 293 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conseil supérieur de la magistrature Programme n° 335 293 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -11449,7 +11164,6 @@ L'année 2017 sera marquée par un surcroît de saisines, du fait notamment de l
 <!-- /tableau -->
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Conseil supérieur de la magistrature Programme n° 335 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p294-t237 pages=294 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -11476,7 +11190,6 @@ L'année 2017 sera marquée par un surcroît de saisines, du fait notamment de l
 (*) y.c. FDC et ADP
 
 <!-- p. 295 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conseil supérieur de la magistrature Programme n° 335 295 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -11505,7 +11218,6 @@ L'année 2017 sera marquée par un surcroît de saisines, du fait notamment de l
 <!-- /tableau -->
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Conseil supérieur de la magistrature Programme n° 335 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -11548,7 +11260,6 @@ Le décret d’avance n° 2016-1652 du 2 décembre 2016 a annulé 181 676 € de
 L'arrêté du 30 mars 2016 a reporté les crédits 2015 du CSM à hauteur de 924 000 € en AE et 906 773 € en CP par dérogation prévue en LFI 2016, conformément à l'article 15-II de la LOLF (dérogation à la limitation du montant des reports à 3 % des crédits inscrits en loi de finances initiale sur le hors titre 2).
 
 <!-- p. 297 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Conseil supérieur de la magistrature Programme n° 335 297 -->
 
 <!-- tableau id=p297-t150 pages=297 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -11590,7 +11301,6 @@ L'exercice 2016 ne présente pas d'évolution significative au regard des budget
 La consommation du PAE s'élève à 19 ETPT en incluant un agent rémunéré sur le programme 166. Par ailleurs, la ventilation par catégorie d'emplois dans Chorus ne correspond pas à la consommation du PAE du programme 335 en raison d’une erreur d’imputation sur la paie. En effet, l’engagement d’un agent contractuel de niveau 3 (catégorie C) a été imputé à tort sur la catégorie « Personnels d’encadrement ».
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Conseil supérieur de la magistrature Programme n° 335 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 La consommation de la masse salariale 2016 s’élève à 2 370 268 euros, dont 2 018 600 euros hors CAS et 351 668 euros au titre du CAS Pensions.
 
@@ -11637,7 +11347,6 @@ Le différentiel constaté entre la prévision et l’exécution s’explique no
 <!-- /tableau -->
 
 <!-- p. 299 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Conseil supérieur de la magistrature Programme n° 335 299 -->
 
 <!-- tableau id=p299-t164 pages=299 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -11692,7 +11401,6 @@ Le différentiel constaté entre la prévision et l’exécution s’explique no
 <!-- /tableau -->
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Conseil supérieur de la magistrature Programme n° 335 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p300-t136 pages=300 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -11709,7 +11417,6 @@ Le différentiel constaté entre la prévision et l’exécution s’explique no
 En raison du faible effectif du programme, il arrive que certains coûts stock soient supérieurs à des coûts de sortie ou inférieurs à des coûts moyens d’entrée. En effet, les coûts moyens dépendent de la situation personnelle des agents.
 
 <!-- p. 301 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Conseil supérieur de la magistrature Programme n° 335 301 -->
 
 <!-- tableau id=p301-t161 pages=301 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -11745,7 +11452,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Conseil supérieur de la magistrature Programme n° 335 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -11776,7 +11482,6 @@ Les crédits de paiement nécessaires après 2017 pour couvrir les engagements n
 - à l’hébergement des nouveaux sites Internet et Intranet et de l’espace privé virtuel sécurisé du Conseil. Un nouveau marché relatif à ces prestations a été passé en 2016, pour trois ans dont deux « fermes » (cf. supra).
 
 <!-- p. 303 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Conseil supérieur de la magistrature Programme n° 335 303 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -11812,7 +11517,6 @@ L’action couvre les moyens humains et budgétaires permettant au Conseil supé
 L’exécution totale 2016 du budget de fonctionnement du programme 335 a été de 1 178 938 euros en autorisations d’engagement (AE) et de 2 018 556 euros en crédits de paiement (CP).
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Conseil supérieur de la magistrature Programme n° 335 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Le budget de fonctionnement du Conseil est structuré en six types de dépenses, répartis comme suit :
 
@@ -11847,7 +11551,6 @@ Elles se sont élevées à 329 907 euros en autorisations d’engagements et à 
 - affranchissement – contrat collecte : 10 000 euros en AE et 10 354 euros en CP ;
 
 <!-- p. 305 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Conseil supérieur de la magistrature Programme n° 335 305 -->
 
 - frais de déplacement : l’exécution 2016 a été de 162 629 euros en AE et de 171 712 euros en CP. Ce poste comprend les prestations dans le cadre du marché interministériel et les états de frais de déplacement. Il couvre non seulement les dépenses engagées pour les missions d’information conduites par le Conseil dans les cours d’appel et les missions de coopération internationale, mais encore le défraiement des membres qui, habitant en province où ils exercent leurs fonctions premières, doivent se rendre chaque semaine au CSM afin d’assister aux séances ;
 
@@ -11880,7 +11583,6 @@ Ces dépenses sont liées aux postes suivants :
 - entretien de véhicules et carburants : en 2016, la consommation s’est élevée à 7 146 euros en AE et à 4 985 euros en CP.
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Conseil supérieur de la magistrature Programme n° 335 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### 4 | Les dépenses informatiques
 
@@ -11916,7 +11618,6 @@ Enfin, au cours de cet exercice 2016, un total de 124 euros en AE et en CP ont �
 <!-- /tableau -->
 
 <!-- p. 307 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Conseil supérieur de la magistrature Programme n° 335 307 -->
 
 En 2016, un des trois véhicules du Conseil a fait l’objet d’un renouvellement pour un montant de 14 767 euros, qui avait été engagé en 2015. Conformément à la circulaire du Premier Ministre du 16 février 2015 relative à la mutualisation et à l'optimisation de la gestion du parc automobile de l’État et des opérateurs, le Conseil s’est doté d’un véhicule hybride.
 

@@ -42,7 +42,6 @@ En 2024,
 # 1/20
 
 <!-- p. 2 -->
-<!-- entete-page: PANORAMA STATISTIQUE SUR LES RUPTURES CONVENTIONNELLES Février 2026 -->
 
 # I. LA RUPTURE CONVENTIONNELLE, SÉPARATION D’UN COMMUN ACCORD QUI OUVRE LE DROIT À L’ASSURANCE CHÔMAGE
 
@@ -67,7 +66,6 @@ En matière fiscale et sociale, l’indemnité de rupture conventionnelle fait l
 - La LFSS pour 2026 réhausse, à compter du 1er janvier 2026, le taux de cette contribution en la portant à 40 % sur la fraction des indemnités de rupture conventionnelle exonérée de cotisations de sécurité sociale. L’objectif de la mesure est de dissuader de recourir à la rupture conventionnelle.
 
 <!-- p. 3 -->
-<!-- entete-page: PANORAMA STATISTIQUE SUR LES RUPTURES CONVENTIONNELLES Février 2026 -->
 
 Initialement, le législateur a réservé le droit à un revenu de remplacement aux salariés dont la rupture du contrat de travail était involontaire ou assimilée. Ce droit a ensuite été ouvert aux ruptures d’un commun accord entre l’employeur et le salarié (rupture conventionnelle, rupture conventionnelle collective).
 
@@ -86,7 +84,6 @@ Extrait de l’article L. 5422-1 du code du travail :
 ### 3° Soit le contrat de travail a été rompu d'un commun accord selon les modalités prévues aux articles L. 1237-17 à L. 1237-19-14 du présent code. »
 
 <!-- p. 4 -->
-<!-- entete-page: PANORAMA STATISTIQUE SUR LES RUPTURES CONVENTIONNELLES Février 2026 -->
 
 # II. LES RUPTURES CONVENTIONNELLES EN FRANCE
 
@@ -179,7 +176,6 @@ Source : Dares, « Les ruptures conventionnelles en 2021 », août 2022
 [^1]: 1 En 2024, 113 procédures de ruptures conventionnelles collectives ont été initiées et 86 procédures ont été validées. Environ 7 600 contrats étaient concernés. Source : Dares, « Les dispositifs publics d'accompagnement des restructurations », janvier 2026 2 Dares, « Les ruptures conventionnelles », janvier 2026 3 Dares, « Ruptures conventionnelles de 2008 à 2012 », mai 2013. Champ : fins de CDI entre 2009 et 2012
 
 <!-- p. 5 -->
-<!-- entete-page: PANORAMA STATISTIQUE SUR LES RUPTURES CONVENTIONNELLES Février 2026 -->
 
 La rupture conventionnelle permet au salarié de bénéficier d’une indemnité spécifique de rupture conventionnelle au moins égale à un minimum légal qui dépend de l’ancienneté et du salaire.
 
@@ -214,7 +210,6 @@ L’indemnité médiane de rupture conventionnelle s’élève à 1 465 €. Ell
 <!-- /tableau -->
 
 <!-- p. 6 -->
-<!-- entete-page: PANORAMA STATISTIQUE SUR LES RUPTURES CONVENTIONNELLES Février 2026 -->
 
 GRAPHIQUE 3 – INDEMNITÉS MÉDIANES DE RUPTURE CONVENTIONNELLE PAR CATÉGORIE SOCIOPROFESSIONNELLE EN MOIS DE SALAIRE, SELON LE NOMBRE D’ANNÉES D’ANCIENNETÉ DANS L’ENTREPRISE, EN 2021
 
@@ -249,7 +244,6 @@ Ancienneté en années
 Source : Dares, « Les ruptures conventionnelles en 2021 », août 2022
 
 <!-- p. 7 -->
-<!-- entete-page: PANORAMA STATISTIQUE SUR LES RUPTURES CONVENTIONNELLES Février 2026 -->
 
 ### En 2024, 450 000 entreprises ont signé une rupture conventionnelle, soit 38 % des entreprises du secteur privé hors agriculture, intérim et particuliers employeurs.
 
@@ -270,7 +264,6 @@ Champ : établissements du secteur privé, hors agriculture, intérim et particu
 [^4]: 4 À noter, les établissements de moins de 10 salariés représentent 71 % des établissements et 19 % des salariés en 2023 (France entière - source Insee).
 
 <!-- p. 8 -->
-<!-- entete-page: PANORAMA STATISTIQUE SUR LES RUPTURES CONVENTIONNELLES Février 2026 -->
 
 GRAPHIQUE 5 – PART DES RUPTURES CONVENTIONNELLES DANS LES RUPTURES DE CDI, PAR SECTEUR, EN 2024
 
@@ -333,7 +326,6 @@ Les quatre études adoptent des méthodes différentes. L’étude de la Dares d
 [^8]: 8 P. Carry, A. Mangold et B. Schoefer, « Rupture conventionnelle et licenciement : conflit ou coopération ? », 2025 ; Document de recherche détaillé : P. Carry et B. Schoefer, « Conflicts in dismissals », 2024
 
 <!-- p. 9 -->
-<!-- entete-page: PANORAMA STATISTIQUE SUR LES RUPTURES CONVENTIONNELLES Février 2026 -->
 
 Les études montrent de concert que les ruptures conventionnelles ont relativement peu remplacé les licenciements pour motif personnel, bien que l’introduction des ruptures conventionnelles eût pour objectif affiché de se substituer à des ruptures potentiellement litigieuses. En effet, seules 22 % des ruptures conventionnelles auraient remplacé des licenciements (pour motif personnel ou économique) selon l’étude de la Dares de 2013, tandis que 24 % auraient remplacé des licenciements pour motif personnel selon la note de l’IPP, et que cette part est estimée non significativement différente de zéro selon l’étude de la Dares de 2018. Selon Batut et Maurin (2020), les licenciements pour motif personnel auraient diminué de 10 % du fait des ruptures conventionnelles. Le Tableau 2 résume les résultats de ces différentes études.
 
@@ -361,7 +353,6 @@ Enfin, trois études sur les quatre estiment l’effet des ruptures conventionne
 [^9]: 9 En 2024, on recense 4 237 445 ruptures de CDI. Ce nombre diminué du même nombre divisé par 1,2 donne 706 241, pour 514 768 ruptures conventionnelles la même année (source : Mouvements de main-d'œuvre, Dares, calculs Unédic).
 
 <!-- p. 10 -->
-<!-- entete-page: PANORAMA STATISTIQUE SUR LES RUPTURES CONVENTIONNELLES Février 2026 -->
 
 # III. LES ENTRÉES À L’ASSURANCE CHÔMAGE APRÈS UNE RUPTURE CONVENTIONNELLE
 
@@ -404,7 +395,6 @@ Source : FNA, Unédic
 Champ : ouvertures de droit à l’Assurance chômage à la suite à une rupture conventionnelle hors annexes 8 et 10
 
 <!-- p. 11 -->
-<!-- entete-page: PANORAMA STATISTIQUE SUR LES RUPTURES CONVENTIONNELLES Février 2026 -->
 
 ### III.2. La rupture conventionnelle individuelle génère actuellement 26 % des dépenses
 
@@ -475,7 +465,6 @@ Afin de prendre en compte ces effets, nous simulons les dépenses d’indemnisat
 [^10]: 10 Pour en savoir plus sur l’outil de micro-simulation : Unédic, « Étude d'impact de la convention d'assurance chômage du 15 novembre 2024 », février 2025 11 En 2024, les versements ARCE des allocataires ayant ouvert un droit à la suite d’une rupture conventionnelle représentent 320 M€. À noter que ces estimations ne prennent pas en compte d’éventuels effets de comportement induits par les mesures, qui pourraient modifier le montant total des dépenses estimées.
 
 <!-- p. 12 -->
-<!-- entete-page: PANORAMA STATISTIQUE SUR LES RUPTURES CONVENTIONNELLES Février 2026 -->
 
 Les ouvertures de droit à la suite d’une rupture conventionnelle concernent majoritairement des ex-salariés entre 25 et 44 ans, pour les hommes et les femmes (Graphique 8).
 
@@ -490,7 +479,6 @@ HOMMES FEMMES
 Note : il s’agit de l’âge à la fin du contrat de travail Source : FNA, calculs Unédic
 
 <!-- p. 13 -->
-<!-- entete-page: PANORAMA STATISTIQUE SUR LES RUPTURES CONVENTIONNELLES Février 2026 -->
 
 <!-- tableau id=p013-t123 pages=13 -->
 - **Titre** : TABLEAU 3 – PROFILS DES ALLOCATAIRES AYANT OUVERT UN DROIT EN 2024, SELON LE MOTIF DE FIN DE CONTRAT
@@ -517,7 +505,6 @@ Les allocataires qui ouvrent un droit à la suite d’une rupture conventionnell
 [^12]: 12 Source : Unédic, « Démission-reconversion : quels parcours dans les 24 premiers mois ? », janvier 2026 Champ : ouvertures de droit au régime général entre le 1er novembre 2019 et fin 2022
 
 <!-- p. 14 -->
-<!-- entete-page: PANORAMA STATISTIQUE SUR LES RUPTURES CONVENTIONNELLES Février 2026 -->
 
 ### III.5. Les caractéristiques des droits ouverts après rupture conventionnelle
 
@@ -554,7 +541,6 @@ Les allocataires entrés à la suite d’une rupture conventionnelle ayant des a
 [^13]: 13 Ce diviseur évolue chaque année en fonction du plafond annuel du régime d’assurance vieillesse de la sécurité sociale.
 
 <!-- p. 15 -->
-<!-- entete-page: PANORAMA STATISTIQUE SUR LES RUPTURES CONVENTIONNELLES Février 2026 -->
 
 ### ENCADRÉ 2 – RAPPEL RÉGLEMENTAIRE SUR LA DÉGRESSIVITÉ DE L’ALLOCATION D’AIDE AU RETOUR À L’EMPLOI
 
@@ -591,14 +577,12 @@ Trois quarts des allocataires ouvrant un droit à la suite d’une rupture conve
 [^14]: 14 À noter que nous ne disposons pas de données sur l’historique d’emploi dans les 5 années précédant l’entrée à l’Assurance chômage. Nous disposons uniquement des contrats dans la période de référence affiliation des allocataires, dont notamment le dernier contrat précédant l'entrée à l’Assurance chômage.
 
 <!-- p. 16 -->
-<!-- entete-page: PANORAMA STATISTIQUE SUR LES RUPTURES CONVENTIONNELLES Février 2026 -->
 
 ### III.7. Ruptures conventionnelles et périodes de chômage antérieures
 
 Globalement, nous n’observons pas plus de récurrence à l’Assurance chômage pour les allocataires indemnisés à la suite d’une rupture conventionnelle que pour les autres allocataires. La part d’allocataires entrant au chômage après une rupture conventionnelle ayant déjà ouvert un droit par le passé est proche de celle des autres allocataires ouvrant un droit en 2024 (57 % versus 55 %). 4 % avaient déjà ouvert un droit après une rupture conventionnelle dans les 5 dernières années. Cette proportion est similaire pour les autres entrants à l’Assurance chômage. La légère surreprésentation des ruptures conventionnelles depuis 2008 peut certainement s’expliquer par l’âge plus élevé des allocataires après une rupture conventionnelle par rapport aux autres ouvertures de droit (Tableaux 6 et 7). À part cette différence d’âge, les allocataires ayant déjà eu une rupture conventionnelle par le passé ne se distinguent pas en termes d’autres caractéristiques de profil sociodémographique.
 
 <!-- p. 17 -->
-<!-- entete-page: PANORAMA STATISTIQUE SUR LES RUPTURES CONVENTIONNELLES Février 2026 -->
 
 <!-- tableau id=p017-t119 pages=17 -->
 - **Titre** : TABLEAU 6 – NOMBRE ET PART D’OUVERTURES DE DROIT (OD) ANTÉRIEURES, POUR LES OUVERTURES DE DROIT 2024, FAISANT SUITE À UNE RUPTURE CONVENTIONNELLE
@@ -649,7 +633,6 @@ Globalement, nous n’observons pas plus de récurrence à l’Assurance chômag
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: PANORAMA STATISTIQUE SUR LES RUPTURES CONVENTIONNELLES Février 2026 -->
 
 ### III.8. La consommation de droit à la suite d’une rupture conventionnelle
 
@@ -700,7 +683,6 @@ Note : le nombre moyen de mois indemnisés correspond au nombre de jours indemni
 [^15]: 15 Unédic, « Le point sur les durées d’indemnisation et la consommation des droits », juin 2025
 
 <!-- p. 19 -->
-<!-- entete-page: PANORAMA STATISTIQUE SUR LES RUPTURES CONVENTIONNELLES Février 2026 -->
 
 # IV. ÉCLAIRAGES EUROPÉENS
 

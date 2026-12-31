@@ -78,7 +78,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ANNEXE N° 2. SUIVI DES RECOMMANDATIONS FORMULÉES AU TITRE DE L’EXÉCUTION BUDGÉTAIRE 2021 ............................................................................................................... 53
 
@@ -105,7 +104,6 @@ Sur le programme 119, les dépenses exécutées ont diminué de 74 M€ en AE et
 Ces évolutions recouvrent des mouvements à la hausse (dotations créées dans le cadre de la réforme de la fiscalité locale et des impôts de production, dotations d’investissement) et à la baisse (l’extinction de mesures de soutien).
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 La réforme de la fiscalité locale et des impôts de production a entraîné la création de plusieurs dotations (260 M€ consommés en AE et CP).
 
@@ -152,7 +150,6 @@ Une seule mesure relative à l’inflation est portée par la mission Relations 
 Le programme 119 comprend plusieurs dotations destinées à soutenir l’investissement public local. La nature même de ces dotations conduit à un décalage temporel entre la consommation des AE, au lancement des projets, et des CP, à mesure de leur réalisation. Sur la période 2016-2022, les consommations cumulées d’AE et de CP se sont respectivement élevées à 13,3 Md€ et 9,2 Md€, conduisant à un reste à payer de 4,1 Md€ à fin 2022.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ###### Graphique n° 2 : consommation de crédits des dotations à l’investissement sur la période 2016-2022 (AE et CP en Md€)
 
@@ -318,7 +315,6 @@ En 2022, les dépenses de la mission Relations avec les collectivités territori
 Les dépenses en AE sur le programme 119 ont diminué (- 74 M€) en raison de l’extinction de dispositifs de soutien et de l’engagement de la totalité des crédits de la DSIL exceptionnelle sur les exercices 2020 et 2021 (- 676 M€). L’arrivée à terme des mesures de soutien a entraîné une diminution de 273 M€ de CP. Les réformes de la fiscalité locale et des impôts de production mises en œuvre à compter de 2021 ont encore une incidence sur l’exécution 2022, du fait de la création de plusieurs dotations (+ 260 M€ consommés en AE et CP). La progression tendancielle des dotations d’investissement de droit commun concourt également à la dynamique de consommation des CP (+ 24 M€).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 S’agissant du programme 122, la hausse d’AE et de CP en 2022 (+ 45 M€ et + 69 M€) est principalement la conséquence de la tempête Alex d’octobre 2020, qui a conduit l’État à soutenir les collectivités concernées et d’une mesure visant à atténuer l’impact de l’inflation pour la collectivité territoriale de Corse.
 
@@ -355,7 +351,6 @@ Dans la loi de finances initiale (LFI) 2022, les crédits de la mission Relation
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ###### Graphique n° 6 : construction de la LFI 2022 (CP, en Md€)
 
@@ -378,7 +373,6 @@ L’évolution tendancielle en CP sur le programme 119 (+179 M€) traduit essen
 La variation tendancielle nette sur le programme 122 est estimée à + 11,1 M€ en CP par rapport à la LFI pour 2021. La DSEC (dotation de solidarité en faveur de l’équipement des collectivités territoriales et de leurs groupements touchés par des événements climatiques et
 
 <!-- p. 17 -->
-<!-- entete-page: 17 -->
 
 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
@@ -397,7 +391,6 @@ Sur le programme 122 (32,5 M€ de mesures nouvelles en CP), 66,1 M€ d’AE et
 [^1]: 1 Fonds créé par la loi de finances rectificative du 19 juillet 2021.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ### II - Une gestion marquée par une sous-consommation des crédits
 
@@ -414,7 +407,6 @@ En 2022, le montant de la réserve initiale s’est élevé à 190,3 M€ en AE 
 Sur le programme 119, le montant de la réserve est inférieur au taux réglementaire de 4 % (3,9 % des crédits en AE et 3,8 % des crédits en CP), en raison de l’exclusion de l’assiette de la réserve de mesures nouvelles : les dotations de compensation créées au profit des départements (baisse du dispositif de compensation péréquée – DCP) et des régions (baisse des frais de gestion), dans le cadre de la réforme des impôts de production.
 
 <!-- p. 19 -->
-<!-- entete-page: 19 -->
 
 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
@@ -451,7 +443,6 @@ La DGCL partage également cette recommandation. Mais, si le gel issu du montant
 Les reports de crédits 2021 sur l’exercice 2022 se sont élevés à 111,9 M€ en AE et à 105,0 M€ en CP, ce qui marque une nette diminution par rapport à ceux de 2020 à 2021 (soit 615 M€ en AE et 131 M€ en CP). La plupart des crédits disponibles fin 2021 ont été reportés à 2022.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 <!-- tableau id=p020-t110 pages=20 -->
 - **Titre** : Tableau n° 3 : reports de crédits 2021 sur l’exercice 2022
@@ -475,7 +466,6 @@ Les lois de finances rectificatives3 ont abondé les crédits de la mission Rela
 [^2]: 2 Article 15 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances. 3 Loi n° 2022-1157 du 16 août 2022 de finances rectificative pour 2022 (LFR1) et loi n° 2022-1499 du 1er décembre 2022 de finances rectificative pour 2022 (LFR2).
 
 <!-- p. 21 -->
-<!-- entete-page: 21 -->
 
 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
@@ -515,7 +505,6 @@ Enfin, la LFR1 a permis de reconstituer la réserve de précaution, à hauteur d
 [^4]: 4 Majoration tirant les conséquences de la décision n° 2021-982 QPC du 17 mars 2022 du Conseil constitutionnel.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 #### D - Des mouvements de gestion limités
 
@@ -554,7 +543,6 @@ La sous-consommation des AE, sur le programme 119, concerne principalement le pl
 [^5]: 5 Décret n° 2022-415 du 23 mars 2022. 6 Décret n° 2022-512 du 7 avril 2022.
 
 <!-- p. 23 -->
-<!-- entete-page: 23 -->
 
 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
@@ -567,7 +555,6 @@ Source : Cour des comptes, d’après des données DGCL
 Les 242 M€ de sous-consommation de CP sur le programme 119 concernent principalement les dotations de soutien à l’investissement : 69,0 M€ sur la DSIL exceptionnelle, 51,4 M€ sur la DSIL classique, 43,5 M€ sur la dotation de soutien à l’investissement des départements (DSID), 24,2 M€ sur la DETR, 23,3 M€ sur la DPV (dotation politique de la ville) et 20,3 M€ sur la dotation pour titres sécurisés. La sous-consommation des CP sur le programme 122 concerne essentiellement les crédits relatifs aux conséquences de la tempête Alex (69,4 M€) et l’aide exceptionnelle aux communes pour les centres municipaux de santé (8 M€).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ### III - Analyse de l’évolution de la dépense et de ses composantes
 
@@ -590,7 +577,6 @@ La réforme de la fiscalité locale et des impôts de production a entraîné la
 - 107 M€ pour les régions visant à compenser l’impact pour 2022 de la suppression de la part régionale de cotisation sur la valeur ajoutée des entreprises (CVAE) et de la baisse de 50 % de la taxe foncière sur les propriétés bâties (TFPB) des établissements industriels prévue par la loi de finances pour 2021 sur les frais de gestion de CVAE et de cotisation foncière des entreprises (CFE) ;
 
 <!-- p. 25 -->
-<!-- entete-page: 25 -->
 
 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
@@ -629,7 +615,6 @@ Cette progression concerne les deux programmes : + 302 M€ sur le programme 119
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 La trajectoire ascendante des restes à payer sur le programme 119 est constatée depuis plusieurs exercices : 3,5 Md€ au 31 décembre 2017, 3,7 Md€ au 31 décembre 2018, 4,2 Md€ au 31 décembre 2019, 5,0 Md€ au 31 décembre 2020, 5,4 Md€ en 2021.
 
@@ -656,7 +641,6 @@ Les reports demandés pour le programme 119 s’élèvent à 284,3 M€ en AE et
 Les reports demandés pour le programme 122 s’élèvent à 38 M€ d’AE et à 95,5 M€ de CP. Les montants dépassent la limite globale de 3 %. Toutefois, les reports ont été déplafonnés par l’article 40 de la LFI 2023 afin d’assurer la pleine disponibilité des crédits nécessaires à l’indemnisation des collectivités, à la suite de la tempête Alex : FSUE (11,8 M€ en AE et 45,2 M€ en CP), DSEC (10,0 M€ en AE et 14,5 M€ en CP) et fonds de reconstruction pour la tempête Alex (7,1 M€ en AE et 9,7 M€ en CP). Les crédits relatifs aux centres municipaux de santé ont fait l’objet d’une demande de report pour l’intégralité de leur montant, les modalités de versement et de répartition n’ayant pas été définies en 2022. D’autres demandes de reports concernent les crédits propres de la DGCL (1,1 M€ en AE et 1,3 M€) ; elles représentent plus de la moitié des crédits ouverts en LFI 2022.
 
 <!-- p. 27 -->
-<!-- entete-page: 27 -->
 
 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
@@ -710,7 +694,6 @@ S’agissant des AE, les montants respectifs de dépenses discrétionnaires et d
 En CP, seules ont augmenté les dépenses discrétionnaires, sous l’effet de la consommation des CP de DSIL exceptionnelle (+ 26 M€ par rapport à 2021) et des dotations de droit commun (+ 24 M€ par rapport à 2021), ainsi que de l’extension de leur périmètre. (plan Marseille en grand et dotation exceptionnelle d’investissement au département de Seine-Saint-Denis).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 #### B - Le poids limité des mesures de soutien, de relance et de résilience
 
@@ -747,7 +730,6 @@ Créé par la loi de finances initiale pour 20198, le fonds de stabilisation des
 [^8]: 8 Loi n° 2018-1317 du 28 décembre 2018 de finances pour 2019.
 
 <!-- p. 31 -->
-<!-- entete-page: 31 -->
 
 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -778,7 +760,6 @@ Le programme 119 comprend plusieurs dotations destinées à soutenir l’investi
 [^9]: 9 Bien que la DPV soutienne des dépenses de fonctionnement et d’investissement, elle figure dans le budget opérationnel de programme « soutien à l’investissement ».
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Une augmentation continue des restes à payer
 
@@ -821,7 +802,6 @@ En 2022, la consommation d’AE relatives à ces dotations a diminué de 33 M€
 [^10]: 10 Annulations d’AE.
 
 <!-- p. 33 -->
-<!-- entete-page: 33 -->
 
 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -875,7 +855,6 @@ En 2022, comme les exercices précédents, ces échéanciers ont été mis à jo
 Compte tenu du montant croissant des restes à payer, la recommandation n’a été que partiellement mise en œuvre. La fiabilisation des besoins de crédits de paiement doit encore être améliorée.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 L’augmentation des engagements non couverts requiert une vigilance toute particulière pour assurer la soutenabilité budgétaire de la mission.
 
@@ -908,7 +887,6 @@ Ainsi, l’effet de levier financier n’est apprécié que dotation par dotatio
 L’indicateur relatif au délai séparant la décision de subvention DETR et la fin de réalisation du projet est d’une interprétation délicate. Il n’est pas établi que la longueur des délais de réalisation soit illégitime, en particulier pour de petites collectivités, et l’indicateur ne
 
 <!-- p. 35 -->
-<!-- entete-page: 35 -->
 
 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -941,7 +919,6 @@ L’État compense les collectivités en leur affectant de nouvelles recettes. S
 [^11]: 11 Fraction de TVA EPCI (ex TH), fraction de TVA Ville de Paris (ex TH), Fraction de TVA départements (ex TFPB) et fraction de TVA départements (fonds de sauvegarde).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 En 2021, plusieurs dotations pérennes ont été mises en place. Une dotation de compensation est ainsi versée aux régions en remplacement de la suppression des frais de gestion de la taxe d’habitation, pour un montant de 292,7 M€. Ceux-ci avaient été transférés au titre de la politique de formation professionnelle depuis 2014. Une dotation de compensation est également prévue au titre de la réduction des taxes additionnelles de CFE et de TFPB des établissements industriels12 (19 M€). Ces crédits sont gérés pour des montants identiques en AE et en CP.
 
@@ -952,7 +929,6 @@ En LFR113, des crédits ont été ouverts à la suite d’une décision du Conse
 [^12]: 12 Compensation des contributions fiscalisées des syndicats intercommunaux, compensation de la taxe annuelle spéciale annuelle au profit de la région Ile-de-France et compensation de la taxe GEMAPI pour les communes et les EPCI. 13Article 41 de la LFR1 2022. 14 Décision n° 2021-982 QPC du 17 mars 2022, « Commune de la Trinite » du Conseil constitutionnel.
 
 <!-- p. 37 -->
-<!-- entete-page: 37 -->
 
 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -990,7 +966,6 @@ Les dépenses discrétionnaires se limitent aux aides exceptionnelles aux collec
 [^15]: 15 DGF des provinces de Nouvelle-Calédonie (83 M€) et dotation globale de compensation des compétences transférées (55 M€). L’organisation des élections et des consultations est financée par la mission Administration générale et territoriale de l’État, les contrats de développement par la mission Outre-mer.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 #### B - Les conséquences de la tempête Alex
 
@@ -1023,7 +998,6 @@ Un fonds de reconstruction exceptionnel a également été mis en place pour un 
 Comme la Cour le relève depuis 2015, il conviendrait de parachever les transferts des crédits de fonctionnement de la DGCL, y compris ceux du comité des finances locales et de l’observatoire des finances et de la gestion locale, vers le programme 216 – Conduite et pilotage des politiques de l’intérieur. La DGCL maintient son désaccord à cette proposition au motif
 
 <!-- p. 39 -->
-<!-- entete-page: 39 -->
 
 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -1032,7 +1006,6 @@ que ces crédits financent des comités de représentation des élus locaux et q
 En 2020, la création de la direction du numérique du ministère de l’intérieur (DNUM) a conduit au regroupement d’une partie des crédits informatiques. Le PAP du programme 216 indique qu’il regroupe les crédits de la nouvelle direction numérique. Toutefois, depuis 2021, des crédits informatiques sont à nouveau inscrits à la mission Relations avec les collectivités territoriales, en vue de la refonte des systèmes d’information existants et de nouveaux projets. À ce titre, 2,1 M€ d’AE et 1,6 M€ de CP ont été consommés en 2022.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ###### ___________________________ RECOMMANDATIONS ___________________________
 
@@ -1071,7 +1044,6 @@ Ce document classe les transferts de l’État aux collectivités territoriales 
 Les « concours financiers » de l’État aux collectivités (48,8 % des transferts financiers en 2022) regroupement les prélèvements sur recettes (83 % des concours et 30 % du total des transferts), la mission Relations avec les collectivités territoriales, la part de TVA versée aux régions depuis 2018 en remplacement de la DGF et la part supplémentaire de TVA versée aux départements depuis 2021 (250 M€). Les concours rassemblent les contributions financières spécifiquement destinées aux collectivités et leurs groupements. Ils abondent leurs budgets de façon globale et sont libres d’emploi.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Les transferts comprennent également les subventions des ministères autres que celles de la mission Relations avec les collectivités territoriales, les contreparties de dégrèvements législatifs, le produit des amendes de police de la circulation et des radars, les subventions pour travaux divers d’intérêt général.
 
@@ -1084,7 +1056,6 @@ Source : Cour des comptes, d’après des données de la direction du budget
 En suivant la nomenclature du budget de l’État, les transferts aux collectivités relèvent conjointement de prélèvements sur recettes, de crédits de missions budgétaires dont la mission Relations avec les collectivités locales, des crédits de comptes spéciaux et de transferts de fiscalité.
 
 <!-- p. 43 -->
-<!-- entete-page: 43 -->
 
 LES MOYENS CONSACRÉS PAR L’ÉTAT AU FINANCEMENT DES COLLECTIVITÉS TERRITORIALES
 
@@ -1099,7 +1070,6 @@ Cette présentation des transferts de l’État aux collectivités soulève plus
 Afin de remédier à ces biais de présentation, le graphique ci-après présente l’évolution de la totalité des transferts financiers de l’État aux collectivités territoriales, y compris les fractions de TVA qui leur sont nouvellement affectées depuis 2021.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ###### Graphique n° 12 : ensemble des transferts de l’État aux collectivités territoriales entre 2016 et 2022 (CP, en Md€)
 
@@ -1178,7 +1148,6 @@ La réforme a en effet entraîné une diminution des transferts en 2021, mais el
 Depuis 2021, l’incidence de la réforme sur le budget de l’État prend principalement la forme d’un moindre produit de TVA, qui se substitue aux dégrèvements et aux compensations d’exonérations de taxe d’habitation.
 
 <!-- p. 45 -->
-<!-- entete-page: 45 -->
 
 LES MOYENS CONSACRÉS PAR L’ÉTAT AU FINANCEMENT DES COLLECTIVITÉS TERRITORIALES
 
@@ -1203,7 +1172,6 @@ La suppression de la part de cotisation sur la valeur ajoutée des entreprises (
 [^16]: 16 Majoration tirant les conséquences de la décision n° 2021-982 QPC du 17 mars 2022, « Commune de la Trinite », du Conseil constitutionnel.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 En 2022, deux nouvelles dotations sont créées, dans le cadre de la mission RCT. L’impact de la réforme des impôts de production sur le DCP conduit à la création d’une dotation spécifique pour les départements de 51,6 M€, majorant les crédits de la DGD des départements. La DGD des régions est abondée de 107 M€ pour compenser la baisse des frais de gestion de CVAE et de CFE, à la suite de la réforme des impôts de production décidée en LFI 2021. Seule la dotation pour les régions a été reconduite pour 2023.
 
@@ -1228,7 +1196,6 @@ Par ailleurs, en 2022, plusieurs mesures ont été adoptées, à destination des
 [^17]: 17 Article 113 de la loi n° 2021-1900 du 30 décembre 2021 de finances pour 2022. 18 Arrêtés du 5 juillet 2022 pris en application de l'article 12 du décret n° 2022-948 du 29 juin 2022 relatif aux dotations instituées en 2022 en vue de compenser certaines pertes de recettes subies en 2021 par les services publics locaux.
 
 <!-- p. 47 -->
-<!-- entete-page: 47 -->
 
 LES MOYENS CONSACRÉS PAR L’ÉTAT AU FINANCEMENT DES COLLECTIVITÉS TERRITORIALES
 
@@ -1255,7 +1222,6 @@ Ce déclassement contribuant à réduire la qualité de l’information aux parl
 [^19]: 19 Article 279 du code général des impôts – l.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ### II - Une vision globale des modalités de financement des collectivités territoriales à améliorer
 
@@ -1278,7 +1244,6 @@ Pour autant, la Direction du budget avance que les transferts financiers font l'
 [^20]: 20 Cour des comptes, Les finances publiques : pour une réforme du cadre organique et de la gouvernance. La Documentation française, novembre 2020, 159 p., disponible sur www.ccomptes.fr.
 
 <!-- p. 49 -->
-<!-- entete-page: 49 -->
 
 LES MOYENS CONSACRÉS PAR L’ÉTAT AU FINANCEMENT DES COLLECTIVITÉS TERRITORIALES
 
@@ -1299,7 +1264,6 @@ La Cour formule les recommandations suivantes :
 ## Annexes
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ##### Annexe n° 1. liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -1326,7 +1290,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 <!-- tableau id=p054-t086 pages=54 -->
 |  |  |  |  |  |

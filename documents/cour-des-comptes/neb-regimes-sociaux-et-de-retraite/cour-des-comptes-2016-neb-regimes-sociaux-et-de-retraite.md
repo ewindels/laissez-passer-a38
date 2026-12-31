@@ -30,7 +30,6 @@ errata: []
 # 2016
 
 <!-- p. 2 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RÉGIMES SOCIAUX ET DE RETRAITE 2 -->
 
 ## Régimes spéciaux et de retraite
 
@@ -41,7 +40,6 @@ errata: []
 ###### Programme 195 – Régimes de retraite des mines, de la SEITA et divers
 
 <!-- p. 4 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RÉGIMES SOCIAUX ET DE RETRAITE 4 -->
 
 ###### Dépenses fiscales : 0
 
@@ -50,7 +48,6 @@ errata: []
 - ENIM
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RÉGIMES SOCIAUX ET DE RETRAITE 5 -->
 
 ## Synthèse
 
@@ -65,7 +62,6 @@ Les mouvements de crédits ayant eu lieu en cours de gestion mettent en évidenc
 Pour la deuxième année consécutive, la budgétisation des crédits alloués au financement du congé de fin d’activité des transporteurs routiers a été correcte, après plusieurs années de sous-budgétisation. L’année 2017 devrait permettre une réforme profonde de ce dispositif : des négociations ont été ouvertes en janvier 2017, afin de réformer cet outil, qui ne semble plus correspondre aux besoins de la profession. Cette négociation générale sur le dispositif aura nécessairement un impact sur la participation de l’Etat à son financement.
 
 <!-- p. 6 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RÉGIMES SOCIAUX ET DE RETRAITE 6 -->
 
 Le pilotage du programme 198 reste inadapté dans la mesure où le DGTIM se trouve être le responsable de programme, sans disposer de la tutelle sur les organismes financés par ce programme. Il se trouve ainsi dans la situation où il doit fixer le budget de ces opérateurs, sans pour autant avoir la main sur leur pilotage. La Cour a attiré l’attention à de nombreuses reprises sur ce point, sans qu’aucune réflexion n’ait pu aboutir à ce jour.
 
@@ -82,7 +78,6 @@ Un transfert de crédits, entre le programme 195 et le programme 198, à hauteur
 [^1]: 1 Aux termes de l’article R.711-1 du Code de la sécurité sociale, sont considérés comme des régimes spéciaux de retraite : les régimes de trois fonctions publiques, le régime des marins, le régime des entreprises minières, le régime de la SNCF, le régime de la RATP, le régime des industries électriques et gazières, le régime de la Banque de France et les régimes de la Comédie française et de l’Opéra de Paris.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RÉGIMES SOCIAUX ET DE RETRAITE 7 -->
 
 Par ailleurs, au-delà de la question de la qualification juridique, il est regrettable que la programmation initiale n’ait pas pu anticiper ce mouvement budgétaire, qui avait déjà eu lieu en 2015, pour un montant de 15 M€.
 
@@ -91,7 +86,6 @@ Par ailleurs, au-delà de la question de la qualification juridique, il est regr
 La Cour a de nouveau constaté pour l’exercice 2016, comme pour 2015, l’absence de démarche de performance dans la prévision et l’exécution de la mission Régimes sociaux et de retraite. L’essentiel des dépenses de la mission, à savoir des dépenses d’intervention (et donc de transferts directs aux ménages) échappe à une démarche de performance. En effet, les indicateurs utilisés sont avant tout des indicateurs de gestion, qui ne reflètent pas l’engagement financier de l’Etat dans cette mission. À ce titre, la Cour renouvelle sa recommandation d’instaurer un indicateur qui permette de suivre l’évolution de la part de la subvention de l’Etat dans le financement général de ces organismes.
 
 <!-- p. 8 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RÉGIMES SOCIAUX ET DE RETRAITE 8 -->
 
 <!-- tableau id=p008-t156 pages=8 -->
 |  |
@@ -110,7 +104,6 @@ La Cour a de nouveau constaté pour l’exercice 2016, comme pour 2015, l’abse
 \6. Établir un plan d’apurement progressif de la dette contractée auprès du gestionnaire du congé de fin d’activité (CFA).
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RÉGIMES SOCIAUX ET DE RETRAITE 9 -->
 
 ## Sommaire
 
@@ -133,7 +126,6 @@ Introduction ...................................................................
 ###### 4.1 Le suivi des recommandations formulées au titre de 2015 ................. 43 4.2 Récapitulatif des recommandations formulées au titre de la gestion 2016 ............................................................................... 44
 
 <!-- p. 10 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RÉGIMES SOCIAUX ET DE RETRAITE 10 -->
 
 ## Introduction
 
@@ -150,7 +142,6 @@ Le périmètre de la mission a été régulièrement critiquée par la Cour lors
 Par ailleurs, la maquette budgétaire manque d’exhaustivité et ne permet pas d’avoir une vision globale de l’engagement financier de l’Etat dans le soutien à ces régimes. En effet, d’autres régimes spéciaux, tels que ceux de l’Opéra, de la Comédie française, des Anciens électriciens d’Afrique du Nord, des industries électriques et gazières, sont absents de cette mission et se retrouvent dispersés au sein d’autres missions budgétaires, comme le montre le récapitulatif en annexe, ce qui ne permet pas de disposer d’une vision complète des crédits versés par l’Etat aux régimes de retraite, alors même que ceux-ci constituent une part considérable, voire majoritaire, des ressources de ces régimes.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RÉGIMES SOCIAUX ET DE RETRAITE 11 -->
 
 Le programme 198 pose également un problème de pilotage, déjà signalé les années précédentes par la Cour. Alors que ce programme absorbe près de 64% des crédits totaux de la mission, son pilotage demeure très fragile du fait d’une organisation institutionnelle bancale. En effet, sans méconnaître le dialogue de la direction générale des transports, des infrastructures et de la mer (DGTIM) avec les établissements publics de la SNCF et la RATP sur leur politique de gestion des ressources humaines, le directeur général des transports, des infrastructures et de la mer, qui est le responsable du programme, n’assume plus la tutelle des deux principaux organismes bénéficiaires. La Caisse de prévoyance et de retraite de la SNCF (CRPSNCR) et la Caisse de retraite des personnels de la RATP (CRP RATP) depuis 2009 et n’a ainsi que des relations très distendues avec celles-ci. Or, ces deux caisses représentent 98% des crédits du programme 198. La DGTIM ne participe pas aux négociations de la Convention d’objectifs et de gestion (COG) avec ces régimes et n’en est pas signataire.
 
@@ -161,7 +152,6 @@ Si la requête exprimée par la DGTIM n’a pas été retenue par la direction d
 2- Des réformes à prendre rapidement dans un contexte de changements d’ampleur pour les régimes spéciaux compris dans le champ de la mission
 
 <!-- p. 12 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RÉGIMES SOCIAUX ET DE RETRAITE 12 -->
 
 Il est toutefois urgent que des décisions soient prises, notamment dans un contexte où de nombreux changements apparaissent pour l’année 2017 :
 
@@ -178,12 +168,10 @@ Cette évolution de l’architecture budgétaire de la mission serait par ailleu
 [^2]: 2 Par une lettre datée du 10 février 2017, le Premier ministre fait part de son souhait de voir le dispositif du CFA évoluer « dans des conditions qui soient acceptables et soutenables par tous » et rappelle que l’Etat « maintiendra sa participation financière au régime ».
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RÉGIMES SOCIAUX ET DE RETRAITE 13 -->
 
 Selon la direction du budget, une réforme de la maquette budgétaire apparaît à envisager en tout état de cause dans le cadre du vote du prochain triennal (2018-2020), qui constituera un moment favorable pour réorganiser la répartition des actions des différents programmes.
 
 <!-- p. 14 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RÉGIMES SOCIAUX ET DE RETRAITE 14 -->
 
 # 1 L’exécution de la dépense
 
@@ -204,7 +192,6 @@ La programmation finalement retenue a été de 4 038 730 778 €, soit un écart
 [^3]: 3 Depuis la Loi du 20 janvier 2014, la revalorisation des pensions se fait désormais au 1er octobre et non plus au 1er avril.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RÉGIMES SOCIAUX ET DE RETRAITE 15 -->
 
 <!-- tableau id=p015-t244 pages=15 -->
 - **Titre** : Tableau n° 1 :  Révision du taux d’inflation en 2015 et 2016
@@ -227,7 +214,6 @@ Les déterminants des dépenses et des recettes sont nombreux et pour certains, 
 En termes de dépenses, certains éléments non-anticipés sont venus perturber la programmation budgétaire initiale du programme 198 et son action 3 CPRP SNCF qui a fait état d’un besoin de financement de 70 M€ en cours de gestion. Ceci tient d’une part à un ressaut des départs en retraite pour le programme 198 et à une moindre rentrée de cotisations. En effet, l’hypothèse retenue pour les cotisations perçues en 2016 était de 33,4 M€, mais en raison de la baisse de la masse salariale survenue en 2016, les cotisations effectivement perçues par la caisse se sont élevées à 32,8 M€.
 
 <!-- p. 16 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RÉGIMES SOCIAUX ET DE RETRAITE 16 -->
 
 La programmation est par ailleurs rendue complexe par le fait que les responsables de programmes restent largement tributaires des données et des projections fournis par les caisses. Leurs moyens en interne sont limités pour mener une contre-expertise détaillée. Ceci a pu être particulièrement problématique dans le cas du programme 198. Le responsable de programme, qui ne dispose pas de la tutelle sur les principales caisses bénéficiaires de subventions, n’a que des relations très indirectes et distendues avec ces dernières. Par ailleurs, dans le contexte de la mise en œuvre de la réforme ferroviaire, la création du Groupe public ferroviaire à la suite de la loi du 4 août 2014, a, de l’avis du responsable de programme, rendu compliqué l’accès des données consolidées et fiables. Ainsi, le responsable de programme n’a pu disposer des données liées à la masse salariale ou au salaire moyen pour les années 2015 et 2016.
 
@@ -246,7 +232,6 @@ S’agissant du CFA, si la programmation 2016, tout comme en 2015, n’a pas fai
 Enfin, tant les dépenses que les recettes de ces régimes se voient fortement affectées par les réformes successives des retraites mises en œuvre depuis 2008 (cf. annexe n°2 et partie 2.1.2.). La réforme du 20 janvier 2014 est entrée en vigueur avec un effet immédiat pour la RATP et la SNCF, alors que la réforme de 2010 ainsi que le décret du 2 juillet 2012 dit « carrière longue », qui ne concernera toutefois ni la SNCF, ni l’ENIM, prennent effet le 1er janvier 2017.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RÉGIMES SOCIAUX ET DE RETRAITE 17 -->
 
 ### 1.2 L’exécution des crédits de la mission
 
@@ -275,7 +260,6 @@ En 2016, les dépenses de la mission Régimes sociaux et de retraite ont été e
 [^4]: 4 Montant hors réserve de précaution et avant décret de transfert du 26 novembre 2016.
 
 <!-- p. 18 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RÉGIMES SOCIAUX ET DE RETRAITE 18 -->
 
 -Les crédits du programme 195 sont en baisse de près de 71 M€ par rapport à l’exécution 2015, soit une diminution de 4,7%, essentiellement portée par l’action 1 du programme 195, la Caisse autonome nationale de la sécurité sociale dans les mines (CANSSM) ; - Les crédits du programme 197 sont également en baisse de 28 M€, soit 3,3% par rapport à 2015, ce qui permet à ce programme de retrouver son niveau de 2014 ; - En revanche, les crédits du programme198 affichent une hausse de 0,07% (soit près de 2 M€).
 
@@ -292,7 +276,6 @@ Le programme 198 est ainsi le seul programme dont les crédits augmentent. Cette
 [^5]: 5 Dans les faits, l’année 2015 s’est toutefois soldée par un prélèvement modéré du fonds de roulement, en dépit du montant plus élevé de la subvention.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RÉGIMES SOCIAUX ET DE RETRAITE 19 -->
 
 Ainsi, l’inflexion des dépenses démarrée en 2011 se poursuit en 2016. D’après les estimations pluriannuelles fournies par les responsables de programme, cette tendance baissière doit se poursuivre jusqu’en 2025.
 
@@ -329,7 +312,6 @@ L’exécution générale de la mission en 2016, en termes de volume de crédits
 [^6]: 6 Disposition issue de la LFSS pour 2016, qui prévoyait cette mensualisation à compter du 1er janvier 2016.
 
 <!-- p. 20 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RÉGIMES SOCIAUX ET DE RETRAITE 20 -->
 
 Toutefois, ce bon résultat ne doit pas masquer les mouvements budgétaires qui ont eu lieu en cours d’exercice et qui ont permis d’adapter la programmation budgétaire initiale, au gré des besoins de financement des différentes actions (cf. infra). Ainsi, le programme 195 a été sous-exécuté par rapport à la prévision en LFI (-27 M€), alors que le programme 198 a fait état d’un besoin de financement supplémentaire (+51 M€) en cours d’année.
 
@@ -342,7 +324,6 @@ Par ailleurs, l’année 2016 a été marquée par un plus faible nombre de dema
 [^7]: 7 Ces pensions sont servies uniquement aux assurés qui n’auraient pas totalisé quinze années de carrière, et qui ne peuvent prétendre à une pension d’ancienneté ou à une pension proportionnelle. Ces pensions concernent près de la moitié des pensions versées par l’ENIM ; 8 La Loi du 20 janvier 2014 prévoit qu’en cas de reprise d’une activité à la suite d’une liquidation de pension, les cotisations acquittées ne donnent pas lieu à ouverture de droits supplémentaires. Ainsi, les personnes concernées par cette reprise d’activité choisissent de reporter la liquidation de leur retraite initiale, pour acquérir des droits supplémentaires.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RÉGIMES SOCIAUX ET DE RETRAITE 21 -->
 
 ### 1.3 La gestion des crédits
 
@@ -371,7 +352,6 @@ Pour les trois programmes, les contrôleur budgétaire et ministériel du Minist
 Interrogée au sujet de la pertinence de maintenir cette réserve de précaution, quand bien même elle serait systématiquement utilisée, la direction du budget a indiqué qu’elle permettait principalement une plus grande vigilance des responsables de programmes. Les responsables des programmes estiment quant à eux que la réserve ayant été levée suffisamment tôt, ce système ne crée pas de danger particulier, mais suppose une certaine prudence en termes de gestion pour éviter tout décalage du versement des pensions.
 
 <!-- p. 22 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RÉGIMES SOCIAUX ET DE RETRAITE 22 -->
 
 À plusieurs reprises, la Cour s’est interrogée sur la pertinence de cette pratique. La mise en réserve ainsi effectuée de 8% des crédits de chaque programme est purement faciale pour une mission qui couvre des dépenses obligatoires. Par ailleurs, cette mise en réserve n’est pas utilisée comme un système d’amortissement en cas de difficultés d’exécution, puisque les responsables de programmes savent dès la LFI que ces crédits devront intégralement être libérés pour couvrir les dépenses des différentes caisses. C’est d’ailleurs à ce titre que les CBCM des deux ministères concernés ont émis des réserves lors des compte-rendu de gestion. Par conséquent, cette pratique, qui a un sens certain pour d’autres missions budgétaires, mais en l’occurrence « tourne à vide », mériterait d’être revue pour cette mission.
 
@@ -388,7 +368,6 @@ Les mouvements de crédits ont donc été relativement limités au regard des an
 À l’exception du mouvement opéré vers la CRRFOM, dont le montant reste toutefois marginal (27 000 €) au regard du poids financier total de la mission (6,3 Md€), l’ensemble des mouvements a concerné la CPRP SNCF, ce qui avait déjà été le cas en 2015. Ce besoin de trésorerie, dû à une hausse des départs en retraite non-anticipée lors de la programmation et à un moindre encaissement de cotisations, doit appeler la vigilance des responsables de programmes pour l’exécution 2017, puisque cet effet risque de courir sur l’année suivante.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RÉGIMES SOCIAUX ET DE RETRAITE 23 -->
 
 S’agissant du programme 195, la sous-exécution constatée à la CANSSM tient à un phénomène de surmortalité observée en 2016 dans ce régime et aux conséquences de la très faible inflation sur le montant des pensions versées.
 
@@ -399,7 +378,6 @@ Le congé de fin d’activité des chauffeurs routiers (CFA) a fait l’objet, c
 [^9]: 9 Donnée qui ne sera définitivement validée qu’au mois de février 2017.
 
 <!-- p. 24 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RÉGIMES SOCIAUX ET DE RETRAITE 24 -->
 
 ###### La persistance de la dette de l’Etat vis-à-vis du gestionnaire du CFA
 
@@ -430,7 +408,6 @@ Il importe que l’Etat puisse établir un plan d’apurement de celle-ci, surto
 [^10]: 10 Cet accord visait à adapter la réforme des retraites du 9 novembre 2010 pour les salariés de la branche et a ainsi modifié les conditions d’accès au CFA.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RÉGIMES SOCIAUX ET DE RETRAITE 25 -->
 
 À un an de la fin d’exécution du budget triennal, la mission Régimes sociaux et de retraite apparaît en sous-exécution générale. Ceci tient principalement aux hypothèses d’inflation initialement retenues, et revues à la baisse, voire devenues nulles et ayant de ce fait entraîné un gel des pensions. En effet, le budget triennal a été fondé sur des hypothèses de 0,9% pour 2015, de 1,4% pour 2016 et de 1,75% pour 2017. Or, en 2015, l’inflation a été de 0,1% et de 0% en 2016. Toutefois, la facilité offerte en exécution cette année encore par une inflation basse n’a pas vocation à perdurer dans un scénario de reprise progressive d’activité, comme l’a rappelé récemment la Cour11.
 
@@ -455,7 +432,6 @@ Les caisses ont par ailleurs fait des projections à horizon de 10 ans et à hor
 [^11]: 11 Cf. Rapport public annuel, février 2017. 12 Selon le scénario central du COR.
 
 <!-- p. 26 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RÉGIMES SOCIAUX ET DE RETRAITE 26 -->
 
 Ceci résulte de plusieurs dynamiques distinctes :
 
@@ -475,7 +451,6 @@ Ceci résulte de plusieurs dynamiques distinctes :
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RÉGIMES SOCIAUX ET DE RETRAITE 27 -->
 
 ###### Graphique n° 1 : Évolution de la masse des pensions à horizon 2032 en M€
 
@@ -510,7 +485,6 @@ Ces crédits concentrent à eux seuls plus de 60% des crédits totaux de la miss
 Par ailleurs, la faiblesse de l’inflation a contribué ces dernières années à la diminution globale des charges de pension retracées dans cette mission. Dans un contexte de reprise progressive de l’activité et de l’inflation, il appartiendra à l’État d’ajuster en conséquence l’évolution de ces crédits qui, par ailleurs, ne bénéficieront plus, en exécution, de la facilité de gestion associée à une inflation très basse et inférieure aux prévisions initiales.
 
 <!-- p. 28 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RÉGIMES SOCIAUX ET DE RETRAITE 28 -->
 
 # 2 Les grandes composantes de la dépense
 
@@ -531,7 +505,6 @@ La Cour, dans le chapitre du rapport sur l’application des lois de financement
 [^13]: 13 Cf. chapitre XIII « La Caisse autonome nationale de sécurité sociale dans les mines : une survie artificielle, une suppression à organiser », RALFSS, septembre 2016.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RÉGIMES SOCIAUX ET DE RETRAITE 29 -->
 
 La Commission des comptes de la sécurité sociale de septembre 2016 prévoit, cependant, toutes choses égales par ailleurs, une stabilisation du solde de la branche vieillesse en 2016 et 2017. Ceci tient principalement aux prévisions démographiques favorables et à la faible revalorisation des retraites évoquées précédemment, qui tirent à la baisse les charges de la branche vieillesse (- 5,2% entre 2015 et 2016), alors que ses produits diminuent aussi, mais moins fortement (-4,8% entre 2015 et 2016). Ces évolutions permettraient à la subvention de l’Etat de poursuivre sa trajectoire de baisse (-3% entre 2014 et 2015, et -5,9% entre 2015 et 2016).
 
@@ -552,7 +525,6 @@ De manière générale, la subvention apportée par l’Etat contribue à financ
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RÉGIMES SOCIAUX ET DE RETRAITE 30 -->
 
 ##### 2.1.2 Des régimes soumis à des évolutions en 2017
 
@@ -571,7 +543,6 @@ Le responsable du programme 198 a indiqué que l’entrée en vigueur de la réf
 [^14]: 14 Afin de compenser les effets de la réforme de 2008, des mesures d’accompagnement telles qu’un avancement accéléré et une révision favorable des modalités de calcul des
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RÉGIMES SOCIAUX ET DE RETRAITE 31 -->
 
 1% des agents de conduite et 6% des agents sédentaires sont partis à l’âge d’ouverture des droits.
 
@@ -586,7 +557,6 @@ Au-delà de l’entrée en vigueur de certaines dispositions des réformes des r
 S’agissant du CFA, à la suite de l’accord du 30 mai 2011, qui prévoyait l’ouverture de discussion pour réformer le dispositif qui n’ont toutefois pas abouti, un nouvel accord cadre a été signé en 201618. Ce dernier prévoit des négociations pour la rénovation générale du modèle de protection sociale des retraites (majoration spécifique, supplément de rémunération) ont été prises au bénéfice de la SNCF et de la RATP. 15 Décision du 11/07/2016, n°393920 (qui annule le taux T1 de 2014 et 2015) et décision du 20/05/2016, 384816 (qui annule le taux T1 de 2013 et 2014). Les recours ont été formés par l’entreprise publique SNCF Mobilité. 16 Aux termes du premier alinéa du II de l'article 2 du décret 28 juin 2007 : " Le taux T1 est déterminé chaque année afin de couvrir, déduction faite du produit des cotisations salariales, les montants qui seraient dus si ses salariés relevaient du régime général et des régimes de retraite complémentaire mentionnés à l'article L. 921-4 du code de la sécurité sociale " 17 Les ministres chargés du budget, de la sécurité sociale et des transports. 18 Accord-cadre du 20 avril 2016 chauffeurs-routiers y compris la refonte du dispositif CFA et de son financement. Ainsi, cette large négociation qui s’est ouverte en janvier 2017 aura un impact sur l’engagement financier de l’Etat.
 
 <!-- p. 32 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RÉGIMES SOCIAUX ET DE RETRAITE 32 -->
 
 Le régime de protection sociale des marins devrait aussi évoluer. La loi sur l’économie bleue du 20 juin 2016 a prévu en effet que le Gouvernement remette un rapport au Parlement sur l’adaptation du régime de protection sociale des marins. Les discussions sont actuellement en cours et devraient être finalisées au printemps 2017.
 
@@ -601,7 +571,6 @@ Bien que relevant du titre 6, les subventions accordées par cette mission couvr
 [^19]: 19 Décret n°2017-307 du 9 mars 2017.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RÉGIMES SOCIAUX ET DE RETRAITE 33 -->
 
 <!-- tableau id=p033-t217 pages=33 -->
 - **Titre** : Tableau n° 10 :  Évolution des coûts de gestion des caisses sous COG depuis 2014, en M€
@@ -624,7 +593,6 @@ Bien que les montants en question soient très inférieurs aux charges de pensio
 [^20]: 20 Les données fournies ici sont les prévisions actualisées de la gestion 2016, telles que présentées dans le projet annuel de performance pour le PLF 2017. 21 Ce ratio ne compte pas parmi les indicateurs de performance obligatoires de la CANSSM pour la préparation du budget de l’Etat. Il ne fait pas non plus partie des indicateurs de gestion de la COG passée entre la Caisse des dépôts et des consignations et la branche vieillesse. 22 Ce ratio rapporte l’ensemble des coûts de gestion (frais de fonctionnement et de personnel) au montant global des prestations de retraites servies). 23 Ce ratio rapporte le budget de gestion administrative voté par le CA de la caisse au volume des prestations servies, soit les prestations de retraite et d’invalidité.
 
 <!-- p. 34 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RÉGIMES SOCIAUX ET DE RETRAITE 34 -->
 
 S’agissant de la SNCF, cette hausse est à relier à l’évolution des salaires et des cotisations patronales qui ont pour effet d’augmenter le coût moyen par agent.
 
@@ -641,7 +609,6 @@ En 2016, seules la CANSSM, au sein du programme 195 et la CPRPSNCF au sein du pr
 Pour la CPRP SNCF, le plafond a été fixé en LFSS 2016 à 350 M€. Pour l’année 2017, la LFSS reconduit cette autorisation, à hauteur de 450 M€ pour le mois de janvier 2017, puis à hauteur de 200 M€ du 1er février au 31 décembre 2017. Ce déséquilibre dans le plafond de recours aux ressources non-permanentes s’explique par le point bas de trésorerie atteint par la caisse en janvier de chaque année, dans l’attente du versement de la première mensualité de l’Etat. Elle emprunte au taux EONIA ou EURIBOR à deux établissements bancaires, et également au régime de prévoyance de la caisse, chacune des caisses disposant d’une comptabilité séparée.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RÉGIMES SOCIAUX ET DE RETRAITE 35 -->
 
 L’année 2016 a par ailleurs été marquée par deux réformes importantes pour la gestion de la trésorerie de la CANSSM. D’une part, l’intégration financière de la branche maladie au régime général, prévue par l’article 32 de la LFSS 2016, a permis de diminuer fortement le besoin de trésorerie de la caisse et d’abaisser en conséquence le plafond de recours au ressources permanentes (1050 M€ au mois de janvier 2016, puis 350 M€ sur le reste de l’année). D’autre part, la LFSS 2016 a autorisé l’ACOSS à consentir des prêts et des avances à la branche vieillesse de la caisse24, qui affichait un déficit de trésorerie de 280 M€ au 31 décembre 2016. Ceci a permis à la caisse en 2016 de ne plus recourir à un endettement de court terme très coûteux auprès de banques commerciales, ce qui a permis de diminuer les charges financières supportées par la branche vieillesse. Ainsi, celles-ci, qui étaient de 9,2 M€ en 2015, s’établissent à 0,2 M€ fin 2016.
 
@@ -669,7 +636,6 @@ Pour l’ENIM, les crédits versés au titre du programme 197 s’élèvent à 8
 [^24]: 24 Cf. article L225-1-4 du code de la sécurité sociale.
 
 <!-- p. 36 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RÉGIMES SOCIAUX ET DE RETRAITE 36 -->
 
 Les recettes de l’ENIM proviennent de plusieurs sources :
 
@@ -678,7 +644,6 @@ Les recettes de l’ENIM proviennent de plusieurs sources :
 S’agissant des dépenses de fonctionnement, après une hausse des dépenses intervenues en 2015 (+0,3% par rapport à 2014), celles-ci se sont stabilisées en 2016 et suivent ainsi la trajectoire de la COG précédente 2013-2016 et de la nouvelle COG 2016-2020, en cours de finalisation. La subvention de l’Etat poursuit par ailleurs cette tendance baissière depuis 2013. Ces dépenses se décomposent de la façon suivante :
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RÉGIMES SOCIAUX ET DE RETRAITE 37 -->
 
 <!-- tableau id=p037-t217 pages=37 -->
 - **Titre** : Tableau n° 12 :  Dépenses de fonctionnement de l’ENIM depuis 2013, en M€
@@ -710,7 +675,6 @@ S’agissant des dépenses de fonctionnement, après une hausse des dépenses in
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RÉGIMES SOCIAUX ET DE RETRAITE 38 -->
 
 L’ENIM bénéficie d’une tripe tutelle, mais c’est le DGTIM qui en est le responsable de programme. À la différence de la configuration observée pour le programme 198, le responsable indique avoir des relations très régulières avec la direction du budget et de la sécurité sociale, et que sa bonne connaissance du secteur de la marine lui permet d’assurer correctement le pilotage de ce programme budgétaire.
 
@@ -721,7 +685,6 @@ Les efforts qui pourront être menés en termes de gestion ne permettront sans d
 L’ENIM se doit toutefois de contrôler au plus près ses dépenses de fonctionnement et optimiser sa gestion. Plusieurs pistes d’économies sont d’ores et déjà mises en œuvre : des travaux de rénovation thermique ont été réalisés pour diminuer les charges de fonctionnement du siège, la politique des achats a été revue, des actions de mutualisation existent avec d’autres caisses et une revue des dépenses est désormais effectuée chaque année. Un effort notable est fait sur les frais de personnel, le plafond d’emploi de 344 ETPT fixé dans la LFI 2016 a été respecté. Celui-ci a été abaissé dans le cadre de la LFI 2017, et se situe désormais à 337. Les dépenses de personnels ont été de 21,54 M€ (MAD incluses) contre 22,55 M€ en 2015.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RÉGIMES SOCIAUX ET DE RETRAITE 39 -->
 
 <!-- tableau id=p039-t205 pages=39 -->
 - **Titre** : Tableau n° 13 :  Évolution des ETPT depuis 2014
@@ -739,7 +702,6 @@ L’ENIM se doit toutefois de contrôler au plus près ses dépenses de fonction
 Des cessions immobilières sont également prévues pour 2017, dont le produit est estimé à 7,7 M€.
 
 <!-- p. 40 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RÉGIMES SOCIAUX ET DE RETRAITE 40 -->
 
 # 3 La qualité de la gestion
 
@@ -756,7 +718,6 @@ L’exécution de cette mission en 2016 a nécessité la levée intégrale de la
 [^25]: 25 Partie 2 du recueil, sous-partie 3.1.3. « Décrets de transfert ».
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RÉGIMES SOCIAUX ET DE RETRAITE 41 -->
 
 ### 3.2 La démarche de performance
 
@@ -769,7 +730,6 @@ Par ailleurs, ces indicateurs ne permettent pas d’évaluer la qualité de la g
 Enfin, ces indicateurs permettent difficilement des comparaisons, les caisses de la mission présentant des différences structurelles de taille d’une part, et de fonctionnement d’autre part (cf. partie 2.1.3). En outre, le ratio de gestion n’est pas calculé pour l’ensemble des caisses (la CANSSM ne dispose pas d’un tel indicateur) et ses modalités de calcul varient d’une caisse à l’autre. C’est à ce titre que la Cour propose depuis plusieurs années de réfléchir à un ratio global d’efficience de la gestion, qui permettrait de rapporter les charges nettes de gestion pour la branche vieillesse des organismes à un facteur commun à ces différents organismes, comme le nombre de pensions de droits directs et indirects, effectivement liquidées chaque année.
 
 <!-- p. 42 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RÉGIMES SOCIAUX ET DE RETRAITE 42 -->
 
 ###### Les indicateurs de performance de la mission
 
@@ -790,7 +750,6 @@ Or, actuellement, la documentation fournie dans le cadre de l’élaboration du 
 Par ailleurs, les prévisions démographiques de régimes, qui, en particulier dans le cas de la CPRP SNCF, sont régulièrement revues en cours d’exécution, devraient faire l’objet d’une prévision plus approfondie et dans une perspective pluriannuelle. Les projections à horizon à dix, vingt ou trente ans par exemple réalisées par certaines caisses pourraient trouver leur place dans le projet annuel de performance.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RÉGIMES SOCIAUX ET DE RETRAITE 43 -->
 
 # 4 Les recommandations de la Cour
 
@@ -805,14 +764,12 @@ S’agissant de l’amélioration des documents budgétaires, les responsables d
 S’agissant de la création d’un indicateur unique de gestion, les responsables de programmes répondent qu’un tel indicateur serait assez peu pertinent compte tenu des fortes disparités entre caisses, qui rendent les comparaisons entre chacune d’elles peu exploitables pour la programmation budgétaire ce qui apparaît fortement contestable : même si en effet, les frais de gestion sont peu importants au regard de la masse des pensions, l’efficacité comparée de fonctionnement des organismes est un levier utile d’efficience. S’agissant d’un indicateur visant à évaluer l’évolution de la contribution de l’Etat, la direction du budget réitère sa position formulée en 2015 : un tel indicateur serait peu opportun dans la mesure où la nature de la compensation apportée par l’Etat varie fortement entre chacune de caisses. Cette information serait toutefois utile pour que les parlementaires disposent d’une vision comparative sur l’engagement financier de l’Etat vis-à-vis de ces régimes.
 
 <!-- p. 44 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RÉGIMES SOCIAUX ET DE RETRAITE 44 -->
 
 ### 4.2 Récapitulatif des recommandations formulées au titre de la gestion 2016
 
 Les principales recommandations au titre de la gestion 2016 sont celles de 2015 non-suivies d’effet ainsi que deux nouvelles recommandations visant d’une part à faire de la subvention à destination de la branche vieillesse de la CANSSM une subvention d’équilibre et d’autre part, à élaborer un plan d’apurement de la dette de l’Etat vis-à-vis du gestionnaire du CFA, l’organisme de protection sociale KLESIA.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RÉGIMES SOCIAUX ET DE RETRAITE 45 -->
 
 <!-- tableau id=p045-t213 pages=45 -->
 - **Titre** : Annexe n° 1 :  Synthèse de l’exécution budgétaire, en €
@@ -840,7 +797,6 @@ Les principales recommandations au titre de la gestion 2016 sont celles de 2015 
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RÉGIMES SOCIAUX ET DE RETRAITE 46 -->
 
 ##### Annexe n° 2 : Synthèse des réformes des retraites depuis 2008 ayant un impact sur les régimes spéciaux
 

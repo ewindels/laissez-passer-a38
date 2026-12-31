@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2019
 
@@ -71,7 +70,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Crédits non répartis
 
@@ -87,7 +85,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Crédits non répartis Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2019 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -104,7 +101,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 * hors contribution de l’État au CAS pensions
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2019 RÉCAPITULATION DES CRÉDITS Crédits non répartis Mission 9 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -120,7 +116,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Crédits non répartis Mission RÉCAPITULATION DES CRÉDITS PLF 2019 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR DOTATION ET TITRE
 
@@ -137,7 +132,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PROGRAMME 551 -->
 
 # Provision relative aux rémunérations publiques
 
@@ -155,7 +149,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Provision relative aux rémunérations publiques Programme n° 551 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -180,7 +173,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Provision relative aux rémunérations publiques Programme n° 551 13 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -203,7 +195,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Provision relative aux rémunérations publiques Programme n° 551 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 <!-- tableau id=p014-t237 pages=14 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -216,7 +207,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2019 Provision relative aux rémunérations publiques JUSTIFICATION AU PREMIER EURO Programme n° 551 15 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -244,7 +234,6 @@ En PLF pour 2019, le montant de la dotation est fixé à 79 M€ en autorisation
 La dotation permettra également, à hauteur de 9 M€ en AE et CP,de financer l’introduction, pour l’ensemble de la fonction publique d’État, du forfait « mobilité durable ». Ce nouveau forfait a été présenté par le Gouvernement dans le cadre de son plan vélo afin d’encourager l’usage du vélo et d’augmenter la part de celui-ci de 3 à 9 % dans les trajets du quotidien.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Provision relative aux rémunérations publiques Programme n° 551 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -274,7 +263,6 @@ La dotation a  reçu un transfert de 9 M€ en AE et CP du programme 203 « Infr
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PROGRAMME 552 -->
 
 # Dépenses accidentelles et imprévisibles
 
@@ -292,7 +280,6 @@ La dotation a  reçu un transfert de 9 M€ en AE et CP du programme 203 « Infr
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Dépenses accidentelles et imprévisibles Programme n° 552 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -317,7 +304,6 @@ La dotation a  reçu un transfert de 9 M€ en AE et CP du programme 203 « Infr
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Dépenses accidentelles et imprévisibles Programme n° 552 19 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -340,7 +326,6 @@ La dotation a  reçu un transfert de 9 M€ en AE et CP du programme 203 « Infr
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Dépenses accidentelles et imprévisibles Programme n° 552 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 <!-- tableau id=p020-t237 pages=20 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -353,7 +338,6 @@ La dotation a  reçu un transfert de 9 M€ en AE et CP du programme 203 « Infr
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Dépenses accidentelles et imprévisibles Programme n° 552 21 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 

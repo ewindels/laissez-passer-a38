@@ -100,7 +100,6 @@ errata: []
 #### 2013
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 # Mission
 
@@ -127,7 +126,6 @@ errata: []
 ## Compte de commerce 909 – Régie industrielle des établissements pénitentiaires
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE CANTINES ET TRAVAIL DES DETENUS DANS LE CADRE PENITENTIAIRE ET -->
 
 ##### Sommaire
 
@@ -155,7 +153,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 # Synthèse
 
@@ -176,7 +173,6 @@ L’exécution budgétaire en 2012 porte la marque de l’ampleur des projets im
 L’augmentation du nombre des personnes incarcérées exerce un effet dynamique sur plusieurs aspects de la dépense, notamment les dépenses de rémunération de l’administration pénitentiaire et celles relatives à la santé des détenus. Sur le premier point, la consommation effective des crédits de titre 2 de l’administration pénitentiaire dépasse de près de 23 M€ le montant des crédits ouverts à ce titre en LFI ; à l’origine de ce dépassement figurent, outre une budgétisation initiale insuffisante, des décalages dans les mesures d’avancement d’échelons et de promotions, la revalorisation des bas salaires intervenue en juillet, les heures supplémentaires, le recrutement d’agents contractuels et le coût de la mise à disposition d’agents des services pénitentiaires auprès des plates-formes inter-directionnelles des services, nouvellement créées.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE CANTINES ET TRAVAIL DES DETENUS DANS LE CADRE PENITENTIAIRE ET -->
 
 ###### REGIE INDUSTRIELLE DES ETABLISSEMENTS PENITENTIAIRES5
 
@@ -193,7 +189,6 @@ Un décret de transfert du 18 décembre 2012 a transféré 103,9 M€ de crédit
 Enfin, il serait souhaitable que l’indicateur retenu pour qualifier le programme 107 soit directement en rapport avec l’action de l’administration pénitentiaire, le taux d’aménagement des peines ne paraissant pas le plus probant dans ce domaine. La Cour prend note des réflexions engagées en ce sens par le ministère de la justice et le ministère de l’économie et des finances.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ##### ___________ PRINCIPALES RECOMMANDATIONS __________
 
@@ -210,7 +205,6 @@ La Cour formule cinq principales recommandations au titre de l’exercice 2012 :
 - Recommandation n°5 : ouvrir en loi de finances, sur le titre 5 comme sur le titre 3, les enveloppes d’AE de nature à couvrir l’intégralité des dettes de l’Etat correspondant aux opérations immobilières financées en partenariat public-privé (PPP).
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE CANTINES ET TRAVAIL DES DETENUS DANS LE CADRE PENITENTIAIRE ET -->
 
 ###### REGIE INDUSTRIELLE DES ETABLISSEMENTS PENITENTIAIRES7
 
@@ -229,7 +223,6 @@ Deux comptes de commerce contribuent en outre à la mise en œuvre de la politiq
 Globalement, les crédits alloués à la mission Justice en LFI 2012 ont progressé par rapport à l’exercice précédent, de 9 % en AE et de 3,5 % en CP ; pour les crédits ouverts, cette augmentation atteint respectivement 13,1 % en AE et 2,5 % en CP. Pareille évolution fait figure d’exception dans le contexte actuel de maîtrise globale des dépenses de l’Etat.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 La mission finance cinq opérateurs, dont le poids total en 2012 (60,7 M€), rapporté aux crédits de la mission, n’est pas significatif : l’Ecole nationale de la magistrature (ENM), l’Ecole nationale de l’administration pénitentiaire (ENAP), l’Agence publique pour l’immobilier de la Justice (APIJ), l’Etablissement public du Palais de justice de Paris (EPPJP) et la Mission de recherche « Droit et justice ».
 
@@ -264,7 +257,6 @@ Les tableaux suivants présentent l’exécution des crédits de la mission Just
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE CANTINES ET TRAVAIL DES DETENUS DANS LE CADRE PENITENTIAIRE ET -->
 
 ###### REGIE INDUSTRIELLE DES ETABLISSEMENTS PENITENTIAIRES9
 
@@ -299,7 +291,6 @@ Globalement, la consommation des crédits progresse de 27,1 % en AE et de 2,7 % 
 Pour la plupart des programmes, le montant des crédits consommés en AE en 2012 diffère sensiblement de celui des crédits initiaux. Pour le programme 101 – Accès au droit et à la justice, cet écart concerne également les CP. En effet, la dépense budgétaire au titre de l’aide juridictionnelle, de l’aide aux victimes et de l’accès au droit est passée de 344,4 M€ en 2011 à 310,9 M€ en 2012. Cette baisse résulte de plusieurs facteurs : la mise en place depuis le 1er octobre 2011, en application de l’article 1635 bis Q du code général des impôts, d’un droit de timbre de 35 € par procédure, dit « contribution pour l’aide juridique » affectée au Centre national des barreaux (CNB), permet de minorer les dépenses du programme 101 ; par ailleurs, le coût de la réforme de la garde à vue s’est révélé inférieur aux prévisions (45 M€ en 2012 au lieu de 103,8 M€), en raison de la surestimation de la fréquence d’un recours à un avocat dans les prévisions initiales.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 La consommation d’AE du programme 166 – Justice judiciaire est supérieure de près de 20 % aux crédits initiaux, et de 47,7 % aux crédits consommés l’année précédente. Cet écart trouve son origine dans l’engagement en 2012 de l’opération de construction du Palais de justice de Paris sur la ZAC des Batignolles, financée en partie par des reports (1,3 Md€ d’AE reportées au total).
 
@@ -310,7 +301,6 @@ La LFI 2012 prévoyait pour la masse salariale de ce programme 1 877,8 M€ ; la
 La comparaison de la consommation des crédits en 2012 par rapport à la LFI ou à l’exercice précédent fait apparaître un écart significatif en AE pour le programme 310 – Conduite et pilotage de la politique de la justice : la consommation d’AE est supérieure de 73,7 % aux crédits initiaux, et représente pratiquement le double des consommations de l’année précédente. La cause de cette évolution brutale réside en ce que le projet de réalisation du site unique de l’administration
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE CANTINES ET TRAVAIL DES DETENUS DANS LE CADRE PENITENTIAIRE ET -->
 
 REGIE INDUSTRIELLE DES ETABLISSEMENTS PENITENTIAIRES11 centrale du ministère, Porte d’Aubervilliers à Paris, n’avait pas été pris en compte dans la budgétisation initiale ; une partie des AE nécessaires aux engagements effectués en 2012 a été ouverte en LFR 2011, au lieu de l’être en LFI 2012.
 
@@ -333,7 +323,6 @@ Les hypothèses sur lesquelles ont été bâties les prévisions de dépenses po
 Sur le titre 2, les montants du budget triennal ont été adaptés pour tenir compte des réformes législatives récentes, avec la loi n° 2011-803 du 5 juillet 2011 relative aux droits et à la protection des personnes faisant l’objet de soins psychiatriques et aux modalités de leur prise en charge, et la loi n° 2011-939 du 10 août 2011 sur la participation des citoyens au fonctionnement de la justice pénale et le jugement des mineurs. Ces réformes ont entraîné la création en 2012 de 140 emplois pour l’hospitalisation d’office, 65 emplois pour les jurés populaires et 110 emplois pour la justice des mineurs.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 S’agissant par ailleurs des dépenses de personnel de l’administration pénitentiaire, le schéma d’emploi a été financé à hauteur de 9,5 M€, auxquels s’ajoute le financement du transfert d’emplois lié à la réforme des extractions judiciaires. La masse salariale arrêtée pour 2012 comprenait 4,8 M€ de mesures catégorielles et 0,6 M€ de primes de restructuration de service. Toutefois, dès la budgétisation initiale, la prévision de dépenses du titre 2 du programme 107 – Administration pénitentiaire était supérieure de 19,5 M€ à la dotation allouée en LFI, soit 1 877,85 M€, non seulement par suite de reports de charges de mesures statutaires intervenues en 2011, mais aussi de difficultés traditionnelles de maîtrise de certains éléments de rémunération des corps de l’administration pénitentiaire, notamment les arrêts maladie et les heures supplémentaires, et des conséquences prévisibles de l’affectation d’agents de cette administration aux nouvelles plates-formes inter-directionnelles.
 
@@ -346,7 +335,6 @@ Par ailleurs, l’enveloppe prévue dans la LFI pour les frais de justice a ét�
 La budgétisation initiale du programme 107 – Administration pénitentiaire était impactée par les conséquences de la croissance de la population carcérale en 2011, qui s’est maintenue avec le renforcement de la politique d’exécution des peines ; cette évolution a fait peser une forte pression sur certaines dépenses de la direction de l’administration pénitentiaire, notamment la gestion publique et la santé des détenus.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE CANTINES ET TRAVAIL DES DETENUS DANS LE CADRE PENITENTIAIRE ET -->
 
 REGIE INDUSTRIELLE DES ETABLISSEMENTS PENITENTIAIRES13 Conformément au budget triennal 2011-2013, la dotation consacrée à cette dernière reconduisait à l’identique, en 2012, celle prévue depuis 2006, soit 90,6 M€ en AE/CP, correspondant à une sous-dotation évaluée à 27,6 M€. La Cour prend bonne note de l’engagement du ministère de l’économie et des finances de revaloriser cette dotation à compter de la LFI 2013, en tenant compte de la forte croissance de la population carcérale.
 
@@ -359,7 +347,6 @@ Pour le programme 101 – Accès au droit et à la justice, le montant de l’ai
 La budgétisation initiale du titre 5 du programme 310 – Conduite et pilotage de la politique de la justice en 2012 (35,32 M€ en AE) fait apparaître une importante sous-estimation des AE effectivement nécessaires. Le surcroît de consommation d’AE en 2012 provient de la décision du ministère de la justice d’implanter à l’avenir sur un site unique les services d’administration centrale, actuellement dispersés. Après la publication du cahier des charges en juin 2011 et l’analyse des propositions à l’automne, le choix s’est finalement porté, en décembre 2011, sur la solution la moins onéreuse –  un immeuble de bureaux situé Porte d’Aubervilliers. Néanmoins, la nature juridique exacte du contrat projeté – location ou vente – n’est toujours pas arrêtée. Au lieu d’être prévues en LFI 2012, les AE nécessaires (223 M€) ont été ouvertes par la LFR 2011, amendée à la demande du gouvernement. L’imminence du choix du cocontractant était réputée justifier ce manquement au principe d’annualité. Il n’est cependant pas établi que ces crédits, compte tenu notamment de la date du lancement du projet, fussent insusceptibles d’être ouverts en LFI 2012.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 En revanche, l’imperfection de la budgétisation initiale du programme 335 – Conseil supérieur de la magistrature s’explique par l’anticipation du déménagement du CSM, réalisé seulement en 2013.
 
@@ -378,7 +365,6 @@ Cette pratique ne découle pas de la LOLF, et n’est pas cohérente avec la rè
 En effet, selon l’article 8 de la LOLF, « L’autorisation d’engagement afférente aux opérations menées en partenariat pour
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE CANTINES ET TRAVAIL DES DETENUS DANS LE CADRE PENITENTIAIRE ET -->
 
 REGIE INDUSTRIELLE DES ETABLISSEMENTS PENITENTIAIRES15 lesquelles l’Etat confie à un tiers une mission globale relative au financement d’investissements ainsi qu’à leur réalisation, leur maintenance, leur exploitation ou leur gestion couvre, dès l’année où le contrat est conclu, la totalité de l’engagement juridique ». Ce texte ne réserve donc nullement au titre 5 la budgétisation en AE ≠ CP. Dans le cas d’une opération financée en PPP, l’engagement juridique ne se borne pas au financement de l’investissement, mais s’étend à l’occupation pendant plusieurs années, moyennant un « loyer » équivalent au remboursement du financement et de la construction du bien par le cocontractant.
 
@@ -391,7 +377,6 @@ En comptabilité générale, la règle retenue est, pour les contrats signés ma
 Sans doute l’avantage essentiel de la méthode de budgétisation en AE = CP des dépenses liées aux contrats de PPP et imputées sur le titre 3 est-il d’estomper les effets dynamiques du financement en PPP sur la dépense budgétaire : le financement selon le mode du PPP fait en effet apparaître en dépense budgétaire l’intégralité du remboursement de la dette financière, alors que, dans l’hypothèse d’un financement par endettement direct de l’Etat, seuls les intérêts de la dette seraient budgétaires, à l’exclusion du remboursement du principal.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Pour autant, ce mode de budgétisation n’est pas exempt d’inconvénients : l’engagement juridique ne coïncide pas avec les limites de l’autorisation budgétaire ; même si la plupart des contrats portant sur un périmètre large de prestations de titre 3 prévoit une remise en concurrence du partenaire privé au terme de quelques années d’exploitation, l’engagement juridique de l’Etat est, lui, bien réel pour toute la durée prévue au contrat. Surtout, cette méthode de budgétisation ne permet pas de présenter clairement le degré de rigidité de la dépense à moyen et long terme lors de l’adoption de la LFI, contrairement à l’objectif de contrôler la dépense au moment de son initiation, mis en avant par le référentiel de comptabilité budgétaire.
 
@@ -406,7 +391,6 @@ Les dotations ouvertes par la loi de finances s’élevaient à 9 760,46 M€ en
 Le tableau suivant retrace sa répartition entre les programmes :
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE CANTINES ET TRAVAIL DES DETENUS DANS LE CADRE PENITENTIAIRE ET -->
 
 ###### REGIE INDUSTRIELLE DES ETABLISSEMENTS PENITENTIAIRES17
 
@@ -443,7 +427,6 @@ Les mouvements opérés en fin d’année ont été singulièrement nombreux, et
 -les mouvements opérés sur les dépenses de rémunération manifestent avant tout l’absence de marge sur ces crédits : le décret d’avance du 30 novembre 2012 a ainsi ouvert 25,2 M€ (dont 4 M€ au titre du CAS Pensions) sur le titre 2 au profit du programme 107 – Administration pénitentiaire et 2,34 M€ au programme 182 – Protection judiciaire de la jeunesse ; ces ouvertures n’étaient que partiellement compensées par des annulations de crédits des programmes 310 – Conduite et pilotage de la politique de la justice (4,07 M€) et 166-Justice judiciaire (7,1 M€) ; presque simultanément, le décret de virement du 10 décembre 2012 a annulé 2,5 M€ des crédits du titre 2 des programmes 107 et 182 pour abonder les programmes 310 et 166, afin de permettre le prélèvement par décret de transfert du 18 décembre 2012, sur ces mêmes programmes, de 12,32 M€ de crédits du titre 2 au profit du programme 195 – Régime de retraite des mines, de la SEITA et divers de la mission Régimes sociaux et de retraite ;
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 -l’abandon de projets de contrats de partenariat public-privé pour certains projets immobiliers du ministère de la justice s’est traduit par des annulations de crédits successives du programme 107 – Administration pénitentiaire, de 352,28 M€ en AE et 59,12 M€ en CP par le décret d’avance du 30 novembre, et de 205,83 M€ en AE par la LFR de fin d’année, qui a également annulé à ce titre 271,02 M€ en AE de crédits du programme 166 – Justice judiciaire ;
 
@@ -458,7 +441,6 @@ Les mouvements opérés sur les crédits du titre 2 et les frais de justice trad
 Aucun mouvement de fongibilité asymétrique n’a été enregistré pour la mission.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE CANTINES ET TRAVAIL DES DETENUS DANS LE CADRE PENITENTIAIRE ET -->
 
 ###### REGIE INDUSTRIELLE DES ETABLISSEMENTS PENITENTIAIRES19
 
@@ -479,7 +461,6 @@ Au 31 décembre 2012, le montant des crédits non consommés en fin d’exercice
 Après la fin de l’exercice, le montant des crédits disponibles en AE dans CHORUS a été minoré de 376 395 €, répartis sur les programmes 107 – Administration pénitentiaire, 166 – Justice judiciaire et 182-Protection judiciaire de la jeunesse. Cette opération, d’ailleurs appliquée à de nombreux autres programmes du budget général, a sur le plan pratique pour effet de réduire dans CHORUS le montant des crédits disponibles au titre de l’exercice écoulé et, partant, d’améliorer mécaniquement le taux d’exécution des crédits, sans rapport avec la qualité de la gestion.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Cette opération n’est pas fondée sur l’article 158 du décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique, en vertu duquel les autorisations d’engagement ayant fait l’objet d’une décision d’affectation, qui n’ont pas été engagées pendant une période de deux ans, ne sont pas reportées, l’ordonnateur procédant alors au retrait de ces AE. Dans le cas d’espèce, elle traduit davantage la volonté des ordonnateurs de clôturer des tranches fonctionnelles, supports d’opérations d’investissement qu’ils considèrent comme abandonnées, et dont ils ne souhaitent pas le report sur la gestion suivante en application du principe d’annualité.
 
@@ -498,7 +479,6 @@ Sans remettre en cause les conventions retenues dans la conception de CHORUS, il
 Le compte n° 909 retrace les opérations relatives à l’activité des 47 ateliers de production gérés par le Service de l’emploi pénitentiaire, service à compétence nationale placé sous l’autorité du directeur de
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE CANTINES ET TRAVAIL DES DETENUS DANS LE CADRE PENITENTIAIRE ET -->
 
 REGIE INDUSTRIELLE DES ETABLISSEMENTS PENITENTIAIRES21 l’administration pénitentiaire, et chargé de l’emploi et de l’apprentissage des détenus condamnés à de longues peines.
 
@@ -531,7 +511,6 @@ Le compte de commerce n° 912 est divisé en deux sections. La première, dénom
 Comme en 2011, les évaluations de recettes et les prévisions de dépenses figurant dans le PAP 2012 (125 M€) sont sous-évaluées. A la différence de l’année précédente, la situation de trésorerie du compte est déficitaire au 31 décembre 2012, comme le reflète le tableau suivant.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 <!-- tableau id=p022-t188 pages=22 -->
 - **Titre** : En M€
@@ -560,7 +539,6 @@ En second lieu, jusqu’au 14 mai 2012, les dépenses respectives des deux secti
 L’exécution 2012 se traduit par une augmentation de 2,9 % en AE et 2,3 % en CP par rapport à la loi de finances initiale pour 2011, et de 27,1 % en AE et 2,7 % en CP par rapport à l’exécution de ce même
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE CANTINES ET TRAVAIL DES DETENUS DANS LE CADRE PENITENTIAIRE ET -->
 
 REGIE INDUSTRIELLE DES ETABLISSEMENTS PENITENTIAIRES23 exercice. Cette évolution est imputable, pour l’essentiel, aux dépenses de titre 5 et 6 du programme 166 – Justice judiciaire.
 
@@ -593,7 +571,6 @@ L’évolution varie selon les programmes. Par ailleurs, les schémas d’emploi
 A l’inverse, le schéma d’emploi des programmes 107-Administration pénitentiaire et 166 – Justice judiciaire prévoyait en
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 LFI une augmentation nette de 290 et 282 ETP, respectivement pour les nouveaux établissements pénitentiaires et pour les besoins de la mise en œuvre des réformes relatives aux jurys citoyens dans la justice pénale et aux personnes faisant l’objet de soins psychiatriques.
 
@@ -612,7 +589,6 @@ Plusieurs mouvements sont intervenus en 2012 dans la gestion des crédits du tit
 -le décret de virement du 10 décembre 2012 a opéré un redéploiement des crédits de rémunération au sein de la
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE CANTINES ET TRAVAIL DES DETENUS DANS LE CADRE PENITENTIAIRE ET -->
 
 ###### REGIE INDUSTRIELLE DES ETABLISSEMENTS PENITENTIAIRES25
 
@@ -637,7 +613,6 @@ La gestion des crédits de titre 2 a présenté en 2012 des difficultés particu
 Cet excès de dépenses par rapport aux prévisions s’est maintenu tout au long de 2012, pour s’établir en fin d’exercice à 22,8 M€.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Cette exécution a logiquement entraîné des mouvements en fin d’année, nécessaires à l’équilibre du titre 2 du programme 107 : après le dégel de la réserve de précaution (9,38 M€) et le prélèvement de 1 M€ par le décret de virement du 10 décembre 2012, destinés à opérer un redéploiement des crédits de personnel au bénéfice des programmes 166- Justice judiciaire et 310 – Conduite et pilotage de la politique de la justice, le programme 107 – Administration pénitentiaire a bénéficié d’ouvertures de crédits sur le titre 2, de 0,11 M€ par décret de transfert et de 25,27 M€ par le décret d’avance du 30 novembre 2012.
 
@@ -663,7 +638,6 @@ Au total, la dépense de titre 2 du programme 107 en 2012 s’établit à 1 900,
 Le rapport annexé à la loi du 28 décembre 2010 de programmation des finances publiques 2011-2014 prévoit de « réduire de 10 % en trois ans les crédits de fonctionnement de l’Etat et de ses opérateurs ». Le tableau suivant présente cette évolution pour la mission Justice.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE CANTINES ET TRAVAIL DES DETENUS DANS LE CADRE PENITENTIAIRE ET -->
 
 ###### REGIE INDUSTRIELLE DES ETABLISSEMENTS PENITENTIAIRES27
 
@@ -691,7 +665,6 @@ En revanche, les dépenses de fonctionnement courant du programme 107 – Admini
 Au sein des dépenses de fonctionnement courant du programme 166 – Justice judiciaire (738,1 M€ en AE et 720,9 M€ en CP), les frais de justice occupent une place prépondérante. Après un pic en 2011 dû à l’apurement de dettes anciennes, pour 53,9 M€, à l’égard des laboratoires d’analyses génétiques, des sociétés de chrono-localisation et des opérateurs de téléphonie, ces dépenses paraissent avoir amorcé une décrue. En effet, hors frais postaux, cette dépense s’est élevée à 401 M€ en 2012, sans compter 53,9 M€ au titre de la médecine légale en partie imputée sur le titre 6. Ainsi à périmètre constant – donc en réintégrant les frais postaux et la totalité des frais de médecine légale – cette dépense atteint 510 M€ en 2012, contre 538 M€ l’année précédente, soit une baisse de 5,2 % par rapport à 2011. Après réintégration de la totalité des frais de médecine légale dans les dépenses de fonctionnement courant, le montant total des dépenses de cette catégorie (1 909,32 M€) excède de 2,4 % celui des crédits alloués en LFI.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ### C - Les dépenses d’intervention (titre 6)
 
@@ -729,7 +702,6 @@ La loi de programmation des finances publiques 2011-2014 prévoit une stabilisat
 A elles seules, les dépenses d’aide juridictionnelle représentent plus de 60 % du total des dépenses d’intervention ; le nombre de bénéficiaires est stable depuis 2006 – environ 900 000 admissions chaque année. L’application en année pleine du droit de timbre dit « contribution pour l’aide juridique », dont le produit encaissé en 2012 a atteint 59,9 M€, a fait baisser les dépenses d’aide juridictionnelle de 341,9 M€ à 292,2 M€ entre 2011 et 2012.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE CANTINES ET TRAVAIL DES DETENUS DANS LE CADRE PENITENTIAIRE ET -->
 
 ###### REGIE INDUSTRIELLE DES ETABLISSEMENTS PENITENTIAIRES29
 
@@ -759,7 +731,6 @@ La réforme de la médecine légale mise en œuvre depuis 2011, conformément au
 Quoique présentées comme des prestations de service imputées sur le titre 3 dans les PAP 2011 et 2012, ces dépenses sont, en gestion, imputées sur le titre 6. Dans le passé, la Cour a constamment critiqué cette imputation : ces sommes ne constituent pas un transfert à l’assurance maladie, mais la rémunération d’un service rendu par les hôpitaux adhérents du réseau de la médecine légale.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Ainsi, l’imputation sur le titre 6 des dépenses payées au forfait présente des inconvénients de plusieurs ordres : elle ventile artificiellement entre les titres 3 et 6 des dépenses de même nature, selon que la prestation est rémunérée à l’acte ou au forfait ; plus généralement, elle crée des effets de périmètre préjudiciables à l’analyse de l’évolution des frais de justice. Par suite, la Cour recommande d’imputer sur le titre 3 l’intégralité des dépenses de médecine légale. Dès lors, elle se félicite de l’engagement pris par le ministère de l’économie et des finances d’imputer ces dépenses sur le titre 3 à compter de la gestion 2013.
 
@@ -788,7 +759,6 @@ Le nouveau gouvernement a souhaité reprendre en maîtrise d’ouvrage publique 
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE CANTINES ET TRAVAIL DES DETENUS DANS LE CADRE PENITENTIAIRE ET -->
 
 ###### REGIE INDUSTRIELLE DES ETABLISSEMENTS PENITENTIAIRES31
 
@@ -809,7 +779,6 @@ La mission Justice comporte cinq opérateurs d’inégale importance, dont l’i
 Le périmètre des opérateurs n’a pas changé en 2012. Deux d’entre eux assurent une fonction de formation : l’Ecole nationale de la magistrature (ENM), rattachée au programme 166 – Justice judiciaire, et l’Ecole nationale de l’administration pénitentiaire (ENAP), rattachée au programme 107 – Administration pénitentiaire. Deux autres opérateurs intervenant dans le domaine immobilier dépendent du programme 310-Conduite et pilotage de la politique de la justice : l’Agence pour l’immobilier de la justice (APIJ) et l’Etablissement du palais de justice de Paris (EPPJP). Ces deux établissements publics sont étroitement liés, puisque l’APIJ gère directement les personnels et moyens de fonctionnement de l’EPPJP, constitué pour une durée limitée. Enfin la Mission de recherche droit et justice (MRJD) est constituée sous forme de groupement d’intérêt public avec le CNRS.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Pour contribuer à la maîtrise des dépenses, les subventions pour charges de service public des opérateurs de la mission ont été réduites entre 2011 et 2012, à l’exception de celle de l’ENM, confrontée à une augmentation du nombre des auditeurs de justice (102 de plus qu’en 2011) et au renforcement de la formation continue des magistrats. Le tableau suivant donne la mesure de cette évolution pour chacun des opérateurs.
 
@@ -835,7 +804,6 @@ En début de gestion, la part des subventions pour charges de service public mis
 S’agissant de la réduction des effectifs, les évolutions des emplois des opérateurs de la mission Justice en 2012 s’inscrivent dans le cadre de la politique gouvernementale de baisse des emplois des opérateurs de
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE CANTINES ET TRAVAIL DES DETENUS DANS LE CADRE PENITENTIAIRE ET -->
 
 REGIE INDUSTRIELLE DES ETABLISSEMENTS PENITENTIAIRES33 1,5 % par an. Les effectifs de l’APIJ ont augmenté en 2012, compte tenu des projets immobiliers du ministère, dans le domaine pénitentiaire comme dans celui de la rénovation des palais de justice. Ces créations d’emplois étaient gagées par des suppressions à l’ENM et l’ENAP.
 
@@ -870,7 +838,6 @@ La gestion de la mission Justice en 2012 révèle des reports et anticipations d
 Ainsi, l’ouverture en LFR 2011 de 223 M€ d’AE nécessaires au financement du site unique de l’administration centrale du ministère, alors que cette opération ne devait s’engager au plus tôt qu’en 2012 après une phase de consultation lancée à la mi-2011, relève de cette infraction.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 D’autres reports de charges de 2011 sur 2012, ou de 2012 sur 2013, sont d’ampleur plus limitée :
 
@@ -887,7 +854,6 @@ Le décret du 18 décembre 2012, par lequel 103,9 M€ de crédits de titre 2, d
 Ces dispositions subordonnent en effet les transferts de crédits entre programmes de ministères distincts à la condition que l’emploi des crédits ainsi transférés, pour un objet déterminé, corresponde à des actions du programme d’origine. Tel n’était pas le cas en l’espèce, puisqu’aux termes de la loi organique, les actions correspondent à une nomenclature des crédits par destination, et non par nature. Ainsi, la circonstance que ces crédits appartenaient tous au titre 2, mais relevaient de destinations distinctes, empêchait qu’ils fussent transférés en bloc sur le programme 195.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE CANTINES ET TRAVAIL DES DETENUS DANS LE CADRE PENITENTIAIRE ET -->
 
 ###### REGIE INDUSTRIELLE DES ETABLISSEMENTS PENITENTIAIRES35
 
@@ -908,7 +874,6 @@ Les quatre indicateurs choisis pour caractériser la mission Justice se rapporte
 L’activité des services judiciaires est reflétée à la fois dans ses volets civil et pénal par deux indicateurs, relatifs au délai moyen de traitement des procédures civiles et au taux de réponse pénale, et qui correspondent aux attentes des citoyens et justiciables.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 L’indicateur retenu pour le programme 107 – Administration pénitentiaire, relatif au taux d’aménagement de peine, correspond à une priorité du ministère. Toutefois, même emblématique d’une orientation majeure de la politique pénale, cet indicateur reflète une activité qui échappe, en grande part, à l’administration pénitentiaire. Pour cette raison, la Cour relève une relative inadéquation entre l’indicateur de mission retenu pour l’administration pénitentiaire et l’influence réelle de cette administration dans les résultats qu’il mesure. Elle prend note de l’intention manifestée par le ministère de l’économie et des finances de poursuivre les réflexions engagées avec le ministère de la justice en vue de définir des indicateurs du taux de récidive.
 
@@ -925,7 +890,6 @@ Tous les programmes conduisent avec leurs BOP un dialogue de gestion interne, ma
 La pratique suivie pour le programme 182 – Protection judiciaire de la jeunesse, où le dialogue de gestion porte aussi bien sur les moyens consacrés aux services déconcentrés que sur les objectifs et indicateurs de performance, n’est pas un cas isolé ; les dialogues de gestion qui se déroulent au sein des services judiciaires sont eux aussi consacrés à l’analyse des demandes des cours d’appel en budgets et effectifs et à l’examen des stratégies de gestion locale et de bonnes pratiques, mais aussi, le cas échéant, d’objectifs spécifiques.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE CANTINES ET TRAVAIL DES DETENUS DANS LE CADRE PENITENTIAIRE ET -->
 
 ###### REGIE INDUSTRIELLE DES ETABLISSEMENTS PENITENTIAIRES37
 
@@ -946,7 +910,6 @@ S’agissant de la santé des détenus, la dette envers l’ACOSS a diminué de 
 A périmètre constant, les objectifs du budget triennal sont respectés, comme le présente le tableau suivant.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 <!-- tableau id=p038-t188 pages=38 -->
 - **Titre** : En M€
@@ -987,7 +950,6 @@ De même, le tableau suivant, qui présente l’évolution des AE affectées et 
 En M€
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE CANTINES ET TRAVAIL DES DETENUS DANS LE CADRE PENITENTIAIRE ET -->
 
 <!-- tableau id=p039-t172 pages=39 -->
 - **Titre** : REGIE INDUSTRIELLE DES ETABLISSEMENTS PENITENTIAIRES39
@@ -1022,7 +984,6 @@ Les trois autres recommandations se rapportaient à la soutenabilité :
 -n° 3 « Conformément à l’engagement du ministère, affiner le calcul de la dotation destinée au paiement des loyers de fonctionnement des établissements en gestion déléguée et
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 PPP sur la base d’hypothèses de taux d’occupation plus proches de ceux constatés lors des derniers exercices connus » et
 
@@ -1047,7 +1008,6 @@ Deux recommandations sont relatives à la régularité :
 \1. Imputer sur le titre 3 l’intégralité des dépenses de médecine légale.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE CANTINES ET TRAVAIL DES DETENUS DANS LE CADRE PENITENTIAIRE ET -->
 
 ###### REGIE INDUSTRIELLE DES ETABLISSEMENTS PENITENTIAIRES41
 

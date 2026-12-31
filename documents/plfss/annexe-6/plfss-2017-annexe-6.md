@@ -66,7 +66,6 @@ Pour les besoins de cette analyse, les organismes de sécurité sociale sont con
 L’article L. 139-2 du code de la sécurité sociale définit le principe de neutralité, pour la trésorerie des régimes obligatoires de base, des flux financiers entre l’Etat et les régimes obligatoires de base de sécurité sociale, l’Etat et les organismes concourant au financement de ces régimes ainsi que ces organismes et les régimes obligatoires de base. Les conventions qui régissent ces relations financières visent notamment à garantir ce principe de neutralité en trésorerie. Certaines d’entre elles sont strictement financières, d’autres définissent à la fois les modalités de gestion pour le compte de tiers de certaines prestations et les modalités de leur compensation financière. Ces conventions précisent les dates et les montants des versements des sommes dues par l’Etat aux régimes ou aux organismes de sécurité sociale au titre des dépenses de prestations ou des mesures d’exonérations qui font l’objet d’une compensation intégrale prévue à l’article L. 131-7 du code de la sécurité sociale.
 
 <!-- p. 5 -->
-<!-- entete-page: Relations entre les organismes de sécurité sociale -->
 
 # 1. Relations entre les organismes de sécurité sociale
 
@@ -93,7 +92,6 @@ Par ailleurs, la compensation généralisée vieillesse a représenté en 2015, 
 Deux mécanismes de compensation subsistent au titre de la branche AT-MP. Une compensation entre le régime général et le régime des salariés agricoles qui devrait représenter en 2015 encore 116 M€ et une surcompensation interprofessionnelle entre le régime général et le régime spécial de sécurité sociale dans les mines qui devait représenter en 2015 environ 316 M€. Dans les deux cas, ces mécanismes aboutissent au financement par le régime général d’une partie voire de l’intégralité des rentes AT-MP des salariés agricoles et de la CANSSM au titre de la compensation du déclin démographique de ces régimes.
 
 <!-- p. 6 -->
-<!-- entete-page: Relations entre les organismes de sécurité sociale -->
 
 ### 1.1.2. Autres transferts entres régimes et organismes de sécurité sociale
 
@@ -122,7 +120,6 @@ Par ailleurs, des fonds et organismes spécifiques, essentiellement le FSV et la
 L’ensemble de ces flux financiers de compensation ainsi que les autres transferts entre régimes et entre régimes et organismes sont retracés chaque année dans les rapports de la commission des comptes de la sécurité sociale (CCSS). Ils ont par ailleurs fait l’objet d’une analyse détaillée par le Haut conseil pour le financement de la protection sociale (HCFiPS), dont les résultats des travaux sont présentés dans le rapport sur la lisibilité des prélèvements et l’architecture financière des régimes sociaux publié en juillet 2015.
 
 <!-- p. 7 -->
-<!-- entete-page: Relations entre les organismes de sécurité sociale -->
 
 ### 1.1.3. Les mécanismes d’intégration financière
 
@@ -156,14 +153,12 @@ Les mécanismes de transfert coexistent avec des mécanismes d’intégration fi
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: Relations entre les organismes de sécurité sociale -->
 
 Encadré 1 – La protection universelle maladie Les articles 32 et 59 de la LFSS pour 2016 ont créé la protection universelle maladie qui s’inscrit dans une démarche d’universalisation du risque et des droits attachés et d’unification de la gestion de la branche sur le modèle de la branche famille. L’achèvement de l’unification financière de l’assurance maladie a induit un processus d’intégration financière des derniers régimes non encore intégrés au régime général. Pour mémoire cette unification était alors quasiment aboutie : le régime général représentait 86% du total des dépenses d’assurance maladie et 98% de ces mêmes dépenses si on lui adjoignait les cinq régimes qui lui sont financièrement intégrés (le régime social des indépendants, la branche maladie des exploitants agricoles, le régime des salariés agricoles, le régime des militaires et celui des marins). La mesure prise en LFSS 2016 représentait ainsi l’aboutissement d’un processus de rationalisation et d’unification du système déjà engagé et marqué ces dernières années par l’intégration de nombreux régimes au régime général dont notamment la branche maladie des exploitants agricoles en 2009 et les branches maladie et vieillesse du régime social des indépendants en 2014. La réforme a abouti ainsi à la suppression du mécanisme de compensation bilatérale maladie et à l’intégration des quatre régimes non encore intégrés et qui bénéficiaient de ce mécanisme de compensation (le régime des personnels de la SNCF, le régime des personnels de la RATP, le régime des clercs et employés de notaires et le régime des mines). L’ensemble de ces régimes bénéficieront désormais d’une dotation d’équilibre de la CNAMTS au même titre que les autres régimes intégrés. La CNAMTS retracera, tout comme le fait aujourd’hui la CNAF, les charges et les produits afférents des dépenses de frais de santé de tous les régimes d’assurance maladie dans les comptes combinés de la branche maladie du régime général. La CNAMTS inscrira également en charge ou en produits les dotations ou à l’inverse les versements liés à l’équilibrage de ces régimes sur le champ des autres prestations servies par ces mêmes régimes (prestations en espèces ou droits spécifiques).
 
 La branche vieillesse du régime des salariés agricoles, est, comme la branche maladie, intégrée au régime général depuis 1963, et bénéficie donc, en plus du produit de la compensation généralisée vieillesse, d’un transfert d’équilibrage de la CNAVTS. Par ailleurs, les branches vieillesse du régime social des indépendants, celle des artisans et celle des industriels et commerçants, ont été intégrées à compter de 2015 et au même titre que la branche maladie au régime général. Elles bénéficient aujourd’hui, en substitution de la contribution sociale de solidarité des sociétés (C3S), d’un transfert d’équilibrage de la CNAVTS.
 
 <!-- p. 9 -->
-<!-- entete-page: Relations entre les organismes de sécurité sociale -->
 
 ## 1.2. Transferts entre organismes de sécurité sociale prévus dans les lois financières pour 2017
 
@@ -220,7 +215,6 @@ Le PLFSS et le PLF pour 2017 portent plusieurs dispositions qui affectent les re
 L’affectation des droits de consommation sur les tabacs est actuellement éclatée entre l’assurance maladie, la CNAF, la CNSA, le fonds CMU, les régimes vieillesse et maladie des exploitants agricoles, certains régimes spéciaux, le FCAATA et, depuis les lois financières pour 2016, le régime d’assurance viagère des gérants et débitants de tabac (RAVGDT). Des droits de consommation sur les tabacs, relevant de dispositions légales spécifiques à ce territoire, sont également affectés, pour mémoire à la collectivité territoriale de Corse et aux départements de Corse.
 
 <!-- p. 10 -->
-<!-- entete-page: Relations entre les organismes de sécurité sociale -->
 
 Il est proposé, dans l’article 20 du projet de loi de financement de la sécurité sociale pour 2017, d’affecter à la CNAMTS l’intégralité de cette taxe, hormis la fraction dédiée au financement du RAVGDT, à hauteur de 29 M€. Cette mesure vise renforcer encore la logique comportementale de cette taxe, puisque la branche maladie supporte en premier lieu les conséquences en termes sanitaires du tabagisme, en cohérence avec les préconisations du Haut Conseil au financement de la protection sociale (rapport de juin 2013 sur la clarification et la diversification du financement des régimes de protection sociale).
 
@@ -247,7 +241,6 @@ Cette taxe permet à ce titre d’assurer la convergence des soldes entre les di
 Le graphique ci-dessous illustre notamment le mouvement de recentralisation des droits de consommation sur le tabac vers la CNAMTS et la simplification globale de l’affectation des recettes entre organismes de sécurité sociale.
 
 <!-- p. 11 -->
-<!-- entete-page: Relations entre les organismes de sécurité sociale -->
 
 ### Graphique 1 – Transferts de recettes entre organismes de sécurité sociale (en Md€)
 
@@ -326,7 +319,6 @@ Le présent projet de loi transfère progressivement les dépenses de minimum co
 Dans la même logique, et dès 2017, le financement des majorations de pensions pour conjoint à charge, pour familles nombreuses ou enfants handicapés, est transféré aux régimes d’assurance vieillesse.
 
 <!-- p. 12 -->
-<!-- entete-page: Relations entre l’Etat et la sécurité sociale -->
 
 # 2. Relations entre l’Etat et la sécurité sociale
 
@@ -343,7 +335,6 @@ Les années 1970 voient la mise en place des premières prestations versées par
 Les principales prestations versées par les organismes de sécurité sociale pour le compte de l’Etat sont aujourd’hui l’allocation pour adulte handicapé (AAH), l’allocation supplémentaire d’invalidité (ASI), l’aide médicale d’Etat (AME), les prestations du fonds national d’aide au logement (FNAL) et du Fonds national des solidarités actives (FNSA) et l’aide au logement temporaire (ALT). L’augmentation des dépenses de prestations versés par la sécurité sociale pour le compte de l’Etat, notamment celles financées par le FNAL, observée en 2015, est liée à un changement de périmètre qui correspond au transfert à la charge de l’Etat de la part de l’aide personnalisée au logement (APL) jusqu’alors financée par la branche famille, ce qui représente 4,8 milliards d’euros. La rebudgétisation de l’allocation de logement familial (ALF) votée en LFSS pour 2016 amplifie cette évolution à la hausse en 2016.
 
 <!-- p. 13 -->
-<!-- entete-page: Relations entre l’Etat et la sécurité sociale -->
 
 <!-- tableau id=p013-t142 pages=13 -->
 - **Titre** : Tableau 1 – Evolution des montants des prestations versées par les organismes de sécurité sociale pour le compte de l’Etat (en Md€)
@@ -372,7 +363,6 @@ Cette règle est élargie par la loi du 13 août 2004 relative à l’assurance 
 Le mécanisme de compensation peut prendre deux formes : l’allocation de crédits budgétaires, ou l’affectation de recettes fiscales. Cette dernière modalité s’appliquait historiquement aux allègements généraux (jusqu’en 2011) puis avait été étendue aux exonérations prévues par la loi du 21 août 2007 en faveur du travail, de l'emploi et du pouvoir d'achat (dite « Loi TEPA ») et à la déduction forfaitaire dont bénéficient les particuliers employeurs. La LFI pour 2015 a rebudgétisé la compensation des exonérations sur les heures supplémentaires et complémentaires et la LFI pour 2016 a rebudgétisé celle des déductions forfaitaires pour les particuliers employeurs. Le mécanisme de compensation par recettes fiscales qui se justifiait pour des montants d’exonérations importants faisait peser un double aléa, sur le montant de l’exonération compensée et sur celui de la recette affectée, et a donc été abandonné.
 
 <!-- p. 14 -->
-<!-- entete-page: Relations entre l’Etat et la sécurité sociale -->
 
 #### 2.1.1.3. Le versement par l’Etat de subventions d’équilibre pour certains régimes spéciaux
 
@@ -404,7 +394,6 @@ Seule la subvention versée à la SNCF est retracée dans l’état semestriel r
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: Relations entre l’Etat et la sécurité sociale -->
 
 ### 2.1.2. L’état semestriel des sommes restant dues par l’Etat aux régimes obligatoires de base de sécurité sociale
 
@@ -433,7 +422,6 @@ Elle résulte des éléments suivants :
 [^1]: 1 La dette de l’Etat vis-à-vis de la sécurité sociale s’élevait à 103,6 M€ dans l’état semestriel au 30 juin 2015 qui retrace la situation au 31 décembre 2014 actualisée des versements intervenus au premier semestre. Ce solde d’entrée a été corrigé dans l’état semestriel au 31 décembre 2015 à hauteur de près de 22 M€ notamment pour tenir compte d’une réévaluation par la CNAVTS du coût du dispositif service civique pour près de 18M€.
 
 <!-- p. 16 -->
-<!-- entete-page: Relations entre l’Etat et la sécurité sociale -->
 
 ₋ le coût des dispositifs à compenser ou à rembourser par l’Etat pour l’année 2015 s’est élevé à 33,3 Md€ ;
 
@@ -466,12 +454,10 @@ Les flux de régularisation qui concernaient essentiellement le FNAL et le FNSA 
 Ainsi, les flux intervenus au premier semestre sont limités. Ils correspondent essentiellement à une régularisation de 10 M€ de l’Etat au profit de la Caisse nationale des industries électriques et gazières (CNIEG) au titre du financement par l’Etat des pensions des établissements publics, offices d'électricité et du gaz, d'Algérie, du Maroc et de Tunisie et à un versement de l’Etat de 4,6 M€ au profit de la Caisse nationale militaire de sécurité sociale (CNMSS) au titre de la prise en charge par l'Etat de la gestion des soins médicaux gratuits et de l’appareillage des militaires ainsi que des soins liés aux affections imputables aux services des armées. Ces flux sont neutralisés par une régularisation négative de 14,9 M€ soit un versement de la CNAF ou une minoration du versement de l’Etat vers la CNAF au titre du dispositif congé de paternité dû à l’Etat, la CNAF remboursant à l'Etat les dépenses liées aux congés paternité des fonctionnaires titulaires. Cette régularisation minore la créance de l’Etat sur la CNAF au titre de ce dispositif en la portant de 21,4 M€ à 6,5 M€.
 
 <!-- p. 17 -->
-<!-- entete-page: Relations entre l’Etat et la sécurité sociale -->
 
 La situation apparaît différenciée entre les régimes. L’Etat est ainsi créditeur vis-à-vis du régime général (pour 18,9 M€) et plus précisément, débiteur vis-à-vis de la CNAF à hauteur de 283,9 M€ mais créditeur vis-à-vis de la CNAMTS-Assurance maladie (242,7 M€), de la CNAMTS-Accidents du travail et maladie professionnelle (45,2 M€) et dans une moindre mesure de la CNAVTS (14,9 M€). En revanche il est débiteur vis-à-vis des autres régimes (à hauteur de 77,6 M€). Les principales dettes de l’Etat constatée au 30 juin 2016 portent sur le régime des salariés agricoles (67,1 M€), le régime des exploitants agricoles (27,8 M€), le régime social des indépendants (15,9 M€) ainsi que le régime des professions libérales ou Caisse nationale d'assurance vieillesse des professions libérales (13,9 M€). A l’inverse, les principales créances de l’Etat constatées au 30 juin 2016 portent sur le régime des militaires (25,6 M€), la caisse de retraite et de prévoyance de la SNCF (16,3 M€) et dans une moindre mesure le régime des marins (2,6 M€).
 
 <!-- p. 18 -->
-<!-- entete-page: Relations entre l’Etat et la sécurité sociale -->
 
 <!-- tableau id=p018-t054 pages=18 -->
 - **Titre** : Tableau 3 - Situation arrêtée au 30 juin 2016 au titre des exercices 2015 et antérieurs, par caisse ou
@@ -493,7 +479,6 @@ La situation apparaît différenciée entre les régimes. L’Etat est ainsi cr�
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: Relations entre l’Etat et la sécurité sociale -->
 
 #### 2.1.2.3. Evolution de la situation nette de l’Etat arrêtée au 30 juin par catégorie de dispositifs
 
@@ -536,7 +521,6 @@ A l’inverse, on peut observer des créances de l’Etat sur les dispositifs su
 [^2]: 2 Ce dispositif regroupe le RSA activité, le RSA jeunes, le RSA Mayotte, le RSA contrat aidés et les primes exceptionnelles de fin d’années dîtes aussi « primes de Noël ».
 
 <!-- p. 20 -->
-<!-- entete-page: Relations entre l’Etat et la sécurité sociale -->
 
 <!-- tableau id=p020-t103 pages=20-23 -->
 - **Titre** : Tableau 4 - Situation arrêtée au 30 juin 2016 au titre des exercices 2015 et antérieurs, par dispositif (en M€)
@@ -666,10 +650,8 @@ A l’inverse, on peut observer des créances de l’Etat sur les dispositifs su
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: Relations entre l’Etat et la sécurité sociale -->
 
 <!-- p. 24 -->
-<!-- entete-page: Relations entre l’Etat et la sécurité sociale -->
 
 ### 2.1.3. Les garanties de la neutralité financière des relations entre l’Etat et la sécurité sociale
 
@@ -702,7 +684,6 @@ Les conventions passées entre l’Etat et les organismes pour les exonérations
 A noter qu’en 2011, la prise en charge par l’Etat des cotisations des personnes détenues écrouées a été intégrée au champ du conventionnement à la faveur d’une clarification supplémentaire des relations Etat - sécurité sociale.
 
 <!-- p. 25 -->
-<!-- entete-page: Relations entre l’Etat et la sécurité sociale -->
 
 En 2012, la convention liant le régime général et l’Etat dans le cadre du remboursement d’exonérations de cotisations et de prestations de solidarité a été complétée par le nouveau dispositif d’aide au maintien à domicile pour les agents retraités de la fonction publique d’Etat. En effet, la branche vieillesse du régime général a été chargée de gérer cette aide pour le compte de l’Etat. En contrepartie, la direction générale de l’administration et de la fonction publique rembourse à la CNAVTS les montants versés par les CARSAT ainsi que les dépenses de gestion afférentes.
 
@@ -721,7 +702,6 @@ Outre la simplification pour les responsables de programme qui ne gèrent plus q
 L’article L. 131-7 du code de la sécurité sociale définit les mesures visant à garantir les ressources de la sécurité sociale dans le cadre de réductions ou d’exonérations de cotisations de sécurité sociale, prévoyant en particulier la « compensation intégrale aux régimes ». Cette compensation est effectuée dans le cadre de la loi de finances initiale par l’attribution de crédits budgétaires correspondant au montant estimé des avances de trésorerie effectuées par l’ACOSS pour le compte de l’Etat, et est ajustée lors de la loi de finances rectificative.
 
 <!-- p. 26 -->
-<!-- entete-page: Relations entre l’Etat et la sécurité sociale -->
 
 <!-- tableau id=p026-t123 pages=26 -->
 - **Titre** : Tableau 5 – Taux de couverture des dépenses de prestations versées par les organismes de sécurité sociale pour le compte de l’Etat (en Md€)
@@ -757,7 +737,6 @@ Le coût des mesures correspond aux dépenses exposées par les organismes de s�
 Les remboursements de l’Etat réalisés correspondent aux montants des compensations d’exonérations effectivement versées aux régimes de base intégrant les versements effectués sur les dotations votées en LFI et les abondements éventuels votés en LFR. Cet indicateur ne prend pas en compte la compensation par affectation de recettes fiscales pour les déductions heures supplémentaires et services à la personne. L’ensemble est retracé dans l’état semestriel des montants restant dus par l’État aux régimes obligatoires de base (cf. supra).
 
 <!-- p. 27 -->
-<!-- entete-page: Relations entre l’Etat et la sécurité sociale -->
 
 ## 2.2. Les changements de périmètre entre l’Etat et la sécurité sociale en PLF et PLFSS 2017
 
@@ -796,7 +775,6 @@ De nouvelles mesures de baisse de prélèvements ont été décidées en PLFSS p
 Encadré 4 – L’application du principe de compensation aux pertes de recettes du Pacte de responsabilité et de solidarité L’article L. 131-7 du code de la sécurité sociale pose le principe d’une compensation intégrale des pertes de recettes liées aux mesures de réduction ou d’exonération de cotisations et de contributions sociales. Cette obligation juridique se traduit, en pratique par une compensation dite « à l’euro l’euro » des pertes de recettes. Ceci implique que la mesure d’exonération fasse l’objet d’un suivi statistique et comptable distinct afin que des crédits budgétaires ou des recettes fiscales du budget de l’Etat viennent compenser exactement les pertes de recettes subies par les régimes de sécurité sociale. La compensation doit ainsi s’ajuster à l’évolution au fil du temps des pertes de recettes.
 
 <!-- p. 28 -->
-<!-- entete-page: Relations entre l’Etat et la sécurité sociale -->
 
 Ces modalités de compensation peuvent se révéler difficilement applicables dans certains cas de figure. Ainsi de la compensation des allègements généraux qui était, jusqu’en 2011, assurée par un panier de recettes fiscales ajusté chaque année en fonction des pertes de recettes constatées en fin d’exercice. Pour pallier ces difficultés, il est parfois nécessaire de prévoir une compensation dite « pour solde de tout compte » qui se traduit par l’affectation définitive d’une recette nouvelle à la sécurité sociale ou la reprise d’une dépense en compensation des pertes de recettes subies. C’est le parti qui a été pris pour la compensation des exonérations du Pacte de responsabilité et de solidarité. Celle-ci a été assurée par l’affectation de nouvelles recettes et par la diminution des dépenses mises à la charge de la CNAF (rebudgétisation de la totalité des aides personnelles au logement, de l’allocation de logement familiale, du financement de la totalité des dispositifs de protection juridique des majeurs). Cette option nécessite toutefois de prévoir, obligatoirement en PLFSS, une dérogation expresse à la lettre de l’article L. 131-7 du code de la sécurité sociale, quand bien même cette compensation est assurée financièrement. L’article 24 de la LFSS pour 2016 prévoit ainsi que les dispositions de l’article L. 131-7 ne s’appliquent pas à la baisse du taux famille, au nouvel abattement de C3S prévu par le présent projet de loi, ainsi qu’aux mesures prévues par la loi du 6 août 2015 pour la croissance, l'activité et l'égalité des chances économiques. Dans la même logique, l’article 15 du PLFSS pour 2017 prévoit que la baisse de cotisation maladie maternité des travailleurs indépendants, prévue à l’article 8 du PLFSS pour 2017, déroge aux dispositions de l’article L.131-7 du code de la sécurité sociale, puisqu’ils feront l’objet d’une compensation pour solde de tout compte. En revanche, aucune dérogation n’est insérée au titre de la baisse des cotisations maladie des exploitants agricoles à compter de 2016, celle-ci faisant l’objet d’une compensation à l’euro l’euro, par le biais de crédits budgétaires.
 
@@ -821,7 +799,6 @@ Dans le sens inverse, plusieurs dépenses assurées par les régimes de sécurit
 L’agence nationale de santé publique (ANSP) a été créée par l’ordonnance du 14 avril 2016. Ce nouvel établissement résulte de la fusion de trois anciennes agences sanitaires, à savoir l’Institut national de veille sanitaire (InVS), l’Institut national de prévention et d’éducation à la santé (INPES) et l’établissement de préparation et de réponse aux urgences sanitaires (EPRUS), ces deux dernières ayant bénéficié d’un cofinancement de l’Etat et de l’assurance-maladie, tandis que l’InVS était uniquement financée par l’Etat. A l’occasion de cette fusion, il est proposé de simplifier ces modalités de financement, et de clarifier le partage des responsabilités en matière de prévention sanitaire entre l’Etat et l’assurance-maladie, en confiant le financement de cette nouvelle agence à l’Etat, ce qui représente un transfert de 65 M€.
 
 <!-- p. 29 -->
-<!-- entete-page: Relations entre l’Etat et la sécurité sociale -->
 
 L’allocation de logement temporaire 1 (ALT1) est destinée à financer l’hébergement d’urgence. Servie par les CAF, cette prestation fait à ce stade l’objet d’un cofinancement à parts égales entre l’Etat, sur la mission « Solidarité, insertion et égalité des chances », et la CNAF. Dans la continuité du transfert de l’aide personnalisée au logement (APL), en PLF 2015, puis de l’allocation de logement familiale (ALF), en loi de finances pour 2016, le projet de loi de finances pour 2017 prévoit de transférer l’intégralité de son financement à l’Etat, pour 39 M€. Seule l’ALT2, consacrée au financement des aires de repos des gens du voyage, demeure encore cofinancée par l’Etat et la branche famille.
 
@@ -850,7 +827,6 @@ La plupart des pertes de recettes et des transferts de dépenses ont été compe
 ₋ Aide au chômeur créateur et repreneur d’entreprises (ACCRE).
 
 <!-- p. 30 -->
-<!-- entete-page: Relations entre l’Etat et la sécurité sociale -->
 
 Cette compensation ne porte cependant que sur une partie des exonérations non compensées, plusieurs exonérations demeurant encore en-dehors du champ de la compensation (contrats aidés, contrats de sécurisation professionnelle, stagiaires de la formation professionnelle, aide en faveur des jeunes exploitants agricoles, part non compensée de l’exonération versée au titre de l’apprentissage).
 
@@ -863,7 +839,6 @@ Ainsi, alors que les impôts et taxes représentaient 1,7% des recettes des rég
 Les tableaux annexes ci-dessous « évolution de la répartition des impositions affectées à la sécurité sociale » retracent l’ensemble des impositions et taxes de qui financent les organismes de sécurité sociale.
 
 <!-- p. 31 -->
-<!-- entete-page: Relations entre les autres collectivités publiques et la sécurité sociale -->
 
 # 3. Relations entre les autres collectivités publiques et la sécurité sociale
 
@@ -886,12 +861,10 @@ Les cotisations ou contributions pour compte de tiers (outre les produits collec
 La branche recouvrement du régime général est rémunérée pour cette mission de recouvrement pour compte de tiers et prélève à ce titre des frais de gestion ou frais d’assiette et de recouvrement sur les montants reversés aux tiers (notamment AOT, FSV, CADES, CNSA, FNAL, IRCEM, FNAL). Ces frais s’élèvent à 232 M€ en 2014, après 235 M€ en 2013.
 
 <!-- p. 32 -->
-<!-- entete-page: Relations entre les autres collectivités publiques et la sécurité sociale -->
 
 Encadré 5 – La centralisation du versement transport Instauré, par la loi 71-559 du 12 juillet 1971, en Ile de France, puis progressivement étendu, de façon facultative, aux autorités organisatrices de transports (AOT) urbains en région, suite à la loi n°73-640 du 11 juillet 1973, le versement transport (VT) est dû par les employeurs publics ou privés de plus de 9 salariés. Son recouvrement est confié, pour les employeurs du régime général, aux organismes locaux. Le décret n° 2014-836 du 23 juillet 2014 et l’arrêté du 23 juillet 2014 ont rénové les circuits de reversement de cette contribution en prévoyant une centralisation du versement transport par l'Agence centrale des organismes de sécurité sociale, gestionnaire de la trésorerie des organismes de sécurité sociale, auprès des autorités organisatrices de transport (AOT). Ce nouveau circuit a permis à la fois de garantir un reversement plus rapide aux affectataires du produit de ces contributions – 25 jours en moyenne contre 40 dans la situation antérieure - tout en limitant l'impact sur la gestion de trésorerie de l'ACOSS. Depuis le 1er juillet 2014, date de démarrage du dispositif, les encaissements se sont élevés globalement à plus de 7 Md€ dont 3 Md€ reversés par l’ACOSS.
 
 <!-- p. 33 -->
-<!-- entete-page: Tableau annexe : schéma de la répartition des impositions affectées à la sécurité sociale en 2017 -->
 
 # 4. Tableau annexe : schéma de la répartition des impositions affectées à la sécurité sociale en 2017
 
@@ -1066,7 +1039,6 @@ Forfait social 5 249
 [^4]: 4 %
 
 <!-- p. 34 -->
-<!-- entete-page: Tableaux annexes : évolution de la répartition des impositions affectées à la sécurité sociale -->
 
 <!-- tableau id=p034-t091 pages=34 -->
 - **Titre** : 5. Tableaux annexes : évolution de la répartition des impositions affectées à la sécurité sociale
@@ -1093,7 +1065,6 @@ Forfait social 5 249
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: Tableaux annexes : évolution de la répartition des impositions affectées à la sécurité sociale -->
 
 <!-- tableau id=p035-t068 pages=35-37 -->
 | NATURE IMPOSITION | Montants prévisions 2017 | 2017 | 2016 | 2015 | 2014 2013 | 2014 2013 | 2012 2011 | 2012 2011 | 2010 |
@@ -1154,10 +1125,8 @@ Forfait social 5 249
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: Tableaux annexes : évolution de la répartition des impositions affectées à la sécurité sociale -->
 
 <!-- p. 38 -->
-<!-- entete-page: Tableaux annexes : évolution de la répartition des impositions affectées à la sécurité sociale -->
 
 <!-- tableau id=p038-t068 pages=38 -->
 |  | NATURE IMPOSITION › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | Montants prévisions 2017 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2017 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2016 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2015 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2014 2013 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2014 2013 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2012 2011 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2012 2011 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2010 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL |
@@ -1176,7 +1145,6 @@ Forfait social 5 249
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: Tableaux annexes : évolution de la répartition des impositions affectées à la sécurité sociale -->
 
 <!-- tableau id=p039-t068 pages=39 -->
 |  | NATURE IMPOSITION › CSG ET CRDS | Montants prévisions 2017 › CSG ET CRDS | 2017 › CSG ET CRDS | 2017 › CSG ET CRDS | 2016 › CSG ET CRDS | 2016 › CSG ET CRDS | 2015 › CSG ET CRDS | 2015 › CSG ET CRDS | 2014 2013 › CSG ET CRDS | 2014 2013 › CSG ET CRDS | 2014 2013 › CSG ET CRDS | 2014 2013 › CSG ET CRDS | 2012 2011 › CSG ET CRDS | 2012 2011 › CSG ET CRDS | 2012 2011 › CSG ET CRDS | 2012 2011 › CSG ET CRDS | 2010 › CSG ET CRDS | 2010 › CSG ET CRDS |

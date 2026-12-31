@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2023
 
@@ -139,7 +138,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Santé
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Santé Mission Présentation stratégique de la mission PLF 2023 -->
 
 ## Présentation stratégique de la mission
 
@@ -162,7 +160,6 @@ La stratégie nationale de santé devra être adaptée afin d’intégrer les en
 Le programme 204 « Prévention, sécurité sanitaire et offre de soins » vise à améliorer l’état de santé général de la population dans un souci de réduction des inégalités sociales et territoriales de santé, avec la mise en place de plans et de programmes de santé pilotés au niveau national par la direction générale de la santé (DGS) et la direction générale de l’offre de soins (DGOS).
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Mission Santé 9 -->
 
 La sécurité sanitaire est également un champ important du programme afin de garantir la protection de la population face à des évènements sanitaires graves, menaçant la santé de la population, comme en témoigne la pandémie de Covid-19 .
 
@@ -191,7 +188,6 @@ Enfin, le programme 379 va permettre à l’État de reverser à la sécurité s
 Les dispositifs relevant de la mission « Santé » seront maintenus en 2023. Un effort particulier est prévu sur l’ensemble des actions nécessitant de la part des acteurs d’approfondir l’efficience de leurs pratiques et la performance de leurs activités.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Santé Mission Présentation stratégique de la mission PLF 2023 -->
 
 Par ailleurs, la mission santé continuera vraisemblablement d’être mobilisée, au moins jusqu’au premier semestre 2023, sur la gestion de la crise sanitaire et de ses impacts.
 
@@ -225,7 +221,6 @@ L’année 2023 sera consacrée au suivi de ces mesures de renforcement des cont
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Mission Santé 11 -->
 
 ##### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -268,7 +263,6 @@ L’écart entre hommes et femmes est constaté avec une grande régularité, ma
 Les prévisions (de 2021 à 2025) ont été réalisées en appliquant, à la dernière donnée réelle (2020), un taux de progression constant par année correspondant à la progression moyenne par an observée entre 2008 et 2020.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Santé Mission Présentation stratégique de la mission PLF 2023 -->
 
 ##### Indicateur 1.2 : Espérance de vie en bonne santé
 
@@ -308,7 +302,6 @@ Cet indicateur synthétique permet d’apprécier dans quelle mesure les années
 Les prévisions (de 2021 à 2025) ont été réalisées en appliquant, aux dernières données réelles (2020), un taux de progression constant par année correspondant à la progression moyenne par an observée entre 2004 et 2020 pour l’espérance de vie en bonne santé à la naissance, et entre 2008 et 2020 pour l’espérance de vie sans incapacité à 65 ans.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits et des emplois Mission Santé 13 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -346,7 +339,6 @@ Les prévisions (de 2021 à 2025) ont été réalisées en appliquant, aux derni
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Santé Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2022, 2023, 2024 ET 2025
 
@@ -391,7 +383,6 @@ Les prévisions (de 2021 à 2025) ont été réalisées en appliquant, aux derni
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits et des emplois Mission Santé 15 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2022
 
@@ -433,7 +424,6 @@ Les prévisions (de 2021 à 2025) ont été réalisées en appliquant, aux derni
 ##### MINISTRE CONCERNÉ : FRANÇOIS BRAUN, MINISTRE DE LA SANTÉ ET DE LA PRÉVENTION
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -466,7 +456,6 @@ La dernière mise à jour du PNSP s’est effectuée en 2021 avec l’ajout de 
 Les plans et programmes nationaux donnent lieu à un suivi annuel ainsi qu’à des évaluations pluriannuelles permettant d’apprécier les résultats et impacts sanitaires obtenus, voire leur impact en termes de dépenses évitées et/ou de retour sur investissement. Ces suivis permettent d’identifier les enseignements nécessaires à l’adaptation des politiques publiques. Les résultats du suivi annuel et des évaluations sont soumis pour avis à la Conférence nationale de santé et au Haut Conseil de santé publique, avant d’être rendus publics. L’évaluation de la SNS 2017-2022 réalisée par la DREES doit être finalisée au second semestre 2022.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2023 Prévention, sécurité sanitaire et offre de soins Présentation stratégique Programme n° 204 19 -->
 
 Ces priorités recouvrent largement les axes principaux du programme 204 demeurés à ce stade identiques :
 
@@ -489,7 +478,6 @@ Des efforts particuliers devront être consacrés au développement des interact
 Un portail sur les données probantes en matière d’interventions de prévention est opérationnel depuis 2019 sous l’égide de Santé publique France dans le cadre de l’Initiative en santé publique pour l’interaction de la recherche, de l’intervention et de la décision (Inspire-ID) pilotée par la DGS. Avec le soutien de la DGS, un second portail dédié aux données issues de l’expérience a vu le jour en 2022 sous l’égide de la Société Française de santé publique et de la Fédération nationale d’éducation et de promotion de la santé (FNES). Ces deux portails ont vocation à se réunir et permettront d’améliorer la performance des plans nationaux et régionaux de santé.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Présentation stratégique PLF 2023 -->
 
 - Améliorer la gestion des crises sanitaires et des situations d’urgence :
 
@@ -512,7 +500,6 @@ Par ailleurs, le recours au numérique est un vecteur d’évolution structurell
 Ces évolutions devront s’appuyer sur l’expertise développée par l’administration et par les professionnels de santé eux-mêmes, afin que l’offre de soins soit toujours plus accessible et dispensée dans des conditions correspondant à l’état le plus récent des connaissances et techniques médicales, tout en facilitant la collaboration entre prestataires de soins.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2023 Prévention, sécurité sanitaire et offre de soins Présentation stratégique Programme n° 204 21 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -531,7 +518,6 @@ Ces évolutions devront s’appuyer sur l’expertise développée par l’admin
 ##### INDICATEUR 2.2 : Pourcentage de signalements traités en 1h
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Objectifs et indicateurs de performance PLF 2023 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -570,7 +556,6 @@ L’indicateur est constitué par le rapport entre le nombre de personnes âgée
 Jusqu’en 2008-2009, le taux de couverture vaccinale était en progression. Depuis la pandémie H1N1 et jusqu’en 2017/2018, une baisse constante de la couverture vaccinale grippale a été observée. Cette baisse concernait principalement les personnes âgées de 65 ans ou plus, chez lesquelles la couverture sur la période 2017/2018 était de près de 15 points inférieure à celle de la saison 2008-2009. La remontée, même modeste, de la couverture vaccinale entre 2017/2018 et 2019/2020, a constitué un signal encourageant après une période de stagnation de cette couverture.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Prévention, sécurité sanitaire et offre de soins Programme n° 204 23 -->
 
 La campagne 2020/2021 a été marquée par une très forte demande de vaccination de la part de la population dans le contexte sanitaire d’épidémie de la Covid-19, à une période où les vaccins contre la Covid-19 n’étaient pas encore disponibles. Ainsi, une progression sans précédent de la couverture vaccinale contre la grippe chez les plus de 65 ans (59,9 %) a été observée dans ce contexte exceptionnel.
 
@@ -611,7 +596,6 @@ Les données sont relevées sur deux ans permettant ainsi de prendre en compte u
 Le taux de participation est le rapport entre le nombre de personnes de 50 à 74 ans ayant réalisé un test de dépistage et le nombre de personnes de 50 à 74 ans concernées par le dépistage pendant les deux années évaluées, auquel on soustrait les exclusions indiquées par l’arrêté du 19 mars 2018 modifiant l’arrêté du 29 septembre 2006.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Objectifs et indicateurs de performance PLF 2023 -->
 
 Le changement du test utilisé dans le dépistage organisé en 2015 pour un test plus simple d’utilisation pour les personnes devait contribuer à une hausse du taux de participation au programme national de dépistage organisé du cancer colo rectal. Cette augmentation attendue n’est pas encore effective. Un arrêté en date du 19 mars 2018 autorise des modalités supplémentaires de remise des tests de dépistage dans l’objectif de favoriser la participation de la population au programme, notamment des envois en seconde relance pour lesquels un financement complémentaire a été apporté en 2019. A côté des médecins généralistes, les gynécologues, les hépato-gastroentérologues et les centres d’examen de santé de l’assurance maladie peuvent maintenant remettre le kit de dépistage du cancer colorectal aux femmes et hommes âgés de 50 à 74 ans, invités à se faire dépister.
 
@@ -656,7 +640,6 @@ Pour 2020, la réalisation de l’enquête a été faite en 2 étapes en raison 
 Les données sont anonymisées et conservées par Santé publique France.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Prévention, sécurité sanitaire et offre de soins Programme n° 204 25 -->
 
 Pour 2021, l’enquête téléphonique réalisée à partir d’un échantillon aléatoire de la population des 18-85 ans résidant en France a été menée entre février et décembre 2021 par Santé publique France. Toutefois, les résultats de l’estimation de la prévalence du tabagisme en 2021 ne seront publiés qu’en décembre 2022 dans le Bulletin épidémiologique hebdomadaire (BEH), revue à comité de lecture éditée par Santé publique France.
 
@@ -687,7 +670,6 @@ Dans la continuité du PNLT actuel, s’achevant en fin d’année 2022, un trav
 Ce futur plan complétera les axes d’intervention de l’actuel PNLT par la mise en œuvre de nouvelles mesures destinées à réduire la consommation du tabac ou par l’optimisation de mesures déjà établies, notamment vis à vis de populations spécifiques précitées.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### OBJECTIF 2 – Prévenir et maîtriser les risques sanitaires
 
@@ -730,7 +712,6 @@ Compte tenu des aléas liés à l’échantillonnage et au contexte de la produc
 En 2021, 9,8 % des unités de distribution d’eau potable ont présenté des dépassements des limites de qualité microbiologique. Après une relative stagnation entre 2015 et 2018, puis une amélioration de la qualité microbiologique de l’eau distribuée jusqu’en 2020, on note une stabilisation en 2021. La hausse de 0,2 point entre 2020 et 2021 n’est pas significative d’autant plus, qu’en parallèle, le pourcentage de population alimentée par une eau est en baisse de 0,1 point sur la même période (1,8 % vs 1,7 %). Cela s’explique par le fait que les non conformités microbiologiques concernent principalement les petits réseaux de distribution ; par exemple, sur l’année 2020, 13,7 % des UDI desservant moins de 500 habitants ont été non conformes, alors que seulement 4,2  % des UDI desservant plus de 500 habitants ont été non conformes.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Prévention, sécurité sanitaire et offre de soins Programme n° 204 27 -->
 
 La poursuite de la diminution de l’indicateur constitue un objectif ambitieux au regard du nombre important d’UDI concernées par des dépassements des limites de qualité microbiologique (plusieurs milliers d’UDI concernées) et de leur taille (petites collectivités).
 
@@ -773,7 +754,6 @@ La prévision actualisée fixée pour cet indicateur reste établie pour l’ann
 Ce maintien de la cible respecte le cadre de la politique de qualité mise en œuvre au sein du CORRUSS et prend en compte l’analyse de l’impact des situations sanitaires exceptionnelles sur le fonctionnement du bureau. En effet, lorsque le centre de crise sanitaire du CORRUSS est activé, le calcul de l’indicateur doit être écarté. Cette cible garantit la poursuite de la démarche de sécurisation des processus de réception et d’analyse des signalements. Le CORRUSS poursuit, par ailleurs, la démarche d’évaluation de l’efficacité des actions d’améliorations mises en œuvre reposant sur des indicateurs et un contrôle interne.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -826,7 +806,6 @@ Ce maintien de la cible respecte le cadre de la politique de qualité mise en œ
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Prévention, sécurité sanitaire et offre de soins Programme n° 204 29 -->
 
 <!-- tableau id=p029-t226 pages=29 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -881,10 +860,8 @@ Ce maintien de la cible respecte le cadre de la politique de qualité mise en œ
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Prévention, sécurité sanitaire et offre de soins Programme n° 204 31 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -916,10 +893,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2023 Prévention, sécurité sanitaire et offre de soins Justification au premier euro Programme n° 204 33 -->
 
 ## Justification au premier euro
 
@@ -954,7 +929,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -985,7 +959,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2023 Prévention, sécurité sanitaire et offre de soins Justification au premier euro Programme n° 204 35 -->
 
 ### Justification par action
 
@@ -1026,7 +999,6 @@ Enfin, l’action 11 supporte l’ensemble des frais liés aux actions juridique
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Justification au premier euro PLF 2023 -->
 
 ##### Actions de pilotage, de soutien et de partenariats pour relayer la politique de santé publique (4,498 M€ en AE et 6,498 M€ CP)
 
@@ -1061,7 +1033,6 @@ Les territoires ultramarins présentent des difficultés spécifiques liées à 
 En complément de l’ensemble des financements dont bénéficient également les outre-mer sur chacune des thématiques de prévention, des crédits seront ainsi alloués pour des actions de prévention et de promotion de la santé portées par le volet outre-mer de la stratégie nationale de santé et par le Plan national de santé publique «  Priorité Prévention ». Comme les années précédentes, elles concerneront principalement l’amélioration des dispositifs d’observation et de connaissance de l’état de santé des populations ultramarines, ainsi que des déterminants comportementaux ou socio-environnementaux, notamment en matière de lutte contre le surpoids et l’obésité.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2023 Prévention, sécurité sanitaire et offre de soins Justification au premier euro Programme n° 204 37 -->
 
 Un effort particulier sera poursuivi pour permettre à l’administration territoriale de santé de Saint-Pierre-et Miquelon de prolonger ses actions en matière de prévention et tout particulièrement celles consacrées à la santé environnementale, à la lutte contre les maladies chroniques, ainsi qu’à la santé mentale et à la santé sexuelle de la population.
 
@@ -1086,7 +1057,6 @@ Dans le cadre des situations sanitaires exceptionnelles (alerte climatique, épi
 Pour améliorer la sécurité sanitaire, la prévention et la prise en charge des problèmes de santé et pour soutenir le développement et une utilisation adéquate des innovations, l’identification des connaissances nécessaires à l’élaboration des politiques de santé requiert des interactions fortes entre les différentes directions du ministère chargé de la santé et de la prévention, les organismes de protection sociale, le ministère chargé de la recherche et les principaux opérateurs de recherche. La mise en œuvre de ces orientations se traduit notamment par l’exercice de la tutelle de l’Institut national de la santé et de la recherche médicale (INSERM), par la contribution au financement des appels à projets menés par l’Institut pour la recherche en santé publique (IReSP), la participation au niveau européen au comité de programme « Santé, Bien-être et Vieillissement » du programme cadre « Horizon 2020 » en cours de réécriture pour la période 2021-2027 et enfin l’élaboration des volets recherche des plans et programmes de santé publique, en concertation avec le ministère chargé de la recherche.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Justification au premier euro PLF 2023 -->
 
 Ces crédits mis en œuvre en administration centrale permettent de financer :
 
@@ -1119,7 +1089,6 @@ En 2023, il sera notamment en charge de :
 - Poursuivre son expertise pour l’aide à la gestion des crises sanitaires liées aux maladies infectieuses ou émergentes ou à l’environnement, dont la Covid-19, des maladies non transmissibles mais aussi quant à la sécurité des éléments et produits du corps humain (Secproch).
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2023 Prévention, sécurité sanitaire et offre de soins Justification au premier euro Programme n° 204 39 -->
 
 ##### Développement et exploitation des systèmes d’information de santé publique (11,5 M€ en AE et CP)
 
@@ -1148,7 +1117,6 @@ Les autres projets 2023 de la DGS de nouveaux SI, de refontes ou d’évolutions
 - Finaliser le projet SI-LAV 2023 (lutte anti-vectorielle), système d’information prévu par l’article R. 3114-13 du code de la santé publique et l’arrêté du 23 juillet 2019 relatif aux modalités de mise en œuvre des missions de surveillance entomologique d’intervention autour des détections et de prospection des traitements et travaux autour des lieux fréquentés par les cas humains de maladies transmises par les moustiques vecteurs. Il s’agit de permettre à ses utilisateurs de disposer d’une application Web répondant aux normes technologiques et de sécurité actuelles ;
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Justification au premier euro PLF 2023 -->
 
 - Assurer l’accompagnement des métiers au maintien en conditions opérationnelles et à la conduite des évolutions indispensables d’une dizaine d’autres SI de santé publique (Santé Habitat, Hopsy Web, Bio2, SI Amiante, Transparence Santé, SISAC, Vadim, derniers ajustements de la plateforme des 3 premiers certificats de santé de l’enfant (CSE), etc ;
 
@@ -1177,7 +1145,6 @@ En outre, l’État verse une dotation à l’Office national d’indemnisation 
 - l’indemnisation des conséquences dommageables d’une vaccination réalisée dans le cadre de la compagne de vaccination contre la covid-19. Dans le cadre de cette nouvelle mission qui lui a été confiée en 2021, l’ONIAM a reçu, au 31 juillet 2022, 659 demandes d’indemnisation amiables parmi lesquelles 45 ont fait l’objet d’une décision de rejet et 17 offres ont été notifiées aux personnes vaccinées lors de la campagne (9 offres partielles, 4 offres provisionnelles et 4 offres complètes). En l’absence d’une doctrine pérenne et établie, il reste difficile à ce jour de chiffrer l’impact financier de cette nouvelle mission.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2023 Prévention, sécurité sanitaire et offre de soins Justification au premier euro Programme n° 204 41 -->
 
 #### ACTION (0,6 %)
 
@@ -1215,7 +1182,6 @@ Par ailleurs, des crédits spécifiques sont destinés à soutenir les actions e
 Des crédits sont mobilisés également pour soutenir l’établissement public SUPAGRO et le réseau d’éducation pour la santé RESEDA, lequel développe des activités d’éducation à la santé auprès de jeunes en établissements scolaires agricoles.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Justification au premier euro PLF 2023 -->
 
 ##### Santé de la mère et de l’enfant (0,17 M€ en AE et CP)
 
@@ -1236,7 +1202,6 @@ Les actions en direction des jeunes s’intègrent dans différents plans, progr
 En matière de santé de l’enfant, les crédits permettront de soutenir des actions visant à améliorer la prévention des troubles sensoriels et des apprentissages, d’améliorer et de promouvoir la qualité de l’accueil et de la prise en charge des enfants malades en milieu intra et extra hospitalier, par la création, l’édition et la diffusion d’outils destinés aux enfants, aux familles, aux équipes soignantes et à toutes personnes concernées par la prise en charge de l’enfant.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2023 Prévention, sécurité sanitaire et offre de soins Justification au premier euro Programme n° 204 43 -->
 
 ##### Traumatismes et violences (0,10 M€ en AE et CP)
 
@@ -1274,7 +1239,6 @@ Les orientations des différents plans mis en œuvre dans ce cadre (stratégie n
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Justification au premier euro PLF 2023 -->
 
 ##### Les maladies neurodégénératives et maladies liées au vieillissement (0,30 M€ en AE et CP)
 
@@ -1303,7 +1267,6 @@ Les travaux engagés dès 2020 pour trois mesures phares de cette stratégie se 
 Les cancers constituent la première cause de mortalité en France et demeurent la première cause de mortalité prématurée, un grand nombre d’entre eux étant évitables (poumons, voies respiratoires supérieures). Le pronostic de certains cancers est très nettement amélioré par un dépistage et une prise en charge précoces. La loi n° 2019-180 du 8 mars 2019 prévoit, dans les suites des trois derniers plans Cancer, une stratégie décennale de lutte contre le cancer. Cette stratégie (2021-2030) a été annoncée par le Président de la République le 4 février 2021. L’INCa en coordonne sa mise en œuvre, sous la tutelle conjointe des ministères chargés de la santé et de la recherche. La stratégie décennale et les actions qui la composent marquent une volonté affirmée, ambitieuse et partagée, en vue d’améliorer le service rendu à l’ensemble de nos concitoyens. Son objectif est de réduire significativement le poids des cancers dans le quotidien des français. Les premières mesures prévues dans le cadre de cette stratégie ont été lancées dès 2021.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2023 Prévention, sécurité sanitaire et offre de soins Justification au premier euro Programme n° 204 45 -->
 
 La subvention pour charges de service public allouée à l’INCa est définie en fonction de l’évolution des missions et de l’activité de l’opérateur liées à la mise en œuvre de cette stratégie. Cette dotation tient compte, d’une part, des économies prévues sur les dépenses de fonctionnement, d’autre part, du plafond d’emplois fixé à l’opérateur.
 
@@ -1326,7 +1289,6 @@ Malgré une diminution régulière de la consommation moyenne d’alcool pur par
 La feuille de route relative à la stratégie décennale de lutte contre le cancer annoncée en février 2021 marque la volonté de poursuivre et d’amplifier la prévention consacrée à ces deux principaux déterminants de santé et facteurs de cancers évitables, que sont les usages du tabac et de l’alcool.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Justification au premier euro PLF 2023 -->
 
 - Autres pratiques addictives à risques
 
@@ -1355,7 +1317,6 @@ Des crédits permettront également de financer l’appui à la mise sur le marc
 Enfin, des crédits seront maintenus pour soutenir l’activité d’observation et d’évaluation du groupement d’intérêt public « Observatoire français des drogues et des tendances addictives » (OFDT) dans le champ des substances psychoactives licites et illicites et des addictions sans substances (jeux d’argent et de hasard notamment).
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2023 Prévention, sécurité sanitaire et offre de soins Justification au premier euro Programme n° 204 47 -->
 
 Santé mentale (1,05 M€ en AE et CP)
 
@@ -1388,7 +1349,6 @@ Des crédits seront consacrés au soutien :
 - des actions en matière de lutte contre la douleur, concernant notamment la fibromyalgie ;
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Justification au premier euro PLF 2023 -->
 
 - des actions d’associations contribuant au niveau national à la promotion de la prévention des maladies chroniques et à l’accompagnement des personnes atteintes de maladies chroniques et de leurs proches, comprenant la promotion de la santé bucco-dentaire.
 
@@ -1413,7 +1373,6 @@ En 2020, 222 000 IVG ont été réalisées soit un taux de 14,9 pour 1 000 fem
 L’année 2020 se caractérise par l’impact de la crise sanitaire liée à la Covid-19 avec un nombre annuel d’IVG en baisse d’environ 4 % par rapport à 2019, pour retrouver un niveau proche de celui de 2018. Les mesures transitoires ont permis de garder une activité en ville à un niveau stable avec une baisse de l’activité en établissement de santé. La baisse des IVG en 2020 s’explique vraisemblablement par une baisse du nombre de grossesses non désirées plutôt que par une hausse des difficultés d’accès à l’IVG.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2023 Prévention, sécurité sanitaire et offre de soins Justification au premier euro Programme n° 204 49 -->
 
 La France a fait le choix d’investir le champ de la santé sexuelle et reproductive sous un angle global et positif et dans un cadre partagé au niveau interministériel par la première Stratégie nationale de santé sexuelle. Elle définit à l’horizon 2030 les grandes orientations nationales en faveur d’une meilleure santé sexuelle et pour en finir avec l’épidémie du SIDA d’ici 2030. Le Plan « priorité prévention » et la feuille de route santé sexuelle 2018-2020 ont porté des mesures qui ont permis de tendre vers les objectifs fixés. Le 1er décembre 2021 a été publiée une nouvelle feuille de route de la stratégie nationale de santé sexuelle : la feuille de route 2021-2024.
 
@@ -1440,7 +1399,6 @@ L’arrivée de nouveaux outils de prévention, de dépistage et la possibilité
 La tuberculose est désormais relativement maîtrisée en France en population générale, avec une incidence de 6,8 pour 100 000 habitants en 2020. Cependant, elle persiste de façon plus importante sur certains territoires (22,5 cas/100 000 en Guyane, 15,1 à Mayotte et 14,3 en Île-de-France)[2] et au sein de communautés vulnérables ou de migration récente. Les catégories de populations les plus touchées sont ainsi les personnes sans domicile fixe (170 cas/100 000), les personnes nées hors de France (34 cas/100 000) et les personnes détenues (64 cas/100 000). Du fait de la pandémie de Covid-19, on observe une chute importante du nombre de cas déclarés en 2020 par rapport à 2019 (-10 %), qui se poursuit en 2021. Cette tendance est à surveiller, car elle pourrait refléter un sous-diagnostic, ce qui risquerait d’entraîner une surmortalité en 2022.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Justification au premier euro PLF 2023 -->
 
 Afin d’éliminer la tuberculose en tant que problème de santé publique, la France s’est dotée pour la première fois en 2019 d’une feuille de route tuberculose, qui fixe les principales actions à mener à l’horizon 2023. Elle est constituée de 5 axes :
 
@@ -1490,7 +1448,6 @@ Des crédits pourront également contribuer au fonctionnement du Conseil nationa
 L’action n° 15 regroupe des crédits affectés aux mesures de prévention des expositions à des risques pour l’homme liés à l’environnement et à l’alimentation.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2023 Prévention, sécurité sanitaire et offre de soins Justification au premier euro Programme n° 204 51 -->
 
 Ces crédits regroupent principalement des dépenses d’intervention sous forme de transferts vers des organismes spécifiques en matière de nutrition et de santé (collectivités territoriales, observatoire de la qualité de l’alimentation, INRAE, …) et en matière de santé environnement (Anses, SpF, OMS, INSERM, Réseau national de surveillance aérobiologique et Fredon France, …) pour la mise en œuvre ou la poursuite de plans (plan priorité prévention, plan national santé-environnement, programme national nutrition santé, plan chlordécone) et la production d’expertises scientifiques ou la réalisation de mesures dans le domaine des risques sanitaires liés à l’environnement et à la nutrition (alimentation et activité physique). Ces crédits ont également vocation à soutenir des politiques européennes et internationales dans ce domaine, l’information du public et des actions de communication.
 
@@ -1519,7 +1476,6 @@ Ils financeront en particulier l’observatoire de la qualité de l’alimentati
 Il s’agira également de favoriser le développement du Nutri-Score, mais également de permettre l’émergence et la reproduction de bonnes pratiques en matière de nutrition notamment dans les collectivités territoriales et dans les entreprises en mutualisant leurs expériences et en mettant à leur disposition des outils de formation au PNNS. Les travaux sur les impacts de la consommation d’aliments ultra transformés et le financement notamment de l’étude de cohorte NutriNet-Santé qui permet d’étudier les relations nutrition-santé ainsi que des débats citoyens organisés par le Conseil national de l’alimentation seront poursuivis.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Justification au premier euro PLF 2023 -->
 
 Le Codex Alimentarius a mis en place un comité dédié à la définition des procédures formelles et des bonnes pratiques de fonctionnement afin que les normes soient établies dans un cadre intergouvernemental inclusif et transparent  : ce comité sur les principes généraux (CCGP) est présidé par la France. La 33 e session du CCGP se déroulera en octobre 2023 et sera financée par trois ministères dont le ministère de la santé et de la prévention.
 
@@ -1556,7 +1512,6 @@ Ces crédits serviront à financer des actions relevant des différents champs p
 - la surveillance de la qualité de l’air extérieur ;
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2023 Prévention, sécurité sanitaire et offre de soins Justification au premier euro Programme n° 204 53 -->
 
 - la participation française aux travaux de l’OMS sur santé environnement et au processus OMS-ONU santé environnement transport (processus EHTF et THE PEP - The Transport, Health and Environment Pan-European Programme).
 
@@ -1609,7 +1564,6 @@ Agence nationale de sécurité sanitaire de l’alimentation, de l’environneme
 La subvention pour charges de service public allouée à l’Anses est définie en fonction de l’évolution des missions et de l’activité de l’opérateur.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Justification au premier euro PLF 2023 -->
 
 Pour 2023, la SCSP versée à l’Anses est augmentée de 0,45 M€ par rapport à 2022 pour tenir compte :
 
@@ -1652,7 +1606,6 @@ Une attention particulière est également apportée à la démarche qualité du
 En matière de veille et de vigilances sanitaires, le projet majeur est la poursuite du développement du portail de signalement des événements sanitaires indésirables et du système d’information sanitaire des alertes et crises (SISAC). En ce qui concerne le portail des signalements, il permet de faciliter la déclaration des signalements par les professionnels de santé et les usagers et de renforcer le traitement de ces derniers par les structures compétentes. Il s’agit d’un enjeu majeur de santé publique et d’un outil national de démocratie sanitaire, ce dernier permettant à l’ensemble des citoyens de déclarer un évènement sanitaire indésirable.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2023 Prévention, sécurité sanitaire et offre de soins Justification au premier euro Programme n° 204 55 -->
 
 Les dépenses de ce déploiement en matière de système d’information sont retracées dans le cadre de l’action 11.
 
@@ -1690,7 +1643,6 @@ En vue de la mise en extinction du fonds de concours 1-2-00640 dédié aux dépe
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Justification au premier euro PLF 2023 -->
 
 Cette action rassemble les crédits dédiés à l’amélioration de la qualité et de la sécurité des soins, des pratiques professionnelles et des recherches impliquant la personne humaine, à savoir :
 
@@ -1723,7 +1675,6 @@ Cette action rassemble les crédits dédiés à l’amélioration de la qualité
 0,025 M€ seront alloués à l’association d’Aide aux parents d’enfants souffrant du syndrome de l’anticonvulsivant (APESAC), pour l’accompagnement des familles dans leurs parcours de soins, diagnostic, prise en charge, suivi juridique.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2023 Prévention, sécurité sanitaire et offre de soins Justification au premier euro Programme n° 204 57 -->
 
 0,014 M€ seront alloués à l’AMAVEA (Association Méningiomes dus à l’Acétate de cyprotérone, Aide aux Victimes et prise en compte des Autres molécules), pour la participation au financement d’une action d’information des patientes sur les méningiomes et sur les traitements appropriés par la création de deux livrets. Les deux livrets ont pour but de donner une information complète sur le lien méningiomes et progestatifs pour toutes les femmes ainsi que sur les traitements de ces méningiomes.
 
@@ -1764,7 +1715,6 @@ La présente action concourt à l’adéquation de l’offre de soins aux besoin
 Pour ce faire, l’État doit veiller à ce que l’offre de soins soit accessible et dispensée dans des conditions optimales.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Justification au premier euro PLF 2023 -->
 
 Il se doit donc de porter son attention sur l’amélioration constante des performances de soins ainsi que sur la sécurité, la qualité et l’adaptation de la prise en charge sanitaire. Il doit, par ailleurs, anticiper et aider à la diffusion des innovations diagnostiques et thérapeutiques et favoriser le progrès médical (bonnes pratiques, techniques, etc.). Ces objectifs doivent être poursuivis dans le souci d’une allocation optimisée des moyens et dans la recherche constante d’une amélioration de l’efficience des établissements et services de santé, des professionnels de santé et des opérateurs.
 
@@ -1793,7 +1743,6 @@ Parmi les actions financées en 2023, figurent la préparation de l’organisati
 Le financement du programme PHARE de performance des achats hospitaliers destiné à accompagner les groupements hospitaliers de territoire (GHT) est inscrit pour un montant de 2,3 M€. Le programme PHARE appuie méthodologiquement la montée en puissance de la fonction achat des GHT.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2023 Prévention, sécurité sanitaire et offre de soins Justification au premier euro Programme n° 204 59 -->
 
 ##### Agence de santé du territoire des îles Wallis-et-Futuna (48,10 M€ en AE et 49,40 M€ en CP)
 
@@ -1826,7 +1775,6 @@ Le principe d’une budgétisation distincte de ces dépenses a été actée en 
 Les crédits de T2 d’un montant de 1 M€ permettront de couvrir le montant annuel des dépenses liées à la rémunération des jury mobilisés dans le cadre des certifications professionnelles.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Justification au premier euro PLF 2023 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1866,7 +1814,6 @@ L’augmentation de dotation par rapport à 2022 (+0,45 M€) pour l’ANSES in
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2023 Prévention, sécurité sanitaire et offre de soins Justification au premier euro Programme n° 204 61 -->
 
 <!-- tableau id=p061-t140 pages=61 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -1885,7 +1832,6 @@ L’augmentation de dotation par rapport à 2022 (+0,45 M€) pour l’ANSES in
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Opérateurs PLF 2023 -->
 
 ## Opérateurs
 
@@ -1916,7 +1862,6 @@ L’ambition de cette stratégie est d’améliorer le service rendu aux personn
 - limiter les séquelles et améliorer la qualité de vie des personnes touchées par le cancer ;
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2023 Prévention, sécurité sanitaire et offre de soins Opérateurs Programme n° 204 63 -->
 
 - lutter contre les cancers de mauvais pronostic, chez l’adulte et chez l’enfant ;
 
@@ -1947,7 +1892,6 @@ Depuis le lancement de cette stratégie, 144 actions ont été mises en place ou
 En 2023, il est prévu de lancer 42 mesures nouvelles, parmi lesquelles la promotion de la vaccination HPV (Human Papillomavirus), les travaux pour l’identification des substances dangereuses, l’adaptation des procédés de fabrication et des réglementations, le développement d’un dispositif de repérage et déploiement d’interventions probantes en promotion de la santé, l’étude des évolutions des programmes de dépistage, la mise en place d’un dispositif de fin de traitement, la mise en œuvre des décrets portant sur la réforme des seuils d’activité en cancérologie.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Opérateurs PLF 2023 -->
 
 <!-- tableau id=p064-t150 pages=64 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -1993,7 +1937,6 @@ Les effectifs de l’INCa sont stables, qu’il s’agisse des emplois hors plaf
 ##### MINISTRE CONCERNÉ : FRANÇOIS BRAUN, MINISTRE DE LA SANTÉ ET DE LA PRÉVENTION
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Protection maladie Programme n° 183 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -2028,7 +1971,6 @@ Pour mesurer les efforts accomplis, les indicateurs de performance sont axés au
 ##### INDICATEUR 2.2 : Pourcentage des offres payées dans le délai réglementaire de deux mois
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Protection maladie Programme n° 183 67 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2067,7 +2009,6 @@ La création de ce nouveau pôle a nécessité un temps d’appropriation des sp
 S’agissant de l’instruction des demandes en outre-mer, pour la CGSS de Guyane, dont le territoire concentre 90  % des bénéficiaires de l’AME en outre-mer, le délai de traitement des dossiers s’établit à 37 jours au deuxième trimestre 2022 alors qu’il était de 51 jours au deuxième trimestre 2021. Ce délai d’instruction en Guyane plus long que le délai moyen témoigne des difficultés liées à la gestion de la crise sanitaire, qui a été particulièrement marquée dans la région.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Protection maladie Programme n° 183 Objectifs et indicateurs de performance PLF 2023 -->
 
 Différentes améliorations de l’outil de gestion des demandes d’AME sont planifiées en octobre 2022 et devraient conduire à des allègements de gestion favorisant l’accélération des délais de traitement. L’impact devrait être observé en 2023. Le ralentissement attendu de la hausse des bénéficiaires, après un effet d’accélération lié à la crise sanitaire, devrait également réduire le délai moyen d’attribution de l’AME. Toutefois, au regard des difficultés rencontrées au cours de l’année, le délai moyen en 2022 devrait être plus proche des 28 jours que des 24 jours initialement ciblés. La cible pour 2023 est fixée à 24 jours et celle pour 2024 à 20 jours.
 
@@ -2100,7 +2041,6 @@ Centralisés au sein des caisses d’assurance maladie de Paris, Bobigny, Marsei
 Pour l’année 2022, il a été demandé aux services de l’agent comptable de contrôler 13 % des dossiers. La cible pour 2023 est fixée à 14 % soit une évolution d’un point par rapport à 2022. Cette cible est maintenue à 14 % pour 2024, sachant que l’augmentation du volume des dossiers traités, comme cela est constaté ces dernières années, conduit en pratique à une augmentation du nombre de dossiers contrôlés.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Protection maladie Programme n° 183 69 -->
 
 #### OBJECTIF 2 – Réduire les délais de présentation et de paiement des offres d'indemnisation du FIVA
 
@@ -2137,7 +2077,6 @@ Il convient toutefois de noter que cet indicateur est dépendant des délais inh
 Les victimes exposées dans un cadre professionnel représentent chaque année plus des deux tiers des demandeurs s’adressant au FIVA. Hors offres complémentaires, la proportion des décisions présentées dans le délai légal atteint 81 % depuis le début de l’année 2022, soit un niveau légèrement supérieur à la cible globale.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Protection maladie Programme n° 183 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -2166,7 +2105,6 @@ Malgré l’ampleur de la crise sanitaire intervenue à compter de l’exercice 
 Au-delà d’une cible légèrement relevée à 97 % à partir de 2024, il demeure toujours un aléa correspondant aux cas où l’absence (ou le défaut de qualité) des pièces nécessaires au paiement par l’agence comptable requiert des relances pouvant entraîner le non-respect du délai réglementaire.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Protection maladie Programme n° 183 71 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -2199,7 +2137,6 @@ Au-delà d’une cible légèrement relevée à 97 % à partir de 2024, il deme
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Protection maladie Programme n° 183 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p072-t226 pages=72 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -2230,7 +2167,6 @@ Au-delà d’une cible légèrement relevée à 97 % à partir de 2024, il deme
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Protection maladie Programme n° 183 73 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -2259,7 +2195,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Protection maladie Programme n° 183 Justification au premier euro PLF 2023 -->
 
 ## Justification au premier euro
 
@@ -2276,7 +2211,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Protection maladie Programme n° 183 75 -->
 
 ### Dépenses pluriannuelles
 
@@ -2312,7 +2246,6 @@ Totaux 1 220 300 000 0 0 0
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Protection maladie Programme n° 183 Justification au premier euro PLF 2023 -->
 
 ### Justification par action
 
@@ -2342,7 +2275,6 @@ L’action recouvre plusieurs dispositifs :
 Ces deux derniers dispositifs donnent lieu à des délégations de crédits aux directions départementales de l’emploi, du travail et des solidarités (DDETS), pour paiement des dépenses de soins directement aux professionnels et établissements de santé.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Protection maladie Programme n° 183 77 -->
 
 Pour mémoire, le financement de la prise en charge des évacuations sanitaires du Vanuatu est transféré depuis 2022 au ministère chargé des affaires étrangères (programme 151).
 
@@ -2379,7 +2311,6 @@ La consommation de soins des bénéficiaires de l’AME a été affectée par la
 L’AME permet la prise en charge en tiers payant des frais de santé de ces personnes vulnérables, en vertu du devoir de solidarité nationale de l’État envers les personnes les plus précaires et dans l’intérêt de la santé publique en évitant la propagation des pathologies. Sont ainsi soignées à l’hôpital des pathologies relevant de l’hépato-gastro-entérologie, pneumologie, neurologie médicale, diabète, maladie métaboliques, endocrinologie, ainsi que des affections cardio-vasculaires pour près de la moitié des séjours en médecine. En 2020, l’obstétrique représentait 30  % des séjours hospitaliers et la chirurgie 17 %. Quant aux séances (venue dans un établissement de santé au cours d’une journée, impliquant une fréquence itérative), 53 % concernent la dialyse, 30 % la chimiothérapie et 14 % la radiothérapie.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Protection maladie Programme n° 183 Justification au premier euro PLF 2023 -->
 
 En offrant également à ses bénéficiaires un accès aux soins de ville, l’AME permet la prise en charge en amont des pathologies, et évite ainsi les surcoûts liés à des soins retardés et pratiqués dans l’urgence. Les prestations de ville constituent ainsi 36 % des dépenses en 2021, parmi lesquelles les honoraires des médecins généralistes et spécialistes, des chirurgiens-dentistes et des auxiliaires médicaux représentent 40 % des dépenses et les médicaments et dispositifs médicaux 36 %.
 
@@ -2418,7 +2349,6 @@ En poursuivant les mêmes objectifs de solidarité nationale et de santé publiq
 Ces dépenses n’étant pas rattachées à des individus puisque ceux-ci, par définition, ne sont pas affiliés à un dispositif de prise en charge des frais de santé, il n’est pas possible de dénombrer précisément le nombre de personnes bénéficiant de ces soins. Toutefois, cette donnée peut être approchée par le biais du nombre d’hospitalisations au titre des « soins urgents » sur le champ de la médecine-chirurgie-obstétrique : 8 988 séjours et 2 511 séances étaient prises en charge en 2020 dans 258 établissements publics de santé. Près des deux tiers des personnes hospitalisées avaient moins de 40 ans (contre un tiers pour la population générale). Plus de la moitié de ces séjours concerne le champ de la médecine (dont 20 % en pneumologie et 12,3 % hépato-gastro-entérologie) et près du tiers sont des séjours obstétricaux. Les séjours sévères représentent 38 % des séjours et 78 %du volume économique (valorisation des séjours selon les tarifs nationaux des GHS depuis mars 2020).
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Protection maladie Programme n° 183 79 -->
 
 ##### Actions conduites pour améliorer le pilotage et la mise en œuvre des dispositifs AME et soins urgents
 
@@ -2447,7 +2377,6 @@ Ainsi les projets de centralisation permettent de renforcer l’efficience des 
 Le traitement des factures de « soins urgents » a également fait l’objet d’une centralisation progressive depuis le 11 juin 2018. La caisse de Paris gère ainsi les factures des 8 caisses d’Île-de-France, tandis que la caisse de Calais a pris en charge le traitement des factures des autres caisses de métropole et depuis 2021, des caisses des DOM.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Protection maladie Programme n° 183 Justification au premier euro PLF 2023 -->
 
 ##### Un renforcement significatif du plan de contrôle des dispositifs d’AME et de soins urgents est également mis en œuvre
 
@@ -2476,7 +2405,6 @@ Un programme national de contrôle rénové est mis en œuvre depuis juin 2019 a
 Dans ce contexte, en 2021, les contrôles sur la légitimité du droit ont permis de détecter des fraudes dont le préjudice évité s’élève à 0.9 M€ contre 0.5 M€ en 2020.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Protection maladie Programme n° 183 81 -->
 
 ##### 3. Un renforcement de la lutte contre les abus et les détournements, pour mieux garantir l’accès aux droits pour ceux qui en ont besoin
 
@@ -2503,7 +2431,6 @@ Pour éviter les ruptures de droits et de prise en charge, les personnes dont l
 Les modalités de dépôt des primo-demandes d’AME ont été aménagées compte tenu de la fermeture des accueils des CPAM et des mesures de limitation des déplacements prises pour endiguer la propagation de la Covid -19. L’obligation de dépôt physique des primo-demandes en CPAM a été suspendue lors du premier état d’urgence sanitaire par  l’article 1er de l’ordonnance n° 2020-312 du 25 mars 2020 relative à la prolongation des droits sociaux. Cette suspension a été reconduite et prolongée jusqu’au 1er juin 2021 et de nouveau autorisée au début de l’année 2022, jusqu’au 28 février 2022 par l’arrêté du 14 janvier 2022 modifiant l’arrêté du 1er juin 2021 prescrivant les mesures générales nécessaires à la gestion de la sortie de crise sanitaire, compte tenu de la cinquième vague de contaminations Covid, qui a concerné aussi bien les agents des caisses, qui ne pouvaient plus réceptionner les dossiers, que les demandeurs d’AME, qui ne pouvaient pas se déplacer pour déposer leur demande.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Protection maladie Programme n° 183 Justification au premier euro PLF 2023 -->
 
 La mesure de prolongation des titres de séjour pendant 180 jours, prise par le ministère de l’Intérieur (ordonnances n° 2020-328 du 25 mars 2020 portant prolongation de la durée de validité des documents de séjour et n°  2020-460 du 22 avril 2020 portant diverses mesures prises pour faire face à l’épidémie de covid-19) pour tous les titres expirant entre le 16 mars et le 15 juin 2020, a permis de maintenir les droits à la protection universelle maladie des étrangers sur le point de se retrouver en situation irrégulière et d’éviter qu’ils ne basculent vers les soins urgents et l’AME en l’absence de titre de séjour valide.
 
@@ -2532,7 +2459,6 @@ Pour 2023, le montant prévisionnel des dépenses d’AME de droit commun est de
 Les soins urgents sont financés par une dotation forfaitaire dont le montant est reconduit en 2023 à hauteur de 70 M€.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Protection maladie Programme n° 183 83 -->
 
 ##### 3. Autres dispositifs AME : 1 M€
 
@@ -2570,7 +2496,6 @@ Ce Fonds est chargé d’assurer la réparation des préjudices subis par les vi
 Les indemnisations sont versées par le FIVA. Le dispositif d’indemnisation des victimes de l’amiante mis en place par le FIVA a adressé, depuis sa création, 275 505 offres d’indemnisation. Les dépenses d’indemnisation cumulées depuis 2002 atteignent un total de 6.7 Md€ (chiffres arrêtés au 31 décembre 2021).
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Protection maladie Programme n° 183 Justification au premier euro PLF 2023 -->
 
 ##### Ressources du FIVA
 
@@ -2616,7 +2541,6 @@ Le conseil d’administration a notamment pour rôle de définir la politique d�
 [^1]: [1] Les montants versés par l’État à ce titre varient en fonction du nombre de dossiers et du nombre d’actions subrogatoires, qui aboutissent en général au stade de la phase amiable, engagées par le FIVA envers les ministères concernés. En 2019, ces recettes ont représenté 5,9 M€ (dont 61 % versés par la fonction publique d’État).
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Protection maladie Programme n° 183 85 -->
 
 En 2022, avec un niveau de subvention maintenu par rapport à 2021 (220 M€ provenant de la branche AT-MP et 7,7 M€ de l’État), le total des recettes encaissées par le FIVA devrait demeurer stable, notamment en raison d’un niveau satisfaisant des ressources propres résultant des recours subrogatoires sur le fondement de la faute inexcusable de l’employeur (+3 %). Compte tenu des prévisions actualisées de dépenses et du résultat cumulé attendu fin 2022, le fonds de roulement (FDR) enregistrerait une baisse par rapport à l’exercice 2021, se stabilisant à 96,37 M€, soit un niveau de quatre mois de dépenses d’indemnisation.
 
@@ -2647,7 +2571,6 @@ De ces deux effets cumulés découle un exercice de prévision qui intègre une 
 Le taux de rejet observé en 2021 est de 17,1 %, soit à un niveau relativement proche de celui de 2020 (16,3 %). Il tend à augmenter en 2022 (20,7 % au premier semestre), hausse directement liée à celle des demandes supplémentaires, plus souvent rejetées en raison de l’absence des pièces nécessaires à leur instruction.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Protection maladie Programme n° 183 Justification au premier euro PLF 2023 -->
 
 Compte tenu des différents facteurs listés plus haut et des hypothèses associées, les dépenses d’indemnisation s’établiraient sur la base suivante :
 
@@ -2672,7 +2595,6 @@ Le montant total des charges de l’établissement est ainsi prévu à 332,60 M
 ##### MINISTRE CONCERNÉ : FRANÇOIS BRAUN, MINISTRE DE LA SANTÉ ET DE LA PRÉVENTION
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Compensation à la Sécurité sociale du coût des dons de vaccins à des pays tiers et reversement des recettes de la Facilité pour la Relance et la Résilience (FRR) européenne au titre du volet « Ségur investissement » du plan national de relance et de résilience (PNRR) PLF 2023 -->
 
 Programme n° 379 Présentation stratégique
 
@@ -2705,7 +2627,6 @@ De même, ces crédits FRR transférés à la Sécurité sociale participent au 
 Ce volet comprend quatre axes : l’infrastructure numérique de l’État dans le domaine de la santé ; l’amélioration de la sécurité et de l’interopérabilité des logiciels utilisés dans les secteurs public et privé  ; l’accompagnement des professionnels et le rattrapage numérique dans le secteur médico-social.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2023 Compensation à la Sécurité sociale du coût des dons de vaccins à des pays Résilience (FRR) européenne au titre du volet « Ségur investissement » du tiers et reversement des recettes de la Facilité pour la Relance et la plan national de relance et de résilience (PNRR) 89 -->
 
 Présentation stratégique Programme n° 379
 
@@ -2726,7 +2647,6 @@ Les recettes européennes étant versées aux États membres, la part de ces rec
 ##### INDICATEUR 2.1 : Nombre de places construites ou rénovées en établissement d’hébergement pour personnes âgées
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Compensation à la Sécurité sociale du coût des dons de vaccins à des pays tiers et reversement des recettes de la Facilité pour la Relance et la Résilience (FRR) européenne au titre du volet « Ségur investissement » du plan national de relance et de résilience (PNRR) PLF 2023 -->
 
 Programme n° 379 Objectifs et indicateurs de performance
 
@@ -2763,7 +2683,6 @@ Le soutien aux investissements courants (projets d’équipements pérennes dest
 L’indicateur retenu (nombre d’établissements soutenus) et les cibles sont cohérents avec ceux communiqués à la Commission européenne dans le cadre du PNRR 2021 (800 en 2023 et 1 000 en 2026), dont l’atteinte conditionne le versement des recettes par la Facilité pour la reprise et la résilience.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2023 Compensation à la Sécurité sociale du coût des dons de vaccins à des pays Résilience (FRR) européenne au titre du volet « Ségur investissement » du tiers et reversement des recettes de la Facilité pour la Relance et la plan national de relance et de résilience (PNRR) 91 -->
 
 Objectifs et indicateurs de performance Programme n° 379
 
@@ -2816,7 +2735,6 @@ L’indicateur retenu et les cibles sont cohérents avec ceux communiqués à la
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Compensation à la Sécurité sociale du coût des dons de vaccins à des pays tiers et reversement des recettes de la Facilité pour la Relance et la Résilience (FRR) européenne au titre du volet « Ségur investissement » du plan national de relance et de résilience (PNRR) PLF 2023 -->
 
 <!-- tableau id=p092-t114 pages=92 -->
 - **Titre** : Programme n° 379 Objectifs et indicateurs de performance
@@ -2839,7 +2757,6 @@ Le pilotage opérationnel du dispositif sera assuré par la Caisse nationale de 
 L’indicateur retenu et les cibles sont cohérents avec ceux communiqués à la Commission européenne dans le cadre du PNRR (36 000 à horizon 2026), dont l’atteinte conditionne le versement des recettes par la Facilité pour la reprise et la résilience.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2023 Compensation à la Sécurité sociale du coût des dons de vaccins à des pays Résilience (FRR) européenne au titre du volet « Ségur investissement » du tiers et reversement des recettes de la Facilité pour la Relance et la plan national de relance et de résilience (PNRR) 93 -->
 
 Présentation des crédits et des dépenses fiscales Programme n° 379
 
@@ -2870,7 +2787,6 @@ Présentation des crédits et des dépenses fiscales Programme n° 379
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Compensation à la Sécurité sociale du coût des dons de vaccins à des pays tiers et reversement des recettes de la Facilité pour la Relance et la Résilience (FRR) européenne au titre du volet « Ségur investissement » du plan national de relance et de résilience (PNRR) PLF 2023 -->
 
 Programme n° 379 Présentation des crédits et des dépenses fiscales
 
@@ -2898,7 +2814,6 @@ Programme n° 379 Présentation des crédits et des dépenses fiscales
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2023 Compensation à la Sécurité sociale du coût des dons de vaccins à des pays Résilience (FRR) européenne au titre du volet « Ségur investissement » du tiers et reversement des recettes de la Facilité pour la Relance et la plan national de relance et de résilience (PNRR) 95 -->
 
 Justification au premier euro Programme n° 379
 
@@ -2919,7 +2834,6 @@ Justification au premier euro Programme n° 379
 Les dépenses de transfert des recettes de la FRR vers la Sécurité sociale sont catégorisées en « dépenses de fonctionnement autres que celles de personnel », s’agissant d’un tuyau de financement particulier de l’Union Européenne vers la Sécurité sociale via le budget de l’État. Il s’agit cependant bien d’une dépense de transfert vers la sécurité sociale, dont l’objet final est de compenser des dépenses d’investissement en faveur du système de santé.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Compensation à la Sécurité sociale du coût des dons de vaccins à des pays tiers et reversement des recettes de la Facilité pour la Relance et la Résilience (FRR) européenne au titre du volet « Ségur investissement » du plan national de relance et de résilience (PNRR) PLF 2023 -->
 
 Programme n° 379 Justification au premier euro
 
@@ -2948,7 +2862,6 @@ Programme n° 379 Justification au premier euro
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2023 Compensation à la Sécurité sociale du coût des dons de vaccins à des pays Résilience (FRR) européenne au titre du volet « Ségur investissement » du tiers et reversement des recettes de la Facilité pour la Relance et la plan national de relance et de résilience (PNRR) 97 -->
 
 Justification au premier euro Programme n° 379
 
@@ -2987,7 +2900,6 @@ Cet effort financier, refinancé via la FRR et s’intégrant à l’effort glob
 La chronique de reversement des 6 Md€ sur la période 2021-2026 a fait l’objet d’une convention entre le ministre de l’Économie, des Finances et de la Souveraineté industrielle et numérique et le ministre de la Santé et de la Prévention. Cette convention suit la chronique de versement des contributions de la FRR telle que prévue par la décision d’exécution du Conseil ECOFIN du 13 juillet 2021.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Compensation à la Sécurité sociale du coût des dons de vaccins à des pays tiers et reversement des recettes de la Facilité pour la Relance et la Résilience (FRR) européenne au titre du volet « Ségur investissement » du plan national de relance et de résilience (PNRR) PLF 2023 -->
 
 Programme n° 379 Justification au premier euro
 

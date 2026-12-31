@@ -30,7 +30,6 @@ errata: []
 # 2016
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Médias, Livre et industries culturelles
 
@@ -43,7 +42,6 @@ errata: []
 ##### 0,2 % du budget général hors R & D
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ##### Nombre de dépenses fiscales : 10
 
@@ -60,7 +58,6 @@ errata: []
 - Cinémathèque française
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES 5 -->
 
 ## Synthèse
 
@@ -86,7 +83,6 @@ Recommandation n°1 : rapatrier les crédits dédiés au soutien du transport po
 Recommandation n°2 : poursuivre la diminution du report de charges des aides à la presse. Recommandation mise en œuvre.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 #### Les recommandations formulées au titre de la gestion 2016
 
@@ -99,7 +95,6 @@ Recommandation n°3 : classer les dépenses d’intervention du programme 334 pr
 Recommandation n°4 : supprimer les dépenses fiscales prévues par les articles 199 terdecies-0 C et 200 du CGI permettant une réduction d’impôt des particuliers pour souscription au capital des sociétés de presse et une réduction d’impôt des particuliers pour dons effectués en faveur des entreprises de presse.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES 7 -->
 
 ## Sommaire
 
@@ -122,7 +117,6 @@ Introduction ...................................................................
 ###### 4.1 Le suivi des recommandations formulées au titre de 2015... 35 4.2 Récapitulatif des recommandations formulées au titre de la gestion 2016 ......................................................................... 35
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ## Introduction
 
@@ -137,7 +131,6 @@ En 2016, pour la première fois depuis 2009, la mission ne comprend aucun crédi
 L’architecture de la mission est en cours de transformation. En 2017, elle sera constituée de deux programmes, le programme 180 devenu Presse et médias et le programme 334 Livre et industries culturelles.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES 9 -->
 
 # 1 L’EXÉCUTION DE LA DEPENSE
 
@@ -168,7 +161,6 @@ Cette diminution des crédits fait suite à trois exercices également en baisse
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ### 1.1 La programmation des crédits initiaux
 
@@ -195,7 +187,6 @@ La mission avait connu en 2014 une importante modification de son périmètre. E
 Ce choix a été maintenu en 2015 et en 2016, malgré une recommandation de la Cour dans la note d’exécution de 2014. En 2015, un montant avait encore été versé au dispositif sur le programme 180, correspondant à la mesure d’atténuation de la sortie du « moratoire postal » mis en place pour la presse d’information politique et générale (IPG). Cette mesure transitoire avait déjà fait l’objet d’un versement au titre de 2014 (avec versement du reliquat en 2015). Elle n’a pas été reconduite en 2016. Malgré la réitération de la recommandation, le dispositif est maintenu dans la LFI pour 2017.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES 1 -->
 
 Recommandation n°1 : rapatrier les crédits dédiés au soutien au transport postal de la presse dans la mission Médias, livre et industries culturelles (recommandation réitérée).
 
@@ -212,7 +203,6 @@ La budgétisation d’une partie importante des dépenses de la mission Médias,
 [^1]: 1 Ce nouveau dispositif a pour vocation de distribuer trois types d’aides : des bourses d’émergence, dont l’objet est de soutenir la conception, le lancement et le début du développement de nouvelles publications et de nouveaux services de presse en ligne ; des aides à des programmes d’incubation dédiés aux médias émergents et aux fournisseurs de solutions aux médias ; des aides à des programmes de recherche et de développement dédiés à l’innovation dans le secteur de la presse.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 S’agissant du programme 180 – Presse, la signature du contrat d’objectifs et de moyens avec l’Agence France Presse permet d’encadrer la budgétisation. Cependant, les difficultés de l’Agence ont amené l’État à augmenter la compensation des missions d’intérêt général (MIG) de 1,6 M€ en 2016. Le COM prévoyait un montant de 105,8 M€ pour 2016, en hausse de 0,8 M€ par rapport à 2015. La compensation des MIG augmente à nouveau de 3,4 M€ en LFI 2017 par rapport au montant effectivement versé en 2016 (soit +5 M€ par rapport au montant prévu en LFI 2016, et +4,6 M€ par rapport au montant prévu au COM pour 2017). La compensation des MIG par l’État est soumise à une clause de non-surcompensation, dans le respect du droit européen des aides d’État.
 
@@ -227,7 +217,6 @@ Une forte proportion de l’enveloppe budgétaire du programme est mobilisée po
 [^2]: 2 Le CNL est financé par deux taxes affectées.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES 1 -->
 
 Les trois-quarts des crédits du programme (206,8 M€ en AE et CP en LFI) sont destinés au financement de la Bibliothèque nationale de France (BnF). La rigidité de ces dépenses est encore augmentée du fait de la part des dépenses de personnel dans le budget exécuté de la BnF. Sur 218,5 M€ de dépenses, 134,7 M€ sont consacrés aux dépenses de personnel, soit 61,7 %.
 
@@ -246,7 +235,6 @@ Des échéanciers d’AE et de CP sont établis chaque année et présentés au 
 -les dépenses d’intervention effectuées dans le cadre de dispositifs pluriannuels d’aides. Le décalage entre les engagements et les paiements est dû principalement à la gestion du fonds stratégique pour le développement de la presse
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 (FSDP). Les subventions ne sont versées qu’à réception des factures, ce qui occasionne des délais ;
 
@@ -267,7 +255,6 @@ Pour le programme 180, l’avis favorable est assorti de plusieurs réserves con
 Cette difficulté avait déjà été soulignée en 2015. En 2016, elle était aggravée par l’apparition de plusieurs impasses, dues à des aléas de la gestion 2016 ou à des décisions politiques : la nécessité de venir en aide à l’AFP, l’extension des dispositifs d’aide à la presse d’information ou générale, le nouveau plan d’aide à la diffusion de la presse décidé en décembre 2015.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES 1 -->
 
 Enfin, comme en 2015, le CBCM signale le risque que représente la situation financière de Presstalis.
 
@@ -280,7 +267,6 @@ Source : DGMIC
 En 2016, 93 % des AE et 93,7 % des CP inscrits en LFI ont été consommés. Depuis 2013, cette consommation baisse chaque année et, en 2016, particulièrement, du fait de la disparition des crédits budgétaires de l’audiovisuel public qui étaient préservés des annulations et versés entièrement. En 2015, le taux de consommation était donc de 96,6 % des AE et 97, 6 % des CP prévues en LFI. Deux ans auparavant, la consommation était quasiment intégrale (98,7 % pour les AE et 99,6 % pour les CP en 2013).
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Rapportée aux seuls CP finalement disponibles, cette sous-consommation représente 19,8 M€, soit 3,6 % des crédits. Ce solde relève, pour la plus large part, du programme 180 Presse.  Il s’explique par des engagements tardifs et des paiements différés.
 
@@ -315,7 +301,6 @@ Solde 26,8 15 0,3 0,4 3,6 4,6 30,8 19,9 dont crédits bloqués (pour report)
 8 8 2,9 2,9 11 11
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES 1 -->
 
 <!-- tableau id=p017-t145 pages=17 -->
 |  |
@@ -345,7 +330,6 @@ En 2016, l’application de la réserve de précaution sur le programme 180, d�
 [^3]: 3 La faible proportion de crédits mis en réserve sur le programme 334 s’explique par le taux réduit de réserve appliqué à la part de titre 2 de la subvention pour charges de service public de la Bibliothèque nationale de France.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Le montant de la réserve de précaution a ensuite été successivement affecté par les mesures suivantes :
 
@@ -370,7 +354,6 @@ Les crédits du programme 334 ont fait l’objet d’une annulation d’un monta
 Les crédits du programme 334 ont fait l’objet d’une seconde annulation d’un montant de 3,7 M€ (décret du 3 octobre 2016). Après annulations, le montant de la réserve de précaution s’est élevé en octobre 2016 à 4,9 M€ en AE et à 5,7 M€ en CP.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES 1 -->
 
 Un dégel partiel est ensuite intervenu à hauteur de 4,9 M€ en AE et 2,7 M€ en CP (tamponné n° 71 du 25 novembre 2016).
 
@@ -391,7 +374,6 @@ Il est à noter que, comme en 2015, le programme 180 « Presse et médias » a �
 Recommandation n°2 : réduire le montant des reports des aides à la presse en organisant les réunions des commissions en tenant compte du cycle budgétaire.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 #### 1.2.3 Les opérations de fin de gestion et les décrets d’avance
 
@@ -414,7 +396,6 @@ Pour le programme 180, le principal aléa de gestion a été la dotation complé
 La sous-consommation de crédits s’explique en partie par les retards dans l’engagement et le paiement des aides à la presse. Ces retards entraînent des un report de charges sur l’année suivante. Elle s’explique également par une surbudgétisation que l’on peut estimer à une dizaine de millions d’euros en 2016. Selon la DGMIC, cette surbudgétisation pourrait disparaître en 2017 du fait de la hausse des taux d’aide du FDSP et de la disparition de dispositifs alternatifs d’aides à la presse (fonds Google/AIPG français). Cette inversion de tendance se ferait sentir dès le début de l’année 2017.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES 2 -->
 
 ##### Graphique n° 3 : Facteurs explicatifs de la consommation en M€
 
@@ -425,7 +406,6 @@ Source :DGMIC
 En comparaison de la loi de programmation des finances publiques, l’exécution 2016 fait apparaître que la norme de dépense a été tenue. Au format 2016, la norme est fixée à 550,6 M€ pour une exécution inférieure de 25 M€.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ##### Tableau n° 3 : Comparaison LPFP – exécution 2016
 
@@ -455,7 +435,6 @@ Les crédits budgétaires de la mission sont complétés par 337 M€ de dépens
 Le report de charge de la mission est présenté dans le tableau suivant. Il exclut les restes à payer liés au programme de réhabilitation du quadrilatère Richelieu (45,7 M€) et au programme de rénovation de la BPI (9 M€) couverts par des CP programmées dans l’échéancier de l’opération.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES 2 -->
 
 <!-- tableau id=p023-t194 pages=23 -->
 - **Titre** : Tableau n° 4 : restes à payer en fin d'exercice (en M€)
@@ -478,7 +457,6 @@ La limitation des restes à payer passe également, comme cela a été écrit au
 La soutenabilité à court et à moyen terme de la mission n’est pas en cause.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 # 2 LES GRANDES COMPOSANTES DE LA DEPENSE
 
@@ -501,7 +479,6 @@ Les autres dépenses de fonctionnement sont de l’ordre, comme en 2015, de 0,5 
 Les dépenses d’intervention s’élèvent en 2016 à 285,5 M€ alors que 313,8 M€ étaient prévus en LFI. Par rapport à 2015, les dépenses d’intervention ont principalement baissé du fait de la fin des crédits budgétaires dévolus à France Télévisions. Les aides à la presse ont aussi connu une baisse importante. S’agissant des dépenses de guichet, leur exécution passe de 101,9 M€ en 2015 à 88,4 M€ en 2016, soit 13,5 M€ en moins.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES 2 -->
 
 La dotation totale de l’Agence France Presse qui comprend à la fois les abonnements de l’État (dépenses de fonctionnement) et la compensation des missions d’intérêt général (MIG) (dépenses d’intervention) de l’Agence continue d’augmenter.
 
@@ -526,7 +503,6 @@ Pour les aides à la presse, la DGMIC constate trois dynamiques différentes :
 - une baisse, depuis le point haut atteint en 2009 après les États généraux de la presse écrite, pour l’aide au portage de la presse et les dispositifs de soutien à l’investissement : Fonds stratégique pour le développement de la presse (et les fonds qui l’ont précédé), aide à la modernisation des diffuseurs de presse. Néanmoins pour ce dernier dispositif, une hausse est constatée en 2017 suite à une décision gouvernementale de décembre 2015 mettant en place un nouveau plan de soutien public.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Pour le programme 334, les dépenses d’intervention représentent 47,2 M€ de dépenses exécutées en 2016 qui sont toutes comptabilisées comme des dépenses discrétionnaires. La NEB pour l’année 2015 avait souligné que le caractère discrétionnaire de dépenses prévues par la loi comme la rémunération des auteurs au titre du prêt de leurs œuvres en bibliothèque (9 M€) ou la prise en charge partielle du transport des livres à destination des COM pour maintenir le prix unique du livre outre-mer (6,2 M€) était discutable. La Cour maintient cette analyse et souhaite que ces dépenses soient qualifiées comme des dépenses de guichet.
 
@@ -545,7 +521,6 @@ Sur le programme 334, 9,9 M€ ont été payés en 2016 et 6 M€ sont prévus e
 Le chantier est divisé en deux phases. La première a été inaugurée en avril 2016. La deuxième phase a débuté. Le 9ème avenant faisait apparaître la répartition suivante entre les deux phases.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES 2 -->
 
 <!-- tableau id=p027-t193 pages=27 -->
 - **Titre** : Tableau n° 6 :  Restauration du quadrilatère Richelieu (en M€)
@@ -581,7 +556,6 @@ Pour la phase 1, il s'agit principalement
 Ces dépenses ont effectivement été financées par le budget de la BnF.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Pour la phase 2, il s’agit principalement
 
@@ -612,7 +586,6 @@ L’ensemble de ces opérateurs est rattaché au programme 334.
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES 2 -->
 
 Source : DGMIC
 
@@ -635,7 +608,6 @@ Ce montant de recettes élevé doit être mis en regard avec les 160 M€ de dé
 Sur ce point, la Cour rappelle les recommandations exprimées dans le rapport public thématique sur « les soutiens à la production cinématographique et audiovisuelle », publié en avril 2014, notamment celle qui demandait que soit maîtrisée l’évolution des taxes affectées au CNC, par l’élaboration d’une trajectoire de dépenses pluriannuelle fondée sur une évaluation des besoins. Si l’effort visant à la prévision pluriannuelle des dépenses a été menée, cela n’a pas conduit pour autant à une maîtrise des recettes.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ### 2.6 Les dépenses fiscales
 
@@ -664,7 +636,6 @@ Outre ces quatre dépenses fiscales, deux nouvelles sont apparues en 2015 :
 - la réduction d’impôt des particuliers pour souscription au capital des sociétés de presse (199 terdecies-0 C du CGI) a été introduite par la loi n° 2015-433 du 17 avril 2015 portant diverses dispositions tendant à la modernisation du secteur de la presse. Cette disposition est évaluée à moins de 0,5 M€ ;
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES 3 -->
 
 - la réduction d’impôt des particuliers pour dons effectués en faveur des entreprises de presse (« amendement Charb », article 200 du CGI) a également été introduite par la loi du 17 avril 2015, qui vient compléter l’article 200 du code général des impôts en ouvrant le bénéfice du régime fiscal du mécénat, institué par la loi du 1er août 2003, aux associations œuvrant pour le pluralisme de la presse.
 
@@ -681,7 +652,6 @@ Cinq dépenses fiscales sont rattachées au programme 334 pour un montant de 172
 - le crédit d'impôt pour dépenses de production d'œuvres cinématographiques évalué à 70 M€ contre 66 M€ en 2015. Cette augmentation constitue la marque d’un dispositif incitatif mis en place en 2014 qui porte à 30 % le taux du crédit d’impôt pour les œuvres cinématographiques dont le budget de production est inférieur à 4 millions d’euros. Ce dynamisme va être accentué en 2017 par une modification des conditions d’ouverture pour un coût de 50 M€.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 - le crédit d’impôt en faveur de la production phonographique. Ce dispositif a été prorogé jusqu’au 31 décembre 2018. Le dispositif a été renforcé à partir de 2014. Son coût augmente. Il était de 8,1 M€ en 2013, de 8,9 M€ en 2014, est prévu à 11 M€ pour 2016 et à 13 M€ en 2018. L’intérêt des entreprises est manifeste, à mesure peut-être que se fragilise le secteur. Selon la DGMIC, l’année 2016 montre toutefois des signes de reprises, grâce au développement des revenus liés au streaming, qui confirmerait ainsi la pertinence de la dépense fiscale dans la consolidation économique du secteur. Démonstration devra être faite en 2018 que ce crédit d’impôt a participé à l’évolution du secteur et non à son maintien artificiel.
 
@@ -698,7 +668,6 @@ En 2015, la Cour affirmait : « Cette fuite en avant - où de nouvelles bonifica
 Une dépense fiscale concerne enfin le programme 313 - Contribution à l’audiovisuel et à la diversité radiophonique pour un montant inférieur à 500 000 € : l’application d’une assiette réduite pour le calcul de la taxe sur la publicité diffusée par les chaînes de télévision, pour les éditeurs de services de télévision dont l’audience quotidienne réalisée en dehors de la France métropolitaine est supérieure à 90 % de leur audience totale.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 # 3 LA QUALITE DE LA GESTION
 
@@ -713,7 +682,6 @@ Comme les années précédentes, la démarche de performance n’appelle pas de 
 Il est en revanche peu probable que les indicateurs servent véritablement dans le pilotage budgétaire des politiques publiques concernées.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES 3 -->
 
 # 4 LES RECOMMANDATIONS DE LA COUR
 

@@ -32,7 +32,6 @@ errata: []
 ### OBSERVATIONS DÉFINITIVES
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 # Compte d’affectation spéciale Pensions
 
@@ -43,21 +42,18 @@ errata: []
 ##### Programme 743 – Pensions militaires d’invalidité et des victimes de guerre et autres pensions
 
 <!-- p. 3 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 3 -->
 
 ###### Graphique n° 1 : CAS Pensions – Recettes (en M€)
 
 ###### Graphique n° 2 : CAS Pensions – Dépenses (AE = CP, en M€)
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ###### Graphique n° 3 : CAS Pensions - Solde (en M€)
 
 ###### Graphique n° 4 : CAS Pensions - Solde cumulé (en M€)
 
 <!-- p. 5 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 5 -->
 
 # Synthèse
 
@@ -78,7 +74,6 @@ Les dépenses du CAS Pensions, qui se sont élevées à 60 394 M€, sont un peu
 Au total, les dépenses du CAS ont progressé à un rythme de 1,4 %, contre +0,9 % en 2020. Cette accélération traduit notamment, outre la hausse des dépenses de pensions, celle des dépenses de compensation inter-régimes.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Les recettes se sont élevées à 60 756 M€, contre 60 984 M€ prévues en LFI 2021, soit une sous-exécution de 0,4 % (- 228 M€). Cet écart est sensiblement égal à ceux constatés en 2020 et 2019. Le niveau des recettes en 2021 n’a été affecté ni par une modification du taux de contribution de l’État au CAS en cours d’année – à la différence des exercices 2009 et 2013 –, ni par des versements du budget général au CAS –, à la différence des exercices 2011 et 2012. Le travail de fiabilisation des prévisions du ministère des armées, mentionné dans la NEB pour l’exercice 2020, a conduit à réduire l’écart à la prévision sur les recettes de pensions de ce ministère, et mérite d’être poursuivi.
 
@@ -93,7 +88,6 @@ La surmortalité en 2020 et 2021, calculée en se fondant sur les statistiques d
 Par ailleurs, la faiblesse de l’inflation en 2020, en partie liée à la crise, a conduit à de moindres dépenses, par rapport à la situation tendancielle qui se serait produite sans la crise, de l’ordre de 250 M€. L’impact de la faible inflation sur l’exécution est néanmoins neutre, celle-ci ayant été correctement anticipée en LFI ; ainsi, la revalorisation des pensions s’est réalisée au taux prévu en LFI (+0,4 % au 1er janvier 2021). En outre, le redressement de l’inflation depuis courant 2021 devrait progressivement neutraliser l’effet d’économies par rapport au tendanciel d’avant-crise (revalorisation des pensions de +1,1 % au 1er janvier 2022).
 
 <!-- p. 7 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 7 -->
 
 La crise sanitaire n’a pas eu d’effets mesurables sur les recettes du compte en 2021. Comme déjà en 2020, les employeurs des fonctionnaires de l’État ont maintenu la rémunération de leurs agents ; les autres effets en recettes liés à la crise sanitaire (surmortalité parmi les agents, reports de recrutement), pouvant s’accompagner de moindres cotisations, ne sont pas évalués.
 
@@ -112,7 +106,6 @@ Le CAS Pensions ne présente pas de problème de soutenabilité à court terme. 
 À la fin de l’exercice 2021, le solde créditeur cumulé du CAS, représentatif des résultats du compte depuis sa création en 2006, s’élève à
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 9,5 Md€, représentant 1,9 mois de prestations, niveau jamais atteint auparavant. Il convient de noter que ce solde ne correspond pas à une réelle immobilisation de trésorerie. En effet, les recettes du CAS Pensions ne constituent pas une ressource nette pour l’État mais plutôt un transfert du budget des ministères vers le CAS. Ce mouvement se traduit par une écriture comptable, mais ne donne pas lieu à un transfert effectif de fonds : s’agissant d’une opération interne au budget de l’État, tout est effectué sur un même compte (compte unique du Trésor).
 
@@ -121,14 +114,12 @@ Le ministère chargé du budget privilégie le maintien à un niveau élevé des
 Il serait pertinent de compléter la documentation budgétaire par des projections sur la dynamique du CAS Pensions à moyen terme, à un horizon d’au moins trois ans. Ces projections pourraient être accompagnées du détail des hypothèses sur les principaux paramètres sous-jacents (démographie, transferts inter-régimes, choix de gestion des ministères, taux de contribution) et d’une explication de leur sensibilité aux aléas. Prenant place entre les prévisions annuelles et les projections de long terme publiées aujourd’hui, ces projections de moyen terme apporteraient un éclairage utile pour apprécier l’équilibre des programmes du CAS Pensions dans le contexte de la loi de programmation des finances publiques.
 
 <!-- p. 9 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 9 -->
 
 # RECOMMANDATION
 
 \1. Faire figurer dans les documents budgétaires les projections d’évolution du solde annuel et cumulé du CAS Pensions à un horizon d’au moins trois ans et détailler les hypothèses sous-jacentes, s’agissant des dépenses, des recettes et des facteurs explicatifs (recommandation réitérée), (direction du budget).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ## Sommaire
 
@@ -148,7 +139,6 @@ Il serait pertinent de compléter la documentation budgétaire par des projectio
 <!-- /sommaire -->
 
 <!-- p. 11 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 11 -->
 
 # Introduction
 
@@ -165,7 +155,6 @@ La section 2, correspondant au programme 742 – Ouvriers des établissements in
 [^1]: 1 Ces pensions concernent les seuls fonctionnaires titulaires. Les agents non titulaires relèvent pour leur retraite de base du régime général de la sécurité sociale et de l’IRCANTEC pour leur retraite complémentaire.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 La section 3, correspondant au programme 743 – Pensions militaires d’invalidité et des victimes de guerre et autres pensions, comprend les opérations relatives aux pensions militaires d’invalidité et des victimes de guerre, ainsi que diverses prestations au titre d’engagements historiques et de la reconnaissance de la Nation en application du code des pensions militaires d’invalidité et des victimes de guerre (CPMIVG). Les recettes proviennent pour leur quasi-totalité de subventions du budget général, notamment le programme 169 - Reconnaissance et réparations en faveur du monde combattant2 de la mission Anciens combattants, mémoire et liens avec la Nation. Le programme est placé sous la responsabilité du directeur du service des retraites de l’État (SRE) de la direction générale des finances publiques (DGFiP). Les crédits ouverts pour ce programme en LFI pour 2021 s’élèvent à 1 544 M€ (AE=CP), soit 2,6 % de l’ensemble de ceux du CAS Pensions.
 
@@ -178,7 +167,6 @@ La nomenclature des recettes du compte d’affectation spéciale Pensions n’a 
 [^2]: 2 Action 01 : administration de la dette viagère.
 
 <!-- p. 13 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 13 -->
 
 # Chapitre I
 
@@ -204,7 +192,6 @@ La nomenclature des recettes du compte d’affectation spéciale Pensions n’a 
 L’exécution 2021 du CAS Pensions s’est soldée par un excédent de 362 M€ alors que la prévision initiale s’établissait à 759 M€, soit un écart négatif de -397 M€. D’une part, les dépenses ont été plus élevées que prévu (+169 M€), principalement sous l’effet des dépenses de transfert inter-régimes, qui se sont exécutées 208 M€ au-dessus de la LFI3. D’autre part, les recettes ont été moindres que prévu (-228 M€), sous l’effet de contributions employeurs de l’État et de cotisations salariales pour les personnels civils moindres qu’anticipé, en particulier dans les ministères 3 Ce montant inclut les transferts de compensation démographique (+204 M€ pour les civils, +35 M€ pour les militaires), les versements à la CNRACL (+36 M€) et les effets des affiliations rétroactives (+3 M€ pour les civils, -68 M€ pour les militaires).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 dont les effectifs de cotisants sont les plus importants (éducation nationale, intérieur, justice et armées).
 
@@ -215,7 +202,6 @@ Les dépenses du CAS Pensions sont en hausse de 1,4 % en 2021 par rapport à 202
 [^4]: 4 D’après les montants de dépenses de personnels indiqués dans les PLF pour 2022, 2021 et 2020
 
 <!-- p. 15 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 15 -->
 
 ###### Graphique n° 5 : Dépenses et recettes du CAS Pensions 2011-2021 (en M€)
 
@@ -260,7 +246,6 @@ Il n’a pas été constaté de pertes de recettes de cotisations et contributio
 La baisse des cotisations des employeurs et des salariés en 2021 ne peut pas être directement imputable à la crise de la Covid-19 : elle résulte de plusieurs facteurs (volume de recrutement, partage entre titulaires et contractuels, niveaux de salaires), dont certains ont pu être influencés par la situation sanitaire (surmortalité des agents, reports de recrutements), dans des proportions qu’il est difficile d’apprécier isolément d’autres causes.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ##### 2 - Les effets de la crise sur les dépenses
 
@@ -273,7 +258,6 @@ En comparant les décès constatés à ceux qui auraient été eu lieu si l’ac
 Source : DGFiP, Service des retraites de l’État, base des affiliés. Champ : Affiliés au régime de la fonction publique d’État.
 
 <!-- p. 17 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 17 -->
 
 En outre, la surmortalité constatée en 2020 affecte les pensions payées en 2021. Sur l’ensemble de l’année 2020, la surmortalité des affiliés est estimée à +4 300 personnes (+8,5 %), et en tenant compte des réversions, la surmortalité en 2020 atteint +5 900 personnes (+8 %).
 
@@ -286,7 +270,6 @@ Les conséquences des effets démographiques de la crise sur l’exécution budg
 De manière plus indirecte, à ces effets démographiques, s’ajoute celui d’une inflation plus faible, indirectement imputable à la crise, sur les pensions. Celles-ci ont été revalorisées de 0,4 % au 1er janvier 2021 (les pensions d’invalidité ont été revalorisées de 0,1 % au 1er avril 2021), induisant une dépense d’environ 210 M€ pour les pensions civiles et militaires. L’économie réalisée par rapport à une situation où l’inflation aurait été dans la moyenne des années avant-crise, soit 0,9 %, peut être estimée, par une règle de trois, autour de 250 M€ sur l’année 2021. Le redressement de l’inflation courant 2021 a conduit à une revalorisation de 1,1 % au 1er janvier 2022, et devrait réduire en 2022 l’économie réalisée par rapport à la tendance d’avant-crise. L’effet de l’inflation sur l’exécution budgétaire 2021 serait neutre, dans la mesure où la revalorisation de +0,4 % était anticipée dans la LFI.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ##### 3 - Les effets de la crise sur les transferts de compensation démographique
 
@@ -303,7 +286,6 @@ En 2021, le solde des transferts de compensation démographique inter-régimes d
 Les recettes se répartissent entre les contributions des employeurs, les cotisations salariales (qui comprennent les retenues pour pension sur traitements d’activité et certaines indemnités), des versements de la Caisse nationale de retraites des agents des collectivités locales (CNRACL) et d’autres recettes telles que la validation des services auxiliaires ou les retenues pour pension au titre du rachat des années d’études. Les contributions employeurs et les cotisations salariales représentent 98,7 % de la prévision de recettes de la section 1 en LFI pour 2021. Leur programmation repose essentiellement sur les taux retenus et l’évaluation des assiettes contributives.
 
 <!-- p. 19 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 19 -->
 
 a) Les taux de contributions employeurs et les cotisations salariales
 
@@ -314,7 +296,6 @@ Le taux de la retenue pour pensions (cotisation salariale) est stabilisé depuis
 [^5]: 5 L’assiette contributive correspond à la partie de la masse salariale des agents publics dite « indiciée ». Elle comprend les traitements et soldes, les bonifications indiciaires, ainsi que certaines indemnités prises en compte pour le calcul de la pension de retraite, telles que les indemnités de sujétion spéciale de police ou de gendarmerie, l’indemnité mensuelle de technicité versée aux agents relevant des administrations et juridictions financières, etc. 6 Dont les corps de fonctionnaires ont été mis, par ailleurs, en extinction. 7 Article 11 du décret n° 2014-1531 du 17 décembre 2014 relatif au taux des cotisations d’allocations familiales et d’assurance vieillesse de divers régimes de sécurité sociale.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ###### Graphique n° 7 : Taux de cotisations salariales des fonctionnaires de l’État et des salariés du secteur privé
 
@@ -351,7 +332,6 @@ Les recettes de la section 1 ont été inférieures de 222 M€ aux prévisions 
 L’écart des recettes (-222 M€) à la LFI pour 2021 traduit des différences marquées entre prévision et exécution pour plusieurs postes :
 
 <!-- p. 21 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 21 -->
 
 - Les cotisations salariales et contributions patronales civiles (hors collectivités et établissements publics) sont inférieures de 367 M€ aux prévisions. Des écarts récurrents sont constatés entre la prévision et l’exécution pour les recettes du CAS Pensions. Ils proviennent de l’évolution des assiettes de cotisations sous-jacentes aux contributions employeurs. Celles-ci dépendent des modalités de réalisation par les ministères employeurs de leur schéma d’emploi : leurs choix de gestion déterminent la répartition entre titulaires et contractuels et entre catégories A, B et C. En 2021, l’écart à la prévision s’est creusé pour les contributions employeurs civiles de l’État (-191,5 M€, contre -29,0 M€ en 2020) en raison d’une inflexion plus importante qu’anticipée des assiettes, conduisant avec d’autres facteurs8 à une baisse des contributions employeurs.
 
@@ -360,7 +340,6 @@ L’écart des recettes (-222 M€) à la LFI pour 2021 traduit des différences
 [^8]: 8 L’écart constaté entre les prévisions et l’exécution des recettes de contributions employeurs civils ne correspond pas exactement à l’écart constaté entre les prévisions et l’exécution des assiettes de cotisations salariales, en raison d’une erreur d’imputation en LFI 2021, du coût prévisionnel de l'exonération de cotisations salariales sur les heures supplémentaires (cf. explications données dans le RAP 2020 dans la partie « Equilibre du compte et recettes » page 24 et dans le PAP 2022, partie « Equilibre du compte et évaluation des recettes », page 20). Ces effets, liés à l’erreur d’imputation des exonérations d’heures supplémentaires, n’affectent pas le solde global mais seulement la répartition salariés/employeurs. 9 Loi n° 2018-771 du 5 septembre 2018 « pour la liberté de choisir son avenir professionnel » 10 Décret n° 2021-1210 du 20 septembre 2021 modifiant le décret modifiant le décret n° 2007-3 du 1er janvier 2007 portant les modalités de détermination et de versement de la contribution employeur libératoire au titre des fonctionnaires de La Poste
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 <!-- tableau id=p022-t200 pages=22 -->
 - **Titre** : Tableau n° 2 :  Recettes de la section 1
@@ -395,7 +374,6 @@ L’écart des recettes (-222 M€) à la LFI pour 2021 traduit des différences
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 23 -->
 
 <!-- tableau id=p023-t206 pages=23 -->
 - **Titre** : Tableau n° 3 :  Taux de contribution employeur appliqués à Orange S.A. et à la Poste
@@ -419,7 +397,6 @@ Il convient de noter que le niveau des recettes de la section 1 n’a été alt�
 [^11]: 11 Voir les notes d’analyse de l’exécution budgétaire du CAS Pensions pour les exercices 2011 et 2012.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 #### B - Les recettes de la section 2 « Ouvriers des établissements industriels de l’État »
 
@@ -449,7 +426,6 @@ Outre les cotisations et contributions sociales, la principale recette de la sec
 [^12]: 12 Le taux employeur suit depuis le 1er janvier 2012 (décret n° 2011-2079 du 30 décembre 2011) une évolution identique à celle du taux de cotisations employeur d’un salarié non cadre du secteur privé (cotisation employeur vieillesse au régime général, part patronale de la cotisation ARRCO et taux employeur AGFF), qui est fixé à 16,30 % à compter de 2017.
 
 <!-- p. 25 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 25 -->
 
 La subvention de l’État au FSPOEIE, prévue à 1 449 M€ en LFI 2021, est rendue nécessaire par le fort déséquilibre démographique du régime (0,22 cotisant pour un pensionné en 2020, ce chiffre étant en baisse depuis plusieurs années13). Cette subvention est financée par neuf programmes du budget général et par le budget annexe Contrôle et exploitation aérien (BACEA), la répartition étant opérée au prorata des effectifs des pensionnés de chaque programme. Le montant retenu pour 2021 est inférieur de 1,3 % à celui de la LFI 2020 (1 469 M€).
 
@@ -466,7 +442,6 @@ Cet écart s’explique principalement par une moindre compensation généralis�
 [^13]: 13 Annexe Jaune Pensions du PLF 2022
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 <!-- tableau id=p026-t191 pages=26 -->
 - **Titre** : Tableau n° 5 : L’exécution des recettes de la section 2
@@ -486,7 +461,6 @@ Cet écart s’explique principalement par une moindre compensation généralis�
 En revanche, les cotisations salariales et contributions patronales ont été légèrement supérieures à la prévision (+1,6 M€). Dans le détail, les cotisations patronales affichent un montant supérieur de 2,7 M€ par rapport aux prévisions (260,7 M€ en exécution contre 258 M€ en LFI), en raison d’un effet de base sur le nombre de cotisants à fin 2020 (452 cotisants de plus au 31/12/2020 par rapport à la prévision sous-jacente au PLF 2021), à quoi s’ajoutent des recrutements plus nombreux que prévus d’ouvriers d’État par le ministère des armées (46 recrutements supplémentaires selon des données disponibles début 2022), et à l’inverse des départs en retraite légèrement plus nombreux qu’anticipés (+68 liquidations supplémentaires). Les cotisations salariales s’établissent -1,1 M€ en retrait de la prévision (80,9 M€ en exécution contre 82 M€ en LFI), en raison de l’application de l’exonération de cotisations sur les heures supplémentaires effectuées par certains agents publics (décret n° 2019-133 du 25 février 2019) ; celle-ci a concerné 8 618 ouvriers de l’État en 2021 pour un montant de 1,8 M€.
 
 <!-- p. 27 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 27 -->
 
 #### C - Les recettes de la section 3 « Pensions militaires d'invalidité et des victimes de guerre et autres pensions »
 
@@ -516,7 +490,6 @@ La prévision de recettes de la section 3 résulte directement de la prévision 
 Pour 2021, les recettes prévues en LFI s’élevaient à 1 543,5 M€, soit une réduction de 4,7 % par rapport à la LFI 2020. Les prévisions de recettes reflètent ainsi la tendance à la baisse des dépenses du programme 743, d’environ une centaine de millions d’euros par an, du fait de la diminution tendancielle du nombre de bénéficiaires.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ##### 2 - L’exécution des recettes de la section 3
 
@@ -544,7 +517,6 @@ En exécution, les recettes de la section 3 (1549,6 M€) ont été supérieures
 Les recettes visant à financer les dépenses de la section 3 sont versées après des appels de fonds adressés aux ministères. Ces versements du budget général sont ajustés en cours d’année en fonction des dépenses constatées.
 
 <!-- p. 29 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 29 -->
 
 ## III - La programmation et l’exécution des dépenses
 
@@ -567,7 +539,6 @@ Les pensions d’invalidité, mentionnées aux articles L. 27 à L. 30 ter, L. 3
 La LFI pour 2021 prévoyait 54 800 entrées en paiement pour les pensions de droits directs parmi les fonctionnaires civils, en hausse de 2,4 % par rapport à l’estimation disponible pour 2020 au moment de la LFI. S’agissant des pensions militaires, la LFI pour 2021 prévoyait 12 000 départs en retraite, soit 4 % de moins que le nombre estimé pour 2020 en LFI 2021. Au total, en incluant également les entrées en pensions de droits dérivés, notamment les pensions de réversion14, les entrées en pensions étaient prévues à 76 400 pour les pensions civiles et 20 000 pour les pensions militaires en 2021.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Compte tenu de la prévision du nombre de sorties du régime (58 700 parmi les civils et 18 500 parmi les militaires), les effectifs de retraités devaient progresser faiblement sur l’exercice 2021 (+19 200 soit moins un peu moins de 0,8 % des 2,5 M de pensionnaires civils et militaires).
 
@@ -600,7 +571,6 @@ Avec 55 933 M€ de dépenses, le programme 741 a connu une sur-exécution de 19
 [^14]: 14 Le CPCMR prévoit également des pensions d’orphelins.
 
 <!-- p. 31 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 31 -->
 
 Cette sur-exécution s’explique principalement par des dépenses inter-régimes plus fortes que prévu (+208 M€). Celles-ci s’élèvent en exécution au total à 1 095 M€, soit +307 M€ ou +39 % par rapport à l’exécuté pour 2020 :
 
@@ -617,7 +587,6 @@ Dans le détail, cependant, les dépenses de pensions civiles ont été supérie
 [^15]: 15 Voir rapport de la Cour des comptes sur les rémunérations des militaires
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 <!-- tableau id=p032-t208 pages=32 -->
 - **Titre** : Tableau n° 9 : Entrées et sorties de pensions civiles en 2020 et 2021, en écart à la LFI 2021
@@ -644,7 +613,6 @@ Source : Cour des comptes d’après données du SRE
 À l’inverse, les dépenses de pensions militaires ont été inférieures de 29 M€ aux prévisions. Les sorties de pensions ont été plus nombreuses que prévu (+1300 sur 2020 et 2021 en exécution par rapport à la LFI 2021), dans le contexte pandémique, et les entrées en pension ont également surpris à la baisse (-500 en exécution par rapport à la LFI 2021). Par ailleurs, le montant moyen de pension militaire est en léger retrait de la prévision (-0,2 %).
 
 <!-- p. 33 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 33 -->
 
 <!-- tableau id=p033-t207 pages=33 -->
 - **Titre** : Tableau n° 10 :  Entrées et sorties de pensions militaires en 2020 et 2021, en écart à la LFI 2021
@@ -681,7 +649,6 @@ S’agissant du montant moyen des pensions en stock, le rythme d’augmentation 
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ##### 1 - La programmation des dépenses du programme 742
 
@@ -716,7 +683,6 @@ Les autres dépenses du programme sont principalement constituées de :
 - l’action 4, dépenses de gestion administrative du FSPOEIE facturées par la CDC ; les dépenses prévues s’élevaient à 6,1 M€ selon une prévision réalisée par la CDC.
 
 <!-- p. 35 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 35 -->
 
 ##### 2 - Les dépenses exécutées sur le programme 742
 
@@ -731,7 +697,6 @@ S’agissant du reste des dépenses, on constate une sous-exécution de 0,2 M€
 [^16]: 16 Selon les documents budgétaires, la rémunération de la CDC au titre de sa gestion correspond à la valorisation des moyens humains et matériels (y compris investissements informatiques) mis en œuvre pendant l’année de référence (présentation en droits constatés). Elle ne tient pas compte de l’ensemble des impacts du projet gouvernemental sur les parcours professionnels, carrières et rémunérations dans la fonction publique.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 #### C - Les dépenses du programme 743 – Pensions militaires d’invalidité et des victimes de guerre et autres pensions
 
@@ -763,7 +728,6 @@ L’action 1 « Reconnaissance de la Nation » recouvre essentiellement la retra
 [^17]: 17 14,42 € au 1er janvier 2017, puis 14,45 € au 1er avril 2017 (arrêté du 5 novembre 2018), soit une pension brute annuelle de 751,40 € non imposable.
 
 <!-- p. 37 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 37 -->
 
 L’action 2 « Réparation » regroupe les pensions prévues par le code des pensions militaires d’invalidité et victimes de la guerre. La pension militaire d’invalidité (PMI) est égale au produit d’un indice et de la valeur du point d’indice de PMI, l’indice pris en compte dépendant du pourcentage d’invalidité et du grade détenu par le militaire lors de sa radiation des contrôles.
 
@@ -784,7 +748,6 @@ Au regard du plafond de dépenses prévu en loi de finances initiale pour ses tr
 Par rapport aux crédits disponibles, les crédits non consommés s’élèvent donc à 1,21 Md€ fin 2021. Ce montant est proche de la moyenne des reports des cinq années précédentes (et un peu inférieur au montant reporté de 2020 sur 2021). Ces crédits devraient être reportés en totalité en 2022.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 <!-- tableau id=p038-t203 pages=38 -->
 - **Titre** : Tableau n° 13 :  Crédits disponibles et crédits consommés en 2021 (CP, Md€)
@@ -808,7 +771,6 @@ S’agissant de l’obligation prévue par l’article 21 de la LOLF selon laque
 Source : direction du budget
 
 <!-- p. 39 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 39 -->
 
 Le solde excédentaire cumulé au 31/12/2020 résulte d’une succession d’exercices excédentaires depuis 2013. Le solde cumulé atteint un excédent de 9,5 Md€ fin 2021.
 
@@ -845,7 +807,6 @@ D’après le projet annuel de performance (PAP) 2022 du CAS Pensions, « Le sol
 Toutefois, la direction du budget prévoit que les dépenses du CAS Pensions devraient excéder les recettes à partir de 2023 (la croissance tendancielle des premières étant plus rapide), ce qui ferait diminuer le niveau du solde cumulé. À terme, ce dernier devrait revenir vers un niveau minimum d'environ 1 Md€ compte tenu de l’augmentation attendue du nombre de départs à la retraite dans les prochaines années, après la fin de la montée en charge des réformes de 2003 et 2010. Aussi, la direction du budget n’est pas favorable à une baisse des taux de contribution employeurs. Le maintien des taux à leur niveau actuel a ainsi pour but de sécuriser l’équilibre du compte et d’éviter les variations de taux au cours du temps. Le maintien des taux à un niveau relativement élevé contribue également à inciter les ministères employeurs à contenir la progression des dépenses de personnel.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 #### B - La soutenabilité à moyen et long terme : des projections non détaillées
 
@@ -858,7 +819,6 @@ En réponse à la recommandation réitérée de la Cour, la direction du budget 
 D’autre part, la direction du budget rappelle que le solde cumulé du CAS Pensions ne fait pas l’objet d’une surveillance étroite, du moment qu’il est suffisant pour faire face à une éventuelle dégradation de l’équilibre du compte en cours d’année, pour assurer le respect de l’article 21-II de la
 
 <!-- p. 41 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 41 -->
 
 LOLF. Il s’agit d’un indicateur technique qui ne mesure pas une réserve de trésorerie immobilisée. En outre, le solde annuel du CAS Pension ne permet pas de mesurer l’équilibre financier des régimes de retraites qu’il retrace, mais seulement l’équilibre comptable entre les dépenses et les recettes, qui sont pour une large part calibrées de façon à assurer cet équilibre.
 
@@ -875,7 +835,6 @@ Les pensions de la fonction publique d’État constituent des engagements au se
 [^18]: 18 La direction du budget a transmis à la Cour à ce sujet la réponse à la question n°37 du questionnaire parlementaire de Mme la députée S. VERMEILLET annexé au projet de loi de finances pour 2022.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 <!-- tableau id=p042-t208 pages=42 -->
 - **Titre** : Tableau n° 14 : Montant des engagements en fonction du taux d’actualisation retenu
@@ -895,7 +854,6 @@ La présentation des engagements de retraite relatifs aux fonctionnaires de l’
 Le besoin de financement cumulé du régime des pensions des fonctionnaires d’État civils et militaires à l’horizon 2070 s’élève à 88,3 Md€, sous l’hypothèse d’un taux d’actualisation de -1,23 %. Ce besoin de financement résulte principalement des engagements au titre des fonctionnaires de La Poste, qui y contribue pour 153,9 Md€ ; en effet le besoin de financement actualisé pour le champ des fonctionnaires civils et militaires de l’État, en intégrant Orange mais en excluant la Poste, est négatif (ce qui traduit une situation excédentaire) de -65,6 Md€.
 
 <!-- p. 43 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 43 -->
 
 ###### Graphique n° 12 : Besoin de financement actualisé, en fonction de l’horizon de calcul, du régime des fonctionnaires civils et militaires de l’État (dont Orange et La Poste)
 
@@ -904,7 +862,6 @@ Source : Paragraphe 25.1.2 de l’annexe au Compte général de l’État (CGE) 
 Cette évaluation du besoin de financement actualisé pour les pensions civiles et militaires de l’État repose sur l’hypothèse d’un maintien des taux de contribution employeurs à 74,28 % pour les agents civils et 126,07 % pour les militaires (taux inchangés depuis 2013, et maintenus constants sur toute la durée de la projection), ainsi que de la montée en charge des réformes des retraites. Or, ces taux de contribution employeurs peuvent être révisés à tout moment, du moment que le CAS Pensions respecte l’obligation d’équilibre imposée par l’article 21-II de la loi organique relative aux lois de finances (LOLF).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Par ailleurs, le calcul fait pour le régime des ouvriers des établissements industriels de l’État fait apparaître un besoin de financement actualisé de 47 Md€ à l’horizon 2070, soit 33 % du total fonction publique et ouvriers d’État. Le niveau élevé du besoin de financement actualisé pour les pensions ouvriers d’État traduit notamment le faible ratio de cotisant par pensionné (voir supra) et l’importance de la subvention d’équilibre de l’État dans le financement de ces pensions (78 % en exécution 2021).
 
@@ -928,12 +885,10 @@ En définitive, il serait pertinent de compléter la documentation budgétaire p
 En conséquence, la Cour reconduit sa recommandation.
 
 <!-- p. 45 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 45 -->
 
 ##### Recommandation n° 1 : (direction du budget) Faire figurer dans les documents budgétaires les projections d’évolution du solde annuel et cumulé du CAS Pensions à un horizon d’au moins trois ans et détailler les hypothèses sous-jacentes, s’agissant des dépenses, des recettes et des facteurs explicatifs (recommandation réitérée).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 # Chapitre II
 
@@ -954,7 +909,6 @@ Par rapport à l’exercice 2020, peu de changements sont à noter sur le volet 
 Le premier indicateur d’efficience du programme 741 - Pensions civiles et militaires de retraite et allocations temporaires d’invalidité-porte sur le coût de gestion d’un ressortissant (retraité ou actif affilié) du régime des pensions civiles et militaires de retraite : il distingue le coût imputable aux services de la DGFiP (service des retraites de l’État, centres de gestion des retraites) et, depuis le PLF 2015, le coût global intégrant en outre les dépenses des ministères employeurs.
 
 <!-- p. 47 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 47 -->
 
 Le coût de gestion des pensions civiles et militaires de retraite est en hausse, de manière temporaire. Cette hausse est liée à la prise en compte, à compter du PAP 2019, de la part annuelle des effectifs et des coûts salariaux des agents du service des retraites de l’Éducation nationale mis à la disposition du SRE sur la période 2016-2020 dans le périmètre des dépenses complètes du SRE. Cela correspond au surcroît de charge lié à la reprise par le SRE de la relation usagers dans les nouveaux processus de gestion des pensions, conduisant à une augmentation temporaire du premier sous-indicateur. Le coût par ressortissant a ainsi augmenté en 2021 pour le SRE, s’établissant à 19,11 €, contre 18,54 € en 2020.
 
@@ -976,7 +930,6 @@ Ce transfert avait été recommandé par la Cour dans son rapport public annuel 
 [^19]: 19 Le Conseil de modernisation des politiques publiques du 12 décembre 2007 avait décidé que la suppression progressive des services ministériels devait intervenir en 2010-2011.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Le 1er décembre 2020 a marqué la fin de ce transfert au SRE, tous les ministères ayant intégré le mode en demande directe des pensions. Les 32 employeurs ayant transféré ces processus au SRE se recentrent sur des missions RH en lien avec les processus retraite : alimentation des comptes, radiation des cadres, renseignement des derniers éléments de carrière.
 
@@ -993,7 +946,6 @@ Le service des retraites de l’État (SRE) a achevé en 2020, comme programmé,
 La transformation du régime s’est appuyée sur la mise en œuvre d’une base des comptes individuels retraite (CIR) regroupant l’ensemble des carrières et alimentée au fil de l’eau par les employeurs, la centralisation de la gestion des retraites et de la relation usagers pour le conseil retraite au SRE et le maintien de la gestion des carrières chez les employeurs.
 
 <!-- p. 49 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 49 -->
 
 Les employeurs (ministères, administrations et établissements),
 
@@ -1008,7 +960,6 @@ Le SRE s’affirme en pôle métier de gestion des retraites et de conseil retra
 Le deuxième indicateur du programme 741 mesurant l’efficience de la gestion, intitulé « Coût de gestion des pensions civiles et militaires de retraite pour 100 € de pensions versés », a été introduit dans le PLF 2015. Il rapporte le coût global de gestion des pensions civiles et militaires de retraite au montant des pensions, pour le SRE seul (premier sous-indicateur) et en incluant les coûts pour les ministères employeurs (second sous-indicateur).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 <!-- tableau id=p050-t203 pages=50 -->
 - **Titre** : Tableau n° 17 : Coût de gestion d’un ressortissant du régime des pensions civiles et militaire de retraite pour 100 € de pensions versées
@@ -1028,7 +979,6 @@ La lecture de cet indicateur montre une diminution tendancielle sur les dernièr
 Le troisième indicateur rapporte, à la dépense prévue, l’écart en valeur absolue entre la prévision de dépenses de pensions inscrite au PLF et la dépense constatée. Il est décliné en trois sous-indicateurs : un sous-indicateur global ; un sous-indicateur hors effet de la revalorisation des pensions ; et un sous-indicateur hors effet de la revalorisation des pensions et des changements de comportements de départs à la retraite par rapport à la prévision.
 
 <!-- p. 51 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 51 -->
 
 Comme en 2020, les prévisions de dépenses en LFI ont été moins bien évaluées en 2021 qu’avant-crise. Au regard des indicateurs, la fiabilité des prévisions semblait s’améliorer entre 2018 et 2019, à l’exception du dernier indicateur (écart hors effet de revalorisation et des changements de comportement de départ). La détérioration en 2020 et 2021 provient essentiellement de la crise, du fait de la surmortalité observée et des changements temporaires de comportement de départ. Néanmoins, les dernières prévisions se situent dans la cible à atteindre.
 
@@ -1049,7 +999,6 @@ Comme en 2020, les prévisions de dépenses en LFI ont été moins bien évalué
 Deux indicateurs du programme 742 – Ouvriers des établissements industriels de l’État - présentent un fort parallélisme avec ceux du programme 741 examinés supra (« dépense de gestion pour 100 € de pension » et « dépenses de pensions des ouvriers des établissements industriels de l’État : écart entre la prévision et l’exécution »).
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 Deux autres indicateurs sont plus spécifiques à ce programme (« coût du processus de contrôle d’une liquidation » et « taux de récupération des indus trop-versés »).
 
@@ -1064,7 +1013,6 @@ Le coût global du processus de contrôle des liquidations (1,355 M€) est en r
 En conséquence, le coût unitaire de contrôle des liquidations est bien supérieur à la prévision initiale. Il s’établit à 368 € en 2021, un niveau supérieur à la prévision (332 €) et en augmentation de 33 % par rapport à 2019, en raison des éléments évoqués supra.
 
 <!-- p. 53 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 53 -->
 
 <!-- tableau id=p053-t192 pages=53 -->
 - **Titre** : Tableau n° 19 : Indicateurs 1 et 2 du programme 742
@@ -1088,7 +1036,6 @@ L’harmonisation des indicateurs de coût de gestion entre les programme 741 et
 Par ailleurs, la gestion du programme 742 devrait progressivement bénéficier de la mutualisation des systèmes d’information entre la Caisse des dépôts et de service des retraites de l’État. Le 1er décembre 2020 le service des retraites de l’État (SRE) de la DGFiP et la Caisse des Dépôts et Consignations (CDC) ont signé une convention de coopération d’une durée initiale de 4 ans. Cette coopération vise à mutualiser leurs outils de liquidation et de paiement des retraites, avec en perspective l’amélioration du service rendu aux agents et employeurs publics (la CDC gérant quatre 20 Cour des comptes, Les pensions de retraite des fonctionnaires, rapport public thématique, octobre 2016.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 des cinq régimes de retraites publics). Cette coopération a été initiée avec le développement du service de demande de réversion unique disponible en ligne en juillet 2020.21
 
@@ -1115,7 +1062,6 @@ Le troisième objectif du programme 742 consiste à optimiser la prévision de d
 [^21]: 21 https://www.icdc.caissedesdepots.fr/actualit%C3%A9s/mutualisation-des-si-drssre-signature-de-la-convention-de-partenariat
 
 <!-- p. 55 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 55 -->
 
 <!-- tableau id=p055-t214 pages=55 -->
 - **Titre** : Tableau n° 21 : Écart entre la prévision et l’exécution des dépenses, programme 742
@@ -1130,14 +1076,12 @@ Le troisième objectif du programme 742 consiste à optimiser la prévision de d
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 # Annexes
 
 Annexe n° 1 : : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB ........................57 Annexe n° 2 : : Suivi des recommandations formulées au titre de l’exécution budgétaire 2020 ...........................................................................58
 
 <!-- p. 57 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 57 -->
 
 ### Annexe n° 1 : : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 

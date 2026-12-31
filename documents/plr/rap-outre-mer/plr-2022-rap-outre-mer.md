@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -131,7 +130,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Outre-mer
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Outre-mer Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -158,7 +156,6 @@ Les moyens du programme 123 ont été consommés à hauteur de 98 %, mobilisés
 Les moyens de la loi de finances initiale ont par ailleurs été abondés par la loi de finances rectificative du 16 août 2022, qui a permis de mobiliser 19 M€ supplémentaires au profit des territoires ultramarins, pour des aides alimentaires. L’intégralité de ces crédits a été utilisée.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Outre-mer Mission 9 -->
 
 <!-- tableau id=p009-t149 pages=9 lignes=AE|CP -->
 - **Titre** : CONTRIBUTION AU PLAN FRANCE RELANCE
@@ -201,7 +198,6 @@ A titre d’illustration, voici le premier bilan produit par le SMA : en termes
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Outre-mer Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 ##### OBJECTIF 2 : Lutter contre l'exclusion du marché du travail des publics les plus éloignés de l'emploi par des actions de formation professionnelle adaptées (P138)
 
@@ -231,7 +227,6 @@ A titre d’illustration, voici le premier bilan produit par le SMA : en termes
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Outre-mer Mission 11 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -265,7 +260,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Outre-mer Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -303,7 +297,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Outre-mer Mission 13 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -355,7 +348,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 138 : Emploi outre-mer
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Emploi outre-mer Programme n° 138 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -382,7 +374,6 @@ S’agissant de LADOM, le processus de rapprochement avec Pôle emploi (prévu 
 Sur le programme 138 dédié à l’emploi outre-mer, ce sont au total 2 Md€ qui auront été mobilisés en 2022 au profit des territoires ultramarins (2.047 M€ en AE et 2.046 M€ en CP).
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2022 Bilan stratégique Emploi outre-mer Programme n° 138 17 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -397,7 +388,6 @@ Sur le programme 138 dédié à l’emploi outre-mer, ce sont au total 2 Md€ 
 ##### INDICATEUR 2.2 : Taux d'insertion professionnelle des jeunes ayant bénéficié d'une mesure de formation professionnelle en mobilité, 6 mois après la sortie de la mesure
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Emploi outre-mer Programme n° 138 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -438,7 +428,6 @@ Si l’indicateur = 0 : le taux de croissance de l’emploi salarié dans les e
 Si l’indicateur est < 0 : le taux de croissance de l’emploi salarié dans les entreprises d’outre-mer exonérées de cotisations sociales au titre d’une année est inférieur au taux de croissance global de l’emploi salarié outre-mer ou au taux de croissance de l’emploi salarié des entreprises analogues de métropole.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Emploi outre-mer Programme n° 138 19 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -485,7 +474,6 @@ L’insertion se concrétise par l’obtention d’un contrat de travail (CDD d�
 Source des données : Logiciel d’administration et de gestion outre-mer nouvelle génération (LAGON). (source interne)
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Emploi outre-mer Programme n° 138 Objectifs et indicateurs de performance PLR 2022 -->
 
 Ces résultats sont recueillis par l’état-major du SMA grâce à LAGON, système d’information métier de référence déployé dans les unités du SMA. Les données sont saisies par les régiments responsables de l’archivage des pièces justificatives. Chaque unité du SMA (sept au total) répond de manière obligatoire aux échéances fixées (soit 100 %). Si les conditions d’insertion du volontaire ne sont pas connues, alors celui-ci est comptabilisé comme non inséré par le SMA.
 
@@ -535,7 +523,6 @@ Sont comptabilisés dans le public « Jeunes », les bénéficiaires de 16 à 
 L’insertion professionnelle des femmes est calculée pour l’ensemble des bénéficiaires féminines, de 16 à 25 ans inclus.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Emploi outre-mer Programme n° 138 21 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -572,7 +559,6 @@ Deux facteurs concomitants ont permis ce résultat :
 - un ciblage accru des actions de formation sur les métiers en tension au regard des besoins en compétences et en qualifications des entreprises. L’Agence a en effet porté une attention particulière à ce critère de prescription en 2022, conformément aux engagements pris dans le cadre du Contrat d’objectifs et de performance 2021-2023.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Emploi outre-mer Programme n° 138 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -619,7 +605,6 @@ Deux facteurs concomitants ont permis ce résultat :
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Emploi outre-mer Programme n° 138 23 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -658,7 +643,6 @@ Deux facteurs concomitants ont permis ce résultat :
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Emploi outre-mer Programme n° 138 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p024-t222 pages=24 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -701,7 +685,6 @@ Deux facteurs concomitants ont permis ce résultat :
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Emploi outre-mer Programme n° 138 25 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -743,7 +726,6 @@ Deux facteurs concomitants ont permis ce résultat :
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Emploi outre-mer Programme n° 138 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p026-t136 pages=26 -->
 - **Titre** : ARRÊTÉS DE RÉPARTITION POUR MESURES GÉNÉRALES
@@ -792,7 +774,6 @@ Deux facteurs concomitants ont permis ce résultat :
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Emploi outre-mer Programme n° 138 27 -->
 
 <!-- tableau id=p027-t136 pages=27 -->
 - **Titre** : DÉCRETS DE VIREMENT
@@ -822,7 +803,6 @@ Deux facteurs concomitants ont permis ce résultat :
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Emploi outre-mer Programme n° 138 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -853,7 +833,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Emploi outre-mer Programme n° 138 29 -->
 
 ###### Non applicabilité provisoire de la TVA en Guyane et à Mayotte (710105)
 
@@ -876,7 +855,6 @@ L’article 4 de la loi n° 2009-594 du 27 mai 2009 pour le développement éco
 Au regard de l’existence de divers dispositifs « zonés » entraînant une perte de lisibilité de l’ensemble de ces dispositifs et un risque d’insécurité juridique pour les opérateurs économiques des DOM, les assises de l’outre-mer ont permis d’aboutir à une réforme des dispositifs fiscaux « zonés » pour ces entreprises. Aussi, l’article 19 de la loi n° 2018-1317 du 28 décembre 2018 de finances pour 2019 a proposé la suppression de deux dispositifs (dispositifs des « zones de revitalisation rurale » et des « zones franches urbaines – territoires entrepreneur ») à destination des entreprises des DOM et la création d’un dispositif unique de « Zones franches d’activité nouvelle génération » (ZFANG) applicable aux entreprises établies dans les DOM.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Emploi outre-mer Programme n° 138 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -925,7 +903,6 @@ L’amendement finance les premières dépenses à prévoir pour cette nouvelle 
 -49 nouveaux emplois à partir du second semestre, pour un coût de masse salariale de 1  542 098 € (dont 454 740 € de contribution au financement du CAS pensions). Cette création de 49 emplois s’est également traduite par un amendement visant à relever le plafond d’autorisation d’emplois du ministère chargé des outre-mer de 25 ETPT ;
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Emploi outre-mer Programme n° 138 31 -->
 
 -5 412 000 € en autorisation d’engagement et 4 019 687 € en crédits de paiement, afin de financer une structure d’accueil de bureaux d’hébergement et de soutien, la réalisation des prérequis d’infrastructure (plateformes, voiries, réseaux) et la mise en place de la production d’énergie électrique et de production d’eau potable.
 
@@ -960,7 +937,6 @@ Le décret n° 2022-512 du 7 avril 2022 annule 37 601 649 € de crédits en
 Le décret n° 2022-935 du 27 juin 2022 a ouvert 6 000 000 € d’AE pour le programme 138 dans le cadre d’un transfert au SMA en provenance du l’action 08 du P123.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Emploi outre-mer Programme n° 138 Justification au premier euro PLR 2022 -->
 
 ##### 4/ Arrêtés de répartition
 
@@ -999,7 +975,6 @@ Sur le programme 138, les rattachements se sont élevés au 31 décembre 2022 à
 - Attribution de produit n° 2-3-00617 (recettes provenant de prestations diverses effectuées par le SMA) : 385 074 €.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Emploi outre-mer Programme n° 138 33 -->
 
 <!-- tableau id=p033-t136 pages=33 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -1065,7 +1040,6 @@ Le reliquat de la réserve de précaution, soit 64,3 M€ d’AE et 63,9 M€ 
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Emploi outre-mer Programme n° 138 Justification au premier euro PLR 2022 -->
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -1097,7 +1071,6 @@ Le reliquat de la réserve de précaution, soit 64,3 M€ d’AE et 63,9 M€ 
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Emploi outre-mer Programme n° 138 35 -->
 
 Le personnel du SMA est rémunéré par plusieurs Systèmes d’information (SI) différents :
 
@@ -1138,7 +1111,6 @@ L’amendement relatif à la création de la compagnie de Hao en Polynésie fran
 Le personnel civil est mis en place par le ministère des armées, en fonction des postes rendus disponibles à la suite de mutations (réalisées sur demande des intéressés dans la majorité des cas). En 2022, les départs en retraite ont concerné 1 personnel administratif.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Emploi outre-mer Programme n° 138 Justification au premier euro PLR 2022 -->
 
 Les militaires sont affectés outre-mer pour une durée de 2 à 3 ans. Il n’y a pas de départ à la retraite pour cette catégorie de personnel durant leur mission. La prévision de +80 cadres en 2022 s’est traduite par un schéma d’emplois de +59 ETP en raison des difficultés des directions des ressources humaines des armées et services interarmées à honorer certains postes sous tensions (médecins, infirmiers par exemples). Par ailleurs, treize postes qui devaient être créés au 1er juillet 2022 pour des militaires ont été civilianisés pour un recrutement de personnels civils au 1 er janvier 2023.
 
@@ -1176,7 +1148,6 @@ Les emplois de l’administration centrale correspondent aux postes de l’état
 La colonne « corrections techniques » prend en compte l’ajustement sur les ETPT de la modulation des mois d’entrée, rendue nécessaire du fait de la précision de l’outil Tango.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Emploi outre-mer Programme n° 138 37 -->
 
 <!-- tableau id=p037-t136 pages=37 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -1223,7 +1194,6 @@ Le pilotage et la politique des compétences RH sont, quant à eux, effectués p
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Emploi outre-mer Programme n° 138 Justification au premier euro PLR 2022 -->
 
 Cet indicateur permet de singulariser la gestion et l’administration des ressources humaines directement effectuées en régie par le SMA (engagés volontaires et volontaires du SMA) de celles partiellement et indirectement partagées avec le ministère des armées (cadres militaires et personnel civil).
 
@@ -1258,7 +1228,6 @@ Le montant versé au titre des prestations sociales est étroitement lié à la 
 Aucun crédit destiné à l’allocation d’aide au retour à l’emploi (ARE) n’est consommé sur ce programme car elle est portée par le programme 212.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Emploi outre-mer Programme n° 138 39 -->
 
 <!-- tableau id=p039-t175 pages=39 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -1306,7 +1275,6 @@ Les mesures générales (1,3 M€) comprennent l’impact de la variation du po
 S’agissant du GVT, le personnel militaire qui constitue l’essentiel de l’encadrement du SMA est affecté pour 2 ou 3 ans. Le taux de progression de sa masse salariale est donc peu élevé. Le GVT positif a généré une variation de masse salariale de 0,45 M€ qui représente 0,37 % de la masse salariale exécutée, hors CAS Pensions.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Emploi outre-mer Programme n° 138 Justification au premier euro PLR 2022 -->
 
 Compte tenu de la faiblesse du flux d’entrées-sorties du personnel civil, de l’important mouvement de l’encadrement militaire remplacé par du personnel de grade et d’ancienneté équivalents et du type de rémunération des volontaires, le GVT négatif est nul.
 
@@ -1339,7 +1307,6 @@ Le personnel du SMA ne servant que deux ou trois ans sur son poste, les coûts d
 L’évolution des coûts résulte non seulement des mesures catégorielles mises en œuvre en 2022, principalement dans le cadre de la nouvelle politique de rémunération des militaires, des situations familiales des personnels, mais également de la variation du point fonction publique (+3,5 % au 1er juillet 2022).
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Emploi outre-mer Programme n° 138 41 -->
 
 <!-- tableau id=p041-t161 pages=41 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -1374,7 +1341,6 @@ Enfin, la revalorisation de la solde des volontaires a généré un surcoût de 
 Le programme 138 ne supporte pas l’action sociale du SMA. Celle-ci est portée par le programme 212 « Soutien à la politique de défense » de la mission « Défense ».
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Emploi outre-mer Programme n° 138 Justification au premier euro PLR 2022 -->
 
 ##### COÛTS SYNTHÉTIQUES
 
@@ -1383,7 +1349,6 @@ Le programme 138 ne supporte pas l’action sociale du SMA. Celle-ci est portée
 Le commandement du SMA en administration centrale, intégré au sein des locaux de la DGOM, est entièrement soutenu par le ministère chargé des outre-mer. Les items inscrits dans la colonne « services déconcentrés » correspondent aux dépenses effectuées au profit des régiments du SMA.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Emploi outre-mer Programme n° 138 43 -->
 
 ### Dépenses pluriannuelles
 
@@ -1402,7 +1367,6 @@ Le commandement du SMA en administration centrale, intégré au sein des locaux 
 Seul le territoire de Wallis-et-Futuna a contractualisé une partie de ces crédits dans le cadre du contrat de convergence et de transformation sur le programme 138. Cette contractualisation concerne des actions de formation.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Emploi outre-mer Programme n° 138 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p044-t164 pages=44 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1436,7 +1400,6 @@ Seul le territoire de Wallis-et-Futuna a contractualisé une partie de ces créd
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Emploi outre-mer Programme n° 138 45 -->
 
 La majorité des dépenses du programme 138 « Emploi outre-mer » s’exécute sur l’année en cours. Par exception, quelques dépenses du dispositif ont généré des restes à payer.
 
@@ -1451,7 +1414,6 @@ L’évaluation des engagements non couverts par des paiements au 31 décembre 2
 - les subventions d’investissement au profit des entreprises ultramarines.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Emploi outre-mer Programme n° 138 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -1487,7 +1449,6 @@ Le dispositif de compensation des organismes sociaux représente en 2022 92  % 
 La dotation initiale de 1 478,04 M€ allouée au dispositif d’exonérations de cotisations a dû être abondée en fin de gestion pour répondre à l’évolution des hypothèses de dépenses établies par les caisses de sécurité sociale. Afin d’honorer les versements de fin de gestion, des redéploiements ont été opérés au sein du programme et des crédits supplémentaires ont été ouverts en loi de finances rectificatives de décembre 2022 pour un montant de 236,72 M€ en AE et 241,66 M€ en CP.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Emploi outre-mer Programme n° 138 47 -->
 
 Ces évolutions tiennent compte :
 
@@ -1535,7 +1496,6 @@ Outre le règlement de l’intégralité des besoins pour 2022, 18,41 M€ ont 
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Emploi outre-mer Programme n° 138 Justification au premier euro PLR 2022 -->
 
 L’exécution 2022 en AE de l’action 2 comprend des engagements réalisés sur l’année à hauteur de 297,47  M€ et des retraits d’engagements à hauteur de 0,66 M€ qui réduisent d’autant l’exécution issue de chorus.
 
@@ -1579,7 +1539,6 @@ La sous réalisation de ces objectifs est en lien direct avec la baisse conjonct
 Une partie importante des crédits de fonctionnement vient du rattachement de fonds de concours (près de 40 %).
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Emploi outre-mer Programme n° 138 49 -->
 
 Ces dépenses ont permis de financer la formation professionnelle de 5525 bénéficiaires et le fonctionnement courant de huit formations administratives.
 
@@ -1622,7 +1581,6 @@ Ces dépenses sont stables par rapport à 2022.
 Il s’agit des dépenses de première dotation et de renouvellement de l’ameublement (acquisition de nouvelles collections pour l’ameublement des chambres collectives et des salles de formation des stagiaires). Ces dépenses sont en augmentation avec la création de nouvelles compagnies et le renfort d’effectifs pour Mayotte et Hao.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Emploi outre-mer Programme n° 138 Justification au premier euro PLR 2022 -->
 
 ##### Les dépenses de fonctionnement courant et de soutien général :
 
@@ -1665,7 +1623,6 @@ Les consommations mentionnées ci-dessus correspondent aux engagements et paieme
 Dans un projet d’infrastructure, l’engagement du marché d’architecte suit la validation du programme généralement dans un délai d’un an et ceux des travaux dans un délai de 1 à 2 ans. Cette spécificité des projets de travaux concomitamment à plusieurs projets majeurs du SMA explique ainsi la consommation pluriannuelle future d’une masse importante d’AENE mises en places en 2022 et avant.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Emploi outre-mer Programme n° 138 51 -->
 
 Depuis le premier Schéma directeur immobilier (SDI) du SMA validé en 2019, pour marquer la stabilisation du SMA au format SMA 6000, de nouveaux projets d’implantations sont en cours de définition :
 
@@ -1700,7 +1657,6 @@ Ces crédits ont principalement été engagés pour la maintenance lourde des b�
 Pour ces dépenses, les AE ont été engagées à hauteur de 7,35 M€ et les CP ont été consommés à hauteur de 6,28 M€. Elles ont financé la mesure « permis pour tous », des matériels (module d’hébergement, conteneurs frigorifiques), des véhicules et engins relatifs pour la création d’une compagnie à Mayotte et à Hao. Il s’agissait aussi de poursuivre l’équipement des pôles de formation des régiments ainsi que le renouvellement réglementaire du parc automobile (129 véhicules et engins achetés au total).
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Emploi outre-mer Programme n° 138 Justification au premier euro PLR 2022 -->
 
 Une partie de la dépense (2,81 M€ en AE et 1,89 M€) est également consacrée au SI de suivi de formation LAGON.
 
@@ -1737,7 +1693,6 @@ Cette tendance recouvre toutefois des situations très contrastées en fonction 
 Par ailleurs, il convient de souligner que l’année 2022 a été caractérisée par l’opérationnalisation des dispositions issues de l’accord cadre LADOM / Pôle emploi signé le 14 septembre 2021. Il prévoit en particulier le transfert à Pôle emploi, à compter du 1er janvier 2022, de l’achat des formations relevant de la mesure « Mobilité Formation Emploi » du PMFP et des rémunérations des stagiaires de la formation professionnelle associées à ces actions. Depuis le 1 er janvier 2022, ce transfert est effectif. Ce nouveau modèle d’achat de formation implique pour 2022 et 2023 une prescription partagée entre LADOM et Pôle emploi et a requis de mettre en place de nouveaux processus de travail entre les deux établissements. Les demandeurs d’emploi ultramarins ayant un projet de formation professionnelle ne pouvant se réaliser qu’en mobilité ont désormais accès aux actions de formation conventionnées par Pôle emploi ainsi qu’aux aides individuelles à la formation de Pôle emploi.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Emploi outre-mer Programme n° 138 53 -->
 
 De plus, l’accès à Ouiform pour les équipes de LADOM situées dans les outre-mer permet également d’effectuer des positionnements sur des actions financées par les conseils régionaux de France hexagonale (programme «  PRFP Métropole »).
 
@@ -1756,7 +1711,6 @@ Le ministère chargé des outre-mer apporte un soutien financier à plusieurs co
 - une participation de 0,1 M€ en AE=CP auprès de l’Agence nationale de lutte contre l’illettrisme (ANLCI), dans le cadre de la convention de partenariat, afin notamment de permettre à ce groupement d’intérêt public de mener des études d’impact d’insertion professionnelle, financer le réseau des correspondants régionaux et contribuer à faire cesser l’illettrisme ;
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Emploi outre-mer Programme n° 138 Justification au premier euro PLR 2022 -->
 
 - la signature d’une convention triennale 2022-2024 fixant la participation de l’État et les modalités de financement pour l’expertise et l’appui à la formation, fournis par l’Agence nationale pour la formation des apprentis (AFPA) en Nouvelle-Calédonie.
 
@@ -1803,7 +1757,6 @@ Le montant total du financement pour 2022 s’est élevé à 0,31 M€ en AE et
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Emploi outre-mer Programme n° 138 55 -->
 
 L’accompagnement des jeunes constitue une des priorités de l’État en Nouvelle-Calédonie. En effet, 40  % des demandeurs d’emploi ont moins de 30 ans selon l’Institut de développement des compétences de la Nouvelle-Calédonie. 600 jeunes quittent le dispositif de formation initiale sans qualification et diplôme chaque année. Ces dispositifs d’insertion participent ainsi au rééquilibrage social, économique du territoire et à la lutte contre la délinquance. Ils sont également l’occasion de présenter aux jeunes, les autres dispositifs auxquels ils peuvent prétendre tels que le service civique et le SMA. Enfin, ces renforts constituent un réel appui aux municipalités dans la mise en œuvre de leurs missions.
 
@@ -1830,7 +1783,6 @@ La dotation 2022 a permis d’accueillir 101 stagiaires, pour un total de 302 mo
 La dotation 2022 a permis d’accueillir 97 stagiaires, pour un total de 302 mois CDL (contre 393 mois en 2021). Le nombre de stagiaires a diminué par rapport à 2021. La durée moyenne de chaque chantier a été de 3,1 mois (3,2 mois en 2021).
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Emploi outre-mer Programme n° 138 Justification au premier euro PLR 2022 -->
 
 - Programme Master Business Administration (MBA) : 0,1 M€ en AE=CP
 
@@ -1875,7 +1827,6 @@ Le dispositif bénéficie d’une enveloppe contractualisée de l’État de 1,0
 Le SITAS a consommé 0,19 M€ en AE et 0,19 M€ en CP au 31 décembre 2022.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Emploi outre-mer Programme n° 138 57 -->
 
 - Insertion emploi Com CDEV : 0,06 M€ en AE et 0,03 M€ en CP
 
@@ -1915,7 +1866,6 @@ On observe une quasi parité dans l’attribution des contrats : 123 CDL mascul
 Les CDL jeunes positionnés en priorité dans les associations et les communes ont fait l’objet d’une sélection État-Pays. Le Haut-Commissariat et le SEFI travaillent en partenariat pour proposer aux CDL jeunes une offre de formation adaptée à leur situation familiale et géographique.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Emploi outre-mer Programme n° 138 Justification au premier euro PLR 2022 -->
 
 L’année 2022 a également été marquée par la revalorisation du SMIC intervenue à deux reprises, tout d’abord au 1 er mai 2022, puis au 1er octobre 2022, ce qui a nécessité d’adapter les prévisions financières de la dotation CDL aux évolutions du SMIG horaire.
 
@@ -1953,7 +1903,6 @@ L’exécution 2022 en AE de l’action 3 comprend des engagements réalisés su
 L’action recouvre les dépenses courantes des trois entités du ministère chargé des outre-mer : le cabinet du ministre délégué chargé des outre-mer, la Délégation interministérielle à l’égalité des chances des Français d’outre-mer et la visibilité des outre-mer (DIECFOMVI) et la Direction générale des outre-mer (DGOM). L’exécution consiste, pour l’essentiel, en dépenses de fournitures et matériels de bureau, déplacements, documentation, frais de communication et de représentation.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Emploi outre-mer Programme n° 138 59 -->
 
 ##### DÉPENSES D’INVESTISSEMENT
 
@@ -1989,7 +1938,6 @@ Par ailleurs des dépenses imputées sur l’action 1 mais relevant bien du disp
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Emploi outre-mer Programme n° 138 Justification au premier euro PLR 2022 -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -2028,7 +1976,6 @@ En effet, les subventions versées en 2022 bénéficient toujours majoritairemen
 En mai 2022, le contexte économique a conduit à une hausse significative des prix ainsi administrés. Dans les Antilles et en Guyane, une solution a été trouvée en liaison avec la SARA, qui a proposé de modérer la hausse des carburants en compensant par une hausse plus importante du kérosène, dont le prix n’est pas réglementé. À La Réunion et à
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Emploi outre-mer Programme n° 138 61 -->
 
 Mayotte, cette solution n’étant pas opérante, la Première ministre a décidé, à titre exceptionnel, par arbitrage en date du 31 mai 2022, de contenir la hausse prévue du supercarburant en compensant le manque à gagner pour les fournisseurs concernés, par une aide financière de l’État, apportée par les crédits du ministère chargé des outre-mer.
 
@@ -2057,7 +2004,6 @@ Il s’agit d’un prêt sans garantie, d’un montant unitaire compris entre 10
 Le « PDOM transmission » vise à répondre à l’enjeu décisif que va constituer la transmission d’entreprises dans les prochaines années. En effet, le vieillissement des dirigeants d’entreprise dans les outre-mer, plus avancé qu’en métropole, constitue un risque de perte de vitalité des PME et d’altération du potentiel de croissance territorial. Il s’agit, de maintenir la pérennité des PME, qui jouent un rôle essentiel dans le développement économique autonome des outre-mer, où les grandes entreprises sont peu présentes pour des raisons de taille critique.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Emploi outre-mer Programme n° 138 Justification au premier euro PLR 2022 -->
 
 ##### Le développement de l’innovation et de l’investissement : 2 M€ en AE=CP
 
@@ -2100,7 +2046,6 @@ La principale dépense concerne le soutien au micro-crédits.
 Avec un tissu économique principalement constitué de très petites entreprises, l’accès au crédit dans le cadre de projets professionnels constitue un vecteur d’insertion professionnelle particulièrement adapté.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Emploi outre-mer Programme n° 138 63 -->
 
 À ce titre, l’accompagnement par des acteurs spécialisés (aide au montage de projet, financement et suivi post création, conseils) contribue de manière décisive à l’insertion sociale et professionnelle. C’est dans ce cadre qu’intervient le financement par le ministère chargé des outre-mer de partenariats avec les acteurs du microcrédit et de l’économie sociale et solidaire (ESS) : l’Association pour le droit à l’initiative économique (Adie), France Active, Initiative outre-mer et, depuis 2022, la confédération générale des sociétés coopératives et participative (CG SCOP).
 
@@ -2137,7 +2082,6 @@ Le montant de la participation s’est chiffré à 0,1 M€ en AE et 0,18 M€
 Des travaux prospectifs sont également en cours concernant la Polynésie française, où sa présence est conditionnée à la possible ratification prochaine du droit coopératif par l’Assemblée de la Polynésie française.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Emploi outre-mer Programme n° 138 Justification au premier euro PLR 2022 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2173,7 +2117,6 @@ Le programme 138 « Emploi outre-mer » vise à soutenir la politique de l’e
 - Campus France et l’AFPA ont bénéficié de financements au titre des actions de formation financées sur l’action n° 2 « Aide à l’insertion et à la qualification professionnelle ».
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Emploi outre-mer Programme n° 138 65 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -2209,7 +2152,6 @@ Le programme 138 « Emploi outre-mer » vise à soutenir la politique de l’e
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Emploi outre-mer Programme n° 138 Opérateurs PLR 2022 -->
 
 ## Opérateurs
 
@@ -2236,7 +2178,6 @@ Aux Martiniquais, Guadeloupéens, Saint-Martinois, Saint-Barthéleméens, Guyana
 Concernant le champ de la formation, d’autres partenariats sont porteurs de solutions pour les ultramarins comme celui avec le SMA (83 mesures), l’IFCASS (160 mesures), ou via les conventions entre LADOM et le conseil départemental de Mayotte et les régions de Martinique et de Guadeloupe. Des actions spécifiques viennent par ailleurs compléter ces partenariats comme le programme Cadres d’avenir Mayotte (LADOM est chargée de la délivrance des aides financières associées au programme) ou les mobilités prises en charge sur les formations en alternance et les stages professionnels.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2022 Opérateurs Emploi outre-mer Programme n° 138 67 -->
 
 ##### Les services soutien
 
@@ -2257,7 +2198,6 @@ LADOM en 2022 a également fait l’inventaire de ses outils de traitement de do
 L’année 2022, marquée par la première année de transition dans l’offre de service proposée par LADOM, au regard du partenariat entre LADOM et Pôle Emploi, a permis d’aboutir à la définition d’un nouveau cadre de gestion du FSE dont la principale caractéristique est la simplification. Cette simplification sera progressivement déclinée dans les mois à venir et verra pleinement ses effets dans la gestion du FSE par LADOM dans les prochaines années. A ce titre, les équipes « métiers » de LADOM, des outre-mer à l’Hexagone, ont largement été mises à contribution afin que LADOM optimise les montants de subventions FSE à percevoir. Le maintien d’une rigueur dans la qualité des réponses de LADOM aux contrôles FSE doit être assuré pour 2023 puisque 20 M€ sont encore en attente de notification.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Emploi outre-mer Programme n° 138 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p068-t175 pages=68 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -2303,7 +2243,6 @@ Avertissement Le compte financier de l’opérateur a été certifié par un com
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2022 Opérateurs Emploi outre-mer Programme n° 138 69 -->
 
 <!-- tableau id=p069-t141 pages=69 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -2352,7 +2291,6 @@ La trésorerie de LADOM est passée de 30,53 M€ au 31/12/2021 à 17,44 M€ 
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Emploi outre-mer Programme n° 138 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p070-t130 pages=70 -->
 - **Unité** : (en milliers d'euros)
@@ -2414,7 +2352,6 @@ La trésorerie de LADOM est passée de 30,53 M€ au 31/12/2021 à 17,44 M€ 
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2022 Opérateurs Emploi outre-mer Programme n° 138 71 -->
 
 <!-- tableau id=p071-t127 pages=71 -->
 - **Unité** : (en milliers d'euros)
@@ -2467,7 +2404,6 @@ Le plafond d’autorisation des emplois (PAE) de l’opérateur est respecté av
 # PROGRAMME 123 : Conditions de vie outre-mer
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Conditions de vie outre-mer Programme n° 123 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -2494,7 +2430,6 @@ Enfin, les moyens supplémentaires destinés à l’aide alimentaire, ouverts pa
 La réserve gouvernementale du programme a été mobilisée en totalité en fin d’exercice, afin de répondre aux besoins supplémentaires découlant de l’aide apportée à la collectivité territoriale de Guyane (versement d’une aide de 40 M€, supérieure de 20 M€ aux crédits prévus en loi de finances initiale), de la prise en charge de la réforme de la fonction publique territoriale à Wallis-et-Futuna (4,6 M€) et d’une première aide apportée à la Guadeloupe, pour répondre aux besoins urgents provoqués par les conséquences de la tempête tropicale Fiona (10 M€).
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2022 Bilan stratégique Conditions de vie outre-mer Programme n° 123 75 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -2507,7 +2442,6 @@ La réserve gouvernementale du programme a été mobilisée en totalité en fin 
 ##### INDICATEUR 2.1 : Taux de réalisation des projets d'investissement du programme 123
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Conditions de vie outre-mer Programme n° 123 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2559,7 +2493,6 @@ L’objectif n° 1 « mieux répondre au besoin de logement social » permet 
 Ce dernier mesure l’efficacité socio-économique de la politique de logement des populations ultramarines les plus modestes et la qualité de service rendu aux administrés. Il se décompose en deux sous-indicateurs.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Conditions de vie outre-mer Programme n° 123 77 -->
 
 Le premier sous-indicateur « nombre de demandeurs en attente d’un logement pour un logement attribué », cherche à donner une vision de l’adéquation entre l’offre et la demande de logements sociaux, en comparant le stock des demandeurs non relogés par rapport au flux des demandeurs relogés.
 
@@ -2619,7 +2552,6 @@ N1 = nombre de projets ayant été initié (un projet est initié dès lors qu�
 N2 = nombre de projets prévu sur les CCT
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Conditions de vie outre-mer Programme n° 123 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -2632,7 +2564,6 @@ Concernant les projets financés par les contrats de convergence et de transform
 A fin 2022, près de 90 % des projets ont été engagés.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Conditions de vie outre-mer Programme n° 123 79 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -2695,7 +2626,6 @@ A fin 2022, près de 90 % des projets ont été engagés.
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Conditions de vie outre-mer Programme n° 123 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2725,7 +2655,6 @@ A fin 2022, près de 90 % des projets ont été engagés.
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Conditions de vie outre-mer Programme n° 123 81 -->
 
 <!-- tableau id=p081-t164 pages=81 lignes="Prévision LFI 2021|Consommation 2021" -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -2775,7 +2704,6 @@ A fin 2022, près de 90 % des projets ont été engagés.
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Conditions de vie outre-mer Programme n° 123 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p082-t172 pages=82 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -2819,7 +2747,6 @@ A fin 2022, près de 90 % des projets ont été engagés.
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Conditions de vie outre-mer Programme n° 123 83 -->
 
 <!-- tableau id=p083-t136 pages=83 -->
 - **Titre** : ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
@@ -2871,7 +2798,6 @@ A fin 2022, près de 90 % des projets ont été engagés.
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Conditions de vie outre-mer Programme n° 123 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p084-t136 pages=84 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -2882,7 +2808,6 @@ A fin 2022, près de 90 % des projets ont été engagés.
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Conditions de vie outre-mer Programme n° 123 85 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -2928,10 +2853,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Conditions de vie outre-mer Programme n° 123 87 -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Conditions de vie outre-mer Programme n° 123 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p088-t178 pages=88 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (5)
@@ -2962,7 +2885,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Conditions de vie outre-mer Programme n° 123 89 -->
 
 ###### Niveau des taux de TVA en Guadeloupe, en Martinique et à La Réunion (710103)
 
@@ -2985,7 +2907,6 @@ Outre la TSC, les produits pétroliers sont soumis lors de la mise à consommati
 Par conséquent, l’application de la TICPE entraînerait une sur-taxation des produits pétroliers dans les départements d’outre-mer et pénaliserait de manière trop importante les populations ultramarines, très dépendantes de ces produits dans leur vie quotidienne.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Conditions de vie outre-mer Programme n° 123 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ###### Réduction d’impôt/déduction des bénéfices/crédit d’impôt au titre de l’investissement productif (110224, 320113,
 
@@ -3018,7 +2939,6 @@ Le montant de la réfaction était, pour les revenus perçus jusqu’en 2018, pl
 Toutefois, les plafonds ainsi mis en place n’étaient pas conformes à l’objectif poursuivi par le législateur. En effet, ces plafonds bénéficiaient essentiellement aux foyers fiscaux disposant de ressources plus importantes et qui, par définition, sont moins exposés aux différences de prix à la consommation. Ainsi, le dispositif ne contribuait pas à réduire les inégalités de revenus pouvant exister entre les foyers domiciliés en métropole et dans les départements d’outre-mer.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Conditions de vie outre-mer Programme n° 123 91 -->
 
 Aussi, le législateur a réduit le montant des plafonds de réfaction à compter des revenus perçus en 2019, à 2 450 € dans les départements de la Martinique, de la Guadeloupe et à de La Réunion et à 4  050 € dans ceux de la Guyane et de Mayotte.
 
@@ -3047,7 +2967,6 @@ Afin d’assurer le fléchage de l’aide fiscale vers l’opérateur de logemen
 L’ensemble de ces outils constitue un important levier pour le financement des opérations portant notamment sur le logement social en outre-mer et ont permis la réalisation d’importants programmes de construction (à titre d’exemple, le soutien financier de l’État au secteur immobilier par l’attribution d’aides notamment fiscales a permis de financer la construction et la réhabilitation de 8100 logements sociaux en 2020 – source  : bilan du plan logement outre-mer du 18 mars 2021 – Ministère de la transition écologique).
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Conditions de vie outre-mer Programme n° 123 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ###### Exonération de TVA des transports maritimes de personnes et de marchandises dans les DOM (710101)
 
@@ -3084,7 +3003,6 @@ Ce régime a été pérennisé et les taux applicables à compter des imposition
 Ces divers dispositifs sont destinés à limiter la charge sur l’outil de production ultramarin.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Conditions de vie outre-mer Programme n° 123 93 -->
 
 ## Justification au premier euro
 
@@ -3137,7 +3055,6 @@ Amendement AN n° 912 adopté le 10 décembre 2021 : minoration de 16 258 € 
 Le Gouvernement a lancé un plan sur les achats de l’État lors du Comité interministériel de la transformation publique (CITP) du 20 juin 2019, et qui a été confirmé par les CITP suivants. Ce plan s’inscrit dans la poursuite d’une démarche structurelle d’amélioration des compétences achats menée depuis plusieurs années par l’État et ses opérateurs pour mieux répondre à leurs besoins de fourniture de biens et services et dégager des gains d’efficience dans la fonction achats.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLR 2022 -->
 
 Il consiste aussi à engager une transformation de la fonction achat par la modernisation des méthodes de travail au sein de l’administration et un plus grand dialogue interministériel sur les segments d’intérêt commun pour plusieurs services de l’État. Il repose aussi sur les objectifs fixés par le Gouvernement en matière d’achat responsable.
 
@@ -3170,7 +3087,6 @@ Le décret n° 2022-934 du 27 juin 2022 a regroupé pour le programme 123 les m
 - d’un montant de 576 964 € en AE et CP à destination du programme 232 « vie politique » de la mission « administration générale et territoriale de l’État » destiné au financement de la participation du ministère chargé des outre-mer au financement des observateurs de l’ONU à l’occasion de la révision des listes électorales précédant les référendums en Nouvelle-Calédonie.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Conditions de vie outre-mer Programme n° 123 95 -->
 
 Le décret n° 2022-1512 du 2 décembre 2022 a regroupé pour le programme 123 les mouvements suivants :
 
@@ -3207,7 +3123,6 @@ La loi n° 2022-1499 du 1er décembre 2022 de finances rectificative pour 2022 
 - l’ouverture de 697 973 € en AE et l’annulation de 65 185 100 € en CP sur le programme 123 dans le cadre du schéma de fin de gestion.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLR 2022 -->
 
 ##### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -3252,7 +3167,6 @@ La loi n° 2022-1499 du 1er décembre 2022 de finances rectificative pour 2022 
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Conditions de vie outre-mer Programme n° 123 97 -->
 
 <!-- tableau id=p097-t164 pages=97-98 -->
 - **Titre** : BILAN DU PROGRAMME PAR ACTION ET NATURE DE DÉPENSES
@@ -3317,10 +3231,8 @@ La loi n° 2022-1499 du 1er décembre 2022 de finances rectificative pour 2022 
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLR 2022 -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Conditions de vie outre-mer Programme n° 123 99 -->
 
 ### Dépenses pluriannuelles
 
@@ -3348,7 +3260,6 @@ Les détails des consommations du CCT sont précisées dans la justification de 
 Les données de consommation cumulées remontées des territoires ont été consolidées au 31/12/2022.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p100-t164 pages=100 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -3382,7 +3293,6 @@ Les données de consommation cumulées remontées des territoires ont été cons
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Conditions de vie outre-mer Programme n° 123 101 -->
 
 Le montant des engagements non couverts par des paiements au 31/12/2022 s’élève à 2 039,70 M€. Il progresse de 102,80 M€ par rapport à fin 2021 (soit +5 % contre +7 % entre 2020 et 2021).
 
@@ -3411,7 +3321,6 @@ Le travail d’apurement des restes à payer s’est également poursuivi avec l
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -3443,7 +3352,6 @@ L’exécution au 31 décembre 2022 des crédits de paiement (174,55 M€) est 
 Pour 2022, le programme 123 a poursuivi l’exécution des engagements passés en 2021 au titre du plan de relance. Ainsi, 4,43 M€ ont été payés sur 2022.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Conditions de vie outre-mer Programme n° 123 103 -->
 
 <!-- tableau id=p103-t172 pages=103 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3483,7 +3391,6 @@ En Guyane, 16 dossiers ont pu être portés, pour une consommation de crédits 0
 A La Réunion, en 2022, 153 logements ont été financés, pour un montant total de 5,43  M€ de LBU en AE et 9,20 M€ en CP.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLR 2022 -->
 
 Enfin, à Mayotte, 13 dossiers ont pu faire l’objet de financement en 2022 (contre 9 en 2021), pour une consommation de crédits 0,26 M€ en AE en gestion et une dépense de 0,15 M€ en CP.
 
@@ -3529,7 +3436,6 @@ A La Réunion, le nombre financements repart à la hausse, après une baisse sur
 L’année 2022 a permis le financement de 3 176 logements au titre de l’amélioration du parc locatif social. Ce résultat est inférieur à celui de l’exercice 2021 (plus de 4 000 logements), du fait de l’extinction des mesures qui avaient été mises en place dans le cadre du plan de relance et qui avaient permis de dynamiser l’activité sur l’année 2021.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Conditions de vie outre-mer Programme n° 123 105 -->
 
 Les résultats de l’exercice 2022 sont toutefois supérieurs à ceux des exercices antérieurs au plan de relance, attestant d’une montée en puissance de l’activité de réhabilitation du parc social, conformément aux besoins des territoires de Guadeloupe, Martinique et La Réunion, soulignés à l’occasion de l’élaboration du Plan logement outre-mer 2 (PLOM 2).
 
@@ -3560,7 +3466,6 @@ Le ministère des outre-mer participe en outre, sous forme de subventions, au co
 En 2022, l’effort de l’État en matière d’aménagement urbain dans les DROM s’est élevé à 32,38 M€ en AE et 25,41 M€ en CP. Les crédits LBU visant à financer l’aménagement urbain ont été essentiellement utilisés pour abonder les FRAFU particulièrement actifs dans trois territoires : à La Réunion, en Guyane, et à Mayotte.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLR 2022 -->
 
 À La Réunion, le bilan du dispositif fait apparaître une réalisation de 2,4 M€ en AE et 4,63 M€ en CP, montants en augmentation par rapport à 2021.
 
@@ -3611,7 +3516,6 @@ Pour 2022, le programme 123 a poursuivi l’exécution des engagements passés e
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Conditions de vie outre-mer Programme n° 123 107 -->
 
 ##### DÉPENSE DE FONCTIONNEMENT
 
@@ -3640,7 +3544,6 @@ Par ailleurs, la préfecture de Mayotte a financé la constitution du nouveau GI
 Le ministère chargé des outre-mer conduit un programme d’évaluations des politiques publiques en collaboration avec les ministères et collectivités territoriales concernés et a participé à différentes études effectuées en lien avec l’INSEE. En parallèle, les préfectures d’outre-mer mènent des études relatives aux problématiques de leur territoire.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLR 2022 -->
 
 Les études suivantes ont été menées par la DGOM en 2022 :
 
@@ -3698,7 +3601,6 @@ Les dépenses en faveur des observatoires des prix, des marges et des revenus on
 Les dépenses concernent d’une part l’amélioration des conditions de fonctionnement du secteur de la pêche à Mayotte grâce aux recettes perçues par les redevances acquittées par les navires thoniers hors UE pour bénéficier d’une licence de pêche dans les eaux territoriales françaises au large de Mayotte. D’autre part, elles concernent notamment, la Martinique (assistance à maîtrise d’ouvrage pour la gestion des sargasses) et Saint-Pierre-et-Miquelon (travaux d’accompagnement de l’investissement du quai de croisière).
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Conditions de vie outre-mer Programme n° 123 109 -->
 
 ##### DÉPENSES D’INVESTISSEMENT
 
@@ -3743,7 +3645,6 @@ Le contrat de développement territorial de la Polynésie française a été sig
 Pour cette année d’exécution 112,56 M€ ont été engagés et 59,08 M€ ont été mandatés.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p110-t152 pages=110 -->
 - **Titre** : L’année 2022, a été marquée par une forte consommation des engagements du fait qu’il s’agissait de la dernière année initialement prévue d’exécution des CCT.
@@ -3810,7 +3711,6 @@ Les autorisations d’engagement ont été mobilisées pour différents projets 
 - l’eau potable du contrat de progrès (8,34 M€) ;
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Conditions de vie outre-mer Programme n° 123 111 -->
 
 - l’assainissement du contrat de progrès (6,55 M€) ;
 
@@ -3889,7 +3789,6 @@ Les autorisations d’engagement de 2022 ont été mobilisées pour soutenir la 
 - Subvention au CHPF - Acquisition de matériels et mobiliers médicaux.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLR 2022 -->
 
 - Soutenir la transition énergétique (0,66 M€) :
 
@@ -3947,7 +3846,6 @@ Signé en mars 2015, le contrat de projets 2015-2020 a pris fin au 31 décembre 
 Malgré un exercice 2022 marqué par un contexte économique peu favorable au bon déroulement des chantiers, le total des paiements s’élève à 17,85 M€.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Conditions de vie outre-mer Programme n° 123 113 -->
 
 <!-- tableau id=p113-t140 pages=113 -->
 - **Titre** : Contrat de développement de Nouvelle-Calédonie 2017-2022 : AE = 69,02 M€ CP = 51,66 M€
@@ -4002,7 +3900,6 @@ En 2021, le plan de relance prévoyait une accélération de la mise en œuvre d
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLR 2022 -->
 
 ##### V - Contrat plan État-Région – CPER
 
@@ -4069,7 +3966,6 @@ Le programme national ponts a été financé à hauteur de 1 M€ en AE et en C
 L’Initiative française pour les récifs coralliens (IFRECOR) mobilise plusieurs conventions. La Polynésie française a consommé en 2022, 48 k€ en AE et en CP sur des projets liés au tourisme et loisirs marins, à l’approvisionnement en nourriture et opportunités de pêche lagonaire et côtière, à la protection du littoral et l’adaptation au changement climatique, à la bio-prospection et recherche et éducation, ou encore à l’assainissement des eaux et à la lutte contre les pollutions. De même, la Nouvelle-Calédonie a consommé au titre de l’IFRECOR 0,07 M€ en AE et en CP attribués au Conservatoire d’espaces naturels de Nouvelle-Calédonie et destinés à financer la mise en œuvre d’une action de bancarisation des données récifales de Nouvelle-Calédonie.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Conditions de vie outre-mer Programme n° 123 115 -->
 
 Dans le cadre de l’IFRECOR, l’OFB a été financé dans le cadre du projet ReCorEA « résilience des récifs coralliens et des écosystèmes associés » qui a pour objectif de mener des actions permettant de réduire significativement l’impact des activités humaines sur les récifs coralliens, les herbiers de phanérogames marines et les mangroves, mais aussi de favoriser la résilience des récifs coralliens (aptitude à résister puis à se reconstituer à la suite d’une perturbation) afin de contribuer à ralentir la décroissance de ceux-ci.
 
@@ -4094,7 +3990,6 @@ La Guyane a engagé plusieurs opérations : la recherche en eau souterraine sur
 Le programme expérimental au profit de la jeunesse en errance à Mayotte a été lancé en 2022 avec une subvention de 0,2 M€ pour les actions portées par l’association Nayma.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLR 2022 -->
 
 La Polynésie française a engagé 1,9 M€ d’AE dans le cadre de l’avenant 2 du Contrat de redynamisation des sites de défense (CRSD) signé le 12 juillet 2022 qui comprend plusieurs mesures témoignant de l’effort exceptionnel apporté par l’État au fenua pour la prise en charge des coûts exceptionnels de dépollution des sites cédés au franc symbolique par les Forces armées au profit des communes. Quatre projets ont été engagés :
 
@@ -4130,7 +4025,6 @@ En tenant compte de la réserve de précaution, le montant de ces dépenses s’
 Au regard de l’année 2021, ces dépenses ont augmenté de 30 %. Les éléments suivants détaillent les dépenses opérées.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Conditions de vie outre-mer Programme n° 123 117 -->
 
 <!-- tableau id=p117-t152 pages=117 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4173,7 +4067,6 @@ L’activité de LADOM a retrouvé en 2022 son niveau pré-crise sanitaire, les 
 L’île de La Réunion est redevenue la principale zone de mobilisation de l’aide à la continuité territoriale avec 28  257 bons réalisés en 2022, contre 5 158 en 2021 et 50 en 2020. Ce repositionnement résulte de la réforme du dispositif spécifique porté par le Conseil régional de La Réunion.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p118-t114 pages=118 -->
 | ÉVOLUTION ACTIVITÉ 2021/2022 | GUADELOUPE | GUYANE | MARTINIQUE | REUNION | MAYOTTE | TOTAL |
@@ -4223,7 +4116,6 @@ Ce budget concerne les allers et retours simples des stagiaires en formation qua
 Les paiements s’établissent en 2022 à 0,12 M€ pour 378 mesures. En 2021, 180 mesures avaient été validées ce qui correspond à une hausse de 52 %. Les décisions prises en 2021, permettant d’élargir le champ des bénéficiaires (ouverture de l’aide aux sœurs et frères, possibilité d’utiliser l’aide en vue de rendre une dernière visite au proche …) sont à l’origine de cette augmentation.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Conditions de vie outre-mer Programme n° 123 119 -->
 
 S’agissant du rapatriement de corps, 7 mesures ont été réalisées et payées en 2022 pour 6 244 €.
 
@@ -4250,7 +4142,6 @@ Le PMFP a concerné 449 personnes (stagiaires de la formation professionnelle, 
 Le passeport pour la mobilité en stage professionnel a permis à 44 élèves et étudiants inscrits en terminale professionnelle ou technologique, en section de technicien supérieur, en institut universitaire de technologie, en licence professionnelle ou en master, d’effectuer leur stage en continuité territoriale, soit parce que la mobilité est prévue par le référentiel de formation, soit parce que le tissu économique local n’offre pas le stage recherché dans le champ d’activité et le niveau de responsabilité correspondant à la formation.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p120-t142 pages=120 -->
 - **Titre** : Fonds de continuité territoriale _ Périmètre de gestion COM_année 2022
@@ -4293,7 +4184,6 @@ Rapporté aux montants inscrits en LFI (2,04 M€), le bilan de la consommation
 À l’instar des autres dispositifs de la continuité territoriale, la consommation de crédits du FEBECS a repris progressivement à l’issue de la pandémie, qui a permis des réouvertures de certains espaces aériens et le rétablissement de fait des échanges.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Conditions de vie outre-mer Programme n° 123 121 -->
 
 <!-- tableau id=p121-t114 pages=121 -->
 | TERRITOIRES | Enveloppe ouverte 2022 › AE | Enveloppe ouverte 2022 › CP | Réalisation au 31/12/22 › AE | Réalisation au 31/12/22 › CP |
@@ -4338,7 +4228,6 @@ L’exécution 2022 en AE de l’action 4 comprend des engagements réalisés su
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLR 2022 -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -4388,7 +4277,6 @@ D’une manière générale, il a été demandé que cette aide exceptionnelle s
 Globalement, les territoires ont déployé l’aide alimentaire sous forme de bons, de chèques alimentaires ou de paniers alimentaires.
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Conditions de vie outre-mer Programme n° 123 123 -->
 
 - Aide au logement étudiant en Polynésie française : 0,54 M€ en AE=CP
 
@@ -4434,7 +4322,6 @@ La majeure partie du montant exécuté correspond au pacte social (1,7 M€ en 
 Le solde de 0,04 M€ correspond à des subventions versées aux associations.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLR 2022 -->
 
 - Sur le territoire de Mayotte : AE : 2,24 M€ ; CP : 2,48 M€
 
@@ -4485,7 +4372,6 @@ Le ministère chargé des outre-mer a choisi notamment de soutenir des actions d
 - Le soutien aux personnes âgées dont les « assises du bien vieillir » en Martinique.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Conditions de vie outre-mer Programme n° 123 125 -->
 
 ##### Culture, jeunesse et sports : 4,98 M€ en AE et CP
 
@@ -4520,7 +4406,6 @@ Le ministère chargé des outre-mer accorde des subventions pour la réalisation
 En 2022, les subventions accordées ont permis de mettre en œuvre 90 actions dans le champ de la jeunesse et des sports pour un montant de 1,12 M€ en AE = CP.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLR 2022 -->
 
 De plus, des actions sont directement menées par les territoires ultramarins à hauteur de 1,06 M€ en AE et 1,05 M€ en CP notamment l’appel à projets « Jeunesse Outre-mer » lancé le 17 mars 2022 par le ministère chargé des outre-mer, qui a désigné 32 lauréats. L’enveloppe dédiée à cet appel à projets s’élevait à un total de 0,5 M€.
 
@@ -4567,7 +4452,6 @@ L’exécution 2022 en AE de l’action 6 comprend des engagements réalisés su
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Conditions de vie outre-mer Programme n° 123 127 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -4596,7 +4480,6 @@ Quelques postes de dépenses emblématiques sur le P123 en 2022 pour la LCOI :
 - volet social : Des crédits ont permis l’organisation des échanges avec les élus et la population de Grand Santi.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLR 2022 -->
 
 ##### Moyens de sécurité civile : AE = 0,78 M€ ; CP = 0,86 M€
 
@@ -4635,7 +4518,6 @@ Les actions financées en 2022 sont présentées globalement par dispositifs ci-
 Les collectivités d’outre-mer sont soumises à de nombreux aléas naturels, cycloniques, sismiques, volcaniques, à des pluies et inondations de forte intensité. Ces catastrophes naturelles peuvent avoir des conséquences graves sur les infrastructures, l’activité économique, notamment dans le secteur agricole, et déstabiliser gravement l’équilibre social des collectivités concernées.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Conditions de vie outre-mer Programme n° 123 129 -->
 
 Le Fonds de secours pour l’outre-mer (FSOM) est un dispositif de soutien aux sinistrés de catastrophes naturelles, porté financièrement par le ministère chargé des outre-mer. Il permet à l’État de mobiliser une aide d’urgence et de prendre en charge l’indemnisation partielle des biens mobiliers des particuliers non assurés, des dégâts causés à l’agriculture et aux infrastructures et équipements des collectivités territoriales.
 
@@ -4666,7 +4548,6 @@ Les crédits exécutés suite aux décisions prises dans le cadre des CIFS se r�
 Le ministère a également attribué une aide de 1,5 M€ en AE = CP à la Nouvelle-Calédonie pour financer une aide exceptionnelle à l’Agence rurale de Nouvelle-Calédonie afin de participer à l’indemnisation des exploitants agricoles suite aux pluies de juillet et août 2022 et à la mise en place d’un plan de relance à destination des agriculteurs en activité.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLR 2022 -->
 
 ##### Dotations territorialisées : AE = 214,70 M€ ; CP = 164,98 M€
 
@@ -4701,7 +4582,6 @@ La consommation en AE et en CP s’établit en 2022 à 11,27 M€ (AE=CP), mont
 Pour rappel cette dotation, prévue au IV de l’article 181 de la loi organique n°  99-209 du 19 mars 1999 relative à la Nouvelle-Calédonie, est indexée sur le taux d’évolution, entre les deux années précédant l’année de son versement, du nombre d’élèves inscrits dans les collèges d’enseignement public à la rentrée scolaire.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Conditions de vie outre-mer Programme n° 123 131 -->
 
 - Fonds intercommunal de péréquation (FIP) en Polynésie française : 7,26 M€ AE=CP
 
@@ -4742,7 +4622,6 @@ Ce niveau de consommation est en retrait par rapport aux années précédentes (
 Ce retrait s’explique par un contexte économique, déjà fragilisé par la crise sanitaire qui s’est fortement dégradé en 2022 en raison du conflit ukrainien avec pour conséquences, notamment des délais d’approvisionnement des matériaux allongés d’environ 4 mois et un renchérissement du coût des opérations en raison de l’augmentation du prix du fret et des matériaux, pouvant atteindre 30 % sur certaines opérations. Ce contexte économique a fortement perturbé l’avancement de nombreuses opérations financées dans le cadre du 3IF.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLR 2022 -->
 
 Parmi les chantiers structurants engagés en 2022, on recense :
 
@@ -4779,7 +4658,6 @@ Au total, 9 communes ultramarines - Saint-Benoit, Cayenne, Iracoubo, Saint-Pierr
 L’ADECAL est une association créée le 20 janvier 1995 dont les membres de droit sont l’État, le gouvernement de la Nouvelle-Calédonie ainsi que les trois provinces du territoire (Nord, Sud et îles Loyautés). Conformément au PAP 2022, l’ADECAL a été financée à hauteur de 0,12 M€ en AE et 0,12 M€ en CP.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Conditions de vie outre-mer Programme n° 123 133 -->
 
 ##### 4. Travaux divers d’intérêt local : 0,02 M€ en CP
 
@@ -4821,7 +4699,6 @@ Les fonds de coopération régionale s’exécutent sur les titres 3 et 6 en fon
 Les Fonds de coopération régionale (FCR) contribuent à l’insertion des départements, régions et collectivités des outre-mer, dans leur environnement géographique et concourent aux actions de coopération économique, sociale et culturelle avec les pays de la région. Ces fonds sont mis en œuvre en liaison avec les différents postes diplomatiques des pays de l’océan Indien ou de la zone Atlantique. Ils constituent l’un des instruments principaux de la coopération régionale de l’État et des collectivités territoriales pour les actions de coopération menées avec les États des Caraïbes, les pays de la zone sud océan Indien, ou les Provinces atlantiques du Canada.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLR 2022 -->
 
 Après deux années 2020 et 2021 marquées par la fermeture des frontières liée à la crise sanitaire, l’année 2022 a connu une reprise de l’activité internationale. La dynamique engagée s’est traduite par des montants moyens par projet plus élevés et une coopération diversifiée autour de la mobilité des jeunes, de la recherche scientifique, de la sécurité civile, de la valorisation de la culture et des métiers de la création ou des échanges sportifs.
 
@@ -4866,7 +4743,6 @@ La réalisation au 31 décembre 2022 s’établit ainsi à 0,88 M€ en AE et 0
 L’exécution des AE en 2022 comprend des opérations nouvelles à hauteur de 82,69 M€ et des nettoyages d’anciennes opérations à hauteur de 3,92 M€.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Conditions de vie outre-mer Programme n° 123 135 -->
 
 <!-- tableau id=p135-t189 pages=135 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4897,7 +4773,6 @@ Plus globalement, ce sont 25 M€ qui ont été mobilisés sur le FEI, tous ter
 Deux opérations, concernant des constructions scolaires à Mayotte, n’ont pu faire l’objet d’un engagement à Mayotte, pour un montant de 6,65 M€.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLR 2022 -->
 
 Tous dispositifs confondus (hors CRSD, volet sport des CCT et parc immobilier du SMA), ce sont 138 opérations qui ont bénéficié d’une subvention, pour un montant total d’engagement de 82,69 M€, qui se répartit par territoires et thématiques comme présenté dans les tableaux qui suivent :
 
@@ -4942,7 +4817,6 @@ Tous dispositifs confondus (hors CRSD, volet sport des CCT et parc immobilier du
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Conditions de vie outre-mer Programme n° 123 137 -->
 
 <!-- tableau id=p137-t431 pages=137-141 -->
 - **Titre** : Liste des projets engagés en 2022 par territoire et communes bénéficiaires
@@ -5103,7 +4977,6 @@ Tous dispositifs confondus (hors CRSD, volet sport des CCT et parc immobilier du
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Conditions de vie outre-mer Programme n° 123 141 -->
 
 La consommation des crédits de paiement s’élève à 64,10 M€, (tant sur les engagements de l’année 2022 que sur ceux des années antérieures) en augmentation de 15,47 M€ par rapport à la consommation 2021 et conforme aux crédits inscrits en LFI.
 
@@ -5131,7 +5004,6 @@ Le plan de relance a financé sur cette action de l’ingénierie au profit des 
 En 2021, 30 M€ d’AE ont été engagés et 4,57 M€ de CP ont été versés. En 2022, aucun versement de CP n’est intervenu.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p142-t175 pages=142 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5169,7 +5041,6 @@ Tous prêts bonifiés confondus, les engagements bonifiés (364 M€) diminuent
 Le montant global des investissements financés grâce aux prêts bonifiés s’élève à 1,9 Md€ (3,7 Md€ en 2021).
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Conditions de vie outre-mer Programme n° 123 143 -->
 
 ###### 1. Les bonifications de prêts au profit des collectivités territoriales (AE : 37,70 M€ ; CP : 25,75 M€)
 
@@ -5204,7 +5075,6 @@ La Réunion est le territoire présentant le plus fort volume d’engagements en
 Comme en 2021, les collectivités territoriales sont les principales bénéficiaires des PSP-Vert (52  % des engagements, soit 120 M€). Toutefois, l’évolution de ces engagements connaît une importe baisse par rapport à 2021, particulièrement pour les Régions (-73 %). Cette situation est la conséquence de la baisse globale des octrois (-20 %) mais aussi d’une évolution à la hausse concernant les établissements de santé et du médico-social (50 M€, +100 %) et des établissements publics (21 M€, +965 %).
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLR 2022 -->
 
 - Répartition par secteur
 
@@ -5231,7 +5101,6 @@ En termes de répartition géographique, avec un volume total de plus de 4,9 M�
 En termes de secteurs d’intervention, plus de 54 % des financements autorisés, soit 7,8 M€, relèvent de la composante prioritaire du FOM, soit l’appui en ingénierie aux maîtrises d’ouvrage publiques, en amont et pour la mise en œuvre concrète des projets des collectivités. Le FOM a également financé des études à hauteur de 2,4  M€, soit 17 % des autorisations. Les enveloppes décentralisées représentent 4,1 M€, soit 29 % des autorisations. Le ticket moyen des projets autorisés augmente, atteignant 0,33 M€ en 2022, contre 0,23 M€ en 2021 et 0,15 M€ en 2020. Les montants représentent néanmoins une large fourchette en termes de dimensionnement, avec des projets compris entre 0,38 M€ et 1,4 M€.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLR 2022 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -5297,7 +5166,6 @@ En termes de secteurs d’intervention, plus de 54 % des financements autorisé
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Conditions de vie outre-mer Programme n° 123 147 -->
 
 Les principaux opérateurs financés par le programme 123 sont :
 
@@ -5318,7 +5186,6 @@ Les principaux opérateurs financés par le programme 123 sont :
 - les établissements culturels (Cité de la musique, conservatoire national supérieur de musique et de danse de Paris) qui participent aux actions culturelles menées par le ministère chargé des outre-mer (action n° 4 « sanitaire, social, culture, jeunesse et sports ») ;
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLR 2022 -->
 
 - Atout-France qui est financé au titre de l’appui au tourisme outre-mer (action n° 2 « Aménagement du territoire »).
 

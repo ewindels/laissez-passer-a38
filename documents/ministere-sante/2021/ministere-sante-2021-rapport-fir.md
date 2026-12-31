@@ -27,7 +27,6 @@ errata: []
 ##### Rapport d’activité 2021
 
 <!-- p. 2 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 ## Avant-propos
 
@@ -42,7 +41,6 @@ Comme celui de 2020, la structure du présent rapport contient des éléments re
 Les données financières 2021 sont, sauf indications contraires, issues du système d’information budgétaire et comptable des ARS, sans retraitement.
 
 <!-- p. 3 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 ## Sommaire
 
@@ -93,7 +91,6 @@ Les données financières 2021 sont, sauf indications contraires, issues du syst
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 <!-- sommaire -->
     - Groupe d’entraide mutuelle — p. 41
@@ -146,7 +143,6 @@ Les données financières 2021 sont, sauf indications contraires, issues du syst
 # SYNTHÈSE GÉNÉRALE ET BILAN DE CAMPAGNE DU FIR EN 2021
 
 <!-- p. 7 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 # Quelques éléments de référence relatifs au FIR
 
@@ -174,7 +170,6 @@ Depuis 2015 et l’article 56 de la LFSS, les missions du FIR sont articulées a
 - le développement de la démocratie sanitaire (mission n° 5). Chaque mission comporte plusieurs dispositifs dont certains seront détaillés dans la seconde partie du présent rapport.
 
 <!-- p. 8 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 #### Le cadre de gouvernance et de pilotage du FIR
 
@@ -185,7 +180,6 @@ Le Conseil national de pilotage (CNP) des ARS, instance de pilotage des ARS au n
 Les crédits du FIR sont réputés fongibles, ce qui signifie que les ARS ont la possibilité juridique de redéployer librement les crédits qui leur sont affectés au sein des différentes missions financées dans le cadre du FIR. Cette absence de « fléchage » impératif offre ainsi aux ARS la possibilité de s’écarter de l’utilisation historique des crédits pour les redéployer au profit de l’amplification du financement de dispositifs existant, de l’accompagnement d’initiatives ou innovations régionales, voire de réponses à des situations d’urgence. Cette fongibilité est limitée juridiquement par le mécanisme de protection des enveloppes de crédits « prévention » et « médico-social », parfois appelé « fongibilité asymétrique », et par la sanctuarisation par la loi de crédits dévolus à certains dispositifs (détail infra). Elle est également limitée, à la marge, du fait du besoin de mobilisation du FIR au profit de dispositifs dont le niveau de financement est fixé au niveau national (par exemple dans le cas des appels à projets pilotés au niveau national). Enfin, elle est structurellement contrainte du fait de la nature des dispositifs financés par le FIR. Celle-ci génère des besoins de financement incompressibles ou fortement rigide. Des exceptions aux principes de fongibilité existent, notamment en ce qui concerne les enveloppes « prévention » et « médico-social » qui ne peuvent être utilisées pour le financement d’autres dispositifs. D’autres crédits pour le financement d’expérimentations nationales de télémédecine (programmes ETAPES) sont sanctuarisés par exception aux principes de fongibilité du FIR (pour plus d’informations sur ces dispositifs, se reporter à l’annexe 2).
 
 <!-- p. 9 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 #### Les ressources du FIR
 
@@ -221,7 +215,6 @@ Ainsi, si les crédits « prévention » sont restés dans le champ de l’anc
 Si une assiette de 80 % du FIR était initialement envisagée pour appliquer la péréquation, cette part du FIR a été réduite à 60 %. Ont ainsi été exclus du périmètre de la péréquation : les crédits « prévention » sur lesquels la péréquation appliquée en 2012 continue d’être mise en œuvre ainsi qu’un certain nombre d’autres crédits rattachés à des dispositifs devant prendre en compte d’autres impératifs, notamment la répartition territoriale de l’offre de soins (dispositifs relatifs à la permanence des soins et les mesures relatives au pacte territoire santé notamment). Ce mécanisme de péréquation s’est appliqué dès l’année 2015 en anticipant la carte territoriale des régions de 2016. Il a été mis en œuvre de manière progressive en encadrant l’évolution des dotations de chaque région de sorte que l’évolution annuelle de la dotation d’une région au titre de la péréquation ne puisse conduire une baisse supérieure à 1 % au titre de la péréquation. Ainsi, la péréquation génère une cible de réduction des dotations FIR de six ARS au profit de l’augmentation du FIR de six autres ARS, qui sera atteinte en 2025. Les DOM (ARS La Réunion, Mayotte, Guadeloupe, Guyane et Martinique) sont exclus du champ d’application de la péréquation, les trois critères retenus amenant à des perspectives d’évolution à la baisse trop significatives pour ces territoires. La Corse a été retirée du dispositif de péréquation en 2017 pour la même raison.
 
 <!-- p. 10 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 <!-- tableau id=p010-t090 pages=10 -->
 - **Unité** : En 2021, l’impact de la péréquation aura été le suivant :
@@ -242,7 +235,6 @@ Si une assiette de 80 % du FIR était initialement envisagée pour appliquer la 
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 # Bilan général de la campagne 2021
 
@@ -273,7 +265,6 @@ La circulaire n° SG/Pôle Santé ARS/2021/54 du 12 février 2021 précise les
 Les nouveaux dispositifs déployés par les ARS sur le territoire en 2021, notamment ceux financés par le FIR, sont détaillés dans des instructions ad hoc tout au long de l’année. Ils feront l’objet de développement dans la seconde partie du rapport. Par ailleurs, le premier arrêté de répartition FIR intègre 59 M€ de délégation au titre des dépenses afférentes à la gestion de crise de la Covid-19. Le niveau de dotation au regard de ce besoin exceptionnel a augmenté au fil de l’année, pour aboutir à 414,7M€ en dernier arrêté FIR.
 
 <!-- p. 12 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 #### Les ressources du FIR en 2021
 
@@ -323,7 +314,6 @@ L’arrêté du 26 novembre 2021 porte le montant délégué à 4 558,2 M€, s
 - intégrer les mouvements 2021 au titre de la fongibilité dite « classique ».
 
 <!-- p. 13 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 <!-- tableau id=p013-t120 pages=13 -->
 - **Titre** : Tableau de répartition annexé à l’arrêté du 26 novembre 2021 : Annexe 1 (dotations, en milliers d’euros)
@@ -354,7 +344,6 @@ L’arrêté du 26 novembre 2021 porte le montant délégué à 4 558,2 M€, s
 (1) : crédits mentionnés au a) de l’article L1435-9 du code de la Santé publique (2) : crédits mentionnés au b) de l’article L1435-9 du code de la Santé publique (3) : crédits sanctuarisés : par exception aux principes généraux du fonds d’intervention régional, les délégations de crédits sanctuarisés ne peuvent être employés à d’autre usage que ceux au titre desquels ils ont été délégués
 
 <!-- p. 14 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 <!-- tableau id=p014-t120 pages=14 -->
 | Dont enveloppe protégée « médico-social » (2) › Total | Dont enveloppe protégée « médico-social » (2) › Dont crédits sancturarisés (3) « emploi accompagné » | Dont crédits sanctuarisés (3) mentionnés au IV et au V de l'article 54 de la LFSS pour 2018 : | Dont crédits sanctuarisés (3) « Ségur numérique - appui au pilotage régional » | Dont crédits « revalori-sation Ségur OQN Psy 2021 » |
@@ -381,7 +370,6 @@ L’arrêté du 26 novembre 2021 porte le montant délégué à 4 558,2 M€, s
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 FOCUS : RÉPARTITION DES CRÉDITS ET PÉRÉQUATION
 
@@ -412,7 +400,6 @@ FOCUS : RÉPARTITION DES CRÉDITS ET PÉRÉQUATION
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 Pour l’année 2021, l’objectif national de dépenses d’Assurance maladie de l’ensemble des régimes obligatoires de base, tel que fixé par la loi de financement de la sécurité sociale pour 2021 était, pour le sous-objectif FIR, de 3,8 Mds€.
 
@@ -426,7 +413,6 @@ Contribuent principalement à l’augmentation des crédits délégués dans le 
 À elles seules, ces délégations représentent 694 M€ soit 58 % de l’augmentation des crédits délégués en 2021. La LFSS pour 2022 a par ailleurs pris acte de l’augmentation des surcoûts covid sur le FIR en fixant le sous-objectif Ondam-FIR à 4,3 M€ au titre de l’année 2021.
 
 <!-- p. 17 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 <!-- tableau id=p017-t068 pages=17 -->
 |  | Crédits délégués au titre de 2020 | Surcoûts Covid 2020 | Part des surcoûts Covid 2020 | Crédits délégués au titre de 2021 | Surcoûts Covid 2021 | Part des surcoûts Covid 2021 | Évolution des seuls surcoûts Covid 2021/2020 |
@@ -453,7 +439,6 @@ Contribuent principalement à l’augmentation des crédits délégués dans le 
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 #### La ventilation des dépenses par mission
 
@@ -493,7 +478,6 @@ Mission 5 Démocratie sanitaire
 # BILAN QUANTITATIF ET QUALITATIF DES MISSIONS DU FIR
 
 <!-- p. 21 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 # La mobilisation du FIR par les ARS dans le cadre de la gestion de la crise de la Covid‑19
 
@@ -522,7 +506,6 @@ Afin de suivre les dépenses sur le FIR liées à la gestion de la crise sanitai
 ## « Le FIR a continué de prouver son agilité pour apporter des réponses réactives à la crise sanitaire. »
 
 <!-- p. 22 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 Les budgets FIR ont permis à chaque ARS de disposer d’un levier en appui de la gestion de la crise, support de solutions adaptées en fonction de la situation épidémiologique et des particularités des territoires. Ces choix de gestion illustrent, par leur diversité, la grande souplesse dans l’emploi du FIR.
 
@@ -543,7 +526,6 @@ Mise en place dès 2020, la Stratégie « tester-alerter-protéger » (TAP) a 
 Les ARS ont assuré le financement de l’indemnisation des libéraux à travers le dispositif dérogatoire mis en œuvre durant la période de crise. Selon leurs besoins et les spécificités de leurs territoires, les ARS ont également pu mobiliser des financements au regard par exemple de plateformes d’appel téléphonique régionales, campagnes de promotion et de sensibilisation ad-hoc, opérations de communication (outils, webinaires, etc.)
 
 <!-- p. 23 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 <!-- tableau id=p023-t068 pages=23 -->
 | Région/montants (en CP) et en M€ › Imputation | Covid-19 › MI1-8 | Covid-19 - Dépistages spécifiques - › MI1-9 | Dont : Médiateurs TAP › MI1-9-1 | Dont : Centres de Vaccination › MI1-9-2 | Total |
@@ -570,12 +552,10 @@ Les ARS ont assuré le financement de l’indemnisation des libéraux à travers
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 # MISSION 1 Promotion de la santé et prévention des maladies, des traumatismes, du handicap et de la perte d’autonomie
 
 <!-- p. 26 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 # Le périmètre de la mission 1
 
@@ -602,7 +582,6 @@ La loi prévoit la possibilité de prendre en charge des dépenses liées à la 
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 Répartition des dépenses au sein de  la mission 1
 
@@ -626,7 +605,6 @@ Répartition des dépenses au sein de  la mission 1
 16,81 % Dépistage et le diagnostic de maladies transmissibles
 
 <!-- p. 28 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 # Les principaux postes de dépenses
 
@@ -662,7 +640,6 @@ Les consultations mémoire contribuent pleinement à la prévention de la perte 
 Montants 2021 (en CP) : 63,1 M€ contre 62,4 M€ en 2020 (imputation 1.5.2)
 
 <!-- p. 29 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 #### Réforme du financement des centres de lutte contre la tuberculose
 
@@ -683,7 +660,6 @@ Montants 2021 (en CP) : 43,3 M€ contre 40,3 M€ en 2020 (imputation 1.2.9)
 Créé par la loi de financement de la sécurité sociale de 28 décembre 2018, le fonds de lutte contre les addictions a succédé au fonds de lutte contre le tabac afin de financer des programmes de lutte contre les addictions, notamment le tabac, l’alcool, le cannabis. En 2021, 32 M€ ont été versés du fonds au FIR pour financer, le déploiement en région d’actions nationales prioritaires, ainsi que la réalisation de programme régionaux de réduction du tabagisme. Ces crédits sont sanctuarisés, par exception à la fongibilité du FIR. L’instruction N° DGS/SP3/DSS/CNAM/2021/102 du 28 mai 2021 relative au dispositif de soutien par le fonds de lutte contre les addictions liées aux substances psychoactives aux actions régionales contribuant à la lutte contre les addictions pour 2021 a rappelé le périmètre des actions à financer par les ARS au titre du fonds de lutte contre les addictions ainsi que les orientations annuelles de poursuite du dispositif de soutien par le Fonds.
 
 <!-- p. 30 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 # Les dispositifs nouvellement financés par le FIR ou ayant fait l’objet d’un renforcement en 2021
 
@@ -706,7 +682,6 @@ Le soutien aux PMI s’inscrit dans le cadre de la contractualisation avec les d
 Montants 2021 (en CP) : 18,9M€ contre 7,2 M€ en 2020 (imputation 1.2.34)
 
 <!-- p. 31 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 #### Accompagnement à la vie intime et sexuelle des personnes en situation de handicap
 
@@ -723,7 +698,6 @@ Les centres régionaux en antibiothérapie (CRAtb) ont pour vocation d’être d
 Montants 2021 (en CP) : 2,1M€ contre 1,1 M€ en 2020 (imputation 1.2.35)
 
 <!-- p. 32 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 # Usages territoriaux du FIR
 
@@ -816,7 +790,6 @@ Programme d’alimentation Nutripop en collaboration avec l’IREPS
 citoyennes
 
 <!-- p. 33 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 ARS BOURGOGNE-FRANCHE-COMTÉ
 
@@ -845,7 +818,6 @@ PLANS « MIEUX ÊTRE DES JEUNES EN CORSE »ET « SPORT SANTÉ »
 La politique de prévention a conduit l’ARS, compte tenu des situations répétées de confinement et des incertitudes liées à l’évolution de la pandémie Covid‑19 à mettre en place un plan « mieux être des jeunes en Corse » dès 2021, plan maintenu en 2022 pour lutter contre la souffrance psychique, et d’engager un programme d’actions spécifiques « santé sport bien être » pour réduire les risques liés à la sédentarité. Ce plan a permis de renforcer les actions sur le territoire par une approche alliant des modes d’intervention de la prévention à l’accès à l’offre : Accompagner dans le cadre de programmes d’actions de prévention le développement de la capacité des professionnels et accompagnants à développer les compétences psychosociales des enfants, des jeunes ainsi que celles des professionnels, Renforcer les MDA notamment par l’extension d’une antenne sur le territoire de la Balagne (haute Corse), Remobiliser les partenaires de la Corse du sud pour ouvrir une MDA à Ajaccio et renforcer celle de l’extrême sud, Augmentation de la prise en charge de vacations de psychologues et renfort des Points écoute jeune portés par les missions locales. Pour faciliter l’accès aux consultations de psychologues, la mise en œuvre d’une plateforme d’orientation a été réalisée, L’action de l’espace santé jeune s’est centrée sur des territoires d’intervention prioritaires sur des critères de vulnérabilité sociale, En complément du volet ressources humaines des actions de communication (affiche, réseaux sociaux, médias, etc.) auprès du grand public et professionnels de santé sur l’offre de prise en charge en santé mentale des jeunes ont été produites, La mise en place progressive à compter d’août 2021 a permis d’établir une permanence de 9h à 12h un samedi sur deux soit 193 permanences et le suivi de 80 jeunes, Travailler auprès des parents en facilitant l’accès à des programmes probants en psychoéducation auprès des parents ayant des enfants ou adolescents présentant des troubles du comportement en partenariat avec l’UNAFAM, Densifier le premier recours à travers les structures d’exercice coordonné. Le développement de la stratégie « sport santé » s’est poursuivie en 2021. Cela s’est traduit par la reconnaissance d’une nouvelle maison sport santé ainsi que 12 projets déclinés sur l’ensemble du territoire et visant différents publics notamment les publics atteints de diabètes, de maladies cardiovasculaires et les populations les plus éloignées de la pratique sportive en raison de leur âge et/ou en raison de leur situation de précarité. À ces 2 dispositifs peuvent être intégrées les maisons des adolescents (339 K€ en 2021), avec une approche un peu différente mais dont la thématique et les objectifs sont similaires, la santé et le bien être des jeunes (structures de prises en charge des adolescents, prévention, lutte contre l’obésité, etc.).
 
 <!-- p. 34 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 ARS GRAND EST
 
@@ -868,7 +840,6 @@ PROGRAMME BIEN-ÊTRE DES POPULATIONS DE L’INTÉRIEUR
 Depuis septembre 2017, la Direction générale de l’Agence régionale de santé (ARS) de Guyane a mobilisé des budgets exceptionnels pour le programme « Bien-être des populations de l’intérieur de Guyane ». L’originalité du programme tient notamment à son interdisciplinarité, dans son financement et dans sa mise en œuvre. Depuis 2022, le programme est en cours de restructuration opérationnelle afin de stabiliser ses actions dans la durée et au plus près des habitants concernés par le programme. Le programme BEPI vise à engager des interventions médico-sociales et de promotion de la santé avec la vision partagée avec les populations concernées pour améliorer le « Bien-être physique, mental, social et culturel » tel qu’il peut être appréhendé par les populations les communes de l’intérieur de Guyane. Le programme s’inscrit dans les réponses apportées par l’ARS de Guyane aux différentes recommandations du rapport Archimbaud-Chapdelaine de 2015. Les cibles principales du programme sont les facteurs protecteurs des tentatives de suicide identifiés dans la littérature : les facteurs individuels (aspirations positives, bien-être individuel, l’image de soi positive), les facteurs collectifs (relations intra et extrafamiliales), les facteurs communautaires (normes sociales positives) et une mobilisation des activités culturelles et traditionnelles. L’une des originalités du programme tient dans le partenariat étroit l’ARS Guyane, concepteur et financeur du programme, et le porteur du programme. Ce mode d’intervention original a été retenu car il permet à l’autorité publique de bénéficier des moyens de gestion, de la souplesse associative et de la robustesse administrative du partenaire. C’est cette combinaison qui permet à des porteurs de projets de ne pas être confrontés aux obstacles habituels dans l’accès aux financements publics (littératie, exigences juridiques et techniques, formulaires CERFA, etc.).
 
 <!-- p. 35 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 ARS MAYOTTE
 
@@ -892,7 +863,6 @@ Perspectives 2022
 - consolider la montée en compétence des acteurs via des formations simples et pratiques sur la santé et poursuivre l’animation territoriale de ces initiatives en lien avec l’implantation des contrats locaux de santé sur le territoire (sécuriser les actions).
 
 <!-- p. 36 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 ARS PAYS DE LA LOIRE
 
@@ -929,14 +899,12 @@ Budget 2021
 MILDECA (11 000 €).
 
 <!-- p. 37 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 # MISSION 2
 
 Organisation et promotion de parcours de santé coordonnés et amélioration de la qualité et de la sécurité de l’offre sanitaire et médico-sociale
 
 <!-- p. 38 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 # Le périmètre de la mission 2
 
@@ -962,7 +930,6 @@ Les budgets FIR financent, sur décision des ARS, des actions, des expérimentat
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 Répartition des dépenses au sein de la Mission 2
 
@@ -989,7 +956,6 @@ en charge de l’offre sanitaire
 8 % Amélioration de la qualité et la sécurité des soins et des prises en charge de l’offre médico-sociale
 
 <!-- p. 40 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 # Principaux postes de dépense
 
@@ -1016,7 +982,6 @@ Chaque DAC est composé d’une équipe pluri-professionnelle (médecins, infirm
 En 2021, les crédits employés pour des dispositifs d’appui à la coordination de parcours de santé complexes et aux dispositifs connexes représentent 234,8 M€ répartis comme suit :
 
 <!-- p. 41 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 <!-- tableau id=p041-t076 pages=41 -->
 |  |  |
@@ -1052,7 +1017,6 @@ Une aide financière transitoire, correspondant à une diminution du taux d’ab
 Ce taux d’abattement de 30 % était appliqué sur les interventions concernées par la tarification conventionnelle générale avec abattement de garde. La liquidation de l’aide financière est assurée par l’Assurance Maladie, par calcul a posteriori de la différence entre la facturation effectuée selon les dispositions conventionnelles en vigueur (abattement de 60 %) et le montant dû en appliquant un abattement ramené à 30 %. Les CPAM informent ensuite les ARS des montants ainsi versés qui sont in fine supportés par le FIR. Par ailleurs, une aide exceptionnelle visant à compenser le manque à gagner pour les transporteurs sanitaires dans le cadre du report à 2022 de l’entrée en vigueur des revalorisations prévues par l’avenant 10 pour les transports urgents pré-hospitaliers a été mise en place au second semestre 2021. 19 millions d’euros ont été versés au titre de cette aide en 2021. Le versement de cette aide s’est également achevé à la fin du premier trimestre 2022
 
 <!-- p. 42 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 #### Groupe d’entraide mutuelle
 
@@ -1093,7 +1057,6 @@ Les ARS co-financent via leurs budgets FIR les MDA qui ne sont pas rattachées �
 Montants 2021 (en CP) : 32,2 M€ contre 31 M€ en 2020 (imputation 2.3.1).
 
 <!-- p. 43 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 #### Centres périnataux de proximité
 
@@ -1112,7 +1075,6 @@ Le dispositif d’emploi accompagné a été créé par la loi du 8 août 2016 r
 Montants 2021 (en CP) : 21,8 M€ contre 13,8 M€ en 2020 (imputation 2.4.16).
 
 <!-- p. 44 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 # Les nouveaux dispositifs financés par les budgets FIR en 2021
 
@@ -1129,7 +1091,6 @@ Les PTSM sont des outils de déclinaison de la politique de santé mentale, éla
 Montants 2021 (en CP) : 3 M€ (imputation 2.1.15).
 
 <!-- p. 45 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 #### Services de soins infirmiers à domicile (SSIAD) renforcés
 
@@ -1147,7 +1108,6 @@ Le dispositif a été expérimenté dans dix ARS en 2020, il a été étendu à 
 Montants 2021 (en CP) : 1,6 M€ contre 195 000 € en 2020 (imputation 2.4.18).
 
 <!-- p. 46 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 # Usages territoriaux du FIR
 
@@ -1242,7 +1202,6 @@ ophtalmologique de
 1er recours
 
 <!-- p. 47 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 ARS BRETAGNE
 
@@ -1275,7 +1234,6 @@ Dès son lancement qui a eu lieu le 10 septembre 2021 au cours des Rencontres Br
 Les parcours d’entrée et de prise en soins étaient décrits et les modalités de formations des acteurs de santé, prérequis indispensable pour adhérer au réseau étaient précisées. À ce jour, la mise en œuvre de la filière est effective avec les RCP de recours, les formations, le site internet.
 
 <!-- p. 48 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 ARS CENTRE-VAL DE LOIRE
 
@@ -1361,7 +1319,6 @@ Activités acquises
 Juin 19 Juillet 19Août 19 Sept. 19 Nov. 19 Déc.19 Janv. 20 Fév. 20 Mars 20 Avril 20 Mai 20 Juin 20 Juilt. 20 Août 20 Sept. 20Nov.20 Déc.20 Janv.21 Fév.21 Mars 21 Avril 21
 
 <!-- p. 49 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 ARS GRAND EST
 
@@ -1380,7 +1337,6 @@ Au regard des enjeux sur le territoire et du contexte de la création de 36 loge
 Sont proposées les activités suivantes : aide aux démarches administratives, jeux de société, cinéma, cuisine équilibrée, utilisation des outils numériques, fitness, bélè, jeux traditionnels. Le dispositif a été mis en œuvre début février 2021 mais a été suspendu au cours de l’année du fait du contexte de la crise sanitaire. Les premiers éléments d’évaluation montrent une satisfaction globale des résidents mais la nécessité d’étendre les activités à l’ensemble des résidents. Sur l’année 2022, le recrutement d’animateur et la mise en place d’un COPIL et d’un COTECH permettront d’assurer un suivi et une évaluation du dispositif mis en place en 2021.
 
 <!-- p. 50 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 ARS NORMANDIE
 
@@ -1420,7 +1376,6 @@ Un comité de pilotage est mis en place afin de suivre cette action contractuali
 - cette action a été accompagnée à hauteur de 114 500 € en 2021 par le FIR (financement prévisionnel année pleine de 229 000 €) qui perdura sur la durée du CTSM.
 
 <!-- p. 51 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 ARS NOUVELLE-AQUITAINE
 
@@ -1449,7 +1404,6 @@ Les structurations sont en cours de formalisation. Des actions de coordination a
 Afin de répondre aux réquisitions judiciaires, les examens médico-légaux ou les expertises (psychologiques, etc.) sont effectués au sein ou à proximité de l’UAPED. L’enjeu important est aussi la bonne coopération mise en place avec les spécialistes locaux de proximité dans le cadre de la prise en charge des psycho-traumatismes en pédiatrie. L’objectif est que le schéma régional soit finalisé dès 2023 sur la base d’un annuaire régional stabilisé et publié sur le site de l’ARS. L’évaluation et le suivi de l’activité devra être assuré par l’ARS en lien avec les délégations départementales.
 
 <!-- p. 52 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 ARS PROVENCE-ALPES-CÔTE D’AZUR
 
@@ -1476,12 +1430,10 @@ Cette action expérimentale a bénéficié d’un financement FIR pendant 4 ans 
 - l’observation d’un élève dans la classe pour améliorer son suivi en classe ;
 
 <!-- p. 53 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 # MISSION 3 Permanence des soins et amélioration de la répartition des professionnels et des structures de santé sur le territoire
 
 <!-- p. 54 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 # Le périmètre de la mission 3
 
@@ -1505,7 +1457,6 @@ Les budgets FIR financent, sur décision des ARS, des actions, des expérimentat
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 Répartition des dépenses au sein de la mission 3
 
@@ -1530,7 +1481,6 @@ maisons médicales de garde
 69 % Permanence des soins en établissement de santé
 
 <!-- p. 56 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 # Principaux postes de dépense
 
@@ -1555,7 +1505,6 @@ L’autre aspect de la PDSA est la mise en place de structures ad hoc, en partic
 Montants 2021 (en CP) : 15,5 M€ contre 14,3 M€ en 2020 (imputation 3.2)
 
 <!-- p. 57 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 # Les nouveaux dispositifs financés sur les budgets FIR des ARS en 2021
 
@@ -1568,7 +1517,6 @@ Issue du Pacte de refondation des urgences puis réaffirmée dans le cadre du S�
 Montants 2021 (en CP) : 10,1 M€
 
 <!-- p. 58 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 # Usages territoriaux du FIR
 
@@ -1663,7 +1611,6 @@ autour de l’attractivité et la
 permanence des soins
 
 <!-- p. 59 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 ARS GUADELOUPE
 
@@ -1704,7 +1651,6 @@ Ce dispositif prévoit un niveau d’intervention à hauteur de 40 % du montant 
 Chaque dossier est instruit par un Comité d’instruction composé à parité entre l’ARS et l’URPS médecins, auquel participe également le Conseil Régional d’IDF potentiel co-financeur. Ce comité d’instruction arbitre les décisions de financements après avis pris auprès des délégations départementales de l’ARS sur les projets candidats.
 
 <!-- p. 60 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 Doté en 2017 d’un budget prévisionnel de 50 millions d’euros sur 5 ans, ce dispositif a permis d’accompagner 242 projets franciliens, pour un montant global de 46,7 millions d’euros à fin 2021, dont 9,5 M€ au titre de l’exercice 2021. 2/3 des structures financées sont des cabinets de groupe et 1/3 des MSP. 75 % des projets financés sont déjà ouverts et en fonctionnement.
 
@@ -1739,12 +1685,10 @@ Les perspectives L’agence, en accord avec les acteurs prévoit de consolider l
 446 décisions de consultations chez un professionnel de santé ont été prises.
 
 <!-- p. 61 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 # MISSION 4 Efficience des structures sanitaires et médico-sociales et amélioration des conditions de travail de leurs personnels
 
 <!-- p. 62 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 # Le périmètre de la mission 4
 
@@ -1753,7 +1697,6 @@ Les budgets FIR financent, sur décision des agences régionales de santé, des 
 des actions visant à améliorer la performance des structures sanitaires, des opérations d’investissement ou de mutualisation des moyens des professionnels et des structures. Enfin ils financent des actions dans le domaine des ressources humaines en santé (amélioration des conditions de travail, de gestion prévisionnelle des métiers, des emplois et des compétences, aides individuelles et compléments de rémunération, actions de reconversion, etc.)
 
 <!-- p. 63 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 <!-- tableau id=p063-t084 pages=63 -->
 - **Titre** : Tableau des dépenses FIR 2019-2021 pour la mission 4 (en CP, en M€)
@@ -1778,7 +1721,6 @@ des actions visant à améliorer la performance des structures sanitaires, des o
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 Répartition des dépenses au sein de la mission 4
 
@@ -1811,7 +1753,6 @@ Au sein de la mission 4, plus de 800 M€ sont consacrés aux opérations de mod
 Cette nouvelle ligne a été créé dans un souci de transparence sur les financements apportés par les ARS pour aider les établissements en rupture de trésorerie. Sa mise en œuvre explique la diminution des montants affichés sur la ligne « opérations de modernisation d’adaptation et de restructuration des établissements ou de leurs groupements » (imputation 4.2) et en son sein la ligne « aide à la contractualisation » sur laquelle était antérieurement imputée ces montants (75,2 M€ en 2021 contre 163,4 M€ en 2020).
 
 <!-- p. 65 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 # Nouveaux dispositifs financés sur le FIR en 2021
 
@@ -1822,7 +1763,6 @@ Les mesures de revalorisation des personnels hospitaliers prévus dans le cadre 
 Circulaire DGOS/R1/2021/87 du 21 avril 2021 relative à la première campagne tarifaire et budgétaire 2021 des établissements de santé.
 
 <!-- p. 66 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 # Usages territoriaux du FIR
 
@@ -1919,7 +1859,6 @@ de veille active des situations de trésorerie des établissements publics de
 santé (COREVAT)
 
 <!-- p. 67 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 ARS AUVERGNE-RHÔNE-ALPES
 
@@ -1956,7 +1895,6 @@ Partant du constat des difficultés rencontrées par les professionnels du secte
 Cette action de formation, dispensée par l’INFIPP suite à un appel d’offre, constitue un levier dans le cadre de la politique de transformation de l’offre, puisqu’elle appelle les professionnels à se réinterroger, puis à adapter leurs pratiques professionnelles et leur cadre d’exercice, eu égard à la mise en œuvre d’une politique inclusive. Malgré le contexte de la crise sanitaire de la Covid-19, les formations ont été maintenues. Financée en intégralité par l’ARS Grand Est à hauteur de 170 000 €, ce sont 209 professionnels qui en ont bénéficié à ce jour.
 
 <!-- p. 68 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 ARS ÎLE-DE-FRANCE
 
@@ -1993,7 +1931,6 @@ Le 31 décembre 2019, l’ARS a lancé un appel à projets (AAP) avec pour objec
 Les enjeux actuels en termes de démographie médicale, de garantie des conditions techniques de fonctionnement et d’implantation des activités de soins ainsi que d’organisation de la continuité et de la permanence des soins conduisent les établissements de santé à réfléchir à la constitution d’équipes médicales de territoire.
 
 <!-- p. 69 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 Au-delà des travaux déjà engagés, au sein de chaque GHT, l’AAP vise à renforcer les perspectives de mise en œuvre du PMP de chaque GHT et de gradation des soins, à travers une meilleure coordination des équipes médicales tant en termes d’usage de temps médical que de procédures, de modalités de gouvernance et de fonctionnement des filières et d’activités de soins priorisées. 15 équipes médicales de territoires ont été identifiées. 196 K€ avait été versés en 2020 pour amorcer le dispositif. En 2021, 588 K€ ont été consacrés sur le FIR à ces EMT en fonction de l’avancée des projets (protocole et procédure de prises en charge, temps médicaux partagés et recrutement de coordonnateur médical).
 
@@ -2024,12 +1961,10 @@ Par ailleurs, des financements spécifiques expérimentaux ont ciblé en périod
 En adéquation avec la signature des CTSM, la gestion du FIR PTSM est déléguée aux DT à partir de 2022. La première année de déclinaison des CTSM signés exigera des moyens supplémentaires, du fait d’une formalisation de programmes d’actions annuels. Une stratégie régionale du financement de déploiement des formations aux PSSM, eu égard aux demandes formulées au sein des PTSM, devra être clairement définie.
 
 <!-- p. 71 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 # MISSION 5 Développement de la démocratie sanitaire
 
 <!-- p. 72 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 # Le périmètre de la mission 5
 
@@ -2058,7 +1993,6 @@ Répartition des dépenses au sein de la mission 5
 40 % Recueil de la parole des usagers et citoyens
 
 <!-- p. 73 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 Cette mission correspond aux actions visant à renforcer l’exercice de la démocratie sanitaire dans le cadre notamment des thématiques suivantes :
 
@@ -2083,7 +2017,6 @@ En revanche, la mission 5 ne finance pas :
 Par ailleurs, les crédits de la mission 5 n’ont pas vocation à être utilisés pour financer le fonctionnement des conférences régionales de la santé et de l’autonomie (CRSA) qui est couvert par des crédits du budget de fonctionnement des ARS (article D. 1432-53 du CSP).
 
 <!-- p. 74 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 # Usages territoriaux du FIR
 
@@ -2166,7 +2099,6 @@ Organisation de webinaires sur le parcours santé cancer
 Livret pédagogique présentant les conseils de vie sociale à destination de la population
 
 <!-- p. 75 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 ARS AUVERGNE-RHÔNE-ALPES
 
@@ -2209,7 +2141,6 @@ APPEL À PROJETS « PATIENTS PARTENAIRES EN CANCÉROLOGIE »
 L’objectif est d’améliorer la qualité de la prise en charge et de l’accompagnement des patients atteints de cancer en leur proposant une ressource complémentaire au système de soin classique : le soutien de patients partenaires rémunérés. 7 établissements de santé et plusieurs patients partenaires participent aujourd’hui à cette expérimentation. L’ARS Nouvelle-Aquitaine dote ces établissements de santé à hauteur de 25 000 €/an pour un temps partiel (mi-temps) pendant une durée de 18 mois. Le patient partenaire est soumis à un contrat de travail avec l’établissement de santé d’une durée de trois ans dont 18 mois financé par l’ARS Nouvelle-Aquitaine. plusieurs COPILS ont été organisés en 2021 et 2022 Une formation a été organisée en partenariat avec l’Université de Patients (Paris-Sorbonne) sur plusieurs sessions. Plusieurs patients-partenaires ont commencé officiellement leurs activités avec une bonne intégration de ces derniers à l’établissement et une forte demande des patients. Une évaluation du dispositif va être menée en 2022-2023.
 
 <!-- p. 76 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 ARS OCCITANIE
 
@@ -2248,7 +2179,6 @@ ANNEXE N° 6
 Dépenses FIR 2021 par destination, en AE et en CP
 
 <!-- p. 79 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 ## Annexe n° 1
 
@@ -2273,7 +2203,6 @@ FIR : fonds d’intervention régional FLCA : Fonds de lutte contre les addict
 GEM : groupe d’entraide mutuelle GHT : groupement hospitalier de territoire
 
 <!-- p. 80 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 # H
 
@@ -2304,7 +2233,6 @@ TAP : Tester, Alerter, Protéger U
 URPS : union régionale des professionnels de santé UNAASS : union nationale des associations agréées d’usagers du système de santé URAASS : union régionale des associations agréées d’usagers du système de santé
 
 <!-- p. 81 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 ## Annexe n° 2
 
@@ -2342,7 +2270,6 @@ ARS pour l’utilisation du fonds ; — émet un avis sur la répartition des c
 Le secrétariat général des ministères chargés des affaires sociales (SGMCAS) coordonne, en lien avec l’ensemble des directions du ministère et la Caisse nationale de solidarité et de l’autonomie (CNSA), le pilotage opérationnel du FIR. Cette action s’incarne notamment au travers de la préparation des grands rendez-vous budgétaires et de l’élaboration du rapport d’activité FIR remis au Parlement. Le SGMCAS assure également le pilotage du plan d’amélioration continue du FIR et le respect de ses principes spécifiques définis par le législateur, notamment en matière de non-fléchage des crédits. Il anime en outre, depuis 2019, l’exercice de dialogue de gestion annuel FIR avec l’ensemble des ARS. Au sein du SGMCAS, la direction des finances, des achats et des services (DFAS) assure le rôle de tutelle budgétaire des ARS, ce qui inclut l’approbation des budgets FIR.
 
 <!-- p. 82 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 AU NIVEAU RÉGIONAL Depuis le 1er janvier 2016, les ARS assurent la gestion budgétaire et comptable du FIR au travers d’un budget annexe qui permet de gérer les crédits de façon pluriannuelle pour plus de cohérence, d’efficience et de lisibilité. Dans ce cadre, elles assurent l’intégralité du circuit des dépenses au titre du FIR, à l’exception de dépenses que les caisses primaires d’assurance maladie (CPAM) payent directement auprès des professionnels de santé libéraux, et qui leur sont ensuite remboursées par le FIR. La gestion du FIR s’inscrit dans le cadre du décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique (dit « décret GBCP »). Par ailleurs, le budget annexe FIR ainsi que le compte financier de chaque ARS sont soumis à l’approbation de leur conseil de surveillance respectif. Celui-ci est composé de 25 personnes ayant voix délibérative : 5 représentants de l’État, 9 représentants des partenaires sociaux de l’Assurance Maladie, 4 représentants des collectivités territoriales, 3 représentants des usagers, 4 personnalités qualifiées. Les ARS pilotent l’utilisation du FIR en application des orientations nationales adaptées en fonction des spécificités territoriales et en cohérence avec les projets régionaux de santé (PRS). Les modalités de pilotage du fonds d’intervention régional diffèrent selon les ARS, particulièrement en matière d’organisation interne. À titre d’illustration, les référents FIR des ARS, interlocuteurs du secrétariat général dans le cadre du pilotage national du FIR, peuvent occuper leurs fonctions au sein de direction des financements, de direction de la stratégie, des directions des affaires financières/agences comptables… Parmi les activités de pilotage du FIR régional peuvent être notamment mis en exergue :
 
@@ -2370,7 +2297,6 @@ LES AMÉNAGEMENTS JURIDIQUES AU PRINCIPE DE FONGIBILITÉ
 - Les crédits « sanctuarisés » L’article 36 de la LFSS 2014 concernant le programme Expérimentations de télémédecine pour l’amélioration des parcours en santé (ÉTAPES), ainsi que l’article 92 de la loi du 26 janvier 2016 de modernisation de notre système de santé, pour l’accompagnement d’une série de projets, portent dérogation au principe de fongibilité : les crédits délégués au titre de ces dispositifs ne peuvent être affectés au financement d’autres activités.
 
 <!-- p. 83 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 ## Annexe n° 3
 
@@ -2399,7 +2325,6 @@ Modifié par ordonnance n°2018-20 du 17 janvier 2018 – art. 10 Un fonds d’
 - 1° À la promotion de la santé et à la prévention des maladies, des traumatismes, du handicap et de la perte d’autonomie ;
 
 <!-- p. 84 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 - 2° À l’organisation et à la promotion de parcours de santé coordonnés ainsi qu’à la qualité et à la sécurité de l’offre sanitaire et médico-sociale ;
 - 3° À la permanence des soins et à la répartition des professionnels et des structures de santé sur le territoire ;
@@ -2425,7 +2350,6 @@ Créé par loi n°2017-1836 du 30 décembre 2017 – art. 69 Par dérogation a
 Modifié par loi n°2017-1836 du 30 décembre 2017 – art. 69 Les orientations nationales du fonds sont déterminées par le Conseil national de pilotage des agences régionales de santé. La répartition régionale des crédits est fixée chaque année par arrêté des ministres chargés de la santé, du budget, de la sécurité sociale, des personnes âgées et des personnes handicapées, après avis du conseil national de pilotage des agences régionales de santé. Les crédits du fonds, délégués aux agences régionales de santé, sont gérés dans le cadre du budget annexe mentionné à l’article L. 1432-5. Le paiement des dépenses des budgets annexes des agences régionales de santé peut être confié, par arrêté des ministres chargés de la santé, du budget et de la sécurité sociale, à un organisme chargé de la gestion d’un régime obligatoire de l’assurance maladie lorsque les sommes sont directement versées aux professionnels de santé. Les crédits des budgets annexes non consommés en fin d’exercice peuvent être reportés sur l’exercice suivant, dans la limite d’un plafond fixé par arrêté des ministres chargés de la sécurité sociale et de la santé. Les sommes notifiées par les agences régionales de santé au titre d’un exercice pour des actions, expérimentations et structures financées par les crédits du fonds sont prescrites au 31 décembre du troisième exercice suivant celui de leur notification. Les crédits non consommés qui ne sont pas reportés sur l’exercice suivant et les crédits correspondant aux sommes notifiées prescrites sont pris en compte pour le calcul du montant des crédits attribués l’année suivante au titre du fonds d’intervention régional fixé par l’arrêté mentionné au deuxième alinéa du présent article. En vue d’assurer un suivi de l’utilisation des dotations affectées au fonds d’intervention régional, le ministre chargé de la santé est informé de l’exécution des budgets annexes, dans des conditions fixées par décret. Un bilan de l’exécution des budgets et des comptes de l’année précédente, élaboré sur la base des données transmises par chaque agence régionale de santé, est adressé au Parlement avant le 15 octobre de chaque année. Ce bilan contient notamment une analyse du bien-fondé du périmètre des actions mentionnées à l’article L. 1435-8, de l’évolution du montant des dotations régionales annuelles affectées au fonds ainsi qu’une explicitation des critères de répartition régionale.
 
 <!-- p. 85 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 - Article L. 1435-11 du CSP précisant que les modalités d’application des mesures prévues aux articles L. 1435-8 à L. 1435-11 sont fixées par décret en Conseil d’État
 
@@ -2448,7 +2372,6 @@ Le II précise les principaux dispositifs et actions relevant de la mission 2 du
 Le III précise les principaux dispositifs et actions relevant de la mission 3 du FIR : permanence des soins et répartition des professionnels et des structures de santé sur le territoire. III. - Au titre des missions mentionnées au 3° de l’article L. 1435-8, le fonds participe notamment au financement : 1° Des rémunérations forfaitaires versées en application de l’article R. 6315-6 aux médecins qui participent à la permanence des soins ; 2° Des actions ou des structures qui concourent à l’amélioration de la permanence des soins ambulatoires, en particulier les maisons médicales de garde ; 3° De la permanence des soins en établissement de santé mentionnée à l’article L. 6111-1-3, dans le respect des dispositions de l’article R. 6111-49 ;
 
 <!-- p. 86 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 4° Des actions favorisant une meilleure répartition géographique des professionnels de santé, en particulier au sein des dispositifs mentionnés à l’article L. 6323-5.
 
@@ -2469,7 +2392,6 @@ Sous-section 2 : Organisation et fonctionnement
 Modifié par décret n°2015-1230 du 2 octobre 2015 – art. 2 Le montant de la charge de la dotation fixé chaque année par l’arrêté mentionné au 1° de l’article L. 1435-9 est réparti entre les régimes obligatoires de base d’assurance maladie au prorata du montant des prestations en nature de l’assurance maladie et maternité du dernier exercice connu servies par chacun des régimes. Un arrêté conjoint des ministres chargés de la sécurité sociale et du budget détermine les conditions de versement de ces montants à la Caisse nationale de l’assurance maladie des travailleurs salariés par les autres régimes.
 
 <!-- p. 87 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 - Article R. 1435-25 du CSP relatif à l’adoption de l’arrêté interministériel fixant le montant attribué à chaque ARS et aux règles d’engagement, de liquidation et de paiement des crédits en l’absence de budget annexe
 
@@ -2498,7 +2420,6 @@ Lorsque l’opération à financer concerne plusieurs régions, les directeurs g
 Modifié par décret n°2019-406 du 2 mai 2019 – art. 2 I. - L’octroi des financements est, sous réserve des dispositions du II, subordonné à la conclusion entre l’agence régionale de santé et l’organisme ou le bénéficiaire concerné :
 
 <!-- p. 88 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 1° Soit de l’un des contrats prévus aux articles L. 1435-3, L. 1435-4 et L. 6147-12 ; 2° Soit d’un contrat spécifique. Ce contrat mentionne l’objet des actions, des expérimentations ou des structures financées, les conditions de leur prise en charge financière et de leur évaluation ainsi que les engagements pris par le bénéficiaire. Il comporte les autres mentions prévues à l’article 10 de la loi n° 2000-321 du 12 avril 2000 relative aux droits des citoyens dans leurs relations avec les administrations.
 
@@ -2529,7 +2450,6 @@ Créé par décret n°2012-271 du 27 février 2012 – art. 1 Le Conseil nationa
 Créé par décret n°2012-271 du 27 février 2012 – art. 1 Le fonds d’intervention régional est soumis au contrôle économique et financier de l’État dans les conditions fixées par le décret n° 55-733 du 26 mai 1955.
 
 <!-- p. 89 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 #### Autres textes réglementaires relatifs au FIR
 
@@ -2592,7 +2512,6 @@ R1/5C/1A/2018/266 du 21 décembre 2018 relative aux opérations de fongibilité 
 - Circulaire n° SG/2015/152 du 28 avril 2015 relative aux modalités de mise en œuvre du fonds d’intervention régional en 2015
 
 <!-- p. 90 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 - Circulaire n° SG/2016/165 du 23 mai 2016
 
@@ -2611,7 +2530,6 @@ ARS/2021/54 du 12 février 2021 relative aux modalités de mise en oeuvre du Fon
 - Circulaire n° SG/2020/65 du 21 avril 2020 relative aux modalités de mise en œuvre du fonds d’intervention régional en 2020
 
 <!-- p. 91 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 ## Annexe n° 4
 
@@ -2644,7 +2562,6 @@ ARS/2021/54 du 12 février 2021 relative aux modalités de mise en oeuvre du Fon
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 <!-- tableau id=p092-t254 pages=92 -->
 | Mission 3 2020 | 2021 | Mission 4 2020 | 2021 | Mission 5 2020 | 2021 |
@@ -2670,7 +2587,6 @@ ARS/2021/54 du 12 février 2021 relative aux modalités de mise en oeuvre du Fon
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 <!-- tableau id=p093-t118 pages=93-101 -->
 - **Titre** : Annexe n° 5
@@ -2884,7 +2800,6 @@ ARS/2021/54 du 12 février 2021 relative aux modalités de mise en oeuvre du Fon
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
 
 <!-- p. 102 -->
 

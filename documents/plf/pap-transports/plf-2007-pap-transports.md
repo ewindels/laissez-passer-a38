@@ -124,12 +124,10 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2007 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS TRANSPORTS 9 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS DE LA MISSION
 
 <!-- p. 10 -->
-<!-- entete-page: 10 TRANSPORTS RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2007 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PAR PROGRAMME
 
@@ -149,7 +147,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2007 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS TRANSPORTS 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -217,10 +214,8 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2007 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS TRANSPORTS 13 -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 TRANSPORTS RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2007 -->
 
 ### PRÉSENTATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -277,10 +272,8 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2007 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS TRANSPORTS 15 -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2007 Réseau routier national Programme n° 203 17 -->
 
 ### PROGRAMME 203
 
@@ -300,7 +293,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Réseau routier national Programme n° 203 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -325,7 +317,6 @@ Le réseau routier français assure près de 80 % des transports intérieurs de 
 - d’autre part, s’agissant de la maîtrise d’ouvrage des investissements, à 21 services placés dans les directions régionales de l’équipement. Cette réduction très sensible du nombre des services déconcentrés intervenant dans le domaine routier a notamment pour objectifs d’optimiser la répartition des moyens, de réaliser des gains de productivité, de permettre un pilotage et un dialogue de gestion plus performant et de développer des politiques d’achat permettant de réduire les dépenses tout en améliorant la qualité du service offert aux usagers.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2007 PROJET ANNUEL DE PERFORMANCES Programme n° 203 Réseau routier national 19 -->
 
 Le principe de la séparation des missions de maîtrise d’ouvrage et de maîtrise d’œuvre et leur professionnalisation s’inscrivent résolument dans une perspective de maîtrise des coûts et des délais des opérations d’investissement. Le recentrage de l’Etat sur un réseau structurant resserré et le lancement d’une nouvelle politique d’aménagement de ce réseau au travers de l’établissement de programmes de développement et de modernisation d’itinéraires qui viendront se substituer aux contrats Etat-régions, constituent un contexte favorable au développement d’une gestion plus performante. On peut en effet en attendre une meilleure allocation des crédits d’investissement sur un nombre plus limité d’opérations, conduisant à des économies de procédures et de coûts. La direction générale des routes est elle-même en voie de réorganisation afin d’être en mesure d’assurer un pilotage rénové des services qui lui sont rattachés et un contrôle renforcé des concessions autoroutières dont les titulaires ont été privatisés. Compte tenu du changement de périmètre du programme « Réseau routier national » et de la réorganisation évoquée ci-avant, qui obligent à une actualisation des bases de données et des pratiques, certains indicateurs et leurs valeurs cibles devront être affinés au cours des prochains exercices. La priorité a en effet été donnée depuis deux ans à la conception de la réforme et à sa mise en place, menées parallèlement à la mise en œuvre d’un programme d’études et d’investissements routiers et autoroutiers important. Au deuxième semestre de 2006, environ 8000 agents doivent quitter leur affectation actuelle pour rejoindre les nouveaux services qui viennent d’être créés. Une période de stabilisation de la nouvelle organisation, qui entraîne aujourd’hui des coûts non récurrents de mise en place, sera nécessaire pour pouvoir mesurer son efficacité. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -348,7 +339,6 @@ Le principe de la séparation des missions de maîtrise d’ouvrage et de maîtr
 - INDICATEUR 3.2 : État des ouvrages d’art.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Réseau routier national Programme n° 203 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -377,7 +367,6 @@ Le principe de la séparation des missions de maîtrise d’ouvrage et de maîtr
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 203 Réseau routier national 21 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -404,7 +393,6 @@ Le principe de la séparation des missions de maîtrise d’ouvrage et de maîtr
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Réseau routier national Programme n° 203 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 <!-- tableau id=p022-t237 pages=22 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -430,7 +418,6 @@ Le principe de la séparation des missions de maîtrise d’ouvrage et de maîtr
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 203 Réseau routier national 23 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -454,7 +441,6 @@ Action n°02 (94,79%)
 Action n°03 (5,21%)
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Réseau routier national Programme n° 203 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -475,7 +461,6 @@ ACTION n° 02 : Entretien et exploitation
 ACTION n° 03 : Politique technique, action internationale et soutien au programme
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 203 Réseau routier national 25 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -490,7 +475,6 @@ Cette action a pour objet le développement du réseau routier national concéd�
 - les mises aux normes autoroutières de certains axes déjà aménagés à 2 fois 2 voies ;
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Réseau routier national Programme n° 203 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 - les aménagements ponctuels destinés à améliorer le confort sur les axes non aménagés à 2 fois 2 voies (l’aménagement d’un créneau de dépassement sur la RN116 entre Villefranche et Montlouis et la suppression d’un passage à niveau sur la RN580 entre Bagnols et l’Ardoise par exemple) ;
 
@@ -509,7 +493,6 @@ Cette action regroupe l’entretien courant du réseau, l’exploitation de prox
 Les concessionnaires sont responsables, en application des contrats de concession de l’entretien et de l’exploitation du réseau dont ils ont la charge. Le responsable du programme « Réseau routier national » veille à l’adaptation de ces contrats et à leur respect.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 203 Réseau routier national 27 -->
 
 ### ACTION n° 03 Politique technique, action internationale et soutien au programme
 
@@ -526,7 +509,6 @@ Cette action menée en grande partie grâce aux moyens du Service d’études te
 - de contribuer au rayonnement international des techniques routières françaises tout en s’inspirant des bonnes pratiques étrangères. Dans ce cadre, les relations avec les pays de l’OCDE, notamment européens, sont privilégiées. Les relations avec l’Union européenne font également l’objet d’une attention toute particulière, afin de renforcer la synergie entre la politique technique qu’elle mène (à travers la production réglementaire et normative et les projets de recherche) et la politique technique française. À ce titre, le réseau technique du ministère est présent sur le champ de la normalisation européenne, pour défendre la politique technique routière et les intérêts économiques français. L’action recouvre le financement des dépenses de fonctionnement des services rattachés à la direction générale des routes, notamment le SETRA, le CETU et le CNPS ainsi que certaines dépenses de la direction générale des routes dont la masse salariale.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Réseau routier national Programme n° 203 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -565,7 +547,6 @@ Précisions méthodologiques : Sources des données : Fichier accidents géré p
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 203 Réseau routier national 29 -->
 
 Précisions méthodologiques : Sources des données : Fichier accidents géré par le SETRA pour le calcul du taux de tués par catégorie de voies. Explication sur la construction de l’indicateur : L’objectif de cet indicateur est de privilégier dans la programmation les opérations les plus efficaces sur le plan de la sécurité. Compte tenu du rendement décroissant des opérations visées (on commence en général par réaliser les opérations qui permettent d’épargner le plus grand nombre de vies pour le coût le plus faible), la fixation comme cible 2010 de la valeur 2005 est particulièrement ambitieuse. Le périmètre de cet indicateur recouvre les aménagements de sécurité, notamment les opérations relevant des plans régionaux d’aménagement de sécurité (PRAS) et de la démarche SURE. Il est calculé à partir de ratios théoriques par le réseau technique du ministère selon la nature des aménagements. Le gain entre la situation «avant» et «après» aménagement est calculé pour une année pleine en s’affranchissant de la date de mise en service. Champ : Réseau non concédé.
 
@@ -589,7 +570,6 @@ L’Etat doit veiller au développement du réseau routier pour répondre aux be
 - le coût kilométrique de construction, - la variation des coûts de construction par rapport aux prévisions faites lors de la déclaration d’utilité publique (maîtrise des coûts), - la mesure de la congestion, - la mesure de l’intérêt socio-économique des opérations routières. Les leviers d’actions pour améliorer les résultats de cette action sont, à budget constant, la mise en place de nouvelles organisations et de nouveaux modes de fonctionnement (travail par itinéraire dans le cadre des directions inter- départementales, renforcement de la maîtrise d’ouvrage, mise en place d’un contrôle de gestion renforcé) avec un objectif d’amélioration du professionnalisme et de l’efficience des interventions des services déconcentrés.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Réseau routier national Programme n° 203 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 <!-- tableau id=p030-t179 pages=30 -->
 - **Titre** : INDICATEUR 2.1 : Coût kilométrique de construction.
@@ -625,7 +605,6 @@ Précisions méthodologiques : Sources des données : Système d’information t
 - indicateur 3.1 : quotité du linéaire de routes nationales à 2 voies présentant un niveau de service dégradé : Cet indicateur mesure la quotité du linéaire de routes à 2 voies (1 dans chaque sens) sur lequel les usagers sont gênés pendant plus de 20% de la durée de leur parcours. La gêne est définie comme l’impossibilité de doubler. Elle dépend de l’importance du trafic et de la proportion de PL.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 203 Réseau routier national 31 -->
 
 Les valeurs fournies ont été calculées sur le périmètre du réseau routier national après transfert aux départements.
 
@@ -659,7 +638,6 @@ Le réseau routier national représente un patrimoine important dont la préserv
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Réseau routier national Programme n° 203 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 Précisions méthodologiques : Sources des données : Système d’information Image Qualité du Réseau National (IQRN) géré par le SETRA. Explication sur la construction de l’indicateur : Cet indicateur reflète l’état structurel des chaussées sur le réseau non concédé. Il s’agit ici d’adopter l’approche du gestionnaire, dont le souci permanent est de préserver le capital investi pour maintenir la valeur d’usage de la route. La démarche « image qualité des chaussées du réseau routier national (IQRN) » mise en œuvre depuis plus de 10 ans par la direction des routes permet d’évaluer tous les ans (avec une mise à jour annuelle par tiers) la performance de l’entretien des chaussées. IQRN permet entre autres, pour ce qui est spécifiquement de la structure de la chaussée, de calculer à partir d’un relevé visuel des dégradations de chaussée (hors simples dégradations de surface et défauts d’adhérence), une note patrimoine Np. Cette note, de 0 à 20, rend compte de l’état structurel de la chaussée : 20 pour une chaussée idéale et 0 pour les chaussées les plus dégradées. L'indicateur est la proportion de surface de chaussées pouvant être considérée comme en "bon" état structurel, c'est-à-dire pour laquelle la note patrimoine Np est supérieure à un seuil fixé. Cet indicateur est décliné en fonction des trois principales catégories de voies du réseau routier national après transfert. Les valeurs cibles sur le réseau routier national actuel sont obtenues par extrapolation des courbes d’évolution observées au cours des dernières années sur l’ensemble du réseau, en intégrant l’objectif de parvenir à un état structurel des chaussées relativement homogène dans toutes les catégories. Champs : Réseau non concédé. Les valeurs de l’indicateur sont relatives au réseau routier national avant transfert pour les années 2004 et 2005 et dans son périmètre après transfert pour les années 2006 et ultérieures. Des tests sont en cours pour une extension de cet indicateur aux chaussées béton (environ 200 km) aujourd’hui exclues. La transposition sur le réseau concédé a commencé avec les sociétés concessionnaires pour fournir un indicateur dont les données devraient être disponibles dans le PAP annexé au PLF 2008.
 
@@ -676,7 +654,6 @@ Précisions méthodologiques : Le libellé complet de cet indicateur est « Etat
 *   * * La plupart des indicateurs sont concernés par le transfert d’une partie du réseau routier national aux départements. Ce transfert modifie à la fois la consistance physique du réseau routier national (le linéaire) mais aussi sa typologie puisque le réseau routier national est désormais très majoritairement constitué d’itinéraires supportant des forts trafics. Une fois la réorganisation des services routiers de l’Etat achevée, certains indicateurs et leurs valeurs cibles devront être affinés. A titre d’exemple, le projet annuel de performances annexé au projet de loi de finances pour 2006 comportait l’objectif « Limiter les nuisances liées aux infrastructures routières » auquel était adossé un indicateur unique, la « population concernée par les points noirs bruits ». Dans la mesure où il n’est pas possible de calculer cet indicateur faute de disposer aujourd’hui d’une cartographie du bruit, cet objectif ne figure plus dans le projet annuel de performances. Il sera rétabli dès que le calcul de l’indicateur sera possible. De même, une réflexion est en cours pour présenter un indicateur représentatif du coût de l’entretien et de l’exploitation du réseau routier national.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 203 Réseau routier national 33 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -712,7 +689,6 @@ Précisions méthodologiques : Le libellé complet de cet indicateur est « Etat
 Les emplois et crédits de personnel inscrits sur ce programme ne concernent en 2007 que les effectifs de la Direction générale des routes. Elle comprend 221 ETPT, dont 132 agents de catégorie A (60%), 37 agents de catégorie B (17%) et 52 agents de catégorie C (23%). Le schéma d’emploi appliqué en 2007, avec un objectif de stabilité des effectifs, s’inscrit dans le schéma de recrutement appliqué à l’ensemble du ministère de l’équipement en conformité avec les objectifs fixés par la lettre-plafond. Les caractéristiques des mouvements prévisionnels d’entrées et de sorties au sein du ministère sont décrites dans le programme 217 « Soutien et pilotage des politiques de l’équipement ». L’impact du GVT positif est estimé à 2,16% des rémunérations principales, ce qui représente une progression de la masse salariale de 0,19 M€.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Réseau routier national Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 Le GVT négatif n’a pas, pour ce programme, d’impact significatif en raison des flux réduits de départs et de recrutement. Le GVT négatif sur l’ensemble des flux du ministère est estimée à -1,07%.
 
@@ -738,7 +714,6 @@ Les mesures catégorielles prévues au programme comprennent d’une part 0,013 
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 203 Réseau routier national 35 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -767,7 +742,6 @@ Aucun crédit n’est prévu en 2007 pour l’action : ses ressources sont const
 Les crédits de masse salariale correspondant à l’entretien du réseau routier national sont retracés pour les services déconcentrés de la direction de la direction générale de routes et les services techniques au sein du programme
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Réseau routier national Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 « Soutien et pilotage des politiques de l’équipement », et pour la direction générale des routes, sur l’action 3 « Politique technique action internationale et soutien » du programme « Réseau routier national ». JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -817,7 +791,6 @@ L’action « Entretien et exploitation » comprend à la fois des crédits de f
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 203 Réseau routier national 37 -->
 
 (*) en accompagnement du transfert de quelques sections de routes non encore précisément identifiées. 2. Les crédits de paiement s’élèvent à 471,181 M€. De façon globale, le montant de crédits de paiement prévu pour 2007 est égal :
 
@@ -851,7 +824,6 @@ Le montant total des crédits de paiement prévu tient compte du changement de p
 (*) en accompagnement du transfert de quelques sections de routes non encore précisément identifiées.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Réseau routier national Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 3 . La justification des autorisations d’engagement est présentée ci-après. A) Chaussées : La campagne d’évaluation IQRN (image qualité des routes nationales) de l’état du patrimoine réalisée en 2005 indique que 13,4 % du réseau est en mauvais état alors que ce pourcentage n’était que de 12,7 en 2004, ce qui traduit une dégradation de l’état structurel des chaussées. Pour les grandes liaisons d’aménagement du territoire, cette dégradation est encore plus sensible puisque cet indicateur a progressé de 12 % à 17 %. Les rigueurs des hivers 2004-2005 et 2005-2006 ont eu pour effet d’accélérer le vieillissement des chaussées et ont mobilisé des moyens financiers importants pour assurer la viabilité au détriment de l’entretien préventif. A-1) Le préventif L’entretien préventif des chaussées a pour objectif d'assurer la pérennité de la structure et de maintenir des conditions de sécurité et de confort satisfaisantes. Il vise à anticiper les dégradations de la chaussée par des réparations localisées et un renouvellement de la couche de roulement. Il se traduit par un maintien ou une amélioration de l’état qualitatif de la voie représentée par le niveau de l’IQRN. Les crédits demandés pour 2007 devraient permettre d’éviter un accroissement du pourcentage de voies fortement dégradées. La dotation prévue est calculée par application d’un ratio au mètre carré de chaussées par catégorie de voie. Celui-ci varie en fonction de l’importance du trafic. Ainsi, le montant des crédits affecté pour l’entretien préventif d’une voie rapide urbaine est deux fois supérieur à celui d’une grande liaison d’aménagement du territoire. L’objectif à terme est d’augmenter les crédits d’entretien préventif afin de réserver les actions de réhabilitation des chaussées aux seules interventions après événement exceptionnel (inondation, glissement de terrain, éboulement, etc.). Par ailleurs, depuis 2006, une politique de rééquilibrage géographique des dotations a été engagée pour rendre l’état du réseau national plus cohérent et homogène. Cet effort sera poursuivi en 2007. Le montant prévu en titre 5 est de 120 M€.
 
@@ -870,7 +842,6 @@ Le montant total des crédits de paiement prévu tient compte du changement de p
 A-2) La réhabilitation La réhabilitation des chaussées relève de l’entretien curatif. Elle est nécessaire lorsque l’entretien préventif devient inopérant. L’état des chaussées est dépendant de l’entretien préventif, des sollicitations qui leur sont appliquées, en particulier liées aux phénomènes météorologiques. Un hiver rigoureux, des périodes de gel intense et durable, des précipitations violentes ou un accroissement inattendu et particulièrement important du trafic poids-lourds (observé en 2006 sur les routes d’Alsace) accentuent la dégradation de l’infrastructure. Ainsi, les informations recueillies auprès des gestionnaires, après deux hivers rigoureux, font apparaître de nombreux désordres dont la réparation n’était pas prévue dans le programme triennal glissant de réhabilitation et conduisent à modifier les priorités d’intervention. La dotation prévue en titre 5 de 48,754 M€ devrait permettre de maintenir le pourcentage de chaussées en mauvais état à 13,4 % malgré des conditions hivernales 2005-2006 particulièrement agressives et sous réserve d’un hiver 2006-2007 « normal ». Cette dotation permettra d’effectuer notamment des travaux de réhabilitation sur l’A25, la RN4, l’A31, la RN102, la RN10 et l’A63.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 203 Réseau routier national 39 -->
 
 La dotation totale prévue en 2007 pour les chaussées s’élève à 168,754 M€. B) Maintenance et réhabilitation des ouvrages et mise en sécurité des tunnels : B-1) La maintenance des ouvrages d’art La maintenance des ouvrages d’art comprend leur inspection, leur nettoyage et leur entretien préventif ainsi que les dépenses de fonctionnement telles que les consommations d’énergie (éclairage et ventilation notamment). Le tableau suivant retrace la répartition de la dotation prévue pour 2007. Le tableau ci-après est indicatif et met en évidence le coût d’exploitation très important des tunnels qui résulte en particulier de l’évolution des règles de sécurité. Le montant prévu en titre 3 est de 26,9 M€.
 
@@ -888,7 +859,6 @@ La dotation totale prévue en 2007 pour les chaussées s’élève à 168,754 M�
 B-2) La réhabilitation des ouvrages d’art Depuis 2002, l’objectif est de réduire de façon très sensible le nombre de ponts classés 3U (ouvrage dont la structure est gravement altérée et qui nécessite des réparations urgentes) selon l’indicateur IQOA (image qualité des ouvrages d’art). Chaque service déconcentré doit ainsi traiter au minimum 20 % de l’effectif des ouvrages classés 3U l’année précédente. L’apparition de pathologies nouvelles, notamment pour les ponts à précontrainte extérieure, aura dans les prochaines années des répercussions importantes sur les budgets. Une dotation de 56,977 M€ est prévue en titre 5 pour le renforcement des ponts et murs pour 2007. Elle vise à maintenir le pourcentage des ouvrages classés 3 U au même niveau qu’en 2005. Elle permettra d’effectuer notamment les travaux de réhabilitation du viaduc du Gouët à Saint Brieuc (2,3 M€), du pont de la Charité-sur-Loire sur la RN151 (2,8 M€), du viaduc Pasteur à Lyon, du pont des Quatre Cèdres à Marnes-La-Coquette (3,9 M€) et des buses métalliques de la Guyane (2,6 M€). B-3) La mise en sécurité des tunnels Entre 2000 et 2006, 197 M€ ont été consacrés au programme de mise en sécurité des tunnels du réseau routier national non-concédé. Sur le réseau non-concédé hors Ile-de-France, ce programme est bien avancé : 110 M€ ont déjà été engagés, notamment pour l’opération la plus importante qui concerne le tunnel des Monts sur la RN201 à Chambéry (43 M€). Cette opération doit s’achever fin 2006. Les travaux qui restent à financer sont aujourd’hui estimés à 40 M€. Sur le réseau non-concédé de l’Ile-de-France, 87 M€ auront été engagés à fin 2006. Les travaux qui restent à financer sont estimés à 66 M€ pour la détection automatique d’incidents, la gestion technique centralisée, la fermeture automatique des accès et la signalisation des issues de secours, et à 177 M€ pour les travaux de génie civil de création d’issues de secours et d’amélioration de la tenue au feu des ouvrages. Les travaux sont assujettis à des contraintes techniques et d’exploitation particulières qui induisent des coûts importants et des difficultés d’organisation des opérations. L’année 2007 doit permettre de procéder aux consultations préalables aux travaux sur plusieurs ouvrages, avec un démarrage des chantiers au deuxième semestre. La planification de ces travaux doit être particulièrement soignée pour éviter de cumuler les gênes apportées à la circulation.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Réseau routier national Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 En 2007, 77 M€ sont inscrits en titre 5 afin de financer les opérations suivantes:
 
@@ -905,7 +875,6 @@ En 2007, 77 M€ sont inscrits en titre 5 afin de financer les opérations suiva
 E) Moyens des services routiers : Le transfert aux départements des deux tiers du réseau routier national non concédé et de l’ensemble des personnels, soit un peu plus de 30000 agents, qui concouraient à la gestion des routes départementales existantes et des routes nationales transférées, conduit à la réorganisation évoquée dans la présentation stratégique du programme : 11 directions interdépartementales des routes sont ainsi créées. E-1) L’immobilier Les besoins immobiliers de ces futurs services routiers répondent essentiellement à la nécessité de disposer de centres d'entretien et d'intervention (CEI) localisés au plus près des axes concernés notamment pour assurer dans de bonnes conditions la viabilité hivernale et les interventions sur accident. 250 CEI sont ainsi nécessaires pour le nouveau réseau routier national.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 203 Réseau routier national 41 -->
 
 Au terme de la répartition entre l’Etat et les départements des 2500 centres existants, l’Etat doit, dans les prochaines années, construire 75 nouveaux centres, procéder à des aménagements ou à des mises aux normes de 100 autres et enfin en étendre 20. En 2007, 25 M€ sont prévus pour financer :
 
@@ -944,7 +913,6 @@ G) Compensation à verser en gestion aux départements en accompagnement du tran
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Réseau routier national Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ### VENTILATION DES EFFECTIFS
 
@@ -980,7 +948,6 @@ Les crédits de fonctionnement de cette action recouvrent :
 Elles comprennent le contentieux, les frais de déplacements, la formation, la communication et les crédits informatiques pour 5 M€ (un montant identique était prévu en PLF 2006). B) Les crédits d’études et de fonctionnement des services qui sont rattachés à la direction générale des routes. Ces dépenses s’élèvent à 9,619 M€ (un montant identique était prévu en PLF 2006) et regroupent notamment les crédits d’études et de fonctionnement du Service d’études techniques des routes et autoroutes (SETRA), du Centre d’étude des tunnels (CETU) et du Centre national des ponts de secours (CNPS) et les études générales.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 203 Réseau routier national 43 -->
 
 <!-- tableau id=p043-t147 pages=43 -->
 - **Titre** : ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
@@ -997,7 +964,6 @@ La différence entre les autorisations d'engagement et les crédits de paiement 
 - les crédits de paiement sont quant à eux calculés sur la base des seuls crédits ouverts en loi de finances auxquels s'ajoutent les crédits reportés de 2005 sur 2006 (colonne 5) et qui cumulent reports de fonds de concours tardifs et reports de crédits de droit commun. Dès lors, la différence entre les autorisations de programme engagées et ouvertes (somme des colonnes 1 à 4), et les crédits de paiement ouverts en 2006 et demandés en 2007 (somme des colonnes 5 à 7), ne peut être déduite de la lecture directe du tableau, et doit être retraitée de l'ensemble des crédits de paiement apportés en fonds de concours soit par les collectivités territoriales, soit par l'Agence de financement des infrastructures de transport de France (AFITF).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Réseau routier national Programme n° 203 ANALYSE DES COÛTS PLF 2007 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1040,7 +1006,6 @@ L’ÉQUIPEMENT
 L’ÉQUIPEMENT
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2007 ANALYSE DES COÛTS Programme n° 203 Réseau routier national 45 -->
 
 <!-- tableau id=p045-t184 pages=45 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -1076,7 +1041,6 @@ Présentation des fonctions de soutien :
 - du programme ministériel de soutien « Soutien et pilotage des politiques de l’équipement » Suite à la fusion, en 2007, des programmes « Stratégie en matière d’équipement » et « Conduite et pilotages des politiques d’équipement », pour constituer le programme « Soutien et pilotage des politiques de l’équipement », celui-ci est désormais le programme de soutien des programmes relevant du ministère des transports, de l’équipement, du tourisme et de la mer (MTETM) dans les missions « Transports », « Politiques des territoires », « Recherche et enseignement supérieur » et « Régimes sociaux et de retraite ». Le programme « Soutien et pilotage des politiques de l’équipement » mène des actions mutualisées pour le compte de tous les programmes à travers ses actions thématiques et contribue, à ce titre, à la mise en oeuvre du programme « Réseau routier national ». Le programme « Soutien et pilotage des politiques de l’équipement » dispose des crédits de fonctionnement transversaux à l’administration centrale, des crédits de fonctionnement des services déconcentrés ainsi que de la masse salariale des agents qui y sont affectés. Le montant total des crédits déversés de « Soutien et pilotage des politiques de l’équipement » s’élève à 651,38 M€.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Réseau routier national Programme n° 203 ANALYSE DES COÛTS PLF 2007 -->
 
 Modalité de rapprochement et de ventilation des crédits :
 
@@ -1089,14 +1053,12 @@ Modalité de rapprochement et de ventilation des crédits :
 - l’action « Politique et programmation de l’immobilier et des moyens généraux » qui mutualise les dépenses de fonctionnement courant pour tout le ministère (administration centrale et services déconcentrés) et, notamment, toutes les dépenses indivises liées à la gestion mobilière et immobilière (loyers, fluides, maintenance des locaux communs…), - l’action « Politique et gestion des systèmes d'information et des réseaux informatiques » qui regroupe les dépenses concernant l’informatique transverse (systèmes d’information ressources humaines, maintenance et maîtrise d’ouvrage informatiques, etc.), l’informatique de type métier étant prise en charge par le programme sectoriel. Enfin, dans le programme « Soutien et pilotage des politiques de l’équipement », l’action miroir du programme « Réseau routier national » porte les crédits de personnel de tous les agents du programme travaillant en services déconcentrés et dans le réseau scientifique et technique. La masse salariale correspondante est déversée au prorata des ETPT affectés à chacune des actions du programme. Les transferts de routes nationales aux départements prévus en application de la loi du 13 août 2004 vont significativement faire évoluer les masses salariales de ces activités dans les 3 années à venir puisque, sur les 30 000 km composant actuellement le réseau national non concédé, le futur réseau structurant devrait représenter un linéaire d’environ 11 800 km de routes non concédées. Ainsi, la partie des effectifs concourant à l’entretien et l’exploitation des 18 000 km de l’actuel réseau routier national destinés à être transférés aux départements entre 2006 et 2008 basculera progressivement, au fur et à mesure des transferts de compétences, vers les collectivités territoriales. Au 1er janvier 2006, ce sont 17 000 km qui ont été transférés. Dès 2007, les effectifs correspondants sont rattachés à l’action « Personnels des services transférés aux collectivités territoriales » du programme « Soutien et pilotage des politiques de l’équipement ».
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2007 ANALYSE DES COÛTS Programme n° 203 Réseau routier national 47 -->
 
 ### Eléments de comparaison des déversements 2006 et 2007
 
 L'architecture du programme de soutien « Soutien et pilotage des politiques de l’équipement » a profondément évolué par rapport au programme de soutien « Conduite et pilotage des politiques d’équipement » qui apparaissait en PLF 2006. Le ministère a souhaité maintenir les principes de déversement de son programme de soutien, mais les périmètres de déversement ont logiquement changé, ce qui peut expliquer sur certains programmes des écarts substantiels d'une année sur l'autre. Aussi, l'exercice de comparaison au titre de l'analyse des coûts ne peut être optimal à ce stade. Les écarts sur les déversements du programme « Soutien et pilotage des politiques de l’équipement » vers l’ensemble des autres programmes (notamment le programme « Réseau routier national ») sont essentiellement dus aux modifications de l’architecture du programme et à des profonds changements dans le poids des programmes en ETPT. En effet, comme évoqué ci-dessus, le transfert au sein de l’action « Personnels des services transférés aux collectivités territoriales » d’une majeure partie des personnels du programme « Réseau routier national » ainsi que l’exclusion des ouvriers des parcs du compte de commerce, s’ils entraînent une baisse des déversements au profit de ce programme, provoquent par ricochet l’augmentation du poids des autres programmes dans les déversements calés essentiellement sur les prorata d’ETPT.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2007 Programme n° 207 Sécurité routière 49 -->
 
 ### PROGRAMME 207
 
@@ -1116,7 +1078,6 @@ L'architecture du programme de soutien « Soutien et pilotage des politiques de 
 <!-- /sommaire -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Sécurité routière Programme n° 207 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1147,7 +1108,6 @@ L’action des pouvoirs publics en faveur de la sécurité routière porte sur l
 - La réglementation technique du véhicule doit permettre de renforcer sa sécurité mais aussi d’accroître l’aide à la conduite en utilisant des moyens d’information mais aussi des dispositifs tels que le limiteur de vitesse adaptable par le conducteur. Toutes ces actions ne sont possibles que grâce au développement d’une meilleure connaissance de l’accidentologie et par une politique locale forte visant à associer les services de l’Etat concernés et les collectivités locales ainsi que les partenaires privés (associations, entreprises…). Les axes d’amélioration - Améliorer la connaissance locale de l’insécurité routière.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2007 PROJET ANNUEL DE PERFORMANCES Programme n° 207 Sécurité routière 51 -->
 
 Pour améliorer la connaissance de l'insécurité routière, le responsable du programme « Sécurité Routière » a demandé aux Directions départementales de l’équipement (DDE) de développer dans leurs services des observatoires départementaux. Outre les études qu'ils réalisent ou font réaliser sur divers enjeux liés à l'accidentologie, aux déplacements, à la santé publique, aux conséquences socio-économiques ou aux infrastructures, ils participent, en amont, à l'amélioration de la qualité des données et en aval, à l'évaluation des actions.
 
@@ -1176,7 +1136,6 @@ Pour améliorer la connaissance de l'insécurité routière, le responsable du p
 - INDICATEUR 4.1 : Temps perdu dans les encombrements sur les réseaux de voies rapides urbaines des deux principales agglomérations françaises - INDICATEUR 4.2 : Rapport des taux de satisfaction comparés des usagers sur les actions de gestion de trafic et d’information routière sur les autoroutes gratuites et à péage.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Sécurité routière Programme n° 207 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -1207,7 +1166,6 @@ Pour améliorer la connaissance de l'insécurité routière, le responsable du p
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 207 Sécurité routière 53 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1238,7 +1196,6 @@ Pour améliorer la connaissance de l'insécurité routière, le responsable du p
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Sécurité routière Programme n° 207 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 <!-- tableau id=p054-t237 pages=54 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1266,7 +1223,6 @@ Pour améliorer la connaissance de l'insécurité routière, le responsable du p
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 207 Sécurité routière 55 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -1293,7 +1249,6 @@ Action n°03 (23,97%)
 Action n°04 (29,23%)
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Sécurité routière Programme n° 207 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1302,7 +1257,6 @@ Le programme « Sécurité routière » a pour but de lutter contre l’insécur
 - les cyclistes : + 0,6 % - les motocyclistes : + 1,3 % - les cyclomotoristes : + 3,8 % - les usagers de poids lourds : + 4,7 % - les piétons : + 8 % Avec, au total, 1 236 personnes qui ont trouvé la mort sur la route en 2005, les conducteurs et passagers de deux-roues motorisés sont les usagers les plus exposés au risque routier. Après une année de stagnation en 2004, le nombre de jeunes de 18 à 24 ans tués sur les routes a diminué de 6,9 % accentuant le contraste avec l’augmentation de 12,6 % du nombre de jeunes tués entre 15 à 17 ans. Les principales baisses du nombre de personnes tuées en 2005 par rapport à 2004 sont constatées sur les autoroutes urbaines (-22,5 %) et les routes nationales (-9,9 %). Les autoroutes de liaison, ou inter-urbaines, connaissent, pour leur part, un accroissement de la mortalité (+16,7 %) ; néanmoins, ces dernières avaient connu d’excellents résultats en 2004 (-34,5 %). Plus de la moitié des accidents corporels surviennent en agglomération ; le nombre de personnes tuées en agglomération en 2005 s'établit à 1 664, en augmentation de 7,3% par rapport à 2004. La baisse des vitesses, amorcée depuis 2000, s'est prolongée jusqu'en 2005 essentiellement grâce à un changement de comportement des usagers. Ainsi, les dépassements de plus de 10 km/h de la vitesse autorisée ont diminué pour les véhicules de tourisme (18,9 % en 2005 contre 21,9 % en 2004) et les poids lourds (18,6 % en 2005 contre 20,5 % en 2004). Ce n'est pas le cas des motocyclettes pour lesquelles une hausse de la vitesse est constatée (41,8 % contre 40,9 % en 2004). Pour autant, le dépassement des limitations de vitesse, tous réseaux confondus, même s’il est en retrait en 2005, reste un comportement trop répandu : près de 45 % des automobilistes, plus de 50 % des conducteurs de poids lourds et 60% des motocyclistes, roulent encore trop vite. 509 vies auraient pu être sauvées en 2005, si tous les occupants de voitures avaient bouclé leur ceinture de sécurité à l'avant comme à l'arrière, ce qui représente 9,6 % des personnes tuées : pour la première fois, nous passons sous le seuil des 10 %.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 207 Sécurité routière 57 -->
 
 ### L’environnement dans lequel s’inscrit le programme
 
@@ -1325,7 +1279,6 @@ ACTION n° 03 : Éducation routière
 ACTION n° 04 : Gestion du trafic et information des usagers
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Sécurité routière Programme n° 207 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -1356,7 +1309,6 @@ L’action vise :
 - les règles en service (contrôle technique du véhicule). Ces travaux de recherche pré-réglementaires et réglementaires s’inscrivent dans le cadre de l’évolution des directives de l’Union européenne. Pour le conducteur, la réglementation traite toute la partie du code de la route ayant trait à la conduite automobile. Quant à la réglementation pour la partie circulation routière, il s’agit essentiellement de celle liée à la signalisation routière.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 207 Sécurité routière 59 -->
 
 L’action comprend enfin l’activité support des autres actions du programme qui regroupe la programmation des crédits du programme, y compris les dépenses de personnel de l’administration centrale, la fonction de gestion des ressources humaines pour l’ensemble du programme en liaison avec la DGPA,  et les activités de soutien de la DISR et DSCR. ACTION n° 02 Démarches interministérielles et communication
 
@@ -1383,14 +1335,12 @@ Agir sur les déplacements correspond :
 - aux actions de gestion du trafic, qui permettent d’optimiser l’écoulement du trafic et de réduire les encombrements, en temps normal comme en situation de crise,
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Sécurité routière Programme n° 207 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 - à l’information routière en temps réel, qui constitue un service à l’usager facilitant ses déplacements et lui permettant d’adopter une conduite plus apaisée ;
 
 - à la surveillance automatisée du réseau, qui permet de détecter rapidement les incidents et accidents, et de réduire les délais d’intervention. Par l’impact de ces mesures sur le bon fonctionnement et la lisibilité du réseau et sur le comportement de l’usager vers une conduite plus apaisée, l’action contribue à l’amélioration de la sécurité routière. Elle joue également un rôle économique important au travers de leur effet sur la réduction de la congestion du réseau routier.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 207 Sécurité routière 61 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1421,7 +1371,6 @@ Précisions méthodologiques : Les prévisions réalisées en 2005 ont été ext
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Sécurité routière Programme n° 207 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 Précisions méthodologiques : Les blessés hospitalisés sont des victimes admises comme patients dans un hôpital plus de 24 heures. La France n’a adopté la définition internationale du blessé hospitalisé que depuis le 1er janvier 2005. En conséquence, la série ne peut être reconstituée avant 2005 et la valeur pour 2005 constitue une approximation compte tenu de certaines confusions faites entre  la définition du blessé hospitalisé et celle du blessé grave. De ce fait, le nombre de blessés hospitalisés ne sera correctement connu qu’à partir de 2006. Sources des données : ONISR. OBJECTIF n° 2 : Mobiliser l’ensemble de la société sur la sécurité routière (du point de vue du citoyen)
 
@@ -1448,7 +1397,6 @@ Objectif concourant à la politique transversale « Sécurité routière ». Les
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 207 Sécurité routière 63 -->
 
 <!-- tableau id=p063-t113 pages=63 -->
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
@@ -1476,7 +1424,6 @@ Précisions méthodologiques : Cet indicateur est en cours de construction puisq
 Objectif concourant à la politique transversale « Sécurité routière ». Il s’agit de créer les conditions favorables à l’obtention du permis de conduire par la mise en œuvre :
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Sécurité routière Programme n° 207 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 - d’une formation et d’un outil pédagogique adaptés ;
 
@@ -1498,7 +1445,6 @@ Objectif concourant à la politique transversale « Sécurité routière ». Il 
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 207 Sécurité routière 65 -->
 
 <!-- tableau id=p065-t155 pages=65 -->
 - **Titre** : INDICATEUR 3.1 : Pourcentage des auto-écoles ayant un taux de réussite en première présentation au permis de conduire B inférieur à 50 %.
@@ -1541,7 +1487,6 @@ Précisions méthodologiques : Le calcul a été effectué sur l'ensemble des co
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Sécurité routière Programme n° 207 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 Précisions méthodologiques : La cible de résultat n’a pas été indiquée. En effet, l’ensemble des données chiffrées a été établi à partir d’une simulation donnant une tendance à partir de la connaissance globale des taux de réussite. Pour un calcul de la cible 2010, il est nécessaire de connaître le nombre des écoles de conduite conventionnées en 2006. Ce nombre évolue et ne sera stabilisé qu’en 2007. Le dispositif « permis à 1 € par jour » est opérationnel depuis septembre 2005. Iil est nécessaire d’avoir au moins une année de recul. Sources des données : DSCR et DDE. OBJECTIF n° 4 :  Garantir la sécurité des déplacements routiers et améliorer la fluidité du trafic routier (du point de vue de l’usager)
 
@@ -1563,7 +1508,6 @@ Objectif concourant à la politique transversale « Sécurité routière ». L�
 Précisions méthodologiques : Cet indicateur ne peut être calculé que lorsqu’une surveillance précise et continue des niveaux de trafic est possible ; ceci explique la restriction géographique actuelle de l’indicateur aux agglomérations de Paris et de Lyon, seules aujourd’hui suffisamment équipées en moyens automatiques de recueil de données de trafic. Au fur et à mesure du déploiement des équipements automatiques, l’indicateur pourra être étendu sur les autres grandes agglomérations et sur les axes interurbains. L’objectif de l’action est d'atténuer l'aggravation de la congestion du trafic due à l'augmentation régulière de ce dernier. L’évolution de l’indicateur devra donc être interprétée en fonction de l’accroissement du trafic. Par ailleurs, l’évolution principale sur le trafic obtenue par les systèmes de gestion de trafic a lieu lors de la mise en service complète de ces derniers. Un rendu compte de chaque mise en service complète de systèmes de gestion de trafic d’agglomération sera ainsi réalisé dans le cadre du RAP pour mettre en évidence cet impact. Sources de données : DSCR
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 207 Sécurité routière 67 -->
 
 <!-- tableau id=p067-t155 pages=67 -->
 - **Titre** : INDICATEUR 4.2 : Rapport des taux de satisfaction comparés des usagers sur les actions de gestion de trafic et d’information routière sur les autoroutes gratuites et à péage.
@@ -1576,7 +1520,6 @@ Précisions méthodologiques : Cet indicateur ne peut être calculé que lorsqu�
 Précisions méthodologiques : Les usagers expriment une attente pour des services d’information routière de qualité. La satisfaction apportée à cette attente est mesurée dans le cadre grâce aux résultats des questions insérées à la demande de la Direction Générale des Routes (DGR) dans l’enquête annuelle « conditions de vie et aspirations des français » du CREDOC (Centre de Recherche pour l’Etude et l’Observation des Conditions de Vie). Cette enquête, réalisée en face-à-face auprès d’un échantillon représentatif d’usagers d’environ 2 000 personnes sélectionnées selon la méthode des quotas, permet de suivre les progrès enregistrés. Mise au point en 2004 par le CREDOC, elle comporte notamment les questions suivantes : « Etes-vous satisfait du service d’information à l’usager sur les autoroutes gratuites ? » « Etes-vous satisfait du service d’information à l’usager sur les autoroutes à péage ? » L’objectif est de rapprocher le niveau de service offert sur les autoroutes gratuites de celui offert sur les autoroutes à péage, dans une logique de continuité d’itinéraire. Le manque de recul sur cette enquête (1 an) rend fragiles les prévisions chiffrées pour les années suivantes. Les sociétés d’Autoroutes continuant de leur côté à investir pour améliorer le niveau de service, il paraît raisonnable de se fixer une cible de ratio stable pour 2007. Sources de données : CREDOC
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Sécurité routière Programme n° 207 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -1613,7 +1556,6 @@ Précisions méthodologiques : Les usagers expriment une attente pour des servic
 Les emplois et crédits de personnel inscrits sur ce programme, à l’action 01 « Observation prospective, réglementation et soutien au programme », concernent en 2007 les effectifs de la Direction de la sécurité et de la circulation routières, les effectifs des services déconcentrés étant rattachés au programme « Soutien et Pilotage des Politiques de l’Équipement ». Le programme comprend 195 ETPT, dont 98 agents de catégorie A (50%), 53 agents de catégorie B (27%) et 44 agents de catégorie C (23%). Le schéma d’emploi appliqué en 2007 avec un objectif de 1 ETPT en moins, s’inscrit dans le schéma de recrutement appliqué à l’ensemble du ministère des Transports, de l’Équipement, du Tourisme et de la Mer (MTETM) en conformité avec les objectifs fixés par la lettre plafond. Les caractéristiques des mouvements prévisionnels d’entrées et sorties au sein du ministère sont décrits dans le programme « Soutien et Pilotage des Politiques de l’Équipement ». L’impact du GVT positif est estimé à 2,1% des rémunérations principales, ce qui représente une progression de la masse salariale de 0,15 M€. Le GVT négatif n’a pas, pour le programme, d’impact significatif en raison des flux réduits de départs et de recrutement. Le GVT négatif sur l’ensemble des flux du ministère est estimé à -1,07%.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 207 Sécurité routière 69 -->
 
 ### ÉLÉMENTS SALARIAUX
 
@@ -1642,7 +1584,6 @@ Les mesures catégorielles prévues au programme comprennent d’une part 0,014 
 Les personnels du programme sécurité routière sont intégralement imputés sur l’action n°01 « Observation, prospective, réglementation et soutien du programme ».
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Sécurité routière Programme n° 207 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p070-t139 pages=70 -->
 - **Titre** : La répartition entre action des effectifs du programme, établie de façon analytique, est la suivante :
@@ -1657,7 +1598,6 @@ Les personnels du programme sécurité routière sont intégralement imputés su
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 207 Sécurité routière 71 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1695,7 +1635,6 @@ Les personnels du programme sécurité routière sont intégralement imputés su
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Sécurité routière Programme n° 207 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p072-t141 pages=72 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1737,7 +1676,6 @@ Les crédits d’intervention de cette action couvrent les études et expertises
 Ces crédits de fonctionnement se décomposent en moyens consacrés :
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 207 Sécurité routière 73 -->
 
 #### a. à la communication grand public
 
@@ -1776,7 +1714,6 @@ Le montant des crédits prévus à ce titre en 2007 est de 11,02 M€ en AE = CP
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Sécurité routière Programme n° 207 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1811,7 +1748,6 @@ Ces crédits d’équipement se décomposent en moyens consacrés à la créatio
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 207 Sécurité routière 75 -->
 
 <!-- tableau id=p075-t113 pages=75 -->
 | Investissement construction › Bâtiment | Avec salle ETG › Sans salle ETG | Avec salle ETG › Sans salle ETG | Coût moyen › 2 800/m2 › 1 480/m2 | Crédits prévus en 2007 › 3 370 000 € en AE pour 5 projets 3 870 000 € en CP pour 16 projets |
@@ -1856,7 +1792,6 @@ Les crédits liés aux formations initiale et continue des personnels des servic
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Sécurité routière Programme n° 207 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p076-t151 pages=76 -->
 - **Titre** : ACTION n° 04 : Gestion du trafic et information des usagers
@@ -1903,7 +1838,6 @@ Les crédits présentés pour l’action tiennent compte de la décentralisation
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 207 Sécurité routière 77 -->
 
 <!-- tableau id=p077-t152 pages=77 -->
 - **Titre** : Pour le reste du réseau routier national
@@ -1950,7 +1884,6 @@ Ces crédits d’investissement permettent de financer les opérations suivantes
 2- Opérations hors CPER 2-1. Investissement pour les systèmes d’aide à la gestion de trafic et les centres d’information routières: 4,58 M€ en AE et 2,88 M€ en CP
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Sécurité routière Programme n° 207 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 Ces investissements visent  à améliorer les dispositifs de gestion de trafic (nouveaux équipements dynamiques, équipements et procédures des Centres d’Ingénierie et de Gestion du Trafic CIGT), le déploiement de l'information des usagers, en particulier les radios d'information trafic de type 107.7 et les panneaux à messages variables, ainsi qu’à la construction ou à la rénovation de locaux pour les Centres d'Information (CIR) et les Centres d’ingénierie et de Gestion de Trafic (CIGT). En 2007 sont prévus :
 
@@ -1981,7 +1914,6 @@ Ces investissements visent  à améliorer les dispositifs de gestion de trafic (
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2007 ANALYSE DES COÛTS Programme n° 207 Sécurité routière 79 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2032,7 +1964,6 @@ L’ÉQUIPEMENT
 L’ÉQUIPEMENT
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Sécurité routière Programme n° 207 ANALYSE DES COÛTS PLF 2007 -->
 
 <!-- tableau id=p080-t184 pages=80 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -2064,7 +1995,6 @@ Présentation des fonctions de soutien :
 - du programme ministériel de soutien « Soutien et pilotage des politiques de l’équipement » Suite à la fusion, en 2007, des programmes « Stratégie en matière d’équipement » et « Conduite et pilotages des politiques d’équipement », pour constituer le programme « Soutien et pilotage des politiques de l’équipement », celui-ci est désormais le programme de soutien des programmes relevant du ministère des transports, de l’équipement, du tourisme et de la mer (MTETM) dans les missions « Transports », « Politiques des territoires », « Recherche et enseignement supérieur » et « Régimes sociaux et de retraite ». Le programme « Soutien et pilotage des politiques de l’équipement » mène des actions mutualisées pour le compte de tous les programmes à travers ses actions thématiques et contribue, à ce titre, à la mise en oeuvre du programme « Sécurité routière ».
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2007 ANALYSE DES COÛTS Programme n° 207 Sécurité routière 81 -->
 
 Par conséquent, le programme « Soutien et pilotage des politiques de l’équipement » dispose des crédits de fonctionnement transversaux à l’administration centrale, des crédits de fonctionnement des services déconcentrés ainsi que de la masse salariale des agents qui y sont affectés. Le montant total des crédits déversés du programme « Soutien et pilotage des politiques de l’équipement » s’élève à 209,85 M€. Modalités de rapprochement et de ventilation des crédits :
 
@@ -2083,12 +2013,10 @@ Par conséquent, le programme « Soutien et pilotage des politiques de l’équi
 L'architecture du programme de soutien « Soutien et pilotage des politiques de l’équipement » a profondément évolué par rapport au programme de soutien « Conduite et pilotage des politiques d’équipement » qui apparaissait en PLF 2006.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Sécurité routière Programme n° 207 ANALYSE DES COÛTS PLF 2007 -->
 
 Le ministère a souhaité maintenir les principes de déversement de son programme de soutien, mais les périmètres de déversement ont logiquement changé, ce qui peut expliquer sur certains programmes des écarts substantiels d'une année sur l'autre. Aussi, l'exercice de comparaison au titre de l'analyse des coûts ne peut être optimal à ce stade. Les écarts sur les déversements du programme « Soutien et pilotage des politiques de l’équipement » vers l’ensemble des autres programmes sont essentiellement dus aux modifications de l’architecture du programme et à des profonds changements dans le poids des programmes en ETPT. En effet, le transfert au sein de l’action « Personnels des services transférés aux collectivités territoriales » d’une majeure partie des personnels du programme « Réseau routier national » ainsi que l’exclusion des ouvriers des parcs du compte de commerce, s’ils entraînent une baisse des déversements au profit de ce programme, provoquent par ricochet l’augmentation du poids des autres programmes (et donc le programme « Sécurité routière ») dans les déversements calés essentiellement sur les prorata d’ETPT.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2007 Transports terrestres et maritimes Programme n° 226 85 -->
 
 ### PROGRAMME 226
 
@@ -2109,7 +2037,6 @@ Le ministère a souhaité maintenir les principes de déversement de son program
 <!-- /sommaire -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Transports terrestres et maritimes Programme n° 226 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2138,7 +2065,6 @@ L'objectif général du programme « Transports terrestres et maritime » est la
 - INDICATEUR 1.1 : Maîtrise des coûts : évolution des coûts de construction des opérations ferroviaires, fluviales, maritimes et portuaires par rapport aux prévisions - INDICATEUR 1.2 : Somme des bénéfices actualisés des opérations ferroviaires, fluviales, maritimes et portuaires par euro public investi
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2007 PROJET ANNUEL DE PERFORMANCES Programme n° 226 Transports terrestres et maritimes 87 -->
 
 ### OBJECTIF 2 : Améliorer l’entretien et la qualité des infrastructures de transports ferroviaires, fluviales, portuaires et maritimes
 
@@ -2157,7 +2083,6 @@ L'objectif général du programme « Transports terrestres et maritime » est la
 - INDICATEUR 5.1 : Volume de transport combiné par fer, voie fluviale et cabotage maritime rapporté aux aides en transport combiné - INDICATEUR 5.2 : Part de marché des ports autonomes métropolitains français sur leurs façades respectives
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Transports terrestres et maritimes Programme n° 226 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -2192,7 +2117,6 @@ L'objectif général du programme « Transports terrestres et maritime » est la
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 226 Transports terrestres et maritimes 89 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2225,7 +2149,6 @@ L'objectif général du programme « Transports terrestres et maritime » est la
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Transports terrestres et maritimes Programme n° 226 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 <!-- tableau id=p090-t237 pages=90 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2254,7 +2177,6 @@ L'objectif général du programme « Transports terrestres et maritime » est la
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 226 Transports terrestres et maritimes 91 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -2292,7 +2214,6 @@ L'objectif général du programme « Transports terrestres et maritime » est la
 [^1]: 1 Les dépenses fiscales sont décrites dans le tome II de l’annexe au projet de loi de finances intitulée « Évaluation des voies et moyens ». Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier et précisées dans le projet annuel de performances. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure, la lettre « å » signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de cette annexe, mais figure en revanche dans le tome II de l’annexe « Évaluation des voies et moyens ». Le cas échéant, les dépenses fiscales sur impôts locaux relatives au programme sont présentées dans un autre tableau. La catégorie de « dépenses fiscales sur impôts locaux », introduite pour la première fois dans les Bleus du PLF 2007, élargit la notion de « dépense fiscale » à certaines mesures présentant un impact direct sur les ressources et les charges de l'État (mesures applicables aux impôts directs locaux compensées par l’État, et dégrèvements d’impôts directs locaux).
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Transports terrestres et maritimes Programme n° 226 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -2325,7 +2246,6 @@ Action n°05 (0,00%)
 Action n°06 (1,53%)
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 226 Transports terrestres et maritimes 93 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -2338,7 +2258,6 @@ Le programme « Transports terrestres et maritimes », dont le responsable est l
 - Le rééquilibrage des modes. Le programme « Transports terrestres et maritimes » contribue au développement des modes de transports de marchandises complémentaires à la route : ferroviaire, fluvial, maritime à courte distance. Il favorise la mise en place de systèmes intermodaux de transport combinant la route à ces modes alternatifs, dans un objectif de développement durable, d’optimisation de l’usage du réseau multimodal d’infrastructures de transport et d’amélioration de la sécurité de la circulation. En ce qui concerne le transport de voyageurs, le rééquilibrage modal consiste à favoriser le report de la circulation interurbaine vers le mode ferroviaire et le report de la circulation urbaine vers les modes de transports collectifs. Le rôle d’explication et d’incitation de l’État est primordial, tant auprès des usagers que des professionnels ou des collectivités locales. Cette complémentarité nécessite le développement de systèmes d’information et de gestion multimodaux. Elle implique le recours aux aides européennes et nationales pour soutenir ces modes alternatifs à la route et aussi expérimenter des solutions nouvelles, comme les services cadencés d’autoroutes ferroviaires ou maritimes.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Transports terrestres et maritimes Programme n° 226 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 - Le soutien aux activités et le respect des règles économiques et sociales. L’action de l’État consiste à soutenir les professionnels du secteur dans leurs démarches de modernisation et d’adaptation permanente aux évolutions du droit européen : droit de la concurrence et services d’intérêt général, réseaux transeuropéens, sécurité et sûreté, environnement. Le programme « Transports terrestres et maritimes » s’inscrit dans un cadre concurrentiel croissant, entre modes et à l’intérieur des modes, à l’échelle de l’Europe élargie, la situation territoriale de la France la soumettant à une concurrence des pavillons étrangers notamment en ce qui concerne le cabotage. La libéralisation du secteur routier est quasiment achevée. Dans le secteur fluvial, le chargeur peut, depuis l’année 2001, contracter avec le transporteur de son choix. Hormis le cabotage national limité aux pavillons communautaires, le transport maritime est un secteur de libre concurrence. Le fret ferroviaire international a été ouvert à la concurrence en mars 2003 et le fret national le 31 mars 2006. Dans ce contexte, une régulation est impérative pour assurer une concurrence loyale entre les opérateurs. Cette régulation s’impose d’autant plus que l’activité du transport met en jeu autant les conditions de travail, de sécurité et d’emploi des salariés que la sécurité des usagers. Elle nécessite l’intervention de l’État en matière de réglementation et de contrôle de son respect. L’action de régulation est particulièrement importante dans le secteur des transports routiers de marchandise, caractérisé par le nombre important des petites entreprises qui fonctionnent souvent en sous-traitance. Il convient d’encadrer les pratiques des professionnels en matière de circulation nationale et internationale. Les acteurs. Le programme « Transports terrestres et maritimes » recouvre l’activité de près de 8500 agents répartis dans l’administration centrale, les services techniques spécialisés et 110 services déconcentrés. Il convient de noter que plus de la moitié des agents en services déconcentrés, soit environ 4 500, travaillent dans des services de l’Etat mis à disposition de l’établissement public Voies navigables de France (VNF). Une grande partie du programme est mise en œuvre par des opérateurs sur lesquels l’Etat exerce son contrôle :
 
@@ -2357,7 +2276,6 @@ Le programme « Transports terrestres et maritimes », dont le responsable est l
 - les autres ministères : en particulier, ceux chargés des finances et de l’écologie et du développement durable.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 226 Transports terrestres et maritimes 95 -->
 
 ### RÉCAPITULATION DES ACTIONS
 
@@ -2374,7 +2292,6 @@ ACTION n° 05 : Inspection du travail des transports
 ACTION n° 06 : Soutien au programme
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Transports terrestres et maritimes Programme n° 226 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -2385,7 +2302,6 @@ ACTION n° 06 : Soutien au programme
 L’action « Infrastructures de transports collectifs et ferroviaires » consiste d’une part à améliorer la performance des réseaux au bénéfice des opérateurs de transport, d’autre part à développer les infrastructures de transport relevant de la compétence de l’Etat. Elle s’inscrit dans la priorité gouvernementale de développement d’un réseau de transport performant pour améliorer la desserte et ouvrir le territoire au réseau transeuropéen. L’aménagement et le développement des infrastructures répondent à quatre objectifs : a) ancrer notre pays dans l’Europe en contribuant à constituer le réseau de transport européen ferroviaire pour les voyageurs (TGV) et de marchandises (corridors européens de fret), b) poursuivre le développement du réseau à grande vitesse pour une meilleure desserte des métropoles régionales, c) améliorer la desserte des grandes villes qui resteraient à l’écart du réseau grande vitesse en aménageant les infrastructures existantes et en y mettant en service des matériels d’une qualité comparable à celui des TGV (matériel TEOZ), d) permettre le développement du fret sur les axes d’échanges majeurs, dont l’exploitation peut être organisée en privilégiant le trafic marchandises. Le développement et la modernisation des infrastructures non routières, sous la responsabilité de l’Etat et des collectivités locales, sont confiés à des opérateurs : l’agence de financement des infrastructures de transport de France (AFITF) qui apporte à l’Etat les financements nécessaires au développement des infrastructures, Réseau ferré de France (RFF) pour la maîtrise d’ouvrage des opérations nouvelles, la SNCF pour sa mission de gestionnaire d’infrastructures délégué sous le pilotage de RFF. La RATP quant à elle intervient pour le développement des infrastructures de transports collectifs en Ile-de-France dans le cadre désormais décentralisé du syndicat des transports d’Ile-de-France (STIF) et dans la réalisation du contrat de plan Etat-Région Ile-de-France. En Ile-de-France comme en province, les collectivités locales, maîtres d’ouvrage ou partenaires selon les projets, sont étroitement associées au développement des infrastructures auxquelles l’Etat participe financièrement. L’action de l’État consiste à piloter les procédures de concertation, à prendre les décisions de son ressort (approbation des projets), à veiller au respect des calendriers et à la réalisation des travaux d’entretien, et notamment de régénération ferroviaire, à travers la tutelle des établissements publics. Le rôle de l’Etat consiste également à obtenir la meilleure efficacité des financements publics par le contrôle de ses établissements et le développement des montages associant le secteur privé au secteur public. 1. L’amélioration de la performance du réseau. Le Livre Blanc « 2010 : à l’heure des choix », dont la Commission européenne a présenté le 22 juin 2006 l’examen à mi-parcours, précise que pour atteindre ses objectifs de développement durable, la politique des transports doit agir non seulement sur le développement des infrastructures, mais aussi sur l’amélioration de la qualité, de la fiabilité et de l’efficacité des réseaux existants. La maintenance, l’entretien et la modernisation des infrastructures de transports collectifs et ferroviaires sont en effet indispensables à la qualité attendue par les opérateurs de transport de voyageurs et de fret. Dans le secteur ferroviaire, l’audit du réseau ferré national a permis d’avoir une vision claire de l’état du réseau, résultant de deux décennies de maintenance insuffisante du réseau. Le plan de renouvellement 2006-2010 présenté en mai 2006 par le Gouvernement propose de poursuivre en 2007 la remise en état du réseau, en visant notamment à lever une large part des ralentissements, en priorité sur les lignes les plus circulées. Il s’agit d’un programme ambitieux qui vise un haut niveau de sécurité en s’appuyant sur un accroissement des moyens financiers pour l’entretien du réseau ferré national, la remise à niveau du patrimoine ferroviaire, la modernisation des méthodes d’entretien et d’exploitation, et la maîtrise de leurs coûts et la mise en œuvre d’une politique de maintenance pluriannuelle, basée sur des objectifs précis. Enfin, dans le cadre des contrats de projets 2007-2013, l’État a proposé aux régions qui le souhaiteraient d’inscrire des opérations de modernisation du réseau pour accélérer ce programme d’amélioration de la qualité de service. Cet effort, qui devra être soutenu dans le temps pour rattraper les insuffisances des 25 dernières années, permettra de rétablir à terme un meilleur équilibre entre l’entretien courant et le renouvellement des équipements permettant d’optimiser le montant des dépenses de maintenance.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 226 Transports terrestres et maritimes 97 -->
 
 Par ailleurs, la régénération et l’entretien du réseau ferroviaire existant ne peuvent être financés par les seuls péages d’infrastructures versés par les opérateurs ferroviaires, en France. L’État est ainsi amené à intervenir financièrement auprès de RFF, via la contribution aux charges d’infrastructures (CCI) et une subvention d’investissement pour la régénération, dont l’augmentation décidée en 2006 sur proposition du Parlement sera maintenue dans le cadre du plan de renouvellement 2006-2010 du réseau. Parallèlement, le système ferroviaire contribuera à cet effort par des gains de productivité accrus et par l’évolution des péages, mobilisant ainsi la capacité contributive des utilisateurs du réseau. 2. Le développement du réseau national et européen. Les investissements de transport ont, à long terme, des effets positifs sur les activités qui sont liées à son utilisation. La construction d’infrastructures nouvelles a des impacts sur les activités du secteur « bâtiment et travaux publics », des fabricants de matériaux et sur les métiers d’ingénierie. Elle est par ailleurs indispensable au développement du marché intérieur et à la cohésion économique et sociale. Elle contribue à diminuer la saturation des réseaux routiers qui supportent un trafic de transit important et défavorable à la qualité de service pour le transport de voyageurs et l’acheminement du fret. Le programme ferroviaire retenu par le comité interministériel de l’aménagement et du développement du territoire du 18 décembre 2003 complété par les décisions des comités interministériels d’aménagement et de compétitivité des territoires (CIACT) des 14 octobre 2005 et 6 mars 2006 concrétise la volonté de faciliter les échanges avec l’Europe et d’appréhender les transports dans une logique de complémentarité. Cet effort est illustré par la construction simultanée de trois nouvelles lignes à grande vitesse. En matière de transports collectifs urbains, l’État contribue financièrement au développement des infrastructures dans la Région Ile de France, dans le cadre du contrat de projet État-Région et contribuera aux projets majeurs de transport collectifs des agglomérations de province dans le cadre des contrats de projet. Le développement des investissements va bénéficier de la mise en œuvre de montages innovants offerts par le partenariat public privé (délégation de service public, contrat de partenariat). ACTION n° 02 Régulation, contrôle, sécurité et sûreté des services de transports terrestres
 
@@ -2402,7 +2318,6 @@ L’action « Régulation, contrôle, sécurité et sûreté des services de tra
 - la lutte contre les actes de malveillance. 1. La mise en œuvre d’une action régulatrice. Le secteur des transports terrestres, qui génère directement plus de 900 000 emplois, est composé pour près de la moitié d’entreprises de moins de 50 salariés. Les professionnels concernés, en particulier les PME, doivent être en mesure de s’adapter aux mutations importantes de l’activité : réglementations européennes et internationales, droit de la concurrence, professionnalisation des métiers. L’État joue un rôle de levier pour soutenir les professionnels dans l’amélioration de leurs techniques et méthodes de travail. Dans le domaine ferroviaire, Réseau ferré de France doit se développer pour renforcer son rôle dans les missions qui lui ont été confiées par la loi du 13 février 1997 pour la gestion du réseau ferré, son développement, sa construction et son financement. L’État doit veiller à l’accès équitable au réseau pour les opérateurs ferroviaires. L’État doit aussi s’attacher à favoriser le développement des modes de transport complémentaires à la route, de telle sorte qu’ils soient en situation de répondre, là où ils sont pertinents, aux exigences de l’économie et de la protection de l’environnement. C’est une des clés du développement durable du système de transport. L’expérimentation franco-italienne d’une autoroute ferroviaire alpine (AFA) entre Aiton, dans la vallée de la Maurienne et Orbassano, près de Turin est menée depuis septembre 2003. Elle a déjà permis de transporter près de 40 000 poids lourds et ses progrès sont constants comme le prouvent la fréquentation (65% de la capacité) et la fidélité des clients. Les ministres français et italiens ont confirmé à Rome que le service expérimental actuel sera remplacé par un véritable service commercial, plus fréquent et certainement exploité sur un plus long itinéraire à la fin des travaux de modernisation en cours du tunnel du Mont Cenis. L’année 2006 doit permettre de préciser les conditions technique, commerciale, financière et juridique de la mise en œuvre d’un système pérenne à compter de 2009. Dans l’intervalle, il s’agira de négocier avec les opérateurs actuels les conditions de poursuite jusqu’à fin 2008 de l’expérimentation. Au delà, d’autres projets se mettent en place. Ainsi, une nouvelle autoroute ferroviaire Perpignan/Luxembourg doit débuter en mars 2007, un projet d’autoroute ferroviaire atlantique est en cours d’étude. Enfin, l’Etat a mis en place depuis 2003 un régime d’aides au transport combiné bénéficiant à tous les modes complémentaires. Ce régime d’aides fera l’objet d’un réexamen courant 2007 au vu des résultats obtenus sur la période actuelle. Par ailleurs, avec la décentralisation complète des transports publics locaux, l’État conserve un rôle important à jouer pour assurer une cohérence d’ensemble de la politique des transports publics ferroviaires et collectifs. À ce titre, il doit mettre en place les outils destinés à renforcer le rôle des autorités organisatrices de transports et leur coordination dans les bassins communs de mobilité. Il veille à la pérennisation d’un cadre permettant la mise en place des ressources financières nécessaires au fonctionnement et au développement des services de transport décidés par les autorités organisatrices. L’État doit par ailleurs assurer la prise en compte des objectifs des autres politiques publiques (cohésion sociale, aménagement du territoire, accessibilité des personnes handicapées, développement durable) dans les politiques de déplacements. En particulier, l’Etat compense à la SNCF un certain nombre de tarifs sociaux, notamment en faveur des familles nombreuses et des étudiants, qu’il lui demande d’appliquer. Il compense également à la sécurité sociale l’exonération de charges sociales employeurs liée à la création du chèque transport pour les salariés. 2. La définition des règles économiques et sociales et le contrôle de leur respect. La réglementation des transports est largement d’origine communautaire et s’inscrit dans le cadre d’une libéralisation des trafics et d’un marché unique communautaire. Son évolution est permanente et conduit l’État à faire évoluer le cadre législatif et réglementaire, notamment via des transpositions de règlements et directives communautaires. La directive 2003-88 relative à l’aménagement du temps de travail a ainsi conduit lors de sa transposition à compléter et modifier la législation et la réglementation applicables à l’ensemble du secteur des transports. Elle concerne chaque secteur professionnel. L’État exerce un rôle renforcé de contrôle sur les opérateurs publics de transport. Il veille notamment à ce que les services publics soient assurés par ces entreprises dans les meilleures conditions de coûts et de qualité de service. Il est également le garant de la pérennité et du développement de ces entreprises. Conformément à la loi n° 82-1153 du 30 décembre 1982 modifiée d’orientation des transports intérieurs, le transport de marchandises et de voyageurs doit être organisé au moindre coût pour la collectivité, dans le cadre d’une concurrence loyale entre les différents modes de transport et entre les entreprises. L’État a la responsabilité du contrôle du respect de la réglementation et l’exerce par ses différents corps de contrôle, dont, pour ce qui concerne le ministère des transports : les contrôleurs des transports terrestres dans les DRE et les inspecteurs du travail des transports (cf. action n° 5). L’Etat doit ainsi d’une part, veiller aux conditions d’emplois des salariés, à la sécurité et au respect des règles de concurrence et, d’autre part, veiller à la mise en œuvre des sanctions prises à l’encontre des entreprises qui contreviennent aux réglementations en vigueur. Le décret n° 99-752 du 30 août 1999 relatif aux transports routiers de marchandises fixe notamment les conditions de l’exercice de la profession de transporteur ou de loueur (honorabilité professionnelle, capacité financière et capacité professionnelle) et les obligations administratives auxquelles doivent se soumettre les entreprises (titres administratifs et documents de transport). La réglementation sociale européenne (RSE) fixe les limites autorisées pour les temps de conduite et de repos (directive 2002-15 du 11 mars 2002 relative au temps de travail) et définit notamment les caractéristiques auxquelles doivent répondre les chronotachygraphes (règlements 2135/98 du 24 septembre 1998 et 1360/2002 du 13 juin 2002) à bord des véhicules de transports routiers (marchandises et voyageurs). Le nouveau règlement 546/2006 applicable depuis avril 2006 remplace l’actuel règlement 3820 et implique des adaptations législatives. Une nouvelle directive sur les contrôles devra également être transposée. L’État contribue au sein des instances européennes à l’évolution de cette réglementation et a en charge le contrôle de son respect sur le territoire national par les entreprises résidentes et non résidentes. Le contexte réglementaire ferroviaire européen a été marqué par la transposition par les États membres du premier « paquet ferroviaire » publié le 15 mars 2001. Le décret de transposition du 7 mars 2003, donne la responsabilité à RFF de répartir les capacités d’infrastructures du réseau ferré national et de veiller à assurer la meilleure utilisation de ces infrastructures. RFF doit désormais organiser l’accès au réseau ferré dans des conditions équitables et non discriminatoires et offrir la meilleure prestation aux entreprises ferroviaires (au premier rang desquelles la SNCF) ainsi qu’aux régions, autorités organisatrices de transport. Le second paquet ferroviaire adopté en 2004 par le Conseil et le Parlement européen a dans ce cadre amené à créer une agence ferroviaire européenne, chargée de piloter les travaux techniques en matière de sécurité et d’interopérabilité, installée à Valenciennes. De plus, la loi n°2006-10 du 5 janvier 2006 relative à la sécurité et au développement des transports contient des mesures de transposition des textes du deuxième paquet ferroviaire. Le marché du fret est ouvert à la concurrence sur tout le réseau ferré national depuis le 31 mars 2006. 3. La sécurité des services de transports terrestres. Les accidents survenus ces dernières années dans les tunnels routiers ont montré la nécessité de renforcer la sécurité dans les tunnels et, plus généralement, sur l’ensemble des transports terrestres. La sécurité des passagers et des biens dans les transports terrestres concerne les équipements et matériels de transports (véhicules, mais aussi systèmes de transmission et d’alerte), les infrastructures et les ouvrages (tunnels ferroviaires, passages à niveaux…). Elle nécessite des réglementations et des prescriptions techniques particulières pour le transport des marchandises dangereuses. En matière de sécurité des transports guidés (métro, tramways), des remontées mécaniques et du réseau ferré national, des réglementations spécifiques ont été également édictées. S’agissant de la sécurité des transports ferroviaires, l’adoption des directives communautaires « second paquet ferroviaire » entraîne d’importants changements du cadre législatif et réglementaire pour permettre aux différents acteurs du secteur ferroviaire et notamment les entreprises ferroviaires assurant le transport de fret, d’exercer valablement leur droit. L’entrée en vigueur des dispositions communautaires précitées a ainsi conduit à la création à compter du 1er janvier 2006 de l’Etablissement public de sécurité ferroviaire (EPSF) chargé de veiller au respect des règles relatives à la sécurité et à l’interopérabilité des transports ferroviaires, et, en particulier de la délivrance et du contrôle des autorisations d’exercice d’activité ferroviaire. Le dispositif est complété par des mesures réglementaires sur la sécurité des circulations ferroviaires et sur l’interopérabilité du système ferroviaire. 4. La sûreté. Les attentats terroristes ont modifié l’approche de la question de la sûreté dans le secteur des transports. Face aux risques de destruction matérielle et de pertes de vie humaines, il convient de revoir les procédures et moyens traditionnels pour gérer ce nouveau risque et y répondre efficacement. La mission de sûreté met en œuvre les plans de sûreté des biens et des personnes. Elle est menée en coordination étroite avec la direction de la défense et de la sécurité civile, avec la direction générale de la police nationale et avec les gestionnaires d’infrastructures et les opérateurs de transports. Elle s’articule avec les plans intérieurs de sûreté établis pour chaque département par la SNCF et les opérateurs locaux concernés.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Transports terrestres et maritimes Programme n° 226 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ### ACTION n° 03 Infrastructures fluviales et portuaires et aménagement du littoral
 
@@ -2421,7 +2336,6 @@ L’action « Infrastructures fluviales et portuaires et aménagement du littora
 Le développement du trafic fluvial et du transport maritime à courte distance nécessite que les ports disposent de plate-formes logistiques compétitives et que le réseau fluvial soit modernisé. L’action « Infrastructures fluviales et portuaires et aménagement du littoral » s’inscrit dans le cadre du contrat d’objectifs et de moyens signé le 16 novembre 2004 entre l’État et l’opérateur public Voies navigables de France. En 2002 et 2003, l’établissement public Voies navigables de France, qui gère un domaine public fluvial de 6 700 km de voies d’eau, rivières et canaux, a réalisé un diagnostic de l’ensemble des 147 barrages manuels. VNF a établi une programmation des travaux à effectuer sur les 32 barrages les plus vétustes, afin d’assurer au mieux la sécurité des agents, des personnes et des biens. A l'été 2006, les travaux (reconstruction ou sécurisation) étaient terminés sur sept barrages, en cours sur cinq autres et commençaient sur trois ouvrages. Les enjeux d’importance nationale dans le domaine portuaire résident dans le développement de plates-formes compétitives pour accueillir le trafic maritime transocéanique et les liaisons maritimes à courte distance. Pour regagner des parts de marché, des investissements considérables ont été entrepris : Port 2000 au Havre dont les deux premiers terminaux ont été mis en service le 30 mars 2006, FOS 2XL à Marseille dont les premiers travaux ont commencé à l'été 2006. Au total, les actions engagées doivent permettre aux ports français de retrouver une part de marché significative au niveau mondial dans le trafic de conteneurs au cours des dix prochaines années. Ces réalisations doivent s’accompagner d’un dispositif complet d’acheminement terrestre de qualité. En parallèle, l’exploitation des ports maritimes devra évoluer, dans un objectif d’amélioration de la compétitivité du transit portuaire. Elle est amenée à s’appuyer plus largement sur des dispositifs de contractualisation entre les établissements publics et des opérateurs privés, notamment par la mise en place d’opérateurs exploitants de terminaux, à l'image de ce qui a été mis en place à Dunkerque ou à Port 2000.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 226 Transports terrestres et maritimes 101 -->
 
 ### 2. Les projets du CIADT
 
@@ -2440,7 +2354,6 @@ Le littoral et le domaine public maritime constituent une entité spécifique su
 - assurer la protection de la population littorale par rapport au risque de submersion ou d’érosion côtière. C’est ainsi que les concessions de plages sont désormais soumises à une nouvelle réglementation, suite à la publication du décret n° 2006-608 du 26 mai 2006. Ce dernier organise l'aménagement, l'exploitation et l'entretien des plages, à travers ces concessions qui sont prioritairement attribuées aux communes. Il organise également les sous-traités relatifs aux activités autorisées sur les plages, leur attribution se faisant par publicité et mise en concurrence de façon systématique. 3. Le contexte. Le rôle de l’État est essentiel pour l’impulsion d’une politique des transports intermodale et soucieuse de l’environnement. Dans le même temps, la loi relative aux responsabilités et aux libertés locales est mise en œuvre et le transfert de compétences s’effectuera au premier janvier 2007 pour les ports d’intérêt national et progressivement pour les voies navigables. Dès à présent, les collectivités territoriales, qui participent aux organes de direction des ports et contribuent au financement des investissements portuaires et fluviaux, sont impliquées dans les choix, dans la mesure où la gestion portuaire et fluviale est déterminante pour la politique urbaine et le développement local.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Transports terrestres et maritimes Programme n° 226 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ### ACTION n° 04 Régulation et contrôle dans les domaines des transports fluviaux et maritimes
 
@@ -2467,7 +2380,6 @@ Secteur de libre concurrence hormis le cabotage national limité aux pavillons c
 Le développement du transport fluvial, du transport maritime à courte distance (cabotage maritime) et des autoroutes de la mer répond à cette volonté de report modal. Ainsi, conformément aux orientations du CIADT du 18 décembre 2003, un cahier des charges franco-espagnol est en préparation en vue du lancement d’un appel à projets commun d’autoroute de la mer sur la façade Atlantique-Manche-Mer du Nord. Une commission intergouvernementale a été mise en place à cet effet en juillet 2006. Parallèlement, dans le cadre du dispositif d’aide au démarrage de nouvelles lignes maritimes à courte distance, la ligne entre Toulon et Civitavecchia (Italie) ouverte fin janvier 2005 bénéficie d’une aide financière de l’Etat et se développe. De nouveaux projets de ligne sur la façade atlantique sont susceptibles de démarrer prochainement. Une politique incitative de l’État, dans un secteur marchand où la concurrence doit s’exercer pour dynamiser les offres de service, repose sur la mise à disposition de meilleures infrastructures et la facilitation de l’offre par les opérateurs de meilleurs services de transports, plus efficaces et plus compétitifs par rapport au transport tout routier de bout en bout. Concernant le transport combiné fluvial, le régime d’aides fera l’objet d’un réexamen courant 2007 au vu des résultats obtenus. ACTION n° 05 Inspection du travail des transports
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 226 Transports terrestres et maritimes 103 -->
 
 Fixées par la convention n° 81 de l’Organisation internationale du travail de 1947, les missions de l’ inspection du travail des transports relèvent des missions fondamentales de l’État. Elles visent au contrôle du respect de la réglementation sociale et du travail, à la promotion et au développement du dialogue social, essentiel au bon fonctionnement des entreprises et à la qualité des prestations offertes aux usagers des transports. Par leur impact sur les conditions de travail, elles contribuent à la sécurité des salariés et des usagers des transports. L’action « Inspection du travail des transports » consiste à :
 
@@ -2496,7 +2408,6 @@ Fixées par la convention n° 81 de l’Organisation internationale du travail d
 Le contrôle de la durée du travail des personnels mobiles (pilotes, conducteurs,…) occupe une part prépondérante dans l’action de l’Inspection du travail des transports. Dans le cadre de la transposition de la directive 2002/15 sur la durée du travail des personnels mobiles, l’ordonnance du 12 novembre 2004 prévoit des dispositions particulières pour ces personnels. Des décrets par secteurs d’activité permettent d’adapter les règles applicables aux autres catégories de salariés (cf action 2). La réglementation sociale européenne, qui impose depuis le 1er mai 2006 le chronotachygraphe numérique à bord du véhicule, fixe également les limites autorisées pour les temps de conduite et de repos dans les Etats membres (Règlement CE 561/2006 du 15 mars 2006). Les formations obligatoires
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Transports terrestres et maritimes Programme n° 226 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 La formation professionnelle obligatoire des conducteurs routiers du transport de marchandises pour compte d’autrui a été instaurée en 1995 par un accord de branche auquel le décret du 31 mai 1997 a conféré un caractère réglementaire. La loi du 6 février 1998 améliorant les conditions d’exercice de la profession de transporteur routier a prévu l’application de ces dispositions à tous les conducteurs routiers : salariés et non salariés, compte propre et compte d’autrui, marchandises et voyageurs. A ce jour, la formation obligatoire a été étendue aux conducteurs non salariés du transport routier public de marchandises (décret du 18 novembre 1998), aux conducteurs salariés du transport routier public interurbain de voyageurs (décret du 2 mai 2002) et aux conducteurs salariés du compte propre (décret du 8 novembre 2004 et 24 accords collectifs de branche ). La transposition prochaine de la directive 2003/59/CE sera l’occasion d’achever complètement le processus de généralisation de la formation des conducteurs prévue par la loi du 6 février 1998 : de nouvelles catégories de conducteurs seront concernées notamment les conducteurs des trois fonctions publiques et les conducteurs des transports urbains.
 
@@ -2517,7 +2428,6 @@ Les inspecteurs du travail portent à l’attention de l’autorité responsable
 L’action « Soutien au programme » a été mise en place pour faciliter la gestion des dépenses transversales au programme « Transports terrestres et maritimes ». Les crédits inscrits sur l’action « Soutien au programme » comprennent la masse salariale des agents affectés en administration centrale et dans certains organismes et structures rattachés au programme « Transports terrestres et maritimes ». Ces dotations sont complétées par les crédits de fonctionnement.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 226 Transports terrestres et maritimes 105 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2558,7 +2468,6 @@ Précisions méthodologiques : Cet indicateur a été modifié par rapport à ce
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Transports terrestres et maritimes Programme n° 226 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 La prévision d ‘un  dépassement de 10,2% pour 2007 est lié au dépassement prévu pour la LVG est européenne (dépassement prévu de 10,4%) qui représente à elle seule 98,7% du montant des investissements de plus de 23M€ dont la mise en service est prévue en 2007. Le dépassement du budget de l’opération LGV Est européenne (303M€ aux conditions économiques de juin 1997 pour un coût initial d’avant-projet détaillé de 2 916m€ aux mêmes conditions économiques) a fait l’objet d’une mission du conseil général des ponts et chaussés qui a conclu, dans son rapport d’août 2004, que ce dépassement pouvait être décomposé en  :
 
@@ -2616,7 +2525,6 @@ Précisions méthodologiques : Cet indicateur a été modifié par rapport à ce
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 226 Transports terrestres et maritimes 107 -->
 
 (1) : Montant de l'investissement estimé au stade de l’évaluation socio-économique (en euros 2002) (2) : Valeur actualisée nette (différence entre les avantages socio-économiques pour la collectivité d’une part, intégrant notamment les effets en terme de temps de transport, de bruit, de pollution atmosphérique, et les coûts d’investissement et d’entretien d’autre part) rapporté au montant des financements publics. Sources des données : maîtres d’ouvrage des projets (RFF pour les opérations ferroviaires). OBJECTIF n°2 : Améliorer l’entretien et la qualité des infrastructures de transports ferroviaires, fluviales, portuaires et maritimes (du point de vue de l’usager et du contribuable)
 
@@ -2625,7 +2533,6 @@ La modernisation des réseaux et des infrastructures de transports terrestres et
 - Coût kilométrique moyen des opérations de régénération (coût total des opérations de régénération des voies rapporté au nombre de kilomètres concernés) : les opérations de renouvellement et de mise aux normes du réseau ferré font l’objet d’une subvention versée à RFF. La régénération des voies ferrées représente environ la moitié des dépenses totales de renouvellement et de mise aux normes de sécurité de Réseau Ferré de France (49 % prévu en 2005), les principales autres dépenses concernent la régénération des ouvrages d’art et la régénération de la signalisation. Cet indicateur est calculé en rapportant le coût total des opérations de régénération des voies au nombre de kilomètres de voies concernées. Il n’intègre pas à ce stade les renouvellements de voies sur les lignes à grande vitesse ni ceux des appareils de voie qui ne sont pas comparables à la moyenne des travaux de renouvellement des voies. La diversité de la consistance des travaux et des conditions de leur réalisation peut être à l’origine de variations importantes.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Transports terrestres et maritimes Programme n° 226 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 - Coût kilométrique moyen des opérations d’entretien (rémunération acquittée par Réseau ferré de France - RFF rapportée au périmètre de voies et installations faisant l’objet d’opérations d’entretien) : la SNCF assure, en tant que gestionnaire d’infrastructures délégué, la mission de surveillance, d’entretien régulier, de réparations, de dépannages et autres mesures nécessaires au fonctionnement du réseau et de l’ensemble des installations techniques. La rémunération de cette mission est fixée dans la convention de gestion passée entre les deux établissements publics. Le montant de la rémunération pour cette mission est fixé annuellement.
 
@@ -2664,7 +2571,6 @@ Précisions méthodologiques : Le périmètre sur lequel la SNCF exerce sa missi
 Précisions méthodologiques :
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 226 Transports terrestres et maritimes 109 -->
 
 La disponibilité du réseau ferroviaire était mesurée, dans le projet annuel de performance annexé au projet de loi de finances pour 2006, par le délai de remise en état après incident. L’indicateur mesure désormais le nombre moyen de minutes perdues par train suivi pour l’ensemble des incidents ayant pour origine la qualité de l’infrastructure ferroviaire hors caténaire. La modification de l’indicateur présentée dans le projet annuel de performance annexé au projet de loi de finances pour 2007 constitue une première étape dans la description fidèle et complète du réseau ferroviaire. La montée en puissance des systèmes d’information permet en effet, depuis 2006, de suivre la quasi-totalité des circulations des trains sur le réseau (environ 15 000 trains par jour). Les minutes perdues dues à des incidents liés à l’infrastructure dont RFF a la charge (installations et équipements physiques hors caténaires ou exploitation des circulations), sont ainsi recensés quotidiennement. La réflexion se poursuit avec la SNCF et RFF pour élaborer un indicateur plus représentatif de l’impact de l’état de l’infrastructure sur la qualité de service en fonction du trafic (pondération du temps perdu par les trafics). Sources des données : SNCF et RFF
 
@@ -2697,7 +2603,6 @@ Précisions méthodologiques Les travaux de dragage conduits dans les ports de l
 La sécurité et la sûreté correspondent à des missions fondamentales de l’Etat et font l’objet d’exigences élevées au sein de l’Union européenne.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Transports terrestres et maritimes Programme n° 226 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 Le nombre d’accidents graves ou mortels dans les transports terrestres et fluviaux demeure globalement peu élevé par rapport au risque des accidents de la route, mais ces accidents sont suffisamment graves dans certains cas pour mobiliser l’attention des pouvoirs publics. Il convient de noter que les mesures de sécurité concernent aussi les personnels des entreprises (conducteurs, chauffeurs, personnels d’exploitation, manutentionnaires) qui constituent un maillon essentiel de la chaîne de sécurité et qui, à ce titre, doivent recevoir une formation adéquate. L’indicateur retenu est l’intensité du contrôle des transports routiers de matières dangereuses représenté par le rapport entre le nombre d’unités de transport  routier transportant des matières dangereuses contrôlées et le nombre total d’unités de transport contrôlées. Le pourcentage de véhicules transportant des matières dangereuses par rapport à la totalité des véhicules est de 5 % (source : service économique et statistique du ministère chargé des transports – base de données transports routiers de marchandises). Dans l’avenir, cet indicateur pourra être amélioré par le nombre et le type d’infractions relevées lors des contrôles selon les catégories de risque définies par la directive 2004/112/CE qui est en cours de transposition.
 
@@ -2718,7 +2623,6 @@ Deux indicateurs sont retenus :
 - Taux d’infractions à la réglementation sociale européenne/ nombre de journées de travail contrôlées : l’indicateur rapporte le nombre d’infractions à la réglementation européenne sur le temps de conduite et le temps de repos constatées au nombre de journées contrôlées (données relevées sur route et en entreprise) L'évolution et la diversification de la réglementation applicable au domaine des transports routiers ont complexifié l'exercice du contrôle et ont étendu son périmètre, tant sur route qu'en entreprise. Par ailleurs, les moyens techniques mis au service du contrôle évoluent également : en particulier, la mise en place prochaine du chronotachygraphe numérique est un élément de complexification supplémentaire de l’exercice de contrôle. La « base» du contrôle s’étendant, il a paru raisonnable de ne pas prévoir d’augmentation de la valeur cible fixée en 2006. Il convient de noter que les indicateurs relatifs aux contrôles sont loin de refléter la totalité de la performance de l’État en matière de respect du droit du travail et de la réglementation sociale européenne. Ils doivent être complétés par des données quantitatives et qualitatives éclairant l’impact de l’action de l’État dans le domaine.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 226 Transports terrestres et maritimes 111 -->
 
 <!-- tableau id=p111-t155 pages=111 -->
 - **Titre** : INDICATEUR 4.1 : Taux de respect par les entreprises de transports de leurs obligations en matière d’évaluation / prévention des risques professionnels
@@ -2746,7 +2650,6 @@ L’objectif s’inscrit dans une logique de développement durable et dans le c
 - Volume de transport combiné par fer, voie fluviale et cabotage maritime rapporté aux aides en transport combiné - Part des ports autonomes métropolitains français dans le trafic des principaux ports d’Europe occidentale : l’indicateur est modifié par rapport à celui présenté dans le projet annuel de performance annexé au projet de loi de finances pour 2006 par l’adoption d’une déclinaison de l’indicateur par façade maritime. Les ports maritimes français doivent tenir pour les échanges extérieurs de la France, vis-à-vis des principaux ports concurrents de l’Europe occidentale, la place correspondant à la taille de l’économie de la France et à la longueur de ses façades maritimes. Au-delà de l’activité portuaire proprement dite, le volume des trafics portuaires a un impact positif sur les choix des modes et des itinéraires de transport, ainsi que sur le positionnement des zones logistiques et de redistribution. Ceci est particulièrement le cas pour les marchandises diverses, à forte valeur ajoutée, dont le trafic conteneurisé est l’un des segments les plus dynamiques et concurrentiels.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Transports terrestres et maritimes Programme n° 226 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 <!-- tableau id=p112-t204 pages=112 -->
 - **Titre** : INDICATEUR 5.1 : Volume de transport combiné par fer, voie fluviale et cabotage maritime rapporté aux aides en transport combiné
@@ -2775,7 +2678,6 @@ Précisions méthodologiques : UTI = unité de transport intermodal type contene
 Précisions méthodologiques : Sources des données : Les données proviennent de 32 ports européens et des  ports autonomes métropolitains. La fréquence d’obtention des résultats est annuelle.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 226 Transports terrestres et maritimes 113 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -2817,7 +2719,6 @@ Précisions méthodologiques : Sources des données : Les données proviennent d
 Les emplois et crédits de personnel inscrits sur le programme « Transports terrestres et maritimes », à l’action 06 « Soutien au programme », concernent en 2006 les effectifs de la Direction générale de la mer et des transports et services centraux associés à l’exception de la Direction des affaires maritimes. Il comprend 390 ETPT, dont 240 agents de catégorie A (61 %), 74 agents de catégorie B (19 %) et 76 agents de catégorie C (20 %). La ventilation entre services est de 329 ETPT pour la direction générale de la mer et des transports et 61 ETPT pour les autres services (Agence pour le financement des infrastructures de transport de France, Bureau enquêtes accidents Terre, Conseil supérieur du service public ferroviaire, Secrétariat général du tunnel sous la Manche, Conseil national des transports, Inspection générale du travail des transports, Conseil supérieur de la marine marchande, Mission de contrôle des activités ferroviaires, Mission de contrôle économique et financier des transports). Le schéma d’emploi appliqué en 2007, avec un objectif de 8 ETPT supplémentaires, s’inscrit dans le schéma de recrutement appliqué à l’ensemble du ministère de l’Equipement, en conformité avec les objectifs fixés par la lettre plafond. Les caractéristiques des mouvements prévisionnels d’entrées et de sorties au sein du ministère sont décrites dans le programme « Soutien et Pilotage des Politiques d’Equipement ». L’impact du GVT positif est estimé à 2,16 % des rémunérations principales, ce qui représente une progression de la masse salariale de 0,37 M€. Le GVT négatif n’a pas, pour le programme, d’impact significatif en raison des flux réduits de départs et de recrutement. Le GVT négatif sur l’ensemble des flux du ministère est estimé à -1,07%.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Transports terrestres et maritimes Programme n° 226 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ### ÉLÉMENTS SALARIAUX
 
@@ -2844,14 +2745,12 @@ Les mesures catégorielles prévues au programme comprennent d’une part 0,02 M
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 226 Transports terrestres et maritimes 115 -->
 
 ### LES EFFECTIFS RÉMUNÉRÉS ET L’ACTIVITÉ DES SERVICES
 
 Les effectifs imputés sur ce programme correspondent aux ETPT de la Direction générale de la mer et des transports (DGMT), à l’exception des agents de la Direction des affaires maritimes (rattachés au programme « Sécurité et affaires maritimes »), et intègrent ceux affectés au sein d’organismes et structures rattachés au programme.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Transports terrestres et maritimes Programme n° 226 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2888,7 +2787,6 @@ La prévision de fonds de concours venant abonder les moyens de l’action « In
 Le PLF 2007 prévoit au total 2.090 M€ pour la maintenance, l’entretien et l’exploitation du réseau ferré national. Ces crédits concourent plus précisément à la mise en œuvre de l’équilibre financier du secteur ferroviaire.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 226 Transports terrestres et maritimes 117 -->
 
 Ils s’articulent pour cela avec les autres concours de l’État au système ferroviaire et avec les flux directs entre les établissements publics ferroviaires que sont les péages d’infrastructures versés par les entreprises ferroviaires (la SNCF essentiellement) et la convention de gestion dont s’acquitte RFF.
 
@@ -2946,12 +2844,10 @@ Pour financer l’entretien et l’exploitation du réseau ferré national, et r
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Transports terrestres et maritimes Programme n° 226 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 (1) : Ces versements étant soumis à la TVA, le montant hors TVA perçu par RFF sera de 918 M€ en 2007 (contre 978 M€ en 2006). (Ces éléments ne retracent pas l'intégralité des flux financiers entre RFF et la SNCF qui comprennent également la convention de gestion du patrimoine, le transport d'électricité, les redevances complémentaires, etc.) 1.1. L’entretien et l’exploitation du réseau : la contribution aux charges d’infrastructure et la convention de gestion. Depuis plusieurs années, la politique menée par le Gouvernement consiste à augmenter la part du financement de l’entretien et de l’exploitation du réseau ferré national supportée par ses utilisateurs, les entreprises ferroviaires (la SNCF et, depuis 2006, d’autres entreprises ferroviaires). Ainsi, entre 2004 et 2006, les barèmes des péages ont été augmentés avec pour objectif de faire croître les péages perçus par RFF d’environ 120 M€ HT (sur la base des niveaux de trafic 2003) et la contribution aux charges d’infrastructure perçue par RFF a été diminuée d’un montant comparable. Le niveau constaté des péages peut être sensiblement différent en fonction de l’évolution réelle des trafics. En 2007 la CCI diminue selon le même principe de 72 M€ TTC, montant correspondant à la prévision d’augmentation des péages liés à la hausse du barème. (60 M€ HT). La convention de gestion du réseau définit les conditions d’exécution et de rémunération des missions réalisées par la SNCF pour le compte de RFF pour la gestion du réseau (établissement du système d’organisation des circulations ferroviaires sur le réseau, gestion des systèmes de régulation et de sécurité, gestion opérationnelle des circulations et surveillance, entretien régulier, réparations et dépannages et autres mesures nécessaires au fonctionnement du réseau et de l’ensemble des installations techniques). Le montant de cette convention a été fixé à 2 531 millions d’euros en 2005 (dont 57 millions d’euros pour l'établissement du système d'organisation des circulations, 689 M€ pour la gestion des systèmes de régulation et de sécurité et 1 785 M€ pour la surveillance et l'entretien). A périmètre constant, son montant est pratiquement constant en euros courants sur plusieurs années ; la SNCF a donc dû faire des gains de productivité correspondant à l’inflation. Le montant 2006 fixé provisoirement à 2 600 millions d’euros intègre des dépenses supplémentaires de gros entretien arrêtées dans le cadre du plan de renouvellement du réseau. L’estimation 2007, en hausse, est liée à la mise en service de la LGV Est, à la montée en puissance des opérations de gros entretien décidée dans le plan d’action de la rénovation du réseau et à l’intégration de prestations de gestion du patrimoine technique payées aujourd’hui dans le cadre d’une convention particulière. 1.2. Le renouvellement du réseau : la subvention de régénération. Cette subvention est destinée à financer les opérations d’investissement de RFF qui ne sont pas couvertes par le mécanisme de l’article 4 de son statut, qui prévoit pour les investissements de développement une couverture par des recettes de péages ou par des subventions. La répartition entre les différents programmes d'investissement dit de régénération, était en 2005 la suivante : investissements de renouvellement (85%), investissements de mises aux normes (7%) investissements dans le cadre d’opérations de développement (8%). Cette subvention a été augmentée en 2006 de 70 M€, et est à nouveau augmentée en 2007, de 22 M€, en application du plan de renouvellement du réseau qui a fait suite à l’audit commandité par RFF et la SNCF, et qui prévoit sur 5 ans (2006–2010) une augmentation importante des moyens consacrés par l’Etat le système ferroviaire en faveur de la modernisation du réseau. Au total, lorsque l’on compare les montants de ces différentes lignes de participation financière de l’État à la maintenance, l’entretien et l’exploitation du réseau ferré national, ainsi qu’au remboursement de la dette ferroviaire, on constate qu’une partie de la croissance des péages versés par les entreprises ferroviaires (22 M€) est réinjectée dans la modernisation du réseau. Ceci est cohérent avec la politique visant à augmenter les moyens consacrés à ce renouvellement du réseau, par rapport à l’entretien courant, conformément aux recommandations de l’audit du réseau national. 2. Programme Gares
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 226 Transports terrestres et maritimes 119 -->
 
 <!-- tableau id=p119-t206 pages=119 -->
 | Programme Gares | Titre 6 – catégorie 2 |
@@ -2983,7 +2879,6 @@ Ce programme vise à résorber les points noirs « bruit » rencontrés le long 
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Transports terrestres et maritimes Programme n° 226 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -3027,7 +2922,6 @@ Observation et analyse 3,343 M€ en AE et 2,723 M€ en CP sont prévus pour l�
 - l’accessibilité des transports aux handicapés ;
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 226 Transports terrestres et maritimes 121 -->
 
 - les évolutions économiques dans les secteurs des transports et de la logistique ;
 
@@ -3095,7 +2989,6 @@ Cette politique d’investissement présente deux faits notables :
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Transports terrestres et maritimes Programme n° 226 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 Les crédits destinés au soutien du transport combiné sont ventilés sur deux actions selon qu’ils financent le ferroviaire (action « Régulation, contrôle, sécurité et sûreté des services de transports terrestres») ou le fluvial et le maritime (action « Régulation et contrôle dans les domaines des transports fluviaux et maritimes»). Pour autant, le système d’aide accordé aux opérateurs par UTI (Unité de transport intermodal, c’est à dire un container ou un camion) est le même quel que soit le mode. Les crédits prévus sur l’action « Régulation, contrôle, sécurité et sûreté des services de transports terrestres» couvrent deux types de dépenses :
 
@@ -3113,7 +3006,6 @@ Les crédits destinés au soutien du transport combiné sont ventilés sur deux 
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 226 Transports terrestres et maritimes 123 -->
 
 Il est prévu une dotation de 900 000 € en AE et 700 000 € en CP pour la contribution de l’État au financement de trois Enquêtes-Ménages-Déplacements (EMD). Ces  enquêtes constituent  une source essentielle de connaissance de la mobilité urbaine et de son évolution sur une longue période qui est disponible et fiable. Leur intérêt est reconnu au-delà de l’ensemble des ministères et de leurs partenaires notamment par la Cour des Comptes. 850 000 € en AE et 895 067 en CP sont en outre prévus pour des opérations d’organisation et de structuration des transports interurbains concernant notamment la billettique, l’élaboration de schémas directeurs, l’accessibilité et la coordination de réseaux de transport. 500 000 € en AE et 300 000 en CP sont enfin prévus pour favoriser le développement de l'usage du vélo, en appui de l’action du coordonnateur interministériel nommé à cet effet en 2006.
 
@@ -3148,7 +3040,6 @@ La prévision de fonds de concours venant abonder les moyens de l’action s’�
 - 47,98 M€ en AE et 41,72 M€ en CP en provenance de l'AFITF ; ces montants correspondent à la part de l’État aux contrats de plan État – régions pour les volets portuaire, fluvial et littoral ;
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Transports terrestres et maritimes Programme n° 226 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 - 19 M€ et 24,5 M€ en provenance de collectivités territoriales et de chambres de commerce et d'industrie pour le financement des infrastructures portuaires ;
 
@@ -3192,7 +3083,6 @@ Les crédits de fonctionnement inscrits sur cette action sont destinés à couvr
 L’État conserve la charge de 700 km environ de voies navigables qui n’ont pas été transférées à VNF. Une enveloppe de 1 M€ en AE et 2,6 M€ en CP est prévue pour des opérations de grosses réparations d’ouvrages (notamment ponts de franchissement de canaux) à hauteur des ports de Marseille, de Dunkerque et du Havre.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 226 Transports terrestres et maritimes 125 -->
 
 <!-- tableau id=p125-t156 pages=125 -->
 - **Titre** : 2. Infrastructures portuaires et aménagement du littoral
@@ -3220,7 +3110,6 @@ L’État conserve la charge de 700 km environ de voies navigables qui n’ont p
 \1. Entretien des ports autonomes 55 M€ en AE et en CP sont prévus pour l'entretien des infrastructures et l'exploitation des ouvrages des ports maritimes autonomes. Ces crédits correspondent aux remboursements par l’État de dépenses effectuées par les ports autonomes, notamment l’entretien des ouvrages extérieurs et des accès (dragage). A titre d'indication sur l'utilisation de ces crédits, la répartition entre les ports autonomes métropolitains de ces crédits est en 2006 (arrondis) : 8,3 M€ pour Dunkerque, 8,7 M€ pour Le Havre, 12,4 M€ pour Rouen, 12,9 M€ pour Nantes-Saint-Nazaire, 0,4 M€ pour La Rochelle (auxquels pour une comparaison cohérente, il faut ajouter 2,2 M€ correspondant aux personnels transférés en 2006), 11,4 M€ pour Bordeaux et 1,3 M€ pour Marseille. 0,95 M€ en CP sont enfin prévus pour indemniser la Chambre de commerce et d'industrie de La Rochelle de la création du port autonome, qui a eu pour effet de mettre fin à la concession dont elle était chargée. L’indemnisation de 3,15 M€ sera engagée sur l'exercice 2006, ainsi que le début du paiement (0.3 M€) qui s’étalera jusqu’en 2009 à raison de 0,95 M€ par an. 2. Entretien des ports transférés 10,6 M€ en AE et en CP sont prévus pour couvrir les moyens nécessaires à l’entretien des infrastructures et à l’exploitation des ouvrages des ports maritimes d’intérêt national transférés au 1er janvier 2007. Ce montant est en rapport avec les besoins exprimés en volumes de dragages pour permettre un accès à ces ports dans des conditions de sécurité suffisantes. Ces infrastructures et ouvrages étaient constitués, à la veille de la décentralisation, de 400 kilomètres de chenaux, représentant avec les avant-ports une superficie de 108 km2, de 165 kilomètres de digues de protection, d’une centaine d’ouvrages mobiles (écluses et ponts mobiles) et de très nombreux ouvrages d’accostage. Les ports d'intérêt national de métropole étant décentralisés à compter du 1er janvier 2007, ces crédits seront versés aux nouvelles autorités portuaires (régions, départements ou syndicats mixtes).
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Transports terrestres et maritimes Programme n° 226 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p126-t151 pages=126 -->
 - **Titre** : ACTION n° 04 : Régulation et contrôle dans les domaines des transports fluviaux et maritimes
@@ -3272,7 +3161,6 @@ Ces dépenses couvrent deux postes :
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 226 Transports terrestres et maritimes 127 -->
 
 <!-- tableau id=p127-t144 pages=127 -->
 - **Titre** : 1. Soutien au transport combiné (maritime et fluvial)
@@ -3303,7 +3191,6 @@ Ces crédits sont destinés à la mise en œuvre de la part maritime et fluviale
 Les moyens spécifiques à l’exercice des missions d’Inspection du travail des transports sont intégrées en 2007 à ceux de l’action 06 « Soutien au programme », ce qui permet de faire bénéficier ces services de moyens, notamment de formation, alloués dans un cadre de solidarité plus large.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Transports terrestres et maritimes Programme n° 226 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p128-t151 pages=128 -->
 - **Titre** : ACTION n° 06 : Soutien au programme
@@ -3341,7 +3228,6 @@ Les activités liées à ces actions se développent sur deux axes principaux. L
 La DGMT exerce la tutelle des différents établissements publics fluviaux et portuaires et notamment Voies navigables de France et les ports autonomes. Elle définit les conditions de gestion du domaine fluvial resté à la charge de l’État. Dans le domaine portuaire elle assure les missions de police domaniale, des plans d’eau et des matières dangereuses. Pour ce qui concerne la protection du littoral, les activités s’organisent autour des actions de protection et d’aménagement, de la gestion du domaine et des contentieux. Action 4 : Régulation et contrôle dans le domaine des transports fluviaux et maritimes (16,75 % des agents) L’action 4 intègre les activités  de régulation  d’animation et d’impulsion qui sont celles des services de l’État dans le secteur fluvial et maritime. Cette activité est déployée en direction des bateliers et de la flotte de commerce tant au niveau économique (suivi et analyse de l’activité) que social  (respect du code du travail, formation professionnelle). La DGMT est enfin en charge du suivi des services nautiques portuaires. L’action comprend les agents qui animent la politique d’étude et de recherche dans ces secteurs.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 226 Transports terrestres et maritimes 129 -->
 
 ### Action 5 : Inspection du travail des transports (6,30 % des agents)
 
@@ -3370,7 +3256,6 @@ Est prévue au programme une enveloppe de fonctionnement de 9 905 700 € en AE 
 - Dotations de fonctionnement d’organismes divers : le Secrétariat général au tunnel sous la Manche (1,275 M€ en AE et CP), qui assiste la délégation française à la commission intergouvernementale créée par le traité entre la France et le Royaume-Uni concernant la liaison fixe trans-Manche et assure, à ce titre, la préparation et l'exécution des décisions de la commission ainsi que le secrétariat du comité de sécurité créé par le traité ; le Bureau enquêtes-accidents terre (0,398 M€ en AE et CP), qui conduit des enquêtes techniques à la suite d’accidents, non pas pour attribuer une quelconque responsabilité civile ou pénale mais afin d’établir les circonstances et de rechercher les causes des évènements en vue d’en tirer les enseignements qu’ils comportent pour l’amélioration de la sécurité ; le Conseil supérieur du service public ferroviaire (0,270 M€ en AE et CP), qui veille au développement et à l'évolution équilibrée du transport ferroviaire national et du service public ferroviaire ; le Service technique des remontées mécaniques et des transports guidés (0,403 M€ en AE et CP), qui assure des missions pour le compte de l'Etat dans le domaine de la sécurité des transports de voyageurs et constitue le pôle de compétence de l'administration française en matière de sécurité des remontées mécaniques et des transports guidés ; le Centre d’études techniques maritimes et fluviales (1,65 M€ en AE et CP), qui est chargé d’élaborer et de diffuser les techniques, de conduire des études et des recherches, d’exécuter des prestations d’ingénierie et des expertises dans le domaine des aménagements et des ouvrages maritimes et fluviaux, des phénomènes hydrauliques maritimes et fluviaux, des aides et des dispositifs de sécurité intéressant la navigation maritime et fluviale et, pour l’ensemble des services du ministère chargé de l’équipement, des transmissions, de la télématique et des techniques satellitaires ; l’Inspection générale du travail des transports (0,045 M€ en AE et CP), qui relevait de l’action 04, la Mission de contrôle des activités ferroviaires (0,01 M€ en AE et CP), qui délivre un avis indépendant à l’autorité de régulation.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Transports terrestres et maritimes Programme n° 226 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 - Crédits de formation et de communication : 0,607 M€ en AE et CP. Ces crédits couvrent d’une part la formation (377 000 M€) des agents de l’administration centrale et les formations « métiers » des services déconcentrés, d’autre part les publications, les campagnes d’information (sécurité nautique par exemple) et les marchés de communication (230 000 €).
 
@@ -3393,7 +3278,6 @@ La différence entre les autorisations d'engagement et les crédits de paiement 
 - les crédits de paiement sont quant à eux calculés sur la base des seuls crédits ouverts en loi de finances auxquels s'ajoutent les crédits reportés de 2005 sur 2006 (colonne 5) et qui cumulent reports de fonds de concours tardifs et reports de crédits de droit commun. Dès lors, la différence entre les autorisations de programme engagées et ouvertes (somme des colonnes 1 à 4), et les crédits de paiement ouverts en 2006 et demandés en 2007 (somme des colonnes 5 à 7), ne peut être déduite de la lecture directe du tableau, et doit être retraitée de l'ensemble des crédits de paiement apportés en fonds de concours soit par les collectivités territoriales, soit par l'Agence de financement des infrastructures de transport de France (AFITF).
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2007 Transports terrestres et maritimes OPÉRATEURS Programme n° 226 131 -->
 
 # OPÉRATEURS
 
@@ -3431,7 +3315,6 @@ L’évolution des effectifs est essentiellement liée à la montée en régime 
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Transports terrestres et maritimes Programme n° 226 OPÉRATEURS PLF 2007 -->
 
 ### PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -3444,7 +3327,6 @@ L’Agence de financement des infrastructures de transport de France (AFITF) est
 - la redevance domaniale versée par ces mêmes sociétés (160 M€ en 2006) - la taxe d’aménagement du territoire (TAT) prélevée sur les concessionnaires d’autoroutes (montant estimé 510 M€ en 2006) - une fraction (40 %) du produit des amendes du dispositif de contrôle et de sanction automatisés des infractions au code de la route dans la limite de 100 M€. En 2007, le budget prévisionnel de l’AFITF sera de 2 170 M€ provenant du produit des redevances domaniales des sociétés concessionnaires d’autoroutes (165 M€), de la taxe d’aménagement du territoire (520 M€), du produit des amendes (100 M€) et de la mobilisation d’une partie de la dotation issue de la vente des sociétés d’autoroutes (1 385 M€). Ce budget permettra le financement de grandes opérations d'infrastructures prévues au CIADT de décembre 2003, des contrats de plan État-Région (2000-2006) dont la réalisation a été accélérée en 2006 et des futurs contrats de projet (2007-2013). Le tableau ci-après résume les grands postes d’emploi des crédits de l’Agence en 2006 et 2007 :
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2007 Transports terrestres et maritimes OPÉRATEURS Programme n° 226 133 -->
 
 <!-- tableau id=p133-t117 pages=133 -->
 | En M€ | 2007 |
@@ -3463,7 +3345,6 @@ Les grands chantiers qui se dérouleront grâce à ce financement concernent not
 - l'achèvement de la première phase de la LGV Est et sa mise en service opérationnelle au milieu de l'année, la poursuite de la liaison grande vitesse transfrontalière Perpignan-Figueras et la réalisation des installations terminales à Perpignan, la poursuite de la LGV Rhin-Rhône (branche est), - la poursuite des études et le lancement des appels d’offres de la LGV Sud-Europe-Atlantique en concession et du contournement de Nîmes-Montpellier, - la poursuite des études et travaux préparatoires (galerie de reconnaissance) de Lyon-Turin, le lancement des études de la 2ème phase de la LGV Est, - la poursuite de la modernisation de la ligne ferroviaire du Haut-Bugey et de la liaison classique Dijon-Modane vers l'Italie, - les études du projet de canal Seine-Nord-Europe, - le lancement des travaux portuaires de Fos 2XL à Marseille, - la mise en service de l'autoroute ferroviaire Perpignan-Luxembourg, le lancement du projet franco-espagnol d'autoroute de la mer atlantique, - le lancement de la procédure de concession du projet de liaison ferroviaire express Charles-de-Gaulle-Express, - le lancement des travaux de prolongation de l’autoroute A 34 entre Charleville-Mézières et la frontière belge, la poursuite de l’aménagement des autoroutes A75 et A750 et de la mise à 2x2 voies de la RN7 et de la Route Centre Europe Atlantique, - le lancement, sous forme de concession, des travaux du contournement autoroutier ouest de Strasbourg, - les études et procédures préalables à la réalisation, grâce à des contrats de partenariat, de 4 projets routiers (RN88 en Aveyron, tronc commun A4-A86 en Île-de-France, rocade L2 à Marseille, liaison est-ouest d’Avignon), - la poursuite de la réalisation d’infrastructures routières et ferroviaires dans le cadre du plan exceptionnel d’investissement pour la Corse, - la poursuite ou l'achèvement des projets routiers figurant dans les « contrats de plan » 2000-2006 ; le taux d’avancement de ces volets routiers devrait ainsi atteindre 92% à la fin de l’année 2007, - l'engagement des premiers chantiers des « contrats de projet » qui seront conclus avec les régions pour 2007-2013 en matière de transports ferroviaires, fluviaux, maritimes ou combinés et de transports collectifs en site propres. Conformément aux orientations du CIACT du 6 mars 2006 relatives à la mise en oeuvre des programmes de développement et de modernisation d’itinéraires, les investissements sur le réseau routier national seront à l’avenir réalisés selon une logique d’itinéraire qui prendra le relais des volets routiers des actuels CPER ; 801 M€ seront ainsi consacrés à la réalisation des grands projets du CIADT de décembre 2003, 77 % aux modes ferroviaire, fluvial et maritime, 23 % au mode routier, 1073 M€ pour les projets contractualisés et 294 M€ à d'autres projets d'investissements. Tous ces moyens mobilisés traduisent à la fois l’orientation du Gouvernement en faveur d’une relance des grands chantiers d’infrastructures pour plus de croissance et plus d’emplois et sa volonté de rééquilibrage concret entre les modes de transport, dans la perspective d'un bilan écologique amélioré de cette branche d'activité et d’une plus grande contribution au développement durable.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Transports terrestres et maritimes Programme n° 226 OPÉRATEURS PLF 2007 -->
 
 <!-- tableau id=p134-t150 pages=134 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -3505,7 +3386,6 @@ Aucun financement direct à partir des programmes de la mission « Transports »
 Le budget de l'AFITF est orienté vers le financement des grands projets d'infrastructure : ses dépenses courantes sont limitées au minimum (rémunération des personnels, locaux et mobiliers, immobilisations informatiques). Les charges de personnel de l’AFITF comprennent une indemnité de fonction du Président du Conseil d’Administration et une indemnité d’activité de l’Agent comptable. Les fonctions de membre du conseil d’administration ne sont pas rémunérées.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2007 Transports terrestres et maritimes OPÉRATEURS Programme n° 226 135 -->
 
 <!-- tableau id=p135-t147 pages=135 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3521,7 +3401,6 @@ L'AFITF bénéficie d'une convention de mise à disposition du ministère prévo
 Établissement public à caractère industriel et commercial, placé sous la tutelle du Ministère des transports, de l'équipement, du tourisme et de la mer, Voies navigables de France (VNF) gère, exploite, modernise et  développe le plus grand réseau européen de voies navigables constitué de 6700 km de canaux et rivières aménagés, de plus de 2000 ouvrages d'art et de 40000 hectares de domaine public bord à voie d'eau. Agissant en étroite collaboration avec les partenaires institutionnels et usagers de la voie d'eau, il concourt ainsi à l'ensemble des politiques liées à sa préservation et à son développement durable. Organisées autour du siège, 16 directions interrégionales, régionales et locales, animées par près de 5000 agents de l'établissement et des services de l'État exerçant plus de 80 métiers, garantissent chaque jour les activités de la voie d'eau. L'activité de VNF relève de l'action « Infrastructures fluviales et portuaires et aménagement du littoral » et accessoirement de l'action « Régulation et contrôle dans les domaines des transports fluviaux et maritimes » du programme « Transports terrestres et maritimes ». VNF et l'État ont signé le 16 novembre 2004 un contrat d’objectifs et de moyens (COM) qui, de façon cohérente avec la loi organique relative aux lois de finances (LOLF), permet de clarifier les relations entre l'établissement et l'État. Il définit les priorités assignées par l’État à l’établissement et garantit à VNF les moyens humains et financiers correspondants, dans un cadre pluriannuel. Le contrat prend en compte la situation introduite par la décentralisation en distinguant le réseau magistral, où se concentre le transport de marchandises, du réseau régional, à vocation touristique, décentralisable. Sur l'ensemble du réseau de voies navigables confié à VNF, le contrat a pour objectif d'assurer la sécurité des ouvrages et des hommes et d'en améliorer la gestion environnementale et patrimoniale. Sur le réseau magistral, il met en place des mesures visant à renforcer la disponibilité de la voie d'eau et à développer le trafic fluvial. A cet effet, il définit un programme de travaux, des niveaux de services et des actions de coordination et de développement en faveur du secteur fluvial. Pour atteindre ces objectifs, l'État augmente les ressources de l'établissement (relèvement de la taxe hydraulique) et s'engage sur un volume budgétaire durant les quatre années du contrat. L’établissement concourt directement à la réalisation de l’objectif d’amélioration de l’entretien et de la qualité des infrastructures de transports pour le domaine fluvial.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Transports terrestres et maritimes Programme n° 226 OPÉRATEURS PLF 2007 -->
 
 <!-- tableau id=p136-t150 pages=136 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -3564,7 +3443,6 @@ Sont mentionnées les dotations de l'État (Ministère chargé des transports) a
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2007 Transports terrestres et maritimes OPÉRATEURS Programme n° 226 137 -->
 
 <!-- tableau id=p137-t147 pages=137 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3594,7 +3472,6 @@ Il n'y a pas de financement direct de l'État à l'EPSF. Pour sa mise en place e
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Transports terrestres et maritimes Programme n° 226 OPÉRATEURS PLF 2007 -->
 
 La ressource essentielle de l'établissement est la perception d'un « droit de sécurité ferroviaire » dont le taux est de 0.5% et le produit attendu 11 848 k€ en 2006, auxquels s'ajoutent 330 k€ de redevances.
 
@@ -3620,7 +3497,6 @@ L'exercice 2006 constitue le premier exercice de l'établissement, créé en dé
 La constitution du personnel de l'EPSF correspond à une montée en régime progressive par des recrutements de personnels en provenance de la fonction publique, de la SNCF, de la RATP ou du secteur privé. A fin juin 2006, 29 agents étaient recrutés, pour une prévision de 83 agents en fin d'année 2006.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2007 ANALYSE DES COÛTS Programme n° 226 Transports terrestres et maritimes 139 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3675,7 +3551,6 @@ L’ÉQUIPEMENT
 L’ÉQUIPEMENT
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Transports terrestres et maritimes Programme n° 226 ANALYSE DES COÛTS PLF 2007 -->
 
 <!-- tableau id=p140-t184 pages=140 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -3708,7 +3583,6 @@ Présentation des fonctions de soutien :
 - du programme ministériel de soutien « Soutien et pilotage des politiques de l’équipement » Suite à la fusion, en 2007, des programmes « Stratégie en matière d’équipement » et « Conduite et pilotages des politiques d’équipement », pour constituer le programme « Soutien et pilotage des politiques de l’équipement », celui-ci est désormais le programme de soutien des programmes relevant du ministère des transports, de l’équipement, du tourisme et de la mer (MTETM) dans les missions « Transports », « Politique des territoires », « Recherche et enseignement supérieur » et « Régimes sociaux et de retraite ». Le programme « Soutien et pilotage des politiques de l’équipement » mène des actions mutualisées pour le compte de tous les programmes à travers ses actions thématiques et contribue, à ce titre, à la mise en oeuvre du programme «Transports terrestres et maritimes».
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2007 ANALYSE DES COÛTS Programme n° 226 Transports terrestres et maritimes 141 -->
 
 Le programme « Soutien et pilotage des politiques de l’équipement » dispose des crédits de fonctionnement transversaux à l’administration centrale, des crédits de fonctionnement des services déconcentrés ainsi que de la masse salariale des agents qui y sont affectés. Le montant total des crédits déversés de « Soutien et pilotage des politiques de l’équipement » s’élève à 475,45 M€. Modalités de rapprochement et de ventilation des crédits :
 
@@ -3723,14 +3597,12 @@ Le programme « Soutien et pilotage des politiques de l’équipement » dispose
 - l’action « Politique et gestion des systèmes d'information et des réseaux informatiques» qui regroupe les dépenses concernant l’informatique transverse (systèmes d’information ressources humaines, maintenance et maîtrise d’ouvrage informatiques, etc.), l’informatique de type métier étant prise en charge par le programme sectoriel. Ne sont pas intégrés dans la clef, les ETPT relevant du programme « Transports terrestres et maritimes » travaillant dans les services navigation pour le compte de Voies navigables de France, les frais de fonctionnement qui leur sont associés étant inscrits budgétairement sur le programme sectoriel. Enfin, les crédits de personnel de tous les agents du programme « Transports terrestres et maritimes », travaillant en services déconcentrés ou dans le réseau scientifique et technique, sont inscrits sur l’action miroir dédiée du programme « Soutien et pilotage des politiques d’équipement ». La masse salariale correspondante est par conséquent déversée sur le programme « Transports terrestres et maritimes ». Les déversements du programme « Soutien et pilotage des politiques d’équipement » vers les actions du programme « Transports terrestres et maritimes » s’effectuent au prorata des ETPT par action du programme.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Transports terrestres et maritimes Programme n° 226 ANALYSE DES COÛTS PLF 2007 -->
 
 ### Eléments de comparaison des déversements 2006 et 2007
 
 L'architecture du programme de soutien « Soutien et pilotage des politiques de l’équipement » a profondément évolué par rapport au programme de soutien « Conduite et pilotage des politiques d’équipement » qui apparaissait en PLF 2006. Le ministère a souhaité maintenir les principes de déversement de son programme de soutien, mais les périmètres de déversement ont logiquement changé, ce qui peut expliquer sur certains programmes des écarts substantiels d'une année sur l'autre. Aussi, l'exercice de comparaison au titre de l'analyse des coûts ne peut être optimal à ce stade. Les écarts sur les déversements du programme « Soutien et pilotage des politiques de l’équipement » vers l’ensemble des autres programmes sont essentiellement dus aux modifications de l’architecture du programme et à des profonds changements dans le poids des programmes en ETPT. En effet, le transfert au sein de l’action « Personnels des services transférés aux collectivités territoriales » d’une majeure partie des personnels du programme « Réseau routier national » ainsi que l’exclusion des ouvriers des parcs du compte de commerce, s’ils entraînent une baisse des déversements au profit de ce programme, provoquent par ricochet l’augmentation du poids des autres programmes (et donc le programme « Transports terrestres et maritimes ») dans les déversements calés essentiellement sur les prorata d’ETPT.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2007 Passifs financiers ferroviaires Programme n° 173 145 -->
 
 ### PROGRAMME 173
 
@@ -3747,7 +3619,6 @@ L'architecture du programme de soutien « Soutien et pilotage des politiques de 
 <!-- /sommaire -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Passifs financiers ferroviaires Programme n° 173 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3764,7 +3635,6 @@ Lors du développement du système ferroviaire au cours des années 80, un endet
 - INDICATEUR 1.1 : Coût moyen du stock de dette
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 173 Passifs financiers ferroviaires 147 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -3791,7 +3661,6 @@ Lors du développement du système ferroviaire au cours des années 80, un endet
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Passifs financiers ferroviaires Programme n° 173 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3816,7 +3685,6 @@ Lors du développement du système ferroviaire au cours des années 80, un endet
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 173 Passifs financiers ferroviaires 149 -->
 
 <!-- tableau id=p149-t237 pages=149 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3829,7 +3697,6 @@ Lors du développement du système ferroviaire au cours des années 80, un endet
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Passifs financiers ferroviaires Programme n° 173 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -3850,7 +3717,6 @@ Action n°01 (53,79%)
 Action n°02 (46,21%)
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 173 Passifs financiers ferroviaires 151 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -3873,7 +3739,6 @@ ACTION n° 01 : Désendettement de RFF
 ACTION n° 02 : Désendettement de la SNCF
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Passifs financiers ferroviaires Programme n° 173 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -3892,7 +3757,6 @@ L’action vise au désendettement de Réseau Ferré de France (RFF). Lors de sa
 L’action vise à contribuer au remboursement d’une partie de la dette de la SNCF. Le service annexe d’amortissement de la dette (SAAD), service sans personnalité juridique, doté d’une comptabilité distincte au sein de celle de la SNCF, a été créé en 1991. Lors de sa création, le SAAD a enregistré une dette initiale d’un montant de 5,78 milliards d’euros, puis été rechargé de 4,31 milliards d’euros en 1997 et de 0,61 milliard d’euros en 1999. La dette cantonnée dans le SAAD s’élevait à 8,3 milliards d’euros au 31 décembre 2005. Son remboursement en principal et intérêts est assuré à la fois par la subvention de désendettement de la SNCF, par une contribution annuelle de la SNCF de 17,84 millions d’euros et par un mécanisme d’égalisation de taux (soulte) permettant d’équilibrer les charges financières supportées par le SAAD et la SNCF. L’État crée ainsi les conditions favorables au désendettement de l’entreprise, objectif indispensable à l’équilibre financier du système ferroviaire.
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 173 Passifs financiers ferroviaires 153 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3910,7 +3774,6 @@ L’action vise à contribuer au remboursement d’une partie de la dette de la 
 Précisions méthodologiques RFF : L’indicateur est la moyenne du taux de chaque emprunt pondérée par les encours nominaux. Les données sont obtenues par l’interrogation du système d’information financière de l’entreprise. SNCF : L’indicateur est, pour chaque année,  le rapport entre les charges financières du SAAD et l’encours moyen de sa dette. Les données sont obtenues par l’interrogation du système d’information financière de l’entreprise. Ces deux indicateurs seront affinés pour mieux qualifier la gestion de la dette par les deux établissements publics. Aucune cible n’est fixée en raison des difficultés à prendre des engagements qui dépendent de l’évolution des taux constatés sur les marchés financiers. Source de données :  Directions financières de RFF et de la SNCF
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Passifs financiers ferroviaires Programme n° 173 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -3933,7 +3796,6 @@ Précisions méthodologiques RFF : L’indicateur est la moyenne du taux de chaq
 Ces crédits sont versés directement aux établissements, qui assurent eux-mêmes la gestion de leur dette. Aucune dépense de personnel ne leur est associée.
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 173 Passifs financiers ferroviaires 155 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3978,7 +3840,6 @@ Ces crédits sont versés directement aux établissements, qui assurent eux-mêm
 627,2 ME en AE et en CP sont prévus en 2007 à ce titre. Ce montant conduirait, dans l’hypothèse de sa reconduction au-delà de 2007, à un apurement de la dette cantonnée dans le SAAD en 2027.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Passifs financiers ferroviaires Programme n° 173 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p156-t147 pages=156 -->
 - **Titre** : ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
@@ -3991,7 +3852,6 @@ Ces crédits sont versés directement aux établissements, qui assurent eux-mêm
 Les crédits de paiement couverts par les autorisations d’engagement sont versés au cours de l’exercice, de façon échelonnée afin de limiter les frais financiers pour les établissements et sans report.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2007 Sécurité et affaires maritimes Programme n° 205 159 -->
 
 ### PROGRAMME 205
 
@@ -4011,7 +3871,6 @@ Les crédits de paiement couverts par les autorisations d’engagement sont vers
 <!-- /sommaire -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Sécurité et affaires maritimes Programme n° 205 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -4046,7 +3905,6 @@ Dans ce but, les investissements dans les centres régionaux opérationnels de s
 ### - l’objectif 5 « renforcer les moyens consacrés aux missions opérationnelles ou au contact des usagers, par une rationalisation des tâches administratives », est un objectif d’efficience visant, sur le plan de l’organisation des structures, à prendre en compte l’évolution des missions, tant opérationnelles que de gestion, confiées à l’administration des affaires maritimes.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2007 PROJET ANNUEL DE PERFORMANCES Programme n° 205 Sécurité et affaires maritimes 161 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4079,7 +3937,6 @@ parmi les anciens élèves des établissements d’enseignement maritime aprés 
 - INDICATEUR 5.1 : Pourcentage des personnes affectées à des missions opérationnelles par rapport au nombre de personnes affectées à des missions de gestion administrative.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Sécurité et affaires maritimes Programme n° 205 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -4112,7 +3969,6 @@ parmi les anciens élèves des établissements d’enseignement maritime aprés 
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 205 Sécurité et affaires maritimes 163 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -4143,7 +3999,6 @@ parmi les anciens élèves des établissements d’enseignement maritime aprés 
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Sécurité et affaires maritimes Programme n° 205 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 <!-- tableau id=p164-t237 pages=164 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -4170,7 +4025,6 @@ parmi les anciens élèves des établissements d’enseignement maritime aprés 
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 205 Sécurité et affaires maritimes 165 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES2
 
@@ -4195,7 +4049,6 @@ parmi les anciens élèves des établissements d’enseignement maritime aprés 
 [^2]: 2 Les dépenses fiscales sont décrites dans le tome II de l’annexe au projet de loi de finances intitulée « Évaluation des voies et moyens ». Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier et précisées dans le projet annuel de performances. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure, la lettre « å » signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de cette annexe, mais figure en revanche dans le tome II de l’annexe « Évaluation des voies et moyens ». Le cas échéant, les dépenses fiscales sur impôts locaux relatives au programme sont présentées dans un autre tableau. La catégorie de « dépenses fiscales sur impôts locaux », introduite pour la première fois dans les Bleus du PLF 2007, élargit la notion de « dépense fiscale » à certaines mesures présentant un impact direct sur les ressources et les charges de l'État (mesures applicables aux impôts directs locaux compensées par l’État, et dégrèvements d’impôts directs locaux).
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Sécurité et affaires maritimes Programme n° 205 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -4225,7 +4078,6 @@ Action n°04 (6,52%)
 Action n°05 (17,03%)
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 205 Sécurité et affaires maritimes 167 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -4264,7 +4116,6 @@ Le programme « Sécurité et affaires maritimes » permet d’assurer la visibi
 4) Action interministérielle de la mer, qui inclut le dispositif de contrôle et de surveillance (DCS) (navires hauturiers et vedettes, satellites, unités littorales des affaires maritimes- ULAM), la part du Ministère des Transports, de l’Equipement, du Tourisme et de la Mer dans l’action de l’Etat en mer, ainsi que l’action des directions départementales de l’équipement, des services maritimes et des services des affaires maritimes qui préviennent et luttent contre les pollutions sous l’autorité des préfets et préfets maritimes.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Sécurité et affaires maritimes Programme n° 205 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 5) Soutien au programme : c’est une action de soutien à l’ensemble des services.
 
@@ -4283,7 +4134,6 @@ ACTION n° 04 : Action interministérielle de la mer
 ACTION n° 05 : Soutien au programme
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 205 Sécurité et affaires maritimes 169 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -4308,7 +4158,6 @@ La surveillance de la circulation maritime contribue à la sécurité de la navi
 - Les centres régionaux opérationnels de surveillance et de sauvetage (CROSS) sont chargés de la coordination des missions de recherche et de sauvetage en mer, de la surveillance du trafic maritime, de la coordination de la police des pêches, de la diffusion d’informations de sécurité maritime aux navigateurs, de la participation à la lutte anti-pollution et de la répression des délits de pollution volontaire. La rénovation des outils radar des CROSS et la modernisation de leurs systèmes d’information sont en cours. Le déploiement d’un système international d’identification automatique du trafic (AIS) est prévu de 2005 à 2007.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Sécurité et affaires maritimes Programme n° 205 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 - Les centres de sécurité des navires (CSN) assurent la délivrance et le renouvellement des titres de sécurité nationaux et internationaux pour les navires français, ainsi que des inspections des navires étrangers au titre de l’Etat du port. Ils se sont vus confier des missions nouvelles en matière de sûreté maritime dans le cadre du code international ISPS (international ships and port facilities code).
 
@@ -4331,7 +4180,6 @@ Exerçant leur activité dans les domaines de la marine marchande, des pêches m
 - l’inspection générale de l’enseignement maritime (IGEM) qui tient le rôle d’inspection générale pour les établissements scolaires maritimes, notamment sur les plans pédagogique, technique, disciplinaire et matériel. Elle a également un rôle d’information et de consultation sur les programmes d’enseignement et d’examens.
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 205 Sécurité et affaires maritimes 171 -->
 
 2) une action de prévention sanitaire et sociale et d’amélioration des conditions de travail des gens de mer qui consiste à :
 
@@ -4364,7 +4212,6 @@ L’Etat recherche un triple objectif à travers les aides à la flotte de comme
 - une incitation fiscale à l’investissement dans le cadre du GIE fiscal, - le droit d’option pour une taxation forfaitaire au tonnage en substitution du mode de calcul de droit commun de l’impôt sur les sociétés, - l’exonération de la part maritime de la taxe professionnelle.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Sécurité et affaires maritimes Programme n° 205 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ### ACTION n° 04 Action interministérielle de la mer
 
@@ -4381,7 +4228,6 @@ exclusive (ZEE) qui s’étend jusqu’à 200 milles au large (370 km) soit sur 
 - les plans de secours sont déclenchés et mis en oeuvre par le préfet de département à terre et par le préfet maritime en mer ; Les services des affaires maritimes assurent, en tant que représentant du préfet maritime et du préfet terrestre, l’interface terre/ mer de l’organisation de la lutte. Le perfectionnement du dispositif se fonde également sur l’expertise du CEDRE et du CETMEF, le stockage et le traitement de matériaux pollués et des polluants récupérés, ainsi que sur l’information du public sur les différents risques. Les moyens matériels mis à disposition des préfets pour la lutte à terre et sur le littoral relèvent principalement des 13 centres de stockage des services de l’équipement. Le stock de matériel est constitué notamment de barrages flottants. Début 2006, près de 36 000 mètres de barrage étaient déployables en métropole (42 000 mètres sur l’ensemble du territoire français). Développement de la plaisance avec une meilleure adaptation aux enjeux de sécurité des plans d’eaux fluviaux et maritimes : La navigation de plaisance maritime et fluviale est en progression constante. Une attention particulière est donc portée au dispositif de délivrance des permis de conduire des bateaux de plaisance dans une optique d’amélioration de la sécurité, de simplification administrative et de qualité du service rendu à l’usager. La réforme du permis plaisance vise à l’amélioration de la sécurité par une meilleure diffusion de la sensibilisation aux risques, par la simplification des modalités d’organisation et d’obtention des permis plaisance maritime et fluvial et par l’adaptation de l’armement de sécurité des bateaux technologies actuelles. ACTION n° 05 Soutien au programme
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 205 Sécurité et affaires maritimes 173 -->
 
 17 %
 
@@ -4390,7 +4236,6 @@ L’action « Soutien au programme » regroupe des crédits qui contribuent au d
 - par façade littorale, en cohérence avec les zones de responsabilité des préfets maritimes, - selon une logique de guichet unique maritime de proximité, afin de simplifier les démarches administratives des usagers. L’utilisation progressive par les services des nouvelles technologies de l’information au travers des télé déclarations et de la médecine à distance a également permis d’assurer un service à l’usager plus performant.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Sécurité et affaires maritimes Programme n° 205 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4411,7 +4256,6 @@ Renforcer la sécurité maritime dans le cadre des obligations internationales c
 Source des données : Direction des affaires maritimes (DAM) à partir des statistiques des centres régionaux opérationnels de surveillance et de sauvetage (CROSS) Précisions méthodologiques : L’engagement du responsable de programme sur l’objectif à atteindre porte sur le ratio entre le nombre de personnes saines et sauves et le nombre des personnes impliquées. Les personnes mises hors de danger sont : les personnes retrouvées et secourues (catégories statistiques SECMAR). Les personnes prises en compte par le dispositif sont : les personnes retrouvées, secourues, disparues, décédées. Ne sont pas prise en compte les personnes tirées d'affaire par elles-mêmes. Leviers d’action pour améliorer la proportion de personnes sauvées par rapport aux personnes impliquées : les CROSS sont reconnus de plein droit au niveau international (convention de Hambourg) comme des centres de coordination de sauvetage maritime (CCSM). Leurs moyens d’actions font l’objet d’une adaptation constante à l’accroissement de leurs missions et à l’évolution de leur environnement à travers l’accomplissement de programmes de modernisation, d’une démarche vers la certification « qualité », d’actions de formation et d'amélioration constante de la communication avec les usagers. Ils coordonnent les opérations de recherche et de sauvetage des personnes en détresse en mer, en mobilisant l’ensemble des moyens disponibles : société nationale de sauvetage en mer (SNSM), marine nationale et gendarmerie maritime, moyens de la sécurité civile, moyens nautiques des affaires maritimes, des douanes ou moyens privés. Le taux de personnes sauvées est élevé et l’objectif est de le maintenir au-dessus de 98%, en dehors d’évènements exceptionnels, ponctuels et imprévisibles (tempête exceptionnelle, action terroriste, etc.).
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 205 Sécurité et affaires maritimes 175 -->
 
 <!-- tableau id=p175-t154 pages=175 -->
 - **Titre** : INDICATEUR 1.2 : Taux de disponibilité des aides à la navigation et des moyens de surveillance.
@@ -4439,7 +4283,6 @@ Précisions méthodologiques : Source des données : Direction des affaires mari
 Précisions méthodologiques La donnée significative est l’identification de navires contrevenants et l’engagement du responsable de programme porte sur le taux de ces identifications par rapport aux signalements de pollution. Le taux d'identification des messages POLREP correspond au nombre des messages POLREP (pollution report) émis par les CROSS et dans lesquels un navire peut être identifié, sur le nombre total de messages POLREP. L'identification met en oeuvre l'ensemble des composantes de l'action de l'Etat en mer (AEM). L’indicateur représentatif de l’efficacité de ces mesures de lutte contre les sources de pollution est le taux de messages POLREP relatifs aux navires pollueurs identifiés, rapporté au nombre de messages POLREP émis. Leviers d’actions pour augmenter l’identification des navires qui sont à l’origine de rejets illicites et polluants en mer : L'action vise à l'amélioration des performances par l'évolution des moyens techniques de détection. Pour l'instant, les navires identifiés sont ceux ayant fait l'objet d'un constat de flagrant délit par un des moyens de l'action de l'Etat en mer (AEM).
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Sécurité et affaires maritimes Programme n° 205 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 <!-- tableau id=p176-t143 pages=176 -->
 - **Titre** : INDICATEUR 1.4 : Taux de contrôle de navires étrangers faisant escale dans les ports français
@@ -4454,7 +4297,6 @@ Précisions méthodologiques Source des données : direction des affaires mariti
 La situation de l'emploi des marins est caractérisée aujourd'hui par un déficit de marins à la pêche et d'officiers au commerce, un taux de chômage inférieur à la moyenne nationale (6,1 % en 2004 au commerce et probablement pas plus à la pêche), des carrières plus courtes et des reconversions réussies, notamment pour les mécaniciens et les officiers. La promotion d’une formation maritime de qualité est donc au cœur de la dynamique en faveur de l’emploi maritime. Il s’agit : -de faire évoluer les filières de formation afin de mieux garantir la sécurité et la sûreté des gens de mer, des navires, de la mer et du littoral, conformément aux exigences fixées par les conventions internationales (STCW 95) ; -d’adapter la formation aux besoins en qualification des armements et aux attentes des marins ; -d’améliorer la qualité et l’attractivité des formations, notamment avec la création des baccalauréats professionnels à la pêche et au commerce, ainsi que des passerelles entre les différents secteurs maritimes ; -d’optimiser les ressources de formation ; -de développer le système de qualité de l’enseignement maritime (certification ISO 9001, démarche qualité STCW95). Les marins du commerce, de la plaisance professionnelle, de la pêche et des cultures marines sont formés par les établissements d’enseignement professionnel maritime : dans les quatre écoles de la marine marchande pour les officiers du commerce, dans les douze lycées professionnels maritimes, notamment pour la pêche, et dans quelques centres publics et privés agréés. Avec en 2004 plus de 2 500 élèves en formation initiale et environ 1 million d'heures-stagiaire en formation continue, l'enseignement professionnel maritime dispense une formation qualifiante reconnue : les personnes formées ont, cinq ans après leur entrée sur le marché du travail, un taux d’activité élevé (en mer ou à terre), principalement dans les domaines maritimes (pêche, commerce, plaisance professionnelle) et para maritimes (marine nationale, tourisme littoral, cultures marines, transformation du poisson, industrie nautique, écoles maritimes, constructions navales, travaux publics maritimes…).
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 205 Sécurité et affaires maritimes 177 -->
 
 <!-- tableau id=p177-t155 pages=177 -->
 - **Titre** : INDICATEUR 2.1 : Taux des actifs maritimes (c’est à dire employés dans les domaines maritime et para maritime) parmi les anciens élèves des établissements d’enseignement maritime aprés 5 ans d’activité.
@@ -4483,7 +4325,6 @@ Les dispositifs d'aide à la flotte de commerce (allègements de charges sociale
 - développer la compétitivité des armements communautaires en renforçant l'efficacité économique et sociale des entreprises de transport maritimes soumises à la concurrence internationale, - créer les conditions d'un accroissement durable de leur compétitivité et donc de l’emploi maritime, - développer les activités maritimes dont le centre de décision effectif est situé sur le territoire français.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Sécurité et affaires maritimes Programme n° 205 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 <!-- tableau id=p178-t143 pages=178 -->
 - **Titre** : INDICATEUR 3.1 : Evolution de l’emploi dans la filière du transport maritime
@@ -4510,7 +4351,6 @@ Précisions méthodologiques Cet indicateur s’appuie en ce qui concerne la flo
 Le dispositif de contrôle et de surveillance des affaires maritimes (270 agents) constitue l’outil opérationnel de contrôle des affaires maritimes. Il se compose de 18 unités littorales des affaires maritimes (ULAM) en métropole et de 3 outre-mer, qui disposent d’embarcations légères de surveillance (60 environ), de véhicules pour les contrôles à terre. A ces unités littorales s’ajoutent des unités du large : 3 vedettes régionales (plus de 30 mètres) et 3 patrouilleurs des affaires maritimes (de 46 à 52 mètres). Dans le cadre du renforcement du dispositif de contrôle des pêches, un système de surveillance des pêches par satellite radar (Radarsat) est opérationnel sur la zone économique exclusive (ZEE) des Kerguelen (Terres australes et antarctiques françaises : TAAF) depuis 2004, alimentant en informations notamment le patrouilleur OSIRIS. Ce système vise, en interaction avec le dispositif naval de surveillance, à lutter contre la pêche illicite dans la ZEE des TAAF. Il est supervisé à partir du CROSS de la Réunion.
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 205 Sécurité et affaires maritimes 179 -->
 
 Les ULAM réalisent tant en mer qu’à terre des contrôles sur la réglementation des pêches et de la plaisance ainsi que des visites de sécurité de navires de moins de 24 mètres. Les patrouilleurs (PAM) et les vedettes régionales (VR) des affaires maritimes réalisent essentiellement des contrôles des pêches à la mer. Comme l’ensemble des moyens nautiques de l’Etat, les moyens d’intervention du dispositif de contrôle et de surveillance sont également appelés à intervenir dans le cadre de la recherche, du sauvetage et de l’assistance en mer, de la police du pavillon, de la surveillance et de la police de la navigation et de la recherche et la constatation des délits de pollution. L’indicateur retenu permet d’évaluer l’effort des services des affaires maritimes dans le domaine du contrôle des pêches compte tenu des enjeux communautaires dans ce domaine. L’objectif de renforcement de la qualité et de l’efficacité des contrôles devrait se traduire par une augmentation de la proportion d’infractions sanctionnées dans les premières années, avant que l’effet dissuasif conduise à une diminution des infractions. Le rapport du nombre d’infractions constatées à la pêche/nombre total de contrôles des pêches : l'augmentation de 50% du nombre de contrôles dans le domaine des pêches est très supérieure à la progression attendue. Cette augmentation est liée à l’effort important consenti par l’administration des affaires maritimes  dans le domaine des pêches dans le cadre du contentieux du « poisson sous taille » ouvert par la commission européenne devant la Cour de Justice de l’Union . L’effort a été encore renforcé après la condamnation de la France sous astreinte le 12 juillet 2005. L’évolution est particulièrement nette dans le domaine du contrôle des pêches à terre dont le nombre a augmenté de 60% en 2005 ; le contrôle à terre, et notamment au débarquement, est dans le cadre du programme interministériel piloté par la direction des pêches maritimes et de l’aquaculture, la priorité affichée du contrôle des pêches. Les chiffres présentés ici traduisent donc bien les orientations données dans la conduite de la politique de contrôle. Si le ratio de 6,6% est inférieur à la prévision (13,5%), c’est bien en grande partie du fait de l’augmentation sensible du nombre de contrôles, qui progresse davantage que le nombre d’infractions constatées. La mobilisation constante de l’ensemble des administrations habilitées pour le contrôle des pêches, le renforcement du caractère dissuasif des sanctions, les campagnes d’information des usagers et le développement d’actions de formation ciblées ont sans aucun doute conduit, et conduiront à une baisse de l’occurrence délictuelle. A terme, l’objectif poursuivi est également celui d’un tassement du nombre d’infractions, conséquence des efforts de police mais aussi de formation fournis. C’est pourquoi le ratio est fixé à 6% en 2010.
 
@@ -4529,7 +4369,6 @@ Précisions méthodologiques : Source des données : Données (DAM) (dispositif 
 Les affaires maritimes s’engagent sur la mise en œuvre d’un pilotage par les résultats dans le cadre de la loi organique relative aux lois de finances du 1er août 2001 (LOLF) et grâce à la généralisation du contrôle de gestion. Les affaires maritimes continuent d’accroître la part des effectifs affectés à des tâches directement opérationnelles (ex: unités littorales des affaires maritimes - ULAM).  La quasi totalité des effectifs opérationnels est  localisée le long du littoral, au contact direct du trafic maritime qui s‘accroît, des gens de mer et des populations maritimes dont les besoins se diversifient. Les projets d’automatisation de certaines tâches administratives (par exemple, télé déclaration des rôles des navires) devraient, à terme, faciliter ce redéploiement. Compte tenu de l’évolution de la fonction administrative, dans le cadre de la mise en oeuvre de la LOLF et du renforcement du positionnement des affaires maritimes comme administration charnière à vocation de « guichet unique » maritime, cette rationalisation devra aboutir à une valorisation des missions opérationnelles de sécurité maritimes et des affaires maritimes. L’efficacité des missions régaliennes au cœur du programme « sécurité et affaires maritimes » repose sur le maintien des capacités d’interventions opérationnelles dans les domaines de : -la sécurité et la sûreté maritimes ; -la santé des gens de mer ; -les contrôles des activités maritimes et littorales. L’indicateur retenu recense la part des effectifs consacrés à des missions opérationnelles ou au contact des usagers par rapport aux effectifs affectés à des tâches administratives. Compte tenu de l’augmentation et de la diversification des missions opérationnelles ou au contact des usagers, ainsi que de leur caractère sensible, l’objectif est d’augmenter la part des moyens en personnels affectés à ces missions. L’activité d’enseignement a été exclue du périmètre de l’étude en raison de sa logique propre, même si on peut estimer que les enseignants sont au contact des usagers.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Sécurité et affaires maritimes Programme n° 205 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 <!-- tableau id=p180-t390 pages=180 -->
 - **Titre** : INDICATEUR 5.1 : Pourcentage des personnes affectées à des missions opérationnelles par rapport au nombre de personnes affectées à des missions de gestion administrative.
@@ -4565,7 +4404,6 @@ Précisions méthodologiques Source des données : direction des affaires mariti
 - les personnels chargés des missions transversales de logistique (gestion des ressources humaines, pôles financiers, informatiques, etc). Les effectifs sont décomptés en ETP.
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 205 Sécurité et affaires maritimes 181 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -4603,7 +4441,6 @@ Précisions méthodologiques Source des données : direction des affaires mariti
 Les emplois et crédits de personnel inscrits sur ce programme, à l’action 5 ‘’Soutien au programme’’, concernent en 2007 les effectifs de la direction des affaires maritimes, les effectifs des services déconcentrés des affaires maritimes et services maritimes étant rattachés au programme 217. Il comprend 224 ETPT, dont 119 agents de catégorie A (53%), 43 agents de catégorie B (19%) et 62 agents de catégorie C (28%). Le schéma d’emploi appliqué en 2007, avec un objectif de stabilité des effectifs, s’inscrit dans le schéma de recrutement appliqué à l’ensemble du ministère de l’Équipement, en conformité avec les objectifs fixés par la lettre plafond. Les caractéristiques des mouvements prévisionnels d’entrées et de sorties au sein du ministère sont décrites dans le programme 217 ‘’Soutien et Pilotage des Politiques d’Équipement’’.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Sécurité et affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 L’impact du GVT positif est estimé à 2,07% des rémunérations principales, ce qui représente une progression de la masse salariale de 0,236 M€. Le GVT négatif n’a pas, pour le programme, d’impact significatif en raison des flux réduits de départs et de recrutement. Le GVT négatif sur l’ensemble des flux du ministère est estimé à -1,07%.
 
@@ -4633,7 +4470,6 @@ Les mesures catégorielles prévues au programme comprennent d’une part 0,015 
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 205 Sécurité et affaires maritimes 183 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4676,7 +4512,6 @@ La surveillance du trafic maritime est assurée par 5 centres opérationnels de 
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Sécurité et affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 Montants prévus en 2007
 
@@ -4720,7 +4555,6 @@ Le bilan 2005 issu du contrôle de gestion permet d’indiquer une fourchette de
 Un budget de fonctionnement prévisionnel de 0,246 M€ en AE et en CP est envisagé en 2007 afin de réaliser des expertises (27 enquêtes ont été réalisées en 2005), d’acheter le matériel à cette fin, de réaliser des études et de payer des honoraires et frais de déplacement. Les frais de fonctionnement courant du BEA-Mer se trouvent sur le programme « Soutien et pilotage des politiques de l’équipement ».
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 205 Sécurité et affaires maritimes 185 -->
 
 <!-- tableau id=p185-t179 pages=185 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -4759,7 +4593,6 @@ Surveillance du trafic maritime 9,85 M€ en AE et 5,75 M€ en CP sont prévus 
 Signalisation maritime 5,8 M€ en AE et 6,675 M€ en CP sont prévus en 2007 pour l’achèvement du plan de  modernisation de la signalisation maritime qui est décliné selon 4 axes : -remplacement des aides radio électriques à la navigation ; -remplacement des bouées par des bouées de nouvelle génération ; -modernisation de la flottille ;
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Sécurité et affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p186-t139 pages=186 -->
 - **Titre** : -remise à niveau des établissements de signalisation maritime (ESM).
@@ -4808,7 +4641,6 @@ Signalisation maritime 5,8 M€ en AE et 6,675 M€ en CP sont prévus en 2007 p
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 205 Sécurité et affaires maritimes 187 -->
 
 ### Formation initiale
 
@@ -4837,7 +4669,6 @@ Formation initiale a) Enseignement secondaire :
 -0,06 M€ en AE et en CP sont prévus pour le fonds social lycéen et 0,01 M€ en AE et en CP pour la remise de principe d’internat conformément au système existant pour l’éducation nationale et pour l’agriculture. b) Enseignement supérieur - 0,3 M€ en AE et en CP sont prévus pour assurer la réalisation des stages obligatoires des élèves officiers sur des navires d’Armateurs de France, compte tenu de l’embarquement de ces stagiaires en supplément d’effectifs ;
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Sécurité et affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 - 0,39 M€ sont prévus pour le versement des aides aux élèves des écoles de marine marchande pour un taux d’élèves boursiers dans l’enseignement supérieur maritime de 21,1 %.
 
@@ -4885,7 +4716,6 @@ Les dépenses d’intervention qui sont réalisées pour les gens de mer corresp
 <!-- /tableau -->
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 205 Sécurité et affaires maritimes 189 -->
 
 ### Soutien aux dispositifs d’aides à la flotte de commerce
 
@@ -4921,7 +4751,6 @@ Les crédits de cette action correspondent à des transferts aux entreprises qu'
 <!-- /tableau -->
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Sécurité et affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p190-t116 pages=190 -->
 |  | Coût total en M€ | (AE = CP) |
@@ -4962,7 +4791,6 @@ Les crédits de cette action correspondent à des transferts aux entreprises qu'
 (1) litre gazole= 0,46 € ; litre essence = 0,55 €
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 205 Sécurité et affaires maritimes 191 -->
 
 ### Polmar
 
@@ -5006,7 +4834,6 @@ Les investissements consacrés au dispositif de contrôle et de surveillance en 
 Polmar 1,68 M€ en AE et en CP sont prévus en 2007, principalement pour l’achat par le CETMEF de barrages flottants (et de leurs accessoires de pose et d'ancrage) et des autres matériels spécialisés indispensables, soit pour la récupération des hydrocarbures confinés par les barrages, soit pour le nettoyage des côtes (cribleuses, nettoyeurs à haute pression, équipements de protection individuelle). La décomposition du coût de ces investissements est indiquée ci-après.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Sécurité et affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p192-t113 pages=192 -->
 | Type de dépenses | Coût unitaire de l’équipement complet | Nombre pour la tranche 2007 | Montant prévu en 2007 (AE = CP) |
@@ -5053,7 +4880,6 @@ Le montant des crédits prévus à ce titre est de 9,74 M€ en AE et en CP en 2
 - fonctionnement centralisé pour le compte des services déconcentrés (changements de résidence – congés bonifiés – frais liés au dialogue social) pour un montant de 0,61 M€;
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 205 Sécurité et affaires maritimes 193 -->
 
 - coût de l'entretien immobilier pour un montant de 0,18 M€ répartis entre les services déconcentrés sur la base d'un ratio de 4€ le mètre carré;
 
@@ -5076,7 +4902,6 @@ Le montant de crédits prévus à ce titre en 2007 est de 0,65 M€ (AE=CP), des
 <!-- /tableau -->
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Sécurité et affaires maritimes Programme n° 205 ANALYSE DES COÛTS PLF 2007 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -5151,7 +4976,6 @@ PÊCHE ET DÉVELOPPEMENT DURABLE
 PÊCHE ET DÉVELOPPEMENT DURABLE
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2007 ANALYSE DES COÛTS Programme n° 205 Sécurité et affaires maritimes 195 -->
 
 <!-- tableau id=p195-t184 pages=195 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -5185,7 +5009,6 @@ Présentation des fonctions de soutien :
 - du programme ministériel de soutien « Soutien et pilotage des politiques de l’équipement » Suite à la fusion, en 2007, des programmes « Stratégie en matière d’équipement » et « Conduite et pilotages des politiques d’équipement », pour constituer le programme « Soutien et pilotage des politiques de l’équipement», celui-ci est désormais le programme de soutien des programmes relevant du ministère des transports, de l’équipement, du tourisme et de la mer (MTETM) dans les missions « Transports », « Politiques des territoires », « Recherche et enseignement supérieur » et « Régimes sociaux et de retraite ». Le programme « Soutien et pilotage des politiques de l’équipement » mène des actions mutualisées pour le compte de tous les programmes à travers ses actions thématiques et contribue, à ce titre, à la mise en oeuvre du programme « Sécurité et affaires maritimes ». Le programme « Soutien et pilotage des politiques de l’équipement » dispose des crédits de fonctionnement transversaux à l’administration centrale, des crédits de fonctionnement des services déconcentrés ainsi que de la masse salariale des agents qui y sont affectés.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Sécurité et affaires maritimes Programme n° 205 ANALYSE DES COÛTS PLF 2007 -->
 
 Le montant total des crédits déversés de « Soutien et pilotage des politiques de l’équipement » s’élève à 182,54 M€. Modalités de rapprochement et de ventilation des dépenses de soutien - Ventilation interne au programme « Sécurité et affaires maritimes » La répartition des crédits de personnels inscrits sur l’action « Soutien au programme » s’effectue au prorata des ETPT du programme. Les crédits autres que de personnels tiennent compte de clés de ventilation diversifiées selon qu’il s’agit :
 
@@ -5198,7 +5021,6 @@ Le montant total des crédits déversés de « Soutien et pilotage des politique
 - l’action « Politique et programmation de l’immobilier et des moyens généraux » qui mutualise les dépenses de fonctionnement courant pour tout le ministère (administration centrale et services déconcentrés) et, notamment, toutes les dépenses indivises liées à la gestion mobilière et immobilière (loyers, fluides, maintenance des locaux communs…), - l’action « Politique et gestion des systèmes d'information et des réseaux informatiques» qui regroupe les dépenses concernant l’informatique transverse (systèmes d’information ressources humaines, maintenance et maîtrise d’ouvrage informatiques, etc.), l’informatique de type métier étant prise en charge par le programme sectoriel. Pour ces actions, seuls les personnels des services déconcentrés de l’équipement et des services maritimes travaillant pour le programme « Sécurité et affaires maritimes » sont pris en compte. Enfin, le programme « Soutien et pilotage des politiques de l’équipement » comprenant les crédits de personnels des agents travaillant en services déconcentrés inscrits sur l’action miroir dédiée, la masse salariale correspondante est par ailleurs déversée sur le programme, (hors part correspondant aux ETPT travaillant pour le compte du programme « Régimes sociaux et de retraite des marins » et du programme « Gestion durable de l’agriculture, de la pêche et du développement rural »).
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2007 ANALYSE DES COÛTS Programme n° 205 Sécurité et affaires maritimes 197 -->
 
 A l’image de la ventilation interne des crédits, la ventilation par action du programme « Sécurité et affaires maritimes » des dépenses provenant du programme « Soutien et pilotage des politiques de l’équipement » s’effectue en fonction des ETPT de chacune des actions du programme « Sécurité et affaires maritimes ».
 
@@ -5211,7 +5033,6 @@ A l’image de la ventilation interne des crédits, la ventilation par action du
 L'architecture du programme de soutien « Soutien et pilotage des politiques de l’équipement » a profondément évolué par rapport au programme de soutien « Conduite et pilotage des politiques d’équipement » qui apparaissait en PLF 2006. Le ministère a souhaité maintenir les principes de déversement de son programme de soutien, mais les périmètres de déversement ont logiquement changé, ce qui peut expliquer sur certains programmes des écarts substantiels d'une année sur l'autre. Aussi, l'exercice de comparaison au titre de l'analyse des coûts ne peut être optimal à ce stade. Les écarts sur les déversements du programme « Soutien et pilotage des politiques de l’équipement » vers l’ensemble des autres programmes sont essentiellement dus aux modifications de l’architecture du programme et à des profonds changements dans le poids des programmes en ETPT. En effet, le transfert au sein de l’action « Personnels des services transférés aux collectivités territoriales » d’une majeure partie des personnels du programme « Réseau routier national » ainsi que l’exclusion des ouvriers des parcs du compte de commerce, s’ils entraînent une baisse des déversements au profit de ce programme, provoquent par ricochet l’augmentation du poids des autres programmes (et donc le programme « Sécurité et affaires maritimes ») dans les déversements calés essentiellement sur les prorata d’ETPT.
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2007 Transports aériens Programme n° 225 199 -->
 
 ### PROGRAMME 225
 
@@ -5231,7 +5052,6 @@ L'architecture du programme de soutien « Soutien et pilotage des politiques de 
 <!-- /sommaire -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Transports aériens Programme n° 225 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -5256,7 +5076,6 @@ Le programme « Transports aériens » est le seul programme sous la responsabil
 - INDICATEUR 1.1 : Taux annuel de récidive des compagnies aériennes sanctionnées au titre de la réglementation environnementale en vigueur depuis plus d’un an à la date de l’infraction.
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2007 PROJET ANNUEL DE PERFORMANCES Programme n° 225 Transports aériens 201 -->
 
 ### OBJECTIF 2 : Améliorer le désenclavement des territoires par une desserte aérienne adaptée
 
@@ -5275,7 +5094,6 @@ Le programme « Transports aériens » est le seul programme sous la responsabil
 - INDICATEUR 4.2 : Ratio du nombre de recommandations de sécurité émises dans l’année qui ont été prises en considération par un acte d’approbation de leur destinataire rapporté au nombre de recommandations de sécurité émises dans l’année.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Transports aériens Programme n° 225 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -5308,7 +5126,6 @@ Le programme « Transports aériens » est le seul programme sous la responsabil
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 225 Transports aériens 203 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -5339,7 +5156,6 @@ Le programme « Transports aériens » est le seul programme sous la responsabil
 <!-- /tableau -->
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Transports aériens Programme n° 225 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 <!-- tableau id=p204-t237 pages=204 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -5366,7 +5182,6 @@ Le programme « Transports aériens » est le seul programme sous la responsabil
 <!-- /tableau -->
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 225 Transports aériens 205 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES3
 
@@ -5383,7 +5198,6 @@ Le programme « Transports aériens » est le seul programme sous la responsabil
 [^3]: 3 Les dépenses fiscales sont décrites dans le tome II de l’annexe au projet de loi de finances intitulée « Évaluation des voies et moyens ». Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier et précisées dans le projet annuel de performances. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure, la lettre « å » signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de cette annexe, mais figure en revanche dans le tome II de l’annexe « Évaluation des voies et moyens ». Le cas échéant, les dépenses fiscales sur impôts locaux relatives au programme sont présentées dans un autre tableau. La catégorie de « dépenses fiscales sur impôts locaux », introduite pour la première fois dans les Bleus du PLF 2007, élargit la notion de « dépense fiscale » à certaines mesures présentant un impact direct sur les ressources et les charges de l'État (mesures applicables aux impôts directs locaux compensées par l’État, et dégrèvements d’impôts directs locaux).
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Transports aériens Programme n° 225 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -5413,7 +5227,6 @@ Action n°04 (6,74%)
 Action n°05 (0,56%)
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 225 Transports aériens 207 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -5430,7 +5243,6 @@ ACTION n° 04 : Enquêtes de sécurité aérienne
 ACTION n° 05 : Autorité de contrôle des nuisances sonores aéroportuaires (ACNUSA)
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Transports aériens Programme n° 225 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -5459,7 +5271,6 @@ Le caractère international du transport aérien a conduit de longue date les É
 Le transport aérien revêt une importance grandissante pour la société moderne : il facilite les échanges de personnes ou de marchandises, professionnels ou privés. Il est en particulier un outil indispensable pour le développement du tourisme et pour le désenclavement des parties du territoire national situées à l’écart des grandes voies de communications de surface et des services ferroviaires à grande vitesse ; il sert alors d’outil pour un aménagement équilibré des régions françaises. La régulation économique du transport aérien consiste à veiller à la mise en place d’un cadre harmonieux et équilibré pour le développement de l’ensemble des partenaires du transport aérien en France. Elle consiste à :
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 225 Transports aériens 209 -->
 
 - s’assurer que les transporteurs aériens disposent des moyens, notamment financiers, pour faire face à leurs obligations de sécurité des vols et à leurs engagements vis-à-vis d’une clientèle qui paie généralement leurs services avant de les consommer ;
 
@@ -5484,7 +5295,6 @@ Activité internationale par essence, le transport aérien est régi de longue d
 Les aéroports constituent des maillons essentiels de la chaîne du transport aérien. Ils assurent la mise à disposition des transporteurs aériens et autres exploitants d’aéronefs, du public, ainsi que d’autres entreprises comme les prestataires d’assistance en escale, des infrastructures et services qui leur sont nécessaires. Ils assurent la mise en œuvre de missions imposées par l’État concernant notamment la sécurité et la sûreté aérienne. Ils remplissent également un rôle important dans l’aménagement du territoire national. Ils constituent, pour la plupart, des monopoles naturels dans leur zone de chalandise. La nature de service public des aéroports et leur importance en termes financier et opérationnel pour le transport aérien amènent les pouvoirs publics à assurer une régulation économique et juridique des aéroports. Une démarche de modernisation du cadre de gestion et de régulation économique des aéroports français, qui avait été peu modifié depuis cinquante ans, est engagée. Elle repose en premier lieu sur la décentralisation des aéroports appartenant à l’État autres que ceux d’intérêt national ou international (article 28 de la loi du 13 août 2004 sur les libertés et les responsabilités locales) et sur la possibilité de création de sociétés concessionnaires pour la gestion des aéroports régionaux de l’État (loi du 20 avril 2005 relative aux aéroports qui procède par ailleurs au changement de statut d’Aéroports de Paris en société anonyme). En matière de régulation économique, l’action consiste à :
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Transports aériens Programme n° 225 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 - définir le régime juridique applicable, sur les aspects autres que techniques, aux aéroports, à leurs autorités concédantes et à leurs exploitants ;
 
@@ -5503,7 +5313,6 @@ Les principaux partenaires sont les exploitants des aéroports, les autorités e
 Le cadre européen est constitué principalement du règlement fixant des règles communes en ce qui concerne l’attribution des créneaux horaires dans les aéroports de la Communauté et de la directive relative à l’assistance en escale. Le cadre national relatif à la gestion des aéroports est essentiellement constitué du livre II du code de l’aviation civile, de l’article 28 de la loi du 13 août 2004 sur les libertés et les responsabilités locales et de la loi du 20 avril 2005 relative aux aéroports. La taxe d’aéroport est régie par l’article 1609 quatervicies du code général des impôts.
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 225 Transports aériens 211 -->
 
 ### ACTION n° 04 Enquêtes de sécurité aérienne
 
@@ -5526,14 +5335,12 @@ Le BEA est un service à compétence nationale rattaché au ministre des transpo
 L’action retrace les moyens de fonctionnement de l'Autorité de contrôle des nuisances sonores aéroportuaires (ACNUSA), autorité administrative indépendante créée par la loi n° 99-588 du 12 juillet 1999.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Transports aériens Programme n° 225 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 Composée de huit membres dont un président, nommés en raison de leur compétence dans les domaines économique, juridique ou technique ou de leur connaissance en matière d’environnement, de santé humaine ou de transports aériens, l’ACNUSA émet des recommandations sur toute question relative à la mesure du bruit et notamment à la définition d’indicateurs adéquats, à l’évaluation de la gêne sonore, à la maîtrise des nuisances sonores issues du transport aérien et de l’activité aéroportuaire ainsi qu’à la limitation de leur impact sur l’environnement. En particulier :
 
 - elle est consultée sur le plan de gêne sonore (PGS) prévu par la loi n°92-1444 du 31 décembre 1992 et sur le plan d’exposition au bruit (PEB) et recommande leur révision quand elle l’estime nécessaire, - elle définit, pour les aéroports concernés, les indicateurs de mesure du bruit, les prescriptions d’installation et d’exploitation des réseaux de mesure et les prescriptions techniques applicables, - elle donne un avis sur les projets de textes réglementaires fixant les mesures visant à assurer la protection de l’environnement sonore des aéroports (valeurs maximales de bruit à ne pas dépasser, procédures de décollage et d’atterrissage), - elle contrôle, à son initiative ou sur saisine de la commission consultative de l’environnement, le respect des engagements des différentes parties intéressées à l’exploitation de l’aéroport, - elle établit un programme de diffusion auprès du public et s’assure des conditions dans lesquelles toute personne intéressée a accès aux informations sur le bruit dû au transport aérien (enregistrements des réseaux de mesure, PGS, PEB, sanctions administratives). L’ACNUSA dispose également du pouvoir, sur proposition de la commission nationale de prévention des nuisances, de prononcer des sanctions administratives à l’encontre des personnes morales ou physiques ne respectant pas les mesures prises par le ministre chargé de l’aviation civile sur un aérodrome (restriction d’usage de certains appareils, procédures particulières et horaires d’atterrissage et de décollage, etc…).
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 225 Transports aériens 213 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5554,7 +5361,6 @@ Précisions méthodologiques : Sources des données : DGAC et ACNUSA. Explicatio
 Le règlement communautaire n°2408/92 concernant l’accès des transporteurs aériens communautaires aux liaisons aériennes intracommunautaires encadre de façon précise et rigoureuse les conditions permettant à un État membre de subventionner un transporteur aérien assurant l’exploitation d’une liaison soumise à des obligations de service public. La France a choisi la forme du contrat de délégation de service public confié à un transporteur aérien pour ce type de liaisons. Au terme de l’appel d’offres conduit par les collectivités locales ou les chambres de commerce et d’industrie concernées, le transporteur aérien retenu signe une convention avec la personne publique locale concernée et l’État.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Transports aériens Programme n° 225 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 La demande en transport rapide reliant les principales collectivités entre elles est croissante. L'intervention des collectivités publiques, vise à pallier les imperfections du marché en permettant l’établissement de liaisons aériennes adaptées, et économiquement pertinentes, au profit de collectivités dont le désenclavement est insuffisamment assuré par les autres modes de transports. Afin d’apprécier la pertinence de l’intervention de l’État pour le désenclavement de collectivités par le transport aérien, l’indicateur retenu est le montant moyen de l’intervention de l’État pour faire gagner une heure de trajet aux passagers utilisant les liaisons d’aménagement du territoire.
 
@@ -5573,7 +5379,6 @@ Précisions méthodologiques : Cet indicateur est calculé en deux étapes. Le g
 Le transport aérien est une activité de plus en plus concurrentielle. La DGAC accompagne l’adaptation du secteur à ce nouveau contexte : elle veille à ce que les transporteurs établis en France présentent des garanties financières cohérentes avec leur activité, œuvre pour qu'ils puissent exploiter des services extra communautaires dans des conditions favorables et s’assure du respect des droits des passagers. Trois indicateurs sont retenus pour décliner cet objectif. Indicateur 1 : Taux annuel de récidive des transporteurs aériens dont le comportement a fait l’objet d’une mise en demeure à la suite d’infractions à la réglementation relative au transport aérien (hors réglementation technique et environnementale). Cet indicateur permet d’évaluer l’efficacité du dispositif de sanction visant au respect de la réglementation sur le transport aérien, en particulier en ce qui concerne la détention d’une licence d’exploitation de transporteur aérien, l’attribution des créneaux horaires, le dépôt et l’homologation des tarifs, le dépôt ou l’approbation des programmes d’exploitation, le respect des obligations de service public, les exigences minimales d’assurance ou l’indemnisation et l’assistance des passagers en cas de refus d’embarquement et d’annulation ou de retard important d’un vol. Il traduit bien une partie essentielle de l’activité du régulateur consistant à veiller à la bonne application de la réglementation en vue de promouvoir une concurrence équitable entre transporteurs aériens. Indicateur 2 : Rapidité de traitement des réclamations des clients du transport aérien. Les consommateurs portent devant la DGAC des réclamations, généralement complexes, portant sur les conditions de transport et de service aux passagers aériens, pour lesquelles ils estiment ne pas avoir reçu de réponse satisfaisante de la part du transporteur aérien concerné. La DGAC analyse le bien fondé de la demande, la qualifier au regard de la réglementation en vigueur, et, le cas échéant, saisit le transporteur aérien pour lui rappeler l'application de la réglementation en vue d'une solution amiable. La DGAC joue un rôle de conciliation dans des conflits généralement de nature contractuelle entre deux personnes privées qui peut déboucher sur des contentieux.
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 225 Transports aériens 215 -->
 
 Indicateur 3 : Taux de négociations aéronautiques internationales conclusives impliquant la France par rapport au nombre des accords aériens bilatéraux ou communautaires. Cet indicateur traduit le rythme de modernisation des accords aériens concernant la France. Les négociations ont pour objectifs d'accroître les droits de trafic en faveur des transporteurs aériens français afin d’accompagner le développement de la demande de transport aérien intéressant la France et de mettre les accords bilatéraux en conformité avec le droit communautaire. Cet indicateur tient compte de l'ensemble des négociations des droits de trafic avec les pays tiers menées par la France ainsi que de celles menées dans le cadre communautaire auxquelles la France participe.
 
@@ -5608,7 +5413,6 @@ Précisions méthodologiques : Sources des données : courriers reçus, appels t
 Précisions méthodologiques : Le nombre de négociations conclusives pour une année donnée cumule le nombre de négociations bilatérales conclusives menées directement par la France et celles menées par la Commission européenne auxquelles la France participe. Le nombre des accords bilatéraux ou communautaires est apprécié au 31 décembre de l’année considérée. Sources des données : DGAC. La comptabilisation des Memorandums of Understanding (MoU) rédigés dans l’année par l’équipe française de négociation et des textes négociés par la Commission est également disponible au ministère des affaires étrangères.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Transports aériens Programme n° 225 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 ### OBJECTIF n° 4 : Contribuer à la sécurité de l’activité aérienne par l’amélioration de l’efficacité dans la conduite des enquêtes techniques sur les accidents et les incidents d’aviation civile (du point de vue du citoyen)
 
@@ -5635,7 +5439,6 @@ Précisions méthodologiques : Sources des données : Bureau d’Enquêtes et d�
 Précisions méthodologiques : Sources des données : personnes morales ou physiques et services de la DGAC opérateurs, de surveillance ou régulateurs, qui sont destinataires des recommandations, BEA. Explications sur la construction de l’indicateur : l’indicateur est construit par décompte des recommandations de sécurité émises dans l’année et des réponses non négatives qui y sont apportées.
 
 <!-- p. 217 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 225 Transports aériens 217 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -5677,7 +5480,6 @@ Le programme « Transports aériens » regroupe les fonctions régaliennes exerc
 - le transfert entrant de 31 agents des Équipes spécialisées des bases aériennes en provenance du programme « soutien et pilotage des politiques de l’équipement » de la mission transports.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Transports aériens Programme n° 225 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ### HYPOTHÈSES DE SORTIE
 
@@ -5702,7 +5504,6 @@ Le PLF 2007 a été construit avec l’hypothèse d’une valeur de point foncti
 Une enveloppe pour les mesures catégorielles de 0,4 M€, hors contribution au CAS Pensions, a été prévue en 2007. Cette enveloppe comprend principalement une provision de 0,25 M€ au titre des mesures catégorielles du protocole social de la DGAC pour la période 2007-2009 dont les négociations sont programmés à l’automne 2006. Elle intègre également 0,05 M€ au titre des mesures du protocole d’accord conclu dans la fonction publique le 25 janvier 2006.
 
 <!-- p. 219 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 225 Transports aériens 219 -->
 
 <!-- tableau id=p219-t137 pages=219 -->
 - **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
@@ -5745,7 +5546,6 @@ Les crédits d’action sociale du titre 2 (et des autres titres) du programme �
 - Prestation « logement » pour 0,08 M€.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Transports aériens Programme n° 225 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5794,7 +5594,6 @@ En matière de sécurité et de sûreté, la DGAC est chargée :
 - formation des gendarmes : 230 000 €. L’effectif de gendarmes affectés à la GTA est un paramètre déterminant de la dépense, tant pour le fonctionnement (notamment les loyers des logements pris à bail) que pour l’investissement (notamment les dépenses de casernement). L’effectif en fonction au 1er juillet 2006 est de 1 011 gendarmes. Il devrait atteindre 1 027 en 2007 compte-tenu de renforcements à Paris - Charles de Gaulle, Toulouse (création d’un peloton de surveillance et d’intervention) et Deauville (création d’une brigade). Les dépenses de fonctionnement peuvent être estimées à 7 984 € par gendarme.
 
 <!-- p. 221 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 225 Transports aériens 221 -->
 
 <!-- tableau id=p221-t180 pages=221 -->
 |  | 2005 | 2006 | 2007 |
@@ -5839,7 +5638,6 @@ Parallèlement à la mission sûreté - défense, la DGAC a en charge la règlem
 420 000 € sont prévus pour les dépenses de logistique liées à la superficie des locaux (33 500 m²) : fonctionnement de 4 bâtiments : maintenance des installations et des bâtiments, gardiennage, nettoyage :
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Transports aériens Programme n° 225 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p222-t130 pages=222 -->
 | Nature | Prix unitaire en € | AE = CP 2007 |
@@ -5877,7 +5675,6 @@ Les crédits d’investissement pour la GTA s’élèvent à 4 000 000 € en AE
 La direction des affaires stratégiques et techniques poursuivra un programme de recherche garantissant un niveau de sécurité satisfaisant en raison des évolutions liées à l’accroissement du trafic aérien, aux innovations technologiques et aux facteurs humains dans les événements mettant en cause la sécurité. Elle diligentera des études, notamment en matière de développement durable (projet du nouvel aéroport de Notre-Dame-des-Landes).
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 225 Transports aériens 223 -->
 
 <!-- tableau id=p223-t141 pages=223 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -5909,7 +5706,6 @@ La direction des affaires stratégiques et techniques poursuivra un programme de
 Moyens des services et aides à l’emploi  : 1 830 000 € en AE et en CP a - Fonctionnement de la direction de la régulation économique  : 250 000 € en AE et en CP Le principal poste de dépenses est constitué par les frais de missions et de déplacements. b - CNCA (conseil national des clients aériens) : 100 000 € en AE et en CP Sous l'égide du ministère des transports, le conseil national des clients aériens (CNCA) a pour mission d'étudier les questions relatives à la qualité des services offerts aux passagers aériens. Cette structure de concertation et de réflexion comprend à la fois des représentants des passagers aériens et des professionnels de l'aviation civile. Le CNCA a mis en place un observatoire des retards du transport aérien en France, dont les observations sont publiées en mars et en septembre de chaque année, et une lettre trimestrielle du "passager aérien" diffusée à 300 000 exemplaires dans les principaux aéroports français. c - Etudes : 435 000 € en AE et 590 000 € en CP Elles comprennent des analyses de compétitivité comparée des moyens de transport ainsi que des enquêtes sur le transport aérien vers l’outre-mer. d - Dépenses informatiques : 772 000 € en AE et 617 000 € en CP Elles concernent principalement en 2007 le futur système « statistiques » de la DGAC. Les enjeux de ce système sont de permettre aux différents acteurs d’accéder aux données nécessaires pour mieux maîtriser la gestion des droits de trafic internationaux, gérer l’attribution des créneaux aéroportuaires et contrôler les déclarations des compagnies en matières de taxation afin de préparer la France aux exigences, nécessités et respect des règles d’harmonisation de l’Union européenne (Eurostat).
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Transports aériens Programme n° 225 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 Les autres applications existantes Système IMAT, veille Economique et système STATS bénéficient d’une maintenance applicative. Le développement d’une nouvelle application « Base de vols autorisés»  sera lancé en 2007. e - La division du travail et des affaires sociales : 273 000 € en AE et en CP sont prévus pour :
 
@@ -5943,7 +5739,6 @@ Elles concernent  principalement en 2007 le futur système statistiques dont les
 L’Etat finance l’exploitation de certaines liaisons aériennes en métropole ou dans les départements d’outre-mer, considérées comme indispensables à l’aménagement du territoire. Ces liaisons doivent notamment avoir enregistré un trafic d’au moins 10 000 passagers lors de l’année précédant l’intervention de l’Etat, ou un trafic supérieur à 10 000 passagers par an doit être prévisible pour les liaisons non exploitées lors de l’année précédant l’intervention de l’Etat.
 
 <!-- p. 225 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 225 Transports aériens 225 -->
 
 L’Etat intervient dans le cadre de conventions pluriannuelles de délégation de service public (DSP) qui ont pour objectif de compenser le déficit d’exploitation des liaisons concernées. Pour chaque période annuelle d’exploitation, sont versés des acomptes et un solde, déterminé ex post en fonction des recettes et dépenses réellement enregistrées pendant la période considérée par le transporteur aérien titulaire de la DSP. La charge de la compensation financière est partagée entre l’Etat et les collectivités locales concernées, le taux d’intervention de l’Etat étant fixé dans la limite d’un pourcentage déterminé en fonction de l’enclavement de la collectivité. De plus, la compensation à la charge de l’Etat ne peut pas dépasser la moitié des recettes commerciales. Compte tenu de ces modalités de financement, les montants à financer sur la durée de chaque convention sont prévisibles, ainsi que leur calendrier de versement. Les autorisations d’engagement en 2007 sont prévues pour le renouvellement de cinq conventions, ce qui représente 38,77 M€ dont 11,5 M€ pour la seule convention relative à Saint-Pierre-et-Miquelon. S’agissant des liaisons de Béziers et Tarbes, dont l’enclavement permet un taux maximum de participation de l’Etat de 55% du déficit, les taux effectifs d’intervention de l’Etat pourraient être fixés à un niveau inférieur à ce maximum, en fonction des demandes de compensation qui seront formulées par les transporteurs retenus dans le cadre des appels d’offres. La durée des nouvelles conventions à conclure est de trois ans, sauf pour celle de Saint-Pierre-et-Miquelon, non soumise à la limitation de durée par la réglementation communautaire, pour laquelle une convention de cinq ans est prévue.
 
@@ -5971,7 +5766,6 @@ Ces crédits sont  destinés à financer des associations rassemblant des victim
 <!-- /tableau -->
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Transports aériens Programme n° 225 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -5996,7 +5790,6 @@ Ces crédits sont  destinés à financer des associations rassemblant des victim
 Dépenses d’infrastructures : 8 320 000 € en AE et 7 110 000 € en CP a - Contrat de développement de la Nouvelle-Calédonie 2006-2010 : 2 640 000 € en AE et 400 000 € en CP Le contrat de développement État / Nouvelle-Calédonie pour la période 2006-2010 a été signé le 4 mars 2006 à Nouméa en présence du ministre de l’outre-mer. Il prévoit, au titre de l’action III - continuité territoriale, des opérations aéroportuaires destinées à augmenter les capacités de transport aérien domestique en Nouvelle-Calédonie. Il se traduit par l’amélioration de la desserte intérieure en dotant les deux aérodromes principaux de Nouméa-Magenta et de Lifou d’infrastructures permettant d’accueillir les nouveaux avions d’Air Calédonie : extension des pistes, aménagement des prolongements et des dégagements et mise à niveau des services de sécurité et de lutte contre les incendies d’aéronefs (SSLIA). La participation de l’État s’élève à 4 400 000 € soit 50% du coût total de l’opération. En 2007, 2 640 000 € d’AE permettront de lancer l’acquisition des véhicules SSLIA et les travaux sur Nouméa-Magenta. Les CP prévus pour 2007 (400 000 €) financent la part État du véhicule SSLIA de Nouméa-Magenta. b - Opérations en cours : 4 800 000 € en CP sont prévus pour couvrir des opérations engagées avant le 1er janvier 2007. Ces opérations ne concernent que les aérodromes de l’État gérés en régie directe et des opérations pour lesquelles la participation financière de l’Etat est fixée dans un contrat de plan ou arrêtée par convention.
 
 <!-- p. 227 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 225 Transports aériens 227 -->
 
 <!-- tableau id=p227-t118 pages=227 -->
 | Opérations : | CP 2007 (€) |
@@ -6047,7 +5840,6 @@ d - Opérations nouvelles sur les autres aéroports demeurant sous la responsabi
 Conformément aux dispositions de l’article 119 de la loi du 13 août 2004 relative aux libertés et responsabilités locales, le droit à compensation ouvert aux collectivités bénéficiaires du transfert d’un aérodrome est égal à la moyenne des dépenses actualisées sur une période précédant le transfert de compétences, d’une durée de trois ans pour les crédits de fonctionnement et de dix ans pour les crédits d’investissement. Le chiffrage prévu pour les compensations financières des collectivités locales au titre des transferts de crédits est de 0,4 M€ en fonctionnement (SLBA et SSBA) et de 2 M€ en investissement.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Transports aériens Programme n° 225 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 Ce chiffrage ne prend pas en compte les fractions d’emplois que consacre l’Etat aux missions transférées qui feront l’objet d’une compensation financière en 2008.
 
@@ -6075,7 +5867,6 @@ Selon les données prévisionnelles communiquées par les exploitants d’aérod
 Le BEA est un service de taille réduite mais en forte croissance depuis 2002, date de sa création. Il est en effet soumis à une nécessité de mise à niveau et d’adaptation de ses moyens d’investigation pour répondre aux missions que lui a confiées la loi du 29 mars 1999 relative aux enquêtes techniques sur les accidents et les incidents d’aviation civile. D’une part, la loi a significativement augmenté le nombre des enquêtes obligatoires ; d’autre part les accidents et les incidents en transport public soumis à enquête augmentent au rythme de l’expansion du transport aérien, soit 5 à 7% par an en moyenne. Parallèlement, les exigences nationales et internationales sur la qualité et l’approfondissement des enquêtes ont changé en quelques années, ce qui se traduit directement sur les temps de travail et sur les coûts des examens techniques et des déplacements des enquêteurs. Le budget de fonctionnement prévisionnel 2007 du BEA (2 600 000 € en AE et en CP) est principalement déterminé par :
 
 <!-- p. 229 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 225 Transports aériens 229 -->
 
 - l’évolution des effectifs : +3% en 2007, - l’évolution des prix des contrats pour diverses prestations : +4% en 2007, ces deux effets pouvant se conjuguer. a) dépenses indexées sur la croissance des effectifs (+3%)
 
@@ -6129,7 +5920,6 @@ a) Le BEA doit aménager des zones d’examens et des aires de stockage des épa
 <!-- /tableau -->
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Transports aériens Programme n° 225 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p230-t213 pages=230 -->
 - **Titre** : d) dépenses pour équipements de laboratoires indexées sur la revalorisation annuelle des contrats de prestations de service (+4%)
@@ -6163,7 +5953,6 @@ a) Le BEA doit aménager des zones d’examens et des aires de stockage des épa
 Le montant des crédits de fonctionnement courant de l’ACNUSA (déplacements, matériel et fournitures de bureau, reprographie, télécommunications, frais de correspondance, consommables informatiques, frais de représentation, formation, location de salles, etc.) correspond à une moyenne de 6 900 €/personne, pour un total de 9 ETPT et 7 membres soit 110 400 €. Dans le cadre de sa mission d’information du public et avec la volonté de conserver la plus grande indépendance dans la mise en œuvre de sa propre communication, l’ACNUSA réserve un poste important à la documentation et la communication (conception et édition d’un rapport annuel d’activité et de brochures diverses, enrichissement de son site internet) (90 000 €) et aux études permettant d’enrichir ses données, poursuivre sa réflexion et appuyer ses décisions (89 600 €). Enfin 40 000 € sont prévus pour le suivi du contentieux (actions intentées par des compagnies aériennes contestant le bien-fondé des amendes infligées).
 
 <!-- p. 231 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 225 Transports aériens 231 -->
 
 <!-- tableau id=p231-t147 pages=231 -->
 - **Titre** : ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
@@ -6174,7 +5963,6 @@ Le montant des crédits de fonctionnement courant de l’ACNUSA (déplacements, 
 <!-- /tableau -->
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Transports aériens Programme n° 225 ANALYSE DES COÛTS PLF 2007 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -6259,7 +6047,6 @@ L’ÉQUIPEMENT ET DE L’HABITAT
 L’ÉQUIPEMENT ET DE L’HABITAT
 
 <!-- p. 233 -->
-<!-- entete-page: PLF 2007 ANALYSE DES COÛTS Programme n° 225 Transports aériens 233 -->
 
 <!-- tableau id=p233-t184 pages=233 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -6292,7 +6079,6 @@ Présentation des fonctions de soutien :
 - du programme ministériel de soutien « Soutien et pilotage des politiques de l’équipement » Suite à la fusion, en 2007, des programmes « Stratégie en matière d’équipement » et « Conduite et pilotages des politiques d’équipement », pour constituer le programme « Soutien et pilotage des politiques de l’équipement », celui-ci est désormais le programme de soutien des programmes relevant du ministère des transports, de l’équipement, du tourisme et de la mer (MTETM) dans les missions « Transports », « Politiques des territoires », « Recherche et enseignement supérieur » et « Régimes sociaux et de retraite ». Le programme « Soutien et pilotage des politiques de l’équipement » mène des actions mutualisées pour le compte de tous les programmes à travers ses actions thématiques et contribue, à ce titre, à la mise en oeuvre du programme « Transports aériens ».
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Transports aériens Programme n° 225 ANALYSE DES COÛTS PLF 2007 -->
 
 Le montant total des crédits déversés de « Soutien et pilotage des politiques de l’équipement » s’élève à 0,856 M€. Modalités de rapprochement et de ventilation des crédits :
 
@@ -6305,7 +6091,6 @@ Le montant total des crédits déversés de « Soutien et pilotage des politique
 - Déversement vers le programme « Recherche dans le domaine des transports, de l’équipement et de l’habitat » La direction des programmes aéronautiques civils concourt à hauteur de 35,5 ETPT à la mise en œuvre du programme « Recherche dans le domaine des transports, de l’équipement et de l’habitat ». La masse salariale et les crédits de fonctionnement correspondant sont par conséquent déversés en analyse de coûts vers ce programme Eléments de comparaison des déversements 2006 et 2007 L'architecture du programme de soutien « Soutien et pilotage des politiques de l’équipement » a profondément évolué par rapport au programme de soutien « Conduite et pilotage des politiques d’équipement » qui apparaissait en PLF 2006. Le ministère a souhaité maintenir les principes de déversement de son programme de soutien, mais les périmètres de déversement ont logiquement changé, ce qui peut expliquer sur certains programmes des écarts substantiels d'une année sur l'autre. Aussi, l'exercice de comparaison au titre de l'analyse des coûts ne peut être optimal à ce stade. Les écarts sur les déversements du programme « Soutien et pilotage des politiques de l’équipement » vers l’ensemble des autres programmes sont essentiellement dus aux modifications de l’architecture du programme, à la prise en compte, en PLF 2007, des ETPT du réseau scientifique et technique dans l’ensemble des clefs de déversement ainsi qu’à de profonds changements dans le poids des programmes en ETPT. En effet, le transfert au sein de l’action « Personnels des services transférés aux collectivités territoriales » d’une majeure partie des personnels du programme « Réseau routier national » ainsi que l’exclusion des ouvriers des parcs du compte de commerce, s’ils entraînent une baisse des déversements au profit de ce programme, provoquent par ricochet l’augmentation du poids des autres programmes dans les déversements calés essentiellement sur les prorata d’ETPT.
 
 <!-- p. 237 -->
-<!-- entete-page: PLF 2007 Programme n° 170 Météorologie 237 -->
 
 ### PROGRAMME 170
 
@@ -6326,7 +6111,6 @@ Le montant total des crédits déversés de « Soutien et pilotage des politique
 <!-- /sommaire -->
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Météorologie Programme n° 170 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -6353,7 +6137,6 @@ Le programme « Météorologie » correspond aux moyens financiers versés par l
 - le maintien d’un important effort de recherche en partenariat avec les principaux organismes publics nationaux intéressés par le changement climatique et en coopération internationale. Le contrat d’objectifs fixe plusieurs axes concrets de déclinaison de cette stratégie et notamment l’acquisition d’un nouveau supercalculateur, le développement en coopération internationale d’un nouveau modèle de prévision numérique à aire limitée (dénommé AROME), destiné plus particulièrement à la prévision et au suivi des phénomènes dangereux (orages, brouillard) ou encore l’extension du réseau de radars de suivi des précipitations. Les quatre objectifs retenus pour le projet annuel de performances du programme s’inscrivent pleinement dans les orientations retenues par Météo-France et ses tutelles. Les indicateurs choisis permettent de mesurer la performance atteinte par rapport à ces objectifs ou la qualité perçue par l’usager et pour l’un d’entre eux de comparer Météo-France aux autres services météorologiques européens. Pour tous les indicateurs, la cible correspond à l’année 2008, dernière année du contrat d’objectifs conclu entre l’Etat et l’établissement. Les résultats enregistrés depuis 2004 par Météo-France, qui dépassent parfois les objectifs initiaux fixés pour 2008, confortent le choix des priorités retenues par son contrat d’objectifs. Ils mettent en évidence une amélioration continue des différentes performances : fiabilité des prévisions, pertinence de la vigilance météorologique, positionnement du Centre de recherche, développement des recettes commerciales, modernisation de la gestion.
 
 <!-- p. 239 -->
-<!-- entete-page: PLF 2007 PROJET ANNUEL DE PERFORMANCES Programme n° 170 Météorologie 239 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6380,7 +6163,6 @@ Le programme « Météorologie » correspond aux moyens financiers versés par l
 - INDICATEUR 4.2 : Nombre de contrats de recherche, en tant que chef de file et en tant que partenaire associé.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Météorologie Programme n° 170 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -6407,7 +6189,6 @@ Le programme « Météorologie » correspond aux moyens financiers versés par l
 <!-- /tableau -->
 
 <!-- p. 241 -->
-<!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 170 Météorologie 241 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -6432,7 +6213,6 @@ Le programme « Météorologie » correspond aux moyens financiers versés par l
 <!-- /tableau -->
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Météorologie Programme n° 170 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 <!-- tableau id=p242-t237 pages=242 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -6445,7 +6225,6 @@ Le programme « Météorologie » correspond aux moyens financiers versés par l
 <!-- /tableau -->
 
 <!-- p. 243 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 170 Météorologie 243 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -6466,7 +6245,6 @@ Action n°01 (88,75%)
 Action n°02 (11,25%)
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Météorologie Programme n° 170 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -6491,7 +6269,6 @@ Les crédits inscrits sur le programme assurent le financement des attributions 
 - la recherche, qui est essentielle pour améliorer la qualité des prévisions qui sont réalisées quotidiennement et pour mieux appréhender le changement climatique et ses conséquences.
 
 <!-- p. 245 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 170 Météorologie 245 -->
 
 ### RÉCAPITULATION DES ACTIONS
 
@@ -6500,7 +6277,6 @@ ACTION n° 01 : Observation et prévision météorologiques
 ACTION n° 02 : Recherche dans le domaine météorologique
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Météorologie Programme n° 170 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -6521,7 +6297,6 @@ Cette action correspond à la mission principale de l’établissement public M�
 - Les fonctions de direction et soutien incluent les fonctions classiques de direction et de gestion administrative et financière de Météo-France ainsi que la représentation de la France dans les instances internationales et européennes traitant de météorologie et la coopération technique et institutionnelle dans ce secteur.
 
 <!-- p. 247 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 170 Météorologie 247 -->
 
 ### ACTION n° 02 Recherche dans le domaine météorologique
 
@@ -6540,7 +6315,6 @@ Cette action comprend toutes les activités de Météo-France destinées à l’
 - les domaines émergents : qualité de l’air (pollutions), hydrologie (prévision des crues) et océanographie. Ces actions sont réalisées en partenariat avec plusieurs organismes intéressés par ces domaines de recherche comme le CNRS (notamment l’INSU), l’Institut de recherche pour le développement (IRD), l’Institut français de recherche pour l’exploitation de la mer (IFREMER) et le Centre national d’études spatiales (CNES), ainsi que dans le cadre des programmes du ministère de la recherche et du programme cadre de recherche et développement (PCRD) de l’Union européenne. Météo-France met par ailleurs à la disposition d’une large communauté d’utilisateurs scientifiques ses outils de modélisation, ses moyens de calcul, ses moyens d’observation, en particulier ses avions de recherche et les résultats de simulation numérique.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Météorologie Programme n° 170 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6562,7 +6336,6 @@ Cet objectif illustre la performance du service public de la météorologie sur 
 Nota : Les résultats atteints par les autres services météorologiques nationaux ne font pas l’objet de prévisions car ils ne dépendent pas de Météo-France. Ils sont mentionnés à titre de comparaison. Précisions méthodologiques : La qualité des modèles de prévision numérique est mesurée par l’écart en mètres (écart type de l’erreur) entre la prévision numérique du modèle et les radiosondages qui sont des observations de référence en altitude. Depuis plus de vingt ans, l’Organisation Météorologique Mondiale (OMM) a retenu pour évaluer les performances des différents modèles de comparer leurs erreurs de prévision en altitude, dans la moyenne troposphère, entre 5.000 et 6.000 mètres, ce niveau étant représentatif de la circulation générale de l’atmosphère. En pratique, la comparaison porte sur l’écart type de l’erreur de prévision du «géopotentiel à 500 hPa». S’agissant d’un écart entre une prévision et la situation constatée, plus la valeur de ce paramètre est proche de zéro, meilleure est la prévision. La performance du modèle de Météo-France s’apprécie principalement par rapport à celle des autres modèles et non par la valeur absolue atteinte qui dépend de la prévisibilité du temps. L’observation elle-même contient une part d’erreur : il n’est donc pas possible de viser un écart type de l’erreur de prévision strictement nul.
 
 <!-- p. 249 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 170 Météorologie 249 -->
 
 La qualité des prévisions à 24 heures des meilleurs modèles est maintenant proche de celle des observations disponibles. Ce n’est pas encore le cas pour les prévisions à 48 heures d’échéance retenues ici. Compte tenu des variations saisonnières de ce type de scores, les résultats sont présentés sous la forme d’une moyenne glissante réalisée sur 12 mois (365 prévisions). La performance du modèle de Météo-France est comparée sur l’Europe à la moyenne des résultats des modèles disponibles et au meilleur d’entre eux. Parmi les modèles suivis, on peut citer ceux des principaux services météorologiques nationaux (Royaume-Uni, Allemagne, Canada, Japon, Etats-Unis). Les résultats du Centre européen de prévision à moyen terme (CEPMMT) qui est un partenaire de Météo-France sont présentés de façon spécifique. Les performances atteintes par le CEPMMT qui n’est pas soumis aux contraintes opérationnelles des services météorologiques nationaux ne peuvent pas en effet être atteintes par ces services. Elles constituent néanmoins une référence intéressante. Les données de prévision ne sont pas disponibles pour les autres services météorologiques. La cible correspond à l’année 2008, dernière année du contrat d’objectifs de l’établissement.
 
@@ -6592,7 +6365,6 @@ Précisions méthodologiques : Trois sous-indicateurs sont mis en place à compt
 Nota : Indicateur mis en place en 2006 Précisions méthodologiques : Cet indicateur en cours de construction sera pleinement opérationnel à la fin de l’année 2006. Le premier sous-indicateur est opérationnel depuis le début de l’année 2005, les deux suivants le seront au second semestre 2006 et le dernier à la fin de l’année 2006. Les indicateurs de la fiabilité des bulletins météorologiques qui existaient au sein de Météo-France ont en effet été révisés dans le cadre de la certification du système de management de la qualité de l'établissement aux exigences de la norme ISO 9001 version 2000. Le suivi opérationnel de l’indicateur relatif à la prévision départementale pour le lendemain est réalisé au niveau du département sous le contrôle de l’échelon central. Pour les prévisions à 3 et 7 jours, ce sont les données de la base de données de prévision de Météo-France au niveau national dont la fiabilité sera expertisée au niveau central. La cible correspond à l’année 2008, dernière année du contrat d’objectifs de l’établissement.
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Météorologie Programme n° 170 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 ### OBJECTIF n° 2 : Améliorer la prévention des risques d’origine météorologique (du point de vue du citoyen)
 
@@ -6612,7 +6384,6 @@ Plusieurs événements exceptionnels récents ont contribué à une véritable p
 Précisions méthodologiques : La pertinence d’une mise en vigilance ou la défaillance de la procédure est appréciée à partir de plusieurs critères : l’occurrence effective de l’événement météorologique, l’estimation correcte de son intensité, sa bonne anticipation sur les zones concernées, la précision de sa localisation géographique et temporelle. Ces éléments sont analysés conjointement par Météo-France et par ses partenaires de la procédure de vigilance météorologique : la direction de la sécurité civile et les services en charge des transports et de l’environnement. Les critères d’analyse des événements ont été précisés au cours de l’exercice 2002, première année de mise en œuvre de cette procédure et sont opérationnels depuis 2003. Une mise en vigilance est considérée comme une fausse alarme au niveau départemental si aucun phénomène d’intensité relevant de la vigilance orange ne se produit dans le département concerné pendant la période annoncée. Une non détection est un événement météorologique relevant de la vigilance orange se produisant sur un département qui n’a pas été placé en vigilance orange. Le délai de 3 heures retenu pour évaluer la procédure est le délai minimum considéré par la sécurité civile pour pouvoir mobiliser ses moyens de façon efficace. L’objectif est de faire progresser le taux d’événements détectés avec une anticipation supérieure à 3 heures, tout en limitant les fausses alarmes. La pertinence des bulletins marine de sécurité est évaluée au niveau du Centre national de prévision de Météo-France. La cible correspond à l’année 2008, dernière année du contrat d’objectifs de l’établissement.
 
 <!-- p. 251 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 170 Météorologie 251 -->
 
 ### OBJECTIF n°3 : Développer les utilisations de la météorologie (du point de vue de l’usager et du contribuable)
 
@@ -6648,7 +6419,6 @@ Précisions méthodologiques : Les trois premiers résultats sont issus d’une 
 Précisions méthodologiques : Les recettes prises en compte ici sont celles des serveurs kiosques de l’établissement, des produits disponibles sur le serveur internet et le minitel et celles relatives aux prestations réalisées au profit des professionnels. La part relative par rapport à la subvention de l’Etat est calculée par le ratio entre le montant des recettes commerciales et le montant de la somme des recettes commerciales et des subventions de l’Etat.
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Météorologie Programme n° 170 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 Les prévisions issues du contrat d’objectifs sont modifiées en 2006 et en 2007 par prise en compte dans les recettes de l’établissement de l’intégralité des paiements des usagers des kiosques téléphoniques (auparavant la part de France Télécom n’était pas intégrée dans le chiffre d’affaires de Météo-France). Ces prévisions sont également modifiées pour 2007 par l’augmentation de la subvention de l’Etat résultant de l’évolution des cotisations au CAS Pensions. Ces deux mesures de périmètre dont les effets sur les recettes sont compensés à due concurrence par une augmentation des dépenses sont sans effet sur les marges financières dont disposent Météo-France. La valeur de la cible pour 2008 n’a pas été changée par rapport au PAP 2006. En neutralisant les évolutions de périmètre exposées ci-avant les recettes commerciales attendues seraient de 45,8 M€ en 2007 (en progression de 2,2%) avec une part relative de 22,5% par rapport à la subvention de l’Etat d’un montant de 157,7 M€ à périmètre constant. L’interférence générée par ces mesures de périmètre conduit à ne pas renseigner le taux d’évolution des recettes propres pour 2006 et pour 2008. Sources des données : Les données sont issues du compte financier établi chaque année par l’établissement. La cible correspond à l’année 2008, dernière année du contrat d’objectifs de l’établissement. OBJECTIF n° 4 : Maintenir au niveau mondial, dans le domaine de la modélisation opérationnelle du temps et du changement climatique, le Centre national de recherche météorologique (du point de vue du citoyen)
 
@@ -6671,7 +6441,6 @@ La recherche est un élément clé de l’amélioration de la qualité des prév
 Précisions méthodologiques : Seules sont retenues les publications, dont un des auteurs est un des chercheurs, dans des revues scientifiques de rang A, c’est-à-dire les revues qui se situent au meilleur niveau international et qui disposent d’un comité de lecture qui sélectionne les articles dont la publication est proposée par leurs auteurs. Les chercheurs pris en compte sont ceux qui font l’objet d’une évaluation de type recherche. La cible correspond à l’année 2008, dernière année du contrat d’objectifs de l’établissement.
 
 <!-- p. 253 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 170 Météorologie 253 -->
 
 <!-- tableau id=p253-t166 pages=253 -->
 - **Titre** : INDICATEUR 4.2 : Nombre de contrats de recherche, en tant que chef de file et en tant que partenaire associé.
@@ -6685,7 +6454,6 @@ Précisions méthodologiques : Seules sont retenues les publications, dont un de
 Précisions méthodologiques : Le nombre de contrats correspond au nombre de contrats de recherche en cours pendant l’année et non uniquement les contrats nouveaux. Une large part de ces contrats provient de l’Union européenne. La cible correspond à l’année 2008, dernière année du contrat d’objectifs de l’établissement.
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Météorologie Programme n° 170 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -6700,7 +6468,6 @@ Précisions méthodologiques : Le nombre de contrats correspond au nombre de con
 <!-- /tableau -->
 
 <!-- p. 255 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 170 Météorologie 255 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -6747,7 +6514,6 @@ La justification des crédits correspond à l’application du contrat d’objec
 Il est prévu au titre des deux actions du programme une subvention pour charges de service public à Météo-France de 166 283 893 € en AE = CP.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Météorologie Programme n° 170 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 Le contrat d’objectifs conclu pour la période 2005-2008 prévoit une réduction de 0,3% par an en euros constants des subventions versées par l’Etat et une croissance en euros constants des autres sources de recettes. L’hypothèse d’inflation retenue pour 2007 est de 1,8%. Cette subvention assure le financement des activités de service public de Météo-France (cf. « présentation du programme et des actions »). A périmètre constant, les charges de personnel de l’établissement devraient augmenter en 2007 de 4,6 M€ en dépit des réductions d’emplois (18 ETP en 2007) prévues par le contrat d’objectifs pour 2007, qui correspondent au non remplacement d’un peu moins d’un tiers des prévisions de départ en retraite. Au regard de cette évolution, le contrat d’objectifs prévoit donc une évolution de 1,5 % de la subvention en 2007, soit une augmentation de 2,3 M€, permise par la progression des autres sources de recettes de l’établissement et par l’effort de maîtrise des autres charges (fonctionnement et investissement). A cette augmentation prévue par le contrat s’ajoute une augmentation de 8,5 M€ de la subvention pour charges de service public résultant de mesures non prévues par le contrat :
 
@@ -6772,7 +6538,6 @@ Des éléments complémentaires relatifs au budget de Météo-France figurent da
 <!-- /tableau -->
 
 <!-- p. 257 -->
-<!-- entete-page: PLF 2007 OPÉRATEURS Programme n° 170 Météorologie 257 -->
 
 # OPÉRATEURS
 
@@ -6806,7 +6571,6 @@ Commentaires : L’établissement public administratif Météo-France, opérateu
 <!-- /tableau -->
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Météorologie Programme n° 170 OPÉRATEURS PLF 2007 -->
 
 ### PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -6831,7 +6595,6 @@ Météo-France a été créé en 1994 par transformation de l’ancienne directi
 - une augmentation en euros constants des autres sources de recettes de l’établissement (redevances de navigation aérienne et recettes commerciales). En 2006, le budget de Météo-France est de 332,6 millions d’euros et ses effectifs de 3710 ETP dont un peu plus de 10% pour l’outre-mer. Le montant de la subvention pour charges de service public proposée en 2007 pour le programme « Météorologie » est de 166,28 M€ (cf. volet « Justification au premier euro » de ce programme) et devrait représenter environ 50% des ressources 2007 de l’établissement. Météo-France est par ailleurs l’opérateur en charge des services météorologiques à l’aéronautique civile et exerce une activité commerciale auprès des professionnels et du grand public qui représente environ 15% de ses ressources. Ces activités ne sont pas financées par la subvention de l’Etat. Les prestations aéronautiques sont notamment financées par le budget annexe « Contrôle et exploitation aériens »,, au niveau du coût du service rendu. Météo-France reçoit par ailleurs des subventions de l’Union européenne, du ministère de l’environnement et des collectivités locales pour des activités ou des programmes d’investissement spécifiques. Le volet « Performance » du programme « Météorologie. » retrace directement la performance de l’établissement.
 
 <!-- p. 259 -->
-<!-- entete-page: PLF 2007 OPÉRATEURS Programme n° 170 Météorologie 259 -->
 
 <!-- tableau id=p259-t226 pages=259 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -6861,7 +6624,6 @@ Météo-France a été créé en 1994 par transformation de l’ancienne directi
 <!-- /tableau -->
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Météorologie Programme n° 170 OPÉRATEURS PLF 2007 -->
 
 <!-- tableau id=p260-t132 pages=260 -->
 - **Titre** : Dépenses de l’opérateur (En milliers  d’euros)
@@ -6896,7 +6658,6 @@ Commentaires : Les valeurs ci-dessus sont données en ETP, le passage en ETPT é
 - 246 agents (nombre en reconduction) pour l’action n°2 recherche dans le domaine météorologique, dont 73 ingénieurs et chercheurs de niveau A+, 93 ingénieurs de niveau A, 77 techniciens et administratifs de niveau B, 3 administratifs de niveau C. Le choix de ces différentes catégories d’emplois pour cette répartition est à ce stade indicative et sera revue lors du passage à la logique des ETPT en cours de préparation au sein de l’opérateur Météo-France. Ne sont pas pris en compte ici les agents contractuels recrutés pour la réalisation de contrats (essentiellement des contrats de recherche de l’Union européenne), dont le nombre évolue en fonction de ces contrats et dont la durée de recrutement est identique à celle du contrat.
 
 <!-- p. 261 -->
-<!-- entete-page: PLF 2007 ANALYSE DES COÛTS Programme n° 170 Météorologie 261 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -6935,7 +6696,6 @@ L’ÉQUIPEMENT
 L’ÉQUIPEMENT
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Météorologie Programme n° 170 ANALYSE DES COÛTS PLF 2007 -->
 
 <!-- tableau id=p262-t184 pages=262 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -6966,7 +6726,6 @@ Suite à la fusion, en 2007, des programmes « Stratégie en matière d’équip
 Le programme « Soutien et pilotage des politiques de l’équipement » donne lieu à une ventilation de l’action «Stratégie et fonctions d’état-major » pour la partie relative à la programmation économique et financière, consolidée avec la masse salariale qui s’y rapporte, selon le volume budgétaire du programme. Outre les dépenses d’état-major qui ne sont pas déversées, cette action regroupe les dépenses liées à la gestion financière et budgétaire des programmes dont le MTETM a la charge et à l’exercice de la tutelle de l’établissement public, Météo-France. Les liens sont étroits entre l’établissement public, opérateur du programme « Météorologie » et le programme « Soutien et pilotage des politiques de l’équipement » (élaboration du PLF, présentation du budget de l’établissement, suivi de l’exécution, échanges divers relatifs à l’exercice de la tutelle …).
 
 <!-- p. 263 -->
-<!-- entete-page: PLF 2007 ANALYSE DES COÛTS Programme n° 170 Météorologie 263 -->
 
 Au sein du programme « Météorologie », le déversement provenant du programme « Soutien et pilotage des politiques de l’équipement » s’effectue selon le volume budgétaire des actions « Observation et prévision météorologiques » et « Recherche dans le domaine météorologique ».
 
@@ -6975,7 +6734,6 @@ Au sein du programme « Météorologie », le déversement provenant du programm
 L'architecture du programme de soutien « Soutien et pilotage des politiques de l’équipement » a profondément évolué par rapport au programme de soutien « Conduite et pilotage des politiques d’équipement » qui apparaissait en PLF 2006. Le ministère a souhaité maintenir les principes de déversement de son programme de soutien, mais les périmètres de déversement ont logiquement changé, ce qui peut expliquer sur certains programmes des écarts substantiels d'une année sur l'autre. Aussi, l'exercice de comparaison au titre de l'analyse des coûts ne peut être optimal à ce stade.
 
 <!-- p. 265 -->
-<!-- entete-page: PLF 2007 Soutien et pilotage des politiques de l’équipement Programme n° 217 265 -->
 
 ### PROGRAMME 217
 
@@ -6996,7 +6754,6 @@ L'architecture du programme de soutien « Soutien et pilotage des politiques de 
 <!-- /sommaire -->
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Soutien et pilotage des politiques de l’équipement Programme n° 217 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -7035,7 +6792,6 @@ L’atteinte de la performance, telle que développée dans le volet stratégiqu
 - La politique de recrutement qui doit respecter les arbitrages traduits dans le schéma des emplois et des recrutements du ministère, tout en s’attachant à répondre aux obligations de recrutements spécifiques et notamment l’insertion des travailleurs handicapés.
 
 <!-- p. 267 -->
-<!-- entete-page: PLF 2007 PROJET ANNUEL DE PERFORMANCES Programme n° 217 Soutien et pilotage des politiques de l’équipement 267 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -7056,7 +6812,6 @@ L’atteinte de la performance, telle que développée dans le volet stratégiqu
 - INDICATEUR 4.1 : Croissance du nombre de consultations des informations publiées
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Soutien et pilotage des politiques de l’équipement Programme n° 217 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -7092,10 +6847,8 @@ L’atteinte de la performance, telle que développée dans le volet stratégiqu
 <!-- /tableau -->
 
 <!-- p. 269 -->
-<!-- entete-page: PLF 2007 Soutien et pilotage des politiques de l’équipement CRÉDITS DU PROGRAMME Programme n° 217 269 -->
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Soutien et pilotage des politiques de l’équipement Programme n° 217 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 <!-- tableau id=p270-t131 pages=270-271 -->
 - **Titre** : 2007 / CRÉDITS DE PAIEMENT
@@ -7127,10 +6880,8 @@ L’atteinte de la performance, telle que développée dans le volet stratégiqu
 <!-- /tableau -->
 
 <!-- p. 271 -->
-<!-- entete-page: PLF 2007 Soutien et pilotage des politiques de l’équipement CRÉDITS DU PROGRAMME Programme n° 217 271 -->
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Soutien et pilotage des politiques de l’équipement Programme n° 217 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -7164,10 +6915,8 @@ L’atteinte de la performance, telle que développée dans le volet stratégiqu
 <!-- /tableau -->
 
 <!-- p. 273 -->
-<!-- entete-page: PLF 2007 Soutien et pilotage des politiques de l’équipement CRÉDITS DU PROGRAMME Programme n° 217 273 -->
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Soutien et pilotage des politiques de l’équipement Programme n° 217 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 <!-- tableau id=p274-t131 pages=274-275 -->
 - **Titre** : 2006 / CRÉDITS DE PAIEMENT
@@ -7199,10 +6948,8 @@ L’atteinte de la performance, telle que développée dans le volet stratégiqu
 <!-- /tableau -->
 
 <!-- p. 275 -->
-<!-- entete-page: PLF 2007 Soutien et pilotage des politiques de l’équipement CRÉDITS DU PROGRAMME Programme n° 217 275 -->
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Soutien et pilotage des politiques de l’équipement Programme n° 217 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 <!-- tableau id=p276-t237 pages=276 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -7230,7 +6977,6 @@ L’atteinte de la performance, telle que développée dans le volet stratégiqu
 <!-- /tableau -->
 
 <!-- p. 277 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 217 Soutien et pilotage des politiques de l’équipement 277 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -7263,7 +7009,6 @@ L’atteinte de la performance, telle que développée dans le volet stratégiqu
 <!-- /tableau -->
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Soutien et pilotage des politiques de l’équipement Programme n° 217 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 <!-- tableau id=p278-t113 pages=278 -->
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement | Crédits de paiement |
@@ -7316,7 +7061,6 @@ Action n°21 (0,00%)
 Action n°22 (27,23%)
 
 <!-- p. 279 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 217 Soutien et pilotage des politiques de l’équipement 279 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -7355,7 +7099,6 @@ Le programme assure, pour l’ensemble du ministère et au profit des services q
 Sa gestion est structurée avec des BOP centraux et locaux notamment pour la masse salariale et le fonctionnement des services déconcentrés, les BOP déconcentrés étant confiés aux directeurs régionaux de l’équipement.
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Soutien et pilotage des politiques de l’équipement Programme n° 217 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ### RÉCAPITULATION DES ACTIONS
 
@@ -7404,7 +7147,6 @@ ACTION n° 21 : Personnels relevant du programme "Conduite et soutien des politi
 ACTION n° 22 : Personnels des services transférés aux collectivités territoriales
 
 <!-- p. 281 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 217 Soutien et pilotage des politiques de l’équipement 281 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -7415,7 +7157,6 @@ ACTION n° 22 : Personnels des services transférés aux collectivités territor
 Cette action comporte plusieurs dimensions : La définition stratégique des politiques du ministère : L’action comporte en premier lieu les moyens nécessaires à la définition stratégique des politiques nationales dans les domaines des transports, de la construction, des travaux publics, de l’habitat et de l’aménagement du territoire ; elle veille à leur articulation avec les politiques européennes et locales. Ceci implique la production d’éléments stratégiques pour l’élaboration des politiques publiques, au moyen d’études descriptives ou prospectives, d’évaluations ex ante, ex post, d’audits et d’avis. Ces études et évaluations sont effectuées à la demande des ministres et des programmes sectoriels, et contribuent à éclairer les décideurs ainsi qu’à enrichir leurs réflexions sur la mesure de la performance et le bon emploi des ressources publiques. Elles sont réalisées soit en interne au ministère, soit en partenariat avec les institutions européennes, la Statistique Publique, les collectivités locales, les organisations professionnelles et les grandes entreprises. Ceci implique d’assurer l’élaboration et la diffusion d’informations conjoncturelles et de synthèse, utilisées par les programmes sectoriels en matière de transports ou de logement pour la conduite et l’évaluation de leurs politiques, mais également par l’ensemble des partenaires afin d’améliorer la qualité du débat public autour de ces politiques publiques. Certains de ces partenaires sont associés au travers des Observatoires régionaux des transports (ORT) et des Cellules économiques Régionales et de la Construction (CERC). Au delà de la définition des politiques, il s’agit également de la détermination des moyens financiers au regard de la contrainte budgétaire globale. La modernisation des services : L’action comprend également les moyens du Secrétariat général (SG), qui a en particulier comme tâche d’assurer l’anticipation, la conception et le suivi des évolutions internes du ministère, notamment en matière de gestion des compétences et d’organisation des services ; cette dimension se traduit par la mise en œuvre de la modernisation de l’État au sein du ministère, la réorganisation des services déconcentrés suite aux lois de décentralisation, etc. Le pilotage du réseau scientifique et technique : Le Secrétariat général définit la stratégie du ministère à l’égard du réseau scientifique et technique (RST) en liaison avec les directeurs de programme concernés, et assure la gestion d’ensemble des Centres d’études techniques de l’équipement (CETE). Ce réseau est constitué d’organismes de statuts différents : centres d’études techniques de l’équipement (CETE), services techniques centraux tel que le Centre d’études sur les réseaux, les transports, l’urbanisme et les constructions publiques (CERTU), le Service d’études techniques des routes et autoroutes (SETRA), organismes de recherche dont l’Institut national de recherche et d’études sur les transports et leur sécurité (INRETS), le Laboratoire central des ponts et chaussées (LCPC), Météo-France. Il a comme finalité de produire, de maintenir et de mettre à disposition les savoir-faire techniques répondant aux besoins des collectivités territoriales, des acteurs économiques et sociaux et des usagers du ministère. Le pilotage vise à développer la coopération des organismes du RST avec les autres centres de recherche et les entreprises en France et à l’international, à valoriser l’innovation et l’information scientifique et technique, et à diffuser les acquis de la recherche et du développement technologique vers la collectivité nationale. L’inspection des services, le conseil et l’expertise : L’inspection générale (Missions d’inspections générales territoriales – MIGT – et missions d’inspections spécialisées du Conseil général des Ponts et Chaussées – CGPC –) a pour finalité de porter un jugement sur le fonctionnement des services et établissements inspectés, de contrôler la régularité de leurs interventions, de formuler des recommandations de nature à améliorer leur gestion et leur efficacité, de dégager un diagnostic sur des secteurs précis d’activité du ministère.
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Soutien et pilotage des politiques de l’équipement Programme n° 217 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 Le CGPC exerce également une activité de conseil et d'expertise qui a pour but de répondre aux demandes d'information, d'études, d'audit, d'évaluation des politiques publiques et d'avis, formulées par les ministres et les directeurs d'administration centrale dans les domaines de compétence du ministère. Elle contribue à éclairer les décideurs et à enrichir leurs réflexions sur la mesure de la performance et le bon emploi des ressources publiques. La politique de sûreté, sécurité et défense : La politique du ministère en matière de sûreté, sécurité et défense comprend deux aspects : en premier lieu, la prévention des risques (naturels, sanitaires et technologiques), des menaces et des accidents de transports et, en second lieu, la gestion des crises jusqu’au retour à l’état normal. Ceci recouvre les attributions actuellement dévolues au commissariat général aux transports, au commissariat aux entreprises de travaux publics et de bâtiment (CETPB), et au Haut fonctionnaire de défense (HFD). Elle est fondée sur les missions du ministère en matière de défense non militaire, y compris pour ce qui est des transports de défense. L’information et la communication : Le Secrétariat général comprend également en son sein le Service d’information et de communication (SIC), en charge des actions d’information et de communication d’intérêt général, chaque programme étant en charge de sa propre communication sectorielle. Ce volet a pour finalités :
 
@@ -7430,7 +7171,6 @@ Le CGPC exerce également une activité de conseil et d'expertise qui a pour but
 La maitrise du risque juridique, et de ses conséquences financières, passe nécessairement par une politique tendant à éviter des litiges et à favoriser l’adoption de cadres juridiques plus fiables. La fonction juridique recouvre une double action préventive de veille et d’information juridique d’une part, de conseil et d’assistance aux services et aux responsables d’autre part, ainsi qu’une action de résolution des conflits pouvant survenir dans l’exercice des missions du ministère (traitement des litiges par voie amiable ou contentieuse). La fonction juridique contribue au renforcement de la sécurité juridique des actions menées. Elle procure également une assistance aux agents dans le cadre de la protection prévue par le statut de la fonction publique. Elle traite les conséquences matérielles et corporelles des accidents de la circulation impliquant un véhicule de service (État-assureur et État tiers-payeur). Elle se traduit également par l’édiction de normes juridiques - législatives ou réglementaires - et le contrôle de la qualité des textes produits.
 
 <!-- p. 283 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 217 Soutien et pilotage des politiques de l’équipement 283 -->
 
 La fonction juridique est assurée par un service juridique central et s’appuie sur des services spécialisés relevant d’autres programmes, dans des liens de complémentarité et de cohésion étroits. Les modes actions de la fonction juridique sont :
 
@@ -7471,7 +7211,6 @@ La politique et la programmation des moyens généraux et de l’immobilier sont
 - Élaborer et piloter la politique foncière et immobilière du ministère et, à ce titre, : a) piloter et coordonner les actions foncières mises en œuvre par le ministère ou par les établissements publics qui lui sont rattachés afin d'accroître l'offre foncière d'origine publique destinée à des projets d'aménagement en vue principalement de la production de logements, notamment sociaux ; b) assurer la maîtrise d'ouvrage des projets immobiliers de l'administration centrale du ministère chargé de l'équipement, de l'urbanisme et des transports ou d'autres projets immobiliers à la demande de la direction générale du personnel et de l'administration ;
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Soutien et pilotage des politiques de l’équipement Programme n° 217 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 c) piloter la politique patrimoniale et immobilière du ministère chargé de l'équipement, de l'urbanisme et des transports.
 
@@ -7516,7 +7255,6 @@ c) piloter la politique patrimoniale et immobilière du ministère chargé de l'
 Cette action se compose de deux parties : Élaborer la politique informatique ministérielle nécessaire à la cohérence des systèmes d’information, définir et piloter la mise en oeuvre des infrastructures et services communs à l’ensemble du ministère Dans la logique de la LOLF, chaque responsable de programme a une autonomie dans le domaine de l’informatique et notamment dans le développement de son système d’information. Pour autant, il est indispensable qu’une politique commune soit élaborée et mise en œuvre pour favoriser un développement pertinent et efficient de ces systèmes. Il s’agit de promouvoir une approche commune, de définir les contours et les cibles et de mettre en place les structures de coordination et de pilotage, les outils et les méthodes adaptés. Cette première partie se décompose comme ci-après :
 
 <!-- p. 285 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 217 Soutien et pilotage des politiques de l’équipement 285 -->
 
 - Élaborer la politique ministérielle nécessaire à la cohérence des systèmes d’information. Le périmètre est le suivant :
 
@@ -7551,7 +7289,6 @@ Cette action se compose de deux parties : Élaborer la politique informatique mi
 - systèmes d'information juridique ;
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Soutien et pilotage des politiques de l’équipement Programme n° 217 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 - systèmes d'information moyens généraux et immobilier qui couvre les domaines de gestion des moyens logistiques des sites utilisés par l’administration centrale (gestion des systèmes de contrôle d’accès des agents, du courrier, des questionnaires parlementaires, etc) et de l’action foncière du ministère ;
 
@@ -7564,7 +7301,6 @@ Cette action se compose de deux parties : Élaborer la politique informatique mi
 Cette action comprend la formation initiale diplômante et professionnelle, le recrutement, les politiques sociales et d’action sociale, la politique de prévention et la gestion des ressources humaines. Elle concourt à la performance du ministère en produisant des actes de gestion en grand nombre, en fournissant la compétence nécessaire, par le recrutement et la formation, en mettant en œuvre les politiques de formation, d’action sociale, d’accompagnement social des agents, de prévention et de sécurité au sein du ministère et en y pilotant le dialogue social. Le pilotage des services et des personnels d’encadrement du ministère chargé de l’équipement constitue un volet important de la stratégie du ministère. Il permet en effet non seulement d’assurer une cohérence inter-programmes mais aussi d’assurer la meilleure adéquation de la ressource humaine aux objectifs fixés. Les finalités de l’action : Il s’agit d’assurer la gestion des ressources humaines du ministère sur l’ensemble de ses champs : budget de personnel, gestion des effectifs, affectation des agents, gestion des carrières, formation, gestion des filières, politiques sociales et action sociale, prévention des risques professionnels et dialogue social. Le Secrétariat général pilote en propre un certain nombre de volets de ces politiques : gestion des cadres dirigeants, tutelle ou pilotage de la formation initiale diplômante des écoles (École nationale des ponts et chaussées – ENPC – , École nationale des travaux publics de l’État – ENTPE – et École nationale des techniciens de l’équipement – ENTE –). La finalité de cette action ne s’inscrit pas uniquement dans le cadre de la gestion de la ressource humaine du seul programme « Soutien et pilotage des politiques de l’équipement » mais de l’ensemble du ministère. À ce titre, certaines actions seront réalisées pour le compte de l’ensemble des directions de programme. Partenaires de l’action : L’ensemble des directions de programme et des services déconcentrés, les écoles et les établissements publics du ministère, qui contribuent à la mise en œuvre opérationnelle au plus près du terrain des politiques de gestion des ressources humaines, le secrétaire général du ministère pour lui fournir les éléments de décision et de pilotage nécessaires, les partenaires sociaux du ministère, les autres ministères, en particulier le ministère de la Fonction Publique, y concourent. Les employeurs des élèves des écoles hors ministère sont également des partenaires de cette action. Politique réglementaire et financière : Il s’agit de mettre en œuvre le statut général de la fonction publique, les lois de finances et toutes les décisions ministérielles et interministérielles touchant à la gestion des ressources humaines, notamment la rémunération des agents et leur avancement. Présentation des activités détaillées au sein de l’action : La Direction générale du personnel et de l’administration assure la préparation et la mise en œuvre du schéma directeur de recrutement du ministère, la gestion des effectifs, en relation avec le Secrétaire général et les responsables de programmes, la gestion administrative des personnels, le pilotage du plan national de formation, des politiques sociales, de prévention et de santé. Cette action comprend l’ensemble des moyens destinés à la gestion prévisionnelle des emplois, des effectifs et des compétences (GPEEC), la gestion des actes de ressources humaines, la coordination des politiques sociales et des prestations d’actions sociales du ministère et des actions de formation.
 
 <!-- p. 287 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 217 Soutien et pilotage des politiques de l’équipement 287 -->
 
 ### ACTION n° 06 Action européenne et internationale
 
@@ -7603,7 +7339,6 @@ L’action 7 du programme « Soutien et pilotage des politiques de l’équipeme
 Action créée en miroir des programmes de la sphère Équipement auxquels le programme « Soutien et pilotage des politiques de l’équipement » contribue par l’apport de moyens humains. Cette action recouvre les personnels des services déconcentrés de l’équipement œuvrant pour les politiques du programme « Réseau routier national » et contribuant à la réalisation des actions de ce programme (agents principalement en Directions interdépartementales des routes, en Direction départementale de l’équipement, en Direction régionale de l’équipement, et dans le réseau technique), lesquelles couvrent :
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Soutien et pilotage des politiques de l’équipement Programme n° 217 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 - le développement des infrastructures routières (planification, programmation financière, maîtrise d’ouvrage et maîtrise d’œuvre des travaux) ;
 
@@ -7638,7 +7373,6 @@ Action créée en miroir des programmes de la sphère équipement auxquels le pr
 - l’inspection du travail des transports : contrôle en entreprise de la bonne application de la réglementation sociale et du travail dans le secteur des transports routiers (inspecteurs du travail et des transports positionnés en DDE).
 
 <!-- p. 289 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 217 Soutien et pilotage des politiques de l’équipement 289 -->
 
 ### ACTION n° 11 Personnels oeuvrant pour les politiques du programme "sécurité et affaires maritimes"
 
@@ -7671,7 +7405,6 @@ Action créée en miroir des programmes de la sphère Équipement auxquels le pr
 Les personnels de cette action effectuent une activité de recherche ou de pilotage de la recherche correspondant aux actions de politique du programme « Recherche dans le domaine des transports, de l’équipement et de l’habitat », à l’exception du domaine de l’aéronautique civile. Des « équipes recherche associés » (ERA) au sein des centres d’études techniques de l’équipement (CETE) interviennent dans les domaines techniques suivants : génie civil (domaine routier principalement), aménagement, urbanisme et ingénierie publique (notamment sur le plan urbanisme, construction et architecture) et transports.
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Soutien et pilotage des politiques de l’équipement Programme n° 217 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ### ACTION n° 15 Personnels relevant du programme "développement et amélioration de l’offre de logement" de la mission "ville et logement"
 
@@ -7686,7 +7419,6 @@ Action miroir créée pour accueillir les transferts en gestion des crédits de 
 Action miroir créée pour accueillir les transferts en gestion des crédits de personnel au profit du programme « Soutien et pilotage des politiques de l’équipement » venant d’autres ministères concernant des agents des corps de l’équipement.
 
 <!-- p. 291 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 217 Soutien et pilotage des politiques de l’équipement 291 -->
 
 Cette action recouvre les personnels relevant du programme « Transmission des savoirs et démocratisation  de la culture » de la mission  culture (administration centrale et personnels en écoles d’architecture). ACTION n° 20 Personnels relevant du programme "soutien de la politique de l’éducation nationale" de la mission "enseignement scolaire"
 
@@ -7699,7 +7431,6 @@ Action miroir créée pour accueillir les transferts en gestion des crédits de 
 Action miroir créée pour accueillir les personnels mis à disposition des collectivités dans les services transférés en application de la loi n° 2004-809 du 13 août 2004 relative aux libertés et responsabilités locales, avant effet de l'exercice par ces agents de leur droit d'option entre l'intégration dans la fonction publique territoriale et le détachement auprès de la collectivité.
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Soutien et pilotage des politiques de l’équipement Programme n° 217 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -7728,7 +7459,6 @@ Précisions méthodologiques : À organisation constante pour 2007, l’indicate
 Précisions méthodologiques Par rapport au stock de textes en cours, l’indicateur est égal à : [nombre de textes - dont le ministère est chef de file - transposés dans l’année] / [nombre de textes qui auraient dû être transposés avant l’année en cours et ne l’ont pas été + nombre de textes devant être transposés dans l’année en cours] avec, pour ces deux derniers cas, une prise en compte de la date de dépôt au bureau des assemblées pour les texte d’ordre législatif et au Conseil d’État pour les textes d’ordre réglementaire. Source des données : Tableaux internes du ministère chargé de l’équipement, Direction des affaires économiques et internationales (DAEI) et Direction des affaires juridiques (DAJIL), et tableaux du secrétariat général pour les Affaires européennes (SGAE).
 
 <!-- p. 293 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 217 Soutien et pilotage des politiques de l’équipement 293 -->
 
 ### OBJECTIF n°2 : Contribuer à une meilleure maîtrise des dépenses de fonctionnement des fonctions support (du point de vue du contribuable)
 
@@ -7759,7 +7489,6 @@ Précisions méthodologiques : Dans un contexte général de tension sur les pri
 Précisions méthodologiques : La décentralisation va induire un changement important de périmètre au ministère en 2007 ne rendant pas possible de fixer dès à présent une cible pour 2011. Les effets ne sont pas mesurables aujourd'hui car ils reposent largement sur les choix d’option que vont pouvoir faire les agents individuellement jusque fin 2008. Par ailleurs, les valeurs de 2005 et 2006 ont été produites à partir d’une assiette différente. Le ministère participe aux travaux entrepris  sur ce thème, au niveau interministériel, permettant d’appréhender un nouveau périmètre commun des ressources humaines concernées, pour les seuls gestionnaires de personnel (pour les activités : administrer/ payer ; pensions ; dialogue social ; former ; adapter les postes et les conditions de travail et d’emploi ; élaborer, piloter et contrôler la politique RH ). La valeur de l’indicateur a donc été reconstituée pour 2007 pour tenir compte de ces premières réflexions sur le cœur du métier de gestionnaires de personnel. Sources des données : Suivi et de l’organisation de la fonction de GRH dans le Schéma des Activités du Ministère,
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Soutien et pilotage des politiques de l’équipement Programme n° 217 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 <!-- tableau id=p294-t164 pages=294 -->
 - **Titre** : INDICATEUR 2.3 : Coût de la formation initiale d’un élève diplômé des écoles (ENTE, ENPC)
@@ -7785,7 +7514,6 @@ La mise en œuvre de la LOLF a modifié les responsabilités respectives du prog
 Précisions méthodologiques : L’indicateur, dont le socle initial correspond à la programmation budgétaire initiale (PBI) de décembre de l’année n-1, validée par le Secrétaire général, est tenu par la DGPA. Il doit permettre de mesurer le respect, à partir de ces arbitrages, du schéma d’emploi par programme. Il est calculé au moyen d’un ratio de la somme des écarts pondéré. Avec un outil de suivi des activités du ministère (SAM), la mesure de cohérence sera assurée, en ETPT, des effectifs de catégorie A, B et C qui auront été consacrés sur l’année à chaque programme de politique publique. L’écart à l’effectif prévu initialement par catégorie et programme sera mesuré et pondéré par le poids des ETPT de chaque programme et chaque catégorie. C’est la moyenne de ces écarts qui constituera  chaque indicateur. Ces écarts sont par ailleurs pondérés par des coûts moyens par catégorie A, B et C, pour constituer un écart en masse salariale par programme et un indicateur de synthèse moyen d’écart à la répartition initiale du titre II. Sources de données : Arbitrages initiaux ; éléments SAM et de ReHucit Masse Salariale-Emploi (MSE).
 
 <!-- p. 295 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 217 Soutien et pilotage des politiques de l’équipement 295 -->
 
 <!-- tableau id=p295-t143 pages=295 -->
 - **Titre** : INDICATEUR 3.2 : Ecart moyen en masse salariale
@@ -7819,12 +7547,10 @@ Les études de stratégie, de prospective et d’évaluation qui définissent ce
 Précisions méthodologiques Cet indicateur permet de mesurer la pertinence des éléments fournis aux pouvoirs publics et aux différents acteurs de la politique dans les domaines des transports, de la construction, des travaux publics, de l’habitat et de l’aménagement du territoire, les éléments stratégiques, prospectifs et statistiques leur permettant de fonder leurs décisions sur une base objective. Il s’agit des consultations des observations économiques et des données statistiques dans les domaines de compétence du Ministère, mesurées par la fréquentation des sites Internet concernés et le lectorat des publications. L’indicateur comporte deux sous-indicateurs : nombre de visites, respectivement, et nombre de documents téléchargés ou interrogations bases de données relatifs à la stratégie, la prospective, l’observation économique et les données statistiques sur les sites de l’administration centrale et des services déconcentrés, en fonction de la disponibilité des outils de suivi. La cible est exprimée en taux de croissance annuelle. Sources des données :
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Soutien et pilotage des politiques de l’équipement Programme n° 217 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 Secrétariat général, DAEI, Service économie, statistiques et prospective.
 
 <!-- p. 297 -->
-<!-- entete-page: PLF 2007 Soutien et pilotage des politiques de l’équipement JUSTIFICATION AU PREMIER EURO Programme n° 217 297 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -7858,7 +7584,6 @@ Secrétariat général, DAEI, Service économie, statistiques et prospective.
 <!-- /tableau -->
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Soutien et pilotage des politiques de l’équipement Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p298-t477 pages=298 -->
 - **Titre** : DÉPENSES DE PERSONNEL
@@ -7883,7 +7608,6 @@ Les agents employés dans les directions et services du ministère de l’équip
 - au sein de la « mission Transports »: « Réseau routier national », « Sécurité routière », « Transports terrestres et maritimes », « Sécurité et affaires maritimes », « Transports aériens » et « Soutien et pilotage des politiques de l’équipement » ;
 
 <!-- p. 299 -->
-<!-- entete-page: PLF 2007 Soutien et pilotage des politiques de l’équipement JUSTIFICATION AU PREMIER EURO Programme n° 217 299 -->
 
 - au sein de la mission « Politique des territoires »: « Aménagement, urbanisme et ingénierie publique » et « Tourisme ». Le programme « Soutien et pilotage des politiques de l’équipement » présente la particularité de regrouper 97% des effectifs rattachés. En effet, l’ensemble des effectifs affectés dans les services déconcentrés du ministère ont été rattachés à ce programme, à l’exception de ceux des programmes « Transports aériens » et « Tourisme ». Afin de suivre les effectifs œuvrant sur chacune des politiques publiques relevant de la compétence du ministre des transports, de l’équipement, du tourisme et de la mer, une action « miroir » du programme « Soutien et pilotage des politiques de l’équipement » pour chacun des programmes correspondants permet d’identifier la part des personnels concernés affectés en services déconcentrés. Par ailleurs, les actions 15 à 21 du programme « Soutien et pilotage des politiques de l’équipement » ont été créées en vue d’y reporter les dépenses de personnel des agents titulaires de corps relevant du ministère des transports, de l’équipement, du tourisme et de la mer dont les emplois et crédits sont inscrits sur des programmes ne relevant pas du ministre des transports, de l’équipement, du tourisme et de la mer. Enfin, une nouvelle action 22 intitulée « Personnels des services transférés aux collectivités territoriales » a été créée sur le programme « Soutien et pilotage des politiques de l’équipement ». Elle rassemble les effectifs mis à disposition des collectivités territoriales à la suite de la loi relative aux Libertés et aux Responsabilités Locales (Loi LRL.) du 13 août 2004. Leur identification dans une action miroir spécifique doit permettre un suivi approprié des mouvements de ces agents et des compensations financières à transférer aux collectivités territoriales. La gestion commune des effectifs de ces différents programmes permet de dégager des éléments de synthèse globaux significatifs en termes d’analyse et d’impact des mesures proposées. Pour 2007, la justification des emplois et crédits de personnel est présentée ci-dessous au niveau du ministère des transports, de l’équipement, du tourisme et de la mer sur le périmètre des 8 programmes susmentionnés.
 
@@ -7906,7 +7630,6 @@ Le plafond d’emplois ministériel est de 91 297 ETPT, dont 11 073 ETPT de cat�
 - 2 ETPT sont transférés depuis le ministère de l’écologie et du développement durable vers le programme « Soutien et pilotage des politiques de l’équipement ». L’âge moyen des agents du ministère est de 45 ans et 10 mois. Pour 2007, le coût moyen indiciaire et indemnitaire hors charges sociales d’un agent de catégorie A est de 46 833 € ; celui d’un agent de catégorie B s’élève à 29 700 € et celui d’un agent de catégorie C de 23 580 €.
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Soutien et pilotage des politiques de l’équipement Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ### HYPOTHÈSES DE SORTIES
 
@@ -7923,7 +7646,6 @@ Le plafond d’emplois ministériel est de 91 297 ETPT, dont 11 073 ETPT de cat�
 Le GVT positif est estimé à 1,33% des rémunérations principales de l’ensemble des agents du périmètre des 8 programmes y compris ceux mis à disposition des collectivités locales dans le cadre de la loi LRL, ce qui représente une progression de la masse salariale du ministère de 42,47 M€, cotisations et contributions sociales comprises, dont 40,52 M€ pour le programme 217. Le GVT négatif est estimé à -1,07% de l’assiette des rémunérations principales des agents du périmètre non transféré, ce qui représente une réduction de la masse salariale de 27,88 M€, cotisations et contributions sociales comprises, essentiellement imputée sur le programme 217.
 
 <!-- p. 301 -->
-<!-- entete-page: PLF 2007 Soutien et pilotage des politiques de l’équipement JUSTIFICATION AU PREMIER EURO Programme n° 217 301 -->
 
 2 –  Les congés de fin d’activité (CFA) 2006 était la dernière année où des agents pouvaient se trouver en situation de congé de fin d’activité. Pour 2007, l’économie ainsi réalisée par le ministère est de 5 M€.
 
@@ -7952,7 +7674,6 @@ Des mesures transversales pourront concerner :
 - la revalorisation de l’indemnité spécifique de service (ISS) pour environ 23 000 agents des corps techniques de catégorie A, B et C ;
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Soutien et pilotage des politiques de l’équipement Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 - la revalorisation de l’astreinte et de l’indemnité de sujétion horaire pour les corps de la filière exploitation (catégorie B : contrôleurs des travaux publics de l’Etat ; catégorie C : agents et chefs d’équipe d’exploitation). Toutes les autres mesures ont trait à des revalorisations des différents régimes indemnitaires de l’ensemble des corps représentés au ministère des transports, de l’équipement, du tourisme et de la mer.
 
@@ -7994,7 +7715,6 @@ Le ministère des transports, de l’équipement, du tourisme et de la mer conna
 <!-- /tableau -->
 
 <!-- p. 303 -->
-<!-- entete-page: PLF 2007 Soutien et pilotage des politiques de l’équipement JUSTIFICATION AU PREMIER EURO Programme n° 217 303 -->
 
 Le tableau ci-dessus retrace la répartition des ETPT au sein du programme 217. Le tableau ci-dessous retrace la synthèse sur le budget général des ETPT du ministère de l’équipement et leur répartition entre action des 8 programmes concernés et action « miroir » du programme 217.
 
@@ -8019,12 +7739,10 @@ Le tableau ci-dessus retrace la répartition des ETPT au sein du programme 217. 
 Les dépenses d’action sociale au profit de l’ensemble du personnel du ministère de l’équipement (hors Budget annexe « Contrôle et exploitation aériens ») sont inscrites sur ce programme. Le montant des crédits de titre 2 destinés à ces dépenses s’élève à 5 M€ d’AE et de CP. Les prestations d’action sociale relevant du titre 2 participent aux actions suivantes : 1) Action politique en faveur des enfants : Les dépenses prévues s’élèvent à 3,57 M€.
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Soutien et pilotage des politiques de l’équipement Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 Les besoins pour les prestations interministérielles (allocations aux enfants handicapés, subventions de vacances d’enfants) sont évalués à 2,15 M€. Les besoins pour la prestation de l’aide à la scolarité, dispositif propre au ministère des transports, de l’équipement, du tourisme et de la mer sont évalués à 1,42 M€. Sous réserve des dispositions propres à chaque prestation, le bénéfice de ces prestations suppose une participation du bénéficiaire à l’action engagée. Cette participation tient compte, sauf exception, de son revenu et, le cas échéant, de sa situation familiale. 2) Politique de service social : Les dépenses prévues en matière d’aides destinées aux agents en difficulté (aides matérielles, secours d’urgence, secours exceptionnels) s’élèvent à 1,42 M€.
 
 <!-- p. 305 -->
-<!-- entete-page: PLF 2007 Soutien et pilotage des politiques de l’équipement JUSTIFICATION AU PREMIER EURO Programme n° 217 305 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -8064,7 +7782,6 @@ Ces études comportent les volets suivants :
 À ce titre sont prévus, les moyens finançant les études liées à la transformation et à la modernisation du ministère et les actions d’accompagnement des services dans leur reconfiguration suite aux transferts liés à la décentralisation et à la réorganisation des services. Il s’agit, notamment de financer les audits organisationnels sur la mutualisation des fonctions supports du ministère au niveau régional ou les projets de service.
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Soutien et pilotage des politiques de l’équipement Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ### 3) Enquêtes statistiques dans le domaine des transports et de la construction (1 110 000 € en AE et 985 000 € en CP)
 
@@ -8093,7 +7810,6 @@ Le financement de ces applications souscrit aux objectifs suivants :
 - Assurer la mise en ligne des marchés publics à destination des entreprises du BTP et fournir aux services du ministère des outils facilitant la passation des marchés.
 
 <!-- p. 307 -->
-<!-- entete-page: PLF 2007 Soutien et pilotage des politiques de l’équipement JUSTIFICATION AU PREMIER EURO Programme n° 217 307 -->
 
 - Harmoniser les systèmes de gestion et de comptabilité des CETE. Cette action participe de l'amélioration du pilotage interne des CETE et du pilotage des CETE par leur tutelle centrale dans le cadre général de modernisation du ministère et de mise en œuvre de la LOLF.
 
@@ -8126,7 +7842,6 @@ Les crédits d’intervention de cette action ont vocation à favoriser les acti
 - les co-financements d‘études engagées par des collectivités territoriales ou des entreprises sélectionnées dans le cadre du Guichet unique des études transports (240 000 € en AE=CP)
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Soutien et pilotage des politiques de l’équipement Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 - les moyens correspondant aux subventions destinées aux Observatoires régionaux des transports (ORT) et aux Cellules économiques régionales de la construction (CERC). Ces structures partenariales conduisent des études économiques, des actions d’animation et de travaux statistiques. Le calibrage de la dotation attribuée à chaque structure est déterminé en tenant compte du poids du secteur (BTP ou transport) dans la région, du nombre et de la qualité des prestations d’études et des publications et de l’animation du secteur sur l’emploi et la formation. (480 000 € en AE=CP).
 
@@ -8164,7 +7879,6 @@ Crédits accidents de la circulation et assistance juridique aux agents (2,15 M�
 - aux intérêts de retard et frais de justice liés aux exécutions des jugements.
 
 <!-- p. 309 -->
-<!-- entete-page: PLF 2007 Soutien et pilotage des politiques de l’équipement JUSTIFICATION AU PREMIER EURO Programme n° 217 309 -->
 
 <!-- tableau id=p309-t151 pages=309 -->
 - **Titre** : ACTION n° 03 : Politique et programmation de l’immobilier et des moyens généraux
@@ -8202,7 +7916,6 @@ Les dépenses d’immobilier de l’administration centrale sont évaluées à 5
 - Maintenance immobilière : Les dépenses de maintenance immobilière, valorisées avec un ratio de 4€/m2 et relevant des obligations du proprié-taire s’élèvent à 7 000 000 €.
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Soutien et pilotage des politiques de l’équipement Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 - Loyers : La réorganisation des directions départementales et régionales a entraîné le regroupement des agents au siège et dans les antennes territoriales conservées (2 à 3 en moyenne par département) et s’est traduit par un besoin immédiat supplémentaire de surfaces de bureau sur les sites conservés. La poursuite de la réorganisation en 2007 va induire de nouvelles prises à bail dont le montant est estimé à 2 000 000 €. Parallèlement, la création des 11 directions interdépartementales des routes (DIR), mises en place de façon opérationnelle au 1er janvier 2007, génère de nouveaux besoins de locations s’élevant à 5 000 000 € en année pleine. C’est au total un besoin supplémentaire en location de 7 000 000 € par rapport à l’année 2006 qui est constaté. Le budget location pour 2007 s’élève à 24 000 000 €.
 
@@ -8227,7 +7940,6 @@ Les dépenses d’investissement de l’administration centrale pour 2007 sont �
 - projets immobiliers de l’administration centrale dont le projet de regroupement sur un site unique à la Défense, soit un besoin en AE de 0,99 M€, - études de valorisation foncière, soit un besoin en AE de 0,35 M€.
 
 <!-- p. 311 -->
-<!-- entete-page: PLF 2007 Soutien et pilotage des politiques de l’équipement JUSTIFICATION AU PREMIER EURO Programme n° 217 311 -->
 
 \3. Autres dépenses d’investissement de l’administration centrale : L'inscription de 0,61M€ sur le titre 5 pour le fonctionnement de l'administration centrale correspond à des dépenses pour immobilisations corporelles de l'Etat, se décomposant ainsi :
 
@@ -8270,7 +7982,6 @@ Ces crédits sont utilisés pour couvrir deux grands domaines de dépenses : l�
 Chaque responsable de programme a une autonomie dans le domaine de l’informatique et notamment dans le développement de son système d’information. Pour autant, il est indispensable qu’une politique commune soit élaborée et mise en œuvre pour favoriser un développement pertinent et efficient de ces systèmes. Il s’agit de promouvoir une approche commune, de définir les contours et les cibles et de mettre en place les structures de coordination et de pilotage, les outils et les méthodes adaptés, les infrastructures, service communs, et de gérer l’informatique bureautique de l’administration centrale. Le périmètre du domaine infrastructure et réseaux couvre trois sous-actions : I-1 Élaborer la politique ministérielle nécessaire à la cohérence des systèmes d’information (0,7 M€ en AE = CP)
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Soutien et pilotage des politiques de l’équipement Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 Cette sous action recouvre le périmètre suivant :
 
@@ -8289,7 +8000,6 @@ Cette sous action recouvre le périmètre suivant :
 - développement, adaptation, maintenance exploitation du réseau informatique de l’Administration centrale et du centre serveur, - achat et entretien des postes de travail informatiques des agents de l’administration centrale et achat des consommables et petites fournitures informatiques associées, - définition et gestion des services de téléphonie de l’administration centrale fixes et mobiles (infogérance, abonnements et consommations), - assistance technique aux utilisateurs (notamment en 1er niveau pour les services à effectifs réduits). Les charges relevant du fonctionnement informatique courant des administrations centrales ayant fait l’objet en 2006 d’un effort important d’économie, le budget sur ces postes sera reconduit.
 
 <!-- p. 313 -->
-<!-- entete-page: PLF 2007 Soutien et pilotage des politiques de l’équipement JUSTIFICATION AU PREMIER EURO Programme n° 217 313 -->
 
 ### II - Systèmes d’informations métiers de la DGPA : 4,681 M€ en AE et 4,904 M€ en CP
 
@@ -8333,7 +8043,6 @@ Pour le système d’information budgétaire et comptable, les crédits ouverts 
 - des prestations de maintenance ou d'assistance utilisateurs pour les outils des systèmes d’information actuels du domaine, - de nouveaux projets ou des projets en cours : REHUCIT (pour son volet GP qui doit remplacer les applications existantes du SI-RH et pour sa version 3 qui intégrera des domaines fonctionnels nouveaux), et refonte de certains systèmes d'information pour tenir compte de l’arrivée de REHUCIT (interfaçage avec REHUCIT et partage des fonctionnalités).
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Soutien et pilotage des politiques de l’équipement Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 Pour le système d’information documentation et archives, les crédits ouverts couvriront :
 
@@ -8371,7 +8080,6 @@ Les dépenses de personnel inscrites à l’action 5 visent trois types de dépe
 - pour les accidents de service des fonctionnaires, les dépenses 2007 sont estimées à 3,20 M€.
 
 <!-- p. 315 -->
-<!-- entete-page: PLF 2007 Soutien et pilotage des politiques de l’équipement JUSTIFICATION AU PREMIER EURO Programme n° 217 315 -->
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -8401,7 +8109,6 @@ Le ministère conçoit et pilote la politique d’action sociale pour les agents
 - politique du logement en faveur des agents : ces dépenses imputées sur le titre 3 concernent le paiement aux bailleurs sociaux de loyers d’inoccupation pour des logements réservés mais temporairement inoccupés. Il s’agit d’une obligation faite à l’État s’il souhaite conserver le bénéfice de ces logements. Les besoins exprimés s’élèvent à 472 867 €.
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Soutien et pilotage des politiques de l’équipement Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 Par ailleurs, des opérations de réservation de logements sont financées par le ministère, auprès de sociétés HLM. Les autorisations d’engagement vont permettre de poursuivre la politique menée par notre ministère dans le cadre de la réservation de logements afin de répondre aux besoins prioritaires. Le montant des crédits nécessaires au lancement de nouvelles opérations notamment en région Ile-de-France où la situation de l’immobilier se trouve dans une situation tendue s’élève à 600 000 € en AE et à 700 000 €  en CP.
 
@@ -8428,7 +8135,6 @@ Les crédits (8,96 M€ en AE = CP) correspondent :
 - à la mise en œuvre des actions de formation professionnelle par les CIFP et le CFP de Brest pour les métiers relevant du programme : dépenses pédagogiques, prestataires externes, indemnisation des stagiaires (frais de déplacement, repas…), locations de salles, prise en charge des frais de déplacement des formateurs internes…, pour un montant global s’élevant à 3 732 000 € :
 
 <!-- p. 317 -->
-<!-- entete-page: PLF 2007 Soutien et pilotage des politiques de l’équipement JUSTIFICATION AU PREMIER EURO Programme n° 217 317 -->
 
 * formations post-recrutement : 1 602 000 €, * formations prise de poste : 390 000 €, * formations de perfectionnement : 1 340 000 €, * formations régionales ou interrégionales : 400 000 € ;
 
@@ -8449,7 +8155,6 @@ Les crédits (8,96 M€ en AE = CP) correspondent :
 - le financement de bilans professionnels et de conseils en orientation de carrière : En 2007, est poursuivi l’accompagnement des agents les plus impactés par les profondes mutations du ministère, par le biais notamment du financement de bilans professionnels et de conseils en orientation de carrière.
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Soutien et pilotage des politiques de l’équipement Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 - le développement durable : Le ministère maintiendra son effort de prise en compte des principes de développement durable dans le cadre de la mise en œuvre des formations initiales et professionnelles.
 
@@ -8488,7 +8193,6 @@ Une dotation de 237 000 € est prévue pour l’acquisition et le renouvellemen
 <!-- /tableau -->
 
 <!-- p. 319 -->
-<!-- entete-page: PLF 2007 Soutien et pilotage des politiques de l’équipement JUSTIFICATION AU PREMIER EURO Programme n° 217 319 -->
 
 ### MOYENS DES ÉCOLES
 
@@ -8524,7 +8228,6 @@ Les dépenses de fonctionnement de l’action européenne et internationale s’
 - des frais de traduction de divers supports de communication (guides "déplacements urbains" et "développement urbain", sites internet, discours, plaquettes …) à hauteur de 312 000€ - des frais de déplacements à l’étranger des personnels du Secrétariat général (320 000€)
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Soutien et pilotage des politiques de l’équipement Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p320-t141 pages=320 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -8563,7 +8266,6 @@ L’action « Personnels œuvrant pour les politiques du programme ‘Soutien et
 Les effectifs des services déconcentrés regroupent principalement les agents de la fonction « secrétariat général » des Directions régionales et départementales de l’équipement et des Directions de l’équipement, des Centres d’études techniques de l’équipement (CETE, y compris leurs divisions informatiques), des Services maritimes et de la navigation (SMN), ainsi que les personnels des Centres Interrégionaux de formation professionnelle (CIFP), la partie soutien du centre d’études sur les réseaux, les transports, l’urbanisme et les constructions publiques (CERTU), et les personnels du Centre d’évaluation, de documentation et d’innovation pédagogiques (CEDIP). Ils regroupent également les effectifs des cellules statistiques régionales et des observatoires régionaux des transports et une partie des personnels des missions d’inspection générale territoriale.
 
 <!-- p. 321 -->
-<!-- entete-page: PLF 2007 Soutien et pilotage des politiques de l’équipement JUSTIFICATION AU PREMIER EURO Programme n° 217 321 -->
 
 Les effectifs de l’Administration Centrale regroupent principalement les personnels suivants : -les effectifs de la direction générale du Personnel et de l’Administration (DGPA), de l’agence comptable du compte de commerce, du contrôleur financier central, du pôle médico-social et de la délégation à l’Action Foncière (DAF), - les effectifs du secrétariat général du ministère, y compris les agents mis à disposition par l’INSEE, - les effectifs des cabinets ministériels, - les personnels et enseignants des écoles du ministère, - les effectifs du Conseil Général des Ponts et Chaussées, - les effectifs du Service de Défense et de Sécurité, - les permanents syndicaux, - des personnels de la Direction de l’Établissement National des Invalides de la Marine, - les effectifs du ministère œuvrant au sein du Service d’infrastructure de la Défense (SID) et d’autres agents mis à disposition d’administrations, organismes ou associations extérieures au ministère, - les personnels mis à disposition au sein d’organisations internationales ou dans le cadre de projets de coopération. ACTION n° 08 : Personnels oeuvrant pour les politiques du programme "réseau routier national"
 
@@ -8585,7 +8287,6 @@ Les moyens humains des services déconcentrés et du réseau technique de l’é
 L’activité liée au développement du réseau routier national porte sur le réseau non concédé (réalisation des aménagements de capacité du réseau existant sous forme d’aménagements sur place, de sections nouvelles en tracé neuf ou de contournements d’agglomération).
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Soutien et pilotage des politiques de l’équipement Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 Dans le cadre de cette politique de développement, les trois types d’investissement ci-dessous peuvent être identifiés :
 
@@ -8612,7 +8313,6 @@ Il s’agit des investissements dont le but final n’est pas une augmentation d
 L’entretien et l’exploitation du réseau non concédé se décomposent  en quatre types d’activité. L’exploitation de proximité, l’entretien courant, l’entretien préventif et la viabilité hivernale : Il s’agit des activités d’entretien et d’exploitation visant à maintenir le réseau routier à un niveau de sécurité, de viabilité et de conservation fixé en fonction du type de voie et de sa situation en zones urbaines ou interurbaines (niveaux de services différenciés). Ces actions recouvrent, d’une part, le premier niveau d’exploitation (veille qualifiée, patrouillage, interventions sur événements), les opérations de petit entretien et d’entretien préventif des chaussées, des équipements, des dépendances et des ouvrages d’art et, d’autre part, le service hivernal. L’exploitation et l’entretien du réseau non concédé s’appuient sur des doctrines et des politiques élaborées au niveau national. L’entretien préventif a pour objet de conserver aux chaussées préalablement renforcées leurs qualités, notamment leur maintien hors gel, par des interventions régulières (tapis d’enrobés notamment), et à réduire les nuisances (assainissement, bruit…). Il préserve le patrimoine et évite des grosses réparations ultérieures plus coûteuses. Ces activités comprennent également l’entretien curatif du réseau non renforcé. La réhabilitation, les renforcements ainsi que la remise en état du réseau consécutivement à des dégâts exceptionnels : Ces activités ont pour finalité la remise en état du patrimoine constitué par les chaussées et les ouvrages d’art (ponts, murs et tunnels), les équipements et les dépendances.
 
 <!-- p. 323 -->
-<!-- entete-page: PLF 2007 Soutien et pilotage des politiques de l’équipement JUSTIFICATION AU PREMIER EURO Programme n° 217 323 -->
 
 Il s’agit de requalifier le patrimoine présentant de graves défauts structurels ou des non-conformités aux exigences de sécurité (mise en sécurité des tunnels, notamment ceux de l’Ile-de-France…) ou à l’évolution des usages et d’éviter des altérations irréversibles et des restrictions de circulation (barrières de dégel notamment, fermetures d’ouvrages). Cette action comprend également la remise en état du réseau endommagé à la suite d’un événement de nature catastrophique. La gestion de crise et la sécurité civile : Ces activités visent :
 
@@ -8633,7 +8333,6 @@ Il s’agit des activités techniques du SETRA (Service d’études techniques d
 - piloter la politique de veille technologique et d’innovation :
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Soutien et pilotage des politiques de l’équipement Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 Cette politique recouvre les activités suivantes : la valorisation des travaux de recherche, l’évaluation des nouvelles techniques, le lancement de démarches incitatives en liaison avec les milieux professionnels afin de favoriser le développement, l’évaluation et la diffusion de processus ou de produits innovants.
 
@@ -8661,7 +8360,6 @@ Remarque importante : Les transferts de routes nationales aux départements pré
 <!-- /tableau -->
 
 <!-- p. 325 -->
-<!-- entete-page: PLF 2007 Soutien et pilotage des politiques de l’équipement JUSTIFICATION AU PREMIER EURO Programme n° 217 325 -->
 
 ### VENTILATION DES EFFECTIFS
 
@@ -8682,7 +8380,6 @@ Le programme « Sécurité routière » s’inscrit dans les priorités du minis
 - développer l’éducation routière avant la formation du conducteur et après le permis par la préparation et la participation à des actions de formation et d’information. 4. Gestion du trafic et information des usagers : Cette dernière action regroupe 25% des ETP. Elle comprend l’élaboration de plans de gestion de crises ou de plans intempérie, l’ingénierie de l’activité de gestion du trafic et de l’information des usagers, par la maîtrise d’ouvrage locale et la maîtrise d’œuvre des systèmes d’exploitation, ainsi que la définition et la mise en œuvre de la politique de gestion de trafic et d’information routière sur le réseau routier national. La justification des crédits relatifs aux personnels d'administration centrale agissant dans le domaine de la sécurité routière est consultable à l'action 1 « Observation, prospective, réglementation et soutien au programme » du programme 207 « Sécurité routière ».
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Soutien et pilotage des politiques de l’équipement Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p326-t147 pages=326 -->
 - **Titre** : ACTION n° 10 : Personnels oeuvrant pour les politiques du programme "transports terrestres et maritimes"
@@ -8712,7 +8409,6 @@ L’action  « Personnels œuvrant pour les politiques du programme Transports t
 - l’exploitation, la maintenance, la modernisation et le développement du réseau fluvial confié à l’opérateur VNF ainsi que du réseau décentralisable ;
 
 <!-- p. 327 -->
-<!-- entete-page: PLF 2007 Soutien et pilotage des politiques de l’équipement JUSTIFICATION AU PREMIER EURO Programme n° 217 327 -->
 
 - l’entretien des ports qui relèvent de l’État (DOM) se traduisant par des opérations de dragage des accès et d’entretien des ouvrages portuaires ;
 
@@ -8740,7 +8436,6 @@ L’action « Personnels œuvrant pour le programme Sécurité et affaires marit
 - les services en charge de la signalisation maritime qui entretiennent les établissements de signalisation maritime afin d’assurer la sécurité de la navigation.
 
 <!-- p. 328 -->
-<!-- entete-page: 328 Soutien et pilotage des politiques de l’équipement Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 Dans le cadre du programme triennal de modernisation et d’extension du périmètre des CROSS, la Direction des Affaires maritimes prévoit en 2007 la création de CROSS de plein exercice en Polynésie Française et  en Nouvelle Calédonie. -> Gens de mer et enseignement maritime (31 % des ETPT) : Le programme « Sécurité et affaires maritimes » a en charge l’animation du réseau d’enseignement maritime qui comprend les lycées professionnels maritimes et les écoles nationales de la marine marchande. Par ailleurs, les services des affaires maritimes ont en charge :
 
@@ -8761,7 +8456,6 @@ Dans le cadre du programme triennal de modernisation et d’extension du périm�
 - de participer à la protection de l’environnement marin à travers la préparation et la mise en œuvre des plans POLMAR terre. -> Soutien au programme (8% des ETPT) Il s’agit des activités support du programme (fonctions juridiques, budgétaires, comptables, gestion des ressources humaines) et des fonctions d’encadrement qui sont transverses à l’ensemble des activités des services. La justification des crédits relatifs aux personnels d'administration centrale agissant dans les domaines de la sécurité et des affaires maritimes est consultable à l'action 5 « Soutien au programme » du programme 205 « Sécurité et affaires maritimes ».
 
 <!-- p. 329 -->
-<!-- entete-page: PLF 2007 Soutien et pilotage des politiques de l’équipement JUSTIFICATION AU PREMIER EURO Programme n° 217 329 -->
 
 <!-- tableau id=p329-t172 pages=329 -->
 - **Titre** : ACTION n° 13 : Personnels oeuvrant pour les politiques du programme "aménagement, urbanisme et ingéniérie publique"
@@ -8793,7 +8487,6 @@ Cet appui technique s’exerce principalement au profit du ministère chargé de
 - réglementation des usages de l’eau et de leurs impacts sur les milieux aquatiques, - gestion du domaine public fluvial navigable ou non navigable, - prévision des inondations, - prévention des risques naturels et technologiques (élaboration et mise en œuvre des plans de prévention), - traitement des déchets (élaboration et mise en œuvre des plans de traitement). Environ 4% des ETPT seront consacrés à ces activités.
 
 <!-- p. 330 -->
-<!-- entete-page: 330 Soutien et pilotage des politiques de l’équipement Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 Par ailleurs, les services de l’équipement assistent un certain nombre de ministères et leurs établissements publics dans la réalisation de leurs projets immobiliers, sous forme de conduite d’opération ou d’assistance technique. Ils assurent, au profit du ministère de la Défense, des missions d’appui concernant le domaine et les installations aéronautiques des bases aériennes militaires. Enfin, les DDE des départements d’outre-mer sont chargées d’y mettre en œuvre, pour le compte du ministère de l’outre-mer, la politique du logement. Environ 10 % des ETPT seront consacrés à ces activités. La justification des crédits relatifs aux personnels d’administration centrale agissant dans les domaines de l’aménagement, l’urbanisme et l’ingénierie publique est consultable à l’action 6 « Soutien au programme » du programme 113 « Aménagement, urbanisme et ingénierie publique » de la mission interministérielle « Politiques des territoires ». ACTION n° 14 : Personnels oeuvrant pour les politiques du programme "recherche dans les domaines des transports, de l’équipement et de l’habitat"
 
@@ -8820,7 +8513,6 @@ Les personnels chargés de la recherche, en dehors des personnels affectés à l
 Cette action n’est pas dotée en PLF mais est dotée en gestion par transfert .
 
 <!-- p. 331 -->
-<!-- entete-page: PLF 2007 Soutien et pilotage des politiques de l’équipement JUSTIFICATION AU PREMIER EURO Programme n° 217 331 -->
 
 <!-- tableau id=p331-t163 pages=331 -->
 - **Titre** : ACTION n° 16 : Personnels relevant du programme "Conduite et pilotage des politiques environnementales et développement durable" de la mission "écologie et développement durable"
@@ -8865,7 +8557,6 @@ Cette action n’est pas dotée en PLF mais elle est dotée en gestion par trans
 <!-- /tableau -->
 
 <!-- p. 332 -->
-<!-- entete-page: 332 Soutien et pilotage des politiques de l’équipement Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ### VENTILATION DES EFFECTIFS
 
@@ -8905,7 +8596,6 @@ Cette action n’est pas dotée en PLF mais elle est dotée en gestion par trans
 L’action « Personnels des services transférés aux collectivités territoriales » du programme « Soutien et pilotage des politiques de l’équipement » a été créée pour regrouper les agents mis à disposition des collectivités territoriales à la suite des transferts de services prévus par la loi relative aux libertés et aux responsabilités locales du 13 août 2004. Elle regroupe 27 805 ETPT travaillant dans les services déconcentrés du ministère.
 
 <!-- p. 333 -->
-<!-- entete-page: PLF 2007 Soutien et pilotage des politiques de l’équipement JUSTIFICATION AU PREMIER EURO Programme n° 217 333 -->
 
 Ces 27 805 ETPT se répartissent ainsi :
 
@@ -8928,7 +8618,6 @@ Le programme « Soutien et pilotage des politiques de l’équipement » est né
 - Investissement immobilier à hauteur de 13 M€, - Logement des fonctionnaires à hauteur de 1 M€.
 
 <!-- p. 334 -->
-<!-- entete-page: 334 Soutien et pilotage des politiques de l’équipement Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 Le tableau ci-dessous présentent une synthèse comportant les crédits LFI 2006 du programme « Stratégie en matière d’équipement » qui n’existe plus en 2007, en plus des seuls crédits de « Conduite et Pilotage des Politiques d’Equipement ».
 
@@ -8939,7 +8628,6 @@ Le tableau ci-dessous présentent une synthèse comportant les crédits LFI 2006
 <!-- /tableau -->
 
 <!-- p. 335 -->
-<!-- entete-page: PLF 2007 Soutien et pilotage des politiques de l’équipement OPÉRATEURS Programme n° 217 335 -->
 
 # OPÉRATEURS
 
@@ -8964,7 +8652,6 @@ Le tableau ci-dessous présentent une synthèse comportant les crédits LFI 2006
 <!-- /tableau -->
 
 <!-- p. 336 -->
-<!-- entete-page: 336 Soutien et pilotage des politiques de l’équipement Programme n° 217 OPÉRATEURS PLF 2007 -->
 
 ### PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -8987,7 +8674,6 @@ L’École nationale des ponts et chaussées (ENPC) est un établissement public
 - la volonté de promouvoir une double compétence scientifique et managériale pour les ingénieurs que forme l’ENPC, - la volonté de mieux valoriser les formations « post-grade » en particulier le doctorat - enfin, le besoin de réaffirmer l’ancrage de l’école dans sa tradition historique tout en prenant en compte l’élargissement depuis une vingtaine d’années des débouchés de ses anciens élèves. Une réforme des trois années d’enseignement a été mise en place en 2000 et 2001 : le cursus de première année entièrement refondu comprend désormais, au-delà des disciplines traditionnelles de l’École, des formations en environnement et en sciences humaines. En 2ème et 3ème années, les étudiants ont le choix entre 6 départements d’enseignement : « génie civil et construction », « ville-environnement-transport », « génie mécanique et matériaux », « management industriel », « ingénierie mathématiques et informatique » et « sciences humaines-économie-gestion-finance ». En 5 ans (2001-2005), les effectifs des diplômés sont passés de 185 à 275. Cette croissance est en partie due à l’augmentation du nombre d’élèves étrangers, dont le recrutement s’appuie pour l’essentiel sur 20 accords de double diplôme, leviers du développement à l’international et de la reconnaissance à l’étranger du diplôme d’ingénieur de l’ENPC. Ces accords ont été conclus avec de grandes universités étrangères en Europe mais aussi en Asie et en Amérique du Sud. Dans le cadre d’un processus de rapprochement avec l’ENSTA (École nationale supérieure des techniques avancées), à la rentrée scolaire 2005, l’ENPC et l’ENSTA ont harmonisé le cursus et les cours de 1ère année pour permettre aux élèves des deux écoles d’accéder avec plus de souplesse à l’ensemble du cycle master de la formation d’ingénieur proposé par les deux écoles. En 2002-2003, la formation d'ingénieur de l'ENPC a été impactée par la fusion des corps d'ingénieurs du ministère de l'équipement recrutant à la sortie de l'École polytechnique. De nouveaux enseignements couvrant les domaines de l'aviation civile, de l'information géographique et de la météorologie ont été introduits dans l'enseignement en partenariat avec l'école nationale de l'aviation civile (ENAC), l'école nationale des sciences géographiques (ENSG) et l'école nationale de la météorologie (ENM).
 
 <!-- p. 337 -->
-<!-- entete-page: PLF 2007 Soutien et pilotage des politiques de l’équipement OPÉRATEURS Programme n° 217 337 -->
 
 L’alternance est un élément essentiel de la formation à l’ENPC. De nombreux stages sont proposés aux élèves, à diverses étapes de la scolarité. Le stage long d’un an situé entre les 2ème et 3ème année, qui permet aux élèves, compte tenu de sa durée, d’être en situation réelle d’ingénieur débutant, est choisi par 80% des élèves d’une promotion. L’ENPC dispose de 12 laboratoires et centres d’enseignement et de recherche, pour la plupart communs ou associés à d'autres organismes d'enseignement supérieur et de recherche (École des Mines de Paris, École polytechnique, Laboratoire central des ponts et chaussées, Institut national de recherche en informatique et en automatique, École nationale du génie rural, des eaux et des forêts, Université de Marne-la-Vallée, Université Paris XII, Institut national de recherche sur les transports et leur sécurité), dont les thèmes sont très diversifiés : mécanique des sols, mathématiques, informatique et calcul scientifique, analyse des matériaux, eau et environnement, analyse socio-économique, techniques, territoires et société, mécanique des solides. Quatre de ces unités de recherche sont associées au CNRS. L’ENPC travaille quotidiennement avec le réseau scientifique et technique du ministère des transports, de l’équipement, du tourisme et de la mer, au sein duquel les échanges sont très nombreux. Il faut enfin souligner l’implication active de l’ENPC au sein du réseau des grandes écoles d’ingénieurs parisiennes ParisTech ainsi que dans le Polytechnicum de Marne-la-Vallée, groupement d’intérêt public réunissant les établissements d’enseignement et de recherche présents sur la Cité Descartes. Les coopérations sont multiples et étroites avec l’Université de Marne-la-Vallée, notamment, mais non exclusivement, dans le domaine de la recherche. Ainsi, les 4 écoles doctorales créées sur le site l’ont été conjointement, l’ENPC étant établissement pilote sur l’une d’elles (ville et environnement). Un cycle conjoint de formation ingénieur-architecte a également été mis en place avec l’école d’architecture de la cille et des territoires de Marne-la-Vallée. L’ENPC est membre de la conférence des grandes écoles (CGE). L’ENPC est rattachée à l’action 5 du programme « Politique des Ressources humaines et de la formation ». Le ministère des transports, de l’équipement, du tourisme et de la mer assure au travers de son secrétariat général la tutelle sur l’établissement. Le ministre chargé de l’équipement exerce, pour ce grand établissement, les attributions normalement dévolues au ministre chargé de l’enseignement supérieur ou au recteur d’académie. Un contrat d’objectifs (2007–2010) est en cours de contractualisation. Il est destiné à renforcer l’excellence de l’école. Il est structuré autour de quatre axes, qui correspondent aux attentes de l’Etat :
 
@@ -9004,7 +8690,6 @@ L’ENPC est un EPSCP qualifié d’opérateur de l’État ; dans ce cadre, ell
 - du fonctionnement et de l’investissement : Un montant de 6,9 millions d’euros est consacré au fonctionnement de l’école dans ses actions supports (système d’information et télécommunications, documentation, communication, organisation pédagogique, gestion des ressources humaines, soutien logistique, gestion administrative et sociale des élèves et l’entretien des bâtiments de Paris et de Marne-la-Vallée) ; à cela, il faut rajouter l’effort spécifique de l’Etat pour les activités de recherche envisagées dans le contrat d’objectifs à quatre ans qui s’élève pour 2007 à 300 000 €. Par ailleurs, dans le cadre de la réhabilitation des locaux de l’école – 26-28, rue des Saints-Pères, un programme pluriannuel 2004-2007 de travaux d’urgence a été ouvert par le ministère dès 2004 (LFR 2003). Pour la quatrième phase des travaux, le montant s’élève à 1 600 000€ correspondant à la rénovation des façades et du pavage de la cour d’honneur et à la mise aux normes du niveau électrique primaire.
 
 <!-- p. 338 -->
-<!-- entete-page: 338 Soutien et pilotage des politiques de l’équipement Programme n° 217 OPÉRATEURS PLF 2007 -->
 
 - de la masse salariale : La subvention prend en compte la masse salariale du personnel du ministère des transports, de l’équipement, du tourisme et de la mer en poste à l’ENPC et rémunéré par celle-ci, à hauteur de 20 520 585 €.
 
@@ -9050,7 +8735,6 @@ L’ENPC est un EPSCP qualifié d’opérateur de l’État ; dans ce cadre, ell
 Les emplois rémunérés par le programme se répartissent (en ETPT) entre 359 personnels permanents (encadrement, fonctions pédagogiques), 78 ingénieurs-élèves des ponts et chaussées et 11 architectes et urbanistes de l’Etat élèves soit au total 448 ETPT, rémunérés sur la subvention. En outre, l’ENPC emploie (en ETPT) 72 personnes sur ses ressources propres pour un montant de masse salariale de 3 M€ en 2006. L’augmentation des emplois rémunérés sur ressources propres provient d’une part d’une poursuite des transformations de bourses de thèses en salaires et, d’autre part, d’un plus fort dynamisme des contrats de recherche confiés aux laboratoires de l’école. S’y ajoutent 50 emplois (ingénieurs-élèves de 3ème année), rémunérés directement par le ministère.
 
 <!-- p. 339 -->
-<!-- entete-page: PLF 2007 Soutien et pilotage des politiques de l’équipement ANALYSE DES COÛTS Programme n° 217 339 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -9157,7 +8841,6 @@ Personnels des services transférés aux collectivités locales
 - Les actions du type « Personnels relevant d’un autre programme » ne sont pas dotées de crédits en PLF (v. infra Observations).
 
 <!-- p. 340 -->
-<!-- entete-page: 340 Soutien et pilotage des politiques de l’équipement Programme n° 217 ANALYSE DES COÛTS PLF 2007 -->
 
 2- Vers des programmes relevant du ministère dans d’autres missions.
 
@@ -9382,7 +9065,6 @@ PÊCHE ET DÉVELOPPEMENT RURAL
 ## BIODIVERSITÉ
 
 <!-- p. 341 -->
-<!-- entete-page: PLF 2007 Soutien et pilotage des politiques de l’équipement ANALYSE DES COÛTS Programme n° 217 341 -->
 
 <!-- tableau id=p341-t171 pages=341-342 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -9415,7 +9097,6 @@ PÊCHE ET DÉVELOPPEMENT RURAL
 <!-- /tableau -->
 
 <!-- p. 342 -->
-<!-- entete-page: 342 Soutien et pilotage des politiques de l’équipement Programme n° 217 ANALYSE DES COÛTS PLF 2007 -->
 
 <!-- tableau id=p342-t230 pages=342 -->
 | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence +2 879 827 436 vers (+) ou en provenance (-) d’autres programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence +2 879 827 436 vers (+) ou en provenance (-) d’autres programmes |
@@ -9449,7 +9130,6 @@ PÊCHE ET DÉVELOPPEMENT RURAL
 Le programme « Soutien et pilotage des politiques de l’équipement », né de la fusion des programmes « Conduite et pilotage des politiques d’équipement » et « Stratégie en matière d’équipement », est le programme de soutien des programmes relevant du ministère des transports, de l’équipement, du tourisme et de la mer (MTETM) dans les missions « Transports », « Politiques des territoires » « Recherche et enseignement supérieur » et « Régimes sociaux et de retraite ». Le MTETM intervient par ailleurs en appui d’autres ministères. Il s’agit notamment des programmes de la mission « Ville et logement », du programme « Gestion durable de l’agriculture, de la pêche et du développement rural» de la mission « Agriculture, pêche, forêts et affaires rurales » et des programmes « Prévention des risques et lutte contre les pollutions » et « Gestion des milieux et biodiversité » de la mission « Ecologie et développement durable », pour lesquels cet appui donne lieu à déversement en analyse des coûts. Pour d’autres, l’impact est marginal et n’est pas retraduit en analyse des coûts. Le programme « Soutien et pilotage des politiques de l’équipement » se structure en quatre parties qui donnent lieu à des traitements différents pour l’analyse des coûts.
 
 <!-- p. 343 -->
-<!-- entete-page: PLF 2007 Soutien et pilotage des politiques de l’équipement ANALYSE DES COÛTS Programme n° 217 343 -->
 
 ### 1. Les actions couvrant les crédits de soutien et de pilotage venant en appui de l’ensemble des politiques menées par le MTETM
 
@@ -9472,7 +9152,6 @@ Ces dépenses indivises sont structurées de manière thématique :
 - en services déconcentrés, il s’agit des fonctions de soutien tels que les secrétariats généraux des services déconcentrés et les Centres interrégionaux de formation professionnelle (CIFP). Les fonctions de soutien des services déconcentrés de l’aviation civile et du tourisme sont directement inscrites sur les programmes et celles des Directions interdépartementales des routes qui font partie des personnels relevant du programme « Réseau routier national ». 2. Les actions comportant les crédits de personnel de tous les agents des services déconcentrés du ministère, structurées en « miroir » des programmes de politiques sectorielles auxquels ces personnels sont affectés Ces actions sont identifiées par le libellé « Personnels oeuvrant pour les politiques du programme … ». L’approche consistant à afficher la masse salariale et les ETPT correspondants sur le programme « Soutien et pilotage des politiques de l’équipement » pour chaque programme de politique sectorielle a été retenue pour faciliter la mise en œuvre de la décentralisation et les réorganisations territoriales du MTETM sans perdre en lisibilité. La gestion des personnels sur un seul programme apporte, pendant la période des réformes et restructuration des services liée à la décentralisation, une capacité de mise en œuvre financière en adéquation avec l’ensemble des processus administratifs.
 
 <!-- p. 344 -->
-<!-- entete-page: 344 Soutien et pilotage des politiques de l’équipement Programme n° 217 ANALYSE DES COÛTS PLF 2007 -->
 
 Pour les activités « Transports aériens » et « Tourisme », dont les périmètres après décentralisation sont déterminés, les effectifs sont imputés directement sur le programme. Les personnels de l’administration centrale du MTETM sont inscrits dans les programmes dont leurs activités relèvent.
 
@@ -9493,7 +9172,6 @@ Une partie du personnel des services déconcentrés du MTETM étant transférée
 - les programmes « Développement et amélioration de l’offre de logement » et « Aide à l'accès au logement » bénéficient des prestations financières, juridiques, informatiques, etc., et des moyens de fonctionnement courant du programme « Soutien et pilotage des politiques de l’équipement » dans la mesure où les personnels qui travaillent sur ces programmes appartiennent, en gestion, aux services du MTETM tant déconcentrés (DRE, DDE) que centraux (cf.
 
 <!-- p. 345 -->
-<!-- entete-page: PLF 2007 Soutien et pilotage des politiques de l’équipement ANALYSE DES COÛTS Programme n° 217 345 -->
 
 décret n° 2005-670 du 16 juin 2005 relatif aux attributions du ministre de l'emploi, de la cohésion sociale et du logement). Les critères de déversement pour leur cas sont identiques à ceux appliqués aux programmes du MTETM ;
 
@@ -9516,7 +9194,6 @@ décret n° 2005-670 du 16 juin 2005 relatif aux attributions du ministre de l'e
 - Ventilation des crédits des actions couvrant les dépenses de soutien Une fois rattachés les crédits relatifs aux personnels oeuvrant directement pour les actions thématiques du programme, ces dernières sont déversées selon des clefs différenciées :
 
 <!-- p. 346 -->
-<!-- entete-page: 346 Soutien et pilotage des politiques de l’équipement Programme n° 217 ANALYSE DES COÛTS PLF 2007 -->
 
 - la ventilation des crédits de l’action « Stratégie et fonctions d’état-major » se fait au prorata des volumes budgétaires de chaque programme bénéficiaire géré par le ministère, tous titres confondus. Tous les programmes relevant du MTETM sont impactés en analyse des coûts. Par ailleurs, certains programmes relevant d’autres ministères bénéficient de ce déversement: il s’agit des programmes « Développement et amélioration de l’offre de logement », «Aide à l'accès au logement », dans la mesure où ils bénéficient tous des prestations offertes (préparation et exécution budgétaires) et du support des outils budgétaires et comptables utilisés par le ministère. Par contre, les programmes « Rénovation urbaine » et «Equité sociale et territoriale et soutien » n’ont pas fait l’objet d’un tel déversement en raison du transfert en base vers la délégation interministérielle à la Ville qui correspond à l’essentiel des prestations initialement prises en charge par le MTETM.
 
@@ -9533,7 +9210,6 @@ décret n° 2005-670 du 16 juin 2005 relatif aux attributions du ministre de l'e
 - Ventilation des actions miroirs des programmes sectoriels du MTETM (« Personnels oeuvrant pour les politiques des programmes relevant du MTETM ») Les crédits de rémunération inscrits dans les actions miroirs des programmes sectoriels du programme « Soutien et pilotage des politiques de l’équipement » sont intégralement ventilés sur chacun des programmes de politique concernés, à l’exception de l’action miroir du programme « Sécurité et affaires maritimes » (qui déverse une partie de ses crédits vers le programme « Régimes de retraite et de sécurité sociale des marins ») et à l’exception de l’action miroir du programme « Aménagement, urbanisme et ingénierie publique » qui déverse une partie de ses crédits vers les programmes de la mission « Ecologie et développement durable » précités. Le déversement de la masse salariale se fait, pour chaque action, a priori, selon les ETPT qui lui sont affectés au sein du programme. Cas de l’action « Personnels des services transférés aux collectivités territoriales »
 
 <!-- p. 347 -->
-<!-- entete-page: PLF 2007 Soutien et pilotage des politiques de l’équipement ANALYSE DES COÛTS Programme n° 217 347 -->
 
 L’action « Personnels des services transférés aux collectivités territoriales", nouvellement créée, ne fait pas l’objet de déversement. En effet, le transfert du personnel chargé de l’entretien des routes vers les départements sera progressif, tout au long de la gestion 2007, et le calendrier détaillé reste à définir précisément. Aussi, il reste difficile à ce stade de distinguer a priori ce qui ressortira encore du pilotage dans le cadre du programme « Réseau routier national » d’une part, de ce qui correspondra à une mission effectivement assumée par les départements d’autre part.
 

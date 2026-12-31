@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2019
 
@@ -98,7 +97,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Gestion du patrimoine immobilier de l'État
 
@@ -114,7 +112,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Gestion du patrimoine immobilier de l'État Mission PRÉSENTATION DU COMPTE PLR 2019 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -163,7 +160,6 @@ Le compte retrace :
 - le produit des redevances domaniales ou des loyers perçus par l’État, provenant des concessions ou autorisations de toute nature de la compétence du représentant du ministre chargé du budget dans le département, des concessions de logement dont l’État est propriétaire ou locataire et des locations d'immeubles de son domaine privé, ainsi que les redevances et les loyers du domaine public et privé dont le ministre des armées est le gestionnaire.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2019 Gestion du patrimoine immobilier de l'État PRÉSENTATION DU COMPTE Mission 9 -->
 
 2° en dépenses :
 
@@ -180,7 +176,6 @@ Le compte retrace :
 Les données concernant l’évolution des surfaces de bureaux utilisées par les services de l’État sont compilées dans le cadre de la constitution du document de politique transversale (DPT) consacré à la politique immobilière de l’État.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Gestion du patrimoine immobilier de l'État Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2019 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -213,7 +208,6 @@ Les objectifs du CAS visent à rendre compte d'une partie de la performance de l
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2019 BILAN DE LA PROGRAMMATION PLURIANNUELLE Gestion du patrimoine immobilier de l'État Mission 11 -->
 
 Depuis 2018, le compte d'affectation spéciale « Gestion du patrimoine immobilier de l’État » contribue à la réalisation du grand plan d’investissement (GPI) à travers deux de ses priorités : accélérer la transition écologique et construire l'État à l'âge numérique, dans son volet « investir aujourd'hui dans l'action publique pour dépenser moins demain ».
 
@@ -232,7 +226,6 @@ Sur les deux exercices 2018 et 2019, les consommations d'AE et de CP liées au g
 Pour ces opérations, l’approche énergétique n’ayant pas été appréhendée en tant que telle à l’origine, notamment pour les opérations structurantes, elle ne peut être quantifiée a posteriori (pas de possibilité d’identifier le montant des Kwh économisés à l’issue de la réalisation des opérations puisqu’aucun point de référence n’avait été calculé). Toutefois, 11 responsables de BOP sur les 25 ayant répondu à l’enquête ont été en mesure d’indiquer les gains énergétiques attendus, en kWh (au total 2,34 millions de kWhep/an par m² SUB).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Gestion du patrimoine immobilier de l'État Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2019 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -271,7 +264,6 @@ Le taux de rendement au 31 décembre 2019 s'inscrit à la baisse par rapport à 
 Le résultat de l’année 2019 confirme la tendance pluriannuelle à la baisse du ratio d’occupation (15,98 m 2 en 2012). Il est proche des prévisions actualisées pour l’année, en tenant compte de son augmentation mécanique du fait de la réduction des effectifs : il ne s’oriente, en effet, à la baisse que lors de la mise en œuvre des restructurations de services. Or, cette compensation ne peut pas toujours se réaliser au mème rythme. À cet égard, le résultat de 2019 s’inscrit positivement dans l'orientation de la politique immobilière de l’État et dans la volonté de dynamiser le rendement d’occupation des surfaces de bureaux occupées par les services de l’État.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2019 ÉQUILIBRE DU COMPTE ET RECETTES Gestion du patrimoine immobilier de l'État Mission 13 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -306,7 +298,6 @@ Le produit de ces deux cessions (429,1 M€) représente presque 70 % du produ
 - du niveau des dépenses réalisées ; ce résultat trouve son origine dans la variation à la baisse du niveau de dépenses de plusieurs ministères (services du premier ministre ; armées ; enseignement supérieur, recherche et innovation ; éducation nationale et jeunesse). Comparativement à 2018, le montant des consommations de CP passe de 480,6 M€ à 385,8 M€ en 2019.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Gestion du patrimoine immobilier de l'État Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2019 -->
 
 ### RECETTES CONSTATÉES ET JUSTIFICATION DES ÉCARTS
 
@@ -347,7 +338,6 @@ Dans son avis du 5 avril 2018, le service local du Domaine de Paris avait estim�
 De même, l'estimation de l'hôtel de Seignelay réalisée par le service local du Domaine de Paris en avril 2018 a conclu à une valorisation à hauteur de 37 millions d'euros. Le prestataire privé avait de son côté estimé la valeur de marché à 35,2 millions d'euros.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2019 ÉQUILIBRE DU COMPTE ET RECETTES Gestion du patrimoine immobilier de l'État Mission 15 -->
 
 Le bilan d'application, arrêté au 31 décembre 2019, de la loi du 18 janvier 2013 relative à la mobilisation du foncier public en faveur du logement et au renforcement des obligations de production de logement social fait état de 115 fonciers domaniaux cédés (1 en 2013, 11 en 2014, 19 en 2015, 34 en 2016, 20 en 2017, 18 en 2018 et 12 en 2019). Ces emprises permettront la réalisation de plus de 11 000 logements, dont presque 8 200 sociaux.
 
@@ -356,7 +346,6 @@ L'effort financier consenti par l’État à l'occasion de ces cessions s'élèv
 Enfin, au 31 décembre 2019, 9 biens ont été cédés à l'euro symbolique cette même année (cessions relevant des dispositions spécifiques relatives aux terrains militaires).
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Gestion du patrimoine immobilier de l'État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2019 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -388,7 +377,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2019 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Gestion du patrimoine immobilier de l'État Mission 17 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -410,7 +398,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Gestion du patrimoine immobilier de l'État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2019 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -442,7 +429,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PROGRAMME 721 -->
 
 # Contribution des cessions immobilières au désendettement de l'État
 
@@ -457,7 +443,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /sommaire -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Contribution des cessions immobilières au désendettement de l'État Programme n° 721 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -478,7 +463,6 @@ Aucune programmation de crédits n'a été envisagée pour 2019 et aucune contri
 Aucun indicateur de performance n’a été retenu pour ce programme.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2019 Contribution des cessions immobilières au désendettement de l'État PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 721 21 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -513,7 +497,6 @@ Aucun indicateur de performance n’a été retenu pour ce programme.
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Contribution des cessions immobilières au désendettement de l'État Programme n° 721 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -552,7 +535,6 @@ Aucun indicateur de performance n’a été retenu pour ce programme.
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2019 Contribution des cessions immobilières au désendettement de l'État JUSTIFICATION AU PREMIER EURO Programme n° 721 23 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -586,7 +568,6 @@ Aucun indicateur de performance n’a été retenu pour ce programme.
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Contribution des cessions immobilières au désendettement de l'État Programme n° 721 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p024-t157 pages=24 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -620,7 +601,6 @@ Aucun indicateur de performance n’a été retenu pour ce programme.
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2019 Contribution des cessions immobilières au désendettement de l'État JUSTIFICATION AU PREMIER EURO Programme n° 721 25 -->
 
 ### Estimation des restes à payer au 31/12/2019.
 
@@ -631,7 +611,6 @@ Le montant des engagements non couverts par des paiements au 31/12/2019 est éga
 Il n'y a donc pas de CP nécessaires pour 2020 et après 2020.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Contribution des cessions immobilières au désendettement de l'État Programme n° 721 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -656,7 +635,6 @@ Il n'y a donc pas de CP nécessaires pour 2020 et après 2020.
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PROGRAMME 723 -->
 
 # Opérations immobilières et entretien des bâtiments de l'État
 
@@ -672,7 +650,6 @@ Il n'y a donc pas de CP nécessaires pour 2020 et après 2020.
 <!-- /sommaire -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -713,7 +690,6 @@ Les principales opérations immobilières financées en 2019 sur le CAS sont les
 - pour le ministère de l'Europe et des affaires étrangères, le financement à l’étranger de différentes acquisitions, des opérations de construction, regroupement et aménagements de services et postes diplomatiques et des travaux de sécurité ;
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2019 Opérations immobilières et entretien des bâtiments de l'État BILAN STRATÉGIQUE Programme n° 723 29 -->
 
 - pour les services du Premier ministre, l’opération de réhabilitation de l’immeuble All à Montrouge ;
 
@@ -732,7 +708,6 @@ Les principales opérations immobilières financées en 2019 sur le CAS sont les
 ### INDICATEUR 1.1 Surfaces de bureaux remis au Domaine, inoccupées depuis 36 mois ou plus
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -773,7 +748,6 @@ Ce nouvel indicateur, introduit pour l'exercice 2019, est en cohérence avec les
 Le point de départ de l'indicateur est la date de remise au Domaine à partir de laquelle est constaté que le bien n'est plus utile à l'activité de l'administration occupante et est donné à la DIE la possibilité de rechercher une nouvelle destination à l'immeuble. Le délai de 36 mois est celui durant lequel, dans le cadre de la gestion immobilière, une solution viable peut généralement être adoptée. Seuls sont concernés les bureaux, cœur de la politique immobilière de l’État, à l'exclusion de biens spécifiques (biens militaires, médico-sociaux ou d'enseignement en particulier). La surface utile brute est retenue de manière à intégrer non seulement l'espace de bureau proprement dit, mais également les surfaces accessoires (circulations horizontales…).
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2019 Opérations immobilières et entretien des bâtiments de l'État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 723 31 -->
 
 Le résultat 2019 de l'indicateur portant sur le rapport de m2 SUB de bureau remis au Domaine depuis plus de 36 mois / total de m2 SUB de bureau remis au Domaine au 31/12/N, est supérieur à la prévision.
 
@@ -802,7 +776,6 @@ En dépit d'une forte hausse du stock de surfaces de bureaux remis en 2018, celu
 En revanche, la part, dans ce stock global, des surfaces de bureaux remis depuis plus de 36 mois augmente  : il s'agit de biens complexes à céder, louer, ou réemployer au profit d'une autre administration. La politique de cession ou de réallocation des bureaux remis au Domaine, aussi dynamique soit-elle, se heurte à un certain nombre de biens difficilement réutilisables, et dont la proportion augmente.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -849,7 +822,6 @@ En revanche, la part, dans ce stock global, des surfaces de bureaux remis depuis
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 33 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -888,7 +860,6 @@ En revanche, la part, dans ce stock global, des surfaces de bureaux remis depuis
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
@@ -926,7 +897,6 @@ En revanche, la part, dans ce stock global, des surfaces de bureaux remis depuis
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 35 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -974,7 +944,6 @@ En revanche, la part, dans ce stock global, des surfaces de bureaux remis depuis
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 <!-- tableau id=p036-t136 pages=36 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -994,7 +963,6 @@ En revanche, la part, dans ce stock global, des surfaces de bureaux remis depuis
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2019 Opérations immobilières et entretien des bâtiments de l'État JUSTIFICATION AU PREMIER EURO Programme n° 723 37 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1037,7 +1005,6 @@ La forte hausse du niveau d’engagement en 2019 provient principalement :
 - de la consommation du ministère de l'Europe et des affaires étrangères qui a poursuivi le financement à l’étranger de différentes acquisitions, d’opérations de construction, regroupement et aménagements de services et postes diplomatiques et des travaux de sécurité pour un total de 19 M€ en AE.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 - de la consommation des services du Premier ministre qui ont engagé 20,7 M€ dans le cadre de l’opération de réhabilitation de l’immeuble All à Montrouge.
 
@@ -1097,7 +1064,6 @@ La répartition par BOP des crédits mis à disposition par le responsable de pr
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2019 Opérations immobilières et entretien des bâtiments de l'État JUSTIFICATION AU PREMIER EURO Programme n° 723 39 -->
 
 Les crédits consommés représentent 78,3% des autorisations d'engagement disponibles aux BOP et 81% des crédits de paiement à disposition sur les BOP et UO.
 
@@ -1112,7 +1078,6 @@ Les crédits consommés représentent 78,3% des autorisations d'engagement dispo
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p040-t157 pages=40 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1146,7 +1111,6 @@ Les crédits consommés représentent 78,3% des autorisations d'engagement dispo
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2019 Opérations immobilières et entretien des bâtiments de l'État JUSTIFICATION AU PREMIER EURO Programme n° 723 41 -->
 
 Les restes à payer au 31 décembre 2019 du programme 723 s’élèvent à 522 160 339 € avant travaux de fin de gestion postérieurs au RAP 2018 (et à 519 152 659 € après ces travaux – cellule R2) et se ventilent par BOP comme suit :
 
@@ -1194,7 +1158,6 @@ Les restes à payer au 31 décembre 2019 du programme 723 s’élèvent à 522 
 Les restes à payer au 31 décembre 2018 s’élevaient au total pour le programme 723 « Opérations immobilières et entretien des bâtiments de l'État » à 309,6 M€ (306,6 M€ après travaux de fin de gestion postérieurs au RAP 2018). Les restes à payer au 31 décembre 2019 s’élèvent à 522,2 M€ (519,2 M€ après retraitements), soit une hausse d'environ 212,5 M€ entre 2018 et 2019.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Les rythmes d’apurement des restes à payer sont différents entre les dépenses réalisées par des BOP ministériels et celles réalisées par les BOP régionaux et selon qu’elles concernent des projets immobiliers ou opérations d’entretien à la charge du propriétaire.
 
@@ -1211,7 +1174,6 @@ Sur le programme quatre BOP centraux (ministère des armées, ministère de l’
 S’agissant des CP, la loi n° 2019-1270 du 2 décembre 2019 de finances rectificative pour 2019 a annulé 93 M€ de crédits de paiement sur le programme 723 abaissant ainsi le plafond de consommation de CP pour 2019 à 390 M€. La prévision de restes à payer au 31/12/2019 ayant été établie sur la base d’une prévision de consommation de 483  M€, l’écart entre la prévision et les restes à payer définitifs est mécaniquement très important.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2019 Opérations immobilières et entretien des bâtiments de l'État JUSTIFICATION AU PREMIER EURO Programme n° 723 43 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1249,7 +1211,6 @@ Le ministère de l’intérieur a engagé 118,2 M€, soit 28,2% du total de l�
 Le ministère de l'Europe et des affaires étrangères a poursuivi le financement à l’étranger de différentes acquisitions, des opérations de construction, regroupement et aménagements de services et postes diplomatiques et des travaux de sécurité pour un total de 19 M€ en AE et 17,4 M€ en CP.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 En outre, deux opérations initialement programmées pour 2020 ont été anticipées en 2019 :
 
@@ -1287,7 +1248,6 @@ Les dépenses d'investissement (titre 5), d'acquisition, construction, travaux s
 Les dépenses de fonctionnement (titre 3) réalisées sur l'action 11 accompagnent à titre accessoire la réalisation d'opérations d'investissement ou de cession. En 2019, elles ont représenté 18,1% des dépenses sur l'action 11.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2019 Opérations immobilières et entretien des bâtiments de l'État JUSTIFICATION AU PREMIER EURO Programme n° 723 45 -->
 
 Les dépenses d'intervention (titre 6) représentent à titre marginal 3% de la consommation de crédits sur l'action 11. Elles ont principalement concerné un transfert du ministère de la transition écologique et solidaire au profit de voies navigables de France pour 4,29 M€ (retour à l'opérateur de ses produits de cessions).
 
@@ -1324,7 +1284,6 @@ Pour l’année 2019, 5,9% de l'enveloppe totale de CP du programme a donc été
 Le responsable de programme met chaque année l’accent sur les nécessaires dépenses de contrôles réglementaires et diagnostics, vertueuses car porteuses d’économies à long terme et nécessaires pour s’assurer de la conformité du parc, qui relèvent de l'actions 12. La consommation sur cette action est conforme à la LFI et en hausse par rapport à l’exécution 2018, confirmant les orientations de la politique immobilière de l’État en la matière.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p046-t145 pages=46 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1371,7 +1330,6 @@ Elles sont cependant un prérequis indispensable aux travaux.
 À l'instar des dépenses de contrôles réglementaires et de diagnostics, le responsable de programme met également l’accent chaque année sur les dépenses de maintenance préventive, elles aussi vertueuses car porteuses d’économies à long terme et nécessaires pour s’assurer de la conformité du parc.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2019 Opérations immobilières et entretien des bâtiments de l'État JUSTIFICATION AU PREMIER EURO Programme n° 723 47 -->
 
 La consommation sur cette action est ainsi en hausse par rapport à la LFI et à l’exécution 2018, confirmant les orientations de la politique immobilière de l’État en la matière.
 
@@ -1409,7 +1367,6 @@ Cette action ne contribue pas au GPI en ce qu'elle concerne avant tout la mainte
 Les dépenses de gros entretien renouvellement sur l’action 14 sont également supérieures en AE et en CP à la prévision initiale en LFI et à l'exécution 2018, en raison notamment du niveau très important de dépenses de GER financées par le ministère de l’Europe et des affaires étrangères pour la sécurisation de ses sites diplomatiques en 2019.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p048-t145 pages=48 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1442,7 +1399,6 @@ En complément de la subvention déjà réglée en 2019, un versement d'un monta
 Les dépenses constatées en titre 7, et plus particulièrement sur la ligne «  dotations en fonds propres », représentent à titre marginal 1% des dépenses de l'action 14 et ont été réalisées par le ministère de l'Europe et des affaires étrangères pour l’Agence pour l'enseignement français à l'étranger AEFE (P185).
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2019 Opérations immobilières et entretien des bâtiments de l'État JUSTIFICATION AU PREMIER EURO Programme n° 723 49 -->
 
 <!-- tableau id=p049-t145 pages=49 -->
 - **Titre** : CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
@@ -1458,7 +1414,6 @@ Selon l’enquête réalisée auprès des responsables de BOP, cette action a pa
 Portant généralement sur des travaux moins structurants que ceux de l'action 11, elle contribue donc moins aux objectifs du GPI. Mais certaines des typologies de travaux qu'elle porte peuvent néanmoins concourir à une amélioration conséquente de la performance énergétique du parc (notamment les remplacements de systèmes type CVC, les travaux d'isolation, ou portant sur les huisseries).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -1504,7 +1459,6 @@ Le ministère de l’agriculture a versé 8,2 M€ en AE et en CP à l’ONF au
 Le ministère de la culture a versé 0,2 M€ en AE et en CP au centre des monuments nationaux pour les travaux de réaménagement de la "maison des pins" à Carnac pour accueillir le siège administratif des monuments mégalithiques de Bretagne.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2019 Opérations immobilières et entretien des bâtiments de l'État JUSTIFICATION AU PREMIER EURO Programme n° 723 51 -->
 
 Le ministère des armées a versé 4,8 M€ en AE et en CP à l’ONERA au titre du regroupement à Palaiseau sur le site de Paris-Saclay des sites franciliens de Meudon, Chatillon et Palaiseau. Ce versement constitue la première tranche d'un financement total prévu de 130 millions sur le CAS.
 

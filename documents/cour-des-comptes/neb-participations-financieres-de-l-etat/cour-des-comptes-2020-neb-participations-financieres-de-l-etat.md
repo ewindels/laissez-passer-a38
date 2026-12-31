@@ -46,7 +46,6 @@ COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT
 Source : Direction du Budget
 
 <!-- p. 5 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE -->
 
 PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 5
 
@@ -69,7 +68,6 @@ Deux autres opérations financées dans ce cadre relèvent de considérations qu
 La SNCF ainsi reçu un peu plus de 4 Md€ dans le cadre d’une opération complexe associée à un schéma budgétaire faisant revenir les crédits d’urgence sur un programme classique pour contribuer à financer les investissements de SNCF réseau. Le soutien de l’État s’inscrit ainsi dans une stratégie de long terme ou de soutien ne relevant qu’indirectement ou de façon insuffisamment explicite de l’urgence liée à la crise sanitaire.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Le financement à partir de ce même programme de la souscription par l’État à une émission d’obligations convertibles EDF (OCEANE) pour 1 Md€ en septembre 2020 vise à soutenir la stratégie de développement du groupe en matière de transition énergétique. Si la crise sanitaire a fragilisé la situation financière et influé sur les notations de cette société cotée, il reste difficile de distinguer dans les besoins de financement de l’entreprise ceux qui sont effectivement liés à la crise et ceux propres à sa situation générale et à sa stratégie.
 
@@ -84,7 +82,6 @@ Le solde du CAS au 31 décembre 2020 s’établit à 2 455 M€, l’exercice de
 La crise confirme que l’utilisation du CAS PFE est soumise à des contraintes de plus en plus fortes. Les marges dont dispose l’APE pour mettre en œuvre avec cet instrument la politique de l’État actionnaire se trouvent en réalité très réduites : du côté de l’actif, la situation pour les années à venir sera largement déterminée par les besoins financiers nécessaires au redressement d’entreprises fragilisées par la crise ; du côté du passif, le CAS est largement dépendant des versements du budget général, ayant vu ses ressources propres réduites à peu de choses sans doute pour un certain temps. Le portefeuille d’entreprises de l’État sera en sortie de crise encore plus concentré sur des secteurs fragilisés et surtout sur EDF (47 % du total de la valeur des participations cotées de l’État début 2021). L’État est ainsi exposé à un risque de concentration inédit et préoccupant.
 
 <!-- p. 7 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE -->
 
 PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 7
 
@@ -103,7 +100,6 @@ En dépenses, le principal flux hors aide d’urgence est constitué par un vers
 Pour la troisième année consécutive, la Cour a procédé à un examen approfondi du FII, d’où il résulte que cet instrument, dont l’utilité était déjà contestable, a vu sa viabilité même remise en cause par la crise sanitaire.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Le modèle de financement du FII reposait sur les privatisations de FDJ et d’ADP, dont les recettes attendues (de l’ordre de 10 Md€) auraient permis de compléter la dotation en numéraire initiale de 1,6 Md€ et ainsi de reprendre les titres EDF et TSA prêtés par l’APE. La suspension du processus de privatisation d’ADP a rendu le schéma caduc. Le fonds reste donc majoritairement constitué de titres EDF et TSA, ce qui ne permet plus de garantir un niveau de recettes proche de l’objectif de 250 M€ annuels. L’absence presque totale de dividendes en 2020 a fortement réduit le rendement du fonds, qui n’a pu mobiliser que 125 M€ de ressources pour financer l’innovation, soit la moitié de l’objectif. Confirmant sa position constante depuis 2018, la Cour recommande de nouveau la suppression du FII et l’inscription des dépenses dans le budget général.
 
@@ -112,7 +108,6 @@ Le modèle de financement du FII reposait sur les privatisations de FDJ et d’A
 Depuis plusieurs années, des changements sont intervenus dans l’environnement de la politique de l’État actionnaire portée par le CAS. La crise n’a fait qu’accentuer les choses, mettant en lumière l’inadaptation de la mission budgétaire par rapport à une accumulation d’objectifs et d’instruments qui poursuivent en fait des finalités différentes de l’objectif initial assigné au CAS en 2006. La mission se trouve déséquilibrée du fait de la disparition de facto (mais jamais assumée politiquement) du programme 732 censé désendetter l’État grâce aux recettes du programme 731. Depuis le lancement du PIA 3 et d’autres actions relevant davantage de la politique industrielle que de la gestion d’actifs financiers, le programme 731 et le CAS se trouvent utilisés pour des opérations capitalistiques dont les objectifs, les durées d’investissement, les modalités de décision, de mise en œuvre et de suivi sont spécifiques. La justification du CAS PFE comme instrument d’affectation de recettes à des dépenses dans un cadre d’interventions bien identifié paraît ainsi s’affaiblir. La Cour recommande dès lors que la justification du CAS PFE soit réexaminée et que sa structuration en programmes et les conditions de son utilisation soient adaptées en conséquence.
 
 <!-- p. 9 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE -->
 
 PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 9
 
@@ -121,7 +116,6 @@ PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 9
 #### Recommandation (APE, DGE, DB) : Substituer au fonds pour l’innovation et l’industrie un dispositif de soutien à l’innovation inclus dans le budget général (recommandation reconduite).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ## Sommaire
 
@@ -142,7 +136,6 @@ Introduction ...................................................................
 Conclusion ..................................................................................... 53
 
 <!-- p. 11 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE -->
 
 PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 11
 
@@ -163,7 +156,6 @@ Dans un rapport public thématique relatif à l’État actionnaire publié en 2
 [^1]: 1 Les conditions d’utilisation du compte, en recettes comme en dépenses, sont définies à l’article 48 de la loi de finances pour 2006. 2 Loi n° 2019-486 du 22 mai 2019 relative à la croissance et à la transformation des entreprises. 3 Loi n° 2020-473 du 25 avril 2020 de finances rectificative pour 2020.
 
 <!-- p. 13 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE -->
 
 PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 13
 
@@ -190,7 +182,6 @@ Le compte « Participations financières de l’État » retrace les opérations
 [^4]: 4 Une estimation proche concernant ADP figurait déjà dans le PAP 2019, la privatisation étant à l’époque prévue pour 2019 mais ayant été décalée du fait de l’initiative parlementaire visant à demander un référendum.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 L’Agence des participations de l’État, créée par le décret n° 2004–963 du 9 septembre 2004, exerce, en veillant aux intérêts patrimoniaux de l’État, la mission de l’État actionnaire dans des entreprises dont la liste est fixée par décret. Ces participations forment le périmètre décisionnel de l’APE même si l’action du CAS comprend également d’autres opérations. Le périmètre APE comprend actuellement 85 entités, dont 11 sociétés cotées.
 
@@ -207,7 +198,6 @@ Comme prévu, trois entités sont sorties du périmètre en 2020 :
 [^5]: 5 Les règles de gestion du CAS-PFE sont retracées par l’article 46 de la loi de finances pour 2006 dans le cadre prévu par l’article 21-1 de la LOLF et précisé par le Conseil constitutionnel dans sa décision du 29 décembre 2005 (considérants 15 à 33).
 
 <!-- p. 15 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE -->
 
 PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 15 au 1er janvier 20206 : la Société nationale SNCF SA (société mère), les sociétés SNCF Réseau, SNCF Voyageurs, Fret SNCF, SNCF Gares & Connexions. Seule la Société nationale SNCF est détenue en direct et en totalité par l’État7.
 
@@ -222,7 +212,6 @@ Si la procédure de référendum d’initiative partagée a pris fin le 26 mars 
 [^6]: 6 Suite à la loi n° 2018-515 du 27 juin 2018 pour un nouveau pacte ferroviaire et à l'ordonnance n° 2019-552 du 3 juin 2019 portant diverses dispositions relatives au groupe SNCF. 7 L’entité SNCF Mobilités n’existe plus et l’entité SNCF Réseau est détenue à 100 % par la Société nationale SNCF. 8 Le Conseil constitutionnel avait annoncé que le nombre de soutiens valables d’un point de vue légal était de 1 090 570, soit un nombre très inférieur à la proportion d’un dixième des électeurs nécessaire pour pouvoir poursuivre la procédure.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ###### Graphique n° 3 : Évolution du cours de bourse d’ADP – en €
 
@@ -259,7 +248,6 @@ Afin de renforcer les moyens financiers d’entreprises stratégiques jugées vu
 [^9]: 9 État B de la loi du 25 avril 2020 relativement à l’article 9 de cette même loi. 10 État D de la loi du 25 avril 2020, relativement à l’article 10 de cette même loi. 11 Cette double autorisation budgétaire sur un programme du budget général et sur le CAS PFE s’observe également s’agissant des crédits du PIA 3 finançant les interventions en fonds propres. Aux 1 180 M€ ouverts sur le programme 731 (réduits à 1 080 M€ en gestion) correspondaient 100 M€ sur le programme 421, 280 M€ sur le programme 422, et 800 M€ sur le programme 423 (ces trois programmes constituant la mission Investissements d’avenir du budget général).
 
 <!-- p. 17 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE -->
 
 PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 17
 
@@ -274,7 +262,6 @@ L’articulation entre les deux programmes, décrite dans le schéma n° 1, où 
 [^12]: 12 Regroupant les plus grandes capitalisations boursières françaises. 13 Les programmes 358 et 731 ont le même responsable de programme, à savoir le Commissaire aux participations de l’État. 14 Hors cette articulation, le CBCM vise déjà tout engagement supérieur à 500 000€.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ###### Schéma n° 1 : Articulation opérationnelle des programmes 358 et 731
 
@@ -283,7 +270,6 @@ Source : Cour des comptes, d’après direction du budget
 Au total, les crédits ouverts sur le du CAS PFE en 2020 ont atteint un montant exceptionnel de 28,44 Md€ (report de 2019 inclus), mais les recettes affectées se sont élevées à 10,92 Md€, dès lors que seulement 8,3 Md€ ont été versés sur le CAS ; le reste des recettes correspond, pour 1,43 Md€, à des produits de cession de participations du périmètre APE, et pour 1,18 Md€ à des opérations hors APE (pour l’essentiel, des versements du budget général pour le PIA 3).
 
 <!-- p. 19 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE -->
 
 PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 19
 
@@ -330,7 +316,6 @@ PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 19
 [^15]: 15 La société par actions simplifiée (SAS) Instex (Instrument in support of trade exchanges) a été créée en janvier 2019 par la France, l'Allemagne et le Royaume-Uni. Elle est destinée à favoriser les échanges commerciaux avec l’Iran, sans utiliser le dollar américain. Son siège social, d’abord situé au ministère de l’économie et des finances 139 rue de Bercy (75012 Paris), a été transféré 25 rue de la Reynie à Paris (75001).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ###### Graphique n° 4 : Les recettes ordinaires et extraordinaires des programmes 731 et 358 en 2020, de la LFI à l’exécution - en M€
 
@@ -345,7 +330,6 @@ Enfin, en vertu de l’article 3 de la LOLF, l’imputation budgétaire des divi
 Le caractère exceptionnel de l’exécution 2020 se retrouve dans le niveau de dépenses du CAS PFE puisque les dépenses, dépassant 11,7 Md€, sont presque équivalentes à celles des trois dernières années en cumulé.
 
 <!-- p. 21 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE -->
 
 PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 21
 
@@ -360,7 +344,6 @@ Les dépenses hors financement par le budget général (plan d’urgence et PIA)
 [^16]: 16 La LFI pour 2021 attribue par ailleurs une dotation exceptionnelle de 70 M€ à l’audiovisuel public pour compenser les effets de la crise sanitaire.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Les dépenses hors périmètre APE sont assez proches de la prévision inscrite en LFI : 1 080 M€ pour le PIA 3, 10 M€ pour le fonds Definvest, différents versements correspondant à des augmentations en capital de banques multilatérales17 pour un total de 53,9 M€, enfin 1,5 M€ au titre de l’augmentation de capital de la SAS Instex.
 
@@ -406,7 +389,6 @@ Les dépenses de titre 3 se montent à 175 207 € pour l’exercice 2020, en ne
 [^17]: 17 Banque internationale pour la reconstruction et le développement, Société interaméricaine pour l’investissement, Banque ouest-africaine pour le développement.
 
 <!-- p. 23 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE -->
 
 PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 23
 
@@ -427,7 +409,6 @@ Ce déficit vient diminuer d’autant le solde de fin d’exercice. Partant d’
 [^18]: 18 L’écart entre le solde 2019 et le solde 2020 s’explique essentiellement par une recette de cession 2020 (La Poste et la SFIL) inférieure d’environ 0,6 M€ à celle de FDJ.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ###### Graphique n° 7 : Du solde d’entrée au solde de sortie en Md€
 
@@ -442,7 +423,6 @@ Source : Cour des comptes, d’après direction du budget
 Par rapport aux exercices précédents, le solde du CAS est à un niveau intermédiaire, plus bas qu’en 2015, 2016 et 2017, mais plus élevé qu’en 2018 et même 2019 (après retraitement du produit de cession de FDJ qui était d’ores et déjà « fléché » vers le FII).
 
 <!-- p. 25 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE -->
 
 PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 25
 
@@ -461,7 +441,6 @@ Décidées et engagées avant le déclenchement de la pandémie, les opérations
 Annoncée par le ministre de l’économie et des finances le 30 août 2018, la constitution du pôle financier public visant au rapprochement de CNP Assurances, filiale de la Caisse des dépôts (CDC) et de La Banque postale, filiale de La Poste elle-même contrôlée par l’État, a nécessité des opérations capitalistiques complexes ayant des incidences importantes sur le patrimoine financier de l’État et sur le CAS PFE. L’opération s’est dénouée en mars 2020, quelques jours avant le premier confinement et la crise boursière qui l’a suivi, et a eu sa traduction budgétaire sur l’exécution 2020. La seule lecture de l’exécution du CAS PFE est insuffisante pour apprécier le bilan financier global pour l’État, ce qui renvoie à une question déjà soulevée dans les précédentes NEB.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Autorisée par l’article 151 de la loi n° 2019-486 du 22 mai 2019 relative à la croissance et à la transformation des entreprises19, l’opération a été rendue possible après un avis de l’Autorité des marchés financiers (AMF) du 25 juin 2019 autorisant le transfert des titres CNP Assurances de la CDC à La Poste sans exiger d’OPA et la signature d’un nouveau pacte d’actionnaires entre l’État et la CDC (l’État passant de 74 % à 34 % du capital, la CDC de 26 % à 66 %). Sur la base des valeurs des titres La Poste et CNP Assurances validées par la commission des participations et des transferts (CPT) dans son avis du 13 juin 201920, un contrat d’acquisition entre l’État et la CDC reprenant toutes les phases de l’opération a été signé le 19 novembre 2019.
 
@@ -480,7 +459,6 @@ L’apport de 42 % du capital de CNP Assurances21 a été rémunéré par 82 % d
 [^19]: 19 Cet article n’a fait l’objet d’aucune contestation juridique par les parlementaires ayant saisi le Conseil constitutionnel, à la différence des dispositions concernant la cession des participations de l’État dans Aéroports de Paris (ADP) et dans la Française des jeux (FDJ). 20 Avis relatif à l’augmentation de capital de La Poste souscrite par l’État et la Caisse des dépôts et consignations par apport de leurs participations dans CNP Assurances. 21 1,1 % provenant de l’État et 40,9 % provenant de la CDC.
 
 <!-- p. 27 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE -->
 
 PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 27
 
@@ -501,7 +479,6 @@ Créée en 2013 à la suite de la faillite du groupe bancaire Dexia, la Sociét�
 [^22]: 22 9,3 Md€ conformément à la méthode prévue par le recueil des normes comptables de l’État. Cette dernière repose sur le principe de la valeur d’équivalence, qui correspond à la valeur des capitaux propres comptables de La Poste au prorata de la quote-part de détention directe de l’État (74 %). L’écart entre la valeur initiale et la valeur d’équivalence, appelé écart d’équivalence, s’élevait à 3,828 Md€ et à la valeur comptable retenue dans le CGE. 23 Le protocole d’accord contient des clauses d’ajustement de prix éventuel à la hausse ou à la baisse au regard des compensations de missions de service public que le groupe La Poste accomplit. 24 Arrêté du 29 septembre 2020 autorisant l’État à céder une participation au capital de la société SFIL (journal officiel du 2 octobre 2020). La CPT n’a pas été saisie par le ministre. 25 À l’exception d’une action ordinaire encore détenue par l’État.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Les cessions de participations dans La Poste et la SFIL ont induit une recette totale pour le CAS PFE de 1 362 M€ (1 062 M€ pour La Poste et 300 M€ pour la SFIL). La prévision en LFI pour 2020 indiquait pour la seule opération relative à La Poste un montant de recettes de près d’1 Md€. L’exécution a donc été conforme à la prévision.
 
@@ -510,7 +487,6 @@ Si le budget pour 2020 enregistre une recette de trésorerie significative, le C
 Cette présentation succincte montre que l’équilibre pour l’État des opérations concernant ses participations financières ne peut être apprécié uniquement au travers des informations contenues dans le CAS PFE, qui ne concernent que les entrées et sorties de trésorerie mais ne reflètent en rien les effets patrimoniaux. Cela illustre le fait que l’analyse du seul CAS, qui reste un instrument budgétaire, est insuffisante pour apprécier la performance de la gestion des participations financières de l’État, comme la Cour l’a déjà relevé dans les deux précédentes NEB, et la nécessité de compléter l’analyse de l’exécution budgétaire par une analyse fondée sur les données de comptabilité générale.
 
 <!-- p. 29 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE -->
 
 PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 29
 
@@ -529,7 +505,6 @@ Même en période exceptionnelle de crise, demander explicitement le soutien de 
 De plus, cet exercice de prévision budgétaire obéit à un calendrier différent de celui des entreprises. Solliciter l’intervention de l’État actionnaire suppose pour une entreprise qu’elle ait auparavant épuisé les autres ressources venant en renforcement de son bilan ou en soutien de sa trésorerie, qu’il s’agisse de ressources internes (mesures d’économies, optimisation de la trésorerie), externes (crédit bancaire ou dette de marché) ou de dispositifs exceptionnels comme ceux mis en place par l’État (PGE). Le calendrier financier des entreprises peut donc être à la fois plus long que celui des dispositifs publics de soutien, nécessairement encadrés par l’annualité budgétaire, et donc nécessiter une approche pluriannuelle, ou au contraire être aussi plus rapide – dans le cadre d’un besoin urgent de numéraire – et connaître des accélérations.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Un autre facteur explicatif du décalage temporel des demandes est à chercher dans l’articulation des demandes avec les dispositions européennes. La Commission européenne a adopté, le 19 mars 2020, un encadrement temporaire des mesures d’aide d’État visant à soutenir l’économie dans le contexte de la pandémie de Covid-19. Cet encadrement, modifié ensuite à cinq reprises (3 avril, 8 mai, 29 juin, 13 octobre, 28 janvier 2021), précise, par type d’instruments (subventions, prêts, garanties, fonds propres, etc.) les conditions que la Commission européenne met en œuvre pour autoriser des mesures d’aides26. Sur ce fondement, l’État actionnaire a pu adopter des mesures individuelles en faveur d’entreprises relevant du portefeuille de l’APE (Air France par exemple).
 
@@ -542,7 +517,6 @@ Au-delà de ces dispositions qui peuvent apparaître plus ou moins contraignante
 [^26]: 26 Article 107, §3, c) du traité sur le fonctionnement de l’Union européenne qui autorise les aides destinées « à remédier à une perturbation grave de l'économie d'un État membre »
 
 <!-- p. 31 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE -->
 
 PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 31 de dette subordonnée, ce qui peut expliquer qu’elles aient pour le moment différé leur appel à l’État.
 
@@ -559,7 +533,6 @@ Le 9 avril 2020, le Groupe Air-France KLM a annoncé qu’un besoin de financeme
 [^27]: 27 Sur ce point toutefois, d’autres dispositifs ont une finalité proche comme les PGE.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 L’abondement du CAS par le programme 358 est intervenu le 31 août 2020. Les avances ont ensuite fait l’objet de deux tirages de 1 et 2 Md€ depuis le programme 731, tous deux intervenus en fin d’exercice 2020.
 
@@ -578,7 +551,6 @@ Dans ce contexte, l’augmentation de capital a visé à soutenir les investisse
 [^28]: 28 L’État français détient 14,3 % du groupe Air France-KLM, aux côtés de l’État néerlandais (14 %). 29 Ce montant correspond à l’augmentation de la valeur nominale de chacune des 10 000 000 actions de 100 euros à 505 euros. 30 Source : présentation investisseurs du groupe p.6.
 
 <!-- p. 33 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE -->
 
 PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 33 activités du groupe, via par exemple la fin du glyphosate et 250 M€ de financer la rénovation de 14 lignes de desserte fine du territoire.
 
@@ -601,7 +573,6 @@ L’accent a été explicitement mis par l’État, actionnaire majoritaire d’
 [^31]: 31 Le communiqué de presse d’EDF annonçant l’opération ne mentionne à aucun moment la crise, mais inscrit cette opération comme une étape clé dans la stratégie Cap 2030 d’EDF, dans la suite des émissions de Green bonds réalisées depuis 2013.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 La crise sanitaire a eu des conséquences sur les activités opérationnelles d’EDF, du fait d’une moindre consommation d’électricité, de l’arrêt des chantiers et de la diminution de la production nucléaire entraînée par la réorganisation des plannings de maintenance. Toutefois, si la crise et les appréciations des agences de notation ont pu fragiliser la capacité d’appel au marché de cette entreprise cotée32, le succès de l’émission OCEANE n’a pas mis en évidence de vulnérabilité particulière33.
 
@@ -618,7 +589,6 @@ Le programme 358 a procédé en une seule fois au versement sur le CAS PFE des 1
 [^33]: 33 L’émission a été réalisée à un taux de rendement annuel brut de -1,68% à échéance 2024. 34 L’administration indique d’ailleurs qu’EDF prévoit de verser des dividendes en 2021. Cf. plus loin 3.3.2. 35 Notamment Dassault, Safran, Airbus, et Bpifrance.
 
 <!-- p. 35 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE -->
 
 PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 35
 
@@ -635,7 +605,6 @@ Pour 2021, la prévision très prudente ne semble avoir d’autre but que de mai
 Compte tenu des priorités de politique économique cette année et de la faible éventualité que des participations financières de l’État puissent faire l’objet d’une cession à court terme, il est probable que le désendettement soit de nouveau nul. L’abandon de fait de ce programme continue de poser la question du caractère mono-programme de la mission budgétaire, le programme 731 étant finalement le seul en activité puisque le programme 358 ne relève pas de la même mission.
 
 <!-- p. 37 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE -->
 
 PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 37
 
@@ -652,7 +621,6 @@ Par ailleurs, les participations cotées de l’État sont désormais très conc
 [^36]: 36 Comme les seuils légaux de détention de capital dans certaines entreprises comme EDF ou Engie par exemple.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ###### Graphique n° 9 : Poids des différents secteurs dans le portefeuille côté de l’État actionnaire à fin 2020
 
@@ -661,7 +629,6 @@ Source : APE
 Plus spécifiquement, la bonne tenue de l’action EDF en 2020 (+ 29,9 % contre - 4,6 % pour l’ensemble du portefeuille coté entre le 5 janvier 2021 et le 5 janvier 2020) conduit à renforcer encore le poids de cette participation dans le total :  de 34,6 % fin 2019, la part d’EDF dans la valeur totale des participations cotées de l’État est passée à 47,6 %. L’APE se trouve confrontée à un risque majeur de concentration sur une seule valeur, qu’elle est tenue de conserver légalement à la différence de la plupart des autres, et pour laquelle elle ne dispose, avec les seules ressources du CAS, d’aucune marge réelle pour répondre à ses besoins en fonds propres.
 
 <!-- p. 39 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE -->
 
 PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 39
 
@@ -693,7 +660,6 @@ Comme en 2018 et en 2019, le CAS PFE a été en 2020 l’instrument par lequel o
 Fixée initialement à 4 Md€ (sur les 10 Md€ que représente le PIA 3), l’enveloppe en fonds propres représente désormais 3,8 Md€ d’autorisations d’engagement (AE).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 <!-- tableau id=p040-t183 pages=40 -->
 - **Titre** : Tableau n° 3 : Les actions en fonds propres du PIA 3 transitant par le CAS PFE – en M€
@@ -723,7 +689,6 @@ Comme déjà relevé les années précédentes, l’APE n’assure aucun rôle d
 [^37]: 37 Trajectoire prévisionnelle et ajustée des besoins de CP issus des redéploiements.
 
 <!-- p. 41 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE -->
 
 PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 41
 
@@ -758,7 +723,6 @@ Source : ministère de l’économie, des finances et de la relance
 Dans le détail, s’il est difficile de rattacher avec précision les retours aux différents fonds et de les comparer aux investissements initiaux en raison du caractère incomplet des informations disponibles, les montants constatés en 2020 apparaissent plutôt en retrait par rapport aux prévisions indiquées dans les documents budgétaires (cf. tableau n° 4).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 <!-- tableau id=p042-t171 pages=42 -->
 - **Titre** : Tableau n° 4 : Détail des retours financiers PIA en 2020 – en M€
@@ -781,7 +745,6 @@ Dans le détail, s’il est difficile de rattacher avec précision les retours a
 Comme le reconnaissent l’APE et le SGPI, la qualité et la fiabilité des données relatives aux retours financiers des PIA sont largement perfectibles. Un chantier de fiabilisation du niveau d’exécution des retours constatés sur investissement a été initié par le SGPI en 2020 afin de redéfinir les rôles et responsabilités de chaque acteur dans le processus de remontée des crédits. La situation constatée des montants reversés en 2020 par les opérateurs et la bonne circulation de l’information entre tous les acteurs concernés au sein de l’État (en particulier entre le SGPI, la DB, la DGFiP et les CBCM concernés) semblent le signe d’améliorations en la matière. La fiabilisation des informations fournies par les opérateurs sur une base déclarative (sans qu’ait été instaurée une procédure de contrôle interne permettant d’en attester
 
 <!-- p. 43 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE -->
 
 PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 43 la qualité) et ensuite constatées dans le budget de l’État devra s’intensifier en 2021.
 
@@ -802,7 +765,6 @@ Les informations sur les retours financiers actuellement disponibles (notamment 
 [^38]: 38 Au budget général remontent les recettes de dividendes, de revenus de prêts et d’intérêts ; au CAS PFE reviennent les retours sur investissements en fonds propres ou quasi-fonds propres et les revenus liés à la cession d’éléments d’actifs.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Il est important de poser de nouveau la question de l’origine de ces revenus financiers, et de leur éventuelle utilisation pour des emplois en rapport avec leur objet de départ. Le statu quo actuel n’apparaît pas satisfaisant.
 
@@ -819,7 +781,6 @@ L’impossibilité pratique de mettre en place le modèle de financement du fond
 [^39]: 39 Aux termes du 2e alinéa de l’article 21 de la loi organique relative aux lois de finances, les opérations de nature patrimoniale liées à la gestion des participations financières de l'État, à l'exclusion de toute opération de gestion courante, sont, de droit, retracées sur un unique compte d'affectation spéciale.
 
 <!-- p. 45 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE -->
 
 PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 45
 
@@ -838,7 +799,6 @@ Certes, la détention de titres EDF a pu être légèrement réduite en 2020, ma
 [^40]: 40 Versé à partir du CAS PFE et provenant de cessions en 2017 de participations dans Renault, Engie et Safran. 41 Il convient de noter que, a contrario, le produit de la cession des 7,6 % dans le capital de La Poste et de la cession de la SFIL (1,060 Md€) n’a pas été affecté au FII.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Cette opération n’est pas neutre pour le FII lui-même car elle a conduit à sortir 61 millions d’actions valorisées à 637 M€ alors qu’il les avait reçues en janvier 2018 à une valeur d’environ 676 M€46.
 
@@ -847,7 +807,6 @@ Malgré une cible de 10 Md€ à sa création, la dépendance durable du FII aux
 [^42]: 42 Décision du 15 octobre 2020 relative à la reprise partielle de la dotation d'actions EDF de l’EPIC Bpifrance. 43 Source : EPIC Bpifrance. 44 Le 8 septembre 2020, EDF effectue une levée de dette record de 4,5 Md€ au travers de deux instruments : 2,4 Md€ d'obligations convertibles vertes (dites Océane) dont 40 % souscrites par l'État, et 2,1 Md€ d'obligations hybrides. Les obligations hybrides sont considérées à 50 % comme des fonds propres par les agences de notation. Les investisseurs ayant souscrit aux émissions convertibles vertes d'EDF, y compris l'État, pourront les convertir en actions dès le 14 décembre 2020, avec prime de conversion de 32,5 %. 45 Seuil fixé à l’article 111-67 du code de l’énergie. 46 Source : EPIC Bpifrance. 47 Bpifrance réalise des exercices de valorisation des participations d’EDF et de TSA selon une méthodologie et des conclusions qui sont soumises aux commissaires aux comptes pour validation. Pour l’année 2020, le résultat de ces travaux n’est pas disponible avant le mois de février 2021 et n’a donc pu être fourni aux rapporteurs. Les titres EDF et TSA sont enregistrés à la valeur d’utilité pour la comptabilité sociale de l’EPIC
 
 <!-- p. 47 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE -->
 
 PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 47
 
@@ -864,7 +823,6 @@ Du fait de sa conception et d’une dotation constituée majoritairement de titr
 Bpifrance et à la valeur du cours de bourse au 31 décembre 2020 pour la comptabilité consolidée. 48 La remontée au-delà de 10 Md€ au deuxième semestre 2020 provient principalement du versement en numéraire de 1,9 Md€ en juillet. Sans cela, la valeur du FII serait de 11 Md€ à fin décembre 2020, et de 9,9 Md€ à fin janvier 2021.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 #### 3.3.2 Des recettes dont la stabilité n’est pas garantie
 
@@ -901,7 +859,6 @@ Concernant les intérêts sur la partie en numéraire déposée au Trésor, l’
 [^49]: 49 Le dividende TSA perçu par l’EPIC en juin 2020 se compose de 33 M€ correspondant à l’acompte sur dividende 2019 que TSA a perçu de Thalès (il n’y a pas eu de versement de solde sur dividende au titre de l’année 2019 à TSA par Thalès), et de 33 M€ correspondant à des réserves de résultat des exercices antérieurs. 50 244 M€ selon l’EPIC Bpifrance (en dépit de la situation d’EDF qui avait justifié selon l’APE un financement d’urgence de 1 Md€ en septembre 2020), soit un total de recettes attendues de 331 M€. 51 Arrêté relatif à l’ouverture d’un compte rémunéré au nom de l’établissement public Bpifrance dans le cadre de la constitution du FII.
 
 <!-- p. 49 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE -->
 
 PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 49 rendement de l’obligation assimilable du Trésor (OAT) à 50 ans est inférieur à ce taux, que la rémunération du compte sera ajustée à la baisse pour l’avenir et que le trop-perçu des années 2018 à 2022 sera repris52. Or, la crise sanitaire et les actions des banques centrales ont contribué à maintenir très basses les courbes de taux souverains, une grande partie de la courbe française étant toujours en territoire négatif53. Ces conditions risquant de se maintenir au moins sur 2021, il est aujourd’hui envisageable que le taux de l’OAT 50 ans soit inférieur à 2,5 % d’ici fin 2022, enclenchant ainsi le mécanisme de révision.
 
@@ -929,7 +886,6 @@ De 2018 à 2020, sur un montant total de revenus perçus de 662,7 M€ et un mon
 [^52]: 52 Cette reprise serait imputée sur les intérêts à venir à partir de la révision le 1er janvier 2023 et lissée sur 50 ans. Cf. article 2 de la convention du 6 septembre 2018 entre l’État et l’EPIC BPIFRANCE établie en application de l’article 3 de l’arrêté du 7 août 2018. 53 Pour l’OAT à 30 ans, maturité la plus élevée pour laquelle la Banque de France publie chaque jour les taux indicatifs, le taux est à 0,4180 % au 26 janvier 2021. L’AFT a émis le 19 janvier 2021 une OAT à 50 ans à un taux de 0,593%.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Au moment de la mise en place du confinement en mars 2020, la programmation d’engagement était de 750 M€ sur trois ans. La révision à la baisse des revenus attendus en 2020 a conduit à la fin de l’année à réduire la programmation de l’année à 162,4 M€, en s’ajustant par rapport aux engagements réellement pris.
 
@@ -938,7 +894,6 @@ Les dépenses bénéficient surtout à des programmes déjà engagés et financ�
 [^54]: 54 Cf. à cet égard la présentation faite lors du premier conseil de l’innovation le 18 juillet 2018 (https://www.entreprises.gouv.fr/files/files/directions_services/politique-et-enjeux/innovation/dossier-presse-conseil-innovation.pdf). Il était alors indiqué que le plan Deep tech bénéficierait de 70 M€ par an. 55 Ce qui, au demeurant, ne figure pratiquement jamais dans la communication de Bpifrance (cf. les pages web sur la deep tech par exemple).
 
 <!-- p. 51 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE -->
 
 PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 51
 
@@ -968,7 +923,6 @@ Enfin, le FII a servi à régler des dépenses de fonctionnement. Si les commiss
 [^56]: 56 Bourses French tech emergence. 57 550 000 € avaient déjà été versés en 2019, soit un total de 1,637 M€ (dont 66 % de masse salariale selon le SGPI, 80 % selon l’EPIC) ; sur ce montant, 1,287 M€ étaient consommés au 31 décembre 2020 (source : SGPI). 58 Décision du 25 juin 2020, sur le fondement d’une convention signée avec le Premier ministre le 19 mars 2019 aux termes de laquelle le SGPI assure une mission « d’assistance
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 *
 
@@ -979,7 +933,6 @@ Au vu de ces constats, la Cour réitère sa recommandation de supprimer du FII e
 administrative » pour le compte de l’EPIC (par exemple pour présenter les décisions prises par le conseil de l’innovation ou préparer le budget, les décisions et le rapport annuel du fonds). L’administration en charge des PIA se trouve ici dans une relation d’exécution par rapport à l’un des opérateurs des PIA.. 59 Cf. article 4.2. Emploi des revenus de la convention État-EPIC Bpifrance du 15 janvier 2018 ainsi que l’article 6.2 Frais de gestion.
 
 <!-- p. 53 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE -->
 
 PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 53
 
@@ -996,7 +949,6 @@ De plus, la multiplication des interventions en fonds propres via le CAS PFE ent
 [^60]: 60 Cour des comptes, Les finances publiques : pour une réforme du cadre organique et de la gouvernance, rapport public thématique, novembre 2020, p. 115 (chapitre III – Assurer l’unité, l’universalité et l’efficience du budget de l’État).
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Il convient de rappeler que l’Union européenne (à partir du budget européen ou via la Banque européenne d’investissement et le Fonds européen d’investissement) intervient aussi de façon croissante par des instruments en fonds propres pour des montants non négligeables en suivant des objectifs et des cibles souvent comparables et en s’appuyant sur les mêmes opérateurs publics et privés. Ces questions, déjà soulevées par la Cour dans les NEB pour 2018 et 201962, prennent une acuité renforcée avec le plan de relance, l’État ayant décidé dans le PIA 4 d’accroître encore ce type d’interventions.
 
@@ -1009,7 +961,6 @@ Une réflexion de fond sur l’avenir du CAS, indissociable d’une appréciatio
 [^61]: 61 Les interventions à partir du programme 358 font d’ailleurs l’objet d’indicateurs de performance spécifiques, distincts de ceux du programme 731. 62 Ainsi que dans son référé de 2019 sur La mise en œuvre en France du plan d’investissement pour l’Europe. 63 À l’exception des informations comptables du CGE.
 
 <!-- p. 55 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE -->
 
 PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 55
 
@@ -1026,7 +977,6 @@ Le budget de l’État, résultats et gestion 2019, NEB CAS PFE, https://www.cco
 Certification des comptes de l’État de 2019, mai 2020 https://www.ccomptes.fr/fr/publications/certification-des-comptes-2019-de-letat
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 <!-- tableau id=p056-t194 pages=56 -->
 - **Titre** : Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2019
@@ -1039,7 +989,6 @@ Certification des comptes de l’État de 2019, mai 2020 https://www.ccomptes.fr
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE -->
 
 PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 57
 
@@ -1052,7 +1001,6 @@ Le fonds pour l’innovation et l’industrie est maintenu Refus partiel
 4
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 #### Annexe n° 3 : Comparaison internationale des pratiques de gestion des participations publiques – source OCDE
 
@@ -1074,7 +1022,6 @@ Le niveau de centralisation des décisions varie donc fortement d’un pays à l
 64 OECD (2020), “Organising the State Ownership Function”, http://www.oecd.org/corporate/organising-state-ownership-function.pdf.
 
 <!-- p. 59 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE -->
 
 PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 59
 

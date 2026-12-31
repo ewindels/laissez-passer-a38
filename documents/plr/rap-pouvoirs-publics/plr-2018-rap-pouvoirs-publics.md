@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2018
 
@@ -71,7 +70,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Pouvoirs publics
 
@@ -82,7 +80,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 Récapitulation des crédits 8
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Pouvoirs publics PLR 2018 -->
 
 Mission RÉCAPITULATION DES CRÉDITS
 
@@ -116,7 +113,6 @@ Mission RÉCAPITULATION DES CRÉDITS
 ### PRÉSIDENCE DE LA RÉPUBLIQUE
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Présidence de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLR 2018 -->
 
 La présente annexe explicative est jointe au projet de loi de règlement conformément aux termes de l’article 115-II de la loi de finances pour 2002.
 
@@ -145,7 +141,6 @@ Le plan comptable de la présidence est entré en application pour l’examen de
 Par ailleurs, les règles applicables aux immobilisations corporelles sont compatibles avec les normes comptables de l’État.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2018 ÉLÉMENTS RELATIFS AUX DOTATIONS Présidence de la République 11 -->
 
 ### PRÉSENTATION BUDGÉTAIRE
 
@@ -208,7 +203,6 @@ Les dépenses d’investissement ont été maîtrisées.
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Présidence de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLR 2018 -->
 
 ### A - Les dépenses de personnel (69,56 M€ en AE et en CP)
 
@@ -260,7 +254,6 @@ Le montant de dépenses 2018 en AE est en hausse par rapport à l’exécution 2
 Le montant des CP (20,01 M€) inclut des dépenses 2017 payées en 2018, notamment l’ETEC à hauteur de 3,44 M€.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2018 ÉLÉMENTS RELATIFS AUX DOTATIONS Présidence de la République 13 -->
 
 Le niveau des dépenses pour l’année 2018 s’explique par un très fort niveau d’engagement et de consommation des crédits des déplacements internationaux et ultramarins. Le coût des déplacements internationaux est de 12,9 M€ en AE, dont 6,3 M€ d’ETEC. Quant aux déplacements en outre-mer, ils représentent 2,14 M€ en AE, dont 1,26 M€ d’ETEC.
 
@@ -307,7 +300,6 @@ Cette augmentation de la dépense en 2018 est liée à plusieurs facteurs :
 1La nomenclature par destination est un référentiel budgétaire. Elle est décomposée en 2 rubriques et 8 sous-rubriques, permettant ainsi de connaître la finalité de la dépense.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Présidence de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLR 2018 -->
 
 - l’activité soutenue des services (les « moyens généraux » augmentent de 34,68 % en CP. Cette évolution à la hausse des « moyens généraux » est aussi corrélée à une augmentation de l’activité du Palais (hors réception, avec également la remise en service du fort de Brégançon comme résidence présidentielle après 4 ans d’inactivité) ;
 
@@ -361,7 +353,6 @@ Les destinations sont communes à celles utilisées pour les dépenses de foncti
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2018 ÉLÉMENTS RELATIFS AUX DOTATIONS Présidence de la République 15 -->
 
 ### EXÉCUTION 2018 EN RECETTES
 
@@ -403,7 +394,6 @@ Le volume des crédits de paiement 2018 (110,29 M€) est financé par la dotati
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Présidence de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLR 2018 -->
 
 <!-- tableau id=p016-t128 pages=16 -->
 - **Titre** : PRÉSENTATION COMPTABLE
@@ -443,7 +433,6 @@ Le volume des crédits de paiement 2018 (110,29 M€) est financé par la dotati
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2018 ÉLÉMENTS RELATIFS AUX DOTATIONS Présidence de la République 17 -->
 
 <!-- tableau id=p017-t113 pages=17 -->
 | PRODUITS (en €) | 2018 | 2017 | EVOLUTION |
@@ -507,7 +496,6 @@ Le volume des crédits de paiement 2018 (110,29 M€) est financé par la dotati
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Présidence de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLR 2018 -->
 
 Conformément au règlement budgétaire et comptable applicable à la présidence de la République, la présentation des comptes distingue désormais la comptabilité budgétaire et la comptabilité générale.
 
@@ -522,7 +510,6 @@ L’exécution comptable présente, quant à elle, un résultat déficitaire de 
 ### ASSEMBLÉES PARLEMENTAIRES
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLR 2018 -->
 
 ## ASSEMBLÉE NATIONALE
 
@@ -538,7 +525,6 @@ L'utilisation de la dotation de l'Assemblée et les résultats de son exécution
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2018 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 21 -->
 
 ## SÉNAT
 
@@ -556,7 +542,6 @@ L’utilisation de la dotation du Sénat et les résultats de son exécution bud
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLR 2018 -->
 
 ## LA CHAÎNE PARLEMENTAIRE
 
@@ -579,7 +564,6 @@ L’utilisation de la dotation de la chaîne parlementaire et les résultats des
 ### CONSEIL CONSTITUTIONNEL
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Conseil constitutionnel ÉLÉMENTS RELATIFS AUX DOTATIONS PLR 2018 -->
 
 ### SITUATION D’ENSEMBLE
 
@@ -646,7 +630,6 @@ Les dépenses sont supérieures à la dotation du fait, notamment, de dépenses 
 Les dépenses d’investissement sont supérieures à la dotation. Ceci s’explique pour l’essentiel par des dépenses de travaux au 3e étage et de son aménagement ainsi que du renouvellement des logiciels et du matériel informatique dans le cadre de la transformation numérique.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2018 ÉLÉMENTS RELATIFS AUX DOTATIONS Conseil constitutionnel 25 -->
 
 ### CONCLUSION
 
@@ -671,7 +654,6 @@ Le solde budgétaire au 31 décembre 2018 est déficitaire de 1 365 869,02 €.
 ### COUR DE JUSTICE DE LA RÉPUBLIQUE
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Cour de justice de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLR 2018 -->
 
 Les crédits alloués à la Cour de justice de la République sont destinés à permettre le fonctionnement continu de l’institution.
 

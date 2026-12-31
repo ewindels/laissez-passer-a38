@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2019
 
@@ -70,7 +69,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Pouvoirs publics
 
@@ -79,7 +77,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## POUVOIRS PUBLICS
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Pouvoirs publics Mission RÉCAPITULATION DES CRÉDITS PLR 2019 -->
 
 # RÉCAPITULATION DES CRÉDITS
 
@@ -123,7 +120,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2019 PRÉSIDENCE DE LA RÉPUBLIQUE Pouvoirs publics Mission 9 -->
 
 # PRÉSIDENCE DE LA RÉPUBLIQUE
 
@@ -152,7 +148,6 @@ Le référentiel comptable de la présidence de la République résulte du princ
 Le plan comptable de la présidence se distingue du plan comptable de l’État en raison des spécificités de l’action de la présidence de la République comme l’action diplomatique en France (accueil d’autorités étrangères) et à l’international ou l’activité nationale, en lien avec les élus et les citoyens.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Pouvoirs publics Mission PRÉSIDENCE DE LA RÉPUBLIQUE PLR 2019 -->
 
 ## PRÉSENTATION BUDGÉTAIRE
 
@@ -175,7 +170,6 @@ Les dépenses sont détaillées ci-après par nature de dépenses et par destina
 S’agissant des dépenses de personnel, conformément à la règle budgétaire selon laquelle le montant des autorisations d’engagement est égal au montant des crédits de paiement, la présentation budgétaire fait apparaître un montant correspondant aux dépenses engagées et payées, soit 70 974 860 €.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2019 PRÉSIDENCE DE LA RÉPUBLIQUE Pouvoirs publics Mission 11 -->
 
 Les dépenses de personnel se sont élevées à 70,97 M€, contre 69,56 M€ en 2018, soit une augmentation de seulement 1,42 M€ (+ 2 %). Cette variation marque une nette décélération dans le rythme d’évolution de ce poste de dépenses si on la compare avec la hausse enregistrée en 2018 (+ 4,61 M€, soit + 7,1 % entre 2017 et 2018).
 
@@ -206,7 +200,6 @@ Les dépenses liées aux prestations de l’ETEC sont en baisse (5,80 M€ en 2
 L’intensification des efforts d’anticipation des réservations, tant en ce qui concerne les transports, que l’hébergement et la location de moyens sur place (véhicules notamment), ainsi qu’un travail de rationalisation des processus de préparation et de réalisation des déplacements conduit dans le cadre du plan de transformation de la présidence à travers notamment la création de la direction des opérations, ont également contribué à renforcer le suivi et le pilotage de ces dépenses en 2019 et pour les prochains exercices.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Pouvoirs publics Mission PRÉSIDENCE DE LA RÉPUBLIQUE PLR 2019 -->
 
 ## C - Les dépenses de fonctionnement courant des services (15,81 M€ AE et 15,89 M€ CP)
 
@@ -231,7 +224,6 @@ Les dépenses d’investissement sont légèrement supérieures (+2,38 %) à la
 [^1]: [1] La nomenclature par destination est un référentiel budgétaire. Elle est décomposée en 2 rubriques et 8 sous-rubriques, permettant ainsi de connaître la finalité de la dépense.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2019 PRÉSIDENCE DE LA RÉPUBLIQUE Pouvoirs publics Mission 13 -->
 
 ## S’agissant des investissements portant sur les télécommunications, l’informatique et le numérique (2,97 M€ en AE et 2,49 M€ en CP), les principaux projets sont :
 
@@ -280,7 +272,6 @@ La dotation de la présidence (103 M€) est identique à celle de 2018. Elle e
 Les recettes propres encaissées progressent de 1,63 M€ en 2018 à 2,53 M€ en 2019 (+ 0,90 M€, soit + 55 %).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Pouvoirs publics Mission PRÉSIDENCE DE LA RÉPUBLIQUE PLR 2019 -->
 
 Les recettes liées aux événements augmentent de 1,24 M€ à la suite du remboursement :
 
@@ -305,7 +296,6 @@ Le compte de résultat qui rapproche les charges et les produits de l’exercice
 Les charges 2019 s’établissent à 105,33 M€ (contre 108,88 M€ en 2018) et les produits à 106,32 M€ (contre 105,07 M€ en 2018).
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2019 PRÉSIDENCE DE LA RÉPUBLIQUE Pouvoirs publics Mission 15 -->
 
 ## CHARGES
 
@@ -326,7 +316,6 @@ La dotation annuelle s’établissait à 103 M€ en loi de finances 2019, iden
 Les produits propres ou produits avec contrepartie directe représentent 2,48 M€ en 2019 (1,28 M€ en 2018), soit + 93 % par rapport à 2018. L’augmentation des recettes a pour principale origine le remboursement de dépenses liées à certains événements.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Pouvoirs publics Mission PRÉSIDENCE DE LA RÉPUBLIQUE PLR 2019 -->
 
 Le remboursement attendu des ministères et des autres organismes publics comprend les remboursements de la coordination nationale du renseignement et de la lutte contre le terrorisme (CNRLT), qui sont passés de 0,18 M€ en 2018 à 0,06 M€. En 2018, les produits étaient plus importants en raison de l’installation de la CNRLT à l’hôtel de Marigny.
 
@@ -349,7 +338,6 @@ L’exécution budgétaire présente un excédent de trésorerie à hauteur de 1
 L’exécution comptable présente, quant à elle, un résultat comptable bénéficiaire de 986 733,87 €.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2019 ASSEMBLÉE NATIONALE Pouvoirs publics Mission 17 -->
 
 # ASSEMBLÉES PARLEMENTAIRES
 
@@ -367,7 +355,6 @@ L'utilisation de la dotation de l'Assemblée et les résultats de son exécution
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Pouvoirs publics Mission SÉNAT PLR 2019 -->
 
 ## SÉNAT
 
@@ -385,7 +372,6 @@ L’utilisation de la dotation du Sénat et les résultats de son exécution bud
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2019 LA CHAÎNE PARLEMENTAIRE Pouvoirs publics Mission 19 -->
 
 ## LA CHAÎNE PARLEMENTAIRE
 
@@ -402,7 +388,6 @@ L’utilisation de la dotation de la chaîne parlementaire et les résultats des
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Pouvoirs publics Mission CONSEIL CONSTITUTIONNEL PLR 2019 -->
 
 # CONSEIL CONSTITUTIONNEL
 
@@ -463,7 +448,6 @@ Les dépenses sont inférieures à la prévision.
 Les dépenses sont supérieures à la prévision, ce qui s’explique principalement par le coût des dépenses relatives à la poursuite de la transformation numérique et les appels à projet pour la QPC 2020.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2019 CONSEIL CONSTITUTIONNEL Pouvoirs publics Mission 21 -->
 
 <!-- tableau id=p021-t159 pages=21 -->
 - **Titre** : Chapitre IV : Investissement
@@ -492,7 +476,6 @@ Le solde budgétaire au 31 décembre 2019 est déficitaire de 1 083 937,88 �
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Pouvoirs publics Mission COUR DE JUSTICE DE LA RÉPUBLIQUE PLR 2019 -->
 
 # COUR DE JUSTICE DE LA RÉPUBLIQUE
 

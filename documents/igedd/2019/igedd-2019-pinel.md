@@ -80,7 +80,6 @@ Avec la participation de
 #### - NOVEMBRE 2019 -
 
 <!-- p. 5 -->
-<!-- entete-page: Synthèse -->
 
 ## SYNTHÈSE
 
@@ -108,7 +107,6 @@ Les principaux constats de la mission sont :
 - pour les collectivités : l’automaticité de la réduction fiscale ignore les priorités des politiques locales de l’habitat, notamment en termes de localisation fine, de nombre et de types de logements. Les collectivités rencontrées ont également signalé l’impact en matière de dégradation de copropriétés voire de quartiers ;
 
 <!-- p. 6 -->
-<!-- entete-page: Synthèse -->
 
 - pour le particulier : l’attrait de la réduction fiscale semble masquer dans la moitié des cas, un rendement net global négatif au bout de 9 ans hors effet de la hausse du prix de l’immobilier. Ce rendement s’explique notamment par une décote de 30 % des prix de l’ancien par rapport au neuf ;
 
@@ -145,7 +143,6 @@ Dans les deux cas, le contingent aidé serait réparti au niveau infrarégional 
 Enfin, même si leur potentiel reste à ce jour limité et leur activité géographiquement très ciblée, il devrait être recherché une plus grande implication des investisseurs institutionnels qui produisent des logements intermédiaires à un moindre coût pour les finances publiques avec l’avantage d’une gestion professionnelle de ces logements.
 
 <!-- p. 7 -->
-<!-- entete-page: Rapport -->
 
 ## SOMMAIRE
 
@@ -172,7 +169,6 @@ Enfin, même si leur potentiel reste à ce jour limité et leur activité géogr
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: Rapport -->
 
 <!-- sommaire -->
   - La dépense fiscale n’atteint pas son objectif en matière de modération des loyers, les plafonds de loyers pertinents dépendant des caractéristiques locales — p. 13
@@ -198,7 +194,6 @@ Enfin, même si leur potentiel reste à ce jour limité et leur activité géogr
 <!-- /sommaire -->
 
 <!-- p. 9 -->
-<!-- entete-page: Rapport -->
 
 ##### LE FONCIER ET ACCÉLÈRE LA MISE EN CHANTIER DES PROGRAMMES
 
@@ -228,7 +223,6 @@ Enfin, même si leur potentiel reste à ce jour limité et leur activité géogr
 <!-- /sommaire -->
 
 <!-- p. 11 -->
-<!-- entete-page: Rapport -->
 
 ## INTRODUCTION
 
@@ -265,7 +259,6 @@ Après avoir rappelé le contexte du logement locatif et des dispositifs d’aid
 À partir de ces différents constats, la mission esquisse des pistes d’évolution du dispositif. En raison du délai contraint de la mission, les propositions pourraient utilement bénéficier d’analyses complémentaires, pour préciser leurs modalités de mises en œuvre, tant juridiques et financières qu’organisationnelles.
 
 <!-- p. 12 -->
-<!-- entete-page: Rapport -->
 
 ### 1. Le dispositif Pinel soutient l’investissement des particuliers dans la construction de logements locatifs intermédiaires en zones tendues
 
@@ -294,7 +287,6 @@ Les logements locatifs privés sont essentiellement détenus par des particulier
 [^4]: 4 Source : Ministère chargé du logement, CGDD/SDES, Compte du logement 2018.
 
 <!-- p. 13 -->
-<!-- entete-page: Rapport -->
 
 Depuis le 1er janvier 2014, les investisseurs institutionnels bénéficient d’avantages fiscaux pour construire des logements intermédiaires et les utilisent de manière croissante : de 460 logements en 2014 à 9 266 en 20186, à comparer toutefois avec l’estimation du nombre de logements Pinel calculé par la mission qui est d’au moins 77 000 logements pour 2017 (cf. 1.5.1).
 
@@ -325,7 +317,6 @@ Sur la même période, l’augmentation du revenu disponible brut par ménage es
 [^8]: 8 « Le logement locatif intermédiaire s’installe dans le paysage francilien », pars 2019, Institut d’aménagement et d’urbanisme (IAU) d’Île-de-France
 
 <!-- p. 14 -->
-<!-- entete-page: Rapport -->
 
 Le rapport entre les loyers du parc privé et les revenus des ménages qui l’occupent évolue de manière encore plus marquée, en raison notamment de la plus faible progression des revenus moyens des ménages locataires. Ce taux d’effort a augmenté, passant de 23,6 % en 2001 à 28,4 % en 20139.
 
@@ -362,7 +353,6 @@ Tableau 1 : exemples d’écarts entre les loyers de marché et le plafond de lo
 [^11]: 11 Le loyer plafond PLS est défini en 2018 comme suit : 13,18 €/m² en zone A bis, 10,15 €/m² en zone A, 8,74 €/m² en zone B1, 8,38 €/m² en zone B2, 7,78 €/m² en zone C.
 
 <!-- p. 15 -->
-<!-- entete-page: Rapport -->
 
 #### Par rapport à ses prédécesseurs, le dispositif Pinel, plus souple, a été recentré sur les zones tendues depuis 2018
 
@@ -405,7 +395,6 @@ Le dispositif Pinel a été recentré sur les zones tendues et quelques zones pa
 [^13]: 13 160 communes étaient couvertes par un CRSD en 2018.
 
 <!-- p. 16 -->
-<!-- entete-page: Rapport -->
 
 Carte 1 : découpage du territoire en zones A, A bis, B1, B2 et C
 
@@ -424,7 +413,6 @@ Le dispositif Pinel a été complété en 2019 par un dispositif pour l’ancien
 [^15]: 15 Le cas particulier d’un ménage achetant plusieurs logements l’année A et ceux-ci étant achevés une même année B, se traduit, dans les déclarations fiscales par une donnée unique. Il ne peut être distingué de l’achat d’un unique logement de prix égal à la somme des prix des logements multiples. Aussi, le nombre d’investissement est-il un minorant du nombre de logements acquis et achevés.
 
 <!-- p. 17 -->
-<!-- entete-page: Rapport -->
 
 Le cycle de production des opérations de promotion immobilière, et le fait que la déclaration fiscale intervienne une fois le logement construit et loué, entraînent un décalage important, jusqu’à cinq ans, entre la réalisation de l’investissement par le particulier, notamment quand l’achat se fait sur plans, dans le cadre d’une vente future en l’état d’achèvement, et sa déclaration au titre du dispositif Pinel (cf. graphique 1).
 
@@ -464,7 +452,6 @@ Aussi, la mission estime que le nombre de logements acquis entre 2014 et 2017 et
 Les logements achetés avec les dispositifs fiscaux entre 2014 et 2017 représentent donc 48 % des réservations de logements (ECLN) et 32 % du nombre de logements groupés et collectifs privés autorisés (Sit@del et Sisal) sur la même période.
 
 <!-- p. 18 -->
-<!-- entete-page: Rapport -->
 
 ##### 1.5.2. Les logements Pinel déclarés entre 2014 et 2016 se répartissent dans les principales métropoles françaises et, pour une majorité, en zone B1
 
@@ -481,7 +468,6 @@ Source : Mission avec l’application Magrit.
 [^16]: 16 Ces déclarations 2044 EB ne sont disponibles, à la date de la mission, pour analyse statistique que pour les années 2014 à 2016, contrairement aux déclarations de revenus (2042 et 2042C), qui permettent de dénombrer les Pinel et qui sont disponibles pour analyse statistique jusqu’en 2017
 
 <!-- p. 19 -->
-<!-- entete-page: Rapport -->
 
 En matière de localisation des investissements Pinel par rapport au zonage :
 
@@ -530,7 +516,6 @@ Source : Données DGFiP, traitement par le pôle science des données de l’IGF
 [^17]: 17 Source : annuaire statistique 2017 de la DGFiP, portant sur les revenus 2016.
 
 <!-- p. 20 -->
-<!-- entete-page: Rapport -->
 
 ##### 1.6.2. La moitié des investisseurs Pinel achètent dans leur département de résidence et un tiers dans une région administrative différente
 
@@ -549,7 +534,6 @@ leur région
 Source : Données DGFiP, calculs mission d’après les travaux du pôle science des données de l’IGF, Magrit.
 
 <!-- p. 21 -->
-<!-- entete-page: Rapport -->
 
 Pour déterminer la localisation des logements des particuliers achetant loin de leur domicile, la mission a fait les mêmes analyses en se plaçant du point de vue des logements Les départements dans lesquels résident moins de 40 % des particuliers qui y ont investi en Pinel :
 
@@ -576,7 +560,6 @@ Les évolutions du dispositif que préconise la mission contribueront à amélio
 Le coût des nombreux dispositifs fiscaux visant à aider les investissements immobiliers locatifs a varié entre les dispositifs et dans le temps (cf. graphique 3). On note en particulier que certains dispositifs éteints continuent d’avoir des coûts importants pour l’État pendant de nombreuses années. En outre, sur la période 2005-2018, les coûts totaux du dispositif ont été multipliés par quatre.
 
 <!-- p. 22 -->
-<!-- entete-page: Rapport -->
 
 Graphique 3 : Coûts budgétaires des dispositifs d’investissement locatif depuis 2005
 
@@ -603,7 +586,6 @@ Cette estimation compare le coût de l’avantage fiscal aux recettes de TVA li�
 [^20]: 20 Étude PrimeView, d’évaluation de l’efficacité passée, actuelle et future des dispositifs fiscaux incitatifs soutenant l’investissement immobilier neuf locatif en France, septembre 2019.
 
 <!-- p. 23 -->
-<!-- entete-page: Rapport -->
 
 La mission a réalisé une première estimation en comparant le rendement fiscal de l’ensemble des flux d’un investissement Pinel à ce que ces flux seraient devenus en l’absence d’investissement locatif. Elle signale que les hypothèses de comportements des bailleurs et locataires sont celles qui ont le plus d’impact sur le résultat de cette estimation. Aussi, la mission a effectué ces calculs avec plusieurs hypothèses :
 
@@ -628,7 +610,6 @@ Pour évaluer l’impact du dispositif en matière de réduction de loyer, la mi
 [^21]: 21 La mission a utilisé les données des OLL, fournies pour 4 surfaces de logement, pour évaluer le prix de marché d’un logement (locataires ayant emménagé depuis moins d’an an) d’une surface donnée.
 
 <!-- p. 24 -->
-<!-- entete-page: Rapport -->
 
 Encadré 1 : Effet de la qualité du parc sur le prix de marché auquel comparer les plafonds Pinel
 
@@ -661,7 +642,6 @@ Le dispositif Pinel a pour objectif de produire des logements à loyer interméd
 Or il apparaît de fortes hétérogénéités entre les loyers des communes d’une même zone. Par exemple, pour la zone B1, l’écart de loyer entre la ville la plus chère (Grenoble) et la ville la moins chère (Clermont-Ferrand) varie de 21 à 28 % selon la taille des appartements.
 
 <!-- p. 25 -->
-<!-- entete-page: Rapport -->
 
 Les plafonds de loyer Pinel (11,40 €/m² pour un T2 de 44 m² et 10,04 €/m² pour un T3 de 64 m² en B1 en 2017) sont au milieu de la fourchette des loyers médians et moyens des villes de la zone22. Ainsi, en B1, les appartements construits dans certaines villes (Nancy, Clermont-Ferrand) ne seront pas contraints par le loyer plafond Pinel, alors qu’il en va différemment dans d’autres villes de la zone (La Rochelle ou Grenoble). L’effort de modération demandé aux investisseurs peut donc être variable au sein d’une même zone.
 
@@ -676,7 +656,6 @@ Les zones 1 à 7 sont exclusivement composées de communes en zone B1 (au titre 
 [^22]: 22 Les plafonds de loyer sont conçus pour s’appliquer à toutes les communes d’une même zone et ne peuvent donc être aussi contraignants pour les communes avec les loyers les plus bas qu’ils le sont pour les communes avec les loyers les plus élevés de la zone,
 
 <!-- p. 26 -->
-<!-- entete-page: Rapport -->
 
 Graphique 4 : Dispersion des loyers de marché des appartements T2 (en €/m² hors charges)
 
@@ -699,7 +678,6 @@ Pour être pertinents, les plafonds de loyers doivent être modulés au niveau l
 [^23]: 23 Cf. le deuxième alinéa du III de l’article 199 novovicies du CGI.
 
 <!-- p. 27 -->
-<!-- entete-page: Rapport -->
 
 #### La construction d’un logement financé par un particulier dans le cadre du Pinel coûte 35 % plus cher à l’État qu’un financement par un investisseur institutionnel mais permet une couverture géographique plus grande
 
@@ -716,7 +694,6 @@ Carte 5 : Localisation des logements intermédiaires des investisseurs instituti
 Source : Mission d’après Magrit et base Galion. 24 L’un des investisseurs institutionnels rencontrés a en effet indiqué à la mission qu’il effectuait ses « investissements dans les marchés les plus tendus, avec donc une sélectivité forte sur le territoire (1 % des zones d’investissement) ».
 
 <!-- p. 28 -->
-<!-- entete-page: Rapport -->
 
 ### 3. Pour les collectivités territoriales, la construction soutenue par le Pinel n’est pas maîtrisable et ne répond pas toujours aux besoins locaux
 
@@ -745,7 +722,6 @@ On note ainsi deux périodes distinctes :
 - depuis 2010, alors que les ventes ont repris en zones A et B1 pour dépasser, à partir de 2016, les ventes de l’année 2007, celles des zones B2 et C sont restées à un niveau faible. La zone B2 suit, toutefois, à un niveau plus faible qu’auparavant, les tendances des zones A et B1.
 
 <!-- p. 29 -->
-<!-- entete-page: Rapport -->
 
 La zone C a été exclue des dispositifs d’aide fiscale à partir de 2009, sauf agrément qui a concerné 20 communes. On pourrait donc interpréter l’absence de reprise des investissements en zone C par l’exclusion de ce dispositif.
 
@@ -770,7 +746,6 @@ La surface moyenne (55 m²) ou médiane (57 m²) des appartements Pinel est simi
 [^25]: 25 L’extinction du dispositif prévoit que l’éligibilité est possible pour les logements situés dans les communes ayant obtenu un agrément si le permis de construire été déposé avant le 31 décembre 2017 et si le contrat d’acquisition est signé au plus tard le 15 mars 2019.
 
 <!-- p. 30 -->
-<!-- entete-page: Rapport -->
 
 En revanche, la dispersion de la surface des logements autour de la médiane est plus faible en Pinel que pour la moyenne des appartements. Ainsi, l’écart moyen des déciles est de 13 m² en Pinel contre 17 m² pour l’ensemble du parc, et l’écart type est de 16 m² en Pinel contre 21 m² pour l’ensemble du parc. Alors que 65 % des logements Pinel ont une surface comprise entre 40 et 70 m², cette proportion est de 40 % pour les appartements vendus sur le marché.
 
@@ -799,7 +774,6 @@ S’il paraît pertinent de pouvoir affiner la localisation des logements au niv
 [^26]: 26 OLL pour les écarts de loyers, agents immobiliers pour les prix d’acquisition (site meilleursagents.com).
 
 <!-- p. 31 -->
-<!-- entete-page: Rapport -->
 
 #### Les élus s’interrogent sur l’effet du Pinel sur la qualité des logements et l’évolution des copropriétés
 
@@ -834,7 +808,6 @@ Cette étude relève aussi qu’une telle situation se retrouve le plus souvent 
 [^28]: 28 « Les logements produits grâce à l’investissement locatif aidé des ménages - Phase 6 : rapprochement des études sur l’investissement locatif et sur les copropriétés » - CEREMA – Octobre 2014.
 
 <!-- p. 32 -->
-<!-- entete-page: Rapport -->
 
 En revanche, selon les mêmes élus, les investisseurs institutionnels sont comme les bailleurs sociaux plus susceptibles d’entretenir les logements qu’ils détiennent, car moins réticents à financer des travaux exceptionnels qu’ils ont déjà intégrés dans leur plan de financement et leur calcul de rentabilité.
 
@@ -863,7 +836,6 @@ La décote moyenne de l’ancien par rapport au Pinel est ainsi estimée à 32 %
 Ce niveau de décote ne semble pas spécifique au Pinel. À titre d’illustration, le montant moyen des ventes d’appartements hors VEFA est inférieur en moyenne de 28 % aux transactions d’appartements en VEFA, dans la même section cadastrale.
 
 <!-- p. 33 -->
-<!-- entete-page: Rapport -->
 
 La mission a également montré que l’écart de prix entre l’ancien et le neuf était corrélé avec le prix de marché des zones, c’est-à-dire le prix de l’ancien (graphique 7). Lorsque les prix de l’ancien sont inférieurs à 3 000 €/m², l’écart entre le prix au m² des appartements Pinel et le prix du marché décroît. Ainsi, les investisseurs paient une surcote pour logement neuf proportionnellement plus importante dans les zones où les prix de marché sont faibles.
 
@@ -904,7 +876,6 @@ La comparaison est à l’avantage du Pinel, qui présente, hors effet revente, 
 [^29]: 29 Les travaux exceptionnels s’élèvent à environ 15 % du montant des loyers. Le montant du loyer perçu dans un logement ancien, de surface plus importante, est également inférieur au loyer perçu dans le logement Pinel et correspond à un taux de rendement brut de 6 % du prix d’achat.
 
 <!-- p. 34 -->
-<!-- entete-page: Rapport -->
 
 Par ailleurs, la mission a comparé le rendement annuel d’un investissement Pinel type à celui d’un investissement financier qui présenterait le même rendement net avant impôt. Cette analyse permet de mesurer l’impact des différences de fiscalité applicable : d’une part, un régime immobilier aidé (Pinel) et, d’autre part, un régime de droit commun pour les revenus mobiliers.
 
@@ -939,7 +910,6 @@ Au moment de l’acquisition, le prix de l’immobilier ancien s’élevait à 2
 [^31]: 31 Selon les travaux de la mission à partir des données de DVF, le prix d’un logement construit il y a 10 ans ne diffère pas significativement du prix moyen des logements situés dans la même section cadastrale.
 
 <!-- p. 35 -->
-<!-- entete-page: Rapport -->
 
 <!-- tableau id=p035-t089 pages=35 -->
 - **Titre** : Tableau 5 : Rendement global des investissements selon les prix de vente de l’immobilier
@@ -986,7 +956,6 @@ Les coûts relatifs au foncier représentent en moyenne 26 % de l’ensemble des
 La mission, appuyé par le pôle science des données de l’IGF, a estimé, sur les parcelles ayant conduit à des logements Pinel, le prix du foncier, d’une part en prix au m² de terrain, et, d’autre part en prix au m² des logements vendus (estimation de la charge foncière).
 
 <!-- p. 36 -->
-<!-- entete-page: Rapport -->
 
 Les prix médians et moyens sont de :
 
@@ -1013,7 +982,6 @@ Selon les entretiens conduits par la mission, les investisseurs Pinel semblent m
 Dans les zones éligibles, il semble raisonnable de penser que la concurrence entre promoteurs les incite à concevoir des programmes qui attirent des investisseurs Pinel, ce qui peut amener une certaine standardisation des logements construits (cf. 3.2.1) voire une réduction de leur qualité (cf. 3.3).
 
 <!-- p. 37 -->
-<!-- entete-page: Rapport -->
 
 Par ailleurs, les promoteurs rencontrés par la mission ont indiqué que les particuliers investissant en Pinel supportaient une partie des coûts des logements sociaux, dont le prix de vente au sein d’un même programme est très inférieur. Les élus interrogés sont partagés sur cette analyse. La mission a cherché à objectiver ce mécanisme, sans pouvoir conclure. Si l’on répartit les coûts de manière uniforme entre tous les logements, un subventionnement du secteur social par le secteur libre apparaît mécaniquement. Si l’on décompose les coûts et applique le modèle économique du « compte à rebours » décrit supra, et si les contraintes liées au logement social sont connues à l’avance, il n’apparaît pas de subventionnement du secteur social par le secteur libre.
 
@@ -1036,7 +1004,6 @@ Afin d’objectiver l’importance des dispositifs de type Pinel dans les réser
 Pour cela, la mission a commencé par déterminer la proportion des investissements Pinel qui étaient achetés en VEFA soit, sur la période 2014-2017, près de 82 % des logements Pinel.
 
 <!-- p. 38 -->
-<!-- entete-page: Rapport -->
 
 Le nombre d’investissements Pinel réalisés en VEFA a ensuite été rapproché d’une estimation du nombre total de transactions d’appartements déclarés comme VEFA. La part minimale des logements Pinel dans les VEFA varie ainsi de 41 à 51 % selon les années. La part maximale est de 60 et 62 % des VEFA pour les années où l’estimation du nombre de Pinel est jugée fiable (2014 et 2015)32.
 
@@ -1073,7 +1040,6 @@ D’une part, il cumule de nombreux inconvénients :
 [^32]: 32 Cette proportion monte à 98 % et 167 % pour les années 2016 et 2017. Ceci tend à montrer que la fourchette haute des estimations du nombre de Pinel pour ces années est trop élevée.
 
 <!-- p. 39 -->
-<!-- entete-page: Rapport -->
 
 En outre, plusieurs représentants de collectivités locales rencontrés par la mission ont mis en avant la dégradation plus rapide des copropriétés dans lesquelles la part des investissements locatifs Pinel est importante.
 
@@ -1101,7 +1067,6 @@ Pour répondre à ces objectifs il convient :
 - en autorisant quelques projets ponctuels dans des communes des zones B2 et C ;
 
 <!-- p. 40 -->
-<!-- entete-page: Rapport -->
 
 - de pouvoir cibler les programmes éligibles de manière plus fine :
 - pour que les développements soient mieux coordonnés avec les projets des collectivités ;
@@ -1133,7 +1098,6 @@ La mission recommande d’écarter la seconde option pour deux raisons :
 - soit à l’inverse, avec un zonage national strict, à exclure définitivement certains territoires qui peuvent avoir des besoins très ponctuels.
 
 <!-- p. 41 -->
-<!-- entete-page: Rapport -->
 
 #### Des contingents de logement aidés seront attribués localement à des opérations de promotion identifiées et pour des nombres de logements déterminés
 
@@ -1160,7 +1124,6 @@ En premier lieu, le contingent national est défini dans la loi, qui fixe les co
 En second lieu, le contingent est réparti par le préfet de région au niveau infrarégional sur la base des critères prévus par la loi, en tenant compte des besoins remontés par l’ensemble des EPCI de la région. Ces besoins sont exprimés et les arbitrages sont rendus de manière transparente pour l’ensemble des collectivités, par exemple en s’appuyant sur le comité régional de l’habitat et de l’hébergement (CRHH).
 
 <!-- p. 42 -->
-<!-- entete-page: Rapport -->
 
 En dernier lieu, les contingents sont attribués selon les modalités retenues aux différents programmes immobiliers qui respectent les critères.
 
@@ -1191,7 +1154,6 @@ Ce système devra également fournir une information sur la modulation locale de
 [^33]: 33 Codifié à l’article L301-3 du code de la construction et de l’habitation.
 
 <!-- p. 43 -->
-<!-- entete-page: Rapport -->
 
 ##### 6.2.4. L’État sera informé au fur et à mesure de l’utilisation effective des contingents attribués et de leurs caractéristiques
 
@@ -1222,7 +1184,6 @@ Dans cette hypothèse, il conviendrait de s’interroger sur les conditions néc
 [^34]: 34 http://www.financement-logement-social.logement.gouv.fr/bilan-des-logements-aides-2018-a2051.html
 
 <!-- p. 44 -->
-<!-- entete-page: Rapport -->
 
 #### Une plus grande implication des investisseurs institutionnels devrait être recherchée
 
@@ -1241,7 +1202,6 @@ Les entretiens conduits par la mission ont soulevé quelques rigidités pour les
 Le cadre du logement locatif intermédiaire transpose pour les investisseurs institutionnels le dispositif Pinel, dédié aux particuliers. Le dispositif Denormandie, qui favorise la rénovation de l’ancien par des particuliers dans les secteurs « Action cœur de ville », toujours pour une mise en location à loyer intermédiaire, n’a pas son équivalent pour les investisseurs institutionnels. La mission n’a pas étudié ce sujet, qui pourrait être interrogé.
 
 <!-- p. 45 -->
-<!-- entete-page: Rapport -->
 
 À Paris, le 7 novembre 2019
 
@@ -1298,7 +1258,6 @@ Inspectrice des finances
 # Liste des personnes rencontrées
 
 <!-- p. 59 -->
-<!-- entete-page: Annexe II -->
 
 ## SOMMAIRE
 
@@ -1320,7 +1279,6 @@ Inspectrice des finances
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: Annexe II -->
 
 <!-- sommaire -->
 - 4. DÉPLACEMENTS EN RÉGIONS — p. 5
@@ -1365,7 +1323,6 @@ Inspectrice des finances
 <!-- /sommaire -->
 
 <!-- p. 61 -->
-<!-- entete-page: Annexe II -->
 
 ### 1. Administrations
 
@@ -1420,7 +1377,6 @@ Mme Géraldine Ducos, chargée d’études au bureau de l’économie des transp
 - 1 -
 
 <!-- p. 62 -->
-<!-- entete-page: Annexe II -->
 
 #### 1.3. Ministères économiques et financiers
 
@@ -1473,7 +1429,6 @@ Mme Alicia Saoudi, adjointe au chef du bureau du logement, de la ville et des te
 - 2 -
 
 <!-- p. 63 -->
-<!-- entete-page: Annexe II -->
 
 ### 2. Acteurs publics du logement
 
@@ -1526,7 +1481,6 @@ Mme Hélène Pons, secrétaire générale
 - 3 -
 
 <!-- p. 64 -->
-<!-- entete-page: Annexe II -->
 
 ##### 3.1.3. Union nationale des aménageurs (UNAM)
 
@@ -1583,7 +1537,6 @@ M. François-Xavier Schweitzer, directeur de l’habitat social
 - 4 -
 
 <!-- p. 65 -->
-<!-- entete-page: Annexe II -->
 
 ##### 3.2.2. Bouygues immobilier
 
@@ -1632,7 +1585,6 @@ M. Ronan Barbedor, chargé de mission développement des centralités, logement
 - 5 -
 
 <!-- p. 66 -->
-<!-- entete-page: Annexe II -->
 
 ##### 4.1.2. Préfecture de région
 
@@ -1683,7 +1635,6 @@ Mme Élise Demais, directrice de l’ADIL du Morbihan
 - 6 -
 
 <!-- p. 67 -->
-<!-- entete-page: Annexe II -->
 
 ##### 4.1.10. Audiar Rennes
 
@@ -1732,7 +1683,6 @@ M. Yann Gagnier, gérant de Patrimoines de France
 - 7 -
 
 <!-- p. 68 -->
-<!-- entete-page: Annexe II -->
 
 ##### 4.2.6. FFB Occitanie
 
@@ -1787,7 +1737,6 @@ M. Jean-Sébastien Verfaille, directeur général des services
 - 8 -
 
 <!-- p. 69 -->
-<!-- entete-page: Annexe II -->
 
 ##### 4.3.4. Mairie de Templeuve
 
@@ -1840,7 +1789,6 @@ M. Anthony Néant, directeur
 - 9 -
 
 <!-- p. 70 -->
-<!-- entete-page: Annexe II -->
 
 #### 4.5. Ile de France
 

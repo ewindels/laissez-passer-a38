@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2009
 
@@ -106,7 +105,6 @@ Les emplois sont exprimés en équivalents temps plein travaillé (ETPT). On dis
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2009 Mission Défense 7 -->
 
 ### MISSION
 
@@ -117,7 +115,6 @@ Présentation de la programmation pluriannuelle 8
 Récapitulation des crédits 10
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Défense Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2009 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -144,7 +141,6 @@ Au terme des travaux de la commission du Livre Blanc sur la défense et la sécu
 La maîtrise de ces cinq fonctions stratégiques est impérative pour atteindre les objectifs définis par le Président de la République. La réforme de l’organisation du ministère de la défense qui est engagée vise à donner la priorité aux forces opérationnelles en maintenant à leur profit des prestations de soutien de qualité, au meilleur coût. La prochaine loi de programmation militaire pour 2009-2014, qui sera présentée au Parlement avant la fin de l'année 2008, définira les moyens humains, matériels et financiers dont disposera la mission Défense pour les six prochaines années, en cohérence avec la trajectoire financière définie par le Livre Blanc jusqu’en 2020. Elle s’articulera avec le budget triennal 2009-2011, qui garantit sur le moyen terme le montant des ressources financières allouées au ministère de la défense et lui permet d’optimiser la performance de son action. La robustesse de l’exécution de cette loi de programmation sera renforcée par la mise en place d’un comité financier et d’un comité d’investissement, dans le cadre de la réforme de la gouvernance du ministère. La loi de programmation 2009-2014 aura pour premier objectif l'adaptation des formats et des équipements aux nouveaux contrats opérationnels fixés par le Livre Blanc. Elle maintiendra à un haut niveau la protection des français et de notre pays, et consolidera notre ambition européenne et internationale
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Défense 9 -->
 
 La mise en œuvre progressive au sein de la mission "Défense" des réformes résultant de la révision générale des politiques publiques (RGPP), conduira à rationaliser les différentes fonctions d'administration et de soutien des services et des armées tout en libérant des marges de manœuvre financières qui seront intégralement réinvesties au profit de l’effort de défense, et affectées à la modernisation des équipements, ainsi qu’à l’amélioration de la condition du personnel. Dès 2009, les économies dégagées par ces réformes ont permis de rebaser la dotation en carburant opérationnel et la provision OPEX de 50 M€ chacune. Ces réformes se traduiront notamment par :
 
@@ -155,7 +151,6 @@ La mise en œuvre progressive au sein de la mission "Défense" des réformes ré
 L’évolution des crédits de la mission Défense traduit à la fois les résultats des travaux du Livre Blanc sur la défense et la sécurité nationale et de la RGPP. Conformément aux conclusions du Livre Blanc, les marges de manœuvre financières dégagées par les efforts de rationalisation seront entièrement redéployées au sein du budget du ministère, et consacrées à la modernisation des équipements des forces, ainsi qu’à l'amélioration de la condition du personnel. S’agissant des équipements, un effort particulier sera consenti sur les capacités de connaissance et d’anticipation (satellites, radars…) et sur les équipements de protection des forces en intervention. L’ensemble des moyens de la Défense (hors pensions) progressera au rythme de l’inflation sur les trois ans du budget triennal. Cet effort important (+1,7 Md€ en niveau sur la période, soit 3,4 Md€ en masse) nécessitera au-delà des crédits budgétaires, la mobilisation de recettes exceptionnelles. En outre, les besoins supplémentaires de paiements relatifs aux équipements, d’un montant cumulé de 1,7 Md€ sur 3 ans, seront couverts par des recettes exceptionnelles et des financements innovants. Pour conduire sa politique, le ministre de la défense disposera, dans le budget de la mission Défense, de 47 793 M€ d'autorisations d'engagement (AE) et 37 388 M€ de crédits de paiements (CP) au titre du PLF 2009, puis de 37 005 M€ d’AE et 38 063 M€ de CP pour 2010, et enfin de 37 756 M€ d'AE et 38 717 M€ de CP pour 2011. Pour 2009, le montant des autorisations d’engagement (AE) comprend une provision de 9,5 Md€ destinée à procéder à des commandes globales pour certains équipements (avions de combat Rafale, frégates multi-missions…), qui doivent permettre d’obtenir des industriels de meilleurs prix en échange de la plus grande visibilité qui leur est ainsi donnée sur leur plan de charges. Le budget triennal 2009-2011 met pleinement en exergue la volonté du gouvernement de maîtriser les dépenses de l'État par la mise en œuvre des réformes qui s’imposent tout en garantissant le maintien de la capacité des armées à intervenir pour la sécurité de nos concitoyens.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Défense Mission RÉCAPITULATION DES CRÉDITS PLF 2009 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -181,7 +176,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2009 RÉCAPITULATION DES CRÉDITS Mission Défense 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -224,10 +218,8 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Défense Mission RÉCAPITULATION DES CRÉDITS PLF 2009 -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2009 RÉCAPITULATION DES CRÉDITS Mission Défense 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -274,7 +266,6 @@ Avertissement
 # PROGRAMME 144
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2009 Environnement et prospective de la politique de défense Programme n° 144 15 -->
 
 ### PROGRAMME 144
 
@@ -293,7 +284,6 @@ Avertissement
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Environnement et prospective de la politique de défense Programme n° 144 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -320,7 +310,6 @@ La défense doit s'adapter aux risques et menaces, et ainsi, relever l'ensemble 
 ### INDICATEUR 2.1 Taux d’avis émis dans les délais prescrits
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2009 Environnement et prospective de la politique de défense PROJET ANNUEL DE PERFORMANCES Programme n° 144 17 -->
 
 <!-- tableau id=p017-t118 pages=17 -->
 |  |  |
@@ -340,7 +329,6 @@ La défense doit s'adapter aux risques et menaces, et ainsi, relever l'ensemble 
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Environnement et prospective de la politique de défense Programme n° 144 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -387,7 +375,6 @@ La défense doit s'adapter aux risques et menaces, et ainsi, relever l'ensemble 
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 144 Environnement et prospective de la politique de défense 19 -->
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -432,7 +419,6 @@ La défense doit s'adapter aux risques et menaces, et ainsi, relever l'ensemble 
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Environnement et prospective de la politique de défense Programme n° 144 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 <!-- tableau id=p020-t237 pages=20 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -458,7 +444,6 @@ La défense doit s'adapter aux risques et menaces, et ainsi, relever l'ensemble 
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 144 Environnement et prospective de la politique de défense 21 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -491,7 +476,6 @@ Action n°05 (1,10%)
 Action n°06 (5,51%)
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Environnement et prospective de la politique de défense Programme n° 144 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -510,7 +494,6 @@ Participent ainsi au programme la délégation aux affaires stratégiques (DAS),
 Pour exercer ses responsabilités, le directeur chargé des affaires stratégiques, responsable de ce programme, s'appuie sur un comité de pilotage et d'orientation politique regroupant l'EMA et les directions présentes au sein de ce programme (DAS, DGA, DGSE, DPSD).
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 144 Environnement et prospective de la politique de défense 23 -->
 
 ### RÉCAPITULATION DES ACTIONS
 
@@ -527,7 +510,6 @@ ACTION n° 05 : Soutien aux exportations
 ACTION n° 06 : Diplomatie de défense
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Environnement et prospective de la politique de défense Programme n° 144 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -546,7 +528,6 @@ Cette analyse fait appel à une très large palette de compétences. Elle s'appu
 -les relations internationales entretenues par les différents décideurs du ministère ; - l'expertise des représentants étatiques du ministère de la défense en poste dans les pays étrangers ; - l'étude des documents publiés de par le monde dans le domaine de la prospective géopolitique, géostratégique et militaire ; - la réalisation d'études par des instituts de recherche français et européens ; - l'expertise de spécialistes civils (universitaires, diplomates) et militaires des différentes zones géographiques en poste au sein de la DAS et de l'EMA. Cette analyse est réalisée au profit de tous les organismes qui concourent à l'élaboration de la politique de défense (ministère de la défense, secrétariat général de la défense nationale, autres ministères). Elle  éclaire en particulier les travaux périodiques d'actualisation de notre politique de défense qui sont conduits au niveau interministériel et auxquels contribuent, pour ce qui concerne l'action 1, la DAS, l'EMA et la DGA. Les travaux réalisés dans le cadre de cette action sont destinés pour certains à être publiés dans le but de diffuser la politique publique de défense en France et à l'étranger et de contribuer à la réflexion des citoyens et des universitaires sur la défense. Ils prennent aussi la forme de dossiers de synthèse stratégique pour la préparation des contacts de travail bilatéraux et multilatéraux du ministre, d'analyses sur l'évolution stratégique internationale au profit des travaux de planification capacitaire et financière, de la réflexion sur l'évolution de la stratégie générale militaire et de l'élaboration des concepts et doctrines d'emploi des forces conduites par l'EMA.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 144 Environnement et prospective de la politique de défense 25 -->
 
 ### ACTION n° 02 Prospective des systèmes de forces
 
@@ -571,7 +552,6 @@ Les EOTO éclairent, dans les domaines opérationnels et techniques, les réflex
 -la définition des besoins futurs à satisfaire ; - la recherche du meilleur compromis entre les caractéristiques opérationnelles, les spécifications techniques et les coûts associés dans les systèmes en projet ou les évolutions des systèmes existants ; - l’emploi des systèmes d’armes. Elles font l’objet d’un programme annuel prévisionnel soumis à la validation du comité des études à caractère opérationnel et technico-opérationnel (CETO) présidé par un représentant du chef d’état-major des armées.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Environnement et prospective de la politique de défense Programme n° 144 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 ### ACTION n° 03 Recherche et exploitation du renseignement intéressant la sécurité de la France
 
@@ -596,7 +576,6 @@ Il s’agit d’optimiser les procédures d'action préventive afin d'augmenter 
 La DPSD est le service de renseignement dont dispose le ministre de la défense pour assumer ses responsabilités en matière de sécurité du personnel, des informations, des matériels et des installations sensibles. Elle est présente et active sur l'ensemble du territoire national, les DOM/TOM et dans les pays étrangers où les forces françaises sont engagées ou pré-positionnées.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 144 Environnement et prospective de la politique de défense 27 -->
 
 Son champ de compétences englobe, au-delà des forces armées et des établissements relevant du ministère de la défense, les entreprises titulaires de marchés intéressant la défense et les points et réseaux sensibles civils, placés sous l'autorité du ministre de la défense. Les forces armées peuvent faire l'objet d'actes hostiles d'ingérence de la part d'individus ou d'organisations qui cherchent à porter atteinte aux intérêts de la défense et au patrimoine industriel et économique par d'autres voies que la confrontation militaire. La DGSE et la DPSD apportent leur concours à d'autres actions de ce programme (DGSE : action 1, 4, 5 et 6 ; DPSD : action 4 et 5). ACTION n° 04 Maîtrise des capacités technologiques et industrielles
 
@@ -621,7 +600,6 @@ Pour répondre au besoin de veiller à la maîtrise des capacités technologique
 Les exportations d’armement constituent à la fois l’un des leviers d’action de la politique internationale et un moyen de soutenir au plan économique la base industrielle et technologique de défense. L’objectif est d’optimiser les moyens consacrés à cette action par la direction du développement industriel (DDI) de la délégation générale pour l’armement.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Environnement et prospective de la politique de défense Programme n° 144 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 L’action a pour finalité de développer les exportations d'armement et, à cet effet, de soutenir les industriels exportateurs dans leurs actions. Elle contribue à la vitalité de l'industrie de défense.
 
@@ -644,7 +622,6 @@ Cette action regroupe les activités de relations internationales de l’EMA1 et
 [^1]: 1 A l’exception de certains aspects liés à la participation aux états-majors et structures militaires des organisations internationales du type OTAN, UE, ONU,…
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Environnement et prospective de la politique de défense Programme n° 144 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -665,7 +642,6 @@ La prospective – partant de l'analyse stratégique (prospective géostratégiq
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 144 Environnement et prospective de la politique de défense 31 -->
 
 Sous-indicateur 1.1 : Taux de coopération des EPS Précisions méthodologiques sur l'indicateur : L'indicateur mesure le rapport entre :
 
@@ -686,7 +662,6 @@ La contre-ingérence a pour objectif de déceler et neutraliser toute menace con
 - un affichage trop clair de ce type d'information ne peut être diffusé sans mention de protection adaptée. Seule l’application des mesures de protection fait donc l’objet d’un objectif et d’un indicateur.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Environnement et prospective de la politique de défense Programme n° 144 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 Cet objectif rend compte du rôle préventif de la DPSD dans sa mission de concours aux états-majors, directions et services pour l'exercice de leurs responsabilités en matière de sécurité mais également dans sa mission de participation directe à la défense des intérêts économiques de la France. La mission de contre ingérence économique de la DPSD contribue à la protection des industries de défense qui utilisent des techniques de pointe et des technologies duales rendant ces entreprises très sensibles aux actions d’ingérence. Les voies d'amélioration des performances de la DPSD passent par une optimisation de la chaîne d'acquisition et d'exploitation du renseignement de sécurité et des actions de prévention toujours plus complètes. Ainsi, les indicateurs retenus mettent bien en évidence les efforts de la DPSD dans le domaine de la prévention à la fois pour la sécurité des personnes, au travers de l'émission des avis de sécurité pertinents et dans les délais, et pour la sécurité des sites militaires sensibles et industriels liés à la défense.
 
@@ -719,7 +694,6 @@ Les inspections conduites par la DPSD permettent de s'assurer que les sites sens
 - Dénominateur : Nombre total de sites et de sociétés titulaires de marchés classés de défense à périodicité de contrôle échue dans la même période. L'indicateur "Taux de mise en conformité des sites du domaine militaire et industriels et économiques liés à la défense", complémentaire de cet indicateur évalue le taux de réalisation des mesures correctives préconisées lors des contrôles de la DPSD, qui sont du ressort respectivement des autorités militaires, et de l'industrie ou de la DGA. Service responsable de la synthèse des données : DPSD
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 144 Environnement et prospective de la politique de défense 33 -->
 
 ### OBJECTIF n° 3 : Développer les capacités scientifiques technologiques et industrielles nécessaires aux systèmes d’équipement futurs
 
@@ -750,7 +724,6 @@ Ce nouvel indicateur mesure le taux de progression de la réponse des études am
 Les dossiers d'investissements étrangers sont transmis à la DGA par le ministère de l'économie de l'industrie et de l'emploi, qui est saisi lorsqu'un acteur étranger souhaite prendre le contrôle d'une activité ayant trait à la défense. La DGA étudie au cas par cas ces demandes d'autorisation préalable et transmet son avis en déterminant, le cas échéant, les conditions à satisfaire pour que l'opération soit acceptable du point de vue de l'intérêt de la défense. Le délai de traitement est fixé légalement. Il est initialement de 2 mois à partir de la demande de l'industriel, le délai courant dès la réunion de tous les éléments d'information nécessaires. Au-delà de ce délai, en cas d'absence de réponse, l'autorisation est déclarée acquise sans condition. L'indicateur mesure la capacité à répondre dans les délais imposés. L’indicateur est calculé comme le ratio entre le nombre de dossiers traités dans les délais fixés et le nombre de dossiers instruits. Il est présenté en pourcentage. L'objectif pour cet indicateur est de 100 %. Un écart par rapport à cette valeur indique une défaillance de l'État dans le contrôle des investissements étrangers avec pour conséquence un risque potentiel sur la capacité de la base industrielle et technologique à satisfaire les besoins stratégiques de défense. Précisions méthodologiques sur l'indicateur :
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Environnement et prospective de la politique de défense Programme n° 144 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 - Numérateur: nombre de dossiers traités dans les délais fixés.
 
@@ -780,7 +753,6 @@ Les dossiers d'investissements étrangers sont transmis à la DGA par le minist�
 Sous-indicateur 3.1: Taux de placement à 6 mois des élèves par école Précisions méthodologiques sur l'indicateur : Cet indicateur permet de mesurer l'attrait de la formation de chaque école pour les recruteurs potentiels. Il est basé sur la comparaison, par école du délai moyen d'obtention d'un premier emploi en deçà du seuil des 6 mois. Le délai moyen par école est répertorié dans les contrats d'objectifs et de moyens 2007-2011 des écoles. Service responsable de la synthèse des données : DGA/D4S Sous-indicateur 3.2: Coût de formation par élève pour chaque école Précisions méthodologiques sur l'indicateur : Cet indicateur permet de mesurer l'investissement que réalise l'Etat par élève pour chaque école. Il est calculé sur la base du budget de chaque école ramené au nombre d'étudiants en formation. Service responsable de la synthèse des données : DGA/D4S Sous-indicateur 3.3: Nombre de publications par chercheur pour chaque école
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 144 Environnement et prospective de la politique de défense 35 -->
 
 Précisions méthodologiques sur l'indicateur : Cet indicateur permet de mesurer le dynamisme de la recherche dans chaque école. Le montant annuel de publications est répertorié dans les contrats d'objectifs et de moyens 2007-2011 des écoles. Service responsable de la synthèse des données : DGA/D4S
 
@@ -815,7 +787,6 @@ L’indicateur permet au décideur de prendre en compte de façon non univoque, 
 - Suivi des dépenses budgétaires au profit de la DDI (fonctionnement, rémunérations et charges sociales).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Environnement et prospective de la politique de défense Programme n° 144 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 - Numérateur: coûts de fonctionnement de la DDI (administration centrale et attachés d’armement) y compris les rémunérations et charges sociales au cours de l'année N.
 
@@ -852,7 +823,6 @@ La diplomatie de défense est définie comme la participation des forces armées
 Précisions méthodologiques sur l'indicateur : L'objectif de cet indicateur est de vérifier le respect du plan de rationalisation du réseau de diplomatie de défense décidé par le ministère. Il correspond au nombre de mouvements réalisés au cours de l'année N rapporté au nombre prévu par le plan de rationalisation. Service responsable de la synthèse des données : EMA/RI
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 144 Environnement et prospective de la politique de défense 37 -->
 
 ### INDICATEUR 5.2 : Taux de réalisation des plans de coopération
 
@@ -867,7 +837,6 @@ Précisions méthodologiques sur l'indicateur : L'objectif de cet indicateur est
 Précisions méthodologiques sur l'indicateur : Les plans de coopération des AD et leurs activités essentielles sont déterminés par l'EMA. La méthode de calcul consiste à rapporter le nombre des activités essentielles des plans de coopération réalisées, au nombre des activités essentielles des plans de coopération planifiées. A l’expérience, des difficultés peuvent apparaître dans la réalisation des activités essentielles de ces plans, ce qui conduit à considérer comme raisonnable la fixation de l’objectif à 85%. Service responsable  de la synthèse des données : EMA/RI
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -917,7 +886,6 @@ Précisions méthodologiques sur l'indicateur : Les plans de coopération des AD
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2009 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 39 -->
 
 ### ÉVOLUTION DES EMPLOIS
 
@@ -990,7 +958,6 @@ Officiers
 Le schéma d'emplois, négatif de 167 ETPT, se décompose en : a) créations de 70 ETPT au titre du renforcement de la fonction « Connaissance et anticipation » . Cette mesure n’est budgétisée qu’à hauteur de 46 ETPT, le complément devant être assuré par d’autres départements ministériels.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 b) économies réalisées de 69 ETPT se composant de :
 
@@ -1037,7 +1004,6 @@ Le personnel civil du programme 144 représente 5,5% des effectifs civils du min
 [^21]: 21 - 25 ans
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2009 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 41 -->
 
 <!-- tableau id=p041-t139 pages=41 -->
 - **Titre** : 4 - Flux prévisionnel de sorties et d’entrées
@@ -1081,7 +1047,6 @@ Le solde des entrées et sorties est négatif de – 284 personnels dont – 167
 (1) Pour le personnel civil, les sorties définitives autres que les départs en retraites correspondent aux démissions, aux décès, aux départs par mesure disciplinaire ou par inaptitude, aux non-renouvellements ou aux résiliations de contrat, aux fins de détachement d’agents d’un autre ministère et aux départs du ministère à la suite de la réussite à un concours hors Défense. Pour le personnel militaire, les sorties définitives autres que les départs en retraite correspondent généralement aux démissions, aux décès, aux départs par mesure disciplinaire ou par inaptitude, aux non-renouvellements ou aux résiliations de contrat et aux départs intervenant en application des dispositions de l’article L4139-2 du Code de la Défense. (2) Pour le personnel civil, les autres sorties correspondent à des départs en détachement, en congés de non-activité, en congés non rémunérés et en congés de fin d’activité, ainsi que les transferts entre les programmes et les promotions inter-catégorielles. Pour le personnel militaire, les autres sorties correspondent à des départs en détachement, en congés de non-activité, en congés non rémunérés, aux mobilités entre programmes du ministère, aux transferts entre les programmes et, surtout, à des recrutements internes, notamment d’officiers parmi les sous-officiers. (3) Pour le personnel militaire, il convient de comptabiliser les départs en retraite à jouissance immédiate. L'évolution des effectifs physiques du programme se traduira par un solde négatif de 284 personnes entre 2008 et 2009. Si l'on met en perspective cette réduction avec les effectifs attendus en réalisation à la fin de la gestion 2008, le programme sera affecté en 2009 d'une diminution de 3,25% de ses effectifs (soit 3,67% pour les militaires et 2,78% pour les personnels civils). L’essentiel des sorties est constitué par la régularisation de la situation des militaires et des civils mis à disposition des écoles de la DGA. Ces personnels ne seront plus retracés en 2009 dans le plafond des emplois autorisés (PEA) du programme. La masse salariale correspondante a été, en LFI 2008, transférée sur le titre 3 de la DGA au titre des subventions pour charges de services publics versées aux opérateurs.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p042-t139 pages=42 -->
 - **Titre** : 4 – 2 - Prévisions d’entrées en 2009
@@ -1123,7 +1088,6 @@ Le solde des entrées et sorties est négatif de – 284 personnels dont – 167
 (3) Les coûts moyens par catégorie d’emplois sont des coûts moyens indiciaire, indemnitaire et de cotisations sociales hors compte d’affectation spéciale « Pensions » et hors prestations sociales et allocations diverses.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2009 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 43 -->
 
 <!-- tableau id=p043-t139 pages=43 -->
 - **Titre** : 5 – 2 – Coûts moyens prévisionnels annuels des recrutements et des sorties définitives 2009
@@ -1169,7 +1133,6 @@ Au niveau ministériel, le GVT positif est évalué à + 170 M€ et le GVT nég
 Le programme restera en matière d'effectifs et de fonctions en 2009 une entité à forte dominante « renseignement ». Cette prépondérance s'accroîtra encore en 2009, les effectifs relevant des services de renseignement constituant 67,05% des effectifs totaux du programme contre 65,27% en 2008.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 L'autre composante essentielle réside dans les activités tournées vers l'étranger qu'elles aient pour objet principal les questions d'armement ou des domaines militaires plus larges dans le cadre de la diplomatie de défense.
 
@@ -1215,7 +1178,6 @@ Un effort particulier en matière de reconnaissance professionnelle du personnel
 La revalorisation des différentes primes et indemnités participe à l'amélioration de l'attractivité du ministère de la défense, et consolide la rémunération au mérite.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2009 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 45 -->
 
 ### 3 – Mesures d'accompagnement social des réorganisations du ministère de la défense (cf tableau infra)
 
@@ -1250,7 +1212,6 @@ Le montant prévisionnel des prestations sociales s'élève à 2,27 € (hors co
 - les allocations pour perte d’emploi.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ### 3 - L’action sociale (catégorie 23)
 
@@ -1291,7 +1252,6 @@ Il s’agit de dépenses qui, n’étant pas directement liées aux effectifs en
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2009 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 47 -->
 
 ### COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
@@ -1358,7 +1318,6 @@ Spécifique - fonctionnement
 945,04 M € 78% Titre 3 Titre 5 Titre 6
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ÉCHÉANCIERS DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS – PERIMÈTRE HORS T2
 
@@ -1389,7 +1348,6 @@ Spécifique - fonctionnement
 Les coûts bureautiques du programme 144 sont actuellement portés et répartis sur les programmes 146, 178 et 212.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2009 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 49 -->
 
 <!-- tableau id=p049-t173 pages=49 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1412,7 +1370,6 @@ Les coûts bureautiques du programme 144 sont actuellement portés et répartis 
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1448,7 +1405,6 @@ A partir de 2009, l'action 1 du programme comportera à la fois des dépenses de
 [^2]: 2 Ce terme désigne les études anciennement qualifiées d'EPMES (études politico-militaires, économiques et sociales).
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2009 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 51 -->
 
 Le comité de cohérence des études prospectives (CCEP), qui regroupe les représentants des forces armées et des autres services du ministère sous la direction de la délégation aux affaires stratégiques (DAS), coordonne le choix des études. Par ailleurs, un processus annuel de programmation (comprenant un axe d'effort annuel permettant de canaliser les efforts de recherche vers un sujet phare durant une année) permet d'établir la liste des études qui seront commandées aux instituts indépendants.
 
@@ -1485,7 +1441,6 @@ La Défense dispose du principal budget public en matière de recherche stratég
 Les subventions aux publications stratégiques s'inscrivent dans le projet destiné à renforcer la visibilité de la pensée stratégique française. La délégation aux affaires stratégiques assure la diffusion des études prospectives et stratégiques (conventions de publication avec des éditeurs européens pour des publications anglophones ou francophones) ou le soutien des positions françaises (organisation d'événements informels d'échanges de vues et de construction de positions, animation de réseaux, sélection des rencontres où la présence de représentants français est souhaitable, etc.).
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ### COÛTS SYNTHÉTIQUES
 
@@ -1529,7 +1484,6 @@ Les subventions aux publications stratégiques s'inscrivent dans le projet desti
 La ventilation des effectifs figure dans la présentation des éléments transversaux du programme.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2009 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 53 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1569,7 +1523,6 @@ Les besoins du service d’architecture des systèmes de forces (SASF) et du cen
 - Entretien du personnel : Les actions de formation et instruction concernent le personnel informaticien du CAD. Les autres dépenses liées à l’entretien du personnel connaissent une réévaluation à coût unitaire constant pour tenir compte de l’effectif opérationnel prévisionnel estimé à 188 ; cette réévaluation se traduit par une allocation de 16 703 €;
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p054-t139 pages=54 -->
 - **Titre** : . Autres crédits de fonctionnement
@@ -1599,7 +1552,6 @@ L’estimation envisagée dans le PLF 2009 est de 375 741 €. La ventilation op
 Ces crédits de fonctionnement sont consacrés aux études opérationnelles et technico-opérationnelles (EOTO). La prospective des cinq systèmes de forces (dissuasion, commandement-maîtrise de l’information, engagement-combat, projection-mobilité-soutien et protection-sauvegarde) comporte l’élaboration d’un plan prospectif et la réalisation d’EOTO. Cette activité s’appuie également sur les résultats des études amont qui sont traitées dans le cadre de l’action 4. Les EOTO éclairent, aux plans opérationnel et technique, les choix en matière d’équipement ou d’emploi. Elles permettent de dégager, sous forme de concepts, les orientations techniques et opérationnelles qui paraissent les mieux adaptées aux besoins de défense à moyen et long terme, ou d’aider à la recherche du meilleur compromis entre les caractéristiques opérationnelles, les spécifications techniques et les coûts associés dans les systèmes futurs ou les évolutions des systèmes existants, ou encore d’optimiser l’emploi des nouveaux systèmes d’armes. L’essentiel des études est réalisé par des organismes extérieurs, les compétences internes ne couvrant pas tous les domaines requis. Les études réalisées se répartissent entre « EOTO – nucléaire », intéressant la dissuasion, « EOTO – espace » et « EOTO – classique », préparant tous les autres systèmes de forces. Il est prévu, à terme, que les « EOTO – espace » soient incluses dans les « EOTO – classique ». Les travaux qu’il est prévu d’engager en 2009 correspondent aux orientations qui ressortent du Livre blanc sur la défense et la sécurité nationale. Parmi les objectifs d'efficience visés figurent la recherche d’une réduction des « micro-études » et un recentrage sur les études de plus grande ampleur.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2009 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 55 -->
 
 <!-- tableau id=p055-t154 pages=55 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1633,7 +1585,6 @@ Le financement de la part française du budget administratif de l’agence europ
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS
 
@@ -1678,7 +1629,6 @@ La ventilation des effectifs figure dans la présentation des éléments transve
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2009 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 57 -->
 
 <!-- tableau id=p057-t150 pages=57 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -1737,7 +1687,6 @@ Total action 3 51,17
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p058-t139 pages=58 -->
 - **Titre** : SOUS-ACTION n° 31 : Renseignement extérieur
@@ -1778,7 +1727,6 @@ Les précisions suivantes sont apportées :
 - Entretien du personnel : Autres dépenses liées à l’entretien du personnel : il s'agit des coûts indirects liés à l'accroissement de personnels : plus de frais de télécommunication, d'habillement, de fournitures, de missions, etc. Par souci de simplification, ces frais sont retracés dans la sous-catégorie « autres dépenses de personnel ».
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2009 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 59 -->
 
 - Télématique, bureautique, informatique : Achat et location de matériel informatique, de consommables et de fournitures générales : ce poste est en diminution par rapport à 2008 (- 0,2 M€) en raison des efforts de rationalisation qui sont réalisés. 2. Crédits liés à la structure
 
@@ -1814,7 +1762,6 @@ Les précisions suivantes sont apportées :
 - Frais de communication, documentation et relations publiques : Les frais de documentation sont liés aux sources ouvertes. Les évènements comptabilisés sont les achats de livres, de documentation électronique, les abonnements, etc.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p060-t139 pages=60 -->
 - **Titre** : 4. Crédits spécifiques
@@ -1862,7 +1809,6 @@ La dotation de crédits consacrée aux équipements de la direction générale d
 Outre des opérations de rénovation ou d’entretien du parc existant, les dépenses d’infrastructures immobilières sont liées à la construction, la modernisation et l’adaptation de locaux permettant d’abriter les matériels techniques de recueil et de traitement de l’information.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2009 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 61 -->
 
 <!-- tableau id=p061-t126 pages=61 -->
 - **Titre** : SOUS-ACTION n° 32 : Renseignement de sécurité de défense
@@ -1907,7 +1853,6 @@ La DPSD est le service de renseignement dont dispose le ministre de la défense 
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p062-t156 pages=62 -->
 - **Titre** : A titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des ressources extrabudgétaires par catégorie de coûts est la suivante :
@@ -1939,7 +1884,6 @@ Les précisions suivantes sont apportées:
 - Coûts liés aux infrastructures : FOD et Energie : une politique de maîtrise des coûts est engagée depuis 2007 au niveau central par le remplacement du système de chauffage passant du fuel au gaz et par la mise en place de robinets thermostatiques. Loyers : ce poste a fait l’objet d’un ajustement au vu de la consommation 2007. Cette allocation couvre principalement la location d’un appartement au profit du détachement PSD en Guyane créé en 2008. Entretien, maintenance et travaux immobiliers : l'augmentation de 16 % tient compte du coût réel de l’externalisation de l’entretien du site de Vanves.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2009 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 63 -->
 
 <!-- tableau id=p063-t139 pages=63 -->
 - **Titre** : 3. Autres crédits de fonctionnement
@@ -1986,7 +1930,6 @@ Les précisions suivantes sont apportées :
 Acquisition des véhicules : AE - CP : 0,250 M€. La direction dispose d’un maillage territorial important, structuré d’environ 70 entités implantées en métropole, dans les DOM-COM, à l’étranger et auprès des forces stationnées sur les théâtres d’opérations. Cette situation et la mission propre de renseignement obligent le personnel à de fréquents déplacements.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 Equipement en matière d’informatique opérationnelle : AE - CP : 2,100 M€. L’exercice du métier de renseignement exige de disposer de moyens de haute technicité en matière de système d’information et de communication. Cet axe de dépenses se décompose en trois opérations principales :
 
@@ -2017,7 +1960,6 @@ L’évolution en matière d'effectifs se caractérise en 2009 par une légère 
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2009 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 65 -->
 
 <!-- tableau id=p065-t154 pages=65 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -2040,7 +1982,6 @@ Les crédits demandés pour l’action 4 « Maîtrise des capacités technologiq
 - Le fonctionnement courant stricto sensu de la direction des systèmes de forces et des stratégies technologique, industrielle et de coopération (D4S) qui dépend de la délégation générale pour l’armement (DGA), responsable de la maîtrise des capacités technologiques et industrielles nécessaires à la Défense. Il concerne plus particulièrement le soutien des huit postes permanents à l’étranger (Berlin, Londres, Madrid, Rome, Stockholm, Washington, OTAN et UE) et les frais de fonctionnement directs des autres entités de la D4S.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ### COÛTS SYNTHÉTIQUES
 
@@ -2078,7 +2019,6 @@ Les crédits demandés pour l’action 4 « Maîtrise des capacités technologiq
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2009 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 67 -->
 
 ### SOUS-ACTION n° 41 : Etudes amont espace
 
@@ -2113,7 +2053,6 @@ Les études amont « Espace » financent les recherches et études directement r
 - la fonction « intervention » pour les communications haut débit/longue élongation, capacité indispensable lors des projections des forces. En matière de surveillance de la terre, les travaux 2009 portent sur la détection, la localisation et l'identification utilisant la surveillance du spectre électromagnétique d'une part (poursuite du démonstrateur spatial pour l’ELINT) et du spectre visible et proche infrarouge d'autre part (préparation du futur système multinational d’imagerie spatiale). En matière de communications satellitaires, les actions portent essentiellement sur les fonctions d'accès aux satellites : connexions mobiles et indépendance vis-à-vis des composants clés. En matière d'alerte avancée, les travaux sur le démonstrateur d’alerte avancée optique spatiale se poursuivent. Par ailleurs, l’espace est un domaine de la coopération européenne qui contribue fortement à promouvoir l’émergence d’une véritable politique européenne en matière de recherche et d’acquisition de technologies de défense Des fonds de concours évalués à 8,85 M€ viendront abonder cette enveloppe en cours de gestion au titre de la participation du centre national d'études spatiales (CNES) à l'étude, à la réalisation, au lancement et au maintien en condition d'expérimentation d'un démonstrateur spatial (ELINT).
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ### SOUS-ACTION n° 42 : Etudes amont nucléaire
 
@@ -2156,7 +2095,6 @@ Les études amont « Classiques » concernent les travaux de R&T hors domaine es
 Ces études répondent aux priorités inscrites dans le Livre blanc sur la défense et la sécurité nationale et concernent les thèmes prioritaires suivants :
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2009 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 69 -->
 
 - au titre de la fonction « connaissance et anticipation », l’observation, le renseignement et la surveillance du sol (les moyens spatiaux étant pris en compte dans la sous-action 41) ainsi que la gestion des flux de données et la fusion des informations : architecture d’un système de renseignement par l’utilisation du laboratoire technico-opérationnel « renseignement », capteurs et systèmes d’interception et de traitement des signaux, identification à longue distance, drones tactiques, poursuite des travaux sur un démonstrateur de radar aéroporté de surveillance du sol ;
 
@@ -2175,7 +2113,6 @@ Les études amont « subventionnées » permettent plus particulièrement de fin
 - les subventions de la recherche dans les écoles sous tutelle DGA pour favoriser la recherche effectuée dans leurs laboratoires sur des thématiques intéressant la Défense, ainsi que des subventions d’instituts ou d’observatoires.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ### SOUS-ACTION n° 44 : Soutien et autres études
 
@@ -2214,7 +2151,6 @@ Les précisions suivantes sont apportées : Les crédits liés à l'homme sont d
 - Télématique, bureautique, informatique : Télécommunications et transmissions : la dotation est répartie en 53 674 € pour les services centraux et 46 591 € pour les PPE. Les achats et locations de matériel informatique, de consommables et de fournitures générales sont ajustés (400 423 € pour l’administration centrale et 77 547 € pour les PPE) pour tenir compte de la consommation 2007 et des prévisions 2008.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2009 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 71 -->
 
 Entretien, maintenance, formation et prestation de service : ce poste a été doté pour couvrir notamment les prestations de service relatives à la protection des droits de propriété intellectuelle.
 
@@ -2261,7 +2197,6 @@ Les précisions suivantes sont apportées :
 - les dépenses résiduelles induites par la présidence française de l’Union européenne prenant fin le 31 décembre 2008, et non liquidées à cette date (120 000 €).
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 - Achat, location et entretien des matériels : Ce poste bénéficiera d’une allocation corrélée à la consommation budgétaire observée en 2007 et au cours du 1er semestre 2008.
 
@@ -2299,7 +2234,6 @@ ONERA : l’office national d’études et de recherches aérospatiales (ONERA),
 - la subvention relative aux dépenses d’investissement (24,4 M€) est destinée à lui permettre de disposer de moyens au meilleur niveau pour soutenir la compétitivité des produits industriels futurs (souffleries, grands calculateurs…). Subventions aux écoles : les écoles d’ingénieurs sous tutelle DGA bénéficient d’une subvention au titre notamment de la préparation de l’avenir par la formation d’ingénieurs de haut niveau répondant aux besoins de l’industrie de défense, ainsi que pour leur effort de recherche dans le domaine de la défense. Sont concernées : l’Ecole Polytechnique ; l’Institut supérieur de l’aéronautique et de l’espace (ISAE, issu du rapprochement entre l’Ecole nationale supérieure de l’aéronautique et de l’espace (Supaero) et l’Ecole nationale supérieure d’ingénieurs de constructions aéronautiques (ENSICA)) ; l’Ecole nationale supérieure de techniques avancées (ENSTA) ; l’Ecole nationale supérieure des ingénieurs des études et techniques d’armement (ENSIETA). Les besoins à couvrir dans le cadre de ces crédits de subventions pour charges de service public s’inscrivent dans les contrats d’objectifs et de moyens (COM) de chacune des quatre écoles précitées. Ces COM ont fait l’objet d’un renouvellement récent pour la période de 2007-2011. Ils ont été signés respectivement pour Polytechnique en décembre 2006, l’ENSTA en avril 2007, l’ENSIETA en janvier 2007 et l’ISAE en avril 2007. Ainsi, les crédits de fonctionnement sont destinés à supporter près de 75 % des charges des écoles, le reste étant couvert par leurs ressources propres. Ces charges sont majoritairement constituées des rémunérations et charges sociales des personnels. Les crédits de subvention d’équipement sont destinés à couvrir les besoins de dépenses d’investissement pour les écoles d’ingénieurs sous tutelle de la DGA. Les crédits d’investissement demandés au titre de 2009 pour les quatre écoles d’ingénieurs s’élèvent à 20,68 M€. Pour l’ISAE, l’augmentation est requise pour couvrir l’accroissement du nombre d’opérations de rénovation lancées sur son campus, qui atteint son maximum cette année. Ces rénovations incluent notamment les opérations prioritaires de mise en sécurité, conformément à la réglementation s’appliquant aux établissements recevant du public.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2009 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 73 -->
 
 ### DÉPENSES D’INTERVENTION
 
@@ -2334,7 +2268,6 @@ Les crédits correspondent :
 - aux subventions d’études à des organismes qui contribuent à la recherche, d’une part, dans des domaines scientifiques et techniques et, d’autre part, dans le domaine technico–opérationnel. Ces subventions permettront notamment de réaliser les études portant sur les développements nécessaires pour répondre aux besoins d’expertise de la Défense.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p074-t177 pages=74 -->
 - **Titre** : ACTION n° 05 : Soutien aux exportations
@@ -2376,7 +2309,6 @@ Le budget de l’action 5 de la DDI est destiné à financer :
 - 0,103 M€ correspondant à la couverture des frais de fonctionnement des personnes de la DAS intégrées dans la direction ;
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2009 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 75 -->
 
 - 0,417 M€ pour le salon de l’aéronautique et de l’espace. A compter de 2009, ce montant intègre 0,1 M€ supplémentaires de frais d’hébergement et de restauration pour 130 personnes jusqu’alors hébergées sur la base de Dugny.
 
@@ -2420,7 +2352,6 @@ Les précisions suivantes sont apportées :
 - Entretien du personnel : Alimentation : dépenses de restauration pour le salon de l’aéronautique et de l’espace du Bourget. Formation et instruction : dépenses de formation du personnel de la DDI et d’élèves étrangers dans les écoles de la DGA.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p076-t165 pages=76 -->
 - **Titre** : Autres dépenses liées à l’entretien du personnel : il s’agit de diverses dépenses pour le salon du Bourget. 2. Crédits liés à la structure
@@ -2457,7 +2388,6 @@ Les précisions suivantes sont apportées :
 - Frais de communication, documentation et relations publiques : Cette catégorie de coûts retrace majoritairement des dépenses liées au salon du Bourget et à la promotion des matériels à l’étranger.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2009 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 77 -->
 
 ### COÛTS SYNTHÉTIQUES
 
@@ -2510,7 +2440,6 @@ Les précisions suivantes sont apportées :
 La ventilation des effectifs figure dans la présentation des éléments transversaux du programme.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2552,7 +2481,6 @@ Les crédits de cette action recouvrent en 2009 :
 Les précisions suivantes sont apportées : Les effectifs de l’action 6 sont en baisse de 42 personnes par rapport à 2008, baisse essentiellement imputable aux PPE (le nombre de missions passe de 105 à 86). Entretien, maintenance, formation et prestations de service : il a été décidé de réévaluer la prévision 2009 au vu de la consommation 2007.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2009 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 79 -->
 
 Transport et déplacement du personnel : seul le personnel militaire et civil français a été pris en compte dans l’unité d’œuvre car le personnel de recrutement local est rarement concerné. 2. Crédits liés à la structure
 
@@ -2586,7 +2514,6 @@ Les sous-catégories de coûts « autres dépenses de carburant » et « achat, 
 - Frais de communication, documentation et relations publiques : Ces frais peuvent être rapportés au nombre de postes à l’étranger (86 missions) ; dans ce cas le coût unitaire représenterait une moyenne de 3 086 € par poste.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p080-t139 pages=80 -->
 - **Titre** : 4. Crédits spécifiques
@@ -2636,7 +2563,6 @@ Les sous-catégories de coûts « autres dépenses de carburant » et « achat, 
 Ces crédits correspondent à l’aide versée au gouvernement de la République de Djibouti, en compensation de l’implantation des forces françaises sur son territoire conformément à la convention bilatérale du 3 août 2003.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2009 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 81 -->
 
 ### COÛTS SYNTHÉTIQUES
 
@@ -2677,7 +2603,6 @@ Ces crédits correspondent à l’aide versée au gouvernement de la République
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Environnement et prospective de la politique de défense Programme n° 144 OPÉRATEURS PLF 2009 -->
 
 ## OPÉRATEURS
 
@@ -2712,7 +2637,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2009 Environnement et prospective de la politique de défense OPÉRATEURS Programme n° 144 83 -->
 
 ### EMPLOIS DES OPÉRATEURS
 
@@ -2734,7 +2658,6 @@ Avertissement
 (1) Emplois des opérateurs inclus dans le plafond d’emplois du ministère. (3) Emplois (ETP) sous plafond d'emplois des opérateurs. (2) Emplois rémunérés par les opérateurs présentés à titre indicatif pour 2008 selon les modalités prévues pour 2009. (4) Emplois (ETP) hors plafond d'emplois des opérateurs. Le plafond d’emploi « sous plafond » 2009 s’entend après transferts.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Environnement et prospective de la politique de défense Programme n° 144 ANALYSE DES COÛTS PLF 2009 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2797,7 +2720,6 @@ Diplomatie de défense
 Diplomatie de défense
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2009 Environnement et prospective de la politique de défense ANALYSE DES COÛTS Programme n° 144 85 -->
 
 <!-- tableau id=p085-t184 pages=85 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -2830,7 +2752,6 @@ Le programme « Environnement et prospective de la politique de défense » est 
 - conduire "l’analyse stratégique" (114 ETPT en 2009, constituant la totalité des ressources en personnel de l'action, pour 115 ETPT en 2008), - intervenir en "diplomatie de défense" (concours au contrôle des transferts de biens et technologies sensibles) (10 ETPT en 2009, pour 59 ETPT en 2008), suite au transfert du personnel traitant du soutien des exportations vers la DGA/DDI aux côtés de l'EMA et de la DGA et de leurs représentants permanents et attachés d'armement à l'étranger (589 ETPT en 2009). L'ensemble des actions du programme bénéficie également des prestations du programme « Soutien de la politique de la défense », qui regroupe les fonctions transverses du ministère : fonctions de gestion centrale, de politique immobilière, de systèmes d'information et de communication et d'accompagnement de la politique des ressources humaines, de promotion et de valorisation du patrimoine culturel, de communication et de restructurations (les modalités de cette contribution sont précisées dans le projet annuel de performances dudit programme). Les trois actions « Prospective des systèmes de forces », « Maîtrise des capacités technologiques et industrielles » et « Soutien aux exportations » conduites essentiellement par la DGA, bénéficient de son soutien (action « Préparation et conduite des opérations d'armement » – sous action ''soutien DGA'' du programme
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Environnement et prospective de la politique de défense Programme n° 144 ANALYSE DES COÛTS PLF 2009 -->
 
 « Équipement des forces »), comme toutes les autres actions du programme « Équipement des forces » et dans les mêmes conditions (soutien DGA réparti au prorata des crédits des différentes actions concernées). Par ailleurs, la subvention du fonds spécial de pensions des ouvriers des établissements industriels de l'État (FSPOEIE), rattachée au programme « Équipement des forces » fait l'objet d’une ventilation au prorata des effectifs ouvriers du programme.
 
@@ -2843,7 +2764,6 @@ La contribution du programme « Soutien de la politique de la défense » au pro
 # PROGRAMME 178
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2009 Préparation et emploi des forces Programme n° 178 89 -->
 
 ### PROGRAMME 178
 
@@ -2862,7 +2782,6 @@ La contribution du programme « Soutien de la politique de la défense » au pro
 <!-- /sommaire -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Préparation et emploi des forces Programme n° 178 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2887,7 +2806,6 @@ Il comprend trois objectifs concourant à améliorer les résultats attendus par
 - Garantir l’aptitude des armées à remplir les missions qui leur sont confiées par l’autorité politique. Dans un contexte difficile, les forces armées doivent être en mesure de réagir en tout temps et en tout lieu, pour assurer la sécurité du territoire national et de sa population ainsi que celle des Français vivant à l’étranger, pour défendre les intérêts vitaux de la nation et pour garantir le respect de ses engagements internationaux au service de la paix.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2009 PROJET ANNUEL DE PERFORMANCES Programme n° 178 Préparation et emploi des forces 91 -->
 
 - Renforcer le rôle des armées dans le domaine de la protection et de la sauvegarde du territoire et des populations. La transversalité des menaces et des risques permanents impose désormais une approche globale des notions de défense et de sécurité ainsi qu’une continuité entre les opérations extérieures et les opérations intérieures. Par voie de conséquence, les capacités d'intervention étant calculées au plus juste, une forte coordination et une plus grande mutualisation des moyens entre les différents services de l’État en charge de ces domaines est nécessaire.
 
@@ -2912,7 +2830,6 @@ Le fil directeur des quatre objectifs généraux déclinés dans cet axe est l�
 - Adapter en continu l'outil de défense. Le besoin d’adapter rapidement et de façon permanente l’outil de défense nécessaire à l’engagement des forces dans un contexte en perpétuelle évolution, conduit à mettre en place un processus continu plus efficace d’évaluation du besoin opérationnel, de prise de décision et de conduite des changements.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Préparation et emploi des forces Programme n° 178 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->
 
 - Améliorer l'efficience opérationnelle. L’encadrement budgétaire, l’élargissement des missions et des besoins de préparation induits conduisent à rationaliser les activités, notamment d’entraînement, et les soutiens dans une perspective globale, chaque fois que possible en coopération interarmées, interministérielle et multinationale. Les réformes déjà engagées seront poursuivies selon les fils directeurs définis par le Livre Blanc et la RGPP. A ce titre :
 
@@ -2931,7 +2848,6 @@ Cet axe définit des objectifs sur les ressources humaines, les ressources finan
 - Adapter en permanence la ressource humaine aux missions confiées aux armées. Les conjonctures démographique, économique et budgétaire, sont des facteurs convergents de risque, susceptibles d’effets en quantité comme en qualité sur la ressource humaine, par nature longue à constituer ou à reconstituer. Dans le respect des prescriptions du Livre Blanc, l’adéquation qualitative et quantitative de la ressource humaine aux besoins des armées et en particulier à ceux du cœur de métier, est un facteur clé du maintien des capacités opérationnelles. La rationalisation des soutiens déjà évoquée, se traduit notamment par une déflation des effectifs correspondants, dans laquelle s’inscrivent les armées, directions et services. Au total et sur le périmètre du programme 178, le plan de réduction des effectifs civils et militaires à conduire sur la période 2009-2014 sera de l’ordre de 7 200 emplois par an (pour un flux d’environ 8 000 par an pour l’ensemble de la mission défense).
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2009 PROJET ANNUEL DE PERFORMANCES Programme n° 178 Préparation et emploi des forces 93 -->
 
 ### Tous les leviers devront être mis en œuvre :
 
@@ -2959,7 +2875,6 @@ Cet axe définit des objectifs sur les ressources humaines, les ressources finan
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Préparation et emploi des forces Programme n° 178 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3000,7 +2915,6 @@ OBJECTIF 5 Satisfaire aux contrats opérationnels permettant de contribuer à la
 ### INDICATEUR 7.1 Évolution du coût de la fonction maintien en condition opérationnelle
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 178 Préparation et emploi des forces 95 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3070,10 +2984,8 @@ OBJECTIF 5 Satisfaire aux contrats opérationnels permettant de contribuer à la
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Préparation et emploi des forces Programme n° 178 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 178 Préparation et emploi des forces 97 -->
 
 <!-- tableau id=p097-t254 pages=97-98 -->
 - **Titre** : 2009 / CRÉDITS DE PAIEMENT
@@ -3139,10 +3051,8 @@ OBJECTIF 5 Satisfaire aux contrats opérationnels permettant de contribuer à la
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Préparation et emploi des forces Programme n° 178 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 178 Préparation et emploi des forces 99 -->
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE RETRAITÉE)
 
@@ -3210,10 +3120,8 @@ OBJECTIF 5 Satisfaire aux contrats opérationnels permettant de contribuer à la
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Préparation et emploi des forces Programme n° 178 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 178 Préparation et emploi des forces 101 -->
 
 <!-- tableau id=p101-t254 pages=101-102 -->
 - **Titre** : 2008 / CRÉDITS DE PAIEMENT
@@ -3279,10 +3187,8 @@ OBJECTIF 5 Satisfaire aux contrats opérationnels permettant de contribuer à la
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Préparation et emploi des forces Programme n° 178 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 178 Préparation et emploi des forces 103 -->
 
 <!-- tableau id=p103-t237 pages=103 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3309,7 +3215,6 @@ OBJECTIF 5 Satisfaire aux contrats opérationnels permettant de contribuer à la
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Préparation et emploi des forces Programme n° 178 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 ### DÉPENSES FISCALES3
 
@@ -3342,7 +3247,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^3]: 3 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable. 4 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2008 ou 2007) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 178 Préparation et emploi des forces 105 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -3378,7 +3282,6 @@ Action n°06 (2,30%)
 Action n°07 (0,00%)
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Préparation et emploi des forces Programme n° 178 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -3415,7 +3318,6 @@ La structuration en actions et sous-actions permet de concilier la cohérence en
 [^5]: 5 En attente des aménagements susceptibles de découler de la RGPP.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 178 Préparation et emploi des forces 107 -->
 
 ACTION n° 01 : Planification  des moyens et conduite des opérations
 
@@ -3432,7 +3334,6 @@ ACTION n° 06 : Surcoûts liés aux opérations extérieures
 ACTION n° 07 : Surcoûts liés aux opérations intérieures
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Préparation et emploi des forces Programme n° 178 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -3463,7 +3364,6 @@ Cette action se décline en six sous-actions :
 - « Soutien autres programmes » : la nécessité de disposer d’une masse salariale suffisante pour faire les avances de trésorerie requises pour le paiement des rémunérations du personnel détaché dans d'autres programme a conduit à créer cette sous action « comptable ». Elle n'est pas dotée en construction budgétaire mais en gestion.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 178 Préparation et emploi des forces 109 -->
 
 ### ACTION n° 02 Préparation des forces terrestres
 
@@ -3500,7 +3400,6 @@ Douze sous-actions concourent aux quatre fonctions nécessaires à la préparati
 [^6]: 6 Qui incluent les jours de déploiement en OPEX 7 A une échéance non encore précisée, réorganisation des brigades d’artillerie, de génie, de transmission, d’appui au commandement en « centre de mise en œuvre »
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Préparation et emploi des forces Programme n° 178 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 - La fonction « Ressources humaines » vise à la satisfaction quantitative et qualitative des besoins en personnel. Elle correspond à deux sous-actions « Formation du personnel - forces terrestres » et « Gestion, recrutement, fidélisation et reconversion8 des ressources humaines - forces terrestres » qui constituent les deux outils de gestion des ressources humaines. Premier recruteur des armées en volume (près de 15 000 militaires en 2007) pour des niveaux de qualification initiale allant du CAP à Bac+5, l’armée de terre est aussi un manager de carrières qui forme son personnel sur un panel très large de métiers, le gère, l’évalue et le réinsère à la fin des contrats d’engagement.
 
@@ -3525,7 +3424,6 @@ La finalité de l’action est de maintenir et de renforcer l’aptitude de la m
 [^8]: 8 mutualisée avec les autres armées.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 178 Préparation et emploi des forces 111 -->
 
 - une chaîne spécifique de préparation et de conduite des opérations d’action de l’Etat en mer, dans un cadre interministériel, mise à la disposition du Premier ministre, des préfets maritimes ou des délégués du gouvernement outre-mer. Les forces navales sont constituées autour :
 
@@ -3550,7 +3448,6 @@ La finalité de l’action est de maintenir et de renforcer l’aptitude de la m
 [^9]: 9 En cours de mutualisation.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Préparation et emploi des forces Programme n° 178 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 ### ACTION n° 04 Préparation des forces aériennes
 
@@ -3563,7 +3460,6 @@ La finalité de l’action 4 est de maintenir et de renforcer l’aptitude de l�
 - La sous-action « Commandement - forces aériennes » permet d’assurer la fonction de direction générale de l'armée de l'air. Elle regroupe l'état-major de l'armée de l'air ainsi que les états-majors opérationnels des forces aériennes stratégiques, de la défense aérienne et des opérations aériennes. La conduite des opérations aériennes est une mission à caractère permanent, exercée dès le temps de paix dans un cadre interarmées et susceptible de l'être dans le cadre d'une force aérienne multinationale. Sur le territoire national, elle se traduit par la défense de la souveraineté dans l'espace aérien national et se concrétise par des interceptions, en particulier en cas de survol des zones d'interdiction temporaires.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 178 Préparation et emploi des forces 113 -->
 
 - La deuxième fonction regroupe les cinq sous-actions liées aux activités de préparation et d'entraînement des forces dans les grandes composantes fonctionnelles suivantes :
 
@@ -3592,7 +3488,6 @@ La finalité de l’action est d’assurer le soutien opérationnel interarmées
 A compter du 1er janvier 2009, le service de santé des armées (SSA) bénéficie, au titre de son activité hospitalière, du dispositif de financement à l'activité. Cette recette est rattachée par attribution de produits sur le budget opérationnel de programme du SSA. 10 3 300 personnes en 2007. 11 Fonction mutualisée à échéance. 12 Le nombre de ces bases sera rationalisé sur la période couverte par ce budget triennal, conformément aux propositions retenues de la RGPP.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Préparation et emploi des forces Programme n° 178 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 ### Présentation des sous-actions
 
@@ -3603,7 +3498,6 @@ Les soutiens santé et pétrolier, assurés respectivement par le service de san
 - de renforcer l’efficacité des unités. L'édification des bases de défense se fera en plusieurs étapes : onze bases expérimentales seront mises en œuvre à compter du premier janvier 2009, dix-neuf autres seront constituées en 2010 ; et enfin trente supplémentaires viendront compléter le dispositif en 2011. Soixante des quatre-vingt dix bases de défense verront ainsi le jour sur la période 2009-2011. Dès l'année 2009, la sous-action est dotée pour un montant d'environ 90 millions d'euros. Sous-action "Soutiens complémentaires" Les autres organismes de soutien interarmées sont regroupés au sein de la quatrième sous-action « Soutiens complémentaires ». Outre la poste interarmées, y figurent des entités diverses comme le centre d'identification des matériels de défense, ou la base de transit interarmées, qui concourent directement au soutien des opérations en métropole et outre-mer.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 178 Préparation et emploi des forces 115 -->
 
 ### ACTION n° 06 Surcoûts liés aux opérations extérieures
 
@@ -3616,7 +3510,6 @@ Une opération extérieure (OPEX) découle d’une décision prise par le pouvoi
 Dans la même logique de transparence à l’égard du Parlement et de sincérité des comptes budgétaires, une action dédiée au financement des missions intérieures (MISSINT) a été prévue au sein du programme 178 « Préparation et emploi des forces ». A l’instar de l’action précédente, cette action n’a pas de contenu physique puisque les effectifs et les équipements employés concourant à d’autres objectifs du programme sont identifiés au sein des actions des composantes des armées et des organismes interarmées. Les MISSINT consistent à déployer un dispositif de circonstance dans le cadre de missions de sécurité générale, de sécurité civile et d’aide au service public. Les forces armées participent naturellement à certaines missions de sécurité intérieure et de service public (le plan VIGIPIRATE).
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3656,7 +3549,6 @@ Précisions méthodologiques : L'indicateur 1.1 mesure l’efficacité des deux 
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 178 Préparation et emploi des forces 117 -->
 
 Précisions méthodologiques : Les indicateurs et les commentaires associés, liés à la tenue de la posture de dissuasion, sont classifiés.
 
@@ -3696,7 +3588,6 @@ Dans l'hypothèse d’un conflit de grande ampleur, il importe de disposer d'une
 - pour le SEA, le SSA, la DIRISI, par un nombre global. Source des données : Les états-majors d'armée et les directions centrales.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 ### OBJECTIF n° 2 : Assurer la préparation des forces dans les délais impartis pour permettre la montée en puissance maximale des capacités militaires prévues par le Livre Blanc
 
@@ -3737,7 +3628,6 @@ Le bon fonctionnement des matériels, traduit en taux de disponibilité par rapp
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 178 Préparation et emploi des forces 119 -->
 
 Sous le vocable activité sont réunies celles relatives à l’emploi des forces et celles nécessaires à leur entraînement. Ce dernier constitue la phase finale du domaine complexe de la préparation des forces qui met en synergie des matériels disponibles, une doctrine d'emploi étayée et des soutiens suffisants. La qualification opérationnelle qui en résulte garantit non seulement un emploi optimum des forces au CEMA, mais est également devenue une norme nécessaire à l’utilisation de nos forces dans un cadre OTAN ou UE. Les leviers d’action dans ce domaine sont :
 
@@ -3760,7 +3650,6 @@ La protection des citoyens et du territoire est la fonction première des forces
 - Une fonction pétrolière et une fonction commandement et communication satisfaisant aux contrats opérationnels considérés et notamment aux délais très contraints exigés. Les principaux leviers d'action dans ce domaine sont l'anticipation de l'engagement des forces, la qualité des systèmes de communication, la simplicité des procédures de mise en œuvre partagées et éprouvées par un entraînement commun, dans un cadre interministériel.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 ### INDICATEUR 3.1 : Taux de satisfaction du contrat opérationnel
 
@@ -3794,7 +3683,6 @@ La prévention a pour objectif de détecter les crises et de les traiter au plus
 - des forces pré positionnées qui obéissent au même critère que le réseau militaire. Seul le troisième levier est instrumenté, le premier l’étant déjà dans la fonction connaissance-anticipation et le second en grande partie au sein du programme 144.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 178 Préparation et emploi des forces 121 -->
 
 ### INDICATEUR 4.1 : Efficacité des forces pré positionnées
 
@@ -3820,7 +3708,6 @@ L’un des objectifs opérationnels définis dans le Livre blanc est la contribu
 - pouvoir engager un volume de forces suffisant pour revendiquer les commandements décrits ci-dessus. Par ailleurs, le respect des critères de certifications opérationnels fixés par l’OTAN ou l’UE reste un préalable à la participation à une coalition sous leur égide. En dehors des situations où une opération majeure est engagée (contrat opérationnel maximal des forces armées), les forces armées pourront être sollicitées dans plusieurs opérations de stabilisation ou de maintien de la paix. Les moyens de soutien (santé, ravitaillement pétrolier, commandement et communication notamment) déterminants dans la réussite d’une mission d’intervention, sont dimensionnés pour appuyer les forces projetées. En outre, les moyens associés aux fonctions de prévention et de protection devront être adaptés au niveau de la menace. Cette adaptation est prise en compte dans les objectifs dédiés à ces fonctions et décrits ci-dessus. Des contrats opérationnels détaillés, reprenant l’ensemble de ces paramètres, sont élaborés, contrôlés et mis à jour périodiquement. Les principaux leviers d'action dans ce domaine sont d'une part, l'anticipation de l'engagement des forces, permettant notamment une régénération du potentiel des unités en temps utile, d’autre part une limitation des engagements au strict nécessaire.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 Enfin, la performance sur cet objectif est conditionnée par la satisfaction préalable de la fonction stratégique de prévention et par la qualité de la planification opérationnelle.
 
@@ -3858,7 +3745,6 @@ Le premier facteur d'efficacité des armées réside dans un personnel qualifié
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 178 Préparation et emploi des forces 123 -->
 
 <!-- tableau id=p123-t113 pages=123 -->
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
@@ -3888,7 +3774,6 @@ Précisions méthodologiques : Cet indicateur permet de mesurer, en regard des b
 Précisions méthodologiques : Cet indicateur permet d'évaluer l'effort consenti par les armées, directions et services pour reconvertir leur personnel. Explications sur la construction de l’indicateur : Le calcul de l’indicateur prend en compte le coût des chaînes de reconversion (rémunération et charges sociales, budget de fonctionnement), les prestations et les RCS des militaires en congés de reconversion. Dans l'attente de la modernisation du système financier et budgétaire de l'État exigée par la LOLF, il s'agit de dépenses budgétaires directes ou évaluées en fonction de clés de répartition déterminées au préalable. Source des données : Les états-majors d'armée et directions.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 ### OBJECTIF n° 7 : Maîtriser le coût du maintien en condition opérationnelle
 
@@ -3908,7 +3793,6 @@ Les réformes qui se poursuivent dans le domaine de l’entretien des matériels
 Précisions méthodologiques : Sans comptabilité analytique performante, il est impossible d’établir rapidement et précisément l’ensemble des coûts d’une prestation. Afin d’approcher cette ambition pour l’entretien des matériels, les armées s’efforcent d’en estimer le niveau et son évolution. Un ordre de grandeur du coût du MCO constaté des principaux parcs de matériels est ainsi présenté, mais la méthode de calcul ne permet pas d’établir une prévision. L’objectif est de stabiliser voire de diminuer les coûts sans altérer la disponibilité technique opérationnelle des moyens nécessaires pour remplir les contrats opérationnels et permettre l'entraînement. Explications sur la construction de l’indicateur : Le coût global correspond à la somme des dépenses de RCS, de fonctionnement, d’investissement et aux achats de prestations extérieures pour le MCO des armées. Ne sont pas pris en compte, le MCO initial intégré dans les programmes d’armement et le MCO des systèmes d’information et de communication interarmées. L'évolution du coût prend comme référence le coût de l'année précédente. Source des données : Les états-majors d'armée.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 125 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3976,10 +3860,8 @@ Précisions méthodologiques : Sans comptabilité analytique performante, il est
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 127 -->
 
 <!-- tableau id=p127-t143 pages=127 -->
 - **Titre** : DÉPENSES DE PERSONNEL
@@ -4032,7 +3914,6 @@ Précisions méthodologiques : Sans comptabilité analytique performante, il est
 Le programme 178 rassemble 88% des effectifs du ministère de la défense. Ils se décomposent en 82 % de militaires et 18% de personnel civil. Les effectifs hors T2 sont affectés à la présidence de la République (104 ETPT) et au service industriel de l’aéronautique (4 078 ETPT). Les crédits demandés au titre des rémunérations d'activités pour l’année 2009, mentionnés dans le tableau ci-dessus, intègrent le schéma d’emplois fixé à - 5 853 ETPT pour l’année 2009, dont – 288 ETPT au titre des transferts, soit un schéma d’emplois de – 5 565 ETPT avant transferts. Ils excluent les crédits non liés directement aux effectifs en activité, notamment les crédits liés aux opérations extérieures, à différentes prestations sociales, aux dépenses du personnel de réserve et à la non-activité (cf. tableau infra relatif aux dépenses non directement liées aux effectifs en activité).
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 Prévision d'effectifs
 
@@ -4093,7 +3974,6 @@ Sous-officiers
 (1) valeur au 30 juin 2008. La répartition présentée ci-dessus concerne l'effectif moyen réalisé prévisionnel 2009. Ce tableau se lit de la manière suivante : sur le programme 178, les effectifs réalisés de l'armée de terre s’élèvent à 131 341 ETPT. Ils représentent 96,6 % de l'effectif total de l’armée de terre concourant au programme 178, les 3,4 % restants concourant aux autres programmes du ministère de la défense.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 129 -->
 
 ### 2 - Commentaires sur le schéma d'emplois 2009
 
@@ -4140,7 +4020,6 @@ La population militaire est jeune, puisque relevant majoritairement du statut co
 [^26]: 26 -30 ans
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p130-t139 pages=130 -->
 - **Titre** : 4 : Flux prévisionnel de sorties et d’entrées
@@ -4181,7 +4060,6 @@ La population militaire est jeune, puisque relevant majoritairement du statut co
 (1) Pour le personnel civil, les sorties définitives autres que les départs en retraites correspondent aux démissions, aux décès, aux départs par mesure disciplinaire ou par inaptitude, aux non-renouvellements ou aux résiliations de contrat, aux fins de détachement d’agents d’un autre ministère et aux départs du ministère à la suite de la réussite à un concours hors Défense. Pour le personnel militaire, les sorties définitives autres que les départs en retraite correspondent généralement aux démissions, aux décès, aux départs par mesure disciplinaire ou par inaptitude, aux non-renouvellements ou aux résiliations de contrat et aux départs intervenant en application des dispositions de l’article L4139-2 du Code de la Défense. (2) Pour le personnel civil, les autres sorties correspondent à des départs en détachement, en congés de non-activité, en congés non rémunérés et en congés de fin d’activité, ainsi que les transferts entre les programmes et les promotions inter-catégorielles. Pour le personnel militaire, les autres sorties correspondent à des départs en détachement, en congés de non-activité, en congés non rémunérés, aux mobilités entre programmes du ministère, aux transferts entre les programmes et, surtout, à des recrutements internes, notamment d’officiers parmi les sous-officiers. (3) Pour le personnel militaire, il convient de comptabiliser les départs en retraite à jouissance immédiate. Les sorties devraient augmenter en 2009 du fait de non recrutements, de non renouvellements de contrats et du fait de la mise en place de mesures d'incitation au départ dans le cadre du plan d'accompagnement social des restructurations de la Défense.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 131 -->
 
 <!-- tableau id=p131-t139 pages=131 -->
 - **Titre** : 4 – 2 Prévisions d’entrées en 2009
@@ -4229,7 +4107,6 @@ Pour les personnels civils, la baisse des recrutements liée au non remplacement
 (3) Les coûts moyens par catégorie d’emplois sont des coûts moyens indiciaire, indemnitaire et de cotisations sociales hors compte d’affectation spéciale « Pensions » et hors prestations sociales et allocations diverses.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p132-t139 pages=132 -->
 - **Titre** : 5 – 2 : Coûts moyens prévisionnels annuels des recrutements et des sorties définitives 2009
@@ -4318,12 +4195,10 @@ Au niveau ministériel, le GVT positif est évalué à + 170 M€ et le GVT nég
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 133 -->
 
 Pour l’année 2009, les prévisions d’effectifs moyens mensuels déployés en OPEX sont d’environ 12 000 personnels (sans prendre en compte les recouvrements liés aux périodes de relève sur le terrain). Par rapport à l’année 2008, le dispositif OPEX ne devrait pas connaître de bouleversement majeur à l’exception de la fin de l’opération EUFOR Tchad-RCA planifiée à la fin du premier semestre 2009. Compte tenu des nécessaires périodes de remise en condition, d’entraînement et de mise en condition opérationnelle, les opérations extérieures mobilisent chaque année environ 40 000 personnels. Par ailleurs, l’évolution globale du PEA 2009 du programme prend en compte les décisions prises au titre de la RGPP et des conclusions du Livre Blanc. Les effectifs permettront aux armées d’adapter leurs efforts de préparation au juste besoin pour satisfaire la réalisation des nouveaux contrats opérationnels qui seront arrêtés dans la future loi de programmation militaire.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ### ÉLÉMENTS SALARIAUX
 
@@ -4369,7 +4244,6 @@ Un effort particulier en matière de reconnaissance professionnelle du personnel
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 135 -->
 
 <!-- tableau id=p135-t130 pages=135 -->
 - **Titre** : Mesures catégorielles liées aux évolutions indemnitaires Prévision 2009 (€)
@@ -4393,7 +4267,6 @@ Afin de permettre l'adaptation du ministère de la défense aux nouvelles missio
 -d'un pécule modulé d'incitation des militaires à une seconde carrière professionnelle. Les officiers et sous-officiers de carrière (48, 36, 32, 24 voire 16 mois de solde de base selon l'ancienneté de service) et les militaires engagés (18 mois), sur demande agréée, pourront bénéficier de ce dispositif qui vise à encourager la reprise d'une activité professionnelle. Une partie du pécule est en effet conditionnée à une reprise effective d'activité professionnelle. Le montant des crédits prévu à cet effet en 2009 s'élève à 67 M€ ;
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 -d'une indemnité spécifique de préparation à la reconversion (ISPR) au profit des militaires brevetés ou diplômés admis, sur demande agréée, au bénéfice d'un congé de reconversion. Le montant des crédits prévu à cet effet en 2009 s'élève à 2,6 M€. 3.3- Crédits destinés au versement d'allocations chômage au personnel militaire dont le contrat n'est pas renouvelé du fait de la révision des formats et qui sont demandeurs d'emploi. Le montant des crédits prévu en 2009 est de 1,8 M€.
 
@@ -4430,7 +4303,6 @@ DEPENSES NON DIRECTEMENT LIEES AUX EFFECTIFS EN ACTIVITE
 Il s’agit de dépenses, qui n’étant pas directement liées aux effectifs en activité, n’ont pas lieu d’être intégrées dans les coûts moyens. C’est aussi le cas des rémunérations des effectifs non pris en compte dans le PMEA (réservistes par exemple), d’activités annexes, de dispositions particulières (aides aux départs, allocations « handicap »…). Pour le programme 178 « Préparation et emploi des forces », elles ont été estimées à 789,81 M€ pour 2009.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 137 -->
 
 <!-- tableau id=p137-t130 pages=137 -->
 | Catégories de dépenses | Prévision 2009 |
@@ -4481,7 +4353,6 @@ Il s’agit de dépenses, qui n’étant pas directement liées aux effectifs en
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ### Périmètre du projet et son état d'avancement
 
@@ -4515,7 +4386,6 @@ Cette externalisation est menée à titre expérimental sur les théâtres d’o
 L’EdA est lié par une obligation de résultat dont les critères d’appréciation sont définis par la convention CAPES France. Ces critères (qualité des services rendus, respect des délais, maîtrise des coûts, gestion du projet, gestion des équipes) permettent au comité de pilotage du projet de déterminer le niveau de la partie variable de la rémunération du prestataire directement liée au niveau de performance atteint par celui-ci.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 139 -->
 
 ### COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
@@ -4600,7 +4470,6 @@ Structure 433,19 M € 7% Autres crédits de fonctionnement
 [^4]: 4 134,57 M € 64% Titre 3 Titre 5 Titre 6
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ÉCHÉANCIERS DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS – PERIMÈTRE HORS T2
 
@@ -4619,7 +4488,6 @@ Total P178 6 751,10 **
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 141 -->
 
 <!-- tableau id=p141-t173 pages=141 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -4642,7 +4510,6 @@ Total P178 6 751,10 **
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4709,7 +4576,6 @@ Cette sous-action regroupe l’ensemble des unités dont la finalité opération
 - veiller à la mise en œuvre des accords de maîtrise des armements et de désarmement.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 143 -->
 
 #### b. Unités et effectifs concernés
 
@@ -4778,7 +4644,6 @@ Cette sous-action regroupe les mêmes unités qu’en 2008, à l’exception du 
 Les forces prépositionnées remplissent une mission permanente de prévention des crises à l’étranger. Le COS assure, en territoire français comme étranger, des opérations de lutte contre le terrorisme, de protection des ressortissants français, etc.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 Les forces de souveraineté contribuent à la protection des intérêts français outre mer (territoire, population, économie, etc.). L’EMIA-FE organise, met en place et dirige des exercices interarmées. Il entretient et active le commandement interarmées de théâtre pour les opérations nationales ou multinationales dont la France est nation cadre. Le réseau de commandement de défense du territoire coordonne l’action interarmées et l’action du ministère de la défense avec les autres ministères.
 
@@ -4810,7 +4675,6 @@ Au titre du PLF 2009, la principale mesure est le transfert des frais de fonctio
 - Télématique, bureautique, informatique : Les crédits demandés pour cette catégorie ont été mis en cohérence avec les dépenses constatées en 2007, avec la volonté de contenir la tendance haussière de ces dernières. Télécommunications et transmissions : les télécommunications ont un ratio élevé qui s’explique par le volume important des communications internationales et des liaisons réalisées par Inmarsat avec les théâtres d’opérations extérieurs. Achat et location de matériel informatique, de consommables et de fournitures générales : cette sous-catégorie supporte l’équipement en matériels informatiques de l’EMA et des organismes interarmées.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 145 -->
 
 Entretien, maintenance, formation et prestations de service : cette sous-catégorie concerne les services externalisés des organismes.
 
@@ -4842,7 +4706,6 @@ Entretien, maintenance, formation et prestations de service : cette sous-catégo
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 - Carburants : Autres dépenses de carburant : La dotation destinée aux carburants, tenant compte d’une hausse des prix des produits pétroliers, porte sur le carburant routier du parc de véhicules des organismes interarmées en métropole, outre-mer et à l’étranger.
 
@@ -4882,7 +4745,6 @@ Crédits de fabrication - Matériel mis en place dans le cadre du concept RECAMP
 - Autres : il s’agit de l’achat de matériels spécifiques au profit du COS, de divers matériels dans les domaines de l’interopérabilité interarmées et de la guerre électronique, ainsi que d’ameublement et de véhicules pour les organismes interarmées et les postes permanents à l’étranger.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 147 -->
 
 ### DÉPENSES D’INTERVENTION
 
@@ -4925,7 +4787,6 @@ Au titre du PLF 2009, la sous-action 13 a bénéficié d’un transfert de 1,866
 - 4,15 % pour les parties propres aux délégations. Selon le calendrier des contributions, la part française supportée par le ministère de la défense sera de 8,4 M€ en 2009.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ### AUTRES SOUS-ACTIONS
 
@@ -4979,7 +4840,6 @@ Les évolutions notables prévues en 2009 pour la DRM, liées à la révision g�
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 149 -->
 
 Les dotations des crédits liés à l'homme prennent en compte le coût particulier des actions de mutualisation notamment dans le domaine des :
 
@@ -5006,7 +4866,6 @@ Les dotations des crédits liés à l'homme prennent en compte le coût particul
 Les crédits liés à la structure sont destinés à permettre l'occupation et le maintien en condition du parc immobilier de la DRM. Energie : les dépenses en énergie sont prévues essentiellement pour les détachements avancés des transmissions implantés hors métropole et le CFIAR à Strasbourg. Ce poste est décomposé comme suit : 73 % de la dépense pour l’électricité, 23 % pour le gaz, 3 % pour l’eau et 1 % pour le chauffage. Entretien, maintenance et travaux immobiliers : les travaux d'entretien immobilier consistent au maintien des infrastructures opérationnelles de la DRM, des biens et des personnes, à la mise en conformité des matériels.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p150-t152 pages=150 -->
 - **Titre** : 3. Autres crédits de fonctionnement
@@ -5051,7 +4910,6 @@ Cette catégorie, dont la finalité essentielle est d’assurer le paiement des 
 Dans le PAP 2008, aucune demande de crédits n’avait été sollicitée au titre des crédits spécifiques. Cependant, des besoins nouveaux apparaissent en 2009, détaillés ci-dessous.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 151 -->
 
 - Etudes : Il s'agit de plusieurs études demandées par la DRM qui ont pour but d’accroître les capacités nationales en matière d’évaluation de la menace de prolifération nucléaire à des fins de renseignement.
 
@@ -5092,7 +4950,6 @@ La sous-action comprend les ressources de fonctionnement et d'investissement de 
 - la fonction « intervention », en fournissant aux forces les moyens de transmissions adaptés aux circonstances.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 #### b. Unités et effectifs concernés
 
@@ -5145,7 +5002,6 @@ Les principales mesures de transfert (AE=CP) au sein du programme 178, modifiant
 - 100 000 € à destination de l’action 5 (logistique interarmées) pour le fonctionnement du centre interarmées pour l’administration de l’interopérabilité opérationnelle des SIC (CIADIOS) ; + 1,2 M€ en provenance de l’action 2 pour le fonctionnement de la DIRISI (soutien de Bicêtre, DSB) ; + 7,94 M€ en provenance de l’action 3 (marine) suite au rattachement du SERSIM à la DIRISI (+ 2,2 M€ pour le fonctionnement et + 5,74 M€ pour les crédits de télécommunications).
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 153 -->
 
 ### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31)
 
@@ -5185,7 +5041,6 @@ Les principales mesures de transfert (AE=CP) au sein du programme 178, modifiant
 - Télématique, bureautique, informatique : Télécommunications et transmissions : cette sous-catégorie a été dissociée en deux en raison de sa nature duale. La première identifiée correspond aux dépenses d’abonnements et de communications des organismes de la DIRISI (France, outre-mer et étranger). La seconde, prépondérante en terme de montant (20,97 M€), recouvre des prestations de locations de liaisons pour lesquelles la DIRISI est maître d’œuvre au profit de l'ensemble du ministère de la défense. Sont exclues les dépenses de consommation téléphonique payées par chaque organisme ou formation.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 L’augmentation des crédits en 2009 s’explique par le rattachement du SERSIM à la DIRISI. Achat et location de matériel informatique, de consommables et de fournitures générales : la prévision à la hausse par rapport à 2008 est due au renouvellement du parc informatique des unités outre-mer et à la prise en compte de nouveaux besoins au profit des forces (consommables informatiques). Entretien, maintenance, formation et prestations de service : cette rubrique recouvre des prestations au profit des clients de la DIRISI, mais également des formations aux métiers liés aux systèmes d’information et de communication, la plupart du temps intégrées dans des marchés globaux de soutien (type MCO). Les formations programmées représenteront 6 496 journées de formation au profit de 1 618 agents.
 
@@ -5220,7 +5075,6 @@ Les infrastructures des nouvelles unités de la DIRISI restent soutenues par leu
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 155 -->
 
 Le périmètre de la DIRISI évolue. L’exercice 2009 permettra d’évaluer les synergies à caractère technique réalisées et d’actualiser les volumes d’unité d’œuvre.
 
@@ -5249,7 +5103,6 @@ Le périmètre de la DIRISI évolue. L’exercice 2009 permettra d’évaluer le
 - Impôts et taxes : Il s’agit des droits de douane et des taxes sur des locaux de bureau.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ### DÉPENSES D’INVESTISSEMENT
 
@@ -5297,7 +5150,6 @@ Cette catégorie de coûts correspond aux réalisations que la DIRISI effectue a
 Les crédits de cette catégorie de coûts correspondent aux travaux d’infrastructure liés aux opérations SIC citées ci-dessus. Ces opérations ne sont pas à la charge du programme 212.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 157 -->
 
 ### COÛTS SYNTHÉTIQUES
 
@@ -5351,7 +5203,6 @@ Les crédits de cette catégorie de coûts correspondent aux travaux d’infrast
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -5404,7 +5255,6 @@ Le CFT programme et conduit l’ensemble des exercices d’entraînement opérat
 Cette sous-action comprend l’ensemble des organismes dont la finalité est de former le personnel militaire aux métiers spécifiques nécessaires aux compétences de l’armée de terre. Les organismes de formation concourent directement à la préparation opérationnelle des forces en formant le personnel militaire apte à être projetés en intervention extérieure ou sur le territoire national.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 159 -->
 
 #### b. Unités et effectifs concernés
 
@@ -5443,7 +5293,6 @@ Cette sous-action regroupe les organismes et unités du matériel : une réorgan
 Les organismes de la sous-action 28 soutiennent de l'ordre de 3,9 millions de matériels si l'on compte l'ensemble de l'armement, de l'optronique et des accessoires opérationnels qui équipent les forces terrestres. Ce nombre comprend plus de 40 000 systèmes d'armes et véhicules opérationnels terrestres, parmi lesquels 26 063 sont des matériels majeurs. Un certain nombre de matériels les plus anciens ont été retirés du service opérationnel. En conséquence, la diminution des parcs s’accompagne d’une réduction de l’âge moyen.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p160-t116 pages=160 -->
 | Matériels majeurs soutenus | Parc en unité | Age moyen |
@@ -5503,7 +5352,6 @@ Dans le domaine de la logistique, l'objectif majeur sera de maintenir la capacit
 - les prescriptions des travaux RGPP.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 161 -->
 
 ### Sous-action 34 - autres soutiens des forces terrestres
 
@@ -5548,7 +5396,6 @@ Cette sous-action regroupe les 3 brigades d'appui spécialisées (génie, transm
 Les brigades d’appui spécialisées sont prévues pour participer aux exercices interalliés (OTAN, UE), multinationaux et nationaux d’entraînement des forces terrestres. Elles participeront plus particulièrement aux exercices Loyal Sword, CWID, Steadfast Cathode, Combined Endeavour, European Endeavour, Common Tenacity, Quick Response, Citadel-Guibert, FAT SIC, Antares.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ### Sous-action 23 - activités des brigades logistique
 
@@ -5601,7 +5448,6 @@ Les principales mesures d'économies et de transferts sont :
 - un transfert vers l'action 5, sous-action 82 (logistique interarmées) des crédits relatifs à l'expérimentation des bases de défense : - 35,69 M€ ;
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 163 -->
 
 S’agissant de l’entretien programmé des matériels terrestres, 2009 verra la mise en place des nouvelles structures de commandement du maintien en condition opérationnelle des matériels terrestres (mise en place de la structure interarmées de maintien en condition opérationnelle des matériels terrestres des forces armées (SIMMT), du service de la maintenance industrielle terrestre (SMITER) et du commandement de la maintenance des matériels terrestres (COMMT). Parallèlement, la mise en œuvre de la politique d’emploi et de gestion des parcs (PEGP) se poursuivra. Concernant le maintien en condition opérationnelle des matériels aéronautiques de l’armée de terre, l’année 2009 verra :
 
@@ -5646,7 +5492,6 @@ S’agissant de l’entretien programmé des matériels terrestres, 2009 verra l
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 - Entretien du personnel : Alimentation : l'alimentation du personnel militaire (militaires du rang et cadres) déborde le cadre de l'action 2. En effet, les crédits d'alimentation du personnel de l'armée de terre employé au sein d'autres actions sont inclus dans le montant indiqué dans le tableau. Le principe de base pour le personnel alimenté dans un organisme de l'armée de terre géré en régie est la mise en place d'une ressource de 3,4 € par repas servi. Cette ressource est destinée à financer le coût des denrées. Lorsque le personnel est alimenté dans un organisme ne dépendant pas de l'armée de terre, la ressource par repas est adaptée au niveau de prix pratiqué par l'organisme nourricier (exemple : restaurants privés pour les délégués militaires départementaux (DMD), restaurant administratif pour des organismes isolés). La sous-catégorie de coûts inclut un transfert en provenance de la direction du service national (DSN) pour l'alimentation de son personnel militaire Terre (0,44 M€). Formation et instruction : ces crédits doivent permettre de financer les actions de formation du personnel (environ 76 000 par an pour un effectif total de 154 000 personnes). Une augmentation du nombre d’actions de formation est prévue suite à la mise en œuvre de nouveaux matériels. Par ailleurs, ces crédits sont destinés à financer la reconversion de 8 000 personnes (ayants-droit). Compte tenu de la baisse des effectifs, les dépenses de reconversion seront plus importantes dès cette année 2009. Cette sous-catégorie de coûts a fait l'objet d'un transfert de 2,49 M€ de l'action 2 vers l'action 5 (sous-action 82) dans le cadre de l'expérimentation des bases de défense. Habillement : la dépense liée à cette sous-catégorie de coûts correspond à des dépenses d'entretien. Les dépenses d'acquisition et de fabrication figurent dans la catégorie « entretien programmé du personnel ». Les effectifs indiqués rendent compte de la charge d’entretien et de maintenance de d’habillement et de l'équipement du combattant pour l’ensemble du personnel, les effectifs concernés relevant principalement des sous-actions « activités ». Cette sous-catégorie de coûts a fait l'objet d'un transfert de 0,9 M€ de l'action 2 vers l'action 5 (sous-action 82) dans le cadre de l'expérimentation des bases de défense. Autres dépenses liées à l’entretien du personnel : ces dépenses correspondent à des dépenses diverses de matériel d’instruction, de sport, de vie courante, ou encore à des frais généraux, qui permettent d’assurer les conditions normales de vie courante dans les formations. La dotation est en hausse par rapport à 2008 en raison de la prise en compte des nouvelles normes en matière d’HSCT à hauteur de 2 M€. L’ensemble du personnel, civil et militaire, est pris en compte dans le volume d’unités d’œuvre. Cette sous-catégorie de coûts a fait l'objet d'un transfert de 0,96 M€ de l'action 2 vers l'action 5 (sous-action 82) dans le cadre de l'expérimentation des bases de défense.
 
@@ -5655,7 +5500,6 @@ S’agissant de l’entretien programmé des matériels terrestres, 2009 verra l
 - Déplacements et transports : Changement de résidence : cette sous-catégorie de coûts regroupe les crédits liés aux changements de résidence (transport de personnes, transport de mobilier, frais d’hébergement et de restauration). En 2007, le montant des crédits s’est avéré insuffisant malgré les économies attendues sur le programme 178 liées à la prise en charge par l’EMA du transport par voie aérienne civile militaire du plan annuel de mutation outre-mer. Les prochains bilans permettront d’apprécier l’évolution de ce coût global suite à la mise en œuvre le 1er octobre 2007 de la nouvelle réglementation en matière de changement de résidence du personnel militaire. Le surplus de mobilité engendré par les redéploiements d’unités dans le cadre des restructurations va cependant accroître les dépenses liées aux changements de résidence à compter de 2009 (estimation : + 15 à 20 % pour 2009). Transport et déplacement du personnel : cette catégorie comprend pour l’essentiel des crédits dédiés aux frais de déplacement du personnel militaire dans le cadre des activités de préparation opérationnelle conduite par le CFT et au titre de la formation dispensée par les organismes de formation (ODF), par voie aérienne civile et par bus. Cette sous-catégorie de coûts est également liée au recrutement des candidats à l’engagement en métropole (voie ferrée) et hors métropole (voie aérienne civile). Le surplus de mobilité engendrée par les redéploiements d’unités dans le cadre des restructurations va accroître les dépenses liées aux frais de déplacement. Cette sous-catégorie de coûts a fait l'objet d'un transfert de 1,75 M€ de l'action 2 vers l'action 5 (sous-action 82) dans le cadre de l'expérimentation des bases de défense.
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 165 -->
 
 - Entretien programmé du personnel : L'entretien programmé du personnel regroupe deux types de dépense. 1/ L'habillement et l’équipement du système d'homme. Ces crédits permettent :
 
@@ -5680,7 +5524,6 @@ S’agissant de l’entretien programmé des matériels terrestres, 2009 verra l
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p166-t154 pages=166 -->
 - **Titre** : A titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des recettes exceptionnelles par catégorie de coûts est la suivante :
@@ -5720,7 +5563,6 @@ S’agissant de l’entretien programmé des matériels terrestres, 2009 verra l
 - Carburants : Carburéacteur et autre carburant opérationnel : les dépenses de carburants opérationnels présentés prennent en compte le transfert de 21,83 M€ lié à la fin de l’exonération de la TIPP. Le volume de carburants a été calculé pour permettre d’atteindre les objectifs d’activité fixés pour 2009.
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 167 -->
 
 - Déplacements et transports : Achat, location et entretien des matériels de transport : ces crédits concernent l’achat ou la location de matériel de transports spécifiques (wagons, remorques…), notamment pour la logistique des matériels en maintenance. Par ailleurs, ces crédits participent du financement de l’activité des forces. Ils correspondent aux besoins particuliers de capacités de transport lors de la préparation opérationnelle ou de la vie courante. Transport de matériel : cette catégorie de coûts est supportée en grande partie par la sous-action 28. Elle concerne le transport de tous types de matériels dans le cadre du soutien assuré aux forces terrestres (pièces de rechanges, éléments logistiques du commissariat…). Le surplus de mobilité engendré par les redéploiements d’unités dans le cadre des restructurations va accroître les dépenses liées au transport de matériels.
 
@@ -5735,7 +5577,6 @@ S’agissant de l’entretien programmé des matériels terrestres, 2009 verra l
 - Munitions : Les commandes de munitions sur le programme 178 « Préparation et entraînement des forces » répondent au besoin de remise au bon niveau des stocks suite aux consommations de l’année écoulée, y compris la consommation liée aux
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 OPEX. Ces consommations concernent essentiellement pour cette année des cartouches pour armes portatives, des artifices éclairants, fumigènes et de simulation, des munitions grenades et mortiers, des mines et explosifs, des munitions de protection face aux dangers urbains et des munitions pour aéronefs. Les crédits destinés au développement de nouvelles munitions, à leur qualification et à l’acquisition des premiers stocks sont positionnés au programme 146 « Equipement des armées ». 4. Crédits spécifiques
 
@@ -5777,7 +5618,6 @@ S'agissant des équipements d'accompagnement et de cohérence, l'année 2009 s'i
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 169 -->
 
 <!-- tableau id=p169-t151 pages=169 -->
 - **Titre** : A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par catégorie de coûts est la suivante :
@@ -5832,7 +5672,6 @@ Les crédits d'infrastructure sont destinés à couvrir les besoins des opérati
 Les crédits de munitions de l'année 2009 sont dédiés au soutien du missile anti-chars longue portée HOT.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p170-t148 pages=170 -->
 - **Titre** : DÉPENSES POUR IMMOBILISATIONS INCORPORELLES DE L’ÉTAT (CATÉGORIE 52)
@@ -5885,7 +5724,6 @@ Cette ligne regroupe les crédits correspondant à la quote-part française des 
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 171 -->
 
 ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS
 
@@ -5954,7 +5792,6 @@ Engagements 2008
 Cette action regroupe l’ensemble des crédits de fonctionnement et d’équipement nécessaires à la mise en œuvre des moyens humains et matériels de la marine nationale. Ces crédits regroupés en trois ensembles de 12 sous-actions (commandement/ressources humaines ; logistique ; activités des forces) qui correspondent à l’organisation des forces et des services pour l’accomplissement des missions de la marine.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 Ainsi, les sous-actions « commandement/RH » sont constituées de l’ensemble des organismes en charge de la gestion des ressources humaines, ainsi que des commandements organiques et territoriaux de la marine ; les sous-actions « logistique » regroupent l’ensemble des moyens et des unités de la marine en charge du soutien ; les sous-actions « activité des forces » regroupent les unités opérationnelles, leurs moyens d’entraînement et d’acquisition des qualifications. Il est à noter que 26,89 M€ en AE et 31,25 M€ en CP, correspondant au périmètre d’activités de la future base de défense (BdD) de Brest, une des 11 BdD « pilotes » mises en place en 2009, sont transférés du périmètre de l’action 3 vers celui de l’action 5 « logistique interarmées », sous-action 82 « soutien des bases de défense ». Ce transfert modifie substantiellement le périmètre de l’action 3 par rapport à 2008. Pour la plupart des catégories de coûts (à l’exception de l’alimentation et des frais de déplacement), les effectifs totaux de l’action 3 sont donc ramenés à 29 678 (civils et militaires) sur les 46 078 prévus pour la marine en 2009. Les effectifs « marine » soutenus par la BdD de Brest s’élèveront à 16 400 (civils et militaires). Par ailleurs, l’évaluation globale des recettes de fonds de concours et attributions de produits prévus en 2009 pour les crédits de l’action 3 s’élève à 8,66 M€. Ces ressources prévisionnelles sont constituées essentiellement des rétributions des prestations apportées par des unités de la marine pour des missions non spécifiques qu'elles effectuent au profit de gouvernements étrangers (formations en école), de collectivités territoriales (mise à disposition de moyens), d’établissements publics ou privés extérieurs au ministère de la défense (évacuations sanitaires, contribution aux fonctionnement des aéroports mixtes…). Des recettes exceptionnelles sont également prévues, à hauteur de 10,92 M€. Ce montant résulte de la disparition du régime dérogatoire des masses. Enfin, la méthodologie adoptée pour la présentation de la JPE de cette action est différente de celle retenue les années précédentes pour les dépenses de fonctionnement. La répartition prévisionnelle des crédits alloués a été effectuée en tenant compte des données issues du rapport annuel de performance de 2007, dernier exercice clos à cette date. Cette modification induit un effet de seuil pour 2009 et rend peu pertinentes les comparaisons de ratios et de volumes d’unité d’œuvre avec l’année précédente. PRESENTATION DES CREDITS PAR SOUS-ACTIONS
 
@@ -5977,7 +5814,6 @@ Ainsi, les sous-actions « commandement/RH » sont constituées de l’ensemble 
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 173 -->
 
 ### SOUS-ACTIONS « COMMANDEMENT ET RESSOURCES HUMAINES »
 
@@ -6008,7 +5844,6 @@ Les unités concernées sont les écoles et les organismes de formation de la ma
 Au cours de l'année 2009, les écoles devraient former 918 officiers, 2 080 officiers mariniers, 1 489 quartiers-maîtres et matelots et 622 volontaires. A la formation de ces marins, il faudra ajouter celle d’environ 2 500 personnes provenant d’autres organismes de la défense.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ### Sous-action 47 - gestion, recrutement, fidélisation et reconversion des ressources humaines – forces navales
 
@@ -6058,7 +5893,6 @@ Tous les bâtiments de surface ; les quatre bases navales en métropole (Brest, 
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 175 -->
 
 c. Activités principales prévues en 2009 - Fonctionnement permanent des bases navales ;
 
@@ -6122,7 +5956,6 @@ L’objectif de cette sous-action est d’assurer les opérations de maintenance
 Le nombre d’aéronefs en parc correspond à la totalité des aéronefs dont la marine a la responsabilité (en ligne comme hors ligne) à l’exception des aéronefs déjà retirés du service et en attente de réforme.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p176-t126 pages=176 -->
 | Matériels majeurs soutenus | Unité en parc | Age moyen |
@@ -6158,7 +5991,6 @@ c. Activités principales prévues en 2009 - Fonctionnement permanent de la base
 De nombreuses prestations de soutien viennent en complément des actions de soutien aux forces détaillées dans les autres sous-actions et sont traitées de façon globale dans un souci d’optimisation. Elles sont menées par les directions et services de la marine au profit de l’ensemble des composantes des forces navales et des éléments de forces maritimes installés à terre, d’où le vocable « soutien transverse ». C’est en particulier le cas des activités de soutien des équipements de servitude portuaire, des formations à terre d’usage général qui concourent directement à la disponibilité générale des navires, ainsi que des quarante huit sémaphores qui concourent à la posture de sauvegarde. Sont également intégrées d'autres activités de soutien qui relèvent plus d'une logique de métier et qui sont difficilement dissociables pour les forces, comme la maintenance des systèmes informatiques opérationnels ou celle des munitions, destinées aussi bien aux bâtiments de la flotte, qu’aux sous-marins et aux aéronefs.
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 177 -->
 
 #### b. Unités et effectifs concernés
 
@@ -6201,7 +6033,6 @@ La force d'action navale a pour objectif la réalisation des activités internat
 - entraînement des forces dans les domaines spécifiques conformément à la norme fixée par la LPM (13 exercices, dont 4 exercices amphibies, 3 exercices de guerre des mines).
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 Interarmées : exercice de contre-terrorisme maritime Armor. Sous-action 42 - activités des forces sous-marines
 
@@ -6246,7 +6077,6 @@ b. Activités principales des forces incluses dans la sous-action prévues en 20
 - Activités de formation vis-à-vis de pays étrangers.
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 179 -->
 
 DÉPENSES DE FONCTIONNEMENT
 
@@ -6285,7 +6115,6 @@ Désignée « armée pilote du soutien » (APS) de l’implantation militaire fr
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p180-t154 pages=180 -->
 - **Titre** : A titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des recettes exceptionnelles par catégorie de coûts est la suivante :
@@ -6312,7 +6141,6 @@ Désignée « armée pilote du soutien » (APS) de l’implantation militaire fr
 - Déplacements et transports : Compensatrice SNCF : l'indemnité compensatrice versée à la SNCF en contrepartie de la réduction de 75 % dont bénéficient les militaires de la marine quel que soit leur programme d'appartenance (système dit du « quart de place ») représente 13,5 % des crédits liés à l'homme de la marine (EPP inclus). La dépense globale au titre de la compensatrice SNCF est constatée a posteriori au niveau ministériel. La dotation de 23,17 M€ est issue d'une forfaitisation sur la base de la répartition des effectifs militaires ayants droit entre armées et services du ministère. Elle est égale à celle prévue en 2008.
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 181 -->
 
 Changement de résidence : les dépenses associées sont supportées pour l’ensemble du personnel civil et militaire géré par la marine. A ce titre, les crédits consacrés à cette mission pour le personnel militaire de la marine affecté dans des organismes relevant d’autres programmes sont transférés en gestion. L’objectif de maîtrise des dépenses liées aux mutations ouvrant droit à changement de résidence se traduit par une baisse du nombre de personnes mutées. Transport et déplacement du personnel : ce poste supporte en particulier le marché d’externalisation des navettes maritimes de Brest, passé en 2008 pour la période 2009-2012. La poursuite du plan de montée en puissance de la réserve devrait entraîner une augmentation du nombre de contrats et de jours d’activités (objectif de jours d'engagement à servir dans la réserve (ESR) passant de 25 à 27) à ressources constantes.
 
@@ -6342,7 +6170,6 @@ Changement de résidence : les dépenses associées sont supportées pour l’en
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p182-t139 pages=182 -->
 - **Titre** : 3. Autres crédits de fonctionnement
@@ -6385,7 +6212,6 @@ Changement de résidence : les dépenses associées sont supportées pour l’en
 - Entretien programmé du matériel : Matériel aéronautique : les opérations relatives à l’entretien programmé du matériel aéronautique concernent principalement l’entretien du parc des aéronefs de l’aéronautique navale et l’entretien des matériels aéronautiques « sol » (matériels aéronautiques d’environnement, simulateurs, communication des plates-formes aéronautiques, etc.).
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 183 -->
 
 Les efforts de productivité et d’optimisation du soutien lancés depuis la dissolution du S.Aéro (dont les activités ont été reprises par la SIMMAD) se poursuivent. Dans la continuité des travaux déjà lancés en collaboration avec la MMAé, ces mesures engagées ou à l’étude s’inscrivent dans le cadre plus global des travaux de la RGPP et du Livre blanc :
 
@@ -6415,7 +6241,6 @@ Les efforts de productivité et d’optimisation du soutien lancés depuis la di
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 - Etudes : Les marchés d’études concernent en particulier certains contrats de formation (simulateur de vols), des audits d'organisation, des études d'expertise en milieu maritime, la publication de travaux ou de documents d'information.
 
@@ -6459,7 +6284,6 @@ Les efforts de productivité et d’optimisation du soutien lancés depuis la di
 - Crédits de développement : Ces crédits concernent essentiellement la réalisation d’études à caractère technico-opérationnel à travers l’achat de prestations intellectuelles.
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 185 -->
 
 - Crédits de fabrication : Il s’agit de l’installation de restauration à terre dont satellisation engagée des cuisines. Les crédits couvrent également le matériel roulant, de plongée, de radioprotection et de casernement et le matériel photographique et audiovisuel de production professionnelle.
 
@@ -6503,7 +6327,6 @@ Les efforts de productivité et d’optimisation du soutien lancés depuis la di
 <!-- /tableau -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p186-t151 pages=186 -->
 - **Titre** : ACTION n° 04 : Préparation des forces aériennes
@@ -6555,7 +6378,6 @@ La nomenclature par destination de l'action 4 « Préparation des forces aérien
 - la sous-action 75 a été adaptée au périmètre du service industriel de l'aéronautique (SIAé) qui succède depuis le 1er janvier 2008 au service de maintenance aéronautique (SMA).
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 187 -->
 
 ### SOUS-ACTIONS « COMMANDEMENT ET RESSOURCES HUMAINES »
 
@@ -6590,7 +6412,6 @@ Cette sous-action a pour but de fournir, en fonction des moyens disponibles, le 
 Cette sous-action regroupe la direction des ressources humaines de l'armée de l'air (DRH-AA) et ses organismes extérieurs rattachés, à savoir un bureau des archives et des réserves (BARAA), un centre de sélection air (CSAA), quatre bureaux de pré-orientation air (BPA), trente-trois bureaux air informations (BAI) et les divisions des ressources humaines des bases aériennes. Elle finance également l’école des pupilles de l'air (EPA) et le centre d'enseignement technique de l'armée de l'air (CETAA). L’administration des personnels est assurée sur les bases aériennes. Ces unités sont composées de 4 982 militaires et 620 civils. Les emprises immobilières représentent 20 000 m².
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 #### c. Activités principales des forces prévues en 2009
 
@@ -6639,7 +6460,6 @@ Cette sous-action regroupe l'ensemble des unités dont la finalité opérationne
 Cette sous-action regroupe le service d’administration générale et des finances (SAGF), avec une direction centrale, des organismes extérieurs (le service des droits individuels financiers et des affaires contentieuses, le service des finances des formations, des achats et de la comptabilité, le service d’audit administratif et financier, un centre de comptabilité et un centre de rémunération et des pensions) et des unités rattachées : six structures locales d'achat et de mandatement (SLAM), cinq structures spécialisées d’achat et de mandatement (SSAM), un centre air de comptabilité et un groupement de formation. Sont également rattachées au SAGF les unités administratives des bases aériennes. Cette sous-action représente 1 959 militaires et 533 civils.
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 189 -->
 
 #### c. Activités principales des forces prévues en 2009
 
@@ -6678,7 +6498,6 @@ Le centre d'expérimentation aérienne militaire (CEAM) est un organisme extéri
 - d'expérimenter les matériels sur un plan opérationnel, de définir les méthodes d'emploi et de maintenance, de préparer le soutien des systèmes et d’élaborer la documentation correspondante ;
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 - d'assurer la formation opérationnelle et technique initiale des unités appelées à utiliser ces nouveaux matériels ainsi que l'instruction dans certains domaines spécifiques ; Son objectif est satisfaire au mieux et au plus vite le juste besoin des forces. Cette formation est retracée pour sa majeure partie à l’action 11, sous-action 95 du programme 146. Trois de ses unités, intégrées aux forces, sont toutefois portées par la sous-action 76 et participent dans leur domaine aux missions du CEAM.
 
@@ -6717,7 +6536,6 @@ Cette sous-action regroupe l'ensemble des unités dont la finalité opérationne
 - la préparation et l’entraînement des forces de protection sol/air et la conduite des travaux sur la défense sol-air interarmées. Le soutien technique des unités et l’équipement individuel et collectif des personnels est assuré par le commandement du soutien des forces aériennes (CSFA). Une part forte de l’activité de celui-ci sera de mettre en œuvre les dispositions relatives à la mise en conformité des aéronefs de l’armée de l’air au décret relatif à la navigabilité des aéronefs de l’Etat.
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 191 -->
 
 #### b. Unités et effectifs concernés
 
@@ -6744,7 +6562,6 @@ c. Activités principales des forces prévues en 2009 - Pour l'aviation de chass
 - 2 exercices nationaux air programmés.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 - Pour la détection :
 
@@ -6779,7 +6596,6 @@ Cette sous-action regroupe le commandement de la défense aérienne et des opér
 Internationales : participation au commandement et au contrôle de la composante air des forces déployées en opérations extérieures sous commandement multinational (Organisation du Traité de l’Atlantique Nord – OTAN, Union européenne – UE, autres) et, plus particulièrement, préparation de la prise de commandement de la « NATO Response Force » (NRF) 12 destinée à mettre sur pied en interalliés un commandement de composante aérienne de niveau 600 sorties par jour.
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 193 -->
 
 Nationales : activité de conseil auprès du chef d’état-major des armées sur l’emploi des forces aériennes, en tant qu’expert des opérations aériennes; tenue de la posture permanente de sûreté (PPS) (détection, identification et intervention), conduite et coordination des moyens nécessaires à la mission "search and rescue" (SAR) ; formation des personnels aux outils de la planification opérationnelle des opérations aériennes, planification et conduite des exercices majeurs de l'armée de l'air ; coordination de l'activité de l'armée de l'air. Interarmées : planification et  conduite de la partie air des exercices interarmées ; participation au commandement et au contrôle de la composante air de la force de réaction immédiate (FRI), de la force de réaction rapide (FRR) et de la force de réaction à temps (FAT) en cas d'engagement ; commandement et contrôle de la composante air des forces en mission intérieure. Sous-action 69 - activités d'assistance et de sécurité – gendarmerie de l’air
 
@@ -6812,7 +6628,6 @@ Dans le cadre du projet de loi de finances pour 2009, l’action 4 a enregistré
 - transfert de - 456 000 € relatifs à l'approvisionnement des cartes par l'armée de l'air au titre de la création au 1er juillet 2008 de l'établissement géographique interarmées (action 5 sous-action 83).
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31)
 
@@ -6858,7 +6673,6 @@ Les effectifs retenus varient selon 3 types de sous-catégories de coûts :
 - Entretien du personnel : Alimentation : les crédits d’alimentation permettent de doter les bases aériennes, support de ces unités, des ressources nécessaires au financement des repas de service pris par le personnel. Le ratio affiché est un coût moyen (tous types de repas confondus, pris en métropole et hors métropole, au sein des organismes de restauration des bases aériennes ou hors de ces organismes).
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 195 -->
 
 Formation et instruction : les crédits de formation et d’instruction correspondent aux dépenses engagées pour assurer la formation militaire et professionnelle du personnel, s'agissant d'une formation sur de nouveaux matériels ou de formation préalable aux examens d’accession à un brevet de l’enseignement militaire qualifiant. Autres dépenses liées à l’entretien du personnel : ces crédits, ajustés par rapport à l’exécution 2007, recouvrent la part des dépenses consacrées par les bases aériennes à la qualité des conditions de travail.
 
@@ -6894,7 +6708,6 @@ Formation et instruction : les crédits de formation et d’instruction correspo
 <!-- /tableau -->
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p196-t152 pages=196 -->
 - **Titre** : A titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des recettes exceptionnelles par catégorie de coûts est la suivante :
@@ -6927,7 +6740,6 @@ Formation et instruction : les crédits de formation et d’instruction correspo
 <!-- /tableau -->
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 197 -->
 
 <!-- tableau id=p197-t151 pages=197 -->
 - **Titre** : A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par catégorie de coûts est la suivante :
@@ -6950,7 +6762,6 @@ Formation et instruction : les crédits de formation et d’instruction correspo
 - Entretien programmé du matériel : Les opérations relatives à l’entretien programmé du matériel concernent principalement l’entretien du parc des aéronefs de l’armée de l’air, des missiles air/air, des systèmes sol/air ; est inclus également l’entretien des matériels aéronautiques « sols » (simulateurs, moyens de détection et de guidage). L’âge moyen du parc de l’armée de l’air, y compris les forces aériennes stratégiques, est d’environ 22 ans. Il se maintient grâce à l’arrivée des Rafale, aux déflations des flottes F1 et Transall mais reste cependant élevé.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 La ventilation des AE (hors provision pour contrats pluriannuels) par grandes catégories est la suivante :
 
@@ -6988,7 +6799,6 @@ L’activité aérienne dont l’objectif, détaillé infra, est fixé à 238 15
 - Etudes : Suite à la mise en œuvre du décret n° 2006-1551 relatif à la navigabilité des aéronefs militaires et d’Etat, l’armée de l’air fait appel à une société pour accompagner son projet navigabilité. Cet accompagnement comprend une phase de définition du plan d’actions (assistance à maîtrise d’ouvrage), suivie d’une phase de mise en œuvre du plan d’actions (assistance à maîtrise d’œuvre), prévoyant l'accompagnement des unités concernées par le maintien de la navigabilité.
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 199 -->
 
 - Frais de contentieux et de réparation : Ces dépenses regroupent principalement les intérêts moratoires. Le besoin a été évalué sur la base de l’exécution 2007.
 
@@ -7028,7 +6838,6 @@ Ces crédits permettent de répondre, au sein de domaines distincts, à des beso
 - fournitures de matériels et d’équipements nécessaires au travail en ambiance NRBC (4,5 M€).
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ### COÛTS SYNTHÉTIQUES
 
@@ -7067,7 +6876,6 @@ Ces crédits permettent de répondre, au sein de domaines distincts, à des beso
 <!-- /tableau -->
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 201 -->
 
 <!-- tableau id=p201-t151 pages=201 -->
 - **Titre** : ACTION n° 05 : Logistique et soutien interarmées
@@ -7134,7 +6942,6 @@ Ces montants intègrent les fonds de concours et attributions de produits du SSA
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p202-t123 pages=202 -->
 | Paiements associés › Total action 5 114,15 Engagements 2008 Total action 5 568,45 Paiements associés 2008 | 2008 › Total action 5 114,15 Engagements 2008 Total action 5 568,45 Paiements associés 2008 | 2009 › 20,01 7,80 0,07 0,85 142,88 2009 2010 2011 Après 2011 Total | 2010 › 20,01 7,80 0,07 0,85 142,88 2009 2010 2011 Après 2011 Total | 2011 › 20,01 7,80 0,07 0,85 142,88 2009 2010 2011 Après 2011 Total | Après 2011 › 20,01 7,80 0,07 0,85 142,88 2009 2010 2011 Après 2011 Total | Total › 20,01 7,80 0,07 0,85 142,88 2009 2010 2011 Après 2011 Total |
@@ -7183,7 +6990,6 @@ Le service de santé des armées (SSA) composante de la défense nationale, sous
 - reports de ressources provenant de l’exercice antérieur.
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 203 -->
 
 L’année 2009 est la première année de mise en œuvre par le SSA des conclusions de l’audit spécifique dont il a bénéficié au titre de la révision générale des politiques publiques. Marqué par la fermeture de deux établissements de la chaîne de ravitaillement (la pharmacie magasin du port de Brest et l’établissement central des matériels de mobilisation de Caen-Mondeville), elle se caractérise par les premiers travaux de rationalisation de sa chaîne d’achat, ainsi que par la mise en œuvre opérationnelle de son système d’information RH (ARHMONIE) dans le cadre de la mise en place du centre interarmées de la solde et du SI LOUVOIS. Par ailleurs, le mode de financement du SSA pour sa participation au service public hospitalier évolue. Le système de dotation annuelle de financement est remplacé par un dispositif de tarification à l’activité (T2A), s’appuyant sur le remboursement de prestations codifiées par groupe homogène de séjours. Un dispositif de transition est mis en place.
 
@@ -7212,7 +7018,6 @@ Les prévisions d’attributions de produits pour le SSA s’élèvent à 457,15
 <!-- /tableau -->
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p204-t154 pages=204 -->
 - **Titre** : A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par catégorie de coûts est la suivante :
@@ -7231,7 +7036,6 @@ Les prévisions d’attributions de produits pour le SSA s’élèvent à 457,15
 - Déplacements et transports : Compensatrice SNCF : l’indemnité compensatrice est versée à la SNCF en contrepartie du quart de place dont bénéficient les militaires. Changement de résidence : la dépense correspond aux 720 changements de résidence prévus en 2009 et aux frais de mutations induits. L’augmentation est liée à la typologie des personnels et des mutations Transport et déplacement du personnel : ces dépenses intègrent les frais engagés pour le personnel en mission (alimentation, hébergement). L’augmentation de 10 % est la conséquence d’un effort de formation (en nombre de journée) par rapport à 2008.
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 205 -->
 
 <!-- tableau id=p205-t139 pages=205 -->
 - **Titre** : 2. Crédits liés à la structure
@@ -7270,7 +7074,6 @@ Le volume d’unité d’œuvre retenu pour les établissements, mis en cohéren
 <!-- /tableau -->
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p206-t154 pages=206 -->
 - **Titre** : A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par catégorie de coûts est la suivante :
@@ -7303,7 +7106,6 @@ Le volume d’unité d’œuvre retenu pour les établissements, mis en cohéren
 <!-- /tableau -->
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 207 -->
 
 - Etudes : Liées principalement à la mise en œuvre des mesures issues des travaux réalisés dans le cadre de la révision générale des politiques publiques (RGPP), 25 études sont prévues en 2009 pour le SSA, dans des domaines organisationnels (accompagnement du changement) ou techniques (mise en œuvre du schéma national d’organisation des soins).
 
@@ -7345,7 +7147,6 @@ L’investissement est en diminution de près de 22,72 %. Cette baisse de la dé
 <!-- /tableau -->
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 - Achat et location de matériels informatiques : Ce poste correspond à une part de renouvellement de ses matériels bureautiques. Ces matériels auparavant dans la catégorie « achat, location et entretien des matériels » sont désormais identifiés dans cette catégorie.
 
@@ -7370,7 +7171,6 @@ L’investissement est en diminution de près de 22,72 %. Cette baisse de la dé
 - Télématique, informatique, bureautique Ce poste regroupe les immobilisations en logiciels informatiques pour le SSA. Il est stable par rapport à 2007.
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 209 -->
 
 ### DÉPENSES D’INTERVENTION
 
@@ -7415,7 +7215,6 @@ Cette sous-action regroupe l'ensemble des organismes du SEA dont la finalité op
 Cette sous-action regroupe 60 (54 en métropole et 6 outre-mer) établissements pétroliers de stockage et de ravitaillement dont les caractéristiques principales sont un faible effectif militaire et civil par établissement pétrolier (5 à 30 personnels), une infrastructure pétrolière importante et de nombreux vecteurs routiers. Dans cette sous-action se trouvent également 7 unités support (la direction centrale, les directions régionales, le laboratoire, l'établissement administratif et technique, et la base pétrolière interarmées).
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 #### c. Activités principales des forces prévues en 2009
 
@@ -7455,7 +7254,6 @@ Le SEA s’est engagé à développer les actions suivantes qui concourent simul
 - améliorer les capacités NRBC ;
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 211 -->
 
 - adapter le contrat opérationnel de projection du SEA aux besoins en carburants qu’exprimeront l’armée de terre, l’armée de l’air, la marine et la gendarmerie dans le cadre de l’actualisation de leurs contrats opérationnels respectifs après la révision stratégique du Livre blanc sur la défense et la sécurité nationale. Pour 2009, les mesures de transfert modifiant le périmètre de l’action 5 sous-action 81 sont les suivantes :
 
@@ -7495,7 +7293,6 @@ Le SEA s’est engagé à développer les actions suivantes qui concourent simul
 - Entretien du personnel : Alimentation : le ratio affiché est un coût moyen (toutes catégories d’ayants droit confondues, tous types de repas confondus, pris en métropole et hors métropole, au sein des organismes de restaurations propres à l’action ou hors de ces organismes). Formation et instruction : la technicité des métiers du milieu pétrolier nécessite des formations longues et parfois coûteuses. Les personnels du SEA (civils et militaires), au cours de leur formation initiale et tout au long de leur carrière, suivent des formations dispensées au sein du SEA ou dans le privé (permis de conduire, management, langues, etc.) ce qui représente environ 2.000 stages externalisés par an. De plus, le SEA est expert agréé en charge de la formation des personnels civils et militaires de la Défense au transport des marchandises dangereuses, plus particulièrement pour les hydrocarbures (1 900 personnes formées en 10 000 jours par année scolaire).
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 Habillement : les risques liés à la toxicité des produits et à leur inflammabilité nécessitent de doter les personnels concernés (930 militaires du rang, 330 sous-officiers, 5 élèves officiers, 460 ouvriers et les officiers affectés en unités opérationnelles) de tenues spécifiques (tenue de lutte contre les incendies, équipements résistants aux hydrocarbures et antistatiques, chaussures e sécurités, etc.). Autres dépenses liées à l’entretien du personnel : dans le cadre de l’activité opérationnelle du SEA, les personnels civils (pour la métropole) et militaires (en tous lieux) doivent assurer des missions de transport de carburants au profit des armées et entités non gouvernementales. A ce titre, les personnels attachés à cette mission, détenteurs du permis super poids lourd, doivent chaque année passer une visite médicale d’aptitude à la conduite pour les transports de matières dangereuses.
 
@@ -7517,7 +7314,6 @@ Habillement : les risques liés à la toxicité des produits et à leur inflamma
 <!-- /tableau -->
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 213 -->
 
 <!-- tableau id=p213-t151 pages=213 -->
 - **Titre** : A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par catégorie de coûts est la suivante :
@@ -7546,7 +7342,6 @@ FOD : la consommation de FOD sert exclusivement au chauffage d’établissements
 <!-- /tableau -->
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p214-t154 pages=214 -->
 - **Titre** : A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par catégorie de coûts est la suivante :
@@ -7584,7 +7379,6 @@ FOD : la consommation de FOD sert exclusivement au chauffage d’établissements
 - sur les conséquences de pollutions par hydrocarbures (établissement de diagnostics, études ponctuelles).
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 215 -->
 
 - Impôts et taxes : Ces coûts relèvent des acheminements de fret à l’étranger, principalement outre-mer, et du retraitement des effluents issus du nettoyage des capacités de stockage des carburants.
 
@@ -7640,7 +7434,6 @@ En 2009, le SEA lancera ou continuera les projets suivants :
 - Maintenance des licences informatiques : Ces coûts relèvent principalement des redevances pour BOARD et ETL dans le cadre de PITAGORE (15 000 €) ainsi que de la contribution au coût de fonctionnement du projet ISATIS (50 000 €).
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ### SOUS-ACTION n° 82 : Soutien des forces par les bases de défense
 
@@ -7697,7 +7490,6 @@ Pour doter cette sous-action, un certain nombre de transferts a été opéré à
 - en provenance de l’action 4 : 16,43 M€ en AE et CP.
 
 <!-- p. 217 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 217 -->
 
 Au total, cette sous-action bénéficie de crédits à hauteur de 83,36 M€ (en CP). Il s'agit d'une première évaluation du besoin ; des aménagements en gestion pourront compléter cette dotation. Par ailleurs, la création récente de cette sous-action ne permet pas de présenter des volumes d’unité d’œuvre consolidés.
 
@@ -7742,7 +7534,6 @@ Entretien, maintenance et travaux immobiliers : il s’agit des crédits destin�
 <!-- /tableau -->
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 - Carburants : Autres dépenses de carburant : il s’agit des crédits destinés à couvrir les dépenses de carburant routier.
 
@@ -7783,7 +7574,6 @@ Cette sous-action regroupe des unités de soutien diverses :
 On peut noter la création de l’EGI (créé le 1er juillet 2008) ; cet organisme interarmées regroupe l’établissement de production de données géographiques (EPDG) et la section géographique militaire qui relevait de l’armée de terre. Par ailleurs, au 1er juillet 2009, l’ensemble des crédits de la BTI seront transférés sur l’action 2 du fait de la création d’un organisme à vocation interarmées (OVIA) « terre » reprenant l’ensemble des missions de la BTI.
 
 <!-- p. 219 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 219 -->
 
 ### PRINCIPALES MESURES DE L’ANNÉE
 
@@ -7819,7 +7609,6 @@ Au titre du PLF 2009, les principales mesures de transfert sont les suivantes :
 - Télématique, bureautique, informatique : Télécommunications et transmissions : cette sous-catégorie supporte en particulier les communications internationales passées par les organismes de soutien logistique et administratif implantés outre-mer et qui relèvent de la sous-action. Ces crédits ont été ajustés compte tenu de la dépense 2007. Achat et location de matériel informatique, de consommables et de fournitures générales : ces dépenses concernent les équipements courants des organismes interarmées.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 Entretien, maintenance, formation et prestations de service : cette sous-catégorie concerne les services externalisés des organismes.
 
@@ -7839,7 +7628,6 @@ Entretien, maintenance, formation et prestations de service : cette sous-catégo
 - Coûts liés aux infrastructures : L’augmentation des surfaces entretenues résulte d’une réévaluation en 2009 (surfaces sous-évaluées en 2008). FOD : cette sous-catégorie rassemble les dépenses de chauffage des organismes. Energie : les infrastructures des organismes de la sous-action 83 sont en grande partie constituées de locaux de stockage de matériels et de denrées qui ne nécessitent pour la plupart que de l’éclairage. Les crédits afférents ont été mis en cohérence avec les consommations 2007, l’énergie faisant l’objet de mesures d’économie. Loyers : les loyers, sous-évalués en 2008, sont ceux versés par la BTI pour la location de hangars et de containers de stockage pour le matériel en transit vers l’outre-mer et l’étranger. Entretien, maintenance et travaux immobiliers : Cette sous-catégorie de coûts rassemble les crédits dédiés à l’entretien des infrastructures des organismes. Les crédits afférents ont été mis en cohérence avec les consommations 2007, l’entretien immobilier faisant l’objet de mesures d’économie.
 
 <!-- p. 221 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 221 -->
 
 <!-- tableau id=p221-t139 pages=221 -->
 - **Titre** : 3. Autres crédits de fonctionnement
@@ -7879,7 +7667,6 @@ Entretien, maintenance, formation et prestations de service : cette sous-catégo
 - Entretien programmé du matériel : Il s’agit du maintien en condition opérationnelle du programme SENATER (moyen géographique).
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p222-t139 pages=222 -->
 - **Titre** : 4. Crédits spécifiques
@@ -7933,7 +7720,6 @@ Le transfert de la BTI sur l’action 2 du P178 se traduit par une baisse des cr
 <!-- /tableau -->
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 223 -->
 
 ### CONTENU DE L'ACTION ET PRINCIPALES MESURES DE L’ANNÉE
 
@@ -7957,7 +7743,6 @@ Les crédits de cette action sont destinés à financer les surcoûts induits pa
 - Entretien du personnel : Alimentation : les dépenses d’alimentation financeront, d’une part, les surcoûts d’alimentation réalisée en régie et, d’autre part, le coût de l’alimentation facturé par l’EdA dans le cadre du projet CAPES France (théâtres du Tchad et du Kosovo). Autres dépenses liées à l'entretien du personnel : les autres dépenses d’entretien financent, à hauteur de 67,5 M€, l’intégralité des dépenses de gestion de camp (soutien de l’infrastructure, approvisionnement en eau et énergie,assainissement, etc.) externalisées dans le cadre du projet CAPES France au Kosovo et au Tchad (25 M€ en
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 AE et 26 M€ en CP), ainsi qu’une partie des surcoûts liées aux autres dépenses de fonctionnement courant des forces sur les théâtres (42,5 M€).
 
@@ -7990,7 +7775,6 @@ AE et 26 M€ en CP), ainsi qu’une partie des surcoûts liées aux autres dép
 Depuis 2008, la ressource ouverte en LFI permet de couvrir une partie des dépenses relatives à la participation française au coût des opérations militaires conduites sous l’égide de l’OTAN et de l’UE (cette provision était jusqu’alors imputée à l’action 1). La dotation prévue en 2009 couvrira environ 9 % de ces dépenses sur la base de la moyenne des dépenses des trois derniers exercices (31 M€ en 2006 et 34 M€ en 2007, 113 M€ en 2008 (dont 74 M€ au titre de l'opération EUROFOR TCHAD de l'Union européenne)
 
 <!-- p. 225 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 225 -->
 
 ### COÛTS SYNTHÉTIQUES
 
@@ -8036,7 +7820,6 @@ AU TITRE DE L’EXERCICE 2009
 <!-- /tableau -->
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p226-t147 pages=226 -->
 - **Titre** : ACTION n° 07 : Surcoûts liés aux opérations intérieures
@@ -8054,7 +7837,6 @@ AU TITRE DE L’EXERCICE 2009
 Les crédits de cette action sont destinés à financer les surcoûts induits par les missions intérieures (MISSINT). Ces missions, réalisées sur sollicitation d'acteurs extérieurs au ministère de la défense, consistent à déployer un dispositif de circonstance dans le cadre de missions de sécurité générale (Vigipirate, lutte contre les activités illicites…), de sécurité civile (lutte contre les feux de forêts, POLMAR, tempête 1999…) et d'aide au service public (transport…). Il s’agit de dépenses présentant une incertitude quant à leur montant prévisionnel. C’est pourquoi la dotation 2009 est maintenue au niveau de celle de 2008.
 
 <!-- p. 227 -->
-<!-- entete-page: PLF 2009 Préparation et emploi des forces OPÉRATEURS Programme n° 178 227 -->
 
 ## OPÉRATEURS
 
@@ -8104,7 +7886,6 @@ Avertissement
 (1) Emplois des opérateurs inclus dans le plafond d’emplois du ministère. (3) Emplois (ETP) sous plafond d'emplois des opérateurs. (2) Emplois rémunérés par les opérateurs présentés à titre indicatif pour 2008 selon les modalités prévues pour 2009. (4) Emplois (ETP) hors plafond d'emplois des opérateurs.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Préparation et emploi des forces Programme n° 178 ANALYSE DES COÛTS PLF 2009 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -8179,7 +7960,6 @@ Surcoûts liés aux opérations intérieures
 Surcoûts liés aux opérations intérieures
 
 <!-- p. 229 -->
-<!-- entete-page: PLF 2009 ANALYSE DES COÛTS Programme n° 178 Préparation et emploi des forces 229 -->
 
 <!-- tableau id=p229-t171 pages=229 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -8226,7 +8006,6 @@ Le programme « Préparation et emploi des forces » comprend cinq actions de po
 - 16,4 % sur l’action « Préparation des forces terrestres » ;
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Préparation et emploi des forces Programme n° 178 ANALYSE DES COÛTS PLF 2009 -->
 
 - 11,6 % sur l’action « Préparation des forces navales » ;
 
@@ -8265,7 +8044,6 @@ La contribution du programme « Soutien de la politique de la défense » au pro
 # PROGRAMME 212
 
 <!-- p. 233 -->
-<!-- entete-page: PLF 2009 Soutien de la politique de la défense Programme n° 212 233 -->
 
 ### PROGRAMME 212
 
@@ -8284,7 +8062,6 @@ La contribution du programme « Soutien de la politique de la défense » au pro
 <!-- /sommaire -->
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Soutien de la politique de la défense Programme n° 212 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -8297,7 +8074,6 @@ La contribution du programme « Soutien de la politique de la défense » au pro
 Le programme "Soutien de la politique de défense" regroupe les fonctions de direction et de soutien mutualisées au profit du ministère de la défense. Par rapport au projet annuel de performance 2008, il intègre deux nouvelles actions en provenance du programme 167 "Liens entre la nation et son armée" de la mission "Anciens combattants, mémoire et liens avec la nation". Il s’agit de l’action "Promotion et valorisation du patrimoine culturel" pilotée par la direction de la mémoire, du patrimoine et des archives (DMPA) et de l’action "Communication" conduite par la délégation à l’information et à la communication de Défense (DICoD). Des contrats d’objectifs et de moyens, couvrant la période 2009-2011, sont en cours de négociation avec les opérateurs de ces actions : les trois musées de la Défense ainsi que l’Établissement de communication et de production audiovisuelle de la Défense (ECPAD). Au sein de ce programme de soutien le secrétariat général pour l’administration (SGA) assure plusieurs responsabilités liées soit à l’administration centrale « civile » du ministère, soit à des fonctions « métiers ». Le SGA, en tant que pilote de grandes politiques transverses, est notamment responsable des questions financières, des ressources humaines, du patrimoine culturel, de l'immobilier, du logement, des systèmes d'information d'administration et de gestion. Le SGA assure également une fonction de conseil au sein du ministère et un rôle d'interface avec les autres ministères. Il établit le cadre de travail et les normes pour l'ensemble du ministère en ce qui concerne des domaines comme le budget, les ressources humaines, la fiscalité, la comptabilité, le contentieux… En parallèle, il offre des prestations de service en matière d'infrastructure, de système d’information d’administration et de gestion, d'action sociale, de gestion du personnel civil et de soutien à l'administration centrale. Les termes du nouveau Livre blanc sur la défense et la sécurité nationale et la mise en œuvre des décisions issues de la révision générale des politiques publiques (RGPP) conduisent le ministère de la défense à procéder à de profondes mutations. Le secrétariat général pour l’administration, à travers le programme de soutien de la politique de défense est un des acteurs majeurs de cette réforme. Dans le domaine des fonctions « métiers », le SGA doit notamment concevoir, sous la responsabilité du directeur des ressources humaines du ministère de la défense, la manœuvre des ressources humaines destinée à conduire harmonieusement la réduction des effectifs en optimisant l'emploi des dispositifs d'accompagnement, tout en veillant à préserver la qualité de la ressource humaine et la capacité opérationnelle des armées. Il doit également prendre en compte les modifications profondes de l'équilibre général du parc immobilier actuel. C’est la direction de la mémoire, du patrimoine et des archives (DMPA) qui veillera à l'adéquation permanente du parc immobilier aux besoins du ministère, en cédant les emprises devenues inutiles, en adaptant ou densifiant celles dont la destination est modifiée ou accrue, en assurant la cohérence et le suivi des questions domaniales et en pilotant la politique de logement. Concernant l’infrastructure, le SID poursuivra sa rationalisation en fusionnant ses réseaux et augmentera sensiblement sa capacité d’assistance au commandement (maîtrise d’ouvrage) et de gestion du patrimoine; Les activités de maîtrise d’œuvre seront largement externalisées. Les mesures de réorganisation interviendront en phase avec celles des armées. La rationalisation de l’administration générale et du soutien est l’un des objectifs majeurs de la modernisation du ministère. Il a été décidé la création "d’un organisme unifié du soutien de l'administration centrale", à partir du service des moyens généraux (SMG) du secrétariat général pour l’administration et de l’établissement central du soutien (ECS) de la délégation générale pour l’armement. Sa mise en place interviendra au cours de l'année 2009. Cet organisme, rattaché au secrétariat général pour l'administration, aura pour mission de définir une politique de soutien claire et cohérente, et de garantir réactivité, qualité et homogénéité des prestations au profit des entités présentes sur les sites d’administration centrale. Ces réformes représentent un enjeu majeur pour le programme qui a comme ambition de garantir le plus efficacement possible et au meilleur coût l'ensemble des fonctions indispensables au soutien de la politique de défense. Par ailleurs, il a été décidé de créer une action « Restructurations » afin de piloter l’accompagnement social et économique ainsi que la mise en œuvre du nouveau plan de stationnement dans le cadre des restructurations décidées par le Livre Blanc et la révision générale des politiques publiques. Afin de réaliser cette ambition deux types d'objectifs ont été fixés : Ils portent d’abord sur la qualité du service offert aux usagers et le respect des délais, mesurés au moyen d'indicateurs spécifiques. Tel est le cas, par exemple, pour la mise en œuvre des lois, de l’action sociale, ou de l’accès aux archives du service historique de la défense (SHD). Les objectifs portent également sur l'efficience et la maîtrise des coûts. Les opérateurs du programme (musées et DICoD) sont incités à mettre en valeur le patrimoine et à intensifier la communication de défense en développant les ressources extra budgétaires. Par ailleurs, la maîtrise des coûts est mesurée pour les opérations d’infrastructure et la conduite des projets de systèmes d’information. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 <!-- p. 235 -->
-<!-- entete-page: PLF 2009 PROJET ANNUEL DE PERFORMANCES Programme n° 212 Soutien de la politique de la défense 235 -->
 
 <!-- tableau id=p235-t439 pages=235 -->
 |  |  |
@@ -8322,7 +8098,6 @@ Le programme "Soutien de la politique de défense" regroupe les fonctions de dir
 <!-- /tableau -->
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Soutien de la politique de la défense Programme n° 212 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -8357,7 +8132,6 @@ Le programme "Soutien de la politique de défense" regroupe les fonctions de dir
 <!-- /tableau -->
 
 <!-- p. 237 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 212 Soutien de la politique de la défense 237 -->
 
 <!-- tableau id=p237-t254 pages=237 -->
 - **Titre** : 2009 / CRÉDITS DE PAIEMENT
@@ -8388,7 +8162,6 @@ Le programme "Soutien de la politique de défense" regroupe les fonctions de dir
 <!-- /tableau -->
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Soutien de la politique de la défense Programme n° 212 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE RETRAITÉE)
 
@@ -8421,7 +8194,6 @@ Le programme "Soutien de la politique de défense" regroupe les fonctions de dir
 <!-- /tableau -->
 
 <!-- p. 239 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 212 Soutien de la politique de la défense 239 -->
 
 <!-- tableau id=p239-t254 pages=239 -->
 - **Titre** : 2008 / CRÉDITS DE PAIEMENT
@@ -8452,7 +8224,6 @@ Le programme "Soutien de la politique de défense" regroupe les fonctions de dir
 <!-- /tableau -->
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Soutien de la politique de la défense Programme n° 212 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 <!-- tableau id=p240-t237 pages=240 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -8479,7 +8250,6 @@ Le programme "Soutien de la politique de défense" regroupe les fonctions de dir
 <!-- /tableau -->
 
 <!-- p. 241 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 212 Soutien de la politique de la défense 241 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -8521,7 +8291,6 @@ Action n°09 (1,64%)
 Action n°10 (11,79%)
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Soutien de la politique de la défense Programme n° 212 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -8532,7 +8301,6 @@ Le programme « Soutien de la politique de la défense » constitue le programme
 Le responsable du programme est le secrétaire général pour l'administration. Structuration en actions et sous-actions 1.  Direction et pilotage 2.  Fonction de contrôle 3.  Gestion centrale - Gestion centrale - Soutien des autres programmes 4.  Politique immobilière - Logement familial - Crédits d'infrastructure et service d'infrastructure de la défense 5.  Systèmes d’information, d'administration et de gestion 6.  Accompagnement de la politique des ressources humaines - Action sociale - Autres politiques de ressources humaines 8.  Promotion et valorisation du patrimoine culturel - Action culturelle et mise en valeur du patrimoine - Gestion et communication des archives historiques de la défense 9.  Communication 10. Restructurations - Accompagnement social - Mise en œuvre du nouveau plan de stationnement - Accompagnement économique
 
 <!-- p. 243 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 212 Soutien de la politique de la défense 243 -->
 
 ### RÉCAPITULATION DES ACTIONS
 
@@ -8555,7 +8323,6 @@ ACTION n° 09 : Communication
 ACTION n° 10 : Restructurations
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Soutien de la politique de la défense Programme n° 212 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -8578,7 +8345,6 @@ Cette action porte sur la fonction ministérielle de contrôle exercée par le c
 Cette action regroupe cinq des principales directions du secrétariat général pour l'administration (SGA) : La direction des affaires financières (DAF) est chargée de la préparation et de l'exécution du budget, du suivi financier de la programmation militaire, de la centralisation de toutes les questions économiques, financières, budgétaires, comptables, fiscales et statistiques. La direction des ressources humaines du ministère de la défense (DRH-MD) est chargée d'élaborer, de proposer et de mettre en œuvre la politique générale du personnel militaire et civil de la défense, de la gestion du personnel civil de l’administration centrale, de la formation du personnel civil, de l’action sociale et des relations avec les organisations syndicales représentatives. La direction des affaires juridiques (DAJ) intervient au profit de l'ensemble des états-majors, directions et services sur toutes les questions relatives au droit public ou privé, au droit européen et international, aux problèmes de contentieux et d'affaires pénales. La direction de la mémoire, du patrimoine et des archives (DMPA) est chargée de conduire les actions culturelles et éducatives du ministère. Elle est également responsable de la politique du ministère en matière immobilière, domaniale et de logement. Enfin, elle élabore, anime et coordonne la politique des archives et des bibliothèques. L’organisme unifié du soutien de l'administration centrale, provenant de la fusion du service des moyens généraux (SMG) du secrétariat général pour l’administration et de l’établissement central du soutien (ECS) de la délégation générale pour l’armement organisera et mettra en œuvre les moyens nécessaires au fonctionnement des services de l'administration centrale et des services déconcentrés chargés des anciens combattants. Il assurera le soutien de l’administration centrale, dès sa création au cours de l’année 2009.
 
 <!-- p. 245 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 212 Soutien de la politique de la défense 245 -->
 
 ### ACTION n° 04 Politique immobilière
 
@@ -8607,7 +8373,6 @@ Cette action regroupe les crédits destinés à l’informatique d’administrat
 Cette action regroupe les crédits destinés à la mise en œuvre des politiques de ressources humaines conduites au niveau ministériel : action sociale, formation du personnel civil, accompagnement et reclassement professionnel du personnel militaire et accompagnement des restructurations. Elle comprend également les crédits destinés aux indemnisations des accidents du travail et maladies professionnelles, ainsi qu'au paiement de la subvention d'équilibre au fonds spécial des pensions des ouvriers des établissements industriels de l'Etat. La politique sociale mise en œuvre par le ministère de la défense, complémentaire aux dispositifs de droit commun et aux prestations interministérielles, vise à prendre en compte les contraintes spécifiques auxquelles sont soumis les agents du ministère de la défense et à compenser leur impact sur leur environnement social et familial. Ces contraintes et sujétions sont les risques liés à la profession, la mobilité, la disponibilité, la précarité des carrières et l'implantation de nombreuses formations dans les garnisons isolées et peu favorisées. Elles affectent en particulier une population jeune. Dans ce contexte, l'action sociale s'inscrit comme un élément important de la condition du personnel. Elle a pour but d'assurer un soutien social efficient et de proximité mais aussi de répondre aux besoins des ressortissants, dans leur vie professionnelle ou personnelle. Afin de mettre en œuvre cette politique sociale, la direction des ressources humaine de la défense (DRH-MD) dispose d'un réseau de directions régionales d'action sociale (directeurs, conseillers techniques et assistants de service social, personnel de soutien administratif) et d'un partenaire privilégié, l'institution de gestion sociale des armées (IGeSA), établissement public à caractère industriel et commercial avec lequel est passé un contrat d'objectifs pluriannuel. S'agissant des autres politiques de ressources humaines, celles-ci visent à accompagner la gestion individuelle et collective du personnel civil (formation, accompagnement des restructurations) et militaire (reclassement professionnel). Les crédits de formation permettent de financer, pour l'ensemble du personnel civil du ministère de la défense, les formations d'adaptation à l'emploi, la formation continue, les formations liées au handicap et aux restructurations, les parcours de valorisation des acquis de l'expérience, le dispositif du PACTE – Junior ainsi que les préparations aux concours et examens professionnels. La politique de reconversion du personnel militaire, également financée par les crédits de cette action recouvre notamment les formations professionnelles de militaires en reconversion, les sessions d'orientation pour les militaires souhaitant quitter les armées, le dispositif de reclassement de militaires en entreprise, les préparations pour les emplois réservés et aux concours des fonctions publiques. Les crédits de restructurations visent à financer le dispositif de dégagement des cadres, les indemnités de mobilité et de départ volontaire, les allocations de perte d'emploi liées à des restructurations, ainsi que les cessations anticipées d'activité pour les agents ayant été exposés à l'amiante. Enfin, les crédits d'indemnisation des accidents du travail et des maladies professionnelles, permettent de financer les rentes et capitaux accordés à titre d'indemnisation, les remboursements au fonds d'indemnisation des victimes de l'amiante, les dépenses liées à l'exécution des décisions de justice, le paiement des frais médicaux et le suivi post-professionnel des personnels ayant été exposés à des agents cancérigènes. ACTION n° 08 Promotion et valorisation du patrimoine culturel
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Soutien de la politique de la défense Programme n° 212 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 2 %
 
@@ -8616,7 +8381,6 @@ Sensibiliser le public à la culture militaire, grâce à l'important patrimoine
 - la sous-action intitulée "Action culturelle et à la mise en valeur du patrimoine" regroupe l'ensemble des moyens consacrés à la vulgarisation de la culture de défense auprès du grand public (participations aux évènements culturels nationaux, organisation de concerts, soutien à l'édition, maintenance et enrichissement du site internet "Chemins de mémoire", …) mais aussi à la valorisation du patrimoine, des archives, des bibliothèques de la défense, des musées de tradition de la défense. Cette sous-action comprend également les soutiens financiers apportés par le ministère à ses 3 grands musées : Musée de l'Armée, Musée national de la Marine, Musée de l'Air et de l'Espace.
 
 <!-- p. 247 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 212 Soutien de la politique de la défense 247 -->
 
 - la sous-action "Gestion et la communication des archives historiques de la Défense" individualise les moyens consacrés aux missions du Service Historique de la Défense (SHD). ACTION n° 09 Communication
 
@@ -8629,7 +8393,6 @@ La communication est nécessaire au maintien d’une information la plus claire 
 Cette action regroupe les crédits destinés à la mise en œuvre des restructurations décidées dans le cadre du Livre Blanc sur la défense et la sécurité nationale et de la révision générale des politiques publiques. Elle comprend trois sous-actions. La première sous-action, "Accompagnement social", regroupe les crédits de titre 2 du BOP APRH (restructuration FAI-DCN) ainsi que les crédits hors titre 2 relatifs à la politique d'accompagnement des ressources humaines liées aux restructurations (crédits d'action sociale, de formation et de reconversion). La seconde, "Mise en œuvre du nouveau plan de stationnement" concentre les crédits de la politique immobilière, pilotés par la DMPA, permettant de réaliser les travaux d'infrastructure liés à la modification de la carte militaire. La troisième sous-action, "Accompagnement économique " identifie les crédits dédiés aux fonds pour les restructurations économiques de la Défense : subventions pour le fonds des restructurations économiques de la défense (FRED).
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Soutien de la politique de la défense Programme n° 212 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -8652,7 +8415,6 @@ Cet objectif s’attache à mesurer la qualité des services rendus par l’admi
 Précisions méthodologiques : Cet indicateur ne représente pas l'ensemble de l'activité juridique, mais la plus importante pour le législateur. L'indicateur a été conçu à partir de l'idée qu'il faut renseigner les parlementaires sur les délais d'élaboration des décrets d'application des lois votées. Ces décrets doivent être publiés dans les six mois qui suivent la promulgation de la loi (circulaire du Premier ministre du 26 août 2003). Sources des données : Les services concernés (DAJ, DRH-MD, sous-direction des bureaux du cabinet), Légifrance. La synthèse est effectuée par le SGG et la DAJ. Explications sur la construction de l’indicateur : Le premier sous-indicateur mesure, pour l'année en cours, le nombre de décrets pris dans le délai de 6 mois après promulgation de la loi par rapport au total des décrets à prendre pour l'application de cette même loi.
 
 <!-- p. 249 -->
-<!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 212 Soutien de la politique de la défense 249 -->
 
 Par ailleurs, deux sous-indicateurs sont présentés en complément de ce sous-indicateur :
 
@@ -8676,7 +8438,6 @@ L’objectif de la politique immobilière du ministère consiste à mettre à la
 Précisions méthodologiques : Cet indicateur a été créé en 2006, sa faiblesse est le manque de données historiques. Sources des données : Les données de base sont collectées par la direction centrale du service d'infrastructure de la défense (DCSID) auprès de ses organismes régionaux et du MEEDDAT. Le délai considéré est le délai de réalisation des opérations d'infrastructure conduites par le SID. Le coût considéré est le coût total des opérations d'infrastructures conduites par le SID. Explications sur la construction de l'indicateur : Le périmètre de l'indicateur recouvre l'ensemble des opérations de plus d'un million d'euros terminées l'année considérée. Pour les délais, l'indicateur mesure la moyenne, pour l'ensemble de ces opérations, du rapport entre le délai initial constaté lors de la livraison de l'ouvrage et le délai qui était prévu dans l'avant projet. Pour les coûts, l'indicateur mesure la moyenne, pour l'ensemble de ces opérations, du rapport entre le coût final constaté lors de la livraison de l'ouvrage et le coût objectif qui était prévu au moment du lancement de l'opération.
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Soutien de la politique de la défense Programme n° 212 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 ### INDICATEUR 2.2 : Taux de vacance des logements familiaux
 
@@ -8706,7 +8467,6 @@ Précisions méthodologiques : Cet indicateur mesure la part des rémunérations
 Cet objectif vise à rationaliser le développement des projets informatiques. Le respect de cet objectif est assuré au moyen de deux indicateurs, l’un portant sur la mutualisation des projets informatiques, l’autre sur la maîtrise des coûts.
 
 <!-- p. 251 -->
-<!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 212 Soutien de la politique de la défense 251 -->
 
 Le renforcement de la rationalisation des projets informatiques se poursuit sur l'ensemble des organismes du ministère, notamment en ce qui concerne les systèmes d'information des ressources humaines (SIRH). La cible prend en compte la part incompressible des projets relatifs à des processus et activités spécifiques à certains organismes du ministère (conduite des programmes d'armement pour la DGA, liquidation des pensions pour le SGA…) Les principaux leviers d'actions sont la présentation et la validation de chaque projet en commission des systèmes d'information ainsi que la réingénierie des processus. Pour 2009, la prévision affichée ne remet pas en cause la cible, mais correspond à un dernier engagement important d’un projet non mutualisé (SI SIMMAD). Concernant l'évolution des coûts, les réunions régulières d'examen des projets de systèmes d'information d'administration et de gestion permettent de prévenir les évolutions à la hausse non justifiées. L'engagement de la maîtrise d'ouvrage et la réalisation systématique d'études sur l'estimation des coûts a priori et sur la rentabilité (Mareva, méthode prescrite par la direction du budget) constituent d'autres leviers d'actions importants.
 
@@ -8735,7 +8495,6 @@ Précisions méthodologiques : Il s’agit de mesurer les engagements réalisés
 Précisions méthodologiques : Cet indicateur rend compte de la performance dans le domaine de la maîtrise des coûts. L’observatoire des SIAG permet d’identifier les projets dont les coûts dérapent. Il est d'ailleurs prévu que ceux-ci fassent l'objet d'un suivi particulier par la Commission des SIAG. Sources des données: Le coût de chaque projet est proposé par le responsable de projet et validé lorsque la CSIAG approuve le lancement du projet. Ce coût annoncé est alors saisi dans l'outil "OSIAG". Le calcul est effectué sur les projets terminés dans l'année. Explications sur la construction de l’indicateur : L'indicateur est constitué, pour les projets terminés, par le pourcentage d'évolution du coût du projet par rapport au coût prévu initialement par la maîtrise d'ouvrage. Sa valeur peut donc être positive ou négative. Le jalon indiquant que le projet est terminé est fixé à la dernière vérification de service rendu du marché de réalisation (hors avenants éventuels). Les seuls coûts pris en compte sont les coûts externes.
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Soutien de la politique de la défense Programme n° 212 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 ### OBJECTIF n° 4 : Assurer la mise en oeuvre de l’action sociale dans les meilleurs délais et au meilleur coût
 
@@ -8765,7 +8524,6 @@ Cet objectif vise à l'amélioration de la qualité du service rendu aux ressort
 Précisions méthodologiques : Cet indicateur mesure la qualité du service rendu en appréciant la réactivité du réseau social ministériel pour la délivrance des secours et prêts sociaux aux ressortissants. Sources des données : Synthèse annuelle de "Meryon directeur local" (application informatique de suivi des prestations traitées par les directions locales de l'action sociale). Validation définitive des données fin février de l'année n+1 par la DRH-MD/SA2P/AS. Explications sur la construction de l’indicateur : le délai apprécié est celui écoulé entre la date de demande et la date de paiement. Les données sources proviennent des 20 directions locales de l'action sociale (en métropole) et des 8 districts sociaux (outre-mer). L'indicateur est calculé par type d'aide de la façon suivante : nombre d'aides accordées dans les délais fixés divisé par le nombre total d'aides délivrées.
 
 <!-- p. 253 -->
-<!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 212 Soutien de la politique de la défense 253 -->
 
 ### OBJECTIF n° 5 : Accroître l’autofinancement des musées
 
@@ -8796,7 +8554,6 @@ L’accès aux archives de la défense constitue le premier objectif du service 
 - Les conditions générales de l'accueil seront améliorées par la mise en place sur le site d'un accueil commun Culture/Défense, mieux à même d'orienter les usagers.
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Soutien de la politique de la défense Programme n° 212 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 - Dans le cadre de la démarche "charte Marianne" un plan d'action est en cours d'élaboration afin de prendre en compte les problèmes liés à la signalétique et à l'accueil téléphonique.
 
@@ -8829,7 +8586,6 @@ L'objectif recherché est d’optimiser la vente des différents vecteurs et pro
 Précisions méthodologiques : Il s'agit de poursuivre la démarche de réduction globale des coûts de fabrication des différents vecteurs de communication (revues, produits spécifiques) et d'accroître la part des recettes publicitaires. L'indicateur présenté précise, en pourcentage, le montant des recettes par rapport au coût de fabrication des produits (subvention de fonctionnement de l'ECPAD incluse). L’ambition est au minimum de maintenir un taux de couverture de 60%. Sources des données : DICoD et ECPAD. Explications sur la construction de l’indicateur : Cet indicateur est constitué à partir d'éléments chiffrés connus de la DICoD (principalement les coûts de fabrication et d'expédition des revues de la défense) et de l'ECPAD (coût de fabrication des produits réalises par l'ECPAD et recettes obtenues pour les produits ECPAD et les revues).
 
 <!-- p. 255 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 255 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -8862,7 +8618,6 @@ Précisions méthodologiques : Il s'agit de poursuivre la démarche de réductio
 <!-- /tableau -->
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p256-t143 pages=256 -->
 - **Titre** : DÉPENSES DE PERSONNEL
@@ -8912,7 +8667,6 @@ Précisions méthodologiques : Il s'agit de poursuivre la démarche de réductio
 (1) Ces effectifs financés concernent les personnels de la Présidence de la République. Ce sont des agents dont la rémunération, avancée par le ministère de la défense, fait l’objet d’un remboursement en gestion. Les crédits demandés au titre des rémunérations d'activités pour l’année 2009, mentionnés dans le tableau ci-dessus,, intègrent le schéma d’emplois fixé à - 97 ETPT pour l’année 2009, dont +105 ETPT au titre des transferts, soit un schéma d’emplois de - 202 ETPT avant transferts. Ils excluent les crédits non liés directement aux effectifs en activité, notamment les crédits liés aux opérations extérieures, à différentes prestations sociales, aux dépenses du personnel de réserve et à la non-activité (cf. tableau infra relatif aux dépenses non directement liées aux effectifs en activité).
 
 <!-- p. 257 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 257 -->
 
 Prévision d'effectifs
 
@@ -8993,7 +8747,6 @@ Le schéma d'emplois positif de – 97 ETPT, se décompose en : a) économies de
 - le transfert de 1 ETPT vers l’Institut des hautes études de défense nationale.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ### 3 - Pyramide des âges
 
@@ -9036,7 +8789,6 @@ Le programme 212 réunit en 2009 les effectifs de l'Administration Centrale (AC)
 Le solde des entrées et sorties est négatif de – 120 personnels dont – 21 militaires et – 99 civils.
 
 <!-- p. 259 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 259 -->
 
 <!-- tableau id=p259-t131 pages=259 -->
 - **Titre** : 4 – 1 Prévisions de sorties en 2009.
@@ -9079,7 +8831,6 @@ Le solde des entrées et sorties est négatif de – 120 personnels dont – 21 
 (1) Les autres entrées correspondent notamment aux réintégrations à la suite des détachements, des retours de congés de non-activité, des retours de congés non rémunérés et des transferts entre les programmes.
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 Les flux présentés au titre de 2008 ne comprennent pas ceux concernant le SHD et la DICOD, dont les effectifs sont transférés au programme 212 « Soutien de la politique de la défense » à compter du 1er janvier 2009. S’agissant du personnel civil, les recrutements comprennent 178 arrivées au titre de 2009 et 126 arrivées reportées de 2008 sur 2009. Les autres entrées englobent notamment les mesures de transfert d’effectifs, 54 entrées au titre de la requalification de personnel de catégorie B et C en catégorie A et B (cf. ci-dessus § 4.1), ainsi que 85 entrées au titre de l’avancement au choix. S’agissant du personnel militaire, les recrutements présentés concernent les corps de militaires gérés directement par le programme 212 « Soutien de la politique de la défense » (15 officiers au profit du SID, 5 officiers au profit du CGA et 14 sous-officiers greffiers). De façon générale, les flux de personnels militaires correspondent à la contribution du programme aux économies liées à la révision générale des politiques publiques.
 
@@ -9120,7 +8871,6 @@ Les flux présentés au titre de 2008 ne comprennent pas ceux concernant le SHD 
 (1) Les recrutements et les sorties définitives sont hors charges, soit uniquement la catégorie 21 hors réservistes, non-activité et indemnités liées à l’activité des forces. (2) Les coût HP correspondent aux catégories 21 et 22HP hors réservistes, non-activité et indemnités liées à l’activité des forces. Les entrées et sorties des personnels militaires du programme 212 « Soutien de la politique de la défense », s’effectuant majoritairement au BOP d’armée, les coûts moyens sont ceux du programme 178 « Préparation et emploi des forces » figurant ci-dessus.
 
 <!-- p. 261 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 261 -->
 
 ### AUTRES EFFETS ET STRUCTURES
 
@@ -9151,7 +8901,6 @@ Au niveau ministériel, le GVT positif est évalué à + 170 M€ et le GVT nég
 L’action 1 (453 ETPT militaires et 441 ETPT civils) regroupe le personnel dédié aux fonctions de direction et de pilotage du ministère, notamment les cabinets du ministre et du secrétaire d’Etat, ainsi que les services qui leur sont directement rattachés comme le conseil supérieur de la fonction militaire, le bureau des officiers généraux, le conseil supérieur de la réserve militaire ou la direction générale des systèmes d’information et de communication. A compter de 2009, cette action accueillera également le groupement de la sécurité des armements nucléaires (GSAN). L’action 2 (122 ETPT militaires et 90 ETPT civils) regroupe l’effectif du contrôle général des armées. Au sein de l’action 3, la sous-action 31 « Gestion centrale – soutien du programme 212 » (544 ETPT militaires et 2 617 ETPT civils) regroupe le personnel chargé des fonctions administratives transverses dans les domaines financier, juridique, des ressources humaines, de la gestion patrimoniale et des moyens généraux. Il est à noter que le personnel de la mission des systèmes d’information d’administration et de gestion, dont l’activité est retracée à l’action 5, est imputé à la sous-action 31. La sous-action 32 « Soutien – autres programmes » (65 ETPT militaires et 59 ETPT civils) supporte l’effectif civil et, à compter de 2009, l’effectif militaire de la délégation aux affaires stratégiques. L’action 4 « Politique immobilière » (1 093 ETPT militaires et 3 259 ETPT civils) comprend le personnel du service d’infrastructure de la défense. Au sein de l’action 6, la sous-action 01 « Action sociale » (229 ETPT militaires et 1 069 ETPT civils) regroupe la totalité de l’effectif du réseau de l’action sociale du ministère de la défense, ainsi que la masse salariale correspondante. Les actions 8 « Promotion et valorisation du patrimoine culturel » (125 ETPT militaires et 346 ETPT civils) et 9 « Communication » (110 ETPT militaires et 89 ETPT civils), créées en 2009, regroupent les effectifs respectifs du service historique de la défense et de la délégation à l’information et à la communication de la défense, relevant jusqu’à présent du programme 167.
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ### ÉLÉMENTS SALARIAUX
 
@@ -9199,7 +8948,6 @@ Un effort particulier en matière de reconnaissance professionnelle du personnel
 <!-- /tableau -->
 
 <!-- p. 263 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 263 -->
 
 La revalorisation des différentes primes et indemnités participe à l'amélioration de l'attractivité du ministère de la défense, et consolide la rémunération au mérite (à hauteur de 832 066 €). Le personnel militaire bénéficie de mesures indemnitaires générales dans le cadre de l'adaptation aux mutations vers ou depuis les DOM ou certaines COM (création de deux nouvelles indemnités).
 
@@ -9218,7 +8966,6 @@ Afin de permettre l'adaptation du ministère de la défense aux nouvelles missio
 - Indemnité de départ volontaire (IDV) pour les ouvriers de l'Etat dont le montant individuel varie en fonction de l'ancienneté de service (prévision de 28,35 M€). Cette IDV peut être complétée par une aide à la création ou reprise d'entreprise sous la forme d'une indemnité dont le montant individuel forfaitaire est de 15 245 €. Le montant des crédits prévu à cet effet en 2009 s'élève à 0,3 M€ ;
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 - IDV pour les fonctionnaires et contractuels en CDI qui démissionnent dans le cadre de la restructuration de leur établissement ou de leur fonction (décret n° 2008-368 du 17 avril 2008). Le montant individuel ne peut excéder une somme équivalente à 24 mois de rémunération brute annuelle (prévision de 6,1 M€). 3.3- Crédits destinés au versement d'allocations chômage aux ouvriers bénéficiaires de l'IDV qui sont radiés des contrôles et demandeurs d'emploi (article L. 5424-1 du code du travail). Le montant des crédits prévu en 2009 est de 3,59 M€.
 
@@ -9245,7 +8992,6 @@ Le montant prévisionnel des prestations sociales s'élève à 132,33 M€ hors 
 - l'indemnisation relative aux accidents du travail, aux accidents de trajet et aux maladies professionnelles (ATMP) concernant les ouvriers de l’Etat et certains agents contractuels du ministère (70 M€). Ces indemnisations sont servies sous forme de rentes ou de capitaux à environ 11 000 bénéficiaires annuels. La dotation vise également au financement de dépenses complémentaires, telles que les paiements consécutifs à des décisions de justice, les remboursements au fonds d’indemnisation des victimes de l’amiante (FIVA), les frais médicaux, ainsi que les dépenses du suivi médical post-professionnel des retraités ayant été exposés à des agents ou procédés cancérogènes au cours de leur carrière au ministère ;
 
 <!-- p. 265 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 265 -->
 
 - la cessation anticipée d'activité des travailleurs de l'amiante (CAAA) qui concerne l'ensemble des personnels du ministère (50,58 M€, auxquels s’ajoutent 13,98 M€ de cotisations sociales en catégorie 22). Le décret n° 2001-1269 du 21 décembre 2001 relatif à l'attribution d'une allocation spécifique de cessation anticipée d'activité à certains ouvriers de l'Etat relevant du ministère de la défense permet aux ouvriers de l'Etat ayant travaillé dans des établissements ou parties d'établissements de construction et de réparation navales et âgés de 52 ans, de cesser leur activité et de percevoir une allocation égale à 65% de leur rémunération brute antérieure, l'Etat versant la part salariale des cotisations pour la retraite. L'article 96 de la loi de finances rectificative du 31 décembre 2003 a ouvert le dispositif aux fonctionnaires et agents non titulaires. Le flux d'entrée dans ce dispositif, qui a atteint un niveau plafond en 2004 (450 ouvriers d'Etat), a diminué et devrait se situer à moins de 250 par an à partir de 2009. Le flux d'entrée des fonctionnaires dont la majorité a eu une carrière antérieure d'ouvrier d'Etat est de l'ordre d'une douzaine par an. Les sorties du dispositif sont restées limitées jusqu'en 2006 puisque l'âge moyen des agents bénéficiaires entrant dans ce dispositif est de 53 ans et qu'ils en sortent à 60 ans. Le nombre de sorties devrait croître à partir de 2009 à raison d'une centaine par an. Pour 2009, le nombre moyen de bénéficiaires de cette allocation a été estimé à 1 738. 2 – D’autres dépenses sont prévues sur les autres actions, notamment :
 
@@ -9298,7 +9044,6 @@ Il s’agit des dépenses, qui n’étant pas directement liées aux effectifs e
 <!-- /tableau -->
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 (1) Dont 3,59 M€ au titre des dépenses supplémentaires liées aux restructurations 2009. GRANDS PROJETS TRANSVERSAUX ET CRÉDITS CONTRACTUALISÉS
 
@@ -9309,7 +9054,6 @@ Le marché concerne la catégorie de véhicules légers de la gamme commerciale 
 1-1 Définition des besoins à satisfaire Le marché a pour objet la location, sous forme de crédit-bail, de véhicules légers neufs de la gamme commerciale (VLGC) au profit des armées et services du ministère de la défense situés sur le territoire français métropolitain et en Allemagne. Il concerne les véhicules dont le poids total autorisé en charge est inférieur ou égal à 3,5 tonnes, à l'exception des véhicules dotés d'équipements spécifiques (véhicules auto-école, sanitaires, frigorifiques, cynophiles…) et des engins spéciaux. Les utilisateurs sont constitués par l'ensemble des personnels civils et militaires du ministère ayant l'usage de ce type de véhicules sur le territoire métropolitain et en Allemagne.
 
 <!-- p. 267 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 267 -->
 
 Ce marché comprend également des prestations de gestion, d'entretien et de maintenance des véhicules loués ainsi qu'une prestation d'assistance. 1-2 Etendue des besoins Il concerne les véhicules de pool ou les véhicules affectés qui représentent la très large majorité des véhicules légers de la gamme commerciale concernés (soit 20 120 véhicules). Il prévoit :
 
@@ -9351,7 +9095,6 @@ Le titulaire est incité financièrement à améliorer l'efficacité de la gesti
 Conformément au commentaire ci-dessus, une hypothèse de réduction de 10 % du parc de VLGC a été retenue en PLF 2009.
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 \2. 2ème projet : Conventions conclues par le service des moyens généraux avec l’UGAP pour l'achat et l'entretien des véhicules de fonction du ministère de la défense Présentation générale du projet Il a pour objet de définir le contenu et l'organisation des modalités du soutien apporté par le service des moyens généraux (SMG), pour ce qui concerne les véhicules de fonction, au profit des armées et services relevant du ministère de la défense. Ce projet est complémentaire à celui relatif aux véhicules de la gamme commerciale et a également comme finalité de permettre un recentrage des activités sur les métiers de base : le soutien des véhicules tactiques. Il prévoit notamment les dispositions relatives :
 
@@ -9388,7 +9131,6 @@ Le parc s’adaptera à l’évolution du format et de la localisation géograph
 <!-- /tableau -->
 
 <!-- p. 269 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 269 -->
 
 ### Objectifs de performance assignés au partenaire privé
 
@@ -9442,7 +9184,6 @@ Le gardiennage de l’Ilot Saint-Germain (hors Hôtel de Brienne) jusqu'alors as
 <!-- /tableau -->
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ### COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
@@ -9551,7 +9292,6 @@ Titre 7
 [^6]: 6 M€
 
 <!-- p. 271 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 271 -->
 
 ÉCHÉANCIERS DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS – PERIMÈTRE HORS T2
 
@@ -9612,7 +9352,6 @@ Les indicateurs immobiliers présentés ci-dessous ont été élaborés, pour l'
 <!-- /tableau -->
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p272-t113 pages=272 -->
 | Nature | Repère | Libellé | Unité | Administration centrale | Administration centrale | Services déconcentrés | Total |
@@ -9640,12 +9379,10 @@ Au cours de l’année 2007, aucune dépense d’entretien lourd concernant les 
 <!-- /tableau -->
 
 <!-- p. 273 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 273 -->
 
 L'indicateur bureautique présenté au niveau du programme 212 est défini à partir des crédits justifiés à l'action 5 « Systèmes d'information, d'administration et de gestion », destinés à financer les services soutenus pas le secrétariat général pour l'administration. Il ne permet de justifier qu'une partie des dépenses de bureautique relevant des SIAG (systèmes d'information d'administration et de gestion), dans la mesure où la bureautique relevant des SIOC (systèmes d'information opérationnels et de communication) relève majoritairement des programmes 144, 146, 152 et 178, et que la bureautique relevant des systèmes d'information scientifiques et techniques (IST) est imputée en quasi-totalité sur le programme 146. De même, en raison de la relative porosité qui affecte les achats de matériels pour les SIAG et les SIOC (les matériels relevant de ces deux types d'informatique sont conformes aux standards du marché et quasiment identiques), la dépense bureautique n'est pas imputée de manière homogène en fonction des années sur les différents programmes. De surcroît, l'action 5 ne comprend pour l'essentiel que des crédits d'investissement du titre 5, réservés au financement des opérations de réalisation ou de maintien en condition opérationnelle de systèmes d'information et de communication. La dépense attachée à la bureautique étant le plus souvent considérée comme relevant des crédits de fonctionnement dans les  diverses recommandations relatives au suivi des dépenses d'informatique et de télécommunications des administrations de l'État, une part importante des dépenses de bureautique de nature SIAG demeure imputée sur les crédits de fonctionnement des autres programmes des missions Défense et Anciens combattants (c'est le cas pour la totalité des dépenses bureautiques de l'armée de l'air, d'environ 90 % des dépenses de même nature de la marine, de 80 % des dépenses de la délégation générale pour l’armement et d'une majeure partie des dépenses du service de santé des armées). De même, certains équipements périphériques comme les assistants personnels ou les imprimantes en réseau ne sont pas identifiés comme des dépenses informatiques et leur acquisition et maintenance sont imputées sur les crédits de fonctionnement. Ainsi, il est assez difficile de mesurer l'évolution de l'indicateur bureautique de l'ensemble des services soutenus par l'action 5 (le périmètre de la dépense n'est pas constant d'une année sur l'autre et les outils budgétaires et comptables du SIFE ne permettent pas de faire une analyse fine de cette sous-catégorie de dépense par programme et par BOP et de fournir des données historiques pertinentes et fiables). En conséquence seule la prévision 2009 fait l'objet d'une justification. Le nombre de postes de travail fixes est estimé à 97 000. Le nombre de postes de travail mobiles (ordinateurs portables) s'établit à 13 700. Soit un total de 110 700 postes de travail, dénominateur du ratio. Le service « Systèmes d'information, d'administration et de gestion » est dans l'incapacité de rapprocher le nombre d'agents du nombre de postes de travail : certains agents ont deux, voire trois postes de travail en raison de la séparation des réseaux Internet, Intradef et classifié. D'autres agents ne disposent pas de postes de travail. Le numérateur de l'indicateur s'élève à 61,6 M€, y compris 3,3 M€ liés au fonctionnement des SIAG (hors dépenses réseau téléphonie et données). Il comprend les achats de matériels et logiciels imputés à l'action 5, à hauteur de 43,3 M€ (PC fixes, portables, serveurs, imprimantes), les achats de logiciels et leurs extensions de garantie (maintenance) évalués à 15 M€ et les coûts externes de soutien aux utilisateurs y compris les dépenses de formation des utilisateurs et des informaticiens (0,6 M€ pour la formation identifiée à l'action 5). A l'exception des coûts externes de soutien aux utilisateurs de la bureautique évalués à 2,7 M€, la majeure partie des dépenses relève du dispositif ministériel de centralisation des achats informatiques GAIA. Il ne comprend pas les coûts internes (titre 2) qui, par construction, sont imputés sur d'autres actions de différents programmes, les coûts relatifs aux réseaux (transmission de données) dont une infime partie est imputée à l'action 5 (uniquement le coût des transmissions de données se rattachant à l'activité des organismes soutenus par le secrétariat général pour l'administration) et les dépenses de téléphonie. Il ne comprend pas non plus les dépenses de formation imputées sur d'autres  actions que le BOP SIAG, ni les coûts d'acquisition et de maintenance des assistants personnels et des imprimantes en réseau.
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p274-t173 pages=274 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -9668,7 +9405,6 @@ L'indicateur bureautique présenté au niveau du programme 212 est défini à pa
 <!-- /tableau -->
 
 <!-- p. 275 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 275 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -9701,7 +9437,6 @@ L'action 1 comprend les crédits destinés au soutien des cabinets et organismes
 - 195 000 € transférés vers le programme 144 « Environnement et prospective de la politique de défense » pour financer les publications stratégiques des organismes d'études dans les domaines géopolitiques ou des relations internationales à la demande de la délégation aux affaires stratégiques (DAS).
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 DÉPENSES DE FONCTIONNEMENT
 
@@ -9738,7 +9473,6 @@ DÉPENSES DE FONCTIONNEMENT
 La spécificité des organismes relevant de l'action 1 impose, dans certains cas, un coût de soutien des infrastructures plus élevé du fait de prestations plus complexes. Les sites concernés sont l'hôtel de Brienne (résidence du ministre et des cabinets civils et militaires) et le site de Bellechasse (secrétariat d'État à la défense et aux anciens combattants).
 
 <!-- p. 277 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 277 -->
 
 <!-- tableau id=p277-t139 pages=277 -->
 - **Titre** : 3. Autres crédits de fonctionnement
@@ -9777,7 +9511,6 @@ Les engagements 2009 (400 000 €) du délégué à la sûreté nucléaire et à
 Subvention de fonctionnement versée au CEA : cette subvention est versée au commissariat à l’énergie atomique (CEA) en contrepartie des charges de fonctionnement supportées pour le soutien du DSND. Etudes - IRSN : le ministère de la défense a l'obligation de faire respecter l'ensemble des réglementations applicables à la sûreté et à la sécurité de ses activités nucléaires conformément à l'article R1411-8 du code de la défense. Pour cela, l'institut de radioprotection et de sûreté nucléaire (IRSN) apporte un appui technique au DSND. En contrepartie, le ministère participe financièrement aux frais de fonctionnement des missions de l'IRSN en lui versant une subvention. Il s'agit essentiellement du financement d'études de faisabilité et de prestations d'expertises nucléaires, sur les systèmes d'armes, sur les sous-systèmes d'armes nucléaires et les sous-systèmes de munitions conventionnelles embarquées à bord d'un système nucléaire militaire, et expertises diverses relevant de ce domaine d'activité.
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p278-t150 pages=278 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -9826,7 +9559,6 @@ Reste à payer fin 2007
 <!-- /tableau -->
 
 <!-- p. 279 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 279 -->
 
 AU TITRE DE L’EXERCICE 2009
 
@@ -9864,7 +9596,6 @@ Cette action regroupe les effectifs du contrôle général des armées (CGA), ci
 L'action 2 comprend les crédits destinés au soutien du contrôle général des armées (CGA) et de l'inspection du travail dans les armées en Polynésie française et en Nouvelle-Calédonie. A l’exception de l’indemnité compensatrice « SNCF » versée par la DCCAT, les dépenses sont effectuées soit directement par le CGA, soit par le service des moyens généraux (SMG).
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 DÉPENSES DE FONCTIONNEMENT
 
@@ -9892,7 +9623,6 @@ DÉPENSES DE FONCTIONNEMENT
 - Déplacements et transports : Changement de résidence : la dotation a été calculée à partir d’une estimation des mutations prévisibles en 2009 donnant droit à changement de résidence. Compensatrice SNCF : ce montant ne concerne que les personnels militaires relevant du corps des contrôleurs des armées. Transport et déplacement du personnel : en 2009, il est prévu 960 journées de mission en France, outre-mer et à l’étranger pour les contrôleurs. L’augmentation de la dotation par rapport à 2008 (+ 69 116 €) se justifie par le nombre de missions toujours croissant imposées par les activités du contrôle.
 
 <!-- p. 281 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 281 -->
 
 <!-- tableau id=p281-t139 pages=281 -->
 - **Titre** : 2. Crédits liés à la structure
@@ -9933,7 +9663,6 @@ Les dépenses concernent le bâtiment occupé par le CGA à Paris (site de Saint
 <!-- /tableau -->
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS – ACTION 2
 
@@ -9971,7 +9700,6 @@ Reste à payer fin 2007
 Cette action regroupe les effectifs du secrétariat général pour l'administration (SGA) et des organismes qui lui sont rattachés à l'exception des effectifs de l’action sociale (action 6 du programme 212), du service d’infrastructure de la défense (SID, action 4 du programme 212), du service historique de la défense (SHD, action 8 du programme 212), de la direction du service national (DSN, action 1 du programme 167) et la direction des statuts, des pensions et de la réinsertion sociale (DSPRS, programme 169). Y sont en outre rattachés les effectifs civils de la délégation aux affaires stratégiques (DAS), ainsi que les effectifs militaires à partir du 1er janvier 2009. L'effectif prévisionnel de l’action 3 est de 3 285 (y compris les effectifs de la DAS : 124).
 
 <!-- p. 283 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 283 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -9993,7 +9721,6 @@ L'action 3 comprend les crédits destinés au soutien des directions d'administr
 - 5 000 000 € pour permettre à la gendarmerie nationale de couvrir ses dépenses de contentieux ; au 1er janvier 2009, le programme 152 « Gendarmerie nationale » sera en effet rattaché au ministère de l’intérieur ; des transferts entrants : + 2 677 067 € au profit du SHOM (0,96 M€ au titre de la taxe sur les salaires et 0,48 M€ au titre du fonctionnement, provenant des programmes 144, 146 et 178 de la mission Défense ainsi que 1,24 M€ au titre d’un resoclage des crédits de rémunérations et charges sociales, provenant du titre 2) ; + 50 000 € de crédits de fonctionnement au titre du soutien du SIAé (service industriel aéronautique) : le SIAé est intégré dans le périmètre de l’administration centrale à compter du 1er janvier 2009 ; + 52 923 134 € correspondant à la part de la gendarmerie nationale pour le paiement de l’indemnité compensatrice SNCF, provenant du programme 152 « Gendarmerie nationale » sur la base d'une convention de gestion liant le ministère de la défense et le ministère de l'intérieur ; + 872 125 €, en CP uniquement, pour couvrir les dépenses du marché d’externalisation des VLGC : ce besoin de resocler le programme 212 prend en compte l’économie 2009 résultant de la décision de réduire le parc de 10 % consécutive au constat du faible kilométrage effectué par certains véhicules, et aux études faites sur l'adaptation du parc suite aux réorganisations liées à la RGPP. Il correspond à la prise en compte de l’actualisation du marché.
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 DÉPENSES DE FONCTIONNEMENT
 
@@ -10031,7 +9758,6 @@ Le périmètre de l’action 3 allant au-delà des effectifs du SGA et des organ
 - Entretien du personnel : Formation et instruction : les crédits de formation ne concernent que les affaires pénales militaires (APM). En 2009 seront formés 70 agents (sous-officiers et officiers greffiers). Le plan de formation annuel comprend notamment des formations en anglais au ministère des affaires étrangères ainsi qu'un partenariat avec les instituts régionaux d’administration (IRA) au titre de la formation continue. L'augmentation de 60 personnes sur le plan de formation 2009 par rapport à celui de 2008 s'explique par la mise en œuvre au sein de la division des affaires pénales militaires (DAPM) d'une nouvelle politique en matière de formation professionnelle continue. Celle-ci préconise notamment un perfectionnement des compétences techniques dans différentes matières juridiques, intégrant par ailleurs la dimension internationale. Habillement : ces crédits concernent essentiellement les chauffeurs du CAD et accessoirement certaines catégories de personnels en poste au SMG et au service des pensions des armées (SPA) à La Rochelle. Autres dépenses liées à l’entretien du personnel : ces crédits concernent les dépenses d'alimentation (externalisation de la restauration de l'îlot Saint-Germain). Le marché a été intégralement engagé en 2007. La baisse de crédits constatée entre 2008 et 2009 s’explique notamment par la prise en compte des remboursements d'avance dans la dotation 2009.
 
 <!-- p. 285 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 285 -->
 
 - Télématique, bureautique, informatique : L'effectif total concerné par ces dépenses n'est pas connu, la population soutenue étant largement supérieure aux personnels rattachés à l'action 3 et relevant de l'ensemble des organismes d'administration centrale (états-majors inclus). Télécommunications et transmissions : pour les dépenses de télécommunication, le coût annuel moyen d'un poste est évalué, pour un poste fixe à 200 €, pour un poste mobile à 460 € et pour un poste Internet à 340 €. S’agissant des affaires pénales militaires (APM), ces dépenses concernent le paiement des communications téléphoniques du tribunal aux armées de Paris (TAAP) et celles du dépôt central des archives de la justice militaire au Blanc (DCAJM). Entretien, maintenance, formation et prestations de service : la dotation 2009 est notamment destinée à la couverture du financement de la maintenance de matériels de sécurité, ainsi qu’à la formation informatique du SPA.
 
@@ -10062,7 +9788,6 @@ Le périmètre de l’action 3 allant au-delà des effectifs du SGA et des organ
 - pour l'entretien : le nettoyage (4 M€) et le gardiennage (4,3 M€). En raison de l’inoccupation prévisionnelle de bâtiments du fait de travaux, de réorganisation, de l’allotissement de marchés et de la mise en place de marchés multiservices, la dotation 2009 pour le nettoyage baisse par rapport à 2008 (- 2,6 M€).
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p286-t139 pages=286 -->
 - **Titre** : 3. Autres crédits de fonctionnement
@@ -10091,7 +9816,6 @@ Le périmètre de l’action 3 allant au-delà des effectifs du SGA et des organ
 - Achat, location et entretien des matériels : Cette catégorie intègre, depuis 2008, les dépenses de location de photocopieurs, pour un montant d’environ 1,15 M€. Le reste de la dotation concerne des prestations de maintenance d’ascenseurs, de chauffages, d’installations électriques, etc.
 
 <!-- p. 287 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 287 -->
 
 <!-- tableau id=p287-t139 pages=287 -->
 - **Titre** : 4. Crédits spécifiques
@@ -10125,7 +9849,6 @@ Le périmètre de l’action 3 allant au-delà des effectifs du SGA et des organ
 - frais de justice du tribunal aux armées de Paris (experts, témoins, jurés, interprètes, etc.) : 0,09 M€. En conséquence, en raison des limites de ce volume d’œuvre, ce champ n’est pas renseigné dans le PAP 2009.
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 En vue du PAP 2010, la DAJ devrait être en mesure de dégager des coûts moyens selon une typologie détaillée de litiges, dans le cadre du recensement des provisions pour litiges du ministère au titre du bilan de l'Etat 2008.
 
@@ -10166,7 +9889,6 @@ Cette subvention est destinée au service hydrographique et océanographique de 
 <!-- /tableau -->
 
 <!-- p. 289 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 289 -->
 
 <!-- tableau id=p289-t152 pages=289 -->
 - **Titre** : DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ÉTAT (CATÉGORIE 51)
@@ -10230,7 +9952,6 @@ Cette subvention est destinée au service hydrographique et océanographique de 
 Les dépenses d'intervention correspondent aux subventions du fonds pour la restructuration de la défense (FRED), destinées à compléter les aides nationales et européennes pour soutenir, auprès des collectivités territoriales et des entreprises, les projets de reconversion et d'accompagnement économique des zones d'emploi connaissant une diminution significative de l'activité militaire ou industrielle de défense. Dans le cadre de la RGPP et de la réduction du format des armées, il a été décidé que les subventions seraient versées à partir de l’action 10 du programme 212 créée en construction budgétaire 2009 (cf. infra). Sur l’action 3, seuls seront désormais consommés des CP relatifs aux engagements passés avant le 31 décembre 2008. Tout engagement passé après cette date sera imputé sur l’action 10. COÛTS SYNTHÉTIQUES
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p290-t286 pages=290 -->
 - **Titre** : SYNTHESE ACTION 3
@@ -10278,7 +9999,6 @@ Les dépenses d'intervention correspondent aux subventions du fonds pour la rest
 <!-- /tableau -->
 
 <!-- p. 291 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 291 -->
 
 <!-- tableau id=p291-t151 pages=291 -->
 - **Titre** : ACTION n° 04 : Politique immobilière
@@ -10330,7 +10050,6 @@ Les dépenses d'infrastructure du ministère de la défense relevant de l'action
 La sous-action 41 regroupe les crédits consacrés à la politique de logement familial avec, d'une part les garanties d'occupation des logements versées aux bailleurs et, d'autre part, les crédits d'entretien des logements.
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 Au premier janvier 2008, le parc de logements familiaux mis à disposition des personnels militaires et civils (hors logements concédés par nécessité de service au profit des personnels de la Gendarmerie Nationale) était de 58211 unités. Se répartissant comme suit :
 
@@ -10374,7 +10093,6 @@ Le besoin, estimé à 14,29 M€, est financé par des ressources exceptionnelle
 Ces crédits sont destinés à financer l'amélioration de l'offre de logements à destination des personnels éligibles. Cela passe par la réhabilitation ou la construction de logements domaniaux d'une part, par la réservation auprès d'opérateurs de logements d'autre part, avec un effort porté sur les zones géographiques où le marché est rare.
 
 <!-- p. 293 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 293 -->
 
 La programmation 2008-2011 porte sur un total de plus 7 000 logements en cohérence avec la  mise en œuvre du nouveau plan de stationnement. Ces 7 000 logements correspondent à la fois au programme principal, aux programmes à l’étude, aux  renouvellements de conventions arrivant à expiration, ainsi qu'aux réhabilitations. Le besoin annuel s'élève à 80 M€, soit en moyenne :
 
@@ -10391,7 +10109,6 @@ La programmation 2008-2011 porte sur un total de plus 7 000 logements en cohére
 Les crédits regroupés dans cette sous-action sont relatifs aux programmes et opérations d'infrastructure, aux loyers dus par les différents attributaires des ensembles immobiliers hors logements et à l'entretien immobilier des emprises, pour la plupart spécifiques, du ministère. Comme indiqué supra, une partie du besoin sera financé à partir de ressources, provenant en particulier du produit de cessions immobilières rattaché au CAS Immobilier. Le produit des ventes sera géré sur la mission "Gestion du patrimoine immobilier de l'Etat" – programme 722 "Dépenses immobilières" – BOP 722IEC Les crédits budgétaires seront affectés en priorité aux travaux de rénovation d'ores et déjà programmés sur le site de Balard-Est (mise aux normes et rénovation des bâtiments F, G et A), aux paiements des loyers outre-mer et des loyers budgétaires. La présentation des crédits de la présente sous-action distinguera le besoin total et la partie financée sur le programme 212. Les opérations d’infrastructure sont réparties en trois catégories correspondant à leur niveau de gestion, selon une ventilation proposée par l'attributaire concerné. L'opportunité de réserver une opération ou de l'ériger en programme d'infrastructure fait l'objet d'une concertation avec l'attributaire et le service gestionnaire concerné au sein du comité de coordination de la fonction immobilière permanent (CCFIp). La décision conduisant à ériger une opération en programme d'infrastructure est prise par le ministre de la défense lors de l'approbation de la liste des programmes d'armement et d'infrastructure, après avis de la commission exécutive permanente (CEP). Catégorie 1 - Les opérations érigées en programmes d'infrastructure Les opérations répondant aux critères de complexité, de coût et de délai définis dans l'instruction générale n° 19065 du 10 mai 1995, relative au déroulement des programmes d'infrastructure, sont érigées en "programmes d'infrastructure". Ces opérations doivent répondre aux procédures définies par cette instruction générale, ainsi que par l'instruction relative au catalogue des opérations budgétaires (COBI). L'emploi des ressources budgétaires, et donc le déroulement de ces opérations est soumis à l'avis de la CEP. La libération des AE nécessaires est décidée par le SGA pour les programmes d'infrastructure non majeurs ou par le ministre de la défense pour les programmes majeurs. Ces programmes d'infrastructure correspondent à des opérations de grande ampleur pouvant entraîner des conséquences sur l’organisation ou le fonctionnement du ministère. Catégorie 2 - Les opérations non déconcentrées
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 Ces opérations répondent à des critères propres aux différents attributaires, et présentent normalement un caractère d'intérêt national. Bien qu'elles ne soient pas érigées en "programmes d'infrastructure" ni forcément réservées, elles doivent être suivies et pilotées à l'échelon central. Catégorie 3 - Les opérations déconcentrées Un nombre très important d'opérations courantes ou simples ne nécessite pas un suivi particulier à l'échelon central. Ces opérations ont vocation à être décidées et suivies par les échelons déconcentrés des attributaires (cas particulier de l'outre mer et de l'étranger) et les unités opérationnelles locales. Elles sont de deux types, maintenance (T 3) et investissement (T 5). La programmation de ces opérations est insérée au projet de BOP, dans son volet relatif à la programmation annuelle des actions, et présentée par nature d'opération, ou par opération, selon l'organisation et les procédures propres à chaque attributaire.
 
@@ -10426,7 +10143,6 @@ Précisions apportées quant aux différents périmètres retenus en unité d'œ
 - Entretien du personnel Formation et instruction : l'effort soutenu en matière de formation est rendu indispensable par la nécessaire obligation faite au SID de maintenir à jour les compétences techniques de ses personnels et la connaissance des normes, d'acquérir de nouvelles compétences conformément aux directives gouvernementales (normes HQE, développement durable, normes environnementales..) et d'assurer la formation de spécialistes de haut niveau sur des cycles longs de 1 à 3 ans (Ingénieurs des études et technique des travaux maritimes, ingénieurs COSTIC,…) Ce domaine est une des priorités du SID dans le cadre de la réorganisation et de l'adaptation du service consécutives à la RGPP.
 
 <!-- p. 295 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 295 -->
 
 Cette sous-catégorie est en diminution de – 0,11 M€ soit – 10,5%, grâce à une meilleure estimation des coûts et par l'intégration des formations des informaticiens dans la sous catégorie "Entretien, maintenance, formation et prestations de service" et non en "formation et instruction" comme cela a été fait pour le PAP 2008. Habillement : ces dépenses concernent les équipements individuels nécessaires au suivi des chantiers conduits par le SID (casques de chantiers, chaussures de sécurité…), pour les ateliers ainsi que pour la sécurité des personnels dans le cadre du respect des normes de sécurité et d'hygiène édictées par les CHSCT. Autres dépenses liées à l'entretien du personnel : Ces dépenses concernent les dépenses réalisées afin d'améliorer l'hygiène et les conditions de travail (nettoyage des vêtements de travail...). Par ailleurs, la contribution au fonds inter-fonction publique en faveur des personnes handicapées (FIPH) avait été inclue en prévision 2008 dans cette sous-catégorie alors qu'elle doit être rattachée à la sous-catégorie "impôts et taxes", ce qui explique la baisse de 0,045 M€.
 
@@ -10447,7 +10163,6 @@ Cette sous-catégorie est en diminution de – 0,11 M€ soit – 10,5%, grâce 
 FOD (fuel oil domestique) : la hausse du coût de l'énergie et une meilleure connaissance des besoins réels en FOD expliquent la variation de + 60% par rapport au PAP 2008. Energie : une meilleure appréhension des besoins en énergie associée aux directives de maîtrise des dépenses devraient permettre de limiter les effets de la hausse du coût de l'énergie ( + 0,075 M€ soit + 6,6%).
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 Entretien, maintenance et travaux immobiliers : ces dépenses relatives à l'entretien immobilier et à la maintenance des installations sont assurées par les services déconcentrés. Elles sont revenues à un niveau comparable à celui de 2006 avec une hausse de + 0,3 M€ (soit + 0,48%), correspondant en partie au rattrapage de l'effort consenti en 2008 pour contraindre les dépenses dans ce domaine afin d'absorber la diminution de 10,1% du budget du service. 2.2. Crédits de politique immobilière gérés par la DMPA
 
@@ -10480,7 +10195,6 @@ Loyers :
 Les loyers sont calculés par application d’un taux de 5,4 % (soit le taux moyen de marché de 6 % auquel a été appliquée une décote de 0,6 % pour tenir compte du coût des éventuels travaux que les administrations devront continuer à financer). Entretien, maintenance et travaux immobiliers : les dépenses regroupent l'entretien immobilier de l'ensemble des infrastructures, spécifiques et non spécifiques. Le montant de ces dépenses sera de 51,99 M€, compte tenu des mesures prises dans le cadre de la mise en place d'une politique globale d'entretien des bâtiments de l'Etat (transfert de 17,54 M€ vers un programme dédié à l'entretien des immeubles relevant du périmètre des loyers budgétaires). Elles seront imputées sur le CAS immobilier, financées par les produits de cession attendus.
 
 <!-- p. 297 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 297 -->
 
 <!-- tableau id=p297-t152 pages=297 -->
 - **Titre** : 3. Autres crédits de fonctionnement Fonctionnement du SID
@@ -10507,7 +10221,6 @@ Carburants Autres dépenses de carburant : malgré l'augmentation très importan
 - Achat, location et entretien des matériels : Ces dépenses sont relatives à l'entretien, la maintenance et les vérifications périodiques obligatoires des matériels techniques et du gros outillage des organismes du SID (travaux maritimes) ainsi que pour les engins spéciaux (tracteurs pour l'entretien des abords des pistes, nacelles pour maintenance hangars avions, engins d'entretien des pistes …) destinés aux travaux d'entretien des plates-formes aéroportuaires de la défense réalisés par le MEEDDAT. 4. Crédits spécifiques
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p298-t139 pages=298 -->
 - **Titre** : Fonctionnement du SID
@@ -10555,7 +10268,6 @@ Parmi ces crédits une enveloppe de 750 M€ d'autorisations d'engagement est ou
 "Achat, location et entretien des matériels de transport" Ces dépenses concernent la réalisation des véhicules et matériels de transport du service (principalement au profit du MEEDDAT), non pris en compte par le  marché d'externalisation des véhicules de la gamme commerciale.  Dans le cadre du protocole liant le SID au  MEEDDAT, la DCSID doit réaliser et assurer la maintenance du parc de véhicules transport au profit du personnel de ce ministère ayant en charge le soutien infrastructure des plates-formes aéroportuaires .
 
 <!-- p. 299 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 299 -->
 
 "Achat, location et entretien des matériels" Il s'agit de la réalisation des matériels techniques spécifiques au service (par exemple : tireuses de plans), outillage et engins spéciaux du service pour les travaux en régie principalement pour les réseaux "air" et "mer". Par ailleurs, dans le cadre du protocole liant le SID au MEEDDAT, la DCSID doit réaliser et assurer la maintenance du parc de matériels techniques et engins spéciaux (tracteurs pour l'entretien des abords des pistes, nacelles pour maintenance hangars avions, engins d'entretien des pistes..) destiné au personnel de ce ministère ayant en charge l'entretien de l'infrastructure et des plates-formes aéroportuaires. 2. CREDITS LIES A LA POLITIQUE IMMOBILIERE DU MINISTERE DE LA DEFENSE
 
@@ -10600,7 +10312,6 @@ PROGRAMMES D’INFRASTRUCTURE (OPÉRATIONS DE CATÉGORIE 1): Huit opérations so
 I - BESOINS OPERATIONNELS 1.1 - Nature Inscrite dans la loi de programmation militaire 2003 - 2008, la réorganisation de l'outil de commandement français de niveau stratégique sur Paris, à l'Ilot Saint-Germain (ISG), vise à répondre aux engagements de la France vis-à-vis de l'Union européenne et à rénover pour 2011 notre outil de commandement stratégique national.
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 Les travaux PSP ont commencé en mars 2006. Dans l'attente d'une décision sur le nouveau projet de regroupement des administrations et services centraux sur un site unique, les études relatives aux nouvelles opérations du PSP sont arrêtées. Il est envisagé de mener à terme toutes les opérations en cours.
 
@@ -10656,7 +10367,6 @@ Le coût prévisionnel global estimé du projet (hors la partie SIC du programme
 <!-- /tableau -->
 
 <!-- p. 301 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 301 -->
 
 * Engagements – paiements effectués au 31/12/2007
 
@@ -10699,7 +10409,6 @@ I - BESOINS OPERATIONNELS 1.1 – Nature Les infrastructures projetées doivent 
 Les infrastructures doivent permettre d'accueillir sur plusieurs sites une commande ferme de 71 TIGRE. Il est prévu d'affecter 21 TIGRE sur la base de Pau et 25 TIGRE sur la base de Phalsbourg. A ce jour, il n'y a que 2 sites identifiés ; les 25 derniers TIGRE ne sont pas encore affectés.
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 #### II - CONTENU PHYSIQUE
 
@@ -10742,7 +10451,6 @@ Le besoin exprimé en 2009 sera financé à partir de ressources, provenant en p
 <!-- /tableau -->
 
 <!-- p. 303 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 303 -->
 
 <!-- tableau id=p303-t113 pages=303 -->
 | Paiements associés | 2008 | 2009 | 2010 | 2011 | Après 2011 | Total |
@@ -10787,7 +10495,6 @@ Disposer à l'horizon 2011 d'un ensemble hospitalier moderne et d'un pôle forma
 Construction du nouvel hôpital d'instruction des armées, avec toutes ses servitudes. Réalisation du schéma directeur de l'emprise de l'ancien hôpital avec l’installation d'une partie des activités de la maison de convalescence de l'Oratoire dans le bâtiment Fontan, et installation de la direction régionale du SSA dans un bâtiment neuf et réinstallation de l'école du personnel paramédical des armées dans les locaux de l'ancien hôpital. III - DESCRIPTION TECHNIQUE 3.1 – Performances Disposer à l'horizon 2011 d'un hôpital d'instruction des armées moderne, répondant aux dernières normes en matière de santé publique et de sécurité des personnes, disposant d'une capacité hôtelière et technique adaptée aux missions. Disposer d'une infrastructure adaptée à l'installation de l'école du personnel paramédical des armées et accueillir sur le site d'autres entités du SSA dont la direction régionale et une partie des activités de la maison de l'Oratoire afin de rationaliser les implantations du SSA sur Toulon. 3.2 - Aspects industriels et commerciaux - Maître d’ouvrage : DCSSA
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 - Pouvoir adjudicateur : Service d'infrastructure de la défense IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
@@ -10843,7 +10550,6 @@ Engagements 2009
 Total 15,30
 
 <!-- p. 305 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 305 -->
 
 <!-- tableau id=p305-t113 pages=305 -->
 | Paiements associés | 2009 | 2010 | 2011 | Après 2011 | Total |
@@ -10888,7 +10594,6 @@ Réaliser les infrastructures d'accueil nécessaires à l'arrivée des VBCI selo
 <!-- /tableau -->
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p306-t165 pages=306 -->
 - **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009 (en M€)
@@ -10934,7 +10639,6 @@ I - BESOINS OPERATIONNELS 1.1 - Nature Le but de ce programme est de réaliser l
 Décision de l’état-major de l’armée de l’air d’implanter la flotte A400M (cinquante avions), sur la base aérienne (BA) 123 d’Orléans-Bricy.Des travaux d’adaptation des infrastructures sont nécessaires.
 
 <!-- p. 307 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 307 -->
 
 #### II - CONTENU PHYSIQUE
 
@@ -10962,7 +10666,6 @@ L’opération comprend des constructions neuves et des travaux d’adaptation d
 Le besoin exprimé en 2009 sera financé à partir de ressources, provenant en particulier du produit de cessions immobilières rattaché au CAS immobilier.
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 5.2 - Utilisation des crédits (en M€)
 
@@ -11015,7 +10718,6 @@ L’objectif initial visé par la réalisation du programme est l’adaptation d
 Le périmètre du programme est limité à l’emprise du bassin, ses abords immédiats et les ateliers utilisés pour les opérations d’entretien sur le sous-marin.
 
 <!-- p. 309 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 309 -->
 
 III - DESCRIPTION TECHNIQUE 3.1 – Performances Les travaux qui seront réalisés dépendront du niveau d’entretien (majeur ou intermédiaire) qui sera effectué sur les sous-marins.
 
@@ -11064,7 +10766,6 @@ L'absence d'engagements est liée à l'attente des décisions relatives aux port
 <!-- /tableau -->
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ##### 5.2.2 – Au titre de l’exercice 2009
 
@@ -11112,7 +10813,6 @@ L'opération porte principalement sur :
 <!-- /tableau -->
 
 <!-- p. 311 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 311 -->
 
 5.2 - Utilisation des crédits (en M€)
 
@@ -11165,7 +10865,6 @@ Les infrastructures projetées doivent permettre d'accueillir sur deux ou trois 
 Les 61 premiers appareils destinés aux régiments sont attendus sur la période 2013 – 2019. La réduction de la livraison des hélicoptères à 8 par an au lieu de 10 à partir de 2013 pour les sites du Luc (centre de formation) et de Phalsbourg ne devrait pas avoir d'impact sur les livraisons attendues d'infrastructures. En revanche, ce ralentissement devrait avoir un impact sur le site de Pau qui ne recevra les NH 90 qu'à partir de 2016. Ce décalage aura un impact direct, qui reste à estimer, sur la valeur et le rythme de financement de ces infrastructures, sans qu'il soit possible de le chiffrer en l'état.
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 La cible initiale est de 68 NH 90 et la cible finale est de 133. Sur les 68 premiers, 61 sont prévus d’être affectés dans les RHC. A ce jour, il est prévu d’affecter les 25 premiers à Phalsbourg (études en cours) et les 25 suivants à Pau (études non initiées) – les 11 derniers ne sont donc pas encore affectés.
 
@@ -11206,7 +10905,6 @@ Un travail d'harmonisation des infrastructures d'accueil du NH 90 et du Tigre es
 <!-- /tableau -->
 
 <!-- p. 313 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 313 -->
 
 Le besoin exprimé en 2009 sera financé à partir de ressources, provenant en particulier du produit de cessions immobilières rattaché au CAS immobilier. 5.2 - Utilisation des crédits (en M€)
 
@@ -11254,7 +10952,6 @@ AUTRES OPERATIONS D’INFRASTRUCTURE :
 L'ensemble des opérations de catégorie 2, réparties par affectataires, sera financé cette année à partir de ressources, provenant en particulier du produit de cessions immobilières rattaché au CAS immobilier, à l’exception de la rénovation des bâtiments F et G sur le site de Balard-Est. Les ressources inscrites au PLF 2009 serviront notamment au financement des opérations suivantes : EMAT : Pour l'armée de terre, quatre types d'opérations sont privilégiées – hors programme de restructurations :
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 Instruction – Formation : La poursuite des travaux d'aménagement du centre d'entraînement en zone urbaine sur le camp de Sissone et la construction d'un champ de tir en zone urbaine à Guer-Coëtquidan ; Investissement sur les camps militaires : Ces opérations regroupent essentiellement les travaux de constructions de champs de tir sur les différents camps militaires ; Politique d'emploi et de gestion des parcs : Ce projet s'inscrit dans le cadre de la rationalisation des parcs d'engins et véhicules. Des infrastructures sont en cours de construction notamment sur le site de Miramas qui doit accueillir le parc destiné à la projection ; Schéma directeur des munitions : Ces opérations concernent la mise aux normes des ateliers de maintenance et les dépôts de stockage des munitions. EMAA : Les opérations de catégories 2 non déconcentrées de l'armée de l'air concernent essentiellement le maintien en condition opérationnelle des plates-formes aéronautiques. Il s'agit d'aménagements des pistes et aires de stationnement pour l'accueil des aéronefs et des systèmes de défense ou de surveillance – hors plan de restructuration. EMM : Les investissements et l'entretien sur les installations techniques des ports regroupent les opérations de mise à niveau pour l'accueil des navires. Ces opérations concernent les installations électriques, les circuits de fluides, les pontons, passerelles et ras. Les pyrotechnies, qui sont des installations classées pour la protection de l'environnement, doivent appliquer les mesures requises par la directive Seveso II. A ce titre, leurs mises aux normes s'imposent. DCSSA : Sont programmés sur plusieurs années les travaux nécessaires à la restructuration des monoblocs : désenfumage des circulations, amélioration des détections automatiques, renforcement des cloisonnements intérieurs. Compte tenu de l’impact de ces restructurations sur l’infrastructure des bâtiments, diverses opérations de mise à niveau dans le domaine des normes de santé publique et de l’amélioration du fonctionnement des installations seront effectuées dès 2009 concomitamment aux opérations de sécurité incendie, notamment la restructuration des centrales de traitement d’air (CTA). DCSEA : Le SEA poursuit la mise aux normes de ses établissements ainsi que la mise en œuvre du système de gestion de la sécurité rendu obligatoire par l'arrêté du 10 mai 2000 relatif à l'application des directives Seveso II. Les opérations de catégorie 3 : Elles correspondent à des travaux déconcentrés et non individualisés, qui touchent de près la vie du soldat et qui a été fortement modifiée en 2009 en fonction du programme des restructurations établi par ailleurs.
 
@@ -11267,7 +10964,6 @@ Instruction – Formation : La poursuite des travaux d'aménagement du centre d'
 Le financement des opérations de catégorie 3 sera effectué en 2009 à partir de ressources, provenant en particulier du produit de cessions immobilières rattaché au CAS immobilier. Pour l'armée de terre, la catégorie 3 des opérations regroupe un grand nombre d'investissements de maintien en condition opérationnelle. Parmi ceux-ci, figure le plan "VIVIEN" qui consiste à améliorer le logement des EVAT (près de 46 M€), à améliorer l'infrastructure opérationnelle des zones techniques (27 M€), l'entretien des camps (18 M€) ainsi que l'entretien des voiries et réseaux divers (30M€), sur les sites qui ne sont pas touchés par le nouveau plan de stationnement. Au total, le périmètre de la catégorie 3 de l’EMAT représente 193 M€. La catégorie 2 de l'EMM non différenciée concerne, entre autres, des opérations d'aménagement de locaux d'hébergement et d'alimentation (7,5 M€) et l'acquisition de locaux pour une brigade de sûreté portuaire (4 M€). La catégorie 3 de l'EMM intéresse des opérations de maintien en condition opérationnelle d'infrastructures portuaires et aéroportuaires que cet état major confie aux commandements locaux. Les besoins de l’EMM pour des opérations de catégorie 3 s’élèvent à 41,3 M€
 
 <!-- p. 315 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 315 -->
 
 L'EMAA effectue dans la catégorie "2 autres" des opérations telle que la construction du site d'accueil d'un radar en Guyanne (2,1 M€). La catégorie 3 ne concerne pour cet état major que de l'adaptation et du maintien en condition des infrastructures comme la rénovation de chaussée, de réseaux d'eau, l'adaptation de chaussées aéronautiques, la construction de bâtiments de logements pour les cadres célibataires, pour les sites non concernés par le plan de stationnement de l'EMA. Les besoins de l’EMAA pour des opérations de catégorie 3 s’élèvent à 61 M€
 
@@ -11308,7 +11004,6 @@ Commentaires : Le besoin exprimé en 2009 sera financé à partir de ressources,
 Les crédits du programme 212 ressortent en baisse sensible en 2009, par rapport à 2008. En effet, des dépenses et opérations immobilières seront dépensées et financées sur le CAS immobilier à hauteur de 972 M€ grâce aux recettes attendues des cessions immobilières du ministère de la Défense.
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS – ACTION 4
 
@@ -11354,7 +11049,6 @@ Total 1 391,29
 L’action 5 SIAG ne comporte aucune ressource sur le titre 2 (les emplois sont financés sur l’action 3 du programme 212).
 
 <!-- p. 317 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 317 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -11388,7 +11082,6 @@ DÉPENSES DE FONCTIONNEMENT
 Télécommunications et transmissions : cette rubrique comprend les dépenses d'abonnement pour l’accès à Internet (service de messagerie et accès à Internet) d'une partie des organismes d'administration centrale au rang desquels figurent les directions et services du secrétariat général pour l'administration, ainsi que la location auprès d'opérateurs du secteur concurrentiel de liaisons spécialisés permettant de compléter le maillage du réseau métropolitain de transmissions de données du ministère de la défense. La dépense reste constante compte tenu de la montée en puissance d’importants systèmes d’information nécessitant chacun des temps de réponse satisfaisants et par là, un réseau suffisamment dimensionné pour supporter l’ensemble des flux générés par ces applications ministérielles. Achat et location de matériel informatique, de consommables et de fournitures générales : ces dépenses permettent l’achat de petits équipements (périphériques à usage spécial, matériels actifs de réseaux…) et fournitures divers, de consommables ne répondant pas à une logique de globalisation de la commande publique ou encore de droits d'usage relatifs à des logiciels spécifiques (fournitures et équipements non inscrits aux dispositifs d'approvisionnement ministériel GAIA et ANAIS).
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 Entretien, maintenance, formation et prestations de service : cette sous-catégorie correspond à des activités externalisées de maintenance curative ou adaptative d'outils de traitement de l'information nécessaires au fonctionnement des organismes soutenus (exemple : logiciel de gestion de courrier ou de gestion de dossiers, organisation et suivi des  opérations d'élection des représentants du personnel aux organismes paritaires…), d’infogérance d'exploitation de certains systèmes d'information métiers ou d'infrastructures réseaux, d’entretien de matériels bureautiques hors garantie, d’études ou d’audit, des formations courtes des informaticiens à l'informatique (méthodes et formations produits) ou encore la formation ou le perfectionnement des utilisateurs à la bureautique. L’unité d’œuvre est fondée sur le nombre de personnes ou « utilisateurs » affectés dans les organismes soutenus ou les directions et services du SGA. L'effectif total s'élève à 5 718 personnes pour le SGA hors DSN, hors SID, hors SHD et hors directions interdépartementales et interrégionales (DI) de la DSPRS, ces organismes disposant de leur propre dotation en crédits de fonctionnement informatique (titre 3).
 
@@ -11413,7 +11106,6 @@ Les principales mesures de l’année ont pour objectifs :
 - de financer les premières mesures d'accompagnement de la révision générale des politiques publiques et de conduire les premières expérimentations relatives aux bases de défense (mise à niveau des SI relatifs au soutien).
 
 <!-- p. 319 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 319 -->
 
 <!-- tableau id=p319-t152 pages=319 -->
 - **Titre** : DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ETAT (CATÉGORIE 51)
@@ -11452,7 +11144,6 @@ Les crédits d'investissement de cette action couvrent les besoins pour la ratio
 - Les crédits consacrés aux projets relatifs à « l’information et à la communication » : Il s’agit principalement d’assurer la refonte de l'Intranet de la DGA et la modernisation du système de gestion de fonds documentaire commun à plusieurs organismes du ministère.
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 - Les crédits consacrés aux projets relatifs au secteur « service national » concernent la poursuite de la modernisation du système d’information principal du service national qui gère les processus de recensement et de gestion des journées d'appel et de préparation à la défense (JAPD).
 
@@ -11497,7 +11188,6 @@ Les crédits d'investissement de cette action couvrent les besoins pour la ratio
 - la réalisation d'un système de comptabilité analytique pour le compte de l'état-major de la marine (projet SIRENE) à hauteur de 1,8 M€ en AE et 0,8 M€ en CP.
 
 <!-- p. 321 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 321 -->
 
 ### COÛTS SYNTHÉTIQUES
 
@@ -11534,7 +11224,6 @@ Les crédits d'investissement de cette action couvrent les besoins pour la ratio
 <!-- /tableau -->
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p322-t151 pages=322 -->
 - **Titre** : ACTION n° 06 : Accompagnement de la politique des ressources humaines
@@ -11570,7 +11259,6 @@ La politique d’action sociale mise en œuvre par le ministère de la défense,
 - du transfert des crédits de soutien du réseau social déconcentré de l’armée de terre (+ 1,1 M€). Ce budget devrait également bénéficier de 214 200 € provenant de fonds de concours (notamment produits des dons et legs).
 
 <!-- p. 323 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 323 -->
 
 ### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31)
 
@@ -11618,7 +11306,6 @@ DÉPENSES DE FONCTIONNEMENT
 Ce poste regroupe l’ensemble des dépenses liées au soutien et à l’entretien courant des immeubles dont la DRH-MD est attributaire (établissements sociaux et familiaux, centres de vacances, etc. gérés par l’IGeSA). La dotation 2009 est quasiment équivalente à celle de 2008 .
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p324-t139 pages=324 -->
 - **Titre** : 3. Autres crédits de fonctionnement
@@ -11662,7 +11349,6 @@ Ce poste, dont la dotation est reconduite par rapport à la LFI 2008, retrace le
 - crédits afférents aux marchés de réservation de berceaux dans le secteur civil, dans le cadre de la poursuite du plan « petite enfance » ministériel 2008-2012. Dans le cadre des restructurations, la création de bases de défense engendrera de nouveaux besoins en matière de garde d’enfants . A titre transitoire, le ministère lancera des marchés publics de réservation de berceaux dans les premiers sites intéressés. L’unité d’œuvre sera modifiée en 2010 (nombre de berceaux réservés au lieu du nombre d’enfants accueillis), dans un souci de plus grande vérité des coûts : c’est en effet le nombre de berceaux qui est référencé systématiquement dans tous les marchés, sachant qu’un berceau peut accueillir 1 à 3 enfants selon le besoin de garde exprimé par les parents et le type de structure d’accueil. En l’état actuel, il faut retenir un coût unitaire moyen du berceau de l’ordre de 6 800 € (soit 309 berceaux pour une dotation budgétaire globale de 2,1 M€) ;
 
 <!-- p. 325 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 325 -->
 
 - autres prestations sociales d’ordre collectif, à savoir le chèque emploi service universel (CESU) ministériel (0,95 M€), le chèque social (0,4 M€) et les actions sociales communautaires et culturelles (ASCC) pour les personnels hors outre-mer (0,12 M€). Le fait que l’enveloppe budgétaire consacrée aux prestations sociales collectives diminue par rapport au montant affiché en LFI 2008 ne traduit qu’une modification de mode de gestion opérée en cours d’exercice 2008, toutes les actions de prévention et les ASCC en outre-mer ayant été transférées à l’IGeSA ;
 
@@ -11685,7 +11371,6 @@ Ce poste, dont la dotation est reconduite par rapport à la LFI 2008, retrace le
 - 0,62 M€ correspondant à la subvention d'équipement social qui permet à cet EPIC de disposer du soutien financier indispensable de son ministère de tutelle pour la mise aux normes et la réhabilitation de la dizaine d'établissements (hôtels clubs et centres de vacances de jeunes) que l'IGeSA possède en propre. Ces crédits, permettent ainsi au ministère de contribuer à l'effort réalisé en matière de sécurité et de confort pour l'ensemble des établissements mis à la disposition des ressortissants du ministère. Les contraintes réglementaires de mises aux normes des établissements recevant du public impliquent dans ce cadre une action permanente." Enfin, dans le cadre de la politique d'action sociale, le ministère apporte un soutien financier à une quarantaine d’associations œuvrant dans le domaine social (soutien moral et financier des personnels, aide aux démarches, etc..) mais aussi dans le domaine militaire (actions de soutien, de solidarité) et de la reconversion. Ce poste de dépenses est quasiment stable (1,37 M€), sachant que plusieurs associations (en particulier, la fédération des clubs sportifs et artistiques de la défense – FCSAD) ont formalisé leur partenariat avec le ministère au moyen de conventions d'objectifs leur garantissant sur 4 ans un niveau de subventions prédéfini. En construction budgétaire 2008, la subvention accordée aux associations avait été budgétée en titre 6 du programme 212. Ce financement au profit des associations ne correspondant pas, au sens comptable, à une dépense d’intervention, les crédits afférents sont désormais inscrits en titre 3. SOUS-ACTION n 62 : Autres politiques de ressources humaines
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ### CONTENU DE LA SOUS-ACTION ET PRINCIPALES MESURES DE L'ANNEE
 
@@ -11709,7 +11394,6 @@ DÉPENSES DE FONCTIONNEMENT
 Il est prévu de consacrer 196 000 € aux dépenses de fonctionnement des centres interarmées de reconversion (CIR) et des cellules d’accompagnement des conjoints (CAEC), destinés au soutien du dispositif de reconversion du ministère et au retour à l’emploi des conjoints. Le budget de fonctionnement des CIR et des CAEC est légèrement réévalué (+ 4 %) pour prendre en compte les besoins accrus en renouvellement de matériel informatique dans plusieurs CIR.
 
 <!-- p. 327 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 327 -->
 
 <!-- tableau id=p327-t139 pages=327 -->
 - **Titre** : 2. Crédits liés à la structure
@@ -11748,7 +11432,6 @@ Les dépenses liées à la structure concernent l'entretien courant des 8 CIR, q
 - d'accompagner 600 militaires dans un parcours en entreprise débouchant sur un reclassement au coût unitaire de 1 300 € par stagiaire (soit 0,78 M€) ;
 
 <!-- p. 328 -->
-<!-- entete-page: 328 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 - de préparer aux examens pour l'accès aux emplois réservés environ 1 000 candidats pour un coût de 500 € par candidat (soit 0,50 M€). Au financement de ces actions, s'ajoute la subvention de 1,44 M€ versée à l'association pour la reconversion civile des officiers et des sous-officiers (ARCO) au titre de l'exécution de la convention tri-annuelle d'objectifs pour la période 2007-2009. Le coût global de ces actions s'élève ainsi à 12,61 M€, dont le coût des actions de formation initiale et continue organisées par la DRH-MD au profit du personnel civil et militaire de la chaîne « reconversion » (120 personnes pour 100 000 €). MIRVOG : la mission de retour à la vie civile des officiers généraux (MIRVOG) bénéficie, en 2009, d'une dotation de 1,7 M€, stable par rapport à 2008 (0,95 M€ consacrés aux actions d'information et d'accompagnement et 0,75 M€ au financement des actions de placement extérieur). Sa mission est de favoriser l'insertion dans le monde professionnel civil des généraux par le biais d'actions d'information, d'accompagnement et de placement. En 2009, le nombre de bénéficiaires des prestations devrait atteindre 250. Formation et instruction du personnel civil : les crédits consacrés à la formation du personnel civil couvrent l'ensemble du champ de la formation, en prenant en compte les nouvelles mesures définies par la loi de modernisation de la fonction publique du 2 février 2007 et ses textes d'application. Dans l'esprit du 5ème accord-cadre ministériel sur la formation signé le 29 mai 2008, les actions de formation à réaliser en 2009 seront de nature à concilier les besoins de l'administration et le développement professionnel des agents. Les actions de formation continue en constituent la part prépondérante et se déclinent selon trois volets : adaptation au poste de travail actuel, préparation à l'évolution prévisible des métiers et développement de nouvelles compétences. La formation statutaire (antérieurement intitulée formation d'adaptation à l'emploi) permet de faciliter l'intégration d'un agent sur le premier poste d'affectation au sein du ministère. Enfin, les moyens financiers dédiés aux actions de formation liées à la promotion sociale des agents (préparation aux examens et concours, V.A.E., apprentissage, PACTE…) ainsi que l'insertion des personnes handicapées sont confirmés.
 
@@ -11773,7 +11456,6 @@ Les dépenses liées à la structure concernent l'entretien courant des 8 CIR, q
 <!-- /tableau -->
 
 <!-- p. 329 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 329 -->
 
 ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS
 
@@ -11833,7 +11515,6 @@ Les dépenses liées à la structure concernent l'entretien courant des 8 CIR, q
 <!-- /tableau -->
 
 <!-- p. 330 -->
-<!-- entete-page: 330 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p330-t163 pages=330 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -11880,7 +11561,6 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- /tableau -->
 
 <!-- p. 331 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 331 -->
 
 - Frais de communication, documentation et relations publiques : Relations publiques : ces dépenses sont destinées aux concerts (cycle d'orgue du Val de Grâce, concerts du musée de l'armée, concerts à l'école militaire, concours annuel de création musicale). Production : ces dépenses concernent l'édition d'ouvrages valorisant le patrimoine et la culture militaires, la mise en ligne de ressources en permanence enrichies sur des sites Internet afin de sensibiliser un public toujours plus large aux problématiques de la mémoire des conflits contemporains ainsi que le financement des événements du calendrier culturel auquel le ministère de la défense s'associe (fête de la musique, lire en fête, nuit des musées, journées du patrimoine). S’agissant de l’édition, la DMPA poursuivra sa politique de coédition, ainsi que la recherche de partenariat avec de nouveaux éditeurs. Parallèlement, un soutien sera apporté aux oeuvres artistiques, littéraires et audiovisuelles pour des projets s’inscrivant dans les thématiques inscrites au programme mémoriel de l’année. Le site « www.cheminsdememoire.gouv.fr » concerne les fortifications, les guerres 1914-1918 et 1939-1945 ainsi que les conflits contemporains. Ce site est consulté par près d’un million de visiteurs. Sa vocation est tout d'abord civique, rappelant les valeurs pour lesquelles nos prédécesseurs ont combattu. Elle est également pédagogique, permettant au corps enseignant de disposer d'une information relative aux conflits contemporains. Le site continuera d’ailleurs cette année à s’enrichir de dossiers thématiques en lien avec les grandes dates commémoratives et de documents pédagogiques dans l’espace « jeunes publics » ouvert en 2007. Ce site revêt enfin une dimension touristique, permettant aux touristes de se repérer et de construire leurs parcours de mémoire en fonction de leurs besoins. Le site Internet « Mémoire des hommes » est un instrument de recherche mis à la portée du grand public. Il a pour vocation d'honorer la mémoire des hommes et des femmes « Morts pour la France » au cours des conflits contemporains. Après la numérisation et la mise en ligne en 2008 dans le cadre du 90ème anniversaire de la fin de la Première Guerre mondiale des journaux de marches et opérations des unités (JMO) engagées dans ce conflit, la mise en ligne des fiches individuelles des morts pour la France sera poursuivie en 2009 : Seconde Guerre mondiale, guerre de Corée, opérations extérieures de 1920 à nos jours. Par ailleurs, dans le cadre de la modernisation des bibliothèques, et parallèlement au tri et au catalogage des fonds documentaires, un certain nombre d'ouvrages précieux, en raison de la qualité de l'impression, de la rareté du titre, ou de la qualité de la reliure, feront l'objet d’opérations de conservation préventive et de restauration. Il est prévu en 2009 la restauration, le microfilmage et la reliure de 100 registres de correspondance envoyée et reçue par le ministre de la guerre entre les années 1750 et 1780. Acquisitions culturelles, artistiques et mémorielles : l’aide au patrimoine et aux musées de tradition se traduit par la restauration de tableaux mais aussi par des actions ponctuelles des délégués du patrimoine telles que la mise en valeur d'un site, l'aménagement de musées de tradition ou encore l'organisation d'expositions. Le ministère finance également l'acquisition d'œuvres d'art réalisées par des peintres des armées.
 
@@ -11902,7 +11582,6 @@ DÉPENSES DE FONCTIONNEMENT
 Les subventions de fonctionnement sont précisées dans les contrats d'objectifs et de moyens conclus le 17 septembre 2005 avec chacun des trois musées pour la période 2005 – 2008. Elles sont destinées pour l'essentiel à financer les dépenses de rémunération (92 % pour le musée de l'air et de l'espace, 57 % pour le musée de l'armée et 99 % pour le musée de la marine). Les subventions d'équipement couvrent les dépenses liées à l’aménagement d’espaces scénographiques et de mise en valeur des collections. Dans le cadre de la poursuite du développement des musées durant la période 2009 à 2011, a été de nouveau entreprise en 2008 une réflexion concernant les axes de progrès, les objectifs et les plans d'actions susceptibles de permettre aux musées d'accroître, de façon significative, leur fréquentation et leurs ressources propres afin d'assurer leur pérennité et leur développement. Musée de l'armée : le musée de l'armée, établissement public à caractère administratif, est le cinquième musée français en termes de fréquentation (plus d'un million de visiteurs), le premier en matière d'art et d'histoire militaire, il est l'un des plus grands de sa catégorie en Europe et dans le monde. Le musée est installé à l'Hôtel national des Invalides Le musée de l'armée a engagé un programme (2000-2009) de modernisation architecturale, technique et muséographique et de rénovation, portant le nom générique d'ATHENA (Armes, Techniques, Histoire, Emblèmes, Nation, Armée). Il évolue à présent pour présenter l'histoire militaire de la France, du Moyen Age à la période contemporaine. En 2009, l'autofinancement du musée de l'armée devrait légèrement diminuer malgré une croissance soutenue des recettes propres, et s'établir à 71 % du fait de l'augmentation des dépenses de fonctionnement induites par l'ouverture des nouvelles salles d'exposition. Ainsi, les besoins nouveaux correspondant aux charges de RCS (0,2 M€) et aux coûts de fonctionnement de ces salles (1,15 M€ : dépenses de surveillance, nettoyage et de maintenance des équipements audiovisuels et informatiques) expliquent l'accroissement en 2009 de la subvention de fonctionnement accordée au musée de l'armée. Musée de l'air et de l'espace : le musée de l'air et de l'espace est le plus ancien musée aéronautique au monde. Ses collections couvrent une période allant des pionniers du début du XXe siècle aux moyens aéronautiques contemporains. Créé au lendemain de la Première Guerre mondiale, le musée est installé dans l'aérogare du Bourget. Il est devenu un établissement public à caractère administratif en janvier 1994. Outre une collection de plus de 200 avions originaux, le musée dispose d’une riche documentation sur l'histoire de l'aviation, de l'aérostation et de l'espace : une bibliothèque de 40 000 ouvrages, un fonds documentaire thématique sur les appareils et les pilotes et une photothèque avec une collection de plaques de verre originales Malgré un effort en terme de communication et de promotion, qui s’est traduit notamment en 2008 par sa participation à l’expérimentation de la gratuité des musées mise en place, du 1er janvier au 30 juin 2008, le musée est encore mal connu du grand public français et plus encore des étrangers. Le musée de l'air et de l'espace qui organisera en 2009 le salon du Bourget devrait développer son autofinancement à hauteur de 47 % en raison d'une progression des recettes de billetterie et de locations d'espace. La subvention versée par le ministère de la défense fusionne désormais les crédits de fonctionnement et ceux auparavant positionnés sur la subvention d'équipement qui n'est plus dotée au PLF 2009. Comparé au PAP 2008, la subvention totale versée au musée de l'air et de l'espace est en légère diminution (1,11 %). Musée national de la marine : le musée national de la marine est l'un des grands musées maritimes européens avec ceux de Greenwich, Barcelone et Amsterdam. Le musée devint un établissement public en 1971. Il comprend, au palais de Chaillot, l'administration centrale et le musée parisien. Les musées des ports sont au nombre de six dont deux à Rochefort ainsi qu'un musée sous gestion municipale à Saint-Tropez. Depuis 2006, le musée national de la marine s'oriente vers l'organisation d’expositions plus ciblées et thématiques permettant d’accroître sa notoriété. En 2008, l'exposition « Le mystère La Pérouse » a été présentée au Palais de Chaillot, évoquant les circonstances du naufrage de Vanikoro en 1788. Cette politique d’exposition sera confirmée en 2009. Par ailleurs, le musée entamera les études permettant un travail de rénovation des espaces des collections permanentes à Chaillot à partir de 2011. Le musée national de la marine devrait stabiliser à 47 % son niveau d'autofinancement au moyen de la maîtrise des dépenses de fonctionnement.
 
 <!-- p. 333 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 333 -->
 
 DÉPENSES D’INTERVENTION
 
@@ -11937,7 +11616,6 @@ Le musée de l'armée bénéficie d'un effort d'investissement important dans le
 Le service historique de la défense (SHD) a pour mission la collecte, l’étude, la conservation, la communication au public et la valorisation des archives historiques et définitives du ministère de la défense ainsi que la sauvegarde et l’enrichissement de la symbolique militaire. L'effectif du SHD est de 125 militaires et 346 civils.
 
 <!-- p. 334 -->
-<!-- entete-page: 334 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 Dans le cadre du projet de loi de finances 2008, la sous-action 31 avait été créée afin d’isoler les spécificités de la gestion, de la conservation et de la mise à disposition des archives au sein de l'action 3 « Promotion et valorisation du patrimoine culturel » du programme 167. Pour le PLF 2009, cette distinction a été conservée au sein de la sous-action 82, qui correspond au transfert de l’ancienne sous-action 31 du programme 167 au programme 212.
 
@@ -11972,7 +11650,6 @@ En 2008, le SHD a poursuivi ses  activités en mettant en place une planificatio
 Les ressources du SHD se répartissent entre crédits budgétaires (4 720 181 €), fonds de concours (300 000 €) et atténuations de dépenses (10 000 €), soit un total de 5 030 181 € pour 2009.
 
 <!-- p. 335 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 335 -->
 
 <!-- tableau id=p335-t139 pages=335 -->
 - **Titre** : 1. Crédits liés à l'homme
@@ -11994,7 +11671,6 @@ Les ressources du SHD se répartissent entre crédits budgétaires (4 720 181 �
 - Télématique, bureautique, informatique : Les dépenses de fonctionnement général dans le cadre de la télématique, informatique et bureautique s'élèvent à 375 755 € soient 65 % de l’ensemble. Cette enveloppe regroupe des dépenses téléphoniques et d’Internet, de matériels de bureau (fournitures, papier) ainsi que les matériels informatiques non pris en charge par la DIRISI (logiciels « métier » , lecteurs badges, PAO, fax…) y compris les consommables, pour l’ensemble des personnels du SHD repartis sur 10 emprises. Télécommunications et transmissions : cette ligne intègre les dépenses liées à la téléphonie et Internet y compris les redevances téléphoniques des ports qui sont facturées par le service des systèmes d’information de la marine. Achat et location de matériel informatique, de consommables et de fournitures générales : l’enveloppe concerne les achats d’équipements informatiques dans le cadre d’un plan de renouvellement de matériels obsolètes, l’achat de consommables informatiques, les fournitures pour le fonctionnement courant du service (mobilier, fournitures de bureau, papeterie, location de photocopieurs). Entretien, maintenance, formation et prestations de service : les postes financiers les plus lourds sont liés à l’entretien des matériels bureautiques ainsi que des matériels dits cœur de métier et à la maintenance des réseaux. L’acquisition récente de nouveaux matériels s’est accompagnée de la souscription de nouveaux contrats de maintenance pour ces deux types d’appareils, générant une augmentation significative de ce type de dépenses (+ 30 k€). Sont imputées en outre sur ces lignes les contributions versées par le SHD au titre du Fonds d’insertion des personnels handicapés et au titre de l’embauche de contrats d’aide à l’emploi pour un total de plus de 32 k€.
 
 <!-- p. 336 -->
-<!-- entete-page: 336 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 - Déplacements et transports : Transport et déplacement du personnel : ces crédits sont dévolus au règlement des frais dans le cadre des missions et stages en métropole et à l’étranger ainsi qu’aux transports induits par les congés bonifiés des personnels. 2. Crédits liés à la structure
 
@@ -12017,7 +11693,6 @@ Ces crédits intègrent le financement des dépenses incompressibles en énergie
 - à des travaux d’adaptation mineure (mise aux normes incendies, travaux extérieurs et de réfection des bureaux). La diminution de ce poste est liée à un transfert d’une partie de la maintenance technique (50 000 €) dans le cadre d’un contrat de « facility management » mis en place par le service d'infrastructure de la défense.
 
 <!-- p. 337 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 337 -->
 
 <!-- tableau id=p337-t139 pages=337 -->
 - **Titre** : 3. Autres crédits de fonctionnement
@@ -12057,7 +11732,6 @@ Ces crédits intègrent le financement des dépenses incompressibles en énergie
 Les « autres crédits de fonctionnement » regroupent principalement des sous-catégories de coûts « cœur de métier » qui concernent essentiellement des opérations de restauration, numérisation  et de conversion rétrospective de fichiers. Frais postaux : cette dépense intègre tous les envois postaux du service y compris les expéditions des publications du SHD. L’augmentation importante de cette somme est liée à la fermeture des bureaux de la poste interarmées, rendant nécessaire la passation d’un contrat avec La Poste.
 
 <!-- p. 338 -->
-<!-- entete-page: 338 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 Production : cette rubrique prévoit des opérations exclusivement « cœur de métier » comme :
 
@@ -12085,7 +11759,6 @@ Production : cette rubrique prévoit des opérations exclusivement « cœur de m
 <!-- /tableau -->
 
 <!-- p. 339 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 339 -->
 
 ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS
 
@@ -12137,7 +11810,6 @@ Le plafond d’emplois autorisé de l’action s’élève en 2009 à 199 équiv
 <!-- /tableau -->
 
 <!-- p. 340 -->
-<!-- entete-page: 340 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ### CONTENU DE L’ACTION ET PRINCIPALES MESURES DE L’ANNÉE
 
@@ -12172,7 +11844,6 @@ Les crédits de cette action couvrent les besoins de fonctionnement et d’équi
 Cette sous-catégorie regroupe les crédits d’entretien et de maintenance du bâtiment de l'École militaire qui abrite une partie de la DICOD (nettoyage des locaux, entretien des espaces verts, système incendie, groupe électrogène de secours, climatisation) ainsi que les crédits destinés aux petits travaux de réparation non programmables (menuiserie, électricité et plomberie).
 
 <!-- p. 341 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 341 -->
 
 <!-- tableau id=p341-t139 pages=341 -->
 - **Titre** : 3. Autres crédits de fonctionnement
@@ -12210,7 +11881,6 @@ Les ressources au titre des fonds de concours, estimées à 113 000 € en 2009,
 - Frais de communication, documentation et relations publiques : Frais postaux : il s’agit des frais d’envoi postaux, de routage et d’affranchissement des dix revues de la défense financées dans le cadre d’un marché mutualisé dont « Armées d’aujourd’hui », « Terre info magazine », « Cols bleus », etc. Le volume d'unité d'œuvre pour cette rubrique étant identique à celle concernant la production, les motifs de l'augmentation figurent dans la rubrique « production ». Relations publiques : cette sous-catégorie comprend l’achat d’objets promotionnels destinés au grand public, l’organisation ou la participation du ministère de la défense à des événements d’envergure (location de stands, salons, colloques, séminaires) et des prestations de communication extérieures (publicité, sondages, traduction, conseil en relations publiques et communication). Les principaux salons qui auront lieu en 2009, dans l’état actuel des prévisions, sont le salon de l’aéronautique et de l’espace au Bourget (0,5 M€), le salon de l’éducation (0,1 M€) et le salon des maires (0,1 M€). Concernant l’évènementiel, deux exercices destinés à entraîner le personnel communiquant de la défense à réagir à la pression médiatique en cas de communication de crise seront organisés. Une campagne de communication d’envergure nationale sera lancée en 2009 afin de valoriser l’image de la défense.
 
 <!-- p. 342 -->
-<!-- entete-page: 342 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 Des dépenses sont programmées au profit de la communication de la présidence de la République dans le cadre du déroulement du sommet de l’OTAN d’avril 2009. Enfin, sept marchés de sondages sont financés ; ces sondages visent à mesurer la perception par les Français des menaces et des risques en matière de défense ainsi que leur opinion sur l’institution militaire. Cette connaissance de l’opinion permet de mettre à disposition de la communauté de défense et d’un public spécialisé (universitaires, presse…) des matériaux pour l’étude des questions de défense. Production : cette catégorie comprend les publications écrites et audiovisuelles (sous forme d’ouvrages et revues – dont les revues de la défense – ou sur Internet), le coût de l’hébergement et de la maintenance du site Internet de la défense, les travaux d’impression de supports de communication pour le compte de la DICOD ou mutualisés avec d’autres organismes et enfin l’acquisition de films, DVD ou photographies. Le volume d'unités d'œuvre augmente de 44 % par rapport au PAP 2008. En effet, avant la notification du nouveau marché des revues de la défense en 2007, plusieurs hypothèses de production du nombre de revues avaient été envisagées (haute, moyenne et basse). L'hypothèse basse, retenue lors du PAP 2008 (4 500 000 exemplaires) n'a pas été confirmée lors de la notification du marché précité (6 500 000 exemplaires). Documentation : concerne les abonnements à la presse généraliste, aux agences de presse et les abonnements de documentation générale et technique ainsi que l’achat de livres et périodiques. Cette documentation permet d’assurer la veille médiatique qui a pour objectif d’analyser les éventuelles retombées médiatiques nationales et internationales concernant des événements liés à la défense. A partir de ces analyses quotidiennes, la DICOD assure des points de presse hebdomadaires.
 
@@ -12238,7 +11908,6 @@ L’établissement de communication et de production audiovisuelle de la défens
 - il conçoit des supports audiovisuels et multimédias nécessaires à la politique de communication de la défense (films, photographies, cédéroms, DVD) et au profit d’autres organismes ou personnes privées dont l’action présente un intérêt pour la défense.
 
 <!-- p. 343 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 343 -->
 
 La subvention pour charges de service public versée à l’ECPAD est en légère hausse (+ 640 341 €) par comparaison à 2008. Cette augmentation est essentiellement due à la revalorisation de la subvention de fonctionnement dont la part relative au personnel augmente de 0,38 M€ malgré la suppression des 2 ETP en 2009 (cf. impact du point fonction publique et hausse des taux de cotisation). La subvention de fonctionnement de l’opérateur lui permet :
 
@@ -12275,7 +11944,6 @@ La subvention pour charges de service public versée à l’ECPAD est en légèr
 Les crédits vont être affectés à la rénovation de la salle de projection et de formation de la DICOD (enceintes, vidéo-projecteur, écran de projection, rideau, tentures, fauteuils etc.).
 
 <!-- p. 344 -->
-<!-- entete-page: 344 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ### COÛTS SYNTHÉTIQUES
 
@@ -12325,7 +11993,6 @@ Les crédits vont être affectés à la rénovation de la salle de projection et
 <!-- /tableau -->
 
 <!-- p. 345 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 345 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -12354,7 +12021,6 @@ Au total, 11,92 M€ (hors crédits de titre 2) vont être dédiés à l'accompa
 - 3,8 M€ pour l'accompagnement social des restructurations, afin de pouvoir délivrer diverses aides financières aux personnels qui seront affectés par une restructuration. Déterminés en fonction des premières réorganisations prévues en 2009 (dissolution ou transfert d'unités), ces moyens supplémentaires permettront d'accorder une aide d'un montant moyen de 5 300 € à environ 720 bénéficiaires. Selon les situations, trois types d'aides pourront être accordées :
 
 <!-- p. 346 -->
-<!-- entete-page: 346 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 - une allocation spécifique pour l'acquisition d'un nouveau logement (jusqu’à 8 000 €) ;
 
@@ -12387,7 +12053,6 @@ Au total, 11,92 M€ (hors crédits de titre 2) vont être dédiés à l'accompa
 Le plan de stationnement établi par le ministère de la défense implique des restructurations immobilières d'envergure. Les chantiers d'infrastructure ainsi programmés accompagneront, en particulier, la dissolution de régiments de l'armée de terre dont les unités opérationnelles restantes seront transférées sur des sites densifiés, le déplacement d'états-majors, de régiments et d'écoles militaires sur de nouvelles emprises, le redéploiement d'unités de l'armée de l'air après la fermeture de bases aériennes, et la suppression ou le transfert d'unités appartenant à la direction générale de l'armement, au service de santé des armées et au service des essences des armées. Suite à une analyse site par site des infrastructures nécessaires à ces différents mouvements, le besoin estimé, lié à la reconstitution de nouvelles capacités sur les emprises densifiées, est de 1 163 M€ constants 2008 entre 2009 et 2014.
 
 <!-- p. 347 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 347 -->
 
 <!-- tableau id=p347-t170 pages=347 -->
 - **Titre** : Le tableau suivant répartit cette enveloppe en volume, par type de dépenses et par services attributaires : Plan de stationnement – dépenses 2009 de restructurations Infrastructure en AE
@@ -12423,7 +12088,6 @@ Cette sous-action comprend les crédits relatifs à l’accompagnement économiq
 - des plans locaux de redynamisation (PLR) ; pilotés par les préfets en lien étroit avec les collectivités territoriales, pour 75 M€. Outre-mer ces deux mesures représentent 20 M€. Ainsi, au PLF 2009 sont inscrits sur l’action 10 sous action 3,32M€ en AE correspondant à ces mesures nouvelles RGPP et 19,5M€ correspondant aux opérations restant à engager au titre d’aides antérieures à la RGPP.
 
 <!-- p. 348 -->
-<!-- entete-page: 348 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 En CP 6 M€ sont inscrits sur cette action, dont 3M€ au titre des mesures RGPP et 3M€ au titre d’opérations antérieures. Enfin, 17,242 M€ sont positionnés sur l’action 3 sous action 31, permettant de solder les opérations engagées avant le 1er janvier 2009. En effet, il a été décidé, afin d’assurer une meilleur traçabilité du dispositif d’accompagnement des restructurations, de ne plus engager de crédits sur l’action 3 sous action 31 à compter du 1er janvier 2009.
 
@@ -12459,7 +12123,6 @@ Piloté par la Délégation aux Restructurations (DAR), les crédits gérés par
 <!-- /tableau -->
 
 <!-- p. 349 -->
-<!-- entete-page: PLF 2009 Soutien de la politique de la défense OPÉRATEURS Programme n° 212 349 -->
 
 ## OPÉRATEURS
 
@@ -12513,7 +12176,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 350 -->
-<!-- entete-page: 350 Soutien de la politique de la défense Programme n° 212 OPÉRATEURS PLF 2009 -->
 
 (1) Emplois des opérateurs inclus dans le plafond d’emplois du ministère. (3) Emplois (ETP) sous plafond d'emplois des opérateurs. (2) Emplois rémunérés par les opérateurs présentés à titre indicatif pour 2008 selon les modalités prévues pour 2009. (4) Emplois (ETP) hors plafond d'emplois des opérateurs. L'augmentation en 2009 du nombre d'emplois rémunérés par le musée de l'Armée (+ 4 emplois par rapport à 2008) s'explique notamment par l'ouverture de nouvelles salles d'exposition. Ces surfaces supplémentaires ouvertes au public sont la traduction du programme de modernisation architecturale, technique et muséographique engagé par le musée depuis 2000.
 
@@ -12537,7 +12199,6 @@ Information : Le tableau ci-dessous présente les emplois des opérateurs rattac
 (1) Emplois des opérateurs inclus dans le plafond d’emplois du ministère. (3) Emplois (ETP) sous plafond d'emplois des opérateurs. (2) Emplois rémunérés par les opérateurs présentés à titre indicatif pour 2008 selon les modalités prévues pour 2009. (4) Emplois (ETP) hors plafond d'emplois des opérateurs.
 
 <!-- p. 351 -->
-<!-- entete-page: PLF 2009 ANALYSE DES COÛTS Programme n° 212 Soutien de la politique de la défense 351 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -12658,7 +12319,6 @@ GENDARMERIE NATIONALE ENTRETIEN DES BATIMENTS DE L’ETAT
 GENDARMERIE NATIONALE ENTRETIEN DES BATIMENTS DE L’ETAT
 
 <!-- p. 352 -->
-<!-- entete-page: 352 Soutien de la politique de la défense Programme n° 212 ANALYSE DES COÛTS PLF 2009 -->
 
 <!-- tableau id=p352-t171 pages=352 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -12702,7 +12362,6 @@ Le programme « Soutien de la politique de la défense » comprend neuf actions 
 - l'action « Fonction de contrôle » qui concerne le Contrôle général des armées, chargé d'enquêtes et audits et d'une mission générale d'assistance du ministre. Les autres actions du programme sont des actions de soutien inter programmes. Trois nouvelles actions ont été créées : « Promotion et valorisation du patrimoine culturel », « Communication » et « Restructurations ». Les deux premières actions ont été transférées du programme « Liens entre la nation et son armée », la dernière correspond à une création nouvelle.
 
 <!-- p. 353 -->
-<!-- entete-page: PLF 2009 ANALYSE DES COÛTS Programme n° 212 Soutien de la politique de la défense 353 -->
 
 Les crédits qui y sont inscrits sont donc intégralement ventilés sur l'ensemble des actions de politique publique des programmes relevant du périmètre de gestion du ministère de la Défense.
 
@@ -12735,7 +12394,6 @@ L’action « Promotion et valorisation du patrimoine culturel » regroupe les c
 L’action « Communication » regroupe les crédits de la DICoD et son établissement sous tutelle, l’Établissement de communication et de production audiovisuelle de la Défense (ECPAD) consacrés à cette fonction.
 
 <!-- p. 354 -->
-<!-- entete-page: 354 Soutien de la politique de la défense Programme n° 212 ANALYSE DES COÛTS PLF 2009 -->
 
 Les crédits de cette action sont déversés au prorata des crédits des actions de politique publique.
 
@@ -12756,7 +12414,6 @@ La totalité des crédits du programme « Soutien de la politique de la défense
 # PROGRAMME 146
 
 <!-- p. 357 -->
-<!-- entete-page: PLF 2009 Équipement des forces Programme n° 146 357 -->
 
 ### PROGRAMME 146
 
@@ -12774,7 +12431,6 @@ La totalité des crédits du programme « Soutien de la politique de la défense
 <!-- /sommaire -->
 
 <!-- p. 358 -->
-<!-- entete-page: 358 Équipement des forces Programme n° 146 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -12797,7 +12453,6 @@ Le programme 146 regroupe les programmes et opérations d’armement nécessaire
 - système de forces "commandement et maîtrise de l’information" (CMI) : la priorité accordée à la fonction stratégique "connaissance et anticipation" se traduit par le renforcement de l'observation spatiale (préparation de la commande de MUSIS prévue en 2010), de la reconnaissance et de la surveillance aérienne (livraison de 7 pods Reco NG, commande relative à la rénovation des avions AWACS) ainsi que du renseignement d'origine électromagnétique (notamment par la livraison de 2 avions Transall C160 Gabriel rénovés). La numérisation des forces sera poursuivie et les communications par satellite seront renforcées ;
 
 <!-- p. 359 -->
-<!-- entete-page: PLF 2009 PROJET ANNUEL DE PERFORMANCES Programme n° 146 Équipement des forces 359 -->
 
 - système de forces "projection mobilité soutien" : le premier hélicoptère NH90 NFH sera livré à la marine nationale. Seront commandés 250 porteurs polyvalents terrestres (PPT) ;
 
@@ -12826,7 +12481,6 @@ Dans le domaine industriel, la stratégie du programme 146 vise à :
 - favoriser le maintien et le développement des capacités industrielles et technologiques de défense nationale et européenne qui conditionnent, dans le cadre d'une autonomie compétitive, la satisfaction à long terme des besoins des forces armées.
 
 <!-- p. 360 -->
-<!-- entete-page: 360 Équipement des forces Programme n° 146 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->
 
 La présentation des crédits par destination du programme 146 permet d'éclairer la représentation nationale concernant les ressources nécessaires en 2009 à la réalisation des principaux programmes et opérations d'armement constitutifs des systèmes de forces. Un éclairage des besoins est donné pour les annuités 2010 et 2011 dans le respect de la programmation budgétaire triennale. Au-delà des ressources budgétaires, la loi de programmation militaire prévoit que la progression vers les objectifs opérationnels du Livre Blanc est conditionnée par la mobilisation de ressources exceptionnelles pour le programme 146. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -12847,7 +12501,6 @@ La présentation des crédits par destination du programme 146 permet d'éclaire
 <!-- /tableau -->
 
 <!-- p. 361 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 146 Équipement des forces 361 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -12929,10 +12582,8 @@ La présentation des crédits par destination du programme 146 permet d'éclaire
 <!-- /tableau -->
 
 <!-- p. 363 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 146 Équipement des forces 363 -->
 
 <!-- p. 364 -->
-<!-- entete-page: 364 Équipement des forces Programme n° 146 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 <!-- tableau id=p364-t254 pages=364-366 -->
 - **Titre** : 2009 / CRÉDITS DE PAIEMENT
@@ -13010,10 +12661,8 @@ La présentation des crédits par destination du programme 146 permet d'éclaire
 <!-- /tableau -->
 
 <!-- p. 366 -->
-<!-- entete-page: 366 Équipement des forces Programme n° 146 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 <!-- p. 367 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 146 Équipement des forces 367 -->
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE RETRAITÉE)
 
@@ -13093,10 +12742,8 @@ La présentation des crédits par destination du programme 146 permet d'éclaire
 <!-- /tableau -->
 
 <!-- p. 369 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 146 Équipement des forces 369 -->
 
 <!-- p. 370 -->
-<!-- entete-page: 370 Équipement des forces Programme n° 146 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 <!-- tableau id=p370-t254 pages=370-372 -->
 - **Titre** : 2008 / CRÉDITS DE PAIEMENT
@@ -13174,10 +12821,8 @@ La présentation des crédits par destination du programme 146 permet d'éclaire
 <!-- /tableau -->
 
 <!-- p. 372 -->
-<!-- entete-page: 372 Équipement des forces Programme n° 146 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 <!-- p. 373 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 146 Équipement des forces 373 -->
 
 <!-- tableau id=p373-t237 pages=373 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -13200,7 +12845,6 @@ La présentation des crédits par destination du programme 146 permet d'éclaire
 <!-- /tableau -->
 
 <!-- p. 374 -->
-<!-- entete-page: 374 Équipement des forces Programme n° 146 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -13233,7 +12877,6 @@ Action n°10 (2,26%)
 Action n°11 (10,59%)
 
 <!-- p. 375 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 146 Équipement des forces 375 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -13272,7 +12915,6 @@ Pour les lois de finances 2006 et 2007, le programme "équipement des forces" a 
 [^13]: 13 Ces capacités opérationnelles seront mises en œuvre dans le programme 178 « préparation et emploi des forces ». 14 Ce BOP regroupe les crédits de l'action 12.
 
 <!-- p. 376 -->
-<!-- entete-page: 376 Équipement des forces Programme n° 146 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 ACTION n° 06 : Dissuasion
 
@@ -13291,7 +12933,6 @@ ACTION n° 12 : Parts étrangères et programmes civils
 [^15]: 15 Ceux-ci regroupent les capacités qui concourent à un résultat opérationnel, quelle que soit leur armée d’appartenance. En effet, dans un contexte où toutes les opérations ont un caractère interarmées, les cohérences (opérationnelle, technique, organisationnelle, calendaire, internationale) nécessaires à la pleine efficacité de notre outil militaire doivent être examinées globalement.
 
 <!-- p. 377 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 146 Équipement des forces 377 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -13320,7 +12961,6 @@ Cette capacité consiste à maintenir en condition les forces nucléaires en ser
 Cette capacité consiste à être en mesure de maintenir en tout temps la posture de dissuasion des différentes composantes de la dissuasion nucléaire et à en maintenir la cohérence globale tout en respectant le principe de stricte suffisance. Toutes les opérations d’armement de cette capacité (principalement, les opérations relatives aux transmissions nucléaires) sont regroupées dans une sous-action.
 
 <!-- p. 378 -->
-<!-- entete-page: 378 Équipement des forces Programme n° 146 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 ### ACTION n° 07 Commandement et maîtrise de l’information
 
@@ -13349,7 +12989,6 @@ La capacité maîtresse "communiquer" regroupe les fonctionnalités permettant l
 Cette capacité contribue directement à la fonction stratégique "connaissance et anticipation" avec l’objectif d’étendre et de diversifier les connaissances nécessaires à une compréhension globale. Elle regroupe toutes les activités visant à collecter et fédérer l’ensemble des données, des informations et des renseignements, portant sur l’adversaire, les menaces et le potentiel de nuisance de l’environnement, afin d’appuyer la planification, la préparation et la conduite des opérations menées sur les théâtres d’opérations. Cette capacité se décline selon différents segments : imagerie, interception électronique, détection radar, recherche humaine… Elle nécessite des capteurs pouvant opérer à partir de tous les milieux : surface, air, espace. Les effectifs seront renforcés et les savoir-faire seront développés dans les services de renseignement et dans les forces pour exploiter ces moyens. Une opération d’armement est décrite à la sous-action :
 
 <!-- p. 379 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 146 Équipement des forces 379 -->
 
 - le satellite d’observation Hélios II. ACTION n° 08 Projection - mobilité - soutien
 
@@ -13386,7 +13025,6 @@ La mobilité s’inscrit dans le prolongement de la projection, au sein d’un t
 Cette capacité, étroitement liée au domaine de la logistique opérationnelle, regroupe l’ensemble des dispositions et des actions permettant à une force projetée de s’installer et de vivre dans la durée et, simultanément, d’agir tout en maintenant sa puissance de combat. Liée à la logistique amont en métropole, le soutien des forces en opérations constitue le prolongement dans la durée des capacités de projection et de mobilité et s’applique jusqu’au retrait des forces.
 
 <!-- p. 380 -->
-<!-- entete-page: 380 Équipement des forces Programme n° 146 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 Elle intègre sur le plan capacitaire les domaines du soutien de l’homme, du soutien du matériel, du soutien pétrolier, du soutien au stationnement, ainsi que celui de la continuité des flux. Le soutien santé est traité au sein du système de forces «protection et sauvegarde». L’efficacité et l’interopérabilité logistique ainsi que la nécessité de maîtriser les coûts dépendent en grande partie de la qualité de l’information logistique et des systèmes d’information qui lui sont dédiés. Deux opérations d’armement sont décrites à la sous-action :
 
@@ -13439,7 +13077,6 @@ Les moyens contribuant à cette capacité d’agir en milieu hostile visent à a
 - le sous-marin nucléaire d’attaque BARRACUDA.
 
 <!-- p. 381 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 146 Équipement des forces 381 -->
 
 ### Conduire des opérations spéciales
 
@@ -13468,7 +13105,6 @@ Ensemble des capacités permettant d’assurer la protection des déplacements o
 - la famille de systèmes sol-air futurs FSAF ;
 
 <!-- p. 382 -->
-<!-- entete-page: 382 Équipement des forces Programme n° 146 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 - la rénovation à mi-vie des missiles anti-aériens très courte portée MISTRAL ;
 
@@ -13493,7 +13129,6 @@ L’action concerne la plus grande partie des activités de la DGA ainsi que des
 -faire exécuter, compte tenu des priorités et des besoins définis par le CEMA, les recherches et les études préalables à la conception et à la réalisation des armements futurs ; - contribuer à la cohérence de la capacité globale de l'outil de défense, notamment en participant aux travaux de prospective (lien avec le programme 144 "Environnement et prospective de la politique de défense"), de planification et de programmation, et en fournissant les éléments techniques et industriels ainsi que les éléments financiers et calendaires ou autres s'y rapportant ; - définir les caractéristiques techniques des opérations d'armement à partir des besoins exprimés par les chefs d'état-major et validés par le CEMA ; - conduire la procédure de lancement ; - conduire les opérations d'armement, informer les chefs d'état-major de l'avancement de ces opérations, assurer la cohérence entre opérations d'armement et veiller à la maîtrise des risques et au respect des coûts, délais et performances ; - faire exécuter les expertises techniques, les évaluations et les essais ; - proposer, après concertation avec les chefs d'état-major, la politique d'acquisition du ministère en matière de soutien logistique intégré et faire exécuter les actions industrielles correspondantes au profit des forces armées ; - veiller au maintien et au développement des capacités technologiques et industrielles nécessaires à la défense ; - proposer au ministre de la défense les actions techniques ou industrielles à entreprendre sur le plan international et en assurer l'exécution ; - conduire les négociations relatives aux engagements internationaux en matière de conduite des opérations d'armement ; - veiller à la qualité des produits et des services fournis.
 
 <!-- p. 383 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 146 Équipement des forces 383 -->
 
 ### Présentation des sous-actions Investissements pour les opérations d’armement
 
@@ -13510,7 +13145,6 @@ Ces trois sous-actions portent les crédits afférents aux rémunérations et ch
 Cette action permet d’isoler dans les documents budgétaires les crédits dépensés au profit de nations étrangères ou d’administrations civiles (Sécurité civile, Douanes…). La sous-action concernant les opérations d'investissements civiles a été créée de manière transitoire dans l'attente de la possibilité technique d'ordonnancer ces crédits sans transfert entre programmes LOLF.
 
 <!-- p. 384 -->
-<!-- entete-page: 384 Équipement des forces Programme n° 146 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -13548,7 +13182,6 @@ Les programmes ou opérations d’armement concernés sont :
 <!-- /tableau -->
 
 <!-- p. 385 -->
-<!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 146 Équipement des forces 385 -->
 
 <!-- tableau id=p385-t113 pages=385 -->
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
@@ -13591,7 +13224,6 @@ Les programmes ou opérations d’armement concernés sont :
 <!-- /tableau -->
 
 <!-- p. 386 -->
-<!-- entete-page: 386 Équipement des forces Programme n° 146 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 <!-- tableau id=p386-t113 pages=386 -->
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
@@ -13627,7 +13259,6 @@ Les programmes ou opérations d’armement concernés sont :
 - le Missile d'Interception de Combat et d'Autodéfense MICA, - l’opération Mids (système multifonction de distribution de l'information) sur Mirage 2000-5, - les évolutions du Mirage 2000-D, - le système naval de surveillance des approches maritimes et des espaces sous juridiction nationale SPATIONAV, - la famille de système de défense sol-air futur (FSAF), - la rénovation à mi-vie des missiles anti-aériens très courte portée MISTRAL, - la frégate de défense aérienne HORIZON,
 
 <!-- p. 387 -->
-<!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 146 Équipement des forces 387 -->
 
 - le Principal Anti-Air Missile System PAAMS, - le système de détection au plus tôt d'agression biologique dans l'environnement DETECBIO. Précisions méthodologiques pour les indicateurs 1.1 à 1.5 Sources des données : les indicateurs sont constitués à partir des informations fournies par le contrôle de gestion de la DGA et le secrétariat commun du programme 146 "équipement des forces". Sous-indicateur : Progression dans la réalisation des opérations d’armement principales du système de forces Explications sur la construction de l’indicateur : l’indicateur s’appuie sur les données concernant l’état des commandes et des livraisons prévues et réalisées en cours d’année pour chacune des opérations d'armement choisies, ou le franchissement d’autres jalons significatifs marquant l’avancée des opérations d’armement. Le jalon est une commande, une livraison, un jalon technique ou une étape importante du programme à franchir dans l’année considérée. L’indicateur de progression dans la réalisation est la moyenne non pondérée des progressions de jalons de chaque opération d’armement. Cette progression de jalons est elle-même égale au cumul en % des jalons franchis sur le cumul des jalons prévus, dans l’année considérée. Sous-indicateur : Evolution annuelle moyenne des délais de réalisation des opérations d’armement principales du système de forces Explications sur la construction de l'indicateur : sur la gestion considérée, l'indicateur donne les évolutions cumulées des délais enregistrés pour les opérations d'armement entrant dans le périmètre (exprimées en mois), rapportées au nombre d'opérations d'armement sélectionnées. L'indicateur concerne les opérations au stade de réalisation. Sous-indicateur : Taux moyen de réalisation des performances techniques des opérations d’armement principales du système de forces Explications sur la construction de l'indicateur : cet indicateur traduit l'évolution des performances techniques des opérations d'armement du périmètre considéré. Pour chaque opération, des performances-clés avec une valeur de référence sont définies. La valeur atteinte pour chaque performance-clé est mesurée au cours des essais de qualification. Pour chaque opération, la moyenne des ratios des performances-clés est établie. L'indicateur donne la moyenne de ces valeurs. L'indicateur concerne les opérations au stade de réalisation. Sous-indicateur : Indice de réalisation des besoins en autres équipements participant à la cohérence opérationnelle (PCO) du système de forces Explications sur la construction de l’indicateur : l’indicateur compare le ratio des engagements réalisés au profit des PCO sur les engagements totaux réalisés, d’une part, au ratio des engagements prévus dans les JPE au profit des PCO sur les engagements totaux prévus dans les JPE, d’autre part. Sous-indicateur : taux de réalisation des livraisons valorisées Explications sur la construction de l’indicateur : l’indicateur donne le rapport entre le montant total des livraisons valorisées réalisées et le montant total des livraisons valorisées prévues en construction de PLF. OBJECTIF n° 2 : Concourir à la préservation au niveau national, et/ou européen dans le cadre d’une interdépendance librement consentie, des technologies et savoir-faire industriels garants de l’autonomie nationale
 
@@ -13644,7 +13275,6 @@ Les programmes ou opérations d’armement concernés sont :
 Précisions méthodologiques : Les données ne prennent pas en compte à ce stade les conséquences des décisions prises dans le cadre de la future LPM. Explications sur la construction de l’indicateur : L’indicateur mesure le taux de coopération européenne par le rapport entre la somme des paiements de l’année des opérations en coopération et la somme des paiements de l’année pour l’ensemble des systèmes de forces hors dissuasion. Sources des données : Cet indicateur est constitué à partir des informations fournies par le contrôle de gestion de la DGA et le secrétariat commun du programme 146 "Equipement des forces".
 
 <!-- p. 388 -->
-<!-- entete-page: 388 Équipement des forces Programme n° 146 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 ### OBJECTIF n° 3 : Assurer une efficience maximale de la dépense d’équipement des forces
 
@@ -13676,12 +13306,10 @@ Précisions méthodologiques : Sous-indicateur 3.1.1 : Montants des intérêts m
 <!-- /tableau -->
 
 <!-- p. 389 -->
-<!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 146 Équipement des forces 389 -->
 
 Précisions méthodologiques : Sous-indicateurs 3.2.1 à 3.2.5 : évolution annuelle moyenne des devis à terminaison des équipements pour chacun des 5 systèmes de forces. Les données ne prennent pas en compte à ce stade les conséquences des décisions prises dans le cadre de la future LPM. Explications sur la construction de l'indicateur : Pour chaque système de forces, le sous-indicateur permet d'identifier les variations des devis des opérations d'armement. Il donne le cumul des variations des devis des programmes entrant dans le périmètre (exprimé en pourcentage par rapport à la somme des devis au 31 décembre de la gestion précédente) sur la gestion considérée. L'indicateur concerne les opérations au stade de réalisation. Source des données : cet indicateur est constitué à partir des informations fournies par le contrôle de gestion de la DGA et le secrétariat commun du programme 146 "Equipement des forces".
 
 <!-- p. 390 -->
-<!-- entete-page: 390 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -13761,7 +13389,6 @@ Précisions méthodologiques : Sous-indicateurs 3.2.1 à 3.2.5 : évolution annu
 <!-- /tableau -->
 
 <!-- p. 392 -->
-<!-- entete-page: 392 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p392-t503 pages=392 -->
 - **Titre** : DÉPENSES DE PERSONNEL
@@ -13789,7 +13416,6 @@ Précisions méthodologiques : Sous-indicateurs 3.2.1 à 3.2.5 : évolution annu
 <!-- /tableau -->
 
 <!-- p. 393 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 393 -->
 
 ### ÉVOLUTION DES EMPLOIS
 
@@ -13824,7 +13450,6 @@ Militaires
 Civils 74,4%
 
 <!-- p. 394 -->
-<!-- entete-page: 394 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 Prévisions d'effectifs
 
@@ -13881,7 +13506,6 @@ Le schéma d'emplois, négatif de 506 ETPT, se décompose en : a) économies de 
 - transfert de 5 ETPT vers l’agence nationale des fréquences.
 
 <!-- p. 395 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 395 -->
 
 ### 3 - Pyramide des âges
 
@@ -13930,7 +13554,6 @@ Le personnel civil du programme 146 « Equipement des forces » représente prè
 Le solde des entrées et sorties est négatif de – 275 personnels dont – 199 militaires et – 474 civils.
 
 <!-- p. 396 -->
-<!-- entete-page: 396 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p396-t139 pages=396 -->
 - **Titre** : 4 – 1 Prévisions de sorties en 2009
@@ -13976,7 +13599,6 @@ Le solde des entrées et sorties est négatif de – 275 personnels dont – 199
 (1) Les autres entrées correspondent notamment aux réintégrations à la suite des détachements, des retours de congés de non-activité, des retours de congés non rémunérés et des transferts entre les programmes.
 
 <!-- p. 397 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 397 -->
 
 Le volume très important des « autres entrées » intègre le rattachement à la DGA des 298 gendarmes composants la brigade de gendarmerie de l’armement.
 
@@ -14017,7 +13639,6 @@ Le volume très important des « autres entrées » intègre le rattachement à 
 (2) Les coûts HP correspondent aux catégories 21 et 22HP hors réservistes, non-activité et indemnités liées à l’activité des forces. Pour les officiers et volontaires, les coûts sont plus élevés que ceux ressortant du programme 178 « Préparation et emploi des forces » du fait du poids prépondérant des personnels militaires de l’armement gérés par la DGA (ingénieurs de l’armement, ingénieurs d'études et de techniques d'armement, officiers du corps technique et administratif de l'armement et volontaires de haut niveau). Pour les sous-officiers et les militaires du rang, gérés par les BOP d’armée, les coûts de ces personnels sont ceux du programme 178 « Préparation et emploi des forces ». AUTRES EFFETS DE STRUCTURES 6 - Glissement – Vieillesse – Technicité –  GVT prévisionnel 2009 Au niveau ministériel, le GVT positif est évalué à + 170 M€ et le GVT négatif (effet de noria, évalué sur la prévision de sorties définitives avec l’hypothèse d’un remplacement intégral) à – 272 M€.
 
 <!-- p. 398 -->
-<!-- entete-page: 398 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 La ventilation par programme a été réalisée au prorata de la masse salariale de chaque catégorie de personnels (civils et militaires) ; pour le programme 146, « Equipement des forces », l’impact du GVT est évalué respectivement à + 8,95 M€ pour le GVT positif et à - 10,64 M€ pour le GVT négatif.
 
@@ -14076,7 +13697,6 @@ Le PLF 2009 a été construit avec l’hypothèse d’une valeur du point foncti
 <!-- /tableau -->
 
 <!-- p. 399 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 399 -->
 
 Un effort particulier en matière de reconnaissance professionnelle du personnel civil est engagé depuis la loi de finances initiale pour 2003. Le projet de loi de finances pour 2009 s'inscrit dans la continuité de cet effort avec la mise en place de mesures de requalification de la filière administrative (requalification d'adjoints administratifs en secrétaires administratifs et de secrétaires administratifs en attachés). Le personnel militaire bénéficie de mesures statutaires générales avec la mise en œuvre d'un nouvel échelonnement indiciaire. Cette mesure se conjugue avec l'entrée en vigueur au 1er janvier 2009 des nouveaux statuts particuliers. Les grilles indiciaires associées vont alors être progressivement mises en œuvre pour l'ensemble des catégories de militaires à compter de 2009 (pour un montant de 65,5 M€ au niveau ministériel en 2009), dans le cadre d'un plan triennal. Parallèlement, le contingent de postes en hors échelle B pour les colonels est augmenté. 2.2 - Mesures indemnitaires
 
@@ -14106,7 +13726,6 @@ Outre les besoins inhérents à la mobilité "ordinaire", ces mesures nouvelles 
 - l'allocation d'aide à la mobilité du conjoint par extension au personnel militaire du dispositif ouvert au personnel civil en application du décret n°2008-647 du 30 juin 2008 instituant une allocation d'aide à la mobilité du conjoint et une indemnité temporaire de mobilité en faveur de certains agents du ministère de la défense.
 
 <!-- p. 400 -->
-<!-- entete-page: 400 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 3.2- Crédits destinés à inciter à une seconde carrière professionnelle, au-delà des dispositifs d'intégration dans les fonctions publiques qui ne nécessitent pas d'outils d'incitation financière :
 
@@ -14133,7 +13752,6 @@ Taux applicables en 2009 :
 - contribution employeur personnel militaire : 108,82 % - contribution employeur personnel civil : 60,44 % - contribution allocation temporaire d’invalidité : 0,32 % - contribution employeur ouvriers d’Etat : 27,00 % La subvention d'équilibre au fonds spécial des pensions des ouvriers des établissements industriels de l'Etat (FSPOEIE), précédemment inscrite au programme 212 "soutien de la politique de défense" – action 6 "accompagnement de la politique des ressources humaines" - sous action 2 "autres politiques de ressources humaines" est transférée au programme 146 "Equipements des forces" action 11 "préparation et conduite des opérations d'armement" – sous action 89 "Soutien DGA". En effet, si les effectifs d'ouvriers de l'Etat du programme 146 (3 934) représentent en 2009 15% des ouvriers d'Etat "actifs" au ministère, les ouvriers d'Etat du ministère de la défense aujourd'hui pensionnés et relevant du FSPOEIE sont très majoritairement d'anciens agents des services de la délégation générale pour l'armement. Dans ces conditions, conformément aux principes de la loi organique relative aux lois de finances de 2001, il est apparu logique que les crédits de la subvention d'équilibre au FSPOEIE soient supportés non plus par le programme 212 mais par le programme 146. Il est ainsi établi une cohérence entre le programme support de la subvention au FSPOEIE, dont la finalité est d’assurer le financement de la retraite des ouvriers de l’Etat, et l'origine de ses affiliés, anciens ouvriers d'Etat de la DGA. La subvention d'équilibre au fonds spécial des pensions des ouvriers des établissements industriels de l'Etat (FSPOEIE) s’élève à 962,15 M€. Par ailleurs, le montant de la cotisation employeur au Fonds national d’aide au logement (FNAL) est de 2,29 M€.
 
 <!-- p. 401 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 401 -->
 
 ### 2 - Les prestations sociales (catégorie 23)
 
@@ -14185,7 +13803,6 @@ Il s’agit de dépenses, qui n’étant pas directement liées aux effectifs en
 <!-- /tableau -->
 
 <!-- p. 402 -->
-<!-- entete-page: 402 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ### GRANDS PROJETS TRANSVERSAUX ET CRÉDITS CONTRACTUALISÉS
 
@@ -14207,7 +13824,6 @@ Au PLF 2007, il a été prévu de passer un contrat de partenariat portant sur l
 Outre la responsabilité des prestations de maintenance, l'opérateur assure le financement des investissements nécessaires à la bonne exécution des prestations qui lui incombent (flotte d'hélicoptères, outillages et stocks de pièces de rechange pour le soutien des hélicoptères…). Il garantit au titre de ses engagements contractuels la disponibilité du nombre d'hélicoptères répondant aux besoins de l'école, variables dans l'année selon le cycle de formation de l'école. Cette flotte sera composée d’hélicoptères EC120, aptes à pratiquer tous les types de vol imposés par le cursus de formation et répondant à la norme OACI.
 
 <!-- p. 403 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 403 -->
 
 ### COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
@@ -14250,7 +13866,6 @@ Les engagements antérieurs à 2006 réalisés au CEA ne sont pas comptabilisés
 <!-- /tableau -->
 
 <!-- p. 404 -->
-<!-- entete-page: 404 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p404-t173 pages=404 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -14273,7 +13888,6 @@ Les engagements antérieurs à 2006 réalisés au CEA ne sont pas comptabilisés
 <!-- /tableau -->
 
 <!-- p. 405 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 405 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -14331,7 +13945,6 @@ Les engagements antérieurs à 2006 réalisés au CEA ne sont pas comptabilisés
 Les engagements antérieurs à 2006 réalisés au CEA ne sont pas comptabilisés dans les outils comptables dont la restitution figure dans le 1er tableau ci-dessus. En revanche, les échéanciers de paiements présentés dans le 2nd tableau comprennent l’intégralité des besoins de paiements associés y compris le reste à payer du CEA. Depuis 2007, la modification de la procédure de versement des crédits au CEA permet d’amorcer une régularisation progressive de cette situation.
 
 <!-- p. 406 -->
-<!-- entete-page: 406 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p406-t132 pages=406 -->
 | Engagements | Engagements 2008 |  |  |  |  | Total |
@@ -14371,7 +13984,6 @@ Sous-marins à propulsion nucléaire de 138 mètres de long et 14120 tonnes de d
 - immersion maximale importante. 3.2 - Aspects industriels et commerciaux - Le maître d'œuvre industriel est DCNS.
 
 <!-- p. 407 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 407 -->
 
 - Les entreprises représentant au moins 5% de la valeur du programme sont les suivantes :
 
@@ -14431,7 +14043,6 @@ Sous-marins à propulsion nucléaire de 138 mètres de long et 14120 tonnes de d
 <!-- /tableau -->
 
 <!-- p. 408 -->
-<!-- entete-page: 408 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p408-t157 pages=408 -->
 - **Titre** : * Engagements – paiements effectués au 31/12/2007
@@ -14482,7 +14093,6 @@ Les engagements antérieurs à 2006 réalisés au CEA ne sont pas comptabilisés
 I - BESOINS OPERATIONNELS 1.1 - Nature Assurer le renouvellement des MSBS.
 
 <!-- p. 409 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 409 -->
 
 La sous-action "dissuasion - M51" correspond :
 
@@ -14513,7 +14123,6 @@ Maître d'œuvre industriel : EADS Space Transportation (EADS-ST). Propulsion : 
 <!-- /tableau -->
 
 <!-- p. 410 -->
-<!-- entete-page: 410 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 Opération Événements Dates Référence
 
@@ -14578,7 +14187,6 @@ Total 777 642 060
 Les engagements antérieurs à 2006 réalisés au CEA ne sont pas comptabilisés dans les outils comptables dont la restitution figure dans le 1er tableau ci-dessus. En revanche, les échéanciers de paiements présentés dans le 2nd tableau comprennent l’intégralité des besoins de paiements associés y compris le reste à payer du CEA. Depuis 2007, la modification de la procédure de versement des crédits au CEA permet d’amorcer une régularisation progressive de cette situation.
 
 <!-- p. 411 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 411 -->
 
 <!-- tableau id=p411-t113 pages=411 -->
 | Engagements | 2008 | Total |
@@ -14639,7 +14247,6 @@ Le programme « Adaptation M51 » comprend :
 - l'adaptation au M51 du centre d'entraînement des forces sous-marines.
 
 <!-- p. 412 -->
-<!-- entete-page: 412 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 L'adaptation des infrastructures de l'Ile Longue au missile M51 n'est plus incluse dans ce programme depuis 2003. III - DESCRIPTION TECHNIQUE 3.1 - Performances Les sous-marins doivent être adaptés au missile M51, vecteur d’une plus grande taille et plus lourd que le missile M45.
 
@@ -14690,7 +14297,6 @@ L'adaptation des infrastructures de l'Ile Longue au missile M51 n'est plus inclu
 <!-- /tableau -->
 
 <!-- p. 413 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 413 -->
 
 <!-- tableau id=p413-t154 pages=413 -->
 - **Titre** : * Engagements – paiements effectués au 31/12/2007
@@ -14738,7 +14344,6 @@ Le périmètre du programme M2000N-K3 comprend :
 - le développement du standard avion incluant l’intégration de l’ASMPA ;
 
 <!-- p. 414 -->
-<!-- entete-page: 414 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 - l’industrialisation et la mise en série des modifications des avions et des équipements ;
 
@@ -14791,7 +14396,6 @@ Le marché principal est passé en co-traitance à Dassault Aviation, MBDA-F et 
 <!-- /tableau -->
 
 <!-- p. 415 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 415 -->
 
 <!-- tableau id=p415-t117 pages=415 -->
 | Paiements associés | 2008 | 2009 | 2010 | 2011 | Après 2011 | Total |
@@ -14836,7 +14440,6 @@ I - BESOINS OPERATIONNELS 1.1 – Nature Le système ASMPA remplacera, à partir
 <!-- /tableau -->
 
 <!-- p. 416 -->
-<!-- entete-page: 416 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ### II - CONTENU PHYSIQUE
 
@@ -14878,7 +14481,6 @@ Maître d'œuvre industriel : MBDA France ; Principaux sous-traitants et coopér
 <!-- /tableau -->
 
 <!-- p. 417 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 417 -->
 
 5.2 – Utilisation des crédits (en M€)
 
@@ -14930,7 +14532,6 @@ Les engagements antérieurs à 2006 réalisés au CEA ne sont pas comptabilisés
 <!-- /tableau -->
 
 <!-- p. 418 -->
-<!-- entete-page: 418 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ### SOUS-ACTION n° 18 : Assurer la crédibilité technique de la dissuasion Simulation
 
@@ -14975,7 +14576,6 @@ Les travaux sont principalement mis en œuvre par la Direction des applications 
 <!-- /tableau -->
 
 <!-- p. 419 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 419 -->
 
 <!-- tableau id=p419-t117 pages=419 -->
 | Paiements associés | 2008 | 2009 | 2010 | 2011 | Après 2011 | Total |
@@ -15029,7 +14629,6 @@ La sous-action finance notamment :
 - l’entretien et l’adaptation des moyens d’essai à terre de la propulsion nucléaire navale.
 
 <!-- p. 420 -->
-<!-- entete-page: 420 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 #### III - DESCRIPTION TECHNIQUE
 
@@ -15079,7 +14678,6 @@ Aspects industriels et commerciaux Pour les infrastructures dédiées à la comp
 <!-- /tableau -->
 
 <!-- p. 421 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 421 -->
 
 <!-- tableau id=p421-t113 pages=421 -->
 | Paiements associés | 2008 | 2009 | 2010 | 2011 | Après 2011 | Total |
@@ -15128,7 +14726,6 @@ Les engagements antérieurs à 2006 réalisés au CEA ne sont pas comptabilisés
 <!-- /tableau -->
 
 <!-- p. 422 -->
-<!-- entete-page: 422 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 #### II - CONTENU PHYSIQUE
 
@@ -15185,7 +14782,6 @@ La sous-action finance :
 <!-- /tableau -->
 
 <!-- p. 423 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 423 -->
 
 5.2 - Utilisation des crédits (en M€)
 
@@ -15228,7 +14824,6 @@ Les engagements antérieurs à 2006 réalisés au CEA ne sont pas comptabilisés
 <!-- /tableau -->
 
 <!-- p. 424 -->
-<!-- entete-page: 424 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ### SOUS-ACTION n° 23 : Assurer la crédibilité technique de la posture - toutes opérations
 
@@ -15266,7 +14861,6 @@ La sous-action recouvre :
 - la réalisation d’expertise en matière de techniques ou de systèmes proliférants et participation aux travaux des organisations internationales. III - DESCRIPTION TECHNIQUE 3.1 Performances Réseaux de transmissions nucléaires maillés et durcis aux agressions mécaniques et électromagnétiques (IEMN) comportant des réseaux de transport et des réseaux d’élongation 3.2 Aspects industriels et commerciaux - Évolutions Ramses III : maître d'œuvre: Thales ; coopérants : EADS, Ineo Defense - Ramses IV : maître d’œuvre : Thales Communications - Syderec : maître d’œuvre : Thales Communications - Transoum : consultation en cours. IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
 
 <!-- p. 425 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 425 -->
 
 <!-- tableau id=p425-t113 pages=425 -->
 | Opération | Événements | Dates | Référence initiale |
@@ -15325,7 +14919,6 @@ La sous-action recouvre :
 Les engagements antérieurs à 2006 réalisés au CEA ne sont pas comptabilisés dans les outils comptables dont la restitution figure dans le 1er tableau ci-dessus. En revanche, les échéanciers de paiements présentés dans le 2nd tableau comprennent l’intégralité des besoins de paiements associés y compris le reste à payer du CEA. Depuis 2007, la modification de la procédure de versement des crédits au CEA permet d’amorcer une régularisation progressive de cette situation.
 
 <!-- p. 426 -->
-<!-- entete-page: 426 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p426-t125 pages=426 -->
 - **Titre** : Engagements 2008 Total
@@ -15388,7 +14981,6 @@ Les engagements antérieurs à 2006 réalisés au CEA ne sont pas comptabilisés
 <!-- /tableau -->
 
 <!-- p. 427 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 427 -->
 
 Une enveloppe de 250 M€ d’autorisations d’engagement est ouverte permettant, si nécessaire, d’engager des opérations ayant vocation à s’exécuter sur les CAS «Gestion et valorisation des ressources tirées de l'utilisation du spectre hertzien ». Le besoin de paiement de l’action CMI s’élève pour l’année 2009 à 1 482,8 M€. Ce besoin sera couvert par les ressources budgétaires pour les opérations qui resteront imputées sur le programme 146, ainsi que par les ressources ouvertes sur le CAS "Gestion et valorisation des ressources tirées de l'utilisation du spectre hertzien", pour les opérations qui seront enregistrées par transport d’opérations comptables ou par transfert de marchés. Les opérations éligibles au CAS "Gestion et valorisation des ressources tirées de l'utilisation du spectre hertzien" relevant de cette action se rattachent aux catégories suivantes : - Systèmes de radiocommunication et systèmes de renseignement d’origine électromagnétique, - Réseaux de transit et desserte et autres systèmes de télécommunications dont systèmes de télécommunication par satellite, - Systèmes de radar de surveillance et d’alerte. L’imputation effective au CAS "Gestion et valorisation des ressources tirées de l'utilisation du spectre hertzien" en 2009 des engagements et paiements relevant de ces opérations s’effectuera au cours de l’année 2009 en fonction des recettes perçues.
 
@@ -15420,7 +15012,6 @@ Une enveloppe de 250 M€ d’autorisations d’engagement est ouverte permettan
 <!-- /tableau -->
 
 <!-- p. 428 -->
-<!-- entete-page: 428 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ### SOUS-ACTION n° 24 : Commander et conduire - Système de commandement et de conduite des opérations aériennes (SCCOA)
 
@@ -15444,7 +15035,6 @@ I - BESOINS OPERATIONNELS 1.1 – Nature Le SCCOA est destiné à doter l'armée
 SCCOA 3 : * Conception du système d'ensemble et de coordination des opérations du programme ; * Etudes de définition préparant l'étape SCCOA 4 ; * Acquisition des moyens de contrôle d'aérodromes (CLA 2000) ; * Rénovation des moyens de simulation et de formation (CASPOA-CICDA) test et validation ; * Acquisition d'un centre ACCS ; * Modernisation et fédération des systèmes d'informations de la base aérienne ; * Evolutions du système STRIDA nécessaires au passage à 4 centres de détection et de contrôle (CDC) ; * Acquisition du système radio sol air futur (SRSA) ; * Développement de la version V3 du SLPRM ; * Acquisition de radars d'aide à l'atterrissage (PAR). * Centres de coordination de niveau haut (CNHM) ; * Centres de coordination de niveau bas ; * Centres de la chaîne de commandement. SCCOA 4 (en préparation) : * Rénovation de la couverture radar en métropole ; * Acquisition d’un radar de défense aérienne pour améliorer la couverture en Guyane ; * Pérennisation du radar GRAVES ;
 
 <!-- p. 429 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 429 -->
 
 * Resserrement du dispositif des centres de commandement et de contrôle, vers une structure « tout-ACCS » ; * Mise à niveau de la composante mobile ; * Prise en compte des grandes évolutions touchant les télécoms et les systèmes d’information. III - DESCRIPTION TECHNIQUE 3.1 - Performances Ensemble d'opérations apportant, en plus de la pérennisation des capacités, des innovations et des améliorations des performances permettant de s'adapter aux contraintes nouvelles liées aux évolutions de l'environnement aéronautique.
 
@@ -15489,7 +15079,6 @@ Concernant le programme MARTHA, il reste à mener les actions pour réceptionner
 <!-- /tableau -->
 
 <!-- p. 430 -->
-<!-- entete-page: 430 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p430-t154 pages=430 -->
 - **Titre** : * Engagements – paiements effectués au 31/12/2007
@@ -15544,7 +15133,6 @@ Concernant le programme MARTHA, il reste à mener les actions pour réceptionner
 I - BESOINS OPERATIONNELS 1.1 - Nature Le rôle de l’OE SIC Terre est de rassembler les différents programmes et opérations des SIOC de l'armée de terre, notamment dans les domaines de l’interopérabilité (opérationnelle, procédurale et technique) et de la sécurité des systèmes d’information (SSI) et d’assurer leur cohérence et coordination, dans des délais et des coûts maîtrisés.
 
 <!-- p. 431 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 431 -->
 
 Outre l’OE SIC Terre, les principaux programmes financés au titre de la sous action, sont les suivants :
 
@@ -15575,7 +15163,6 @@ La livraison des applications mutualisées (cartographie, éditeur graphique, s�
 <!-- /tableau -->
 
 <!-- p. 432 -->
-<!-- entete-page: 432 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p432-t350 pages=432 -->
 - **Titre** : 3.2 - Aspects industriels et commerciaux
@@ -15622,7 +15209,6 @@ La livraison des applications mutualisées (cartographie, éditeur graphique, s�
 <!-- /tableau -->
 
 <!-- p. 433 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 433 -->
 
 <!-- tableau id=p433-t302 pages=433 -->
 - **Titre** : V – ASPECTS FINANCIERS 5.1 – Autorisations d’engagement et crédits de paiement année 2009(en €)
@@ -15691,7 +15277,6 @@ La livraison des applications mutualisées (cartographie, éditeur graphique, s�
 <!-- /tableau -->
 
 <!-- p. 434 -->
-<!-- entete-page: 434 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p434-t443 pages=434 -->
 - **Titre** : 5.2.2 – Au titre de l’exercice 2009
@@ -15716,7 +15301,6 @@ La livraison des applications mutualisées (cartographie, éditeur graphique, s�
 <!-- /tableau -->
 
 <!-- p. 435 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 435 -->
 
 ### SOUS-ACTION n° 26 : Commander et conduire - Système d’information du 21ème siècle (SIC 21)
 
@@ -15745,7 +15329,6 @@ Les prestations et fournitures suivantes sont assurées :
 Opération Événements Dates Référence initiale
 
 <!-- p. 436 -->
-<!-- entete-page: 436 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p436-t114 pages=436 -->
 | SIC 21 | Notification du marché de la réalisation | janvier 2004 | janvier 2004 |
@@ -15803,7 +15386,6 @@ Opération Événements Dates Référence initiale
 <!-- /tableau -->
 
 <!-- p. 437 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 437 -->
 
 <!-- tableau id=p437-t148 pages=437 -->
 - **Titre** : 5.2.2 – Au titre de l’exercice 2009
@@ -15833,7 +15415,6 @@ I - BESOINS OPERATIONNELS 1.1 - Nature Approvisionner des données numériques d
 Le dispositif DNG3D collecte des sources et génère en masse des données « couches de fond » (filière « GeoBase Defense ») et des données plus élaborées (filière « TopoBase Defense »). Il est à même de générer de façon urgente des données au profit des forces (segment « Kheper » et atelier APM3D). III - DESCRIPTION TECHNIQUE 3.1 – Performances Le programme doit permettre de répondre : à l'accroissement du volume de données numériques de cartographie nécessaires pour les fonctions de soutien (préparation de mission, conduite et suivi d'opération), à la forte obsolescence des données préexistantes au niveau de la Défense, à l’amélioration de la réactivité en matière de disponibilité de données géographiques, à l’introduction de nouvelles technologies d’exploitation des données géographiques au coeur des fonctions opérationnelles (aide à la navigation, guidage terminal des armes de précision) qui induit le besoin de nouveaux types de données et renforce les exigences de précision, au besoin d’autonomie minimale en matière de géographie, aux engagements pris par l’EMA dans le cadre de l’accord MGCP (Multinational Geospatial Coproduction Program) portant sur l’échange de données de géographie avec 28 pays.
 
 <!-- p. 438 -->
-<!-- entete-page: 438 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 #### 3.2 - Aspects industriels et commerciaux
 
@@ -15873,7 +15454,6 @@ La réalisation V1, aujourd’hui terminée, reposait sur des contrats avec SPOT
 5.2 - Utilisation des crédits (en M€)
 
 <!-- p. 439 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 439 -->
 
 <!-- tableau id=p439-t151 pages=439 -->
 - **Titre** : 5.2.1 – Au titre des exercices antérieurs à 2009
@@ -15908,7 +15488,6 @@ La réalisation V1, aujourd’hui terminée, reposait sur des contrats avec SPOT
 I - BESOINS OPERATIONNELS 1.1 - Nature Cette sous-action comprend les systèmes dédiés aux actions de commandement et de conduite des opérations pour les matériels navals, terrestres et aériens ainsi que les outils de simulation ou d’entraînement liés à ces systèmes.
 
 <!-- p. 440 -->
-<!-- entete-page: 440 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 1.2 – Cible II - CONTENU PHYSIQUE Les principaux programmes ou opérations d’armement financés au titre de la sous-action sont le système d’information et de commandement de pôle stratégique de Paris (SIC PSP), la numérisation ALAT, SENIN (moyen cartographique embarqué), la chaîne géographique projetable (CGP), les moyens techniques de lutte informatique défensive (MTILD), la simulation du combat Interarmes pour la planification interactive des opérations SCIPIO), l’opération d’ensemble SIC opératif, le système de préparation et de restitution de mission (SPRM) ainsi que l’opération CENTAURE. Ces différentes opérations sont en cours de rapprochement, avec la création à venir du système d’information des armées (SIA), qui en sera le successeur. III - DESCRIPTION TECHNIQUE 3.1 – Performances L’Opération d’Ensemble SIC PSP a pour objet d'améliorer le cycle décisionnel en donnant aux organismes parisiens participant à la fonction de commandement de niveau stratégique les moyens d’échanger et de partager l’information de manière fluide, en toute sécurité. Ceci concernait initialement la direction du renseignement militaire (DRM) et l’état-major des armées (EMA), dont le centre de planification et de conduite des opérations (CPCO). Ce concept s’est récemment étendu à d’autres organismes participant au commandement stratégique. L’opération a également pour objectif de doter le PSP d'une capacité de mise sur pied d'un centre de conduite de niveau stratégique pour des opérations de l’Union Européenne (« operational headquarters » OHQ). La chaîne géographique projetable est un système de production de données géographique de théâtre. Il permettra de compléter et de mettre à jour les produits géographiques en fonction des évolutions survenant pendant le temps des opérations et des observations réalisées in-situ, de réaliser les cartes et dossiers thématiques nécessaires à l’état major de théâtre et de reproduire et distribuer les produits géographiques (cartes papiers, produits numériques) à l'ensemble des forces déployées (y compris alliés lorsque la France est nation cadre).
 
@@ -15937,7 +15516,6 @@ Les industriels titulaires des contrats liés à ces opérations assurent la ma�
 ### V – ASPECTS FINANCIERS
 
 <!-- p. 441 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 441 -->
 
 <!-- tableau id=p441-t139 pages=441 -->
 - **Titre** : 5.1 – Autorisations d’engagement et crédits de paiement année 2009(en €)
@@ -15999,7 +15577,6 @@ Les industriels titulaires des contrats liés à ces opérations assurent la ma�
 <!-- /tableau -->
 
 <!-- p. 442 -->
-<!-- entete-page: 442 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p442-t117 pages=442 -->
 | Paiements associés | 2009 | 2010 | 2011 | Après 2011 | Total |
@@ -16032,7 +15609,6 @@ I - BESOINS OPERATIONNELS 1.1 - Nature SOCRATE (Système Opérationnel Constitu�
 La maîtrise d’œuvre industrielle est confiée à THALES Communications. La composante optique du sous-système de transmission est sous-traitée à 9Cegetel et France Telecom.
 
 <!-- p. 443 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 443 -->
 
 <!-- tableau id=p443-t178 pages=443 -->
 - **Titre** : IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
@@ -16089,7 +15665,6 @@ La maîtrise d’œuvre industrielle est confiée à THALES Communications. La c
 <!-- /tableau -->
 
 <!-- p. 444 -->
-<!-- entete-page: 444 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p444-t206 pages=444 -->
 - **Titre** : .2.2 – Au titre de l’exercice 2009
@@ -16110,7 +15685,6 @@ La maîtrise d’œuvre industrielle est confiée à THALES Communications. La c
 Sigle ou acronyme : SYR III Nom du PRG : SYRACUSE III I - BESOINS OPERATIONNELS 1.1 - Nature La sous-action regroupe deux opérations menées dans le domaine des télécommunications militaires par satellite : le programme SYRACUSE III et le projet COMCEPT/ATHENA. Le programme SYRACUSE III correspond à un système de radiocommunications satellitaires, visant à satisfaire les besoins opérationnels des armées liés aux scénarios d'emploi, à contribuer à doter la France de moyens pour assumer le rôle de nation-cadre au niveau opératif lors d'une coalition multinationale, à accroître la résistance des télécommunications des liaisons satellitaires à la guerre électronique et à mettre à disposition des armées un grand nombre de stations sol (Opération en réseaux, numérisation du champ de bataille,...). Le projet COMCEPT/ATHENA englobe les études COMCEPT ainsi que l’opération ATHENA menée en coopération avec l’Italie et la Belgique : COMCEPT : étude fédératrice visant à rationaliser et homogénéiser l’emploi des différentes technologies réseaux employées par les systèmes de communications militaires par satellite. Elle vise également à doter les armées de stations de communication par satellite pour les zones d’intervention hors couverture SYRACUSE/ATHENA. ATHENA : système de télécommunications par satellite en bande Ka qui vise à fournir des communications haut-débit faiblement protégées à des utilisateurs militaires ou d’autres agences gouvernementales. 1.2 – Cible
 
 <!-- p. 445 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 445 -->
 
 <!-- tableau id=p445-t113 pages=445 -->
 | Matériels | Initiale | Actuelle | Raisons de la modification |
@@ -16142,7 +15716,6 @@ Le système SYRACUSE III est constitué :
 SYRACUSE III : Segment spatial : maîtrise d'œuvre industrielle par Thales Alenia Space France (anciennement Alcatel Espace) / sous-traitant : Thales Communications France
 
 <!-- p. 446 -->
-<!-- entete-page: 446 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 Segment sol : maîtrise d'œuvre industrielle par Thales Communications France / Sous-traitants. Ce programme est dimensionnant pour l'industrie spatiale française et européenne (Thales Alenia Space et Eads Astrium) et pour l’industrie des télécommunications militaires (Thales Communications France). Il génère une activité vitale pour l'emploi de PME comme SODIELEC-DATENO (Dinard-35) et IN-SNEC (Bretteville l'Orgueilleuse-14) et AMP-C3C (Les Ulis-91). Les satellites Syracuse 3A et 3B permettent à la France de continuer à remplir un rôle majeur au profit de l'OTAN en tant que fournisseur de capacités de télécommunications par satellite. Dans ce cadre et pour honorer des accords bilatéraux, les programmes nationaux Syracuse II et Syracuse III ont été complétés par des coopérations avec le Royaume-Uni, la Belgique, l'Espagne et l'Allemagne (location de capacités, extension de couverture ou secours mutuel en cas d'indisponibilité d'un satellite). COMCEPT/ATHENA : Ce projet est dimensionnant pour l'industrie spatiale française et européenne quant à l’utilisation des technologies adaptées à la bande Ka militaire. Le mode d’acquisition et de gestion des transmissions par satellite fera l’objet d’un appel d’offre en vue d’un partenariat public-privé. IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier SYRACUSE III :
 
@@ -16169,7 +15742,6 @@ Segment sol : maîtrise d'œuvre industrielle par Thales Communications France /
 4.2 - Échéancier commandes-Livraisons
 
 <!-- p. 447 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 447 -->
 
 <!-- tableau id=p447-t113 pages=447 -->
 | Opération | Années | Avant 2003 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | Après 2009 | Cible totale |
@@ -16234,7 +15806,6 @@ Segment sol : maîtrise d'œuvre industrielle par Thales Communications France /
 <!-- /tableau -->
 
 <!-- p. 448 -->
-<!-- entete-page: 448 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p448-t117 pages=448 -->
 | Paiements associés | 2009 | 2010 | 2011 | Après 2011 | Total |
@@ -16264,7 +15835,6 @@ I - BESOINS OPERATIONNELS 1.1 - Nature Le programme MELCHIOR vise à doter les f
 Le programme MELCHIOR est un programme d’armement livrant aux armées un système complet constitué de réseaux radio HF tactiques, composés de stations véhicule et portables, raccordables aux composantes fixes des forces françaises et aux réseaux externes (OTAN et alliées) pouvant être organisés hiérarchiquement, et fonctionner indépendamment les uns des autres. III - DESCRIPTION TECHNIQUE 3.1 – Performances L’objectif est d’optimiser l’emploi de la gamme HF en assurant :
 
 <!-- p. 449 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 449 -->
 
 - la fourniture des stations HF de différentes puissances (400 W, 125 W et 20 W) à partir d'un émetteur récepteur commun dérivé du programme CARTHAGE permettant des communications jusqu’à 5000 km, - la fourniture d’un système de messagerie sécurisé exploitant ces stations, - la migration des équipements du système CARTHAGE vers MELCHIOR, - l’interopérabilité HF en national et avec les alliés (OTAN), - l’utilisation de calculateurs supportant les logiciels de préparation des réseaux d’exploitations des radios HF, de messagerie et de gestion des médias, - la constitution des stations tactiques à dos d’homme, sur véhicules des armées (de la P4 armée commando spécial au VAB PC régimentaire et caissons d’infrastructure), - un débit sur voie HF multiplié par 4 par rapport à CARTHAGE, - la transmissions de fichiers (comptes-rendus, photos,…), - le routage dynamique, - une bonne prise en compte des aspects tactiques.
 
@@ -16301,7 +15871,6 @@ Le programme MELCHIOR est un programme d’armement livrant aux armées un syst�
 5.2 - Utilisation des crédits (en M€)
 
 <!-- p. 450 -->
-<!-- entete-page: 450 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p450-t149 pages=450 -->
 - **Titre** : 5.2.1 – Au titre des exercices antérieurs à 2009
@@ -16345,7 +15914,6 @@ Gros écart entre SG n°1 et 2010 : 19,95 M€
 I - BESOINS OPERATIONNELS 1.1 – Nature Le PR4G VS4-IP doit répondre à l'accroissement des besoins des systèmes d’armes et SIC en terme de performances, de nouveaux services de transmission de données et en nombre d'équipements. Il s'insère dans le système PR4G, avec lequel il est interopérable et interchangeable en version véhicule. Il en reprend l'ensemble des fonctionnalités des versions précédentes et utilise les mêmes périphériques.
 
 <!-- p. 451 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 451 -->
 
 Le système PR4G VS4-IP constitue avec le système Melchior, le moyen de communication privilégié de la majeure partie des systèmes de commandement et des systèmes d’armes présents sur le champ de bataille à l’échelon tactique, ainsi que naturellement des troupes au sol. 1.2 – Cible
 
@@ -16388,7 +15956,6 @@ Le programme PR4G VS4-IP est un programme d’armement livrant aux armées un sy
 ### V – ASPECTS FINANCIERS
 
 <!-- p. 452 -->
-<!-- entete-page: 452 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p452-t139 pages=452 -->
 - **Titre** : 5.1 - Autorisations d'engagement et crédits de paiement année 2009 (en €)
@@ -16443,7 +16010,6 @@ Le programme PR4G VS4-IP est un programme d’armement livrant aux armées un sy
 <!-- /tableau -->
 
 <!-- p. 453 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 453 -->
 
 ### SOUS-ACTION n° 35 : Communiquer - Autres opérations
 
@@ -16490,7 +16056,6 @@ RIFAN par l’intermédiaire des moyens satellites et radio HF existants à bord
 l'opération TELCOMARSAT a pour but de donner à la marine des moyens de communication par satellites civils, complémentaires de ceux proposés par le système militaire SYRACUSE, pour raccorder les bâtiments à des applications opérationnelles ou générales. L’opération comprend les études d’installation, la fourniture et l’intégration des équipements nécessaires aux communications par satellites civils pour les unités (bâtiments et sites à terre) et MCO initial associé ;
 
 <!-- p. 454 -->
-<!-- entete-page: 454 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 le réseau ASTRIDE apporte des moyens de communications complémentaires aux unités de niveau 4 (régiments et détachements de liaison), leur permettant d'accéder aux services offerts par le réseau tactique de zone RITA2G. Ce besoin découle de l'évolution des missions des PC sur le champ de bataille induisant un besoin accru en débit et portée des systèmes de transmission. ASTRIDE contribue à la certification HRF de l'OTAN.
 
@@ -16555,7 +16120,6 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 Opération Événements Dates Référence initiale
 
 <!-- p. 455 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 455 -->
 
 <!-- tableau id=p455-t113 pages=455 -->
 | Opération | Événements | Dates | Référence initiale |
@@ -16604,7 +16168,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 456 -->
-<!-- entete-page: 456 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 5.2 - Utilisation des crédits (en M€)
 
@@ -16672,7 +16235,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 457 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 457 -->
 
 <!-- tableau id=p457-t351 pages=457 -->
 - **Titre** : 5.2.2 – Au titre de l’exercice 2009
@@ -16707,7 +16269,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 458 -->
-<!-- entete-page: 458 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ### SOUS-ACTION n° 38 : Renseigner, surveiller, acquérir et reconnaître - HELIOS II
 
@@ -16736,7 +16297,6 @@ Le programme Hélios II comprend :
 Organisation industrielle satellite : Maîtrise d'ouvrage : CNES Maîtrise d'oeuvre du satellite, de la plate-forme et de l'instrument CL (champ large) : Astrium Maîtrise d'oeuvre de l'instrument HR: Alcatel Alénia Space. Sous-contractants : a) nationaux principaux :Reosc, Saft, Sagem, Sep, Sextant Avionique, Sodern, Sofradir b) espagnols pour les équipements de bord : Casa, Alcatel Espacio, Crisa c) suédois : Saab pour le calculateur de bord d) belge : Etca pour les équipements de distribution électrique e) italiens : Alenia, Laben Organisation industrielle composante sol : Maîtrise d'oeuvre : Astrium IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
 
 <!-- p. 459 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 459 -->
 
 <!-- tableau id=p459-t126 pages=459 -->
 | Opération | Événements | Dates | Référence initiale |
@@ -16797,7 +16357,6 @@ Organisation industrielle satellite : Maîtrise d'ouvrage : CNES Maîtrise d'oeu
 <!-- /tableau -->
 
 <!-- p. 460 -->
-<!-- entete-page: 460 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ##### 5.2.2 – Au titre de l’exercice 2009
 
@@ -16834,7 +16393,6 @@ UAV MALE : drones Moyenne Altitude Longue Endurance ; MUSIS : MULtinational Spac
 <!-- /tableau -->
 
 <!-- p. 461 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 461 -->
 
 <!-- tableau id=p461-t117 pages=461 -->
 |  |  |  |
@@ -16850,7 +16408,6 @@ La sous-action finance un certain nombre d’opérations parmi lesquelles, on pe
 [^16]: 16 OACI : organisation de l’aviation civile internationale.
 
 <!-- p. 462 -->
-<!-- entete-page: 462 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 La réalisation des stations d’exploitation optiques et radars permettant d’exploiter l’ensemble des produits images SSO et Hélios, La réalisation et l’acquisition d’un système de Fédération (PHAROS) pour le traitement des demandes et la diffusion des produits, La logistique initiale (rechanges, formations, documentation, etc.). Le MCO SSO hors périmètre du programme est financé au titre de la sous-action. CLOVIS : L’opération d'armement du ROEM stratégique CLOVIS a pour objectifs de : Maintenir la capacité de localisation nationale et la moderniser pour l’adapter aux zones d’intérêt Localiser les émissions électromagnétiques en gamme HF au niveau national Réutiliser les sites d’implantation existants Doter la France d’une capacité mutualisée de localisation en gamme HF accessible depuis tous les centres clients sur le territoire métropolitain et à l’étranger. Limiter au strict minimum les interruptions du fonctionnement opérationnel de ces sites. Réaliser un système de localisation HF (CLOVIS) Développer un système de soutien associé. La rénovation C160 Gabriel permet :
 
@@ -16861,7 +16418,6 @@ La réalisation des stations d’exploitation optiques et radars permettant d’
 UAV MALE : L’organisation industrielle reste à déterminer. MUSIS : L’organisation industrielle pour les satellites reste à déterminer.
 
 <!-- p. 463 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 463 -->
 
 L’organisation industrielle pour la composante sol utilisateurs impliquera un consortium d’industriels Européens des 6 pays partenaires. Ce consortium sera défini au cours du stade de conception. CERES : L’organisation industrielle n’est pas encore arrêtée compte tenu de l’attente de partenaires pour une coopération. SSO : Le segment sol utilisateur français COSMO SkyMed est acquis via un arrangement Défense française/Défense italienne, avec l’Agence Spatiale Italienne agence contractante, et ALENIA SPAZIO maître d’œuvre industriel. Les unités d’exploitation d’images sont développées par THALES Communications SA. Le segment sol utilisateur français SAR-Lupe est acquis via un arrangement Défense française/Défense allemande, avec le BWB, agence contractante, et OHB System, maître d’œuvre industriel. Le segment sol Défense PLEIADES est acquis au travers d’une convention entre la DGA et le CNES, ce dernier assurant le rôle de Maître d’œuvre Industriel du système PLEIADES. CLOVIS : L’organisation industrielle reste à déterminer. SDCA : Le SDCA est réalisé par Boeing Corporation aux Etats-Unis. La rénovation à mi-vie est réalisée par l’intermédiaire de l’armée de l’air américaine selon la procédure FMS (Foreign Military Sale). Hawkeye : Le Hawkeye est réalisé par Northrop Grumman Corporation aux Etats-Unis. Les acquisitions sont réalisées par l’intermédiaire de la marine américaine selon la procédure FMS (Foreign Military Sale). RECO NG : Maître d'oeuvre industriel : THALES ; SAFRAN sous-traitant pour la fonction de préparation de mission. IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
 
@@ -16887,7 +16443,6 @@ L’organisation industrielle pour la composante sol utilisateurs impliquera un 
 (*) Le décalage du calendrier de livraisons des nacelles RECO NG résulte principalement de la mise en cohérence avec le calendrier de livraison des avions Rafale au standard F3. (**) La gestion des priorités opérée en début de gestion 2008 a conduit à décaler la notification de la rénovation ELINT du C160G.
 
 <!-- p. 464 -->
-<!-- entete-page: 464 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p464-t152 pages=464 -->
 - **Titre** : 4.2 – Échéancier commandes-livraisons
@@ -16966,7 +16521,6 @@ L’organisation industrielle pour la composante sol utilisateurs impliquera un 
 <!-- /tableau -->
 
 <!-- p. 465 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 465 -->
 
 5.2 - Utilisation des crédits (en M€)
 
@@ -17025,7 +16579,6 @@ Total 673,88 673,88
 <!-- /tableau -->
 
 <!-- p. 466 -->
-<!-- entete-page: 466 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p466-t117 pages=466 -->
 | Engagements | 2008 | Total |
@@ -17090,7 +16643,6 @@ Total 673,88 673,88
 <!-- /tableau -->
 
 <!-- p. 467 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 467 -->
 
 <!-- tableau id=p467-t113 pages=467 -->
 | Paiements associés | 2009 | 2010 2011 | Après 2011 | Total |
@@ -17151,7 +16703,6 @@ Total
 [^21]: 21 300 000 1 313 665 632 0 1 334 965 632 40 220 000 859 983 658 0 900 203 658
 
 <!-- p. 468 -->
-<!-- entete-page: 468 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p468-t117 pages=468 -->
 | Paiements associés | 2008 | 2009 | 2010 | 2011 | Après 2011 | Total |
@@ -17186,7 +16737,6 @@ I - BESOINS OPERATIONNELS 1.1 – Nature L'ATF est destiné à réaliser l'aéro
 L'ATF sera un avion de transport quadri-moteurs à aile haute. Il disposera d'une forte vitesse de croisière haute altitude et d'une capacité à utiliser des terrains sommaires. Il est également destiné à ravitailler en vol des avions de combat, d'autres A400M et des hélicoptères. La sous-action comprend également les prestations de soutien initial de la flotte A400M, pour lesquelles une approche multinationale est recherchée ainsi que certaines prestations liées à la formation des utilisateurs, pour lesquelles une coopération est également envisagée. III - DESCRIPTION TECHNIQUE 3.1 - Performances Les capacités de l'ATF devraient lui permettre de transporter 25 tonnes sur 3700 km ou 17 tonnes sur 5550 km. Il aura une charge maximale offerte de 32 tonnes. Il pourra également transporter 116 passagers. Vitesse de croisière normale : M 0,68. Concernant le soutien, les États participant au programme se sont accordés pour demander à l’OCCAR de passer un contrat portant sur un cœur commun des activités de soutien autour de la gestion de configuration. La France prépare en outre une coopération avec le Royaume-Uni sur les autres activités du soutien (maintenance et réparations). Concernant la formation, un premier contrat doit être notifié en 2009. 3.2 - Aspects industriels et commerciaux
 
 <!-- p. 469 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 469 -->
 
 La réalisation du programme s'est faite selon une approche de type commercial par la société Airbus Military Sociedad Limitada (AMSL). Le partage des tâches entre sous-traitants se fait sous la responsabilité d’AMSL sur une base concurrentielle. Le moteur est réalisé par EPI (Rolls-Royce, Snecma, MTU (Allemagne), ITP (Espagne)). Le programme est réalisé en coopération à 6 pays : Allemagne, France, Espagne, Royaume-Uni, Turquie et Belgique (qui achète un avion au profit du Luxembourg). La gestion du programme est confiée à l'OCCAR. L’Afrique du Sud et la Malaisie se sont également portés acquéreurs de l’A400M (8 et 4 avions respectivement). IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
 
@@ -17239,7 +16789,6 @@ Total
 fin 2007*
 
 <!-- p. 470 -->
-<!-- entete-page: 470 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p470-t114 pages=470 -->
 |  |  |  |
@@ -17288,7 +16837,6 @@ fin 2007*
 I - BESOINS OPERATIONNELS 1.1 – Nature Cette sous-action réunit plusieurs opérations d’armement destinées à maintenir les capacités des armées à projeter les forces sur les théâtres d’opérations. Elle vise en particulier à pérenniser les capacités de transport aérien militaire stratégique et tactique (hors A400M) avec l’opération TLRA, à assurer les évolutions des avions de transport de la gamme civile dont les appareils gouvernementaux . Enfin elle vise à mener le combat avec les unités parachutistes et à assurer les livraisons par air.
 
 <!-- p. 471 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 471 -->
 
 Quatre missions lui sont associées : la participation à la projection des forces par voie aérienne, la participation au soutien logistique et au renforcement des forces pré positionnées, des forces de souveraineté et de maintien de l'ordre outre-mer, la participation à l'assistance immédiate aux opérations humanitaires et le transport médicalisé. 1.2 – Cible
 
@@ -17310,14 +16858,12 @@ Quatre missions lui sont associées : la participation à la projection des forc
 L'opération TLRA a pour objet la mise à disposition, sous forme de location, de deux appareils de la gamme commerciale civile à grande capacité et à long rayon d'action, en cohérence avec la préparation du programme MRTT (Multi-Role Transport Tanker). Le TLRA est un quadriréacteur de type A340-200. Le 2ème avion est entré en service en janvier 2007. L’opération « avions à usage gouvernemental (AUG) » a pour objet le renouvellement de la flotte actuelle composée de 2 A319, 2 Falcon 900 et 4 Falcon 50. L’opération DIRCM (contre-mesures infrarouges à effet dirigé) vise à développer un système d’autoprotection pour avions de transport adapté aux menaces modernes. Concernant le combat avec les unités parachutistes et les livraisons par air, il s’agit principalement de l’ensemble de parachutage du combattant (EPC), du chantier mobile de conditionnement et de transit (CMCT), du système de livraison par air (SLPA), du système de mise à terre des chuteurs opérationnels (SMT C OPS) et de la cellule de maintenance automatisée des parachutes (CMAP). III - DESCRIPTION TECHNIQUE 3.1 - Performances TLRA : Les aéronefs sont capables d’acheminer sans escale technique : 26 tonnes (160 passagers avec fret et bagages) sur 5500 NM, 44 tonnes (280 passagers avec fret et bagages) sur 3000 NM. AUG : La flotte des avions à usage gouvernemental permet le transport des hautes autorités de l’Etat (président de la République et gouvernement) avec des délégations sur des trajets longs ou moyens courriers et l’évacuation sanitaire avec assistance médicale de personnels civils ou militaires par voie aérienne. DIRCM : Le système permettra, en complément des équipements et systèmes d’autoprotection existants, de contrer les menaces infrarouges de 3ème génération. L’EPC doit remplacer l’équipement de mise à terre des fantassins parachutistes en service dans les forces (EPI), désormais devenu obsolète et inadapté aux besoins opérationnels actuels. L’EPC est étudié essentiellement pour parachuter plus lourd, plus bas et être plus sécuritaire et ergonomique que l’EPI. Le CMCT a pour triple vocation de maintenir la capacité actuelle de conditionnement et de transit en infrastructure, de doter l’armée de terre de la capacité de conditionnement et de transit pour des fardeaux jusqu’à 16 tonnes en infrastructure, ainsi que sur le terrain et enfin de permettre la projection dans l’urgence d’une capacité de conditionnement cohérente avec le concept national des opérations aéroportées. La totalité de la série (9 CMCT) vient d’être livrée en 2008. Le SLPA est un nouveau système d’aérolargage destiné à l’A400M, qui devra permettre de maintenir les capacités de projection actuelles et d’acquérir des capacités nouvelles liées aux performances attendues de cet avion. Cette opération est actuellement au stade de préparation. Il est prévu de notifier des marchés de définition en 2009. Le SMT C OPS est dédié à la mise à terre des chuteurs opérationnels. Ce système, destiné à remplacer l’actuel G9, permettra d’effectuer des sauts à très grande hauteur (10000 m), suivis d’une dérive sous voilure ou d’une chute libre avec ouverture près du sol. Cette opération est actuellement au stade de préparation. Il est prévu de notifier des marchés de définition en 2009. La CMAP permet le pliage de 80 000 à 155 000 parachutes par an (pliage manuel ou automatique).
 
 <!-- p. 472 -->
-<!-- entete-page: 472 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 #### 3.2 - Aspects industriels et commerciaux
 
 Le contrat TLRA a été notifié. Il se compose d’une tranche ferme de 5 ans et de 2 tranches conditionnelles de 2 ans assorties d’une option d’achat. Le contrat AUG-LC a été notifié le 18 juillet 2008, Le contrat AUG-Falcon a été notifié le 9 juillet 2008. Il se compose d’une tranche ferme couvrant l’acquisition des 2 Falcon 7X, et de 2 tranches conditionnelles de 2 Falcon 2000 chacune. DIRCM :  Le développement du système sera mené en coopération à parts égales avec l’Allemagne.
 
 <!-- p. 473 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 473 -->
 
 <!-- tableau id=p473-t165 pages=473 -->
 - **Titre** : IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
@@ -17359,7 +16905,6 @@ Le contrat TLRA a été notifié. Il se compose d’une tranche ferme de 5 ans e
 <!-- /tableau -->
 
 <!-- p. 474 -->
-<!-- entete-page: 474 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p474-t165 pages=474 -->
 - **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009(en €)
@@ -17418,7 +16963,6 @@ Le contrat TLRA a été notifié. Il se compose d’une tranche ferme de 5 ans e
 <!-- /tableau -->
 
 <!-- p. 475 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 475 -->
 
 <!-- tableau id=p475-t233 pages=475 -->
 - **Titre** : 5.2.2 – Au titre de l’exercice 2009
@@ -17454,7 +16998,6 @@ La rénovation des COUGAR de l’armée de terre consiste à :
 -réduire leur vulnérabilité (autoprotection complète : contre-mesures électroniques renforcées) pour répondre à la menace sol-air,
 
 <!-- p. 476 -->
-<!-- entete-page: 476 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 -revaloriser leurs capacités opérationnelles en terme de surveillance et gérer les obsolescences, - répondre aux évolutions de la réglementation aérienne (modernisation des équipements de bord, intégration d’une avionique moderne), afin de pouvoir rejoindre de manière autonome la zone de crise ou l’espace de bataille. III - DESCRIPTION TECHNIQUE 3.1 – Performances L'autoprotection sera renforcée pour le vol en zones hostiles. La mise à niveau des équipements de navigation, télécommunication et radio navigation permettra à l'hélicoptère d'opérer suivant les nouvelles règles de l'OACI. Les caméras thermiques (FLIR) permettront une surveillance de nuit. A l’issue de la rénovation, les COUGAR disposeront d’une durée de vie de l’ordre de 20 années.
 
@@ -17505,7 +17048,6 @@ Total
 fin 2007*
 
 <!-- p. 477 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 477 -->
 
 <!-- tableau id=p477-t114 pages=477 -->
 |  |  |  |
@@ -17554,7 +17096,6 @@ fin 2007*
 I - BESOINS OPERATIONNELS 1.1 – Nature Le NH-90 est un hélicoptère de la classe des 9 – 10 tonnes réalisé en coopération européenne et destiné au renouvellement des flottes de transport tactique et de lutte anti-sous-marine pour la France, l’Allemagne, l’Italie, les Pays-Bas et le Portugal. Il se décline en deux versions principales, le NFH (NATO Frigate Helicopter) et le TTH (Tactical Transport Helicopter). Le NFH remplacera les Lynx et les Super Frelon de la Marine. Ses principales missions seront : sûreté de force navale dont les luttes anti-sous-marine et anti-navire à partir de frégates, transport à partir de la terre ou de bâtiments, service public, sauvegarde, sauvetage. Le TTH remplacera les Puma de l’armée de Terre. Ses missions principales seront le transport tactique de véhicules de combat, l’héliportage de 14 à 20 commandos et l’hélitransport dans la version Terre. Les missions secondaires seront l’appui feu, le parachutage, l’évacuation de blessés ou l’utilisation dans le rôle de poste de commandement volant dans l’armée de Terre.
 
 <!-- p. 478 -->
-<!-- entete-page: 478 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p478-t152 pages=478 -->
 - **Titre** : 1.2 – Cible
@@ -17587,7 +17128,6 @@ Le programme est réalisé sous l’égide de l’organisation OTAN NAHEMO (NATO
 4.2 – Échéancier commandes-livraisons
 
 <!-- p. 479 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 479 -->
 
 <!-- tableau id=p479-t113 pages=479 -->
 | Matériel | Années | Avant 2003 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | Après 2009 | Cible totale |
@@ -17656,7 +17196,6 @@ Le programme est réalisé sous l’égide de l’organisation OTAN NAHEMO (NATO
 <!-- /tableau -->
 
 <!-- p. 480 -->
-<!-- entete-page: 480 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ### SOUS-ACTION n° 48 : Assurer la mobilité - Autres opérations
 
@@ -17695,7 +17234,6 @@ Le périmètre de l’opération comprend :
 - la réalisation des 933 véhicules, - leur environnement logistique. COUGAR GAM: La rénovation des 3 COUGAR de l’armée de l’air est identique à celle des COUGAR de l’armée de terre (cf. sous-action 46).
 
 <!-- p. 481 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 481 -->
 
 ### III - DESCRIPTION TECHNIQUE 3.1 – Performances SPRAT
 
@@ -17734,7 +17272,6 @@ L’industriel est la société Panhard General Defense issue du rachat de Panha
 Commentaires : les premiers PVP ont été livrés aux forces début 2008 plutôt que fin 2007, du fait de difficultés de qualification des exemplaires têtes de série. Grâce à une augmentation de cadence industrielle, le retard contractuel est rattrapé en septembre 2008, ce qui permettra la livraison de 180 PVP en 2008. 4.2 – Échéancier commandes-livraisons
 
 <!-- p. 482 -->
-<!-- entete-page: 482 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p482-t113 pages=482 -->
 | Opération | Années | Avant 2003 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | Après 2009 | Cible totale |
@@ -17804,7 +17341,6 @@ Commentaires : les premiers PVP ont été livrés aux forces début 2008 plutôt
 <!-- /tableau -->
 
 <!-- p. 483 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 483 -->
 
 <!-- tableau id=p483-t239 pages=483 -->
 - **Titre** : 5.2.2 – Au titre de l’exercice 2009
@@ -17847,7 +17383,6 @@ Commentaires : les premiers PVP ont été livrés aux forces début 2008 plutôt
 Le programme se compose : -de compléments de développement (têtes de séries pour chaque version) ; -de la fourniture de 1800 véhicules et leur environnement (plateaux, dispositifs de protection) ; -du soutien initial (rechanges initiaux, documentation technique utilisateur, outillages spécifiques). III - DESCRIPTION TECHNIQUE 3.1 - Performances
 
 <!-- p. 484 -->
-<!-- entete-page: 484 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 Le porteur polyvalent terrestre est un porteur logistique adapté, disposant d’une bonne mobilité et d’une protection balistique, interopérable avec les alliés. Il est destiné au transport de fret, de munitions, de conteneurs, sur palette ou en vrac, au dépannage lourd et à l’aide au déploiement.
 
@@ -17909,7 +17444,6 @@ Le porteur polyvalent terrestre est un porteur logistique adapté, disposant d�
 Engagements 2008 Total
 
 <!-- p. 485 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 485 -->
 
 <!-- tableau id=p485-t117 pages=485 -->
 |  |  |  |  |  |  |  |
@@ -17946,7 +17480,6 @@ I - BESOINS OPERATIONNELS 1.1 - Nature Assurer la cohérence d’ensemble des di
 ### II - CONTENU PHYSIQUE
 
 <!-- p. 486 -->
-<!-- entete-page: 486 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 La sous-action finance pour l’essentiel :
 
@@ -17969,7 +17502,6 @@ Les travaux de rénovation avionique (phase 1 et phase 2) sont réalisés dans l
 [^17]: 17 TCAS : Traffic alert and Collision Avoidance System. 18 SVSR : Système Vidéo des Scènes de Ravitaillement. 19 P-RNAV : Précision relative à navigation.
 
 <!-- p. 487 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 487 -->
 
 <!-- tableau id=p487-t139 pages=487 -->
 - **Titre** : 4.2 – Échéancier commandes-livraisons
@@ -18028,7 +17560,6 @@ Objectifs de performance assignés au partenaire privé : Outre la responsabilit
 Engagements 2008 Total
 
 <!-- p. 488 -->
-<!-- entete-page: 488 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p488-t117 pages=488 -->
 |  |  |  |  |  |  |  |
@@ -18088,7 +17619,6 @@ Les crédits indiqués dans les parties 5.2.1 et 5.2.2 intègrent les crédits l
 <!-- /tableau -->
 
 <!-- p. 489 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 489 -->
 
 ### COÛTS SYNTHÉTIQUES
 
@@ -18138,7 +17668,6 @@ L'action 9 bénéficiera de recettes exceptionnelles à hauteur de 15 M€ au ti
 ### I - BESOINS OPERATIONNELS
 
 <!-- p. 490 -->
-<!-- entete-page: 490 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 #### 1.1 - Nature
 
@@ -18190,7 +17719,6 @@ La société MBDA est la seule en Europe à même d'assurer la maîtrise d'œuvr
 <!-- /tableau -->
 
 <!-- p. 491 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 491 -->
 
 Total 97 360 000
 
@@ -18239,7 +17767,6 @@ Total 97 360 000
 I - BESOINS OPERATIONNELS 1.1 - Nature Le deuxième porte-avions aurait pour mission de garantir à la France la disponibilité permanente de son groupe aéronaval. Ses missions seraient, dans le cadre plus général de l'action contre la terre depuis la mer, de mettre en œuvre la composante nucléaire embarquée, d'assurer la projection de puissance et la maîtrise des espaces aéromaritimes. 1.2 – Cible
 
 <!-- p. 492 -->
-<!-- entete-page: 492 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p492-t177 pages=492 -->
 | Matériels | Initiale | Actuelle | Raisons de la modification |
@@ -18286,7 +17813,6 @@ Navire de type porte aéronefs à catapultes et brins d'arrêt, tonnage approxim
 Les crédits de paiement sont destinés à solder les marchés en cours.
 
 <!-- p. 493 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 493 -->
 
 5.2 – Utilisation des crédits (en M€)
 
@@ -18330,7 +17856,6 @@ L'AASM est modulaire. Chaque munition est composée des modules suivants :
 une charge militaire constituée par un corps de bombe de 250 kg, un kit d'augmentation de portée utilisant en particulier un propulseur, un kit du guidage utilisant une centrale inertielle hybridée avec un récepteur GPS pour la version INS/GPS tout temps et un autodirecteur à imageur infrarouge pour la version INS/GPS+IR jour/nuit. La masse de chaque munition est d’environ 340 kg pour une longueur de 3,1 m.
 
 <!-- p. 494 -->
-<!-- entete-page: 494 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 III - DESCRIPTION TECHNIQUE 3.1 - Performances Il existe deux kits de guidage offrant l’un une capacité tout temps (INS/GPS), l’autre une insensibilité au brouillage GPS grâce à un recalage par imagerie infrarouge (INS/GPS+IR).
 
@@ -18384,7 +17909,6 @@ Total
 fin 2007*
 
 <!-- p. 495 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 495 -->
 
 <!-- tableau id=p495-t114 pages=495 -->
 |  |  |  |
@@ -18429,7 +17953,6 @@ fin 2007*
 I - BESOINS OPERATIONNELS 1.1 - Nature L'avion Rafale est un appareil polyvalent susceptible d'effectuer les missions suivantes : dissuasion nucléaire, pénétration et attaque au sol par tous les temps, attaque à la mer, défense et supériorité aérienne, intervention à long rayon d'action avec ravitaillement en vol, reconnaissance tactique et stratégique. 1.2 – Cible
 
 <!-- p. 496 -->
-<!-- entete-page: 496 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p496-t126 pages=496 -->
 | Matériels | Initiale | Actuelle | Raisons de la modification |
@@ -18448,7 +17971,6 @@ l'opération "Rafale post-F3" qui préfigure la constitution d'un standard futur
 L'architecture industrielle du programme est confiée à Dassault Aviation. La cellule est produite par Dassault Aviation, les moteurs par SNECMA (groupe SAFRAN), le radar par Thales, les contre-mesures en coopération Thales-MBDA et l'optronique secteur frontal en coopération Thales-SAGEM (groupe SAFRAN). Les travaux d'intégration de l’ASMPA au Rafale sont réalisés en co-traitance entre l'avionneur (Dassault Aviation) et le missilier (MBDA). Le Rafale est en concurrence au plan international avec le Typhoon (EADS), le F-15 (Boeing) et le JSF (Lockheed-Boeing). IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
 <!-- p. 497 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 497 -->
 
 <!-- tableau id=p497-t139 pages=497 -->
 - **Titre** : 4.1 – Calendrier
@@ -18509,7 +18031,6 @@ L'architecture industrielle du programme est confiée à Dassault Aviation. La c
 <!-- /tableau -->
 
 <!-- p. 498 -->
-<!-- entete-page: 498 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p498-t113 pages=498 -->
 | Paiements associés | 2008 | 2009 | 2010 | 2011 | Après 2011 | Total |
@@ -18555,7 +18076,6 @@ L'architecture industrielle du programme est confiée à Dassault Aviation. La c
 I - BESOINS OPERATIONNELS – Nature Fournir des feux d'appui directs et indirects au contact, fournir des feux dans la profondeur, participer à la conquête de la supériorité des feux à des portées pouvant atteindre 40 km et en tirant des munitions de 155mm. Appuyer des opérations de maintien de la paix et participer à des actions ponctuelles de destruction à caractère préventif ou de rétorsion.
 
 <!-- p. 499 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 499 -->
 
 <!-- tableau id=p499-t184 pages=499 -->
 - **Titre** : Pouvoir être aisément projeté et en particulier par C 130 et A400M sous court préavis. 1.2 – Cible
@@ -18612,7 +18132,6 @@ Commandes 73 4 77 CAESAR
 Livraisons 8 34 35 77
 
 <!-- p. 500 -->
-<!-- entete-page: 500 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p500-t165 pages=500 -->
 - **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009(en €)
@@ -18662,7 +18181,6 @@ Livraisons 8 34 35 77
 <!-- /tableau -->
 
 <!-- p. 501 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 501 -->
 
 ### SOUS-ACTION n° 61 : Frapper à distance - Autres opérations
 
@@ -18697,7 +18215,6 @@ Super Etendard Modernisé Standard 5 (SEM std 5) : intégration de la nacelle de
 [^20]: 20 Organisation de l’aviation civile internationale
 
 <!-- p. 502 -->
-<!-- entete-page: 502 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 III - DESCRIPTION TECHNIQUE 3.1 - Performances SEM std 5 : Attaque de précision métrique et attaque de jour et de nuit d’objectifs terrestres à partir de bases terrestres et du groupe aéronaval, reconnaissance tactique de jour et de nuit d’objectifs maritimes et terrestres à partir de bases terrestres et du groupe aéronaval, participation à des opérations interalliées. Le standard 5 apporte des capacités opérationnelles de nuit au SEM std 4 (pod de désignation laser DAMOCLES), une meilleure interopérabilité (SATURN), et une sécurisation de la conduite du vol (pilote automatique numérique adapté). Les autres opérations permettent :
 
@@ -18723,7 +18240,6 @@ SEM Std 5 : Le maître d’œuvre du contrat de développement est Dassault Avia
 Opération Années Avant 2003 2004 2005 2006 2007 2008 2009 Après Cible
 
 <!-- p. 503 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 503 -->
 
 <!-- tableau id=p503-t113 pages=503 -->
 |  |  | 2003 |  | 2009 | totale |
@@ -18785,7 +18301,6 @@ Les prévisions de rattachement de crédits par voie de fonds de concours et d�
 Engagements 2009
 
 <!-- p. 504 -->
-<!-- entete-page: 504 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p504-t118 pages=504 -->
 | LRU Autres Total Paiements associés | 10,52 201,26 211,78 2009 2010 2011 Après 2011 Total | 10,52 201,26 211,78 2009 2010 2011 Après 2011 Total | 10,52 201,26 211,78 2009 2010 2011 Après 2011 Total | 10,52 201,26 211,78 2009 2010 2011 Après 2011 Total | 10,52 201,26 211,78 2009 2010 2011 Après 2011 Total |
@@ -18816,7 +18331,6 @@ Le programme FELIN comprend :
 - le développement des équipements individuels dans leurs différentes versions, des moyens spécifiques, des moyens collectifs de rechargement des batteries, du SIT du combattant débarqué et des kits véhicules, - la fourniture de 358 équipements destinés aux essais étatiques de qualification, - la qualification du système complet en vue de son adoption et de sa mise en service opérationnel, - la réalisation des outils industriels nécessaires à la production des équipements, - la réalisation des équipements destinés à l’infanterie et aux autres armes (ABC, Génie, Artillerie), - le développement et la réalisation du système de soutien. III - DESCRIPTION TECHNIQUE 3.1 – Performances L'équipement individuel comprend une structure d'accueil, une tenue de combat, des modules de protection, des équipements électroniques, un équipement de tête, une arme équipée. Des équipements spécifiques complètent la dotation des chefs (groupes et sections) et des combattants spécialisés (tireurs MINIMI, FRF2). Des équipements collectifs permettent le soutien de la section (rechargement des batteries).
 
 <!-- p. 505 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 505 -->
 
 Des kits d'intégration dans les véhicules permettent l'embarquement des combattants à bord des véhicules de combat. Le système équipera en priorité les fantassins. Certaines autres armes (arme blindée, génie et artillerie) seront par la suite dotées dans des versions appropriées à l’emploi opérationnel.
 
@@ -18867,7 +18381,6 @@ La maîtrise d'oeuvre est assurée par la société SAGEM DEFENSE SECURITE, à l
 <!-- /tableau -->
 
 <!-- p. 506 -->
-<!-- entete-page: 506 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p506-t155 pages=506 -->
 - **Titre** : * Engagements – paiements effectués au 31/12/2007
@@ -18909,7 +18422,6 @@ I - BESOINS OPERATIONNELS – Nature Le programme se décline en deux versions :
 Matériels Initiale Actuelle Raisons de la modification
 
 <!-- p. 507 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 507 -->
 
 <!-- tableau id=p507-t118 pages=507 -->
 |  |  |  |  |
@@ -18970,7 +18482,6 @@ La maîtrise d’œuvre est assurée par un groupement momentané d’entreprise
 <!-- /tableau -->
 
 <!-- p. 508 -->
-<!-- entete-page: 508 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 Total 311 823 564
 
@@ -19019,7 +18530,6 @@ Total 311 823 564
 ### SIGLE OU ACRONYME : RENO 10 RC NOM DU PRG : RENOVATION AMX 10 RC
 
 <!-- p. 509 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 509 -->
 
 <!-- tableau id=p509-t203 pages=509 -->
 - **Titre** : I - BESOINS OPERATIONNELS 1.1 – Nature Maintenir la capacité opérationnelle de l'AMX 10RC jusqu'à l'horizon 2020 et accroître l'efficacité de la fonction commandement à bord du véhicule. 1.2 – Cible
@@ -19060,7 +18570,6 @@ V – ASPECTS FINANCIERS 5.1 – Autorisations d’engagement et crédits de pai
 Opérations 2009
 
 <!-- p. 510 -->
-<!-- entete-page: 510 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p510-t114 pages=510 -->
 |  |  |  |
@@ -19121,7 +18630,6 @@ Opérations 2009
 I - BESOINS OPERATIONNELS 1.1 - Nature
 
 <!-- p. 511 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 511 -->
 
 <!-- tableau id=p511-t177 pages=511 -->
 - **Titre** : Lutte de jour et de nuit contre des objectifs terrestres (dont chars) et aériens lents. Mission d’appui- protection et d’appui- destruction. 1.2 – Cible
@@ -19170,7 +18678,6 @@ Programme réalisé en coopération avec l’Allemagne et à partir de 2004 avec
 <!-- /tableau -->
 
 <!-- p. 512 -->
-<!-- entete-page: 512 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 Les prévisions de rattachement de crédits par voie de fonds de concours et d’attributions de produits s’élèvent à 44,5 M€ pour 2009. 5.2 – Utilisation des crédits (en M€)
 
@@ -19226,7 +18733,6 @@ Les prévisions de rattachement de crédits par voie de fonds de concours et d�
 ### SIGLE OU ACRONYME : FTL NOM DU PRG : FUTURE TORPILLE LOURDE
 
 <!-- p. 513 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 513 -->
 
 I - BESOINS OPERATIONNELS 1.1 - Nature La torpille F21 (ancien nom : future torpille lourde (FTL)) est destinée à détruire ou à neutraliser des bâtiments de surface ou des sous-marins dont la plupart sont dotés de système de détection et de contre-mesure anti-torpille. Intégrée sur sous-marins, elle est destinée à remplacer la F17 mod 2 dont l’obsolescence technique et opérationnelle sera atteinte à échéance de 2015. 1.2 – Cible
 
@@ -19270,7 +18776,6 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 Opérations 2009
 
 <!-- p. 514 -->
-<!-- entete-page: 514 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p514-t114 pages=514 -->
 |  |  |  |
@@ -19328,7 +18833,6 @@ Opérations 2009
 I - BESOINS OPERATIONNELS 1.1 - Nature
 
 <!-- p. 515 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 515 -->
 
 Les torpilles MU 90 ont pour objectif opérationnel, dans le cadre plus général de la lutte contre les menaces maritime et sous-marine, d'assurer la lutte contre les sous-marins nucléaires et conventionnels les plus performants. Cette torpille sera mise en œuvre à partir des frégates, des avions de patrouille maritime ATL2 et des hélicoptères Lynx et NH90. 1.2 – Cible
 
@@ -19366,7 +18870,6 @@ Ce programme est conduit en coopération avec l'Italie. La maîtrise d'œuvre in
 <!-- /tableau -->
 
 <!-- p. 516 -->
-<!-- entete-page: 516 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p516-t165 pages=516 -->
 - **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009(en M€)
@@ -19418,7 +18921,6 @@ Les prévisions de rattachement de crédits par voie de fonds de concours et d�
 <!-- /tableau -->
 
 <!-- p. 517 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 517 -->
 
 ### SOUS-ACTION n° 71 : Opérer en milieu hostile - Evolution Exocet
 
@@ -19454,7 +18956,6 @@ L’objectif de l’opération Evolution Exocet est d’une part de traiter les 
 <!-- /tableau -->
 
 <!-- p. 518 -->
-<!-- entete-page: 518 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p518-t152 pages=518 -->
 - **Titre** : 4.2 – Échéancier commandes-livraisons
@@ -19504,7 +19005,6 @@ Les prévisions de rattachement de crédits par voie de fonds de concours et d�
 <!-- /tableau -->
 
 <!-- p. 519 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 519 -->
 
 <!-- tableau id=p519-t146 pages=519 -->
 - **Titre** : 5.2.2 – Au titre de l’exercice 2009
@@ -19541,7 +19041,6 @@ Opération Événements Dates Référence
 initiale
 
 <!-- p. 520 -->
-<!-- entete-page: 520 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p520-t114 pages=520 -->
 | VHM | Premières livraisons | 2011 | 2010 |
@@ -19608,7 +19107,6 @@ initiale
 <!-- /tableau -->
 
 <!-- p. 521 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 521 -->
 
 <!-- tableau id=p521-t126 pages=521 -->
 | Paiements associés | 2009 | 2010 | 2011 | Après 2011 | Total |
@@ -19648,7 +19146,6 @@ I - BESOINS OPERATIONNELS 1.1 - Nature Les Frégates multimissions (FREMM) const
 Frégate de la classe des 6 000 tonnes, devant participer au renouvellement de la composante frégates et mettant en œuvre des capacités anti-navires (8 missiles mer-mer), des moyens d’autodéfense aussi bien anti-aérienne (16 missiles ASTER 15) que contre les sous-marins (torpilles MU90 pour la version ASM) et des capacités de frappe dans la profondeur (16 missiles de croisière navals). La version FREDA dispose également, en plus des capacités d’autodéfense aérienne, de capacités de défense aérienne de zone. La capacité MdCN ne sera accessible que sous réserve du financement par l’exportation d’un développement et d’une qualification ad hoc. III - DESCRIPTION TECHNIQUE 3.1 – Performances
 
 <!-- p. 522 -->
-<!-- entete-page: 522 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 Sa vitesse maximale est de 27 nœuds environ et sa distance franchissable de 6000 nautiques à 15 nœuds. Le système de combat prend en compte le programme SIC 21 pour assurer les fonctions de commandement. Il dispose d’un système de communication complet.
 
@@ -19702,7 +19199,6 @@ Le programme est conduit au sein de l’OCCAR en coopération avec l’Italie. L
 <!-- /tableau -->
 
 <!-- p. 523 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 523 -->
 
 <!-- tableau id=p523-t113 pages=523 -->
 | Paiements associés | 2008 | 2009 | 2010 | 2011 | Après 2011 | Total |
@@ -19746,7 +19242,6 @@ I - BESOINS OPERATIONNELS 1.1 - Nature Sous-marin de maîtrise des espaces marit
 Six sous marins  d'attaque, équipés d'une propulsion nucléaire et capables de mettre en œuvre la future torpille lourde (FTL), le missile anti-navire SM 39 modernisé et le missile de croisière naval (MdCN). Les sous-marins sont dotés de moyens de communication leur permettant de s'intégrer au sein d'une force navale.
 
 <!-- p. 524 -->
-<!-- entete-page: 524 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 III - DESCRIPTION TECHNIQUE 3.1 – Performances Mobilité : informations classifiées Autonomie de 70 jours en plongée Capacité de mise en œuvre du MdCN, du SM 39 et de la FTL Capacité de stockage des armes : >18 armes (nonobstant limitations éventuelles d’emport) 3.2 - Aspects industriels et commerciaux DCNS et AREVA-TA sont regroupés au sein d’un groupement momentané d’entreprises (GME) dans lequel la maîtrise d'œuvre d'ensemble du navire est confiée à DCNS. Dans le domaine spécifique de la chaufferie nucléaire, le commissariat à l'énergie atomique (CEA) assure la maîtrise d'ouvrage par délégation, la société AREVA-TA en étant maître d'œuvre. IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
 
@@ -19796,7 +19291,6 @@ III - DESCRIPTION TECHNIQUE 3.1 – Performances Mobilité : informations classi
 <!-- /tableau -->
 
 <!-- p. 525 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 525 -->
 
 <!-- tableau id=p525-t113 pages=525 -->
 | Paiements associés | 2008 | 2009 | 2010 | 2011 | Après 2011 | Total |
@@ -19847,7 +19341,6 @@ face aux menaces asymétriques de surface, guerre électronique, défense face �
 [^4]: 4 OACI : Organisation de l’Aviation Civile Internationale
 
 <!-- p. 526 -->
-<!-- entete-page: 526 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 hélicoptères de l’armée de terre (GAZELLE, PUMA) : mise aux normes OACI, Mener le combat avec les unités d'infanterie, au contact de l'adversaire, contre des troupes débarquées et des blindés. 1.2 – Cible
 
@@ -19874,7 +19367,6 @@ Mise aux normes OACI ; intégration d’un système d’armes amélioré (liaiso
 [^5]: 5 LDT : Liaisons de données tactiques
 
 <!-- p. 527 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 527 -->
 
 Puma et Gazelle :. Mise aux normes OACI MMP : Missile Moyenne Portée destiné à succéder au système d’arme MILAN actuellement en service. Véhicules blindés légers (VBL) : acquisition de véhicules en différentes versions : VBL, VB2L en Poste de Commandement (PC) et Patrouille Recherche Blindée (PRB). III - DESCRIPTION TECHNIQUE 3.1 – Performances ATL 2 : Concernant les travaux lancés, il s’agit globalement de maintenir les performances actuelles avec quelques améliorations portant essentiellement sur des mises aux normes de l’aviation civile (OACI) et l’intégration d’armements nouveaux (torpille MU90). L’opération de rénovation des ATL2 est découpée en 2 phases :
 
@@ -19891,7 +19383,6 @@ le SA SPIKE d’origine Israélienne (société RAFAEL) ; le SA JAVELIN d’orig
 [^6]: 6 ESM : Electronic Support Measures
 
 <!-- p. 528 -->
-<!-- entete-page: 528 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p528-t114 pages=528 -->
 |  | Livraison du 1er avion rénové phase 1 | 2011 |  |
@@ -19947,7 +19438,6 @@ Les prévisions de rattachement de crédits par voie de fonds de concours et d�
 <!-- /tableau -->
 
 <!-- p. 529 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 529 -->
 
 <!-- tableau id=p529-t113 pages=529 -->
 | Paiements associés | 2008 | 2009 | 2010 | 2011 | Après 2011 | Total |
@@ -20007,7 +19497,6 @@ Les prévisions de rattachement de crédits par voie de fonds de concours et d�
 <!-- /tableau -->
 
 <!-- p. 530 -->
-<!-- entete-page: 530 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ### COÛTS SYNTHÉTIQUES
 
@@ -20047,7 +19536,6 @@ Les prévisions de rattachement de crédits par voie de fonds de concours et d�
 <!-- /tableau -->
 
 <!-- p. 531 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 531 -->
 
 ### SOUS-ACTION n° 78 : Assurer la sûreté des approches - Missile d’interception de combat et d’autodéfense (MICA)
 
@@ -20093,7 +19581,6 @@ Le MICA est un missile air-air à ailes longues, d'une longueur de 3,1m, d'une m
 <!-- /tableau -->
 
 <!-- p. 532 -->
-<!-- entete-page: 532 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p532-t165 pages=532 -->
 - **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009(en €)
@@ -20144,7 +19631,6 @@ Les prévisions de rattachement de crédits par voie de fonds de concours et d�
 <!-- /tableau -->
 
 <!-- p. 533 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 533 -->
 
 ### SOUS-ACTION n° 79 : Assurer la sûreté des approches - Autres opérations et assurer la sécurité de l’Etat, de la nation et des citoyens
 
@@ -20172,12 +19658,10 @@ MIDE : missile air-air d'une longueur de 3,65 m, d'une masse de 185 kg et d'un d
 [^21]: 21 Multifunctional Information Distribution System – Low Volume
 
 <!-- p. 534 -->
-<!-- entete-page: 534 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 Mirage 2000D (M2000D) : Biplace dérivé du Mirage 2000N avec une avionique et un système de contre-mesures rénovés, disposant d'une capacité de tir « en aveugle ». Trois escadrons en sont équipés : les évolutions dites « Post R2 » consistent à ajouter aux capacités opérationnelles du standard R2, livré dans le cadre du programme initial Mirage 2000D, la capacité de tir du missile SCALP EG, la transmission de données par liaison 16 et la phonie protégée par SATURN ; l’opération Enhanced Paveway comprend l’acquisition et l’intégration au Mirage 2000D d’une capacité de tir de précision tout temps et d’opportunité. Cette modification de l’avion est complétée par la modification d’armes à guidage laser existantes dans l’armée de l’air (ajout de la fonctionnalité GPS à l’arme) ; une opération de rénovation à mi-vie (RMV) des Mirage 2000D, à lancer en 2009, dotera les M2000D d’une capacité multi-rôle a minima qui leur permettra de contribuer à la tenue des contrats opérationnels liés à la Posture Permanente de Sûreté (PPS). Cette contribution permettra de ne pas limiter la capacité à projeter des Rafale sur des théâtres d’opérations. Bâtiments de servitude : acquisition d’embarcations de surveillance et d’intervention (BSLP - embarcations de drome opérationnelle pour la surveillance des ports civils, EDO embarcations de drome opérationnelle ou ECUME - embarcations pour commandos de marine - ) ou un renouvellement des engins de servitude existants (PES - parc d’embarcations de servitude ; bossoirs pour adaptation à l’ECUME). Bâtiments d’instruction : renouvellement de la drome d’instruction (EDI : Embarcations de drome d’instruction) pour le maintien des savoir faire. Sécoia : Conception et réalisation d’une installation permettant la destruction des munitions chimiques anciennes, dans les conditions qui sont définies dans la convention DDSC-DGA. Elaboration des dossiers réglementaires nécessaires à la demande d’autorisation d’exploiter. Acquisition des moyens de transport des munitions chimiques anciennes strictement nécessaires à l’alimentation de l’installation. Acquisition de moyens de conditionnement des munitions chimiques anciennes nécessaires à leur stockage. Aménagement et sécurisation du site. Rénovation Fennec : rénovation OACI ainsi que l’optimisation et la mise à niveau des équipements spécifiques à la mission MASA d’hélicoptères Fennec. III - DESCRIPTION TECHNIQUE 3.1 – Performances MIDE : le MIDE est conçu pour intercepter une cible de type avion de chasse moderne à une distance de plusieurs dizaines de kilomètres. Mirage 2000-5 : Masse à vide : 7,5 tonnes ; moteur SNECMA M53 P2 de 9500 daN de poussée. Configuration: 4 MICA EM + 2 MAGIC + 2 x 2000 litres + 1 x 1300 litres. Adaptation au remplaçant du Magic II : le standard SF1-IR donne au M2000-5 une meilleure capacité d’engagement en combat par l’intégration du missile Mica IR. Configurations :  4 MICA EM + 2 MICA IR/2MICA EM+4MICA IR/6MICA IR + 2 x 2000 litres + 1 x 1300 litres. M2000D : Masse à vide : 7,8 tonnes ; Moteur SNECMA M53 P2 de 9500 daN de poussée. Temps maximal de vol (avec ravitaillement en vol) : 10 heures. Capacité de tir avec une précision métrique de jour et de nuit par beau temps (laser), capacité de tir « en aveugle » et de pénétration tout temps en suivi de terrain. Les évolutions post R2 permettent au M2000D de tirer à distance de sécurité grâce au missile de croisière SCALP EG, missile à la précision métrique tout temps. Elles permettront également une plus grande interopérabilité en milieu interallié par l’intégration de la transmission de données L16 qui confèrera à l’avion la capacité à opérer en réseau centré. Les kits Enhanced-Paveway II permettent d’ajouter au mode de guidage laser un mode de guidage GPS qui confère au porteur (Mirage 2000D) des possibilités d’emploi élargies (tir tout temps de précision à partir d’un tir sur coordonnées). L’opération RMV des M2000D prévoit notamment l'introduction d'une capacité air/air a minima (intégration d'un nouveau radar, d'un interrogateur IFF, et d'une conduite de tir MICA).
 
 <!-- p. 535 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 535 -->
 
 #### Bâtiments de servitude :
 
@@ -20215,7 +19699,6 @@ MIDE : programme mené en coopération avec Allemagne, Italie, Suède, Espagne e
 <!-- /tableau -->
 
 <!-- p. 536 -->
-<!-- entete-page: 536 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p536-t165 pages=536 -->
 - **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009(en €)
@@ -20271,7 +19754,6 @@ MIDE : programme mené en coopération avec Allemagne, Italie, Suède, Espagne e
 <!-- /tableau -->
 
 <!-- p. 537 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 537 -->
 
 <!-- tableau id=p537-t228 pages=537 -->
 - **Titre** : 5.2.2 – Au titre de l’exercice 2009
@@ -20314,7 +19796,6 @@ I - BESOINS OPERATIONNELS .1 – Nature Système d'autodéfense des bâtiments d
 <!-- /tableau -->
 
 <!-- p. 538 -->
-<!-- entete-page: 538 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 (FREMM) (FREMM)
 
@@ -20360,7 +19841,6 @@ L’organisation de la production prévoit la livraison d’un premier lot de 17
 <!-- /tableau -->
 
 <!-- p. 539 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 539 -->
 
 5.2 - Utilisation des crédits (en M€)
 
@@ -20404,7 +19884,6 @@ L’organisation de la production prévoit la livraison d’un premier lot de 17
 I - BESOINS OPERATIONNELS 1.1 - Nature L’objectif est d’assurer la relève du système d’armes MISTRAL 2 actuel, et d’équiper les régiments d’artillerie sol-air, les bâtiments de la marine nationale et les escadrilles d’hélicoptères.
 
 <!-- p. 540 -->
-<!-- entete-page: 540 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p540-t139 pages=540 -->
 - **Titre** : 1.2 – Cible
@@ -20463,7 +19942,6 @@ Le programme RMV Mistral comprend le développement, la production du missile r�
 <!-- /tableau -->
 
 <!-- p. 541 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 541 -->
 
 <!-- tableau id=p541-t154 pages=541 -->
 - **Titre** : * Engagements – paiements effectués au 31/12/2007
@@ -20511,7 +19989,6 @@ I - BESOINS OPERATIONNELS 1.1 - Nature Dans le cadre plus général de la lutte 
 <!-- /tableau -->
 
 <!-- p. 542 -->
-<!-- entete-page: 542 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 #### II - CONTENU PHYSIQUE
 
@@ -20552,7 +20029,6 @@ Programme mené en coopération franco-italienne. La joint venture de tête, HOR
 <!-- /tableau -->
 
 <!-- p. 543 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 543 -->
 
 5.2 – Utilisation des crédits (en M€)
 
@@ -20599,7 +20075,6 @@ Programme mené en coopération franco-italienne. La joint venture de tête, HOR
 I - BESOINS OPERATIONNELS 1.1 – Nature Défense aérienne de zone, défense locale et autodéfense pour les frégates HORIZON (France et Italie) et T45 (Royaume-Uni). 1.2 – Cible
 
 <!-- p. 544 -->
-<!-- entete-page: 544 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p544-t126 pages=544 -->
 | Matériels | Initiale | Actuelle | Raisons de la modification |
@@ -20635,7 +20110,6 @@ Maîtrise d’œuvre industrielle : Europaams, société anonyme de droit franç
 La définition atteinte à la fin des essais de qualification mi-2007 n’a pas donné entière satisfaction et des modifications ont été apportées au système sous la forme essentiellement de mises à jour logicielles. Afin de valider ces évolutions des travaux de qualification complémentaires, dont une campagne d’essais additionnelle, ont été conduits en 2008. Concernant le radar de veille (LRR : long range radar), une liste de points considérés comme critiques, devant faire l’objet d’analyses et éventuellement d’actions correctives par l’industrie, a été établie. L’acceptation des dossiers de définition et des dossiers justificatifs de définition n’interviendra qu’après la réalisation effective par l’industrie des améliorations éventuelles demandées à l’issue des essais complémentaires et après la livraison de la version finale des documents. La clôture du développement devrait ainsi pouvoir être acquise début 2009. Afin de maintenir la cohérence avec le calendrier du programme Horizon qui prévoit la réception du bateau fin septembre 2008, une revue a été tenue à l’été 2008 en vue d’aboutir au prononcé de qualification du PAAMS, éventuellement « avec réserves » dès septembre 2008.
 
 <!-- p. 545 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 545 -->
 
 <!-- tableau id=p545-t139 pages=545 -->
 - **Titre** : 4.2 – Échéancier commandes-livraisons
@@ -20696,7 +20170,6 @@ La définition atteinte à la fin des essais de qualification mi-2007 n’a pas 
 <!-- /tableau -->
 
 <!-- p. 546 -->
-<!-- entete-page: 546 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p546-t113 pages=546 -->
 | Paiements associés | 2009 | 2010 | 2011 | Après 2011 | Total |
@@ -20728,7 +20201,6 @@ Bâtiments de la flotte : mettre à niveau les moyens d'autodéfense des bâtime
 Bâtiments de la flotte : Le programme permettra la mise à niveau des moyens d'autodéfense rapprochée des bâtiments de surface. Detecbio V1 :
 
 <!-- p. 547 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 547 -->
 
 Le programme Detecbio v1 comprend la livraison de trois systèmes permettant le déclenchement d’une alerte en temps réel, le prélèvement d’échantillons sur les lieux de l’alerte et le maintien de leur traçabilité, la confirmation ou l’infirmation de l’alerte et enfin la transmission des informations participant au suivi de l’évolution du danger. Equipement NRBC : Il comprend des matériels de protection individuelle et collective, de détection et de décontamination NRBC, tels que les équipements nécessaires aux équipes de reconnaissance et d’évaluation terre air (Ereta), les ensembles de remise en condition  du personnel (Cerpe), les appareils portatifs de contrôle de contamination chimique (AP4C). Sont aussi menés dans ce cadre des évaluations et des essais de solutions sur étagères et le soutien de l’ensemble provisoire d’alerte biologique de théâtre (EPABT). Issan : La première étape du système fournira une base de données des dossiers médicaux numérisés, des supports d’identification et de données médicales de théâtre (« carte vitale » du combattant) interfaçables avec le SIR, des kits d’aide au diagnostic et au suivi du blessé pris en charge. SPECTRE : Le programme permettra de disposer de 60 lots de protection avec le soutien initial associé. Protection active (SHARK) : Le programme permettra de disposer de 20 systèmes intégrés sur VBCI avec le soutien initial associé. III - DESCRIPTION TECHNIQUE 3.1 – Performances Bâtiments de la flotte : Le système permet d’assurer la protection des bâtiments face à la menace asymétrique. Detecbio V1 : Les systèmes Detecbio v1 auront comme principales performances opérationnelles de :
 
@@ -20739,7 +20211,6 @@ permettre l’alerte, par des balises télé-opérées, dans les minutes suivant
 Detecbio V1 : Le choix de la maîtrise d’œuvre est en cours. Equipement NRBC : La maîtrise d’œuvre est assurée principalement par des PME/PMI stratégiques du domaine NRBC. Ces entreprises sont les seules au niveau national, voire international, à détenir certaines compétences et certains savoir-faire. SPECTRE :
 
 <!-- p. 548 -->
-<!-- entete-page: 548 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 Le choix de l'industriel titulaire devrait intervenir en 2010, à l'issue de la consultation. Protection active (SHARK) : Le système SHARK est développé par la société Thales (TDA) associée à la société allemande IBD, inventeur de la contre-mesure. La société Nexter systems est associée pour l'intégration sur le VBCI. IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
 
@@ -20790,7 +20261,6 @@ Le choix de l'industriel titulaire devrait intervenir en 2010, à l'issue de la 
 <!-- /tableau -->
 
 <!-- p. 549 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 549 -->
 
 5.2 - Utilisation des crédits (en M€)
 
@@ -20848,7 +20318,6 @@ Le choix de l'industriel titulaire devrait intervenir en 2010, à l'issue de la 
 <!-- /tableau -->
 
 <!-- p. 550 -->
-<!-- entete-page: 550 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p550-t154 pages=550 -->
 - **Titre** : DÉPENSES DE FONCTIONNEMENT
@@ -20904,7 +20373,6 @@ Total
 <!-- /tableau -->
 
 <!-- p. 551 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 551 -->
 
 <!-- tableau id=p551-t155 pages=551 -->
 - **Titre** : AU TITRE DE L’EXERCICE 2009
@@ -20950,7 +20418,6 @@ Cette sous-action recouvre les dépenses de fonctionnement de la délégation g�
 - Entretien du personnel : Alimentation : les crédits d’alimentation mentionnés couvrent d’une part les repas des volontaires de haut niveau (VHN) de la DGA (coût complet des trois repas quotidiens), et d’autre part les subventions aux cantines, y compris pour les personnels civils de l’ensemble de la DGA pour les repas de midi les jours ouvrés. Par rapport à 2008, les dépenses de cette rubrique sont en diminution de moitié en raison de la réduction prévue des effectifs VHN. Formation et instruction : il s'agit de dépenses de formations « métiers » et formations techniques. Habillement : les dépenses d’habillement ne concernent que certaines activités de production (tenues particulières de laboratoire, chaussures de sécurité…). Autres dépenses liées à l'entretien du personnel : il s’agit pour l’essentiel de dépenses de blanchissage.
 
 <!-- p. 552 -->
-<!-- entete-page: 552 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 - Télématique, bureautique, informatique : La DGA exploite largement l’informatique scientifique dans son activité. Télécommunications et transmissions : il s’agit des dépenses de téléphonie et d’Internet de tout le personnel, principalement DGA, employé par le programme 146. Achat et location de matériel informatique, de consommables et de fournitures générales : les dépenses les plus importantes à la DGA concernent des postes de travail et fournitures informatiques. Entretien, maintenance, formation et prestations de service : les principaux postes concernent notamment la maintenance des systèmes d’information, dont les plus importants sont nécessaire aux activités de conduite des opérations d’armement (SIPROG) et tous les réseaux et services associés, communs à l’activité et au fonctionnement.
 
@@ -20978,7 +20445,6 @@ Cette sous-action recouvre les dépenses de fonctionnement de la délégation g�
 - Coûts liés aux infrastructures :
 
 <!-- p. 553 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 553 -->
 
 FOD et Energie : ces rubriques sont constituées des dépenses de chauffage, d’électricité, d’eau et des contrats d’entretien d’exploitation. Loyers : le bail de Bagneux a été engagé pour 9 ans en 2006. Entretien, maintenance et travaux immobiliers : ce poste comprend les dépenses de gardiennage, entretien des espaces verts, entretien des pistes, terrains, bâtiments. 3. Autres crédits de fonctionnement
 
@@ -21013,7 +20479,6 @@ FOD et Energie : ces rubriques sont constituées des dépenses de chauffage, d�
 - Achat, location et entretien des matériels : Cette rubrique est composée des dépenses d’entretien des diverses immobilisations corporelles (entretien des matériels techniques, équipements d’incendie...) et d’achats de matériaux nécessaires aux centres d’essais et d’expertises 4. Crédits spécifiques
 
 <!-- p. 554 -->
-<!-- entete-page: 554 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p554-t122 pages=554 -->
 | Catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
@@ -21053,7 +20518,6 @@ I - BESOINS OPERATIONNELS 1.1 – Nature L’objectif est d’assurer la pérenn
 - l’entretien des moyens techniques et des infrastructures et réseaux qui les supportent ;
 
 <!-- p. 555 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 555 -->
 
 - le soutien divers aux programmes ;
 
@@ -21070,7 +20534,6 @@ Sans objet II - CONTENU PHYSIQUE Acquisition, évolutions et mises aux normes r�
 - du maintien en condition opérationnelle des installations liées à la propulsion nucléaire et des équipements portuaires à Cherbourg. III - DESCRIPTION TECHNIQUE 3.1 – Performances Sans objet 3.2 - Aspects industriels et commerciaux Investissements techniques (acquisition, mises aux normes et entretien) : les travaux sont réalisés par des industriels du secteur privé (secteur de l’armement, BTP, électricité générale, mécanique…). Les opérations à flux (cas de l’entretien et des mises aux normes) font généralement l’objet de marchés pluriannuels passés sur appel d’offres. Plus de 50% des marchés concernent des PME/PMI. Entretien des matériels aériens : la SIMMAD assure la maîtrise d’ouvrage du maintien en condition opérationnelle des flottes des forces, de la DGA et d’autres entités étatiques hors ministère de la défense. Les travaux correspondants font l’objet de marchés industriels ou de contrats avec le SMA notifiés par la SIMMAD. Pour des appareils très spécifiques qui ne sont pas en utilisation dans les forces, la DGA est responsable des actes contractuels correspondants. Soutien divers aux programmes : les travaux font intervenir de nombreuses sociétés, PME et PMI mais aussi certains organismes internationaux.
 
 <!-- p. 556 -->
-<!-- entete-page: 556 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 Elimination de composants et assainissement du site d’Angoulême : SNPE assure la dépollution du site. Investissements dans le domaine naval : DCNS est le principal industriel intervenant sur ces opérations. IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier Il s’agit essentiellement d’opérations à flux.
 
@@ -21132,7 +20595,6 @@ Elimination de composants et assainissement du site d’Angoulême : SNPE assure
 <!-- /tableau -->
 
 <!-- p. 557 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 557 -->
 
 <!-- tableau id=p557-t117 pages=557 -->
 | Paiements associés | 2008 | 2009 | 2010 | 2011 | Après 2011 | Total |
@@ -21183,7 +20645,6 @@ Cette sous-action répond au besoin d’interface entre les forces opérationnel
 En 2009, la STAT et son groupement aéromobile (GAMSTAT) conduiront un nombre d’évaluations et d’expérimentations technico-opérationnelles (EVTO-EXTO) en proportion des crédits alloués au titre de la sous-action. Dans ce cadre, les activités prioritaires seront notamment les évaluations et expérimentations menées avec les unités des forces au profit du DRAC, du programme FELIN et de l’hélicoptère TIGRE pour lequel trois campagnes de tirs sont prévues. De plus, il est à noter que les évaluations des systèmes de communication et d’information (RITA V6.4, SYRACUSE III, NEB) solliciteront les brigades interarmes et les unités spécialisées. Enfin, la validation de la chaine ATLAS-Canon et les tests d’interopérabilité entre les systèmes ATLAS et MARTHA seront réalisés.
 
 <!-- p. 558 -->
-<!-- entete-page: 558 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 Par ailleurs, la STAT devra être en mesure, d’une part, d’assister les unités lors de la mise en service de nouveaux matériels et, d’autre part, de répondre aux urgences opérationnelles en matière d’équipement pour contribuer ainsi à l’adaptation réactive de nos forces terrestres engagées en opérations.
 
@@ -21216,7 +20677,6 @@ L’effectif global de la sous-action 93 est de 675 personnes, parmi lesquels 41
 - Télématique, bureautique, informatique : Télécommunications et transmissions : cette sous-catégorie regroupe les frais de téléphonie fixe ou mobile, ainsi que les dépenses auprès d’opérateurs ou de réseaux de communications, dont Internet. Achat et location de matériel informatique, de consommables et de fournitures générales et Entretien, maintenance, formation et prestations de service : pour cette catégorie de dépenses, l’ensemble du personnel, civil et militaire, a été pris en compte.
 
 <!-- p. 559 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 559 -->
 
 - Déplacements et transports : Transport et déplacement du personnel : cette sous-catégorie de coûts regroupe les crédits liés aux frais de déplacement du personnel militaire ou civil principalement dans le cadre des expérimentations conduites par la STAT, mais également dans celui des frais de déplacements liés à la mise en formation. 2. Crédits liés à la structure
 
@@ -21253,7 +20713,6 @@ Cette catégorie comprend les crédits dédiés à l’entretien du cadre de vie
 - Frais de communication, documentation et relations publiques : Les frais de communication, documentation et relations publiques comprennent :
 
 <!-- p. 560 -->
-<!-- entete-page: 560 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 - des dépenses d’abonnement, notamment pour satisfaire aux obligations réglementaires d’information du bureau du personnel civil, de la chancellerie (personnel militaire) et de la cellule prévention / infrastructure ;
 
@@ -21276,7 +20735,6 @@ a. Besoins opérationnels et unités concernées - Le centre d'expérimentations
 - Directement subordonnée au chef d’état major de la marine (CEMM), la commission permanente des programmes et des essais (CPPE) est une structure militaire mixte (Marine / DGA) dont la présidence est assurée par un officier général de marine. Elle dispose d'un effectif voisin de 20 personnes. Son rôle est de vérifier en toute indépendance que les programmes navals, qu'il s'agisse de bâtiments neufs, de systèmes nouveaux ou de modernisations sont conformes aux spécifications techniques et répondent au besoin militaire. Parallèlement, elle exerce le contrôle de l'État du pavillon au profit des navires en construction destinés à la marine ou subissant des modifications significatives. Ce contrôle consiste en l'attribution, par le président de la CPPE (agissant par délégation du CEMM), de permis de navigation sur la base d'avis émis par une commission appelée « commission de sécurité maritime » (CSM) pour les bâtiments de guerre de surface. Cette commission, dont la CPPE assure l'animation et le secrétariat, est composée de membres permanents et d'experts en matière de sécurité provenant d'organismes compétents du ministère. La notion de sécurité est alors considérée ici au sens large et englobe la sécurité classique, la sécurité nautique, l'habitabilité, la santé et sécurité au travail (SST) et la prévention de la pollution. Ce contrôle peut occasionnellement être exercé au profit de navires militaires destinés à l'export.
 
 <!-- p. 561 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 561 -->
 
 #### b. Activités principales prévues en 2009
 
@@ -21319,7 +20777,6 @@ Sur l’ensemble des crédits liés à l’homme :
 - Déplacements et transports : Transport et déplacement du personnel : les frais de déplacement sont liés essentiellement à la poursuite des essais des nouveaux bâtiments ou des bâtiments en sortie d’arrêt majeur, ainsi qu’aux missions liées au développement des nouveaux aéronefs de la marine. Ces dépenses seront en partie prises en charge par le programme 178 « Préparation et emploi des forces ». 2. Crédits liés à la structure
 
 <!-- p. 562 -->
-<!-- entete-page: 562 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p562-t181 pages=562 -->
 | Catégorie de coûts | Sous-catégorie de coûts | Prévisions de crédits 2009 AE CP | Volume | Unité d'œuvre | Ratio (en CP) |
@@ -21357,7 +20814,6 @@ Les crédits liés à la structure sont principalement positionnés au programme
 Ces dépenses correspondent majoritairement aux intérêts moratoires et taxes diverses.
 
 <!-- p. 563 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 563 -->
 
 ### SOUS-ACTION n° 95 : Soutien - Expérimentation Air
 
@@ -21394,7 +20850,6 @@ Les principales expérimentations programmées pour 2009 concernent :
 - le début des travaux concernant le système SDCA (déplacements nombreux aux Etats-Unis).
 
 <!-- p. 564 -->
-<!-- entete-page: 564 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -21447,7 +20902,6 @@ Les différents travaux menés au CEAM engendrent de nombreuses visites de hauts
 <!-- /tableau -->
 
 <!-- p. 565 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 565 -->
 
 ### COÛTS SYNTHÉTIQUES
 
@@ -21506,7 +20960,6 @@ Les différents travaux menés au CEAM engendrent de nombreuses visites de hauts
 Cette sous-action regroupe les dépenses supportées par la Grande-Bretagne pour la production et les modifications décidées en commission internationale de modification de 48 hélicoptères SA 330 PUMA et de 282 hélicoptères SA 341 Gazelle britanniques.
 
 <!-- p. 566 -->
-<!-- entete-page: 566 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 De par sa nature, elle n’est pas dotée en LFI. Les crédits nécessaire sont mis en place en cours de gestion sur le programme « Equipement des forces » par les pays concernés. Les crédits transférés les années de gestion précédentes et non consommés sont reportés sur l’année suivante. Les prévisions de rattachement de crédits par voie de fonds de concours et d’attributions de produits s’élèvent à 1 M€  pour 2009. SOUS-ACTION n° 97 : Programmes civils
 
@@ -21515,7 +20968,6 @@ De par sa nature, elle n’est pas dotée en LFI. Les crédits nécessaire sont 
 Cette sous-action regroupe principalement les dépenses au profit de la direction des douanes et des droits indirects (DGDDI) et de la direction de la défense et de la sécurité civile (DDSC). Elle concerne aussi l’acquisition et le maintien en condition opérationnelle d’hélicoptères neufs pour la réalisation de missions de service public au profit du Pays d’Outre Mer (POM) de Polynésie française. Les travaux à réaliser sont : DGDDI : acquisition et maintien en condition opérationnelle d’hélicoptères, DDSC : acquisition et modification d’hélicoptères, acquisition et maintien en condition opérationnelle d’un entraîneur d’hélicoptère ; achats de JVN (jumelles de vision nocturne), POM Tahiti : acquisition et maintien en condition opérationnelle de 2 hélicoptères neufs. Cette sous-action est créée de manière transitoire en l’absence d’ordonnateurs civils correspondants. De par sa nature, elle n’est pas dotée en LFI. Les crédits nécessaires sont mis en place en cours de gestion sur le programme « Equipement des forces » par transfert de crédits entre programmes LOLF. Les crédits transférés les années de gestion précédentes et non consommés sont reportés sur l’année suivante.
 
 <!-- p. 567 -->
-<!-- entete-page: PLF 2009 ANALYSE DES COÛTS Programme n° 146 Équipement des forces 567 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -21594,7 +21046,6 @@ Parts étrangères et programmes civils
 ### DU MONDE COMBATTANT
 
 <!-- p. 568 -->
-<!-- entete-page: 568 Équipement des forces Programme n° 146 ANALYSE DES COÛTS PLF 2009 -->
 
 <!-- tableau id=p568-t184 pages=568 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -21639,7 +21090,6 @@ Le programme « Équipement des forces » comprend cinq actions de politique pub
 - du montant des crédits du fonds spécial de pensions des ouvriers des établissements industriels de l'Etat (FSPOEIE). Ce montant est réparti sur les autres programmes selon une clé établie au prorata des effectifs des personnels ouvriers.
 
 <!-- p. 569 -->
-<!-- entete-page: PLF 2009 ANALYSE DES COÛTS Programme n° 146 Équipement des forces 569 -->
 
 - la sous-action ''investissements pour les opérations d'armement'' (soutien intra programme) qui regroupe les investissements propres des directions des essais et de l'expertise technique (hors personnel et fonctionnement, soutien), est ventilée sur les cinq actions d'équipement des forces, au prorata de leurs crédits respectifs ;
 

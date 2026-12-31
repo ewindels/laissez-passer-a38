@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -79,7 +78,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: LA POLITIQUE TRANSVERSALE -->
 
 # Sécurité routière
 
@@ -88,7 +86,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## SÉCURITÉ ROUTIÈRE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Sécurité routière DPT LA POLITIQUE TRANSVERSALE PLF 2020 -->
 
 ## LISTE DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -120,10 +117,8 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2020 LA POLITIQUE TRANSVERSALE Sécurité routière DPT 9 -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Sécurité routière DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2020 -->
 
 # PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE
 
@@ -168,7 +163,6 @@ La politique de sécurité routière vise à prévenir les accidents de la route
 - Le ministère des outre-mer veille à la bonne prise en compte des spécificités des territoires ultramarins dans le suivi des enjeux et l’aide à l’amélioration de la sécurité.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Sécurité routière DPT 11 -->
 
 La coordination interministérielle est assurée par le Comité interministériel de la sécurité routière (CISR) qui, présidé par le Premier ministre, fixe les orientations en matière de sécurité routière.
 
@@ -199,7 +193,6 @@ Le CISR du 9 janvier 2018 a retenu 18 mesures qui s’articulent essentiellement
 - l’engagement de chaque citoyen en faveur de la sécurité routière ;
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Sécurité routière DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2020 -->
 
 - la protection de l’ensemble des usagers de la route.
 
@@ -228,7 +221,6 @@ Le Conseil national de la sécurité routière (CNSR) s’est réuni le 9 juille
 ## Ainsi, la plupart des mesures du CISR impliquant l’adoption d’une disposition législative sont intégrées au projet de loi
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Sécurité routière DPT 13 -->
 
 d’orientation des mobilités (LOM). Il s’agit notamment de l’invisibilité temporaire de certains contrôles routiers par les forces de l’ordre sur les applications communautaires d’aide à la conduite ou de la suspension du permis de conduire en cas d’infraction commise en même temps que l’usage du téléphone portable tenu en main.
 
@@ -249,7 +241,6 @@ La tenue en main du téléphone pendant la conduite et plus généralement l’u
 À l’avenir, comme prévu dans un article de la Loi dite «  LOM » (Loi d’Orientation des Mobilités), les forces de l’ordre pourront retenir le permis de conduire d’une personne sanctionnée pour conduite avec usage de téléphone tenu en main dès lors qu’en même temps est commise une infraction menaçant la vie d’autrui.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Sécurité routière DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2020 -->
 
 En outre, sont récemment apparus dans l’espace public, des engins de déplacement personnels (EDP) motorisés comme les trottinettes électriques, monoroues, gyropodes, etc. Un décret est actuellement en cours de finalisation pour donner un cadre juridique aux EDP motorisés et interdire leur utilisation sur les trottoirs.
 
@@ -300,7 +291,6 @@ OBJECTIF DPT-2839 : Améliorer la sécurité des infrastructures de transport
 OBJECTIF DPT-2840 : Améliorer la sécurité des véhicules
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Sécurité routière DPT 15 -->
 
 ## LA LUTTE CONTRE LE NON-RESPECT DU CODE DE LA ROUTE
 
@@ -317,7 +307,6 @@ de la route
 OBJECTIF DPT-1698 : Assurer l'efficacité du procès-verbal électronique au sein des services de l'État
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Sécurité routière DPT LA RÉDUCTION DE L'ACCIDENTALITÉ ROUTIÈRE PLF 2020 -->
 
 # AXE 1 : LA RÉDUCTION DE L'ACCIDENTALITÉ ROUTIÈRE
 
@@ -354,7 +343,6 @@ Afin d’orienter à la baisse les accidents de la circulation routière, la gen
 - une communication externe choisie, afin d’étendre l’impact des contrôles et d’en faciliter la compréhension par le public.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2020 LA RÉDUCTION DE L'ACCIDENTALITÉ ROUTIÈRE Sécurité routière DPT 17 -->
 
 ## INDICATEUR P207-831-832
 
@@ -394,7 +382,6 @@ Il s’avère que les vitesses moyennes pratiquées par les véhicules légers (
 Un an après cette mise en œuvre, les premiers résultats constatés sur le réseau concerné et comparés à la moyenne des années 2013 à 2017 permettent de constater que 206 vies ont été épargnées sur le réseau hors agglomération hors autoroutes, alors que le reste du réseau enregistre 37 tués de plus. Si le réseau hors agglomération hors autoroutes avait suivi la même évolution que le reste du réseau, on aurait enregistré 270 tués de plus sur un an.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Sécurité routière DPT LA RÉDUCTION DE L'ACCIDENTALITÉ ROUTIÈRE PLF 2020 -->
 
 ## INDICATEUR P176-2197-14052
 
@@ -453,7 +440,6 @@ La détermination de ces facteurs d’accidents passe par l’analyse des bullet
 Au sein de la DSR, l’Observatoire national interministériel de sécurité routière (ONISR) pilote les études d’accidentalité routière ce qui peut l’amener à solliciter les services de l’Institut français des sciences et technologies des transports, de l’aménagement et des réseaux (IFSTTAR), du Centre d’études et d’expertise pour les risques, l’environnement, la mobilité et l’aménagement (CEREMA) ou d’autres organismes de recherche.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2020 LA RÉDUCTION DE L'ACCIDENTALITÉ ROUTIÈRE Sécurité routière DPT 19 -->
 
 ## 1- Les bulletins d’analyse des accidents corporels de la circulation (BAAC)
 
@@ -478,7 +464,6 @@ Le non-port de la ceinture de sécurité reste un enjeu important. Sur la pério
 Les facteurs d’accident qui ont été ainsi répertoriés par les forces de l’ordre vont permettre d’orienter les études et recherches en accidentologie.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Sécurité routière DPT LA RÉDUCTION DE L'ACCIDENTALITÉ ROUTIÈRE PLF 2020 -->
 
 ## 2. Le programme de recherche de la Délégation à la sécurité routière (DSR) piloté par l’ONISR
 
@@ -535,7 +520,6 @@ La DSR lance ainsi un appel à projets qui s’adresse à toutes les communauté
 Les études et recherches retenues à l’issue de cet appel à projets sont soutenues par le programme 207 « Sécurité et éducation routières » et le programme 751 « Structures et dispositifs de sécurité routière ».
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2020 LA RÉDUCTION DE L'ACCIDENTALITÉ ROUTIÈRE Sécurité routière DPT 21 -->
 
 ## 3 Les travaux de recherche réalisés par l’Institut français des sciences et technologies des transports, de l’aménagement et des réseaux (IFSTTAR)
 
@@ -568,7 +552,6 @@ L’essentiel du champ de la santé, de l’accessibilité, du confort et de la 
 - l’évaluation et aide à la décision en matière de transport ;
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Sécurité routière DPT LA RÉDUCTION DE L'ACCIDENTALITÉ ROUTIÈRE PLF 2020 -->
 
 - les facteurs d’insécurité routière primaire et les interactions personne-machine ;
 
@@ -611,7 +594,6 @@ Les projets en cours sont les suivants :
 - GT – Psychotec (2017-2020) : le groupe de travail a pour objectif d’améliorer la réalisation des examens psychotechniques du permis de conduire. Les travaux menés sous la coordination de l’IFSTTAR devront permettre d’établir la liste des tests psychotechniques prévus en annexe 1 de l’arrêté du 26 août 2016. L’IFSTTAR assure également la mise en réseau des acteurs des examens psychotechniques (psychologues réalisant ces examens, médecins agréés utilisant les avis formulés au cours de ces examens, développeurs et éditeurs de tests lorsque ce sera nécessaire) en vue de mieux les fédérer. Enfin, ce projet permettra d’identifier des besoins en matière de recherche autour des examens psychotechniques ;
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2020 LA RÉDUCTION DE L'ACCIDENTALITÉ ROUTIÈRE Sécurité routière DPT 23 -->
 
 - ESRA 2018 (2018-2021) : le projet E-Survey of Road Users' Attitudes ;
 
@@ -650,7 +632,6 @@ Les projets en cours sont les suivants :
 - Sanuit-Trauma : le projet porte sur l’analyse des disparités socioterritoriales du risque routier, en zone urbaine, périurbaine ou rurale, à partir du fichier BAAC. Des propositions de mesures préventives ou correctives seront discutées pour les différentes populations et/ou territoires cibles ;
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Sécurité routière DPT LA RÉDUCTION DE L'ACCIDENTALITÉ ROUTIÈRE PLF 2020 -->
 
 - Ampère (« Apprentissage de la Maîtrise et de la Pratique des Engins à Roues à l’Ecole ») : il s’agit d’évaluer les actions pour éduquer aux compétences de maniabilité, de sécurité et de citoyenneté ;
 
@@ -689,7 +670,6 @@ Parmi les travaux en cours, on peut citer :
 - Formation TAIEX : c’est une formation à la sécurité routière organisée par l’Union européenne (Programme Taiex) et le Ministère des transports tunisiens ;
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2020 LA RÉDUCTION DE L'ACCIDENTALITÉ ROUTIÈRE Sécurité routière DPT 25 -->
 
 - Safer-LC SAFER « Level Crossing by integrating and optimizing road-rail infrastructure management and design » (2017/2020) : SAFER-LC vise à développer des solutions efficaces qui permettront d’améliorer la sécurité aux passages à niveau (technologie et procédures d’exploitation) ;
 
@@ -716,7 +696,6 @@ Par ailleurs, l’IFSTTAR soutient les projets internes suivants :
 - Projet fédérateur Voyageur virtuel : l’objectif de ce projet porté par l’IFSTTAR est de simuler l’humain dans son environnement pour anticiper les impacts de la mobilité de demain. La mobilité actuelle est en forte évolution du fait des formes nouvelles qu’elle prend (mobilité partagée, multimobilité) ou qu’elle pourra prendre (mobilité coopérative, robot mobilité). Si la technologie est souvent à l’origine des changements, l’homme influe de façon majeure sur le développement ou l’abandon de systèmes technologiques, leur fiabilité et sécurité d’emploi. Ainsi pour prédire la mobilité de demain, une approche virtuelle centrée sur l’homme sera un apport incontestable. Aussi, il est proposé un projet fédérateur centré sur l’humain et le numérique. La question posée est comment les individus, usagers des transports et acteurs de leur mobilité, vont choisir, s’adapter et transformer les nouveaux modes de déplacement. L’arrivée de véhicules à différents niveaux de délégation de conduite, qui d’ici 2030 pourraient être totalement autonomes, et le développement de nouveaux modes de mobilité (partagés, fractionnés, collectifs, etc.) ainsi que d’aménagements adaptés vont avoir un impact sur les comportements et les usages qu’il est important d’anticiper. Passer d’une situation de maîtrise du véhicule par l’homme à celle de « délégation totale » n’est pas sans frein et sans risque.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Sécurité routière DPT LA RÉDUCTION DE L'ACCIDENTALITÉ ROUTIÈRE PLF 2020 -->
 
 ## 3.5. Les autres contributions de l’IFSTTAR en sécurité routière
 
@@ -741,7 +720,6 @@ Dans le cadre de la mise en œuvre du contrat d’objectifs et de performance en
 - Séminaire de clôture de l’opération de recherche avec le CEREMA : Messigéo concernant la gestion et la régulation du trafic
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2020 LA RÉDUCTION DE L'ACCIDENTALITÉ ROUTIÈRE Sécurité routière DPT 27 -->
 
 D’ici la fin de l’année 2019, il est prévu 3 séminaires d’appui aux politiques publiques en lien avec la sécurité routière :
 
@@ -792,7 +770,6 @@ Le programme d’action du CEREMA s’inscrit dans l’objectif 2 de par les ac
 - Production de guides et fiches Zones de Circulation Apaisée (ZCA) : assurer le portage du programme « Une voirie pour tous » qui vise l’animation et l’échange et la diffusion des savoir et savoir-faire pour le milieu urbain dans chaque région sous l’égide de la Coordination interministérielle pour le développement de l’usage du vélo (Ciduv), capitaliser les bonnes pratiques en matière d’aménagement, mener une veille constante, en lien avec les partenaires, sur les questions ou difficultés liées au partage de la voirie et de l’espace public, afin de travailler sur des solutions adaptées ;
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Sécurité routière DPT LA RÉDUCTION DE L'ACCIDENTALITÉ ROUTIÈRE PLF 2020 -->
 
 - Accompagner les collectivités dans leur connaissance de l’accidentalité sur les réseaux dont elles sont gestionnaires et où elles disposent d’un pouvoir de police ;
 
@@ -825,7 +802,6 @@ Pour fédérer des compétences complémentaires, l’ONISR développe ses parte
 Ainsi, le projet GAZEL, en coopération avec l’Université de Bordeaux [équipe « Injury Epidemiology, Transport, Occupation - IETO »] a pour objectif de décrire et de comprendre les interactions entre l’insécurité routière et la santé chez les conducteurs vieillissants. Elle participe à la définition d’actions de préventions et à l’élaboration de réglementations efficaces et équitables. Ces travaux seront réalisés à partir du suivi et de l’analyse des données issues de la cohorte épidémiologique GAZEL, créée en 1989 par l’INSERM, constituée de 20 000 agents volontaires d’EDF et de GDF âgés de 35 à 50 ans qui appartiennent aujourd’hui à la catégorie des seniors.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2020 LA RÉDUCTION DE L'ACCIDENTALITÉ ROUTIÈRE Sécurité routière DPT 29 -->
 
 De même, le projet TEVU [Tête vulnérable] mené par l’Université de Strasbourg [équipe biomécanique] et achevé en 2017 a permis d’établir et de quantifier selon la vitesse d’impact, le risque de traumatisme crânien qu’encourent les usagers vulnérables [piétons et cyclistes] impliqués dans différentes configurations types d’accident en milieu urbain.
 
@@ -852,7 +828,6 @@ Enfin, l’Organisation Mondiale de la Santé [OMS] suit l’évolution de l’a
 Un comité des experts a été constitué afin d’apporter un éclairage scientifique et technique aux travaux et recommandations du Conseil national de la sécurité routière [CNSR]. Ses principales missions consistent à :
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Sécurité routière DPT LA RÉDUCTION DE L'ACCIDENTALITÉ ROUTIÈRE PLF 2020 -->
 
 - identifier des pistes d’actions scientifiquement étayées ;
 
@@ -891,7 +866,6 @@ Le Registre du Rhône recense l’ensemble des victimes d’accidents de la ci
 Cette démarche est intensifiée dans le cadre de la procédure d’appel à projets engagée par l’ONISR. La priorité est donnée aux travaux d’évaluation s’orientant vers les dispositifs contribuant à faire diminuer l’accidentalité des publics cibles [usagers vulnérables, des jeunes et des seniors] ou liée à des comportements dangereux [vitesse, alcool, stupéfiants]. Elle est également donnée aux projets prenant en compte des périmètres ministériels différents, la politique de sécurité routière étant interministérielle [intérieur, transports, justice, santé, travail, éducation].
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2020 L'ÉDUCATION ROUTIÈRE À TOUS LES ÂGES Sécurité routière DPT 31 -->
 
 # AXE 2 : L'ÉDUCATION ROUTIÈRE À TOUS LES ÂGES
 
@@ -936,7 +910,6 @@ L’apprentissage des règles de sécurité routière par les élèves relève d
 À tous les échelons, académique, départemental, interdegrés, interétablissements et dans l’établissement, le comité d’éducation à la santé et à la citoyenneté (CESC) est une instance particulièrement adaptée, donc à privilégier, pour définir et impulser les actions éducatives. La circulaire n° 2016-114 du 10 août 2016 relative aux orientations générales pour les CESC a permis de réaffirmer l’importance de mener des actions éducatives impliquant l’ensemble des membres de la communauté éducative ainsi que les partenaires de l’éducation nationale.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Sécurité routière DPT L'ÉDUCATION ROUTIÈRE À TOUS LES ÂGES PLF 2020 -->
 
 Une convention-cadre de partenariat, signée le 6 septembre 2016, renforce la collaboration entre la direction générale de l’enseignement scolaire (DGESCO) et la délégation à la sécurité routière (DSR) dans le domaine de la sensibilisation, de la prévention et de l’ESR des enfants et des jeunes scolarisés. Cette collaboration se traduit par la participation concertée dans plusieurs domaines :
 
@@ -973,7 +946,6 @@ L’APER a fait l’objet d’une rénovation définie par la circulaire n° 20
 Un document pédagogique d’accompagnement, disponible sur Éduscol, a été élaboré et mis à disposition des enseignants. Il propose une progressivité des apprentissages du cycle 1 au cycle 3 et des compétences prévues par les programmes scolaires ainsi qu’une série de situations et de projets possibles à mettre en œuvre.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2020 L'ÉDUCATION ROUTIÈRE À TOUS LES ÂGES Sécurité routière DPT 33 -->
 
 L’APER, et plus généralement l’ESR chez les plus jeunes (cycles 1, 2 et 3), a fait l’objet d’une étude menée entre 2016 et 2018 par l’institut français des sciences et technologies du transport, de l’aménagement et des réseaux (IFSTTAR), dans le cadre de la convention de partenariat entre la DGESCO et la DSR. Cette étude évalue, d’une part, les conditions de mise en œuvre de l’ESR à l’école primaire et, d’autre part, les effets de cette éducation sur les comportements des élèves.
 
@@ -1008,7 +980,6 @@ Afin de généraliser les actions d’ESR à l’ensemble des lycées et des for
 Afin d’accompagner les équipes et en complément des personnes-ressources au sein de l’établissement, du département ou de l’académie, une mallette pédagogique dématérialisée a été créée et est disponible sur le site
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Sécurité routière DPT L'ÉDUCATION ROUTIÈRE À TOUS LES ÂGES PLF 2020 -->
 
 Éduscol. Cette mallette comprend notamment une sélection d’outils opérationnels et de ressources accompagnés de fiches pédagogiques. La délégation à la sécurité routière (DSR) a également élaboré un outil intégré à cette mallette dématérialisée.
 
@@ -1043,7 +1014,6 @@ Ce projet national bénéficie d’un soutien partenarial important qui permet d
 En 2019, 27 424 élèves relevant de 1 454 classes ont participé à cette manifestation, 28 académies étaient représentées. L’édition 2019 de la semaine nationale de la marche et du vélo à l’école et au collège a été l’occasion de lancer le « savoir rouler à vélo » (SRAV).
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2020 L'ÉDUCATION ROUTIÈRE À TOUS LES ÂGES Sécurité routière DPT 35 -->
 
 Cette mesure a été annoncée dans le cadre du Comité Interministériel à la Sécurité Routière (CISR), présidé par le Premier ministre, le 9 janvier 2018 et a été reprise dans le cadre du « Plan Vélo et mobilités actives », lancé le vendredi 14 septembre 2018.
 
@@ -1080,7 +1050,6 @@ La préfecture de police renforce par ailleurs les actions en direction des étu
 En dehors du cadre strictement scolaire, le ministère chargé des sports (programme 219) accompagne la mise en place d’actions auprès de divers publics, notamment les jeunes, afin de les sensibiliser aux dangers de la route.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Sécurité routière DPT L'ÉDUCATION ROUTIÈRE À TOUS LES ÂGES PLF 2020 -->
 
 Les principales fédérations mobilisées sont la fédération française du sport automobile, de motocyclisme, de cyclisme, de cyclotourisme, de triathlon, l’UFOLEP ainsi que d’autres fédérations multisports et affinitaires au travers des clubs qui leur sont affiliées localement.
 
@@ -1113,7 +1082,6 @@ La fédération française de cyclisme s’inscrit aussi pleinement dans la sens
 Le soutien global aux différents projets intégrant des actions de sensibilisation des jeunes usagers est de 200  000 € pour 2019. La quote-part en lien avec les actions de sécurité routière est de 10 %, soit 20 000 €.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2020 L'ÉDUCATION ROUTIÈRE À TOUS LES ÂGES Sécurité routière DPT 37 -->
 
 L’UFOLEP assure la promotion des mobilités actives et du savoir rouler en déployant une offre d’éducation aux mobilités actives à travers deux programmes éducatifs de l’UFOLEP : le savoir rouler et l’attrait du vélo et du VTT.
 
@@ -1152,7 +1120,6 @@ En outre, il s’agit aussi d’une opportunité pour certains mineurs de réuss
 En amont de l’obtention de ces examens, la direction de la protection judiciaire de la jeunesse (DPJJ) contribue à ce que les mineurs pris en charge remplissent les conditions nécessaires à la réinscription au sein d’un parcours de formation. À titre d’exemple, l’accord-cadre signé le 7 juin 2011 avec la direction du service national et la direction de l’administration pénitentiaire poursuit cet objectif. En effet, ce protocole fixe le cadre d’organisation des journées « défense et citoyenneté en milieu carcéral et en milieu ouvert » pour les jeunes recensés de 16 à 25 ans. Cette démarche leur permet d’être en règle avec les obligations du code du service national avant la fin de leur prise en charge ou de leur temps de détention, et de pouvoir débuter immédiatement après l’ensemble des démarches d’insertion. Le passage d’examens et de concours soumis à l’autorité publique, dont font partie les attestations et brevets de sécurité routière ainsi que le permis de conduire, s’inscrit dans le processus de réinsertion.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Sécurité routière DPT L'ÉDUCATION ROUTIÈRE À TOUS LES ÂGES PLF 2020 -->
 
 Les cours d’apprentissage de la conduite pour les jeunes pris en charge peuvent être mis en œuvre par des personnels de la DPJJ titulaires du brevet pour l’exercice de la profession d’enseignant de la conduite automobile et de la sécurité routière (BEPECASER) ou en partenariat avec des auto-écoles. Les actions de formation des professionnels sont proposées par l’école nationale de protection judiciaire de la jeunesse (ENPJJ) dans les pôles territoriaux de formation (PTF) : une session de formation permet l’accompagnement des jeunes pris en charge dans la préparation à l’ASR.
 
@@ -1175,7 +1142,6 @@ Cette manifestation menée conjointement par le CEF et l’association de préve
 À la DIRPJJ Île-de-France/outre-mer, la DT de Paris peut être amenée à faire intervenir, dans le cadre des Dialogues Citoyens qu’elle pilote, l’association des familles des traumatisés crâniens (AFTC). Le film de présentation des accidentés de la route, les témoignages apportés par les bénévoles de l’association et la mise en situation avec le port des lunettes de simulation drogues et alcool, permettent de faire accéder les jeunes à la notion de danger inhérent à tout comportement irresponsable, au nécessaire respect des règles de bonne conduite et à l’empathie vis-à-vis des personnes blessées et de leurs proches.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2020 L'ÉDUCATION ROUTIÈRE À TOUS LES ÂGES Sécurité routière DPT 39 -->
 
 Les manifestations nationales éducatives et sportives de la PJJ (challenge Michelet et Trophée sport aventure) proposent également chaque année des ateliers de sensibilisation et d’éducation à la sécurité routière (voiture tonneau, test de conduite de voiture et/ou deux roues sur simulateur, clip de prévention, parcours avec lunettes de simulation d’alcoolémie/drogues).
 
@@ -1200,7 +1166,6 @@ Cependant, la réduction du délai d’attente est tributaire pour une part non 
 Une nouvelle réforme du permis de conduire a été annoncée le 2 mai 2019 par le Premier ministre afin de permettre un meilleur accès à un permis de conduire moins cher. Cette réforme, qui s’articule autour de dix mesures, vise à moderniser l’apprentissage de la conduite (abaissement de l’âge pour passer le permis dans le cadre de l’apprentissage anticipé de la conduite, développement de l’usage des simulateurs, et de l’apprentissage sur boîte automatique.), à permettre un passage plus simple et rapide du permis de conduire (modernisation de l’inscription à l’examen expérimentée en janvier 2020 dans cinq départements en Occitanie, mise en place d’une plateforme gouvernementale dédiée au choix de son auto-école, création d’un livret numérique de suivi de la formation), et à favoriser de nouveaux modes d’apprentissage de la conduite (développement de la conduite encadrée, favoriser l’accès à la conduite supervisée, adaptation des questions du Code de la route). Pour le passage de l’épreuve théorique de l’examen du permis de conduire, un accès à une plateforme de formation et un droit de passage de l’examen seront offerts aux participants au service national universel (SNU). Enfin, la mise en place d’un livret d’apprentissage numérique permettra un meilleur suivi de la formation des élèves.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Sécurité routière DPT L'ÉDUCATION ROUTIÈRE À TOUS LES ÂGES PLF 2020 -->
 
 Le programme 207 « Sécurité et éducation routières » intervient également pour mettre en place un continuum éducatif efficace, cohérent et de qualité dans le cadre de l’éducation en milieu scolaire.
 
@@ -1223,7 +1188,6 @@ Par ailleurs, le dispositif de la caution publique est entré en vigueur en sept
 Dans ce nouveau cadre, l’objectif est de financer, en 2020, 180 680 prêts, dont 109 000 prêts initiaux.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2020 L'ÉDUCATION ROUTIÈRE À TOUS LES ÂGES Sécurité routière DPT 41 -->
 
 ## La mise en œuvre de la formation complémentaire dite « post permis » pour les conducteurs novices.
 
@@ -1279,7 +1243,6 @@ La réforme de juin 2014 s’est traduite notamment par la mise en place d’un 
 [^2]: 2 — Coût unitaire d’obtention du permis de conduire
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Sécurité routière DPT L'ÉDUCATION ROUTIÈRE À TOUS LES ÂGES PLF 2020 -->
 
 Une nouvelle réforme du permis de conduire a été engagée en 2019 pour permettre un meilleur accès à un permis de conduire moins cher. Cette réforme, qui s’articule autour de dix mesures vise à moderniser l’apprentissage de la conduite (abaissement de l’âge pour passer le permis dans le cadre de l’apprentissage anticipé de la conduite, développement de l’usage des simulateurs, de l’apprentissage sur boîte automatique...), à permettre un passage plus simple et rapide du permis de conduire (modernisation de l’inscription à l’examen expérimentée en janvier 2020 dans cinq départements en Occitanie, mise en place d’une plateforme gouvernementale dédiée au choix de son auto-école, création d’un livret numérique de suivi de la formation), à favoriser de nouveaux modes d’apprentissage de la conduite (développement de la conduite encadrée, favoriser l’accès à la conduite supervisée, adaptation des questions du Code de la route). Enfin, dans le cadre du service national universel, les jeunes bénéficieront d’une formation gratuite au code de la route et de la gratuité du premier passage à l’examen théorique général.
 
@@ -1306,7 +1269,6 @@ Le système du permis à points, entré en vigueur le 1er juillet 1992, constitu
 Le système de retrait et de reconstitution de points, proportionnel à la gravité des infractions commises, permet aux conducteurs contrevenants de mesurer les conséquences de leurs comportements et des risques qu’ils prennent au volant.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2020 L'ÉDUCATION ROUTIÈRE À TOUS LES ÂGES Sécurité routière DPT 43 -->
 
 L’intérêt pédagogique de ce dispositif reste conditionné par la pertinence des informations effectivement délivrées aux auteurs des infractions au Code de la route donnant lieu à un retrait de points. À ce titre, le Code de la route (articles R. 223-3 et s.) prévoit l’envoi de différents types de courriers destinés à assurer l’information du titulaire du permis de conduire sur l’évolution du nombre de points affectés à son dossier à la suite du retrait ou de la restitution de points.
 
@@ -1329,7 +1291,6 @@ L’instruction des dossiers de droits à conduire est menée en préfecture, ma
 Depuis le 6 novembre 2017, dans un contexte de profonde mutation liée au plan préfectures nouvelle génération, l’instruction des dossiers est effectuée au niveau de l’un des 23 centres d’expertise et de ressources titres (CERT) dédiés aux droits à conduire. Les CERT constituent des structures d’instruction de titres à compétence supra-départementale. En pratique, 17 CERT sont dédiés aux permis de conduire, 5 CERT traitent des certificats d’immatriculation des véhicules et 1 CERT est spécialisé dans l’échange des permis étrangers.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Sécurité routière DPT L'ÉDUCATION ROUTIÈRE À TOUS LES ÂGES PLF 2020 -->
 
 L’objectif retenu permet de souligner les évolutions du comportement des conducteurs contrevenants en matière de sécurité routière. Celles-ci se traduisent notamment par le nombre de retraits et de restitutions de points opérés dans les dossiers des titulaires de permis de conduire et sont matérialisées par les lettres correspondantes adressées à ces conducteurs. L’évolution du nombre de lettres de retrait et de restitution de points et la ventilation en deux sous-indicateurs permettent d’effectuer, selon les différents types de courriers, des corrélations entre les retraits et les restitutions de points, autrement dit entre les volets sanction et prévention de la politique de sécurité routière.
 
@@ -1377,7 +1338,6 @@ Si l’éducation à la sécurité routière doit être engagée dès le plus je
 L’éducation à la sécurité routière concerne donc l’ensemble des usagers de la route (pas seulement les conducteurs), du plus jeune âge jusqu’à la fin de la vie. À côté de l’action indispensable des milieux associatifs et professionnels sur le sujet, les pouvoirs publics doivent donc développer et promouvoir les rendez-vous entre l’éducation routière et les usagers tout au long de leur vie (campagnes de communication, stage de sensibilisation à la sécurité routière, projet de post-permis pour les conducteurs novices).
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2020 L'ÉDUCATION ROUTIÈRE À TOUS LES ÂGES Sécurité routière DPT 45 -->
 
 Dès lors, parallèlement à la mobilisation de l’opinion publique et des élus locaux, l’efficacité de l’action de l’État dans la lutte contre l’insécurité et la délinquance routières doit être renforcée par une stratégie de communication gouvernementale orientée vers la prévention, l’éducation et l’information pour mieux favoriser les changements de comportements. À ce titre, le programme 207 « Sécurité et éducation routière » finance des actions de communication qui se traduisent notamment par la réalisation de campagnes de communication et d’information diffusées sur différents médias (télévision, radio, presse, affichage et internet).
 
@@ -1402,7 +1362,6 @@ En 2017, ceux-ci ont été invités à élaborer pour la période 2018-2022, un
 Quatre enjeux ont été retenus au niveau national et doivent être impérativement repris dans les DGO  : le risque routier professionnel, la conduite après usage de substances psychoactives (alcool et stupéfiants), les jeunes et les seniors.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Sécurité routière DPT L'ÉDUCATION ROUTIÈRE À TOUS LES ÂGES PLF 2020 -->
 
 Néanmoins, des enjeux locaux pourront venir compléter ces enjeux nationaux, tels que la vitesse, les distracteurs ou les deux-roues motorisés.
 
@@ -1439,7 +1398,6 @@ La Gendarmerie nationale (programme 152 « Gendarmerie nationale ») participe
 Il s’agit d’une part, de renseigner, rassurer, et aider les usagers de la route et, d’autre part, de cibler les conducteurs qui ne respectent pas la réglementation. Ces actions reposent avant tout sur une présence visible des gendarmes sur les itinéraires les plus fréquentés, et les plus accidentogènes. Il s’agit également de participer à des conférences ou à des animations relatives à la sécurité routière. Les militaires de la gendarmerie participent aussi à des actions de prévention menées dans le cadre des contrats locaux de sécurité et de prévention de la délinquance.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2020 L'ÉDUCATION ROUTIÈRE À TOUS LES ÂGES Sécurité routière DPT 47 -->
 
 ## OBJECTIF DPT-2838
 
@@ -1478,7 +1436,6 @@ Des actions spécifiques sont conduites auprès des conducteurs de deux-roues mo
 Concernant les piétons, la gendarmerie intervient essentiellement dans le cadre du « permis piéton » délivré aux jeunes enfants du primaire pour éveiller leur sens de la responsabilité (itinéraires dédiés). Concernant les seniors, des interventions ciblées peuvent conduire les unités à compléter les actions déjà mises en œuvre par la Prévention Routière et certaines sociétés d’assurance.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Sécurité routière DPT L'ÉDUCATION ROUTIÈRE À TOUS LES ÂGES PLF 2020 -->
 
 Parallèlement, l’opération « tranquillité seniors », d’abord destinée à prévenir les actes de délinquance à l’encontre des personnes âgées, est également devenue le cadre d’interventions sur  la sécurité routière (remises à niveau sur le Code de la route et sensibilisation sur les effets secondaires de la prise de médicaments).
 
@@ -1505,7 +1462,6 @@ La formation des officiels internationaux fluctue selon la périodicité de reno
 La formation des représentants au sein des CDSR améliore la pertinence de leurs interventions. Les modifications règlementaires nécessitent des réactualisations des connaissances régulières.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2020 L'ÉDUCATION ROUTIÈRE À TOUS LES ÂGES Sécurité routière DPT 49 -->
 
 La sécurisation des pratiques porte également sur les équipements de protection individuelle qui font l’objet d’une attention particulière pour réduire les atteintes à l’intégrité physique des pilotes en cas de chocs. La Fédération soutient des études visant à améliorer la protection des pilotes (colliers cervicaux avec le laboratoire de biomécanique de Marseille, casque avec l’Université de Strasbourg). La FFM participe au financement de ces études.
 
@@ -1536,14 +1492,12 @@ Dans le cadre d’un partenariat avec Green Cycling, une opération sera conduit
 Le soutien au global aux différents projets intégrant des actions de prévention et sécurisation des pratiques est de 60 000 € pour 2019. La quote-part en lien avec les actions de sécurité routière est de 10 % soit 6 000 €.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Sécurité routière DPT L'ÉDUCATION ROUTIÈRE À TOUS LES ÂGES PLF 2020 -->
 
 Par ailleurs, fin 2018, un avenant a été financé à hauteur de 15 800 € pour assurer la sécurité des courses cyclistes lors des manifestations sportives sur la voie publique afin de financer une formation à destination des motards signaleurs.
 
 Des coordinations de la sécurité routière ont initié à partir de 2013, l’opération « La route se partage » sur le Tour de Bretagne cycliste (Programme 207). Cette opération répond à une attente forte des cyclistes, dans le domaine de la sécurité routière et invite les conducteurs de véhicules motorisés et les cyclistes à modifier leurs comportements pour un respect mutuel entre tous les usagers de la route. Depuis 2015, avec la signature d’une convention entre la DSR et Amaury Sport Organisation, le Tour de France cycliste accueille cette opération qui bénéfice ainsi d’une vitrine importante. L’action essentielle consiste en l’animation de stands sur les différentes étapes. En 2019, la quasi-totalité des coordinations de sécurité routière a intégré le dispositif, ce qui représente 34 stands sur l’intégralité du Tour de France.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2020 LE RENFORCEMENT DE LA SÉCURITÉ DES INFRASTRUCTURES ROUTIÈRES ET DES VÉHICULES Sécurité routière DPT 51 -->
 
 # AXE 3 : LE RENFORCEMENT DE LA SÉCURITÉ DES INFRASTRUCTURES ROUTIÈRES ET DES VÉHICULES
 
@@ -1582,7 +1536,6 @@ Le programme met en œuvre des démarches « globales », mais aussi des dé
 La mise en sécurité des tunnels du réseau routier national consiste, en application de la réglementation instaurée depuis l’accident du Mont-Blanc en 1999, à réduire les délais de détection d’incidents, à augmenter la résistance au feu des ouvrages et à en faciliter l’évacuation par le renforcement de la ventilation d’extraction des fumées, et si nécessaire la création d’issues de secours supplémentaires. 38 tunnels et tranchées couvertes (dont 22 localisés en
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Sécurité routière DPT LE RENFORCEMENT DE LA SÉCURITÉ DES INFRASTRUCTURES ROUTIÈRES ET DES VÉHICULES PLF 2020 -->
 
 Île-de-France) sont concernés. En 2018, le niveau d’avancement du programme de travaux est de 92 %, en Île-de-France et de 86 % en province. Le programme devrait s’achever en 2021.
 
@@ -1619,7 +1572,6 @@ Par ailleurs, la contribution du CEREMA au renforcement de la sécurité des inf
 ### Pour la bonne conception et la bonne réalisation des infrastructures
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2020 LE RENFORCEMENT DE LA SÉCURITÉ DES INFRASTRUCTURES ROUTIÈRES ET DES VÉHICULES Sécurité routière DPT 53 -->
 
 Le CEREMA porte ainsi un certain nombre d’actions telles que la mise à jour des guides de référence sur des thèmes plus généraux de conception des infrastructures, mais qui prennent en compte les problématiques de sécurité routière (conception géométrique des infrastructures routières, aménagement de l’espace public, transports collectifs, mobilité des usagers vulnérables).
 
@@ -1656,7 +1608,6 @@ Les conférences techniques interdépartementales des transports et de l’amén
 À partir de ses travaux, des bonnes pratiques des collectivités, et des apports internationaux, le CEREMA a développé le concept « vers une route autrement pour une conduite apaisée » (RACA) qui met en œuvre une approche systémique pour la sécurité routière. Ce concept s’est décliné en plusieurs expérimentations qui ont permis de mettre au point des démarches adaptées à différentes situations. La démarche « route plus sûre, route sans accident » a été appliquée en Seine Maritime. Une route démonstratrice concentrant le savoir-faire disponible en termes de sécurité a été réalisée et évaluée et montre des résultats très intéressants en termes de réduction de l’accidentalité. Une synthèse est disponible permettant sa transposition sur tout territoire à tout gestionnaire de réseau routier désireux de résoudre une problématique particulière de sécurité routière.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Sécurité routière DPT LE RENFORCEMENT DE LA SÉCURITÉ DES INFRASTRUCTURES ROUTIÈRES ET DES VÉHICULES PLF 2020 -->
 
 En milieu urbain, le CEREMA réalise des évaluations avec les collectivités, notamment le projet grenoblois de ville apaisée, ville à 30. Il participe ainsi à la construction de la connaissance notamment sur des aménagements innovants ou inhabituels. Pour faciliter l’organisation des données remontées du terrain, le CEREMA a développé une application pour téléphone portable ou tablette permettant lors de visite d’associer une photo à des coordonnées GPS, à un commentaire audio enregistré ou écrit. La production d’un rapport de compte rendu de visite type est ainsi facilitée. Cette application est disponible dans la version de base pour tout un chacun.
 
@@ -1689,7 +1640,6 @@ b) Aménagements de voirie, équipements destinés à une meilleure exploitation
 c) Équipements assurant l’information des usagers, l’évaluation du trafic et le contrôle des titres de transport.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2020 LE RENFORCEMENT DE LA SÉCURITÉ DES INFRASTRUCTURES ROUTIÈRES ET DES VÉHICULES Sécurité routière DPT 55 -->
 
 2° Pour la circulation routière :
 
@@ -1736,7 +1686,6 @@ Le programme s’appuie, au niveau déconcentré, sur le réseau des directions 
 - la réception et l’identification des véhicules pour s’assurer qu’ils sont conformes aux prescriptions techniques règlementaires concernant la sécurité et les nuisances. Cette opération constitue un préalable indispensable à l’obtention du certificat d’immatriculation auprès des préfectures. Une réception peut être accordée, soit par type à un constructeur sur la base d’un prototype représentatif d’un véhicule produit ou aménagé en série (véhicule neuf ou usagé), soit unitairement à un aménageur ou à un particulier pour un véhicule donné (véhicule neuf, modifié ou transformé). Les DREAL assurent le contrôle de premier niveau des véhicules qui demeurent dans leur champ de compétences et qui représentaient en 2018 : 1 716 réceptions par type et 23 494 réceptions unitaires.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Sécurité routière DPT LE RENFORCEMENT DE LA SÉCURITÉ DES INFRASTRUCTURES ROUTIÈRES ET DES VÉHICULES PLF 2020 -->
 
 Les DREAL assurent également la surveillance de second niveau des organismes privés qui effectuent les contrôles techniques périodiques des véhicules, véhicules légers (VL) ou poids lourds (PL), pour vérifier que ceux-ci effectuent les contrôles qui leur sont confiés en conformité avec les dispositions règlementaires prévues en la matière. La surveillance du système porte à la fois sur les contrôleurs et sur les installations des centres de contrôle technique selon une méthode par sondages ou de suivis particuliers selon les évaluations précédentes. Ainsi, en 2018, les DREAL ont supervisé 3 662 contrôleurs et contrôlé 1 534 installations.
 
@@ -1759,7 +1708,6 @@ Par ailleurs, les études et travaux préréglementaires, nécessaires à l’é
 - des études des véhicules et leurs équipements en matière de sécurité secondaire.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2020 LA LUTTE CONTRE LE NON-RESPECT DU CODE DE LA ROUTE Sécurité routière DPT 57 -->
 
 # AXE 4 : LA LUTTE CONTRE LE NON-RESPECT DU CODE DE LA ROUTE
 
@@ -1806,7 +1754,6 @@ La nuit, 30 % des conducteurs impliqués dans des accidents mortels sont positi
 Aussi, parmi les 26 mesures annoncées par le ministre de l’intérieur en janvier 2015 figure la baisse du taux d’alcoolémie légale à 0,2 g/l sang pour les conducteurs novices. La mesure est effective depuis le 1er juillet 2015. En outre, les 3 000 médecins agréés du permis de conduire sont formés au repérage précoce et à l’intervention brève pour les addictions (alcool et stupéfiants). Des outils adaptés ont été mis à disposition de ces médecins par les préfectures.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Sécurité routière DPT LA LUTTE CONTRE LE NON-RESPECT DU CODE DE LA ROUTE PLF 2020 -->
 
 Lors du Comité interministériel de la sécurité routière (CISR) réuni le 9 janvier 2018, le Gouvernement a confirmé son engagement pour lutter contre les conduites addictives en prônant une plus grande sévérité.
 
@@ -1831,7 +1778,6 @@ Au cours du premier trimestre 2018, une campagne média d’envergure a été m
 En 2019, une campagne média d’envergure a été menée au plan national à l’encontre des distracteurs et particulièrement du téléphone au volant qui représente une nouvelle forme d’addiction. Elle consistait en la diffusion d’affiches et de spots radio. Cette campagne utilisait des phrases-chocs comme  : « Vous direz à ses enfants que vous deviez vraiment répondre à ce sms » sur des images de corps inanimés. La signature « sur la route, le téléphone peut tuer » était reprise sur toutes les affiches. En effet, téléphoner au volant multiplie par 3 le risque d’accident et lire un message en conduisant multiplie par au moins 23 le risque d’accident.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2020 LA LUTTE CONTRE LE NON-RESPECT DU CODE DE LA ROUTE Sécurité routière DPT 59 -->
 
 Par ailleurs, le programme 207 contribue à la réalisation d’études visant à améliorer la connaissance des liens entre l’usage de substances psychoactives (alcool et stupéfiants) et la survenance et la gravité de l’accident. L’étude ActuSAM menée par l’Institut français des sciences et technologies des transports, de l’aménagement et des réseaux (IFSTTAR) s’est achevée en octobre 2016. Actualisant les principaux résultats de l’étude SAM, cette étude a permis de réévaluer le risque d’être responsable d’un accident mortel chez les conducteurs alcoolisés et de quantifier le surrisque attaché à une conduite sous l’emprise du cannabis
 
@@ -1856,7 +1802,6 @@ Le programme a contribué à renforcer les conditions de délivrance de permis d
 La loi n° 2016-41 de modernisation du système de santé du 26 janvier 2016 (article 45) et le décret n° 2016-1152 du 24 août 2016 relatif à la lutte contre la conduite après usage de substances ou plantes classées comme stupéfiants introduisent de nouvelles modalités dans le dépistage des stupéfiants notamment une simplification de la procédure pour les forces de l’ordre aussi bien en cas d’infraction qu’en l’absence de « cause préalable » ; cette nouveauté élargit considérablement les possibilités de faire pratiquer un test de dépistage à un conducteur. Ainsi, si le résultat est positif, les forces de police peuvent procéder à un second prélèvement de salive qu’ils enverront dans un laboratoire d’analyses toxicologiques.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Sécurité routière DPT LA LUTTE CONTRE LE NON-RESPECT DU CODE DE LA ROUTE PLF 2020 -->
 
 La généralisation du prélèvement salivaire, engagée au premier semestre de l’année 2017 est effective en 2018 et permet ainsi, en allégeant le travail des forces de l’ordre, d’augmenter le nombre de contrôles des conduites après usage de stupéfiants. Tirant les conséquences de la jurisprudence de la Cour de cassation, ils ont également supprimé la notion de dosage de stupéfiants. L’expert en toxicologie ou le laboratoire requis pour procéder à l’analyse du prélèvement salivaire ou sanguin devra simplement confirmer ou infirmer la présence d’une ou plusieurs des substances stupéfiantes détectées par le dépistage sans mentionner le taux de concentration de celles-ci.
 
@@ -1883,7 +1828,6 @@ Le programme 176 « Police nationale » bénéficie également de ces nouvel
 Les services de la police nationale ont conduit en 2018 près de 795 293 dépistages d’alcoolémie (-2 %) pour environ 64 073 infractions relevées (+13 %), et près de 62 047 dépistages de stupéfiants (+55 %) pour 16 766 infractions caractérisées environ (+57 %).
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2020 LA LUTTE CONTRE LE NON-RESPECT DU CODE DE LA ROUTE Sécurité routière DPT 61 -->
 
 Ces résultats interviennent dans le contexte de la mise en œuvre de la loi du 26 janvier 2016, qui a permis d’assouplir les conditions de réalisation des dépistages de stupéfiants et ainsi de mieux lutter contre un facteur accidentogène majeur.
 
@@ -1908,7 +1852,6 @@ Ce dispositif est actuellement en cours de déploiement sur l’ensemble du terr
 Par ailleurs, le dispositif de l’éthylotest antidémarrage médico-administratif prévu par l’arrêté du 30 octobre 2016 permet de sécuriser la restitution du titre de conduite par l’autorité préfectorale. Il s’applique aux conducteurs ayant fait l’objet d’une mesure de suspension, d’annulation, ou invalidation de leur permis de conduire ou ayant bénéficié d’une mesure EAD alternative à une suspension. Les commissions médicales chargées d’évaluer l’aptitude médicale, situées dans le département de résidence du conducteur, sont compétentes pour rendre un avis d’aptitude temporaire à la conduite sous réserve que le conducteur s’engage à ne conduire que des véhicules équipés d’un EAD et à suivre un stage dans un établissement spécialisé en addictologie. Après une période d’expérimentation s’étant déroulée entre décembre 2016 et décembre 2018, ce dispositif a été généralisé à l’ensemble du territoire national le 1er janvier 2019.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Sécurité routière DPT LA LUTTE CONTRE LE NON-RESPECT DU CODE DE LA ROUTE PLF 2020 -->
 
 ## INDICATEUR P152-2215-2216
 
@@ -1969,7 +1912,6 @@ Sources des données
 Direction générale de la gendarmerie nationale (DGGN), mission du pilotage et de la performance (MPP).
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2020 LA LUTTE CONTRE LE NON-RESPECT DU CODE DE LA ROUTE Sécurité routière DPT 63 -->
 
 ## JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2018,7 +1960,6 @@ Il est à noter que la modification du L.234-3 du code la route permet dorénava
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Sécurité routière DPT LA LUTTE CONTRE LE NON-RESPECT DU CODE DE LA ROUTE PLF 2020 -->
 
 Précisions méthodologiques
 
@@ -2067,7 +2008,6 @@ La contribution de la DGT s’intègre plus particulièrement dans l’axe relat
 Le risque routier professionnel est en effet un risque professionnel majeur : chaque année, les accidents routiers professionnels (qu’ils soient effectués lors de trajets professionnels ou liés à des missions professionnelles occasionnelles) sont la première cause de mortalité au travail. En 2018, ce sont 482 (480 en 2017) personnes qui ont été tuées lors d’un déplacement lié au travail dont 335 (346 en 2017) lors d’un trajet domicile-travail et 147 (134 en 2017) lors d’un déplacement réalisé dans l’exercice d’une mission professionnelle.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2020 LA LUTTE CONTRE LE NON-RESPECT DU CODE DE LA ROUTE Sécurité routière DPT 65 -->
 
 Pourtant, et en dépit de sa gravité, le risque routier professionnel suscite une attention encore trop insuffisante de la part des entreprises, des représentants du personnel et aussi des salariés. Bien souvent, la conduite n’est pas considérée comme faisant pleinement partie de l’activité professionnelle et peu d’actions de prévention spécifiques à ce risque sont déployées au sein de l’entreprise alors même que les déplacements routiers au travail connaissent une croissance importante.
 
@@ -2102,7 +2042,6 @@ Ainsi, il est particulièrement demandé aux services déconcentrés :
 - de constituer un groupe de travail dans chaque région réunissant le référent risque routier préalablement désigné par la Direccte, les coordinateurs de sécurité routière de chaque département et l’ingénieur conseil en charge du risque routier à la caisse régionale, afin de coordonner les actions envisagées et de définir des actions de sensibilisation et de prévention communes ;
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Sécurité routière DPT LA LUTTE CONTRE LE NON-RESPECT DU CODE DE LA ROUTE PLF 2020 -->
 
 Cette instruction s’inscrit par ailleurs en phase avec la convention d’objectifs et de gestion 2018-2022 de la branche accidents du travail (AT) – maladies professionnelles (MP), signée le 9 octobre 2018, au sein de laquelle le réseau Assurance maladie — Risques professionnels s’est engagé à mener des expérimentations en région permettant de mettre en œuvre des actions de prévention ciblées sur des secteurs d’activité particulièrement exposés au risque routier professionnel.
 
@@ -2149,7 +2088,6 @@ Deux événements marquants fédèrent ces entreprises :
 D’autre part, conformément à la décision du Premier ministre, lors du dernier Comité interministériel de la sécurité routière et à la suite de la circulaire adressée à l’ensemble des membres du gouvernement le 21  février, un haut -fonctionnaire chargé de la sécurité routière doit être nommé dans chaque ministère. Le 17  juin, ont été officiellement lancés les travaux avec les premiers haut-fonctionnaires nommés dans sept ministères (Transition écologique et solidaire, Éducation nationale et Jeunesse/Enseignement supérieur et recherche, Justice, Finances, Santé et affaires sociales, Armées et Intérieur) et les services du Premier ministre.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2020 LA LUTTE CONTRE LE NON-RESPECT DU CODE DE LA ROUTE Sécurité routière DPT 67 -->
 
 Enfin, depuis le 1er janvier 2017, conformément à l’article L. 121-6 du code de la route, les sociétés qui ne désignent pas les conducteurs auteurs d’infractions routières au volant de véhicules immatriculés au nom de la société reçoivent un avis de contravention pour non désignation de conducteur. En 2017, 646 442 avis de contravention de non désignation ont été envoyés à la suite d’infractions vitesse et feu-rouge pour lesquelles l’employeur n’a pas désigné de conducteur dans le délai imparti. En 2018, le nombre d’avis de contravention envoyés pour non désignation de conducteur est de 528 967, soit une baisse de 18,2 % par rapport à 2017. Cette évolution atteste de la mobilisation des chefs d’entreprise pour lutter contre l’insécurité routière.
 
@@ -2180,7 +2118,6 @@ Le CISR du 9 janvier 2018 a décidé de renforcer le dispositif contre la vitess
 Ce projet de loi porte également certaines mesures décidées lors du CISR du 9 janvier 2018 :
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Sécurité routière DPT LA LUTTE CONTRE LE NON-RESPECT DU CODE DE LA ROUTE PLF 2020 -->
 
 - mieux faire respecter l’interdiction de la tenue en main du téléphone pendant la conduite : les forces de l’ordre pourront retenir le permis de conduire d’une personne sanctionnée pour conduite avec usage du téléphone dès lors qu’en même temps sera commise une infraction routière grave ;
 
@@ -2209,7 +2146,6 @@ La loi du 18 novembre 2016 de modernisation de la justice a modifié le code de 
 - à des contraventions de la 5e classe (C5) dont la liste est fixée par décret en Conseil d’État ;
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2020 LA LUTTE CONTRE LE NON-RESPECT DU CODE DE LA ROUTE Sécurité routière DPT 69 -->
 
 - aux délits de défaut de permis de conduire ou de défaut d’assurance, selon des modalités précisées par décret simple et par arrêté.
 
@@ -2236,7 +2172,6 @@ Les compositions pénales sont des mesures alternatives aux poursuites largement
 ## Contentieux de la circulation routière selon le type de procédure 2017 (condamnations et compositions pénales)
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Sécurité routière DPT LA LUTTE CONTRE LE NON-RESPECT DU CODE DE LA ROUTE PLF 2020 -->
 
 Source : Ministère de la Justice/SG/SEM/SDSE – Fichier statistique du casier judiciaire national
 
@@ -2251,7 +2186,6 @@ L’emprisonnement en tout ou partie ferme est prononcé pour 8 % des condamnat
 ## L’exécution des peines prononcées en matière d’infractions routières
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2020 LA LUTTE CONTRE LE NON-RESPECT DU CODE DE LA ROUTE Sécurité routière DPT 71 -->
 
 ## L’action du bureau de l’exécution des peines
 
@@ -2276,7 +2210,6 @@ Champ : France métropolitaine et DOM
 Les condamnés pour conduite en état alcoolique sont nettement plus âgés que ceux pour infraction «  papiers » : 38,9 ans en moyenne. Les moins de 25 ans ne sont que 16 % alors que les personnes âgées de 40 ans ou plus représentent 45 % des condamnés. À l’inverse, les conducteurs sanctionnés pour conduite sous l’emprise de stupéfiants sont très jeunes : 44 % ont moins de 25 ans.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Sécurité routière DPT LA LUTTE CONTRE LE NON-RESPECT DU CODE DE LA ROUTE PLF 2020 -->
 
 ## Caractéristiques des condamnés pour conduite en état alcoolique, sous emprise de stupéfiants ou pour atteinte involontaire à la personne en 2017
 
@@ -2295,7 +2228,6 @@ Le ministre de la justice est très engagé dans la mise en œuvre des recommand
 Introduite par la loi du 26 janvier 2016 de modernisation de notre système de santé, la possibilité de permettre la caractérisation de l’infraction de conduite après usage de stupéfiants par une analyse salivaire a été introduite dans les dispositions de l’article L.325-1 du code de la route. Le décret du 24 août 2016 et l’arrêté du 13 décembre 2016 ont précisé les modalités des vérifications destinées à établir la preuve de l’usage de stupéfiants. Une dépêche DACG du
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2020 LA LUTTE CONTRE LE NON-RESPECT DU CODE DE LA ROUTE Sécurité routière DPT 73 -->
 
 10 mai 2017 présente l’ensemble de ces nouvelles dispositions, notamment la suppression de la notion de dosage de stupéfiants et les modalités de la contre-expertise.
 
@@ -2326,7 +2258,6 @@ La création de ce fichier va de pair avec le contrôle de l’assurance des vé
 La loi de modernisation de la justice du XXIe siècle a créé une infraction (contravention de 4è classe) visant à réprimer les infractions commises avec des véhicules de société. L’article L.121-6 nouveau du Code de la route, dont les dispositions sont effectives depuis le 1er janvier 2017, prévoit en effet que lorsqu’une infraction à la vitesse maximale autorisée a été commise « avec un véhicule dont le titulaire du certificat d’immatriculation est une personne morale ou qui est détenu par une personne morale, le représentant légal de cette personne morale doit indiquer (…)   dans un délai de quarante-cinq jours à compter de l’envoi ou de la remise de l’avis de contravention, à l’autorité mentionnée sur cet avis, l’identité et l’adresse de la personne physique qui conduisait ce véhicule, à moins qu’il n’établisse l’existence d’un vol, d’une usurpation de plaque d’immatriculation ou de tout autre événement de force majeure. ». 569  629 dossiers d’infraction pour non désignation ont été traités par l’ANTAI. La DACG a diffusé une circulaire le 29 janvier 2019 concernant cette infraction.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Sécurité routière DPT LA LUTTE CONTRE LE NON-RESPECT DU CODE DE LA ROUTE PLF 2020 -->
 
 D’autres mesures sont en passe de concrétisation afin d’améliorer la répression des infractions commises par des contrevenants étrangers par le biais de groupes de travail ayant pour objet la mise en place du permis virtuel à points, ou du fichier dit des « mauvais payeurs », ou encore le recouvrement forcé des amendes à l’étranger.
 
@@ -2351,7 +2282,6 @@ Le PPR consiste à réunir un groupe d’une dizaine de personnes condamnées pr
 Les actions de formation au Code de la route ou à la conduite sont réalisées en milieu fermé à destination des personnes détenues. Elles visent à la fois la sensibilisation aux risques routiers, mais également le renforcement des capacités d’insertion. La très grande majorité de ces actions correspond à des formations au Code de la route. Elles comprennent, sous le pilotage des SPIP, des interventions réalisées par des auto-écoles (associatives le plus souvent) et parfois par l’Éducation nationale ou la Préfecture.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2020 LA LUTTE CONTRE LE NON-RESPECT DU CODE DE LA ROUTE Sécurité routière DPT 75 -->
 
 ## OBJECTIF DPT-1697
 
@@ -2392,7 +2322,6 @@ En ce qui concerne les radars mobiles, le renouvellement du parc des véhicules 
 Afin de permettre l’intensification de l’utilisation de ces équipements mobiles et en conséquence le renforcement des contrôles, l’externalisation de la conduite des voitures radars, expérimentée en Normandie depuis le premier semestre 2017, a été déployée en Normandie à partir du printemps 2018. Le déploiement de l’externalisation de la conduite de ces voitures radars se poursuit début 2020 dans 3 autres régions (Bretagne, Pays de Loire et Centre Loire). Il sera alors possible de multiplier le temps de contrôle réalisé avec cet équipement.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Sécurité routière DPT LA LUTTE CONTRE LE NON-RESPECT DU CODE DE LA ROUTE PLF 2020 -->
 
 Le déploiement dès 2018 des deux cents cabines leurres équipées de « radars tourelles » a dû être reporté à la suite du vandalisme. Ces radars tourelles ont vocation depuis le début 2019 à remplacer en priorité les radars fixes détruits. À terme, le radar tourelle remplacera également les radars feux rouges, les radars fixes situés en agglomération ou sur les itinéraires sécurisés et sera privilégié pour couvrir de nouveaux emplacements. Ce dispositif se compose d’une partie fixe (la tourelle) et d’un matériel de contrôle déplaçable (radar). Selon les cas, la tourelle peut intégrer un matériel de contrôle qui mesure le respect de la signalisation tricolore ou de la vitesse maximale autorisée.
 
@@ -2429,7 +2358,6 @@ En 2018, malgré l’augmentation, à partir de juillet, des contraventions sur 
 Le ratio ACO/MIF pour les immatriculations françaises est de 66,5 % en 2018, soit une baisse de 9,7 points par rapport à 2017 (75,8 %). Ce recul s’explique par la forte progression des photos noires liée aux dégradations sur les radars pendant l’été et en fin d’année 2018. En effet, les messages d’infraction comprenant une photo noire font partie du nombre total de messages d’infraction utilisé pour le ratio alors qu’ils ne peuvent pas donner lieu à un avis de contravention puisque les photos sont inexploitables. Cette baisse du ratio est liée à un facteur exogène au fonctionnement de la chaîne de traitement.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2020 LA LUTTE CONTRE LE NON-RESPECT DU CODE DE LA ROUTE Sécurité routière DPT 77 -->
 
 Une directive permet la poursuite transfrontalière des conducteurs ressortissants de l’Union européenne ayant commis des infractions routières sur le territoire français. Dans ce cadre, une procédure d’échange d’informations automatisé est d’ores et déjà opérationnelle avec, depuis fin juin 2019, 19 pays de l’Union européenne (Belgique, Pays-Bas, Luxembourg, Allemagne, Espagne, Italie, Pologne, Roumanie, Autriche, Hongrie, Slovaquie et République tchèque, Portugal, Estonie, Lettonie, Lituanie, Royaume-Uni, Irlande et Suède). Ce dispositif a vocation à être étendu à l’ensemble des pays de l’Union. La France a par ailleurs un accord bilatéral avec la Suisse depuis 2009.
 
@@ -2481,7 +2409,6 @@ Il est prévu en 2020 un retour à une cible de 75 %.
 ### Pourcentage relatif aux immatriculations étrangères (indicateur 1.2.2)
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Sécurité routière DPT LA LUTTE CONTRE LE NON-RESPECT DU CODE DE LA ROUTE PLF 2020 -->
 
 La France échange actuellement des données d’immatriculation avec 20 pays au titre des infractions routières : 19 pays de l’Union européenne relevant de la directive 2015/413 du 11 mars 2015 et la Suisse dans le cadre d’un accord bilatéral.
 
@@ -2564,7 +2491,6 @@ Suisse : accord de Genève entré en vigueur en 2009 (décret n° 2009-836 du 
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2020 LA LUTTE CONTRE LE NON-RESPECT DU CODE DE LA ROUTE Sécurité routière DPT 79 -->
 
 Précisions méthodologiques
 
@@ -2601,7 +2527,6 @@ Il s’agit du ratio moyen annuel entre le nombre d’équipements de terrain en
 En 2018 et 2019, la prévision du taux de disponibilité moyen des radars est inférieure à la prévision initiale de 93  % en raison de la vague de vandalisme sans précédent abaissant le taux de disponibilité à 88,87 % en moyenne pour l’année 2018 et 75 % en moyenne pour 2019.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Sécurité routière DPT LA LUTTE CONTRE LE NON-RESPECT DU CODE DE LA ROUTE PLF 2020 -->
 
 Pour 2020, la cible de disponibilité des radars reste fixée à 93 %.
 
@@ -2634,7 +2559,6 @@ Dans le cadre d’une convention pluriannuelle de partenariat 2017/2020, les out
 Le déploiement du dispositif PVe s’effectue également auprès des collectivités territoriales volontaires. Fin juin 2019, 3 983 communes utilisaient ainsi ce dispositif dont la totalité des villes de plus de 50 000 habitants et 96 % des villes de 10 000 à 50 000 habitants ciblées par ce dispositif. Parmi ces collectivités territoriales, la grande majorité a fait le choix de mettre des terminaux de verbalisation à la disposition des agents verbalisateurs. Dans ce cadre, de nouveaux équipements modernes de type smartphone sont progressivement déployés et permettent, par exemple, le contrôle du paiement du stationnement par géolocalisation et la lecture automatique des immatriculations de véhicules. Ce déploiement a notamment été rendu possible par le fonds d’amorçage mis en place par l’État pour inciter les collectivités territoriales à se doter d’une solution de verbalisation électronique et permettant le remboursement des équipements de verbalisation dans la limite de 50 % de leur coût et à hauteur de 500 € par équipement.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2020 LA LUTTE CONTRE LE NON-RESPECT DU CODE DE LA ROUTE Sécurité routière DPT 81 -->
 
 Au global, on note que près de 12 millions d’avis de contraventions ont été envoyés en 2018 (État et collectivités territoriales), un nombre stable par rapport à 2017, à périmètre identique (hors stationnement payant).
 
@@ -2669,14 +2593,12 @@ Mode de calcul :
 Le taux de transformation des messages d’infraction émis par les dispositifs de verbalisation électronique en avis de contravention a atteint 98,1 % en 2018, en conformité avec la cible fixée. Il intègre le nombre de paiements immédiats (41 942 en 2017 et 35 860 en 2018).
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Sécurité routière DPT LA LUTTE CONTRE LE NON-RESPECT DU CODE DE LA ROUTE PLF 2020 -->
 
 La cible prévue pour 2019 est reconduite pour 2020, soit une cible égale à 96 %.
 
 Une cible de 100 % ne peut être poursuivie dans la mesure où le taux demeure tributaire de la saisie initiale des données effectuées lors de la verbalisation ainsi que des retours d’informations des fichiers d’immatriculation interrogés.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Sécurité routière DPT 83 -->
 
 # PRÉSENTATION DES CRÉDITS PAR PROGRAMME
 
@@ -2710,7 +2632,6 @@ Une cible de 100 % ne peut être poursuivie dans la mesure où le taux demeure 
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Sécurité routière DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 ## AUTRES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -2719,7 +2640,6 @@ P107 Administration pénitentiaire
 P111 Amélioration de la qualité de l'emploi et des relations du travail
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Sécurité routière DPT 85 -->
 
 ## PRÉSENTATION DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -2754,7 +2674,6 @@ La responsabilité du programme 111 incombe au directeur général du travail, 
 - l’Agence nationale pour l’amélioration des conditions de travail (ANACT).
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Sécurité routière DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 Outre les actions financées par le programme 111 et décrites ci-dessus, il convient de noter que le ministère du travail contribue également à la politique transversale de la sécurité routière en siégeant :
 
@@ -2793,7 +2712,6 @@ Un document pédagogique d’accompagnement, disponible sur Éduscol, a été é
 L’APER, et plus généralement l’ESR chez les plus jeunes (cycles 1, 2 et 3), a fait l’objet d’une étude menée entre 2016 et 2018 par l’institut français des sciences et technologies du transport, de l’aménagement et des réseaux (IFSTTAR), dans le cadre de la convention de partenariat entre la DGESCO et la DSR. Cette étude évalue, d’une part, les conditions de mise en œuvre de l’ESR à l’école primaire et, d’autre part, les effets de cette éducation sur les comportements des élèves. Elle sera accessible au dernier trimestre 2018.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Sécurité routière DPT 87 -->
 
 ## ÉVALUATION DES CRÉDITS CONSACRES A LA POLITIQUE DE SÉCURITÉ ROUTIÈRE
 
@@ -2822,7 +2740,6 @@ Le caractère obligatoire de l’apprentissage des règles de sécurité routiè
 Les attestations de sécurité routière revêtent un caractère obligatoire pour les personnes nées après le 1er janvier 1988, puisque l’ASSR1 est requise pour l’obtention du permis AM permettant de conduire un cyclomoteur (article R. 211-2 du Code de la route) tandis que l’ASSR2 ou l’ASR est nécessaire pour l’obtention du permis de conduire (article R. 221-5).
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Sécurité routière DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 ## ÉVALUATION DES CRÉDITS CONSACRES à LA POLITIQUE DE SÉCURITÉ ROUTIÈRE
 
@@ -2864,7 +2781,6 @@ Le programme 159 ne porte pas de crédits destinés à la politique de sécurit
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Sécurité routière DPT 89 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -2907,7 +2823,6 @@ La contribution de la mission « Justice » à la politique transversale de s�
 Les services judiciaires ont pour mission de rendre la justice, en matière civile, pénale, commerciale et sociale. En matière pénale, le parquet met en œuvre une politique générale de lutte contre la délinquance en liaison avec les préfets et les administrations concernées.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Sécurité routière DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 Les juridictions font partie intégrante de la conduite des politiques de prévention et de dissuasion de la délinquance, tout en favorisant la réinsertion.
 
@@ -2942,7 +2857,6 @@ On constate une hausse de 6 % des dépenses consacrées à la politique transve
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Sécurité routière DPT 91 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -2983,7 +2897,6 @@ L’action 3 « Sécurité routière » du programme « Police nationale »
 - la prévention et l’information routière, qui portent sur les actions d’information routière auprès du public (établissements scolaires, entreprises propriétaires de flottes) et les campagnes de prévention sur les dangers de la route et de sensibilisation des usagers (quinzaines de la sécurité routière, notamment en Île-de-France, présence aux forums et salons) ; ces actions ont pour finalité d’améliorer le civisme routier et le respect des règles;
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Sécurité routière DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 - la surveillance, le contrôle et la régulation, qui concerne les interventions consécutives à des accidents de la route et les contrôles routiers (vitesse, alcoolémie, conduite sous l’emprise de stupéfiants, port de la ceinture, téléphones portables).
 
@@ -3018,7 +2931,6 @@ En liaison avec les directions compétentes, elle en conçoit les normes et les 
 Elle garantit et assure, directement ou par les associations qu’elle habilite et finance, d’une part, la prise en charge des mineurs et jeunes majeurs qui lui sont confiés par les magistrats et, d’autre part, une aide aux décisions de l’autorité judiciaire en matière civile et pénale. Elle contrôle et évalue l’ensemble des structures publiques et associatives accueillant les mineurs sous mandat judiciaire.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Sécurité routière DPT 93 -->
 
 Les moyens alloués à la DPJJ sont employés dans le souci d’une amélioration continue de la qualité de l’action menée en veillant notamment à l’insertion sociale des jeunes confiés par l’autorité judiciaire.
 
@@ -3053,7 +2965,6 @@ Les crédits du programme 182 pris en compte dans le document de politique tran
 Le programme 190 relève du ministère de la transition écologique et solidaire. Il est placé sous la responsabilité du directeur de la recherche et de l’innovation. Ce programme couvre la recherche dans les domaines du développement durable, de l’énergie, des risques, des transports, de la construction et de l’aménagement.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Sécurité routière DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 Dans les domaines des transports, de la construction, de l’aménagement et des réseaux, le programme finance l’Institut français des sciences et technologies des transports, de l’aménagement et des réseaux (IFSTTAR). Les missions de l’IFSTTAR consistent à réaliser, orienter, animer et évaluer des recherches, des développements et des innovations dans les domaines de la mobilité, des systèmes de transport, de leur sécurité et de leurs impacts sur la santé, du génie urbain, du génie civil et des risques naturels.
 
@@ -3088,7 +2999,6 @@ Le programme 203 participe à l’objectif n° 8 de la politique de sécurité
 - d’une politique active de contrôle des transports routiers sur l’ensemble du réseau. Pour ce faire le P203 réalise sur son action 50 des dépenses spécifiques à destination des unités de contrôle des transports routiers (dépenses de fonctionnement : équipement de sécurité des contrôleurs, coopérations européennes, fournitures et documentation de contrôle, maintenance des matériels de contrôle et dépenses d’investissement : l’achat des véhicules de type fourgon aménagés en bureaux mobiles ainsi que pour l’équipement en matériel de pesage) et des aires de contrôle (dépenses de fonctionnement ou d’investissement selon qu’il s’agit d’entretien du matériel de voirie ou d’investissement sur des infrastructures routières).
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Sécurité routière DPT 95 -->
 
 <!-- tableau id=p095-t221 pages=95 -->
 - **Titre** : P204 PRÉVENTION, SÉCURITÉ SANITAIRE ET OFFRE DE SOINS
@@ -3135,7 +3045,6 @@ La contribution de la DGS à la politique de sécurité routière consiste essen
 Le programme 214 « soutien de la politique de l’éducation nationale » relève du ministère de l’éducation nationale et de la jeunesse. Il est placé sous la responsabilité de la secrétaire générale de ce ministère.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Sécurité routière DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 Ce programme regroupe les moyens transversaux bénéficiant à l’ensemble des programmes de la mission « enseignement scolaire » relevant du ministère de l’éducation nationale et de la jeunesse et des programmes de la mission « recherche et enseignement supérieur » relevant du ministère de l’enseignement supérieur, de la recherche et de l’innovation qu’il n’est pas possible de répartir au sein des programmes opérationnels.
 
@@ -3170,7 +3079,6 @@ Par ailleurs, une part de la subvention pour charge de service public de réseau
 Au titre de sa contribution à la mise en œuvre de la politique de sécurité routière, le responsable du programme 214 valorise les dépenses de titre 2 des personnels participant à la mise en œuvre des actions pour l’éducation à la sécurité routière.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Sécurité routière DPT 97 -->
 
 <!-- tableau id=p097-t199 pages=97 -->
 - **Titre** : P216 CONDUITE ET PILOTAGE DES POLITIQUES DE L'INTÉRIEUR
@@ -3199,7 +3107,6 @@ Les dépenses T2 inscrites à l’action 1 correspondent à la masse salariale
 Les dépenses HT2 correspondent principalement aux dépenses d’action sociale (au prorata des effectifs gérés par la SDASAP-DRH), de formation (dépenses de formation et d’organisation des concours), aux dépenses SIC compte tenu du transfert de certains projets dans le cadre de la création de la DNUM à compter du 1 er janvier 2020 et aux dépenses d’immobilier (au prorata de la surface occupée par la DSR dans l’immeuble Garance). Ces dépenses sont relativement stables sur la période considérée.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Sécurité routière DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 <!-- tableau id=p098-t164 pages=98 -->
 - **Titre** : P217 CONDUITE ET PILOTAGE DES POLITIQUES DE L'ÉCOLOGIE, DU DÉVELOPPEMENT ET DE LA MOBILITÉ DURABLES
@@ -3240,7 +3147,6 @@ S’agissant de l’action 217-23 « Personnels œuvrant pour les politiques de
 Pour rappel, l'Action 217-09 « Personnels œuvrant pour les politiques du programme "Sécurité et éducation routières" » a été supprimée en 2019 et les crédits de cette action demeurés sur le programme 217 sont désormais votés sur l’action 217-08.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Sécurité routière DPT 99 -->
 
 <!-- tableau id=p099-t152 pages=99 -->
 - **Titre** : P219 SPORT
@@ -3273,7 +3179,6 @@ Le montant des crédits consacré à cette politique peut paraitre modeste, mais
 Par ailleurs, au titre des charges indirectes, il convient d’identifier une quote-part de 5  % pour chaque grand plan d’action qui intègre la dimension « sécurité routière ».
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Sécurité routière DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 <!-- tableau id=p100-t152 pages=100 -->
 - **Titre** : P354 ADMINISTRATION TERRITORIALE DE L'ÉTAT
@@ -3312,7 +3217,6 @@ Pour ces deux actions, les crédits indiqués correspondent à la quote-part moy
 - l’action 5 « Fonctionnement courant de l’administration territoriale » regroupe les crédits de fonctionnement des IPCSR et des DPCSR ;
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Sécurité routière 101 DPT -->
 
 - l’action 6 « Dépenses immobilières de l’administration territoriale » porte la part des dépenses immobilières (investissement, entretien courant et lourd, loyers et charges immobilières) en rapport avec les effectifs participant à la politique de sécurité routière en préfectures, directions régionales et directions départementales interministérielles.
 
@@ -3349,7 +3253,6 @@ L’intégralité des crédits du programme 751 est considérée comme mobilis�
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Sécurité routière DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 ## PRÉSENTATION DU PROGRAMME
 

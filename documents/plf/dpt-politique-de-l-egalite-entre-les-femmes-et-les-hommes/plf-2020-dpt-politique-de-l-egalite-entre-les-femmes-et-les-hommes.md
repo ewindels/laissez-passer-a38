@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -85,7 +84,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: LA POLITIQUE TRANSVERSALE -->
 
 # Politique de l'égalité entre les femmes et les hommes
 
@@ -94,7 +92,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## POLITIQUE DE L'ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Politique de l'égalité entre les femmes et les hommes DPT LA POLITIQUE TRANSVERSALE PLF 2020 -->
 
 ## LISTE DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -143,10 +140,8 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2020 Politique de l'égalité entre les femmes et les hommes LA POLITIQUE TRANSVERSALE DPT 9 -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2020 -->
 
 # PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE
 
@@ -183,7 +178,6 @@ Le premier enjeu consiste à réduire le seuil d’acceptation des inégalités 
 L’arsenal de protection civile et pénale des femmes ainsi que l’accompagnement des victimes ont été renforcés par la loi n° 2018-703 du 3 août 2018 sur la lutte contre les violences sexistes et sexuelles. Elle comprend des dispositions visant à allonger le délai de prescription aux crimes sexuels commis sur mineurs, à réprimer davantage les infractions sexuelles sur mineurs, à créer de nouvelles infractions pour faire face aux nouvelles formes d’agression tels que le harcèlement dans l’espace public, les raids numériques ou la captation d’images impudiques dans les espaces publics.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique de l'égalité entre les femmes et les hommes DPT 11 -->
 
 Afin de faire reculer le nombre de féminicides1, le 3 septembre 2019 s'est ouvert, à Matignon, le Grenelle des violences conjugales, qui s’achèvera le 25 novembre, date de la journée internationale pour l’élimination de la violence à l’égard des femmes. À Paris et en région, des représentants des services de l’État, des associations, des personnels soignants, des élus locaux, des magistrats, des proches de victimes et des avocats échangeront sur les moyens d'améliorer la prise en charge des femmes victimes de violences conjugales. Une centaine de Grenelle locaux sont prévus au cours de ces trois mois.
 
@@ -216,7 +210,6 @@ Le développement de la culture de l’égalité doit pouvoir agir sur les diff�
 - Le déploiement d’un plan de formation à l’égalité entre les femmes et les hommes et à la prévention des violences sexuelles et sexistes dans la fonction publique et toutes les écoles de service public
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2020 -->
 
 ## 3 – En outre, la France est pleinement engagée dans une stratégie internationale pour la défense des droits des femmes et la promotion de l’égalité entre les sexes au travers :
 
@@ -253,7 +246,6 @@ En sa qualité de déléguée interministérielle aux droits des femmes et à l�
 - L’animation du réseau des hauts fonctionnaires à l’égalité des droits : avec des réunions spécifiques une fois par trimestre et l’association des hauts fonctionnaires à l’égalité des droits à l’ensemble des réunions thématiques, ce réseau fait l’objet d’une attention particulière. Son rôle de référent, de coordonnateur et d’ensemblier est pleinement reconnu. Les réunions des HFE sont conçues comme un lieu d’échange et d’information mutuelle, en permettant à chacun des ministères, s’il le souhaite, de s’emparer des outils présentés par le service des droits des femmes et de l’égalité ;
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique de l'égalité entre les femmes et les hommes DPT 13 -->
 
 - La mise en place d’études d’impact prenant en compte la dimension sexuée dans les projets de lois et les projets de textes réglementaires[9] ;
 
@@ -298,7 +290,6 @@ Hormis les programmes transversaux 137 « Égalité entre les femmes et les hom
 ## Programme 109 « Aide à l'accès au logement »
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2020 -->
 
 ## AXE 3 : Lever les obstacles à l’égalité professionnelle effective :
 
@@ -365,7 +356,6 @@ Ce document de politique transversale (DPT) prend en compte la réflexion condui
 Construit sur la base des données existantes, le présent DPT permet d’apporter à la représentation nationale une vision plus précise de l’action de l’État dans le champ de l’égalité entre les femmes et les hommes et de mesurer les effets de la politique menée en matière d’égalité entre les femmes et les hommes. En particulier, il permet de mettre en exergue les moyens consacrés par l’État à la politique de l’égalité, au-delà du seul programme 137.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique de l'égalité entre les femmes et les hommes DPT 15 -->
 
 Pour l’évaluation des crédits concourant à la politique transversale, l’annexe 4 de la circulaire de la direction du Budget du 19 juillet 2019 relative à l’Élaboration des documents de politique transversale donne des précisions sur le mode de calcul à retenir et, en particulier, a proscrit l’utilisation d’un taux de féminisation (% de femmes ou de jeunes filles dans un dispositif ou bénéficiaires d’une action pour en évaluer le coût).
 
@@ -400,7 +390,6 @@ Par ailleurs, le fort engagement du ministère de l’Intérieur dans la lutte c
 - 2,6 M€ du programme 304 « inclusion sociale et protection des personnes » (aide alimentaire au bénéfice de femmes).
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2020 -->
 
 - ainsi que les aides personnelles au logement destinées aux familles monoparentales (programme 109 « aide à l'accès au logement ») dont 90 % sont des mères élevant seules un ou plusieurs enfants, de même que le coût moyen d'un stage de responsabilisation pour la prévention et la lutte contre les violences conjugales (1 837 € / stage) (programme 107 « administration pénitentiaire »).
 
@@ -459,7 +448,6 @@ OBJECTIF DPT-2714 : Améliorer la qualité et l'efficience de l'offre de service
 [^11]: [11] France Active – compte rendu d’activité 2018. En 2018 1 646 garanties (ancienne [FGIF] et nouvelle offre [Garantie EGALITE femme] ont été mises en place ar le réseau France active.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique de l'égalité entre les femmes et les hommes DPT 17 -->
 
 ## LEVER LES OBSTACLES À L'ÉGALITÉ PROFESSIONNELLE EFFECTIVE
 
@@ -496,7 +484,6 @@ OBJECTIF DPT-2991 : Prévention et aide aux victimes
 ## AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Politique de l'égalité entre les femmes et les hommes DPT CONSTRUIRE LA CULTURE DE L'ÉGALITÉ DES SEXES DÈS LE PLUS JEUNE ÂGE PLF 2020 -->
 
 # AXE 1 : CONSTRUIRE LA CULTURE DE L'ÉGALITÉ DES SEXES, DÈS LE PLUS JEUNE ÂGE
 
@@ -535,7 +522,6 @@ Les référents « égalité » contribuent également à la sensibilisation e
 - En 2019 étaient inscrites au plan national de formation (PNF) deux journées de séminaire consacrées au thème suivant : « Lutter contre le sexisme et les LGBT phobies : un enjeu pédagogique et de pilotage au quotidien ». Ce séminaire s’est tenu à Paris en mars et a réuni plus de 90 participants et participantes (cadres académiques, chargés de mission égalité, formateurs). Il a permis d’aborder différents aspects des discriminations et violences de genre et de dresser des pistes d’action pour les équipes éducatives : répondre à la banalisation de l’injure sexiste et homophobe, lutter contre les stéréotypes de sexe et l’invisibilisation des femmes et des personnes LGBT dans toutes les disciplines, mener une politique d’établissement inclusive, etc. Cette action de formation a vocation à être déclinée dans les plans académiques de formation (PAF) et, au sein des établissements, via le déploiement de formations d’initiative locale ;
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2020 CONSTRUIRE LA CULTURE DE L'ÉGALITÉ DES SEXES DÈS LE PLUS JEUNE ÂGE Politique de l'égalité entre les femmes et les hommes DPT 19 -->
 
 - Cet effort de formation sera poursuivi en 2019-2020 avec l’inscription au PNF de séminaires thématiques plus transversaux – sur l’éducation à la citoyenneté, la culture de l’engagement ou encore la lutte contre les haines en ligne – mais intimement liés à la politique d’égalité et de prévention des discriminations et violences sexistes.
 
@@ -566,7 +552,6 @@ La parité entre les femmes et les hommes parmi les représentants des lycéens 
 - L’objectif de faire progresser l’égalité filles-garçons est par ailleurs inscrit dans les priorités des conventions pluriannuelles d’objectifs conclues avec les grandes associations et les mouvements d’éducation populaire.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Politique de l'égalité entre les femmes et les hommes DPT CONSTRUIRE LA CULTURE DE L'ÉGALITÉ DES SEXES DÈS LE PLUS JEUNE ÂGE PLF 2020 -->
 
 Cette culture de l’égalité a vocation à s’inclure désormais dans les Journées Défense et citoyenneté à laquelle participent les jeunes de 16 à 25 ans ainsi que dans le Service National Universel (SNU) en cours de préfiguratino (treize départements préfigurateurs, soit un dans chaque région métropolitaine et la Guyane). Parmi les thématiques abordées lors de la phase de cohésion, l’égalité femmes-hommes sera traitée dans le module « citoyenneté et institutions nationales et européennes » et déclinée par des actions concrètes en faveur du vivre ensemble.
 
@@ -591,7 +576,6 @@ Une analyse plus fine en fonction des différentes filières (données 2018), mo
 Le taux d’accès des filles au baccalauréat professionnel demeure inférieur à celui des garçons (19,8 % contre 23,5 % pour les garçons ; 21,7 % pour l’ensemble).
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2020 CONSTRUIRE LA CULTURE DE L'ÉGALITÉ DES SEXES DÈS LE PLUS JEUNE ÂGE Politique de l'égalité entre les femmes et les hommes DPT 21 -->
 
 L’indicateur concernant la mixité des filles et des garçons dans les formations vise à mesurer l’implication de l’institution scolaire pour une plus grande mixité des filières de formation à tous les niveaux d’études et plus particulièrement « dans les formations technologiques et professionnelles » (indicateur 1.1). Le processus de Lisbonne a rappelé qu’augmenter la part des femmes dans ces métiers est un des moyens de parvenir à l’excellence scientifique et technologique. Or, les stéréotypes constituent des barrières à la réalisation des choix individuels, tant des femmes que des hommes. Ils contribuent à la persistance des inégalités en influant sur les choix des filières d'éducation, de formation et d'emploi.
 
@@ -633,7 +617,6 @@ ST2S : sciences et technologies de la santé et du social.
 La confiance et la réussite de tous les élèves sont subordonnées à l’installation durable d’une culture de l’égalité entre les sexes et du respect mutuel qui garantit à chaque élève, fille ou garçon, un traitement égal et une même attention portée à ses compétences, son parcours scolaire, sa réussite et son bien-être. Pourtant, force est de constater qu’au sein du système éducatif perdurent des tendances comportementales tendant à entériner le conformisme culturel. Parmi celles-ci, les choix d’orientation restent fortement liés au genre. Il en est ainsi dans toutes les filières, générales, technologiques, ou professionnelles.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Politique de l'égalité entre les femmes et les hommes DPT CONSTRUIRE LA CULTURE DE L'ÉGALITÉ DES SEXES DÈS LE PLUS JEUNE ÂGE PLF 2020 -->
 
 C’est pourquoi le système éducatif se doit d’offrir aux filles et aux garçons non seulement une information complète sur les métiers, mais aussi de contribuer à la construction d’une image professionnelle dénuée d’a priori. C’est le sens des conclusions d'un rapport d’évaluation des actions publiques en faveur de la mixité des métiers, établi par l’IGAS et l’IGAENR en avril 2017, qui pointe les enjeux de la mixité en termes d’égalité professionnelle, de liberté effective de choix de vie, et en termes économiques dans la mesure où la mixité renforcerait la fluidité du marché de l’emploi. La plate-forme d’actions pour la mixité des métiers, ainsi que les différents plans sectoriels qui lui sont liés et sont en cours de mise en œuvre, y concourent.
 
@@ -656,7 +639,6 @@ Les sous-indicateurs « Proportion de filles en terminale S » et « Proporti
 ▬ Programme 143 : Enseignement technique agricole
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2020 CONSTRUIRE LA CULTURE DE L'ÉGALITÉ DES SEXES DÈS LE PLUS JEUNE ÂGE Politique de l'égalité entre les femmes et les hommes DPT 23 -->
 
 Cet objectif renvoie à la responsabilité de l’école dans une orientation diversifiée des filles et des garçons pour une meilleure insertion dans l’emploi.
 
@@ -708,7 +690,6 @@ Une approche « genre » de cet indicateur concernant les jeunes scolarisés d
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Politique de l'égalité entre les femmes et les hommes DPT CONSTRUIRE LA CULTURE DE L'ÉGALITÉ DES SEXES DÈS LE PLUS JEUNE ÂGE PLF 2020 -->
 
 ## INDICATEUR P141-336-335
 
@@ -776,7 +757,6 @@ A partir de 2018, le taux de poursuite global et par sexe, est calculé hors dou
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2020 CONSTRUIRE LA CULTURE DE L'ÉGALITÉ DES SEXES DÈS LE PLUS JEUNE ÂGE Politique de l'égalité entre les femmes et les hommes DPT 25 -->
 
 Précisions méthodologiques
 
@@ -810,7 +790,6 @@ Ainsi les indicateurs d'insertion à 7 mois ont été impactés très significat
 Cependant l'indicateur à 33 mois reste inchangé, malgré le changement de méthode de calcul.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Politique de l'égalité entre les femmes et les hommes DPT CONSTRUIRE LA CULTURE DE L'ÉGALITÉ DES SEXES DÈS LE PLUS JEUNE ÂGE PLF 2020 -->
 
 ## OBJECTIF DPT-2709
 
@@ -827,7 +806,6 @@ Un indicateur mesure le nombre de licences délivrées par les fédérations spo
 La Conférence permanente du sport féminin, créée par la loi « Ethique et sport professionnel » du 1er mars 2017, et installée le 5 septembre 2017 contribue à mesurer et à orienter la politique en faveur du développement de la pratique sportive féminine. Cette instance, présidée par la ministre des sports, est un lieu de réflexions, d’échanges et de débats sur le sport féminin. Elle a la particularité de rassembler l’ensemble des acteurs concernés pour permettre une représentation équilibrée entre les femmes et les hommes dans le sport. Ainsi, les membres qui ont été désignés au sein de cette instance, sont issus de divers horizons : sportifs, médiatiques, économiques, institutionnels…Quatre thématiques sont particulièrement suivies au sein des groupes de travail : le développement de la pratique sportive, l’économie du sport, la médiatisation ainsi que l’accès aux responsabilités.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2020 CONSTRUIRE LA CULTURE DE L'ÉGALITÉ DES SEXES DÈS LE PLUS JEUNE ÂGE Politique de l'égalité entre les femmes et les hommes DPT 27 -->
 
 ## INDICATEUR P219-775-11955
 
@@ -871,7 +849,6 @@ Les crédits mobilisés sur la part territoriale du CNDS pour les différentes p
 - Il est important de rappeler que la baisse constatée des montants accordés pour certains indicateurs est à pondérer, compte tenu de la diminution en 2018 des crédits relevant de la part territoriale.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Politique de l'égalité entre les femmes et les hommes DPT CONSTRUIRE LA CULTURE DE L'ÉGALITÉ DES SEXES DÈS LE PLUS JEUNE ÂGE PLF 2020 -->
 
 ## INDICATEUR P219-775-775
 
@@ -918,7 +895,6 @@ Le Service Civique a pour objet de renforcer la cohésion nationale et la mixit�
 Le Service Civique contribue à faciliter l’insertion sociale des jeunes et constitue une solution particulièrement adaptée permettant aux volontaires de prendre conscience de leurs acquis et de développer leurs compétences.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2020 CONSTRUIRE LA CULTURE DE L'ÉGALITÉ DES SEXES DÈS LE PLUS JEUNE ÂGE Politique de l'égalité entre les femmes et les hommes DPT 29 -->
 
 ## INDICATEUR P163-2289-12357
 
@@ -954,7 +930,6 @@ La distinction selon le sexe met en valeur que les hommes peu ou pas diplômés 
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Politique de l'égalité entre les femmes et les hommes DPT AGIR CONTRE LA PAUVRETÉ ET L'EXCLUSION SOCIALE PLF 2020 -->
 
 # AXE 2 : AGIR CONTRE LA PAUVRETÉ ET L'EXCLUSION SOCIALE
 
@@ -979,7 +954,6 @@ Différentes mesures ont été prises, et vont l’être, pour lutter contre la 
 Dans le cadre du Grand Débat conduit début 2019, une attention particulière a été portée aux familles monoparentales avec le 7 février l’organisation d’une conférence nationale « inversée » à Paris en présence de plusieurs ministres et des conférences organisées sur l’ensemble du territoire pour recueillir la parole de ces familles sur les difficultés qu’elles rencontrent. En France, 1 famille sur 5 est monoparentale, et 86 % des familles monoparentales sont des mères avec enfant(s). Le nombre de familles monoparentales augmente chaque année, mais les familles monoparentales ne forment pas une catégorie véritablement homogène.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2020 Politique de l'égalité entre les femmes et les hommes AGIR CONTRE LA PAUVRETÉ ET L'EXCLUSION SOCIALE DPT 31 -->
 
 Afin de disposer de données prenant en compte la multitude des situations des familles monoparentales, des études sont en cours sur les discriminations vécues par les familles monoparentales et les parcours professionnels des mères et pères à la tête de foyers monoparentaux. Ces études permettront de nourrir de nouvelles propositions pour mieux accompagner ces familles.
 
@@ -1004,7 +978,6 @@ Les femmes seules représentent 46% des foyers bénéficiaires de la prime d’a
 À la différence des bénéficiaires de l’allocation pour parent isolé (API), les mères de famille monoparentales allocataires du RSA majoré ont droit à être accompagnées dans leur parcours d’insertion par un référent unique, en contrepartie de l’obligation de respecter le contrat d’engagements réciproques conclu avec lui. Cette disposition de la loi de généralisation du RSA doit permettre aux femmes de s’insérer ou se réinsérer durablement sur le marché du travail, notamment par un accompagnement social et professionnel prenant en compte les problèmes liés à la garde des enfants. ans l’objectif d’apporter un soutien aux parents qui élèvent seuls un ou plusieurs enfants suite à une séparation ou un divorce, une expérimentation de la garantie contre les impayés de pensions alimentaires (GIPA), a été généralisée par la loi de financement de la sécurité sociale pour 2016. Outre la création d’une garantie d’une pension alimentaire minimale de 115,64 € par mois et par enfant à charge (montant de l’ASF au 1 er avril 2019) lorsque le parent est isolé, ce dispositif s’est traduit par le renforcement des outils et moyens mis à disposition des caisses pour améliorer le recouvrement des pensions alimentaires.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Politique de l'égalité entre les femmes et les hommes DPT AGIR CONTRE LA PAUVRETÉ ET L'EXCLUSION SOCIALE PLF 2020 -->
 
 Afin d’apporter aux parents séparés et notamment aux familles monoparentales une réponse globale et un meilleur accès à leurs droits, une agence de recouvrement des impayés de pension alimentaire (ARIPA), adossée à la caisse nationale des allocations familiales (CNAF) a été créée le 1er janvier 2017.
 
@@ -1025,7 +998,6 @@ Enfin, plusieurs programmes du Plan d’investissement dans les compétences ren
 En matière d’exclusion, une enquête menée par l’INSEE en 2012 sur l’hébergement des sans-domicile en 2012 montre que les femmes représentent près de deux sans-domiciles sur cinq, Elles sont plus fréquemment hébergées en logement associatif (31 %) contre 19 % des hommes seuls. De plus, 25 % des femmes sans domicile ont un emploi et sont occupées pour près de la moitié d’entre elles dans les services aux particuliers et 15 % le sont dans l’hôtellerie ou la restauration.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2020 Politique de l'égalité entre les femmes et les hommes AGIR CONTRE LA PAUVRETÉ ET L'EXCLUSION SOCIALE DPT 33 -->
 
 En matière d’accès aux droits, au-delà des dispositifs de droit commun, tels par exemple les centres d’information des femmes et des familles (CIDFF), ou l’élaboration du portail national des droits sociaux (PNDS), il s’agit de développer des actions de suivi et d’accompagnement spécifiques en direction du public féminin concerné via notamment les principales associations partenaires du service des droits des femmes et de l'égalité entre les femmes et les hommes, au niveau national et local.
 
@@ -1052,7 +1024,6 @@ Cependant, ces constats ne doivent pas masquer les améliorations de la situatio
 [^2]: [2] INSEE https://www.insee.fr/fr/statistiques/3567016#tableau-figure1_radio1
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Politique de l'égalité entre les femmes et les hommes DPT AGIR CONTRE LA PAUVRETÉ ET L'EXCLUSION SOCIALE PLF 2020 -->
 
 ## INDICATEUR P102-914-2910
 
@@ -1099,7 +1070,6 @@ L’emploi durable correspond aux reprises d’emploi en CDI, en contrat tempora
 Un nouveau sous indicateur a été ajouté ; il s’agit des demandeurs d’emploi de longue durée (inscrits en catégories A, B, C, depuis un an ou plus).
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2020 Politique de l'égalité entre les femmes et les hommes AGIR CONTRE LA PAUVRETÉ ET L'EXCLUSION SOCIALE DPT 35 -->
 
 ## JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1134,7 +1104,6 @@ Le gouvernement a lancé depuis 2018 la réforme des contrats aidés avec la cr�
 Les parcours emploi compétences sont recentrés autour de l’objectif unique d’insertion professionnelle du demandeur d’emploi. Cette transformation qualitative passe par quatre leviers : une sélection des employeurs et des postes à même de faire croître les compétences des bénéficiaires, une mise en œuvre effective des obligations en matière d’engagements de formation et d’accompagnement par l’employeur, un renforcement du rôle du prescripteur en matière d’accompagnement avant, pendant et à la sortie du parcours emploi compétences, un ciblage du public à partir du besoin diagnostiqué avec le demandeur d’emploi.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Politique de l'égalité entre les femmes et les hommes DPT AGIR CONTRE LA PAUVRETÉ ET L'EXCLUSION SOCIALE PLF 2020 -->
 
 Par ailleurs, le renforcement du volet qualitatif passera par le déploiement de la prestation « mes compétences pour l’emploi » lancée en 2019 dans une phase expérimentale. Cette prestation, accessible aux salariés en PEC, sera systématiquement proposée aux personnes les moins qualifiées au moment de la signature du PEC. Elle propose une valorisation des acquis de l’expérience, permettant d’obtenir tout ou partie d’une certification professionnelle. Elle confirme ainsi les compétences acquises en situation de travail avant ou pendant le PEC. Cela permet de considérer le poste de travail occupé pendant le PEC comme lui-même générateur de compétences potentiellement certifiables dans une démarche de VAE.
 
@@ -1170,7 +1139,6 @@ Second indicateur : Le conventionnement entre les structures d’insertion par l
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2020 Politique de l'égalité entre les femmes et les hommes AGIR CONTRE LA PAUVRETÉ ET L'EXCLUSION SOCIALE DPT 37 -->
 
 Précisions méthodologiques
 
@@ -1207,7 +1175,6 @@ Précisions méthodologiques
 Source des données  : ASP/DARES (enquête effectuée par voie postale auprès de tous les salariés sortant de contrats aidés au cours de l’année, 6 mois après leur sortie). Pour tenir compte du taux de non-réponse à l’enquête de l’ASP, la DARES procède à un traitement statistique de la non-réponse.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Politique de l'égalité entre les femmes et les hommes DPT AGIR CONTRE LA PAUVRETÉ ET L'EXCLUSION SOCIALE PLF 2020 -->
 
 Mode de calcul :
 
@@ -1252,7 +1219,6 @@ Ce complément de revenus mensuels, versé à tous les travailleurs modestes dè
 L’ensemble des démarches peuvent être réalisées en ligne, sans obligation de se déplacer, simplifiant ainsi l’accès à cette nouvelle prestation.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2020 Politique de l'égalité entre les femmes et les hommes AGIR CONTRE LA PAUVRETÉ ET L'EXCLUSION SOCIALE DPT 39 -->
 
 À compter du 1er janvier 2019, la prime d’activité a fait l’objet d’une revalorisation exceptionnelle. Le montant maximal de sa bonification individuelle a été augmenté de 90 euros, passant de 70,49 euros à 160,49 euros. Versée à chaque membre du foyer dont les revenus professionnels sont supérieurs à 0,5 Smic, la bonification individuelle atteint un montant maximal à 1 Smic.
 
@@ -1301,7 +1267,6 @@ Au numérateur : Nombre de couples bénéficiaires de la prime d’activité do
 Au dénominateur : Nombre de foyers en couple et bénéficiaires de la prime d’activité au trimestre T
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Politique de l'égalité entre les femmes et les hommes DPT AGIR CONTRE LA PAUVRETÉ ET L'EXCLUSION SOCIALE PLF 2020 -->
 
 Pour l’indicateur 1.2.3 (nouveau) :
 
@@ -1353,7 +1318,6 @@ Au numérateur : nombre de couples allocataires de la prime d’activité au tr
 Au dénominateur : nombre de couples bénéficiaires du RSA sans revenu d’activité dans la DTR au trimestre T-1.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2020 Politique de l'égalité entre les femmes et les hommes AGIR CONTRE LA PAUVRETÉ ET L'EXCLUSION SOCIALE DPT 41 -->
 
 Pour l’indicateur 1.1.3 :
 
@@ -1390,7 +1354,6 @@ La stratégie de prise en charge des personnes sans domicile est guidée par plu
 Ces dernières années plusieurs indicateurs ont été ajoutés afin de mesurer la performance des dispositifs mis en œuvre dans le cadre du programme 177. Ces évolutions doivent permettre de mesurer l’évolution structurelle  engagée dans le cadre de la stratégie du logement d’abord passant d’une part par une transformation de l’offre d’hébergement, le développement de solutions de logement adapté (10 000 places en pension de famille et 40 000 places en intermédiation locative d’ici 2022) permettant un accès plus rapide au logement et une amélioration de la réponse aux personnes en situation d’exclusion par un accueil de proximité. Il s’agit aussi d’amplifier la transformation de l’offre d’hébergement pour favoriser le logement en poursuivant la démarche de contractualisation engagée avec les opérateurs. La loi portant évolution du logement et un aménagement numérique (ELAN) votée le 23 novembre 2018 prévoit notamment la généralisation des contrats pluriannuels d’objectifs et de moyens (CPOM)  d’ici janvier 2023. L’utilisation de l’étude nationale des coûts (ENC) a été rendue obligatoire pour les centres d’hébergement et de réinsertion sociale (CHRS)  pour lesquels s’appliquent dorénavant des tarifs plafond. Ces dispositions sont destinées à renforcer l’objectivation et l’équité de l’allocation de ressources entre les établissements pour des missions et prestations similaires.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Politique de l'égalité entre les femmes et les hommes DPT AGIR CONTRE LA PAUVRETÉ ET L'EXCLUSION SOCIALE PLF 2020 -->
 
 L’objectif fixé de création de 5 000 places dédiées aux femmes victimes de violences inscrit dans la feuille de route du comité interministériel à l’égalité entre les femmes et les hommes (CIEFH) en mars 2018 doit permettre d’apporter en urgence une réponse de mise à l’abri pour les femmes victimes de violences conjugales. Cet objectif qui reprenait l’objectif fixé dans le 5ème plan interministériel de prévention et de lutte contre les violences faites aux femmes (2017-2019) a été atteint voire légèrement dépassé. Le nombre de places dédiées aux femmes victimes de violence est de 5 131 au 31 décembre 2018 dans le parc d’hébergement généraliste. L’objectif de création de 100 places pour les jeunes filles de 18 à 25 ans a été reconduit en 2019.
 
@@ -1436,7 +1399,6 @@ Dénominateur : nombre total de personnes de plus de 18 ans sorties de CHRS dan
 Source des données  : Les données sont issues de l'enquête AHI-DGCS.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2020 Politique de l'égalité entre les femmes et les hommes AGIR CONTRE LA PAUVRETÉ ET L'EXCLUSION SOCIALE DPT 43 -->
 
 ## JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1449,7 +1411,6 @@ L’insertion dans le logement devrait évoluer et s’accélérer notamment par
 Cependant, ces facteurs positifs pourraient être freinés par une baisse de la production de logements sociaux et la diminution des budgets alloués aux CHRS. Cette dernière peut avoir un impact négatif sur l’accompagnement social, freinant les sorties vers le logement ordinaire ou adapté.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Politique de l'égalité entre les femmes et les hommes DPT LEVER LES OBSTACLES À L'ÉGALITÉ PROFESSIONNELLE EFFECTIVE PLF 2020 -->
 
 # AXE 3 : LEVER LES OBSTACLES À L'ÉGALITÉ PROFESSIONNELLE EFFECTIVE
 
@@ -1476,7 +1437,6 @@ Cinq autres actions du plan visent à lutter contre les violences sexistes et se
 Certaines mesures de ce plan de 15 actions se sont déjà concrétisées dans la loi « pour la liberté de choisir son avenir professionnel » promulguée par le Président de la République le 5 septembre 2018.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2020 LEVER LES OBSTACLES À L'ÉGALITÉ PROFESSIONNELLE EFFECTIVE Politique de l'égalité entre les femmes et les hommes DPT 45 -->
 
 Cette loi qui réforme la formation professionnelle et l’apprentissage est l’occasion d’introduire la dimension égalité professionnelle auprès des organismes de formation et dans les processus d’orientation afin de favoriser l’élargissement des choix professionnels des femmes et des hommes. Les Directrices régionales aux droits des femmes et les déléguées départementales agiront en ce sens avec de leurs partenaires locaux, notamment en lien avec les Conseils Régionaux qui mènent des actions, auprès des jeunes, filles comme garçons, pour une meilleure diversification des choix d’orientation professionnelles dans l’apprentissage. Il s’agit également de faciliter l’entrée en apprentissage des jeunes sortis du système scolaire, suivis par les missions locales, ou encore de jeunes issus de quartiers prioritaires de la Politique de la Ville. L’aide à l’embauche d’un ou une jeune apprenti dans les TPE, mise en place depuis janvier 2015 a permis de valider 57 000 demandes d’aides pour la campagne 2016/2017. La part des jeunes femmes est de 32 %.
 
@@ -1511,7 +1471,6 @@ Aussi, l’objectif fixé par le Gouvernement en 2014 d’atteindre la mixité d
 En 2019, le secteur du numérique est au cœur de la stratégie mixité. Lors du CIEFH du 8 mars 2018, les ministères concernés ont décidé de faire du numérique un vecteur d’emploi pour les femmes. À ce titre, toutes les formations labellisées « Grande École du Numérique » doivent compter au minimum 30 % de femmes. Ces formations sont déployées sur tout le territoire national. Par ailleurs, la Fondation Femmes@Numerique dont l’objectif est de sensibiliser massivement le grand public, les organisations publiques et privées, les pouvoir publics, les acteurs de la formation et de l’enseignement pour combattre les stéréotypes et encourager les filles à faire carrière dans l’industrie numérique, a été créée en juin 2018.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Politique de l'égalité entre les femmes et les hommes DPT LEVER LES OBSTACLES À L'ÉGALITÉ PROFESSIONNELLE EFFECTIVE PLF 2020 -->
 
 Ces dispositions renforcent l’objectif fixé à l’Éducation nationale et à l’Enseignement supérieur et la recherche d’atteindre 40 % de filles dans les filières scientifiques et techniques du supérieur d’ici 2020.
 
@@ -1552,7 +1511,6 @@ La commission du label est particulièrement attentive aux axes suivants :
 - la lutte contre les discriminations et les violences à l’encontre des femmes au travail.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2020 LEVER LES OBSTACLES À L'ÉGALITÉ PROFESSIONNELLE EFFECTIVE Politique de l'égalité entre les femmes et les hommes DPT 47 -->
 
 106 organismes sont actuellement labellisés dont 25 structures publiques et notamment la Ville de Paris, le MAE, les ministères sociaux, le ministère de l’intérieur, les ministères financiers, le ministère de la culture et le ministère de l’intérieur. Les ministères des armées, de la justice et de l’agriculture ont également engagé une démarche de labélisation
 
@@ -1599,7 +1557,6 @@ Tout comme pour le protocole d’accord 2013, l’accord de 2018, est accompagn�
 Les femmes sont confrontées à la fois aux mêmes problématiques que les hommes dans un contexte de faible croissance économique, et à des difficultés particulières en termes d’accès à l’emploi. Pour cette raison, un premier accord-cadre national, avait été signé le 28 juin 2013 entre Pôle emploi, le ministère chargé des droits des femmes et le ministère du travail de l’emploi, de la formation professionnelle et du dialogue social.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Politique de l'égalité entre les femmes et les hommes DPT LEVER LES OBSTACLES À L'ÉGALITÉ PROFESSIONNELLE EFFECTIVE PLF 2020 -->
 
 À l’échéance de cet accord le 31 décembre 2014, les signataires ont souhaité poursuivre et renforcer cette initiative. Aussi, un deuxième accord, inscrit dans la continuité du précédent, a été signé pour la période 2015-2019. Cet accord avait pour objectif de :
 
@@ -1642,7 +1599,6 @@ Ces nouvelles mesures viennent compléter l’application « ma cigogne », si
 Par ailleurs, afin de développer un meilleur partage des responsabilités parentales, la loi du 4 août 2014 pour l’égalité réelle entre les femmes et les hommes a réformé le complément de libre choix d’activité (CLCA), rebaptisé PREPARE (prestation partagée d’éducation de l’enfant), pour instituer une période de partage de six mois réservée au second parent et inciter les pères à prendre un congé parental. La réforme s’applique aux parents dont l’enfant est né après le 1er janvier 2015. Elle vise à favoriser un meilleur investissement des pères dans l’éducation de leurs jeunes enfants et à réduire les risques de déqualification professionnelle. Au 31 décembre 2017, près de 272  000 personnes bénéficiaient de cette prestation ; même si les femmes sont encore majoritaires (94% des bénéficiaires), la part des hommes est en hausse (passant de 3,9% en 2014 à 5,2% en 2017).
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2020 LEVER LES OBSTACLES À L'ÉGALITÉ PROFESSIONNELLE EFFECTIVE Politique de l'égalité entre les femmes et les hommes DPT 49 -->
 
 Parallèlement, à la suite des travaux de la mission interministérielle confiée par le gouvernement à Elisabeth Laithier concernant l’attribution des places en crèche. Un pacte transparence crèche a été mis en place avec l’association des maires de France afin d'accompagner les villes signataires dans une meilleure visibilité de leur politique d’attribution des places en crèche. Ce pacte s’inscrit dans la continuité du  vade-mecum sur l’attribution des places en crèche issu des travaux de la mission interministérielle confiée à Elisabeth Laithier, présidente de la commission Enfance de l’Association des maires de France.
 
@@ -1667,7 +1623,6 @@ Par ailleurs, le CGET s’est engagé dans une démarche de prise en compte de l
 Trois lois ont précisé les modalités de représentation des deux sexes dans les conseils d’administration (CA) et les conseils de surveillance (CS) des entreprises privées et publiques : la loi dite « Copé-Zimmermann » (2011) s’est attachée à élargir les collèges concernés au sein des conseils d’administration et de surveillance  ; la loi « Sauvadet » (2012) a visé à étendre le périmètre d’application à un plus grand nombre de structures privées et publiques  ; la loi de 2014 pour l’égalité réelle entre les femmes et les hommes a élevé le taux de 40 % à 50 % au second renouvellement pour certaines structures, et rapproché les différentes échéances pour l’atteinte des quota :
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Politique de l'égalité entre les femmes et les hommes DPT LEVER LES OBSTACLES À L'ÉGALITÉ PROFESSIONNELLE EFFECTIVE PLF 2020 -->
 
 <!-- tableau id=p050-t160 pages=50 -->
 - **Titre** : Pour le secteur privé, le tableau ci-après rappelle les obligations des entreprises devant présenter 40% de femmes dans les CA et CS :
@@ -1703,7 +1658,6 @@ Par ailleurs, dans le cadre du comité interministériel à l’égalité entre 
 Selon les données INSEE, en 2018, les femmes ont créé 39 % des entreprises individuelles. Cette proportion est quasi stable depuis 2015, alors qu’elle augmentait progressivement depuis 30 ans. Néanmoins, en un peu plus de 20 ans, le nombre d’entreprises individuelles créent par les femmes a augmenté de 10 % (29 % d’entreprises étaient créées par les femmes en 1987 contre 39 % aujourd’hui)
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2020 LEVER LES OBSTACLES À L'ÉGALITÉ PROFESSIONNELLE EFFECTIVE Politique de l'égalité entre les femmes et les hommes DPT 51 -->
 
 La répartition des créateur.rice.s d’entreprises individuelles par secteur d’activité est très inégale. En effet, les deux secteurs d’activité dans lesquels les femmes entreprennent le plus sont « Santé humaine et action sociale » et « Autres services aux ménages ». De plus, force est de constater que depuis 2015, ces deux secteurs déjà très fortement investis par les femmes continuent leur progression avec respectivement +2,4 % et +6,2 % d’augmentation en 4 ans.
 
@@ -1740,7 +1694,6 @@ Les projets menés en 2019 ont permis d’accompagner, tant au niveau national q
 Les administrations en charge de l’égalité professionnelle et salariale inscrivent leurs actions dans le cadre du dialogue social avec les entreprises et les branches en vue d’une meilleure inclusion sociale, objectif de l’Union européenne.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Politique de l'égalité entre les femmes et les hommes DPT LEVER LES OBSTACLES À L'ÉGALITÉ PROFESSIONNELLE EFFECTIVE PLF 2020 -->
 
 Les crédits du programme 137 favorisent et accroissent la mobilisation des acteurs (les employeurs, les branches professionnelles, les partenaires sociaux, les associations, les organismes de formations et les usagers eux-mêmes, femmes et hommes), exerçant ainsi un effet de levier opérationnel et financier.
 
@@ -1786,7 +1739,6 @@ Le second sous-indicateur porte sur la part des crédits du programme 137 dans l
 Dans la société de la connaissance, l'élévation du niveau de qualification de la population constitue un enjeu majeur et la clé de la croissance économique et de la consolidation de l'emploi. Il convient de rappeler la meilleure réussite scolaire globale des filles, phénomène connu depuis les années 1990. Cette circonstance oblige à poursuivre les efforts pour une plus grande mixité dans les différentes filières de l’enseignement supérieur général, professionnel et technique afin que cette réussite se traduise par une égalité professionnelle dès l’insertion sur le marché du travail.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2020 LEVER LES OBSTACLES À L'ÉGALITÉ PROFESSIONNELLE EFFECTIVE Politique de l'égalité entre les femmes et les hommes DPT 53 -->
 
 Le premier indicateur est repris du programme 150 « Formations supérieures et recherche universitaire » décliné ci-dessous dans le cadre du présent DPT,
 
@@ -1819,7 +1771,6 @@ L'objectif de 50 % d'une classe d'âge titulaire d'un diplôme de l'enseignemen
 Le deuxième indicateur est repris du programme 150 « formations supérieures et recherche universitaire » décliné, ci-dessous, en valeur sexuée.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Politique de l'égalité entre les femmes et les hommes DPT LEVER LES OBSTACLES À L'ÉGALITÉ PROFESSIONNELLE EFFECTIVE PLF 2020 -->
 
 <!-- tableau id=p054-t126 pages=54 -->
 - **Titre** : Indicateur 1.2  - Insertion professionnelle des jeunes diplômés
@@ -1862,7 +1813,6 @@ S’agissant de la parité entre diplômé·e·s de l’ESC inséré·e·s dans 
 Les données sont collectées au moyen d’une enquête mise en place depuis 2008, conduite trois ans après l’obtention du diplôme, et en étroite collaboration avec l’ensemble des directions générales et des établissements publics concernés. La 11ème édition de l’enquête d’insertion professionnelle en 2017 (DESC11) qui a concerné les diplômé·e·s de 2014 fait apparaître les résultats suivants :
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2020 LEVER LES OBSTACLES À L'ÉGALITÉ PROFESSIONNELLE EFFECTIVE Politique de l'égalité entre les femmes et les hommes DPT 55 -->
 
 Source : Observatoire de l’égalité entre femmes et hommes dans la culture et la communication 2019, DEPS
 
@@ -1873,7 +1823,6 @@ En matière d’insertion par filière, il convient de noter une insertion à pa
 Pour ce qui est du nombre d’étudiant·e·s ayant suivi un cursus d’enseignement supérieur Culture pour l’année universitaire 2017-2018, le taux de féminisation est le suivant :
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Politique de l'égalité entre les femmes et les hommes DPT LEVER LES OBSTACLES À L'ÉGALITÉ PROFESSIONNELLE EFFECTIVE PLF 2020 -->
 
 Source : Observatoire de l’égalité entre femmes et hommes dans la culture et la communication 2019, DEPS
 
@@ -1890,7 +1839,6 @@ Concernant leurs conditions d’exercice professionnel, l’enquête annuelle, r
 Il en résulte que 90,9% des ingénieurs diplômés sont en activité 12 mois après l’obtention du diplôme. Le taux d’insertion professionnelle des diplômées est légèrement en dessous de celui des diplômés. Pour les diplômés des écoles vétérinaires, 93,7% des femmes sont en activité 12 mois après l’obtention du diplôme contre 96,4% pour les hommes diplômés.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2020 LEVER LES OBSTACLES À L'ÉGALITÉ PROFESSIONNELLE EFFECTIVE Politique de l'égalité entre les femmes et les hommes DPT 57 -->
 
 Ces données reflètent principalement la réalité suivante : les femmes continuent à bénéficier de moins bonnes conditions d’emploi que les hommes (CDD versus CDI, statut cadre, rémunération). Elles sont en effet majoritairement en activité dans des secteurs d’emplois et sur des fonctions moins rémunérateurs.
 
@@ -1916,7 +1864,6 @@ La formation professionnelle en mobilité est ainsi un vecteur important du dév
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Politique de l'égalité entre les femmes et les hommes DPT LEVER LES OBSTACLES À L'ÉGALITÉ PROFESSIONNELLE EFFECTIVE PLF 2020 -->
 
 Il existe également des dispositifs situés dans le Pacifique (Nouvelle-Calédonie, Polynésie française, Wallis-et-Futuna), qui se décomposent en :
 
@@ -1967,7 +1914,6 @@ le sixième indicateur, ci-dessous, est issu du programme 613 « Soutien aux pr
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2020 LEVER LES OBSTACLES À L'ÉGALITÉ PROFESSIONNELLE EFFECTIVE Politique de l'égalité entre les femmes et les hommes DPT 59 -->
 
 Précisions méthodologiques
 
@@ -2032,7 +1978,6 @@ Source des données  : Données issues du suivi effectué par la Mission Manage
 - Taux de féminisation des élèves de l’ENAC : part d’étudiantes dans l’effectif total des étudiants de l’ENAC.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Politique de l'égalité entre les femmes et les hommes DPT LEVER LES OBSTACLES À L'ÉGALITÉ PROFESSIONNELLE EFFECTIVE PLF 2020 -->
 
 ## OBJECTIF DPT-2718
 
@@ -2057,7 +2002,6 @@ Par ailleurs, la loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisi
 Une pénalité d’un montant pouvant atteindre 1 % de la masse salariale peut, en outre, être appliquée aux entreprises d’au moins 50 salariés lorsqu’elles ne sont pas couvertes par un accord d’entreprise ou, à défaut, par un plan d’action unilatéral, lorsqu’elles n’ont pas publié leur Index, ou lorsqu’elles n’ont pas défini de mesures de correction en cas de note inférieure à 75 points. Une nouvelle pénalité financière d’au maximum 1% de la masse salariale est par ailleurs prévue pour les entreprises qui n’auront pas atteint le seuil de 75 points à l’Index au bout de trois années consécutives.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2020 LEVER LES OBSTACLES À L'ÉGALITÉ PROFESSIONNELLE EFFECTIVE Politique de l'égalité entre les femmes et les hommes DPT 61 -->
 
 Sans négliger ses fonctions régaliennes, notamment en matière de définition de l’ordre public social stricto sensu ou de contrôle, l’État a ainsi vu son rôle dans les relations sociales évoluer. Ce rôle consiste de plus en plus à impulser et encadrer la négociation.
 
@@ -2066,7 +2010,6 @@ Les bilans de l’activité conventionnelle réalisés régulièrement font appa
 Parallèlement, à cette même date sur le respect des obligations de couverture par un accord ou un plan d’action en faveur de l’égalité professionnelle, 4 102 mises en demeure avaient été adressées aux entreprises et 216 décisions de pénalités financières ont été notifiées.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Politique de l'égalité entre les femmes et les hommes DPT RÉDUIRE LES INÉGALITÉS ENTRE LES FEMMES ET LES HOMMES EN MATIÈRE DE SANTÉ PLF 2020 -->
 
 # AXE 4 : RÉDUIRE LES INÉGALITÉS ENTRE LES FEMMES ET LES HOMMES EN MATIÈRE DE SANTÉ
 
@@ -2093,7 +2036,6 @@ Le tabac est un facteur de risque pour certains cancers féminins. En 20 ans, le
 Chez les femmes, on constate un développement des maladies cardio-neuro vasculaires. Chez la femme de moins de 65 ans, entre 2008 et 2013, le taux d’hospitalisation pour infarctus du myocarde a augmenté de 19 %.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2020 RÉDUIRE LES INÉGALITÉS ENTRE LES FEMMES ET LES HOMMES EN MATIÈRE DE Politique de l'égalité entre les femmes et les hommes SANTÉ DPT 63 -->
 
 Le tabagisme a un impact négatif sur la santé sexuelle : il existe un lien significatif entre le tabac et la réduction de la fertilité, tant chez les femmes que chez les hommes. Il existe un sur risque de thrombose artérielle lors de l’association tabac contraception oestro-progestative. De plus, de nombreuses et graves complications obstétricales et fœtales sont associées au tabac. Celles-ci diminuent très rapidement après sevrage.
 
@@ -2118,7 +2060,6 @@ Toutefois, aujourd’hui, on constate qu’il existe deux tendances, une baisse 
 L’accès à l’interruption volontaire de grossesse (IVG) est un droit propre aux femmes. La modification du recours à l’IVG (notamment l’augmentation du taux de recours) s’inscrit dans un contexte d’évolution du statut des femmes (augmentation des taux de scolarité et d’activité féminins) et de redéfinition de la parentalité (souhait d’inscrire un projet parental dans un contexte affectif, professionnel et matériel stable…).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Politique de l'égalité entre les femmes et les hommes DPT RÉDUIRE LES INÉGALITÉS ENTRE LES FEMMES ET LES HOMMES EN MATIÈRE DE SANTÉ PLF 2020 -->
 
 Dans le cadre de la loi pour l’égalité réelle entre les femmes et des hommes d’août 2014, le délit d’entrave à l’IVG a été étendu. Auparavant, ce délit concernait l’entrave à la pratique de l’IVG et ne protégeait pas suffisamment les femmes des pressions morales et psychologiques exercées lors des consultations d’information sur l’IVG.
 
@@ -2145,7 +2086,6 @@ Le dépistage par frottis cervico-utérin (FCU) est réalisé par un médecin ou
 Le déploiement du programme national de dépistage du cancer du col de l’utérus est en cours : les invitations ont lieu en Martinique et débuteront progressivement dans les autres territoires à compter de septembre 2019.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2020 RÉDUIRE LES INÉGALITÉS ENTRE LES FEMMES ET LES HOMMES EN MATIÈRE DE Politique de l'égalité entre les femmes et les hommes SANTÉ DPT 65 -->
 
 - Le cancer du sein
 
@@ -2176,7 +2116,6 @@ Afin d’assurer un égal accès aux soins à l’ensemble de nos concitoyens et
 [^1]: [1] DREES, Etudes et résultats, octobre 2018
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Politique de l'égalité entre les femmes et les hommes DPT RÉDUIRE LES INÉGALITÉS ENTRE LES FEMMES ET LES HOMMES EN MATIÈRE DE SANTÉ PLF 2020 -->
 
 Depuis 2004, un programme de dépistage organisé a été généralisé afin de proposer de façon systématique une mammographie de dépistage du cancer du sein, tous les deux ans, à toutes les femmes de 50 ans à 74 ans (dites à risque « moyen »). Pour les femmes à risque aggravé, des modalités de dépistage et de suivi ont été définies par la Haute Autorité de Santé. Chaque femme doit donc se voir proposer par son médecin traitant une modalité de dépistage ou de suivi adapté à son niveau de risque.
 
@@ -2217,7 +2156,6 @@ Il s’agit de taux standardisés. La standardisation permet, en appliquant une 
 En 2019, la prévision d’évolution pour les années 2019 à 2023 a été revue en fonction du taux de participation réalisé en 2018 (2017-2018), avec une progression différenciée selon les régions, de façon à atteindre la cible de 60 % en 2023 (2022-2023).
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2020 RÉDUIRE LES INÉGALITÉS ENTRE LES FEMMES ET LES HOMMES EN MATIÈRE DE Politique de l'égalité entre les femmes et les hommes SANTÉ DPT 67 -->
 
 ## OBJECTIF DPT-3097
 
@@ -2255,7 +2193,6 @@ La prévision calculée en 2014 partait du réalisé 2012-2013 et tenait compte 
 En 2019, la prévision d’évolution pour les années 2019 à 2023 a été revue en fonction du taux de participation réalisé en 2018 (2017-2018), avec une progression différenciée selon les régions, de façon à atteindre la cible de 50 % en 2023 (2022-2023).
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Politique de l'égalité entre les femmes et les hommes DPT COMBATTRE LES VIOLENCES FAITES AUX FEMMES PROTÉGER LES VICTIMES ET PRÉVENIR LA RÉCIDIVE PLF 2020 -->
 
 # AXE 5 : COMBATTRE LES VIOLENCES FAITES AUX FEMMES, PROTÉGER LES VICTIMES ET PRÉVENIR LA RÉCIDIVE
 
@@ -2280,7 +2217,6 @@ Selon l’enquête Trajectoires et Origines de 2008, les mariages forcés concer
 L’Office central pour la répression de la traite des êtres humains (OCRTEH) estime à 30 000 le nombre de personnes prostituées en France. La prostitution est marquée par des violences d’une extrême gravité et des séquelles psychologiques et physiologiques souvent majeures. Cette situation de violence se traduit pour 29  % des personnes prostituées par des pensées suicidaires au cours des 12 derniers mois. L’étude sur « le coût économique et social de la prostitution en France », menée conjointement par le cabinet d’ingénierie sociale Psytel et l’association le
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2020 COMBATTRE LES VIOLENCES FAITES AUX FEMMES PROTÉGER LES VICTIMES ET Politique de l'égalité entre les femmes et les hommes PRÉVENIR LA RÉCIDIVE DPT 69 -->
 
 Mouvement du nid en mai 2015, permet de fournir des informations sur le coût économique et social de la prostitution, estimé à 1,6 milliard d’euros par an.
 
@@ -2319,7 +2255,6 @@ Le fléau des violences conjugales a particulière marqué l’opinion publique 
 - Extension des possibilités de placement sous surveillance électronique pour les auteurs de violences conjugales.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Politique de l'égalité entre les femmes et les hommes DPT COMBATTRE LES VIOLENCES FAITES AUX FEMMES PROTÉGER LES VICTIMES ET PRÉVENIR LA RÉCIDIVE PLF 2020 -->
 
 - La possibilité pour le juge aux affaires familiales, depuis la loi du 23 mars 2019, d’attribuer le logement à l’un des partenaires lors de la séparation, y compris si le couple n’est pas marié.
 
@@ -2362,7 +2297,6 @@ Sans attendre les résultats de cette large consultation, le Premier ministre a 
 \4. Mise en place d’un dispositif électronique anti-rapprochement dans les 48 heures après le prononcé de la mesure (par le juge, au pénal, au civil et dans un cadre pré-sentenciel), dans le cadre d’une ordonnance de protection ou d’un contrôle judiciaire ;
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2020 COMBATTRE LES VIOLENCES FAITES AUX FEMMES PROTÉGER LES VICTIMES ET Politique de l'égalité entre les femmes et les hommes PRÉVENIR LA RÉCIDIVE DPT 71 -->
 
 \5. Lancement d’un audit de 400 commissariats et gendarmeries, ciblé sur l’accueil de plus de 500 femmes victimes de violences, dès septembre et pendant toute l’année 2020, pour détecter des dysfonctionnements qui existeraient à certains endroits et y remédier, avec un focus spécifique sur les difficultés rencontrées par les personnes en situation de handicap ;
 
@@ -2403,7 +2337,6 @@ Pour lutter contre les violences sexistes et sexuelles, plusieurs textes législ
 - loi du 3 août 2018 renforçant la lutte contre les violences sexuelles et sexistes notamment par la création de nouvelles infractions pour lutter contre les nouvelles formes d’agression : le délai de prescription à 30 ans pour les crimes sexuels commis sur mineurs, le renforcement de la protection des mineurs face aux agressions sexuelles et viols commis par un majeur, la création d’une infraction pour verbaliser le harcèlement de rue, le lutte contre les nouvelles formes d’agression : “raids numériques” sur les réseaux sociaux, upskirting ou voyeurisme, drogue du viol.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Politique de l'égalité entre les femmes et les hommes DPT COMBATTRE LES VIOLENCES FAITES AUX FEMMES PROTÉGER LES VICTIMES ET PRÉVENIR LA RÉCIDIVE PLF 2020 -->
 
 - loi du 1eraoût 2018 pour la liberté de choisir son avenir professionnel qui consacre son chapitre IV à l’égalité de rémunération entre les femmes et les hommes et à la lutte contre les violences sexuelles et les agissements sexistes au travail. Selon l'enquête Virage conduite en 2015, sur la tranche d’âge 20-69 ans, 1 femme en emploi sur 40 a été confrontée à une situation de harcèlement sexuel au travail au cours de l'année et 1 sur 100 à une forme d'agression sexuelle (hors viol et tentative de viol)[6].
 
@@ -2438,7 +2371,6 @@ L’entrée dans le parcours de sortie fait l’objet d’une autorisation du pr
 Depuis le lancement du dispositif fin 2017, le parcours de sortie de prostitution a connu une montée en charge significative. Au 15 mars 2019, 62 commissions départementales étaient installées sous l’autorité des préfets (55 au 30 novembre 2018). 105 associations étaient agréées pour la mise en œuvre du parcours de sortie de la prostitution (85 au 30 novembre 2018) et 183 personnes étaient bénéficiaires par décision préfectorale du parcours de sortie de la prostitution dans 32 départements (24 personnes en 2017 – 89 personnes en 2018 – 113 au total, à la date du 30 novembre 2018). Depuis sa mise en place, 193 personnes ont bénéficié de l’AFIS, dont 120 en juillet 2019.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2020 COMBATTRE LES VIOLENCES FAITES AUX FEMMES PROTÉGER LES VICTIMES ET Politique de l'égalité entre les femmes et les hommes PRÉVENIR LA RÉCIDIVE DPT 73 -->
 
 ## 3) Un engagement interministériel pour lutter contre les violences sexistes et sexuelles
 
@@ -2463,7 +2395,6 @@ Il s’inscrit également dans d’autres stratégies telles la prévention de l
 Les systèmes d’information existants ne permettent pas de rendre compte de manière exhaustive des contributions des collectivités locales, qui prennent en charge une part importante du financement des dispositifs mis en place sur leurs territoires. Ainsi la contribution aux dispositifs d’accueil, d’écoute et d’orientation des femmes victimes de violences est estimée à 37 % de son coût en 20175. Il est également difficile de déterminer le montant consacré à ce public dans les dispositifs généralistes, à l’instar de ceux existants en matière d’aide aux victimes ou d’hébergement par exemple.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Politique de l'égalité entre les femmes et les hommes DPT COMBATTRE LES VIOLENCES FAITES AUX FEMMES PROTÉGER LES VICTIMES ET PRÉVENIR LA RÉCIDIVE PLF 2020 -->
 
 Il est à noter qu’un accompagnement des collectivités locales sur ce sujet est organisé par l’association Centre Hubertine Auclert, subventionné par le P. 137, qui, entre autres documents de travail, diffuse le guide « Agir efficacement contre les violences faites aux femmes au niveau local »6.
 
@@ -2500,7 +2431,6 @@ Chaque année la direction de l’évaluation, de la prospective et de la perfor
 [^6]: [6] Une approche statistique du harcèlement sexuel à partir des données de l'enquête Virage
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2020 COMBATTRE LES VIOLENCES FAITES AUX FEMMES PROTÉGER LES VICTIMES ET Politique de l'égalité entre les femmes et les hommes PRÉVENIR LA RÉCIDIVE DPT 75 -->
 
 À la suite des « États généraux de la sécurité à l’école », l’enquête SIVIS a subi plusieurs modifications majeures depuis la rentrée 2010. Les principales évolutions concernent la liste des incidents, laquelle est régulièrement mise à jour, et la représentation territoriale de l’enquête. Depuis la rentrée 2017, seule une représentativité nationale est assurée, pour l’ensemble des secteurs public et privé. Environ 1 300 établissements du second degré sont interrogés chaque année.
 
@@ -2533,7 +2463,6 @@ Au collège, la dernière enquête de la DEPP, menée au cours du printemps 2017
 Au lycée, la dernière enquête de la DEPP a été réalisée au printemps 2018. Cette enquête confirme que les garçons sont toujours plus sujets aux violences physiques. Les filles sont plus exposées aux violences psychologiques (l’ostracisme, le sentiment d’humiliation), aux insultes (sexistes, via les réseaux sociaux ou le téléphone portable) et aux violences à caractère sexuel. En effet, au cours de l’année scolaire 2018, un quart des lycéennes affirme avoir été victimes d’insultes contre 19% des lycéens. Alors que les filles sont plus nombreuses que les garçons à déclarer des insultes sexistes, ces derniers déclarent plus d’insultes par rapport à leur origine ou leur couleur de peau et par rapport à leur lieu de résidence. Les filles sont cinq fois plus nombreuses que les garçons à être la cible de comportements déplacés à caractère sexuel (11 %). Elles sont aussi deux fois plus souvent confrontées aux violences graves à caractère sexuel (2 % contre 1 % pour les lycéens). Les insultes homophobes, mesurées pour la première fois lors de cette enquête, sont autant citées par les garçons et les filles (4%). Les agressions physiques à caractère homophobe sont rares (1 %) mais concernent un peu plus souvent les garçons.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Politique de l'égalité entre les femmes et les hommes DPT COMBATTRE LES VIOLENCES FAITES AUX FEMMES PROTÉGER LES VICTIMES ET PRÉVENIR LA RÉCIDIVE PLF 2020 -->
 
 ## INDICATEUR P230-11408-347
 
@@ -2582,7 +2511,6 @@ Les équipes mobiles de sécurité (EMS) interviennent dans la prévention et la
 Parmi les enjeux de la Grande cause nationale du quinquennat consacrée à l’égalité entre les femmes et les hommes, figure la contribution à la lutte contre toutes les formes d’agissements et de violences sexistes et sexuels. Dans cette optique, des actions spécifiques sont ainsi mises en œuvre en matière d’accueil, d’écoute et d’orientation des victimes, au travers notamment d’un service d’accueil téléphonique apportant une écoute spécifique, un conseil de premier niveau et une orientation vers les structures locales les plus adaptées.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2020 COMBATTRE LES VIOLENCES FAITES AUX FEMMES PROTÉGER LES VICTIMES ET Politique de l'égalité entre les femmes et les hommes PRÉVENIR LA RÉCIDIVE DPT 77 -->
 
 En cohérence avec les engagements conventionnels contractés au niveau international par la France (convention d’Istanbul ratifiée le 4 juillet 2014 et entrée en vigueur en France le 1 er novembre 2014), est financé un numéro d’appel unique de référence, d’écoute et d’orientation, à destination des femmes victimes de toutes formes de violences. Il est anonyme et accessible 7 jours sur 7, gratuit depuis les téléphones fixes et mobiles en métropole, comme dans les départements d’Outre-mer.
 
@@ -2617,7 +2545,6 @@ Appels traitables : appels de nature à pouvoir être traités (appels entrants)
 Source des données : rapports d’activité FNSF.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Politique de l'égalité entre les femmes et les hommes DPT COMBATTRE LES VIOLENCES FAITES AUX FEMMES PROTÉGER LES VICTIMES ET PRÉVENIR LA RÉCIDIVE PLF 2020 -->
 
 ## JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2656,7 +2583,6 @@ Le fort engagement du ministère de l’Intérieur dans la lutte contre les viol
 - 45 brigades de prévention de la délinquance juvénile (BPDJ-GN)), soit 235 personnels : 10 millions d’euros.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2020 COMBATTRE LES VIOLENCES FAITES AUX FEMMES PROTÉGER LES VICTIMES ET Politique de l'égalité entre les femmes et les hommes PRÉVENIR LA RÉCIDIVE DPT 79 -->
 
 - Le portail de signalement des violences sexuelles et sexistes (PN et GN)
 
@@ -2698,7 +2624,6 @@ Les données (nature d'infraction et indexation 4001) sont renseignées directem
 Les consolidations effectuées par le SSMSI après la remontée de données, ainsi que la requalification de procédures peuvent entrainer à posteriori des modifications de données des RAP et des PAP.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Politique de l'égalité entre les femmes et les hommes DPT COMBATTRE LES VIOLENCES FAITES AUX FEMMES PROTÉGER LES VICTIMES ET PRÉVENIR LA RÉCIDIVE PLF 2020 -->
 
 ## JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2756,7 +2681,6 @@ Direction générale de la gendarmerie nationale (DGGN), mission du pilotage et 
 Les prévisions et la cible ont été déterminées en tenant compte des orientations et objectifs ministériels, des résultats consolidés obtenus en 2018 et des réalités opérationnelles.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2020 COMBATTRE LES VIOLENCES FAITES AUX FEMMES PROTÉGER LES VICTIMES ET Politique de l'égalité entre les femmes et les hommes PRÉVENIR LA RÉCIDIVE DPT 81 -->
 
 La mesure de l’évolution du nombre de victimes de violences physiques non crapuleuses et sexuelles rend compte des résultats des actions de vigilance visant à favoriser la dénonciation de ces faits par :
 
@@ -2787,7 +2711,6 @@ La déclinaison départementale et locale de ce programme s’appuie sur des dia
 Sur la base de l’efficacité et de la pertinence de ces actions par une évaluation méthodique des résultats, ce soutien s’est perpétué en 2019 et pourra l’être en 2020, dans le cadre de la nouvelle stratégie nationale de prévention de la délinquance, dont les premières orientations issues des travaux interministériels et de la concertation avec les élus locaux confirment l’importance. Les principaux axes de la stratégie précédente devraient être maintenus, et comporteront des adaptations en direction des victimes les plus vulnérables, dont les personnes âgées. En effet, l’élargissement du public cible tient compte des évolutions démographiques et sociétales.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Politique de l'égalité entre les femmes et les hommes DPT COMBATTRE LES VIOLENCES FAITES AUX FEMMES PROTÉGER LES VICTIMES ET PRÉVENIR LA RÉCIDIVE PLF 2020 -->
 
 Théoriquement, la part qui devrait être consacrée chaque année à ce programme au cours de cette période quinquennale a été fixée à 10 millions d’euros correspondant à 30 % hors vidéoprotection de l’enveloppe du FIPD dédiée aux actions de prévention. Concrètement, eu égard à l’importance de cette problématique et à la mobilisation de nombreux professionnels de proximité pour prendre en charge d’amont en aval les personnes concernées, ce seuil en principe limitatif est dépassé chaque année.
 
@@ -2820,14 +2743,12 @@ En outre, le soutien du FIPD a également permis de préserver ou de consolider 
 En 2018, les crédits FIPD affectés aux postes d’intervenants sociaux au niveau déconcentré ont augmenté par rapport à 2017. Ils représentent plus de 4 M€. En 2019, la prévision d’exécution est quasiment similaire. Elle répond à la volonté des pouvoirs publics de pérenniser et consolider les ISCG et les pôles psycho-sociaux déployés dans le cadre de la sécurité du quotidien. La nouvelle stratégie en cours de finalisation confirme la priorité accordée à ce dispositif.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2020 COMBATTRE LES VIOLENCES FAITES AUX FEMMES PROTÉGER LES VICTIMES ET Politique de l'égalité entre les femmes et les hommes PRÉVENIR LA RÉCIDIVE DPT 83 -->
 
 S’agissant des actions d’aide aux victimes d’infractions pénales et aux permanences d’aide aux victimes en commissariat et en gendarmerie, elles ont bénéficié en 2018 de plus de 5 M€ de crédits (2,29 M€ en 2017, 3 M€ en 2016).
 
 À noter également que le FIPD contribue au plan de mobilisation contre les violences à l’encontre des femmes par le financement de l’enquête VIRAGE conduite par l’INED Outre-mer, en vue d’améliorer la connaissance et d’actualiser les données scientifiques en ce domaine - 10 000 € en 2017 et à nouveau 10 000 € en 2018 destinés à la Nouvelle Calédonie.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2020 -->
 
 # AXE 6 : AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL
 
@@ -2854,7 +2775,6 @@ Le Plan d’Action Genre de l’UE 2016-2020 (GAP II) est une feuille de route a
 La « Task force » informelle sur l’agenda « Femme, paix et sécurité » constituée sous l’égide de Mara Marinaki et rassemblant, à échéances régulières, les Etats membres de l’UE, la Commission européenne (principalement le Secrétariat général, DG DEVCO, DG ECHO, DG NEAR) ainsi que des représentants de la société civile, a notamment élaboré une nouvelle Approche stratégique pour l’agenda « Femmes, paix et sécurité », qui a conduit aux premières Conclusions du Conseil en novembre 2018 sur cet agenda. Ce travail s’est poursuivi en 2019 par l’élaboration du premier plan d’action de l’Union européenne pour la mise en œuvre des neuf résolutions de l’agenda « Femmes, paix et sécurité ». Ce travail s’est fait en prenant en compte les différentes initiatives touchant aux questions d’égalité entre les femmes et les hommes qui ont été prises ces dernières années, en particulier : la Charte des femmes et l'engagement stratégique pour l'égalité des genres 2016-2019 qui ont été adoptés par la Commission européenne respectivement en 2010 et 2015; le Plan d'action sur l'égalité des sexes 2016-2020 adopté par le Conseil en 2015 et le nouveau consensus européen sur le développement adopté en juin 2017.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2020 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes DPT 85 -->
 
 Il se structure autour de six objectifs eux-mêmes déclinés en action, réparties entre institutions européennes et Etats, avec des objectifs à atteindre à court, moyen et long terme :
 
@@ -2889,7 +2809,6 @@ Cette directive vise à faciliter la conciliation entre la vie professionnelle e
 - Même si le texte final est moins ambitieux que la proposition initiale de la Commission, il rend possible, en France, des avancées significatives : pour les aidants familiaux en emploi (cinq jours de congés par an) ; pour tous les salariés parents pour concilier leur emploi et leurs responsabilités familiales (avec le « droit de requête » auprès de leur employeur) ; ainsi que pour de nombreux parents en congé parental (au moins deux mois devront être indemnisés à un niveau permettant le partage entre parents).
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2020 -->
 
 - Les discussions sur la révision des règlements de coordination des systèmes de sécurité sociale, visant à plus d'équité et à mieux lutter contre la fraude, ont abouti le 19 mars 2019 à un accord provisoire entre le Parlement européen et le Conseil de l'Union sous Présidence roumaine. Les nouvelles règles issues de ce premier compromis visent à garantir un accès équitable à la protection sociale du travailleur mobile dans l'UE, et actualisent les dispositions existantes en matière de prestations chômage, familiales et pour des soins de longue durée.
 
@@ -2910,7 +2829,6 @@ Par ailleurs, l’engagement du Président de la République en faveur de l’é
 Au niveau de la lutte contre les changements climatiques, la France agit sur l’amélioration et la cohérence des décisions et mandats en matière d'égalité des sexes au titre de la CCNUCC, la mise en œuvre du programme de travail de Lima (2014) sur l'égalité des sexes et du plan d’action sur le genre en vue de l'adoption d'une décision à la COP 25.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2020 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes DPT 87 -->
 
 Sous la présidence française du G7, la France a lancé une coalition genre et environnement (« Gender responsive environnemental action & training » - GREAT). À l'occasion de la réunion des ministres de l'Environnement du G7 en mai 2019, l'Allemagne, le Canada, la France, l’Italie, le Japon, le Royaume-Uni, l’Union européenne, l’Egypte, les Fidji, le Gabon, l’Indonésie, le Mexique, le Niger et la Norvège ont témoigné leur soutien et leur adhésion à la déclaration d’intention de la coalition GREAT.
 
@@ -2927,7 +2845,6 @@ Plan national d’action, en cours d’élaboration, construira sur l’évaluat
 Cette même dynamique a été renforcée dès la COP21 en 2015, en mettant en valeur le rôle des femmes dans la lutte contre le dérèglement climatique, leur leadership dans les négociations et dans les solutions.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2020 -->
 
 # PRÉSENTATION DES CRÉDITS PAR PROGRAMME
 
@@ -2990,10 +2907,8 @@ Cette même dynamique a été renforcée dès la COP21 en 2015, en mettant en va
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2020 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes DPT 89 -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2020 -->
 
 ## AUTRES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -3038,7 +2953,6 @@ P176 Police nationale
 P203 Infrastructures et services de transports
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2020 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes DPT 91 -->
 
 ## PRÉSENTATION DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -3074,7 +2988,6 @@ LA PROMOTION DE L’EGALITE PROFESSIONNELLE ET UNE MEILLEURE CONCILIATION DES TE
 La négociation collective relative à l’égalité professionnelle et à la qualité de vie au travail a été renforcée depuis les nouveaux dispositifs de la loi du 4 août 2014 pour l’égalité réelle entre les femmes et les hommes, puis du 17 août 2015 relative au dialogue social et à l’emploi, la loi du 8 août 2016 relative au travail, à la modernisation du dialogue social et à la sécurisation des parcours professionnels, et enfin par l’ordonnance n° 2017-1385 du 22 septembre 2017 relative au renforcement de la négociation collective, complétée par le décret n° 2017-1703 du 15 décembre 2017. Les derniers textes en ce domaine ont fortement impacté les négociations de branche et d’entreprise en matière d’égalité professionnelle entre les femmes et les hommes :
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2020 -->
 
 - toutes les négociations de branche, quelles que soient leur domaine, doivent avoir pour objet de définir et programmer les mesures permettant de supprimer les écarts de rémunération entre les femmes et les hommes ;
 
@@ -3097,7 +3010,6 @@ S’agissant de l’éducation à la vie affective, relationnelle et sexuelle, q
 Dans le champ du sport, le Secrétariat d'Etat aux droits des femmes collabore avec le CSA et le ministère des sports sur la médiatisation du sport pratiqué par les femmes. Il poursuit ses travaux dans le cadre de la conférence permanente du sport  féminin notamment sur le développement de la pratique féminine pour les publics les plus éloignés. Sur les territoires, des actions sont menées pour inciter les publics les plus éloignés, a fortiori les femmes, à une pratique sportive et développer une plus grande mixité dans ce domaine. Enfin, le Secrétariat d'Etat participe aux travaux dans le cadre du programme national « Héritage 2024 » à l’occasion des jeux olympiques et paralympiques de Paris 2024 afin que la question de l’égalité entre les femmes et les hommes soit bien prise en compte lors de cet événement de rayonnement mondial.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2020 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes DPT 93 -->
 
 Cette culture de l’égalité a vocation à s’inclure désormais dans les Journées Défense et citoyenneté à laquelle participent les jeunes de 16 à 25 ans ainsi que dans le Service National Universel (SNU) en cours d'expérimentation (Vor Axe 1 du présent DPT).
 
@@ -3122,7 +3034,6 @@ Depuis 2016, le déploiement du label Égalité s’opère dans le contexte d’
 Avec des réunions spécifiques une fois par trimestre et l’association des hauts fonctionnaires à l’égalité des droits à l’ensemble des réunions thématiques ce réseau a fait l’objet d’une attention particulière. Son rôle de référent, de coordonnateur et d’ensemblier de ce réseau est pleinement reconnu. Les réunions des HFE sont conçues comme un lieu d’échange et d’information mutuelle, en permettant à chacun des ministères, s’il le souhaite, de s’emparer des outils présentés par le service des droits des femmes et de l’égalité de la direction générale de la cohésion sociale
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2020 -->
 
 (DGCS) (ex : méthodologie étude d’impact) ou les autres ministères (ex : charte éthique des établissements d’enseignement supérieur du ministère de la culture).
 
@@ -3155,7 +3066,6 @@ https://travail-emploi.gouv.fr/actualites/l-actualite-du-ministere/article/15-ac
 [^3]: 3 Comité interministériel pour l'égalité réelle entre les femmes et les hommes https://www.gouvernement.fr/un-comite-interministeriel-pour-l-egalite-reelle-entre-les-femmes-et-les-hommes
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2020 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes DPT 95 -->
 
 <!-- tableau id=p095-t152 pages=95 -->
 - **Titre** : P129 COORDINATION DU TRAVAIL GOUVERNEMENTAL
@@ -3205,7 +3115,6 @@ Le service d’information du gouvernement (SIG), direction des services du Prem
 - il pilote et coordonne au niveau interministériel la communication gouvernementale.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2020 -->
 
 <!-- tableau id=p096-t184 pages=96 -->
 - **Titre** : P124 CONDUITE ET SOUTIEN DES POLITIQUES SANITAIRES, SOCIALES, DU SPORT, DE LA JEUNESSE ET DE LA VIE ASSOCIATIVE
@@ -3235,7 +3144,6 @@ Le programme 124 regroupe les moyens de personnels et de fonctionnement des admi
 Pour le secteur du droit des femmes, il s’agit des dépenses de rémunérations des personnels affectés en administration centrale et en services déconcentrés ainsi que les moyens de fonctionnement du service du droit des femmes (SDFE) en administration centrale. Les moyens de fonctionnement des directrices régionales aux droits des femmes et à l’égalité de métropole relèvent du programme 333 « Moyens mutualisés des administrations déconcentrées » piloté par le secrétariat général du gouvernement (SGG).
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2020 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes DPT 97 -->
 
 ## RAPPORT DE SITUATION COMPARÉE ENTRE LES FEMMES ET LES HOMMES 2018
 
@@ -3265,7 +3173,6 @@ La contribution financière du programme « Enseignement scolaire public du prem
 Compte tenu de la polyvalence des enseignantes et enseignants du premier degré, cette sensibilisation est transversale à l’ensemble des enseignements – et cela d’autant plus que les nouveaux programmes disciplinaires entrés en vigueur à la rentrée scolaire 2016 ont été conçus, dans leur rédaction et dans leur contenu, comme des vecteurs d’une culture de l’égalité dès le plus jeune âge. Pour autant, c’est l’inscription en tant que telle de l’égalité entre les filles et les garçons dans les programmes d’enseignement moral et civique des cycles 2 (CP – CE1 – CE2) et 3 (CM1 - CM2 – 6ème) qui permet, depuis la rentrée scolaire 2015, de déterminer plus finement la part consacrée à ce sujet dans les domaines disciplinaires « Questionner le monde – Enseignement moral et civique » au cycle 2 et « Histoire et géographie – Enseignement moral et civique » au cycle 3.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2020 -->
 
 ## PRESENTATION DU PROGRAMME
 
@@ -3309,7 +3216,6 @@ Pour évaluer le montant de la rémunération, le coût moyen d'emploi de cette 
 Le programme 141 a pour premier objectif de conduire le maximum de jeunes aux niveaux de compétences attendues en fin de formation initiale et à l’obtention des diplômes correspondants. Il a également pour objet de participer à la formation de futurs citoyens.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2020 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes DPT 99 -->
 
 Le socle commun de connaissances, de compétences et de culture est le cadre de référence de la scolarité obligatoire et chaque élève doit parvenir à sa maîtrise au terme de sa scolarité. Celui-ci inclut notamment dans la formation de la personne et du citoyen, le refus des discriminations et la sensibilité à l’égalité entre les femmes et les hommes.
 
@@ -3346,7 +3252,6 @@ Filles et garçons continuent à se conformer à ce qui est reconnu comme leur d
 Après le baccalauréat, dans les classes préparatoires aux grandes écoles, 74 % des élèves inscrits dans les filières littéraires étaient des filles en 2017, alors qu’elles représentaient 31 % des élèves scientifiques. Seulement 28,5 % des diplômes d’ingénieurs ont été délivrés à des femmes en 2016, alors qu’une augmentation de la part des filles dans ces filières contribuerait à atteindre l’objectif du processus de Lisbonne : l’excellence scientifique et technologique.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2020 -->
 
 Ces choix ont des conséquences ultérieures sur les inégalités professionnelles et salariales entre les femmes et les hommes.
 
@@ -3369,7 +3274,6 @@ L’enseignement agricole est une composante essentielle du service public natio
 Les établissements scolaires d’enseignement technique, au nombre de 807, dispensent des formations allant de la classe de quatrième aux classes préparatoires aux grandes écoles ou au brevet de technicien supérieur (enseignement supérieur court) dans les champs de compétence du ministère de l’agriculture et de l'alimentation : production, transformation et commercialisation de produits agricoles et agroalimentaires, services en milieu rural, aménagement, environnement. Ils regroupent les établissements publics locaux d’enseignement et de formation professionnelle agricoles (EPLEFPA) et les établissements privés sous contrat avec l’État, contrat pouvant être de deux types, formation à temps plein ou formation conjuguant, selon un rythme approprié, des enseignements en établissement et d’autres dans le milieu agricole et rural.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2020 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes 101 DPT -->
 
 ## CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE DE L’ÉGALITÉ
 
@@ -3414,7 +3318,6 @@ Ces dispositifs s’inscrivent dans le cadre du comité interministériel aux dr
 Cette politique volontariste, portée par la direction générale de l'enseignement et de la recherche, s'appuie sur des animatrices de réseaux thématiques et en particulier sur le réseau insertion-égalité. Ce réseau existe depuis 2002. Il est composé d'une animatrice nationale et de chargées de mission en SRFD (Service régional de la formation et du développement de la DRAAF) qui accompagnent les équipes des établissements en participant à la création de ressources, en encourageant et valorisant les initiatives locales, en proposant des appels à projets, des formations ou encore des relais avec des partenaires nationaux ou locaux. Le coût de fonctionnement de ce réseau est estimé, en 2020, à 1 ETP et 12 500 €.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2020 -->
 
 Ce réseau permet de décliner les objectifs de la convention interministérielle dans tous les territoires et développe des actions visant à :
 
@@ -3451,7 +3354,6 @@ La mise en œuvre de ces actions mobilise les personnels de la communauté éduc
 Enfin, suite aux résultats obtenus de l'enquête menée en 2015 dans l'enseignement agricole, relative au climat scolaire, à l'expérimentation scolaire et aux victimations, un plan de prévention contre les violences et les discriminations a été mis en place dans l’enseignement agricole à compter de la rentrée scolaire 2016, de manière concomitante au plan d’action pour les valeurs de la République. La mise en œuvre de ce plan se poursuit aujourd'hui. Il en est ressorti notamment une implication forte du Conseil national des délégués élèves et étudiants de l'enseignement agricole public dans la construction et la mise en place à la rentrée scolaire 2018 de l'appel à projet « Tous égaux : on parie ?! ».
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2020 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes 103 DPT -->
 
 <!-- tableau id=p103-t152 pages=103 -->
 - **Titre** : P219 SPORT
@@ -3485,7 +3387,6 @@ Le sport est un enjeu de cohésion sociale et de santé publique, à ce titre le
 La question de la mixité et de la place des femmes dans le sport est étroitement liée à celle des femmes dans la société. L’égalité entre les femmes et les hommes a été déclarée « grande cause nationale » du quinquennat par le Président de la République Le ministère dispose d’une feuille de route pour le sport qui vise à accélérer la politique d’égal accès des femmes et des hommes à la pratique sportive et aux responsabilités. L’un des objectifs prioritaires de la feuille de route de la ministre consiste à l’augmentation du nombre de pratiquants d’activités physiques et sportives. Cet objectif ne pourra être atteint sans assurer l’égalité d’accès de chacun et chacune à la pratique sportive. Cette politique s’appuie sur un cadre législatif et réglementaire, une instance de réflexion et de proposition qui associe tous les acteurs du sport avec la mise en place de la Conférence permanente du sport féminin en 2017.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2020 -->
 
 Si, historiquement le sport a longtemps ignoré, voire rejeté les femmes, le développement de la pratique féminine est certainement l’un des faits les plus marquants des évolutions récentes du sport. Toutefois, de nombreux facteurs d’inégalité, et donc des raisons d’agir, subsistent.
 
@@ -3516,7 +3417,6 @@ Pour celles des fédérations dont la proportion de licenciés de chacun des deu
 La majorité les fédérations concernées ont mis en conformité leurs statuts avec ces dispositions. A ce jour sur les 110 fédérations sportives (34 olympiques, 53 non olympiques et 23 multisports) seules 8 fédérations sportives ne se sont pas en conformité avec la loi.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2020 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes 105 DPT -->
 
 Suite à l’ensemble des élections fédérales pour la période 2017-2020, le taux de féminisation de l’ensemble des instances dirigeantes des fédérations sportives agréées est passé de 26,5 % en 2013 à 35,3 % au 1 er juin 2018. Des progrès restent encore à faire sur l’accès aux postes clés tels ceux des présidents parmi lesquels on ne trouve que 14 femmes pour 116 fédérations sportives agréées.
 
@@ -3545,7 +3445,6 @@ La première mesure concrète proposée par la Conférence permanente du sport f
 Enfin, l’accueil, en France, de deux évènements sportifs féminins internationaux - le Championnat d’Europe de handball féminin qui s’est déroulé en décembre 2018 et la Coupe du Monde de football féminin qui s’est déroulé du 7 juin au 7 juillet 2019 - ont été de formidables opportunités pour assurer la médiatisation du sport féminin.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2020 -->
 
 ## P163 JEUNESSE ET VIE ASSOCIATIVE
 
@@ -3570,7 +3469,6 @@ Par ailleurs, depuis son lancement le 1er janvier 2014, le programme européen �
 D’autre part, le nouveau programme européen relatif au Corps européen de solidarité a remplacé depuis octobre 2018 le service volontaire européen. Ce programme vise à contribuer au renforcement de la cohésion et de la solidarité de l’Union Européenne tout en permettant aux jeunes de 18 à 30 ans impliqués dans des activités de solidarité de renforcer leurs aptitudes et leurs compétences. Ce programme est également géré par l’Agence « Erasmus+ France Jeunesse-&-Sport ».
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2020 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes 107 DPT -->
 
 ## 2) Dans le champ du développement de l’engagement au service de l’intérêt général
 
@@ -3609,7 +3507,6 @@ Ce projet de recherche sur les jeunes femmes vivant en milieu rural reprend le c
 Cette recherche portera sur des régions différentes ayant des territoires contrastés en termes de vie associative locale, de mobilités possibles pour les jeunes (transports en commun) et opportunités d’orientation scolaire et professionnelle. La comparaison d’au moins deux territoires est ici nécessaire pour penser des mondes ruraux qui connaissent des réalités forcements variables et très localisées.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2020 -->
 
 2 / CARRIÈRES MILITANTES DES JEUNES ÉLUS MUNICIPAUX : L’ENGAGEMENT CITOYEN AU CROISEMENT DU TERRITOIRE ET DU GENRE
 
@@ -3640,7 +3537,6 @@ http://www.experimentation.jeunes.gouv.fr/IMG/pdf/note_d_etape_2017_1er_resultat
 [^1]: [1] La note de synthèse est disponible ici :
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2020 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes 109 DPT -->
 
 ## P147 POLITIQUE DE LA VILLE
 
@@ -3673,7 +3569,6 @@ Un  premier bilan sera conduit à l’été 2020.
 En termes de gouvernance, l’observatoire national de la politique de la ville (ONPV) a produit et mis à disposition des acteurs locaux un « kit » de données sexuées sur chacun des 1 514 QPV.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2020 -->
 
 Le programme 147 a consacré en 2018 environ 4 M€ au soutien d’actions centrées spécifiquement sur l’égalité entre les femmes et les hommes en quartiers prioritaires de la politique de la ville (QPV). Les dispositifs animés au titre de la politique contribuent dans leur développement à l’égalité entre les femmes et les hommes :
 
@@ -3706,7 +3601,6 @@ Enfin, en 2018, l’EPIDE a accueilli 3 046 jeunes dont 29 % issus des  (QPV) e
 On peut constater que 51 % des membres des 1 157 conseils citoyens sont des femmes. Par ailleurs, plus de 300 000 € sont consacrés à l’éducation à la citoyenneté des filles et des garçons au titre du soutien à la vie associative.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2020 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes 111 DPT -->
 
 L’expertise d’usage des femmes est promue et valorisée par l’accompagnement d’initiatives innovantes, comme les « Accorderies » mobilisant près de 10 000 habitants dont 73 % sont des femmes.
 
@@ -3735,7 +3629,6 @@ La politique de l’emploi, dans sa dimension inclusive, vise à dépasser réso
 En 2018, la création du Fonds d’inclusion dans l’emploi (FIE), permettant une mobilisation territoriale renforcée des outils d’insertion que sont les parcours emploi compétences et l’insertion par l’activité économique, a constitué une première étape structurante de mise en œuvre des recommandations du rapport « Donnons-nous les moyens de l’inclusion » remis par Jean-Marc BORELLO à la ministre du travail le 16 janvier 2018.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2020 -->
 
 La transformation profonde ainsi amorcée se poursuit également à travers le déploiement du Plan d’investissement dans les compétences (PIC) mobilisant près de 14 milliards d’euros entre 2018 et 2022. Cet investissement constitue un levier majeur pour le développement des compétences des jeunes et des demandeurs d’emploi peu ou pas qualifiés et vise à accroître leurs chances d’accéder au marché du travail, par une transformation et une modernisation de leur accompagnement, en agissant tant par un effort additionnel en termes d’action de formations que par une stratégie de transformation et de modernisation du système et, notamment, de l’accompagnement qui leur est dédié.
 
@@ -3774,7 +3667,6 @@ Dans le cadre de leur action pour favoriser l’égalité et la mixité professi
 - Femmes en difficultés : il s’agit de favoriser le retour à l’emploi des femmes en difficulté et vulnérables, en fonction des spécificités et des bassins d’emploi, en leur permettant d’acquérir une plus grande autonomie dans leur vie personnelle et professionnelle.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2020 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes 113 DPT -->
 
 Par ailleurs, la CNAF est actuellement en cours de construction de projets à destination des femmes qui pourraient bénéficier d’un financement FSE.
 
@@ -3809,7 +3701,6 @@ La parité est presque respectée, puisque le public est composé à 48% de femm
 Les 18 centres de l’Établissement pour l'insertion dans l'emploi (EPIDe) ont intègrent en moyenne, 3 500 jeunes volontaires par an. Le 19ème centre, situé à Toulouse, a été inauguré le 23 mars 2017 et l’ouverture d’un centre à Alès est prévue pour 2020. Les jeunes femmes représentent 26 % des volontaires.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2020 -->
 
 ## Lutter contre les discriminations
 
@@ -3838,7 +3729,6 @@ Ces actions spécifiques s’inscrivent dans le cadre de deux objectifs spécifi
 La démarche transversale concerne, quant à elle, tous les axes et priorités du programme opérationnel national pour l’emploi et l’inclusion et du programme IEJ. Ainsi, le renforcement de l’accès des femmes à la formation professionnelle, à la création d’activité, leur accompagnement vers l’emploi (y compris lorsqu’elles bénéficient ou ont bénéficié d’un congé parental ou d’un congé de libre choix d’activité) ou encore la mobilité professionnelle ou géographique, constituent autant de leviers opérationnels pour favoriser l’égalité entre les femmes et les hommes.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2020 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes 115 DPT -->
 
 Cette démarche transversale se traduit notamment par l’accompagnement des porteurs de projet afin que ceux-ci intègrent le principe d’égalité entre les femmes et les hommes dans leurs actions en faveur de l’emploi et de l’inclusion et par la mesure sexuée des réalisations et résultats.
 
@@ -3867,7 +3757,6 @@ Un deuxième appel à projets national « Promouvoir et favoriser l’égalité
 - Au niveau déconcentré, les DIRECCTE(s) ont lancé des appels à projets locaux pour le soutien des actions en faveur de l’égalité entre les femmes et les hommes, en lien avec les directrices régionales aux droits des femmes et à l’égalité entre les femmes et les hommes. Sur l’ensemble du territoire métropolitain, 49 projets locaux ont à ce jour été programmés dans le cadre de 16 de ces appels à projets. La totalité de ces projets représente une enveloppe de 3,3 M€ de FSE.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2020 -->
 
 ## P304 INCLUSION SOCIALE ET PROTECTION DES PERSONNES
 
@@ -3910,7 +3799,6 @@ La prime d’activité est caractérisée par des démarches simplifiées et ent
 En termes de composition familiale, les parents isolés avec enfant(s) sont également surreprésentés parmi les foyers bénéficiaires de la prime d’activité : ils sont 22 %, dont 21 % de mères célibataires avec enfant(s). Un tiers de ces mères bénéficie de la majoration pour isolement.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2020 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes 117 DPT -->
 
 ## La lutte contre la précarité alimentaire
 
@@ -3939,7 +3827,6 @@ La stratégie « Logement d’abord », présentée par le Président de la R�
 Cette politique de l’État se traduit par un effort budgétaire important pour augmenter et améliorer les capacités d’accueil et les conditions d’hébergement des personnes sans abri ou risquant de l’être.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2020 -->
 
 ## CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
 
@@ -3964,7 +3851,6 @@ La connaissance de l’adéquation entre les besoins et les réponses apportées
 Le montant des crédits mobilisés en faveur de l’hébergement des femmes victimes de violence n’est pas connu de manière précise au sein de l’enveloppe générale des crédits affectés à l’hébergement. Le déploiement de systèmes d’information à l’usage des services intégrés d’accueil et d’orientation et l’informatisation de l’étude nationale des coûts, destinée à affiner la connaissance des places et des structures, permettront à terme d’affiner les données d’observation sociales recueillies. Toutefois, à partir du coût moyen budgétaire d’une place en CHRS, soit 18  000  €, le coût des 2 600  places ouvertes et financées en centre d’hébergement et de réinsertion sociale (CHRS) et les 2 531 places d’hébergement d’urgence créées dédiées aux femmes victimes de violences à un coût de 9 000 € par an, le budget estimé pour les 5 131 places d’hébergement dédiées aux femmes victimes de violence dans le parc pérenne d’hébergement généraliste financées au 31 décembre 2018 est à hauteur de 69,57 M€.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2020 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes 119 DPT -->
 
 Les services et opérateurs participant à la mise en œuvre du programme sont principalement des opérateurs associatifs avec lesquels la Direction Générale de la Cohésion Sociale (DGCS), ou les services déconcentrés du ministère, conclut, par exemple, des conventions pluriannuelles d’objectifs et de moyens.
 
@@ -3999,7 +3885,6 @@ Les mères seules bénéficient d’une aide moyenne d’environ 304 € par moi
 Enfin, la moitié des familles monoparentales allocataires (51 %) bénéficient d’un logement social et s’acquittent donc en parallèle d’un loyer modéré qui leur apportent une aide supplémentaire[1].
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2020 -->
 
 Il convient de noter que[2] :
 
@@ -4039,7 +3924,6 @@ Cette action, qui ne porte pas de dispositifs en propre de lutte contre les iné
 [^2]: [2] source RAP cohésion des territoires 2018
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2020 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes 121 DPT -->
 
 Le ministère des outre-mer accompagne ainsi les actions conduites par le Mouvement français pour le planning familial (MFPF) en outre-mer en matière de santé sexuelle, de lutte contre les violences faites aux femmes, d’appui au secteur associatif (formation de conseillères conjugales et familiales, de femmes-relais, rôle de conseil, échanges avec les associations de l’Hexagone…). Un accord-cadre a été signé entre l’association et la ministre des outre-mer le 16 mars 2017, pour une durée de trois ans. Le ministère des outre-mer soutient également les actions conduites localement par le secteur associatif contre les stéréotypes sexistes, notamment dans le cadre des actions d’éducation à la sexualité réalisées en milieu scolaire, les campagnes pour l’élimination des violences faites aux femmes, les actions d’information, d’accompagnement et de prise en charge des femmes victimes de violences, des actions d’accompagnement juridique des femmes et celles pour un meilleur accès aux droits et à l’information.
 
@@ -4073,7 +3957,6 @@ Par ailleurs, le Ministère des Outre-mer consolide son soutien aux associations
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2020 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -4104,7 +3987,6 @@ Côté enseignants-chercheurs, en 2018, les femmes représentaient 44,5 % de l�
 Ce déséquilibre n’est pas uniquement le résultat des recrutements passés puisque la part des femmes dans les recrutements actuels demeure encore en-dessous du seuil de 50 % (46 % en 2015 pour les MCF et 40 % pour les PR[9]), ces proportions étant proches de celles des femmes effectivement candidates pour le recrutement dans ces corps.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2020 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes 123 DPT -->
 
 Comme l’indiquent les études statistiques de la Direction générale des ressources humaines du ministère, les écarts les plus importants entre la part des femmes dans les viviers et celle parmi les lauréats s’observent au niveau de l’habilitation à diriger des recherches (préalable à la qualification comme PR) et de la prime d’encadrement doctoral et de recherche (PEDR)[10].
 
@@ -4131,7 +4013,6 @@ Groupe de travail sur les freins aux carrières des EC : Élaboration, dans le 
 Protocole d’accord relatif à l’égalité professionnelle entre les femmes et les hommes dans la fonction publique du 30 novembre 2018 : le MESRI accompagne les établissements dans la mise en œuvre de leur plan d’action sur l’égalité qui devront obligatoirement être établis avant le 31 décembre 2020 sous peine de pénalités. Dans ce cadre, le MESRI va favoriser la mise en réseau des établissements (DRH et référent·es) grâce à la constitution d’un groupe pilote.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2020 -->
 
 Mixité des métiers : Soutien financier aux associations, notamment Femmes et Sciences ou encore Femmes Ingénieurs qui organisent du mentorat et des actions de sensibilisation dans les établissements scolaires et universitaires. Ces associations ont pour objectif d’accompagner les femmes dans leur déroulement de carrière et de sensibiliser les jeunes filles à la mixité des métiers.
 
@@ -4152,7 +4033,6 @@ Pour accompagner les établissements dans la création et le bon fonctionnement 
 - La production d’un mémo d’aide à la réalisation d’enquête sur les violences sexistes et sexuelles au sein de son établissement. Créé par des sociologues et démographes spécialistes des enquêtes sur ces questions (notamment des membres de l’équipe VIRAGE), un mémo sera très prochainement mis à la disposition des établissements.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2020 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes 125 DPT -->
 
 - En complément de ce dernier outil et afin d’obtenir des données nationales sur les violences subies par le public étudiant, le ministère travaille en étroite collaboration avec l’observatoire de la vie étudiante pour l’intégration d’un module dédié au sein de leur enquête nationale « conditions de vie des étudiants ».
 
@@ -4206,7 +4086,6 @@ Cofund ERA-NET GENDER-NET Plus (2017-2022) : coordonné par le CNRS et soutenu 
 [^15]: [15] Kit à retrouver ici : http://www.enseignementsup-recherche.gouv.fr/pid38153-cid127988/stop-aux-violences-sexistes-et-sexuelles-dans-l-enseignement-superieur.html
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2020 -->
 
 <!-- tableau id=p126-t150 pages=126 -->
 - **Titre** : ÉVALUATION DES CRÉDITS CONSACRÉS À LA POLITIQUE TRANSVERSALE
@@ -4244,7 +4123,6 @@ En 2016, environ 600 000 personnes (en personnes physiques) ont participé en F
 La part des femmes varie selon le domaine de recherche : une proportion plus importante s’observe dans les domaines de la médecine, la chimie et l’agronomie, débouchés naturels de leurs disciplines de formation, que dans l’aérospatial, l’automobile et les technologies du numérique. Ainsi, en 2016, hommes et femmes sont à parité parmi les chercheurs des centres hospitaliers universitaires (CHU) et des centres de lutte contre le cancer (CLCC), de l’Inserm, de l’Institut Pasteur et de l’Inra. Au contraire, les femmes représentent à peine 20 % des chercheurs de l’Onera et de l’Inria. Dans les entreprises, les chercheures sont plus nombreuses que leurs collègues masculins dans la branche «  Industrie pharmaceutique » (60 %). On est proche de l’équilibre en « Industrie chimique » (49 %). Et à l’opposé, les femmes sont peu présentes en « Construction aéronautique et spatiale » (17 %), « Fabrication d'équipements de communication » et « Industrie automobile » (13 %), ainsi qu’en « Fabrication de machines » (8 %)[4].
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2020 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes 127 DPT -->
 
 Le ministère de l’enseignement supérieur, de la recherche et de l’innovation agit en matière d’égalité entre les femmes et les hommes dans deux directions principales.
 
@@ -4293,7 +4171,6 @@ https://publication.enseignementsup-recherche.gouv.fr/eesr/FR/EESR11_R_38/la_par
 [^4]: [4] Ibidem.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2020 -->
 
 ## P224 TRANSMISSION DES SAVOIRS ET DÉMOCRATISATION DE LA CULTURE
 
@@ -4318,7 +4195,6 @@ Dans les écoles d’art par exemple, a été adoptée en 2015 une charte pour l
 De manière plus générale, le ministère impulse, encourage et valorise les initiatives et les plans d’actions mis en place dans les établissements de l’ESC en faveur de l’égalité et de la lutte contre les violences et harcèlements sexistes et sexuels. L’élaboration d’une charte égalité est demandée par le Ministère à chacune des 99 écoles de l’enseignement supérieur Culture d’ici la fin de l’année 2019. Le ministère de la Culture coordonne les travaux et accompagne les écoles dans cette démarche. À ce titre, il pilote des réunions de travail avec les écoles, et a proposé un tronc commun servant de cadre de référence, des outils de communication et des fiches pratiques à caractère juridique. Fin juin 2019, 40 établissements de l’enseignement supérieur Culture ont achevé la rédaction de leur charte éthique.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2020 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes 129 DPT -->
 
 Cette démarche s’étend à l’enseignement supérieur dans une dimension plus large : les 14 grandes écoles de journalisme regroupées dans la Conférence des écoles de journalisme, ainsi que les écoles du jeu vidéo et du numérique (écoles relevant des politiques portées par le Ministère mais ne faisant pas partie de l’enseignement supérieur Culture), se sont engagées dans une démarche similaire en s’appuyant sur les outils du ministère.
 
@@ -4339,7 +4215,6 @@ Sur la même période, au sein des dix écoles d’art ayant le statut d’EPN, 
 En termes de labellisation, dix-sept établissements publics placés sous la tutelle du Ministère sont d’ores et déjà labellisés Diversité délivré par l’Afnor, et douze parmi eux ont également obtenu le label Égalité. L’enseignement supérieur Culture, tous domaines et statuts confondus, figure déjà en bonne place dans ce processus de labellisation : le CNSMD de Paris, l’ENSA de Saint-Etienne, l’École nationale supérieure d'arts de Paris-Cergy ainsi que deux établissements publics dans lesquels se trouvent des écoles (Théâtre national de Strasbourg et Opéra de Paris) détiennent les deux labels Diversité et Égalité. L’ENSA de Versailles et l’INP ont obtenu le label Égalité.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2020 -->
 
 Le ministère de la Culture (administration centrale, ainsi que 6 DRAC et 2 SCN) a reçu en juin et juillet 2019 une équipe d’auditeurs de l’Afnor qui a effectué l’audit de mi-parcours du double label Égalité-Diversité.
 
@@ -4362,7 +4237,6 @@ Le protocole d’accord sur l’égalité professionnelle a été signé en nove
 Outre les formations déjà mises en place dans le cadre la candidature aux deux labels, le ministère est partie prenante d’un marché interministériel de formation, piloté par les ministères sociaux sur le volet des violences et du harcèlement sexistes et sexuels. Dès le mois de septembre 2019, les personnels du ministère et de ses services rattachés, y compris ceux qui exercent dans l’enseignement supérieur (encadrement, administratifs, enseignants) bénéficieront de ces formations, délivrées par l’organisme EGAE.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2020 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes 131 DPT -->
 
 En 2019, débute un projet de recherche « Genre et carrières au ministère de la Culture », encadré par un chercheur expert et une chercheuse experte des questions d’égalité (Université Paris-Dauphine et CNRS). La recherche vise notamment à décrire et interpréter les processus conduisant à l’éviction des femmes des postes à forte responsabilité du ministère de la Culture. Ce projet a été soumis à la DGAFP dans le cadre du fonds égalité professionnelle et 20 000 € ont été alloués pour le projet.
 
@@ -4397,7 +4271,6 @@ L’enseignement supérieur agronomique, vétérinaire et de paysage, cursus lon
 Cette politique s’exerce dans le cadre de la signature par le MAA de la nouvelle convention interministérielle 2019-2024 pour l'égalité filles-garçons dans l'enseignement. Elle a été inscrite dans la formation des enseignants depuis 2016.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2020 -->
 
 Depuis les années 1970, la féminisation des écoles de l’enseignement supérieur agricole est en augmentation. À la rentrée 2018, on compte 61 % d’étudiantes dans ces écoles, avec jusqu’à 74 % d’étudiantes dans les écoles vétérinaires.
 
@@ -4434,7 +4307,6 @@ A la DGAC (incluant l’ENAC), le taux de féminisation est de 31,5 %.
 Dans le cadre des engagements pris par le Président de la République en matière de lutte contre les violences sexuelles et sexistes dans la fonction publique, la DGAC a lancé un groupe de travail sur le sujet associant les partenaires sociaux, les différentes directions ainsi que les principaux acteurs des domaines médico-sociaux et de la sécurité au travail. Ce GT finalisera prochainement une note de procédure interne en matière de signalement et de traitement des situations de violences sexuelles et sexistes à la DGAC. Il poursuivra ensuite ses réflexions sur la formation et la sensibilisation. Le GT rendra ses conclusions d’ici la fin d’année 2019 pour une application des dispositions proposées en 2020.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2020 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes 133 DPT -->
 
 ## SERVICES ET OPÉRATEURS PARTICIPANT À LA MISE EN ŒUVRE DU PROGRAMME
 
@@ -4467,7 +4339,6 @@ L’ENAC est partenaire d’« Elles Bougent » depuis 2011, offrant la possib
 Depuis 2017, l’ENAC est membre du Bureau de la Délégation Midi Pyrénées d’« Elles Bougent » et accueille sur son site la personne salariée de l’association pour les délégations Midi Pyrénées, Languedoc-Roussillon et Aquitaine.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2020 -->
 
 L’école et l’association mènent ensemble un certain nombre d’actions, et plus de 40 diplômées de l’ENAC sont marraines. Un partenariat ENAC Alumni/« Elles Bougent » a été signé en mars 2018.
 
@@ -4511,7 +4382,6 @@ Le taux de chômage constaté en 2018 dans les départements d’outre-mer se tr
 On observe également un taux de chômage plus élevé chez les femmes, à l’exception de la Martinique (17,1% contre 18,3 % pour les hommes en 2018). Par ailleurs, Mayotte, la Guadeloupe, La Réunion et la Guyane affichent respectivement en 2018 les écarts de taux de chômage suivants : 12,4 points, 3,7 points, 1,2 point et 3,6 point.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2020 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes 135 DPT -->
 
 Source : Insee, enquête emploi
 
@@ -4538,7 +4408,6 @@ Il n’est pas possible d’isoler les crédits du programme contribuant à la p
 Dans ses actions et objectifs, le programme 103 vise prioritairement à accompagner les actifs et les entreprises dans leurs phases de transition et dans leur montée en compétence, à accompagner les restructurations sur les territoires, à stimuler l’emploi et la compétitivité et à financer les opérateurs nationaux de la formation professionnelle. Après la phase d’évolutions normatives intervenues avec la loi du 5 septembre 2018 pour la liberté de choisir son avenir professionnel et les textes réglementaires afférents, le Gouvernement a poursuivi l’action engagée afin de traduire dans la réalité la réforme du modèle social, notamment s’agissant des règles de gouvernance et de financement des politiques de la formation professionnelle, de l’alternance et de l’apprentissage, avec l’objectif premier de placer les personnes au cœur du système, par la simplification de l’accès de ces dispositifs pour les différents acteurs, salariés, employeurs, et opérateurs.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2020 -->
 
 Autre effort majeur du quinquennat, le plan d’investissement dans les compétences (PIC), vise quant à lui à accompagner deux millions de jeunes et de personnes non qualifiées d’ici 2022. Instrument au service de l’insertion professionnelle de ces publics, de nouveaux dispositifs expérimentaux seront lancés en 2020 parallèle des Pactes régionaux et des dispositifs nationaux.
 
@@ -4569,7 +4438,6 @@ Encourager l’entrepreneuriat féminin est un enjeu de l’égalité entre les 
 Le plan de cohésion sociale a créé le Fonds de Cohésion Sociale (FCS) dont l’objet est notamment de garantir les prêts bancaires à la création d’entreprise par les publics en difficultés et ainsi de faciliter leur bancarisation pour un meilleur démarrage de leur projet. Au sein du FCS, le Fonds de garantie pour l’entrepreneuriat féminin et l’insertion (FGIF) est un outil spécifiquement dédié à l’entrepreneuriat féminin : il permet de garantir des prêts bancaires et des microcrédits destinés à la création, la reprise ou le développement d’entreprises à l’initiative des femmes.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2020 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes 137 DPT -->
 
 ## P111 AMÉLIORATION DE LA QUALITÉ DE L'EMPLOI ET DES RELATIONS DU TRAVAIL
 
@@ -4606,7 +4474,6 @@ Le législateur a ainsi fait de la négociation collective le levier central de 
 La contribution du programme à la politique de l’égalité entre les femmes et les hommes se traduit donc d’abord par des actions d’accompagnement et de sensibilisation des acteurs de la négociation collective.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2020 -->
 
 Ainsi, lors de l’examen des accords de branche relatifs à l’égalité professionnelle dans le cadre de la procédure d’extension, des observations sont régulièrement formulées par la direction générale du travail, sous la forme de réserves. Pour la plupart, elles rappellent aux signataires qu’une partie de la négociation n’a pas été abordée dès lors que les mesures qui sont proposées au niveau de la branche le sont sans transmission et examen préalable d’éléments quantitatifs ou qualitatifs de diagnostic sur la situation comparée des femmes et des hommes.
 
@@ -4623,7 +4490,6 @@ Enfin, le nouveau contrat d’objectifs et de performance (COP) 2018-2021 entre 
 Par ailleurs l’ANACT mène des actions à caractère expérimental en ciblant des types d’organisation à fort potentiel de déséquilibres d’accès à la qualité de vie au travail pour les hommes et les femmes. Elle produit des outils de sensibilisation ciblés pour les chefs de projet généralistes et les managers et diffuse des méthodes opérationnelles pour qu’ils soient en mesure d’évaluer en amont et chemin faisant les impacts différenciés d’une nouvelle organisation sur les populations au travail, ainsi que sur la performance globale. Ces travaux sont conduits prioritairement dans les secteurs qui concentrent les problématiques d’absence de mixité et/ou d’expositions différenciées (transport, santé, nettoyage, sécurité, services à la personne, agro-alimentaire...).
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2020 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes 139 DPT -->
 
 ## P131 CRÉATION
 
@@ -4650,7 +4516,6 @@ Au 1er janvier 2018, les femmes sont encore minoritaires aux postes de direction
 Le ministère s’est engagé de façon concrète dans la mise en œuvre de la parité avec l’adoption d’une feuille de route sur l’égalité femmes-hommes débattue au sein du comité ministériel pour l’égalité dans la culture et la communication.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2020 -->
 
 Une première feuille de route a été adoptée en 2017 avec l’espoir d’obtenir rapidement des avancées notables. Une circulaire pour la parité dans le secteur de la création a dans ce sens été signée le 8 mars 2017 à destination des DRAC. Après cette première feuille de route qui a lancé une nouvelle dynamique, le ministère a souhaité amplifier son action en faveur de l’égalité femmes/hommes avec l’adoption d’une deuxième feuille de route 2018-2022 plus ambitieuse encore, qui vient d’être actualisée pour la période 2019-2022, déclinant notamment les priorités définies en la matière au niveau interministériel :
 
@@ -4671,7 +4536,6 @@ En matière de nomination est fixé un objectif national de progression de 10% p
 Les mêmes objectifs quantitatifs de progression seront appliqués aux programmations des structures labellisées, des opérateurs sous tutelle et des festivals subventionnés, enjeu majeur pour offrir une juste reconnaissance aux artistes actuelles mais aussi pour susciter les vocations de demain. Le dispositif de comptage élaboré par la DGCA a été soumis au Conseil national des professions du spectacle (CNPS) et Conseil national des professions des arts visuels (CNPAV) pour amendement et validation. Les DRAC utiliseront les outils de contractualisation (conventions pluriannuelles d’objectifs) pour sa mise en œuvre. Les résultats seront soumis au principe d’éga-conditionnalité ainsi que le préconise le Haut Conseil à l’Egalité. Les mêmes objectifs de progression s’appliqueront à l’attribution des aides déconcentrées de l’Etat aux équipes, artistiques dirigées par des femmes : + 10 % dans les DRAC où elles représentent moins de 25 % des montants attribués, + 5 % dans celles où elles représentent de 25 à 40 % des projets aidés.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2020 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes 141 DPT -->
 
 Un travail spécifique est mené par ailleurs sur les directions musicales d’orchestres, domaine où la situation est particulièrement préoccupante, puisqu’on ne trouve aucune femme cheffe d’orchestre sur les 12 formations labellisées. La programmation de plusieurs grands établissements nationaux (Philharmonie de Paris et Orchestre de Paris, Opéra national de Paris) est encore limitée mais marque à cet égard un progrès sensible.
 
@@ -4688,14 +4552,12 @@ La démarche se traduira également dans le développement des données sexuées
 ### Part des femmes dirigeant des institutions labellisées du programme 131
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2020 -->
 
 ### Part des femmes dirigeant des établissements sous tutelle du programme 131
 
 ### Part des femmes dirigeant des institutions labellisées selon le budget de l’établissement du programme 131
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2020 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes 143 DPT -->
 
 <!-- tableau id=p143-t152 pages=143 -->
 - **Titre** : P159 EXPERTISE, ÉCONOMIE SOCIALE ET SOLIDAIRE, INFORMATION GÉOGRAPHIQUE ET MÉTÉOROLOGIE
@@ -4726,7 +4588,6 @@ Outre les crédits dédiés à ces deux directions d’administration centrale, 
 En tant que délégué interministériel au développement durable, le Commissaire général au développement durable est responsable de la promotion des cadres stratégiques du développement durable et de favoriser l'engagement des acteurs et des institutions vers des pratiques de rupture pour construire une société plus durable. L’Agenda 2030 et ses 17 objectifs de développement durable (ODD), adoptés le 25 septembre 2015 par tous les pays membres des Nations Unies, constituent le référentiel unique, mondial, indivisible et partagé, du développement durable avec 5 orientations fortes : les peuples, la planète, la prospérité, la paix et les partenariats. Ces 17 ODD et leurs cibles couvrent ainsi la quasi-totalité des enjeux du développement durable comme le climat, la lutte contre les inégalités, l’égalité des genres, l’éducation, l’alimentation, la santé, l’énergie, l’eau, la justice, la ville, le travail décent… avec un mot d’ordre : « ne laisser personne de côté !».
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2020 -->
 
 L’égalité des sexes, désignée en France comme grande cause nationale du quinquennat, est au centre de l’ODD5, spécifiquement dédié à l’autonomisation des filles et des femmes. Il concerne l’égalité entre les sexes et vise à mettre fin à toutes les formes de discriminations et de violences contre les femmes et les filles dans le monde entier. Les cibles définies concernent : la lutte contre les discriminations et contre les violences faites aux femmes, l’accès des femmes à des fonctions de direction et de décision et l’accès universel aux droits sexuels et reproductifs. Il agit en interrelation avec les 16 autres ODD : il permet la conception et la mise en œuvre de toutes les politiques publiques au prisme du genre et encourage la mise en place de politiques dédiées à la lutte contre les inégalités qui subsistent et nécessitent des mesures positives en faveur des femmes.
 
@@ -4753,7 +4614,6 @@ De plus, le CGDD a mené les actions suivantes en 2019 :
 - publication d’un numéro spécial « égalité femmes-hommes » de la lettre d’information sur la mise en œuvre des ODD à l’occasion de la journée internationale des droits des femmes https://www.agenda-2030.fr/actualites/oddyssee-vers-2030-special-journee-internationale-des-droits-des-femmes-305 ;
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2020 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes 145 DPT -->
 
 - organisation d’une cérémonie de clôture de la Semaine Européenne du Développement Durable réunissant une centaine de participants, des témoignages d’acteurs engagés en faveur de la transition écologique et de la lutte contre les inégalités. Une place importante a été accordée à des associations mobilisées sur l’engagement professionnel des femmes.
 
@@ -4784,7 +4644,6 @@ S’agissant de l’action 2 « action sociale interministérielle », le prog
 S’agissant de l’action 3 « appui et innovation RH », le programme 148 contribue à promouvoir l'égalité entre les femmes et les hommes et l’articulation entre la vie professionnelle et la vie personnelle, elle se traduit par le financement du Fonds en faveur de l’égalité professionnelle (FEP) pour lequel un autofinancement sur le programme 148 a été nécessaire en 2019, celui-ci ayant été créé en février 2019 , afin de répondre aux engagements pris par le gouvernement lors de la négociation de l’accord du 30 novembre 2018 relative à l’égalité professionnelle entre les femmes et les hommes dans la fonction publique et par un financement d’actions innovantes en ce domaine au titre du fonds d’innovation RH (FIRH). En effet, mis en place dès 2019 par la circulaire du 22 février 2019, le Fonds en faveur de l’Egalité professionnelle, piloté par la Direction générale de l’administration de la fonction publique (DGAFP), en lien avec le Service aux droits des femmes et à l’égalité (SDFE-DGCS) cofinance des initiatives d’employeurs publics par le biais d’appels à projet visant à la promotion de l’égalité professionnelle entre les femmes et les hommes. Ce fonds s’adresse aux ministères − en administration centrale et en services déconcentrés − et aux établissements publics de l’Etat. Les projets pouvant être co-financés peuvent porter sur des dispositifs d’appui à la mise en place d’une politique de promotion de l’égalité professionnelle au sein de la fonction publique de l’État, favorisant la mixité des métiers et la constitution de viviers mixtes, la mise en place de sensibilisation, de formation ou d’action de communication sur la thématique de l’égalité, des dispositifs de lutte contre les violences sexuelles, le harcèlement et les agissements sexistes, ainsi que des études et travaux de recherche. Sur 51 dossiers de candidatures des administrations de l’Etat localisées en métropole et en Outre-mer, 42 projets ont été retenus par le comité de sélection du 22 mai 2019. Les projets retenus concernent par exemple le mentorat et coaching, l’organisation de journées de l’Égalité, de séminaires et hackathons, de sensibilisations relatives à l’égalité ou à la lutte contre les agissements sexistes, le harcèlement et les violences sexuelles ou des études de cohortes portant sur les l’évaluation des écarts de rémunération entre les femmes et les hommes et la différenciation genrée des carrières. Au titre du FIRH, trois projets relatifs à l’égalité professionnelle, à la mixité des métiers et à la prévention des violences sexuelles et sexistes ont été financés en 2019.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2020 -->
 
 Une politique volontariste en faveur de l’égalité professionnelle entre les femmes et les hommes est ainsi conduite depuis plusieurs années dans les trois versants de la fonction publique. L’accord relatif à l’égalité professionnelle entre les femmes et les hommes dans la fonction publique conclu en 2018 prévoit ainsi, au sein de l’État (programme 148), la réservation de 1 000 places supplémentaires d’ici à 2021.
 
@@ -4821,7 +4680,6 @@ Le programme poursuit notamment les finalités générales suivantes :
 - améliorer la qualité de vie des personnes malades et lutter contre les incapacités ;
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2020 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes 147 DPT -->
 
 - renforcer la capacité à répondre aux urgences et aux situations exceptionnelles et à gérer les dangers et les crises pouvant menacer la santé de la population ;
 
@@ -4856,7 +4714,6 @@ La stratégie nationale de santé sexuelle 2017-2030 et sa feuille de route 2018
 Si l’accès à l’interruption volontaire de grossesse (IVG) est un droit propre aux femmes, il convient effectivement de considérer que la modification du recours à l’IVG (notamment l’augmentation du taux de recours) s’inscrit dans un contexte d’évolution du statut des femmes (augmentation des taux de scolarité et d’activité féminins) et de redéfinition de la parentalité (souhait d’inscrire un projet parental dans un contexte affectif, professionnel et matériel stable…).
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2020 -->
 
 La LFSS pour 2013 permet une prise en charge à 100 % des IVG par l’assurance maladie, quel que soit leur lieu de réalisation. Le coût de l’IVG n’est donc plus un obstacle pour les femmes, souvent les plus précaires, qui ne disposent pas d’une assurance complémentaire.
 
@@ -4893,7 +4750,6 @@ Tous les services et opérateurs du programme 204 sont concernés.
 Il n’est pas possible d’isoler les crédits concourant à cette politique transversale.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2020 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes 149 DPT -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -4918,7 +4774,6 @@ La lutte contre les stéréotypes qui alimentent la violence faite aux femmes pa
 - la politique de soutien aux associations complémentaires de l’enseignement public, par des subventions et la délivrance d’agréments nationaux et/ou académiques. Des subventions ont été accordées, au niveau national, à des associations spécialisées sur l’égalité entre les filles et les garçons et la prévention du sexisme. S’y ajoutent une part des moyens accordés aux grandes associations généralistes, dont l’une des priorités d’intervention, fixée par le ministère, est celle de l’égalité entre les filles et les garçons.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2020 -->
 
 <!-- tableau id=p150-t152 pages=150 -->
 - **Titre** : P101 ACCÈS AU DROIT ET À LA JUSTICE
@@ -4967,7 +4822,6 @@ Le programme 101 met en œuvre les quatre composantes de la politique publique e
 L’accès à la connaissance de ses droits est mis en œuvre par les 101 conseils départementaux de l’accès au droit (CDAD), qui ont mis en place 1 632 lieux d’accès au droit, situés au plus près des populations démunies (quartiers prioritaires, centres d’hébergement d’urgence, etc.) et proposant une offre qui peut être généraliste ou à destination de publics spécifiques (jeunes, personnes âgées, étrangers, détenus, femmes victimes de violences conjugales, etc.).
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2020 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes 151 DPT -->
 
 La politique d’aide aux victimes d’infractions pénales permet la prise en charge pluridisciplinaire (soutien psychologique et juridique), en urgence et sur la durée, des victimes d’infractions tout au long de leur parcours judiciaire. La mise en œuvre de ces actions repose sur un réseau d’associations locales d’aide aux victimes conventionnées par les cours d’appel. Elles accueillent, informent et orientent des victimes dans le cadre de permanences organisées ou bien dans les 165 bureaux d’aide aux victimes (BAV) implantés au sein des tribunaux de grande instance (TGI) ou de tribunaux de première instance (TPI), dont certains proposent une aide spécifique aux victimes de violences conjugales, ou bien dans des commissariats, des brigades de gendarmerie, des lieux d’accès au droit ou des hôpitaux. Les associations ont pour tâche d’accompagner les victimes le plus en amont possible et lors des procès, et de développer des actions spécifiques en direction de victimes particulièrement fragilisées telles que les femmes victimes de violences conjugales ou intrafamiliales et les enfants du couple.
 
@@ -4998,7 +4852,6 @@ L’arsenal juridique a été renforcé ces dernières années :
 - La circulaire de la garde des Sceaux du 9 mai 2019 réaffirme le caractère prioritaire de la lutte contre les violences conjugales, suite à la circulaire de politique pénale du 21 mars 2018. Elle invite les procureurs généraux et les procureurs de la République à instaurer une véritable culture de la protection des victimes de violences conjugales, qui doit se traduire par l’amélioration de leur accueil et des dispositifs d’évaluation du danger auquel elles sont exposées, ainsi que les enfants du couple, par la mise en place de réponses pénales orientées vers la protection de la victime et par une réactivité accrue à l’égard des auteurs.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2020 -->
 
 Le ministère de la justice contribue à la mise en œuvre de la nouvelle feuille de route nationale dédiée aux violences sexistes et sexuelles qui engage l'État jusqu'en 2022. Adoptée à l’issue du comité interministériel à l'égalité entre les femmes et les hommes du 8 mars 2018, cette feuille de route renforce les dispositifs existants, pérennise et amplifie le dispositif de téléprotection pour les personnes en grave danger (TGD).
 
@@ -5039,7 +4892,6 @@ Parmi les actions développées pour ces violences, les plus significatives ont 
 - repérage, le plus vite possible, des situations de violences conjugales et à l’accompagnement des victimes n’ayant pas déposé plainte, mais dont la situation a fait l'objet d'une déclaration de main courante en commissariat ou d'un procès-verbal de renseignement judiciaire en gendarmerie. Des associations contactent parfois les victimes qui ont signalé leur situation au 17-Police Secours ;
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2020 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes 153 DPT -->
 
 - la présence d’intervenants sociaux en commissariats et gendarmeries pour détecter les femmes en situation de détresse sociale, les accompagner dans leurs démarches, et assurer le relais avec les services sociaux et associations spécialisées ;
 
@@ -5066,7 +4918,6 @@ Dans le cadre du nouvel accord-cadre, l’objectif est d’avoir déployé, à l
 Particulièrement adapté à la situation des victimes de violences conjugales, le dispositif EVVI, prévu par l’article 10-5 du code de procédure pénale, permet d’évaluer la vulnérabilité de la victime et ses besoins éventuels de mesures de protection immédiats. En fonction des premiers éléments recueillis par les services d’enquête, le procureur de la République apprécie l’opportunité de faire procéder, par une association d’aide aux victimes et éventuellement par une unité médico-judiciaire, à une évaluation approfondie et psychologique le cas échéant. En 2018, 2  097 victimes ont été reçues pour un entretien EVVI à la suite de la réquisition du parquet, soit une augmentation de 20  % par rapport à 2017. La mobilisation des fédérations d’associations d’aide aux victimes, l’effort de pédagogie effectué par les parquets auprès des services enquêteurs, le renforcement du partenariat avec les forces de police (tenue de permanences dans 230 commissariats ou gendarmeries) et l’extension du champ du dispositif ont permis d’évaluer un plus grand nombre de victimes. L’objectif vise à généraliser le dispositif EVVI à l’ensemble du territoire, en déterminant les cas prioritaires et en répartissant cette mission entre les services d’enquête et les associations d’aide aux victimes.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2020 -->
 
 ## 3 – Soutien apporté aux femmes victimes de violences par des associations intervenant en matière de médiation familiale ou gérant un espace de rencontre
 
@@ -5093,7 +4944,6 @@ La contribution financière du programme 107 à la politique d’égalité entre
 Toutefois, l’enquête permettant d’évaluer le nombre et le coût des programmes de prévention de la récidive (PPR) mis en place ne comporte pas de données exploitables financièrement. Il n’est pas possible d’isoler le coût consacré à cette thématique sur la période 2018-2020.
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2020 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes 155 DPT -->
 
 En revanche, Il a été possible de mesurer le coût de la mise en place de stages de responsabilisation pour la prévention et la lutte contre les violences conjugales. Le coût est très inégal entre les différents SPIP et peut atteindre sur une année 15 800 €, soit un coût moyen de 1 837 € par stage.
 
@@ -5120,7 +4970,6 @@ En direction des personnes placées sous main de justice (en milieu ouvert et en
 La loi de programmation 2018-2022 et de réforme pour la justice, prévoit l’unification des peines de stages existantes dans un objectif d’efficacité et de lisibilité, crée par ailleurs un nouveau stage de lutte contre le sexisme et de sensibilisation à l’égalité entre les femmes et les hommes.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2020 -->
 
 ## P166 JUSTICE JUDICIAIRE
 
@@ -5151,7 +5000,6 @@ L'article 6 de la loi du 9 juillet 2010 a par ailleurs inséré un article 142-1
 La loi du 9 juillet 2010 a également introduit en droit français « l’ordonnance de protection des victimes de violences ». Cette ordonnance de 4 mois renouvelables est prise par le juge aux affaires familiales, en urgence s’il estime qu’il existe des raisons sérieuses de soupçonner la commission de faits de violences allégués et un danger réel pour la victime. Cette ordonnance permet de mettre en place, sans attendre le dépôt d’une plainte par la victime, des mesures d’urgence, notamment l’éviction du conjoint violent.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2020 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes 157 DPT -->
 
 Le ministère public intervient dans le cadre des compétences du juge aux affaires familiales en matière d’ordonnance de protection (article 515-9 du code civil) : soit par la saisine du juge aux affaires familiales, soit par des réquisitions et avis écrits pour les audiences et la communication des ordonnances de protection aux services de police et de gendarmerie.
 
@@ -5176,7 +5024,6 @@ Une enquête commune DACG/Secrétariat Général pour la période du 1er septemb
 Le dispositif, jugé utile par les parquets qui le perçoivent comme un outil efficace de protection des victimes, est appelé à se développer dans les années à venir. En effet, un nouveau marché public, pour la période 2018-2021 est entré en vigueur le 1er janvier 2018. Conclu avec le prestataire de téléphonie mobile Orange et la société Allianz-Assistance, déjà partenaires du précédent marché, il prévoit la livraison de près de 700 téléphones pour répondre à tous les besoins exprimés par les parquets (l’objectif étant de déployer 1 000 TGD d’ici quatre ans).  Il intègre les améliorations techniques attendues par les acteurs concernés et prévoit des spécificités locales pour l’outre-mer. Les anciens téléphones sont remplacés par de appareils de meilleure qualité.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2020 -->
 
 Afin de faciliter la mise en œuvre du dispositif, une convention nationale en date du 17 mai 2018 s’est substituée à l'ensemble des conventions signées jusqu'à présent par les juridictions. Elle est conclue pour une durée d’un an, renouvelable chaque année par accord tacite des signataires.
 
@@ -5203,7 +5050,6 @@ Plusieurs directives d’action publique témoignent de l’attention portée pa
 \1. Edité pour la première fois au mois de septembre 2004 par la direction des affaires criminelles et des grâces (DACG), le guide de l’action publique relatif à la lutte contre les violences au sein du couple a été actualisé en novembre 2011 et devrait l’être à nouveau d’ici septembre 2019. Ce guide vise à harmoniser les directives de politique pénale des parquets en vue d'un meilleur traitement judiciaire du contentieux des violences au sein du couple et du développement des partenariats entre l'autorité judiciaire et l'ensemble des professionnels. Le guide recommande de confier l’ensemble du contentieux des violences au sein du couple à un seul magistrat ou à une même section du parquet, garant de la cohérence de la réponse apportée par l’institution judiciaire, notamment en prenant en compte le sort des enfants.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2020 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes 159 DPT -->
 
 \2. La circulaire du 19 avril 2006, présentant les dispositions de la loi du 4 avril 2006, recommande que les procureurs de la République inscrivent leur action dans un cadre partenarial afin d’améliorer la prise en charge des victimes des violences, ainsi que des enfants du couple, d’une part, et de garantir la mise en œuvre de l’éviction de l’auteur des violences du domicile, d’autre part. Cette dernière recommandation est réaffirmée par la circulaire générale de politique pénale du 1er novembre 2009.
 
@@ -5222,7 +5068,6 @@ Dans le prolongement des années précédentes, la forte implication des procure
 Le nombre de condamnations (y compris compositions pénales) prononcées pour des crimes et délits de violences conjugales, enregistrées au casier judiciaire pour la période 2004-2017, a plus que doublé,  passant de 8 940 condamnations à 19 132. La création de la circonstance aggravante tenant à la qualité de conjoint, concubin, ou partenaire lié à la victime par un pacte civil de solidarité, a permis d’isoler progressivement ces crimes, qui étaient en augmentation constante jusqu’en 2012 pour atteindre 130 condamnations et qui, ces 5 dernières années, varie entre 93 condamnations en 2014 et 123 en 2017.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2020 -->
 
 ### Condamnations infraction principale criminelles et délictuelles de violences conjugales
 
@@ -5274,7 +5119,6 @@ La loi égalité et citoyenneté du 27 janvier 2017 tendant à améliorer la lut
 Enfin, les articles 132-76 et 132-77 du code pénal ont été réécrits afin, d’une part, de généraliser la circonstance aggravante d’homophobie à l’ensemble des crimes et des délits et, d’autre part, d’élargir le champ de cette circonstance pour permettre de viser également le cas des infractions commises pour des motifs sexistes, en raison du sexe de la victime.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2020 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes 161 DPT -->
 
 Ces différentes dispositions ont été déclarées conformes à la Constitution par le Conseil constitutionnel dans sa décision du 26 janvier 2017.
 
@@ -5310,7 +5154,6 @@ En effet, l’article 611-1 du code pénal prévoit désormais la pénalisation 
 Le premier alinéa de l’article 225-12-1 du code pénal prévoit que ces faits constituent un délit puni de 3750 euros d’amende lorsqu’ils sont commis en récidive. Le deuxième alinéa de cet article punit de trois ans d'emprisonnement et de 45 000 € d'amende le fait de solliciter, d'accepter ou d'obtenir, en échange d'une rémunération, d'une promesse de rémunération, de la fourniture d'un avantage en nature ou de la promesse d'un tel avantage, des relations de nature sexuelle de la part d'une personne qui se livre à la prostitution, y compris de façon occasionnelle, lorsque cette personne est mineure ou présente une particulière vulnérabilité, apparente ou connue de son auteur, due à une maladie, à une infirmité, à un handicap ou à un état de grossesse.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2020 -->
 
 Entre 2015 et 2017, le nombre d’auteurs dans les affaires nouvelles de recours à la prostitution enregistrées par les parquets a été multiplié par 7, passant de 289 auteurs en 2015 à 2 063 en 2017, traduisant ainsi  l’impact de la loi du 13 avril 2016. Il convient de préciser que le recours à la prostitution s’entend ici de l’ensemble des infractions de recours à la prostitution (la contravention d’achat d’actes sexuels et le délit d’achat d’actes sexuels en récidive légale créés par la loi du 13 avril 2016 mais aussi les délits, préexistants à la loi, de recours à la prostitution à l’encontre de mineurs ou de personnes vulnérables.
 
@@ -5347,7 +5190,6 @@ Ces personnes peuvent également déclarer comme domiciliation administrative l�
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2020 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes 163 DPT -->
 
 ## La lutte contre la traite des êtres humains (TEH)
 
@@ -5372,7 +5214,6 @@ Afin de promouvoir le dispositif juridique renforcé en matière de traite des �
 Les 21 et 22 mars 2019 a eu lieu à Paris un séminaire franco-roumain de lutte contre la traite des êtres humains réunissant les magistrats référents TEH au sein de leur juridiction ainsi que des magistrats roumains et les services enquêteurs compétents afin de permettre des échanges sur le contentieux de la traite et ses caractéristiques en France et en Roumanie.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2020 -->
 
 La Direction a également participé à la tenue d’un atelier européen consacré à la traite des mineurs aux fins de délinquance forcée, organisé par l’association ECPAT France en qui a réuni à Paris, les 5-6 octobre 2017, une trentaine de magistrats de sept pays européens (Allemagne, Belgique, Espagne, France, Italie, Pays-Bas et Royaume-Uni) dont dix magistrats français. Cet atelier portait de manière plus spécifique sur l’application du principe de non-poursuites et de non-sanction des mineurs victimes de traite prévu par les textes européens applicables en matière de traite.
 
@@ -5401,7 +5242,6 @@ Le ministère de la justice, à travers le pôle d’évaluation des politiques 
 L’analyse de ces données confirme la nette progression de l’action de la justice française en la matière, ces dernières années, pour parvenir à une meilleure répression des faits de traite en France.
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2020 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes 165 DPT -->
 
 ## L'action de groupe en matière de discrimination causée par un employeur public :
 
@@ -5433,7 +5273,6 @@ Le législateur a ainsi intégré dans l'article 2-22 les dispositions qui figur
 La contribution financière du programme 182 à la politique d’égalité entre les femmes et les hommes recense le montant des subventions versées aux associations menant des actions auprès des mineurs visant à lutter contre les discriminations de sexe et de genre. Il s’agit de dépenses d’intervention (titre 6).
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2020 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -5456,7 +5295,6 @@ Les axes d’interventions privilégiés en la matière pour travailler avec les
 Aussi, on peut citer à titre d’exemple le projet culturel « Mix’Art » porté par l’association ARIANA qui sensibilise les mineurs en détention aux valeurs citoyennes du vivre-ensemble au travers des arts plastiques. Cette action trouve écho dans l’activité éducative régulière de la PJJ et du travail des professionnels et plus particulièrement au sein du quartier mineur d’Épinal doté à la fois d’une unité dédiée aux filles et d’une unité dédiée aux garçons. Les professionnels de cet établissement organisent dans la mesure du possible des activités mixtes, permettant ainsi aux garçons et filles incarcérés de se retrouver sur un temps éducatif. Un projet comme le projet «  Mix’Art » voit l’impact de son intervention auprès des jeunes renforcé lorsque de telles conditions sont réunies.
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2020 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes 167 DPT -->
 
 Dans le champ de l’inclusion par le sport, la DPJJ travaille étroitement avec le pôle ressources national sport, éducation, mixités et citoyenneté, qui garantit la prise en compte de la mixité dans l’ensemble des conventions nationales signées, invite au développement de la pratique sportive féminine et/ou mixte, propose systématiquement des stands traitant de cette thématique sur ses manifestations nationales et organise des formations spécifiques.
 
@@ -5485,7 +5323,6 @@ Les enjeux pour l’institution sont notamment :
 La DPJJ veille à proposer régulièrement aux professionnels la possibilité de participer à des actions de formation sur l'éducation à la vie affective et sexuelle des publics singuliers qu’ils accompagnent quotidiennement. Ainsi des modules spécifiques sont développés dans la formation initiale des éducateurs et les formations continues proposées par l’École nationale de protection judiciaire de la jeunesse.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2020 -->
 
 En lien étroit avec l’éducation nationale, la DPJJ participe à la généralisation des séances d'éducation à la citoyenneté en développant la question du respect mutuel entre les sexes et la prévention des violences à caractère sexiste ou sexuel. À ce titre, les établissements et services utilisent les diverses opportunités créées par la mise en œuvre de l’action éducative pour susciter la réflexion des adolescents sur ces questions. Ils sont amenés régulièrement à participer ou à organiser des actions collectives ou individuelles en collaboration avec les associations et institutions partenariales, repérées comme missionnées à cet effet (centre régional d'information et de prévention du sida et pour la santé des jeunes, association "Je, tu, il", plannings familiaux et centres de planification, clubs de prévention, collectivités locales…).
 
@@ -5512,7 +5349,6 @@ Dans le cadre du plan de lutte antiterroriste, la DPJJ a créé en avril 2015 la
 Enfin, concernant le dispositif relatif aux mineurs non accompagnés, la proportion de filles a légèrement augmenté en 2018 (4,45 %) par rapport à 2017 (4,1 %). Il convient de rappeler que leur vulnérabilité les surexpose aux réseaux des passeurs, réseaux d’exploitation et de traite des êtres humains (TEH).
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2020 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes 169 DPT -->
 
 Il est aussi à craindre que les filières qui exploitent les jeunes migrants et migrantes ne fassent obstacle à leur protection par les services de l’aide sociale à l’enfance. Ce constat est partagé par un grand nombre de territoires et d’acteurs (associatifs, conseil départementaux et autorité judiciaire). C’est pourquoi, des actions visant à mieux identifier et protéger les victimes de TEH se développent sur le territoire, en lien avec l’autorité judiciaire, les conseils départementaux et en partenariat avec la mission interministérielle pour la protection des femmes contre les violences et la lutte contre la traite des êtres humains.
 
@@ -5550,7 +5386,6 @@ Plus particulièrement sous emprise, la parole des victimes de violences conjuga
 [^6]: [6] Définition de l'OMS : division de la santé mentale et de la prévention des toxicomanies – 1993 " Les compétences psychosociales sont la capacité d'une personne à répondre avec efficacité aux exigences et aux épreuves de la vie quotidienne. C'est l'aptitude d'une personne à maintenir un état de bien-être mental, en adoptant un comportement approprié et positif à l'occasion des relations entretenues avec les autres, sa propre culture et son environnement." 1-Savoir résoudre des problèmes/ savoir prendre des décisions. 2-Avoir une pensée créative/avoir une pensée critique. 3-Savoir communiquer efficacement/être habile dans les relations interpersonnelles. 4-Avoir conscience de soi/avoir de l’empathie pour les autres. 5-Savoir gérer son stress/ savoir gérer ses émotions.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2020 -->
 
 En outre, de nombreux groupements de gendarmerie départementales (GGD) sont parties prenantes à des conventions départementales relatives au traitement des mains courantes et des procès verbaux de renseignements judiciaires en matière de violences conjugales, déclinaisons départementales du protocole cadre du 13 novembre 2013. Ces conventions renforcent la position de la gendarmerie dans sa politique de réponse systématique aux violences déclarées.
 
@@ -5575,7 +5410,6 @@ Au niveau local, la gendarmerie a opté pour la création de structures et de mo
 - dans chaque département, une brigade fonctionnelle de protection des familles (BPF) a été créée. 1 740 correspondants territoriaux de prévention de la délinquance (CTP) affectés au sein des unités territoriales arment ces formations placées sous l’autorité de l’OAP. Ces militaires apportent une expertise dans la gestion des interventions au sein des familles et dans leur traitement judiciaire, développent les partenariats avec les acteurs sociaux et favorisent la prise en charge des victimes ;
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2020 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes 171 DPT -->
 
 - 137 intervenants sociaux (dont 44 mixtes PN/GN) installés dans le cadre de partenariats avec les collectivités territoriales sont chargés d'accompagner les familles en difficulté signalées par les gendarmes à la suite d'interventions. Le bilan d'activité des intervenants sociaux met en évidence une très forte proportion de femmes parmi les personnes prises en charge.
 
@@ -5594,7 +5428,6 @@ Depuis le 13 avril 2016, un nouveau dispositif législatif est venu renforcer le
 La gendarmerie est également particulièrement engagée dans la lutte contre la traite des êtres humains (TEH) et en particulier certaines de ses manifestations qui affectent au premier chef les femmes, à savoir l’exploitation sexuelle et l’exploitation par le travail. Une note-express n° 79 000 du 5 octobre 2012, actualisée en 2016, organise au plan interne la répression contre ces phénomènes. Au-delà d’un rappel des dispositions du code pénal, sont intégrées des orientations opérationnelles relatives à l’identification, la prise en compte et la protection des victimes ainsi que la nécessité, dans le cadre de ce type d’infractions commises dans un but d'enrichissement, de privilégier une approche patrimoniale visant la saisie des biens acquis par les auteurs grâce à l’exploitation de leurs victimes.  Il est également à noter que la DGGN et l’école nationale de la magistrature (ENM) vont mettre en place, en juillet 2019, une formation interprofessionnelle relative à la lutte contre la TEH qui se déroulera au sein du centre de formation à la police judiciaire de la gendarmerie à Rosny-sous-Bois (93). Au travers de deux enquêtes diligentées sous forme de cas concrets, les stagiaires magistrats, enquêteurs, avocats et membres des associations d’aide aux victimes, seront amenés à jouer leur propre rôle. Par ailleurs, en matière de proxénétisme, si le nombre de faits constatés reste stable entre 2016 et 2017, la gendarmerie demeure néanmoins particulièrement attentive à la lutte contre ce phénomène dont la plupart des victimes sont des femmes. La gendarmerie observe d’une part, un  développement continu d’une prostitution forcée dite « de cité » où les auteurs, souvent mineurs et issus de quartiers sensibles, exploitent des jeunes filles en rupture familiale et sociale et d’autre part, le recours à internet (sites de rencontre) pour faciliter la mise en relation des clients et des prostituées.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2020 -->
 
 Pour faciliter la dénonciation des infractions commises à l’encontre des femmes et notamment les violences sexuelles, un portail de signalement en ligne des violences sexuelles et sexistes (VSS), commun police-gendarmerie a été inauguré le 27 novembre 2018. Il repose sur le logiciel de messagerie instantanée déjà utilisé par la brigade numérique de gendarmerie (BNUM) située à Rennes (35), qui traite l’ensemble des demandes reçues dans la zone de compétence de la gendarmerie. Enfin, pour lutter contre la cyber-violence et notamment les faits commis via ou sur internet, la gendarmerie a créé le réseau d’enquêteurs spécialisés constitué de 260 N-TECH ( nouvelles technologies),  130 enquêteurs sur internet et 4330 Correspondants N-TECH. Ces derniers sont répartis sur l’ensemble du territoire national. Pour les cas les plus complexes, la gendarmerie dispose de sept groupes spécialisés dans la lutte contre la cybercriminalité implantés au sein des sections de recherche chef-lieu d’une JIRS et d’une unité implantée au niveau central (le Centre de lutte Contre les Criminalités Numériques constitué de 38 enquêteurs).
 
@@ -5615,7 +5448,6 @@ La gendarmerie a participé activement, entre 2016 et 2018, à un groupe de trav
 Parallèlement à ces travaux, l’Institut de Recherche Criminelle de la Gendarmerie Nationale développe le projet MAEVAS (Malette d’Aide à l’accompagnement et l’Examen des Victimes d’Agressions Sexuelles). L’objectif est de fournir un accompagnement optimal des victimes d’agressions sexuelles au travers d’outils regroupés dans une mallette. Le volet technique du projet consiste à mettre à la disposition de tout enquêteur, de tout médecin (qu’il soit en UMJ ou non) un ensemble d’outils méthodologiques présents dans une mallette et permettant la prise en charge d’une victime d’un viol quel que soit son âge ou son sexe. Des guides et kits techniques compléteront le besoin des UMJ et assureront la cohérence et la continuité des échanges et des actes entre tous les intervenants sur une même affaire. La cible particulière porte sur les unités d’accueil éloignées des centres urbains (absence UMJ) en permettant à un médecin local spécifiquement requis de procéder dans son cabinet aux prélèvements conservatoires nécessaires.
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2020 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes 173 DPT -->
 
 ## 2. lever les obstacles à l’égalité professionnelle effective :
 
@@ -5652,7 +5484,6 @@ Enfin, le signalement, le traitement et la sanction des comportements déviants 
 Il n’est pas possible d’isoler les crédits concourant à cette politique transversale.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2020 -->
 
 ## PRÉSENTATION DU ROGRAMME
 
@@ -5681,7 +5512,6 @@ Inaugurée le 27 novembre 2018, le portail de signalement des violences sexuelle
 - par la création d’une formation proposée aux agents occupant des fonctions permanentes ou occasionnelles à l’accueil, qu’ils soient administratifs, adjoints de sécurité, gardiens de la paix ou gradés. Ce stage de quatre jours leur permet d’appréhender les enjeux de la mission d’accueil et d’adapter leur comportement aux attentes du public pour assurer au mieux leur rôle. La participation d’intervenants extérieurs (associations d’aide aux victimes, services d’urgences) leur permet d’échanger sur les pratiques, les contraintes et les modes de fonctionnement mis en place. Depuis sa création en mai 2014, 1 147 agents l’ont suivi ;
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2020 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes 175 DPT -->
 
 - par l’intermédiaire la charte de l’accueil du public et de l’assistance aux victimes, affichée dans tous les locaux de police recevant du public et le rappel dans son article 5 de la réception de la plainte quel que soit le lieu de commission de l’infraction pénale ;
 
@@ -5706,7 +5536,6 @@ En matière de lutte contre les violences intrafamiliales, l’action de la poli
 Depuis le 1er avril 2015, le Logiciel de rédaction des procédures de la police nationale (LRPPN), utilisé par l’ensemble des services, constitue la source des données statistiques relatives à l’activité de la police. Sur la base de cet outil a été élaboré par le service statistique ministériel de la sécurité intérieure (SSMSI) un indicateur ciblant les violences conjugales et intrafamiliales portées à la connaissance des forces de sécurité intérieure. Cet indicateur repose sur les informations relatives aux natures d’infraction (au sens pénal) et à l’identification des auteurs et victimes. Il rend possible une analyse sexuée des données.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2020 -->
 
 Source SSMSI – Table VIF - France métropolitaine et Outre-Mer- Zone Police
 
@@ -5733,7 +5562,6 @@ La thématique des violences conjugales est abordée au cours des formations «�
 Par ailleurs et depuis le 1er janvier 2018, les personnels de la police nationale sont invités à suivre la formation « diversité et égalité professionnelle entre les femmes et les hommes » d’une durée de 4 heures. À ce jour, 9 464 agents ont déjà été formés à la diversité. Dans les mois à venir, une e-formation complétera le dispositif. D’une durée de 3 heures, elle permettra à tous les gents de la police nationale de se former en toute autonomie à la diversité.
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2020 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes 177 DPT -->
 
 ## LA POLITIQUE DE DIVERSITÉ ET D’ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES DE LA POLICE NATIONALE
 
@@ -5762,7 +5590,6 @@ En 2018, la Police nationale a créé SIGNAL-DISCRI, une cellule d’écoute 24H
 Fort de ces dispositifs et à l’issu d’une année de mobilisation, le ministère de l’Intérieur s’est vu décerner le double label « égalité professionnelle entre les femmes et les hommes » (le 26 juin 2018) et le label « diversité » (le 5 juillet 2018). Depuis l’obtention de ces certifications, les services de police ont poursuivi leurs efforts en réalisant des autodiagnostics qui devraient permettre de dégager des pistes d’amélioration interne et nourrir la réflexion pour les années à venir.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2020 -->
 
 <!-- tableau id=p178-t152 pages=178 -->
 - **Titre** : P216 CONDUITE ET PILOTAGE DES POLITIQUES DE L'INTÉRIEUR
@@ -5790,7 +5617,6 @@ Fort de ces dispositifs et à l’issu d’une année de mobilisation, le minist
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2020 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes 179 DPT -->
 
 Il convient de noter un montant en exécution 2018 (au 31 décembre) supérieur au montant inscrit en LFI 2018.
 
@@ -5819,7 +5645,6 @@ Parmi les priorités de l’axe 2, il est nécessaire de pérenniser et de déve
 Ces priorités font partie des premières orientations issues des travaux interministériels confiés au SG-CIPDR le 12 juillet 2018 par le Premier ministre pour définir une nouvelle stratégie nationale de prévention de la délinquance, la précédente couvrant la période 2013-2017 étant arrivée à échéance. Ces travaux ont été menés au cours du second semestre 2018 au sein de quatre groupes de travail thématiques, dont un groupe relatif à la prise en charge sociale des personnes les plus vulnérables. La concertation approfondie avec les élus locaux en juin 2019 en confirme l’importance. Sa prolongation par une phase d’expérimentation, décidée en réunion interministérielle du 3 juillet 2019, sur un nombre limité d’actions préfiguratrices permet de mieux adapter sa réalisation.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2020 -->
 
 ## P203 INFRASTRUCTURES ET SERVICES DE TRANSPORTS
 
@@ -5848,7 +5673,6 @@ L’évolution des technologies, la numérisation, les réflexions sur les trans
 Dans les organes dirigeants des grands ports maritimes, la part des femmes augmente. Au-delà des figures emblématiques (par exemple la directrice sortante du port de Marseille ou la préfiguratrice d'HAROPA - LeHAvreROuenPAris), les conseils de surveillance sont de plus en plus féminisés et la prochaine génération devra être parfaitement paritaire. Le conseil de la Rochelle est d’ailleurs déjà paritaire. Pour parvenir à cette parité il faut que tous les collèges des conseils de surveillance proposent des administratrices, que ce soit les collectivités, l’État ou le secteur économique. On note ici l’importance d’un réseau féminin pour se faire connaître, identifier des potentiels, les accompagner vers ces fonctions d'administration comme le font les réseaux homologues pour la féminisation des conseils d'administration des grands groupes privés, partager les informations et les bonnes pratiques, et s’accompagner mutuellement.
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2020 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes 181 DPT -->
 
 En parallèle, le ministère soutient financièrement l'association IPER (institut portuaire d'enseignement et de recherche) qui organise chaque année pour l’organisation maritime internationale un séminaire de formation, "la gestion portuaire au féminin", à destination de 20 femmes cadres dans des ports du monde entier.   En 2019, il est prévu de doubler les crédits affectés à l’IPER avec une subvention prévisionnelle de 40 k€.
 
@@ -5871,7 +5695,6 @@ Sur la période 2017-2021, le ministère chargé des transports participe à l�
 La RATP est très sensible à l’égalité entre les femmes et les hommes au sein de l'entreprise. Elle affirme sa volonté d’impulser une dynamique de solidarité, d'ouverture, de recherche et de promotion de l'égalité des chances et des droits. En 2018, la RATP a négocié son 5ème accord sur l’égalité professionnelle et salariale entre les femmes et les hommes. L’accord a été signé à l’unanimité le 20 mars 2019, entre la direction et les trois organisations syndicales représentatives.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2020 -->
 
 Les exemples suivants illustrent la politique ambitieuse de la RATP en la matière :
 
@@ -5908,7 +5731,6 @@ La RATP participe depuis 2012 à l'étude "Wise" menée par l'Union internationa
 SNCF considère la diversité comme un pilier de sa politique RH. Elle mène ainsi une politique volontariste, notamment dans la promotion de l’égalité femmes/hommes au sein de l’entreprise ; 20,4 % de l’effectif de l’entreprise sont des femmes en 2018 (la moyenne européenne est de 19,7 %) dont 61,7 % (soit 5 338 femmes) exercent des métiers administratifs, 48,3 % (10 808 femmes) des métiers commerciaux, 4,1 % (soit 1 077 femmes) des métiers de maintenance des voies / ingénierie et travaux, et enfin 3,4 % (soit 664 femmes) des métiers du matériel ferroviaire.
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2020 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes 183 DPT -->
 
 Le taux de femmes recrutées en 2018 est de 19 % avec 68 % de femmes sur les fonctions support et 12 % de femmes sur les fonctions techniques. L’écart global est de -1,6% sur les rémunérations moyennes par CSP et par tranches d’âge.
 
@@ -5954,7 +5776,6 @@ Le 12 mars 2019, La SNCF a organisé une journée de « sensibilisation sur les 
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2020 -->
 
 ## ÉVALUATION DES CRÉDITS CONSACRÉS À LA POLITIQUE TRANSVERSALE
 
@@ -5993,7 +5814,6 @@ Le directeur général de la mondialisation, de la culture, de l'enseignement et
 Les services de coopération et d’action culturelle à l’étranger sont chargés, sous l’autorité du chef de poste diplomatique, de la conception, de l’animation des actions de coopération dans les domaines afférents au programme 185.
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2020 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes 185 DPT -->
 
 <!-- tableau id=p185-t152 pages=185 -->
 - **Titre** : P209 SOLIDARITÉ À L'ÉGARD DES PAYS EN DÉVELOPPEMENT
@@ -6039,7 +5859,6 @@ Dans le cadre de la politique de l’égalité entre les femmes et les hommes, l
 - la loi n° 2014-773 du 7 juillet 2014 d’orientation et de programmation relative à la politique de développement et de solidarité internationale qui a élevé au rang de priorité transversale « la promotion de l’autonomisation des femmes et l’intégration systématique des problématiques de genre dans les actions menées par les acteurs de l’aide et les pays partenaires » ;
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2020 -->
 
 - la stratégie internationale pour l’égalité entre les femmes et les hommes du MEAE (2018-2022), validée par le CICID du 8 février 2018, s’inscrit dans une approche élargie et intégrée à l’ensemble de l’action extérieure française mais permet également une plus grande prise en compte du genre dans les politiques d’aide au développement.
 
@@ -6082,7 +5901,6 @@ En somme, les enjeux du programme 209 relatifs à l’égalité entre les femmes
 - soutien des actions des défenseures des droits ;
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2020 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes 187 DPT -->
 
 - lutte contre les violences de genre en milieu scolaire notamment en Afrique de l’Ouest ;
 
@@ -6127,7 +5945,6 @@ La part des projets consacrés prioritairement à la réduction des inégalités
 En 2018, 9 subventions accordées concernaient des projets ayant le genre comme objectif principal (marqueur 2 de l’OCDE), pour un montant d’engagements de presque 7M€, représentant 10% des octrois en 2018 sur le dispositif I-OSC. Ces projets contribuent à lutter contre les violences faites aux femmes et faciliter leur accès à la justice (Batik International, Samu social International, FIDH), accroitre leurs revenus et leurs opportunités économiques, améliorer leurs conditions de travail (CARE France, Plan International, Icosi, Oxfam) et défendre leurs droits à la santé sexuelle et reproductive (Equilibres et Populations, Djantoli).
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2020 -->
 
 Les perspectives en 2019 :
 
@@ -6176,7 +5993,6 @@ Les projets réalisés dans le cadre de l’Initiative Muskoka (considéré en t
 Le CICID de février 2018 a décidé de poursuivre le financement du Fonds Français Muskoka (FFM) à hauteur de 10 M€ malgré la fin de la période d’engagement initiale du G8 de Muskoka (2011-2015).
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2020 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes 189 DPT -->
 
 À la suite de cette décision, 10 M€ ont été alloués en 2019 aux 4 agences du Fonds Français Muskoka (AE = CP) répartis tels que : 3,5 M€ pour l’UNICEF, 3 M€ pour l’OMS, 3 M€ pour le FNUAP et 0,5 M€ pour l’ONU Femmes).
 
@@ -6219,7 +6035,6 @@ Afin de maximiser les efforts qui sont les plus nécessaires et qui auront le pl
 En PLF 2020, il est prévu de financer cette initiative à hauteur de 2 M€ en AE=CP.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2020 -->
 
 L’Initiative « ONU Femmes, Pekin+25 », est une entité des Nations Unies consacrée à l’égalité des sexes et à l’autonomisation des femmes. Porte-drapeau mondial des femmes et des filles, ONU Femmes a été créée pour accélérer les progrès dans la réponse apportée à leurs besoins partout dans le monde.
 
@@ -6244,7 +6059,6 @@ En LFI 2019, le total des contributions multilatérales visant la promotion de l
 En PLF 2020, à la suite des engagements de la présidence du G7 concernant l’égalité entre les femmes et les hommes, la somme des engagements multilatéraux ont été valorisés à 36,3 M€ (+15,4 M€ par rapport à 2019).  Cette croissance fulgurante de ces contributions traduit la volonté de la présidence française de se positionner en tant que leader mondial en matière de mise en place de dispositif favorisant l’égalité des genres.
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2020 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes 191 DPT -->
 
 ## SERVICES ET OPÉRATEURS PARTICIPANT À LA MISE EN ŒUVRE DU PROGRAMME
 
@@ -6287,7 +6101,6 @@ Le programme 110 « aide économique et financière au développement », mis
 La lutte contre les inégalités entre les femmes et les hommes est l’une des cinq priorités du cicid de 2018 (paragraphes 1 et 6 du relevé de décisions). il a en particulier été décidé que 50 % des volumes annuels d’engagements de l’agence française de développement (AFD) auront un objectif genre principal ou significatif.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2020 -->
 
 Le programme 110, dont les crédits s’élèvent dans le projet de loi de finances pour 2020 à 4,5 Md€ en AE et 1,1 Md€ en CP, comporte 3 actions :
 
@@ -6314,7 +6127,6 @@ Ces données sont à prendre avec précaution, étant tributaires de la déclara
 Note méthodologique  : S’agissant de la contribution en don et des bonifications pour le prêt de la France à l’AID, ainsi que pour le don au Fonds asiatique de développement, le calcul de sa part affectée au genre a été effectué à partir du pourcentage de l’aide publique au développement nette déclarée en 2017 ayant pour objectif principal, ou significatif, le genre dans les données déclarées à l’OCDE par l’AID et la BAsD respectivement. De même, la part des bonifications des prêts de l’AFD aux États étrangers concernant le genre a été calculée sur la base de la proportion des prêts bonifiés de l’AFD en 2017 ayant un marqueur genre principal ou significatif. Pour le FAD, a été utilisée la part des projets de la Banque africaine de développement obtenant des « résultats satisfaisants » en termes d’égalité de genre (indicateur de la stratégie genre de la BAfD).
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2020 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes 193 DPT -->
 
 <!-- tableau id=p193-t164 pages=193 -->
 - **Titre** : P217 CONDUITE ET PILOTAGE DES POLITIQUES DE L'ÉCOLOGIE, DU DÉVELOPPEMENT ET DE LA MOBILITÉ DURABLES
@@ -6351,7 +6163,6 @@ Outre les emplois et crédits de personnel correspondant aux personnels affecté
 Il œuvre en faveur de la transition écologique, c’est-à-dire l’adaptation d’un nouveau modèle économique et social, un modèle qui renouvelle nos façons de consommer, de produire, de travailler et de vivre ensemble.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2020 -->
 
 ## CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
 
@@ -6382,7 +6193,6 @@ Ces deux campagnes de recueils de témoignages oraux permettent de contribuer au
 Un article est prévu pour être publié dans la revue Pour mémoire N° 21, qui doit paraître à la fin de l’année 2019, sur la présentation de ces deux campagnes d’entretiens, accompagnée d’une part d’un tableau des dates sur les premières femmes à occuper des postes de direction, et rappelant d’autre part les questions évoquées par les participantes au débat lors de la conférence.
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2020 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes 195 DPT -->
 
 ## Niveau international
 
@@ -6409,14 +6219,12 @@ La DAEI a également organisé, à l'attention de ses agents et de ceux du minis
 [^1]: [1] L’émergence et le développement du métier de sténodactylographe, exclusivement exercé par des femmes, au ministère des travaux publics au début du 20ᵉ siècle a aussi fait l’objet d’une étude par Denis Glasson qui a publié l’ouvrage Les dames des ponts et chaussées, ed
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2020 -->
 
 ## ANNEXES
 
 ## POLITIQUE DE L'ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2020 Politique de l'égalité entre les femmes et les hommes ANNEXES 197 DPT -->
 
 ## ÉGALITÉ PROFESSIONNELLE ENTRE LES FEMMES ET LES HOMMES DANS LA FONCTION PUBLIQUE
 
@@ -6445,7 +6253,6 @@ L’axe 1 est issu de la volonté du Gouvernement et des signataires de l’acco
 L’axe 2 témoigne du renforcement des actions prévues et déjà mises en œuvre dans le cadre du protocole d’accord du 8 mars 2013 relatives à l’égalité professionnelle dans les parcours professionnels, afin de développer la mixité des métiers et de favoriser l’égal accès à tous les emplois, y compris aux emplois d’encadrement et d’étendre le dispositif des nominations équilibrées. L’égal accès concerne toutes les étapes du parcours professionnel (préparation aux concours, recrutements, formations, promotions et mutations), quel que soit le versant de la fonction publique et quel que soit le statut des agents.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Politique de l'égalité entre les femmes et les hommes DPT ANNEXES PLF 2020 -->
 
 L’axe 3 vise à développer de nouvelles action en faveur de l’égalité salariale par le biais du déploiement d’une méthodologie commune aux trois versants de la fonction publique d’identification des écarts de rémunération et l’intégration dans les plans d’action « égalité professionnelle » de mesures de résorption des écarts de rémunération lorsque ceux-ci sont constatés. Les employeurs publics devront également garantir le respect de l’égalité entre les femmes et les hommes dans les procédures d’avancement, renforcer la transparence des éléments de rémunération et neutraliser l’impact des congés familiaux sur la rémunération et les déroulements de carrière.
 
@@ -6470,7 +6277,6 @@ En outre, la loi de transformation de la fonction publique adoptée par le Parle
 Le rapport annuel sur l’égalité, issu du décret n°2013-1313 du 27 décembre 2013, fut un des éléments permettant de suivre l’impact de la mise en œuvre de l’accord du 8 mars 2013 et il en sera de même pour le suivi de l’accord du 30 novembre 2018. Il contient une sélection de données statistiques concernant l’égalité femmes-hommes et une présentation des mesures mises en œuvre pour assurer l’égalité professionnelle entre les femmes et les hommes. Sur la base d’indicateurs communs aux trois versants de la fonction publique, il présente la situation respective des femmes et des hommes en matière de recrutement, de formation et de promotion professionnelles, de conditions de travail, de rémunération, de pensions et d’articulation entre l’activité professionnelle et la vie personnelle.
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2020 Politique de l'égalité entre les femmes et les hommes ANNEXES 199 DPT -->
 
 Ainsi, la politique de l’égalité entre les femmes et les hommes dans la fonction publique s’articule avec la stratégie quinquennale portée par le Secrétariat d’État en charge de l’égalité entre les femmes et les hommes, la DGAFP, qui pilote des politiques RH relatives à l’égalité dans la fonction publique, travaillant en étroite collaboration avec le Service des droits des femmes et de l’égalité femmes hommes de la Direction générale de la cohésion sociale (DGCS). D’autre part, la DGAFP veille à ce que la dimension de l’égalité professionnelle soit prise en compte dans les différents chantiers en cours dans l’agenda social de la fonction publique, dans un esprit de démarche intégrée.
 
@@ -6491,7 +6297,6 @@ Un des outils de renforcement de l’égalité professionnelle au sein de l’en
 Le flux des nominations aux emplois à la décision du Gouvernement (secrétaire général de ministère, directeur général et directeur d’administration centrale) et aux emplois interministériels de direction (sous-directeur, chef de service, directeur de projet et expert de haut niveau) est suivi mensuellement par le Secrétariat général du Gouvernement et par la DGAFP. Depuis 2016, un suivi statistique est également réalisé sur le nombre de postes occupés par des femmes et les hommes en « stock », afin d’analyser la féminisation de l’encadrement supérieur et dirigeant de la fonction publique. En outre, un bilan annuel présentant les résultats obtenus depuis la mise en place de ce dispositif est établi chaque année par la DGAFP et publié dans le Rapport annuel sur l’égalité entre les femmes et les hommes dans la fonction publique.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Politique de l'égalité entre les femmes et les hommes DPT ANNEXES PLF 2020 -->
 
 En 2017, 5933 agents, dont 30 % de femmes, occupaient un des emplois de l’encadrement supérieur et dirigeant des trois versants de la fonction publique entrant dans le périmètre du dispositif des nominations équilibrées : 3 618 d’entre eux étaient affectés au sein de la fonction publique de l’État, 1 660 dans la fonction publique territoriale et 655 dans la fonction publique hospitalière. Au 31 décembre 2017, la part des femmes dans l’encadrement supérieur et dirigeant des trois versants de la fonction publique était de 28% pour la fonction publique de l’État, 30% pour la fonction publique territoriale et 41% pour la fonction publique hospitalière.
 
@@ -6514,7 +6319,6 @@ Dans la période récente, le principe d’une représentation équilibrée des 
 Conformément à un engagement du protocole d’accord du 8 mars 2013 précité, les modalités d’application de cette obligation ont été précisées par le décret n° 2013-908 du 10 octobre 2013 relatif aux modalités de désignation des membres des jurys et des comités de sélection pour le recrutement et la promotion des fonctionnaires relevant de la fonction publique de l’État, de la fonction publique territoriale et de la fonction publique hospitalière. Ainsi, pour assurer la mise en œuvre effective de cette règle, les membres du jury ou du comité de sélection peuvent appartenir à une administration autre que celle qui organise le concours, l’examen ou la sélection professionnelle. A titre exceptionnel, les statuts particuliers peuvent déroger à cette proportion minimale compte tenu des contraintes de recrutement et des besoins propres des corps ou cadres d’emplois. Pour la fonction publique de l’État, de telles proportions dérogatoires ne sont autorisées de manière temporaire que pour la composition des comités de sélection institués pour le recrutement des professeurs des universités, pour certaines disciplines seulement et sans être inférieures à 20 %. Pour la fonction publique territoriale, une proportion dérogatoire fixée à 30 % a été autorisée, de manière temporaire, pour plusieurs cadres d’emplois (ATSEM, sages-femmes, auxiliaires de puériculture, puéricultrices, sapeurs-pompiers).
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2020 Politique de l'égalité entre les femmes et les hommes ANNEXES 201 DPT -->
 
 Les objectifs poursuivis par cette obligation ont été prolongés par l’instauration du principe d’alternance de la présidence des jurys entre les membres de chaque sexe, par l’article 166 de la loi n°  2017-86 du 27 janvier 2017 relative à l’égalité et à la citoyenneté, qui prévoit que la présidence des jurys est confiée de manière alternée à un membre de chaque sexe. Ce principe, également envisagé par le protocole d’accord du 8 mars 2013, s’étend aux jurys des concours dans les trois versants de la fonction publique et, dans le versant territorial, également aux jurys des examens et concours professionnels de promotion.
 
@@ -6529,7 +6333,6 @@ Depuis la fin de l’année 2017, le recours à la visioconférence pour les ép
 En pratique, s’agissant des concours d’accès aux Instituts régionaux d’administration (IRA) organisés par le ministère en charge de la fonction publique (DGAFP), la professionnalisation des modes de recrutement a permis une féminisation de recrutement jusqu’alors généralement paritaire. Cette progression est particulièrement notable s’agissant du concours interne où le taux de féminisation est généralement proche ou supérieur à 70  %, malgré quelques sessions plus proches de 60 %. Pour le concours externe, ce taux est revenu proche de 60 %, comme cela était le cas entre 2011 et 2014, après avoir connu une légère baisse à 55 % les trois années précédentes. S’agissant du troisième concours, il s’établit depuis longtemps autour de 60 %, sachant que le doublement du nombre de postes offerts depuis 2016 n’a pas modifié cette tendance, et dépasse 70 % en 2018. En revanche, la hausse des postes au troisième concours profite généralement plus aux hommes qu’aux femmes dont le taux de réussite à l’oral est inférieur, mais une inversion de tendance se constate en 2018. Par comparaison, au concours interne, femmes et hommes ont des taux de réussite en moyenne équivalents à l’oral, alors qu’au concours externe les femmes réussissent mieux l’oral que les hommes de façon continue depuis 2010.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Politique de l'égalité entre les femmes et les hommes DPT ANNEXES PLF 2020 -->
 
 Le taux de féminisation du recrutement dans les IRA, toutes voies confondues, était de 61 % au titre de la session 2018 (épreuves écrites et orales respectivement en février et mai 2019), dont 59 % d’admises pour le concours externe, sachant que les femmes sont majoritaires dans les classes préparatoires intégrées de ces instituts, où elles représentaient 58 % des élèves. Par ailleurs, dans le cadre des dispositions du statut général visant à concourir à une représentation équilibrée des femmes et des hommes dans les jurys et comités de sélection, la DGAFP attache une importance toute particulière à la composition des jurys des IRA. Lors de la dernière session 2018 des concours (épreuves écrites et orales respectivement en février et mai 2019), celles-ci représentaient 49  % des membres de jury nommés par le ministre en charge de la fonction publique pour les épreuves orales de cette même session, soit une proportion très supérieure à la proportion minimale de 40 % prévue à l’article 55 de la loi du 12 mars 2012.
 
@@ -6615,7 +6418,6 @@ NB : l’année du concours est toujours N-1 par rapport à l’année de promo
 Dans la continuité des accords du 25 janvier 2006, l’action sociale contribue à favoriser l’articulation entre vie professionnelle et vie personnelle. Les prestations sont principalement axées sur la garde d’enfants avec les prestations CESU – garde d’enfant 0/6 ans et les réservations interministérielles de places en crèches.
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2020 Politique de l'égalité entre les femmes et les hommes ANNEXES 203 DPT -->
 
 <!-- tableau id=p203-t114 pages=203 -->
 | Action sociale interministérielle | Exécution 2018 | Prévisions 2019 (CRG1) | PLF 2020 |
@@ -6643,7 +6445,6 @@ Enfin, en 2013, un nouveau dispositif d’aide au logement temporaire d’urgenc
 [^5]: 5 Articles 16 ter et 16quater de la loi n° 83-634 du 13 juillet 1983 portant droits et obligations des fonctionnaires.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Politique de l'égalité entre les femmes et les hommes DPT ANNEXES PLF 2020 -->
 
 ## LE BUDGET INTÉGRANT L'ÉGALITÉ (BIE)
 
@@ -6662,7 +6463,6 @@ Le Budget Intégrant l’Égalité (BIE) s’apparente à une étude d’impact 
 - le BIE conduit à se demander si la collecte (impôts, taxes, redevance…) et la distribution des crédits publics (intervention, investissement, fonctionnement...) renforcent, ou diminuent, les inégalités entre les sexes. Au regard des résultats, il s’agira de proposer des ajustements et des modifications budgétaires pour garantir l’égalité réelle.
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2020 Politique de l'égalité entre les femmes et les hommes ANNEXES 205 DPT -->
 
 - le BIE ne consiste donc pas en des budgets qui seraient séparés pour les femmes et les hommes, mais consiste à se demander si les politiques budgétaires renforcent ou diminuent les inégalités entre les femmes et les hommes.
 
@@ -6703,7 +6503,6 @@ Cela implique de :
 Plusieurs réunions du groupe de travail se sont tenues depuis le printemps 2018 et les travaux se sont poursuivies tout au long de 2019 avec une perspective de présentation lors du PLF 2020.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Politique de l'égalité entre les femmes et les hommes DPT ANNEXES PLF 2020 -->
 
 L’expérimentation vise à faire la preuve de la faisabilité de l’exercice en précisant les obstacles rencontrés, les prérequis indispensables, les outils à adapter, les solutions proposées, soit une méthodologie duplicable à d’autres programmes.
 
@@ -6748,7 +6547,6 @@ Des enjeux communs :
 <!-- /tableau -->
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2020 Politique de l'égalité entre les femmes et les hommes ANNEXES 207 DPT -->
 
 <!-- tableau id=p207-t118 pages=207 -->
 | Moyen pour y parvenir | Des principes généraux mais aucune méthodologie à ce jour. | Une méthodologie « light » fixée par la loi et reprise dans le circulaire DB. |
@@ -6791,6 +6589,5 @@ https://www.oecd.org/gov/budgeting/Gender-Budgeting-in-Canada-Highlights-FR.pdf
 [^9]: [9] OCDE - L’égalité des sexes au canada
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Politique de l'égalité entre les femmes et les hommes DPT ANNEXES PLF 2020 -->
 
 ## SCHÉMA DU PAYSAGE INSTITUTIONNEL NATIONAL DES DROITS DES FEMMES ET DE L'ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES

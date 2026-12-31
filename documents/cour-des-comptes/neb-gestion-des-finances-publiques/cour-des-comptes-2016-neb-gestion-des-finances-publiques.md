@@ -36,7 +36,6 @@ errata:
 # 2016
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Gestion des finances publiques et des ressources humaines
 
@@ -49,7 +48,6 @@ errata:
 ###### 3,5% du budget général hors R&D
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ###### Nombre de dépenses fiscales : 2
 
@@ -60,7 +58,6 @@ errata:
 - Instituts régionaux d’administration
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 5 -->
 
 ## Synthèse
 
@@ -81,7 +78,6 @@ La norme de dépenses attribuée à la mission GFPRH est fixée à 8,32 Md€.
 .
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Les deux principales dépenses nouvelles pérennes autorisées par la LFI pour 2016 sont :
 
@@ -98,7 +94,6 @@ L’exécution en 2016 est inférieure de 263,4 M€ en CP par rapport à l’ex
 Les crédits de HT2 concentrent la quasi-totalité de l’écart entre la LFI et l’exécution en 2016. Corrigé des reports en 2016 et de ceux obtenus en 2017, cet écart est de 34,8 M€ en AE et de 47,3 M€ en CP (hors programme 309 non reporté en 2017). Les crédits disponibles en titre 2 ont été presque intégralement consommés.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 7 -->
 
 Aucun crédit n’a été dispensé de gel ni n’a donné lieu à un dégel dès le début de la gestion (dégels dits « initiaux »).
 
@@ -123,7 +118,6 @@ Des dépenses de fonctionnement, d’intervention et d’investissement fortemen
 Pour le programme 218, les crédits programmés en début de gestion 2016 sur l’action sociale et l’exécution sont marqués par une réduction de la contribution versée en 2016, compensée par la mobilisation des réserves de trésorerie des associations qui assurent l'attribution d’une partie des crédits d'action sociale : l’exécution 2016 s’est finalement établie à 128,7 M€, contre 153,1 M€ en 2015.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Les dépenses d’intervention de la mission GFPRH (204,7 M€ en AE et à 204,6 M€ en CP), portées à hauteur de 89,6 % par le programme 302, poursuivent leur diminution depuis plusieurs années. Depuis 2014 le versement à la Caisse des dépôts et consignations de la contribution au régime d’allocation viagère des débitants de tabacs due au titre du dernier trimestre de l’année est reporté sur l’exercice suivant : il en a encore été de même en 2016.
 
@@ -140,7 +134,6 @@ Ce programme concentre le financement des cinq instituts régionaux d’administ
 À défaut d’un financement complémentaire suffisant sous forme de rétablissement de crédits, une partie des attachés restent recrutés directement par les ministères ayant un fort besoins d’attachés. Ce recrutement direct empêche une harmonisation interministérielle du niveau de formation initiale des attachés et une présentation transparente de son coût global.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 9 -->
 
 #### Appréciation d’ensemble
 
@@ -165,7 +158,6 @@ Les charges à payer automatiques et les restes à payer au 31 décembre 2016 so
 Au titre de son contrôle sur l’exécution budgétaire 2015, la Cour avait renouvelé deux recommandations de 2014 et formulé trois recommandations nouvelles.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Recommandation n° 1 : Documenter les réductions de schémas d’emplois annoncés dans les PAP sur la base d’une analyse des effets attendus des réformes structurelles mises en œuvre ou à réaliser (modification des structures et fusion de services, modification du périmètre des missions, dématérialisation, réforme territoriale) pour chaque programme (recommandation de 2014 et 2015 reconduite et reformulée).
 
@@ -184,7 +176,6 @@ Cette recommandation n’a pas été mise en œuvre. Elle est donc reconduite.
 Recommandation n° 4 : Abaisser les plafonds d’autorisation d’emplois des programmes de la mission GFPRH pour les rendre cohérents avec les crédits ouverts au titre des dépenses de personnel (recommandation nouvelle en 2015).
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 11 -->
 
 Cette recommandation a été partiellement mise en œuvre. Elle est donc reformulée pour inviter la mission à poursuivre.
 
@@ -209,7 +200,6 @@ Recommandation n° 4 : Poursuivre la mise en cohérence des plafonds d’autoris
 Recommandation n° 5 : Rattacher la dépense fiscale DF160302 au programme 204 – Prévention, sécurité sanitaire et offre de soins (recommandation 2014 et 2015 reconduite).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ## Sommaire
 
@@ -232,7 +222,6 @@ Introduction ...................................................................
 ###### 4.1 Le suivi des recommandations formulées au titre de 2015... 39 4.2 Récapitulatif des recommandations formulées au titre de la gestion 2016 ......................................................................... 40
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 13 -->
 
 ## Introduction
 
@@ -253,7 +242,6 @@ Elle se compose de cinq programmes qui peuvent être classés en deux grandes ca
 [^1]: 1 Le programme 218 supporte les crédits des directions et services suivants : cabinets ministériels, secrétariat général, directions en charge de missions transversales (direction du budget, direction générale de l’administration et de la fonction publique, agence pour l'informatique financière de l'État, centre interministériel de services informatiques relatifs aux ressources humaines, service des achats de l’État), l’inspection générale des finances (IGF), le contrôle général économique et financier (CGEFI) et plusieurs autres directions et entités : direction des affaires juridiques (DAJ), service commun des laboratoires (SCL), autorité de régulation des jeux en ligne (ARJEL), haut fonctionnaire de défense et de sécurité (HFDS), agence du patrimoine
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 de la DGAFP, porte les crédits alloués à la formation des fonctionnaires de l’État, à l’action sociale interministérielle et à titre expérimental depuis 2016 à l’apprentissage dans la fonction publique de l’État (action nouvelle dotée de 30 M€ en titre 2).
 
@@ -277,7 +265,6 @@ Le montant des crédits ouverts en loi de finances initiale est très variable s
 immatériel de l’État (APIE), TRACFIN, médiateur des ministères économiques et financiers.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 15 -->
 
 # 1 L’EXÉCUTION DE LA DEPENSE
 
@@ -292,7 +279,6 @@ Plusieurs mesures nouvelles ou de périmètre ont influé sur l’allocation des
 Une autre mesure de périmètre a été introduite par amendement lors de l’adoption de la LFI pour 2016 : le financement du RAVGDT par le budget de l’État, a été en partie remplacé par un prélèvement de 0,25 % sur le produit du droit de consommation sur les tabacs, directement versé par l’ACOSS, ce qui représente une mesure de périmètre supplémentaire de 26 M€ non prévue par le PLF.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ###### Schéma n° 1 : Les nouveaux circuits de financement du RAVGDT
 
@@ -315,7 +301,6 @@ En dépit de ces mesures, les crédits ouverts en LFI pour 2016 sont en réducti
 La gestion des crédits en cours d’exercice se caractérise par de fortes réductions en décrets d’avance, représentant 6,2 % des crédits HT2 ouverts en LFI. Le programme 148 a également fait l’objet d’une réduction de crédits à hauteur de 7,08 M€ en titre 2, par réduction des crédits ouverts au titre du financement de l’apprentissage.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 17 -->
 
 <!-- tableau id=p017-t244 pages=17 -->
 - **Titre** : Tableau n° 2 :  Des crédits initiaux aux crédits consommés
@@ -348,7 +333,6 @@ Au surplus, pour la première fois depuis plusieurs années, aucun programme de 
 Cette situation s’explique en partie par le rebasage en LFI des crédits alloués au programme 302, à la faveur de la création de 535 emplois autorisée en 2016 au titre du plan de lutte contre le terrorisme. Ce rebasage a contribué à résoudre les difficultés rencontrées de manière récurrente sur ce programme au cours des exercices précédents pour le respect de son enveloppe des crédits de personnel.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ##### 1.2.1 Fongibilité et auto-assurance
 
@@ -387,7 +371,6 @@ La mission GFPRH n’est concernée par aucun décret de virement en 2016.
 L’exécution budgétaire de la mission est notamment caractérisée depuis 2015 par une augmentation des reports en AE (hors fonds de concours et attributions de produits), touchant particulièrement les programmes 156, 218 et 302.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 19 -->
 
 ###### Graphique n° 1 : Mission GFPRH – Reports hors fonds de concours et attributions de crédits
 
@@ -410,7 +393,6 @@ D’autres circonstances plus ponctuelles peuvent également expliquer l’augme
 134 M€ en AE et 149,2 M€ en CP ont été annulés par décrets d’avance, dont 7,08 M€ en titre 2, en raison de la sous-exécution de l’action n° 3 du programme 148 relative au financement de l’apprentissage dans la fonction publique.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 1,5 M€ supplémentaires de crédits du titre 2 (programme 218) ont été annulés par la loi de finances rectificative de fin d’année.
 
@@ -440,7 +422,6 @@ En application de la loi de programmation des finances publiques pour les année
 Le projet de loi de finances a pris en compte une mesure de périmètre de 29 M€ pour les dépenses de la mission, sur la base de la modification du circuit comptable et budgétaire de versement de la contribution des débitants de tabacs au RAVGDT. Même en ajoutant la diminution par amendement de la part de financement de l’État, qui a porté la mesure de périmètre à 55 M€, la norme de dépenses de la loi de programmation des finances publiques est respectée par la mission.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 21 -->
 
 ##### 1.3.2 Les écarts entre les crédits initiaux et les crédits consommés
 
@@ -455,7 +436,6 @@ S’agissant des crédits de HT2, l’écart entre la LFI et l’exécution, cor
 [^2]: 2 Évaluation hors programme 309, non reconduit en 2017, dont les reports sur le CAS immobilier ne sont pas connus.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 <!-- tableau id=p022-t194 pages=22 -->
 - **Titre** : Tableau n° 5 :  Exécution HT2 en 2016 hors programme 309
@@ -486,7 +466,6 @@ Le mission GFPRH a également bénéficié de plusieurs mesures non reconductibl
 Les charges à payer automatiques et les restes à payer au 31 décembre 2016 sont en augmentation par rapport à l’exercice précédent. Au vu des explications données, cette évolution ne traduit cependant pas de risque de soutenabilité pour la mission.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 23 -->
 
 ##### 1.4.1 Charges à payer
 
@@ -529,12 +508,10 @@ L’état des engagements non couverts par des paiements en fin d’exercice a a
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Ces augmentations sont expliquées par diverses circonstances propres aux engagements intervenus en 2016 : mobilisation d’AE élevées pour des programmes importants, renouvellement de baux pluriannuels, conclusions de marchés assortis de durées contractuelles plus élevées que précédemment, engagements au titre de la lutte contre le terrorisme ou le projet « Passenger Name Record ».
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 25 -->
 
 # 2 LES GRANDES COMPOSANTES DE LA DEPENSE
 
@@ -566,7 +543,6 @@ Cette baisse des dépenses du titre 2 est intervenue dans un contexte particulie
 [^3]: 3 Crédits ouverts au programme 148 au titre du financement de l’apprentissage non inclus (dépenses de transfert)
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Dans ce contexte, seul le programme 302 a vu ses dépenses de personnel augmenter de 1,1 % en 2016.
 
@@ -599,7 +575,6 @@ La baisse des crédits de titre 2 consommés prend également en compte l’augm
 L’exécution du schéma d’emplois en 2016 fait ressortir un écart par rapport à la LFI pour 2016 de 65 emplois qui s’explique par la décision prise en cours d’exercice d’une moindre réduction des emplois à la DGFiP de 80 ETP pour les raisons mentionnées ci-dessus. En tenant compte de cette modification, le schéma d’emploi a été respecté à l’unité près pour le programme 156 (-2 050 ETP au lieu de -2 130 en LFI) et le programme 302 (+285 ETP). Les diminutions d’emplois du programme 218 sont supérieures à la prévision en LFI (-123 ETP au lieu de -108), principalement du fait de la suppression de deux cabinets ministériels en 2016.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 27 -->
 
 <!-- tableau id=p027-t296 pages=27 -->
 - **Titre** : Tableau n° 10 :  Mission GFPRH, schéma d’emplois 2016
@@ -623,7 +598,6 @@ Le programme 148 a été doté en LFI d’une enveloppe de 30 M€ afin de finan
 Les frais de rémunération correspondant aux huit derniers mois de l’année 2016 n’ont pas fait l’objet d’un décret de transfert, et ont été pris en charge sur leurs crédits par les ministères en arbitrage de fin de gestion. Les 7 M€ restants sur le programme 148 pour l’apprentissage ont donc été annulés. Le coût estimé de l’apprentissage pour l’ensemble de l’année 2016 s’établit, tous ministères et opérateurs confondus à 87,5 M€, soit 43,7 M€ qui devrait rester à la charge du programme 148 mais qui n’ont été couverts qu’à hauteur de 23 M€.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ### 2.2 Les dépenses de fonctionnement de l’État
 
@@ -638,7 +612,6 @@ Une action de contrôle interne budgétaire est inscrite pour améliorer cette r
 L’action n° 1 du programme 148 (formation des fonctionnaires et opérateurs) porte les crédits dédiés aux subventions pour charges de service public (SCSP) allouées aux IRA. Les crédits ont été fixés sur la base de 620 élèves-attachés, pour un besoin de recrutement exprimé par les différents ministères, aux alentours de 850 postes. À défaut d’un financement complémentaire suffisant sous forme de rétablissement de crédits, une partie des attachés restent donc recrutés directement par les ministères de l’éducation nationale (200 ETP en 2016) et de l’intérieur (40 ETP). Ce recrutement direct qui permet une entrée en fonction immédiate après le concours d’entrée empêche une harmonisation interministérielle du niveau de formation initiale des attachés et une présentation transparente de son coût global.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 29 -->
 
 Un abondement de crédits de 1,7 M€ figure dans la LFI pour 2017 afin de rapprocher le montant des crédits alloués du plafond d’élèves et donc de la réalité du besoin de recrutement d’attachés d’administration des employeurs par le biais du dispositif interministériel et mutualisé de recrutement et de formation des IRA.
 
@@ -675,7 +648,6 @@ Pr. 156 Pr. 218 Pr.302 Pr. 309 Pr.148
 Source : Ministère des finances
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Les dépenses d’intervention du programme 302 concernent principalement les secours financiers aux ayants-droits des fonctionnaires décédés dont les moyens d’existence sont insuffisants et les aides aux débitants de tabacs. Depuis le 1er janvier 2016, le dispositif de financement du RAVGDT a été modifié dans les conditions indiquées supra, ce qui a entraîné une diminution de la part versée sur le programme 302 d’environ 55 M€ par an.
 
@@ -703,7 +675,6 @@ La recommandation n°3 est donc maintenue.
 Le programme 309 a de nouveau connu en 2016, comme les années précédentes, une diminution de ses crédits inscrits en LFI : -5 % en AE et CP entre 2015 et 2014, -11 % et -10 % entre 2015 et 2016.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 31 -->
 
 L’objectif initial du programme en 2009, tel que présenté dans les PAP/RAP, était de compléter les moyens engagés par les ministères pour les inciter à réaliser d’une part l’entretien lourd de l’immobilier public et d’autre part les travaux obligatoires (mise en sécurité, maintenance préventive, remise en état et en conformité, accessibilité). Il s’agissait de veiller au maintien d’un montant minimum de dépenses d’entretien préventif limitant le recours à terme à des travaux curatifs urgents et coûteux. Les crédits du programme 309 avaient ainsi été calibrés à un niveau permettant de restituer aux programmes payeurs 20 % du montant des loyers budgétaires acquittés. Du fait des baisses de crédits initiaux et en exécution, le ratio constaté en 2016 a été en fait de 13 %. Le programme n’a dès lors joué son rôle que sur le volet d’encouragement aux travaux de mise en conformité et pas sur son volet d’effet de levier en faveur de l’entretien lourd.
 
@@ -716,7 +687,6 @@ C’est pourquoi, une refonte des instruments budgétaires de la politique immob
 Deux nouveaux programmes du CAS intègrent chacun les dépenses d’entretien lourd et les opérations structurantes relevant de leurs périmètres respectifs sur le parc immobilier propriété de l’État ou qui figure à l'actif de son bilan :
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 - le programme 723 « Opérations immobilières nationales et des administrations centrales » enregistre les opérations immobilières réalisées principalement au profit des administrations centrales des ministères, ;
 
@@ -735,7 +705,6 @@ Le financement budgétaire des opérateurs est concentré sur le programme 148, 
 [^4]: 4 Référé n° 71427 du 30 décembre 2014. https://www.ccomptes.fr/Publications/Publications/Bilan-de-la-politique-immobiliere-de-l-Etat. 5 Ces opérateurs mobilisent une part significative des crédits du programme (38 % des CP consommés en 2016).
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 33 -->
 
 Programme 148 – financement des écoles de formation des
 
@@ -789,7 +758,6 @@ Source : Cour des comptes
 [^5]: 5 000 000,00 €
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ###### Graphique n° 3 : Évolution des emplois aux IRA et à l’ENA
 
@@ -802,7 +770,6 @@ Les deux dépenses fiscales rattachées à la mission représentent un enjeu bud
 L’objectif de la dépense fiscale DF160302 est d’« inciter les médecins au conventionnement avec la sécurité sociale qui déclare les recettes des contribuables ». Elle relève plutôt du programme 204 – Prévention, sécurité sanitaire et offre de soins de la mission Santé, qui comprend déjà une déduction forfaitaire au titre du groupe III déclarée par les médecins conventionnés (DF 160301), dont l’objectif est également d’« inciter au conventionnement avec la sécurité sociale qui déclare les recettes des contribuables » et qui s’adresse aux mêmes bénéficiaires.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 35 -->
 
 <!-- tableau id=p035-t256 pages=35 -->
 - **Titre** : Tableau n° 13 : Coût budgétaire estimé des dépenses fiscales rattachées à la mission
@@ -820,7 +787,6 @@ L’objectif de la dépense fiscale DF160302 est d’« inciter les médecins au
 Comme elle l’a déjà signalé au titre des exercices précédents, la Cour considère que cette dépense fiscale doit être rattachée au programme 204, afin de regrouper dans un même programme les mesures fiscales incitatives en faveur des médecins conventionnés.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 # 3 LA QUALITE DE LA GESTION
 
@@ -839,7 +805,6 @@ Cette dernière catégorie d’indicateurs est essentielle car elle est la seule
 -les contribuables, particuliers ou entreprises, (programmes 156 et 302) ; - les agents bénéficiaires d’une part des prestations sociales du programme 148 et du programme 218 et d’autre part des travaux immobiliers d’amélioration des conditions de vie au travail du programme 309. - les parlementaires et administrateurs utilisateurs des documents budgétaires et les agents utilisateurs des services du contrôle général économique et financier (CGEFI), de la direction des affaires juridiques (DAJ) et de l’agence pour l’informatique financière de l’État (AIFE) pour le programme 218.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 37 -->
 
 L’action sociale de l’État à l’égard de ses agents pour la mission GFPRH s’exerce grâce aux crédits du programme 148 qui comporte un objectif 3 intitulé « optimiser la réponse aux besoins des agents en matière d’action sociale » et du programme 218 dont l’objectif 2 s’intitule « améliorer les conditions d’emploi des personnels ».
 
@@ -852,12 +817,10 @@ Les indicateurs de qualité de service portant sur les actions d’administratio
 C’est pour cette raison que les programmes 156 et 302 sont dépourvus d’indicateurs de qualité de service fondés sur une enquête d’opinion. Les indicateurs de civisme fiscal (taux de déclaration et de recouvrement spontanés qui est l’indicateur de la mission) et de nombre de télédéclarations de la DGFIP peuvent en partie remplir indirectement ce rôle. Pour l’objectif 2 lié à la mission de comptable public de cette administration, un indicateur de qualité de service pourrait être ajouté pour la sphère État, comme pour la sphère collectivités locales. L’objectif 3 appelé justement « développer la qualité de service » ne comporte pas d’enquête d’opinion ni dans son volet qualité des comptes publics (ce qui est compréhensible) ni dans son volet « rapidité et qualité de la transmission des informations aux usagers (ce qui aurait pu être envisagé).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 La Douane n’a pas développé non plus d’indicateur de qualité de service fondé sur une enquête d’opinion alors que certaines branches de son activité auraient pu s’y prêter. Parmi ses indicateurs, celui uniformisé au niveau européen, de la part du commerce extérieur bénéficiant de la certification douanière européenne d’opérateur économique agréé et l’indicateur mesurant la satisfaction des opérateurs économiques vis-à-vis des outils de numérisation des procédures douanières non encore repris dans les PAP/RAP pourraient constituer des bases utiles pour la création d’un tel indicateur de qualité de service.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 39 -->
 
 # 4 LES RECOMMANDATIONS DE LA COUR
 
@@ -876,7 +839,6 @@ Recommandation n° 2 : Faire converger la typologie des indicateurs de fiscalit�
 Cette recommandation n’est pas contestée par l’administration dans son principe mais n’a fait l’objet de travaux de convergence que pour les indicateurs de taux d’intervention et de civisme fiscal. Dès lors qu’ils convergent, ces indicateurs devraient être présentés dans les PAP/RAP, à la fois séparés dans leur programme respectif mais également consolidés au début des documents budgétaires. Cette consolidation n’est pas encore réalisée, pas davantage que la convergence des autres indicateurs pourtant proches (droits redressés, lutte contre la fraude fiscale internationale) La recommandation est donc reconduite.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Recommandation n° 3 : Résorber en 2016 le report de charges d’un trimestre du RAVGDT (recommandation nouvelle en 2015).
 
@@ -901,7 +863,6 @@ Recommandation n° 1 : Documenter les réductions de schémas d’emplois annonc
 Recommandation n° 2 : Faire converger la typologie des indicateurs de fiscalité des entreprises des programmes 156 et 302 (recommandation de 2015 reconduite).
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 41 -->
 
 Recommandation n° 3 : Résorber en 2017 le report de charges d’un trimestre du RAVGDT (recommandation 2015 renouvelée).
 

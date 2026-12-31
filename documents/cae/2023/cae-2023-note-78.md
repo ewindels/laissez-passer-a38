@@ -38,7 +38,6 @@ e retour de l’inflation, à des taux jamais atteints depuis plus de 40 ans, fa
 #### a London School of Economics, b Sciences Po, c Observatoire français des conjonctures économiques. Les auteurs sont tous membres du CAE.
 
 <!-- p. 2 -->
-<!-- entete-page: 2 Les politiques publiques au défi du retour de l’inflation -->
 
 Le retour de l’inflation fait naître des débats légitimes sur les causes des hausses de prix, leurs conséquences écono-miques et sociales et, enfin, les mesures de politique écono-mique susceptibles d’en limiter les effets négatifs. Lorsque l’inflation est contenue — autour de 2 % —, elle n’entre pas dans les considérations quotidiennes des agents écono-miques, consommateurs et entreprises. À l’inverse, quand elle atteint des niveaux élevés, elle devient un point de pré-occupation majeur car elle réduit le pouvoir d’achat des ménages si les salaires n’augmentent pas de concert, affecte la compétitivité des entreprises et génère des tensions sur la question du partage de la valeur ajoutée. Les prix ont connu une très forte hausse depuis 2021. À titre d’illustration, l’in-dice des prix à la consommation en base 100 pour 2015 atteignait seulement 104,2 points en janvier 2021 pour bon-dir et atteindre 116,6 points en avril 2023 (voir graphique 1). À cette date, le taux d’inflation en France s’élevait à 6,9 % (7 % dans l’ensemble de la zone euro), soit un taux près de deux fois supérieur à celui observé après la crise de 2008 et jamais atteint depuis plus de 40 ans.
 
@@ -81,7 +80,6 @@ Cette Note réalise une synthèse des éléments connus sur la dynamique de l’
 Les auteurs remercient l’équipe permanente du CAE pour le suivi de cette Note, en particulier Jean Beuve, conseiller scientifique, Madeleine Péron et Ariane Salem, économistes, Pierre-Léo Rouat, chargé d’étude, Jeanne Astier et Yanis Boussaïd. Ils remercient également les membres du CAE pour leurs commentaires. 1 Voir le chapitre 11 « À l’horizon 2030, la transition climatique crée un risque significatif de configuration inflationniste » (dir. Stéphane Dees) du rapport Pisani-Ferry J. et Mahfouz S. (2023) : Les incidences économiques de l’action pour le climat, France Stratégie, mai.
 
 <!-- p. 3 -->
-<!-- entete-page: Juillet 2023 3 -->
 
 # Les sources de l’inflation
 
@@ -104,7 +102,6 @@ Pour comprendre l’importance de ces facteurs externes et tenter de mesurer ave
 2 Le taux d’épargne en France est passé de 14,7 % au dernier trimestre de 2019 à 21,1 % au premier trimestre de 2021. Dossche M. et Zlatanos, S. (2020) : « Covid-19 and the increase in household savings: Precautionary or forced? », European Central Bank. Voir aussi, Dao M. C., Dizioli A., Jackson C., Gourinchas P.-O., and Leigh D.  (2023) : « Unconventional fiscal policy in Times of High inflation », ECB forum on Central Banking, juin. 3 Ces estimations sont réalisées en avril 2023 dans le Policy brief 114 de l’OFCE, « Le prix de l’inflation : perspectives 2023-2024 pour l’économie française ». 4 Voir la « mise à jour des constats relatifs à la hausse des prix des produits alimentaires » du 3 mars 2023, qui revient sur le rapport Bolliet Q., Brand T., Chamouard P., El Issami M., Hemous C., Perrot A. et Veillon P-A. (2022) : « L’inflation des produits alimentaires », Rapport, IGF 5 Lafrogne-Joussier R., Martin J. et Méjean I. (2023) : « Cost pass-through and the rise of inflation », CAE, Focus n°94 et Insee, Documents de travail, mai.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 Les politiques publiques au défi du retour de l’inflation -->
 
 #### Graphique 2. Impact sur les prix à la production des chocs de prix liés aux intrants importés et à l’énergie,
 
@@ -183,7 +180,6 @@ Constat 3. L’effet cumulé de la hausse du prix des intrants importés et de l
 6 La méthode utilisée est similaire à celle de Bourgeois A. et Lafrogne-Joussier R. (2022) : « La flambée des prix de l’énergie : un effet sur l’inflation réduit de moitié par le "bouclier tarifaire" » , Insee Analyses n° 75.
 
 <!-- p. 5 -->
-<!-- entete-page: Juillet 2023 5 -->
 
 Deux conclusions majeures ressortent de cette analyse. D’une part, la baisse des prix de l’énergie observée à partir du début de l’année 2023 s’avèrerait insuffisante pour limiter la pression sur les prix qui affichent une rigidité supérieure à la baisse. D’autre part, le fait que les entreprises répercutent intégrale-ment les augmentations de prix de l’énergie sur leurs clients justifie de concentrer les aides sur les ménages, au moins à court terme, puisqu’il s’agit des agents qui souffrent in fine de l’impact inflationniste des chocs externes 7.
 
@@ -206,7 +202,6 @@ En utilisant les données de l’enquête « Budget des familles » de l’Ins
 7 À plus long terme, les entreprises peuvent aussi être affectées, par exemple du fait d’une baisse de leur compétitivité, de leurs ventes, voire de leur productivité via les rendements d’échelle. 8  Banque de France (2022) : « Projections macroéconomiques – décembre 2022 », Prévisions économiques. 9 Alvarez J. A., Bluedorn J. C., Hansen N.-J. H., Huang Y., Pugacheva E. et Sollaci A. (2022) : « Wage-price spirals: What is the historical evidence? », IMF Working Paper, n°2022/221. 10 Hentzgen C., Labau F., Lagouge A. et Ramajo I. (2023) : Quel effet de l’inflation sur la progression actuelle des salaires ?, Dares, février. 11 Labau F. et Lagouge A. (2023) : La situation du marché du travail au 1er trimestre 2023, Dares, mai. 12 Arce O., E. Hahn et G. Koester (2023): « How tit-for-tat inflation can make everyone poorer », The ECB Blog, 30 mars. 13 Voir Le tableau 2, dans Heyer É., Timbeau X., Plane M., Aurissergues E., Coquet B., Jullien de Pommerol O., Madec P. et Sampognaro R. (2023) : « Le prix de l’inflation : perspectives 2023-2024 pour l’économie française », OFCE, Policy brief 114, avril. 14 Plusieurs études sur données françaises et américaines le démontrent. Voir ainsi Jaravel X. (2021) : « Inflation inequality, measurement, causes, and policy implications », Annual Review of Economics, vol. 13, mai ; Jaravel, X. (2019) : « The unequal gains from product innovations: Evidence from the us retail sector » The Quarterly Journal of Economics 134, n° 2, p. 715-783. Concernant l’épisode inflationniste actuel voir Cusset P-Y et A. Trannoy (2023) : « Alimentation, logement, transport : sur qui l’inflation pèse le plus ? », Note d’analyse n°119, France Stratégie, février ; Madec P., Plan M. et Sampagnaro R. (2023) : « Une analyse des mesures budgétaires et du pouvoir d’achat en France en 2022 et 2023 », OFCE, Policy brief n° 112, février ; ou encore Insee (2023) : « La croissance résiste, l’inflation aussi », Note de conjoncture, mars. 15 Astier J., Jaravel X. et Péron M. (2023) : « Mesurer les effets hétérogènes de l’inflation sur les ménages », CAE , Focus n°99, juillet.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 Les politiques publiques au défi du retour de l’inflation -->
 
 #### Graphique 3. Distribution des taux d’inflation
 
@@ -233,7 +228,6 @@ Si l’exposition à des variations de prix relatifs est hétéro-gène entre le
 16 Astier J., Jaravel X. et Péron M. (2023) : op. cit. 17 Insee (2023) : « L’inflation reflue, la croissance hésite », Note de conjoncture, juin. 18 En outre, un même taux d’inflation peut avoir des effets différents sur le bien-être d’un ménage selon ses ressources disponibles, notamment sa capacité à encaisser un choc de pouvoir d’achat grâce à son épargne.
 
 <!-- p. 7 -->
-<!-- entete-page: Juillet 2023 7 -->
 
 certaines consommations comme l’énergie ou l’alimentation. Une faible élasticité-prix de la consommation conduit à un impact fort des chocs de prix relatifs sur le pouvoir d’achat des ménages tandis qu’au contraire, une élasticité-prix éle-vée permet d’absorber une partie du choc.
 
@@ -256,7 +250,6 @@ Recommandation 1. Donner les moyens à la statistique publique d’explorer diff
 19 Bonnet O., Fize E., Loisel T. et Wilmer L. (2023) : « Comment les automobilistes ajustent leur consommation de carburant aux variations de prix », CAE et Insee, Focus n° 98, juillet. 20 Cavallo A. (2020) : « Inflation with Covid consumption baskets », No. w27352, National Bureau of Economic Research. 21 National Academies of Sciences (2022) :Modernizing the Consumer Price Index for the 21st Century.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Les politiques publiques au défi du retour de l’inflation -->
 
 # Comment faire évoluer le bouclier tarifaire énergétique ?
 
@@ -311,7 +304,6 @@ Source : Malliet P. et Saumtally A. (2023) : op.cit. Lecture : Le bouclier ta
 22 Voir la Délibération de la CRE du 19 janvier 2023 portant proposition des tarifs réglementés de vente d’électricité et la lettre d’information datée de février 2022. 23 Malliet P. et Saumtally A., (2023) : « Les effets macroéconomiques du bouclier tarifaire : une évaluation à l’aide du modèle ThreeME », CAE, Focus n° 97, juillet. 24 Madec P., Plane M., Sampognaro R. (2023) : « Une analyse des mesures budgétaires et du pouvoir d’achat en France en 2022 et 2023 », OFCE, Policy brief n°112.
 
 <!-- p. 9 -->
-<!-- entete-page: Juillet 2023 9 -->
 
 ## Encadré 1. Les mesures de lutte contre l’inflation énergétique en Europe
 
@@ -354,7 +346,6 @@ c Voir Dertwinkel-Kalt M., Wey C. (2022) : « Why Germany’s “Gas Price Bra
 d Haan M. et Schinkel M.P. (2023) : op. cit.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Les politiques publiques au défi du retour de l’inflation -->
 
 Ainsi, dans le cadre des simulations ThreeME, le bouclier tarifaire aurait contribué à soutenir l’activité, la consomma-tion et l’investissement en 2023. Avec la remise carburant, il aurait ainsi contribué à accroitre le revenu disponible brut de 1 021 euros par unité de consommation entre 2019 et 2023 24. En avril 2023, dans le Plan de stabilité, le gouver-nement a estimé son coût budgétaire à 31 milliards environ contre plus de 40 milliards en septembre 2022 dans le projet de loi de finances. Ces différences proviennent de l’évolu-tion des prix de l’énergie sur la période. Par ailleurs, le bou-clier tarifaire, en réduisant le prix de l’énergie, a soutenu la demande énergétique, contribuant à creuser la balance com-merciale de 0,24 point de PIB en 2023 et à augmenter de 2,5 % les émissions directes de CO2 des ménages, par rap-port à un monde sans bouclier.
 
@@ -385,7 +376,6 @@ D’autre part, du fait d’une baisse des prix moins marquée, le bouclier tari
 25 À périmètre inchangé, le coût du bouclier tarifaire en 2024 serait de l’ordre de 10 à 30 milliards d’euros selon les scénarios de prix retenus. En excluant les ménages des deux déciles supérieurs de la distribution du revenu, le coût du dispositif serait réduit de 26 % (la part de ces ménages dans la consommation totale d’électricité des ménages), soit un gain pour les finances publiques de 5,2 milliards dans le scénario central. La mise en œuvre de ce dispositif ciblé suppose de partager des informations sur le revenu des ménages avec les fournisseurs d’électricité, ce qui pourrait être fait selon les mêmes modalités que pour les tarifs sociaux de l’électricité, supprimés depuis le 1er janvier 2018.
 
 <!-- p. 11 -->
-<!-- entete-page: Juillet 2023 11 -->
 
 ## Encadré 2. Comment aider les ménages les plus vulnérables face à l’inflation énergétique ?
 

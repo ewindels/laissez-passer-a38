@@ -48,7 +48,6 @@ dans les délais prévus par les articles 30 et 31 du Règlement.)
 ## ET PAR MME AGNÈS BUZYN, ministre des solidarités et de la santé
 
 <!-- p. 3 -->
-<!-- entete-page: – 3 – -->
 
 EXPOSÉ DES MOTIFS
 
@@ -67,7 +66,6 @@ Précisées ces derniers jours par le Premier ministre, ces mesures apportent, a
 - augmenter les rémunérations au niveau du SMIC de 100 € ;
 
 <!-- p. 4 -->
-<!-- entete-page: – 4 – -->
 
 - permettre aux entreprises de verser, pour les salariés rémunérés jusqu’à 3 600 € par mois, une prime exceptionnelle pouvant aller jusqu’à 1 000 €, sans charges ni impôts ;
 
@@ -86,7 +84,6 @@ Le versement de la prime constituant une mesure ciblée de pouvoir d’achat et 
 À l’article 2, il est proposé d’anticiper l’entrée en vigueur de l’exonération de cotisations salariales des heures supplémentaires et complémentaires au 1er janvier 2019, au lieu de la date du 1er septembre 2019 comme prévu en LFSS pour 2019.
 
 <!-- p. 5 -->
-<!-- entete-page: – 5 – -->
 
 Cette entrée en vigueur anticipée permettra un gain plus important de pouvoir d’achat pour les salariés effectuant des heures supplémentaires ou complémentaires. Dès 2019, ce gain sera, compte tenu d’un nombre moyen de 109 heures supplémentaires effectuées, de 155 € pour un salarié au SMIC, contre 39 € avec une entrée en vigueur au 1er septembre 2019.
 
@@ -101,7 +98,6 @@ Ainsi, 3,8 millions de foyers de retraités (soit environ 5 millions de retrait�
 Compte tenu des délais de mise en œuvre de la mesure, les titulaires de revenus de remplacement concernés bénéficieront d’un remboursement, dans des conditions définies par décret et au plus tard le 1er juillet 2019 au titre des prélèvements intervenus sur les premiers mois de l’année.
 
 <!-- p. 6 -->
-<!-- entete-page: – 6 – -->
 
 L’article 4 prévoit que le Gouvernement remet au Parlement un rapport sur la revalorisation exceptionnelle de la prime d’activité au 1er janvier 2019, six mois après la promulgation de la présente loi
 
@@ -112,7 +108,6 @@ Cette revalorisation exceptionnelle concernera tous les actuels bénéficiaires 
 Pour les bénéficiaires actuels de la prime d’activité, ce montant sera versé automatiquement par les Caisses d’allocations familiales dès le 5 février 2019. Le gouvernement souhaite étudier la montée en charge de la mesure de revalorisation de la prime et son impact sur le pouvoir d’achat des ménages ayant des ressources modestes. Il étudie également le moyen de rendre automatique la transmission des données relatives aux revenus professionnels pour rendre plus simple son versement.
 
 <!-- p. 7 -->
-<!-- entete-page: – 7 – -->
 
 PROJET DE LOI
 
@@ -139,7 +134,6 @@ Par le Premier ministre : La ministre des solidarités et de la santé,
 Signé : Agnès BUZYN
 
 <!-- p. 8 -->
-<!-- entete-page: – 8 – -->
 
 ## Article 1er
 
@@ -176,7 +170,6 @@ II. – Pour les salariés ayant perçu en 2018 une rémunération inférieure �
 III. – Le montant de la prime ainsi que, le cas échéant, le plafond mentionné au deuxième alinéa du I et la modulation de son niveau entre les bénéficiaires dans les conditions prévues au 2° du II font l’objet d’un accord d’entreprise conclu selon les modalités énumérées à l’article L. 3312-5 du code du travail. Toutefois, ces modalités peuvent être arrêtées au plus tard le 31 janvier 2019 par décision unilatérale du chef d’entreprise. En cas de décision unilatérale, l’employeur en informe au plus tard le 31 mars 2019 le comité social et économique, le comité d’entreprise, les délégués du personnel ou la délégation unique du personnel s’ils existent.
 
 <!-- p. 9 -->
-<!-- entete-page: – 9 – -->
 
 # 9
 
@@ -213,7 +206,6 @@ I. – Le code général des impôts est ainsi modifié :
 II. – Les dispositions du I s’appliquent aux rémunérations versées à raison des heures supplémentaires et complémentaires réalisées à compter du 1er janvier 2019.
 
 <!-- p. 10 -->
-<!-- entete-page: – 10 – -->
 
 # 7
 
@@ -262,7 +254,6 @@ b) Le b du 3° est complété par un alinéa ainsi rédigé :
 « 1° D’une part, dont les revenus définis au IV de l’article 1417 du code général des impôts perçus l’avant-dernière année excèdent 11 128 € pour la première part de quotient familial, majorée de 2 971 € pour chaque demi-part supplémentaire. Pour la Martinique, la Guadeloupe et La Réunion, les montants des revenus sont fixés à 13 167 € pour la première part, majorés de 3 268 € pour la première demi-part et 2 971 € pour chaque demi-part supplémentaire à compter de la deuxième. Pour la Guyane et
 
 <!-- p. 11 -->
-<!-- entete-page: – 11 – -->
 
 Mayotte, ces montants sont fixés, respectivement, à 13 768 €, 3 417 € et 2 971 € ;
 
@@ -291,7 +282,6 @@ Mayotte, ces montants sont fixés, respectivement, à 13 768 €, 3 417 € et 2
 IV. – Le I s’applique à compter de l’imposition des revenus de l’année 2019 ou, pour la déduction de la contribution sociale généralisée recouvrée et contrôlée dans les conditions prévues au II bis de l’article L. 136-5 du code de la sécurité sociale, acquittée au titre des revenus et avantages mentionnés au même II bis, à compter de l’imposition des revenus de l’année 2020.
 
 <!-- p. 12 -->
-<!-- entete-page: – 12 – -->
 
 # 17
 

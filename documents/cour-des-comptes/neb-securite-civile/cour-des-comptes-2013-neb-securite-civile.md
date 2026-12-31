@@ -91,7 +91,6 @@ Le taux de consommation des CP et des AE disponibles s’établit à un niveau �
 Après une année 2012 caractérisée par une intensité opérationnelle très modeste, 2013 a été une année d’un niveau de sinistres remarquablement faible comme l’atteste le recul des superficies affectées par les feux de forêts (3 250 ha), à un niveau représentant moins de 20 % de la moyenne décennale, ainsi que le très faible recours aux formations militaires de la sécurité civile, mobilisables en cas d’inondation, d’épisode neigeux ou de feux de forêt, dont le nombre de journées d’engagement a diminué de 65 % par rapport à 2012. Malgré ce contexte très favorable, l’exécution des dépenses de personnel du programme 161 - Intervention des services opérationnels révèle une sous-budgétisation de 3,6 M€ qui a nécessité un financement complémentaire par décret de virement et par décret d’avance ainsi que le dégel de la totalité de la réserve de précaution sur les dépenses de rémunération.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION SÉCURITÉ CIVILE 5 -->
 
 Les crédits de paiement d’intervention et de fonctionnement de la mission Sécurité civile reculent de manière significative par rapport à 2012 (respectivement de 9 % et de 6,6%). Toutefois, parmi ces dépenses, les CP relatifs aux dépenses de fonctionnement du programme 161 – Intervention des services opérationnels, retraçant l’activité des moyens nationaux, augmentent de près de 7%.
 
@@ -110,7 +109,6 @@ En matière de performance, les résultats sont satisfaisants au regard des obje
 -Recommandation n°2 : mieux estimer les coûts opérationnels selon la nature et l’ampleur des sinistres et utiliser cette évaluation tant pour la programmation budgétaire que pour la maîtrise de son exécution.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 # Introduction et présentation de la mission
 
@@ -125,7 +123,6 @@ La loi de finances pour 2014 a mis en œuvre cette recommandation en fusionnant 
 [^1]: 1 Concourent également à cette politique, des programmes gérés par les ministères chargés : - de l’écologie, du développement durable et de l’énergie (trois programmes) ; - des affaires sociales et de la santé (un programme) ; - de l’agriculture, de l’agroalimentaire et de la forêt (un programme) ; - de l’intérieur (pour un programme relevant de la mission Administration générale et territoriale de l’Etat). 2 Selon le document de politique transversale « Sécurité civile » annexé au PLF pour 2013.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION SÉCURITÉ CIVILE 7 -->
 
 #### 2 - Une mission dont le pilotage est contraint
 
@@ -154,7 +151,6 @@ Les crédits ouverts en LFI ont été majorés de reports de crédits (67,6 M€
 [^3]: 3 Les superficies affectées par les feux de forêt en 2013 (3 250 ha) ont diminué de plus de 60 % par rapport à 2012 (8 300 ha), à un niveau représentant moins de 20% de la moyenne décennale (17 700 ha). Par ailleurs, le nombre de journées d’engagement des formations militaires de la sécurité civile (FORMISC), mobilisables en cas d’épisode neigeux ou d’inondations, a diminué de 65 % par rapport à 2012 (de 51 732 j/h à 17 867 j/h).
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 <!-- tableau id=p008-t196 pages=8 -->
 - **Titre** : Mouvements de crédits en 2013 pour la mission Sécurité civile En M€
@@ -195,7 +191,6 @@ Les crédits disponibles4 ont représentés respectivement 115 % et 98,6 % des A
 [^4]: 4 Après constatation de l’ensemble des mouvements ayant affecté les crédits initiaux.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION SÉCURITÉ CIVILE 9 -->
 
 <!-- tableau id=p009-t196 pages=9 -->
 - **Titre** : Crédits disponibles en 2013 pour la mission Sécurité civile En M€
@@ -221,7 +216,6 @@ Globalement, le montant des CP consommés diminue de 2,7 % entre 2012 et 2013 (d
 Pour un périmètre inchangé par rapport à 2012, les crédits alloués pour 2013 à la mission Sécurité civile en LFI étaient stables (+ 0,6 % en CP et - 0,1 % en AE), bien que recouvrant des évolutions contrastées selon les programmes. Ces crédits étaient en effet en croissance de plus de 6 % (en AE et en CP) pour le programme 161 – Intervention des services opérationnels, alors qu’ils régressaient respectivement de plus de 10 % et de 8 %, en AE et en CP, pour le programme 128 – Coordination des moyens de secours.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 <!-- tableau id=p010-t185 pages=10 -->
 - **Titre** : Evolution des crédits alloués en LFI entre 2012 et 2013 (en M€)
@@ -244,7 +238,6 @@ Alors que la programmation pour 2012 ne parvenait à l’équilibre qu’en post
 [^5]: 5 SAIP : Système d’alerte et d’information des populations. 6 ANTARES : Adaptation nationale des transmissions aux risques et aux secours. 7 Selon la note DGSCGC/Cabinet/2013/n°24 du 24 janvier 2013 du DGSCGC au CBCM.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION SÉCURITÉ CIVILE 11 -->
 
 Recommandation n°1 : Améliorer la sincérité de la prévision budgétaire et construire un programme où la réserve de précaution est destinée à couvrir les seuls aléas de gestion.
 
@@ -271,7 +264,6 @@ Cela étant, afin d’améliorer la programmation ainsi que le suivi de l’exé
 [^8]: 8 Selon le « vert » annexé à la LFI pour la mission Sécurité civile.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Cette évolution participe à une meilleure maîtrise des dépenses, mais elle ne permet pas, à elle seule, d’anticiper puis de suivre le coût de la réponse aux aléas en fonction de leur intensité. Les difficultés rencontrées en matière de dépenses de rémunération ainsi que l’augmentation de près de 7 % par rapport à 2012 des crédits de fonctionnement exécutés sur le programme 161 – Intervention des services opérationnels, malgré la très faible sinistralité de l’année, illustrent la nécessité d’une telle évaluation préalable.
 
@@ -292,7 +284,6 @@ Le montant de la réserve de précaution sur les dépenses hors titre 2 de la mi
 [^9]: 9 Selon les termes de la note précitée du 24 janvier 2013 du DGSCGC au CBCM du ministère de l’intérieur.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION SÉCURITÉ CIVILE 13 -->
 
 Après le dégel de la réserve de précaution sur les dépenses de rémunération (0,8 M€) pour couvrir des besoins de fin de gestion, ainsi que sur la partie représentative des charges de personnel de la subvention à la BSPP (4,6 M€ en AE et en CP), les crédits restant en réserve en fin d’exercice, s’établissaient à 18,4 M€ en AE et 20,2 M€ en CP. Ces crédits ont été annulés en LFR.
 
@@ -319,7 +310,6 @@ Les reports d’AE sur 2013 sont composés à plus de 90 % (pour 61,3 M€) par 
 [^10]: 10 Prévus par un arrêté du 28 mars 2013 pour les reports de fonds de concours et par un arrêté du 29 mars 2013 pour les autres reports. 11 Ils s’élevaient à 17,97 M€ pour les reports sur 2012 et à 24,43 M€ pour les reports sur 2011. 12 Pour ce projet, 11,9 M€ étaient engagés au 31 décembre 2013 sur 44,7 M€ ouverts en LFI pour 2011.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 b) Un recouvrement des fonds de concours et des attributions de
 
@@ -342,7 +332,6 @@ Par un décret du 13 novembre 201313, 2,04 M€ en AE et 4,4 M€ en CP ont ét�
 [^13]: 13 Décret n°2013-1021.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION SÉCURITÉ CIVILE 15 -->
 
 Par ailleurs, un décret du 8 novembre 201315 a transféré du programme 129 – Coordination du travail gouvernemental de la mission Direction de l’action du gouvernement, 0,004 M€ vers le programme 128 – Coordination des moyens de secours, au titre du remboursement de frais de déplacement aux réunions du Conseil européen pour les années 2010, 2011 et 2012.
 
@@ -361,7 +350,6 @@ Ce besoin a été couvert, de manière excédentaire, à hauteur de 4,21 M€ pa
 [^14]: 14 Vers les programmes 146 – Equipement des forces et 178 – Préparation et emploi des forces. 15 Décret n°2013-1000. 16 Ecart constaté entre les crédits mobilisables (160,53 M€ après application de la réserve de précaution) et les crédits exécutés (164,11 M€). 17 Décret n°2013-1072. 18 Décret n°2013-1131.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 #### 5 - L’absence de possibilité d’utilisation de la fongibilité asymétrique
 
@@ -384,7 +372,6 @@ Ces mouvements ont été complétés par le transfert d’un ETPT vers le progra
 [^19]: 19 Plus exactement, il s’agit de « la répartition indicative par programme du plafond ministériel d’emplois ». 20 ETPT : Equivalent temps plein travaillé.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION SÉCURITÉ CIVILE 17 -->
 
 Les crédits de rémunération, regroupés au sein du programme 161 – Intervention des services opérationnels, ont été fixés en LFI à 161,3 M€ (en AE et en CP), en croissance de 1,2% par rapport à la LFI pour 2012, mais en diminution de 0,33 % par rapport aux crédits exécutés au titre de cette même année.
 
@@ -405,7 +392,6 @@ La DGSCGC attribue ce dépassement à une pluralité de facteurs :
 [^21]: 21 Le GVT négatif, ou « effet de noria », était estimé dans le PAP à -2,2 M€ pour 335 sorties et 311 entrées, alors que 483 sorties et 462 entrées ont été réalisées. 22 Qui avait nécessité le dégel de la réserve de précaution sur le titre 2 ainsi qu’un abondement par décret d’avance pour un montant de 2,47 M€ (en AE et en CP).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 - le paiement, à hauteur de 0,3 M€ de surcoûts liés à la mise en œuvre, sur la période du 15 novembre 2011 au 31 juillet 2013, des hélicoptères de service public en Polynésie française ;
 
@@ -430,7 +416,6 @@ Suite aux observations formulées par la Cour à l’issue de l’exécution 201
 [^23]: 23 Les mesures catégorielles applicables en 2013 au bénéfice des personnels de la police nationale figurent au PAP pour 2013 de la mission Sécurité et les rachats des CET non pris font l’objet d’un inventaire dans le cadre des opérations de fin d’exercice.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION SÉCURITÉ CIVILE 19 -->
 
 Après la correction de l’incidence d’une erreur d’imputation d’une dépense de 9,5 M€ sur le titre 3 du programme 128 – Coordination des moyens de secours, relative à des acquisitions d’équipements en crédit-bail, les dépenses de fonctionnement de la mission Sécurité civile s’établissent à 136,2 M€, en diminution de 6,6 % par rapport à 2012, notamment à la faveur de mesures de maîtrise des coûts mise en œuvre en 2013 par la DGSCGC :
 
@@ -451,7 +436,6 @@ Pour le programme 128 – Coordination des moyens de secours, le montant des dé
 [^24]: 24 Les montants comptabilisés (en CP) dans CHORUS du titre 3 du programme 128 – Coordination des moyens de secours, s’élèvent à 45,74 M€.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ### C - Des dépenses d’intervention en diminution
 
@@ -485,7 +469,6 @@ Ces dépenses ont reculé de près de 9 % par rapport à 201227, notamment grâc
 [^25]: 25 En raison d’une erreur comptable. La somme initialement versée était de 77,2 M€. 26 Après prise en compte de la totalité de la subvention versées en 2011 à la BSPP et réintégration des subventions versées en 2011 (4,3 M€) et en 2012 (5,81 M€) à l’ENSOSP et irrégulièrement comptabilisées en dépenses de fonctionnement (titre 3). 27 110,64 M€ (en CP) exécutés en 2012. 28 Le PLF pour 2013 ne prévoyait aucune AE au titre du FAI, de même que le PLF pour 2014, qui prévoit uniquement 2,8 M€ en CP.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION SÉCURITÉ CIVILE 21 -->
 
 Ces dépenses sont toutefois caractérisées par une rigidité importante, plus de 85 % d’entre elles étant constituées de contributions légales ou conventionnelles29.
 
@@ -508,7 +491,6 @@ Les crédits d’investissement n’ont été consommés qu’à hauteur de 12,9
 [^29]: 29 Cas des subventions versées à la BSPP (79,4 M€) et au RISP (13 M€). 30 Note du 24 janvier 2013 au CBCM sous la référence DGSCGC/Cabinet/2013/n°24.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ### E - Un partenaire particulier : l’ENSOSP
 
@@ -527,7 +509,6 @@ Deux dépenses fiscales contribuent à la mission Sécurité civile. L’une, d�
 [^31]: 31 Indicateur 2.1 du programme 128- Coordination des moyens de secours : « Part de l’activité de l’ENSOSP destinée aux formations initiales et continues ». 32 Dépense fiscale n°520116 du PLF 2013.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION SÉCURITÉ CIVILE 23 -->
 
 La seconde, prévue à l’article 81-29° du CGI, consiste en l’exonération d’impôt sur le revenu des vacations et des avantages retraite versées aux sapeurs-pompiers volontaires33. La Cour avait noté, lors de l’analyse de l’exécution 2012, la sous-évaluation de la dépense (20 M€) au regard des estimations disponibles pour des dépenses fiscales de nature similaire. La dépense a été portée à 45 M€ en 2013, puis à 50 M€ dans le PLF 2014.
 
@@ -544,7 +525,6 @@ Les dépenses de fonctionnement du programme 128 – Coordination des moyens de 
 [^33]: 33 Dépense fiscale n°120121 du PLF 2013. 34 Dispositif n°02130, intitulé « Sapeurs-pompiers volontaires », figurant à l’annexe 5 au PLFSS « Présentation des mesures d’exonérations de cotisations et de contributions et leurs compensations ». 35 Notamment, par l’analyse du compte n°64141 « Vacations versées aux sapeurs-pompiers volontaires » des budgets des SDIS, retracé dans le système d’enregistrement des comptabilités du secteur public local et hospitalier de la DGFiP. 36 Loi n°2012-1558 du 31 décembre 2012. 37 45,5 M€ exécutés en CP pour 26,4 M€ figurant dans l’annexe à la LFI.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Pour justifier la demande d’abondement complémentaire du titre 2 du programme 161 – Intervention des services opérationnels, l’administration évoque des dépenses de frais médicaux, pour un montant de 0,3 M€, suite à un accident grave survenu à deux démineurs. Si le plan comptable de l’Etat prévoit effectivement que doivent être comptabilisées en prestations sociales et allocations diverses (titre 2), les dépenses directement liées à un accident du travail, celles-ci s’entendent38 des remboursements d’honoraires et de frais médicaux auxquels à droit le fonctionnaire. Or, au cas particulier, les dépenses comptabilisées sont constituées de frais d’hospitalisation, de pharmacie et d’honoraires de médecins ou d’auxiliaires médicaux payés directement par l’administration au prestataire39. Ces dépenses ne relèvent donc pas des dispositions précitées et auraient dues être comptabilisées en frais de fonctionnement (titre 3).
 
@@ -557,7 +537,6 @@ Hormis la création d’un indicateur destiné à mesurer le taux de renouvellem
 [^38]: 38 Selon le 2° de l’article 34 de la loi 84-16 du 11 janvier 1984 portant dispositions statutaires relatives à la fonction publique de l’Etat, auquel renvoie le plan comptable de l’Etat. 39 Selon les mentions figurant au journal des pièces comptables transmis. 40 Dans sa note du 24 janvier 2013 au CBCM sous la référence DGSCGC/Cabinet/2013/n°24. 41 Indicateur 6-2 du programme 161 – Intervention des services opérationnels, intitulé « Taux de renouvellement de la réserve nationale ». La réserve nationale est un stock de matériel de secours (de production d’eau potable, de sauvetage-déblaiement, de pompage et de lutte contre les inondations ou les feux de forêts, de production d’énergie, d’hébergement ou de restauration) qui vient renforcer, lorsque nécessaire, les capacités des moyens nationaux ou des SDIS.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION SÉCURITÉ CIVILE 25 -->
 
 La Cour ne peut donc que renouveler ses recommandations tenant aux limites de certains d’entre eux :
 
@@ -574,7 +553,6 @@ Pour deux indicateurs46, l’absence d’atteinte des objectifs est directement 
 Par ailleurs, il est noté l’allongement significatif de la durée moyenne d’immobilisation des hélicoptères pour des opérations de 42 Afin d’intégrer dans cet indicateur (6-1 : « capacité opérationnelle des moyens nationaux », du programme 161 – Intervention des services opérationnels) les établissements de soutien opérationnel et logistique (ESOL). 43 Indicateur 1.2 du programme 128 – Coordination des moyens de secours. 44 Les feux de forêt ont affecté, en 2013, 3 520 ha dont 1 920 ha dans les départements méditerranéens, couverts par le dispositif et 1 170 ha dans les départements du sud-ouest. 45 Le projet de SAIP s’échelonne jusqu’en 2019 pour un coût annuel d’environ 7 M€. 46 Indicateur 2.1 du programme 161 - Intervention des services opérationnels, mesurant le taux d’activités opérationnelles des UIISC et indicateur 2.2 du même programme, mesurant le taux d’engagement de ces unités. 47 Indicateur 4.1 du programme 161 – Intervention des services opérationnels.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 maintenance programmées, qui passe de 90 jours en 2012 à 108 jours en 2013, malgré un objectif fixé à 77 jours48.
 
@@ -591,7 +569,6 @@ Enfin, le dynamisme particulier des dépenses de rémunération, dont le GVT53 p
 [^48]: 48 Indicateur 3.1 du programme 161 – Intervention des services opérationnels. 49 Définis comme le montant des engagements passés, non apurés par des crédits de paiement. 50 Données CBCM. 51 Données CBCM au 31 décembre 2012. 52 Le marché actuel de MCO des avions est anormalement inélastique à la baisse du nombre d’heures de vol effectives, puisqu’il prévoit la facturation des heures de vol non exécutées au-dessous d’un seuil de 7 400 heures, au prix de 70 % du coût de l’heure de vol effective. 53 GVT positif ou « effet de carrière ». 54 Le GVT positif des programmes 176 – Police nationale et 152 – Gendarmerie nationale figurant au PAP de la mission Sécurité pour 2013, est de + 1,9%.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION SÉCURITÉ CIVILE 27 -->
 
 ## V - Les recommandations de la Cour
 
@@ -610,7 +587,6 @@ Le ministère a, dans le cadre de la fusion des programmes 128 – Coordination 
 Enfin, les progrès constatés dans la facturation et le recouvrement des recettes et des contributions dues au titre du financement de l’INPT permettent de lever la quatrième recommandation.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ### B - Deux recommandations reconduites au titre de la gestion 2013
 

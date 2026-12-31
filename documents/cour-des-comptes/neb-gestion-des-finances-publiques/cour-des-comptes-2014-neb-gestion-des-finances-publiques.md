@@ -61,7 +61,6 @@ errata: []
 <!-- /tableau -->
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 3 -->
 
 ## Synthèse
 
@@ -80,7 +79,6 @@ Le résultat de l’exécution 2014 se caractérise par :
 -une exécution des crédits du titre 2 inférieure de 51 M€ à la programmation en LFI mais en augmentation par rapport à 2013 (+ 0,4 %), en raison d’une augmentation de la contribution au CAS Pensions ;
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 -une exécution des crédits du titre 2 hors CAS inférieure à la programmation de la LFI (-0,7 %), comme en 2013 (-0,3%), et en diminution par rapport à 2013 (-1,01 %), en lien avec la baisse des effectifs (- 2 822 ETPT).
 
@@ -101,7 +99,6 @@ Les faits notables concernant l’exécution des dépenses du titre 2 en 2014 so
 En 2014, la Direction du budget a, pour la première fois, à la fin du mois de septembre, mis en place des conférences de fin de gestion associant également le CBCM et le secrétariat général des ministères économiques et financiers, en sa qualité de responsable de la fonction financière ministérielle. Une cible de fin de gestion a ainsi été arbitrée et communiquée aux responsables de programmes (RPROG) à la fin du mois de novembre.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 5 -->
 
 Dans ce contexte, l’exécution 2014 des crédits hors titre 2 se caractérise par :
 
@@ -126,7 +123,6 @@ La Cour note ainsi qu’alors que la mission GFPRH a une ambition en matière de
 Par ailleurs, les objectifs fixés pour certains indicateurs reflètent davantage des prolongations de tendances qu’une véritable ambition d’amélioration de la performance.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ##### Soutenabilité budgétaire
 
@@ -151,7 +147,6 @@ Le pourcentage de dépenses liées à la maintenance préventive et corrective e
 S’agissant des prévisions de départ en retraite, il reste des marges substantielles de progrès, en particulier s’agissant de certains programmes de la mission.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 7 -->
 
 En 2014, aucune méthode harmonisée de prévision des départs à la retraite n’a été mise en œuvre. La Cour juge cette recommandation non mise en œuvre. Elle la renouvelle au titre de l’exercice 2014.
 
@@ -170,7 +165,6 @@ Au titre de son contrôle sur l’exécution budgétaire 2014, la Cour renouvell
 \1. Appuyer les schémas d’emplois sur une analyse des effets des réformes structurelles (adaptation des réseaux, modification des structures, modification du périmètre des missions) pour chaque programme (recommandation nouvelle). 2. Améliorer la qualité des prévisions de départs : départs en retraite et autres départs (recommandation reconduite). 3. Inclure un indicateur au niveau de la mission lié à la politique de gestion des ressources humaines des ministères économiques et financiers, par exemple l’indicateur 218-5.3 « ratio d’efficience de la gestion des ressources humaines » (recommandation nouvelle). 4. Pour la DGDDI, consolider les progrès réalisés dans la prévision et le pilotage de la masse salariale (recommandation reformulée). 5. Rattacher la dépense fiscale DF160302 au programme 204 – Prévention, sécurité sanitaire et offre de soins (recommandation reconduite).
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ## Sommaire
 
@@ -198,7 +192,6 @@ Au titre de son contrôle sur l’exécution budgétaire 2014, la Cour renouvell
 <!-- /sommaire -->
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 9 -->
 
 ## Introduction
 
@@ -213,7 +206,6 @@ Elle se compose de six programmes qui peuvent être classés en deux grandes cat
 [^1]: 1 Le programme 218 supporte les crédits des directions et services suivants : cabinets ministériels, bureau des cabinets, secrétariat général, médiateur des ministères économiques et financiers, haut fonctionnaire de défense et de sécurité (HFDS), agence du patrimoine immatériel de l’Etat (APIE), TRACFIN, service des achats de l’Etat (SAE), inspection générale des finances (IGF), contrôle général économique et financier (CGEFI), direction des affaires juridiques (DAJ), service commun des laboratoires (SCL). 2 Le programme 221 supporte les crédits des directions et services suivants : direction du budget, agence pour l'informatique financière de l'État (AIFE), opérateur national de paye (ONP), direction générale de l’administration et de la fonction publique (DGAFP), autorité de régulation des jeux en ligne (ARJEL).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 responsabilité de la DGAFP, porte les crédits dédiés à la formation des fonctionnaires de l’Etat et à l’action sociale interministérielle. L’année 2014 n’a pas de vu de modification de l’architecture budgétaire. Pour l’exercice 2015, le programme 221 sera absorbé par le programme 218.
 
@@ -226,7 +218,6 @@ responsabilité de la DGAFP, porte les crédits dédiés à la formation des fon
 En 2014, l’exécution des dépenses de tous les programmes de la mission GFPRH est restée contenue dans l’enveloppe prévue en LFI, tant en AE qu’en CP. La consommation de crédits de paiement s’est élevée à 11 263,2 M€, pour une ouverture de crédits en LFI de 11 426,2 M€ et un total de crédits de paiement disponibles de 11 400,3 M€. La mission a fait l’objet d’annulations de crédits par les LFR du 8 août 2014 (81,2 M€ en AE et en CP ) et du 29 décembre 2014 (159,8 M€ en AE et 86,1 M€), portant à la fois sur le titre 2 et le hors titre 2.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 11 -->
 
 <!-- tableau id=p011-t184 pages=11 -->
 - **Titre** : Aperçu général de l’exécution 2014  sur l’ensemble de la mission
@@ -272,7 +263,6 @@ La consommation totale des crédits de la mission a été inférieure, en 2014, 
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 #### B - Une programmation principalement basée sur des économies de constatation
 
@@ -291,7 +281,6 @@ La programmation initiale des crédits et des effectifs devrait s’appuyer sur 
 La Douane a ainsi bénéficié d’un effet d’aubaine avec la création en 2013 de 300 emplois pour la gestion et le contrôle de la TPL. Alors que cette taxe a été abandonnée en 2014, elle n’a pas eu à rendre ces emplois.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 13 -->
 
 Les schémas d’emplois devraient non pas seulement être calibrés en fonction du rythme des départs en retraite attendus, mais reposer plus explicitement, lorsqu’il y a lieu, sur une analyse des économies rendues possibles par les réorganisations des services et les modifications des périmètres des missions, par exemple, pour la DGDDI, l’abandon de la TPL ou la suppression des taxes sur les spectacles et les appareils automatiques en 2015.
 
@@ -312,7 +301,6 @@ Les crédits mis en réserve ont fait l’objet d’annulations en dans les deux
 [^3]: 3 Le socle d’exécution (n-1) correspond à la prévision d’exécution en (n-1) de la masse salariale hors CAS Pensions. Cette prévision est faite dans le PLF (n) et sert à calculer la masse salariale prévisionnelle de l’année (n), compte tenu des effets de périmètre, des mesures nouvelles et des mesures non reconductibles.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 S’agissant des autres crédits mis en réserve, soit 240,1 M€ en AE et 205,7 M€ en CP, 65 % des AE et 41 % des CP ont fait l’objet d’une annulation en LFR. Les dégels pour besoins de gestion représentent 9 % (22 M€) des AE et 13 % (26,3 M€) des CP réservés.
 
@@ -361,7 +349,6 @@ La mission a fait l’objet d’annulations de crédits en LFR pour 241 M€ en 
 En HT2, les reports, transferts, fonds de concours et attributions de produits sont en phase avec ceux des exercices précédents.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 15 -->
 
 <!-- tableau id=p015-t184 pages=15 -->
 - **Titre** : Crédits alloués à la mission par voie réglementaire
@@ -401,7 +388,6 @@ L’exécution budgétaire 2014 se caractérise notamment par la mise en place, 
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 La fixation de cette cible revient à mettre en œuvre, par suite d’une concertation entre le responsable de la fonction financière ministérielle, le directeur du budget et le CBCM, un surgel complémentaire qui a représenté en 2014 pour la mission GFPRH 4,44 % des crédits disponibles en AE et 3,98 % des CP.
 
@@ -428,7 +414,6 @@ La mise en place de ce dispositif a entraîné une hausse sensible des reports d
 Cette baisse des dépenses en 2014 est toutefois en partie d’apparence et pourra difficilement être renouvelée dans les mêmes conditions en 2015. Concernant le programme 302, le versement à la Caisse des dépôts et consignations de la contribution de l’Etat au régime d’allocation viagère des débitants de tabacs (RAVGDT) au titre du troisième trimestre 2014, qui devait être payé en décembre 2014, a été reporté en 2015 pour un montant de 22,4 M€ en AE et CP. Ce report est autorisé par la convention liant l’Etat et la Caisse des dépôts et consignations. Sauf à entraîner une augmentation des dépenses de cet exercice, il devra être renouvelé en 2015, mais n’aura plus d’incidence à la  baisse sur les dépenses.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 17 -->
 
 A l’inverse, la fixation d’une cible de fin de gestion peut avoir un effet sur les conditions d’engagement de certaines dépenses réalisées par anticipation : le programme 148 présente un niveau particulièrement bas d’exécution des AE figurant en LFI (84,6 %), parce qu’une commande de chèques emploi service universel (CESU), destinés à être utilisés en 2015, n’a pas été réalisée en fin d’exercice. Cette situation invite à clarifier le processus d’engagement de telles dépenses susceptibles d’être anticipées, notamment en fonction des crédits disponibles en fin d’exercice.
 
@@ -447,7 +432,6 @@ Les dépenses consommées en 2014 hors contributions au CAS Pensions se sont él
 Globalement, la consommation des crédits de personnel en 2014 est inférieure aux montants alloués en LFI.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 <!-- tableau id=p018-t183 pages=18 -->
 - **Titre** : Prévisions et exécution du titre 2 de la mission GFPRH
@@ -482,7 +466,6 @@ La sous-exécution des crédits de titre 2 du programme 156 est liée à un nomb
 La sous-exécution des crédits des programmes 218 et 221, est largement liée à des raisons conjoncturelles : en particulier la réduction du nombre des emplois de cabinet et l’arrêt du projet de SI Paye piloté par l’ONP. Elle a permis de mettre en œuvre, le principe d’auto- assurance4 au sein de la mission GFPRH : les dépassements sur le titre 2 observés sur le programme 302 ont été compensés par un virement de crédits des programmes 218 et 221 à hauteur, respectivement, de 3,37 M€ et 1,27 M€. Le programme 302 a cependant dû être complémentairement abondé par un virement de crédits de la mission Economie (programme 2205), à hauteur de 2,86 M€, soit un total de 7,5 M€ (AE=CP) 6.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 19 -->
 
 ##### 2 - Une exécution des crédits de titre 2 hors CAS Pensions en diminution légère par rapport à 2013
 
@@ -499,7 +482,6 @@ Une telle décélération trouve son origine dans le maintien à un niveau modé
 [^4]: 4 En vertu du principe d’auto-assurance posé par la loi du 31 décembre 2012 de programmation des finances publiques pour les années 2012 à 2017, les dépassements sur un programme doivent être gagés par des économies sur la mission au cours de l’année concernée. 5 Programme 220 – Statistiques et études économiques (Mission Economie). 6 Décret du 9 décembre 2014 portant virement de crédits au profit du programme 302.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 <!-- tableau id=p020-t183 pages=20 -->
 - **Titre** : Programmes 156 et 302, mesures catégorielles
@@ -535,7 +517,6 @@ Le plafond d’emplois fixé à la mission au sein du plafond d’emplois minist
 [^7]: 7 Le plafond d’emplois, comme le schéma d’emplois, est un objectif ministériel. Sa répartition par programme et par mission est indicative. 8 Equivalent temps plein travaillé.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 21 -->
 
 Comme en 2013, la DGFIP a apporté, en valeur absolue, la plus forte contribution à la sous-exécution du plafond, compte tenu de son poids budgétaire dans la mission et du respect de ses objectifs de réduction d’emplois. A l’inverse, pour les programmes 302 et 218, le nombre d’ETPT est resté de peu inférieur au plafond.
 
@@ -560,7 +541,6 @@ L’arrêt du projet « Opérateur national de paie » explique la forte sous-ex
 La mission a dépassé ses objectifs de réductions d’emplois en 2014. L’écart en 2014 est même supérieur à l’écart constaté en 2013 avec 108 emplois en équivalent temps plein (ETP) supprimés en plus par rapport à la prévision en LFI. Comme souligné supra, ce volume de réductions d’emplois est supérieur au niveau constaté en 2013 (2 532 en 2014 contre 2 223 en 2013, soit une hausse de 14 %). Un tel niveau de suppression d’emplois est cependant inférieur de 7% au niveau atteint en 2012 (2 736 suppressions d’emplois). Les stratégies ou les circonstances de ces dépassements ne sont pas les mêmes selon les programmes.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Prévision et réalisation du schéma d’emplois
 
@@ -585,7 +565,6 @@ La vérification de la cohérence des données communiquées par la DGDDI sur l�
 La diminution des emplois des programmes 218 et 221 est supérieure de 64 % à la prévision (-200 ETP au lieu d’une prévision de -122). Cette amélioration est cependant largement conjoncturelle : pour le programme 218, elle tient principalement à la réduction du nombre des cabinets intervenue à l’issue du remaniement gouvernemental de la fin du mois de mars 2014 ; pour le programme 221, elle tient à l’arrêt du projet de SI-Paye confié à l’ONP.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 23 -->
 
 ##### 6 - Des prévisions de départs à la retraite globalement sous-évaluées au niveau de la mission, mais surévaluées à la DGDDI
 
@@ -612,7 +591,6 @@ Le nombre de départs à la retraite prévus en 2014, pour la DGFIP, était de 3
 [^9]: 9 S’y est ajouté un nombre de départs d’agents B plus élevé (+ 490 ETP) que prévu en LFI, du fait de l’accroissement du nombre d’agents de cette catégorie ayant atteint l’échelon terminal depuis la mise en place du « nouvel espace statutaire » en septembre 2010.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 S’agissant de la DGDDI, le nombre de départs à la retraite était initialement évalué à 553 ETP au projet annuel de performance 2014, avant d’être ramené à 515 ETP dans le document prévisionnel de gestion et des crédits de personnel. La réalisation a été en deçà des prévisions du PAP : 518 départs. La DGDDI est parvenue à diviser par 4 son écart entre la prévision et l’exécution des départs à la retraite en un an. A l’inverse de la DGFIP, un effort sensible en la matière doit être souligné.
 
@@ -642,7 +620,6 @@ L’exécution 2014 pour les dépenses hors titre 2 ressort à 2 443 M€ en AE 
 En moyenne, sur l’ensemble de la mission, le taux de consommation hors T2 sur l’enveloppe LFI atteint 86,5 % en AE et 95,7 % en CP.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 25 -->
 
 <!-- tableau id=p025-t156 pages=25 -->
 - **Titre** : Taux de consommation des crédits de HT2 en 2014
@@ -682,7 +659,6 @@ Les dépenses des titres 3 et 5 poursuivent leur diminution. Seul le programme 3
 [^10]: 10 Décret n° 2015-144 du 9 février 2015 portant création d’un service à compétence nationale à caractère interministériel dénommé « centre interministériel de services informatiques relatifs aux ressources humaines ».
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ###### L’arrêt du SI Paye
 
@@ -699,7 +675,6 @@ On observe une évolution favorable de la proportion des dépenses du programme 
 [^11]: 11 Note du Secrétaire d’Etat au Budget signée du directeur du budget en date du 19 septembre 2014 – Conférences de fin de gestion 2014. 12 C’est-à-dire encore non engagés mais fléchés sur des opérations identifiées et réservés en technique de gestion.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 27 -->
 
 <!-- tableau id=p027-t156 pages=27 -->
 - **Titre** : Répartition de la consommation du P309 par actions
@@ -740,7 +715,6 @@ Suivant une tendance observée depuis plusieurs années, la consommation de ces 
 Cette baisse est toutefois largement liée à la régulation mise en place en fin de gestion. Si l’on réintègre  dans la consommation des crédits en 2014 le versement qui était dû à la Caisse des dépôts et consignations au titre du troisième trimestre 2014 de la contribution de l’Etat au régime d’allocation viagère des débitants de tabacs (cf. supra), la baisse des dépenses d’intervention du programme 302 n’est plus que de 5 % en AE et CP.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Ce report de dépenses sur 2015 constitue l’effet le plus significatif de la mise en place en 2014 d’une cible d’exécution lors des conférences de fin de gestion.
 
@@ -771,7 +745,6 @@ Les deux dépenses fiscales rattachées à la mission représentent un enjeu bud
 [^13]: 13 Ces opérateurs mobilisent une part significative des crédits du programme (33 % des CP consommés en 2013).
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 29 -->
 
 Coût budgétaire des dépenses fiscales rattachées à la mission (évaluations
 
@@ -798,7 +771,6 @@ Comme elle l’a déjà signalé au titre des exercices précédents, la Cour co
 La régularité de l’exécution budgétaire n’appelle pas de remarque particulière s’agissant de la mission.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 #### B - Une démarche de performance perfectible
 
@@ -823,7 +795,6 @@ L’indicateur relatif au taux de déclaration et de paiement des impôts peut �
 [^14]: 14 L’action n°4 relative au dédouanement ne représente que 15% des crédits de la DGDDI inscrits en PLF2012 alors que l’action n°5 relative aux missions fiscales représente 26 % du total, et l’action n°1 relative à la lutte contre la fraude 27 %.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 31 -->
 
 En 2013, les deux mêmes indicateurs de mission avaient été définis auxquels s’ajoutait un troisième, lié au programme 148 : « part des agents des filières administrative, sociale et technique bénéficiant d’une procédure de rémunération à la performance ». Cet indicateur renvoyait à l’objectif « développer et promouvoir l’adaptation des règles actuelles aux exigences d’une gestion modernisée des ressources humaines de la fonction publique ».
 
@@ -836,7 +807,6 @@ Au total, les objectifs stratégiques de la mission affichés dans le PAP 2014 s
 [^15]: 15 Agents dédiés à la gestion administrative, à la formation, au suivi des conditions de travail et au pilotage des RH. Sont exclus les effectifs chargés de la liquidation de la paye et des pensions et les effectifs gérant les ayants droit des agents. 16 Ces objectifs stratégiques sont notamment les suivants : l’optimisation de la gestion fiscale et financière de l’Etat ; la lutte contre la fraude ; le renforcement de la démarche de gestion par la performance ; le développement d’outils et de pratiques de mutualisation et de standardisation ; la modernisation de la gestion des ressources humaines.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 -développer la qualité de service ;
 
@@ -887,7 +857,6 @@ Le montant des autorisations d’engagement affectées non engagées a égalemen
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 33 -->
 
 ##### 2 - En 2015, la soutenabilité du T2 du programme 302 est toujours incertaine
 
@@ -906,7 +875,6 @@ Les plafonds d’emploi de la mission GFPRH ont été bâtis sur l’hypothèse 
 De ce fait, les hypothétiques projets de réforme structurelle (dématérialisation, redéploiement du réseau) ne viendraient que documenter ex post les suppressions d’emplois prévues dans les PAP. Un tel fonctionnement semble éloigné des principes de bonne administration et il est fort probable qu’il ne soit pas soutenable à terme.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ### IV - Les recommandations de la Cour
 
@@ -931,7 +899,6 @@ Des progrès ont été réalisés en ce sens lors de l’exercice 2014 mais dema
 La dépense fiscale DF160302 correspond à la déduction forfaitaire de 3 % déclarée par les médecins conventionnés. La Cour avait estimé que cette dépense relevait plutôt du programme 204 – Prévention, sécurité sanitaire et offre de soins, de la mission Santé. Au titre de 2014, elle renouvelle cette recommandation, restée non mise en œuvre.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 35 -->
 
 #### B - Récapitulatif des recommandations formulées au titre de la gestion 2014
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -159,7 +158,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Plan de relance
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Plan de relance Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -186,7 +184,6 @@ Le choix a été fait, à partir de 2021, de concentrer une part importante de l
 À cet égard, plus de 31 Md€ en autorisations d'engagement et plus de 15 Md€ en crédits de paiement ont été consommés en 2021 au titre du plan France Relance sur la mission « Plan de relance », premier vecteur financier de mise en œuvre du plan, qui regroupe des dispositifs relevant de nombreux périmètres ministériels, autour d’un objectif transversal de soutien de la conjoncture économique et des emplois par la transition écologique. À ce titre, la ventilation des moyens entre des programmes aux finalités cohérentes et autour d’actions définies à partir des mesures du plan France Relance a garanti un suivi plus direct des niveaux d’engagement et d’exécution de la dépense prévus pour chaque mesure ; elle a également permis de faciliter la mise en œuvre de réallocations de crédits entre mesures lorsque cela était nécessaire. Il convient toutefois de noter que l’intégralité des crédits budgétaires relevant du plan France Relance, s’ils sont pilotés selon cette même logique, ne sont pas portés par cette seule mission.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Plan de relance Mission 9 -->
 
 Cette dernière est structurée autour de trois programmes, dont la direction du budget est responsable sous l’autorité du ministre de l’Économie, des Finances et de la Relance.
 
@@ -201,7 +198,6 @@ Si la responsabilité des trois programmes est centralisée sous l’autorité d
 Enfin, le déploiement rapide des mesures portées par la mission « Plan de relance » a également permis d’assurer le respect des engagements pris par la France dans le cadre de son plan national de relance et de résilience (PNRR), présenté en avril 2021 et adopté par l’Union européenne en juillet 2021, dans le cadre du plan de relance européen NextGenerationEU. Conformément aux modalités d’allocation et de décaissement de la facilité pour la relance et la résilience (FRR), principal instrument du plan NextGenerationEU, la France devrait ainsi percevoir, selon les estimations à date, près de 40 Md€ au titre de la bonne réalisation de son plan de relance. Au-delà du préfinancement de 5,1 Md€ (13 % de l’enveloppe totale) perçu en août 2021, la France a ainsi pu bénéficier d’un premier versement de
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Plan de relance Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 7,4 Md€ en mars 2022 à la suite de la validation de sa première demande de paiement déposée fin 2021, l’ensemble des objectifs fixés au titre de cette première tranche ayant été atteints dans les délais impartis.
 
@@ -247,7 +243,6 @@ Commentaires techniques
 Les données nécessaires à la détermination de la réalisation de cet indicateur n’ont pu être intégralement établies dans les délais initialement prévus et sur son périmètre exact.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Plan de relance Mission 11 -->
 
 ##### Indicateur 2.2 : Réduction des émissions de CO2 en France
 
@@ -278,7 +273,6 @@ En outre, le comité d’évaluation du plan de relance créé par la loi de fin
 S’agissant des deux principaux objectifs macroéconomiques assignés au plan France Relance lors de sa présentation par le Gouvernement en septembre 2020 (en matière de soutien à l'emploi et de réhaussement du niveau d’activité économique), le comité avait indiqué dans son premier rapport qu’ils étaient alors en passe d’être atteints. Les données économiques publiées par la suite ont confirmé l’atteinte des objectifs d’emploi mi-2021 et d’activité économique qui avaient été assignés au plan à la fin du troisième trimestre 2021.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Plan de relance Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 Le comité a lancé début 2022 plusieurs appels à projets de recherche destinés à approfondir ses évaluations en vue des prochains rapports. Les appels à projets récemment lancés portent notamment sur le plan 1 jeune, 1 solution ainsi que sur les dispositifs d’activité partielle de longue durée et de formation du Fonds national pour l’emploi.
 
@@ -307,14 +301,12 @@ De nombreux outils ont été déployés pour rendre compte de l’avancement de 
 - un tableau de bord mis à jour mensuellement sur le site www.planderelance.gouv.fr, qui offre des informations détaillées sur de nombreuses mesures, en descendant jusqu’à la maille départementale, et fait l’objet d’un enrichissement continu ;
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Plan de relance Mission 13 -->
 
 - des outils cartographiques s’appuyant sur une information très granulaire ont été développés pour donner les informations les plus exhaustives possibles sur les projets financés. Ils sont accessibles à l’adresse suivante : https://www.planderelance.gouv.fr/cartographies ;
 
 - de nombreux dossiers de presse sont parus, notamment un an après le début de la mise en œuvre du plan France Relance, qui ont proposé une revue du déploiement des mesures, en plus d’autres dossiers de presse thématiques parus selon l’actualité du plan.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Plan de relance Mission Récapitulation des crédits et des emplois PLR 2021 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -353,7 +345,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2021 Récapitulation des crédits et des emplois Plan de relance Mission 15 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -415,10 +406,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Plan de relance Mission Récapitulation des crédits et des emplois PLR 2021 -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2021 Récapitulation des crédits et des emplois Plan de relance Mission 17 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -476,7 +465,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Plan de relance Mission Récapitulation des crédits et des emplois PLR 2021 -->
 
 <!-- p. 19 -->
 
@@ -485,7 +473,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 362 : Écologie
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Écologie Programme n° 362 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -504,7 +491,6 @@ La rénovation énergétique constitue une première action majeure. Elle passe 
 La relance de l’investissement dans les infrastructures et mobilités vertes constitue un autre axe central de la relance de l’économie et de sa transformation vers une économie moins carbonée. Les infrastructures moins polluantes sont ainsi encouragées, avec une attention particulière portée sur les mobilités du quotidien : aménagements de réseaux cyclables, soutien au secteur ferroviaire et développement de transports collectifs constituent les trois piliers des nouvelles infrastructures financées dans le cadre du plan de relance. Le développement de la part modale des modes alternatifs à la route constitue un objectif en soi qui fait l’objet d’un suivi dédié. En outre, l’achat de véhicules propres est soutenu de façon accrue, grâce au bonus automobile et à la prime à la conversion. L’effort de renouvellement du parc automobile de l'État engagé dès 2020 est également amplifié et poursuivi sur ce programme (police nationale, gendarmerie, pénitentiaire et douanes), afin qu’il soit moins polluant. Il est attendu de l’ensemble de ces mesures une accélération de la réduction des émissions moyennes de CO2 des véhicules neufs. Par ailleurs, pour répondre au besoin du maintien en bon état des écosystèmes terrestres, littoraux, maritimes et aquatiques, de manière à permettre aux territoires de s’adapter aux effets du changement climatique et d’être plus résilients, le programme « Écologie » intervient en faveur de la biodiversité et de la lutte contre l’artificialisation des sols. Cette action a pour objectif de réaliser des opérations de réparation écologique et d’aider les territoires et les filières dans leur transition écologique. Ces projets peuvent comprendre l’adaptation d’infrastructures routières et ferroviaires, des conurbations ou des barrages, des actions de désimperméabilisation et de désartificialisation. Un fonds en particulier finance des opérations de recyclage des friches urbaines et industrielles. L’objectif de cette action est également d’aider les collectivités locales à construire plus dense en versant une prime aux maires accordant des permis de construire permettant de limiter l'artificialisation et l'étalement urbain. Si l'Outre-mer peut bénéficier de l'ensemble des mesures, une partie des moyens de cette action est spécifiquement consacrée à l’Outre-mer, au titre du renforcement des infrastructures antisismiques aux Antilles (en priorité les hôpitaux et bâtiments publics), ou encore de la modernisation des réseaux d’eau.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2021 Bilan stratégique Programme n° 362 Écologie 21 -->
 
 Dans un contexte où les enjeux environnementaux et climatiques sont majeurs pour notre agriculture, il importe également d’accélérer la transition de notre modèle agricole vers des systèmes plus résilients : l’importance de notre souveraineté alimentaire, qui se traduit notamment par le plan protéines, ou encore les demandes pour des produits locaux, qui se retrouvent dans le développement d’une alimentation saine, sûre, durable, de qualité et locale dans les cantines scolaires des petites communes, ou encore au travers des projets alimentaires territoriaux (PAT),  n’ont fait que confirmer ce besoin. L’effort d’investissement dans le renouvellement des agro-équipements ainsi que sur le secteur forestier vise à contribuer à une modernisation et une transformation durable du secteur ainsi qu'à la réduction de la pollution. Une attention particulière est enfin portée sur l’élevage et le bien-être animal. Le renforcement de la performance environnementale et sociale du secteur agricole s’étend aux activités de pêche et de culture marine, avec des mesures spécifiques intégrées à une action dédiée à la mer. Celle-ci vise également à soutenir le développement de solutions vertueuses dans l'ensemble des dimensions du développement durable, par une action ciblée sur la modernisation d'infrastructures et d'équipements portuaires ainsi que la flotte de navires des affaires maritimes.
 
@@ -533,7 +519,6 @@ Enfin, les moyens déployés par ce programme ont pour objectif d’appuyer le d
 ##### INDICATEUR 5.1 : Émissions moyennes de CO2 des véhicules neufs
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Écologie Programme n° 362 Objectifs et indicateurs de performance PLR 2021 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -563,7 +548,6 @@ Le taux de consommation des AE est conforme à la prévision 2021 actualisée. I
 La programmation initiale en CP était fondée sur les besoins exprimés par les ministères à partir de prévisions qui permettaient alors d’escompter un rythme très soutenu de réalisation des projets de relance. Toutefois, dans un contexte notamment marqué par des tensions sur les approvisionnements, la réalisation par les ministères de certaines mesures ayant été plus longue que prévu, une sous-consommation a été observée en CP.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Programme n° 362 Écologie 23 -->
 
 #### OBJECTIF 2 – Assurer la transition énergétique des bâtiments publics
 
@@ -602,7 +586,6 @@ Les économies d’énergie prévues dans les projets immobiliers lauréats sont
 La prévision d’économie d’énergie attendue est estimée de manière prudente. Fin 2021, l’ensemble des projets a été validé.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Écologie Programme n° 362 Objectifs et indicateurs de performance PLR 2021 -->
 
 Les cibles 2023 sont maintenues au même niveau que les prévisions 2022, dans la logique du programme qui repose sur des prévisions correspondant aux résultats attendus une fois l'ensemble des opérations réalisées. Le respect de ces objectifs fait l’objet d’un suivi par la DIE et les préfets de région au travers de l’outil de suivi, mais également dans le cadre du dispositif du suivi renforcé pour accompagner les projets complexes à enjeux.
 
@@ -629,7 +612,6 @@ Le réalisé 2021 de l’objectif peut s’expliquer par les modalités d’obte
 Le rapprochement progressif entre les dispositifs Habiter Mieux Sérénité et MaPrimeRénov’ à compter de 2022 afin de massifier les projets de rénovation globale et les impacts du projet de loi climat résilience devraient permettre de dynamiser et clarifier l’instruction et le suivi des sorties de passoires thermiques en 2022.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Programme n° 362 Écologie 25 -->
 
 #### OBJECTIF 4 – Développer la part des modes alternatifs à la route
 
@@ -675,7 +657,6 @@ De même, le transport terrestre de marchandises (hors oléoducs, hors VUL, y co
 [^1]: [1] Nouvelle dénomination du rapport de la Commission des Comptes des Transports de la Nation, suite à la suppression de cette Commission.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Écologie Programme n° 362 Objectifs et indicateurs de performance PLR 2021 -->
 
 Pour l’année 2021, il est rappelé que les chiffres avancés sont encore des estimations dans l’attente de la publication du Bilan annuel des transports à paraître fin 2022. La part modale du transport ferroviaire devrait diminuer sous l’effet de la pandémie de Covid-19, et la part modale du transport fluvial resterait relativement stable.
 
@@ -714,14 +695,12 @@ L’actualisation régulière de la politique française d’aide à l’acquisi
 Alors que la tendance était plutôt à la stagnation voire à la remontée légère des émissions moyennes de CO 2 sur les dernières années, la dynamique s’est radicalement modifiée depuis 2020, et des baisses considérables, de l’ordre de 19 gCO2/km en 2020 et 9 gCO2/km en 2021, ont ainsi été enregistrées sur les émissions moyennes des voitures particulières en France.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Programme n° 362 Écologie 27 -->
 
 Ces baisses considérables sont avant tout dues au très fort essor des ventes de voitures neuves électrifiées – électriques et hybrides rechargeables –, observé à partir de l’année 2020, soutenu à la fois par la réglementation européenne applicable aux constructeurs automobiles, les dispositifs nationaux d’aides à l’acquisition de véhicules propres et de taxation des véhicules polluants, l’évolution à la baisse du coût des batteries et le développement d’une offre de véhicules électrifiés plus fournie et dotés d’une plus forte autonomie. Il faut toutefois noter que le changement de procédure d’homologation des émissions de CO 2 des voitures particulières neuves, intervenue en mars 2020 et impliquant, pour le besoin des comparaisons, le recours à des clés de conversion nécessairement imparfaites entre émissions WLTP et émissions NEDC, est aussi susceptible d’être à l’origine d’une partie des baisses rapportées.
 
 La cible 2023 du PAP, quant à elle, est fixée sur la base des objectifs réglementaires définis à l’échelle européenne pour les années 2020 et 2025 (respectivement 95 et 80.75 gCO 2/km), en interpolant linéairement la trajectoire d’émissions pour les années intermédiaires.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Écologie Programme n° 362 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ## Présentation des crédits
 
@@ -788,7 +767,6 @@ La cible 2023 du PAP, quant à elle, est fixée sur la base des objectifs régle
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Programme n° 362 Écologie 29 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -820,7 +798,6 @@ La cible 2023 du PAP, quant à elle, est fixée sur la base des objectifs régle
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Écologie Programme n° 362 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p030-t136 pages=30 lignes="Prévision LFI 2020|Consommation 2020" -->
 - **Titre** : 2020 / CRÉDITS DE PAIEMENT
@@ -875,7 +852,6 @@ La cible 2023 du PAP, quant à elle, est fixée sur la base des objectifs régle
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Programme n° 362 Écologie 31 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -919,7 +895,6 @@ La cible 2023 du PAP, quant à elle, est fixée sur la base des objectifs régle
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Écologie Programme n° 362 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p032-t164 pages=32 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -930,7 +905,6 @@ La cible 2023 du PAP, quant à elle, est fixée sur la base des objectifs régle
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 362 Écologie 33 -->
 
 ## Justification au premier euro
 
@@ -979,7 +953,6 @@ La cible 2023 du PAP, quant à elle, est fixée sur la base des objectifs régle
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Écologie Programme n° 362 Justification au premier euro PLR 2021 -->
 
 L’écart de -42 M€ en AE et de -22 M€ en CP entre le PLF et la LFI tient compte :
 
@@ -1008,7 +981,6 @@ L’écart de -42 M€ en AE et de -22 M€ en CP entre le PLF et la LFI tient
 760 206 € en AE et CP ont été transférés du P362 au programme 354 "Administration territoriale de l'État" et 1 367 094 € en AE et CP ont été transférés du P362 au programme 129 "Coordination du travail gouvernemental" pour financer les actions de communication liées au plan de relance.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 362 Écologie 35 -->
 
 <!-- tableau id=p035-t164 pages=35 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1042,7 +1014,6 @@ L’écart de -42 M€ en AE et de -22 M€ en CP entre le PLF et la LFI tient
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Écologie Programme n° 362 Justification au premier euro PLR 2021 -->
 
 ### Justification par action
 
@@ -1085,7 +1056,6 @@ Dans le cadre de l’appel à projets pour le volet rénovation thermique des b�
 Avec plus de 16 000 marchés notifiés en un an, pour plus de 2,4 Md€, la direction de l’immobilier de l’État (DIE) a atteint son objectif d’engagement de la quasi-totalité des marchés au 31 décembre 2021.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 362 Écologie 37 -->
 
 Au 31 décembre 2021, la consommation sur le BOP de la DIE s’élève à 2  529,57 M€ en AE (auquel il faut ajouter 114 M€ d’AE affectées) et 487,74 M€ en CP, répartie comme suit :
 
@@ -1124,7 +1094,6 @@ L’enveloppe de 50 M€ dédiée à cette mesure est repartie entre :
 - 25 M€ gérés au niveau territorial pour des rénovations légères d’équipements (financement des demandes supérieures ou égales à 0,1 M€ et inférieures à 0,5 M€). En 2021, 126 équipements ont été financés via les crédits régionalisés. Les régions qui ont bénéficié des enveloppes les plus importantes sont l’Île-de-France (4 M€), l’Auvergne-Rhône-Alpes (2,4 M€) ou encore l’Occitanie, la Nouvelle-Aquitaine et les Hauts de France (1,84 M€ pour chaque de ces régions).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Écologie Programme n° 362 Justification au premier euro PLR 2021 -->
 
 ##### Aide à la rénovation énergétique des logements privés: 1536 M€ d’AE et 590 M€ de CP en 2021
 
@@ -1155,7 +1124,6 @@ En 2021, l’exécution des crédits relance versés à l’Anah via le programm
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 362 Écologie 39 -->
 
 MaPrimeRénov' - Communication autour des métiers de la rénovation : 10 M€ d’AE et 5 M€ de CP en 2021 par une dotation en titre 6 à l’Ademe.
 
@@ -1192,7 +1160,6 @@ Aides forfaitaires pour les actions d'écoconception des PME : 17,5 M€ d’AE 
 - L’appel à projets Perfecto pour des études de faisabilité d’écoconception en R&D (2 M€ sur plan de relance) ainsi que des projets de R&D avec une démarche d’écoconception (1 M€ sur le programme recherche) ayant pour objectif d’améliorer la performance environnementale des produits, services, et procédés dès la phase de R&D. Cet appel à projets est relancé pour 2022.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Écologie Programme n° 362 Justification au premier euro PLR 2021 -->
 
 Cette ligne a été diminuée de 4 M€ en AE en cours de gestion 2021 afin d’abonder la mesure de l’action 04 « investissement dans le recyclage et le réemploi ».
 
@@ -1235,7 +1202,6 @@ L’objectif est le maintien des écosystèmes terrestres, littoraux, maritimes 
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 362 Écologie 41 -->
 
 ##### Densification et renouvellement urbain : 475,3 M€ d’AE et 218,9 M€ de CP en 2021
 
@@ -1270,7 +1236,6 @@ Le conventionnement des projets de la seconde édition a commencé début 2022 c
 Le dispositif d’« aide aux maires densificateurs », dit aide à la relance de la construction durable, initialement doté de 350 M€ en AE et 175 M€ en CP en LFI 2021, a connu un redéploiement de crédits de 33 M€ en AE=CP au profit d’autres mesures du plan de relance, et a donné lieu à la consommation de 141,9 M€ en AE et de 141,5 M€ en CP.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Écologie Programme n° 362 Justification au premier euro PLR 2021 -->
 
 En 2021, ces aides ont été notifiées à 1 286 communes pour les accompagner dans leur effort de construction d’opérations de logements denses en contribuant au financement des équipements publics, infrastructures et autres aménités urbaines favorables à l’accueil de nouveaux ménages et à l’amélioration du cadre de vie des habitants. Ces communes ont autorisé près de 2500 opérations de construction entre septembre 2020 et août 2021, soit 67  450 logements équivalent à 1,357 millions de m² construits au-delà des seuils de densité fixés nationalement et donnant droit à l’aide, ce qui représente près de 19 500 logements aidés.
 
@@ -1305,7 +1270,6 @@ Les restes à payer (0,4 M€) correspondent aux aides qui n’ont pas pu être
 - MobBiodiv : Ce second appel à projet a pour objectif de soutenir des projets d’actions en faveur de la restauration d’écosystèmes terrestres et continentaux, de leurs fonctionnalités, et du maintien en bon état de conservation des espèces qui y sont inféodées. Quelques projets concernant la restauration écologique sur les milieux littoraux et marins ont également été financés hors de ces deux appels à projets.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 362 Écologie 43 -->
 
 ###### Aires protégées :
 
@@ -1344,7 +1308,6 @@ Les restes à payer (0,4 M€) correspondent aux aides qui n’ont pas pu être
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Écologie Programme n° 362 Justification au premier euro PLR 2021 -->
 
 - Conservatoire de l'espace littoral et des rivages lacustres (CELRL) : Le CELRL a engagé 9,8 M€ en AE et payé 3,6 M€ en CP (hors intérimaires qui représentent 0,1 M€ en AE en 2021). Le plan de relance permet au Conservatoire d’accroître et d’accélérer pour la période 2021-2023 la mise en œuvre de projets bénéficiant à la résilience de la biodiversité, ainsi qu’à la valorisation environnementale, économique, sociale et culturelle du littoral et des rivages lacustres. Le caractère partenarial des projets permet de faire jouer à plein l’effet levier des crédits mobilisés. Pour la mise en œuvre des 71 projets identifiés en 2021, 56 % des crédits seront issus du plan France Relance, soit 25 M€ sur trois ans mais le Conservatoire a réussi à déclencher des cofinancements en provenance des collectivités et des fonds européens (44 %). Les projets soutenus sont variés : la restauration écologique et hydraulique de l'étang Saint-Jean sur la Ria d'Etal (Morbihan), l'aménagement de l'accueil du public sur la plage de Saleccia sur le site de l'Agriate (Corse), la mise en valeur éducative et touristique du domaine de Sainte Lucie (Occitanie).
 
@@ -1375,7 +1338,6 @@ Le dispositif renforcement des barrages, initialement doté de 15 M€ en AE, e
 - 0,2 M€ en AE et 0,05 M€ en CP ont été consommés pour quelques travaux de démarrage d’opérations. Les travaux prévus sont divers en fonction de chaque aménagement, il peut s’agir de stabilisation de barrages ou de redimensionnement d’un évacuateur de crues (dispositif permettant d’éviter la submersion).
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 362 Écologie 45 -->
 
 Pour conclure concernant le renforcement des barrages, les 13 ouvrages bénéficiaires de la mesure ont pu être identifiés dès le premier trimestre 2021. 12 des 13 opérations ont trouvé des engagements financiers en 2021 qui ont permis en particulier la réalisation des études techniques indispensables aux travaux de sécurisation des barrages. Les diagnostics et avant-projets ont permis de préciser les chiffrages des travaux.
 
@@ -1410,7 +1372,6 @@ Cette enveloppe était dotée initialement en LFI 2021 de 250 M€ en AE et de 
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Écologie Programme n° 362 Justification au premier euro PLR 2021 -->
 
 - OFB : L’Office a consommé 39,8 M€ d’AE et 5 M€ de CP (hors intérimaires dédiés au traitement administratif des dossiers qui représentent 0,4 M€ en AE et 0,2 M€ en CP en 2021). Les projets financés permettent l’alimentation en eau potable, ce qui peut nécessiter de créer ou de renforcer des forages existants, la lutte contre les déperditions d’eau, la réhabilitation de réseaux de collecte des eaux usées, l’extension de systèmes d’assainissement, la mise en place d’unités de traitement d’eau potable ou d’études de faisabilité pour la création d’une usine de dessalement.
 
@@ -1443,7 +1404,6 @@ Alors que les activités industrielles représentent près de 20 % des émissio
 L'action décarbonation de l'industrie permet de financer le soutien à l’efficacité énergétique et à l’adaptation des procédés des entreprises industrielles ainsi que le soutien à la chaleur bas-carbone des entreprises industrielles.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 362 Écologie 47 -->
 
 ##### Soutien à l’efficacité énergétique et à l’adaptation des procédés des entreprises industrielles
 
@@ -1467,7 +1427,6 @@ Alors que la consommation de chaleur issue de sources fossiles représente une p
 Dans la continuité de la loi anti-gaspillage pour une économie circulaire, le plan de relance prévoit cette enveloppe pour accélérer le développement d’un modèle de production et de consommation circulaires visant à limiter la production de déchets et préserver les ressources naturelles, la biodiversité et le climat. Ces crédits sont venus renforcer les moyens mis en œuvre dans le cadre du fonds « économie circulaire et déchets » de l’Agence de l’environnement et de la maîtrise de l’énergie (Ademe).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Écologie Programme n° 362 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p048-t152 pages=48 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1506,7 +1465,6 @@ En 2021, des crédits à hauteur de 141 M€ en AE et 18 M€ en CP ont été 
 - Pour le tri à la source et la valorisation des biodéchets , le montant engagé en 2021 représente 28,8 M€, dont 81 % pour des investissements, 10 % des études et 7 % le changement de comportement. Les aides ont concerné pour 55 % la collecte séparée de biodéchets, 14 % la gestion de proximité, 12 % le compostage centralisé et 8 % le désemballage/déconditionnement.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 362 Écologie 49 -->
 
 - Enfin, concernant l’AAP relatif aux banaliseurs de déchets de soins à risques infectieux, 32 dossiers ont été déposés à la clôture du 15 octobre. La sélection des dossiers retenus sera finalisée début 2022 et une seconde clôture aura lieu le 1er mars.
 
@@ -1553,7 +1511,6 @@ Le montant initial de 10 M€ d'AE et 5 M€ de CP ouverts en LFI pour ce plan
 Par ailleurs, 231 400 € en AE et en CP ont été transférés pour financer des dépenses de communication transversales du plan France Relance. L’enveloppe dédiée au dispositif s'élève ainsi à 11 268 600 € en AE et 5 598 600 € en CP.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Écologie Programme n° 362 Justification au premier euro PLR 2021 -->
 
 10,1 M€ d'AE et 8,7 M€ de CP ont été consommés pour ce dispositif, dont 9,2 M€ en AE et 8,1 M€ en CP en titre 3 et 0,9 M€ en AE et 0,6 M€ en CP sur le titre 6.
 
@@ -1590,7 +1547,6 @@ Ce dispositif, initialement doté de 50 M€ en AE et 11 M€ en CP en LFI 202
 Visant à augmenter significativement les dynamiques de plantations de haies et d’arbres alignés sur les surfaces agricoles françaises, ce dispositif comporte un volet animation, qui est le premier volet lancé par les régions. Sauf pour la Normandie, tous les appels à projets ont été déployés hors programme de développement rural régional (PDRR) et tous sont clos. Sur le fond, les résultats des AAP animation témoignent d’un potentiel de plantation élevé ce qui permet d’anticiper une consommation de l’intégralité de l’enveloppe dédiée à la mesure.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 362 Écologie 51 -->
 
 Dans le cadre du volet Investissement, 12 régions ont ouvert le dispositif via leur PDRR, les autres passant par le cadrage national. Lancés dans un second temps, la majorité des appels à projets est close entre le 15/09 et 01/11/21, selon les régions, ce qui se traduira par une dynamique d’engagement au premier semestre de l’année 2022.
 
@@ -1627,7 +1583,6 @@ S’agissant de la promotion de la consommation de légumes secs dans l’alimen
 Concernant le volet accompagnement des entreprises, la convention avec Bpifrance a été signée par toutes les parties le 17 mai, engagée et a donné lieu au versement programmé sur 2021.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Écologie Programme n° 362 Justification au premier euro PLR 2021 -->
 
 ##### Filières animales
 
@@ -1662,7 +1617,6 @@ Le volet B « Soutien de projets locaux de refuges et associations pour l’acc
 Il s'est traduit par une consommation dynamique. Ce volet était initialement doté de 14 M€. Plusieurs demandes de fongibilité, concernant quatre régions, entre mesures ont permis de réabonder cette mesure à hauteur de 0,45  M€. En raison de son succès et de la priorité que constitue la lutte contre l'abandon des animaux domestiques, le Président de la République a annoncé lundi 4 octobre 2021 un réabondement de cette mesure à hauteur de 15 M€. Aussi, un nouvel appel à projets territorialisé a été lancé à la fin de l'année 2021.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 362 Écologie 53 -->
 
 Le volet C « Soutien aux soins vétérinaires pour les propriétaires les plus démunis » concerne : le soutien à la médecine vétérinaire solidaire ; la subvention pour les soins vétérinaires aux animaux des plus démunis via des associations départementales vétérinaires Vet pour tous ; et le soutien à la création de dispensaires vétérinaires adossés aux centres du SAMU social d’écoles vétérinaires.
 
@@ -1697,7 +1651,6 @@ Ce dispositif doté de 15 M€ en AE et 3,5 M€ en CP en LFI 2021 a donné li
 Cette mesure d’accompagnement dédiée aux secteurs des agroéquipements et du biocontrôle, contribuant à la transition agroécologique est mis en œuvre par Bpifrance, avec qui une convention a été signée le 17 mai.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Écologie Programme n° 362 Justification au premier euro PLR 2021 -->
 
 ##### Forêt
 
@@ -1748,7 +1701,6 @@ Ce dispositif doté de 50 M€ en AE et 15 M€ en CP en LFI 2021 a donné lie
 Le montant engagé auprès des bénéficiaires finaux par l’ASP s’élève à 16,6 M€, et le montant total des dossiers déposés représente une enveloppe de 27 M€.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 362 Écologie 55 -->
 
 Destinée à aider les petites communes rurales à mettre en œuvre les objectifs de la loi EGAlim (réforme prioritaire de l’État), la mesure « cantines scolaires » connaît un taux d’émargement inférieur aux prévisions en métropole, sachant qu’a contrario, en outre-mer, son déploiement est plus fort qu’anticipé.
 
@@ -1787,7 +1739,6 @@ Les PAT répondent à l’enjeu d’ancrage territorial mis en avant dans le Pla
 Cette mesure a rencontré un grand succès avec une bonne dynamique de consommation de l’enveloppe.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Écologie Programme n° 362 Justification au premier euro PLR 2021 -->
 
 La mesure est déclinée en deux volets.
 
@@ -1820,7 +1771,6 @@ Pour les projets nationaux, la mesure vise à soutenir les projets structurants 
 L’enveloppe allouée au guichet national de la mesure « alimentation locale et solidaire » (volet A) a été entièrement engagée pour un montant total de 4,1 M€.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 362 Écologie 57 -->
 
 Pour les projets locaux, la mesure vise à soutenir les acteurs autour de 3 thèmes principaux :
 
@@ -1860,7 +1810,6 @@ Sur ce volet territorialisé de la mesure « alimentation locale et solidaire 
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Écologie Programme n° 362 Justification au premier euro PLR 2021 -->
 
 ##### Verdissement des ports et de la flotte
 
@@ -1908,7 +1857,6 @@ Il a été transféré à FranceAgriMer 45 M€ en AE et 14,29 M€ en CP afin
 L’action Infrastructures et mobilités vertes finance des solutions de mobilité plus respectueuses de l’environnement ; elle s’inscrit dans la logique des propositions portées par la Convention Citoyenne pour le Climat. En cohérence avec les objectifs définis par la loi d’orientation des mobilités (LOM), l’action concerne à la fois les transports individuels et les transports collectifs, afin d’avoir un impact positif pour le plus grand nombre d’utilisateurs. Les mesures portées par cette action permettront de diminuer l’empreinte carbone et environnementale des transports et de développer la part modale des modes de transports non routiers (ferroviaire et vélo notamment) tout en répondant aux problématiques d’accessibilité et de desserte des territoires.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 362 Écologie 59 -->
 
 <!-- tableau id=p059-t234 pages=59 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1956,7 +1904,6 @@ L'enveloppe initialement ouverte en LFI pour les transports en commun en provinc
 395 M€ d’AE et 57,9 M€ de CP ont été consommés en 2021 pour les transports en commun de province et 670 M€ d’AE et 80,3 M€ de CP ont été consommés pour les transports en commun en Île-de-France.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Écologie Programme n° 362 Justification au premier euro PLR 2021 -->
 
 ###### Plan vélo
 
@@ -2003,7 +1950,6 @@ Il a permis la commande, en deux phases, de 3 130 véhicules pour les services 
 En CP, 46,015 M€ avaient initialement été positionnés sur le BOP pour régler les avances (80 %) auprès de l’Union des groupements d’achat public (UGAP). En fin d’année, 2,8 M€ ont été ajoutés et déduits de l’enveloppe prévue pour
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 362 Écologie 61 -->
 
 2022 pour permettre de verser le solde des premiers véhicules livrés. Les 48,8  M€ de CP 2021 ont intégralement été consommés.
 
@@ -2043,7 +1989,6 @@ La finalisation de l'engagement de ces dossiers aura lieu en 2022.
 L'action Énergie et technologies vertes vise à positionner la France à la pointe des technologies de production d’hydrogène renouvelable, à soutenir les innovations au service de la transition écologique (via le PIA), à renforcer la compétitivité des entreprises dans la filière nucléaire tout en développant des solutions innovantes pour la gestion des déchets radioactifs et à aider les secteurs aéronautique et automobile.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Écologie Programme n° 362 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p062-t152 pages=62 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2081,7 +2026,6 @@ Au titre de l’action consacrée au soutien à l’innovation et à la recherch
 En 2021, afin de permettre au CEA d’engager les montants nécessaires au lancement de ces deux projets et d’assurer les premiers engagements, un premier paiement de 30 M€ a été réalisé, sous la forme d’une dotation en fonds propres. Afin d’assurer le suivi de ces projets, un comité de pilotage a été mis en place. Une première réunion a été organisée en septembre 2021. Elle a permis de rappeler les enjeux des deux projets et de présenter leur état d’avancement, ainsi que les calendrier et chroniques de dépenses associés. S’agissant du projet NEWTAM, l’année 2021 a notamment été marquée par la création des outils de pilotage du projet (coûts, délais, risques, interfaces, base documentaire et répertoires partagés), la réalisation des études de sols et d’impact environnemental et la rédaction du cahier des charges. Concernant le projet NEW PLINIUS, l’année 2021 a été consacrée à l’étude de conception à coût objectif du projet et à la définition du choix du modèle industriel.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 362 Écologie 63 -->
 
 ###### Usine du futur : 55 M€ d’AE et 11,7 M€ de CP
 
@@ -2115,7 +2059,6 @@ Sur le volet aéronautique, les relèves ont permis de réceptionner 1 188 dossi
 La loi de finances pour 2021 a ouvert un total de 600 M€ en autorisations d’engagement (AE) et de 323,8 M€ en crédits de paiement (CP) au titre de l’action 09 « Dotation régionale d’investissement » (DRI).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Écologie Programme n° 362 Justification au premier euro PLR 2021 -->
 
 Cette enveloppe, dédiée aux régions, permet à ces dernières d’engager notamment un plan massif de rénovation énergétique des bâtiments publics et d’accélérer le développement des mobilités douces et des transports publics.
 
@@ -2146,7 +2089,6 @@ Concernant les transferts aux collectivités territoriales, les montants recouvr
 Enfin, s’agissant des transferts aux autres collectivités, les montants correspondent principalement à des subventions à des structures associatives et établissements, telle que la rénovation thermique des locaux de l’Académie Fratellini, en Seine-Saint-Denis (2,33 M€).
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 362 Écologie 65 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2328,7 +2270,6 @@ Enfin, s’agissant des transferts aux autres collectivités, les montants corre
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Écologie Programme n° 362 Justification au premier euro PLR 2021 -->
 
 <!-- p. 69 -->
 
@@ -2337,7 +2278,6 @@ Enfin, s’agissant des transferts aux autres collectivités, les montants corre
 # PROGRAMME 363 : Compétitivité
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Compétitivité Programme n° 363 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -2358,7 +2298,6 @@ Par ailleurs, un plan de soutien à l’export (action n°3) est déployé : un 
 ##### La mise à niveau numérique de l’État, des territoires et des entreprises (action n°4), ainsi que la modernisation des administrations régaliennes, constituent un enjeu central de modernisation au service de l’objectif de compétitivité
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2021 Bilan stratégique Programme n° 363 Compétitivité 71 -->
 
 porté par le programme. Un grand plan d’action pour moderniser les infrastructures numériques de l’État, des territoires et des entreprises est ainsi financé, notamment par le biais d’appels à projets, avec deux objectifs distincts : monter en gamme pour les TPE, PME et ETI, grâce à un accompagnement vers les technologies de l’industrie du futur ou encore les solutions d’intelligence artificielle ; améliorer le service public pour l’État et les collectivités, à la fois par la qualité de vie au travail, par l’efficacité de l’action publique et par l’amélioration de la relation entre les usagers et ces services, par le biais d’un effort sans précédent en faveur des infrastructures et des équipements sur tous les territoires pour le confort des agents et des usagers.
 
@@ -2391,7 +2330,6 @@ Enfin, le secteur culturel (action n°5) fait l’objet de mesures spécifiques 
 ##### INDICATEUR 5.1 : Rang de la France au sein de l’UE en matière d’intégration des technologies dans les entreprises
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Compétitivité Programme n° 363 Objectifs et indicateurs de performance PLR 2021 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2421,7 +2359,6 @@ Le taux de consommation des AE est légèrement inférieur à la prévision 2021
 La programmation initiale en CP était basée sur les besoins exprimés par les ministères, à partir de prévisions qui permettaient alors d’escompter un rythme très soutenu de réalisation des projets de relance. La réalisation de certaines mesures par les ministères chargés de leur mise en œuvre ayant parfois été plus longue que prévu initialement, une sous-consommation a été observée en CP.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Programme n° 363 Compétitivité 73 -->
 
 #### OBJECTIF 2 – Assurer la contribution des garanties publiques au soutien de la compétitivité
 
@@ -2468,7 +2405,6 @@ La reconstitution de l’échantillon contrefactuel s’appuie sur une méthodol
 Le nouvel indicateur de pérennité proposé est alors obtenu en calculant la moyenne de chaque sous-indicateur, pondérée par le poids de leur périmètre respectif dans le total des bénéficiaires (soit le périmètre Bpifrance des fonds « développement », « transmission », « trésorerie », d’un côté, et le périmètre du fonds « création » de l’autre).
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Compétitivité Programme n° 363 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### INDICATEUR
 
@@ -2526,7 +2462,6 @@ Périmètre : Nombre d'emplois créés ou maintenus par les entreprises bénéfi
 Modalités de calcul : Sondage auprès des entreprises bénéficiaires par BPI Financement.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Programme n° 363 Compétitivité 75 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -2551,7 +2486,6 @@ Modalités de calcul : Sondage auprès des entreprises bénéficiaires par BPI F
 - Le dispositif prendra fin à la consommation totale des crédits du dispositif, prévue d’ici mai 2022. En prolongeant les moyennes réalisées sur 2021, le dispositif permettra d’aider environ 1690 projets et de créer ou conforter 285 000 emplois, que l’on peut ramener de manière conservatrice à 1 600 projets et 270 000 emplois.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Compétitivité Programme n° 363 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### OBJECTIF 4 – Soutenir les entreprises à l’export
 
@@ -2604,7 +2538,6 @@ La mesure « Chèques relance VIE » est entrée en vigueur au 1er décembre 202
 En 2021, le nombre de jeunes VIE ayant été envoyés en mission au sein d’une PME ou ETI avec le soutien du chèque relance VIE s’établissait à 824. Cet indicateur est donc réalisé à 54 % par rapport à la cible elle-même révisée de 1 525 missions. Cette moindre performance traduit la fermeture prolongée d’une majorité de pays hors UE  : USA, Royaume-Uni, Australie, Nouvelle-Zélande, Chine, Afrique du Sud par exemple. A titre d’illustration, le nombre de VIE en poste au sein des pays tiers (grands groupes et PME/ETI) est ainsi passé de 6 039 en janvier 2020 à 2 577 en décembre 2021.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Programme n° 363 Compétitivité 77 -->
 
 ##### Indicateur 4.2
 
@@ -2653,7 +2586,6 @@ Au-delà du fait que le mode de calcul a évolué entre 2020 et 2021, les résul
 - La détermination ou le mode de calcul de certains sous-indicateurs mériteraient d’être interrogés, du fait d’écarts constatés entre deux années successives (par exemple concernant le pourcentage de PME vendant en ligne est passé de 15 % en 2019 à 12 % en 2021). Cependant, ces résultats s’appuient pour la plupart sur des indicateurs dont les dernières données disponibles datent de 2020, et les résultats 2021 reflètent donc essentiellement la situation antérieure à la crise de la Covid19.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Compétitivité Programme n° 363 Objectifs et indicateurs de performance PLR 2021 -->
 
 - Le focus réalisé sur les TPE dans le cadre du baromètre France Num (qui prend en compte l’impact de la crise, les données ayant été récoltées en 2021) fait apparaître une progression significative de la numérisation des TPE et PME notamment en termes de visibilité : en 2020, 37 % des entreprises interrogées avaient un site vitrine, en 2021, elles sont 66 %.
 
@@ -2678,7 +2610,6 @@ Concernant les critères qui étaient connus au moment de la prévision et qui p
 4b3 - PME Vente en ligne dans les autres États membres  : avec 6 % des entreprises qui vendent en ligne dans les autres États membres, la France se situe à la 25e place parmi les États membres.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Programme n° 363 Compétitivité 79 -->
 
 ## Présentation des crédits
 
@@ -2733,7 +2664,6 @@ Concernant les critères qui étaient connus au moment de la prévision et qui p
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Compétitivité Programme n° 363 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2780,7 +2710,6 @@ Concernant les critères qui étaient connus au moment de la prévision et qui p
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Programme n° 363 Compétitivité 81 -->
 
 <!-- tableau id=p081-t333 pages=81 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2808,7 +2737,6 @@ Concernant les critères qui étaient connus au moment de la prévision et qui p
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Compétitivité Programme n° 363 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2851,7 +2779,6 @@ Concernant les critères qui étaient connus au moment de la prévision et qui p
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Programme n° 363 Compétitivité 83 -->
 
 <!-- tableau id=p083-t136 pages=83 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -2872,7 +2799,6 @@ Concernant les critères qui étaient connus au moment de la prévision et qui p
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Compétitivité Programme n° 363 Justification au premier euro PLR 2021 -->
 
 ## Justification au premier euro
 
@@ -2919,14 +2845,12 @@ La diminution nette des crédits par rapport au PLF pour 2021 de 86 M€ en AE 
 - de l’amendement n° II-1 adopté à l’Assemblée nationale en première lecture du PLF pour 2021 (-70 M€ en AE et en CP) venant en contrepartie d'une accélération, par le biais de la dernière LFR pour 2021, des enveloppes en faveur des aides à la numérisation des commerces, du soutien à l'investissement de la filière automobile, des projets de diversification, de modernisation et d’amélioration de la performance environnementale des procédés de production des PME et ETI de la filière aéronautique civile et des dispositifs d’aide à la relocalisation dans les secteurs critiques et dans les territoires ;
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 363 Compétitivité 85 -->
 
 - de l’amendement n° II-3 adopté à l’Assemblée nationale en première lecture du PLF pour 2021 (-16 M€ en AE et en CP) venant en contrepartie d’une accélération, par le biais de la dernière LFR pour 2021, des aides pour la numérisation des commerces.
 
 Ces annulations permettaient notamment de respecter l'enveloppe globale de 100 Md€ du plan de relance.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Compétitivité Programme n° 363 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p086-t164 pages=86 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2960,7 +2884,6 @@ Ces annulations permettaient notamment de respecter l'enveloppe globale de 100 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 363 Compétitivité 87 -->
 
 ### Justification par action
 
@@ -2999,7 +2922,6 @@ Cette dépense s’inscrit dans l’objectif du Plan de relance de mobiliser l�
 150 M€ ont de même été mobilisés auprès de Bpifrance pour octroyer une garantie en fonds propres aux fonds de capital-investissement qui investissent dans des PME et ETI, afin de garantir jusqu’à 1,1 Md€ de financements.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Compétitivité Programme n° 363 Justification au premier euro PLR 2021 -->
 
 ##### Abondement des fonds régionaux d’investissement : 15 M€ en AE et en CP
 
@@ -3028,7 +2950,6 @@ Le dispositif a donné lieu en 2021 à la consommation de 40 M€ en AE et en C
 Ces crédits permettent à l’État de compenser le coût pour l'ACOSS, caisse nationale du réseau des URSSAF, des pertes de recettes résultant de l'exonération de forfait social prévue pour les abondements des employeurs versés en complément des versements personnels dans le cadre du Plan d'épargne salariale. Le dispositif favorise le financement des entreprises en fonds propres et est de nature à permettre un meilleur rendement de leur épargne pour les salariés.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 363 Compétitivité 89 -->
 
 <!-- tableau id=p089-t161 pages=89 -->
 - **Titre** : ACTION 02 – Souveraineté technologique et résilience
@@ -3072,7 +2993,6 @@ Les crédits, prévus au titre du soutien au secteur spatial, ont permis de fina
 Opérés par le CNES, ces projets ont permis de soutenir 93 entreprises, dont près de 80  % de PME et startups dans l’ensemble des régions, y compris outre-mer, Plus de 250 emplois ont été créés ou maintenus grâce à ces projets. Les derniers dispositifs ont été publiés en fin d’année 2021 et les lauréats seront sélectionnés d’ici la fin du premier semestre 2022.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Compétitivité Programme n° 363 Justification au premier euro PLR 2021 -->
 
 Le Plan de relance a financé par ailleurs, à hauteur de 150,0 M€ en AE et en CP, la recherche duale :
 
@@ -3093,7 +3013,6 @@ L’appel à projets « Relocalisation : sécurisation des approvisionnements 
 Les projets soutenus répondent à l’objectif de renforcer la résilience de l’industrie française en sécurisant ou en (re)localisant des productions dans cinq secteurs critiques : la santé, l’agroalimentaire, l’électronique, les intrants essentiels à l’industrie et les télécommunications (5G). Il peut s’agir de créations de nouvelles unités de production, d’investissements dans des unités de production existantes pour augmenter et moderniser leurs capacités de production ou les rendre plus productives et plus flexibles, ou encore de développements et mises en œuvre à l’échelle industrielle de procédés technologiques innovants. Seuls les projets les plus crédibles, les plus porteurs et répondant scrupuleusement aux objectifs de l’appel à projets ont été retenus.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 363 Compétitivité 91 -->
 
 Par ailleurs, compte tenu du succès du dispositif « Relocalisation : soutien aux projets industriels dans les territoires », celui-ci a bénéficié de majorations d’enveloppe de + 50 M€ de CP en LFR1, + 257 M€ en AE lors de la LFR2 et d’un redéploiement interne de 68,3 M€ en AE. Cette ressource supplémentaire a ainsi permis de financer davantage de projets prometteurs et répondant aux critères de sélectivité.
 
@@ -3132,7 +3051,6 @@ Dans le cadre d’un contrat de recherche collaborative entre une entreprise et 
 - jeunes diplômés de niveau master ou jeunes docteurs embauchés par un laboratoire de recherche et accueillis à temps partiel en entreprise.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Compétitivité Programme n° 363 Justification au premier euro PLR 2021 -->
 
 À la fin de l’exercice 2021, on compte 513 conventions de collaboration signées, 174 ayant reçu un avis favorable – c’est à dire en phase de signature - et 339 en cours d’instruction. Concernant les personnels de recherche et développement, on dénombre 607 conventions signées, 210 conventions avec avis favorable et 345 en cours d’instruction.
 
@@ -3173,7 +3091,6 @@ Le soutien financier aux entreprises, en particulier aux PME et aux ETI, dans le
 Le dispositif initialement doté de 60,30 M€ en AE et en CP en LFI 2021 a été redimensionné en cours d’année et a donné lieu à la consommation de 54,23 M€ en AE et en CP sur le titre 6 (dépenses d’intervention). Cette subvention a été versée dans le cadre d’une convention signée le 8 mars 2021 pour la mise en œuvre du volet export du Plan de relance du Gouvernement.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 363 Compétitivité 93 -->
 
 Ces crédits financent la mise en place, de 2020 à 2022 par l’opérateur, des dispositifs suivants :
 
@@ -3208,7 +3125,6 @@ Ces crédits ont permis la mise en place de FASEP pour accroître le soutien aux
 Ainsi, les FASEP portés par le Plan de relance ont permis de financer deux appels à projets innovants destinées prioritairement aux PME : en 2020 « solutions innovantes pour la réduction et la valorisation des déchets » (18 FASEP portés par 17 PME) et en 2021 « solutions innovantes pour la décarbonation des services essentiels » (19 FASEP portés par 16 PME), ainsi que des FASEP relevant des mêmes thèmes que ces deux AAP, mais n’ayant pas été sélectionnés dans ce cadre (8 FASEP) et enfin des projets hors normes du fait de leur montant (supérieur à 1 M€) et leurs caractéristiques (2 FASEP), mais qui participaient d’une démarche de soutien à des projets d’export majeurs dans le cadre du soutien à la sortie de crise.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Compétitivité Programme n° 363 Justification au premier euro PLR 2021 -->
 
 ##### Marque France : 0,3 M€ en AE et CP
 
@@ -3250,7 +3166,6 @@ L’action n° 04 regroupe à la fois les crédits destinés à l’accompagneme
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 363 Compétitivité 95 -->
 
 ###### Ministère de l’économie, des finances et de la relance (922 M€ en AE et 214 M€ de CP):
 
@@ -3279,7 +3194,6 @@ Le décret prévoyant d’étendre le dispositif à l’ensemble des TPE frança
 Dans le cadre des redéploiements de moyens du plan de relance, cette mesure a fait l’objet d’une annulation, occasionnant ainsi un retrait d'engagement pour -5 M€ d'AE.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Compétitivité Programme n° 363 Justification au premier euro PLR 2021 -->
 
 ###### Ministère de l’intérieur (343 M€ d’AE et 229 M€ de CP) :
 
@@ -3334,7 +3248,6 @@ Le projet de système d’information élections « SIE 2 » (0,88 M€ en AE
 Ce nouveau système permet la remontée dématérialisée des résultats et leur publication sur Internet pour les élections nationales : présidentielle, législatives, sénatoriales, européennes, régionales et territoriales associées (Corse, Martinique et Guyane), départementales, municipales et métropolitaine lyonnaise, référendum. Les investissements de
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 363 Compétitivité 97 -->
 
 2021 ont permis de compléter le financement afin de respecter l’échéancier fixé à l'élection présidentielle 2022. Le SIE2 étant actuellement en phase de qualification, le « SIE1 » sera maintenu pour les législatives de 2022.
 
@@ -3393,7 +3306,6 @@ Le dispositif « Plainte en ligne » (0,90 M€ en AE et CP en LFI 2021) fait a
 Le dispositif d’alerte aux populations « Reverse 112 », budgété à hauteur de 37 M€ euros en AE et CP en LFI, présente une consommation de 14,93 M€ en AE et 7,03 M€ en CP, dont 8,41 M€ en AE et 4,21 M€ en CP sur le titre 3 et 6,52 M€ en AE et 2,82 M€ en CP sur le titre 5.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Compétitivité Programme n° 363 Justification au premier euro PLR 2021 -->
 
 La faible consommation de crédits s’explique par l’impact de la crise sanitaire. L’ensemble des crédits restants fait l’objet d’un report sur 2022.
 
@@ -3442,7 +3354,6 @@ Le dispositif de rénovation des secrétariats généraux pour l’administratio
 En plus des crédits affectés sur le programme 216, le dispositif de site unique de la direction générale de la sécurité intérieure (DGSI) a été budgété à hauteur de 23,07 M€ en AE/CP en LFI 2021 pour une consommation de 3,16 M€ en AE et 2 M€ en CP, dont 0,78 M€ en AE et 0,62 M€ en CP sur le titre 3 et 2,38 M€ en AE et 1,39 M€ en CP sur le titre 5. L’ensemble des AE ont été affectées sur tranches fonctionnelles.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 363 Compétitivité 99 -->
 
 La crise sanitaire a eu un impact non négligeable sur l’avancée des chantiers, expliquant le retard dans la consommation des crédits. L’ensemble des crédits nécessaires à la réalisation du projet « Site unique DGSI » ont été reportés sur l’année 2022.
 
@@ -3485,7 +3396,6 @@ Initialement doté de 844 526 €, le dispositif de financement des travaux li�
 Le coût du déménagement et des travaux d’installation nécessaires s’est élevé à 445 510  € en AE/CP sur le titre 3, soit un montant inférieur à la dotation prévue. Un transfert sortant en gestion de 159 300 € en AE et en CP, destiné à financer les dépenses de communication du plan de relance a été effectué au moyen d’une partie des crédits restés disponibles sur ce dispositif.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Compétitivité Programme n° 363 Justification au premier euro PLR 2021 -->
 
 ##### Créations de places d’hébergement :
 
@@ -3522,7 +3432,6 @@ Enfin, les économies en gestion liées aux retards de conventionnement ont perm
 L’ensemble des 408 places a été ouvert en 2021 et les ouvertures de places supplémentaires ont bénéficié d’un report à hauteur de 2,3 M€ en CP pour assurer le financement de l’intégralité des places en 2022 soit 458 places.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 363 Compétitivité 101 -->
 
 ##### Ministère de la Transformation et de la Fonction publiques : 122,2 M€ en AE et 52,9 M€ en CP
 
@@ -3569,7 +3478,6 @@ Les dépenses réalisées concernent principalement le réseau interministériel
 Le dispositif « Soutien à l’innovation et à la transformation numériques de l’État et des territoires  » (ITN) initialement doté de 291 M€ en AE et 94,9 M€ en CP en LFI pour 2021, dont 137 M€ en AE et 45 M€ en CP pour la DINUM, a donné lieu à la consommation de 42,4 M€ en AE et 30,8 M€ en CP et pour la DITP de 53,83 M€ en AE et de 14,72 M€.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Compétitivité Programme n° 363 Justification au premier euro PLR 2021 -->
 
 La consommation est répartie entre des dépenses de fonctionnement (opérées par la DINUM et l’ANCT), des dépenses d’intervention (opérées par la DINUM, les collectivités et l’ANCT) et des dépenses d’investissement.
 
@@ -3600,7 +3508,6 @@ Les dépenses d’investissement sont principalement réalisées par voie de dé
 Les dépenses d’intervention concernent principalement la thématique ITN7 au titre du fonds «  Transformation numérique des collectivités territoriales » du volet « mise à niveau numérique de l’État et des territoires » du plan de relance, pour un total de 17,9 M€ en AE et CP. L’État accompagne et finance le raccordement des collectivités aux API nationales et à FranceConnect. De plus, il octroie des subventions à l’ANCT qui pilote un dispositif visant à faire émerger des projets numériques au profit des collectivités territoriales et de leurs groupements. L’État a également financé l’accompagnement des petites et moyennes collectivités dans le développement de projets numériques, en lien avec la vie quotidienne des citoyens et leurs relations avec l'administration locale et des projets menés par les collectivités appuyés par les laboratoires d’innovation territoriale, ainsi que, dans le cadre du programme Demat ADS, le soutien et l’accélération du déploiement au sein des collectivités territoriales ou des centres instructeurs de solutions permettant de répondre aux exigences de la loi ELAN, c’est-à-dire la réception et l'instruction dématérialisée des demandes d'autorisation d'urbanisme.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 363 Compétitivité 103 -->
 
 Les dépenses se répartissent comme suit :
 
@@ -3639,7 +3546,6 @@ L’hybridation des formations doit permettre aux établissements de mettre en p
 Les projets se focalisent donc essentiellement sur l’équipement nécessaire au passage à la modalité hybride ainsi que sur le financement de l’accompagnement dans cette transformation, à travers le recrutement de conseillers et ingénieurs pédagogiques et multimédia.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Compétitivité Programme n° 363 Justification au premier euro PLR 2021 -->
 
 ii. Formation des enseignants au numérique
 
@@ -3684,7 +3590,6 @@ Dans la mesure où l’appel à projets a été réalisé à la fin de l’anné
 Le MENJS met en œuvre 4 mesures au sein du programme 363 (action 04) :
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 363 Compétitivité 105 -->
 
 ##### Mise à niveau numérique de l'État - Continuité pédagogique : 97 573 229 € en AE et 11 253 393 € en CP
 
@@ -3723,7 +3628,6 @@ De plus, l’enveloppe complémentaire de 9,7 M€ a abondé la mesure en fin d
 S’agissant du volet « Hybridation de l’enseignement en lycées », le contexte des élections régionales a pu entraîner un décalage de plusieurs mois dans la mise en œuvre de cette mesure pour certains territoires.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Compétitivité Programme n° 363 Justification au premier euro PLR 2021 -->
 
 La totalité des crédits non consommés a été reportée sur 2022.
 
@@ -3766,7 +3670,6 @@ Le SGDSN et l’ANSSI en son sein, a été doté en LFI 2021, au titre du progra
 Ces dépenses ont été effectuées en titre 3 - dépenses de fonctionnement - à hauteur de 15,3 M€ en AE et 4,6 M€ en CP, en titre 5 - dépenses d'investissement - à hauteur de 3,2 M€ en AE et 2,1 M€ en CP et en titre 6 - dépenses d'intervention - à hauteur de 51 M€ en AE et 25,3 M€ en CP.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 363 Compétitivité 107 -->
 
 L’exécution principalement réalisée sur les crédits de titre 6 est justifiée par le modèle du plan de relance de l’ANSSI qui s’est orienté fortement vers une action territoriale. Celle-ci s’est traduite par le versement de subventions aux collectivités territoriales et établissements publics locaux, comptabilisées en titre 6.
 
@@ -3791,7 +3694,6 @@ Ce dispositif a permis de développer et d’acquérir les matériels et logicie
 Ce dispositif alloue également des crédits aux collectivités territoriales (9 M€ en AE et 4 M€ en CP) qui s’impliquent dans le projet de création d’un centre régional dédié à la cybersécurité (remontée des alertes, aide à la réponse à incident auprès des bénéficiaires des différents territoires). Sept régions ont été subventionnées en 2021 pour la création d’un tel centre. Deux autres centres ont été créés pour le secteur maritime (via une délégation de gestion aux SPM) ainsi que pour le secteur santé, via une subvention à l’agence du numérique en santé qui porte le projet.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Compétitivité Programme n° 363 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p108-t161 pages=108 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 05 – Culture
@@ -3829,7 +3731,6 @@ Les opérations d’investissement portées par le CMN (Villers-Cotterêts et R�
 Le dispositif « Monuments historiques non État », initialement doté de 40 000 000 € en AE et 10 000 000 € en CP en LFI 2021, a donné lieu à la consommation de 41 119 269 € en AE et 11 709 352 € en CP sur le titre 6. La consommation des crédits de cette enveloppe correspond essentiellement au versement par les DRAC de subventions d’investissement aux collectivités ou personnes privées. La surconsommation a été permise par redéploiement de crédits à partir des deux autres enveloppes des dispositifs patrimoniaux déconcentrés du programme 363 en 2021.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 363 Compétitivité 109 -->
 
 Le dispositif « Autres équipements patrimoniaux », initialement doté de 20 000 000 € en AE et 10 000 000 € en CP en LFI 2021, a donné lieu à la consommation de 16 527 836 € en AE et 4 107 163 € en CP sur le titre 6. Cette enveloppe concerne des opérations sur des sites archéologiques, des centres d’étude et de conservation des archives territoriales ou encore des musées locaux. L’essentiel des opérations ont été lancées et les crédits largement engagés en 2021. Les sous-consommations sont liées aux délais opérationnels.
 
@@ -3852,7 +3753,6 @@ Le dispositif « Rénovation du réseau des écoles d’architecture et de créa
 Le dispositif « Fonds stratégique pour le développement de la presse », initialement doté de 45 000 000 € en AE et 22 500 000 € en CP en LFI 2021, a donné lieu à la consommation de 19 322 675  € en AE et 4 388 277 € en CP sur le titre 6. En AE et CP, un redéploiement de 3 M€ au profit des sociétés de l’audiovisuel public a été décidé depuis cette enveloppe, portant les AE à consommer en 2021 à 19,5 M€. Les modalités de fonctionnement du Fonds stratégique pour le développement de la presse (FSDP) expliquent l’apparente sous-consommation en CP en 2021 : en effet les règles encadrant le versement des subventions publiques au projet d’investissement sont principalement régies par le décret n° 2018-514 du 25 juin 2018 et les conventions signées dans le cadre du FSDP se conforment à ces dispositions, ainsi il est possible de verser sur demande du bénéficiaire une avance maximale de 30  % du montant de la subvention une fois le projet démarré. Les versements ultérieurs sont ensuite effectués sur justification de la réalisation du projet. Des versements intermédiaires peuvent être effectués en fonction de l’avancement du projet sans pouvoir dépasser 80 % du montant total. Le versement d’un solde, d’un paiement intermédiaire, ou d’une avance, reste conditionné au dépôt et à l’instruction d’une demande complète par le bénéficiaire. La durée moyenne de réalisation d’un projet est par ailleurs d’environ trois ans, ce qui explique à titre principal l’étalement de la consommation des CP.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Compétitivité Programme n° 363 Justification au premier euro PLR 2021 -->
 
 Le dispositif « Transition écologique du secteur de la presse », initialement doté de 15 875 000 € en AE et 7 875 000 € en CP en LFI 2021, a donné lieu à la consommation de 2 274 355 € en AE et 916 942 € en CP sur les titres 3 et 6. Le fonds pour la transition écologique a pour objectif de financer des projets de recherche et développement destinés à réduire l’empreinte carbone du secteur de la presse et à proposer des solutions innovantes pour accompagner la transition de la filière. L’appel à projets a été diffusé le 3 août 2021 (avec un retard de deux mois, lié notamment à un recours à un prestataire pour la gestion de l’AAP). Afin de recueillir un maximum de dossiers structurants, la date de clôture de l’envoi des dossiers a été fixée au 15 octobre 2021, ce qui explique la faible consommation de crédits en 2021. La mesure, dotée de 8 M€ en AE et CP en 2022, doit faire l’objet d’un travail de redéfinition des critères d’attribution. Ce travail permettra d’envisager un engagement, puis un paiement des crédits, lors du 2e semestre  2022.
 
@@ -3865,7 +3765,6 @@ Le dispositif « Aide à la modernisation des librairies », initialement doté 
 Le dispositif « Acquisition de livres des bibliothèques publiques », initialement doté de 10 000 000 € en AE et 5 000 000 € en CP en LFI 2021, a donné lieu à la consommation de 7 000 000 € en AE et en CP sur le titre 6. En 2021, le portage a été effectué par le CNL. Au regard de l’afflux de demandes, un ajustement à la hausse de + 2 M€ a été obtenu par un redéploiement de crédits initialement destinés à l’enseignement supérieur portant ainsi la dotation du dispositif à 7 M€ en 2021 et diminuant à due concurrence l’enveloppe prévue en 2022. Enfin, devant l’afflux de demandes, le CNL a fourni une avance de +0,6 M€ à partir de son fonds de roulement correspondant à 101 dossiers qui lui sera compensée en 2022, portant l’ensemble de la mesure à 7,6 M€ pour 2021. En 2022, le CNL dispose ainsi d’une enveloppe disponible pour le dispositif de 2,4 M€.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 363 Compétitivité 111 -->
 
 Le dispositif « Quartiers culturels créatifs », initialement doté de 3 000 000 en AE et 1 500 000 € en CP en LFI 2021, a donné lieu à la consommation de 1 864 400 € en AE et en CP sur les titres 3 et 6. La prévision de consommation pour 2022 est de 1,1 M€ et résultera en partie du second comité de 2021 qui s’est déroulé trop tardivement pour l’engagement de toutes les attributions avant la fin de l’exercice 2021 et d’un troisième comité qui aura lieu en 2022, mais dont la date reste à définir.
 
@@ -3888,7 +3787,6 @@ Deux mesures de transfert sont intervenues en gestion 2021 à partir des crédit
 - un transfert de 31 000 000 € en AE et 15 500 000 € en CP vers le programme 103 au titre d’un accompagnement public de la modernisation des imprimeries de presse.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Compétitivité Programme n° 363 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p112-t161 pages=112 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 06 – Commandes militaires
@@ -3924,7 +3822,6 @@ La consommation en AE, destinée à permettre l’engagement du marché d’acqu
 Le dispositif d’acquisition d’hélicoptères de secours pour la sécurité civile, initialement doté de 1 600 000 euros en CP en LFI, a donné lieu à la consommation de 3 861 299 euros en AE et de 2 290 498 euros de CP (dont 194 120 euros sur le titre 3 qui concernent le MCO initial des cellules des appareils et des dépenses de formation et 2 096 378 € sur le titre 5). Les crédits inscrits en LFI ont été complétés par des reports de crédits de la gestion 2020.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 363 Compétitivité 113 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -4120,7 +4017,6 @@ Le dispositif d’acquisition d’hélicoptères de secours pour la sécurité c
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 363 Compétitivité 117 -->
 
 Le dispositif « Business France » a donné lieu en 2021 à une subvention à l’opérateur Business France de 54,23 M€ en AE et en CP.
 
@@ -4145,7 +4041,6 @@ Les 4 M€ en AE et CP ont été versés à l’ANS par une subvention d’inte
 - numériser le management des organisations sportives ;
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Compétitivité Programme n° 363 Justification au premier euro PLR 2021 -->
 
 - mutualiser des solutions numériques entre plusieurs fédérations.
 
@@ -4206,7 +4101,6 @@ Le dispositif « Soutien aux opérateurs nationaux de la création en fonctionn
 - à l’opérateur « Théâtre national de Chaillot » de 300 000 € en AE et en CP ;
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 363 Compétitivité 119 -->
 
 - à l’opérateur « Théâtre national de la Colline » de 200 000 € en AE et en CP ;
 
@@ -4263,7 +4157,6 @@ Enfin, le dispositif « Rénovation des écoles d’architecture et de créatio
 # PROGRAMME 364 : Cohésion
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Cohésion Programme n° 364 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -4294,7 +4187,6 @@ Par ailleurs, le soutien aux personnes précaires est renforcé, par l’interm�
 - la modernisation du réseau routier national et le renforcement des ponts.
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2021 Bilan stratégique Programme n° 364 Cohésion 123 -->
 
 Enfin, des efforts sont également consentis en faveur de la recherche (action n° 5) et de la coopération sanitaire (action n° 8) : des crédits additionnels à la trajectoire de la loi de programmation pour la recherche sont prévus dans le cadre du plan de relance au sein de ce programme pour accélérer la montée en charge des interventions de l’Agence nationale de la recherche ; des actions de soutien à des projets dans le secteur de la sécurité sanitaire et pour l’accès à un vaccin seront mises en place dans les pays en développement.
 
@@ -4317,7 +4209,6 @@ Enfin, des efforts sont également consentis en faveur de la recherche (action n
 ##### INDICATEUR 3.1 : Faciliter l'insertion dans l'emploi des jeunes
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Cohésion Programme n° 364 Objectifs et indicateurs de performance PLR 2021 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -4349,7 +4240,6 @@ Le taux de consommation des AE est supérieur à la prévision 2021 actualisée.
 Le taux de consommation en CP, supérieur à la prévision 2021 actualisée, reflète également le dynamisme de la mise en œuvre des mesures portées par le programme, conformément aux objectifs de déploiement rapide du plan.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Programme n° 364 Cohésion 125 -->
 
 #### OBJECTIF 2 – Contribuer à la sauvegarde de l'emploi dans les secteurs affectés
 
@@ -4408,7 +4298,6 @@ Il s'agit du nombre d'heures d'activité partielle ayant fait l'objet de demande
 La donnée est produite par la DGEFP.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Cohésion Programme n° 364 Objectifs et indicateurs de performance PLR 2021 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -4435,7 +4324,6 @@ Au cours de l’année 2021, 829,9 millions d’heures chômées ont été finan
 Point d'attention : les entreprises ayant jusqu'à six mois après leur fin de période d'autorisation pour déposer leur demande d'indemnisation, les résultats présentés sont encore susceptibles d'évoluer.
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Programme n° 364 Cohésion 127 -->
 
 #### OBJECTIF 3 – Offrir une solution à tous les jeunes
 
@@ -4486,7 +4374,6 @@ Numérateur : nombre de sortants de contrats de professionnalisation en emploi n
 Dénominateur : nombre de sortants du dispositif (en y incluant ruptures et échecs à l’obtention de la qualification).
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Cohésion Programme n° 364 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ## Présentation des crédits
 
@@ -4549,7 +4436,6 @@ Dénominateur : nombre de sortants du dispositif (en y incluant ruptures et éch
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Programme n° 364 Cohésion 129 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4579,7 +4465,6 @@ Dénominateur : nombre de sortants du dispositif (en y incluant ruptures et éch
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Cohésion Programme n° 364 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p130-t164 pages=130 lignes="Prévision LFI 2020|Consommation 2020" -->
 - **Titre** : 2020 / CRÉDITS DE PAIEMENT
@@ -4607,7 +4492,6 @@ Dénominateur : nombre de sortants du dispositif (en y incluant ruptures et éch
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Programme n° 364 Cohésion 131 -->
 
 <!-- tableau id=p131-t222 pages=131 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4649,7 +4533,6 @@ Dénominateur : nombre de sortants du dispositif (en y incluant ruptures et éch
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Cohésion Programme n° 364 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p132-t164 pages=132 -->
 - **Titre** : DÉCRETS DE TRANSFERT
@@ -4690,7 +4573,6 @@ Dénominateur : nombre de sortants du dispositif (en y incluant ruptures et éch
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 364 Cohésion 133 -->
 
 ## Justification au premier euro
 
@@ -4741,7 +4623,6 @@ Total des autorisations de fongibilité asymétrique délivrées au programme : 
 La diminution des crédits de 44 M€ en AE et CP résulte de l’adoption d’un amendement (n° II-3) en contrepartie partielle (le restant étant gagé, au sein de l’enveloppe du plan France Relance, sur le programme 363 « Compétitivité ») d'une augmentation de 60 M€ des aides à la numérisation des commerces. Cette annulation concernait les dispositifs de soutien aux commerces et à l’artisanat sur le programme – prêts croissance, entrepreneuriat et soutien d’actions collectives en faveur du commerce.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Cohésion Programme n° 364 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p134-t164 pages=134 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -4775,12 +4656,10 @@ La diminution des crédits de 44 M€ en AE et CP résulte de l’adoption d’
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 364 Cohésion 135 -->
 
 En corollaire de l'échéancier, il doit être rappelé qu'une partie des AE engagées n'auront pas forcément vocation à être compensées par des CP ensuite. En effet, un taux de chute habituel doit être anticipé sur certains dispositifs (primes exceptionnelles notamment) qui pourront entraîner des retraits d'engagements a posteriori.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Cohésion Programme n° 364 Justification au premier euro PLR 2021 -->
 
 ### Justification par action
 
@@ -4815,7 +4694,6 @@ Le dispositif d’APLD est mis en œuvre par la voie de la négociation collecti
 Cet accord ou document unilatéral est soumis à la validation/homologation de l’autorité administrative. La décision d'homologation ou de validation de l’administration vaut autorisation d'activité partielle de longue durée pour une durée de six mois. L'autorisation est renouvelée par période de six mois, au vu notamment d’un bilan portant sur le respect des engagements de l’employeur et d'un diagnostic actualisé de la situation économique et des perspectives d'activité de l'établissement, transmis au moment de la demande de renouvellement.
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 364 Cohésion 137 -->
 
 Le taux horaire de l’allocation versée à l’employeur en APLD est égal à 60 % de la rémunération horaire brute calculée selon les modalités prévues à l’article R. 5122-12 du code du travail. L’allocation est plafonnée à 60  % de 4,5 fois le taux horaire du SMIC. Le salarié placé en activité partielle de longue durée reçoit, quant à lui, une indemnité horaire, versée par son employeur, correspondant à 70 % de sa rémunération brute. Il permet à l’employeur de bénéficier d’un reste à charge de 15 %.
 
@@ -4848,7 +4726,6 @@ Les crédits inscrits en LFI 2021 étaient de 588 M€ en autorisations d’eng
 Ces crédits ont fait l’objet d’un transfert en gestion sur le programme 103 « Accompagnement des mutations économiques et développement de l’emploi » de la mission « Travail et emploi ». 200 M€ ont été redéployés sur le dispositifs Transitions collectives.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Cohésion Programme n° 364 Justification au premier euro PLR 2021 -->
 
 La consommation de ces crédits au titre du FNE sur le programme 103 s’établit à 387,9  M€ en en autorisations d’engagement et 237,9 M€ en crédits de paiement sur le programme 103.
 
@@ -4878,7 +4755,6 @@ Cette dépense constitue, en nomenclature, un transfert aux entreprises.
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 364 Cohésion 139 -->
 
 <!-- tableau id=p139-t152 pages=139 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4922,7 +4798,6 @@ Les places créées dans le périmètre des licences universitaires concernent d
 Les places IFSI sont gérées par les régions via un transfert en dotation globale de fonctionnement (DGF) de 47 M€.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Cohésion Programme n° 364 Justification au premier euro PLR 2021 -->
 
 ##### Sous action : garantie prêts étudiants
 
@@ -4965,7 +4840,6 @@ La mesure, initialement dotée de 21,64 M€ en AE et 7,2 M€ en CP, consiste
 Ce dispositif répond à un double objectif : soutenir l’insertion des jeunes dans l’emploi et préserver l’action associative. Les postes FONJEP doivent être occupés par des jeunes âgés de 18 ans à moins de 31 ans. Le dispositif permet d’allouer aux associations une subvention annuelle de 7 164 € pendant 3 ans, non renouvelable.
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 364 Cohésion 141 -->
 
 Le Plan de relance prévoyait le déploiement de 2 000 postes FONJEP sur l’ensemble du territoire (1 000 postes en 2021 et 1 000 postes en 2022). Pour l’année 2021, 960 postes ont été attribués au niveau régional et 40 postes devaient l’être au niveau national. Au 31 décembre 2021, 19 postes FONJEP jeunes nationaux avaient été effectivement attribués. Le reliquat des postes a été redéployé vers les services déconcentrés (21 postes).
 
@@ -4998,7 +4872,6 @@ Le dispositif relatif au financement de la création de nouvelles places en ins
 Ces crédits sont destinés au financement de près de 16 000 créations de places nouvelles sur la période 2020-2022 pour accompagner la mise en œuvre du Ségur de la Santé et du Plan d’attractivité des métiers de l’autonomie et du grand âge.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Cohésion Programme n° 364 Justification au premier euro PLR 2021 -->
 
 La direction des finances, des achats et des services (DFAS) du ministère des solidarités et de la santé est responsable du budget opérationnel du programme dédié à cette mesure. En outre, en tant que responsable de l’unité opérationnelle portant ces crédits, elle a été chargée de les déléguer sous forme de subventions aux Régions.
 
@@ -5055,7 +4928,6 @@ La budgétisation des 60 000 entrées jeunes en 2021 au titre du plan 1Jeune1So
 - aucun cofinancement par les conseils départementaux.
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 364 Cohésion 143 -->
 
 Les paramètres effectivement appliqués à ces contrats en 2021 ont été les suivants :
 
@@ -5102,7 +4974,6 @@ Pour les Régions, la prise en charge de cette revalorisation a été prise en c
 En LFI 2021, étaient donc prévus 85 M€ d’autorisations d’engagement et de crédits de paiement au titre de cette mesure.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Cohésion Programme n° 364 Justification au premier euro PLR 2021 -->
 
 Ces crédits ont fait l’objet d’un transfert vers le programme 103 et ont été exécutés à hauteur de 78,31 M€ en AE et 36,46 M€ en CP sur ce programme.
 
@@ -5141,7 +5012,6 @@ Les crédits associés ont fait l’objet d’un transfert vers le programme 103
 En nomenclature, cette dépense constitue un transfert aux collectivités territoriales.
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 364 Cohésion 145 -->
 
 ##### Formations certifiantes aux savoirs numériques
 
@@ -5176,7 +5046,6 @@ Pour 2021, 57,16 M€ en autorisations d’engagement et 801,32 M€ en crédi
 - l’ouverture de crédits dans le cadre de la loi n°2021-953 de finances rectificative n°2 pour 2021 : 3 529,44 M€ en autorisations d’engagement et 2 337,51 M€ en crédits de paiement afin de tenir compte de la prolongation décidée par le Gouvernement mais aussi afin d’intégrer la forte dynamique des entrées en apprentissage constatée.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Cohésion Programme n° 364 Justification au premier euro PLR 2021 -->
 
 Le total des crédits ouverts en 2021 pour ce dispositif s’établit ainsi à 5 768,35 M€ en autorisations d’engagement et de 3 157,28 M€ en crédits de paiement pour une consommation réelle de 5 953,14 M€ en autorisations d’engagement et 4 011,61 M€ en crédits de paiement. Ce niveau d’exécution traduit la dynamique très importante d’entrées en apprentissage, dynamique supérieure à celle anticipée en LFI et en LFR.
 
@@ -5217,7 +5086,6 @@ En nomenclature, cette dépense constitue un transfert aux entreprises.
 Dans le cadre du plan  « 1 jeune 1 solution », et dans le cadre de l’obligation de formation prévue par la loi n° 2019-791 du 26 juillet 2019 pour une école de la confiance et entrée en vigueur en septembre 2020, un programme d’un capacité théorique d’accueil de 35 000 places à destination des jeunes de 16 à 18 ans a été créé. D’une durée de quatre mois, ce programme a pour objectif de leur permettre de découvrir des métiers et de définir leur projet professionnel.
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 364 Cohésion 147 -->
 
 Chaque jeune mineur identifié comme décrocheur se voit proposer, en grande majorité par les Missions locales, une solution en fonction de ses besoins et de la maturité de son projet. Ce dispositif vient donc enrichir l’offre existante d’un programme spécifique pour les jeunes décrocheurs qui ont besoin d’un temps d’accompagnement pour se projeter dans un projet professionnel et de formation. Elle combine une offre d’hébergement, un travail sur les compétences de bases et le savoir-être, des phases de découverte des métiers, un accompagnement social. Elle débouche sur un projet mûri et une meilleure orientation vers les offres existantes : retour en formation initiale, apprentissage ou parcours de formation continue, service civique, parcours d’accompagnement ou d’insertion sociale et professionnelle.
 
@@ -5250,7 +5118,6 @@ Les missions locales sont chargées de l’accompagnement des jeunes les plus é
 Dans le cadre du plan de relance, un montant de 100 M€ en AE et en CP supplémentaires a été alloué en LFI 2021 pour financer un surcroît d’activité des missions locales afin de faire face aux conséquences de la crise sanitaire. Ce montant de 100 M€ devait permettre aux missions locales d’accueillir 50 000 jeunes supplémentaires en Garantie jeunes, pour un total de 150 000 jeunes accompagnés en 2021, et 80 000 jeunes supplémentaires en PACEA. Ces crédits ont fait l’objet d’un transfert en gestion vers le programme 102 « Accès et retour à l’emploi » de la mission « Travail et emploi ».
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Cohésion Programme n° 364 Justification au premier euro PLR 2021 -->
 
 En 2021, l’exécution de ces crédits sur le programme 102 s’établit à  102,4 M€ en AE et en CP. La sur-exécution résiduelle constatée s’explique par la fongibilité permise entre les crédits destinés aux dispositifs jeunes au niveau régional.
 
@@ -5287,7 +5154,6 @@ L’exécution de ces crédits sur le programme 102 a été de 83,45 M€ en au
 Cette dépense constitue un transfert aux ménages.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 364 Cohésion 149 -->
 
 ##### Accompagnement des jeunes diplômés vers l’emploi par l’Association pour l’emploi des cadres (APEC)
 
@@ -5318,7 +5184,6 @@ En 2021, la consommation sur le programme 102 de ces crédits de relance s’est
 En nomenclature, cette dépense constitue un transfert aux autres collectivités et aux entreprises.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Cohésion Programme n° 364 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p150-t161 pages=150 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 03 – Handicap
@@ -5351,7 +5216,6 @@ Le dispositif d’emploi accompagné, issu de la loi du 8 août 2016, a vocation
 Initialement mobilisé sur décision de la commission des droits et de l’autonomie des personnes handicapées (CDAPH), le dispositif d’emploi accompagné peut être prescrit directement, depuis 2020, par le service public de l’emploi (Pôle emploi, Cap emploi et Missions locales). Il est mobilisé en complément de l’offre existante de services, aides et prestations d’accompagnement proposées notamment par les structures relevant du service public de l’emploi. Il est cofinancé par l’État, par le fonds d’insertion des personnes handicapées dans la fonction publique (FIPHFP) et l’association générale du fonds pour l'insertion professionnelle des personnes handicapées (AGEFIPH).
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 364 Cohésion 151 -->
 
 L’enveloppe initiale de 15 M€ du plan de relance destinée au renforcement des dispositifs d'accompagnement vers et dans l'emploi des travailleurs handicapés a été mise en œuvre pour moitié en 2021 (7,5 M€) et est programmée pour moitié en 2022 (7,5 M€).
 
@@ -5381,7 +5245,6 @@ Ces dépenses constituent un transfert aux entreprises.
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Cohésion Programme n° 364 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p152-t152 pages=152 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5423,7 +5286,6 @@ Ces structures sont notamment chargées de financer les projets de transition pr
 - L'enveloppe du plan de relance de 100 M€ a permis de financer 4101 PTP.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 364 Cohésion 153 -->
 
 Une dotation de 100 M€ en autorisations d'engagement et crédits de paiement a été versée aux AT-pro, via France compétences, soit l’intégralité des crédits ouverts en LFI 2021.
 
@@ -5456,7 +5318,6 @@ Lorsque le coût de la formation excède le crédit en euros dont dispose un act
 ##### En nomenclature, cette dépense constitue en effet un transfert aux autres collectivités et non un transfert aux ménages.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Cohésion Programme n° 364 Justification au premier euro PLR 2021 -->
 
 ##### Revalorisation de la rémunération des adultes en formation
 
@@ -5495,7 +5356,6 @@ En 2021, l’intégralité des crédits budgétés a été versée à l’opéra
 En nomenclature, cette dépense constitue une subvention pour charges de service public.
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 364 Cohésion 155 -->
 
 <!-- tableau id=p155-t161 pages=155 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 05 – Recherche
@@ -5536,7 +5396,6 @@ En 2021, la contribution du plan de relance à ce dispositif s’est traduite pa
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Cohésion Programme n° 364 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p156-t152 pages=156 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5570,7 +5429,6 @@ Le plan de relance se veut à la fois solidaire et territorial avec le souci d�
 Cette action rassemble les moyens du plan de relance dédiés au soutien des territoires et à la cohésion territoriale. Elle inclut notamment les garanties de recettes octroyées aux collectivités territoriales pour leur permettre de faire face aux impacts de la crise sanitaire, ainsi qu’un ensemble de dispositifs visant à soutenir l’activité dans les territoires et à renforcer leur résilience sur le long terme : développement du numérique, renforcement des infrastructures routières et notamment des ponts, rénovation des commerces de centre-ville, développement du tourisme durable.
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 364 Cohésion 157 -->
 
 <!-- tableau id=p157-t152 pages=157 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5614,7 +5472,6 @@ Au 31 décembre 2021, 222,22 M€ en AE et 89 M€ en CP ont été exécutés.
 Dans le cadre du dispositif des conseillers numériques France Services, 10 M€ en AE ont été engagés par la DGCL auprès de la Caisse des dépôts et consignations - banque des territoires (CDC) au titre des dépenses de fonctionnement. De même, 4 M€ de CP ont été versés. Les dépenses de fonctionnement recouvrent notamment les crédits exécutés par la CDC sous forme d’achats de prestations concernant la formation des conseillers (certifications des conseillers, formation professionnelle) et l’ingénierie pour l’animation du dispositif (kits d’accompagnement, habillement des conseillers, etc.). Par ailleurs, 190 M€ en AE ont été engagés par la DGCL auprès de la CDC au titre des dépenses d’intervention. De même, 76 M€ de CP ont été versés. Les dépenses d’intervention couvrent les subventions versées aux structures accueillant des conseillers et portant leur contrat de travail. Il s’agit de structures publiques (collectivités territoriales et leurs groupements, GIP, EPA, services déconcentrés de l’État…) et de structures privées (associations, fondations et entreprises relevant de l’économie sociale et solidaire, structures indépendantes ou entreprises à mission ou ayant une délégation de service public).
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Cohésion Programme n° 364 Justification au premier euro PLR 2021 -->
 
 ##### Cohésion territoriale - Accélération du Plan France Très Haut Débit (PTHD) : 240 M€ en AE
 
@@ -5643,7 +5500,6 @@ Au total, 139 projets d’investissement ont été soutenus. L’ensemble des pr
 - 15 % de l’enveloppe pour le thermalisme (7,7 M€), à l’instar du projet de rénovation des Grands thermes et le renouvellement de l’offre thermal de bien-être à La Bourboule dans le Massif central, ayant bénéficié d’une subvention de l’État de 4,8 M€ ;
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 364 Cohésion 159 -->
 
 - 15 % de l’enveloppe pour l’hébergement touristique (7,4 M€), recouvrant par exemple un projet de reconversion du sanatorium de Haslach en résidences de tourisme à Munster dans le Haut-Rhin (1,9 M€), ou encore la requalification de la station du Markstein dans le massif des Vosges (1,8 M€) permettant de détruire une friche touristique (ancien hôtel de luxe), située au centre de la station ;
 
@@ -5680,7 +5536,6 @@ Les foncières auront vocation à racheter les locaux et les rénover, voire les
 Ces opérations peuvent générer un déficit qui doit être couvert par une subvention d’équilibre au profit de cet opérateur, notamment dans les territoires les plus fragilisés, où les loyers projetés ne permettent pas de couvrir les dépenses d’acquisition et de rénovation par les recettes locatives. Afin de faciliter l’émergence de programmes de rénovation ambitieux, le Plan de relance prévoit la création d’un fonds de restructuration des locaux d’activité, doté de 60 M€, pour combler les déficits d’opération. Ce fonds intervient en qualité de dernier financeur pour combler le déficit constaté à hauteur d’un seuil maximal de 50 %. Le fonds intervient obligatoirement au profit de programmes localisés dans des territoires fragilisés caractérisés par un zonage réglementaire (ACV, PVD, ZRR, ZAFR, QPV, NPRU…).
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Cohésion Programme n° 364 Justification au premier euro PLR 2021 -->
 
 Au 31/12/2021, 58 demandes de subvention ont été enregistrées, 24 ont déjà été validées pour un montant total de 41,3 M€ permettant de traiter 476 locaux pour une surface totale de 78 136 m². Ces programmes de rénovation génèrent un investissement global de 206 M€ HT au niveau des territoires et permettent de créer ou de sauvegarder 750 emplois directs (emplois des commerces traités) et 1 700 emplois indirectes pour la conduite des opérations (acquisition, travaux).
 
@@ -5717,7 +5572,6 @@ Conformément aux orientations souhaitées par l’État, l’ADEME a déployé 
 Les deux premières actions ont été déployées par la mise en place d’un réseau de partenaires régionaux chargés de recruter et d’accompagner localement les porteurs de projet pour accroître leur efficacité énergétique ou s’inscrire dans une démarche d’économie circulaire. Pour le « slow tourisme », un appel à manifestation d’intérêt national a été lancé avec 2 relevés. Les trois actions ont permis d’engager 12 M€ sur les 25 M€ de dotations reçues. L’écart à l’objectif est principalement lié à un taux de passage à l’acte suite au diagnostic qui demeure modeste, les porteurs de projets manquant de capacité d’investissement en cette période d’activité compliquée par la crise sanitaire.
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 364 Cohésion 161 -->
 
 Ces actions se poursuivront et seront complétées en 2022 dans le cadre de «  Destination France », plan de reconquête et de transformation touristique.
 
@@ -5767,7 +5621,6 @@ Les dispositifs logements de l’action soutien aux personnes précaires (accél
 5 M€ en AE et 1,5 M€ en CP ont fait l’objet d’un transfert au profit du programme 123 pour la construction de centres d’hébergement d’urgence en outre-mer.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Cohésion Programme n° 364 Justification au premier euro PLR 2021 -->
 
 Les crédits restants ont été mis à la disposition des opérateurs Fonds National des Aides à la Pierre (FNAP) et Agence nationale d’amélioration de l’habitat (ANAH) par conventions de délégation ad hoc, prévoyant le versement en 2021 de 20 M€ AE=CP au FNAP et de 3 M€ AE=CP à l’ANAH. En gestion, ces conventions ont été revues par avenant conduisant à la délégation effective de 8 M€ AE=CP au FNAP et 12,7 M€ en AE et 3 M€ en CP à l’ANAH.
 
@@ -5804,7 +5657,6 @@ La répartition globale des crédits de paiement des projets sélectionnés est 
 La moitié des dossiers retenus dans le cadre de l’AAP Pauvreté sont des projets transversaux qui cumulent plusieurs des quatre thématiques du cahier des charges (accès aux biens, accès aux droits, insertion et soutien aux familles).
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 364 Cohésion 163 -->
 
 On identifie 404 projets transversaux pour un budget global de 62 M€. Parmi les 337 projets retenus dans une thématique unique, l’objectif d’accès aux biens essentiels est prépondérant (17,9 M€ pour 164 projets), suivi de l’insertion (12,4 M€, 94 projets) de l’accès aux droits (5,3 M€, 58 projets) et du soutien aux familles (1,3 M€, 21 projets).
 
@@ -5813,7 +5665,6 @@ Ces projets font l’objet d’une évaluation individualisée sur la base d’i
 Un comité interministériel de suivi des projets de lutte contre la précarité et de l’innovation sociale s’est réuni pour la première fois en octobre 2021 avec pour objectif d’organiser le suivi des différents dispositifs de soutien aux associations. Il associait différentes directions d’Administration centrale et établissements publics ayant financé des mesures de lutte contre la pauvreté. Un premier bilan sur le suivi global des projets de l’AAP Pauvreté a été présenté à cette occasion, appuyé par une enquête menée auprès des 741 lauréats sur des données concrètes et restituant une cartographie des actions soutenues. L’enquête sera renouvelée tous les six mois et permettra d’assurer un suivi régulier des projets conventionnés dans le cadre de l’AAP
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Cohésion Programme n° 364 Justification au premier euro PLR 2021 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -5872,7 +5723,6 @@ Un comité interministériel de suivi des projets de lutte contre la précarité
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 364 Cohésion 165 -->
 
 ###### Ministère du Logement
 
@@ -5905,7 +5755,6 @@ Les crédits dédiés à cette mesure ont permis de financer l’accompagnement 
 - aides aux associations en difficulté (908 847 €, soit 8,3 % des crédits).
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Cohésion Programme n° 364 Justification au premier euro PLR 2021 -->
 
 Par type de structure financée, les crédits versés se répartissent de la manière suivante :
 

@@ -32,7 +32,6 @@ errata: []
 #### MAI 2013
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 # Mission
 
@@ -45,7 +44,6 @@ errata: []
 ## Programme 164 – Cour des comptes et autres juridictions financières
 
 <!-- p. 3 -->
-<!-- entete-page: 3 COUR DES COMPTES -->
 
 #### Sommaire
 
@@ -71,7 +69,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 # Synthèse
 
@@ -94,7 +91,6 @@ Le programme 165 a été principalement marqué par la poursuite du nécessaire 
 Le programme 126 a, pour sa part, vu se mettre en place des mesures d’économies de ses dépenses de fonctionnement, notamment par une diminution sensible des frais de déplacements des conseillers ainsi que des frais de représentation. Il a, également, été marqué par des mesures importantes visant à résoudre le problème structurel du financement de la caisse de retraite des membres et des anciens membres du CESE, tout d’abord par un alignement, décidé à l’été 2011, du taux de cotisation, des avantages familiaux et du taux de rendement sur les règles de la fonction publique (ce qui a permis une baisse de 15% des pensions), ensuite par la création d’une contribution de sauvegarde fixée à 1% du montant brut des pensions distribuées et enfin par une décision d’alimenter la caisse de retraite par des recettes de valorisation du Palais d’Iéna à hauteur de 0,5 M€ par an jusqu’en 2018, puis de 1 M€ par an entre 2019 et 2021 et de 1,5 M€ au-delà. Pour la seule année 2012, ce sont ainsi 11,32 M€ qui ont été versés pour le financement de la caisse : 2,94 M€ de cotisations « patronales », 3,4 M€ de subvention d’équilibre de l’Etat, 3,48 M€ de subvention exceptionnelle financée à partir des recettes de valorisation et des économes réalisées sur les titres 2 et 3, ainsi que 1,48 M€ de cotisations prélevées sur les indemnités des membres. Par ailleurs, la direction du budget a consenti, pour le triennal 2013-2015, une augmentation de 1,5 M€ de la subvention d’équilibre de l’Etat. Il convient, enfin, de rappeler que, au 13 octobre 2012, les ayant-droits de la caisse de retraite étaient 857, les pensions s’élevant à 11,33 M€ en 2012.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION CONSEIL ET CONTROLE DE L’ETAT 5 -->
 
 Le programme 164, quant à lui, a été principalement marqué par les incidences budgétaires de l’entrée en vigueur du dispositif de réorganisation du ressort de certaines chambres régionales des comptes, qui a entrainé le regroupement de sept d’entre elles, pour en porter le nombre à 20 au lieu de 27 (à titre indicatif : 2,10 M€ en AE et 1,46 M€ en CP en hors titre 2). Parallèlement, les mesures législatives se sont traduites par un accroissement des missions de la Cour.
 
@@ -105,7 +101,6 @@ La Cour formule une recommandation au titre de l’exercice 2012 :
 -Placer le CESE sous le régime budgétaire et comptable de droit commun.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 # Introduction et présentation de la mission
 
@@ -122,7 +117,6 @@ Les crédits exécutés de la mission se montent à 593,4 M€ en AE (soit une m
 Il importe, enfin, de souligner qu’une véritable logique de performance s’est imposée au sein de ces trois programmes et qu’elle a une certaine incidence sur la répartition des effectifs et des crédits.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION CONSEIL ET CONTROLE DE L’ETAT 7 -->
 
 ## I - Les dépenses de l’exercice et la gestion des crédits
 
@@ -155,7 +149,6 @@ Pour l’ensemble de la mission, l’exercice 2012 ne fait pas ressortir de dér
 - Pour le programme 165, les écarts entre la LFI et les crédits disponibles sont principalement constitués, pour les crédits de fonctionnement et d’investissement, par les reports en 2012 des crédits ouverts à la fin de l’année 2011 en LFR et par les AE affectées non engagées en fin d’année 2011. Par ailleurs, pour les crédits de titre 2, l’écart est dû à l’ouverture de 4,9 M€ par décret d’avance, notamment pour compenser l’absence de départs en retraite initialement prévus.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Le besoin en crédits (4,9 M€) s’explique par les aléas de gestion suivants :
 
@@ -174,7 +167,6 @@ Compte tenu de ces éléments, le Conseil d’Etat devrait renforcer ses outils 
 Quant aux écarts entre les crédits disponibles et la consommation, ils sont, en AE, essentiellement constitués par les AE affectées non engagées correspondant aux opérations d’investissement pour lesquelles il est prévu d’engager prochainement des travaux et, en CP, le résultat d’un décalage entre la programmation et l’exécution budgétaire des dépenses de fonctionnement et d’investissement en partie causé par un début de gestion ralenti du fait du déménagement des services dans les nouveaux locaux de la rue de Richelieu.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION CONSEIL ET CONTROLE DE L’ETAT 9 -->
 
 - Pour le programme 126, la différence entre la LFI et les crédits disponibles est principalement la conséquence de l’inscription de 1,53 M€ de fonds de concours provenant de la valorisation du Palais d’Iéna, notamment grâce à deux contrats de mise à disposition du Palais signés avec les maisons de vente Pierre Bergé et la maison de couture Prada. Par ailleurs, tous les crédits disponibles ont été consommés.
 
@@ -196,7 +188,6 @@ Pour ce qui est des écarts entre les crédits disponibles et la consommation, i
 - Pour le programme 165, l’évolution des crédits de titre 2 ouverts en LFI entre 2011 et 2012 s’explique notamment par la création de 25 emplois et la prise en compte de l’ensemble des mesures transversales. Il convient de souligner que, sur les 40 emplois inscrits en LFI 2012, 15 devaient être financés par un transfert en gestion en provenance du ministère de l’intérieur. Par ailleurs, la consommation des crédits a été supérieure aux crédits ouverts en gestion, jusqu’à l’abondement exceptionnel de 4,9 M€ intervenu en fin d’exercice. Il est deux principales raisons à cela : d’une part, un sureffectif de magistrats, d’une soixantaine d’ETP, qui n’a pu être résorbé et qui est la conséquence à la fois d’un ajournement des départs à la retraite et de moindres départs en détachement et de plus nombreuses réintégrations de magistrats détachés, et d’autre part une absence de mise en œuvre du transfert du ministère de l’intérieur pour le financement des 15 ETPT.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 En hors titre 2, l’évolution à la baisse des AE s’explique par une consommation exceptionnelle en 2011 consécutive à l’engagement du bail des nouveaux locaux de la rue de Richelieu qui hébergent, depuis le début de l’année 2012, les services du Conseil d’Etat. Pour les CP, un niveau important de reports de crédits 2011 a conduit à un niveau élevé de consommation en 2012.
 
@@ -213,7 +204,6 @@ Les budgets des trois programmes de la mission ne présentent pas de rupture par
 - Pour le programme 165, la programmation initiale des crédits a été réalisée dans la continuité des objectifs prioritaires du budget triennal
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION CONSEIL ET CONTROLE DE L’ETAT 11 -->
 
 2011-2013, c’est-à-dire la réduction des délais de jugement tout en préservant la qualité des décisions juridictionnelles. Dès lors, les déterminants ayant permis d’élaborer le budget ont été, notamment, liés aux hypothèses d’augmentation du contentieux devant les juridictions administratives et d’évolution des principaux indicateurs (réduction des délais de jugement - Cf. infra).
 
@@ -230,7 +220,6 @@ Il n’y a pas eu de sous-estimation significative sur le programme et aucun mou
 - Pour le programme 164, les grandes tendances de la programmation étaient celles de la réforme des juridictions financières, notamment le regroupement de sept CRTC, et le schéma stratégique des systèmes d’information, qui va se poursuivre en 2013. Pour le titre 2, le socle de la prévision de dépenses était constitué de la dépense réalisée hors CAS Pensions en 2011 et intégrant des facteurs d’évolution tels que le schéma d’emplois ou l’impact du GVT.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 La programmation des crédits hors titre 2 a, quant à elle, notamment tenu compte des dépenses récurrentes et des mesures d’économies à réaliser, en particulier pour le fonctionnement, grâce à la mutualisation des achats et à la réforme de la carte des juridictions financières.
 
@@ -247,7 +236,6 @@ Il convient, également, de noter qu’aucun aléa de gestion n’a conduit les 
 - Le programme 165 présente des spécificités en matière de gestion des crédits de titre 2 qui sont liées au statut des magistrats administratifs et des agents de greffe et qui contraignent les modalité de gestion et de rémunération de ces deux populations. Par ailleurs, le niveau des dépenses de fonctionnement de la juridiction administrative est fortement lié à l’évolution de l’activité juridictionnelle, à l’instar des frais postaux, de papier et de traduction, notamment pour la CNDA. En outre, la juridiction administrative bénéficie de locaux constitués, en grande partie, d’immeubles classés qui génèrent donc d’importantes dépenses d’investissement.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION CONSEIL ET CONTROLE DE L’ETAT 13 -->
 
 Les mouvements de crédits ayant touché le programme sont principalement constitutés par des reports. En AE, il s’agit essentiellement de 11 M€ d’AE affectées non engagées et de 4,8 M€ hors fonds de concours. En CP, ce sont 13,3 M€ hors fonds de concours qui sont concernés. Par ailleurs, 0,31 M€ de crédits de titre 2 et 0,06 M€ de crédits de titre 3 ont été transférés par le ministère des affaires sociales et de la santé pour le financement des greffes des TITSS et de la CNTSS.
 
@@ -258,7 +246,6 @@ Aucune opération de fongilité asymétrique n’est intervenue sur le programme
 Aucune annulation de crédit n’est intervenue en 2012, mais il y a eu recours à la fongibilité entre actions. Les charges à payer de l’exercice s’élèvent à 1,99 M€ et sont composées de différentes dépenses, dont le dernier versement à la caisse de retraite, pour un montant de 1,80 M€ (Cf. supra). Lorsque ces charges à payer auront été prises en compte, les crédits auront été intégralement consommés.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Il convient, enfin de noter que le CESE souhaite redéployer les emplois des fonctions support vers son cœur de métier afin de valoriser sa production intellectuelle. Ce processus sera long car il ne peut être opéré que lors des départs en retraite ou lors de détachements des agents. Il nécessite, en outre, une gestion prévisionnelle des emplois et des compétences volontariste et structurante.
 
@@ -271,7 +258,6 @@ La fongibilité asymétrique n’a pas été mise en œuvre par le programme. Le
 Des dépenses non reconductibles ont été effectuées en fin d’exercice pour des travaux immobiliers (0,5 M€) réalisés dans le cadre de la réforme des juridictions. Pour ce qui est des dépenses normales, certains paiements ont été différés, essentiellement pour des raisons de calendrier budgétaire. Enfin, au 31 décembre 2012, 5,66 M€ n’ont pas été consommés sur le titre 2, dont 4,49 M€ de crédits LFI en raison d’un niveau d’effectifs réalisés inférieur de 57 ETPT au plafond d’emplois. Sur le hors titre 2, 6,37 M€ en AE et 7,3 M€ en CP n’ont pas été consommés.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION CONSEIL ET CONTROLE DE L’ETAT 15 -->
 
 ## II - Les grandes composantes de la dépense
 
@@ -306,7 +292,6 @@ Des dépenses non reconductibles ont été effectuées en fin d’exercice pour 
 Pour l’année 2012, les plafonds d’emploi sont restés stables pour les programmes 126 (162 ETPT) et 164 (1 840 ETPT), mais ils ont continué d’augmenter pour le programme 165 (3 655 ETPT), justifiés par l’évolution du contentieux des cours administratives d’appel et des tribunaux administratifs, ainsi que par l’alourdissement des charges pesant sur les juges administratifs et par les besoins de la CNDA pour renforcer sa capacité de jugement (Cf. supra).
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 - Le programme 165 a un schéma d’emploi qui s’élève à 42 ETP, incluant notamment le solde entre les arrivée et les départs à hauteur de 61 magistrats. Les mesures catégorielles se sont décomposées en mesures indemnitaires (0,8 M€ au titre de la revalorisation du régime indemnitaire des agents de greffes de la juridiction administrative, des agents du Conseil d’Etat et de la CNDA, ainsi que 0,3 M€ au titre de la revalorisation des indemnités des présidents et assesseurs de la CNDA dans le cadre de la réforme des audiences de cette juridiction) et en mesures statutaires (0,1 M€ destinés au financement de la révision de la grille indiciaire des magistrats administratifs). Quant aux mesures diverses, elles se sont élevées à 0,37 M€, dont 0,24 M€ au titre du remboursement des jours de CET.
 
@@ -315,7 +300,6 @@ Pour l’année 2012, les plafonds d’emploi sont restés stables pour les prog
 - Le programme 164 a, quant à lui, enregistré 177 entrées et 214 sorties, dont 51 départs à la retraite. La moitié des recrutements a été réalisée par la voie du détachement et la moitié des départs a correspondu à des fins de détachement. Il convient de souligner que le solde des entrées et des sorties est négatif de 37 ETP, alors qu’il avait été positif de 16 ETP en 2011. Par ailleurs, la proportion des recrutements par la voie du détachement a été plus faible en 2012, qui fut une année atypique par rapport à 2011. En effet, les recrutements consécutifs à des retours de détachement et après disponibilité ont été beaucoup plus nombreux, s’agissant pour l’essentiel de retours de magistrats des cabinets ministériels sortants au moment du changement de gouvernement ou de réintégrations temporaires d’autres magistrats avant qu’ils soient appelés dans les nouveaux cabinets ministériels. En outre, le choix des agents affectés dans les sept CRC regroupées de quitter les juridictions financières pour intégrer d’autres administrations explique en partie l’augmentation du nombre des départs en 2012 (214) par rapport à 2011 (166).
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION CONSEIL ET CONTROLE DE L’ETAT 17 -->
 
 Enfin, au titre des mesures catégorielles du programme 164, 0,5 M€ avaient été programmés pour la mise en place de la prime de fonctions et de résultats au corps des attachés des juridictions financières. Le montant de la dépense est, cependant, estimé à seulement 0,07 M€, le coût prévisionnel sur la seule année 2012 de cette mesure ayant été surévalué. Pour les mesures diverses, 1,5 M€ ont été consacrés au dispositif d’accompagnement des personnels concernés par le regroupement de sept juridictions financières.
 
@@ -328,7 +312,6 @@ L’ensemble des programmes de la mission n’a pas été concerné par la rédu
 - Le programme 126 a réalisé des économies depuis 2010, notamment sur les dépenses de déplacements des conseillers, qui ont diminué de 20 %, ainsi que sur les dépenses liées aux relations internationales et celles concernant le cabinet du président. Le CESE souligne que la diminution de près de 1 M€ en 2013 de la dotation de fonctionnement devra être suivie de manière attentive, les dépenses de 2012 démontrant que le véritable montant des charges de fonctionnement se situe un peu au-delà de 5 M€, soit au-dessus des 4,36 M€ accordés pour 2013.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 - Pour le programme 164, la Cour des comptes s’attache à maîtriser ses dépenses et à rénover ses outils et méthodes. Ainsi, la réforme des juridictions financières, accompagnée de l’accroissement de ses missions, en termes de certification des comptes d’entités publiques comme de renforcement du dispositif de suivi des recommandations, de mise en place des enquêtes d’évaluation et de missions d’assistance au Parlement et au gouvernement, s’effectuent à moyens constants. Au-delà des ajustements liés au CAS Pensions et à l’incidence conjoncturelle du coût de la réforme des CRC qui, à terme, à vocation à générer des économies en termes de gestion, la Cour s’efforce de réduire ses frais de fonctionnement. Elle le fait,notamment par un recours accru à la mutualisation des achats et par une politique active de réduction de son parc de véhicules, de ses impressions, de ses frais de réception, et par une renégociation des marchés (gardiennage, nettoyage).
 
@@ -356,7 +339,6 @@ Sur l’ensemble de la mission, il n’existe qu’une seule dépense d’interv
 Il s’agit d’une dépense discrétionnaire, s’inscrivant dans une trajectoire continue (0,02 M€ en 2010, 0,04 M€ en 2011 comme en 2012). Par ailleurs, au regard de la nature de cette dépense d’intervention, le responsable de programme ne dispose pas de marge de manœuvre.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION CONSEIL ET CONTROLE DE L’ETAT 19 -->
 
 ### D - Les dépenses d’investissement (titre 5)
 
@@ -381,7 +363,6 @@ Sur l’ensemble de la mission, les dépenses d’investissement sont assez peu 
 En exécution, le montant des dépenses est inférieur aux prévisions pour deux raisons principales. La première est liée aux mouvements de fongibilité des crédits de titre 5 vers les crédits de titre 3, selon que les opérations de travaux initialement programmées se déroulent in fine sur des bâtiments dont l’Etat est propriétaire (titre 5) ou locataire (titre 3). La seconde tient au fait qu’un décalage dans la réalisation des travaux immobiliers programmés en 2012 a conduit à des mises en paiement inférieures à la programmation initiale. Les immobilisations incorporelles sont, en revanche, plus élevées à cause de l’accélération des projets informatiques structurants de la juridiction administrative.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Le montant des AE affectées non engagées à la fin de l’exercice 2012, dont le report a été demandé sur 2013, s’élève à 13,70 M€. Par ailleurs, le suivi des engagements en matière d’investissement est réalisé par la création de tranches fonctionnelles, correspondant à des opérations d’investissement.
 
@@ -396,7 +377,6 @@ Le montant des AE affectées non engagées à la fin de l’exercice 2012 est de
 Les écarts entre les prévisions et la réalisation s’expliquent par le fait que les dépenses d’investissement réalisées en 2012 correspondent, d’une part, à la poursuite d’opérations engagées les années précédentes et financées sur les reports et, d’autre part, à la mise en œuvre d’opérations informatiques initialement programmées en titre 3, principalement la fourniture de la plateforme logicielle. Enfin, certains travaux d’aménagement de locaux, rendus nécessaires dans le cadre de la réforme des juridictions financières, n’avaient pu être programmés initialement.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION CONSEIL ET CONTROLE DE L’ETAT 21 -->
 
 Le montant des AE affectées non engagées à la fin de l’année 2012 est de 0,98 M€ et leur report a été demandé pour 2013. Enfin, le suivi des engagements en matière d’investissements est assuré par l’application Chorus, chaque opération d’investissement faisant l’objet d’une tranche fonctionnelle suivie dans l’outil. Par ailleurs, chaque responsable d’UO planifie et suit les engagements sur les investissements dont il a la responsabilité et pour lesquels il a été doté par le responsable de BOP.
 
@@ -420,7 +400,6 @@ L’exécution budgétaire des trois programmes de la mission a été régulièr
 - Le programme 165 a, lors de l’exécution 2012, révélé un nombre de sorties d’ETP inférieur à la prévision, notamment pour les emplois de magistrats. Le dépassement en titre 2 a été couvert par un décret d’avance à hauteur de 4,9 M€ (Cf. supra). Le CBCM a, sur ce point, souligné que cette opération s’est faite sans précipitation et en lien étroit et concerté avec la direction du budget. Hors titre 2, la dotation était globalement bonne, même si une légère sous-budgétisation des moyens consacrés aux systèmes d’information et à la documentation électronique est apparue, en raison de l’accélération des projets de dématérialisation. Ces besoins ont pu être couverts par le transfert de crédits initialement consacrés à des dépenses immobilières finalement retardées.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 A la fin de l’année 2012, la quasi-totalité des dettes juridiquement exigibles a été honorée. Par ailleurs, le montant des reports de crédits de paiement 2012 sur 2013 s’élève à 2,71 M€, qui correspondent à des crédits non consommés en raison d’un léger retard dans l’exécution des dépenses (Cf. supra). Il convient, enfin, de noter que le CBCM a rendu un avis favorable sur la cohérence budgétaire du programme.
 
@@ -433,7 +412,6 @@ Le CESE bénéficie d’une forte autonomie de gestion, mais des efforts ont, n�
 Les restes à payer à la fin de l’année 2012 s’élevaient à 13,84 M€ et ont été pris en compte dans la programmation budgétaire en plus des dépenses nouvelles. Il s’agit de commandes pour lesquelles le service fait est établi avant le 1er janvier 2013 mais dont les paiements afférents n’ont pu être réalisés avant la fin de l’exercice 2012.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION CONSEIL ET CONTROLE DE L’ETAT 23 -->
 
 ### B - La démarche de performance
 
@@ -448,7 +426,6 @@ Cet objectif de réduction des délais est associé à quatre actions du program
 - Pour le programme 126, même si l’activité d’une assemblée constitutionnelle exerçant une fonction consultative se prête, a priori, assez mal à la mesure de la performance, le CESE a, conformément à une recommandation de la Cour (Cf. infra) rationalisé ses indicateurs, n’en conservant désormais que six (trois pour chacun des deux objectifs), au lieu de onze, les cinq supprimés étant principalement des indicateurs d’activité.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Le principal objectif concerne le « cœur de métier » du CESE qui est de contribuer à l’élaboration de la politique économique, sociale et environnementale de la Nation par les avis qu’il rend au gouvernement, au Parlement et aux citoyens, par les échanges qu’il permet et par ce qu’il apporte comme inspiration et référence.
 
@@ -463,7 +440,6 @@ Si l’analyse des résultats de la performance n’est, à ce stade, pas encore
 Pour ce qui est de l’association des objectifs les plus représentatifs et des crédits du programme, les actions n°1 (« contrôle externe et indépendant des comptes publics) et n° 2 (« contrôle externe et indépendant de la régularité et de l’efficacité de la gestion publique »), qui représentent plus de 70 % des crédits du programme, sont associées à deux des quatre objectifs et à quatre des sept indicateurs. Cependant, il n’existe pas, au sein du programme, de lien direct entre la démarche de performance mise en œuvre et la dotation du programme.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION CONSEIL ET CONTROLE DE L’ETAT 25 -->
 
 ### C - La soutenabilité budgétaire
 
@@ -497,7 +473,6 @@ L’ensemble des programmes de la mission ne présente pas de risque en termes d
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 - Pour le programme 165, à périmètre constat 2011, la budgétisation 2012 a respecté les plafonds du triennal. A périmètre courant, les crédits ont fait l’objet d’ajustements pour intégrer, d’une part, un transfert en provenance du ministère de l’intérieur dans le cadre du plan d’action mis en œuvre à la CNDA et, d’autre part, un nouveau loyer budgétaire pour le tribunal administratif de Rouen. Quant à l’exécution 2012, elle a atteint un niveau supérieur aux plafonds arrêtés par le budget triennal, notamment en raison des mesures de périmètre, des reports de crédits et du décret d’avance intervenu en fin d’exercice pour combler le déficit du titre 2. Il convient, cependant, de souligner que les crédits ouverts en LFI 2012 et les contraintes de gestion ne sont pas de nature à compromettre la trajectoire 2011-2013.
 
@@ -506,7 +481,6 @@ Le montant des restes à payer au 31 décembre 2012 s’élève à 92,75 M€ et
 - Pour le programme 126, la budgétisation et l’exécution ont, dans l’ensemble, respecté le budget triennal 2011-2013. Il convient, à cet égard, de noter que la réforme de la caisse de retraite et la valorisation du Palais d’Iéna ont conduit le CESE à planifier sur des horizons qui dépassent largement les budgets triennaux ce type de dépenses et de recettes. Par ailleurs, les crédits ouverts en LFI, ainsi que le montant des recettes de valorisation et l’augmentation de 1,5 M€ de la subvention d’équilibre de l’Etat pour la caisse de retraite permettent d’assurer la totalité des charges 2013 du programme. Il convient, cependant, de noter qu’une vigilance particulière devra être accordée sur le titre 3, notamment par la mise en place d’une politique de déplacements des conseillers et par une meilleure gestion des contrats de maintenance et d’entretien du Palais d’Iéna.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION CONSEIL ET CONTROLE DE L’ETAT 27 -->
 
 Le montant des restes à payer est de 0,5 M€, pour des travaux non encore facturés sur le système de traitement d’air, et le montant des charges à payer est de 1,99 M€. Par ailleurs, les principales opérations d’investissement effectuées ont été la fin des travaux d’étanchéité sur une terrasse, la fin du programme sono-vidéo de l’hémicycle et l’amélioration du système de traitement d’air.
 
@@ -523,7 +497,6 @@ Le montant des restes à payer sur les engagements juridiques antérieurs à 201
 \1. Le CESE devrait mettre fin à la pratique d’affectation en fin d’exercice de la partie non consommée des crédits de titre 3 à des avances au mandataire immobilier du CESE et permettant de contourner la
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 #### règle du plafond de 3 % posée à l’article 15 de la LOLF
 
@@ -544,7 +517,6 @@ La direction du budget, sollicitée par la Cour, a précisé dans sa réponse qu
 Les réformes entreprises en 2011 ont permis de diminuer le déséquilibre, non seulement en 2012, mais aussi à court et moyen terme, comme en atteste une étude effectuée à la demande du CESE par la direction de la sécurité sociale (DSS). De plus, la négociation du triennal avec la direction du budget a permis de maintenir l’augmentation de la subvention d’équilibre de l’Etat de 1,5 M€ sur les trois années. Elle se situe donc à 4,9 M€ en 2013, 2014 et 2015, au lieu des 3,4 M€ versés en 2012 (Cf. supra).
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION CONSEIL ET CONTROLE DE L’ETAT 29 -->
 
 Par ailleurs, le rapport de la DSS atteste que, dans la majeure partie des cas, le déficit technique est très proche du montant actuel de la subvention d’équilibre versée par l’Etat et non prise en compte dans le rapport, qui n’étudiait que les recettes propres du régime.
 
@@ -567,7 +539,6 @@ De plus, le CESE a pris l’engagement de développer deux axes, dans le cadre d
 Cette recommandation a été prise en compte. S’agissant des années 2013 à 2015, la Cour a pu obtenir que soit proposée au Parlement la reconduction de son plafond d’emplois et de ses moyens. En 2012, les conséquences budgétaires du regroupement des CRC ont été supportées par les moyens du programme. L’absorption de la charge a été rendue possible par l’adaptation et le lissage des recrutements pour le titre 2. Pour le titre 3, le décalage d’opérations initialement prévues dès 2012, ainsi que les économies suscitées par certaines fermetures de sites ont permis de dégager les moyens requis. En outre, les reports de crédits issus des fonds de concours ont été mobilisés. L’impact global de ces mesures sera évalué à l’issue du processus de réforme, au niveau global des juridictions financières.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 #### 2. Assurer un suivi des deux nouveaux indicateurs d’efficacité socio-économique
 

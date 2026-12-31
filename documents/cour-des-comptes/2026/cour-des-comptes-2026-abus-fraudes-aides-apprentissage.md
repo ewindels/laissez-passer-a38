@@ -95,7 +95,6 @@ Cette enquête, préparée par la cinquième chambre de la Cour des comptes, a p
 [^1]: 1 La Cour comprend aussi une chambre contentieuse, dont les arrêts sont rendus publics.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Le périmètre de l’instruction a compris la délégation générale à l’emploi et à la formation
 
@@ -140,7 +139,6 @@ Depuis la réforme de la loi du 5 septembre 2018 relative à la liberté de choi
 La lutte contre les fraudes aux aides à l’apprentissage n’est devenue que récemment un enjeu explicite de politique publique. La loi du 30 juin 2025 relative à toutes les fraudes aux aides publiques a marqué une première inflexion, renforcée par celle du 25 juin 2026 relative à la lutte contre les fraudes fiscales et sociales. À ce stade, plusieurs mesures d’application essentielles restent toutefois attendues, notamment pour permettre le partage des informations utiles à la détection des fraudes et des abus.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 L’enquête de la Cour met en évidence plusieurs types de faiblesses concernant le cadre actuel des contrôles.
 
@@ -193,7 +191,6 @@ L’enquête conduite par la Cour ne vise pas à examiner la politique de soutie
 [^2]: 2 Cour des comptes, « La formation professionnelle continue des salariés : construire une politique de contrôle et de lutte contre la fraude », in Rapport public annuel, 2017. Cour des comptes, Préserver l'emploi : le ministère du travail face à la crise sanitaire, rapport public thématique, 2021 (fraude au dispositif exceptionnel d’activité partielle). Cour des comptes, La formation professionnelle des salariés, rapport public thématique, 2023 (fraude au compte personnel de formation ; dispositif Qualiopi). 3 Examen réalisé dans les notes annuelles sur l’exécution du budget de la mission Travail, emploi et administration des ministères sociaux (comprenant une recommandation réitérée « d’intégrer dans les documents budgétaires au stade du projet de loi de finances l’ensemble des éléments permettant de suivre chaque année la trajectoire pluriannuelle des dépenses totales en faveur de l’apprentissage et prendre toutes les mesures assurant leur soutenabilité dès la loi de finances initiale »), ainsi que dans un référé et un rapport public thématique de 2022 : Cour des comptes, La formation en alternance : une voie en plein essor, un financement à définir, rapport public thématique, juin 2022.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 La fraude se caractérise par un manquement à une obligation, l’existence d’un préjudice pour les financeurs ou payeurs de fonds publics et surtout un élément intentionnel. Mais comme l’a précisé en 2011 le vice-président du Conseil d’État4, la frontière entre fraude, erreur non intentionnelle, abus et optimisation est souvent délicate à tracer, notamment dans le domaine des prestations ou aides sociales. Pour autant, l’importance des enjeux justifie un effort de clarification.
 
@@ -248,7 +245,6 @@ Les soutiens publics à l’apprentissage forment un ensemble composite. Le prin
 [^6]: 6 Depuis 2018, la contribution unique à la formation professionnelle et à l’alternance (CUFPA) est recouvrée par l’URSSAF et affectée à France compétences, établissement public de l’État, qui en répartit le produit aux opérateurs de compétences. Cette contribution obligatoire finance également le compte personnel de formation ainsi que d’autres mesures de soutien à la formation professionnelle.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 À ce financement principal s’ajoutent des prises en charge accessoires financées par les OPCO, en particulier certains frais annexes à la formation (hébergement, restauration, premier équipement pédagogique ou mobilité internationale) ainsi que des concours au fonctionnement ou à l’investissement des CFA et OFA.
 
@@ -259,7 +255,6 @@ Enfin, l’apprentissage bénéficie d’exonérations fiscales et sociales, en 
 [^7]: 7 Cf. OFCE Policy brief n° 157, 5 mai 2026. 8 Cf. Cour des comptes, note sur l’exécution du budget 2025 de la mission Travail, emploi et administration des ministères sociaux, avril 2026, p. 111-114.
 
 <!-- p. 21 -->
-<!-- entete-page: DES RISQUES DE FRAUDE NON MESURÉS ET MAL APPRÉHENDÉS 21 -->
 
 ###### Schéma n° 1 : parcours d’un contrat d’apprentissage en 2024
 
@@ -270,7 +265,6 @@ Les autres prises en charge sont imputées sur le budget de l’État ou font l�
 [^9]: 9 Cf. Cour des comptes, note sur l’exécution du budget de la mission Travail, emploi et administration des ministères sociaux, avril 2025, tableau n° 23, page 113.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ###### 2 - Une réforme structurelle aux effets multiformes
 
@@ -285,7 +279,6 @@ La progression de l’apprentissage depuis 2018 s’est accompagnée d’une tra
 [^10]: 10 DARES, L’apprentissage en 2024, DARES résultats n° 3, janvier 2026.
 
 <!-- p. 23 -->
-<!-- entete-page: DES RISQUES DE FRAUDE NON MESURÉS ET MAL APPRÉHENDÉS 23 -->
 
 Avant la loi du 5 septembre 2018, le système reposait sur une architecture relativement concentrée : les régions occupaient une place centrale dans le pilotage de l’offre, l’ouverture des CFA et leur financement ; la taxe d’apprentissage, collectée par les organismes collecteurs de taxe d’apprentissage (OCTA), alimentait à la fois les centres de formation des apprentis (CFA), les régions et les formations technologiques ; l’État complétait cet ensemble par des crédits budgétaires, des compensations d’exonérations et diverses aides ciblées. Aussi la Cour relevait-elle, en 2018, que la politique de l’apprentissage mobilisait principalement la taxe d’apprentissage versée aux OCTA, des crédits du budget général de l’État et des concours régionaux11.
 
@@ -302,7 +295,6 @@ Le schéma qui suit, pourtant simplifié, illustre la complexité de « l’éco
 [^11]: 11 Cour des comptes, Note d’analyse de l’exécution budgétaire de la mission Travail et emploi, 2018. 12 Dernières données financières consolidées de France compétences disponibles à la date du rapport. 13 AGORA est une plateforme consacrée à la centralisation et au partage des données dans le domaine de la formation professionnelle. Cette plateforme a été créée pour faciliter le suivi des parcours de formation des individus, qu'ils soient salariés, demandeurs d'emploi, ou bénéficiaires d'un conseil en évolution professionnelle (CEP).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ###### Schéma n° 3 : écosystème de l’apprentissage
 
@@ -317,7 +309,6 @@ Deuxième catégorie : les organismes de soutien, qui exercent une ou plusieurs 
 Cette deuxième catégorie comprend aussi les services de l’État qui concourent de manière ciblée à des contrôles ou à des enquêtes : les services extérieurs de la direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF) du ministère chargé de l’économie et des finances, les services de contrôle de l’inspection du travail qui n’interviennent que de manière ponctuelle dans la gestion et le contrôle des aides, par rapport à leurs autres missions.
 
 <!-- p. 25 -->
-<!-- entete-page: DES RISQUES DE FRAUDE NON MESURÉS ET MAL APPRÉHENDÉS 25 -->
 
 Troisième catégorie : les services qui ont vocation à exercer – outre leurs interventions directes –
 
@@ -338,7 +329,6 @@ Pour les aides versées par l’ASP aux entreprises, comme dans une moindre mesu
 [^14]: 14 Dans les régions métropolitaines hors Île-de-France, ces missions sont exercées par les directions régionales de l’économie, de l’emploi, du travail et des solidarités (DREETS). En Île-de-France, elles relèvent de la direction régionale et interdépartementale (DRIEETS). En Guadeloupe, en Martinique, à La Réunion et à Mayotte, les directions de l’économie, de l’emploi, du travail et des solidarités (DEETS) exercent les compétences dévolues en France hexagonale aux échelons régional et départemental. En Guyane, ces compétences relèvent de la direction générale Cohésion et populations (DGCOPOP). 15 Cf. ministère du travail et des solidarités, Guide pratique à destination des employeurs et des organismes de formation réalisé par la DGEFP et l’ASP, mars 2026.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 La recherche de rapidité se traduit nettement dans les modalités mêmes de versement. Pour le volet des aides aux entreprises, comme l’indique le décret du 6 mars 2026 relatif à l’aide exceptionnelle aux employeurs d’apprentis, l’aide est versée par l’ASP chaque mois, avant le paiement de la rémunération par l’employeur, dans l’attente des données issues de la déclaration sociale nominative (DSN). En d’autres termes, le dispositif repose non sur une vérification complète ex ante, mais sur une logique d’avance mensuelle, l’exploitation de la DSN permettant ensuite la confirmation ou, à défaut, la suspension du versement pour le mois suivant. Le texte prévoit également que l’aide cesse en cas de rupture anticipée du contrat, qu’elle est suspendue en cas de non-transmission des données DSN, et que l’ASP procède, le cas échéant, au recouvrement des indus. Mais ces correctifs interviennent pour l’essentiel après l’entrée du contrat dans la chaîne de paiement, et parfois après le versement de plusieurs mensualités.
 
@@ -355,7 +345,6 @@ Jusqu’à une période récente, les politiques de lutte contre la fraude ont �
 [^16]: 16 Cour des comptes, L’agence de services et de paiements, observations définitives et référé au premier ministre, mai 2026. 17 Par exemple, l’Opcommerce indique avoir été sanctionné par les services déconcentrés de la DRIEETS d’Île-de-France d’une amende administrative de plusieurs centaines de milliers d’euros, au motif que les règlements en matière d’apprentissage n’auraient pas été effectués dans un délai suffisamment bref.
 
 <!-- p. 27 -->
-<!-- entete-page: DES RISQUES DE FRAUDE NON MESURÉS ET MAL APPRÉHENDÉS 27 -->
 
 En 2020, la délégation nationale à la lutte contre la fraude a été remplacée par la mission interministérielle de coordination anti-fraude (MICAF), explicitement chargée de coordonner « l’ensemble des partenaires engagés dans la lutte contre la fraude aux finances publiques », selon les textes qui l’ont instituée18. Au niveau local, les comités opérationnels départementaux anti-fraude (CODAF) demeurent prioritairement orientés vers les prestations sociales, la fraude fiscale, le travail illégal, la contrefaçon ou les trafics de tabac. Autrement dit, avant 2025, la formation professionnelle n’était pas intégrée dans une doctrine transversale de lutte contre la fraude en tant que secteur à enjeu.
 
@@ -366,7 +355,6 @@ Dans le champ de la formation professionnelle, l’arsenal antérieur à 2025 re
 [^18]: 18 Décret n° 2020-872 du 15 juillet 2020 relatif à la coordination interministérielle en matière de lutte contre la fraude et à la création d’une mission interministérielle de coordination anti-fraude, art. 1er. Les missions de la MICAF ont été complétées par le décret n° 2023-663 du 26 juillet 2023, qui lui confie une mission de veille en matière de fraude aux aides publiques. 19 Feuille de route Lutte contre toutes les fraudes aux finances publiques, mai 2023. 20 IGAS-IGÉSR, La qualité de la formation professionnelle, octobre 2023. 21 Toute personne ou organisme réalisant des prestations de formation professionnelle continue doit effectuer une déclaration d'activité dans les trois mois suivant le début de son activité, en joignant un bulletin complété, daté et signé (CERFA n° 10782*06). Toute prise en charge publique de dépenses pédagogiques est conditionnée par la vérification de la validité des pièces fournies, et donc par l’octroi d’un numéro de déclaration d’activité (de même que par ailleurs par la reconnaissance que l’organisme satisfait aux critères de qualité du référentiel Qualiopi et a été certifié à cet effet par un organisme dit « certificateur »). La déclaration d’activité quant à elle est vérifiée par les SRC, ce qui pèse sur leurs capacités de contrôles de service fait approfondis. 22 Les bilans pédagogiques et financiers (BPF) sont les documents annuels par lesquels les organismes de formation retracent, à l’intention des DREETS, l’emploi des sommes reçues et les principales caractéristiques de leur activité de formation (volume d’activité, publics accueillis, heures de formation, origine des financements et données comptables). Ils relèvent d’une logique de contrôle déclaratif et documentaire ; l’absence de transmission ou d’activité de formation qui en ressort éventuellement rend caduque la déclaration d’activité de l’organisme.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 La seule véritable inflexion antérieure à 2025 a concerné le compte personnel de formation (CPF), dont la gestion est confiée à la Caisse des dépôts et consignations (CDC), sous l’effet d’une fraude devenue visible dans l’espace public23 (notamment en raison des démarchages téléphoniques, visant à mobiliser les comptes de particuliers de manière fictive, en les rémunérant à cet effet). La loi du 19 décembre 2022 visant à lutter contre la fraude au CPF et à interdire le démarchage de ses titulaires constitue, de ce point de vue, un texte ciblé et réactif. Elle n’a toutefois concerné qu’un segment précis de la formation professionnelle, le CPF, et non l’ensemble de l’écosystème du financement de la formation professionnelle ni, a fortiori, l’apprentissage. Le décret du 28 décembre 202324 en a ensuite précisé l’application. Ainsi, avant la loi du 30 juin 2025 contre toutes les fraudes aux aides publiques (cf. l’encadré infra), le CPF a été le seul champ du secteur de la formation professionnelle ayant fait l’objet d’une réponse législative spécifique, sans doute en raison de l’ampleur et de la médiatisation induite par cette fraude.
 
@@ -381,7 +369,6 @@ Cette montée en puissance des enjeux de lutte anti-fraude dans le champ de la f
 [^23]: 23 Crédité en euros, et non plus en heures, depuis 2019, le compte personnel de formation permet à chaque actif d’acquérir des droits mobilisables tout au long de sa vie professionnelle, dans la limite de 5 000 €. À partir de 2020, ce dispositif a été touché par une multiplication des fraudes, telles que l’usurpation d’identité ou la participation à des formations fictives incitées par des offres de rétrocession. 24 Décret n° 2023-1396 du 28 décembre 2023 relatif à l'activité des organismes certificateurs et au contrôle exercé par les organismes financeurs en matière de formation professionnelle.
 
 <!-- p. 29 -->
-<!-- entete-page: DES RISQUES DE FRAUDE NON MESURÉS ET MAL APPRÉHENDÉS 29 -->
 
 Dans ses notes sur l’exécution budgétaire de la mission Travail, emploi et administration des ministères sociaux, la Cour relève également depuis 2023 que la dépense en faveur de l’alternance n’est toujours pas soutenable et recommande de façon réitérée « [d’]intégrer dans les documents budgétaires au stade du projet de loi de finances l’ensemble des éléments permettant de suivre chaque année la trajectoire pluriannuelle des dépenses totales en faveur de l’apprentissage et [de] prendre toutes les mesures assurant leur soutenabilité dès la loi de finances initiale ».
 
@@ -396,7 +383,6 @@ La loi du 30 juin 2025 contre toutes les fraudes aux aides publiques
 Cette loi marque un changement de méthode. Son exposé des motifs indique explicitement que son article 1er vise à lutter contre la fraude « à la source » en créant un pouvoir de suspension temporaire du versement d’une aide publique en cas de suspicion de fraude, afin d’éviter les hésitations des organismes payeurs et d’améliorer leur réactivité dans le blocage des versements indus. Le texte crée ainsi un cadre transversal de suspension et d’échange d’informations, jusque-là lacunaire pour de nombreux régimes d’aides.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Dans le champ de la formation professionnelle, la loi comporte plusieurs apports structurants.
 
@@ -417,7 +403,6 @@ Si la loi a ouvert des possibilités, elle ne crée pas, à elle seule, des prat
 [^25]: 25 Circulaire n° DGEFP/MOC/2026/30 du 17 février 2026 relative aux priorités de contrôle dans la formation professionnelle pour 2026 et 2027.
 
 <!-- p. 31 -->
-<!-- entete-page: DES RISQUES DE FRAUDE NON MESURÉS ET MAL APPRÉHENDÉS 31 -->
 
 Quelques bonnes pratiques de lutte anti-fraude adoptées par la Caisse des dépôts
 
@@ -440,7 +425,6 @@ Les différents opérateurs – OPCO ou ASP – ont tous relevé des types de fr
 À l’inverse, aucun critère n’a été fixé, notamment, pour identifier les cas de fraude liés à la réglementation particulière de l’apprentissage, qui sont pourtant potentiellement importantes. Leur statut de fraude, d’abus ou de non-conformité formelle n’est pas précisé. Les opérateurs n’ont pas tous les mêmes outils (données administratives, pouvoirs d’enquête de police et de sanction) pour établir l’intention frauduleuse. Néanmoins certains d’entre eux ont commencé à développer une démarche explicite en matière de lutte contre la fraude, qui reste encore à formaliser et renforcer.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Enfin les « cartes des risques » établies par les différents opérateurs doivent être perfectionnées. Si l’OPCO Atlas26 identifie et suit les sources potentielles de dysfonctionnement, l’OPCO EP27 analyse et hiérarchise les risques selon leur criticité, et seule l’ASP indique disposer d’indicateurs financiers pour quantifier le risque de fraude. Le renforcement de la quantification et la consolidation des évaluations sont indispensables pour éviter que ces cartographies ne demeurent générales avec des estimations lacunaires et peu documentées.
 
@@ -467,7 +451,6 @@ Le tableau ci-après synthétise les principaux cas de fraudes mentionnés par l
 [^26]: 26 Opérateur de compétences des services financiers et du conseil. 27 Opérateur de compétences des entreprises de proximité.
 
 <!-- p. 33 -->
-<!-- entete-page: DES RISQUES DE FRAUDE NON MESURÉS ET MAL APPRÉHENDÉS 33 -->
 
 Malgré leur diversité apparente, ces cas de fraudes ne présentent pas tous une spécificité propre à l’apprentissage. Plusieurs d’entre eux relèvent de schémas déjà observés dans d’autres dispositifs de financement de la formation professionnelle, en particulier dans le cadre du compte personnel de formation (CPF).
 
@@ -484,7 +467,6 @@ Le droit positif fixe une règle simple : « le nombre maximal d’apprentis pou
 [^28]: 28 Comme le montre l’expérience de la lutte contre les fraudes dans la branche famille de la sécurité sociale, entre autres politiques établies depuis des années, ce travail de clarification est long et peut exiger d’adopter des conventions destinées à rendre les critères opérationnels. Ainsi, par convention, il a été admis par la branche famille que la première omission dans les déclarations de modification des revenus, pour augmenter le droit à prestation, serait considérée comme une erreur, mais que la deuxième serait assimilée à une fraude, avec application éventuelle des sanctions associées.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Les exceptions au seuil limite de deux apprentis par maître d’apprentissage
 
@@ -505,7 +487,6 @@ Cette évolution reste toutefois en deçà de ce qu’impliquerait un véritable
 [^29]: 29 Voir DGEFP, rapport de suivi des maîtres d’apprentissage, janvier 2026. Le système d’information DECA centralise les contrats d’apprentissage validés par les OPCO et permet de procéder à des contrôles supplémentaires de cohérence.
 
 <!-- p. 35 -->
-<!-- entete-page: DES RISQUES DE FRAUDE NON MESURÉS ET MAL APPRÉHENDÉS 35 -->
 
 Cette prudence peut s’expliquer par les réticences des OPCO, mais aussi par un doute de l’administration sur la qualité de la donnée disponible dans DECA et sur la capacité technique à rattacher de manière fiable chaque contrat à un maître d’apprentissage, ce qui motive le recours à un identifiant technique anonyme construit à cette fin. Elle peut aussi témoigner d’une forme d’embarras, les comportements des entreprises pouvant varier, selon des usages sectoriels :
 
@@ -526,7 +507,6 @@ L’une des principales causes de risque est que, en cas de rupture du contrat d
 [^30]: 30 Selon la réponse de la DGEFP aux observations provisoires de la Cour, une évolution du SI DECA est prévue pour septembre 2026, afin de porter à la connaissance des OPCO de manière plus rapide et plus effective cette information, qui fait l’objet d’une détection par l’ASP.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 On relève, sur les dix dernières années pour lesquelles des données consolidées sont disponibles, une forte progression des ruptures de contrat, qui font ensuite l’objet d’une reprise d’apprentissage. Les données permettent de distinguer entre ruptures dites « brutes » (toutes les ruptures de contrat) et « nettes » (hors celles qui se poursuivent par un autre contrat dans la période de six mois après cette rupture). Le tableau qui suit montre que l’écart entre les deux agrégats est passé de près de 9 % à plus de 15 % de 2011 à 2022.
 
@@ -550,7 +530,6 @@ Ces résultats appellent une lecture nuancée. Ils montrent, d’une part, qu’
 Certes, ces résultats ne suffisent pas, à eux seuls, à caractériser un comportement d’optimisation, voire d’abus, par segmentation artificielle du contrat, afin de bénéficier deux fois de l’aide concentrée sur une année. Mais ils justifient une vigilance sur ce point.
 
 <!-- p. 37 -->
-<!-- entete-page: DES RISQUES DE FRAUDE NON MESURÉS ET MAL APPRÉHENDÉS 37 -->
 
 Même s’il ne s’agit pas d’une fraude au sens strict (puisqu’aucune règle juridique n’est enfreinte), un tel comportement d’optimisation confine à l’abus. En tout état de cause, ces données justifient que la rupture soit traitée comme un signal de risque. Son exploitation, croisée avec la taille de l’employeur, le secteur d’activité, le niveau de diplôme, la chronologie des aides, le maître d’apprentissage et les caractéristiques du CFA, permettrait d’identifier des configurations dans lesquelles la recherche d’aubaine est privilégiée.
 
@@ -577,7 +556,6 @@ La difficulté réside dans la mise en œuvre de ces dispositions. Les constats 
 [^31]: 31 Il convient de distinguer la décision financière du 19 août 2025 de la décision d’annulation de la déclaration d’activité du 21 août 2025 ; seule cette dernière est ici visée.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Une telle preuve n’est pas aisée à documenter, en raison de la faiblesse relative des référentiels sur ce volet. En revanche, cette exigence quand elle a pu être détectée est vérifiée avec rigueur par le juge administratif. Selon la jurisprudence sur ce point, la charge de la preuve de la réalité des actions de formation pèse sur l’organisme de formation, en application de l’article L. 6362-5 du code du travail. Si les feuilles d’émargement quotidiennes conservent, à ce titre, une valeur probante particulière, encore faut-il qu’elles soient fiables, authentiques et cohérentes ; à défaut, seules peuvent être admises des pièces alternatives se corroborant entre elles sans contradiction32. Les irrégularités retenues par les juges recoupent, au demeurant, plusieurs des signaux de risque : signatures manifestement uniformes ou discordantes, incohérences d’horaires, impossibilité matérielle pour plusieurs formations de se tenir simultanément, absence d’identification du formateur, du lieu, de la durée ou de l’intitulé exact de la formation, incapacité à justifier la disponibilité des locaux ou la cohérence des plannings. Ont ainsi été jugées dépourvues de force probante des feuilles d’émargement comportant de multiples incohérences matérielles ou temporelles33 ou de nombreuses corrections sans indication fiable des horaires34. La preuve de la réalité de la formation ne se réduit donc pas à la production d’un dossier, elle suppose un faisceau cohérent d’indices matériels, précisément ce que les contrôles les plus formels peinent encore à vérifier.
 
@@ -590,7 +568,6 @@ Les manquements détectés supposeront, là encore, une réponse graduée. Tous 
 [^32]: 32 Cour administrative d’appel de Paris ; 16 décembre 2025 ; n° 24PA00974. Cette jurisprudence donne un contenu concret à l’exigence de formation effective : elle ne renvoie pas à une appréciation pédagogique générale, mais à la capacité de l’organisme à reconstituer, de manière crédible, précise et matériellement vraisemblable, le déroulement réel de l’action financée. 33 TA Paris, 28 mai 2025, n° 2220281. 34 TA Orléans, 22 janvier 2026, n° 2203027. 35 https://bulletins-officiels.social.gouv.fr/circulaire-ndeg-dgefpmoc202630-du-17-fevrier-2026-relative-aux-priorites-de-controle-dans-la-formation-professionnelle-pour-2026-et-2027
 
 <!-- p. 39 -->
-<!-- entete-page: DES RISQUES DE FRAUDE NON MESURÉS ET MAL APPRÉHENDÉS 39 -->
 
 Mais il manque aussi, en complément, une gradation dans la détection des manquements observés, qui permettrait de mettre en correspondance les observations faites, par rapport à une grille type de comportements attendus, ainsi qu’une cotation globale, assortie d’une qualification.
 
@@ -611,7 +588,6 @@ L’OPCO EP se distingue par un niveau de formalisation avancé : il déclare di
 [^36]: 36 L’intensité et la fréquence de l’occurrence de ces risques résiduels déterminent la criticité du risque. 37 Alors que les schémas de fraudes sont, pour une large part, distincts de ceux rencontrés avec d’autres dispositifs.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Cette structuration est complétée par une dynamique de renforcement : un projet dénommé
 
@@ -634,7 +610,6 @@ Il revient donc à la DGEFP de contrôler de façon effective la mise en place d
 [^38]: 38 Opérateur de compétences des métiers de l’industrie. 39 Opérateur de compétences des entreprises du commerce.
 
 <!-- p. 41 -->
-<!-- entete-page: DES RISQUES DE FRAUDE NON MESURÉS ET MAL APPRÉHENDÉS 41 -->
 
 ###### 2 - La carte des risques de l’agence de services et de paiement (ASP)
 
@@ -677,7 +652,6 @@ Risques identifiés par l’ASP dans sa carte des risques associés aux aides à
 [^40]: 40 Cour des comptes, L’Agence de service et de paiement (ASP) : des services rendus appréciés, des procédures à renforcer, référé au Premier ministre et observations définitives, 26 mai 2026. 41 Idem.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Un groupe de travail réunissant plusieurs directeurs régionaux de l’ASP avait, en amont de la cartographie, analysé l’ampleur de ces risques systémiques, résumés dans une note de 2024, dont un extrait est reproduit ci-dessous : il montre que les cas de fraude détectés par l’ASP révèlent parfois des failles systémiques graves, mais que, pour autant, une simple carte des risques ne permet ni d’apprécier leur fréquence et leur ampleur, ni d’organiser de manière efficace leur maîtrise, qui dépend de l’ensemble de la chaîne de traitement. Cet outil, pour être efficace, devrait être étendu à l’ensemble de la chaîne d’acteurs, matérialisant le contrôle interne sur l’ensemble du processus de gestion et de paiement des aides.
 
@@ -694,7 +668,6 @@ Au total, l’ASP a identifié le risque de fraude à l’apprentissage comme si
 [^42]: 42 SYLAé (Système de libre accès aux employeurs) est le portail de l’ASP qui permet aux employeurs de gérer leurs démarches liées aux aides à l’emploi.
 
 <!-- p. 43 -->
-<!-- entete-page: DES RISQUES DE FRAUDE NON MESURÉS ET MAL APPRÉHENDÉS 43 -->
 
 <!-- tableau id=p043-t149 pages=43 -->
 - **Titre** : Tableau n° 3 : part des aides à l’apprentissage dans l'ensemble des suspicions de fraude enregistrées dans la base SySIPHE de l’ASP
@@ -722,7 +695,6 @@ Cette limite tient aussi au périmètre encore incomplet des informations mobili
 Plusieurs de ces services disposent pourtant d’informations utiles. La DARES publie chaque année des analyses sur les évolutions de l’apprentissage, qui documentent notamment les taux de rupture des contrats ainsi que la part des apprentis dans l’emploi total selon les branches. Ces données pourraient utilement contribuer à l’identification de situations atypiques ou de zones de vulnérabilité. Elles ne font toutefois pas l’objet, à ce stade, d’une exploitation par la DGEFP à des fins d’analyse et de détection des risques de fraude.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Les autres services de l’État interviennent, pour leur part, sur des segments spécialisés et étroits. Les services chargés de la concurrence, de la consommation et de la répression des fraudes concentrent ainsi leurs interventions sur la conformité des communications commerciales et des prestations offertes, sans chercher à consolider une connaissance d’ensemble des risques de fraude à l’apprentissage.
 
@@ -737,7 +709,6 @@ Enfin, la MICAF ne se situe pas davantage au point de convergence d’une carte 
 Ainsi, aucun acteur n’assure aujourd’hui la construction d’une connaissance pleinement intégrée des risques de fraude à l’apprentissage.
 
 <!-- p. 45 -->
-<!-- entete-page: DES RISQUES DE FRAUDE NON MESURÉS ET MAL APPRÉHENDÉS 45 -->
 
 La DGEFP déclare partager ce constat et annonce avoir mené des travaux en ce sens, en identifiant les points de contrôle déjà existants dans l’ensemble des processus et en établissant une matrice de priorisation des contrôles devant être renforcés ou créés, selon l’impact financier des risques et la disponibilité des outils et données. Cette démarche montre un progrès dans l’appréhension des cas de fraude. Elle doit être poursuivie par la construction d’une carte des risques prenant comme paramètres, outre l’impact financier des risques qui reste à documenter, les possibilités de fraude indépendamment des outils et données pour les détecter et aboutissant à un plan d’actions réparties entre les différents acteurs.
 
@@ -756,7 +727,6 @@ L’Opcommerce déploie des outils de datamining depuis 2025 qui permettent d’
 [^43]: 43 MICAF, compte rendu de la réunion de la cellule de veille, groupe de travail sur les fraudes à l’apprentissage, 2 mai 2024. Note non publiée.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 OPCO 2I précise, pour sa part, que la fraude détectée correspond aux remboursements demandés à l’issue de contrôles approfondis, tandis que la fraude non détectée demeure inconnue. Le suivi de la fraude évitée ne devrait, selon les éléments transmis, être mis en place qu’au cours de l’année 2026.
 
@@ -777,7 +747,6 @@ La gestion d’aides publiques implique, pour tout financeur, l’exercice de co
 Les financeurs d’actions de formation professionnelle, dont les 11 OPCO, ont créé un groupement d’intérêt économique (GIE) en décembre 2016 pour mutualiser une part de leurs contrôles sur les entreprises référencées par la plateforme DataDock (voir annexe n° 2) des organismes de formation (D²OF). Le GIE D2OF réalise en moyenne environ 500 contrôles par an, pour l’essentiel des contrôles de la qualité des actions menées et également des contrôles de service fait dits « approfondis ».
 
 <!-- p. 47 -->
-<!-- entete-page: DES RISQUES DE FRAUDE NON MESURÉS ET MAL APPRÉHENDÉS 47 -->
 
 À la demande du GIE D2OF, un cabinet d’avocats a remis, le 4 mars 2024, un mémorandum consacré à « l’appréhension juridique et optimisée du régime de contrôle des organismes de formation par les organismes financiers ». Ce document rappelle que le pouvoir de contrôle des financeurs ne trouve pas son fondement exclusif dans les textes réglementaires propres à la formation professionnelle. Il procède plus largement de leur responsabilité générale dans l’emploi de fonds affectés au financement de la formation et, à ce titre, de l’obligation de mettre en place des dispositifs de gestion des risques et de contrôle interne, propres à prévenir un usage irrégulier des fonds.
 
@@ -794,7 +763,6 @@ Il en résulte une difficulté de pilotage. En l’absence d’indicateurs commu
 [^44]: 44 Arrêté du 21 décembre 2018 relatif aux pièces nécessaires au contrôle de service fait, mentionné à l'article R. 6332-26 du code du travail.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Une analyse comparée des modalités de contrôle a été réalisée par la DGEFP en janvier 2026. Elle permet de confronter pour chacune des étapes distinguées dans la procédure le degré de rigueur des interventions. Il y est signalé, notamment, que dès la première phase, « dans la procédure d’OP-Commerce, l’employeur n’est pas dans l’obligation, avec la dématérialisation, de déposer son CERFA signé, ce dernier est demandé (seulement) lors d’un contrôle de service fait ». Ce type de pratiques est partagé par plusieurs OPCO. Mais il n’est pas indiqué si la DGEFP considère que ce manque de rigueur est problématique, ni s’il pourrait constituer de son point de vue une faute, susceptible d’engager la responsabilité de l’OPCO. Plus largement, la portée des observations faites à l’occasion de cet examen chronophage est réduite, même si ces questions du contrôle ont pu être abordées à l’occasion des échanges préparatoires aux futures conventions d’objectifs et de moyens.
 
@@ -811,7 +779,6 @@ Le contrôle de service fait est, quant à lui, renvoyé aux pièces justificati
 Le même article R. 6332-26 prévoit que l’OPCO peut, notamment en cas de plainte ou d’anomalie, demander à l’organisme de formation ou à l’employeur tout document complémentaire nécessaire pour s’assurer de la réalisation de l’action financée et de sa conformité aux dispositions applicables. Le cadre juridique ouvre donc une faculté d’approfondissement. Il ne définit cependant ni dans quels cas cette faculté devrait être mobilisée, ni selon quelles modalités, ni à quel niveau d’intensité. Il en résulte un dispositif qui distingue formellement contrôle de régularité et contrôle de qualité, sans fixer pour autant aux acteurs un véritable référentiel commun de contrôle, notamment en matière d’apprentissage.
 
 <!-- p. 49 -->
-<!-- entete-page: DES RISQUES DE FRAUDE NON MESURÉS ET MAL APPRÉHENDÉS 49 -->
 
 Le texte est plus prescriptif en ce qui concerne les suites à donner aux constats. Il prévoit que les OPCO « signalent, de manière étayée, aux services de l'État chargés du contrôle de la formation professionnelle tout manquement par un prestataire de formation ou un employeur dans l'exécution des actions [de formation] (…) et, aux services de l'État chargés du contrôle pédagogique, toute incohérence, pour les actions de formation par apprentissage, entre le contenu de la formation proposée et le référentiel de compétences du diplôme concerné ».
 
@@ -830,7 +797,6 @@ Les signalements constituent un second vecteur de détection. Leur volume demeur
 [^45]: 45 La réforme de 2018 a confié à des organismes en général privés la mission de certifier les organismes de formation, au regard d’un référentiel commun, destiné à vérifier leur application de procédures normées. Ce travail s’effectue sous la supervision de France compétences.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Le système d’information DECA, piloté par la DGEFP, apporte un appui complémentaire. Conçu avant tout pour fiabiliser les données contractuelles et vérifier l’éligibilité aux aides à l’embauche, il n’a pas été pensé comme un outil de lutte contre la fraude. Il permet néanmoins plusieurs niveaux de contrôle utiles à cette fin : contrôles de surface sur la qualité formelle des données, contrôles bloquants en cas d’anomalie critique et alertes informatives sur des situations à surveiller. Il améliore la qualité de la donnée et sécurise le dépôt ; il ne constitue pas encore, à lui seul, un dispositif anti-fraude structuré. Mais les pratiques des OPCO face aux flux d’alertes ainsi reçus en retour sont variables, selon les déclarations mêmes des OPCO : certains les retiennent parmi l’ensemble de leurs signalements, d’autres n’en tiennent pas compte.
 
@@ -861,7 +827,6 @@ Au-delà de cet indicateur quantitatif, il serait utile de pouvoir distinguer la
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: DES RISQUES DE FRAUDE NON MESURÉS ET MAL APPRÉHENDÉS 51 -->
 
 Le décalage entre les masses financières gérées et l’intensité des contrôles atteint ainsi des proportions considérables, telles qu’il conduit à se demander si les notions sont bien analogues, dans les réponses par les OPCO transmises à la DGEFP et confirmées par celles transmises à la Cour. Ainsi, sans exclure des formes de malentendu sur des notions pourtant élémentaires telles que le nombre de contrôles, l’écart affiché qui demeure sur la mesure des effets financiers traduit une forte hétérogénéité des pratiques et en tout état de cause, une insuffisante concentration des moyens sur les principaux gisements de risque.
 
@@ -894,7 +859,6 @@ Les outils de détection existent donc, ou commencent à émerger. Leur principa
 [^46]: 46 Ce nombre, qui correspond à la moyenne des années antérieures, n’a pas été atteint en 2024, du fait d’hésitations sur le référentiel (50 réalisés). Un report relatif a été fait sur 2025 (plus de 700 contrôles réalisés par le GIE).
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ###### 2 - Des référentiels de contrôle cloisonnés et conçus sans plan de contrôle quantitatif
 
@@ -911,7 +875,6 @@ La comparaison entre la programmation des contrôles réalisée par la Caisse de
 De son côté, la CDC a mis en place un triple niveau de contrôle, dimensionné de manière à couvrir de manière efficace l’ensemble du champ, en complément des contrôles dits de service fait qui sont réalisés lors des mises en paiement. Un premier niveau de contrôle correspond à des contrôles standard, « qui permettent de valider le respect par l’organisme de formation des conditions d’accès sur l’espace des organismes de formation par des contrôles, exercés sur une action de formation, focalisés sur un ou deux dossiers clôturés. Des contrôles de deuxième niveau, dits "exhaustifs", ne sont déclenchés que si sont détectés des indices de non-qualité, en premier niveau, ou sur signalement particulier, reçus des partenaires de l’écosystème de la formation professionnelle47 ». Sont également prévus des contrôles thématiques dits de « troisième niveau », destinés à sonder la qualité plus globale des formations.
 
 <!-- p. 53 -->
-<!-- entete-page: DES RISQUES DE FRAUDE NON MESURÉS ET MAL APPRÉHENDÉS 53 -->
 
 La sélectivité des contrôles de premier niveau permet d’ajuster les moyens en ciblant les anomalies considérées comme les plus saillantes, reportant les contrôles plus exigeants sur les organismes les plus exposés au risque.
 
@@ -928,7 +891,6 @@ La lutte contre la fraude aux aides à l’apprentissage bute moins, désormais,
 [^47]: 47 Source : document d’information de la CDC à destination des contrôleurs.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 La plateforme de partage des données AGORA, de son côté, est devenu une plateforme d’échange étendue, alimentée fin 2025 par 60 partenaires fournisseurs ou consommateurs de données et déjà nourrie par les données des 11 OPCO. Mais ses usages, en particulier anti-fraude, restent en cours de construction et supposent encore des conventions de partage, des dictionnaires de données stabilisés et des « objets métier » suffisamment homogènes pour être réellement actionnables. Le cadre juridique a certes progressé, en particulier depuis la loi du 30 juin 2025 contre toutes les fraudes aux aides publiques (cf. encadré supra) et les textes d’application relatifs à la suspension conservatoire, mais la traduction opérationnelle de ce cadre demeure inachevée.
 
@@ -943,7 +905,6 @@ La question du lien entre les missions du GIE et la lutte contre la fraude est d
 Dans le même temps, la réflexion collective des OPCO sur la lutte contre la fraude s’est développée en dehors du cadre du GIE, ce qui a contribué à dissocier davantage encore les travaux sur ce sujet du groupement et ceux des financeurs, en particulier les OPCO. A été en effet constitué au début de l’année 2025 un groupe de travail, regroupant exclusivement les directeurs généraux d’OPCO et associant pour ses travaux leurs collaborateurs internes.
 
 <!-- p. 55 -->
-<!-- entete-page: DES RISQUES DE FRAUDE NON MESURÉS ET MAL APPRÉHENDÉS 55 -->
 
 Il en résulte notamment, en pratique, une réflexion encore limitée sur l’articulation entre les interventions du GIE et les systèmes d’information des OPCO. Or, l’absence de procédures intégrées entre ces deux niveaux conduit d’une part à ne pas rendre systématique l’usage des alertes, contenues notamment dans le fichier DataDock (voir annexe n° 2 ; et d’autre part à sous-exploiter les informations ou signalements émis par le GIE à destination des OPCO comme d’ailleurs, en amont, à ne mobiliser les alertes reçues que de manière partielle et mal documentée dans la programmation des travaux.
 
@@ -958,7 +919,6 @@ Les échanges de courriels produits par le GIE sur la possibilité et les évent
 De fait, depuis le 1er janvier 2024, l’article R. 6316-7 du code du travail prévoit expressément que les contrôles mentionnés à l’article L. 6316-3 peuvent être coordonnés ou mutualisés entre organismes financeurs et exercés, pour le compte d’un ou plusieurs d’entre eux, par une structure qu’ils mandatent à cet effet. Ce cadre réglementaire conforte ainsi, dans son principe, le recours à une structure mutualisée telle que le GIE D²OF pour l’exercice des contrôles qualité. Mais cette évolution ne suffit pas, à elle seule, à sécuriser pleinement l’intervention du GIE. Encore faut-il que le mandat soit effectivement formalisé. Or le GIE ne dispose pas, à ce stade, de conventions signées par l’ensemble de ses membres, définissant précisément l’étendue des pouvoirs qui lui sont confiés, les contrôles concernés, ainsi que les suites qu’il peut ou non engager au nom des financeurs.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 Un travail de fond avait pourtant été engagé en 2022 et 2023 avec l’appui d’un cabinet d’avocats. Il poursuivait un double objectif : d’une part, formaliser un mandat multipartite entre les membres du GIE et celui-ci ; d’autre part, harmoniser les stipulations contractuelles et les conditions générales applicables aux organismes de formation afin de consolider la base juridique des contrôles mutualisés et de leurs suites. Le premier chantier n’a cependant pas été mené à son terme et n’a pas abouti ; quant au second, il n’a abouti que partiellement : seuls certains OPCO ont adapté leur documentation. Une simple mention, dans les conditions générales, de la possibilité d’une mutualisation ne saurait toutefois tenir lieu, à elle seule, de mandat suffisant pour conférer au GIE une capacité propre à agir au nom du financeur.
 
@@ -969,7 +929,6 @@ Un dernier constat confirme l’absence de mobilisation des moyens du GIE contre
 Les constats réalisés par le GIE lors de ses contrôles sont insuffisamment exploités pour détecter les montages frauduleux. Sa mission et le mandat qu’il n’a pas cherché à obtenir des OPCO pour la remplir ne lui ont pas permis d’être un acteur de la lutte contre la fraude. Cet état de fait montre, a contrario, la nécessité d’une structure disposant de pouvoirs d’enquête et d’injonction et assurant la coordination de la lutte contre la fraude.
 
 <!-- p. 57 -->
-<!-- entete-page: DES RISQUES DE FRAUDE NON MESURÉS ET MAL APPRÉHENDÉS 57 -->
 
 ###### ___________________ CONCLUSION ET RECOMMANDATIONS __________________
 
@@ -1006,7 +965,6 @@ Chacune des formes de fraude ou d’abus identifiées demeure, prise isolément,
 Les estimations qui en sont déduites conservent nécessairement une part de fragilité et appellent des perfectionnements ultérieurs. Elles présentent néanmoins un double intérêt : offrir un premier cadre de mesure, susceptible d’être affiné au cours de la prochaine convention d’objectifs et de moyens de chaque OPCO, et faire apparaître, sans attendre, les champs dans lesquels les efforts doivent être prioritairement concentrés pour contrôler les fraudes.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 #### A - Des données encore imparfaites, mais suffisantes pour fonder une première estimation
 
@@ -1051,7 +1009,6 @@ Pour les opérateurs ayant des dispositifs de traitement des alertes, la qualifi
 Une première famille de contrôles pouvant être mis en place dès l’enregistrement des contrats porte sur la part relative des apprentis dans les effectifs de l’entreprise. Cet indicateur montre des configurations dont l’atypisme économique justifie, à tout le moins, une vigilance renforcée.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 Les données de la DARES montrent ainsi que, tous OPCO confondus, 37 106 entreprises comptent plus de 70 % d’apprentis dans leurs effectifs. Parmi elles, 45,6 % relèvent de l’OPCO EP, 11,4 % de l’Opcommerce, 5,4 % d’Atlas et 0,6 % d’OPCO 2I.
 
@@ -1088,7 +1045,6 @@ L’ensemble de ces éléments conduit à faire des entreprises à effectif nul 
 L’intégration d’une composante correspondant à ce sous-ensemble, dans l’estimation quantifiée de la fraude, aurait ainsi pour double objectif de permettre une valorisation plausible et de concentrer les actions correctives sur des cibles légitimes.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 ###### 4 - Des concentrations anormales d’apprentis auprès d’un même maître d’apprentissage
 
@@ -1141,7 +1097,6 @@ La déduction d’un indicateur potentiel de fraude, à partir du dépassement d
 Dans les données de l’OPCO 2I, si le taux d’encadrement de trois apprentis et plus est estimée à 1 %, l’intensité d’encadrement de trois apprentis et plus augmente à 3 %.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 Dans les données de l’OPCO EP, si le taux d’encadrement de trois apprentis et plus s’élève à 3 % sur l’ensemble de la base d’apprentis (2,9 % en l’absence de second tuteur déclaré, et 0,1 % avec un second tuteur déclaré), l’intensité d’encadrement de trois apprentis et plus est estimée à 8 % sur l’ensemble de la base (7,8 % en l’absence de second tuteur déclaré et 0,2 % avec un second tuteur déclaré). Or la base des CFA de l’OCPO EP met quant à elle en évidence des écarts encore plus importants, avec un taux d’encadrement de trois apprentis et plus s’élevant à 10,6 % sans second tuteur et 0,7 % avec second tuteur.
 
@@ -1197,7 +1152,6 @@ Pour commencer à construire un indicateur chiffré de la fraude potentielle, le
 D’autres signaux, tels que les ruptures, les changements de CFA ou les insuffisances de formation effective, sont également utiles, mais ils demeurent plus difficiles à objectiver (sans information sur les causes des ruptures par exemple) ou simplement à mesurer de manière systématique. L’indicateur proposé vise à fournir, à partir du critère le plus robuste aujourd’hui disponible, une première approximation pilotable, appelée à être enrichie par d’autres variables à mesure que les systèmes d’information et les contrôles gagneront en maturité.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 ###### 3 - Des masses financières élevées associées aux configurations les plus atypiques
 
@@ -1261,7 +1215,6 @@ L’enseignement le plus important concerne l’ordre de grandeur du risque de f
 Cette extrapolation doit être maniée avec prudence : elle peut surévaluer quelque peu le risque de fraude pour les très petites entreprises (en tenant compte de la capacité du gérant non salarié à encadrer des apprentis) et ne permet pas, en l’état, d’établir un montant certain de fraude. En revanche, elle est fondée sur une méthodologie centrée sur un indicateur de seuil, dont le dépassement ne démontre pas en tant que tel une fraude, mais constitue la première étape d’une démarche graduée d’analyse du risque.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 L’intérêt d’une telle approche, même à titre d’hypothèse de travail, est également de permettre une meilleure distinction entre les situations observées, d’un OPCO à l’autre et même d’une branche à l’autre. Dans certains secteurs, notamment la construction, le sport ou le commerce, les dépassements des seuils réglementaires peuvent correspondre à des pratiques assez répandues, dans lesquelles la concentration formelle des désignations sur un même maître d’apprentissage s’accompagne d’ailleurs parfois en réalité d’un encadrement réparti de manière informelle. Si de telles situations existent, elles devraient être décrites, documentées et portées à la connaissance des OPCO. Le cas échéant, elles doivent appeler non une tolérance implicite, mais un traitement explicite, transparent et juridiquement sécurisé, si dans ces secteurs le seuil de deux apprentis par maître d’apprentissage s’avérait impossible à respecter, pour des motifs légitimes. Comme le prévoit la réglementation, le recours à des accords de branche serait donc indispensable, le cas échéant à l’issue d’une période de transition, encadrée par la tutelle.
 
@@ -1294,7 +1247,6 @@ La maîtrise du risque de fraude fait l’objet de référentiels professionnels
 La consolidation du cadre juridique ne répond pas seulement à un objectif de clarification doctrinale : elle conditionne l’efficacité même des contrôles ainsi que la solidité des suites administratives, financières ou contentieuses qui peuvent leur être données. Des décisions récentes l’ont encore montré dans le champ du compte personnel de formation. Sans être transposables en l’état au seul champ de l’apprentissage, ces décisions illustrent une difficulté plus générale : un dispositif de contrôle ne peut produire d’effets pleinement robustes si les fondements juridiques du contrôle, des sanctions et des remboursements ne sont pas convenablement articulés.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 L’intérêt d’un indicateur synthétique est moins de fournir, à lui seul, une mesure définitive que de structurer l’action des acteurs concernés et de susciter les corrections nécessaires. Une partie de ces corrections découle directement des constats précédents et appelle, en premier lieu, un renforcement du cadre juridique de la lutte contre les fraudes.
 
@@ -1329,7 +1281,6 @@ Dans ces conditions, un premier chantier devra porter sur la réécriture ou la 
 [^53]: 53 Dans ce domaine, d’ailleurs, des dispositions antérieures sont demeurées sans effet. La mise en place d’une exigence explicite de contrôle de la qualité par les financeurs procède en effet de la loi du 5 mars 2014 relative à la formation professionnelle, à l'emploi et à la démocratie sociale, dont l’article 8 a créé l’article L. 6316-1 du code du travail ; le décret n° 2015-790 du 30 juin 2015 en a fixé les critères d’application et a prévu que les financeurs veillent à l’adéquation financière des prestations achetées aux besoins de formation, à l’ingénierie pédagogique déployée et aux tarifs pratiqués dans des conditions d’exploitation comparables pour des prestations analogues, introduisant ainsi un premier rattachement du contrôle qualité à une logique de prix économiquement justifié. L’exercice de ce contrôle à un niveau mutualisé devrait permettre de comparer les coûts entre secteurs, et donc en faciliter l’effectivité et l’efficacité.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 Dans sa réponse aux observations provisoires de la Cour, un des OPCO soutient le projet d’un référentiel unifié et partagé, permettant d’harmoniser les critères de référencement et de contrôle, de sécuriser juridiquement les décisions prises par les financeurs, et de renforcer la cohérence des positions en cas de contentieux ; et résume en des termes qui ont paru pertinents les évolutions nécessaires : « une transformation organisationnelle ne peut à elle seule combler certaines limites identifiées en matière de sécurisation des dispositifs. (…) Une évolution du cadre normatif constituerait un levier plus direct et plus efficace. Il pourrait être envisagé de : préciser par voie réglementaire les obligations de contrôle confiées aux OPCO ; définir un socle de contrôles obligatoires et harmonisés au-delà des sept points de contrôle actuellement prévus par la réglementation ; préciser explicitement les vérifications attendues, notamment en matière d’éligibilité des maîtres d’apprentissage. »
 
@@ -1360,7 +1311,6 @@ Dans sa réponse, l’URSSAF Caisse nationale fait valoir qu’en l’état, ell
 Une telle évolution aurait aussi l’avantage de mieux articuler les rôles respectifs des acteurs. Aux OPCO (et éventuellement aux services instructeurs mutualisés en amont, qui exerceraient une fonction de filtre pour leur compte – voir infra) reviendraient la vérification initiale du contrat et, plus largement, l’appréciation de sa recevabilité administrative. Aux services régionaux de contrôle (SRC) incomberaient les contrôles lourds, engagés sur signalements et menés sur place et selon une procédure contradictoire lorsqu’il s’agit d’établir des manquements substantiels ou des fraudes structurées. L’URSSAF, pour sa part, interviendrait sur un registre intermédiaire mais décisif : la validation du droit à exonération complétée a minima par une alerte vers l’OPCO ou les services régionaux de contrôle.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 #### C - L’indispensable unification des signalements autour de deux niveaux d’alerte
 
@@ -1401,7 +1351,6 @@ Au plan pratique, la gestion des alertes serait en outre facilitée, si elle ét
 Le premier est celui des organismes de formation et des CFA. Les signaux à prendre en compte sont connus : incohérences d’identité, absence de réalité opérationnelle, défaut d’habilitation pour préparer aux certifications visées, antécédents répétés de signalements, concentration anormale de ruptures, ou encore carences graves dans la formation effectivement dispensée, révélées par d’éventuelles plaintes des apprentis. Ces éléments n’ont rien d’accessoire : ils portent sur l’existence même de l’opérateur, sa capacité juridique ou matérielle à intervenir et sur la réalité de la prestation financée.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 Le deuxième segment est celui des entreprises et employeurs. Là encore, les marqueurs sont identifiés : activité économique insuffisante ou fictive, société éphémère, usurpation d’identité, ratio d’apprentis sans cohérence économique, recours massif à l’apprentissage dans des structures sans capacité apparente d’encadrement, anomalies affectant les coordonnées bancaires ou la DSN. Ces situations ne relèvent pas non plus d’irrégularités marginales, mais touchent au support même du contrat et à la réalité de la relation de travail censée en justifier le financement.
 
@@ -1444,7 +1393,6 @@ La sécurisation de l’apprentissage suppose des capacités opérationnelles à
 Dans un dispositif de cette ampleur, l’efficacité du contrôle tient moins au volume des vérifications qu’à leur ciblage, à la solidité des référentiels mobilisés et à la capacité de conduire, lorsque cela est nécessaire, des contrôles sur place effectivement exploitables. La consolidation de ces capacités appelle ainsi trois évolutions complémentaires : une programmation des contrôles fondée sur les besoins, des référentiels gradués et mutualisés, et des moyens adaptés pour les interventions de terrain.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 ###### 1 - Une programmation des contrôles fondée sur les besoins
 
@@ -1475,7 +1423,6 @@ L’efficacité des contrôles ne dépend pas seulement de leur nombre ou de leu
 Or le présent contrôle montre que, malgré des progrès réels, les doctrines de contrôle demeurent encore incomplètement harmonisées (voir annexe n° 4). Les acteurs mobilisent des outils, des grilles et des pratiques qui ne sont ni toujours convergents, ni toujours articulés entre eux. Cette hétérogénéité pèse d’abord sur le repérage des anomalies : certains indices peuvent donner lieu, selon les cas, à un simple signalement, à une demande d’explication, à un contrôle sur place, ou rester sans suite structurée. Elle pèse ensuite sur la qualification des faits, en particulier lorsque doivent être distingués les manquements formels, les irrégularités substantielles, les usages sectoriels tolérés de fait et les manœuvres relevant plus directement de la fraude. Elle pèse enfin sur les suites elles-mêmes, faute de doctrine suffisamment partagée sur les cas justifiant une mesure conservatoire, un renforcement de la surveillance, une suspension de financement, un reversement, ou un signalement à l’autorité compétente.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 La mise en place de référentiels gradués constitue, dans ces conditions, une nécessité. Ces référentiels devraient, en premier lieu, organiser une typologie commune des anomalies, en distinguant clairement celles qui relèvent d’une irrégularité documentaire ou procédurale, celles qui affectent la réalité ou la régularité de la prestation financée, et celles qui révèlent un risque élevé d’atteinte aux deniers publics. Ils devraient, en deuxième lieu, associer à chaque catégorie un niveau de réponse prédéfini : demande de régularisation, surveillance renforcée, contrôle approfondi, suspension conservatoire, ou transmission à d’autres acteurs. Ils devraient, en troisième lieu, préciser les éléments de preuve attendus, les délais de traitement, les règles de traçabilité des suites et les conditions dans lesquelles l’information doit être partagée avec les autres membres de la chaîne de contrôle.
 
@@ -1508,7 +1455,6 @@ Cette exigence vaut au premier chef pour les services de l’État, mais elle co
 La consolidation des moyens consacrés aux contrôles sur place apparaît ainsi comme une condition d’effectivité de la lutte contre la fraude. À défaut, les acteurs continueront à disposer de nombreux signaux, de bases de données plus riches et de capacités accrues de repérage, sans pouvoir toujours transformer ces indices en constats opposables, puis en suites concrètes. Dans un dispositif aussi exposé que celui de l’apprentissage, une telle dissociation entre détection et preuve limiterait fortement l’efficacité des progrès accomplis par ailleurs.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 #### B - Fiabiliser les données à la source pour rendre les contrôles opérants
 
@@ -1559,7 +1505,6 @@ La loi du 25 juin 2026 relative à la lutte contre les fraudes fiscales et socia
 Sur ce second niveau de mutualisation, la loi demeure moins précise. Elle mentionne un cadre de mutualisation et lui assigne deux fonctions générales, relatives, d’une part, aux échanges d’information et, d’autre part, à la prévention de la fraude. Plusieurs orientations peuvent néanmoins en être dégagées.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 La première, implicite mais décisive, tient à ce que l’imprécision des missions confiées serait compensée par la possibilité d’un portage institutionnel, éventuellement sous la forme de groupement d’intérêt public (GIP). Présentée comme une faculté, cette option traduit en réalité une inflexion profonde par rapport à l’organisation actuelle.
 
@@ -1596,7 +1541,6 @@ La question de la sanction appliquée aux opérateurs négligents n’est pas si
 Le pilotage de l’ensemble des contrôles, avec pour objectif commun de maîtriser le risque de fraude, est de la responsabilité de la DGEFP, chargée du pilotage opérationnel de la politique de soutien à l’apprentissage, avec l’appui méthodologique de la MICAF. Dans ces conditions, il est logique que cette fonction soit explicitement exercée, structurée et identifiée au sein de la DGEFP par la mission d’organisation des contrôles.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 À cet effet, cette dernière pourrait préparer une réunion de coordination rassemblant au moins annuellement l’ensemble des opérateurs et acteurs de la lutte contre les fraudes à l’apprentissage56. Elle aurait vocation à assurer un examen partagé des difficultés d’application, des signalements intervenus et des points appelant une clarification ou un arbitrage, afin de garantir une mise en œuvre plus cohérente du dispositif. Par exemple, les services de l’ASP ont signalé que la pratique de plus en plus fréquente des organismes de formation de scinder en deux volets les parcours de master leur semblait irrégulière, du point de vue du droit à l’aide exceptionnelle, et que cela pouvait être interprété comme un fractionnement du cursus abusif et opportuniste. Le master est un diplôme unique57, mais avec deux mentions au répertoire national des certifications professionnelles, selon les OPCO. C’est un exemple des arbitrages qui pourraient utilement clarifier les modalités d’application des règles entre opérateurs.
 
@@ -1633,7 +1577,6 @@ ACOSS ............. Agence centrale des organismes de sécurité sociale (ancien
 (Agence de services et de paiement) DREETS ........... Direction régionale de l’économie, de l’emploi, du travail et des solidarités DRIEETS ......... Direction régionale et interdépartementale de l’économie, de l’emploi, du travail et des solidarités DSN .................. Déclaration sociale nominative EDOF ............... Espace des organismes de formation
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 EP ..................... OPCO des entreprises de proximité FICOBA ........... Fichier national des comptes bancaires et assimilés GEIQ ................ Groupement d’employeurs pour l’insertion et la qualification GIE ................... Groupement d’intérêt économique GIP ................... Groupement d’intérêt public IBAN ................ International Bank Account Number (numéro international de compte bancaire) IGAS ................ Inspection générale des affaires sociales IGÉSR .............. Inspection générale de l’éducation, du sport et de la recherche IGF ................... Inspection générale des finances INPI .................. Institut national de la propriété industrielle INSEE .............. Institut national de la statistique et des études économiques MFA ................. Authentification multifacteur (multi-factor authentication) MICAF ............. Mission interministérielle de coordination anti-fraude MSA ................. Mutualité sociale agricole NAF .................. Nomenclature d’activités française NIR ................... Numéro d’inscription au répertoire des personnes physiques NPEC ............... Niveaux de prise en charge OCTA ............... Organisme collecteur de la taxe d’apprentissage OF ..................... Organisme de formation OFA .................. Organisme de formation par apprentissage ONAF ............... Office national anti-fraude ONISEP ............ Office national d’information sur les enseignements et les professions OPCA ............... Organisme paritaire collecteur agréé OPCO ............... Opérateur de compétences PDC .................. Plan de développement des compétences PIB ................... Produit intérieur brut RIB ................... Relevé d’identité bancaire SFTP ................. SSH File Transfer Protocol (protocole sécurisé de transfert de fichiers) SI ...................... Système d’information SIA ................... Système d’information sur l’apprentissage SIRET ............... Système d’identification du répertoire des établissements SMIC ................ Salaire minimum interprofessionnel de croissance SRC .................. Service régional de contrôle de la formation professionnelle SYLAé.............. Système de libre accès des employeurs TA .................... Tribunal administratif TRACFIN ......... Traitement du renseignement et action contre les circuits financiers clandestins TVA ................. Taxe sur la valeur ajoutée URSSAF ........... Union de recouvrement des cotisations de sécurité sociale et d’allocations familiales
 
@@ -1646,7 +1589,6 @@ Annexe n° 1 : les outils de lutte anti-fraude mis à la disposition de la Caiss
 hétérogènes : engagement, mise en œuvre, paiement ........................................ 108
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : les outils de lutte anti-fraude mis à la disposition de la Caisse des dépôts pour la gestion du compte personnel de formation
 
@@ -1679,7 +1621,6 @@ L’efficacité de ce dispositif se mesure principalement, selon la CDC, par les
 Au total, le CPF bénéficie d’un dispositif de régulation beaucoup plus intégré, adossé à un système d’information unique et à une doctrine de contrôle progressivement structurée.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 ##### Annexe n° 2 : la plateforme DataDock du GIE D²OF
 
@@ -1720,7 +1661,6 @@ Deuxièmement, le système souffre d’une absence d’exploitation analytique d
 [^59]: 59 Dépenses d’instruction de dossiers traités dans l’application, notamment pour les nouveaux CFA.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 Troisièmement, le traitement des signalements est défaillant. Les signalements transmis au GIE ne représentent qu’une part de ceux traités par les OPCO et ne sont pas intégrés dans un circuit outillé, normalisé et traçable. Il en résulte une perte de portée : les alertes ne sont ni pleinement mutualisées, ni inscrites dans une chaîne d’exploitation commune. Ce travail de normalisation, pourtant nécessaire pour tirer parti des nouvelles possibilités d’intervention conservatoire, n’a pas été conduit collectivement.
 
@@ -1749,7 +1689,6 @@ Cette logique rejoint les méthodes d’évaluation du risque de fraude promues 
 [^60]: 60 Voir par exemple Raso, L., Kwakkel, J., Timmermans, J., et Panthou, G. How to evaluate a monitoring system for adaptive policies: Criteria for signposts selection and their model-based evaluation. Climatic Change, 153(1–2), 2019, pp.267–283. https://doi.org/10.1007/s10584-018-2355-3 61 En macro-économie les indicateurs de la comptabilité nationale comme le PIB permettent une comparabilité des facteurs de richesse dans le temps et entre pays. Ils n’épuisent bien sûr pas l’analyse des niveaux de vie et du progrès social mais traduisent un arbitrage entre exhaustivité et intelligibilité. Voir par exemple : Stiglitz, J. E., Sen, A. et Fitoussi, J.-P. , Report by the Commission on the Measurement of Economic Performance and Social Progress, 2009 https://ec.europa.eu/eurostat/documents/8131721/8131772/Stiglitz-Sen-Fitoussi-Commission-report.pdf 62 OECD/European Union/EC-JRC, Handbook on Constructing Composite Indicators: Methodology and User Guide, OECD Publishing, Paris, 2008, https://doi.org/10.1787/9789264043466-en 63 Commission européenne Fraud Risk Assessment and Effective and Proportionate Anti-Fraud Measures, EGESIF_14-0021-00, 2014. 16/06/2014. https://ec.europa.eu/regional_policy/sources/guidance/guidance_fraud_risk_assessment.pdf
 
 <!-- p. 100 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 L’articulation entre un indicateur synthétique et une analyse multifactorielle concilie ainsi lisibilité, comparabilité et parcimonie avec la représentation des dimensions du risque. L’indicateur peut servir de règle de décision initiale pour identifier les situations atypiques (et pourrait alors nécessiter une clarification du cadre juridique demandant une vérification au regard du nombre d’apprentis encadrés par le maître d’apprentissage, comme suggéré par un OPCO), suivies d’une évaluation structurée des facteurs de risque (biais déclaratifs, informations incomplètes, chevauchements temporaires etc. comme rapportés par les OPCO), afin d’apprécier le risque résiduel et proportionner les contrôles. Cette démarche séquentielle – détection, appréciation du risque, identification des déterminants – associe la simplicité de l’indicateur à la puissance explicative de l’analyse multidimensionnelle, essentielle dans un domaine où la fraude est difficilement observable directement.
 
@@ -1789,7 +1728,6 @@ Source : Cour des comptes, d’après DARES - Système d'information sur l'appre
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 COUR DES COMPTES -->
 
 ###### Bases de données OPCO 2I, Commerce et EP
 
@@ -1842,7 +1780,6 @@ Statistiques issues des données
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 COUR DES COMPTES -->
 
 <!-- tableau id=p104-t149 pages=104 -->
 - **Titre** : Tableau n° 12 : taux et intensité d’encadrement et coûts engagés, entreprises 2 salariés et plus, OPCO EP
@@ -1908,7 +1845,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 COUR DES COMPTES -->
 
 ###### Graphique n° 4 : probabilité prédite de signalement, OPCO 2I
 
@@ -1966,7 +1902,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 COUR DES COMPTES -->
 
 ##### Annexe n° 4 : le traitement des dossiers par les OPCO en trois blocs, avec des contrôles hétérogènes : engagement, mise en œuvre, paiement
 
@@ -2020,7 +1955,6 @@ Les règles d’éligibilité liées au contrat et à la formation portent sur l
 Seule une non-conformité concernant l’âge de l’apprenti peut donner lieu à un refus du dossier de prise en charge. L’âge de l’apprenti doit être compris entre 16 et 29 ans à la conclusion du contrat pour être éligible à un contrat d’apprentissage mais il existe des dérogations prévues par le Code du travail (articles L. 6222-1 et D. 6222-1). D’une part, l’âge minimum peut être abaissé à 15 ans, à condition que le jeune ait accompli la scolarité du premier cycle de l’enseignement secondaire (classe de troisième). D’autre part, la limite d’âge supérieure peut être dépassée dans certains cas. Elle peut être portée à 35 ans révolus lorsqu’un apprenti conclut un nouveau contrat pour préparer un diplôme de niveau supérieur ou en cas de rupture du précédent contrat pour une cause indépendante de sa volonté. Enfin, dans certaines situations, aucune limite d’âge ne s’applique. Cela concerne notamment les personnes reconnues travailleurs handicapés ainsi que celles ayant un projet de création ou de reprise d’entreprise nécessitant l’obtention du diplôme ou du titre préparé en apprentissage.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 COUR DES COMPTES -->
 
 En pratique, au-delà de ces dérogations à la limite d’âge, des erreurs de saisie dans les dates de naissance, ainsi que des variations typographiques dans les noms et prénoms, peuvent entraîner l'acceptation de demandes pour des apprentis ne respectant pas les conditions d'âge. De plus, ces erreurs peuvent conduire à l'attribution de plusieurs contrats au cours d'une même période pour un même apprenti ou maître d'apprentissage, car les erreurs de saisie dans le nom ou la date de naissance peuvent faire considérer comme uniques des individus identiques. Sans contrôles automatiques sur l’identité et l’âge de l’apprenti et du maître d’apprentissage l’unicité du contrat d’apprentissage n’est pas garantie.
 

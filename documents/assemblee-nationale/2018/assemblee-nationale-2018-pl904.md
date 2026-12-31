@@ -46,7 +46,6 @@ dans les délais prévus par les articles 30 et 31 du Règlement.)
 #### PAR MME MURIEL PÉNICAUD, ministre du travail
 
 <!-- p. 3 -->
-<!-- entete-page: – 3 – -->
 
 #### EXPOSÉ DES MOTIFS
 
@@ -63,7 +62,6 @@ Les transformations majeures que connaissent les entreprises du pays et des sect
 - renforcer l’investissement des entreprises dans les compétences de leurs salariés, par une simplification institutionnelle et réglementaire forte et le développement du dialogue social et économique. Le cadre législatif doit également simplifier et adapter les outils d’insertion professionnelle pour les publics les plus fragilisés, tout particulièrement les travailleurs handicapés.
 
 <!-- p. 4 -->
-<!-- entete-page: – 4 – -->
 
 La démarche du gouvernement vise à anticiper les mutations économiques et sociétales qui se font jour. Elle reprend certaines orientations issues des accords interprofessionnels nationaux de février 2018.
 
@@ -76,7 +74,6 @@ L’article 1er pose les fondements d’un compte personnel de formation rénov�
 #### Pour faire face aux besoins de mobilité, une modalité particulière du compte personnel de formation est créée, facilitant les changements de
 
 <!-- p. 5 -->
-<!-- entete-page: – 5 – -->
 
 métiers et de professions : il s’agit du compte personnel de formation de transition professionnelle, reprenant les orientations des partenaires sociaux issues de l’accord national interprofessionnel (ANI) du 22 février 2018. Dans ce cadre, la personne est accompagnée dans son projet professionnel et une prise en charge de la rémunération, au-delà des frais pédagogiques est possible.
 
@@ -91,7 +88,6 @@ L’article 4 définit un cadre légal clair et rénové de l’action de format
 L’article 5 constitue une étape majeure dans la garantie de la qualité de la formation professionnelle : à compter du 1er janvier 2021, les organismes de formation, prestataires de bilan de compétences ou d’accompagnement à la valorisation des acquis de l’expérience (VAE) devront être certifiés par un certificateur professionnel et indépendant, accrédité par une instance nationale (comité français d’accréditation) ou par une autorité apportant des garanties équivalentes, s’ils veulent accéder à un financement public ou mutualisé. Un référentiel national fixera les standards sur lesquels s’appuieront ces certificateurs, notamment en matière de preuves à apporter et de critères d’audit. Ce référentiel prendra
 
 <!-- p. 6 -->
-<!-- entete-page: – 6 – -->
 
 #### en compte les spécificités des publics accueillis et des actions dispensées par apprentissage.
 
@@ -106,7 +102,6 @@ Les articles 7 et 8 simplifient les conditions d’exécution du contrat d’app
 L’article 10 organise l’extension des missions des régions en matière d’orientation pour accompagner le parcours de formation des jeunes, quel que soit le projet professionnel visé et la formation utile. Il élargit leur domaine d’intervention aux missions exercées en matière de diffusion des informations sur les métiers et d’élaboration de documentations à portée régionale à destination des élèves et des étudiants. Il prévoit le transfert aux régions des délégations régionales de l’office national d’information sur les enseignements et les professions. Pour l’exercice de la mission d’information des élèves et des étudiants sur les formations et les métiers, une expérimentation est en outre ouverte pour une durée de trois ans, permettant à l’État de mettre gratuitement à la disposition des régions des agents relevant du ministère de l’éducation nationale, avec l’accord des intéressés.
 
 <!-- p. 7 -->
-<!-- entete-page: – 7 – -->
 
 L’article 11 établit de nouvelles règles pour faciliter le développement de l’offre de formation tout en préservant la spécificité de l’apprentissage, voie de formation initiale qui concourt à l’effort éducatif de la nation. La régulation administrative des centres de formation des apprentis des sections d’apprentissage et de leurs capacités d’accueil par les régions est supprimée. À compter du 1er janvier 2020, tout nouveau centre de formation des apprentis devra être déclaré organisme de formation et obtenir une certification qualité pour ouvrir des formations pour les apprentis. Les missions et obligations des centres de formation des apprentis sont revues, notamment pour développer le contrôle continu en cours de formation et encourager la mobilité internationale des apprentis. La durée de formation minimum réalisée en centre de formation des apprentis (CFA) est harmonisée sur celle en vigueur pour les contrats de professionnalisation. Les modalités d’exercice du contrôle pédagogique de l’apprentissage sont revues, et doivent associer des corps de fonctionnaires ou d’agents publics habilités et des représentants des branches professionnelles et des chambres consulaires.
 
@@ -117,7 +112,6 @@ L’article 13 encourage d’autres formes d’alternance : une expérimentation
 Le chapitre IV vise à refonder l’élaboration et la régulation des diplômes et titres professionnels, dans le cadre d’une co-construction avec les partenaires sociaux s’agissant de toutes les certifications réalisées par l’État, hors enseignement supérieur (article 14). Il harmonise les règles de composition des commissions professionnelles consultatives, en exigeant la nomination, pour au moins moitié de leurs membres, de représentants d’organisations syndicales de salariés représentatives au niveau national et interprofessionnel et d’organisations professionnelles d’employeurs représentatives au niveau national. L’avis conforme de ces commissions exigé pour tout projet de création, de révision, de suppression de diplômes ou titres à finalité professionnelle et leurs référentiels, à l’exception des dispositions relatives aux règlements d’examen, matérialise l’implication des représentants des entreprises et du monde du travail dans la reconnaissance des compétences nécessaires à l’exercice des métiers.
 
 <!-- p. 8 -->
-<!-- entete-page: – 8 – -->
 
 Afin de fluidifier le processus d’enregistrement de ces diplômes et titres au répertoire national, l’avis d’opportunité préalable à leur création ou leur révision est supprimé, leur enregistrement ne vaut que pour cinq ans ; pour des métiers et compétences émergentes ou particulièrement en évolution, des conditions simplifiées d’enregistrement sont possibles. Afin de conférer une autonomie à la régulation des certifications professionnelles, l’établissement public « France compétences » est dotée d’une commission dédiée.
 
@@ -126,7 +120,6 @@ Le chapitre V rationalise les structures de gestion des ressources de la formati
 De plus, l’intervention de l’État est organisée dans le cadre d’un besoin additionnel de qualifications de certains publics prioritaires et d’un programme national de formation auquel une région ne souscrirait pas. La stratégie régionale de l’apprentissage, la stratégie régionale des formations sanitaires et des formations sociales et le schéma concerté sur l’emploi, l’orientation et la formation professionnelle sont supprimés au profit du seul contrat de plan régional de développement des formations et de
 
 <!-- p. 9 -->
-<!-- entete-page: – 9 – -->
 
 #### l’orientation professionnelles, qui deviendra le document de référence régional.
 
@@ -139,7 +132,6 @@ L’article 17 réforme profondément le financement de la formation professionn
 Une nouvelle contribution unique relative à la formation professionnelle et à l’apprentissage se substitue à l’actuelle taxe d’apprentissage, ainsi qu’à la contribution relative à la formation professionnelle continue à compter du 1er janvier 2019. Elle permet de financer les deux contrats existants (apprentissage, professionnalisation) ainsi que des frais annexes (tutorat..) par les mêmes opérateurs, désignés
 
 <!-- p. 10 -->
-<!-- entete-page: – 10 – -->
 
 #### par les branches. Sera progressivement assujettie une partie des employeurs actuellement exonérés de la taxe d’apprentissage.
 
@@ -154,7 +146,6 @@ S’agissant de la contribution des particuliers employeurs, le projet de loi pr
 L’article 19 crée les opérateurs de compétences, à gestion paritaire, agréés par l’État. Ils sont chargés de l’appui technique aux branches professionnelles pour la mise en œuvre de leurs politiques conventionnelles, dont la gestion prévisionnelle des emplois et des compétences et la détermination des niveaux de prises en charge adéquats des contrats d’apprentissage et de professionnalisation, en fonction par exemple du niveau de qualification et du type de certification professionnelle. Ce sont ainsi les opérateurs de compétences qui prendront en charge financièrement pour le compte des entreprises, à destination des centres de formation des apprentis le contrat d’apprentissage. Dans ce
 
 <!-- p. 11 -->
-<!-- entete-page: – 11 – -->
 
 #### cadre, ils auront également une offre de service de proximité à développer à destination des entreprises et des salariés, notamment apprentis.
 
@@ -177,7 +168,6 @@ L’article 21 procède à une mise en cohérence des textes pour adapter le con
 #### L’article 26 inclut parmi les travailleurs susceptibles de bénéficier d’un revenu de remplacement certains salariés dont la privation d’emploi est volontaire et résulte d’une démission, ainsi que les travailleurs indépendants en cessation d’activité sous certaines conditions.
 
 <!-- p. 12 -->
-<!-- entete-page: – 12 – -->
 
 Concernant les démissionnaires, afin d’accompagner les mobilités professionnelles choisies, cet article prévoit, conformément à l’accord national interprofessionnel, de leur accorder le bénéfice de l’allocation d’assurance sous réserve de remplir certaines conditions :
 
@@ -192,7 +182,6 @@ Cet article introduit par ailleurs un dispositif de contrôle adapté aux spéci
 L’article 28 définit les faits générateurs qualifiant la privation d’emploi des travailleurs indépendants qui leur permettront d’ouvrir droit à un revenu de remplacement. Pourront ainsi bénéficier de l’allocation des travailleurs indépendants, ceux dont l’activité a fait l’objet d’un jugement de liquidation judiciaire ou d’une procédure de redressement judiciaire, lorsque l’arrêté du plan de redressement est subordonné par le tribunal au
 
 <!-- p. 13 -->
-<!-- entete-page: – 13 – -->
 
 #### départ du dirigeant, ou ceux qui bénéficiaient du statut de conjoint associé en cas de divorce ou de rupture d’un pacte civil de solidarité.
 
@@ -211,7 +200,6 @@ Le chapitre II définit un nouveau cadre d’organisation de l’indemnisation d
 #### Tirant les conséquences sur le financement de l’assurance chômage de la mesure d’exonération des contributions salariales de chômage entrée en
 
 <!-- p. 14 -->
-<!-- entete-page: – 14 – -->
 
 vigueur au 1er janvier 2018 en faveur du pouvoir d’achat des salariés, l’article 30 remplace les contributions chômage salariales de manière pérenne par une fraction d’une imposition de toute nature, qui sera affectée à l’Unédic, organisme gestionnaire de l’assurance chômage, dans le cadre des lois financières pour 2019, et qui prendra la forme d’une fraction de la contribution sociale généralisée (CSG). L’article précise également que la CSG financera l’allocation versée aux travailleurs indépendants. Ce schéma tient compte de la nécessité de maintenir des recettes dynamiques pour l’assurance chômage, tout en s’inscrivant en cohérence avec les autres mesures du projet de loi et notamment l’ouverture du régime à de nouvelles catégories d’actifs et le renforcement du rôle de l’État dans sa gouvernance.
 
@@ -226,7 +214,6 @@ L’article 32 prévoit que le Premier ministre transmet aux partenaires sociaux
 En complément, un mécanisme spécifique est prévu pour assurer, si le Premier ministre le demande, la correction d’éventuels écarts entre la trajectoire financière du régime et celle arrêtée par les partenaires sociaux dans leur accord, ou encore dans l’hypothèse où la trajectoire financière décidée par le législateur dans le cadre des lois de programmation des finances publiques évoluerait de manière significative. Le Premier ministre pourra dans ce cadre transmettre aux partenaires sociaux un nouveau document de cadrage. Si aucun accord n’est conclu ou agréé, le Premier ministre peut mettre fin à l’agrément de l’accord, les règles d’indemnisation chômage étant alors précisées par décret.
 
 <!-- p. 15 -->
-<!-- entete-page: – 15 – -->
 
 L’article 33 institue une période transitoire durant laquelle les dispositions nouvelles introduites par le présent projet de loi (ouverture aux démissionnaires et aux travailleurs indépendants) seront déterminées par décret en Conseil d’État, afin d’assurer leur mise en œuvre rapide.
 
@@ -243,7 +230,6 @@ Il est prévu, à compter du 1er janvier 2019 et jusqu’au 30 septembre 2020, l
 L’article 34 instaure l’expérimentation du journal de bord pour une durée de dix-huit mois à compter du 1er juin 2019 dans un nombre limité de régions désignées par arrêté du ministre chargé de l’emploi, ayant pour objectif d’améliorer l’accompagnement personnalisé des demandeurs d’emploi, de détecter les demandeurs d’emploi en situation de fragilité dans leur processus de recherche d’emploi, d’assurer un suivi en continu de l’intensité de la recherche d’emploi et d’enclencher, le cas échéant, une dynamique de remobilisation. Dans les régions concernées, les demandeurs
 
 <!-- p. 16 -->
-<!-- entete-page: – 16 – -->
 
 #### d’emploi devront compléter mensuellement ce journal de bord, en indiquant leurs démarches de recherche d’emploi, à l’occasion du renouvellement de leur inscription.
 
@@ -260,7 +246,6 @@ L’article 36 vise à transférer à Pôle Emploi la compétence en matière de
 #### Il prévoit également la suppression de la sanction de réduction de l’allocation compte-tenu de difficultés d’articulation avec la sanction de
 
 <!-- p. 17 -->
-<!-- entete-page: – 17 – -->
 
 radiation. Enfin, une révision des motifs de sanction est introduite pour une meilleure cohérence d’ensemble du dispositif. La nouvelle échelle des sanctions visant à mieux proportionner ces sanctions aux manquements sera définie par voie réglementaire, afin notamment de faire en sorte qu’une absence à convocation soit moins sévèrement sanctionnée qu’une insuffisance de recherche d’emploi.
 
@@ -279,7 +264,6 @@ En dépit d’évolutions positives, trente ans après la loi de 1987, les perso
 Pour que l’obligation d’emploi des travailleurs handicapés soit le vrai levier pour l’emploi direct des personnes handicapées, l’article 40 réaffirme le maintien d’une obligation d’emploi des travailleurs handicapés pour les employeurs, avec un taux de 6 %, et introduit une clause de revoyure tous les cinq ans. Il valorise différemment le recours aux établissements et services d’aide par le travail, entreprises adaptées et travailleurs indépendants handicapés, non plus en tant que modalité d’acquittement partiel de cette obligation mais en tant que déduction du montant de la contribution due par l’employeur. Afin d’alléger les démarches des employeurs, les catégories de dépenses effectuées par l’employeur pouvant être déduites du montant de sa contribution sont simplifiées. Enfin, il prévoit que la déclaration de cette obligation sera effectuée au moyen de la déclaration sociale nominative (DSN) afin de sécuriser le financement des aides spécifiques à l’insertion et au maintien dans l’emploi des travailleurs handicapés, en fiabilisant les outils et les processus.
 
 <!-- p. 18 -->
-<!-- entete-page: – 18 – -->
 
 #### L’article 41 modifie l’article L. 133-5-3 du code de la sécurité sociale pour inscrire, parmi les principales fonctions de la DSN, la transmission d’informations relatives aux caractéristiques des emplois.
 
@@ -290,7 +274,6 @@ L’article 43 réaffirme la vocation économique et sociale des entreprises ada
 #### L’article 44 vise à prendre les mesures de nature législative nécessaires à la transposition de la directive 2016/2102 du 26 octobre 2016 relative à l’accessibilité des sites internet et des applications mobiles des
 
 <!-- p. 19 -->
-<!-- entete-page: – 19 – -->
 
 organismes du secteur public, qui doit intervenir avant le 23 septembre 2018. Si un dispositif en matière d’accessibilité numérique existe déjà, qui a été récemment encore renforcé, une mise en conformité du droit interne demeure nécessaire, notamment pour ajuster le champ d’application de l’obligation d’accessibilité afin d’y inclure l’intégralité du champ prévu par la directive.
 
@@ -303,7 +286,6 @@ L’article 46 insère à l’article L. 1111-3 du code du travail, les titulair
 #### Le chapitre II du titre III comporte plusieurs dispositions visant à moderniser la gouvernance et les informations relatives à l’emploi.
 
 <!-- p. 20 -->
-<!-- entete-page: – 20 – -->
 
 L’article 47 supprime le Conseil national de l’insertion par l’activité économique, prévu par l’article 9 de la loi n° 91-1 du 3 janvier 1991. Cette évolution s’inscrit dans le cadre des réformes entreprises en matière d’inclusion et dans les suites du rapport remis par Jean-Marc Borello en janvier 2018 qui promeuvent notamment une approche décloisonnée des dispositifs d’insertion professionnelle. Un comité d’orientation de l’inclusion dans l’emploi sera créé et pourra couvrir, de manière large, la notion d’inclusion dans l’emploi par-delà les dispositifs publics associés ou les catégories d’entreprises.
 
@@ -318,7 +300,6 @@ L’article 50 prévoit qu’un accord international peut adapter les exigences 
 Cet article prévoit également une simplification des démarches administratives pour les entreprises intervenant pour de courtes durées ou exerçant des activités peu susceptibles de fraude ou de concurrence déloyale, dont les salariés exercent une des activités dont la liste est fixée par décret.
 
 <!-- p. 21 -->
-<!-- entete-page: – 21 – -->
 
 #### Les articles 51 à 58 renforcent les moyens de lutter contre la fraude en matière de détachement et contre le travail illégal.
 
@@ -339,7 +320,6 @@ En matière de contrôle du travail illégal, l’article 56 étend les cas de c
 #### L’article 58 crée une amende administrative pour absence de déclaration d’un chantier forestier ou sylvicole, pour un montant maximal de 5 000 euros.
 
 <!-- p. 22 -->
-<!-- entete-page: – 22 – -->
 
 #### L’article 59 prévoit une peine complémentaire de diffusion automatique sur un site internet dédié des condamnations en matière de travail dissimulé en bande organisée.
 
@@ -356,7 +336,6 @@ Les dispositions du chapitre V du projet de loi pour la liberté de choisir son 
 #### Pour atteindre ce double objectif, elles prévoient :
 
 <!-- p. 23 -->
-<!-- entete-page: – 23 – -->
 
 - pendant une durée maximale cumulée de cinq ans au cours de la carrière, le maintien des droits à l’avancement aux agents qui sont placés en position de disponibilité, et exercent une activité professionnelle pendant cette période ;
 
@@ -371,7 +350,6 @@ Ces dispositions représentent aussi une incitation au retour des fonctionnaires
 #### S’agissant des fonctionnaires de l’encadrement supérieur, le Gouvernement souhaite que, pour une promotion à un grade à accès fonctionnel, la prise en compte des activités professionnelles exercées
 
 <!-- p. 24 -->
-<!-- entete-page: – 24 – -->
 
 durant la période de cinq ans de disponibilité soit subordonnée au fait que ces activités professionnelles, au regard de leur nature ou du niveau des responsabilités exercées, soient comparables avec certains emplois ou à l’exercice préalable de certaines fonctions justifiant d’ores et déjà l’accès à ce grade.
 
@@ -388,12 +366,10 @@ L’article 65 modifie à l’identique l’article 62 de la loi du 9 janvier 19
 Enfin, le chapitre VI du titre III comporte un article 66 dont les dispositions visent à habiliter le Gouvernement à prendre par ordonnance toute mesure nécessaire afin d’harmoniser les dispositions législatives, d’assurer la cohérence des textes, d’abroger les dispositions devenues sans objet et de remédier aux éventuelles erreurs résultant du présent projet de loi. Cette habilitation couvrira également les adaptations des dispositions issues du présent projet de loi aux collectivités d’outre-mer régies par
 
 <!-- p. 25 -->
-<!-- entete-page: – 25 – -->
 
 #### l’article 73 de la Constitution, à Saint-Barthélémy, à Saint-Martin et à Saint-Pierre-et-Miquelon.
 
 <!-- p. 27 -->
-<!-- entete-page: – 27 – -->
 
 #### PROJET DE LOI
 
@@ -416,7 +392,6 @@ Le présent projet de loi pour la liberté de choisir son avenir professionnel, 
 #### La ministre du travail Signé : Muriel PÉNICAUD
 
 <!-- p. 28 -->
-<!-- entete-page: – 28 – -->
 
 #### TITRE IER
 
@@ -467,7 +442,6 @@ ER
 « II. – Lorsque le coût de cette formation est supérieur au montant des droits inscrits sur le compte ou aux plafonds mentionnés respectivement aux articles L. 6323-11, L. 6323-11-1, L. 6323-27 et L. 6323-34, le compte peut faire l’objet, à la demande de son titulaire, d’abondements en droits
 
 <!-- p. 29 -->
-<!-- entete-page: – 29 – -->
 
 #### complémentaires pour assurer le financement de cette formation. Ces abondements peuvent être financés par :
 
@@ -536,7 +510,6 @@ ER
 #### 5° L’article L. 6323-6 est ainsi rédigé :
 
 <!-- p. 30 -->
-<!-- entete-page: – 30 – -->
 
 ## 26
 
@@ -583,7 +556,6 @@ ER
 « I. – Chaque titulaire d’un compte a connaissance du montant des droits inscrits sur son compte et des abondements dont il bénéficie en accédant à un service dématérialisé gratuit. Ce service dématérialisé donne également les informations sur les formations éligibles. Il assure la prise en charge des actions de formation de l’inscription du titulaire du compte aux
 
 <!-- p. 31 -->
-<!-- entete-page: – 31 – -->
 
 #### formations jusqu’au paiement des prestataires mentionnés à l’article L. 6351-1. » ;
 
@@ -632,7 +604,6 @@ b) Le mot : « supplémentaires » est remplacé par le mot : « complémentaire
 « Un accord collectif d’entreprise ou à défaut un accord de branche peut prévoir des modalités d’alimentation du compte plus favorables dans des conditions fixées par décret en Conseil d’État dès lors qu’elles sont assorties d’un financement spécifique à cet effet. » ;
 
 <!-- p. 32 -->
-<!-- entete-page: – 32 – -->
 
 ## 48
 
@@ -679,7 +650,6 @@ b) Le mot : « supplémentaires » est remplacé par le mot : « complémentaire
 #### 15° L’article L. 6323-15 est ainsi modifié :
 
 <!-- p. 33 -->
-<!-- entete-page: – 33 – -->
 
 ## 59
 
@@ -730,7 +700,6 @@ b) Le mot : « supplémentaires » est remplacé par le mot : « complémentaire
 #### « II. – Le projet du salarié fait l’objet d’un accompagnement par l’un des opérateurs financés par l’organisme mentionné à l’article L. 6123-5 au titre du conseil en évolution professionnelle mentionné à l’article
 
 <!-- p. 34 -->
-<!-- entete-page: – 34 – -->
 
 #### L. 6111-6. Celui-ci informe, oriente et aide le salarié à formaliser son projet. Il propose un plan de financement.
 
@@ -779,7 +748,6 @@ b) Le mot : « supplémentaires » est remplacé par le mot : « complémentaire
 #### 19° L’article L. 6323-20 est ainsi rédigé :
 
 <!-- p. 35 -->
-<!-- entete-page: – 35 – -->
 
 ## 82
 
@@ -834,7 +802,6 @@ b) Le mot : « supplémentaires » est remplacé par le mot : « complémentaire
 #### 22° L’article L. 6323-22 est ainsi rédigé :
 
 <!-- p. 36 -->
-<!-- entete-page: – 36 – -->
 
 ## 95
 
@@ -881,7 +848,6 @@ b) Le mot : « supplémentaires » est remplacé par le mot : « complémentaire
 #### a) Le premier alinéa est remplacé par les dispositions suivantes :
 
 <!-- p. 37 -->
-<!-- entete-page: – 37 – -->
 
 ## 1106
 
@@ -936,7 +902,6 @@ b) Le mot : « supplémentaires » est remplacé par le mot : « complémentaire
 « Art. L. 6323-34. – L’alimentation du compte se fait à hauteur d’un montant exprimé en euros, par année d’admission à temps plein ou à temps partiel dans un établissement ou un service d’aide par le travail, dans la limite d’un plafond. La valeur de ce plafond et ce montant, sont supérieurs au montant et au plafond mentionnés à l’article L. 6323-11. Le montant inscrit sur le compte permet à son titulaire de financer une formation éligible au compte, au sens de l’article L. 6323-6 ainsi que les formations concourant à l’accès à la qualification des personnes à la recherche d’un emploi financées par les régions, par Pôle Emploi et par l’institution mentionnée à l’article L. 5214-1 du présent code. » ;
 
 <!-- p. 38 -->
-<!-- entete-page: – 38 – -->
 
 ## 1119
 
@@ -979,7 +944,6 @@ b) Le mot : « supplémentaires » est remplacé par le mot : « complémentaire
 #### 40° Après l’article L. 6323-41, il est ajouté un article L. 6323-42 ainsi rédigé :
 
 <!-- p. 39 -->
-<!-- entete-page: – 39 – -->
 
 ## 1129
 
@@ -1026,7 +990,6 @@ b) Le mot : « supplémentaires » est remplacé par le mot : « complémentaire
 #### « Art. L. 6333-4. – La Caisse des dépôts et consignations conclut avec l’État une convention triennale d’objectifs et de performance qui définit
 
 <!-- p. 40 -->
-<!-- entete-page: – 40 – -->
 
 notamment la part des ressources mentionnées à l’article L. 6333-1 et L. 6333-2 destinée à financer les frais de mise en œuvre de ses missions, dont le financement des traitements de données à caractère automatisé mentionnés aux articles L. 5151-6, L. 6111-7 et L. 6323-8.
 
@@ -1073,7 +1036,6 @@ notamment la part des ressources mentionnées à l’article L. 6333-1 et L. 633
 #### III. – L’article L. 6111-7 du code du travail est ainsi rédigé :
 
 <!-- p. 41 -->
-<!-- entete-page: – 41 – -->
 
 <!-- tableau id=p041-t083 pages=41 -->
 | 1152 | « Art. L. 6111-7. – Les informations relatives à l’offre de formation et notamment celles relatives aux formations, tarifs, modalités d’inscription et certification obtenue conformément à l’article L. 6316-2 font l’objet d’un système d’information national, géré par la Caisse des dépôts et consignations dont les conditions de mise en œuvre sont précisées par décret. |
@@ -1097,7 +1059,6 @@ notamment la part des ressources mentionnées à l’article L. 6333-1 et L. 633
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: – 42 – -->
 
 #### rédaction antérieure à l’entrée en vigueur de la présente loi sont précisées par un décret en Conseil d’État.
 
@@ -1138,7 +1099,6 @@ Par dérogation au premier alinéa, ces organismes assurent jusqu’à leurs ter
 #### « Pour les travailleurs indépendants de la pêche maritime, les employeurs de pêche maritime de moins de onze salariés, ainsi que les travailleurs indépendants et les employeurs de cultures marines de moins de onze salariés, ces frais sont pris en charge par l’organisme mentionné à l’article L. 6333-1 ou par l’opérateur de compétences mentionné au troisième alinéa de l’article L. 6331-53.
 
 <!-- p. 43 -->
-<!-- entete-page: – 43 – -->
 
 ## 1176
 
@@ -1195,7 +1155,6 @@ a) À la deuxième phrase, les mots : « À compter de la date à laquelle son t
 #### a) Au premier alinéa, les mots : « la durée nécessaire à l’acquisition de vingt heures inscrites sur le compte personnel de formation » sont remplacés par les mots : « le montant des droits acquis en fonction de la durée consacrée à cette activité, dans la limite d’un plafond » ;
 
 <!-- p. 44 -->
-<!-- entete-page: – 44 – -->
 
 ## 12
 
@@ -1240,7 +1199,6 @@ a) À la deuxième phrase, les mots : « À compter de la date à laquelle son t
 « Sous réserve des dispositions de l’article L. 6111-6-1, le conseil en évolution professionnelle est assuré par les institutions et organismes mentionnés au 1° bis de l’article L. 5311-4 et à l’article L. 5314-1, par Pôle emploi, par l’institution chargée de l’amélioration du fonctionnement du marché de l’emploi des cadres créée par l’accord national interprofessionnel du 12 juillet 2011 relatif à l’Association pour l’emploi
 
 <!-- p. 45 -->
-<!-- entete-page: – 45 – -->
 
 #### des cadres, ainsi que par les opérateurs financés par l’organisme mentionné à l’article L. 6123-5.
 
@@ -1291,7 +1249,6 @@ a) À la deuxième phrase, les mots : « À compter de la date à laquelle son t
 #### 2° Les articles L. 6313-1 à L. 6313-3 sont remplacés par les dispositions suivantes :
 
 <!-- p. 46 -->
-<!-- entete-page: – 46 – -->
 
 ## 5
 
@@ -1350,7 +1307,6 @@ a) À la deuxième phrase, les mots : « À compter de la date à laquelle son t
 #### « 4° De favoriser la mobilité professionnelle. » ;
 
 <!-- p. 47 -->
-<!-- entete-page: – 47 – -->
 
 ## 19
 
@@ -1401,7 +1357,6 @@ a) À la deuxième phrase, les mots : « À compter de la date à laquelle son t
 « 1° De permettre aux travailleurs titulaires d’un contrat d’apprentissage d’obtenir une qualification professionnelle sanctionnée par un diplôme ou un titre à finalité professionnelle enregistré au répertoire national des certifications professionnelles ;
 
 <!-- p. 48 -->
-<!-- entete-page: – 48 – -->
 
 ## 31
 
@@ -1448,7 +1403,6 @@ a) À la deuxième phrase, les mots : « À compter de la date à laquelle son t
 #### III. – L’article L. 6322-44 du même code est abrogé.
 
 <!-- p. 49 -->
-<!-- entete-page: – 49 – -->
 
 #### Section 2
 
@@ -1497,7 +1451,6 @@ a) À la deuxième phrase, les mots : « À compter de la date à laquelle son t
 #### « Les organismes financeurs mentionnés à l’article L. 6316-1 procèdent à des contrôles afin de s’assurer de la qualité des formations effectuées.
 
 <!-- p. 50 -->
-<!-- entete-page: – 50 – -->
 
 ## 11
 
@@ -1554,7 +1507,6 @@ a) À la deuxième phrase, les mots : « À compter de la date à laquelle son t
 #### « Art. L. 6312-1. – L’accès des salariés à des actions de formation professionnelle est assuré :
 
 <!-- p. 51 -->
-<!-- entete-page: – 51 – -->
 
 ## 4
 
@@ -1613,7 +1565,6 @@ a) À la deuxième phrase, les mots : « À compter de la date à laquelle son t
 #### c) L’article L. 6321-6 est rédigé :
 
 <!-- p. 52 -->
-<!-- entete-page: – 52 – -->
 
 ## 18
 
@@ -1672,7 +1623,6 @@ d) À l’article L. 6321-7, avant les mots : « le refus du salarié », sont a
 #### i) Les articles L. 6321-14 à L. 6321-16 deviennent, respectivement, les articles L. 6321-10 à L. 6321-12.
 
 <!-- p. 53 -->
-<!-- entete-page: – 53 – -->
 
 #### CHAPITRE III
 
@@ -1737,7 +1687,6 @@ d) À l’article L. 6321-7, avant les mots : « le refus du salarié », sont a
 #### « Elles peuvent être chargées, par les opérateurs de compétences, de participer à la mission définie à l’article L. 6224-1. » ;
 
 <!-- p. 54 -->
-<!-- entete-page: – 54 – -->
 
 ## 14
 
@@ -1790,7 +1739,6 @@ I. – Sans préjudice de l’exploitation des résultats déjà obtenus au cour
 #### « Art. L. 6222-7-1. – La durée du contrat d’apprentissage, lorsqu’il est conclu pour une durée limitée, ou de la période d’apprentissage, lorsque le contrat d’apprentissage est conclu pour une durée indéterminée, varie entre six mois et trois ans, sous réserve des cas de prolongation prévus à l’article L. 6222-11.
 
 <!-- p. 55 -->
-<!-- entete-page: – 55 – -->
 
 ## 7
 
@@ -1841,7 +1789,6 @@ I. – Sans préjudice de l’exploitation des résultats déjà obtenus au cour
 #### « Art. L. 3162-1. – Les jeunes travailleurs ne peuvent être employés à un travail effectif excédant huit heures par jour et quarante heures par semaine.
 
 <!-- p. 56 -->
-<!-- entete-page: – 56 – -->
 
 ## 19
 
@@ -1896,7 +1843,6 @@ I. – Sans préjudice de l’exploitation des résultats déjà obtenus au cour
 #### « Pendant la période de mobilité à l’étranger, les dispositions de l’article L. 6211-2 ne s’appliquent pas. » ;
 
 <!-- p. 57 -->
-<!-- entete-page: – 57 – -->
 
 ## 32
 
@@ -1943,7 +1889,6 @@ VI. – À l’article L. 6222-44 du même code, les mots : « l’employeur, l�
 #### VIII. – À l’article L. 6222-27 du même code, le mot : « perçoit » est remplacé par les mots : « ne peut percevoir » et les mots : « dont le montant varie » sont remplacés par le mot : « variant ».
 
 <!-- p. 58 -->
-<!-- entete-page: – 58 – -->
 
 #### Article 9
 
@@ -1992,7 +1937,6 @@ VI. – À l’article L. 6222-44 du même code, les mots : « l’employeur, l�
 #### À défaut pour l’apprenti d’être inscrit dans un nouveau centre de formation des apprentis dans un délai de deux mois suivant son exclusion
 
 <!-- p. 59 -->
-<!-- entete-page: – 59 – -->
 
 définitive, son maintien dans l’entreprise est subordonné à la conclusion d’un contrat de travail dans les conditions du droit commun ou d’un avenant mettant fin à la période d’apprentissage lorsque le contrat d’apprentissage est conclu pour une durée indéterminée. »
 
@@ -2031,7 +1975,6 @@ définitive, son maintien dans l’entreprise est subordonné à la conclusion d
 #### 2° Les mots : « ainsi que la mise en place du conseil en évolution professionnelle, » sont supprimés ;
 
 <!-- p. 60 -->
-<!-- entete-page: – 60 – -->
 
 ## 4
 
@@ -2066,7 +2009,6 @@ B. – Pour l’application du second alinéa du I de l’article 80 de la même
 C. – Pour l’application des articles 81 et 82 de la même loi, les références au président du conseil régional et au président du conseil exécutif de la collectivité territoriale de Corse sont remplacées par des références au président du conseil régional, au président du conseil exécutif de la collectivité de Corse, au président de l’assemblée de Guyane et au président du conseil exécutif de la collectivité territoriale de Martinique.
 
 <!-- p. 61 -->
-<!-- entete-page: – 61 – -->
 
 ## 12
 
@@ -2093,7 +2035,6 @@ Les ressources attribuées au titre de cette compensation sont équivalentes aux
 Le droit à compensation des charges d’investissement transférées par le présent article est égal à la moyenne des dépenses actualisées, hors taxes et hors fonds de concours, constatées sur une période d’au moins cinq ans précédant le transfert de compétences.
 
 <!-- p. 62 -->
-<!-- entete-page: – 62 – -->
 
 ## 18
 
@@ -2120,7 +2061,6 @@ C. – Sous réserve des dispositions prévues au présent article, les créatio
 VI. – Pour l’exercice par les régions de la mission d’information des élèves et des étudiants sur les formations et les métiers, prévue au cinquième alinéa du I de l’article L. 6111-3 du code du travail, l’État peut, à titre expérimental, et pour une durée de trois ans, avec l’accord des intéressés, mettre à la disposition des régions des agents exerçant dans les services et établissements relevant du ministre chargé de l’éducation nationale, selon des modalités définies par décret. Par dérogation aux dispositions de l’article 42 de la loi n° 84-16 du 11 janvier 1984 portant
 
 <!-- p. 63 -->
-<!-- entete-page: – 63 – -->
 
 #### dispositions statutaires relatives à la fonction publique de l’État, les mises à disposition individuelles effectuées dans ce cadre ne donnent pas lieu à remboursement.
 
@@ -2167,7 +2107,6 @@ VI. – Pour l’exercice par les régions de la mission d’information des él
 #### III. – Le titre V du livre II de la sixième partie du même code est abrogé.
 
 <!-- p. 64 -->
-<!-- entete-page: – 64 – -->
 
 ## 11
 
@@ -2224,7 +2163,6 @@ ER
 #### « 5° D’apporter, en lien avec le service public de l’emploi, en particulier avec les missions locales, un accompagnement aux apprentis pour prévenir ou résoudre les difficultés d’ordre social et matériel susceptibles de mettre en péril le déroulement du contrat d’apprentissage ;
 
 <!-- p. 65 -->
-<!-- entete-page: – 65 – -->
 
 ## 25
 
@@ -2267,7 +2205,6 @@ ER
 #### « Art. L. 6231-6. – La devise de la République, le drapeau tricolore et le drapeau européen sont apposés sur la façade des centres de formation d’apprentis. La Déclaration des droits de l’homme et du citoyen du
 
 <!-- p. 66 -->
-<!-- entete-page: – 66 – -->
 
 #### 26 août 1789 est affichée de manière visible dans les locaux des mêmes établissements.
 
@@ -2324,7 +2261,6 @@ ER
 #### « 3° Les statuts de l’organisme ne mentionnent pas expressément dans leur objet l’activité de formation en apprentissage, conformément à l’article L. 6231-4 ; »
 
 <!-- p. 67 -->
-<!-- entete-page: – 67 – -->
 
 ## 49
 
@@ -2383,7 +2319,6 @@ ER
 #### 11° À l’article L. 6352-13 :
 
 <!-- p. 68 -->
-<!-- entete-page: – 68 – -->
 
 ## 63
 
@@ -2442,7 +2377,6 @@ ER
 #### 18° L’article L. 6354-3 est abrogé ;
 
 <!-- p. 69 -->
-<!-- entete-page: – 69 – -->
 
 ## 77
 
@@ -2493,7 +2427,6 @@ ER
 #### « 2° En qualité de responsable d’un opérateur de compétences ou d’un fonds d’assurance-formation a frauduleusement utilisé les fonds reçus dans des conditions non conformes aux dispositions légales régissant l’utilisation de ces fonds. »
 
 <!-- p. 70 -->
-<!-- entete-page: – 70 – -->
 
 ## 89
 
@@ -2534,7 +2467,6 @@ X. – Jusqu’au 1er janvier 2020, les dispositions des articles L. 6233-1 à L
 #### 2° L’article L. 6243-1 est ainsi rédigé :
 
 <!-- p. 71 -->
-<!-- entete-page: – 71 – -->
 
 ## 4
 
@@ -2583,7 +2515,6 @@ III. – Le XXXII de la section 2 du chapitre IV du titre Ier de la première pa
 2° À l’article L. 6325-14-1, les mots : « organisme collecteur paritaire agréé » sont remplacés par les mots : « opérateurs de compétences » et les mots : « n’excédant pas trois mois » sont remplacés par les mots : « n’excédant pas six mois » ;
 
 <!-- p. 72 -->
-<!-- entete-page: – 72 – -->
 
 ## 4
 
@@ -2640,7 +2571,6 @@ III. – Le XXXII de la section 2 du chapitre IV du titre Ier de la première pa
 « Une convention peut être conclue entre le bénéficiaire, l’employeur en France, l’employeur à l’étranger, l’organisme de formation en France et, le cas échéant, l’organisme de formation à l’étranger pour la mise en œuvre de cette mobilité dans l’Union européenne.
 
 <!-- p. 73 -->
-<!-- entete-page: – 73 – -->
 
 ## 18
 
@@ -2683,7 +2613,6 @@ III. – À titre expérimental jusqu’au 31 décembre 2020, par dérogation à
 #### Au plus tard trois mois avant son terme, le Gouvernement présente au Parlement un rapport d’évaluation de cette expérimentation.
 
 <!-- p. 74 -->
-<!-- entete-page: – 74 – -->
 
 #### CHAPITRE IV
 
@@ -2728,7 +2657,6 @@ III. – À titre expérimental jusqu’au 31 décembre 2020, par dérogation à
 « Art. L. 6113-2. – Les ministères, les commissions paritaires nationales de l’emploi de branches professionnelles, les organismes et les instances à l’origine de l’enregistrement d’une ou plusieurs certifications professionnelles enregistrées au répertoire national des certifications professionnelles ou d’une ou plusieurs certifications ou habilitations enregistrées au répertoire spécifique mentionné à l’article L. 6113-6 sont dénommés ministères et organismes certificateurs.
 
 <!-- p. 75 -->
-<!-- entete-page: – 75 – -->
 
 ## 11 12
 
@@ -2757,7 +2685,6 @@ III. – À titre expérimental jusqu’au 31 décembre 2020, par dérogation à
 #### « Ils sont transmis à la commission en charge de la certification professionnelle de France compétences et à la Caisse des dépôts et consignations.
 
 <!-- p. 76 -->
-<!-- entete-page: – 76 – -->
 
 ## 18
 
@@ -2786,7 +2713,6 @@ III. – À titre expérimental jusqu’au 31 décembre 2020, par dérogation à
 « Art. L. 6113-6. – Sont enregistrées dans un répertoire spécifique, pour une durée maximale de cinq ans, établi par France compétences, sur demande des ministères et organismes certificateurs les ayant créées et après avis conforme de la commission en charge de la certification professionnelle de France compétences, les certifications et habilitations correspondant à des compétences professionnelles complémentaires aux certifications professionnelles. Ces certifications ou habilitations peuvent, le cas échéant, faire l’objet de correspondances avec des blocs de compétences de certifications professionnelles.
 
 <!-- p. 77 -->
-<!-- entete-page: – 77 – -->
 
 ## 25
 
@@ -2817,7 +2743,6 @@ III. – À titre expérimental jusqu’au 31 décembre 2020, par dérogation à
 #### II. – L’article L. 335-6 du code de l’éducation est abrogé.
 
 <!-- p. 78 -->
-<!-- entete-page: – 78 – -->
 
 ## 32
 
@@ -2862,7 +2787,6 @@ V. – Jusqu’au 28 février 2021, les certifications et habilitations recensé
 #### c) Au 5°, les mots : « et d’apprentissage » sont supprimés ;
 
 <!-- p. 79 -->
-<!-- entete-page: – 79 – -->
 
 ## 6
 
@@ -2925,7 +2849,6 @@ V. – Jusqu’au 28 février 2021, les certifications et habilitations recensé
 #### a) Après le I, il est inséré un II ainsi rédigé :
 
 <!-- p. 80 -->
-<!-- entete-page: – 80 – -->
 
 ## 21
 
@@ -2976,7 +2899,6 @@ V. – Jusqu’au 28 février 2021, les certifications et habilitations recensé
 #### II. – Le code de l’éducation est ainsi modifié :
 
 <!-- p. 81 -->
-<!-- entete-page: – 81 – -->
 
 ## 33
 
@@ -3023,7 +2945,6 @@ V. – Jusqu’au 28 février 2021, les certifications et habilitations recensé
 #### e) Au premier alinéa du II, les mots : « l’institution mentionnée à l’article L. 5312-1 » sont remplacés par les mots : « Pôle emploi » ;
 
 <!-- p. 82 -->
-<!-- entete-page: – 82 – -->
 
 ## 44
 
@@ -3090,7 +3011,6 @@ f) Au dernier alinéa du II, les mots : «, pris après avis du Conseil national
 #### c) Le 5° est abrogé ;
 
 <!-- p. 83 -->
-<!-- entete-page: – 83 – -->
 
 ## 60
 
@@ -3151,7 +3071,6 @@ IV. – La région établit un rapport annuel portant sur la gestion de l’appr
 #### II. – L’article L. 2272-1 du même code est complété par un alinéa ainsi rédigé :
 
 <!-- p. 84 -->
-<!-- entete-page: – 84 – -->
 
 ## 9
 
@@ -3190,7 +3109,6 @@ IV. – La région établit un rapport annuel portant sur la gestion de l’appr
 #### VI. – L’article L. 6123-4 du même code est ainsi modifié :
 
 <!-- p. 85 -->
-<!-- entete-page: – 85 – -->
 
 ## 18
 
@@ -3243,7 +3161,6 @@ IV. – La région établit un rapport annuel portant sur la gestion de l’appr
 #### « b) À l’État, pour la formation des demandeurs d’emploi ;
 
 <!-- p. 86 -->
-<!-- entete-page: – 86 – -->
 
 ## 31
 
@@ -3290,7 +3207,6 @@ IV. – La région établit un rapport annuel portant sur la gestion de l’appr
 « 9° De mettre en œuvre toutes autres actions en matière de formation professionnelle continue et d’apprentissage qui lui sont confiées par l’État, les régions et les organisations syndicales de salariés et les organisations professionnelles d’employeurs représentatives au niveau national et interprofessionnel.
 
 <!-- p. 87 -->
-<!-- entete-page: – 87 – -->
 
 ## 42
 
@@ -3345,7 +3261,6 @@ IV. – La région établit un rapport annuel portant sur la gestion de l’appr
 « Art. L. 6123-11. – Les recettes de France compétences sont constituées d’impositions de toutes natures, de subventions, de redevances
 
 <!-- p. 88 -->
-<!-- entete-page: – 88 – -->
 
 #### pour service rendu, du produit des ventes et des locations ainsi que de dons et legs et recettes diverses.
 
@@ -3386,7 +3301,6 @@ IV. – La région établit un rapport annuel portant sur la gestion de l’appr
 X. – A. – France compétences est substituée au Fonds paritaire de sécurisation des parcours professionnels dans les droits et obligations de toute nature qui pèsent sur cette association à compter du 1er janvier 2019. Pour les besoins de la collecte, au titre de la masse salariale 2018, l’association gestionnaire du Fonds paritaire de sécurisation des parcours professionnels perçoit les versements au titre du III l’article 17 et les affecte conformément aux dispositions législatives, règlementaires et conventionnelles en vigueur au 31 décembre 2018. Cette association est dissoute au plus tard le 30 juin 2019.
 
 <!-- p. 89 -->
-<!-- entete-page: – 89 – -->
 
 ## 64
 
@@ -3419,7 +3333,6 @@ XII. – Les transferts mentionnés au X du présent article sont réalisés à 
 ## 1
 
 <!-- p. 90 -->
-<!-- entete-page: – 90 – -->
 
 ## 2 3
 
@@ -3476,7 +3389,6 @@ ER
 #### « II. – Par dérogation au I, ce pourcentage est de 0,55 % pour :
 
 <!-- p. 91 -->
-<!-- entete-page: – 91 – -->
 
 ## 17
 
@@ -3527,7 +3439,6 @@ ER
 #### « b) À France compétences pour la péréquation des fonds dédiés à l’alternance, pour le versement aux régions en application de l’article
 
 <!-- p. 92 -->
-<!-- entete-page: – 92 – -->
 
 #### L. 6211-3 et pour le financement du conseil en évolution professionnelle des actifs occupés du secteur privé mentionné au 3° de l’article L. 6123-5.
 
@@ -3576,7 +3487,6 @@ ER
 #### « b) Le compte personnel de formation ;
 
 <!-- p. 93 -->
-<!-- entete-page: – 93 – -->
 
 ## 41
 
@@ -3625,7 +3535,6 @@ ER
 #### « b) Être habilité à recevoir des boursiers nationaux conformément aux procédures prévues à l’article L. 531-4 du code de l’éducation ;
 
 <!-- p. 94 -->
-<!-- entete-page: – 94 – -->
 
 ## 53
 
@@ -3672,7 +3581,6 @@ ER
 #### « II. – Les subventions versées aux établissements mentionnés au I et aux centres de formation d’apprentis mentionnés à l’article L. 6231-1 du présent code, sous forme de matériels à visée pédagogique de qualité conformes aux besoins de la formation, sont déduites du montant dû par l’employeur en application du I.
 
 <!-- p. 95 -->
-<!-- entete-page: – 95 – -->
 
 ## 64 65
 
@@ -3719,7 +3627,6 @@ ER
 #### « b) Le compte personnel de formation ;
 
 <!-- p. 96 -->
-<!-- entete-page: – 96 – -->
 
 ## 76
 
@@ -3756,7 +3663,6 @@ ER
 « Pour les entreprises mentionnées au I de l’article 1609 quinvicies du code général des impôts qui dépassent, au titre d’une année, le seuil d’effectif prévu au premier alinéa de ce I, une créance égale au pourcentage de l’effectif qui dépasse ce seuil, retenu dans la limite de deux points, multiplié par l’effectif annuel moyen de l’entreprise au 31 décembre de l’année et divisé par 100 puis multiplié par un montant, compris entre deux cent cinquante et cinq cents euros et défini par arrêté des ministres chargés du budget et de la formation professionnelle, est déduite du montant dû par l’employeur en application de l’alinéa précédent.
 
 <!-- p. 97 -->
-<!-- entete-page: – 97 – -->
 
 ## 85 86
 
@@ -3799,7 +3705,6 @@ ER
 « Art. L. 6135-2. – Les employeurs qui, en raison de l’accroissement de leur effectif, atteignent ou dépassent au titre d’une année, pour la première fois, l’effectif de onze salariés restent soumis, pour l’année considérée et les deux années suivantes, à l’obligation de financement prévue à l’article L. 6132-1.
 
 <!-- p. 98 -->
-<!-- entete-page: – 98 – -->
 
 ## 96
 
@@ -3830,7 +3735,6 @@ Lorsqu’un employeur n’a pas opéré le versement dans les conditions prévue
 #### L’employeur verse au Trésor public, auprès du comptable public du lieu du siège de la direction de l’entreprise ou, à défaut, du principal lieu
 
 <!-- p. 99 -->
-<!-- entete-page: – 99 – -->
 
 d’exercice de la profession ou du lieu du principal établissement, ou pour les exploitants agricoles, du lieu d’exploitation, ou du siège de la direction en cas de pluralité d’exploitation accompagné du bordereau établi selon un modèle fixé par l’administration indiquant la désignation et l’adresse de l’entreprise, la nature et les montants des sommes restant dues augmentées de la majoration qui leur est applicable, et déposé au plus tard le 30 avril de l’année qui suit celle du versement des rémunérations, un montant égal à la différence constatée entre sa contribution ainsi majorée et le versement déjà effectué à l’organisme agréé.
 
@@ -3863,7 +3767,6 @@ III. – A. – Pour les employeurs mentionnés au I des articles L. 6132-1, L. 
 #### 3° À 1,05 %, 1,52 % et 1,60 % du revenu d’activité retenu pour le calcul des cotisations sociales mentionnées aux articles L. 242-1 du code de la sécurité sociale et L. 741-10 du code rural et de la pêche maritime, au titre des années 2022 et 2023.
 
 <!-- p. 100 -->
-<!-- entete-page: – 100 – -->
 
 ## 1110
 
@@ -3902,7 +3805,6 @@ IV. – Le chapitre Ier du titre IV du livre II et les sections 1 à 3 du chapit
 #### V. – Le code général des impôts est ainsi modifié :
 
 <!-- p. 101 -->
-<!-- entete-page: – 101 – -->
 
 ## 1119
 
@@ -3970,7 +3872,6 @@ IV. – Le chapitre Ier du titre IV du livre II et les sections 1 à 3 du chapit
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: – 103 – -->
 
 ## 1144
 
@@ -4015,7 +3916,6 @@ X. – Au I de l’article 20 de la loi n° 88-1149 du 23 décembre 1988 de fina
 #### I. – Le chapitre Ier du titre III du livre III de la sixième partie du code du travail est ainsi modifié :
 
 <!-- p. 104 -->
-<!-- entete-page: – 104 – -->
 
 ## 2
 
@@ -4074,7 +3974,6 @@ a) Au premier alinéa, les mots : « congé individuel » sont remplacés par le
 « 5° 0,08 % au titre du développement des formations professionnalisantes mentionnées de l’article L. 6133-3. » ;
 
 <!-- p. 105 -->
-<!-- entete-page: – 105 – -->
 
 ## 16
 
@@ -4105,7 +4004,6 @@ a) Au premier alinéa, les mots : « congé individuel » sont remplacés par le
 « Art. L. 6331-70. – Pour les employeurs des exploitations et entreprises agricoles mentionnées aux 1°, 2° et 4° de l’article L. 722-1 du code rural et de la pêche maritime ainsi que pour les coopératives d’utilisation de matériel agricole, une fraction de la part mentionnée au 2° des articles L. 6132-2, L. 6133-2 et L. 6134-2 et équivalente à 0,2 % du revenu d’activité retenu pour le calcul des cotisations sociales mentionnées à l’article L. 242-1 du code de la sécurité sociale et à l’article L. 741-10 du code rural et de la pêche maritime est versée à l’association pour le financement de la négociation collective en agriculture pour le compte du conseil des études, recherches et prospectives pour la gestion prévisionnelle des emplois en agriculture et son développement.
 
 <!-- p. 106 -->
-<!-- entete-page: – 106 – -->
 
 ## 23
 
@@ -4140,7 +4038,6 @@ a) Au premier alinéa, les mots : « congé individuel » sont remplacés par le
 « Par dérogation à l’article L. 225-1-4 du code de la sécurité sociale et pour les besoins de ce transfert, l’Agence centrale des organismes de sécurité sociale peut consentir en 2018, contre rémunération, des avances aux organismes mentionnés au 2° de l’article L. 6331-48 du code de la sécurité sociale dans la limite du montant prévisionnel des flux financiers de l’année en cours ainsi que le plafond individuel de l’année précédente prévu à l’article L. 6331-50 du code du travail applicable aux chambres mentionnées au a de l’article 1601 du code général des impôts. »
 
 <!-- p. 107 -->
-<!-- entete-page: – 107 – -->
 
 #### Article 19
 
@@ -4193,7 +4090,6 @@ a) Au premier alinéa, les mots : « congé individuel » sont remplacés par le
 « a) Des conventions dont l’objet est de définir la part de leurs ressources qu’ils peuvent affecter au cofinancement d’actions en faveur de la formation professionnelle et du développement des compétences des salariés et des demandeurs d’emploi ;
 
 <!-- p. 108 -->
-<!-- entete-page: – 108 – -->
 
 ## 13
 
@@ -4244,7 +4140,6 @@ a) Au premier alinéa, les mots : « congé individuel » sont remplacés par le
 #### « Une branche professionnelle ne peut adhérer qu’à un seul opérateur de compétences dans le champ d’application d’une convention collective au sens de l’article L. 2222-1.
 
 <!-- p. 109 -->
-<!-- entete-page: – 109 – -->
 
 ## 25
 
@@ -4295,7 +4190,6 @@ a) Au premier alinéa, les mots : « congé individuel » sont remplacés par le
 #### « Il peut toutefois rembourser, sur présentation de justificatifs, les frais de déplacement, de séjour et de restauration engagés par les personnes qui siègent au sein de leurs organes de direction. » ;
 
 <!-- p. 110 -->
-<!-- entete-page: – 110 – -->
 
 ## 37
 
@@ -4358,7 +4252,6 @@ a) Au premier alinéa, les mots : « congé individuel » sont remplacés par le
 #### « Art. L. 6332-6. – Un décret en Conseil d’État détermine les conditions d’application de la présente section, ainsi que :
 
 <!-- p. 111 -->
-<!-- entete-page: – 111 – -->
 
 ## 52
 
@@ -4409,7 +4302,6 @@ a) Au premier alinéa, les mots : « congé individuel » sont remplacés par le
 « Art. L. 6332-11. – Deux fractions de la collecte, dont le montant est déterminé par un arrêté du ministre chargé de la formation professionnelle, sont affectées au financement du compte personnel de formation des travailleurs indépendants et au conseil en évolution professionnelle et
 
 <!-- p. 112 -->
-<!-- entete-page: – 112 – -->
 
 #### versées respectivement à l’organisme mentionné à l’article L. 6333-1 et France compétences. » ;
 
@@ -4446,7 +4338,6 @@ a) Au premier alinéa, les mots : « congé individuel » sont remplacés par le
 « 1° Des actions d’évaluation, d’accompagnement, d’inscription aux examens et de formation des bénéficiaires des contrats prévus aux articles L. 6325-5 et L. 6221-1 dans les cas de rupture du contrat définis aux articles L. 1233-3 et L. 1243-4 et dans les cas de redressement ou de liquidation judiciaires de l’entreprise ;
 
 <!-- p. 113 -->
-<!-- entete-page: – 113 – -->
 
 ## 72
 
@@ -4505,7 +4396,6 @@ a) Au premier alinéa, les mots : « congé individuel » sont remplacés par le
 #### « 3° Les coûts des diagnostics et d’accompagnement de ces entreprises en vue de la mise en œuvre d’actions de formation ;
 
 <!-- p. 114 -->
-<!-- entete-page: – 114 – -->
 
 ## 86
 
@@ -4544,7 +4434,6 @@ Un nouvel agrément, pris sur le fondement de l’article L. 6332-1-1 et valable
 #### Les transferts de biens, droits et obligations réalisés dans le cadre de ces dévolutions effectués jusqu’au 31 décembre 2020, à titre gratuit ou
 
 <!-- p. 115 -->
-<!-- entete-page: – 115 – -->
 
 moyennant la seule prise en charge du passif ayant grevé l’acquisition des biens transférés, au profit d’organismes agréés en application des articles L. 6332-1-1 du code du travail ne donnent lieu au paiement d’aucun droit, taxe ou impôt de quelque nature que ce soit. Ils ne donnent pas non plus lieu au paiement de la contribution prévue à l’article 879 du code général des impôts.
 
@@ -4585,7 +4474,6 @@ Dans les conditions prévues à l’article 38 de la Constitution, et dans un d�
 #### 2° L’article L. 6361-1 est ainsi rédigé :
 
 <!-- p. 116 -->
-<!-- entete-page: – 116 – -->
 
 ## 4
 
@@ -4636,7 +4524,6 @@ Dans les conditions prévues à l’article 38 de la Constitution, et dans un d�
 6° À l’article L. 6362-1, les mots : « les organismes paritaires agréés pour collecter ou gérer les fonds de la formation professionnelle continue, le fonds paritaire de sécurisation des parcours professionnels, l’institution mentionnée à l’article L. 5312-1 » sont remplacés par les mots : « les opérateurs de compétences, Pôle emploi, les organismes habilités à percevoir la contribution de financement mentionnée aux articles L. 6331-48 et L. 6331-54, la Caisse des dépôts et consignations, France compétences » et les mots : « prestataires de formation » sont remplacés par les mots : « chargés de réaliser tout ou partie des actions mentionnées à l’article L. 6313-1 » ;
 
 <!-- p. 117 -->
-<!-- entete-page: – 117 – -->
 
 ## 16
 
@@ -4691,7 +4578,6 @@ b) Au 2°, les mots : « le rattachement et le bien-fondé de ces dépenses » s
 #### c) Au dernier alinéa, le mot : « considérées » est remplacé par les mots : « ou les emplois de fonds considérés » ;
 
 <!-- p. 118 -->
-<!-- entete-page: – 118 – -->
 
 ## 29
 
@@ -4738,7 +4624,6 @@ a) Au premier alinéa, les mots : « prestataires d’actions de formation entra
 #### b) Les mots : « à éluder l’une de ses obligations en matière de formation professionnelle ou » et les mots : « imputés à tort sur l’obligation en matière de formation ou » sont supprimés ;
 
 <!-- p. 119 -->
-<!-- entete-page: – 119 – -->
 
 ## 40
 
@@ -4773,7 +4658,6 @@ Les employeurs présentent aux agents de contrôle mentionnés à l’article L.
 À défaut, l’employeur n’est pas regardé comme ayant rempli les obligations qui lui incombent et verse au Trésor public, par décision de l’autorité administrative, les sommes mentionnées aux deuxième et troisième alinéas du B du II de l’article 17 de la présente loi et au troisième alinéa de l’article L. 6323-13 du code du travail.
 
 <!-- p. 120 -->
-<!-- entete-page: – 120 – -->
 
 ## 48
 
@@ -4814,7 +4698,6 @@ IV. – Les personnes assujettis aux contrôles mentionnés à l’article L. 62
 4° Au deuxième alinéa de l’article L. 6523-1, les mots : « en fonction notamment de la collecte » sont remplacés par les mots : « en fonction notamment du montant des contributions mentionnées au titre III du livre Ier de la présente partie » et les mots : « organismes paritaires
 
 <!-- p. 121 -->
-<!-- entete-page: – 121 – -->
 
 #### collecteurs agréés » sont remplacés par les mots : « opérateurs de compétences » ;
 
@@ -4859,7 +4742,6 @@ IV. – Les personnes assujettis aux contrôles mentionnés à l’article L. 62
 « Art. L. 6523-7. – En Guadeloupe, en Guyane, en Martinique, à Mayotte, à La Réunion, à Saint-Barthélemy, à Saint-Martin et à Saint-Pierre-et-Miquelon, les modalités particulières d’application de la présente partie, et notamment celles relatives aux dispositifs et au financement de la formation professionnelle et celles relatives aux opérateurs de compétences, sont déterminées par décret. »
 
 <!-- p. 122 -->
-<!-- entete-page: – 122 – -->
 
 ## 18
 
@@ -4902,7 +4784,6 @@ III. – L’ordonnance n° 2017-1491 du 25 octobre 2017 portant extension et ad
 #### 2° À l’article L. 1243-9, les mots : « au titre de la participation des employeurs au financement de la formation professionnelle » sont supprimés ;
 
 <!-- p. 123 -->
-<!-- entete-page: – 123 – -->
 
 ## 4
 
@@ -4957,7 +4838,6 @@ II. – Dans le même code, les mots : « organisme collecteur paritaire agréé
 #### 1° Le I est ainsi modifié :
 
 <!-- p. 124 -->
-<!-- entete-page: – 124 – -->
 
 ## 17
 
@@ -4986,7 +4866,6 @@ V. – À l’article L. 3336-4 du code de la santé publique, les mots : « tit
 #### II. – Les dispositions du code du travail résultant des articles 7, 8 et 9 de la présente loi ne sont pas applicables aux contrats conclus avant le 1er janvier 2019.
 
 <!-- p. 125 -->
-<!-- entete-page: – 125 – -->
 
 #### TITRE II
 
@@ -5041,7 +4920,6 @@ ER
 #### « 1° La privation d’emploi est involontaire, ou assimilée à une privation involontaire par les accords relatifs à l’assurance chômage mentionnés à l’article L. 5422-20 ;
 
 <!-- p. 126 -->
-<!-- entete-page: – 126 – -->
 
 ## 10
 
@@ -5082,7 +4960,6 @@ ER
 « Art. L. 5422-1-1. – Pour bénéficier de l’allocation d’assurance au titre du II de l’article L. 5422-1, le travailleur salarié demande, préalablement à sa démission, un conseil en évolution professionnelle auprès des institutions, organismes ou opérateurs prévus à l’article L. 6111-6, à l’exception de Pôle emploi et des organismes mentionnés à l’article L. 5314-1, dans les conditions prévues au même article. Le cas échéant, l’institution, l’organisme ou l’opérateur en charge
 
 <!-- p. 127 -->
-<!-- entete-page: – 127 – -->
 
 #### du conseil en évolution professionnelle informe le travailleur salarié des droits qu’il pourrait faire valoir pour mettre en œuvre son projet dans le cadre de son contrat de travail.
 
@@ -5117,7 +4994,6 @@ ER
 « Les accords relatifs à l’assurance chômage mentionnés à l’article L. 5422-20 définissent les conditions dans lesquelles l’allocataire peut bénéficier de la reprise du versement du reliquat de ses droits à l’allocation d’assurance. »
 
 <!-- p. 128 -->
-<!-- entete-page: – 128 – -->
 
 #### Sous-section 2
 
@@ -5166,7 +5042,6 @@ ER
 #### « Art. L. 5424-27. – Les mesures d’application de la présente section, notamment les conditions de ressources, de durée antérieure d’activité et de revenus antérieurs d’activité auxquelles est subordonné le droit à l’allocation des travailleurs indépendants sont fixées par décret en Conseil d’État. Toutefois :
 
 <!-- p. 129 -->
-<!-- entete-page: – 129 – -->
 
 ## 11
 
@@ -5215,7 +5090,6 @@ ER
 #### « Le taux de contribution de chaque employeur peut être minoré ou majoré en fonction :
 
 <!-- p. 130 -->
-<!-- entete-page: – 130 – -->
 
 ## 3
 
@@ -5272,7 +5146,6 @@ ER
 #### « Les contributions mentionnées aux 1° à 3° sont assises sur les rémunérations brutes dans la limite d’un plafond. »
 
 <!-- p. 131 -->
-<!-- entete-page: – 131 – -->
 
 ## 8
 
@@ -5331,7 +5204,6 @@ a) Au premier alinéa, le mot : « involontairement » est supprimé et les mots
 #### c) Il est ajouté un alinéa ainsi rédigé :
 
 <!-- p. 132 -->
-<!-- entete-page: – 132 – -->
 
 ## 22
 
@@ -5378,7 +5250,6 @@ b) Au cinquième alinéa, les mots : « l’institution mentionnée à l’artic
 #### IV. – Au 5° de l’article L. 213-1 du code de la sécurité sociale, les mots : « aux articles L. 5422-9, L. 5422-11 et L. 3253-18 » sont remplacés par les mots : « aux 1° à 3° de l’article L. 5422-9 ainsi qu’aux articles L. 5422-11 et L. 3253-18 ».
 
 <!-- p. 133 -->
-<!-- entete-page: – 133 – -->
 
 #### Article 31
 
@@ -5415,7 +5286,6 @@ Pour les années 2019 et 2020, la contribution globale versée au budget de Pôl
 « Art. L. 5422-20-2. – Pôle emploi et l’organisme chargé de la gestion de l’assurance chômage mentionné à l’article L. 5427-1 fournissent aux services de l’État toutes les informations nécessaires au suivi des négociations. »
 
 <!-- p. 134 -->
-<!-- entete-page: – 134 – -->
 
 ## 7
 
@@ -5450,7 +5320,6 @@ Pour les années 2019 et 2020, la contribution globale versée au budget de Pôl
 « Si ce rapport fait état d’un écart significatif entre la trajectoire financière du régime d’assurance chômage et la trajectoire financière prévue par l’accord mentionné à l’article L. 5422-20, ou si la trajectoire financière décidée par le législateur dans le cadre de la loi de programmation des finances publiques évolue significativement, le Premier ministre peut demander aux organisations représentatives d’employeurs et de salariés de prendre les mesures nécessaires pour corriger cet écart en modifiant l’accord mentionné à l’article L. 5422-20, dans un délai qu’il détermine. À cette fin, le Premier ministre transmet un document de cadrage aux organisations précitées dans les conditions fixées à l’article L. 5422-20-1.
 
 <!-- p. 135 -->
-<!-- entete-page: – 135 – -->
 
 ## 15
 
@@ -5491,7 +5360,6 @@ Pour les années 2019 et 2020, la contribution globale versée au budget de Pôl
 I. – Par dérogation à l’article L. 5422-20 du code du travail, les mesures d’application du II de l’article L. 5422-1, de l’article L. 5422-1-1, du dernier alinéa de l’article L. 5424-27, de l’article L. 5425-1 en tant qu’il s’applique à l’allocation des travailleurs indépendants et de l’article L. 5426-1-2 du même code sont déterminées par décret en Conseil d’État du 1er janvier 2019 au 30 septembre 2020. À compter de cette date, les mesures d’application ainsi fixées par décret en Conseil d’État cessent de produire leurs effets et sont déterminées par les accords mentionnés à l’article L. 5422-20.
 
 <!-- p. 136 -->
-<!-- entete-page: – 136 – -->
 
 ## 2
 
@@ -5524,7 +5392,6 @@ Compte tenu de ce rapport et par dérogation à l’article L. 5422-20, les mesu
 À titre expérimental, dans les régions désignées par arrêté du ministre chargé de l’emploi, le maintien de l’inscription sur la liste des demandeurs d’emploi mentionnée à l’article L. 5411-1 du code du travail est subordonné, en complément des conditions fixées par l’article L. 5411-2 du code du travail et par le 2° de l’article L. 5411-10 du même code, au renseignement par les demandeurs d’emploi de l’état d’avancement de leur
 
 <!-- p. 137 -->
-<!-- entete-page: – 137 – -->
 
 #### recherche d’emploi à l’occasion du renouvellement périodique de leur inscription.
 
@@ -5579,7 +5446,6 @@ Compte tenu de ce rapport et par dérogation à l’article L. 5422-20, les mesu
 #### « 3° Un emploi qui ne soit pas compatible avec ses qualifications et ses compétences professionnelles. »
 
 <!-- p. 138 -->
-<!-- entete-page: – 138 – -->
 
 #### Section 3
 
@@ -5644,7 +5510,6 @@ Compte tenu de ce rapport et par dérogation à l’article L. 5422-20, les mesu
 #### III. – À l’article L. 5421-3 du même code, les mots : « ou de », sont supprimés et après le mot : « reprendre », sont ajoutés les mots : « ou développer ».
 
 <!-- p. 139 -->
-<!-- entete-page: – 139 – -->
 
 ## 15
 
@@ -5697,7 +5562,6 @@ Compte tenu de ce rapport et par dérogation à l’article L. 5422-20, les mesu
 I. – À l’article L. 5524-2 du code du travail, les mots : « au premier alinéa de l’article 6 de l’ordonnance n° 2002-149 du 7 février 2002 relative à l’extension et à la généralisation des prestations familiales et à la protection sociale dans la collectivité départementale de Mayotte » sont remplacés par les mots : « au premier alinéa de l’article 6 de
 
 <!-- p. 140 -->
-<!-- entete-page: – 140 – -->
 
 #### l’ordonnance n° 2002-411 du 27 mars 2002 relative à la protection sanitaire et sociale à Mayotte ».
 
@@ -5752,7 +5616,6 @@ I. – À l’article L. 5524-2 du code du travail, les mots : « au premier ali
 #### b) Au deuxième alinéa, les mots : « l’institution » sont remplacés par les mots : « Pôle emploi » ;
 
 <!-- p. 141 -->
-<!-- entete-page: – 141 – -->
 
 ## 7
 
@@ -5799,7 +5662,6 @@ I. – À l’article L. 5524-2 du code du travail, les mots : « au premier ali
 #### Les dispositions du présent titre entrent en vigueur le 1er janvier 2019, à l’exception du c du 5° de l’article 30 et du II de l’article 33.
 
 <!-- p. 142 -->
-<!-- entete-page: – 142 – -->
 
 #### TITRE III
 
@@ -5862,7 +5724,6 @@ ER
 « Les informations contenues dans cette déclaration sont confidentielles. Elles ne peuvent être communiquées à un autre employeur
 
 <!-- p. 143 -->
-<!-- entete-page: – 143 – -->
 
 #### auprès duquel un bénéficiaire de l’obligation d’emploi qu’elle concerne sollicite un emploi. » ;
 
@@ -5915,7 +5776,6 @@ ER
 8° Au premier alinéa de l’article L. 5212-11, les mots : «, en vue de permettre à l’employeur de s’acquitter partiellement de l’obligation d’emploi » et les mots : « au sein de l’entreprise, l’abondement du compte personnel de formation au bénéfice des personnes mentionnées à l’article L. 5212-13 ou l’accès des personnes handicapées à la vie professionnelle » sont supprimés ;
 
 <!-- p. 144 -->
-<!-- entete-page: – 144 – -->
 
 ## 24
 
@@ -5972,7 +5832,6 @@ ER
 « Peuvent être déduites du montant de la contribution annuelle des dépenses supportées directement par l’employeur public et destinées à favoriser l’accueil, l’insertion ou le maintien dans l’emploi des travailleurs handicapés qui ne lui incombent pas en application d’une disposition législative ou réglementaire.
 
 <!-- p. 145 -->
-<!-- entete-page: – 145 – -->
 
 ## 10
 
@@ -6017,7 +5876,6 @@ ER
 « Elles concluent des contrats de travail avec des travailleurs reconnus handicapés par la commission des droits et de l’autonomie des personnes handicapées mentionnée à l’article L. 241-5 du code de l’action sociale et des familles, qui se trouvent sans emploi ou qui courent le risque de perdre leur emploi en raison des conséquences de leur handicap. Elles permettent à leurs salariés d’exercer une activité professionnelle dans un environnement adapté à leurs possibilités, afin qu’ils obtiennent ou conservent un emploi.
 
 <!-- p. 146 -->
-<!-- entete-page: – 146 – -->
 
 ## 8
 
@@ -6068,7 +5926,6 @@ ER
 #### VI. – Les dispositions du présent article entrent en vigueur le 1er janvier 2019. Toutefois, les contrats d’objectifs triennaux conclus avant cette date continuent de produire leurs effets jusqu’à leurs termes.
 
 <!-- p. 147 -->
-<!-- entete-page: – 147 – -->
 
 #### Section 3
 
@@ -6121,7 +5978,6 @@ ER
 #### « 4° Entreprises dont le chiffre d’affaires excède un seuil défini par le décret en Conseil d’État mentionné au V.
 
 <!-- p. 148 -->
-<!-- entete-page: – 148 – -->
 
 ## 12
 
@@ -6158,7 +6014,6 @@ ER
 #### « Les personnes ainsi empêchées peuvent également, en vue de leur consultation strictement personnelle de l’œuvre, réaliser, par elles-mêmes ou par l’intermédiaire d’une personne physique agissant en leur nom, des actes de reproduction et de représentation. » ;
 
 <!-- p. 149 -->
-<!-- entete-page: – 149 – -->
 
 ## 4
 
@@ -6193,7 +6048,6 @@ b) Au 1°, les mots : « et aux services qu’ils rendent » sont remplacés par
 « On entend par entité autorisée, au sens du présent article, toute personne morale ou tout établissement autorisé ou reconnu par un État pour offrir, à titre non lucratif, aux personnes physiques atteintes d’une déficience qui les empêche de lire, des services en matière d’enseignement, de formation pédagogique, de lecture adaptée ou d’accès à l’information. Cette dénomination désigne également un organisme public ou une organisation à but non lucratif dont l’une des activités principales, obligations institutionnelles ou missions d’intérêt public est de fournir les mêmes services à ces personnes.
 
 <!-- p. 150 -->
-<!-- entete-page: – 150 – -->
 
 ## 12
 
@@ -6242,7 +6096,6 @@ L’article 9 de la loi n° 91-1 du 3 janvier 1991 tendant au développement de 
 #### Le chapitre II du titre Ier du livre III de la cinquième partie du code du travail est ainsi modifié :
 
 <!-- p. 151 -->
-<!-- entete-page: – 151 – -->
 
 ## 2
 
@@ -6291,7 +6144,6 @@ L’article 9 de la loi n° 91-1 du 3 janvier 1991 tendant au développement de 
 « Art. L. 1262-7. – Sans préjudice des dispositions de l’article L. 1262-3 et de la section 2 du présent chapitre, les employeurs détachant un ou plusieurs salariés dans les conditions prévues aux 1° et 2° de l’article L. 1262-1 pour des prestations et opérations de courte durée ou dans le cadre d’évènements ponctuels, et dont les salariés détachés exercent l’une
 
 <!-- p. 152 -->
-<!-- entete-page: – 152 – -->
 
 #### des activités dont la liste est fixée par arrêté du ministre chargé du travail sont dispensés des obligations prévues aux I et II de l’article L. 1262-2-1.
 
@@ -6340,7 +6192,6 @@ I. – Au I de l’article L. 1262-2-1 du code du travail, les mots : « dans le
 #### 3° Le délai d’un an est remplacé par le délai de deux ans.
 
 <!-- p. 153 -->
-<!-- entete-page: – 153 – -->
 
 ## 5
 
@@ -6381,7 +6232,6 @@ II. – À l’article L. 1263-3 du même code, après les mots : « l’article
 #### « En l’absence de régularisation avant le début de la prestation, l’autorité administrative peut ordonner au regard de la gravité du manquement, par décision motivée, la suspension de la prestation de services pour une durée de deux mois renouvelable. La prestation ne peut débuter en l’absence de régularisation du manquement.
 
 <!-- p. 154 -->
-<!-- entete-page: – 154 – -->
 
 ## 7
 
@@ -6420,7 +6270,6 @@ III. – Au deuxième alinéa de l’article L. 1264-4 du même code, il est ajo
 #### L’article L. 8272-2 du code du travail est ainsi modifié :
 
 <!-- p. 155 -->
-<!-- entete-page: – 155 – -->
 
 ## 2
 
@@ -6471,7 +6320,6 @@ III. – Au deuxième alinéa de l’article L. 1264-4 du même code, il est ajo
 #### « III. – Pour fixer le montant de l’amende, l’autorité administrative prend en compte les circonstances et la gravité du manquement, le comportement de son auteur ainsi que les ressources et les charges de ce dernier.
 
 <!-- p. 156 -->
-<!-- entete-page: – 156 – -->
 
 ## 6
 
@@ -6512,7 +6360,6 @@ III. – Au deuxième alinéa de l’article L. 1264-4 du même code, il est ajo
 « Le prononcé de la peine complémentaire d’affichage ou de diffusion de la décision est obligatoire à l’encontre de toute personne coupable d’un délit commis en bande organisé mentionné à l’article L. 8224-2. L’affichage ou la diffusion est alors opéré pour une durée maximale d’un an, par les services du ministre chargé du travail sur un site internet dédié, dans des conditions prévues par décret en Conseil d’État pris après avis de la Commission nationale de l’informatique et des libertés. Toutefois, la juridiction peut, par une décision spécialement motivée, décider de ne pas
 
 <!-- p. 157 -->
-<!-- entete-page: – 157 – -->
 
 #### prononcer la peine mentionnée au présent alinéa, en considération des circonstances de l’infraction et de la personnalité de son auteur ; »
 
@@ -6547,7 +6394,6 @@ III. – Au deuxième alinéa de l’article L. 1264-4 du même code, il est ajo
 « Art. L. 8113-5-2. – Pour la recherche et la constatation des infractions constitutives de travail illégal mentionnées à l’article L. 8211-1, les agents de contrôle définis par voie règlementaire disposent d’un droit de communication leur permettant d’obtenir, sans que s’y oppose le secret
 
 <!-- p. 158 -->
-<!-- entete-page: – 158 – -->
 
 #### professionnel, communication de tout document, renseignement ou élément d’information utile à cette mission.
 
@@ -6578,7 +6424,6 @@ III. – Au deuxième alinéa de l’article L. 1264-4 du même code, il est ajo
 #### I. – Après le chapitre Ier du titre II du livre II de la troisième partie du code du travail, il est inséré un chapitre Ier bis ainsi rédigé :
 
 <!-- p. 159 -->
-<!-- entete-page: – 159 – -->
 
 #### « CHAPITRE I
 
@@ -6619,7 +6464,6 @@ I. – À la fin du deuxième alinéa de l’article L. 1153-5 du code du travai
 #### II. – Les dispositions du I entrent en vigueur à une date fixée par décret et au plus tard le 1er janvier 2019.
 
 <!-- p. 160 -->
-<!-- entete-page: – 160 – -->
 
 #### CHAPITRE V
 
@@ -6658,7 +6502,6 @@ III. – Les dispositions du présent article sont applicables à l’ensemble d
 #### I. – Après le premier alinéa de l’article 72 de la loi n° 84-53 du 26 janvier 1984 portant dispositions statutaires relatives à la fonction publique territoriale, sont insérés trois alinéas ainsi rédigés :
 
 <!-- p. 161 -->
-<!-- entete-page: – 161 – -->
 
 ## 2
 
@@ -6695,7 +6538,6 @@ III. – Les dispositions du présent article sont applicables à l’ensemble d
 « Dans les conditions fixées par les statuts particuliers de chaque corps, les activités professionnelles exercées durant la période de disponibilité peuvent être prises en compte pour une promotion à un grade dont l’accès est subordonné à l’occupation préalable de certains emplois ou
 
 <!-- p. 162 -->
-<!-- entete-page: – 162 – -->
 
 #### à l’exercice préalable de certaines fonctions correspondant à un niveau particulièrement élevé de responsabilité. »
 

@@ -29,7 +29,6 @@ errata: []
 Version du 03 décembre 2021
 
 <!-- p. 3 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2020 3 -->
 
 ### Avant-propos
 
@@ -44,7 +43,6 @@ La structure du présent rapport est modifiée par rapport à celui de 2020 afin
 Les données financières 2020 sont, sauf indications contraires, issues du système d’information budgétaire et comptable des ARS, sans retraitement.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 -->
 
 ### Sommaire
 
@@ -95,7 +93,6 @@ Les données financières 2020 sont, sauf indications contraires, issues du syst
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2020 5 -->
 
 <!-- sommaire -->
   - 3. Les nouveaux dispositifs financés par le FIR en 2020 — p. 45
@@ -133,14 +130,12 @@ Les données financières 2020 sont, sauf indications contraires, issues du syst
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2020 7 -->
 
 #### PARTIE 1
 
 # SYNTHÈSE GÉNÉRALE ET BILAN DE CAMPAGNE DU FIR EN 2020
 
 <!-- p. 8 -->
-<!-- entete-page: 8 -->
 
 # Quelques éléments de référence relatifs au FIR
 
@@ -159,7 +154,6 @@ Le FIR, ou plutôt, chacun des 18 budgets FIR pilotés en région, permet aujour
 - concilier la mise en œuvre des priorités nationales avec une capacité d’adaptation en fonction des contextes territoriaux, et la capacité à accompagner financièrement des initiatives et innovations régionales.
 
 <!-- p. 9 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2020 9 -->
 
 ##### Les missions du FIR
 
@@ -198,7 +192,6 @@ En vertu de l’article L. 1435-9 du CSP, les ressources du fonds sont constitu�
 La répartition des ressources FIR dans le cadre des arrêtés interministériels découle principalement des estimations des besoins de financement des ARS pour la mise en œuvre des missions du FIR et des priorités nationales détaillées dans la circulaire annuelle FIR, ainsi que de la prise en compte des éventuels moindres besoins de financement (par exemple à l’issue d’expérimentations). Elle découle également, pour les ARS concernées, de l’impact du mécanisme de péréquation inter-ARS.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 10 -->
 
 # Bilan général de la campagne 2020
 
@@ -221,7 +214,6 @@ La circulaire rappelle également la logique de résultats qui prévaut dans l�
 Les nouveaux dispositifs déployés par les ARS sur le territoire en 2020, notamment ceux financés par le FIR, sont détaillés dans des instructions ad hoc tout au long de l’année. Ils feront l’objet de développement dans la seconde partie du rapport.
 
 <!-- p. 11 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2020 FONDS D’INTERVENTION RÉGIONAL / Rapport d’activité 2020 11 11 -->
 
 ##### Les ressources du FIR en 2020
 
@@ -257,7 +249,6 @@ engagements pris au titre des « surcoûts Covid », ainsi que leur capacit�
 L’arrêté du 18 décembre 2020 porte le montant délégué à 4 121,4 M€, soit +3,1 M€ de ressources Assurance maladie (reliquat de la délégation Ondam-FIR 2020) et +2,88 M€ issus de la CNSA pour amorcer le programme « ESMS numérique »
 
 <!-- p. 12 -->
-<!-- entete-page: 12 -->
 
 <!-- tableau id=p012-t102 pages=12 -->
 - **Titre** : Tableau de répartition annexé à l’arrêté du 18 décembre 2020
@@ -286,7 +277,6 @@ L’arrêté du 18 décembre 2020 porte le montant délégué à 4 121,4 M�
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2020 13 -->
 
 <!-- tableau id=p013-t102 pages=13 -->
 | Dont crédits mentionnés au b) de l’article L. 1435-9 du code de la santé publique › Total | Dont crédits mentionnés au b) de l’article L. 1435-9 du code de la santé publique › Dont crédits « emploi accompagné » | Dont crédits mentionnés au b) de l’article L. 1435-9 du code de la santé publique › Dont crédits MAIA | Dont crédits mentionnés au IV et au V de l’article 54 de la LFSS pour 2018 : | Dont aide exceptionnelle au secteur « transport sanitaires » |
@@ -313,7 +303,6 @@ L’arrêté du 18 décembre 2020 porte le montant délégué à 4 121,4 M�
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 -->
 
 <!-- tableau id=p014-t125 pages=14 -->
 - **Titre** : Évolution des délégations de crédits aux ARS (campagne 2019 et campagne 2020)
@@ -342,7 +331,6 @@ L’arrêté du 18 décembre 2020 porte le montant délégué à 4 121,4 M�
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2020 15 -->
 
 Le montant total des crédits délégués hors surcoûts Covid a augmenté de 3,5 % entre 2019 et 2020. Cette augmentation s’explique par des délégations supplémentaires au titre de mesures nouvelles, et par la volonté de renforcer des dispositifs existants, sans remise en cause du principe de fongibilité asymétrique dans l’emploi des crédits.
 
@@ -359,7 +347,6 @@ Les écarts entre les augmentations qu’ont connus les différentes ARS dans le
 - D’une part, certaines ARS qui avaient reçu des financements au titre de E-parcours en 2019 n’en ont pas reçu en 2020. À titre d’illustration, les ARS Bourgogne-Franche-Comté et Centre-Val de Loire avaient reçu en 2019 respectivement 2,2 M€ et 2,3 M€ de crédits E-parcours qui n’ont pas été renouvelés en 2020. — D’autres ARS ont reçu des financements non pérennes au titre de E-parcours en 2020, pour un montant total de 10,2 M€. Par exemple, 3,3 M€ ont été délégués à l’ARS Bretagne, 1,9 M€ à l’ARS Pays de la Loire, 0,9 M€ aux ARS Grand Est et Occitanie et 0,8 M€ à l’ARS Guyane. Ceci conduit à une augmentation de leur FIR supérieure à la moyenne, mais qui n’est pas pérenne. Cette délégation représente donc à elle seule un quart de l’augmentation des crédits délégués à l’ARS Guyane.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 -->
 
 ##### La ventilation des dépenses par mission
 
@@ -383,14 +370,12 @@ En 2020, le montant des dépenses réalisées via le FIR s’élevait à 4 064
 ## 207 M€ sur la mission 1.8 « Covid-19 » consacrée à la gestion de la crise sanitaire
 
 <!-- p. 19 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2020 19 -->
 
 #### PARTIE 2
 
 # BILAN QUANTITATIF ET QUALITATIF DES MISSIONS DU FIR
 
 <!-- p. 20 -->
-<!-- entete-page: 20 20 -->
 
 # L’utilisation FIR dans le financement de la gestion de la crise Covid par les ARS
 
@@ -407,7 +392,6 @@ Le FIR a permis à chaque ARS de disposer de leviers pour financer les dispositi
 ## « Le FIR a été un outil essentiel de la réponse à la crise sanitaire de la Covid-19 en 2020. »
 
 <!-- p. 21 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2020 FONDS D’INTERVENTION RÉGIONAL / Rapport d’activité 2020 21 21 -->
 
 ##### Exemples de dépenses liées à la gestion de crise
 
@@ -440,7 +424,6 @@ L’opération de mobilisation « Tester Alerter Protéger » a été organi
 À noter que l’ARS a délégué auprès de l’URPS Infirmiers la coordination d’infirmières des structures d’hébergement spécifique (hôtel d’isolement des cas positifs) jusqu’à la date de fin de l’état d’urgence sanitaire et d’équipes mobiles de prélèvement (dépistages aires d’autoroute, aéroports, journées de dépistage…). Le FIR a été mobilisé à hauteur de 600 k€ pour cette action.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 22 -->
 
 ÎLE-DE-FRANCE
 
@@ -473,7 +456,6 @@ NORMANDIE
 Dans le cadre de la gestion par l’ARS des personnes positives ou cas contact soumises à un isolement au cours de l’année 2020, l’ARS a fait le choix de s’appuyer sur un outil logiciel dédié et un prestataire chargé de joindre les personnes concernées. À partir des fichiers mis à disposition par la Caisse nationale d’assurance maladie, les télé-conseillers contactaient les personnes isolées sur la base d’un questionnaire standardisé permettant de rappeler les consignes en matière d’isolement, de s’assurer de leur respect tout au long de la période nécessaire et d’évaluer les besoins éventuels d’accompagnement sur le plan logistique ou social. Le protocole, qui a évolué au cours du temps, prévoyait un suivi à au moins à 2 reprises pendant la période d’isolement, ce suivi pouvant être numérique (questionnaire rempli en ligne) ou téléphonique. 243 000 personnes positives ou cas contact ont été suivies dans ce cadre avec 92 000 appels téléphoniques passés par l’opérateur de juillet à décembre 2020.
 
 <!-- p. 23 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2020 FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2020 23 23 -->
 
 DISPOSITIFS SPÉCIFIQUES AUX TERRITOIRES ULTRA-MARINS
 
@@ -507,7 +489,6 @@ GRAND-EST
 L’ARS Grand-Est a été une des premières régions à devoir transférer des patients afin de limiter la pression hospitalière. Ainsi, des transferts ont été opérés en urgence en France métropolitaine (156 transferts) et à l’étranger (estimation de 169 transferts transfrontaliers) avant la publication des règles inhérentes au financement de ces transports, pour un montant de 1,8 M€. La majorité de ces transferts a été opérée par voie aérienne (environ 200).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 -->
 
 MAYOTTE
 
@@ -548,7 +529,6 @@ Des mesures à destination des publics fragiles ont également été déployées
 et des associations de médiation dans les bidonvilles, ainsi que la distribution de masques.
 
 <!-- p. 25 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2020 25 -->
 
 PROVENCE-ALPES-CÔTE D’AZUR
 
@@ -579,7 +559,6 @@ PAYS DE LA LOIRE
 L’Agence régionale de santé a ouvert le 2 juin 2020 une plateforme d’emplois saisonniers dédiés aux étudiants. Conçue en partenariat avec les Universités, les instituts de formation, les employeurs et les étudiants, cette plateforme permet de réunir sur un même espace l’offre et la demande en mettant en relation les étudiants et les structures de santé. La plateforme en ligne baptisée « Josette » (JObs Santé l’ETE) a été lancée à l’échelle des Pays de la Loire. Elle a permis de mettre en relation les établissements et les étudiants en santé pour la période estivale. Cette plateforme ouverte aux étudiants en santé leur permet d’effectuer des remplacements saisonniers d’agent des services hospitaliers (AHS), d’aide-soignant ou d’infirmier selon leur avancée dans le cursus de formation. Elle est également accessible aux étudiants de toutes filières, qui peuvent postuler sur des postes de ménage, de logistique, de service, bref de soutien aux équipes fortement mobilisées durant la crise. Tout étudiant peut déposer son CV sur les annonces correspondant à ses critères.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 -->
 
 ##### Données financières
 
@@ -595,7 +574,6 @@ Le niveau d’engagement de crédits FIR selon les ARS est naturellement hétér
 - D’autre part, le rapport de chaque ARS sur l’usage de FIR en 2020 transmis au CNP, comportant un détail extra-comptable des dépenses liées à la gestion de la crise sanitaire, notamment celles liées à la permanence des soins.
 
 <!-- p. 27 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2020 27 -->
 
 <!-- tableau id=p027-t068 pages=27 -->
 | ARS | Mission 1.8 (AE) – M€ | Mission 1.8 (CP) | Remontées des ARS sur le total des dépenses crise (AE)* |
@@ -623,7 +601,6 @@ Le niveau d’engagement de crédits FIR selon les ARS est naturellement hétér
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 -->
 
 <!-- tableau id=p028-t084 pages=28 -->
 - **Titre** : Données par destination (en M€)
@@ -657,7 +634,6 @@ Ces données sont issues du dialogue de gestion réalisé avec les ARS.
 # MISSION 1 Promotion de la santé et prévention des maladies, des traumatismes, du handicap et de la perte d’autonomie
 
 <!-- p. 31 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2020 31 -->
 
 # Le périmètre de la mission 1
 
@@ -687,7 +663,6 @@ Dans ce cadre, « le fonds participe notamment au financement :
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 -->
 
 LISTE NON EXHAUSTIVE D’ACTIONS POUVANT ÊTRE FINANCÉES DANS LE CADRE DE LA MISSION 1 DU FIR :
 
@@ -776,7 +751,6 @@ Actions de prévention des traumatismes, des handicaps et de la perte d’autono
 - prévention des handicaps et de la perte d’autonomie.
 
 <!-- p. 33 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2020 33 -->
 
 # Les principaux poste de dépenses
 
@@ -800,7 +774,6 @@ L’éducation thérapeutique du patient vise à aider les patients à acquérir
 Montants 2020 (en CP) : 82,7 M€ contre 82,4 M€ en 2019 (imputation 1.2.2).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 -->
 
 ##### Les consultations mémoire
 
@@ -829,7 +802,6 @@ Dépistage cancers 40,3 M€
 Fonds de lutte contre les addictions 32 M€
 
 <!-- p. 35 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2020 35 -->
 
 # Les nouveaux dispositifs financés par le FIR en 2020
 
@@ -852,7 +824,6 @@ Afin de permettre aux personnes détenues de bénéficier des mêmes avancées e
 Cette mesure s’inscrit dans le cadre de la feuille de route 2019-2021 « santé des personnes placées sous-main de justice ». Un bilan de la mise en place de ces projets sera effectué en 2022.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 -->
 
 ##### Accompagnement à la vie intime et sexuelle des personnes en situation de handicap
 
@@ -876,7 +847,6 @@ Des CUMP (cellules d’urgence médico-psychologiques) ont été mises en place 
 Tempête Alex - Breil-Sur-Roya, France - Octobre 2020
 
 <!-- p. 37 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2020 37 -->
 
 ##### Usages territoriaux du FIR
 
@@ -891,7 +861,6 @@ Du fait de la situation de mobilisation des ARS face à la crise sanitaire, il n
 Organisation et promotion de parcours de santé coordonnés et amélioration de la qualité et de la sécurité de l’offre sanitaire et médico-sociale
 
 <!-- p. 39 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2020 39 -->
 
 # Le périmètre de la mission 2
 
@@ -928,7 +897,6 @@ Développement des parcours de santé coordonnés et des modes d’exercice dont
 - organisations innovantes.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 -->
 
 RÉSEAUX DE SANTÉ MENTIONNÉS À L’ARTICLE L. 6321-1
 
@@ -1000,7 +968,6 @@ Actions favorisant un exercice pluridisciplinaire et regroupé des professionnel
 Actions des centres périnataux de proximité mentionnés à l’article R. 6123-50, en vue d’améliorer la qualité et la sécurité des soins
 
 <!-- p. 41 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2020 41 -->
 
 <!-- tableau id=p041-t084 pages=41 -->
 - **Titre** : Tableau des dépenses FIR 2018-2020 pour la mission 2 (en CP, en M€) :
@@ -1019,7 +986,6 @@ Actions des centres périnataux de proximité mentionnés à l’article R. 6123
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 -->
 
 # Principaux postes de dépense
 
@@ -1040,7 +1006,6 @@ Chaque DAC est composé d’une équipe pluri-professionnelle (médecins, infirm
 Des DAC ont été successivement créés depuis plusieurs années pour répondre à un fort besoin : réseaux de santé, centre locaux d’information et de coordination, MAIA, coordination territoriale d’appui, etc. Cependant, leur diversité et leur fragmentation limitent la lisibilité et l’efficacité de leur action. C’est pourquoi les dispositifs MAIA, les réseaux de santé, les PTA (plateformes territoriales d’appui), les CTA (coordination territoriale d’appui), voire les CLIC (centres locaux d’information et de coordination) ont vocation à s’unifier d’ici à 2022, conformément à l’article 23 de la loi organisation et transformation du système de santé. Les DAC ainsi créés devront s’articuler avec toutes les démarches spécifiques du territoire, contribuant à la coordination des acteurs impliqués dans les parcours. Cette unification des DAC s’inscrit dans « Ma Santé 2022 ».
 
 <!-- p. 43 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2020 43 -->
 
 <!-- tableau id=p043-t131 pages=43 -->
 - **Unité** : En 2020, les crédits employés pour des dispositifs d’appui à la coordination de parcours de santé complexes et aux dispositifs connexes représentent 236,9 M€ répartis comme suit :
@@ -1074,7 +1039,6 @@ La télémédecine est une pratique médicale à distance mobilisant des technol
 Le déploiement de la télésanté qui rassemble la pratique médicale et paramédicale à distance, est une des priorités de la stratégie de transformation du système de santé portée par « Ma Santé 2022 ». Son développement a été fortement accéléré dans le contexte de crise sanitaire en 2020 mais aussi grâce au déploiement en cours du télésoin pour les auxiliaires médicaux et les pharmaciens.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 -->
 
 ##### Les maisons des adolescents
 
@@ -1099,7 +1063,6 @@ Les ARS ont consacré 23,5 M€ (mission 2.6) au financement des centres péri
 Le dispositif d’emploi accompagné a été créé par la loi du 8 août 2016 relative au travail, à la modernisation du dialogue social et à la sécurisation des parcours professionnels et est financé par le FIR depuis 2019. Il permet l’accompagnement vers et dans l’emploi ordinaire des travailleurs reconnus handicapés au moyen d’un dispositif qui combine un accompagnement médico-social et un accompagnement à visée d’insertion professionnelle des travailleurs handicapés. Le déploiement du dispositif d’emploi accompagné sur l’ensemble du territoire se poursuit, avec 13,8 M€ de crédits employés en 2020 contre 9,5 M€ en 2019 (imputation 2.4.16).
 
 <!-- p. 45 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2020 45 -->
 
 # Les nouveaux dispositifs financés par le FIR en 2020
 
@@ -1125,7 +1088,6 @@ Ce taux d’abattement de 30 % est appliqué sur les interventions concernées
 En 2020, 53,6 M€ ont été employés par les ARS pour financer cette aide transitoire.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 -->
 
 ##### Mise en place de services de soins infirmiers à domicile (SSIAD) renforcés
 
@@ -1141,7 +1103,6 @@ et le retour à domicile.
 Le dispositif a été expérimenté dans dix ARS en 2020.
 
 <!-- p. 47 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2020 47 -->
 
 # Marge de manœuvre des ARS au bénéfice de la mission 2
 
@@ -1150,12 +1111,10 @@ La mise en œuvre des dispositifs décrits plus haut n’épuise naturellement p
 Du fait de la situation de mobilisation des ARS face à la crise sanitaire, il n’a pas été possible d’organiser une remontée d’information qui aurait permis d’illustrer ces actions régionales. Des travaux seront initiés avec les ARS pour viser l’enrichissement de l’information du Parlement en ce sens, à l’occasion du prochain FIR.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 -->
 
 # MISSION 3 Permanence des soins et amélioration de la répartition des professionnels et des structures de santé sur le territoire
 
 <!-- p. 49 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2020 49 -->
 
 # Le périmètre de la mission 3
 
@@ -1184,7 +1143,6 @@ Dans ce cadre, « le fonds participe notamment au financement :
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 -->
 
 Liste non exhaustive d’actions pouvant être financées dans le cadre de la mission 3 du FIR :
 
@@ -1227,7 +1185,6 @@ Permanence des soins en établissement de santé mentionnée au 1° de l’artic
 - permanence des soins en établissements publics.
 
 <!-- p. 51 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2020 51 -->
 
 # Principaux postes de dépense
 
@@ -1248,7 +1205,6 @@ La PDSA est une mission de service public assurée par des médecins généralis
 L’autre aspect de la PDSA est la mise en place de structures ad hoc, en particulier les maisons médicales de garde, financées par le FIR à hauteur de 14,3 M€ en 2020, un chiffre stable par rapport à 2019.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 -->
 
 # Les nouveaux dispositifs financés sur le FIR en 2020
 
@@ -1261,7 +1217,6 @@ Ce dispositif créé suite au Ségur de la santé doit permettre de soulager les
 INSTRUCTION n° DGOS/R3/2020/195 du 23 octobre 2020 relative au dispositif d’accompagnement d’ouvertures temporaires de lits de médecine dans les établissements de santé.
 
 <!-- p. 53 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2020 53 -->
 
 # Marge de manœuvre des ARS au bénéfice de la mission 3
 
@@ -1270,12 +1225,10 @@ La mise en œuvre des dispositifs décrits plus haut n’épuise naturellement p
 Du fait de la situation de mobilisation des ARS face à la crise sanitaire, il n’a pas été possible d’organiser une remontée d’information qui aurait permis d’illustrer ces actions régionales. Des travaux seront initiés avec les ARS pour viser l’enrichissement de l’information du Parlement en ce sens, à l’occasion du prochain FIR.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 -->
 
 # MISSION 4 Efficience des structures sanitaires et médico-sociales et amélioration des conditions de travail de leurs personnels
 
 <!-- p. 55 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2020 55 -->
 
 # Le périmètre de la mission 4
 
@@ -1286,7 +1239,6 @@ Dans ce cadre, « le fonds participe notamment au financement : 1° Des frai
 5° D’actions visant à l’efficience dans les structures sanitaires, spécialement en matière de gestion prévisionnelle des métiers, des emplois et des compétences ; 6° D’aides individuelles, de prestations et de compléments de rémunération destinés à favoriser l’efficience des structures sanitaires engagées dans des opérations de modernisation et d’adaptation, spécialement la mobilité et l’adaptation de leurs personnels. Ces mesures ont pour objet de financer les dépenses liées aux actions de reconversion, aux indemnités de départ volontaire, aux aides à la mobilité, au remboursement du différentiel de rémunération et à la prise en charge des coûts de fonctionnement de cellules d’accompagnement social. Les actions mentionnées du 1° au 6° peuvent également faire l’objet d’un financement en faveur des structures médico-sociales. Les opérations citées au 2° en faveur de ces structures peuvent comprendre des dépenses d’investissement dans la limite d’un montant fixé par arrêté des ministres chargés de la santé, de la sécurité sociale, du budget, des personnes âgées et des personnes handicapées. Dans les établissements privés, les aides en faveur des personnels prévues au présent article ne peuvent se substituer aux financements ayant le même objet prévus par les dispositions du titre deuxième du livre 1r de la cinquième partie du code du travail ou par des accords ou conventions collectifs » (article R. 1435-16 du CSP).
 
 <!-- p. 56 -->
-<!-- entete-page: 56 -->
 
 <!-- tableau id=p056-t084 pages=56 -->
 - **Titre** : Tableau des dépenses FIR 2018-2020 pour la mission 4 (en CP, en M€)
@@ -1310,7 +1262,6 @@ Dans ce cadre, « le fonds participe notamment au financement : 1° Des frai
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2020 57 -->
 
 Liste non exhaustive des actions de la mission 4 du FIR : Frais de conseil, de pilotage et d’accompagnement de la mise en œuvre des actions visant à améliorer la performance des structures sanitaires :
 
@@ -1373,7 +1324,6 @@ Aides individuelles, de prestations et de compléments de rémunération destin�
 Efficience des structures médico-sociales et améliorations des conditions de travail de leurs personnels. Au sein de la mission 4, plus de 900 M€ sont consacrés aux opérations de modernisation, d’adaptation et de restructuration des établissements ou de leurs groupements.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 -->
 
 # Exemples de mobilisation du FIR
 
@@ -1410,7 +1360,6 @@ Afin d’accompagner les établissements de santé dans leurs projets d’invest
 ## 13 M€ ont permis de soutenir 13 établissements
 
 <!-- p. 59 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2020 59 -->
 
 BRETAGNE
 
@@ -1435,7 +1384,6 @@ NORMANDIE
 L’ARS a financé le déploiement d’équipes médicales de territoire (196 k€ FIR en 2020). Elle a lancé un appel à projets destiné à accompagner le déploiement d’équipes médicales de territoire, prioritairement dans les spécialités médicales pour lesquelles les difficultés de recrutement et l’inégale répartition des ressources entre établissements sont les plus marquées : médecine d’urgence, gynécologie-obstétrique, anesthésie réanimation, mais également toute autre spécialité identifiée comme prioritaire par le projet médical partagé du GHT des établissements concernés. 8 projets ont ainsi été accompagnés.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 -->
 
 GRAND-EST
 
@@ -1480,7 +1428,6 @@ financière d’un emprunt bancaire contracté par la structure pour la construc
 54 % du budget de la mission 4 soit 15,2 M€ ont été attribués, dans le cadre d’aide à la contractualisation (ex. crédits AC), — Au CHU de Martinique (13,3 M€), pour soutenir la politique
 
 <!-- p. 61 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2020 61 -->
 
 ##### Mutualisation des moyens des structures sanitaires (44,8 M€)
 
@@ -1529,7 +1476,6 @@ territoriaux en vue de financer des actions d’intérêt local notamment pour f
 L’ARS a mis en place en 2020 une déconcentration d’une partie de crédits FIR (3.7 M€ soit 1.5 % du FIR) au profit des directeurs
 
 <!-- p. 62 -->
-<!-- entete-page: 62 -->
 
 # Les nouveaux dispositifs financés sur le FIR en 2020
 
@@ -1540,12 +1486,10 @@ ARRÊTÉ du 12 février 2019 relatif à l’expérimentation pour l’incitation
 En 2020, le FIR a assuré le financement de la promotion des biosimilaires pour l’activité 2019 à hauteur 2,4 M€,au titre de l’article L. 162-22-7-4 du code de la sécurité sociale. Ce dispositif vise à inciter les services hospitaliers prescripteurs à un plus grand recours aux médicaments biosimilaires via la mise en place d’un intéressement aux établissements de santé. L’année 2020 est la dernière année de financement de ce dispositif par le FIR qui a été assuré en 2021 par une mission d’intérêt général (MIG) pour l’activité 2020.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 -->
 
 # MISSION 5 Développement de la démocratie sanitaire
 
 <!-- p. 65 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2020 65 -->
 
 # Le périmètre de la mission 5
 
@@ -1587,7 +1531,6 @@ En revanche, la mission 5 ne finance plus :
 Par ailleurs, les crédits de la mission 5 n’ont pas vocation à être utilisés pour financer le fonctionnement des conférences régionales de la santé et de l’autonomie (CRSA) qui est couvert par des crédits du budget de fonctionnement des ARS (article D. 1432-53 du CSP).
 
 <!-- p. 67 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2020 67 -->
 
 # ANNEXES
 
@@ -1606,7 +1549,6 @@ ANNEXE N° 6 Dépenses déclarées par les ARS dans la gestion de la crise san
 ANNEXE N° 7 Circuit des liquidations et des paiements du FIR en 2019
 
 <!-- p. 68 -->
-<!-- entete-page: 68 -->
 
 ### Annexe n° 1
 
@@ -1629,7 +1571,6 @@ FIR : fonds d’intervention régional G
 GEM : groupe d’entraide mutuelle GHT : groupement hospitalier de territoire
 
 <!-- p. 69 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2020 69 -->
 
 # H
 
@@ -1654,7 +1595,6 @@ SAAD : service d’aide et d’accompagnement à domicile SAMU : service d�
 URPS : union régionale des professionnels de santé UNAASS : union nationale des associations agréées d’usagers du système de santé URAASS : union régionale des associations agréées d’usagers du système de santé
 
 <!-- p. 70 -->
-<!-- entete-page: 70 -->
 
 ### Annexe n° 2
 
@@ -1694,7 +1634,6 @@ Le secrétariat général des ministères chargés des affaires sociales (SGMCAS
 AU NIVEAU RÉGIONAL Depuis le 1er janvier 2016, les ARS assurent la gestion budgétaire et comptable du FIR au travers d’un budget annexe qui permet de gérer les crédits de façon pluriannuelle pour plus de cohérence, d’efficience et de lisibilité. Dans ce cadre, elles assurent l’intégralité du circuit des dépenses au titre du FIR, à l’exception de dépenses que les caisses primaires d’assurance maladie
 
 <!-- p. 71 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2020 71 -->
 
 (CPAM) payent directement auprès des professionnels de santé libéraux, et qui leur sont ensuite remboursées par le FIR. La gestion du FIR s’inscrit dans le cadre du décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique (dit « décret GBCP »). Par ailleurs, le budget annexe FIR ainsi que le compte financier de chaque ARS sont soumis à l’approbation de leur conseil de surveillance respectif. 4 représentants des collectivités territoriales, 3 représentants des usagers, 4 personnalités qualifiées. Les ARS pilotent l’utilisation du FIR en application des orientations nationales adaptées en fonction des spécificités territoriales et en cohérence avec les projets régionaux de santé (PRS). Les modalités de pilotage du fonds d’intervention régional diffèrent selon les ARS, particulièrement en matière d’organisation interne. À titre d’illustration, les référents FIR des ARS, interlocuteurs du secrétariat général dans le cadre du pilotage national du FIR, peuvent occuper leurs fonctions au sein de direction des financements, de direction de la stratégie, des directions des affaires financières/agences comptables… Parmi les activités de pilotage du FIR régional peuvent être notamment mis en exergue :
 
@@ -1723,7 +1662,6 @@ LES AMÉNAGEMENTS JURIDIQUES AU PRINCIPE DE FONGIBILITÉ
 - L’enveloppe protégée « médico-social » : au sein des crédits délégués, est identifiée une fraction de crédits destinés au financement de la prévention des handicaps et de la perte d’autonomie ainsi qu’au financement des prises en charge et accompagnements des personnes handicapées ou âgées dépendantes. Ces crédits ne peuvent être affectés au financement d’activités de soins.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 -->
 
 En revanche, les ARS peuvent s’écarter du montant délégué au titre de ces enveloppes afin de mobiliser des crédits supplémentaires pour financer des actions dans ces deux domaines, le but étant ainsi de favoriser les actions de prévention, de promotion de la santé et relevant du champ médico-social.
 
@@ -1750,7 +1688,6 @@ mécanisme de péréquation inter-ARS.
 Le mécanisme de péréquation inter-ARS a été défini en 2015 à la suite d’un travail associant les directions d’administration centrale et les ARS. Il vise à renforcer, sur une partie du périmètre du FIR (60 %), l’adéquation des moyens aux besoins de santé régionaux, en réduisant la prépondérance des clés de répartition entre régions découlant des modèles de financement antérieurs au profit d’une plus grande prise en compte de critères populationnels et de santé publique (mortalité brute, indice synthétique de précarité et taux d’affection de longue durée – ALD). Il génère une cible de réduction des dotations FIR de six ARS au profit de l’augmentation du FIR de six autres ARS, qui sera atteinte en 2025. Enfin, l’évolution annuelle de la dotation ne peut conduire à une baisse supérieure à 1 % au titre de la péréquation.
 
 <!-- p. 73 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2020 73 -->
 
 ### Annexe n° 3
 
@@ -1779,7 +1716,6 @@ La loi n° 2011-1906 du 21 décembre 2011 de financement de la sécurité soci
 Le décret n° 2012-271 du 27 février 2012 relatif au fonds d’intervention régional des agences régionales de santé vient préciser la liste des actions, structures et expérimentations pouvant être financées par le FIR dans le domaine de la continuité, de la performance et de la qualité des soins ainsi que dans le domaine de la prévention. L’arrêté du 27 février 2012 fixant la nature des charges relatives à la permanence des soins en établissement de santé financées par le fonds d’intervention régional en application de l’article R. 6112-28 du code de la santé publique et l’arrêté du 27 février 2012 fixant la liste et les conditions de versement des aides individuelles, des prestations et des compléments de rémunération financés par le fonds d’intervention régional fixent la liste et les conditions de versement des aides individuelles, des prestations et des compléments de rémunération et la nature des charges relatives à la permanence des soins en établissement de santé financées par le fonds d’intervention régional.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 -->
 
 - Article L. 1435-8 du CSP : définition des cinq axes stratégiques du FIR et obligation d’évaluation des dispositifs financés par le FIR
 
@@ -1813,7 +1749,6 @@ Créé par loi n° 2017-1836 du 30 décembre 2017 – art. 69 Par dérogation 
 Modifié par loi n° 2017-1836 du 30 décembre 2017 – art. 69 Les orientations nationales du fonds sont déterminées par le Conseil national de pilotage des agences régionales de santé.
 
 <!-- p. 75 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2020 75 -->
 
 La répartition régionale des crédits est fixée chaque année par arrêté des ministres chargés de la santé, du budget, de la sécurité sociale, des personnes âgées et des personnes handicapées, après avis du conseil national de pilotage des agences régionales de santé. Les crédits du fonds, délégués aux agences régionales de santé, sont gérés dans le cadre du budget annexe mentionné à l’article L. 1432-5. Le paiement des dépenses des budgets annexes des agences régionales de santé peut être confié, par arrêté des ministres chargés de la santé, du budget et de la sécurité sociale, à un organisme chargé de la gestion d’un régime obligatoire de l’assurance maladie lorsque les sommes sont directement versées aux professionnels de santé. Les crédits des budgets annexes non consommés en fin d’exercice peuvent être reportés sur l’exercice suivant, dans la limite d’un plafond fixé par arrêté des ministres chargés de la sécurité sociale et de la santé. Les sommes notifiées par les agences régionales de santé au titre d’un exercice pour des actions, expérimentations et structures financées par les crédits du fonds sont prescrites au 31 décembre du troisième exercice suivant celui de leur notification. Les crédits non consommés qui ne sont pas reportés sur l’exercice suivant et les crédits correspondant aux sommes notifiées prescrites sont pris en compte pour le calcul du montant des crédits attribués l’année suivante au titre du fonds d’intervention régional fixé par l’arrêté mentionné au deuxième alinéa du présent article. En vue d’assurer un suivi de l’utilisation des dotations affectées au fonds d’intervention régional, le ministre chargé de la santé est informé de l’exécution des budgets annexes, dans des conditions fixées par décret. Un bilan de l’exécution des budgets et des comptes de l’année précédente, élaboré sur la base des données transmises par chaque agence régionale de santé, est adressé au Parlement avant le 15 octobre de chaque année. Ce bilan contient notamment une analyse du bien-fondé du périmètre des actions mentionnées à l’article L. 1435-8, de l’évolution du montant des dotations régionales annuelles affectées au fonds ainsi qu’une explicitation des critères de répartition régionale.
 
@@ -1846,7 +1781,6 @@ Le II précise les principaux dispositifs et actions relevant de la mission 2 du
 qualité et la sécurité des soins et des prises en charge de l’offre sanitaire ;
 
 <!-- p. 76 -->
-<!-- entete-page: 76 -->
 
 - 4° Des actions visant à améliorer la qualité et la sécurité des soins et des prises en charge de l’offre médico-sociale, particulièrement lorsque la complexité et l’urgence des situations le nécessitent ;
 - 5° Des actions favorisant un exercice pluridisciplinaire et regroupé des professionnels de santé ;
@@ -1877,7 +1811,6 @@ FIR : professionnels, collectivités publiques, organismes quel que soit leur 
 Modifié par décret n° 2015-1230 du 2 octobre 2015 – art. 1 Les sommes engagées par les agences régionales de santé au titre des missions mentionnées à l’article R. 1435-16 sont versées aux professionnels, aux collectivités publiques ou aux organismes, quel que soit leur statut, chargés de leur mise en œuvre. Les rémunérations forfaitaires engagées au titre du 1° du III de l’article R. 1435-16 peuvent être attribuées au centre de santé employant un médecin salarié qui participe à la permanence des soins. Le fonds d’intervention régional peut également rémunérer des prestataires extérieurs qui contribuent à ces missions, dans le cadre de contrats passés selon les règles de la commande publique. Les articles R. 1435‑30, R. 1435-31 et R. 1435-33 ne s’appliquent pas à ces rémunérations. Sous-section 2 : Organisation et fonctionnement
 
 <!-- p. 77 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2020 77 -->
 
 - Article R. 1435-24 du CSP relatif aux modalités de calcul de la dotation versée par les régimes obligatoires de base de l’assurance maladie
 
@@ -1896,7 +1829,6 @@ Modifié par décret n° 2015-1230 du 2 octobre 2015 – art. 2 Chaque agence 
 Modifié par décret n° 2015-1230 du 2 octobre 2015 – art. 2 Les ministres en charge de la santé et de la sécurité sociale, les agences régionales de santé et les organismes chargés de la gestion d’un régime obligatoire de l’assurance maladie chargés du paiement de certaines dépenses relevant des missions du fonds d’intervention régional pour le compte des agences régionales de santé en application de l’article L. 1435-10 échangent les informations comptables et financières nécessaires au suivi national et régional du fonds. Les ministres chargés de la santé et de la sécurité sociale élaborent les comptes du fonds d’intervention régional, qui se fondent sur une consolidation des comptes financiers des budgets annexes établis par les agences régionales de santé, et les transmettent au Conseil national de pilotage et aux directeurs généraux des agences régionales de santé avant le 30 avril de l’exercice suivant. Un arrêté des ministres chargés de la santé et de la sécurité sociale précise les modalités techniques d’application du présent article.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 -->
 
 - Article R. 1435-28 du CSP relatif à l’élaboration annuelle du budget du FIR par chaque DGARS et à sa transmission pour information au CNP
 
@@ -1933,7 +1865,6 @@ Modifié par décret n° 2015-1230 du 2 octobre 2015 – art. 2 Les organismes
 Créé par décret n° 2012-271 du 27 février 2012 – art. 1 En cas d’inexécution partielle ou totale des engagements prévus au contrat mentionné à l’article R. 1435-30, le directeur général de l’agence régionale de santé adresse au titulaire du contrat une mise en demeure motivée de prendre, dans un délai d’un mois, les mesures nécessaires au respect de ses engagements. Le titulaire du contrat peut présenter des observations écrites ou orales dans ce délai. Compte tenu de ces éléments de réponse, ce délai peut être renouvelé une fois pour la même durée. Si, au terme du délai accordé par l’agence régionale de santé, les mesures nécessaires au respect des engagements n’ont pas été prises sans justification valable, le directeur général de l’agence régionale de santé peut modifier ou résilier le contrat. Il peut décider le reversement de tout ou partie des financements déjà versés au titre des engagements non mis en œuvre.
 
 <!-- p. 79 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2020 79 -->
 
 - Article R. 1435-34 du CSP relatif à l’évaluation des actions financées par le FIR et au rapport annuel sur le FIR élaboré par les ARS
 
@@ -1974,7 +1905,6 @@ R1/5C/1A/2018/266 du 21 décembre 2018 relative aux opérations de fongibilité 
 - Arrêté du 16 décembre 2015 fixant les dépenses du budget annexe des agences régionales de santé payées directement aux professionnels de santé par les caisses primaires d’assurance maladie
 
 <!-- p. 80 -->
-<!-- entete-page: 80 -->
 
 - Textes sur l’accompagnement des ressources humaines dans le cadre du FIR
 
@@ -2019,7 +1949,6 @@ R1/5C/1A/2018/266 du 21 décembre 2018 relative aux opérations de fongibilité 
 - Circulaire n° SG/2020/65 du 21 avril 2020 relative aux modalités de mise en œuvre du fonds d’intervention régional en 2020
 
 <!-- p. 82 -->
-<!-- entete-page: 82 -->
 
 ### Annexe n° 4
 
@@ -2051,7 +1980,6 @@ R1/5C/1A/2018/266 du 21 décembre 2018 relative aux opérations de fongibilité 
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2020 83 -->
 
 <!-- tableau id=p083-t233 pages=83 -->
 | Mission 3 › 2019 | Mission 3 › 2020 | Mission 4 › 2019 | Mission 4 › 2020 | Mission 5 › 2019 | Mission 5 › 2020 |
@@ -2079,7 +2007,6 @@ R1/5C/1A/2018/266 du 21 décembre 2018 relative aux opérations de fongibilité 
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 -->
 
 ### Annexe n° 5
 
@@ -2273,7 +2200,6 @@ R1/5C/1A/2018/266 du 21 décembre 2018 relative aux opérations de fongibilité 
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 -->
 
 <!-- p. 94 -->
 

@@ -75,7 +75,6 @@ La contradiction implique que toutes les constatations et appréciations ressort
 La collégialité intervient pour conclure les principales étapes des procédures de contrôle et de publication.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Les vérifications sont confiées à des équipes d’experts et de rapporteurs. Leurs rapports sont examinés et délibérés de façon collégiale par une chambre ou une autre formation. L’un des magistrats assure le rôle de contre-rapporteur et veille à la qualité des travaux. Il en va ainsi pour le projet d’acte de certification des comptes de l’État.
 
@@ -104,7 +103,6 @@ Ont été entendus :
 - en son rapport, M. Maistre, rapporteur général, rapporteur du projet devant la chambre du conseil, assisté de M. Belluteau, conseiller maître, de M. Zérah, rapporteur extérieur, rapporteurs devant la formation interchambres chargée de le préparer, et de M. Laboureix, conseiller maître, contre-rapporteur devant cette même formation ;
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 - en ses conclusions, sans avoir pris part au délibéré, M. Johanet, Procureur général, accompagné de M. Kruger, premier avocat général.
 
@@ -163,7 +161,6 @@ C’est dans ce contexte que le 5o de l’article 58 de la LOLF a confié à la 
 La certification est une opinion écrite et motivée que la Cour formule sous sa propre responsabilité. Elle consiste à collecter les éléments nécessaires à l’obtention d’une assurance raisonnable sur la conformité des comptes de l’État, dans tous leurs aspects significatifs, aux règles et principes comptables qui lui sont applicables.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Pour exprimer cette opinion, la Cour se fonde sur son jugement professionnel et se conforme aux modalités de présentation généralement applicables en matière d’audit d’états financiers. Celles-ci prévoient qu’une certification assortie d’une ou plusieurs réserves, voire une impossibilité ou un refus de certifier, est formulée si des difficultés significatives – désaccords avec le producteur des comptes ou limitations dans l’étendue des vérifications – sont identifiées et non résolues à l’issue de l’audit.
 
@@ -196,7 +193,6 @@ Les états financiers de l’exercice clos sont préparés par le comptable cent
 Le compte général de l’État est accompagné d’un rapport de présentation, qui expose les faits marquants de l’exercice et analyse les comptes de manière synthétique, d’un rapport sur le contrôle interne comptable, qui s’attache à décrire les actions réalisées au cours de l’exercice pour renforcer la maîtrise des risques financiers, et d’une plaquette de communication financière, qui présente les comptes en quatre pages. Ces documents sont joints, avec le présent acte de certification, au projet de loi de règlement pour l’exercice écoulé. Ils contribuent à informer l’opinion et le Parlement sur le patrimoine et la situation financière de l’État.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Depuis 2006, des progrès significatifs ont été réalisés dans la tenue d’une comptabilité en droits constatés des opérations de l’État, de son patrimoine et de ses obligations, grâce à la mobilisation de l’administration et à la démarche d’accompagnement dans laquelle la Cour s’est inscrite.
 
@@ -259,7 +255,6 @@ C’est pourtant à cette condition que de nouveaux efforts pour fournir une inf
 \9. Les corrections de masse réalisées sur les écritures produites par le système d’échange entre les applications dites remettantes et Chorus (§ 48) : ces corrections, dont la fréquence a fortement diminué au fil des années, sont désormais suffisamment bien tracées et documentées pour qu’une analyse des soldes comptables soit possible avec une mobilisation de moyens acceptable.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 #### Au titre de la réserve no 2 sur les comptes de 2016 relative aux anomalies qui affectent les stocks militaires et les immobilisations corporelles
 
@@ -276,7 +271,6 @@ C’est pourtant à cette condition que de nouveaux efforts pour fournir une inf
 \14. La réserve émise par les commissaires aux comptes de l’Établissement de préparation et de réponse aux urgences sanitaires (ÉPRUS) sur ses comptes de l’exercice 2015, s’agissant du recensement des stocks (§ 133) : courant 2016, les missions et compétences de l’établissement ainsi que l’ensemble de ses biens, personnels, droits et obligations ont été transférés à l’Agence nationale de santé publique ; les comptes de celle-ci n’étant pas soumis à certification, cette partie de réserve se trouve, de fait, sans objet.
 
 <!-- p. 19 -->
-<!-- entete-page: LES MOTIVATIONS DETAILLEES DE LA POSITION 19 -->
 
 \15. Le contrôle interne insuffisamment formalisé des opérations effectuées dans le cadre du programme d’investissements d’avenir (§ 140) : les procédures qui organisent le suivi des opérations entre l’État et les établissements concernés font désormais l’objet d’un guide, qui décrit aussi les retraitements réalisés sur les informations fournies par ces derniers et par le Secrétariat général pour l’investissement.
 
@@ -319,7 +313,6 @@ C’est pourtant à cette condition que de nouveaux efforts pour fournir une inf
 [^2]: 2 Les vérifications menées sur les comptes de l’exercice 2017 ont abouti à plusieurs demandes de corrections. L’incidence globale de celles qui n’ont pas été prises en compte figure ci-dessous. D’autres demandes de modification ont, en revanche, été prises en compte (cf. § III.B.).
 
 <!-- p. 21 -->
-<!-- entete-page: LES MOTIVATIONS DETAILLEES DE LA POSITION 21 -->
 
 ### 1 - Les limites générales dans l’étendue des vérifications
 
@@ -338,7 +331,6 @@ C’est pourtant à cette condition que de nouveaux efforts pour fournir une inf
 \29. Si la mise en place de Chorus a permis d’automatiser une grande partie des écritures comptables, les saisies manuelles demeurent fréquentes et sont, par nature, source d’erreurs. Pour prévenir leur survenance, des contrôles automatiques devraient normalement être mis en place au sein du progiciel de manière à alerter l’utilisateur et, dans certains cas, à bloquer la saisie d’écritures erronées.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 \30. À défaut, le risque d’erreurs est d’autant plus élevé que, d’une part, il n’est pas possible d’identifier toutes les écritures d’origine manuelle postérieurement à leur saisie et, d’autre part, le nombre d’utilisateurs ayant accès à Chorus est important. Or, les contrôles d’habilitations réalisés par les ministères souffrent de l’absence d’une supervision centralisée qui permettrait de s’assurer de leur efficacité.
 
@@ -355,7 +347,6 @@ C’est pourtant à cette condition que de nouveaux efforts pour fournir une inf
 \36. Ces modalités d’échange n’ont, souvent, pas évolué par la suite, ce qui oblige aujourd’hui encore le producteur des comptes à administrer simultanément deux référentiels comptables – celui utilisé par les applications remettantes et celui dans Chorus – et à gérer des traitements de recodification des écritures de l’un à l’autre, d’autant plus difficiles à suivre qu’ils sont, chacun, régulièrement mis à jour. Par ailleurs, le suivi technique quotidien par les comptables locaux de l’intégration dans Chorus des écritures produites par les applications remettantes n’est pas suffisant pour s’assurer de leur bien-fondé.
 
 <!-- p. 23 -->
-<!-- entete-page: LES MOTIVATIONS DETAILLEES DE LA POSITION 23 -->
 
 \37. Chorus a pourtant vocation à fonctionner avec un format préférentiel d’échange de données, appelé « compte-rendu d’événement » (CRE), qui dispenserait les applications remettantes, si elles y avaient recours, de produire des écritures comptables pour ne plus lui transmettre que les informations de gestion nécessaires aux enregistrements comptables. Son utilisation, qui n’est effective fin 2017 que pour six des vingt-sept applications concernées, permettrait d’abandonner le plus ancien des deux référentiels comptables, faciliterait la compréhension et le contrôle des comptes, et donnerait la possibilité de simplifier et d’automatiser davantage leur tenue.
 
@@ -368,7 +359,6 @@ C’est pourtant à cette condition que de nouveaux efforts pour fournir une inf
 \41. Les flux de trésorerie ainsi reconstitués ne peuvent dès lors pas faire l’objet de rapprochements de concordance avec les données de comptabilité générale ou avec les flux constatés sur les comptes d’opérations du Trésor à la Banque de France. Il n’est pas davantage possible de s’assurer que tous les retraitements nécessaires sont mis en œuvre et que, pris séparément, les flux qui restent non ventilés ne sont pas significatifs.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 \42. Ces difficultés et les interrogations que ce tableau suscite au regard des spécificités de l’État ont justifié que l’administration saisisse, en septembre 2016, le conseil de normalisation des comptes publics afin qu’il examine l’intérêt de continuer à présenter cet état financier. Aucun avis n’a, cependant, été rendu depuis.
 
@@ -391,7 +381,6 @@ C’est pourtant à cette condition que de nouveaux efforts pour fournir une inf
 - elles sont encore trop centrées sur un champ strictement comptable, alors qu’elles devraient appréhender l’ensemble des processus de gestion porteurs d’enjeux significatifs pour les comptes de l’État. Les cartes relatives à certains processus, tels les « Interventions » et les « Impositions de toute nature recouvrées sans rôle ou titre », ont été enrichies en 2017, mais l’appréhension de la partie « métier » des processus reste insuffisante ; seuls certains ministères, notamment ceux des affaires sociales, de la culture et de la justice, se sont engagés dans cette voie ;
 
 <!-- p. 25 -->
-<!-- entete-page: LES MOTIVATIONS DETAILLEES DE LA POSITION 25 -->
 
 - faute de retracer encore la totalité des étapes d’un même processus de dépenses ou de recettes, les cartes, qui se caractérisent en outre par un défaut d’harmonisation, devraient à tout le moins, être, d’une part, centrées sur les processus les plus importants et, d’autre part, davantage coordonnées avec celle des procédures financières.
 
@@ -408,7 +397,6 @@ C’est pourtant à cette condition que de nouveaux efforts pour fournir une inf
 \51. Enfin, un renforcement de la coordination interministérielle de la démarche de maîtrise des risques, dans une logique de réseau plus affirmée suscitant l’échange de bonnes pratiques et l’accompagnement des ministères, contribuerait à une meilleure appréhension, par le contrôle interne, des risques significatifs au regard de la fiabilité des comptes.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 \52. L’appréciation des ministères sur leur degré de maîtrise des risques devrait être davantage confortée par les missions d’audit interne.
 
@@ -421,7 +409,6 @@ C’est pourtant à cette condition que de nouveaux efforts pour fournir une inf
 \56. De plus, les audits qui visent à mesurer l’efficacité du contrôle interne restent peu nombreux, dans tous les ministères. Il est nécessaire que ce nombre augmente pour couvrir, progressivement, les processus de gestion qui ont une incidence significative sur les comptes de l’État et que les rapports d’audit correspondants soient, de manière systématique, communiqués à la Cour pour contribuer à la formation de son opinion.
 
 <!-- p. 27 -->
-<!-- entete-page: LES MOTIVATIONS DETAILLEES DE LA POSITION 27 -->
 
 ### 2 - Les anomalies relatives aux stocks militaires et aux immobilisations corporelles
 
@@ -440,7 +427,6 @@ C’est pourtant à cette condition que de nouveaux efforts pour fournir une inf
 \62. L’inventaire physique des stocks et des matériels par les services du ministère des armées chargés de leur gestion a pour objet de s’assurer que les quantités déclarées dans les systèmes d’information logistique sont conformes à la réalité, de manière à pouvoir assurer en permanence leur maintien en condition opérationnelle.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 \63. Prévu par l’arrêté du 21 février 2012 et l’instruction qui l’accompagne, cet inventaire doit intervenir selon un plan annuel dans le cas des matériels et triennal dans celui des stocks. Tous les services gestionnaires concernés ne sont pourtant pas encore en mesure de satisfaire cette obligation.
 
@@ -461,7 +447,6 @@ C’est pourtant à cette condition que de nouveaux efforts pour fournir une inf
 \71. Enfin, dans le cas du service de soutien de la flotte (SSF), les incertitudes relevées sur les travaux déjà réalisés, alors très avancés, l’ont conduit à reprendre entièrement ce chantier, qu’il estime néanmoins être en mesure d’achever en 2018. Fin 2017, la valeur brute des stocks que ce dernier considère avoir fiabilisée s’élève à 1,1 Md€, soit un tiers environ de la valeur totale.
 
 <!-- p. 29 -->
-<!-- entete-page: LES MOTIVATIONS DETAILLEES DE LA POSITION 29 -->
 
 \72. Fin 2017, l’évaluation des stocks et des matériels militaires ne tient toujours pas compte de manière complète et homogène d’un service à l’autre de leur état physique ou des circonstances qui limitent leur utilisation.
 
@@ -476,7 +461,6 @@ C’est pourtant à cette condition que de nouveaux efforts pour fournir une inf
 \77. Enfin, la Cour dispose d’une assurance limitée sur le fait que le taux de dépréciation appliqué à des matériels ou des éléments de stock de nature et dans un état physique comparables est bien identique d’un système d’information logistique à l’autre.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 \79. L’insuffisante fiabilité des fichiers d’inventaire informatisés de stocks utilisés par les services du ministère des armées, principalement la SIMMAD, entraîne une incertitude sur leur évaluation et leur correcte comptabilisation au 31 décembre 2017.
 
@@ -495,7 +479,6 @@ C’est pourtant à cette condition que de nouveaux efforts pour fournir une inf
 \85. Les normes comptables de l’État prévoient que les immobilisations corporelles qu’il contrôle sont inscrites à l’actif de son bilan, y compris dans le cas où elles font l’objet d’un contrat concourant à la réalisation d’un service public, tel qu’une concession.
 
 <!-- p. 31 -->
-<!-- entete-page: LES MOTIVATIONS DETAILLEES DE LA POSITION 31 -->
 
 \86. Fin 2017 pourtant, les digues contrôlées par l’État ne figurent pas dans ses comptes, ce qui conduit à sous-évaluer l’actif du bilan de l’État d’un montant estimé à 1,0 Md€.
 
@@ -518,7 +501,6 @@ C’est pourtant à cette condition que de nouveaux efforts pour fournir une inf
 \95. Pour y parvenir, l’administration retient une règle, raisonnable compte tenu de l’importance du parc immobilier de l’État, selon laquelle les bâtiments et terrains concernés doivent être évalués sur place au moins une fois tous les cinq ans et, dans le cas des emprises immobilières civiles dont la valeur dépasse 15 M€, au moins une fois tous les deux ans. Entre deux évaluations sur place, une actualisation est réalisée, qui consiste à projeter la dernière valeur vénale connue pour tenir compte de l’évolution de l’état du bâtiment et des prix du marché immobilier.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 \96. En pratique, cependant, l’obtention de valeurs vénales fiables et probantes se heurte à plusieurs difficultés :
 
@@ -537,7 +519,6 @@ C’est pourtant à cette condition que de nouveaux efforts pour fournir une inf
 - des sites visés par la loi de janvier 2013 relative à la mobilisation du foncier public en faveur du logement et destinés à être cédés avec une décote importante ;
 
 <!-- p. 33 -->
-<!-- entete-page: LES MOTIVATIONS DETAILLEES DE LA POSITION 33 -->
 
 - des biens faisant l’objet de contrats de redynamisation de sites de défense signés les années précédentes, qui se traduisent le plus souvent par des moins-values certaines ;
 
@@ -558,7 +539,6 @@ C’est pourtant à cette condition que de nouveaux efforts pour fournir une inf
 \100. De surcroît, le choix fait par l’administration de retenir une comptabilisation globale des sites immobiliers dans Chorus, qui ne permet pas de connaître la valeur de chacun des biens qui les composent ou l’utilisation réelle qui en est faite, pourrait la conduire :
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 - à ne plus suivre en valeur vénale des bâtiments pourtant à usage d’habitation ou de bureau ;
 
@@ -595,7 +575,6 @@ LES MOTIVATIONS DETAILLEES DE LA POSITION 35
 \109. La Cour n’est pourtant pas en mesure de se prononcer avec une assurance raisonnable sur l’évaluation, fin 2017, d’une part significative du patrimoine financier de l’État.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 #### Les participations financières de l’État dans les entités qu’il contrôle
 
@@ -612,7 +591,6 @@ LES MOTIVATIONS DETAILLEES DE LA POSITION 35
 \115. Pour apprécier la fiabilité des comptes des participations contrôlées par l’État, la Cour s’appuie prioritairement sur les rapports de commissaire aux comptes, lorsqu’une certification est prévue. À défaut, elle exploite les rapports d’audit interne disponibles et les réponses aux questionnaires qu’elle adresse directement à un échantillon d’entités ou qui sont, dans d’autres cas, envoyés par la DGFiP.
 
 <!-- p. 37 -->
-<!-- entete-page: LES MOTIVATIONS DETAILLEES DE LA POSITION 37 -->
 
 \116. Au 17 mai 2018, cependant :
 
@@ -639,7 +617,6 @@ LES MOTIVATIONS DETAILLEES DE LA POSITION 35
 [^3]: 3 Parmi lesquelles les sociétés Areva (1,2 Md€), GIAT Industries (1,1 Md€) et TSA (1,1 Md€).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 - des insuffisances affectent le recensement et l’évaluation du parc immobilier de 31 entités évaluées à 5,2 Md€ ;
 
@@ -664,7 +641,6 @@ LES MOTIVATIONS DETAILLEES DE LA POSITION 35
 \123. Sur le fondement de la convention conclue à cet effet par les deux entités, et qu’il a cosignée, l’État est engagé à se substituer à elles en cas de défaut pour assurer le remboursement à leurs souscripteurs des titres obligataires émis par Bpifrance Financement. Cet engagement est systématiquement mentionné dans les prospectus d’émission visés par l’Autorité des marchés financiers.
 
 <!-- p. 39 -->
-<!-- entete-page: LES MOTIVATIONS DETAILLEES DE LA POSITION 39 -->
 
 \124. Les comptes de l’État ne font cependant toujours pas mention de cet engagement hors bilan explicite, ni de l’encours de la garantie sur laquelle il porte et qui s’établit, fin 2017, à 28,1 Md€.
 
@@ -685,7 +661,6 @@ LES MOTIVATIONS DETAILLEES DE LA POSITION 35
 \131. À de rares exceptions près, les établissements publics de santé n’ont pas encore mis en œuvre l’instruction prise conjointement par la DGFiP et la direction générale de l’offre de soins en février 2017 qui leur demandait d’examiner et, le cas échéant, de corriger le traitement, dans leurs comptes annuels, des dotations reçues de l’État avant le 1er janvier 2011. Fin 2017, la valeur nette de ces établissements reste donc surévaluée.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 \132. Les droits que l’État détient sur plusieurs entités dénuées de la personnalité juridique ne sont pas correctement retracés dans ses comptes.
 
@@ -722,7 +697,6 @@ LES MOTIVATIONS DETAILLEES DE LA POSITION 41
 \141. Après l’abandon, fin 2013, du projet de calculateur unique de la paie, l’État a poursuivi la modernisation des processus de rémunération de ses agents (1,9 million environ, soit une charge nette de 88,8 Md€ en 2017). Les transformations profondes que connaissent, à ce titre, les systèmes d’information de gestion des ressources humaines, sur lesquels l’effort porte en priorité, perturbent la mise en œuvre du contrôle interne de la paie.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 \142. Les vérifications réalisées en 2017 dans les cinq ministères suivants font ainsi apparaître une situation d’ensemble dans laquelle le contrôle interne n’atteint pas encore un degré de maturité propre à garantir la fiabilité des actes de gestion auxquels il s’applique :
 
@@ -741,7 +715,6 @@ LES MOTIVATIONS DETAILLEES DE LA POSITION 41
 \144. Pour assurer sa mission de régulateur économique et social, l’État met en œuvre des dispositifs juridiques dits « d’intervention » dans le cadre desquels il réalise des versements de toutes natures à différents bénéficiaires (ménages, entreprises, collectivités territoriales, etc.), selon des conditions et dans un objectif différents d’un dispositif à l’autre. 1 019 dispositifs d’intervention étaient ainsi recensés fin 2017, qui ont représenté une charge annuelle nette pour l’État de 170,2 Md€.
 
 <!-- p. 43 -->
-<!-- entete-page: LES MOTIVATIONS DETAILLEES DE LA POSITION 43 -->
 
 \145. Tout dispositif qui dépasse 50 M€ de charges annuelles fait normalement l’objet d’une fiche par laquelle l’administration formalise son analyse de la nature et du degré de l’engagement qui en résulte pour l’État à la clôture de l’exercice et, le cas échéant, de la manière dont cet engagement doit être retranscrit dans les comptes (dette non financière, provision, engagement hors bilan).
 
@@ -760,7 +733,6 @@ LES MOTIVATIONS DETAILLEES DE LA POSITION 41
 - une dette de 2,9 Md€ aurait dû être comptabilisée fin 2017 au titre de la « dotation de compensation de la réforme de la taxe professionnelle », le caractère annuel du versement et son montant étant fixés par la loi ;
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 - les subventions versées en 2017 par l’État à SNCF Réseau (2,6 Md€5)
 
@@ -781,7 +753,6 @@ et SNCF Mobilités (0,3 Md€6) ont été comptabilisées en charges de fonction
 [^5]: 5 Au titre de la régénération du réseau ferré national et des redevances d’accès pour l’utilisation de ses infrastructures. 6 Compensation relative à l’exploitation des services nationaux de transport conventionnés. 7 Cf. Cour des comptes, Certification des comptes du régime général de sécurité sociale – Exercice 2017. La Documentation Française, mai 2018, 134 p., disponible sur www.ccomptes.fr.
 
 <!-- p. 45 -->
-<!-- entete-page: LES MOTIVATIONS DETAILLEES DE LA POSITION 45 -->
 
 - les contrôles effectués par les caisses d’assurance maladie lors de l’attribution de l’aide médicale d’État (AME) ou au moment de rembourser ses bénéficiaires sont trop limités, alors même que les informations fournies par ces derniers n’ont, pour l’essentiel, qu’une valeur déclarative ; il en résulte une incertitude sur le montant des dépenses facturé à l’État, soit 0,8 Md€ pour 2017 ;
 
@@ -798,7 +769,6 @@ et SNCF Mobilités (0,3 Md€6) ont été comptabilisées en charges de fonction
 [^8]: 8 Idem.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 \155. Tel est le cas, par exemple, de l’application Médoc, utilisée pour recouvrer une large part de la TVA et de l’IS, qui produit des écritures de montants très significatifs au moyen de processus à la fois insuffisamment décrits et complexes à auditer. De même, l’application Alpage, qui enregistre le montant du redressement et des pénalités encourues à la suite d’un contrôle fiscal, n’est pas interfacée avec l’application Médoc, dans laquelle sont ressaisies manuellement ces mêmes informations.
 
@@ -813,7 +783,6 @@ et SNCF Mobilités (0,3 Md€6) ont été comptabilisées en charges de fonction
 \160. De plus, la nomenclature utilisée pour enregistrer les crédits, les réductions et les remboursements d’impôt accordés aux redevables est beaucoup moins détaillée que celle utilisée pour suivre les produits fiscaux bruts. Sans rechercher l’exacte correspondance des deux nomenclatures, une codification plus homogène permettrait de mesurer et d’expliquer plus aisément l’évolution des produits fiscaux nets et, le cas échéant, d’identifier des anomalies dans les comptes.
 
 <!-- p. 47 -->
-<!-- entete-page: LES MOTIVATIONS DETAILLEES DE LA POSITION 47 -->
 
 \161. Enfin, les modalités pratiques d’accès à distance aux pièces justificatives, dispersées jusqu’au niveau le plus déconcentré des services fiscaux, empêchent toujours l’administration centrale de justifier efficacement les comptes et la Cour de réaliser des vérifications probantes.
 
@@ -834,7 +803,6 @@ et SNCF Mobilités (0,3 Md€6) ont été comptabilisées en charges de fonction
 [^9]: 9 Décision no 89-268 DC du 29 décembre 1989.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 \169. Les droits et les obligations qui résultent des dispositions liées aux déclarations souscrites en cas de transfert du domicile fiscal hors de France (Exit Tax) ne sont pas correctement présentés. Les produits d’impôt sur le revenu sont, en effet, enregistrés de manière anticipée dans les comptes de l’État de 2017 (0,8 Md€) alors qu’ils répondent à la définition d’un engagement hors bilan reçu.
 
@@ -861,7 +829,6 @@ et SNCF Mobilités (0,3 Md€6) ont été comptabilisées en charges de fonction
 - ISA 402 « Facteurs à considérer pour l’audit d’une entité faisant appel à une société de services », en l’absence d’externalisation, auprès d’entités tierces, d’aspects significatifs de processus, d’activités ou de fonctions internes à l’État ;
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 - ISA 510 « Missions d’audit initiales – Soldes d’ouverture », cette norme ayant seulement concerné jusqu’à présent les vérifications spécifiques réalisées en 2006 lors du premier établissement des comptes de l’État et celles réalisées en 2012 lors du passage à Chorus ;
 
@@ -922,7 +889,6 @@ LE COMPTE RENDU DES VERIFICATIONS
 - les collaborateurs occasionnels du service public.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 \182. Comme chaque année, un suivi des réserves ou des parties de réserve levées au cours des exercices précédents a été réalisé, notamment celles qui concernaient :
 
@@ -969,7 +935,6 @@ LE COMPTE RENDU DES VERIFICATIONS
 - les comptes du Sénat et de l’Assemblée nationale ont été certifiés sans réserve par la Cour, qui réalise ces audits selon les modalités fixées par les conventions signées par le Premier président le 23 juillet 2013 avec le Président de chacune des assemblées ;
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 - les comptes de la présidence de la République ont fait l’objet d’un examen par la Cour lors du contrôle des services de la présidence. Dans ce cadre, aucune anomalie significative n’a été relevée ;
 
@@ -1079,7 +1044,6 @@ LE COMPTE RENDU DES VERIFICATIONS
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 <!-- tableau id=p058-t237 pages=58 -->
 - **Titre** : Le compte de résultat de 2017 (en M€)
@@ -1167,7 +1131,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 <!-- tableau id=p060-t194 pages=60 -->
 - **Titre** : Le tableau des flux de trésorerie de 2017 (en M€)
@@ -1312,7 +1275,6 @@ Plus-values en report et sursis d'imposition 11 500 9 600 1 900
 Garanties de l'État destinées à sécuriser les créances fiscales 7 044 7 306 -262
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 ## B - La position de la Cour sur les comptes des exercices 2006 à 2017
 

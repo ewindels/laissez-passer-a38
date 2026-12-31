@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2018
 
@@ -116,7 +115,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Enseignement scolaire
 
@@ -132,7 +130,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Enseignement scolaire Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2018 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -161,7 +158,6 @@ Pour conforter l’atteinte de l’objectif de réussite de tous les écoliers, 
 Les stages de réussite durant les vacances scolaires continuent de se développer. Le dispositif proposé aux élèves de CM2 qui souhaitent renforcer leurs acquis avant l'entrée en 6 e contribue à la lutte contre les effets des inégalités.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2018 BILAN DE LA PROGRAMMATION PLURIANNUELLE Enseignement scolaire Mission 9 -->
 
 ### SOUPLESSE ET ENRICHISSEMENT DES ENSEIGNEMENTS AU COLLÈGE
 
@@ -194,7 +190,6 @@ Le développement de l’École inclusive et l’amélioration de l’accueil de
 Le troisième et nouvel objectif de la mission, créé en projet annuel de performances (PAP) 2018, « Favoriser la poursuite d’études des jeunes à l'issue de la scolarité secondaire », rend compte de l'obligation dévolue au lycée d’apporter un soin particulier à l’orientation des élèves.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Enseignement scolaire Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2018 -->
 
 Les transformations du baccalauréat et du lycée concourent directement à cet objectif. Non seulement les élèves seront mieux informés et orientés, grâce au suivi dont ils auront bénéficié et à la mise en place des actions d’orientation du « Parcours Avenir », mais ils auront pu construire une véritable compétence à s'orienter et développer un esprit d’initiative au contact d’acteurs leur présentant différentes perspectives universitaires et professionnelles.
 
@@ -227,7 +222,6 @@ Par ailleurs, la plate-forme d'évaluation et de certification en ligne des comp
 Les établissements scolaires doivent être des lieux d’épanouissement, de construction de la citoyenneté et d’apprentissage du respect d'autrui. Tous les acteurs sont mobilisés pour transmettre les valeurs de la République en lien avec le premier objectif du programme « Vie de l’élève » : « Faire respecter l'école, améliorer le climat scolaire et favoriser l'apprentissage de la responsabilité et de la citoyenneté ». De l’école élémentaire à la classe de terminale, le parcours citoyen, mis en œuvre depuis la rentrée 2015, est poursuivi.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2018 BILAN DE LA PROGRAMMATION PLURIANNUELLE Enseignement scolaire Mission 11 -->
 
 L’appropriation par les élèves de ces principes et valeurs, énoncés dans les programmes d’enseignement moral et civique, doit trouver une expression concrète, notamment par la participation aux instances de la vie collégienne et lycéenne. Les volontaires du service civique qui accompagnent les élèves et les équipes éducatives dans les établissements ainsi que les membres de la réserve citoyenne de l’éducation nationale, qui peuvent apporter leur concours aux enseignants, contribuent à transmettre et faire vivre les valeurs de la République à l’école ou dans le cadre d’activités périscolaires.
 
@@ -264,7 +258,6 @@ L’appropriation par les élèves de ces principes et valeurs, énoncés dans l
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Enseignement scolaire Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2018 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -310,7 +303,6 @@ Source des données : MENJ – DEPP. Champ : enseignements public et privé, Fra
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2018 BILAN DE LA PROGRAMMATION PLURIANNUELLE Enseignement scolaire Mission 13 -->
 
 Précisions méthodologiques
 
@@ -327,7 +319,6 @@ Mode de calcul : Il s’agit de la proportion de bacheliers dans une génératio
 - taux d’accès au niveau du baccalauréat, c’est-à-dire la proportion d’une génération qui entre dans la dernière année d’une formation préparant au baccalauréat ou à un diplôme du même niveau (c’est ce dernier indicateur qui avait été mentionné dans la loi d’orientation n° 89-486 du 10 juillet 1989). Exemple d’interprétation pour le taux d’accès au baccalauréat de la session 2018 en France métropolitaine et DOM : l’indicateur vaut 79,9 % ; cela signifie que si les taux de candidature et de réussite par âge observés à la session 2018 restaient inchangés à l'avenir, alors 79,9 % de la génération des jeunes âgés de 15 ans en 2018 obtiendraient le baccalauréat. Ce taux d’accès a augmenté de 0,8 point entre 2017 et 2018. Cette augmentation du taux est répercutée sur chaque tranche d’âge de la génération considérée. Ce taux couvre l’ensemble des modes d’accès au baccalauréat (enseignement scolaire public, enseignement privé sous contrat ou non, enseignement agricole public ou privé, candidatures libres, etc.). Sa déclinaison rend compte de la diversité des voies de formation empruntées pour accéder au diplôme, ainsi que des évolutions des équilibres entre ces voies. Par ailleurs, à partir du PAP 2015, cet indicateur a intégré un sous-indicateur portant sur le taux d’accès au baccalauréat des enfants appartenant aux familles des professions et catégories sociales (PCS) défavorisées, également décliné, pour information, pour les 3 voies du baccalauréat. Ce sous-indicateur permet de mesurer, dans une optique de démocratisation de l’enseignement secondaire, la progression du niveau de formation des jeunes des milieux les moins favorisés. Ce nombre est obtenu en calculant, pour chaque âge et pour la catégorie socioprofessionnelle considérée, le rapport du nombre de lauréats à la population totale de cet âge et de cette catégorie socioprofessionnelle, puis en faisant la somme de ces taux par âge. On distingue les bacheliers par âge mais, afin de tenir compte des différences de parcours scolaires, les classes ou regroupements d’âge sont différents selon le type de baccalauréat (général, technologique ou professionnel). On somme ensuite, pour chaque PCS, le taux d’accès au baccalauréat. Les origines sociales sont définies à partir de la nomenclature des PCS de l’INSEE ; la catégorie « défavorisée » comprend principalement les ouvriers, les retraités ouvriers, les employés, les chômeurs n’ayant jamais travaillé, les personnes sans activité professionnelle et les personnes de PCS inconnue. En outre, en l'absence de bases de données démographiques par PCS, les répartitions par PCS sont estimées sur les élèves entrés en 6 ème à la rentrée précédant la session de baccalauréat (par exemple, rentrée 2017 pour le baccalauréat de la session 2018).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Enseignement scolaire Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2018 -->
 
 ### Indicateur MEC.2.3 : Proportion de jeunes âgés de 18 à 24 ans ne possédant ni CAP, ni BEP, ni diplôme plus
 
@@ -365,7 +356,6 @@ Toutefois, il est à noter que le taux de réussite au DNB en 2017 était supér
 L’évolution du taux d'accès au baccalauréat, indicateur de loin le plus synthétique de l’ensemble de l’enseignement dans le second degré, est attendue à la hausse. Cela suppose que les efforts aux différents niveaux du système scolaire s’exercent, en particulier, dans deux directions complémentaires : le traitement de la difficulté scolaire et la lutte contre le « décrochage » dans le but de réduire au maximum les sorties en cours de formation et d’augmenter ainsi la proportion d’une classe d’âge se présentant au baccalauréat.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2018 BILAN DE LA PROGRAMMATION PLURIANNUELLE Enseignement scolaire Mission 15 -->
 
 En effet, l’augmentation du niveau global des qualifications est mesurée au travers de l'obtention du baccalauréat, qui est le premier grade universitaire en France. Aussi, en 2018, sachant que les valeurs 2016 et 2017 ne sont pas définitives, on constate à ce stade que la proportion des bacheliers dans une génération a atteint 79,9 % en 2018 soit une progression globale de 0,8 point par rapport à 2017.
 
@@ -401,7 +391,6 @@ Le premier objectif étant dépassé, il n’en reste pas moins que la proportio
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Enseignement scolaire Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2018 -->
 
 Précisions méthodologiques
 
@@ -432,7 +421,6 @@ Biais possibles : Cet indicateur est à différencier de celui du taux de poursu
 - Proportion d’enfants de familles appartenant aux PCS défavorisées parmi les élèves de CPGE Source des données : MENJ – DEPP, SIES. Champ : public, France métropolitaine + DOM, étudiants en première et seconde année de CPGE. Mode de calcul : il s’agit de la proportion d’étudiants en classes préparatoires et issus de familles appartenant aux professions et catégories socioprofessionnelles (PCS) défavorisées parmi l'ensemble des étudiants en classes préparatoires. Cette proportion est obtenue en calculant le rapport du nombre d'étudiants de cette catégorie socioprofessionnelle en classes préparatoires sur le nombre d’étudiants en classes préparatoires de ce même champ.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2018 BILAN DE LA PROGRAMMATION PLURIANNUELLE Enseignement scolaire Mission 17 -->
 
 - Taux de poursuite des bacheliers technologiques vers un DUT Source des données : MENJ – DEPP, SIES. Champ :public + privé, France Métropolitaine + DOM. Mode de calcul : ce taux est calculé comme suit : (bacheliers technologiques de la session N inscrits en IUT l'année N / N+1) x 100 / (bacheliers technologiques session N). L’exploitation des différentes sources comporte des risques de double-comptes.
 
@@ -449,7 +437,6 @@ Comme c'est le cas pour le taux d'accès au baccalauréat de ces mêmes élèves
 À cet égard, on note une augmentation de 0,2 point de la proportion d'élèves de familles appartenant aux PCS défavorisées parmi les élèves de CPGE (public) par rapport à la valeur 2017. Cette proportion reste toutefois inférieure de 0,4 point à la valeur de réalisation 2016.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Enseignement scolaire Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2018 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -506,12 +493,10 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2018 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Enseignement scolaire Mission 19 -->
 
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Enseignement scolaire Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2018 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -639,10 +624,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Enseignement scolaire Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2018 -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2018 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Enseignement scolaire Mission 23 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -734,10 +717,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Enseignement scolaire Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2018 -->
 
 <!-- p. 25 -->
-<!-- entete-page: PROGRAMME 140 -->
 
 # Enseignement scolaire public du premier degré
 
@@ -753,7 +734,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /sommaire -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Enseignement scolaire public du premier degré Programme n° 140 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -774,7 +754,6 @@ Ainsi, l’atteinte de l’objectif de 100 % de réussite à l’école primaire
 Assurer l’acquisition des fondamentaux par tous les élèves requiert également la mise en œuvre d’un accompagnement et d’un suivi adaptés à leurs besoins. Ainsi, depuis la rentrée 2018, des évaluations repères sont passées par tous les élèves de CP et de CE1 en français et en mathématiques, dans toutes les écoles de France, dans le cadre d’un protocole national. En tant qu’évaluations diagnostiques, elles ont pour ambition de permettre aux enseignants de mieux et plus rapidement identifier les élèves qui arriveraient en CP sans maîtriser les prérequis nécessaires à une entrée réussie dans la lecture et la numération ou, en CE1, sans maîtrise suffisante de la lecture, de l’écriture ou des éléments fondamentaux de mathématiques : les enseignants peuvent ainsi choisir les outils pédagogiques les plus adaptés aux besoins de chaque élève. À mi-parcours du CP, ces évaluations exhaustives sont complétées par un bilan intermédiaire qui offre aux professeurs la possibilité d’apprécier précisément les progrès des apprentissages et, par là-même, de mettre en œuvre les réponses les plus pertinentes pour remédier aux éventuelles difficultés repérées et amener chacun de leurs élèves à progresser.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2018 Enseignement scolaire public du premier degré RAPPORT ANNUEL DE PERFORMANCES Programme n° 140 27 -->
 
 Les activités pédagogiques complémentaires (APC) font partie des mesures d’accompagnement qui doivent contribuer à la maîtrise des savoirs fondamentaux. Ainsi, à compter de la rentrée scolaire 2018, l’heure hebdomadaire d’APC est plus spécifiquement consacrée à des activités de lecture et de compréhension de l’écrit, la maîtrise de ces compétences étant la condition préalable à l’acquisition de toutes les autres. Par ailleurs, le dispositif « stages de réussite », proposé pendant les vacances scolaires aux élèves de CM1 et CM2 éprouvant des difficultés d’apprentissage en français et/ou en mathématiques, relancé à l’été 2017, a été amplifié en 2018 : plus de 75 500 élèves en ont bénéficié au printemps et 76 200 en été. Ce sont des enseignants volontaires du premier degré qui les animent et en définissent le contenu en fonction des besoins de chaque élève.
 
@@ -787,7 +766,6 @@ La scolarisation des élèves en situation de handicap et à besoins éducatifs 
 L’indicateur 1.4 « scolarisation des élèves du 1er degré en situation de handicap » évalue la prise en charge et l’accompagnement en milieu ordinaire d’une partie des élèves en situation de handicap. Il mesure l’écart entre les besoins exprimés et les inclusions scolaires dans les dispositifs collectifs « ULIS école » ainsi que le degré de la prise en charge par des enseignants spécialisés. En 2018, le « taux de couverture des notifications d’affectation en ULIS écoles » est élevé (85,6 %). L’augmentation des moyens dédiés à l'aide humaine, individuelle ou collective, des élèves en situation de handicap constitue une priorité du ministère : ainsi, 12 400 postes d’accompagnants des élèves en situation de handicap (AESH) ont été créés à la rentrée 2018. Cette hausse a résulté de la mise en œuvre du plan pluriannuel de recrutement direct de 4 500 AESH à chaque rentrée scolaire, du recrutement de 1 500 AESH au-delà de ce plan au cours du dernier trimestre 2018 et de la création de 6 400 postes d’AESH par transformation d’emplois aidés. L’effort sera poursuivi à la rentrée 2019. Les conditions d’accès au métier d’AESH ont été assouplies pour faciliter le recrutement et une formation d'adaptation à l'emploi d'au moins 60 heures leur est désormais garantie en vue d’une meilleure professionnalisation. Par ailleurs, dans un souci de reconnaissance et de valorisation, les AESH peuvent désormais accéder au nouveau diplôme d'État d'accompagnant éducatif et social, option « accompagnement à l'éducation inclusive et à la vie ordinaire », par validation des acquis de l'expérience (VAE).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Enseignement scolaire public du premier degré Programme n° 140 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 La qualité de l’accompagnement repose également sur la spécialisation des enseignants intervenant dans la scolarisation des élèves en situation de handicap. Concernant le « pourcentage de postes spécialisés en ULIS écoles occupés par des enseignants spécialisés ou en cours de spécialisation », la baisse du taux observée entre 2017 et 2018 (-2,3 points) résulte du décalage calendaire entre postes ouverts et pourvus dans le cadre de l’augmentation du nombre d’ « ULIS écoles » (+71 par rapport à 2017). Les nouvelles modalités de formation et de certification introduites par le certificat d’aptitude professionnelle aux pratiques de l'éducation inclusive (CAPPEI), créé par le décret n° 2017-169 du 10 février 2017 doivent permettre une gestion mieux adaptée du vivier des enseignants spécialisés pour améliorer la couverture de ces besoins.
 
@@ -804,7 +782,6 @@ Le dédoublement des classes de CP et de CE1 en éducation prioritaire traduit c
 L’érosion du vivier d’enseignants expérimentés exerçant en EP justifie pleinement de poursuivre les efforts de revalorisation des rémunérations et des carrières de ces personnels. Ainsi, conformément aux engagements du Président de la République, une prime supplémentaire de 3 000 euros nets annuels est déployée progressivement pour valoriser l’investissement personnel et collectif des enseignants des réseaux d’éducation prioritaire renforcés (REP+) au service des élèves : pour l’année 2018-2019, ils percevront 1 000 euros nets supplémentaires par an et l’effort de revalorisation sera poursuivi à la même hauteur en 2019-2020.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2018 Enseignement scolaire public du premier degré RAPPORT ANNUEL DE PERFORMANCES Programme n° 140 29 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -825,7 +802,6 @@ L’érosion du vivier d’enseignants expérimentés exerçant en EP justifie p
 ### INDICATEUR 2.2 Écarts de taux d’encadrement à l'école primaire entre éducation prioritaire (EP) et hors EP et proportion d'enseignants avec 5 ans et plus d'ancienneté en EP
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Enseignement scolaire public du premier degré Programme n° 140 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -857,7 +833,6 @@ Mode de calcul : Afin de mettre en cohérence les évaluations triennales avec l
 L’évaluation standardisée des niveaux scolaires CE1, CM2, 3e, dans cet ordre, réalisée tous les trois ans (dans le cadre de PISA), a été remplacée par une évaluation, également triennale, à la fin de chaque cycle (CE2, 6e, 3e). Ainsi, cette évaluation rend compte non seulement de la mise en œuvre du socle commun de connaissances, de compétences et de culture mais aussi de la redéfinition des cycles, notamment du cycle 3 (CM1, CM2, 6e) qui concrétise la continuité école-collège.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement scolaire public du premier degré Programme n° 140 31 -->
 
 Cette évaluation limitée au domaine 1 porte sur deux composantes de ce domaine : « Comprendre, s'exprimer en utilisant la langue française à l’oral et à l’écrit » et « Comprendre, s’exprimer en utilisant les langages mathématiques, scientifiques et informatiques ». En conséquence, cette modification a entraîné une rupture de série consécutive au changement du niveau de l’évaluation (CE2 au lieu de CE1) et du contenu de l’évaluation. L’indicateur relatif à l’évaluation de CE2 a été renseigné au RAP 2017 ; il le sera à nouveau au RAP 2020.
 
@@ -892,7 +867,6 @@ Numérateur : nombre d’élèves du secteur public à la rentrée N et venant d
 Dénominateur : effectif de ce niveau scolarisé dans le secteur public à la rentrée N-1. La valeur du taux de redoublement en CM2 correspond à une estimation à partir de données partielles qui donnent un ordre de grandeur. Cette méthode appliquée aux calculs des autres taux de redoublement conduit à des écarts de l’ordre de 0,2 point.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Enseignement scolaire public du premier degré Programme n° 140 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### INDICATEUR 1.3 Proportion d'élèves entrant en sixième avec au moins un an de retard
 
@@ -939,7 +913,6 @@ Source des données : MENJ – DEPP – DGESCO. Champ : enseignement public, Fra
 - Taux de couverture des notifications d’affectation en ULIS écoles : Le taux de couverture des notifications d’affectation en unité localisée pour l’inclusion scolaire (ULIS écoles) des commissions des droits et de l’autonomie des personnes handicapées (CDAPH) rapporte le nombre d’élèves scolarisés en ULIS écoles au nombre total de notifications d’affectation dans ce dispositif. Il est exprimé en pourcentage (100 x nombre d’élèves en situation de handicap scolarisés en ULIS écoles / nombre de notifications d’affectation en ULIS écoles).
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement scolaire public du premier degré Programme n° 140 33 -->
 
 Le nombre de notifications d’affectation en ULIS écoles est donné pour information, de manière à pouvoir interpréter l’évolution du taux de couverture : il est disponible en janvier n+1 pour l’année scolaire n/n+1. Cet indicateur est renseigné à partir de l’enquête DEPP-DGESCO auprès des enseignants référents. La proportion d’élèves en situation de handicap parmi les élèves des écoles du 1 er degré, qu’ils soient scolarisés à temps plein ou à temps partiel, reste donnée pour information. Cet indicateur est construit comme suit : 100 x nombre d’élèves en situation de handicap scolarisés / nombre total d’élèves.
 
@@ -960,7 +933,6 @@ S’agissant de la « proportion d'élèves entrant en sixième avec au moins un
 La loi n° 2005-102 du 11 février 2005 pour l’égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées a consacré le droit à l’éducation pour tous les enfants, quel que soit leur handicap, et favorisé le développement de la scolarisation de ces derniers en milieu ordinaire. Depuis 2005, on observe ainsi chaque année une progression du nombre d’élèves en situation de handicap scolarisés dans les établissements scolaires publics du 1er degré : en 2017-2018, on comptait 181 158 élèves en situation de handicap scolarisés dans le premier degré, dont 90,3 % dans les écoles publiques (soit 163 624 élèves, un chiffre en augmentation de 5,2 % par rapport à l’année précédente).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Enseignement scolaire public du premier degré Programme n° 140 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 L’indicateur 1.4 « scolarisation des élèves du premier degré en situation de handicap » mesure l’écart entre les besoins exprimés et les inclusions scolaires dans les dispositifs collectifs « ULIS écoles ». La réalisation 2018 fait état d’une légère baisse du « taux de couverture des notifications d'affectation en ULIS écoles », celui-ci passant de 86,6 % en 2017 à 85,6 % en 2018. Si le nombre d’ « ULIS écoles » est en augmentation (+ 71 par rapport à 2017), l’augmentation rapide et continue du nombre des notifications d’affectation des élèves en situation de handicap en « ULIS écoles » (47 407 en 2015, 49 769 en 2016, 51 509 en 2017, 52 378 en 2018) peut entraîner des délais et des discontinuités au niveau du taux de couverture des notifications, même si celui-ci reste à un niveau très élevé. En effet, la réponse en termes de prise en charge dans une « ULIS école » est par construction postérieure à la notification. Par ailleurs, ces notifications sont prononcées tout au long de l’année scolaire par la commission des droits et de l’autonomie des personnes handicapées (CDAPH) alors que l’ouverture des dispositifs collectifs ne peut être décidée que dans le cadre de la carte scolaire et pour une mise en œuvre effective à la rentrée scolaire suivante.
 
@@ -995,7 +967,6 @@ Cet indicateur est construit à partir du taux d’encadrement en moyens d’ens
 L’écart en pourcentage des moyens d’enseignement simulés par le modèle pour chaque académie par rapport aux moyens constatés permet d’apprécier leur situation relative.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement scolaire public du premier degré Programme n° 140 35 -->
 
 La dotation en moyens d’enseignement d’une académie est dite équilibrée lorsque cet écart est compris entre -3 % et +3 %. Le modèle d’allocation entré en vigueur en 2015 s’appuie sur une répartition des moyens qui tient compte du poids de l’académie, de la démographie des élèves et des disparités géographiques et sociales.
 
@@ -1035,7 +1006,6 @@ Sous-indicateur : « Proportion d’enseignants avec 5 ans et plus d’anciennet
 Il est à noter qu’un changement de source est intervenu pour la réalisation 2018 : les données sont extraites des bases de gestion des personnels du ministère (BSA) et non plus des " annuaires "comme précédemment, la nouvelle source permettant de mieux appréhender la notion d’affectation principale. Les réalisations pour les années 2016 et 2017 ont été recalculées en prenant en compte cette nouvelle source.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Enseignement scolaire public du premier degré Programme n° 140 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1056,12 +1026,10 @@ Par ailleurs, le sous-indicateur mesurant la « proportion d’enseignants avec 
 Aux niveaux national et académique, des actions ont été engagées pour stabiliser ces équipes au travers de mesures de revalorisation notable du régime indemnitaire spécifique des personnels exerçant dans les écoles et collèges de l’éducation prioritaire (REP+ et REP). Depuis 2017, un nouveau grade du corps des professeurs des écoles a été créé – la classe exceptionnelle – qui est « prioritairement accessible » aux enseignants ayant exercé pendant au moins huit ans en éducation prioritaire. Néanmoins, ces mesures tardent à produire leurs effets, comme en témoigne la réalisation 2018, en retrait par rapport à 2017 (33,2 % contre 36,0 %).
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement scolaire public du premier degré Programme n° 140 37 -->
 
 L’érosion du vivier d’enseignants expérimentés exerçant en EP justifie ainsi pleinement de poursuivre les efforts de revalorisation des rémunérations et des carrières de ces personnels : la revalorisation indemnitaire progressive de 3 000 euros nets par an attribuée aux enseignants des réseaux d’éducation prioritaire renforcés (REP+) s’inscrit dans l’objectif d’accroître l’attractivité de ces postes et de valoriser l’investissement personnel et collectif des enseignants au service des élèves. Pour l’année 2018-2019, les personnels exerçant en REP+ perçoivent d’ores et déjà 1 000 euros nets supplémentaires et l’effort de revalorisation sera poursuivi en 2019 et 2020.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Enseignement scolaire public du premier degré Programme n° 140 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1094,7 +1062,6 @@ L’érosion du vivier d’enseignants expérimentés exerçant en EP justifie a
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement scolaire public du premier degré Programme n° 140 39 -->
 
 <!-- tableau id=p039-t256 pages=39 lignes="Prévision LFI 2018|Consommation 2018" -->
 - **Titre** : 2018 / CRÉDITS DE PAIEMENT
@@ -1123,7 +1090,6 @@ L’érosion du vivier d’enseignants expérimentés exerçant en EP justifie a
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Enseignement scolaire public du premier degré Programme n° 140 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1174,7 +1140,6 @@ L’érosion du vivier d’enseignants expérimentés exerçant en EP justifie a
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement scolaire public du premier degré Programme n° 140 41 -->
 
 <!-- tableau id=p041-t237 pages=41 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1214,7 +1179,6 @@ L’érosion du vivier d’enseignants expérimentés exerçant en EP justifie a
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Enseignement scolaire public du premier degré Programme n° 140 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1257,7 +1221,6 @@ L’érosion du vivier d’enseignants expérimentés exerçant en EP justifie a
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement scolaire public du premier degré Programme n° 140 43 -->
 
 <!-- tableau id=p043-t138 pages=43 -->
 - **Titre** : OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
@@ -1285,7 +1248,6 @@ L’érosion du vivier d’enseignants expérimentés exerçant en EP justifie a
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1342,7 +1304,6 @@ L’érosion du vivier d’enseignants expérimentés exerçant en EP justifie a
 [^4]: 4 968 705
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2018 Enseignement scolaire public du premier degré JUSTIFICATION AU PREMIER EURO Programme n° 140 45 -->
 
 Hors dépenses de personnel, l’amendement n° II-15 a diminué les crédits de 135 886 € afin de gager, par des économies complémentaires, les dépenses nouvelles actées lors des débats parlementaires.
 
@@ -1377,7 +1338,6 @@ Hors titre 2, la mise en réserve initiale, calculée sur la base d’un taux de
 - le droit d’accueil des élèves des écoles maternelles et élémentaires pendant le temps scolaire en application de l’article 9 de la loi n° 2008-790 du 20 août 2008. Le montant de la fongibilité s’est élevé à 4 893 705 € (dépense afférente : 5 126 147 € en AE et en CP) ;
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 - la prise en charge d’un enseignant du premier degré détaché auprès de la Fondation LAMAP à hauteur de 75 000 €, en application de l’avenant du 15 octobre 2018 pris en application de la convention cadre du 1 er janvier 2017 entre l’Académie des sciences, la Fondation LAMAP et le ministère de l’éducation nationale, de l’enseignement supérieur et de la recherche.
 
@@ -1417,7 +1377,6 @@ La colonne 8 «corrections techniques» prend en compte les changements de péri
 L'écart à LFI + LFR est de -1 758 ETPT. Il s'explique par l'EAP de la sous consommation des emplois d'enseignants du 1er degré et la sur consommation des emplois de stagiaires à la rentrée scolaire 2017 à l’issue des recrutements exceptionnels de stagiaires.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2018 Enseignement scolaire public du premier degré JUSTIFICATION AU PREMIER EURO Programme n° 140 47 -->
 
 <!-- tableau id=p047-t163 pages=47 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -1460,7 +1419,6 @@ Les entrées d’ « enseignants stagiaires » sont inférieures de 75 ETP par r
 Le solde des entrées-sorties sur ce programme est de +3 684 ETP. L’écart par rapport au schéma d’emplois inscrit dans la LFI, soit +884 ETP, est le résultat de la sur réalisation en 2018 du schéma d’emplois sur la catégorie d’emplois des enseignants du 1er degré liée à des départs moins importants que prévus et à un moindre recours au temps partiel.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -1505,7 +1463,6 @@ Sur les 16 274 ETPT de l’action 04 « Formation des personnels enseignants et 
 Nombre d’apprentis pour l’année scolaire 2017-2018 446
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2018 Enseignement scolaire public du premier degré JUSTIFICATION AU PREMIER EURO Programme n° 140 49 -->
 
 <!-- tableau id=p049-t138 pages=49 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -1569,7 +1526,6 @@ Le montant de « l’allocation pour perte d’emplois » s’élève à 13,1 M�
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 La ligne « Débasage de dépenses au profil atypique » correspond à la dépense 2017 liée au paiement de l’indemnité de garantie individuelle du pouvoir d’achat (-3,1 M€), aux retenues pour fait de grèves (+5,6 M€), aux rétablissements de crédits (+7,6 M€). La ligne « Rebasage de dépenses au profil atypique hors GIPA» correspond à ces atténuations de dépenses 2017 liées aux retenues pour faits de grèves (-15,4 M€) et aux rétablissements de crédits (-38,6 M€).
 
@@ -1609,7 +1565,6 @@ Les coûts globaux sont calculés à partir du plafond d’emplois de chaque cat
 Ils ont permis de financer, l’extension en année pleine des mesures mises en œuvre à compter de la rentrée 2017, telles que la refonte du régime indemnitaire des personnels enseignants de l'enseignement spécialisé et adapté
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2018 Enseignement scolaire public du premier degré JUSTIFICATION AU PREMIER EURO Programme n° 140 51 -->
 
 (2 M€),  la revalorisation du régime indemnitaire des personnels d'inspection (1,8 M€) ainsi que la mise en œuvre du protocole PPCR. Dans le cadre des mesures annoncées pour bâtir l'École de la confiance, en faveur des élèves les plus fragiles, l'indemnité de sujétion REP+ est progressivement revalorisée de 3 000 € nets annuels. Le premier relèvement de l’indemnité (de 1 167 € bruts) a eu lieu en septembre 2018 pour un coût de 10,2 M€ en 2018.
 
@@ -1637,7 +1592,6 @@ Certaines actions pédagogiques liées aux besoins éducatifs particuliers dans 
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### Frais de déplacement : 12,11 M€
 
@@ -1667,7 +1621,6 @@ Ces dépenses de fonctionnement ont permis le remboursement des frais de déplac
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2018 Enseignement scolaire public du premier degré JUSTIFICATION AU PREMIER EURO Programme n° 140 53 -->
 
 <!-- tableau id=p053-t161 pages=53 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1703,14 +1656,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### ANALYSE DES RÉSULTATS
 
 L’essentiel des consommations de ce programme s’effectue en AE = CP. Néanmoins, des engagements tardifs notamment relatifs aux crédits pédagogiques et à la formation sont intervenus en fin de gestion. Cela se traduit, chaque année, par un différentiel de la consommation en AE et en CP dont le volume n’est pas prévisible mais reste très marginal.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2018 Enseignement scolaire public du premier degré JUSTIFICATION AU PREMIER EURO Programme n° 140 55 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1751,7 +1702,6 @@ Frais de déplacement : 146 244 € (140 000 € prévus en LFI) (cf. autres co�
 Des dépenses d’intervention ont été réalisées pour un montant de 93 076 € en CP. Elles concernent le versement de subventions à des collectivités territoriales (cf. autres coûts synthétiques : crédits pédagogiques et frais de déplacement) pour un montant de 41 150 € et à des associations dans le cadre de partenariats culturels pour un montant de 51 926 €.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p056-t162 pages=56 -->
 - **Titre** : ACTION N° 02 Enseignement élémentaire
@@ -1788,7 +1738,6 @@ Frais de déplacement : 2 046 942 € (2 000 000 € prévus en LFI) (cf. autres
 Des dépenses d’investissement ont été réalisées pour un montant de 16 800 € en AE et en CP. Elles concernent l’achat d’outils informatiques dont la dépense unitaire est supérieure à 10 000 € (seuil d’immobilisation) dans le cadre d’actions pédagogiques relevant des TICE. Ce montant est comptabilisé dans les crédits pédagogiques (cf. autres coûts synthétiques).
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2018 Enseignement scolaire public du premier degré JUSTIFICATION AU PREMIER EURO Programme n° 140 57 -->
 
 <!-- tableau id=p057-t151 pages=57 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1815,7 +1764,6 @@ Un protocole d’accord, pour la période 2016-2019, a été signé le 22 juille
 Le solde (576 551 €) correspond à des subventions accordées à des associations et fondations soutenant les politiques éducatives développées dans l’enseignement élémentaire, notamment la Fondation Lamap pour l’opération « La Main à la pâte » (425 551 €), ainsi qu’à des partenariats pour le financement de voyages scolaires et de classes culturelles transplantées qui permettent la fréquentation notamment de lieux culturels (musées, sites et monuments historiques,…) (cf. coûts synthétiques : 151 000 € de crédits pédagogiques).
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p058-t162 pages=58 -->
 - **Titre** : ACTION N° 03 Besoins éducatifs particuliers
@@ -1852,7 +1800,6 @@ Crédits pédagogiques : 306 215 € (213 592 € prévus en LFI) (cf. autres co
 Des dépenses d’intervention ont été réalisées pour un montant de 65 853 € en AE et en CP. Elles concernent le versement de subventions à des collectivités territoriales (cf. autres coûts synthétiques : crédits pédagogiques) pour un montant de 14 575 € et à des associations dans le cadre de partenariats culturels pour un montant de 51 278 €.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2018 Enseignement scolaire public du premier degré JUSTIFICATION AU PREMIER EURO Programme n° 140 59 -->
 
 <!-- tableau id=p059-t162 pages=59 -->
 - **Titre** : ACTION N° 04 Formation des personnels enseignants
@@ -1893,7 +1840,6 @@ Au titre des subventions pour charges de service public (386 000 €) : Un monta
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Les crédits consommés sur le titre 6 pour un montant de 829 952 € en AE et en CP correspondent à la subvention versée à la Polynésie française (179 750 €) ainsi qu’à des dépenses d’organisation et de déplacement liées à la formation des enseignants du 1er degré (650 202 €).
 
@@ -1938,7 +1884,6 @@ Les dépenses de l’action 06 « Pilotage et encadrement pédagogique » porten
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PROGRAMME 141 -->
 
 # Enseignement scolaire public du second degré
 
@@ -1954,7 +1899,6 @@ Les dépenses de l’action 06 « Pilotage et encadrement pédagogique » porten
 <!-- /sommaire -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Enseignement scolaire public du second degré Programme n° 141 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1975,7 +1919,6 @@ Au-delà de la rénovation des programmes, la réussite de tous les élèves sup
 Les résultats de la première session du diplôme national du brevet (DNB) rénové, qui réduit le poids du contrôle continu, ont mis en évidence des difficultés préexistantes et persistantes en éducation prioritaire. Mesurées par des « écarts de taux de réussite au diplôme national du brevet (DNB) entre éducation prioritaire (EP) et hors EP » (indicateur 1.3), ces difficultés confirment la nécessité de poursuivre et renforcer l’efficacité de l’ensemble des actions conduites à destination de l’éducation prioritaire.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2018 RAPPORT ANNUEL DE PERFORMANCES Enseignement scolaire public du second degré Programme n° 141 63 -->
 
 Plus largement, enrailler l’autocensure et les effets des déterminismes sociaux contribue à renforcer la « mixité des filles et des garçons dans les formations technologiques et professionnelles » (indicateur 1.4) qui, bien qu’en progrès, reste encore très insuffisante.
 
@@ -1996,7 +1939,6 @@ Guidé par l’objectif général d’équité, l’État se doit de « promouvo
 Les dotations académiques font chaque année l’objet d’ajustements en fonction des prévisions démographiques et d’éventuels rééquilibrages. En 2018, « le nombre d'académies bénéficiant d'une dotation équilibrée parmi les 30 académies » (indicateur 3.1) se replie légèrement sous l’effet d’évolutions démographiques qui n’ont pu être parfaitement anticipées dans toutes les académies mais reste dans la trajectoire ministérielle et fait l’objet d’une vigilance particulière lors des préparations de rentrée et des dialogues annuels entre l’administration centrale et les académies.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Enseignement scolaire public du second degré Programme n° 141 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 La progressivité des taux d’encadrement (indicateur 3.2) constitue l’un des leviers de réduction des inégalités :
 
@@ -2009,7 +1951,6 @@ L’optimisation de l’utilisation des moyens suppose de maîtriser la proporti
 Enfin, pour soutenir l’effort d’optimisation des taux d’encadrement, le « pourcentage d'heures d'enseignement délivrées devant des groupes de dix élèves ou moins » (indicateur 3.4) doit rester résiduel, malgré le poids des petits groupes d'élèves en SEGPA et en lycée professionnel pour les enseignements industriels.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2018 RAPPORT ANNUEL DE PERFORMANCES Enseignement scolaire public du second degré Programme n° 141 65 -->
 
 <!-- tableau id=p065-t187 pages=65 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -2036,7 +1977,6 @@ Enfin, pour soutenir l’effort d’optimisation des taux d’encadrement, le «
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2070,7 +2010,6 @@ L’évaluation standardisée des niveaux scolaires CE1, CM2, 3e, dans cet ordre
 Cette évaluation, dorénavant limitée au domaine 1, porte sur deux composantes de ce domaine : « Comprendre, s'exprimer en utilisant la langue française à l’oral et à l’écrit » et « Comprendre, s’exprimer en utilisant les langages mathématiques, scientifiques et informatiques ». En conséquence, cette modification a entraîné une rupture de série consécutive au changement du niveau de l’évaluation (CE2 au lieu de CE1, et 6 e au lieu de CM2) et du contenu de l’évaluation.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement scolaire public du second degré Programme n° 141 67 -->
 
 Les quatre sous-indicateurs qui indiquent le pourcentage d’élèves maîtrisant la composante « comprendre, s'exprimer en utilisant la langue française à l’oral et à l’écrit (domaine 1) » sont calculés de la manière suivante : nombre d’élèves qui maîtrisent la composante « Comprendre, s'exprimer en utilisant la langue française à l’oral et à l’écrit » x 100 / nombre total d’élèves de 6ème ayant participé à l’évaluation.
 
@@ -2110,7 +2049,6 @@ Source des données : MENJ – DEPP
 Champ : élèves de 3ème des établissements de l’enseignement public dépendant du MENJ en France métropolitaine + DROM hors Mayotte
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 Mode de calcul : Afin de mettre en cohérence les évaluations triennales avec la mise en œuvre du nouveau socle et des nouveaux cycles, l’indicateur « Proportion d’élèves maîtrisant, en fin de troisième, les compétences 1 et 3 du socle commun de connaissances, de compétences et de culture » a été supprimé au PAP 2017 et remplacé par un nouvel indicateur « Proportion d’élèves maîtrisant, en fin de troisième, les principales composantes du domaine 1 “ les langages pour penser et communiquer ” du nouveau socle commun ». A cette occasion, l’évaluation standardisée en fin de CE1, de CM2, et de 3 e, réalisée tous les trois ans (comme pour PISA), a été remplacée par une évaluation standardisée à la fin de chaque cycle, et donc en fin de CE2 (pour le cycle 2, dit cycle des apprentissages fondamentaux), de 6 e (pour le cycle 3, dit cycle de consolidation), et de 3e (pour le cycle 4, dit cycle des approfondissements), sur un rythme toujours triennal. Bien qu’il n’y ait pas de correspondance stricte entre les sous indicateurs concernant le contenu, l’évaluation de fin de cycle 4 est réalisée au même niveau, en fin de 3e. Elle est limitée au domaine 1 et porte sur deux composantes : « Comprendre, s’exprimer en utilisant la langue française à l’oral et à l’écrit » et « Comprendre, s’exprimer en utilisant les langages mathématiques, scientifiques et informatiques ». Les quatre sous-indicateurs qui indiquent le pourcentage d’élèves maîtrisant la composante « Comprendre, s’exprimer en utilisant la langue française à l’oral et à l’écrit (domaine 1) » sont calculés de la manière suivante : nombre d’élèves qui maîtrisent la composante « Comprendre, s'exprimer en utilisant la langue française à l’oral et à l’écrit » x 100 / nombre total d’élèves de 3 e ayant participé à l’évaluation. Les quatre sous-indicateurs qui indiquent le pourcentage d’élèves maîtrisant la composante « comprendre, s’exprimer en utilisant les langages mathématiques, scientifiques et informatiques (domaine 1) » sont calculés de la manière suivante : nombre d’élèves qui maîtrisent la composante « Comprendre, s’exprimer en utilisant les langages mathématiques, scientifiques et informatiques » x 100 / nombre total d’élèves de 3ème ayant participé à l’évaluation. La taille de l’échantillon permet de rendre l'intervalle de confiance négligeable. Comme précédemment, chaque évaluation au niveau national se décline sur quatre secteurs : total public, REP+* / REP*, et hors EP* (la refondation de l’éducation prioritaire est pleinement déployée depuis la rentrée 2015 ; la liste des réseaux est arrêtée par le ministre chargé de l'éducation nationale). Néanmoins, le changement du niveau de l’évaluation (6 e au lieu de CM2) et de son contenu entraîne une rupture de série.
 
@@ -2136,7 +2074,6 @@ Source des données : MENJ – DEPP.
 Champ : enseignement public, France métropolitaine + DROM hors Mayotte. Mode de calcul : Cet indicateur doit permettre, sous réserve d’être attentif aux conditions de comparabilité, liées notamment aux caractéristiques sociales des publics concernés, d’analyser l’ampleur et l’évolution des écarts entre les résultats au diplôme national du brevet (DNB) des élèves scolarisés en éducation prioritaire et les résultats des élèves des collèges publics hors éducation prioritaire (« hors EP »). L’indicateur est fondé sur les deux écarts « a – c » et « b – c », avec* : a : (Nombre d’admis au DNB dans les établissements REP+) / (nombre de présents à l’examen dans les établissements REP+) x 100 ; b : (Nombre d’admis au DNB dans les établissements REP) / (nombre de présents à l’examen dans les établissements REP) x 100 ; c : (Nombre d’admis au DNB dans les établissements hors EP) / (nombre de présents à l’examen dans les établissements hors EP) x 100. *REP+ et REP : réseaux de l’éducation prioritaire renforcés / réseaux de l’éducation prioritaire. *EP : éducation prioritaire.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement scolaire public du second degré Programme n° 141 69 -->
 
 ### INDICATEUR 1.4 Mixité des filles et des garçons dans les formations technologiques et professionnelles
 
@@ -2187,7 +2124,6 @@ Source des données : MENJ – DEPP.
 Champ : établissements du second degré public et privé dépendant du MENJ, France métropolitaine + DROM hors Mayotte.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 Mode de calcul : Taux d’accès à un baccalauréat général ou technologique des élèves de seconde générale ou technologique (GT) Cet indicateur mesure la capacité des lycées d’enseignement général et technologique à conduire leurs élèves de seconde jusqu’à l’obtention du baccalauréat, même au prix d’un éventuel redoublement. Il ne s’agit pas du taux d’accès au baccalauréat d’une promotion d’élèves de seconde, mais d’un taux d’accès transversal, produit des taux d’accès de seconde en première, de première en terminale et de terminale au baccalauréat, l’année scolaire considérée. Par exemple, un élève de seconde générale et technologique en 2017-2018 a 90,4 % de chances d’obtenir le baccalauréat général ou technologique, en appliquant à sa scolarité au lycée les mêmes taux de passage en classe supérieure et de redoublement que ceux constatés en 2017 et 2018, ainsi que les mêmes taux de réussite au baccalauréat que ceux de la session 2018. Taux d’accès à un CAP, un baccalauréat professionnel ou un BTS des élèves et apprentis de première année des cycles de formation correspondants Les sous-indicateurs (CAP, baccalauréat professionnel et BTS) sont calculés selon le même principe. Ils mesurent la capacité des lycées et des centres de formation d’apprentis (CFA) à conduire leurs élèves et apprentis tout au long d’un cycle de formation au CAP, au baccalauréat professionnel ou au BTS, jusqu’à l’obtention du diplôme. Il ne s’agit pas du taux d’accès au diplôme d’une cohorte réelle d’élèves mais d’un taux fictif, obtenu en effectuant le produit de taux d’accès intermédiaires observés la même année, pour des élèves de niveaux différents. Ainsi, pour le CAP, l’indicateur se fonde sur les taux d’accès de 1ère année en 2ème année, et de 2ème année au diplôme du CAP l’année scolaire considérée : dire que le taux d’accès au CAP des élèves de 1ère année de CAP par la voie scolaire est de 73 % en 2018 signifie qu’un élève de 1ère année de CAP sous statut scolaire en 2017-2018 a 73 % de chances d’obtenir le CAP, s’il rencontre dans sa scolarité au lycée professionnel les mêmes taux de passage en classe supérieure et de réussite à l’examen que ceux constatés en 2018. En ce qui concerne l’apprentissage, les réalisations de l’année N ne sont connues qu’au 4ème trimestre de l’année N+1 (4ème trimestre 2019 pour les taux d’accès 2018).
 
@@ -2229,7 +2165,6 @@ L’indicateur porte, d’une part, sur les quatre niveaux du collège, d’autr
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement scolaire public du second degré Programme n° 141 71 -->
 
 Commentaires techniques
 
@@ -2269,14 +2204,12 @@ Mode de calcul :
 Taux de couverture des notifications d’affectation en ULIS : Le taux de couverture des notifications d’affectation en unités localisées d’intégration scolaire (ULIS) des commissions des droits et de l’autonomie des personnes handicapées (CDAPH) est calculé à partir d’une enquête en ligne DEPP – DGESCO sur la scolarisation des élèves handicapés, renseignée par les enseignants référents de ces élèves. Cette enquête est arrêtée au 15 novembre de l’année N. Le calcul de ce taux de couverture est obtenu en rapportant le nombre d’élèves scolarisés en ULIS avec prescription au 15 novembre de l’année N au nombre total de notifications d’affectation en ULIS à cette date, à temps complet ou temps partiel, et est exprimé en pourcentage : 100 x nombre d’élèves en situation de handicap scolarisés en ULIS au 15 novembre de l’année N / nombre de notifications d’affectation en ULIS au 15 novembre de l’année N. Le nombre de notifications d’affectation en ULIS, à la date de calcul du taux de couverture, est communiqué pour information, de manière à pouvoir interpréter l’évolution de ce taux. Les proportions d’élèves handicapés parmi les élèves de collège, de LEGT (lycée d’enseignement général et technologique) et de LP (lycée professionnel), qu’ils soient scolarisés à temps plein ou à temps partiel, sont communiquées pour information et ne font donc pas l’objet d’un ciblage. Ces indicateurs sont construits comme suit : 100 x nombre d’élèves en situation de handicap scolarisés / nombre total d’élèves. Pourcentage de postes spécialisés (coordonnateurs ULIS) occupés par des enseignants spécialisés ASH ou en cours de spécialisation : Cet indicateur est renseigné par l’enquête « Postes » de la DGESCO auprès des directions des services départementaux de l’éducation nationale (IEN-ASH), normalement conduite au premier trimestre de l'année scolaire N / N+1 pour la valeur de réalisation N.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Pour permettre aux élèves d’acquérir les pré-requis nécessaires à leur insertion professionnelle et former les citoyens de demain, le premier objectif du ministère chargé de l’éducation nationale sur l’enseignement scolaire public du second degré consiste à « conduire le maximum de jeunes aux niveaux de compétences attendues en fin de formation initiale et à l’obtention des diplômes correspondants ». L’atteinte de cet objectif est tout d’abord vérifiée par la mesure de la proportion d’élèves maîtrisant les principales composantes du socle commun de connaissances, de compétences et de culture, rénové à la rentrée scolaire 2016. Dans ce cadre, la direction de l'évaluation, de la prospective et de la performance (DEPP) procède chaque année à une évaluation standardisée d’un échantillon représentatif d’élèves sur la maîtrise de la langue française et sur la compréhension et l’utilisation des langages mathématiques, scientifiques et informatiques. Cette évaluation est pratiquée une fois tous les trois ans sur chaque niveau scolaire de fin de cycle d’enseignement conformément aux précisions qui figurent dans les commentaires techniques, et donne lieu à une restitution dans le RAP. À la rentrée scolaire 2017, la mise en place du nouveau socle commun de connaissances, de compétences et de culture et la rénovation des cycles d’enseignement ont entraîné une modification du périmètre de ce dispositif d’évaluation. Les compétences 1 « maîtrise de la langue française » et 3 « principaux éléments de mathématiques et de culture scientifique et technologique » de l’ancien socle commun de connaissances et de compétences ont laissé la place aux domaines 1 « comprendre, s'exprimer en utilisant la langue française à l'oral et à l'écrit » et 3 « comprendre, s'exprimer en utilisant les langages mathématiques, scientifiques et informatiques » du socle commun rénové. Ce changement entraîne donc une rupture de séries sur l’évaluation des compétences de fin de cycle. Les évaluations de fin de cycle 3, auparavant pratiquées en fin de CM2, portent dorénavant sur des élèves de fin de sixième. Cette modification a été prise en compte à partir du PAP 2017 avec un nouvel indicateur « proportion d’élèves maîtrisant, en fin de sixième, les principales composantes du domaine 1 "les langages pour penser et communiquer" du nouveau socle commun dans l'enseignement public » (indicateur 1.1). La dernière évaluation de fin de cycle 3 s’est déroulée en 2018. Les résultats de ces évaluations atteignent quasiment tous les prévisions ou s’en approchent de près en français. Sur la base du nouveau socle, les évaluations de fin de sixième montrent que les compétences fondamentales attendues en français à la fin du cycle 3 sont globalement acquises par plus de 8 élèves sur 10 en 2018 (83,6 % pour une prévision à 85 %), avec des écarts importants entre les élèves scolarisés hors éducation prioritaire (86,2 % pour une prévision à 87 %) et les élèves de l’éducation prioritaire : 65,38 % en REP+ pour une prévision à 65 %, soit près de 21 points de moins que hors EP ; et 77,99 % en REP pour une prévision à 77 %, soit plus de 8 points de moins que hors EP. En mathématiques, les constats avoisinent également des prévisions hors éducation prioritaire (77,18 % de maîtrise pour une prévision à 78 %), en REP (65,54 % de maîtrise pour une prévision à 66 %), et REP+ (51,67 % pour une prévision à 55 %). Les réalisations 2018 en REP+ diminuent le taux global (73,75 % pour une prévision à 76 %). Là encore, les différences entre hors  EP et EP sont très marquées : 11,6 points entre hors EP et REP, et 25,5 points entre hors EP et REP+. Les élèves de l’échantillon 2018 ont participé aux évaluations exhaustives de début de sixième fin 2017. Or, les résultats de ces deux séquences d’évaluation convergent, que ce soit au global ou en éducation prioritaire, en français ou en mathématiques. Les disparités de maîtrise sont très marquées selon le profil social de l’établissement, et les différences de résultats entre élèves issus de milieux plus ou moins favorisés sont particulièrement fortes en mathématiques. Alors que les résultats des évaluations de fin de CM2 conduites en 2015 montraient une dégradation des résultats des élèves de REP+ (59,8 % vs 62,5 % en 2013 en maîtrise de la langue, et 44 % vs 47,3 % en mathématiques et culture scientifique et technologique en 2013), les résultats des évaluations de fin de sixième conduites en 2018 confirment le besoin, particulièrement en REP+, de poursuivre le renforcement de l’apprentissage des fondamentaux : dès le début de l’école primaire grâce au dédoublement des CP et CE1, tout au long des cycles 2 et 3 par une pratique quotidienne de la lecture et des mathématiques, par des heures d’accompagnement pour résorber les difficultés de lecture et de compréhension de l’écrit (activités pédagogiques complémentaires dans le 1er degré et heures d’accompagnement personnalisé pour les élèves de 6e), et par des stages de réussite au cours des vacances de printemps et d’été pour les élèves en difficulté en fin de CM2 avant leur entrée en 6 e. Mises en place depuis la rentrée 2017, ces mesures doivent concourir à l’amélioration des résultats des évaluations de fin de cycle 3, et à la réduction des difficultés particulièrement importantes constatées en REP+. La maîtrise des compétences de l’ancien socle commun en fin de troisième a été mesurée en 2016, restituée et commentée au RAP 2016. Les résultats de ces évaluations ont montré par rapport à 2013 une baisse globale de 2,5 points sur la maîtrise de la langue française (76,2 % en 2016 vs 78,7 % en 2013), et de 4,8 points sur la maîtrise des principaux éléments de mathématiques et de culture scientifique (73,1 % en 2016 vs 77,9 % en 2013).  La « proportion d’élèves maîtrisant, en fin de troisième, les principales composantes du domaine 1 "les langages pour penser et communiquer" du nouveau socle commun » (indicateur 1.2) sera mesurée pour la première fois en 2019. Le dispositif « devoirs faits », mis en place à l’automne 2017, renforce la maîtrise des fondamentaux au collège, tout particulièrement sur la compréhension de l’écrit, en permettant à tous les élèves qui le souhaitent de faire leurs devoirs à l’école avec le soutien d’enseignants, de conseillers principaux d’éducation, d’assistants d’éducation, de volontaires du service civique ou encore d’intervenants associatifs spécialisés. La liberté accrue laissée aux établissements pour décider de la répartition horaire des enseignements complémentaires obligatoires entre les temps d'accompagnement personnalisé et les enseignements pratiques interdisciplinaires permet par ailleurs aux établissements, depuis la rentrée scolaire 2017, de mieux répondre aux besoins spécifiques d’accompagnement de leurs élèves dans le cadre d’un projet éducatif collectif. Les « écarts de taux de réussite au diplôme national du brevet (DNB) entre éducation prioritaire (EP) et hors EP » (indicateur 1.3) s’accentuent en 2018, aussi bien entre REP+ et hors EP (-11,7, soit une augmentation de l’écart de 2,9 points en un an après une réduction de 2,1 points en 2017) qu'entre REP et hors EP (-7,3, soit une augmentation de l’écart de 1,4 point en un an après une réduction de 1,5 point en 2017). Ces résultats pourraient en partie résulter d’une évolution des modalités de passation du DNB. En 2018, ce diplôme a été renforcé et rééquilibré. Il comporte maintenant 5 épreuves terminales qui comptent autant que l’évaluation des acquis des élèves prévus par le socle. Alors que l’examen passé en 2017 par les collégiens donnait plus de place au contrôle continu qu’aux épreuves finales passées au mois de juin (respectivement 400 et 300 points), le DNB de la session 2018 rétablit l’équilibre entre les deux modes d’évaluation (400 points chacun). Ce changement a pu accentuer des difficultés préexistantes et persistantes en éducation prioritaire, où les élèves les plus fragiles peuvent rencontrer des difficultés plus importantes dans le cadre d’épreuves ponctuelles. L’utilisation des évaluations exhaustives de début de 6ème, le renforcement du dispositif « devoirs faits » et l’utilisation du temps dégagé dans l’emploi du temps des enseignants de collège de REP+ grâce à la pondération des heures d’enseignement doivent permettre aux équipes pédagogiques de travailler collectivement, de se former ensemble, de concevoir et d’organiser le suivi des élèves et de coopérer davantage avec les parents d’élèves pour réduire les difficultés scolaires en éducation prioritaire. Les évolutions pédagogiques au sein des classes et des réseaux qui rencontrent les plus grandes difficultés sociales doivent donc être davantage stimulées pour corriger l’impact des inégalités sociales et économiques sur la réussite scolaire. L'ensemble des mesures pédagogiques (référentiel de l'éducation prioritaire) et structurelles (comme l’allègement des effectifs des classes) prises pour réduire les inégalités ont été complétées par le renforcement des mesures de valorisation favorables à la stabilité des équipes (notamment accès prioritaire au grade de la classe exceptionnelle, revalorisation indemnitaire, temps libéré pour le travail en équipe et la communication avec les parents d’élèves, formation). Avec des enseignants mieux formés et valorisés, des effectifs réduits et un soutien personnalisé, les résultats des élèves devraient progresser en éducation prioritaire, contribuant ainsi à l'accélération de la réduction des écarts entre EP et hors EP. L’école compte parmi ses missions fondamentales celle de garantir l'égalité des chances entre les filles et les garçons. La réussite de tous les élèves est subordonnée à l’installation durable d’une culture de l’égalité entre les sexes et du respect mutuel qui garantit à chaque élève, fille ou garçon, un traitement égal et une même attention portée à ses compétences, son parcours scolaire, sa réussite et son bien-être. C’est le sens de l’article L.121-1 du code de l’éducation, qui dispose que les collèges et les lycées doivent contribuer à favoriser la mixité et l’égalité entre les hommes et les femmes, notamment en matière d’orientation.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 Comme en 2017, les réalisations 2018 des sous-indicateurs de l’indicateur 1.4 « mixité des filles et des garçons dans les formations technologiques et professionnelles » sont en progression. Si la mixité en faveur des filles n’atteint pas encore les prévisions, son amélioration est encourageante, tant sur la proportion de filles en terminale STI2D (+0,6 point à 7,8 % contre 7,2 % en 2017) que sur celle en terminale professionnelle des spécialités de production (+0,4 point à 12,1 % contre 11,7 % en 2017). La réalisation 2018 sur la proportion de garçons en terminale ST2S (12,8 %) a augmenté de manière notable depuis 2016 (+1,6 point), pour atteindre la prévision actualisée 2018 et s’approcher de la cible 2020 (13 %). Le sous-indicateur sur la proportion de garçons en terminale professionnelle des spécialités plurivalentes sanitaires et sociales (8,8 %) progresse de 0,9 point en un an et confirme une tendance d’amélioration. Les enjeux de mixité des filières et des métiers ainsi que les enjeux d’insertion professionnelle des filles et des garçons imposent de renforcer le pilotage de la politique d’égalité au niveau académique, de consolider le travail en réseau des personnes chargées de mission pour l’égalité, de s’appuyer sur les « référents égalités » nommés dans les établissements scolaires, et sur les outils relatifs à l'éducation à l'égalité dès le plus jeune âge intégrés dans la « mallette des parents ». Ils imposent également de poursuivre l’effort engagé en matière de formation de l’ensemble des personnels et de prendre en compte l’égalité dans toutes les dimensions, dans tous les enseignements, dans les processus d’orientation et à tous les niveaux de la politique éducative. Le dispositif d’orientation progressive au lycée, un accompagnement renforcé de l’élève, et le parcours Avenir de la 6ème à la terminale offrent la possibilité à tous les élèves de découvrir le monde professionnel, de construire un parcours choisi au lycée, ainsi qu’un projet professionnel ou de poursuite d’études, et contribuent ainsi à augmenter le « taux d’accès au diplôme correspondant des élèves ou apprentis en première année d’un cycle de formation » (indicateur 1.5). En 2018, les résultats de cet indicateur ont baissé de 0,4 point à 90,4 % sur le baccalauréat général et technologique, après une diminution de 0,5 point en 2017. Cette situation peut résulter :
 
@@ -2285,14 +2218,12 @@ Comme en 2017, les réalisations 2018 des sous-indicateurs de l’indicateur 1.4
 - d’une légère contraction des taux de passage de 2nde GT vers la 1 re technologique (23,9 % à la rentrée 2018 contre 24,4 % à la rentrée 2017), et de 2nde GT vers la 1re générale (65,4 % à la rentrée 2018 contre 65,5 % à la rentrée 2017). Dans la voie professionnelle sous statut scolaire, le taux d’accès au baccalauréat reste stable entre 2017 (67,7 %) et 2018 (67,6 %) après avoir baissé de 0,6 point entre 2016 et 2017. Après une baisse de 0,7 point en 2018, le taux de réussite au baccalauréat se redresse en 2018 pour atteindre 82,6 % (+1,1 point). Cette légère progression appliquée à un nombre de candidats qui reste stable ne suffit néanmoins pas à améliorer le taux d’accès au baccalauréat professionnel. Le taux d’accès au CAP des élèves de première année de CAP par la voie scolaire progresse de 0,3 point, dans la continuité des années précédentes, à 73 %. Si la prévision actualisée (73,5 %) n’est pas tout à fait atteinte, la tendance d’amélioration observée traduit notamment une meilleure fluidité des parcours et les effets des mesures de lutte contre le décrochage scolaire (augmentation du taux de passage de 1 re année de CAP en 2e année de CAP à 78,75 % en 2018 contre 75,67 % en 2017, et chute des sorties précoces en 1 re année de CAP à 14,34 % en 2018 contre 17,92 % en 2017). Les réformes du lycée et du baccalauréat général et technologique dès la rentrée 2019 ainsi que de la voie professionnelle, associées à un meilleur accompagnement du choix d’orientation de la seconde à la terminale, mettront davantage les lycéens en situation de choisir progressivement leur orientation selon leurs aspirations et leurs potentialités, et dynamiser la voie professionnelle, ce qui devrait soutenir les taux d’accès au baccalauréat et au CAP. En février 2017, sept mois après leur sortie d’un centre de formation d’apprentis, 69 % des jeunes ayant suivi des études de niveau CAP à BTS travaillaient, soit quatre points de plus qu’en 2016, dont un peu plus de la moitié sous contrat à durée indéterminée (enquête DEPP IPA 2017). L’apprentissage représente donc l'un des meilleurs tremplins vers l’emploi. Les réalisations 2017 montrent que le taux d'accès au diplôme par la voie de l'apprentissage a nettement progressé pour les BTS (+2,9 points à 68,2 %), alors que le taux d’accès au CAP diminue légèrement (-0,9 point à 61 %).Le taux observé au niveau du BTS est particulièrement encourageant dans la mesure où l’acquisition d’un BTS augmente nettement l’employabilité des jeunes sortant de CFA (au 1 er février 2017, taux d’emploi de 81,4 % sept mois après la sortie d’un CFA, un taux qui chute à 70 % sans le diplôme). La baisse du taux d’accès au CAP par l’apprentissage montre qu’il est nécessaire d’accompagner les jeunes apprentis dans leur scolarité et leur parcours en entreprise afin qu’ils persévèrent dans leur formation, accèdent au diplôme et à l’emploi (79,8 % des jeunes diplômés de CAP par apprentissage sont en emploi sept mois après leur sortie de CFA contre 20,2 % des jeunes sans diplôme). Les mesures prévues pour la transformation de l’apprentissage, dès l’âge de 16 ans, devraient contribuer à renforcer l’attractivité de ce type de formation et à améliorer les taux d’accès au diplôme des jeunes qui s’y engagent, du CAP au BTS. Les élèves qui ne parviennent pas à obtenir un diplôme à l’issue de leur scolarité secondaire redoublent plus fréquemment que les autres. La mesure du « taux de redoublement » (indicateur 1.6) et de la « proportion d'élèves entrant en 3e avec au moins un an de retard » (indicateur 1.7) permet de détecter l’existence de difficultés importantes d’apprentissage, parfois accumulées tout au long du parcours scolaire. En 2018, les taux de redoublement sont quasiment stables de la 6e à la 3e. En revanche, ils augmentent de 0,6 point en 2 nde à 4,2 % alors que la prévision 2018 était fixée à 3 %. Le niveau très faible des taux de redoublement depuis plusieurs années, de la 6 e à la 4e, contribue à réduire la « proportion d’élèves entrant en 3e avec au moins un an de retard », tout particulièrement en éducation prioritaire. En 2018, cette proportion baisse en effet de 1,4 point tous secteurs confondus (15 %), de 2,2 points en REP+ (27,1 %), de 2 points en REP (19,5 %), et de 1,3 point hors EP (13,3 %). Depuis 2018, le dispositif de prévention et d’accompagnement de la mise en œuvre du redoublement est déployé afin d’identifier et de résoudre les difficultés d’apprentissage le plus tôt possible (décret n° 2018-119 du 20 février 2018 relatif au redoublement). Ainsi, des mesures d’accompagnement pédagogique sont mises en place en cours d’année scolaire lorsque des difficultés importantes d’apprentissage sont détectées. Le redoublement ne peut intervenir que lorsque ces mesures n’ont pas permis de résoudre les difficultés constatées, et après une phase de dialogue avec les élèves concernés et leurs représentants légaux. Lorsqu’il est décidé, le redoublement fait l'objet d’un accompagnement pédagogique spécifique qui peut prendre la forme d’un programme personnalisé de réussite éducative, et qui peut éviter un nouveau redoublement dans les classes supérieures. Les accompagnements mis en place pour pallier les difficultés d’apprentissage devraient ainsi permettre de limiter le retard à l’entrée en 3 e, et le renforcement des dispositifs d’orientation devrait limiter le redoublement en 3e et en 2nde. L’école inclusive constitue une priorité gouvernementale. Elle passe notamment par la « scolarisation des élèves du second degré en situation de handicap » (indicateur 1.8). Le taux de couverture des notifications d’affectation en ULIS, quoiqu’élevé, diminue de 1,9 point en novembre 2018 (date d’observation) à 84,6 %. Cette diminution résulte essentiellement d’une augmentation annuelle de plus de 10 % du nombre de notifications d’affectations en ULIS depuis novembre 2016, qui atteint 45 434 en novembre 2018 contre 41 276 en novembre 2017 et 37 351 en novembre 2016.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement scolaire public du second degré Programme n° 141 75 -->
 
 Le pourcentage de postes spécialisés en ULIS occupés par des enseignants spécialisés ou en cours de spécialisation diminue de 3,8 points en 2018 par rapport à 2017, pour atteindre 80,2 %. Cette évolution doit être rattachée à un décalage calendaire avec la création, à la rentrée 2018, de 202 ULIS supplémentaires.
 
 A cet égard, la formation au certificat d'aptitude professionnelle aux pratiques de l'éducation inclusive (CAPPEI) est encore récente (décret n° 2017-169 du 10 février 2017), la première promotion s’étant déroulée entre juin et décembre 2018. Pour les enseignants du second degré, cette réforme introduit davantage d’heures de formation qu’auparavant ainsi qu’une nouvelle certification commune aux enseignants spécialisés du 1 er et du 2nd degrés en facilitant le passage entre différents lieux d'exercice.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### OBJECTIF N° 2
 
@@ -2341,7 +2272,6 @@ Biais possibles : Il s’agit des bacheliers inscrits dans un établissement d�
 Source des données : MENJ – DEPP, SIES.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement scolaire public du second degré Programme n° 141 77 -->
 
 Champ : bacheliers des établissements publics et privés de France métropolitaine + DROM (hors ceux qui relèvent du ministère chargé de l'agriculture).
 
@@ -2384,7 +2314,6 @@ Mode de calcul : Numérateur : bacheliers professionnels, par voie scolaire ou p
 - Effectifs d'élèves à la rentrée N-1 (ou de candidats à la session N). : SI SIFA – les apprentis + SI OCEAN – examens et concours.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### INDICATEUR 2.2 Écarts de pourcentages entre les jeunes en situation d’emploi 7 mois après leur sortie du lycée (hors ceux qui poursuivent des études), selon le diplôme, et les 25-49 ans en situation d'emploi
 
@@ -2423,7 +2352,6 @@ Favoriser la poursuite d’études ou l’insertion professionnelle des jeunes �
 La politique d’orientation des lycéens vers l'enseignement supérieur est mise en œuvre dans le cadre d’un continuum de formation qui articule les trois années qui précèdent et les trois années qui suivent le baccalauréat (Bac-3/ Bac+3). Elle est déployée sur le territoire académique et régional dans une perspective de renforcement du niveau de la qualification des jeunes. En 2017-2018, dans un contexte de hausse du nombre de diplômés du baccalauréat (+1,6 % à la session 2017 par rapport à la session 2016 – note d’information DEPP n°18-03), les effectifs de nouveaux bacheliers inscrits à l'université augmentent pour la neuvième année consécutive mais moins qu’en 2016-2017 (+1,3 % en 2017 contre +1,8 % en 2016), et le nombre de nouveaux bacheliers est en hausse dans les IUT de +1,5 % (note d’information SIES n°18-07).
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement scolaire public du second degré Programme n° 141 79 -->
 
 Le taux de poursuite d'études des nouveaux bacheliers dans l'enseignement supérieur (indicateur 2.1) atteint 80 % en 2017, soit une amélioration de 0,5 point entre 2016 et 2017, après une forte hausse en 2015 essentiellement due à un plus grand nombre de candidats au baccalauréat dans la voie générale et à la montée en charge des co-inscriptions. Alors que le taux de poursuite des garçons se repliait de 0,9 point en 2016 (79,7 % vs 80,6 % en 2015), il se rétablit à 80,6 % en 2017, et le taux de poursuite des filles reste stable. C’est donc essentiellement grâce au redressement du taux de poursuite d’études des garçons que le taux global de poursuite d’études a progressé en 2017. L'origine sociale reste un facteur déterminant dans la poursuite d'études. Pour lutter contre ce déterminant, il s'agit à la fois d'ouvrir davantage l'accès aux voies d'excellence en collaboration avec les établissements et les écoles de l'enseignement supérieur, et de lever les obstacles psychologiques, sociaux et/ou culturels qui peuvent freiner l'accès des jeunes aux formations de l'enseignement supérieur, notamment aux filières d'excellence. Les élèves de familles appartenant aux PCS défavorisées poursuivent de plus en plus dans les 4 filières de l’enseignement supérieur (+0,5 point à 63 % en 2017), quasiment au niveau de la prévision actualisée 2018 (63,5 %). La « proportion d'enfants de familles appartenant aux PCS défavorisées parmi les élèves de CPGE » constitue l'un des enjeux des « cordées de la réussite » ou des parcours d'excellence. Elle est en légère progression par rapport à 2017 (12,6 % en 2018 contre 12,4 % en 2017). La loi n° 2013-660 du 22 juillet 2013 relative à l'enseignement supérieur et la recherche, qui donne notamment la priorité aux bacheliers professionnels pour l’accès aux sections de techniciens supérieurs, a commencé à porter ses fruits. Le taux de poursuite des bacheliers professionnels vers un BTS a augmenté en effet de 3 points entre 2016 et 2017. Le taux de poursuite des bacheliers technologiques vers un IUT reste stable pour la troisième année consécutive (11,6 %). Si l’IUT demeure une voie de réussite pour les bacheliers technologiques, les STS restent les principales filières d'inscription de ces bacheliers (40,18 % des bacheliers technologiques ont poursuivi en BTS en 2017, quasiment au même niveau qu'en 2015 et 2016). A l’exception de la proportion d’élèves de familles appartenant aux PCS défavorisées parmi les élèves de CPGE, les taux de 2018 ne sont pas encore connus. Ils devraient l'être pour le PAP 2020. Malgré des taux très élevés de réussite au baccalauréat et de poursuite d'études, 60 % des bacheliers professionnels, 50 % des bacheliers technologiques et 20 % des bacheliers généraux abandonnent leur formation à l’issue de la 1ère année de licence L1, et seuls 39 % des étudiants obtiennent leur licence en 3 ou 4 ans. La réforme du baccalauréat général et technologique, qui sera effective lors de la session 2021, et la transformation du lycée prépareront mieux les élèves à l’enseignement supérieur, grâce à des épreuves communes obligatoires, à des épreuves de spécialité choisies par les élèves en fonction de leurs appétences et de leurs projets, et à une épreuve orale terminale. Par ailleurs, le « Plan étudiants » présenté par le Gouvernement à l’automne 2017 a eu des effets directs sur le dispositif d’orientation mis en œuvre dans l’enseignement du second degré :
 
@@ -2432,7 +2360,6 @@ Le taux de poursuite d'études des nouveaux bacheliers dans l'enseignement supé
 - un second professeur principal a été désigné en terminale pour accompagner individuellement chaque élève dans son orientation, et les conseils de classe ont été chargés de formuler des recommandations d’orientation. « L’écart de pourcentages entre les jeunes en situation d’emploi 7 mois après leur sortie du lycée selon le diplôme, et les 25-49 ans en situation d’emploi » (indicateur 2.2) confirme, comme dans la plupart des pays de l’OCDE, que les taux d’emploi sont les plus élevés chez les individus hautement qualifiés (Regards sur l’éducation, 2018). En 2018, ces écarts de pourcentages ont nettement diminué pour les diplômés bien que cette diminution soit globalement moins forte que l’année précédente. Ils diminuent de 1,9 point pour les titulaires d’un diplôme national du brevet ou d’un certificat de formation générale (contre -2,9 points en 2017), de 2,5 points pour les titulaires d’un CAP ou d’un BEP (contre -3,7 points en 2017), de 1,5 point pour les titulaires d’un baccalauréat professionnel (contre -3,3 points en 2017), et de 0,9 point pour les titulaires d’un BTS (contre -3,6 points en 2017), sous l'influence d’une conjoncture économique favorable à l'emploi. Les réalisations 2018 montrent toujours un écart très important entre les diplômés et les non diplômés. Les écarts sont en effet relativement faibles pour les titulaires d’un BTS (-12,6 points) alors qu’ils sont très élevés pour les non diplômés (-57,3 points). Le niveau d’études reste donc déterminant pour l’entrée dans le monde du travail, en particulier pour les jeunes dont le taux de chômage était encore de 18,8 % de la population active pour les 15-24 ans à la fin du 4ème trimestre 2018 (source INSEE). Enfin, le niveau de formation et de diplôme demeure déterminant dans l’insertion des apprentis. En moyenne, en février 2017, 69 % des jeunes ayant suivi des études de niveau CAP à BTS ont un emploi, dont plus de la moitié à durée indéterminée, soit 4 points de plus qu’en 2016 (source note d’information DEPP n° 18.08). À cet égard, la valorisation de la voie professionnelle pour la rendre plus lisible, mieux articulée avec les attentes du monde économique, plus attractive et plus ouverte, porteuse d’insertion et d’excellence, et le renforcement de la voie professionnelle par l’apprentissage grâce à une meilleure articulation entre la scolarité et les périodes en entreprise, devraient faciliter l’insertion professionnelle des jeunes à l’issue de leur scolarité secondaire.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### OBJECTIF N° 3
 
@@ -2471,7 +2398,6 @@ Les académies pour lesquelles l’écart à la dotation théorique est supérie
 - les moins dotées (dotation théorique — dotation constatée > 2 % de la dotation théorique). Pour une plus grande équité entre les académies, l’objectif prioritaire est de ramener les écarts de dotation dans une fourchette de + ou -2 %.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement scolaire public du second degré Programme n° 141 81 -->
 
 ### INDICATEUR 3.2 Écart de taux d’encadrement au collège entre éducation prioritaire (EP) et hors EP et proportion des enseignants de 5 ans d’ancienneté et plus en EP
 
@@ -2519,7 +2445,6 @@ Champ : enseignement public, France métropolitaine.
 Mode de calcul : Cet indicateur repose sur une enquête annuelle sur les heures d’enseignement non assurées, réalisée par la DEPP sur un échantillon d’environ 1 000 établissements.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 Les causes des heures d’enseignement non assurées sont liées à :
 
@@ -2564,7 +2489,6 @@ Cet indicateur est construit à partir de deux systèmes de bases relais : syst�
 « Le nombre d'académies bénéficiant d'une dotation équilibrée parmi les 30 académies » (indicateur 3.1) revient à son niveau de 2016 (25 en 2018 comme en 2016, contre 26 en 2017), alors que la prévision pour 2018 était fixée à 27 académies. Le calcul des dotations intègre, outre un rééquilibrage inter-académique, la prise en compte des prévisions démographiques. La prévision de 27 académies à l’équilibre n’est pas pleinement atteinte du fait, notamment, des écarts dans certaines académies entre le constat de rentrée et les prévisions démographiques retenues pour la préparation de la rentrée. « L'écart de taux d’encadrement au collège entre éducation prioritaire (EP) et hors EP » (indicateur 3.2) rend compte de l’effort spécifique en faveur des collèges de l’éducation prioritaire, avec l’allègement des effectifs des classes. Même si l’adjonction de moyens supplémentaires ne constitue pas l’unique facteur d’amélioration des résultats des élèves les plus fragiles, elle n’en contribue pas moins significativement à la lutte contre la difficulté scolaire. L’écart de taux d’encadrement (mesuré en nombre d’élèves par division ou groupes), entre réseaux de l’éducation prioritaire est relativement stable entre 2017 et 2018, tant pour les REP+ (-3,9 en 2018 contre -4 en 2017) que pour les REP (-3 en 2018 contre -2,9 en 2017).
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement scolaire public du second degré Programme n° 141 83 -->
 
 La « proportion d'enseignants avec 5 ans et plus d'ancienneté dans un collège en éducation prioritaire » a été calculée pour 2018 en utilisant une nouvelle source de données qui permet de mieux prendre en compte la notion « d’affectation principale » et par conséquent la classification de l’établissement en « éducation prioritaire ». Pour pallier le risque de rupture de série et permettre une analyse comparée des résultats sur plusieurs années, le calcul de cet indicateur a par ailleurs été rétropolé sur les deux années scolaires précédentes en utilisant la même source de données :
 
@@ -2579,7 +2503,6 @@ Par ailleurs, l’indisponibilité des locaux ou des enseignants durant les pér
 Malgré une stabilité de l’indicateur sur les collèges, l’augmentation globale tous types d’établissements confondus résulte d’une hausse de la part d’heures d’enseignement délivrées devant de petits groupes d’élèves dans les SEGPA (+0,4 point), LP (+0,9 point) et STS (+0,5 point). Les petits groupes d’élèves sont en effet plus élevés en SEGPA, et le maintien de petits groupes en lycée professionnel résulte de la nature des enseignements.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Enseignement scolaire public du second degré Programme n° 141 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2624,7 +2547,6 @@ Malgré une stabilité de l’indicateur sur les collèges, l’augmentation glo
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement scolaire public du second degré Programme n° 141 85 -->
 
 <!-- tableau id=p085-t256 pages=85 lignes="Prévision LFI 2018|Consommation 2018" -->
 - **Titre** : 2018 / CRÉDITS DE PAIEMENT
@@ -2665,7 +2587,6 @@ Malgré une stabilité de l’indicateur sur les collèges, l’augmentation glo
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Enseignement scolaire public du second degré Programme n° 141 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2705,7 +2626,6 @@ Malgré une stabilité de l’indicateur sur les collèges, l’augmentation glo
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement scolaire public du second degré Programme n° 141 87 -->
 
 <!-- tableau id=p087-t256 pages=87 lignes="Prévision LFI 2017|Consommation 2017" -->
 - **Titre** : 2017 / CRÉDITS DE PAIEMENT
@@ -2743,7 +2663,6 @@ Malgré une stabilité de l’indicateur sur les collèges, l’augmentation glo
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Enseignement scolaire public du second degré Programme n° 141 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p088-t237 pages=88 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2783,7 +2702,6 @@ Malgré une stabilité de l’indicateur sur les collèges, l’augmentation glo
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement scolaire public du second degré Programme n° 141 89 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2834,7 +2752,6 @@ Malgré une stabilité de l’indicateur sur les collèges, l’augmentation glo
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Enseignement scolaire public du second degré Programme n° 141 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p090-t164 pages=90 -->
 - **Titre** : OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
@@ -2872,7 +2789,6 @@ Malgré une stabilité de l’indicateur sur les collèges, l’augmentation glo
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement scolaire public du second degré Programme n° 141 91 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -2896,7 +2812,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^2]: 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2018 ou 2017) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2949,7 +2864,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^825]: 825 630
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2018 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 93 -->
 
 <!-- tableau id=p093-t151 pages=93 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -2984,7 +2898,6 @@ L’arrêté du 21 mars 2018 portant report de crédits a abondé les crédits d
 Deux arrêtés du 21 mars 2018 et du 29 mars 2018 portant report de crédits ont abondé les crédits à hauteur de 16 489 839 € en AE et 18 056 012 € en CP dont un montant de 16 119 659 € en AE et 16 325 693 € en CP au titre de fonds de concours non consommés. Le décret n° 2018-663 du 26 juillet 2018 a transféré 2 062 500 € en AE et CP en provenance du programme 148 « Fonction publique » de la mission « Gestion des finances publiques et des ressources humaines » pour assurer le financement de l’apprentissage dans la fonction publique de l’État. La loi n° 2018-1104 du 10 décembre 2018 de finances rectificative pour 2018 a annulé 5 846 547 € en AE et CP.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -3025,7 +2938,6 @@ Plusieurs mouvements de fongibilité asymétrique, pour un montant total de 825 
 Concernant le titre 2, la mise en réserve initiale sur le programme hors CAS (108 889 071 €) et CAS (54 202 819 €) a fait l’objet d’un dégel intégral en fin de gestion.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2018 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 95 -->
 
 <!-- tableau id=p095-t157 pages=95 -->
 - **Titre** : EMPLOIS ET DÉPENSES DE PERSONNEL
@@ -3073,7 +2985,6 @@ L'écart à la LFI+LFR est de -7 746 ETPT soit  1,68 % du plafond du programme (
 - la mise en œuvre de la correction technique du plafond d’emplois (-1 952 emplois) en application de l'article 11 de la loi n° 2018-32 du 22 janvier 2018 de programmation des finances publiques pour les années 2018 à 2022.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p096-t163 pages=96 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -3109,7 +3020,6 @@ Les 12 575 sorties figurant dans la catégorie « enseignants stagiaires » corr
 Les 9 562 départs des personnels relevant de la catégorie « enseignants du second degré » comprennent 7 037 départs en retraite. Les départs en retraite dans cette catégorie d’emplois sont inférieurs à ceux prévus dans la LFI (- 883 ETP) et les sorties « autres départs définitifs » et « autres » sont également inférieures à celles prévues en LFI (- 451 ETP). Sur l’ensemble du programme, les sorties réalisées sont inférieures de 1 799 ETP aux sorties prévues dans la LFI notamment du fait d’un nombre de départs en retraite moindre qu’anticipé (-682 ETP) et d'un nombre de départs « autres » et  « autres définitifs » également moindre qu'attendu (-1 117 ETP).
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2018 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 97 -->
 
 ### Entrées réalisées en 2018
 
@@ -3144,7 +3054,6 @@ La rubrique « Services régionaux » regroupe les effectifs des « services dé
 Le nombre d’ETP au 31/12/2018 est supérieur de 326 ETP à celui constaté au 31/12/2017. Cet écart est la conséquence du schéma d’emplois (+110 ETP), des corrections techniques et d’un réajustement technique du nombre de personnel non concerné par le paiement sans ordonnancement préalable. L’écart constaté intègre également une mesure technique visant à préciser le niveau d’entrées des postes d’enseignants stagiaires.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p098-t136 pages=98 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -3201,7 +3110,6 @@ Le montant de la contribution employeur au compte d’affectation spéciale des 
 Le montant de l’allocation de retour à l’emploi (ARE) s’élève à 79 M€. Cette réalisation qui s’établit à 17 M€ au-delà de la prévision s’explique par un raccourcissement du délai de versement de l’allocation de retour à l’emploi aux bénéficiaires du fait du transfert de la gestion de cette indemnisation à Pôle emploi.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2018 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 99 -->
 
 <!-- tableau id=p099-t141 pages=99 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -3260,7 +3168,6 @@ L’indemnité dite de garantie individuelle de pouvoir d’achat, prévue par l
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Les coûts globaux sont calculés à partir du plafond d’emplois de chaque catégorie, sur l’ensemble des dépenses exécutées en 2018, hors prestations sociales et hors heures supplémentaires et vacations du dispositif de l’accompagnement qui peuvent être versées à des personnels émargeant sur les autres programmes de la mission.
 
@@ -3289,7 +3196,6 @@ Ils ont permis de financer, l’extension en année pleine des mesures mises en 
 Dans le cadre des mesures annoncées pour bâtir l'École de la confiance, en faveur des élèves les plus fragiles, l'indemnité de sujétion REP+ est progressivement revalorisée de 3000 € nets annuels. Le premier relèvement de l’indemnité (de 1 167€ bruts) a eu lieu en septembre 2018 pour un coût de 8,6 M€ en 2018.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2018 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 101 -->
 
 ### GRANDS PROJETS TRANSVERSAUX
 
@@ -3315,7 +3221,6 @@ Les effectifs d’élèves de la rentrée scolaire 2017-2018 (métropole, DOM et
 La quasi-totalité de ces dépenses relève du titre 6. Sur les titres 3 et 5, 4 623 033 € ont été consacrés au financement de prestations de services, d’acquisition de matériels informatiques (serveurs et micro-ordinateurs) et d’études, 57 161 € au versement de subventions pour charges de service public à différents établissements. Les transferts directs aux EPLE permettent de couvrir les dépenses pédagogiques restant à la charge de l’État, conformément au 5° de l’article L.211-8 du code de l’éducation. L’État a la charge des dépenses de fonctionnement à caractère direc tement pédagogique dans les collèges, les lycées et les établissements d’éducation spéciale, dont celles afférentes aux ressources numériques, incluant les contenus et les services, spécifiquement conçues pour un usage pédagogique, ainsi que de la fourniture des manuels scolaires dans les collèges et les établissements d’éducation spéciale et des documents à caractère pédagogique à usage collectif dans les lycées professionnels. Outre l’achat de manuels scolaires, les subventions versées aux EPLE permettent notamment l’achat des carnets de correspondance destinés aux élèves de collège, le remboursement des frais de stage en entreprise (hébergement et restauration) pour les élèves sous statut scolaire des lycées professionnels, accueillis en entreprise dans le cadre de leur formation, le remboursement au Centre français d’exploitation du droit de copie (CFC) des droits liés à la reproduction des œuvres protégées. Dans le cadre du plan numérique, le rattachement par voie de fonds de concours de crédits en provenance de l’action « Innovation numérique pour l’excellence éducative » (INEE) du programme d’investissements d’avenir (PIA) a permis de verser aux collèges publics sélectionnés 6 470 163 € au titre du financement des ressources numériques. Par ailleurs, 345 683 €issus de cette même action PIA ont été consacrés à l’expérimentation Profan qui se déroule dans les lycées professionnels volontaires de certaines académies.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### Subvention pédagogique à la Polynésie française : 5,56 M€
 
@@ -3362,7 +3267,6 @@ Les frais de déplacement ont pour objet d’indemniser, notamment, les personne
 L’augmentation du nombre de services partagés, notamment en collège, a une incidence sur les consommations des actions 01, 02, 03 et 05 (11 717 941 € contre 11 846 000 € ouverts en LFI).
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2018 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 103 -->
 
 Les dépenses imputées sur les actions 08 et 12 correspondent à des frais de déplacement de personnels exerçant des missions itinérantes (personnels d'orientation et d'inspection) et s’élèvent à 9 280 818 €. Les dépenses imputées sur les autres actions, soit 633 241 €, concernent des missions ponctuelles qui ont fait l’objet de remboursement auprès des personnels.
 
@@ -3405,12 +3309,10 @@ CNED : 44 901 € ONISEP : 39 431 €
 Par ailleurs, des subventions ont été versées à des opérateurs extérieurs à la mission mais concourant à des actions pédagogiques du programme : Instituts d’études politiques : 100 000 € (action 02) ENS (Paris, Lyon, Cachan) : 131 875 € (action 10)
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Des subventions ont, en outre, été versées à l'Université Grenoble Alpes au titre du financement du dispositif « Lire et apprendre en 6e » : 43 174 € (action 1), ainsi qu’à l’Université Paris 5 pour le développement de recherches et de dispositifs en ligne menés par le Centre international de formation à distance des maîtres (CIFODEM) dans les domaines de la maîtrise du langage, de l'apprentissage de la lecture et des mathématiques : 10 000 € (action 01). Enfin, des subventions ont été également versées à des établissements n’entrant pas dans la catégorie des opérateurs, tels que des groupements d’intérêt public (GIP) ou des groupements d’établissements publics locaux d’enseignement (GRETA).
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2018 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 105 -->
 
 <!-- tableau id=p105-t161 pages=105 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -3446,14 +3348,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### ANALYSE DES RÉSULTATS
 
 L’essentiel des consommations de ce programme s’effectue en AE = CP. Néanmoins, des engagements tardifs notamment relatifs aux crédits pédagogiques et à la formation sont intervenus en fin de gestion. Cela se traduit, chaque année, par un différentiel de la consommation en AE et en CP dont le volume n’est pas prévisible mais reste très marginal.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2018 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 107 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3497,7 +3397,6 @@ Par ailleurs, des subventions pour charges de service public ont été versées 
 La consommation au titre des transferts aux ménages et des transferts aux entreprises correspond à des dépenses pédagogiques, enregistrées à tort sur cette catégorie de dépenses. Les transferts aux collectivités territoriales correspondent, d’une part, à la subvention versée à la Polynésie française à hauteur de 2 499 109 € pour ce qui concerne les dépenses liées à l’enseignement général et technologique au collège (cf. autres coûts synthétiques transversaux), aux transferts directs aux EPLE pour le financement des crédits pédagogiques à hauteur de 47 244 190 € et au versement de subventions aux communes, aux départements et aux régions à hauteur de 15 300 €.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Les transferts aux autres collectivités recouvrent les droits d’auteur à hauteur de 596 424 € (bien que concernant l’ensemble des enseignements du second degré, cette dernière dépense est imputée sur une seule action), ainsi que l’opération « La main à la pâte » à hauteur de 163 000 €.
 
@@ -3540,7 +3439,6 @@ En outre, des subventions pour charges de service public ont été versées pour
 Des dépenses d’investissement ont été réalisées pour un montant de 37 804 € en AE et en CP. Elles concernent l’achat de matériels techniques. Ce montant est comptabilisé dans les crédits pédagogiques (cf. autres coûts synthétiques).
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2018 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 109 -->
 
 <!-- tableau id=p109-t151 pages=109 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -3580,7 +3478,6 @@ Frais de déplacement : 816 272 € (cf. coûts synthétiques transversaux).
 Les autres dépenses de fonctionnement, soit 980 585 €, correspondent à des marchés et conventions d’études ainsi qu’à des achats de micro-ordinateurs, serveurs et matériels informatiques.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p110-t151 pages=110 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -3618,7 +3515,6 @@ Frais de déplacement : 5 774 € (cf. coûts synthétiques transversaux).
 Les autres dépenses correspondent principalement à une subvention versée au Réseau CANOPE au titre du soutien au centre national de ressources pour l’alternance en apprentissage.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2018 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 111 -->
 
 <!-- tableau id=p111-t151 pages=111 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -3664,7 +3560,6 @@ Les autres dépenses de fonctionnement correspondent à des dépenses pédagogiq
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Les transferts aux collectivités territoriales correspondent, d’une part, à la subvention versée à la Polynésie française à hauteur de 388 000 € pour ce qui concerne les dépenses liées à l’enseignement professionnel sous statut scolaire (cf. autres coûts synthétiques transversaux) et aux transferts directs aux EPLE pour le financement des crédits pédagogiques à hauteur de 690 431 €. Les transferts aux autres collectivités correspondent à des subventions versées à des établissements publics et à des associations qui apportent localement leur concours à des activités pédagogiques.
 
@@ -3703,7 +3598,6 @@ Les autres dépenses de fonctionnement correspondent à diverses dépenses péda
 Cette action regroupe les crédits consacrés aux besoins éducatifs dans le cadre de la prévention et du traitement des difficultés scolaires (dispositifs relais, SEGPA et EREA), de l’intégration des primo arrivants, de la scolarisation des élèves malades ou handicapés et de l’enseignement à l’extérieur de l’EPLE. Concernant les dispositifs relais, les crédits imputés sur l’action 06 ont été versés aux EPLEà hauteur de 716 628 € (classes relais), à des GIP à hauteur de 16 500 € (classes relais), et à des associations pour un montant de 1 214 409 € (ateliers relais). Au cours de l’année 2017 - 2018, près de 8 542 élèves ont fréquenté 427 dispositifs relais (298 classes, 119 ateliers et 10 internats relais).
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2018 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 113 -->
 
 Les autres transferts correspondent à des actions pour l’intégration des élèves primo-arrivants, la scolarisation des élèves malades ou handicapés et l’enseignement extérieur à l’EPLE. Le niveau de consommation de crédits constaté sur la seule action 06 ne reflète pas la réalité des moyens effectivement consacrés à l’ensemble de ces dispositifs, la dépense liée aux classes relais et aux SEGPA étant en grande partie intégrée à l’enveloppe globalisée versée aux établissements supports, notamment sur l’action 01 « Enseignement en collège ».
 
@@ -3749,7 +3643,6 @@ Mission de lutte contre le décrochage scolaire : Les dépenses réalisées au t
 - transferts aux autres collectivités territoriales dont groupements d’intérêt public : 850 467 €.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Ingénieurs pour l’école : Le dispositif « Ingénieurs pour l’école » (IPE) a bénéficié d’une subvention de 1 800 000 €. Ce dispositif, cofinancé par l’État et par des entreprises publiques et privées, a pour objet de permettre à des élèves de bénéficier de l’expérience professionnelle apportée par des ingénieurs et cadres d’entreprises. Le montant versé correspond à celui prévu en LFI. De même, l’association « Réseau national des entreprises au service de l’égalité des chances dans l’éducation » a bénéficié d’une subvention de 108 000 €.
 
@@ -3789,7 +3682,6 @@ Polynésie française : 8 716 € (cf. coûts synthétiques transversaux).
 Transfert à une collectivité territoriale au titre de frais de déplacement : 1 000 €.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2018 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 115 -->
 
 <!-- tableau id=p115-t162 pages=115 -->
 - **Titre** : ACTION N° 09 Formation continue des adultes et validation des acquis de l'expérience
@@ -3843,7 +3735,6 @@ Au titre des transferts aux autres collectivités, il s’agit essentiellement d
 Les dépenses de formation effectuées sur le hors titre 2 ont augmenté globalement de près de 7 % par rapport à 2017.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 L’écart entre la prévision et la consommation s’explique notamment par la poursuite des efforts de rationalisation des frais d’organisation liées aux priorités retenues par les académies en matière de frais de déplacement et de crédits pédagogiques (cf. autres coûts synthétiques transversaux).
 
@@ -3892,7 +3783,6 @@ Les autres dépenses d'intervention (682 223 €) correspondent pour l'essentiel
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2018 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 117 -->
 
 <!-- tableau id=p117-t162 pages=117 -->
 - **Titre** : ACTION N° 12 Pilotage, administration et encadrement pédagogique
@@ -3939,7 +3829,6 @@ Transfert à un GIP au titre de frais de déplacement : 10 000 €.
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PROGRAMME 230 -->
 
 # Vie de l'élève
 
@@ -3955,7 +3844,6 @@ Transfert à un GIP au titre de frais de déplacement : 10 000 €.
 <!-- /sommaire -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Vie de l'élève Programme n° 230 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3968,12 +3856,10 @@ Les deux objectifs du programme « Vie de l’élève » requièrent, dans chaqu
 Le premier objectif du programme « Vie de l’élève », « Faire respecter l’école, améliorer le climat scolaire et favoriser l’apprentissage de la responsabilité et de la citoyenneté », vise notamment la prévention et le traitement de l’absentéisme, de la violence entre élèves et vis-à-vis des personnels, ainsi que la dynamisation de la vie scolaire par une plus grande implication personnelle et collective des élèves, en particulier des lycéens dans les conseils de vie lycéenne. L’absentéisme, mesuré à partir de 4 demi-journées d’absence non justifiées dans le mois (indicateur 1.1) a diminué en janvier 2018 au collège (2,9 % ; -0,7 point), au lycée d’enseignement général et technologique (5,7 % ; -1,3 point) et au lycée professionnel (15,4 % ; -1,3 point). S’agissant des actes de violence grave signalés par les chefs d’établissement (indicateur 1.2), le taux moyen de signalements pour 1 000 élèves en 2017-2018 diminue au collège (13,9 ‰ ; -0,4 point) et au lycée professionnel (22,3 ‰ ; -2,9 points) mais augmente au lycée d’enseignement général et technologique (7,2 ‰ ; +1,2 point). La prévention du harcèlement entre élèves, qui concerne tous les milieux sociaux et tous les types d’établissement, est une priorité ministérielle. La journée nationale « Non au harcèlement », le premier jeudi du mois de novembre, rappelle les enjeux constants de prévention et de formation des personnels au repérage et à la prise en charge des situations.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2018 RAPPORT ANNUEL DE PERFORMANCES Programme n° 230 Vie de l'élève 121 -->
 
 Ces formations sont assurées par un réseau de 1 500 formateurs académiques et 310 référents harcèlement, départementaux et académiques, qui accompagnent les écoles et établissements. La campagne nationale de communication a porté en 2018 sur le cyberharcèlement à caractère sexiste et sexuel. Afin de rendre les élèves acteurs de cette prévention, 5 000 lycéens référents ont été formés pour sensibiliser leurs camarades et une extension au collège est engagée. Le concours « Non au harcèlement », qui permet de distinguer des affiches et vidéos conçues par les élèves et les personnels des établissements scolaires, comporte depuis 2016 un prix spécial sur le harcèlement sexiste et sexuel et un prix cyber est proposé pour la session 2018-2019 ; la cinquième édition en 2017-2018 a mobilisé près de 39 000 participants. Chaque école, chaque établissement se dote d’un plan de prévention du harcèlement et d'un programme d'actions engageant l'ensemble de la communauté éducative. L'éducation à la sexualité est mise en œuvre selon des modalités adaptées à chaque âge (circulaire ministérielle 2018-111 du 12 septembre 2018). Il est essentiel d'éduquer au respect du corps et de lutter contre l'exposition à la pornographie. Depuis la rentrée scolaire 2018, chaque établissement nomme un référent égalité. Une campagne de sensibilisation contre les agissements LGBTphobes « tous égaux, tous alliés » a été lancée en janvier 2019. Le soutien des écoles et établissements qui s’engagent dans la démarche d’amélioration du climat scolaire est assuré par les groupes académiques et départementaux dédiés, les ressources pédagogiques en ligne et les applications d’utilisation locale dont le déploiement est accompagné par la mission ministérielle chargée de la prévention et de la lutte contre les violences en milieu scolaire. Dans le cadre de la sécurisation des écoles et établissements, la formation des cadres, notamment des chefs d'établissement, se poursuit en partenariat avec le ministère de l'Intérieur. Les équipes mobiles de sécurité (EMS) leur apportent également leur concours. L’encouragement à la prise de responsabilité des élèves dans les instances dédiées à leur expression les prépare à devenir des citoyens conscients des principes et des règles qui fondent la démocratie. Alors qu'en 2018, les instances lycéennes étaient renouvelées aux niveaux académique (CAVL) et national (CNVL), les élections des délégués des conseils de vie lycéenne (CVL), organisées en octobre au terme des semaines de l’engagement, montrent un taux de participation (indicateur 1.3) en légère baisse (38,3 %, -0,6 point). L’implication croissante des chefs d’établissement et des personnels est déterminante pour promouvoir et soutenir les initiatives des élèves, dans les lycées comme dans les collèges où ont été institués les conseils de la vie collégienne. Le second objectif du programme « Vie de l’élève », « Promouvoir la santé des élèves et contribuer à améliorer leur qualité de vie », souligne que la santé, dans ses dimensions physique, psychique, sociale et environnementale, constitue un facteur important de la réussite éducative, car les inégalités de santé s’installent très précocement et peuvent peser sur les performances scolaires. Les enseignements et les actions engagées dans le cadre de la promotion de la santé et du bien-être relèvent aussi de la mission d’éducation à la citoyenneté de l’école. Cet objectif rend compte également des aides aux élèves en situation de handicap visant à favoriser leur inclusion scolaire et à améliorer leur qualité de vie. Les élèves bénéficient d’un parcours éducatif de santé, de la maternelle au lycée. Ce parcours précise ce qui concerne spécifiquement les élèves à besoins éducatifs particuliers du fait de leur situation sociale, d’une situation de handicap ou de maladie chronique. Les conventions signées entre les recteurs d’académie et les directeurs des agences régionales de santé permettent d’identifier des territoires et des publics prioritaires. L'effectivité de la visite médicale de 6e année est particulièrement nécessaire pour les élèves scolarisés en éducation prioritaire (indicateur 2.1). Les réalisations de 2018 (65 % en REP+ et 58 % en REP) sont en nette progression, avec une prévision 2018 atteinte en REP+. La promotion de la santé à l’école vise la qualité de vie en milieu scolaire et le bien-être des élèves. L'indicateur 2.2 « Qualité de vie perçue des élèves de troisième » est renseigné à partir de l'enquête quadriennale Health Behaviour in School-aged Children (HBSC) et d'une enquête spécifique réalisée selon la même méthodologie. Les résultats de l'enquête HBSC de 2018 montrent une amélioration notable concernant les déclarations de brimades subies, apparentées au harcèlement.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Vie de l'élève Programme n° 230 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 La qualité de vie scolaire de près de 338 000 élèves en situation de handicap scolarisés dans les écoles et établissements publics et privés sous contrat à la rentrée 2018 repose notamment sur les réponses apportées à leurs besoins d'accompagnement, en termes d’aide humaine et de matériel pédagogique adapté (indicateur 2.3). Avec une hausse annuelle de 13,9 % des prescriptions d’aide humaine des commissions des droits et de l’autonomie des personnes handicapés à fin décembre 2018 (12,3 % en 2017 et 11,3 % en 2016), pour une progression de 5 % du nombre d’élèves en situation de handicap scolarisés, l’augmentation des moyens humains alloués par l’institution scolaire a permis d’accroître fortement le nombre d’élèves bénéficiant d’une aide humaine (+15,1 %), plus que l’année précédente (+11,6 %) : le taux de couverture des prescriptions atteint ainsi 93 %, soit la cible en hausse fixée pour 2018. Afin de couvrir l’ensemble des besoins et mieux accompagner les élèves en situation de handicap, 3 584 ETP d'accompagnants supplémentaires ont été déployés à la rentrée scolaire 2018 et les AESH en dispositif collectif interviennent désormais auprès de l'ensemble des élèves bénéficiant d'une prescription d'aide humaine, notamment dans le cadre des pôles inclusifs d'accompagnement localisés (PIAL). L’effectif total mobilisé au titre de l’accompagnement des élèves en situation de handicap a, compte tenu des quotités de travail des personnels concernés, atteint 61 742 ETP fin décembre 2018 et poursuivra sa hausse en 2019. Une école plus inclusive contribue également à la réduction des inégalités scolaires ayant pour origine des inégalités sociales. A ce titre, un élève du second degré sur quatre bénéficie d'une bourse de collège ou de lycée, dont les montants ont été revalorisés en 2016 (+10 % au lycée) et 2017 (+25 % au collège). La hausse de la dotation des fonds sociaux des EPLE se poursuit. Le téléservice bourses, généralisé en 2017 à l’ensemble des académies pour les bourses de collège de l'enseignement public, a été étendu aux bourses de lycée en 2018 : il simplifie les démarches des familles, accélère le traitement des dossiers et permet aux établissements, dont le travail est allégé, de mieux accompagner certaines familles.
 
@@ -3996,7 +3882,6 @@ La qualité de vie scolaire de près de 338 000 élèves en situation de handica
 ### INDICATEUR 2.3 Taux de couverture des prescriptions des commissions des droits et de l’autonomie des personnes handicapées pour la scolarisation des élèves en situation de handicap
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 230 Vie de l'élève 123 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4049,7 +3934,6 @@ Champ : enseignement public, France métropolitaine et DOM.
 Mode de calcul : L’enquête SIVIS (système d’information et de vigilance sur la sécurité scolaire) est réalisée auprès d’un échantillon représentatif d’établissements du second degré (1 330 EPLE). Le champ de l’enquête SIVIS inclut l’enseignement privé depuis la rentrée 2012, mais le faible taux de réponse des établissements ne permet pas d’intégrer ces données dans les résultats.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Vie de l'élève Programme n° 230 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 Les critères d’appréciation pour l’enregistrement d’un acte donné dans l’application web, notamment pour les violences entre élèves, limitées aux actes les plus graves, sont précisément définis au regard des circonstances et des conséquences de l’acte (motivation à caractère discriminatoire, situation de harcèlement, etc.). Ils permettent de limiter la part de subjectivité des responsables d’établissement, qui ne peut être totalement écartée. Par l’atteinte grave qu’ils représentent pour l’institution scolaire, tous les incidents impliquant un personnel de l’établissement sont retenus. Les réalisations de 2018 correspondent à l’année scolaire 2017-2018.
 
@@ -4086,7 +3970,6 @@ Faire respecter l’école, améliorer le climat scolaire et favoriser l’appre
 L’indicateur 1.1 mesure le manquement à l’obligation scolaire constitué à partir de quatre demi-journées d’absence non justifiées par mois. Les établissements doivent suivre toutes les absences des élèves et prendre contact avec les familles pour rétablir l’assiduité. Le taux d’absentéisme, mesuré au mois de janvier 2018, baisse au collège (2,9 % ; -0,7 point), au lycée d’enseignement général et technologique (5,7 % ; -1,3 point) et au lycée professionnel (15,4 % ; -1,3 point). L'ensemble des prévisions de 2018 sont ainsi atteintes ou dépassées. Cette baisse doit toutefois être nuancée au regard des données de l’enquête réalisée par la DEPP, reposant sur le taux d'absentéisme calculé en moyenne annuelle des taux mensuels de septembre à mai, qui fait quant à elle apparaître une augmentation de +0,5 point au collège et au LEGT et de +2,4 points au LP. L’absentéisme de plus de 10 demi-journées d’absence non justifiées par mois (absentéisme lourd) a également augmenté, en moyenne annuelle de septembre 2017 à mai 2018 : en LP (de 4,4 % à 4,9 %), en LEGT (de 1,5 % à 1,7 %) et en collège (de 0,5 % à 0,7 %).
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 230 Vie de l'élève 125 -->
 
 L’absentéisme d’un enfant ou d’un adolescent peut être lié à des difficultés scolaires, y compris de climat scolaire, ou résulter de problèmes familiaux, sociaux ou de santé. Les dispositifs relais (classes, ateliers et internats relais) accueillent temporairement des élèves en voie de déscolarisation et désocialisation, pour leur permettre de reprendre un parcours de formation générale, technologique ou professionnelle dans des conditions plus satisfaisantes. En 2017-2018, environ 8 500 élèves ont effectué au moins un séjour dans l'un des dispositifs relais (298 classes, 119 ateliers et 9 internats).
 
@@ -4107,7 +3990,6 @@ Si la part des atteintes aux biens et la consommation d'alcool, de stupéfiants 
 L’enquête nationale de climat scolaire et de victimation réalisée au printemps 2018 auprès de 30 000 lycéens des secteurs public et privé sous contrat (52 % de réponses) permet de compléter les données de l'enquête SIVIS. L'opinion des lycéens sur le climat scolaire est très majoritairement positive (94 %). Au regard de l'enquête de 2015, une dégradation est observée concernant leur perception d'être en sécurité aux abords et dans le lycée, leur sentiment de violence à l'intérieur de l'établissement et leurs relations avec les enseignants ; à l'inverse, la part d'opinions positives augmente concernant les relations avec les personnels de la vie scolaire (conseillers principaux d'éducation et assistants d'éducation) et les autres adultes du lycée.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Vie de l'élève Programme n° 230 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 Plus d'un lycéen sur trois a été victime, au cours de l'année scolaire, d'un vol de fournitures scolaires (35,8 %). La proportion est similaire pour la mise à l'écart (35,2 %), ces atteintes constituant les deux plus fréquentes. Près d'un lycéen sur cinq déclare avoir subi au moins une atteinte par téléphone ou sur internet, une proportion en augmentation.
 
@@ -4145,7 +4027,6 @@ Source des données : MENJ – DGESCO.
 Champ : enseignement public, France métropolitaine et DOM.
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 230 Vie de l'élève 127 -->
 
 Mode de calcul :
 
@@ -4187,7 +4068,6 @@ Proportion d’élèves qui trouvent les exigences scolaires excessives : calcul
 Proportion d’élèves déclarant avoir été brimés au moins une fois au collège au cours des deux derniers mois : question unique précédée d’une définition des brimades avec 5 possibilités de réponse allant de « pas de brimades » à « plusieurs fois par semaine ». En 2018, le terme de brimade a été remplacé par celui de harcèlement, désormais largement utilisé en contexte scolaire et présent dans toutes les enquêtes de climat scolaire et de victimation.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Vie de l'élève Programme n° 230 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 Les valeurs de réalisation de 2018 correspondent à l'enquête quadriennale HBSC, réalisée au printemps 2018, dans le cadre du protocole EnCLASS conduit en collège et en lycée ; celles de 2016 et 2017 correspondent aux données de l’enquête spécifique « France » réalisée au printemps 2016, pour la première fois en ligne.
 
@@ -4231,7 +4111,6 @@ La mission de promotion de la santé à l’école a été réaffirmée par la l
 L’indicateur 2.1 mesure, depuis le PAP 2018, la « proportion d’élèves des écoles en éducation prioritaire ayant bénéficié d’une visite médicale dans leur 6e année ». Cet indicateur tient compte des dispositions de l'arrêté du 3 novembre 2015, qui a fixé la périodicité et le contenu des visites médicales (donc assurées par un médecin) et de dépistage obligatoires au cours de la 6e et de la 12e année de l’enfant.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 230 Vie de l'élève 129 -->
 
 La progression des réalisations de 2018 (65 % en REP+ et 58 % en REP), avec une prévision de 2018 atteinte en REP+, traduit l'enjeu prioritaire de la mise en place du parcours « santé-accueil-éducation », qui vise notamment à rendre effective la visite médicale de l'enfant avant 6 ans, pour réduire les inégalités de santé dès le plus jeune âge. En attendant le déploiement du système d'informations associé à l'outil ministériel Esculape, les résultats de 2018 reposent sur les remontées d'une partie des académies. Un travail interministériel est en cours, lancé en septembre 2018 par les deux ministres concernés.
 
@@ -4252,7 +4131,6 @@ L'expérimentation de pôles inclusifs d'accompagnement localisés (PIAL), en 20
 Le taux de couverture des prescriptions de mise à disposition de matériels pédagogiques adaptés, qui répondent aux besoins particuliers d’enfants déficients sensoriels ou moteurs scolarisés, baisse en 2018 (80 %, -1,2 point), à un niveau inférieur de 2 points à la prévision, dans un contexte de hausse annuelle des prescriptions des CDAPH.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Vie de l'élève Programme n° 230 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4307,7 +4185,6 @@ Le taux de couverture des prescriptions de mise à disposition de matériels pé
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 230 Vie de l'élève 131 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4354,7 +4231,6 @@ Le taux de couverture des prescriptions de mise à disposition de matériels pé
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Vie de l'élève Programme n° 230 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p132-t237 pages=132 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4394,7 +4270,6 @@ Le taux de couverture des prescriptions de mise à disposition de matériels pé
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 230 Vie de l'élève 133 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4450,7 +4325,6 @@ Le taux de couverture des prescriptions de mise à disposition de matériels pé
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Vie de l'élève Programme n° 230 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p134-t305 pages=134 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -4469,7 +4343,6 @@ Le taux de couverture des prescriptions de mise à disposition de matériels pé
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 230 Vie de l'élève 135 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES3
 
@@ -4502,7 +4375,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^4]: 4 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2018 ou 2017) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Vie de l'élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4557,7 +4429,6 @@ L’écart entre le PLF et la LFI, soit -899 058 € en AE et en CP s’explique
 [^139]: 139 700
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 137 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -4598,7 +4469,6 @@ Concernant le hors titre 2, des arrêtés de rattachement de fonds de concours o
 Au titre de l’année 2018, la mise en réserve des crédits a été effectuée sur la base d’un taux fixé à 0,5 % sur les dotations de titre 2 et à 3 % sur les dotations hors titre 2. Une mise en réserve de 0,5 % a été appliquée à certaines dotations du hors titre 2 assimilables à des dépenses de personnel : rémunération des assistants d’éducation, des auxiliaires de vie scolaire, des contrats aidés, des MI-SE affectés en Polynésie française et des personnels techniques territoriaux mis à disposition de Mayotte.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Vie de l'élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Sur le titre 2, la réserve de précaution (CAS et hors CAS Pensions), soit un montant de 12 514 136 € en AE et CP, a été entièrement dégelée. Sur le hors titre 2, la réserve, qui s’est élevée à 42 549 945 € en AE et CP, a été partiellement dégelée dans le cadre de la fin de gestion, à hauteur de 25 981 751 €. Le solde a été annulé dans le cadre de la loi n° 2018-1104 du 10 décembre 2018 de finances rectificative pour 2018.
 
@@ -4638,7 +4508,6 @@ Précisions méthodologiques - Les réalisations retracées dans ces tableaux, e
 - Les « corrections techniques » (colonne 8) prennent en compte notamment les changements de périmètre opérés dans les décomptes par catégorie d'emplois entre 2017 et 2018. Ces changements de périmètre font l’objet, lorsqu’il s’agit d’un mouvement pérenne, de corrections techniques dans la LFI 2019.
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 139 -->
 
 - Le « Total schéma d'emplois », correspond à la somme de la réalisation de l'EAP du schéma d’emplois 2017 sur 2018 (colonne 9) et de la réalisation de l'impact du schéma d'emplois 2018 sur 2018 (colonne10).
 
@@ -4679,7 +4548,6 @@ Les entrées sont supérieures de 104 ETP aux prévisions de la LFI. Cette diff�
 Le solde des entrées et des sorties sur ce programme est inférieur de – 9 ETP par rapport à la LFI.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Vie de l'élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -4724,7 +4592,6 @@ L’action 01 « Vie scolaire et éducation à la responsabilité » comprend la
 Nombre d’apprentis pour l’année scolaire 2017-2018 17
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 141 -->
 
 <!-- tableau id=p141-t138 pages=141 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -4788,7 +4655,6 @@ Le montant de l'allocation de retour à l’emploi (ARE) s'élève à 14,5 M€.
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Vie de l'élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 La ligne « Impact des mesures de transferts et de périmètre 2018/2017 » correspond à la mise en œuvre de transformation de CUI-CAE en AESH (+176,6 M€).
 
@@ -4835,7 +4701,6 @@ Les coûts globaux sont calculés à partir du plafond d’emplois de chaque cat
 2,3 M€ ont été consommés pour l'ensemble des mesures de revalorisation du programme 230, dont 1,6 M€ pour la mise en œuvre du protocole Parcours professionnels, carrières et rémunérations (PPCR). Dans le cadre des mesures annoncées pour bâtir l'École de la confiance, en faveur des élèves les plus fragiles, l'indemnité de sujétion REP+ est progressivement revalorisée de 3000 € nets annuels. Le premier relèvement de l’indemnité (de 1 167€ bruts) a eu lieu en septembre 2018 pour un coût de 0,7 M€ en 2018.
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 143 -->
 
 ### GRANDS PROJETS TRANSVERSAUX
 
@@ -4895,12 +4760,10 @@ Deux catégories de personnels assurant des missions d’accompagnement des él�
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Vie de l'élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Les crédits versés à l’Agence de services et de paiement (ASP) en 2018, soit 431,9 M€, recouvrent les subventions au titre des engagés de service civique (19,1 M€), des contrats aidés (229,4 M€), et les crédits du fonds de soutien au développement des activités périscolaires dans 1er degré (183,4 M€). Les subventions pour charges de service public versées par le programme s’élèvent à 58 K€. Il s’agit de subventions attribuées aux établissements publics de la Comédie française pour un montant de 45 000 € et de l’Institut national d’histoire de l’art (INHA) pour un montant de 12 500 €.
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 145 -->
 
 <!-- tableau id=p145-t161 pages=145 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -4936,14 +4799,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Vie de l'élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### ANALYSE DES RÉSULTATS
 
 L’essentiel des consommations sur ce programme s’effectue en AE=CP. Néanmoins des engagements tardifs peuvent intervenir en fin de gestion, ce qui se traduit chaque année par un différentiel de la consommation en AE et CP de faible volume.
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 147 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4979,7 +4840,6 @@ La prévision 2018 était estimée à 20 330 000 € ; la dépense a été réal
 - les cotisations : 4 442 723 € ont été payés aux URSSAF pour assurer les élèves au titre des accidents du travail pendant le temps scolaire.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Vie de l'élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Autres dépenses de fonctionnement : 2 131 767 €. Ces autres dépenses correspondent principalement aux dispositifs suivants :
 
@@ -5012,7 +4872,6 @@ Prévues en LFI 2018 pour un montant de 1 378 867 680 €, les dépenses d’int
 - le contentieux pour les contrats aidés pour un montant de : 842 747 €, – l’indemnisation du chômage des emplois jeunes (hors frais de gestion) : 39 400 €,
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 149 -->
 
 - les versements au titre de l'indemnisation des volontaires du service civique : 18 920 076 €, – les subventions versées aux EPLE au titre de la vie collégienne et lycéenne : 690 467 €, – l’éducation à la santé et à la citoyenneté : 1 075 218 €, – les dépenses de formation et de déplacement des assistants d'éducation pour un montant de : 111 676 €, – la formation des contrats aidés, partiellement imputée sur cette action à hauteur de 4 002 808 € (cf. coûts synthétiques transversaux), – le remboursement de la rémunération des MI-SE de la Polynésie française : 4 592 000 €.
 
@@ -5035,7 +4894,6 @@ Prévus sur cette action en fonctionnement, ces crédits ont été versés aux E
 Pour l’année scolaire 2017-2018, l’agrément a été porté à 20 000 volontaires. Durant cette année scolaire, 15 249 volontaires ont été recrutés par les EPLE. L’organisme d’accueil doit servir aux volontaires une prestation nécessaire à leur subsistance, leur équipement, leur hébergement ou leur transport. Cette prestation, dont le montant mensuel est fixé à 107,58 € par volontaire depuis le 1er février 2017, est versée par l’intermédiaire de l’ASP. Le montant de la subvention versée par le ministère à l’ASP à ce titre s’élève au total à 19 128 197 € dont 208 121 € de frais de gestion imputés en dépenses de fonctionnement.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Vie de l'élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### Subventions versées aux EPLE au titre de la vie collégienne et lycéenne : 1 765 685 €
 
@@ -5084,7 +4942,6 @@ Un montant de -10 570 € a été imputé par erreur sur cette catégorie.
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 151 -->
 
 Prévues à hauteur de 2 790 296 €, les dépenses d’intervention s’élèvent, après correction des erreurs d'imputation, à 2 507 157 € ; elles concernent les subventions attribuées aux villes autonomes.
 
@@ -5124,7 +4981,6 @@ Les dépenses de fonctionnement s’élèvent à 17 759 621 € et concernent es
 Prévue en LFI à hauteur de 16 500 000 €, la dépense s’élève à 12 862 652 €, 5 973 438 € ont été affectés à l’acquisition de matériels adaptés pour les élèves du premier degré et 6 889 214 € pour ceux du second degré.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Vie de l'élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Au cours de l'année scolaire 2017-2018, dans l’enseignement public, 35 638 élèves ont bénéficié d’un équipement adapté, soit une augmentation de +10 % par rapport à l'année scolaire 2016-2017.
 
@@ -5154,7 +5010,6 @@ Par ailleurs, les académies ont fait le choix de verser en crédits d’interve
 Depuis la rentrée 2017, les titulaires de contrats aidés recrutés sont principalement chargés de missions d’accompagnement des élèves en situation de handicap en milieu scolaire ordinaire. Les dépenses concernent principalement la prise en charge par le ministère d’une partie de la rémunération des personnels, correspondant à 6 447 € annuels par contrat, conjointement avec le ministère chargé de l’emploi. La LFI 2018 prévoyait une dotation de 212 866 335 €. Au titre de l'année 2018, une subvention de 226 635 711 € a été versée à l’ASP, en charge de la gestion financière des contributions servies aux EPLE employeurs pour le compte du ministère. En incluant les frais de gestion imputés en fonctionnement pour un montant de 2 719 628 €, la dépense totale s’élève à 229 355 339 €.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 153 -->
 
 Sur l’année 2018, il a été dénombré un effectif moyen annuel de 42 245 contrats aidés, dont 37 628 pour l’enseignement public et 4 617 pour l’enseignement privé.
 
@@ -5194,7 +5049,6 @@ Les dépenses hors titre 2 exécutées au titre de l’action 04, retraitées de
 Les dépenses de fonctionnement corrigées des erreurs d'imputation s’élèvent à 1 677 631 €. Elles correspondent aux frais de déplacement des assistants de service social (cf. coûts synthétiques transversaux).
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Vie de l'élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p154-t151 pages=154 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -5248,7 +5102,6 @@ En gestion 2018, les versements de subvention aux établissements publics au tit
 Les dépenses hors titre 2 exécutées au titre de l’action 05, retraitées des erreurs d’imputation, s’élève à 18 334 470 €.
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 155 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -5302,7 +5155,6 @@ En LFI, la prévision de dépense au titre des frais de fonctionnement était de
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Vie de l'élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### Subvention au titre des internats de la réussite : 6 431 987 € compte tenu des erreurs d'imputation
 
@@ -5345,7 +5197,6 @@ Les dépenses de fonctionnement s’élèvent à 547 142 €concernent principal
 - Subventions versées aux associations intervenant au titre de l’accompagnement éducatif : 489 642 € Une somme de 489 642 € a été attribuée, sous forme de subventions, aux associations qui signent des conventions avec les académies dans le cadre de la prise en charge des activités de l’accompagnement éducatif dans les domaines sportif, artistique et culturel.
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 157 -->
 
 <!-- tableau id=p157-t151 pages=157 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -5385,7 +5236,6 @@ Depuis l’année scolaire 2015-2016, cet accompagnement financier est subordonn
 Le décret n° 2017-1108 du 27 juin 2017 est venu assouplir les conditions d'organisation de la semaine scolaire en permettant aux communes de choisir une organisation du temps scolaire sur quatre jours. Le nombre de communes ayant opté pour cette organisation à la rentrée 2018 a eu pour effet une forte réduction du montant consacré au versement de l'acompte 2018-2019 (16,68 M€) à comparer au montant de l'acompte 2017-2018 (77,58 M€) soit une diminution de 60,9 M€.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Vie de l'élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Ce montant ne couvre pas strictement le tiers du montant total des aides qui seront versées au titre de la campagne 2018-2019. En effet, une partie des communes et des OGEP, pour des raisons techniques, bénéficieront d’un versement unique (comprenant à la fois l’acompte et le solde) en 2019.
 
@@ -5420,7 +5270,6 @@ Cette enveloppe intègre les subventions attribuées aux associations sportives,
 Une subvention attribuée à l’Union sportive de l’enseignement du premier degré (USEP) est intégrée à la CPO de la Ligue de l’enseignement.
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 159 -->
 
 <!-- tableau id=p159-t114 pages=159 -->
 | ASSOCIATIONS | Montant total CPO | AE | CP |
@@ -5474,7 +5323,6 @@ Une subvention attribuée à l’Union sportive de l’enseignement du premier d
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PROGRAMME 139 -->
 
 # Enseignement privé du premier et du second degrés
 
@@ -5490,7 +5338,6 @@ Une subvention attribuée à l’Union sportive de l’enseignement du premier d
 <!-- /sommaire -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Enseignement privé du premier et du second degrés Programme n° 139 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -5507,7 +5354,6 @@ Le premier objectif du programme 139 s’inscrit donc dans la perspective d’as
 Cette priorité est donnée aux premières années de la scolarité obligatoire alors qu’est désormais mesuré le nouvel indicateur « Proportion d’élèves maîtrisant, en fin de CE2, les principales composantes du domaine 1 " les langages pour penser et communiquer " du nouveau socle commun » (indicateur 1.1). Les évaluations triennales permettant de mesurer les performances des élèves conformément aux nouveaux programmes et à la nouvelle organisation des cycles ne sont pas applicables aux élèves en fin de CE2 en 2018. La prochaine évaluation diagnostic des acquis des élèves en français et mathématiques organisée en fin de CE2 aura lieu en 2020 et portera sur le nouveau « socle commun de connaissances, de compétences et de culture »  qui est  entré en vigueur à compter de la rentrée 2016. L’indicateur « Proportion d’élèves maîtrisant, en fin de 6ème, les principales composantes du domaine 1 " les langages pour penser et communiquer " du nouveau socle commun » (indicateur 1.2) fait apparaître des performances inférieures aux prévisions 2018. Cela se vérifie au niveau de la maîtrise de la langue française à l’oral et à l’écrit, avec un résultat de 89,8 % contre une prévision 2018 à 94 %. Concernant la maîtrise des langages mathématiques, scientifiques et informatiques en revanche, les résultats sont proches de la prévision (86,9 % contre une prévision 2018 à hauteur de 88 %).
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2018 Enseignement privé du premier et du second degrés RAPPORT ANNUEL DE PERFORMANCES Programme n° 139 163 -->
 
 La proportion d’élèves en retard à l’entrée en 6ème (indicateur 1.4) poursuit une baisse continue et accentuée en 2018, passant de 6,9 % en 2016, à 5,8 % en 2017 et à 5,3 % en 2018 (résultat approchant la prévision fixée pour 2018 au PAP 2019 soit 5 %).
 
@@ -5524,7 +5370,6 @@ La loi de finances initiale pour 2018 n’a prévu aucune création d’emplois 
 Enfin, la loi n° 2005-102 du 11 février 2005 pour l’égalité des droits et des chances, la participation et la citoyenneté des personnels handicapées a permis de développer la scolarisation en milieu ordinaire pour les élèves en situation de handicap qui sont inscrits dans une classe sous contrat. Le détail des données relatives à la réalisation 2018 du « taux de couverture des notifications d’affectation en ULIS écoles » et du « taux de couverture des notifications d’affectation en ULIS » (indicateur 4.1) fait état d’une nette amélioration du taux de couverture des notifications d’affectation en ULIS écoles (86,7 % en 2018 contre 84,9 % en 2017), tandis que le taux de couverture des notifications d’affectation en ULIS baisse légèrement (84 % en 2018 contre 85,3 % en 2017) sous l’effet d’une augmentation du nombre de notifications d’affectation en ULIS à satisfaire.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Enseignement privé du premier et du second degrés Programme n° 139 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 <!-- tableau id=p164-t182 pages=164 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -5552,7 +5397,6 @@ Enfin, la loi n° 2005-102 du 11 février 2005 pour l’égalité des droits et 
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement privé du premier et du second degrés Programme n° 139 165 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5595,7 +5439,6 @@ L’évaluation standardisée des niveaux scolaires CE1, CM2, troisième, dans c
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Enseignement privé du premier et du second degrés Programme n° 139 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 Commentaires techniques
 
@@ -5664,7 +5507,6 @@ Pour les élèves de CM2, c’est donc une part de redoublants et non un taux de
 Cet indicateur a été supprimé au PAP 2019.
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement privé du premier et du second degrés Programme n° 139 167 -->
 
 ### INDICATEUR 1.4 Proportion d'élèves venant du privé et entrant en sixième avec au moins un an de retard
 
@@ -5714,7 +5556,6 @@ Les indicateurs 1.3 (taux de redoublement) et 1.4 (proportion d’élèves venan
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Enseignement privé du premier et du second degrés Programme n° 139 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 Commentaires techniques
 
@@ -5766,7 +5607,6 @@ STI2D : sciences et technologies de l’industrie et du développement durable.
 ST2S : sciences et technologies de la santé et du social.
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement privé du premier et du second degrés Programme n° 139 169 -->
 
 ### INDICATEUR 2.3 Taux d'accès au diplôme correspondant des élèves ou apprentis inscrits en première année d'un cycle de formation
 
@@ -5818,7 +5658,6 @@ En ce qui concerne l’apprentissage, les réalisations de l’année N ne sont 
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Enseignement privé du premier et du second degrés Programme n° 139 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 Commentaires techniques
 
@@ -5863,7 +5702,6 @@ Conformément à l’article L.121-1 du code de l’éducation modifié par la l
 La réalisation 2018 du sous-indicateur concernant la proportion de filles en terminale STI2D (6,9 %) est supérieure à la réalisation 2017 (+0,7 point), tandis que le sous-indicateur concernant la proportion de filles en terminale professionnelle des spécialités de la production (11,5 %) reste stable par rapport à la réalisation 2017 (11,5 %). Dans le même temps, la réalisation 2018 de la proportion de garçons en terminale ST2S (13,1 %) augmente (+0,7 point), de même que de la proportion de garçons en terminale professionnelle des spécialités plurivalentes sanitaires et sociales (8,9 % avec +0,8 point). Ces résultats prouvent, malgré une tendance positive, qu’il convient de poursuivre l’effort engagé en matière de formation de l’ensemble des personnels et de prendre en compte l’égalité dans toutes les dimensions, dans tous les enseignements, dans les processus d’orientation et à tous les niveaux de la politique éducative.
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement privé du premier et du second degrés Programme n° 139 171 -->
 
 Ces priorités pourront s’appuyer sur la mise en œuvre du « parcours Avenir » et sur l’enrichissement régulier des outils pour l’égalité entre les filles et les garçons, leviers qui doivent également contribuer à augmenter les taux d’accès au diplôme correspondant des élèves ou apprentis inscrits en première année d’un cycle de formation (indicateur 2.3). En 2018, les résultats de cet indicateur ont légèrement diminué sur le baccalauréat général et technologique. Alors que ce taux d’accès a progressé chaque année depuis 2006, il a baissé de 0,6 point en 2018 à 90,2 % contre 90,8 % en 2017.
 
@@ -5884,7 +5722,6 @@ L’efficacité du second degré se mesure également à sa capacité à faire r
 Dans les établissements d’enseignement privés sous contrat, la fluidité des parcours se stabilise, comme en témoignent les taux de redoublement de la sixième à la seconde générale et technologique globalement  en augmentation (indicateur 2.4). La proportion d’élèves entrant en troisième avec au moins un an de retard (indicateur 2.5) continue  à diminuer de manière significative (10,4 % en 2018 contre 12 % en 2017). Pour favoriser cette fluidité des parcours, l’article D.331-62 du code de l’éducation prévoit que le redoublement ne peut être décidé par le chef d’établissement qu’à titre exceptionnel. Depuis 2018, le dispositif de prévention et d’accompagnement de la mise en œuvre du redoublement est déployé afin d’identifier et de résoudre les difficultés d’apprentissage le plus tôt possible (décret n°2018-119 du 20 février 2018 relatif au redoublement). Ainsi, des mesures d’accompagnement pédagogique sont mises en place en cours d’année scolaire lorsque des difficultés importantes d’apprentissage sont détectées. Le redoublement ne peut intervenir que lorsque ces mesures n’ont pas permis de résoudre les difficultés constatées, et après une phase de dialogue avec les élèves concernés et leurs représentants légaux.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Enseignement privé du premier et du second degrés Programme n° 139 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### OBJECTIF N° 3
 
@@ -5933,7 +5770,6 @@ Biais possibles : Il s’agit des bacheliers inscrits dans un établissement d�
 - Taux de poursuite dans les 4 principales filières de l'enseignement supérieur des nouveaux bacheliers issus de familles appartenant à des PCS défavorisées Source des données : MENJ – MESRI – DEPP, MESRI – DGESIP – DGRI SIES. Champ : bacheliers des établissements publics et privés sous contrat de France métropolitaine + DOM (hors ceux qui relèvent du ministère de l'agriculture).
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement privé du premier et du second degrés Programme n° 139 173 -->
 
 Mode de calcul : Il s’agit des bacheliers inscrits dans un établissement d’enseignement supérieur l'année suivant l’obtention du baccalauréat dans une des quatre filières principales : université, IUT, STS ou CPGE ayant un parent appartenant à la catégorie PCS défavorisée. La PCS est celle du candidat au moment de l’inscription au baccalauréat. Les PCS défavorisées correspondent aux modalités ouvriers, retraités (ouvriers et employés), chômeurs et autres personnes sans activité professionnelle.
 
@@ -5988,7 +5824,6 @@ Numérateur : bacheliers professionnels, par voie scolaire ou par voie d'apprent
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Enseignement privé du premier et du second degrés Programme n° 139 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 Commentaires techniques
 
@@ -6011,7 +5846,6 @@ La circulaire n° 2013-0012 du 18 juin 2013 a eu pour objet de présenter les mo
 L’écart de pourcentage entre les jeunes en situation d’emploi, 7 mois après leur sortie du lycée selon le diplôme, et les 25-49 ans en situation d’emploi (indicateur 3.2) confirme, comme dans la plupart des pays de l’OCDE, que « les taux d’emploi sont les plus élevés chez les individus hautement qualifiés » (Regards sur l’éducation, 2014). Toutefois en 2018, ces écarts de pourcentages ont globalement diminué. L’écart de pourcentages augmente légèrement de 0,3 point pour les non diplômés, tandis qu’ils se résorbent de 1,9 point pour les titulaires d’un diplôme national du brevet ou d’un certificat de formation générale, de 2,5 points pour les titulaires d’un CAP ou d’un BEP, de 1,5 point pour les titulaires d’un baccalauréat professionnel, et de 0,9 point pour les titulaires d’un BTS, sous l'influence de la conjoncture économique plus favorable à l'emploi. Reste que si les écarts sont relativement faibles pour les titulaires d’un BTS (-12,6 points), ils sont très élevés pour les non diplômés (-57,3 points). Le niveau d’études reste donc déterminant pour l’entrée dans le monde du travail, en particulier pour les jeunes dont le taux de chômage était encore de 18,8 % de la population active pour les 15-24 ans à la fin du 4e trimestre 2018 (source : INSEE).
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement privé du premier et du second degrés Programme n° 139 175 -->
 
 Par ailleurs, le niveau de formation et de diplôme demeure toujours déterminant dans l’insertion des apprentis. Quel que soit le niveau de formation, quitter le système éducatif après avoir obtenu le diplôme préparé demeure déterminant pour l’insertion des jeunes. En moyenne, en février 2017, 69 % des jeunes ayant suivi des études de niveau CAP à BTS ont un emploi, dont la moitié à durée indéterminée, soit quatre points de plus qu’en 2016 (source note d’information DEPP n° 18.08 de mai 2018). À cet égard, l’engagement d’un processus de transformation et valorisation de la voie professionnelle devrait faciliter l’insertion professionnelle des jeunes à l’issue de leur scolarité secondaire, en la rendant plus lisible et mieux articulée avec les attentes du monde économique.
 
@@ -6053,7 +5887,6 @@ Sous-indicateurs 2 et 5 : le nombre de notifications d’affectation en ULIS éc
 Sous-indicateurs 3, 6, 7 et 8 : les proportions d’élèves en situation de handicap parmi les élèves sont calculées ainsi : 100 X nombre d’élèves en situation de handicap / nombre total d’élèves. Ces proportions connaissent un plafond mécanique, lié à la part de ces élèves dans la population globale ; elles sont donc données pour information et ne sauraient être assorties d’un ciblage.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Enseignement privé du premier et du second degrés Programme n° 139 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### INDICATEUR 4.2 Taux de remplacement (des congés maladie ou maternité)
 
@@ -6112,14 +5945,12 @@ L’accueil des élèves en situation de handicap en milieu scolaire est un él�
 Le détail des données relatives à la réalisation 2018 du « taux de couverture des notifications d’affectation en ULIS écoles » et du « taux de couverture des notifications d’affectation en ULIS » (indicateur 4.1) fait état d’une nette amélioration du taux de couverture des notifications d’affectation en ULIS écoles (86,7 % en 2018 contre 84,9 %), tandis que le taux de couverture des notifications d’affectation en ULIS baisse (84 % en 2018 contre 85,3 % en 2017). Ce dernier résultat peut être nuancé au regard de la forte augmentation du nombre de notifications d’affectation en ULIS à traiter : 5 030 en 2018 contre 4 638 en 2017.
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement privé du premier et du second degrés Programme n° 139 177 -->
 
 La capacité des établissements de l’enseignement privé à remplacer les maîtres absents est mesurée par l’indicateu r 4.2, qui n’est pas renseigné dans le présent document, du fait d’une refonte de la méthodologie de calcul de cet indicateur, dans un souci de fiabilisation des données et d’amélioration de l’analyse, comme indiqué au PAP 2019.
 
 Les moyens de l’enseignement privé demeurent répartis équitablement sur l’ensemble du territoire (indicateur 4.3) : 23 académies sur 30 se situent dans les limites préconisées pour garantir un taux d’encadrement comparable à la moyenne nationale du secteur. La réalisation reste stable sans atteindre la prévision actualisée.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Enseignement privé du premier et du second degrés Programme n° 139 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -6162,7 +5993,6 @@ Les moyens de l’enseignement privé demeurent répartis équitablement sur l�
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement privé du premier et du second degrés Programme n° 139 179 -->
 
 <!-- tableau id=p179-t256 pages=179 lignes="Prévision LFI 2018|Consommation 2018" -->
 - **Titre** : 2018 / CRÉDITS DE PAIEMENT
@@ -6201,7 +6031,6 @@ Les moyens de l’enseignement privé demeurent répartis équitablement sur l�
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Enseignement privé du premier et du second degrés Programme n° 139 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -6239,7 +6068,6 @@ Les moyens de l’enseignement privé demeurent répartis équitablement sur l�
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement privé du premier et du second degrés Programme n° 139 181 -->
 
 <!-- tableau id=p181-t256 pages=181 lignes="Prévision LFI 2017|Consommation 2017" -->
 - **Titre** : 2017 / CRÉDITS DE PAIEMENT
@@ -6275,7 +6103,6 @@ Les moyens de l’enseignement privé demeurent répartis équitablement sur l�
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Enseignement privé du premier et du second degrés Programme n° 139 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p182-t237 pages=182 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -6311,7 +6138,6 @@ Les moyens de l’enseignement privé demeurent répartis équitablement sur l�
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement privé du premier et du second degrés Programme n° 139 183 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -6348,7 +6174,6 @@ Les moyens de l’enseignement privé demeurent répartis équitablement sur l�
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6399,7 +6224,6 @@ Les moyens de l’enseignement privé demeurent répartis équitablement sur l�
 227
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2018 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 185 -->
 
 <!-- tableau id=p185-t138 pages=185 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -6440,7 +6264,6 @@ Concernant le hors titre 2, la mise en réserve initiale s’est élevée à 7 2
 En 2018, une mesure de fongibilité asymétrique, du titre 2 vers le hors-titre 2, a été mise en œuvre pour un montant de 227 € en AE et en CP. Cette mesure était destinée au remboursement des organismes gestionnaires des écoles chargées de l’accueil des élèves au titre du droit d’accueil prévu par la loi n° 2008-790 du 20 août 2008 sur le service minimum d’accueil.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p186-t157 pages=186 -->
 - **Titre** : EMPLOIS ET DÉPENSES DE PERSONNEL
@@ -6488,7 +6311,6 @@ Les principaux facteurs d’explication de l’écart à la LFI (-2010 ETPT, soi
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2018 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 187 -->
 
 ### RÉPARTITION DES EFFECTIFS
 
@@ -6529,7 +6351,6 @@ Globalement, les entrées réalisées sont inférieures de 531 ETP aux prévisio
 Les enseignants affectés dans des établissements d’enseignement qui ne constituent pas des opérateurs de l’État sont imputés dans la rubrique « Services régionaux ». Le nombre d’ETP au 31/12/2018 est inférieur de 681 ETP à celui constaté au 31/12/2017. Cet écart est la conséquence du schéma d’emplois (-303 ETP), des corrections techniques et d’un réajustement technique du nombre de personnel non concerné par le paiement sans ordonnancement préalable.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p188-t136 pages=188 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -6575,7 +6396,6 @@ La subvention versée par le ministère de l’éducation nationale et de la jeu
 Le montant correspondant aux allocations de retour à l’emploi (ARE) s’élève à 31,4 M€, soit une réalisation supérieure de 9,0 M€ à la LFI. Ceci s’explique par le raccourcissement du délai de versement de l’allocation dû au transfert de gestion de l’indemnisation à Pôle Emploi, effectif depuis 2017. Le montant de la contribution employeur au titre du compte d’affectation spéciale des pensions a été de 41,6 M€ dont 41,4 M€ au titre des pensions civiles et 0,2 M€ au titre des allocations invalidité des personnels (41,2 M€ en 2017). Cette cotisation concerne uniquement les enseignants titulaires de l’enseignement public exerçant dans l’enseignement privé, soit environ 1 371 agents.
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2018 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 189 -->
 
 <!-- tableau id=p189-t167 pages=189 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -6631,7 +6451,6 @@ La ligne « Autres » de la rubrique « Autres variations des dépenses de perso
 L’indemnité de garantie individuelle du pouvoir d’achat (GIPA), prévue par le décret n°2008-539 du 6 juin 2008 modifié, a été versée à 4 874 agents pour un coût de 2,4 M€ cotisations comprises.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p190-t136 pages=190 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -6667,7 +6486,6 @@ Ils ont permis de financer l’extension en année pleine des mesures mises en �
 Par ailleurs, le  taux de promotion à la hors classe des professeurs des écoles a été relevé par arrêté du 17 juillet 2018 modifiant l'arrêté du 30 juin 2009 fixant les taux de promotion dans les corps des personnels enseignants, d'éducation et d'orientation du premier et du second degré relevant du ministre chargé de l'éducation nationale.
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2018 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 191 -->
 
 <!-- tableau id=p191-t161 pages=191 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -6703,14 +6521,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### ANALYSE DES RÉSULTATS
 
 L’essentiel des consommations de ce programme s’effectue en AE=CP. Néanmoins, des engagements tardifs peuvent intervenir en fin de gestion, ce qui se traduit chaque année par un différentiel de la consommation en AE et CP dont le volume n’est pas prévisible mais reste très marginal.
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2018 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 193 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -6751,7 +6567,6 @@ L’essentiel des consommations de ce programme s’effectue en AE=CP. Néanmoin
 <!-- /tableau -->
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p194-t162 pages=194 -->
 - **Titre** : ACTION N° 05 Enseignement professionnel sous statut scolaire
@@ -6800,7 +6615,6 @@ L’essentiel des consommations de ce programme s’effectue en AE=CP. Néanmoin
 <!-- /tableau -->
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2018 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 195 -->
 
 La consommation retracée ici correspond à une erreur d’imputation.
 
@@ -6840,7 +6654,6 @@ Ces dépenses ont progressé de 22 % par rapport à 2017 (4 423 585  €).
 <!-- /tableau -->
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -6886,7 +6699,6 @@ Pour l’année scolaire 2017-2018 et compte tenu de la revalorisation des taux,
 - 656 € pour un élève en lycée professionnel.
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2018 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 197 -->
 
 La dépense au titre du forfait d’externat est inférieure de 4,5 M€ à la LFI. Cet écart s’explique, outre la moindre hausse des effectifs, par une variation de leur répartition réelle entre les divers taux ainsi que par un effet de la revalorisation des taux 2017 en 2018 moins important que prévu.
 
@@ -6933,7 +6745,6 @@ En application de la convention portant concession de l’enseignement primaire 
 La loi du 13 août 2004 prévoit que l’État prend en charge les droits de reproduction par reprographie à usage pédagogique d’œuvres protégées dans les écoles élémentaires et maternelles. Le montant de la redevance a été fixé par le contrat pour la période 2017-2020, signé le 22 décembre 2016 avec le Centre français d’exploitation du droit de copie (CFC) et la Société des éditeurs et auteurs de musique (SEAM).
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 La prise en charge de ces droits pour les établissements privés sous contrat du premier degré, en application de la règle de parité, s’est élevée en 2018 à 1 023 680 € en AE et en CP, conformément aux crédits inscrits en loi de finances initiale.
 
@@ -6972,7 +6783,6 @@ La prise en charge de ces droits pour les établissements privés sous contrat, 
 Lorsque l’enseignement est interrompu du fait d’une grève, l’accueil des élèves, dont l’organisation est régie par la loi n° 2008-790 du 20 août 2008, est financé par des mesures de fongibilité du titre 2 vers le hors titre 2. En 2018, une dépense effective de 226 € en AE et CP a été financée par un mouvement de fongibilité de 226 €.
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2018 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 199 -->
 
 <!-- tableau id=p199-t162 pages=199 -->
 - **Titre** : ACTION N° 10 Formation initiale et continue des enseignants
@@ -7013,7 +6823,6 @@ Conformément aux crédits inscrits en loi de finances, cette dotation comprend 
 Ainsi, les associations de formation des maîtres ont bénéficié d’une subvention de 37,2 M€ consacrée à des actions d’adaptation au poste liée à l’évolution des métiers (perfectionnement, exercice de responsabilités) et de développement ou d’acquisition de nouvelles qualifications (préparation d’un diplôme, bilan de compétences, reconversion). Cette subvention a permis d’assurer la formation de 144 764 maîtres à raison de 32 000 journées de formation environ. Elle a été versée à hauteur de 96 % à FORMIRIS, fédération des associations pour la formation et la promotion professionnelles dans l’enseignement catholique, qui, en 2017-2018, a assuré la formation de 139 000 maîtres à raison de 27 783 journées de formation. Par ailleurs, 400 576 € ont été destinés au financement de la formation continue en Nouvelle-Calédonie.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p200-t162 pages=200 -->
 - **Titre** : ACTION N° 11 Remplacement
@@ -7066,7 +6875,6 @@ La dépense se décompose de la manière suivante :
 Ces dépenses d’action sociale financent les aides mises en place au bénéfice des personnels des établissements d’enseignement privés sous contrat dans les domaines de la restauration (participation aux prix des repas servis dans les restaurants administratifs), du soutien à la vie personnelle et familiale (participation à la couverture des risques sociaux ou d’aides ménagères à domicile), des vacances, de la culture et des loisirs (participation au financement des séjours à l’étranger, loisirs, activités sportives et culturelles).
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2018 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 201 -->
 
 ### Contrôles médicaux obligatoires : 446 265 € en AE et 446 205 € en CP
 
@@ -7084,7 +6892,6 @@ Les visites médicales obligatoires de contrôle, d’expertise et d’embauche 
 L’exécution retracée ici correspond à une erreur d’imputation. Ces crédits sont détaillés dans les crédits pédagogiques de l’action 9.
 
 <!-- p. 203 -->
-<!-- entete-page: PROGRAMME 214 -->
 
 # Soutien de la politique de l'éducation nationale
 
@@ -7101,7 +6908,6 @@ L’exécution retracée ici correspond à une erreur d’imputation. Ces crédi
 <!-- /sommaire -->
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Soutien de la politique de l'éducation nationale Programme n° 214 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -7124,7 +6930,6 @@ Le programme « Soutien de la politique de l’éducation nationale » porte les
 - du développement du numérique éducatif (soit 32,75 M€ en CP) mis en œuvre par le ministère et ses opérateurs, avec le concours du Secrétariat général pour l’investissement (SGPI) et des collectivités territoriales. L’exercice 2018 a vu s’approfondir l’ensemble des chantiers pour développer les pratiques et les usages du numérique dans les classes et les établissements scolaires afin que les élèves acquièrent les compétences numériques leur permettant de vivre et de travailler dans une société où ces technologies occupent une place majeure. Les actions se sont concentrées sur l’accompagnement du développement des équipements et de la diffusion des ressources (banques de ressources numériques pour l’école- BRNE), ainsi que sur l’assistance à la maîtrise d’ouvrage pour la mise en œuvre du projet GAR (Gestionnaire des accès aux ressources, opéré par le GIP Renater) dont l’objectif est de créer un environnement de confiance pour l’utilisation de ressources personnalisées par les élèves et les enseignants ;
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2018 RAPPORT ANNUEL DE PERFORMANCES Soutien de la politique de l'éducation nationale Programme n° 214 205 -->
 
 - de la prévention du décrochage scolaire et du suivi des décrocheurs dans le cadre du plan “Tous mobilisés pour vaincre le décrochage scolaire ”. Ce plan favorise une coopération renforcée sur le terrain de tous les partenaires concernés, avec une coordination associant l’ensemble des acteurs au service de la prévention et de la prise en charge des jeunes et les travaux de la recherche. La mise à disposition d’outils interministériels (tels que le site « reviensteformer.gouv.fr », la plateforme « masecondechance.fr » et l’application « monorientationenligne.fr ») favorise la détection des jeunes décrocheurs et améliore le suivi d’un retour en formation.
 
@@ -7155,7 +6960,6 @@ Cette démarche, qui place l’agent au cœur du dispositif, répond notamment a
 - interagir avec l’environnement institutionnel de l’éducation nationale, pour faciliter les mobilités par l'identification des viviers et des débouchés.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Soutien de la politique de l'éducation nationale Programme n° 214 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 Le ministère a privilégié, pour cette année 2018-2019, la voie de l’expérimentation pour que les académies puissent adapter le dispositif aux réalités sociales et territoriales de leurs ressorts, notamment l’articulation des prestations du conseiller mobilité carrière (CMC) en matière d’accompagnement de la mobilité et de son interaction avec les personnels chargés de la GRH de proximité. Le déploiement général de la GRH de proximité sera effectif à la rentrée 2019. Par ailleurs, d’autres chantiers ont été ouverts en 2018 :
 
@@ -7186,7 +6990,6 @@ Les principales mesures conduites en 2018 sont les suivantes :
 - la démarche de rationalisation immobilière du MENJ (12,8 m² de surface utile nette / agent en 2018) en lien avec la direction de l’immobilier de l’État, la mise aux normes et la pérennisation du patrimoine, financées à partir des différents programmes dédiés à l’immobilier (P 214 et P 723), se sont poursuivies en 2018 (indicateur 3.3). Ainsi, en 2018 les opérations immobilières de rationalisation les plus significatives ont porté sur le relogement dans une cité administrative (1 125 m²) de la DSDEN de Châteauroux (département de l’Indre, académie d’Orléans-Tours) auparavant en location, la densification de la DSDEN de Saint-Brieuc (département des Côtes-d’Armor, académie de Rennes), l’aménagement et la mise en service de salles d’examen au sein de locaux du CNED pour les académies de Toulouse et de Grenoble, et l’intégration de l’atelier Canopé dans les locaux du rectorat de Nantes.
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2018 RAPPORT ANNUEL DE PERFORMANCES Soutien de la politique de l'éducation nationale Programme n° 214 207 -->
 
 - la maîtrise des coûts par une politique d’achat, en lien avec les orientations de la direction des achats de l’État (DAE), développée au niveau national et local, qui répond, dans le cadre de plans d’actions achats, à un triple objectif de rationalisation de la fonction et du processus d’achat, de la performance économique, et de responsabilité économique, sociale et environnementale. L’articulation entre l’organisation centrale et déconcentrée de la fonction achats au MENJ ainsi que la professionnalisation des acheteurs contribuent à accroître le potentiel d’économies réalisables (indicateur 3.5) ;
 
@@ -7223,7 +7026,6 @@ Les principales mesures conduites en 2018 sont les suivantes :
 ### INDICATEUR 3.5 Efficience de la fonction achat
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Soutien de la politique de l'éducation nationale Programme n° 214 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -7267,7 +7069,6 @@ Commentaires techniques
 Source des données : MENJ – DGESCO / SG – DGRH / SG – SAAM / SG – DEPP Champ : France métropolitaine, enseignements public et privé pour les examens, France métropolitaine + DOM + COM pour les concours enseignants des 1er et 2nd degrés, public et privé.
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien de la politique de l'éducation nationale Programme n° 214 209 -->
 
 Mode de calcul : Les données relatives aux examens (diplôme national du brevet – DNB, certificat d’aptitude professionnelle / brevet d’études professionnelles – CAP / BEP, baccalauréat, brevet de technicien supérieur – BTS) de l’année N concernent la session N-1, et les données relatives aux concours d’enseignants portent sur la session de l’année N. Les dépenses constitutives du coût des concours comprennent la rémunération des membres de jury, l’indemnisation des frais de déplacement et les frais d’organisation.
 
@@ -7302,7 +7103,6 @@ Les objectifs fixés pour 2018 ont été atteints pour les sous-indicateurs conc
 - la rationalisation du processus de déploiement de la dématérialisation des copies des épreuves écrites des examens et des concours, permettant de limiter les frais de déplacement des membres de jury et les frais de transport des copies, tout en sécurisant l’organisation.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Soutien de la politique de l'éducation nationale Programme n° 214 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 Les résultats 2018 (session 2017) pour les examens des élèves font apparaître, par rapport à l’année précédente, une baisse du coût par candidat présent de 6,4 € (-8,1 %) pour le baccalauréat, de 5,8 € (-6,3 %) pour le brevet de technicien supérieur (BTS) et, dans une moindre mesure, une baisse de 0,3 € (-1,6 %) pour le certificat d’aptitude professionnelle/brevet d’études professionnelles CAP/BEP. Par ailleurs, on note une augmentation de +0,9 € (+29 %) pour le diplôme national du brevet – DNB. L’analyse de ces ratios se présente comme suit :
 
@@ -7327,7 +7127,6 @@ Pour le premier degré, l’indicateur de coût 2018 (184 €) connaît une bais
 Pour le second degré, l’augmentation du coût des concours 2018 par rapport à la session 2017 s’est limitée à 2 %, alors qu’elle était de 12 % entre les sessions 2016 et 2017. Il est à noter que l’indicateur du coût des concours correspond à la prévision du PAP 2019 (340 €). La forte diminution des frais liés aux locaux (-35 % par rapport à 2017) et la diminution continue des effectifs de candidats (-5 % en 2017 et -3 % en 2018) ne compense pas la hausse des frais de déplacement (+17 %) qui devient le premier poste de dépense pour les concours de recrutement du second degré. Cela s’explique par le nombre important de concours dont les épreuves d’admission ont été transférées hors des académies d’Île-de-France afin de raccourcir les délais d’affectation des stagiaires en académie. Cependant, cette hausse devrait être limitée dès 2019 par la mise en œuvre de la correction dématérialisée des copies, entraînant l’abandon progressif de la pratique de la correction « en chapelle » (rassemblement d’un jury de concours en un lieu pour la correction des épreuves écrites).
 
 <!-- p. 211 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien de la politique de l'éducation nationale Programme n° 214 211 -->
 
 ### OBJECTIF N° 2
 
@@ -7368,7 +7167,6 @@ Source des données : MENJ - SG-SAAM / SG-DGRH / SG-DAF Champ : France métropol
 - Les agents considérés comme gérés comprennent l’ensemble des personnels émargeant sur le plafond d’emplois des programmes 139, 140, 141, 230 et 214 relevant de la mission interministérielle « enseignement scolaire » (MIES).
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Soutien de la politique de l'éducation nationale Programme n° 214 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### INDICATEUR 2.3 Part des surnombres disciplinaires
 
@@ -7416,7 +7214,6 @@ Source des données : MENJ – SG-DGRH Champ : Enseignement public, France métr
 Les deux sous-indicateurs du second degré mesurent l’efficacité et l’efficience du remplacement des absences des personnels enseignants d’une durée de 15 jours et plus. Ils sont construits à partir de l’application de gestion des personnels enseignants du second degré (EPP) et de l’entrepôt de données du PIAD (pôle inter académique décisionnel).
 
 <!-- p. 213 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien de la politique de l'éducation nationale Programme n° 214 213 -->
 
 Taux de remplacement des enseignants :
 
@@ -7451,7 +7248,6 @@ Les sureffectifs enregistrés se répartissent globalement comme suit :
 - Le solde se répartit sur les autres disciplines.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Soutien de la politique de l'éducation nationale Programme n° 214 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 La baisse significative des surnombres disciplinaires depuis plusieurs années est le résultat du travail continu mené en lien avec les académies pour améliorer l’adéquation entre prévision de recrutements, répartition géographique des ressources et besoins d’enseignement. Cependant, compte tenu de la complexité de la répartition disciplinaire des enseignements du second degré, la persistance d’un volume frictionnel de surnombre ne peut être écartée.
 
@@ -7468,7 +7264,6 @@ Ainsi, pour le premier degré, le dispositif de remplacement des enseignants a p
 Pour le second degré, l’efficacité de l’utilisation du potentiel de remplacement reste à un niveau élevé (97 %), même s’il connaît une légère baisse par rapport à la réalisation 2017 (97,4 % soit -0,4 points) et à la prévision 2018 (97,5 % soit -0,5 point). Le taux de rendement ou d’optimisation du potentiel de professeurs remplaçants est en hausse par rapport à la réalisation 2017 (91,1 % soit + 1,9 point par rapport à 2017) et à la prévision 2018 (88 % soit +3,1 points). Pour maintenir un taux de rendement élevé, les académies ont eu recours à plusieurs leviers, en particulier l’optimisation du découpage des zones de remplacement et, dans certains cas, la mobilisation des titulaires de zones de remplacement dans les disciplines connexes.
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien de la politique de l'éducation nationale Programme n° 214 215 -->
 
 ### OBJECTIF N° 3
 
@@ -7515,7 +7310,6 @@ Source des données : MENJ – SG-DNE (sources : CHORUS, INDIA REMU, SERACA, tab
 Champ : France métropolitaine + DOM hors Mayotte Mode de calcul : cet indicateur répond à la définition de la circulaire budgétaire n°DF-2PERF-17-3054 du 31 mars 2017 (guide méthodologique de la performance).
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Soutien de la politique de l'éducation nationale Programme n° 214 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 Depuis le PAP 2017, la méthode de calcul du ratio d’efficience bureautique évolue consécutivement au déploiement d’un nouveau référentiel d’activités informatiques au 1er janvier 2016. En effet, dans le cadre de l’objectif d’optimisation des dépenses du système d’information de l’État, la Direction interministérielle du numérique et des systèmes d’information et de communication de l’État (DINSIC), avec l’appui de la direction du budget, souhaite développer des instruments financiers adaptés au pilotage du système d’information. À ce titre, les dépenses informatiques font l’objet d’un suivi précis et rapproché de la DINSIC, qui en anime l’analyse interministérielle, en lien avec les secrétaires généraux des ministères, afin de dégager des objectifs collectifs et déclinés par ministère. Pour rendre opérant ce suivi renforcé au niveau interministériel, l’ensemble des programmes budgétaires concernés a mis en œuvre un référentiel des activités des systèmes d’information et de communication commun. Ainsi, l’indicateur comprend :
 
@@ -7564,7 +7358,6 @@ Depuis janvier 2016, les données utilisées sont extraites de deux nouveaux out
 De plus, l’info-centre de la DIE permettra également d’effectuer des restitutions de CHORUS REFX.
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien de la politique de l'éducation nationale Programme n° 214 217 -->
 
 Du fait du changement d’outil, les prévisions réalisées dans le cadre du PAP 2018 sont donc soumises à une réserve importante.
 
@@ -7615,7 +7408,6 @@ Le projet OPER@ (Outil de pilotage et de rémunération en EPLE)(ex- SI Paie en 
 <!-- /tableau -->
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Soutien de la politique de l'éducation nationale Programme n° 214 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 La réhabilitation des bâtiments pérennes de l’administration centrale du MEN (hors site « Descartes ») porte sur la mise aux normes et la sécurité des sites. Les travaux visent un triple objectif : respect des normes de performance immobilière (dont ratio 10 m²/ agent), suivi des recommandations issues du Grenelle de l’environnement et amélioration des conditions de travail des personnels. La réhabilitation du site « Descartes » de l’administration centrale du MESRI, concerne principalement la mise aux normes (sécurité incendie, électrique et ascenseurs), ainsi que la reconstruction de la façade d’un bâtiment (Langevin). Ces travaux s’inscrivent dans le cadre d’un schéma directeur validé par la préfecture de police de Paris qui définit l’ensemble des opérations à conduire. Ce site comprend un bâtiment (Boncourt) classé aux monuments historiques. Le financement de l’opération est essentiellement assuré par le BOP MENESR du CAS immobilier (P 723) et le programme 214. Dans les services déconcentrés, l’opération à conduire sur le site de l’ancienne école des mines de Nancy permettra de rapprocher les services du rectorat de Nancy-Metz, de la direction des services départementaux de l’éducation nationale de Meurthe-et-Moselle, de la structure CANOPE et de la délégation régionale de l’ONISEP (DRONISEP), ainsi que les circonscriptions d’inspection du premier degré (IEN) nancéiennes. L’opération de regroupement des services du rectorat de la Martinique est abandonnée. En effet, ce projet initial, estimé à 9,7 M€ pour une durée de 3 ans consistant à restructurer l’implantation principale du rectorat de la Martinique (site Terreville), afin de pouvoir regrouper sur ce site les agents installés dans une autre implantation (immeuble Tartenson) qui devait être réalisée d’ici 2016 a connu des évolutions. Il était en effet apparu nécessaire de traiter le confortement sismique du bâtiment. L’opération ne pouvant pas être réalisée en site occupé compte tenu de la nature des travaux, un relogement provisoire des services devait être envisagé. Dans ces conditions le coût global de l’opération s’avérant très élevé, ce projet a été abandonné. Au vu de l’urgence, les services de Tartenson ont été relogés à l’été 2018 dans les locaux de Kerlys en location après labellisation du projet. Un nouveau projet de démolition-construction d’un bâtiment sur le site de Tartenson est à l’étude et sera présenté en CNIP à l’été 2019.
 
@@ -7652,7 +7444,6 @@ Concernant les projets de type « marchés ou assimilés », la méthode de calc
 - le dialogue entre la DAE et chaque ministère permet d’établir un second palier pour l’objectif ministériel d’économie d’achat, portant sur la part des achats du ministère non intégrée dans sa programmation (ex : actions de progrès) et permettant le rapprochement avec l’objectif que devrait porter le ministère au regard de l’objectif global, compte tenu de son poids dans les achats de l’État.
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien de la politique de l'éducation nationale Programme n° 214 219 -->
 
 - l’ajustement de la méthode de calculs des gains achats :
 
@@ -7697,7 +7488,6 @@ En administration centrale, le ratio 2018 s’élève à 1 599 € (contre 1 515
 - Il convient de préciser que les missions exercées par l’administration centrale conduisent à des dépenses pour le compte de l’ensemble du système éducatif, entraînant des écarts entre le ratio en administration centrale et celui en services déconcentrés.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Soutien de la politique de l'éducation nationale Programme n° 214 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 En services déconcentrés , le ratio 2018 s’élève à 1 266 € contre 1 161 € réalisé en 2017 (soit +9 %). L’analyse par composante révèle également une situation contrastée qui est expliquée ci-après :
 
@@ -7734,7 +7524,6 @@ Le ratio « SUN/poste de travail » 2018 (12,8 m²) est inférieur à la réalis
 Par ailleurs, la démarche de rationalisation des implantations et de réduction des surfaces a également porté sur les petites structures, notamment sur le relogement de circonscriptions d’inspection du premier degré (IEN) de Limoux (département de l’Aude, académie de Montpellier) et de la Ferté-Bernard (département de la Sarthe, académie de Nantes) dans des maisons de l’État, et de celles de Remoulins (département du Gard, académie de Montpellier) dans des maisons de services publics. Pour l’administration centrale, le ratio 2018 reste inchangé par rapport au ratio 2017 (14,5 m²) et proche de la prévision actualisée 2018 (14 m²). En effet, la réflexion sur les scénarios de rationalisation du parc immobilier n’était pas aboutie en 2018.
 
 <!-- p. 221 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien de la politique de l'éducation nationale Programme n° 214 221 -->
 
 #### Coûts d’entretien (courant et lourd)
 
@@ -7763,7 +7552,6 @@ Projets informatiques Le détail des coûts et des durées de chacun des grands 
 Le coût (28,1 M€ au PAP 2018, actualisé à 22 M€ depuis le PAP 2019) et la durée globale (9 ans au PAP 2018, réajusté à 10 ans depuis le PAP 2019) du projet « Schéma pluriannuel de stratégie immobilière (SPSI) / administration centrale du MEN » sont inchangés. Pour mémoire, au PAP 2019 ont été réajustés le coût (soit une diminution de 6,1 M€ par rapport à la prévision de 28,1 M€ inscrite au PAP 2018) et la durée (soit une prolongation d’une année par rapport à la prévision de 9 ans depuis le PAP 2014). La diminution du coût s’explique par le report de l’opération d’aménagement du site Régnault (sécurité des parkings, aménagement de certains locaux). Quant à la durée de l’opération, elle est prolongée au regard du calendrier du remplacement des ascenseurs et monte-charges. S’agissant du projet « Réhabilitation du site Descartes » de l’administration centrale du ministère de l’enseignement supérieur, de la recherche et de l’innovation (MESRI), le coût (24,4 M€ depuis le PAP 2017) et la durée globale (13 ans depuis le PAP 2018),sont inchangés, étant rappelé que ces travaux interviennent sur des bâtiments classés. Les objectifs concernent principalement la mise aux normes (sécurité incendie, électrique et ascenseurs), la reconstruction de la façade d’un bâtiment (Langevin) ainsi que l’organisation spatiale et la densification du site de Descartes.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Soutien de la politique de l'éducation nationale Programme n° 214 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 #### 2 – Services déconcentrés
 
@@ -7798,7 +7586,6 @@ Les gains d’achats s’élèvent à 14,65 M€ en 2018 (contre une prévision 
 - la convention-cadre de partenariat entre la DAE et l'UGAP portant sur l’achat de postes de travail fixes et mobiles dans le cadre d'ODICE (OrDInateurs Commandés par l’État) : les MENJ-MESRI enregistrent une économie de 3,95 M€ permise par le regroupement des commandes de postes de travail de 9 ministères et des services du Premier ministre ;
 
 <!-- p. 223 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien de la politique de l'éducation nationale Programme n° 214 223 -->
 
 - le marché de consolidation des infrastructures de sécurité informatique a permis aux ministères d’éviter le renouvellement de ces infrastructures et de générer une économie de 0,46 M€ ;
 
@@ -7811,7 +7598,6 @@ Les gains d’achats s’élèvent à 14,65 M€ en 2018 (contre une prévision 
 Il est à noter que, sur le triennal 2016-2018, le MENJ a atteint chaque année 92 % de son objectif au regard des prévisions actualisées (2016, 2017, 2018).
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Soutien de la politique de l'éducation nationale Programme n° 214 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -7850,7 +7636,6 @@ Il est à noter que, sur le triennal 2016-2018, le MENJ a atteint chaque année 
 <!-- /tableau -->
 
 <!-- p. 225 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien de la politique de l'éducation nationale Programme n° 214 225 -->
 
 <!-- tableau id=p225-t256 pages=225 lignes="Prévision LFI 2018|Consommation 2018" -->
 - **Titre** : 2018 / CRÉDITS DE PAIEMENT
@@ -7885,7 +7670,6 @@ Il est à noter que, sur le triennal 2016-2018, le MENJ a atteint chaque année 
 <!-- /tableau -->
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Soutien de la politique de l'éducation nationale Programme n° 214 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -7919,7 +7703,6 @@ Il est à noter que, sur le triennal 2016-2018, le MENJ a atteint chaque année 
 <!-- /tableau -->
 
 <!-- p. 227 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien de la politique de l'éducation nationale Programme n° 214 227 -->
 
 <!-- tableau id=p227-t256 pages=227 lignes="Prévision LFI 2017|Consommation 2017" -->
 - **Titre** : 2017 / CRÉDITS DE PAIEMENT
@@ -7951,7 +7734,6 @@ Il est à noter que, sur le triennal 2016-2018, le MENJ a atteint chaque année 
 <!-- /tableau -->
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Soutien de la politique de l'éducation nationale Programme n° 214 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p228-t237 pages=228 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -7984,7 +7766,6 @@ Il est à noter que, sur le triennal 2016-2018, le MENJ a atteint chaque année 
 (*) y.c. FDC et ADP
 
 <!-- p. 229 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien de la politique de l'éducation nationale Programme n° 214 229 -->
 
 <!-- tableau id=p229-t237 pages=229 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -7997,7 +7778,6 @@ Il est à noter que, sur le triennal 2016-2018, le MENJ a atteint chaque année 
 <!-- /tableau -->
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Soutien de la politique de l'éducation nationale Programme n° 214 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -8044,7 +7824,6 @@ Il est à noter que, sur le triennal 2016-2018, le MENJ a atteint chaque année 
 <!-- /tableau -->
 
 <!-- p. 231 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien de la politique de l'éducation nationale Programme n° 214 231 -->
 
 <!-- tableau id=p231-t138 pages=231 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
@@ -8103,7 +7882,6 @@ Il est à noter que, sur le triennal 2016-2018, le MENJ a atteint chaque année 
 <!-- /tableau -->
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -8160,7 +7938,6 @@ Il est à noter que, sur le triennal 2016-2018, le MENJ a atteint chaque année 
 [^1]: 1 890 000
 
 <!-- p. 233 -->
-<!-- entete-page: PLR 2018 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 233 -->
 
 L’écart entre le PLF et la LFI s’explique :
 
@@ -8197,7 +7974,6 @@ Le décret n°2018-979 du 12 novembre 2018 portant transfert de crédits pour un
 Le décret n°2018-1129 du 12 décembre 2018 portant transfert de crédits pour un montant de +9 147 € en AE=CP du programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur » vers le programme 214 « Soutien de la politique de l’éducation nationale » de la mission « Enseignement scolaire ». Ces crédits concernent le financement d’un conseiller académique de formation continue de l’enseignement supérieur (CAFCES) en situation de détachement auprès de l’académie de Besançon.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 #### Titre 2 :
 
@@ -8250,7 +8026,6 @@ Les attributions de produits se sont élevés à 2 859 618 € en AE=CP :
 <!-- /tableau -->
 
 <!-- p. 235 -->
-<!-- entete-page: PLR 2018 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 235 -->
 
 Au titre de l’année 2018, la mise en réserve de crédits a été effectuée conformément aux dispositions prévues par la circulaire 1BE-17-3661 du 29 novembre 2017 de la direction du budget :le taux de mise en réserve sur les dotations de titre 2 (dépenses de personnel) a été fixé à 0,5 % et à 3 % sur les dotations des autres titres. La part des subventions pour charges de service public aux opérateurs de l’enseignement scolaire consacrée à la rémunération des personnels a bénéficié d’un taux de mise en réserve de 0,5 %.
 
@@ -8286,7 +8061,6 @@ Pour assurer la gestion de ces dossiers, Pôle emploi facture au ministère de l
 <!-- /tableau -->
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p236-t126 pages=236 -->
 - **Unité** : (en ETPT)
@@ -8335,7 +8109,6 @@ Les personnels du programme « soutien de la politique de l’éducation nationa
 Les sorties sont supérieures aux prévisions de la LFI de 69 ETP en lien avec des départs ‘autres définitifs’ plus importants que prévu.
 
 <!-- p. 237 -->
-<!-- entete-page: PLR 2018 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 237 -->
 
 #### ENTREES REALISEES EN 2018
 
@@ -8381,7 +8154,6 @@ Dans la rubrique ‘autres’ figurent les emplois de l’institut des hautes é
 <!-- /tableau -->
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### RECENSEMENT DU NOMBRE D’APPRENTIS
 
@@ -8445,7 +8217,6 @@ Le montant de la contribution au compte d’affectation spécial des pensions s�
 <!-- /tableau -->
 
 <!-- p. 239 -->
-<!-- entete-page: PLR 2018 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 239 -->
 
 La ligne « débasage de dépenses au profil atypique » correspond notamment à la dépense 2017 liée au paiement de l’indemnité de garantie individuelle du pouvoir d’achat’ (-0,2 M€) et aux rétablissements de crédits (+3,5 M€).
 
@@ -8472,7 +8243,6 @@ Le GVT solde hors CAS pensions s’est élevé à 4,7 M€ et a représenté 0,4
 Les coûts globaux sont calculés à partir du plafond d’emplois de chaque catégorie, sur l’ensemble des dépenses exécutées en 2018, hors prestations sociales et hors heures supplémentaires et vacations du dispositif de l’accompagnement qui peuvent être versées à des personnels émargeant sur les autres programmes de la mission.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p240-t136 pages=240 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -8519,7 +8289,6 @@ La nouvelle trajectoire de développement de 2018 à 2021 prévoit de :
 - Ajouter la certification en langue ;
 
 <!-- p. 241 -->
-<!-- entete-page: PLR 2018 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 241 -->
 
 - Mettre en place Cyclades généralisé dès le palier 9 (session 2021) ;
 
@@ -8576,7 +8345,6 @@ Les enjeux du nouveau projet OPER@ sont les suivants :
 - Faciliter l’intégration des EPLE, utilisant d’autres logiciels, dans le nouveau SI Paie ;
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 - Mettre en place un reporting d’informations à destination des instances décisionnelles ainsi qu’aux différents financeurs ;
 
@@ -8631,7 +8399,6 @@ Ces évolutions ont plusieurs origines :
 Ces évolutions, qui ont fait l’objet d’une évaluation chiffrée par le groupement en charge de la prestation n’ont pas pu faire l’objet d’une inscription au titre du budget voté pour l’exercice 2018. À ce stade du projet, il est envisagé un déploiement d’une phase pilote au premier trimestre 2019 puis de deux vagues successives, une en juin 2019 et l’autre en janvier 2020.
 
 <!-- p. 243 -->
-<!-- entete-page: PLR 2018 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 243 -->
 
 ### SIRHEN
 
@@ -8690,7 +8457,6 @@ Parmi les réalisations 2018, on peut noter :
 <!-- /tableau -->
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Les événements marquants :
 
@@ -8747,7 +8513,6 @@ Les scénarios cibles doivent considérer les invariants suivants :
 <!-- /tableau -->
 
 <!-- p. 245 -->
-<!-- entete-page: PLR 2018 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 245 -->
 
 ### OP@LE
 
@@ -8797,7 +8562,6 @@ Les bénéfices attendus du projet OP@LE sont :
 - une meilleure capacité d’évolution à la réglementation.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p246-t178 pages=246 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -8834,7 +8598,6 @@ En sus des versements aux opérateurs de l’enseignement scolaire, plusieurs su
 - Action 8 : divers versements, au titre du financement de projets numériques, à divers tiers (GIP, universités, école normale supérieure...) : 3,88 M€
 
 <!-- p. 247 -->
-<!-- entete-page: PLR 2018 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 247 -->
 
 <!-- tableau id=p247-t161 pages=247 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -8870,7 +8633,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -8917,7 +8679,6 @@ Ces dépenses de fonctionnement correspondent à un rétablissement de crédits 
 <!-- /tableau -->
 
 <!-- p. 249 -->
-<!-- entete-page: PLR 2018 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 249 -->
 
 ### Frais de déplacement : 916 444 € en AE et 1 004 139 € en CP
 
@@ -8940,7 +8701,6 @@ La réalisation d’études, via des collaborations avec des chercheurs sur des 
 Enfin, le développement et la maintenance des systèmes d’information décisionnels et des bases de données a conduit à des dépenses plus importantes. Ces dernières ont concerné l’évolution de l’application SIFA de remontée des données individuelles sur les apprentis et son maintien en condition opérationnelle. L’outil APAE d’aide au pilotage et d’auto-évaluation des EPLE a également bénéficié d’une évolution de ses fonctionnalités. Par ailleurs, et conformément aux directives des services du Premier ministre, différents projets techniques de remplacement du système commercial Oracle par le logiciel libre PostgreSQL ont été engagés et poursuivis. De plus, des crédits issus du fonds de concours INEE n°1-2-0442 « Investissements d’avenir : innovation numérique pour l’excellence éducative », ont notamment servi au paiement des dépenses engagées et réalisées dans le cadre du projet ELAINE (évaluations du 1er degré) pour un montant de 1 286 074 € en AE et 1 200 189 € en CP.
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p250-t151 pages=250 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -8981,7 +8741,6 @@ Les dépenses d’intervention s’élèvent à 304 723 € en AE=CP. Elles se d
 <!-- /tableau -->
 
 <!-- p. 251 -->
-<!-- entete-page: PLR 2018 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 251 -->
 
 Les dépenses effectuées sur cette action couvrent l’ensemble des opérations de communication et d’information des services centraux et académiques du ministère (enseignement scolaire). Les dépenses de fonctionnement s’élèvent à 4 716 533 € en AE et 3 940 629 € en CP sur le titre 3 et sont réparties comme suit :
 
@@ -9033,7 +8792,6 @@ Les dépenses d’intervention s’élèvent à 12 993 € en AE=CP.
 Les dépenses d’intervention réalisées sur l’action 3 correspondent à divers versements suite à des conventions signées avec des EPLE dans le cadre du concours général 2018, du salon européen de l’éducation 2018, du séminaire « Laïcité », du colloque « Parcours santé » des enfants de 0 à 6 ans, de la présentation de l’évaluation PISA et de la cérémonie des Vœux du ministre aux personnels.
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p252-t162 pages=252 -->
 - **Titre** : ACTION N° 04 Expertise juridique
@@ -9081,7 +8839,6 @@ Les dépenses d’intervention (703 500 € en AE=CP) correspondent aux versemen
 Ces dépenses, du fait de leur nature, ne sont pas budgétées en LFI. C’est ce qui explique l’écart entre la LFI de l’action 4 et son exécution totale.
 
 <!-- p. 253 -->
-<!-- entete-page: PLR 2018 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 253 -->
 
 <!-- tableau id=p253-t162 pages=253 -->
 - **Titre** : ACTION N° 05 Action internationale
@@ -9120,7 +8877,6 @@ Ces dépenses, du fait de leur nature, ne sont pas budgétées en LFI. C’est c
 - le réseau de création et d’accompagnement pédagogiques (CANOPÉ) : Grâce à son appui, un parcours de formation continue sur une plate-forme dédiée aux enseignants a été créé et fait partie du programme de soutien de la coopération française au système éducatif haïtien. De plus, le réseau accompagne également le ministère sénégalais, non seulement dans le domaine de la formation des enseignants, avec la mise en place d’un dispositif national de formation continue hybride, mais aussi dans celui des ressources pédagogiques numériques, conformément à l’accord franco-sénégalais.
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p254-t201 pages=254 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -9160,7 +8916,6 @@ Actions de promotion linguistique et de mobilité en Europe (945 481 € en CP) 
 - Pays d’Asie : poursuite d’un partenariat d’exception entre la France et le Japon, accueil et stage de perfectionnement linguistique d’élèves taïwanais admis en CPGE scientifique et coopération (notamment illustrée par le programme d’implantation d’ateliers de découverte de la langue et de la culture coréennes dans les collèges et lycées français (AFELACC)) ;
 
 <!-- p. 255 -->
-<!-- entete-page: PLR 2018 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 255 -->
 
 - Maghreb (Tunisie, Maroc) : le ministère accompagne la stratégie d’ouverture vers la Méditerranée de l’académie d’Aix-Marseille, qui se décline en actions de coopération opérationnelles et structurelles dans le domaine scolaire et professionnel, avec la Tunisie et le Maroc. Par ailleurs, dans le cadre d’un projet de coopération entre l’académie de Poitiers et le Maroc,des échanges d’expériences et des savoir-faire du monde de l’enseignement et des professionnels de la filière cuir sont encouragés en vue d’élaborer un référentiel commun de compétences et de formation sur le tannage des peaux ;
 
@@ -9190,7 +8945,6 @@ Actions de promotion linguistique et de mobilité en Europe (945 481 € en CP) 
 Corrigée des erreurs d’imputations, l’exécution hors dépenses de personnel de l’action 6 est de 89 842 807 € en AE et 91 134 095 € en CP. En effet, 2 109 310 € en AE et 2 069 339 € en CP ont été imputés à tort sur l’action 6 en lieu et place de l’action 8. Ces dépenses de fonctionnement courant sont détaillées dans l’action 8 « Logistique, système d’information, immobilier ».
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -9235,7 +8989,6 @@ L’écart par rapport à la LFI concerne essentiellement Mayotte. Cette baisse 
 15 742 550 € en CP ont été consommés au titre des concours de recrutement de personnels sur le titre 3. Ces dépenses couvrent les frais de déplacement des jurys (61 %) et les frais d’organisation des concours (39 %). Sur ce montant, la part exécutée par le service interacadémique des examens et concours (SIEC) d’Île-de-France s’élève à 1 964 910 €.
 
 <!-- p. 257 -->
-<!-- entete-page: PLR 2018 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 257 -->
 
 Conformément à la prévision inscrite en LFI 2018 (15,7 M€), le montant de la dépense 2018 au titre des concours est en baisse par rapport à 2017 (16 715 387 €). Ce constat résulte d’une diminution des concours ouverts par le ministère de l’éducation nationale et de la jeunesse, avec une baisse de 14 % du nombre de postes offerts en 2018 par rapport à la session 2017. Depuis la session 2016, en parallèle des sessions de droit commun (dont concours réservés), des concours de recrutement de professeurs des écoles (CRPE) supplémentaires ont été organisés pour l’académie de Créteil et, depuis la session 2018 pour l’académie de Versailles. À cet égard, il convient de souligner la forte évolution des dépenses du SIEC au titre de la location de salles entre 2017 et 2018 (910 244 € en 2018, soit + 22 % par rapport à 2017).
 
@@ -9270,7 +9023,6 @@ Ce montant comprend également la prise en charge de la formation continue sur C
 La dotation initiale a été complétée par des crédits de fonds de concours relatifs à la participation du FIPHFP à l’insertion professionnelle des personnes en situation de handicap et par des attributions de produits provenant de la rémunération de prestations fournies par l’ensemble des services.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 - L’Institut des Hautes Etudes de l’Education et de la Formation - IHEEF (ex ESENESR) (2 797 689 € en AE et 2 792 110 € en CP)
 
@@ -9306,7 +9058,6 @@ Conformément à ce plan, l’ensemble des services centraux et déconcentrés, 
 Le dispositif réglementaire concernant les apprentis prévoit que leur recrutement s’accompagne de la prise en charge du coût de leur formation. Afin d’accompagner la mise en œuvre du plan de développement de l’apprentissage dans la fonction publique de l’État, la direction générale de l’administration et de la fonction publique (DGAFP) a pris en charge une part des coûts de formation des apprentis depuis 2015. Pour 2018, le programme 214 a été bénéficiaire à ce titre d’un transfert de 6 019 372 € depuis le programme 148 « Gestion des finances publiques et des ressources humaines ». Une partie de ce montant (181 872 €) a permis de participer à la formation des apprentis des opérateurs. Par circulaire du 1er août 2018, la DGAFP a annoncé la fin de ce dispositif de cofinancement à compter de 2019.
 
 <!-- p. 259 -->
-<!-- entete-page: PLR 2018 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 259 -->
 
 ### 4/ Action sociale
 
@@ -9358,7 +9109,6 @@ La dépense en CP est en augmentation de 3,9 % par rapport à 2017, mais en dimi
 - diverses autres prestations d’action sociale et dépenses relatives à l’accueil, l’information et le conseil en faveur des personnels.
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 4 389 345 € ont été consacrés à l’aide à la restauration en faveur des personnels. Une distinction est opérée sur les services déconcentrés entre la dépense relative à l’équipement et au fonctionnement des cantines et la prestation repas, seule cette dernière devant être rapportée au nombre de repas. Le coût moyen de l’aide à la restauration en faveur des personnels des services déconcentrés est de 1,50 € en 2018 (contre 1,75 € en 2017). S’agissant des personnels de l’administration centrale, ce coût passe de 6,18 € en 2017 à 7,18 € en 2018.
 
@@ -9393,7 +9143,6 @@ La dépense en CP est en augmentation de 3,9 % par rapport à 2017, mais en dimi
 Corrigées des erreurs d’imputation, les dépenses d’intervention s’élèvent à 2 498 428 € en AE et 2 574 798 € en CP (soit un écart de 1 317 188 € en AE=CP).
 
 <!-- p. 261 -->
-<!-- entete-page: PLR 2018 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 261 -->
 
 Cet écart aux données exécutées dans Chorus s’explique par deux points (les crédits ont été détaillés dans le titre 3) :
 
@@ -9443,7 +9192,6 @@ Le montant total versé sur l’action 7 au titre de subventions pour charges de
 - une participation de 2,64 M€ du ministère au fonctionnement de l’Établissement public du palais de la porte Dorée (EPPPD) pour lequel le ministère de la Culture est chef de file.
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Le montant des subventions versées aux opérateurs de l’enseignement scolaire en gestion 2018 est inférieur de 1,84 M€ au montant prévu en LFI 2018. Cette variation résulte de plusieurs ajustements :
 
@@ -9489,7 +9237,6 @@ Hors dispositifs financés par le FIPHFP, les dépenses 2018 sont ramenées à 7
 Le nombre de missions passe de 56 931 en 2017 à 65 800 en 2018, soit une augmentation de 15,6 % par rapport à 2017.
 
 <!-- p. 263 -->
-<!-- entete-page: PLR 2018 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 263 -->
 
 L’évolution du nombre de missions est liée à la mise en œuvre de plusieurs réformes ayant nécessité l’organisation de consultations et/ou de groupes de travail (poursuite de la création des régions académiques dans le cadre de la réforme territoriale) et des réunions des instances créées en 2013 tels que le Conseil supérieur des programmes (CSP), le Conseil national d’évaluation du système scolaire (CNESCO).
 
@@ -9545,7 +9292,6 @@ Les principaux postes de dépense (CP) sont les suivants :
 La dépense en CP est légèrement inférieure à la prévision inscrite en LFI (- 1,05 M€).
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### 3/ Dépenses d’immobilier (147 260 870 € en AE et 146 514 204 € en CP)
 
@@ -9602,7 +9348,6 @@ La structure de la dépense 2018 est la suivante :
 - l’entretien (des terrains, bâtiments, autres installations…) : 19 %.
 
 <!-- p. 265 -->
-<!-- entete-page: PLR 2018 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 265 -->
 
 ### 4/ Dépenses au titre de l’investissement immobilier (13 648 869 € en AE et 13 527 971 € en CP)
 
@@ -9659,7 +9404,6 @@ Cf. Éléments transversaux au programme partie « Grands projets informatiques 
 <!-- /tableau -->
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### Services applicatifs métiers (11 829 447 € en AE et 11 049 071 € en CP)
 
@@ -9682,7 +9426,6 @@ SI Décisionnel et pilotage (2 766 273 € en AE et 2 749 475 € en CP) : le so
 SI domaine échange (2 095 076 € en AE et 1 513 690 € en CP) : la première version d’EduConnect (brique d’authentification nationale permettant un accès simplifié et unique à l’ensemble des services numériques de l’écosystème éducatif pour tous les élèves, étudiants, responsables légaux, agents et partenaires) a été finalisée puis généralisée en fin d’année 2018 pour le 1er degré. L’articulation avec FranceConnect est venue restructurer le projet, en concentrant les travaux sur l’accès des élèves, tout en s’appuyant sur FranceConnect pour l’accès des responsables d’élèves.
 
 <!-- p. 267 -->
-<!-- entete-page: PLR 2018 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 267 -->
 
 SI Financiers (747 597 € en AE et 742 712 € en CP) : les travaux relatifs à ce domaine ont principalement concerné en 2018 le maintien en conditions opérationnelles du système applicatif d’action sociale (SAXO) et du système d’échanges ministériel (SEM) des flux d’informations entre les applications métier et le progiciel Chorus.
 
@@ -9713,7 +9456,6 @@ Par ailleurs, le ministère a mis en œuvre une politique de rénovation technol
 Les dépenses de transport de données (WAN et LAN) représentent 8 890 708 € en AE et 8 987 585 € en CP dont 890 000 € en AE=CP de charge de service public transféré au GIP RENATER, l’opérateur du réseau national Éducation, Enseignement, Recherche et dont les infrastructures sont en support du RIE (réseau interministériel de l’État).
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### Services de Sécurité (1 495 463 € en AE et 1 680 688 € en CP)
 
@@ -9744,7 +9486,6 @@ Une part a été refinancé par redéploiement au sein du programme (3,5 M€) p
 La complexification des architectures, la rapidité de l’évolution des usages, la transformation des métiers informatiques, la mise en place de nouvelles méthodes (agilité / DevOps) et la politique d’internalisation impliquent un effort de formation du vivier des 2 300 informaticiens afin d’entretenir les compétences tout au long de la vie et permettre l’animation du réseau. Le ministère a mis en place des marchés de formation qui permettent d’obtenir des prestations très concurrentielles sur des domaines de très haute technicité. La dotation prévue en LFI en AE a permis de couvrir l’ensemble des besoins. La sous consommation importante de CP (348 443 €) est le résultat de prestations engagées dans le dernier trimestre 2018 et dont le service fait ne peut intervenir qu’en 2019. La direction du numérique pour l’éducation, dans un souci de meilleur pilotage du numérique éducatif, a lancé des actions vers ses opérateurs (CANOPE, CNED et ONISEP) et a ouvert ses catalogues de formations aux informaticiens des opérateurs.
 
 <!-- p. 269 -->
-<!-- entete-page: PLR 2018 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 269 -->
 
 ### Stratégie, Organisation, Qualité et management informatique : SI innovants (2 056 702 € en AE et 2 229 143 € en CP)
 
@@ -9780,7 +9521,6 @@ Afin de poursuivre la montée en puissance des usages (actions de formation, sé
 Afin de prolonger la mise en œuvre des BRNE lancées en 2016, 3 nouvelles BRNE Langues et cultures de l’Antiquité (LCA) pour le cycle 4 et le lycée (montant 1,2 M€), l’italien et la plateforme de langues vivantes à faible diffusion (montant 1 M€), et le Français Langue seconde pour les allophones scolarisés en France (montant 1 M€) ont été retenues, soit 3,2 M€ pour les 3 banques.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Le développement de l’intelligence artificielle au service de l’éducation nécessite un investissement spécifique. À cette fin, le lancement d’un partenariat d’innovation pour l’intelligence artificielle (PIA)  permettant de financer les phases de R&D, pré-industrialisation et acquisition de solutions (sur les apprentissages fondamentaux en cycle 2) avait été engagé avec une sélection de 37 candidatures fin 2017 (21 en français et 16 en mathématiques). L’objectif est de qualifier 3 solutions en français et 3 solutions en mathématiques pour lancer la phase de R&D, puis poursuivre avec tous ou certains seulement dans les deux phases suivantes. 9 offres en français et 10 en mathématiques, de sociétés très différentes, ont fait l’objet d’un premier examen sur le plan pédagogique, sur les solutions d’IA, et sur le plan technique. Des innovations apparaissent au-delà des solutions d’adaptative learning, notamment la reconnaissance vocale (pour analyser ce que dit un élève qui apprend à lire), « Chatbots », etc. La sélection devrait avoir lieu après audition au 1er semestre 2019.
 
@@ -9803,7 +9543,6 @@ La première vague d’expérimentations a permis de retenir près de 150 projet
 Le développement des équipements numériques des collégiens et de leurs enseignants, dans le cadre des appels à projet lancés en 2015, 2016 et 2017 s’achève pour les collèges et écoles sélectionnées pour l’année 2 pour les AAP 2016 et l’année 1 pour l’AAP 2017. Suite à cette orientation initiale vers des équipements individuels ou classes mobiles acquis par les départements, il a été proposé d’expérimenter le passage au BYOD (les élèves apportent leur équipement numérique en classe), l’ADF s’exprimant par ailleurs dans ce sens dans son « livre blanc ». Ainsi, un nouvel AAP à destination des départements, pour soutenir l’expérimentation du BYOD à large échelle (un millier de collèges) actée en 2018, va être lancé en 2019, pour aider les collectivités à équiper les élèves boursiers qui ne seraient pas équipés, ainsi que leurs enseignants.
 
 <!-- p. 271 -->
-<!-- entete-page: PLR 2018 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 271 -->
 
 L’action s’est également portée sur les écoles rurales avec l’appel à projets « écoles numériques innovantes et ruralités » (ENIR) publié en mai 2017. Élaboré en concertation avec les principales associations d’élus locaux, cet appel à projets permet de soutenir les démarches locales, qu’elles viennent des élus ou des équipes éducatives, d’en assurer la cohérence et de développer ainsi le partenariat local entre les communes et les services de l’Éducation nationale autour des enjeux de l’innovation numérique pour l’éducation et de la réussite des élèves.
 
@@ -9840,7 +9579,6 @@ Une part de ces dépenses correspond à des dépenses imputées à tort sur l’
 - l’action 6 à hauteur de 62 611 € en AE et 66 142 € en CP.
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p272-t151 pages=272 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -9870,7 +9608,6 @@ Les dépenses au titre des opérations immobilières se déclinent de la manièr
 -Polynésie française : dans le cadre de la convention pluriannuelle signée le 22 octobre 2016 et la convention annuelle 2018, l’État a apporté un financement sous forme de subventions (cf dépenses d’intervention). Les opérations se poursuivent concernant la phase 3 de la réhabilitation du lycée Paul Gauguin et la réhabilitation du collège de Arue, la restructuration du collège de Rangiroa et la réhabilitation du collège de Haos, les 5 opérations citées dans la convention annuelle du 8 novembre 2017 (restructuration du collège d’Afareaitu et du lycée professionnel d’Uturoa, réhabilitation du collège de Taravao, rénovation du collège Taunoa et de l’internat du collège de Rurutu). Au total 2 468 411 € d’AE et 2 852 695 € de CP ont été consommés en 2018.
 
 <!-- p. 273 -->
-<!-- entete-page: PLR 2018 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 273 -->
 
 ### Les opérations immobilières de maintenance dans les établissements restant à la charge de l’État (4 782 255 € en AE et 4 049 452 € en CP) :
 
@@ -9907,7 +9644,6 @@ Les versements portent en 2018 sur les opérations suivantes :
 Cf. « Dépenses de fonctionnement –5/ Dépenses informatiques ».
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### 3/ Autres immobilisations (1 045 509 € en AE et 1 019 475 € en CP)
 
@@ -9966,7 +9702,6 @@ Cf. « Numérique pour l’éducation- 5/ Dépenses informatiques »
 - Des subventions exceptionnelles à destination des communes de l’Aude suite aux inondations subies en octobre 2018 à hauteur de 641 994 € en AE et 569 684 € en CP.
 
 <!-- p. 275 -->
-<!-- entete-page: PLR 2018 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 275 -->
 
 <!-- tableau id=p275-t175 pages=275 -->
 - **Titre** : ACTION N° 09 Certification
@@ -10013,7 +9748,6 @@ Les réformes pédagogiques, notamment pour la voie professionnelle, ainsi que l
 <!-- /tableau -->
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p276-t152 pages=276 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -10061,7 +9795,6 @@ Ces dépenses, budgétées en titre 3, correspondent à des subventions versées
 Ces dépenses de fonctionnement correspondent à une  erreur d’imputation de catégorie budgétaire et ont été réimputées comme des dépenses d’intervention.
 
 <!-- p. 277 -->
-<!-- entete-page: PLR 2018 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 277 -->
 
 <!-- tableau id=p277-t151 pages=277 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -10099,7 +9832,6 @@ Corrigée d’erreurs d’imputation, l’exécution des dépenses d’intervent
 <!-- /tableau -->
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Soutien de la politique de l'éducation nationale Programme n° 214 OPÉRATEURS PLR 2018 -->
 
 ## OPÉRATEURS
 
@@ -10150,7 +9882,6 @@ Cette variation résulte de plusieurs ajustements  :
 - Réseau Canopé a bénéficié de financements au titre de sa contribution au développement de projets relevant de la stratégie numérique du ministère (Magistere, éduthèque) pour 1,62 M€, ainsi que de financements de la DREIC pour 0,03 M€.
 
 <!-- p. 279 -->
-<!-- entete-page: PLR 2018 Soutien de la politique de l'éducation nationale OPÉRATEURS Programme n° 214 279 -->
 
 Il convient en outre de mentionner les financements alloués aux opérateurs par d’autres programmes :
 
@@ -10189,7 +9920,6 @@ Le programme 155 « Conception, gestion et évaluation des politiques de l’emp
 (1) La réalisation 2017 reprend la présentation du RAP 2017. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2018 fait référence aux plafonds votés en Loi de finances initiale 2018 ou, le cas échéant, en Loi de finances rectificative 2018.
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Soutien de la politique de l'éducation nationale Programme n° 214 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p280-t138 pages=280 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -10214,7 +9944,6 @@ Schéma d’emplois 2018  en ETP -13 -13
 L’exécution constatée en 2018 est inférieure de 267 ETPT au plafond prévu en LFI 2018, contre 253 en 2017. Cette sous-exécution résulte principalement des vacances de postes sur lesquels les établissements ne sont pas parvenus à recruter dans les délais prévus.
 
 <!-- p. 281 -->
-<!-- entete-page: PLR 2018 Soutien de la politique de l'éducation nationale OPÉRATEURS Programme n° 214 281 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -10253,7 +9982,6 @@ Le déménagement du siège du CEREQ du centre-ville de Marseille au campus de l
 Le déménagement du CEREQ permettra de progresser dans la rationalisation des fonctions supports.
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Soutien de la politique de l'éducation nationale Programme n° 214 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p282-t158 pages=282 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -10301,7 +10029,6 @@ L’écart entre le montant des crédits inscrits en loi de finances initiale 20
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 283 -->
-<!-- entete-page: PLR 2018 Soutien de la politique de l'éducation nationale OPÉRATEURS Programme n° 214 283 -->
 
 <!-- tableau id=p283-t131 pages=283 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -10356,7 +10083,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Soutien de la politique de l'éducation nationale Programme n° 214 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p284-t126 pages=284 -->
 - **Unité** : (en milliers d’euros)
@@ -10418,7 +10144,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 284
 En comptabilité budgétaire, le compte financier 2018 du CEREQ fait apparaître un taux d’exécution des dépenses globales de 94 % par rapport au budget initial 2018 (les écarts présentés sont ceux constatés sur les crédits de paiement).
 
 <!-- p. 285 -->
-<!-- entete-page: PLR 2018 Soutien de la politique de l'éducation nationale OPÉRATEURS Programme n° 214 285 -->
 
 Le taux d’exécution des dépenses de personnel est de 95 %. Cet écart s’explique notamment par l’arrivée de la directrice le 15 mars 2018 et la vacance des postes de secrétaire général et de directeur scientifique pendant les derniers mois de l’année 2018. Avec un taux d’exécution de 83 %, la sous-consommation de l’enveloppe de fonctionnement est liée à un décalage sur 2019 du décaissement de plusieurs dépenses et une surestimation des dépenses relatives aux activités d’études et de recherches et immobilières. Les dépenses en matière d’investissement ont été réalisées à hauteur de 88 % (-0,04 M€ par rapport au budget initial) du fait d’une surestimation de la dépense. Avec un taux d’exécution proche de 100 %, le montant des recettes réalisé est conforme aux prévisions. La sous-exécution des dépenses et l’exécution, conforme aux attentes, des recettes conduisent à une amélioration du solde budgétaire par rapport au budget initial (+0,5 M€). Le solde budgétaire devient excédentaire et s’établit à 0,2 M€. Cet excédent s’explique essentiellement par l’absence de dépenses relatives à l’enquête Génération (dépenses à caractère cyclique), et par la vacance de 3 postes de direction pendant quelques mois. Au 31 décembre 2018, après un apport de 0,03 M€, le fonds de roulement s’établit à 6,9 M€. Après un apport de 0,2 M€, la trésorerie s’établit 6,7 M€.
 
@@ -10444,7 +10169,6 @@ Le taux d’exécution des dépenses de personnel est de 95 %. Cet écart s’ex
 La consommation d’emplois du CEREQ, proche de celle constatée en 2017, s’établit à 95 ETPT sous plafond.
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Soutien de la politique de l'éducation nationale Programme n° 214 OPÉRATEURS PLR 2018 -->
 
 ### CIEP - Centre international d'études pédagogiques
 
@@ -10489,7 +10213,6 @@ En 2018, la poursuite de la dématérialisation des procédures contribueà réd
 <!-- /tableau -->
 
 <!-- p. 287 -->
-<!-- entete-page: PLR 2018 Soutien de la politique de l'éducation nationale OPÉRATEURS Programme n° 214 287 -->
 
 L’écart entre le montant des crédits inscrits en loi de finances initiale 2018 au titre de la subvention pour charges de service public et le montant effectivement versé (+117 k€) s’explique essentiellement par :
 
@@ -10538,7 +10261,6 @@ L’écart entre le montant des crédits inscrits en loi de finances initiale 20
 (1) soumis à l'approbation du conseil d'administration
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Soutien de la politique de l'éducation nationale Programme n° 214 OPÉRATEURS PLR 2018 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -10605,7 +10327,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 1 227
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes
 
 <!-- p. 289 -->
-<!-- entete-page: PLR 2018 Soutien de la politique de l'éducation nationale OPÉRATEURS Programme n° 214 289 -->
 
 <!-- tableau id=p289-t151 pages=289 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -10653,7 +10374,6 @@ Le taux d’exécution des recettes s’élève à 102 % (+0,4 M€), en raison 
 L’augmentation du fonds de roulement (+3,6 M€) de l’établissement et de sa trésorerie (+2,6 M€) permettront de garantir le financement des opérations d’investissements programmées.
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Soutien de la politique de l'éducation nationale Programme n° 214 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p290-t149 pages=290 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -10697,7 +10417,6 @@ Le contrat d’objectifs et de performance (COP) du CNED, en cours de signature,
 - Poursuivre et accompagner la transformation de l’établissement.
 
 <!-- p. 291 -->
-<!-- entete-page: PLR 2018 Soutien de la politique de l'éducation nationale OPÉRATEURS Programme n° 214 291 -->
 
 ### Politique immobilière
 
@@ -10752,7 +10471,6 @@ L’écart entre le montant des crédits inscrits en loi de finances initiale 20
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Soutien de la politique de l'éducation nationale Programme n° 214 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p292-t138 pages=292 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -10813,7 +10531,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 293 -->
-<!-- entete-page: PLR 2018 Soutien de la politique de l'éducation nationale OPÉRATEURS Programme n° 214 293 -->
 
 <!-- tableau id=p293-t126 pages=293 -->
 - **Unité** : (en milliers d’euros)
@@ -10877,7 +10594,6 @@ Avec un taux d’exécution de 96 %, les dépenses de personnel poursuivent leur
 Le taux d’exécution des dépenses de fonctionnement est de 92,5 %. La sous-consommation résulte à la fois d’un décalage de certaines dépenses sur 2019 et de dépenses informatiques moindres que prévu.
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Soutien de la politique de l'éducation nationale Programme n° 214 OPÉRATEURS PLR 2018 -->
 
 Les dépenses en matière d’investissement ont été réalisées à hauteur de 69 % (-2,4 M€). Cette sous-exécution provient essentiellement de la baisse des dépenses en droits d’auteurs et emprunts, en conséquence de la création d’un nombre plus faible que prévu de nouveaux dispositifs. Elle est liée aussi à la modification du périmètre du dispositif « Devoirs faits » (deux matières en 2018 au lieu de trois initialement prévues) et d’un report sur 2019 de projets informatiques. Avec un taux d’exécution de 93 %, le montant des recettes réalisé est en-deçà des prévisions. La subvention pour charges de service public est en hausse de 4 % (+1,14 M€) par rapport aux prévisions, en raison du versement d’une subvention relative au dispositif « Devoirs faits » (1,04 M€) et de crédits supplémentaires destinés au financement de l’apprentissage et de la coopération avec l’université de Bangui (+0,1 M€).
 
@@ -10907,7 +10623,6 @@ Au 31 décembre 2018, après un abondement de 2,9 M€, le fonds de roulement s�
 Le CNED a consommé en 2018 936 ETPT sous plafond, contre 950 en 2017. Cette diminution s’explique par la vacance de postes non pourvus, mais aussi par la volonté de l’établissement de consolider son modèle économique, notamment en diminuant sa masse salariale.
 
 <!-- p. 295 -->
-<!-- entete-page: PLR 2018 Soutien de la politique de l'éducation nationale OPÉRATEURS Programme n° 214 295 -->
 
 ### ONISEP - Office national d'information sur les enseignements et les professions
 
@@ -10942,7 +10657,6 @@ L’ONISEP poursuit ses opérations de rationalisation des implantations, visant
 En 2018, les effets de la maîtrise de la politique d’achats de l’établissement permettent de renouveler le constat d’économies sur les dépenses de fonctionnement.
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Soutien de la politique de l'éducation nationale Programme n° 214 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p296-t158 pages=296 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -10991,7 +10705,6 @@ L’écart entre le montant inscrit en loi de finances initiale 2018 au titre de
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 297 -->
-<!-- entete-page: PLR 2018 Soutien de la politique de l'éducation nationale OPÉRATEURS Programme n° 214 297 -->
 
 <!-- tableau id=p297-t131 pages=297 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -11052,7 +10765,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Soutien de la politique de l'éducation nationale Programme n° 214 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p298-t126 pages=298 -->
 - **Unité** : (en milliers d’euros)
@@ -11116,7 +10828,6 @@ En comptabilité budgétaire, le compte financier 2018 de l’ONISEP fait appara
 Le taux d’exécution des dépenses de personnel est de 98 %, très proche donc de la prévision inscrite au budget initial.
 
 <!-- p. 299 -->
-<!-- entete-page: PLR 2018 Soutien de la politique de l'éducation nationale OPÉRATEURS Programme n° 214 299 -->
 
 Les dépenses de fonctionnement présentent un taux d’exécution de 79 % (-2,3 M€). Cette sous exécution traduit les effets de l’effort de maîtrise des coûts, notamment d’impression, conduite par l’établissement. Par ailleurs, le ralentissement de l’activité commerciale de l’établissement induit mécaniquement une baisse des coûts de reversements aux partenaires dans le cadre des régies publicitaires.
 
@@ -11154,7 +10865,6 @@ La trésorerie s’établit à 9,5 M€ au 31 décembre après un abondement de 
 En 2018, l’établissement exécute la mesure de schéma d’emplois prévue dans le cadre de la LFI (-3 ETP). En outre, la consommation des emplois sous plafond s’élève à 448 ETPT en raison de la vacance d’emplois constatée en 2018.
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Soutien de la politique de l'éducation nationale Programme n° 214 OPÉRATEURS PLR 2018 -->
 
 ### Réseau Canopé
 
@@ -11193,7 +10903,6 @@ En 2018, l’établissement a identifié plusieurs pistes d’économie sur ses 
 - La mise en place d’une politique nationale des déplacements avec l’élaboration d’une charte et d’un règlement de gestion associé vise à réduire les coûts et les volumes générés par ce poste de dépenses.
 
 <!-- p. 301 -->
-<!-- entete-page: PLR 2018 Soutien de la politique de l'éducation nationale OPÉRATEURS Programme n° 214 301 -->
 
 <!-- tableau id=p301-t158 pages=301 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -11246,7 +10955,6 @@ L’écart constaté entre le total des subventions du tableau de financement de
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Soutien de la politique de l'éducation nationale Programme n° 214 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p302-t131 pages=302 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -11305,7 +11013,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 303 -->
-<!-- entete-page: PLR 2018 Soutien de la politique de l'éducation nationale OPÉRATEURS Programme n° 214 303 -->
 
 <!-- tableau id=p303-t126 pages=303 -->
 - **Unité** : (en milliers d’euros)
@@ -11369,7 +11076,6 @@ En comptabilité budgétaire, le compte financier 2018 de Réseau Canopé fait a
 Le taux d’exécution des dépenses de personnel est de 100 %.
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Soutien de la politique de l'éducation nationale Programme n° 214 OPÉRATEURS PLR 2018 -->
 
 Le taux d’exécution des dépenses de fonctionnement s’élève à 111 %. La sur-exécution (+2,3 M€) s’explique pour plus de la moitié par le paiement de restes à payer relevant d’exercices antérieurs à 2017.
 
@@ -11403,7 +11109,6 @@ Réseau Canopé a consommé 1 385 emplois sous plafond, soit 26 de moins qu’en
 L’établissement a par ailleurs consommé 19 ETPT hors plafond correspondant à des contrats aidés.
 
 <!-- p. 305 -->
-<!-- entete-page: PROGRAMME 143 -->
 
 # Enseignement technique agricole
 
@@ -11419,7 +11124,6 @@ L’établissement a par ailleurs consommé 19 ETPT hors plafond correspondant �
 <!-- /sommaire -->
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Enseignement technique agricole Programme n° 143 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -11430,14 +11134,12 @@ L’enseignement agricole est une composante essentielle du service public natio
 159 100 élèves et étudiants ont fait leur rentrée 2018 dans l'enseignement agricole. Leur répartition est de 61 500 dans les établissements publics, 49 700 dans les établissements privés du « temps plein » et 47 900 dans les établissements privés du « rythme approprié ». Les établissements se caractérisent par leur petite taille en formation initiale scolaire (environ 200 élèves en moyenne) et présentent la particularité de posséder quasiment tous un internat (60 % des élèves du secondaire sont internes). Cependant, la mission d’enseignement agricole touche un public plus étendu et diversifié, avec également des formations initiales par apprentissage (plus de 35 000 apprentis) et de la formation continue pour adultes (près de 17 millions d’heures-stagiaires). L’enseignement technique agricole bénéficie également du support de près de 280 exploitations agricoles et ateliers technologiques. Ces unités de production ont une vocation pédagogique : leur orientation, leur conduite et leur gestion qui se réfèrent aux usages et pratiques commerciales des professions concernées, sont utilisées comme moyens de formation, d’expérimentation, de démonstration et de développement, permettant ainsi de remplir les missions spécifiques et originales de l’enseignement agricole. La place de l’enseignement public y est prépondérante avec 191 exploitations agricoles, 23 ateliers technologiques agroalimentaires et 9 centres équestres. Les établissements publics exploitent 18 900 hectares de surface agricole utile (SAU) dont près de 65 % sont couverts par une certification à dominante environnementale du système de production et près de 19 % sont conduits en agriculture biologique, montrant ainsi pleinement leur rôle pionnier et d’innovation. Ces ateliers sont particulièrement impliqués dans le plan « enseigner à produire autrement » mis en œuvre pour contribuer activement au projet agro-écologique pour la France. L’enseignement agricole s’est doté d’un projet stratégique national, dans le cadre de la concertation préalable à l’élaboration de la loi n°2014-1170 du 13 octobre 2014 d’avenir pour l’agriculture, l’alimentation et la forêt. Il fixe le cap, l’accent étant mis sur le renforcement de la réussite des élèves, de l’insertion professionnelle et de la promotion sociale à travers notamment un accès plus large vers l’enseignement supérieur, ainsi que sur sa contribution à la réussite du projet agro-écologique pour la France. Les États Généraux de l'Alimentation qui se sont déroulés au cours du dernier trimestre de l'année 2017 ont confirmé ce cap en sollicitant l'enseignement agricole sur le sujet de l'attractivité des métiers de l'agriculture et des filières alimentaires et le développement des formations, ainsi que l'engagement pour la poursuite des actions en faveur de la transition agro-écologique.
 
 <!-- p. 307 -->
-<!-- entete-page: PLR 2018 RAPPORT ANNUEL DE PERFORMANCES Enseignement technique agricole Programme n° 143 307 -->
 
 L’enseignement agricole est également concerné par la réforme du baccalauréat général et technologique en 2018 : 51 500 jeunes suivent cette voie dans l'enseignement agricole, et le ministère s’organise pour leur donner les meilleures chances. Plus généralement, le ministre et celui de l’Éducation Nationale portent l'ambition de travailler en synergie sur des sujets touchant tant les politiques éducatives et de formation que le pilotage des dispositifs. A cet effet, ils ont signé une convention de partenariat identifiant les sujets de collaboration plus étroite, pour renforcer la coopération entre les administrations centrales et les établissements. En 2018, de nouvelles possibilités se sont ouvertes pour les centres de formation d'apprentis (CFA), les centres de formation professionnelle et de promotion agricole (CFPPA), et leurs apprenants, par l'adoption de la loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel. L'enseignement agricole accueille déjà 8 % des effectifs nationaux d'apprentis, et ambitionne d’accroître ce nombre de jeunes, notamment en visant l'excellence pour cette voie de formation. La formation des enseignants constitue toujours un enjeu majeur. Le plan « Enseigner à produire autrement » comporte un volet formation initiale et un volet de formation continue des personnels. Le premier est assuré par l’École Nationale Supérieure de Formation de l’Enseignement Agricole (ENSFEA), établissement supérieur, financé par le programme 142 « Enseignement supérieur et recherche agricoles », habilité à délivrer le master « Métiers de l’Éducation, de l'Enseignement et de la Formation » (MEEF). Le second mobilise les établissements d’enseignement supérieur agricole et des réseaux thématiques d’experts (ingénieurs, chefs de projets, chercheurs), en lien avec les échelons régionaux pour accompagner les établissements et leurs personnels dans cette mutation. Afin de favoriser la réussite des élèves, l’enseignement agricole s’est doté dès 2015 d’un plan de dynamisation de l’innovation pédagogique. Le déploiement de ce plan se poursuit notamment par la professionnalisation des référents régionaux pour l’innovation pédagogique, le numérique éducatif et la lutte contre le décrochage scolaire. Ils sont chargés d’impulser et d’animer cette dynamique dans chaque région ainsi que d’accompagner les initiatives des établissements. Un plan pour le développement du numérique éducatif dans l'enseignement agricole a été lancé à la rentrée 2018 avec comme objectif premier de contribuer à une meilleure réussite de l'apprenant. Il comporte plusieurs volets clés : l'établissement et son territoire, les usages pédagogiques du numérique, l'appropriation par les équipes pédagogiques du numérique, les ressources, la gouvernance. Il s'inscrit dans un cadre interministériel et territorial. Dans l’enseignement agricole, le « bien-vivre ensemble » a toujours été considéré à la fois comme une fin en soi et comme une condition pour permettre et faciliter l’ouverture sur le monde et l’acquisition de compétences professionnelles. Le respect de soi et des autres est un objectif de la vie dans l’établissement, mais aussi pour la formation des futurs citoyens. Dans ce cadre, le plan de prévention et de lutte contre les violences engagé dès 2014 se poursuit. L’enseignement technique agricole contribue aussi à la « grande mobilisation de l’école pour les valeurs de la République », à travers un plan en trois points : la laïcité et la lutte contre les discriminations, la citoyenneté et l’engagement personnel, la mixité sociale et l’égalité. La coopération européenne et internationale est l'une des cinq missions de l’enseignement agricole. Elle se décline à tous les niveaux : dans les établissements, en région dans les services du ministère, et nationalement. Cette mission se matérialise principalement par des mobilités dans le cadre de partenariats entre des établissements ou des formations internationales, avec l'accompagnement de vingt-huit réseaux spécialisés pilotés par le ministère. Ainsi, en 2018, plus de 25 000 mobilités (académiques ou stages, individuels ou collectifs) vers les pays partenaires ont été recensées. Pour financer ces échanges, le MAA mobilise ses crédits articulés avec le fonds du programme ERASMUS+ auprès duquel la DGER, ses réseaux et les établissements sont très actifs. Cette activité européenne et internationale est largement valorisée dans les relations extérieures du ministère aux cotés des aspects économiques, sanitaires et de recherche.
 
 Enfin, la volonté que l’appareil de formation agricole s’adapte, innove et expérimente, conformément aux nouvelles exigences de la société et aux besoins des futurs professionnels, s’accompagne de la préoccupation constante de maîtriser les coûts et de consolider la santé financière des établissements d’enseignement et de formation. Ces buts sont poursuivis à travers l’objectif 2 et se concrétisent, d’une part, via des dialogues de gestion portant sur l’adéquation entre la structure pédagogique et les moyens mis en œuvre (tant au niveau central, entre la DGER et les DRAAF, qu’au niveau local, entre les DRAAF et les établissements), d’autre part, par une action de vérification et, le cas échéant, de redressement, par la maîtrise des coûts, de la santé financière des établissements publics.
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Enseignement technique agricole Programme n° 143 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -11454,7 +11156,6 @@ Enfin, la volonté que l’appareil de formation agricole s’adapte, innove et 
 ### INDICATEUR 2.2 Taux d'heures d'enseignement devant des groupes de 10 élèves ou moins (classes, sections, groupes de TP/TD)
 
 <!-- p. 309 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement technique agricole Programme n° 143 309 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -11498,7 +11199,6 @@ Commentaires techniques
 \1. Insertion courte (7 mois) Source des données : l’enquête a été mise en place en 2009. Initialement par échantillon, elle est devenue exhaustive depuis 2013. Les personnes interrogées sont sorties l’année N-1 des formations par voie scolaire (apprentissage exclu). Elles sont interrogées sur leur situation au regard de l’emploi au 1er février de l’année N. L’enquête bénéficie d’un avis d’opportunité du Conseil national de l’information statistique (CNIS).
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Enseignement technique agricole Programme n° 143 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 Mode de calcul : les réponses prises en compte sont celles des personnes diplômées l’année n-1 d’une formation professionnelle (BTSA, Bac Pro, CAPA). Les réponses font l’objet d’un redressement statistique pour assurer la représentativité de l’échantillon. L’indicateur est le rapport des personnes en situation d’emploi (en emploi ou en stage de formation professionnelle dans le cadre d’un emploi) sur la population active (personnes en emploi, en recherche d’emploi, ou en stage de formation dans le cadre d’une recherche d’emploi). Les poursuites d’étude (par voie scolaire ou apprentissage) les stages dans le cadre d’une formation par voie scolaire et les situations de non recherche d’emploi ne sont pas pris en compte. 2. Insertion longue (33 mois) (*) : L’interrogation porte chaque année sur un seul diplôme sur les trois (chacun est donc enquêté une année sur trois), ceci pour réduire le nombre de personnes à interroger et ainsi améliorer les relances et les taux de réponse. Ainsi, dans le tableau de présentation des indicateurs, pour une année donnée le taux d’insertion n’est renseigné que pour le diplôme enquêté cette année-là :
 
@@ -11535,7 +11235,6 @@ Ces résultats positifs, tant en matière de réussite aux examens que, plus imp
 <!-- /tableau -->
 
 <!-- p. 311 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement technique agricole Programme n° 143 311 -->
 
 Commentaires techniques
 
@@ -11574,7 +11273,6 @@ La nature du second indicateur le rend plus sensible au nombre d'élèves, ce qu
 Le caractère essentiel d'un retour à des effectifs d'élèves d'avant 2017 (et ce, sans classe supplémentaire) est maintenant bien perçu, et des actions en ce sens sont engagées.
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Enseignement technique agricole Programme n° 143 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -11625,7 +11323,6 @@ Le caractère essentiel d'un retour à des effectifs d'élèves d'avant 2017 (et
 <!-- /tableau -->
 
 <!-- p. 313 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement technique agricole Programme n° 143 313 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -11668,7 +11365,6 @@ Le caractère essentiel d'un retour à des effectifs d'élèves d'avant 2017 (et
 <!-- /tableau -->
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Enseignement technique agricole Programme n° 143 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p314-t237 pages=314 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -11698,7 +11394,6 @@ Le caractère essentiel d'un retour à des effectifs d'élèves d'avant 2017 (et
 (*) y.c. FDC et ADP
 
 <!-- p. 315 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement technique agricole Programme n° 143 315 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -11735,7 +11430,6 @@ Le caractère essentiel d'un retour à des effectifs d'élèves d'avant 2017 (et
 <!-- /tableau -->
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Enseignement technique agricole Programme n° 143 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES5
 
@@ -11758,7 +11452,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^6]: 6 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2018 ou 2017) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 317 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Enseignement technique agricole Programme n° 143 317 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -11809,7 +11502,6 @@ L'écart constaté entre les crédits consommés hors titre 2 en AE (511 115 209
 4 204 Concernant les crédits du titre 2, le programme 143 a fait l’objet de deux amendements parlementaires lors des discussions relatives au PLF 2018. Ces amendements, d’un montant total de - 4 204 000 € (dont 871 000 € hors CAS Pensions) en AE et en CP, avaient pour objet de tirer les conséquences des décisions annoncées lors du rendez-vous salarial du 16 octobre 2017, concernant d'une part le décalage de 12 mois des revalorisations prévues au titre du protocole Parcours professionnels, carrières et rémunérations (PPCR), et d'autre part la création d'une indemnité compensatrice de la hausse de CSG prévue au 1er janvier 2018.
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -11858,7 +11550,6 @@ Les crédits du titre 2 n'ont fait l'objet d'aucun dégel ou gel complémentaire
 <!-- /tableau -->
 
 <!-- p. 319 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Enseignement technique agricole Programme n° 143 319 -->
 
 <!-- tableau id=p319-t126 pages=319 -->
 - **Unité** : (en ETPT)
@@ -11904,7 +11595,6 @@ ENTRÉES RÉALISÉES EN 2018
 Les entrées réalisées ont été supérieures aux prévisions (1 118 entrées effectives contre 803 prévues) pour compenser le turn-over constaté sur les sorties.
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -11961,7 +11651,6 @@ Nombre d’apprentis pour l’année scolaire 2017-2018 17
 <!-- /tableau -->
 
 <!-- p. 321 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Enseignement technique agricole Programme n° 143 321 -->
 
 En ce qui concerne le titre 2, l'écart constaté entre l'exécution et la prévision s'explique principalement par la fongibilité asymétrique de 19 150 000 €, par un GVT solde plus faible qu'initialement envisagé, compte-tenu, notamment, d'un volume de flux supérieur aux prévisions, et par l'impact du schéma d'emplois réalisé.
 
@@ -12013,7 +11702,6 @@ La ligne « Autres » de la rubrique « Rebasage de dépenses au profil atypique
 La ligne « Autres » de la catégorie « Autres variations des dépenses de personnel » correspond principalement à la mise en place en 2018 d’une indemnité compensatrice de la hausse de la CSG (+ 4,7 M€), d’indemnités de formation et de stage pour les élèves de l’ENSFEA (+ 0,6 M€) et à l’instauration d’un jour de carence (-0,6 M€).
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p322-t136 pages=322 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -12067,7 +11755,6 @@ Les autres mesures catégorielles sont gérées suivant des orientations minist�
 - le plan de requalification d'agents de la catégorie C en B.
 
 <!-- p. 323 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Enseignement technique agricole Programme n° 143 323 -->
 
 <!-- tableau id=p323-t178 pages=323 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -12081,7 +11768,6 @@ Les autres mesures catégorielles sont gérées suivant des orientations minist�
 <!-- /tableau -->
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p324-t161 pages=324 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -12117,14 +11803,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 325 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Enseignement technique agricole Programme n° 143 325 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Depuis 2013, les subventions allouées aux établissements privés ont été calibrées afin de couvrir les engagements et les paiements au titre de l’année civile, et non plus de l’année scolaire (passage à une gestion en AE=CP). Cette gestion en année civile explique le faible niveau des engagements non couverts par des CP fin 2018. Au 31 décembre 2019, le montant des engagements non couverts par des paiements devrait principalement correspondre au reste à payer au titre du contrat d'impact social.
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -12176,7 +11860,6 @@ Ces crédits ont permis de financer diverses actions pédagogiques développées
 <!-- /tableau -->
 
 <!-- p. 327 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Enseignement technique agricole Programme n° 143 327 -->
 
 L’exécution reconstituée des crédits est la suivante, corrigée des erreurs d'imputation :
 
@@ -12205,7 +11888,6 @@ Les jeunes mineurs de plus de 15 ans qui suivent une formation technologique ou 
 Les frais de déplacement des enseignants titulaires et contractuels affectés sur deux sites sont pris en charge sur la base des dispositions réglementaires en vigueur (décret n° 90-437 du 28 mai 1990 modifié, décret n° 2006-781 du 3 juillet 2006). Sur les dernières années scolaires, le nombre d'enseignants intervenant sur deux sites est en légère baisse. Ainsi en 2018, cette sous-action a été sous-exécutée (-0,12 M€ par rapport à la LFI).
 
 <!-- p. 328 -->
-<!-- entete-page: 328 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### Actions d'appui à l'enseignement agricole : AE = 221 391 € CP = 203 391 €
 
@@ -12246,7 +11928,6 @@ Le Centre d’enseignement zootechnique (CEZ) de Rambouillet a perçu sur l'exer
 Des investissements ont été réalisés afin d’améliorer la mise en sécurité du Lycée de Coconi (Mayotte), d'acquérir des mobiliers en Polynésie et de financer des besoins en équipement pour Wallis.
 
 <!-- p. 329 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Enseignement technique agricole Programme n° 143 329 -->
 
 En 2018, les subventions allouées ont été les suivantes :
 
@@ -12294,7 +11975,6 @@ En application des dispositions du code rural et de la pêche maritime, les éta
 L’exécution reconstituée des crédits est la suivante, corrigée des erreurs d'imputation :
 
 <!-- p. 330 -->
-<!-- entete-page: 330 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### Établissements du temps plein : AE = CP : 131 857 334 €
 
@@ -12337,7 +12017,6 @@ Au total, les subventions aux fédérations et aux organismes de formations ont 
 La subvention « article 44 » fait l'objet en cours d'année d'un mouvement de fongibilité asymétrique du titre 2 vers le hors titre 2. Son montant est programmé à 19,15 M€, en AE = CP, conformément au protocole du 30 juillet 2018, qui prévoit en outre la revalorisation de 64 € à 68 € du taux horaire de la part structurelle à la rentrée scolaire 2018.
 
 <!-- p. 331 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Enseignement technique agricole Programme n° 143 331 -->
 
 <!-- tableau id=p331-t193 pages=331 -->
 - **Titre** : ACTION N° 03 Aide sociale aux élèves (enseignement public et privé)
@@ -12382,7 +12061,6 @@ Compte tenu de l’exécution commentée dans la section relative au fonctionnem
 En 2018, 46 984 élèves de l'enseignement secondaire agricole et 9 702 étudiants de l'enseignement supérieur court agricole ont bénéficié de bourses d'études sur critères sociaux. Le nombre de bénéficiaires de l'ARPE est en baisse de de 45 % par rapport à 2017.
 
 <!-- p. 332 -->
-<!-- entete-page: 332 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p332-t152 pages=332 -->
 - **Titre** : Les engagements relatifs aux bourses sur critères sociaux se déclinent, toute nature de dépense confondue, de la façon suivante :
@@ -12438,7 +12116,6 @@ Globalement, la consommation de la ligne « bourses sur critères sociaux » en 
 - l'annulation de 4,26 M€ en AE et 4,69 M€ en CP par la loi de finances rectificatives n° 2018-1104 du 10 décembre 2018.
 
 <!-- p. 333 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Enseignement technique agricole Programme n° 143 333 -->
 
 Toutefois, la consommation des crédits dans l’enseignement secondaire est sensiblement la même qu’en 2017 et le nombre de boursiers à la rentrée 2018 est légèrement en hausse par rapport à la rentrée 2017. Dans l’enseignement supérieur court, le nombre d’étudiants boursiers est en diminution de 4 %.
 
@@ -12479,7 +12156,6 @@ Ces subventions ont été allouées à des opérateurs de l’État dans le cadr
 - l’insertion et l’adaptation pédagogiques (1,01 M€).
 
 <!-- p. 334 -->
-<!-- entete-page: 334 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p334-t151 pages=334 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -12527,7 +12203,6 @@ En 2018, ces crédits ont permis de financer :
 - des actions pour renforcer les partenariats des établissements français en Afrique, Amérique latine et Europe (0,06 M€).
 
 <!-- p. 335 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Enseignement technique agricole Programme n° 143 335 -->
 
 <!-- tableau id=p335-t193 pages=335 -->
 - **Titre** : ACTION N° 05 Moyens communs à l'enseignement technique agricole, public et privé
@@ -12572,7 +12247,6 @@ Au titre des moyens de fonctionnement, les crédits ont permis de financer les m
 La sous-exécution constatée (-0,10 M€) est liée à une optimisation du processus des enquêtes d'insertion des diplômes et à une moindre activité de l'observatoire de l'enseignement technique agricole.
 
 <!-- p. 336 -->
-<!-- entete-page: 336 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p336-t164 pages=336 -->
 - **Titre** : DÉPENSES D’INTERVENTION

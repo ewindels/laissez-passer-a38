@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -84,7 +83,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: LA POLITIQUE TRANSVERSALE -->
 
 # Politique immobilière de l'État
 
@@ -93,7 +91,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### POLITIQUE IMMOBILIÈRE DE L'ÉTAT
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Politique immobilière de l'État DPT LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 ### LISTE DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -165,10 +162,8 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Politique immobilière de l'État DPT LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique immobilière de l'État DPT 11 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE
 
@@ -201,7 +196,6 @@ Par ailleurs, le lancement, dès le printemps 2020, d’une réflexion stratégi
 Brique indispensable de la politique immobilière de l'État, les produits provenant du Domaine constituent pour l'État une ressource non négligeable qui a fait l’objet depuis 2017 d’une redynamisation des redevances domaniales (réactualisation des montants, recherche de nouvelles valorisations telles que le photovoltaïque). Pour autant, la politique de cessions des biens devenus inutiles à l'État et à ses établissements publics connaît un tournant sur la période 2018-2021. Les cessions s’inscrivent désormais dans le cadre d’une gestion du parc immobilier où les biens les plus emblématiques ont été cédés en apportant des recettes appréciables réaffectées à la politique immobilière de l'État. Dans ce cadre, l'État recherche désormais des valorisations alternatives, principalement sous la forme de bail emphytéotique, en complément de la redynamisation des redevances domaniales.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Politique immobilière de l'État DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 Ces orientations sont appelées à se poursuivre après 2021 dans le cadre de l’organisation territoriale de l'État, concrétisant ainsi dans une série de projets immobiliers des services déconcentrés de l'État (associant le cas échéant des opérateurs) les principes de la politique immobilière de l'État d’optimisation et de mutualisation des espaces et surfaces de travail, avec un fort volet de transition écologique. À ce titre, il s’agit également de déployer à titre expérimental, un nouvel acteur, l’agence de gestion de l’immobilier de l'État (AGILE) à la fois dans le cadre de prestations accompagnant la mutualisation des espaces de travail en recherchant corrélativement une réduction des coûts, mais également dans le développement du photovoltaïque en lien avec les travaux du ministère des armées dans ce domaine.
 
@@ -224,7 +218,6 @@ En outre, avec la montée en puissance de l’informatisation des processus, un 
 Le pilotage d’un parc est subordonné à sa bonne connaissance. Cela suppose de disposer d’informations détaillées et fiables sur sa consistance, ses caractéristiques physiques, son état de santé, ses coûts globaux et détaillés en termes d’investissement et de fonctionnement.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique immobilière de l'État DPT 13 -->
 
 ### Données clés sur l’inventaire
 
@@ -277,7 +270,6 @@ Au cours de l’année 2020, la DIE a mené dans l’inventaire des travaux rela
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Politique immobilière de l'État DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 Pour les terrains :
 
@@ -318,12 +310,10 @@ De manière globale, les surfaces sont tendanciellement baissières. Ces chiffre
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique immobilière de l'État DPT 15 -->
 
 Source : inventaire immobilier Chorus RE-Fx au 31 décembre de chaque année.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Politique immobilière de l'État DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 La répartition des surfaces occupées par ministère (administration d’État et établissements publics/opérateurs sous leur tutelle) est la suivante :
 
@@ -364,7 +354,6 @@ Source : inventaire immobilier de l'État Chorus RE-Fx au 31 décembre 2019 et 
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique immobilière de l'État DPT 17 -->
 
 Source : inventaire immobilier de l'État Chorus RE-Fx au 31 décembre 2019 et 2020
 
@@ -389,7 +378,6 @@ Il convient de noter que la réévaluation des bureaux et des logements en valeu
 Les méthodes comptables d’évaluation sont néanmoins hétérogènes conformément au recueil des normes comptables de l’État. Jusqu'au 31 décembre 2017 les biens contrôlés par l’État étaient valorisés au bilan à la valeur vénale pour la majorité d'entre eux. Désormais seuls les bâtiments de bureaux et de logements restent évalués en valeur vénale, les autres biens étant désormais valorisés majoritairement au coût (amorti pour le bâti). Le Conseil de normalisation des comptes publics (CNoCP) poursuit actuellement ses travaux d’homogénéisation des normes comptables d’évaluation des biens immobiliers de l’État, conduisant à évaluer au coût les bâtiments de bureaux et de logements, homogénéisant ainsi la norme comptable d’évaluation (hors biens historiques et culturels et certains sites stratégiques des armées). Il est probable qu’une entrée en vigueur de la nouvelle norme n’intervienne pas avant les comptes 2024.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Politique immobilière de l'État DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 Aussi la réévaluation en valeur vénale dont il est fait état supra, concerne-t-elle le segment limité du parc immobilier que représentent les bureaux et les logements. Il convient de souligner que ces évaluations réalisées pour la clôture des comptes de l'État 2020 conduisent à constater un certain maintien du marché dans le contexte de la crise sanitaire qui devra être confirmé en 2021.
 
@@ -433,7 +421,6 @@ Parmi les actifs immobiliers les plus importants, on peut relever l’Office nat
 Le parc immobilier occupé par les universités est de 11 932 126 m² SUB dont 501 636 m² en multi-occupation (présence de plusieurs occupants sur le bâtiment dont au moins une université). Le parc non bâti (espace naturel) géré par les universités est de 1 254 ha (source : inventaire immobilier de l'État). La valeur du patrimoine immobilier des universités s’élève à 20,5 milliards d’euros au 31/12/2020. La surface affectée à l’enseignement dans le parc géré par les universités est de 9 627 717 m² SUB.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique immobilière de l'État DPT 19 -->
 
 La propriété de ce patrimoine se répartit comme suit (en SUB) :
 
@@ -466,7 +453,6 @@ Pour la troisième vague, la dévolution totale du patrimoine doit demeurer le p
 En complément de l’inventaire immobilier, les caractéristiques techniques du parc sont, quant à elles, renseignées par les gestionnaires immobiliers dans le référentiel technique (RT). Cet outil informatique a été mis à disposition des ministères et des établissements publics nationaux/opérateurs. Il permet de disposer d’une batterie d'indicateurs sur l'état de santé, la performance énergétique, le respect des normes… afin de mieux connaître le parc. La restitution synthétique de ces données, disponible au moyen d’un outil d’aide au diagnostic (OAD) permet l’élaboration des stratégies immobilières. Ainsi, la connaissance du parc progresse à chaque campagne même si elle reste naturellement perfectible.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Politique immobilière de l'État DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 ### Renseignement du référentiel technique par les établissements publics nationaux/opérateurs
 
@@ -510,7 +496,6 @@ Par ailleurs, le déploiement prochain de l’outil de suivi des fluides intermi
 Source de données : Comptabilité générale de l’État (décaissements réalisés en trésorerie, ventilés par nature et groupes de marchandises pour les charges) au 31 décembre de chaque année (arrondis au million d’euros). Les loyers budgétaires sont neutralisés.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique immobilière de l'État DPT 21 -->
 
 La moyenne des dépenses rattachées à l'immobilier de l’État se situe donc autour de 7,2 Mds d'euros annuels. Les montants sont globalement stables entre 2012 et 2020.
 
@@ -533,7 +518,6 @@ L'effort d'investissement supporté par le compte d’affectation spéciale « 
 Source de données : Comptabilité générale de l’État  - RAP pour le CAS / Comptabilité des immobilisations pour le total des investissements, au 31 décembre de chaque année (arrondis au million d'euros)
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Politique immobilière de l'État DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 Le CAS immobilier finance une partie réduite des dépenses relevant des objectifs de la politique immobilière de l’État (hors dépenses immobilières de fonctionnement courant et d’entretien courant). La plupart des ministères financent en effet sur leurs programmes supports des dépenses d’investissement immobilier relevant du propriétaire sur le parc domanial qu’ils occupent. Pour autant, le CAS immobilier, à vocation interministérielle, demeure un vecteur non négligeable à disposition de la direction de l’immobilier de l'État et des préfets de région pour orienter et impulser l’action des acteurs conformément à la politique immobilière de l'État.
 
@@ -563,7 +547,6 @@ Le CAS immobilier finance une partie réduite des dépenses relevant des objecti
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique immobilière de l'État DPT 23 -->
 
 <!-- tableau id=p023-t127 pages=23 -->
 - **Titre** : Acquisitions de plus de 0,5 million d’euros de l’État et de ses établissements et opérateurs en 2020
@@ -630,7 +613,6 @@ Il s’agit des prises à bail (ou renouvellement de contrat) intervenues depuis
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Politique immobilière de l'État DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 Prises à bail (ou renouvellement de contrat) les plus importantes depuis le 1er janvier 2020, par l’État et ses opérateurs
 
@@ -679,7 +661,6 @@ L’impact de la crise sanitaire sur l’augmentation des prix des matières pre
 Pour mieux suivre et analyser la dépense immobilière de l’État, la DIE a mis en place une comptabilité analytique (CAN) bâtimentaire dont l’objectif est de calculer le coût complet de fonctionnement des actifs occupés par les services de l’État, immeuble par immeuble. Elle concerne les bâtiments de toutes natures, occupés par des services de l’État (hors ministère des Armées), que celui-ci en soit propriétaire ou locataire.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique immobilière de l'État DPT 25 -->
 
 Un référentiel reprenant tous les comptes susceptibles de porter de la dépense immobilière constitue le cadre de la CAN bâtimentaire. L'objectif est d'obtenir, pour chaque bâtiment, un coût complet.
 
@@ -704,7 +685,6 @@ Le bilan du dispositif réalisé en 2019 a confirmé l’intérêt des acteurs c
 En 2020, la répartition, en nombre de biens cédés, par catégories, est la suivante :
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Politique immobilière de l'État DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 La répartition par ministère des cessions en 2020 et en nombre est la suivante :
 
@@ -723,7 +703,6 @@ En 2020, le prix de vente moyen est de 170 602 € (887 784 € en 2019). Le
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique immobilière de l'État DPT 27 -->
 
 Le tableau ci-après présente les valeurs des biens cédés de 2012 à 2020 avec les cessions exceptionnelles dont la prévision tant sur la date que sur le montant est souvent complexe à établir avec précision :
 
@@ -734,7 +713,6 @@ Source : Outil de suivi des cessions.
 Source : Outil de suivi des cessions.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Politique immobilière de l'État DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 <!-- tableau id=p028-t126 pages=28 -->
 - **Titre** : La répartition des cessions par type de biens (en valeur de cessions) au 1er juillet 2021 est la suivante :
@@ -777,7 +755,6 @@ En 2020, la répartition du parc immobilier cédé par l’État par ministère 
 Source : Outil de suivi des cessions.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique immobilière de l'État DPT 29 -->
 
 <!-- tableau id=p029-t138 pages=29-30 -->
 - **Titre** : Du 1er janvier 2017 au 31 décembre 2020, la répartition du parc immobilier cédé par l’État par ministère (en euros) est la suivante :
@@ -852,7 +829,6 @@ Source : Outil de suivi des cessions.
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Politique immobilière de l'État DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 Source de données : Outil de suivi des cessions.
 
@@ -880,7 +856,6 @@ Pour le début de l’année 2021, la répartition par ministère des cessions 2
 Source de données : Outil de suivi des cessions au 1er juillet 2021.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique immobilière de l'État DPT 31 -->
 
 Le graphique ci-dessous, qui présente le nombre des cessions réalisées, par mois, depuis janvier 2019, met en évidence les effets de la crise sanitaire.
 
@@ -897,7 +872,6 @@ Source : Outil de suivi des cessions
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Politique immobilière de l'État DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 Les deux cessions exceptionnelles réalisées en 2019 mises à part, la baisse tendancielle des produits de cessions constatée entre 2015 et 2018 se poursuit en 2020. Cette tendance est liée à la diminution du nombre de biens vendus ainsi qu’à la diminution du prix de vente moyen, qui s’expliquent essentiellement par les mesures mises en place pour lutter contre la pandémie liée au COVID-19, et notamment la suspension des visites durant la période de confinement.
 
@@ -943,12 +917,10 @@ L'effort financier consenti par l’Etat à l'occasion de ces cessions s'élève
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique immobilière de l'État DPT 33 -->
 
 Logements financés à l'aide d'un prêt locatif aidé d'intégration (PLAI), d'un prêt locatif à usage social (PLUS), d'un prêt locatif social (PLS), d'un prêt social location-accession (PSLA).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Politique immobilière de l'État DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 En 2020, 6 biens domaniaux ont été vendus dans le cadre du dispositif de décote, pour un produit de cessions encaissé de 880 228 €. Le montant total de la décote consentie par l’État en 2020 s’élève à près de 5  M€. Le taux de décote global sur cette période est en moyenne de 82 %. Les biens cédés permettront la construction de 115 logements, tous sociaux.
 
@@ -971,7 +943,6 @@ En 2020, 6 biens domaniaux ont été vendus dans le cadre du dispositif de déco
 Le taux annuel moyen de décote dépend fortement des caractéristiques des opérations réalisées dans l’année. Ces caractéristiques varient chaque année en fonction des projets présentés et acceptés par l’État. À titre d’exemple, ces caractéristiques peuvent être la valeur du bien, la mixité sociale du projet, les facteurs de renchérissement du coût de construction (caractéristiques du sol, par exemple), la zone géographique (A1, B1, B2 ou C). Pour chaque opération, la décote dépend, au cas par cas, du projet concret, dans les limites posées par les dispositions législatives et réglementaires qui encadrent le dispositif. Il est donc possible qu’une opération avec 100 % de logements PLAI (prêt locatif aidé d’intégration) en zone tendue donne lieu à une décote de 100 % dans un cas et à une décote inférieure dans un autre, que deux opérations a priori similaires, par exemple la construction de logements PLAI, donnent lieu à un taux de décote différent.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique immobilière de l'État DPT 35 -->
 
 Toutefois, un mécanisme de plafonnement de la décote a été introduit par le décret n° 2019-1460 du 26 décembre 2019. Ce dernier insère un nouvel article R3211-32-7 au code général de la propriété des personnes publiques (CG3P), qui a pour objet de fixer un plafond du taux de décote en fonction du coût moyen du logement social, lorsqu’une collectivité territoriale, un établissement public ou encore une société disposent de réserves foncières ou de biens susceptibles d’accueillir un programme de logement sociaux, pour une surface de plancher au moins égale à celle du programme prévu par le demandeur. Ce dispositif visant à éviter pour l’État de subventionner de manière disproportionnée la construction de logements sociaux n’a pas encore été mis en œuvre.
 
@@ -999,7 +970,6 @@ Au 31 décembre 2020, cinq emprises de l’État ont été vendues à l’euro s
 Le coût cumulé total depuis la mise en place du dispositif en 2009 s’élève à 296 M €.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Politique immobilière de l'État DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 ### Effets de la crise sanitaire sur les cessions ou valorisations alternatives des biens immobiliers de l’État
 
@@ -1030,7 +1000,6 @@ Dans ce contexte, la DIE a entrepris une politique de recours au bail emphytéot
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique immobilière de l'État DPT 37 -->
 
 Les baux emphytéotiques figurant dans le tableau ci-dessus ne sont pas représentatifs de la nouvelle orientation en matière de valorisation du parc immobilier de l'État. Très divers et souvent anciennes, ces emphytéoses correspondent notamment à des biens confiés à des organismes du logement social tenus en contrepartie de réserver une part de leurs logements à des agents de l'État.
 
@@ -1065,7 +1034,6 @@ Parallèlement, la mise en place et l’essor d’AGILE a également pour object
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Politique immobilière de l'État DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 En moyenne annuelle, le  montant total de ces encaissements représente environ 1/10e des recettes domaniales du CAS (à compter de 2021, la cession de l’ensemble immobilier de la station des Thermes de Vichy est de nature à infléchir ce montant). Ce niveau de recettes s'explique majoritairement par des recettes pérennes, perçues chaque année, comme les redevances liées aux concessions ou aux conventions d'occupation.
 
@@ -1094,7 +1062,6 @@ Un entretien régulier et préventif permet de maintenir le parc en état d’ut
 La DIE dispose d’un indicateur global, combinant plusieurs aspects techniques, visant à évaluer l’état de santé général des bâtiments et donc du parc.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique immobilière de l'État DPT 39 -->
 
 Quatre niveaux de cotation sont utilisés :
 
@@ -1157,7 +1124,6 @@ L'indicateur « effort d'entretien du parc immobilier par l'État propriétaire�
 Source de données : inventaire immobilier (pour les surfaces), briques budgétaires pour les montants (déclarés par les ministères) – au 31 décembre de chaque année.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Politique immobilière de l'État DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 ### Financement sur le compte d'affectation spéciale « Gestion du patrimoine immobilier de l’État »
 
@@ -1186,7 +1152,6 @@ La DIE assure le pilotage de la politique immobilière en articulant son action,
 ### Pour assurer la gouvernance de la politique immobilière de l’État, la circulaire du Premier ministre du 27 avril 2016 a harmonisé la gouvernance nationale en créant une instance unique, la conférence nationale de l’immobilier public
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique immobilière de l'État DPT 41 -->
 
 (CNIP), présidée par le Premier ministre ou par le ministre en charge du Domaine dans son format stratégique et par le directeur de l’immobilier de l’État dans son format opérationnel.
 
@@ -1224,7 +1189,6 @@ Au global, la DIE pilote :
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Politique immobilière de l'État DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 ### Conférence nationale de l’immobilier public et conférences régionales de l’immobilier public
 
@@ -1241,7 +1205,6 @@ Compte tenu du nombre élevé de vecteurs budgétaires portant de la dépense im
 Insérées dans le cycle budgétaire, les conférences immobilières tenues annuellement avec chaque ministère, la direction du Budget et la DIE, permettent de réserver, au sein du cycle budgétaire, un temps dédié à l’étude de la dépense immobilière et de ses principaux déterminants. Elles abordent les principaux projets immobiliers de l’État et de ses opérateurs dans la pluri-annualité, ainsi que l’enjeu prioritaire qu’est l’entretien lourd du parc immobilier.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique immobilière de l'État DPT 43 -->
 
 Les onze conférences immobilières du printemps 2021 ont permis de disposer d’une vision actualisée des principaux enjeux techniques et budgétaires de chaque ministère (hors services déconcentrés) et de ses opérateurs, et de nourrir l’exercice de budgétisation du PLF 2022. Elles ont permis de partager entre le ministère, la DB et la DIE les principaux enjeux de la politique immobilière de l’État. Les conférences ont porté en grande partie sur la dimension budgétaire et immobilière de la transition écologique, les conséquences de la crise sanitaire sur le décalage des opérations immobilières et l’organisation future des espaces de travail.
 
@@ -1274,7 +1237,6 @@ La principale caractéristique de ces schémas est de partir d’un diagnostic d
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Politique immobilière de l'État DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 ### Schémas directeurs immobiliers régionaux
 
@@ -1313,7 +1275,6 @@ Les circulaires du Premier ministre du 24 juillet 2018 relatives à l'organisati
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique immobilière de l'État DPT 45 -->
 
 ### Schémas pluriannuels de stratégie immobilière des opérateurs
 
@@ -1342,7 +1303,6 @@ Le système d’informations de la DIE a également été complété par une nou
 S’assurer de la performance technique et économique des projets immobiliers ne consiste pas seulement en un rôle de vérification de normes et d’objectifs de la PIE afin de s’assurer que les préconisations sont bien appliquées. Il s’agit bien plus d’un rôle de conseil et d’accompagnement des porteurs de projets.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Politique immobilière de l'État DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 ### Labellisation
 
@@ -1374,7 +1334,6 @@ Entre octobre 2016 et le 31 décembre 2020, 700 projets immobiliers ont été la
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique immobilière de l'État DPT 47 -->
 
 <!-- tableau id=p047-t168 pages=47 -->
 | 114 labellisations en CNIP : | 91 projets | Services déconcentrés (dont mixte) |
@@ -1412,7 +1371,6 @@ La rénovation du Palais historique de l’Île de la Cité a été engagée ave
 ### Ce projet de nouvelle cité administrative, retenue sur le programme P348 a été estimé à 149 M€ et consiste en la construction d'un bâtiment à haute performance environnementale prévue pour 2023. Il regroupera les services de
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Politique immobilière de l'État DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 l'État aujourd’hui implantée dans une tour immeuble de grande hauteur devenu obsolète et doit participer à la revitalisation du quartier de la Porte des Postes, au sud du centre-ville.
 
@@ -1445,7 +1403,6 @@ En vue de regrouper sur un site unique les services de la DGSI actuellement rép
 L'État souhaite réaliser sur le site de l’ancien hôpital militaire du Val de Grâce à Paris un campus de recherche et d’innovation dédié à la santé numérique. Le site regroupera plusieurs établissements publics de recherche et de formation, ainsi que des acteurs publics et privés intervenant dans le domaine de la santé numérique.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique immobilière de l'État DPT 49 -->
 
 Le site sera divisé en deux composantes. Il comprendra, d’une part, une partie strictement privée qui sera construite autour d’un hôtel d’entreprises destiné à des grands groupes, start-up, etc. en lien avec la thématique, un centre de conférence et de formation et des services offerts aux occupants du site et, d’autre part, une partie publique destinée à héberger les locaux des établissements publics afin qu’ils y exercent leurs activités dans un environnement porteur et en synergie avec les acteurs privés du secteur.
 
@@ -1478,7 +1435,6 @@ La mutualisation est un levier d’action privilégié dans la mise en œuvre de
 La circulaire du Premier ministre du 24 juillet 2018 relative à l'organisation territoriale des services publics rappelle aux préfets cet objectif de mutualisation des implantations immobilières. Les courriers du 18 juin 2019 du ministre chargé du Domaine aux ministres et aux préfets de région relatifs au renouvellement du SPSI des ministères donnent les orientations pour lutter contre l’émiettement des implantations et mutualiser, à chaque fois que possible les espaces, dans un souci d’économie et de réduction de l’empreinte énergétique des bâtiments.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Politique immobilière de l'État DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 Pour produire tous leurs effets, ces opérations de regroupement doivent être optimisées en termes de densification, faciliter la mutualisation des services communs (accueil, personnel d’entretien, salle de réunion…) et générer des économies substantielles, notamment en matière d'énergie.
 
@@ -1512,7 +1468,6 @@ La mise en place de secrétariats généraux communs (SGC) aux préfectures et d
 Chaque projet immobilier est l'occasion de rationaliser l'occupation des surfaces et de s'assurer que le ratio plafond de surface utile brute de 18 à 20 m²/poste de travail (selon les tensions du marché immobilier) est bien appliqué.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique immobilière de l'État DPT 51 -->
 
 Le ratio SUB/poste de travail est le plus pertinent dans la mesure où la surface utile brute correspond à la surface achetée ou louée et entretenue. Le ratio de SUN dépend, en revanche, du rendement de plan de chaque immeuble. Si dans certains cas (celui par exemple des immeubles anciens), la configuration des locaux ne permet pas d'améliorer sensiblement le rendement de plan, la DIE demande, dans le cadre de la labellisation des projets immobiliers, un rendement de plan dépassant 67 % et un ratio de SUB inférieur aux plafonds précités.
 
@@ -1544,7 +1499,6 @@ Source : inventaire immobilier de l’État.
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Politique immobilière de l'État DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 Source : OAD premier trimestre 2021. Ces données sont issues des informations déclaratives portées par les administrations occupantes dans le RT. Elles ne peuvent actuellement avoir le même niveau de fiabilité et d’exhaustivité que celles de l’inventaire immobilier de l’État qui, en tant que données comptables, entrent dans le périmètre de la procédure de certification des comptes de l’État par la Cour des comptes. Pour autant, le niveau de complétude du RT et la stabilité de ces données permettent d’en dégager nettement une tendance.
 
@@ -1583,7 +1537,6 @@ La direction de l'immobilier de l’État exploite ainsi les données de l’inv
 Le périmètre retenu prend en compte l’occupation des surfaces par les services de l’État (hors établissements publics et opérateurs) en propriété ou en location.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique immobilière de l'État DPT 53 -->
 
 ### Conventions d’utilisation
 
@@ -1617,7 +1570,6 @@ Par ailleurs, les premières CDU conclues en 2010, 2011 et 2012 par l’État pr
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Politique immobilière de l'État DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 À partir d’un modèle de CDU adapté, élaboré avec la direction de l’immobilier de l'État, le ministère de l’Europe et des Affaires étrangères a lancé dès 2019 une campagne générale d’établissement des CDU pour le parc immobilier à l’étranger.
 
@@ -1642,7 +1594,6 @@ L'opération a généré des gains bruts issus d’opérations de résiliation d
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique immobilière de l'État DPT 55 -->
 
 En 2019, dans le cadre de l'assistance à l'optimisation des baux privés de l'État ainsi que de la maîtrise des dépenses publiques, la DIE et la direction des achats de l’État (DAE) ont mis à la disposition des services de l'État l'accord-cadre Optibaux 2. Notifié le 4 juin 2019, Optibaux 2 s’adresse aux baux de l’État et à ceux de 112 établissements publics nationaux adhérents, dont le loyer annuel est supérieur à 50 000 €.
 
@@ -1669,7 +1620,6 @@ Les biens immeubles et terrains domaniaux inoccupés détenus par l’État et s
 - biens remis au Domaine suite à décision d'inutilité de l’occupant ou à l'échéance du titre d'occupation délivré par un service de l'État ;
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Politique immobilière de l'État DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 - les biens vacants et sans maître devenus propriété de l'État qui n'ont jamais été mis à disposition d’un occupant.
 
@@ -1702,7 +1652,6 @@ La lecture sur trois ans permet de constater au 31 décembre 2020 une diminution
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique immobilière de l'État DPT 57 -->
 
 Source des données : inventaire immobilier de l’État Re-Fx.
 
@@ -1731,7 +1680,6 @@ La mise aux normes de ce parc, le respect des règles d’accessibilité répond
 Cet aspect a été abordé supra avec le mécanisme de la labellisation. Deux autres points complètent la démarche de PIE en cette matière.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Politique immobilière de l'État DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 ### Accessibilité
 
@@ -1772,7 +1720,6 @@ La convention d'utilisation, socle juridique matérialisant l'occupation des bie
 L'objectif de ces contrôles n'est pas de sanctionner les occupants des immeubles domaniaux, mais de les accompagner et de mettre en exergue les travaux d'entretien à réaliser ou les difficultés qu’il convient d’intégrer dans la réflexion des SDIR et des SPSI. Les contrôles périodiques permettent ainsi d’alimenter ou d’orienter la réflexion stratégique (valorisation, densification, mutualisation, réimplantation, cession…) en conférant un caractère utile et opérationnel.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique immobilière de l'État DPT 59 -->
 
 Le mode opératoire de la campagne, dont le pilotage est confié aux RRPIE, qui s’appuient sur les CDPIE et les SLD, conforte la transition vers une approche bâtimentaire. Comme lors des campagnes précédentes, les contrôles périodiques de l’année 2020 ont été menés en adéquation avec les principes de la PIE et visaient à fiabiliser les données de description du parc immobilier domanial occupé par l’État et ses établissements publics. Les immeubles considérés comme stratégiques pour la PIE, notamment les bâtiments représentant un enjeu immobilier et/ou budgétaire avéré, sont ciblés en priorité par les acteurs des contrôles. Une attention particulière a été portée au volet bâtimentaire afférent à l’immeuble et à son entretien, tout en suivant les contrôles des obligations réglementaires.
 
@@ -1801,7 +1748,6 @@ La DIE et le ministère de la Transition écologique (MTE) animent par ailleurs 
 L’aspect énergétique et la réduction des gaz à effets de serre font partie des indicateurs observés lors des procédures de labellisation tant au niveau national que régional. La démarche de labellisation des projets immobiliers a intégré, dès 2019, des critères environnementaux plus exigeants. Compte tenu des obligations réglementaires en matières de qualité environnementale des prises à bail nouvelles et de constructions neuves sous maîtrise d’ouvrage publique, les critères de performance énergétique et de réduction des émissions de gaz à effet de serre sur l’ensemble du cycle de vie des bâtiments sont évalués chaque fois que possible à travers le prisme du référentiel « Énergie positive, réduction carbone » (E+C-).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Politique immobilière de l'État DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 Au-delà de ces actions d’ores et déjà engagées, la transition énergétique s’inscrit également dans le temps long au travers du retrait des chaudières au fioul, à l’installation progressive de bornes de recharge pour véhicules électriques, d’ampoules électriques basses consommation… ainsi qu’à tous types de dispositifs que la technologie rendra accessibles dans les années à venir. Outre la mobilisation de la fonction immobilière sur les enjeux de la transition énergétique, la sensibilisation des occupants constitue un enjeu majeur et permanent.
 
@@ -1838,7 +1784,6 @@ Ces données déclaratives – et sujettes à fortes variations – donnent une 
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique immobilière de l'État DPT 61 -->
 
 <!-- tableau id=p061-t114 pages=61 -->
 | Par type d’énergie (en M€) | 2019 | 2020 |
@@ -1870,7 +1815,6 @@ Le 17 mai 2020, le ministère de la transition écologique a reporté d’un an,
 Le déploiement progressif depuis décembre 2019 de l’outil de suivi des fluides interministériels (OSFI) piloté par la DIE et la direction des achats de l'État (DAE), permet de mieux identifier les gisements d’économies et les actions à mettre en œuvre. Les différentes fonctionnalités de cet outil permettent en effet de cartographier précisément les enjeux liés à l’utilisation de l’énergie dans les bâtiments de l’État, d’identifier les surconsommations pour les corriger et d’en supprimer les coûts indus. Il est le support de l’animation d'un réseau interministériel de référents nationaux et régionaux dont l'objectif sera de détecter les immeubles présentant les enjeux les plus importants de réduction des consommations et d'engager les actions correspondantes.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Politique immobilière de l'État DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 Après une phase d’initialisation, la première vague de déploiement a été lancée auprès des ministères en juin 2019. Elle concernait le périmètre des dépenses de gaz et d’électricité compris dans les marchés interministériels d’approvisionnement portés par la direction des achats de l’État. La plate-forme de l’OSFi a été  ouverte aux ministères le 16 décembre 2019.
 
@@ -1905,7 +1849,6 @@ Le but de ce programme est de financer des opérations de restructuration immobi
 ### L'année 2018 a été dédiée à l'approfondissement de la connaissance technique du parc immobilier de 54 cités administratives par le biais d'audits techniques et énergétiques permettant d'identifier les sites nécessitant des travaux
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique immobilière de l'État DPT 63 -->
 
 importants. Les résultats de ces audits ont permis l'élaboration de projets globaux, sous la responsabilité des préfets de région et de département, intégrant les problématiques bâtimentaires, énergétiques et d’optimisation immobilière, avec proposition de plusieurs scénarios plus ou moins ambitieux.
 
@@ -1942,7 +1885,6 @@ Plusieurs enseignements peuvent d’ores et déjà être tirés de ce programme 
 - au plan opérationnel, la mise en œuvre du projet de chaque cité implique une équipe stable, sous la direction du préfet de département, et encadrée par un comité de pilotage rassemblant l’ensemble des services concernés. Au plan national, la DIE a assuré le pilotage et le suivi de la bonne mise en œuvre des projets et le maintien des performances prévues. La mobilisation et la stabilité des acteurs à tout niveau est une condition essentielle à la réussite des projets, y compris pour faire face à la crise sanitaire.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Politique immobilière de l'État DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 ### Programme TIGRE
 
@@ -1975,7 +1917,6 @@ Trois principes ont également guidé le Gouvernement dans le choix des projets�
 Il s’agissait également de répondre aux objectifs traditionnels de la politique immobilière de l’État, notamment en améliorant les conditions de travail des agents et l’accueil des usagers.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique immobilière de l'État DPT 65 -->
 
 Ces opérations sont financées sur le programme 362 « Écologie » de la mission Plan de relance. Les 2 700 M€ d’autorisations d’engagement sont positionnés sur un budget opérationnel de programme dont la responsabilité est confiée au directeur de l’immobilier de l'État. La mise en œuvre par la DIE a associé étroitement le MESRI pour la composante universitaire et de recherche. Elle a en outre fait l’objet de mesures de contrôle interne et de suivi spécifiques avec :
 
@@ -2000,7 +1941,6 @@ L’objectif était de faire le pont entre la recherche et la pratique en faisan
 - sur le développement prévisible du télétravail et ses conséquences sur l’organisation et les espaces de travail ;
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Politique immobilière de l'État DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 - sur l’aménagement de l’espace pour concilier sécurité sanitaire, travail en équipe en mode projet et lien social ;
 
@@ -2035,7 +1975,6 @@ Les actions prioritaires concernent :
 Le renforcement des missions régionales de politique immobilière de l’État, décidé dans le cadre d’une communication en Conseil des ministres du 20 janvier 2016, s'est traduit par l'implantation d'emplois supplémentaires auprès de chaque RRPIE (via le redéploiement d'emplois d'évaluateurs) et par le recrutement d'agents issus de corps techniques des services de l’État, afin de disposer de toutes les compétences utiles pour la gestion du patrimoine de l’État (ingénieurs économistes de la construction, ingénieurs des travaux publics de l’État, ingénieurs des services techniques du ministère de l'Intérieur, ingénieurs des ponts, des eaux et forêts...). Des postes sont également offerts régulièrement en administration centrale à des profils similaires, en fonction des besoins et y compris pour des agents contractuels.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique immobilière de l'État DPT 67 -->
 
 En parallèle, des modules de formation ont été élaborés et dispensés en matière de pilotage stratégique de parc (« asset management »), d'analyse économique et financière, de négociation de baux, de cessions, de gestion domaniale et de commercialisation des biens immobiliers, afin de renforcer l'expertise de l'ensemble des acteurs.
 
@@ -2069,7 +2008,6 @@ OBJECTIF DPT-2472 : Améliorer l'efficience de la gestion immobilière
 OBJECTIF DPT-2469 : Améliorer la gestion des projets immobiliers
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Politique immobilière de l'État DPT AMÉLIORER LA GESTION DU PATRIMOINE IMMOBILIER DE L'ÉTAT PLF 2022 -->
 
 ## AXE 1 : AMÉLIORER LA GESTION DU PATRIMOINE IMMOBILIER DE L'ÉTAT
 
@@ -2121,7 +2059,6 @@ Mode de calcul :
 - Dénominateur : surface utile nette (SUN) en m² des services déconcentrés de l’État dont les crédits relatifs à l’immobilier occupant sont gérés par le programme.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2022 AMÉLIORER LA GESTION DU PATRIMOINE IMMOBILIER DE L'ÉTAT Politique immobilière de l'État DPT 69 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2166,7 +2103,6 @@ Le ratio "SUN / effectifs administratifs" :
 -Dénominateur : effectifs administratifs soit effectifs physiques possédant un poste de travail (bureau). Sont exclus les agents techniques de maintenance, les agents de sécurité, les agents d’entretien et de nettoyage, ainsi que le personnel de restauration.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Politique immobilière de l'État DPT AMÉLIORER LA GESTION DU PATRIMOINE IMMOBILIER DE L'ÉTAT PLF 2022 -->
 
 Le ratio "entretien courant / SUB":
 
@@ -2218,7 +2154,6 @@ Sous-indicateur : « ratio d’entretien courant / SUB CSA »
 Sources des données : les données sont fournies par la direction administrative financière et des systèmes d’information du CSA
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2022 AMÉLIORER LA GESTION DU PATRIMOINE IMMOBILIER DE L'ÉTAT Politique immobilière de l'État DPT 71 -->
 
 Modalités de calcul :
 
@@ -2281,7 +2216,6 @@ Soit la formule : (somme des budgets réactualisés ou finaux – somme des bud
 Ratio SUN / Poste de travail
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Politique immobilière de l'État DPT AMÉLIORER LA GESTION DU PATRIMOINE IMMOBILIER DE L'ÉTAT PLF 2022 -->
 
 Source des données :  MI / DEPAFI / SDAI.
 
@@ -2328,7 +2262,6 @@ L'augmentation faciale découle de l'actualisation des m² de SUN constatée dan
 La cible 2023 est révisée, en conséquence, à un ratio de 9.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2022 AMÉLIORER LA GESTION DU PATRIMOINE IMMOBILIER DE L'ÉTAT Politique immobilière de l'État DPT 73 -->
 
 ### Ratio entretien lourd / SUB et ratio entretien courant / SUB
 
@@ -2377,7 +2310,6 @@ Par ailleurs, les dépenses d’entretien courant, de maintenance préventive et
 Enfin, les dépenses d’entretien lourd, imputées sur le CAS « Gestion du patrimoine immobilier de l’État », ne devraient pas diminuer.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Politique immobilière de l'État DPT AMÉLIORER LA GESTION DU PATRIMOINE IMMOBILIER DE L'ÉTAT PLF 2022 -->
 
 ### INDICATEUR P124-10898-11896
 
@@ -2426,7 +2358,6 @@ Pour les agences régionales de santé , l’actualisation de la prévision 2020
 La libération de m² réalisée par les ARS ne se traduit toutefois pas nécessairement par une amélioration du ratio compte tenu de la baisse d’effectifs qui peut être constatée sur la même période.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2022 AMÉLIORER LA GESTION DU PATRIMOINE IMMOBILIER DE L'ÉTAT Politique immobilière de l'État DPT 75 -->
 
 La prévision pour 2021 tient compte de la réalisation d’opérations immobilières par les ARS qui permettent ainsi de poursuivre la réduction des surfaces qu’elles occupent afin de se rapprocher du ratio cible de la DIE du 12m² SUN / Poste de travail.
 
@@ -2483,7 +2414,6 @@ L'indicateur est en légère baisse du fait de la densification des locaux indui
 La variation de l’indicateur en 2021 s’explique par la comptabilisation du site de Maine dans son intégralité et la réintégration du bâtiment D. Le bâtiment E n’est, lui, plus comptabilisé dans la surface utile nette compte tenu des travaux prévus sur ce dernier, en 2021.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Politique immobilière de l'État DPT AMÉLIORER LA GESTION DU PATRIMOINE IMMOBILIER DE L'ÉTAT PLF 2022 -->
 
 #### Concernant le ratio entretien lourd/SUB :
 
@@ -2539,7 +2469,6 @@ La valeur de cet indicateur est estimée à 41,20 €/m² pour 2021 au titre des
 L’année 2021 verra à son tour le renouvellement du marché d’exploitation-maintenance (multi-techniques) de l’Arche Paroi Sud et de la Tour Séquoia, ce qui pourra là aussi conduire à une variation du montant sur le poste de dépense afférent.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2022 AMÉLIORER LA GESTION DU PATRIMOINE IMMOBILIER DE L'ÉTAT Politique immobilière de l'État DPT 77 -->
 
 ### Sous-indicateur 1.2.2 : ratio d'occupation.
 
@@ -2602,7 +2531,6 @@ Ratio Entretien lourd / SUB (uniquement immobilier de bureaux en domanial)
 Dépenses (en CP) d’entretien lourd des services déconcentrés et de l’administration centrale sur le programme 214 auquel s’ajoute pour l’administration centrale, le programme 723 « Opérations immobilières et entretien des bâtiments de l’État ».
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Politique immobilière de l'État DPT AMÉLIORER LA GESTION DU PATRIMOINE IMMOBILIER DE L'ÉTAT PLF 2022 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2627,7 +2555,6 @@ La poursuite de la démarche de rationalisation et de densification des locaux e
 La prévision actualisée 2020 est stable par rapport à la prévision initiale. En effet, les effectifs et les surfaces évoluent peu du fait de la reconduction du bail d’occupation de la Tour Mirabeau jusqu’en 2024. La prévision 2021 et la cible 2023 sont abaissées à 13 m² par poste de travail et s’expliquent par la baisse des surfaces utiles brutes et nettes. Cette baisse résulte du déménagement des inspecteurs généraux de l’enseignement supérieur et de la recherche depuis le bâtiment Carré Suffren (dont le bail est arrivée à échéance à la fin du premier semestre 2020) vers le site Descartes en juillet 2020.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2022 AMÉLIORER LA GESTION DU PATRIMOINE IMMOBILIER DE L'ÉTAT Politique immobilière de l'État DPT 79 -->
 
 #### Coût d’entretien (courant et lourd) et travaux structurants
 
@@ -2678,7 +2605,6 @@ Pour les ratios entretien courant/SUB et entretien lourd/SUB, l’échantillon u
 A noter : la surface utile brute (SUB) globale a légèrement augmenté (+ 68 035 m² l’étranger)  pour un total de 1,6 millions de m². Un important travail de consolidation des données SUB et SUN pour la France devrait amener un changement significatifs dans le cadre du RAP 2020.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Politique immobilière de l'État DPT AMÉLIORER LA GESTION DU PATRIMOINE IMMOBILIER DE L'ÉTAT PLF 2022 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2727,7 +2653,6 @@ La plupart de ces opérations ne seront achevées qu’en 2022.
 En parallèle, le ministère continue de mobiliser des ressources supplémentaires disponibles, afin de mener une opération prioritaire pluriannuelle de mise à niveau des installations électriques des postes à l’étranger qui se trouvent dans les pays les plus à risques, ainsi que dans ceux, où le climat et les conditions locales sont les plus pénalisants.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2022 AMÉLIORER LA GESTION DU PATRIMOINE IMMOBILIER DE L'ÉTAT Politique immobilière de l'État DPT 81 -->
 
 Enfin la campagne de diagnostics amiante que le MEAE mène dans tout son réseau diplomatique, à raison de 1 M€ par an de 2018 à 2021, sera poursuivie.
 
@@ -2779,7 +2704,6 @@ Les dépenses d'entretien courant et d'entretien lourd sont comprises dans le p�
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Politique immobilière de l'État DPT AMÉLIORER LA GESTION DU PATRIMOINE IMMOBILIER DE L'ÉTAT PLF 2022 -->
 
 Précisions méthodologiques
 
@@ -2824,7 +2748,6 @@ Au regard de la mise en place de la politique de site, les schémas directeurs i
 L’optimisation de la gestion immobilière des établissements est également encouragée par un dialogue contractuel renouvelé entre les établissements et le ministère dans le cadre de la politique de site.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2022 AMÉLIORER LA GESTION DU PATRIMOINE IMMOBILIER DE L'ÉTAT Politique immobilière de l'État DPT 83 -->
 
 Concernant le sous-indicateur relatif au taux d'occupation des locaux, une certaine prudence reste de mise. En effet, jusqu’à 2015 les taux d’occupation des amphithéâtres et des salles banalisées étaient globaux alors qu’avec le déploiement du référentiel technique ESR ceux-ci sont à l’échelle bâtimentaire. Bien que plus lourd à renseigner par les établissements, l’indicateur est plus précis, et permet de suivre la trajectoire au plus proche de la réalité.
 
@@ -2876,7 +2799,6 @@ Calcul du taux d'écart budgétaire:
 Source des données  : APIJ et service immobilier ministériel du secrétariat général.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Politique immobilière de l'État DPT AMÉLIORER LA GESTION DU PATRIMOINE IMMOBILIER DE L'ÉTAT PLF 2022 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2923,7 +2845,6 @@ Les opérations de Bourgoin-Jallieu et Vienne ont quant à elles pris du retard 
 Cependant, la prévision de l’indicateur est en baisse du fait de l’intégration de nouvelles opérations passées en commande au conseil d’administration de l’APIJ ou confiées aux départements immobiliers des directions interrégionales du secrétariat général.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2022 AMÉLIORER LA GESTION DU PATRIMOINE IMMOBILIER DE L'ÉTAT Politique immobilière de l'État DPT 85 -->
 
 - Opérations pénitentiaires :
 
@@ -2981,7 +2902,6 @@ Seule l’opération de Lisieux (judiciaire) sortira du périmètre de calcul (l
 Les prévisions 2021 sont donc sensiblement les mêmes que les prévisions actualisées de 2020.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Politique immobilière de l'État DPT AMÉLIORER LA GESTION DU PATRIMOINE IMMOBILIER DE L'ÉTAT PLF 2022 -->
 
 Cependant la commande de nouvelles opérations en conseil d’administration de l’APIJ pourrait amener à faire diminuer ces indicateurs.
 
@@ -3039,7 +2959,6 @@ Source des données  :
 Données de l’OPPIC. Périmètre : On considère les opérations de travaux, en cours ou achevées dans l’année, programmées sur le titre 5 dont la maîtrise d’ouvrage est déléguée à l’OPPIC par convention de mandat, relevant du programme 175 « Patrimoines ». L’indicateur porte sur un périmètre de 8 opérations en cours en 2018, 7 en 2019 et 7 en 2020.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2022 AMÉLIORER LA GESTION DU PATRIMOINE IMMOBILIER DE L'ÉTAT Politique immobilière de l'État DPT 87 -->
 
 Mode de calcul :
 
@@ -3091,7 +3010,6 @@ Le plan de transformation du service d'infrastructure de la défense 2020-2022 p
 La programmation 2021 relative aux opérations d'infrastructures supérieures à 5 M€ correspond en grande partie à la mise en œuvre du plan Famille dans le domaine du logement familial, la réalisation du plan Hébergement et du plan Lycées.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Politique immobilière de l'État DPT AMÉLIORER LA GESTION DU PATRIMOINE IMMOBILIER DE L'ÉTAT PLF 2022 -->
 
 La préparation de l'avenir, conditionnée par les objectifs de la LPM, conduit le SID à faire des choix stratégiques importants à travers :
 
@@ -3102,7 +3020,6 @@ La préparation de l'avenir, conditionnée par les objectifs de la LPM, conduit 
 Ces mesures visent à améliorer les performances en termes de respect des délais et des coûts du SID en s’appuyant sur une optimisation et une adéquation des ressources et des moyens. Elles permettent de maintenir sur les deux sous-indicateurs des prévisions stables par rapport au PLF 2020, malgré la programmation d’opérations très exigeante que porte le service.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État DPT 89 -->
 
 ## PRÉSENTATION DES CRÉDITS PAR PROGRAMME
 
@@ -3212,7 +3129,6 @@ Ces mesures visent à améliorer les performances en termes de respect des déla
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ### AUTRES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -3249,7 +3165,6 @@ P102 Accès et retour à l'emploi
 P103 Accompagnement des mutations économiques et développement de l'emploi
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État DPT 93 -->
 
 ### PRÉSENTATION DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -3283,7 +3198,6 @@ Le schéma pluriannuel de stratégie immobilière 2020-2025 de l’administratio
 À l’étranger, la politique d’investissement du MEAE s’est longtemps appuyée sur le programme 723, alimenté par les produits de cessions. La raréfaction des ventes et l'insoutenabilité de ce modèle sur le long terme a toutefois contraint le ministère à solliciter le retour à une dotation budgétaire pour financer ses opérations nouvelles à l’étranger. La dotation allouée à cet effet en 2021 s’élève à 41,7 M€.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Les besoins pour l’entretien lourd à l’étranger de la direction des immeubles et de la logistique (DIL) s’élèvent à 84,7 M€ en AE et 70 M€ dans le cadre du PLF 2022. La lettre plafond reçue fait apparaître que la dotation approuvée sera de 41,7 M€ en AE = CP. Cette dernière sera complétée par une dotation complémentaire de 36 M€ sur le CAS (dotation non soumis à contrepartie ou remboursement ultérieur).
 
@@ -3306,7 +3220,6 @@ En 2019 et 2020, la DSD a utilisé l’avance de sécurisation dévolue sur le C
 Les crédits de fonctionnement liés au maintien en condition opérationnelle des équipements de sécurité sont sur un tendanciel haussier (7,8 M€). En effet, l’actualité des dernières années ayant malheureusement montré qu’il n’existait aucun pays « totalement sûr », il convient de mettre à niveau les équipements de sécurisation (détecteurs magnétiques de métaux, systèmes anti-intrusion, contrôle d’accès par badge, mise en place de sas…) et de financer leur entretien.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État DPT 95 -->
 
 Enfin, la DIL pilote au sein du ministère la démarche « services publics écoresponsables », la Directrice des immeubles et de la logistique étant haut fonctionnaire au développement durable. Lancée par le Secrétaire général en septembre 2020 et se voulant inclusive, la démarche s’appuie sur des groupes de travail pour chaque axe, constitués d’agents de différentes directions. Elle est transposée à l’étranger via le projet Ambassades vertes dans un souci de sincérité, de transparence et d’adéquation de la politique extérieure du ministère, tout en prenant en compte les contraintes locales. Un appel à projets « innovons pour une Ambassade verte » permet de financer des projets proposés par les Ambassades.
 
@@ -3331,7 +3244,6 @@ Le prochain SPSI pour la période 2022-2026 intégrera des objectifs d’accompa
 Les SPSI de Campus France et d'Atout France sont en cours de finalisation et de validation.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ### P104 INTÉGRATION ET ACCÈS À LA NATIONALITÉ FRANÇAISE
 
@@ -3375,7 +3287,6 @@ Il existe aussi 15 zones d’attente (ZA) permanentes sous la responsabilité de
 L’OFPRA identifie également des crédits relevant de la politique immobilière de l’État issus de la subvention pour charges de service public (SCSP) qu’il perçoit.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État DPT 97 -->
 
 <!-- tableau id=p097-t209 pages=97 -->
 - **Titre** : P152 GENDARMERIE NATIONALE
@@ -3409,7 +3320,6 @@ Les retours des produits de cessions sont un complément important pour soutenir
 Rationaliser le patrimoine immobilier de l’État
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Chaque projet immobilier dispose d’un cahier des charges normé et adapté à la réglementation interne ou externe (chambres de sûreté, alarmes incendie, sécurisation des casernes…) et cohérent avec les spécifications édictées par la direction de l’immobilier de l’État. L’existence d’une section « normes prospectives », traitant entre autres des normes au sein de la DGGN, garantit le respect de ces prescriptions légales et réglementaires. La gendarmerie nationale poursuit l’effort pour optimiser la gestion de son parc immobilier en s’engageant depuis 2007 dans un « programme de performance » incluant :
 
@@ -3442,7 +3352,6 @@ Favoriser l’accès des sites aux personnes en situation de handicap
 Les unités de gendarmerie ouvertes au public font progressivement l’objet d’une mise aux normes d’accessibilité au profit des personnes à mobilité réduite. Les agendas d’accessibilité programmée ont ainsi été établis en 2015 par les préfectures avec un financement partiel à partir du programme 309, du 1 er janvier 2017 au 31 décembre 2017 à partir du programme 724 et, depuis le 1er janvier 2018, à partir du programme 723 - volet déconcentré -. Pour le parc domanial de la gendarmerie, une partie des travaux, relevant de l’utilisateur, est financée par le programme 152. Pour le parc locatif, si une grande partie des travaux d’accessibilité est financée par les propriétaires-bailleurs, la gendarmerie prend à sa charge ceux qui relèvent du locataire.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État DPT 99 -->
 
 ### EMPLOIS ET CRÉDITS DU PROGRAMME CONSACRÉS À LA POLITIQUE TRANSVERSALE
 
@@ -3481,7 +3390,6 @@ Sur la période des années 2021 et suivantes :
 - Chateaulin (29) : construction d’un stand de tir pour l’école de gendarmerie pour 1 M€ financés en 2022 ;
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 - Melun (77) : EOGN : construction d’un stand de tir avec le financement des études de faisabilité en 2021 ;
 
@@ -3525,7 +3433,6 @@ Le programme 161 se compose des quatre actions suivantes :
 - l’action n° 12 « préparation et Interventions spécialisées des moyens nationaux » regroupe les moyens nationaux que l’État met à la disposition de la population, au quotidien ou lors de catastrophes majeures tant naturelles que technologiques. Elle recouvre les crédits nécessaires à leur préparation opérationnelle et à leur emploi. C’est cette action qui porte les dépenses immobilières du programme 161 ;
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État 101 DPT -->
 
 - l’action n° 13 « soutien aux acteurs de la sécurité civile » correspond aux activités de coordination et de formation des autres acteurs de sécurité civile (services départementaux d’incendie et de secours et associations de sécurité civile) ;
 
@@ -3576,7 +3483,6 @@ Les principales opérations immobilières en cours sont les suivantes :
 - la rénovation du complexe de restauration (mess) de l’UIISC 7 à Brignoles, bâtiment ne répondant plus aux normes d’hygiène élémentaires
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 - le remplacement de portes de hangar et la mise à niveau des cuves d’avitaillement sur plusieurs bases hélicoptères (Paris, Ajaccio, Marignane …).
 
@@ -3626,7 +3532,6 @@ Les services de la police nationale occupent un parc immobilier composé de 3 42
 78 % du parc immobilier du programme relève du domanial, 16 % sont des surfaces locatives publiques et 6 % des surfaces locatives privées.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État 103 DPT -->
 
 Le parc immobilier de la police nationale est composé de bâtiments tels que :
 
@@ -3671,7 +3576,6 @@ Plusieurs opérations immobilières d’envergure ont été livrées en 2020 : 
 L'exécution 2020 recouvre la mise aux normes des stands de tir, des laboratoires de police scientifique, la réhabilitation des écoles et centres de formation ainsi que la réhabilitation des cantonnements CRS.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 En 2021, l’immobilier de la police nationale dispose de trois sources de financement :
 
@@ -3715,7 +3619,6 @@ Par ailleurs, un nouveau programme triennal immobilier couvrant la période 2021
 Le programme 207 retrace l’action et les moyens mis en œuvre par le ministère de l’Intérieur en matière de sécurité routière pour l’observation de l’insécurité routière, la communication nationale, les actions locales et l’éducation routière, en complément des actions menées principalement par les programmes « gendarmerie nationale », « police nationale » et « radars ».
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État 105 DPT -->
 
 La finalité de ce programme est de lutter contre l’insécurité routière et de réduire ainsi le nombre de personnes tuées ou blessées sur les routes de France. À partir des orientations fixées par le comité interministériel de la sécurité routière (CISR), les actions menées par le programme s’appuient sur trois composantes : le conducteur, la route et le véhicule.
 
@@ -3754,7 +3657,6 @@ En 2020, une partie des dépenses immobilières d’investissement a été dédi
 L’autre partie des dépenses a été dédiée aux travaux de rénovation des bâtiments et pistes d’examen ou de mise en sécurité des centres par l’installation de clôtures et portails.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 En 2021, les dépenses immobilières d’investissement concernent la rénovation lourde d’anciens centres d’examen (bâtiments, pistes) comme Mérignac (33), Lézennes (59), Aulnay-sous-Bois (93), ainsi que la poursuite d’opérations ayant débuté en 2020 :
 
@@ -3800,7 +3702,6 @@ Le programme est composé de cinq actions dont deux concourent à la politique i
 - l’action 04 « Cultes » qui recouvre le suivi des affaires relatives aux différents cultes : tutelle administrative sur les congrégations et collectivités religieuses, application du Concordat dans les départements du Bas-Rhin, du Haut-Rhin et de la Moselle. Le budget opérationnel de programme « cultes, association et soutien » comprend une unité opérationnelle « immobilier des cultes » sur laquelle sont inscrits les crédits d’investissement gérés par le bureau des affaires immobilières des préfectures, de la police et de la sécurité civile (Direction de l’évaluation de la performance, des affaires financières et immobilières - DEPAFI). Ces crédits sont destinés aux travaux de sécurisation et d’entretien des bâtiments cultuels dont l’État est propriétaire en Alsace-Moselle.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État 107 DPT -->
 
 Cette action sera cependant supprimée de la nomenclature du programme à compter de 2022, ses crédits étant transférés au programme 216 "conduite et pilotage des politiques de l'Intérieur" qui reprend à son compte les dépenses relatives au patrimoine des cultes détenu par l'État dans les départements concordataires.
 
@@ -3840,7 +3741,6 @@ PRÉSENTATION DU PROGRAMME
 Le programme 216 "Conduite et pilotage des politiques de l'Interieur" porte les fonctions de pilotage du ministère de l’intérieur au travers des activités d’état-major, d’expertise, de conseil et de contrôle qu’il assure. Il veille à la cohérence du soutien apporté par les fonctions support à dimension transversale exercées par le secrétariat général, assurant une gestion mutualisée de différentes prestations au profit des directions et services de l’ensemble du ministère. Il regroupe l’ensemble des crédits relatifs aux affaires juridiques et contentieuses du ministère ainsi que ceux du fonds interministériel de prévention de la délinquance (FIPD).
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 La stratégie pour 2022 est structurée autour de quatre axes :
 
@@ -3885,7 +3785,6 @@ Réduire l’impact environnemental
 Les marchés relatifs à l’immobilier de l’administration centrale prévoient quasi systématiquement des clauses sociales et/ou de protection de l’environnement (produits d’entretien, nettoyage, déchets, pesticides…).
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État 109 DPT -->
 
 <!-- tableau id=p109-t152 pages=109 -->
 - **Titre** : P354 ADMINISTRATION TERRITORIALE DE L'ÉTAT
@@ -3917,7 +3816,6 @@ Dans ce cadre, l’intervention du programme 354 est inégale selon le périmèt
 À ce titre, les indicateurs de performance immobilière du programme calculant les ratios d’entretien lourd par m² de surface utile brute (SUB), ainsi que les ratios d’entretien courant par m² de SUB s’attachent à isoler les surfaces (administration préfectorale seule ou bien  incluant préfectures, DDI et DR) selon le périmètre considéré.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ### 2 – La rationalisation, la modernisation du parc immobilier
 
@@ -3952,7 +3850,6 @@ Le programme 354 n’a pas été doté en PLF pour 2020 afin de financer les co�
 En 2021, les priorités immobilières du programme 354 portent principalement sur la poursuite du programme d’équipement des préfectures (PNE) pour une programmation de 27,8 M€ AE et 30,8 M€ CP. En effet, sur cet exercice budgétaire, les actions structurantes du périmètre immobilier soutenu classiquement par le programme 354, comme la sécurisation des sites préfectoraux, la labellisation des sous-préfectures en Espaces France Services ou l’accompagnement des projets immobiliers OTE, sont portées par le programme 363 « compétitivité » de la mission France Relance.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État 111 DPT -->
 
 ### Analyse de l’évolution des crédits
 
@@ -3984,7 +3881,6 @@ Enfin, cette exécution et ses prévisions ne retiennent pas les apprentis, qui 
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -4021,7 +3917,6 @@ En termes d’entretien courant des bâtiments (9 M€ en AE et 8,3 M€ en CP),
 La LFI 2021 devrait permettre la réalisation d’opérations importantes en Guyane telles que la rénovation de la totalité des voiries et réseaux, la construction de nouveaux plateaux pédagogiques et de bâtiments d’hébergement pour les volontaires stagiaires. Ces dépenses sont aussi programmées pour le regroupement et la réhabilitation des ateliers pédagogiques de Mayotte, la construction d’un bâtiment d’hébergement pour les cadres de la nouvelle compagnie de Bourail en Nouvelle-Calédonie, l’extension de l’infirmerie et la réfection des chambres et sanitaires à La Réunion ainsi que la démolition d’un bâtiment vétuste à la Martinique.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État 113 DPT -->
 
 Pour 2022, les dépenses d’infrastructure permettent de poursuivre le rattrapage du retard pris concernant la maintenance obligatoire, de débuter les projets en vue de se mettre en conformité avec les lignes directrices et objectifs du plan SMA2025, avec notamment la poursuite des travaux pour l’installation de la   3e compagnie de Mayotte à Combani, la mise à niveau des emprises afin de garantir un usage sécurisé des bâtiments existants, tout en améliorant leur performance technique et énergétique ainsi qu’ en abaissant leur coût de fonctionnement.
 
@@ -4072,7 +3967,6 @@ LADOM œuvre pour la réduction de la charge que représentent les loyers dans s
 LADOM souhaite, à moyen terme, mettre en place un schéma pluriannuel de stratégie immobilière permettant de rationaliser et d’optimiser la gestion de son parc immobilier.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ### P149 COMPÉTITIVITÉ ET DURABILITÉ DE L'AGRICULTURE, DE L'AGROALIMENTAIRE, DE LA FORÊT, DE LA PÊCHE ET DE L'AQUACULTURE
 
@@ -4121,7 +4015,6 @@ Le programme participe à la politique interministérielle de l'État par les su
 La contribution du programme à la politique transversale passe par la déclinaison de la politique immobilière de l’État par chacun des opérateurs (adoption d’un Schéma Pluriannuel de Stratégie Immobilière, labellisation des projets immobiliers). La poursuite de la rationalisation des implantations des opérateurs, de l'optimisation de l’occupation des locaux et d’amélioration des performances énergétiques des parcs immobiliers en est l’illustration. L’année 2021 a été marquée par la participation des opérateurs à l’appel à projet TIGRE et au plan de relance, à même de générer des économies budgétaires pour les exercices à venir.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État 115 DPT -->
 
 ### P206 SÉCURITÉ ET QUALITÉ SANITAIRES DE L'ALIMENTATION
 
@@ -4170,7 +4063,6 @@ Le programme participe à la politique interministérielle de l’État par les 
 - être un État exemplaire.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ### Contribution du programme à la politique transversale
 
@@ -4208,7 +4100,6 @@ Ces projets devraient être complétés par un projet d’envergure équivalent 
 Le programme 215 est le programme de soutien transversal à l’ensemble des programmes concourant à l’action du ministère de l’agriculture et de l’alimentation. La Secrétaire générale est responsable de programme.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État 117 DPT -->
 
 Les dépenses immobilières du programme concernent :
 
@@ -4241,7 +4132,6 @@ Alors que le ratio cible de SUN/pdT est amélioré, le MAA garantira la durabili
 Un projet de création du pôle agriculture sur le site domanial de l’école vétérinaire de Maisons-Alfort, prévoyant le regroupement de plusieurs opérateurs, après avoir été labellisé en mars 2019, se poursuit également. Des assistants à maîtrise d’ouvrage « pilote » et « juridique » ont été recrutés au premier semestre 2021. Le programme fonctionnel, technique et architectural est en cours d’élaboration pour permettre de lancer le dialogue compétitif préalable à la passation d’un marché global de performance.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ### P142 ENSEIGNEMENT SUPÉRIEUR ET RECHERCHE AGRICOLES
 
@@ -4302,7 +4192,6 @@ En 2014, l’État a pris la décision d’engager 30 millions d’euros dans le
 Les objectifs étaient de réhabiliter les réseaux et de rationaliser le bâti occupé par l’ENVA sur une parcelle plus réduite afin de dégager des surfaces valorisables pour l’implantation de partenaires naturels de l’ENVA issus des domaines de l’agroforesterie, de la recherche scientifique, de l’enseignement supérieur.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État 119 DPT -->
 
 Par ailleurs, l'implantation d'Agro Paris Tech et de l'INRA à Saclay est un enjeu majeur qui a pour ambition de développer une stratégie structurante à long terme, tout en misant sur une gestion performante, dans le cadre d'un contrat global conception/réalisation/maintenance. Un effort de mutualisation d'équipements (salles de cours, ressources documentaires) au niveau du campus est destiné à valoriser l'utilisation efficace de l'immobilier.
 
@@ -4338,7 +4227,6 @@ En 2020, des travaux ont été réalisés principalement au Danemark, en Italie 
 - rénovation du cimetière d’Elseneur au Danemark ;
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 - remise en état de toutes les tombes des cimetières de Rome et de Venafro en Italie, où des travaux sont mis en œuvre chaque année sur ces sites ;
 
@@ -4382,7 +4270,6 @@ Placé sous la responsabilité de la directrice générale des relations interna
 - d'orienter et de conduire la diplomatie de défense.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État 121 DPT -->
 
 ### OPÉRATEURS RATTACHÉS AU PROGRAMME
 
@@ -4427,7 +4314,6 @@ Il n’y a pas d’évolution significative pour les dépenses de fonctionnement
 Concernant les investissements, la priorité est toujours donnée à la mise en sécurité des sites et bâtiments existants, notamment les mises en sécurité réglementaires de bâtiments vétustes, les systèmes de contrôle des centres. Les montants indiqués intègrent notamment les dépenses liées au renforcement de la soufflerie S1 de Modane et les dépenses liées à l’opération de regroupement des centres ONERA d’Île-de-France sur le plateau de Saclay.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 <!-- tableau id=p122-t152 pages=122 -->
 - **Titre** : P178 PRÉPARATION ET EMPLOI DES FORCES
@@ -4461,7 +4347,6 @@ Jusqu’au 1er janvier 2020, la participation du programme 178 à la politique i
 Depuis le 1er janvier 2020, le programme 178 a repris d’une part, les dépenses d’infrastructure liées à l’activité opérationnelle qui sont portées par l’action 2 « préparation des forces terrestres », l’action 3 « préparation des forces navales » et l’action 4 « préparation des forces aériennes » et d’autre part, le budget de maintenance « locataire » qui sera quant à lui porté par l’action 5 « logistique et soutien interarmées ».
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État 123 DPT -->
 
 <!-- tableau id=p123-t152 pages=123 -->
 - **Titre** : P212 SOUTIEN DE LA POLITIQUE DE LA DÉFENSE
@@ -4503,7 +4388,6 @@ Le patrimoine immobilier du ministère des Armées représente près de 275 000
 Malgré un important effort de rationalisation, cet ensemble patrimonial considérable génère une charge d’entretien conséquente. Depuis quelques années, avec la priorité accordée aux infrastructures d’accueil et de soutien d’une nouvelle génération d’équipements militaires, l’état de la partie bâtie de ce patrimoine a tendance à se dégrader, ce qui affecte les conditions de travail et de vie du personnel.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Les crédits mobilisés depuis 2018 pour l’entretien des infrastructures[2] ont permis de ralentir la dégradation lente mais continue de l’état du patrimoine immobilier du ministère. Ainsi, sans mesure particulière, le patrimoine dit « à risque élevé » doublerait dans les toutes prochaines années, passant de 11 % en 2015 à 22 % du parc occupé en 2024. Cette projection montre aussi que l’effort consenti depuis 2018 devra s’inscrire dans la durée pour être totalement efficace.
 
@@ -4526,7 +4410,6 @@ Afin de répondre aux enjeux environnementaux et sociétaux inhérents à ses ac
 Il s’appuie sur des partenariats écologiques pour concilier la protection de la biodiversité avec les activités opérationnelles qu’ils pratiquent sur ses terrains qui présentent un intérêt faunistique et floristique remarquable (près de 42 300 ha sont d’ores et déjà classés Natura 2000) et investit environ 250 M€ annuellement pour la protection de l’environnement (dépollution, gestion des déchets, démantèlement d’équipements et d’installations, mise aux normes et rénovations d’installations classées pour l’environnement, prévention des risques environnementaux) et la lutte contre le changement climatique.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État 125 DPT -->
 
 Des crédits importants sont ainsi mobilisés pour financer des investissements de performance énergétique, tels que le remplacement de chaufferies au charbon ou au fioul lourd vétustes et fortement émissives en gaz à effet de serre. Ce budget finance aussi la passation de contrats de performance énergétique (CPE) qui ont pour objet d’améliorer la performance énergétique d’un ensemble de bâtiments par des investissements d’économies d’énergie et par une exploitation plus optimale des systèmes de production et de distribution d’énergie existants.
 
@@ -4567,7 +4450,6 @@ Par ailleurs, les dépenses suivantes ont été nouvellement imputées sur les
 [4]  Ce protocole qui associe, depuis 2005, le ministère de la Culture et celui des Armées, donne lieu, chaque année, à la programmation de travaux de rénovation du patrimoine historique militaire. Le ministère des Armées verse une subvention annuelle (≈10 M€) à l’opérateur du patrimoine et des projets immobiliers de la culture (OPPIC) qui assure la maîtrise d’ouvrage des travaux programmés.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 <!-- tableau id=p126-t152 pages=126 -->
 - **Titre** : P146 ÉQUIPEMENT DES FORCES
@@ -4623,7 +4505,6 @@ Elle relève d’autre part des investissements avec les activités :
 - réalisation d’autres opérations adaptées au profit des bases de défense.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État 127 DPT -->
 
 Pour les prochaines années, le principal chantier sera la poursuite du projet EMPIRE (ensemble de moyens pour la protection des informations numériques, des réseaux et des emprises), qui couvre l’ensemble des sites de la DGA hors du site de Balard.
 
@@ -4667,7 +4548,6 @@ En ce qui concerne spécifiquement les opérateurs, le programme 175 poursuit le
 L’année 2020 a vu l’avancement du projet Cluny IV (reprise des travaux de modernisation et de mise en accessibilité du parcours de visite du musée de Cluny à partir de septembre). Ce projet est amené à se poursuivre en 2021 et s’achever au premier semestre 2022. Les schémas directeurs de Versailles et de Fontainebleau se poursuivent, le second étant en voie d’achèvement de sa première phase en 2022. Le Grand Palais a fermé ses portes le 12 mars 2021 afin de permettre la réalisation des travaux du Nouveau Grand Palais. Les escaliers mécaniques du Centre Pompidou, plus communément connus sous le terme de « chenille », seront achevés d’ici la fin de l’année 2021. Enfin, le CMN poursuivra en 2022 les travaux de restauration du logis royal et du bâtiment du Jeu de Paume du château de Villers-Cotterêts.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ### Analyse de l’évolution des crédits
 
@@ -4694,7 +4574,6 @@ Le CMN a élaboré un nouveau schéma pluriannuel de stratégie immobilière (SP
 En matière de restauration et d’aménagement, l’année 2020 a notamment été marquée par l’achèvement du salon de Madame (jardin) au château de Champs sur Marne, la restauration de l’intérieur de l’église et du cloître du monastère de Saorge, le réaménagement du bâtiment d’accueil à l’abbaye du Thoronet, ainsi que le réaménagement de la librairie boutique du Panthéon.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État 129 DPT -->
 
 L’année 2021 devrait voir l’achèvement des opérations suivantes : la restauration et l’aménagement d’un circuit de visite pour l’Hôtel de la Marine, le réaménagement global du parc du Château de Maisons-Laffitte, la restauration du pavillon du Roi au Château d’Oiron, les travaux d’urgence de consolidation de l’aile italienne du Château de Castelnau et enfin la deuxième tranche des travaux liés aux remparts du château d’If.
 
@@ -4729,7 +4608,6 @@ Les missions de l’établissement public du château, du musée et du domaine n
 - assurer dans ces châteaux et domaines une fréquentation optimale adaptée aux capacités des différentes parties du site et l’accueil du public le plus large, en favoriser la connaissance et mettre en œuvre des actions d’éducation et de diffusion dans le but d’un égal accès de tous à la culture ;
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 - assurer l'étude scientifique des collections, de l'architecture et des jardins et concourir à l'éducation, à la formation et à la recherche dans les domaines de l'histoire, de l'histoire de l'art, de la muséographie, de la musique, de la musicologie et des autres arts de la scène ;
 
@@ -4758,7 +4636,6 @@ En 2020, les dépenses d’investissement mises en œuvre par l’établissement
 Du point de vue des financements, en LFI 2021, la subvention d’investissement s’élevait à 15 M€ en AE=CP (+4 M€ de CP par rapport à la LFI 2020). Afin de continuer l’effort d’accompagnement du financement du schéma directeur, notamment la préparation de la mise en sécurité du corps central Nord, la subvention d’investissement est augmentée de 3 M€ de CP en PLF 2022, s’élevant ainsi à 15 M€ en AE et 18 M€ de CP.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État 131 DPT -->
 
 Dans le cadre du plan France Relance, une dotation de 45 M€ sur la période 2021-2022 est prévue en faveur du château de Versailles afin d’assurer la relance des investissements. Ce montant constitue un plafond qui pourra être revu à la baisse en fonction de la réalité de la gestion 2021 et 2022.
 
@@ -4792,7 +4669,6 @@ En 2021, l’établissement prévoit dans son budget rectificatif 104,7 M€ en 
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -4831,7 +4707,6 @@ Les projets ainsi financés sont :
 Pour l’annuité 2022, des crédits issus du plan de relance et portés par une mission distincte sont susceptibles de venir apporter un financement supplémentaire aux projets immobiliers portés par ce programme.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État 133 DPT -->
 
 ### CRÉDITS DES OPERATEURS CONSACRÉS À LA POLITIQUE TRANSVERSALE
 
@@ -4879,7 +4754,6 @@ D’autres projets sont financés en 2022 sur le programme 363 « compétitivit
 À partir de 2021, les politiques de l’État dans le domaine culturel relatives à l’accès des citoyens à la culture, au soutien aux établissements d’enseignement supérieur culturel, au développement de l’éducation artistique et culturelle et aux actions en faveur de la langue française et des langues de France, portées jusqu’alors par le programme 224, seront désormais regroupées dans le nouveau programme 361 « transmission des savoirs et démocratisation de la culture ». Le programme 224 prend à partir de 2021 l’intitulé « soutien aux politiques du ministère de la culture » et continue à porter les crédits relatifs à la gestion et l’optimisation des fonctions de soutien du ministère, ainsi que ceux concourant à la valorisation de l’attractivité de la culture française à l’international.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Dans un souci de simplification et de lisibilité, afin de conserver un périmètre constant entre l’exécution 2020, la LFI 2021 et le PLF 2022.
 
@@ -4910,7 +4784,6 @@ Pour 2021, les dépenses immobilières du programme, telles que définies en LFI
 Ces dépenses sont poursuivies en PLF 2022 pour les mêmes montants.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État 135 DPT -->
 
 <!-- tableau id=p135-t152 pages=135 -->
 - **Titre** : P361 TRANSMISSION DES SAVOIRS ET DÉMOCRATISATION DE LA CULTURE
@@ -4950,7 +4823,6 @@ L’année 2020 a été marquée par la réalisation de travaux d’investisseme
 - 26,53 M€[1] en AE et 2,9 M€ en CP au titre des travaux de relocalisation de l’École nationale supérieure d’architecture (ENSA) de Marseille en centre-ville, dans le cadre de la création de l’Institut méditerranéen de la ville et des territoires (IMVT) avec l’Institut d’urbanisme régional d’Aix-Marseille Université et l’école nationale supérieure du paysage ;
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 - 0,56 M€ en AE et en CP relatifs aux travaux de construction de la nouvelle école nationale supérieure de la photographie d’Arles, dans des bâtiments plus adaptés à l’évolution des techniques de production des images ainsi qu’à la diversification des besoins de formation des professionnels.
 
@@ -4993,7 +4865,6 @@ Le programme 334 ne supporte que marginalement des dépenses immobilières. Les 
 - En 2021, les travaux de réhabilitation de quadrilatére Richelieu sont presque achevés. Le projet de rénovation, dont le coût total actualisé est estimé à 247,6 M€ (intégrant le coût des études pour la restauration des façades, hors coût de déménagement et de premier équipement), fait l'objet d'un financement interministériel. La participation du ministère de la culture et de la BnF, qui s'élève à 205 M€, au total, est financée par le programme 334 à hauteur de 164,75 M€ (pour la partie aménagement intérieur, incluant un apport de 8,4 M€ de la BnF sur crédits propres issus de mécénat, notamment pour le financement des études et travaux liés à la restauration de la salle ovale ou à des aménagements d'espaces d'exposition), et par le programme 175 " Patrimoines" de la mission "Culture" à hauteur de 40,2 M€ (pour la partie monuments historiques, clos et couvert et façade, aménagement);
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État 137 DPT -->
 
 - En 2022, les crédits d'investissement de la Bpi présentent une hausse de 35 M€ en AE et 5,3 M€ en CP au titre de son projet de rénovation et de modernisation, et pour contribuer à sa relocalisation temporaire pendant les travaux du Centre Pompidou.
 
@@ -5029,7 +4900,6 @@ De façon à terminer le plan de sauvegarde du Palais, le mandat confié à l’
 - valoriser le patrimoine immobilier : le CESE occupant des locaux prestigieux au cœur du 16 e arrondissement de Paris, il est essentiel qu’il puisse se doter d’un outil de gestion patrimoniale adapté et réfléchir à des opérations de valorisation de ses bâtiments.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ### EMPLOIS ET CRÉDITS DU PROGRAMME CONSACRÉS À LA POLITIQUE TRANSVERSALE
 
@@ -5069,7 +4939,6 @@ Elles ont pour mission de s’assurer du bon emploi de l’argent public et cont
 La Cour des comptes œuvre au respect de ces principes en examinant les comptes et en contrôlant la gestion de l’État et de ses opérateurs, des institutions de protection sociale, des entreprises publiques ou encore des organismes bénéficiaires de concours financiers publics. Le cas échéant, elle met en jeu la responsabilité des comptables publics et des ordonnateurs comptables de fait ou saisit les instances habilitées à prononcer d’autres sanctions. Par ailleurs, la Cour des comptes analyse la situation des finances publiques et évalue les politiques publiques. Enfin, elle certifie les comptes de l’État et ceux du régime général de la sécurité sociale.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État 139 DPT -->
 
 Les chambres régionales et territoriales des comptes remplissent, à l’égard des collectivités territoriales et des organismes publics qui en dépendent, les mêmes attributions d’examen des comptes des comptables publics et de contrôle de la gestion, à l’exception des missions de certification des comptes. Les chambres régionales et territoriales des comptes rendent également des avis sur les budgets de ces collectivités, sur leurs marchés et sur leurs délégations de service public.
 
@@ -5104,7 +4973,6 @@ L’année 2021 s'inscrit dans le schéma pluriannuel de stratégie immobilière
 Les dépenses immobilières 2020 se sont élevées à 10,38 M€ en CP soit une augmentation de 1,1 % par rapport aux dépenses enregistrées en 2019 (10,27 M€ de dépenses totales). Le niveau d’engagement a été, quant à lui, inférieur de 9,9 M€ par rapport à 2019, année au cours de laquelle d’importants engagements pluriannuels ont été effectués.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Ainsi, en 2019, des marchés interministériels d'énergie d’une durée de quatre ou deux ans avaient été engagés pour 2,3 M€ et plusieurs baux immobiliers avaient été réengagés, concernant principalement les sièges des chambres régionales et territoriales des comptes d'Auvergne-Rhône-Alpes (sept ans pour un total de 6,3 M€), d'Antilles-Guyane (9 ans pour un total de 3,8 M€) et de Corse (3 ans pour un total de 0,7 M€).
 
@@ -5138,7 +5006,6 @@ Le programme a pour finalité de garantir le respect du droit par l’administra
 Les crédits du programme 165 consacrés à la politique immobilière de l’État relèvent de l’action «  soutien », qui regroupe notamment l’ensemble des dépenses hors titre 2 exposées pour le programme au titre des fonctions support. Au sein de la juridiction administrative, l’utilisation de ces crédits, par une structure centrale professionnalisée, s’inscrit dans l’ensemble des axes stratégiques de la politique immobilière de l’État.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État 141 DPT -->
 
 ### Contribution du programme à la politique transversale
 
@@ -5199,7 +5066,6 @@ L’année 2021 est particulièrement marquée par :
 - l’achèvement des travaux d’amélioration du confort thermique de l’accueil du TA de Grenoble.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 L’année 2022 sera principalement caractérisée par l’ouverture de la cour administrative d’appel de Toulouse, l’emménagement du TA de Marseille dans ses nouveau locaux, la notification du marché public global de performance pour le relogement de la CNDA et du TA de Montreuil ainsi que la poursuite des études de conception, le lancement des travaux de la phase 2 de la réhabilitation de l’aile Colette du Palais-Royal, comme ceux du réaménagement des espaces publics du TA d’Amiens.
 
@@ -5239,7 +5105,6 @@ La mise en œuvre de la politique immobilière de l’État par le programme 129
 À cet égard, il faut noter la poursuite des cessions de divers sites rendus disponibles par le regroupement de nombreux services sur le site Ségur-Fontenoyr. Ainsi, sur les sept sites identifiés lors du projet, quatre ont déjà été cédés : l’hôtel de Broglie en 2016, l’hôtel de Vogüé, un premier lot de l’hôtel de Mailly-Nesles en 2018 et le bâtiment sis 113 rue de Grenelle en 2021.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État 143 DPT -->
 
 ### Contribution du programme à la politique transversale
 
@@ -5270,7 +5135,6 @@ Depuis 2020, une opération de rationalisation des bâtiments et de remises aux 
 Un transfert de 2 M€ en AE=CP a été réalisé du programme 129 vers le programme 212 «  soutien de la politique de la défense » au titre des études et travaux de restructuration.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ### Analyse de l’évolution des crédits
 
@@ -5297,7 +5161,6 @@ Pour établir la comptabilisation des emplois, la méthode retenue consiste à r
 Les dépenses de personnel consacrées à la mise en œuvre de la politique immobilière au sein du programme 129 sont principalement circonscrites à l’action 10 « soutien » et 02 « coordination de la sécurité et de la défense » et sont relativement stables. Elles représentent environ 45 emplois, pour un budget de l’ordre de 2,5 M€.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État 145 DPT -->
 
 <!-- tableau id=p145-t152 pages=145 -->
 - **Titre** : P308 PROTECTION DES DROITS ET LIBERTÉS
@@ -5337,7 +5200,6 @@ Le Contrôleur général occupe des locaux au 16-18 quai de la Loire dans le 19e
 Un nouveau bail (6/9 ans) a été conclu à date d’effet du 15 février 2015, pour un montant total de loyer s’établissant à 254 600 euros HT, avec une franchise de loyer de trois mois pour une surface d’environ 860 m 2. En 2021, une mesure nouvelle de 1,3 M€ en AE a été prévue afin de permettre l’engagement de 3 ans de loyers supplémentaires au même endroit.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 La Haute autorité pour la transparence de la vie publique
 
@@ -5375,7 +5237,6 @@ La création des directions interdépartementales des routes (DIR) en 2006 s’e
 \1. L’immobilier technique hors contrat de partenariat : plus de cent soixante sites ont été conservés pour lesquels il est nécessaire d'assurer la maintenance dite "propriétaire" et en particulier les travaux de réparations urgentes ainsi qu’aux dépenses incontournables suite aux conclusions des contrôles réglementaires sur ces installations. En parallèle, des investissements complémentaires sont parfois nécessaires, comme la construction d’annexes à certains CEI (hangars, couverture de stockage de sel, sécurisation de la gestion des déchets, traitement des eaux des plates-formes avant rejet au milieu naturel), l’extension, la réparation et le maintien de la sécurité et la salubrité des installations. En 2021, un montant de 12 M€ a été programmé en LFI.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État 147 DPT -->
 
 \2. Le contrat de partenariat pour le financement, la conception, la construction, l'entretien, la maintenance et la gestion de soixante-trois CEI du réseau routier national non concédé. Le contrat a été signé le 14 janvier 2010 pour une phase de réalisation qui s’est achevée avec l’acceptation par l’État du dernier CEI le 14 mai 2012. En 2021, le loyer de ce contrat représente 19,3 M€ en AE et 26 M€ en CP.
 
@@ -5419,7 +5280,6 @@ VNF a engagé, avec l’aide d’un Assistant à Maîtrise d’Ouvrage spéciali
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -5452,7 +5312,6 @@ Les services des affaires maritimes conservent certains loyers marchands (1,5 M�
 Actuellement, les grands projets immobiliers du programme sont ceux de l’ENSM (cf ci-dessous), de Fouillole en Guadeloupe (400 K€), des regroupements de sites comme pour les services de la Rochelle à la DIRM NAMO, ou les
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État 149 DPT -->
 
 CROSS (DIRM MEMN).  L’École nationale de la sécurité et de l’administration de la mer (ENSAM) a quant à elle procédé au regroupement de son siège sur le site du Havre.
 
@@ -5484,7 +5343,6 @@ Le programme 159 ne participe pas directement à la politique immobilière de l'
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -5523,7 +5381,6 @@ Avec le renouvellement du bail signé le 8 avril 2021 pour une durée ferme de 9
 Pour ce qui concerne les divisions territoriales de l’ASN (onze divisions implantées dans les locaux des DRIEAT-DREAL), leurs dépenses sont prises en charge par les BOP régionaux du programme 181. Il est rappelé que les dépenses immobilières des divisions territoriales sont, comme celles de la plupart des administrations déconcentrées, prises en charge sur le programme 333 « moyens mutualisés des administrations déconcentrées » notamment en ce qui concerne les loyers et les charges immobilières. Les dépenses immobilières des divisions territoriales sur le programme 181 revêtent un caractère résiduel et concernent uniquement les dépenses qui ne sont pas prises en charge sur le programme 333.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État 151 DPT -->
 
 ### SERVICE CENTRAL D’HYDROMÉTÉOROLOGIE ET D’APPUI À LA PRÉVISION DES INONDATIONS (SCHAPI)
 
@@ -5559,7 +5416,6 @@ L’école nationale des ponts et chaussées (ENPC) et l’école nationale des 
 La politique des moyens de l’immobilier définie et mise en œuvre par le programme 217 vise, dans un cadre contraint de maîtrise de la dépense, une offre de qualité adaptée aux besoins des services dans les meilleures conditions de coût et de délai. Elle doit fournir aux agents un environnement de travail satisfaisant dans des implantations immobilières rationalisées, en les faisant bénéficier de l’ensemble des services d’utilité collective nécessaires à leur activité, tout en optimisant les surfaces allouées en application des objectifs fixés par la politique immobilière de l’État. Les progrès réalisés en termes de rationalisation du patrimoine immobilier de l’État sont mesurés, dans le volet « performance » du programme 217, par un ratio d’efficience de la gestion immobilière en administration centrale, décliné respectivement en deux sous-indicateurs, l’un d’entretien courant et l’autre d’occupation  : coûts d’entretien courant/m2SUB et m2 SUN/postes de travail. Ainsi, l’opération de regroupement immobilier des services centraux des ministères sur 2 sites au lieu de 5 initialement, qui s’est achevée courant 2017, a permis de stabiliser le ratio d’entretien courant et d’améliorer le ratio d’occupation.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Plus précisément, le programme 217 finance, en administration centrale et dans les services déconcentrés ultramarins : les loyers marchands, les charges locatives, les taxes sur les bureaux, les dépenses d’entretien des immeubles (nettoyage et les petits travaux d’entretien courant), les dépenses énergétiques, les dépenses relatives au gardiennage, à l’accueil et à la sécurité incendie réglementaire et les dépenses d’entretien et de maintenance ainsi que les travaux lourds. Le programme participe également au financement des dépenses immobilières de ses opérateurs (ENPC et ENTPE), par le moyen de la subvention pour charges de service public qui leur est attribuée. Il peut financer occasionnellement des dépenses d’investissement immobilier relatives à des projets qui ne sont pas pris en charge par le compte d’affectation spécial « gestion du patrimoine immobilier de l’État » (par exemple les dépenses immobilières des écoles).
 
@@ -5590,7 +5446,6 @@ L’année 2022 sera sujette à de nombreuses variations en AE (à la baisse) qu
 Conformément au schéma pluriannuel de stratégie immobilière 2020-2024 de l’ENPC, les principaux projets immobiliers en cours inscrits au BI 2021 sont les suivants :
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État 153 DPT -->
 
 - restructuration des locaux de l’ancienne cuisine du bâtiment CARNOT-CASSINI – projet DNHLD (170 K€ de CP au BI 202I) : le marché a été notifié en mai 2019 et les travaux ont débuté en septembre 2019 pour une durée de 16 mois. En raison de la crise sanitaire, les travaux ont été réceptionnés en février 2021.
 
@@ -5625,7 +5480,6 @@ Des opérations ne portant pas sur la rénovation énergétique ont été inscri
 Enfin, un dispositif Intracting est en cours de mise au point avec la Caisse des Dépôts et Consignations pour financer, par des avances remboursables gagées par les économies attendues des travaux en cours, programmés ou à programmer, des travaux complémentaires. Ce dispositif permettra, en 2022, de compléter les financements reçus pour les opérations engagées, ainsi que pour lancer de nouvelles opérations d’économie d’énergie ou de réduction des impacts environnementaux, en anticipation des travaux à venir dans le cadre du CPER.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ### Analyse de l’évolution des crédits
 
@@ -5666,7 +5520,6 @@ Les financements disponibles sont, en AE 2021 :
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État 155 DPT -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -5703,7 +5556,6 @@ Cette action s'insère dans les orientations du plan stratégique du SNIA et not
 Services publics écoresponsables : réduire les consommations énergétiques :
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 En cohérence avec la circulaire "Engagements de l’État pour des services publics écoresponsables" du 25 février 2020, les actions de sensibilisation menées par le SG avec l’appui du SNIA pour réduire les consommations énergétiques se poursuivront en 2021. Des audits énergétiques seront notamment réalisés pour réduire les consommations d’énergies tertiaires et les émissions globales de gaz à effet de serre. 2021 sera également l'année de la mise en œuvre opérationnelle du nouvel outil de suivi de consommation des fluides au sein de l'ensemble des services.
 
@@ -5744,7 +5596,6 @@ Dans le contexte économique découlant de la crise, le projet annuel de perform
 - les mesures catégorielles nouvelles sont limitées à 1 M€ pour 2021.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État 157 DPT -->
 
 Concernant le SNIA, l’année 2021 n’est pas marquée par une évolution sensible des effectifs consacrés à l’activité d’opérateur immobilier pour le compte de la DGAC.
 
@@ -5782,7 +5633,6 @@ Améliorer la gestion du patrimoine immobilier de l’État en adaptant le patri
 Depuis 2011, les crédits immobiliers de la DGCCRF correspondant aux implantations en régions et départements   ont été en grande partie transférés sur le programme 354. La gestion des locaux hébergeant les agents CCRF en région et en département est assurée de façon mutualisée au sein des DDI, des DREETS et des DEETS.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Par exception, la DGCCRF continue à prendre en charge sur le programme 134 des crédits immobiliers pour les DEETS et l'École nationale de la concurrence, de la consommation et de la répression des fraudes (ENCCRF).
 
@@ -5824,7 +5674,6 @@ Les effectifs sont stables et ne connaîtront pas d’évolution majeure.
 Le programme 220 couvre l’activité de fourniture d’informations statistiques de l’institut national de la statistique et des études économiques (INSEE) aux acteurs institutionnels, économiques ainsi qu’au grand public. Territorialement, l’INSEE comprend 21 services en région, répartis sur 31 bâtiments et une direction générale installée dans un site à Montrouge, géré par le secrétariat général du MEFR.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État 159 DPT -->
 
 La stratégie immobilière de l’INSEE s’articule autour de trois objectifs majeurs :
 
@@ -5853,7 +5702,6 @@ Au titre de l’occupant, l’INSEE supporte des charges immobilières relativem
 Les questions immobilières sont traitées par la direction générale, à la division des « marchés et de l’immobilier » qui établit la programmation, suit sa réalisation et pilote et coordonne les gros travaux effectués par les établissements en région pour les travaux courants, les contrôles réglementaires et la maintenance bâtimentaire. L’effectif travaillant pour l’immobilier qui regroupe des fonctions de chef de projet immobilier à la direction générale, de responsable logistique en région, de gestionnaire budgétaire de crédits immobiliers, d’acheteur de travaux est estimé stable sur la période 2020-2022, en raison notamment des projets de relogement, très mobilisateurs en ressources et des travaux à mener pour satisfaire aux objectifs réglementaires et législatifs en matière de développement durable.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 <!-- tableau id=p160-t152 pages=160 -->
 - **Titre** : P156 GESTION FISCALE ET FINANCIÈRE DE L'ÉTAT ET DU SECTEUR PUBLIC LOCAL
@@ -5897,7 +5745,6 @@ S’agissant de l’accueil des usagers, les directions locales disposeront trè
 Faire évoluer les structures et les implantations dans le cadre de la mise en place du nouveau réseau de proximité et de la dé-métropolisation
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État 161 DPT -->
 
 Dans un contexte évolutif où des nouvelles organisations du travail se déploient, la DGFIP réorganise son réseau. Tout d’abord avec la mise en place du nouveau réseau de proximité (160 opérations de NRP financés)  : sur le plan immobilier en augmentant de 30 % les points de contacts physiques sur le territoire. Un accueil physique de proximité sera garanti dans l’ensemble des cantons de France, soit dans un service propre à la DGFIP, soit dans des services mutualisés. Parallèlement à la mise en place du nouveau réseau de proximité, des services actuellement situés en Île-de-France et dans les grandes métropoles seront relocalisés dans les territoires ruraux et péri-urbains afin de contribuer à un meilleur équilibre sur le territoire.
 
@@ -5924,7 +5771,6 @@ La libération des surfaces domaniales et locatives, depuis plusieurs années, p
 Par ailleurs, la fin du dispositif dérogatoire, qui autorisait l'exécution en AE=CP des baux privés conclus avant le 1 er janvier 2016 comportant une clause de résiliation unilatérale et leurs renouvellements, continue de mobiliser un montant important d’AE en 2021 et 2022.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 La DGFIP, tout en poursuivant la rationalisation de son parc immobilier, notamment dans les communes disposant de plusieurs implantations immobilières, s'est engagé depuis 2020 dans la mise en place de son nouveau réseau de proximité et de la la relocalisation (160 opérations du NRP et une trentaine d’opérations de relocalisation).
 
@@ -5945,7 +5791,6 @@ Le nombre d'emplois en charge de fonctions immobilières reste globalement stabl
 Il est précisé que le programme 156 est le programme support de la DGFIP, dont la direction de l’immobilier de l’État fait partie. Les emplois et la masse salariale indiqués pour la DGFIP tiennent donc compte des ressources affectées à la conduite de la politique immobilière de l’État.
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État 163 DPT -->
 
 <!-- tableau id=p163-t152 pages=163 -->
 - **Titre** : P218 CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUES ET FINANCIÈRES
@@ -5985,7 +5830,6 @@ En outre, la densification, en progression constante, des espaces doit permettre
 La démarche, initiée en 2017, afin d’améliorer des espaces communs de l’administration centrale en recherchant une plus grande convivialité et une meilleure prise en compte des besoins des agents s’est poursuivie. Elle a été étendue aux espaces communs de travail : bureaux de passage partagé rénovés, création d’espaces nomades, aménagement de salles collaboratives, définition et mise en œuvre d’un programme de rénovation des salles de réunion pour intégrer davantage de modularité et d’usages numériques.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Par ailleurs, afin notamment d’améliorer l’exploitation des bâtiments, une démarche de maîtrise des consommations énergétiques, s’inscrivant dans le cadre des engagements de l’État pour des services publics écoresponsables, est poursuivie. Diverses opérations, visant à réaliser des économies d’énergie et à accroître la performance environnementale des immeubles, continuent d’être progressivement mises en œuvre. Le recrutement d’un gestionnaire d’énergie (energy manager), intervenu au cours de l’année 2020, va permettre l’élaboration d’un plan de maîtrise environnemental de la consommation énergétique du parc immobilier géré et de réduire l’impact carbone des bâtiments de l’administration centrale du ministère.
 
@@ -6014,7 +5858,6 @@ Par ailleurs, afin notamment d’améliorer l’exploitation des bâtiments, une
 En termes d’investissements, la programmation 2021 continue de privilégier les travaux de sécurisation, notamment en matière de sécurité incendie et de mise aux normes.
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État 165 DPT -->
 
 ### Analyse de l’évolution des crédits
 
@@ -6058,7 +5901,6 @@ Participation à l’effort de conservation en bon état du patrimoine immobilie
 Le programme 302 finance de nombreuses opérations d’entretien lourd relevant du propriétaire dans les bâtiments domaniaux.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Professionnalisation de la gestion du patrimoine immobilier de l’État au travers de la planification d’une stratégie
 
@@ -6099,7 +5941,6 @@ Les crédits correspondants visent :
 - en 2020, les travaux concernant l’Hôtel des douanes de Marseille ont débuté, leur achèvement étant prévu pour juillet 2022. Cette opération répond à plusieurs objectifs de la politique immobilière de l’État : densifier l’occupation de l’immeuble, y installer de nouveaux services, procéder à des opérations d’entretien lourd pour assurer sa conservation et enfin s’inscrire dans la politique de transition énergétique par l’abandon du chauffage au fioul en raccordant le site à un réseau de géothermie marine.
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État 167 DPT -->
 
 - plusieurs opérations concernant des sites domaniaux, initiées en 2020, se poursuivent en 2021 et 2022 : le regroupement d’un bureau et d’une brigade à Lons le Saulnier et le réaménagement des locaux abritant les directions régionales de Bayonne et Poitiers afin d’assurer leur densification.
 
@@ -6136,7 +5977,6 @@ Concernant la programmation immobilière évaluée à 4,51 M€, le budget initi
 Dans le cadre de la démarche « France relance » et du plan décidé par le gouvernement pour la rénovation énergétique des bâtiments publics de l’État, le service central de l’EPA Masse des douanes, en concertation avec les délégués territoriaux, a présenté seize dossiers pour un coût complet de 7, 88 M€ TTC (informations communiquées au CA du 4 décembre 2020). Après traitement des dossiers présentés en CRIP, le service central a été informé de la retenue de quatre opérations de rénovation pour un montant global de près de 600 000 €.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ### Analyse de l’évolution des crédits
 
@@ -6177,7 +6017,6 @@ Les deux objectifs de performance retenus dans le cadre du programme assurent la
 - l’action des organismes de formation supérieure et de recherche du programme, qui est mesurée par l’objectif n° 1 « optimiser la valorisation de la recherche et développer l’efficience des formations des écoles du programme » ;
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État 169 DPT -->
 
 - le développement de l’innovation, qui est recherché par la poursuite de l’objectif n° 2 « favoriser l’innovation par les entreprises ».
 
@@ -6214,7 +6053,6 @@ Le SPSI de Mines Paris a fait l’objet d’un avis favorable de la DIE en date 
 L’accord définitif avec le Conseil départemental des Yvelines a été signé en juin 2021, en vue de l’implantation en 2024 de 3 centres de recherche dans un nouveau bâtiment sur le site de Versailles Satory.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 <!-- tableau id=p170-t152 pages=170 -->
 - **Titre** : P723 OPÉRATIONS IMMOBILIÈRES ET ENTRETIEN DES BÂTIMENTS DE L'ÉTAT
@@ -6247,7 +6085,6 @@ S'agissant en particulier de l'entretien à la charge du propriétaire, (qui à 
 - financer des travaux lourds et en particulier de remise en état et en conformité, notamment lorsque les exigences de sécurité liées aux bâtiments accueillant des publics ou aux conditions de vie au travail des agents l'imposent ;
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État 171 DPT -->
 
 - contribuer à la transition écologique en finançant des opérations conduisant à une meilleure maîtrise de la consommation énergétique.
 
@@ -6281,7 +6118,6 @@ Au vu de ces enjeux, la problématique relative à la gestion des cités adminis
 - l’État propriétaire a une responsabilité particulière dans ce domaine. Les cités administratives sont la partie la plus connue et souvent la plus ancienne d’un ensemble croissant d’immeubles multi-occupants. Elles symbolisent la multi-occupation par les services de l’État et et de ses établissements publics, appelée à se développer à l’aune des grands chantiers de l’action publique mais aussi dans le cadre de l’optimisation et de la mutualisation du parc immobilier. Le présent programme a été centré sur les cités administratives existantes au 1ᵉʳ janvier 2017, afin de s’assurer de couvrir l’ensemble des besoins identifiés et pertinents sur cette partie du patrimoine, et de concentrer les investissements sur un nombre réduit de sites afin d’éviter une dispersion qui ferait obstacle à l'effet de levier recherché.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 - la plupart des bâtiments composant les cités ont été construits dans les années 1960-1970. Ils constituent un parc qui exige des travaux d’entretien importants, en particulier dans le domaine de la rénovation thermique. Or, les crédits consacrés jusqu’à présent aux opérations structurantes et d’entretien des cités administratives se sont révélés insuffisants pour maintenir le parc à un niveau satisfaisant.
 
@@ -6304,7 +6140,6 @@ La Conférence nationale de l’immobilier public a ensuite examiné, en formati
 Après cette sélection, les programmes de travaux ont été rédigés par les différentes maîtrises d’ouvrage. La conformité de ces programmes de travaux est vérifiée par la DIE avant mise à disposition des crédits nécessaires à la poursuite des études. Ainsi, au 4 septembre 2020, 30 projets ont été validés par la DIE en phase programme. 38 programmes de travaux ont été validés par la DIE en 2021 ; seule l’opération de Melun ne sera finalement pas financée par le programme 348. En effet, l’opération est ajournée au profit d’une réflexion plus globale sur la stratégie immobilière de l’État à Melun.
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État 173 DPT -->
 
 Le dispositif de sélection des cités et des travaux a conduit à hiérarchiser les objectifs majeurs du programme 348. De manière globale, il a été décidé de maintenir les objectifs de travaux, prioritairement de performance énergétique, au sein de l'enveloppe dédiée et fermée et, en contrepartie, de prolonger dans certains cas les délais de livraison, initialement prévus en 2022.
 
@@ -6339,7 +6174,6 @@ Les projets retenus sont variés, avec dans tous les cas, une forte dimension d'
 Cette variété et cette recherche d’innovation sont le fruit des études approfondies et des échanges itératifs entre la DIE, la communauté interministérielle, en particulier le MTE, les préfets, les porteurs de projet et les administrations occupantes. L'objectif a été, pour chaque projet, d'étudier l’adéquation entre le budget global proposé, l’État bâtimentaire et les travaux de mise à niveau nécessaires, les travaux de densification ainsi que les travaux d’amélioration de la performance énergétique. Les phases de mise en œuvre des projets constituent des opportunités pour les acteurs économiques de proposer aux porteurs de projet des solutions innovantes complémentaires en termes de matériaux, de technologie… afin d’opter, selon un bilan coûts / avantages, pour les solutions les plus performantes.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 <!-- tableau id=p174-t152 pages=174 -->
 - **Titre** : P362 ÉCOLOGIE
@@ -6386,7 +6220,6 @@ Les services judiciaires ont pour mission de rendre la justice en matière civil
 - École nationale de la magistrature (ENM)
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État 175 DPT -->
 
 ### CONTRIBUTION DU PROGRAMME A LA POLITIQUE TRANSVERSALE
 
@@ -6423,7 +6256,6 @@ La programmation immobilière vise six objectifs principaux :
 - poursuivre la mise en œuvre de la rénovation des câblages au titre du plan de transformation numérique ministériel, dans la continuité du déploiement de l’augmentation des débits (ADD) visant à renforcer les débits jusqu’aux équipements terminaux ;
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 - mettre en œuvre la nouvelle programmation judiciaire (NPJ) comprenant 34 opérations pour accompagner la réorganisation des juridictions en adaptant la fonctionnalité des bâtiments aux évolutions de la loi de programmation 2018-2022 et de réforme pour la justice ;
 
@@ -6454,7 +6286,6 @@ Dépenses d’investissement
 S’agissant des acquisitions et constructions, hors contrats de partenariat, les montants d’AE en 2020 (211,30 M€) et 2021 (163,73 M€), dans la continuité de 2019 permettront de financer principalement de nouvelles opérations confiées à l’APIJ, telles que la construction du pôle pénal du tribunal judiciaire de Bobigny et la construction de la future cité judiciaire de Saint-Martin et, dans le cadre de la programmation immobilière 2018-2022, les extensions du palais de justice de Meaux et de la cour d’appel de Basse-Terre ainsi que les constructions d’un nouveau palais de justice à
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État 177 DPT -->
 
 Cusset et de cités judiciaires à Nancy, Cayenne et Papeete. S’agissant des CP, l’évolution prévisionnelle des dépenses est liée en particulier à l’avancement des opérations APIJ dont la démolition-reconstruction du tribunal judiciaire d’Aix-en-Provence (site Carnot), les constructions du nouveau tribunal judiciaire de Mont-de-Marsan, en cours de travaux et du nouveau palais de justice de Lille.
 
@@ -6483,7 +6314,6 @@ Enfin, des engagements juridiques validés sur les derniers mois de l’année n
 Le montant total exécuté en 2020 est de 215 501 € en AE et 247 044 € en CP.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ### Analyse de l’évolution des crédits
 
@@ -6517,7 +6347,6 @@ Elle est l'une des cinq directions du ministère de la Justice. En 2021, le budg
 Outre l'administration centrale, 187 établissements pénitentiaires et une centaine de services pénitentiaires d'insertion et de probation constituent les services déconcentrés, répartis en dix directions interrégionales ; elle compte également deux services à compétence nationale (service national du renseignement pénitentiaire (SNRP) et l’agence du travail d’intérêt général et de l’insertion professionnelle (ATIGIP), ainsi qu’une école de formation (ENAP). Au 1 er janvier 2021, l’administration pénitentiaire a en charge 237 183 personnes, dont 162 162 en milieu ouvert et 75 021 sous écrou (62 673 personnes détenues et 12 348 sous placement ou surveillance électronique).
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État 179 DPT -->
 
 La direction de l’administration pénitentiaire (DAP) a la responsabilité d’un nombre important de bâtiments répartis sur l’ensemble du territoire : établissements pénitentiaires, sièges des directions interrégionales des services pénitentiaires (DISP) mais aussi des structures destinées à l’insertion et à la probation (SPIP) et à la formation des personnels (École nationale de l’administration pénitentiaire).
 
@@ -6554,7 +6383,6 @@ La DAP s’est engagée dans
 - Enfin, le programme 362 « écologie » du plan de relance consacre 25,1 M€ dédiés à la DAP pour les projets de « rénovation thermique » relatifs au patrimoine immobilier pénitentiaire. La mise en œuvre du plan de relance génère des dépenses sur le BOP Immobilier, notamment pour le déploiement des véhicules électriques (installation des bornes de recharge électrique) et pour le financement des postes de travaux liés aux opérations de rénovation énergétique mais non financés par le programme 362 (sécurisation des façades liées à la rénovation énergétique de la MC SaintMaur).
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Crise sanitaire
 
@@ -6590,7 +6418,6 @@ Améliorer la gestion du patrimoine immobilier de l’État
 Le parc immobilier de la DPJJ est de taille modeste et hétérogène du fait de la variété des missions et des modalités de prise en charge des établissements et services éducatifs. L’adoption de programmes-cadres immobilier fonctionnels et techniques par type d’unité éducative permet d’améliorer et de standardiser les équipements en définissant des normes de référence. Ces équipements sont par ailleurs répartis sur tout le territoire national métropolitain et ultramarin en raison de la nécessaire proximité avec le public.
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État 181 DPT -->
 
 Le déploiement de « Patrimmo », logiciel ministériel de gestion immobilière, qui a débuté à la PJJ en septembre 2019 s’inscrit dans ce contexte plus général d’amélioration de la connaissance du parc immobilier de l’État.
 
@@ -6613,7 +6440,6 @@ Enfin, dans le cadre de son agenda d’accessibilité programmé (Ad’AP), la D
 Enfin, les conditions de santé et de sécurité au travail (SST) restent une préoccupation majeure et leur amélioration continue doit être un objectif permanent. Les directions interrégionales assurent une surveillance constante de l’état bâtimentaire de leurs locaux, notamment ceux accueillants du public (ERP), veillent à la mise à jour des contrôles obligatoires (amiante, radon) et effectuent sans délai les travaux qui s’imposent.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 <!-- tableau id=p182-t152 pages=182 -->
 - **Titre** : P310 CONDUITE ET PILOTAGE DE LA POLITIQUE DE LA JUSTICE
@@ -6653,7 +6479,6 @@ L’Agence a pour mission, pour le compte du ministère de la Justice et de ses 
 - de mener à bien toute mission d’assistance dans le domaine de la gestion et de la valorisation du patrimoine immobilier.
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État 183 DPT -->
 
 ### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
 
@@ -6680,7 +6505,6 @@ Concernant le site Vendôme, la façade Vendôme et le salon Eugénie ont fait l
 - Rationalisation des implantations, débutée en 2015 par le regroupement sur le site Olympe de Gouges, dans le parc du Millénaire, des directions métiers (direction des services judiciaires, direction de l’administration pénitentiaire, direction de la protection judiciaire de la jeunesse) et du secrétariat général ainsi que de l’inspection générale de la justice. Le ministre et son cabinet ainsi que les directions législatives demeurent sur le site Vendôme.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 - Bâtiments du site Vendôme, protégés au titre des monuments historiques :
 
@@ -6722,7 +6546,6 @@ L’action n° 8 de ce programme couvre la définition, la mise en œuvre et le 
 - la construction et l’entretien lourd des bâtiments occupés par les services administratifs de l’État et des opérateurs.
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État 185 DPT -->
 
 ### OPÉRATEURS RATTACHÉS AU PROGRAMME
 
@@ -6773,7 +6596,6 @@ L’étude pour le remplacement du transformateur grande et basse tension au 110
 Il est, également, envisagé de relier le MENJS au réseau glacé CLIMESPACE, ce qui permettrait de supprimer l’ensemble des installations produisant du froid. Le branchement sur le refroidissement de la ville de Paris est envisagé en 2021.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Enfin, des opérations conséquentes d’entretien, dont notamment la mise en sécurité des façades du 97/99 Grenelle, sont à planifier.
 
@@ -6812,7 +6634,6 @@ Les axes prioritaires de travail fixés aux académies pour les années à venir
 Les services Jeunesse et Sports, transférés au MENJS à compter du 1er janvier 2021 représentent une augmentation d’environ 2 098 effectifs dont 459 sont logés dans le périmètre des cités administratives. Les agents sont, selon les possibilités, accueillis dans les rectorats et DSDEN, maintenus dans leurs locaux actuels, relogés ou en perspective de relogement dans de nouveaux locaux. La plupart des mouvements se poursuivent tout au long de l’année 2021. De même, environ 75 personnels des délégations régionales académiques à la recherche et à l’innovation (DRARI) seront intégrés au périmètre des services déconcentrés. Au final, l’augmentation des effectifs est évaluée à 6 %, accompagnée d’une augmentation de la surface utile brute évaluée à 6,6 %.
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État 187 DPT -->
 
 Des projets sont initiés dans plusieurs régions académiques pour réorganiser l’implantation des services qui associent, à la fois, le besoin de surfaces, la réflexion sur les nouveaux espaces de travail et les obligations d’amélioration des performances énergétiques.
 
@@ -6846,7 +6667,6 @@ Par le financement de la recherche universitaire et en imbrication étroite avec
 Au service de ces objectifs nationaux, les opérateurs du programme sont amenés à consolider leur positionnement européen et international et, par ailleurs, à améliorer l’efficience de leur gestion.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ### OPÉRATEURS RATTACHÉS AU PROGRAMME
 
@@ -6889,7 +6709,6 @@ Elle s’accompagne aussi de leviers destinés à renforcer l’autonomie des é
 - la valorisation du patrimoine est facilitée et encouragée par les dispositions portées depuis la LFI 2018, créant une nouvelle dynamique patrimoniale : d’une charge, le patrimoine immobilier doit devenir un outil pour donner vie aux campus et envisager de nouvelles ressources au service de leur attractivité.
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État 189 DPT -->
 
 C’est dans ce cadre que le MESRI porte la campagne de schémas pluriannuels de stratégie immobilière (SPSI) des opérateurs, lancée par la DIE par circulaire du premier ministre du 19 septembre 2016. Le ministère a mis en place à cet effet un accompagnement de ses opérateurs qui s’appuie notamment sur les services immobiliers des rectorats et de nombreux échanges en mode itératif pour améliorer la rédaction des SPSI rendus par les opérateurs. Au 30 juin 2021, 114 SPSI ont été produits, soit environ 63 % des SPSI (hors établissements ne disposant pas de patrimoine immobilier comme les COMUE). Le MESRI reste un des ministères les plus avancés dans la démarche alors qu’il représente près de la moitié des opérateurs.
 
@@ -6928,7 +6747,6 @@ Le SPSI de l’université remis en 2020 définit sa stratégie patrimoniale aut
 Les opérations du prochain CPER 2021-2027 (en cours de négociation) s’inscriront dans ces axes.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 - UNIVERSITÉ D’ANGERS
 
@@ -6971,7 +6789,6 @@ La stratégie décrite par l’UBO dans le SPSI remis en juillet 2019 est la pou
 Les opérations inscrites au CPER 2015-2020 s’inscrivent dans cette stratégie dont :
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État 191 DPT -->
 
 - la construction d’un pôle santé (14,6 M€ dont 6,3 M€ État) en vue de bénéficier de locaux adaptés aux évolutions pédagogiques dans le domaine de la santé ;
 
@@ -7012,7 +6829,6 @@ L’université de Nantes déploie depuis 2012 une stratégie immobilière visan
 - « réhabiter » les bâtiments afin d’améliorer l’utilisation des surfaces existantes et permettre une réappropriation des bâtiments par les usagers.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Le Campus prometteur » (30 M€ financée par l’État) correspond au projet Campus « Nouveau Tertre » réalisé en conception-réalisation-exploitation-maintenance (CREM) et livré en 2019. Ce projet a permis la réhabilitation énergétique et l’adaptation fonctionnelle de locaux du pôle « humanités » ainsi qu’une rationalisation des deux sites ESPE nantais et le transfert du département d’IUT GEA depuis le site Joffre, qui sera valorisé.
 
@@ -7053,7 +6869,6 @@ Les opérations CPER concourent aussi à la réhabilitation et rationalisation d
 - l’extension des locaux de la rue Bias en centre-ville qui a vocation à améliorer le fonctionnement inter-services par le repositionnement des services centraux et communs ;
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État 193 DPT -->
 
 - le regroupement des activités de formation et recherche implantées à Saint-Nazaire sur le site Heinlex (3 M€ complétés par des financements du contrat d’avenir Pays-de-la-Loire).
 
@@ -7094,7 +6909,6 @@ L’ex-université Paris V bénéficie de plusieurs opérations immobilières qu
 - la réhabilitation de la faculté de pharmacie : cette opération est financée sur la dotation extra-budgétaire de l’Opération Campus Paris pour un montant de 39,6 M€. Elle est réalisée en deux tranches. La 1 ère tranche d’un coût de 5,86 M€, qui a permis la rénovation des locaux de vie étudiante et de formation continue, sera livrée à la rentrée 2019. La 2e tranche a été lancée en 2019 ;
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 - la réhabilitation du site des Saints - Pères (site dédié à la santé) avec un financement CPER 2015-2020 de 7,8 M€.
 
@@ -7139,7 +6953,6 @@ Les opérations du CPER 2015-2020 en cours, que l’université complète par de
 - restructuration du bâtiment B4 sur le campus de Mont-Saint-Aignan permettant la création d’un guichet unique rassemblant tous les services de l’étudiant (11,8 M€) et qui permet la désaffection du bâtiment Colbert qui sera cédé.
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État 195 DPT -->
 
 Le prochain CPER (en cours de négociation) devra permettre à l’université de poursuivre ses efforts en matière de remise à niveau de son patrimoine avec notamment la rénovation du patrimoine vétuste des années 1960 (Evreux et Mont-Saint-Aignan), la construction d’une nouvelle et unique bibliothèque sur le campus de Mont-Saint-Aignan, préalablement à la déconstruction des deux anciennes très vétustes, le développement du campus du Madrillet en lien avec les collectivités locales (schéma directeur immobilier et d’aménagement en cours).
 
@@ -7192,7 +7005,6 @@ Les opérations inscrites au CPER 2015-2020 s’inscrivent dans cette politique�
 Le prochain CPER 2021-2027 (en cours de négociation) permettra à l’université de poursuivre sa stratégie immobilière.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 - UNIVERSITÉ DE DIJON
 
@@ -7235,7 +7047,6 @@ Les principales opérations du CPER 2015-2020 pour l’université de Rennes 1 s
 - rénovation du bâtiment recherche Biosanté Villejean (2,9 M€)
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État 197 DPT -->
 
 - réhabilitation de la halle de l’environnement « Buffon » (3,185 M€)
 
@@ -7274,7 +7085,6 @@ La politique immobilière de l’université, définie dans son SPSI en cours de
 Pour répondre à ses objectifs, l’université recherche à faire émerger des pôles identitaires, dans des ensembles neufs répondant aux attentes avec des coûts de fonctionnement plus faibles. Les opérations immobilières dont bénéficie l’université s’inscrivent dans cette stratégie. Ainsi le CPER 2015-2020 lui permet de réaliser :
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 - des travaux d’optimisation énergétique pour un coût total de 3,5 M€ (rénovation GTC sur les bâtiments de l’université et réhabilitation du bâtiment des Chênes travaux sur le clos et couvert, étanchéité et remplacement de menuiseries-) ;
 
@@ -7305,7 +7115,6 @@ Les principales opérations immobilières de l’université, qu’elles soient 
 - le campus scientifique de Luminy à Marseille : cette opération, réalisée en marché de partenariat et financée dans le cadre de l’Opération Campus, comprend plusieurs opérations de réhabilitation notamment énergétique de bâtiments d’enseignement et de recherche et la construction d’un cœur de campus qui sont livrées de façon échelonnée entre 2018 et 2020 ;
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État 199 DPT -->
 
 - l’opération Pauliane : cette opération, financée dans le cadre de l’Opération campus, dont les études vont démarrer correspond à la construction de nouveaux locaux au profit de l’UFR Économie-Gestion sur un site à proximité de l’actuel campus aixois, le site Pauliane ;
 
@@ -7342,7 +7151,6 @@ Les principales opérations immobilières de l’université, qu’elles soient 
 - la relocalisation du pôle océanique aquitain à Arcachon, financée dans le cadre du CPER (31,7 M€ dont 2,6 M€ État et 20,7 M€ de produit de cession du site actuel).
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 L’opération Campus de Bordeaux présente un montage particulier avec une filiale universitaire SRIA qui été créée pour assurer le portage opérationnel des projets et dont le capital majoritairement universitaire est aussi ouvert à la Région Nouvelle Aquitaine, à la CDC et plus récemment à Bordeaux.
 
@@ -7379,7 +7187,6 @@ Par ailleurs, l’université bénéfice d’opérations inscrites dans le CPER 
 L’UGA travaille depuis 2 ans à l’élaboration d’un programme conjoint d’actions et d’investissements ciblés sur l’amélioration de la performance énergétique des bâtiments existants et la décarbonation des campus. Certaines opérations de ce programme très ambitieux pourront être financées dans le cadre du prochain CPER 2021-2027 (en cours de négociation).
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État 201 DPT -->
 
 - UNIVERSITÉ DE CLERMONT-AUVERGNE
 
@@ -7418,7 +7225,6 @@ L’Université de Lille est née en 2018 de la fusion des trois ex-universités
 - la construction d’une animalerie (1 140 m²),
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 - la réhabilitation/extension du bâtiment D (7 280 m²) pour le pôle STIC SOFT et les labos LML et LGCgE,
 
@@ -7469,7 +7275,6 @@ L’université Lyon 1, dans son SPSI validé en 2020, a défini les grands axes
 - la construction si nécessaire de surfaces complémentaires en fonction du développement de certaines formations, pour l’IUT notamment, mais également pour les enseignements de STAPS.
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État 203 DPT -->
 
 Elle a bénéficié de l’opération Campus Lyon dont les opérations d’envergure programmées lui ont permis d’améliorer son patrimoine et les conditions de vie sur deux de ses sites principaux :
 
@@ -7512,7 +7317,6 @@ Dans le cadre du futur CPER 2021-2027 (en cours de négociation), l’INSA souha
 Dans le cadre de l’opération campus, l’université Lyon 2 a bénéficié d’un projet d’ampleur permettant la réhabilitation des bâtiments du site des Quais – Berges du Rhône afin de les remettre à niveau, notamment dans le domaine de la sécurité et de l’accessibilité et d’améliorer leur performance énergétique. Ce projet qui concerne également l’université Lyon 3 a porté sur 15 bâtiments représentant une surface totale de 68 000 m² pour un coût de 57,2 M€. L’opération campus a aussi permis la rénovation du Musée des Moulages (5,6 M€).
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Par ailleurs, l’autre site principal de l’université, le campus Porte des Alpes situé à Bron, fait l’objet d’opérations structurantes dans le cadre du CPER 2015-2020 : la requalification des bâtiments K et L et la reconstruction de la bibliothèque pour y accueillir un learning center (15 M€ inscrits au CPER pour les deux opérations auxquelles s’ajoute une participation sur fonds propres conséquente de l’université).
 
@@ -7543,7 +7347,6 @@ Les deux projets principaux du plan Campus ont été réalisés en marchés de p
 - le transfert du campus du Saulcy vers le site du Technopôle de Metz de l’UFR « Mathématiques – informatique – Mécanique – MIM » et de 5 laboratoires (LEM3) qui lui sont associés dans deux bâtiments neufs (9 973 m² pour l’UFR MIM et 3 561 m² pour le LEM3) ; l’opération dont le coût s’est élevé à 32,55 M€ HT a été livrée en 2017 ;
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État 205 DPT -->
 
 - l’opération « biologie-santé Brabois » qui a permis le regroupement des activités de formation et de recherche dans le domaine de la santé sur le campus Brabois, au sein de l’agglomération nancéenne, avec le transfert dans un nouveau bâtiment de 8 800 m² des UFR de pharmacie et odontologie à proximité de l’UFR de médecine et du CHU déjà présents sur le site. Le projet dont le coût s’est élevé à 43,67 M€ HT comprend également la construction d’une animalerie principale de 1 800 m² ; la mise à disposition des locaux est intervenue à partir de mai 2018.
 
@@ -7588,7 +7391,6 @@ Malgré les retards liés aux perturbations universitaires de 2018, le Plan Camp
 Les opérations envisagées au titre du futur CPER 2021-2027 s’inscrivent dans la stratégie immobilière mise en œuvre par l’université (poursuite de la réhabilitation énergétique du parc immobilier, développement d’espaces pour l’innovation pédagogique…).
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ### Analyse de l’évolution des crédits
 
@@ -7627,7 +7429,6 @@ Le réseau des œuvres universitaires (CNOUS et CROUS) intervient tant sur le ch
 - être un État exemplaire avec l’objectif « rendre accessibles les sites aux personnes en situation de handicap ».
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État 207 DPT -->
 
 ### Contribution du programme à la politique transversale
 
@@ -7652,7 +7453,6 @@ La programmation du logement étudiant s’inscrit dans la programmation de droi
 En parallèle, le ministère de l’enseignement supérieur, de la recherche et de l’innovation, en partenariat avec le ministère de la ville et du logement ainsi que la Caisse des dépôts et consignations, finance la fédération nationale des agences d’urbanisme afin que les agences d’urbanisme animent des observatoires territoriaux du logement étudiant. Ces observatoires doivent permettre d’associer les collectivités, les universités et les écoles afin de mieux connaître les besoins pour trouver des solutions adaptées et au plus proche des territoires et de leurs besoins. Les appels à manifestation d’intérêt lancés ont conduit à la labellisation d’une vingtaine d’OTLE en 2019 puis six nouveaux en 2021.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 En lien avec ces observatoires, la plate-forme Info Centre sur le Logement Étudiant en France (CLEF) mutualise toutes les données existantes sur le logement étudiant pour compléter les diagnostics et les partager entre les principaux acteurs. Complétée et mise à jour par les services des DREAL, IRE (Rectorat) et CROUS, elle s’ouvre depuis juin 2020 aux référents chargés de l’accueil, de la vie étudiante ou d’accompagner les étudiants vers l’accès au logement au sein des établissements d’enseignement supérieur.
 
@@ -7679,7 +7479,6 @@ Le programme 172 constitue un instrument majeur pour le pilotage du système fra
 Le programme 172 vise à permettre la production de connaissances et de savoir-faire dans tous les champs disciplinaires, à tous les niveaux de la recherche, de la plus théorique et fondamentale à la plus appliquée, ainsi qu’à favoriser leur diffusion auprès de l’ensemble des acteurs économiques et de la société, dans un contexte international de compétition intense.
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État 209 DPT -->
 
 Ainsi, le programme :
 
@@ -7742,7 +7541,6 @@ Ainsi, le programme :
 Les dépenses immobilières réalisées sur ce programme le sont uniquement par des opérateurs de l’État, principalement des organismes de recherche, qui sont amenés, dans le cadre des missions qui leur sont confiées, à acquérir, entretenir, rénover, rationaliser un patrimoine immobilier assez important et parfois très spécialisés (laboratoires scientifiques, animaleries, très grandes infrastructures de recherche…). Ces dépenses immobilières sont réalisées sur le budget de ces organismes, qui est alimenté en partie par une subvention pour charge de service public. Ces opérateurs ont presque tous terminé l’élaboration de leur deuxième schéma prévisionnel de stratégie immobilière.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ### P193 RECHERCHE SPATIALE
 
@@ -7786,7 +7584,6 @@ Les dépenses immobilières réalisées sur ce programme le sont uniquement par 
 <!-- /tableau -->
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État 211 DPT -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -7825,7 +7622,6 @@ Pour les services déconcentrés des ministères sociaux, la majeure partie des 
 - depuis 2011, l’ensemble des crédits immobiliers attachés aux services déconcentrés (régionaux et départementaux) hors services d’outre-mer ont été transférés vers le programme 333 « moyens mutualisés des administrations déconcentrées » ;
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 - à l’issue d’une première année d’expérimentation en 2017, la mutualisation sur le programme 333 des moyens de fonctionnement de la DJSCS de la Martinique a été reconduite en 2018 et 2019. Dans ce cadre, l’ensemble des crédits destinés aux dépenses immobilières de la DJSCS de Martinique ont fait l’objet d’un transfert en gestion vers le programme 333 ;
 
@@ -7864,7 +7660,6 @@ Cet opérateur participe à la mise en oeuvre du service public de l’emploi. E
 Cet opérateur est placé sous la triple tutelle des ministres chargés des armées, du travail et de la cohésion des territoires. Il s’adresse aux jeunes de moins de vingt-six ans de métropole sans diplôme, sans qualification ou en voie de marginalisation et qui se portent volontaire pour entrer dans le dispositif qui vise à leur apporter les savoirs de base essentiels à l’insertion professionnelle.
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État 213 DPT -->
 
 ### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
 
@@ -7903,7 +7698,6 @@ Cet opérateur assure des missions de service public financées par une subventi
 - France compétences a été créé par l’article 36 de la loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel. Le décret n° 2018-1331 du 28 décembre 2018 précise ses modalités d’organisation et de fonctionnement. Gouverné par l’État, les régions et les partenaires sociaux, l’opérateur intervient sur les trois aspects métiers suivants : le financement, le traitement de données et la certification. France compétences est chargé d’assurer les missions suivantes :
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 - assurer la répartition et la péréquation des fonds de l’alternance et de la formation professionnelle auprès des opérateurs de compétences et des régions, y compris les fonds dédiés au compte personnel de formation (CPF) et à la formation des demandeurs d’emploi ;
 
@@ -7941,7 +7735,6 @@ En effet, une large part des moyens de fonctionnement de ces services a été tr
 - le programme 354 « administration territoriale de l’État » porte pour les D(R)EETS les moyens destinés au fonctionnement courant, à l’informatique, à la gestion et l’entretien du parc immobilier ainsi qu' aux formations transverses.
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État 215 DPT -->
 
 En administration centrale, le décret n° 2013-727 du 12 août 2013 porte création, organisation et attributions d’un secrétariat général des ministères sociaux (SGMS). Au sein de ce dernier, la direction des finances, des achats et des services (DFAS) assure les missions de direction financière et immobilière pour l’ensemble des ministères sociaux et porte les programmes « soutien » 124 et 155.
 
@@ -7972,7 +7765,6 @@ Aujourd’hui, le programme 155 ne porte plus de crédits. En effet, ceux-ci ont
 Par conséquent, aucun crédit n’est inscrit en LFI 2021 et en PLF 2022 sur l’action «  affaires immobilières » du programme 155. Les faibles montants affichés en exécution, pour l’exercice 2020, sur cette action résultent d’erreurs d’imputation des services.
 
 <!-- p. 217 -->
-<!-- entete-page: ANNEXES -->
 
 # Politique immobilière de l'État
 
@@ -7981,7 +7773,6 @@ Par conséquent, aucun crédit n’est inscrit en LFI 2021 et en PLF 2022 sur l�
 ### POLITIQUE IMMOBILIÈRE DE L'ÉTAT
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Politique immobilière de l'État DPT ANNEXES PLF 2022 -->
 
 ### I PARC IMMOBILIER OCCUPÉ PAR L'ÉTAT ET SES OPÉRATEURS
 
@@ -8007,7 +7798,6 @@ La ligne « Divers » correspond au parc immobilier qui n’est occupé ni par 
 Les régions Île-de-France (21 %), Grand Est (10 %), Auvergne-Rhône-Alpes, Provence-Alpes-Côte-d’Azur et Nouvelle Aquitaine (9 % chacune) concentrent plus de la moitié des surfaces occupées par l’État et ses opérateurs.
 
 <!-- p. 219 -->
-<!-- entete-page: PLF 2022 Politique immobilière de l'État ANNEXES 219 DPT -->
 
 <!-- tableau id=p219-t154 pages=219 -->
 | Occupation | Propriétaire Etat | Propriétaire opérateur | Propriétaire collectivité territoriale | Propriétaire autre | Total (en m² SUB arrondi à l’unité la plus proche) |
@@ -8124,7 +7914,6 @@ Etranger
 [^2]: 2 979 892
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Politique immobilière de l'État DPT ANNEXES PLF 2022 -->
 
 <!-- tableau id=p220-t114 pages=220 -->
 | Région | Occupation | Propriétaire Etat | Propriétaire opérateur | Propriétaire collectivité territoriale | Propriétaire autre | Total (en m² SUB arrondi à l’unité la plus proche) |
@@ -8188,7 +7977,6 @@ Culture
 [^2]: 2 912 862
 
 <!-- p. 221 -->
-<!-- entete-page: PLF 2022 Politique immobilière de l'État ANNEXES 221 DPT -->
 
 <!-- tableau id=p221-t114 pages=221 -->
 | Ministère | Occupation | Propriétaire Etat | Propriétaire opérateur | Propriétaire collectivité territoriale | Propriétaire autre | Total (en m² SUB arrondi à l’unité la plus proche) | TOTAL |
@@ -8223,7 +8011,6 @@ Culture
 <!-- /tableau -->
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Politique immobilière de l'État DPT ANNEXES PLF 2022 -->
 
 ### II PARC IMMOBILIER OCCUPÉ PAR L'ÉTAT
 
@@ -8246,7 +8033,6 @@ En 2019, l’évolution à la hausse des surfaces du parc domanial s’explique 
 L’évolution à la baisse des surfaces du parc domanial en 2020 s’explique principalement par des travaux liés à l’évolution normative des mesurages au regard des règles de gestion dans Chorus RE-Fx : les biens notamment à usage d’infrastructures portuaires, de plateformes aéronautiques et certains monuments et mémoriaux des ministères des armées et de la transition écologique ont vu leurs mesurages sortir du périmètre des m² SUB.
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2022 Politique immobilière de l'État ANNEXES 223 DPT -->
 
 <!-- tableau id=p223-t114 pages=223-224 -->
 | Ministère | Année | Propriétaire Etat | Propriétaire opérateur | Propriétaire collectivité territoriale | Propriétaire autre | Total (en m² SUB arrondi à l'unité la plus proche) |
@@ -8329,14 +8115,12 @@ L’évolution à la baisse des surfaces du parc domanial en 2020 s’explique p
 <!-- /tableau -->
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Politique immobilière de l'État DPT ANNEXES PLF 2022 -->
 
 ### VENTILATION PAR RÉGION ET PAR PROPRIÉTAIRE
 
 La part des biens situés en France représente 96 % des surfaces, dont 91 % en France métropolitaine et 5 % en Outre-mer. Les régions Île-de-France et Grand Est concentrent presque un tiers des surfaces occupées par l'État.
 
 <!-- p. 225 -->
-<!-- entete-page: PLF 2022 Politique immobilière de l'État ANNEXES 225 DPT -->
 
 <!-- tableau id=p225-t153 pages=225-226 -->
 | Région | Année | Propriétaire Etat | Propriétaire opérateur | Propriétaire collectivité territoriale | Propriétaire autre | Total (en m² SUB arrondi à l'unité la plus proche) |
@@ -8424,14 +8208,12 @@ La part des biens situés en France représente 96 % des surfaces, dont 91 % en 
 <!-- /tableau -->
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Politique immobilière de l'État DPT ANNEXES PLF 2022 -->
 
 ### VENTILATION PAR TYPE DE BATIMENT ET PAR PROPRIÉTAIRE
 
 Les surfaces occupées par l'État sont majoritairement des immeubles à usage professionnel. Les locaux d'activité (commerces, bâtiments sanitaires ou sociaux, bâtiments techniques,  bâtiments agricoles ou d'élevage) et les bureaux représentent 32 % et les logements 27 %.
 
 <!-- p. 227 -->
-<!-- entete-page: PLF 2022 Politique immobilière de l'État ANNEXES 227 DPT -->
 
 <!-- tableau id=p227-t268 pages=227 -->
 | Regroupement de types de composant | Année | Propriétaire Etat | Propriétaire opérateur | Propriétaire collectivité territoriale | Propriétaire autre | Total (en m² SUB arrondi à l'unité la plus proche) |
@@ -8478,7 +8260,6 @@ Les surfaces occupées par l'État sont majoritairement des immeubles à usage p
 <!-- /tableau -->
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Politique immobilière de l'État DPT ANNEXES PLF 2022 -->
 
 ### III PARC IMMOBILIER OCCUPÉ PAR LES OPÉRATEURS DE L'ÉTAT
 
@@ -8567,10 +8348,8 @@ Les variations des données surfaciques s’expliquent principalement par les im
 <!-- /tableau -->
 
 <!-- p. 229 -->
-<!-- entete-page: PLF 2022 Politique immobilière de l'État ANNEXES 229 DPT -->
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Politique immobilière de l'État DPT ANNEXES PLF 2022 -->
 
 ### VENTILATION PAR RÉGION ET PAR PROPRIÉTAIRE
 
@@ -8665,10 +8444,8 @@ Les surfaces occupées par les opérateurs de l'État sont majoritairement propr
 <!-- /tableau -->
 
 <!-- p. 231 -->
-<!-- entete-page: PLF 2022 Politique immobilière de l'État ANNEXES 231 DPT -->
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Politique immobilière de l'État DPT ANNEXES PLF 2022 -->
 
 ### VENTILATION PAR TYPE DE BATIMENT ET PAR PROPRIÉTAIRE
 
@@ -8720,10 +8497,8 @@ Les surfaces occupées par les opérateurs de l'État sont majoritairement des b
 <!-- /tableau -->
 
 <!-- p. 233 -->
-<!-- entete-page: PLF 2022 Politique immobilière de l'État ANNEXES 233 DPT -->
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Politique immobilière de l'État DPT ANNEXES PLF 2022 -->
 
 ### IV PARC DE BUREAU
 
@@ -8814,7 +8589,6 @@ Le parc immobilier de type « bureau » est principalement occupé par le mini
 <!-- /tableau -->
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Politique immobilière de l'État DPT ANNEXES PLF 2022 -->
 
 *** Multi-occupation par l’État : bien dont au moins l’un des occupants est un service de l’Etat.
 
@@ -8904,10 +8678,8 @@ Plus du quart du parc immobilier de type « bureau » occupé par l’État es
 <!-- /tableau -->
 
 <!-- p. 237 -->
-<!-- entete-page: PLF 2022 Politique immobilière de l'État ANNEXES 237 DPT -->
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Politique immobilière de l'État DPT ANNEXES PLF 2022 -->
 
 <!-- tableau id=p238-t114 pages=238 -->
 | Année | Propriétaire Etat | Propriétaire opérateur | Propriétaire collectivité territoriale | Propriétaire autre | Total (en m² SUB arrondi à l'unité la plus proche) |
@@ -9006,10 +8778,8 @@ Total
 <!-- /tableau -->
 
 <!-- p. 239 -->
-<!-- entete-page: PLF 2022 Politique immobilière de l'État ANNEXES 239 DPT -->
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Politique immobilière de l'État DPT ANNEXES PLF 2022 -->
 
 ### V PARC IMMOBILIER FIGURANT AU BILAN DE L'ÉTAT
 
@@ -9030,7 +8800,6 @@ Entre 2017 et 2018, la valeur du parc immobilier contrôlé par l’État a augm
 En 2019, l’évolution à la hausse de la valeur du parc contrôlé par L’État s’explique principalement par des réévaluations croissantes en raison de la hausse du marché immobilier (site du Grand Balard + 153 M€, site de Bercy
 
 <!-- p. 241 -->
-<!-- entete-page: PLF 2022 Politique immobilière de l'État ANNEXES 241 DPT -->
 
 + 74 M€, notamment) mais aussi par l’entrée dans l’inventaire du Palais de Tokyo (pour 107,3 M€) et du campus Condorcet (pour 22 M€).
 
@@ -9123,7 +8892,6 @@ Au cours de l’année 2020, l’acquisition de deux fonciers en Seine-Saint-Den
 <!-- /tableau -->
 
 <!-- p. 243 -->
-<!-- entete-page: PLF 2022 Politique immobilière de l'État ANNEXES 243 DPT -->
 
 VENTILATION PAR RÉGION
 
@@ -9136,7 +8904,6 @@ Au cours de l’année 2019, l’Ile-de-France concentre la majorité des réév
 En 2020, l’Ile-de-France continue de concentrer la majorité des réévaluations à la hausse du parc contrôlé par l’Etat comme le site de la « Grande Arche » à Paris (+ 80 M€), les bureaux du ministère de l’Europe et des affaires étrangères à Paris-Convention (+ 52 M€), la caserne de gendarmerie Schomberg à Paris 4eme (+ 35 M€), le site du Grand Balard à Paris (Ministère des Armées : + 27 M€). L’acquisition de deux fonciers en Seine-Saint-Denis (sites Amaury-Bacardi pour 113 M€ et Campus Grand Paris Nord pour 25 M€ à Saint-Ouen) ont augmenté d’autant la valeur du bilan de l’Etat. La fiabilisation de la valeur des biens à l’étranger a conduit à une réévaluation de neuf sites conduisant à une hausse de la valeur (site de l’ambassade à Tokyo +94 Mds €, campus diplomatique à Pékin +26 Mds €, l’institutfrançais à Londres +17 Mds €).
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Politique immobilière de l'État DPT ANNEXES PLF 2022 -->
 
 <!-- tableau id=p244-t126 pages=244-245 -->
 | Région | Année | Propriétaire Etat | Mise à disposition | Total (en € arrondi à l'unité la plus proche) |
@@ -9224,7 +8991,6 @@ En 2020, l’Ile-de-France continue de concentrer la majorité des réévaluatio
 <!-- /tableau -->
 
 <!-- p. 245 -->
-<!-- entete-page: PLF 2022 Politique immobilière de l'État ANNEXES 245 DPT -->
 
 VENTILATION PAR TYPE DE BATIMENT
 
@@ -9300,7 +9066,6 @@ La part des bâtiments à usage de bureau représente 42 % du patrimoine immobil
 <!-- /tableau -->
 
 <!-- p. 247 -->
-<!-- entete-page: PLF 2022 Politique immobilière de l'État ANNEXES 247 DPT -->
 
 B. PARC CONTROLÉ DE TYPE BUREAU
 
@@ -9380,10 +9145,8 @@ La valeur du parc domanial de type « bureau » contrôlé par l’État dépe
 <!-- /tableau -->
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Politique immobilière de l'État DPT ANNEXES PLF 2022 -->
 
 <!-- p. 249 -->
-<!-- entete-page: PLF 2022 Politique immobilière de l'État ANNEXES 249 DPT -->
 
 - VENTILATION PAR RÉGION
 
@@ -9470,10 +9233,8 @@ La région Ile-de-France regroupe assez logiquement la majorité du parc immobil
 <!-- /tableau -->
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Politique immobilière de l'État DPT ANNEXES PLF 2022 -->
 
 <!-- p. 251 -->
-<!-- entete-page: PLF 2022 Politique immobilière de l'État ANNEXES 251 DPT -->
 
 <!-- tableau id=p251-t114 pages=251 -->
 | Année | Propriétaire Etat | Mise à disposition | Total (en € arrondi à l'unité la plus proche) |
@@ -9490,7 +9251,6 @@ Région
 Total
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Politique immobilière de l'État DPT ANNEXES PLF 2022 -->
 
 ### VI ÉVALUATION DES EMPLOIS ET DÉPENSES DE PERSONNEL DE L'ÉTAT CONSACRÉS À LA POLITIQUE TRANSVERSALE
 
@@ -9645,10 +9405,8 @@ Les catégories d’emplois utilisées sont celles correspondant aux catégories
 <!-- /tableau -->
 
 <!-- p. 255 -->
-<!-- entete-page: PLF 2022 Politique immobilière de l'État ANNEXES 255 DPT -->
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Politique immobilière de l'État DPT ANNEXES PLF 2022 -->
 
 ### VII ÉVALUATION DES CRÉDITS DE L'ÉTAT CONSACRÉS À LA POLITIQUE TRANSVERSALE
 
@@ -10406,4 +10164,3 @@ Il convient de noter que dans le cadre de la nouvelle politique immobilière de 
 <!-- /tableau -->
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Politique immobilière de l'État DPT ANNEXES PLF 2022 -->

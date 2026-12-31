@@ -32,11 +32,7 @@ def document(md_tableau):
     return fmt.ecrire_document(
         META,
         [
-            {
-                "type": "page",
-                "page": 12,
-                "hors_flux": [("entete-page", "Programme 144")],
-            },
+            {"type": "page", "page": 12},
             {"type": "titre", "niveau": 1, "texte": "Crédits"},
             {"type": "tableau", "md": md_tableau},
         ],
@@ -57,9 +53,9 @@ class TestFormatMarkdown(unittest.TestCase):
         self.assertEqual(meta, META)
         self.assertEqual(
             [b["type"] for b in blocs],
-            ["entete-page", "titre", "tableau"],
+            ["titre", "tableau"],
         )
-        t = blocs[2]["tableau"]
+        t = blocs[1]["tableau"]
         self.assertEqual(t["pages"], [12, 13])
         self.assertEqual(t["titre"], "Récapitulation")
         self.assertEqual(t["unite"], "(en euros)")
@@ -150,16 +146,18 @@ class TestFormatMarkdown(unittest.TestCase):
                         ["", "", ""], ["852 – Dettes", "PLF 2026", "211"]]}
         md = fmt.ecrire_tableau(t, niveaux=[(1, False), (1, True), (1, True), (1, False)])
         self.assertIn('lignes="LFI 2025|PLF 2026"', md)
-        lu = fmt.lire(document(md))[1][2]["tableau"]
+        lu = fmt.lire(document(md))[1][1]["tableau"]
         self.assertEqual((lu["termes"], lu["colonne_termes"]), (t["termes"], 1))
         self.assertEqual([r["terme"] for r in lu["rangees"]], ["LFI 2025", "PLF 2026", None, "PLF 2026"])
 
     def test_listes_imbriquees(self):
-        corps = "- a\n\n  - b\n\n<!-- p. 2 -->\n<!-- entete-page: Mission -->\n\n  - c\n\n- d\n"
+        corps = "- a\n\n  - b\n\n<!-- p. 2 -->\n\n  - c\n\n- d\n"
         _, blocs = fmt.lire(ENTETE + "---\n\n<!-- p. 1 -->\n\n" + corps)
         listes = [b for b in blocs if b["type"] == "liste"]
         self.assertEqual([(b["niveau"], b["texte"]) for b in listes], [(1, "a"), (2, "b"), (2, "c"), (1, "d")])
         self.assertIn("- a\n\n  - b\n\n  - c\n\n- d\n", fmt.ecrire_document(META, listes))
+        with self.assertRaises(fmt.ErreurFormat):  # le titre courant ne se garde pas
+            fmt.lire(ENTETE + "---\n\n<!-- p. 1 -->\n<!-- entete-page: Mission -->\n\nTexte\n")
         for faux in ("  - b\n", "- a\n\n    - c\n", "- a\n\n - b\n"):
             with self.assertRaises(fmt.ErreurFormat):
                 fmt.lire(ENTETE + "---\n\n" + faux)
@@ -169,9 +167,9 @@ class TestFormatMarkdown(unittest.TestCase):
              "lignes": [["01", "Prime pour l’emploi", "3 284"], ["Total", "", "3 284"]]}
         md = fmt.ecrire_tableau(t)
         self.assertIn("| Action | + | AE |", md)
-        lu = fmt.lire(document(md))[1][2]["tableau"]
+        lu = fmt.lire(document(md))[1][1]["tableau"]
         self.assertEqual((lu["chemins"], lu["suites"]), (t["chemins"], [1]))
-        lu = fmt.lire(document(md.replace("| + |", "| \\+ |")))[1][2]["tableau"]
+        lu = fmt.lire(document(md.replace("| + |", "| \\+ |")))[1][1]["tableau"]
         self.assertEqual((lu["chemins"][1], lu["suites"]), (["+"], []))
 
     def test_bruit_d_extraction(self):

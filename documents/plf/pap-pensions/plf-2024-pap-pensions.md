@@ -125,7 +125,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Pensions
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Pensions Mission Présentation du compte PLF 2024 -->
 
 ## Présentation du compte
 
@@ -178,7 +177,6 @@ La section n° 1 retrace principalement :
 La section n° 3 retrace, en recettes et dépenses, les opérations relatives aux pensions militaires d’invalidité et des victimes de guerre ainsi qu’aux pensions ou équivalents de pensions financés par l’État au titre d’engagements historiques et de reconnaissance de la Nation.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la mission Pensions Mission 9 -->
 
 ## Présentation stratégique de la mission
 
@@ -209,7 +207,6 @@ Le programme 741 comporte, en dépenses :
 - les dépenses d’affiliations rétroactives prévues par l’article L. 65 du code des pensions civiles et militaires de retraite pour les agents ne remplissant pas la clause de stage (nombre minimal d’années de service ouvrant droit à une retraite de la fonction publique d’État, qui a été réduit de quinze à deux ans, par la loi du 9 novembre 2010 portant réforme des retraites pour les fonctionnaires civils rayés des cadres à
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Pensions Mission Présentation stratégique de la mission PLF 2024 -->
 
 ##### compter du 1er janvier 2011 et par la loi du 20 janvier 2014 garantissant l’avenir et la justice du système de
 
@@ -238,7 +235,6 @@ Le programme 742 comporte, en dépenses, en vertu du décret n° 2004-1056 du 5
 - d’autres dépenses spécifiques, comprenant des dépenses d’affiliation rétroactive de titulaires sans droit, des charges financières et techniques et des versements de régularisation de la compensation généralisée vieillesse.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la mission Pensions Mission 11 -->
 
 En 2022, les recettes de cotisations salariales et de contributions des employeurs couvrent 16,8 % de la dépense du programme contre 17,8 % en 2021. S’y ajoutent une contribution du ministère des Armées pour le financement des RATOCEM, des recettes de compensation démographique (prévues par la loi n° 74-1094 du 24 décembre 1974 relative à la protection sociale commune à tous les Français et instituant une compensation entre régimes de base de sécurité sociale obligatoire) ainsi que des produits financiers, techniques et exceptionnels.
 
@@ -255,7 +251,6 @@ En 2022, les pensions militaires d’invalidité et les retraites du combattant 
 ##### Graphique : Ventilation des dépenses du programme 743 en 2022 (M€)
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Pensions Mission Présentation stratégique de la mission PLF 2024 -->
 
 Aux termes de la LOLF, un CAS doit être équilibré à tout instant : l’article 21 dispose qu’ « en cours d’année, le total des dépenses engagées ou ordonnancées au titre d’un compte d’affectation spéciale ne peut excéder le total des recettes constatées ». L’obligation d’équilibre porte sur l’ensemble du compte. Cet équilibre correspond à un solde cumulé toujours positif. Le niveau de ce solde cumulé constaté en exécution peut être rendu différent de celui prévu en budgétisation par des aléas en dépenses comme en recettes. D’une part, la masse des prestations est sensible aux choix comportementaux des agents en matière de départ en retraite ainsi qu’aux variations de l’inflation et de la mortalité. D’autre part, l’essentiel des recettes du CAS est constitué par des contributions des employeurs publics dont les assiettes ne peuvent pas être prévues avec une exactitude parfaite.
 
@@ -270,7 +265,6 @@ Les prévisions pluriannuelles renseignées dans ce document intègrent les effe
 Il faut noter que, par convention, ces prévisions pluriannuelles reposent sur une hypothèse de stabilité des taux de contribution employeur et de la politique salariale. Dans les faits toutefois, toute réduction du solde cumulé du CAS Pensions à un niveau ne pas respectant l’obligation organique d’équilibre du compte pour l’année n+1 [en pratique, pour une projection de solde cumulé inférieur à 1 Md€ en N+1] rendrait nécessaire une hausse des taux de contribution employeur en PLF pour l’année n+1 à un niveau permettant d’assurer le respect de cette obligation.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2024 Équilibre du compte et évaluation des recettes Pensions Mission 13 -->
 
 ## Équilibre du compte et évaluation des recettes
 
@@ -305,7 +299,6 @@ Il faut noter que, par convention, ces prévisions pluriannuelles reposent sur u
 (+ : excédent ; - : charge)
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Pensions Mission Équilibre du compte et évaluation des recettes PLF 2024 -->
 
 ##### ÉVALUATION ET JUSTIFICATION DES RECETTES
 
@@ -390,7 +383,6 @@ Il faut noter que, par convention, ces prévisions pluriannuelles reposent sur u
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2024 Équilibre du compte et évaluation des recettes Pensions Mission 17 -->
 
 Par convention, les prévisions pluriannuelle renseignées dans ce document reposent sur l’hypothèse d’une stabilité des taux de contribution employeur et de la politique salariale.
 
@@ -415,7 +407,6 @@ A l’issue de la période de convergence prévue à l’article 42 de la loi n�
 Les différentes lignes 1, 2, 3, 4, 5, 10, 11 et 14 précisent l’origine des recettes selon l’employeur des agents. Leur montant tient compte de l’exonération de cotisation salariale des rémunérations d’heures supplémentaires, en application de la loi n° 2018-1213 du 24 décembre 2018 portant mesures d’urgence économiques et sociales et du décret n° 2019-133 du 25 février 2019 portant application aux agents publics de la réduction de cotisations salariales et de l’exonération d’impôt sur le revenu au titre des rémunérations des heures supplémentaires ou du temps de travail additionnel effectif.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Pensions Mission Équilibre du compte et évaluation des recettes PLF 2024 -->
 
 La recette de la ligne 7 correspond au surplus de retenues pour pensions acquittées en raison des primes et indemnités ouvrant droit à pension (ce surplus correspond à l’application d’un taux de cotisation majoré aux primes mais aussi à la rémunération indiciaire des agents concernés).
 
@@ -450,7 +441,6 @@ La ligne 26 retrace le versement par Orange de sa contribution employeur libéra
 Le taux d’équité concurrentielle (TEC) est établi selon les règles définies à l’article 3 du décret n° 97-139 du 13 février 1997 relatif aux modalités de détermination et de versement de la contribution employeur à caractère libératoire mise à la charge de France Télécom. Ce taux, calculé sur la base des masses salariales et prestations sociales déclarées par Orange, inclut désormais les risques non communs, en application du c de l’article 30 de la loi n° 90-568 du 2 juillet 1990 modifié par l’article 20 de la loi n° 2012-958 du 16 août 2012 de finances rectificative pour 2012. Après 50,60 % en 2021 et 51,25 % en 2022, le TEC s’est établi à 51,45 % en 2023, ce niveau étant également retenu pour l’estimation des recettes 2024.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2024 Équilibre du compte et évaluation des recettes Pensions Mission 19 -->
 
 Le montant global prévu pour 2024 est de 353 M€, contre 430 M€ constatés en 2022, en raison de la contraction de l’assiette de cotisation liée à la diminution rapide du nombre de fonctionnaires d’Orange SA encore en activité (21 572 fonctionnaires en moyenne en 2022).
 
@@ -481,7 +471,6 @@ Ces lignes correspondent aux contributions de l’État employeur pour les milit
 Les prévisions de recettes pour 2023 s’établissent à 11 440 M€, contre 10 896 M€ en loi de finances pour 2023 et 10 411 M€ en exécution 2022.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Pensions Mission Équilibre du compte et évaluation des recettes PLF 2024 -->
 
 ###### Contributions des autres employeurs publics au titre des militaires (lignes 53 + 54 + 55)
 
@@ -512,7 +501,6 @@ La prévision de recettes pour 2024 s’établit à 394 M€, contre 428 M€ 
 Ces lignes correspondent depuis 2011 aux versements du Fonds de solidarité vieillesse (FSV), créé par la loi n° 93-936 du 22 juillet 1993. Cet établissement public de l’État à caractère administratif, qui a pour mission de financer les avantages vieillesse à caractère non contributif relevant de la solidarité nationale, prend en charge les dépenses liées à diverses allocations, dont l’allocation de solidarité aux personnes âgées (ASPA, ex-minimum vieillesse). La recette venant du FSV est marginale, de l’ordre de 1,2 M€ par an.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2024 Équilibre du compte et évaluation des recettes Pensions Mission 21 -->
 
 ###### Transferts de compensation inter-régimes (lignes 65 + 66)
 
@@ -557,7 +545,6 @@ Les contributions au programme « Ouvriers des établissements industriels de l
 - le versement au titre des rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM) (58 M€ pour 2024) : le ministère des armées verse les provisions nécessaires au paiement à leurs allocataires de ces rentes, dont il assure l’ordonnancement des arrérages à payer. Ces versements permettent d’effectuer le paiement des rentes RATOCEM, ainsi que les frais de gestion administrative facturés à ce fonds par la Caisse des dépôts et consignations, qui en assure la gestion;
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Pensions Mission Équilibre du compte et évaluation des recettes PLF 2024 -->
 
 - la subvention de l’État au FSPŒIE (1 633,9 M€ pour 2024) : l’ensemble des ressources précédentes ne permet pas d’équilibrer le régime qui est affecté par un fort déséquilibre démographique (0,28 cotisant pour un pensionné au 31 décembre 2022). En conséquence, conformément aux dispositions de l’article 2 du décret n° 2004-1056 du 5 octobre 2004, l’État concourt à l’équilibre du régime par le versement d’une subvention du budget général et du budget annexe « Contrôle et exploitation aériens ». La répartition de cette subvention entre huit programmes du budget général et un programme du budget annexe est réalisée au prorata des effectifs des pensionnés de chaque programme considéré.
 
@@ -594,7 +581,6 @@ Les recettes inscrites sur la ligne 89 correspondent à des versements inscrits 
 Cette recette se trouve inscrite en dépenses du programme du budget général n° 169 « Reconnaissance et réparation en faveur du monde combattant » de la mission « Anciens combattants, mémoire et liens avec la nation ». Dans le cadre de la politique en faveur des harkis et de leurs familles, le montant des allocations spécifiques qui leur sont déjà versées a été doublé au 1er janvier 2022, conformément à la loi de finances pour 2022. Une recette de 42 M€ est attendue pour 2024, contre 38 M€ en loi de finances pour 2023 et 42 M€ en exécution 2022.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2024 Équilibre du compte et évaluation des recettes Pensions Mission 23 -->
 
 ###### Financement des pensions des anciens agents du chemin de fer franco-éthiopien (ligne 92 et 95)
 
@@ -609,7 +595,6 @@ La recette inscrite en ligne 93 correspond à un versement inscrit en dépenses 
 La recette inscrite en ligne 94 correspond à un versement inscrit en dépenses du programme du budget général n° 195 « Régimes de retraite des mines, de la Seita et divers » de la mission « Régimes sociaux et de retraite ». Une recette de 0,07 M€ est attendue pour 2024.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Pensions Mission Récapitulation des crédits et des emplois PLF 2024 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -657,7 +642,6 @@ La recette inscrite en ligne 94 correspond à un versement inscrit en dépenses 
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2024 Récapitulation des crédits et des emplois Pensions Mission 25 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2023, 2024, 2025 ET 2026
 
@@ -715,7 +699,6 @@ La recette inscrite en ligne 94 correspond à un versement inscrit en dépenses 
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Pensions Mission Récapitulation des crédits et des emplois PLF 2024 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2023
 
@@ -751,7 +734,6 @@ La recette inscrite en ligne 94 correspond à un versement inscrit en dépenses 
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -774,7 +756,6 @@ Les départs anticipés, qui ont lieu avant l’âge légal d’ouverture des dr
 Le montant des nouvelles pensions civiles des fonctionnaires sédentaires, hors pensions élevées au minimum garanti, progresse en 2022 alors qu’il stagnait au cours des dernières années. Il passe en moyenne de 2 352 à 2 440 €. L’indice moyen à liquidation continue d’augmenter sous l’effet de l’amélioration des grilles salariales en fin de carrière. Par ailleurs, la revalorisation du point d’indice de la fonction publique de +3,5 % au 1er juillet 2022 aboutit mécaniquement à une hausse équivalente du montant des pensions liquidées après cette date. À l’inverse, le coefficient de proratisation, qui induit le taux de pension et donc le montant principal, reste tendanciellement à la baisse, montrant la difficulté grandissante à atteindre une durée de service permettant d’obtenir 75 % du traitement indiciaire en raison de la remontée progressive de la durée nécessaire pour les générations en âge de partir. De 150 trimestres pour les générations antérieures à 1944, on est passé à 160 pour les natifs de 1948 et 167 trimestres pour la génération 1960 qui a atteint son âge légal d’ouverture des droits en 2022. Cette durée atteindra 172 trimestres à partir de la génération 1965 suite à la réforme de 2023.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2024 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Présentation stratégique Programme n° 741 29 -->
 
 L’impact de la décote-surcote reste stable et globalement positif avec un gain moyen de 3,1 % sur le montant de la pension des fonctionnaires civils sédentaires.
 
@@ -803,7 +784,6 @@ La mise en place du CAS Pensions permet d’identifier les engagements viagers q
 ##### INDICATEUR 2.1 : Dépenses de pensions civiles et militaires de retraites et allocations temporaires d'invalidité : écart entre la prévision et l'exécution
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 Objectifs et indicateurs de performance PLF 2024 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -836,7 +816,6 @@ nombre de ressortissants du régime pour l’année correspondante
 Le résultat correspond au coût moyen complet d’un ressortissant du régime, exprimé en euros. Il n’a cependant pas directement de logique de performance puisque ces coûts ne relèvent ni du programme 741, ni du programme 156. Ainsi le responsable du programme 741 n’a pas la maîtrise des coûts des services RH / pensions situés dans les ministères employeurs. Leur évolution est d’ailleurs, pour une part, le résultat de décisions locales exogènes au programme.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2024 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Objectifs et indicateurs de performance Programme n° 741 31 -->
 
 L’indicateur « coût de gestion des pensions civiles et militaires de retraite pour 100 € de pensions versés » est également décliné en deux sous-indicateurs.
 
@@ -884,7 +863,6 @@ Les données relatives au nombre de ressortissants portent sur les comptes indiv
 Source des données : Direction du budget / DGFiP - Service des retraites de l’État
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 Objectifs et indicateurs de performance PLF 2024 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -929,7 +907,6 @@ Le coût de gestion pour 100 € de pensions versés ressort à 0,150 € pour
 Le coût des effectifs employeurs consacrés à des activités en rapport avec la retraite des fonctionnaires au sein de l’État sont inclus dans le second sous-indicateur selon la même méthode que celle exposée pour le sous-indicateur de coût de gestion global d’un ressortissant du régime des PCMR.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2024 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Objectifs et indicateurs de performance Programme n° 741 33 -->
 
 La valorisation de ce coût amont conduit ainsi à majorer le coût DGFiP 2022 de 0,005 €, soit un coût de gestion global du régime des PCMR estimé pour l’année 2022 à 0,155 € pour 100 € de pensions versés. La cible de coût de gestion global s’établit quant à elle à 0,145 € pour 2024.
 
@@ -962,7 +939,6 @@ Ce contexte implique donc une prévision fine de l’évolution tant des dépens
 L’indicateur rapporte à la dépense prévue, l’écart en valeur absolue entre la dépense constatée et la prévision de dépense de pensions au sens strict, c’est-à-dire hors dépenses de transferts inter-régimes et en particulier hors dépenses de compensations, inscrite au projet de loi de finances. Il est décliné en trois sous-indicateurs : un sous-indicateur global, un sous-indicateur hors effet de la revalorisation des pensions, qui fait abstraction de l’erreur liée à ce paramètre et un sous-indicateur hors effet de la revalorisation des pensions et des changements de comportements de départs à la retraite par rapport à la prévision. On rappelle que les pensions sont revalorisées selon l’évolution de l’indice des prix à la consommation hors tabac, en application des dispositions des articles
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 Objectifs et indicateurs de performance PLF 2024 -->
 
 L. 341-6 et L. 161-23-1 du code de la sécurité sociale. A partir de 2019, cette revalorisation intervient le 1er janvier, hors les pensions d’invalidité, revalorisées au 1er avril.
 
@@ -991,7 +967,6 @@ Source des données : direction du budget / DGFiP - Service des retraites de l�
 L’observation des comportements de départ par le SRE ne montre pas de tendance justifiant de modifier les méthodes mises en œuvre à l’horizon de la prévision budgétaire du projet annuel de performance. En conséquence l’indicateur de performance portant sur la qualité de prévision, décliné en trois sous-indicateurs, est reconduit avec des cibles identiques aux exercices précédents.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2024 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Présentation des crédits et des dépenses fiscales Programme n° 741 35 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1028,7 +1003,6 @@ L’observation des comportements de départ par le SRE ne montre pas de tendanc
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p036-t227 pages=36 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -1079,7 +1053,6 @@ L’observation des comportements de départ par le SRE ne montre pas de tendanc
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2024 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Justification au premier euro Programme n° 741 37 -->
 
 ## Justification au premier euro
 
@@ -1097,7 +1070,6 @@ L’observation des comportements de départ par le SRE ne montre pas de tendanc
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 Justification au premier euro PLF 2024 -->
 
 ### Dépenses pluriannuelles
 
@@ -1133,7 +1105,6 @@ L’observation des comportements de départ par le SRE ne montre pas de tendanc
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2024 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Justification au premier euro Programme n° 741 39 -->
 
 ### Justification par action
 
@@ -1191,7 +1162,6 @@ Les prévisions de dépenses 2024 détaillées dans le tableau ci-dessous intèg
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 Justification au premier euro PLF 2024 -->
 
 Pour 2025 et 2026, les prévisions de dépenses sont, respectivement de 53 870 M€ (+2,8 %) et 54 928 M€ (+2,0 %).
 
@@ -1218,7 +1188,6 @@ Enfin, les autres dépenses correspondent, entre autres, aux remboursements aux 
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2024 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Justification au premier euro Programme n° 741 41 -->
 
 #### ACTION (17,3 %)
 
@@ -1272,7 +1241,6 @@ Les départs à la retraite en 2023 devraient atteindre 14 245 pensions, soit +
 Pour 2025 et 2026, les prévisions de dépenses sont, respectivement de 11 283 M€ (+3,0 %) et 11 548 M€ (+2,3 %).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 Justification au premier euro PLF 2024 -->
 
 Les dépenses relatives aux affiliations rétroactives (AFR) au titre des militaires concernent les agent quittant l’armée sans avoir acquis de droit à pension au titre du régime des PCMR. Ces dépenses sont estimées à 91 M€ pour 2024.
 
@@ -1325,7 +1293,6 @@ Les autres dépenses (remboursements, frais de justice et intérêts moratoires)
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Ouvriers des établissements industriels de l'État Programme n° 742 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1368,7 +1335,6 @@ Ce programme est structuré en 4 actions (l’action 2 ayant été supprimée à
 Action n° 5 : Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM).
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2024 Ouvriers des établissements industriels de l'État Présentation stratégique Programme n° 742 45 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -1387,7 +1353,6 @@ Action n° 5 : Rentes accidents du travail des ouvriers civils des établissem
 ##### INDICATEUR 3.1 : Dépenses de pensions des ouvriers des établissements industriels de l'État : écart entre la prévision et l'exécution
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Ouvriers des établissements industriels de l'État Programme n° 742 Objectifs et indicateurs de performance PLF 2024 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1428,7 +1393,6 @@ La réalisation 2022 du coût du processus a été mise à jour en fonction des 
 Les prévisions de coûts du processus de contrôle liquidation sont établies à partir d’hypothèses sur les volumétries de contrôles de liquidations envoyées par les Ministères qui demandent un ajustement constant des moyens à mobiliser en fonction du nombre de dossiers à traiter.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Ouvriers des établissements industriels de l'État Programme n° 742 47 -->
 
 Les cibles pluriannuelles 2024 à 2026 prévoient une augmentation du coût unitaire d’un contrôle de liquidation du fait de l’augmentation du prix standard des ETP, et des prévisions d’inflation à la hausse, malgré une diminution des prévisions du nombre de contrôles de liquidations.
 
@@ -1473,7 +1437,6 @@ Un recouvrement efficace est un objectif de performance et un moyen de bonne ges
 - à long terme, elles peuvent faire l’objet de remises gracieuses ou d’admissions en non-valeur, inscrites comme charges au budget du régime, ce qui, mécaniquement, accroît également le besoin de subvention.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Ouvriers des établissements industriels de l'État Programme n° 742 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR
 
@@ -1506,7 +1469,6 @@ Ce contexte implique donc une connaissance fine de l’évolution des dépenses 
 À titre d’information, l’âge moyen à la liquidation, calculé à partir des départs à la retraite au titre de la vieillesse et de l’invalidité sur le périmètre des titres définitifs et des avances, s’est établi sur le flux 2022 à 61,1 ans. Suite aux réformes des retraites passées, il devrait continuer à progresser en raison de l’allongement de la durée de cotisation et du recul des âges d’ouverture des droits à la retraite et d’annulation de la décote (réforme 2010).
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Ouvriers des établissements industriels de l'État Programme n° 742 49 -->
 
 #### INDICATEUR
 
@@ -1538,7 +1500,6 @@ Cet écart de -13,7 M€ s’explique notamment par l’effet conjugué de plus
 La revalorisation anticipée de 4 % des pensions au 1er juillet 2022 explique essentiellement des montants moyens de pensions plus élevés en exécution qu’au moment de l’élaboration du PLF 2022 de +49 € mensuels sur les pensions de droit direct et +12 € mensuels sur celles de droit dérivé. De façon plus marginale, une faible partie de cet écart est également imputable à la hausse du taux de revalorisation des pensions d’invalidité au 1er avril, passant de 1,6 % dans les prévisions sous-jacentes au PLF 2022 à 1,8 %, ainsi qu’au versement de la « prime inflation ». Ils conduisent ainsi à un écart de 35,6 M€ (+29,6 M€ pour les prestations de droits directs et +6 M€ pour les droits dérivés) entre le montant total des prestations exécuté et celui prévu dans le PLF 2022 (1 869,5 M€), expliquant le besoin de crédits supplémentaires à hauteur de 5 M€ en LFI au titre de la « prime inflation » et de 44,2 M€ en LFR1 au titre de la revalorisation anticipée des pensions.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Ouvriers des établissements industriels de l'État Programme n° 742 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1579,7 +1540,6 @@ La revalorisation anticipée de 4 % des pensions au 1er juillet 2022 explique e
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Ouvriers des établissements industriels de l'État Programme n° 742 51 -->
 
 <!-- tableau id=p051-t227 pages=51 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -1618,7 +1578,6 @@ La revalorisation anticipée de 4 % des pensions au 1er juillet 2022 explique e
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Ouvriers des établissements industriels de l'État Programme n° 742 Justification au premier euro PLF 2024 -->
 
 ## Justification au premier euro
 
@@ -1637,7 +1596,6 @@ La revalorisation anticipée de 4 % des pensions au 1er juillet 2022 explique e
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2024 Ouvriers des établissements industriels de l'État Justification au premier euro Programme n° 742 53 -->
 
 ### Dépenses pluriannuelles
 
@@ -1673,7 +1631,6 @@ Totaux 6 858 040 0 0 0
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Ouvriers des établissements industriels de l'État Programme n° 742 Justification au premier euro PLF 2024 -->
 
 ### Justification par action
 
@@ -1726,7 +1683,6 @@ En 2024, les dépenses de pension devraient s’élever à 1 986,87 M€ :
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2024 Ouvriers des établissements industriels de l'État Justification au premier euro Programme n° 742 55 -->
 
 <!-- tableau id=p055-t174 pages=55 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1768,7 +1724,6 @@ Ces dépenses sont retracées dans le compte prévisionnel pour 2024 du FSŒIE p
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Ouvriers des établissements industriels de l'État Programme n° 742 Justification au premier euro PLF 2024 -->
 
 #### ACTION (0,3 %)
 
@@ -1815,7 +1770,6 @@ Pour l’année 2023, la dépense devrait représenter 54 820 797 €, dont 5
 Pour 2024, le montant total de la dépense est prévu à 58 033 535 €, dont 57 388 495 € au titre des dépenses de prestations. Ce montant intègre les frais de gestion estimés à 645 040 €.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2024 Ouvriers des établissements industriels de l'État Justification au premier euro Programme n° 742 57 -->
 
 <!-- tableau id=p057-t168 pages=57 -->
 - **Titre** : Le compte prévisionnel pour 2024 du Fonds relatif aux rentes d’accidents du travail des ouvriers des établissements militaires (RATOCEM) est présenté ci-après :
@@ -1848,7 +1802,6 @@ Pour 2024, le montant total de la dépense est prévu à 58 033 535 €, dont
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1885,7 +1838,6 @@ Ce programme fait intervenir plusieurs gestionnaires et comptables :
 - l’Association pour la prévoyance collective (APC), qui assure la gestion, pour le compte de l’État, des allocations sur-complémentaires de retraite versées à certains anciens agents de l’ORTF non-journalistes.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2024 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Présentation stratégique Programme n° 743 61 -->
 
 ##### Structuration en actions
 
@@ -1908,7 +1860,6 @@ Ce programme se décline en sept actions, en fonction de la nature des différen
 Chaque action bénéficie d’un financement identifié par le programme support. Cette structuration du programme assure la lisibilité et la transparence des flux budgétaires et financiers. Les deux premières actions représentent 95 % des crédits du programme. La dépense du programme est en diminution tendancielle en raison de la baisse des effectifs des populations bénéficiaires.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1961,7 +1912,6 @@ Chaque action bénéficie d’un financement identifié par le programme support
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2024 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Présentation des crédits et des dépenses fiscales Programme n° 743 63 -->
 
 <!-- tableau id=p063-t227 pages=63 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -2008,7 +1958,6 @@ Chaque action bénéficie d’un financement identifié par le programme support
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 Justification au premier euro PLF 2024 -->
 
 ## Justification au premier euro
 
@@ -2030,7 +1979,6 @@ Chaque action bénéficie d’un financement identifié par le programme support
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2024 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Justification au premier euro Programme n° 743 65 -->
 
 ### Dépenses pluriannuelles
 
@@ -2066,7 +2014,6 @@ Totaux 1 281 212 623 0 0 0
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 Justification au premier euro PLF 2024 -->
 
 ### Justification par action
 
@@ -2100,7 +2047,6 @@ Les traitements attachés à la Légion d’honneur et à la médaille militaire
 Au 31 décembre 2022, 115 768 légionnaires et médaillés militaires perçoivent un traitement. Un grand nombre d’ayants droit de la Légion d’honneur ne demandent pas leur traitement et, parmi ceux qui le font, nombreux sont ceux qui le reversent à la société d’entraide des membres de la Légion d’honneur. Pour 2024, la prévision de dépense s’établit à 0,8 M€, montant stable depuis plusieurs années.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2024 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Justification au premier euro Programme n° 743 67 -->
 
 Le programme n° 129 Coordination du travail gouvernemental, placé sous la responsabilité du Premier ministre, prévoit les crédits nécessaires au financement de ces traitements.
 
@@ -2136,7 +2082,6 @@ Au 1er janvier 2023, le nombre de pensions militaires d’invalidité en paiemen
 Pour 2024, les dépenses sont estimées à 690,35 M€, soit -8,54 % par rapport à la LFI 2023. Cette tendance baissière tient à la diminution du nombre de bénéficiaires et au fait que les effectifs sortants du dispositif (décès) sont majoritairement atteints des pathologies les plus lourdes et donc titulaires des pensions les plus élevées. Par ailleurs, les pensionnés bénéficient de la revalorisation du point PMI évoquée précédemment.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 Justification au premier euro PLF 2024 -->
 
 Le programme n° 169 Reconnaissance et réparation en faveur du monde combattant de la mission Anciens combattants, mémoire et liens avec la Nation intègre les crédits nécessaires au financement des pensions militaires d’invalidité et des victimes de la guerre à l’action Administration de la dette viagère.
 
@@ -2180,7 +2125,6 @@ Si ce régime, pour certains aspects de son fonctionnement, est proche de celui 
 - comme pour le régime des fonctionnaires, la rémunération servant de base au calcul est celle des six derniers mois d’activité ; les règles de réversion sont également les mêmes que pour les fonctionnaires.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2024 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Justification au premier euro Programme n° 743 69 -->
 
 Ce régime bénéficie, au 31 décembre 2022, à 851 personnes. Pour 2024, la prévision de dépense atteint 16 M€.
 
@@ -2224,7 +2168,6 @@ Ce dispositif est clos depuis fin 2014. Afin de tenir compte des décès des bé
 Pour 2024, le ministère des Armées prévoit 3 000 bénéficiaires de l’allocation de reconnaissance et 2 300 bénéficiaires de l’allocation viagère.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 Justification au premier euro PLF 2024 -->
 
 Sur cette base, le montant des dépenses de l’action 04 en 2024 est estimé à 41,70 M€, en hausse de +8,76 % par rapport à la LFI 2023. Cette hausse, portée par l’augmentation des dépenses d’allocation viagère, résulte de deux paramètres :
 
@@ -2262,7 +2205,6 @@ Afin de financer ces pensions, l’État verse à la CDC une subvention. Le prog
 En 2024, la dépense prévisionnelle s’établit à 0,03 M €.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2024 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Justification au premier euro Programme n° 743 71 -->
 
 <!-- tableau id=p071-t157 pages=71 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2308,7 +2250,6 @@ Depuis le 1er janvier 2014, le programme n° 161 Sécurité civile relevant de 
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 Justification au premier euro PLF 2024 -->
 
 #### ACTION (0,0 %)
 

@@ -61,7 +61,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 3 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 <!-- sommaire -->
   - 2.2. En outre, de nombreux dispositifs complémentaires de politique publique tendent à atténuer la progressivité du barème de l’imposition des revenus — p. 63
@@ -79,7 +78,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 4 -->
 
 # * * *
 
@@ -90,7 +88,6 @@ L’acceptation de l’impôt requiert de satisfaire deux exigences. D’une par
 -D’une part,  la progressivité de l’imposition des revenus est significativement affectée par la familialisation de l’IR et les dispositifs de politique publique qui sont adossés à cet impôt  (exonérations, abattements, réductions et crédits d’impôt) ; - D’autre part, l’essentiel des limites à la progressivité de l’imposition résultent de mécanismes fiscaux spécifiques aux extrema de la distribution des revenus, notamment en raison de la composition et de la nature des revenus au sommet de la distribution. S’agissant des dispositifs de politiques publiques adossés à l’IR, les rapporteurs relèvent diverses limites à la progressivité, notamment liés aux mécanismes de prise en compte du couple dans la fiscalité, et de soutien sectoriel ou au pouvoir d’achat. En premier lieu, l’analyse met en évidence des effets ambivalents sur la progressivité de l’imposition des principes de conjugalisation et de familialisation. Ainsi, les rapporteurs constatent que le gain fiscal associé à l’application du quotient conjugal (estimé au total entre 10,6 Md€ et 13,5 Md€) croît fortement à mesure que l’on s’élève dans la distribution des revenus. Dans le détail, il apparaît que le gain fiscal croît de façon régulière jusqu’au 9e dixième avant de croître de manière beaucoup plus soutenue au sein du dernier dixième. Dès lors, les rapporteurs proposent de plafonner le gain associé à l’application du quotient conjugal. Au contraire, du fait des mécanismes de plafonnement déjà existants, l’application du quotient familial, qui représente un gain fiscal total de 17,1 Md€ pour les foyers fiscaux avec enfant, ne semble pas concentré de façon disproportionnée (au regard de la concentration des revenus et de l’IR lui-même) sur les dixièmes supérieurs de la distribution.
 
 <!-- p. 6 -->
-<!-- entete-page: 5 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 En second lieu, les rapporteurs constatent que de nombreux dispositifs, poursuivant des objectifs de soutien au pouvoir d’achat (abattement sur les pensions de retraites, exonérations d’heures supplémentaires) ou de soutien sectoriels (réductions d’impôts pour dons, réduction visant à diversifier l’offre locative – Pinel, Denormandie, Scellier, réductions Malraux…) ont un impact significatif pour la progressivité du barème de l’IR.
 
@@ -99,14 +96,12 @@ S’agissant des exonérations et abattements visant à soutenir le pouvoir d’
 [^1]: 1 Sur l’année 2019.
 
 <!-- p. 7 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 6 -->
 
 Néanmoins, l’essentiel des limites à la progressivité de l’imposition résulte de mécanismes fiscaux spécifiques aux extrema de la distribution des revenus. S’agissant du bas de la distribution, les rapporteurs constatent que 18 des 40 millions de foyers fiscaux, soit moins de 50% des ménages, étaient effectivement imposés à l’IR sur leurs revenus 2023. Le fait qu’une majorité de contribuables ne soient pas imposés à l’IR ne signifie en revanche nullement qu’ils ne prennent pas part à l’imposition des revenus ni qu’elle ne serait pas progressive dans la première moitié de la distribution. En effet, les prélèvements sociaux (CSG, CRDS, CASA, prélèvement de solidarité) touchent une assiette plus large que celle de l’IR, et ne dépendent en général pas directement du niveau de revenus des assujettis. Toutefois, si le barème est plutôt progressif dans les faits, il demeure opaque en pratique en raison de mécanismes spécifiques à l’entrée dans l’imposition des revenus tendant à minorer le nombre de contribuables effectivement imposés (décote, seuil minimum de recouvrement). La complexité des règles d’entrée dans le barème est à l’origine d’une perception erronée de la progressivité de l’imposition des revenus de la part des contribuables, laquelle est susceptible d’affecter le consentement à l’imposition. Parmi ces mécanismes affectant l’entrée dans le barème, les rapporteurs relèvent en outre que la décote conduit à l’application d’un barème dont les taux marginaux ne sont pas toujours progressifs. Dès lors, ils proposent de supprimer le mécanisme de décote en compensant le cas échéant les effets produits par un décalage de l’entrée dans le barème mais à un taux marginal plus élevé, ou a minima de conjugaliser celle-ci. S’agissant du haut de la distribution, il apparaît que l’essentiel des atteintes à la progressivité y sont concentrées. D’une part, les rapporteurs observent un fort accroissement de la part des revenus du capital à mesure que l’on s’élève dans la distribution des revenus, particulièrement à partir et au sein du dernier dixième de la distribution. Or, le régime d’imposition des revenus du capital apparaît comme plus favorable que celui auquel sont assujettis les autres catégories de revenu. C’est en particulier le cas du PFU mis en place en 2018. En parallèle de ce régime général applicable à la plupart des plus-values et revenus des capitaux mobiliers, différentes catégories de revenus du patrimoine bénéficient de régimes d’impositions favorables (parfois y compris en comparaison du prélèvement forfaitaire unique, ou a minima en comparaison du barème). Forts de ces constats, les rapporteurs proposent notamment de rapprocher le régime fiscal de la location meublée (régime BIC et micro-BIC) de celui de la location nue (régime foncier et microfoncier), de remplacer les abattements pour durée de détention sur les plus-values immobilières par un coefficient d’érosion monétaire, ou encore de mettre fin au schéma d’optimisation reposant sur la transmission des PER en déshérence. D’autre part, il apparaît que certains contribuables qui détiennent des parts d’entreprises et disposent d’un pouvoir décisionnaire au sein de ces dernières disposent d’une faculté de piloter le montant de leur revenu déclaré, et donc de l’impôt payé. Cette faculté est susceptible de limiter la progressivité de l’imposition des revenus, notamment dans les cas où le revenu déclaré ne permet pas de saisir en totalité la capacité contributive réelle d’un foyer fiscal. Tout d’abord, le dirigeant d’une entreprise disposant de la capacité de déterminer lui-même son mode de rémunération, ce qui lui permet d’opter pour le type de revenu le moins taxé : on parle alors de redénomination des revenus (« income shifting »). En outre, les dirigeants peuvent également réaliser des arbitrages intertemporels d’allocation des bénéfices à des fins d’optimisation, entre distribution de dividendes et placement en réserve pour accroître l’actif net de l’entreprise Ce type d’arbitrage n’est pas sans incidence sur la progressivité de l’imposition. Dans cet esprit, les rapporteurs relèvent par exemple la possibilité pour ces contribuables :
 
 -De différer le paiement de l’imposition à une période plus favorable (du fait d’une évolution législative anticipée par exemple) ;
 
 <!-- p. 8 -->
-<!-- entete-page: 7 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 -De financer leurs dépenses courantes via le recours à l’emprunt sous forme d’un crédit lombard (en utilisant les titres de la société comme collatéral) ;
 
@@ -127,7 +122,6 @@ Le pacte Dutreil, qui a pour objet de faciliter les transmissions d’entreprise
 La plupart des mesures proposées dans ce rapport particulier vont dans le sens d’une augmentation de la charge fiscale. Leur objectif premier est d’améliorer la progressivité de l’impôt. S’il était souhaité améliorer la progressivité de l’impôt tout en évitant une augmentation de la charge fiscale globale (ou en modérant l’ampleur d’une telle augmentation), il serait possible de combiner les recommandations de ce rapport particulier avec des mesures abaissant la charge fiscale en redistribuant tout ou partie des recettes générées par les mesures proposées dans ce rapport.
 
 <!-- p. 9 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 8 -->
 
 # * * *
 
@@ -160,14 +154,12 @@ La plupart des mesures proposées dans ce rapport particulier vont dans le sens 
 - PROPOSITION N°13 : Mettre fin au schéma d’optimisation reposant sur la transmission des PER en déshérence.
 
 <!-- p. 10 -->
-<!-- entete-page: 9 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 - PROPOSITION N°14 : Remplacer, en cas de cession à titre gratuit de valeurs mobilières par succession ou par donation, l’effacement des plus-values par un transfert optionnel de la charge fiscale assorti d’un report d’imposition.
 
 - PROPOSITION N°15 : Supprimer les modalités de prolongement du report d’imposition suite à la cession à titre onéreux des titres apportés prévues à l’article 150-0 B ter du CGI, ou à défaut encadrer de façon plus contraignante le bénéfice de ce régime, par exemple en plafonnant les sommes couvertes par le maintien de ce report.
 
 <!-- p. 11 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 10 -->
 
 # * * *
 
@@ -186,7 +178,6 @@ A cette fin, quatre axes principaux ont été évoqués pour orienter les travau
 -Décrire la perception actuelle de la progressivité de l’imposition des revenus, à la fois :
 
 <!-- p. 12 -->
-<!-- entete-page: 11 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 o Dans le champ académique et institutionnel, via un rappel du cadre théorique et de la littérature existante concernant la progressivité de l’imposition des revenus ; o Dans l’opinion publique, via une présentation de la perception qu’ont les
 
@@ -207,7 +198,6 @@ Le traitement de cette thématique fait l’objet d’un développement en trois
 [^2]: 2 CPO, « L’égalité devant l’impôt sur le revenu », Rapport particulier n°5 (Septembre 2024)
 
 <!-- p. 13 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 12 -->
 
 # * * *
 
@@ -216,7 +206,6 @@ Le traitement de cette thématique fait l’objet d’un développement en trois
 Les rapporteurs tiennent à remercier chaleureusement le contre-rapporteur Nicolas Carnot, pour sa relecture et ses conseils, ainsi qu’Elisa Busson, Agathe Eupherte et Eva Youinou, économistes à la DG Trésor, pour leurs précieuses contributions aux travaux du présent rapport.
 
 <!-- p. 14 -->
-<!-- entete-page: 13 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 # 1. La progressivité globale de l’imposition des revenus des personnes physiques en France contribue à garantir l’égalité des citoyens devant les charges publiques
 
@@ -241,7 +230,6 @@ Le déclenchement de la Première Guerre mondiale et, corrélativement, la néce
 [^4]: 4 Extraits des débats parlementaires, cités dans Rapport au Président de la République du Conseil des impôts, l’impôt sur le revenu,1990
 
 <!-- p. 15 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 14 -->
 
 Au cœur des débats intellectuels autour des fondements de la fiscalité et de sa légitimité5, la progressivité demeure aujourd’hui perçue par les contribuables comme une des conditions du consentement à l’impôt.  En effet, parmi les 79 % de Français6 qui jugent le système fiscal inéquitable, 59 % considèrent que le niveau de redistribution n’est pas assez élevé tandis que 41 % estiment a contrario que l’iniquité du système tient à un niveau de redistribution trop élevé. Bien qu’animés par des appréciations contradictoires de l’intensité de la redistribution, ces deux groupes forment une large majorité qualifiant le système fiscal d’injuste pour des raisons tenant à la configuration plus ou moins progressive de la fiscalité. Loin d’être une spécificité contemporaine, ce rapport à l’impôt constitue une constante dans l’histoire nationale.
 
@@ -268,7 +256,6 @@ Le principe d’égalité appliqué à l’imposition des revenus repose sur une
 [^11]: 11 CPO, « L’égalité devant l’impôt sur le revenu », Rapport particulier n°1 (Septembre 2024)
 
 <!-- p. 16 -->
-<!-- entete-page: 15 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 En posant d’une part aux termes de l’article 13 l’impératif de prise en compte des facultés (contributives) des citoyens dans leur contribution aux charges publiques, et d’autre part en fondant juridiquement la possibilité d’une différence de traitement fiscal selon le type de revenu aux termes de l’article 6, l’interprétation jurisprudentielle de la DDHC établit le support constitutionnel de l’imposition progressive.
 
@@ -289,7 +276,6 @@ La prohibition d’une imposition confiscatoire constitue une limite à la diff�
 [^15]: 15 DC n° 2017-758 DC du 28 décembre 2017, cons. 31 « si les dispositions contestées instaurent un prélèvement proportionnel pour l'imposition des principaux revenus du capital, les contribuables ont la faculté, ouverte par le b du 28 ° du paragraphe I de l'article 28, d'opter pour la soumission des revenus en cause au barème de l'impôt sur le revenu. D'autre part, les autres types de revenus précédemment soumis au barème progressif de cet impôt le demeurent. Dès lors, les dispositions contestées ne remettent pas en cause le caractère progressif du montant de l'imposition globale du revenu des personnes physiques. »
 
 <!-- p. 17 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 16 -->
 
 Encadré n°2 - Depuis 2012, le juge constitutionnel prend en compte le « mille-feuille » fiscal pour apprécier le caractère confiscatoire d’une imposition Traditionnellement, le Conseil constitutionnel vérifiait le respect de l’article 13 de la Déclaration de 1789 en raisonnant impôt par impôt : il avait ainsi déjà censuré le caractère confiscatoire d’un impôt pris individuellement20, puis refusé d’étendre son contrôle du principe d’égalité devant les charges publiques au regard de plusieurs impositions ne répondant pas à la même finalité21. La décision n° 2012-662 du 29 décembre 2012 marque ainsi une rupture avec ce raisonnement, puisque le juge constitutionnel opère son contrôle en prenant en compte l'ensemble des impositions portant sur le même revenu et acquittées par le même contribuable. Ainsi, pour apprécier le caractère confiscatoire d'une imposition nouvelle ou d'un changement de taux, le Conseil constitutionnel calcule désormais un taux d'imposition cumulé, qualifié de « taux marginal maximal d'imposition », lequel correspond à celui que paierait le contribuable qui devrait acquitter le maximum de chacune des impositions pesant sur son revenu. La détermination quantitative du plafond que pourrait constituer ce taux marginal maximal d’imposition a été éclairée par le Conseil d’Etat, dans un avis rendu le 21 mars 2013 à la demande du Gouvernement sur les conditions de constitutionnalité d’une contribution sur les très hauts revenus. Le Conseil d’État y a en effet estimé qu'« un taux marginal maximal d'imposition des deux tiers, quelle que soit la source des revenus, doit être regardé comme le seuil au-delà duquel une mesure fiscale risque d’être censurée par le juge constitutionnel comme étant confiscatoire ou comme faisant peser une charge excessive sur une catégorie de contribuables en méconnaissance du principe d’égalité. »
 
@@ -304,7 +290,6 @@ Encadré n°2 - Depuis 2012, le juge constitutionnel prend en compte le « mille
 [^21]: 21 Décision n° 97-393 du 18 décembre 1997
 
 <!-- p. 18 -->
-<!-- entete-page: 17 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 Le caractère confiscatoire d’une imposition est également prohibé par la convention européenne des droits de l’homme (CEDH) et donc pris en compte dans le cadre du contrôle de conventionalité. Ainsi, le juge vérifie-t-il le respect des stipulations de l’article 1 du 1er protocole additionnel à la Convention européenne des droits de l’homme (CEDH) en vertu duquel « toute personne physique ou morale a droit au respect de ses biens. Nul ne peut être privé de sa propriété que pour cause d’utilité publique et dans les conditions prévues par la loi et les principes généraux du droit international ». Sont ainsi examinées les conditions de conformité des législations nationales avec le principe de non-confiscation des biens22 qui, appliqué à la matière fiscale, implique la prohibition du caractère confiscatoire de l’impôt. Un tel impératif se justifie également du point de vue économique. En effet, divers travaux empiriques parmi lesquelles des études expérimentales ont mis en évidence les effets engendrés par l’imposition sur l’incitation à l’offre de travail, et plus largement sur les déterminants des arbitrages entre travail et loisir (Sutter et al., 200323, Levy-Garboua et al., 200724), entre travail dissimulé et travail déclaré (Fortin et al., 199625 ; Fortin et al., 200426) ou encore entre maintien dans le pays d’origine et exil fiscal (Cowel, 198527). Si la nature et l’ampleur de cette incidence demeurent largement débattues au sein de la littérature économique, l’intuition selon laquelle il existe un taux marginal à partir duquel les incitations à la création de richesse se trouvent réduites de façon significative (sans qu’il y ait consensus sur le niveau de ce taux) explique en partie cette exigence de non-confiscation.
 
@@ -327,7 +312,6 @@ La liquidation de l’impôt sur le revenu, qui s’opère en plusieurs étapes,
 [^27]: 27 Cowel F.(1985). “Tax Evasion with Labor Income”,Journal of Public Economics, vol. 26 n°1, pp.19-34
 
 <!-- p. 19 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 18 -->
 
 Encadré n°3 - Les six étapes de la détermination à la liquidation de l’impôt :
 
@@ -362,7 +346,6 @@ Plusieurs mécanismes, détaillés ci-après, viennent modifier l’application 
 Le barème des prélèvements sociaux comprend également une dimension progressive qui, quoique moins marquée qu’au sein du barème de l’IR, complète la progressivité d’ensemble de l’imposition des revenus. En pratique, cette progressivité repose d’une part sur l’existence de taux réduits de CSG pour certaines catégories de revenus. Ainsi, pour un montant de revenu fiscal de référence n’excédant pas un plafond donné, les allocations chômage bénéficient d’un taux compris entre 3,8% et 6,2% et les indemnités de maladie, maternité ou accident du travail d’un taux de 6,2%, alors que les revenus d’activité et les revenus du capital sont assujettis au taux de 9,2%. En outre, les pensions de retraite et d’invalidité bénéficient d’un taux compris entre 3,8% et 8,3%. La progressivité des prélèvements sociaux s’appuie d’autre part sur l’existence d’exonérations de CSG, de CRDS et de contribution additionnelle de solidarité pour l’autonomie (Casa) pour certains contribuables dont le revenu fiscal de référence n’excède pas un plafond donné (11 614€ par part pour les retraités notamment).
 
 <!-- p. 20 -->
-<!-- entete-page: 19 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 Placé sous condition de revenu fiscal de référence, le bénéfice de ces taux réduits et exonérations complète la progressivité de l’imposition des revenus, dans le cadre spécifique des prélèvements sociaux.
 
@@ -385,7 +368,6 @@ Comme l’ont souligné les précédentes productions du CPO sur le sujet30, le 
 [^31]: 31 INSEE, Revenus pouvoir d’achat des ménages 2022 (Mars 2024)
 
 <!-- p. 21 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 20 -->
 
 Encadré n°5 : La notion de progressivité de l’imposition des revenus
 
@@ -412,7 +394,6 @@ L’analyse des taux moyens d’imposition exige au préalable de définir les m
 -D’autre part, au dénominateur, le revenu auquel est rapporté l’impôt acquitté est le « revenu déclaré ». Défini comme la somme de l’ensemble des revenus catégoriels (traitements et salaires y compris chômage et pré-retraite, pensions et rentes viagères, revenus fonciers,  revenus des indépendants, revenus des capitaux mobiliers et plus-values, y compris ceux soumis à un prélèvement forfaitaire) minorée de l’ensemble des déficits et moins-values, le revenu déclaré est un agrégat plus complet que le revenu fiscal de référence (RFR, article 1417 du CGI), qui correspond au revenu net imposable après réintégration de divers revenus exonérés d’impôt, des revenus soumis à un prélèvement forfaitaire (les revenus des capitaux mobiliers soumis au PFU par exemple), ainsi que de certains abattements (abattement de 40% sur les dividendes…) et charges (cotisations et primes d’épargne retraite) déductibles. En effet, le revenu fiscal de référence ne réintègre qu’une partie seulement des revenus exonérés d’imposition, et tient certains abattements pour acquis. En l’état, bien que celui-ci n’ait aucune valeur juridique en soi, le revenu déclaré apparaît comme un instrument plus opérant pour appréhender économiquement la capacité contributive réelle du ménage32, même si le RFR constitue le support de référence pour déterminer l’éligibilité à divers dispositifs fiscaux et sociaux. Un tel état de fait interroge d’ailleurs sur la définition du RFR. Enfin, il est essentiel de noter qu’un revenu donné ne représente pas la même capacité contributive pour un célibataire, un couple sans enfant ou un couple marié avec trois enfants. Il est donc nécessaire, lorsque l’on présente la distribution des revenus par décile, de pondérer différemment le revenu déclaré du foyer en fonction de sa composition familiale. Pour cela, nous nous appuyons sur les échelles d’équivalence internationales utilisées par l’INSEE, en divisant le revenu déclaré du foyer par le nombre d’unités de consommation (UC) du foyer. Ce nombre est fixé de la façon suivante :
 
 <!-- p. 22 -->
-<!-- entete-page: 21 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 -1 UC pour le premier adulte du ménage, - 0,5 UC supplémentaire pour chaque personne supplémentaire de 14 ans ou plus, - 0,3 UC supplémentaire pour chaque enfant de moins de 14 ans.
 
@@ -427,7 +408,6 @@ En complément, des statistiques descriptives peuvent être réalisées sur le f
 [^33]: 33 Le type de revenu (salaire, allocation chômage, pension de retraite, revenus du capital) est dit dominant lorsqu’il représente au moins le tiers de la somme des revenus catégoriels nets et qu’il est le plus élevé de tous les revenus catégoriels nets du foyer fiscal.
 
 <!-- p. 23 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 22 -->
 
 En complément de cette analyse fondée sur les taux moyens d’imposition, divers dispositifs de politique publique existants ou envisagés dans le cadre du présent rapport seront examinés du point de vue de leur incidence en termes de progressivité. Pour ce faire sont proposés divers indicateurs :
 
@@ -466,7 +446,6 @@ Quatre mesures fiscales types sont ensuite modélisées, afin d’appréhender l
 -Une mesure progressive dont l’indice de proportionnalité est croissant mais moins que celui de l’impôt lui-même (l’indice de proportionnalité de l’impôt correspondant par définition au taux moyen avant mesure) ;
 
 <!-- p. 24 -->
-<!-- entete-page: 23 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 -Une mesure progressive dont l’indice de proportionnalité est plus fortement croissant que celui de l’impôt avant mesure ;
 
@@ -510,7 +489,6 @@ La première mesure progressive, quant à elle, présente un indice de proportio
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 24 -->
 
 La seconde mesure progressive, enfin, présente un indice de proportionnalité plus croissant que l’impôt initial lui-même. Quel que soit le critère retenu pour appréhender la progressivité d’une mesure fiscale, celle-ci améliore sans ambiguïté la progressivité de l’imposition.
 
@@ -542,7 +520,6 @@ En premier lieu, il est nécessaire de s’interroger sur la permanence ou non d
 [^34]: 34 CPO (2015), précité
 
 <!-- p. 26 -->
-<!-- entete-page: 25 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 #### Déciles de revenu déclaré par unité de consommation en 2023
 
@@ -597,7 +574,6 @@ Source: Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vie
 -La méthode non pondérée, d’une part, consiste à calculer le taux moyen d’imposition du dixième comme la moyenne des taux moyens d’imposition de l’ensemble des foyers qui le composent ; - La méthode pondérée, d’autre part, consiste à calculer le taux moyen d’imposition du décile comme le ratio entre d’un côté la somme des montants d’impôt après réductions d’impôt (RI) de tous les foyers du dixième, et d’un autre côté la somme des revenus déclarés par UC de tous les foyers du dixième (le qualificatif de pondérée pour cette méthode provient du fait que ce calcul revient à pondérer les taux d’imposition des ménages du dixième par leurs revenus respectifs). En l’espèce, la méthode non pondérée apparaît plus appropriée pour rendre compte du taux d’imposition moyen de la population globale du dixième, étant donné que la méthode pondérée donne par définition plus d’importance au taux moyen d’imposition de la partie haute du dixième, qui présente des niveaux de revenu plus élevés. Par la suite, seules seront donc présentées les statistiques découlant de la méthode non pondérée.
 
 <!-- p. 27 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 26 -->
 
 #### Taux moyen d’imposition par dixième de revenu déclaré par UC sur l’ensemble IR+PS
 
@@ -634,7 +610,6 @@ Comme en 2015, on observe une croissance du taux moyen d’imposition tout au lo
 Comme mentionné précédemment, l’exigence de progressivité peut être appréciée à composition familiale donnée. Par conséquent, il est utile de raffiner l’analyse des taux moyens d’imposition par foyer fiscal en se limitant aux foyers fiscaux présentant une même composition. Ainsi, les graphiques 4 à 7 ci-dessous illustrent le fait que le constat de la progressivité d’ensemble du barème de l’IR est robuste quelle que soit la composition familiale du foyer fiscal observé.
 
 <!-- p. 28 -->
-<!-- entete-page: 27 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 #### Taux moyen d’imposition par dixième de revenu déclaré par UC, pour les célibataires sans enfant
 
@@ -693,7 +668,6 @@ Source: Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vie
 Source: Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vieilli avec les revenus de 2023 Note de lecture : le taux moyen d’imposition à l’ensemble d’IR+PS des 10% de célibataires avec enfant avec les revenus déclarés par UC les plus élevés est de 20%.
 
 <!-- p. 29 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 28 -->
 
 #### Taux moyen d’imposition par dixième de revenu déclaré par UC, pour les couples sans enfant
 
@@ -760,7 +734,6 @@ Source: Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vie
 La progressivité d’ensemble de l’imposition des revenus est établie à ce stade, mais il est utile de la décomposer selon le rôle des différents impôts intégrés.
 
 <!-- p. 30 -->
-<!-- entete-page: 29 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 En 2015, le rapport du CPO avait mis en avant le rôle déterminant de l’IR, notamment eu égard à la faible progressivité de la CSG. Ainsi, le graphique 1 supra met en évidence le fait que la courbe des taux moyens d’imposition à l’IR par décile présentait en 2013 un profil très similaire à celle de l’IR-CSG, tandis que la courbe décrivant la progressivité de la CSG était très peu pentue, étant seulement légèrement croissante sur les premiers déciles. Le même rapport du CPO indiquait que le poids dans la CSG des contribuables du dernier décile est limité à 34%, contre 70% pour l’IR. Sur la base de données plus récentes, le constat formulé par le précédent rapport du CPO semble inchangé. Comme le souligne le graphique n°8, la progressivité de l’imposition des revenus repose essentiellement sur l’impôt sur le revenu.
 
@@ -789,7 +762,6 @@ En outre, l’IR se caractérise par une forte concentration sur les dixièmes s
 [^35]: 35 Précité.
 
 <!-- p. 31 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 30 -->
 
 <!-- tableau id=p031-t107 pages=31 -->
 - **Titre** : Tableau n° 2 : Part de l’impôt sur le revenu avant CI, par dixième de revenu déclaré par UC
@@ -828,7 +800,6 @@ Par comparaison, du fait de la progressivité de l’imposition, la distribution
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 31 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 A titre complémentaire, il est possible de mesurer la part dans l’IR du dernier millième et du dernier dix-millième, à l’aide cette fois-ci des données exhaustives du fichier POTE pour l’année 2021 (cf. Tableau 4).
 
@@ -863,7 +834,6 @@ Tout d’abord, comme l’ont rappelé la Cour des comptes (2013)36 et le CPO (2
 [^37]: 37 Précité.
 
 <!-- p. 33 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 32 -->
 
 Ainsi, comme évoqué plus tôt, pour un montant de revenu fiscal de référence n’excédant pas un plafond donné, les allocations chômage bénéficient d’un taux compris entre 3,8% et 6,2% et les indemnités de maladie, maternité ou accident du travail d’un taux de 6,2%, au contraire des revenus d’activité et du capital qui sont assujettis au taux de 9,2%. En outre, les pensions de retraite et d’invalidité bénéficient d’un taux compris entre 3,8% et 8,3%. Le barème complet des taux de CSG sur les revenus de remplacement est décrit dans le tableau 5 ci-dessous :
 
@@ -892,7 +862,6 @@ D’une part, l’existence de taux réduits de CSG sur les revenus de remplacem
 [^38]: 38 L’estimation du nombre de bénéficiaires est également réalisée à l’aide du modèle de micro-simulation de la DG Trésor, appliqué à l’échantillon FELIN 2019 vieilli avec les revenus de 2023.
 
 <!-- p. 34 -->
-<!-- entete-page: 33 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 <!-- tableau id=p034-t108 pages=34 -->
 - **Titre** : Tableau n° 6 : Gain fiscal induit par l’écart entre le niveau des taux réduits de CSG sur les revenus du chômage (à 0% et 3,8%) et le niveau du taux plein (à 6,2%)
@@ -937,7 +906,6 @@ D’une part, l’existence de taux réduits de CSG sur les revenus de remplacem
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 34 -->
 
 <!-- tableau id=p035-t210 pages=35 -->
 - **Titre** : Tableau n° 8 : Gain fiscal induit par le niveau du taux normal de CSG sur les revenus du chômage (à 6,2% contre 9,2% pour la CSG activité)
@@ -963,7 +931,6 @@ D’une part, l’existence de taux réduits de CSG sur les revenus de remplacem
 [^39]: 39 L’estimation du nombre de bénéficiaires est également réalisée à l’aide du modèle de micro-simulation de la DG Trésor, appliqué à l’échantillon FELIN 2019 vieilli avec les revenus de 2023.
 
 <!-- p. 36 -->
-<!-- entete-page: 35 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 <!-- tableau id=p036-t107 pages=36 -->
 - **Titre** : Tableau n° 9 : Gain fiscal induit par le niveau du taux normal de CSG sur les revenus de retraite (à 8,3% contre 9,2% pour la CSG activité)
@@ -987,7 +954,6 @@ D’une part, l’existence de taux réduits de CSG sur les revenus de remplacem
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 36 -->
 
 Ce constat conduit à s’interroger sur la pertinence de ce dispositif. Alors que l’édition 2019 de l’enquête sur les revenus fiscaux et sociaux (ERFS)40 établit qu’« avec 2 132 euros mensuels, contre 2 099 euros mensuels pour les actifs, les retraités ont un niveau de vie 1,5 % plus élevé que celui de l’ensemble de la population en 2019. », les pensions de retraite bénéficient d’un régime de CSG spécifique, dont l’incidence en termes de progressivité est ambivalente. Si le rôle des taux réduits en termes de progressivité apparaît marginal, ces derniers ont a minima pour caractéristique de bénéficier en priorité à des foyers fiscaux à faible revenu, et donc d’améliorer la progressivité des prélèvements sociaux. A l’inverse, le niveau moins élevé du taux normal bénéficie d’abord à des foyers fiscaux situés dans la partie haute de la distribution des revenus. Même du strict point de vue de la progressivité des prélèvements sociaux, ce dispositif ne semble pas justifié, a fortiori compte tenu des perspectives de vieillissement de la population. Ainsi, selon l’Insee, en 2040, on compterait 51 personnes de 65 ans ou plus pour 100 personnes de 20 à 64 ans, contre 37 en 202141. Toutes choses égales par ailleurs, un alignement du taux normal de CSG retraite sur le niveau de la CSG activité rapporterait environ 1,3 Md€ en tenant compte de l’effet retour négatif de la hausse de CSG sur les recettes d’IR (du fait de la déductibilité partielle de la CSG), d’où il résulterait un renforcement de la progressivité de l’imposition des revenus.
 
@@ -1006,7 +972,6 @@ La littérature économique fait apparaître une tendance généralisée en Euro
 [^43]: 43 EU Tax Observatory, New Forms of Tax Competition in the European Union: an Empirical Investigation, Nov. 2021
 
 <!-- p. 38 -->
-<!-- entete-page: 37 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 #### Évolution des taux marginaux supérieurs de taxation des revenus moyen et médian dans l’UE à 15 États (1995-2021)
 
@@ -1023,7 +988,6 @@ En se basant sur les données disponibles issues du rapport de l’OCDE « Taxin
 [^45]: 45 Voir graphique 10 « Comparaison des coefficients de Gini avant et après impôts et transferts »
 
 <!-- p. 39 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 38 -->
 
 #### Évolution des taux marginaux supérieurs de taxation des revenus moyen et médian dans l’UE à 15 États (1995-2021)
 
@@ -1032,7 +996,6 @@ Source : CPO – Rapport particulier n°3, d’après des données OCDE.
 [^46]: 46 Graphique 11 « Évolution du taux moyen d’imposition sur les revenus du travail selon les niveaux de revenu pour les pays focus (2022) » du rapport particulier n’3
 
 <!-- p. 40 -->
-<!-- entete-page: 39 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 # 2. La progressivité d’ensemble de l’imposition des revenus se trouve affectée par des dispositifs de politique publique adossés à l’IR
 
@@ -1059,7 +1022,6 @@ La conjugalisation de l’imposition permet de tenir compte de la structure d’
 [^48]: 48 Article 6 du CGI
 
 <!-- p. 41 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 40 -->
 
 Hormis ces exceptions, les couples mariés ou pacsés doivent déclarer conjointement leurs ressources et se voient attribuer deux parts fiscales. D’après le relevé d’observations définitives de la Cour des comptes (2023), ce dispositif représenterait un moindre impôt d’environ 11 milliards d’euros par rapport à une situation d’individualisation49. Plusieurs critiques sont faites au quotient conjugal50, lequel serait :
 
@@ -1094,7 +1056,6 @@ Si la progressivité de l’imposition au sens de l’article 13 de la DDHC s’
 [^52]: 52 Conseil Constitutionnel, Décision n° 2000-437 DC du 19 décembre 2000
 
 <!-- p. 42 -->
-<!-- entete-page: 41 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 #### 2.1.2.1. La conjugalisation de l’impôt sur le revenu confère aux couples aux revenus hétérogènes un gain fiscal dont le montant croît avec le niveau de revenu déclaré
 
@@ -1181,7 +1142,6 @@ Marié Célibataire Divorcé Veuf Pacsé
 Source : Modèle de microsimulation de la DG Trésor, Echantillon FELIN 2019 vieilli avec les revenus de 2023 Note de lecture : Parmi les 4 M de foyers du premier dixième de revenu par UC, 71 % sont composés de personnes célibataires, 15 % de personnes divorcées, 5 % de veufs, 9 % de couples mariés, 0 % de couples pacsés.
 
 <!-- p. 43 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 42 -->
 
 La portée d’un tel constat doit cependant être précisée, étant donné que le fait de diviser le montant du revenu déclaré par le nombre d’unités de consommation (1,5 pour un couple marié ou pacsé) et non par le nombre de parts fiscales (2 pour un couple marié ou pacsé) tend par construction à déplacer les couples vers le haut de la distribution. Le graphique 11 reflète ainsi pour une large part l’accroissement de la capacité contributive (mesurée par le revenu déclaré par UC) qui résulte des économies d’échelle induites par la vie en couple, et non pas uniquement la plus forte propension au mariage ou au Pacs des contribuables des dixièmes supérieurs de la distribution53.
 
@@ -1200,7 +1160,6 @@ D’autres avantages fiscaux font également l’objet d’une conjugalisation, 
 [^53]: 53 Ce constat relatif aux économies d’échelle constitue le fondement des échelles d’équivalence internationales utilisées par l’INSEE, qui repose sur un barème d’attribution des unités de consommation moins favorable que les parts fiscales.
 
 <!-- p. 44 -->
-<!-- entete-page: 43 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 Pour modéliser le gain fiscal associé à l’imposition commune, c’est-à-dire au quotient conjugal, nous nous appuyons sur le modèle de micro-simulation de l’IR et des prélèvements sociaux de la DG Trésor. Le gain est estimé pour chaque couple, en mesurant la différence entre l’impôt payé dans la situation actuelle, et l’impôt qui serait payé en neutralisant les effets du quotient conjugal (i.e. en supposant une quasi-individualisation de l’imposition54). La méthode de simulation de cet impôt sans quotient conjugal est précisée dans l’encadré 8.
 
@@ -1233,7 +1192,6 @@ Pour modéliser l’impôt qui serait payé par un couple en cas d’imposition 
 [^54]: 54 Les avantages associés aux imputations de déficits, moins-values et réductions d’impôts sont en effet maintenus.
 
 <!-- p. 45 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 44 -->
 
 La diversité des paramètres d’estimation des effets du quotient conjugal permet d’obtenir huit combinaisons d’hypothèses, en mixant les méthodes de répartition des revenus non individualisables d’une part, et les méthodes de neutralisation des effets de la déclaration commune d’autre part. Par souci de simplicité, ces combinaisons d’hypothèses sont par la suite notées A1, A2, A3, A4, B1, B2, B3 et B455.
 
@@ -1281,7 +1239,6 @@ Un tel ordre de grandeur est cohérent avec les résultats des principaux travau
 [^57]: 57 Allègre, G., Périvier, H. & Pucci, M. (2021). « Taxation of Couples and Marital Status – Simulation of Three Reforms of the Marital Quotient in France », Economie et Statistique Economics and Statistics, 526-527
 
 <!-- p. 46 -->
-<!-- entete-page: 45 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 Pour appréhender l’incidence de ce dispositif en termes de progressivité de l’imposition des revenus, il est nécessaire de ventiler le gain associé au quotient conjugal par décile de revenu déclaré sur la population des couples. Le graphique 14 propose ainsi une ventilation du gain total associé au quotient conjugal, par dixième de revenu déclaré par unité de consommation (sur la seule population des couples). Etant donné que huit combinaisons de paramètres ont été employées pour produire ces estimations, seules l’estimation maximale et l’estimation minimale pour chaque dixième sont ici présentées. Cela permet de matérialiser un intervalle qui contient le « véritable » gain total par dixième.
 
@@ -1322,7 +1279,6 @@ Après avoir analysé la répartition des effets du quotient conjugal entre les 
 Le tableau 10 détaille l’effet du quotient conjugal sur l’ensemble des foyers fiscaux, estimé à partir de la méthode A4 (qui repose sur une répartition des revenus non individualisables au prorata des revenu individualisables, ainsi qu’une neutralisation des effets de l’imposition commune par l’annulation de tous les déficits, moins-values et réductions d’impôt dans la déclaration commune comme dans la déclaration individualisée). En effet, le choix d’une méthode en particulier apparaît nécessaire avant d’aller plus loin dans l’analyse. Or, cette combinaison de paramètres semble être la plus pertinente, et ce à plusieurs égards :
 
 <!-- p. 47 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 46 -->
 
 -S’agissant de la répartition des revenus non individualisables :
 
@@ -1349,7 +1305,6 @@ o D’autre part, en retenant l’hypothèse de répartition des revenus communs
 prorata des revenus individualisables, il apparaît que le choix du traitement des déficits, moins-values et réductions d’impôt est sans incidence significative sur l’estimation. La méthode la plus simple à utiliser semble donc d’autant plus pertinente.
 
 <!-- p. 48 -->
-<!-- entete-page: 47 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 <!-- tableau id=p048-t095 pages=48 -->
 - **Titre** : Tableau n° 10 : Gain fiscal associé à l’application du quotient conjugal
@@ -1380,7 +1335,6 @@ prorata des revenus individualisables, il apparaît que le choix du traitement d
 Pour limiter cette incidence, il est intéressant de s’interroger sur la pertinence d’un plafonnement du bénéfice du quotient conjugal. Les tableaux 11 à 13 détaillent ainsi la répartition du supplément d’impôt qui résulterait d’un plafonnement du quotient conjugal, à partir de la méthode A4 (qui repose sur une répartition des revenus non individualisables au prorata des revenu individualisables, ainsi qu’une neutralisation des effets de l’imposition commune par l’annulation de tous les déficits, moins-values et réductions d’impôt dans la déclaration commune comme dans la déclaration individualisée).
 
 <!-- p. 49 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 48 -->
 
 <!-- tableau id=p049-t108 pages=49 -->
 - **Titre** : Tableau n° 11 : Perte fiscale associée à l’application d’un plafonnement annuel des effets du quotient conjugal à 15 000 euros
@@ -1428,7 +1382,6 @@ Pour limiter cette incidence, il est intéressant de s’interroger sur la perti
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 49 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 <!-- tableau id=p050-t108 pages=50 -->
 - **Titre** : Tableau n° 13 : Perte fiscale associée à l’application d’un plafonnement annuel des effets du quotient conjugal à 7 000 euros
@@ -1459,7 +1412,6 @@ Ainsi, le plafonnement du quotient conjugal permettrait de générer 0,5 Md€ d
 [^58]: 58 La très faible part de couples impactés dans les dixièmes précédents (8e et 9e) est imputable à des situations combinant un couple mono-actif, avec un niveau élevé de revenu pour l’apporteur principal de revenu, et un nombre élevé d’enfants, ce qui implique que le niveau de revenu déclaré par UC est limité par un nombre important d’unités de consommation.
 
 <!-- p. 51 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 50 -->
 
 <!-- tableau id=p051-t272 pages=51 -->
 - **Titre** : Tableau n° 14 :  Comparaison de l’imposition d’un couple sans enfants à une situation contrefactuelle avec imposition individualisée des couples
@@ -1487,7 +1439,6 @@ En 2019, sur les 40 millions de foyers fiscaux, environ 10,8 millions déclarent
 [^59]: 59 Felix J. Bierbrauer, Pierre C. Boyer, Andreas Peichl, Daniel Weishaar (2023), «The taxation of couples », CESifo Working Paper No. 10414 ;
 
 <!-- p. 52 -->
-<!-- entete-page: 51 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 #### Composition familiale par dixième de revenu déclaré par UC
 
@@ -1556,7 +1507,6 @@ Comme le montre le tableau 16, l’application du quotient familial se traduit p
 [^60]: 60 André, M, Sireyjol, A. (2019), « Imposition des couples et des familles : effets budgétaires et redistributifs de l’impôt sur le revenu », Document de travail INSEE
 
 <!-- p. 53 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 52 -->
 
 <!-- tableau id=p053-t108 pages=53 -->
 - **Titre** : Tableau n° 16 : Gain fiscal associé à l’application du quotient familial, par dixième de revenu déclaré par UC
@@ -1592,7 +1542,6 @@ Par conséquent, il semblerait que le dispositif du quotient familial ait une in
 Toutefois, une spécificité de ce mécanisme mérite d’être analysée. En effet, depuis 1980, le droit fiscal prévoit qu’une part entière de quotient familial est attribuée pour chaque enfant à partir du 3e, au contraire des deux premiers enfants, pour chacun desquels une simple demi-part est attribuée.
 
 <!-- p. 54 -->
-<!-- entete-page: 53 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 Comme le rappelle le relevé d’observations définitives de la Cour des Comptes (2023)61,  cette disposition inspirée à l’origine par des considérations natalistes n’est pas en cohérence avec les échelles d’équivalence internationales utilisées par l’OCDE et l’INSEE. En effet, ces échelles d’équivalence reposent sur une hypothèse de continuité des économies d’échelle sans incidence du nombre d’enfants. Une telle méthode d’attribution des unités de consommation est justifiée par une littérature abondante62, qui va même parfois jusqu’à suggérer l’existence d’économies d’échelle plus fortes à partir du troisième enfant.
 
@@ -1607,7 +1556,6 @@ Par conséquent, il y a lieu de s’interroger, en lien avec le rapport particul
 [^62]: 62 Par exemple : Citro et Michael (1995) Measuring Poverty: A New Approach. Panel on Poverty and Family Assistance, Committee on National Statistics, National Research Council, National Academy Press, Washington, D.C. ; De Vos et Zaidi (1998) Poverty Measurement in the European Union: Country-Specific or Unionwide Poverty Lines? Journal of Income Distribution, vol. 8, pp. 77-92 ; Bichop, Grodner, Liu et Ahamdanech-Zarco (2014) Subjective Poverty Equivalence Scales for Euro Zone Countries, Journal of Economic Inequality, vol. 12, n°2, pp. 265-278.
 
 <!-- p. 55 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 54 -->
 
 <!-- tableau id=p055-t107 pages=55 -->
 - **Titre** : Tableau n° 17 : Perte fiscale associée à l’attribution d’une simple demi-part de quotient pour le 3e enfant et les suivants, par dixième de revenu déclaré par UC
@@ -1643,7 +1591,6 @@ Celle-ci permettrait de dégager 0,7 Md€ de recettes supplémentaires, dont la
 La pertinence d’une telle mesure, envisagée sous l’angle de l’efficacité économique des règles d’attribution des parts fiscales, sera plus amplement développée dans le cadre du rapport particulier n°5.
 
 <!-- p. 56 -->
-<!-- entete-page: 55 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 ### 2.1.3. Les dispositifs de majoration du quotient sont parfois éloignés de l’objectif d’appréhension des facultés contributives effectives
 
@@ -1674,7 +1621,6 @@ D’un côté, les dispositifs relevant de la première catégorie mentionnée c
 [^64]: 64 L’ensemble des chiffrages mentionnés dans cette sous-partie peut être retrouvé dans le Tome 2 du rapport « Voies et moyens » annexé au projet de loi de finances 2024.
 
 <!-- p. 57 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 56 -->
 
 Ainsi, les demi-part additionnelles « invalidité » et « parent isolé » bénéficient très majoritairement à des foyers fiscaux issus des déciles 1 à 6, comme le montrent les graphiques 16 à 18 ci-dessous. C’est également le cas pour la part supplémentaire accordée au profit des veufs et veuves ayant une ou plusieurs personnes à charge, ce qui n’est surprenant puisque celle-ci constitue une simple extension de la demi-part « parent isolé ».
 
@@ -1721,7 +1667,6 @@ Source: Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vie
 [^50]: 50 0 000
 
 <!-- p. 58 -->
-<!-- entete-page: 57 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 #### Nombre de foyers fiscaux bénéficiant de la part additionnelle “veuf ou veuve avec personne à charge”, par dixième de revenu déclaré par UC
 
@@ -1778,7 +1723,6 @@ Source: Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vie
 [^20]: 20 0 000
 
 <!-- p. 59 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 58 -->
 
 #### Nombre de foyers fiscaux bénéficiant de la demi-part additionnelle “personnes vivant seules et ayant élevé seules pendant au moins 5 ans des enfants qui ne sont plus à leur charge ”, par dixième de revenu déclaré par UC
 
@@ -1819,7 +1763,6 @@ Par construction, le gain fiscal résultant d’une majoration du quotient famil
 Néanmoins, pour limiter l’ampleur et l’incidence de ces mécanismes sur la progressivité de l’IR, le législateur a mis en place un système de plafonnement de la réduction d’impôt résultant des demi-parts additionnelles. Comme indiqué dans le tableau 18, le niveau du plafonnement varie d’un dispositif à l’autre.
 
 <!-- p. 60 -->
-<!-- entete-page: 59 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 <!-- tableau id=p060-t094 pages=60 -->
 - **Titre** : Tableau n° 18 : Niveaux de plafonnements des parts de quotient familial
@@ -1862,7 +1805,6 @@ Du fait de ces mécanismes de plafonnement et malgré des gains moyens par bén�
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 60 -->
 
 <!-- tableau id=p061-t108 pages=61 -->
 - **Titre** : Tableau n° 20 : Effet en impôt de la demi-part « parent isolé », par dixième de revenu déclaré par UC
@@ -1909,7 +1851,6 @@ Du fait de ces mécanismes de plafonnement et malgré des gains moyens par bén�
 .
 
 <!-- p. 62 -->
-<!-- entete-page: 61 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 <!-- tableau id=p062-t108 pages=62 -->
 - **Titre** : Tableau n° 22 : Effet en impôt de la demi-part « ancien combattant », par dixième de revenu déclaré par UC
@@ -1955,7 +1896,6 @@ Du fait de ces mécanismes de plafonnement et malgré des gains moyens par bén�
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 62 -->
 
 En raison des mécanismes de plafonnement, l’incidence de ces dispositifs en termes de progressivité de l’imposition des revenus semble limitée. Néanmoins, compte tenu de la diversité des mécanismes de majoration du quotient et de la pluralité de leurs objectifs, il y a lieu de s’interroger sur leur pertinence.
 
@@ -1976,7 +1916,6 @@ Dans une perspective de rationalisation visant à aligner les plafonds applicabl
 [^65]: 65 Cour des Comptes – « La composante familiale de la fiscalité », Relevé d’observations définitives (2023)
 
 <!-- p. 64 -->
-<!-- entete-page: 63 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 ## 2.2. En outre, de nombreux dispositifs complémentaires de politique publique tendent à atténuer la progressivité du barème de l’imposition des revenus
 
@@ -1993,7 +1932,6 @@ Le caractère forfaitaire de cette charge déductible correspond à une mesure d
 La répartition de l’effet en impôt résultant de l’abattement forfaitaire de 10% uniquement, et du gain fiscal résultant de la totalité de l’abattement pour frais professionnels (déduction forfaitaire de 10% ou déduction des frais réels) est détaillée dans les tableaux 24 et 25 ci-dessous :
 
 <!-- p. 65 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 64 -->
 
 <!-- tableau id=p065-t120 pages=65 -->
 - **Titre** : Tableau n° 24 :  Effet en impôt résultant de l’abattement pour frais professionnels de 10% sur les traitements et salaires, par dixième de revenu déclaré par UC (exclut donc les ménages choisissant de déduire les frais professionnels réels)
@@ -2039,7 +1977,6 @@ La répartition de l’effet en impôt résultant de l’abattement forfaitaire 
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 65 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 Bien que plafonné, l’effet en impôt lié à l’abattement de 10% pour frais professionnels s’élève au total à environ 14,1 Md€, dont la moitié est concentrée dans le dernier dixième de la distribution (Tableau 24). Parmi les foyers qui bénéficient de l’abattement de 10%, l’effet moyen est de 1000 €, mais celui-ci croît de manière très marquée avec le revenu déclaré par UC. Lorsque l’on tient compte de la déduction des frais réels, le gain fiscal total lié à la déduction des frais professionnels s’élève à 19,8 Md€ (Tableau 25). Ce gain fiscal est également concentré dans le haut de la distribution, et confère un gain moyen par bénéficiaire plus élevé, de 1200€ sur l’ensemble de la distribution, étant entendu que seules les personnes y ayant intérêt optent pour l’abattement sur les frais réels. Malgré cette concentration, l’abattement pour frais professionnels permet d’appréhender de manière plus fine les capacités contributives réelles du foyer fiscal, en assurant la prise en compte de certaines charges incompressibles (à l’instar des charges familiales pour les mécanismes de quotient). Ce faisant, un tel mécanisme a pour effet de favoriser l’offre de travail en limitant le taux moyen d’imposition sur les traitements et salaires. Par ailleurs, les pensions de retraite bénéficient également d’un abattement de 10% qui s’applique à l’ensemble des pensions de retraite (régimes de base et complémentaires, pensions de retraite versées sous forme de capital). Pour les revenus 2023, le minimum de déduction s’élève à 422€ par membre du foyer titulaire d’une pension. Le gain fiscal est par ailleurs plafonné à 4 123€ pour l’ensemble des membres du foyer. Ce gain est réparti de la façon suivante (cf. Tableau 26) :
 
@@ -2066,7 +2003,6 @@ Bien que plafonné, l’effet en impôt lié à l’abattement de 10% pour frais
 Le bénéfice total de ce dispositif s’élève à environ 4,6Md€, concentrés en quasi-totalité sur la moitié supérieure de la distribution des revenus. Parmi les foyers qui bénéficient de l’abattement de 10%, le gain moyen est de 500 €, mais celui-ci croît également avec le revenu déclaré par UC.
 
 <!-- p. 67 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 66 -->
 
 L’indice de proportionnalité fait apparaître une concentration du gain fiscal sur les derniers dixièmes, moins importante que pour l’abattement pour frais professionnels. Un tel état de fait résulte essentiellement du niveau du plafonnement de l’abattement « retraites », significativement moins élevé que celui de l’abattement « frais professionnels ». Dans une moindre mesure, il est également lié à une moindre concentration des revenus de retraite dans le dernier dixième de la distribution, comparativement aux traitements et salaires.
 
@@ -2087,7 +2023,6 @@ Tout d’abord, il est notable que si certains de ces revenus exonérés sont r�
 [^66]: 66 Articles 81 à 81 quater du CGI
 
 <!-- p. 68 -->
-<!-- entete-page: 67 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 Encadré n°9 – Le revenu fiscal de référence
 
@@ -2100,7 +2035,6 @@ Défini à l’article 1417 du Code général des impôts (CGI) qui en précise 
 PROPOSITION N°5 : Mettre en œuvre une réintégration systématique de l’intégralité des revenus exonérés et des abattements au revenu fiscal de référence, tout en ajustant le cas échéant les seuils d'éligibilité aux prestations conditionnées au RFR, à coût neutre pour les finances publiques.
 
 <!-- p. 69 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 68 -->
 
 En fonction de leur répartition dans la distribution des revenus et du niveau de leur plafonnement, les différents régimes d’exonération peuvent ou non avoir une incidence sur la progressivité de l’imposition des revenus. Deux dispositifs d’ampleur significative seront analysés : les heures supplémentaires et complémentaires d’une part, et les primes « partage de la valeur » (PPV) d’autre part.
 
@@ -2111,7 +2045,6 @@ Les heures supplémentaires sont les heures de travail effectuées au-delà de l
 [^67]: 67 « Les heures supplémentaires » (2024), Données trimestrielles et annuelles 2023, DARES
 
 <!-- p. 70 -->
-<!-- entete-page: 69 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 #### Nombre médian d’heures supplémentaires par salarié et par an
 
@@ -2156,7 +2089,6 @@ En outre, les salariés situés dans la moitié supérieure de la distribution t
 Ainsi, le montant moyen de rémunération exonérée déclaré par les salariés du dernier quartile avoisine le double de celui déclaré par les salariés du premier quartile. L’incidence en termes de progressivité de l’imposition de ce régime ne peut toutefois pas être mesurée sur la seule base des données fiscales, puisque s’agissant d’un revenu exonéré, les déclarations fiscales sont souvent incomplètes. En revanche, il est possible de compléter l’analyse menée jusque-là, en simulant l’effet en impôt associé à la défiscalisation des heures supplémentaires à l’aide des données de l’enquête sur les revenus fiscaux et sociaux (ERFS)
 
 <!-- p. 71 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 70 -->
 
 \2019. Cette enquête détaille, pour une année donnée, les informations relatives à un échantillon d’environ 110 000 individus représentatifs des ménages résidant en logement ordinaire de France métropolitaine. Ces informations portent sur la configuration familiale, le statut d’activité sur l’année et les différentes sources de revenus. Pour pallier l’incomplétude des déclarations fiscales, des imputations statistiques portant sur les heures supplémentaires exonérées ont été introduites dans l’ERFS 2019. Dans les deux cas, l’imputation a été réalisée à l’aide d’un tirage stratifié des éligibles, s’appuyant sur des données issues de sources externes (taux de perception et montant moyen perçu), et sous contrainte d’une cible totale. Le tableau 27 rend compte de la répartition de la rémunération des heures supplémentaires. Il est notable que ce type de rémunération concerne en volume une partie très importante de la distribution des revenus. Néanmoins, la répartition du gain fiscal résultant de cette exonération apparaît plus concentrée. Pour la modéliser, il est nécessaire d’estimer le taux marginal moyen d’imposition des traitements et salaires (c’est-à-dire le taux d’imposition d’un supplément de salaire) par dixième de revenu déclaré par UC, à l’aide des données fiscales de la même année. En multipliant, pour chaque dixième de revenu déclaré par UC, le montant des heures supplémentaires exonérées déclarées par le taux marginal moyen d’imposition des salaires, on obtient le gain fiscal total du dixième. A cet égard, il apparaît que le gain est fortement croissant, et concentré sur la seconde moitié de la distribution des revenus (les trois derniers dixièmes en particulier).
 
@@ -2180,7 +2112,6 @@ Ainsi, le montant moyen de rémunération exonérée déclaré par les salariés
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 71 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 De ce fait, les gains de pouvoir d’achat résultant d’un allègement des prélèvements obligatoires sur les heures supplémentaires ont un caractère en partie régressif. Ce régime d’exonération des heures supplémentaires et complémentaires a donc une incidence sur la progressivité de l’imposition des revenus puisqu’il profite davantage aux salariés situés dans la partie haute de la distribution. En outre, l’exonération des heures supplémentaires de l’assiette de l’impôt sur le revenu et des cotisations sociales n’apparaît pas non plus justifiée dans la littérature économique. Ainsi, Cahuc et Carcillo68 ont montré qu’on aurait assisté à une hausse du nombre d’heures déclarées sans impact significatif sur la durée du travail réellement travaillée, et donc à un pur effet d’aubaine fiscal, suite à la loi TEPA de 2007 qui prévoyait la défiscalisation des heures supplémentaires à l’impôt sur le revenu, leur non-assujettissement aux cotisations sociales et salariales et leur neutralisation dans le calcul des allègements généraux de cotisations sociales. Plusieurs travaux mettent également en évidence un effet plutôt négatif de la loi TEPA sur l’emploi. Le rapport de l’IGF (2011)69 sur les niches fiscales (qui avait attribué la note de 1 sur 3 à cette niche, c’est-à-dire efficace mais très peu efficiente) estimait que cette mesure avait un impact positif sur l’activité mais ambigu sur l’emploi lorsqu’elle n’était pas financée. En revanche, en prenant en compte le financement, l’évaluation de la mesure prédisait un impact négatif sur l’emploi et ambigu au mieux sur l’activité. De même, les travaux de Cochard et al. (2011)70 ou Heyer (2011)71 estiment un impact significatif et négatif de la loi TEPA sur l’emploi. Pour toutes ces raisons, il semble souhaitable de remettre en cause cette exonération, peu efficace sur le plan économique et préjudiciable pour les finances publiques ainsi que pour la progressivité de l’imposition des revenus.
 
@@ -2201,7 +2132,6 @@ La loi n° 2018-1213 du 24 décembre 2018 a introduit la prime exceptionnelle de
 [^71]: 71 Heyer E. (2011), « Faut-il revenir sur la défiscalisation des heures supplémentaires ? Simulation et première évaluation de ce dispositif »
 
 <!-- p. 73 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 72 -->
 
 -La prime est versée à un travailleur de la « deuxième ligne »72 (conducteur de véhicule, agent d’entretien, caissier, employé de libre-service...) si des mesures de revalorisation sont engagées ; - La prime est versée par un organisme d’intérêt général ; - La prime est versée à un travailleur handicapé d’un établissement ou service d’« aide par le travail ».
 
@@ -2210,7 +2140,6 @@ Depuis le 1er juillet 2022, ce dispositif a été remplacé par la prime « part
 [^72]: 72 Lancé fin 2020 par le ministère du Travail, un travail d’identification a permis de déterminer 17 professions dites de « deuxième ligne », qui ne peuvent être exercées à distance en période de confinement. Les plus nombreux sont les conducteurs de véhicules, les agents d’entretien, les caissiers et employés de libre-service. Viennent ensuite les ouvriers du bâtiment, les aides à domicile et aides ménagères, les métiers du commerce alimentaire (bouchers, boulangers...) ainsi que les agriculteurs.
 
 <!-- p. 74 -->
-<!-- entete-page: 73 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 Néanmoins, il apparaît que ce dispositif n’a pas fait l’objet d’une évaluation dans le cadre des débats budgétaires parlementaires au cours de sa période d’application. De la même manière, de nombreux dispositifs d’assiette (exonération des primes partage de la valeur, exonération des primes Covid, modifications apportées au barème kilométrique…) ne sont pas évalués de façon régulière, que ce soit du point de vue de leur coût, de leur efficience ou de la répartition de leurs bénéficiaires dans la distribution des revenus. Quant aux dispositifs considérés comme des dépenses fiscales, l’évaluation dont ils font l’objet est souvent circonscrite à la question du coût pour les finances publiques, sans considération pour des enjeux d’efficacité économique ou de progressivité de l’imposition. Or, en privant les décideurs d’un support en faveur du maintien ou de la suppression de ces dispositifs, l’absence d’évaluation régulière de nombreux mécanismes d’assiette (abattements, exonérations) fait peser un risque sur l’efficacité et la progressivité de l’imposition. Il semble donc opportun, pour l’ensemble de ces dispositifs, d’assurer une évaluation plus systématique de leur coût et de leur pertinence. Celle-ci pourrait par exemple prendre la forme d’une évaluation d’impact périodique, notamment pour les mécanismes les plus importants en coût budgétaire ou en nombre de bénéficiaires. Pour les dépenses fiscales, le cadre de cette évaluation périodique est précisé par l’article 7 de la loi du 18 décembre 2023 de programmation de finances publiques pour les années 2023 à 2027, qui prévoit que les dépenses fiscales ne peuvent être prorogées qu’ « à la condition d'avoir fait l'objet d'une évaluation, présentée par le Gouvernement au Parlement, des principales caractéristiques des bénéficiaires des mesures, qui précise l'efficacité et le coût de celles-ci ». Une telle évaluation est également nécessaire à la prorogation des dépenses sociales, ainsi que le précise l’article 21 de ce même texte. De telle dispositions gagneraient donc à être étendues à l’ensemble des mécanismes d’assiette.
 
@@ -2231,7 +2160,6 @@ Néanmoins, il apparaît que ce dispositif n’a pas fait l’objet d’une éva
 [^74]: 74 Ce dispositif permettait d’obtenir une réduction d’impôt lors de l’achat d’un logement neuf destiné à la location meulée dans une résidence destinée à accueillir des personnes en situation de dépendance.
 
 <!-- p. 75 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 74 -->
 
 -De favoriser la préservation du patrimoine culturel, via le dispositif Malraux,75, ou la réduction d’impôt en cas de dons à des organisations culturelles ;
 
@@ -2270,7 +2198,6 @@ D’une part, du fait du caractère non restituable de ces dispositifs, la conce
 [^75]: 75 Ce dispositif permettait d’obtenir une réduction d’impôt lors de la rénovation ou du rachat avec rénovation d’un logement au sein d’un immeuble ancien ou situé dans un quartier historique.
 
 <!-- p. 76 -->
-<!-- entete-page: 75 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 Or, s’agissant de dispositifs conçus avant tout dans une optique de subvention, il n’y a pas lieu de différencier les incitations à adopter un comportement en fonction du niveau d’impôt payé, et donc de revenu. A titre d’exemple, il ne semble pas y avoir lieu de limiter aux seuls ménages imposables les incitations aux dons à des associations caritatives. Par conséquent, dans le cas de politiques publiques à visée incitative, le recours à des dispositifs ouvrant droit à restitution comme les crédits d’impôt devrait à l’avenir être privilégié.
 
@@ -2285,7 +2212,6 @@ Ainsi, les dons aux associations ou aux organismes, exclus du plafonnement globa
 -La plupart des dons à des organismes d’intérêt général (associations, établissements ou fondations reconnus d’utilité publique) ouvrent droit à une réduction d’impôt égale à 66% des versements dans la limite de 20% du revenu imposable du foyer fiscal, c’est-à-dire de l’ensemble des revenus catégoriels nets imposables au barème de l’IR diminué des déficits des années antérieures, de la CSG déductible et de toutes les charges. Les dons aux partis politiques ou à un candidat pour le financement de sa campagne électorale sont également soumis au même taux de réduction de 66%, mais la réduction d’impôt est plafonnée à 15 000€ par an et par foyer fiscal.
 
 <!-- p. 77 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 76 -->
 
 -Les dons aux organismes d’aide aux personnes en difficulté et aux associations cultuelles ouvrent droit à une réduction d’impôt égale à 75% des versements dans la limite de 1 000€ et 562€, respectivement. La fraction du don excédant ces plafonds ouvre droit à la réduction d’impôt de 66% dans les conditions de droit commun, autrement dit dans la limite de 20% du revenu imposable. L’éventuel excédent peut être reporté sur les cinq années suivantes et ouvre également droit à la réduction d’impôt.
 
@@ -2313,7 +2239,6 @@ La répartition du gain fiscal résultant de la réduction d’impôt pour dons 
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 77 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 <!-- tableau id=p078-t197 pages=78 -->
 - **Titre** : Tableau n° 30 :  Perte fiscale associée à un plafonnement de la réduction d’impôt pour dons à 10 000€, par dixième de revenu déclaré par UC
@@ -2337,7 +2262,6 @@ Un tel niveau de plafonnement aurait pour effet d’entraîner un supplément de
 PROPOSITION N°9 : Encadrer via un plafonnement plus contraignant la réduction d’impôt pour dons (par exemple via un plafonnement en niveau plutôt qu'en pourcentage du revenu), et étudier les conditions de faisabilité de sa transformation en crédit d'impôt.
 
 <!-- p. 79 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 78 -->
 
 #### 2.2.2.2. Du fait de leur caractère restituable, les crédits d’impôt n’ont au contraire pas de réelle incidence sur la progressivité de l’IR
 
@@ -2358,7 +2282,6 @@ Par conséquent, le gain fiscal résultant des crédits d’impôts semble répa
 [^76]: 76 A l’exception du crédit d’impôt égal au montant de l’impôt étranger et du crédit d’impôt sur valeurs étrangères.
 
 <!-- p. 80 -->
-<!-- entete-page: 79 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 <!-- tableau id=p080-t108 pages=80 -->
 - **Titre** : Tableau n° 31 : Gain fiscal résultant de l’ensemble des crédits d’impôt, par dixième de revenu déclaré par UC
@@ -2402,7 +2325,6 @@ Le plafond de 12 000€ est porté à 15 000€ (ou 18 000€ dans les mêmes co
 [^79]: 79 Article 199 sexdecies du CGI
 
 <!-- p. 81 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 80 -->
 
 Enfin, certaines dépenses afférentes aux petits travaux ouvrent droit au crédit d’impôt dans des limites spécifiques : 500€ par foyer fiscal pour « petit bricolage d’une durée maximale de deux heures », 3 000€ pour « assistance informatique et internet à domicile et 5 000€ pour « petits travaux de jardinage ». Les services éligibles sont énumérés à l’article D7231-1 du code du travail. Les dépenses engagées au titre des services à la personne ouvrent droit au crédit d’impôt sans égard pour la situation professionnelle de l’employeur ou de l’employé.
 
@@ -2435,7 +2357,6 @@ Le Tableau 32 montre que le dernier dixième de la distribution des revenus déc
 [^82]: 82 Conseil des Prélèvements Obligatoires – « L’égalité devant l’imposition des personnes physiques », Rapport particulier n°5 (2024)
 
 <!-- p. 82 -->
-<!-- entete-page: 81 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 #### 2.2.2.2.2. Le crédit d’impôt pour garde d’enfants hors du domicile
 
@@ -2470,7 +2391,6 @@ Du fait de sa répartition dans la distribution des revenus, l’incidence sur l
 [^83]: 83 Article 200 quater B du CGI
 
 <!-- p. 83 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 82 -->
 
 # 3. L’essentiel des limites à la progressivité de l’imposition se trouvent concentrées sur les extrema de la distribution des revenus
 
@@ -2487,7 +2407,6 @@ La question de l’acceptabilité d’un impôt soulève de nombreuses questions
 [^87]: 87 Précité.
 
 <!-- p. 84 -->
-<!-- entete-page: 83 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 A ce titre, le graphique 23 montre que seuls 18 des 40 millions de foyers fiscaux, soit moins de 50% des ménages, sont effectivement imposés à l’IR sur leurs revenus 2023. Par définition, un foyer fiscal est imposable à l’IR si son impôt après réductions d’impôt est strictement positif. Dans le cas contraire, on dit qu’il est « non imposable ». Néanmoins, le fait qu’un ménage soit imposable ne signifie pas nécessairement qu’il sera imposé à l’IR. En effet, seuls les foyers imposables dont l’impôt après crédits d’impôt est positif seront effectivement imposés. C’est la raison pour laquelle une faible proportion de ménages sont imposables mais non imposés.
 
@@ -2528,7 +2447,6 @@ Imposables mais non imposés Imposés Non imposables
 Source : Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vieilli avec les revenus de 2023 Note de lecture : Parmi les foyers dans la tranche d’imposition au barème à 11 %, 7,1 M sont non imposables, 1,2 M sont imposables mais non imposés et 12,7 M sont imposés. Dans le détail, il apparaît que 13 millions de foyers sont non imposables eu égard à leur niveau de revenu, ce qui les place dans la tranche d’imposition à 0%. En observant plus finement, il apparaît qu’un très petit nombre de foyers de la tranche à 0% sont imposés. Cela s’explique par le fait que malgré des revenus soumis au barème très faibles, ces contribuables disposent d’autres sources de revenus soumis à un prélèvement proportionnel (revenus des capitaux mobiliers, des plus-values, retraites en capital). Parmi les foyers fiscaux imposés, une majorité (13 millions) présente des niveaux de revenus imposés au barème qui les placent dans la tranche à 11%. Une proportion plus faible est assujettie au taux de 30% (5,5 millions de foyers fiscaux), tandis que les tranches à 41% et 45% concernent quant à elles une population bien plus restreinte (environ 300 000 foyers fiscaux en tout). Un tel état de fait résulte de la conjonction de plusieurs mécanismes. Si les dispositifs de politique publique adossés à l’IR (analysés dans la partie 2 du présent rapport) jouent un rôle non négligeable dans la réduction de l’assiette de l’IR, l’entrée dans l’imposition du revenu (hors prélèvements sociaux) est plus directement influencée par des mécanismes spécifiques. Tout d’abord, le barème de l’impôt sur le revenu prévoit une imposition de la fraction des revenus du foyer excédant 11 294 €. Les foyers dont les revenus sont inférieurs à ce seuil ne sont donc en principe pas assujettis à l’impôt. Ce seuil d’entrée dans le barème a été rehaussé par la suppression de l’ancienne tranche d’imposition au taux de 5,5% dans le cadre de la loi de finances pour 2015, qui commençait à 6011 € (pour l’impôt 2014).
 
 <!-- p. 85 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 84 -->
 
 D’autres dispositifs spécifiques à l’entrée dans l’imposition des revenus tendent à minorer le nombre de contribuables effectivement imposés. D’une part, la décote constitue un mécanisme de réduction du montant de l’IR dû par les foyers situés à l’entrée du barème de l’IR. Ce dispositif procure une réduction de l’impôt payé :
 
@@ -2541,7 +2459,6 @@ D’autres dispositifs spécifiques à l’entrée dans l’imposition des reven
 Le fait qu’une majorité de contribuables ne soient pas imposables à l’IR présente a priori des effets ambivalents à l’égard de la progressivité. S’il se traduit par une concentration de l’imposition sur les revenus les plus élevés, il signifie également que les taux moyens d’imposition sont constants (car nuls) sur une partie significative de la distribution des revenus. Un tel phénomène est constitutif d’une limite à la progressivité de l’imposition dans la première moitié de la distribution des revenus au sens où nous l’avons définie plus tôt, étant donné que l’IR constitue le socle de la progressivité. Néanmoins, le fait qu’une majorité de contribuables ne soient pas imposés à l’IR ne signifie nullement qu’ils ne prennent pas part à l’imposition des revenus ni que l’imposition des revenus ne serait pas progressive dans la première moitié de la distribution. En effet, les prélèvements sociaux (CSG, CRDS, CASA, prélèvement de solidarité) touchent une assiette plus large que celle de l’IR, et ne dépendent pas directement du niveau de revenus des assujettis. En outre, même si leur effet sur la progressivité est limité comme évoqué précédemment, les taux réduits de CSG sur les revenus de remplacement sont placés sous condition de revenu fiscal de référence, et tendent par construction à moduler le taux moyen d’imposition pour les contribuables qui bénéficient de tels revenus, généralement dans les dixièmes inférieurs de la distribution, notamment pour les prestations relatives au chômage (Cf tableaux 5 et 6, partie 1). Enfin, comme cela a déjà été évoqué précédemment, il est utile de rappeler que la progressivité réelle doit idéalement être appréhendée au niveau du système socio-fiscal pris dans son ensemble. En l’espèce, plusieurs dispositifs (notamment la prime d’activité) attribués aux contribuables des déciles inférieurs (y compris ceux gravitant à proximité du seuil d’entrée dans l’IR), peuvent être conçus comme des dispositifs d’impôt négatif. En effet, un supplément de revenu d’activité pour ces contribuables se traduira à la marge par la perte du bénéfice d’une partie de leurs aides (voire en les rendant totalement inéligibles à ces aides), ce qui correspond en pratique à une forme d’imposition implicite. Néanmoins, si ces enjeux de continuité du système socio-fiscal à proximité du seuil d’entrée dans l’imposition doivent être rappelés, ce rapport, consacré à la seule progressivité de l’imposition, n’a pas vocation à les présenter de façon plus détaillée.
 
 <!-- p. 86 -->
-<!-- entete-page: 85 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 ### 3.1.3. La complexité de ces règles est à l’origine d’une perception erronée de la progressivité de l’imposition des revenus de la part des contribuables
 
@@ -2552,7 +2469,6 @@ Les deux éditions du baromètre des prélèvements obligatoires du CPO88 ont mo
 [^89]: 89 L’écart entre le calcul de l’Insee et celui d’Eurostat s’explique par des différences de périmètre, notamment dans le traitement des crédits d’impôt.
 
 <!-- p. 87 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 86 -->
 
 <!-- tableau id=p087-t108 pages=87 -->
 - **Titre** : Tableau n° 34 :  Gain fiscal associé à l’existence de la décote, par rapport à une situation contrefactuelle sans décote et avec un barème inchangé (en Md€)
@@ -2593,7 +2509,6 @@ Initialement fixé à 1, ce coefficient est resté stable jusqu’en 2002, lorsq
 [^90]: 90 Précité.
 
 <!-- p. 88 -->
-<!-- entete-page: 87 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 <!-- tableau id=p088-t094 pages=88 -->
 - **Titre** : Tableau n° 35 : Tableau de calcul de la décote
@@ -2627,7 +2542,6 @@ Initialement fixé à 1, ce coefficient est resté stable jusqu’en 2002, lorsq
 [^91]: 91 Trannoy et Pacifico (2015), « Abandonner la décote, cette congère fiscale », IDEP Analyses
 
 <!-- p. 89 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 88 -->
 
 #### Impôt sur le revenu avant et après décote pour un contribuable célibataire
 
@@ -2702,7 +2616,6 @@ Source : Calcul des rapporteurs L’étendue de cette nouvelle première tranche
 [^4]: 4 0 000 12 0 000 20 0 000 28 0 000 36 0 000 44 0 000 52 0 000 60 0 000
 
 <!-- p. 90 -->
-<!-- entete-page: 89 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 A cet égard, Lardeux (2021)92 a démontré que les spécificités que sont le barème par tranche, la décote et le minimum de mise en recouvrement créent effectivement une confusion entre deux seuils apparents du point de vue du contribuable. Cette étude, qui a examiné les réactions comportementales des foyers fiscaux au seuil d’entrée dans l’impôt sur le revenu, a mis en évidence la complexité des règles qui ne permet pas aux contribuables de correctement appréhender leur niveau d’imposition. En particulier, la décote créerait une confusion entre deux seuils apparents du point de vue du contribuable : le seuil effectif d’imposition et un seuil d’imposition illusoire. Du fait de cette erreur de perception, certains contribuables croient avoir intérêt à ajuster leur revenu imposable de sorte à se situer en deçà du seuil illusoire dès lors qu'un euro de revenu brut est perçu comme pouvant conduire à une entrée dans l’imposition, voire une perte de revenu nette en raison de la perte du bénéfice de minima sociaux ou du taux réduit de CSG. En s’appuyant sur les données fiscales exhaustives issues de la base POTE, l’étude met en évidence un phénomène de concentration d’un nombre significatif de contribuables au niveau des seuils de basculement perçus des taux marginaux, et non au niveau des seuils réels, manifestant une sous-optimisation de la part des contribuables. Ce phénomène est possiblement alimenté par la confusion répandue entre taux marginal et taux moyen d’imposition, qui entretient la perception d’un effet de seuil illusoire. Ainsi, le degré de complexité des dispositifs fiscaux sur l’imposition sur les revenus constitue un frein à leur bonne compréhension par les contribuables et à leur appropriation par ceux-ci. C’est ce que révèle la comparaison réalisée par Abeler et Jäger (2015)93 du comportement de deux groupes de contribuables exposés à deux modèles théoriques d’imposition sur les revenus. A l’issue de cette expérience, les contribuables exposés à un système fiscal complexe tendaient à payer une surcharge d’imposition par rapport aux contribuables se situant dans un système fiscal simple, du fait de leur mauvaise compréhension des règles applicables94. Aux États-Unis, la perte du bénéfice du dispositif de « Child Tax Credit » par les ménages au 1er janvier de l’année suivant celle où leur enfant atteint l’âge de 17 ans, étudiée par Feldman et al. (2016)95, illustre en pratique un cas fréquent d’incompréhension d’évolution de la situation fiscale des contribuables. Les ménages du groupe test de leur étude échouent ainsi, en moyenne, à anticiper la perte du crédit d’impôt au 1er janvier de l’année, mais remarquent une augmentation de leur revenu fiscal imposable dans les premiers mois de cette année et, en conséquence, réduisent les taux d’imposition déclarés pour répondre à cette perte de crédit d’impôt. Ces mésestimations apparaissent plus fréquentes pour les ménages se situant en bas de la distribution des revenus. La complexité rencontrée par les contribuables face à des effets de seuil provoque ainsi une compréhension souvent faussée du système fiscal.
 
@@ -2713,7 +2626,6 @@ A cet égard, Lardeux (2021)92 a démontré que les spécificités que sont le b
 [^95]: 95 Naomi E. Feldman, Peter Katuscak et Laura Kawano, « Taxpayer Confusion: Evidence from the Child Tax Credit », American Economic Review, vol. 196, no. 3, Nashville, American Economic Association, mars 2016, p. 807-835.
 
 <!-- p. 91 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 90 -->
 
 Or, les études menées sur le sujet mettent en évidence un lien entre la bonne compréhension du système fiscal et de l’utilisation des recettes fiscales, et le niveau de consentement des contribuables à l’imposition et d’adhésion aux objectifs qu’il poursuit. Ainsi, parmi les personnes interrogées dans le cadre du « Baromètre des prélèvements fiscaux et sociaux en France » de 2023 du CPO96, le groupe ayant été exposé au visionnage d’une vidéo explicative sur le contrôle de l’usage des deniers publics est apparu satisfait à 37%, contre 32% en moyenne pour le groupe n’ayant pas fait l’objet de ce traitement. Ce phénomène a également été analysé aux Etats-Unis par Stantcheva (2021)97 en ce qui concerne plus spécifiquement l’impôt sur les revenus, qui révèle que l’effet des vidéos explicatives sur le groupe de traitement renforce l’adhésion de ce groupe à un système d’imposition progressif sur les revenus, à la fois chez les électeurs Démocrates et Républicains.
 
@@ -2764,7 +2676,6 @@ Source : Calcul des rapporteurs
 [^96]: 96 CPO et CREST, « Baromètre des prélèvements fiscaux et sociaux en France — Deuxième édition 2023 », janvier 2024. 97 Stefanie Stancheva, « Understanding Tax Policy: how do people reason ? », The Quarterly Journal of Economics, vol. 136, no. 4, Oxford, Oxford University Press, 2021.
 
 <!-- p. 92 -->
-<!-- entete-page: 91 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 Cette situation, sans même prendre en compte l’interaction avec d’autres dispositifs comme les taux réduits de CSG ou les minima sociaux, constitue une atteinte, certes marginale, mais bien réelle, à la progressivité de l’imposition des revenus. En brouillant les incitations à l’activité tout en créant un barème dont les taux marginaux ne sont pas toujours progressifs, la décote semble nuire à la lisibilité et à l’efficacité de l’imposition du revenu des personnes physiques. Une réforme visant à intégrer la logique de la décote – à savoir un seuil d’entrée dans l’imposition plus élevé, mais à un taux marginal plus élevé – pourrait en cela être envisagée, afin d’améliorer la compréhension et l’adhésion collective à l’imposition. Dans une perspective de neutralité budgétaire, il est toutefois notable qu’une telle réforme déployée à coût nul pour les finances publiques entraînerait a priori des effets redistributifs impliquant des perdants (les personnes en situation de concubinage) et des gagnants (les couples mariés ou pacsés), eu égard à la conjugalisation partielle de la décote. A titre d’exemple, le tableau 37 ci-dessous représente la ventilation des perdants et des gagnants en cas de suppression de la décote, compensée par :
 
@@ -2790,7 +2701,6 @@ Cette situation, sans même prendre en compte l’interaction avec d’autres di
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 92 -->
 
 <!-- tableau id=p093-t145 pages=93 -->
 - **Titre** : Tableau n° 38 : Incidence d’une réforme visant à conjugaliser la décote
@@ -2831,7 +2741,6 @@ Cet accroissement s’accompagne d’une forte concentration du patrimoine, comm
 [^103]: 103 INSEE, « Revenus et patrimoine des ménages – Edition 2021 », Mai 2021
 
 <!-- p. 94 -->
-<!-- entete-page: 93 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 #### 3.2.1.1. La concentration du patrimoine se traduit par un fort accroissement de la proportion des revenus du capital dans les revenus du dernier dixième de la distribution des revenus
 
@@ -2870,7 +2779,6 @@ Les masses de ces différents revenus déclarés en 2023 sont présentées dans 
 Sur la base de ces mêmes données, il est possible de proposer une ventilation de ces masses de revenu par dixième de revenu déclaré par UC. Cette ventilation est présentée dans les graphiques 27 à 29 ci-dessous.
 
 <!-- p. 95 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 94 -->
 
 #### Masses de revenus déclarés par catégorie, par dixième de revenu déclaré par UC (Md€)
 
@@ -2937,7 +2845,6 @@ Salaires Remplacement Indépendants Capital
 Source : : Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vieilli avec les revenus de 2023 Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vieilli avec les revenus de 2023 Note de lecture : Pour les 4 M de foyers fiscaux du dernier dixième de revenus, les salaires représentent 52% des revenus totaux du dixième, les revenus de remplacement 16%, les revenus des indépendants 11% et les revenus du capital 22%.
 
 <!-- p. 96 -->
-<!-- entete-page: 95 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 La concentration des revenus du capital se traduit également par une plus forte proportion de foyers fiscaux dont la source principale de revenus (définie comme la source de revenus déclarés dont le montant est le plus important parmi les salaires, les revenus de remplacement, les revenus du capital et les revenus des indépendants) provient des revenus du capital ou des indépendants, comme le montre le graphique 29 ci-dessous. Ainsi, alors que la proportion de foyers fiscaux dont la source principale de revenus provient du capital est négligeable sur les neuf premiers dixièmes, elle atteint 8% sur le 10e décile. Cette proportion atteint 12% pour le dernier vingtième des revenus déclarés par UC, et jusqu’à 30% pour le dernier centième.
 
@@ -2985,7 +2892,6 @@ Source : Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vi
 L’analyse des revenus déclarés moyens par catégorie de revenus (cf. Tableau 40), enfin, corrobore le constat de la concentration des revenus du capital dans le haut de la distribution des revenus.
 
 <!-- p. 97 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 96 -->
 
 <!-- tableau id=p097-t108 pages=97 -->
 - **Titre** : Tableau n° 40 : Revenu déclaré moyen, par dixième de revenu déclaré par UC (milliers d’euros)
@@ -3017,7 +2923,6 @@ L’analyse des revenus déclarés moyens par catégorie de revenus (cf. Tableau
 En observant de façon plus approfondie, il apparaît que les revenus du capital ne sont pas répartis de manière uniforme au sein du 10e décile. Ainsi, si les graphiques précédents ont montré que les revenus du capital deviennent la source principale de revenus au sein du dernier centième de la distribution des revenus, ce constat n’est en réalité vérifié qu’à partir des deux derniers millièmes de la distribution des revenus déclarés par UC (cf. graphiques 30 et 31). Pour le vérifier, il est nécessaire de s’appuyer sur l’ensemble exhaustif des déclarations fiscales, rassemblées au sein de la base POTE 2021. Ces graphiques illustrent la croissance continue de la part des revenus du capital à mesure que l’on s’élève dans le dernier dixième de la distribution des revenus. Ainsi, parmi les 0,01% de foyers fiscaux avec les revenus déclarés par UC les plus élevés, la part des revenus du capital atteint plus de 86%.
 
 <!-- p. 98 -->
-<!-- entete-page: 97 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 #### Revenus déclarés par millième de revenu déclaré par UC dans le dernier centième de la distribution des revenus
 
@@ -3104,7 +3009,6 @@ Source : Modèle de microsimulation de l’impôt sur le revenu de la DG Trésor
 Dans un contexte de concentration du patrimoine, la fiscalité qui s’y applique constitue un enjeu essentiel au regard de la progressivité de l’imposition. Celle-ci s’appuie sur trois leviers principaux :
 
 <!-- p. 99 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 98 -->
 
 -L’imposition de la détention du patrimoine : impôt sur la fortune immobilière, taxe foncière, taxe sur les logements vacants… - L’imposition sur les transferts du patrimoine (du côté du bénéficiaire) : à titre gratuit en cas de donation ou succession (droits de mutation à titre gratuit) ou dans le cadre d’une transaction (droits de mutation à titre obligatoire) ; - L’imposition sur les revenus générés par le patrimoine : cela inclut principalement les revenus des capitaux mobiliers (dividendes, intérêts…), les revenus fonciers (loyers…) et les plus-values (mobilières ou immobilières). C’est ce levier d’imposition qui fait l’objet d’une analyse dans le présent rapport.
 
@@ -3125,7 +3029,6 @@ La mise en place du PFU vise à remplir trois objectifs principaux :
 -D’une part, compte tenu de la forte mobilité des capitaux mobiliers et de la concurrence fiscale qui en résulte, il s’agit de rapprocher la fiscalité du capital en France de celle des autres Etats européens, en abaissant les taux marginaux d’imposition sur les actifs mobiliers à des niveaux comparables à ceux observables à l’étranger ; - D’autre part, en limitant la diversité des régimes d’imposition de ces mêmes revenus, tout en supprimant certains dispositifs dérogatoires (les abattements pour durée de détention sur les plus-values mobilières notamment), le PFU permet de consolider l’assiette des revenus du capital ; - Enfin, en réduisant le taux marginal d’imposition des revenus du capital mobilier, le PFU crée un cadre fiscal favorable à l’investissement dans l’économie productive.
 
 <!-- p. 100 -->
-<!-- entete-page: 99 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 Du strict point de vue de la progressivité, toutes choses égales par ailleurs et notamment sans tenir compte des justifications de cette réforme en termes de concurrence fiscale et de compétitivité économique, un régime d’imposition plus favorable aux revenus du capital qu’aux revenus d’activité tend à favoriser les ménages des déciles supérieurs de la distribution des revenus. En d’autres termes, en l’absence de tout effet de comportement, l’assujettissement des revenus du capital au prélèvement forfaitaire unique plutôt qu’au barème de l’IR entraîne une réduction de l’impôt payé, correspondant à un gain fiscal pour les foyers fiscaux concernés. Ce gain fiscal est ventilé de la façon suivante (cf. Tableau 41) :
 
@@ -3156,7 +3059,6 @@ Il apparaît, à la lumière du tableau 41, que l’imposition des revenus du ca
 Néanmoins, il est impératif à ce stade de préciser qu’une telle estimation fait abstraction des effets de comportement, autrement dit des adaptations des agents économiques à d’éventuels changements de régime d’imposition, ainsi que des retombées macroéconomiques de ce système. En d’autres termes, la simulation réalisée ici est statique et fait donc l’hypothèse que les changements de régime d’imposition des revenus du capital sont sans incidence sur l’assiette fiscale de cette imposition.
 
 <!-- p. 101 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 100 -->
 
 Or, comme l’a amplement documenté la littérature économique à ce sujet104 cette hypothèse ne s’est pas vérifiée au cours de la décennie passée.
 
@@ -3183,7 +3085,6 @@ En parallèle de ce régime général applicable aux plus-values et revenus des 
 [^107]: 107 Why dividends overreact to flat-tax reforms », IPP, Bach et al. (2023)
 
 <!-- p. 102 -->
-<!-- entete-page: 101 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 -Des revenus issus de la location meublée non professionnelle qui peuvent bénéficier, dans le cadre du régime micro-BIC, d’un abattement de 50% malgré un assujettissement au barème ; - Des plus-values immobilières (PVI), qui bénéficient dans plusieurs cas d’exonérations totales ou partielles, notamment en cas de vente de la résidence principale ; - Des revenus issus des livrets réglementés (livret A, livret de développement durable et solidaire (LDDS), livret d’épargne populaire (LEP)…), qui sont pour l’essentiel exonérés d’IR et de prélèvements sociaux ; - Etc.
 
@@ -3216,7 +3117,6 @@ PVI Intérêts Assurance-vie Autres RCM
 Source: Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vieilli avec les revenus de 2023 Note de lecture : Pour les 10% des foyers fiscaux avec les revenus déclarés par UC les plus élevés, les revenus du capital atteignent plus de 108 Md€, dont 33,1 Md€ de plus-values mobilières et 42,3 Md€ de dividendes.
 
 <!-- p. 103 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 102 -->
 
 #### Composition des revenus du capital déclarés*, par dixième de revenu déclaré par UC (en Md€)
 
@@ -3299,7 +3199,6 @@ Plusieurs faits saillants ses dégagent de ces graphiques :
 -En premier lieu, la part des revenus issus de plus-values (essentiellement mobilières pour les raisons évoquées plus tôt) dans la composition des revenus du capital est négligeable sur les six premiers dixièmes. Elle croît ensuite rapidement à mesure que l’on s’élève dans la distribution des revenus déclarés par UC ; - La part des revenus issus des produits de taux fixes, ou “intérêts” décroît à mesure que l’on s’élève dans la distribution des revenus ; - La part des revenus d’assurance-vie et des dividendes dans les revenus du capital semble assez régulière tout au long de la distribution des revenus ; - Enfin, la part des revenus fonciers croît jusqu’au 7e décile, avant de décroître progressivement.
 
 <!-- p. 104 -->
-<!-- entete-page: 103 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 Eu égard à l’ampleur de ces revenus dans la composition des revenus des foyers fiscaux, le régime fiscal applicable à ces différents types de revenus revêt lui aussi un enjeu important du point de vue de la progressivité de l’imposition. Il importe donc les analyser un par un.
 
@@ -3314,7 +3213,6 @@ Divers dispositifs de déduction supplémentaires en cas d’engagement de duré
 Si l’uniformisation accrue de la taxation des revenus du patrimoine, via un assujettissement des revenus fonciers au PFU, constitue une piste de réflexion fréquemment évoquée, il n’est pas certain que celle-ci soit pertinente du point de vue de la progressivité de l’imposition.  En effet, le passage au PFU se traduirait vraisemblablement par un taux marginal d’imposition des revenus fonciers plus élevé pour les ménages situés dans le milieu de la distribution des revenus, tandis qu’il pourrait entraîner un abaissement du taux marginal d’imposition pour les ménages du dixième supérieur (qui concentrent une large part de ces revenus comme le montre le graphique 35).
 
 <!-- p. 105 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 104 -->
 
 #### Revenus fonciers, par dixième de revenu déclaré par UC (en M€)
 
@@ -3349,7 +3247,6 @@ En outre, même en supposant que le régime fiscal des revenus fonciers soit plu
 [^108]: 108 « Evaluation de politique publique – Le logement locatif meublé », IGF, Janvier 2016
 
 <!-- p. 106 -->
-<!-- entete-page: 105 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 #### Revenus issus de la location meublée, par dixième de revenu déclaré par UC (en M€)
 
@@ -3386,7 +3283,6 @@ Coûteux pour les finances publiques et limitant la progressivité de l’imposi
 [^109]: 109 « Rapport annuel sur la fiscalité du logement », CPO (2024)
 
 <!-- p. 107 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 106 -->
 
 #### Répartition de l’origine des revenus locatifs, par dixième de revenu déclaré par UC (en M€)
 
@@ -3432,7 +3328,6 @@ Défini comme le revenu issu de la différence entre le prix de vente et le prix
 -De la personne du vendeur : la PVI sera exonérée d’IR si le vendeur est titulaire d’une carte invalidité, s’il bénéficie d’une pension vieillesse (si ses revenus n'excèdent pas 12 455€ pour la première part de quotient familial) ou s’il est résident d’un établissement pour personnes âgées ou handicapées ; - De la personne de l’acheteur : la PVI ne sera pas imposée en cas de vente à un organisme public en charge du logement social, à une entreprise privée s’engageant à réaliser des logements sociaux ou encore à un opérateur public en cas d’expropriation ; - D’autres critères, comme par exemple dans le cas où le prix de la vente sert à acheter ou construire une résidence principale dans un délai de 2 ans. Si aucun de ces critères d’exonération n’est satisfait, la PVI n’est pas soumise au barème de l’IR mais à un taux d’IR spécifique de 19%, auquel s’ajoute une part variable de 2% à 6% en fonction du montant de la plus-value (cf. Tableau 42). La plus-value est en parallèle assujettie aux prélèvements sociaux, au taux de 17,2%, (répartis entre 9,2% de CSG, 0,5% de CRDS et 7,5% de prélèvement de solidarité).
 
 <!-- p. 108 -->
-<!-- entete-page: 107 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 <!-- tableau id=p108-t107 pages=108 -->
 - **Titre** : Tableau n° 42 : Barème de la surtaxe à l’IR des plus-values immobilières élevées imposables
@@ -3459,7 +3354,6 @@ Ce régime fiscal d’imposition est complété par des abattements pour durée 
 -Sur les cinq premières années de détention du bien immobilier, aucun abattement ne s’applique en cas de vente du bien ; - De la 6e à la 21e année, l’abattement pour durée de détention croît de 6 points par an pour l’IR, et de 1,65 point par an pour les prélèvements sociaux ; - Au-delà de la 22e année, la plus-value est exonérée d’IR, et l’abattement sur les prélèvements sociaux croît de 9 points par an ; - Au-delà de la 30e année, la plus-value est pleinement exonérée d’IR et de prélèvements sociaux. Compte tenu de l’ensemble des dispositifs d’exonérations et d’abattements, il apparaît que le régime fiscal des plus-values immobilières est assez avantageux, y compris en comparaison du prélèvement forfaitaire unique malgré un taux de prélèvement plus élevé. En particulier, le rôle des abattements pour durée de détention, instrument économique de prise en compte de l’érosion monétaire, mérite d’être questionné pour plusieurs raisons. D’une part, ces abattements introduisent une incitation à la rétention des biens, qui semble contre-productive dans un contexte de tension sur le marché immobilier. D’autre part, ces abattements impliquent un manque à gagner pour les finances publiques, compte tenu de leur barème qui apparaît disproportionné par rapport à l’évolution des prix, en tout cas au regard de l’inflation passée. Enfin, eu égard à la forte concentration du patrimoine immobilier rappelée en préambule de cette section (qui est certainement plus importante concernant les résidences secondaires, qui sont les seules à être fiscalisées), un tel dispositif tend à favoriser des revenus concentrés pour une large part sur les ménages des dixièmes supérieurs de la distribution des revenus. Par conséquent, il y aurait lieu, à l’instar du rapport du CPO sur la fiscalité du logement (2024), de proposer un remplacement de ces abattements par un coefficient destiné à capter l’évolution des prix de la construction ou plus simplement l’inflation (cf. Graphique 38). Un tel coefficient aurait vocation à appréhender la plus-value « réelle » réalisée, en s’appuyant par exemple sur la cible d’inflation annuelle de la BCE ou sur l’inflation réelle, majoré si besoin dans le but de prendre en compte d’éventuels travaux d’amélioration réalisés par le vendeur. Il présenterait ainsi l’avantage de répondre à l’impératif constitutionnel de prise en compte de l’érosion monétaire, sans alimenter d’éventuelles incitations à la rétention ou à la sous-utilisation des biens immobiliers. Comme évoqué ci-dessus, la mesure de l’inflation réelle via l’indice des prix à la consommation peut sembler la solution optimale pour prendre en compte les effets de l’érosion monétaire dans le calcul de la plus-value, notamment par rapport à un indice sectoriel comme l’évolution des coûts de la construction. En effet, la prise en compte de l’érosion monétaire doit rendre compte de l’évolution du pouvoir d’achat du contribuable, sans préjuger de l’utilisation par le contribuable de cette plus-value, ce qui justifie l’emploi d’un coefficient représentatif de l’ensemble de l’économie. L’impératif de simplicité qui a contribué à motiver la mise en place des abattements pour durée de détention pourrait être avantageusement pris en compte, en utilisant à titre de coefficient d’érosion monétaire la cible d’inflation annuelle de la BCE, comme le montre le graphique 38 ci-dessous.
 
 <!-- p. 109 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 108 -->
 
 #### Evolution du taux d’imposition à l’IR et aux prélèvements sociaux d’une plus-value immobilière assujettie en fonction de la durée de détention, dans la situation actuelle et en cas de remplacement des abattements pour durée de détention par un coefficient d’érosion monétaire sur la période 1972 – 2022110, ou par un abattement fixe égal à la cible d’inflation annuelle de la BCE
 
@@ -3504,7 +3398,6 @@ Définitivement introduite en France en 1818, à la suite d’une première tent
 [^110]: 110 Coefficient de transformation de l'euro ou du franc d'une année, en euro ou en franc d'une autre année établi par l’INSEE sur la base de l’indice général des prix à la consommation.
 
 <!-- p. 110 -->
-<!-- entete-page: 109 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 Le régime fiscal applicable aux gains d’assurance-vie111 (autrement dit aux intérêts capitalisés ou non et aux plus-values dégagées sur le capital), se caractérise par une très grande diversité. Alors qu’avant 1983, la totalité de ces gains était exonérée d’IR, de nombreuses réformes opérées depuis (1983, 1997, 1998, 2005, 2018) ont progressivement créé une pluralité de régimes fiscaux en coexistence. En effet, toutes ces réformes étant d’application non rétroactive, les assurances-vie ouvertes avant une réforme demeurent soumises au régime fiscal antérieur à celle-ci.
 
@@ -3537,7 +3430,6 @@ conditions que dans le cas d’un retrait partiel ;
 [^111]: 111 Le gain peut être calculé par simple application de la formule suivante : Gain = Retrait – (Versement * Retrait) / Capital.
 
 <!-- p. 111 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 110 -->
 
 o En cas de sortie sous forme de rente viagère : le capital est transféré de façon
 
@@ -3586,7 +3478,6 @@ Dans un rapport publié en 2018, et consacré aux prélèvements obligatoires su
 [^112]: 112 Y compris revenus exonérés.
 
 <!-- p. 112 -->
-<!-- entete-page: 111 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 -Appliquer pour l’avenir le PFU à l’ensemble des revenus perçus sur les nouveaux versements d’assurance-vie, et non pas exclusivement aux contrats dont l’encours excède 150 000€, comme c’est le cas depuis la réforme de 2018 ;
 
@@ -3629,7 +3520,6 @@ mais soumises aux prélèvements sociaux ;
 o En cas de sortie en capital :
 
 <!-- p. 113 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 112 -->
 
 - Si le titulaire a choisi la déduction des versements de son revenu imposable « à l’entrée » (déduction limitée à 10% des revenus professionnels), la part de capital correspondant à des versements volontaires est imposée au barème (considérant qu’il s’agit en substance d’un élément de rémunération différé), tandis que le reste du capital (les plus-values réalisées) est soumis au PFU (ou au barème sur option).
 
@@ -3652,7 +3542,6 @@ Les règles d’imposition de ces revenus tendent à être plus avantageuses que
 Même en arguant de la concentration de ce type de revenus, un tel constat ne permet néanmoins pas à lui seul de remettre en cause la pertinence de ces dispositifs, dont l’incidence potentielle sur la progressivité de l’imposition doit être mise en parallèle avec l’objectif de mise à disposition d’un support d’épargne de long terme pour les ménages et de financement de l’économie que ces incitations remplissent. En effet, ce sont des supports d’investissement de long terme qui permettent aux ménages d’investir sur des actifs plus risqués, notamment en fonds propres, particulièrement utiles au financement de l’économie, ce qui justifie un régime fiscal privilégié.
 
 <!-- p. 114 -->
-<!-- entete-page: 113 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 Cela étant, il apparaît que le régime fiscal du PER113 offre la possibilité de constituer un schéma d’optimisation dont la pertinence du point de vue économique mérite d’être examinée.
 
@@ -3691,7 +3580,6 @@ Compte tenu de la forte concentration des rentes viagères à titre onéreux (cf
 [^113]: 113 Dans le cas du PER assurantiel essentiellement (PER géré par une société d’assurance), mais moins dans le cas du PER bancaire (compte-titres géré par une société bancaire) ;
 
 <!-- p. 115 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 114 -->
 
 #### Rentes viagères à titre onéreux, par dixième de revenu déclaré par UC (en M€)
 
@@ -3752,7 +3640,6 @@ Ces avantages fiscaux ont pour objectif de proposer un support d’épargne trè
 [^114]: 114 Art L 221-7 du Code monétaire et financier.
 
 <!-- p. 116 -->
-<!-- entete-page: 115 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 L’incidence en termes de progressivité d’un tel régime doit donc être mise en regard de cet objectif. En tout état de cause, compte tenu du plafond de ces différents livrets, il est vraisemblable que la répartition des revenus soit moins concentrée que celle des autres revenus du capital, et qu’un tel avantage fiscal ait par conséquent une moindre incidence sur la progressivité de l’imposition.
 
@@ -3777,7 +3664,6 @@ Le dirigeant d’une entreprise dispose d’une capacité à déterminer lui-mê
 [^118]: 118 Romanov (2006), « The corporation as a tax shelter: Evidence from recent Israeli tax changes », Journal of Public Economics
 
 <!-- p. 117 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 116 -->
 
 <!-- tableau id=p117-t107 pages=117 -->
 - **Titre** : Tableau n° 43 :  Cas-type décrivant les arbitrages de détermination du mode de rémunération et d’imposition optimal, pour trois niveaux de revenus
@@ -3816,7 +3702,6 @@ Du fait de son pouvoir décisionnaire sur l’allocation des bénéfices, un dir
 [^119]: 119 Comité d’évaluation des réformes de la fiscalité du capital – Quatrième rapport, octobre 2023.
 
 <!-- p. 118 -->
-<!-- entete-page: 117 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 Un tel arbitrage peut être affecté par la fiscalité applicable aux bénéfices distribués. Ainsi, les travaux de l’IPP (2023)120 ont montré que la mise au barème des revenus du capital opérée en 2013 avait entraîné conjointement une forte diminution des dividendes versés ainsi qu’une hausse significative du taux d’épargne des sociétés. En réaction à l’accroissement de la fiscalité applicable aux dividendes, les entreprises ont fait le choix de conserver leurs bénéfices en réserves, afin de bénéficier d’une réserve de liquidités et de plus-values latentes. Par symétrie, l’accroissement significatif de l’assiette des dividendes versés depuis la mise en place du PFU en 2018 résulterait en grande partie d’un « déstockage » par les entreprises de l’épargne nette accumulée au cours de la période 2013-2018.
 
@@ -3839,7 +3724,6 @@ Or, la mise en réserve des bénéfices, qui peut s’accompagner ou non d’une
 [^121]: 121 Mission d’information parlementaire relative à la fiscalité du patrimoine - Rapport d’information n°1678, septembre 2023.
 
 <!-- p. 119 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 118 -->
 
 Encadré N°10 : La stratégie de rachat d’actions
 
@@ -3870,7 +3754,6 @@ Du point de vue fiscal, il pouvait, avant la réforme de 2018, dans certains cas
 [^122]: 122 Depuis 2018, seules les plus-values de cessions de titres acquis avant 2018 peuvent bénéficier de tels abattements.
 
 <!-- p. 120 -->
-<!-- entete-page: 119 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 La possibilité de bénéficier d’un abattement pour durée de détention sur la plus-value de cession des titres détenus par les dirigeants incitait au maintien des bénéfices dans l’entreprise sous forme de plus-values latentes, qui étaient ensuite réalisées lorsque l’abattement pour durée de détention était maximisé, minimisant ainsi l’impôt payé sur cette plus-value.
 
@@ -3915,7 +3798,6 @@ En France, il n’existe pas de mécanisme de taxation des plus-values avant le 
 En outre, en cas de cession à titre gratuit de l’actif incorporant une plus-value latente, cette dernière est « purgée » (cf. Encadré 11).
 
 <!-- p. 121 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 120 -->
 
 Dans ce cas, la valeur de l’actif retenue pour le calcul des droits de mutation correspond à sa valeur faciale estimée à la date de la transmission. En revanche, au moment où cet actif sera cédé à titre onéreux par le donataire ou l’héritier, l’article 150-0 D du code général des impôts prévoit que la plus-value imposable correspond à la différence entre le prix de vente et « en cas d’acquisition à titre gratuit, leur valeur retenue pour la détermination des droits de mutation ». Par conséquent, la part de la plus-value résultant de la différence entre le prix d’acquisition par le défunt ou le donateur est effacée du point de vue fiscal, et ne fera donc l’objet d’aucune imposition à l’IR. En d’autres termes la transmission par donation ou succession d’actifs entraîne l’effacement fiscal des plus-values latentes incorporées à ces actifs.
 
@@ -3932,7 +3814,6 @@ En l’état, il semble que ce mécanisme de « purge » soit source d’inégal
 [^123]: 123 Cas d’une succession en ligne directe, après abattement de 100 000 euros. Montant obtenu à l’aide du Simulateur de calcul des droits de succession (Simulateur) | service-public.fr 124 OECD (2021), Tax Policy Studies, Inheritance Taxation in OECD countries. 125 L’OCDE dispose de données sur 22 des 24 pays de l’OCDE taxant l’héritage.
 
 <!-- p. 122 -->
-<!-- entete-page: 121 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 Tout d’abord, compte tenu de la très forte concentration des plus-values mobilières (cf. Graphique 40), un tel régime ayant pour effet d’exonérer partiellement ou totalement les plus-values suite à une cession à titre gratuit a des incidences importantes en termes de progressivité. Ainsi, une estimation menée sur les transmissions des ménages américains avec les patrimoines les plus élevés montre que la part des plus-values latentes atteindrait en moyenne jusqu’à 44% du patrimoine transmis126. Ce mécanisme serait également facteur d’inégalités horizontales entre les contribuables qui réalisent des plus-values pendant leur vie et ceux qui transfèrent des plus-values latentes après leur décès. En outre, comme le souligne l’étude proposée par Hannezo (2022)127 sur le sujet, seuls les foyers fiscaux présentant des niveaux de revenus élevés ont la capacité de conserver d’importantes plus-values latentes dans l’optique de les céder à des fins d’optimisation, contrairement aux foyers fiscaux moins aisés qui ont besoin de liquider régulièrement leur épargne sous forme de revenu imposable afin de financer les dépenses de leur vie quotidienne. En outre, cette situation introduit une asymétrie de traitement fiscal entre bénéfices non distribués et bénéfices distribués, sans fondement économique évident.
 
@@ -3953,7 +3834,6 @@ Cette disposition avait été censurée par le Conseil Constitutionnel130 en con
 [^130]: 130 Conseil Constitutionnel, décision n°2012-661 du 29 décembre 2012
 
 <!-- p. 123 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 122 -->
 
 Néanmoins, comme le souligne Hannezo (2022), il semble exister une marge de manœuvre juridique pour la suppression du mécanisme de purge des plus-values latentes par la transmission à titre gratuit, en s’appuyant sur deux exemples de transmission de la charge fiscale existant en droit français. Ces exemples s’inscrivent dans l’approche « As-realisation basis ».
 
@@ -3978,7 +3858,6 @@ La suppression de la purge des plus-values latentes, assortie d’un mécanisme 
 [^132]: 132 Précité
 
 <!-- p. 124 -->
-<!-- entete-page: 123 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 #### 3.2.2.2.3. La possibilité de financer ses dépenses courantes via un emprunt personnel
 
@@ -4003,7 +3882,6 @@ Néanmoins, les contraintes financières et juridiques qui pèsent sur les soci�
 Dans ce cas, les dirigeants d’entreprise disposent d’un recours. Au lieu de se verser des dividendes en leur nom propre, ils ont la possibilité de les faire remonter dans une société « mère », ou « holding », qu’ils contrôlent et qui détient pour leur compte les titres de la société « fille ». Or, lorsque les dividendes sont perçus par une personne morale soumise à l’impôt sur les sociétés, un risque de double imposition existe :
 
 <!-- p. 125 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 124 -->
 
 -Au niveau de la société fille, les dividendes seraient taxés à l’IS en amont de leur distribution ;
 
@@ -4028,7 +3906,6 @@ En outre, les holdings patrimoniales permettent à des dirigeants d’entreprise
 Par conséquent, il apparaît qu’un pan significatif de la capacité contributive réelle de certains contribuables n’est pas capturée via le revenu déclaré, parce que leurs revenus ne sont pas intégrés à cet agrégat. L’incidence d’un tel mécanisme en termes de progressivité, qui est potentiellement élevée, ne peut donc être mesurée sur la base des estimations réalisées jusque-là.
 
 <!-- p. 126 -->
-<!-- entete-page: 125 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 Enfin, la détention d’une holding permet à un foyer fiscal de disposer d’un support de réinvestissement de plus-values placées en report d’imposition grâce au régime de l’apport-cession (cf. Encadré 11).
 
@@ -4059,7 +3936,6 @@ Par transposition de ces dispositions en droit national, l’article 150-0 B du 
 [^134]: 134 Directive 90/434/CEE du Conseil du 23 juillet 1990 concernant le régime fiscal commun applicable aux fusions, scissions, scissions partielles, apports d’actifs et échanges d’actions intéressant des sociétés d’États membres différents, ainsi qu’au transfert du siège statutaire d’une SE ou d’une SCE d’un État membre à un autre a été modifiée à plusieurs reprises et de façon substantielle.
 
 <!-- p. 127 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 126 -->
 
 Aucune exception n’était prévue pour les opérations d’apport à une société contrôlée par l’apporteur, cette configuration n’étant pas mentionnée dans les travaux parlementaires à la loi de finances pour 2000.
 
@@ -4090,7 +3966,6 @@ Source : Rapporteurs
 Bien qu’ayant été initialement conçu comme un dispositif anti-abus, le mécanisme d’apport-cession constitue aujourd’hui un outil d’optimisation fiscale très utilisé.
 
 <!-- p. 128 -->
-<!-- entete-page: 127 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 A l’instar de n’importe quelle holding patrimoniale, la holding d’apport-cession permet :
 
@@ -4143,7 +4018,6 @@ Source: Modèle de micro-simulation de la DG Trésor, POTE 2019 & 2021 Note de l
 [^135]: 135 Un crédit lombard est un crédit à taux fixe (ou une avance accordée) consenti contre nantissement de valeurs patrimoniales liquides telles que des actions, des obligations ou des fonds de placement, à concurrence d'un certain pourcentage de leur valeur.
 
 <!-- p. 129 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 128 -->
 
 #### Montant 2019 et 2021 des PV en report d’imposition au titre de l’article 150-0-b ter, et des PV dont le report a expiré au cours de l’année déclarées par le dernier millième de la distribution des revenus, par dix-millième de revenu déclaré par UC (Md€)
 
@@ -4186,7 +4060,6 @@ Compte tenu de la concentration manifeste du gain fiscal résultant d’un tel m
 D’après le paragraphe 6 de l’article 8 de la directive « Fusions », les Etats membres peuvent, dans le respect du paragraphe 1, « imposer […] le profit résultant de la cession ultérieure des titres reçus ». La lecture combinée des paragraphes 4, 5 et 6 de cet article 8 induit que la notion de « titres reçus » renvoie aux titres de la société bénéficiaire de l’apport, entrés dans le patrimoine de l’associé, et non aux titres apportés. Cette possibilité d’imposition correspond à celle prévue à la fois par l’article 150-0 B et par l’article 150-0 B ter, à savoir l’imposition de la plus-value en cas de revente des titres de la holding reçus par l’apporteur en rémunération de son apport.
 
 <!-- p. 130 -->
-<!-- entete-page: 129 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 Or, le droit français prévoit également certains cas d’imposition qui résultent de la revente des titres apportés eux-mêmes (voir supra). A l’évidence, la conventionnalité (c’est-à-dire la conformité au droit européen) de ces modalités d’imposition supplémentaires constitue la condition sine qua non à la conventionnalité d’un encadrement plus contraignant de ces modalités.
 
@@ -4217,7 +4090,6 @@ Néanmoins, en fonction de la contribution de ce dispositif au dynamisme de l’
 [^137]: 137 Précité
 
 <!-- p. 131 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 130 -->
 
 -De plafonner les sommes couvertes par le maintien du report. Le maintien tomberait ensuite totalement ou partiellement pour le reste des sommes.
 
@@ -4242,7 +4114,6 @@ Concernant la fiscalité des entreprises, l’IPP (2023)139 a fourni une estimat
 [^139]: 139 Précité.
 
 <!-- p. 132 -->
-<!-- entete-page: 131 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 #### Taux moyen d’imposition recalculé sur la base du revenu économique
 
@@ -4255,7 +4126,6 @@ A cet égard, il apparaît que l’imposition des sociétés constitue en tout �
 [^140]: 140 Afin de déterminer le bénéfice excédentaire constituant l’assiette de l’impôt complémentaire, le bénéfice d’un groupe peut être minoré du montant de la déduction fondée sur la substance. Le montant que le groupe peut imputer sur son bénéfice dans un État ou un territoire correspond à la somme des déductions fondées sur les charges de personnel et les actifs corporels calculées pour chacune des entités constitutives. Pour une entité constitutive, la déduction forfaitaire correspond à la somme d’un montant représentant 5 % des charges de personnel et d’un montant représentant 5 % de la valeur nette comptable des actifs corporels. Toutefois, ce taux est majoré lors de l’entrée en vigueur du dispositif, puis réduit de façon progressive sur une durée de 10 ans.
 
 <!-- p. 133 -->
-<!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 132 -->
 
 # Annexe 1 : Liste des personnes auditionnées
 
@@ -4314,7 +4184,6 @@ patrimoine » ;
 - M. Pierre Collin, président adjoint de la section du contentieux du Conseil d’Etat ;
 
 <!-- p. 134 -->
-<!-- entete-page: 133 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
 
 - Mme Anne Jaubertie, cheffe de la division « Revenus des ménages » de l’INSEE ;
 

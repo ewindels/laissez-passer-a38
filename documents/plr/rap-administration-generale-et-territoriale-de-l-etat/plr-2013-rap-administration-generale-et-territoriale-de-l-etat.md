@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2013
 
@@ -105,7 +104,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Administration générale et territoriale de l’État
 
@@ -121,7 +119,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Administration générale et territoriale de l’État Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2013 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -144,7 +141,6 @@ A travers la  mission « Administration générale et territoriale de l'Etat »,
 ### politique d’optimisation de la fonction achat a permis d’atteindre des résultats mesurables : le gain total pour
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2013 BILAN DE LA PROGRAMMATION PLURIANNUELLE Mission Administration générale et territoriale de l’État 9 -->
 
 les achats devrait, pour 2013, être supérieur à 105 M€ pour une cible initiale de 50 M€ pour le ministère. Par ailleurs, en matière de gestion du parc automobile (hors police et gendarmerie), le ministère a promu l’acquisition de véhicules propres conformément au plan de soutien de la filière automobile.
 
@@ -183,7 +179,6 @@ les achats devrait, pour 2013, être supérieur à 105 M€ pour une cible initi
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Administration générale et territoriale de l’État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2013 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -224,7 +219,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2013 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Administration générale et territoriale de l’État 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -272,7 +266,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Administration générale et territoriale de l’État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2013 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -333,10 +326,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2013 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Administration générale et territoriale de l’État 13 -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 307 -->
 
 # Administration territoriale
 
@@ -356,7 +347,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Administration territoriale Programme n° 307 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -387,7 +377,6 @@ Le programme 307 « Administration territoriale » qui porte les moyens des pré
 - le développement des politiques de qualité avec l’atteinte de l’objectif de 100% de préfectures labellisées en juillet 2013 et le déploiement de la démarche d’amélioration des processus dans l’ensemble des préfectures et sur la quasi-totalité des processus métiers des préfectures. Dans le contexte de maîtrise des dépenses et de poursuites des réformes structurantes, la performance des préfectures et des sous-préfectures est satisfaisante. Ainsi, la majorité des objectifs a été atteinte. En matière de sécurité nationale, les objectifs sont globalement atteints. Le taux d’élaboration des Plans Communaux de Sauvegarde (PCS) témoigne d’une forte mobilisation et implication des services. S’agissant des Etablissements Recevant du Public (ERP), une vraie synergie a été trouvée entre les différents services (les services départementaux d’incendie et de secours, les directions départementales interministérielles, les collectivités locales et opérateurs concernés) pour permettre d’atteindre l’objectif cible. Le taux d’exercice de sécurité civile réalisé dans les délais réglementaires pour les sites soumis à un plan particulier d’intervention (PPI) appelle une attention soutenue mais se redresse par rapport à 2012. La profonde modernisation de la délivrance des titres, entamée en 2009, s’est poursuivie à un rythme soutenu en 2013. Après le quasi finalisation du déploiement d’AGRDREF bio, elle s’illustre par le déploiement de l’application informatique pour la mise en place d’un titre sécurisé de permis de conduire. Celle-ci vise à renforcer la lutte contre la fraude et témoigne des efforts importants fournis en la matière. L’exercice de la mission constitutionnelle de contrôle de légalité a été marqué par les réorganisations induites par la directive nationale d’orientation (DNO), qui centralise cette compétence au chef-lieu de département. Le déploiement de l’application ACTES permettant la dématérialisation de l’exercice du contrôle de légalité se poursuit et dépasse même l’objectif annuel.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2013 RAPPORT ANNUEL DE PERFORMANCES Programme n° 307 Administration territoriale 17 -->
 
 En 2013, l’objectif  révisé pour tenir compte de la complexité des dossiers est atteint pour l’indicateur portant sur l’action interministérielle (délai d’instruction des dossiers sur les installations classées pour la protection de l’environnement dits ICPE et loi sur l’eau) grâce à l’effort conjoint des préfectures et des services instructeurs. La réalisation de l’objectif démontre la forte implication de l’ensemble des préfectures dans la démarche de modernisation de l’action publique et de l’amélioration du service rendu à l’usager. Ces progrès sont rendus possibles par la mise en place d’une démarche participative et collaborative. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -420,7 +409,6 @@ En 2013, l’objectif  révisé pour tenir compte de la complexité des dossiers
 ### INDICATEUR 5.1 Taux de préfectures certifiées ou labellisées
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Administration territoriale Programme n° 307 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -465,7 +453,6 @@ Seules les visites périodiques de la commission de sécurité définies à l’
 Explication des valeurs cibles : la valeur cible 2013 fixée à 98% prend en compte l’objectif de qualité des visites et des imprévus liés aux crises qui peuvent retarder des commissions de sécurité.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 307 Administration territoriale 19 -->
 
 ### INDICATEUR 1.3 : Niveau de préparation aux crises
 
@@ -489,7 +476,6 @@ Source des données : Préfectures /SDAT Mode de calcul : 1er sous-indicateur Ce
 La sécurité nationale constitue une priorité pour les préfectures qui assurent un volume de travail croissant en ce domaine. Les indicateurs présentés se concentrent sur les problématiques de réduction de la vulnérabilité aux risques de sécurité civile, majeurs ou courants. Indicateur 1.1 : Taux de réalisation des plans communaux de sauvegarde pour les communes soumises à obligation légale Le taux de réalisation des PCS est en augmentation constante depuis 2005, avec une amplification de la dynamique depuis 2009 qui traduit les efforts conjoints des préfectures (actions incitatives des préfets et sous-préfets, mise en place de missions d’appui dans certains départements), et de la direction générale de la sécurité civile et de la gestion des crises (DGSCGC). Le PCS constitue un élément de planification communale indispensable à la préparation de crise, fonctionnant en synergie avec la planification ORSEC réalisée par l’Etat. Cette valeur ambitieuse témoigne de la forte mobilisation des préfets en la matière. L’adoption d’un PCS est formalisée par un arrêté du maire. Le taux d’élaboration dépend néanmoins très souvent de l’accompagnement proposé par les services préfectoraux qui sensibilisent les maires à l’adoption du PCS, apportent un appui méthodologique et veillent à la cohérence du plan avec le dispositif ORSEC départemental. Indicateur 1.2 : Taux d’établissement recevant du public soumis à obligation de contrôle visités par la commission de sécurité En matière de prévention des risques  et de panique dans les ERP, le bilan demeure positif avec un résultat de 95 % des taux d’établissements  soumis à l’obligation de contrôle visités par la commission de sécurité. En effet, la valeur pour 2013 reste très proche de l’objectif  de 98 % mais demeure tributaire notamment des possibilités de recruter des préventionnistes au sein des services départementaux d’incendie et de secours (SDIS). La DGSGC poursuit son effort de rehaussement de l’attractivité de ce métier en visant à organiser un véritable processus qualifiant. Indicateur 1.3 : Niveau de préparation aux crises Le taux d’exercices de sécurité civile réalisés dans les délais réglementaires sur les sites soumis à PPI marque cette année une forte amélioration par rapport à 2012, même  l’objectif cible de 90 % n’est pas atteint. Certains départements ont rencontré des difficultés d’organisation en lien avec le nombre importants d’établissements industriels concentrés dans un site unique. S’agissant du taux de préfectures ayant activé leur centre opérationnel départemental au moins 12 jours dans l’année, l’objectif a finalement atteint le taux prévu en PAP 2013 de 70 %. Ce résultat illustre la forte activité opérationnelle en 2013 des services qui ont activé leur COD plus fréquemment  que pour les seuls exercices  programmés en application de la circulaire  DGSCGC  du 19 mars 2013 portant politique nationale des exercices. S’agissant des PPI, la prévision a été fixée à 90 % afin de permettre la diminution des stocks de sites devant faire l’objet d’exercice de sécurité. Il faut noter que certains départements sont dotés de nombreux sites soumis à ces exercices ce qui rend difficile la réalisation de la totalité des exercices sur un an. OBJECTIF n° 2 : Optimiser les conditions de délivrance de titres fiables et l’efficience des services de délivrance de titres
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Administration territoriale Programme n° 307 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 ### INDICATEUR 2.1 : Taux de dossiers de fraude documentaire détectés par les préfectures
 
@@ -529,7 +515,6 @@ Commentaires techniques
 Sources des données : ANTS
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 307 Administration territoriale 21 -->
 
 Cet indicateur permet de mesurer l’efficacité de l’ANTS et des services des préfectures, et la qualité du service rendu à l’usager sur les titres impactés par la mise en place de nouvelles procédures. Le premier sous-indicateur est consacré aux opérations d’immatriculation et couvre le périmètre lié à l’activité de l’ANTS depuis la validation de la demande de production du titre enregistrée dans le système d’immatriculation des véhicules (SIV) jusqu’à la date de distribution du titre à l’usager. Le deuxième sous-indicateur a un périmètre plus large et mesure le pourcentage de passeports biométriques délivrés dans un délai de 15 jours. Le délai de mise à disposition court depuis la réception de la demande du titre par les services de la préfecture jusqu'à sa production et son acheminement. Explication des valeurs cibles : les valeurs cible 2013 et 2015 concernant le pourcentage de passeports biométriques délivrés dans un délai de 15 jours correspondent à un niveau de qualité jugé satisfaisant par les usagers dans le cadre des dernières enquêtes de satisfaction. Les valeurs cibles 2013 et 2015 pour le délai de production des cartes grises par l’ANTS sont maintenues à 3 jours.
 
@@ -538,7 +523,6 @@ Cet indicateur permet de mesurer l’efficacité de l’ANTS et des services des
 L’année 2013 a été dense pour les métiers de délivrance des titres qui constituent une activité essentielle des préfectures en tant qu’elle recouvre des enjeux d’exercice de droits pour les usagers et de garantie de l’identité. Le déploiement de l’application pour la délivrance des permis de conduire sécurisés au format européen s’est traduit par une modification du processus de délivrance qui a généré un  fort afflux des usagers au guichet. Parallèlement, l’effort d’externalisation de la délivrance des cartes grises s’est poursuivi en direction des professionnels de l’automobile. Aussi, dans ce contexte, les résultats sont tout-à-fait probants. Depuis la mise en place du Système d’immatriculation des véhicules (SIV) en 2009, l’indicateur utilisé mesure le délai moyen de traitement en temps réel de toutes les opérations traitées au guichet au cours de la journée, qu’elles donnent lieu à délivrance ou non d’un certificat provisoire d’immatriculation, dans le cadre de la nouvelle application. Plus de 50 % des immatriculations sont désormais effectuées par le réseau des professionnels et cette proportion tend à augmenter d’année en année. Les préfectures ayant atteint la cible fixée travaillent à maintenir dans la durée ce niveau d'excellence tout en améliorant la qualité du service qui ne peut se réduire au seul délai et en ayant une attention encore plus vigilante sur la lutte contre la fraude. Indicateur 2.1 : Taux de dossiers de fraude documentaire détectés par les préfectures La refonte des indicateurs qui jusqu’en 2012 recensaient non seulement les fraudes avérées mais également les suspicions de fraude, est apparue nécessaire afin de porter l’attention sur le niveau de fraude relevé par les services de délivrance de titres. L’indicateur recouvre toutes les productions de documents frauduleux produits en vue de l’obtention d’un titre d’identité, de séjour, de droit à conduire, d’immatriculation ou de tout autre titre. Les données statistiques 2013 révèlent les irrégularités détectées par les préfectures pendant une procédure de délivrance de titre. Pour 2013, l’objectif n’a pas été atteint. Plus les préfectures seront formées et sensibilisées, mieux elles détecteront les contrefaçons et falsifications (directes, ou pour obtention indue). Cependant, le nombre de fraudes avérées en valeur absolue est en légère augmentation (8103 dossiers) en 2013 par rapport à 2012 (8043 dossiers). Les titres les plus récemment sécurisés (passeports biométriques et certificats d’immatriculation) sont toujours ceux qui font l’objet de moins de détections de tentatives de fraudes. La sécurisation réduit les tentatives frauduleuses, même s’il est vraisemblable qu’il existe des effets reports de fraudes entre les titres et entre les modes opératoires des fraudeurs. La fraude semble se déplacer en amont et plus particulièrement sur les documents sources que sont les justificatifs d'état-civil et de domicile ou les certificats de conformité des véhicules. Indicateur 2.2 : Délais moyens de délivrance des titres On note une dégradation de cet indicateur. 75,1 % des passeports biométriques ont été mis à disposition dans le délai de moins de 15 jours alors que ce taux s’élevait à 82 % en 2012. Cette situation est la conséquence d’une recrudescence des demandes de passeports à laquelle les services ont dû faire face en 2013, qui a impacté négativement le délai de traitement des dossiers (+50 000 demandes par rapport 2012 pour environ 3 000 000 de titres délivrés en 2013). Par ailleurs, la polyvalence des agents les conduit à assurer également l’instruction des dossiers CNI. Néanmoins, pour continuer à tendre vers l’objectif fixé, la méthode LEAN qui vise à  optimiser les processus de production en les débarrassant de toutes les tâches superflues ou obsolètes a été engagée dans l’ensemble des structures. S’agissant du délai de traitement de délivrance des cartes grises par l’ANTS, l’objectif est atteint. Ce délai est constant et a même tendance à diminuer légèrement en 2013 (2,91 jours) par rapport à 2012 (3 jours). Il convient de noter que la part de l’externalisation vers les professionnels de l’automobile tend également à augmenter. OBJECTIF n° 3 : Moderniser et rationaliser le contrôle de légalité
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Administration territoriale Programme n° 307 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 ### INDICATEUR 3.1 : Taux de contrôle des actes prioritaires reçus en préfecture
 
@@ -569,14 +553,12 @@ Commentaires techniques
 Cet indicateur mesure la part des actes des collectivités territoriales de leurs établissements publics locaux (EPL) et des EPCI reçus par les préfectures et sous-préfectures, télétransmis via l’application ACTES. Cette application est progressivement déployée sur l’ensemble du territoire. Fin 2011, 12 100 collectivités territoriales, EPCI et (EPL) étaient raccordés à ACTES (source DGCL). A la fin du premier trimestre 2012, le nombre d’établissements raccordés se monte à 13 329. Le sous-module ACTES Budgétaires est déployé au niveau national depuis le 1er janvier 2012. A la fin du premier semestre 2012, 2 682 maquettes budgétaires ont été réceptionnées par 82 préfectures de la part de 672 collectivités et établissements publics locaux émetteurs. L’indicateur du « taux d’actes télétransmis par ACTES » a été adapté pour le PAP 2013 pour prendre en compte les maquettes budgétaires télétransmises en complément des budgets déjà transmis sur l’application ACTES. La valeur de cet indicateur de télétransmission, renseigné annuellement pour cause de fluctuations saisonnières, correspond à la moyenne nationale des résultats départementaux.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 307 Administration territoriale 23 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Le contrôle de légalité est une mission essentielle confiée aux préfets par l’article 72 de la Constitution. Il est la garantie d’une même application de la loi, par les collectivités locales, sur l’ensemble du territoire. La réforme de l’administration territoriale de l’Etat a validé trois orientations majeures sur l’évolution du contrôle de légalité : le recentrage du contrôle sur les actes présentant des enjeux majeurs (commande publique, urbanisme et environnement notamment), la centralisation du contrôle de légalité en préfecture et la dématérialisation via le système d’information « ACTES » dans le but de développer la télétransmission des actes. Indicateur 3.1 : Taux de contrôle des actes prioritaires reçus en préfecture Les actes considérés comme prioritaires ne représentent que 19 % du volume reçu mais 78 % des actes contrôlés. Le taux de contrôle des actes prioritaires a atteint 93 %, alors que l’objectif était fixé à 100 %. Ce résultat est stable puisqu’en 2012, le taux était de 91,7 %. La circulaire du 25 janvier 2012 relative à la définition nationale des actes prioritaires ainsi que la circulaire du 2 mars 2012 relative aux axes prioritaires du contrôle de légalité en matière de fonction publique territoriale ont conduit certaines préfectures à ajuster en cours d’exercice leur stratégie de contrôle, soit en resserrant, soit en élargissant le périmètre de leurs actes prioritaires. Par ailleurs, la mise en œuvre des schémas départementaux de coopération intercommunale a amené les services en charge du contrôle de légalité à examiner avec attention les actes d’organisation et de fonctionnement des structures intercommunales, ce qui a contribué à inclure parmi les priorités un nombre plus important d’actes. Ces deux facteurs peuvent expliquer que le taux de contrôle n’ait pas augmenté entre 2012 et 2013. Cependant, l’objectif est  de tendre vers un contrôle exhaustif des actes prioritaires en 2014. Indicateur 3.2 : Taux d’actes télétransmis par l’application ACTES La dématérialisation des procédures de contrôle de légalité constitue un facteur de modernisation dans l’exercice de la mission de conseil et de contrôle de légalité que les préfectures exercent sur les collectivités territoriales, les établissements publics locaux et les établissements publics de coopération intercommunale. La poursuite du déploiement du programme ACTES est un levier majeur de ce processus. Le résultat obtenu en 2013 pour cet indicateur (33,7 %) est supérieur à l’objectif fixé et actualisé (28 %) pour 2013. Cette progression, plus rapide que prévue, du nombre d'actes télétransmis est en lien étroit avec l'augmentation importante, sur la même période, du nombre de collectivités raccordées. La dématérialisation des procédures s’accélère  et est désormais bien ancrée dans les relations entre les préfectures et les collectivités locales y compris dans certains départements très ruraux. Les préfectures ont désigné des chargés de mission pour accompagner les collectivités dans le déploiement et l’appropriation de l’outil. Le nombre d’actes télétransmis est passé de 598 163 en 2009, à 815 393 en 2010, 1 161 543 en 2011, 1 447 592 en 2012 pour atteindre 1 778 194 en 2013. Il a donc connu une variation positive de 22,83 % entre 2012 et 2013. Explication des valeurs cibles : la progression de cet indicateur, qui ne peut être linéaire, dépend de la volonté des collectivités d’adhérer à l’application ACTES mais surtout de l’engagement des préfectures qui ont la possibilité d’accélérer le mouvement de raccordement au travers de la décision de faire signer au préfet une convention de raccordement avec les émetteurs potentiels.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Administration territoriale Programme n° 307 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 ### OBJECTIF n° 4 : Améliorer la coordination des actions interministérielles
 
@@ -615,14 +597,12 @@ Source des données : Préfectures / SDAT
 Cet indicateur mesure le pourcentage de préfectures labellisées ou certifiées par rapport au nombre total de préfectures. Il ne porte plus sur l’intégralité des sites (préfectures, sous-préfectures) mais est prioritairement centré sur les préfectures et hauts-commissariats.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 307 Administration territoriale 25 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Depuis le 1er juillet 2013, l’ensemble des préfectures de métropole et des hauts-commissariats ont reçu le label Marianne ou Qualipref (43 préfectures et hauts-commissariats sous Label Marianne, 61 sous label Qualipref) par un organisme certificateur extérieur. La labellisation traduit la reconnaissance par un tiers de la capacité d’une préfecture à garantir durablement un niveau défini de qualité d’accueil et de service. Les sites se sont engagés massivement dans le référentiel Qualipréf dédié au réseau territorial comprenant des engagements sur l’accueil général mais aussi des modules métiers. L’engagement des préfectures dans les démarches qualité est très fort et les résultats sont mesurables. En effet, le dernier baromètre public de l’accueil diffusé a souligné l’excellence du réseau puisqu’il le place en tête des différents réseaux évalués après avoir constaté en 2010, 2011 et 2012 une amélioration  constante des résultats. En 2014, le label Qualipref évoluera pour prendre en compte la stratégie numérique du ministère de l’Intérieur telle que définie dans le programme ministériel de modernisation et de simplification (co-marquage [diffusion de l’information légale], prise de rendez-vous en ligne…..). Ainsi, pour toute labellisation, s’ajoutera au socle commun de l’accueil général, un socle commun numérique.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Administration territoriale Programme n° 307 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -673,7 +653,6 @@ Depuis le 1er juillet 2013, l’ensemble des préfectures de métropole et des h
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 307 Administration territoriale 27 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -720,7 +699,6 @@ Consommations sur le titre 4 : 61
 Consommations sur le titre 4 : 61
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Administration territoriale Programme n° 307 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -740,7 +718,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 307 Administration territoriale 29 -->
 
 <!-- tableau id=p029-t236 pages=29 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -773,7 +750,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 (*) y.c. FDC et ADP
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Administration territoriale Programme n° 307 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 <!-- tableau id=p030-t237 pages=30 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -786,7 +762,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 307 Administration territoriale 31 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -833,7 +808,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Administration territoriale Programme n° 307 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 <!-- tableau id=p032-t163 pages=32 -->
 - **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -888,7 +862,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 307 Administration territoriale 33 -->
 
 <!-- tableau id=p033-t150 pages=33 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -899,7 +872,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -942,7 +914,6 @@ Hors Titre 2 : Par rapport au projet de loi de finances, la loi de finances int�
 - minoration de 0,2 M€ en AE et CP imputée sur l’action 5.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 307 Administration territoriale 35 -->
 
 ### MODIFICATIONS DE MAQUETTE
 
@@ -985,7 +956,6 @@ Les ressources complémentaires ouvertes en cours de gestion (hors rattachements
 - 0,1 M€ en AE et CP dans le cadre du décret de transfert n° 2013-1047 du 22 novembre 2013 correspondant à la participation au titre de l’année 2011 du programme 215 « Conduite et pilotage des politiques de l’agriculture » aux coûts relatifs au fonctionnement des centres de services partagés interministériels (CSPI).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 A contrario, les ressources du programme ont été diminuées des montants suivants :
 
@@ -1028,7 +998,6 @@ Titre 2 Les crédits de titre 2 du programme ont été abondés des crédits sui
 - 2,4 M€ en AE et 2,3 M€ en CP de fonds de concours et attributions de produits divers en raison de rattachements tardifs.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 307 Administration territoriale 37 -->
 
 ### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
@@ -1071,7 +1040,6 @@ Précisions méthodologiques
 Le programme est doté d’un plafond d’emplois initial de 27 756 ETPT (LFI), dont 589 hauts fonctionnaires, 22 205 personnels administratifs et 4 962 personnels techniques. Au cours de l’exercice, ce plafond a été porté à 27 842 ETPT compte tenu de la compensation au titre des délégués du préfet (+86 ETPT obtenus par décret de transfert n°2013-889 du  5 novembre 2013).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 Les mesures de transfert (-49 ETPT) correspondent à : - +5 ETPT en provenance de l’ASP (Agence de services et de paiement). Il s’agit d’agents mis à disposition des préfectures et qui suite à leur intégration dans la fonction publique vont être détachés au ministère de l’intérieur. - -41 ETPT au titre de la constitution de pôle d’expertise et de services (PESE) dans le cadre de l’opérateur national de paie (ONP) (programme 176 « Police nationale ») ; - -2 ETPT au titre de la création de la sous-direction du pilotage des services déconcentrés à la DSAF (programme 129 « Coordination du travail gouvernemental ») ; - -2 ETPT au titre de l’agence nationale de la sécurité des systèmes d’information (ANSSI) (programme 129 « Coordination du travail gouvernemental ») ; - -1 ETPT au titre de la contribution au financement du projet de réseau interministériel de l'Etat (RIE) (programme 129 « Coordination du travail gouvernemental ») ; - -1 ETPT au titre de la prévention de la corruption (programme 310 « Conduite et pilotage des politiques de la justice ») ; - -4 ETPT au titre du transfert au syndicat des transports d’Ile de France (STIF) de la compétence en matière de plan de déplacement urbains, d’organisation et de fonctionnement des transports scolaires ainsi que de remboursement des frais de déplacement des élèves et étudiants handicapés ; - -2 ETPT au titre du transfert à la ville de Paris des services de l’Etat en charge de la compétence en matière de délivrance des autorisations de changements d’usage des locaux destinés à l’habitation ; - -1 ETPT au titre du transfert de la compétence « urbanisme, construction, habitation et logements » à la collectivité de Saint Martin. Une première correction technique à hauteur de +71 ETPT correspond à la prise en paye, en gestion 2013, sur le programme 307, compte tenu de la nature de leurs fonctions, de 90 personnels initialement portés par le programme 216 « Conduite et pilotage des politiques de l’intérieur ». Une seconde correction technique a permis de rectifier la catégorisation erronée de 5 ETPT transférés au titre de la compensation des délégués du préfet qui avaient été identifiés à tort comme des personnels techniques alors que l’ensemble de ces effectifs appartiennent à la catégorie des personnels administratifs. Le solde de +350 ETPT s’explique essentiellement par le comblement de la vacance connue en 2012 (327 ETPT). Cette situation correspond à une saturation du plafond d’emplois. En effet après prise en compte du transfert de 86 ETPT correspondant aux délégués du préfet, la vacance annuelle constatée s’élève à 84 ETPT.
 
@@ -1088,7 +1056,6 @@ Les mesures de transfert (-49 ETPT) correspondent à : - +5 ETPT en provenance d
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 307 Administration territoriale 39 -->
 
 <!-- tableau id=p039-t149 pages=39 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -1139,7 +1106,6 @@ Au sein des préfectures chef-lieu de région, y compris l’Ile-de-France, 904 
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 La ventilation par action des ETPT inscrits au programme « Administration territoriale » est fondée sur les données de l’outil ANAPREF de comptabilité analytique des préfectures. Celui-ci permet de ventiler les effectifs par action à partir des missions et des fonctions logistiques. L'action n°5 ne comprend que les personnels des Hauts-commissariats et des représentations de l’État outre-mer (COM) intégrés au programme « Administration territoriale » en 2008. Les dépenses relatives aux collectivités d’outre-mer sont gérées dans leur totalité sur l’action n°5.
 
@@ -1176,7 +1142,6 @@ L’indicateur gérant-géré est présenté pour l’ensemble du ministère de 
 La catégorie « Rebasage de dépenses au profil atypique – hors GIPA » correspond à la consommation des crédits FEDER (8,8 M€), au transfert entrant des délégués du préfet (obtenu par décret de transfert n°2013-889 du 5 novembre 2013, 3,5 M€) et au regroupement fonctionnel (prise en paye en mars 2013 de 90 personnels initialement portés par le programme 216 « conduite et pilotage des politiques de l’intérieur », 4,6 M€). La catégorie « Autres variations des dépenses de personnel » correspond aux variations des prestations sociales et allocations diverses (5,3 M€), au paiement des jours CET (3 M€) et aux indemnités liées à la résidence et à la mobilité (0,1 M€).
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 307 Administration territoriale 41 -->
 
 <!-- tableau id=p041-t135 pages=41 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -1221,7 +1186,6 @@ L’écart résulte principalement : - du report de deux mesures statutaires :
 -+1 % pour les personnels de catégorie A pour une prévision de +2,5 % - +2 % pour les personnels de catégories B et C  pour une prévision de +2,5 %.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### GLISSEMENT VIEILLESSE-TECHNICITÉ
 
@@ -1263,7 +1227,6 @@ Les dépenses de prestations sociales (5,26 M€) sont conformes à la prévisio
 Les crédits de l’action sociale (hors titre 2) au profit des agents relevant de l’administration territoriale sont portés principalement par le programme 216 « Conduite et pilotage des politiques de l’intérieur ». 3,23 M€ ont également été exécutés sur le programme 307 au titre des subventions aux œuvres et aux arbres de noël.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 307 Administration territoriale 43 -->
 
 <!-- tableau id=p043-t170 pages=43 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1299,7 +1262,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2013 + reports 2012 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1324,7 +1286,6 @@ Le montant des CP hors titre 2 consommés en 2013 est de 251,35 M€, dont 31,14
 - le marché AFNOR (0,07 M€) - les dépenses informatiques du PNI (0,68 M€).
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 307 Administration territoriale 45 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1363,7 +1324,6 @@ Les crédits de l’action 2 votés en LFI sont de 11,66 M€ en AE et en CP aux
 - de 1,15 M€ en AE suite à une erreur du centre de prestations financières. Ces AE ont été récupérées par voie de reports des crédits de 2013 sur 2014.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1393,7 +1353,6 @@ En titre 3 de l’action 2, la LFI prévoyait 11,66 M€ en AE et en CP pour une
 Aucun crédit n’est inscrit en titre 5 de l’action 2 en LFI. L’exécution s’élève à -0,02 M€ en AE et 0,33 M€ en CP. Les dépenses pour immobilisations corporelles résultent d’imputations erronées. Les dépenses pour immobilisations incorporelles sont destinées à la CNI. Les prévisions de fonds de concours ont été inscrites par erreur sur l’action 2. En effet, ces crédits destinés aux travaux immobiliers réalisés pour l’aménagement des accueils pour la délivrance des titres doivent être imputés sur l’action 5 en raison du changement de référentiel à compter du 1er janvier 2013.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 307 Administration territoriale 47 -->
 
 <!-- tableau id=p047-t150 pages=47 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1440,7 +1399,6 @@ La sur-exécution des crédits s’explique par :
 - le rattachement de fonds de concours européens, – le rattachement des fonds de concours et attributions des produits « divers » (vente de véhicules, frais d’inscription à l’examen de taxi, etc.), – le redéploiement des crédits de l’action 2 vers l’action 4 pour faire face aux dépenses indispensables au bon exercice des missions (fonctionnement du parc automobile).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1484,7 +1442,6 @@ En titre 5 de l’action 4, la LFI prévoyait 3,72 M€ en AE et en CP pour une 
 Les crédits transférés aux entreprises concernent le versement de crédits à des entreprises au titre du FEDER. Il s’agit d’imputations erronées. Les crédits transférés aux collectivités territoriales concernent le remboursement par l’Etat de dépenses de sécurité engagées par des communes lors du rassemblement évangélique « Vie et Lumière ». Les crédits transférés aux autres collectivités concernent l’attribution de subventions au titre du FEDER.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 307 Administration territoriale 49 -->
 
 <!-- tableau id=p049-t147 pages=49 -->
 - **Titre** : ACTION n° 05 : Animation et soutien du réseau
@@ -1520,7 +1477,6 @@ Les crédits de l’action 5 votés en LFI sont de 160,80 M€ en AE et 172,94 M
 En titre 3 de l’action 5, la LFI prévoyait 123,44 M€ en AE et 122,80 M€ en CP pour une exécution de 129,50 M€ en AE et 131,59 M€ en CP. La sur-exécution s’explique par les reports et rattachement de fonds de concours 6,06 M€ en AE et 8,79 M€ en CP, indispensables à la couverture des dépenses nécessaires au fonctionnement des préfectures et sous-préfectures.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 Ces dépenses s’exécutent de la façon suivante :
 
@@ -1555,7 +1511,6 @@ En titre 5 de l’action 5, la LFI prévoyait 37,35 M€ en AE et 50,14 M€ en 
 NG, travaux de câblage dans le Val de Marne et Alpes-Maritimes ainsi que renouvellement de l’autocommutateur d’e la préfecture de Châteauroux…) et le renouvellement du parc informatique des préfectures (investissement déconcentré hors PNI).
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 307 Administration territoriale 51 -->
 
 <!-- tableau id=p051-t150 pages=51 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1571,7 +1526,6 @@ Les crédits transférés aux collectivités territoriales relèvent d’imputat
 - le versement de subventions à des associations au titre de l’action sociale (0,06 M€), – le versement de subventions à des organismes de formation (0,01 M€), – le remboursement au territoire de Wallis et Futuna à des dépenses communes liées aux logements des expatriés (0,01 M€).
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Administration territoriale Programme n° 307 OPÉRATEURS PLR 2013 -->
 
 ## OPÉRATEURS
 
@@ -1603,7 +1557,6 @@ En 2012, le montant de la subvention pour charges de service public qui s’él�
 (1) La réalisation 2012 reprend la présentation du RAP 2012. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2013 fait référence aux plafonds votés en Loi de finances initiale 2013 ou, le cas échéant, en Loi de finances rectificative 2013.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2013 OPÉRATEURS Programme n° 307 Administration territoriale 53 -->
 
 <!-- tableau id=p053-t150 pages=53 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -1617,7 +1570,6 @@ En 2012, le montant de la subvention pour charges de service public qui s’él�
 (*) Source : plafond voté en LFI 2012 ou le cas échéant en LFR pour la prévision et RAP 2012 pour la réalisation
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Administration territoriale Programme n° 307 OPÉRATEURS PLR 2013 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -1656,7 +1608,6 @@ Enfin, l’ANTS ayant contribué en 2011 à la mise en place des instructions in
 Le contrôle interne comptable et financier (CICF) : conformément à la circulaire du 1er juin 2011, l’ANTS met en œuvre la démarche de contrôle interne comptable et financier (CICF). L’établissement a établi une cartographie des risques comptable et financier et un plan d’action pluriannuel qui ont été présentés au conseil d’administration du 26 octobre 2012 et actualisés en 2013. Les points importants relevés dans la cartographie des risques ont fait l’objet d’une correction et/ou d’une attention particulière pour les diminuer.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2013 OPÉRATEURS Programme n° 307 Administration territoriale 55 -->
 
 L’absence d’agent comptable à temps plein pour une grande partie de l’exercice 2013 n’a pas permis d’approfondir ce dossier qui doit être mis en place conjointement. L’année 2014 devrait permettre de compléter le dossier existant.
 
@@ -1699,7 +1650,6 @@ Les crédits inscrits en versement de subventions pour charges de service public
 (1) voté
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Administration territoriale Programme n° 307 OPÉRATEURS PLR 2013 -->
 
 <!-- tableau id=p056-t131 pages=56 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -1733,7 +1683,6 @@ Avertissement
 Les montants prévisionnels sont issus du budget initial de l’opérateur.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2013 OPÉRATEURS Programme n° 307 Administration territoriale 57 -->
 
 <!-- tableau id=p057-t137 pages=57 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -1749,7 +1698,6 @@ Les montants prévisionnels sont issus du budget initial de l’opérateur.
 (1) La réalisation 2012 reprend la présentation du RAP 2012. (2) La prévision 2013 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2013 ou, le cas échéant, en Loi de finances rectificatives 2013.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Administration territoriale Programme n° 307 ANALYSE DES COÛTS PLR 2013 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1816,7 +1764,6 @@ déconcentrées
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2013 ANALYSE DES COÛTS Programme n° 307 Administration territoriale 59 -->
 
 ### MOUVEMENTS DE CRÉDITS IMPACTANT LE PROGRAMME
 
@@ -1851,7 +1798,6 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Administration territoriale Programme n° 307 ANALYSE DES COÛTS PLR 2013 -->
 
 <!-- tableau id=p060-t134 pages=60 -->
 - **Unité** : (en milliers d’euros)
@@ -1893,7 +1839,6 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 D’un point de vue méthodologique, les règles et conventions adoptées lors de la préparation du RAP 2013 du programme « Administration territoriale » se caractérisent par leur stabilité par rapport à celles qui ont été retenues au titre de la LFI 2013. Les résultats obtenus après déversements externes sont, pour l’ensemble du programme, conformes en proportion aux prévisions et reflètent globalement, comme indiqué dans les résultats après ventilation interne, l’évolution des ressources disponibles par rapport aux prévisions. Le montant du programme « Administration territoriale » en dépenses complètes s’établit à 2 024,9 M€ après prise en compte de l’ensemble des déversements et des transferts en cours de gestion 2013, soit une baisse de 0,1 % par rapport au montant des dépenses complètes en 2012.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2013 ANALYSE DES COÛTS Programme n° 307 Administration territoriale 61 -->
 
 ### DÉPENSES SUR LES TRANSFERTS DE CRÉDITS
 
@@ -1936,7 +1881,6 @@ L'objectif constitutionnel de transparence et de qualité des comptes publics a 
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Administration territoriale Programme n° 307 ANALYSE DES COÛTS PLR 2013 -->
 
 <!-- tableau id=p062-t123 pages=62 -->
 - **Unité** : (en milliers d’euros)
@@ -1982,7 +1926,6 @@ D’un point de vue méthodologique, les ventilations internes et externes ont �
 Le coût complet du programme « Administration territoriale » après prise en compte de l’ensemble des déversements et des transferts en gestion s’élève à 2 086,1 M€ au terme de l’exécution 2013, soit une augmentation de 3,3 % par rapport à 2012.
 
 <!-- p. 63 -->
-<!-- entete-page: PROGRAMME 232 -->
 
 # Vie politique, cultuelle et associative
 
@@ -2001,7 +1944,6 @@ Le coût complet du programme « Administration territoriale » après prise en 
 <!-- /sommaire -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Vie politique, cultuelle et associative Programme n° 232 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2014,7 +1956,6 @@ Le coût complet du programme « Administration territoriale » après prise en 
 Le ministère de l’intérieur a pour mission de garantir l’exercice des droits des citoyens dans le domaine des élections, de la vie associative et de la liberté religieuse. Les crédits nécessaires à l’exercice de ces missions sont portés par le programme « Vie politique, cultuelle et associative ». En ce qui concerne les élections, le ministère de l’intérieur est tenu de garantir aux électeurs l’égalité et le secret de leur vote et de permettre à tout citoyen respectant les critères d’éligibilité de se présenter aux élections et de mener sa campagne électorale dans le respect du principe d’égalité de traitement des candidats. Le respect de ces principes à valeur constitutionnelle guide toutes les étapes de l’organisation matérielle des élections, de la prise des candidatures par les préfectures à l’envoi de la propagande électorale aux électeurs et à la tenue des bureaux de vote. Le coût des élections pouvant varier entre 86 M€ pour les élections cantonales et plus de 200 M€ pour une élection présidentielle, il est en outre nécessaire de s’attacher à organiser les scrutins au meilleur coût. C’est cet objectif qui est assigné au responsable de programme dans le cadre de la gestion budgétaire des crédits électoraux. Malgré l’absence de scrutin d’ampleur nationale en 2013, le même objectif d’efficience dans l’utilisation des crédits a été fixé aux services en charge de l’organisation des élections partielles et des élections territoriales en Polynésie française. Outre l’organisation des élections, le ministère participe également au financement de la vie politique, en répartissant et attribuant l’aide publique aux partis politiques et en procédant au remboursement des dépenses de campagne des candidats. D’un montant de 76,3 M€, l’aide publique aux partis contribue à la transparence financière de la vie politique. Le montant des remboursements des dépenses de campagne pour les élections organisées en 2012 s’élève à 29 M€ pour les élections législatives et 34,8 M€ pour l’élection présidentielle. La Commission nationale des comptes de campagne et des financements politiques (CNCCFP), dont les crédits de fonctionnement sont inscrits sur le programme, détient également un rôle déterminant dans l’exercice de la vie démocratique. Cette autorité administrative indépendante, créée par la loi du 15 janvier 1990 relative à la limitation des dépenses électorales et à la clarification du financement des activités politiques, contrôle en effet que les candidats aux élections et les partis politiques respectent bien les dispositions relatives à la transparence financière de la vie politique. L’objectif assigné à la CNCCFP de faire paraître les comptes des partis politiques au Journal Officiel dans les six mois suivant leur dépôt a encore une fois été rempli puisque cette parution est intervenue dans un délai inférieur à six mois. Enfin, les missions qu’exerce le ministère de l’intérieur dans le cadre de la vie associative et cultuelle consistent principalement à s’assurer que les dispositions des lois du 1er juillet 1901 relative au contrat d’association et du 9 décembre 1905 relative à la séparation de l’Eglise et de l’Etat sont appliquées et respectées sur l’ensemble du territoire national. En Alsace et en Moselle, le ministère de l’intérieur est également en charge de l’application du régime concordataire au travers, notamment, de la nomination des ministres des cultes ou encore de l’entretien des bâtiments cultuels. La consommation des crédits immobiliers prévus à ce titre a continué à être optimale en 2013 afin qu’aucun retard n’intervienne dans les travaux de sécurisation et de remise aux normes des bâtiments.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2013 RAPPORT ANNUEL DE PERFORMANCES Programme n° 232 Vie politique, cultuelle et associative 65 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2027,7 +1968,6 @@ Le ministère de l’intérieur a pour mission de garantir l’exercice des droi
 ### INDICATEUR 2.1 Délai de traitement des comptes
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Vie politique, cultuelle et associative Programme n° 232 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2059,7 +1999,6 @@ Commentaires techniques
 Source des données : Ministère de l’intérieur (secrétariat général - direction de la modernisation et de l’action territoriale - bureau des élections et des études politiques). Commentaires : * le coût moyen de l’élection par électeur inscrit doit se comparer pour un même type d’élection ; * la part du coût de la propagande par électeur prend en compte : le coût de la mise sous pli (achat de matériel et travaux de manutention) et de l’envoi de la propagande électorale aux électeurs, ainsi que le montant des remboursements de la propagande électorale aux candidats. Précautions d’interprétation : La réalisation des indicateurs relatifs au coût des élections présidentielles et législatives de 2012 prennent en compte les dépenses réalisées en 2012 et en 2013 pour solder ces élections. Le coût moyen de l’élection par électeur inscrit sur les listes électorales pour les élections présidentielles et législatives de 2012 est inférieur au coût mentionné dans le rapport annuel de performances (RAP) pour l’année 2012. Les raisons de cet écart sont les suivantes : dans le RAP 2012, ont été prises en compte, pour ces deux élections, les dépenses réalisées en 2012 et les prévisions de dépenses à effectuer en 2013 pour solder les élections de 2012. Or les dépenses soldées en 2013 se sont avérées inférieures aux prévisions de dépenses prises en compte dans le RAP 2012. L’année 2013 se caractérise par l’absence d’organisation de scrutin national. Aucune cible n’est donc fixée pour 2013.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 232 Vie politique, cultuelle et associative 67 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -2084,12 +2023,10 @@ Source des données : Commission nationale des comptes de campagne et des financ
 L’objectif de la commission nationale des comptes de campagne et des financements politiques (CNCCFP) est de renforcer la transparence sur le financement de la vie politique au moyen d’une publication rapide et d’une analyse qualitative des comptes des partis politiques. A cette fin, la commission met en place des procédures internes pour assurer la publication des comptes au Journal Officiel dans des délais restreints, et assortit cette publication de notes d’observations issues de l’analyse des comptes déposés. La CNCCFP a transmis au Secrétariat général du gouvernement pour publication, le 26 décembre 2013, les comptes 2012 des partis politiques, soit 5 mois et 26 jours après la date limite de réception des comptes. La publication des comptes est intervenue au Journal Officiel du 22 janvier 2014. La CNCCFP a observé des délais légèrement supérieurs à ceux de l’année précédente (les comptes 2011 avaient été transmis au Secrétariat général du gouvernement le 5 décembre 2012 et publiés au Journal Officiel le 27 décembre 2012).
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Vie politique, cultuelle et associative Programme n° 232 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 Ce résultat s’explique par le nombre de dossiers à traiter, en nette augmentation par rapport à l’année précédente (378 en 2013 contre 318 en 2012). Dans ce contexte, et avec des moyens humains constants, la CNCCFP ne pouvait pas s’engager sur une réduction du délai de publication au Journal Officiel sans nuire à la qualité de l’instruction. En outre, des contraintes existent quant aux caractéristiques de la publication au Journal Officiel : la CNCCFP doit procéder à une publication « sommaire » qui exige un retraitement et une simplification de la présentation des comptes déposés, le document comprenant 780 pages contre 578 pages pour l’exercice précédent. Dans ces conditions, la Commission prévoit des moyens supplémentaires pour maintenir une transmission dans le délai cible de 5 mois. Afin de faciliter les modalités techniques de publication, les comptes des partis politiques ont été publiés pour la première fois dans l’édition des documents administratifs du Journal Officiel et non plus dans la série « Lois et Décrets » comme par le passé où seul l’avis relatif à la publication des comptes a fait l’objet d’une publication. Le choix de publier les comptes au sein de l’édition des documents administratifs n’a pas permis, pour des raisons techniques, de réduire de manière significative les délais de publication des comptes 2012 car s’agissant d’une première publication certaines contraintes techniques n’ont pu être traitées en amont de la transmission des fichiers pour publication. En revanche, ce choix de publication aura des conséquences positives en 2014 pour maintenir des délais raisonnables de publication des comptes malgré l’augmentation constante du nombre de partis politiques soumis à la loi du 11 mars 1988 relative à la transparence financière.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 232 Vie politique, cultuelle et associative 69 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2140,7 +2077,6 @@ Ce résultat s’explique par le nombre de dossiers à traiter, en nette augment
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Vie politique, cultuelle et associative Programme n° 232 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2183,7 +2119,6 @@ Ce résultat s’explique par le nombre de dossiers à traiter, en nette augment
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 232 Vie politique, cultuelle et associative 71 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -2203,7 +2138,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Vie politique, cultuelle et associative Programme n° 232 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 <!-- tableau id=p072-t236 pages=72 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2233,7 +2167,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 (*) y.c. FDC et ADP
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 232 Vie politique, cultuelle et associative 73 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2281,7 +2214,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2320,7 +2252,6 @@ Dans le cadre des discussions sur le projet de loi de finances pour 2013, le mon
 - 5 000 € de crédits hors titre 2 sur l’action 02 « Organisation des élections » - 10 000 € de crédits hors titre 2 sur l’action 05 « Vie associative »
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 232 Vie politique, cultuelle et associative 75 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -2345,7 +2276,6 @@ Décrets de transfert : Deux décrets de transfert ont été pris en 2013 au pro
 Réserve de précaution : La mise en réserve initiale des crédits de titre 2, à hauteur de 0,5 % des crédits inscrits en loi de finances initiale, s’élevait à 19 323 € en AE et en CP. La réserve de précaution a fait l’objet d’une annulation de 1 427 € dans le cadre de la loi n° 2013-1279 du 29 décembre 2013 de finances rectificative pour 2013. La mise en réserve initiale des crédits hors titre 2, à hauteur de 6 % des crédits inscrits en loi de finances initiale, s’élevait à 8,4 M€ en AE et 8,3 M€ en CP. En cours de gestion, la réserve de précaution a fait l’objet de d’une mise en réserve complémentaire d’un montant de 18,1 M€. Le décret d’avance n° 2013-1072 du 28 novembre 2013 est venu annuler 26,5 M€ en AE et 26,4 M€ en CP.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 Fongibilité asymétrique : L’exercice 2013 n’a pas nécessité le recours à des mouvements de fongibilité asymétrique sur le programme 232 « Vie politique, cultuelle et associative ». DÉPENSES DE PERSONNEL
 
@@ -2395,7 +2325,6 @@ En 2013, le programme 232 « Vie politique, cultuelle et associative » comporta
 Tous les ETPT du programme sont rattachés à l’activité de la Commission nationale des comptes de campagne et des financements politiques. La CNCCFP a consommé 34 ETPT en 2013.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 232 Vie politique, cultuelle et associative 77 -->
 
 Au cours de la gestion 2013, la CNCCFP a notamment terminé l’examen des comptes de campagne des candidats aux élections législatives de 2012 et procédé à l’examen des comptes des candidats aux élections partielles ayant eu lieu en 2013, ainsi qu’à des travaux d’expertise.
 
@@ -2433,7 +2362,6 @@ Le montant des crédits de titre 2 du programme 232 « Vie politique, cultuelle 
 En diminution par rapport à 2012, ce niveau de consommation des crédits de titre 2 s’explique en 2013 par : - le débasage de 31 M€ correspondant à l’organisation des élections présidentielle et législatives de 2012. La différence avec le montant de 38,7 M€ figurant dans le projet annuel de performances s’explique par le coût de l’externalisation des travaux de mise sous pli dans le cadre de ces élections et dont les dépenses ont été exécutées en crédits hors titre 2 ; - le rebasage sur la ligne « Autres » de 0,8 M€ consommés en 2013 sous forme d’indemnités pour travaux supplémentaires et d’indemnités de mise sous pli de la propagande électorale dans le cadre de l’organisation des élections partielles et des élections territoriales en Polynésie française (0,43 M€) et d’indemnités versées aux rapporteurs contractuels de la Commission nationale des comptes de campagne et des financements politiques chargés du contrôle des comptes de campagne des candidats (0,32 M€).
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 <!-- tableau id=p078-t137 pages=78 -->
 - **Titre** : CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
@@ -2467,7 +2395,6 @@ La baisse du taux de CAS Pensions des personnels civils employés dans les minis
 Les données relatives aux allocations pour perte d’emploi concernent, pour l’essentiel, les agents qui ont été recrutés pour des contrats courts de six à dix mois pour des tâches liées ou faisant suite au contrôle des comptes de campagne des candidats aux élections présidentielle et législatives. Ces personnes ayant terminé leur contrat pour la première partie en janvier 2013 et pour la seconde partie en février 2013, leur indemnisation a débuté à partir du mois de mars 2013.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 232 Vie politique, cultuelle et associative 79 -->
 
 <!-- tableau id=p079-t170 pages=79 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -2503,7 +2430,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2013 + reports 2012 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -2532,7 +2458,6 @@ Au 31 décembre 2013, les restes à payer s’élèvent à 8,7 M€. Ils corresp
 -pour 1,7 M€ à des AE engagées par les préfectures dans le cadre des marchés passés fin 2013 pour l’externalisation de la mise sous pli dans le cadre de l’organisation des élections européennes.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 232 Vie politique, cultuelle et associative 81 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2566,7 +2491,6 @@ Au 31 décembre 2013, les restes à payer s’élèvent à 8,7 M€. Ils corresp
 L’aide publique aux partis et groupements politiques s’inscrit dans le cadre de la mise en œuvre des lois n°88-227 du 11 mars 1988 et n°90-55 du 15 janvier 1990 sur le financement des partis politiques et des campagnes électorales. Ses modalités de calcul et de répartition sont exposées dans le projet annuel de performance 2013. Le montant inscrit dans la loi de finances pour 2013 au titre de l’aide publique (76,3 M€) a été affecté à parts égales entre les deux fractions composant la subvention : la première fraction répartie au prorata du nombre de suffrages obtenus lors des élections législatives de 2012 et la seconde fraction répartie proportionnellement au nombre de parlementaires rattachés à chacun des partis éligibles. Le montant effectivement versé aux partis et groupements politiques n’a toutefois été que de 70,1 M€, en raison de la modulation financière prévue à l’encontre des partis qui n’ont pas respecté les règles de parité fixées par la loi n° 2007-128 du 31 janvier 2007 lors du renouvellement général de l’Assemblée nationale en juin 2012 et dont le montant s’élève à 6,2 M€. La consommation de 6,9 M€ en crédits de fonctionnement résulte d’une erreur d’imputation comptable de la dépense, l’ensemble des crédits relatifs à l’aide publique étant consommés sous la forme de dépenses d’intervention.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 <!-- tableau id=p082-t147 pages=82 -->
 - **Titre** : ACTION n° 02 : Organisation des élections
@@ -2592,7 +2516,6 @@ Cette action ne compte pas d’effectifs, la masse salariale des agents concoura
 Les crédits de fonctionnement consommés en 2013 sont supérieurs de 17,3 M€ en AE et 17,6 M€ en CP aux montants inscrits en loi de finances initiale. Cet écart s’explique notamment par les reports obtenus en cours de gestion et destinés au remboursement forfaitaire des dépenses de campagne des candidats à l’élection présidentielle de 2012. Elections présidentielles de 2012 : Aucun crédit n’était inscrit à ce titre dans le projet annuel de performances pour 2013. Cependant, concernant les crédits de paiement, 36,6 M€ ont été dépensés en 2013 au titre des élections présidentielles de 2012 dont notamment : - 34,8 M€ pour le remboursement forfaitaire des dépenses de campagne des candidats à l’élection présidentielle de 2012.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 232 Vie politique, cultuelle et associative 83 -->
 
 Conformément à l’article 3 de la loi n°62-1292 du 6 novembre 1962 relative à l’élection présidentielle du Président de la république au suffrage universel, « le remboursement total ou partiel des dépenses retracées dans le compte de campagne n’est possible qu’après l’approbation définitive du compte », soit à l’issue du délai d’un mois laissé aux candidats pour effectuer un recours devant le Conseil Constitutionnel. Les décisions relatives aux comptes de campagne des candidats à l’élection présidentielle ne leur ayant été notifiées qu’à partir du 20 décembre 2012, aucun remboursement n’a pu intervenir sur l’exercice 2012 et les crédits nécessaires au paiement du remboursement forfaitaire des dépenses de campagne des candidats ont fait l’objet d’un report en gestion 2013. - 1,6 M€ pour le paiement de la campagne audiovisuelle. Elections législatives de 2012 : Par rapport aux 45,4 M€ inscrits dans le projet annuel de performances pour 2013, 30,4 M€ en CP ont été dépensés en 2013 au titre des élections législatives de 2012 dont notamment : - 28,6 M€ dans le cadre des remboursements forfaitaires des dépenses de campagne de dix candidats, conformément aux décisions rendues en 2013 par la Commission nationale des comptes de campagne et des financements politiques (CNCCFP). L’écart entre les crédits prévus en loi de finances initiale et les crédits consommés s’explique par le fait que le montant des remboursements forfaitaires versés au cours de la gestion 2012 a été plus important que prévu, la CNCCFP ayant été en mesure de rendre près de 36 % de ses décisions avant la fin de l’exercice, minorant de fait le montant des remboursements forfaitaires devant être effectués en 2013. - 1,4 M€ pour le paiement de la campagne audiovisuelle. Les autres dépenses de fonctionnement réalisées dans le cadre de l’organisation des élections se sont élevées à 8,1 M€ en AE et 5,1 M€ en CP dont : - 1,3 M€ en AE et CP dans le cadre de l’organisation d’élections partielles en 2013 : notamment deux élections législatives partielles en métropole et trois élections cantonales partielles ;
 
@@ -2611,7 +2534,6 @@ Conformément à l’article 3 de la loi n°62-1292 du 6 novembre 1962 relative 
 -0,4 M€ en AE et 0,2 M€ en CP consommés dans le cadre de la maintenance de l’application « Elections » et l’assistance à maitrise d’ouvrage pour la dématérialisation des volets de vote par procuration (0,04 M€ en AE et CP).
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 <!-- tableau id=p084-t150 pages=84 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -2645,7 +2567,6 @@ Les crédits d’intervention consommés en 2013 pour l’organisation des élec
 Les crédits inscrits au profit de la Commission nationale des comptes de campagne et des financements politiques (CNCCFP) dans le projet de loi de finances initiale pour l’année 2013 sur le titre 3 s’élevaient à 0,8 M€ en AE et 1,9 M€ en CP. Après prise en compte de la mise en réserve initiale, 0,7 M€ en AE et 1,8 M€ en CP ont été mis à disposition de la Commission en début de gestion 2013. Au 31 décembre 2013 à la suite de mouvements de crédits intervenus en cours de gestion, par redéploiement de crédits du programme, la dotation a été portée à 0,8 M€ en AE et 1,9 M€ en CP.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 232 Vie politique, cultuelle et associative 85 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2689,7 +2610,6 @@ Les dépenses de fonctionnement effectuées en 2013 correspondent à des dépens
 Les crédits d’investissement imputés sur cette action sont destinés à financer les travaux relevant de la responsabilité de l’Etat propriétaire des quatre implantations cultuelles des départements concordataires d’Alsace et de Moselle. Il s’agit des grands séminaires et palais épiscopaux de Metz et de Strasbourg.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 En 2013, 0,4 M€ en AE et CP ont été consommés dans le cadre de travaux de pérennisation du patrimoine (réfection de toitures et de menuiseries extérieures), de mise en sécurité (structurelles ou relevant de la réglementation incendie) et de mise en accessibilité (création d’un ascenseur).
 
@@ -2724,7 +2644,6 @@ Les crédits d’intervention consommés en 2013 sur cette action correspondent 
 Les crédits de fonctionnement de l’action 5 sont destinés à la maintenance du répertoire national des associations (RNA), système d’information national contenant les données relatives à l’ensemble des associations déclarées dans les départements où s’appliquent les dispositions de la loi du 1er juillet 1901 et de son décret d’application. En 2013, la maintenance du RNA n’a pas nécessité d'achat ou d'intervention de prestataire de service.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 232 Vie politique, cultuelle et associative 87 -->
 
 <!-- tableau id=p087-t150 pages=87 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -2747,7 +2666,6 @@ L’application « e-création », qui permet de déclarer la création d’une 
 Les dépenses d’intervention effectuées en 2013 sur cette action correspondent à des subventions versées dans le cadre de la réserve parlementaire.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Vie politique, cultuelle et associative Programme n° 232 ANALYSE DES COÛTS PLR 2013 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2772,7 +2690,6 @@ L’analyse des coûts (art.27 de la LOLF) présente les dépenses et les coûts
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2013 ANALYSE DES COÛTS Programme n° 232 Vie politique, cultuelle et associative 89 -->
 
 ### MOUVEMENTS DE CRÉDITS IMPACTANT LE PROGRAMME
 
@@ -2821,7 +2738,6 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Vie politique, cultuelle et associative Programme n° 232 ANALYSE DES COÛTS PLR 2013 -->
 
 <!-- tableau id=p090-t143 pages=90 -->
 - **Titre** : TABLEAU DE SYNTHÈSE DES RÉSULTATS
@@ -2854,7 +2770,6 @@ Le transfert du ministère de l’intérieur vers le ministère des affaires ét
 Sur le total du programme, les écarts observés entre les dépenses directes exécutées et la prévision, et les écarts observés après ventilation interne, reflètent l’évolution des ressources budgétaires disponibles (mises en réserve effectuées, tant en titre 2 qu’en hors titre 2, mouvements de crédits ayant affecté les dotations des programmes en cours d’année). Les écarts entre les dépenses 2012 et 2013 résultent essentiellement de la nature des élections organisées dans l’année : présidentielles et législatives en 2012 - élections partielles en 2013.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2013 ANALYSE DES COÛTS Programme n° 232 Vie politique, cultuelle et associative 91 -->
 
 ### PRÉSENTATION DES COÛTS COMPLETS
 
@@ -2913,14 +2828,12 @@ Sont présentés ci-après, les éléments du programme qui illustrent la dimens
 Commentaire : l’augmentation des dotations aux amortissements sur l’exercice 2013 peut trouver une explication dans le renouvellement du parc des immobilisations corporelles et incorporelles.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Vie politique, cultuelle et associative Programme n° 232 ANALYSE DES COÛTS PLR 2013 -->
 
 ### ANALYSE DES COÛTS COMPLETS DES ACTIONS DE POLITIQUE PUBLIQUE
 
 La comptabilité d’analyse des coûts en charges a été réalisée à partir des données de la comptabilité générale relatives aux charges. Les montants repris correspondent aux soldes nets des comptes de classe 6 de l’exercice après prise en compte des charges calculées rattachées à l’exercice 2013, dotations aux amortissements et aux provisions, charges à payer et les charges constatées d’avance : - Les dotations aux provisions de l’exercice ont été prises en compte avec déduction des reprises. Les charges à payer ont été intégrées au niveau de chaque action. Les charges constatées d’avance ont été déduites puisqu’elles seront rattachées à l’exercice 2014 ; - Les investissements comptabilisés en classe 2 ont été intégrés uniquement pour la valeur des amortissements s’y rapportant ce qui contribue à minorer les charges par rapport aux dépenses budgétaires. Cette minoration peut être très sensible pour les programmes pratiquant un haut niveau d’investissement. D’un point de vue méthodologique, les ventilations internes et externes ont été opérées selon les mêmes règles que celles adoptées au niveau de la comptabilité d’analyse des coûts sur les dépenses budgétaires. Le coût complet du programme « Vie politique, cultuelle et associative » après prise en compte de l’ensemble des déversements et des transferts en gestion s’élève à 208,7 M€ au terme de l’exécution 2013, soit une baisse de près de 52 % par rapport à 2012, année pendant laquelle se sont tenues les élections présidentielles et législatives.
 
 <!-- p. 93 -->
-<!-- entete-page: PROGRAMME 216 -->
 
 # Conduite et pilotage des politiques de l’intérieur
 
@@ -2940,7 +2853,6 @@ La comptabilité d’analyse des coûts en charges a été réalisée à partir 
 <!-- /sommaire -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Conduite et pilotage des politiques de l’intérieur Programme n° 216 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2975,7 +2887,6 @@ En 2013, les crédits liés aux systèmes d'information et de communication du p
 La contrainte budgétaire a restreint le champ des investissements à quelques chantiers majeurs de modernisation (réseau interministériel de l’Etat - RIE), de sécurisation des accès (point d’importance vitale Beauvau), d’adaptation de versions logicielles (passage sous Windows Seven) et d’optimisation des datacenters.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2013 RAPPORT ANNUEL DE PERFORMANCES Programme n° 216 Conduite et pilotage des politiques de l’intérieur 95 -->
 
 La recherche de l’efficience de la gestion des ressources humaines s’est traduite en 2013 par la consolidation de la gestion de la filière administrative unifiée et la mise en œuvre du nouvel espace statutaire (NES) au profit des personnels de la filière du réseau social. De plus, la création de l'échelon spécial des catégories C a permis, à partir de la publication du décret au mois de juillet, de revaloriser les personnels de la catégorie C. Cette mesure se poursuit en 2014.
 
@@ -2994,7 +2905,6 @@ Enfin, s’agissant de la maîtrise des moyens de fonctionnement courant, le pro
 Dans le cadre de la politique d’optimisation de la fonction achat et de maîtrise des dépenses, et conformément aux objectifs de la réforme des achats de l’Etat conduite par le service des achats de l’Etat (SAE), l’administration centrale, à travers le programme 216, contribue au plan d’actions achat du ministère. Cette démarche de plan d’actions vise à renforcer la prise en compte de la performance économique dans le processus achat via l’identification de gains achat. Elle s’est incarnée notamment par la mise en œuvre de marchés ministériels tels que le marché voyagiste du ministère, du marché relatif au maintien en condition opérationnelle du réseau INPT Rubis ou du marché de travaux de l’immeuble Lumière. Le gain total achat devrait, pour 2013, être supérieur à 105 M€ pour une cible initiale de 64,4 M€. Le programme CPPI a réalisé 41 M€, soit 38% des gains du plan d’actions achat 2013.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Conduite et pilotage des politiques de l’intérieur Programme n° 216 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3013,7 +2923,6 @@ Dans le cadre de la politique d’optimisation de la fonction achat et de maîtr
 ### INDICATEUR 2.4 Efficience de la fonction achat
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 216 Conduite et pilotage des politiques de l’intérieur 97 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3054,7 +2963,6 @@ Le résultat obtenu est issu de la moyenne du nombre de décrets parus en 2013 e
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Conduite et pilotage des politiques de l’intérieur Programme n° 216 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 Commentaires techniques
 
@@ -3088,7 +2996,6 @@ Commentaires techniques
 Source des données : MI / DSIC / BACGOM Mode de calcul : Une extraction automatique des tickets d’incidents relatifs aux critères « ligne coupée » et « utilisateur isolé » est effectuée le dernier jour de chaque mois de la base d’incidents de la DSIC. Ce résultat obtenu, un second filtrage est opéré pour ne conserver que les incidents qui génèrent une réelle interruption du service sur le site utilisateur. Au final, les durées d'indisponibilité des tickets conservés sont additionnées. Ce résultat est ensuite divisé par le nombre de sites physiques raccordés au RGT, ce qui définit la durée d’indisponibilité moyenne mensuelle par site raccordé au RGT (valeur en heures). 2.2.2 Nombre d’heures d’indisponibilité des applications Source des données : MI / DSIC / BACGOM Mode de calcul : L'indicateur « indisponibilité des applications CEL - Centre d'exploitation de Lognes » est, depuis avril 2008, calculé selon un « TOP16 » correspondant à 16 applications reconnues comme sensibles et définies par la DSIC/SDES. Il prend en compte les nouvelles applications importantes du ministère. Le taux est calculé directement à partir, d'une part, de l’exploitation des tickets d’incidents bloquants du CEL et, d'autre part, de la « main courante » du CEL. Cet indicateur reflète un état du temps d'indisponibilité subi par les utilisateurs. 2.2.3 Ratio d’efficience bureautique Source de données : MI/DSIC/DMAT/DGSCGC/DRCPN Mode de calcul : ratio du montant des dépenses (HT2 et T2) sur le nombre de postes fonctionnels 2.2.4 Nombre de postes bureautiques. Source des données : Exploitation d’enquêtes spécifiques et outils de gestion du MI, restitutions comptables. Mode de calcul : Somme des dépenses bureautiques payées dans l’année pour l’ensemble du ministère / moyenne (année N-1 et N) du nombre de postes fonctionnels équipés (y compris outre-mer).
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 216 Conduite et pilotage des politiques de l’intérieur 99 -->
 
 ### INDICATEUR 2.3 : Efficience immobilière
 
@@ -3117,7 +3024,6 @@ Commentaires techniques
 Source des données : MI / DEPAFI / SDAI Mode de calcul : nombre de livraisons effectuées dans l’année et respectant le budget prévu / nombre total de livraisons effectuées dans l’année. Le délai prévu est inscrit dans les tableaux de suivi de chaque bureau des affaires immobilières suite aux dialogues de gestion entre la direction d'investissement et la personne responsable des marchés. Les opérations prises en compte ont un budget supérieur ou égal à 2M€ et sont visées par le contrôleur budgétaire. Les opérations relatives à l’immobilier de l’administration centrale ne permettant pas d’atteindre ce seuil, sont retenues celles dont le budget est supérieur ou égal à 1M€. La valeur de l’indicateur qui figure dans le tableau intègre les projets immobiliers de la sécurité civile. 2.3.2 Taux de livraisons ne dépassant pas le budget prévu (en nombre d’opérations) Source des données : MI / DEPAFI /SDAI Mode de calcul : nombre de livraisons effectuées dans l’année et respectant le budget prévu / nombre total de livraisons effectuées dans l’année. La valeur de l’indicateur, qui figure dans le tableau intègre désormais les projets immobiliers de la sécurité civile. L’indicateur porte sur le même échantillon d’opérations que celui de l’indicateur 2.3.1 2.3.3 Taux de livraison ne dépassant pas le budget prévu (en montant) Source des données : MI / DEPAFI /SDAI Mode de calcul : Montant des livraisons effectuées dans l’année et respectant le budget prévu / montant total de livraisons effectuées dans l’année. L’indicateur porte sur le même périmètre d’opérations, que celui arrêté dans l’indicateur 2.3.1.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Conduite et pilotage des politiques de l’intérieur Programme n° 216 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 ##### 2.3.4 Ratio SUB / SHON
 
@@ -3142,7 +3048,6 @@ Source des données : MI/DEPAFI/SDPA/BCPPA
 Mode de calcul : écart de prix ou de coût x le volume prévisionnel annuel des achats
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 216 Conduite et pilotage des politiques de l’intérieur 101 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -3169,7 +3074,6 @@ Le nombre d’heures d’indisponibilité applicative diminue sensiblement. Les 
 Le ratio a augmenté par rapport à l’actualisation à mi-parcours, mais reste en dessous de la cible du PAP 2013. Cette augmentation est due en partie à l’acquisition de nouvelles machines pour accompagner la fin d’exploitation des machines sous XP et la migration sur windows 7. 2.3 Efficience immobilière 2.3.1 Taux de livraison dans les délais prévus en indiquant le nombre d’opérations La réalisation est conforme à la prévision actualisée du PAP 2014 qui avait été revue à la baisse. 3 opérations sur 7 ont été livrées dans les délais initialement prévus. Concernant les 4 opérations dont la livraison a été retardée, ce retard est essentiellement dû à des appels d'offres infructueux, à des problèmes de fondations ou de structures et à une modification de la programmation de la gendarmerie nationale. 2.3.2 Taux de livraisons ne dépassant pas le budget prévu (en nombre d’opérations) 86 % des opérations, soit 6 sur 7, respectent leurs budgets initialement programmés, en conformité avec la cible retenue. La seule opération ne répondant pas à ce critère a rencontré des problèmes de fondations engendrant des surcoûts palliatifs.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Conduite et pilotage des politiques de l’intérieur Programme n° 216 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 #### 2.3.3 Taux de livraison ne dépassant pas le budget prévu (en montant)
 
@@ -3204,7 +3108,6 @@ L’enveloppe globale des travaux structurants est en légère augmentation (7,6
 Gains relatifs aux actions achats La mobilisation accrue des services dans le cadre du Plan d’Action Achat Ministériel, la mise en œuvre d’actions de progrès et l’échéance des grands marchés nationaux (radars) ont permis de dépasser les objectifs fixés pour 2013.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 216 Conduite et pilotage des politiques de l’intérieur 103 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3259,7 +3162,6 @@ Gains relatifs aux actions achats La mobilisation accrue des services dans le ca
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Conduite et pilotage des politiques de l’intérieur Programme n° 216 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3304,7 +3206,6 @@ Gains relatifs aux actions achats La mobilisation accrue des services dans le ca
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 216 Conduite et pilotage des politiques de l’intérieur 105 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -3325,7 +3226,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Conduite et pilotage des politiques de l’intérieur Programme n° 216 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 <!-- tableau id=p106-t236 pages=106 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3366,7 +3266,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 216 Conduite et pilotage des politiques de l’intérieur 107 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3411,7 +3310,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Conduite et pilotage des politiques de l’intérieur Programme n° 216 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 <!-- tableau id=p108-t137 pages=108 -->
 - **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
@@ -3464,7 +3362,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 216 Conduite et pilotage des politiques de l’intérieur 109 -->
 
 <!-- tableau id=p109-t137 pages=109 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -3483,7 +3380,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Conduite et pilotage des politiques de l’intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3528,7 +3424,6 @@ Ainsi, les effectifs et crédits de titre 2 portés jusqu’en 2012 par les acti
 Les dépenses de titre 2 figurant aux actions 4 « Action sociale et formation » et 6 « Affaires juridiques et contentieuses » correspondent à des erreurs d’imputation et relèvent de l’action 1 « État-major et services centraux ».
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 216 Conduite et pilotage des politiques de l’intérieur 111 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -3581,7 +3476,6 @@ Les fonds de concours et attributions de produits perçus sur le programme 216 c
 - la participation du fonds d’insertion des personnes handicapées dans la fonction publique au financement des actions menées par le ministère de l’intérieur (1,6 M€ en HT2) ;
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Conduite et pilotage des politiques de l’intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 - la valorisation du patrimoine immatériel de l’administration générale et territoriale de l’Etat (1 M€ en HT2) ;
 
@@ -3631,7 +3525,6 @@ Les crédits de titre 2 mis en réserve ont été annulés en fin de gestion 201
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 216 Conduite et pilotage des politiques de l’intérieur 113 -->
 
 <!-- tableau id=p113-t113 pages=113 -->
 | Catégorie d’emplois | Mesures de transfert 7 | Mesures de périmètre 8 | Corrections techniques 9 | Total 6 = 7 + 8 + 9 |
@@ -3677,7 +3570,6 @@ Les transferts en gestion (-12 ETPT) renvoient aux emplois transférés au minis
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Conduite et pilotage des politiques de l’intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 <!-- tableau id=p114-t149 pages=114 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -3726,7 +3618,6 @@ Le schéma d’emplois fixé en LFI était de 104 suppressions d’emploi, port�
 Les effectifs mentionnés dans la rubrique « Services régionaux » correspondent aux agents affectés dans les services zonaux des systèmes d’information et de communication et dans les secrétariats généraux pour l’administration de la police (SGAP) pour l’assistance immobilière de la gendarmerie. Quelques agents sont également affectés dans les préfectures. La ligne « Autres » comprend les personnels des Cultes. La ligne « Opérateurs » regroupe les agents en poste à l’Office français de protection des réfugiés et des apatrides (OFPRA). Cet opérateur reste rattaché au programme 303 « Immigration et asile ».
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 216 Conduite et pilotage des politiques de l’intérieur 115 -->
 
 <!-- tableau id=p115-t135 pages=115 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -3776,7 +3667,6 @@ L’indemnité dite « GIPA » s’est élevée à 0,2 M€ en 2013.
 La ligne « Autres variations des dépenses de personnel » comptabilise l’évolution des dépenses de prestations sociales (catégorie 23) entre 2012 et 2013 (0,5 M€) ainsi que les fonds de concours rattachés au programme en 2013 (0,74 M€).
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Conduite et pilotage des politiques de l’intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 <!-- tableau id=p116-t135 pages=116 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -3817,7 +3707,6 @@ La ligne « Autres variations des dépenses de personnel » comptabilise l’év
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 216 Conduite et pilotage des politiques de l’intérieur 117 -->
 
 Les mesures catégorielles 2013 se sont élevées à 1 620 864 € (coût chargé hors CAS pensions). Elles se sont accompagnées d’une nouvelle réorganisation de la gestion des ressources humaines, dans le cadre d’un périmètre élargi.
 
@@ -3859,7 +3748,6 @@ Le montant de la cotisation employeur au fonds national d’aide au logement (FN
 Le montant de la cotisation employeur à la caisse nationale d’allocations familiales (CNAF) s’est élevé à  8,7 M€ en 2013 pour les personnels titulaires et non titulaires du ministère.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Conduite et pilotage des politiques de l’intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 #### CAS PENSIONS
 
@@ -3900,7 +3788,6 @@ L’action sociale, collective ou individuelle, vise à améliorer les condition
 Concernant le programme 216, les crédits relevant du titre 3 (en CP dans le tableau) sont consacrés à la restauration collective (36 %), au fonctionnement des réseaux des professionnels de soutien, tels que la médecine de prévention, le service social et la santé et la sécurité au travail (22 %), aux séjours et actions locales au profit des agents et de leurs familles (6,5 %), à l’insertion des personnes handicapées et aux actions d'information et de prévention. Des subventions sont également accordées aux opérateurs sociaux (associations et fondations) œuvrant pour le compte du ministère dans les différents domaines de l’action sociale à hauteur de 10,5 M€ (34 % du budget 2013) : fondation Jean Moulin, fondation Louis Lépine, association nationale d’action sociale (ANAS), etc. Aucune mutuelle n’est financée sur cette ligne.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 216 Conduite et pilotage des politiques de l’intérieur 119 -->
 
 Les crédits de titre 5 (en CP dans le tableau) sont essentiellement destinés à la mise aux normes d’hygiène et de sécurité des centres de vacances du ministère. De plus, 0,13 M€ d’AE ont été affectés en 2013 pour des travaux d’aménagement et de rénovation d’espaces sociaux de restauration.
 
@@ -3933,7 +3820,6 @@ La rubrique « autres » reprend les crédits consacrés à l’insertion des pe
 Dans le cadre de la mise en œuvre du schéma pluriannuel de stratégie immobilière du ministère, la direction centrale du renseignement intérieur est installée dans un immeuble situé à Levallois-Perret, où avaient préalablement été regroupés plusieurs directions et services spécialisés. Cet immeuble a fait l’objet d’une procédure de location avec option d'achat (LOA) engagée en 2006. Les crédits consacrés au financement de l’opération sont compris dans les crédits de fonctionnement.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Conduite et pilotage des politiques de l’intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 <!-- tableau id=p120-t142 pages=120 lignes="Autorisations d’engagement|Crédits de paiement" -->
 - **Titre** : AOT-LOA / POLE DGGN ISSY-LES-MOULINEAUX
@@ -3954,7 +3840,6 @@ Le ministère de la défense a signé, en 2008, une autorisation d'occupation te
 L’engagement pluriannuel a été effectué en 2011 pour un montant de 160,55 M€ sur le programme 152, puis basculé au 1er janvier 2012 sur le programme 216.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 216 Conduite et pilotage des politiques de l’intérieur 121 -->
 
 <!-- tableau id=p121-t170 pages=121 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -3990,7 +3875,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2013 + reports 2012 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Conduite et pilotage des politiques de l’intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -4001,7 +3885,6 @@ Le solde des engagements non couverts par des paiements au 31 décembre 2013 (58
 -4,9 M€ pour le pôle de renseignements de Levallois-Perret ; - 2,6 M€ au titre du siège de la DGGN à Issy-les-Moulineaux ; - 22,5 M€ au titre de l’immeuble « Le Lumière » ; - 2,8 M€ pour d’autres dépenses immobilières ; - 19,3 M€ au titre de diverses opérations relevant des SIC.
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 216 Conduite et pilotage des politiques de l’intérieur 123 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4075,7 +3958,6 @@ L’action « Etat-major et services centraux » est constituée de 4 902 ETPT a
 - 24 personnels relevant de la catégorie « corps d’encadrement et d’application » de la police nationale.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Conduite et pilotage des politiques de l’intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -4109,7 +3991,6 @@ L’action « Etat-major et services centraux » est constituée de 4 902 ETPT a
 En 2013, les dépenses de l’action 1 « Etat-major et services centraux » se sont élevées à 28,1 M€ en AE et 26,7 M€ en CP (tous titres confondus). Elles ont couvert les postes suivants (en CP) : - le fonctionnement courant des services centraux (y compris le cabinet du ministre, les services d’état-major et l’inspection générale de l’administration) à hauteur de 8,1 M€ en CP (dont 1,9 M€ pour les services zonaux des systèmes d’information et de communication) ; - la politique de communication du ministère (1,6 M€ en AE/CP) ; - les dépenses d’études, de recherche, de subvention, d’expertise et d’audit du ministère à hauteur de 0,3 M€ ; - les dépenses connexes en ressources humaines imputées en titre 3 (congés bonifiés, changement de résidence, etc.) pour 0,8 M€ ; - la subvention versée au conseil national des activités privées de sécurité (CNAPS), opérateur créé par la loi de programmation pour la performance de la sécurité intérieure du 14 mars 2011, d’un montant de 15,9 M€. Le fait marquant pour les six services zonaux des systèmes d’information et de communication (SZSIC) de métropole tient dans le transfert de la qualité de responsable de BOP de l’administration centrale vers les préfets de zone. Les dépenses d’investissement portées par l’action 1 à hauteur de 0,5 M€ ont été consacrées à l’achat de véhicules, notamment « propres » (i.e. électriques et hybrides), dans le cadre de la mise en œuvre du plan de soutien à la filière automobile adopté par le Gouvernement en juillet 2012. Les dépenses d’intervention (0,1 M€) ont concerné des subventions versées à des associations et syndicats. Ce montant intègre également la contribution du ministère de l’intérieur, pour l’année 2013, au groupement d’intérêt public « Mission du centenaire de la Première Guerre mondiale 1914-2014 ».
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 216 Conduite et pilotage des politiques de l’intérieur 125 -->
 
 Les dépenses sont inférieures aux crédits prévus en LFI 2013 en raison notamment : - de l’ouverture tardive de crédits par fonds de concours et attributions de produits et n’ayant pas pu être consommés en raison de la fin de gestion comptable ; - du redéploiement de crédits au profit de l’action 5 pour le financement des dépenses d’immobilier, revues à la hausse en cours de gestion. ACTION n° 03 : Système d’information et de communication
 
@@ -4156,7 +4037,6 @@ Les dépenses de fonctionnement et d’investissement relatives aux systèmes d�
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Conduite et pilotage des politiques de l’intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 La consommation est inférieure à la prévision en raison de la maîtrise des dépenses afférentes aux SIC, en particulier la capacité d’investissement dans les domaines de l’optimisation des datacenters, des infrastructures téléphoniques et des développements applicatifs. De fait, les dépenses récurrentes de maintien en condition opérationnelle représentent entre 80 et 85 % de l’ensemble. Les programmes de modernisation ont été rationnalisés en début de gestion et aucun nouveau projet n’a été lancé.
 
@@ -4205,7 +4085,6 @@ Enfin, le niveau des dépenses d’investissement est également moindre que pr�
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 216 Conduite et pilotage des politiques de l’intérieur 127 -->
 
 <!-- tableau id=p127-t149 pages=127 -->
 - **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
@@ -4248,7 +4127,6 @@ Le montant des dépenses d’action sociale hors titre 2 pour l’année 2013 ap
 S’ajoutent à ces dépenses 1,6 M€ d’actions en faveur de l’insertion des personnes handicapées, financées par le Fonds d’insertion des personnes handicapées dans la fonction publique (FIPHFP), soit une consommation totale de 31,8 M€ pour l’action sociale (en CP).
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Conduite et pilotage des politiques de l’intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 <!-- tableau id=p128-t125 pages=128 -->
 | Politiques menées | Inducteur de coût | Nombre (1) | Coût unitaire (2) | Montant (en M€ CP) (3) = (1) x (2) |
@@ -4287,7 +4165,6 @@ Ces dépenses sont effectuées au titre des politiques médicale (6,1 M€ en AE
 Le différentiel entre l’exécuté et le prévisionnel s’explique principalement par le renouvellement et la passation de nouvelles conventions depuis fin 2012 (tarifs croissants des services privés de santé au travail pour cause de difficulté de recrutement de médecins de prévention), ainsi que par la mise en œuvre du plan de prévention des risques psychosociaux.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 216 Conduite et pilotage des politiques de l’intérieur 129 -->
 
 En ce qui concerne le fonctionnement des réseaux, l’exécuté est légèrement inférieur aux prévisions et traduit notamment des efforts d’optimisation des moyens (par exemple, la réduction des dépenses d’infographie et d’imprimerie et la renégociation du marché publipostage, attribué à un établissement et service d’aide par le travail - ESAT). Par ailleurs, trois véhicules accidentés ont été remplacés en 2013 (dépenses d’investissement).
 
@@ -4328,7 +4205,6 @@ Le niveau de consommation des crédits « missions transversales » est inférie
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Conduite et pilotage des politiques de l’intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 Le niveau de consommation de l’action 5 « Affaires immobilières » fait état de 86,3 M€ d’AE (86,2 M€ imputés sur l’action 5 et 0,1 M€ imputés par erreur sur l’action 4) et de 116,3 M€ de CP pour 2013. Il a permis d’assurer le financement des postes de dépenses suivants :
 
@@ -4379,7 +4255,6 @@ Le niveau de consommation de l’action 5 « Affaires immobilières » fait éta
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 216 Conduite et pilotage des politiques de l’intérieur 131 -->
 
 <!-- tableau id=p131-t150 pages=131 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -4428,7 +4303,6 @@ circulaire du 12 mars 2009 de la ministre du logement, circulaire interministér
 [^1]: 1 Instruction du ministère de l’égalité des territoires et du logement du 26 octobre 2012 relative aux modalités de mise en œuvre du droit au logement opposable (DALO), lettre
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Conduite et pilotage des politiques de l’intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 L’orientation en faveur d’une transaction négociée préalable à tout contentieux, dans un contexte budgétaire restreint, a, par ailleurs, incité de nombreux départements à explorer des pistes d’économies dont les effets ont pu déjà être mesurés, soit : - la mise en œuvre de démarches LEAN visant à rationaliser l’activité des services, améliorer le circuit d'échanges et les temps de traitement des dossiers ; - une accélération des délais de traitements des réquisitions pouvant aboutir dans le délai de deux mois imparti à l'État à un plus grand nombre d'octroi de concours de la force publique.
 
@@ -4459,7 +4333,6 @@ Les dépenses de titre 6, qui relèvent toutes de la catégorie « Transferts au
 Il est à noter enfin que les dépenses de personnel portées par l’action 6 résultent d’une erreur d’imputation.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 216 Conduite et pilotage des politiques de l’intérieur 133 -->
 
 <!-- tableau id=p133-t147 pages=133 -->
 - **Titre** : ACTION n° 08 : Immigration, asile et intégration
@@ -4481,7 +4354,6 @@ L’action « Immigration, asile et intégration » est constituée de 541 ETPT 
 - 12 personnels techniques.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Conduite et pilotage des politiques de l’intérieur Programme n° 216 OPÉRATEURS PLR 2013 -->
 
 ## OPÉRATEURS
 
@@ -4524,7 +4396,6 @@ L’action « Immigration, asile et intégration » est constituée de 541 ETPT 
 (*) Source : plafond voté en LFI 2012 ou le cas échéant en LFR pour la prévision et RAP 2012 pour la réalisation
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2013 Conduite et pilotage des politiques de l’intérieur OPÉRATEURS Programme n° 216 135 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -4539,7 +4410,6 @@ Le Conseil national des activités privées de sécurité (CNAPS) a été créé
 Le CNAPS assume principalement trois missions : une mission de police administrative, une mission disciplinaire, et une mission de contrôle. La police administrative L’instruction des demandes d’autorisations administratives est désormais réalisée par les agents du CNAPS. Une fois l’instruction achevée, les commissions interrégionales d’agrément et de contrôle (CIAC) se prononcent sur la délivrance des autorisations. Au cours de l’année 2013, les CIAC se sont prononcées sur 94 212 demandes d’autorisations, d’agréments et de cartes professionnelles, avec un taux de rejet des demandes s’établissant à 7,1 % en moyenne annuelle (6 712 refus pour 87 260 titres délivrés). Par ailleurs, la commission nationale d’agrément et de contrôle (CNAC), saisie des recours administratifs préalables obligatoires (RAPO) formés contre les décisions des CIAC, a traité 920 recours. La discipline La mission disciplinaire confiée au CNAPS repose sur les contrôles des activités privées de sécurité réalisés sur l’ensemble du territoire, et sur les sanctions prononcées par les commissions interrégionales d'agrément et de contrôle, en application du Code de la sécurité intérieure. Au cours de l’année 2013, l’établissement public a préparé une charte du contrôle qui présente dans un langage clair et compréhensible par tous, le cadre dans lequel s’inscrit le contrôle, les objectifs poursuivis ainsi que ses modalités. Le contrôle 1 488 entreprises ou établissements ont été contrôlés en 2013: ces contrôles ont donné lieu à 2 536 visites de sites. 6 882 agents de sécurité en situation opérationnelle ont fait l’objet d’un contrôle et 10 844 manquements de différentes natures ont été relevés. Les contrôles menés en 2013 ont permis de couvrir l’ensemble des métiers de la sécurité. En 2013, 48 % des dossiers de contrôle ont donné lieu à une saisine de la commission d’agrément et de contrôle et 52 % ont été classés sans suite. Ces derniers concernent des contrôles lors desquels aucun manquement, ou seuls des manquements mineurs ont été révélés. Par ailleurs quatre premières opérations de contrôle ont eu lieu en 2013 dans les départements d’outre-mer. 86 contrôles de sociétés donnant lieu à 137 visites de sites ont été réalisés et 2012 agents ont fait l’objet d’un contrôle. Les 258 dossiers de contrôle examinés par les CIAC en 2013 ont donné lieu à 345 sanctions. Sur ces  345 sanctions, 44 ont fait l’objet d’un recours administratifs préalable devant la CNAC. 6 recours au fond ont été introduits devant les tribunaux administratifs.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Conduite et pilotage des politiques de l’intérieur Programme n° 216 OPÉRATEURS PLR 2013 -->
 
 ### Le pilotage stratégique du CNAPS
 
@@ -4577,7 +4447,6 @@ L’année 2013 a été notamment consacrée à la mise en place de quatre dél�
 (1) voté
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2013 Conduite et pilotage des politiques de l’intérieur OPÉRATEURS Programme n° 216 137 -->
 
 <!-- tableau id=p137-t157 pages=137 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -4620,7 +4489,6 @@ Avertissement
 (1) La réalisation 2012 reprend la présentation du RAP 2012. (2) La prévision 2013 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2013 ou, le cas échéant, en Loi de finances rectificatives 2013.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Conduite et pilotage des politiques de l’intérieur Programme n° 216 ANALYSE DES COÛTS PLR 2013 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -4697,7 +4565,6 @@ P309 Entretien des bâtiments de l’État
 P138 Emploi outre-mer
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2013 Conduite et pilotage des politiques de l’intérieur ANALYSE DES COÛTS Programme n° 216 139 -->
 
 <!-- tableau id=p139-t157 pages=139 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
@@ -4765,7 +4632,6 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Conduite et pilotage des politiques de l’intérieur Programme n° 216 ANALYSE DES COÛTS PLR 2013 -->
 
 <!-- tableau id=p140-t343 pages=140 -->
 - **Titre** : TABLEAU DE SYNTHÈSE DES RÉSULTATS
@@ -4791,7 +4657,6 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 D’un point de vue méthodologique, les règles et conventions adoptées lors de la préparation du RAP 2013 du programme « Conduite et pilotage des politiques de l’intérieur » ont été modifiées par rapport à celles qui ont été retenues au titre de la LFI 2013. En effet, les règles de déversement des crédits de l’action soutien ont été modifiées en RAP 2013 par rapport à celles définies en PAP : des crédits ont été maintenus sur l’action 1 « Etat major et services centraux » afin de prendre en compte un coût d’Etat major non reportable sur les actions de politique publique. Par ailleurs la règle de déversement du programme 216 vers le programme 138 « Emploi Outre-mer » a été modifiée. En effet, jusqu’à présent le calcul du montant à déverser prenait en compte les effectifs du service militaire adapté (SMA) et ceux de la délégation générale de l’outre-mer (DGOM), soit au total 5 086 ETPT. Or, les effectifs du SMA sont exclusivement rémunérés sur le programme 138. A présent, le déversement du programme 216 est basé uniquement les seuls effectifs de la délégation générale de l’outre-mer, soit 116 ETPT. Le montant du programme «Conduite et pilotage des politiques de l’intérieur » en dépenses complètes s’établit à 179,9 M€ après prise en compte de l’ensemble des déversements et des transferts en cours de gestion 2013.
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2013 Conduite et pilotage des politiques de l’intérieur ANALYSE DES COÛTS Programme n° 216 141 -->
 
 ### DÉPENSES SUR LES TRANSFERTS DE CRÉDITS
 
@@ -4823,7 +4688,6 @@ L'objectif constitutionnel de transparence et de qualité des comptes publics a 
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Conduite et pilotage des politiques de l’intérieur Programme n° 216 ANALYSE DES COÛTS PLR 2013 -->
 
 <!-- tableau id=p142-t134 pages=142 -->
 - **Unité** : (en milliers d’euros)
@@ -4874,7 +4738,6 @@ Sont présentés ci-après, les éléments du programme qui illustrent la dimens
 Commentaire : s’agissant des charges à payer, une très forte diminution est constatée en 2013. La situation est nuancée sur le programme 216 où les dotations sur provisions ont diminué alors que les reprises ont augmenté. La bascule d’Orchidée dans Chorus en 2012 a permis la régularisation des dossiers anciens (moins de dotations).
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2013 Conduite et pilotage des politiques de l’intérieur ANALYSE DES COÛTS Programme n° 216 143 -->
 
 ### ANALYSE DES COÛTS COMPLETS DES ACTIONS DE POLITIQUE PUBLIQUE
 

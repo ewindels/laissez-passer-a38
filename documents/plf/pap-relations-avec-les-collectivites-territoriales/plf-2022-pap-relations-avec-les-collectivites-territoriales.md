@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -125,7 +124,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Relations avec les collectivités territoriales Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA MISSION
 
@@ -148,7 +146,6 @@ En 2022, le Gouvernement poursuit son effort de relance de l’économie, en mai
 La mission a porté plusieurs dépenses manifestant le soutien du Gouvernement aux collectivités lors de la crise sanitaire et l'appui à la relance. Si le PLF pour 2022 marque la sortie de dispositifs instaurés lors de la crise sanitaire, tel que celui du remboursement des masques, il prévoit sur la mission une ouverture de crédits de paiement à hauteur de 276 M€ afin de poursuivre les paiements au titre des engagements de DSIL dite «  exceptionnelle » pris en 2020 et 2021, dans le cadre du plan de relance. Les autres dotations exceptionnelles de soutien à l’investissement des collectivités territoriales (dotation de rénovation thermique et dotation régionale d’investissement) sont retracées dans la mission « Plan de relance ».
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA MISSION Relations avec les collectivités territoriales Mission 9 -->
 
 <!-- tableau id=p009-t136 pages=9 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -189,7 +186,6 @@ Cet indicateur a pour but d’équilibrer les attributions en évitant à la foi
 Depuis 2018, la proportion de projets subventionnés par la DETR ayant bénéficié d’un taux de subventionnement compris entre 25 % et 35 % connaît de légères variations à la baisse : 43,45 % en 2020, 37,73 % en 2019, 44,89 % en 2018 et 49,9 % en 2017. Ces évolutions attestent de la volonté des préfets de département et des commissions DETR de concentrer leur soutien sur un nombre plus réduit de projets tout en subventionnant des projets de moins grande ampleur que ceux qui font l’objet du soutien de la dotation de soutien à l’investissement local (DSIL), attribuée par les préfets de région. Pour rappel, les préfets de département agissent, dans l’attribution de la DETR, dans le cadre des orientations définies par les commissions départementales composées de maires et de présidents d’EPCI éligibles à la
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Relations avec les collectivités territoriales Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 DETR ainsi que de parlementaires (4 au maximum). Ces commissions fixent les catégories d’opérations prioritaires, les taux de subvention minimal et maximal applicables à chacune de ces catégories et formulent un avis sur tous les projets de subvention supérieurs à 100 000 €. Néanmoins, la fourchette, retenue jusqu’alors (entre 25 % et 35 %), ne permettait pas de refléter la réalité de la dispersion ou de la concentration des subventions attribuées.
 
@@ -227,7 +223,6 @@ Pour les départements, la péréquation verticale inclut la dotation de fonctio
 S’agissant des communes, il est attendu une légère progression de l’indicateur en 2022, en raison de la progression, dans le PLF pour 2022, de 95 M€ de la dotation de solidarité rurale et de la dotation de solidarité urbaine.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA MISSION Relations avec les collectivités territoriales Mission 11 -->
 
 S’agissant des nouveaux indicateurs départementaux, une progression est également attendue, en raison de la progression de 10 M€ de la péréquation verticale inscrite en PLF pour 2022 mais également du choix du CFL, en 2021, de mettre en réserve une partie (58 M€) des sommes prélevées au titre du fonds DMTO, qui n’ont ainsi pas été redistribuées cette année.
 
@@ -263,7 +258,6 @@ La prévision 2022 est en légère hausse par rapport à la prévision 2021, du 
 Le comité des finances locales pourra majorer la progression de ces dotations lors de sa séance du début d’année 2022. L’indicateur relatif à la péréquation verticale régionale est supprimé en 2021 dans la mesure où les régions ne perçoivent plus de DGF depuis 2018, remplacée par une fraction de TVA.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Relations avec les collectivités territoriales Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 ### Indicateur 2.3 : Volumes financiers relatifs consacrés à la péréquation horizontale
 
@@ -296,7 +290,6 @@ Pour les départements, le fléchissement observé en 2021 tient à la libérati
 Pour les régions, le FPRR est rendu caduc par la suppression de la CVAE régionale. L’indicateur actuel devra donc être refondu à compter de 2022, une fois les nouveaux paramètres de la péréquation régionale définis comme s’y sont engagées les régions dans le cadre de l’accord de partenariat avec l’État du 28 septembre 2020.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Relations avec les collectivités territoriales Mission 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -316,7 +309,6 @@ Pour les régions, le FPRR est rendu caduc par la suppression de la CVAE région
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Relations avec les collectivités territoriales Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -359,10 +351,8 @@ Pour les régions, le FPRR est rendu caduc par la suppression de la CVAE région
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Relations avec les collectivités territoriales Mission 15 -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Relations avec les collectivités territoriales Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -407,7 +397,6 @@ Pour les régions, le FPRR est rendu caduc par la suppression de la CVAE région
 ### MINISTRE CONCERNÉE : JACQUELINE GOURAULT, MINISTRE DE LA COHÉSION DES TERRITOIRES ET DES RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -444,7 +433,6 @@ OBJECTIF 1 Promouvoir les projets de développement local, en assurant un équil
 ### INDICATEUR 1.7 Effet de levier de la DSID
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2022 Concours financiers aux collectivités territoriales et à leurs groupements OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 119 19 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -475,7 +463,6 @@ Pour illustrer cet objectif, sept indicateurs ont été retenus pour 2022 :
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Précisions méthodologiques
 
@@ -512,7 +499,6 @@ Explications sur la construction de l’indicateur : Le calcul de l’indicateur
 Cet indicateur a été créé dans le PAP 2019 afin de mesurer la réalisation de l’objectif de contribution de la DSIL à l’axe « accélération de la transition écologique » porté par le Grand Plan d’Investissement (GPI), en même temps que la participation de la DETR à la réalisation de cette orientation portée par le Gouvernement. La fixation de la cible de l’indicateur à 35 % correspondait au poids de la contribution au GPI dans l’enveloppe totale de la DSIL en PLF 2021, comme en 2020. Ce pourcentage est appliqué globalement à la DSIL et la DETR pour la mesure de la réalisation de l’objectif.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2022 Concours financiers aux collectivités territoriales et à leurs groupements OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 119 21 -->
 
 La fin du GPI ne signifie pas pour autant la fin de la mesure des projets financés par la DETR et la DSIL concourant à la transition écologique. La méthode de recensement a simplement évolué : au lieu de chercher par axe dans Chorus, la DGCL utilise les tableaux projets par projets transmis annuellement par les préfectures et recherchent les projets en lien avec la transition écologique.
 
@@ -549,7 +535,6 @@ Cet indicateur porte sur le délai séparant la décision de subvention de la fi
 En 2020, il était de 16,94 mois et de 18,24 mois en 2019, soit une amélioration de 1,3 mois.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### INDICATEUR 1.4 – Effet de levier de la DSIL
 
@@ -596,7 +581,6 @@ La fixation de la cible à 3 correspond à la réalisation constatée lors des a
 Il s’agit d’atteindre l’objectif suivant : pour 1 € de subvention accordée par les préfets de région au titre de la DPV sur le budget de l’État, des projets d’un montant 3 fois plus élevé sont financés.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2022 Concours financiers aux collectivités territoriales et à leurs groupements OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 119 23 -->
 
 ### INDICATEUR 1.6 – Effet de levier de la DETR
 
@@ -647,7 +631,6 @@ La fixation de la cible à 4 correspond à la réalisation moyenne constatée lo
 Il s’agit d’atteindre l’objectif suivant : pour 1 € de subvention accordée par les préfets de région au titre de la DSID sur le budget de l’État, des projets d’un montant 4 fois plus élevé sont financés.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -686,7 +669,6 @@ Il s’agit d’atteindre l’objectif suivant : pour 1 € de subvention accord
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2022 Concours financiers aux collectivités territoriales et à leurs groupements PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 119 25 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -723,7 +705,6 @@ Il s’agit d’atteindre l’objectif suivant : pour 1 € de subvention accord
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- tableau id=p026-t226 pages=26 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -736,7 +717,6 @@ Il s’agit d’atteindre l’objectif suivant : pour 1 € de subvention accord
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2022 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 27 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -769,7 +749,6 @@ L'action n°3 est également abondée, à titre exceptionnel, de 20 M€ d'AE qu
 Enfin, la DSIL de droit commun (action n°1) est exceptionnellement abondée de 337 M€ supplémentaires en AE afin de financer en priorité les collectivités bénéficiaires du programme « Action cœur de ville ».
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Par ailleurs, le dispositif de remboursement des masques s’éteint en 2022, l’intégralité des demandes d’aides formulées par les collectivités pour l’achat de masques réalisés en 2020 ayant fini d’être payé en 2021 . Quant à la DSIL exceptionnelle, dont les AE ont été ouvertes dans la troisième loi de finances rectificative pour 2020, elle devrait également s’éteindre progressivement au fur et à mesure de la réalisation des projets subventionnés. 276 M€ de CP de DSIL exceptionnelle sont inscrits en PLF pour 2022.
 
@@ -795,7 +774,6 @@ Par ailleurs, le dispositif de remboursement des masques s’éteint en 2022, l�
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2022 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 29 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -833,7 +811,6 @@ Totaux 4 001 341 273 1 782 318 318 1 241 981 515 2 955 754 591
 Une part importante du programme 119 se compose de crédits faisant l’objet d’une exécution équivalente en autorisations d’engagement (AE) et en crédits de paiement (CP) sur l’exercice : il s’agit de l’ensemble des crédits de compensation figurant sur le BOP 2 (DGD des actions n° 2, 4, 5 et 6) mais aussi de dotations du BOP 1, telles que les indemnités des régisseurs de police municipale, la dotation titres sécurisés, la dotation «  protection fonctionnelle », la dotation communale d’insularité et la dotation de soutien aux communes pour la protection de la biodiversité (inscrites à l’action n° 1).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Cinq dotations d’investissement du programme 119, figurant dans les actions n° 1, 3, et 9 font l’objet d’une consommation pluriannuelle et donc différenciée en AE et en CP sur un exercice donné :
 
@@ -850,7 +827,6 @@ Cinq dotations d’investissement du programme 119, figurant dans les actions n�
 Les AE sont notifiées et engagées lors de l’octroi de la subvention, tandis que les CP ne sont mandatés qu’au fur et à mesure de l’avancement des travaux sur plusieurs années. L’abondement supplémentaire de DSIL et la création de la dotation départementale liée au plan d’action du département de Seine-Saint-Denis augmentent mécaniquement le montant des restes à payer pour les années à venir.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2022 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 31 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -884,7 +860,6 @@ La DPV est répartie au sein d’enveloppes départementales, les préfets allou
 Portée à 100 M€ en 2014 puis 150 M€ depuis 2017, elle sera maintenue à ce niveau en 2022. En conséquence, les CP ont été portés à 133 M€, contre 129 M€ en 2021, afin de tenir compte de l’augmentation des engagements depuis ces dernières années et de leur maintien en 2022.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DSIL – Dotation de soutien à l’investissement des communes et de leurs groupements (907 M€ en AE et 547 M€ en CP) :
 
@@ -911,7 +886,6 @@ L’article 102 de la LFR pour 2004 prévoit que les communes et groupements de 
 Le montant proposé à l’ouverture est stable.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2022 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 33 -->
 
 ### Dotation communale d’insularité (4 M€ en AE = CP) :
 
@@ -949,7 +923,6 @@ Le montant prévu pour 2022 est stable.
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### ACTION 3,1 %
 
@@ -1001,7 +974,6 @@ Ainsi, pour les communes et leurs groupements, les transferts de compétences on
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2022 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 35 -->
 
 ### ACTION 5,4 %
 
@@ -1041,7 +1013,6 @@ Dans ce même objectif, l'action n°3 est abondée, à titre exceptionnel, de 20
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### ACTION 7,3 %
 
@@ -1084,7 +1055,6 @@ En 2022, une dotation exceptionnelle de l’État d’un montant de 51,6 M€ se
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2022 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 37 -->
 
 L’action n°05 regroupe la dotation générale de décentralisation (DGD) attribuée aux régions, visant à assurer la compensation financière des charges qui leur sont transférées.
 
@@ -1113,7 +1083,6 @@ Depuis 2021, 292 659 123 € supplémentaires sont inscrits dans cette action 
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### ACTION 5,9 %
 
@@ -1149,7 +1118,6 @@ Depuis 2008, ce concours est doté de 80,4 M€ en raison de l’absence d’ind
 Le PLF pour 2022 prévoit de doter ce concours de 88,4 M€ en AE et CP. La DGD bibliothèques a bénéficié d’un transfert de crédits du plan de relance, d’un montant de 30 M€ en AE et de 15 M€ en CP, dont 15 M€ en AE=CP seront consommés en 2021. Ainsi, la dotation étant gérée en AE=CP, 15 M€ de CP supplémentaires devraient être transférés au cours de l’exercice 2022.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2022 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 39 -->
 
 Ce concours particulier de la DGD ne s'apparente pas à une compensation financière figée et pérenne mais correspond à un système de concours incitatif par l'attribution de subventions d'investissement aux collectivités territoriales qui ont décidé de développer et moderniser le réseau des bibliothèques de lecture, afin de répondre au mieux aux besoins de la population.
 
@@ -1186,7 +1154,6 @@ Depuis 2021 trois dotations budgétaires ont été créées sur le programme 119
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### ACTION 0,0 %
 
@@ -1237,7 +1204,6 @@ Au 31 décembre 2020, 574 M€ d’AE ont été engagées et 9,4 M€ en CP, mar
 ### MINISTRE CONCERNÉE : JACQUELINE GOURAULT, MINISTRE DE LA COHÉSION DES TERRITOIRES ET DES RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Concours spécifiques et administration Programme n° 122 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1264,7 +1230,6 @@ Le programme 122 «Concours spécifiques et administration» est doté d’un un
 INDICATEUR 1.1 Délai moyen de versement de l'aide aux collectivités locales pour leurs biens non assurables dans le cadre de la procédure d'indemnisation pour les dommages causés par les intempéries
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Concours spécifiques et administration Programme n° 122 43 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1297,7 +1262,6 @@ Mode de calcul : cet indicateur est calculé par les services de la DGCL, à par
 L’indicateur pour l’année 2021 devrait dépasser la prévision inscrite au PAP 2021 (8 mois de délai entre les intempéries et le versement des subventions). Cette situation s’explique notamment par deux éléments  : d’une part, un nombre important de dossiers présentant des dégâts supérieurs à 1 M€, pour lesquels la procédure d’instruction est plus longue et nécessite l’intervention d’une mission du conseil général de l’environnement et du développement durable (CGEDD) ou d’une mission interministérielle (lorsque le montant des dégâts est supérieur à 6 M€, comme pour la tempête Alex qui a eu lieu dans les Alpes-Maritimes en octobre 2020), et d’autre part le contexte particulier de la crise sanitaire qui a pu générer des difficultés organisationnelles et ralentir le déroulement des missions d’inspection nécessaires à l’évaluation du montant des dégâts éligibles. Si on exclut les cinq dossiers concernant des intempéries de 2019, les huit autres délégations ont été réalisées dans un délai de 11,22 mois en moyenne. Afin de tenir compte du temps nécessaire pour compenser le retard pris en raison de la crise sanitaire, la prévision est relevée de 8 à 10 mois pour l’année 2022. Il convient de noter que la DGCL mène un travail, en lien avec le CGEDD et les préfectures, visant à cadencer de manière aussi efficiente que possible les différentes étapes préalables à l’indemnisation des collectivités et ainsi à garantir à ces dernières une aide aussi rapide que possible. Parmi d’autres mesures, un décret en Conseil d’État sera prochainement pris en ce sens.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Concours spécifiques et administration Programme n° 122 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1326,7 +1290,6 @@ L’indicateur pour l’année 2021 devrait dépasser la prévision inscrite au 
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Concours spécifiques et administration Programme n° 122 45 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1353,7 +1316,6 @@ L’indicateur pour l’année 2021 devrait dépasser la prévision inscrite au 
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Concours spécifiques et administration Programme n° 122 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- tableau id=p046-t226 pages=46 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1370,7 +1332,6 @@ L’indicateur pour l’année 2021 devrait dépasser la prévision inscrite au 
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Concours spécifiques et administration Programme n° 122 47 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1400,7 +1361,6 @@ L’indicateur pour l’année 2021 devrait dépasser la prévision inscrite au 
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1431,7 +1391,6 @@ L’indicateur pour l’année 2021 devrait dépasser la prévision inscrite au 
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Concours spécifiques et administration Programme n° 122 49 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1473,7 +1432,6 @@ Le montant des autorisations d’engagement et des crédits de paiement ouverts 
 Comme pour l’année 2021, aucun crédit nouveau n’est ouvert au titre de cette subvention pour l’année 2022. Pour financer les communes subissant les conséquences des dissolutions et transferts d’unités intervenus de 2011 à 2022, des redéploiements internes de crédits seront effectués en fin de gestion.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### Remboursement frais de garde-élu local (3,5 M€ en AE=CP)
 
@@ -1517,7 +1475,6 @@ A la suite de la tempête Alex survenue dans les Alpes-Maritimes en octobre 2020
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Concours spécifiques et administration Programme n° 122 51 -->
 
 ### Dépenses de fonctionnement (1,1 M€ en AE et 1,06 M€ en CP)
 
@@ -1546,7 +1503,6 @@ A la suite du transfert au 1er janvier 2020 vers la nouvelle direction du numér
 Néanmoins les crédits transférés ne permettent d’assurer ni le financement des refontes des systèmes d’information existants ni celui de nouveaux outils informatiques structurants pourtant nécessaires à l’administration, à l’amélioration et à la simplification des relations avec les collectivités. Aussi ces refontes et nouveaux projets sont financés depuis le 1er janvier 2021 par la DGCL. Pour 2022, ces crédits sont estimés à 1,12 M€ en autorisations d’engagement et à 1 M€ en crédits de paiement.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### ACTION 56,0 %
 
@@ -1584,7 +1540,6 @@ En outre, par exception, et conformément à l’article 55-1 de la loi organiqu
 Pour 2022, cette indexation représente au total une hausse de +0,66 M€ de la DGC par rapport à la LFI 2021.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Concours spécifiques et administration Programme n° 122 53 -->
 
 ### 3) Dotation globale de compensation versée à la Polynésie française au titre des services et établissements publics transférés (2 202 451 € en AE = CP)
 
@@ -1605,7 +1560,6 @@ Les crédits de la dotation globale de compensation (DGC) allouée à Saint-Mart
 ## RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexes RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES PLF 2022 -->
 
 ## OBJECTIFS ET INDICATEURS DE RÉSULTATS DES PRÉLÈVEMENTS SUR RECETTES
 
@@ -1620,7 +1574,6 @@ Le montant des prélèvements sur recettes prévu par le projet de loi de financ
 En outre, la péréquation assise sur les ressources des collectivités territoriales (péréquation horizontale) a connu un essor important depuis une dizaine d’années. Ainsi, après la création du fonds de péréquation des droits de mutation à titre onéreux (DMTO) des départements et du fonds de péréquation des ressources intercommunales et communales (FPIC, 1 Md€ répartis depuis 2016), qui sont venus s’ajouter au fonds de solidarité des communes de la région d’Île-de-France (FSRIF, 330 M€ répartis en 2019 et 350M€ depuis 2020), deux autres fonds de péréquation, l’un portant sur la CVAE perçue par les départements (55,5 M€ répartis en 2019, 64 M€ en 2020 et 62 M€ en 2021), et l’autre portant sur les ressources post taxe professionnelle des régions (135 M€ répartis en 2019 et 184 M€ en 2020, l’année 2021 représentant pour ce fonds une année transitoire avant son remplacement), ont été créés par la loi de finances pour 2013. La loi de finances initiale pour 2014 a poursuivi ce processus en mettant en place un fonds de solidarité en faveur des départements, alimenté par un prélèvement correspondant à 0,35 % des bases des DMTO perçus l’année précédant la répartition. Elle a par ailleurs créé un fonds de solidarité des départements d’Île-de-France, pour un montant de 60 M€. Plus récemment la loi de finances pour 2019 a créé un fonds de soutien interdépartemental de 250 M€.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2022 Objectifs et indicateurs de résultats des prélèvements sur recettes RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES Annexes 57 -->
 
 La loi de finances pour 2020 a procédé à un travail de rationalisation de la péréquation départementale assise sur les droits de mutation à titre onéreux en fusionnant les trois fonds préexistants (fonds de péréquation des DMTO, fonds de solidarité en faveur des départements, fonds de soutien interdépartemental). Cette réforme s’est aussi accompagnée d’un renforcement sensible de la péréquation à destination des départements les plus fragiles, les volumes prélevés passant en effet de 1,54 Md€ en 2019 à 1,68 Md€ en 2020. Ils s’établissent à 1,66 Md€ en 2021.
 
@@ -1631,7 +1584,6 @@ En 2022 cette dynamique de développement de la péréquation assise sur les res
 La loi organique relative aux lois de finances ne prévoit pas l’obligation de fixer aux prélèvements sur recettes au profit des collectivités locales (ou à la péréquation horizontale) des objectifs et des indicateurs dans des conditions identiques à celles qui s’appliquent aux crédits budgétaires. Ils disposent néanmoins d’un dispositif de mesure de la performance adapté à leurs spécificités, reflétant la manière dont ils sont mis en œuvre par l’administration centrale ou leur capacité à atteindre les objectifs généraux assignés par le législateur. Le dispositif de mesure de la performance de ces concours est d’ailleurs à nouveau enrichi dans le projet annuel de performance pour 2022.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexes RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES PLF 2022 -->
 
 ### CONCOURS FINANCIERS AUX COMMUNES ET GROUPEMENTS DE COMMUNES, AUX DÉPARTEMENTS ET AUX RÉGIONS
 
@@ -1676,7 +1628,6 @@ Mode de calcul : Les dates indiquées correspondent à la date de mise en ligne
 La prévision 2022 reste stable, compte tenu des contraintes et de la difficulté pour réduire ces délais (collecte et traitement de données fournies par les préfectures et d’autres ministères), ainsi que des résultats des années antérieures. Jusqu’en 2020, l’indicateur distinguait la date de mise en ligne de la part forfaitaire et de la part péréquation de la DGF. Ces deux parts étant, depuis plusieurs années, mises en ligne conjointement, l’indicateur porte, à compter de 2021, sur la mise en ligne de l’ensemble de la DGF. Il convient de rappeler que, en cas de mise en ligne des montants de DGF après le 31 mars, les collectivités disposent d’un délai complémentaire pour l’adoption de leur budget.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2022 Objectifs et indicateurs de résultats des prélèvements sur recettes RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES Annexes 59 -->
 
 ### OBJECTIF 2 : ASSURER LA PÉRÉQUATION DES RESSOURCES ENTRE COLLECTIVITÉS
 
@@ -1711,7 +1662,6 @@ Au sein de la DGF des départements, la péréquation verticale est assurée par
 Des dispositifs de péréquation horizontale, comme le fonds de péréquation des droits de mutation à titre onéreux des départements (réformé en 2020 et qui regroupe l’ancien fonds DMTO, le fonds de solidarité des départements et le fonds de soutien interdépartemental, pour un montant total prélevé de 1,66 Md€), le fonds de péréquation de la cotisation sur la valeur ajoutée des entreprises perçue par les départements (pour un montant de 62 M€), le fonds de solidarité des départements de la région d’Île-de-France (pour un montant de 60 M€) sont également destinés à répartir les ressources de manière plus équitable.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexes RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES PLF 2022 -->
 
 ### La péréquation entre les régions
 
@@ -1749,7 +1699,6 @@ La prévision 2022 est en légère augmentation par rapport à la prévision 202
 Le comité des finances locales pourra majorer la progression de ces dotations lors de sa séance du début d’année 2022. L’indicateur relatif à la péréquation verticale régionale est supprimé en 2021 dans la mesure où les régions ne perçoivent plus de DGF depuis 2018, remplacée par une fraction de TVA.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2022 Objectifs et indicateurs de résultats des prélèvements sur recettes RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES Annexes 61 -->
 
 INDICATEUR 2.2 : Contribution de la péréquation à la réduction des écarts de richesse
 
@@ -1795,7 +1744,6 @@ INDICATEUR 2.3 : Volumes financiers relatifs consacrés à la péréquation hori
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexes RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES PLF 2022 -->
 
 Précisions méthodologiques
 
@@ -1822,7 +1770,6 @@ L’émiettement communal français pose la question de la mise en commun des mo
 Il s’agit de veiller à ce que les groupements à fiscalité propre soient effectivement des acteurs centraux du développement local. Pour illustrer cet objectif, un indicateur a été retenu : le niveau du coefficient d’intégration fiscale (CIF), qui permet de mesurer la part des compétences effectivement exercées par le groupement.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2022 Objectifs et indicateurs de résultats des prélèvements sur recettes RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES Annexes 63 -->
 
 INDICATEUR 3.1 : Niveau du CIF (communautés d’agglomération, communautés de communes à fiscalité professionnelle unique et à fiscalité additionnelle)
 
@@ -1850,7 +1797,6 @@ Source des données : cet indicateur est renseigné annuellement par la DGCL.
 La légère progression de cet indicateur indique la montée en puissance de l’intégration des EPCI et tient compte des niveaux de réalisation des années précédentes.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Concours financiers de l'État aux collectivités territoriales Annexes RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES PLF 2022 -->
 
 ## CONCOURS FINANCIERS DE L'ÉTAT AUX COLLECTIVITÉS TERRITORIALES
 
@@ -1886,7 +1832,6 @@ La légère progression de cet indicateur indique la montée en puissance de l�
 **
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2022 RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES Concours financiers de l'État aux collectivités territoriales Annexes 65 -->
 
 <!-- tableau id=p065-t115 pages=65 -->
 | En AE / en M€ | LFI 2021 | PLF 2022 à périmètre constant | Mesures de périmètre et de transfert | PLF 2022 à périmètre courant |

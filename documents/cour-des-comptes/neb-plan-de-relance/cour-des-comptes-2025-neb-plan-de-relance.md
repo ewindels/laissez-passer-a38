@@ -96,7 +96,6 @@ Au cours de l’exercice 2025, aucune mesure de périmètre n’a affecté la mi
 [^1]: 1 Cf. Cour des comptes, Analyse de l’exécution budgétaire 2023 – Mission Plan de relance, avril 2024.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Les services votés ont eu un impact limité sur l’exécution de la mission qui a bénéficié, en application de l’article 148 de la loi de finances initiale pour 2025, de reports de crédits au-delà du plafond de 3 % fixé par la LOLF. La mission Plan de relance a fonctionné en 2025 sur la base des reports de crédits, la commission mixte paritaire conclusive ayant annulé l’ouverture de nouveaux crédits pour la mission.
 
@@ -133,7 +132,6 @@ Au niveau de la mission, l’écart AE-CP, c’est-à-dire le volant d’AE rest
 [^2]: 2 C’est-à-dire de la part des projets qui seront in fine abandonnés ou non menés à leur terme. 3 Ce montant résulte de la contraction de 42 033 M€ d’AE engagées et de 38 563 M€ de CP décaissés.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 En comparaison des objectifs affichés en 2020, le rythme de décaissement des crédits de la mission s’est globalement révélé conforme à l’attendu. A l’échelle de la mission, 38,29 Md€ de CP ont été exécutés entre le 1er janvier 2021 et le 31 décembre 2025, soit 97,2 % des 39,40 Md€ programmés en 2020.
 
@@ -164,7 +162,6 @@ Au sein des 64 Md€ de dépenses budgétaires portées par le budget de l’Ét
 [^4]: 4 Le plan d’urgence a été mis en place pour faire face aux conséquences économiques immédiates de la crise sanitaire. Il a reposé principalement sur l’activité partielle, les reports et exonérations de charges et d’impôts, ainsi que des dispositifs de soutien à la trésorerie des entreprises, notamment les prêts garantis par l’État. 5 En France, le produit intérieur brut (PIB) s’est contracté de 8,0 % en 2020, soit une chute sans précédent depuis 1945. Selon les estimations d’octobre 2021 du fonds monétaire international (FMI), la contraction de la production française a été supérieure à celle de l’activité mondiale et à celle des pays développés (respectivement ‑ 3,1 % et ‑ 4,5 %). La France a également été davantage frappée que l’ensemble de la zone euro pour laquelle, selon Eurostat, la chute de l’activité économique a été de 6,4 % en 2020. Cf. Cour des comptes, La préparation et la mise en œuvre du plan de relance, Communication à la commission des finances du Sénat, mars 2022. 6 La facilité pour la reprise et la résilience (FRR) constitue l’instrument central du plan européen NextGenerationEU, destiné à soutenir la reprise économique et à renforcer la résilience des États membres à la suite de la crise sanitaire. Elle est financée par un endettement commun de l’Union européenne, dont les ressources sont redistribuées sous forme de subventions et de prêts sous réserve de la réalisation de jalons et d’objectifs définis par la Commission. L’accès aux financements est conditionné à la présentation par chaque État d’un plan national détaillant des réformes et des investissements structurels (transition écologique, transformation numérique, renforcement du potentiel de croissance, etc.). La France devait bénéficier au titre de la facilité de 40,3 Md€,
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Il présentait cependant l’inconvénient de rassembler dans une enveloppe budgétaire sans réelle cohérence d’ensemble des crédits destinés à financer des politiques publiques diverses, en contravention avec le principe de spécialité consacré par la norme organique selon lequel une politique publique est associée à un programme budgétaire et réciproquement. Il complexifiait en outre la gouvernance des crédits puisque la responsabilité des programmes de la mission relevait de la direction du budget tandis que la mise en œuvre effective des actions échait à des services prescripteurs de la dépense relevant de multiples ministères7, les relations entre la première et les seconds étant réglées par des conventions de délégation de gestion.
 
@@ -274,7 +271,6 @@ Selon les données communiquées par la direction du budget, la nomenclature de 
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Source : Cour des comptes à partir de données direction du budget
 
@@ -319,7 +315,6 @@ Le projet de loi de finances pour 2025 proposait l’ouverture de 169 M€ de CP
 [^13]: 13 « Si la loi de finances fixant les ressources et les charges d'un exercice n'a pas été déposée en temps utile pour être promulguée avant le début de cet exercice, le Gouvernement demande d'urgence au Parlement l'autorisation de percevoir les impôts et ouvre par décret les crédits se rapportant aux services votés. » 14 Le IV de l’article 15 de la loi organique relative aux lois de finances (LOLF) prévoit que les arrêtés de report de crédits doivent être pris et publiés au plus tard le 31 mars de l’année suivant l’exercice où la disponibilité des crédits a été constatée. 15 La ressource disponible a été mise à disposition des seuls services prescripteurs exprimant un besoin immédiat corroboré par le système comptable de l’État. La direction du budget s’est notamment appuyée à cette fin sur la restitution Chorus INF-BUD-53, permettant de suivre les factures en cours de comptabilisation.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Toutefois, à la suite du rejet du projet en première lecture au Sénat et dans le prolongement des positions antérieures de la chambre haute16, la commission mixte paritaire conclusive a annulé l’ouverture de nouveaux crédits sur la mission. Cette dernière a donc uniquement fonctionné sur la base de reports de crédits après la fin des services votés.
 
@@ -358,7 +353,6 @@ Selon les données fournies par la direction du budget, sept activités budgéta
 [^22]: 22 La gestion 2024 du programme 363 reposait en effet en CP sur 1,49 Md€ de reports de l’exercice 2023 et 66,0 M€ d’ouvertures de crédits en loi de finances initiale. 23 Cf. loi n° 2025‑1173 du 8 décembre 2025 de finances de fin de gestion pour 2025. 24 Initialement arrêté à 40 834 590 € au 31 décembre 2024, le montant à verser à l’ACOSS a été légèrement actualisé en novembre 2025 à 40 873 423 €.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 - Le fonds de fonds France Relance État-Régions, pour 28 M€ : lancé en 2021, le fonds de fonds France Relance État-Régions (FFRER) co-investit aux côtés des régions pour soutenir les PME et ETI désireuses de renforcer leurs fonds propres. L’enveloppe allouée par l’État au FFRER, initialement fixée à 250 M€, a été réduite par deux décisions interministérielles à 189,8 M€. Au 31 décembre 2025, 142,2 M€ avaient été engagés, dont 28 M€ en cours d’exercice 2025 ;
 
@@ -420,7 +414,6 @@ La fin de tout engagement en faveur de mesures nouvelles sur des crédits de la 
 [^26]: 26 Avenant n° 5 à la convention initiale du 11 décembre 2020, signé par la DGE et DB en décembre 2025. 27 Avenant n° 4 à la convention initiale du 29 décembre 2020, signée par la DGE et DB en décembre 2025. 28 Avenant n° 7 à la convention initiale du 29 décembre 2020, signé par la DGE et DB en décembre 2025. 29 Cf. Cour des comptes, Le fonds friches et les mesures de recyclage du foncier, 2021-2024, rapport public thématique, janvier 2026. 30 Cf. Premier ministre, Arbitrage sur les modalités de gestion et de mise en extinction de la mission Plan de relance du budget général de l’État, compte-rendu de la CIM conduite du 8 au 10 juillet 2024.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 D’après la direction du budget, 194,6 M€ de retraits d’engagements juridiques budgétaires (REJB) opérés en 2025 ont fait l’objet d’un blocage par l’autorité de contrôle, afin d’éviter un recyclage des AE rendues disponibles au profit d’autres activités31.
 
@@ -484,7 +477,6 @@ Ont ainsi été mis en œuvre les blocages de :
 [^33]: 33 Dont 97 M€ versés au compte d’affectation spéciale Participations financières de l’État (CAS PFE), qui finance le fonds de fonds France Relance État-Régions (FFRER) (ci-dessus). 34 Le blocage de crédits constitue un instrument infra-législatif de régulation de l’exécution budgétaire à la disposition du ministre chargé du budget et de la direction du budget. Il consiste à empêcher temporairement l’engagement ou le paiement d’une enveloppe de crédits, au travers du paramétrage des systèmes d’information budgétaires (Chorus). Le plus souvent, le blocage de crédit intervient à titre temporaire, dans l’attente d’une priorisation des engagements, d’une documentation supplémentaire des besoins ou de redéploiements budgétaires internes. Contrairement à une annulation de crédits, le blocage ne supprime pas l’autorisation parlementaire ; il en suspend l’usage. Il se distingue également de la mise en réserve annuelle prévue en début d’exercice. 35 C’est-à-dire la part des projets qui seront in fine abandonnés ou non menés à leur terme.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 - 51,9 M€ de CP sur le programme 112 (soit 50 % de la ressource reportée36), au regard de la sous-exécution récurrente du Plan avenir montagnes et des taux de chute constatés en gestion.
 
@@ -541,7 +533,6 @@ Au sein du programme 362 – Écologie, 47,1 % des CP, soit 1,31 Md€ ont été
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Les lignes directrices fixées en 202443 interdisaient tout redéploiement interne de crédits issus de la mission Plan de relance au sein des budgets opérationnels de programme, sauf autorisation expresse du responsable de programme44. Elles ont été maintenues en 2025, et rappelées dans le cadre d’une décision interministérielle45.
 
@@ -588,7 +579,6 @@ Ce défaut de visibilité persiste malgré les lignes directrices arbitrées en 
 responsabilité : le responsable de programme conserve la responsabilité des résultats et de la soutenabilité, tandis que l’entité intermédiaire assume la responsabilité opérationnelle de l’engagement et du paiement. Cette dissociation impose des mécanismes de coordination entre responsable de programme et opérateur afin de préciser les rôles respectifs de chacun, les modalités de reporting et les mécanismes de contrôle. 48 Faute de clef de répartition, ces dispositifs ont été considérés comme relevant intégralement de la gestion intermédiée. À titre d’illustration, tel était le cas des crédits du fonds friches (brique n° 3161). 49 Par exemple en ce qui concerne la modernisation de la filière aéronautique (brique n° 3193) ou la sécurisation des approvisionnements critiques (brique n° 3203). 50 Réponse de la direction du budget au questionnaire de la Cour.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Cinq ans après, une vision encore partielle sur l’exécution réelle des crédits
 
@@ -641,7 +631,6 @@ En réponse aux recommandations de la Cour, et dans l’optique de préparer la 
 [^54]: 54 Cf. Cour des comptes, Analyse de l’exécution budgétaire 2023 – Mission Plan de relance, avril 2024. 55 Cf. Cour des comptes, Analyse de l’exécution budgétaire 2024 – Mission Plan de relance, avril 2025. 56 Cf. Cour des comptes, Analyse de l’exécution budgétaire 2024 – Mission Plan de relance, avril 2025. 57 Aux termes de l’article 7 de la loi organique relative aux lois de finances : « une mission comprend un ensemble de programmes concourant à une politique publique définie ». Dès lors, la mise en extinction du programme 363 Compétitivité entraînera nécessairement celle de la mission Plan de relance dans son ensemble, une mission ne pouvant abriter un programme isolé. 58 La direction du budget indique que ce budget opérationnel pourrait perdurer jusqu’en 2027.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Les crédits issus du plan de relance continueront à être suivis par le truchement d’activités budgétaires dédiées, créés par les responsables de budgets opérationnels concernés au sein des programmes d’accueil. Sept nouvelles activités ont ainsi été créées au sein du programme 175 – Patrimoines, six au sein du programme 134 – Développement des entreprises et régulations, deux au sein du programme 129 – Coordination du programme gouvernemental, une au sein du programme 131 – Création, une au sein du programme 110 – Aide économique et financière au développement et une au sein du programme 349 – Transformation publique.
 
@@ -699,7 +688,6 @@ Ce travail a été mené par le responsable de programme, en lien avec les diff�
 [^59]: 59 Fin 2025, un projet d’avenant à la convention était en cours de préparation afin de comptabiliser de nouveaux désengagements mais il n’avait pu aboutir, compte tenu d’autres priorités en cours. 60 La direction du budget a cependant indiqué que dans l’hypothèse où un trop-versé de crédits issus du plan de relance était restitué à l’État, elle veillerait à ce que ce dernier abonde le budget général en tant que recette non-fiscale, de sorte à éviter un recyclage budgétaire au sein du programme d’accueil. 61 Cette justification apparaît surprenante, dans la mesure où l’existence même de la mission Plan de relance apparaît contredire ce principe, mais elle présente l’avantage de rectifier cette contradiction.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 La direction du budget reste responsable du programme 362, qui s’intitule désormais Écologie – mise en extinction du plan de relance. Ce nouveau rattachement n’a pas d’impact sur les responsables de budgets opérationnels, les circuits financiers restant identiques. D’après le responsable de programme, ils ont d’ores et déjà été sensibilisés à la nécessité de clôturer leurs dispositifs issus du plan de relance.
 
@@ -769,7 +757,6 @@ Ainsi, sans évolution par rapport à 2023 et 2024, seules trois briques du prog
 [^67]: 67 Cf. Cour des comptes, Analyse de l’exécution budgétaire 2023 – Mission Plan de relance, avril 2024. 68 En effet, le projet de loi de finances pour 2025 proposait l’ouverture de 169 M€ de CP en 2025, dont 100 M€ pour le programme 362, visant à couvrir les restes-à-payer importants du programme. Toutefois, le Sénat a rejeté les crédits proposés en première lecture le 23 janvier 2025 et le texte issu des travaux de la commission mixte paritaire, déposé le 31 janvier 2025, a maintenu la mission sans crédits. 69 D’après la direction du budget, « l’échéance la plus lointaine est portée par la chaleur bas carbone (ADEME), dont la date de fin de la convention est fixée au 31/12/2042 ».
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 #### A - En AE, une exécution négative marquée par les retraits d’engagement
 
@@ -824,7 +811,6 @@ Source : données RPROG et Chorus, traitement Cour des comptes
 [^74]: 74 Arrêté du 7 mars 2025 portant reports de crédits (NOR : ECOB2506424A). 75 Ce taux s’entend hors transferts, analysés par ailleurs infra. 76 Cour des comptes, Analyse de l’exécution budgétaire 2023 – Mission Plan de relance, avril 2024 et Cour des comptes, Analyse de l’exécution budgétaire 2024 – Mission Plan de relance, avril 2025.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 L’exécution se concentre principalement sur les actions de soutien aux petites lignes, aux trains de nuit et au fret (246 M€), de rénovation énergétique des bâtiments de l’État (101 M€) et des collectivités locales (105 M€) et de renouvellement des friches (99,7 M€). Ces quatre actions, sur les 45 ayant exécuté des crédits en 2025, représentent environ 45 % de l’exécution totale. Le responsable de programme indique par ailleurs que l’essentiel de l’exécution « relève désormais d’appels de fonds à destination d’opérateurs ».
 
@@ -899,7 +885,6 @@ CP disponibles CP mis à disposition des RBOP Exécution des CP
 Source/note : Cour des Comptes, d’après Chorus et réponses RPROG et RBOP (CDIE = direction de l’immobilier de l’État ; CINT = ministère de l’intérieur ; CJUS = ministère de la justice ; CMAA = ministère de l’agriculture, de l’agro-alimentaire et de la souveraineté alimentaire ; ENER/TECO/TMER = ministère de la transition écologique de la biodiversité et des négociations internationales sur le climat et la nature ; MCTR = ministère de l’intérieur (DGCL) ; MEFR = ministère de l’économie, des finances et de la souveraineté industrielle, énergétique et numérique (DGE) ; MENJ = ministère de l’éducation nationale et de la jeunesse.)
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 En 2025 comme en 2024, les principaux retards structurels portent sur :
 
@@ -934,7 +919,6 @@ En conclusion, si l’accélération de l’exécution du programme et la sécur
 [^79]: 79 Ces crédits ont été intégralement reportés par un arrêté du 3 mars 2026 (NOR : CPPB2600324A). Par ailleurs, le programme 362 a bénéficié d’un report croisé du programme 363, pour 611,7 M€, par un arrêté du 10 mars 2026 (NOR : CPPB2600378A) 80 L’échéance la plus lointaine connue par le responsable de programme est celle du dispositif chaleur bas carbone (ADEME), dont la date de fin de la convention est fixée au 31/12/2042. D’après le responsable de programme « d’autres dispositifs affichent également des fins conventionnelles de très long terme, susceptible d’être modifiées par avenant : IPCEI hydrogène (2036) ; économie circulaire et circuits courts (2030) ; renouvellement d’anciens sites industriels pollués (2030). »
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Toutefois, ce choix de laisser perdurer un programme dit de « relance » au-delà de cinq exercices budgétaires ne saurait être pérenne. En vue d’une clôture à brève échéance du programme 362, et ainsi que son nouvel intitulé le laisse entendre, le travail de fiabilisation des restes-à-payer et des rythmes d’écoulement des CP doit être poursuivi de manière soutenue, en étroite articulation avec les responsables de BOP et les opérateurs. La définition précise des taux de chute des projets est par ailleurs déterminante, dans la mesure où les restes-à-payer ne sont pas intégralement couverts par les crédits reportables et qu’aucune ouverture de crédits nouveaux n’est prévue, au moins pour le prochain exercice budgétaire.
 
@@ -969,7 +953,6 @@ En 2025, les opérateurs ont exécuté -8,3 M€ en AE et 409 M€ en CP88. Pour
 [^83]: 83 Dans sa réponse, le responsable de programme indique « Ces documents sont des documents de travail internes à l’administration, sans caractère décisionnel. Il a été fait le choix de ne pas les transmettre, afin de préserver la qualité du dialogue de gestion construite avec les ministères ces dernières années et sur laquelle nous capitalisons pour l’avenir. » 84 Un rétablissement de crédits de 38,3 M€ auprès de l’ANAH a été opéré au 13 décembre 2024. 85 Les principaux retraits d’engagement issus de diminution de dotations à des opérateurs se sont matérialisés sur le BOP MEFR (87,4 M€, correspondant à la réduction de la dotation ADEME au titre de la décarbonation de l’industrie ; 5,8 M€ liés aux petits projets de décarbonation mis en œuvre par l’ASP), TECO (7 M€ liés au fonds de renouvellement des friches polluées piloté par l’ADEME pour une minorité de crédits) et CMAA (1,8 M€ liés à la convention quartiers fertiles avec l’ANRU). 86 Source RBOP. 87 Source RPROG, en l’absence de réponse exhaustive du RBOP sur ce point au 10 février 2026. 88 Hors BOP MEFR, pour lequel les données n’ont pas été communiquées de manière exhaustive par le RBOP au 20 février 2026.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 - de manière générale, les opérateurs du BOP TECO, pour lesquels le responsable de BOP considère que leur exécution, hors ADEME, est inférieure de 45 % par rapport aux prévisions des budgets initiaux, en raison des retards pris dans certains projets, voire leur abandon, ou leur moindre coût par rapport aux prévisions initiales ;
 
@@ -1010,7 +993,6 @@ La chronique d’exécution des crédits, reconstituée s’agissant des trois p
 [^90]: 90 Seul un transfert entrant est comptabilisé, à hauteur de 9 M€ en AE=CP. Il a été réalisé en 2021, du programme 424, pour le financement de projets de recherche nucléaire. La quasi-intégralité des transferts est donc constituée de transferts sortants, du programme 362 vers d’autres programmes du budget général. 91 En incluant les ouvertures de crédits relance directement sur le programme 190 en 2020.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 ### II - Programme n°363 – Compétitivité
 
@@ -1081,7 +1063,6 @@ La répartition des CP consommés par action et par budget opérationnel s’ét
 [^95]: 95 Brique Mise à niveau numérique de l'État - Continuité pédagogique n° 3215.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ###### Graphique n° 4 : répartition des CP consommés par action – programme 363 (M€)
 
@@ -1214,7 +1195,6 @@ D’après les données fournies par la direction du budget, 42,0 Md€ d’AE o
 [^97]: 97 Cf. article 15 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances. 98 En début de gestion 2021, la mission Plan de relance disposait de 39,3 Md€ d’AE et de 22,2 Md€ de CP, dont 3,1 Md€ d’AE et 0,3 Md€ de CP issus de reports 2020 vers 2021. Ces reports s’expliquent par le fait que des engagements pris en 2020 sur d’autres supports budgétaires ont été couverts par des CP de la mission Plan de relance. Cf. Cour des comptes, Analyse de l’exécution budgétaire 2021 – Mission Plan de relance, avril 2022.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 Comme l’objet de la mission l’exigeait, la consommation d’AE a été élevée dès l’année 2021 (35,0 Md€) avant de rapidement décroître. À compter de 2024, l’exécution en AE a été négative, les annulations d’engagements excédant, en valeur absolue, le flux des nouveaux engagements pris.
 
@@ -1314,7 +1294,6 @@ Au niveau de la mission, l’écart AE-CP, c’est-à-dire le volant d’AE rest
 [^99]: 99 Ce montant résulte de la contraction de 42Md€ d’AE engagées et de 38,56 Md€ de CP décaissés.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Le montant des restes à payer sur le programme 363 – Compétitivité s’élevait à 352,7 M€ au 31 décembre 2025, soit un montant comparable à celui des restes à payer constatés sur le programme 364 au moment de son placement en extinction (374,8 M€).
 
@@ -1372,7 +1351,6 @@ L’exécution du programme 364 Cohésion s’est caractérisée, dès 2021, par
 [^102]: 102 La comparaison opérée dans le cadre de la présente note ne prend toutefois pas en compte le fait que certains crédits opérés en gestion intermédiée, c’est-à-dire confiés à des opérateurs, peuvent apparaître « exécutés » du point de vue de l’État sans pour autant avoir été mobilisés par leur affectataire. Le rythme de décaissement mesuré au moyen de la comptabilité budgétaire doit donc se lire comme un majorant du rythme réel. 103 Cf. Présentation stratégique du programme, projet annuel de performance (PAP) annexé au projet de loi de finances 2021.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 ###### Graphique n° 7 : taux d’atteinte des objectifs de décaissements fixés en 2020
 
@@ -1445,7 +1423,6 @@ La direction du budget prévoit ainsi que de nombreux budgets opérationnels de 
 [^104]: 104 Cf. France Stratégie, Approche macroéconomique, Comité d’évaluation du plan France Relance, rapport final volume 1, janvier 2024. 105 Le programme 362 Écologie – mise en extinction du plan de relance pourrait lui-même être placé en extinction à l’horizon 2027. 106 Aucune information n’est à ce stade disponible concernant la date prévisionnelle de clôture des budgets opérationnels 0362-CDIE, 0362-TMER, 0363-MEFR et 0363-MENJ. Le budget opérationnel 0362-MENJ a été clôturé en 2025. 107 0362-CINT, 0362-CJUS, 0363-CDMA, 0363-CDPN, 0363-CRSC, 0363-DITP, 0363-DNUM et 0363-SGDN (possible prolongation au-delà de 2026). 108 0362-CMAA, 0362-ENER, 0362-MCTR (possible prolongation au-delà de 2027). 109 0363-CMCC, 0363-CDGN (possible prolongation au-delà de 2028). 110 0362-TECO. 111 0363-CDCR au titre du financement du siège de la direction générale de la sécurité intérieure (DGSI).
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 Le budget opérationnel 0362-MEFR serait quant à lui maintenu jusqu’en 2042, notamment afin de porter les engagements pris par l’État en faveur de la filière hydrogène (jusqu’en 2036) et de la décarbonation de l’industrie (jusqu’en 2042).
 
@@ -1486,7 +1463,6 @@ La Cour formule la recommandation suivante :
 Annexe n° 1 : suivi des recommandations formulées  au titre de l’exécution budgétaire 2024 ............. 62
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 <!-- tableau id=p062-t161 pages=62 -->
 - **Titre** : Annexe n° 1 : suivi des recommandations formulées au titre de l’exécution budgétaire 2024

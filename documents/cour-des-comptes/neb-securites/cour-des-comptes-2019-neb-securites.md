@@ -144,7 +144,6 @@ Introduction ...................................................................
 3.1 Les dépenses fiscales ............................................................ 71 3.2 Les opérateurs ...................................................................... 74 3.3 Les fonds sans personnalité juridique .................................. 76 3.4 L’évolution de la dépense totale sur moyenne période ........ 77
 
 <!-- p. 9 -->
-<!-- entete-page: 9 MISSION SÉCURITÉS -->
 
 ## Introduction
 
@@ -157,7 +156,6 @@ Dotée d’un budget de 20,1 Md€4, la mission Sécurités finance près de 250
 [^3]: 3 Depuis 2013, le périmètre de la mission a connu des modifications significatives : En 2013, le programme 207- Sécurité et éducation routières a été incorporé à la mission Sécurités. En 2014, cette dernière a absorbé la mission Sécurité civile, fusionnée en un programme unique, et en 2015, les effectifs et les rémunérations correspondantes du programme 207- Sécurité et éducation routières ont été transférés au programme 216-Conduite et pilotage des politiques de l’intérieur, relevant de la mission Administration générale et territoriale de l’État (AGTE). Toute comparaison dans le temps de l’évolution des crédits ou des effectifs de la mission Sécurités doit donc tenir compte de ces variations de périmètre. 4 20 135 M€ de crédits de paiement (CP) ouverts en loi de finances initiale pour 2019. 5 250 382 ETPT exécutés en 2019.
 
 <!-- p. 10 -->
-<!-- entete-page: COUR DES COMPTES 10 -->
 
 En 2019, le périmètre de la mission n’a pas été modifié de manière significative. Les dépenses fiscales, dont l’évaluation doit être affinée, restent proportionnellement modestes, de l’ordre de 140 M€, et portent essentiellement sur l’exonération d’impôt sur les revenus des indemnités versées aux sapeurs-pompiers volontaires et aux réservistes de la gendarmerie ainsi que sur l’exonération d’impôt sur les revenus des indemnités journalières d’absence temporaire (IJAT) versées aux gendarmes mobiles et aux CRS. Les financements de l’État sont complétés d’attributions de produits et de fonds de concours d’un montant de 210 M€6, provenant essentiellement du remboursement de prestations de sécurité effectuées au profit de tiers (EDF, Banque de France, CEA) et de services d’ordre indemnisés.
 
@@ -174,14 +172,12 @@ En outre, le dynamisme de la masse salariale de la mission Sécurités est accé
 [^6]: 6 216,2 M€ en AE et en CP pour l’ensemble de la mission. 7 Discours du président de la République aux forces de sécurité du 18 octobre 2017.
 
 <!-- p. 11 -->
-<!-- entete-page: 11 MISSION SÉCURITÉS -->
 
 L’exercice 2019 s’inscrit dans la continuité des précédents s’agissant de l’effort en matière de recrutement, tandis que les dépenses d’équipement sont en retrait. Des interrogations persistent sur la viabilité à moyen terme des orientations choisies, tant la réalisation des objectifs paraît s’éloigner d’une trajectoire de dépenses soutenable, pour un surcroît d’efficacité opérationnelle encore incertain.
 
 [^8]: 8 Le protocole de modernisation des parcours professionnels, des carrières et des rémunérations (PPCR) adopté en novembre 2015 est applicable à l’ensemble des fonctions publiques. 9 Le protocole pour la valorisation des carrières, des compétences et des métiers dans la police nationale, signé le 11 avril 2016, et le protocole pour la valorisation des carrières, des compétences et des métiers dans la gendarmerie nationale, signé le même jour. 10 Dont le montant est passé de 30 euros au 1er janvier 2015 à 39 euros au 1er juillet 2017.
 
 <!-- p. 12 -->
-<!-- entete-page: COUR DES COMPTES 12 -->
 
 # 1 ANALYSE DE L’EXECUTION BUDGETAIRE
 
@@ -200,7 +196,6 @@ Les crédits ouverts en loi de finances initiale pour 2019 étaient légèrement
 Cette augmentation générale des crédits ouverts recouvre cependant des évolutions différenciées. Ainsi, la hausse des crédits de masse salariale, 2,6 %, est compensée par la diminution des crédits ouverts hors titre 2, (- 2,7 % en AE et – 2,1 % en CP). La plus forte évolution concerne la baisse des autorisations d’engagement ouvertes au profit du programme 161-Sécurité civile, qui diminuent de 46 % pour les crédits hors titre 2. Elle s’explique par la forte progression qu’avaient connu les autorisations d’engagement en 2018 en raison de l’acquisition d’avions multi-rôles destinés à renouveler la flotte aérienne et qui n’est logiquement pas reconduite en 2019. La baisse des ouvertures de crédits de paiement en hors titre 2 est en revanche imputable à la police nationale (- 4,2 %) et à la gendarmerie nationale (-2,2 %).
 
 <!-- p. 13 -->
-<!-- entete-page: 13 MISSION SÉCURITÉS -->
 
 <!-- tableau id=p013-t206 pages=13 -->
 - **Titre** : Crédits ouverts par programme en loi de finances initiale
@@ -232,7 +227,6 @@ En crédits hors titre 2, ces mesures sont principalement constituées des dépe
 Concernant les crédits de rémunération, les nouvelles mesures pérennes pesant sur les forces de sécurité intérieure représentent 127,3 M€ pour le programme 152- Gendarmerie nationale et 198,1 M€ pour le programme 176- Police nationale, traduisant l’effet du schéma d’emplois pour 2019 et l’impact du protocole du 19 décembre 2018 (cf. infra).
 
 <!-- p. 14 -->
-<!-- entete-page: COUR DES COMPTES 14 -->
 
 <!-- tableau id=p014-t206 pages=14 -->
 - **Titre** : Incidence des mesures nouvelles en loi de finances initiale pour 2019
@@ -262,7 +256,6 @@ Au sein des mesures nouvelles, faible est l’évaluation des économies structu
 [^11]: 11 Et de transfert et d’économies structurelles. 12 Et dépenses exceptionnelles pour le programme 152. 13 Notamment pour la maintenance du parc automobile, la fonction habillement, la gestion des frais médicaux, l’accompagnement social et le gardiennage de sites.
 
 <!-- p. 15 -->
-<!-- entete-page: 15 MISSION SÉCURITÉS -->
 
 <!-- tableau id=p015-t269 pages=15 -->
 - **Titre** : Passage de la LFI pour 2018 à la LFI pour 2019
@@ -287,7 +280,6 @@ Au sein des mesures nouvelles, faible est l’évaluation des économies structu
 La programmation soumise au visa du contrôleur budgétaire et comptable ministériel (CBCM) ne respecte pas les crédits disponibles. Les prévisions de dépenses de rémunération de la police et de la gendarmerie nationales dépassent ainsi les crédits disponibles, traduisant la prise en compte insuffisante des effets de report de 2018, des mesures catégorielles et des coûts du protocole de décembre 2018 lié à la mobilisation des « gilets jaunes ». Ces éléments importants de déséquilibre ont conduit le CBCM à refuser de viser le DPGECP des programmes 152 – Gendarmerie nationale et 176 – Police nationale.
 
 <!-- p. 16 -->
-<!-- entete-page: COUR DES COMPTES 16 -->
 
 ###### Pour le programme 152- Gendarmerie nationale :
 
@@ -302,7 +294,6 @@ Pour les dépenses hors titre 2, la prévision de consommation s’établissait 
 [^14]: 14 En comptabilisant des fonds de concours et attributions de produits pour 101,8 M€. 15 Ces mesures comprennent la revalorisation de l’allocation de mission judiciaire pour les sous-officiers de gendarmerie (32,6 M€), la revalorisation de l’ISSP (9 M€ hors CAS) et le versement de la PRE gilets jaunes (1,5 M€). 16 Ces reports de charge se décomposent de la manière suivante : 10,1 M€ au titre de l’IJAT ; 9,8 M€ pour la réserve opérationnelle ; 6,1 M€ au titre des incorporations fin 2018 ; 1,1 M€ pour le remboursement au ministère des armées des rémunérations des ouvriers d’État.
 
 <!-- p. 17 -->
-<!-- entete-page: 17 MISSION SÉCURITÉS -->
 
 Ces éléments ont conduit le CBCM à émettre un avis favorable sur la programmation des crédits hors titre 2 du programme, assorti de réserves sur les crédits de titre 2, en raison des problèmes de soutenabilité qu’ils posent.
 
@@ -319,7 +310,6 @@ La prévision de dépenses hors titre 2 du programme s’établissait à 1 319,2
 [^17]: 17 Parmi lesquels des mesures de transferts de 178 ETP et la prise en compte de la sur-exécution du schéma d’emploi en 2018 de 28 ETP.
 
 <!-- p. 18 -->
-<!-- entete-page: COUR DES COMPTES 18 -->
 
 La programmation des crédits hors titre 2 du programme a recueilli un avis favorable du CBCM, assorti de réserves sur les crédits de titre 2 qui posent des problèmes de soutenabilité, et qui pouvaient être gagés sur la réserve hors titre 2.
 
@@ -338,14 +328,12 @@ La prévision de dépenses hors titre 2 du programme 207- Sécurité et éducati
 Ces constats amènent la Cour à reconduire, sa recommandation tenant à l’établissement d’une programmation qui comprenne l’ensemble des besoins inéluctables connus. Comme en 2017 et 2018, l’exécution 2019 n’a pas été exempte de tensions, portant notamment sur les crédits de masse salariale, témoignant ainsi des défauts de la programmation initiale (cf. 1.3).
 
 <!-- p. 19 -->
-<!-- entete-page: 19 MISSION SÉCURITÉS -->
 
 Le ministère de l’intérieur s’est porté volontaire pour expérimenter un nouveau corpus réglementaire relatif à la programmation initiale, dont les règles sont fixées par l’arrêté du 17 décembre 2019 et déclinées au sein du protocole du 20 décembre 2019 signé entre le CBCM et le secrétaire général du ministère de l’intérieur. Cette évolution réglementaire prévoit notamment l’évolution des documents initiaux de programmation (fusion du DRICE et des DPG dans un document unique, rénovation du DPGECP) et la mise à disposition initiale d’au moins 75 % des crédits dès le 2 janvier. Les sous-jacents de la programmation doivent également être mieux mis en évidence. La note d’exécution budgétaire pour l’année 2020 sera l’occasion d’évaluer les effets de cette évolution des pratiques sur la fiabilité de la programmation de la mission Sécurités.
 
 #### Projet de recommandation n° 1. (DGPN, DGGN, DB) Établir une programmation des crédits en fonction des besoins connus et prévisibles afin d’éviter les sous-estimations de la dépense, en particulier pour les crédits de personnel.
 
 <!-- p. 20 -->
-<!-- entete-page: COUR DES COMPTES 20 -->
 
 ### 1.2 La gestion des crédits et sa régularité
 
@@ -360,7 +348,6 @@ En contrepartie de l’abaissement du taux de mise en réserve de 8 à 3 %, pour
 Dans le cadre de l’exécution 2019, le responsable du programme 176 – Police nationale a fait le choix de positionner la réserve sur la prime de résultats exceptionnels, dont le montant avait été augmenté pour tenir compte de la sur sollicitation des forces de sécurité intérieure face à la mobilisation des « gilets jaunes » (18,3 M€), sur la réserve civile (12 M€)
 
 <!-- p. 21 -->
-<!-- entete-page: 21 MISSION SÉCURITÉS -->
 
 et sur l’avantage spécifique d’ancienneté (2,1 M€). Pour sa part, la gendarmerie nationale a réparti le gel sur toutes les unités budgétaires, avec une part plus importante positionnée sur les moyens mobiles, l’équipement et les SIC. Le positionnement de la mise en réserve sur des dépenses pilotables participe à l’effort de sincérisation souhaité par la Cour.
 
@@ -375,7 +362,6 @@ Les montants rendus libres pour emploi se sont établis, dans la gendarmerie nat
 [^18]: 18 Un reliquat de titre 2 du programme 161 a aussi été annulé.
 
 <!-- p. 22 -->
-<!-- entete-page: COUR DES COMPTES 22 -->
 
 <!-- tableau id=p022-t206 pages=22 -->
 - **Titre** : Évolution 2019 de la réserve de précaution de la mission Sécurités (T2 et HT2)
@@ -405,7 +391,6 @@ La police a, quant à elle, obtenu un dégel de 3,6 M€ en autorisations d’en
 Le programme 161- Sécurité civile a bénéficié d’un dégel de l’intégralité de la réserve de crédits hors titre 2, soit 6,3 M€ d’autorisations d’engagement et 8,7 M€ de crédits de paiement afin de couvrir les dépenses liées à l’intensité de la saison des feux. La réserve de précaution a été utilisée pour financer le carburant et le retardant des aéronefs, les colonnes de renfort ainsi que les véhicules FORMISC. Elle a aussi servi à compenser la moindre recette au titre de l’INPT due à un retard de paiement d’autres contributeurs.
 
 <!-- p. 23 -->
-<!-- entete-page: 23 MISSION SÉCURITÉS -->
 
 #### 1.2.2 Des mouvements en cours de gestion à l’origine d’une augmentation des crédits disponibles
 
@@ -428,7 +413,6 @@ Le montant des fonds de concours perçus par le programme 152- Gendarmerie natio
 Le programme 176- Police nationale a bénéficié de fonds de concours à hauteur de 22,1 M€, en légère diminution par rapport à 2018 (29,1 M€), mais s’établissant à un niveau supérieur à celui programmé (16,3 M€). L’essentiel des crédits proviennent de trois fonds de concours : la participation de l’Union européenne au fonctionnement de la police nationale19—en forte diminution entre 2018 (10,4 M€) et 2019 (5,6 M€)— la participation des acteurs publics et privés à la lutte contre l’insécurité20 (12,8 M€) et la participation au financement de divers travaux d’équipement21 (3,4 M€). Les attributions de produits, qui s’établissent à 19,3 M€, proviennent pour l’essentiel de services d’ordres indemnisés (16,1 M€).
 
 <!-- p. 24 -->
-<!-- entete-page: COUR DES COMPTES 24 -->
 
 Pour le programme 161- Sécurité civile, le montant des fonds de concours perçus (16,6 M€ en AE et en CP) est proche de celui attendu (16,5 M€). Le différentiel est notamment imputable aux retards des contributions partenaires de la sécurité civile aux frais de fonctionnement du projet ANTARES.
 
@@ -469,7 +453,6 @@ MISSION SÉCURITÉS 25
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: 27 MISSION SÉCURITÉS -->
 
 ###### 1.2.2.4 Des annulations limitées intervenues en fin de gestion
 
@@ -484,7 +467,6 @@ Sur le programme 161- Sécurité civile, seuls des crédits de rémunération on
 Au total, les ouvertures en loi de finances rectificative (211,4 M€ d’AE et CP), portant exclusivement sur des crédits de rémunération, ont été compensées par des annulations (93,6 M€ d’AE et 57,1 M€ de CP), portant essentiellement sur les crédits hors titre 2. Ainsi, l’exécution montre que les besoins de crédits de titre 2 sont gagés par des annulations de crédit hors-titre 2 qui ont pour effet d’affecter le niveau d’équipement des deux forces de sécurité intérieure.
 
 <!-- p. 28 -->
-<!-- entete-page: COUR DES COMPTES 28 -->
 
 <!-- tableau id=p028-t222 pages=28 -->
 - **Titre** : Ouvertures et annulations de crédits de la mission Sécurités
@@ -512,7 +494,6 @@ Contrairement aux années précédentes, le responsable du programme 152- Gendar
 Le responsable du programme 161- Sécurité civile a eu recours à la fongibilité des crédits pour exécuter en dépenses de fonctionnement certaines dépenses budgétées en dépenses d’investissement, telle que la partie non immobilisable des dépenses relatives à certains projets d’investissement comme le système d’alerte et d’information des populations (+ 4,2 M€). Les mouvements budgétaires ont aussi permis d’abonder les dépenses de fonctionnement relatives au maintien en condition opérationnelle (MCO) (+ 1,6 M€ en CP par rapport à la LFI) et les dépenses d’intervention relatives aux colonnes de renfort et aux crédits d’extrême urgence (+ 2,6 M€ en CP).
 
 <!-- p. 29 -->
-<!-- entete-page: 29 MISSION SÉCURITÉS -->
 
 Par ailleurs, le responsable du programme 176- Police nationale a fait usage de la fongibilité des crédits pour financer à l’aide du titre 5 des dépenses de fonctionnement. La fongibilité a ainsi permis de financer les dépenses non prévues liées au mouvement des gilets jaunes et à l’organisation du sommet du G7. Il s’agit également de crédits initialement programmés sur des activités de maintenance lourde ou de construction (19 M€), de SIC (9 M€) et de parc lourd (6,4 M) exécutés en titre 3.
 
@@ -546,7 +527,6 @@ Le solde important d’autorisations d’engagement (293,6 M€ contre 255,2 M�
 Les dépenses de la mission Sécurités continuent de croître en 2019, d’environ 5 % en crédits de paiement et en autorisations d’engagement par rapport à 2018.
 
 <!-- p. 30 -->
-<!-- entete-page: COUR DES COMPTES 30 -->
 
 ##### Graphique n° 3 : Exécution 2015-2019 (Mds €)
 
@@ -555,7 +535,6 @@ Comme en 2018, les dépenses exécutées, en crédits de paiement, dépassent le
 ##### Graphique n° 4 : LFI et exécution 2015-2019 (CP, Mds €)
 
 <!-- p. 31 -->
-<!-- entete-page: 31 MISSION SÉCURITÉS -->
 
 Le poids prépondérant des dépenses de personnel au sein de la mission Sécurités (85 %) engendre un effet d’éviction sur les autres dépenses, notamment l’investissement, qui ne représente que 2,3 % des dépenses de la mission. Cet effet d’éviction est aggravé par les annulations décidées en gestion sur les crédits hors titre 2.
 
@@ -570,7 +549,6 @@ Source : CHORUS (*) Contribution au CAS- Pensions comprise
 Le schéma d’emplois de la mission s’établissait à 2 388 ETP, en nette augmentation par rapport à 2018 (1 870 ETP). Les crédits de rémunération ouverts pour le financer en loi de finances initiale pour 2019 progressaient de 2,6 % par rapport à 2018, à 17 281 M€, dans une proportion supérieure à l’évolution du plafond d’emplois de la mission, fixé à 254 507 ETPT, en croissance de 0,2 % par rapport à 2018.
 
 <!-- p. 32 -->
-<!-- entete-page: COUR DES COMPTES 32 -->
 
 <!-- tableau id=p032-t206 pages=32 -->
 - **Titre** : Structure de la variation des dépenses de personnel (hors CAS- Pensions) en 2019
@@ -602,7 +580,6 @@ Le schéma d’emplois réalisé en 2019 par la mission Sécurités (2 362 ETP) 
 [^22]: 22 La consommation des emplois en ETPT n’est pas disponible pour la mission Sécurités.
 
 <!-- p. 33 -->
-<!-- entete-page: 33 MISSION SÉCURITÉS -->
 
 <!-- tableau id=p033-t206 pages=33 -->
 - **Titre** : Évolution 2014-2018 de l’exécution des schémas d’emplois de la mission Sécurités23
@@ -623,7 +600,6 @@ Dans la gendarmerie, le schéma d’emplois exécuté est proche de la prévisio
 [^23]: 23 À périmètre constant. 24 Lié notamment à des moindres départs à la retraite au sein du CEA.
 
 <!-- p. 34 -->
-<!-- entete-page: COUR DES COMPTES 34 -->
 
 <!-- tableau id=p034-t206 pages=34 -->
 - **Titre** : Réalisation du schéma d’emplois de la mission Sécurités
@@ -647,7 +623,6 @@ Par ailleurs, le schéma d’emplois de la mission pour 2018 intégrait le plan 
 [^25]: 25 En 2016 et 2017, les durées de scolarité avaient été réduites de 12 à 8 mois pour les gendarmes et de 12 à 9,5 mois pour les policiers. 26 La programmation pluriannuelle de la mission prévoit une cible globale de 4 000 substitutions pour la période 2018-2022 (500 par an pour la police et 300 par an pour la gendarmerie), afin de mobiliser les personnels de catégorie active et les militaires en priorité sur les missions où leurs prérogatives particulières sont indispensables.
 
 <!-- p. 35 -->
-<!-- entete-page: 35 MISSION SÉCURITÉS -->
 
 ###### 1.3.1.2 Des écarts persistants avec le plafond d’emplois voté
 
@@ -658,7 +633,6 @@ Le plafond d’emplois de la mission Sécurités exécuté, représentant 250 38
 Or en 2019, l’augmentation du plafond d’emplois est limitée (+ 548), en raison principalement de la réduction du plafond d’emplois de la gendarmerie nationale, et pouvait théoriquement être atteinte par la réalisation du schéma d’emploi fixé à 2 388 ETP.
 
 <!-- p. 36 -->
-<!-- entete-page: COUR DES COMPTES 36 -->
 
 <!-- tableau id=p036-t193 pages=36 -->
 - **Titre** : Évolution du plafond d’emplois
@@ -685,7 +659,6 @@ L’article 11 de la loi de programmation des finances publiques pour les année
 [^27]: 27 Selon cet article de la LPFP, à compter de l’exercice 2019, le plafond des autorisations d’emplois prévu en loi de finances initiales, spécialisé par ministère, ne peut excéder de plus de 1 % la consommation d’emplois constatée dans la dernière loi de règlement, corrigée de l’incidence des schémas d’emplois, des mesures de transfert et des mesures de périmètre intervenus ou prévus.
 
 <!-- p. 37 -->
-<!-- entete-page: 37 MISSION SÉCURITÉS -->
 
 <!-- tableau id=p037-t145 pages=37 -->
 |  |
@@ -705,7 +678,6 @@ Ce besoin de financement est la conséquence de quatre facteurs. Il résulte en 
 En second lieu, l’intensité opérationnelle de la fin de l’année 2018, mobilisant un nombre important de gendarmes mobiles et de réservistes, a conduit à d’importants reports de charge considérés comme « non frictionnels » sur l’exercice 2019, estimé par le responsable de programme à 27,1 M€. Il est constitué du paiement d’une partie de l’IJAT (10,1 M€) et d’une partie de la rémunération différée de la réserve opérationnelle (9,8 M€), 19 M€ ayant par ailleurs été ouverts en LFI pour les convocations supplémentaires des réservistes fin 2018. La décision de maintenir un niveau important de mobilisation des réservistes en 2018 et de différer à l’exercice 2019 leur rémunération entre en contradiction avec le principe d’annualité de l’autorisation budgétaire.
 
 <!-- p. 38 -->
-<!-- entete-page: COUR DES COMPTES 38 -->
 
 En troisième lieu, quoique moins importantes qu’en 201828, les difficultés de budgétisation du titre 2 de la gendarmerie nationale perdurent. L’impact du glissement vieillesse-technicité négatif a ainsi été sur-estimé29 et le coût du schéma d’emploi 2018 en année pleine sous-estimé30. La gendarmerie nationale évalue les insuffisances structurelles de budgétisation et les majorations de dépenses liées à des hypothèses inadaptées à hauteur de 44,8 M€.
 
@@ -716,7 +688,6 @@ Pour faire face à cette impasse budgétaire, le ministère de l’intérieur s�
 [^28]: 28 En 2018, la part des erreurs de prévision et des mesures interministérielles incorrectement prises en compte représentait 85 % des facteurs de sous-budgétisation d’après le rapport IGF-IGA « Respect des plafonds de masse salariale », janvier 2019. 29 Le projet annuel de performance prévoyait un GVT positif à 55 M€ et un GVT négatif à – 78,7 M€, soit un solde à -23,7 M€. L’exécution s’est avérée bien en-deçà de ces prévisions avec un GVT positif à hauteur de 56,6 M€, un GVT négatif de – 69,6 M€, soit un solde de – 13,1 M€. 30 Programmé à 3,5 M€ l’impact du schéma d’emploi 2018 en année pleine a été exécuté à hauteur de 5,9 M€. 31 Un audit sur « Le dépassement de l’IJAT des gendarmes mobiles en 2019 » (décembre 2019) a identifié les quatre principaux déterminants du dépassement, alors estimé à 11,5 M€. Il s’agissait en premier lieu des reports de 2018 (5 M€), de l’accélération des liquidations (2,5 M€), de l’engagement des forces à un niveau élevé (2,5 M€) et enfin de l’organisation du G7 (1,5 M€). 32 Source : CBCM intérieur.
 
 <!-- p. 39 -->
-<!-- entete-page: 39 MISSION SÉCURITÉS -->
 
 Le risque de dépassement de l’autorisation budgétaire, après dégel de la réserve (20,5 M€ hors CAS – Pensions et 17,0 M€ CAS compris) a conduit à l’adoption de mesures d’économies en cours d’année : le décalage des dates d’entrée en école (30,6 M€) et l’ajustement des enveloppes destinées à la réserve opérationnelle (38 M€). Enfin, l’ouverture de 56,7 M€ en titre 2 par la loi de finances rectificative du 2 décembre 2019 a permis de financer les mesures additionnelles du protocole de 2018.
 
@@ -727,7 +698,6 @@ Comme pour la gendarmerie nationale, ce besoin de financement résultait de l’
 Lors de la réunion interministérielle du 1er juillet 2019, le ministère de l’intérieur s’est aussi engagé pour le programme 176 – Police nationale à contenir le dépassement des crédits de titre 2 (hors CAS – Pensions), hors impact budgétaire des mesures du protocole de 2018, qui serait financé par une loi de finances rectificative, dans les limites des crédits accordés par la loi de finances initiale. Un dépassement résiduel de 15,7 M€33 était gagé sur la réserve hors titre 2.
 
 <!-- p. 40 -->
-<!-- entete-page: COUR DES COMPTES 40 -->
 
 Le risque de dépassement de l’autorisation budgétaire, après dégel de la réserve a conduit à l’adoption de mesures d’économies en cours d’année, sur la prime de résultat exceptionnel (PRE), la réserve civile et l’enveloppe de l’ASA. Le programme 176 – Police nationale a bénéficié de l’ouverture de 128,2 M€ HCAS en titre 2 par la loi de finances rectificative du 2 décembre 2019. Outre le financement du protocole de décembre 2018 (67,2 M€) et la couverture du dépassement résiduel prévu (11 M€), 50 M€ ont été ouverts pour l’indemnisation d’une partie des heures supplémentaires (cf. 2.1). Au final, le programme 176 – Police nationale a affiché une sous-consommation de 23,2 M€, liée notamment aux difficultés rencontrées dans le cadre du passage à Dialogue 2 (10 M €)34, à la sous-consommation de l’enveloppe consacrée au paiement des heures supplémentaires (5,8 M€), à la surcompensation des mesures d’indemnisation du CET en cours de gestion (3,2 M€).
 
@@ -738,7 +708,6 @@ Au-delà des défaillances techniques et des sous-estimations de dépenses, l’
 [^33]: 33 Dépassement ramené à 11,01 M€ en CRG2. 34 Il s’agit d’un report de charge sur 2020.
 
 <!-- p. 41 -->
-<!-- entete-page: 41 MISSION SÉCURITÉS -->
 
 ###### 1.3.1.4 Des mises à disposition gratuites de personnel qui perdurent
 
@@ -764,7 +733,6 @@ Dans la police nationale, 116 agents sont concernés pour un coût salarial indu
 [^35]: 35 1 383 en ne comptant que les mises à disposition sous plafond d’emplois du programme 152- Gendarmerie nationale (donnée : responsable de programme). En effet, plus de 2 500 gendarmes (gendarmerie maritime et gendarmerie de l’air) sont restés affectés au ministère des armées à la suite de l’intégration de la gendarmerie au ministère de l’intérieur.
 
 <!-- p. 42 -->
-<!-- entete-page: COUR DES COMPTES 42 -->
 
 Pour la sécurité civile, les enjeux sont plus limités. Trois personnels exercent leur activité à l’extérieur du ministère de l’intérieur, essentiellement au profit d’organismes de coordination de politiques publiques de sécurité.
 
@@ -783,7 +751,6 @@ En exécution, les crédits de paiement consommés s’élèvent à 2 253,9 M€
 [^36]: 36 Article 33 de la loi n° 2016-483 du 20 avril 2016 relative à la déontologie et aux droits et obligations des fonctionnaires.
 
 <!-- p. 43 -->
-<!-- entete-page: 43 MISSION SÉCURITÉS -->
 
 <!-- tableau id=p043-t206 pages=43 -->
 - **Titre** : Exécution des crédits de fonctionnement de la mission Sécurités
@@ -805,7 +772,6 @@ Pour le programme 176- Police nationale, malgré une baisse sensible par rapport
 Les dépenses de mise en fourrière sont désormais prises en compte en programmation. Elles ont toutefois été à nouveau sous-estimées en 2019 avec un différentiel de 23,3 M€ en autorisations d’engagement et 1,6 M€ en crédits de paiement entre la programmation et l’exécution. Le responsable de programme justifie cet écart en autorisations d’engagement par la décision, prise dans le courant du deuxième semestre 2019, d’engager et de signer, des conventions pluriannuelles pour certains départements.
 
 <!-- p. 44 -->
-<!-- entete-page: COUR DES COMPTES 44 -->
 
 Pour la gendarmerie nationale, malgré une baisse (1,9 %) par rapport à 2018, les dépenses de fonctionnement et d’équipement s’élèvent à 1 183,1 M€, contre 1 141 M€ prévus en loi de finances initiale, le dynamisme de ce poste de dépense s’expliquant notamment par l’emploi soutenu de la gendarmerie mobile et la hausse des prix des carburants.  Si les frais de fonctionnement de la gendarmerie mobile restent stables dans l’ensemble, à hauteur de 73,2 M€ en 2019, les dépenses de déplacement enregistrent une hausse de 8% tandis que celles d’alimentation diminuent de 9 %. Le responsable de programme justifie ces variations en apparence contradictoires par une imputation d’une partie des dépenses d’alimentation des militaires de la gendarmerie mobile sur l’activité « transports et déplacements »37. Enfin, le plan d’apurement et le plan de gestion des autorisations d’engagement pluriannuelles initiés dès 2017 et poursuivis en 2018 ont permis de supprimer la « dette loyers »38.
 
@@ -814,7 +780,6 @@ De même, les crédits de fonctionnement exécutés au titre du programme 161- S
 [^37]: 37 L’imputation des dépenses d’alimentation sur l’activité « transports et déplacement » est effective lorsque les manœuvres sont planifiées et le lieu où s’alimenteront les gendarmes mobiles déterminé très en amont de ces opérations, comme cela a pu être le cas en 2019 avec le G7 à Biarritz. 38De 110 M€ en autorisations d’engagement et 90 M€ en crédits de paiement fin 2017, la « dette loyers » est constituée, fin 2019, de 39 M€ de reports de charges considérés comme frictionnels, destinés à payer en janvier certaines échéances de décembre.
 
 <!-- p. 45 -->
-<!-- entete-page: 45 MISSION SÉCURITÉS -->
 
 <!-- tableau id=p045-t193 pages=45 -->
 - **Titre** : Évolution de certaines dépenses de fonctionnement
@@ -849,7 +814,6 @@ Les dépenses d’investissement ne constituent qu’une faible part (2,3 %)39 d
 [^39]: 39 468,81 M€ de crédits de paiement exécutés sur le titre 5 en 2019.
 
 <!-- p. 46 -->
-<!-- entete-page: COUR DES COMPTES 46 -->
 
 Les crédits d’investissement ouverts en loi de finances initiale pour 2019 s’établissaient à 501,5 M€ en autorisations d’engagement et à 555,1 M€ en crédits de paiement, en baisse, respectivement de 47 % et de 13 % par rapport à 2018. La baisse des autorisations d’engagement est principalement imputable au programme 161 – Sécurité civile. Marquée par la signature du marché de renouvellement de sa flotte d’avions de lutte contre les feux de forêt, l’année 2018 avait en effet enregistré d’importantes ouvertures d’autorisations d’engagement40.
 
@@ -874,7 +838,6 @@ Le taux d’engagement des crédits d’investissement de la police nationale pr
 [^40]: 40 En 2018, 440 M€ avaient été ouverts en loi de finances initiale pour le programme 161 – Sécurité civile, contre 42,3 M€ en 2019. 41 Il est en 2019 de 93,7 % des crédits ouverts en LFI, pour un taux de 71,3 % en 2018.
 
 <!-- p. 47 -->
-<!-- entete-page: 47 MISSION SÉCURITÉS -->
 
 Plusieurs projets d’investissement, financés sur les crédits du programme 176- Police nationale ont été transmis en 2019 au secrétariat général pour l’investissement (SPGPI). Il s’agit du projet de construction d’un nouvel hôtel de police à Amiens, dont le montant est évalué entre 25 et 30 M€, hors coût d’acquisition du terrain d’un montant de 1,9 M€. Ce projet, communiqué au SGPI au titre de 2018, et pour lequel il n’avait formulé aucun avis, a été représenté, à sa demande, en 2019. Les études de maîtrise d’œuvre ont été lancées au deuxième trimestre de 2019. Le deuxième projet présenté concerne le relogement de l’hôtel de police d’Annecy, pour montant estimé à 22 M€ hors foncier42. Le lancement des études de maîtrise d’œuvre est prévu pour 2020. La troisième opération présentée concerne la création d’un nouveau cantonnement de CRS sur le site de Vélizy, pour un coût initial estimé à 25,5 M€. Le lancement du marché d’aide à la maîtrise d’œuvre est prévu courant 2020. Le SGPI n’a formulé aucun avis sur ces trois projets.
 
@@ -896,7 +859,6 @@ L’immobilier et les véhicules ont constitué les investissements prioritaires
 [^42]: 42 Un site est en cours d’acquisition par la ville d’Annecy, qui le mettra à disposition de l’État. 43 Les études de maîtrise d’œuvre devraient être lancées en 2022 (2,2 M€) et les travaux en 2023 (14,2 M€).
 
 <!-- p. 48 -->
-<!-- entete-page: COUR DES COMPTES 48 -->
 
 Selon les données Chorus, les acquisitions de véhicules sont en baisse de 17% par rapport à 2018, soit 11,4 M€ de crédits de paiement en moins, ce qui marque un net ralentissement dans le renouvellement de la flotte automobile45.
 
@@ -905,7 +867,6 @@ Pour le programme 152- Gendarmerie nationale, les crédits engagés, comme ceux 
 [^44]: 44 Les autres opérations reportées sont : le relogement des services de la Préfecture de Police au 36, Quai des Orfèvres (montant estimé à 15 M€), la restructuration du commissariat de police de Mérignac (7 M€ programmés en 2020), la construction du commissariat de Wattignies (estimée à 5,2 M€) et le Schéma directeur rennais (AE de travaux de 3,8 M€ délégués en 2020 ou 2021). 45 La différence avec les données présentées en partie 2 s’explique par la différence de périmètre. Sont ici prises en compte les seules acquisitions de véhicules. La partie 2 tient aussi compte du coût d’équipement des véhicules et du coût de leur maintien en condition opérationnelle. 46 En 2019, 14,4 M€ d’autorisations d’engagement et 1,7 M€ de crédits de paiement ont été programmés. Cette opération s’échelonnera jusqu’en 2025. 47 Le responsable de programme justifie ces reports par la non-levée de la réserve de précaution 2019.
 
 <!-- p. 49 -->
-<!-- entete-page: 49 MISSION SÉCURITÉS -->
 
 <!-- tableau id=p049-t204 pages=49 -->
 - **Titre** : Principaux investissements de la gendarmerie nationale
@@ -928,7 +889,6 @@ Les autres investissements importants ont porté sur les véhicules des unités 
 [^48]: 48 Ces taux étaient respectivement de 80 % et de 64,6 % en 2018. 49 Le coût total du projet est évalué à 366,7 M€ en AE et CP et 66,2 M€ de crédits de paiements sont programmés au titre de 2020. 50 Ce projet vise à moderniser le réseau radio permettant d’interconnecter les réseaux départementaux des SDIS et de rendre interopérables leurs applications.
 
 <!-- p. 50 -->
-<!-- entete-page: COUR DES COMPTES 50 -->
 
 Par ailleurs, si l’investissement immobilier est reparti à la hausse, deux projets ont toutefois été retardés51. Le programme de rénovation des hélicoptères EC145 continue également à faire l’objet de nombreux retards et sa planification est constamment revue. À un nouveau décalage des paiements, s’ajoute le report de l’affermissement de la seconde tranche conditionnelle à 202252. La remise à niveau d’un simulateur de vol, initialement programmée en 2016 et reportée en 2018, puis en 2019, a pu être finalisée en 2019. Enfin, le niveau de réalisation en 2019, des crédits programmés pour le projet SAIP, s’avère inférieur à la programmation initiale53. Le déploiement de la première vague de sirènes a été finalisé, les sites restant à installer sont plus complexes sur le plan technique, entraînant ainsi des retards de consommation de crédits.
 
@@ -952,7 +912,6 @@ Les crédits d’investissement du programme 207- Sécurité et éducation routi
 [^51]: 51 Création d’une dalle béton à l’ESOL Nord pour stockage de berces techniques retardée du fait d’études de sol et enjeux d’urbanisme (montant estimé de 0,5 M€). L’appel d’offres est programmé pour début 2020. Par ailleurs, les négociations sont toujours en cours pour acquérir le terrain destiné à la construction d’une zone de vie pour le centre de déminage de Strasbourg. Les études devraient être lancées en 2021 (montant estimé à 3,7 M€). 52 Seuls 2,2 M€ de crédits de paiement ont été exécutés en 2019 contre 3,4 M€ prévus initialement. 53 2,4 M€ d’AE et 3,4 M€ de CP consommés pour 4,74 M€ et 4,04 M€ CP programmés. 54 Ces taux étaient respectivement de 57,7 % et 53,8 % en 2018.
 
 <!-- p. 51 -->
-<!-- entete-page: 51 MISSION SÉCURITÉS -->
 
 #### 1.3.4 Des dépenses d’intervention en augmentation
 
@@ -981,7 +940,6 @@ Pour le programme 176 - Police nationale, les dépenses d’intervention exécut
 [^55]: 55 Le responsable de programme explique les écarts par l’utilisation, par le programme, du référentiel de programmation par activité. Ainsi, une activité considérée comme étant du titre 6 peut être exécutée, en partie sur du titre 3. Ces écarts se retrouvent également sur les données communiquées par le responsable de programme pour les titre 3 et 5.
 
 <!-- p. 52 -->
-<!-- entete-page: COUR DES COMPTES 52 -->
 
 Les dépenses d’intervention du programme 161 - Sécurité civile, sont en baisse de 3,2 M€ en crédits de paiement par rapport à 2018, malgré la hausse de l’activité opérationnelle. Ces dépenses ont en effet été minorées en 2019 en raison d’un remboursement de 1,4 M€ intervenu en fin d’année au titre du FSUE des dépenses IRMA56.
 
@@ -992,7 +950,6 @@ Les dépenses de titre 6 du programme 207- Sécurité et éducation routières, 
 [^56]: 56 Ce remboursement est intervenu en toute fin d’année via un rétablissement de crédits. Seuls 152 900 € ont pu être dépensés au titre de 2019. 57 Ce montant est en progression régulière et son calcul (prévu par le code général des collectivités territoriales) ne permet pas au responsable de programme d’en maîtriser l’évolution. Il est revu en programmation chaque année à l’issue du vote en conseil de Paris du budget primitif et à l’issue du vote de juillet en première décision modificative. 58 La différence entre les données CHORUS et celles du responsable de programme, qui évalue les dépenses d’intervention à 7,57 M€ en CP, s’explique par des erreurs d’imputation en gestion. 59 L’hypothèse de programmation du dispositif était bâtie sur une augmentation du taux des obligations assimilables du Trésor à deux ans, auquel est adossé le cautionnement de l’État auprès des banques, qui ne s’est pas réalisée. Le coût du dispositif a par conséquent été inférieur à ce qui était programmé.
 
 <!-- p. 53 -->
-<!-- entete-page: 53 MISSION SÉCURITÉS -->
 
 ### 1.4 Perspectives associées à la trajectoire budgétaire
 
@@ -1022,7 +979,6 @@ En 2018, la mission Sécurités était en deçà de l’objectif normé, avec un
 [^60]: 60 Loi n° 2018-32 du 22 janvier 2018 de programmation des finances publiques pour les années 2018 à 2022.
 
 <!-- p. 54 -->
-<!-- entete-page: COUR DES COMPTES 54 -->
 
 La mission Sécurités contribue de surcroît à l’accélération des dépenses du budget général de l’État, dans la mesure où les crédits exécutés en 2019, hors contributions au CAS - Pensions, affichent une progression de 3,1 % par rapport à 2018, supérieure à l’objectif d’évolution en valeur de la dépense de l’État, qui ne devait pas excéder, en 2019, 0,78 %61.
 
@@ -1051,7 +1007,6 @@ La baisse des charges à payer du programme 176 – Police nationale (- 18 M€)
 [^61]: 61 La norme de dépense en valeur correspond à l’ensemble des dépenses « pilotables » de l’État, hors la charge de la dette et hors les contributions au CAS- Pensions. Cet agrégat, exprimé en euros courants, devait progresser de 257,9 Md€ en 2018 à 259,3 Md€ (cf. article 9 de la LPFP pour les années 2018-2022 et exposé général des motifs du projet de loi de finances pour 2019).
 
 <!-- p. 55 -->
-<!-- entete-page: 55 MISSION SÉCURITÉS -->
 
 Le programme 152- Gendarmerie nationale contribue aux charges à payer essentiellement au titre des charges de loyers (59 M€) et des dépenses d’équipement (21 M€).
 
@@ -1098,7 +1053,6 @@ Les restes à payer augmentent, quant à eux, de 26,4 % à la clôture de l’ex
 [^62]: 62 L’article 17 de la LPFP pour les années 2018-2022 prévoit que le montant de restes à payer, retracé en annexe au projet de loi de règlement, ne peut excéder, pour chacune des années 2018 à 2022, le niveau atteint fin 2017.
 
 <!-- p. 56 -->
-<!-- entete-page: COUR DES COMPTES 56 -->
 
 La DGPN et la DGGN expliquent la forte augmentation des restes à payer entre 2018 et 2019 par une modification des règles de comptabilisation des engagements. Pour la DGPN, cette évolution a eu un impact sur des marchés importants, notamment l’habillement (130,4 M€ de restes à payer imputables à cette modification), l’énergie et la téléphonie (98,5 et 22,7 M€), les loyers (60 M€), les frais de fourrières (20,2 M€). À cela s’ajoute l’opération de l’îlot Perrée, de fusion des commissariats des quatre arrondissements centraux, qui prend la forme d’un partenariat public privé engagé en 2019. Cependant, ces changements de comptabilisation et l’opération de l’îlot Perrée n’expliquent que 365 M€, soit un tiers des restes à payer en fin d’année.
 
@@ -1115,7 +1069,6 @@ Selon les protocoles conclus en 2016, les policiers et les gendarmes bénéficie
 [^63]: 63 Protocole PPCR, protocoles d’avril 2016, protocole de décembre 2018. 64 Pour sa part, la sécurité civile est concernée au titre des 372 personnels de police présents au sein du programme 161- Sécurité civile. Le coût cumulé en 2022 du
 
 <!-- p. 57 -->
-<!-- entete-page: 57 MISSION SÉCURITÉS -->
 
 <!-- tableau id=p057-t206 pages=57 -->
 - **Titre** : Coûts annuels supplémentaires liés aux protocoles de 2016 (hors contributions au CAS- Pensions)
@@ -1144,7 +1097,6 @@ Le coût de ces mesures en 2019, qui s’est élevé à 138 M€ (hors contribut
 protocole de 2016 s’élève pour ce programme à près d’1 M€ (donnée : responsable de programme). 65 Revalorisation de l’allocation de maîtrise (AM) pour la police nationale, de l’allocation de mission judiciaire (AMJ) pour la gendarmerie nationale, et de l’indemnité de sujétion spéciale police (ISSP).
 
 <!-- p. 58 -->
-<!-- entete-page: COUR DES COMPTES 58 -->
 
 Enfin, une troisième étape de revalorisation est entrée en vigueur à compter du 1er janvier 2020. Au total, le coût du protocole de 2018 atteindrait alors, pour les deux programmes, un coût annuel cumulé de 238,5 M€ en 2021, hors contribution au CAS - Pensions.
 
@@ -1171,7 +1123,6 @@ Parallèlement à ces mesures, la création de 10 000 emplois supplémentaires a
 [^66]: 66 Le cadencement prévu des sorties d’école est le suivant : 2 000 en 2018 ; 2 500 en 2019 ; 2 500 en 2020 et 3 000 en 2021. 67 Cette évaluation, réalisée par la Cour à partir du schéma d’emplois 2018 de la mission, n’intègre pas d’autres facteurs d’évolution des dépenses de personnel, comme le glissement vieillesse-technicité, les coûts moyens d’entrée et de sortie et les mois moyens d’entrée et de sortie, qui sont susceptibles d’évoluer par rapport à 2018.
 
 <!-- p. 59 -->
-<!-- entete-page: 59 MISSION SÉCURITÉS -->
 
 La progression des crédits de titre 2 ouverts en 2020 (par rapport aux crédits consommés en 2019) au profit de la mission Sécurités est de 260,7 M€, soit un abondement insuffisant pour faire face à l'augmentation prévisible des emplois sans mesure d’économie. De surcroît, le coût supplémentaire par rapport à 2019 des mesures de revalorisation adoptées en 2016 et 2018 peut être évalué à près de 250 M€ (hors contributions au CAS - Pensions).
 
@@ -1184,7 +1135,6 @@ Au total, la conjugaison du plan de renforcement des effectifs et des mesures r�
 [^68]: 68 Le coût annuel des créations d’emplois pour 2020 est estimé à près de 468 M€ (CAS compris. En outre, en 2020, le coût cumulé des protocoles de 2016 et 2018 par rapport à 2018 atteindrait 250 M€ (hors CAS). Il en résulte une augmentation globale d’au moins 716,3 M€.
 
 <!-- p. 60 -->
-<!-- entete-page: COUR DES COMPTES 60 -->
 
 # 2 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -1199,7 +1149,6 @@ Alors que dans la fonction publique de l’État, les heures supplémentaires so
 [^69]: 69 L’astreinte est un temps non compris dans les jours et heures du travail normal, au cours duquel l’agent n’est pas sur son lieu de travail mais doit se tenir prêt à répondre pour intervenir sur une mission inopinée. La permanence est un temps de présence effective au travail, en dehors des jours et heures ouvrables (jours de repos, dimanches, jours fériés et nuits). Le dépassement horaire est le temps effectué au-delà de la durée réglementaire de la vacation ou de la journée de travail par l'agent. Le rappel au service et le report de repos se définit comme la demande faite à un agent de venir accomplir un travail pour les besoins du service, de façon inopinée, en dehors des jours et heures du travail normal, permanences ou astreintes. 70 Article 6 du décret n°2002-60 du 14 janvier 2002 relatif aux indemnités horaires pour travaux supplémentaires.
 
 <!-- p. 61 -->
-<!-- entete-page: 61 MISSION SÉCURITÉS -->
 
 Le stock d’heures supplémentaires des policiers est ancien et s’établissait déjà à 18,1 M€ d’heures en 2008. Le fléchissement amorcé entre 2011 et 2014 (- 11,2 %) connaît un coup d’arrêt en 2015, date à partir de laquelle son évolution apparaît particulièrement dynamique (22,5 %). Le renforcement du plan Vigipirate au niveau « alerte » ainsi que la mobilisation importante de la police nationale dans un contexte de lutte contre le terrorisme, et les restrictions de congés qui en ont résulté, sont les causes principales de cette augmentation. Par ailleurs, entre 2015 et 2016, un protocole transactionnel conclu avec les agents du service de la protection (SDLP) a abondé le stock de 1,2 million d’heures.
 
@@ -1234,7 +1183,6 @@ Sources : Cour des comptes d’après DRCPN Mission temps de travail-DGPN
 [^71]: 71 Les données sur le stock 2019 ne sont pas encore disponibles, le décompte des heures supplémentaires nécessitant des retraitements. Le chiffre définitif du stock d’heures supplémentaires au 31/12/2019 sera fiabilisé au mois d’avril 2020.
 
 <!-- p. 62 -->
-<!-- entete-page: COUR DES COMPTES 62 -->
 
 Le niveau actuel du stock d’heures supplémentaires est porteur de risques financiers pour l’État, qui ne sont actuellement pas pris en compte dans le budget de la mission Sécurités.
 
@@ -1256,7 +1204,6 @@ La charge financière pour la mission Sécurités peut ainsi être estimée à 9
 [^72]: 72 L’article 3 du décret n°2000-194 du 3 mars 2000 fixant les conditions d'attribution d'une indemnité pour services supplémentaires aux fonctionnaires actifs de la police nationale précise que le taux horaire de l’indemnité correspond au 1820e du traitement annuel brut soumis pour pension afférent à l’indice brut 342, multiplié par 1,25.
 
 <!-- p. 63 -->
-<!-- entete-page: 63 MISSION SÉCURITÉS -->
 
 #### 2.1.2 L’indemnisation des heures supplémentaires en 2019 s’est faite dans des conditions insatisfaisantes
 
@@ -1271,7 +1218,6 @@ D’autre part, le ministère de l’intérieur a indemnisé non seulement les h
 [^73]: 73 Il s’agit de la revalorisation de l’allocation de maîtrise à hauteur de 40 € par mois et l’octroi d’un demi-point d’indemnité de sujétion spéciale de police (ISSP) supplémentaire à compter du 1er janvier 2019, deux mesures indemnitaires (deux tranches supplémentaires de 30 € par mois pour l’allocation de maîtrise, les 1er juillet 2019 et 1er janvier 2020).
 
 <!-- p. 64 -->
-<!-- entete-page: COUR DES COMPTES 64 -->
 
 La Cour considère que ces modalités d’indemnisation ne sont pas satisfaisantes. Alors que la loi de finances initiale pour 2020 prévoit une dotation exceptionnelle de 26,5 M€ pour l’indemnisation des heures supplémentaires, à laquelle pourrait s’ajouter une nouvelle ouverture de crédits de titre 2 en fin d’année, le ministère de l’intérieur ne saurait procéder à une nouvelle campagne d’indemnisation dans les mêmes conditions.
 
@@ -1286,7 +1232,6 @@ Afin de faire face à une activité opérationnelle soutenue, dans un contexte s
 [^74]: 74 Sont ici concernées les dépenses d’armes et munitions, d’habillement et de moyens de protection, qui relèvent toutes du titre 3, ainsi que l’acquisition et la maintenance des véhicules, inscrites en dépenses d’investissement. 75 Il s’agit du plan de lutte anti-terroriste (PLAT), du plan de renforcement des forces mobiles (« plan migrants »), du pacte de sécurité (PDS) et du plan de sécurité publique (PSP). À cela s’ajoute le plan « BAC-PSIG », qui a renforcé l’équipement de ces services, bien qu’il n’ait pas été accompagné de l’ouverture de crédits supplémentaires.
 
 <!-- p. 65 -->
-<!-- entete-page: 65 MISSION SÉCURITÉS -->
 
 <!-- tableau id=p065-t206 pages=65 -->
 - **Titre** : Évolution des dépenses d’équipement de la police et de la gendarmerie nationales
@@ -1321,7 +1266,6 @@ En 2019, les dépenses d’équipement ont représenté 2,5 % des dépenses tota
 Jusqu’en 2017, l’effort d’équipement de la gendarmerie nationale, soit 3,4 % des dépenses du programme, apparaît plus prononcé que celui de la police (2,7 %). L’exercice 2018 marque un infléchissement de cette tendance, les dépenses d’équipement de la gendarmerie passant de 3,4 % à 2,7 % des dépenses totales, tandis que celles de la police nationale se maintiennent autour de 2,6 %.
 
 <!-- p. 66 -->
-<!-- entete-page: COUR DES COMPTES 66 -->
 
 La hausse des dépenses d’équipement entre 2012 et 2017 concerne toutes les catégories de matériel. Au sein de la police, le ralentissement de l’effort d’équipement à partir de 2017 s’est traduit par une diminution des dépenses d’armement et de moyens de protection. La stabilité, en valeur absolue, des dépenses d’équipement (0,4 % entre 2017 et 2019), est principalement portée par les dépenses de véhicules.
 
@@ -1353,7 +1297,6 @@ Les véhicules représentent le premier poste de dépenses d’équipement des d
 [^76]: 76 La différence qui peut exister entre les données de la présente note d’exécution budgétaire et celles de la communication au Sénat de mai 2018 sur « l’équipement des forces de l’ordre » s’explique par la prise en compte de périmètres différents. Elle ne remet pas en cause le sens de l’analyse qui est faite de ces données.
 
 <!-- p. 67 -->
-<!-- entete-page: 67 MISSION SÉCURITÉS -->
 
 30 350 véhicules, et une dégradation du taux de disponibilité des véhicules77. L’âge moyen du parc a cependant continué à se réduire, passant de 8,2 à 7 ans pour les quatre roues. S’agissant de la police nationale, le maintien d’un effort important sur les véhicules (+ 30 M€) a permis, depuis 2017 seulement, une amélioration relative de la situation du parc. Le parc de la police nationale est ainsi passé de 29 730 à 31 139 véhicules entre 2017 et 2019 et l’âge moyen des véhicules, après avoir augmenté de 6,78 à 7,4 ans entre 2017 et 2018 s’est stabilisé à 7,4 ans en 2019. De même, le taux de disponibilité des véhicules s’est, en 2019, stabilisé autour de 92,8 %.
 
@@ -1366,7 +1309,6 @@ Bien que les dépenses d’équipement de la gendarmerie et de la police nationa
 [^77]: 77 De 94 % à 93 % entre 2017 et 2018. Les données pour 2019 ne sont pas disponibles.
 
 <!-- p. 68 -->
-<!-- entete-page: COUR DES COMPTES 68 -->
 
 ### 2.3 Une présence policière sur le terrain dégradée
 
@@ -1425,7 +1367,6 @@ Sources : RAP 2013 à 2018 et responsables de programme.
 Les responsables de programme considèrent que l’intensification des activités de formation, dans un contexte de menace terroriste, ainsi que la contraction du temps de travail, consécutive à l’application de la directive européenne de 2003, ont pu contribuer à une baisse du taux d’engagement sur le terrain. La complexification de la procédure judiciaire, constitue un autre élément d’explication. Pour l’heure, ni le renforcement des moyens humains, ni le déploiement des tablettes numériques, « Néopol » et « Néogend », permettant de conduire des procédures en dehors des commissariats n’ont permis d’inverser cette tendance.
 
 <!-- p. 69 -->
-<!-- entete-page: 69 MISSION SÉCURITÉS -->
 
 Ces résultats apparaissent contradictoires avec la nouvelle doctrine d’emploi des forces, la police de sécurité du quotidien (PSQ), qui promeut une plus grande présence policière sur le terrain ainsi qu’un renforcement du lien avec la population. Initiée en février 2018, la PSQ n’a pour l’instant pas permis d’inverser la tendance, la dégradation du taux d’engagement sur le terrain s’étant poursuivi en 2018 et 2019.
 
@@ -1438,7 +1379,6 @@ La préfecture de police de Paris utilise deux autres indicateurs pour mesurer l
 [^78]: 78 Cet indicateur a été abandonné par la DGPN qui ne le calcule plus. Seule la préfecture de police de Paris continue à y faire référence.
 
 <!-- p. 70 -->
-<!-- entete-page: COUR DES COMPTES 70 -->
 
 Compte tenu de leurs modalités de calcul, qui n’isolent pas les effectifs dédiés aux missions de terrain, le taux d’engagement sur le terrain, le taux d’occupation de la voie publique et le nombre de policiers présents à l’instant T, reflètent imparfaitement la réalité. Aucun de ces indicateurs n’apparaît satisfaisant pour mesurer la présence policière sur la voie publique ni pour évaluer les effets de la PSQ. Une réflexion sur la définition d’indicateurs pertinents parait dès lors indispensable.
 
@@ -1447,7 +1387,6 @@ Compte tenu de leurs modalités de calcul, qui n’isolent pas les effectifs dé
 [^79]: 79 Cour des comptes, « La préfecture de police de Paris, Réformer pour mieux assurer la sécurité dans l’agglomération parisienne », Décembre 2019.
 
 <!-- p. 71 -->
-<!-- entete-page: 71 MISSION SÉCURITÉS -->
 
 # 3 MOYENS CONSACRES PAR L’ETAT A LA POLITIQUE DE SÉCURITÉ
 
@@ -1464,7 +1403,6 @@ L’exonération d’impôt sur les revenus de l’indemnité journalière d’a
 [^80]: 80 Sont ici uniquement recensées les dépenses fiscales principales de la mission. 81 Sont considérées comme subsidiaires les dépenses fiscales pesant sur le programme mais rattachées à titre principal à une autre mission.
 
 <!-- p. 72 -->
-<!-- entete-page: COUR DES COMPTES 72 -->
 
 <!-- tableau id=p072-t224 pages=72 -->
 - **Titre** : Évolution des dépenses fiscales de la mission Sécurités
@@ -1486,7 +1424,6 @@ L’exonération d’impôt sur les revenus de l’indemnité journalière d’a
 [^82]: 82 Non significatif. 83 Non chiffrable.
 
 <!-- p. 73 -->
-<!-- entete-page: 73 MISSION SÉCURITÉS -->
 
 Il n’a pas été remédié à l’erreur de base juridique, déjà relevée lors de l’examen de l’exécution budgétaire de 2016 à 2018, affectant le calcul de la dépense fiscale n°120-127 « Exonération des indemnités versées aux réservistes en période d'instruction, aux personnes accomplissant un service civique ou une autre forme de volontariat », dont l’assiette ne comprend précisément pas les indemnités versées aux réservistes de la gendarmerie nationale84.
 
@@ -1499,7 +1436,6 @@ S’agissant de cette dernière dépense fiscale, comme de celle constituée par
 [^84]: 84 Les articles 81-17° du code général des impôts et 7 de la loi n° 2005-159 du 23 février 2005 relative au contrat de volontariat de solidarité internationale, mentionnés dans le PAP comme fondement juridique de cette exonération, ne concernent pas les indemnités versées aux réservistes mais celles attribuées aux seuls volontaires. 85 Notamment, communication du Procureur général près la Cour des comptes du 22 juillet 2013, sous la référence 13/044/CPG66 723, au ministre de l’économie et des finances, au ministre chargé du budget et au ministre de l’intérieur. 86 L’article 81-17° du CGI, évoqué dans le PAP comme fondement juridique de cette exonération, ne concerne pas les indemnités versées aux réservistes.
 
 <!-- p. 74 -->
-<!-- entete-page: COUR DES COMPTES 74 -->
 
 Pour l’ensemble de ces raisons, la Cour reconduit la recommandation visant l’évaluation exhaustive et fiable des dépenses fiscales de la mission.
 
@@ -1516,7 +1452,6 @@ Parmi ces organismes, l’ENSP, l’ENSOSP et l’ANSC sont soumis à un plafond
 [^87]: 87 Qui n’est pas classé parmi les opérateurs de l’État. 88 Décret n° 2018-856 du 8 octobre 2018 portant création de l'Agence du numérique de la sécurité civile. 89 Les premiers financements des SDIS sont intervenus début 2020, mais la subvention ne devrait pas diminuer avant 2022. 90 Pour l’ENSP et l’ANSC, qui relèvent de la catégorie des opérateurs, le plafond d’emplois est fixé en loi de finances. Pour l’ENSOSP, l’autorisation d’emplois résulte d’une délibération du conseil d’administration.
 
 <!-- p. 75 -->
-<!-- entete-page: 75 MISSION SÉCURITÉS -->
 
 <!-- tableau id=p075-t245 pages=75 -->
 - **Titre** : Exécution des plafonds d’emplois (ETPT)
@@ -1554,7 +1489,6 @@ Comme au cours des exercices précédents, l’ENSOSP a bénéficié, en complé
 [^91]: 91 Le nombre d’effectifs autorisés notifié à l’INPS s’établissait à 869 ETP pour 2019. Au 31 décembre 2019, l’INPS comptait 845 effectifs réels pour une consommation mensuelle moyenne de 807,1 ETPT, contre 806 ETPT en 2018. 92 Réserve comprise.
 
 <!-- p. 76 -->
-<!-- entete-page: COUR DES COMPTES 76 -->
 
 2018), d’une dotation de 3,2 M€ pour le remboursement du capital de l’emprunt contracté pour la construction de ses bâtiments, comptabilisée en dépenses d’opérations financières (titre 7)93.
 
@@ -1569,7 +1503,6 @@ La DGSCGC indique travailler avec la Caisse des dépôts et consignations pour p
 93 S’ajoute à ces subventions et dotations, 0,1 M€ de remboursement de l’État au titre des frais d’hébergement des colonnes de renfort 2017. 94 Au montant de 3,2 M€ inscrit en LFI, s’est appliqué une réserve de 0,5 % pour les charges de personnel et 3 % pour les charges de fonctionnement. 95 Le régime d’indemnisation des sapeurs-pompiers volontaires a été instauré par la loi n° 75-1258 du 27 décembre 1975 et sa gestion confiée à la Caisse des dépôts et consignations par le décret n° 92-620 du 7 juillet 1992. Une convention a été signée entre le ministère de l’Intérieur et la Caisse des dépôts et consignations en janvier 2012, renouvelée en janvier 2015, puis en janvier 2018 pour une durée de 3 ans. La Caisse des dépôts et consignations est chargée par l’État de liquider et allouer les prestations dues aux sapeurs-pompiers volontaires et/ou à leurs ayants cause, lors d’accident survenu ou de maladie contractée, en service commandé. 96 Le niveau de capitaux propres du RISP n’est pas encore connu pour 2018, la Caisse des dépôts ne remettant son rapport d’activité qu’au cours du premier semestre. En 2017, ils s’élevaient à 3 M€, provenant du report à nouveau de l’exercice précédent. À l’actif, le RISP comptabilisait des valeurs mobilières de placement à hauteur de 2,5 M€, auxquelles s’ajoutait 0,6 M€ de disponibilités auprès de banques. 97 L’actuelle convention de gestion omet de viser la loi n° 2014-1545 du 20 décembre 2014 qui définit en son article 40 les conditions dans lesquelles l’État peut confier à un organisme public ou privé l'encaissement de recettes ou le paiement de dépenses.
 
 <!-- p. 77 -->
-<!-- entete-page: 77 MISSION SÉCURITÉS -->
 
 La signature de cette nouvelle convention, initialement prévue pour la fin du premier trimestre 2019, devrait intervenir en 2020, avant le paiement de la participation 2020 de l’État au RISP.
 

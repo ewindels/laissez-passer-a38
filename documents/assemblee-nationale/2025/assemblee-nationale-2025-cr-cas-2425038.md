@@ -40,7 +40,6 @@ SESSION ORDINAIRE DE 2024-2025
 # Présidence de M. Frédéric Valletoux, président, puis de Mme Annie Vidal, vice-présidente
 
 <!-- p. 2 -->
-<!-- entete-page: — 2 — -->
 
 La réunion commence à vingt-et-une heure trente-cinq.
 
@@ -63,7 +62,6 @@ M. Jean-Carles Grelier (Dem). On ne fera sans doute jamais pleurer nos compatrio
 M. Hadrien Clouet (LFI-NFP). En France, quatre laboratoires – Novartis, Bristol, Johnson & Johnson et Merck – concentrent 30 % des remboursements de l’assurance maladie, pour un total de 7 milliards d’euros. Mon cœur saigne à l’idée de leur faire remplir des formulaires supplémentaires, les pauvres ! On augmente le montant M d’année en année, ce qui relève le seuil de déclenchement de la clause de sauvegarde. Or ces cadeaux n’aident en rien à réduire la pénurie : il n’y a aucun lien entre les versements effectués par les laboratoires et le respect des obligations de stockage. Le demi-milliard d’euros que vous avez accordé à l’industrie pharmaceutique, l’année dernière, en jouant sur le montant M a été dépensé en pure perte. L’amendement est donc tout à fait bienvenu.
 
 <!-- p. 3 -->
-<!-- entete-page: — 3 — -->
 
 M. Michel Lauzzana (EPR). Je partage en grande partie les arguments de M. Grelier. On ne peut pas traiter l’industrie pharmaceutique comme si elle formait un bloc monolithique. On cite des noms comme Sanofi, mais beaucoup de petites entreprises se battent pour préserver l’emploi, en particulier dans mon département de Lot-et-Garonne, très dépendant de cette activité. Ces laboratoires produisent de la richesse en France, y rendent un vrai service ; chez moi, ils se sont mis à travailler jour et nuit pour fabriquer du paracétamol ; c’est ce qui nous a permis de ne pas en manquer pendant la crise sanitaire. Ces petites entreprises sont animées par un sentiment d’appartenance à la nation et ont une conscience, ce qui n’est peut-être pas le cas de l’ensemble de l’industrie pharmaceutique – ne mettons pas toutes les entreprises dans le même panier. Je défendrai un amendement qui vise à ce que l’on tienne compte de la territorialisation et de la souveraineté médicamenteuse.
 
@@ -82,7 +80,6 @@ Mme Nathalie Colin-Oesterlé (HOR). N’en déplaise à nos collègues, qui ne c
 M. le rapporteur général. Cet amendement présente l’intérêt d’introduire de la pluriannualité et de la visibilité, ce qui est important pour les acteurs de petite taille, très sensibles aux évolutions décidées chaque année.
 
 <!-- p. 4 -->
-<!-- entete-page: — 4 — -->
 
 Michel Lauzzana a raison : le secteur est très divers ; or, dans le cadre de notre stratégie globale, nous entendons réguler cette industrie dans son ensemble. Nous souhaitons favoriser les produits innovants, qui présentent un coût élevé, mais aussi les génériques, qui ne sont pas toujours produits sur notre sol et dont les principes actifs viennent souvent de l’étranger. Il y a là un équilibre subtil à trouver. Il n’est pas aisé de déterminer les montants à retenir dans le cadre de la clause de sauvegarde ; je n’ai pas encore de visibilité complète sur ce point. En outre, il sera important de tenir la trajectoire fixée au secteur à l’horizon 2027.
 
@@ -105,7 +102,6 @@ M. Jérôme Guedj (SOC). Si cet amendement était adopté, il ferait tomber les 
 M. le rapporteur général. On ne peut pas dire que ce projet de loi de financement de la sécurité sociale (PLFSS) ne traite pas la question des génériques : il vise à en développer l’usage, comme vous le souhaitez, et plusieurs de ses dispositions concernent ces médicaments. Mais on ne doit pas aborder ce sujet au sein d’un article relatif à la clause de sauvegarde, qui poursuit un objectif macroéconomique de régulation des dépenses. Ce sont deux logiques différentes.
 
 <!-- p. 5 -->
-<!-- entete-page: — 5 — -->
 
 M. Jérôme Guedj (SOC). Il faut distinguer les génériques des biosimilaires et des hybrides.
 
@@ -126,7 +122,6 @@ M. Michel Lauzzana (EPR). Je n’ai jamais compris cet argument, que l’on avan
 M. Jérôme Guedj (SOC). Je n’étais pas opposé à l’amendement AS589 du rapporteur général : je vous proposais que l’exemption de la clause de sauvegarde, dont M. Bazin souhaite faire bénéficier les médicaments génériques, s’étende aux médicaments hybrides et biosimilaires, lesquels contribuent tout autant à la maîtrise des dépenses de santé – leur prix est inférieur de 40 % à celui des médicaments de référence. Je m’attendais à ce que le rapporteur général me propose, à tout le moins, que nous fassions converger nos propositions en vue de la séance. Je ne sais pas si chacun est conscient du fait que, par l’effet de ce vote, les médicaments biosimilaires et hybrides ne bénéficieront pas de l’exonération de la clause de sauvegarde. Dites-moi au nom de quoi ces derniers devraient être traités différemment des génériques. Si c’est une erreur, corrigeons-la en vue de la séance. J’ajoute que l’article 9 ter traite de la remise et non de l’exemption.
 
 <!-- p. 6 -->
-<!-- entete-page: — 6 — -->
 
 M. Jean-Carles Grelier (Dem). Je soutiens l’amendement de M. Lauzzana. La Cour des comptes, dans un rapport de juin 2024, relève les difficultés qu’éprouve le Ceps, depuis des années, à fixer sa doctrine et l’invite à engager une évolution en prenant notamment en considération le lieu de production du médicament – ce qui permettrait, éventuellement, de faire bénéficier l’entreprise d’un avantage. Toutefois, à ce jour, la doctrine du Ceps n’a pas été modifiée. On aurait tout intérêt à inscrire dans la loi la garantie que propose M. Lauzzana.
 
@@ -151,7 +146,6 @@ Mme Ségolène Amiot (LFI-NFP). Nous vérifierons la rédaction en vue de la sé
 L’amendement est retiré.
 
 <!-- p. 7 -->
-<!-- entete-page: — 7 — -->
 
 Amendement AS373 de M. Hendrik Davi
 
@@ -172,7 +166,6 @@ M. le rapporteur général. Vous entendez supprimer purement et simplement le pl
 Avis défavorable.
 
 <!-- p. 8 -->
-<!-- entete-page: — 8 — -->
 
 M. Hadrien Clouet (LFI-NFP). Je propose de laisser au Conseil constitutionnel la prérogative de juger de la constitutionnalité des lois.
 
@@ -203,7 +196,6 @@ Amendement AS358 de M. Philippe Vigier
 M. Philippe Vigier (Dem). La réforme du calcul de la clause de sauvegarde devait s’appliquer à compter du 1er janvier 2026 – plutôt que 2025 comme prévu à l’origine –, pour des raisons pratiques. Les critères initialement retenus permettront-ils son application réelle à cette date ?
 
 <!-- p. 9 -->
-<!-- entete-page: — 9 — -->
 
 Notre amendement vise à modifier les mécanismes de calcul, qui ont été dénoncés par l’ensemble des industries pharmaceutiques et au sujet desquels le ministère ne disposait pas d’une lisibilité complète.
 
@@ -230,7 +222,6 @@ Par ailleurs, ces deux alinéas sont très utiles pour sécuriser la procédure 
 L’amendement est retiré.
 
 <!-- p. 10 -->
-<!-- entete-page: — 10 — -->
 
 Amendements AS450 de Mme Élise Leboucher et AS588 de M. Thibault Bazin (discussion commune)
 
@@ -255,7 +246,6 @@ La plupart des acteurs du secteur des dispositifs médicaux – pour lesquels la
 Comme 2025 sera la première année d’application de la clause de sauvegarde, je proposerai de rehausser le seuil de 10 millions d’euros – ce qui est très peu à l’échelle du
 
 <!-- p. 11 -->
-<!-- entete-page: — 11 — -->
 
 PLFSS. Parce que le montant risque d’être élevé, je suggère une augmentation progressive afin d’en atténuer l’impact.
 
@@ -286,7 +276,6 @@ M. Damien Maudet (LFI-NFP). Monsieur le rapporteur général, vous n’avez touj
 Vous ajoutez que l’industrie du générique sera touchée, alors que cette clause est censée sanctionner les entreprises pratiquant des prix élevés vis-à-vis de l’assurance maladie. Disposez-vous d’éléments qui prouvent ce que vous avancez ou utilisez-vous l’argument des génériques pour protéger les plus grandes entreprises ?
 
 <!-- p. 12 -->
-<!-- entete-page: — 12 — -->
 
 M. Hendrik Davi (EcoS). On ne peut pas faire confiance à des entreprises qui cessent de produire des médicaments génériques, dont nous avons absolument besoin, au prétexte que la clause de sauvegarde risque de réduire leur chiffre d’affaires ou leurs dividendes. Soit les producteurs de génériques ne seront en réalité pas pénalisés, soit nous souffrons d’une vraie vulnérabilité, ce qui prouve qu’un véritable service public du médicament est nécessaire.
 
@@ -313,7 +302,6 @@ Amendement AS471 de Mme Zahia Hamdane
 Mme Zahia Hamdane (LFI-NFP). Cet amendement vise à mettre fin à l’opacité entourant les aides publiques versées aux grandes entreprises pharmaceutiques. En 2021, seules sept d’entre elles ont déclaré avoir reçu des aides, pour un total de 3 millions d’euros, une somme dérisoire comparée aux 600 millions octroyés chaque année par le biais du crédit d’impôt recherche. À lui seul, le groupe Sanofi a bénéficié en 2022 de plus de 150 millions, une somme énorme pour une entreprise qui délocalise, distribue des dividendes et réduit ses effectifs.
 
 <!-- p. 13 -->
-<!-- entete-page: — 13 — -->
 
 Le rapport de la commission sénatoriale sur les pénuries de médicaments révèle l’opacité des aides liées au plan France Relance. Il est inacceptable que des milliards d’euros d’argent public ne soient pas conditionnés à des actions concrètes en faveur de la santé publique. Nous demandons donc une modulation du montant M en 2025 en fonction du montant des aides réellement reçues, afin de diminuer le soutien aux entreprises qui perçoivent des aides publiques.
 
@@ -338,7 +326,6 @@ Par ailleurs, je le répète, la procédure déclarative des entreprises ayant �
 Demande de retrait ou avis défavorable.
 
 <!-- p. 14 -->
-<!-- entete-page: — 14 — -->
 
 M. Hendrik Davi (EcoS). Il est problématique de découvrir qu’une simplification de procédure nous empêche de récupérer de l’argent.
 
@@ -361,7 +348,6 @@ Mme Zahia Hamdane (LFI-NFP). Nous sommes tous d’accord pour dire que l’indus
 M. le rapporteur général. Je comprends la logique qui sous-tend cet amendement, mais le plafonnement est soumis à l’atteinte des objectifs concernant les autres leviers de régulation macroéconomique du secteur. Ce n’est en aucun cas un chèque en blanc. L’alinéa 49, que vous voulez supprimer, pose deux conditions à la mise en œuvre du plafonnement – « si l’évolution des dépenses de l’assurance maladie au titre des médicaments remboursés avant mesures d’économies et si les mesures d’économies portant sur ces dépenses sont conformes aux prévisions sous-jacentes au présent texte ».
 
 <!-- p. 15 -->
-<!-- entete-page: — 15 — -->
 
 Puisque vous parliez de conditionnalité, je vous invite à retirer votre amendement ; sinon, avis défavorable.
 
@@ -384,7 +370,6 @@ Quand on est pour la souveraineté industrielle et l’accès aux soins, on ne p
 M. Philippe Vigier (Dem). Le rapporteur général a très bien expliqué la situation. Un grossiste-répartiteur ne produit pas de médicaments. Il n’a pas un prix de revient et un prix de vente sur lequel il dégagerait une marge. Il est chargé, en revanche, d’une mission de service public. Il y a quinze ans, les grossistes-répartiteurs livraient les médicaments deux fois par jour dans quatre-vingt-quinze départements ; actuellement, quarante-cinq d’entre eux n’ont plus qu’une livraison par jour et on en est même à une livraison tous les deux jours dans certains territoires très ruraux. Nos concitoyens qui sont déjà les moins bien soignés subissent des ruptures de stocks beaucoup plus importantes. La mesure prévue vise uniquement à faire en sorte que ces acteurs, qui ne gagnent pas beaucoup d’argent, puissent continuer à assurer une mission de service public indispensable. S’ils ne le font plus, les patients en seront les premiers affectés.
 
 <!-- p. 16 -->
-<!-- entete-page: — 16 — -->
 
 M. Hadrien Clouet (LFI-NFP). Si cet article est adopté, quels seront concrètement le chiffre d’affaires, la marge et le taux de profit des grossistes-répartiteurs et quels seront les écarts entre eux ? Nos échanges sont un peu théoriques. Des problèmes se posent, bien sûr, mais ils concernent avant tout les ruptures de stocks et les tensions en matière d’approvisionnement.
 
@@ -403,7 +388,6 @@ M. Michel Lauzzana (EPR). Oui, il faut faire très attention à la question des 
 La commission rejette l’amendement.
 
 <!-- p. 17 -->
-<!-- entete-page: — 17 — -->
 
 Amendement AS394 de M. Hendrik Davi
 
@@ -428,7 +412,6 @@ Article 9 bis B (nouveau) : Améliorer l’information du Parlement sur les dép
 La commission adopte l’article 9 bis B non modifié.
 
 <!-- p. 18 -->
-<!-- entete-page: — 18 — -->
 
 Article 9 bis C (nouveau) : Suppression de l’exonération de taxe sur la valeur ajoutée pour les importations de prothèses dentaires par les dentistes ou les prothésistes dentaires
 
@@ -453,7 +436,6 @@ Le prix moyen du sucre étant de 500 euros par tonne, la taxation représenterai
 Cette filière compte 24 000 planteurs, vingt sucreries, douze sites de production d’alcool répartis entre plusieurs bassins de production ruraux et plus de 70 000 emplois. Par solidarité avec nos agriculteurs, en particulier les betteraviers qui ont beaucoup souffert ces dernières années du fait de la suppression des néonicotinoïdes et de la concurrence déloyale, je vous invite à revenir sur l’explosion d’une taxe qui retombera une fois de plus sur la France agricole et anéantira notre souveraineté alimentaire en faisant la part belle à l’importation de centaines de milliers de tonnes de sucre.
 
 <!-- p. 19 -->
-<!-- entete-page: — 19 — -->
 
 M. Gaëtan Dussausaye (RN). Les recettes fiscales de cette taxe ont constamment augmenté depuis 2018 – elles ont dépassé 400 millions d’euros en 2023 –, mais les comportements en matière de consommation de boissons sucrées n’ont pas été modifiés. En revanche, la taxe fait courir deux risques : pénaliser les agriculteurs et les consommateurs, par leur pouvoir d’achat, et jouer contre les industriels français. C’est pourquoi nous demandons par l’amendement AS536 la suppression de l’article 9 bis.
 
@@ -474,7 +456,6 @@ Pour respecter l’équilibre trouvé en CMP et rester fidèle à ce qui a été
 M. Michel Lauzzana (EPR). Je suis assez partagé. Comme le rapporteur général vient de le dire, les taxes comportementales fonctionnent – on l’a vu pour le tabac – et le sucre pose un vrai problème de santé publique. Néanmoins, je me préoccupe des agriculteurs. J’ai soutenu la réintroduction de produits de défense phytopharmaceutiques, parce qu’il faut tenir compte des producteurs, et je crois que nous pouvons trouver d’autres mécanismes pour agir. S’agissant de la consommation de sucre, en particulier par les jeunes, nous faisons face à un mur immense en matière de santé publique. Il suffit de regarder les dégâts aux États-Unis, notamment en matière d’obésité : ils sont tout simplement dus au sucre, en particulier les boissons sucrées. Il n’est pas inutile de prévoir une régulation en la matière.
 
 <!-- p. 20 -->
-<!-- entete-page: — 20 — -->
 
 M. Hendrik Davi (EcoS). Le nombre de concitoyens en situation d’obésité augmente rapidement. Leur part est passée de 8,5 % à 17 % de la population générale entre 1997 et 2020 et de 2,1 % à 9 % des enfants et des jeunes. Un vrai problème se pose, d’autant que le sucre est impliqué dans de nombreux cancers.
 
@@ -491,7 +472,6 @@ Cet article est très important et les industriels sont prêts : lorsque j’ai 
 M. Hadrien Clouet (LFI-NFP). Le groupe La France insoumise s’opposera à la suppression de cet article, mais il n’est pas forcément à l’aise avec la manière dont le sujet est traité. Il est pris par le petit bout de la lorgnette, de façon expéditive, pendant quelques minutes vers vingt-trois heures trente, ce qui n’est satisfaisant pour personne. Il faudrait mener un véritable travail législatif. Nous nous interrogeons en effet sur trois points que nous voudrions régler convenablement.
 
 <!-- p. 21 -->
-<!-- entete-page: — 21 — -->
 
 Le premier concerne les taux autorisés. Nous sommes d’accord avec l’idée qu’il existe un danger en matière de santé publique, mais nous ne le sommes pas, dès lors, avec le fait de laisser en vente libre, ou sans taux maximal, certains produits dangereux. Au lieu de taxer, il faudrait fixer des taux maximaux de sucre dans l’alimentation transformée qui est en vente.
 
@@ -514,7 +494,6 @@ Amendements AS410 de M. Cyrille Isaac-Sibille et AS492 de M. Eddy Casterman (dis
 M. Cyrille Isaac-Sibille (Dem). Je suis favorable à une légère augmentation du montant de la taxe sur les sucres ajoutés dans les boissons – qui rapportera de l’argent tout en étant bénéfique à la santé des Français –, mais je souhaiterais surtout que ce montant ne baisse pas comme le proposent certains collègues ; je retire donc mon amendement, en les invitant à faire de même.
 
 <!-- p. 22 -->
-<!-- entete-page: — 22 — -->
 
 L’amendement AS410 est retiré.
 
@@ -539,7 +518,6 @@ Avis défavorable.
 M. Hendrik Davi (EcoS). Je partage l’avis du rapporteur général. Les édulcorants contribuent à l’addiction au sucre. En outre, des études soulignent leur impact sur la santé. Une étude de 2022 présentée sur le site de l’Institut national de la santé et de la recherche médicale montre que ces produits sont cancérigènes ; ils posent également des problèmes hormonaux. Nous ne pouvons donc pas nous lancer dans une politique publique qui viserait à remplacer le sucre par des édulcorants. Nous avons besoin de sucre, mais il faut en réduire la consommation, en mangeant des produits modérément sucrés, au lieu de la remplacer par la consommation d’édulcorants.
 
 <!-- p. 23 -->
-<!-- entete-page: — 23 — -->
 
 Mme Ségolène Amiot (LFI-NFP). Des études prouvent effectivement que les édulcorants de synthèse sont cancérigènes et que certains d’entre eux, utilisés notamment dans l’industrie agroalimentaire, génèrent une production d’insuline : leur ingestion suscite la même réponse physiologique que celle du sucre. Ainsi, loin d’aider à réduire l’addiction au sucre, ils l’alimentent. Ils provoquent en outre des maladies hormonales et des cancers. Il ne faut donc pas remplacer le sucre par des édulcorants de synthèse, et encore moins encourager leur consommation en supprimant l’alourdissement prévu de la taxe.
 
@@ -554,7 +532,6 @@ La commission rejette l’amendement.
 La réunion s’achève à vingt-trois heures quarante-cinq.
 
 <!-- p. 24 -->
-<!-- entete-page: — 24 — -->
 
 # Présences en réunion
 

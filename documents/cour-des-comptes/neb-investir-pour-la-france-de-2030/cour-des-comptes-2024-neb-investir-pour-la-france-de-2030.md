@@ -87,7 +87,6 @@ La mission Investir pour la France de 2030 mêle ainsi des objets de gestion bud
 L’information au Parlement est encadrée par le 17° du I de l’article 179 de la loi de finances initiale pour 2020. Elle est composée de l’annexe au projet de loi de finances (« jaune budgétaire ») et du projet annuel de performances, qui présente les objectifs et indicateurs de performance. En complément, un compte rendu financier est établi de façon trimestrielle par le SGPI.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 Certes, depuis l’exercice 2024, le « jaune » budgétaire a été amélioré. Les notions de flux budgétaire et de flux extra-budgétaire sont explicitées. Une partie consacrée à France 2030 a été introduite afin de suivre à la fois la mise en œuvre budgétaire et extra-budgétaire pour les dix objectifs et les sept leviers. Une prévision, individualisée pour chacun des programmes 424 et 425, d’exécution des engagements et des encaissements sur cinq ans est désormais renseignée. Un volet relatif à la contribution à la transition écologique (dit « budget vert ») y est développé. Le rapport relatif à la mise en œuvre et au suivi des investissements d’avenir actualise les prévisions d’engagements et de décaissements. Toutefois, aucun de ces documents ne fournit encore la vision consolidée et transversale des investissements effectivement réalisés et en cours demandée par l’article 179 précité.
 
@@ -124,7 +123,6 @@ Dans la doctrine des investissements d’avenir, la recherche d’un retour fina
 À la suite d’une communication du Procureur générale près la Cour des comptes au Premier ministre en 2024, relative au suivi des retours financiers des investissements d’avenir, le SGPI a engagé un certain nombre d’actions afin de remédier à ces carences, par la sécurisation juridique des retours dans les conventions du PIA 3 et du plan France 2030, la rédaction d’un mémorandum relatif au processus des remontées des retours et par un plan d’action dans le cadre du contrôle interne financier.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Cependant, à ce jour, le processus n’a pas encore évolué formellement dans l’attente de la validation définitive du mémorandum avec les opérateurs et de la publication des avenants aux conventions. Le format d’enregistrement reste celui de la recette au comptant.
 
@@ -183,7 +181,6 @@ Pour le plan France 2030, l’engagement des AE se fait par décision du Premier
 [^3]: 3 Ce sont des sommes transférées directement aux opérateurs donnant lieu à des versements annuels sur dix ans, soit jusqu’à 2028, ne pouvant dépasser 10 % de la dotation initiale.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ###### Schéma n° 1 : schéma simplifié des circuits financiers du plan France 2030
 
@@ -267,7 +264,6 @@ En effet, suite au lancement du programme d’investissement France 2030, en 202
 [^5]: 5 Article 8 de la loi n° 2010-237 du 9 mars 2010 de finances rectificative pour 2010. 6 Article 59 de la loi n° 2013-1278 du 29 décembre 2013 de finances pour 2014. 7 Article 134 de la loi n°2016-1917 du 29 décembre 2016 de finances pour 2017. 8Loi n° 2016-1917 du 29 décembre 2016 de finances pour 2017.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Elle se compose de cinq programmes permettant de financer la recherche et l’innovation de « l’amont vers l’aval »9. Elle vise à accompagner la transformation de l’économie et de la société en investissant notamment dans la transition vers le monde numérique tout en tenant compte de l’impératif de développement durable.
 
@@ -286,7 +282,6 @@ Ce flux est suivi de manière extra-budgétaire dans le système d’information
 [^9]: 9 Programme 421 – Soutien des progrès de l’enseignement et de la recherche, programme 422 – Valorisation de la recherche et programme 423 – Accélération de la modernisation des entreprises.
 
 <!-- p. 17 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 17 -->
 
 Les dépenses depuis l’opérateur vers les bénéficiaires finaux constituent la seconde étape de mise en œuvre du PIA. Elles sont suivies avec une comptabilité ad hoc tenue au SGPI selon trois étapes :
 
@@ -311,7 +306,6 @@ De plus, des délégations de gestion ont été signées avec quatre entités ad
 10Appellation utilisée par l’opérateur dans sa communication dont la dénomination officielle reste agence de l’environnement et de la maîtrise de l’énergie. 11 D’autres opérateurs sont également présents en particulier sur le PIA 3 (par exemple le CNES). Des délégations de crédits à directions sont également mise en place (par exemple DGAC).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 La mission Investir pour la France de 2030 mêle des objets de gestion budgétaire (programmes et actions) avec des objets extra-budgétaires nécessaires au pilotage (stratégie d’accélération, objectif et levier). Les programmes et actions ne correspondent pas directement à des thématiques d’investissement, mais plutôt à des modalités de soutien à l’innovation. Par exemple, le programme 424 regroupe tous les investissements sectoriels en fonction du niveau de maturité de la technologie alors que le programme 425 participe aux financements structurels des écosystèmes d’innovation. Ces actions « génériques » garantissent la souplesse nécessaire à l’adaptation des financements en cours de déroulement du programme pluriannuel en fonction des évolutions technologiques et économiques. En effet, dans la mesure où seuls les engagements en matière de programmes font l’objet d’une décision en loi de finances et constituent donc une contrainte pour le SGPI, ce dernier dispose d’une grande marge de manœuvre pour piloter les crédits sur des thématiques d’investissements différentes sans modification budgétaire.
 
@@ -324,7 +318,6 @@ La mise en œuvre du plan France 2030 par amendement n’a pas permis d’étude
 [^12]: 12 Elles correspondent à des cibles technologiques ou industrielles comme le développement des nanotechnologies, d’une alimentation durable et favorable à la santé ou de moyens pour lutter contre les maladies infectieuses. 13 Exposé des motifs de l’amendement n° II - 2389.
 
 <!-- p. 19 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 19 -->
 
 L’information au Parlement est encadrée par le 17° du I de l’article 179 de la loi de finances initiale pour 2020. Elle est composée d’un « jaune » budgétaire 14 annexé au projet de loi de finances et du projet annuel de performances, qui présente notamment les objectifs et indicateurs de performance. En complément, un compte rendu financier au Parlement est établi de façon trimestrielle par le SGPI à partir de son système d’information alimenté par les remontées de données d’exécution des opérateurs.
 
@@ -343,7 +336,6 @@ Pour chacune des misions concernées, il présente notamment :
 [^14]: 14 Le « jaune » budgétaire est une annexe informative envoyée au Parlement en début de discussion budgétaire est de présenter, au sein d’un document unique, l’effort financier de l’Etat dans un domaine d’intervention donnée, conduit par plusieurs ministères. 15 Flux budgétaire : les dépenses de l’État vers les opérateurs sont suivies dans le cadre de procédure budgétaire annuelle. 16 Flux extra-budgétaire : les dépenses depuis l’opérateur vers les bénéficiaires finaux sont suivies avec une comptabilité ad hoc et font l’objet d’un reporting trimestriel à destination du Parlement. 17 Page 104 du « jaune » : 1.3.2. Tendance d’exécution de France 2030. 18 Cour des comptes, Le programme d’investissement d’avenir : un acquis à consolider, un rôle spécifique à mieux définir, rapport d’observations définitives, octobre 2021, p.69.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 - Les investissements prévus et en cours de réalisation, en justifiant le choix et en présentant l’état d’avancement des investissements ;
 
@@ -368,7 +360,6 @@ Pour chacune des misions concernées, il présente notamment :
 Le SGPI propose de revoir le contenu de l’article 179 qui est calibré pour un fonctionnement datant des PIA 1 et 2, avec des crédits rattachés à des périmètres ministériels, pour le rendre plus adapté aux besoins et aux exigences d’information du Parlement aujourd’hui. Par exemple, la communication d’une liste exhaustive de tous les investissements ne serait pas lisible, sachant qu’il y a, à ce jour, plus de 5 000 projets pour « France 2030 » uniquement.
 
 <!-- p. 21 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 21 -->
 
 ### II - Un exercice 2024 caractérisé par un niveau d’engagement moins soutenu qu’en 2023 mais rythmé par une forte dynamique des décaissements
 
@@ -404,7 +395,6 @@ Au 31 décembre 2024, 652 M€ d’AE ont été exécutés dont 347 M€ sur le 
 La LFI 2024 a par ailleurs inscrit 7,70 Md€ de CP dont 74 % sur le programme 424. Ces crédits ont été complétés par des reports à hauteur de 8 M€ en CP sur le programme 424. La LFFG du 6 décembre 2024 a annulé 1,30 Md€, laissant une ressource disponible de 6,27 Md€. La consommation s’est élevée à 5,37 Md€ dont 300 M€ de rétablissement de crédits, soit un taux d’exécution de 99,6 % (consommation finale de CP par rapport à la ressource disponible).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 L’exécution est principalement portée par les crédits du PIA 4 et de France 2030 qui sont inscrits sur les programmes 424 et 425.
 
@@ -482,7 +472,6 @@ Source : Cour des comptes d’après données SGPI
 La consommation des CP intervient lors de la mise à disposition des crédits aux opérateurs sur un compte particulier au Trésor. Cette consommation ne préjuge ni des engagements de l’État ni des décaissements aux bénéficiaires finaux.
 
 <!-- p. 23 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 23 -->
 
 #### B - Les mouvements et changements d’enveloppes
 
@@ -519,7 +508,6 @@ Différents transferts de crédits sont intervenus sur l’exercice 2024, pour u
 [^19]: 19 Associés à part entière au déploiement du plan France 2030, les équipes des services déconcentrés (directions régionales de l'économie, de l'emploi, du travail et des solidarités, délégations régionales académiques à la recherche et à l’innovation, directions régionales de l’environnement de l’aménagement et du logement, etc.) constituent des relais pour la détection et l’animation des dispositifs dans les territoires.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 - - 1 M€ en AE = CP du programme 424 vers le programme 354 destiné à financer des actions de communication des préfectures sur les thèmes du plan France 2030 ;
 
@@ -550,7 +538,6 @@ Les redéploiements de 45 M€ et de 114 M€ réalisés en 2024 sur les program
 Chaque année, des redéploiements de reliquats de crédits non utilisés par les opérateurs sont réalisés depuis les PIA 1 et 2 vers le PIA 3. Pour les crédits issus des PIA 1 et 2, les actions ont été réalisées en totalité mais certains crédits n’ont pas été engagés. Cette dérogation au droit commun de la non affectation des crédits, mais permise par le l’article 17 de la LOLF s’agissant des rétablissements de crédits20, est prévue par l’article 8 de la loi de finances rectificative du 9 mars 2010, mise en œuvre lors du lancement du PIA 1. Ces mouvements budgétaires sont détaillés dans le « jaune » budgétaire. Le principe de redéploiement des reliquats est précisé dans le guide de procédure de contrôle interne budgétaire. La doctrine d’application a été définie par la direction du budget dans une note datant de 2012. Dans le cadre du plan France 2030, cette procédure n’a pas été réinterrogée. Le SGPI a transmis une note à la direction du budget en 2024 pour faire évoluer cette doctrine de redéploiement. Le mode opératoire proposé est de deux natures : le redéploiement entre actions au sein d’un même programme et le redéploiement de reliquat entre plans.
 
 <!-- p. 25 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 25 -->
 
 L’enjeu est de s’assurer que ces redéploiements s’inscrivent bien dans le cadre des dispositions de l’article 8 de la LFR du 9 mars 2010, et de l’article 17 de la loi organique relative aux lois de finances, ainsi que dans celles du décret GBCP précisées par le recueil des règles des règles de comptabilité budgétaire de l’État. Il s’agit également de s’assurer sur le plan technique de la bonne traçabilité de ces redéploiements dans les outils de suivi et notamment de formaliser les contrôles réalisés tels que la supervision des écritures comptables et l’arbitrage des décisions. Les échanges entre le SGPI et la direction du budget impliquent aussi d’interroger l’opportunité des redéploiements, en particulier s’agissant du redéploiement de reliquats d’anciens programmes d’investissement d’avenir, dont les dispositifs sont en voie extinctive.
 
@@ -569,7 +556,6 @@ En 2023, la Cour avait recommandé que le calibrage des CP soit ajusté à parti
 [^20]: 20 Les reliquats reviennent au budget général in fine, permettant d’alléger le déficit, règle applicable pour n’importe quel autre programme budgétaire, lorsque des crédits sont remontés par la voie d’un rétablissement de crédits à compter de l’exercice N+2. 21 L’article 8 de la loi de finances de 2010 autorise une durée maximale de 20 ans aux conventions (15 ans d’activité + prolongation de 5 ans en gestion extinctive pour solder les projets). Certaines conventions des PIA 1 et 2 sont déjà clôturées ou en voie de l’être.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 En 2024, au titre du plan France 2030, 6,02 Md€ de CP ont été consommés et 5,43 Md€ de décaissements réalisés aux bénéficiaires finaux (pour mémoire, en 2023, 5,62 Md€ de CP et 2,89 Md€ de décaissements) pour un total cumulé au 31 décembre 2024 de 19,06 Md€ de CP et 9,71 Md€ de décaissements. Le ratio décaissements/CP est de 90 % en 2024 et 51 % en 2023.
 
@@ -596,7 +582,6 @@ Un meilleur suivi des échéanciers des mégaprojets par les opérateurs, serait
 Créé en loi de finances initiale pour 2017, le PIA 3 est dans une phase de mise en œuvre avancée qui a vu 86 % de son enveloppe de 10,52 Md€ engagés (dont transferts, virements et redéploiements). Les décaissements cumulés de crédits pour les bénéficiaires s’établissement à 6,02 Md€ au quatrième trimestre 2024, soit 57 % de l’enveloppe globale.
 
 <!-- p. 27 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 27 -->
 
 <!-- tableau id=p027-t130 pages=27 -->
 - **Titre** : Tableau n° 2 :  avancement cumulé des programmes du PIA 3 au 31 décembre 2024 (en Md€)
@@ -634,7 +619,6 @@ Les programmes 424 et 425 couvrent une enveloppe de 50,41 Md€ au 31 décembre 
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Le programme 424 - Financement des investissements stratégiques poursuit une logique d’investissement dite « dirigée » et vise donc à financer des projets dans des domaines jugés stratégiques pour l’avenir du pays. Les actions 4 - Soutien au déploiement et 6 - Industrialisation et déploiement, sont prédominantes dans le programme puisqu’elles concentrent 47 % du total de l’enveloppe du plan France 2030. Les investissements de ce programme concernent majoritairement les entreprises (64 % des engagements).
 
@@ -653,7 +637,6 @@ Sur tous les programmes de la mission Investir pour la France 2030 (cf. graphiqu
 [^22]: 22 19,06 Md€ de CP exécutés dans Chorus. L’exécution brute retracée dans l’annexe n° 4 par opérateur est de 19,22 Md€, avec redéploiements de reliquats venus augmenter l’enveloppe totale de l’opérateur.
 
 <!-- p. 29 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 29 -->
 
 ###### Graphique n° 4 : exécution des crédits en AE et CP de 2018 à 2024 sur l’ensemble de la mission (en Md€)
 
@@ -696,7 +679,6 @@ En 2024, le SGPI a travaillé sur le déploiement du système d’information. C
 L’opérateur transmet ses flux mensuellement, et le SGPI réalise un contrôle trimestriel des données. Le cas échéant, des demandes sont faites ou le SGPI effectue les ajustements nécessaires dans le cadre d’un dialogue de gestion habituel avec l’opérateur.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 #### B - Des financements du plan France 2030 marginalement attribués sous forme d’avances remboursables
 
@@ -727,7 +709,6 @@ Sur les 50,84 Md€ d’AE ouverts et cumulés en LFI hors transferts et redépl
 [^23]: 23 Ces prises de participation ou dotations en fonds propres constituent un apport en capital ou en quasi-fonds propres à un organisme. Celles-ci interviennent à un stade avancé de maturation des projets, dont la décision de financement par l’État relève d’une logique d’investisseur avisé. Ces prises de participation sont réalisées directement par les opérateurs, soit indirectement via des fonds partenaires (mécanisme des « fonds de fonds »), soit exceptionnellement par des dispositifs ad hoc tels que French Tech Souveraineté. 24 Elles constituent une aide financière directe apportée sans-contrepartie. 25 Ce sont des sommes transférées directement aux opérateurs donnant lieu à des versements annuels sur dix ans, soit jusqu’en 2028, ne pouvant dépasser 10 % de la dotation initiale. 26 Elles constituent une aide financière à un projet devant être remboursée en cas de succès de celui-ci. L’opérateur PIA est incité à récupérer les avances remboursables auprès des bénéficiaires par un intéressement financier.
 
 <!-- p. 31 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 31 -->
 
 <!-- tableau id=p031-t092 pages=31 -->
 | Année d’ouverture des AE | Subventions et dotations décennales (titre 6) | Prêts et avances remboursables (titre 7) | Prises de participation (CAS PFE) | Total |
@@ -753,7 +734,6 @@ Depuis juin 2024, le SGPI a fait évoluer sa doctrine pour les prochains appels 
 [^27]: 27 D’après la liste des engagements par bénéficiaires transmise par le SGPI. 28 Pour les établissements publics et associations notamment, les subventions sont le mode de financement privilégié. 29 CSIA, France 2030 : Lancement maîtrisé d’un plan d’investissement à impacts majeurs, première évaluation in itinere, juin 2023, p. 171.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 50 %/50 % pour les projets en aval et d’industrialisation. Cette doctrine n’a pas encore été formalisée en comité exécutif30. Dans les faits, peu d’appels à projets ont finalement été publiés depuis juin 2024 en raison de l’absence de gouvernement d’abord, puis des mesures de régulation budgétaire adoptées. Il importe que le SGPI mette en œuvre, en 2025, cette doctrine.
 
@@ -781,15 +761,12 @@ Malgré une baisse de ces crédits non-maastrichtiens en LFI 2024 (12,53 % des C
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 33 -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 [^30]: 30 Le comité exécutif (Comex) organise et suit l’exécution des stratégies nationales. Présidé par le SGPI, le Comex est constitué du directeur général des entreprises, du directeur général de la recherche et de l’innovation, du commissaire général au développement durable ou son représentant ainsi que des directeurs d’administration centrale concernés. 31 Pour les établissements publics et associations notamment, les subventions sont le mode de financement privilégié. 31 CSIA, France 2030 : Lancement maîtrisé d’un plan d’investissement à impacts majeurs, première évaluation in itinere, juin 2023, p. 171.
 
 <!-- p. 33 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 33 -->
 
 Source : Cour des comptes d’après LFI et PAP Note : les crédits maastrichtiens sont les subventions et avances remboursables. Ils pèsent sur le déficit budgétaire et donc sur le calcul du déficit au sens du traité de Maastricht. Les crédits non maastrichtiens sont les prises de participation et ne pèsent pas sur le déficit.
 
@@ -812,7 +789,6 @@ La chronique des CP de 2018 à 2024 montre que 27,15 Md€ sont exécutés au 31
 [^33]: 33 Ratio = AE exécutées/AE votées.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 <!-- tableau id=p034-t116 pages=34 -->
 - **Titre** : Tableau n° 6 :  exécution des CP et décaissements par année de 2018 à 2024 (en Md€)
@@ -853,7 +829,6 @@ Près de 32 Md€ de CP restent à exécuter sur tous les programmes sur la pér
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 35 -->
 
 S’agissant des programmes 421,422 et 423, les CP ont déjà été majoritairement versés aux opérateurs (8,08 Md€ de CP versés depuis 2018 sur 10 Md€ d’AE ouvertes). Les versements annuels sont adaptés aux trajectoires de décaissement, et sont désormais prévisibles dans la mesure où ces programmes ne donnent plus lieu à de nouveaux appels à projets et engagements. Les priorités de ces trois programmes sont donc les paiements aux bénéficiaires et la gestion des recettes.
 
@@ -872,7 +847,6 @@ Sans pouvoir donner de chiffrage précis, au moment de l’élaboration des forf
 La Cour estime qu’à l’occasion du bilan de cette réforme, une comparaison devrait être faite avec les premières années de mise en œuvre de France 2030, lorsque la facturation s’effectuait au réel.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Selon le SGPI, cette réforme lui permet également de libérer du temps-agent, de standardiser le traitement des frais de gestion afin d’en faciliter le suivi et d’isoler certains frais hors-forfait afin d’en opérer un contrôle spécifique. Enfin, le passage au forfait simplifie grandement le dialogue de gestion avec les opérateurs, maximisant les contrôles sur l’activité à échéance annuelle avec l’ensemble des opérateurs.
 
@@ -913,7 +887,6 @@ Source : Cour des comptes d’après données du SGPI
 Le PIA 4 contribue à hauteur de 11 Md€ au plan de relance de 100 Md€ pour les années 2021-2022. Ces 11 Md€ s’imputent sur la mission Investir pour la France de 2030 (programmes 424 et 425) à hauteur de 9,11 Md€ et sur la mission Engagements financiers de l’État (programme 117 - Charge de la dette et trésorerie de l’État) concernant les intérêts des dotations non-consommable (DNC) et du Fonds pour l’innovation et l’industrie (FII) à hauteur de 1,89 Md€. Eu égard à la spécificité du programme et aux modalités de consommation des AE et des CP, le suivi de l’exécution des actions du PIA 4 correspondant au plan de relance n’avait pas été mis en place dans Chorus. Il n’est donc pas possible de faire un suivi par action et par opérateur d’un point de vue budgétaire.
 
 <!-- p. 37 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 37 -->
 
 Le plan national de relance et de résilience (PNRR) constitue la part des investissements du plan France relance pour lesquels la France sollicite un financement européen dans le cadre de la « Facilité pour la reprise et la résilience », instrument majeur du plan de relance de l’Union européenne NextGenerationEU. La France peut bénéficier d’un remboursement à hauteur d’environ 40 Md€ des crédits engagés d’ici le 31 août 2026 dont 5 Md€ sont liés à la mise en œuvre des engagements des Investissements d’avenir. Ce calibrage a été élaboré à partir des onze critères d’éligibilité que le PNRR devait respecter, notamment :
 
@@ -936,7 +909,6 @@ La quatrième demande de paiement a été déposée le 20 janvier 2025. Il s’a
 De plus, la France a mis à jour son PNRR le 13 juillet 2023 afin d’y intégrer de nouveaux investissements en faveur de la souveraineté et de l’indépendance énergétiques, qui pourront bénéficier des subventions de l’instrument « REPowerEU » à hauteur de 2,8 Md€. Le PNRR de la France comporte désormais 24 réformes et 73 investissements, ainsi que 75 jalons et 106 cibles). Au titre de France 2030, le plan « RePowerEU » concerne les projets sélectionnés dans le cadre du Projet important d’intérêt européen commun (PIIEC) en matière d’hydrogène et dans le cadre des appels à projets « Industrie zéro fossile (IZF) »
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Les projets sont sélectionnés dans le cadre de l’AAP IZF. Tous les projets ont été engagés à ce jour à hauteur de :
 
@@ -963,7 +935,6 @@ Pour respecter ces objectifs, un cadre d’évaluation a été mis en place à p
 [^34]: 34 Commissariat général à l’investissement, Troisième programme d’investissements d’avenir, Juin 2016. 35 Sigle de l’expression anglaise Do Not Significant Harm. 36 En particulier, le Comex – comité d’exécution (et les CPM par délégation) sont chargés de vérifier que les cahiers des charges prennent en compte le respect des principes environnementaux. Article 4 de l’avenant n° 1 du 28 septembre 2022 à la convention du 8 avril 2021 précitée.
 
 <!-- p. 39 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 39 -->
 
 - les crédits sont cotés en LFI selon la méthodologie dite du « budget vert » afin d’estimer la part favorable à l’environnement ;
 
@@ -988,7 +959,6 @@ Les indicateurs de performance qui constituent les indicateurs socles (ou géné
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Depuis 2021, plus de 5 000 projets ont été engagés et contractualisés. Les notes obtenues, à partir des grilles DNSH sur chacun des six axes de la taxonomie37, ont été calculées sur un échantillon en septembre 2024 représentant 40 % des montants engagés (14 Md€ sur 35 Md€).
 
@@ -1030,7 +1000,6 @@ Les leviers 3 (formation), 6 (ESRI) et 7 (Régionalisé) ne sont pas pris en com
 [^37]: 37 La taxonomie européenne désigne une classification des activités économiques ayant un effet favorable sur l'environnement
 
 <!-- p. 41 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 41 -->
 
 ###### Schéma n° 4 : part des projets ayant renseigné une note de 2 pour « Atténuation climatique » par objectif et levier
 
@@ -1074,7 +1043,6 @@ Dans le cas des fonds, sont qualifiées comme « greentech » les entreprises da
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Pour les fonds de fonds, la cotation s’est faite au niveau des fonds soutenus à partir de deux informations : la classification SFDR38 du fonds, en particulier s’il est considéré comme relevant de l’article 939, et les secteurs d’activités des entreprises, dans lesquels ces fonds investissent.
 
@@ -1110,15 +1078,12 @@ Pour l’exercice de cotation des CP prévisionnels 2025 de France 2030, le pér
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 43 -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 [^38]: 38 Il s’agit du règlement (UE) 2019/2088 Sustainable Finance Disclosure Regulation (SFRD) du Parlement européen et du Conseil du 27 novembre 2019 concernant les informations à fournir en matière de développement durable dans le secteur des services financiers (dit règlement SFDR ou règlement Disclosure). 39 La classification SFDR distingue trois types de produits financiers : les « article 9 » qui visent un objectif d'investissement durable, les « article 8 » qui intègrent des critères ESG, et les « article » 6 qui n'ont pas d'objectif durable ni de prise en compte des critères ESG. 40 Les montants d’aides alloués correspondent aux enveloppes prévisionnelles des dispositifs qui sont clos ou en cours de lancement. 41 Avant amendement de - 190 M€ déposé par le gouvernement pendant la discussion au Parlement. 42 Dépenses favorables : Cette catégorie recouvre trois types de dépenses : - les dépenses ayant un objectif environnemental principal ou participant directement à la production d’un bien ou service environnemental (éco-activité). Note 3 - les dépenses sans objectif environnemental mais ayant un impact indirect avéré. Note 2 - les
 
 <!-- p. 43 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 43 -->
 
 Source : SGPI
 
@@ -1133,7 +1098,6 @@ Les crédits non cotés correspondent principalement aux stratégies d’accél�
 dépenses favorables mais à l’impact controversé en présence notamment d'effets de court terme favorables pouvant présenter un risque de verrouillage technologique à long terme. Note 1 43 Dépenses neutres : dépense sans effet significatif sur l'environnement. Note 0 44 Dépenses non cotées : L'état actuel des connaissances scientifiques ne permet pas d’évaluer de manière consensuelle l’impact environnemental de la dépense et/ou l’évaluation est rendue impossible du fait du manque de données disponibles sur la dépense. Aucune note. 45 Gouvernement (2024). Rapport sur la stratégie pluriannuelle des financements de la transition écologique et de la politique énergétique nationale (SPAFTE), p.40.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 #### D - Un contrôle du principe DNSH insatisfaisant
 
@@ -1158,7 +1122,6 @@ S’agissant des fonds et fonds de fonds, le principe DNSH se matérialise dans 
 [^46]: 46 Les critères ESG permettent d'évaluer la performance des entreprises sur les plans environnemental, social et de gouvernance, influençant ainsi les décisions d'investissement. 47 Les Principales Incidences Négatives (PAI) désignent les effets négatifs significatifs sur les facteurs de durabilité qui résultent des décisions d'investissement et des conseils fournis par une entité juridique. Ces incidences sont
 
 <!-- p. 45 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 45 -->
 
 Par ailleurs, compte tenu des éléments portés à la connaissance de la Cour, le contrôle du critère DNSH par le SGPI pour les crédits confiés à des fonds de fonds ou versés à des bénéficiaires via les « aides guichet » n’est pas effectif. En effet, dans ces deux situations, le SGPI n’a connaissance ni des entreprises financées ni des projets soutenus. Ce problème se pose dans une moindre mesure pour l’ensemble des investissements en fonds propres pour lesquels le SGPI peut accéder à l’identité de l’entreprise bénéficiaire mais ne peut pas garantir que les sommes versées ne sont pas utilisées pour des projets défavorables à l’environnement, sauf pour certains fonds thématiques dans le domaine de la transition énergétiques comme le fonds écotechnologie. Le suivi est rendu encore plus complexe pour les fonds de fonds puisqu’un acteur supplémentaire s’ajoute à la chaîne de l’investissement.
 
@@ -1208,7 +1171,6 @@ Quinze FSPJ fonds sont actuellement utilisés pour mettre en œuvre certaines ac
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 -->
 
 COUR DES COMPTES
 
@@ -1260,7 +1222,6 @@ Enfin, dans le cadre du contrôle interne financier, le SGPI a dressé un plan d
 [^48]: 48 Loi organique n°2001-692 du 1er août 2001 relative aux lois de finances – « Art 32 : Les lois de finances présentent de façon sincère l’ensemble des ressources et des charges de l’État. Leur sincérité s’apprécie compte tenu des informations disponibles et des prévisions qui peuvent raisonnablement en découler »
 
 <!-- p. 50 -->
-<!-- entete-page: 50 -->
 
 COUR DES COMPTES
 
@@ -1314,7 +1275,6 @@ Concernant le programme 424, quatre indicateurs ont été mis en place en 2022 p
 Concernant le programme 425, la maquette a été enrichie en 2022. Comme pour le programme 424, il n’existe pas d’indicateurs spécifiques pour l’action en fonds propres et le projet annuel de performances indique le lien fort entre la maquette de performance et la démarche d’évaluation in itinere en cours de construction. En 2023, certains indicateurs ne disposaient toujours pas de cibles. De plus, le SGPI n’était pas en capacité de consolider les différentes données afin de vérifier l’atteinte de ces indicateurs.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 -->
 
 COUR DES COMPTES
 
@@ -1375,7 +1335,6 @@ Face à ce constat, l’autonomie du Comité de surveillance a été renforcée 
 Ces études, du fait de leur caractère transverse, seront conduites sous maîtrise d’ouvrage directe du SGPI (pôle évaluation) et non plus par les opérateurs. Une nouvelle unité budgétaire au sein du budget du SGPI a été créée fin 2024 pour financer ces évaluations.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 -->
 
 COUR DES COMPTES
 
@@ -1418,7 +1377,6 @@ La gestion budgétaire des crédits fait principalement intervenir trois acteurs
 Une convention de délégation de gestion encadre les relations et la répartition des compétences avec la DSAF et le SGPI. Le SGPI s’insère par ailleurs dans le réseau du contrôle interne financier (CIF) des services du Premier ministre.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 -->
 
 COUR DES COMPTES
 
@@ -1463,7 +1421,6 @@ et lutte contre le blanchiment des capitaux et le financement du terrorisme : «
 ## Annexes
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 <!-- tableau id=p060-t132 pages=60-61 -->
 - **Titre** : Annexe n° 1 : suivi des recommandations formulées au titre de l’exécution budgétaire 2023
@@ -1478,10 +1435,8 @@ et lutte contre le blanchiment des capitaux et le financement du terrorisme : «
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: ANNEXES 61 -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 <!-- tableau id=p062-t168 pages=62 -->
 - **Titre** : Annexe n° 2 : programmation financière prévisionnelle avec réserve et engagements auprès des bénéficiaires finaux, par objectifs et leviers au 31 décembre 2023 et 2024 (en Md€)
@@ -1513,7 +1468,6 @@ et lutte contre le blanchiment des capitaux et le financement du terrorisme : «
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: ANNEXES 63 -->
 
 <!-- tableau id=p063-t152 pages=63 -->
 - **Titre** : Annexe n° 3 : enveloppe de la programmation pluriannuelle, hors réserve, au 31 décembre 2024 (en Md€)
@@ -1541,7 +1495,6 @@ et lutte contre le blanchiment des capitaux et le financement du terrorisme : «
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 <!-- tableau id=p064-t161 pages=64 -->
 - **Titre** : Annexe n° 4 : flux budgétaire par opérateur et par programme au 31 décembre 2024 (en Md€)

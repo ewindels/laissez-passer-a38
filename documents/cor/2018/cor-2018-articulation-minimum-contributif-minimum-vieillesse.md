@@ -50,7 +50,6 @@ Partie 2. Articulation entre les deux dispositifs au sein des générations 1944
 - Conditions de départ à la retraite
 
 <!-- p. 3 -->
-<!-- entete-page: Partie 1. Deux logiques différentes -->
 
 # … en termes d’ampleur
 
@@ -68,7 +67,6 @@ Partie 2. Articulation entre les deux dispositifs au sein des générations 1944
 Source : Rapport d’activité 2016 du FSV et CNAV
 
 <!-- p. 4 -->
-<!-- entete-page: Partie 1. Deux logiques différentes -->
 
 <!-- tableau id=p004-t098 pages=4 -->
 - **Titre** : … en termes de redistribution
@@ -84,7 +82,6 @@ Source : Rapport d’activité 2016 du FSV et CNAV
 <!-- /tableau -->
 
 <!-- p. 5 -->
-<!-- entete-page: Partie 1. Deux logiques différentes -->
 
 <!-- tableau id=p005-t096 pages=5 -->
 - **Titre** : … en termes d’attribution
@@ -99,7 +96,6 @@ Source : Rapport d’activité 2016 du FSV et CNAV
 <!-- /tableau -->
 
 <!-- p. 6 -->
-<!-- entete-page: Partie 1. Deux logiques différentes -->
 
 # … en termes de niveau de vie
 
@@ -117,7 +113,6 @@ Le niveau de vie peut être appréhendé à partir du taux de CSG
 - retraite du conjoint
 
 <!-- p. 7 -->
-<!-- entete-page: Partie 1. Deux logiques différentes -->
 
 # … mais une frontière qui évolue
 
@@ -133,7 +128,6 @@ Le niveau de vie peut être appréhendé à partir du taux de CSG
 - Minimum contributif : financé jusqu’en 2010 intégralement par les régimes concernés sur la base des cotisations Depuis la LFSS 2011, son financement est partagé entre régimes et FSV Mais avec la LFSS 2017, le financement revient progressivement aux régimes
 
 <!-- p. 8 -->
-<!-- entete-page: Partie 2. Articulation entre les 2 dispositifs au sein des générations 1944-1950 -->
 
 - L’étude porte sur les générations 1944 à 1950 Source : Cnav, base exhaustive des prestataires du régime général percevant une allocation du minimum vieillesse au 31/12/2016 et échantillon Cnav 2016 et EIRR statistique. Champ : Retraités du régime général titulaires d’un droit propre des générations 1944 à 1950 percevant l’ASV ou l’ASPA au 31/12/2016. Restriction aux retraités ayant un droit propre dans la base exhaustive 2016 et dans l’EIRR. Bénéficiaires d’un MICO calculé et versé parmi les générations 1944 à 1950 ayant liquidé leur pension au régime général au 31/12/2015. Restriction aux retraités ayant un droit propre dans l’échantillon Cnav 2016 et dans l’EIRR.
 
@@ -144,7 +138,6 @@ Le niveau de vie peut être appréhendé à partir du taux de CSG
 - Parmi les allocataires du minimum vieillesse qui ont un droit propre : plus de 80% de bénéficiaires du MICO
 
 <!-- p. 9 -->
-<!-- entete-page: Partie 2. Articulation entre les 2 dispositifs au sein des générations 1944-1950 -->
 
 - Quelle carrière pour les allocataires du MV par rapport aux bénéficiaires du MICO ?
 
@@ -159,7 +152,6 @@ Le niveau de vie peut être appréhendé à partir du taux de CSG
 - Allocataires du MV non bénéficiaires du MICO
 
 <!-- p. 10 -->
-<!-- entete-page: Partie 2. Articulation entre les 2 dispositifs au sein des générations 1944-1950 -->
 
 Femme bénéficiaire du MICO
 
@@ -174,7 +166,6 @@ NON bénéficiaire du MICO
 Bénéficiaire du MICO
 
 <!-- p. 11 -->
-<!-- entete-page: Partie 2. Articulation entre les 2 dispositifs au sein des générations 1944-1950 -->
 
 <!-- tableau id=p011-t132 pages=11 -->
 - **Titre** : Traduction en termes d’acquisition de droits à la retraite
@@ -190,7 +181,6 @@ Bénéficiaire du MICO
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: Partie 2. Articulation entre les 2 dispositifs au sein des générations 1944-1950 -->
 
 - Les carrières des allocataires du MV sont assez proches
 

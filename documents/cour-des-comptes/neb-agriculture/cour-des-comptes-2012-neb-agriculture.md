@@ -72,7 +72,6 @@ errata: []
 ##### 2013
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 # Mission
 
@@ -87,7 +86,6 @@ errata: []
 #### Programme 215 - Conduite et pilotage des politiques de l’agriculture
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION AGRICULTURE PECHE ALIMENTATION FORET ET AFFAIRES RURALES 3 -->
 
 ###### Sommaire
 
@@ -108,7 +106,6 @@ D - Des dépenses d’investissement marginales ..... 21 E - Le suivi attentif d
 #### B - Récapitulatif des recommandations 2012 de la Cour ................................................................................... 31
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 # Synthèse
 
@@ -133,7 +130,6 @@ En 2012, les crédits ouverts de la mission agriculture, pêche, alimentation, f
 Le quasi respect de l’enveloppe initiale est le produit de marges de manœuvre exceptionnelles. La relative modicité du refus d’apurement communautaire (78 M€), la sous-consommation de la pêche (39 M€ d’annulations) et la levée de la mise en réserve de précaution des 210 M€ initialement ouverts en LFI pour l’extension aux emplois permanents de l’exonération de charges sociales des travailleurs occasionnels et des demandeurs d’emploi (mesure « TO-DE ») ont allégé la contrainte et même permis au MAAF de contribuer à l’équilibre budgétaire global à hauteur de 101,28 M€ en AE et 171,47 M€ en CP.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION AGRICULTURE PECHE ALIMENTATION FORET ET AFFAIRES RURALES 5 -->
 
 Les principes budgétaires sont globalement respectés par la mission APAFAR même si, une fois de plus, la programmation des crédits (en particulier le titre 2) a été réalisée en prévoyant, ab initio, la levée de la réserve de précaution et si les crédits ouverts en LFI 2012 sont de nouveau supérieurs aux crédits inscrits dans la loi n° 2010-1645 du 28 décembre 2010 de programmation des finances publiques pour les années 2011 à 2014.
 
@@ -148,7 +144,6 @@ Leur impact réel est, lui aussi, mal évalué. Un audit récent1 a conclu que s
 [^1]: 1 Rapport du comité d’évaluation des dépenses fiscales et des niches sociales, remis le 29 août 2011, en application de l'article 12 de la loi de programmation des finances publiques du 9 février 2009.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Pour mettre en œuvre les politiques publiques dont elle a la charge, la mission APAFAR dépend très largement de ses douze opérateurs, qui achèvent en 2012 une profonde réorganisation. L’application aux opérateurs des objectifs de réduction de la dépense s’est traduite par la forte réduction de leurs marges de manœuvre. Ces opérateurs pourraient, à l’avenir, peiner à faire face aux conséquences des aléas climatique ou sanitaire, pourtant intrinsèques à la mission. Une importante incertitude demeure quant au modèle économique de l’ONF.
 
@@ -171,7 +166,6 @@ Le MAAF a peu progressé dans la mise en œuvre des trois recommandations formul
 Une irrégularité au regard des prescriptions gouvernant la gestion des crédits a été constatée au cours de la gestion 2012 mais, corrigée, cette opération de faible ampleur a conduit les acteurs à mettre en place des mesures palliatives. Une opération de « fongibilité symétrique », normalement interdite par la LOLF, a été autorisée par CHORUS s’agissant de la correction d’une opération antérieure de fongibilité asymétrique. Il a été demandé à la direction du budget et à l’AIFE si des aménagements pouvaient être apportés au système d’information pour déclencher une alerte dans ce cas, sans résultat pour l’instant.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION AGRICULTURE PECHE ALIMENTATION FORET ET AFFAIRES RURALES 7 -->
 
 - critère de performance :
 
@@ -186,7 +180,6 @@ Au regard de ces observations, la Cour porte une appréciation d’ensemble nuan
 [^2]: 2 Entre autres ressources du FNGRA, l'article L. 361-2-3° du code rural prévoit une subvention inscrite au budget de l'État.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ##### ___________PRINCIPALES RECOMMANDATIONS _________
 
@@ -199,7 +192,6 @@ La Cour formule trois principales recommandations au titre de l’exercice 2012 
 - Recommandation n°3 : améliorer la pertinence des objectifs et indicateurs de performance et, conformément à la LOLF, lier la démarche budgétaire et la démarche de performance.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION AGRICULTURE PECHE ALIMENTATION FORET ET AFFAIRES RURALES 9 -->
 
 # Introduction et présentation de la mission APAFAR
 
@@ -212,7 +204,6 @@ Plus encore qu’en 2011, la mission APAFAR, par nature sensible aux crises clim
 Les crédits de la mission APAFAR s’inscrivent dans le cadre plus large des concours publics à l’agriculture dont ils ne représentent, en fait, qu’une part minoritaire. Ainsi, aux crédits budgétaires ouverts à la mission (3,892 Md€) s’ajoutent les concours en provenance de l’Union européenne (9,548 Md€) et des dépenses fiscales au chiffrage incertain mais probablement supérieur aux 3,141 Md€ inscrits en LFI.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 La baisse du plafond d’emplois de la mission se poursuit, sous le double effet des réductions d’emplois et de diverses évolutions de périmètre (entre programmes de la mission, entre programmes de missions différentes, entre la mission et ses opérateurs). En 2012, contrairement à 2011, la baisse des effectifs a permis le respect du plafond d’emplois. Toutefois, l’ampleur de la baisse du plafond d’emplois reste très supérieure à la baisse des crédits de titre 2 (4 % contre 0,8 %).
 
@@ -229,7 +220,6 @@ Le respect de l’enveloppe initiale est donc le fait de marges de manœuvre “
 [^4]: 4 Le déroulement de l’exercice 2012 montre que si l’extension de la mesure TO-DE avait été jugée euro-compatible, elle aurait rendu l’exécution budgétaire totalement intenable dans l’enveloppe inscrite en LFI. Le MAAF a donc profité de cette mesure, dont les indices laissaient penser qu’elle serait rejetée par les instances communautaires, pour assouplir sa contrainte budgétaire et honorer ses dettes vis-à-vis des opérateurs et de la mutualité sociale agricole.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION AGRICULTURE PECHE ALIMENTATION FORET ET AFFAIRES RURALES 11 -->
 
 APAFAR à hauteur de 101,28 M€ en AE et 171,47 M€ en CP. Ces marges donnent aussi à l’année 2012 un caractère atypique.
 
@@ -258,7 +248,6 @@ APAFAR à hauteur de 101,28 M€ en AE et 171,47 M€ en CP. Ces marges donnent 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: 13 COUR DES COMPTES -->
 
 ### A - Une exécution 2012 atypique
 
@@ -293,7 +282,6 @@ L’exécution 2012 se singularise donc par une consommation d’AE quasiment co
 Entre 2011 et 2012, c’est le programme 154 qui affiche la variation la plus importante en raison des événements particuliers (refus d’apurement communautaire, dépassement de la mesure « TO-DE », annulation de l’extension de cette mesure aux emplois permanents, etc.) portés par le programme.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Les ajustements nécessaires ont été réalisés par des redéploiements internes à la mission, notamment via l’utilisation de l’important volume de crédits initialement destinés à l’extension de la mesure d’exonération des charges sociales des travailleurs occasionnels et demandeurs d’emploi (TO-DE) aux emplois permanents.
 
@@ -316,7 +304,6 @@ Dès 2011, les écarts entre les crédits alloués à la mission et les crédits
 De multiples changements de périmètre ont affecté la mission APAFAR tant en début de gestion 2012 qu’au début de la gestion 2013. Les principaux sont liés à la montée en puissance du programme 333 -
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION AGRICULTURE PECHE ALIMENTATION FORET ET AFFAIRES RURALES 15 -->
 
 Moyens mutualisés des administrations déconcentrées, dont la création a découlé de la mise en œuvre de la réforme de l'administration territoriale (2010) et qui a été introduit en LFI 2011 afin de constituer un cadre budgétaire de mutualisation du fonctionnement des administrations déconcentrées. Des changements ont été opérés au sein des programmes, d’autres enfin découlent des regroupements qui se sont poursuivis entre opérateurs de l’État.
 
@@ -335,7 +322,6 @@ Le programme 215 porte les effectifs et les crédits – hors crédits de commun
 [^5]: 5 Entre autres ressources du FNGRA, l'article L. 361-2-3° du code rural prévoit une subvention inscrite au budget de l'État.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Par ailleurs, le programme 206 affecte 236 ETPT à la mise en œuvre de politiques (inspection d’installations classées) du ministère de l'écologie, du développement durable et de l'énergie (MEDDE). Le comité interministériel d’audit des programmes (CIAP) avait demandé que des investigations complémentaires soient menées pour déterminer précisément l’affectation la plus pertinente de ce personnel. Le ministère de l’agriculture s’inscrit en faux, rappelle que ces agents effectuent aussi des missions au profit du programme 206 (sans toutefois préciser la proportion de ces missions dans leur activité) et estime qu’un tel transfert irait à l’encontre des principes de l’organisation territoriale de l’État qui découlent de la réforme de ce dernier (RéATE).
 
@@ -348,7 +334,6 @@ L’application des taux de mise en réserve aux crédits de la mission a été 
 Pour les programmes de la mission APAFAR, cette application des taux n’est pas conforme à l’esprit de la réserve de précaution. Ainsi, les dispositifs obligatoires qui fonctionnent selon une logique de guichet (prime nationale à la vache allaitante-PNSVA, indemnités compensatoires de handicaps naturels-ICHN, etc.) se sont vus appliquer le taux de gel pivot de 6 %. De ce fait et dès la programmation budgétaire initiale (PBI), le responsable de programme 154 prévoyait de demander le dégel intégral de ces crédits (qui représentent plus de 50 % des crédits de la mission). Les différents responsables de programme ont d’ailleurs fait valoir, lors de ladite PBI, que les deux taxations interministérielles (« coups de rabot ») conduiraient, inévitablement, à une insuffisance de crédits et, donc, à un dégel obligatoire de l’intégralité de la réserve de précaution sur de nombreux postes de dépenses (actions).
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION AGRICULTURE PECHE ALIMENTATION FORET ET AFFAIRES RURALES 17 -->
 
 Les principales impasses de la programmation budgétaire, récurrentes (refus d’apurement communautaire, contribution au FNGRA), ont été compensées grâce à l’important volume de reports de 2011 sur 2012 (258,13 M€) et à l’absence de mise en œuvre de l’extension de la mesure d’exonération de charges sociales TO-DE (210 M€), pas totalement inattendue. En ce qui concerne les impasses mineures, elles ont été financées par redéploiement et par l’exploitation de la trésorerie des opérateurs.
 
@@ -367,7 +352,6 @@ La mission APAFAR a connu, depuis plusieurs exercices, une diminution importante
 La mission respecte aussi l’enveloppe de titre 2 qui lui a été ouverte (921 M€) et les crédits de T2 consommés (917 M€) sont même inférieurs aux crédits de la LFI (-900 k€). Des mesures catégorielles ont été repoussées sur 2013 et des ajustements importants entre programmes ont, une fois de plus, été nécessaires mais la masse salariale est en baisse de 2,4 %. La mission rompt ainsi avec les dernières années au cours desquelles la réduction des effectifs et la restructuration du ministère s’étaient accompagnées de mesures individuelles et collectives coûteuses, conduisant le ministère à consommer plus que les crédits ouverts en LFI.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ##### 2. En dépit des faiblesses de la programmation budgétaire
 
@@ -382,7 +366,6 @@ Le ministère et le CBCM veillent au respect des quatre critères afférents aux
 Les moyens du contrôle budgétaire pour s’assurer du caractère soutenable de la gestion devaient être renforcés par la création du document prévisionnel de gestion des emplois et des crédits de personnel (DPGECP), par le perfectionnement des systèmes d’information et la démarche de programmation budgétaire pluriannuelle. Cette amélioration aurait été bienvenue car, en 2013, les valeurs d’exécution de la masse salariale, du plafond d’emplois et du respect du schéma d’emplois du ministère ont été mises à la disposition de la Cour très tardivement en raison des travaux de fin d’exercice destinés à pallier l’insuffisance des extractions CHORUS. La première mise en œuvre de cet outil n’a pas amélioré la qualité de l’information apportée. Au-delà, certaines informations n’ont pas pu être fournies (valorisation du non renouvellement d’un départ à la retraite sur deux, etc.).
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION AGRICULTURE PECHE ALIMENTATION FORET ET AFFAIRES RURALES 19 -->
 
 L’amélioration éventuelle des documents précités et du suivi ne résoudra pas la difficulté particulière liée aux opérateurs. En effet, aucune donnée relative aux opérateurs n’a pu être transmise, le MAAF ne disposant pas de ces informations avant la présentation, par lesdits opérateurs, de leurs comptes annuels.
 
@@ -399,7 +382,6 @@ En pratique, les autres dépenses de fonctionnement de la mission APAFAR sont, a
 Les impasses de programmation budgétaire et les modifications de périmètre compliquent l’analyse mais, en neutralisant leur impact, on peut estimer que la mission, contrairement à ses opérateurs, respecte sa trajectoire de réduction de ses dépenses de fonctionnement (en 2012 comme en 2011). En LFI 2013, les crédits sont très fortement réduits, ce que le ministère justifie par la modification du périmètre de la mission et le départ de la pêche ; l’observation du passé récent impose de considérer que les objectifs de réduction de dépenses affichés en LFI 2013 sont très ambitieux.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ### C - Des dépenses d’intervention qui recommencent à croître
 
@@ -412,7 +394,6 @@ Les dépenses d’intervention de la mission APAFAR sont majoritairement des dé
 Leur volume et la part prépondérante qu’elles tiennent dans les crédits qui sont attribués à la mission APAFAR démontrent que le ministère continue à privilégier l’attribution de crédits en réaction à l’événement même si des mesures d’incitation des filières à se structurer pour réduire leurs vulnérabilités existent. Il est donc d’autant plus regrettable que l’efficacité de ces mesures ne soit pas évaluée avec précision et que le ministère se limite au suivi de la consommation des crédits.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION AGRICULTURE PECHE ALIMENTATION FORET ET AFFAIRES RURALES 21 -->
 
 ### D - Des dépenses d’investissement marginales
 
@@ -431,7 +412,6 @@ Ces erreurs s’ajoutent à l’absence d’échéancier des besoins de crédits
 Les opérateurs sont une composante importante de la mission APAFAR puisqu’elle en dépend très largement pour mettre en œuvre ses politiques publiques. Leur masse salariale est quasi équivalente au titre 2 de la mission. FranceAgriMer et l’ASP concentrent 65 % des crédits votés en LFI 2012 sur le programme 154 ; l’ONF et l’ASP reçoivent 87 % des crédits du programme 149.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ##### 1. Des opérateurs qui ont respecté globalement les objectifs de réduction des dépenses
 
@@ -450,7 +430,6 @@ Certains opérateurs (l’office national des forêts-ONF6, en premier lieu, mai
 [^6]: 6 L’État a mobilisé d’importantes ressources pour faire face aux difficultés financières de l’Office. Cela s’est traduit en 2012 par un versement compensateur de 120,4 M€, une dotation exceptionnelle de 46 M€, le financement à coût complet des missions d’intérêt général prescrites par le ministère ainsi qu’une nouvelle contribution.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION AGRICULTURE PECHE ALIMENTATION FORET ET AFFAIRES RURALES 23 -->
 
 connaissent des difficultés financières qui impliquent ponctuellement ou régulièrement un soutien renforcé de l’État, obérant ainsi les économies réalisées par ailleurs. Ces difficultés ont nécessité en 2012 des interventions spécifiques du ministère et pourraient dans l’avenir poser la question de la soutenabilité des budgets de ces établissements. Compte tenu des récentes restructurations et des surcoûts occasionnés par la réingénierie des processus, il est encore trop tôt pour mesurer de manière pertinente les gains réalisés.
 
@@ -465,7 +444,6 @@ Principaux consommateurs des crédits de la mission, les opérateurs ne fourniss
 La mission APAFAR supporte 43 dépenses fiscales en 2012, concentrées sur les programmes 154 - Économie et développement durable de l'agriculture, de la pêche et des territoires et 149 - Forêt. Le nombre des dépenses est en baisse et leur volume financier suivait, jusqu’à la fin 2012, la même tendance (3,141 Md€ en LFI 2012). Leur périmètre est imparfait puisque la plus coûteuse d’entre elles ne concerne en fait que partiellement (à 43 %) le monde agricole et que certaines sont même très largement déconnectées des objectifs de la mission.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ##### 2. Des dépenses mal suivies et insuffisamment évaluées
 
@@ -482,7 +460,6 @@ La lenteur des évolutions prouve que, en l’état, le dispositif peine à s’
 [^7]: 7 Rapport du comité d’évaluation des dépenses fiscales et des niches sociales, remis le 29 août 2011, en application de l'article 12 de la loi de programmation des finances publiques du 9 février 2009. Il a évalué le bilan coût/efficacité de l’ensemble des dépenses fiscales et niches sociales existantes à cette date, à savoir 538 mesures dérogatoires fiscales et sociales.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION AGRICULTURE PECHE ALIMENTATION FORET ET AFFAIRES RURALES 25 -->
 
 ## III. Régularité, performance, soutenabilité
 
@@ -501,7 +478,6 @@ Quatre opérateurs de la mission ont bénéficié d’un versement anticipé en 
 Sans que l’on puisse conclure à l’insincérité de la programmation budgétaire, le fait que la programmation budgétaire initiale exprime clairement et ab initio, pour plusieurs actions voire titres, qu’il sera nécessaire d’ouvrir l’intégralité des crédits mis en réserve de précaution est critiquable. La réserve de précaution, prévue à l’article 51 de la LOLF et dont les taux sont arrêtés dans la LFI, est constituée pour faire face à des dépenses imprévisibles, ce qui n’est clairement pas le cas des dépenses planifiées et budgétées par le MAAF. Pour que le principe de sincérité soit respecté par l’exécution budgétaire de la mission APAFAR, la réserve de précaution ne devrait pas être constituée de crédits dont le dégel est obligatoire.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ### B - Une opération de « fongibilité symétrique »
 
@@ -520,7 +496,6 @@ Après correction de cette opération, le CBCM du ministère a saisi la directio
 Bien que, comme le précise la direction du budget, une telle opération ne soit possible que dans l’hypothèse où une opération antérieure de fongibilité asymétrique a été passée, le risque révélé demeure. Une bonne application des principes de contrôle interne appelle, en de tels cas, la mise en œuvre d’un système d’alerte.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION AGRICULTURE PECHE ALIMENTATION FORET ET AFFAIRES RURALES 27 -->
 
 ### C - La pertinence de la maquette de performance reste contestable
 
@@ -537,7 +512,6 @@ La représentativité et l’actualité de deux indicateurs de mission Part des 
 D’autres indicateurs mériteraient également d’être révisés voire supprimés, en raison de leur manque de comparabilité (Indicateur 5.2 : Délai moyen de mobilisation des aides d’urgence dans le cas des calamités agricoles) de représentativité (Indicateur 4.1 : taux d’élèves bénéficiant de l’action « un fruit pour la récré ») ou d’actualité
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 (Indicateur 5.3 : Taux de pénalité financière (refus d’apurement au titre de la politique agricole commune (PAC).
 
@@ -556,7 +530,6 @@ Il faudrait aussi que le pilotage de la performance soit inclus dans le dialogue
 Les crédits ouverts en LFI 2012 sont de nouveau supérieurs aux crédits inscrits dans la loi n° 2010-1645 du 28 décembre 2010 de programmation des finances publiques pour les années 2011 à 2014. Les crédits effectivement dépensés sont, eux aussi, supérieurs aux crédits inscrits au triennal. Remettre ce constat dans son contexte (crise de la sécheresse en 2011 mais absence de crise en 2012 ; exploitation de la trésorerie de quelques opérateurs, regroupement et difficultés rencontrées par certains autres) ne conduit pas à alléger substantiellement l’appréciation critique, la programmation du triennal n’était visiblement pas tenable.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION AGRICULTURE PECHE ALIMENTATION FORET ET AFFAIRES RURALES 29 -->
 
 ##### 1. La part prédominante du titre 6
 
@@ -573,7 +546,6 @@ La fiabilisation de la comptabilité des engagements de l'État passe donc par u
 Après un vaste mouvement de regroupements, la carte des opérateurs paraît stabilisée. Les marges susceptibles d’être tirées de l’exploitation de leur trésorerie se sont fortement réduites. Les contrats d’objectifs et de performance devront, progressivement, être remplacés par des contrats d’objectifs et de moyens mais les opérateurs ne semblent plus en mesure de pouvoir, à court terme, dégager des marges de manœuvre pour la mission.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Par conséquent, la soutenabilité de la mission APAFAR sera conditionnée par la capacité du ministère à continuer à tenir son plafond d’emplois et à maîtriser sa masse salariale, fortement dopée, ces dernières années, par les fusions de corps et la politique généreuse de déploiement de la prime de fonctions et de résultats.
 
@@ -588,7 +560,6 @@ Le ministère de l’agriculture, de l’alimentation et de la forêt (MAAF) a p
 [^8]: 8 Rapport du comité d’évaluation des dépenses fiscales et des niches sociales, remis le 29 août 2011, en application de l'article 12 de la loi de programmation des finances publiques du 9 février 2009.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION AGRICULTURE PECHE ALIMENTATION FORET ET AFFAIRES RURALES 31 -->
 
 \2. Le dispositif d’évaluation ex post des différents plans d’urgence mis en place commence lentement à prendre forme. Cela étant, le ministère chargé de l’agriculture a progressé dans l’usage de ses marges de manœuvre interne et a poursuivi ses efforts de rationalisation de la trésorerie des opérateurs. Sa gestion des crédits a permis une exécution de l’année 2012 plus proche des plafonds définis dans la programmation pluriannuelle. 3. La Cour attendait de l’introduction d’organigrammes cibles par catégorie d’agent dans le dialogue de gestion et de l’amélioration des outils de programmation du MAAF un meilleur pilotage des ressources humaines. Ces dispositifs n’ont pas été mis en œuvre. Il faut cependant relever que la mission APAFAR a respecté, en 2012, son schéma d’emplois, son plafond d’emplois et son enveloppe de titre 2. 4. La contribution de l’État au fonds de gestion des risques en agriculture (FNGRA) n’est toujours pas budgétée en loi de finances initiale. Les dépenses concernées ont été financées par la levée de la mise en réserve, les redéploiements internes et la marge de manœuvre autorisée par l’absence de mise en œuvre de l’extension aux emplois permanents de l’exonération de charges sociales accordée aux travailleurs occasionnels et aux demandeurs d’emploi.
 

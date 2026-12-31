@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -79,7 +78,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: LA POLITIQUE TRANSVERSALE -->
 
 # Sécurité routière
 
@@ -88,7 +86,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## SÉCURITÉ ROUTIÈRE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Sécurité routière PLF 2022 -->
 
 DPT LA POLITIQUE TRANSVERSALE
 
@@ -120,7 +117,6 @@ DPT LA POLITIQUE TRANSVERSALE
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2022 Sécurité routière 9 -->
 
 <!-- tableau id=p009-t114 pages=9 -->
 - **Titre** : LA POLITIQUE TRANSVERSALE DPT
@@ -132,7 +128,6 @@ DPT LA POLITIQUE TRANSVERSALE
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Sécurité routière PLF 2022 -->
 
 DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE
 
@@ -179,7 +174,6 @@ La politique de la sécurité routière est par essence interministérielle :
 - le ministère des Outre-mer veille à la bonne prise en compte des spécificités des territoires ultra-marins dans le suivi des enjeux et l’aide à l’amélioration de la sécurité.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2022 Sécurité routière 11 -->
 
 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE DPT
 
@@ -214,7 +208,6 @@ Depuis 2016, le principe éditorial retenu insistait sur les dommages collatéra
 - Au niveau local, la mobilisation s’effectue sous la responsabilité du préfet de département qui préside le comi - té départemental de sécurité routière et coordonne les services de l’État. Son action est facilitée par la mise en place d’un document général d’orientations (DGO) pour la période 2018-2022 sur la base des orientations défi - nies au niveau national (risque routier professionnel, conduite sous l’emprise de l’alcool et des stupéfiants, pu - blic jeunes et publics seniors) complétées en fonction des enjeux locaux. Co-signé par l’État et les collectivités territoriales, ce document définit les orientations locales et traduit la mobilisation des acteurs en faveur de la
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Sécurité routière PLF 2022 -->
 
 DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE
 
@@ -235,7 +228,6 @@ sécurité routière pour cinq ans. À partir de ce document, est élaboré annu
 - La protection et la responsabilisation des usagers de deux-roues motorisés : les usagers des deux-roues mo-torisés représentent 23 % de la mortalité routière en 2020 pour seulement 1,9 % du trafic. Il est donc indispen-sable de continuer à améliorer la pratique du motocyclisme, en agissant à la fois sur la formation, l’équipement
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2022 Sécurité routière 13 -->
 
 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE DPT
 
@@ -272,7 +264,6 @@ De plus, les mesures pour l’accès gratuit à une plateforme d’apprentissage
 Le nouvel examen du permis de conduire « deux-roues motorisé » est rentré en vigueur le 1 er mars 2020 avec l’ambi-tion d’initier les futurs motards aux risques inhérents à la conduite d’une motocyclette, notamment en créant une épreuve théorique spécifique et en intégrant l’évaluation de la trajectoire de sécurité lors de l’épreuve pratique en cir - culation.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Sécurité routière PLF 2022 -->
 
 DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE
 
@@ -295,7 +286,6 @@ Enfin, la crise sanitaire a amené la DSR à réorienter sa communication grand 
 1 Le coût total de l’insécurité routière est établi depuis 2014 selon les recommandations de la mission Quinet. Selon cette méthode, le coût total de l’in - sécurité routière est de 38 Md€ en 2020. Cependant, le projet de recherche M-VASEM de l’Université Gustave Eiffel, intégré au projet européen VA - LOR, a produit une estimation différente de la valeur unitaire d’un tué ou d’un blessé grave sur l’ensemble des coûts supportés. Les résultats donnent une valeur de la vie statistique 1,6 fois plus importante et une valeur du blessé grave 2 fois plus importante que les valeurs établies avec la méthode Quinet. En partant de ces chiffres, le coût de l’insécurité routière s'établit à 58Md€ en 2020.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2022 Sécurité routière 15 -->
 
 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE DPT
 
@@ -346,7 +336,6 @@ de la route
 OBJECTIF DPT-1698 : Assurer l'efficacité du procès-verbal électronique au sein des services de l'État
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Sécurité routière PLF 2022 -->
 
 DPT LA RÉDUCTION DE L'ACCIDENTALITÉ ROUTIÈRE
 
@@ -383,7 +372,6 @@ Afin d’orienter à la baisse les accidents de la circulation routière, la gen
 - une communication externe choisie, afin d’étendre l’impact des contrôles et d’en faciliter la compréhension par les usagers.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2022 Sécurité routière 17 -->
 
 LA RÉDUCTION DE L'ACCIDENTALITÉ ROUTIÈRE DPT
 
@@ -427,7 +415,6 @@ Lors des 20 mois suivant la mise en œuvre de la mesure, 349 vies ont été épa
 Les restrictions de déplacements liées à la pandémie de COVID-19 en 2020 et 2021 perturbent les analyses de l’acci - dentalité. Il n’est donc pas encore possible d’établir les conséquences sur l’accidentalité de la possibilité donnée aux collectivités locales par la Loi d’Orientation des Mobilités de relever la VMA à 90 km/h sur les routes bidirectionnelles.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Sécurité routière PLF 2022 -->
 
 DPT LA RÉDUCTION DE L'ACCIDENTALITÉ ROUTIÈRE
 
@@ -486,7 +473,6 @@ Programme 207 : Sécurité et éducation routières
 Tout accident de la route résulte d’un dysfonctionnement du système de circulation composé de l’infrastructure, des véhicules et des usagers de la route. Une meilleure compréhension des facteurs d’accidents permet d’identifier des ac-tions ciblées et de prioriser les mesures les plus pertinentes pour réduire la mortalité routière.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2022 Sécurité routière 19 -->
 
 LA RÉDUCTION DE L'ACCIDENTALITÉ ROUTIÈRE DPT
 
@@ -515,7 +501,6 @@ Durant l’année 2020, 45 121 accidents corporels de la circulation routière 
 En 2020, 2 780 personnes ont perdu la vie sur les routes de France (- 20,1 % par rapport à 2019), dont 2 541 en France métropolitaine (- 21,7 %) et 239 dans les Outre-mer (- 5,9 %). Un résultat aussi bas n’avait plus été atteint de-puis 1925, époque à laquelle on estime que le nombre de véhicules en circulation était près de 50 fois inférieur à celui d’aujourd’hui.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Sécurité routière PLF 2022 -->
 
 DPT LA RÉDUCTION DE L'ACCIDENTALITÉ ROUTIÈRE
 
@@ -560,7 +545,6 @@ Au titre de sa compétence de pilotage des études et de la recherche en matièr
 Pour répondre aux nouveaux enjeux de sécurité routière, la délégation à la sécurité routière a redéfini sa stratégie en matière de recherches et d’études autour de sept thèmes prioritaires pour 2018– 2022 :
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2022 Sécurité routière 21 -->
 
 LA RÉDUCTION DE L'ACCIDENTALITÉ ROUTIÈRE DPT
 
@@ -617,7 +601,6 @@ Au niveau international, quatre projets collaboratifs ont été menés :
 - Simulator of behavioural aspects for safer transport (http://simusafe.eu) ;
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Sécurité routière PLF 2022 -->
 
 DPT LA RÉDUCTION DE L'ACCIDENTALITÉ ROUTIÈRE
 
@@ -670,7 +653,6 @@ Dans ce cadre, trois thèmes complémentaires ont été abordés :
 - La multi-modalité a été approchée par le développement de plateformes pour une mobilité multimodale rési-liente via des réseaux multicouches et le traitement de données massives en temps réel (https:// www.entpe.fr/en/).;
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2022 Sécurité routière 23 -->
 
 LA RÉDUCTION DE L'ACCIDENTALITÉ ROUTIÈRE DPT
 
@@ -719,7 +701,6 @@ Elle vise notamment à suivre les projets en cours, entre autres :
 - Concert-âge (2017/2020) : l’Université Gustave-Eiffel a souhaité se mobiliser sur la problématique de la mobi-lité des personnes âgées en proposant de mener des actions d’animation scientifique destinées à accroître la concertation avec les chercheurs.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Sécurité routière PLF 2022 -->
 
 DPT LA RÉDUCTION DE L'ACCIDENTALITÉ ROUTIÈRE
 
@@ -764,7 +745,6 @@ Parmi les travaux en cours, on peut citer :
 - Simusafe -simulator of behavioural aspects for safer transport (2017/2020) : l'objectif de ce projet européen est de développer des simulateurs de conduite permettant d’étudier les causes d'incidents et de comprendre les motivations du comportement des acteurs impliqués, ce dans le but de concevoir des contre-mesures de
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2022 Sécurité routière 25 -->
 
 LA RÉDUCTION DE L'ACCIDENTALITÉ ROUTIÈRE DPT
 
@@ -799,7 +779,6 @@ En 2020, deux séminaires de transfert ont été organisés et des actions compl
 \5. Dans le cadre des Future Days 2020 (replay disponibles : https://futuredays2020.inviteo.fr/), la vice-présidence en charge de l’appui aux politiques publiques (APP)a exprimé les attentes de la communauté universitaire en matière d’APP et a précisé la vision qui en découle (facilitation, médiation, volontariat).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Sécurité routière PLF 2022 -->
 
 DPT LA RÉDUCTION DE L'ACCIDENTALITÉ ROUTIÈRE
 
@@ -826,7 +805,6 @@ Les grands axes des activités de sécurité routière réalisées par le Cerema
 - Exploitation à partir des données produites par les forces de l’ordre ;
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2022 Sécurité routière 27 -->
 
 LA RÉDUCTION DE L'ACCIDENTALITÉ ROUTIÈRE DPT
 
@@ -871,7 +849,6 @@ LA RÉDUCTION DE L'ACCIDENTALITÉ ROUTIÈRE DPT
 - Évolution de méthodologies des démarches de sécurité routière. En 2020, publication du nouveau guide d’en - jeu de la démarche SURE avec une évolution pour mieux prendre en compte les sections d’itinéraires à fort trafic et leur contribution nette au bilan national des accidents mortels ;
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Sécurité routière PLF 2022 -->
 
 DPT LA RÉDUCTION DE L'ACCIDENTALITÉ ROUTIÈRE
 
@@ -902,7 +879,6 @@ La recherche conduite dans le cadre de la Fondation Sécurité Routière (FSR) e
 La recherche privée est également présente avec le LAB de Renault PSA Peugeot-Citroën (Laboratoire d'Accidentolo - gie, de Biomécanique et d'étude du comportement humain) et le CEESAR (Centre Européen d’Etudes de Sécurité et d’Analyse des Risques) qui travaillent en relation avec les équipes de recherche des constructeurs et équipementiers du secteur automobile. Certains acteurs privés mettent également leurs compétences au service de la recherche, comme la société Ergo-Centre, qui participe à plusieurs études subventionnées par l’État.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2022 Sécurité routière 29 -->
 
 LA RÉDUCTION DE L'ACCIDENTALITÉ ROUTIÈRE DPT
 
@@ -913,7 +889,6 @@ Ainsi, le projet GAZEL, en coopération avec l’Université de Bordeaux (équip
 Le projet TARPON (Traitement Automatique des Résumés de Passages aux urgences pour un Observatoire National), mené avec l’Institut national de la santé et de la recherche médicale (INSERM) propose de construire un outil de sur - veillance et de recherche basé sur les 21 millions de visites annuelles aux urgences en France. Les premiers résultats montrent une part importante de victimes à vélo, supérieure aux victimes en véhicule léger ou deux-roues motorisés.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Sécurité routière PLF 2022 -->
 
 DPT L'ÉDUCATION ROUTIÈRE À TOUS LES ÂGES
 
@@ -954,7 +929,6 @@ Le décret n° 2015-372 du 31 mars 2015 relatif au socle commun de connaissances
 L’apprentissage des règles de sécurité routière par les élèves relève à la fois d’une connaissance des règles de circu-lation et de sécurité et d’un apprentissage des comportements adaptés.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2022 Sécurité routière 31 -->
 
 L'ÉDUCATION ROUTIÈRE À TOUS LES ÂGES DPT
 
@@ -993,7 +967,6 @@ L’APER, et plus généralement l’ESR chez les plus jeunes, a fait l’objet 
 Le programme 141 « enseignement scolaire public du second degré » regroupe l’ensemble des moyens mis en œuvre par l’État dans le cadre de l’enseignement scolaire public du second degré.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Sécurité routière PLF 2022 -->
 
 DPT L'ÉDUCATION ROUTIÈRE À TOUS LES ÂGES
 
@@ -1026,7 +999,6 @@ Afin d’accompagner les équipes et en complément des personnes ressources au 
 Les outils proposés aux établissements répondent aux orientations préconisées par l’étude PERLE (Prévention et édu - cation routière en lycée – Évaluation) confiée à l’Université Gustave Eiffel (anciennement Institut français des sciences et technologies du transport, de l’aménagement et des réseaux), par le ministère de l’Éducation nationale, de la Jeu - nesse et des Sports et la DSR. Les conclusions de cette étude qui portaient sur l’impact des actions de sécurité rou -
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2022 Sécurité routière 33 -->
 
 L'ÉDUCATION ROUTIÈRE À TOUS LES ÂGES DPT
 
@@ -1063,7 +1035,6 @@ Les projets précités qui appellent une déclinaison territoriale participent �
 La mise en œuvre des actions pour l’éducation à la sécurité routière à destination des scolaires mobilise également des moyens financiers et humains des forces de l’ordre (programmes 152 pour la Gendarmerie nationale et 176 pour la Police nationale).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Sécurité routière PLF 2022 -->
 
 DPT L'ÉDUCATION ROUTIÈRE À TOUS LES ÂGES
 
@@ -1098,7 +1069,6 @@ D’autres actions sont mises en œuvre par les services locaux de la sécurité
 - les contrôles préventifs à la sortie des établissements scolaires, organisés en lien avec les chefs d’établisse - ments et les associations de parents d’élèves, portant sur les équipements de sécurité des usagers de deux roues (port des gants et du casque, brevet de sécurité routière).
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2022 Sécurité routière 35 -->
 
 L'ÉDUCATION ROUTIÈRE À TOUS LES ÂGES DPT
 
@@ -1125,7 +1095,6 @@ En amont de l’obtention de ces examens, la direction de la protection judiciai
 Les cours d’apprentissage de la conduite pour les jeunes ainsi pris en charge peuvent être mis en œuvre par des per-sonnels de la DPJJ titulaires du brevet pour l’exercice de la profession d’enseignant de la conduite automobile et de la sécurité routière (BEPECASER) ou en partenariat avec des auto-écoles. Les actions de formation des professionnels sont proposées par l’école nationale de protection judiciaire de la jeunesse (ENPJJ) dans les pôles territoriaux de for -
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Sécurité routière PLF 2022 -->
 
 DPT L'ÉDUCATION ROUTIÈRE À TOUS LES ÂGES
 
@@ -1150,7 +1119,6 @@ En 2020, en raison de la crise sanitaire liée à la Covid-19, les manifestation
 La mise en œuvre de ces mesures est une occasion pour reprendre les faits et le contexte ayant donné lieu à la déci - sion judiciaire, dans un travail et un débat avec les jeunes sur les comportements à risque (transgression, alcool, stu - péfiants, vitesse). De même, leur sont fournis à cette occasion, différents éléments techniques de compréhension et de formation à la conduite. Ce travail est mené avec tous les services exerçant des mesures de réparation pénale. Il peut
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2022 Sécurité routière 37 -->
 
 L'ÉDUCATION ROUTIÈRE À TOUS LES ÂGES DPT
 
@@ -1179,7 +1147,6 @@ L'année 2020 a été marquée par la mise en œuvre d’une expérimentation de
 Les volontaires du service national universel (SNU) bénéficient de la gratuité de la préparation au code et du rembour - sement de la première présentation à l’examen théorique général. En raison de la crise sanitaire, les modalités de réa - lisation du SNU ont été modifiées pour la cohorte 2020. Ainsi, les jeunes volontaires ayant réalisé les missions d’intérêt général ont eu la possibilité de suivre le séjour de cohésion de la cohorte 2021. Le remboursement de la première pré - sentation à l’examen théorique général concernera ceux ayant suivi les deux phases. Pour la cohorte 2021 du SNU, la prise en charge financière de la gratuité de la préparation à l’examen du code de la route et du remboursement de la première présentation à l’ETG des 16 500 jeunes volontaires sera réalisée sur le programme 163 relevant du ministère de l’éducation nationale. De plus, une télé procédure spécifique d’inscription au permis de conduire a été mis en place pour les jeunes ayant effectué le SNU.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Sécurité routière PLF 2022 -->
 
 DPT L'ÉDUCATION ROUTIÈRE À TOUS LES ÂGES
 
@@ -1204,7 +1171,6 @@ La loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir p
 Les organismes de formation doivent donc répondre aux critères de qualité concernant leurs actions de formation. Ces sept critères sont précisés dans le décret n° 2019-565 du 6 juin 2019 relatif au référentiel national sur la qualité des ac - tions concourant au développement des compétences.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2022 Sécurité routière 39 -->
 
 L'ÉDUCATION ROUTIÈRE À TOUS LES ÂGES DPT
 
@@ -1248,7 +1214,6 @@ Précisions méthodologiques
 Source et analyse des données :  ministère de l’intérieur — délégation à la sécurité routière.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Sécurité routière PLF 2022 -->
 
 DPT L'ÉDUCATION ROUTIÈRE À TOUS LES ÂGES
 
@@ -1291,7 +1256,6 @@ S'agissant de l'indicateur du coût unitaire du permis de conduire pour l'admini
 Programme 207 : éducation et sécurité routières
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2022 Sécurité routière 41 -->
 
 L'ÉDUCATION ROUTIÈRE À TOUS LES ÂGES DPT
 
@@ -1322,7 +1286,6 @@ Depuis le 6 novembre 2017, dans un contexte de profonde mutation liée au plan p
 L’objectif retenu permet de souligner les évolutions du comportement des conducteurs contrevenants en matière de sé - curité routière. Celles-ci se traduisent notamment par le nombre de retraits et de restitutions de points opérés dans les dossiers des titulaires de permis de conduire et sont matérialisées par les lettres correspondantes adressées à ces
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Sécurité routière PLF 2022 -->
 
 DPT L'ÉDUCATION ROUTIÈRE À TOUS LES ÂGES
 
@@ -1374,7 +1337,6 @@ Programme 176 : Police nationale,
 Programme 207 : Sécurité et éducation routières
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2022 Sécurité routière 43 -->
 
 L'ÉDUCATION ROUTIÈRE À TOUS LES ÂGES DPT
 
@@ -1399,7 +1361,6 @@ En 2019, la promotion du gilet airbag à moto est reconduite. Une campagne ciné
 En décembre 2019, la Délégation à la sécurité routière a adopté une nouvelle signature de communication. Désormais, la sécurité routière propose aux Français de se rassembler autour d'une ambition évidente, bienveillante et fraternelle, où chacun est appelé à veiller sur l'autre : « vivre, ensemble ».
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Sécurité routière PLF 2022 -->
 
 DPT L'ÉDUCATION ROUTIÈRE À TOUS LES ÂGES
 
@@ -1428,7 +1389,6 @@ Le cadre de l’action locale est défini par le Document général d’orientat
 Les DGO sont cosignés par l’État et les collectivités territoriales. Ils définissent les orientations locales et traduisent la mobilisation des acteurs en faveur de la sécurité routière pour cinq ans, et déclinent, outre les 4 enjeux majeurs définis nationalement (risque routier professionnel, conduite sous l’emprise de l’alcool et des stupéfiants, public jeunes et pu - blics seniors) plusieurs priorités départementales liées au bilan statistique établi localement. Les DGO actuels ont été adoptés en 2018 pour la période 2018-2022.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2022 Sécurité routière 45 -->
 
 L'ÉDUCATION ROUTIÈRE À TOUS LES ÂGES DPT
 
@@ -1463,7 +1423,6 @@ En région parisienne, des opérations de prévention ponctuelles sont organisé
 Même si le public senior reste difficile à mobiliser, des actions de sécurité routière spécifiques ont été conduites par la préfecture de police en 2020 pour 1 035 seniors sensibilisés (soit une hausse de 20 %).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Sécurité routière PLF 2022 -->
 
 DPT L'ÉDUCATION ROUTIÈRE À TOUS LES ÂGES
 
@@ -1508,7 +1467,6 @@ Il s’agit également de participer à des conférences ou à des animations re
 Programme 152 : Gendarmerie nationale
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2022 Sécurité routière 47 -->
 
 L'ÉDUCATION ROUTIÈRE À TOUS LES ÂGES DPT
 
@@ -1545,7 +1503,6 @@ Six cyclistes tués sur dix sont âgés de 55 ans ou plus.
 Le nombre de personnes tuées ramené à la population montre un sur-risque pour les seniors de 75 ans et plus. 56  per-sonnes de cette classe d’âge sont tuées par million d’habitants contre 37 pour la classe d’âge des moins de 65 ans. En revanche, les seniors de 65 à 74 ans ne présentent pas un risque plus grand par rapport aux moins de 65 ans (40 personnes tuées par million d’habitants).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Sécurité routière PLF 2022 -->
 
 DPT L'ÉDUCATION ROUTIÈRE À TOUS LES ÂGES
 
@@ -1584,12 +1541,10 @@ En matière de prévention, plusieurs opérations sont spécifiquement organisé
 Les usagers les plus vulnérables que sont les conducteurs de deux-roues motorisés ou non constituent des popula-tions cibles des fédérations sportives.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2022 Sécurité routière 49 -->
 
 L'ÉDUCATION ROUTIÈRE À TOUS LES ÂGES DPT
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Sécurité routière PLF 2022 -->
 
 DPT LE RENFORCEMENT DE LA SÉCURITÉ DES INFRASTRUCTURES ROUTIÈRES ET DES
 
@@ -1630,7 +1585,6 @@ Le programme 203 " Infrastructures et services de transports " participe à la p
 Le programme met ainsi en œuvre un ensemble de démarches globales ou thématiques qui sont dédiées à la sécurisa - tion des infrastructures et des itinéraires routiers pour l’ensemble des usagers.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2022 Sécurité routière 51 -->
 
 LE RENFORCEMENT DE LA SÉCURITÉ DES INFRASTRUCTURES ROUTIÈRES ET DES
 
@@ -1669,7 +1623,6 @@ Le CEREMA a actualisé la partie enjeux du guide explicitant la démarche « Sé
 La directive européenne 2019/1936 qui modifie la directive 2008/96 concernant la gestion de la sécurité des infrastruc-tures routières introduit la notion de sécurité inhérente des infrastructures, recommande un classement des infrastruc - tures en fonction du niveau de sécurité et prône une meilleure prise en compte des usagers vulnérables.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Sécurité routière PLF 2022 -->
 
 DPT LE RENFORCEMENT DE LA SÉCURITÉ DES INFRASTRUCTURES ROUTIÈRES ET DES
 
@@ -1704,7 +1657,6 @@ En matière de sécurité des personnels intervenant sur zones de chantiers et d
 \3. Un recueil des attentes et pratiques des gestionnaires,
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2022 Sécurité routière 53 -->
 
 LE RENFORCEMENT DE LA SÉCURITÉ DES INFRASTRUCTURES ROUTIÈRES ET DES
 
@@ -1765,7 +1717,6 @@ d) Réalisation, aménagement, rénovation et sécurisation d'itinéraires cycla
 Les investissements réalisables portent donc sur les aménagements et équipements améliorant la sécurité des usa-gers et l’accès aux réseaux de transport en commun, mais également sur les aménagements de sécurisation des infra-structures et de leurs équipements et sur les aménagements de carrefours et les équipements assurant l’information des usagers et la gestion du trafic.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Sécurité routière PLF 2022 -->
 
 DPT LE RENFORCEMENT DE LA SÉCURITÉ DES INFRASTRUCTURES ROUTIÈRES ET DES
 
@@ -1800,7 +1751,6 @@ Pour mémoire, l’activité du contrôle technique périodique des véhicules e
 Les vérifications et épreuves des citernes routières fixes, démontables ou en batteries et de leurs équipements ainsi que les épreuves et essais des flexibles sont effectués par des organismes agréés par le ministère en charge des transports. Le contrôle de l’activité de ces organismes est assuré par les DREAL dans le cadre d’actions menées au ni - veau local (supervision d’un contrôleur sur le site de l’intervention de l’organisme agréé) et au niveau régional (visite approfondie au siège ou dans une agence de l’organisme agréé).
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2022 Sécurité routière 55 -->
 
 LE RENFORCEMENT DE LA SÉCURITÉ DES INFRASTRUCTURES ROUTIÈRES ET DES
 
@@ -1831,7 +1781,6 @@ Elle participe également, dans le cadre des contrôles des émissions de pollut
 Le SSMVM définit annuellement un plan de contrôle et est chargé de recevoir et d’instruire les plaintes. Les prélève - ments et les essais sur les véhicules ont débuté en septembre 2020.  L’activité de surveillance du marché s’inscrit plei-nement dans le cadre du renforcement de la sécurité des véhicules.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Sécurité routière PLF 2022 -->
 
 DPT LA LUTTE CONTRE LE NON-RESPECT DU CODE DE LA ROUTE
 
@@ -1868,7 +1817,6 @@ Cette étude précise également qu’un conducteur testé positif au cannabis m
 Toujours selon cette étude, les risques estimés étant multiplicatifs, la consommation conjointe d'alcool et de cannabis multiplierait le risque d'être responsable d'un accident mortel par 29.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2022 Sécurité routière 57 -->
 
 LA LUTTE CONTRE LE NON-RESPECT DU CODE DE LA ROUTE DPT
 
@@ -1917,7 +1865,6 @@ Les premières analyses relatives aux stages de sensibilisation aux dangers de l
 - l’apprentissage des risques de la consommation de drogues sur la conduite d’un véhicule (alcool, stupéfiants, médicaments) apparaît comme le thème qui incite le plus les stagiaires à modifier leur comportement, avant les notions de risque et de dépendance et les conséquences de l’usage de drogues sur la santé.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Sécurité routière PLF 2022 -->
 
 DPT LA LUTTE CONTRE LE NON-RESPECT DU CODE DE LA ROUTE
 
@@ -1956,7 +1903,6 @@ Parmi les 18-24 ans, 23 % des conducteurs contrôlés dans les accidents mortel
 Une analyse des accidents mortels de 2011 où l'information sur les stupéfiants était connue a montré que sur les 12  % d’usagers contrôlés positifs, 80 % l’étaient au cannabis. Généralement, il s’agissait de la seule substance psychoactive ingérée. La moitié des usagers contrôlés positifs aux stupéfiants avait entre 20 et 29 ans.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2022 Sécurité routière 59 -->
 
 LA LUTTE CONTRE LE NON-RESPECT DU CODE DE LA ROUTE DPT
 
@@ -1999,7 +1945,6 @@ Ces campagnes se décomposent en deux volets :
 - un volet en direction des jeunes, pour qui la mortalité sur la route due à une consommation excessive d’alcool (parfois en combinaison avec la drogue) constitue un problème majeur. Ces campagnes sont signées « Sam, celui qui conduit c’est celui qui ne boit pas », et incitent les jeunes à désigner un conducteur sobre qui pourra les ramener en toute sécurité après leurs soirées. Elles se déclinent de différentes façons et passent toujours par des vecteurs populaires chez les jeunes : communication sur les festivals de musique en été (excepté cet été 2020, en raison de la crise sanitaire), partenariats avec les animateurs phares des radios jeunes et de jeunes artistes populaires, l’été et pendant les fêtes de fin d’année (Fun radio, NRJ, Skyrock), internet et ré - seaux sociaux…
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Sécurité routière PLF 2022 -->
 
 DPT LA LUTTE CONTRE LE NON-RESPECT DU CODE DE LA ROUTE
 
@@ -2028,7 +1973,6 @@ Afin d’accroître le dépistage par les forces de l'ordre de la conduite aprè
 Par ailleurs, l’article 98 de la loi n° 2019-1428 du 24 décembre 2019 d’orientation des mobilités (LOM) a prévu que les préfets peuvent prononcer la suspension du permis de conduire dans le délai des 120 heures de la rétention pour les infractions pour lesquelles les vérifications prévues par les articles L. 234-4 à L. 234 6 (conduite sous l’influence de l’alcool) et L. 235¬2 du code de la route (conduite après usage de stupéfiant) ont été effectuées. Ce délai permet de prendre en compte les contraintes des laboratoires réalisant ces vérifications.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2022 Sécurité routière 61 -->
 
 LA LUTTE CONTRE LE NON-RESPECT DU CODE DE LA ROUTE DPT
 
@@ -2065,7 +2009,6 @@ En 2020, 10 833 arrêtés préfectoraux ont été pris à l’encontre de contre
 En 2021, ce dispositif a été mis en œuvre dans la quasi-totalité des départements.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Sécurité routière PLF 2022 -->
 
 DPT LA LUTTE CONTRE LE NON-RESPECT DU CODE DE LA ROUTE
 
@@ -2096,7 +2039,6 @@ En ce qui concerne l’usage de stupéfiants, 14 662 contrôles ont été effect
 Intervenant en appui des services mobilisés sur le terrain, le service national de la police scientifique (SNPS) conduit les analyses toxicologiques ainsi que les analyses de confirmation des contrôles positifs de la consommation de pro - duits stupéfiants. Son activité est portée essentiellement par les analyses de stupéfiants dans la salive. En 2020, 34 455 dossiers ont été traités (+18% par rapport à 2019), correspondant à 36 544 prélèvements salivaires (71  %) ou sanguins (29 %). 15 % de ces dossiers comportent une analyse d’alcoolémie couplée éventuellement avec la re -
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2022 Sécurité routière 63 -->
 
 LA LUTTE CONTRE LE NON-RESPECT DU CODE DE LA ROUTE DPT
 
@@ -2135,7 +2077,6 @@ National (métropole, outre-mer, gendarmeries spécialisées).
 Mode de calcul
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Sécurité routière PLF 2022 -->
 
 DPT LA LUTTE CONTRE LE NON-RESPECT DU CODE DE LA ROUTE
 
@@ -2190,7 +2131,6 @@ Afin de maintenir un taux d'efficacité satisfaisant, la gendarmerie nationale 
 - maintient un niveau élevé de dépistages de l’alcoolémie en ciblant les lieux et les périodes correspondant aux comportements à risques. Des opérations de sécurité routière sont ainsi menées dans les zones acci-dentogènes, en fonction des pics de fréquentation, autour des établissements de nuit, des zones touris-tiques, et des périodes de fête en fonction des analyses réalisées au niveau local par les commandants d’unité.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2022 Sécurité routière 65 -->
 
 LA LUTTE CONTRE LE NON-RESPECT DU CODE DE LA ROUTE DPT
 
@@ -2239,7 +2179,6 @@ Sources des données : DCSP, DCCRS et Préfecture de Police de Paris.
 Mode de calcul : évolution du nombre d’infractions de conduite sous influence de produits stupéfiants entre l’année A et l’année A-1/évolution du nombre d’accidents corporels impliquant l’usage de stupéfiants entre l’année A et l’année A-1.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Sécurité routière PLF 2022 -->
 
 DPT LA LUTTE CONTRE LE NON-RESPECT DU CODE DE LA ROUTE
 
@@ -2282,7 +2221,6 @@ La contribution de la DGT s’intègre plus particulièrement dans l’axe relat
 Le risque routier professionnel est un risque professionnel majeur. Pourtant, et en dépit de sa gravité, le risque routier professionnel suscite une attention encore trop insuffisante de la part des entreprises, des représentants du personnel et aussi des salariés. Bien souvent, la conduite n’est pas considérée comme faisant pleinement partie de l’activité pro -
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2022 Sécurité routière 67 -->
 
 LA LUTTE CONTRE LE NON-RESPECT DU CODE DE LA ROUTE DPT
 
@@ -2309,7 +2247,6 @@ Ces documents ont vocation à être publiés chaque année afin de mobiliser les
 La DGT participe activement à la mobilisation des branches professionnelles identifiées comme prioritaires car particu - lièrement concernées par le risque routier professionnel, en lien étroit avec la Délégation à la sécurité routière dans le cadre de l’établissement des conventions entre les professionnels et la Délégation. Cet enjeu est également au cœur d’une des actions inscrites au PST 3, relative à la sensibilisation et à la formation des chefs d’entreprise à l’évaluation du risque routier. L’analyse des statistiques de sinistralité rendue possible par les travaux menés dans le cadre du PST3 a permis de confirmer l’intérêt de construire, avec les branches professionnelles les plus concernées, une straté - gie visant la mise en œuvre par les entreprises d’actions de prévention concrètes pour les populations et les métiers les plus touchés, qui sera portée dans le cadre du PST4.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Sécurité routière PLF 2022 -->
 
 DPT LA LUTTE CONTRE LE NON-RESPECT DU CODE DE LA ROUTE
 
@@ -2342,7 +2279,6 @@ Cet objectif de favoriser l’implication coordonnée des acteurs institutionnel
 Outre les actions menées dans le cadre de ce plan d’action, la DGT mène également une action volontariste de norma - lisation afin d’améliorer les normes de conception de certains véhicules utilisés par des professionnels. C’est le cas pour les camions de chantier munis de ridelles qui ont été à l’origine de deux accidents routiers particulièrement graves ces dernières années.  La DGT a ,sur ce sujet, publié au Journal officiel du 14 juillet 2020 un avis à l’attention des fa - bricants et des employeurs utilisateurs de ces camions bennes, présentant les mesures de mise en sécurité à mettre en œuvre pour limiter la survenue d’accidents dans des conditions similaires.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2022 Sécurité routière 69 -->
 
 LA LUTTE CONTRE LE NON-RESPECT DU CODE DE LA ROUTE DPT
 
@@ -2401,7 +2337,6 @@ L’Assemblée nationale a également nommé un haut-fonctionnaire en charge de 
 Enfin, depuis le 1er janvier 2017, conformément à l’article L. 121-6 du code de la route, les sociétés qui ne désignent pas les conducteurs auteurs d’infractions routières au volant de véhicules immatriculés au nom de la société reçoivent un avis de contravention pour non désignation de conducteur.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Sécurité routière PLF 2022 -->
 
 DPT LA LUTTE CONTRE LE NON-RESPECT DU CODE DE LA ROUTE
 
@@ -2438,7 +2373,6 @@ Cette loi porte également certaines mesures décidées lors du CISR du 9 janvi
 Par ailleurs, la présence de plus en plus importante d’engins de déplacement personnel (EDP) motorisés soulève des questions croissantes de sécurité. Un décret est intervenu le 23 octobre 2019 pour donner un cadre juridique à ces en - gins motorisés et les interdire de circuler sur le trottoir. Les arrêtés du 24 juin et des 21 et 22 juillet 2020 précisent les équipements dont doivent être munis ces engins de déplacement personnel, notamment un système de freinage, un avertisseur sonore et des feux avant et arrière.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2022 Sécurité routière 71 -->
 
 LA LUTTE CONTRE LE NON-RESPECT DU CODE DE LA ROUTE DPT
 
@@ -2463,7 +2397,6 @@ Les voitures-radars destinées à être conduites par des entreprises disposent 
 Comme en Normandie, les entreprises sont rémunérées en fonction du nombre de kilomètres de contrôle effectués. Les trajets réalisés et les plages horaires de contrôle sont fixés par les services de l'État, en fonction des critères d'ac - cidentalité locale, et ne sont en aucun cas laissés à la libre appréciation des entreprises ou de leurs conducteurs. De
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Sécurité routière PLF 2022 -->
 
 DPT LA LUTTE CONTRE LE NON-RESPECT DU CODE DE LA ROUTE
 
@@ -2492,7 +2425,6 @@ La loi du 18 novembre 2016 de modernisation de la justice a modifié le code de 
 Cette réforme a pour objet de permettre une répression plus rapide, plus efficace et plus homogène de ces infractions, en simplifiant la procédure et les charges des juridictions, puisqu’elle évite notamment, sauf en cas de contestation de - vant le juge, de recourir à la procédure d’ordonnance pénale ou de poursuites devant le tribunal.   Elle prévoit la centra-lisation du dispositif auprès du centre national de traitement de Rennes (CNT), que gère l’Agence nationale de traite - ment automatisé des infractions (ANTAI) et qui, sous le contrôle de l’officier du ministère public et du procureur de la République de Rennes, reçoit les procès-verbaux électronique (PVé) de constatation des infractions, adresse les AF et les AFM, reçoit les contestations/réclamations et, si elles sont recevables (notamment après paiement d’une consigna -
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2022 Sécurité routière 73 -->
 
 LA LUTTE CONTRE LE NON-RESPECT DU CODE DE LA ROUTE DPT
 
@@ -2519,7 +2451,6 @@ Pour faire face à l’augmentation massive du contentieux routier au début des
 Les compositions pénales sont des mesures alternatives aux poursuites largement utilisées pour sanctionner les conduites en état alcoolique ou sous l’emprise de stupéfiants (76,5 %) et, dans une moindre mesure, les délits « pa-piers » (17 %). Les ordonnances pénales se partagent entre les infractions relatives à la conduite en état alcoolique ou sous l’emprise de stupéfiants (61,8 %) et les délits « papiers » (35,1 %). Enfin, les jugements prononcés en audience correctionnelle relatifs au contentieux routier sont pour 51,6 % des condamnations pour conduite en état alcoolique ou après usage de stupéfiants, pour 32,5 % des condamnations pour infractions « papiers », le reste se partageant entre les infractions visant à échapper au contrôle (8,4 %), les atteintes corporelles (6,9 %). Dans trois condamnations sur dix, l’auteur a accepté la proposition de peine qui lui a été faite par le procureur de la République dans le cadre de la procédure de convocation sur reconnaissance préalable de culpabilité à laquelle le parquet a recours pour sanctionner la conduite en état alcoolique ou sous l’emprise de stupéfiants dans 63,1 % des cas et 27,8 % des délits « papiers ».
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Sécurité routière PLF 2022 -->
 
 DPT LA LUTTE CONTRE LE NON-RESPECT DU CODE DE LA ROUTE
 
@@ -2542,7 +2473,6 @@ L’emprisonnement en tout ou partie ferme est prononcé pour 7,9 % des condamn
 Le contentieux routier constitue le premier champ d’action du bureau de l’exécution des peines (BEX). Celui-ci permet de mettre en œuvre immédiatement les peines privatives du droit de conduire, le recouvrement des amendes ou la dé -
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2022 Sécurité routière 75 -->
 
 LA LUTTE CONTRE LE NON-RESPECT DU CODE DE LA ROUTE DPT
 
@@ -2567,7 +2497,6 @@ Champ : France métropolitaine et DOM
 Les condamnés pour conduite en état alcoolique sont nettement plus âgés que ceux pour infraction «  papiers » : 38,8 ans en moyenne. Les moins de 25 ans ne sont que 15,9 % alors que les personnes âgées de 40 ans ou plus repré-sentent 44,4 % des condamnés. A l’inverse, les conducteurs sanctionnés pour conduite après usage de stupéfiants sont très jeunes : 41,6 % ont moins de 25 ans.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Sécurité routière PLF 2022 -->
 
 DPT LA LUTTE CONTRE LE NON-RESPECT DU CODE DE LA ROUTE
 
@@ -2590,7 +2519,6 @@ Le ministre de la justice est très engagé dans la mise en œuvre des recommand
 Introduite par la loi du 26 janvier 2016 de modernisation de notre système de santé, la possibilité de permettre la ca - ractérisation de l’infraction de conduite après usage de stupéfiants par une analyse salivaire a été introduite dans les
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2022 Sécurité routière 77 -->
 
 LA LUTTE CONTRE LE NON-RESPECT DU CODE DE LA ROUTE DPT
 
@@ -2623,7 +2551,6 @@ La création de ce fichier va de pair avec le contrôle de l’assurance des vé
 La loi de modernisation de la justice du XXIe siècle a créé une infraction (contravention de 4è classe) visant à réprimer les infractions commises avec des véhicules de société. L’article L.121-6 nouveau du code de la route, dont les dispo - sitions sont effectives depuis le 1er janvier 2017, prévoit en effet que lorsqu’une infraction à la vitesse maximale autori-
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Sécurité routière PLF 2022 -->
 
 DPT LA LUTTE CONTRE LE NON-RESPECT DU CODE DE LA ROUTE
 
@@ -2654,7 +2581,6 @@ Le PPR consiste à réunir un groupe d’une dizaine de personnes condamnées pr
 Les actions de formation au code de la route ou à la conduite sont réalisées en milieu fermé à destination des per-sonnes détenues. Elles visent à la fois la sensibilisation aux risques routiers mais également le renforcement des capa - cités d'insertion. La très grande majorité de ces actions correspond à des formations au code de la route. Elles com -
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2022 Sécurité routière 79 -->
 
 LA LUTTE CONTRE LE NON-RESPECT DU CODE DE LA ROUTE DPT
 
@@ -2691,7 +2617,6 @@ A terme, le radar tourelle remplacera également les radars feux rouges ainsi qu
 [^1]: [1] Une condamnation pouvant sanctionner plusieurs infractions, le nombre d’infractions sanctionnées est supérieur au nombre de condamnations pro - noncées.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Sécurité routière PLF 2022 -->
 
 DPT LA LUTTE CONTRE LE NON-RESPECT DU CODE DE LA ROUTE
 
@@ -2726,7 +2651,6 @@ La trajectoire stratégique poursuivie à moyen terme dans le cadre des nouveaux
 - l’enrichissement de l’offre de services afin d’améliorer les fonctionnalités existantes et d’accompagner les pou - voirs publics dans la mise en œuvre des politiques publiques, tels que l’intégration dans la chaîne de nou -
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2022 Sécurité routière 81 -->
 
 LA LUTTE CONTRE LE NON-RESPECT DU CODE DE LA ROUTE DPT
 
@@ -2768,7 +2692,6 @@ Indicateur 1.2.2. « Pourcentage relatif aux immatriculations étrangères »
 - au dénominateur : nombre de dossiers d’infraction pour des infractions relevées au cours de l’année considérée par les dispositifs de contrôle automatisé des vitesses impliquant un véhicule immatriculé dans l’un des pays partenaires, auquel s’ajoute une estimation des plaques étrangères de pays partenaires parmi les plaques non reconnues et auquel on retire les dossiers d’infraction de non infraction, les dossiers d’infraction réimmatriculés CACIR, les dossiers d’infraction avec règle de non-conformité validée et les dossiers d’infraction avec recatégorisation poids lourds – véhicules légers pour les véhicules reconnus avec une plaque étrangère de pays partenaire et estimés avec une plaque étrangère de pays partenaire parmi les plaques non reconnues.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Sécurité routière PLF 2022 -->
 
 DPT LA LUTTE CONTRE LE NON-RESPECT DU CODE DE LA ROUTE
 
@@ -2821,7 +2744,6 @@ Cadre juridique :
 La directive 2011/82 du 25 octobre 2011 a été remplacée par la directive 2015/413 du 11 mars 2015 prise sur une base « transport » au lieu de la base « coopération policière ». Cette nouvelle directive facilitant l'échange transfrontalier d'informations concernant les infractions en matière de sécurité routière est entrée en vigueur le 6 mai 2015. Elle a été transposée en droit interne par l’article 35 de la loi n°  2015-993 du 17 août 2015 portant adaptation de la procédure pénale au droit de l’Union européenne.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2022 Sécurité routière 83 -->
 
 LA LUTTE CONTRE LE NON-RESPECT DU CODE DE LA ROUTE DPT
 
@@ -2892,7 +2814,6 @@ Mode de calcul : l’ONISR fait réaliser des mesures de vitesse sur un panel de
 Les prévisions et la cible tiennent compte de l’effet sur les comportements des usagers de la route du déploiement des radars mobiles de nouvelle génération.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Sécurité routière PLF 2022 -->
 
 DPT LA LUTTE CONTRE LE NON-RESPECT DU CODE DE LA ROUTE
 
@@ -2923,7 +2844,6 @@ Il s’agit du ratio moyen annuel entre le nombre d’équipements de terrain en
 En 2018 et 2019, le taux de disponibilité moyen des radars a été inférieur à la prévision initiale de 93 % en raison de la vague de vandalisme observée durant cette période. Depuis, les réparations opérées et le renouvellement des radars laissent augurer un retour à la cible nominale de 93 % à moyen terme.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2022 Sécurité routière 85 -->
 
 LA LUTTE CONTRE LE NON-RESPECT DU CODE DE LA ROUTE DPT
 
@@ -2956,7 +2876,6 @@ Le déploiement du procès-verbal électronique a été intégralement réalisé
 Dans le cadre d’une convention pluriannuelle de partenariat 2017/2020, les outils de verbalisation des forces de l’ordre ont été remplacés par des équipements plus performants dans le cadre du projet NEO (Nouvel Équipement Opération - nel) visant à mettre à disposition des policiers et des gendarmes des terminaux connectés (smartphones et tablettes) pour accéder aux applications métiers et aux fichiers de la sécurité intérieure. Ces nouveaux dispositifs multi applicatifs intègrent le logiciel PVe.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Sécurité routière PLF 2022 -->
 
 DPT LA LUTTE CONTRE LE NON-RESPECT DU CODE DE LA ROUTE
 
@@ -2991,7 +2910,6 @@ En 2020, 112 000 amendes forfaitaires délictuelles ont été envoyées.
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2022 Sécurité routière 87 -->
 
 LA LUTTE CONTRE LE NON-RESPECT DU CODE DE LA ROUTE DPT
 
@@ -3016,7 +2934,6 @@ Mode de calcul :
 - Une cible de 100 % ne peut être poursuivie dans la mesure où le taux demeure tributaire de la saisie initiale des données effectuées lors de la verbalisation ainsi que des retours d’informations des fichiers d’immatricula - tion interrogés lorsqu’il n’y a pas d’interception par l’agent de la personne en infraction.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Sécurité routière PLF 2022 -->
 
 DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME
 
@@ -3054,7 +2971,6 @@ DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2022 Sécurité routière 89 -->
 
 PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT
 
@@ -3065,7 +2981,6 @@ P107 Administration pénitentiaire
 P111 Amélioration de la qualité de l'emploi et des relations du travail
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Sécurité routière PLF 2022 -->
 
 DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME
 
@@ -3090,7 +3005,6 @@ Dans l’exercice de ses missions, l’administration pénitentiaire a mis en pl
 L’administration pénitentiaire n’est pas en mesure d’isoler le coût de sa contribution à la mise en œuvre de la politique de sécurité routière.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2022 Sécurité routière 91 -->
 
 PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT
 
@@ -3139,7 +3053,6 @@ Le responsable du programme n’est pas en mesure d’évaluer le coût de sa co
 Le programme 140 regroupe l’ensemble des moyens mis en œuvre par l’État dans le cadre de l’enseignement scolaire public du premier degré. Il relève du ministère de l’Éducation nationale. Il est placé sous la responsabilité du directeur général de l’enseignement scolaire. Sa mise en œuvre est fortement déconcentrée : sous l’autorité des recteurs d’aca-démie, l’enseignement primaire est piloté au niveau départemental par les inspecteurs d’académie — directeurs acadé - miques des services de l’éducation nationale (IA-DASEN).
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Sécurité routière PLF 2022 -->
 
 DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME
 
@@ -3172,7 +3085,6 @@ Les crédits déployés visent à amener les élèves au niveau de compétences 
 L’enseignement secondaire est structuré en deux cycles complémentaires dispensés dans des établissements publics locaux d’enseignement (EPLE) distincts : le premier cycle relève du collège ; le second cycle relève du lycée.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2022 Sécurité routière 93 -->
 
 PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT
 
@@ -3211,7 +3123,6 @@ L’action n° 02 du programme 152 est dédiée à la sécurité routière. Ce
 Pour atteindre cet objectif, la gendarmerie nationale mène en permanence des actions qui visent à prévenir, dissuader et réprimer les infractions les plus accidentogènes, liées notamment à la vitesse, à l’alcool et aux stupéfiants. Elle s’ap-puie sur ces compétences et son expertise, mais également sur son maillage territorial et sa mission de surveillance,
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Sécurité routière PLF 2022 -->
 
 DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME
 
@@ -3255,7 +3166,6 @@ Ces opérateurs, placés sous la tutelle du service de la recherche et de l’in
 Le programme 159 ne porte pas de crédits destinés à la politique de sécurité routière, mais contribue à cette politique transversale par le biais du CEREMA, partenaire de la délégation à la sécurité routière. La nature et le détail des dé -
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2022 Sécurité routière 95 -->
 
 PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT
 
@@ -3294,7 +3204,6 @@ Pour 2021, les moyens en personnels prévus en LFI sont de 2 220 ETPT, effectifs
 En ce qui concerne les dépenses de personnel, la détermination de la masse salariale est assurée par l'application du coût moyen par catégorie d'emploi au regard du nombre d'ETPT respectifs de magistrats et de fonctionnaires, pour chaque année de gestion.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Sécurité routière PLF 2022 -->
 
 DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME
 
@@ -3335,7 +3244,6 @@ Le programme contribue à la politique en faveur de la sécurité routière en a
 Les crédits sont utilisés pour la location de centres de contrôles aux fins de réception des véhicules et des études et travaux pré-réglementaires, nécessaires à l’évolution des dispositions administratives et techniques de la réception des véhicules à moteur et de leurs équipements. Ils visent à introduire dans le droit communautaire et la réglementation technique européenne et internationale les propositions prioritaires des experts nationaux et les argumentaires scienti - fiques correspondants du point de vue de la sécurité des véhicules et de leurs équipements.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2022 Sécurité routière 97 -->
 
 PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT
 
@@ -3380,7 +3288,6 @@ Afin d’évaluer ses actions, la police nationale dispose de trois indicateurs 
 - Indice d'efficacité du dépistage des stupéfiants sur les accidents corporels impliquant l’usage de stupéfiants.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Sécurité routière PLF 2022 -->
 
 DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME
 
@@ -3421,7 +3328,6 @@ La DPJJ pilote la politique publique transversale « justice des mineurs » 
 Elle se donne pour ambition de garantir la continuité du parcours éducatif de chaque jeune pris en charge, en renfor - çant l’individualisation de son projet au regard de ses besoins évalués et identifiés avec la nécessaire adaptabilité des organisations mises en places par les structures éducatives.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2022 Sécurité routière 99 -->
 
 PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT
 
@@ -3462,7 +3368,6 @@ Ce ratio de 32 % est calculé à partir de la répartition des activités de re
 \3. Aménager et protéger les territoires
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Sécurité routière PLF 2022 -->
 
 DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME
 
@@ -3515,7 +3420,6 @@ Les dépenses prises en compte pour évaluer la contribution de ce programme se 
 La contribution de la DGS à la politique de sécurité routière consiste essentiellement en une sensibilisation aux consé - quences sanitaires et autres des usages nocifs de ces substances psychoactives (alcool et substances illicites). Cette
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2022 Sécurité routière 101 -->
 
 PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT
 
@@ -3558,7 +3462,6 @@ Ce programme regroupe les moyens transversaux bénéficiant à l’ensemble des 
 La mise en œuvre repose sur des actions d’éducation à la sécurité routière à destination des élèves des établisse - ments scolaires nécessitant l’intervention de personnels des services centraux et déconcentrés (rectorats et directions des services départementaux de l'Éducation nationale) dont les traitements relèvent du programme 214.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Sécurité routière PLF 2022 -->
 
 DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME
 
@@ -3597,7 +3500,6 @@ La stratégie pour 2022 est structurée autour de quatre axes :
 Les dépenses indiquées dans le tableau ci-dessus sont financées principalement par des crédits liés à la rémunération des personnels de la sécurité et de l’éducation routières et des crédits de fonctionnement (crédits d’immobilier, d’action sociale et de formation).
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2022 Sécurité routière 103 -->
 
 PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT
 
@@ -3634,7 +3536,6 @@ Les dépenses du projet HISTOVEC (308 750 € en AE et 740 344€ en CP) sont d
 La part des dépenses d’investissement des crédits consacrés aux missions de la Sécurité routière est plus importante que la part des dépenses de fonctionnement.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Sécurité routière PLF 2022 -->
 
 DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME
 
@@ -3677,7 +3578,6 @@ Il œuvre en faveur de la transition écologique pour un développement durable 
 Les montants mobilisés hors titre 2 ne sont plus significatifs depuis le transfert des moyens de fonctionnement des ser - vices déconcentrés vers le programme 333 puis vers le programme 354.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2022 Sécurité routière 105 -->
 
 PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT
 
@@ -3716,7 +3616,6 @@ Depuis le 9 janvier 2018, le CISR a adopté une mesure visant à « accompagner
 « Le savoir rouler à vélo » vise à promouvoir davantage les bons comportements à adopter sur la route pour les en - fants dans tous les temps de vie et éducatifs. L’harmonisation et la consolidation des dispositifs existants doit per - mettre à tous les jeunes de bénéficier des apprentissages nécessaires à une réelle autonomie à vélo pour l’entrée au collège.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Sécurité routière PLF 2022 -->
 
 DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME
 
@@ -3751,7 +3650,6 @@ En matière de sécurité routière, le programme 354 participe au financement d
 Le programme 354 porte également les crédits de fonctionnement courant ainsi que les crédits immobiliers des person - nels de la sécurité routière en poste dans les services déconcentrés.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2022 Sécurité routière 107 -->
 
 PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT
 
@@ -3790,7 +3688,6 @@ Le programme 751 « Structures et dispositifs de sécurité routière » rel
 Ce programme a pour finalité la lutte contre l’insécurité routière afin de réduire le nombre de personnes tuées ou bles - sées sur les routes en France. Il couvre l’action et les moyens mis en œuvre par l’État dans le cadre du système de contrôle automatisé, à l’exception des moyens humains nécessaires à la mise en œuvre des dispositifs mobiles et des moyens humains de l’État alloués au traitement automatisé des infractions.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Sécurité routière PLF 2022 -->
 
 DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME
 
@@ -3827,7 +3724,6 @@ L’intégralité des crédits du programme 753 est mobilisée en faveur de la 
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2022 Sécurité routière 109 -->
 
 PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT
 

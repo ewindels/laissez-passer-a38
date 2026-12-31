@@ -60,7 +60,6 @@ En France, l’obésité est en hausse, notamment chez les jeunes. Près d’un 
 1/2 consommateurs des risques accrus de diabète de type 2, d’obésité, de maladies coronariennes ou de stéatose hépatique non alcoolique, dite « maladie du soda ».
 
 <!-- p. 2 -->
-<!-- entete-page: APRÈS ART. 9 N° AS544 -->
 
 L’Organisation Mondiale de la Santé a considéré la « taxe soda » comme un outil efficace de lutte contre l’obésité, mais l’outil fiscal est encore peu et mal utilisé en France. Les résultats sont très limités en raison des nombreux paliers de taxation (au nombre de seize !). En parallèle, la taxe britannique, qui a des taux d’accise plus élevés et seulement trois paliers, a permis de faire chuter la proportion de boissons au-dessus du premier seuil (5g/mL) de 40% et la baisse totale des apports en sucre serait estimée à 30 grammes par ménage et par semaine, soit un effet quatre fois supérieur à la taxe française.
 

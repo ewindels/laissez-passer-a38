@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2017
 
@@ -96,7 +95,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Gestion du patrimoine immobilier de l'État
 
@@ -105,7 +103,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### GESTION DU PATRIMOINE IMMOBILIER DE L'ÉTAT
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Gestion du patrimoine immobilier de l'État Mission PRÉSENTATION DU COMPTE PLR 2017 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -136,7 +133,6 @@ Les travaux d’élaboration des schémas directeurs immobiliers en région (SDI
 Le volet diagnostic ayant été achevé en 2016, la phase de stratégie a été lancée en avril 2017. La DIE a défini trois axes prioritaires pour structurer cette démarche. Le premier axe consiste à identifier et optimiser le portefeuille socle d’actifs qui ont vocation à demeurer dans le patrimoine de l’État. Ces actifs devront faire l’objet d’une démarche exemplaire, et pourront, grâce à des efforts de densification, servir de support pour alléger les autres portefeuilles d’actifs. Le second axe consiste à faire sortir du patrimoine les actifs inadaptés suffisamment « liquides » (cessibles ou ayant des baux résiliables), qu’ils soient occupés ou vides, en programmant leur cession en l’absence de possibilité de valorisation. Le troisième axe consiste à diminuer significativement le poids financier des prises à bail externes. La stratégie d’intervention doit traduire cette segmentation. Les interventions doivent en effet être calibrées et différenciées selon le devenir des actifs. Les préfets de région ont été invités à chiffrer les besoins d’intervention en termes d’entretien, maintenance et remise à niveau des bâtiments, en s’appuyant sur les grandes familles d’actifs et les principaux axes d’intervention (économies d’énergie, mise en sécurité des personnes, pérennité du parc, mise en accessibilité).
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2017 Gestion du patrimoine immobilier de l'État PRÉSENTATION DU COMPTE Mission 9 -->
 
 Toutes les régions métropolitaines doivent être en mesure de transmettre le volet stratégie de leur SDIR à la Direction de l’immobilier de l’État début 2018, le calendrier pouvant être décalé d’un semestre pour certains DOM. Avec la mise en place des SDIR, chaque région définit un contrat d’objectifs pluriannuels (5 ans) signé par le Préfet de région, qui l’engage sur une feuille de route d’amélioration et d’évolution du parc immobilier.
 
@@ -165,7 +161,6 @@ En contrepartie, la loi de finances initiale pour 2017 a procédé à une double
 - le versement sur le CAS du produit des redevances domaniales ou des loyers perçus par l’État, provenant des concessions ou autorisations de toute nature de la compétence du représentant du ministre chargé du budget dans le département, des concessions de logement dont l’État est propriétaire ou locataire et des locations d'immeubles de son domaine privé, à l’exclusion des redevances ou des loyers du domaine public et privé dont le ministère des Armées est le gestionnaire.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Gestion du patrimoine immobilier de l'État Mission PRÉSENTATION DU COMPTE PLR 2017 -->
 
 Au-delà des outils budgétaires et du niveau des ressources, la modernisation du financement suppose de garantir la meilleure allocation possible des crédits, dans une perspective de performance immobilière et économique et de priorisation des projets les plus vertueux, notamment en termes d’économies, mais également de transition écologique, de conditions de travail et d’accès aux services publics.
 
@@ -188,7 +183,6 @@ De même, un marché d’expertise immobilière de certains biens permet de séc
 En outre, la DIE a poursuivi en 2017 la démarche d'optimisation des baux privés pris par l’État, ses établissements publics et opérateurs. Cette démarche généralisée et pérenne vise à réaliser des économies budgétaires sur la dépense locative immobilière de l’État dans un contexte de marché immobilier toujours favorable aux locataires, en analysant les conditions d’occupation des locaux prix à bail (densité, opportunité de déménagement vers des locaux domaniaux) et les clauses des contrats pour déterminer des leviers de négociation efficaces, au regard de la stratégie immobilière de l’État traduite dans les SDIR.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2017 Gestion du patrimoine immobilier de l'État PRÉSENTATION DU COMPTE Mission 11 -->
 
 Cette démarche permet de renforcer le professionnalisme des équipes locales pour les rendre aptes à mieux défendre les intérêts de l’État-preneur à bail, en les formant et en les engageant au maximum sur le terrain pour pratiquer les renégociations. Les opérations de négociation sont menées par des équipes régionales spécifiquement formées à la négociation immobilière,  avec le soutien des responsables régionaux de la politique immobilière de l’État. En présence de dossiers complexes ou particulièrement techniques, les équipes régionales s’appuient sur l’expertise de cabinets de conseil en immobilier dans le cadre d’un marché d’assistance à la renégociation. Au titre des actions menées au cours de l’année 2017, les économies annuelles brutes, nettes des coûts éventuels d'une prestation d’assistance, sont d’environ 63,2 M€.
 
@@ -215,7 +209,6 @@ La DIE s’appuie désormais sur les outils de gestion suivants, partagés avec 
 - l’outil d'aide au diagnostic des parcs immobiliers régionaux (OAD), basé sur la même technologie que l'infocentre immobilier et permettant de combiner des restitutions alphanumériques, graphiques et cartographiques, et de faciliter l'analyse économique des opérations immobilières, a été enrichi en 2017 d'un module de projection de parc, permettant de visualiser le parc immobilier dans une région de manière à la fois géographique et temporelle, et de suivre son évolution ;
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Gestion du patrimoine immobilier de l'État Mission PRÉSENTATION DU COMPTE PLR 2017 -->
 
 - l’outil CDU Web permettant un meilleur suivi des conventions d'utilisation est mis à disposition des services locaux du Domaine.
 
@@ -238,7 +231,6 @@ La DIE a contribué à la rédaction du bilan annuel de la mobilisation du fonci
 Enfin, le cœur de l’action de la DIE réside dans le traitement des dossiers de cessions de biens de l’État en faveur de la production de logements, pour débloquer les difficultés et conduire à des cessions dans des délais optimaux. Cette mobilisation a ainsi permis, en 2017, qu'une vingtaine de dossiers fasse l'objet de la signature d'un acte de vente dans lequel l’État a consenti des décotes s'échelonnant entre 12 % et 100 % de la valeur des fonciers.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2017 ÉQUILIBRE DU COMPTE ET RECETTES Gestion du patrimoine immobilier de l'État Mission 13 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -269,7 +261,6 @@ La charge (-83,9 M€) du solde annuel réalisé provient :
 - du niveau des dépenses réalisées (-11,5 % par rapport à la prévision inscrite en loi de finances initiale). Ce résultat trouve son origine dans le niveau conjoncturel de dépenses de plusieurs ministères (armées ; Europe et affaires étrangères) nettement inférieur aux prévisions initiales, ainsi que d’un niveau d’engagement 2016 plus faible que ce qui était escompté au moment de la préparation du budget 2017, se traduisant par de moindres besoins de paiement sur les années à venir.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Gestion du patrimoine immobilier de l'État Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2017 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -306,7 +297,6 @@ La quote part des produits de cession mise en commun pour le financement des res
 Enfin, la part mutualisée prélevée sur les produits de cession s'est élevée à 70,7 M€, soit 20,8 % du total des produits de cession encaissés.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2017 Gestion du patrimoine immobilier de l'État RÉCAPITULATION DES CRÉDITS Mission 15 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -335,7 +325,6 @@ Enfin, la part mutualisée prélevée sur les produits de cession s'est élevée
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Gestion du patrimoine immobilier de l'État Mission RÉCAPITULATION DES CRÉDITS PLR 2017 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -358,7 +347,6 @@ Enfin, la part mutualisée prélevée sur les produits de cession s'est élevée
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2017 Gestion du patrimoine immobilier de l'État RÉCAPITULATION DES CRÉDITS Mission 17 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -379,7 +367,6 @@ Enfin, la part mutualisée prélevée sur les produits de cession s'est élevée
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PROGRAMME 721 -->
 
 # Contributions des cessions immobilières à l'étranger au désendettement de l'État
 
@@ -394,7 +381,6 @@ Enfin, la part mutualisée prélevée sur les produits de cession s'est élevée
 <!-- /sommaire -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Contributions des cessions immobilières à l'étranger au désendettement de l'État Programme n° 721 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -409,7 +395,6 @@ Toutefois, pour 2017, le ministère de l’Europe et des affaires étrangères v
 Ce versement au budget général s'élève à 60 109 032 €.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2017 Contributions des cessions immobilières à l'étranger au désendettement de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 721 l'État 21 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -444,7 +429,6 @@ Ce versement au budget général s'élève à 60 109 032 €.
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Contributions des cessions immobilières à l'étranger au désendettement de l'État Programme n° 721 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -471,7 +455,6 @@ Ce versement au budget général s'élève à 60 109 032 €.
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2017 Contributions des cessions immobilières à l'étranger au désendettement de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 721 l'État 23 -->
 
 <!-- tableau id=p023-t237 pages=23 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -488,7 +471,6 @@ Ce versement au budget général s'élève à 60 109 032 €.
 (*) y.c. FDC et ADP
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Contributions des cessions immobilières à l'étranger au désendettement de l'État Programme n° 721 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -509,7 +491,6 @@ Ce versement au budget général s'élève à 60 109 032 €.
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2017 Contributions des cessions immobilières à l'étranger au désendettement de JUSTIFICATION AU PREMIER EURO Programme n° 721 l'État 25 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -540,7 +521,6 @@ Ce versement au budget général s'élève à 60 109 032 €.
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Contributions des cessions immobilières à l'étranger au désendettement de l'État Programme n° 721 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p026-t161 pages=26 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -576,14 +556,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2017 + reports 2016 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2017 Contributions des cessions immobilières à l'étranger au désendettement de JUSTIFICATION AU PREMIER EURO Programme n° 721 l'État 27 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Les dépenses du programme 721 s'exécutent annuellement en AE égales aux CP.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Contributions des cessions immobilières à l'étranger au désendettement de l'État Programme n° 721 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -611,7 +589,6 @@ La contribution au désendettement de l’État a été fixée en loi de finance
 Le montant exécuté correspond à la contribution exceptionnelle forfaitaire du ministère de l'Europe et des affaires étrangères à hauteur de 60 000 000 € et au solde (109 032 €) de la contribution au désendettement dû au titre de l'année 2017.
 
 <!-- p. 29 -->
-<!-- entete-page: PROGRAMME 723 -->
 
 # Opérations immobilières nationales et des administrations centrales
 
@@ -627,7 +604,6 @@ Le montant exécuté correspond à la contribution exceptionnelle forfaitaire du
 <!-- /sommaire -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Opérations immobilières nationales et des administrations centrales Programme n° 723 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -662,7 +638,6 @@ Les principales opérations immobilières financées sur le programme 723 en 201
 - pour le ministère de l'intérieur, le financement d'opérations immobilières au profit de la gendarmerie nationale (Drancy, Arras Baudimont), la poursuite des travaux lourds et de rénovation du site Beauvau, la participation au financement du déploiement des plate-formes d'instruction des titres dans le cadre du « plan préfecture nouvelle génération » ;
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2017 Opérations immobilières nationales et des administrations centrales RAPPORT ANNUEL DE PERFORMANCES Programme n° 723 31 -->
 
 - pour le ministère de l’éducation nationale , la poursuite de l'opération de restructuration du rectorat de Lille et l'entretien lourd du site Descartes d'administration centrale ;
 
@@ -679,7 +654,6 @@ Les principales opérations immobilières financées sur le programme 723 en 201
 ### INDICATEUR 1.1 Durée moyenne de vente d'un bien immobilier en central
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Opérations immobilières nationales et des administrations centrales Programme n° 723 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -716,7 +690,6 @@ Les cibles annuelles ont été ajustées pour tenir compte de plusieurs facteurs
 Par ailleurs, la loi du 18 janvier 2013 relative à la mobilisation du foncier public a également produit un effet de ralentissement sur les cessions publiques. Outre l'allongement des durées de cession en raison de l'instruction plus complexe des dossiers, près de 160 biens, inscrits sur les listes régionales, attendent, pour être cédés, qu'un projet soit présenté par un acheteur.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2017 Opérations immobilières nationales et des administrations centrales OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 723 33 -->
 
 L’analyse porte sur 492 cessions réalisées en 2017 présentant une date de décision d’inutilité strictement postérieure à 2013. Ce point de départ a été retenu afin de comparer les résultats obtenus sur un périmètre constant. Ainsi, le calcul de cet indicateur s’effectue en prenant en compte les cessions de l’année dont la date de décision d’inutilité se situe sur les quatre dernières années.
 
@@ -733,7 +706,6 @@ Ainsi, 311 cessions réalisées en 2017 étaient réputées difficiles ou très 
 Cependant l’allongement de la durée de vente ne remet pas en cause la qualité de l’action des services. Bien au contraire, les services locaux du Domaine ont œuvré au mieux pour accélérer et faire aboutir autant que possible les ventes en cours. L’efficacité de leur action se vérifie ainsi dans les cessions qualifiées de faciles, soit près de la moitié du périmètre des cessions 2017. Pour cette catégorie de cessions, la moyenne de durée de vente s’élève à 15 mois, étant précisé qu'il existe dans toute vente immobilière un délai imprescriptible correspondant à la préparation et à la rédaction de l'acte.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Opérations immobilières nationales et des administrations centrales Programme n° 723 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -780,7 +752,6 @@ Cependant l’allongement de la durée de vente ne remet pas en cause la qualit�
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2017 Opérations immobilières nationales et des administrations centrales PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 723 35 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -807,7 +778,6 @@ Cependant l’allongement de la durée de vente ne remet pas en cause la qualit�
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Opérations immobilières nationales et des administrations centrales Programme n° 723 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 <!-- tableau id=p036-t237 pages=36 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -847,7 +817,6 @@ Cependant l’allongement de la durée de vente ne remet pas en cause la qualit�
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2017 Opérations immobilières nationales et des administrations centrales PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 723 37 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -886,7 +855,6 @@ Cependant l’allongement de la durée de vente ne remet pas en cause la qualit�
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Opérations immobilières nationales et des administrations centrales Programme n° 723 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 <!-- tableau id=p038-t138 pages=38 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -897,7 +865,6 @@ Cependant l’allongement de la durée de vente ne remet pas en cause la qualit�
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2017 Opérations immobilières nationales et des administrations centrales JUSTIFICATION AU PREMIER EURO Programme n° 723 39 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -951,7 +918,6 @@ La répartition par BOP des crédits mis à disposition par le responsable de pr
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Opérations immobilières nationales et des administrations centrales Programme n° 723 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 Ainsi, les crédits consommés représentent 78 % des AE et 92 % des CP à disposition des responsables de BOP.
 
@@ -986,7 +952,6 @@ Les deux tiers des AE et 56 % des CP ont été consommés en 2017pour le finance
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2017 Opérations immobilières nationales et des administrations centrales JUSTIFICATION AU PREMIER EURO Programme n° 723 41 -->
 
 <!-- tableau id=p041-t161 pages=41 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1022,7 +987,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2017 + reports 2016 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Opérations immobilières nationales et des administrations centrales Programme n° 723 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1060,7 +1024,6 @@ L’évaluation de la part des CP consommés en 2017 sur les engagements 2017 (P
 La part des CP sur les engagements antérieurs à 2017 (R4 : 101 423 851 €) et celle sur les engagements 2017 (R5 : 254 415 118 €) non couverts par des paiements au 31/12/2017 seront acquittées en 2018 à hauteur de 57 % (P5 :  202 828 212 €). Le reliquat (P6 : 153 010 757 €) sera couvert par des CP des années 2019 et suivantes.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2017 Opérations immobilières nationales et des administrations centrales JUSTIFICATION AU PREMIER EURO Programme n° 723 43 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1109,7 +1072,6 @@ Les dépenses d'investissement (titre 5) représentent la part la plus important
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Opérations immobilières nationales et des administrations centrales Programme n° 723 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 Les dépenses d'intervention (titre 6) représentent 4 % de la consommation de CP sur l'action 11 en 2017 (3 % en 2016).
 
@@ -1158,7 +1120,6 @@ Les dépenses de l'action 12 constituent quasi exclusivement des dépenses de fo
 Les dépenses d'investissement représentent 1,5 % de la consommation de CP sur l'action 12.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2017 Opérations immobilières nationales et des administrations centrales JUSTIFICATION AU PREMIER EURO Programme n° 723 45 -->
 
 <!-- tableau id=p045-t175 pages=45 -->
 - **Titre** : ACTION N° 13 Maintenance à la charge du propriétaire
@@ -1202,7 +1163,6 @@ La part des dépenses d'investissement est de 1,5 % du total des CP consommés s
 Les dépenses d'opérations financières représentent 10,5 % de la consommation de CP au titre de l'action 13.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Opérations immobilières nationales et des administrations centrales Programme n° 723 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p046-t162 pages=46 -->
 - **Titre** : ACTION N° 14 Gros entretien, réhabilitation, mise en conformité et remise en état
@@ -1236,7 +1196,6 @@ Les dépenses de l'action 14 se répartissent entre dépenses de fonctionnement 
 La part des dépenses d'investissement au titre des travaux de gros entretien – renouvellement représente 47 % des CP consommés en 2017 sur l'action 14.
 
 <!-- p. 47 -->
-<!-- entete-page: PROGRAMME 724 -->
 
 # Opérations immobilières déconcentrées
 
@@ -1252,7 +1211,6 @@ La part des dépenses d'investissement au titre des travaux de gros entretien �
 <!-- /sommaire -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Opérations immobilières déconcentrées Programme n° 724 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1293,7 +1251,6 @@ Les principales opérations immobilières financées sur le programme 724 en 201
 ### INDICATEUR 1.1 Durée moyenne de vente d'un bien immobilier en déconcentré
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Opérations immobilières déconcentrées Programme n° 724 49 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1330,7 +1287,6 @@ Les cibles annuelles ont été ajustées pour tenir compte de plusieurs facteurs
 Par ailleurs, la loi du 18 janvier 2013 sur la mobilisation du foncier public a également produit un effet de ralentissement sur les cessions publiques. Outre l'allongement des durées de cession en raison de l'instruction plus complexe des dossiers, près de 160 biens, inscrits sur les listes régionales, attendent, pour être cédés, qu'un projet soit présenté par un acheteur.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Opérations immobilières déconcentrées Programme n° 724 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 L’analyse porte sur 492 cessions réalisées en 2017 présentant une date de décision d’inutilité strictement postérieure à 2013. Ce point de départ a été retenu afin de comparer les résultats obtenus sur un périmètre constant. Ainsi, le calcul de cet indicateur s’effectue en prenant en compte les cessions de l’année dont la date de décision d’inutilité se situe sur les quatre dernières années.
 
@@ -1351,7 +1307,6 @@ Cependant l’allongement de la durée de vente ne remet pas en cause la qualit�
 L’efficacité de leur action se vérifie ainsi dans les cessions qualifiées de faciles, soit près de la moitié du périmètre des cessions 2017. Pour cette catégorie de cessions, la moyenne de durée de vente s’élève à 15 mois, étant précisé qu'il existe dans toute vente immobilière un délai imprescriptible correspondant à la préparation et à la rédaction de l'acte.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Opérations immobilières déconcentrées Programme n° 724 51 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1398,7 +1353,6 @@ L’efficacité de leur action se vérifie ainsi dans les cessions qualifiées d
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Opérations immobilières déconcentrées Programme n° 724 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 <!-- tableau id=p052-t237 pages=52 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1433,7 +1387,6 @@ L’efficacité de leur action se vérifie ainsi dans les cessions qualifiées d
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Opérations immobilières déconcentrées Programme n° 724 53 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1470,7 +1423,6 @@ L’efficacité de leur action se vérifie ainsi dans les cessions qualifiées d
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Opérations immobilières déconcentrées Programme n° 724 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1534,7 +1486,6 @@ La répartition par BOP des crédits mis à disposition par le responsable de pr
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Opérations immobilières déconcentrées Programme n° 724 55 -->
 
 Ainsi, les crédits consommés représentent 65 % des AE  et 95,5 % des CP à disposition des responsables de BOP.
 
@@ -1561,7 +1512,6 @@ Quatre BOP régionaux représentent 49 % des CP consommés (Île-de-France, Nouv
 82 % des AE et 86 % des CP ont été consommés en 2017pour le financement d'opérations de restructuration ou d’entretien lourd du parc immobilier de l’État piloté par les préfets de région ; la part restante correspond aux dépenses et prestations accessoires liées à la mise en œuvre de ces acquisitions et marchés de travaux.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Opérations immobilières déconcentrées Programme n° 724 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p056-t150 pages=56 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -1574,7 +1524,6 @@ Quatre BOP régionaux représentent 49 % des CP consommés (Île-de-France, Nouv
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Opérations immobilières déconcentrées Programme n° 724 57 -->
 
 <!-- tableau id=p057-t161 pages=57 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1609,7 +1558,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2017 + reports 2016 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Opérations immobilières déconcentrées Programme n° 724 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1653,7 +1601,6 @@ L’évaluation de la part des CP consommés en 2017 sur les engagements 2017 (P
 Les CP sur les engagements antérieurs à 2017 (R4 : 25 827 914 €) et sur les engagements 2017 (R5 : 51 335 506 €) non couverts par des paiements au 31/12/2017 seront acquittés en 2018à hauteur de 71 % (P5 : 54 786 028 €). Le reliquat (P6 : 22 377 392 €) sera couvert par des CP des années 2019 et suivantes.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Opérations immobilières déconcentrées Programme n° 724 59 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1699,7 +1646,6 @@ Les dépenses d'investissement (titre 5) représentent la part prépondérante (
 Les dépenses d'intervention (titre 6) représentent 0,5 % du total des CP consommés sur l'action 11.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Opérations immobilières déconcentrées Programme n° 724 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p060-t150 pages=60 -->
 - **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
@@ -1741,7 +1687,6 @@ Les dépenses de l'action 12 sont constituées à 80 % par des dépenses de fonc
 Les dépenses d'investissement représentent 20 % de la consommation de CP sur l'action 12.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Opérations immobilières déconcentrées Programme n° 724 61 -->
 
 <!-- tableau id=p061-t181 pages=61 -->
 - **Titre** : ACTION N° 13 Maintenance à la charge du propriétaire
@@ -1775,7 +1720,6 @@ Les dépenses de l'action 13 s'inscrivent dans des contrats et prestations de ma
 La part des dépenses d'investissement sur l'action 13 représente 12,5 % du total des CP consommés.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Opérations immobilières déconcentrées Programme n° 724 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p062-t181 pages=62 -->
 - **Titre** : ACTION N° 14 Gros entretien, réhabilitation, mise en conformité et remise en état

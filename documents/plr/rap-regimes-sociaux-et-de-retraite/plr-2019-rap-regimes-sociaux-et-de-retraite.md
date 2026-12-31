@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2019
 
@@ -107,7 +106,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Régimes sociaux et de retraite
 
@@ -121,7 +119,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Régimes sociaux et de retraite Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2019 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -156,14 +153,12 @@ Les résultats des indicateurs de performance de la mission sont globalement con
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2019 BILAN DE LA PROGRAMMATION PLURIANNUELLE Régimes sociaux et de retraite Mission 9 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Le coût moyen des primo-liquidations au sein des cinq principales caisses de la mission a augmenté de 26% par rapport à 2017. S'agissant de l'action de gestion la plus complexe du processus « retraite » qui mobilise des moyens incompressibles, la tendance haussière est appelée à se confirmer à l'avenir.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Régimes sociaux et de retraite Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2019 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -201,7 +196,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2019 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Régimes sociaux et de retraite Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -235,7 +229,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Régimes sociaux et de retraite Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2019 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -265,7 +258,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 198 -->
 
 # Régimes sociaux et de retraite des transports terrestres
 
@@ -281,7 +273,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Régimes sociaux et de retraite des transports terrestres Programme n° 198 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -316,7 +307,6 @@ L'obligation susmentionnée s’illustre également par la réforme de 2008 de p
 De même, la loi n° 2010-1330 du 9 novembre 2010 a été appliquée, par des décrets spécifiques, à ces mêmes régimes. La mesure d’augmentation de l’âge de départ prévue par cette réforme prend à ce titre effet à partir du 1erjanvier 2017 afin de respecter le rythme de montée en charge prévu par la réforme de 2008.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2019 Régimes sociaux et de retraite des transports terrestres BILAN STRATÉGIQUE Programme n° 198 15 -->
 
 Cette même loi de novembre 2010 a eu un effet immédiat sur les conducteurs routiers, salariés qui relèvent des régimes de retraite de droit commun, en particulier pour ce qui concerne le report progressif de l'âge légal de départ à la retraite de 60 à 62 ans (report accéléré par l'article 88 de loi n° 2011-1906 du 21 décembre 2011 de financement de la sécurité sociale). Ceci a conduit les partenaires sociaux à conclure l’accord du 30 mai 2011 portant adaptation des dispositions relatives aux congés de fin d’activité.
 
@@ -349,7 +339,6 @@ Les rapports d’activité des deux caisses de retraite retracent de manière d�
 ### INDICATEUR 3.3 Taux de récupération des "indus"
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Régimes sociaux et de retraite des transports terrestres Programme n° 198 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -384,7 +373,6 @@ Les accords du 11 mars 2014 portant aménagement du dispositif du congé de fin 
 Le réalisé 2019 est conforme à la cible à atteindre, la légère différence de 0,5 point peut s’expliquer par l’évolution du nombre d’entrées en CFA qui dépend principalement de la démographie de la population des bénéficiaires (effectifs de conducteurs par tranches d’âges) mais également des variations de comportements des conducteurs liées à différents paramètres incidents (salaires liés à une activité économique très cyclique, stratégies personnelles de fin de carrière). Depuis le 1er octobre 1999 sur les 35 748 dossiers concernant des départs en CFA, 35 215 embauches sont conformes au dispositif, soit 98,51 %.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2019 Régimes sociaux et de retraite des transports terrestres OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 198 17 -->
 
 ### OBJECTIF 2
 
@@ -442,7 +430,6 @@ Source des données : CPRPSNCF
 Mode de calcul du taux de récupération des indus  : nombre d’indus récupérés / nombre d’indus générés
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Régimes sociaux et de retraite des transports terrestres Programme n° 198 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -483,7 +470,6 @@ Les montants ayant permis d’obtenir le taux 2019 sont :
 - Taux de récupération : 93%
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2019 Régimes sociaux et de retraite des transports terrestres OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 198 19 -->
 
 ### OBJECTIF 3
 
@@ -541,7 +527,6 @@ Source des données  : CRPRATP
 Mode de calcul du taux de récupération des indus  : nombre d’indus récupérés / nombre d’indus générés
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Régimes sociaux et de retraite des transports terrestres Programme n° 198 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -582,7 +567,6 @@ En tout état de cause, un taux d’atteinte de 100 % pour cet indicateur n’e
 Par ailleurs, la caisse ne fait pas de prévisions sur le montant des indus.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Régimes sociaux et de retraite des transports terrestres Programme n° 198 21 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -625,7 +609,6 @@ Par ailleurs, la caisse ne fait pas de prévisions sur le montant des indus.
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Régimes sociaux et de retraite des transports terrestres Programme n° 198 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -675,7 +658,6 @@ Par ailleurs, la caisse ne fait pas de prévisions sur le montant des indus.
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Régimes sociaux et de retraite des transports terrestres Programme n° 198 23 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -706,7 +688,6 @@ Par ailleurs, la caisse ne fait pas de prévisions sur le montant des indus.
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Régimes sociaux et de retraite des transports terrestres Programme n° 198 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -749,7 +730,6 @@ La gestion 2019 du programme 198 a donné lieu à un décret de transfert ainsi 
 - la loi n° 2019-1270 du 2 décembre 2019 de finances rectificative pour 2019 a annulé 76 093 279 € en AE et CP sur le programme 198.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2019 Régimes sociaux et de retraite des transports terrestres JUSTIFICATION AU PREMIER EURO Programme n° 198 25 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -775,7 +755,6 @@ Levée de la réserve de précaution d'un montant de 48 811 505 € suite à tam
 Levée de la réserve de précaution d'un montant de 76 093 279 € suite à la LFR du 2 décembre 2019.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Régimes sociaux et de retraite des transports terrestres Programme n° 198 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p026-t157 pages=26 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -809,7 +788,6 @@ Levée de la réserve de précaution d'un montant de 76 093 279 € suite à la 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2019 Régimes sociaux et de retraite des transports terrestres JUSTIFICATION AU PREMIER EURO Programme n° 198 27 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -845,7 +823,6 @@ Le montant de la dotation d’équilibre versée par l’État est calculé sur 
 Ces chiffres donnés en millions d’euros sont arrondis. A ce stade, l’exécution 2019 est provisoire
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Régimes sociaux et de retraite des transports terrestres Programme n° 198 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 (1) ASVI : allocation supplémentaire vieillesse et invalidité.
 
@@ -879,7 +856,6 @@ La contribution de l’État, qui permet d’assurer l’équilibre du régime d
 Le montant indiqué pour la subvention de l’État (679,9 M€) correspond aux besoins d’équilibre du régime.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2019 Régimes sociaux et de retraite des transports terrestres JUSTIFICATION AU PREMIER EURO Programme n° 198 29 -->
 
 <!-- tableau id=p029-t145 pages=29 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -926,7 +902,6 @@ L’État subventionne, par le biais de l’action 05 du programme 198, deux dis
 - les pensions de certains anciens agents des chemins de fer secondaires via l'ancienne Caisse autonome mutuelle de retraite (CAMR).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Régimes sociaux et de retraite des transports terrestres Programme n° 198 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p030-t145 pages=30 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -961,7 +936,6 @@ Il n’existe aucune base démographique qui permette d’établir des prévisio
 En 2019, le nombre d’entrées dans le dispositif s’élève à 2 193.
 
 <!-- p. 31 -->
-<!-- entete-page: PROGRAMME 197 -->
 
 # Régimes de retraite et de sécurité sociale des marins
 
@@ -978,7 +952,6 @@ En 2019, le nombre d’entrées dans le dispositif s’élève à 2 193.
 <!-- /sommaire -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Régimes de retraite et de sécurité sociale des marins Programme n° 197 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1008,7 +981,6 @@ L’Enim a disposé en 2019, en tant qu’établissement public, d’un budget d
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Régimes de retraite et de sécurité sociale des marins Programme n° 197 33 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1060,7 +1032,6 @@ Mode de calcul : cet indicateur représente la totalité des coûts de soutien d
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Régimes de retraite et de sécurité sociale des marins Programme n° 197 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 Commentaires techniques
 
@@ -1083,7 +1054,6 @@ Les deux premiers indicateurs de cet objectif sont donc déclinés autour de la 
 - Pour l’indicateur 1.3 , le taux de recouvrement sur exercice précédent s’élève à 99,14 % au 31 décembre 2019 contre 99,33% au 31 décembre 2018. Cette baisse s’explique par l’augmentation du volume des créances faisant l’objet d’une procédure collective (ouverture de procédures collectives pour un montant total de 641 285,72 € en 2019 contre 95 999,77 € en 2018). Le taux de recouvrement à 3 mois n’est plus suivi. L’échéance à 1 mois fait en revanche l’objet d’un suivi : le taux de recouvrement atteint 93% et est stable par rapport à 2018. En complément, la réalisation à 1 mois s'élevait à 90% en 2017.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Régimes de retraite et de sécurité sociale des marins Programme n° 197 35 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -1118,7 +1088,6 @@ Les deux premiers indicateurs de cet objectif sont donc déclinés autour de la 
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Régimes de retraite et de sécurité sociale des marins Programme n° 197 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1162,7 +1131,6 @@ Les deux premiers indicateurs de cet objectif sont donc déclinés autour de la 
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Régimes de retraite et de sécurité sociale des marins Programme n° 197 37 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1184,7 +1152,6 @@ Les deux premiers indicateurs de cet objectif sont donc déclinés autour de la 
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Régimes de retraite et de sécurité sociale des marins Programme n° 197 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1227,7 +1194,6 @@ Un décret portant virement de crédits (n°2019-1278 du 3 décembre 2019) a ann
 De plus, le total de la réserve de précaution a été dégelé sur le programme 197, soit 24.313.925 € en AE et en CP.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2019 Régimes de retraite et de sécurité sociale des marins JUSTIFICATION AU PREMIER EURO Programme n° 197 39 -->
 
 <!-- tableau id=p039-t161 pages=39 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -1243,7 +1209,6 @@ De plus, le total de la réserve de précaution a été dégelé sur le programm
 La mise en réserve initiale, de 3% sur les crédits ouverts du programme, s'est élevée à 24 313 925 €. Elle a été entièrement mobilisée afin de permettre le paiement des pensions de retraite du mois de décembre.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Régimes de retraite et de sécurité sociale des marins Programme n° 197 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p040-t157 pages=40 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1277,7 +1242,6 @@ La mise en réserve initiale, de 3% sur les crédits ouverts du programme, s'est
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2019 Régimes de retraite et de sécurité sociale des marins JUSTIFICATION AU PREMIER EURO Programme n° 197 41 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1314,7 +1278,6 @@ En 2019, les versements de l’Enim ont concerné 109 984 pensions de retraite 
 La subvention pour charges de service public (SCSP) versée par le programme pour l’Enim a été en 2019 de 10,67 M€ (11,13 M€ en 2018), et n’a pas permis de couvrir l’intégralité des dépenses de gestion de la branche vieillesse, très légèrement supérieures à celles de l’exercice précédent (11M€ en 2019 contre 10,64 M€ en 2018). Cet écart est imputable au fonctionnement informatique dont certaines dépenses qui devaient initialement être réalisées en investissement sont dorénavant réalisées en fonctionnement afin d’adapter la stratégie d’achat sur les segments informatiques au regard du niveau de maturité des projets et des offres du marché. Cela traduit, par ailleurs, une accélération dans l’avancement des projets informatiques par rapport à l’exercice précédent. Les charges de personnel de l'établissement sont en revanche globalement en diminution avec 19,4 M€ contre 19,8 M€ en 2018, conformément aux orientations de la COG.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Régimes de retraite et de sécurité sociale des marins Programme n° 197 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Ainsi, la tendance des dépenses de gestion de l’Enim s’inscrit pleinement dans les objectifs de la nouvelle COG qui prévoyait de contraindre les dépenses de fonctionnement dès 2017 :
 
@@ -1349,7 +1312,6 @@ En regard, contrairement aux années précédentes, le résultat de la branche a
 (2) : directes et réversions
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2019 Régimes de retraite et de sécurité sociale des marins JUSTIFICATION AU PREMIER EURO Programme n° 197 43 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -1402,7 +1364,6 @@ En regard, contrairement aux années précédentes, le résultat de la branche a
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Régimes de retraite et de sécurité sociale des marins Programme n° 197 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p044-t114 pages=44 -->
 |  | Prévision ETP | Réalisation ETP |
@@ -1426,7 +1387,6 @@ Pour 2020, un objectif de 295 ETPT a été défini.
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2019 Régimes de retraite et de sécurité sociale des marins OPÉRATEURS Programme n° 197 45 -->
 
 ## OPÉRATEURS
 
@@ -1459,7 +1419,6 @@ Les transferts en provenance de l’État concernent :
 En 2019, le programme 197 a versé à l’ENIM 814 923 574 € (contre 813 182 341 € en 2018) au titre des pensions, et 10 675 146 € ( 11 133 423 € en 2018) au titre de la subvention pour charges de service public de l’établissement. Le programme 205 a compensé 41 374 522 € de contributions sociales patronales à l’Enim au titre de l’année 2019 et 440 680 € au titre du solde de l’année 2018.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Régimes de retraite et de sécurité sociale des marins Programme n° 197 OPÉRATEURS PLR 2019 -->
 
 En outre, les programmes 103 (compensation par l’État des exonérations de charges sociales au titre des contrats d’apprentissage) et 138 (compensation par l’État des exonérations de charges sociales au titre des contrats outre-mer) compensent des absences de recettes pour l’Enim, mais ces transferts transitent désormais par l’ACOSS et il n’y a pas de lien financier direct entre l’État et l’Enim. En conséquence, dans le tableau de compte de résultat figurant ci-dessous, les transferts provenant des programmes de l’État 103 et 138 ne sont pas intégrés dans la section des subventions de  l’État.
 
@@ -1507,7 +1466,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2019 Régimes de retraite et de sécurité sociale des marins OPÉRATEURS Programme n° 197 47 -->
 
 Le compte de résultat 2019 est en excédent, avec un bénéfice de 17,4 M€, porté par la branche vieillesse, ce qui représente 1 % du budget global de l’établissement y compris dépenses d’intervention.
 
@@ -1559,7 +1517,6 @@ Les tableaux de compte de résultat et de financement abrégé incluent les char
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Régimes de retraite et de sécurité sociale des marins Programme n° 197 OPÉRATEURS PLR 2019 -->
 
 <!-- tableau id=p048-t130 pages=48 -->
 - **Unité** : (en milliers d'euros)
@@ -1619,7 +1576,6 @@ Les tableaux de compte de résultat et de financement abrégé incluent les char
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2019 Régimes de retraite et de sécurité sociale des marins OPÉRATEURS Programme n° 197 49 -->
 
 <!-- tableau id=p049-t127 pages=49 -->
 - **Unité** : (en milliers d'euros)
@@ -1659,7 +1615,6 @@ Les tableaux de compte de résultat et de financement abrégé incluent les char
 La deuxième convention d’objectif et de gestion (COG) de l’Enim couvre la période 2016-2020 (2019 constitue la quatrième année de mise en œuvre). La maîtrise des coûts reste un objectif permanent ainsi que le respect de la trajectoire de diminution des effectifs. Le nombre d’ETPT sous plafond LFI, égal au montant de la COG, est en baisse  : 307 ETPT en 2019 (ramené à 305 ETPT en cours de gestion, par relèvement de +2 ETPT pour les MAD hors plafond), contre 319 en 2018 (ramenés à 317 en COG). Au terme de l’année 2019, 300,7 ETPT ont effectivement été consommés, 2 ETPT hors plafond soit un niveau encore inférieur à la cible (307), compte tenu d’une mise en œuvre optimisée du schéma d’emplois
 
 <!-- p. 51 -->
-<!-- entete-page: PROGRAMME 195 -->
 
 # Régimes de retraite des mines de la SEITA et divers
 
@@ -1675,7 +1630,6 @@ La deuxième convention d’objectif et de gestion (COG) de l’Enim couvre la p
 <!-- /sommaire -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Régimes de retraite des mines de la SEITA et divers Programme n° 195 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1718,7 +1672,6 @@ L’analyse des résultats de ces indicateurs démontre l’atteinte des objecti
 ### INDICATEUR 2.1 Taux de récupération des indus et trop versés
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Régimes de retraite des mines de la SEITA et divers Programme n° 195 53 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1766,7 +1719,6 @@ Mode de calcul : Cet indicateur rapporte le montant de la rémunération de la C
 Ce ratio ne prend pas en compte les prestations légales versées par la Caisse des dépôts aux agents statutaires de la CANSSM, qui font l’objet d’une rémunération forfaitaire.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Régimes de retraite des mines de la SEITA et divers Programme n° 195 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### INDICATEUR 1.3 Rapport entre la rémunération versée par l'État et la masse des prestations servies (régime SEITA)
 
@@ -1814,7 +1766,6 @@ Source des données  : Caisse des dépôts, APC
 Mode de calcul : Pour la Retraite des mines, les trop versés correspondent dans la majorité des cas, à des prestations servies postérieurement au décès du titulaire.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Régimes de retraite des mines de la SEITA et divers Programme n° 195 55 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1837,7 +1788,6 @@ La mutualisation des contrôles d’existence, mise en place au 4ème trimestre 
 Pour ce qui concerne la SEITA, le solde total des indus au 31 décembre 2018 s’élève à 87 200,63 € provisionnés à hauteur de 53 496,90 € (la méthodologie adoptée par l’APC conduit à ne pas provisionner les créances de l’année). La provision est constituée selon la méthode suivante : créances N provisionnées à 0 %, créances N-1 provisionnées à 50 %, créances N-X et antérieures provisionnées à 100 %. Le recouvrement des indus s’effectue généralement de manière échelonnée par prélèvement sur les échéances de la pension de réversion. Les indus constatés en fin d’année N dégradent mécaniquement le taux de recouvrement de l’exercice N.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Régimes de retraite des mines de la SEITA et divers Programme n° 195 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -1886,7 +1836,6 @@ Pour ce qui concerne la SEITA, le solde total des indus au 31 décembre 2018 s�
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Régimes de retraite des mines de la SEITA et divers Programme n° 195 57 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1929,7 +1878,6 @@ Pour ce qui concerne la SEITA, le solde total des indus au 31 décembre 2018 s�
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Régimes de retraite des mines de la SEITA et divers Programme n° 195 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
@@ -1946,7 +1894,6 @@ Pour ce qui concerne la SEITA, le solde total des indus au 31 décembre 2018 s�
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2019 Régimes de retraite des mines de la SEITA et divers JUSTIFICATION AU PREMIER EURO Programme n° 195 59 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1991,7 +1938,6 @@ L'exécution 2019 du programme 195 s'élève à 1 305,1 M€, c'est-à-dire au n
 Le programme 195 n'a pas fait l'objet d'amendement lors des débats parlementaires. Les montants de la LFI sont donc ceux du PLF 2019.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Régimes de retraite des mines de la SEITA et divers Programme n° 195 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### MODIFICATIONS DE MAQUETTE
 
@@ -2015,7 +1961,6 @@ L'exécution du programme 195 en 2019 s'est révélée conforme à la loi de fin
 La mise en réserve initiale, de 3% sur les crédits ouverts du programme, s'est élevée à 39 154 499 €. Elle a été entièrement mobilisée afin de permettre le paiement des prestations du mois de décembre.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2019 Régimes de retraite des mines de la SEITA et divers JUSTIFICATION AU PREMIER EURO Programme n° 195 61 -->
 
 <!-- tableau id=p061-t157 pages=61 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2049,7 +1994,6 @@ La mise en réserve initiale, de 3% sur les crédits ouverts du programme, s'est
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Régimes de retraite des mines de la SEITA et divers Programme n° 195 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2088,7 +2032,6 @@ La subvention versée en 2019 à la CANSSM pour le financement du régime d'assu
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2019 Régimes de retraite des mines de la SEITA et divers JUSTIFICATION AU PREMIER EURO Programme n° 195 63 -->
 
 <!-- tableau id=p063-t145 pages=63 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2130,7 +2073,6 @@ La subvention de l'État en 2019 versée au régime de retraite des régies ferr
 Au regard du nombre d'affiliés en décroissance continue, la précision de la prévision (rapportée aux masses de pensions servies) est appelée à se dégrader à l'avenir.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Régimes de retraite des mines de la SEITA et divers Programme n° 195 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Action 07
 

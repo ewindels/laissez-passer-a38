@@ -63,7 +63,6 @@ Rédiger ainsi cet article :
 1/2 dernière année. Ces montants sont exprimés avec deux chiffres après la virgule, le deuxième chiffre étant augmenté d’une unité si le chiffre suivant est égal ou supérieur à cinq. Ils sont constatés par arrêté du ministre chargé du budget, publié au Journal officiel.
 
 <!-- p. 2 -->
-<!-- entete-page: ART. 13 BIS N° AS39 -->
 
 « c) Le V est complété par l’alinéa suivant :
 

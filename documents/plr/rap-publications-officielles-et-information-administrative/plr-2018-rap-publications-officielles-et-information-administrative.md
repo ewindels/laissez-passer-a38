@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2018
 
@@ -94,7 +93,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Publications officielles et information administrative
 
@@ -110,7 +108,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Publications officielles et information administrative Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2018 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -135,7 +132,6 @@ Par ailleurs, le raccordement au progiciel de l’État Chorus est effectif depu
 Dans ce cadre,et comme présenté au projet annuel de performance pour 2018, des mesures ont été prises afin de regrouper les équipes sur deux sites parisiens - rue Desaix et avenue de Ségur – et optimiser l’occupation des espaces.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2018 BILAN DE LA PROGRAMMATION PLURIANNUELLE Publications officielles et information administrative Mission 9 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -178,7 +174,6 @@ Commentaires : La cible 2020 du nombre de visites sur le site a été révisée 
 Le nombre de visites constatées sur  le site « service-public.fr » accuse une légère baisse en 2018 en comparaison avec 2017 (-2.7%) et l’objectif est atteint à 99%. Cette diminution s’explique notamment par une baisse du trafic indirect (co-marquage), les données éditoriales du site étant intégralement disponibles en open-data mais aussi du fait des pratiques des moteurs de recherche type « Google » qui peuvent remonter directement (« position zéro ») des réponses extraites du site sans nécessité de s’y connecter. Le trafic direct (268 millions de visites en 2018) est, quant à lui, en augmentation de 3,4% en comparaison avec l’année 2017. Le résultat de cet indicateur est très satisfaisant car en 2018 le trafic n’a pas bénéficié de la hausse contextuelle générée en 2017 par la tenue d’élections majeures (les élections présidentielles et législatives ayant entraînées une forte consultation des informations pratiques, et le téléchargement de formulaires relatifs aux procurations, vote par correspondance, rappel des calendriers, etc.).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Publications officielles et information administrative Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2018 -->
 
 En 2018, 3,4 millions de démarches en ligne ont été réalisées depuis le site, plus de 900 000 comptes personnels créés (portant à 3,6 millions le total de comptes sur « service-public.fr »), 59,3 millions de formulaires Cerfa téléchargés. On note par ailleurs une audience moyenne d’1 million de « personnes touchées » par mois sur les réseaux sociaux de service-public.fr (Twitter et facebook).
 
@@ -193,7 +188,6 @@ Concernant les nouveautés apportées au site, l’année 2018 a été marquée 
 Cinq nouveaux simulateurs de calcul et de situation (calculateur HT/TTC, zonage 123, calendrier des vacances scolaires, prix après réduction, certificat médical et licence sportive) ont été mis en ligne ainsi que des premiers modèles de documents personnalisables (demande de congé parental dans la fonction publique, demande de congé parental dans le secteur privé, notification de départ à la retraite, lettre de démission du salarié). En 2018, trois nouvelles démarches en ligne ont été mises en production : « fraude à la carte bancaire » en mai, « demande de publication au Journal officiel d'annonce préalable de changement de nom pour motif légitime » en juillet et nouvelle démarche d’inscription sur les listes électorales ouverte au public le 3 janvier 2019.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2018 BILAN DE LA PROGRAMMATION PLURIANNUELLE Publications officielles et information administrative Mission 11 -->
 
 En 2019, un service d’aide à la saisie guidée (assistée) des formulaires CERFA sera expérimenté puis industrialisé en 2019- 2020 sur les 100 CERFA les plus utilisés représentant 60 % des téléchargements de CERFA ( 2,6 millions de téléchargements par mois sur un total de 4,5 millions).
 
@@ -210,7 +204,6 @@ En parallèle de ces travaux, le chantier de modernisation du site « legifrance
 1Système d’Organisation en Ligne des Opérations Normatives
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Publications officielles et information administrative Mission PRÉSENTATION BUDGÉTAIRE PLR 2018 -->
 
 ## PRÉSENTATION BUDGÉTAIRE
 
@@ -242,7 +235,6 @@ En parallèle de ces travaux, le chantier de modernisation du site « legifrance
 [^1]: 1 FDC (fonds de concours), ADP (attribution de produits)
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2018 Publications officielles et information administrative RECETTES CONSTATÉES Mission 13 -->
 
 ## RECETTES CONSTATÉES
 
@@ -281,7 +273,6 @@ Total des recettes nettes du budget annexe 185 800 000 196 428 183 +10 628 183
 Total des recettes nettes y.c. FDC et ADP 185 800 000 196 428 183 +10 628 183
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Publications officielles et information administrative Mission RECETTES CONSTATÉES PLR 2018 -->
 
 <!-- tableau id=p014-t122 pages=14 -->
 | LIBELLE | Exécution 2016 | Exécution 2017 | PLF 2018 | PREVISIONS 2018 REVISEES | Exécution 2018 |
@@ -306,7 +297,6 @@ Si les recettes d’annonces sont en hausse de 6,9 M€ (+4 %) par rapport à 20
 Les recettes liées aux ventes et abonnements de publications sous la marque « La Documentation Française », qui subissent l’impact de la transition numérique privilégiant la diffusion de supports gratuits, sont en baisse de 0,6 M€ alors que les travaux d’impression et prestations de service augmentent de 0,3 M€. L’imprimerie s’est en effet réorientée vers des travaux de labeur dont la qualité s’est améliorée grâce à la certification ISO 9001 (confirmée en 2018). Enfin, les autres activités sont supérieures à la prévision en LFI en raison du recouvrement pour 0,9 M€ des reversements réalisés par l’opérateur de téléphonie dans le cadre du service public « ASP 3939 ». Ces reversements, facturés entre 2015 et 2017 auraient dus être encaissés en 2017 et n’avaient donc pas été prévus au PAP 2018.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2018 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Publications officielles et information administrative Mission 15 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -334,7 +324,6 @@ Les recettes liées aux ventes et abonnements de publications sous la marque « 
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Publications officielles et information administrative Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2018 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION ET PROGRAMME
 
@@ -358,7 +347,6 @@ Les recettes liées aux ventes et abonnements de publications sous la marque « 
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2018 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Publications officielles et information administrative Mission 17 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -383,7 +371,6 @@ Les recettes liées aux ventes et abonnements de publications sous la marque « 
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Publications officielles et information administrative Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2018 -->
 
 ### RÉCAPITULATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
@@ -414,7 +401,6 @@ Les recettes liées aux ventes et abonnements de publications sous la marque « 
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PROGRAMME 623 -->
 
 # Édition et diffusion
 
@@ -430,7 +416,6 @@ Les recettes liées aux ventes et abonnements de publications sous la marque « 
 <!-- /sommaire -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Édition et diffusion Programme n° 623 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -481,7 +466,6 @@ Dans le domaine de l’information administrative, la DILA continue d’amélior
 S’agissant des données économiques, la dématérialisation des annonces publiées au bulletin officiel des annonces civiles et commerciales (BODACC) s’est poursuivie ainsi que l’automatisation des processus de production.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2018 RAPPORT ANNUEL DE PERFORMANCES Édition et diffusion Programme n° 623 21 -->
 
 Les travaux de la nouvelle version du site unique, en remplacement des sites « ladocumentationfrançaise.fr » et « vie-publique.fr », se sont poursuivis en 2018. Le site sera mis en ligne en 2019 et marquera l’achèvement de la transformation numérique de la chaîne éditoriale. Les contenus multi-formats gratuits donneront à tous les informations nécessaires à la compréhension des grands enjeux de société et de politique publique. En parallèle, la refonte des publications se poursuit : une nouvelle formule de Cahiers français est proposée. L’année 2018 est également marquée par la parution de l’ouvrage L’Hôtel de Matignon, en partenariat avec la Direction des services administratifs et financiers (DSAF), qui témoigne du savoir-faire de la DILA en matière de conception, réalisation et impression d’ouvrages de prestige.
 
@@ -502,7 +486,6 @@ Enfin, la DILA a poursuivi ses efforts de maîtrise des dépenses de fonctionnem
 ### INDICATEUR 1.4 Développer l'édition numérique des publications de la DILA
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Édition et diffusion Programme n° 623 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -547,7 +530,6 @@ Source des données : le nombre de rectificatifs publiés au Journal officiel im
 La cible 2020 a été révisée à 25 et justifiée lors de l’établissement du PAP 2019.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Édition et diffusion Programme n° 623 23 -->
 
 ### INDICATEUR 1.3 Ouverture des données publiques de la DILA
 
@@ -584,7 +566,6 @@ Source des données : extraction de la base de données éditoriales « Libris �
 Dans le cadre de la contribution au développement de l’accès des PME à la commande publique, le nombre de visites constatées en 2018 sur le site « BOAMP.fr » est de 3,2 millions et se situe entre la prévision initiale de 3,3 millions et la prévision actualisée à 3,1 millions. Ce résultat, légèrement supérieur (+0,46%) à celui de l’année 2017 alors que le volume de pages vues baisse de 4,9% (plus de 21 millions de pages vues), est satisfaisant compte tenu d’une part du contexte d’économies budgétaires et de rationalisation des investissements publics et d’autre part des développements d’offres concurrentielles multiples au BOAMP pour les « petits » marchés. Pour autant, la fréquentation du site se maintient grâce à sa notoriété et les fonctionnalités de veille sur les appels d’offres continuent de remporter l’adhésion des entreprises. Le réseau social professionnel, dénommé Agora BOAMP, mis à disposition des acheteurs publics en février 2016 reste également apprécié des utilisateurs. Ainsi, le nombre de comptes ouverts sur le site BOAMP a dépassé son objectif (3%) et progresse de 10% par rapport au résultat 2017. Le nombre d’abonnements aux alertes des marchés public a également dépassé son objectif de 5% avec une progression de 12% par rapport à 2017, grâce aux divers services proposés depuis 2016 et à une légère reprise de l’activité de la commande publique plus favorable au TPME (confirmée par l’observatoire de la commande publique sur l’accès des petits marchés aux TPME).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Édition et diffusion Programme n° 623 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 #### Indicateur 1.2 : Optimiser et sécuriser la production du Journal officiel :
 
@@ -599,12 +580,10 @@ Au 31 décembre 2018, la DILA a mis à disposition 54 jeux de données, dont 13 
 Les résultats de l’édition numérique sont contrastés. Ils traduisent d’une part la rationalisation de la publication (suppression des publications papier à très faible tirage par exemple) et d’autre part, la transformation en profondeur de l’offre éditoriale et le développement de la production numérique avec la volonté principale d’aller vers des publications gratuites sur le web pour favoriser l’accès de ces informations au plus grand nombre. Le nombre d’ouvrages sous la marque « les Éditions du Journal officiel » est ainsi plus faible (7) que la prévision initiale (16) et a porté uniquement sur les ouvrages des conventions collectives. En effet l’arrêt de la convention d’édition des avis et rapports du CESE en janvier 2018 (non connu au moment de la détermination de la prévision) a eu un impact à la baisse sur le résultat 2018, ce qui explique la différence avec le résultat de l’année 2017, soit 83% de nouveautés numériques en moins.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Édition et diffusion Programme n° 623 25 -->
 
 A contrario, le nombre d’ouvrages sous la marque « La Documentation Française » (177) est supérieur à la prévision actualisée (152), ce malgré l’arrêt en 2018 de la publication « Réflexe Europe ». Le nombre de titres numériques sous la marque «La documentation Française» a été supérieur à celui des titres sur support papier : 177 productions numériques (EPUB et PDF) pour 156 productions papier. La DILA prépare avec son nouveau site internet axé sur les politiques publiques qui sera accessible en 2019, un nouvel accès aux documents et informations qu’elle produit. Ce nouveau site a l’ambition de donner, notamment aux plus jeunes, les clés pour comprendre les grands débats qui animent la société et les actions de L’État. Gratuit, il proposera des fiches encyclopédiques, de l’actualité, des informations sur les politiques publiques et s’enrichira de nouvelles ressources (vidéos, infographies).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Édition et diffusion Programme n° 623 PRÉSENTATION DES CRÉDITS PLR 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -647,7 +626,6 @@ A contrario, le nombre d’ouvrages sous la marque « La Documentation Français
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS Édition et diffusion Programme n° 623 27 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
@@ -672,7 +650,6 @@ A contrario, le nombre d’ouvrages sous la marque « La Documentation Français
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Édition et diffusion Programme n° 623 PRÉSENTATION DES CRÉDITS PLR 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
@@ -697,7 +674,6 @@ A contrario, le nombre d’ouvrages sous la marque « La Documentation Français
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS Édition et diffusion Programme n° 623 29 -->
 
 ### PRÉSENTATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
@@ -726,7 +702,6 @@ A contrario, le nombre d’ouvrages sous la marque « La Documentation Français
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Édition et diffusion Programme n° 623 PRÉSENTATION DES CRÉDITS PLR 2018 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -763,7 +738,6 @@ A contrario, le nombre d’ouvrages sous la marque « La Documentation Français
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Édition et diffusion Programme n° 623 31 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -801,7 +775,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Édition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -836,7 +809,6 @@ Dans le détail :
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Édition et diffusion Programme n° 623 33 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -879,7 +851,6 @@ Les dépenses informatiques ont étéprogrammées à hauteur de 27 510 000 € e
 - 258 278 € en AE et 487 728M€ en CP pour le service 3939 ;
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Édition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 - 256 077 € en AE et 186 546 € en CP pour les études générales et les audits ;
 
@@ -918,7 +889,6 @@ Le taux d’exécution de ces dépenses est de 39 % en AE et 40 % en CP. L’ex�
 Enfin, les autres dépenses d’achats et autres charges externes avec 38 760 € en AE et 35 192 € en CP.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Édition et diffusion Programme n° 623 35 -->
 
 ### AUTRES CHARGES DE GESTION ORDINAIRE
 
@@ -953,7 +923,6 @@ Ces dépenses se répartissent sur 5 activités de la manière suivante :
 - La refonte du site « legifrance.gouv.fr » dont la tranche fonctionnelle, ouverte en 2017, a fait l’objet d’un complément d’affectation de 1 500 000 € afin de couvrir les développements qui ont été redimensionnés.L’exécution au 31 décembre sur cette TF est de 1 222 928 € en AE et 1 149 203 € en CP ;
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Édition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 - Les évolutions sur site « service-public.fr » prévues pour 2 500 000 € avec une exécution de 773 298 € en AE et 1 657 830 € en CP ;
 
@@ -994,7 +963,6 @@ Le reste de l’exécution des applications métiers porte sur des immobilisatio
 - Les investissements de production portent sur l’amélioration des outils de production du secteur de l’imprimerie. L’exécution porte sur les CP relatifs à l’acquisition de la plieuse en 2017 soit 187 200 € ainsi que sur le système de chargement pour encarteuse avec 146 654 € en AE.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Édition et diffusion Programme n° 623 37 -->
 
 <!-- tableau id=p037-t144 pages=37 -->
 - **Titre** : Le tableau ci-après retrace l’ensemble des investissements réalisés en 2018.
@@ -1036,7 +1004,6 @@ Le reste de l’exécution des applications métiers porte sur des immobilisatio
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PROGRAMME 624 -->
 
 # Pilotage et ressources humaines
 
@@ -1052,7 +1019,6 @@ Le reste de l’exécution des applications métiers porte sur des immobilisatio
 <!-- /sommaire -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Pilotage et ressources humaines Programme n° 624 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1085,7 +1051,6 @@ Sur l’action 1 du programme 624, sont gérés les crédits relatifs aux dépen
 ### INDICATEUR 2.1 Efficience de la gestion immobilière
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Pilotage et ressources humaines Programme n° 624 41 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1118,7 +1083,6 @@ Commentaires techniques
 Le ratio interministériel d’efficience de la gestion des ressources humaines rapporte les effectifs gérants (en ETPT), consacrant la majeure partie de leur temps à la gestion des RH (pilotage, recrutements, administration, formation, paye, conditions de travail…), aux effectifs gérés soit l’effectif physique moyen rémunéré, y compris les personnels temporaires. Source des données : département des ressources humaines et données RH issues de l’application de gestion Pléiades. Mode de calcul : au numérateur, les effectifs gérants et au dénominateur les effectifs gérés. Commentaires : il est tenu compte de la moyenne du nombre de fiches de paie établi chaque mois pour l’effectif géré. La cible 2020 a été révisée à 2,95 et justifiée lors de l’établissement du PAP 2019.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Pilotage et ressources humaines Programme n° 624 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### INDICATEUR 1.3 transversal Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
@@ -1173,7 +1137,6 @@ L’organisation spécifique aux missions de la DILA entraîne un nombre de post
 - les agents mis à disposition du CAI de Metz,
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Pilotage et ressources humaines Programme n° 624 43 -->
 
 - certains prestataires dans les équipes de développement, de maintenance, de support et d’exploitation, en particulier dans le cadre des projets informatiques « agiles » avec des prestataires et des agents DILA travaillant ensemble sur des « plateaux »,
 
@@ -1206,7 +1169,6 @@ La baisse de la part des bénéficiaires de l’obligation d’emploi de personn
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Pilotage et ressources humaines Programme n° 624 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 Commentaires techniques
 
@@ -1223,7 +1185,6 @@ Les résultats 2018 des sous-indicateurs relatifs à l’entretien courant et lo
 2COEPIA : conseil d’orientation de l’édition publique et de l’information administrative, dont le secrétariat est assuré par la DILA
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS Pilotage et ressources humaines Programme n° 624 45 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -1268,7 +1229,6 @@ Les résultats 2018 des sous-indicateurs relatifs à l’entretien courant et lo
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Pilotage et ressources humaines Programme n° 624 PRÉSENTATION DES CRÉDITS PLR 2018 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
@@ -1295,7 +1255,6 @@ Les résultats 2018 des sous-indicateurs relatifs à l’entretien courant et lo
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS Pilotage et ressources humaines Programme n° 624 47 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
@@ -1322,7 +1281,6 @@ Les résultats 2018 des sous-indicateurs relatifs à l’entretien courant et lo
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Pilotage et ressources humaines Programme n° 624 PRÉSENTATION DES CRÉDITS PLR 2018 -->
 
 ### PRÉSENTATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
@@ -1352,7 +1310,6 @@ Les résultats 2018 des sous-indicateurs relatifs à l’entretien courant et lo
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS Pilotage et ressources humaines Programme n° 624 49 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1381,7 +1338,6 @@ Les résultats 2018 des sous-indicateurs relatifs à l’entretien courant et lo
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p050-t127 pages=50 -->
 - **Titre** : JUSTIFICATION AU PREMIER EURO
@@ -1435,7 +1391,6 @@ Une correction technique est proposée dans le schéma d’emploi entre les cat�
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 51 -->
 
 Les flux enregistrés en ETP (195,90 sorties et 130,10 entrées) intègrent l’ensemble des mouvements intervenus au cours de l’année, y compris ceux des personnels contractuels de courte durée et saisonniers, qui représentent la majeure partie des mouvements.
 
@@ -1475,7 +1430,6 @@ Le dispositif de cessation anticipée et volontaire d’activité (CAVA), applic
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p052-t141 pages=52 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -1537,7 +1491,6 @@ Les économies réalisées au titre du schéma d'emplois s'élèvent à 4 018 54
 - schéma d’emplois n : -2 083 570 €.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 53 -->
 
 ### GVT solde
 
@@ -1596,7 +1549,6 @@ La rubrique "Autres" s'élève à 446 352 €. Le tableau ci-dessous retrace les
 Le taux de la contribution employeur au CAS pensions pour 2018 est resté inchangé à 74,28 %. Le montant des versements a légèrement baissé et est passé à 4,414 M€ contre 4,415 M€ en 2017.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p054-t151 pages=54 -->
 - **Titre** : ACTION SOCIALE – HORS TITRE 2
@@ -1627,7 +1579,6 @@ De plus, le financement des bons de noël et de rentrée scolaire s’établit �
 Par ailleurs, la participation de la DILA aux frais de restauration des agents des sites Ségur et du quai Voltaire s’est élevée a 109 € en AE et 88 715 € en CP.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 55 -->
 
 <!-- tableau id=p055-t161 pages=55 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1663,7 +1614,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1691,7 +1641,6 @@ Les frais de transport prévus à hauteur de 550 000 € en AE et en CP ont cons
 Les frais de restauration prévus à hauteur de 400 000 € en AE et 650 000 € en CP ont été exécutés pour 46 682 € en AE et 534 929 € en CP. Des difficultés rencontrées dans l’exécution du marché justifient la faible exécution en AE. Un protocole transactionnel visé fin 2018 va mettre fin au marché dans le courant de l’année 2019 et permettre la relance d’une nouvelle procédure.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 57 -->
 
 Les dépenses de ressources humaines prévues à hauteur de 1 040 000€ en AE et en CP qui ont été exécutées pour 796 922 € en AE et 752 042 € en CP dont :
 
@@ -1736,7 +1685,6 @@ Les autres charges de gestion ordinaire estimées à 668 000 € en AE et en CP 
 - aucune subvention n’a été versée aux associations pour la promotion des activités sportives et socio-culturelles interministérielles (APASSI) et pour l’Éducation Plein Air Finances (EPAF). Elles avaient fait l’objet d’une prévision respectivement pour 4 500 € et 15 000 € en AE et CP au PAP 2018.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 La participation de DILA aux frais de restauration des agents estimée à hauteur de 200 000 € en AE et CP et les subventions aux associations prévues pour un montant total de 303 000 € en AE et CP au PAP ont été exécutées en achats et autres charges externes. Par ailleurs, les redevances pour concession, brevets, licences, marques, ont été exécutées pour un montant de 16 398 € en AE et en CP. Elles avaient été estimées pour 15 000 € en AE et CP. Les versements de dommages et intérêts prévus pour 15 000 € en AE et CP ont été exécutés pour 1 393 € en AE et 1 433 € en AE. Les intérêts moratoires estimés à 35 000 € en AE et CP ont été exécutés pour 22 400 € en AE et 22 402 € en CP. L’exécution 2018 présente également la contribution au fonds d’insertion aux personnes handicapées pour 52 733 € en AE et en CP. Cette dépense était programmée et exécutée en titre 2 avant l’intégration dans Chorus. Enfin les charges relatives aux impôts et taxes (taxes foncières, taxe de balayage), prévues sur le programme 623, ont consommé 55 337 € en AE et en CP.
 
@@ -1773,7 +1721,6 @@ La participation de DILA aux frais de restauration des agents estimée à hauteu
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 59 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 

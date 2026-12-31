@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: DBGNORMALMSNMA.doc 30/09/05 09:00 -->
 
 # Projet de loi de finances
 
@@ -92,12 +91,10 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: PLF 2006 Mission : Médias -->
 
 # Récapitulations des crédits de la mission
 
 <!-- p. 6 -->
-<!-- entete-page: PLF 2006 Mission : Médias -->
 
 <!-- tableau id=p006-t163 pages=6 -->
 - **Titre** : Récapitulation des crédits par programme
@@ -110,7 +107,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2006 Mission : Médias -->
 
 <!-- tableau id=p007-t153 pages=7 -->
 - **Titre** : Récapitulation des crédits par programme et action
@@ -125,7 +121,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: PLF 2006 Mission : Médias -->
 
 <!-- tableau id=p008-t154 pages=8 -->
 - **Titre** : Présentation des crédits par programme et titre
@@ -144,14 +139,12 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2006 Programme 180 : Presse -->
 
 # Programme 180 :
 
 # Presse
 
 <!-- p. 10 -->
-<!-- entete-page: PLF 2006 Programme 180 : Presse -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
@@ -178,7 +171,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2006 Programme 180 : Presse -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -203,7 +195,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: PLF 2006 Programme 180 : Presse -->
 
 <!-- tableau id=p012-t131 pages=12 -->
 - **Titre** : Présentation des crédits par titre et catégorie
@@ -220,7 +211,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2006 Programme 180 : Presse -->
 
 #### Évaluation des dépenses fiscales1
 
@@ -246,7 +236,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 [^1]: 1 Les dépenses fiscales sont décrites dans le tome II de l’annexe au projet de loi de finances intitulée « Évaluation des voies et moyens ». Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier et précisées dans le projet annuel de performances. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure, la lettre « ε »signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de cette annexe, mais figure en revanche dans le tome II de l’annexe « Évaluation des voies et moyens ».
 
 <!-- p. 14 -->
-<!-- entete-page: PLF 2006 Programme 180 : Presse -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
@@ -267,7 +256,6 @@ Action n°01 (38,48%)
 Action n°02 (61,52%)
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2006 Programme 180 : Presse -->
 
 ### Présentation du programme
 
@@ -306,7 +294,6 @@ Le responsable du programme est le directeur du développement des médias. Le p
 - Action 2 : Aides à la presse.
 
 <!-- p. 16 -->
-<!-- entete-page: PLF 2006 Programme 180 : Presse -->
 
 ### Présentation des actions
 
@@ -343,7 +330,6 @@ Ces aides à la modernisation intègrent également une aide au développement d
 Enfin, le fonds d’aide à la modernisation de la presse quotidienne et assimilée d’information politique et générale, relevant jusqu’en 2005 du compte d’affectation spéciale n° 902-32, fait l’objet d’un projet de budgétisation dans le cadre du présent projet de loi de finances pour 2006 au sein de l’action « Aides à la presse ».
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2006 Programme 180 : Presse -->
 
 <!-- tableau id=p017-t098 pages=17 -->
 |  |
@@ -392,7 +378,6 @@ L’observation de ces deux indicateurs montre que l’AFP a atteint en 2003 et 
 Source des données : AFP, données certifiées par le commissaire aux comptes s’agissant du réalisé.
 
 <!-- p. 18 -->
-<!-- entete-page: PLF 2006 Programme 180 : Presse -->
 
 <!-- tableau id=p018-t097 pages=18 -->
 - **Titre** : Indicateur n° 2 : Excédent brut d’exploitation (EBE) de l’AFP.
@@ -445,7 +430,6 @@ Sources de données : Tableaux de suivi des éditeurs - validation par l’OJD (
 ###### Commentaires :
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2006 Programme 180 : Presse -->
 
 Cet objectif assigné à la politique publique des aides directes à la presse est décliné à travers deux indicateurs qui visent à faire apparaître la diversité des titres de presse contribuant le plus significativement à l’information du citoyen et au débat démocratique. Sont ainsi observées : d’une part, l’évolution du nombre total de titres nationaux et locaux d’information politique et générale, toutes périodicités confondues ; d’autre part, l’évolution du nombre de quotidiens nationaux et locaux d’information politique et générale. Le rôle de l’État en la matière ne saurait être d’agir directement sur la création de titres nouveaux, et se limite par conséquent à préserver les conditions actuelles d’expression du pluralisme en luttant contre les disparitions de titres. C’est pourquoi la cible minimale assignée aux deux indicateurs retenus est là encore la stabilité.
 
@@ -472,7 +456,6 @@ Source des données : Commission paritaire des publications et agences de presse
 Source des données : Enquête réalisée par le département des statistiques, des études et de la documentation de la direction du développement des médias (DDM).
 
 <!-- p. 20 -->
-<!-- entete-page: PLF 2006 Programme 180 : Presse -->
 
 ## Projet annuel de performances :
 
@@ -516,7 +499,6 @@ Source des données : Enquête réalisée par le département des statistiques, 
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2006 Programme 180 : Presse -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -557,7 +539,6 @@ Les crédits nécessaires à l’attribution de cette aide s’élèvent, en 200
 L’aide à la distribution et à la promotion de la presse française à l’étranger est destinée à faciliter la diffusion, hors de France, des quotidiens et des publications périodiques français qui apportent une contribution significative au rayonnement de la pensée et de la culture françaises.
 
 <!-- p. 22 -->
-<!-- entete-page: PLF 2006 Programme 180 : Presse -->
 
 Les règles régissant le fonds d’aide à la distribution et à la promotion de la presse française à l’étranger sont fixées par le décret n° 2004-1311 du 26 novembre 2004. Ce fonds est divisé en deux sections. La répartition des crédits entre les deux sections est effectuée par le directeur du développement des médias.
 
@@ -602,7 +583,6 @@ Les règles régissant le fonds d’aide aux quotidiens nationaux d’informatio
 L’aide attribuée au titre de la 1ère section du fonds bénéficie aux quotidiens répondant à certaines conditions relatives au prix de vente, à la diffusion et au tirage moyens et au pourcentage de recettes de publicité dans leurs recettes totales.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2006 Programme 180 : Presse -->
 
 L’aide attribuée au titre de la 2nde section bénéficie à des quotidiens qui ne sont pas éligibles à la 1ère section et qui répondent tout de même à un certain nombre de conditions relatives au prix de vente, à la diffusion et au tirage moyens et au pourcentage de recettes de publicité dans leurs recettes totales.
 
@@ -643,7 +623,6 @@ Après une année 2003 difficile, l’amélioration significative du chiffre d�
 L’aide à la modernisation de la diffusion a pour objet d’accompagner le réseau des diffuseurs de presse dans l’effort de modernisation qu’ils doivent accomplir pour améliorer leur performance commerciale, dont dépend directement la diffusion de la presse vendue au numéro. Cet effort appelle notamment la rénovation du mobilier professionnel, avec l’acquisition de linéaires permettant d’augmenter la surface d’exposition et ainsi d’améliorer la visibilité et l’attractivité des titres de presse présentés à la clientèle.
 
 <!-- p. 24 -->
-<!-- entete-page: PLF 2006 Programme 180 : Presse -->
 
 L’aide de l’État prend la forme d’une subvention pour l’acquisition de linéaires plus performants. La subvention moyenne est de 1 750 € par point de vente pour un nombre de bénéficiaires potentiels estimé à 2 000 points de vente. Le montant de crédits nécessaires pour financer l’aide à la modernisation de la diffusion en 2006 est donc de 4 000 000 €.
 
@@ -678,14 +657,12 @@ Dans ce nouveau contexte, la dotation budgétaire nécessaire compte tenu des be
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2006 Programme 116 : Chaîne française d’information internationale -->
 
 # Programme 116 :
 
 # Chaîne française d’information internationale
 
 <!-- p. 26 -->
-<!-- entete-page: PLF 2006 Programme 116 : Chaîne française d’information internationale -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
@@ -710,7 +687,6 @@ Dans ce nouveau contexte, la dotation budgétaire nécessaire compte tenu des be
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2006 Programme 116 : Chaîne française d’information internationale -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -726,7 +702,6 @@ Dans ce nouveau contexte, la dotation budgétaire nécessaire compte tenu des be
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: PLF 2006 Programme 116 : Chaîne française d’information internationale -->
 
 <!-- tableau id=p028-t130 pages=28 -->
 - **Titre** : Présentation des crédits par titre et catégorie
@@ -739,7 +714,6 @@ Dans ce nouveau contexte, la dotation budgétaire nécessaire compte tenu des be
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2006 Programme 116 : Chaîne française d’information internationale -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
@@ -783,7 +757,6 @@ L’Etat pourra adresser à la société, par écrit, des demandes d'information
 Par ailleurs, les dirigeants de la société et les représentants de l’État se rencontreront, à la demande de l'une ou l'autre partie et, en tout état de cause, au moins deux fois par an, pour examiner la gestion et les comptes de la chaîne et aborder toute question relative aux modalités d’exécution de la Convention.
 
 <!-- p. 30 -->
-<!-- entete-page: PLF 2006 Programme 116 : Chaîne française d’information internationale -->
 
 ###### Objectif n° 1 (du point de vue du citoyen) : Etendre la zone de distribution de la CFII.
 
@@ -834,7 +807,6 @@ L'indicateur est en construction. Les premières données, relatives à l'année
 ###### Sources de données : CFII et audit indépendant
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2006 Programme 116 : Chaîne française d’information internationale -->
 
 ###### Objectif n° 3 (du point de vue du contribuable) : Gérer efficacement les fonds publics.
 
@@ -855,7 +827,6 @@ La chaîne devra s’attacher à optimiser les fonds publics qui lui seront affe
 ###### Sources de données : CFII et audit indépendant
 
 <!-- p. 32 -->
-<!-- entete-page: PLF 2006 Programme 116 : Chaîne française d’information internationale -->
 
 ## Projet annuel de performances :
 
@@ -891,7 +862,6 @@ Le montant des crédits de cette action s’élève à 65.000.000 € en AE=CP.
 Ils permettront le lancement de la chaîne d’information internationale.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2006 Programme 116 : Chaîne française d’information internationale -->
 
 <!-- tableau id=p033-t125 pages=33 -->
 - **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement

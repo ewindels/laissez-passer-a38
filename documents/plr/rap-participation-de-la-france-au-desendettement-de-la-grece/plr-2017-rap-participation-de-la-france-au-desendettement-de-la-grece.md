@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2017
 
@@ -89,7 +88,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Participation de la France au désendettement de la Grèce
 
@@ -98,7 +96,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### PARTICIPATION DE LA FRANCE AU DÉSENDETTEMENT DE LA GRÈCE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Participation de la France au désendettement de la Grèce Mission PRÉSENTATION DU COMPTE PLR 2017 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -115,7 +112,6 @@ a) le versement de la France à la Grèce au titre de la restitution à cet Éta
 b) des rétrocessions de trop-perçus à la Banque de France.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2017 Participation de la France au désendettement de la Grèce ÉQUILIBRE DU COMPTE ET RECETTES Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -143,7 +139,6 @@ b) des rétrocessions de trop-perçus à la Banque de France.
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Participation de la France au désendettement de la Grèce Mission RÉCAPITULATION DES CRÉDITS PLR 2017 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -179,7 +174,6 @@ b) des rétrocessions de trop-perçus à la Banque de France.
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2017 Participation de la France au désendettement de la Grèce RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -193,7 +187,6 @@ b) des rétrocessions de trop-perçus à la Banque de France.
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 795 -->
 
 # Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs
 
@@ -208,7 +201,6 @@ b) des rétrocessions de trop-perçus à la Banque de France.
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs Programme n° 795 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -217,7 +209,6 @@ Odile RENAUD-BASSO Directrice générale du Trésor Responsable du programme n°
 Ce programme retrace le versement de la France à la Grèce, au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs détenus soit en compte propre (ANFA – Agreement on Net Financial Assets), soit au titre du programme pour les marchés de titres (PMT ou SMP en anglais pour « Security market programme », programme de la Banque centrale européenne d’achat sur le marché secondaire de titres des États membres en difficulté). L’action 01 de ce programme concerne la mise en œuvre de l’engagement des États membres de la zone euro du 20 février 2012 à restituer à la Grèce les revenus perçus par les banques centrales de la zone euro sur les titres grecs détenus en compte propre (ANFA) pour un montant total de 4 Md€ au titre de la période 2012-2020. La quote-part de la Banque de France s’établit à 754,3 M€. L’action 02 de ce programme concerne la mise en œuvre de l’accord de l’Eurogroupe du 26 novembre 2012 : les banques centrales nationales reverseront aux États membres les revenus qu’elles perçoivent au titre des profits tirés des obligations grecques détenues au titre du « programme pour les marchés de titres » (SMP), au prorata de leur quote-part au capital de la BCE (environ 20 % pour la Banque de France), revenus ensuite restitués à la Grèce. Sur la période 2013-2025, la quote-part française représente 2,06 Md€ au total. Le versement annuel à la Grèce au titre du programme SMP est conditionné au respect par l’État grec de ses engagements dans le cadre de son programme d’assistance financière. Les versements annuels du programme 795 permettent à la fois d’assurer le financement de la Grèce en réduisant ses besoins de financement, et de contribuer au rétablissement de la soutenabilité de la dette grecque, avec un allégement total de la dette grecque de l’ordre de 8 points de PIB à horizon 2025. En l’absence de conclusion de la 5e revue du second programme d’assistance financière depuis juillet 2014, la rétrocession à la Grèce des profits SMP au titre de l’année 2014 a été suspendue. Par la suite, le dispositif de rétrocession des profits SMP et ANFA a expiré avec l’arrêt du deuxième programme d’assistance financière en Grèce (communiqué de l’Eurogroupe du 27 juin 2015). Il pourrait être réactivé dans le cadre des mesures de dette prévues à la suite de l’octroi d’un troisième programme d’assistance financière à la Grèce, comme l’envisage le communiqué de l’Eurogroupe du 25 mai 2016, confirmé par le communiqué de l’Eurogroupe du 15 juin 2017. Si la reprise des versements suspendus en 2015 et 2016 n’est pas envisagée dans ce cadre, le communiqué du 15 juin évoque la possibilité, à la fin du programme en 2018, de transférer de nouveau à la Grèce les profits SMP pour l’année 2014, ainsi que les profits SMP et ANFA initialement prévus pour les années 2017 et suivantes, sous réserve que la Grèce respecte les conditions associées au troisième programme d’assistance financière et qu’une analyse de soutenabilité de la dette grecque confirmera la nécessité de ces mesures. Le montant annuel prévu pour 2017 a donc été inscrit en LFI 2017 dans la perspective d’une concrétisation de la mesure. En l’absence de consigne donnée par le Mécanisme européen de stabilité (MES) de transférer les fonds sur le compte dédié, l’opération n’a pas eu lieu en 2017 mais devrait être reportée à 2018.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2017 Versement de la France à la Grèce au titre de la restitution à cet État des PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES revenus perçus sur les titres grecs Programme n° 795 15 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -252,7 +243,6 @@ Ce programme retrace le versement de la France à la Grèce, au titre de la rest
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs Programme n° 795 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -281,7 +271,6 @@ Ce programme retrace le versement de la France à la Grèce, au titre de la rest
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2017 Versement de la France à la Grèce au titre de la restitution à cet État des PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES revenus perçus sur les titres grecs Programme n° 795 17 -->
 
 <!-- tableau id=p017-t237 pages=17 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -316,7 +305,6 @@ Ce programme retrace le versement de la France à la Grèce, au titre de la rest
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs Programme n° 795 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -347,7 +335,6 @@ Ce programme retrace le versement de la France à la Grèce, au titre de la rest
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2017 Versement de la France à la Grèce au titre de la restitution à cet État des JUSTIFICATION AU PREMIER EURO revenus perçus sur les titres grecs Programme n° 795 19 -->
 
 <!-- tableau id=p019-t161 pages=19 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -382,7 +369,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2017 + reports 2016 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs Programme n° 795 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -391,7 +377,6 @@ Concernant la restitution des revenus sur les titres grecs détenus en compte pr
 Concernant la restitution des revenus sur les titres grecs détenus au titre du programme pour les marchés de titres, les versements de la Banque de France seront effectués annuellement, de sorte que les AE seront ouvertes et consommées annuellement, au même rythme que les CP.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2017 Versement de la France à la Grèce au titre de la restitution à cet État des JUSTIFICATION AU PREMIER EURO revenus perçus sur les titres grecs Programme n° 795 21 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -424,7 +409,6 @@ Le montant restituable sous condition à la Grèce au titre de l’année 2017 (
 Si le dispositif est bien reconduit à l’issue du programme, les décaissements du compte d’affectation spéciale au profit de la Grèce devraient reprendre à partir de 2018 et s’étaler jusqu’en 2020, conformément au calendrier arrêté par l’Eurogroupe.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs Programme n° 795 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p022-t193 pages=22 -->
 - **Titre** : ACTION N° 02 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs détenus au titre du portefeuille dit SMP
@@ -454,7 +438,6 @@ Le montant restituable sous condition à la Grèce au titre de l’année 2017 (
 Si le dispositif est bien reconduit à l’issue du programme, les décaissements du compte d’affectation spéciale au profit de la Grèce devraient reprendre à partir de 2018 et s’étaler jusqu’en 2025, conformément au calendrier arrêté par l’Eurogroupe.
 
 <!-- p. 23 -->
-<!-- entete-page: PROGRAMME 796 -->
 
 # Rétrocessions de trop-perçus à la Banque de France
 
@@ -465,7 +448,6 @@ Si le dispositif est bien reconduit à l’issue du programme, les décaissement
 Bilan stratégique du rapport annuel de performances 24
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Rétrocessions de trop-perçus à la Banque de France Programme n° 796 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -474,7 +456,6 @@ Odile RENAUD-BASSO Directrice générale du Trésor Responsable du programme n°
 Le plan de désendettement de la Grèce adopté le 21 juillet 2011 et mis en œuvre le 20 février 2012 prévoit en contrepartie de l’aide financière apportée à la Grèce un certain nombre de conditions d’exécution à la charge de cette dernière. Dans le cas où celles-ci ne seraient plus réunies, il y aurait lieu de revoir les conditions dans lesquelles la France rétrocède à la Grèce les revenus tirés des titres détenus par la Banque de France en compte propre et au titre du programme pour les marchés de titres. Les articles 2 des conventions du 3 mai 2012 et du 26 juin 2013 prévoient que « le dispositif sera revu dans l’hypothèse d’une rupture par la Grèce des conditions contractuelles fixées par le plan, ou d’une restructuration des titres détenus par la Banque de France ou de l’annonce par le Fonds monétaire international et/ou de l’Union européenne de l’interruption de leur soutien financier en raison d’une rupture par la Grèce des conditions qui y sont attachées ». Ce programme met en œuvre cette clause de rendez-vous, en permettant, le cas échéant, le reversement à la Banque de France de tout ou partie des sommes versées au compte d’affectation spéciale par la Banque de France dans l’hypothèse d’une révision dans ce sens des conventions du 3 mai 2012 et du 26 juin 2013. Le présent programme serait alors doté des crédits nécessaires au reversement à la Banque de France des montants agréés. Le compte d’affectation spéciale est ouvert du 1er septembre 2012 jusqu’au 31 décembre 2020. Si les conventions du 3 mai 2012 et du 26 juin 2013 devaient être révisées durant cette période et si un reversement à la Banque de France devait être décidé dans ce cadre, le présent programme serait doté des crédits nécessaires à ce reversement.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Rétrocessions de trop-perçus à la Banque de France Programme n° 796 25 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -507,7 +488,6 @@ Le plan de désendettement de la Grèce adopté le 21 juillet 2011 et mis en œu
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Rétrocessions de trop-perçus à la Banque de France Programme n° 796 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # PROJET DE LOI DE FINANCES POUR 2023
 
@@ -96,7 +95,6 @@ Ces différentes catégories ont été renseignées avec pour but d’éclairer 
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 7 -->
 
 ### ARTICLE 2 : Indexation sur l'inflation du barème de l'impôt sur le revenu pour les revenus de 2022 et des grilles de taux par défaut du prélèvement à la source
 
@@ -162,7 +160,6 @@ C.–Au 1 du III de l’article 204 H :
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 » ;
 
@@ -227,7 +224,6 @@ C.–Au 1 du III de l’article 204 H :
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 9 -->
 
 ».
 
@@ -258,7 +254,6 @@ Le calcul de l’impôt sur le revenu (IR) résulte de l’application au revenu
 Ce barème s’applique par part de quotient familial1 et l’avantage fiscal retiré des majorations de quotient familial est plafonné : l’avantage maximum en impôt résultant de l’application du quotient familial attribué au titre des enfants à charge principale ou exclusive est fixé à 1 592 € au titre de l’imposition des revenus de 2021 pour chaque demi-part qui s’ajoute à une part pour les contribuables célibataires, divorcés ou veufs et à deux parts pour les contribuables soumis à imposition commune.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 Par exception, il existe plusieurs plafonnements spécifiques (parent isolé, contribuable vivant seul et ayant élevé seul ses enfants pendant cinq ans) et des réductions d’impôt complémentaires (invalide, ancien combattant, veuf ayant des enfants à charge).
 
@@ -299,7 +294,6 @@ L’article 2 de la loi n° 2017-1837 du 30 décembre 2017 de finances pour�
 L’article 2 de la loi n° 2018-1317 du 28 décembre 2018 de finances pour 2019 a indexé les tranches de revenus du barème de l’IR sur la prévision d’évolution de l’IPC hors tabac de 2018 par rapport à 2017, soit 1,6 %.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 11 -->
 
 L’article 2 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020 a indexé les tranches de revenus du barème de l’IR sur la prévision d’évolution de l’IPC hors tabac de 2019 par rapport à 2018, soit 1  %. Par ailleurs, il a abaissé substantiellement l’IR des classes moyennes à compter de l’imposition des revenus de l’année 2020 :
 
@@ -334,7 +328,6 @@ Deux grilles spécifiques, qui intègrent les réfactions de 30 % et 40 % pré
 Les grilles de taux par défaut sont ajustées chaque année afin de coller, dans la mesure du possible, au niveau d’imposition existant, sur la base du barème de l’IR dû au titre des revenus de l’année précédente.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 <!-- tableau id=p012-t146 pages=12 -->
 - **Titre** : Les grilles de taux par défaut applicables depuis le 1er janvier 2022 figurent dans le tableau synthétique suivant :
@@ -370,7 +363,6 @@ Les grilles de taux par défaut sont ajustées chaque année afin de coller, dan
 4Tel peut être le cas, par exemple, en cas de contrat court de salarié non encore connu de l’administration fiscale ou de période de transition entre deux contrats de travail en cas de changement d’employeur.]
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 13 -->
 
 ##### 1.2. Description des dispositifs juridiques en vigueur et date de leur dernière modification
 
@@ -413,7 +405,6 @@ Option n° 2     : absence d’indexation du barème de l’IR ou indexation d
 Option n° 1       : elle permet de neutraliser les effets de l’inflation sur le niveau d’imposition  : un foyer dont les revenus ont crû entre 2021 et 2022 au même rythme que l’inflation aura, au titre des revenus 2022, toutes choses égales par ailleurs, un taux moyen d’imposition à l’IR égal au taux moyen d’imposition des revenus 2021. L’ajustement, dans la même proportion, des limites des tranches de revenus des grilles de taux par défaut du PAS permet également de prendre en compte l’inflation pour les contribuables pour lesquels un taux par défaut s’applique.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 Option n° 2    : l’absence d’indexation du barème de l’IR sur l’inflation, ou une indexation à un niveau inférieur à l’inflation, également appliquée aux seuils et limites associés au barème, aboutirait à une hausse du niveau moyen d’imposition des foyers dont les revenus en euros courants n’ont pas évolué ou évolué moins vite que l’évolution des prix entre 2021 et 2022 et conduirait, dans certains cas, à rendre imposables des contribuables qui ne l’étaient pas l’année précédente alors que leurs revenus n’ont pas progressé en euros constants. Elle procurerait en revanche des recettes fiscales supplémentaires.
 
@@ -466,7 +457,6 @@ Nb : les montants, seuils, limites, plafonds, etc. marqués (*) font l’objet 
 - évaluation forfaitaire minimale du revenu imposable d’après certains éléments du train de vie (1 de l’article 168 du CGI) ;
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 15 -->
 
 - retenue à la source sur les traitements, salaires, pensions et rentes viagères de source française servis à des personnes qui ne sont pas fiscalement domiciliées en France (article 182 A du CGI) ;
 
@@ -513,7 +503,6 @@ L’indexation des tranches de revenus du barème de l’IR et des seuils et lim
 Les nouvelles grilles de taux par défaut du PAS s’appliqueront aux revenus perçus ou réalisés à compter du 1er janvier 2023.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 <!-- tableau id=p016-t130 pages=16 -->
 - **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
@@ -574,7 +563,6 @@ Cette mesure n’a pas d’incidence environnementale.
 Cette mesure n’a pas d’impact direct sur la jeunesse.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 17 -->
 
 ##### 4.2. Évaluation des conséquences pour les administrations publiques concernées
 
@@ -617,7 +605,6 @@ Le dispositif proposé ne requiert pas de moyen particulier pour sa mise en œuv
 La disposition proposée est d’application pérenne.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 ### ARTICLE 3 : Aménagement du prélèvement à la source de l'impôt sur le revenu
 
@@ -664,7 +651,6 @@ I. – Le code général des impôts est ainsi modifié :
 II. – Les dispositions du I s’appliquent aux revenus perçus à compter du 1er janvier 2023.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 19 -->
 
 ## Évaluation préalable de l’article
 
@@ -699,7 +685,6 @@ Dans certaines situations, en particulier pour les professionnels indépendants 
 En application de l’article 204 J du CGI, le contribuable peut moduler, sous sa propre responsabilité, au cours de l’année N, son taux de prélèvement ou le montant de son acompte contemporain. Pour ce faire, le contribuable qui demande une modulation à la baisse déclare, sous sa responsabilité, sa situation à la date de la demande et l’estimation de l’ensemble des revenus qu’il percevra ou réalisera in fine durant l’année en cours (N).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 L’acceptation de la modulation à la baisse est subordonnée à l’existence d’un écart de plus de 10 % entre :
 
@@ -732,7 +717,6 @@ Enfin, l’article 204 C du CGI prévoit que les revenus de source étrangère
 - Les obligations déclaratives des employeurs tenus d’effectuer la retenue à la source, prévues à l’article 87-0 A du CGI, sont également en vigueur depuis le 1er janvier 2019.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 21 -->
 
 ##### 1.3. Problème à résoudre, raisons pour lesquelles les moyens existants sont insuffisants et le cas échéant nécessité de procéder à une nouvelle modification des dispositifs existants
 
@@ -759,7 +743,6 @@ Or, en application des règles sociales, les salariés résidents de France qui 
 Par conséquent, la RAS représente pour les employeurs étrangers de salariés qui ne sont pas à la charge d’un régime général de sécurité sociale français, mais qui exercent ponctuellement en France une partie de leur activité (par exemple, sous forme de télétravail) une charge administrative et un coût de gestion, alors que le fondement de l’application de la RAS pour ces revenus de nature salariale était de capitaliser sur une convergence avec les canaux déclaratifs existants.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 Durant la crise sanitaire, en raison des accords spécifiques conclus entre la France et les pays frontaliers permettant de considérer que l’activité exercée en France était exercée dans le pays étranger, les employeurs étrangers ont été dispensés de pratiquer la RAS. Avec l’extinction progressive de ces accords particuliers à mesure que la situation sanitaire se normalise, certains employeurs étrangers indiquent vouloir limiter, voire supprimer, le télétravail pour leurs salariés français afin de ne pas devoir pratiquer de RAS pour le compte de la France, au regard de la lourdeur de la charge administrative associée pour un nombre parfois limité de leurs salariés.
 
@@ -794,7 +777,6 @@ Option n° 2     : opter pour le recouvrement de l’impôt selon le système 
 Option n° 3    : opter pour le recouvrement de l’impôt selon le système des acomptes contemporains du PAS avec mise en place d’une transmission annuelle par l’employeur étranger à l’administration fiscale du montant de la rémunération imposable en France et sous condition d’existence d’une convention d’assistance administrative mutuelle en matière de recouvrement entre la France et le pays dans lequel l’employeur est établi.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 23 -->
 
 ##### 2.2. Description des avantages/inconvénients des différentes options
 
@@ -829,7 +811,6 @@ L’option n° 2   est retenue car elle permet d’atteindre l’objectif poursu
 L’option n° 3   est retenue car elle permet d’atteindre l’objectif poursuivi tout en préservant les intérêts du Trésor.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 #### 3. Dispositif juridique
 
@@ -890,7 +871,6 @@ Les modifications proposées s’appliquent aux revenus perçus à partir du 1er
 Les mesures proposées n’ont pas d’impact direct sur les plans micro et macro-économiques.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 25 -->
 
 ###### 4.1.2. Coûts et bénéfices financiers pour chaque catégorie de personnes physiques et morales concernée
 
@@ -939,7 +919,6 @@ Ces mesures n’ont pas d’impact direct sur la jeunesse.
 La mesure relative à la modification de 10 % à 5 % de la condition d’écart entre prélèvement estimé et prélèvement en l’absence de modulation permettant d’autoriser la modulation à la baisse du prélèvement à la source a, en théorie, une incidence budgétaire dès lors qu’un nombre plus important de contribuables sera autorisé à diminuer son prélèvement à la source en cours d’année. Cependant, elle conduira à un moindre encaissement d’impôt l’année de la modulation compensé par une moindre restitution par l’État l’année suivante lors de la régularisation. Il s’agit donc d’une mesure de décalage de trésorerie, neutre globalement. Son impact étant lié à la décision des contribuables de recourir ou non à la modulation, la mesure engendre un coût budgétaire non chiffrable en 2023 puis une incidence non chiffrable à compter de 2024.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 ###### 4.2.2. Incidences sur l’emploi public et la charge administrative
 
@@ -976,7 +955,6 @@ Les dispositifs proposés ne requièrent pas de moyen particulier pour leur mise
 Les dispositions proposées sont d’application pérenne.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 27 -->
 
 ### ARTICLE 4 : Aménagement du régime fiscal des grands événements sportifs
 
@@ -1021,7 +999,6 @@ Ce dispositif prévoit que ces organismes, et les filiales directes dont ils dé
 - à raison des bénéfices réalisés en France et des revenus de source française versés ou perçus, directement liés à l’organisation de la compétition, de l’impôt sur les sociétés, de l’impôt sur le revenu au titre des bénéfices industriels et commerciaux, de la retenue à la source applicable à la rémunération de prestations de services et aux redevances en application de l’article 182 B du CGI et de la retenue à la source sur les revenus distribués prévue à l’article 119 bis du CGI ;
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 - à raison des rémunérations versées à leurs salariés dont les fonctions sont directement liées à l’organisation de la compétition, de la taxe sur les salaires, de la participation à l’effort de construction, de la contribution unique à la formation professionnelle et à l’alternance et de la contribution supplémentaire à l’apprentissage ;
 
@@ -1064,7 +1041,6 @@ Les exonérations prévues par l’article 1655 septies du CGI opèrent par r
 Le décret n° 2015-910 du 23 juillet 2015 pris en application de ces dispositions a été modifié pour intégrer les Jeux Olympiques et Paralympiques de Paris de 2024 à la liste des compétitions entrant dans le champ de l’article 1655 septies du CGI par le décret n° 2020-796 du 27 juin 2020.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 29 -->
 
 L’article 128 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020 a créé un régime fiscal applicable au seul chronométreur officiel des Jeux Olympiques et Paralympiques de Paris de 2024, uniquement au titre des rémunérations qu’il perçoit du comité d’organisation des Jeux en contrepartie des services de chronométrage et de pointage fournis dans le cadre de ces compétitions.
 
@@ -1095,7 +1071,6 @@ Ce recentrage permet par ailleurs de rétablir une égalité de traitement, les 
 Ces modalités nouvelles s’appliqueraient aux compétitions attribuées à la France à compter du 1er janvier 2022, les dispositions actuellement applicables restant en vigueur pour les compétitions attribuées avant le 31  décembre 2017, dont les Jeux Olympiques et Paralympiques de Paris de 2024.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 ###### 1.3.2. S’agissant du régime fiscal applicable aux personnes physiques non-résidentes et de l’élimination des doubles impositions
 
@@ -1122,7 +1097,6 @@ Le présent article prévoit :
 - de mettre en place un mécanisme exceptionnel d’élimination de la double imposition en faveur de certains non-résidents non couverts par une convention fiscale internationale pour les revenus perçus ou générés dans le cadre de leur participation ou de leur implication dans l’organisation des Jeux Olympiques et Paralympiques de Paris de 2024, événement sportif de portée mondiale, unique par le nombre et la variété des compétitions sportives intégrées et non-récurrent sur le territoire national. Sont ainsi notamment visées par la mesure les personnes physiques détenant une carte d’accréditation pour les Jeux Olympiques et Paralympiques de Paris de 2024 délivrée par le comité international olympique (CIO), à savoir les athlètes, les juges, les arbitres, les membres de l’équipe officielle accompagnant les athlètes, le personnel technique d’opération et de maintenance, les personnes physiques participant aux cérémonies liées aux Jeux Olympiques mais également les représentants, salariés et les membres des entités suivantes : le CIO et le comité international paralympique (CIP) ainsi que des entités qu’elles contrôlent, les autres constituants du mouvement olympique et des autres organisations reconnues par le CIO, le chronométreur officiel et ses entités affiliées, les partenaires prioritaires internationaux détenant des droits exclusifs d’exploitation dans une catégorie de produits ou de services donnés et de leurs entités affiliées, les organismes de diffusion détenant des droits exclusifs de diffusion des Jeux et leurs entités affiliées, les autres entités fournissant des services sous contrat avec le CIO ou une entité contrôlée par le CIO. Sont également dans le champ de la mesure de dégrèvement les personnes qui ne détiennent pas de carte d’accréditation mais qui sont assimilées à des personnes accréditées dès lors qu’elles exercent une activité directement liée à l’organisation des Jeux Olympiques et Paralympiques de 2024, soit en dehors des sites olympiques, soit en dehors de la période stricte des Jeux ;
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 31 -->
 
 - d’exonérer de PEEC les activités en relation avec les Jeux Olympiques et Paralympiques de Paris de 2024 du chronométreur officiel de ces Jeux.
 
@@ -1163,7 +1137,6 @@ Option n° 2   : cette option permettrait de pérenniser le cadre législatif a
 Option n° 3   : cette option présenterait les mêmes avantages que l’option n° 2 et permettrait également de clarifier et d’améliorer la cohérence du régime fiscal des organismes chargés de l’organisation de compétitions sportives internationales, en l’étendant aux filiales dont ces organismes détiennent indirectement plus de la moitié du capital, et en recentrant les exonérations de retenues à la source sur les revenus bénéficiant à ces organismes et à leurs filiales, à l’exclusion de ceux perçus par des entreprises tierces non-résidentes de France.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 ###### 2.2.2. Régime fiscal applicable aux personnes physiques non-résidentes et élimination d’une double imposition
 
@@ -1204,7 +1177,6 @@ En outre, le 2° du I de l’article 34 de la loi organique n° 2001-692 du 
 La mesure proposée affecte les ressources de l’État et se rattache donc à la première partie de la loi de finances.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 33 -->
 
 ##### 3.2. Liste des dispositions (législatives et réglementaires) à créer, à modifier ou à abroger
 
@@ -1261,7 +1233,6 @@ La mesure bénéficiera aux organismes chargés de l’organisation des compéti
 Par ailleurs, le dégrèvement d’impôt sur le revenu sur les sommes perçues par les personnes physiques en lien avec les Jeux Olympiques et Paralympiques de 2024, lorsque ces personnes sont résidentes d’un État avec lequel la France n’a pas conclu de convention fiscale bilatérale, doit permettre d’éviter que des personnes physiques soient imposées sur ces rémunérations, à la fois en France et dans leur État de résidence.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 ###### 4.1.3. Impact en matière d’égalité entre les femmes et les hommes
 
@@ -1324,7 +1295,6 @@ S’agissant des modifications apportées l’article 1655 septies, il s’agi
 S’agissant des dispositions relatives à l’évitement de la double imposition des personnes physiques, la mesure s’applique pour une durée en adéquation avec la présence temporaire de personnes physiques non-résidentes exerçant une activité rémunérée en lien avec l’organisation des Jeux Olympiques et Paralympiques de Paris de 2024. Elle s’applique pour l’imposition des revenus des années 2023 à 2025.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 35 -->
 
 ### ARTICLE 5 : Suppression de la cotisation sur la valeur ajoutée des entreprises
 
@@ -1387,7 +1357,6 @@ L. – Les 1 à 3 de l’article 1609 quinquies BA sont abrogés ;
 M. – Au I de l’article 1609 quinquies C, les mots : « et à la cotisation sur la valeur ajoutée des entreprises acquittées » sont remplacés par le mot : « acquittée » et les mots : « ces taxes » sont remplacés par les mots : « cette taxe. » ;
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 N. – Au I de l’article 1609 nonies C, les mots : « et à la cotisation sur la valeur ajoutée des entreprises » sont supprimés et les mots : « ces taxes » sont remplacés par les mots : « cette taxe » ;
 
@@ -1444,7 +1413,6 @@ b) A la seconde phrase du dernier alinéa, après le mot : « montant » son
 4° Au IV, les mots : « la contribution économique territoriale » sont remplacés par les mots : « la cotisation foncière des entreprises » ;
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 37 -->
 
 R. – Après l’article 1647 B sexies, il est inséré un article 1647 B sexies A ainsi rédigé :
 
@@ -1495,7 +1463,6 @@ R. – Après l’article 1647 B sexies, il est inséré un article 1647 
 « - les dotations aux amortissements pour dépréciation afférentes aux biens corporels donnés en location ou sous-location pour une durée de plus de six mois, donnés en crédit-bail ou faisant l’objet d’un contrat de location-gérance, en proportion de la seule période de location, de sous-location, de crédit-bail ou de location-gérance ;
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 « - les moins-values de cession d’éléments d’immobilisations corporelles et incorporelles, lorsqu’elles se rapportent à une activité normale et courante.
 
@@ -1546,7 +1513,6 @@ R. – Après l’article 1647 B sexies, il est inséré un article 1647 
 « c) Les plus-values sur cession des titres, à l’exception des plus-values de cession de titres de participation.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 39 -->
 
 « 2. La valeur ajoutée est égale à la différence entre :
 
@@ -1593,7 +1559,6 @@ R. – Après l’article 1647 B sexies, il est inséré un article 1647 
 « d) Les produits non techniques, à l’exception de l’utilisation ou de reprises des provisions ;
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 « e) Les produits des placements, à l’exception des reprises de provisions pour dépréciation, des plus-values de cession et de 95 % des dividendes afférents aux placements dans des entreprises liées ou avec lien de participation, des plus-values de cession d’immeubles d’exploitation et des quotes-parts de résultat sur opérations faites en commun.
 
@@ -1648,7 +1613,6 @@ Y. – Le 3 de l’article 1731 est abrogé ;
 Z. – L’article 1770 decies est abrogé ;
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 41 -->
 
 II. – Le livre des procédures fiscales est ainsi modifié :
 
@@ -1709,7 +1673,6 @@ E. – Le II de l’article L. 3662-2 est abrogé ;
 F. – Après les mots : « ces derniers », la fin du premier alinéa de l’article L. 4421-2 est supprimée ;
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 G. – Au deuxième alinéa du III de l’article L. 5211-28-4 :
 
@@ -1766,7 +1729,6 @@ i) Après les mots : « cotisation foncière des entreprises », la fin de l
 ii) Le second alinéa est supprimé ;
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 43 -->
 
 b) Au II :
 
@@ -1811,7 +1773,6 @@ iii) Le dernier alinéa est ainsi rédigé :
 « Les présentes dispositions sont applicables à la collectivité de Corse. » ;
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 2° Le I dans sa rédaction résultant du 1 ° du présent B est ainsi modifié :
 
@@ -1868,7 +1829,6 @@ a) Au A :
 i) Au deuxième alinéa, les mots : « les départements, » sont supprimés ;
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 45 -->
 
 ii) Après le deuxième alinéa, il est inséré un alinéa ainsi rédigé :
 
@@ -1925,7 +1885,6 @@ A. – Le C du III de l’article 79 est ainsi modifié :
 « Pour les procédures engagées avant 2023 et qui intègrent la compensation par le fonds mentionné au A du présent III d’une perte de cotisation sur la valeur ajoutée des entreprises, le montant de la perte totale initiale qui sert de référence pour déterminer le montant du fonds est recalculé en retranchant le montant de la cotisation sur la valeur ajoutée des entreprises compensée au titre de la loi n° 2022-xxxx du xx décembre 2022 de finances pour 2023. Les montants versés chaque année à compter de 2023 prennent pour référence la perte totale actualisée selon les dispositions du présent alinéa.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 « Cette disposition est sans conséquence sur les montants précédemment versés » ;
 
@@ -1976,7 +1935,6 @@ b) D’autre part, de la moyenne du montant des compensations d’exonérations 
 2° Une seconde part, affectée à un fonds national de l’attractivité économique des territoires, égale à la différence, si elle est positive, entre le montant de la fraction prévue au A et le montant de la part prévue au 1 °. Ce fond est réparti chaque année entre les collectivités territoriales et les établissements publics de coopération intercommunale bénéficiant de la part prévue au 1 °, afin de tenir compte du dynamisme de leurs territoires respectifs, selon des modalités définies par décret.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 47 -->
 
 XXV. – A. – Par dérogation au 5° du I de l’article 1379 du code général des impôts et à l’article 1379-0 bis du même code dans leur rédaction antérieure à la présente loi, la fraction de 53 % de la cotisation sur la valeur ajoutée des entreprises mentionnée au 5 ° du I de l’article 1379 et versée au titre de 2023 est perçue au profit du budget général de l’État.
 
@@ -2017,7 +1975,6 @@ La France se singularise par le nombre et le niveau des impôts de production, c
 Dans le cadre du Plan de relance, le Gouvernement a initié un allègement pérenne de certains impôts de production (CVAE, CFE, taxe foncière) de 10 Md€ dès le 1er janvier 2021. Ainsi le niveau des impôts de production payé par les entreprises françaises est passé de 85,6 Md€ en 2019 (soit 3,5 % du PIB) à 77,6 Md€ en 2021 (3,1 % du PIB).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 <!-- tableau id=p048-t144 pages=48 -->
 - **Titre** : Les impôts de production français demeurent néanmoins élevés en comparaison avec les autres pays européens (cf. tableau infra)1.
@@ -2058,7 +2015,6 @@ La cotisation de CVAE est déterminée en fonction du chiffre d’affaires ré
 - lorsque l’exercice comptable ne coïncide pas avec l’année civile : chiffre d’affaires réalisé au cours du dernier exercice de douze mois clos au cours de cette même année.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 49 -->
 
 ##### Exceptions :
 
@@ -2105,7 +2061,6 @@ La différence entre la CVAE calculée au taux théorique de 0,75 % et celle
 Les exonérations applicables de plein droit en matière de CFE (par exemple, celle en faveur des exploitants agricoles, prévue à l’article 1450 du CGI, ou celle en faveur de certaines sociétés coopératives, prévue à l’article 1451 du CGI) s’appliquent également de plein droit en matière de CVAE.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 Les exonérations facultatives prévues en matière de CFE sont également susceptibles de s’appliquer en matière de CVAE (par exemple, celle en faveur des jeunes entreprises innovantes, prévue à l’article 1466 D du CGI). Elles sont appliquées soit sur délibération des collectivités - qui en fixent alors, le cas échéant, le taux et la durée -, soit en l’absence de délibération contraire des collectivités (art. 1586 nonies du CGI) :
 
@@ -2138,7 +2093,6 @@ Les EPCI à fiscalité propre peuvent percevoir la CVAE en lieu et place de le
 Le produit de la CVAE est réparti au profit des collectivités territoriales et des EPCI sur le territoire desquels est situé chaque établissement de l’entreprise et où sont employés ses salariés.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 51 -->
 
 Ainsi, la CVAE d’une entreprise qui dispose de plusieurs établissements situés sur le territoire de plusieurs communes ou EPCI est répartie entre les différentes collectivités territoriales et EPCI bénéficiaires selon les deux composantes suivantes :
 
@@ -2169,7 +2123,6 @@ D’autre part, afin de connaître la répartition des effectifs de l’entrepri
 La déclaration d’effectifs demandée aux entreprises multi-établissements est un sujet de complexité identifié dès la création de la CVAE. Plusieurs ajustements pratiques ont été mis en œuvre, notamment la possibilité pour les entreprises mono-établissement de ne pas effectuer cette déclaration dès lors qu’elles renseignent le cadre CVAE de leur liasse fiscale. Cette déclaration demeure toutefois une charge administrative lourde pour les entreprises concernées, dès lors que les informations détaillées (lieu d’emploi de plus de trois mois, salariés mis à dispositions, intérimaires employés) ne sont pas disponibles, en l’état, dans la déclaration sociale nominative (DSN). Cette charge est particulièrement élevée pour les entreprises de certains secteurs tels que le bâtiment ou le nettoyage, l’intérim ou le BTP, en raison des modalités d’exercice de leur activité.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 La charge administrative associée à la déclaration des effectifs est d’autant moins comprise par les entreprises que la déclaration qui a pour finalité de répartir l’impôt entre les collectivités affectataires n’a aucune incidence fiscale significative pour elles. Ainsi, la fiabilisation des déclarations sur la valeur ajoutée et les effectifs salariés, réalisées chaque année par les entreprises et qui donnent lieu à des campagnes de relance par la DGFiP pour réduire les importantes défaillances déclaratives constatées, induit des coûts de gestion très importants. En pratique, il est très difficile pour l’administration fiscale de contrôler et rectifier ces déclarations dans le cadre des contrôles fiscaux faute d’incidences fiscales. La production d’un document nécessaire pour comptabiliser les effectifs, dont la répartition reste à la main des entreprises, est un facteur de fragilité pour la répartition et génère une forte suspicion de la part des élus, qui se traduit par de nombreux contentieux. Du point de vue de la gestion publique et de la répartition équitable des recettes entre les collectivités territoriales, ce système présente donc d’importantes faiblesses en termes de contrôle et de fiabilité.
 
@@ -2198,7 +2151,6 @@ L’article 1647 B sexies du CGI plafonne la CET à 2 % de la valeur ajo
 Ainsi, les entreprises dont la CET est supérieure à 2 % de leur valeur ajoutée peuvent aujourd’hui demander à bénéficier d’un dégrèvement correspondant à la différence entre le montant total de CFE et de CVAE dont elles sont redevables et le montant de ce plafond appliqué à leur valeur ajoutée. Cette demande doit être effectuée dans le délai légal de réclamation prévu pour la CFE. Le dégrèvement obtenu à la suite de la demande de plafonnement s’impute uniquement sur la CFE.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 53 -->
 
 La valeur ajoutée utilisée est :
 
@@ -2231,7 +2183,6 @@ Les baisses successives du taux après 1980 avaient pour objectif de compenser
 - les distorsions de pression fiscale selon les secteurs économiques : la TP pesait lourdement sur l’industrie et le secteur des bâtiments et travaux publics (BTP) ;
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 - les conséquences négatives sur l’investissement et l’emploi. Pour une entreprise en développement, en particulier de petite taille, l’acquisition de matériels de modernisation, mais aussi de renouvellement, de même que la création de nouveaux emplois entraînaient des hausses fortes et brutales de cotisations en raison notamment des effets de seuil.
 
@@ -2266,7 +2217,6 @@ L’article 1647 C quinquies C du CGI issu du II de l’article 21 de l
 Ce dégrèvement est égal à la différence, lorsqu’elle est positive, entre, d’une part, le montant de CFE émis au profit des syndicats de communes, dû au titre de l’année 2010 et, d’autre part, le montant de TP émis au profit des syndicats de communes qui aurait été dû au titre de l’année 2010 en l’absence de réforme de la TP.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 55 -->
 
 Le dégrèvement temporaire s’est appliqué au titre des années d’imposition 2010 et 2011.
 
@@ -2299,7 +2249,6 @@ En outre, ce même prélèvement sur recettes permet également de compenser :
 Le III de l’article 79 de la loi n° 2018-1317 du 28 décembre 2018 de finances pour 2019 a institué un fonds de compensation horizontale entre les communes et les EPCI bénéficiaires de l’IFER nucléaire et thermique. Ce fonds est alimenté par un prélèvement annuel opéré sur le produit de l’IFER mentionné à l’article 1519 E du CGI perçu sur le territoire des communes et des EPCI à fiscalité propre. Les ressources du fonds sont réparties chaque année entre les communes et les EPCI à fiscalité propre qui enregistrent d’une année sur l’autre une perte de recettes fiscales issue de la fermeture totale ou partielle d’une centrale thermique et nucléaire sur leur territoire et qui bénéficient, à compter de 2019, des compensations prévues au 3 de l’article 78 de la loi n° 2009-1673 du 30 décembre 2009 de finances pour 2010.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 ##### 1.2. Description des dispositifs juridiques en vigueur et date de leur dernière modification
 
@@ -2334,7 +2283,6 @@ Les articles 1379, 1379-0 bis et 1586 du CGI fixent la part du produit de 
 Les articles 1379 et 1586 du CGI ont été modifiés par l’article 8 de la loi n ° 2020-1721 de finances pour 2021 afin d’adapter la fraction revenant aux communes à la suite de la suppression de la part régionale de CVAE. Auparavant, le produit de CVAE était réparti entre chaque catégorie de collectivités territoriales. Dans leur rédaction issue de l’article 89 de la loi n° 2015-1785 du 29 décembre 2015 de finances pour 2016, ces articles prévoyaient que le produit de CVAE était réparti pour 26,5 % au bloc communal, 23,5 % aux départements et 50 % aux régions.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 57 -->
 
 L’article 1379 du CGI a été modifié en dernier lieu par l’article 101 de la loi de finances pour 2022 qui a instauré une taxe sur les éoliennes en zone économique exclusive. Il s’agit d’une modification de coordination liée à la nouvelle dénomination de la taxe sur les éoliennes en mer.
 
@@ -2371,7 +2319,6 @@ Le dispositif actuel résulte du 3 de l’article 78 de la loi n ° 2009-
 Ce dispositif a été modifié par l’article 44 de la loi n° 2011-1978 du 28 décembre 2011 de finances rectificative pour 2011 pour intégrer une compensation pour les communes et EPCI qui enregistrent, d’une année sur l’autre, une perte importante, au regard de leurs recettes fiscales, de redevance communale des mines.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 Le 3 de l’article 78 dans sa rédaction résultant de l’article 79 de la loi n° 2018-1317 du 28 décembre 2018 de finances pour 2019 porte, d’une part, la durée de compensation en cas de perte exceptionnelle de base de CFE et de CET de trois à cinq années et institue, d’autre part, une compensation pour les collectivités territoriales et les  EPCI à fiscalité propre qui enregistrent une perte important d’IFER au regard du produit de cette imposition constatée l’année précédente et des autres recettes fiscales.
 
@@ -2400,7 +2347,6 @@ Dans le cadre du plan France Relance, la loi de finances pour 2021 a permis d�
 L’évaluation préalable de l’article 3 du projet de loi de finances pour 2021 portant réduction de moitié de la CVAE précisait qu’en 2018, en France, cinq grands impôts sur la production étaient acquittés par les entreprises  : la CVAE (14,34 Md€ effectivement payés par les entreprises), la TFPB (12,9 Md€ pour la part due par les entreprises), le versement transport (7,8 Md€), la CFE (6,7 Md€) et la C3S (3,8 Md€)9, soit un total de 45,54 Md€ pour ces seuls cinq grands impôts sur la production.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 59 -->
 
 En 2021, les montants actualisés sont de 7,4 Md€ pour la CVAE, 13,5 Md€ pour la TFPB, 9,6 Md€ pour le versement transport, 7,4 Md€ pour la CFE, 3,7 Md€ pour la C3S, soit un total de 41,6 Md€ pour ces seuls cinq grands impôts sur la production.
 
@@ -2442,7 +2388,6 @@ Lors du remplacement de la TP par la CET, la situation de l’industrie a pu êt
 Dans ce contexte, une première étape de baisse de la fiscalité de la production a été franchie en  2021, consistant en un abaissement du taux théorique de CVAE à hauteur de la part régionale. Cette première baisse de CVAE a aidé les entreprises françaises, en particulier industrielles, à passer le cap de la crise sanitaire et à affronter la concurrence internationale.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 Le présent projet d’article vise à aller plus loin dans la baisse des impôts de production, en supprimant intégralement la CVAE. Au-delà d’un allègement supplémentaire de la fiscalité de production pesant sur les entreprises françaises, cette mesure permettra de mettre fin aux effets économiques distorsifs de cet impôt.
 
@@ -2497,7 +2442,6 @@ La suppression de la taxe d’habitation (TH) sur les résidences principales,
 [^18]: 18 10 % des communes touchent moins de 0,23 € de CVAE par habitant alors que 10 % touchent plus de 74,66 € de CVAE par habitant.]
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 61 -->
 
 En outre, la compensation pour perte de CVAE pour les régions et les départements est inopérante du fait de la suppression de cet impôt remplacé par une fraction de TVA.
 
@@ -2534,7 +2478,6 @@ S’agissant de la TACFE, le dispositif de convergence des taux de TACFE qui d
 En effet, le maintien du niveau de financement du réseau des CCI en 2023 à hauteur de celui de 2022 (soit 525 M€) est nécessaire afin de lui permettre de continuer à assurer ses missions de sensibilisation et d’accompagnement des entreprises (TPE et PME en priorité) dans un contexte de profondes mutations et transformations. Les CCI sont fortement sollicitées et mobilisées pour déployer les différents plans mis en œuvre par l’État pour soutenir les entreprises dont les difficultés nées de la crise sanitaire se sont poursuivies avec les conséquences de la guerre en Ukraine.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 ###### 1.4.3. Sur le nouveau schéma de financement des communes, des EPCI et des départements
 
@@ -2585,7 +2528,6 @@ La suppression de l’intégralité de la CVAE dès 2023 maximiserait l’all
 La suppression de la CVAE impliquerait un ajustement du niveau du PVA. À défaut, une partie des gains que les entreprises pourraient en attendre serait neutralisée. En effet, ce mécanisme aurait le même effet qu’en cas d’instauration d’un abattement ou d’une d’exonération temporaire de CFE : une partie des gains des entreprises seraient évincés du fait d’un moindre dégrèvement au titre du PVA. Les entreprises aujourd’hui plafonnées bénéficieraient donc moins des mesures de baisse des impôts de production.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 63 -->
 
 Une suppression intégrale en une fois apparaît, compte tenu des enjeux financiers, peu compatibles avec la trajectoire des finances publiques fixée pour les années 2022-2027.
 
@@ -2628,7 +2570,6 @@ Option n° 2      : Une adaptation du dispositif pour tenir compte du nouveau
 La suppression de la CVAE permettra de renforcer l’attractivité du territoire et la compétitivité des entreprises, notamment celles du secteur industriel, dès 2023. Compte tenu des enjeux financiers et de la situation des finances publiques, il paraît préférable de recourir à l’option n° 2    et de supprimer la CVAE en deux ans (par une diminution de moitié du taux de CVAE en 2023 et une suppression totale en 2024) afin de lisser dans le temps l’impact budgétaire d’un tel allègement.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 ###### 2.3.2. S’agissant de la compensation de la suppression de la CVAE aux collectivités locales
 
@@ -2665,7 +2606,6 @@ Il convient de modifier l’article 11 de la loi n° 80-10 du 10 janvier 1980 p
 Il convient de créer l’article 1647 B sexies A du CGI relatif au calcul de la valeur ajoutée.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 65 -->
 
 Il convient d’abroger en 2024 les articles 1447-0, 1586 ter, 1586 quater, 1586 quinquies, 1586 sexies, 1586 septies, 1586 octies, 1586 nonies, 1647 C quinquies B, 1647 C quinquies C, 1679 septies et 1770 decies du CGI et l’article L335-2 du code du cinéma et de l’image animée.
 
@@ -2716,7 +2656,6 @@ La suppression progressive en deux ans de la CVAE et l’ajustement corrélatif 
 Toutes les entreprises qui sont aujourd’hui effectivement imposées au titre de la CVAE constateront une baisse de leur pression fiscale, y compris celles qui sont redevables de la cotisation minimum, quelle que soit leur taille. La CVAE baissera de moitié en 2023 et sera totalement supprimée en 2024. La suppression de la CVAE pour toutes les entreprises redevables de cet impôt correspond à un allègement des prélèvements obligatoires de l’ordre de 8,9  Md€, avant effet IR/IS. Ce montant, propre à l’extinction progressive de la CVAE sur deux années, tient compte de la prévision dynamique de cet impôt.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 Ainsi, environ 530 000 entreprises redevables d’une cotisation de CVAE non nulle seraient effectivement bénéficiaires de la suppression de cet impôt.
 
@@ -2773,7 +2712,6 @@ L’attribution aux régions, à compter de 2023, d’une dotation budgétaire 
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 67 -->
 
 ##### 4.3. Description synthétique de la méthode d’évaluation utilisée
 
@@ -2818,7 +2756,6 @@ Le disposiif de compensation proposé dans le présent article a fait l’objet 
 - Mise à jour des commentaires administratifs publiés au Bulletin officiel des finances publiques – BOFIP-impôts.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 ##### 6.2. Le cas échéant, moyens autres que budgétaires et juridiques nécessaires à la mise en place du dispositif proposé (formalités administratives, évolution de l’organisation administrative...)
 
@@ -2831,7 +2768,6 @@ La mesure est d’application pérenne.
 Le Gouvernement s’est engagé, dans la « Stratégie Nation ETI » de janvier 2022, à publier un indicateur de suivi des impôts de production payés par les entreprises (action n° 7). Un indicateur sera ainsi publié dans le rapport économique, social et financier (RESF), détaillant le montant payé par les entreprises non financières pour chacun des principaux impôts de production.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 69 -->
 
 ### ARTICLE 6 : Prorogation de la réduction des tarifs d'accise sur l'électricité
 
@@ -2868,7 +2804,6 @@ Dans sa délibération du 8 janvier 2022, la CRE proposait une évolution du 
 Constatée par décret, cette minoration de l’accise a permis de limiter la hausse des TRVe à environ  +20 % TTC (soit un gain d’environ 15 points). Conjuguée aux autres mesures prises par le Gouvernement, notamment l’augmentation du plafond du volume d’ARENH (accès régulé à la production nucléaire historique), elle a permis de respecter l’engagement pris par le Gouvernement d’une limitation à 4 % de l’augmentation des TRVe.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 L’Institut national des statistiques et des études économiques (INSEE) a indiqué que l’ensemble des mesures prises dans le cadre du bouclier tarifaire (y compris donc la baisse de l’accise) avait permis de contenir l’inflation.  Dans sa note de conjoncture du 24 juin 2022, l’INSEE indiquait que « l’effet combiné des différents dispositifs se serait élevé à 1,5 point en avril et 2,0 points en mai : en l’absence de mesures, l’inflation se serait ainsi située en mai à plus de  7 % sur un an (contre 5,2 % observé) ».
 
@@ -2897,7 +2832,6 @@ Parallèlement, à la suite de la rationalisation de la fiscalité sur l’élec
 La réforme vise à limiter la hausse des coûts de l’électricité entretenue par la guerre en Ukraine afin de préserver le pouvoir d’achat des ménages et de maintenir la compétitivité des entreprises françaises. Elle participe plus globalement à la politique de lutte contre l’inflation du Gouvernement.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 71 -->
 
 #### 2. Options possibles et nécessité de légiférer
 
@@ -2944,7 +2878,6 @@ La fiscalité des produits énergétiques et de l’électricité est encadrée 
 Les modifications qui sont apportées aux tarifs de l’accise ne sont pas de nature à la rendre non conforme puisqu’ils ne sont pas fixés en deçà des minimas européens établis par la directive.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 S’agissant du droit de la concurrence, la mesure ne constitue pas une aide d’État car, du fait de sa portée générale, elle est non sélective. Au contraire, elle conduit à suspendre certaines aides d’État lorsque, comme en 2022-2023, elle minore le tarif d’accise à un niveau tel que l’ensemble des entreprises se voient appliquées un tarif identique.
 
@@ -3007,7 +2940,6 @@ La mesure n’a pas d’impact en matière d’égalité entre les femmes et les
 La mesure n’a pas d’impact sur la stratégie d’ensemble relative aux personnes en situation de handicap.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 73 -->
 
 ###### 4.1.5. Incidences sociales (impact sur l’emploi et le marché du travail en particulier)
 
@@ -3066,7 +2998,6 @@ Sans objet.
 Sans objet.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 ##### 6.2. Le cas échéant, moyens autres que budgétaires et juridiques nécessaires à la mise en place du dispositif proposé (formalités administratives, évolution de l’organisation administrative...)
 
@@ -3077,7 +3008,6 @@ Sans objet.
 La mesure proposée s’appliquera jusqu’au 31 janvier 2024.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 75 -->
 
 ### ARTICLE 7 : Adaptation du système fiscal aux exigences de la transition énergétique
 
@@ -3128,7 +3058,6 @@ C. – L’article 278-0 bis A est ainsi rédigé :
 « Le preneur conserve l’autre exemplaire ainsi que les factures ou notes relatives aux prestations, jusqu’au 31 décembre de la cinquième année qui suit l’émission des factures.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 « Le preneur est solidairement tenu au paiement du complément de taxe si les mentions portées sur l’attestation s’avèrent inexactes de son fait. »
 
@@ -3189,7 +3118,6 @@ B. – A la dernière colonne du tableau du second alinéa de l’article L. 
 3° A la huitième ligne, le tarif : « 3,89 » est remplacé par le tarif : « 5,49 ».
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 77 -->
 
 C. – Le 2° de l’article L. 312-76 est ainsi rédigé :
 
@@ -3228,7 +3156,6 @@ B. – Il est complété par des IV, V, VI, VII, VIII et IX ainsi rédigés :
 « Cette convention prévoit l’obligation de l’établissement de crédit ou de la société de financement d’informer l’emprunteur, dans l’offre et le contrat de prêt sans intérêt, du montant de la réduction d’impôt correspondante.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 « IX. – Le bénéfice des dispositions du I est subordonné au respect du règlement (UE) n° 1407/2013 de la Commission du 18 décembre 2013, relatif à l’application des articles 107 et 108 du traité sur le fonctionnement de l’Union européenne aux aides de minimis. »
 
@@ -3259,7 +3186,6 @@ F. - Le A du II entre en vigueur le 1er janvier 2024.
 G. - Le 3° du H, le 2° du I du I et le B du II entrent en vigueur le 1er janvier 2025.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 79 -->
 
 ## Évaluation préalable de l’article
 
@@ -3298,7 +3224,6 @@ Par ailleurs, pour les logements faisant l’objet d’une décision d’octroi 
 - vingt-cinq ans pour les constructions bénéficiant de l’exonération prévue au I de l’article 1384 A du CGI, pour les acquisitions de logements sociaux relevant de l’exonération prévue à l’article 1384 C du CGI et pour les constructions, acquisitions, aménagements de structures d’urgence ou d’hébergement temporaire mentionnées bénéficiant de l’exonération prévue à l’article 1384 D du CGI ;
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 - trente ans pour les constructions de logements sociaux répondant aux critères de qualité environnementale prévus au I bis de l’article 1384 A du CGI.
 
@@ -3337,7 +3262,6 @@ Ces tarifs réduits ne s’appliquent qu’aux entreprises intensives en énergi
 En revanche, ces tarifs réduits ne concernent pas les produits destinés à certains procédés industriels et chimiques qualifiés de « double usage » (utilisation à la fois en tant que matière première et en tant que source d’énergie, notamment la réduction chimique, l’électrolyse et les procédés métallurgiques) ou aux procédés minéralogiques, lesquels bénéficient de tarifs nuls (article L. 312-65 du CIBS).
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 81 -->
 
 <!-- tableau id=p081-t128 pages=81 -->
 - **Titre** : Les tarifs applicables aux charbons sont les suivants :
@@ -3378,7 +3302,6 @@ La dernière modification de cet article résulte de l’article 10 de la loi  
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 ###### 1.2.3. Prorogation de l’exonération de TFPB en faveur des logements sociaux conditionnée au respect d’exigences environnementales
 
@@ -3409,7 +3332,6 @@ La durée de l’exonération prévue aux articles 1384 C4 et 1384 D du CGI5 r
 L’ordonnance n° 2022-883 du 14 juin 2022 relative au transfert à la direction générale des finances publiques (DGFiP) de la gestion de la taxe d’aménagement et de la part logement de la redevance d’archéologie préventive a été prise en application du V de l’article 155 de la loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021, afin d’organiser le transfert de la gestion de la taxe d’aménagement et de la composante logement de la redevance d’archéologie préventive des services déconcentrés du ministre de la transition écologique à ceux de la DGFiP, qui n’en assurent aujourd’hui que le recouvrement.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 83 -->
 
 Cette ordonnance a permis la codification des dispositions relatives aux taxes d’urbanisme dans le CGI et le livre des procédures fiscales (LPF), comme la quasi-totalité des impôts gérés par la DGFIP, tout en conduisant un travail de simplification et d’harmonisation normative. La taxe d’aménagement a ainsi été codifiée aux articles 1635  quater D à 1635 quater T du CGI.
 
@@ -3442,7 +3364,6 @@ L’article 42 septies du CGI ne permet pas l’étalement des aides octroyée
 Le maintien de la définition actuelle du périmètre des travaux de rénovation énergétique des logements éligibles au taux réduit de TVA de 5,5 % s’avère peu lisible pour les opérateurs. Il apparaît, par ailleurs, obsolète au regard de l’évolution récente d’autres dispositifs de soutien à la transition énergétique (comme l’éco-PTZ), dans la mesure où il est adossé au dispositif du CITE, qui a été supprimé au 31 décembre 2020. Les travaux éligibles ne peuvent ainsi plus être mis à jour en cohérence avec l’évolution de la réglementation environnementale.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 Il permet, enfin, à l’installation d’équipements utilisant des énergies fossiles de bénéficier d’un taux réduit de TVA, ce qui est en contradiction avec les orientations définies par la Stratégie Nationale Bas Carbone (SNBC).
 
@@ -3471,7 +3392,6 @@ Par ailleurs, le montant de la valeur forfaitaire s’appliquant aux aires de st
 Dans un objectif de lutte contre l’artificialisation des sols, il est donc proposé de procéder à l’actualisation, non effectuée depuis 2011, des seules valeurs forfaitaires visées au 6° de l’article 1635 quater J et à l’article 1635 quater K du CGI (emplacements de stationnement à ciel ouvert). Compte tenu de la forte consommation d’espaces au sol de ces emplacements et de leur contribution à l’étalement urbain et à une imperméabilisation accrue des sols, il est proposé d’actualiser les valeurs forfaitaires au-delà d’un seul rattrapage sur l’ICC depuis 2011 (soit +25 %), en lissant néanmoins sur deux ans les effets de cette actualisation pour en modérer l’impact pour les redevables.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 85 -->
 
 ###### 1.3.5. Rationalisation des tarifs d’accise sur les charbons consommés pour les besoins des activités intensives en énergie
 
@@ -3504,7 +3424,6 @@ Il s’agit de clarifier le champ du taux réduit de TVA applicable aux travaux 
 La définition des travaux éligibles et des critères techniques requis pour le bénéfice du taux réduit de la TVA à 5,5  % sera précisée par arrêté. Celui-ci devrait s’appuyer utilement sur le référentiel des travaux susceptibles de bénéficier du dispositif de crédit d’impôt pour l’éco-PTZ prévu à l’article 244 quater U du CGI.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 ###### 1.4.3. Prorogation de l’exonération de TFPB en faveur des logements sociaux conditionnée au respect d’exigences environnementales
 
@@ -3547,7 +3466,6 @@ Il s’agit de sécuriser juridiquement le dispositif au regard du droit interne
 Option n° 1    : maintenir le champ actuel du dispositif prévu à l’article 42 septies du CGI.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 87 -->
 
 Option n° 2    : étendre le bénéfice de l’étalement aux sommes versées à des entreprises dans le cadre du dispositif des certificats d’économie d’énergie par les entreprises qui sont soumises aux obligations des articles L. 221-1 à L. 221-13 du code de l’énergie au titre de la création ou de l’acquisition d’immobilisations déterminées.
 
@@ -3598,7 +3516,6 @@ Option n° 1    : en l’état actuel du droit, une aide versée dans le cadre 
 Option n° 2    : l’extension du dispositif d’étalement aux sommes versées à des entreprises dans le cadre du dispositif des certificats d’économie d’énergie prévu par les articles L. 221-1 à L. 221-13 du code de l’énergie au titre de la création ou de l’acquisition d’immobilisations déterminées permet d’éviter ce ressaut d’imposition et ainsi de favoriser l’investissement dans la transition énergétique.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 ###### 2.2.2. Rationalisation du champ des travaux de rénovation énergétique éligibles au taux réduit de TVA de 5,5 %
 
@@ -3645,7 +3562,6 @@ Option n° 2      :  cette option permet de rendre le dispositif applicable en 
 L’option n° 2   est privilégiée. En effet, l’étalement de l’imposition des sommes versées dans le cadre du dispositif des certificats d’économie d’énergie permettra son développement et au-delà, celui des investissements relatifs à la transition énergétique. Par ailleurs, un tel mécanisme n’aboutit pas à la création d’un avantage fiscal définitif, mais simplement au lissage de l’imposition, l’aide demeurant imposable.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 89 -->
 
 Le recours à ce dispositif constituant un choix de gestion des entreprises bénéficiaires, celles qui le souhaitent pourront demeurer immédiatement imposables sur les aides perçues au titre de leur année de perception.
 
@@ -3692,7 +3608,6 @@ La mesure proposée affecte les ressources de l’État et se rattache donc à l
 La mesure proposée complète les dispositions de l’article 42 septies du CGI.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 ###### 3.2.2. Rationalisation du champ des travaux de rénovation énergétique éligibles au taux réduit de TVA de 5,5 %
 
@@ -3745,7 +3660,6 @@ La disposition est compatible avec le droit européen en vigueur, notamment avec
 Cette mesure ne vise pas à transposer en droit français des normes juridiques européennes. Elle est compatible avec le droit européen en vigueur ou en cours d’élaboration.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 91 -->
 
 ###### 3.3.5. Rationalisation des tarifs d’accise sur les charbons consommés pour les besoins des activités intensives en énergie
 
@@ -3784,7 +3698,6 @@ L’actualisation des critères de performance énergétique et de qualité envi
 L’exonération facultative de taxe d’aménagement pour les constructions réalisées après dépollution, ne rentrera en vigueur qu’au 1er janvier 2024. En effet, en raison du transfert de la gestion de la taxe d’aménagement à la DGFIP qui doit intervenir le 1er septembre 2022, les évolutions proposées viendraient complexifier la gestion de la taxe d’aménagement et son transfert. Elles nécessiteraient d’aménager le parcours usager de la télédéclaration des taxes d’urbanisme. Or, les formulaires sont déjà spécifiés et les travaux de développement engagés. Toute modification des règles d’assiette pendant la phase du transfert de la gestion de la taxe d’aménagement à la DGFIP aurait nécessairement un impact sur les étapes d’avancement du transfert.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 Les dispositions relatives à la revalorisation progressive des valeurs forfaitaires des aires de stationnement extérieur entrera en vigueur à compter du 1er janvier 2023 pour la première moitié de l’augmentation puis à compter du 1er janvier 2024 pour la seconde moitié de l’augmentation.
 
@@ -3853,7 +3766,6 @@ S’agissant de la rationalisation du champ des travaux de rénovation énergét
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 93 -->
 
 S’agissant des autres dispositions du présent article
 
@@ -3900,7 +3812,6 @@ Par ailleurs, les évolutions proposées permettront de rendre les niveaux de fi
 Enfin, l’avantage procuré aux personnes physiques et morales éligibles au PTZ-m par l’octroi de prêts ne portant pas intérêt permettra, d’une part, de faciliter ou d’inciter à l’acquisition de véhicules propres et légers par ces contribuables. D’autre part, la mesure permettra de stimuler le marché de l’automobile dans les ZFE-m, tout en participant à la politique de réduction de la pollution atmosphérique poursuivie dans ces zones urbaines.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 ###### 4.1.2. Coûts et bénéfices financiers pour chaque catégorie de personnes physiques et morales concernée
 
@@ -3939,7 +3850,6 @@ Ces dispositifs permettent d’accompagner les entreprises en complément des ha
 L’impact de la mesure en termes de pourcentage de variation du prix serait de l’ordre de 7,5  % pour les entreprises bénéficiant de taux réduits sous ETS.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 95 -->
 
 <!-- tableau id=p095-t134 pages=95 -->
 - **Titre** : Impact de la hausse de l’accise en termes de gain budgétaire et d’impact sur le prix unitaire TTC
@@ -3979,7 +3889,6 @@ Les présentes dispositions n’ont pas d’impact sur la stratégie d’ensembl
 Les présentes dispositions n’ont pas d’incidences sur l’emploi et le marché du travail, à l’exception de la prorogation de l’exonération de TFPB des logements sociaux qui permet, à travers le développement du parc logement locatif social, de faciliter l’accès au logement des ménages les plus modestes, principalement dans les zones géographiques se caractérisant par un déséquilibre important entre l’offre et la demande de logements, entraînant des difficultés d’accès au logement sur le parc locatif existant.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 ###### 4.1.6. Incidences environnementales
 
@@ -4020,7 +3929,6 @@ L’extension du bénéfice de l’article 42 septies du CGI aux sommes versée
 Faute de données disponibles, la rationalisation du champ des travaux de rénovation énergétique éligibles au taux réduit de TVA de 5,5 % présente une incidence budgétaire non chiffrable. Pour mémoire, le coût du taux réduit de TVA de 5,5 % pour les travaux d’amélioration de la qualité énergétique des locaux à usage d’habitation achevés depuis plus de deux ans ainsi que sur les travaux induits qui leur sont indissociablement liés, est estimé à 2  Md€ en 2023 (dépense fiscale n° 730223 – source Tome II des Voies et moyens annexé au PLF 2023).
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 97 -->
 
 ###### 4.3.3. Prorogation de l’exonération de TFPB en faveur des logements sociaux conditionnée au respect d’exigences environnementales
 
@@ -4063,7 +3971,6 @@ L’ajustement du PTZ-m nécessite un décret d’application.
 La mesure de réévaluation de la valeur forfaitaire des aires de stationnement extérieur ainsi que l’exonération facultative de taxe d’aménagement nécessitent une évolution des outils de liquidation et du système d’information de la DGFIP qui récupère la gestion de la taxe d’aménagement à compter du 1 er septembre 2022. Compte tenu des délais de développement informatique, qui ne pourront commencer qu’après le vote de la mesure, il est proposé une entrée en vigueur de la revalorisation de la valeur forfaitaire (option n° 1) au 1er janvier 2023, suivie d’une revalorisation annuelle au 1er janvier 2024.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 ##### 6.3. Modalités de suivi de la disposition (durée d’application, évaluation)
 
@@ -4072,7 +3979,6 @@ Concernant la prorogation de l’exonération de TFPB des logements sociaux, la 
 Les modifications de l’article 107 de la loi « climat et résilience » s’appliquent au dispositif du PTZ-m pour toute la durée de l’expérimentation prévue du 1er janvier 2023 au 31 décembre 2024.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 99 -->
 
 ### ARTICLE 8 : Renforcement des incitations fiscales à l'utilisation d'énergie renouvelable dans les transports
 
@@ -4131,7 +4037,6 @@ En France, le principal levier fiscal permettant l’atteinte de cet objectif es
 La TIRUERT se distingue de la fraction perçue en métropole sur les produits énergétiques, autres que les gaz naturels et les charbons de l’accise sur les énergies (anciennement taxe intérieure de consommation sur les produits énergétiques - TICPE) en ce qu’elle tient compte du contenu réel en énergie renouvelable et de la qualité environnementale des produits, assurant ainsi les débouchés économiques de la production d’énergie renouvelable, notamment celle d’origine agricole.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 ##### 1.2. Description des dispositifs juridiques en vigueur et date de leur dernière modification
 
@@ -4160,7 +4065,6 @@ Les principales évolutions intervenues depuis 2017 sont les suivantes :
 - depuis le 1er janvier 2022 : introduction d’un objectif pour les carburéacteurs, prise en compte de l’électricité délivrée par les bornes de recharge publiques, réserve d’une fraction de l’avantage fiscal aux matières premières avancées (1 % dans les essences et 0,2 % dans les gazoles) et exclusion totale des produits à base de soja ;
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 101 -->
 
 - à compter du 1er janvier 2023 : pour les filières essences et gazoles, éligibilité à l’avantage fiscal de l’hydrogène d’origine renouvelable utilisé pour les besoins du raffinage en France (avec une comptabilisation au double de sa valeur comme pour les matières premières avancées).
 
@@ -4205,7 +4109,6 @@ Option n° 1    : dans le contexte de lutte contre le dérèglement climatique,
 Option n° 2    : outre l’intérêt de l’option n° 1, elle permet d’inciter au recours aux matières premières avancées en conformité avec les objectifs fixés par la programmation pluriannuelle de l’énergie (PPE). La PPE établit en effet pour 2028, après double comptage, les objectifs d’incorporation de biocarburants avancés à 3,8  % (soit 1,9 % x 2) pour les essences et 2,8 % (soit 1,4 % x 2) pour les gazoles. Elle est aussi conforme au droit européen, puisque le recours aux biocarburants de première génération est déjà plafonné au maximum permis par la norme européenne  (7 %). Elle permet de plus, en conformité avec la norme européenne, de valoriser davantage la filière des huiles usagées en portant leur part maximale à 1,1 %.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 ##### 2.3. Raisons ayant présidé au choix de l’option proposée
 
@@ -4260,7 +4163,6 @@ Par ailleurs, le 2 de l’article premier de la directive 2008/118/CE du Conse
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 103 -->
 
 #### 4. Impact de la disposition envisagée
 
@@ -4327,7 +4229,6 @@ Aucune consultation facultative n’est nécessaire.
 Néant.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 ##### 6.2. Le cas échéant, moyens autres que budgétaires et juridiques nécessaires à la mise en place du dispositif proposé (formalités administratives, évolution de l’organisation administrative...)
 
@@ -4338,7 +4239,6 @@ Néant.
 Néant.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 105 -->
 
 ### ARTICLE 9 : Suppression de dépenses fiscales inefficientes
 
@@ -4387,7 +4287,6 @@ III. – Le 14° bis de l’article L. 412-8 du code de la sécurité soc
 « 14° bis Les contribuables fiscalement domiciliés en France au sens de l’article 4 B du code général des impôts au titre de l’aide bénévole qu’ils apportent au repreneur de leur entreprise industrielle, commerciale, artisanale, agricole ou libérale, lorsque la reprise porte sur une entreprise individuelle ou sur la majorité des parts ou actions d’une société ; ».
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 ## Évaluation préalable de l’article
 
@@ -4430,7 +4329,6 @@ Ce dispositif, prévu par l’article 200 octies du code général des impôt
 Ce dispositif, prévu par l’article 199 quatervicies du CGI, permet aux contribuables de bénéficier d’une réduction d’impôt en faveur des souscriptions en numéraire au capital de sociétés ayant pour activité le financement de la pêche artisanale, pour les sommes effectivement versées entre le 1er janvier 2009 et le 31 décembre 2011. La réduction d’impôt est égale à 36 % des sommes effectivement versées à compter de l’imposition des revenus de l’année  2011. Les sommes versées sont retenues dans la limite annuelle de 25 % du revenu net global et de 19 000 € pour les contribuables célibataires, veufs ou divorcés ou de 38 000 € pour les contribuables mariés soumis à imposition commune. Lorsque tout ou partie des actions ou parts ayant donné lieu à la réduction est cédé avant le  31 décembre de la cinquième année suivant celle de la souscription, il est pratiqué au titre de l’année de la cession une reprise des réductions d’impôt. Cette disposition s’applique au plus tard au titre de l’imposition des revenus de l’année 2016.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 107 -->
 
 ###### 1.1.2.3. Étalement des plus-values à court terme réalisées par les entreprises de pêche maritime lors de la cession de navires de pêche ou de parts de copropriété de tels navires avant le 31 décembre 2010 (dépense fiscale n° 230509)
 
@@ -4457,7 +4355,6 @@ Ce dispositif, prévu par l’article 200 octies du CGI, a été créé par l
 La dernière modification substantielle du dispositif a été apportée par l’article 69 de la loi n° 2008-776 du 4 août 2008 de modernisation de l’économie. Celui-ci précise notamment que, pour bénéficier de la réduction d’impôt, la compétence du tuteur doit être agréée par un réseau d’appui à la création et au développement des entreprises ou par une maison de l’emploi.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 ###### 1.2.2. Réduction d’impôt au titre des souscriptions en numéraire au capital d’une société agréée de financement de la pêche artisanale (SOFIPECHE) (dépense fiscale n° 110255)
 
@@ -4496,7 +4393,6 @@ Dès 2017, le Gouvernement a engagé un travail de rationalisation des dépense
 - la suppression de dix-neuf dépenses fiscales supplémentaires en loi de finances pour 2019 (article 30 de la loi n° 2018-1317 du 28 décembre 2018 de finances pour 2019, d’initiative parlementaire) ;
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 109 -->
 
 - la suppression de onze dépenses fiscales et la limitation dans le temps de dix dépenses fiscales en loi de finances pour 2020 (articles 16, 21, 29, 60 et 136 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020) ;
 
@@ -4562,7 +4458,6 @@ Par ailleurs, conformément à la démarche visant à limiter l’application da
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 <!-- tableau id=p110-t605 pages=110-112 -->
 - **Titre** : Dépenses fiscales supprimées, bornées ou sur lesquelles un rapport a été prévu en loi de finances pour 2020 :
@@ -4619,7 +4514,6 @@ Par ailleurs, conformément à la démarche visant à limiter l’application da
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 <!-- tableau id=p112-t451 pages=112 -->
 - **Titre** : Dépenses fiscales supprimées, bornées ou sur lesquelles un rapport a été prévu en loi de finances pour 2021 :
@@ -4667,7 +4561,6 @@ Par ailleurs, conformément à la démarche visant à limiter l’application da
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 113 -->
 
 Dans la continuité des années précédentes, le Gouvernement propose dans le présent article d’abroger six dispositifs devenus sans objet ou inefficients.
 
@@ -4682,7 +4575,6 @@ Ce dispositif s’appliquait au plus tard au titre de l’imposition des revenus
 Ce dispositif s’appliquait au plus tard au titre de l’imposition des revenus de l’année 2016. Cette dépense fiscale n’a plus d’incidence budgétaire depuis 2012. Il convient donc de la supprimer du CGI, à des fins de simplification et de clarté de la norme fiscale.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 ###### 1.3.2.3. Étalement des plus-values à court terme réalisées par les entreprises de pêche maritime lors de la cession de navires de pêche ou de parts de copropriété de tels navires avant le 31 décembre 2010 (dépense fiscale n° 230509)
 
@@ -4733,7 +4625,6 @@ L’article 34 de la loi organique n° 2001-692 du 1er août 2001 relat
 Les dispositions proposées affectent les ressources de l’État et se rattachent ainsi à la première partie de la loi de finances.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 115 -->
 
 ##### 3.2. Liste des dispositions (législatives et réglementaires) à créer, à modifier ou à abroger
 
@@ -4798,7 +4689,6 @@ Aucune disposition relative à l’entrée en vigueur de cette mesure n’est n�
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 #### 4. Impact de la disposition envisagée
 
@@ -4873,7 +4763,6 @@ Aucun moyen autre que budgétaire et juridique n’est nécessaire à la mise en
 La disposition est d’application pérenne et ne requiert aucun suivi particulier.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 117 -->
 
 ### ARTICLE 10 : Mise en œuvre du transfert du recouvrement de certaines impositions et amendes à la DGFiP
 
@@ -4924,7 +4813,6 @@ e) L’avant-dernier alinéa est ainsi rédigé :
 « La taxe est exigible à la fin du mois au cours duquel intervient le premier jour d’activité professionnelle en France du travailleur étranger ou du salarié détaché. » ;
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 2° Après l’article L. 436-10 sont insérés des articles L. 436-11 à L. 436-13 ainsi rédigés :
 
@@ -4977,7 +4865,6 @@ B. – Le code des douanes est ainsi modifié :
 « g) Toute infraction aux mesures de suivi et de gestion applicables aux produits soumis à l’accise sur les énergies en application de l’article L. 312-2 du code des impositions sur les biens et services, autres que les charbons, les gaz naturels et l’électricité, ayant pour résultat de faire bénéficier indûment son auteur d’une exemption ou d’un tarif inférieur à celui qui est applicable ; »
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 119 -->
 
 3° À l’article 427 :
 
@@ -5028,7 +4915,6 @@ Cette démarche se traduit essentiellement par des transferts de compétences au
 - au 1er janvier 2022, la TVA à l’importation, l’accise sur l’électricité (et la taxe départementale sur la consommation finale d’électricité), l’accise sur les gaz naturels, l’accise sur les charbons et la taxe annuelle sur les engins maritimes à usage personnel, la taxe sur les produits phytosanitaires ;
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 - au 1er janvier 2023, les amendes autres que de nature fiscale prononcées par la DGDDI, les taxes communales sur la consommation finale d’électricité et les taxes recouvrées par le Centre national du cinéma et de l’image animée (CNC) et par le fonds de garantie des victimes d’actes de terrorisme et d’autres infractions (FGTI) ;
 
@@ -5059,7 +4945,6 @@ L’article 184 de la loi n° 2019-1479 du 28 décembre 2019 de finances po
 L’article 54 de la loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021 a mis en œuvre le transfert de l’accise sur l’électricité, dans le cadre d’une réforme plus globale visant à intégrer les taxes locales sur l’électricité dans cette accise. L’article 55 de cette même loi a mis en œuvre le transfert de la taxe annuelle sur les véhicules de transport de marchandises dans le cadre d’une réforme plus globale de rationalisation des taxes annuelles sur les véhicules terrestres à moteur. L’article 161 de cette même loi a complété l’article 184 mentionné ci-dessus afin d’étendre les transferts à l’accise sur les produits énergétiques (ainsi qu’à la taxe incitative relative à l’utilisation d’énergie renouvelable dans les transports, dite TIRUERT) et aux accises sur les alcools et sur les tabacs. L’entrée en vigueur prévue était le 1er janvier 2024 et, pour les alcools et tabacs, le transfert était limité au recouvrement.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 121 -->
 
 L’article 10 de la loi n° 2021-1549 du 1er décembre 2021 de finances rectificative pour 2021 a prolongé l’habilitation à légiférer par ordonnance prévue à l’article 184 mentionné ci-dessus jusqu’au 31 décembre 2021 afin de tenir compte des retards pris dans les travaux compte tenu de la gestion de la crise sanitaire.
 
@@ -5094,7 +4979,6 @@ Le transfert à la DGFiP de l’accise sur les produits énergétiques et de la
 Au regard des enjeux financiers, la sécurisation de ce transfert appelle tant des développements informatiques importants qu’un accompagnement des redevables concernés. Le transfert nécessite également que certains opérateurs adaptent leur système d’information. Le délai nécessaire à ces travaux d’accompagnement et de développement est estimé à deux ans.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 La démarche présidant aux transferts poursuivant notamment un objectif de rationalisation et de simplification pour les redevables comme pour l’administration, la réingénierie des processus est indispensable et nécessite de poursuivre le dialogue avec les professionnels pour les inclure encore davantage comme partie prenante dans le transfert.
 
@@ -5137,7 +5021,6 @@ La date du transfert, aujourd’hui prévue au 1er janvier 2023, est reporté
 Des travaux complémentaires ont été conduits par la DGDDI et la DGFiP afin d’approfondir les propositions formulées par l’IGF dans son rapport sur la TICPE remis en décembre 2021. Il en résulte un schéma de gestion et de contrôle de la taxe qui établit une ligne de partage claire entre missions fiscales et douanières, ces dernières devant continuer à relever des agents de la DGDDI : il s’agit de la compétence en matière de suivi des produits et de gestion des opérateurs.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 123 -->
 
 La répartition des tâches entre les deux administrations reposera ainsi sur une séparation entre, d’une part, les activités sous régime suspensif avant la mise à la consommation et, d’autre part, l’assiette, les déclarations et les paiements à partir de la mise à la consommation.
 
@@ -5156,7 +5039,6 @@ D’un bout à l’autre de la chaîne, des contrôles en complémentarité sont
 - la DGFiP participera à différents niveaux au dispositif de contrôle mis en place, par des actions relevant de la gestion et d’autres du contrôle fiscal proprement dit. Un contrôle documentaire facilitera le suivi des déclarations, des paiements et des remboursements. Le contrôle fiscal s’exercera, quant à lui, notamment sur la base d’éléments de comptabilité physique et financière mis à sa disposition par la DGDDI. La programmation des contrôles pourra également s’appuyer, pour l’identification des opérateurs à risque, sur les contrôles positifs réalisés par la DGDDI en phase suspensive, ainsi que sur les analyses de risque réalisées par l’exploitation massive de données.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 Les modalités de coopération et d’échange d’informations seront régies par un protocole.
 
@@ -5199,7 +5081,6 @@ Option n° 2    : décaler le transfert d’une année et maintenir une compét
 Option n° 1    : maintenir le transfert des taxes collectées par le FGTI à la DGFiP dès 2023.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 125 -->
 
 Option n° 2    : conditionner le transfert des taxes collectées par le FGTI à la dématérialisation de la TSCA.
 
@@ -5246,7 +5127,6 @@ Option n° 2    : cette option implique de maintenir la constatation et la liqu
 L’option n° 2   est retenue car elle permet de sécuriser les modalités techniques et opérationnelles du transfert prévu par le législateur.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 ##### S’agissant de l’accise sur les produits énergétiques, de la TIRUERT et de la rémunération due au titre du stockage stratégique des produits pétroliers
 
@@ -5285,7 +5165,6 @@ Elle modifie également le code des douanes, le CIBS, l’ordonnance n° 2021-
 Cet article ne vise pas à transposer en droit français des normes juridiques européennes ; si les accises sur les énergies, alcools et tabacs sont harmonisées au niveau européen, le droit de l’Union européenne renvoie à la compétence de chaque État membre pour les aspects opérationnels ou afférents au contrôle et au contentieux. Il est par ailleurs compatible avec le droit européen en vigueur.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 127 -->
 
 ##### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
@@ -5348,7 +5227,6 @@ Le présent article n’a aucune incidence environnementale.
 Le présent article n’a aucune incidence sur la jeunesse.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 ##### 4.2. Évaluation des conséquences pour les administrations publiques concernées
 
@@ -5401,7 +5279,6 @@ Une adaptation du formulaire annexé à la déclaration de la TVA sera nécessa
 Le dispositif prévu par cet article est pérenne.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 129 -->
 
 ### ARTICLE 11 : Relèvement du taux de la contribution additionnelle aux primes ou cotisations afférentes aux conventions d'assurance applicable aux exploitations agricoles
 
@@ -5444,7 +5321,6 @@ La réforme du dispositif assurantiel telle que prévue par la loi n° 2022-298
 Le doublement du taux de contribution additionnelle contribuera au financement de la réforme des outils de gestion des risques climatiques dans le secteur agricole, dans le cadre de laquelle le Gouvernement s’est engagé à mobiliser jusqu’à 600 millions d’euros par an . La détermination d’une telle enveloppe limitative permettra également de répondre aux besoins de visibilité des acteurs économiques.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 #### 2. Options possibles et nécessité de légiférer
 
@@ -5507,7 +5383,6 @@ Les dispositions relatives à la contribution additionnelle ne sont pas applicab
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 131 -->
 
 #### 4. Impact de la disposition envisagée
 
@@ -5560,7 +5435,6 @@ Augmentation de 60 M€ dans la mesure où il est procédé au doublement du pl
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 ##### 4.3. Description synthétique de la méthode d’évaluation utilisée
 
@@ -5591,7 +5465,6 @@ Modification du paramétrage à réaliser par les services fiscaux concernant le
 Pérenne.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 133 -->
 
 ### ARTICLE 12 : Fixation pour 2023 de la dotation globale de fonctionnement (DGF) et des variables d'ajustement
 
@@ -5636,7 +5509,6 @@ Les recettes réelles de fonctionnement mentionnées au premier alinéa du prés
 Pour les communes et les établissements publics de coopération intercommunale, ces recettes sont également minorées du produit des mises à disposition de personnel facturées dans le cadre de mutualisation de services entre l’établissement public de coopération intercommunale à fiscalité propre et ses communes membres, tel que constaté dans les comptes de gestion afférents à l’année 2021. Pour les communes situées sur le territoire de la Métropole du Grand Paris, ces recettes sont en outre minorées des recettes reversées au titre des contributions au fonds de compensation des charges territoriales, telles que constatées dans les comptes de gestion afférents à l’année 2021. Pour la métropole de Lyon, ces recettes sont affectées d’un coefficient de 44,55 % ou de 55,45 % selon que la minoration porte sur une dotation versée, respectivement, au titre de ses compétences intercommunales ou départementales. Pour la collectivité territoriale de Guyane, ces recettes sont affectées d’un coefficient de 79,82  % ou de 20,18 % selon que la minoration porte sur une dotation versée, respectivement, au titre de ses compétences départementales ou régionales. Pour la collectivité territoriale de Martinique, ces recettes sont affectées d’un coefficient de 81,58 % ou de 18,42 % selon que la minoration porte sur une dotation versée, respectivement, au titre de ses compétences départementales ou régionales. Pour la collectivité de Corse, ces recettes sont affectées d’un coefficient de 43,44 % ou de 56,56 % selon que la minoration porte sur une dotation versée, respectivement, au titre de ses compétences départementales ou régionales.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 ## Évaluation préalable de l’article
 
@@ -5671,7 +5543,6 @@ Depuis 2011, le montant global de DGF est fixé chaque année en loi de finances
 D’une manière générale, les compensations d’exonérations, composantes des variables d’ajustement, sont des allocations annuelles versées par l’État aux collectivités territoriales pour compenser les pertes de recettes fiscales entraînées par les exonérations et allègements de bases institués par la loi. Le mécanisme de compensation dépend de décisions nationales : une fois instituée, la collectivité ne dispose plus d’un pouvoir direct sur l’évolution de cette recette dans son budget. En particulier, les variations de taux décidées par les collectivités ne sont pas prises en charge par l’État, mais le montant de la recette reste lié au montant des ressources fiscales que percevait la collectivité avant l’exonération ou au montant qu’elle aurait perçu au titre des nouveaux impôts économiques locaux créés lors de la réforme de la fiscalité directe locale.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 135 -->
 
 Ainsi, l’exonération sort le contribuable du rôle ou de son obligation d’auto-liquidation. À la différence des dégrèvements, elle exonère son bénéficiaire de l’impôt concerné et par conséquent rend inutile le calcul de ce dernier. Les exonérations peuvent être décidées soit par l’État, soit par les collectivités territoriales.
 
@@ -5704,7 +5575,6 @@ En 2023, le montant de la DGF doit tenir compte des mouvements suivants :
 - une minoration de la DGF des départements qui rejoindront l’expérimentation de recentralisation du RSA en 2023. Son montant ne sera pas connu avant l’adoption de la loi de finances ;
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 - S’agissant des variables d’ajustement :
 
@@ -5751,7 +5621,6 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 Il est, par ailleurs, compatible avec le droit européen en vigueur ou en cours d’élaboration.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 137 -->
 
 ##### 3.4 Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
@@ -5788,7 +5657,6 @@ Cette mesure n’a pas d’impact environnemental direct.
 Cette mesure n’a pas d’impact direct sur la jeunesse.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 ##### 4.2 Évaluation des conséquences pour les administrations publiques concernées
 
@@ -5833,7 +5701,6 @@ Le dispositif proposé ne requiert pas de moyens particuliers pour sa mise en œ
 La présente mesure fera l’objet d’un suivi dans le cadre de l’annexe au projet de loi de finances relative aux transferts financiers de l’État aux collectivités territoriales.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 139 -->
 
 ### ARTICLE 13 : Réforme du dispositif de remboursement des frais de garde, du dispositif de compensation des frais de protection fonctionnelle des élus et de la dotation particulière relative aux conditions d’exercice des mandats locaux
 
@@ -5878,7 +5745,6 @@ Le dispositif de remboursement par les communes des frais de garde d’enfants o
 Le dispositif de compensation des frais engagés par les communes de moins de 3 500 habitants pour la souscription de contrats d’assurance visant à couvrir les coûts liés à l’obligation de protection fonctionnelle à l’égard du maire et des élus est entré en vigueur en gestion 2020, avec le versement de 3 M€ de crédits, dont le montant est resté stable en loi de finances pour 2022. Actuellement, ce sont environ 32 000 communes qui perçoivent cette compensation forfaitaire, versée par les préfectures de département. La répartition des attributions individuelles est calculée au regard d’un barème fixé par décret.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 La dotation particulière relative aux conditions d’exercice des mandats locaux (DPEL) est destinée à compenser des charges liées à l’exercice des mandats locaux et représente annuellement un montant d’environ 100,6 M€.
 
@@ -5899,7 +5765,6 @@ Près de trois ans après l’adoption de la loi du 27 décembre 2019 « Engage
 Le dispositif des frais de garde des élus locaux fait en effet actuellement l’objet d’un important non-recours de la part des communes éligibles, malgré des notes d’informations transmises aux préfectures et une campagne de communication auprès des associations d’élus. En outre, en plus des crédits d’intervention non intégralement mobilisés, des frais de gestion sont payés annuellement à l’ASP pour en assurer la gestion. Le faible nombre de demandes pourrait être imputé à la complexité des demandes de remboursement à réaliser par les communes ou à la méconnaissance du dispositif malgré les campagnes d’information.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 141 -->
 
 Le dispositif de compensation des frais relatifs à la protection fonctionnelle représente un volume très important de saisies manuelles par les préfectures pour la création d’engagements juridiques, ce qui pèse fortement sur leur charge de travail, pour des montants de subventions individuelles relativement peu élevés allant de 72 à 134 euros.
 
@@ -5930,7 +5795,6 @@ Dans l’option 2 le coût du dispositif de remboursement des frais de garde des
 L’intégration des deux dispositifs de compensation dans la DPEL permettrait de mieux atteindre les objectifs fixés par la loi « Engagement et proximité » de 2019 les concernant, avec une mobilisation optimale de ces dotations tout en diminuant leur coût de gestion.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 #### 3. Dispositif juridique
 
@@ -5993,7 +5857,6 @@ Le dispositif proposé prévoit une augmentation de la DPEL avec l’intégratio
 Cette mesure n’a pas d’impact direct en termes d’égalité entre les femmes et les hommes.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 143 -->
 
 ###### 4.1.4. Impact sur la stratégie d’ensemble relative aux personnes en situation de handicap (domaines, moyens à prévoir pour leur mise en œuvre…)
 
@@ -6042,7 +5905,6 @@ Les évolutions du dispositif de remboursement des frais de garde des élus loca
 La convention de mandat relative à la gestion du dispositif d’aide aux communes pour les frais de garde des élus locaux signée entre la DGCL et l’ASP devra être résiliée. La convention actuellement en vigueur prévoit qu’elle peut être résiliée par l’une des parties dans un délai de 6 mois suivant l’envoi d’une lettre recommandée avec accusé de réception. 6.3. Modalités de suivi de la disposition (durée d’application, évaluation) La présente mesure fera l’objet d’un suivi au titre des PSR.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 ### ARTICLE 15 : Dispositions relatives à l'affectation de ressources à des tiers
 
@@ -6162,7 +6024,6 @@ I. - Le produit des impositions instituées par les dispositions mentionnées à
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 151 -->
 
 II. – Le tableau du I de l’article 46 de la loi n° 2011-1977 du 28 décembre 2011 de finances pour 2012 est ainsi modifié :
 
@@ -6211,7 +6072,6 @@ A. – A la colonne C :
 21° A la quarante-huitième ligne, le montant : « 2 314 » est remplacé par le montant : « 2 470 » ;
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 22° A la quarante-neuvième ligne, le montant : « 18 233 » est remplacé par le montant : « 20 714 » ;
 
@@ -6268,7 +6128,6 @@ Afin de mieux contrôler les ressources de ces organismes et de renforcer la por
 - les affectations visées ne sont pas remises en cause dans leur principe, mais l’affectation n’est autorisée que dans la limite d’un plafond ;
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 153 -->
 
 - l’ensemble des plafonds est porté par un article unique de loi de finances (article 46 de la loi n° 2011-1977 du 28 décembre 2011 de finances pour 2012) auquel chaque mesure particulière d’affectation fait référence. Les plafonds sont présentés sous la forme d’un tableau unique, à l’instar des états législatifs annexés aux lois de finances.
 
@@ -6291,7 +6150,6 @@ D’autre part, la loi organique n° 2021-1836 du 28 décembre 2021 relative à
 - S’agissant des droits et contributions versés par les acteurs soumis au contrôle de l’Autorité des marchés financiers (AMF) : l’autorité des marchés financiers (AMF) régule les acteurs et produits de la place financière française et perçoit à ce titre le produit des droits et contributions versés par les acteurs soumis à son contrôle. Depuis la loi n° 2013-1278 du 29 décembre 2013 de finances de 2014, le produit des droits et contributions versés à l’AMF est plafonné. Le relèvement du montant du plafond des recettes affectées de 106 M € en loi de finances pour 2022 à 114,5 M€ résulte en partie de l’intégration des contributions volontaires (6 M€) dans le plafond et doit permettre à l’AMF de se doter des moyens techniques et humains nécessaires à l’exercice des nouvelles missions relatives à la finance durable et digitale. Il doit aussi permettre à l’Autorité de s’impliquer pleinement dans les travaux européens (avec une augmentation des contributions à verser à l’Autorité européenne des marchés financiers – ESMA) et de superviser et accompagner les acteurs qui choisissent de s’implanter ou de renforcer leurs activités en France à la suite de la sortie du Royaume-Uni de l’Union européenne.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 - Le produit de la vente d’actifs carbone et le produit de la mise aux enchères des quotas d’émission de gaz mentionnés à l’article 43 de la loi n° 2012-1509 du 29 décembre 2012 de finances pour 2013 sont affectés à l’Agence nationale de l’habitat (Anah).
 
@@ -6308,7 +6166,6 @@ Le plafond actuel affecté à l’ANTS s’établit, depuis la loi de finances p
 - Depuis le 1er septembre 2022, la contribution des personnes immatriculées au répertoire des métiers est affectée à France compétences pour les actions de formation professionnelle des non-salariés concernés, au titre de l’article L. 6331-50 du code du travail. Auparavant, cette contribution était affectée aux Fonds d’assurance formation (FAF) de chefs d’entreprises concernés et aux chambres des métiers pour leurs activités de formation, cette dernière part étant plafonnée à 39,9 M€ par l’article 46 de la loi n° 2011-1977 du 28 décembre 2011.
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 155 -->
 
 #### S’agissant des ressources fiscales affectées aux établissements publics fonciers et de la compensation des conséquences de la réforme de la taxe d’habitation sur les taxes spéciales d’équipement
 
@@ -6339,7 +6196,6 @@ En parallèle, le plafond de la taxe additionnelle à la cotisation sur la valeu
 - S’agissant de la taxe dite « Buffet » : la contribution a été créée par le II de l’article 59 de la loi n° 99-1172 du 30 décembre 1999 de finances pour 2000 et est désormais prévue à l’article 302 bis ZE du code général des impôts. L’article 124 de la loi n° 2007-1822 du 24 décembre 2007 de finances pour 2008 a étendu son champ d’application à l’ensemble des modes de diffusion de la télévision et aux services de médias audiovisuels à la demande. Depuis la loi n° 2019-812 du 1er août 2019 relative à la création de l’Agence nationale du sport (ANS), cette taxe est désormais affectée à cette agence, chargée de développer l’accès à la pratique sportive par toutes et tous et de favoriser le sport de haut niveau et la haute performance sportive. La loi n° 202-1721 du 29 décembre 2020 de finances pour 2021 a porté le plafond de la taxe Buffet à 74,1 M€, soit l’équivalent du produit attendu de la taxe ; le plafond a été maintenu à ce niveau dans la loi n° 2021-1900 du 30 décembre 2021 de finances pour 2022.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 - S’agissant de la taxe de la taxe pour frais de chambre de métiers (TFCM) : le plafond de la taxe, comprenait, avant 2018, les droits des conseils de la formation et était de 243,018 M€ en application de l’article 41 de la loi n° 2015-1785 du 29 décembre 2015 de finances pour 2016. Les sous-plafonds hors conseils de la formation et les sous-plafonds des conseils de la formation étaient respectivement de 203,149 M€ et de 39,869 M€. A partir de 2018, le périmètre de la taxe pour frais de chambres de métiers ne comprend plus les droits des conseils de la formation. Par conséquent, le V de l’article 103 de la loi n° 2016-1917 du 29 décembre 2016 de finances pour 2017 a remplacé le plafond de taxe du réseau de 243,018 M€ par un plafond de 203,149 M€, entré en vigueur au 1er janvier 2018. Par ailleurs, l’article 44 de la loi n° 2017-1837 du 30 décembre 2017 de finances pour 2018 a créé un plafond spécifique pour les droits finançant les conseils de la formation auprès des chambres de métiers de niveau régional (39,869 M€).
 
@@ -6362,7 +6218,6 @@ En parallèle, le plafond de la taxe additionnelle à la cotisation sur la valeu
 - L’Agence de financement des infrastructures de transport de France (AFITF) bénéfice d’une part du produit de la taxe intérieure de consommation sur les produits énergétiques (TICPE) prévue à l’article 265 du code des douanes revenant à l’État. Elle bénéficie également d’autres ressources telles que mentionnées au 1.1 de la présente évaluation préalable. Le niveau du plafond relatif à la TICPE actuellement en vigueur (1 247,5 M€) a été modifié par l’article 45 de la loi n° 2021-1900 du 30 décembre 2021 de finances pour 2022.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 157 -->
 
 - Le produit de la taxe sur les locaux à usages de bureaux en Île-de-France, prévue par l’article 231 ter du code général des impôts, est affecté successivement à la région Île-de-France (212,9 M€), au Fonds national d’aide au logement (66,2 M€), puis à la Société du Grand Paris dans la limite de 600,9 M€. L’article 45 de la loi n° 2021-1900 du 30 décembre 2021 de finances pour 2022 a rehaussé le montant du plafond. L’imposition forfaitaire sur le matériel roulant circulant sur le réseau de transport ferroviaire et guidé géré par la RATP, prévu à l’article 1599 quater A bis du code général des impôts, est affectée à la Société du Grand Paris dans la limite de 76 M€.
 
@@ -6393,7 +6248,6 @@ S’agissant du plafond de la TA-CFE et de TA-CVAE, la dernière modification de
 - S’agissant de la taxe pour frais de chambre de métiers (TFCM) : la stabilité du plafond de taxe depuis 2016 plaide en faveur d’une baisse de plafond de taxe progressive de 2023 à 2027. Cette baisse est échelonnée sur 5 ans afin de permettre au réseau de s’y adapter, en achevant les mutualisations et en adaptant son offre de services aux différents publics.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 - Les ajustements des plafonds de la taxe additionnelle à la taxe de séjour et de la taxe sur les surfaces de stationnement visent à prendre en compte la progression attendue du rendement de ces taxes.
 
@@ -6422,7 +6276,6 @@ Ces aides ont conduit à des besoins complémentaires important recouvrent princ
 - Les ajustements des plafonds de la taxe sur les locaux à usages de bureaux en Île-de-France et de l’imposition forfaitaire sur le matériel roulant circulant sur le réseau de transport ferroviaire et guidé géré par la RATP visent à prendre en compte la progression attendue du rendement de ces taxes.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 159 -->
 
 - Les demandes de relèvement du plafond des taxes affectées à l’ANTS sont liées d’une part à la conduite des grands projets confiée à l’Agence (conception du nouveau passeport, refonte du système d’immatriculation des véhicules, identité numérique, soutien des usagers de l’administration numérique pour les étrangers en France et mise en service d’un Datawarehouse) et d’autre part à la réinternalisation des compétences clés inscrite dans le contrat d’objectifs et de performance 2021-2023, notamment avec la démarche de professionnalisation de la direction du digital et des technologies (DDT), engagée en 2021. Cette démarche a pour objet de prendre en compte les recommandations de l’audit de la fonction SI conduit fin 2020, qui concluait notamment à la nécessité de renforcer et restructurer les services transverses manquants et de renforcer les capacités de management des opérations. La mise en œuvre de ces projets se traduit par une augmentation du plafond d’emploi de l’ANTS à hauteur de 5 ETPT en 2023 et 6 en 2024.
 
@@ -6451,7 +6304,6 @@ Ainsi, pour 2023, la plupart des établissements publics fonciers voient leur pl
 S’agissant du transfert de la taxe affectée au Centre technique des industries de la fonderie au Centre technique des industries de la mécanique (CETIM) : compte tenu de la fusion CETIM/ CTIF au 1er janvier 2023, le projet d’article vise à affecter le produit de la taxe sur les produits de la fonderie au CETIM pour permettre la poursuite des actions collectives à destination du secteur de la fonderie par le CETIM.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 #### S’agissant spécifiquement de l’augmentation et de la diminution corrélative de plafonds de taxes affectées
 
@@ -6486,7 +6338,6 @@ S’agissant du plafond de la TA-CFE et de TA-CVAE, cette évolution vise à am�
 - L’augmentation du plafond de la TICPE affectée à l’Agence de financement des infrastructures de transport de France (AFITF) est cohérente avec la trajectoire d’investissements de l’Agence définie dans la loi d’orientation des mobilités, qui augmente en 2023.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 161 -->
 
 - Les relèvements des plafonds de la taxe sur les locaux à usages de bureaux en Île-de-France et de l’imposition forfaitaire sur le matériel roulant circulant sur le réseau de transport ferroviaire géré par la RATP permettent de tenir compte de la progression prévue du rendement de ces taxes, au bénéfice de la Société du Grand Paris (SGP).
 
@@ -6527,7 +6378,6 @@ En outre, afin de mieux réguler le niveau et la dynamique des ressources publiq
 - le maintien du mécanisme ad hoc de plafonnement soumis au Parlement tel que défini à l’article 46 de la loi de finances pour 2012 (option retenue) ;
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 - la reprise sur le budget général du financement de ces opérateurs ou entités, sous forme de crédits budgétaires.
 
@@ -6574,7 +6424,6 @@ Cet article n’appelle pas de mesure transitoire. Compte tenu de leur nature, l
 Le niveau de ces plafonds a été fixé suivant des critères spécifiques à chaque entité dans le cadre de la procédure de préparation du budget, afin de limiter les ressources totales de chaque entité à ses besoins en dépenses. L’objectif général de ces écrêtements est, en effet, d’éviter les effets d’aubaine liés à la dynamique des recettes affectées et de permettre aux opérateurs et autres entités bénéficiaires de taxes affectées de participer au redressement des comptes publics en baissant leur niveau de dépenses, quelles que soient leurs modalités de financement.
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 163 -->
 
 De par son mode de fixation, le plafond fixé en loi de finances n’est pas de nature à porter atteinte aux missions de service public confiées aux organismes dont certaines recettes sont plafonnées et partant, il est neutre sur les bénéficiaires de l’intervention publique (particuliers, entreprises, etc.).
 
@@ -6627,7 +6476,6 @@ Dans l’ensemble, la présente disposition n’a pas d’impact spécifique sur
 Les plafonds fixés à l’article 46 de la loi de finances pour 2012, depuis la loi n°  2012-1509 du 29 décembre 2012 de finances pour 2013, pris en compte dans le calcul de la norme de dépenses de l’État. En effet, les ressources affectées constituent des ressources publiques, relevant de l’autorisation parlementaire, au même titre que les subventions budgétaires, et doivent être soumises aux mêmes règles de maîtrise et de contrôle parlementaire.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 Au total, le montant des taxes plafonnées s’élève à 22,1 Md€ en PLF 2023 contre 20,7 Md€ à l’article 46 de la loi de finances pour 2012 dans sa rédaction en vigueur jusque fin 2022.
 
@@ -6666,7 +6514,6 @@ Des instructions pourront s’avérer nécessaires pour la régulation des affec
 L’annexe « Voies et moyens » au PLF 2023 développe les données relatives à la prévision d’encaissement des ressources affectées soumises à plafonnement conformément au IV de l’article 46 de la LFI pour 2012.
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 165 -->
 
 ### ARTICLE 16 : Prise en charge par Action Logement d’une partie des contributions des bailleurs sociaux au financement des aides à la pierre
 
@@ -6697,7 +6544,6 @@ Les ressources du FNAP sont notamment constituées par une fraction des cotisati
 1° Le dispositif de modulation est prévu à l’article L. 452-4 du CCH. Il a été créé par l’article 126 de la loi n° 2017-1837 du 30 décembre 2017 de finances pour 2018. Par dérogation pour les années 2020 à 2022, l’article 223 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020 a modifié les paramètres de modulation afin que la somme totale des majorations prévues soit inférieure de 300 M€ à celle des réductions.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 2° Le niveau de la contribution des bailleurs sociaux au FNAP est fixé par l’article L. 435-1 du CCH. De manière analogue et par dérogation pour les années 2020 à 2022, l’article 223 de la loi n°  2019-1479 du 28 décembre 2019 de finances pour 2020 a ramené ce montant annuel de 375 à 75 M€.
 
@@ -6744,7 +6590,6 @@ La mesure vise à conforter le nouvel équilibre financier du secteur du logemen
 Sont retenus, s’agissant des deux aspects présentés, les options 2 qui sont les seules permettant à la fois (i) de conforter l’équilibre financier global du secteur, en cohérence avec ses objectifs de production et de rénovation et (ii) sécuriser les modalités de financement des aides à la pierre qui seront un autre élément déterminant de ces objectifs.
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 167 -->
 
 #### 3. Dispositif juridique
 
@@ -6801,7 +6646,6 @@ Il s’agit de la reconduction d’une baisse de la taxation des organismes de l
 Concernant le lissage des cotisations et la bascule d’une partie du financement du FNAP vers Action Logement, le coût est nul pour l’État et pour le FNAP en raison de la substitution d’une ressource par une autre pour le FNAP. Les organismes de logement social versant la réduction de loyer de solidarité bénéficient d’une réduction de leur cotisation.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 ###### 4.1.3. Impact en matière d’égalité entre les femmes et les hommes
 
@@ -6856,7 +6700,6 @@ Modification du formulaire Cerfa N° 15268*06 et de la plateforme de télédéc
 La disposition sera suivie par la CGLLS en termes de produit, et par l’État en termes d’effets sur l’activité de production et de réhabilitation des bailleurs sociaux.
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 169 -->
 
 ### ARTICLE 18 : Fixation pour 2023 de la fraction du produit de la taxe sur la valeur ajoutée transférée au compte de concours financiers "Avances à l'audiovisuel public"
 
@@ -6889,7 +6732,6 @@ Par ailleurs, la LFR1 pour 2022 a modifié le VI de l’article 46 de la loi n°
 Le 2° du 1 du VI de l’article 46 de la loi de finances pour 2006 prévoit désormais que « les recettes du compte proviennent, jusqu’au 31 décembre 2024, d’une fraction du produit de la taxe sur la valeur ajoutée déterminée chaque année par la loi de finances de l’année ». Par conséquent, il est nécessaire de fixer la fraction de TVA au sein du projet de loi de finances pour 2023.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 Par ailleurs, le montant des recettes du CCF prévues en 2022 ne peut pas être reconduit. Un nouveau montant doit être intégré pour équilibrer le compte, en vue de permettre un niveau de dépenses en faveur des organismes de l’audiovisuel public correspondant à la trajectoire financière arbitrée pour 2023. Ces arbitrages prévoient une hausse de +130,7 M€ de la dotation au secteur par rapport à 2022 (dotation telle que modifiée par la LFR1 pour 2022).
 
@@ -6958,7 +6800,6 @@ Le VI de l’article 46 de la loi n° 2005-1719 du 30 décembre 2005 de finance
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 171 -->
 
 #### 4. Impact de la disposition envisagée
 
@@ -6991,7 +6832,6 @@ Pour mémoire, la LFR1 pour 2022 a réduit la dotation de l’audiovisuel public
 - la neutralisation de la fin de la collecte par les sociétés d’une TVA à 2,1 % sur la dotation perçue à partir du versement d’août 2022 (-31,7 M€). La contribution à l’audiovisuel public était assujettie à une TVA de 2,1 %.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 La dotation était versée aux sociétés toutes taxes comprises (TTC) afin de leur permettre de reverser 2,1 % de TVA à l’État tout en inscrivant dans leur compte de résultat une dotation hors taxes (HT) égale à celle prévue par leur contrat d’objectifs et de moyens. La suppression de la contribution à l’audiovisuel public et de son assujettissement à la TVA par la LFR1 pour 2022 devait donc être neutralisée sur la période d’août à décembre 2022 pour éviter un trop-perçu des sociétés. Ce mouvement n’a eu aucune incidence sur la dotation hors taxes inscrite au compte de résultat des sociétés ;
 
@@ -7008,7 +6848,6 @@ En projet de loi de finances pour 2023, il est également prévu une neutralisat
 - la compensation du paiement par les sociétés de la taxe sur les salaires à compter de 2023 , impliquant une augmentation de la dotation du secteur de +42,6 M€. La fin de la collecte de TVA sur leur dotation aboutit à l’assujettissement des sociétés de l’audiovisuel public à la taxe sur les salaires à compter de 2023. En effet, cette taxe est payée en année N par les sociétés partiellement taxables à la TVA et dont moins de 90 % des ressources N-1 ont été assujetties à la TVA. Il est à noter que, dans la mesure où la dotation du secteur a été en partie assujettie à la TVA au cours de l’année 2022 (de janvier à juillet), le montant de la taxe sur les salaires versé en 2023 par les entités de l’audiovisuel public ne sera pas un montant « année pleine ». En tout état de cause, il est prévu de compenser budgétairement le paiement de cette taxe dès 2023, à hauteur de l’estimation effectuée en lien avec les sociétés.
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 173 -->
 
 ##### Tableau 2 : Neutralisation des effets fiscaux en PLF 2023
 
@@ -7041,7 +6880,6 @@ La disposition proposée n’a pas d’incidence directe sur la jeunesse.
 La disposition proposée a une incidence de -130,7 M€ sur le solde budgétaire de l’État par rapport à 2022.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 ###### 4.2.2 Incidences sur l’emploi public et la charge administrative
 
@@ -7080,7 +6918,6 @@ La mise en œuvre de cette disposition sera retracée dans :
 - les projets et rapports annuels de performances de la mission « Avances à l’audiovisuel public », annexés au projet de loi de finances et au projet de loi de règlement.
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 175 -->
 
 ### ARTICLE 19 : Modification du périmètre du compte de concours financiers « Avances à divers services de l'État ou organismes gérant des services publics »
 
@@ -7115,7 +6952,6 @@ Le cadre juridique des comptes de concours financiers est établi par l’articl
 Le V de l’article 46 de la loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006, modifié pour la dernière fois par l’article 10 de la loi n° 2020-1473 du 30 novembre 2020 de finances rectificative pour 2020, porte création d’un CCF intitulé « Avances à divers services de l’État ou organismes gérant des services publics ».
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 Ce compte de concours financiers retrace, respectivement en dépenses et en recettes, le versement et le remboursement des avances du Trésor octroyées à l’Agence de services et de paiement ainsi qu’à d’autres services de l’État ou organismes gérant des services publics. Il retrace également, depuis 2020, les avances remboursables destinées à soutenir Île-de-France Mobilités à la suite des conséquences de l’épidémie de covid -19, les avances remboursables destinées à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de l’épidémie de covid-19 ainsi que les avances aux exploitants d’aéroports touchés par la crise de covid -19 au titre des dépenses de sûreté-sécurité. Il a par ailleurs été créé par amendement à l’État D en loi de finances pour 2022 un programme 829 « Avances remboursables destinées au financement des infrastructures de transports collectifs du quotidien de la métropole d’Aix-Marseille-Provence ».
 
@@ -7136,7 +6972,6 @@ L’ajout de la référence à des programmes de prêts dans la spécialité du 
 La restructuration du compte de concours financiers en programmes de prêts et d’avances devrait ainsi permettre de clarifier la nature des interventions réalisées, d’améliorer la transparence de l’information du Parlement sur la nature des programmes et de sécuriser, le cas échéant, le financement des opérations de financement pluriannuelles susceptibles d’être sollicitées par des opérateurs.
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 177 -->
 
 La référence à des programmes de prêts confèrera par ailleurs plus de flexibilité à la direction générale de l’aviation civile, sur le programme 824 « Avances à des services de l’État », dans sa gestion de l’endettement du budget annexe « Contrôle et exploitation aériens » au regard des conséquences de la crise sanitaire sur son équilibre financier.
 
@@ -7175,7 +7010,6 @@ Il est plus aisé à la fois en termes de gestion courante et de lisibilité, de
 La disposition clarifie le périmètre du compte de concours financier « Avances à divers services de l’État ou organismes gérant des services publics » : elle se rattache donc au domaine exclusif des lois de finances (article 19 de la LOLF : " L’affectation d’une recette à un compte spécial ne peut résulter que d’une disposition de loi de finances.") et trouve sa place en première partie (aricle 34, I-3° de la LOLF : " Dans la première partie, la loi de finances de l’année (...) comporte toutes dispositions relatives aux affectations de recettes au sein du budget de l’État ").
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 ##### 3.2 Liste des dispositions (législatives et réglementaires) à créer, à modifier ou à abroger
 
@@ -7236,7 +7070,6 @@ L’évolution de la nomenclature du compte de concours financiers sera sans inc
 L’adaptation de la spécialité budgétaire du programme sera sans incidence sur la charge administrative de l’Agence France Trésor.
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 179 -->
 
 ##### 4.3 Description synthétique de la méthode d’évaluation utilisée
 
@@ -7269,7 +7102,6 @@ Mesure pérenne.
 [1] Le préfinancement du programme nécessiterait jusqu’à 250 M€ d’avances, avec un dernier tirage en 2025. Ce préfinancement permettrait de couvrir le décalage de trésorerie de deux à trois ans entre l’engagement des marchés d’aide alimentaire gérés par l’opérateur et les remboursements reçus de la part de l’Union Européenne après certification de la dépense, sans compromettre la capacité de l’opérateur à engager chaque année de nouveaux marchés. Il ferait l’objet d’un remboursement échelonné entre 2024 et 2030 de manière à correspondre au calendrier des appels de fonds. 647 M€, dont 90 % financés par l’Union européenne, seront au total consacrés par le FSE+ aux dépenses d’aide alimentaire.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 ### ARTICLE 20 : Actualisation de la définition du budget annexe « Contrôle et exploitation aériens » prévue à l’article 125 modifié de la loi de finances pour 1991
 
@@ -7308,7 +7140,6 @@ Outre la mise à jour de la dénomination du budget annexe au II de l’article 
 Faisant référence à l’article 57 de la loi de finances pour 1985 (loi n° 84-1208 du 29 décembre 1984) qui fonde le budget annexe de l’aviation civile, l’article 125 de la loi de finances pour 1991 étend le champ d’application du budget annexe à l’ensemble des opérations financières des services de l’aviation civile relatives à l’organisation, au contrôle et à la mise en œuvre du transport aérien et aux équipements aéroportuaires. Ces mêmes dispositions prévoient que ses dépenses comprennent les dépenses de fonctionnement et d’investissement et que ses recettes comprennent les produits des redevances et prix rémunérant ces services, de la taxe de sûreté et des emprunts.
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 181 -->
 
 La modification intervenue par l’article 54 de la loi n° 91-1322 du 30 décembre 1991 de finances pour 1992 n’a eu pour effet que d’actualiser la dénomination de la recette fiscale, en vigueur alors, mentionnée en son second alinéa, cette recette devenant « taxe de sûreté et de sécurité ».
 
@@ -7353,7 +7184,6 @@ La mesure proposée dans le présent article s’inscrit dans le domaine matéri
 En tant qu’elle a pour objet de préciser et définir le budget annexe dans son périmètre, cette mesure prend place en première partie de la loi de finances, au sens des dispositions du 3° du I de l’article 34 susmentionné.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 ##### 3.2. Liste des dispositions (législatives et réglementaires) à créer, à modifier ou à abroger
 
@@ -7422,7 +7252,6 @@ La mesure ne produit aucune incidence sur l’environnement.
 La mesure ne produit aucun impact sur la jeunesse.
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 183 -->
 
 ##### 4.2. Évaluation des conséquences pour les administrations publiques concernées
 
@@ -7459,7 +7288,6 @@ La mise en œuvre de la présente mesure ne requiert pas la mise en place de dis
 La mesure est d’application pérenne.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 ### ARTICLE 21 : Suppression du compte de commerce "Renouvellement des concessions hydroélectriques"
 
@@ -7510,7 +7338,6 @@ Simplification du budget de l’État.
 Les options possibles se limitent à supprimer ou à maintenir le compte de commerce.
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 185 -->
 
 ##### 2.2. Description des avantages/inconvénients des différentes options
 
@@ -7571,7 +7398,6 @@ La mesure n’a pas d’incidence directe en matière environnementale.
 La mesure n’a pas d’impact sur la jeunesse.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 ##### 4.2. Évaluation des conséquences pour les administrations publiques concernées
 
@@ -7614,7 +7440,6 @@ Sans objet.
 Sans objet.
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 187 -->
 
 ### ARTICLE 22 : Modification du compte de commerce « Approvisionnement de l’État et des forces armées en produits pétroliers, biens et services complémentaires »
 
@@ -7665,7 +7490,6 @@ La rédaction actuelle ne mentionnant que les produits pétroliers ne permet pas
 L’objectif de la réforme est de réduire la dépendance de l’État et des forces armées aux énergies fossiles, de réduire leurs émissions de CO2 et d’adapter le soutien proposé par le SEO aux nouvelles exigences environnementales et technologiques.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 #### 2. Options possibles et nécessité de légiférer
 
@@ -7730,7 +7554,6 @@ Sans objet.
 <!-- /tableau -->
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 189 -->
 
 #### 4. Impact de la disposition envisagée
 
@@ -7789,7 +7612,6 @@ Sans objet.
 Sans objet.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 #### 6. Mise en œuvre de la disposition
 
@@ -7806,7 +7628,6 @@ Sans objet.
 L’application de la disposition sera pérenne. L’évaluation de son impact environnemental sera réalisée dans le cadre du plan d’action associé à la stratégie énergétique de défense.
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 191 -->
 
 ### ARTICLE 23 : Relations financières entre l'État et la sécurité sociale
 
@@ -7843,7 +7664,6 @@ A l’instar des allègements généraux de cotisations pour les salariés, la b
 Le calcul du montant de la compensation en 2023 tient compte de plusieurs facteurs : (i) les modalités de déclaration et de paiement des cotisations des travailleurs indépendants (qui diffèrent en fonction de leur régime social) et (ii) la date d’entrée en vigueur de l’exonération (pour les cotisations dues par les travailleurs indépendants autres que ceux mentionnés à l’article L. 613-7 du code de la sécurité sociale au titre des périodes courant à compter du 1 er janvier 2022 et pour les cotisations dues par les travailleurs indépendants mentionnés au même article L. 613-7 au titre des périodes courant à compter du 1er octobre 2022).
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 S’agissant des modalités de déclaration et de paiement des cotisations, la majorité des travailleurs indépendants (artisans, commerçants, libéraux notamment) déclarent leurs revenus N en N+1 mais paient des cotisations provisionnelles sur le revenu N dès l’année concernée (une régularisation pouvant être effectuée en N+1 si le montant des cotisations provisionnelles diffère des cotisations dues). Le niveau des pertes de recettes pour la sécurité sociale en 2023 comprendra donc à la fois le coût de la régularisation des cotisations payées de manière provisionnelle en 2022 (qui seront régularisées pour tenir compte de l’exonération) ainsi que le coût de l’exonération pour 2023.
 
@@ -7878,7 +7698,6 @@ Le présent article modifie l’affectation d’une recette de l’État à la s
 L’article L. 131-8 du code de la sécurité sociale, qui dispose de la répartition du produit des impôts et taxes à la sécurité sociale, doit être modifié.
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 193 -->
 
 ##### 3.3 Articulation avec le droit européen en vigueur ou en cours d’élaboration (traités, droit dérivé, jurisprudence, aides d’État)
 
@@ -7943,7 +7762,6 @@ Les présentes dispositions n’ont pas d’incidence environnementale.
 Les présentes dispositions n’ont pas d’incidence sur la jeunesse.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 <!-- tableau id=p194-t132 pages=194 -->
 - **Titre** : 4.2 Évaluation des conséquences pour les administrations publiques concernées
@@ -7993,7 +7811,6 @@ La convention relative aux impôts, taxes et contributions affectées à la séc
 La mise en œuvre des présentes dispositions sera retracée dans les documents budgétaires, notamment le « Bilan des relations financières entre l’État et la protection sociale » annexé au projet de loi de finances et l’annexe 6 au projet de loi de financement de la sécurité sociale (« Relations financières entre la sécurité sociale et les autres administrations publiques »).
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 195 -->
 
 ### ARTICLE 24 : Versement au budget général du solde du Fonds de stabilisation des changes et suppression du fonds
 
@@ -8028,7 +7845,6 @@ Le Fonds présente donc un solde d’environ 10 M€. L’immobilisation inutil
 Procurer une recette complémentaire ponctuelle au Budget général et contribuer à la mise à jour des relations juridiques et financières entre l’État et la Banque de France.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 #### 2. Options possibles et nécessité de légiférer
 
@@ -8087,7 +7903,6 @@ L’indépendance de la politique monétaire et l’interdiction du financement 
 <!-- /tableau -->
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 197 -->
 
 #### 4. Impact de la disposition envisagée
 
@@ -8142,7 +7957,6 @@ Sans objet
 Sans objet
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 #### 6. Mise en œuvre de la disposition
 
@@ -8159,7 +7973,6 @@ Sans objet
 Mesure ponctuelle
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 199 -->
 
 ### ARTICLE 37 : Garantie de l’État à la Banque de France sur un prêt au Fonds monétaire international
 
@@ -8192,7 +8005,6 @@ Les prêts de 2010, 2018 et 2020 sont respectivement couverts par la garantie de
 L’apport du prêt de la Banque de France à la FRPC permettra d’accroître les ressources disponibles à court terme pour le financement de programmes concessionnels. Ce choix permettra de maintenir la capacité du FMI à financer des mesures de soutien d’urgence aux pays à faibles revenus (principalement des pays d’Afrique).
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 ##### 1.4 Objectifs poursuivis par la réforme (présentation de la logique de l’intervention)
 
@@ -8231,7 +8043,6 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 La mesure entre en vigueur le lendemain de sa publication et sera effective postérieurement à la signature de la convention entre la Banque de France et le FMI et l’octroi du prêt en question.
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 201 -->
 
 #### 4. Impact de la disposition envisagée
 
@@ -8286,7 +8097,6 @@ Les éléments d’évaluation ci-dessus reposent notamment sur les rapports ré
 Cette mesure ne requiert aucune consultation obligatoire.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 ##### 5.2 Consultations facultatives
 
@@ -8307,7 +8117,6 @@ Le présent dispositif ne nécessite pas d’autres mesures en droit interne.
 Le présent dispositif ne dispose pas de modalités de suivi mais il est régulièrement procédé à l’évaluation des contributions françaises au sein des organisations internationales par l’intermédiaire des administrateurs de la France qui siègent au sein de leur conseil d’administration.
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 203 -->
 
 ### ARTICLE 38 : Transfert des missions de soutien au commerce extérieur anciennement confiées à Natixis
 
@@ -8358,7 +8167,6 @@ II. – Le code monétaire et financier est ainsi modifié :
 2° Au 4° de l’article L. 612-3, les mots : « d’assurance-crédit à l’exportation bénéficiant de la garantie de l’État, mentionnées au chapitre II du titre III du livre IV du code des assurances  » sont remplacés par les mots : « réalisées pour le compte de l’État par l’organisme mentionné au premier alinéa de l’article L. 432-2 du code des assurances ».
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 III. – Au I de l’article 119 de la loi n° 2005-1720 du 30 décembre 2005 de finances rectificative pour 2005, la phrase : « La Caisse française de développement industriel est chargée par l’État d’émettre et de gérer ces garanties publiques sous son contrôle, pour son compte et en son nom. » est supprimée.
 
@@ -8409,7 +8217,6 @@ V. – L’organisme mentionné au premier alinéa de l’article L. 432-2 du co
 VI. – Les dispositions des deuxième et troisième alinéas de l’article L. 432-3 ainsi que celles des articles L. 432-4 et L. 432-4-1 du code des assurances s’appliquent aux missions qui incombent au titre du V du présent article à l’organisme mentionné au premier alinéa de l’article L. 432-2 du même code.
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 205 -->
 
 La convention mentionnée au premier alinéa de l’article L. 432-4 du code des assurances emporte également mandat à l’organisme mentionné au premier alinéa de l’article L. 432-2 du même code d’assurer le versement des prêts, dons, avances et l’encaissement des remboursements, de procéder à toutes opérations de maniement des fonds issus de son activité assurée au nom et pour le compte de l’État, de procéder à des opérations de gestion courante et de déléguer tout ou partie de ses missions à des entités de son groupe d’appartenance.
 
@@ -8432,7 +8239,6 @@ Ces opérations ne donnent lieu, de la part de l’État et de l’organisme men
 X. – L’article 41 de la loi n° 97-1239 du 29 décembre 1997 de finances rectificative pour 1997 est abrogé.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 ## Évaluation préalable de l’article
 
@@ -8487,7 +8293,6 @@ Par ses missions et son statut, Bpifrance Assurance export est rapidement apparu
 Le MEFSIN a finalement retenu Bpifrance Assurance Export, dans un souci de lisibilité et afin de maximiser les synergies avec les autres outils de financement export.
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 207 -->
 
 #### 3. Dispositif juridique
 
@@ -8544,7 +8349,6 @@ N/A
 N/A
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 ###### 4.1.4. Impact sur la stratégie d’ensemble relative aux personnes en situation de handicap (domaines, moyens à prévoir pour leur mise en œuvre…)
 
@@ -8593,7 +8397,6 @@ N/A
 Les parties réglementaires du code des assurances et du code monétaire et financer seront également modifiées afin d’ajouter et de préciser de nouvelles dispositions liées au transfert.
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 209 -->
 
 La future relation entre l’État et BPI AE sera également définie grâce à une nouvelle convention de gestion, portant a priori sur la période 2023-2028.
 
@@ -8606,7 +8409,6 @@ N/A
 L’exécution du transfert et la bonne gestion des missions par BPI AE fera l’objet d’un suivi continu par le MEFSIN, tutelle de BPIE AE.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 ### ARTICLE 39 : Arrêt du soutien à l’export des hydrocarbures
 
@@ -8649,7 +8451,6 @@ La combinaison des engagements pris par la France dans diverses enceintes (COP26
 Sans objet
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 211 -->
 
 ##### 2.3. Raisons ayant présidé au choix de l’option proposée
 
@@ -8704,7 +8505,6 @@ En application de l’article 74 et du titre XIII de la Constitution, la loi org
 Il résulte du cadre normatif rappelé ci-dessus que l’État ne peut désormais plus édicter de règles en matière de droit des assurances qui seraient applicables en Nouvelle-Calédonie ou en Polynésie française. Toutefois, en l’absence de texte abrogeant le code des assurances en Nouvelle-Calédonie et en Polynésie française, les dispositions de ce code expressément étendues à ces territoires, antérieurement à la dévolution de compétences, y demeurent applicables sous réserve que les autorités territoriales ne les aient ni modifiées ni abrogées (article 222 de la loi organique du 19 mars 1999 et article 11 de la loi organique du 27 février 2004). Ce corpus est constitué, dans sa partie législative, de normes antérieures à la loi n° 91-716 du 21 juillet 1991 portant diverses dispositions d’ordre économique et financier.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 Le projet d’article ne prévoit aucune extension ou adaptation à la Nouvelle-Calédonie ou à la Polynésie française. De même, il ne modifie en aucun cas les dispositions du code des assurances antérieures à 1991, qui continuent à s’appliquer dans ces territoires.
 
@@ -8741,7 +8541,6 @@ Sans objet.
 Les impacts d’une cessation du soutien public à l’export à ces activités de la chaîne de valeur du secteur des énergies fossiles sont marginaux, et largement compensés par une politique forte de soutien export au secteur de l’hydrogène bas carbone et celui des énergies renouvelables (jusqu’à deux fois plus intensif en emplois). Les entreprises françaises de la filière pétro-gazière ont déjà activement engagé leur reconversion par exemple vers l’éolien offshore, la géothermie, les biocarburants ou encore les solutions de capture, stockage et utilisation du carbone.
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 213 -->
 
 ###### 4.1.6. Incidences environnementales
 
@@ -8792,7 +8591,6 @@ Les travaux au sein de la coalition Export Finance for Future ont mené à la pu
 [^1]: [1] https ://www.tresor.economie.gouv.fr/Articles/2021/04/14/la-france-lance-la-coalition-internationale-export-finance-for-future-e3f-pour-aligner-les-financements-export-avec-nos-objectifs-de-lutte-contre-le-changement-climatique
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 ### ARTICLE 40 : Participation de l’État à l’augmentation de capital de la Banque Ouest Africaine de développement (BOAD)
 
@@ -8823,7 +8621,6 @@ L’article 173 de la loi n° 2021-1900 du 30 décembre 2021 de finances pour 2
 L’opération d’augmentation de capital proposée par le Président de la BOAD ne pourra remplir ses objectifs principaux que si la part des actionnaires non régionaux augmente très significativement. Dans un contexte international de crise, aggravé par la dégradation des conditions sécuritaires en Afrique de l’Ouest, la confiance des marchés à l’égard de la BOAD ne pourra être maintenue, voire améliorée, que si la part des actionnaires bénéficiant d’une notation AA ou plus est augmentée substantiellement. En outre le Président de la Banque, appuyé par les chefs d’États de la région, souhaite conserver un lien stratégique avec l’Europe, à la fois dans son actionnariat et dans ses sources de financement. L’augmentation de la part de la France, pour qui la région UEMOA est prioritaire, est donc essentielle. Il est donc proposé de la porter à environ 5 % du capital. Cette progression s’inscrit dans une dynamique européenne, l’Allemagne ayant également annoncé une augmentation de sa part.
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 215 -->
 
 ##### 1.4. Objectifs poursuivis par la réforme (présentation de la logique de l’intervention)
 
@@ -8866,7 +8663,6 @@ Aucune disposition législative ou réglementaire n’est à créer, modifier ou
 Cet article ne vise pas à transposer en droit français des normes juridiques européennes.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 ##### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
@@ -8919,7 +8715,6 @@ Synthèse du coût budgétaire pour l’État (capital appelé) :
 2023 : 7 000 000 €
 
 <!-- p. 217 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 217 -->
 
 2024 : 7 000 000 €
 
@@ -8962,7 +8757,6 @@ Non applicable
 L’augmentation de capital est supposée devenir effective dès 2022 (part déjà autorisée en loi de finances pour 2022) et sera libérée en tranches annuelles de fin 2022 à 2026, selon les pratiques habituelles des autres banques multilatérales de développement. Chaque année la Banque appellera la libération de la tranche annuelle correspondant à la souscription.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 ### ARTICLE 41 : Droit à pension des victimes d’attentats commis antérieurement au 1er janvier 1982
 
@@ -8997,7 +8791,6 @@ Ces dispositions ont, par la suite, été complétées par l’article 26 de la 
 La borne temporelle fixée par le second alinéa de l’article L. 113-13 du CPMIVG est problématique. En effet, même si les victimes d’actes de terrorisme qui ont été commis antérieurement à cette date ont pu être indemnisées, soit par application des dispositions de la loi n° 77-5 du 3 janvier 1977 garantissant l’indemnisation de certaines victimes de dommages corporels résultant d’une infraction, soit par leur propre assureur, cette limite temporelle les empêche de bénéficier du droit à pension prévu par le CPMIVG et les privent donc arbitrairement des avantages qui en découlent.
 
 <!-- p. 219 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 219 -->
 
 Le bénéfice des dispositions de l’article L. 113-13 du CPMIVG ouvre notamment droit, pour ses bénéficiaires ou, sous certaines conditions, pour leurs ayants cause, à l’accès aux emplois réservés (articles L. 241-1 et suivants de ce code), à l’accès à l’Institution nationale des Invalides (article L. 621-2 du même code), à la qualité de pupille de la Nation (articles L. 411-1 et L. 411-2 du même code) ou encore à la qualité de ressortissant de l’Office national des anciens combattants et victimes de guerre (ONAC-VG) (article annexe du titre Ier du livre VI du CPMIVG) assortie de la possibilité de bénéficier des mesures d’accompagnement, d’action sociale et d’assistance administrative mises en œuvre par l’établissement public.
 
@@ -9032,7 +8825,6 @@ Cette mesure repose sur la volonté du Gouvernement d’assurer une indemnisatio
 Elle correspond, en outre, à un engagement de l’État devant la représentation nationale, à l’occasion d’une réponse du ministère de la justice à la question écrite n° 8092 posée par la députée Valérie Lacroûte relative à la reconnaissance des victimes de l’attentat du Loyada survenu le 3 février 1976, au cours duquel deux enfants de 7 ans sont décédés et sept autres personnes ont été blessées, dont cinq enfants restés handicapés à vie. Il y est, en effet, indiqué qu’ «  une réflexion est actuellement en cours au ministère des Armées sur la possibilité de réviser l’article L. 113-13 du code des pensions militaires d’invalidité et des victimes de guerre afin de reconnaître les victimes d’attentats perpétrés avant 1982 ».
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 La borne temporelle retenue se justifie par le fait que les victimes d’attentats survenus avant le 1 er janvier 1974 sont, sauf exception, pris en compte par d’autres dispositions du CPMIVG, notamment celles relatives aux victimes civiles de la guerre d’Algérie et des combats en Tunisie et au Maroc. L’année 1974 constitue une date charnière entre les actes de terrorismes commis dans le contexte de la fin de la décolonisation et ceux résultant d’autres logiques. Elle est donc cohérente.
 
@@ -9055,7 +8847,6 @@ La présente mesure est destinée à mettre fin à une différence de traitement
 ##### 3.4 Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
 <!-- p. 221 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 221 -->
 
 #### 4. Impact de la disposition envisagée
 
@@ -9092,7 +8883,6 @@ Sans objet.
 En millions d’euros
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 ##### 4.3 Description synthétique de la méthode d’évaluation utilisée
 
@@ -9135,7 +8925,6 @@ Les nouvelles personnes concernées par cette mesure s’intégreront au disposi
 Disposition pérenne.
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 223 -->
 
 ### ARTICLE 42 : Extension de la majoration de traitement à certains agents publics civils et militaires du ministère des Armées
 
@@ -9166,7 +8955,6 @@ L’article 178 de la loi n° 2021-1900 du 30 décembre 2021 de finances pour 2
 Quand bien même l’équilibre entre personnel servant au sein des HIA et de l’INI et celui servant au sein de la médecine des forces a été partiellement restauré, il n’en demeure pas moins que des agents exerçant des professions de santé régies par la quatrième partie du code de la santé publique ou faisant usage du titre de psychologue mentionné à l’article 44 de la loi n° 85-772 du 25 juillet 1985 en fonction au sein des éléments du SSA demeurent exclus des deux dispositifs en vigueur.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 ##### 1.4 Objectifs poursuivis par la réforme (présentation de la logique de l’intervention)
 
@@ -9215,7 +9003,6 @@ A l’instar de la nouvelle bonification indiciaire, une mesure législative est
 Modification des dispositions de l’article 178 de la loi n° 2021-1900 du 30 décembre 2021 de finances pour 2022.
 
 <!-- p. 225 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 225 -->
 
 Modification du décret n° 2022-785 du 5 mai 2022 relatif au versement d’une majoration de traitement en faveur de certains agents publics civils et militaires du ministère des armées et de l’arrêté du 5 mai 2022 fixant le montant de la majoration de traitement versée à certains agents publics civils et militaires du ministère des armées.
 
@@ -9272,7 +9059,6 @@ Recherche d’une équité de traitement entre les agents des éléments du SSA 
 Maintien de la mobilité intra-service indispensable au SSA.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 ###### 4.1.2 Coûts et bénéfices financiers pour chaque catégorie de personnes physiques et morales concernée
 
@@ -9315,7 +9101,6 @@ Non concerné
 Effectifs concernés par la mesure multipliés par la valeur annuelle de nombre de points d’indice attribués (20 points) et à la date de mise en œuvre (1er juillet 2023).
 
 <!-- p. 227 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 227 -->
 
 #### 5. Consultations menées
 
@@ -9344,7 +9129,6 @@ Non concerné
 Dispositions indiciaires pérennes suivies par l’intermédiaire de la programmation catégorielle ministérielle.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 ### ARTICLE 43 : Intégration au budget de l'État du financement de la mission d'accessibilité bancaire
 
@@ -9381,7 +9165,6 @@ En 2021, La Banque Postale recensait 1,04 millions de clients relevant de la mis
 Au titre de ces obligations spécifiques, La Banque Postale perçoit une rémunération complémentaire, calculée de manière à lui assurer une compensation proportionnée aux missions de service d’intérêt économique général qui lui sont confiées, qui doit être autorisée par la Commission européenne. L’utilisation du livret A pour réaliser des opérations courantes génère des coûts élevés pour La Banque Postale, notamment du fait de l’absence de moyens de paiement associés, qui entraîne une consommation accrue de services de guichet.
 
 <!-- p. 229 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 229 -->
 
 La rémunération versée à La Banque Postale en compensation de cette mission, pour la période 2021-2026, suit une trajectoire dégressive afin de répondre à l’exigence d’incitation à l’efficience de la mission prévue par la réglementation européenne, qui se décline comme suit :
 
@@ -9418,7 +9201,6 @@ Dans ce contexte, assurer le financement de la mission d’accessibilité bancai
 Par ailleurs, la réforme permettrait d’inciter l’opérateur à renforcer l’efficience de la mise en œuvre du dispositif, en cohérence avec les objectifs fixés par la Commission européenne en matière d’aides d’État.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 #### 2. Options possibles et nécessité de légiférer
 
@@ -9485,7 +9267,6 @@ Sans objet.
 Sans objet.
 
 <!-- p. 231 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 231 -->
 
 ##### 4.2. Évaluation des conséquences pour les administrations publiques concernées
 
@@ -9512,7 +9293,6 @@ Sans objet.
 Sans objet.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 #### 6. Mise en œuvre de la disposition
 
@@ -9535,7 +9315,6 @@ La convention formalisée entre l’État et La Banque Postale constitue le cadr
 La Banque Postale transmet chaque année avant le 30 juin au Ministre chargé de l’économie le compte séparé de la mission d’accessibilité bancaire établi selon les principes décrits dans cette même note. Ces éléments permettront ainsi de mesurer de manière concrète les modalités de mise en œuvre de la mission d’accessibilité bancaire et d’ajuster si nécessaire le montant de la compensation allouée à l’opérateur.
 
 <!-- p. 233 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 233 -->
 
 ### ARTICLE 44 : Prolongation et extension de l’expérimentation rendant obligatoire une tentative de médiation préalable pour certaines affaires familiales
 
@@ -9578,7 +9357,6 @@ Afin de bénéficier d’évaluations sur deux années pleines, ce délai a ét�
 En raison de la crise sanitaire, l’expérimentation n’a pas pu être étendue au-delà de 11 juridictions. Il est envisagé une nouvelle prolongation de l’expérimentation de la TMFPO, en l’élargissant par arrêté, comme prévu par la loi de finances pour 2021, à tous les tribunaux du ressort des cours d’appel comptant déjà une ou plusieurs juridictions expérimentales, à l’exception de celles de Paris, Versailles et de Saint-Denis de la Réunion, et pour une durée de deux ans, afin d’avoir une vision plus complète et davantage de données à analyser.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 33 juridictions seraient concernées, ce qui porterait à 44 le nombre de tribunaux judicaires expérimentant la TMFPO dans le cadre des modalités actuelles de financement du dispositif par les CAF (75  %) et le ministère de la justice (25 %).
 
@@ -9619,7 +9397,6 @@ Cela nécessite une prorogation du terme de l’expérimentation au 31 décembre
 Une nouvelle extension de l’expérimentation à de nouvelles juridictions pourra être envisagée ultérieurement.
 
 <!-- p. 235 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 235 -->
 
 #### 3. Dispositif juridique
 
@@ -9678,7 +9455,6 @@ Dépense réduite pour les personnes physiques, qui n’ont pas à acquitter une
 En tant que processus de construction ou reconstruction des liens familiaux, le développement de la médiation familiale a un impact favorable en matière d’égalité entre les hommes et les femmes.
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 ###### 4.1.4 Impact sur la stratégie d’ensemble relative aux personnes en situation de handicap (domaines, moyens à prévoir pour leur mise en œuvre…)
 
@@ -9713,7 +9489,6 @@ La « prestation de service » versée par les CAF correspond à 75 % d’un 
 178 806 affaires nouvelles relatives à l’exercice de l’autorité parentale, au droit de visite et à la fixation de la résidence habituelle de l’enfant, de la contribution à l’entretien de l’enfant ou de la pension alimentaire ont été enregistrées en 2019 par les tribunaux judiciaires[1].
 
 <!-- p. 237 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 237 -->
 
 Dans les 11 juridictions expérimentant la TMFPO, il a été constaté qu’environ 40 % de ces requêtes visaient à faire modifier un précédent jugement ou une convention homologuée, entrant ainsi dans le champ d’application de la TMFPO.
 
@@ -9764,7 +9539,6 @@ charge par les médiateurs libéraux = 108 ETP nécessaires
 [^2]: [2] Détail du calcul : 19 189 premiers entretiens +19 189 entretiens supplémentaires (19 189 /2*2) / 320 entretiens par médiateur – 10 % prise en
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 ### ARTICLE 45 : Répartition de la dotation globale de fonctionnement
 
@@ -9807,7 +9581,6 @@ b) A la première phrase du 1° du II, les mots : « 2022 à 75 % » sont re
 « A compter de 2023, les ensembles intercommunaux et les communes n’appartenant à aucun établissement public de coopération intercommunale à fiscalité propre qui cessent d’être éligibles au reversement des ressources du Fonds national de péréquation des ressources intercommunales et communales perçoivent les deux années suivant la dernière année d’éligibilité, à titre de garantie, une attribution égale, respectivement, à 75 % et 50 % du montant perçu l’année précédant celle au titre de laquelle ils ont perdu l’éligibilité. Pour déterminer la perte d’éligibilité et le montant de la garantie d’un ensemble intercommunal, une quote-part communale de l’attribution hors garantie perçue par l’ensemble intercommunal au périmètre de l’année précédant celle au titre de laquelle il a perdu l’éligibilité est calculée en fonction de l’insuffisance du potentiel financier par habitant des communes mentionné au IV de l’article L.  2334-4 et de leur population définie à l’article L. 2334-2. » ;
 
 <!-- p. 239 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 239 -->
 
 10° Au 2° du I de l’article L. 2334-40 :
 
@@ -9866,7 +9639,6 @@ ii) Sont ajoutés deux alinéas ainsi rédigés :
 La péréquation a été augmentée de 230 M€ en 2022, dont 190 M€ pour abonder les dotations de péréquation communales, 30 M€ pour la dotation d’intercommunalité et 10 M€ pour les dotations de péréquation départementales.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 La péréquation verticale a atteint, en 2022, 5,24 Md€ pour les communes (contre 5,05 Md€ en 2021) et 1,53 Md€ pour les départements (contre 1,52 Md€ en 2021).
 
@@ -9909,7 +9681,6 @@ En cas de perte d’éligibilité au reversement d’un ensemble intercommunal, 
 Le FNP DMTO, d’un montant de 1,89 Md€ en 2022, est un fonds de péréquation horizontale visant à redistribuer entre les départements le produit des DMTO perçu par ceux-ci, en fonction de critères de ressources et de charges. Il regroupe trois anciens fonds : le fonds DMTO « historique » ; le fonds de solidarité des départements (FSD) ; et le fonds de soutien interdépartemental (FSID), créé en 2019.
 
 <!-- p. 241 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 241 -->
 
 Il fait l’objet de deux prélèvements, calculés en fonction des DMTO : un premier prélèvement égal à 0,34 % du montant de l’assiette des DMTO perçus l’année précédant la répartition ; un second prélèvement, d’un montant fixe de 750 M€, auxquels sont éligibles les départements dont l’assiette des DMTO perçus l’année précédant la répartition est supérieure à 0,75 fois la moyenne nationale (le prélèvement est effectué par tranche, en fonction du montant de l’assiette). Ce second prélèvement est, pour chaque département, plafonné à 12 % du montant des DMTO perçus l’année précédente. Le reversement est effectué au sein de trois enveloppes, qui reprennent les modalités de répartition des trois fonds préexistants.
 
@@ -9948,7 +9719,6 @@ Les règles de calcul et de répartition du prélèvement et du reversement au t
 Le fonds national de péréquation des droits de mutation à titre onéreux perçus par les départements (FNP DMTO) en application des articles 1594 A et 1595 du code général des impôts a été créé par l’article 255 de la loi n°  2019-1479 du 28 décembre 2019. Il est codifié à l’article L. 3335-2 du code général des collectivités territoriales.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 ##### 1.3 Problème à résoudre, raisons pour lesquelles les moyens existants sont insuffisants et le cas échéant nécessité de procéder à une nouvelle modification des dispositifs existants
 
@@ -9989,7 +9759,6 @@ La garantie d’un an non renouvelable en cas de perte d’éligibilité au reve
 Le FNP DMTO fait l’objet d’un reversement effectué au sein de trois enveloppes. La première fraction de la première enveloppe, d’un montant fixe de 150 M€ et à laquelle 30 départements sont éligibles en 2022, fait intervenir le taux de TFPB départemental de l’année précédente dans sa répartition. Il est utilisé comme composant d’un indice synthétique mobilisant également le potentiel financier et le revenu par habitant.
 
 <!-- p. 243 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 243 -->
 
 Ce taux était analysé comme un indicateur proche, dans sa logique, à l’effort fiscal  : un taux de TFPB élevé traduit une difficulté à mobiliser d’autres ressources et constituait donc un facteur majorant les attributions au titre du FNP DMTO. A compter de 2022, cet indicateur ne peut plus être utilisé dans la répartition puisque les départements ne perçoivent plus de TFPB.
 
@@ -10018,7 +9787,6 @@ Afin de renforcer la prévisibilité des attributions individuelles de DSR, l’
 L’alignement des millésimes de population est nécessaire pour que l’indicateur de ratio de population résidant en QPV, critère d’éligibilité à la DPV, demeure objectif et rationnel. Il aurait néanmoins pour effet de priver certaines communes, pour lesquelles ce ratio deviendrait inférieur à 19 %, de l’éligibilité à la DPV. Afin d’éviter cet effet de bord de l’alignement, le projet d’article abaisse le ratio à 16 %.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 ##### Fonds de péréquation des ressources intercommunales et communales (FPIC)
 
@@ -10079,7 +9847,6 @@ Option 2 : supprimer l’exclusion au reversement liée à l’insuffisance de 
 Option 1 : Le niveau de hausse de la péréquation proposé permet d’assurer un renforcement de la vocation péréquatrice de la DGF.
 
 <!-- p. 245 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 245 -->
 
 Option 2 : Les mécanismes de péréquation, et notamment la DSU, nécessitent d’être alimentés chaque année de manière à financer leurs garanties internes ainsi que les collectivités nouvellement éligibles. Cette option conduirait par ailleurs à protéger, au sein de la DGF, le poids de composantes partiellement ou intégralement figées, au détriment des dotations réparties en fonction de la situation actuelle des collectivités.
 
@@ -10124,7 +9891,6 @@ L’option 1 est retenue.
 Elle permet d’assurer une meilleure adéquation entre le niveau des dotations versées et la situation effective des collectivités, tout en renforçant le niveau de solidarité à destination des collectivités les plus fragiles.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 ##### Niveau de la péréquation pour les communes des départements d’outre-mer
 
@@ -10189,7 +9955,6 @@ Il est, par ailleurs, compatible avec le droit européen en vigueur ou en cours 
 <!-- /tableau -->
 
 <!-- p. 247 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 247 -->
 
 #### 4. Impact de la disposition envisagée
 
@@ -10256,7 +10021,6 @@ Le projet de loi de finances sera présenté au comité des finances locales fin
 Un décret en Conseil d’État relatif à la répartition des dotations sera pris en application des dispositions prévues dans le présent article.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 Des notes d’information seront envoyées aux préfectures pour expliquer les nouvelles modalités de répartition des composantes de la DGF.
 
@@ -10269,7 +10033,6 @@ Aucun moyen supplémentaire n’est nécessaire.
 Les dispositions prévues dans le présent article ont vocation à s’appliquer dès la publication de loi de finances pour 2023.
 
 <!-- p. 249 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 249 -->
 
 ### ARTICLE 46 : Augmentation de la dotation de soutien aux communes pour la protection de la biodiversité et pour la valorisation des aménités rurales
 
@@ -10304,7 +10067,6 @@ D’un montant actuel de 24,3 M€, la dotation bénéficie :
 - aux communes de moins de 10 000 habitants dont le potentiel financier par habitant est inférieur au double du potentiel financier moyen par habitant des communes de la même strate démographique et dont le territoire terrestre est couvert à plus de 50 % par un site « Natura 2000 » mentionné à l’article L. 414-1 du code de l’environnement ;
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 - aux communes de moins de 10 000 habitants dont le potentiel financier par habitant est inférieur au double du potentiel financier moyen par habitant des communes de la même strate démographique, dont le territoire terrestre est en tout ou partie compris dans un cœur de parc national mentionné à l’article L. 331-1 du code de l’environnement et qui ont adhéré à la charte du parc national mentionnée à l’article L. 331-3 du même code ;
 
@@ -10333,7 +10095,6 @@ La hausse de la dotation serait répartie de la manière suivante :
 Avec la réforme, le nombre de communes qui pourraient bénéficier d’une attribution individuelle supérieure à 10  000 € pour la fraction « parcs naturels régionaux » passerait ainsi de 24 à 200 communes (selon les données disponibles à date).
 
 <!-- p. 251 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 251 -->
 
 La réforme permettrait de faire évoluer le montant de l’attribution individuelle par habitant de la manière suivante  (selon les données disponibles à date) :
 
@@ -10382,7 +10143,6 @@ Modification de l’article L. 2335-17 du CGCT.
 Cet article ne vise pas à transposer en droit français des normes juridiques européennes. Il est, par ailleurs, compatible avec le droit européen en vigueur ou en cours d’élaboration.
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 ##### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
@@ -10443,7 +10203,6 @@ La mesure poursuit et amplifie le mouvement de verdissement des concours financi
 Cette mesure n’a pas d’impact direct sur la jeunesse.
 
 <!-- p. 253 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 253 -->
 
 ##### 4.2. Évaluation des conséquences pour les administrations publiques concernées
 
@@ -10484,7 +10243,6 @@ Le dispositif proposé ne requiert pas de moyens particuliers pour sa mise en œ
 La présente mesure fera l’objet d’un suivi dans le cadre des projets annuels de performances (PAP) et rapports annuels de performances (RAP) de la mission « Relations avec les collectivités territoriales » ainsi que dans l’annexe au projet de loi de finances relative aux transferts financiers de l’État aux collectivités territoriales.
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 ### ARTICLE 47 : Prolongation des expérimentations de la loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel
 
@@ -10519,7 +10277,6 @@ Un cahier des charges approuvé par arrêté du ministre chargé de l’emploi f
 La crise sanitaire et économique a conduit à neutraliser une année d’expérimentation en raison de la baisse de l’activité économique, et ce malgré une dynamique croissante de demande d’habilitations sur cette même année. Une année supplémentaire d’expérimentation vise à sécuriser les entreprises adaptées, qui viennent de rentrer dans les dispositifs expérimentaux ou qui s’y engageront prochainement, en leur apportant de la visibilité sur les opérations que cet engagement induit en termes d’investissements et de réorganisations des recrutements nécessaires.
 
 <!-- p. 255 -->
-<!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 255 -->
 
 ##### 1.4. Objectifs poursuivis par la réforme (présentation de la logique de l’intervention)
 
@@ -10564,7 +10321,6 @@ Les aides financières susceptibles d’être octroyées aux entreprises adapté
 Les aides financières susceptibles d’être octroyées aux entreprises adaptées habilitées à mettre en œuvre l’expérimentation de l’article 79 (l’entreprise adaptée de travail temporaire) sont soumises au régime cadre N° SA.58982 relatif aux aides en faveur de l’emploi des travailleurs défavorisés et des travailleurs handicapés pour la période 2014-2023. Il s’agit d’une aide destinée à compenser les surcoûts liés à l’emploi de travailleurs handicapés dont l’intensité maximale ne peut excéder 100 % des coûts admissibles (dépenses liées à l’accompagnement - au sens large).
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 ##### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
@@ -10617,7 +10373,6 @@ La disposition proposée contribue directement à la mise en œuvre de la strat�
 Le taux de chômage de cette population de demandeurs d’emploi reste deux fois supérieur à celui du reste de la population générale. Le renforcement de l’expérimentation doit permettre de disposer des moyens d’apprécier l’impact des nouvelles formes d’emplois ouvertes par les expérimentations des articles 78 et 79 sur l’accès à l’emploi et à la qualification des travailleurs reconnus handicapés, sans emploi et éloignés du marché.
 
 <!-- p. 257 -->
-<!-- entete-page: PLF 2023 257 -->
 
 Projet de loi de finances
 
@@ -10640,7 +10395,6 @@ La population de l’expérimentation « CDD Tremplin » est toutefois plus je
 ###### 4.2.1. Incidences budgétaires (coûts/économies nets de la mesure proposée)
 
 <!-- p. 258 -->
-<!-- entete-page: 258 PLF 2023 -->
 
 Projet de loi de finances
 

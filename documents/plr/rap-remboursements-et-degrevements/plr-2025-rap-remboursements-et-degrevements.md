@@ -114,7 +114,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Remboursements et dégrèvements
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -139,7 +138,6 @@ Par rapport au montant prévisionnel inscrit en loi de finances initiale pour 20
 Deux des trois indicateurs de performance retenus pour ce programme ont atteint leur cible : la « part des demandes de remboursement de crédit de TVA et des restitutions de trop versé d’IS, ayant reçu une suite favorable ou partiellement favorable, traitées dans un délai égal ou inférieur à 30 jours » (indicateur 1.1) et le « taux net de réclamations contentieuses en matière d’IR, de prélèvement à la source (PAS) et de contribution à l’audiovisuel public des particuliers traitées dans un délai de 30 jours par les services locaux » (indicateur 1.3).
 
 <!-- p. 9 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 9 -->
 
 L’indicateur 1.2 « Ancienneté des demandes de remboursement de crédit de TVA non imputable qui ont fait l’objet d’un remboursement (partiel ou total) dans un délai strictement supérieur à 30 jours » manque la sienne, mais s’améliore par rapport à l’exercice 2024.
 
@@ -150,7 +148,6 @@ L’exécution 2025 des dépenses du programme 201 s’est soldée par un niveau
 L’unique indicateur du programme 201 (« taux de réclamations contentieuses relatives à la taxe d’habitation traitées dans le délai de 30 jours par les services locaux ») couvre historiquement près du tiers du contentieux traité par les services locaux de la Direction générale des Finances publiques. En 2025, cet indicateur atteint sa cible avec une plus large marge encore qu’en 2024, ce qui atteste de la réactivité et de la mobilisation constante de l’administration sur le traitement du contentieux de masse.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -184,7 +181,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 11 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -212,7 +208,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -252,7 +247,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 200 : Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs)
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -289,7 +283,6 @@ Les remboursements liés à la mécanique de l’impôt ont décru de 4,2 Md€ 
 - une baisse de 1,2 Md€ des remboursements de crédits de TVA, essentiellement liée à celle des montants demandés en remboursement par les entreprises (actuellement estimée à -3 % par rapport à 2024), tempérée par une légère amélioration du rythme de traitement de ces demandes par les services de la DGFiP ;
 
 <!-- p. 15 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 15 -->
 
 - une diminution de 0,9 Md€ des restitutions d’excédents d’acomptes d’IS, essentiellement expliquée par la relative stabilité des bénéfices des entreprises entre les années (et donc liée à une baisse similaire des recettes brutes de solde).
 
@@ -314,7 +307,6 @@ Les réalisations des indicateurs de performance 1.1 et 1.3 sont supérieures au
 ##### et de contribution à l'audiovisuel public des particuliers traitées dans un délai de 30 jours par les services locaux
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -351,7 +343,6 @@ Le processus de traitement des demandes de remboursement de crédits de TVA (RCT
 ##### Composante TVA de l’indicateur
 
 <!-- p. 17 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 17 -->
 
 Pour les RCTVA, l’indicateur de performance est largement respecté, assurant aux usagers le bénéfice de leurs droits le plus rapidement possible afin de ne pas pénaliser leur trésorerie. La proportion de demandes ayant reçu une suite favorable ou partiellement favorable, qui ont fait l’objet d’un remboursement en moins de 30 jours, s’établit en effet à 90,98 % en 2025 (contre 91,34 % en 2024). En dépit du léger repli (-0,36 point) constaté, la composante TVA enregistre, au 31 décembre 2025, un résultat national très supérieur à la cible fixée dans le cadre du projet annuel de performance (80 %). Composante IS de l’indicateur
 
@@ -382,7 +373,6 @@ Cet indicateur mesure la durée moyenne pour que les demandes de remboursement d
 La cible, ambitieuse, de l’indicateur avait été initialement arrêtée à 60 jours, et maintenue depuis. En 2025, l’indicateur a enregistré une légère amélioration, avec un délai moyen de traitement qui s’établit à 66,3 jours contre 67,1 jours en 2024. Ce résultat a été obtenu dans un contexte de hausse de plus de 7 % du nombre de demandes traitées en circuit long, lesquelles nécessitent des contrôles qualitatifs plus approfondis (137 577 demandes en 2025 contre 128 280 en 2024). Si l’objectif fixé à 60 jours n’est pas atteint, le niveau actuel de 66,3 jours permet aux services instructeurs de mener à bien l’analyse approfondie des demandes orientées en circuit long, et ainsi de limiter les risques sur les remboursements les plus significatifs et les plus complexes tout en permettant une restitution aux entreprises de leurs créances qui reste relativement rapide.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLRG – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -411,7 +401,6 @@ Au 31 décembre 2025, 96,1 % des réclamations avaient été traitées dans le d
 Le contexte est celui d’une légère augmentation des réclamations en matière d’IR (environ 790 000 décisions ont été prononcées par les services locaux en 2025, 763 000 en 2024, dont 96,1 % en moins de 30 jours). Les réclamations relatives au prélèvement à la source sont en reflux marqué, mais leur faible volume limite leur influence dans la réalisation de l’indicateur. En 2025, 9 600 réclamations ont été traitées (contre 12 000 en 2024) dont 97,0 % en moins de trente jours (96,7 % en 2024). Enfin, la suppression de la contribution à l’audiovisuel public en 2022 a conduit à un tarissement progressif des réclamations contentieuses en la matière : à peine plus de 300 affaires ont été traitées en 2025. Cette extinction progressive de contentieux résiduels explique la mise à l’écart de cette composante de l’indicateur à compter de 2026.
 
 <!-- p. 19 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 19 -->
 
 ## Présentation des crédits
 
@@ -484,7 +473,6 @@ Le contexte est celui d’une légère augmentation des réclamations en matièr
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p020-t372 pages=20-21 lignes="Prévision LFI 2025|Consommation 2025" -->
 - **Titre** : 2025 / CRÉDITS DE PAIEMENT
@@ -553,7 +541,6 @@ Le contexte est celui d’une légère augmentation des réclamations en matièr
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 21 -->
 
 ##### 2024 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -621,10 +608,8 @@ Le contexte est celui d’une légère augmentation des réclamations en matièr
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 23 -->
 
 <!-- tableau id=p023-t136 pages=23-24 lignes="Prévision LFI 2024|Consommation 2024" -->
 - **Titre** : 2024 / CRÉDITS DE PAIEMENT
@@ -690,7 +675,6 @@ Le contexte est celui d’une légère augmentation des réclamations en matièr
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p024-t321 pages=24 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -724,7 +708,6 @@ Le contexte est celui d’une légère augmentation des réclamations en matièr
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 25 -->
 
 <!-- tableau id=p025-t136 pages=25 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -735,7 +718,6 @@ Le contexte est celui d’une légère augmentation des réclamations en matièr
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -810,7 +792,6 @@ Le contexte est celui d’une légère augmentation des réclamations en matièr
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 27 -->
 
 <!-- tableau id=p027-t514 pages=27 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -823,12 +804,10 @@ Le contexte est celui d’une légère augmentation des réclamations en matièr
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
 <!-- p. 29 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 29 -->
 
 <!-- tableau id=p029-t171 pages=29 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -862,7 +841,6 @@ Le contexte est celui d’une légère augmentation des réclamations en matièr
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -917,7 +895,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 31 -->
 
 #### SOUS-ACTION
 
@@ -944,7 +921,6 @@ L’écart de -4,2 Md€ entre la prévision de loi de finances initiale (78,3 M
 Cette sous-action est résiduelle.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLRG – RAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -971,7 +947,6 @@ La sous-action 11-06 retrace les trop-perçus de PAS sur le prélèvement de sol
 Les dépenses de la sous-action se sont élevées à 0,5 Md€ en 2025, à un niveau semblable à celui de 2024 et en ligne avec les prévisions.
 
 <!-- p. 33 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 33 -->
 
 <!-- tableau id=p033-t167 pages=33 -->
 - **Titre** : ACTION 12 – Remboursements et dégrèvements liées à des politiques publiques
@@ -1016,7 +991,6 @@ Les dépenses de la sous-action se sont élevées à 0,5 Md€ en 2025, à un ni
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLRG – RAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -1043,7 +1017,6 @@ La baisse de 0,3 Md€ des remboursements de TICPE entre 2024 et 2025, de 2,0 Md
 Cette diminution est globalement conforme aux prévisions de la loi de finances initiale pour 2025 (1,6 Md€).
 
 <!-- p. 35 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 35 -->
 
 #### SOUS-ACTION
 
@@ -1071,7 +1044,6 @@ Le taux de prélèvement à la source est calculé à partir de l’impôt avant
 Cette sous-action permet d’isoler les remboursements de TICFE au profit des entreprises. Ils incluent les remboursements de trop-perçus, acquittés auprès des redevables légaux de la TICFE (généralement des fournisseurs d’électricité, mais également quelques auto-consommateurs), ainsi que les remboursements aux utilisateurs finaux professionnels, de manière à prendre en compte les exonérations partielles ou les taux réduits auxquels ceux-ci ont droit au regard de leur activité industrielle.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLRG – RAP – Budget général / Budget annexe -->
 
 Les dépenses de la sous-action se sont élevées à 0,1 Md€ en 2025, soit un niveau semblable à celui de 2024 et en ligne avec les prévisions de la loi de finances initiale.
 
@@ -1111,7 +1083,6 @@ Son exécution s’est élevée à 1,7 Md€ en 2025, supérieure de 0,4 Md€ �
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 37 -->
 
 <!-- tableau id=p037-t157 pages=37 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -1151,7 +1122,6 @@ Son exécution s’est élevée à 1,7 Md€ en 2025, supérieure de 0,4 Md€ �
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p038-t113 pages=38 -->
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation 245 581 062 42 028 648 |
@@ -1189,7 +1159,6 @@ Les dépenses se sont élevées à 3,3 Md€ en 2025, supérieures à la prévis
 Cette sous-action concerne principalement les dégrèvements et décharges opérés en matière d’impôt sur les sociétés. Les dépenses de gestion des produits d’IS (1,3 Md€ en 2025) ont augmenté de 0,1 Md€ par rapport à 2024 (1,2 Md€), comme prévu par la loi de finances initiale pour 2025.
 
 <!-- p. 39 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 39 -->
 
 #### SOUS-ACTION
 
@@ -1226,7 +1195,6 @@ Cette sous-action regroupe notamment les dégrèvements et restitutions opérés
 Les dépenses de la sous action 200-13-05 se sont élevées à 0,8 Md€ en 2025, inférieures en cela de 0,2 Md€ à leur exécution 2024 comme à la prévision de la loi de finances initiale pour 2025, principalement en raison de la réaffectation comptable des dégrèvements de la taxe sur les logements vacants sur la sous-action 200-13-06 en cours d’année.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLRG – RAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -1269,7 +1237,6 @@ Cette sous-action concerne les dations en paiement, les intérêts moratoires (d
 Les dépenses de la sous-action se sont élevées à 0,3 Md€ et ont été inférieures de 0,1 Md€ à l’exécution 2024, principalement en raison d’une baisse des dépenses liées aux contentieux de série (notamment les contentieux Messer et OPCVM) ainsi que d’un niveau plus important de dations en paiement en 2024.
 
 <!-- p. 41 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 41 -->
 
 Les dépenses ont été inférieures de 0,4 Md€ aux prévisions de la loi de finances initiale, principalement en raison de la baisse des dépenses liées aux contentieux de série.
 
@@ -1282,7 +1249,6 @@ Cette sous-action retrace les dégrèvements de prélèvement à la source faisa
 Les dépenses de la sous-action se sont élevées à 0,1 Md€ en 2025, à un niveau semblable à celui de 2024 et en ligne avec les prévisions de la loi de finances initiale pour 2025.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1310,7 +1276,6 @@ Les dépenses de la sous-action se sont élevées à 0,1 Md€ en 2025, à un ni
 # PROGRAMME 201 : Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs)
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1339,7 +1304,6 @@ Le programme est mis en œuvre par les services déconcentrés de la Direction g
 L’indicateur 1.1 « Taux de réclamations contentieuses relatives à la taxe d’habitation traitées dans le délai de 30 jours par les services locaux » couvre presque un tiers du contentieux traité par les services locaux de la Direction générale des Finances publiques. En 2025, cet indicateur a atteint sa cible, la dépassant encore légèrement davantage qu’en 2024 et 2023, ce qui atteste une nouvelle fois de la réactivité et de la mobilisation constante de la Direction générale des Finances publiques sur le traitement du contentieux de masse.
 
 <!-- p. 45 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 45 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -1348,7 +1312,6 @@ L’indicateur 1.1 « Taux de réclamations contentieuses relatives à la taxe d
 ##### INDICATEUR 1.1 : Taux net de réclamations contentieuses relatives à la taxe d'habitation traitées dans le délai de 30 jours par les services locaux
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1381,7 +1344,6 @@ Les réclamations refluent fortement en matière de TH (458 000 dossiers, soit u
 Au global à fin 2025, les services locaux ont traité près de 492 000 réclamations (contre 930 000 en 2024). Ces affaires ont été instruites dans le délai de trente jours dans 97,4 % des cas (+0,1 point par rapport à 2024).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits
 
@@ -1444,7 +1406,6 @@ Au global à fin 2025, les services locaux ont traité près de 492 000 réclama
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 49 -->
 
 ##### 2024 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1474,7 +1435,6 @@ Au global à fin 2025, les services locaux ont traité près de 492 000 réclama
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p050-t136 pages=50 lignes="Prévision LFI 2024|Consommation 2024" -->
 - **Titre** : 2024 / CRÉDITS DE PAIEMENT
@@ -1519,7 +1479,6 @@ Au global à fin 2025, les services locaux ont traité près de 492 000 réclama
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 51 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS (HORS DÉCRET DE SERVICES VOTÉS)
 
@@ -1541,7 +1500,6 @@ Au global à fin 2025, les services locaux ont traité près de 492 000 réclama
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -1588,12 +1546,10 @@ Au global à fin 2025, les services locaux ont traité près de 492 000 réclama
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
 <!-- p. 55 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 55 -->
 
 <!-- tableau id=p055-t171 pages=55 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1627,7 +1583,6 @@ Au global à fin 2025, les services locaux ont traité près de 492 000 réclama
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -1669,7 +1624,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 57 -->
 
 #### SOUS-ACTION
 
@@ -1705,7 +1659,6 @@ L’exécution 2025 s’établit proche de la prévision portée par la loi de f
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p058-t157 pages=58 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1741,7 +1694,6 @@ L’exécution 2025 de la sous-action s’établit finalement à 1,9 Md€. L’
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 59 -->
 
 <!-- tableau id=p059-t157 pages=59 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -1786,7 +1738,6 @@ Cette variation est portée par l’amélioration du processus de taxation des r
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p060-t266 pages=60 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE

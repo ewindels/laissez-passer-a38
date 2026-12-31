@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: MISSION SPORT JEUNESSE ET VIE ASSOCIATIVE 1 -->
 
 ## ANALYSES DE L’EXECUTION DU BUDGET DE
 
@@ -37,7 +36,6 @@ errata: []
 #### MAI 2012
 
 <!-- p. 2 -->
-<!-- entete-page: MISSION SPORT JEUNESSE ET VIE ASSOCIATIVE 3 -->
 
 # Mission
 
@@ -48,7 +46,6 @@ errata: []
 ## Programme 163 – Jeunesse et vie associative
 
 <!-- p. 4 -->
-<!-- entete-page: MISSION SPORT JEUNESSE ET VIE ASSOCIATIVE 5 -->
 
 # Sommaire
 
@@ -75,7 +72,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- entete-page: MISSION SPORT JEUNESSE ET VIE ASSOCIATIVE 7 -->
 
 ## Synthèse
 
@@ -98,7 +94,6 @@ En revanche, les autorisations d’engagement et les crédits de paiement du pro
 Par ailleurs, en méconnaissance des dispositions de l’article 15-II de la loi organique relative aux lois de finances, des reports de crédits supérieurs à 3 % du montant des crédits du programme Jeunesse et vie associative ont été observés en 2011. Il s’agit essentiellement de reports croisés en provenance du programme 316-Soutien exceptionnel à l’activité économique et à l’emploi. Ces crédits ont été reportés dans des
 
 <!-- p. 7 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ##### conditions contraires à l’engagement explicite qu’avait pris le gouvernement, dans le PLFR du 19 décembre 2008, quant à la durée d’utilisation, strictement délimitée dans le temps, des crédits du plan.
 
@@ -113,7 +108,6 @@ c) Enfin, s’agissant du suivi budgétaire de la mission deux points d’attent
 Concernant la CAC, dans le cadre du PLF 2012, le secrétariat général a annoncé qu’une refonte des clés de déversement avait été opérée sur la base d’une enquête réalisée au premier semestre 2011 auprès des services déconcentrés sur l’activité des personnels afin de tenir compte notamment de la suppression du programme support qui a fusionné avec le programme 124-Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative de la mission Solidarité, insertion et égalité des chances. Toutefois, il conviendrait de s’assurer auprès des services concernés de la pertinence des modalités de calcul des nouvelles clefs de déversement de la comptabilité d’analyse des coûts.
 
 <!-- p. 8 -->
-<!-- entete-page: MISSION SPORT JEUNESSE ET VIE ASSOCIATIVE 9 -->
 
 Par ailleurs, depuis le 1er janvier 2011 les programmes des ministères sociaux sont gérés dans Chorus, système d’information partagé par l’ensemble des agents des services centraux et déconcentrés. La mise en œuvre de Chorus s’est accompagnée de difficultés importantes, notamment dans les services déconcentrés si bien que l’analyse de l’exécution des crédits par sous-action est impossible.
 
@@ -130,12 +124,10 @@ L’évolution dynamique des crédits consacrés au service civique conduit par 
 Recommandation n° 1 : stabiliser le mode de calcul de l’indemnité pour absence de club résident et de la redevance prévues par les articles 39.1.3 et suivants du contrat de concession. Recommandation n° 2 : évaluer la soutenabilité budgétaire et financière du service civique afin d’éviter les incertitudes de budgétisation et d’opérer les arbitrages éventuels concernant les autres actions du programme ou de la mission. Recommandation n° 3 : mettre fin au recours au CNDS par la voie du fonds de concours afin de se conformer au droit budgétaire. Recommandation n° 4 : veiller à la bonne utilisation de Chorus en particulier dans les services déconcentrés en tenant compte des enjeux financiers de la mission ; mettre en place un référentiel d’activités et harmoniser les éléments de budgétisation des services de l’Etat. Recommandation n° 5 : s’assurer auprès des services concernés de la pertinence des modalités de calcul des nouvelles clefs de déversement de la comptabilité d’analyse des coûts.
 
 <!-- p. 9 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Recommandation n° 6 : évaluer l’efficacité des dépenses fiscales de la mission. Recommandation n° 7 : élaborer un avenant au contrat conclu avec Sport partenariat afin de lever les ambiguïtés de nature à avoir des incidences financières sur le budget de l’Etat.
 
 <!-- p. 10 -->
-<!-- entete-page: MISSION SPORT JEUNESSE ET VIE ASSOCIATIVE 11 -->
 
 # Introduction
 
@@ -154,7 +146,6 @@ Le rattachement ministériel de la mission a évolué de manière significative 
 ##### Une mission qui a perdu son programme support en 2011
 
 <!-- p. 11 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 #### 1 - Tableau de synthèse de l’exécution en AE/CP
 
@@ -185,7 +176,6 @@ Le rattachement ministériel de la mission a évolué de manière significative 
 ##### Enfin, les fonds de concours restent importants sur le programme Sport : Ils s’élèvent à 17,08M€ en AE et 18,13 M€ en CP.
 
 <!-- p. 12 -->
-<!-- entete-page: MISSION SPORT JEUNESSE ET VIE ASSOCIATIVE 13 -->
 
 #### 2 - L’évolution par rapport à 2010
 
@@ -208,7 +198,6 @@ En revanche, s’agissant du programme Jeunesse –  vie associative, les autori
 ##### 219 dans le cadre du transfert de la gestion de la masse salariale des établissements publics.
 
 <!-- p. 13 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 #### 2 - La programmation initiale des crédits : les hypothèses structurantes
 
@@ -229,7 +218,6 @@ La programmation budgétaire initiale (PBI) et les documents prévisionnels de g
 La principale sous-estimation budgétaire 2011 concerne l’indemnité pour absence de club résident due au Consortium Stade de France, pour lequel 5 M€ avaient été inscrits en LFI1 1 Un montant que le CBCM jugeait insuffisant
 
 <!-- p. 14 -->
-<!-- entete-page: MISSION SPORT JEUNESSE ET VIE ASSOCIATIVE 15 -->
 
 ##### alors que c’est finalement 8,22 M€ qui auront été nécessaires pour ce dispositif.
 
@@ -248,7 +236,6 @@ Jusqu’en 2011, le montant des quatre échéances annuelles était calculé sur
 Ce nouveau mode de calcul permet de connaître précisément le montant de l’avance à payer au titre de l’indemnité pour absence de club résident au moment des négociations budgétaires. Il entraîne, en revanche, pour l’année n+2 l’obligation de constituer une provision largement évaluative. Le CBCM évalue la charge à payer à un montant de l’ordre de 0,65 M€. Ainsi dans ce nouveau schéma, l’incertitude sur le montant de l’indemnité porte sur une année sur trois.
 
 <!-- p. 15 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ##### 2) calcul de la redevance due à l’Etat
 
@@ -263,7 +250,6 @@ Recommandation n° 1 : Stabiliser le mode de calcul de l’indemnité pour absen
 2 Saisi le 14 décembre 2010 par la Cour de cassation d’une question prioritaire de constitutionnalité relative à la conformité aux droits et libertés de l’article unique de la loi n° 96-1077 du 11 décembre 1996 relative au contrat de concession du Stade de France, le Conseil constitutionnel a déclaré cette disposition contraire à la Constitution car elle s’abstient d’indiquer le motif précis de la validation du contrat de concession.
 
 <!-- p. 16 -->
-<!-- entete-page: MISSION SPORT JEUNESSE ET VIE ASSOCIATIVE 17 -->
 
 <!-- tableau id=p016-t203 pages=16 -->
 - **Titre** : marges de manœuvre des autres actions, comme l’illustre le tableau ci-dessous.
@@ -287,7 +273,6 @@ L’exercice budgétaire 2011 a été contraint par l’intervention supplément
 ##### Le dispositif du service civique a été institué par la loi n° 2010-241 du 10 mars 2010 et mis en œuvre par l’agence du
 
 <!-- p. 17 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 service civique à compter du 12 mai 2010. L’agence a été constituée sous forme d’un groupement d’intérêt public (GIP) entre l’Etat, l’Agence nationale pour la cohésion sociale et l’égalité des chances, l’Institut national de la jeunesse et de l’éducation populaire et l’Association France volontaires. Elle est dotée d’un agent comptable.
 
@@ -298,7 +283,6 @@ Pour des raisons historiques, la prise en charge des cotisations sociales pour l
 L’estimation que fait la DJEPVA des dépenses des trois dispositifs (service civil volontaire, volontariat associatif et service civique) pour la période 2006 à 2010 fait toutefois apparaître un montant versé par l’Etat supérieur au coût réel des exonérations : l’écart entre les sommes versées (12 853 000 €) et le montant dû de 9 987 804 € serait ainsi de 2 865 196 €. Le trop-versé résulte notamment de la difficulté à apprécier le nombre d’entrées dans le dispositif en fin d’année civile alors que le versement à l’ACOSS doit être estimé au plus tard en novembre et que le rythme d’entrée des jeunes dans le dispositif est très fortement décalé sur les derniers mois de l’année civile. Au titre de l’année 2011, un montant de 19 476 633 € a été versé à l’ACOSS dans le cadre des dispositifs du service civique et du volontariat associatif, correspondant aux dépenses réelles constatées au 10 octobre
 
 <!-- p. 18 -->
-<!-- entete-page: MISSION SPORT JEUNESSE ET VIE ASSOCIATIVE 19 -->
 
 ##### 2011 et à une projection appuyée sur des hypothèses de montée en charge pour la fin de l’année.
 
@@ -311,7 +295,6 @@ L’estimation que fait la DJEPVA des dépenses des trois dispositifs (service c
 3 Le contrôle est exercé par le contrôleur général économique et financier.
 
 <!-- p. 19 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ### C - LES DEPENSES DE L’EXERCICE
 
@@ -336,7 +319,6 @@ Les tableaux n° 3 et 4 joints en annexe retracent l’évolution de l’exécut
 ##### Le programme Sport concentre l’essentiel des fonds de concours de la mission. En 2010, il a bénéficié de l’ouverture de 19,61 M€ en AE et de 21,68 M€ en CP.
 
 <!-- p. 20 -->
-<!-- entete-page: MISSION SPORT JEUNESSE ET VIE ASSOCIATIVE 21 -->
 
 En 2011, le fonds de concours versé par le CNDS s’élevait à 16 M€ et doit atteindre 19,5 M€ en 2012. Ce recours récurrent au fonds de concours a été dénoncé à plusieurs reprises par la Cour. Le principe et le montant du fonds de concours, qui est approuvé par le conseil d’administration de l’établissement, sont de facto décidés en dehors du CNDS, c’est-à-dire par le ministère. Or le Conseil constitutionnel a jugé que les prélèvements qui revêtaient un « caractère obligatoire (…) ne [figuraient] pas parmi les recettes qui [pouvaient] abonder un fonds de concours4 ». Le recours au CNDS s’opère donc en méconnaissance du droit budgétaire et doit donc cesser.
 
@@ -349,7 +331,6 @@ Ces crédits ont été reportés depuis un programme attaché au plan de relance
 4 CC, décision n° 2005-528 du 15 décembre 2005, Loi de financement de la sécurité sociale pour 2006. 5 « 2° Les crédits inscrits sur les autres titres du programme bénéficiant du report peuvent être majorés dans la limite globale de 3 % de l'ensemble des crédits initiaux inscrits sur les mêmes titres du programme à partir duquel les crédits sont reportés. Ce plafond peut être majoré par une disposition de loi de finances. »
 
 <!-- p. 21 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ##### dans le projet de loi de finances pour 2010. Les crédits non consommés à la fin de l’année 2010 seront annulés ».
 
@@ -374,7 +355,6 @@ L’ensemble de ces crédits mis en réserve a été annulé, soit par la LFR du
 ##### Programme 219
 
 <!-- p. 22 -->
-<!-- entete-page: MISSION SPORT JEUNESSE ET VIE ASSOCIATIVE 23 -->
 
 La principale opération de fongibilité a été opérée, au détriment des investissements dans les CREPS et Ecoles pour 1,12 M€ en AE et 0,58 M€ en CP, afin de couvrir le solde du besoin de règlement de la tranche du 15 novembre 2011 de l’indemnité pour absence de club résident au Stade de France.
 
@@ -401,7 +381,6 @@ Le montant de charges à payer recensé en 2010 s’est élevé à 105 034,60 �
 En outre, un mouvement important a concerné le dispositif Envie d’agir : après redéploiement des crédits du programme Jeunesse - Vie associative, une enveloppe de 3,2 M€ a été constituée pour l’année 2011.
 
 <!-- p. 23 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 #### 4 - L’usage de la globalisation et de la fongibilité par les responsables de programme
 
@@ -420,7 +399,6 @@ Depuis le 1er janvier 2011 les programmes des ministères sociaux sont gérés d
 Dans les services déconcentrés de métropole, les CSP sont rattachés aux directions régionales des finances publiques (DRFIP). Ils sont chargés du traitement de la dépense et des recettes non fiscales, ainsi que de la gestion des actifs pour l’ensemble des programmes des ministères sociaux traités par les directions régionales de la jeunesse, des sports et de la cohésion sociale (DRJSCS), les directions départementales de la cohésion sociale (DDCS) et les directions départementales de la cohésion sociale et de la protection des populations (DDCSPP).
 
 <!-- p. 24 -->
-<!-- entete-page: MISSION SPORT JEUNESSE ET VIE ASSOCIATIVE 25 -->
 
 La mise en œuvre de Chorus s’est accompagnée de difficultés importantes, notamment dans les services déconcentrés, si bien que l’analyse de l’exécution des crédits par sous-action s’est avérée impossible.
 
@@ -441,7 +419,6 @@ Dans le cadre du PLF 2012, le secrétariat général a annoncé qu’une refonte
 Recommandation n° 5 : s’assurer auprès des services concernés de la pertinence des modalités de calcul des nouvelles clefs de déversement de la comptabilité d’analyse des coûts.
 
 <!-- p. 25 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 #### d) L’évolution des conditions de mise en œuvre de la justification au premier euro en 2011
 
@@ -464,7 +441,6 @@ Au cours du budget triennal 2009-2011, une refonte du volet performance s’est 
 ##### L’indicateur 1.1 « Licences délivrées par les fédérations sportives (nombre et taux par publics prioritaires) » est associé à l’objectif « Accroître la pratique sportive, notamment au sein des clubs, en apportant une attention particulière aux publics prioritaires ».
 
 <!-- p. 26 -->
-<!-- entete-page: MISSION SPORT JEUNESSE ET VIE ASSOCIATIVE 27 -->
 
 Cet indicateur souffre d’une faiblesse majeure en ce qu’il regroupe « les licences stricto sensu et les autres titres de participation (ATP) délivrés, par exemple, pour une pratique sportive occasionnelle ». Si la promotion des ATP a sa place dans la stratégie ministérielle du programme « sport » visant à accroitre la pratique sportive au sein des clubs, le fait de réunir licences et ATP dans un même indicateur composite ne permet pas d’apprécier correctement la performance du programme.
 
@@ -479,7 +455,6 @@ Dans le cadre de l’élaboration du PAP 2011, le dispositif de performance du p
 - 1.2. "Part des jeunes engagés dans le service civique et peu ou pas diplômés". Une seule évolution a été proposée pour le PAP 2012, la suppression de l’indicateur 3.2 (« Rapport entre le nombre d'injonctions et le nombre de contrôles ») de l’objectif 3 «Améliorer la sécurité des mineurs accueillis collectivement à l’occasion des vacances scolaires et des loisirs ».
 
 <!-- p. 27 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ## III - ANALYSE SPECIFIQUE DE QUATRE ASPECTS DE L’EXERCICE
 
@@ -523,7 +498,6 @@ Les dépenses de la mission en 2011, sur les deux programmes 219 et 163, s’él
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION SPORT JEUNESSE ET VIE ASSOCIATIVE 1 -->
 
 #### 2 - La position de l’exercice 2011 au regard du budget triennal 2011-2013
 
@@ -550,7 +524,6 @@ Les dépenses de la mission en 2011, sur les deux programmes 219 et 163, s’él
 dans les écoles et pour l’installation du Musée national du sport à Nice. S’agissant du programme jeunesse, la pluriannualité doit permettre d’anticiper la montée en puissance du service civique et d’engager la réflexion concernant le devenir des autres actions du programme.
 
 <!-- p. 30 -->
-<!-- entete-page: MISSION SPORT JEUNESSE ET VIE ASSOCIATIVE 29 -->
 
 ### B - LES DEPENSES FISCALES ET LEUR
 
@@ -580,7 +553,6 @@ Le coût total des dépenses fiscales s’élevait à 1 596 M€ en 2010 et à 1
 ##### Par ailleurs, le nombre de dispositifs rattachés au programme 163 - 16 au total - pose question : soit ces rattachements sont artificiels et nuisent alors à l’analyse de l’effort budgétaire consenti en faveur de la
 
 <!-- p. 31 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 jeunesse et de la vie associative, soit ces dispositifs sont correctement rattachés au programme et sont alors l’illustration du caractère excessivement complexe des instruments de soutien à la jeunesse et à la vie associative, ce qui invite à les rationnaliser.
 
@@ -606,7 +578,6 @@ Le ministre de l’éducation nationale, de la jeunesse et de la vie associative
 6 Source PLF 2012, questionnaire parlementaire
 
 <!-- p. 32 -->
-<!-- entete-page: MISSION SPORT JEUNESSE ET VIE ASSOCIATIVE 31 -->
 
 « Réduction d’impôt (60 %) au titre des dons faits par les entreprises à des œuvres ou organismes d’intérêt général », une publication du secteur associatif évalue en 2008 le mécénat sous toutes ses formes (financier, en nature et de compétences) à 2,5 Md €, réalisés par 23 % des entreprises de plus de 20 salariés, soit près de 30 000 entreprises7. L’objectif de la mesure, issue de la loi du 1er août 2003, qui était d’augmenter la part des ressources issues du mécénat dans les budgets des organismes bénéficiaires, produit donc ses effets. L’augmentation des créations de fondations d’entreprises et de fonds de dotation semble attester de l’efficacité de la mesure puisqu’ont vu le jour plus de 150 fondations depuis 2004 et 288 fonds de dotation depuis la publication du décret d’application de l’article 140 de la loi de modernisation de l’économie. »
 
@@ -633,7 +604,6 @@ l’avantage en nature résultant de la prise en charge par le club de la rémun
 [^7]: 7 - Source : ADMICAL CSA étude « le mécénat d’entreprise en France » publiée en juillet 2008.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION SPORT JEUNESSE ET VIE ASSOCIATIVE 1 -->
 
 ###### Dépenses d'intervention supérieures à 20 M€
 
@@ -655,7 +625,6 @@ l’avantage en nature résultant de la prise en charge par le club de la rémun
 Le tableau n°1 joint en annexe retrace en exécution les dépenses d’intervention sur moyenne période 2007 – 2011 et notamment les principaux dispositifs qu’elles recouvrent. Programme Sport
 
 <!-- p. 34 -->
-<!-- entete-page: MISSION SPORT JEUNESSE ET VIE ASSOCIATIVE 33 -->
 
 Si l’on fait abstraction des années 2007 et 2008 qui sont atypiques à un double titre, en raison de l’existence des crédits du plan national de développement du sport (PNDS) et parce que les conventions pluriannuelles n’avaient pas encore été mises en place, on remarque une quasi-stabilité des subventions aux fédérations sportives agréées sur la période 2009-2011, autour de 96 M€ chaque année.
 
@@ -672,7 +641,6 @@ En revanche, les crédits alloués à la structuration du tissu associatif, au n
 Les crédits dédiés aux fédérations et associations nationales ont été réduits, qu’il s’agisse de ceux qui relevaient du développement de la vie associative ou de ceux destinés aux fédérations agréées de jeunesse et d’éducation populaire (pour les premiers : 1,2 M€ en PLF 2009, 1 M€ en 2010, 0,9 M€ en 2011, 0,4 M€ en 2012 ; pour les autres : 10,6 M€ en PLF 2009, 10,4 M€ en 2010, 9,5 M€ en 2011, 9,1 M€ en 2012). Les crédits délégués aux services déconcentrés pour conduire des politiques partenariales locales (23 M€ en 2009, 20,6 M€ en 2010, 13 M€ en 2011 et 2012), et soutenir des initiatives individuelles des jeunes ou les métiers de l’animation au travers d’aides apportées, dans le cadre de parcours individuels de formation à des métiers de l’animation, ont subi une forte réduction.
 
 <!-- p. 35 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ### D - LES OPERATEURS RATTACHES A LA
 
@@ -707,7 +675,6 @@ Les crédits dédiés aux fédérations et associations nationales ont été ré
 8 Dont 16 CREPS que l’on peut considérer comme un seul opérateur.
 
 <!-- p. 36 -->
-<!-- entete-page: MISSION SPORT JEUNESSE ET VIE ASSOCIATIVE 1 -->
 
 <!-- tableau id=p036-t184 pages=36 -->
 | Total opérateurs mission "Sport, jeunesse et vie associative" | 2007 | 2008 | 2009 | 2010 | 2011 | Evolution en % |
@@ -740,7 +707,6 @@ montagne (ENSM) ; Ecole nationale de voile et des sports nautiques (ENVSN) ; Ins
 9 Cinq en 2009 (Picardie, Chalain, Houlgate, Mâcon et Limoges) et trois en 2010 (Ajaccio, Voiron et Dinard).
 
 <!-- p. 37 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ##### Le montant des crédits alloués aux opérateurs de l’Etat s’élevait à 36 345 188 € en AE et 55 598 787 € en CP en 201110.
 
@@ -759,7 +725,6 @@ Un premier projet d’avenant, intervenu tardivement, s’est vu opposer un refu
 10 Réalisation 2011 – source « projet de RAP 2011 ». 11 Courrier du CBCM au directeur des sports en date du 1er février 2012.
 
 <!-- p. 38 -->
-<!-- entete-page: MISSION SPORT JEUNESSE ET VIE ASSOCIATIVE 37 -->
 
 Recommandation n° 7 : élaborer un avenant au contrat conclu avec Sport partenariat afin de lever les ambiguïtés de nature à avoir des incidences financières sur le budget de l’Etat. Programme 163 - Jeunesse et vie associative
 
@@ -778,7 +743,6 @@ L’agence relève de modalités particulières de contrôle exercées par un co
 L’INJEP est l’opérateur national choisi pour mettre en œuvre les actions de l’Union européenne en faveur de la jeunesse (agence française du programme européen Jeunesse en action), il bénéficie à ce titre de 18 emplois hors plafond. 2 nouveaux emplois hors plafond ont été créés et financés par des crédits européens pour le programme CATSAM (Centre d’assistance technique et stratégique pour les agences méditerranéennes II) dont l’appel d’offres a été remporté en juillet 2010 par l’établissement.
 
 <!-- p. 39 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 La direction de la jeunesse, de l’éducation populaire et de la vie associative assure la tutelle de l’Institut national de la jeunesse et de l’éducation populaire. Un contrat d’objectifs et de moyens pluriannuel (2010-2012) a été signé entre le ministère chargé de la jeunesse et l’INJEP. Ce contrat mentionne les engagements de l’opérateur et sa contribution aux objectifs du programme.
 
@@ -803,7 +767,6 @@ La DJEPVA n’est pas en mesure d’anticiper précisément l’évolution du no
 ##### Programme Sports
 
 <!-- p. 40 -->
-<!-- entete-page: MISSION SPORT JEUNESSE ET VIE ASSOCIATIVE 39 -->
 
 S’agissant du droit à l’image collective (DIC) des sportifs professionnels, l’ACOSS a rappelé au ministère des sports qu’après la fin du DIC, prévu par la loi de financement de la sécurité sociale pour 2010 avec effet au 30 juin 2010, des rectifications peuvent porter sur les trois années suivantes à la demande des unions de recouvrement. Seule l’ACOSS dispose des données en matière de cotisations, qu’elle transmet au ministère des sports après chaque trimestre échu.
 
@@ -820,7 +783,6 @@ La direction de la sécurité sociale préside trois fois par an un groupe de su
 Au titre du programme 163, l’État n’a pas de dette à l’égard de l’ACOSS s’agissant du service civique. A la mi-novembre, la direction évalue à partir des chiffres connus pour les mois de janvier à septembre le nombre de jeunes susceptibles d’entrer dans le dispositif avant la fin de l’année civile. Elle analyse les variations intervenues, prenant en compte la durée effective des contrats signés - quand celle-ci est connue - et la proportion de jeunes qui disposent d’une bourse sur critères sociaux, et établit sur ce fondement une prévision de la somme due à l’ACOSS. Celle-ci procède sur cette base à une facturation provisoire qui donne lieu à un règlement. Au premier trimestre 2012, une rencontre est prévue pour établir avec l’ACOSS une facturation définitive pour les années 2008 et 2009, 2010 et 2011.
 
 <!-- p. 41 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ##### 4) Mettre un terme au recours récurrent au CNDS par voie de fonds de concours et justifier au premier euro les recours ponctuels qui pourraient être réalisés auprès de cet établissement.
 
@@ -845,7 +807,6 @@ Au titre de l’exercice 2011, la Cour formule sept recommandations :
 Recommandation n° 2 : évaluer la soutenabilité budgétaire et financière du service civique afin d’éviter les incertitudes de 12 - Étude « Les fonds et fondations en France de 2001 à 2010 » réalisée par Odile de Laurens de l'observatoire de la Fondation de France en partenariat avec le Centre français des Fondations avec la collaboration du bureau des associations et fondations du ministère de l'Intérieur et le concours de Viviane Tchernonog, directeur de recherche au CNRS.
 
 <!-- p. 42 -->
-<!-- entete-page: MISSION SPORT JEUNESSE ET VIE ASSOCIATIVE 41 -->
 
 ##### budgétisation et d’opérer les arbitrages éventuels concernant les autres actions du programme ou de la mission.
 
@@ -860,7 +821,6 @@ Recommandation n° 4 : veiller à la bonne utilisation de Chorus en particulier 
 ##### Recommandation n° 7 : élaborer un avenant au contrat conclu avec Sport partenariat afin de lever les ambigüités de nature à avoir des incidences financières sur le budget de l’Etat.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION SPORT JEUNESSE ET VIE ASSOCIATIVE 1 -->
 
 ## V - ANNEXES
 

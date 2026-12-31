@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -202,7 +201,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # : Justice
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Justice Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -229,7 +227,6 @@ Le plafond d’autorisation d’emplois (PAE) en LFI s’élevait à 90 667 éq
 Le schéma d’emplois, fixé à 720 équivalents temps plein (ETP) en LFI a, quant lui, été augmenté de 695 emplois en cours de gestion, pour pérenniser les agents contractuels recrutés initialement pour un an au titre du volet civil de la justice de proximité et ceux de la lutte contre les violences intra familiales, pour accompagner la généralisation de l’intermédiation des pensions alimentaires dans les tribunaux, et pour prendre en compte le décalage de l’ouverture du centre de détention de Koné de 2021 sur 2022.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Justice Mission 11 -->
 
 Le schéma d’emplois a finalement été réalisé à hauteur de 1 334 ETP, soit une sous-exécution de 162 ETP, liée à des recrutements moins importants que prévus sur les personnels de surveillance de l’administration pénitentiaire.
 
@@ -258,7 +255,6 @@ Divers projets, comme des stages à l’attention des jeunes, ont été financé
 ##### En ce qui concerne la politique publique de l’accès au droit, la LFI pour 2022 lui a alloué 12,3 M€ dont 1,6 M€ pour la contribution du ministère de la justice au fonds national France services (+30 %) qui a atteint finalement 2,2 M€ en
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Justice Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 exécution. Le ministère a continué de renforcer le maillage territorial des point-justice. Fin 2022, près de 97  % de la population pouvait accéder à un point-justice en moins de 30 minutes par voie routière.
 
@@ -281,7 +277,6 @@ L’axe 1 du PTN (adaptation du socle technique et des outils de travail) a ét
 Concernant l’axe 2 relatif aux évolutions applicatives, un renforcement de la gouvernance a été opéré par la mise en place de comités numériques, réunissant les directeurs d’administration sous la coordination du secrétariat général. Les comités suivent tout particulièrement l’évolution d’une quinzaine de grands projets regroupés au sein d’un «  TOP CSTN », qui sont axés sur la facilitation de l’exécution de la justice au quotidien, la simplification du travail par les agents et l’obtention de gains significatifs pour le justiciable.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Justice Mission 13 -->
 
 S’agissant de la chaîne de soutien de proximité (axe 3), un programme de réorganisation a été initié, piloté de manière collégiale au sein du ministère, avec pour objectif d’aborder les problématiques en matière de compétences et d’outillage.
 
@@ -306,7 +301,6 @@ Dans le champ de l’administration pénitentiaire, la mise en œuvre des mesure
 Au-delà de cette politique favorisant les alternatives à l’incarcération et à l’aménagement des peines, les moyens attribués à l’administration pénitentiaire par la LFI 2022 lui ont permis de consolider son action dans la mise en œuvre de ses priorités.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Justice Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 Dans un contexte de forte augmentation de la population carcérale, l’administration pénitentiaire a poursuivi la mise en œuvre du programme immobilier de création de 15 000 places de prisons supplémentaires, avec un schéma d’emplois destiné à armer les nouveaux établissements et à achever le plan de renforcement des effectifs des services pénitentiaires d’insertion et de probation. Elle a bénéficié de mesures catégorielles permettant de reconnaître les missions pénitentiaires et l’engagement des personnels, de favoriser l’attractivité des métiers et de fidéliser les agents en leur offrant de meilleurs perspectives d’évolution.
 
@@ -325,7 +319,6 @@ En ce qui concerne la réinsertion des personnes placées sous main de justice, 
 Le numérique en détention (NED) constitue, enfin, l’un des projets phares portés par l’administration pénitentiaire dans le cadre du plan de transformation numérique du ministère de la Justice. Il permet de dématérialiser plusieurs tâches courantes de la vie en détention afin de faciliter la gestion administrative par les personnels pénitentiaires, d’atteindre l’objectif « zéro papier » et d’améliorer la prise en charge des personnes écrouées en luttant notamment contre la fracture numérique.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Justice Mission 15 -->
 
 ##### COMPTABILITÉ ANALYTIQUE
 
@@ -358,7 +351,6 @@ Enfin, l’ouverture en fin d’année 2021 de l’accès aux restitutions de do
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Justice Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 ##### OBJECTIF 2 : Favoriser la réinsertion (P107)
 
@@ -405,7 +397,6 @@ Enfin, l’ouverture en fin d’année 2021 de l’accès aux restitutions de do
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Justice Mission 17 -->
 
 ##### Indicateur 4.2 : Taux d'inscription des jeunes pris en charge dans un dispositif d'insertion sociale et professionnelle ou de formation (P182)
 
@@ -429,7 +420,6 @@ Enfin, l’ouverture en fin d’année 2021 de l’accès aux restitutions de do
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Justice Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -487,7 +477,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Justice Mission 19 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -559,10 +548,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Justice Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Justice Mission 21 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -658,7 +645,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Justice Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 <!-- p. 23 -->
 
@@ -667,7 +653,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 166 : Justice judiciaire
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Justice judiciaire Programme n° 166 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -698,7 +683,6 @@ Afin de redonner du sens à la peine et de favoriser la réinsertion des personn
 Enfin, cette loi entérine la suppression progressive du rappel à la loi et la création d’une nouvelle mesure alternative aux poursuites, l’avertissement pénal probatoire.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2022 Bilan stratégique Justice judiciaire Programme n° 166 25 -->
 
 ##### 1.2 La poursuite du renforcement de la justice de proximité
 
@@ -725,7 +709,6 @@ Lors de la troisième édition d’un dialogue de gestion qui lui a été spéci
 En 2022, en cohérence avec le projet de loi et de programmation 2018-2022 et de réforme pour la justice, les services judiciaires ont bénéficié, en LFI, d’un budget de 3 849,1 M€ en augmentation de 128,3 M€, soit +3,4 % par rapport à la LFI 2021.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Justice judiciaire Programme n° 166 Bilan stratégique PLR 2022 -->
 
 Les crédits de rémunération (hors CAS pensions) s’élevaient en LFI à 1 793,4 M€, permettant notamment de financer le schéma d’emplois fixé en LFI à 40 emplois. Ce dernier a été fortement revu à la hausse en gestion, afin de tenir compte des éléments suivants :
 
@@ -766,7 +749,6 @@ Au-delà de ces saisines individuelles, pour répondre à un besoin récurrent d
 Par ailleurs, dans le contexte de recensement des bonnes pratiques initié par le garde des Sceaux au sein du ministère de la Justice, le bureau AccOr.J a identifié les bonnes pratiques mises en œuvre dans les juridictions, les a analysées, sélectionnées puis diffusées sur le site « bonnes pratiques » accessible à l’ensemble des juridictions depuis mars 2021.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2022 Bilan stratégique Justice judiciaire Programme n° 166 27 -->
 
 ##### 3.2 Le développement de nouveaux outils au service des juridictions
 
@@ -797,7 +779,6 @@ Les objectifs poursuivis sont les suivants :
 ##### Pour y parvenir, un groupe de travail, composé de représentants des conférences des chefs de cour et de juridiction, des associations professionnelles de magistrats (juges d’instruction, juges de l’application des peines, juges des enfants, juges des contentieux de la protection etc.), des organisations syndicales et du ministère de la justice, a continué de se réunir de manière hebdomadaire en 2022, avec l’accompagnement d’une mission d’appui de l’Inspection générale de la justice
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Justice judiciaire Programme n° 166 Bilan stratégique PLR 2022 -->
 
 Par ailleurs, sur certaines fonctions (parquet, juge non spécialisé en matière civile et en matière pénale, activité pénale du juge des enfants), le groupe de travail a décidé de faire appel à des praticiens de terrain, par le biais de l’organisation d’ateliers, afin de structurer les tables et de proposer des temps pour chaque activité structurante identifiée. Les tables de pondération ainsi proposées par les membres des ateliers ont été soumises aux membres du groupe de travail avant d’être éventuellement révisées puis finalisées.
 
@@ -822,7 +803,6 @@ Il reste difficile de démontrer l’efficacité de ces actions de maîtrise sur
 Pour 2023, un plan de maîtrise plus resserré sur 15 actions a été décidé et avec un pilotage renforcé.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2022 Bilan stratégique Justice judiciaire Programme n° 166 29 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -865,7 +845,6 @@ Pour 2023, un plan de maîtrise plus resserré sur 15 actions a été décidé e
 ##### INDICATEUR 3.4 : Satisfaction sur la qualité de l'accueil dans les tribunaux
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Justice judiciaire Programme n° 166 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -916,7 +895,6 @@ Pour les délais 2020, Tribunaux judiciaires/ Contentieux de la protection / Div
 Il est à préciser que les délais antérieurs à 2020, pour lesquels les tribunaux judiciaires n’existaient pas, ont été calculés à partir de la moyenne des délais antérieurs des tribunaux de grande instance et des tribunaux d’instance.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Justice judiciaire Programme n° 166 31 -->
 
 #### INDICATEUR
 
@@ -986,7 +964,6 @@ La part des COPJ traitées dans un délai inférieur à 6 mois correspond au rap
 Juges des enfants et tribunaux pour enfants : délai calculé entre la saisine de la juridiction (arrivée au Parquet) et le jugement. Crimes des mineurs de 15 ans et moins (jugés par le tribunal pour enfants), délits et contraventions de 5 e classe. Les cours d’assises des mineurs ne sont pas intégrées dans cet indicateur.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Justice judiciaire Programme n° 166 Objectifs et indicateurs de performance PLR 2022 -->
 
 Le délai de traitement concernant les COPJ et la part des COPJ traitées en moins de 6 mois, ainsi que les délais des juges des enfants et tribunaux pour enfants, doivent faire l’objet d’une mesure provisoire en février de N+1, et d’une mesure définitive vers juin de N+1.
 
@@ -1051,7 +1028,6 @@ Aussi, la forte baisse des affaires traitées par les juridictions induit de fai
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Justice judiciaire Programme n° 166 33 -->
 
 Commentaires techniques
 
@@ -1122,7 +1098,6 @@ Activité pénale des anciens TGI = Système Information Décisionnel (SID)
 Pour l’ensemble des juridictions hors Cour de cassation, le dénominateur est constitué des ETPT traitant les activités affichées au numérateur. Les ETPT proviennent des déclaratifs demandés aux juridictions du programme dans le cadre des dialogues de gestion annuels. Les  ETPT pour l’année N sont disponibles au mois de juin de l’année N+1. Dès lors, la valeur des sous-indicateurs n’est disponible que pour le PAP N+1.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Justice judiciaire Programme n° 166 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### INDICATEUR
 
@@ -1185,7 +1160,6 @@ Mode de calcul  :
 Il s’agit du nombre d’affaires civiles et pénales faisant l’objet d’une cassation partielle ou totale, avec ou sans renvoi, rapporté au nombre total de décisions rendues par les cours d’appel en matière civile et pénale.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Justice judiciaire Programme n° 166 35 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -1216,7 +1190,6 @@ Pour autant, l’impact de cette amélioration ne pourra produire ses pleins eff
 - une période minimale de formation des nouveaux magistrats du siège affectés à la Cour de cassation nécessaire à la maîtrise de la technique de cassation comprise entre 18 et 24 mois ; le temps de formation étant particulièrement long en raison de la haute technicité du métier de magistrat de cassation et du fait que les magistrats qui sont nommés doivent tous apprendre un « nouveau » métier – ces fonctions étant radicalement différentes de celles exercées dans les juridictions du fond ;
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Justice judiciaire Programme n° 166 Objectifs et indicateurs de performance PLR 2022 -->
 
 - une stabilisation du turn-over des magistrats du siège qui est passé de 10 % en 2018 à près de 16 % en 2021 pour finalement s’élever à 13 % en 2022, levier essentiel pour l’acquisition satisfaisante des compétences de la technique de cassation.
 
@@ -1239,7 +1212,6 @@ Ainsi, alors que sur les trois dernières années de la décennie, on observe un
 - une mobilisation des magistrats dans la participation aux groupes de travail
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Justice judiciaire Programme n° 166 37 -->
 
 Les réformes menées activement par la Cour de cassation ces derniers mois n’ont été possibles que grâce à l’investissement des magistrats des chambres. Cette mobilisation dans les différentes commissions et groupes de travail a représenté un temps de travail important qui n’a pu être dévolu à l’activité purement juridictionnelle.
 
@@ -1266,7 +1238,6 @@ L’année 2022 confirme la tendance au déstockage des tribunaux judiciaires et
 A fin novembre 2022 le stock s’est réduit de -31 000 affaires. Toutefois, cette baisse est moindre qu’en 2021 où les juridictions avaient affiché une baisse de -130 000 affaires, même si le déstockage était légèrement surévalué (environ 10 000 affaires) du fait de la clôture anticipée d’affaires de divorce en attente d’ordonnance de conciliation dans le cadre de la mise en œuvre de la réforme du divorce.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Justice judiciaire Programme n° 166 Objectifs et indicateurs de performance PLR 2022 -->
 
 La baisse du stock 2022 concerne à 87 % les tribunaux judiciaires, soit 27 000 affaires déstockées sur 31 000 au global, les tribunaux de proximité n’affichant qu’une baisse marginale de -4 000 affaires.
 
@@ -1297,7 +1268,6 @@ Il reste deux familles de contentieux où le délai de traitement est moins sati
 En premier lieu, le contentieux général civil (droit des biens, des contrats, des affaires, de la responsabilité, …) connaît un délai moyen de traitement en hausse régulière. Il augmente de +0,3 mois en 2022 à 14,2 mois, loin des valeurs affichées en 2018 (11,6 mois) et 2019 (11,5 mois). Les juridictions semblent avoir plus de difficultés à maîtriser les délais sur ces contentieux, parfois plus techniques et donc plus complexes à traiter (avec des besoins d’expertises dans certaines affaires de droit des contrats ou de la responsabilité). Les tribunaux ont également déstocké sur ces contentieux (environ -20 000 affaires en cinq ans) mais sans que l’on puisse affirmer que le traitement d’affaires anciennes induise un effet à la hausse sur le délai moyen de traitement.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Justice judiciaire Programme n° 166 39 -->
 
 En deuxième lieu, le contentieux des pôles sociaux est le deuxième à afficher un délai élevé . Le stock récupéré au 1er janvier 2019, des anciens TASS-TCI était âgé. Sur ce segment d’activité, les tribunaux ont très fortement déstocké (-80 000 affaires) ces quatre dernières années du fait, notamment, d’une forte baisse des affaires nouvelles. Dès lors que les tribunaux évacuent des affaires parmi les plus anciennes du stock cela produit mécaniquement une hausse du délai de traitement. Cette tendance devrait s’inverser à court terme, lorsque le poids des affaires très anciennes dans le stock se réduira progressivement.
 
@@ -1328,7 +1298,6 @@ Ainsi, en 2022, seulement 8 cours d’appel affichent un délai critique contre 
 Si le nombre de cours d’appel affichant un délai supérieur à 18 mois reste équivalent (7 en 2022 pour 8 en 2021 ou 5 en 2020), il est à noter que les cours d’appel affichant un délai compris entre 16 et 18 mois ne sont plus que 4 en 2022, pour 14 et 15 en 2021 et 2020.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Justice judiciaire Programme n° 166 Objectifs et indicateurs de performance PLR 2022 -->
 
 La part la plus importante des cours d’appel se situe désormais dans la tranche de délais comprise entre 14 et 16 mois, soit 33 % contre 19 % les deux années précédentes.
 
@@ -1361,7 +1330,6 @@ La loi précitée a aussi donné compétence aux premiers présidents de cour d�
 Le délai moyen existant entre la date d’enregistrement du pourvoi et la date de décision mettant fin à l’instance, pour toutes les affaires audiencées devant la chambre criminelle et terminées par un arrêt dans l’année (ne sont donc pas comptabilisées, les affaires terminées par une ordonnance du président de la chambre criminelle) reste stable par rapport à la réalisation 2021 avec un délai moyen de 8 mois.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Justice judiciaire Programme n° 166 41 -->
 
 La cible fixée sur le triennal 2021-2023 est donc atteinte. A titre indicatif, si l’on prend en compte l’intégralité des pourvois, le délai moyen de traitement s’élève à 5 mois.
 
@@ -1392,7 +1360,6 @@ Dès lors la part des COPJ tend également à se réduire, elle passe de 32 % e
 Enfin, un autre facteur contribue à ralentir le délai de traitement des COPJ, la politique volontariste mise en œuvre pour amplifier et traiter dans les meilleurs délais les affaires de violences commises par conjoint ou ex conjoint, et plus largement les violences intrafamiliales.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Justice judiciaire Programme n° 166 Objectifs et indicateurs de performance PLR 2022 -->
 
 Ainsi, on note que les poursuites par voie de comparution immédiate ou par Convocation par PV du procureur de la République, privilégiées dans ce type d’affaires, sont en augmentation significatives. En 2019 et 2020 elles représentaient environ 74 000 poursuites, en 2021 il y en a eu 80 000, et en 2022 on atteint 82 000 procédures, soit +10 % par rapport à 2019.
 
@@ -1429,7 +1396,6 @@ Le délai de traitement devrait donc assez rapidement diminuer au fur et à mesu
 1.4 – Délai théorique d’écoulement du stock des procédures (du point de vue du citoyen)
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Justice judiciaire Programme n° 166 43 -->
 
 ##### Cours d’appel :
 
@@ -1462,7 +1428,6 @@ La réalisation 2022 n’est pas encore connue.
 En 2022, 10.771 affaires audiencées par les chambres civiles, commerciale et sociale ont été terminées dans l’année, traitées par 137 conseillers rapporteurs, ce qui représente une moyenne annuelle de 79 dossiers par rapporteur.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Justice judiciaire Programme n° 166 Objectifs et indicateurs de performance PLR 2022 -->
 
 La stabilisation de l’effectif de conseillers rapporteurs à 137 magistrats corrélé à celle du nombre de pourvois portés devant la Cour de cassation dont le nombre reste proche de 16 000 pourvois sur la période 2021-2022 ont mécaniquement obéré la progression du ratio.
 
@@ -1493,7 +1458,6 @@ La réalisation 2022 n’est pas encore connue.
 1.6 – Nombre d’affaires pénales traitées par magistrat du siège et du parquet (du point de vue du contribuable)
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Justice judiciaire Programme n° 166 45 -->
 
 ##### Cour de Cassation :
 
@@ -1526,7 +1490,6 @@ La réalisation 2022 n’est pas encore connue.
 Après un fléchissement du nombre de pourvois enregistrés en matière civile en 2020 (13  814) en raison d’une conjoncture difficile, on observe une reprise des pourvois portés devant la Cour de cassation dès 2021 avec une forte progression des affaires enregistrées sur 12 mois (+19 %, soit 16 421 dossiers). Cette évolution se résorbe légèrement en 2022 avec une baisse de 946 pourvois, soit 15 475 dossiers enregistrés. Pour autant, la stabilisation des effectifs de fonctionnaires a permis de maintenir les enregistrements des pourvois au même niveau sur la période 2021-2022 avec respectivement 16 192 et 16 190 pourvois traités par 62 fonctionnaires affectés au civil. Mécaniquement, la réalisation 2022 reste stable par rapport à la réalisation 2021 avec 261 dossiers par fonctionnaire.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Justice judiciaire Programme n° 166 Objectifs et indicateurs de performance PLR 2022 -->
 
 En matière pénale, l’activité enregistrée en 2022 est en retrait de 2,3 % sur 12 mois passant de 7 408 affaires enregistrées en 2021 à 7 239 en 2022. Alors que le nombre des pourvois enregistrés en 2022 (7 239) est sensiblement identique aux affaires enregistrées en 2020 (7 200), le regain de l’activité pénale observé en 2021 (7 408 pourvois) a permis aux fonctionnaires de traiter plus de pourvois en 2022. En ce sens, 6  843 pourvois ont pu être traités en 2022 contre 6 677 pourvois en 2021, soit une progression de 2,5 % de la productivité. Il peut être précisé que la réalisation 2022 de 253 dossiers traités par fonctionnaire est dynamisée par une baisse de l’effectif affecté au contentieux pénal lequel passe de 28 à 27 fonctionnaires.
 
@@ -1561,7 +1524,6 @@ La réalisation 2022 n’est pas encore connue.
 La réalisation 2022 n’est pas encore connue.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Justice judiciaire Programme n° 166 47 -->
 
 #### OBJECTIF 2 – Renforcer l'efficacité de la réponse pénale, le sens et l'efficacité de la peine
 
@@ -1625,7 +1587,6 @@ Source des données  :
 Système d’Information décisionnel (SID).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Justice judiciaire Programme n° 166 Objectifs et indicateurs de performance PLR 2022 -->
 
 Mode de calcul :
 
@@ -1673,7 +1634,6 @@ Numérateur à 5 ans année N : Nombre de peines devenues exécutoires en N-5, 
 Dénominateur à 5 ans année N : Nombre de peines devenues exécutoires en N-5.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Justice judiciaire Programme n° 166 49 -->
 
 #### INDICATEUR
 
@@ -1725,7 +1685,6 @@ A l’inverse le taux de mesures alternatives est en baisse sur la période 2020
 Mais, malgré ce contexte de baisse des affaires, il faut relever plusieurs points positifs, :
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Justice judiciaire Programme n° 166 Objectifs et indicateurs de performance PLR 2022 -->
 
 - le taux d’alternatives hors rappel à la loi est en hausse de presque 2 points en 2022, il atteint son plus haut niveau des cinq dernières années.
 
@@ -1754,7 +1713,6 @@ Le constat est le même avec la peine de détention à domicile sous surveillanc
 Ces baisses des deux dispositifs évoqués précédemment interviennent dans un contexte de grande stabilité des peines prononcées (-2 %). Les peines d’emprisonnement ferme affichant la même variation que les peines alternatives (-2 %).
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Justice judiciaire Programme n° 166 51 -->
 
 Une mesure affiche cependant une hausse particulièrement significative, il s’agit des stages, qui fluctuaient chaque année, entre 12 500 et 14 500 selon les années. En 2022, les tribunaux ont prononcé 17 300 peines condamnant les auteurs au suivi d’un stage en lien direct avec l’infraction commise, soit une augmentation de 19 %, qui demande à être confirmée.
 
@@ -1783,7 +1741,6 @@ Ainsi, en 2022, 55 445 peines d’emprisonnement ferme ou en partie ferme, amé
 Même constat sur les peines exécutoires avec une exécution dans les 3 mois, le taux 2022 est de 74,2  %, soit +7,5 points par rapport à 2021, et +20 points par rapport à 2018/2019.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Justice judiciaire Programme n° 166 Objectifs et indicateurs de performance PLR 2022 -->
 
 Le taux d’exécution dans les 6 mois des peines d’emprisonnement devenues exécutoires est dans la même dynamique et gagne plus de 6 points par rapport à 2021, soit +15 points par rapport à la période 2018-2020 où il était stable autour de 65 %.
 
@@ -1816,7 +1773,6 @@ Le retour à un fonctionnement plus stable des tribunaux après les effets de la
 Cette baisse très significative et positive du délai d’exécution, est à mettre en relation avec celle du taux d’exécution des peines dans une fourchette de temps allant de 0 à 6 mois. On a pu voir à l’indicateur précédent (2.3) que désormais presque 80 % des peines fermes ou en partie fermes sont exécutées dans les 6 mois de la date à laquelle elles sont devenues exécutoires.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Justice judiciaire Programme n° 166 53 -->
 
 Le délai de mise à exécution des peines prononcées par jugement contradictoire à signifier est, quant à lui, demeuré à un niveau élevé même s’il se réduit de 0,2 mois pour se situer à la même valeur qu’en 2020. Au vu de l’amélioration des taux d’exécution de ce type de peines dans les tranches de 0 à 6 mois, on aurait pu s’attendre à un abaissement plus important du délai d’exécution, mais il semble que cette amélioration sur les tranches dont le taux d’exécution à 0 et 6 mois des peines fermes ou en partie fermes devenues exécutoires soit neutralisée par une hausse des durées sur les tranches avec un taux d’exécution à 12, 24 et 60 mois des peines fermes ou en partie fermes devenues exécutoires.
 
@@ -1851,7 +1807,6 @@ En l’état, il s’avère impossible de déterminer la part de ces dépenses d
 Pour rester à périmètre identique, le calcul de ce ratio n’intègre pas le paiement des cotisations sociales salariales et patronales lié au statut des collaborateurs occasionnels du service public intervenu à la fin de l’année 2016.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Justice judiciaire Programme n° 166 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### INDICATEUR
 
@@ -1914,7 +1869,6 @@ Mode de calcul :
 Nombre d’affaires conciliées rapporté au nombre de saisines des conciliateurs.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Justice judiciaire Programme n° 166 55 -->
 
 #### INDICATEUR
 
@@ -1969,7 +1923,6 @@ Les augmentations constatées sur 2022 résultent de différents facteurs :
 -l’intensification de la lutte anti-terroriste (interceptions judiciaires, géolocalisations, expertises, examens de garde à vue…) ou encore la transposition des dernières directives européennes relatives au droit à l’information, au soutien et à la protection des victimes qui ont entraîné une augmentation forte des besoins en interprétariat et traduction ;
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Justice judiciaire Programme n° 166 Objectifs et indicateurs de performance PLR 2022 -->
 
 - le durcissement de la jurisprudence s’agissant des sanctions procédurales attachées à la violation des droits en matière d’interprétariat traduction ;
 
@@ -2008,7 +1961,6 @@ Cette enquête s’est déroulée pour l’année 2022 du 29 août au 2 décembr
 Il est à noter que suivant les orientations que la direction interministérielle de la transformation publique (DITP) pourrait transmettre pour 2023, il n’est pas certain que les indicateurs de satisfaction actuels (anciens et nouveaux) soient maintenus en l’état.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Justice judiciaire Programme n° 166 57 -->
 
 ## Présentation des crédits
 
@@ -2067,7 +2019,6 @@ Il est à noter que suivant les orientations que la direction interministériell
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Justice judiciaire Programme n° 166 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2118,7 +2069,6 @@ Il est à noter que suivant les orientations que la direction interministériell
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Justice judiciaire Programme n° 166 59 -->
 
 <!-- tableau id=p059-t376 pages=59 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2148,7 +2098,6 @@ Il est à noter que suivant les orientations que la direction interministériell
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Justice judiciaire Programme n° 166 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p060-t152 pages=60 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -2202,7 +2151,6 @@ Il est à noter que suivant les orientations que la direction interministériell
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Justice judiciaire Programme n° 166 61 -->
 
 <!-- tableau id=p061-t296 pages=61 -->
 - **Titre** : ARRÊTÉS DE RÉPARTITION POUR MESURES GÉNÉRALES
@@ -2242,7 +2190,6 @@ Il est à noter que suivant les orientations que la direction interministériell
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Justice judiciaire Programme n° 166 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p062-t136 pages=62 -->
 - **Titre** : DÉCRETS D'AVANCE
@@ -2291,7 +2238,6 @@ Il est à noter que suivant les orientations que la direction interministériell
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Justice judiciaire Programme n° 166 63 -->
 
 ## Justification au premier euro
 
@@ -2348,7 +2294,6 @@ Les crédits ouverts en 2022 du programme comprennent :
 Les crédits ouverts qui n’ont pas été consommés font l’objet de report pour 2023.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Justice judiciaire Programme n° 166 Justification au premier euro PLR 2022 -->
 
 ##### Crédits Titre 2
 
@@ -2387,7 +2332,6 @@ Compte-tenu d’une consommation de 2 568,18 M€ (dont 1843,13 M€ HCAS et 
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Justice judiciaire Programme n° 166 65 -->
 
 ##### MODIFICATIONS DE MAQUETTE
 
@@ -2428,7 +2372,6 @@ ARRÊTE PORTANT REPARTITION DES CRÉDITS
 Dans le cadre du schéma de fin de gestion, deux arrêtés de répartition, en provenance du programme P551, ont ouvert :
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Justice judiciaire Programme n° 166 Justification au premier euro PLR 2022 -->
 
 - 8,6 M€ HCAS dans le cadre de l’arrêté de répartition du 25 octobre 2022 visant à financer les mesures décidées lors du rendez-vous salarial 2022 ;
 
@@ -2469,7 +2412,6 @@ Il convient de préciser que la consommation constatée s’élevant à 2 M€ 
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Justice judiciaire Programme n° 166 67 -->
 
 ##### Crédits du hors TITRE 2
 
@@ -2513,7 +2455,6 @@ Cette réserve a été dégelée dans le cadre du schéma de fin de gestion, afi
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Justice judiciaire Programme n° 166 Justification au premier euro PLR 2022 -->
 
 ###### Les mesures de transferts sortants portent sur 6 ETPT dont :
 
@@ -2550,7 +2491,6 @@ La consommation du plafond d’autorisation d’emplois (35 597 ETPT) est sup�
 Cette situation résulte des recrutements effectués en gestion au titre de la justice de proximité depuis 2021, et qui ne se sont accompagnés que partiellement des relèvements de plafonds associés.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Justice judiciaire Programme n° 166 69 -->
 
 <!-- tableau id=p069-t149 pages=69 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -2589,7 +2529,6 @@ Le détail par catégories est le suivant :
 - C administratifs et techniques : le schéma d’emplois est supérieur à la prévision initiale (484 ETP de plus), en lien notamment avec la pérennisation des contractuels recrutés dans le cadre de la justice de proximité.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Justice judiciaire Programme n° 166 Justification au premier euro PLR 2022 -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -2643,7 +2582,6 @@ Les évolutions constatées résultent principalement des mesures intervenues en
 - au titre de l’action civile (+250,96 ETPT) en lien avec les recrutements de titulaires (magistrats et greffiers) mais aussi dans le cadre de l’intermédiation financière des pensions alimentaires et de la pérennisation des contractuels (+75 ETPT) ;
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Justice judiciaire Programme n° 166 71 -->
 
 - au titre de l’action pénale (+153,21 ETPT), en lien avec les recrutements de titulaires (magistrats et greffiers) mais aussi des recrutements intervenus dans le cadre de la pérennisation des contractuels de catégorie A pour la lutte contre les violences intrafamiliales +52,5 ETPT) ;
 
@@ -2687,7 +2625,6 @@ Est comptabilisé l’ensemble des agents des services contribuant à des missio
 - De la Cour de cassation et des cours d’appel (les secrétaires généraux) et du Casier judiciaire national ;
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Justice judiciaire Programme n° 166 Justification au premier euro PLR 2022 -->
 
 - De l’administration centrale, y compris les effectifs du cabinet de la direction des services judiciaires en charge de la gestion des personnels affectés en administration centrale ;
 
@@ -2730,7 +2667,6 @@ Les effectifs sont en augmentation, le schéma d’emplois ayant été porté à
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Justice judiciaire Programme n° 166 73 -->
 
 ###### Les dépenses liées aux prestations sociales sont en augmentation de +6 M€ par rapport au montant prévu en LFI. Cela s’explique :
 
@@ -2782,7 +2718,6 @@ Sur le plan de la masse salariale, l’exécution constatée, supérieure de 49,
 - la revalorisation du point d’indice (26,93 M€) ;
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Justice judiciaire Programme n° 166 Justification au premier euro PLR 2022 -->
 
 - la mise en œuvre de la convergence indemnitaire concernant les corps communs (2,3 M€) et les corps spécifiques (12,2 M€), mais également, plus généralement, des revalorisations indiciaires et indemnitaires sur les catégories C (3,5 M€) : 18 M€.
 
@@ -2831,7 +2766,6 @@ Le montant des mesures bas salaires s’est élevé à 3 285 424 €.
 - une hausse des heures supplémentaires (+1,7 M€) .
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Justice judiciaire Programme n° 166 75 -->
 
 ##### La ligne « Autres variations des dépenses de personnel » s’élève à 16,01 M€, à comparer à une prévision de 6,29 M€. L’écart de 9,7 M€ résulte notamment des déterminants suivants :
 
@@ -2885,7 +2819,6 @@ Le coût moyen chargé HCAS d’un juriste assistant entrant atteint quant à lu
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Justice judiciaire Programme n° 166 Justification au premier euro PLR 2022 -->
 
 ##### Les mesures catégorielles prévues à hauteur de 14 M€ en LFI, s’établissent à 26,86 M€ soit un écart de 12,96 M€. Celui-ci s’explique par :
 
@@ -2917,7 +2850,6 @@ L’action sociale ministérielle et interministérielle est portée par le Secr
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Justice judiciaire Programme n° 166 77 -->
 
 * Non compris les crédits d’entretien lourd financés sur le CAS « Gestion du patrimoine immobilier de l’État ».
 
@@ -2957,7 +2889,6 @@ La valeur du parc immobilier des services judiciaires est inscrite à l’actif 
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Justice judiciaire Programme n° 166 Justification au premier euro PLR 2022 -->
 
 ### Dépenses pluriannuelles
 
@@ -2983,7 +2914,6 @@ S’agissant des coûts d’investissement, à la signature du contrat de parten
 En 2022, un montant de 1,77 M€ en AE a été engagé au titre de la part financement ainsi qu’un montant de 1,58 M€ au titre de la part fonctionnement des loyers du contrat de partenariat. S’agissant des crédits de paiement, le montant des paiements intervenus en 2022 s’élève à 0,84 M€ pour la part investissement et 1,77 M€ pour la part financement, conformément à l’échéancier prévisionnel du contrat de partenariat, ainsi que 1,58 M€ pour la part fonctionnement des loyers du contrat de partenariat.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Justice judiciaire Programme n° 166 79 -->
 
 <!-- tableau id=p079-t150 pages=79 lignes=AE|CP -->
 - **Titre** : MARCHÉ DE PARTENARIAT / CONSTRUCTION DU NOUVEAU PALAIS DE JUSTICE DE PARIS
@@ -3020,7 +2950,6 @@ Dans le cadre du contrat de partenariat du tribunal de Paris, des travaux compl�
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Justice judiciaire Programme n° 166 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p080-t164 pages=80 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -3054,7 +2983,6 @@ Dans le cadre du contrat de partenariat du tribunal de Paris, des travaux compl�
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Justice judiciaire Programme n° 166 81 -->
 
 Il convient de noter que la grande majorité des dépenses prévues sur engagements antérieurs (reste à payer) porte sur l’immobilier propriétaire.
 
@@ -3083,7 +3011,6 @@ Dans le cadre de l’exécution des contrats de partenariat, la personne publiqu
 Il convient de souligner qu’une partie de ces AE, évaluée à 216,1 M€ (3,1 M€ pour le contrat de partenariat du palais de justice de Caen, 213,0 M€ pour celui du tribunal de Paris) n’a pas vocation, en principe, à faire l’objet d’une couverture effective en CP. En effet, en raison des caractéristiques spécifiques des contrats de partenariat, l’engagement ferme initial en AE comprend une indemnité de dédit qui diminue au fur et à mesure de l’exécution du contrat. S’agissant du palais de justice de Caen, la prise de possession est intervenue le 15 juillet 2015. Dans le cadre de ce contrat de partenariat, les retraitements effectués annuellement, au titre de l’indemnité de dédit, depuis la prise de possession représentent un montant cumulé de -1 M€ en AE, portant le solde engagé au titre de la part « investissement » à 39,1 M€. S’agissant du contrat de partenariat du Tribunal de Paris, dont la prise de possession est intervenue le 11 août 2017, le retraitement au titre de l’indemnité de dédit, actualisée dans le cadre du refinancement du contrat réalisé en 2019, est mis en œuvre à compter de l’année 2021, un montant de -12,5 M€ a ainsi été retraité, portant le solde engagé au titre de la part « investissement » à 937,8 M€.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Justice judiciaire Programme n° 166 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -3123,7 +3050,6 @@ La dépense en frais de justice commerciale, après avoir inscrit une hausse sur
 Les dépenses en matière civile sont stables (-1,1 %) par rapport à 2021 et s’établissent à 21,4 M€. Cette légère baisse de la dépense en matière civile fait suite à un important effet de rattrapage lors de l’exercice précédent en raison de l’impact de la crise sanitaire ressentie sur l’activité juridictionnelle civile en 2020, période pendant laquelle le nombre d’affaires nouvelles devant le tribunal judiciaire avait chuté, plus particulièrement de mars à mai en lien étroit avec la période de confinement.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Justice judiciaire Programme n° 166 83 -->
 
 Les honoraires de médecins (43,1 % de la sous-action) s’établissent à 9,2 M€ contre 9,1 M€ en 2021. Ils comprennent les expertises psychiatriques et psychologiques qui représentent 3,7 M€ en 2022.
 
@@ -3162,7 +3088,6 @@ Les dépenses relatives aux conciliateurs de justice, dont les fonctions ont é
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Justice judiciaire Programme n° 166 Justification au premier euro PLR 2022 -->
 
 La dépense afférente aux frais de justice en matière pénale est en hausse de 4,7 % et s’établit à 585,1 M€ contre 558,9 M€ en 2021. Elle demeure prédominante et représente 91 % de la dépense totale en frais de justice. La dépense réelle de l’action 2 doit être réévaluée car celle-ci ne tient pas compte du montant lié à la montée en puissance du renforcement du maillage territorial des Unités-Médico-Judiciaires imputées sur l’action 6 en 2022 pour un montant de 17,3 M€ mais qui concerne par destination l’action 2. Les référentiels budgétaires ont été modifiés pour l’exercice 2023 pour l’imputer sur l’action 2. Par conséquent la dépense réelle liée aux frais de justice en matière pénale est de 602,4 M€, soit une augmentation de 7,8 % par rapport à 2021.
 
@@ -3197,7 +3122,6 @@ L’augmentation afférente aux enquêtes sociales rapides (+4,8 M€) et aux c
 La diminution de la dépense s’explique par la baisse du circuit centralisé, corollaire de la montée en puissance de la PNIJ.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Justice judiciaire Programme n° 166 85 -->
 
 A cet égard, sur 2022, les paiements relatifs aux réquisitions transmises par l’intermédiaire de la PNIJ ont atteint 29,2 M€, contre 22,5 M€ en 2021, mais cet écart ne donne pas une vision complète de l’activité de la PNIJ compte-tenu du rythme de transmission des factures.
 
@@ -3238,7 +3162,6 @@ Il s’agit ici des dépenses de personnels de la Cour de Cassation.
 Il s’agit ici des dépenses de personnels du casier judiciaire national.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Justice judiciaire Programme n° 166 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p086-t152 pages=86 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3293,7 +3216,6 @@ Sont imputés à ce titre les moyens qui ne se rattachent directement à aucune 
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Justice judiciaire Programme n° 166 87 -->
 
 ##### Fonctionnement courant
 
@@ -3316,7 +3238,6 @@ En 2022, les dépenses de nettoyage ont diminué (-22 %), notamment du fait de 
 Enfin, les dépenses d’immobilier propriétaire imputées en titre 3 s’élèvent à 43,1 M€ en AE (après retraitement de la part investissement du contrat de partenariat du tribunal de Paris pour 6  M€) et 41,1 M€ en CP dont 27,7 M€ en AE et 27,9 M€ en CP consommés sur la part « financement » du contrat de partenariat du tribunal de Paris et 1,8 M€ consommés en AE/CP sur la part « financement » du contrat de partenariat du palais de justice de Caen. Le solde d’exécution, soit 13,6 M€ en AE et 11,4 M€ en CP, correspond à des dépenses de titre 3 relatives à des opérations prises en charge sur l’immobilier propriétaire (études, diagnostics préalables et frais annexes à des opérations d’investissement, assistance à maîtrise d’ouvrage ; interventions de dépollution, désamiantage, déplombage ou de traitement antiparasitaire nécessaires dans le cadre de certaines opérations ; frais connexes de relogement des occupants durant les travaux de certaines opérations).
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Justice judiciaire Programme n° 166 Justification au premier euro PLR 2022 -->
 
 ##### Dépenses d’intervention
 
@@ -3349,7 +3270,6 @@ La ressource ouverte en LFI 2022 en AE dédiée à l’immobilier propriétaire 
 - un montant de 97,1 M€ a été consacré à la poursuite de travaux ou d’études en cours afférents aux opérations suivies en services déconcentrés par les départements immobiliers, notamment la rénovation et l’extension du palais de justice de Bayonne (10 M€ affectés), la remise aux normes et la réorganisation du palais de justice de Bourges (6,07 M€), la remise aux normes de l’IGH du tribunal judiciaire de Créteil (4,70 M€), le relogement du CPH et la restructuration partielle du palais de justice de Tarbes (3,42 M€), le dédoublement des assises des Pyrénées-Orientales à Perpignan (3,58 M€) et le ravalement des façades de la cour d’appel de Dijon (2,60 M€) ;
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Justice judiciaire Programme n° 166 89 -->
 
 - un montant de 29,6 M€ au titre des parts « financement » des contrats de partenariat du tribunal de Paris et du palais de justice de Caen.
 
@@ -3376,7 +3296,6 @@ La ressource initiale ouverte en LFI 2022, dédiée à l’immobilier propriéta
 - Un montant de 92,4 M€ a été consacré aux dépenses afférentes aux opérations suivies en mode déconcentré. Elles concernent : la mise à niveau du parc immobilier au regard de la sécurité des personnes et des mises aux normes réglementaires, la mise en sûreté des palais de justice, la mise en œuvre d’opérations de gros entretien indispensables à la pérennité du patrimoine, la rénovation des câblages des juridictions, la mise en œuvre d’opérations de modernisation et d’évolution capacitaires des juridictions ainsi que la nouvelle programmation judiciaire. On peut mentionner parmi les principales opérations livrées en 2022 : les travaux de relogement du tribunal de proximité, l’optimisation des espaces du tribunal judiciaire et la création du SAUJ de Tours pour un coût de 10,58 M€, l’aménagement, la restructuration et l’extension du tribunal judiciaire de Valenciennes pour un coût de 9,64 M€, la mise aux normes et la restauration du tribunal judiciaire de Carpentras pour un coût de 9,10 M€, le regroupement d’une partie des juridictions paloises sur le site des Halles pour un coût de 9,08 M€, la réfection du clos et couvert du tribunal judiciaire de Bobigny pour un coût de 4,73 M€, ainsi que la réfection des couvertures du tribunal de proximité et du conseil de prud’hommes de Roubaix pour un coût de 3,38 M€.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Justice judiciaire Programme n° 166 Justification au premier euro PLR 2022 -->
 
 - S’agissant des loyers « investissement » des contrats de partenariat, 19,5 M€ ont été consacrés en 2022 au règlement des échéances du contrat de partenariat du tribunal de Paris. Par ailleurs, 0,8 M€ ont également été consacrés en 2021 au paiement des échéances du contrat de partenariat du palais de justice de Caen.
 
@@ -3419,7 +3338,6 @@ Les dépenses de formation au titre du fonctionnement courant s’établissent �
 - 7,45 M€ au titre de la formation régionalisée dispensée par les BOP locaux.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Justice judiciaire Programme n° 166 91 -->
 
 L’école nationale des greffes est un service à compétence nationale qui assure la formation des directeurs de services de greffe, des greffiers et des fonctionnaires de greffe. Les dépenses de l’ENG représentent 13  % de l’exécution en fonctionnement courant de l’action 7 (part stable par rapport à l’année précédente) et sont en hausse de 34 % par rapport à l’’exercice 2021.
 
@@ -3457,7 +3375,6 @@ Depuis 2021, par souci de cohérence avec la gestion des moyens dédiés à l’
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Justice judiciaire Programme n° 166 Justification au premier euro PLR 2022 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -3506,7 +3423,6 @@ Au 31 décembre 2022, la consommation moyenne annuelle d’ ETPT s’élève à
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Justice judiciaire Programme n° 166 93 -->
 
 <!-- tableau id=p093-t114 pages=93 -->
 |  | Prévision ETP | Réalisation ETP |
@@ -3517,7 +3433,6 @@ Au 31 décembre 2022, la consommation moyenne annuelle d’ ETPT s’élève à
 Le schéma d’emploi 2022 exécuté par l’ENM est stable, comme prévu en budgétisation.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Justice judiciaire Programme n° 166 Opérateurs PLR 2022 -->
 
 ## Opérateurs
 
@@ -3564,7 +3479,6 @@ Globalement, les dépenses de personnel diminuent de 5,11 % en AE et en CP par 
 Cette enveloppe est destinée à retracer les différentes subventions versées. Elle reprend l’enveloppe du BI 2021 (0,67 % en AE et +5,02 % en CP) ajustée lors du BR2.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2022 Opérateurs Justice judiciaire Programme n° 166 95 -->
 
 Au total, le montant de l’enveloppe d’intervention s’élève à 241 850 €.
 
@@ -3611,7 +3525,6 @@ Les subventions ont ensuite été présentées et votées au cours des CA de l�
 - Le BR2 permet également d’ajuster le montant des autorisations de recettes sur la fin de l’exercice
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Justice judiciaire Programme n° 166 Opérateurs PLR 2022 -->
 
 ##### Sur l’exécution 2022 du budget :
 
@@ -3650,7 +3563,6 @@ d/ Une consommation de l’enveloppe d’intervention peu significative
 A compter de 2020, en application de la réglementation budgétaire, une enveloppe d’intervention réservée aux versements de subventions par l’ENM a été créée. Cette enveloppe, ouverte pour 265 850 € au BR2 (soit 0,73 % du BR) a été consommée à hauteur de 82,47 %, soit 219 250 € (94,57 % en 2021). Ce taux d’exécution relativement faible s’explique par le décalage entre le vote des subventions et l’exécution par les divers partenaires.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2022 Opérateurs Justice judiciaire Programme n° 166 97 -->
 
 - Les crédits de paiement (CP)
 
@@ -3691,7 +3603,6 @@ Le solde budgétaire, différence entre les recettes et les crédits de paiement
 Ce solde budgétaire conduit à un prélèvement sur la trésorerie de 995 037 €. Ainsi à la clôture de l’exercice, le niveau de trésorerie est de 10 916 942,21 €.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Justice judiciaire Programme n° 166 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p098-t149 pages=98 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -3723,7 +3634,6 @@ Ce solde budgétaire conduit à un prélèvement sur la trésorerie de 995 037�
 En 2022, la subvention pour charges de service public s’élevait à 32 763 380 €. Contrairement aux années précédentes, la subvention n’a pas été minorée afin de permettre à l’école de disposer d’un fonds de roulement confortable pour démarrer la gestion 2023. Par ailleurs, la SCSP a augmenté de 4.80 % par rapport à 2021. Le montant de la subvention 2022 n’a jamais été aussi élevé par rapport aux années précédentes.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2022 Opérateurs Justice judiciaire Programme n° 166 99 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -3771,7 +3681,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 La subvention pour charges de service public allouée au titre de l’année 2022 n’a pas fait l’objet de minoration. L’année 2022 marque une reprise d’activité totale suite à la crise sanitaire. Elle a été rythmée par la signature d’un bail de nouveaux locaux afin d’accueillir les nouvelles promotions à compter de 2024 et d’une nouvelle convention de recette fléchée signée avec le MEAE (Mozambique). L’exécution des dépenses en 2022 est réaliste par rapport aux prévisions initiales. L’amélioration de l’exécution budgétaire résulte d’une budgétisation plus sincère. Au cours de l’année, des réajustements ont été effectués notamment pour prendre en compte les différentes mesures catégorielles (hausse du SMIC, dégel du point d’indice de la fonction publique, revalorisation du cadre de gestion des contractuels et la réévaluation du régime de l’IFSE) et du projet de nouveaux locaux pour les promotions futures. Néanmoins, les dépenses d’investissement ont été revues à la baisse suite à la pénurie des matériaux et de l’incertitude du périmètre de l’école. Par ailleurs, les recettes de l’école ont sensiblement évolué (2 %) par rapport au budget initial 2022. Cette hausse concerne principalement les recettes fléchées. En fin d’année 2022, le fonds de roulement de l’école s’établie à 7 821 154 € soit une augmentation de 80 % par rapport au budget initial 2022 qui établissait un fonds de roulement à
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Justice judiciaire Programme n° 166 Opérateurs PLR 2022 -->
 
 4 350 800 €. Ce fonds de roulement représente 2,6 mois de fonctionnement. La trésorerie finale s’élève à 10 916 942 €.
 
@@ -3825,7 +3734,6 @@ En fin d’année 2022, la trésorerie finale s’élève à 10 916 942 € s
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2022 Opérateurs Justice judiciaire Programme n° 166 101 -->
 
 <!-- tableau id=p101-t141 pages=101 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -3889,7 +3797,6 @@ En fin d’année 2022, la trésorerie finale s’élève à 10 916 942 € s
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Justice judiciaire Programme n° 166 Opérateurs PLR 2022 -->
 
 En fin d’année 2022, le solde budgétaire est en deçà des prévisions initiales. En effet, le solde budgétaire a diminué de 831 159 € par rapport au BI 2022.
 
@@ -3920,7 +3827,6 @@ En fin d’année 2022, le solde budgétaire est en deçà des prévisions initi
 # PROGRAMME 107 : Administration pénitentiaire
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Administration pénitentiaire Programme n° 107 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -3945,7 +3851,6 @@ Le plafond d’autorisation d’emplois (PAE) a été exécuté à hauteur de 43
 Ces moyens ont permis à l’administration pénitentiaire de consolider son action dans la mise en œuvre des trois priorités suivantes :
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2022 Bilan stratégique Administration pénitentiaire Programme n° 107 105 -->
 
 1) Améliorer la prise en charge des personnes placées sous main de justice et les conditions de travail des personnels pénitentiaires ;
 
@@ -3972,7 +3877,6 @@ Décliné en 100 actions concrètes et déployées à court (1 er semestre 2023)
 S’agissant de la prise en charge spécifique des personnes radicalisées, l’année 2022 a permis d’entamer la montée en charge des centres de jour pour les personnes condamnées suivies en milieu ouvert. S’agissant des quartiers d’évaluation de la radicalisation, en complément des quartiers déjà existants à Fleury-Mérogis, Fresnes, Osny et
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Administration pénitentiaire Programme n° 107 Bilan stratégique PLR 2022 -->
 
 Vendin-le-Vieil, l’ouverture d’une structure dédiée aux détenues femmes à Fresnes a permis de proposer une prise en charge adaptée à ce type de profil. Des équipes ambulatoires sont venues compléter ce dispositif et permettent d’évaluer l’ensemble des femmes « returnees » au cours des 8 semaines suivant leur incarcération.
 
@@ -3995,7 +3899,6 @@ Enfin, 3 ans après sa structuration en service à compétence nationale, le ser
 La part de personnes condamnées bénéficiant d’un aménagement de peine sous écrou continue d’augmenter pour atteindre 26,4 % en moyenne en 2022. Cette progression s’explique par la mise en œuvre des mesures dites du « bloc peine » de la loi de programmation 2018-2022 et de réforme pour la justice qui favorisent les alternatives à l’incarcération et l’aménagement ab-initio des peines inférieures ou égale à 1 an, y compris sous surveillance électronique.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2022 Bilan stratégique Administration pénitentiaire Programme n° 107 107 -->
 
 A cette fin, l’accompagnement des services pénitentiaires d’insertion et de probation est renforcé grâce au recrutement de 1 500 agents supplémentaires sur 5 ans, dont 250 en 2022 dans le cadre de la dernière annuité de ce plan (DPIP, CPIP, surveillants des pôles PSE, assistantes sociales et psychologues).
 
@@ -4016,7 +3919,6 @@ Après une phase d’expérimentation débutée en 2020, le portail « grand pu
 Le NED comprend également un portail détenus permettant la dématérialisation des commandes de cantine et des différentes requêtes, un accès à l’information ainsi qu’à des contenus pédagogiques. Le portail détenu sera accessible en salle d’activité et en cellule grâce à un terminal caréné au mur, expérimenté en 2022 dans les établissements de Dijon et de Melun. Il comprend enfin un portail agents permettant d’administrer et de contrôler le portail détenu.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Administration pénitentiaire Programme n° 107 Bilan stratégique PLR 2022 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -4057,7 +3959,6 @@ Le NED comprend également un portail détenus permettant la dématérialisation
 ##### INDICATEUR 3.3 : Taux de détenus radicalisés ayant suivi un programme de prévention de la radicalisation violente
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Administration pénitentiaire Programme n° 107 109 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -4094,7 +3995,6 @@ La mesure du troisième indicateur de contexte (pourcentage de personnes placée
 La mesure du quatrième indicateur de contexte (pourcentage de personnes bénéficiant d’un aménagement de peine ou d’une surveillance électronique ou d’une LSC à leur libération) comprend au numérateur le cumul sur l’année considérée du nombre de personnes condamnées sous écrou ayant été incarcéré et sortant avec un aménagement de peine (LC, SL, PE, PSE) ou une libération sous contrainte et au dénominateur le cumul sur l’année considérée du nombre de personnes condamnées sous écrou libérées (en excluant les condamnés à des aménagements de peine ab-initio) . Il convient de noter que le déploiement dans GENESIS engendrait des erreurs dans la reconstitution des flux de sortie.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Administration pénitentiaire Programme n° 107 Objectifs et indicateurs de performance PLR 2022 -->
 
 DDSE : détention à domicile sous surveillance électronique
 
@@ -4153,7 +4053,6 @@ Fréquence : mensuelle
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Administration pénitentiaire Programme n° 107 111 -->
 
 Commentaires techniques
 
@@ -4204,7 +4103,6 @@ Le nombre d’heures stagiaires de la formation professionnelle (heures stagiair
 Le nombre moyen d’heures professeurs de l’éducation nationale pour 100 détenus est calculé en rapportant le nombre d’heures professeurs de l’éducation nationale au cours de l’année multiplié par cent, au nombre moyen de personnes détenues au cours de l’année.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Administration pénitentiaire Programme n° 107 Objectifs et indicateurs de performance PLR 2022 -->
 
 Sources de données : les données sont extraites de GENESIS (Gestion nationale des personnes écrouées pour le suivi individualisé et la sécurité) et des remontées statistiques fournies par les services déconcentrés pour l’élaboration des rapports d’activité des pôles enseignement et formation professionnelle du bureau de la prise en charge du milieu fermé de la direction de l’administration pénitentiaire (DAP).
 
@@ -4260,7 +4158,6 @@ Mode de calcul : le calcul de l’indicateur de la part de prévenus en attente 
 Le calcul de l’évolution du nombre d’ARSE/ARSEM prend en compte, au numérateur, le nombre d’ARSE/ARSEM au 1er  janvier de l’année N diminué du nombre d’ARSE/ARSEM au 1er janvier de l'année N-1 et, au dénominateur, le nombre d’ARSE/ARSEM au 1er janvier de l'année N-1.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Administration pénitentiaire Programme n° 107 113 -->
 
 Le premier indicateur de contexte de la moyenne du nombre de prévenus est calculé en divisant par deux le nombre de prévenus (à l'exclusion des CI, appelants et prévenus condamnés) au 1er janvier de l'année N augmenté du nombre de prévenus au 1er janvier de l'année N-1.
 
@@ -4313,7 +4210,6 @@ Durant l’année 2022, de nombreuses actions ont été menées sur ce sujet par
 En 2023, de nouvelles actions seront menées (mise à jour du cahier des charges national du placement extérieur, actions visant au développement des prises en charges collectives, renforcement des outils permettant aux autorités judiciaires le prononcé d’aménagements de peine ab initio) dans un contexte de mise en œuvre des dispositions de la loi confiance relatives à la libération sous contrainte de plein droit et au nouveau régime des réductions de peine.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Administration pénitentiaire Programme n° 107 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### INDICATEUR 1.2 : MESURE DE L’ACTIVITÉ DES SERVICES PÉNITENTIAIRES D’INSERTION ET DE PROBATION
 
@@ -4334,7 +4230,6 @@ Pour 2023 un objectif de progression de 5 % est fixé afin de redynamiser le re
 - une circulaire dédiée au TIG signée par le garde des Sceaux à l’attention de tous les acteurs intervenant dans le prononcé et la mise à exécution du TIG sera diffusée au cours du premier trimestre 2023 pour situer les enjeux communs et définir les axes de travail dans le but de dynamiser le recours à la peine de TIG et son rôle d’alternative à l’incarcération.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Administration pénitentiaire Programme n° 107 115 -->
 
 A l’inverse, la cible prévue pour 2022 concernant le nombre de postes de TIG a été dépassée. Le nombre de postes pour l’accueil de « Tigistes » s’établissait à moins de 18 000 au moment de la création de l’Agence. La situation, qui avait connu une hausse modérée pendant la crise sanitaire a, depuis, évoluée très favorablement. Au 31/12/2022, ce sont plus de 34 000 places de TIG qui sont recensées et réparties sur l’ensemble du territoire. Cette augmentation très conséquente se double d’une forte diversification de la nature des postes offerts, permettant de la sorte une individualisation toujours plus grande de la peine. Plusieurs facteurs expliquent une amélioration allant au-delà de la cible fixée :
 
@@ -4359,7 +4254,6 @@ L’Agence du travail d’intérêt général et de l’insertion professionnell
 L’ATIGIP et Régions de France ont œuvré au renouvellement de la convention nationale fixant un cadre opérationnel pour la mise en œuvre de la politique de formation professionnelle à destination des personnes placées sous main de justice. Une nouvelle convention a ainsi été signée entre la présidente de Régions de France et le garde des sceaux le 25 mars 2022. Elle fixe des orientations stratégiques nouvelles pour l’accroissement et la diversification de l’offre de formation professionnelle à destination de personnes placées sous main de justice.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Administration pénitentiaire Programme n° 107 Objectifs et indicateurs de performance PLR 2022 -->
 
 L’exercice 2022 est marqué par une stabilité du nombre de personnes détenues bénéficiaire d’une formation professionnelle. 11 127 personnes détenues ont ainsi pu suivre un stage de formation professionnelle en 2022. 11  447 personnes étaient concernées par ce dispositif en 2021. L’évolution à la baisse du taux d’accès à la formation, passé de 8,4 % en 2021 à 7,7 % en 2022 est donc entièrement imputable à la remontée sensible des effectifs de personnes écrouées hébergées qui, au-delà d’un effet mécanique sur le ratio, complexifie fortement la mise en place d’activité dans des établissements pénitentiaires surpeuplés.
 
@@ -4392,7 +4286,6 @@ En 2022, cela représente une masse salariale de 70,3 M€ pour 20 901 421 d�
 L’exercice 2022 a permis d’augmenter l’employabilité de la population pénale, grâce à un essaimage des dispositifs de structures d’insertion par l’activité économique (SIAE) et entreprises adaptées (EA), présents au nombre de 8 en 2021 (7 SIAE, 1 EA) et augmentées au nombre de 29 en 2022 (24 SIAE, 5 EA). L’ATIGIP, a par ailleurs crée 5 nouveaux ateliers en 2022 et étendu 3 ateliers préexistants.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Administration pénitentiaire Programme n° 107 117 -->
 
 L’ATIGIP a également poursuivi ses missions et engagé un ensemble d’actions pour renforcer le travail pénitentiaire :
 
@@ -4423,7 +4316,6 @@ L’écart constaté entre le prévisionnel 2021 et le réalisé s’expliquait 
 Les autorités judiciaires demeurent sensibilisées au niveau national et local sur cette situation et ont l’opportunité de recourir davantage à l’assignation à résidence sous surveillance électronique (qui demeure insuffisamment utilisée malgré une hausse de 17 %). Notons qu’en 2022, la direction de l’administration pénitentiaire a étendu l’expérimentation du contrôle judiciaire avec placement probatoire à 8 nouveaux sites et dispose ainsi de 165 places à destination de personnes mises en causes dans des affaires de violences conjugales. En 2023, un guide de l’ARSE devrait permettre de préciser les circuits de coordination et ainsi de soutenir encore davantage le prononcé de cette mesure.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Administration pénitentiaire Programme n° 107 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### INDICATEUR 1.7 : IMPACT SUR LA POPULATION CARCÉRALE DU DÉVELOPPEMENT DES PEINES COURTES ALTERNATIVES A L’INCARCÉRATION
 
@@ -4473,7 +4365,6 @@ Commentaires techniques
 Mode de calcul : le numérateur prend en compte le nombre de personnes détenues bénéficiant d'une cellule individuelle au 1er janvier de l'année N, le dénominateur le nombre de personnes détenues hébergées en établissements au 1er janvier de l'année N.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Administration pénitentiaire Programme n° 107 119 -->
 
 Sources de données : tableau de bord immobilier - TDBI (Agence pour l'immobilier de la justice -APIJ) et fichier de calcul du bureau de l’immobilier
 
@@ -4525,7 +4416,6 @@ Sources de données : agrégation de données de la sous-direction de l’insert
 Fréquence : annuelle (au 31 décembre de l’année n)
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Administration pénitentiaire Programme n° 107 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### INDICATEUR
 
@@ -4566,7 +4456,6 @@ La mise en service de 6 Structures d’accompagnement vers la sortie entre fin 2
 Le taux de personnes détenues bénéficiant d’une cellule individuelle a baissé de 1,4 points d’indice (42,9 > 41,5) sur l’année 2022, jointe à celle de 2021 (5 points d’indice) elle compense complètement la hausse constatée sur l’année 2020 (+6,4).
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Administration pénitentiaire Programme n° 107 121 -->
 
 L’augmentation des taux d’occupation des établissements pour peine et des structures d’accompagnement vers la sortie a cependant permis de compenser l’augmentation extrêmement importante des effectifs écroués hébergés et de minimiser la diminution du taux de personnes détenues bénéficiant d’une cellule individuelle.
 
@@ -4601,7 +4490,6 @@ Les services de la DAP, tant au niveau central qu’au niveau des DISP et des AR
 Néanmoins, le cadre juridique contraint, la résistance des barreaux et, surtout, la volonté des comparants et de l’autorité judiciaire font que la comparution physique de la personne détenue reste cependant largement privilégiée, malgré la politique volontariste de l’administration pénitentiaire en faveur de la visioconférence. Cette réticence se traduit par un taux de recours à la visioconférence en baisse en 2022 (1.3 points).
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Administration pénitentiaire Programme n° 107 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### OBJECTIF 3 – Renforcer la sécurité des établissements pénitentiaires
 
@@ -4643,7 +4531,6 @@ Lecture : En 2021, 13 évasions s/s garde pénitentiaire directe et 37 évasion
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Administration pénitentiaire Programme n° 107 123 -->
 
 Commentaires techniques
 
@@ -4688,7 +4575,6 @@ En 2022, le ratio des évasions sous garde pénitentiaire directe ou en sorties 
 L’évasion est, avec l’influence négative et la violence, l’un des trois grands risques identifiés par le bureau de la prévention des risques de la direction de l’administration pénitentiaire. A ce titre, un travail d’identification et de suivi accru de personnes détenues au profil spécifique, présentant notamment un risque jugé majeur d’évasion, est mené depuis 2021 et fait l’objet d’une mise à jour constante en lien avec les directions interrégionales. Parallèlement, un travail de classification des établissements en fonction de leur degré de sécurisation a été initié en 2020 et se poursuit jusqu’à aujourd’hui, notamment grâce à la mise en place du logiciel GLACIS. Il permettra, à terme, d’affiner l’orientation des personnes détenues en fonction des risques identifiés.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Administration pénitentiaire Programme n° 107 Objectifs et indicateurs de performance PLR 2022 -->
 
 Parallèlement, le déploiement de dispositifs de sécurisation s’est poursuivi en 2022 au niveau national, tels que la détection et la neutralisation des communications illicites (DNCI – brouillage de téléphones portables), les dispositifs de détection, caractérisation et neutralisation des drones (DCND). En outre, en 2022 s’est achevée l’expérimentation du port de caméras individuelles par les personnels de surveillance, dont la généralisation est actuellement travaillée.
 
@@ -4713,7 +4599,6 @@ En effet, la crise sanitaire liée à la Covid-19 a contraint à la suspension e
 Par ailleurs, l’administration pénitentiaire développe un nouveau format de PPRV appelé « interculturalité et fait religieux ». Ces interventions de spécialistes du fait religieux, sous la forme d’ateliers à visée pédagogique, ont pour objet de proposer un discours alternatif à l’idéologie radicale violente. Il s’agit d’aider les personnes détenues à s’approprier les valeurs humaines fondamentales et indissociables qui structurent des attitudes en rapport avec la conception des droits de l’Homme et de la société. Ces attitudes doivent permettre aux détenus de s’émanciper de toute emprise idéologique et/ou sectaire. Après une procédure de marché public infructueuse publiée en 2022, la DAP a développé un partenariat avec l’Institut français d’islamologie, groupement d’intérêt public, afin de déployer ces programmes de prévention en « interculturalité et fait religieux » au sein de 10 établissements pour peines en 2023 et un objectif cible de 40 établissements en 2024.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Administration pénitentiaire Programme n° 107 125 -->
 
 ## Présentation des crédits
 
@@ -4756,7 +4641,6 @@ Par ailleurs, l’administration pénitentiaire développe un nouveau format de 
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Administration pénitentiaire Programme n° 107 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4819,7 +4703,6 @@ Par ailleurs, l’administration pénitentiaire développe un nouveau format de 
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Administration pénitentiaire Programme n° 107 127 -->
 
 <!-- tableau id=p127-t420 pages=127 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -4854,7 +4737,6 @@ Par ailleurs, l’administration pénitentiaire développe un nouveau format de 
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Administration pénitentiaire Programme n° 107 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p128-t309 pages=128 -->
 - **Titre** : ARRÊTÉS DE RATTACHEMENT DE FDC
@@ -4889,7 +4771,6 @@ Par ailleurs, l’administration pénitentiaire développe un nouveau format de 
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Administration pénitentiaire Programme n° 107 129 -->
 
 <!-- tableau id=p129-t136 pages=129 -->
 - **Titre** : ARRÊTÉS DE REPORT DE FDC
@@ -4938,7 +4819,6 @@ Par ailleurs, l’administration pénitentiaire développe un nouveau format de 
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Administration pénitentiaire Programme n° 107 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p130-t136 pages=130 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -4959,7 +4839,6 @@ Par ailleurs, l’administration pénitentiaire développe un nouveau format de 
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Administration pénitentiaire Programme n° 107 131 -->
 
 ## Justification au premier euro
 
@@ -5000,7 +4879,6 @@ L’exécution 2022 en titre 2 s’établit à 2 859,8 M€, dont 1 912,3 M�
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Administration pénitentiaire Programme n° 107 Justification au premier euro PLR 2022 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -5053,7 +4931,6 @@ Les attributions de produits ont concerné :
 - le produit des cessions de biens mobiliers bénéficiant aux services pénitentiaires, pour 497 420 €.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Administration pénitentiaire Programme n° 107 133 -->
 
 <!-- tableau id=p133-t136 pages=133 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -5107,7 +4984,6 @@ La loi n° 2022-1157 du 16 août 2022 de finances rectificative pour 2022 (LFR 
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Administration pénitentiaire Programme n° 107 Justification au premier euro PLR 2022 -->
 
 L’exécution est inférieure de 948 ETPT au plafond d’emplois autorisé en loi de finances pour 2022.
 
@@ -5136,7 +5012,6 @@ La consommation du PAE 2022 issue de l’outil Chorus atteint 42 547,29 ETPT.
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Administration pénitentiaire Programme n° 107 135 -->
 
 Le schéma d’emplois 2022 était fixé à 599 ETP en LFI. Toutefois, il avait été porté à 85 ETP au-delà de celui sous-jacent à la LFI, au titre des emplois liés à l’ouverture du centre de détention (CD) de Koné, recrutés par concours en 2021 mais entrés à l’ENAP en janvier 2022. La cible d’exécution 2022 était donc fixée à 682  ETP, comprenant également un gage au titre de l’autorisation de dépassement du PAE de l’APIJ (-2 ETP).
 
@@ -5180,7 +5055,6 @@ Sur la catégorie 1043 (métiers du greffe et du commandement), la sous-exécuti
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Administration pénitentiaire Programme n° 107 Justification au premier euro PLR 2022 -->
 
 Les services déconcentrés regroupent les sièges des directions interrégionales, les établissements pénitentiaires et les services pénitentiaires d’insertion et de probation.
 
@@ -5226,7 +5100,6 @@ Les apprentis sont recrutés en grande majorité dans la filière administrative
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Administration pénitentiaire Programme n° 107 137 -->
 
 <!-- tableau id=p137-t136 pages=137 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -5286,7 +5159,6 @@ Le coût de l’allocation d’aide au retour à l’emploi pour l’administrat
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Administration pénitentiaire Programme n° 107 Justification au premier euro PLR 2022 -->
 
 La ligne « Autres » de la rubrique « Débasages de dépenses au profil atypique » (-11,41 M€) concerne des dépenses 2021, et plus précisément :
 
@@ -5367,7 +5239,6 @@ Le GVT positif (18,76 M€) s’établit à 1,57 %. Il représente ainsi 0,98�
 Le GVT négatif est évalué à 0,62 % de la masse salariale, soit une moindre dépense de -11,95 M€.
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Administration pénitentiaire Programme n° 107 139 -->
 
 Le GVT solde est ainsi évalué à 6,8 M€, soit 0,4 % de la masse salariale.
 
@@ -5429,12 +5300,10 @@ Les coûts d’entrée et de sortie ainsi que les coûts moyens sont issus de l�
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Administration pénitentiaire Programme n° 107 Justification au premier euro PLR 2022 -->
 
 Au plan indemnitaire, des efforts importants ont été réalisés pour mieux reconnaître la spécificité et les sujétions des métiers pénitentiaires, favoriser leur attractivité et fidéliser les agents en améliortant leurs perspectives de carrière.
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Administration pénitentiaire Programme n° 107 141 -->
 
 ##### 1. Les mesures statutaires
 
@@ -5487,7 +5356,6 @@ Les corps communs ont bénéficié des mesures indemnitaires suivantes :
 - la convergence indemnitaire interministérielle pour les catégories A et B a représenté une dépense de 2 M€.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Administration pénitentiaire Programme n° 107 Justification au premier euro PLR 2022 -->
 
 Plusieurs mesures transverses ont également été mises en place :
 
@@ -5521,7 +5389,6 @@ Les établissements pénitentiaires sont évalués au coût de remplacement dép
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Administration pénitentiaire Programme n° 107 143 -->
 
 ### Dépenses pluriannuelles
 
@@ -5572,7 +5439,6 @@ La direction de l’administration pénitentiaire (DAP) a engagé une démarche 
 En 2019, ce refinancement opéré sur les lots A et B a fortement impacté la consommation des AE des contrats « NPI ». Les consommations négatives en T3, résultent notamment des désengagements observés sur les centres pénitentiaires de Riom, Valence et Beauvais, puisque les comptables assignataires avaient imposé un engagement pluriannuel au moment de l’engagement initial en 2012.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Administration pénitentiaire Programme n° 107 Justification au premier euro PLR 2022 -->
 
 En 2023, pour ces établissements, une enveloppe de 50 M€ en AE et en CP est prévue pour les loyers du titre 3 (fonctionnement et financement) et de 33,3 M€ en CP pour les loyers du titre 5 (investissement).
 
@@ -5628,7 +5494,6 @@ Le lot 3, réalisé dans le cadre d’un contrat de partenariat conclu en applic
 Ce dernier lot inclut dans le contrat de partenariat, outre l’exploitation et la maintenance immobilière des bâtiments, les services à la personne pour une durée de 27 ans (contrat conclu en « full » PPP).
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Administration pénitentiaire Programme n° 107 145 -->
 
 Les AE engagées dans le cadre de ces contrats de partenariat se déclinent ainsi :
 
@@ -5659,7 +5524,6 @@ Les loyers ont commencé à être versés en 2009 pour les premiers sites des lo
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Administration pénitentiaire Programme n° 107 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p146-t164 pages=146 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -5693,7 +5557,6 @@ Les loyers ont commencé à être versés en 2009 pour les premiers sites des lo
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Administration pénitentiaire Programme n° 107 147 -->
 
 Le montant prévisionnel d’AE qui restent à couvrir par des CP au 31 décembre 2022 est de 7  103,5 M€ et s’explique par des opérations immobilières hors PPP (3 672 M€) ainsi que par l’engagement des marchés de gestion déléguée MGD 21, sur une période de sept ans.
 
@@ -5725,7 +5588,6 @@ La part investissement et les intérêts intercalaires des loyers des établisse
 ##### - le solde de 145,3 M€ concerne des restes à payer sur des dépenses de fonctionnement et d’équipement portant essentiellement sur les dispositifs de brouillage (DNCI,DCND), de surveillance électronique et du numérique en détention.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Administration pénitentiaire Programme n° 107 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -5770,7 +5632,6 @@ DÉPENSES DE FONCTIONNEMENT
 Le développement des aménagements de peine et des mesures alternatives à l’incarcération est une priorité de l’administration pénitentiaire, confirmée dans la loi n° 2021-1729 du 22 décembre 2021 pour la confiance dans la justice, dans la continuité des orientations définies par la loi du 15 août 2014 relative à l’individualisation des peines et renforçant l’efficacité des sanctions pénales et en application de la loi de programmation 2018-2022 et de réforme pour la justice du 23 mars 2019 qui comporte également des dispositions en ce sens. La loi prévoit notamment des parcours de peine comportant systématiquement une fin de peine exécutée en dehors d’un établissement pénitentiaire, par le biais d’un aménagement ou d’une libération sous contrainte.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Administration pénitentiaire Programme n° 107 149 -->
 
 Les moyens alloués par l’administration pénitentiaire au soutien de ces objectifs favorisent notamment le développement des mesures de surveillance électronique et de placement extérieur. Le bracelet anti rapprochement (BAR), mis en service fin 2020 dans la cadre de lutte contre les violences conjugales, complète ces différentes mesures.
 
@@ -5797,7 +5658,6 @@ Dès la première année de son lancement, ce dispositif a connu une progression
 La consommation des crédits à ce titre s’est élevée à 8,5 M€ en AE et 5,7 M€ en CP en 2022. Ce dispositif a par ailleurs fait l’objet d’une participation financière de l’Agence de gestion et de recouvrement des avoirs saisis et confisqués (AGRASC) à hauteur de 0,6 M€.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Administration pénitentiaire Programme n° 107 Justification au premier euro PLR 2022 -->
 
 ##### c) Le placement à l’extérieur
 
@@ -5826,7 +5686,6 @@ En complément, six établissements font actuellement l’objet de travaux en v
 Certains établissements ont par ailleurs été équipés de valises de brouillage mobiles (104 valises au niveau national), permettant ainsi de brouiller une ou plusieurs cellules en fonction des besoins.
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Administration pénitentiaire Programme n° 107 151 -->
 
 La lutte contre les drones malveillants est également une priorité de l’administration pénitentiaire. Les objectifs  en la matière sont de détecter les drones et leurs télé-pilotes, caractériser et analyser la menace, empêcher et neutraliser la progression des drones sur le domaine pénitentiaire. Grâce aux deux marchés successifs (2019 et 2021) de lutte anti-drone, 45 dispositifs ont été commandés en 2022, pour un montant total cumulé de 12,2 M€ incluant la maintenance, et seront déployés avant la fin 2023. Au 22 décembre 2022, 13 sites ont été équipés et sont fonctionnels.
 
@@ -5869,7 +5728,6 @@ A ces loyers, viennent s’ajouter les crédits de travaux de décisions modifi
 Afin de regrouper le poste des loyers, une nouvelle activité dénommée « dépenses de l’occupant hors EP » a été créée et inscrite sur l’action 1 au titre de l’exercice 2022, regroupant les baux des sièges des directions interrégionales et des services pénitentiaires d’insertion et de probation. Cette nouvelle activité a fait l’objet d’imputations à hauteur de
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Administration pénitentiaire Programme n° 107 Justification au premier euro PLR 2022 -->
 
 0,6 M€ en AE et 0,1 M€ en CP sur le titre 3 de l’action 1, bien que la majorité des dépenses de ces loyers ait continué à être imputée sur le titre 3 de l’action 4, suite à une erreur de paramétrage dans l’outil de gestion Chorus.
 
@@ -5904,7 +5762,6 @@ Les procédures et la conduite des travaux confiées à l’APIJ concernent prin
 Ce programme comporte des établissements diversifiés pour mieux adapter les régimes de détention à la situation de chaque détenu selon sa peine, son profil, son parcours et ses objectifs de réinsertion. Il comprend ainsi des places très sécurisées, des places à sûreté adaptée et des structures d’accompagnement vers la sortie, qui visent à favoriser par une prise en charge soutenue la réinsertion des publics en fin de peine ou condamnés à de courtes peines.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Administration pénitentiaire Programme n° 107 153 -->
 
 Outre la poursuite des travaux en cours pour 17 opérations, 864,5 M€ d’AE ont été engagées au titre de l’année 2022 pour le passage en phase opérationnelle du centre pénitentiaire du Var (185 M€), du centre pénitentiaire nord-francilien (190 M€), du centre pénitentiaire du Val-de-Marne (239 M€) et des établissements INSERRE de Toul et Donchery (52,5 M€ chacun). Par ailleurs, 143,7 M€ ont été consacrés à l’ajustement du coût des opérations en cours de Baie-Mahault, Baumettes 3, Caen-Ifs, Nîmes, Troyes-Lavau, Caen, Osny, Meaux, Montpellier, Le Mans, Noisy-le-Grand, Toulon, Valence et Avignon.
 
@@ -5965,7 +5822,6 @@ En 2022, les crédits de paiement correspondant à la part des loyers relative a
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Administration pénitentiaire Programme n° 107 Justification au premier euro PLR 2022 -->
 
 DÉPENSES D’INTERVENTION
 
@@ -6001,7 +5857,6 @@ SUBVENTIONS D’ÉQUIPEMENT ET D’INVESTISSEMENT POUR LA SANTÉ (0,5 M€ EN AE
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Administration pénitentiaire Programme n° 107 155 -->
 
 ##### ÉTABLISSEMENTS EN GESTION DÉLÉGUÉE (1714 M€ EN AE ET 341,6 M€ EN CP)
 
@@ -6049,7 +5904,6 @@ Le marché 2015-A est un marché multi-services et multi-technique qui concerne 
 - lot 5 : établissement « Baumettes 2 » (Marseille).
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Administration pénitentiaire Programme n° 107 Justification au premier euro PLR 2022 -->
 
 Le marché 2015-B est un marché multi-services qui concerne sept établissements en métropole construits en AOT-LOA et la prestation de restauration de la MA de Fleury-Mérogis. Les trois lots qui le composent concernent :
 
@@ -6106,7 +5960,6 @@ Ces marchés ont été conclus pour une durée de sept ans. Au titre de l’ex
 - le marché 2017-B est un marché spécifique couvrant les prestations de maintenance de la maison d’arrêt des hommes de Fleury-Mérogis, qui a débuté le 11 juin 2017 ;
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Administration pénitentiaire Programme n° 107 157 -->
 
 - le marché 2017-C est un marché multi-services et multi-technique découpé en trois lots, qui a débuté le 1er janvier 2018 :
 
@@ -6145,7 +5998,6 @@ Si la consommation de crédits est optiquement en baisse par rapport à l’exé
 Les dépenses relatives au transport des personnes détenues sont de 6,6 M€ en AE et 5,2 M€ en CP, couvrant notamment le renouvellement d’une partie de la flotte automobile destinée aux extractions judiciaires et aux équipes régionales d’intervention et de sécurité, ainsi que le coût de leur aménagement et de leur entretien. Ces dépenses d’équipement sont programmées en LFI sur les moyens de fonctionnement inscrits dans l’action 4, mais ont été principalement imputées sur la présente activité relevant de l’action 2.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Administration pénitentiaire Programme n° 107 Justification au premier euro PLR 2022 -->
 
 ###### Le pilotage des établissements (119,4 M€ en AE et 106,3 M€ en CP)
 
@@ -6182,7 +6034,6 @@ Le travail en détention, particulièrement pour ce qui est du service général
 La création en 2018 de l’agence du travail d’intérêt général et de l’insertion professionnelle des personnes placées sous main de justice (ATIGIP) a notamment pour objet de renforcer le travail pénitentiaire et de développer des modalités d’accompagnement vers l’emploi favorisant une insertion professionnelle durable. A cet égard et compte tenu du fort éloignement à l’emploi de la population pénale, des structures d’insertion par l’activité économique (SIAE) ont été implantées en détention. Un travail conjoint entre l’ATIGIP et la délégation générale à l’emploi et à la formation professionnelle (DGEFP) a permis d’améliorer les outils d’accompagnement à l’implantation de ces structures en milieu pénitentiaire et de communiquer sur le dispositif auprès des structures existant en milieu ouvert susceptibles de venir s’installer en détention. L’aide au poste, accordée aux SIAE par les services déconcentrés du ministère du Travail, du Plein Emploi et de l’Insertion, a également été revalorisée à la hauteur du droit commun pour faciliter l’implantation. Enfin, un fort travail d’animation et de pilotage des services déconcentrés a été mené par la DGEFP et l’ATIGIP pour accélérer l’essaimage et accompagner la croissance des premières structures. Ce travail a ainsi permis de pérenniser les 6 structures expérimentales entrées en activité entre 2016 et 2019. L’implantation de nouvelles structures a également pu se poursuivre : de 18 structures à fin 2021, on dénombre 24 structures en activité à fin 2022. Ce développement se poursuit en 2023. Par ailleurs, comme prévu par la loi pour choisir son avenir professionnel, des entreprises adaptées peuvent désormais s’implanter en milieu pénitentiaire. La première d’entre elles a ouvert fin novembre 2021 au centre de détention de Muret, cinq autres ont ouvert en 2002 et quatre sont prévues pour 2023.
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Administration pénitentiaire Programme n° 107 159 -->
 
 En 2022, 28,1 % de la population pénale a travaillé entre le 1er janvier et le 31 décembre 2022. Ce pourcentage est en légère baisse par rapport à la tendance haussière constatée ces trois dernières années, en raison de l’augmentation continue de la population carcérale, réduisant mathématiquement la part de personnes détenues exerçant un travail.
 
@@ -6221,7 +6072,6 @@ Par ailleurs, l’ATIGIP a poursuivi ses missions et engagé un ensemble d’act
 Enfin, l’augmentation importante de la consommation du « service général » en 2022 est principalement due à la prise en charge directe par l’État de la rémunération des personnes détenues sur ce régime de travail dans un nombre d’établissements en gestion déléguée plus important. En effet, le marché de gestion déléguée MGD21, effectif depuis le 1er octobre 2022, fait peser cette charge sur cette ligne alors qu’elle était précédemment intégrée dans le coût total des marchés publics précédents.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Administration pénitentiaire Programme n° 107 Justification au premier euro PLR 2022 -->
 
 ###### L’orientation et la formation professionnelle des détenus (7,1 M€ en AE et 5,7 M€ en CP)
 
@@ -6254,7 +6104,6 @@ Plusieurs chantiers ont été initiés ou poursuivis en 2022 afin de développer
 - lancement des travaux sur la réforme de l’orientation des personnes détenues et sur la doctrine du PPAIP.
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Administration pénitentiaire Programme n° 107 161 -->
 
 ###### L’enseignement (1,1 M€ en AE et 1 M€ en CP)
 
@@ -6283,7 +6132,6 @@ Au-delà de la priorité accordée aux personnes identifiées comme sans ressour
 Ce montant recouvre les aides en nature (kit hygiène, kit entretien...) et les aides numéraires correspondant à 20 € mensuels par personne éligible. Une circulaire en date du 7 mars 2022 relative à la lutte contre la pauvreté des personnes détenues et sortant de détention a augmenté l’assiette déterminant les personnes sans ressources suffisantes et a revalorisé l’aide en nature pour tenir compte de l’évolution du coût des produits, passant de 20 € à 30 €. Ces mesures ont été effectives à compter du 1er mai 2022, expliquant l’écart entre la programmation des crédits et l’exécution 2022. L’application de cette circulaire sur 8 mois a ainsi entraîné une hausse des dépenses  en 2022 (+1,5 M€) par rapport à l’année précédente.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Administration pénitentiaire Programme n° 107 Justification au premier euro PLR 2022 -->
 
 ###### Les subventions aux associations (7,6 M€ en AE et 7,9 M€ en CP)
 
@@ -6322,7 +6170,6 @@ En 2022, le montant global des subventions versées aux associations s’élève
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Administration pénitentiaire Programme n° 107 163 -->
 
 ##### DÉPENSES HORS TITRE 2
 
@@ -6363,7 +6210,6 @@ Les autres dépenses s’élèvent à 21,8 M€ en AE et 20,9 M€ en CP et co
 Par ailleurs, 0,4 M€ en AE et 0,2 M€ en CP ont été consacrés au financement d’actions de sensibilisation et de formation dans le cadre de la lutte contre la radicalisation et 1,9 M€ en AE et 1,5 M€ en CP ont couvert les dépenses du service national de renseignement pénitentiaire en administration centrale. Enfin, 2,3 M€ en AE et en CP ont été alloués au fonctionnement de l’ATIGIP.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Administration pénitentiaire Programme n° 107 Justification au premier euro PLR 2022 -->
 
 ###### Fonctionnement des DISP (53,7 M€ en AE et 49 M€ en CP)
 
@@ -6418,7 +6264,6 @@ Les autres dépenses s’élèvent à 13,6 M€ en AE et 15,2 M€ en CP. Elle
 - transport : 0,4 M€ en AE et CP.
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Administration pénitentiaire Programme n° 107 165 -->
 
 ##### DÉPENSES D’INTERVENTION 0,1 M€ EN AE ET EN CP
 
@@ -6429,7 +6274,6 @@ Ces dépenses correspondent aux subventions nationales versées au niveau centra
 Les dépenses d’investissement concernent essentiellement l’infrastructure informatique de l’administration centrale, à hauteur de 1,5 M€ en AE et 0,4 M€ en CP. En ce qui concerne les 4 M€ en AE et 2,5 M€ en CP restants, il s’agit de dépenses destinées à couvrir l’achat de véhicules.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Administration pénitentiaire Programme n° 107 Justification au premier euro PLR 2022 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -6478,7 +6322,6 @@ Les dépenses d’investissement concernent essentiellement l’infrastructure i
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Administration pénitentiaire Programme n° 107 167 -->
 
 <!-- tableau id=p167-t114 pages=167 -->
 | Opérateur Réalisation 2021 Prévision 2022 Réalisation2022 | ETPT rémunérés par ce programme ou d'autres | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
@@ -6505,7 +6348,6 @@ Les dépenses d’investissement concernent essentiellement l’infrastructure i
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Administration pénitentiaire Programme n° 107 Opérateurs PLR 2022 -->
 
 ## Opérateurs
 
@@ -6546,7 +6388,6 @@ Structurellement, le chantier d’extension de l’école, acté en 2017 et mis 
 Enfin, la deuxième promotion de la classe préparatoire talents du service public (CPTSP) a fait sa rentré le 29 août 2022. Elle se compose de 13 auditrices et auditeurs, tous étudiants au moment de leur candidature, afin de préparer le concours A+ de directeur des services pénitentiaires.
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2022 Administration pénitentiaire Opérateurs Programme n° 107 169 -->
 
 <!-- tableau id=p169-t149 pages=169 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -6595,7 +6436,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Administration pénitentiaire Programme n° 107 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p170-t141 pages=170 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -6644,7 +6484,6 @@ Le solde de trésorerie est arrêté à 10,97 M€ à fin 2022, après un prél
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2022 Administration pénitentiaire Opérateurs Programme n° 107 171 -->
 
 <!-- tableau id=p171-t130 pages=171 -->
 - **Unité** : (en milliers d'euros)
@@ -6708,7 +6547,6 @@ Le solde de trésorerie est arrêté à 10,97 M€ à fin 2022, après un prél
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Administration pénitentiaire Programme n° 107 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p172-t127 pages=172 -->
 - **Unité** : (en milliers d'euros)
@@ -6758,7 +6596,6 @@ En 2022, il n’y a pas eu d’abondement de la trésorerie.
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2022.
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2022 Administration pénitentiaire Opérateurs Programme n° 107 173 -->
 
 La LFI 2022 a été fixée à 267 ETPT sous plafond et 7 ETPT hors plafond.
 
@@ -6775,7 +6612,6 @@ Le plafond d’emplois a été exécuté à hauteur de 258,33 ETPT sous plafond
 # PROGRAMME 182 : Protection judiciaire de la jeunesse
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Protection judiciaire de la jeunesse Programme n° 182 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -6814,7 +6650,6 @@ Par ailleurs, la DPJJ a engagé fin 2022 l’élaboration du prochain PSN qui fo
 Le code de justice pénale des mineurs est entré en vigueur le 30 septembre 2021, à l’issue de la crise sanitaire.
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2022 Protection judiciaire de la jeunesse Bilan stratégique Programme n° 182 177 -->
 
 La DPJJ a élaboré un premier bilan de mise en œuvre en septembre 2022, tout en poursuivant l’accompagnement des professionnels œuvrant pour la justice pénale des mineurs. Ce premier bilan fait apparaître une mise en œuvre conforme aux objectifs assignés à la réforme, en dépit d’une complexification du travail des acteurs.
 
@@ -6843,7 +6678,6 @@ La prise en compte d’un public fragile et complexe en lien avec l’ensemble d
 À ce titre, en 2022, un effort particulier a été conduit autour de trois axes :
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Protection judiciaire de la jeunesse Programme n° 182 Bilan stratégique PLR 2022 -->
 
 - Le renforcement de la place de la direction de la protection judiciaire de la jeunesse dans la conduite de la politique de protection de l’enfance menée par le ministère public (avec par exemple une demande de rapport d’activité aux procureurs généraux) et de celle des directions territoriales dans la coordination de la protection de l’enfance en appui des préfets et de l’autorité judiciaire (à travers notamment leur implication dans les instances quadripartites) ;
 
@@ -6868,7 +6702,6 @@ La DPJJ a poursuivi son programme de création de 20 centres éducatifs fermés 
 Concernant la mission d’insertion et d’accueil de jour, les conclusions de la mission dédiée confiée à un directeur interrégional avec l’appui de l’inspection générale de la Justice ont permis d’affiner la stratégie et l’allocation des ressources dans ce domaine pour les cinq années à venir. Un plan d’action intitulé « Pour une PJJ promotrice d’insertion scolaire et professionnelle » a été produit en 2022, prévoyant notamment la création d’unités d’éducatives d’activité de jour dans les zones blanches, la dotation d’un correspondant insertion dans chaque service de milieu ouvert, ou encore le renforcement de partenariats.
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2022 Protection judiciaire de la jeunesse Bilan stratégique Programme n° 182 179 -->
 
 ##### 5. Accompagner la stratégie pluriannuelle du ministère en vue de poursuivre la modernisation de la gestion des ressources humaines, des moyens et du pilotage budgétaire en soutien des missions
 
@@ -6897,7 +6730,6 @@ L’année 2022 a permis un renforcement important de la démarche de maîtrise 
 La direction poursuit également son travail de capitalisation et la valorisation des bonnes pratiques de terrain à partir de la dynamique lancée au niveau ministériel.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Protection judiciaire de la jeunesse Programme n° 182 Bilan stratégique PLR 2022 -->
 
 Par ailleurs, les travaux d’actualisation de la charte d’engagements réciproques DPJJ - fédérations associatives se sont poursuivis sur 2022. La nouvelle charte a été signée le 7 février 2023.
 
@@ -6920,7 +6752,6 @@ Ces 6 objectifs stratégiques se regroupent dans 2 objectifs de performance pour
 ##### INDICATEUR 2.1 : Taux d'occupation et de prescription des établissements
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Protection judiciaire de la jeunesse Programme n° 182 181 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -6974,7 +6805,6 @@ TIG : travaux d’intérêt général
 Source des données  : GAME 2010.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Protection judiciaire de la jeunesse Programme n° 182 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### INDICATEUR mission
 
@@ -7020,7 +6850,6 @@ Après deux années 2020 et 2021 marquées par la crise sanitaire, le retour pro
 Le délai moyen de prise en charge des investigations nouvelles par les services éducatifs PJJ est de 18,7 jours en 2022, soit 1,8 jours de plus qu’en 2021 (16,9 jours) mais 3,3 jours de moins qu’en 2020 (21,9 jours). Le nombre de mesures judiciaires d’investigation éducative (MJIE) nouvelles est néanmoins en baisse de -3,8 % entre 2021 et 2022 mais les données du secteur associatif habilité restent provisoires compte tenu des retards de saisie dans l’application PARCOURS. Cette détérioration des délais porte essentiellement sur les MJIE civiles réalisées par le secteur associatif habilité sur lequel la DPJJ n’intervient pas en termes d’organisation interne des services
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Protection judiciaire de la jeunesse Programme n° 182 183 -->
 
 Dans le détail, le sous-indicateur du délai moyen en milieu ouvert est un agrégat qui porte sur une quinzaine de mesures dont certaines sont mises en œuvre plus rapidement que d’autres. Les délais de prise en charge sont conformes à la cible pour les suivis des jeunes majeurs, les contrôles judiciaires, les sursis probatoires, les suivis socio-judiciaires, les travaux d’intérêt général, les mesures éducatives judiciaires, les mesures éducatives judiciaires provisoires, les aménagements de peine et les détentions à domicile sous surveillance électronique. Ils dépassent la cible pour les réparations, les stages et les travaux non rémunérés, qui sont souvent menés collectivement et nécessitent la constitution d’un groupe de jeunes avant de commencer la mesure proprement dite.
 
@@ -7045,7 +6874,6 @@ Cet indicateur est en baisse pour la deuxième année consécutive même si depu
 Le sous-indicateur 1 relatif à la durée des mesures terminées de placement en centre éducatif fermé (CEF) est commun au secteur public et au secteur associatif. La durée moyenne de placement en CEF est de 4,1 mois en 2022 contre 4,3 mois en 2021. La part des placements terminés de 3 mois et plus en CEF est en baisse de 5 points en 2022 par rapport à 2021 (56 % contre 61 %).
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Protection judiciaire de la jeunesse Programme n° 182 Objectifs et indicateurs de performance PLR 2022 -->
 
 Le sous-indicateur 2 relatif à la durée des mesures terminées de placement en unité éducative d’hébergement collectif (UEHC) est spécifique au secteur public. La durée moyenne de placement en UEHC est de 4,0 mois en 2022 comme en 2021. La part des placements terminés de 3 mois et plus en UEHC est en baisse en 2022 par rapport à 2021  : 46 % contre 49 %.
 
@@ -7089,7 +6917,6 @@ NB : le périmètre du sous-indicateur 1 a été étendu aux établissements du
 Le taux d’occupation des établissements est un indicateur d’efficience qui décrit l’utilisation des équipements des services de la protection judiciaire de la jeunesse en matière de placement collectif.
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Protection judiciaire de la jeunesse Programme n° 182 185 -->
 
 Il reflète imparfaitement la complexité et la réalité de la prise en charge assurée par les équipes dans le cadre du parcours diversifié des jeunes.
 
@@ -7108,7 +6935,6 @@ En centre éducatif renforcé (CER), le taux de prescription s’élève à 93 
 Concernant plus particulièrement les centres éducatifs fermés (CEF), la DPJJ, que ce soit dans le secteur public ou dans le secteur associatif habilité, est confrontée à un fort taux de rotation des équipes éducatives et à des difficultés de recrutement, tant des éducateurs que des cadres (directeurs, responsables d’unité, chefs de service) pouvant entraîner d’importants problèmes d’organisation et de fonctionnement. L’écart par rapport à la cible se concentre sur quelques établissements qui ont connu des dysfonctionnements dans l’année ou qui éprouvent encore des difficultés de saisie dans PARCOURS. Parmi les 52 CEF en activité en 2022, 8 affichent un taux d’occupation de moins de 50  %, et 12 de plus de 80 %. 24 présentent un taux moyen compris entre 60 et 80 %. Les nombreuses difficultés rencontrées par les établissements pourraient tendre à expliquer l’écart entre le taux d’occupation réalisé et celui ciblé.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Protection judiciaire de la jeunesse Programme n° 182 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits
 
@@ -7151,7 +6977,6 @@ Concernant plus particulièrement les centres éducatifs fermés (CEF), la DPJJ,
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Protection judiciaire de la jeunesse Programme n° 182 187 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -7216,7 +7041,6 @@ Concernant plus particulièrement les centres éducatifs fermés (CEF), la DPJJ,
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Protection judiciaire de la jeunesse Programme n° 182 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p188-t436 pages=188 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -7251,7 +7075,6 @@ Concernant plus particulièrement les centres éducatifs fermés (CEF), la DPJJ,
 <!-- /tableau -->
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Protection judiciaire de la jeunesse Programme n° 182 189 -->
 
 <!-- tableau id=p189-t322 pages=189 -->
 - **Titre** : ARRÊTÉS DE RATTACHEMENT DE FDC
@@ -7293,7 +7116,6 @@ Concernant plus particulièrement les centres éducatifs fermés (CEF), la DPJJ,
 <!-- /tableau -->
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Protection judiciaire de la jeunesse Programme n° 182 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p190-t242 pages=190 -->
 - **Titre** : DÉCRETS D'AVANCE
@@ -7334,7 +7156,6 @@ Concernant plus particulièrement les centres éducatifs fermés (CEF), la DPJJ,
 <!-- /tableau -->
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Protection judiciaire de la jeunesse Programme n° 182 191 -->
 
 <!-- tableau id=p191-t136 pages=191 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -7345,7 +7166,6 @@ Concernant plus particulièrement les centres éducatifs fermés (CEF), la DPJJ,
 <!-- /tableau -->
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Protection judiciaire de la jeunesse Programme n° 182 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -7382,7 +7202,6 @@ S’agissant des dépenses hors titre 2, leur affectation par type de structures
 S’agissant des dépenses de personnel, les crédits de masse salariale sont répartis entre les différentes structures sur la base d’une rémunération moyenne multipliée par le nombre d’ ETPT affecté à chaque type de structures.
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Protection judiciaire de la jeunesse Programme n° 182 193 -->
 
 Les résultats issus de ces travaux sont présentés ci-dessous par type de structures de placement. Ils excluent les dépenses lourdes d’investissement immobilier qui ne concernent chaque année que quelques établissements ainsi que les dépenses du secteur associatif habilité.
 
@@ -7439,7 +7258,6 @@ L’exécution budgétaire d’un CEF au titre de l’année 2022 s’élève à
 - CENTRES ÉDUCATIFS RENFORCÉS (CER)
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Protection judiciaire de la jeunesse Programme n° 182 Justification au premier euro PLR 2022 -->
 
 11 ETP dont 1 responsable d’unité éducative, 1 adjoint administratif, et 9 éducateurs sont affectés à chacun des 4 CER. En 2022 les dépenses sur le titre 2 s’élèvent à 2,9 M€ soit 85 % du coût budgétaire total. Les dépenses hors titre 2 s’élèvent à 0,5 M€ dont 16 % au titre des dépenses éducatives. L’exécution budgétaire d’un CER au titre de l’année 2022 s’élève à 0,7 M€ en T2 et 0,1 M€ en HT2, soit au total 0,8 M€ en moyenne.
 
@@ -7495,7 +7313,6 @@ HT2
 Une UEHC coûte en moyenne 0,3 M€ en HT2 et 1,6 M€ en T2, soit 1,9 M€ au total.
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Protection judiciaire de la jeunesse Programme n° 182 195 -->
 
 <!-- tableau id=p195-t126 pages=195 -->
 - **Titre** : Prévisions de charges 2022 /UEHC
@@ -7550,7 +7367,6 @@ Le coût des places par jour en structure d’hébergement est dorénavant inté
 - une unité éducative d’hébergement collectif comporte 12 places, les 69 UEHC du secteur public représentent une capacité totale de 828 places.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Protection judiciaire de la jeunesse Programme n° 182 Justification au premier euro PLR 2022 -->
 
 La méthode de calcul consiste à obtenir le prix d’une place par jour en divisant le coût budgétaire total réalisé (titre 2 et hors titre 2 hors dépenses d’investissement immobilier) par le nombre total de places par établissement multiplié par le taux d’occupation réalisé en 2022 multiplié par 365 jours. Ce coût est à comparer avec le coût à la place budgété, c’est-à-dire en prenant en compte les capacités totales, indépendamment de l’occupation réelle.
 
@@ -7589,7 +7405,6 @@ La présentation du coût de journée au regard du nombre de journée réalisée
 <!-- /tableau -->
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Protection judiciaire de la jeunesse Programme n° 182 197 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -7620,7 +7435,6 @@ La loi n° 2022-1557 du 16 août 2022 de finances rectificative pour 2022 a maj
 - les crédits de titre 2 de 27 515 917 € en AE et en CP (dont 18 525 000 € HCAS) au titre de la mesure Ségur prévue par la conférence des métiers de l’accompagnement social et médico-social du 18 février 2022;
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Protection judiciaire de la jeunesse Programme n° 182 Justification au premier euro PLR 2022 -->
 
 - les crédits du hors titre 2 de 11 600 000 € en AE et CP.
 
@@ -7670,7 +7484,6 @@ Dans le cadre du schéma de fin de gestion, la totalité de la réserve de préc
 <!-- /tableau -->
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Protection judiciaire de la jeunesse Programme n° 182 199 -->
 
 La colonne « transferts de gestion 2022 » présente les 22 emplois des personnels de la protection judiciaire de la jeunesse (PJJ), mis à disposition en qualité de délégués du préfet auprès du ministère de l’intérieur et des outre-mer.
 
@@ -7705,7 +7518,6 @@ Toutes catégories d’emplois et tous statuts confondus, le nombre de sorties s
 Les sorties réalisées en 2022 représentent 1 418 ETPT dont 6 magistrats, 61 directeurs de services et fonctionnels, 34 cadres éducatifs (CADEC), 45 professeurs techniques, 52 psychologues, 86 attachés (dont 3 conseillers d’administration), 49 infirmiers, 465 éducateurs, 51 chefs de service éducatif, 27 assistants de service social, 127 secrétaires administratifs, 275 adjoints administratifs, 140 adjoints techniques.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Protection judiciaire de la jeunesse Programme n° 182 Justification au premier euro PLR 2022 -->
 
 ENTRÉES RÉALISÉES EN 2022
 
@@ -7747,7 +7559,6 @@ Les effectifs régionaux recouvrent les effectifs des sièges des 9 directions i
 Les effectifs de l’École nationale de protection judiciaire de la jeunesse (ENPJJ) sont pris en compte dans la ligne « Autres ».
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Protection judiciaire de la jeunesse Programme n° 182 201 -->
 
 <!-- tableau id=p201-t136 pages=201 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -7799,7 +7610,6 @@ Les ETP dédiés à la gestion des ressources humaines ont été identifiés po
 Pour l’ENPJJ, dans un souci d’uniformiser le périmètre des gérants avec celui des autres programmes, les effectifs de l’école ne sont pas comptabilisés, pour une part, comme gérants, mais entièrement comme effectifs gérés.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Protection judiciaire de la jeunesse Programme n° 182 Justification au premier euro PLR 2022 -->
 
 Enfin, les ETP de l’administration centrale consacrés aux ressources humaines ont été intégrés. La répartition tient compte :
 
@@ -7867,7 +7677,6 @@ Sur le périmètre des crédits hors CAS pensions, l’écart s’explique princ
 - la convergence indemnitaire pour les agents des catégories A et B des corps communs.
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Protection judiciaire de la jeunesse Programme n° 182 203 -->
 
 ##### Allocation d’aide au retour à l’emploi
 
@@ -7917,7 +7726,6 @@ Le taux de GVT positif (ou effet de carrière) s’établit à 2,05 %, ce qui r
 La consommation sur la ligne au titre des CET s’est élevée à 2,8 M€.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Protection judiciaire de la jeunesse Programme n° 182 Justification au premier euro PLR 2022 -->
 
 La ligne « Autres » de la rubrique « Rebasage des dépenses au profil atypique » (+1,79 M€) correspond à la rémunération des apprentis (+1,1 M€), aux rétablissements de crédits (-0,6 M€), au coût de la rupture conventionnelle (+0,2 M€), à la prime exceptionnelle des adjoints administratifs (+0,4 M€), à l’avancement pour les éducateurs principaux (+0,4 M€) et les cadres éducatifs principaux (+0,1 M€) pour l’année 2021, ainsi qu’à la hausse des dépenses de congés longue durée (+0,2 M€).
 
@@ -7973,7 +7781,6 @@ Les coûts d’entrée et de sortie sont issus des restitutions d’india-Rému 
 <!-- /tableau -->
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Protection judiciaire de la jeunesse Programme n° 182 205 -->
 
 La consommation de crédits pour les mesures catégorielles atteint 25,2 M€, à comparer à un montant prévu en loi de finances initiale de 8,4 M€. L’écart s’explique par la mise en œuvre en gestion 2022 de l’extension à la filière sociale de la mesure Ségur à la suite de la conférence du 18 février 2022, pour un montant de 16,8 M€.
 
@@ -8014,7 +7821,6 @@ De plus, les mesures indemnitaires ci-dessous ont été réalisées :
 - la revalorisation du CIA des catégories C à hauteur de 0,3 M€ ;
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Protection judiciaire de la jeunesse Programme n° 182 Justification au premier euro PLR 2022 -->
 
 - la prise en compte des astreintes pour un montant de 0,3 M€ au lieu de 0,4 M€ prévu au PAP 2022 ;
 
@@ -8060,7 +7866,6 @@ L’action sociale ministérielle et interministérielle est portée par le Secr
 \5. Le coût prévisionnel de l’entretien courant comprend les travaux d’entretien d’infrastructure et de l’immobilier, l’achat de matériels consommables nécessaires à ces opérations, les contrôles réglementaires, ainsi que les dépenses de fluides et de nettoyage des locaux.
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Protection judiciaire de la jeunesse Programme n° 182 207 -->
 
 \7. L’entretien lourd correspond aux travaux de réhabilitation que réalise la PJJ sur des emprises en propriété de l’État et en emphytéose au bénéfice de l’État (1 694 m² SUB).
 
@@ -8094,7 +7899,6 @@ La valeur du parc immobilier de la protection judiciaire de la jeunesse est insc
 <!-- /tableau -->
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Protection judiciaire de la jeunesse Programme n° 182 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p208-t164 pages=208 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -8128,7 +7932,6 @@ La valeur du parc immobilier de la protection judiciaire de la jeunesse est insc
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Protection judiciaire de la jeunesse Programme n° 182 209 -->
 
 Les engagements non couverts par des paiements au 31 décembre 2022 s’élèvent à 161  M€ qui devraient être couverts à hauteur de :
 
@@ -8157,7 +7960,6 @@ Les 90,5 M€ de restes à payer qui devraient être couverts par des CP au-del
 - 74 M€ sur la brique immobilier dépenses de l’occupant.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Protection judiciaire de la jeunesse Programme n° 182 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -8201,7 +8003,6 @@ Les dépenses imputées sur cette action concernent la mise en œuvre des mesure
 Ces dépenses correspondent aux coûts directement imputables à la prise en charge des jeunes, notamment ceux placés en hébergement (alimentation, vêture, formation, loisirs, etc.) et aux coûts induits par les structures de prise en charge (frais liés aux déplacement du personnel, frais de télécommunication et d’informatique, etc…). Elles comprennent également les dépenses liées aux actions de formation autres que celles organisées par l’École nationale de protection judiciaire de la jeunesse (ENPJJ). En revanche, sont exclues de ces dépenses les charges de masse salariale et les frais de gestion des directions interrégionales et territoriales ainsi que ceux de l’administration centrale.
 
 <!-- p. 211 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Protection judiciaire de la jeunesse Programme n° 182 211 -->
 
 Prévues à hauteur de 29,5 M€ en AE et 29 M€ en CP, l’exécution de ces dépenses s’élève à 28,9 M€ en AE et 28,1 M€ en CP. Cette exécution est néanmoins en progression de +14 % en AE et +10 % en CP par rapport à 2021 suite à une reprise significative des activités éducatives en 2022, notamment les sorties (camps d’été, etc.) obérées en 2021, année encore touchée par les effets liés à la pandémie. La légère sous-consommation par rapport à la programmation s’explique en partie par le report des dépenses de fonctionnement relatif à la créance bancaire partielle liée à l’acquisition du CEF de Dreux, le reliquat est lié aux charges à payer de 2022 qui ont été demandées en report pour 2023.
 
@@ -8228,7 +8029,6 @@ L’exécution des dépenses de fonctionnement (T3) sur le secteur public hors i
 - les autres charges de fonctionnement et achats : 6,9 M€ en AE et 6,4 M€ en CP. Elles englobent les dépenses de prestation de service, des mobiliers / déménagements, achats de fournitures et petits équipements destinées à la mise en œuvre des actions éducatives. Poste de dépense en hausse de 10 % en AE et 21 % en CP par rapport à la programmation en lien avec la reprise de l’activité des services pour l’année 2022.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Protection judiciaire de la jeunesse Programme n° 182 Justification au premier euro PLR 2022 -->
 
 - IMMOBILIER - DÉPENSES DE L’OCCUPANT : 35 M€ EN AE ET 28,3 M€ EN CP
 
@@ -8259,7 +8059,6 @@ La consommation dépasse de 23 % en AE (+1,7 M€) et atteint 94 % en CP (-0,
 S’agissant des AE, cette exécution dynamique traduit la volonté de la DPJJ de remédier rapidement aux dégradations commises sur les établissements d’hébergement, pour éviter que d’autres dégradations ne viennent s’y ajouter pour aggraver la situation. Elle traduit aussi l’effort à maintenir ce parc dans un état réglementaire satisfaisant avec l’engagement, en 2022, de nombreux contrats de rénovation et de mises aux normes réglementaires (notamment par la mise à jour des diagnostics amiante et le dépistage du radon) ainsi que de certains travaux d’installation des bornes de recharge de véhicules électriques.
 
 <!-- p. 213 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Protection judiciaire de la jeunesse Programme n° 182 213 -->
 
 La moindre exécution en CP s’explique par la pluri annualité des marchés engagés sur cette opération budgétaire qui entraîne une décorrélation de la consommation des AE et des CP. Contrairement à celui des AE, le rythme de consommation des crédits de paiement a été particulièrement ralenti en 2022 par la crise des matières premières engendrée par le contexte géopolitique.
 
@@ -8300,7 +8099,6 @@ Autrement, il s’agit pour l’essentiel d’erreurs d’imputation sur le titr
 Cette dépense imputée initialement par erreur sur ce titre, a été corrigée.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Protection judiciaire de la jeunesse Programme n° 182 Justification au premier euro PLR 2022 -->
 
 ##### TITRE 5 : DÉPENSES D’INVESTISSEMENT : (32 M€ EN AE ET 19,5 EN CP)
 
@@ -8325,7 +8123,6 @@ S’agissant des CP, la sous-consommation de -10 % (4,13 M€) par rapport à 
 A noter également que parallèlement à ce projet de réouverture, la DPJJ est susceptible d’avoir à couvrir une créance de 1,73 M€ au titre d’un cautionnement consenti par la Ville de Dreux à la banque qui avait accordé un prêt à l’association pour la construction du CEF avec l’accord de la DPJJ. La banque, suite à la liquidation s’est donc retournée vers la mairie pour le paiement des restes à payer des annuités d’emprunt, Une demande de report à cette hauteur a été faite en ce sens.
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Protection judiciaire de la jeunesse Programme n° 182 215 -->
 
 - IMMOBILIER - DÉPENSES DE L’OCCUPANT : 1,2 M€ EN AE ET 0,5 M€ EN CP
 
@@ -8356,7 +8153,6 @@ Ces investissements s’inscrivent sous la forme de plans pluriannuels d’inves
 Afin de rendre compte de façon objective de la dépense relative au SAH, les tableaux ci-dessous présentent pour chaque type d’activité la charge rattachée à l’exercice (voir colonne « coût ») ainsi que l’activité correspondante. Cette approche permet de mieux appréhender la charge opérationnelle des établissements et services pour chaque année considérée. Elle neutralise en effet l’impact des reports de charges N-1 qui sont compris dans la consommation de crédits de l’année N considérée et, réciproquement, intègre la prévision des reports de charges sur l’année N+1. Cette estimation est établie au regard des ordonnances de placement reçues par les directions interrégionales, ainsi que des factures de l’année N qui n’ont pas encore été mises en paiement.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Protection judiciaire de la jeunesse Programme n° 182 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p216-t118 pages=216 -->
 | Estimation des charges rattachées à l’exercice 2021 | Unité | Volume 2021 | Prix 2021 (€) | Coût 2021 en CP (€) |
@@ -8410,7 +8206,6 @@ Il s’agit tout d’abord du fonctionnement en année pleine des établissement
 - 1 structure expérimentale dédiée à la prise en charge de mineurs victimes de traite des êtres humains (TEH) dans le département 65.
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Protection judiciaire de la jeunesse Programme n° 182 217 -->
 
 L’ouverture de nouvelles structures en 2022 a également contribué à augmenter la dépense globale des établissements et services relevant de la brique SAH. Il s’agit notamment de :
 
@@ -8445,7 +8240,6 @@ En troisième lieu, des facteurs contribuent à la baisse de la consommation 202
 À l’échelle nationale, une baisse d’activité est constatée, d’une part pour les établissements et services relevant de l’hébergement non spécialisé à tarification conjointe, d’autre part pour les services de réparation pénale.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Protection judiciaire de la jeunesse Programme n° 182 Justification au premier euro PLR 2022 -->
 
 La première fait suite au constat, depuis plusieurs années, d’une certaine sous-activité des structures d’hébergement non spécialisées autorisées conjointement par l’État et les Départements, dont l’activité est par nature soumise à une forme de volatilité des décisions judiciaires. Cette sous-activité, accentuée en 2022, s’explique en partie par la difficulté accrue à mobiliser des places d’accueil dans ces structures d’hébergement, notamment en raison de l’augmentation significative des placements au civil, et particulièrement pour des mineurs non accompagnés admis par les services de l’Aide sociale à l’enfance.
 
@@ -8468,7 +8262,6 @@ Les dépenses d’intervention du programme comprennent :
 - la rémunération des stagiaires de la formation professionnelle (« transfert aux ménages ») : 2 M€ en AE/CP dont 1,9 M€ sur le T6 et le reliquat sur le titre 3.
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Protection judiciaire de la jeunesse Programme n° 182 219 -->
 
 Pour la mise en paiement de la rémunération et de la protection sociale des stagiaires, la PJJ a recours aux services de l’Agence de services et de paiement (ASP). La convention signée le 23 avril 2015 entre la DPJJ et l’ASP a été actualisée par avenants. Les crédits non consommés au 31 décembre de l’année N-1 constituent une avance de trésorerie pour faire la jonction avec le mois de janvier de l’année N, évitant ainsi toute interruption de rémunération pour les jeunes. Au 1er janvier 2022, le solde de trésorerie s’élevait à 398 846 € (en baisse de 13 % par rapport en 2021) et venait s’ajouter aux crédits encaissés par l’ASP en 2022 à hauteur de 2 M€.
 
@@ -8504,7 +8297,6 @@ Les dépenses imputées sur l’action 3 - Soutien concernent la fonction suppor
 <!-- /tableau -->
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Protection judiciaire de la jeunesse Programme n° 182 Justification au premier euro PLR 2022 -->
 
 ##### TITRE 3 : DÉPENSES DE FONCTIONNEMENT (31,2 M€ EN AE ET 29,4 M€ EN AE)
 
@@ -8543,7 +8335,6 @@ S’agissant des CP, la consommation est légèrement en retrait de la prévisio
 - Les charges et impôts : 1,4 M€ en AE et 0,8 M€ en CP :
 
 <!-- p. 221 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Protection judiciaire de la jeunesse Programme n° 182 221 -->
 
 La consommation dépasse de 8 % en AE (+0,1 M€) et atteint 93 % en CP (-0,2 M€) la prévision.
 
@@ -8586,7 +8377,6 @@ Comme pour l’action 1, des dépenses mineures en TEC de 0,3 M€ en AE et de 
 Ces dépenses relatives au financement d’actions spécifiques en lien avec les missions de la PJJ auraient dû être imputées sur l’action 1 « mise en œuvre des décisions judiciaires ».
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Protection judiciaire de la jeunesse Programme n° 182 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p222-t161 pages=222 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 04 – Formation
@@ -8630,7 +8420,6 @@ La présentation de l’exécution sur cette brique connaît une légère hausse
 - des frais de déplacement de la formation continue pris en charge par les directions interrégionales et les PTF : 3,1 M€ en AE et 2,6 M€ en CP. L’exécution sur ce poste de dépense est quasi conforme au PLF (2,9 M€ en AE/CP) ;
 
 <!-- p. 223 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Protection judiciaire de la jeunesse Programme n° 182 223 -->
 
 - Il convient d’ajouter à ces dépenses 0,1 M€ pour la réalisation des bilans individuels de compétences et la participation des professionnels de la PJJ au diplôme universitaire « adolescents difficiles ».
 
@@ -8661,7 +8450,6 @@ S’agissant des AE et des CP, ces dépenses concernent des travaux d’entretie
 C’est une erreur d’imputation. La DPJJ n’exécute pas de dépenses de titre 7.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Protection judiciaire de la jeunesse Programme n° 182 Justification au premier euro PLR 2022 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -8687,7 +8475,6 @@ La hausse constatée de +26 % en AE et CP en 2022 en comparaison avec l’exerc
 # PROGRAMME 101 : Accès au droit et à la justice
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Accès au droit et à la justice Programme n° 101 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -8720,7 +8507,6 @@ Par ailleurs, barreaux et tribunaux judiciaires ont montré un intérêt croissa
 Enfin, le ministère a poursuivi le développement du nouveau système d’information de l’aide juridictionnelle (projet SIAJ), qui remplace le logiciel métier AJWIN vieillissant. Le but du SIAJ est de simplifier et de dématérialiser de bout en bout le traitement de l’aide juridictionnelle. Il offre ainsi un site sur internet permettant à un usager de déposer et de suivre sa demande d’aide juridictionnelle depuis un ordinateur, une tablette ou un téléphone. Comme un tiers du dossier est pré-rempli, le SIAJ interrogeant France Connect et la DGFIP dans la logique du principe «  dites-le-nous une fois », la tâche du justiciable est facilitée et raccourcie. Le site est totalement accessible aux personnes en situation de handicap. En 2022, 8 % des demandes ont été dématérialisées.
 
 <!-- p. 227 -->
-<!-- entete-page: PLR 2022 Bilan stratégique Accès au droit et à la justice Programme n° 101 227 -->
 
 Le SIAJ propose également aux juridictions une application modernisée facilitant le travail des agents et harmonisant leurs pratiques. À la fin de l’année 2022, on dénombrait 141 bureaux d’aide juridictionnelle dotés du nouveau système, soit une progression annuelle de 166 %. Le temps de traitement moyen d’un dossier, sur papier ou dématérialisé, a été réduit et, dorénavant, une décision d’aide juridictionnelle est notifiée en moyenne 8 jours après le constat de complétude de la demande.
 
@@ -8751,7 +8537,6 @@ Par ailleurs, la hausse des moyens dédiés à l’aide aux victimes a permis d�
 Concernant les victimes d’acte de terrorisme, l’essentiel des actions en leur faveur a porté sur l’accompagnement des personnes qui se sont constituées parties civiles à l’occasion des procès relatifs aux attentats commis à Paris en 2015 et à Nice en 2016. En outre, le ministère de la justice a contribué au fonctionnement de la cellule interministérielle d’information du public et d’aide aux victimes que le ministère de l’intérieur pilote depuis 2021.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Accès au droit et à la justice Programme n° 101 Bilan stratégique PLR 2022 -->
 
 Le soutien apporté à la médiation familiale et aux espaces de rencontre parent(s)/enfant(s) contribue à maintenir les liens familiaux malgré les séparations ou les divorces. La LFI pour 2022 avait alloué 12,3  M€ essentiellement destinés à soutenir un réseau de 310 associations ou services chargés de mettre en œuvre localement cette politique. Au cours de l’année, 11 M€ ont été dépensés. L’augmentation des subventions versées a permis d’améliorer le maillage territorial des organismes de soutien à la parentalité qui doivent être implantées au plus près des familles. Ainsi, neuf nouvelles structures ont été créées en 2022, dont huit espaces de rencontre.
 
@@ -8780,7 +8565,6 @@ Dans les situations de violences conjugales, les espaces de rencontre sont ident
 ##### INDICATEUR 3.1 : Taux de fréquentation des bureaux d'aide aux victimes (BAV) par les victimes d'infractions pénales
 
 <!-- p. 229 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Accès au droit et à la justice Programme n° 101 229 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -8834,7 +8618,6 @@ Mode de calcul :
 Rapport du nombre de demandes dématérialisées rapporté au nombre total de demandes formulées sous SIAJ.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Accès au droit et à la justice Programme n° 101 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### INDICATEUR
 
@@ -8875,7 +8658,6 @@ Concernant le premier sous-indicateur, le délai moyen de traitement des demande
 Concernant le second sous-indicateur, en 2022, 71,2 % des demandes ont été traitées par les BAJ en moins de 45 jours. La cible fixée pour 2022 a été atteinte.
 
 <!-- p. 231 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Accès au droit et à la justice Programme n° 101 231 -->
 
 ##### 2. Part des demandes d’aide juridictionnelle déposées et traitées par voie dématérialisée
 
@@ -8914,7 +8696,6 @@ Mode de calcul :
 Rapport de la masse salariale annuelle des BAJ au nombre annuel de décisions rendues, toutes natures confondues.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Accès au droit et à la justice Programme n° 101 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### INDICATEUR
 
@@ -8965,7 +8746,6 @@ En effet, le mécanisme dit de l’aide juridictionnelle garantie qui permet aux
 L’évolution de cet indicateur, annoncé dans le projet annuel de performance pour 2023, ne doit pas laisser croire à une sous-activité durable des BAJ. En effet, dès que les conditions techniques seront réunies, les BAJ contrôleront a posteriori si le justiciable dont l’avocat a bénéficié de l’aide juridictionnelle garantie satisfaisait effectivement aux critères d’éligibilité.
 
 <!-- p. 233 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Accès au droit et à la justice Programme n° 101 233 -->
 
 ##### 2. Taux de mise en recouvrement des frais avancés par l’État au titre de l’aide juridictionnelle
 
@@ -8984,7 +8764,6 @@ Aussi le ministère de la justice entend-il poursuivre les actions entreprises 
 La loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021 a ouvert des perspectives en termes de simplification, d’automatisation et de modernisation du processus de recouvrement. Ainsi, si un avocat bénéficie du dispositif dit de l’aide juridictionnelle garantie, l’éligibilité du demandeur est examinée a posteriori afin de lancer, en cas d’inéligibilité, la procédure de recouvrement des sommes exposées par l’État. La loi n° 2022-1726 du 30 décembre 2022 de finances pour 2023 a donné compétence aux bureaux d’aide juridictionnelle pour examiner cette éligibilité. Des travaux techniques sont engagés pour que le ministère de la justice, les caisses autonomes des règlements pécuniaires des avocats (CARPA) et la direction générale des finances publique (DGFiP) échangent les données indispensables à un recouvrement rapide et efficient après commission ou désignation d’office de l’avocat.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Accès au droit et à la justice Programme n° 101 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### OBJECTIF 3 – Améliorer l'accompagnement des victimes d'infraction(s)
 
@@ -9024,14 +8803,12 @@ Les BAV offrent aux victimes un accueil personnalisé, gratuit et confidentiel, 
 Les missions des BAV impliquent une coordination avec les autres services du tribunal judiciaire (service d’accueil unique du justiciable, greffe correctionnel, greffe de l’exécution des peines, bureau d’aide juridictionnelle, etc.) pour fournir un accompagnement des victimes le plus adapté possible. Au cours de l’année 2021, les BAV ont accueilli environ 133 000 victimes d’infractions pénales (soit une progression de 22,6 % par rapport à 2020, année où l’activité des juridictions a été ralentie par la pandémie de la Covid-19).
 
 <!-- p. 235 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Accès au droit et à la justice Programme n° 101 235 -->
 
 Afin de s’assurer que les BAV jouent effectivement leur rôle central, le ministère de la justice suit leur fréquentation grâce à deux sous-indicateurs. Les résultats disponibles au moment de la rédaction du RAP ne sont pas suffisamment consolidés et statistiquement significatifs pour être communiqués. Les réalisations précises et définitives des deux sous-indicateurs, en amélioration constante les dernières années, seront connues en mai 2023 pour ce qui concerne l’année 2022.
 
 L’analyse des résultats sur la durée révèle une amélioration constante. Par exemple, en faisant abstraction de l’année 2020, atypique, le taux de fréquentation en 2021 a été supérieur de 6 points à celui observé en 2019. Grâce au travail continu accompli depuis 10 ans (information des victimes sur l’existence des BAV le plus tôt possible, amélioration de la signalétique, développement de supports de communication et dernièrement mise en œuvre systématique d’un référentiel d’accueil et d’accompagnement de la victime en juridiction, que le ministère de la justice a défini avec le concours de l’AFNOR), la place des BAV est désormais parfaitement reconnue. S’il continuera à être suivi en interne, l’indicateur a perdu de sa pertinence au niveau ministériel et il a été remplacé à partir de 2023 par un nouvel indicateur relatif à l’aide apportée par le secteur associatif, qui n’est plus focalisé sur les BAV et qui intègre l’ensemble des actions accomplies par les associations d’aide aux victimes.
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Accès au droit et à la justice Programme n° 101 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -9082,7 +8859,6 @@ L’analyse des résultats sur la durée révèle une amélioration constante. P
 <!-- /tableau -->
 
 <!-- p. 237 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Accès au droit et à la justice Programme n° 101 237 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -9117,7 +8893,6 @@ L’analyse des résultats sur la durée révèle une amélioration constante. P
 <!-- /tableau -->
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Accès au droit et à la justice Programme n° 101 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p238-t152 pages=238 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -9163,7 +8938,6 @@ L’analyse des résultats sur la durée révèle une amélioration constante. P
 <!-- /tableau -->
 
 <!-- p. 239 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Accès au droit et à la justice Programme n° 101 239 -->
 
 <!-- tableau id=p239-t136 pages=239 -->
 - **Titre** : ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
@@ -9211,7 +8985,6 @@ L’analyse des résultats sur la durée révèle une amélioration constante. P
 <!-- /tableau -->
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Accès au droit et à la justice Programme n° 101 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -9241,7 +9014,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 241 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Accès au droit et à la justice Programme n° 101 241 -->
 
 <!-- tableau id=p241-t149 pages=241 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
@@ -9264,7 +9036,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Accès au droit et à la justice Programme n° 101 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -9311,7 +9082,6 @@ Aucun amendement n’a modifié le montant des crédits alloués au programme 10
 La maquette est inchangée.
 
 <!-- p. 243 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Accès au droit et à la justice Programme n° 101 243 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -9365,7 +9135,6 @@ Pour la même raison, la loi de finances rectificative n° 2022-1499 du 1er dé
 <!-- /tableau -->
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Accès au droit et à la justice Programme n° 101 Justification au premier euro PLR 2022 -->
 
 ##### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -9414,7 +9183,6 @@ Le schéma de fin de gestion a débloqué la totalité de la réserve de précau
 <!-- /tableau -->
 
 <!-- p. 245 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Accès au droit et à la justice Programme n° 101 245 -->
 
 Les mouvements importants entre action 02 et action 04 résultent d’une participation du ministère de la justrice au fonds national France Services plus élevée qu’il n’était attendu.
 
@@ -9434,7 +9202,6 @@ Les mouvements importants entre action 02 et action 04 résultent d’une partic
 La surconsommation de l’action 01 résulte des dépenses de conduite du changement afférentes à la mise en œuvre du nouveau système d’information de l’aide juridique (SIAJ) ; celle de l’action 02 des dépenses d’équipement des maisons de justice et du droit.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Accès au droit et à la justice Programme n° 101 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p246-t164 pages=246 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -9468,12 +9235,10 @@ La surconsommation de l’action 01 résulte des dépenses de conduite du change
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 247 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Accès au droit et à la justice Programme n° 101 247 -->
 
 Les engagements non couverts par des paiements au 31 décembre 2022 concernent le téléphone grave danger (TGD), le numéro d’appel 116 006 ouvert aux victimes d’infractions pénales et les dépenses de conduite du changement afférentes à l’entrée en service du nouveau système d’information de l’aide juridique (SIAJ). Ils seront entièrement soldés en 2023.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Accès au droit et à la justice Programme n° 101 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -9497,7 +9262,6 @@ Les sommes revenant aux auxiliaires de justice sont réglées sur production d�
 Le montant de la contribution de l’État à la rétribution des auxiliaires de justice est fixé par le décret n°  2020-1717 du 28 décembre 2020. Pour les avocats des justiciables, la contribution de l’État résulte du produit d’une unité de valeur par un coefficient (nombre d’unités de valeur) qui diffère selon la nature de la procédure. En cas d’aide partielle, la rétribution de l’avocat versée par l’État décroît avec les ressources du bénéficiaire de l’aide ; elle est complétée par des honoraires librement négociés entre l’avocat et le bénéficiaire de l’aide partielle. Pour les aides à l’intervention de l’avocat dans les autres cas prévus par la loi n° 91-647 du 10 juillet 1991 relative à l’aide juridique, la rétribution est fixée forfaitairement par le décret précité. Les sommes revenant aux experts et aux médiateurs sont fixées par ordonnance du magistrat taxateur (sous réserve d’un plafond dans le cas des médiateurs) au vu de la justification de l’exécution de leur mission. Les autres auxiliaires sont rétribués au forfait.
 
 <!-- p. 249 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Accès au droit et à la justice Programme n° 101 249 -->
 
 La loi n° 91-647 du 10 juillet 1991 confie aux barreaux la gestion des fonds versés par l’État au titre de sa contribution à la rétribution des avocats. C’est pourquoi l’État affecte annuellement à chaque barreau, sous la forme de dotations successives, une somme représentant sa part contributive aux missions d’aide juridictionnelle ou aux autres interventions accomplies par les membres du barreau. L’État verse à l’UNCA (union nationale des caisses des règlements pécuniaires des avocats – CARPA) le montant global des dotations de tous les barreaux en lui précisant la répartition entre les barreaux et il revient à l’UNCA de virer la dotation de chaque barreau sur un compte dédié que tient la CARPA dont relève ce barreau. Ainsi, à un instant donné, les barreaux disposent d’une trésorerie correspondant aux dotations successives diminuées des paiements aux avocats. Grâce aux sommes disponibles en fin d’année, les avocats peuvent être rétribués au début de l’année suivante alors que l’État n’a pas encore versé la dotation budgétaire initiale.
 
@@ -9547,7 +9311,6 @@ Les dépenses de l’action « aide juridictionnelle » concernent :
 4 – l’UNCA (Union nationale des caisses des règlements pécuniaires des avocats – CARPA) pour sa contribution à la fourniture de données concernant la rétribution des avocats.
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Accès au droit et à la justice Programme n° 101 Justification au premier euro PLR 2022 -->
 
 La décomposition des crédits d’intervention consommés en 2022 par types de bénéficiaires est la suivante :
 
@@ -9603,7 +9366,6 @@ La rétribution totale des avocats pour leurs missions d’aide juridictionnelle
 En 2022, le nombre d’admissions a été similaire à celui observé lors des années qui ont précédé la pandémie de Covid-19. Cette stabilité semble démontrer que le choix d’un nouveau critère d’éligibilité fondé depuis le 1er janvier 2021 sur le revenu fiscal de référence ne semble pas avoir eu de conséquences notables sur la dépense totale. Il en est de même pour la réforme du processus de rétribution des avocats commis ou désignés d’office qui a pris effet le 1er juillet 2021.
 
 <!-- p. 251 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Accès au droit et à la justice Programme n° 101 251 -->
 
 L’augmentation en 2022 des missions achevées traduit vraisemblablement le rattrapage de la sous-activité induite par les confinements successifs en 2020 et 2021.
 
@@ -9648,7 +9410,6 @@ La croissance de la dépense est la conséquence directe de l’augmentation du 
 Selon les données de l’UNCA pour 2021, le montant total des rétributions reçues par les avocats pour ce type d’intervention a été de 3 457 071 € pour 65 165 interventions. L’évolution de la dépense et de son fait générateur est la suivante :
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Accès au droit et à la justice Programme n° 101 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p252-t114 pages=252 -->
 |  | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
@@ -9693,7 +9454,6 @@ En 2022, les CARPA ont versé au total aux avocats 611 320 767 € (= 512 
 Le montant des dépenses budgétaires pour la rétribution des autres auxiliaires de justice a été de 20  036 508 € en AE et 20 061 266 € en CP. La décomposition des rétributions versées par grandes catégories d’auxiliaires est la suivante :
 
 <!-- p. 253 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Accès au droit et à la justice Programme n° 101 253 -->
 
 <!-- tableau id=p253-t118 pages=253 -->
 | CP en euros | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
@@ -9744,7 +9504,6 @@ La seconde convention, d’un montant exceptionnel de 800 k€, contribue au re
 <!-- /tableau -->
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Accès au droit et à la justice Programme n° 101 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p254-t347 pages=254 -->
 - **Titre** : ACTION 02 – Développement de l'accès au droit et du réseau judiciaire de proximité
@@ -9770,7 +9529,6 @@ Les CDAD/CAD sont des groupements d’intérêt public (GIP) majoritairement sub
 Ils ont pour objectif de développer, au plus près de l’usager, l’accès à l’information juridique dans des point-justice. Tous les publics sont concernés, en particulier les personnes les plus vulnérables souvent confrontées à un cumul de difficultés juridiques et sociales nécessitant de maîtriser différents domaines du droit. Les CDAD/CAD coordonnent, animent, enrichissent si besoin le réseau des point-justice de leur territoire et harmonisent depuis 2019, le maillage des point-justice avec celui des France services en délocalisant ou en créant des point-justice dans ces services publics de proximité.
 
 <!-- p. 255 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Accès au droit et à la justice Programme n° 101 255 -->
 
 Les 148 MJD assurent une présence judiciaire de proximité et concourent à la prévention de la délinquance, à l’aide aux victimes et à l’accès au droit. Les mesures alternatives aux poursuites et les actions tendant à la résolution amiable des conflits peuvent y prendre place.
 
@@ -9815,7 +9573,6 @@ La loi de finances initiale pour 2022 avait ouvert 12 176 868 € d’AE et d
 - 150 000 € pour soutenir des associations nationales spécialisées dans l’accès au droit.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Accès au droit et à la justice Programme n° 101 Justification au premier euro PLR 2022 -->
 
 ##### Bilan 2022 (10,02 M€)
 
@@ -9868,7 +9625,6 @@ Soutien des associations nationales d’accès au droit spécialisées (0,13 M�
 En 2022, 134 000 € d’AE et de CP (contre 118 760 € en 2021) ont été consommés pour subventionner 9 associations spécialisées (nombre identique à celui de 2021) réalisant des actions d’envergure nationale, le cas échéant dans le cadre de la charte nationale de l’accès au droit, qui excédent le champ de compétence local des CDAD, notamment en direction de publics fragiles (jeunes, population issue de l’immigration, personnes incarcérées, gens du voyage, personnes en situation de pauvreté et d’exclusion, personnes en situation de handicap, etc.). En outre, 30  000 € de CP ont été consommés pour payer une étude lancée en 2021 et confiée à un groupement d’intérêt public.
 
 <!-- p. 257 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Accès au droit et à la justice Programme n° 101 257 -->
 
 ##### Nota sur la contribution du ministère de la justice au fonds national France services
 
@@ -9902,7 +9658,6 @@ Le programme 101 soutient également des actions à destination des victimes de 
 - mise en œuvre de réponses pénales orientées vers la protection de la victime, telles que le téléphone grave danger et le bracelet anti-rapprochement.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Accès au droit et à la justice Programme n° 101 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p258-t152 pages=258 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -9958,7 +9713,6 @@ En 2022, ont été consommés 6 896 609 € d’AE et 6 535 681 € de CP,
 - 1 602 € d’AE et de CP afin de rembourser le programme 105 « action de la France en Europe et dans le monde » pour l’aide apportée à une famille de victime lors d’un procès qui s’est tenu à l’étranger.
 
 <!-- p. 259 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Accès au droit et à la justice Programme n° 101 259 -->
 
 Sur les crédits consommés au titre du TGD, 24 358 € d’AE et de CP provenaient de crédits ouverts en 2022 au titre du fonds de concours permettant aux collectivités territoriales de participer au financement du TGD.
 
@@ -10005,7 +9759,6 @@ En 2022, 29 922 513 € d’AE et 29 902 513 € de CP ont été consommé
 Le montant versé en 2022 traduit les progressions suivantes par rapport aux années antérieures :
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Accès au droit et à la justice Programme n° 101 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p260-t128 pages=260 -->
 - **Titre** : Progression observée sur
@@ -10060,7 +9813,6 @@ Le montant versé en 2022 traduit les progressions suivantes par rapport aux ann
 <!-- /tableau -->
 
 <!-- p. 261 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Accès au droit et à la justice Programme n° 101 261 -->
 
 <!-- tableau id=p261-t180 pages=261 -->
 - **Titre** : ACTION 04 – Médiation familiale et espaces de rencontre
@@ -10091,7 +9843,6 @@ Les articles 373-2-1 et 373-2-9 du code civil fondent le recours du juge aux esp
 <!-- /tableau -->
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Accès au droit et à la justice Programme n° 101 Justification au premier euro PLR 2022 -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -10134,7 +9885,6 @@ Le montant versé en 2022 traduit les progressions suivantes par rapport aux ann
 Progression observée sur
 
 <!-- p. 263 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Accès au droit et à la justice Programme n° 101 263 -->
 
 <!-- tableau id=p263-t128 pages=263 -->
 |  | 7 ans | 6 ans | 5 ans | 4 ans | 3 ans | 2 ans | 1 an |
@@ -10172,7 +9922,6 @@ Le montant négatif de 52 € résulte de la correction d’une erreur d’impu
 <!-- /tableau -->
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Accès au droit et à la justice Programme n° 101 Justification au premier euro PLR 2022 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -10198,7 +9947,6 @@ L’IERDJ a succédé à la mission de recherche « Droit et Justice ». Les c
 # PROGRAMME 310 : Conduite et pilotage de la politique de la justice
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Conduite et pilotage de la politique de la justice Programme n° 310 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -10223,7 +9971,6 @@ En matière numérique, l’année 2022 a permis la poursuite de la mise en œuv
 S’agissant de l’axe 1 du PTN pour l’année 2022 : l’adaptation du socle technique et des outils de travail a été marquée par le début du raccordement des sites du ministère à la nouvelle génération du réseau interministériel de l’État (RIE 2.0), avec pour conséquence une augmentation conséquente des débits réseaux. Cette année a vu par ailleurs la poursuite des travaux de modernisation de l’environnement de travail numérique de l’agent : continuité des efforts en matière d’équipement des agents en ordinateurs ultra-portables (+90 % en 2 ans), développement des accès wifi (plus de 50 % des sites avec 100 % des juridictions fibrées), renouvellement et accroissement du parc de visio-conférence (plus de 3300 équipements en 2022).
 
 <!-- p. 267 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage de la politique de la justice Bilan stratégique Programme n° 310 267 -->
 
 Concernant l’axe 2 relatif aux évolutions applicatives, un renforcement de la gouvernance a été opéré par la mise en place de comités numériques, réunissant les directeurs d’administration sous la coordination du secrétariat général. Les comités suivent tout particulièrement l’évolution d’une quinzaine de grands projets regroupés au sein d’un «  TOP CSTN », qui sont axés sur la facilitation de l’exécution de la justice au quotidien, la simplification du travail par les agents et l’obtention de gains significatifs pour le justiciable. S’agissant de la chaîne de soutien de proximité (axe 3), un programme de réorganisation a été initié, piloté de manière collégiale au sein du ministère, avec pour objectif d’aborder les problématiques en matière de compétences et d’outillage.
 
@@ -10248,7 +9995,6 @@ Les dépenses de fonctionnement courant, malgré un volume budgétaire faible, p
 ##### INDICATEUR 1.2 : Respect des coûts et des délais des grands projets immobiliers
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Conduite et pilotage de la politique de la justice Programme n° 310 Bilan stratégique PLR 2022 -->
 
 ##### INDICATEUR 1.3 : Efficience de la fonction achat
 
@@ -10261,7 +10007,6 @@ Les dépenses de fonctionnement courant, malgré un volume budgétaire faible, p
 ##### INDICATEUR 1.7 : Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
 <!-- p. 269 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Conduite et pilotage de la politique de la justice Programme n° 310 269 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -10315,7 +10060,6 @@ Pour calculer les taux d’écart, sont pris en compte les paramètres suivants�
 - les prévisions au titre d’une année tiennent compte, d’une part, du plan de charge et, d’autre part, des opérations appelées à sortir du champ de l’indicateur en raison de leur livraison ou de leur annulation.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Conduite et pilotage de la politique de la justice Programme n° 310 Objectifs et indicateurs de performance PLR 2022 -->
 
 Calcul du taux d’écart calendaire :
 
@@ -10383,7 +10127,6 @@ Les valeurs « 2022 Prévisions » ont, elles, été calculées pour les grand
 Source des données  : secrétariat général, service du Numérique (SNUM).
 
 <!-- p. 271 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Conduite et pilotage de la politique de la justice Programme n° 310 271 -->
 
 #### INDICATEUR
 
@@ -10449,7 +10192,6 @@ Source des données :    secrétariat général, service du Numérique (SNum)
 Mode de calcul  : l’indicateur correspond au ratio entre le nombre de sites dont le débit réseau est optimisé et le nombre total de sites du ministère de la Justice raccordés au Réseau Interministériel de l’État.
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Conduite et pilotage de la politique de la justice Programme n° 310 Objectifs et indicateurs de performance PLR 2022 -->
 
 La valeur de l’indicateur est calculée selon cette formule : (Nombre de sites dont le débit réseau est optimisé) / (Nombre total de sites).
 
@@ -10510,7 +10252,6 @@ Effectifs gérés   : seuls les effectifs consommant le plafond d’autorisatio
 <!-- /tableau -->
 
 <!-- p. 273 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Conduite et pilotage de la politique de la justice Programme n° 310 273 -->
 
 Commentaires techniques
 
@@ -10567,7 +10308,6 @@ Ces hausses sont essentiellement liées à l’impact de la crise des matériaux
 Le taux (20,19 %) est supérieur à la prévision initiale du PAP 2022 (9,63 %).
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Conduite et pilotage de la politique de la justice Programme n° 310 Objectifs et indicateurs de performance PLR 2022 -->
 
 L’augmentation du taux s’explique notamment par des retards sur l’opération de Papeete (+24 mois) lié à un problème de plan de charge opérationnel qui a conduit à reporter le lancement de l’AAPC, la relance du concours sur Pointe-à-Pitre (+7 mois) en raison d’une première consultation infructueuse et par l’ajustement du planning sur Toulon vis-à-vis de l’opération de relogement (+12 mois). Par ailleurs, des retards sont également à signaler sur les opérations de Bayonne (+19 mois) et de Vienne (+12 mois) du fait de la mise au point des plannings pour la phase travaux, d’Évry (+4 mois) lié à la reprise de certaines phases pour revoir à la hausse des performances environnementales du projet, de Nantes (+3 mois) pour intégrer les hausse d’effectifs post États Généraux de la Justice.
 
@@ -10607,7 +10347,6 @@ L’accompagnement du DMA a permis, malgré ce contexte difficile, de maîtriser
 <!-- /tableau -->
 
 <!-- p. 275 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Conduite et pilotage de la politique de la justice Programme n° 310 275 -->
 
 <!-- tableau id=p275-t114 pages=275 -->
 |  | - Lancement du développement de la plateforme de gestion du placement à l’extérieur (PE360) – prise en compte du travail non rémunéré (TNR) dans TIG360 IPRO 360 : jusqu’à fin des travaux suivants :<br>- Ouverture de la plateforme aux partenaires du ministère de la Justice et aux personnes placées sous main de justice<br>- Interconnexion avec Pôle Emploi<br>- Développement et déploiement du dossier professionnel de la personne sous main de justice et de l’outil d’orientation et d’accompagnement vers l’emploi | Mars 2021 | Décembre 2023 |
@@ -10645,7 +10384,6 @@ L’écart des coûts révisés/coûts prévisionnels des grands projets du mini
 Les travaux de maintien en condition opérationnelle et de sécurité des infrastructures ont permis d’améliorer sensiblement le résultat par rapport à l’année précédente bien que le système d’information reste en évolution constante. Les réalisations se sont poursuivies en 2022 avec des résultats tangibles en lien avec la gestion de l’obsolescence, le maintien en sécurité des infrastructures ainsi que l’augmentation de la capacité de traitement.
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Conduite et pilotage de la politique de la justice Programme n° 310 Objectifs et indicateurs de performance PLR 2022 -->
 
 En 2022, les applications elles-mêmes n’ont pas connu de dysfonctionnement majeur. Toutefois, des difficultés rencontrées sur le socle de communication inter-applicatifs ont entrainé plusieurs indisponibilités totales des échanges entre ces dernières. Le calcul prend en compte les périodes de fortes perturbations pour une majorité d’utilisateurs.
 
@@ -10690,7 +10428,6 @@ En 2022, le nombre total de sites considérés pour cet indicateur s’élève �
 Dans le cadre du plan de transformation numérique (PTN), un plan massif de déploiement de la fibre optique accompagné par une sécurisation des accès au RIE a été défini et est mis en œuvre dans le cadre du RIE 2.0.
 
 <!-- p. 277 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Conduite et pilotage de la politique de la justice Programme n° 310 277 -->
 
 Entamée en 2020, l’augmentation des débits de réseaux des sites s’est achevée à la fin de 2022. Elle a concerné au cours de cette année les sites de petite et moyenne taille (700 sites). Par rapport au projet initial la fibre optique a été déployée sur des sites nouvellement identifiés : les 90 nouveaux sites des conseils de prud’hommes et 55 sites qui correspondent aux regroupements des tribunaux de grande instance (TGI) et à la création des tribunaux judiciaires (TJ). L’aide financière apportée par le plan de relance a permis de soutenir les travaux entrepris pour répondre aux besoins d’amélioration des débits réseaux.
 
@@ -10709,7 +10446,6 @@ Pour l’ensemble de la mission, en 2021, ce taux est de 5,86 % soit à un nive
 En parallèle, le ministère de la justice a consolidé son système d’information des ressources humaines afin de fiabiliser ces déclarations. L’objectif, est d’atteindre, à nouveau, un taux d’emploi légal de 6 % pour le ministère de la justice et pour tous les programmes. Un plan handicap ministériel sera présenté au printemps 2023.
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Conduite et pilotage de la politique de la justice Programme n° 310 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits
 
@@ -10764,7 +10500,6 @@ En parallèle, le ministère de la justice a consolidé son système d’informa
 <!-- /tableau -->
 
 <!-- p. 279 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Conduite et pilotage de la politique de la justice Programme n° 310 279 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -10811,7 +10546,6 @@ En parallèle, le ministère de la justice a consolidé son système d’informa
 <!-- /tableau -->
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Conduite et pilotage de la politique de la justice Programme n° 310 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p280-t152 pages=280 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -10853,7 +10587,6 @@ En parallèle, le ministère de la justice a consolidé son système d’informa
 <!-- /tableau -->
 
 <!-- p. 281 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Conduite et pilotage de la politique de la justice Programme n° 310 281 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -10905,7 +10638,6 @@ En parallèle, le ministère de la justice a consolidé son système d’informa
 <!-- /tableau -->
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Conduite et pilotage de la politique de la justice Programme n° 310 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p282-t164 pages=282 -->
 - **Titre** : ARRÊTÉS DE REPORT DE FDC
@@ -10954,7 +10686,6 @@ En parallèle, le ministère de la justice a consolidé son système d’informa
 <!-- /tableau -->
 
 <!-- p. 283 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Conduite et pilotage de la politique de la justice Programme n° 310 283 -->
 
 <!-- tableau id=p283-t136 pages=283 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -10975,7 +10706,6 @@ En parallèle, le ministère de la justice a consolidé son système d’informa
 <!-- /tableau -->
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Conduite et pilotage de la politique de la justice Programme n° 310 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -11018,7 +10748,6 @@ L’exécution des crédits HCAS correspond à un niveau de consommation optimal
 Après prise en compte des mouvements réglementaires, les crédits ouverts en 2022 se sont élevés à 573,4 M€ en AE (dont 174 M€ de reports de crédits) et 418 M€ en CP (dont 1,5 M€ de reports de crédits). Compte-tenu d’une consommation de 451,38 M€ en AE et de 417,69 M€ en CP, l’exécution se solde par un reliquat de 122 M€ en AE et 0,32 M€ en CP.
 
 <!-- p. 285 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage de la politique de la justice Justification au premier euro Programme n° 310 285 -->
 
 <!-- tableau id=p285-t136 pages=285 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -11069,7 +10798,6 @@ Le décret no 2022-1512 du 2 décembre 2022 portant transfert de crédits a annu
 Le décret no 2022-1513 du 2 décembre 2022 portant virement de crédits a annulé 2 M€ en CP.
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Conduite et pilotage de la politique de la justice Programme n° 310 Justification au premier euro PLR 2022 -->
 
 ##### DECRETS D’ANNULATION DE CRÉDITS
 
@@ -11114,7 +10842,6 @@ Par ailleurs, le programme 310 a également bénéficié de 2,16 M€ au titre
 <!-- /tableau -->
 
 <!-- p. 287 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage de la politique de la justice Justification au premier euro Programme n° 310 287 -->
 
 ##### CRÉDITS TITRE 2
 
@@ -11152,7 +10879,6 @@ Ils se sont traduits par une annulation de la réserve de précaution sur le pr
 <!-- /tableau -->
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Conduite et pilotage de la politique de la justice Programme n° 310 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p288-t127 pages=288 -->
 - **Unité** : (en ETPT)
@@ -11204,7 +10930,6 @@ Dans le cadre de la loi de programmation 2018-2022 et de la réforme pour la jus
 En LFI 2022, le schéma d’emplois intègre la création de 30 emplois au titre du plan de transformation numérique, à raison de 20 ETP dans la catégorie « personnels d’encadrement » et 10 dans la catégorie « B administratifs et techniques ».
 
 <!-- p. 289 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage de la politique de la justice Justification au premier euro Programme n° 310 289 -->
 
 La cible en gestion a été ramenée à 28 ETP pour tenir compte du gage de deux emplois au titre de l’autorisation de dépassement de son plafond d’emplois accordée en gestion à l’Agence pour l’immobilier de la justice (APIJ).
 
@@ -11244,7 +10969,6 @@ Par ailleurs, les 17 transferts entrants (14 personnels d’encadrement, 1 B ad
 Les effectifs des neuf délégations interrégionales du secrétariat général (DIR-SG) sont rattachés aux services de l’administration centrale et sont par conséquent comptabilisés dans ce service.
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Conduite et pilotage de la politique de la justice Programme n° 310 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p290-t136 pages=290 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -11302,7 +11026,6 @@ L’exécution en moyenne annuelle du PAE s’établit à 2 503 ETPT.
 (*) Effectifs physiques des agents d’administrations centrale gérés par le programme 310 et consommant le plafond d’emplois du programme 310.
 
 <!-- p. 291 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage de la politique de la justice Justification au premier euro Programme n° 310 291 -->
 
 Le ratio de 2,59 % est stable par rapport à celui de 2021 en raison d’une augmentation symétrique du nombre de gestionnaires et de la population gérée en 2022.
 
@@ -11347,7 +11070,6 @@ S’agissant des crédits ouverts en HCAS au titre de 2022, soit 163,09 M€, l
 Parmi les dépenses de prestations sociales (4,04 M€), l’allocation d’aide au retour à l’emploi (ARE) a représenté, en 2022, une dépense de 0,9 M€ et a concerné 135 bénéficiaires.
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Conduite et pilotage de la politique de la justice Programme n° 310 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p292-t175 pages=292 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -11395,7 +11117,6 @@ La ligne « autres rebasages » de la rubrique « Rebasage de dépenses au pr
 La ligne « Autres variations » de la rubrique « Autres variations des dépenses de personnel » (3,59 M€) intègre principalement le versement du solde de l’indemnité de sujétion spécifique (ISS) des ingénieurs des travaux publics de l’État (ITPE) et techniciens supérieurs du développement durable (TSDD) (1,06 M€), la vie du dispositif RIFSEEP (0,43 M€), la revalorisation des agents contractuels (1,09 M€), l’indemnité télétravail (0,3 M€), le CIA (0,29 M€), les indemnités de jury et de formation (0,13 M€).
 
 <!-- p. 293 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage de la politique de la justice Justification au premier euro Programme n° 310 293 -->
 
 Le glissement vieillesse technicité (GVT) solde s’établit à -0,24 M€, à comparer à -0,38 M€ en LFI 2022.
 
@@ -11444,7 +11165,6 @@ Le coût moyen chargé HCAS est valorisé à 66 682 € pour les entrées de c
 <!-- /tableau -->
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Conduite et pilotage de la politique de la justice Programme n° 310 Justification au premier euro PLR 2022 -->
 
 Les mesures catégorielles s’élèvent à 2,37 M€ au titre de l’année 2022 et concernent essentiellement des mesures indemnitaires.
 
@@ -11494,7 +11214,6 @@ Depuis 2019, la médecine de prévention fait partie du poste de dépense « p
 <!-- /tableau -->
 
 <!-- p. 295 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage de la politique de la justice Justification au premier euro Programme n° 310 295 -->
 
 ##### COÛTS SYNTHÉTIQUES
 
@@ -11543,7 +11262,6 @@ On y trouve notamment l’immeuble « le Millénaire » hébergeant les servic
 Les immobilisations incorporelles du Secrétariat Général sont également inscrites à l’actif du bilan de l’État. Il s’agit principalement des 18 logiciels produits en interne et mis en service, conçus pour les besoins spécifiques du ministère de la justice.
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Conduite et pilotage de la politique de la justice Programme n° 310 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p296-t114 pages=296 -->
 | Nom du logiciel | Valeur brute | Amortissements | Valeur nette comptable 2022 | Valeur nette comptable 2021 | Évolution 2022/2021 |
@@ -11609,12 +11327,10 @@ La somme des ETPT est, elle, arrondie au nombre entier supérieur.
 Source des données  : secrétariat général, service du numérique (SNUM)
 
 <!-- p. 297 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage de la politique de la justice Justification au premier euro Programme n° 310 297 -->
 
 Le ratio d’efficience bureautique 2022 à 1 013 € présente un écart de +2 % par rapport aux prévisions, les objectifs de réalisations (déploiement de visioconférence, renouvellement quinquennal du parc, …) ayant pu être tenus. Malgré le contexte inflationniste, les coûts ont été maîtrisés notamment grâce à des commandes réalisées dès 2021 en anticipation d’une extension des délais au regard de la pénurie mondiale de composants électroniques.
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Conduite et pilotage de la politique de la justice Programme n° 310 Justification au premier euro PLR 2022 -->
 
 ### Dépenses pluriannuelles
 
@@ -11650,7 +11366,6 @@ Cette liste correspond à l’ensemble des projets informatiques d’ampleur fa
 <!-- /tableau -->
 
 <!-- p. 299 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage de la politique de la justice Justification au premier euro Programme n° 310 299 -->
 
 L’écart des coûts révisés/coûts prévisionnels des grands projets du ministère de la Justice s’établit à 32 % justifiés par les ambitions relatives au casier judiciaire. Celles-ci ont été revues à la hausse par rapport au projet initial ayant fait l’objet d’un article 7 de la DINSIC (Direction interministérielle du numérique et du système d’information et de communication de l’État), ce nouveau périmètre justifiant les écarts importants constatés sur ce projet. Hors casier, l’écart des coûts du ministère de la Justice s’établit à près de 6 %.
 
@@ -11675,7 +11390,6 @@ Les travaux menés sur 2022 ont également permis de mettre en service :
 - La mise en service de la dématérialisation de la contractualisation entre les établissements pénitentiaires et les partenaires privés ;
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Conduite et pilotage de la politique de la justice Programme n° 310 Justification au premier euro PLR 2022 -->
 
 - La mise en service des fonctionnalités de prospection de nouveaux partenaires a été reportée de fin 2022 à février 2023.
 
@@ -11726,7 +11440,6 @@ Il doit proposer trois portails distincts :
 1/ Le portail grand public permet aux proches des personnes détenues de réserver directement leur rendez-vous parloir depuis chez elles par internet (sur téléphone, tablette ou PC).
 
 <!-- p. 301 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage de la politique de la justice Justification au premier euro Programme n° 310 301 -->
 
 - Le portail famille est généralisé depuis octobre 2021 sur l’ensemble du territoire métropolitain. Il n’est pas déployé sur quatre établissements d’outre-mer en raison de problématiques de connexion à FranceConnect.
 
@@ -11776,7 +11489,6 @@ Certains travaux n’ont pas pu être finalisés en 2022 et sont donc reportés 
 <!-- /tableau -->
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Conduite et pilotage de la politique de la justice Programme n° 310 Justification au premier euro PLR 2022 -->
 
 ##### COÛT ET DURÉE DU PROJET
 
@@ -11834,7 +11546,6 @@ Les informations du PAP 2023 ne s’inscrivent pas dans la continuité du PAP 20
 <!-- /tableau -->
 
 <!-- p. 303 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage de la politique de la justice Justification au premier euro Programme n° 310 303 -->
 
 ##### PORTALIS - PROCEDURE CIVILE NUMERIQUE (PCN)
 
@@ -11876,7 +11587,6 @@ Les travaux ont été centrés sur la consolidation de la version en expériment
 <!-- /tableau -->
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Conduite et pilotage de la politique de la justice Programme n° 310 Justification au premier euro PLR 2022 -->
 
 ##### COÛT ET DURÉE DU PROJET
 
@@ -11920,7 +11630,6 @@ Le déploiement se fait de manière progressive, par territoire et par type d’
 Au-delà du déploiement de ces nouvelles pratiques numériques par territoire et par filière, la PPN propose à l’ensemble des juridictions des outils permettant de bénéficier de tous les avantages du numérique (instantanéité, traçabilité, frais postaux et impressions économisés) pour les échanges avec les partenaires de justice. Les juridictions peuvent ainsi bénéficier de ces offres sur la base du volontariat. L’ensemble des juridictions ont demandé à bénéficier d’au moins une de ces offres et plus 2.5 millions de fichiers ont été échangés via ces outils d’échanges numériques avec les partenaires de justice, dont plus d’un million sur la seule année 2022.
 
 <!-- p. 305 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage de la politique de la justice Justification au premier euro Programme n° 310 305 -->
 
 Le programme PPN continue également d’améliorer son offre applicative pour les juridictions. En 2022, les équipes du ministère de l’Intérieur et du ministère de la Justice ont permis une avancée technique avec la mise en place d’un flux unique de données entre les deux ministères permettant de synchroniser les données transmises aux différentes applications du ministère de la Justice, assurant ainsi la cohérence des données reçues. Le programme PPN a aussi permis l’apposition d’un identifiant unique de justice (IDJ) sur ces données alimentant les applicatifs justice, assurant ainsi la traçabilité et la mise en cohérence des informations entre les différents applicatifs, en particulier entre le fonds de procédure reçu sur NPP et les éléments envoyés au bureau d’ordre national : Cassiopée.
 
@@ -11966,7 +11675,6 @@ Les informations du PAP 2023 ne s’inscrivent pas dans la continuité du PAP 20
 <!-- /tableau -->
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Conduite et pilotage de la politique de la justice Programme n° 310 Justification au premier euro PLR 2022 -->
 
 ##### COÛT ET DURÉE DU PROJET
 
@@ -12012,7 +11720,6 @@ Par ailleurs, les travaux suivants ont débuté au cours de l’année 2022 :
 Ces jalons sont ceux retenus pour le calcul des coûts et durée figurant ci-dessous et ceux sur lesquels les indicateurs « Respect des coûts et des délais des grands projets informatiques » sont basés.
 
 <!-- p. 307 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage de la politique de la justice Justification au premier euro Programme n° 310 307 -->
 
 <!-- tableau id=p307-t117 pages=307 -->
 | Année de lancement du projet | 2020 |
@@ -12063,7 +11770,6 @@ Dans l’élan impulsé par le plan d’action stratégique 2021-2024 de l’age
 Ainsi, l’infrastructure d’hébergement du SITENJ, conçue au sein de datacenters étatiques, accueille un nouveau module d’exploitation pour les interceptions de communication qui complète les capacités de la PNIJ. Il a été ouvert en 2022 en expérimentation auprès de services de police judiciaire. En fin d’année, la puissance d’analyse du nouveau module a été exploitée par quatre services expérimentateurs.
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Conduite et pilotage de la politique de la justice Programme n° 310 Justification au premier euro PLR 2022 -->
 
 En 2022, de nouvelles versions de la PNIJ ont été mises en production et elles ont notamment permis l’accès à une interface optimisée pour l’usage sur les smartphones sécurisés des enquêteurs. L’ouverture de la géolocalisation a également été opérée pour les premiers services expérimentateurs et le déploiement sera poursuivi en 2023.
 
@@ -12111,7 +11817,6 @@ Au titre des gains, en 2022 le recours aux frais de justice a été supprimé su
 <!-- /tableau -->
 
 <!-- p. 309 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage de la politique de la justice Justification au premier euro Programme n° 310 309 -->
 
 ##### COÛT ET DURÉE DU PROJET
 
@@ -12156,7 +11861,6 @@ Cette acquisition a permis la mise en œuvre du projet de regroupement des servi
 Le coût total d’acquisition du bâtiment est de 241,5 M€ et se décompose comme suit :
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Conduite et pilotage de la politique de la justice Programme n° 310 Justification au premier euro PLR 2022 -->
 
 - 215,5 M€ correspondant au cumul des redevances annuelles de juillet 2016 à décembre 2031. En 2018, un engagement complémentaire de 7,6 M€ en AE a été réalisé afin de couvrir l’intégralité des échéances du crédit-bail immobilier jusqu’en 2031 ;
 
@@ -12165,7 +11869,6 @@ Le coût total d’acquisition du bâtiment est de 241,5 M€ et se décompose 
 - 5 M€ correspondant à un complément d’avance preneur.
 
 <!-- p. 311 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage de la politique de la justice Justification au premier euro Programme n° 310 311 -->
 
 <!-- tableau id=p311-t164 pages=311 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -12199,7 +11902,6 @@ Le coût total d’acquisition du bâtiment est de 241,5 M€ et se décompose 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Conduite et pilotage de la politique de la justice Programme n° 310 Justification au premier euro PLR 2022 -->
 
 Les engagements restants à payer au 31 décembre 2022 s’élèvent à 410 908 342 € et sont constitués principalement par :
 
@@ -12210,7 +11912,6 @@ Les engagements restants à payer au 31 décembre 2022 s’élèvent à 410 908
 - les dépenses de politiques RH (3 %).
 
 <!-- p. 313 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage de la politique de la justice Justification au premier euro Programme n° 310 313 -->
 
 ### Justification par action
 
@@ -12250,7 +11951,6 @@ Il s’agit des dépenses liées au fonctionnement courant de l’état-major, q
 En 2022, les dépenses globales de fonctionnement sur titre 3 sont supérieures de l’ordre de +0,15  M€ en AE / CP à la loi de finances initiale. Ce dépassement s’explique pour partie par une reprise des déplacements et une augmentation des tarifs appliqués par les prestataires.
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Conduite et pilotage de la politique de la justice Programme n° 310 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p314-t161 pages=314 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 02 – Activité normative
@@ -12291,7 +11991,6 @@ Cette action regroupe les fonctions d’inspection générale et d’évaluation
 Trois services concourent à la réalisation de cette action : l’inspection générale de la justice (IGJ), la délégation aux affaires européennes et internationales (DAEI) et la sous-direction de la statistique et des études (SDSE) du service de l’expertise et de la modernisation (SEM) auprès du secrétariat général.
 
 <!-- p. 315 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage de la politique de la justice Justification au premier euro Programme n° 310 315 -->
 
 L’activité de recherche est menée, en lien avec le centre national de la recherche scientifique (CNRS), par plusieurs organismes attributaires de subventions dont le groupement d’intérêt public « Institut des études et de la recherche sur le droit et la justice » (GIP IERDJ) opérateur de l’état à ce titre.
 
@@ -12327,7 +12026,6 @@ Les dépenses correspondent aux divers travaux, études et enquêtes conduites p
 Concernant l’exercice 2022, l’exécution budgétaire est en-deçà d’environ 85 % en AE/CP des prévisions établies en loi de finances. Cet écart s’explique par l’annulation ou le report de certains projets ainsi que par une moindre réalisation des études programmées.
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Conduite et pilotage de la politique de la justice Programme n° 310 Justification au premier euro PLR 2022 -->
 
 ##### LES SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC (0,8 M€ EN AE / CP)
 
@@ -12363,7 +12061,6 @@ L’action 4 retrace les dépenses dédiées au fonctionnement général des ser
 Les personnels de l’action 04 se répartissent entre les agents du secrétariat général (hors la sous-direction de la statistique et des études et le bureau de l’action sociale), soit 1 115 ETPT.
 
 <!-- p. 317 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage de la politique de la justice Justification au premier euro Programme n° 310 317 -->
 
 <!-- tableau id=p317-t152 pages=317 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -12403,7 +12100,6 @@ L’exécution 2022 s’établit à 17,2 M€ en AE et 18,1 M€ en CP, soit u
 Par ailleurs le décalage entre le réalisé en AE et CP est issu du paiement en 2022 des prestations engagées en 2021 liées aux États Généraux de la Justice (EGJ).
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Conduite et pilotage de la politique de la justice Programme n° 310 Justification au premier euro PLR 2022 -->
 
 ##### LES DÉPENSES IMMOBILIÈRES HORS TRAVAUX LOURDS
 
@@ -12432,7 +12128,6 @@ Par ailleurs, le bâtiment M2, situé sur le site du Millénaire, a fait l’obj
 Concernant le site d’archives de Russy-Bémont, l’année 2022 a permis de finaliser les programmes de travaux à venir et de les compléter avec la prise en compte de nouveaux besoins (renforcement de la sécurité, gestion des flux, …).
 
 <!-- p. 319 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage de la politique de la justice Justification au premier euro Programme n° 310 319 -->
 
 La priorité en 2022 a consisté à poursuivre les actions structurantes tout en prenant en compte les difficultés et aléas rencontrés en cours d’année.
 
@@ -12474,7 +12169,6 @@ Les crédits du service du numérique du ministère, qui correspondent à ceux d
 - 231,6 M€ en AE et 188,5 M€ en CP de dépenses d’investissement pour le développement des grands projets informatiques du ministère inclus dans le Grand plan d’investissement.
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Conduite et pilotage de la politique de la justice Programme n° 310 Justification au premier euro PLR 2022 -->
 
 ##### EFFECTIFS
 
@@ -12527,7 +12221,6 @@ Les dépenses de fonctionnement portent sur le maintien en condition opérationn
 <!-- /tableau -->
 
 <!-- p. 321 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage de la politique de la justice Justification au premier euro Programme n° 310 321 -->
 
 ##### 1/ LES SERVICES BUREAUTIQUES
 
@@ -12556,7 +12249,6 @@ Le renouvellement et l’extension du parc de visioconférence individuelle se p
 Les nouveaux usages de la visioconférence, par exemple comme alternative aux extractions judiciaires, ont continué à se développer. Les équipements de visioconférence des salles d’audience permettent dorénavant l’enregistrement des procès.
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Conduite et pilotage de la politique de la justice Programme n° 310 Justification au premier euro PLR 2022 -->
 
 ##### 2/ LES SERVICES D’INFRASTRUCTURES
 
@@ -12587,7 +12279,6 @@ Ce poste de dépenses inclut notamment l’exploitation et le maintien en condit
 En 2022, la totalité des sites est raccordée au RIE (1581). Des sondes permettent d’optimiser et prioriser le trafic réseau. Le renouvellement des équipements des réseaux locaux commencé en 2020 par le changement des équipements sur 160 sites s’est poursuivi en 2021 sur 400 sites et en 2022 sur 667 sites.
 
 <!-- p. 323 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage de la politique de la justice Justification au premier euro Programme n° 310 323 -->
 
 ##### SÉCURITÉ
 
@@ -12634,7 +12325,6 @@ L’année 2022 s’est concentrée sur l’adaptation des pratiques de gestion 
 Un ensemble de matériel est utilisé par les systèmes informatiques en centre de données du ministère. Ce matériel doit être performant et nécessite d’être vigilant sur la couverture de la garantie et la fin de support éditeurs ou constructeurs.
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Conduite et pilotage de la politique de la justice Programme n° 310 Justification au premier euro PLR 2022 -->
 
 En 2022, les travaux se sont concentrés sur :
 
@@ -12688,7 +12378,6 @@ Ces formations s’ajoutent par ailleurs aux nombreuses initiatives de sensibili
 La mise en œuvre de ces formations s’est appuyée sur un dialogue nourri avec les managers, dans le cadre de la mise en place d’un schéma directeur. Fin 2022, cet exercice s’est prolongé par une réflexion autour de la gestion prévisionnelle des emplois et des compétences (GPEC) afin que le développement des compétences puisse répondre aux enjeux stratégiques en matière de transformation numérique et de maîtrise des compétences essentielles.
 
 <!-- p. 325 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage de la politique de la justice Justification au premier euro Programme n° 310 325 -->
 
 Cet effort important, tant du point de vue du nombre de formations, que de l’accompagnement des agents, a été permis par la structuration d’un pôle formation et de développement des compétences dédié au sein du Service du numérique.
 
@@ -12729,7 +12418,6 @@ Les dépenses d’investissement concernent principalement les dépenses pour im
 Les dépenses d’investissement concernent principalement les dépenses pour immobilisations incorporelles des grands projets informatiques, et des achats de matériels permettant de mettre à niveau technique les infrastructures critiques telles que les centres de production et le réseau. Elles incluent également les opérations de maintenance évolutive sur les « petites » applications, ainsi que les dépenses d’assistance à maîtrise d’ouvrage ou à maîtrise d’œuvre ne se rattachant pas directement à l’un des grands projets.
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Conduite et pilotage de la politique de la justice Programme n° 310 Justification au premier euro PLR 2022 -->
 
 ##### 1/ LES SERVICES APPLICATIFS
 
@@ -12764,7 +12452,6 @@ En complément du programme PPN décrit par dans la partie relative aux grands p
 La « webradio » du ministère a permis l’émission d’un flux audio sécurisé à destination des victimes participantes à distance aux procès des attentats du Bataclan et de Nice.
 
 <!-- p. 327 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage de la politique de la justice Justification au premier euro Programme n° 310 327 -->
 
 Un outil de calcul (CLEPSYDRE) pour la prescription des infractions sexuelles a été mis en ligne en 2022. Il permet en outre de déterminer, en cas de victimes multiples de viol, agression ou atteinte sexuelle, si le mécanisme de prescription prolongée s’applique aux faits renseignés.
 
@@ -12805,7 +12492,6 @@ Plusieurs travaux ont été réalisés sur le socle technique en 2022, en partic
 Ce programme vise également à̀ accélérer la dématérialisation et le déploiement de la signature électronique par la carte agent.
 
 <!-- p. 328 -->
-<!-- entete-page: 328 Conduite et pilotage de la politique de la justice Programme n° 310 Justification au premier euro PLR 2022 -->
 
 2/ L’éditique avec le choix d’une nouvelle solution à l’échelle du ministère et le recours à un intégrateur spécialisé pour faciliter le raccordement avec les applications métiers
 
@@ -12836,7 +12522,6 @@ ASTREA est le principal projet du domaine du casier judiciaire. Cette applicatio
 Après la mise en service réussie en janvier 2022 des personnes morales, la refonte du casier judiciaire continue pour les personnes physiques en visant un gain de temps et de satisfaction des demandeurs ainsi qu’un gain de productivité et financier pour l’administration. Des réalisations d’ampleurs ont été menées en 2022  : le début de la reprise des condamnations enregistrées dans l’ancienne application, la saisie de condamnations, la poursuite des études relatives aux interfaces inter-applicatives, les études sur la gestion de l’obsolescence et l’étude préparatoire de la migration vers le cloud du ministère.
 
 <!-- p. 329 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage de la politique de la justice Justification au premier euro Programme n° 310 329 -->
 
 Les travaux menés en 2022 ont permis la prise en compte de l’exigence réglementaire relative à l’intégration des polynésiens dans le casier judiciaire et les fichiers spécialisés, en octobre conformément au décret n°  2022-1135 du 5 août 2022.
 
@@ -12861,7 +12546,6 @@ L’application, déjà déployée dans l’ensemble des tribunaux judiciaires, 
 Au-delà de la feuille de route applicative, les travaux de refondation de la chaîne pénale ont fait l’objet d’un cadrage au cours de l’année 2022, permettant de prioriser plusieurs chantiers structurants à venir. Ils amorcent une modernisation en profondeur de ce périmètre métier du ministère de la Justice.
 
 <!-- p. 330 -->
-<!-- entete-page: 330 Conduite et pilotage de la politique de la justice Programme n° 310 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p330-t161 pages=330 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 10 – Politiques RH transverses
@@ -12903,7 +12587,6 @@ Hors dépenses de personnel, le budget des politiques RH transverses ministérie
 Les dépenses moindres d’intervention en titre 6 (0,82 M€ en AE et 0,83 M€ en CP) correspondent en région aux paiements des prestataires de restauration collective (hors Fondation d’Aguesseau) et en centrale aux paiements faits au profit principalement des associations du ministère notamment l’ASMJ et des organisations syndicales.
 
 <!-- p. 331 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage de la politique de la justice Justification au premier euro Programme n° 310 331 -->
 
 Les politiques RH transverses comprennent notamment les politiques d’action sociale, du handicap, de la santé sécurité au travail et de la formation. Cette action intègre également d’autres politiques liées à la loi de transformation publique (TFP) telles que la déontologie, le dispositif allo-discrim, le soutien psychologique, les subventions aux organisations syndicales, les élections professionnelles et l’égalité professionnelle femme/homme.
 
@@ -12930,7 +12613,6 @@ Au niveau de la formation (1,9 M€), le ministère de la Justice a intégré l
 Concernant les autres politiques des ressources humaines transverses, les dépenses s’élèvent en 2022 à 1,2 M€ en AE et à 1 M€ en CP. A noter que se sont tenues cette année les premières élections professionnelles totalement dématérialisées.
 
 <!-- p. 332 -->
-<!-- entete-page: 332 Conduite et pilotage de la politique de la justice Programme n° 310 Justification au premier euro PLR 2022 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -12981,7 +12663,6 @@ Concernant l’AGRASC et l’APIJ, les différences entre les prévisions LFI 2
 <!-- /tableau -->
 
 <!-- p. 333 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage de la politique de la justice Justification au premier euro Programme n° 310 333 -->
 
 Alors que l’IERDJ a consommé la totalité de son plafond d’emploi ainsi que son inscription hors plafond, l’APIJ présente une sous-consommation de ses emplois sous plafond conséquence d’un marché du travail très concurrentiel dans son secteur d’activité. De même, l’AGRASC présente une légère sous consommation due à des décalages de certains recrutements.
 
@@ -13013,7 +12694,6 @@ Alors que l’IERDJ a consommé la totalité de son plafond d’emploi ainsi que
 <!-- /tableau -->
 
 <!-- p. 334 -->
-<!-- entete-page: 334 Conduite et pilotage de la politique de la justice Programme n° 310 Opérateurs PLR 2022 -->
 
 ## Opérateurs
 
@@ -13044,7 +12724,6 @@ Au 1er septembre 2022, date de la fin de l’expérimentation, les résultats f
 Les antennes de Lille et Rennes ont, quant à elle, traité depuis leur ouverture, 4 665 affaires pour un volume financier global de 11 417 016 €.
 
 <!-- p. 335 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage de la politique de la justice Opérateurs Programme n° 310 335 -->
 
 Au-delà de l’augmentation évidente des masses financières exécutées par les antennes, celles-ci sont parvenues à tisser du lien auprès de leurs partenaires et à mettre en œuvre des actions de soutien au bénéfice des juridictions afin de permettre une meilleure gestion des frais de justice.
 
@@ -13074,7 +12753,6 @@ Enfin, l’année 2022 a permis de déployer une démarche de maîtrise des risq
 <!-- /tableau -->
 
 <!-- p. 336 -->
-<!-- entete-page: 336 Conduite et pilotage de la politique de la justice Programme n° 310 Opérateurs PLR 2022 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -13124,7 +12802,6 @@ Le résultat d’exploitation 2022 est bénéficiaire de 1,75 M€, à comparer
 La capacité d’autofinancement dégagée par ce résultat bénéficiaire permet à l’Agence de financer ses investissements et de constater un abondement du fonds de roulement au 31 décembre 2022 de 1,14 M€.
 
 <!-- p. 337 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage de la politique de la justice Opérateurs Programme n° 310 337 -->
 
 <!-- tableau id=p337-t141 pages=337 -->
 - **Titre** : TRÉSORERIE
@@ -13194,7 +12871,6 @@ La capacité d’autofinancement dégagée par ce résultat bénéficiaire perme
 <!-- /tableau -->
 
 <!-- p. 338 -->
-<!-- entete-page: 338 Conduite et pilotage de la politique de la justice Programme n° 310 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p338-t141 pages=338 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -13251,7 +12927,6 @@ L’abondement de la trésorerie prévu pour 1,87 M€ au budget initial 2022 e
 (1) La réalisation reprend la présentation du RAP 2021. (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2022.
 
 <!-- p. 339 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage de la politique de la justice Opérateurs Programme n° 310 339 -->
 
 L’Agence bénéficiait, en 2021, d’un plafond d’emplois fixé à 45 ETPT en LFI, avec une autorisation de dépassement de 9 ETPT permettant la mise en œuvre des deux premières antennes régionales à Lyon et Marseille.  Toutefois, les recrutements étalés de janvier à juin 2021 expliquent cette sous-consommation du PAE à 50 ETPT.
 
@@ -13300,7 +12975,6 @@ Concernant les 25 opérations en phase opérationnelle, elles se répartissent e
 - Concours architecte : 3 opérations ;
 
 <!-- p. 340 -->
-<!-- entete-page: 340 Conduite et pilotage de la politique de la justice Programme n° 310 Opérateurs PLR 2022 -->
 
 - Études de conception : 6 opérations ;
 
@@ -13371,7 +13045,6 @@ L’année 2022 a vu entre-autres :
 Le présent triennal se situe donc dans un contexte de plan de charge d’une ampleur exceptionnelle et tout à fait inédite depuis la création de l’établissement.
 
 <!-- p. 341 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage de la politique de la justice Opérateurs Programme n° 310 341 -->
 
 <!-- tableau id=p341-t149 pages=341 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -13419,7 +13092,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 342 -->
-<!-- entete-page: 342 Conduite et pilotage de la politique de la justice Programme n° 310 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p342-t141 pages=342 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -13472,7 +13144,6 @@ Compte tenu de ces éléments, le solde budgétaire est déficitaire à hauteur 
 <!-- /tableau -->
 
 <!-- p. 343 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage de la politique de la justice Opérateurs Programme n° 310 343 -->
 
 <!-- tableau id=p343-t130 pages=343 -->
 - **Unité** : (en milliers d'euros)
@@ -13534,7 +13205,6 @@ Compte tenu de ces éléments, le solde budgétaire est déficitaire à hauteur 
 <!-- /tableau -->
 
 <!-- p. 344 -->
-<!-- entete-page: 344 Conduite et pilotage de la politique de la justice Programme n° 310 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p344-t127 pages=344 -->
 - **Unité** : (en milliers d'euros)
@@ -13578,7 +13248,6 @@ Dans le tableau d’équilibre financier, ces opérations pour compte de tiers r
 La gestion 2022 est marquée par une quasi-saturation du plafond d’emplois de l’organisme. Alors même que le contexte est marqué par une forte mobilité dans un marché du travail très concurrentiel, l’APIJ a su recruter en 2022 les profils nécessaires pour mener à bien le plan de charge d’une ampleur exceptionnelle.
 
 <!-- p. 345 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage de la politique de la justice Opérateurs Programme n° 310 345 -->
 
 #### OPÉRATEUR IERDJ - Institut des études et de la recherche sur le droit et la justice
 
@@ -13607,7 +13276,6 @@ Les financements apportés au GIP IERDJ par le programme 310 correspondent, dans
 Les financements en provenance du programme 101 (30 k€ en CP), et du programme 150 (30 k€ en AE/CP) correspondent quant à eux à des co-financements dans le cadre de conventions de recherche.
 
 <!-- p. 346 -->
-<!-- entete-page: 346 Conduite et pilotage de la politique de la justice Programme n° 310 Opérateurs PLR 2022 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -13658,7 +13326,6 @@ Concernant les dépenses de fonctionnement (240 k€, hors amortissements), la 
 Enfin, concernant les crédits d’intervention, il est habituel que les conventions de recherche fassent l’objet d’un échéancier de paiement sur plusieurs exercices, ce qui explique la sous-consommation constatée au compte financier 2022 (exécution à hauteur de 549 k€, à comparer à une prévision de 643 k€).
 
 <!-- p. 347 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage de la politique de la justice Opérateurs Programme n° 310 347 -->
 
 <!-- tableau id=p347-t141 pages=347 -->
 - **Titre** : TRÉSORERIE
@@ -13722,7 +13389,6 @@ La gestion 2022 a été marquée par l’inscription dès le budget initial de 
 # PROGRAMME 335 : Conseil supérieur de la magistrature
 
 <!-- p. 350 -->
-<!-- entete-page: 350 Conseil supérieur de la magistrature Programme n° 335 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -13755,7 +13421,6 @@ Dans l’exercice de cette compétence, le Conseil s’est attaché à la qualit
 La formation compétente à l’égard des magistrats du siège dispose, en ce domaine, d’un pouvoir de décision  ; la formation compétente à l’égard des magistrats du parquet d’une fonction d’avis.
 
 <!-- p. 351 -->
-<!-- entete-page: PLR 2022 Conseil supérieur de la magistrature Bilan stratégique Programme n° 335 351 -->
 
 Le Conseil peut être saisi d’une procédure par le garde des Sceaux ou par un chef de cour. Dans certains cas, la saisine peut avoir été précédée d’une mesure d’interdiction temporaire d’exercice frappant le magistrat poursuivi.
 
@@ -13782,7 +13447,6 @@ Au terme d’une réflexion approfondie de ses mandatures successives, le Consei
 Pour mener à bien l’ensemble de ses missions, le Conseil supérieur de la magistrature doit disposer d’une connaissance approfondie de l’institution judiciaire. Aussi, chaque formation peut-elle charger un ou plusieurs de ses membres de missions d’information auprès de la Cour de cassation, des cours et tribunaux, et de l’École nationale de la magistrature. La mandature a pu achever en 2022 l’ensemble des missions qu’elle s’était fixée, avec notamment plusieurs missions en outre-mer qu’elle n’avait pas pu conduire les années précédentes en raison du Covid. Ces missions ont été accompagnées d’un compte-rendu exhaustif rédigé par le secrétariat général ainsi que des notes de situation pour la Direction des services judiciaires si nécessaire. Le Conseil communique également sur ses missions via le site Internet.
 
 <!-- p. 352 -->
-<!-- entete-page: 352 Conseil supérieur de la magistrature Programme n° 335 Bilan stratégique PLR 2022 -->
 
 Le Conseil poursuit par ailleurs une intense activité internationale. Il participe aux réseaux européen et francophone des conseils de justice, reçoit régulièrement de hautes autorités judiciaires étrangères et envoie des délégations auprès de ses homologues étrangers, dans une logique d’échanges et de coopération. Ces actions contribuent au rayonnement de l’autorité judiciaire française, en même temps qu’elles procurent au Conseil de précieuses informations pour nourrir sa réflexion et enrichir la conduite de ses actions. Il s’est également fortement engagé dans la protection de l’état de droit et a communiqué à plusieurs reprises sur ce sujet.
 
@@ -13801,7 +13465,6 @@ Le plafond d’emplois autorisé en loi de finances s’élevait à 24 équivale
 ##### INDICATEUR 1.1 : Délai utile d'examen des propositions de nomination du garde des Sceaux
 
 <!-- p. 353 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Conseil supérieur de la magistrature Programme n° 335 353 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -13839,14 +13502,12 @@ A cet égard, la mise en œuvre de la réforme de l’article 65 de la Constitut
 Les délais de traitement se sont établis à 24 jours pour la formation compétente à l’égard des magistrats du siège et à 19 jours pour celle compétente à l’égard des magistrats du parquet. Les chiffres sont par conséquent en-dessous de l’indicateur cible en raison du recours à une nouvelle méthode d’examen des transparences. En effet, désormais aguerrie au traitement des transparences, les membres ont souhaité moins échanger sur les mouvements qui ne posent aucune difficulté, et passer davantage de temps sur les propositions de nomination problématiques. Cette nouvelle technique a permis de traiter les transparences avec une plus grande célérité. Toutefois, cette méthodologie ne fonctionne que lorsque la mandature dispose déjà de plusieurs années d’expérience.
 
 <!-- p. 354 -->
-<!-- entete-page: 354 Conseil supérieur de la magistrature Programme n° 335 Objectifs et indicateurs de performance PLR 2022 -->
 
 Les délais de traitement de la formation compétente à l’égard des magistrats du parquet ont connu également un infléchissement, passant d’une moyenne de 21 jours à 19 jours, même si les auditions des procureurs généraux et des procureurs de la République couvrent un temps incompressible. Il est en effet impossible de réduire davantage ce délai car l’examen des projets de nomination nécessite des auditions de magistrats et requiert par conséquent du temp, étant observé que la formation compétente à l’égard des magistrats du parquet se réunit uniquement le mardi.
 
 Parallèlement, le secrétariat général du Conseil a été en mesure, du fait de son renforcement en effectifs, de solliciter en amont de l’examen de la transparence toutes les demandes d’évaluations actualisées, ce qui a eu comme avantage principal, outre de limiter les sursis à avis, d’accélérer le processus d’examen des transparences par les membres.
 
 <!-- p. 355 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Conseil supérieur de la magistrature Programme n° 335 355 -->
 
 ## Présentation des crédits
 
@@ -13894,7 +13555,6 @@ Parallèlement, le secrétariat général du Conseil a été en mesure, du fait 
 <!-- /tableau -->
 
 <!-- p. 356 -->
-<!-- entete-page: 356 Conseil supérieur de la magistrature Programme n° 335 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p356-t136 pages=356 lignes="Prévision LFI 2021|Consommation 2021" -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -13929,7 +13589,6 @@ Parallèlement, le secrétariat général du Conseil a été en mesure, du fait 
 <!-- /tableau -->
 
 <!-- p. 357 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Conseil supérieur de la magistrature Programme n° 335 357 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -13979,7 +13638,6 @@ Parallèlement, le secrétariat général du Conseil a été en mesure, du fait 
 <!-- /tableau -->
 
 <!-- p. 358 -->
-<!-- entete-page: 358 Conseil supérieur de la magistrature Programme n° 335 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -14024,7 +13682,6 @@ La réserve de précaution s’élevait à 434 002 € en AE et à 91 527 �
 Dans le cadre du schéma de fin de gestion, la loi rectificative n° 2022-1499 du 1er décembre 2022 est venue annuler 1 049 793 € de crédits en AE et 623 209 € en CP sur le programme 335. Ce montant correspondait à l’annulation de la réserve de précaution ainsi qu’au solde estimé des crédits annoncé dans le 2e compte rendu de gestion (CRG2)
 
 <!-- p. 359 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Conseil supérieur de la magistrature Programme n° 335 359 -->
 
 (915 791 € en AE et 646 082 € en CP), sous déduction du montant des projets de reports 2022 sur 2023 (300 000 € en AE et 114 400 € en CP).
 
@@ -14065,7 +13722,6 @@ La réserve de précaution initiale constituée sur les crédits de titre 2 s’
 <!-- /tableau -->
 
 <!-- p. 360 -->
-<!-- entete-page: 360 Conseil supérieur de la magistrature Programme n° 335 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p360-t127 pages=360 -->
 - **Unité** : (en ETPT)
@@ -14104,7 +13760,6 @@ Les écarts entre la LFI (24 ETPT) et la réalisation (20,88 ETPT) s’expliqu
 <!-- /tableau -->
 
 <!-- p. 361 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Conseil supérieur de la magistrature Programme n° 335 361 -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -14158,7 +13813,6 @@ Les écarts entre la LFI (24 ETPT) et la réalisation (20,88 ETPT) s’expliqu
 <!-- /tableau -->
 
 <!-- p. 362 -->
-<!-- entete-page: 362 Conseil supérieur de la magistrature Programme n° 335 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 L’exécuté 2022 présente un écart de -251 016 € par rapport à la LFI (-62 088 e u titre du CS et -188 928 € Hors Cas). Cet écart s’explique principalement par :
 
@@ -14211,14 +13865,12 @@ L’exécuté 2022 présente un écart de -251 016 € par rapport à la LFI 
 L’augmentation du point d’indice à compter du 1er juillet 2022 a représenté un coût de 24 477 € HCAS.
 
 <!-- p. 363 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Conseil supérieur de la magistrature Programme n° 335 363 -->
 
 ##### ACTION SOCIALE - HORS TITRE 2
 
 L’action sociale ministérielle et interministérielle est portée par le Secrétariat général; les principaux dispositifs, montants et bénéficiaires sont présentés dans le rapport annuel de performance du programme 310 " Conduite et pilotage de la politique de la justice ».
 
 <!-- p. 364 -->
-<!-- entete-page: 364 Conseil supérieur de la magistrature Programme n° 335 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p364-t164 pages=364 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -14252,7 +13904,6 @@ L’action sociale ministérielle et interministérielle est portée par le Secr
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 365 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Conseil supérieur de la magistrature Programme n° 335 365 -->
 
 Les restes à payer au 31 décembre 2022 s’élèvent à 8 277 088 €. Ils s’étaient établis à 536 037 € au 31 décembre 2021.
 
@@ -14279,7 +13930,6 @@ La couverture du solde des restes à payer par des crédits de paiements postér
 - à des lignes d’EJ anciens dont la clôture semble impossible malgré plusieurs demandes effectuées auprès l’AIFE (3 970 €).
 
 <!-- p. 366 -->
-<!-- entete-page: 366 Conseil supérieur de la magistrature Programme n° 335 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ### Justification par action
 
@@ -14319,7 +13969,6 @@ Les prévisions initiales concernant les dépenses de structure s’établissaie
 La sous-consommation constatée sur ces dépenses explique en grande partie l’écart entre la dotation et la consommation globale des crédits 2022. Celle-ci est liée aux conditions financières très favorables accordées au Conseil dans le cadre de la solution de son relogement.
 
 <!-- p. 367 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Conseil supérieur de la magistrature Programme n° 335 367 -->
 
 Les prévisions initiales du coût de l’engagement du nouveau bail avaient été établies sur la base d’un relogement du Conseil dans de nouveaux locaux, un coût hors taxe de 600 €/m² et une surface légèrement supérieure à celle des locaux actuellement occupés (1 500 m² au lieu de 1 300 m²).
 
@@ -14352,7 +14001,6 @@ Les efforts d’économies entrepris sur plusieurs autres postes de dépenses on
 Enfin, des dépenses de communication ont été décalées à l’année 2023 compte tenu de l’arrivée du nouveau Premier président en cours d’année 2022 et de la mise en place de la nouvelle mandature en février 2023.
 
 <!-- p. 368 -->
-<!-- entete-page: 368 Conseil supérieur de la magistrature Programme n° 335 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 - Dépenses d’équipement :
 
@@ -14383,6 +14031,5 @@ En effet, en 2021 avait été engagée la commande de cours d’anglais pour les
 La consommation en CP est conforme aux prévisions.
 
 <!-- p. 369 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Conseil supérieur de la magistrature Programme n° 335 369 -->
 
 - Les dépenses liées aux subventions , correspondent aux cotisations au réseau européen des conseils de la justice et au réseau francophone des conseils de la magistrature judiciaire. Elles se sont élevées à 11 230 € en AE et CP, soit à un niveau inférieur aux prévisions initiales qui s’établissaient à 15 000 €.

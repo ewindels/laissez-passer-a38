@@ -30,7 +30,6 @@ errata: []
 # 2019
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Avant-propos
 
@@ -39,7 +38,6 @@ En application des dispositions des articles L. 143-1 et L. 143-4 du code des ju
 La divulgation prématurée, par quelque personne que ce soit, des présentes observations provisoires, qui conservent un caractère confidentiel jusqu’à l’achèvement de la procédure contradictoire, porterait atteinte à la bonne information des citoyens par la Cour. Elle exposerait en outre à des suites judiciaires l’auteur de toute divulgation dont la teneur mettrait en cause des personnes morales ou physiques ou porterait atteinte à un secret protégé par la loi.
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE AIDE PUBLIQUE AU DÉVELOPPEMENT 3 -->
 
 ## Mission interministérielle Aide publique au développement
 
@@ -50,7 +48,6 @@ La divulgation prématurée, par quelque personne que ce soit, des présentes ob
 ###### Graphique n° 1 : Mission APD exécution 2019 (CP, en M€)
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ## Synthèse
 
@@ -69,7 +66,6 @@ La relative rigidité des dépenses de la mission, correspondant pour l’essent
 La mission, dont le budget global est en forte hausse en 2019, de 67,91 % en AE et 14,07 % en CP par rapport à 2018, a été exécutée à hauteur de 97,27% des crédits ouverts en LFI en AE et 97,63% en CP.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE AIDE PUBLIQUE AU DÉVELOPPEMENT 5 -->
 
 S’agissant du programme 209, l’annonce du président de la République de consacrer, comme en 2018, un montant de 50 M€ à l’aide humanitaire en Syrie en 2019 s’est traduite par une hausse de 45 M€ des crédits dédiés au centre de crise et de soutien (CDCS) du MEAE et le versement d’une subvention de 5 M€ au Syrian recovery trust fund (SRTF) en 2020.
 
@@ -84,7 +80,6 @@ Elle résulte également du rythme des reconstitutions de fonds multilatéraux, 
 De plus, la France s’est engagée, lors de la sixième conférence de reconstitution du Fonds mondial contre le VIH-sida, la tuberculose et le paludisme (FMSTP) qui s’est tenue à Lyon en octobre 2019, à augmenter sa contribution de 20% pour atteindre 1,3 Md€ sur trois ans, ce qui pourrait poser un problème de soutenabilité budgétaire.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Par ailleurs, les engagements non décaissés sur le programme 209, dont 99,88 % sont des autorisations d’engagements de l’AFD, notamment sur les dons-projets se traduisent par des restes à payer qui représentent 2,2 Md€ au 31 décembre 2019 constituent le principal risque en terme de soutenabilité de ce programme.
 
@@ -103,7 +98,6 @@ Ces crédits extrabudgétaires, issus de la TSBA et de la TTF, sont affectés au
 [^1]: 1 Les crédits alloués à l’IFFIm transitent via le FSD seulement depuis janvier 2017 ; ils étaient auparavant portés par le programme 110. L’annuité 2019 de la contribution française à l’IFFIm s’élève à 48 M€.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE AIDE PUBLIQUE AU DÉVELOPPEMENT 7 -->
 
 Toutefois, une évaluation de l’utilisation des crédits transitant par le FSD, et au-delà, une évaluation de l’impact des contributions françaises aux différents fonds multilatéraux et de l’efficacité des crédits dédiés à l’APD, mériterait d’être conduite.
 
@@ -114,14 +108,12 @@ La démarche de performance reste limitée et n’intervient pas directement dan
 Lors de la dernière réunion du CICID de février 2018, la création d’un observatoire des coûts de l’APD a été décidée mais celui-ci tarde à voir le jour.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 # Recommandations
 
 #### Sans objet
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE AIDE PUBLIQUE AU DÉVELOPPEMENT 9 -->
 
 ## Sommaire
 
@@ -148,7 +140,6 @@ Introduction ...................................................................
 [^3]: 3 MOYENS CONSACRES PAR L’ETAT A LA POLITIQUE D’AIDE PUBLIQUE AU DEVELOPPEMENT ..................... 57
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ## Introduction
 
@@ -167,7 +158,6 @@ Le champ du programme 110 (1,3 Md€ en AE et 1,07 Md€ en CP en LFI) est const
 -des contributions de la France auprès d’organisations multilatérales de développement à vocation économique, financière (AID, Fonds africain de développement - FAD, Fonds asiatique de développement – FasD, notamment) ou climatique (Fonds pour l’environnement mondial - FEM, Fonds multilatéral pour le protocole de Montréal, Fonds vert pour le climat, Fonds pour les pays les moins avancés) ;
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE AIDE PUBLIQUE AU DÉVELOPPEMENT 11 -->
 
 -des dépenses bilatérales, dont les bonifications de prêts de l’AFD à des États étrangers, les aides budgétaires globales (ABG), le Fonds français pour l’environnement mondial (FFEM), le Fonds d’études et d’aide au secteur privé (FASEP) et le Fonds d’expertise technique et d’échange d’expériences (FEXTE) ; - des opérations de traitement de la dette (Dakar I et II, Club de Paris, compensation des annulations de la dette multilatérale des pays pauvres très endettés envers l’AID et le FAD).
 
@@ -178,7 +168,6 @@ A la suite d’un changement de doctrine de la comptabilité nationale, le progr
 Les crédits du programme 209 (3,19 Md€ en AE et 2 Md€ en CP avec les dépenses de personnel en LFI 2019, 3,04 Md€ en AE et 1,8 Md€ en CP hors dépenses de personnel) financent des dépenses de coopération bilatérale (1,98 Md€ en AE et 793,5 M€ en CP), de coopération multilatérale (188,4 M€ en AE et 194,1 M€ en CP) et de coopération européenne (863 M€ en AE=CP). Afin de financer le « Fonds paix et résilience – Minka », le programme 209 a été abondé des 190 M€ restants de TTF auparavant attribués à l’AFD (190 M€ en AE et 47,5 M€ en CP avec un objectif de 200 M€ en 2020). Représentant les deux tiers des
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 CP de la mission APD, le programme 209 a également assumé en 2019 à hauteur de 9,2 M€ les transferts de compétence d’experts techniques internationaux.
 
@@ -205,7 +194,6 @@ Trois fonds de concours alimentent le programme 209, pour un montant total, hors
 Plusieurs ressources extrabudgétaires, au travers des financements dits « innovants », contribuent également à l’effort français en matière d’APD. Il s’agit, d’une part, de la taxe de solidarité sur les billets d’avion (TSBA) mise en place à l’initiative de la France en 2006 (210 M€ en 2019, comme en 2018). C’est également le cas d’une partie de la taxe sur les transactions financières (TTF), instaurée en 2012 et représentant 528 M€ en 2019, comme en 2018, du fait du plafond global établi à 738 M€ par la LFI 2019. Ces deux taxes alimentent le Fonds de solidarité pour le développement (FSD). Ce dernier, créé en 2006, prend en charge des dépenses multilatérales en matière de santé et de climat et ne dispose pas de la personnalité juridique.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE AIDE PUBLIQUE AU DÉVELOPPEMENT 13 -->
 
 D’un montant de 30 M€ en 2006 lors de la création de la TSBA, ces ressources affectées au développement s’établissent aujourd’hui, du fait de la rebudgétisation de 270 M€ de TTF répartis entre le programme 110 (80 M€) et le programme 209 (190 M€), à 738 M€ en 2019 et au PLF 2020, après avoir franchi un montant global de plus d’1 Md€ en LFI 2018.
 
@@ -218,7 +206,6 @@ En 2017, le nouveau gouvernement a annoncé de nouveaux engagements en faveur du
 Dans ce contexte, une nouvelle loi d’orientation et de programmation relative à la politique de développement et de solidarité internationale (LOP-DSI) est appelée à se substituer à la loi n° 2014-773 du 7 juillet 2014. Elle devrait préciser les nouveaux objectifs stratégiques de la France en matière d’APD ainsi que la trajectoire budgétaire actualisée qui en découle. L’examen de ce texte législatif était prévu au Parlement avant l’été 2020. Il a fait l’objet d’un avis du Conseil économique, social et environnemental le 26 février 2020.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ne programmation marquée par une relative rigidité des dépenses
 
@@ -237,14 +224,12 @@ Parmi les décisions prises le 8 février 2018, le CICID a renforcé le disposit
 [^2]: 2 Les dépenses obligatoires correspondent à des engagements internationaux souscrits par la France. Leur calendrier de versement est connu à l’avance et régi par des tableaux annexés aux instruments de souscription engageant l’État. Les dépenses inéluctables correspondent également à des engagements de ce type, avec un calendrier qui présente une certaine souplesse pluriannuelle. 3 Les contrats de désendettement et de développement ont été créés en 2001. 4 Ce Conseil du développement se réunira pour la première fois en mars 2020.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE AIDE PUBLIQUE AU DÉVELOPPEMENT 15 -->
 
 Toutefois, cette coordination n’a pas de traduction budgétaire majeure puisque les instruments sont gérés de manière indépendante par les deux administrations5. Les deux programmes font néanmoins partie de la même mission en raison de leur complémentarité, notamment s’agissant de la bonification de prêts (programme 110) qui fait l’objet d’un accompagnement en matière de dons-projets (programme 209).
 
 [^5]: 5 La spécialité de chacun explique la répartition des outils, notamment : DG Trésor sur les aspects économiques et financiers (prêts, désendettement des pays et contributions aux fonds de développement rattachés à des institutions financières internationales), les entreprises et le secteur climat / environnement ; MEAE sur la politique étrangère, les dons-projets, la santé et le FED).
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 # 1 ANALYSE DE L’EXECUTION BUDGETAIRE
 
@@ -279,7 +264,6 @@ Toutefois, cette coordination n’a pas de traduction budgétaire majeure puisqu
 Sur le programme 110, une augmentation de 55,35 % des AE et de 11,8 % des CP est constatée entre la LFI 2018 (840,5 M€ d’AE et 961,4 M€ de CP) et la LFI 2019 (1 305,8 M€ d’AE et 1 074,8 M€ de CP. Les crédits votés en LFI ont été complétés par des reports de 2018 à 2019 dédiés principalement au traitement de la dette de la Somalie (63,5 M€ d’AE et de CP).
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE AIDE PUBLIQUE AU DÉVELOPPEMENT 17 -->
 
 Ces crédits financent :
 
@@ -292,7 +276,6 @@ Ces crédits financent :
 En LFI 2019, le budget du programme 209 progresse, quant à lui, très fortement avec 3 194,3 M€ en AE et 2 003,7 M€ en CP contre 1 843,4 M€ en AE et 1 739,1 M€ en CP en 2018. Cette évolution correspond à une hausse de 73,28 % en AE et de 15,21 % en CP alors que les AE et les CP du programme 209 avaient déjà respectivement augmenté de 11% et 6 % en 2018 par rapport à 2017.  Cette augmentation se vérifie aussi pour les dépenses hors titre 2 avec, en LFI 2019, 3 041,2 M€ en AE et 1 850,5 M€ en CP, soit une progression de 81% en AE et de 18% en CP par rapport aux crédits votés en LFI 2018. Cette progression est encore plus notable pour les crédits de coopération bilatérale du programme 209 qui augmentent de 191 % en AE (1,98 Md€, soit +1,3 Md€) et de 38 % en CP (793,5 M€, soit + 220 M€ par rapport à 2018). L’essentiel de cette augmentation porte sur l’aide-projet pour honorer l’engagement pris lors du CICID d’allouer un milliard d’euros supplémentaire à cette ligne. Les crédits de l’aide projet progressent ainsi d’1,2 Md€ en AE et de 123 M€ en CP (dont 1 Md€ en AE et 75 M€ en CP de mesures nouvelles).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Ces crédits du programme 209 financent trois types d’aide :
 
@@ -301,7 +284,6 @@ Ces crédits du programme 209 financent trois types d’aide :
 Afin de financer le « Fonds paix et résilience - Minka », le programme 209 a été abondé des 190 M€ restants de TTF auparavant attribués à l’AFD. Représentant les deux tiers des CP de la mission APD, le programme 209 a également assumé en 2019 à hauteur de 9,2 M€ les transferts de compétence d’experts techniques internationaux de l’AFD (1,11 M€ pour sept experts), d’Expertise France (7,52 M€ pour 54 experts) et d’experts placés auprès de la Commission européenne (quatre personnes pour 0,54 M€ dont 0,52 M€ issus par fongibilité asymétrique du programme 209).
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE AIDE PUBLIQUE AU DÉVELOPPEMENT 19 -->
 
 De plus, deux transferts de crédits (un sortant et un entrant) en gestion ont également concerné le programme 209 :
 
@@ -318,7 +300,6 @@ Les dépenses obligatoires résultant de la signature d’accords internationaux
 [^6]: 6 Financement de marchés publics pour l’accueil de la conférence internationale sur la biodiversité (congrès de l’Union internationale pour la conservation de la nature, UICN). Le montant en CP sera versé en 2020, conformément à l’arbitrage interministériel rendu. 7 Au titre de la participation du ministère de l’enseignement supérieur, de la recherche et de l’innovation au Sommet des deux rives (construction de l’institut méditerranéen de la ville et des territoires à Marseille).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Les subventions et rémunérations destinées aux opérateurs (AFD, Expertise France, France Volontaires, Canal France International) ;
 
@@ -333,7 +314,6 @@ Concernant les contributions aux fonds multilatéraux, ces orientations ont un i
 [^8]: 8 En effet, un retrait des autorisations d’engagement (AE) pour l’IFFim a été réalisé pour 85,1 M€ pour les tranches de 2017 (40,82 M€) et 2018 (44,27 M€) sur le programme 110, tranches payées via le FSD.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE AIDE PUBLIQUE AU DÉVELOPPEMENT 21 -->
 
 Le mécanisme financier IFFIm
 
@@ -356,7 +336,6 @@ Le programme 110 prend en compte les variations des taux de change entre l’eur
 [^9]: 9 La taxe a été instaurée par le Parlement en 2005 pour financer des actions de santé publique dans les pays en développement.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Lorsque le versement est réalisé en devise autre que l’euro (généralement en dollars), une couverture de change est effectuée par l’AFT qui procède à un ordre d’achat à terme (OAT) de dollars, afin de n’être exposé à aucun risque de change entre l’annonce de la contribution et les versements associés.
 
@@ -381,7 +360,6 @@ Cette convention confirme la répartition des rôles du MEAE et du MEF posée pa
 - Le CBCM est chargé de la prise en compte comptable et budgétaire des dépenses libellées en devises. Il dispose pour ce faire de deux comptes d’opérations ouverts en devises (dollar américain et franc suisse) à la Banque de France et d’un compte d’opération en euros.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE AIDE PUBLIQUE AU DÉVELOPPEMENT 23 -->
 
 #### 1.1.4 L’articulation entre AE et CP
 
@@ -396,7 +374,6 @@ En raison des échéances des engagements préalablement souscrits par la France
 En comptabilité générale de l’État, la partie non versée de la contribution financière aux institutions internationales est enregistrée dans les comptes d’immobilisations financières et constitue une dette pour l’État. Les montants engagés en AE et inscrits en LFI assurent donc le versement des contributions dues par la France. Ils constituent les restes à payer de contributions dues au titre des engagements pluriannuels.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ### 1.2 La gestion des crédits et sa régularité
 
@@ -409,7 +386,6 @@ Sur le programme 209, la réserve légale a été de 55,51 M€ de CP. Comme en 
 Les crédits du titre 2 mis en réserve (ce dernier représentant 155,9 M€ en AE =CP) correspondent, quant à eux, à 0,5 % de la dotation initiale du programme 209, dont 0,8 M€ de gel initial.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE AIDE PUBLIQUE AU DÉVELOPPEMENT 25 -->
 
 En fin de gestion, 44,3 M€ d’AE et de CP ont été dégelés, soit 79,8 % des CP gelés, contre 29,45 % en 2018 (13,9 M€ de CP) et 48,56 % des AE contre 27,04 % en 2018 (13,6 M€ d’AE). Les CP restitués en fin de gestion ont permis d’honorer la contribution à la Facilité européenne en faveur des réfugiés syriens en Turquie (FRiT, à hauteur de 12,2 M€ sur 34,2 M€), de financer l’engagement humanitaire de la France en Syrie (31,6 M€, complétés par 4 M€ de rétablissements de crédits pour contribuer au financement d’un engagement de 50 M€) ainsi qu’une aide d’urgence contre les incendies en Amazonie (0,5 M€, s’ajoutant à 1,4 M€ de crédits des 3 M€ reçus via le fonds de concours 1-21008). Les crédits en réserve non dégelés (46,92 M€ d’AE et 11,21 M€ de CP) ont été annulés par la loi de finances rectificative pour 2019.
 
@@ -420,7 +396,6 @@ La réserve a été appliquée principalement aux dépenses bilatérales (bonifi
 Enfin, dans le cadre de la loi de finances rectificative pour 2019 n°2019-1270 du 2 décembre 2019, l’intégralité de la réserve de précaution a été annulée en fin d’exercice 2019, alors qu’elle avait été dégelée en totalité en 2018. Cette réserve a fourni ainsi 15 % de la totalité des AE (261,44 M€) et 40,2 % de la totalité des CP annulés (80,24 M€). Les AE annulées ont été imputées exclusivement, du fait d’un environnement de taux bas, sur les bonifications de prêts aux États étrangers ; les CP l’ont été sur le fonds vert pour le climat (43,1 M€), les bonifications de prêts aux États étrangers (22,6 M€), le FEXTE (2,5 M€) et le FASEP (2 M€). De ce fait, le paiement d’une partie de la quatrième échéance trimestrielle des bonifications de prêts aux États étrangers (11,85 M€) a dû être décalé en 2020.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 #### 1.2.2 Une exécution marquée par des mouvements budgétaires significatifs
 
@@ -441,7 +416,6 @@ Pour le programme 209, plusieurs cas de « non-budgétisation » sont à relever
 [^10]: 10 Ces retraits correspondent aux contributions à l’International finance facility for immunisation (IFFIm) désormais couvertes en CP par le FSD ainsi qu’à un coût moins élevé qu’anticipé des bonifications des prêts accordés par l’AFD à l’AID et au FIDA.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE AIDE PUBLIQUE AU DÉVELOPPEMENT 27 -->
 
 Enfin, un redéploiement de 0,75 M€ a été nécessaire pour consacrer une partie des crédits du programme à l’organisation du sommet du G7, et notamment des réunions ministérielles sur le thème du développement durable et de l’éducation.
 
@@ -456,7 +430,6 @@ S’agissant du programme 110, ces évolutions ont réduit les besoins de :
 -la ligne relative aux bonifications de prêts dans les États étrangers mis en œuvre par l’AFD. Ses engagements en AE se sont élevés à 717,5 M€ au lieu de 990,2 M€ prévus initialement en LFI 2019. La remontée des taux d’intérêt prévue mais non réalisée fin 2019 et une progression moins forte qu’attendu des décaissements de prêts par l’AFD, expliquent cet écart important de 272,7 M€. De plus, l’annulation de 80,4 M€ en CP a été supportée pour partie par cette ligne ;
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 -la ligne relative à la Facilité pour la réduction de la pauvreté et pour la croissance (FRPC) du FMI, gérée par l’AFD avec 7 M€ en LFI 2019 contre 8,96 M€ en exécution, en raison principalement de la volatilité du taux de change euro/dollar, puisque ce prêt au FMI est réalisé en droits de tirages spéciaux (DTS). Il dépend des conditions de financement de l’AFD, de l’évolution du panier de devises constituant le DTS et du taux de change des devises composant le DTS par rapport à l’euro.
 
@@ -481,7 +454,6 @@ o le loyer de la Maison de la Francophonie (3,4 M€ en AE et 6,3 M€ en CP).
 -les dépenses résultant d’engagements politiques (167,7 M€ en AE et 166,9 M€ en CP) : les contributions volontaires aux Nations-Unies (106,1 M€ en AE = CP ; la contribution française au Partenariat mondial pour l’éducation (PME) (27,6 M€ en AE et 26,6 M€ en CP) ; le soutien au programme des Jeunes experts associés (2,8 M€ en AE et 3 M€ en CP) ; les contributions volontaires à la francophonie, hors part obligatoire versée à l’OIF (31,2 M€).
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE AIDE PUBLIQUE AU DÉVELOPPEMENT 29 -->
 
 -les dépenses nécessaires à la poursuite des actions de coopération bilatérale (1 789,5 M€ en AE et 595,2  M€ en CP): aide-projet (1 609,5 M€ en AE et 413,2 M€ en CP) ; FSPI (31,9 M€ en AE et 32,3 M€ en CP) ; gestion et sortie de crise (100 M€, en augmentation de 13,6 M€ en 2019 en vue d’atteindre 500 M€ en 2022 pour l’aide humanitaire) ; partenariat en matière d’objectifs du développement durable (29,3 M€) ; coopération décentralisée (8 M€) ; volontariat (9,4 M€ d’AE et 11 M€ de CP , soit le reliquat après déduction des crédits versés à France Volontaires) ; Fonds Pacifique (1,4 M€).
 
@@ -498,7 +470,6 @@ Les dépenses obligatoires du programme 110 (dépenses d’intervention et dépe
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 De plus, un montant de 109,17 M€ en AE et 64,05 M€ en CP n’a pas été consommé. Donnant lieu à une demande de report de crédits, il concerne principalement :
 
@@ -523,7 +494,6 @@ Si les négociations en cours du cadre financier pluriannuel 2021-2027 de l’Un
 [^11]: 11 Réduction de 53,4 M€ en 2018. 12 Référé du 18 janvier 2018, sur les exercices 2008-2016.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE AIDE PUBLIQUE AU DÉVELOPPEMENT 31 -->
 
 #### 1.2.5 Un nouveau report du traitement de la dette de la Somalie
 
@@ -540,28 +510,24 @@ Toutefois, en 2019 et dans le cadre du PLF 2020, 270 M€ issus du produit de la
 Cette démarche s’inscrit dans un souci d’une plus grande lisibilité budgétaire, d’une meilleure gestion des crédits de la mission et d’une comptabilisation accrue au titre de l’APD par l’OCDE de crédits contribuant jusqu’alors à alimenter la trésorerie de l’AFD. L’ensemble des crédits d’APD doivent ainsi progressivement réintégrer le budget général de l’État. Une rebudgétisation de l’intégralité des crédits restants du FSD (738 M€ dont 528 M€ issus de la TTF et 210 M€ provenant de la TSBA, soit l’équivalent de 24,66 % des CP de la mission APD) est ainsi souhaitable.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ### 1.3 Analyse de l’évolution de la dépense et de ses composantes
 
 ###### Graphique n° 3 : Exécution 2015-2019 (M€)
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE AIDE PUBLIQUE AU DÉVELOPPEMENT 33 -->
 
 ###### Graphique n° 4 : LFI et exécution 2015-2019 (AE, Mds€)
 
 ###### Graphique n° 5 : LFI et exécution 2015-2019 (CP, Mds€)
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ###### Graphique n° 6 : Les dépenses 2015-2019 de la mission par titre (CP, en M€)
 
 ###### Graphique n° 7 : Plafond d’emplois et exécution (en ETPT pour la mission)
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE AIDE PUBLIQUE AU DÉVELOPPEMENT 35 -->
 
 ###### Graphique n° 8 : Plafond d’emplois et exécution (en ETPT pour les opérateurs)
 
@@ -584,7 +550,6 @@ Les grands postes de dépenses du programme 11013 concernent les dépenses multi
 [^13]: 13 La présente note se fonde sur l’exécution réelle des AE, sans tenir compte des opérations techniques réalisées en cours de gestion au titre d’exercices antérieurs, notamment des apurements.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Les AE des dépenses multilatérales connaissent tous les trois ans une forte variation en raison de la pluri-annualité des engagements, notamment des deux principaux postes que sont l’AID et le FAD. L’exercice 2019 est marqué par un point bas (absence d’AE pour les dépenses d’opérations financières du titre 7), après la reconstitution du FIDA réalisée en 2018 (35,96 M€ en AE). Le programme 110 continue, de plus, à intégrer des dépenses présentées comme exceptionnelles et liées à des événements internationaux, alors qu’elles sont récurrentes. Il s’agit, pour 2019, de contributions aux fonds fiduciaires de la Banque mondiale en faveur des Territoires palestiniens (8 M€ en CP) ainsi qu’au fonds pour les pays les moins avancés (12,5 M€ en CP).
 
@@ -593,7 +558,6 @@ Le programme 110 comporte également des dépenses bilatérales telles que les b
 Comme souvent, les dépenses exécutées relatives au FASEP ont été en décalage significatif avec la programmation initiale. En raison d’opérations sélectionnées dans le cadre de l’appel à projets « solutions innovantes pour la ville durable en Afrique » et d’une accélération des décaissements, les engagements réalisés ont dépassé de 9,94 M€ la LFI 2019 et les paiements (18,96 M€) ont été plus élevés que les années précédentes où ils atteignaient en moyenne 13 M€.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE AIDE PUBLIQUE AU DÉVELOPPEMENT 37 -->
 
 En revanche, une sous-exécution a été observée principalement sur :
 
@@ -612,7 +576,6 @@ Cette consommation est toutefois supérieure à celle de 2018 (4,2 M€ en AE et
 Les dépenses portées par les deux programmes sont parfois très proches voire similaires quant aux thématiques abordées ou aux instruments utilisés. Le MEAE rappelle que, depuis l’engagement de la France visant à consacrer 0,55 % du RNB à l’APD à l’horizon 2022, des discussions régulières entre le MEAE et le MEF pour la DG Trésor ont permis de dessiner une trajectoire budgétaire commune sur le quinquennat, comportant plusieurs scénarios. Le partage de l’information et la coordination ont été renforcés entre les deux ministères, avec une modulation des parts respectives des deux ministères au sein du FSD, à l’occasion des conférences budgétaires communes et des réunions tripartites entre MEAE, MEF et MACP lors de la préparation du PLF.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 #### 1.3.1 Un respect du plafond fixé par la LPFP
 
@@ -640,7 +603,6 @@ S’agissant du programme 209, l’exécution des crédits en 2018 s’élevait 
 De plus, le plafond inscrit dans la loi de programmation des finances publiques (LPFP) pour 2019 en crédits hors titre 2 s’est élevé à 1 666,4 M€, auxquels il convient d’ajouter 190 M€ de budgétisation de recettes de taxes affectées (TTF affectée à l’AFD), 9,2 M€ de transferts en PLF et un amendement gouvernemental réduisant les crédits du programme de 15 M€. Les dépenses hors titre 2 décaissées en 2019 (1 842,4 M€) respectent donc bien le plafond de dépenses.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE AIDE PUBLIQUE AU DÉVELOPPEMENT 39 -->
 
 #### Une augmentation très significative des crédits
 
@@ -659,7 +621,6 @@ Source : MEAE, Chorus présentation Cour
 Seul le programme 209 comporte une dépense en titre 2. Avec une masse salariale de 155 M€, le titre 2 représente 8 % des dépenses du programme (5 % de la mission). En 2019, les crédits ouverts en LFI ont été consommés à hauteur de 101,8 % (98 % des crédits disponibles).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 <!-- tableau id=p040-t194 pages=40 -->
 - **Titre** : Tableau n° 3 : L’exécution des dépenses de titre 2 entre 2014 et 2019
@@ -694,7 +655,6 @@ Le plafond d’emplois de la mission en LFI s’établit à 1 483 ETPT prévus e
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE AIDE PUBLIQUE AU DÉVELOPPEMENT 41 -->
 
 ###### 1.3.2.2 Les dépenses de fonctionnement
 
@@ -722,7 +682,6 @@ Le programme 209 comporte assez peu de dépenses de fonctionnement, après retra
 [^14]: 14 Évaluations préalables à la réalisation de projets et évaluations des opérations relevant de l’APD, qui ne fonctionnent pas en AE=CP. La réalisation des évaluations prévues en programmation peut connaître des aléas (caractère infructueux des appels d’offres, report de l’évaluation, retard dans sa réalisation…).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ###### 1.3.2.3 Les dépenses d’intervention
 
@@ -765,7 +724,6 @@ Sur le programme 209, les dépenses en AE sont en augmentation (2 983 M€ contr
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE AIDE PUBLIQUE AU DÉVELOPPEMENT 43 -->
 
 Concernant le programme 110, sur la période 2017-2019, la trajectoire des dépenses d’intervention exécutées évolue en très forte hausse en AE (+ 195,6 %) et, dans une moindre mesure, en CP (+ 15,5 %), avec un pic en 2019.
 
@@ -786,7 +744,6 @@ Le programme 110 a fait l’objet d’une annulation de crédits en LFR 2019 à 
 Après une baisse globale de la mission entre 2014 et 2017, les engagements sont en hausse depuis 2018. La rationalisation des dépenses d’intervention ne pourrait s’inscrire que dans le cadre d’une réflexion stratégique globale, à l’appui notamment d’une priorisation des engagements dans les dispositifs multilatéraux.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ###### 1.3.2.4 Les dépenses d’opérations financières
 
@@ -817,7 +774,6 @@ La trajectoire à la hausse des crédits du programme, en conformité avec l’o
 [^15]: 15 Afin de mettre en œuvre l’annonce faite par le Président de la République en septembre 2016 d’augmenter de 4 Md€ des prêts aux États étrangers d’ici 2020, un accroissement des fonds propres de l’AFD était devenu nécessaire. 16 Pour 35,96 M € en AE et 567,3 M€ en CP en 2018 ; 1 813,2 M€ en AE et 562,1 M€ en CP en 2017 ; 46,0 M€ en AE et 570,4 M€ en CP en 2016.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE AIDE PUBLIQUE AU DÉVELOPPEMENT 45 -->
 
 -une hausse de l’aide projet à l’AFD de 1 209 M€ en AE ; - une contribution française au PME à hauteur de 26 M€ en 2019, contre 6 M€ en 2018 ; - un accroissement de l’aide humanitaire pour la porter à 100 M€, notamment via la FRiT ; - une progression du montant des crédits dédiés à l’action des collectivités territoriales ; - une augmentation des contributions multilatérales, notamment via le PME (26 M€, soit + 20 M€ par rapport à la LFI 2018) et le GIEC (1 M€, versé à parts égales par le MEAE et le MTES).
 
@@ -842,7 +798,6 @@ La nouvelle trajectoire de la mission APD est reflétée dans le tableau ci-dess
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Afin d’honorer les engagements de la France, les crédits du programme 209 sont appelés à augmenter dans les années à venir, même si 2019 est une année charnière et exceptionnelle en terme de moyens alloués à l’APD.
 
@@ -859,7 +814,6 @@ Dans les années à venir, la principale incertitude faisant courir un risque su
 [^17]: 17 La contribution française en dons au Fonds vert sera portée à la fois par le FSD et par le programme 110. Les bonifications de prêt seront portées par le programme 110. Dans le cadre de ce partage, 735 M€ d’AE et 23 M€ de CP sont prévus sur le programme 110 en 2020.
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE AIDE PUBLIQUE AU DÉVELOPPEMENT 47 -->
 
 Le MEAE et l’AFD renégocient depuis plus d’un an les termes de la convention qui les lie contractuellement, le MEAE souhaitant renforcer son pilotage et son contrôle des projets confiés à l’AFD et revoir les modalités de suivi budgétaire et de rémunération de l’AFD. Cette convention doit désormais être signée dans les plus brefs délais.
 
@@ -878,7 +832,6 @@ Une stratégie globale de l’APD devrait être soumise au président de la Rép
 18
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Par ailleurs, la cible de 0,55% du revenu national brut va se traduire par un volume de dépenses supplémentaires qui peut se traduire par la mise en œuvre de décaissements ou d’engagements rapides sans évaluation préalable de leur efficacité. En conséquence, il conviendra d’être particulièrement vigilant au cours des prochaines années sur la mise en œuvre d’instruments d’évaluation de cette politique publique.
 
@@ -895,7 +848,6 @@ En revanche, les restes à payer au 31 décembre 2019 sont importants et s’él
 Cette situation découle des mécanismes de reconstitution des fonds internationaux qui fonctionnent sur la base d’engagements pluriannuels. Les prêts aux États étrangers s’échelonnent sur une durée allant jusqu’à 30 ans, avec des décaissements de CP qui peuvent débuter bien après l’engagement des AE accordées à l’AFD. Les engagements en matière de traitement des annulations de dette multilatérale peuvent couvrir plusieurs
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE AIDE PUBLIQUE AU DÉVELOPPEMENT 49 -->
 
 ###### décennies. Par conséquent, l’existence de restes à payer importants ne reflète pas une difficulté à maîtriser les dépenses.
 
@@ -912,7 +864,6 @@ Cette tendance à la hausse doit cependant s’accompagner d’une amélioration
 [^19]: 19 Sur les FSPI : 265 K€ ; sur un projet informatique : 137 K€ ; sur les projets de la coopération décentralisée : 485 K€ ; par ailleurs, certains crédits dans les postes et en administration n’ont par ailleurs pas pu être mis en œuvre à hauteur de 495 K€.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 # 2 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -935,7 +886,6 @@ Compte tenu des montants en jeu et de la nécessité de rendre compte de leur em
 [^20]: 20 Objectifs du développement durable. 21 Les indicateurs seront renseignés en CP effectivement décaissés, et non plus en AE octroyés.
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE AIDE PUBLIQUE AU DÉVELOPPEMENT 51 -->
 
 ###### 2.1.1.2 Évolution des indicateurs
 
@@ -960,7 +910,6 @@ En revanche, « la part de l’APD bilatérale française transitant par la soci
 [^22]: 22 Un indicateur sur la performance du Fonds Mondial pour le VIH-SIDA (FMSTP) était imprécis et les données de performance provenaient du FMSTP.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 Les données concernant l’utilisation et le fléchage des crédits du FED sur des priorités stratégiques françaises, fournies par la plateforme de l’UE, sont, à ce stade, seulement indicatives pour 2019. L’évolution des résultats sur plusieurs années des sous-indicateurs relatifs au FED sera difficile à analyser, étant donné le fonctionnement pluriannuel de la programmation du FED, avec des décaissements s’effectuant par tranche. De ce fait, les versements se font de manière irrégulière, sans refléter une évolution au niveau politique.
 
@@ -981,7 +930,6 @@ Les indicateurs du programme 110 reflètent, l’un l’action multilatérale, l
 Le PAP 2020 prévoit une évolution de la maquette du P110, dont les objectifs ont été modifiés afin de mieux valoriser les priorités thématiques du CICID et de mieux prendre en compte les impératifs d’efficience.
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE AIDE PUBLIQUE AU DÉVELOPPEMENT 53 -->
 
 ###### 2.2.1.2 Évolution des indicateurs
 
@@ -1004,7 +952,6 @@ Le premier indicateur sur l’effet de levier de l’AFD a évolué : il vise d�
 [^23]: 23 Ces priorités thématiques sont : les crises et les fragilités ; le climat ; l’éducation, l’égalité entre les femmes et les hommes ; le renforcement des systèmes de santé. 24 Cf. PAP 2020 mission « Aide publique au développement ». 25 « Capacité des banques multilatérales et des fonds multilatéraux à mener avec succès des projets compatibles avec leurs objectifs de développement ».
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ###### 2.2.1.3 Analyse des résultats obtenus
 
@@ -1019,7 +966,6 @@ Cet indicateur est très technique, assez peu compréhensible pour un non spéci
 [^26]: 26 L’OCDE a fait évoluer sa méthodologie de calcul de l’APD générée par des prêts pour mieux prendre en compte les différences de situations financières entre contreparties bénéficiaires et diminuer l’incitation à octroyer d’importants montants à des pays émergents plutôt que des montants plus faibles et plus bonifiés à des contreparties plus fragiles. L’ancien indicateur d’effet de levier correspondait à l’ancienne comptabilisation de l’APD uniquement basée sur le volume
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE AIDE PUBLIQUE AU DÉVELOPPEMENT 55 -->
 
 Enfin, les résultats de l’indicateur « Capacité de l’AFD et de la Banque mondiale à mener avec succès des projets compatibles avec la réalisation de leurs objectifs de développement », très positifs en 2018 (85% des projets menés par l’AFD étaient jugés satisfaisants en 2018 ; 75 % pour ce qui relevait des projets de la Banque Mondiale), avaient été jugés par la Cour sujets à caution, car la source de ces données était l’AFD et la Banque Mondiale, à la fois juges et parties.
 
@@ -1042,7 +988,6 @@ Pour les deux programmes, le suivi de la performance se traduit pour le MEAE et 
 -50% des projets de l’AFD ayant un objectif genre principal ou significatif.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 S’agissant du P209, le MEAE indique qu’une évaluation de la performance a été menée via le rapport portant sur la période 2016-2017 paru au premier semestre 2019.
 
@@ -1053,7 +998,6 @@ S’agissant du P110, des évaluations sont parfois réalisées par des prestata
 D’autre part, le projet de loi de programmation relative au développement solidaire et à la lutte contre les inégalités mondiales prévoit le principe de la création d’une commission indépendante d’évaluation. Le développement d’une démarche d’évaluation indépendante et structurée représente un progrès par rapport au système d’évaluation actuel, en permettant notamment : un renforcement des capacités publiques d’évaluation ; la mise en place d’une vision globale de l’évaluation et de l’APD dans son ensemble ; la possibilité de réaliser une évaluation des coûts de gestion de l’aide ; l’améliorer de la transparence et la visibilité pour une meilleure information du contribuable.
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE AIDE PUBLIQUE AU DÉVELOPPEMENT 57 -->
 
 # 3 MOYENS CONSACRES PAR L’ETAT A LA POLITIQUE D’AIDE PUBLIQUE AU DEVELOPPEMENT
 
@@ -1064,7 +1008,6 @@ D’autre part, le projet de loi de programmation relative au développement sol
 ###### Graphique n° 11 : Dépenses budgétaires et fiscales par programme (M€)
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 La mission comporte une seule dépense fiscale27 dont le coût budgétaire est imputé au programme 110 (art. 125 A du CGI) et est estimé à 0,169 M€ en 2019 (soit, par arrondi, 0 M€ dans le tome II des Voies et moyens du PLF 2019), montant reconduit pour l’année 2020.
 
@@ -1077,7 +1020,6 @@ L’AFD et l’Agence française d’expertise technique internationale (AFETI),
 [^27]: 27 Prélèvement libératoire à taux réduit sur les produits de placements à revenus fixes dans le cadre d’un mécanisme d’épargne solidaire. 28 Ce ne sont pas des opérateurs au sens de la LOLF.
 
 <!-- p. 59 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE AIDE PUBLIQUE AU DÉVELOPPEMENT 59 -->
 
 En 2019, la rémunération de l’AFD, en augmentation de 187 % par rapport à 201829, a été rediscutée pour différencier les taux de rémunération par instruments. Cette négociation a entraîné un retard dans le versement des tranches, puisqu’il a fallu en amont rédiger un avenant à la convention cadre, signé par toutes les parties. Aussi, en raison des délais administratifs n’ayant permis de disposer de l’avenant que tardivement, les deux tranches de rémunération pour l’AFD ont été versées au début du mois de décembre 2019. L’AFD requiert un suivi à la hauteur de l’augmentation des moyens financiers engagés. Ainsi, outre le suivi des cadres d’intervention stratégiques (sectoriels, pays, régions et transversaux) et le rapport annuel d’exécution du contrat d’objectifs et de moyens en cours de renouvellement, l’opérateur transmet trimestriellement un compte-rendu de l’avancement des engagements et des décaissements par pays, secteur et instrument financier afin de faciliter le suivi de l’exécution financière des différentes conventions. Une base consolidée est également fournie en début d’année N+1 par l’opérateur. Pour 2019, la hausse du budget est entièrement consacrée aux priorités géographiques et sectorielles de la politique française de développement, confirmée par le gouvernement, en lien avec la société civile, lors du CICID du 8 février 2018.
 
@@ -1090,7 +1032,6 @@ Pour mémoire, le CICID du 8 février 2018 a acté le rapprochement d’Expertis
 [^29]: 29 Cette augmentation résulte de la prise en compte dans le calcul de la rémunération des AE et des CP notifiés à l’AFD.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 -faire face aux coûts qu’impliquent les chantiers de transformation en cours, et notamment le rapprochement avec l’AFD. Si cette dernière opération permettra à terme de réaliser des économies d’échelle, elle induit dans l’immédiat des coûts de transformation qu’il faut prendre en compte.
 
@@ -1107,7 +1048,6 @@ Le Fonds de solidarité pour le développement (FSD) est le seul fonds sans pers
 [^30]: 30 Un certain nombre d’autres « fonds » existent (FASEP, FEXTE, FFEM par exemple), correspondant à des dispositifs budgétaires. Toutefois, leur gestion financière est déléguée à un opérateur qui isole ces opérations dans ses propres comptes. Les problématiques sont alors liées au suivi de la consommation des crédits par les opérateurs, qui n’est pas retracée précisément dans le budget de la mission (consommation intégrale au moment de la délégation des crédits).
 
 <!-- p. 61 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE AIDE PUBLIQUE AU DÉVELOPPEMENT 61 -->
 
 Le FSD est doté de 738 M€, alimenté à hauteur de 210 M€ par la taxe sur les billets d’avion et à hauteur de 528 M€ par la taxe sur les transactions financières.
 
@@ -1128,7 +1068,6 @@ En 2019, les dépenses du FSD seront, à l’instar des années précédentes, c
 [^32]: 32 Création par la LFR n° 2005-1720 du 30 décembre 2005 pour recevoir le produit de la TSBA, afin de contribuer au financement des pays en développement et de tendre à réaliser les objectifs de développement durable. Une part du produit de la TTF est également affectée au FSD depuis la LFR n° 2012-354 du 14 mars 2012. 33 En application du décret n° 2013-1214 du 23 décembre 2013 portant modification du décret n° 2006-1139 du 12 septembre 2006, l’AFD gère le FSD et effectue les versements sous la supervision et les instructions du comité de pilotage interministériel.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 <!-- tableau id=p062-t145 pages=62 -->
 |  |
@@ -1140,7 +1079,6 @@ En 2019, les dépenses du FSD seront, à l’instar des années précédentes, c
 [^34]: 34 Décret n° 2016-1684 du 5 décembre 2016 portant modification du décret n° 2006-1139 du 12 septembre 2006 sur le Fonds de solidarité pour le développement. 35 La liste des bénéficiaires des dépenses du FSD est annexée au décret. Depuis décembre 2013, le FSD peut financer, en plus d’UNITAID, de l’IFFIm et du FMSTP, les actions en faveur des bénéficiaires suivants : le Fonds vert pour le climat, l’Alliance mondiale pour les vaccins et l’immunisation (GAVI), le fonds fiduciaire de l’Initiative pour l’alimentation en eau et l’assainissement en milieu rural de la Banque africaine de développement et l’Initiative solidarité Santé Sahel de l’AFD. Cette liste a été élargie en décembre 2016 par d’autres organismes intervenant dans les domaines de la santé et du climat comme le Fonds pour les pays les moins avancés (Least developed countries fund) ou le Partenariat mondial pour l’éducation (PME).
 
 <!-- p. 63 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE AIDE PUBLIQUE AU DÉVELOPPEMENT 63 -->
 
 #### Annexe n° 1 : Liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -1157,7 +1095,6 @@ Référé au Premier ministre sur la contribution de la France au Fonds vert sur
 Rapport au Parlement, Le pilotage stratégique par le ministère de l’Europe et des affaires étrangères des opérateurs de l’action extérieure de l’Etat. Février 2020
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 #### Annexe n° 2 : Exécution 2019 de la mission
 
@@ -1188,7 +1125,6 @@ Rapport au Parlement, Le pilotage stratégique par le ministère de l’Europe e
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE AIDE PUBLIQUE AU DÉVELOPPEMENT 65 -->
 
 <!-- tableau id=p065-t224 pages=65 -->
 - **Titre** : 2. Exécution par titre
@@ -1207,7 +1143,6 @@ Rapport au Parlement, Le pilotage stratégique par le ministère de l’Europe e
 [^36]: 36 Le montant total des dépenses de fonctionnement comprend des erreurs d’imputation qui seront retraitées lors du rapport annuel de performance (RAP).
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 ###### 3. Exécution par action et sous-action
 
@@ -1220,7 +1155,6 @@ Source : DG Trésor
 Source : MEAE. Concernant l’action 9 Co-développement, le montant indiqué en exécution correspond à des erreurs d’imputation qui seront retraitées lors du RAP 2018.
 
 <!-- p. 67 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE AIDE PUBLIQUE AU DÉVELOPPEMENT 67 -->
 
 #### Annexe n° 3 : Dépenses d’intervention
 
@@ -1269,7 +1203,6 @@ Source : MEAE. Concernant l’action 9 Co-développement, le montant indiqué en
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 #### Annexe n° 4 : Dépenses du programme 110
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2023
 
@@ -147,7 +146,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Conseil et contrôle de l'État
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Conseil et contrôle de l'État Mission Présentation stratégique de la mission PLF 2023 -->
 
 ## Présentation stratégique de la mission
 
@@ -180,7 +178,6 @@ Par sa double finalité, juridictionnelle et consultative, le programme garantit
 Outre les dépenses indispensables à la réalisation de leurs missions traditionnelles, l’année 2023 sera marquée par trois changements majeurs au sein des juridictions financières.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Conseil et contrôle de l'État Mission 9 -->
 
 La création d’une responsabilité commune des gestionnaires publics crée un régime unifié de responsabilité des ordonnateurs et des comptables publics. La réforme met fin à la responsabilité personnelle et pécuniaire des comptables publics et redéfinit les infractions actuellement poursuivies devant la CDBF (qui n’existera plus au 1 er janvier 2023). Le juge financier ne jugera non plus les comptes mais directement les auteurs des fautes financières les plus graves, qu’ils soient ordonnateurs ou comptables publics. Les affaires seront portées en première instance devant la chambre du contentieux de la Cour des comptes, en appel devant la Cour d’appel financière et le Conseil d’État restera juge de cassation.
 
@@ -201,7 +198,6 @@ Dans ce contexte, malgré une amélioration des délais de jugement en 2021 - le
 Le programme bénéficiera de 41 créations d’emplois en 2023 et 2024 puis de 40 en 2025, 2026 et 2027, dont 25 magistrats et 15 agents de greffe qui seront affectés chaque année aux tribunaux administratifs et cours administratives d’appel. Ces moyens nouveaux devraient permettre à la juridiction administrative de maîtriser la situation et de maintenir à un niveau satisfaisant ses principaux indicateurs d’activité, à condition que la croissance du contentieux reste limitée.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Conseil et contrôle de l'État Mission Présentation stratégique de la mission PLF 2023 -->
 
 La mise en œuvre d’un plan d’action au bénéfice de la Cour nationale du droit d’asile (CNDA) associée à une modernisation des méthodes de travail et à la rationalisation de son organisation ont permis d’accroître considérablement la capacité de jugement de cette juridiction. Elle a jugé 68 403 affaires en 2021, soit 186 % de plus qu’en 2010.
 
@@ -232,7 +228,6 @@ Dans le cadre de la mission Conseil et contrôle de l’État, l’indicateur de
 L’évolution de cet indicateur reflète l’évolution de la performance de la juridiction administrative mais il dépend aussi de l’évolution du nombre des requêtes nouvelles.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Conseil et contrôle de l'État Mission 11 -->
 
 ##### Indicateur 2.1 : Délai moyen constaté de jugement des affaires (P165)
 
@@ -249,7 +244,6 @@ L’évolution de cet indicateur reflète l’évolution de la performance de la
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Conseil et contrôle de l'État Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -310,10 +304,8 @@ L’évolution de cet indicateur reflète l’évolution de la performance de la
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits et des emplois Conseil et contrôle de l'État Mission 13 -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Conseil et contrôle de l'État Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2022, 2023, 2024 ET 2025
 
@@ -379,10 +371,8 @@ L’évolution de cet indicateur reflète l’évolution de la performance de la
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits et des emplois Conseil et contrôle de l'État Mission 15 -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Conseil et contrôle de l'État Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 <!-- tableau id=p016-t240 pages=16 lignes=AE|CP -->
 - **Titre** : ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2022
@@ -435,7 +425,6 @@ L’évolution de cet indicateur reflète l’évolution de la performance de la
 ##### MINISTRE CONCERNÉE : ÉLISABETH BORNE, PREMIÈRE MINISTRE
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Conseil d'État et autres juridictions administratives Programme n° 165 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -464,7 +453,6 @@ En dépit de ces résultats, qui peuvent être jugés satisfaisants, la situatio
 Cette progression, qui s’était élevée à 17 % dans les tribunaux et à 14 % dans les cours durant les deux dernières années (2018/2019) précédant la crise sanitaire, s’est établie en 2021, par rapport à 2020, à 14,7 % dans les tribunaux et à 12,5 % dans les cours. Ainsi, fin 2021, le niveau des entrées des tribunaux administratifs avait dépassé de près de 4,5 % celui déjà exceptionnellement élevé de l’année 2019. Au premier semestre 2022, les tribunaux administratifs ont à nouveau été confrontés à une augmentation de près de 2 %.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2023 Conseil d'État et autres juridictions administratives Présentation stratégique Programme n° 165 19 -->
 
 La Cour nationale du droit d’asile est également confrontée à une hausse importante et régulière de ses entrées. Cette hausse s’est élevée à 34 % en 2017, à 9,5 % en 2018 et à 0,7 % en 2019. La forte baisse conjoncturelle induite par la crise sanitaire en 2020 (-22 %) s’est progressivement résorbée en 2021. En effet, le niveau des entrées de l’année 2021 était supérieur de 48 % à celui de 2020 et à 15 % à celui de 2019.
 
@@ -477,7 +465,6 @@ Au titre de la prévention du contentieux, le Conseil d’État poursuit son act
 Enfin, le Conseil d’État veillera au maintien de la qualité de son activité consultative. Le Conseil d’État est en effet consulté, pour avis, par le Gouvernement sur tous les projets de loi et d’ordonnance, sur les principaux projets de décrets. En outre, depuis la révision constitutionnelle du 23 juillet 2008, à l’initiative du président d’une assemblée parlementaire, les propositions de loi déposées par les membres du Parlement peuvent également être soumises pour avis au Conseil d’État, avant leur examen en commission. Face à un volume de normes qui a doublé en 15 ans, alors que le nombre des membres du Conseil d’État est relativement stable, le Conseil d’État a su réformer ses procédures et ses méthodes de travail. Ainsi, les objectifs de maîtrise des délais d’examen des textes soumis aux sections administratives ont été atteints et largement dépassés ces dernières années, grâce à l’implication particulière de tous les membres et agents affectés à ces sections et à la montée en puissance de la section de l’administration créée en 2008. Des objectifs ambitieux ont été fixés dans ce domaine, avec un objectif maintenu de 95  % des projets ou propositions de loi et d’ordonnance examinés en moins de 2 mois en 2023.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Conseil d'État et autres juridictions administratives Programme n° 165 Présentation stratégique PLF 2023 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -502,7 +489,6 @@ Enfin, le Conseil d’État veillera au maintien de la qualité de son activité
 ##### INDICATEUR 4.1 : Proportion des textes examinés en moins de deux mois par les sections administratives du Conseil d'État
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2023 Conseil d'État et autres juridictions administratives Objectifs et indicateurs de performance Programme n° 165 21 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -547,7 +533,6 @@ Au Conseil d’État, le délai moyen constaté de jugement des affaires pour l�
 Dans les tribunaux administratifs et les cours administratives d’appel, les délais de jugement ont subi une dégradation durant l’année 2020 en raison de la crise sanitaire. L’amélioration constatée durant l’année 2021 devrait se poursuivre et le délai de jugement devrait retrouver progressivement le bon niveau de l’année 2019.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Conseil d'État et autres juridictions administratives Programme n° 165 Objectifs et indicateurs de performance PLF 2023 -->
 
 Devant la Cour nationale du droit d’asile, le délai moyen constaté a été ramené en 2021 à 7 mois et 8 jours, contre 8 mois et 8 jours en 2020, alors que le nombre d’affaires jugées est passé de 42 025 en 2020 à 68 403 en 2021. Au 30 juin 2022, le délai moyen constaté s’élevait à 6 mois et 6 jours.
 
@@ -591,7 +576,6 @@ Au Conseil d’État, la proportion d’affaires enregistrées depuis plus de 2 
 Dans les tribunaux administratifs, les effets de la crise sanitaire et l’obligation de juger en priorité les contentieux urgents des élections en 2020 et 2021 expliquent la hausse de la part des dossiers de plus de 24 mois dans le stock.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2023 Conseil d'État et autres juridictions administratives Objectifs et indicateurs de performance Programme n° 165 23 -->
 
 En 2022, malgré la forte progression du contentieux des étrangers qui, devant être jugé rapidement, entraîne des retards dans l’apurement des dossiers anciens, la part des dossiers de plus de 24 mois dans le stock global devrait être ramenée aux alentours de 9 %. Une nouvelle baisse peut être envisagée à partir de 2024.
 
@@ -635,7 +619,6 @@ Mode de calcul :
 - le taux d’annulation par le Conseil d’État des arrêts des cours administratives d’appel correspond à la part des décisions du Conseil d’État, rendues sur des pourvois en cassation dirigés contre les arrêts et ordonnances des cours administratives d’appel, donnant une satisfaction partielle ou totale au requérant.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Conseil d'État et autres juridictions administratives Programme n° 165 Objectifs et indicateurs de performance PLF 2023 -->
 
 - le taux d’annulation par le Conseil d’État des jugements des tribunaux administratifs correspond à la part des décisions du Conseil d’État, rendues sur des pourvois en cassation dirigés contre les jugements et ordonnances des tribunaux administratifs, donnant une satisfaction partielle ou totale au requérant.
 
@@ -689,7 +672,6 @@ Les données nettes désignent l’ensemble des requêtes enregistrées et trait
 L’effectif réel moyen permet de mesurer la capacité de travail réelle dont bénéficient les juridictions.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2023 Conseil d'État et autres juridictions administratives Objectifs et indicateurs de performance Programme n° 165 25 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -743,7 +725,6 @@ S’agissant du Conseil d’État, le nombre d’affaires réglées par agent de
 Pour les années suivantes, la section du contentieux maintient un objectif de 190 dossiers traités par agent de greffe, volume qui peut conjoncturellement fluctuer en fonction des séries contentieuses.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Conseil d'État et autres juridictions administratives Programme n° 165 Objectifs et indicateurs de performance PLF 2023 -->
 
 Dans les tribunaux administratifs et les cours administratives d’appel, nombre d’agents de greffe sont polyvalents et remplissent plusieurs missions, dont certaines seulement ont un caractère juridictionnel. Compte tenu de l’imbrication des fonctions, le ratio est calculé en prenant en considération l’ensemble des agents de greffe affectés dans ces juridictions, quand bien même ils n’exerceraient pas des tâches de greffe stricto sensu mais des tâches liées au fonctionnement général de la juridiction (accueil, budget, documentation, gestion des ressources humaines de proximité).
 
@@ -781,14 +762,12 @@ Mode de calcul :
 Nombre de textes examinés par les sections administratives du Conseil d’État en moins de 2 mois divisé par le nombre total de textes examinés durant l’année. Seuls les textes les plus importants sont examinés par l’Assemblée générale du Conseil d’État (art. R 123-20 du Code de justice administrative).
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2023 Conseil d'État et autres juridictions administratives Objectifs et indicateurs de performance Programme n° 165 27 -->
 
 ##### JUSTIFICATION DES CIBLES
 
 Les bons résultats obtenus les années précédentes, qui se sont traduits par une large réalisation des objectifs fixés, et la difficulté de fixer des objectifs globaux normés dans ce domaine, au regard de la grande hétérogénéité des textes examinés, a conduit à maintenir la prévision en fixant un objectif plancher de 95 % des lois et ordonnances et de 80 % des décrets examinés en moins de deux mois par les sections administratives du Conseil d’État.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Conseil d'État et autres juridictions administratives Programme n° 165 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -841,7 +820,6 @@ Les bons résultats obtenus les années précédentes, qui se sont traduits par 
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Conseil d'État et autres juridictions administratives Programme n° 165 29 -->
 
 <!-- tableau id=p029-t226 pages=29 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -894,7 +872,6 @@ Les bons résultats obtenus les années précédentes, qui se sont traduits par 
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Conseil d'État et autres juridictions administratives Programme n° 165 Justification au premier euro PLF 2023 -->
 
 ## Justification au premier euro
 
@@ -924,7 +901,6 @@ Les progressions des crédits de titre 2, au-delà de l’évolution tendanciell
 S’agissant des crédits hors titre 2, les autorisations d’engagement et crédits de paiement sont en augmentation (en AE +141,3 M€, en CP +15,1 M€ par rapport à la LFI 2022) en raison de la présence de renouvellement de baux et de la hausse des dépenses de travaux immobiliers, des dépenses d’informatique et des frais de justice du programme.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2023 Conseil d'État et autres juridictions administratives Justification au premier euro Programme n° 165 31 -->
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -961,7 +937,6 @@ En 2023, le plafond d’emplois est fixé à 4 330 ETPT. Il tient compte, d’
 Le schéma d’emplois du programme est de +41 ETP, dont 40 ETP destinés au renforcement des moyens humains des tribunaux administratifs et des cours administratives d’appel et 1 ETP parmi les membres du Conseil d’État.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Conseil d'État et autres juridictions administratives Programme n° 165 Justification au premier euro PLF 2023 -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -1014,7 +989,6 @@ Action 2  : Fonction juridictionnelle – Cours administratives d’appel
 583 ETPT seront affectés à cette fonction, soit 290 agents de greffe, 288 magistrats et 5 membres du Conseil d’État (les 9 présidents des cours administratives d’appel participent à la fonction juridictionnelle pour moitié de leur temps et à la fonction soutien imputée en action 6 pour l’autre moitié).
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2023 Conseil d'État et autres juridictions administratives Justification au premier euro Programme n° 165 33 -->
 
 Action 3  : Fonction juridictionnelle – Tribunaux administratifs
 
@@ -1064,7 +1038,6 @@ Le recensement correspond au nombre d’apprentis relevant de la juridiction adm
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Conseil d'État et autres juridictions administratives Programme n° 165 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p034-t126 pages=34 -->
 | Effectifs inclus dans le plafond d’emplois › intégralement gérés | Effectifs inclus dans le plafond d’emplois › partiellement gérés (agents en détachement entrant, en MAD sortante et PNA) | Effectifs hors plafond d’emplois › Intégralement gérés (CLD, Disponibilité, etc) | Effectifs hors plafond d’emplois › Partiellement gérés (agents en détachement sortant et en MAD entrante) |
@@ -1135,7 +1108,6 @@ Un montant de 1 M€ est prévu en 2023 au titre de l’allocation d’aide au 
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2023 Conseil d'État et autres juridictions administratives Justification au premier euro Programme n° 165 35 -->
 
 La prévision d’exécution 2022 comprend les mesures du rendez-vous salarial 2021 mises en œuvre en 2022 (augmentation des taux promus-promouvables des catégories B et C, bonification automatique d’un an d’ancienneté et modification de la grille des catégories C, prime encadrant apprenti, prime inflation, indemnités télétravail).
 
@@ -1166,7 +1138,6 @@ Le « glissement vieillesse technicité » solde prévu pour 2023 s’élève 
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Conseil d'État et autres juridictions administratives Programme n° 165 Justification au premier euro PLF 2023 -->
 
 Les coûts moyens d’entrée et de sortie sont susceptibles de faire apparaître des fluctuations significatives dues au nombre limité d’emplois du programme, aux modalités de recrutement ainsi qu’à l’exigence de mobilité qu’implique la carrière des membres du Conseil d’État et des magistrats administratifs.
 
@@ -1209,7 +1180,6 @@ Les crédits d’action sociale en faveur des membres et agents du Conseil d’�
 Toutefois, le programme « Conseil d’État et autres juridictions administratives » ne comprend pas les crédits de l’action sociale en faveur des agents de greffe des tribunaux administratifs et des cours administratives d’appel, qui relèvent statutairement du ministère de l’intérieur. Les dotations relatives à cette action sont inscrites au budget du ministère de l’intérieur.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2023 Conseil d'État et autres juridictions administratives Justification au premier euro Programme n° 165 37 -->
 
 ##### COÛTS SYNTHÉTIQUES
 
@@ -1248,7 +1218,6 @@ Le Conseil d’État a désigné son manager de l’énergie pour poursuivre la 
 L’augmentation des postes de travail due à la pénurie de composants est prise en compte pour 2022 et 2023.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Conseil d'État et autres juridictions administratives Programme n° 165 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -1282,7 +1251,6 @@ L’augmentation des postes de travail due à la pénurie de composants est pris
 Le montant prévisionnel des engagements non soldés au 31/12/2022 est évalué à 155,1  M€. Il est principalement constitué des AE couvrant, après 2022, la durée ferme des baux en cours des juridictions administratives (97  M€), les dépenses relatives à l’immobilier (14,8 M€), les opérations lancées en matière de projets informatiques (9,3 M€) et les divers engagements pluriannuels (6,5 M€).
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2023 Conseil d'État et autres juridictions administratives Justification au premier euro Programme n° 165 39 -->
 
 ### Justification par action
 
@@ -1312,7 +1280,6 @@ La section du contentieux du Conseil d’État est chargée de mettre en œuvre 
 Le président de la section du contentieux fixe, en liaison avec le vice-président du Conseil d’État, les objectifs à court et moyen terme de l’action juridictionnelle du Conseil d’État. Il contrôle la réalisation de ces objectifs, grâce au suivi d’indicateurs de résultats préalablement définis.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Conseil d'État et autres juridictions administratives Programme n° 165 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p040-t156 pages=40 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1352,7 +1319,6 @@ Elles sont présidées par un conseiller d’État et sont composées de présid
 Les magistrats sont assistés par des agents de greffe qui assurent notamment la transmission des mémoires et pièces entre les parties et la notification des décisions rendues.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2023 Conseil d'État et autres juridictions administratives Justification au premier euro Programme n° 165 41 -->
 
 <!-- tableau id=p041-t156 pages=41 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1388,7 +1354,6 @@ Les tribunaux administratifs sont organisés et se prononcent conformément aux 
 Ils sont composés d’un président, de présidents de chambre, de premiers conseillers et de conseillers qui exercent les fonctions de rapporteur ou de rapporteur public. Les magistrats sont assistés par des agents de greffe qui assurent notamment la transmission des mémoires et pièces entre les parties et la notification des décisions rendues.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Conseil d'État et autres juridictions administratives Programme n° 165 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p042-t156 pages=42 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1428,7 +1393,6 @@ Les textes les plus importants, notamment la plupart des projets de loi et des p
 Les cours administratives d’appel et les tribunaux administratifs sont également investis d’une fonction consultative. Ils peuvent, en effet, être saisis de demandes d’avis par les préfets.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2023 Conseil d'État et autres juridictions administratives Justification au premier euro Programme n° 165 43 -->
 
 <!-- tableau id=p043-t193 pages=43 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1470,7 +1434,6 @@ Cette action comprend également les tribunaux interrégionaux de la tarificatio
 Elle intègre enfin les magistrats administratifs affectés à la commission du contentieux du stationnement payant (CCSP).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Conseil d'État et autres juridictions administratives Programme n° 165 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p044-t156 pages=44 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1517,7 +1480,6 @@ L’action 6 comprend les dépenses de personnel non affectées directement à u
 Les dépenses de fonctionnement (titre 3) comprennent les dépenses de frais de justice (sous-action 06-01) et les autres dépenses de fonctionnement (sous-action 06-02), tandis que les dépenses d’investissement (titre 5) correspondent aux immobilisations corporelles (travaux immobiliers) et incorporelles (projets informatiques).
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2023 Conseil d'État et autres juridictions administratives Justification au premier euro Programme n° 165 45 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -1557,7 +1519,6 @@ Le montant prévisionnel 2023 de ces dépenses s’élève à 52 M€ en AE et 
 - en matière d’investissement immobilier (46,60 M€ d’AE et 29,75 M€ de CP), les opérations nécessaires à la mise en accessibilité, à la mise aux normes techniques et à la sûreté des bâtiments de la juridiction administrative. Les opérations majeures concernent le relogement de la CNDA et du TA de Montreuil, la poursuite des travaux de restructuration du tribunal administratif de Paris, la restructuration du rez-de-chaussée de l’aile Colette et la rénovation de la cour de l’horloge du Palais-Royal, le lancement du projet de relogement du site hébergeant les services du secrétariat général, la réhabilitation et restructuration du TA de Nîmes, le lancement des projets de relogement du TA de Guyane et de la CAA de Versailles.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Conseil d'État et autres juridictions administratives Programme n° 165 Justification au premier euro PLF 2023 -->
 
 - en matière d’équipement et de transports (0,87 M€ d’AE et 0,72 M€ de CP), l’achat de matériels divers et de véhicules.
 
@@ -1607,7 +1568,6 @@ Les enjeux actuels de la Cour sont doubles :
 ##### MINISTRE CONCERNÉE : ÉLISABETH BORNE, PREMIÈRE MINISTRE
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Conseil économique, social et environnemental Programme n° 126 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1640,7 +1600,6 @@ Dans la continuité des travaux déjà engagés et conformément à la volonté 
 ##### INDICATEUR 3.1 : Interagir avec les territoires
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Conseil économique, social et environnemental Programme n° 126 49 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1680,7 +1639,6 @@ Le sous-indicateur 1.1.4 Visibilité du CESE à travers la presse, les réseaux 
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Conseil économique, social et environnemental Programme n° 126 Objectifs et indicateurs de performance PLF 2023 -->
 
 Précisions méthodologiques
 
@@ -1719,7 +1677,6 @@ Ce sous-indicateur, suivi par la direction administrative et financière, témoi
 Toutefois, il convient de noter que les déplacements des membres ultra-marins emportent un impact conséquent sur le bilan.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Conseil économique, social et environnemental Programme n° 126 51 -->
 
 ##### Sous-indicateur 2.1.2 Bilan carbone du bâtiment
 
@@ -1761,7 +1718,6 @@ Le sous-indicateur 3.1.1 Pourcentage de formations de travail associant des repr
 Il consiste à répertorier la participation des représentants territoriaux des instances consultatives créées auprès des collectivités territoriales ou de leurs groupements » (art. 12 de l’ordonnance organique du 29 décembre 1958 ; art. 26 du règlement intérieur du CESE) au regard du nombre total de formation de travail.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Conseil économique, social et environnemental Programme n° 126 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -1788,7 +1744,6 @@ Source : CESE.
 Cet indicateur a vocation à traduire la volonté politique de certaines collectivités qui souhaitent s’engager dans les travaux de l’institution. L’ensemble des instances consultatives placées auprès des collectivités locales est ainsi visé (conseil de développement, CESER, etc.). L’indicateur se verra doté d’une cible annuelle à la hausse.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Conseil économique, social et environnemental Programme n° 126 53 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1833,7 +1788,6 @@ Cet indicateur a vocation à traduire la volonté politique de certaines collect
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Conseil économique, social et environnemental Programme n° 126 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p054-t226 pages=54 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -1876,7 +1830,6 @@ Cet indicateur a vocation à traduire la volonté politique de certaines collect
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2023 Conseil économique, social et environnemental Justification au premier euro Programme n° 126 55 -->
 
 ## Justification au premier euro
 
@@ -1915,7 +1868,6 @@ En 2023, un emploi de catégorie A+ augmente la dotation du CESE.
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Conseil économique, social et environnemental Programme n° 126 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p056-t150 pages=56 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -1966,7 +1918,6 @@ En 2023, un emploi de catégorie A+ augmente la dotation du CESE.
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2023 Conseil économique, social et environnemental Justification au premier euro Programme n° 126 57 -->
 
 ##### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
@@ -2016,7 +1967,6 @@ Enfin la gestion des conseillers (paiement des indemnités, de la retraite, suiv
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Conseil économique, social et environnemental Programme n° 126 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p058-t176 pages=58 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -2066,7 +2016,6 @@ Le GVT positif représente 0,20 % de la masse salariale.
 Le GVT solde représente 0.13 % de la masse salariale.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2023 Conseil économique, social et environnemental Justification au premier euro Programme n° 126 59 -->
 
 <!-- tableau id=p059-t136 pages=59 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -2112,7 +2061,6 @@ Dans certaines catégories (catégories A et contractuels), les coûts d’entr�
 La ligne « Autres » correspond à diverses dépenses d’action sociale (bourses d’études, chèques cadeaux de Noël, médecine de prévention).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Conseil économique, social et environnemental Programme n° 126 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -2144,7 +2092,6 @@ La ligne « Autres » correspond à diverses dépenses d’action sociale (bou
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2023 Conseil économique, social et environnemental Justification au premier euro Programme n° 126 61 -->
 
 ### Justification par action
 
@@ -2207,7 +2154,6 @@ La ligne « Autres » correspond à diverses dépenses d’action sociale (bou
 ##### MINISTRE CONCERNÉE : ÉLISABETH BORNE, PREMIÈRE MINISTRE
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Cour des comptes et autres juridictions financières Programme n° 164 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -2244,7 +2190,6 @@ Outre les dépenses indispensables à la réalisation de leurs missions traditio
 - la création d’une responsabilité commune des gestionnaires publics : l’ordonnance n° 2022408 du 23 mars 2022 crée un régime unifié de responsabilité des ordonnateurs et des comptables publics. La réforme met fin à la responsabilité personnelle et pécuniaire des comptables publics et redéfinit les infractions actuellement poursuivies devant la CDBF (qui n’existera plus au 1er janvier 2023). Le juge financier ne jugera non plus les comptes mais directement les auteurs des fautes financières les plus graves, qu’ils soient ordonnateurs ou comptables publics. Les affaires seront portées en première instance devant la chambre du contentieux de la Cour des comptes, en appel devant la Cour d’appel financière et le Conseil d’État restera juge de cassation.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2023 Cour des comptes et autres juridictions financières Présentation stratégique Programme n° 164 65 -->
 
 - le transfert des crédits du programme 340 au sein du programme 164 : l’article 30 de la loi organique du 28 décembre 2021 relative à la modernisation de la gestion des finances publiques a abrogé l’article 22 de la loi organique du 17 décembre 2012 relative à la programmation et à la gouvernance des finances publiques. Cet article concernait la création du programme spécifique au Haut Conseil des Finances publiques au sein de la mission Conseil et contrôle de l’État. Cette abrogation permet donc la suppression du programme 340 et le transfert de ses crédits au sein du programme 164, opération souhaitée par le responsable des programmes. Les crédits et activités du Haut Conseil des finances publiques seront suivis au sein d’une nouvelle action créée sur le programme 164, l’action 28 – Gouvernance des finances publiques.
 
@@ -2279,7 +2224,6 @@ Les besoins nouveaux concernent majoritairement le financement en titre 2 de la 
 ##### INDICATEUR 5.1 : Délais de jugement
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Cour des comptes et autres juridictions financières Programme n° 164 Objectifs et indicateurs de performance PLF 2023 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2322,7 +2266,6 @@ Source des données  : Cour des comptes (première et sixième chambres)
 Mode de calcul  : L’indicateur est constitué par la recension des observations d’audit formulées sur les comptes de l’année n dans l’acte de certification des comptes de l’État et dans le rapport de certification des comptes du régime général de sécurité sociale, publiés lors de l’année n+1. Avant 2021, l’indicateur portait sur les « constats d’audit » dont le nombre n’est pas directement comparable à celui des observations d’audit.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2023 Cour des comptes et autres juridictions financières Objectifs et indicateurs de performance Programme n° 164 67 -->
 
 À compter de l’exercice 2020, la Cour des comptes a certifié pour la première fois, en application de l’article 25 de la loi de financement de la sécurité sociale pour 2020, les comptes annuels du conseil de la protection sociale des travailleurs indépendants (CPSTI) et les comptes de chacun des deux régimes qui relèvent de ce conseil (retraite complémentaire et invalidité-décès).
 
@@ -2353,7 +2296,6 @@ Pour ce qui concerne le périmètre de certification antérieur à 2021 (activit
 Du fait du changement d’indicateur, la prévision porte dorénavant sur le nombre d’anomalies significatives et d’insuffisances d’éléments probants relevés par la Cour. La prévision pour 2022 et la cible pour 2023 sont révisées de ce fait.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Cour des comptes et autres juridictions financières Programme n° 164 Objectifs et indicateurs de performance PLF 2023 -->
 
 S’agissant du régime général de sécurité sociale et du CPSTI, ces prévision et cible s’inscrivent dans le scénario d’une reprise progressive de la trajectoire de levée des désaccords sur les comptes et des limitations à l’audit. À titre principal, la levée des désaccords est tributaire de la bonne application du principe de séparation des exercices comptables, notamment aux opérations issues de mesures nouvelles relatives au financement de la sécurité sociale. La réunion d’éléments suffisamment probants dépend en particulier d’une fiabilisation accrue des enregistrements comptables issus d’estimations et d’une efficacité accrue du contrôle interne, attestée par des mesures fiables des risques financiers résiduels (après contrôle interne), dans la maîtrise des risques d’erreur qui affectent la correcte représentation des droits et obligations des entités de sécurité sociale à l’égard des principaux tiers à ces dernières (cotisants, assurés et allocataires, professionnels et établissements de santé en tiers payant). Les évolutions apportées aux dispositifs de contrôle interne, le renforcement des contrôles automatisés et le développement des échanges de données numérisées pour le recouvrement des prélèvements sociaux et le paiement des prestations pourraient y contribuer.
 
@@ -2394,7 +2336,6 @@ Mode de calcul : Le taux est constitué par le rapport entre :
 En 2020, les juridictions financières, Cour des comptes comme CRTC, ont fait le choix de ne pas mener la campagne annuelle de suivi des recommandations compte tenu de la crise sanitaire qui mobilisait fortement les administrations et du report des élections municipales, les nouveaux exécutifs des communes n’étant pas encore en mesure de transmettre aux CRTC les documents prévus par la loi. La campagne 2020 a donc été menée parallèlement à la campagne annuelle de 2021. Le suivi des recommandations a ainsi porté sur deux exercices, à savoir les recommandations émises par la Cour en 2017 et en 2018, d’une part, et celles émises par les CRTC en 2019 et 2020, d’autre part. Cette procédure a permis de garantir la continuité de l’indicateur et de son suivi.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2023 Cour des comptes et autres juridictions financières Objectifs et indicateurs de performance Programme n° 164 69 -->
 
 La cible 2023 est maintenue à 75 %, ce taux représentant un juste équilibre entre des recommandations trop peu ambitieuses (systématiquement mises en œuvre) et des recommandations non pertinentes (difficiles à appliquer).
 
@@ -2434,7 +2375,6 @@ Ainsi, les cibles 2023 et 2024 sont fixées pour les Chambres régionales et te
 Ces cibles sont des étapes qui devraient aboutir à un délai moyen commun de 8 mois en 2025.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Cour des comptes et autres juridictions financières Programme n° 164 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### OBJECTIF 3 – Assister les pouvoirs publics
 
@@ -2474,7 +2414,6 @@ Concernant la Cour des comptes, les rapports « obligatoires » ont tous été
 Soucieux de contribuer à la qualité de l’élaboration des projets de textes financiers (lois de finances, lois de programmation des finances publiques, programmes de stabilité) le Haut Conseil s’organise pour rendre systématiquement ses avis dans les délais prévus par la loi. Initialement prévus par la loi organique su 17 décembre 2012, les délais sont fixés à partir de 2022 dans l’article 30 de la loi organique n° 2021-1836 du 28 décembre 2021 relative à la modernisation de la gestion des finances publiques. Les avis sont systématiquement rendus en amont de la présentation des projets de texte en conseil des ministres.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2023 Cour des comptes et autres juridictions financières Objectifs et indicateurs de performance Programme n° 164 71 -->
 
 #### INDICATEUR
 
@@ -2518,7 +2457,6 @@ La réalisation de cet objectif est mesurée par l’indicateur 4.1 sur les re
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Cour des comptes et autres juridictions financières Programme n° 164 Objectifs et indicateurs de performance PLF 2023 -->
 
 Précisions méthodologiques
 
@@ -2563,7 +2501,6 @@ Source des données  : Cour des comptes (7ème chambre)
 Mode de calcul  : Le délai est calculé en mois en faisant la moyenne entre la date de saisine de la chambre du contentieux de la Cour des comptes et la date de notification de l’arrêt pour l’ensemble des dossiers traités dans l’année concernée.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2023 Cour des comptes et autres juridictions financières Objectifs et indicateurs de performance Programme n° 164 73 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -2588,7 +2525,6 @@ Par ailleurs, le nombre respectif de procédures en cours qui seront transfér�
 Compte tenu de ces incertitudes et du fait que le nouveau régime de responsabilité sera, par son orientation répressive et par les procédures qui en découlent, plus proche de celui mis en œuvre par la CDBF que de celui que connaissaient la Cour des comptes et les CRC, il paraît prudent de prévoir un délai moyen intermédiaire de jugement de 20 mois pour l’année 2023. Au-delà de 2023, le maintien d’un objectif de délai moyen de jugement de 18 à 20 mois pour la Cour des comptes représenterait, conformément à l’un des objectifs de la réforme, une amélioration très sensible par rapport à celui enregistré par la CDBF.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Cour des comptes et autres juridictions financières Programme n° 164 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -2645,7 +2581,6 @@ Compte tenu de ces incertitudes et du fait que le nouveau régime de responsabil
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Cour des comptes et autres juridictions financières Programme n° 164 75 -->
 
 <!-- tableau id=p075-t226 pages=75 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -2675,7 +2610,6 @@ Compte tenu de ces incertitudes et du fait que le nouveau régime de responsabil
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Cour des comptes et autres juridictions financières Programme n° 164 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p076-t222 pages=76 lignes="LFI 2022|PLF 2023" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
@@ -2709,7 +2643,6 @@ Compte tenu de ces incertitudes et du fait que le nouveau régime de responsabil
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2023 Cour des comptes et autres juridictions financières Justification au premier euro Programme n° 164 77 -->
 
 ## Justification au premier euro
 
@@ -2747,7 +2680,6 @@ Compte tenu de ces incertitudes et du fait que le nouveau régime de responsabil
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Cour des comptes et autres juridictions financières Programme n° 164 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p078-t150 pages=78 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -2803,7 +2735,6 @@ Il est prévu 67 départs à la retraite, qui se décomposent comme suit :
 - 4 agents de catégorie C.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2023 Cour des comptes et autres juridictions financières Justification au premier euro Programme n° 164 79 -->
 
 ##### Autres départs définitifs
 
@@ -2857,7 +2788,6 @@ La prévision intègre également le retour de 30 magistrats (réintégration ap
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Cour des comptes et autres juridictions financières Programme n° 164 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p080-t128 pages=80 -->
 - **Unité** : (en ETP)
@@ -2916,7 +2846,6 @@ Nombre d’apprentis pour l’année scolaire 2022-2023 : 6 (4 recrutements fi
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2023 Cour des comptes et autres juridictions financières Justification au premier euro Programme n° 164 81 -->
 
 Le montant de la contribution employeur au compte d’affectation spéciale pensions est de 53,65  M€ dont 53,26 M€ au titre des personnels civils (taux de 74,6 %) et 0,39 M€ au titre des personnels militaires (taux de 126,07 %).
 
@@ -2962,7 +2891,6 @@ Le socle d’exécution 2022 retraitée comprend l’exécution du programme 340
 La ligne « Débasage de dépenses au profil atypique » correspond, au titre de l’exercice 2022, aux dépenses d’indemnisation des jours de congés non pris épargnés sur des comptes épargne temps (CET), aux dépenses liées à la garantie individuelle du pouvoir d’achat (GIPA), aux mesures d’accompagnement des restructurations au titre des réformes de 2012-2013 (décret n° 2012-255 du 23 février 2012 relatif au siège et au ressort des CRC) et de 2015 (loi n° 2015-29 du 16 janvier 2015 relative à la délimitation des régions, aux élections régionales et départementales et modifiant le calendrier électoral). La ligne « Autres » de la rubrique « Débasage de dépenses au profil atypique » (1,22 M€) comprend le remboursement, au profit du programme 164, des rémunérations des agents mis à disposition à l’extérieur des juridictions financières (1,78 M€), des dépenses sur fonds de concours financées par le fonds pour l’insertion des personnes handicapées dans la fonction publique (0,06 M€) et une marge de -0,5 M€ au titre d’une provision dans le cas de retours de personnels de disponibilité ou de détachement.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Cour des comptes et autres juridictions financières Programme n° 164 Justification au premier euro PLF 2023 -->
 
 La rubrique « Rebasage de dépenses au profil atypique – hors GIPA » réintègre, au titre de l’exercice 2023, les dépenses prévisionnelles d’indemnisation des jours de congé non pris déposés sur les comptes « épargne-temps » (CET) pour 0,54 M€ et les mesures prévisionnelles d’accompagnement des restructurations pour 0,08 M€. La ligne « Autres » correspond notamment à la prévision de remboursement des rémunérations des agents mis à disposition (-0.86 M€) et comprend 0,5 M€ pour les retours de personnels de disponibilité ou de détachement.
 
@@ -3003,7 +2931,6 @@ Les coûts moyens d’entrée et de sortie peuvent connaître des évolutions si
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2023 Cour des comptes et autres juridictions financières Justification au premier euro Programme n° 164 83 -->
 
 Dans le cadre de la mise en place du nouveau corps des administrateurs de l’État, et afin d’harmoniser les rémunérations des différents corps des hauts fonctionnaires, plusieurs revalorisations indemnitaires sont prévues, notamment pour les magistrats des chambres régionales. Une ouverture de crédits de 3,8 M€ a été votée dans la loi n° 2022-1157 du 16 août 2022 de finances rectificative pour 2022 afin d’assurer, à compter du 1er février 2022, la revalorisation indemnitaire des conseillers de chambres régionales et territoriales des comptes (CRTC) de 1 er et 2e grade ainsi que le grade de présidents de section de CRTC, pour les auditeurs de la Cour et pour les 90 conseillers référendaires en service extraordinaire. Les crédits inscrits en 2023 sur cette mesure catégorielle correspondent à son extension sur une année pleine.
 
@@ -3034,7 +2961,6 @@ L’action sociale mise en œuvre dans les juridictions financières couvre nota
 - la médecine de prévention.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Cour des comptes et autres juridictions financières Programme n° 164 Justification au premier euro PLF 2023 -->
 
 ##### COÛTS SYNTHÉTIQUES
 
@@ -3077,7 +3003,6 @@ Il s’agit des surfaces consolidées de la Cour des comptes et des chambres ré
 Les prévisions qui sont déclinées ci-après, sur l’occupation et l’entretien lourd, sont notamment issues du nouveau schéma pluriannuel de stratégie immobilière (SPSI) des juridictions financières (JF) qui couvre la période 2019-2023.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2023 Cour des comptes et autres juridictions financières Justification au premier euro Programme n° 164 85 -->
 
 Sur l’occupation :
 
@@ -3100,7 +3025,6 @@ Le coût des travaux structurants (ligne 12) correspond aux prévisions de mobil
 Sur le programme 164, l’exercice 2023 sera essentiellement dédié à l’exécution des travaux de réaménagement des salles 1/2/3 saint-honoré du Palais Cambon.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Cour des comptes et autres juridictions financières Programme n° 164 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -3138,7 +3062,6 @@ Sur le programme 164, l’exercice 2023 sera essentiellement dédié à l’exé
 Le montant des engagements sur années antérieures non couverts par des paiements au 31 décembre 2021  s’élève à 24,1 M€ (ce montant retraite un volume de 1,1 M€ d’engagements qui ne seront pas couverts par des CP en raison de prestations devenues sans objet ou dont la réalisation est inférieure à l’estimation initiale). Le montant prévisionnel des engagements non couverts par des paiements au 31 décembre 2022 est estimé à 23,4 M€, répartis selon les briques présentées dans le tableau ci-après.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2023 Cour des comptes et autres juridictions financières Justification au premier euro Programme n° 164 87 -->
 
 <!-- tableau id=p087-t119 pages=87 -->
 |  | Reste à payer au 31/12/2021 | EJ 2022 | CP 2022 | Reste à payer au 31/12/2022 |
@@ -3166,7 +3089,6 @@ La couverture des engagements 2023 nécessite un montant de 18,9 M€ en CP d�
 Total 28 159 926 9 223 989 18 906 447 67 %
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Cour des comptes et autres juridictions financières Programme n° 164 Justification au premier euro PLF 2023 -->
 
 ### Justification par action
 
@@ -3208,7 +3130,6 @@ Par ailleurs, la Cour des comptes exerce les fonctions de commissaire aux compte
 Le montant des crédits de fonctionnement inscrits sur l’action 21 (0,4 M€ en AE et CP) correspond aux dépenses liées aux marchés d’expertise pour la certification des comptes de l’État et du régime général de la sécurité sociale, ainsi que pour l’expérimentation de la certification des comptes locaux.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2023 Cour des comptes et autres juridictions financières Justification au premier euro Programme n° 164 89 -->
 
 Les autres crédits de fonctionnement ainsi que les crédits d’investissement du programme sont intégralement affectés à l’action 27.
 
@@ -3244,7 +3165,6 @@ Pour leur part, les chambres régionales et territoriales des comptes rendent de
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Cour des comptes et autres juridictions financières Programme n° 164 Justification au premier euro PLF 2023 -->
 
 #### ACTION (27,5 %)
 
@@ -3291,7 +3211,6 @@ La Cour évalue les politiques publiques en en appréciant notamment l’efficie
 Cette mission se développe dans le cadre du projet stratégique « JF 2025 ».
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2023 Cour des comptes et autres juridictions financières Justification au premier euro Programme n° 164 91 -->
 
 Par ailleurs, le décret n° 2022-787 du 6 mai 2022 relatif aux modalités de fonctionnement de la Commission d’évaluation de l’aide publique au développement a placé sous l’égide de la Cour des comptes cette nouvelle institution. La commission occupe des locaux mis à sa disposition par la Cour des comptes et des crédits en titre 2 ont été affectés au programme pour 2 M€ afin de couvrir les indemnités versées aux membres du collège des experts et aux personnes associées aux travaux de la commission et les rémunérations des membres du secrétariat et des rapporteurs et experts mandatés par le secrétariat. Les frais de fonctionnement et de déplacements de la commission sont quant à eux suivis sur l’action 27 du programme 164.
 
@@ -3325,7 +3244,6 @@ Les travaux des chambres régionales et territoriales des comptes sont égalemen
 L’action recouvre aujourd’hui l’activité de publication (pilotée par la rapporteure générale du comité des rapports publics et des programmes et la direction de la communication), ainsi que l’activité de représentation de la Cour et des chambres régionales et territoriales des comptes, assurée par le Premier président, le Procureur général, les présidents de chambre, les présidents de chambre régionale et territoriale ou les autres magistrats qui y concourent.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Cour des comptes et autres juridictions financières Programme n° 164 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p092-t156 pages=92 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3367,7 +3285,6 @@ Le premier est la suppression du régime de responsabilité personnelle et pécu
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2023 Cour des comptes et autres juridictions financières Justification au premier euro Programme n° 164 93 -->
 
 #### ACTION (23,4 %)
 
@@ -3408,7 +3325,6 @@ Pour les chambres régionales et territoriales des comptes, la même distinction
 Les crédits de fonctionnement inscrits sur l’action 27 recouvrent quatre types principaux de dépenses correspondant à l’ensemble des dépenses liées à l’activité de la Cour et des chambres régionales et territoriales des comptes. Ces dépenses n’intègrent pas cependant les crédits de fonctionnement inscrits à l’action 21. Les crédits de fonctionnement s’élèvent à 26,89 M€ en AE et 26,94 M€ en CP et intègrent les 1,5 M€ en AE et CP obtenus pour le financement du fonctionnement de la commission d’évaluation de l’aide publique au développement.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Cour des comptes et autres juridictions financières Programme n° 164 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p094-t146 pages=94 -->
 - **Titre** : La prévision de consommation des crédits de fonctionnement inscrits sur cette action est la suivante :
@@ -3449,7 +3365,6 @@ Les dépenses se déclinent en deux postes principaux :
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2023 Cour des comptes et autres juridictions financières Justification au premier euro Programme n° 164 95 -->
 
 ##### Dépenses de fonctionnement courant de la Cour et des chambres régionales et territoriales des comptes : 8,23 M€ en AE et 8,09 M€ en CP
 
@@ -3490,7 +3405,6 @@ Frais de déplacements temporaires : 2 053 200 € en AE et CP
 Les déplacements des agents sont consubstantiels aux missions des juridictions financières du fait particulièrement de la mission de contrôle des comptes qui impose des vérifications sur pièces et places. Des déplacements auprès des collectivités territoriales retenues sont également organisés dans le cadre de l’expérimentation relative à la certification des comptes locaux. En outre, les actions internationales de la Cour (soutien à une bonne gouvernance des finances publiques comme appui à la démocratie) impliquent également la tenue de missions spécifiques.  Enfin, des frais de déplacement sont prévus pour les missions spécifiques menées par la Commission d’évaluation de l’aide publique au développement.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Cour des comptes et autres juridictions financières Programme n° 164 Justification au premier euro PLF 2023 -->
 
 Dépenses de communication : 107 000 € en AE et CP
 
@@ -3533,7 +3447,6 @@ Les dépenses informatiques s’inscrivent dans un contexte de développement de
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2023 Cour des comptes et autres juridictions financières Justification au premier euro Programme n° 164 97 -->
 
 ##### Dépenses liées à la gestion des personnels : 2,80 M€ en AE et CP
 
@@ -3576,7 +3489,6 @@ Les crédits d’intervention inscrits sur l’action 27 s’élèvent pour 2023
 - le versement du prix de thèse de la Cour des comptes destiné à récompenser les travaux qui contribuent à la meilleure compréhension, au renouvellement de l’approche théorique et au développement de propositions innovantes dans le champ de la gestion et des finances publiques.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Cour des comptes et autres juridictions financières Programme n° 164 Justification au premier euro PLF 2023 -->
 
 #### ACTION (0,5 %)
 

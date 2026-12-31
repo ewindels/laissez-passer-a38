@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -69,7 +68,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Pouvoirs publics
 
@@ -80,7 +78,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 Récapitulation des crédits 8
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Pouvoirs publics PLF 2020 -->
 
 Mission RÉCAPITULATION DES CRÉDITS
 
@@ -114,7 +111,6 @@ Mission RÉCAPITULATION DES CRÉDITS
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2020 RÉCAPITULATION DES CRÉDITS Pouvoirs publics 9 -->
 
 Mission
 
@@ -148,7 +144,6 @@ Mission
 ### PRÉSIDENCE DE LA RÉPUBLIQUE
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Présidence de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2020 -->
 
 Les dispositions de l'article 115 de la loi n° 2001-1275 du 28 décembre 2001 de finances pour 2002 prévoient que la présidence de la République produit un document budgétaire destiné à l'information du Parlement.
 
@@ -181,7 +176,6 @@ Les crédits nécessaires, dont le détail vous est présenté infra, ont été 
 [^1]: 1 La loi de finances initiale 2008 et l’amendement article 33, Etat B, Mission « Pouvoirs Publics » qui expose le mécanisme de remboursement à leur ministère d’origine des rémunérations des personnels mis à disposition auprès de la présidence de la République dans le cadre de convention.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2020 ÉLÉMENTS RELATIFS AUX DOTATIONS Présidence de la République 13 -->
 
 Le montant de la dotation sollicitée dans le cadre de l’annexe au projet de loi de finances initiale pour 2020 est porté à 105,316 M€ et composé :
 
@@ -194,7 +188,6 @@ Le montant de la dotation sollicitée dans le cadre de l’annexe au projet de l
 *        *      *
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Présidence de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2020 -->
 
 <!-- tableau id=p014-t140 pages=14 -->
 - **Titre** : Présentation du budget 2020
@@ -238,7 +231,6 @@ Le montant de la dotation sollicitée dans le cadre de l’annexe au projet de l
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2020 ÉLÉMENTS RELATIFS AUX DOTATIONS Présidence de la République 15 -->
 
 ### DÉPENSES
 
@@ -270,7 +262,6 @@ Présentées à périmètre actualisé (c’est-à-dire intégrant la totalité 
 Les prévisions pour 2020 sont basées sur une stricte maîtrise des effectifs et de la politique salariale. Le dialogue de gestion, porté par la DRM, se traduira par des revues des effectifs, menées au dernier trimestre pour assurer la meilleure adéquation possible des besoins aux missions et identifier les marges de manœuvre qui permettront de compenser l’effet mécanique de la progression du GVT.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Présidence de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2020 -->
 
 ### FONCTIONNEMENT (15 843 170 € EN AE ET 15 753 170 € EN CP)
 
@@ -303,7 +294,6 @@ Ce poste de dépenses étant étroitement lié à l’activité diplomatique et 
 La dotation consacrée aux investissements s’établit à 7,4 M€ en AE et 7,6 M€ en CP (5,1 M€ en 2018 en AE) afin d’accompagner le plan de transformation. L’effort, qui se traduit par un prélèvement sur trésorerie de 4 M€, portera sur la modernisation des infrastructures et équipements informatiques, numériques et audiovisuels, la poursuite de la mise en œuvre d’un schéma directeur immobilier et la mise à niveau de dispositifs et d’équipements de sécurité.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2020 ÉLÉMENTS RELATIFS AUX DOTATIONS Présidence de la République 17 -->
 
 Cet effort d’investissement sera maintenu en 2021 et 2022 en veillant toutefois à une diminution progressive du prélèvement sur la trésorerie (2,5 M€ en 2021 et 1 M€ en 2022).
 
@@ -356,7 +346,6 @@ L’ensemble des dépenses prévisionnelles d’investissement vise à maintenir
 La création de la DSPR se traduit par un abondement des crédits d’investissement de 0,8 M€.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Présidence de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2020 -->
 
 ### LA COMMUNICATION NUMÉRIQUE (440 K€)
 
@@ -403,7 +392,6 @@ Cette dotation, renforcée des recettes propres de la présidence de la Républi
 Cet effort sera maintenu en 2021 et 2022 tout en réduisant progressivement le prélèvement sur trésorerie, via une meilleure maîtrise de la dépense dans le cadre de la mise en œuvre du plan de transformation.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2020 ÉLÉMENTS RELATIFS AUX DOTATIONS Présidence de la République 19 -->
 
 ### Présentation du schéma directeur immobilier de la présidence de la République 2019-2022
 
@@ -450,7 +438,6 @@ Fort de ces constats et soucieux de permettre à l’Opérateur du patrimoine et
 [^2]: 2 Rapport n° S2017-1573 du 11 mai 2017.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Présidence de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2020 -->
 
 La première porte sur l’aménagement du site de l’Alma (11 quai Branly – 75007 Paris) qui a vocation à accueillir, au cours de l’été 2020, la nouvelle direction des ressources et de la modernisation regroupant l’ensemble des services support (ressources humaines et action sociale ; informatique, réseaux et numérique ; achats et finances ; patrimoine ; mission archives et mémoire). Le site sera également réaménagé pour améliorer les conditions de travail de l’un des services de la direction de la communication qui regroupe les équipes de la correspondance présidentielle et du standard téléphonique (soit plus de 80 collaborateurs). Cette phase est réalisée sous maîtrise d’ouvrage de la présidence avec le concours de l’architecte en chef des monuments historiques (maître d’œuvre). Les marchés de travaux associés ont été notifiés en début d’année 2019 et ce chantier est désormais dans sa phase active. Le site répondra à toutes les normes en vigueur, accueillera au total près de 150 collaborateurs 3, avec un restaurant administratif (qui aura pour effet de limiter les trajets quotidiens en bus et conférera plus de liberté pour le déjeuner des agents) et se présentera comme un site exemplaire (PSH, RSO, QVT, etc.). Cela contribuera à un rééquilibrage fonctionnel et géographique des services de la présidence au profit du site de l’Alma.
 
@@ -471,7 +458,6 @@ L’opération globale est ainsi réalisée en autofinancement, sans avoir recou
 [^3]: 3 DIRCOM/SCD, DRM/SRHAS, DRM/SPAT, DRM/SIRN, DRM/SAF, DSPR/SPSI, amélioration des conditions de vie des gardes républicains.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2020 ÉLÉMENTS RELATIFS AUX DOTATIONS Présidence de la République 21 -->
 
 Cette 2nde phase comportera :
 
@@ -502,7 +488,6 @@ Au-delà de ces travaux fonctionnels et techniques, l’enveloppe financière se
 ### ASSEMBLÉES PARLEMENTAIRES
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2020 -->
 
 Les Questeurs de l’Assemblée nationale et du Sénat, réunis le 10 juillet 2019 en Commission commune, sous la présidence de M. Christian Babusiaux, président de chambre honoraire à la Cour des comptes, ont arrêté les crédits nécessaires au fonctionnement des Assemblées parlementaires et des chaînes parlementaires à inscrire dans le projet de loi de finances pour 2020, respectivement à :
 
@@ -535,7 +520,6 @@ Les nomenclatures budgétaires (contenu des différentes lignes de compte) peuve
 S’agissant des dotations destinées aux deux chaînes télévisuelles La Chaîne parlementaire-Assemblée nationale (LCP-AN) et Public Sénat, en application de l’article 45-2 de la loi du 30 septembre 1986 relative à la liberté de communication, « chaque société de programme conclut annuellement avec l’Assemblée dont elle relève une convention précisant les modalités d’exécution de sa mission, ainsi que le montant de la participation financière dont elle est dotée par cette Assemblée ».
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2020 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 25 -->
 
 Dans les faits, les crédits destinés aux deux chaînes font aujourd’hui l’objet, en loi de finances, d’une dotation distincte des dotations affectées à chaque assemblée. Les dotations au titre des chaînes sont cependant bien versées par l’État à chacune des assemblées. Leur reversement aux chaînes est ensuite inscrit en charges dans les comptes des assemblées.
 
@@ -546,7 +530,6 @@ Pour l’année 2020, les deux Assemblées ont décidé, pour la neuvième anné
 Elles ont également dû prévoir, comme lors des exercices antérieurs, de couvrir les besoins de trésorerie supplémentaires liés à leur résultat budgétaire par prélèvement sur leurs disponibilités.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2020 -->
 
 ## ASSEMBLÉE NATIONALE
 
@@ -593,7 +576,6 @@ Compte tenu de produits divers qui seraient en baisse sensible (1 763 800 €, 5
 [^4]: 4 Le budget présenté par la Commission pour 2019 présentait un résultat budgétaire prévisionnel négatif de 46 945 279 €. Postérieurement au rapport de la Commission, le résultat prévisionnel a été légèrement dégradé pour arriver à un déficit de 47 066 279 €, du fait d’une augmentation de 121 000 € des dépenses de fonctionnement.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2020 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 27 -->
 
 ### CHARGES
 
@@ -618,7 +600,6 @@ Graphique n° 2 : Dépenses de l’Assemblée nationale en budget initial et e
 Source : Commission commune des crédits de l’Assemblée nationale et du Sénat
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2020 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -651,7 +632,6 @@ Enfin, l’économie de 3 515 500 € de budget à budget sur le poste « autres
 [^5]: 5 A partir de 2020, les dépenses de la délégation au renseignement sont à la charge de l’Assemblée nationale et non plus du Gouvernement.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2020 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 29 -->
 
 ### CHARGES DE PERSONNEL
 
@@ -686,7 +666,6 @@ Elles se montent à 45 102 300 € contre 44 032 800 € dans le budget 2019, so
 Le principal poste concerné est celui des services extérieurs (33 014 800 €) qui augmente de 3,42 % sous l’effet des dépenses d’entretien et réparation sur biens immobiliers (+ 9,66 %), de maintenance informatique (+ 14,24 %), de personnel intérimaire et mis à disposition (+ 16,58 %), d’honoraires (+ 56,41 %) et de transport (+ 45,81 %). En revanche les frais de location sont en baisse (- 0,71%), de même que les subventions (- 22,85 %) et les frais postaux et de télécommunication (- 53,70 %).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2020 -->
 
 La hausse des personnels intérimaires est liée au recrutement de secrétaires et personnels divers afin de pourvoir aux emplois temporairement vacants (conclusion d’un accord-cadre pour la réalisation de comptes rendus de réunions des commissions ne pouvant être assurés par le service des comptes rendus). Celle des frais de transport tient compte des frais de déménagement liés aux travaux programmés à l’Hôtel de Lassay et à l’Hôtel de Broglie. Celle des honoraires prend en compte l’accroissement des demandes de prise en charge des frais d’avocats au titre de la protection fonctionnelle des députés.
 
@@ -728,7 +707,6 @@ Ainsi que le montre la programmation actualisée des travaux, l’augmentation c
 Il est à noter que la programmation ne fait pas actuellement de distinction entre les travaux liés à l’entretien du patrimoine historique et ceux liés aux besoins fonctionnels de l’Assemblée.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2020 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 31 -->
 
 Les investissements pour les systèmes d’information passent de 8 346 000 € en budget 2019 à 6 845 000 € en 2020, soit une baisse de 17,98 %. Ces dépenses sont destinées d’une part à l’acquisition et au développement de logiciels (2 955 000 €), poste en baisse de 31,33 % sur le budget 2019 du fait de l’arrivée à leur terme des deux opérations lourdes en 2019 : la téléphonie par internet (ToIP, 360 000 €) et l’infogérance des fonds de sécurité sociale (1 500 000 €). Elles comprennent d’autre part les acquisitions de matériels informatiques, à hauteur de 3 830 000 € (– 5,67 %). Les principales acquisitions devraient bénéficier à la modernisation des infrastructures réseau, d’une part, et à celle des infrastructures serveurs, d’autre part : ces deux opérations représentent en effet, à elles seules, près des deux tiers des achats portés par ce compte.
 
@@ -761,7 +739,6 @@ Ainsi, le résultat budgétaire de 2018 (- 17 670 639 €) est différent du ré
 [^6]: 6 Comme précisé dans le règlement des comptes 2018 établi par le collège des Questeurs, les produits non budgétaires comprennent notamment, outre la dotation reçue de l’Etat pour financer LCP-AN (16,64 M€), la valeur des logiciels produits en interne (1,43 M€), les intérêts des prêts consentis aux députés et au personnel (0,51 M€) et les revenus des valeurs mobilières de placement (1,00 M€). Les charges non budgétaires comprennent notamment, outre la dotation versée à LCP-AN (16,64 M€), les dotations aux amortissements, provisions et dépréciations (13,43 M€).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2020 -->
 
 <!-- tableau id=p032-t130 pages=32 -->
 - **Titre** : Tableau n° 4 : Passage des données budgétaires au résultat comptable
@@ -796,7 +773,6 @@ En conclusion, les prévisions contenues dans le budget pour 2020 s’agissant d
 La Commission a relevé que l’Assemblée nationale a engagé, dans le cadre du budget pour 2020, un mouvement de réduction de ses charges de fonctionnement qui, s’il était poursuivi, serait de nature à résoudre le problème de divergence, constatée pour les années antérieures, entre l’évolution de ses charges et celle de ses ressources.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2020 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 33 -->
 
 ## SÉNAT
 
@@ -833,7 +809,6 @@ Les dépenses d’investissement s’inscrivent dans un cycle exceptionnel de tr
 [^7]: 7 Le pavillon Guynemer est situé dans le jardin du Luxembourg, en bordure de la rue éponyme. Il abritait précédemment le médecin du Sénat et a été rénové en 2018 pour transformer les logements en bureaux.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2020 -->
 
 <!-- tableau id=p034-t128 pages=34 -->
 - **Titre** : Tableau n° 5 : Évolution des dépenses constatées du Sénat
@@ -868,7 +843,6 @@ Les dépenses de fonctionnement progressent de 1,34 % par rapport à l’exercic
 Les dépenses d’investissement sont marquées par la poursuite de l’effort d’investissement important entamé depuis l’exercice 2017 à un niveau comparable à celui de l’exercice 2018. 26,47 M€ sont prévus pour financer notamment une nouvelle tranche de l’opération de rénovation complète des immeubles, dont 16 M€ pour les 26 et 36 rue de Vaugirard.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2020 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 35 -->
 
 La diminution de 5,45 % des dépenses d’investissement atténue le ressaut des dépenses liées aux dépenses nouvelles de fonctionnement.
 
@@ -899,7 +873,6 @@ Les ressources sont au premier chef la dotation de l’État qui serait maintenu
 [^8]: 8 La dotation de l’État a couvert, en 2018, 98,7 % des crédits consommés.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2020 -->
 
 - un prélèvement sur disponibilités à hauteur de 30,66 M€, finançant, à hauteur de 3,15 M€, les dépenses de fonctionnement et l’intégralité des investissements du Sénat.
 
@@ -916,7 +889,6 @@ Source : Sénat, présentation Cour des comptes
 [^9]: 9 Dans le tableau, les budgets 2012 à 2019 sont les budgets répartis, 2020 est le budget initial.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2020 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 37 -->
 
 ### ACTION n° 01 : Sénat
 
@@ -941,7 +913,6 @@ Les dépenses au titre des 348 sénateurs, fixées à 154 675 080 € sont en ha
 Outre les indemnités versées aux sénateurs, ces dépenses comprennent les charges de sécurité sociale, de prévoyance, de pensions et les accessoires de pensions et les aides à l’exercice du mandat parlementaire.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2020 -->
 
 <!-- tableau id=p038-t130 pages=38 -->
 - **Titre** : Tableau n°9 : dépenses liées au mandat parlementaire
@@ -985,7 +956,6 @@ L’AGAS assure, pour le compte du Sénat, la gestion administrative, salariale 
 La suppression de l’IRFM, remplacée, le 1er janvier 2018, par le système des avances pour frais de mandat, a entraîné la transformation de la dotation informatique individuelle des sénateurs, du forfait hôtelier et du système de prise en charge des frais de réception et de représentation des sénateurs exerçant des fonctions particulières en avances spécifiques dédiées à la prise en charge de ces dépenses. Ces avances sont imputées au compte de l’aide à l’exercice du mandat.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2020 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 39 -->
 
 Le montant inscrit pour 2020 de 25 051 680 € au titre de l’avance pour frais de mandat des sénateurs est inchangé par rapport à l’exercice 2019.
 
@@ -1024,7 +994,6 @@ Le budget des achats pour 2020 (compte 60) est en faible hausse de 0,48 % à 4,7
 [^10]: 10 Le Sénat utilise pour les fonctionnaires la somme des points rémunérés sur l’exercice (masse indiciaire) pour calculer les traitements et indemnités, et les charges qui s’y rapportent.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2020 -->
 
 ### DÉPENSES D’INVESTISSEMENT
 
@@ -1065,12 +1034,10 @@ Les produits divers sont marqués par des prévisions budgétaires traditionnell
 Le prélèvement sur disponibilités du budget 2018 était prévu à hauteur de 22 265 239 €. En exécution pour 2018, essentiellement du fait de décalages dans la réalisation des investissements prévus, le prélèvement a été négatif (-1,87 M€). Cependant il ne s’agit que d’un report de ces dépenses qui concernent principalement des opérations pluriannuelles. Le montant inscrit dans le budget 2019 atteint 25 031 394 €. Du fait de la poursuite du programme des investissements, le prélèvement prévu pour 2020 est inscrit pour 29 248 524 €. Les immobilisations financières mobilisables du Sénat (Réserve Spéciale d’intervention) représentent 133 M€ à la fin de l’exercice 2018. Les prélèvements sur disponibilités prévus par les projets de budgets 2019 et 2020 représentent plus de 54 M€.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2020 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 41 -->
 
 Les différences de périmètre entre les opérations constituant les comptes annuels du Sénat, d’une part, et ses trois actions budgétaires, d’autre part, ne permettent pas d’assurer de rapprochement pertinent, notamment du point de vue de leurs soldes respectifs. En revanche, les disponibilités financières du Sénat sont précisément identifiées dans la Réserve spéciale d’intervention (RSI) sur laquelle sont financés les prélèvements sur disponibilités exécutés. Le montant de cette réserve, en valeur de marché, s’élève à 133 M€ en début d’exercice 2019. Il devrait décroître significativement dans les années à venir (cf. 1.3 perspectives).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2020 -->
 
 ### ACTION n° 02 : Jardin du Luxembourg
 
@@ -1095,7 +1062,6 @@ Les dépenses de fonctionnement s’établissent à 11 439 900 €, en hausse de
 Les produits progressent de 10,47 % par rapport à 2019, pour s’établir à 422 000 €. Cette évolution est due aux recettes des redevances domaniales versées par les 17 exploitants titulaires de concessions dans le Jardin du Luxembourg (augmentation de la part fixe), les produits attendus au titre de deux défilés à l’Orangerie Férou et deux expositions photographiques sur les grilles du Jardin demeurant stables.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2020 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 43 -->
 
 ### ACTION n° 03 : Musée du Luxembourg
 
@@ -1118,7 +1084,6 @@ Cette nouvelle délégation prévoit une redevance d’exploitation fixée à 17
 Sauf en cas de gros travaux incombant au propriétaire, le budget du musée du Luxembourg est structurellement excédentaire pour le Sénat. Cet excédent s’est élevé à 100 116 € en exécution 2018. Estimé à 67 300 € dans le budget pour 2019, il est prévu à hauteur de 14 300 € dans le projet de budget 2020. Cet excédent vient atténuer à la marge le prélèvement sur disponibilités nécessaire à l’action Sénat.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2020 -->
 
 ### LES PERSPECTIVES
 
@@ -1151,7 +1116,6 @@ Toutefois, l’exercice de projection pluriannuelle interroge la soutenabilité 
 La poursuite du programme d’investissement nécessaire à l’entretien du Palais dans sa dimension historique et patrimoniale combinée à l’amenuisement des ressources propres du Sénat questionne, à tendances constantes des dépenses de fonctionnement,  la compatibilité du gel de la dotation dont le Sénat bénéficie et du principe de son autonomie budgétaire.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2020 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 45 -->
 
 ## LA CHAÎNE PARLEMENTAIRE
 
@@ -1200,7 +1164,6 @@ Selon les informations communiquées par la société, les dépenses à financer
 [^11]: 11 A la différence des années précédentes, le budget de LCP pour 2020 est présenté selon une nomenclature nouvelle proche de celle d’une comptabilité d’entreprise
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2020 -->
 
 Les dépenses d’exploitation s’élèvent à 15 663 492 € en 2020, contre 15 581 477 € prévues au budget 2019 (+82.015 euros, soit +0,53%).
 
@@ -1247,7 +1210,6 @@ Le budget d’exploitation de Public Sénat s’élève à 17 733 000 € et se 
 - les frais généraux, pour 1 808 000 €, qui intègrent notamment les loyers et charges des locaux ;
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2020 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 47 -->
 
 - les impôts et taxes pour 797 000 € ;
 
@@ -1289,7 +1251,6 @@ Le tableau suivant récapitule les crédits demandés pour 2020 par l’Assembl�
 ### CONSEIL CONSTITUTIONNEL
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Conseil constitutionnel ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2020 -->
 
 La dotation budgétaire à prévoir au titre de l’année 2020 dans le projet loi de finances initiale, hors dotation spéciale s’élève à 11,719 Millions d’euros. Le budget annexe prévu pour les dépenses liées à la procédure dite de « référendum d’initiative partagée » (R.I.P) s’élève à 785 000 euros (dotation spécifique décomposée en 500 000 euros au titre de 2019 et 285 000 euros au titre de 2020, versée en 2020).
 
@@ -1323,7 +1284,6 @@ Les dépenses d’investissement correspondent en particulier à des investissem
 ### COUR DE JUSTICE DE LA RÉPUBLIQUE
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Cour de justice de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2020 -->
 
 Les prévisions budgétaires pour l’année 2020 sont légèrement supérieures aux sommes allouées pour l’exercice 2019 : La somme demandée est en augmentation de 10 000 € par rapport à celle de l’année 2019, soit 871 500€.
 
@@ -1367,7 +1327,6 @@ Une somme de 68 000 € est demandée compte tenu de l’activité de commission
 Trois dossiers sont en cours à la commission d’instruction dont un sera réglé avant la fin de l’année.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2020 ÉLÉMENTS RELATIFS AUX DOTATIONS Cour de justice de la République 53 -->
 
 ### FRAIS DE TENUE D’UN OU PLUSIEURS PROCÈS
 

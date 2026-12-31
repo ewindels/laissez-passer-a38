@@ -18,7 +18,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: — 1 — -->
 
 # N° 1678
 
@@ -53,12 +52,10 @@ Rapporteurs
 (1) La composition de cette mission figure au verso de la présente page.
 
 <!-- p. 2 -->
-<!-- entete-page: — 2 — -->
 
 La mission d’information est composée de : MM. JEAN-PAUL MATTEI ET NICOLAS SANSU, rapporteurs, MME CHRISTINE ARRIGHI, M. MICHEL CASTELLANI, M. FABIEN DI FILIPPO, M. DANIEL LABARONNE, MME CHRISTINE PIRES BEAUNE, M.XAVIER ROSEREN ET M. ALEXANDRE SABATOU, membres.
 
 <!-- p. 3 -->
-<!-- entete-page: — 3 — -->
 
 <!-- sommaire -->
 - SOMMAIRE ___ Pages AVANT-PROPOS .......................................................................................................... — p. 7
@@ -83,7 +80,6 @@ La mission d’information est composée de : MM. JEAN-PAUL MATTEI ET NICOLAS SA
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: — 4 — -->
 
 <!-- sommaire -->
     - 2. Des rendements dynamiques, tirés par la hausse des prix de l’immobilier — p. 42
@@ -112,7 +108,6 @@ La mission d’information est composée de : MM. JEAN-PAUL MATTEI ET NICOLAS SA
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: — 5 — -->
 
 <!-- sommaire -->
 - B. LA FISCALITÉ DES SUCCESSIONS ET DES DONATIONS — p. 120
@@ -140,7 +135,6 @@ La mission d’information est composée de : MM. JEAN-PAUL MATTEI ET NICOLAS SA
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- entete-page: — 6 — -->
 
 <!-- sommaire -->
     - 2. Revenus fonciers : revenir sur les incitations à la location meublée non professionnelle. — p. 185
@@ -165,7 +159,6 @@ La mission d’information est composée de : MM. JEAN-PAUL MATTEI ET NICOLAS SA
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: — 7 — -->
 
 # AVANT-PROPOS
 
@@ -188,7 +181,6 @@ Le législateur que je suis garde, en toutes circonstances, ces deux valeurs –
 C’est en gardant à l’esprit cette pensée qui remonte à 1789 que j’ai souhaité préparer ce rapport sur la fiscalité du patrimoine avec mon collègue Nicolas Sansu. Ce rapport vise en premier lieu à faire un état des lieux du patrimoine en France, nous permettant de constater une hausse des inégalités en la matière au cours des dernières décennies. Si cette croissance reste modérée en comparaison d’autres pays développés comme les États-Unis ou le Royaume-Uni, elle doit toutefois nous conduire à nous interroger sur ses raisons et proposer des solutions.
 
 <!-- p. 8 -->
-<!-- entete-page: — 8 — -->
 
 Le travail que nous présentons, ainsi que les études de nombreux économistes, permettent d’avancer plusieurs tendances de fond.
 
@@ -205,12 +197,10 @@ Nous concluons de ce travail que le modèle actuel de fiscalité du patrimoine n
 Ce rapport ne propose pas un « grand soir » fiscal Il dresse des pistes d’évolution de la fiscalité au regard des défis contemporains. Ces pistes doivent faire l’objet pour certaines d’une évaluation plus poussée, comme notre proposition de réforme de la taxation des plus-values immobilières ou encore la normalisation de la fiscalité de l’assurance-vie. D’autres ne peuvent, à l’instar du prélèvement exceptionnel sur le capital pour financer la lutte contre le changement climatique, être mises en place qu’à l’échelle de la France au risque de répéter les erreurs du passé.
 
 <!-- p. 9 -->
-<!-- entete-page: — 9 — -->
 
 Plus qu’un aboutissement, la présentation de ce rapport n’est ainsi à mon sens qu’un point d’étape dans notre réflexion collective dans la définition d’un système fiscal qui garantit l’équité, tout en encourageant l’éclosion de tous les talents.
 
 <!-- p. 11 -->
-<!-- entete-page: — 11 — -->
 
 AVANT-PROPOS DU RAPPORTEUR NICOLAS SANSU
 
@@ -233,7 +223,6 @@ Nous avons également pointé le problème posé par les remontés de dividendes
 Nous avons également mis dans le débat la nécessaire contribution, au moins exceptionnelle, des plus hauts patrimoines pour financer notamment la transition écologique.
 
 <!-- p. 12 -->
-<!-- entete-page: — 12 — -->
 
 Nous nous sommes enfin intéressés au régime des transmissions successions, un domaine jusqu’alors largement inexploré et au sein duquel l’impératif de justice fiscale est encore plus essentiel. Nous avons ainsi mis en avant la nécessité de mieux encadrer certaines niches, parfois utiles économiquement mais très avantageuses, comme le pacte Dutreil, et poursuivi la réflexion sur la prise en compte du flux successoral tout au long de la vue, seul à même de limiter la reproduction générationnelle des très hauts patrimoines.
 
@@ -252,7 +241,6 @@ Pour le groupe de la Gauche Démocrate et Républicaine au sein duquel je siège
 - la nécessité de prendre en compte en compte le flux successoral reçu tout au long de la vie, afin de limiter l’héritage reçu.
 
 <!-- p. 13 -->
-<!-- entete-page: — 13 — -->
 
 # PROPOSITIONS DES RAPPORTEURS
 
@@ -275,7 +263,6 @@ Recommandation n° 07 : Lancer une réflexion sur un impôt mondial sur le patri
 Recommandation n° 08 : Pour faire mieux contribuer le patrimoine financier conservé dans des holdings patrimoniales, relever les différentes quotes-parts pour frais et charges (QPFC) applicables aux remontées de dividendes ou aux plus-values de cessions de participations.
 
 <!-- p. 14 -->
-<!-- entete-page: — 14 — -->
 
 # Fiscalité des donations et des successions
 
@@ -304,7 +291,6 @@ Recommandation n° 15 : Définir de manière plus précise la notion d’activit
 Recommandation n° 16 : Pour garantir un traitement fiscal plus équitable en cas de cession à titre onéreux des titres transmis sous le régime d’un pacte Dutreil, retenir pour le calcul de la plus-value de cession réalisée, comme valeur d’acquisition des titres, la valeur des titres au jour de leur transmission à titre gratuit après application de l’exonération de 75 %.
 
 <!-- p. 15 -->
-<!-- entete-page: — 15 — -->
 
 # Fiscalité immobilière
 
@@ -335,7 +321,6 @@ Recommandation n° 24 : Lancer une réflexion sur une évolution de la base d’
 Recommandation n° 25 : Fournir aux décideurs locaux des informations statistiques précises sur la nature des contribuables assujettis aux taxes foncières dans leur commune (particuliers, entreprises, taille de l’entreprise le cas échéant…).
 
 <!-- p. 16 -->
-<!-- entete-page: — 16 — -->
 
 # DMTO
 
@@ -344,7 +329,6 @@ Recommandation n° 26 : Remédier à la perte du pouvoir de taux des départemen
 Recommandation n° 27 : Réfléchir à une modalité d’imputation des DMTO déjà payés par un acquéreur lors de l’acquisition de sa résidence principale sur ceux à payer en cas de revente du bien pour assurer l’acquisition d’une nouvelle résidence principale, afin de fluidifier le parcours résidentiel.
 
 <!-- p. 17 -->
-<!-- entete-page: — 17 — -->
 
 # INTRODUCTION
 
@@ -363,7 +347,6 @@ Pour enrayer ce phénomène, la puissance publique dispose d’un outil : la fis
 Les rapporteurs proposent un panorama d’ensemble de cette fiscalité, dont le rendement s’élevait en 2022 à 117,2 milliards d’euros, en présentant les différents impôts pesant sur la détention du patrimoine, sur les revenus patrimoniaux et sur la transmission ou l’aliénation du patrimoine. Ce panorama est également l’occasion pour les rapporteurs de fournir une analyse de leur cadre juridique, de leur cohérence ainsi de leur bonne connaissance par l’administration – une nécessité pour procéder efficacement aux activités de contrôle fiscal.
 
 <!-- p. 18 -->
-<!-- entete-page: — 18 — -->
 
 La mission s’attache dans un deuxième temps à étudier sous un angle plus technique chacun des impôts patrimoniaux, en s’intéressant successivement aux impôts pesant sur la détention et les revenus du capital financier, à la taxation des successions et des donations et enfin à la fiscalité pesant sur l’immobilier.
 
@@ -376,7 +359,6 @@ L’objectif des rapporteurs a été de proposer une analyse complète de chacun
 *
 
 <!-- p. 19 -->
-<!-- entete-page: — 19 — -->
 
 I.  À LA HAUSSE DES INÉGALITÉS DE PATRIMOINE RÉPOND UNE FISCALITÉ
 
@@ -401,7 +383,6 @@ Cette tendance est appelée à se poursuivre, puisque, comme l’indiquait à no
 Rosalinda Solotareff, Insee Références, édition 2018 – vue d’ensemble – Patrimoine des ménages. (2) Le revenu disponible d’un ménage comprend les revenus d’activité (nets des cotisations sociales), les revenus du patrimoine, les transferts en provenance d’autres ménages et les prestations sociales (y compris les pensions de retraite et les indemnités de chômage). Il est dit « brut » avant déduction des impôts directs, et « net » après déduction de ces impôts. (3) Clément Dherbécourt, « Peut-on éviter une société d’héritiers ? », Note d’analyse de France Stratégie n° 51, janvier 2017. (4) Conseil d’analyse économique, Repenser l’héritage, Les notes du CAE, n° 69, décembre 2021.p. 2.
 
 <!-- p. 20 -->
-<!-- entete-page: — 20 — -->
 
 Si aucune action publique, et particulièrement fiscale, n’est mise en œuvre, un prolongement de ces tendances pourrait exposer au retour d’une « société d’héritiers » comparable à celle de la Belle Époque, lorsque le centième le plus riche de la population possédait, en France, 60 % de la richesse nationale, aggravée par le fait que le patrimoine serait en outre concentré parmi les classes d’âge les plus avancées dans la vie, dans un contexte de vieillissement accéléré de la détention des patrimoines.
 
@@ -428,7 +409,6 @@ Les 20 % restants sont constitués de patrimoine financier, d’un montant moyen
 (1) Dans les pays riches, la désépargne publique représente environ entre 1/10e et ¼ de l’augmentation des capitaux privés entre 1970 et 2010.
 
 <!-- p. 21 -->
-<!-- entete-page: — 21 — -->
 
 COMPOSITION DU PATRIMOINE BRUT DES MÉNAGES DÉBUT 2018
 
@@ -447,7 +427,6 @@ La résidence principale est la principale composante du patrimoine immobilier, 
 (1) Enquête Household Finance and Consumption Survey (HFCS) 2017.
 
 <!-- p. 22 -->
-<!-- entete-page: — 22 — -->
 
 En 2021, près de 6 ménages français sur 10 sont propriétaires de leur résidence principale, qu’ils aient terminé ou non d’en rembourser les dettes d’acquisition. Ils détiennent, en moyenne un patrimoine brut de 432 000 euros et un patrimoine net de 381 000 euros.
 
@@ -466,7 +445,6 @@ Source : HFCS, enquête 2017.
 (1) Insee Références, Revenus et patrimoines des ménages, édition 2021, p. 178
 
 <!-- p. 23 -->
-<!-- entete-page: — 23 — -->
 
 Le patrimoine immobilier est largement majoritaire pour les ménages situés entre les quatrième et neuvième déciles de patrimoines, avec une part comprise entre 70 % et 77 %.
 
@@ -539,7 +517,6 @@ En tenant compte de la hausse de 25 % du nombre de ménages sur la période, la 
 (1) Tout actif ou passif enregistré dans un compte de patrimoine est évalué à son prix du marché comme s’il était acquis à la date d’établissement de ce compte. La comptabilité nationale distingue les bâtiments (logements) des terrains sur lesquels ils sont bâtis (terrains supportant des bâtiments et ouvrages de génie civil). L’essentiel des plus-values immobilières est affecté aux terrains bâtis. Voir Insee Références, édition 2018 – Fiche Patrimoine des ménages en comptabilité nationale et Système européen des comptes SEC 2010. (2) Insee Références, Revenus et patrimoines des ménages, édition 2021, p. 41.
 
 <!-- p. 24 -->
-<!-- entete-page: — 24 — -->
 
 À titre de comparaison, l’indice mensuel des prix à la consommation est passé de 99,5 en janvier 1998 à 120,61 en décembre 2010 (1), soit une hausse d’environ 21 %.
 
@@ -556,7 +533,6 @@ Au regard de ce constat, il convient de penser la taxation du patrimoine non pas
 (1) Insee, Indice mensuel des prix à la consommation - Base 1998 - Secteurs conjoncturels - Ensemble des ménages - France entière - Ensemble hors tabac - Série arrêtée.
 
 <!-- p. 25 -->
-<!-- entete-page: — 25 — -->
 
 # b. Le patrimoine financier des ménages comprend près d’un tiers d’actifs risqués
 
@@ -575,7 +551,6 @@ Début 2018, la demande d’actions des ménages est faible dans toute l’Europ
 # Parmi les 5 % de ménages les plus aisés, la détention directe d’actions est plus élevée : trois ménages sur quatre en Belgique, mais deux sur trois en France et un sur deux en Espagne, Italie, et Allemagne.
 
 <!-- p. 26 -->
-<!-- entete-page: — 26 — -->
 
 Comparaison européenne de la structure d’épargne financière des ménages
 
@@ -650,7 +625,6 @@ La part d’épargne liquide non risquée (essentiellement dépôts à vue et li
 [^1]: 1 0 000
 
 <!-- p. 27 -->
-<!-- entete-page: — 27 — -->
 
 Cette proportion a toutefois augmenté plus nettement à partir de 2020, pour atteindre 27,4 % fin 2022 dans le contexte exceptionnel de la crise pandémique : celle-ci a entraîné une accumulation d’épargne sur ces placements et une baisse relative de la valorisation des actifs plus risqués sur les trois dernières années.
 
@@ -667,7 +641,6 @@ iii.  Des actifs risqués détenus en majorité par des ménages aisés, âgés 
 La diffusion des différents types de valeurs mobilières et de contrats d’assurance-vie varie fortement en fonction du patrimoine financier des ménages. 10 % des ménages parmi les 20 % les plus modestes détiennent des actifs risqués, contre 49 % de ceux parmi les 10 % les plus aisés. Les 1 % les plus dotés en patrimoine financier possèdent 7,7 fois plus souvent des titres que la moyenne globale : ce rapport est inférieur à 2 pour les assurances vie en euros et supérieur à 5 pour celles en unités de compte.
 
 <!-- p. 28 -->
-<!-- entete-page: — 28 — -->
 
 L’actionnariat augmente également avec l’âge (+ 3 points de probabilité tous les dix ans), le niveau de formation (être diplômé du supérieur augmente la diffusion des actions de 23 points par rapport aux non-diplômés) et l’information financière du ménage. Ainsi, 11 % des ménages de moins de 30 ans détiennent des actions, contre 23 % des ménages de plus de 40 ans. 11 % des ouvriers non qualifiés possèdent des actions contre 45 % des retraités anciens cadres ou profession libérale.
 
@@ -695,7 +668,6 @@ Sur ces 988 milliards d’euros de valorisations, 694 milliards d’euros, soit 
 De la même façon, les parts de fonds d’investissement rendent compte de 18 % de la valorisation totale constatée en 20 ans, alors qu’ils ne constituent que 5,2 % de l’encours en 2022.
 
 <!-- p. 29 -->
-<!-- entete-page: — 29 — -->
 
 La hausse de 1 146 milliards d’euros de l’encours des « dépôts » qui comprend les dépôts à vue ainsi que l’épargne réglementée (livret A, LDDS, PEL), provient à 98,7 % des flux d’épargne, la valorisation sur 20 ans n’étant que de 14 milliards d’euros, soit 1,4 % du total des valorisations alors que cette épargne peu risquée représente 33,7 % de l’ensemble du patrimoine financier des ménages.
 
@@ -727,7 +699,6 @@ Le patrimoine professionnel des 1 % les mieux dotés est essentiellement compos�
 (1) Dans ce dernier cas, les biens sont en général mis en location et deviennent des actifs de rapport. Si le ménage n’est propriétaire que d’une partie d’un actif professionnel, seule la part lui revenant en cas de vente est incluse dans son patrimoine professionnel.
 
 <!-- p. 30 -->
-<!-- entete-page: — 30 — -->
 
 Les hauts patrimoines
 
@@ -756,7 +727,6 @@ Les différences de patrimoine sont plus marquées que celles de revenus, même 
 (1) « Début 2021, 92 % des avoirs patrimoniaux sont détenus par la moitié des ménages », Focus n° 287, Insee, janvier 2023
 
 <!-- p. 31 -->
-<!-- entete-page: — 31 — -->
 
 # diminué de 48 % alors que celui des 10 % des ménages les mieux dotés a augmenté de 119 % sur la période (1).
 
@@ -773,7 +743,6 @@ Alors que parmi les 10 % de ménages les plus modestes 65 % ne possèdent aucun 
 (1) Enquête Revenus et patrimoine des ménages, Insee Références, édition 2021 (2) Cette concentration se retrouve dans le million de logements détenus par les SCI, dont 30 % le sont par des sociétés possédant plus de sept logements, et la moitié par des sociétés en détenant au moins quatre.
 
 <!-- p. 32 -->
-<!-- entete-page: — 32 — -->
 
 # En outre, une part importante des propriétaires accédants a dû contracter un emprunt immobilier : leur patrimoine net est donc inférieur à leur patrimoine brut.
 
@@ -786,7 +755,6 @@ La mission d’information dresse ainsi les constats suivants :
 - le patrimoine financier est très inégalement réparti, davantage que le patrimoine non financier. La répartition de ce patrimoine financier est plus inégale que celle du patrimoine non financier et dépend des caractéristiques des ménages, en particulier de leurs revenus d’activité et de remplacement. En 2018, la moitié des ménages ont un patrimoine financier inférieur à 11 100 euros. Le montant médian (1) Agnès Bénassy-Quéré, Crédit à l’habitat : la poule, l’œuf et le prix des œufs, Tribune sur le site de la Banque de France (lien).
 
 <!-- p. 33 -->
-<!-- entete-page: — 33 — -->
 
 de patrimoine financier est de 2 000 euros pour les 20 % de ménages aux revenus les plus faibles, tandis que celui des 10 % des ménages aux revenus les plus élevés atteint 61 800 euros (1). La probabilité que les 1 % aux patrimoines les plus élevés détiennent directement des actions est supérieure de 80 points à celle du quart le moins riche ;
 
@@ -809,7 +777,6 @@ L’évolution du patrimoine net par âge en France est similaire à celle const
 (1) Enquête Revenus et patrimoine des ménages, Insee Références, édition 2021, p. 99-102. (2) Enquête HFCS 2017.
 
 <!-- p. 34 -->
-<!-- entete-page: — 34 — -->
 
 # c. Des inégalités alimentées par la part croissante du patrimoine hérité
 
@@ -834,7 +801,6 @@ Ainsi que l’a relevé le Conseil d’analyses économique (1) :
 (1) Conseil d’analyse économique, Repenser l’héritage, op. cit. p. 3.
 
 <!-- p. 35 -->
-<!-- entete-page: — 35 — -->
 
 - en revanche moins de 10 % d’individus hériteront de plus de 500 000 euros de patrimoine au cours de leur vie. Au sein même de ce dernier décile, la concentration est extrême : le 1 % supérieur des héritiers d’une génération recevra en moyenne, une fois la fiscalité acquittée, plus de 4,2 millions d’euros et le 0,1 % supérieur environ 13 millions d’euros.
 
@@ -857,7 +823,6 @@ Le système fiscal français fait appel à la totalité des motifs de perception
 (1) https://data.oecd.org/fr/tax/impot-sur-le-patrimoine.htm
 
 <!-- p. 36 -->
-<!-- entete-page: — 36 — -->
 
 <!-- tableau id=p036-t090 pages=36 -->
 - **Titre** : PRINCIPAUX IMPÔTS SUR LE CAPITAL DES MÉNAGES, PAR CATÉGORIE
@@ -886,7 +851,6 @@ Le système fiscal français fait appel à la totalité des motifs de perception
 (1) Une mutation est, en droit fiscal, la transmission d’un droit de propriété d’une personne à une autre.
 
 <!-- p. 37 -->
-<!-- entete-page: — 37 — -->
 
 - pour 26,9 % au titre de 31,6 milliards d’euros de prélèvements périodiques assis sur la détention du patrimoine, pesant exclusivement sur le patrimoine immobilier.
 
@@ -924,7 +888,6 @@ Elle contribue ainsi à la neutralité entre la taxation des revenus du travail,
 # L’imposition de la détention du patrimoine, qui a précédé historiquement l’imposition sur les revenus des ménages, vise à procurer aux États des recettes stables à partir d’une assiette prévisible, principalement
 
 <!-- p. 38 -->
-<!-- entete-page: — 38 — -->
 
 immobilière. Elle permet en outre de limiter l’optimisation fiscale résultant de la minoration des revenus imposables : tout détenteur d’un patrimoine peut ainsi être mis à contribution, que ce dernier lui procure un revenu imposable ou non.
 
@@ -945,7 +908,6 @@ Enfin, l’imposition sur les donations et successions trouve aujourd’hui une 
 \2002. 164 p. (2) Loi de finances du 25 février 1901.
 
 <!-- p. 39 -->
-<!-- entete-page: — 39 — -->
 
 # b. Des enjeux de cohérence et de lisibilité
 
@@ -964,7 +926,6 @@ Ce jugement englobait plusieurs points :
 - Dans son rapport précité, le CPO rappelait en outre que les règles en matière de fiscalité du patrimoine avaient été marquées par une forte instabilité, au (1) Conseil des prélèvements obligatoires (CPO), Les prélèvements obligatoires sur le capital des ménages, janvier 2018. 150 p. (2) Article 28 de la loi n° 2017-1837 du 30 décembre 2017 de finances pour 2018.
 
 <!-- p. 40 -->
-<!-- entete-page: — 40 — -->
 
 risque de nuire à la lisibilité de l’impôt et à l’attractivité du territoire pour les investissements des non-résidents.
 
@@ -983,7 +944,6 @@ En particulier, la fiscalité des revenus du patrimoine répond à des règles c
 En premier lieu, il en est ainsi du principe d’une « tunnellisation » des plus et moins-values, qui évite que le contribuable qui réalise une moins-value procède concomitamment à la liquidation d’une plus-value latente pour soustraire cette dernière à l’impôt normalement dû.
 
 <!-- p. 41 -->
-<!-- entete-page: — 41 — -->
 
 L’imputation des moins-values est encadrée de la manière suivante :
 
@@ -1008,7 +968,6 @@ En outre, la taxation de la détention du patrimoine, en sus de la taxation des 
 (1) Article 167 bis du CGI réformé, en dernier lieu, par l’article 28 de la loi n° 2017-1837 du 30 décembre 2017 de finances pour 2018.
 
 <!-- p. 42 -->
-<!-- entete-page: — 42 — -->
 
 Il convient également de souligner le caractère mixte des droits de donations et successions qui peut contribuer à leur moindre acceptabilité, alors que la distinction entre flux et stock permet aisément de considérer séparément d’une part, les impôts sur les revenus et plus-values ainsi que les droits sur les transactions immobilières et d’autre part, les impôts sur la détention du patrimoine immobilier.
 
@@ -1021,7 +980,6 @@ Enfin, l’incidence d’une catégorie de prélèvements doit être mise en reg
 Le tableau suivant présente le rendement, depuis 2012, des principaux prélèvements sur le patrimoine des ménages.
 
 <!-- p. 43 -->
-<!-- entete-page: — 43 — -->
 
 <!-- tableau id=p043-t103 pages=43 -->
 - **Titre** : RENDEMENTS DES PRINCIPAUX IMPÔTS ASSIS SUR LE PATRIMOINE DES MÉNAGES
@@ -1058,7 +1016,6 @@ Le tableau suivant présente le rendement, depuis 2012, des principaux prélève
 * Le recouvrement budgétaire de l’IR, global, ne permet pas d’isoler les revenus fonciers, revenus de capitaux mobiliers et plus-values mobilières imposées à l’IR, notamment les revenus soumis au barème de l’IR. Les rendements de ces derniers ont été déterminés par application aux bases imposables catégorielles déclarées du taux moyen d’IR estimé avant la prise en compte des réductions d’impôt. ** Le prélèvement de solidarité est compris dans les prélèvements sociaux affectés aux administrations de Sécurité sociale jusqu’en 2018, puis il est affecté à l’État. Source : Commission des finances, d’après les réponses de la DGFiP au questionnaire des rapporteurs.
 
 <!-- p. 44 -->
-<!-- entete-page: — 44 — -->
 
 - Entre 2012 et 2022, le prélèvement total est ainsi passé de 78,5 à presque 117 milliards d’euros, en hausse de + 38,4 milliards d’euros. Le rendement fiscal a donc augmenté de 49 % alors que, dans le même temps, l’érosion monétaire n’a été que de 13,6 %
 
@@ -1102,7 +1059,6 @@ Ainsi que le détaille le tableau ci-avant, cette hausse d’ensemble résulte, 
 Le dynamisme du rendement provient donc en premier lieu de la hausse des prix du foncier et de la part de la richesse immobilière dans la richesse totale. Elle a entraîné une hausse de la valeur des transactions imposées aux DMTO ainsi que de la valeur des patrimoines transmis imposés au DMTG, très majoritairement constitués de biens immobiliers. Cette dynamique des DMTO semble néanmoins s’éroder depuis début 2023, du fait de la baisse notable du flux de transactions, ce qui pourrait avoir des conséquences sur l’investissement de certaines collectivités locales.
 
 <!-- p. 45 -->
-<!-- entete-page: — 45 — -->
 
 Par contraste, la progression de près de 40 % pour le rendement de la taxe sur le foncier bâti illustre la moindre sensibilité des bases cadastrales à la hausse de l’immobilier, cet effet d’assiette moins favorable n’ayant pas été, dans la dernière période, entièrement compensé par un effet de taux, contrairement à la hausse de + 82 % constatée par le CPO (1) entre 2006 et 2016.
 
@@ -1134,7 +1090,6 @@ Les dernières années ont donc vu cette tendance se poursuivre, les impôts et 
 (1) CPO, Les prélèvements obligatoires sur le capital des ménages, op. cit. p. 17. (2) Article 31 de la loi n° 2017-1837 du 30 décembre 2017 de finances pour 2018.
 
 <!-- p. 46 -->
-<!-- entete-page: — 46 — -->
 
 - Enfin la mission d’information relève la hausse de la part de l’État parmi les affectataires de la fiscalité du patrimoine, passée, en dix ans, de 34,4 à 42,7 % du total, qui résulte principalement de la fin de l’affectation à la sécurité sociale du prélèvement de solidarité assis sur les revenus mobiliers et immobiliers, sous l’effet de la loi de financement de la sécurité sociale pour 2018 (1).
 
@@ -1166,7 +1121,6 @@ Selon la classification établie par la commission européenne des impôts sur l
 (1) Loi n° 2017-1836 du 30 décembre 2017 de financement de la sécurité sociale pour 2018.
 
 <!-- p. 47 -->
-<!-- entete-page: — 47 — -->
 
 IMPÔTS SUR LA PROPRIÉTÉ ET LA CESSION DE PROPRIÉTÉ EN % DU PIB EN 2021
 
@@ -1185,7 +1139,6 @@ L’écart par rapport à la moyenne européenne traduit par ailleurs le niveau 
 (1) CPO, op. cit, p. 9.
 
 <!-- p. 48 -->
-<!-- entete-page: — 48 — -->
 
 47 % du PIB en 2021 contre 41,7 % pour la moyenne de l’Union européenne (1), du fait du choix d’une prise en charge collective d’un plus grand nombre de besoins .
 
@@ -1206,7 +1159,6 @@ En second lieux, les représentants du CPO ont indiqué à la mission d’inform
 - d’autre part, la France pratique également une imposition plus élevée que la moyenne de l’OCDE sur les cessions immobilières. Les DMTO représentaient ainsi 0,65 % du PIB en 2015 contre 0,4 % en moyenne OCDE, même (1) Données Eurostat reproduites par l’INSEE (lien).
 
 <!-- p. 49 -->
-<!-- entete-page: — 49 — -->
 
 si leur part dans le PIB est plus élevée encore en Belgique, en Italie, au Royaume-Uni et en Espagne.
 
@@ -1229,7 +1181,6 @@ Il en résulte, en matière de fiscalité du patrimoine, une jurisprudence abond
 (1) Décision n° 2001-453 DC du 18 décembre 2001, cons.46.
 
 <!-- p. 50 -->
-<!-- entete-page: — 50 — -->
 
 Le principe d’égalité, aux termes de l’article 6 de la Déclaration des droits de l’homme et du citoyen du 26 août 1789 (DDHC), impose que la loi « doit être la même pour tous, soit qu’elle protège, soit qu’elle punisse ». Ce principe ne s’oppose cependant ni à ce que le législateur règle de façon différente des situations différentes, ni à ce qu’il déroge à l’égalité pour des raisons d’intérêt général, pourvu que, dans l’un et l’autre cas, la différence de traitement qui en résulte soit en rapport direct avec l’objet de la loi qui l’établit. Il n’en résulte pas non plus que le législateur soit obligé de traiter différemment des personnes se trouvant dans des situations différentes.
 
@@ -1252,7 +1203,6 @@ On peut relever en outre que l’application d’un taux marginal maximal de 62 
 (1) Formulation constante depuis la décision n° 2005-530 DC du 29 décembre 2005, cons. 65. (2) Décision n° 2012-662 DC du 29 décembre 2012, cons.18. (3) Avis n° 387402 du 21 mars 2013.
 
 <!-- p. 51 -->
-<!-- entete-page: — 51 — -->
 
 d’érosion monétaire pour la période comprise entre l’acquisition des titres et le fait générateur de l’imposition (1).
 
@@ -1271,7 +1221,6 @@ Enfin les impôts sur la détention du patrimoine ne sont pas soumis aux mêmes 
 (1) Décision n° 2016-538 QPC du 22 avril 2016. (2) Décision n° 2012-654 DC du 9 août 2012, cons. 33. (3) Décision n° 2010-44 QPC du 20 septembre 2010, cons. 11. (4) Décision n° 98-405 DC du 29 décembre 1998, cons. 28. (5) Décision n° 2010-44 QPC du 29 septembre 2010.
 
 <!-- p. 52 -->
-<!-- entete-page: — 52 — -->
 
 Le rapporteur Nicolas Sansu rappelle que certains économistes, tels que Piketty ou Zucman, estiment que pour les très hauts patrimoines (500 premières fortunes), le revenu issu de l’entreprise détenue et le revenu personnel se confondent. Sinon, comme cela a été démontré, on arrive à l’aberration où leur IR ne représente que 2 % de leur revenu total ! Intégrer la notion de revenu économique dans le plafonnement pourrait permettre de corriger cette distorsion.
 
@@ -1292,7 +1241,6 @@ Les rapporteurs insistent donc sur l’importance de s’assurer que toutes prop
 (1) Décision n° 95-369 DC du 28 décembre 1995, cons. 10. (2) Décision n° 2013-685 DC du 29 décembre 2013.
 
 <!-- p. 53 -->
-<!-- entete-page: — 53 — -->
 
 - Le contrôle du Conseil constitutionnel diffère, au regard du principe d’égalité devant les charges publiques, selon qu’il est exercé sur une disposition fiscale incitative ou « comportementale » ou sur une disposition fiscale qui vise uniquement un certain rendement budgétaire.
 
@@ -1315,7 +1263,6 @@ Dès lors, le législateur pouvait traiter différemment les biens immobiliers d
 (1) Décision n° 2017-758 DC du 28 décembre 2017.
 
 <!-- p. 54 -->
-<!-- entete-page: — 54 — -->
 
 La principale contrainte du droit de l’Union européenne sur la fiscalité du patrimoine est ainsi de ne pas opérer de distinction entre résidents et non-résidents et entre opérations internes et transfrontalières, ce qui conduit à encadrer strictement des régimes de taxation qui reposeraient sur la territorialisation d’un avantage ou encore qui traiteraient plus favorablement les résidents que les non-résidents, d’États membres ou d’États tiers.
 
@@ -1336,7 +1283,6 @@ Ainsi, les mesures d’exit tax, consistant à imposer les plus-values latentes 
 (1) Article 5 de la directive 2016/1164 du Conseil du 12 juillet 2016 établissant des règles pour lutter contre les pratiques d’évasion fiscale qui ont une incidence directe sur le fonctionnement du marché intérieur. (2) Directive 2009/133/CE du Conseil du 19 octobre 2009 concernant le régime fiscal commun applicable aux fusions, scissions, scissions partielles, apports d’actifs et échanges d’actions intéressant des sociétés d’États membres différents, ainsi qu’au transfert du siège statutaire d’une SE ou d’une SCE d’un État membre à un autre. (3) Règlement (CEE) n° 1408/71 du Conseil, du 14 juin 1971, relatif à l’application des régimes de sécurité sociale aux travailleurs salariés et à leur famille qui se déplacent à l’intérieur de la Communauté.
 
 <!-- p. 55 -->
-<!-- entete-page: — 55 — -->
 
 - qu’il est à tout moment loisible au législateur, statuant dans le domaine de sa compétence, de modifier des textes antérieurs ou d’abroger ceux-ci en leur substituant, le cas échéant, d’autres dispositions ;
 
@@ -1353,7 +1299,6 @@ Cependant, les garanties apportées aux « effets légitimement attendus » doiv
 En matière de DMTG, le Conseil constitutionnel a ainsi jugé que chaque donation ou succession constitue un fait générateur particulier pour l’application des règles d’imposition. Les modalités d’imposition d’une donation passée ne produisent donc aucun effet légitimement attendu quant aux règles d’imposition applicables aux donations ou aux successions futures. Dès lors, sans être tenu d’édicter des mesures transitoires, le législateur peut modifier le délai à compter (1) Décision n° 2005-530 DC du 29 décembre 2005, cons. 42 à 46. (2) Décision n° 2013-682 DC du 19 décembre 2013, cons. 13 à 20.
 
 <!-- p. 56 -->
-<!-- entete-page: — 56 — -->
 
 duquel il n’est plus tenu compte des donations antérieures pour déterminer l’imposition des donations ou successions à venir (1).
 
@@ -1378,7 +1323,6 @@ Les rapporteurs soulignent la connaissance parfois insuffisante des caractérist
 (1) Décision n° 2016-603 QPC du 9 décembre 2016. (2) Décision n° 2017-758 DC du 28 décembre 2017, cons. 46. (3) CPO, op. cit. p. 97.
 
 <!-- p. 57 -->
-<!-- entete-page: — 57 — -->
 
 Cette méconnaissance porte en premier lieu sur l’assiette de certains impôts. C’est le cas des impôts déclaratifs, comme l’IFI. Contrairement aux impôts prélevés par voie de prélèvement à la source, les impôts déclaratifs reposent sur la seule déclaration du contribuable. Aucune évaluation n’est conduite par l’administration. Le contribuable, confronté à plusieurs difficultés au moment de remplir sa déclaration (par exemple pour évaluer correctement la valeur vénale de ses biens immobiliers dans le cadre d’une déclaration d’IFI), est susceptible de procéder à une déclaration incorrecte.
 
@@ -1393,7 +1337,6 @@ Enfin, les rapporteurs ont constaté des insuffisances en matière d’exploitat
 (1) Conseil d’analyse économique, Repenser l’héritage, Les notes du CAE, n° 69, décembre 2021. (2) Institut des politiques publiques, « Quels impôts les milliardaires paient-ils ? » note n° 92, juin 2023.
 
 <!-- p. 58 -->
-<!-- entete-page: — 58 — -->
 
 \2.  Une priorité du contrôle bien identifiée, une augmentation des moyens dédiés à confirmer
 
@@ -1412,7 +1355,6 @@ Au niveau national, la direction nationale des vérifications de situations fisc
 Le portefeuille des dossiers dits à très forts enjeux (DTFE) de la DNVSF a été redéfini en 2021 afin de tenir compte à la fois de la transformation de l’ISF en IFI en 2018, ainsi que de la fin de la mission du STDR en 2019 (Service de traitement des déclarations rectificatives des contribuables détenant des avoirs à l’étranger non déclarés). Outre les dossiers sensibles ou particulièrement complexes, la compétence de la DNVSF a ainsi été élargie aux contribuables disposant de revenus annuels bruts supérieurs à 1 million d’euros par foyer ou d’un actif brut taxé à l’IFI supérieur à 6,9 millions d’euros.
 
 <!-- p. 59 -->
-<!-- entete-page: — 59 — -->
 
 En complément, depuis le 1er septembre 2021, cinq nouvelles structures dédiées au contrôle des particuliers, les pôles nationaux de contrôle à distance des particuliers (PNCD), ont été ouvertes. Ces pôles contrôlent les dossiers simples des particuliers situés sur l’ensemble du territoire national.
 
@@ -1427,7 +1369,6 @@ Source : Cour des comptes, « La fraude aux prélèvements obligatoires », 2019
 (1) Assemblée nationale, Rapport sur le projet de loi de finances pour 2023 (n° 273), M. Jean-René Cazeneuve, rapporteur général – Annexe n° 26 : Lutte contre l’évasion fiscale, Mme Charlotte Leduc, députée, octobre 2022. (2) Cour des comptes, « La fraude aux prélèvements obligatoires – Évaluer, préveir, réprimer », Communication au Premier ministre, Novembre 2019.
 
 <!-- p. 60 -->
-<!-- entete-page: — 60 — -->
 
 # b. Le contrôle fiscal
 
@@ -1473,7 +1414,6 @@ La forte progression des encaissements des droits relatifs à la fiscalité patr
 (1) Régularisations d’avoirs à l’étranger gérées par le service de traitement des déclarations rectificatives nombre de déclarations (+ 7 % de déclarations entre 2021 et 2022) et à la hausse du rendement moyen des droits de succession de 18 % (72 000 euros en 2022 contre 63 000 euros en 2021).
 
 <!-- p. 61 -->
-<!-- entete-page: — 61 — -->
 
 ii.  Le datamining, innovation méthodologique du contrôle fiscal
 
@@ -1494,7 +1434,6 @@ Ces travaux, désormais largement automatisés, se sont traduits, en 2022, pour 
 (1) Bureau SJCF-1D (ex Mission requêtes et valorisation) de la DGFiP. (2) Cette méthode s’appuie sur un historique de données auxquelles sont déjà associés un label ou une classe cible. (3) Les données d’entrée n’étant pas labellisées, l’algorithme s’applique à trouver les similarités et distinctions au sein de ces données, et à regrouper celles qui partagent des caractéristiques communes.
 
 <!-- p. 62 -->
-<!-- entete-page: — 62 — -->
 
 ÉVOLUTION DU NOMBRE DE PROPOSITIONS DE CONTRÔLE FISCAL EXTERNE
 
@@ -1525,7 +1464,6 @@ Le recoupement de données est favorisé depuis de nombreuses années par le dé
 En ce qui concerne le cas particulier de la lutte contre la fraude patrimoniale, les data-scientists de la DGFiP ont développé des modèles de valorisation des biens immobiliers, de détection des minorations de loyers déclarés au regard du patrimoine détenu ou des majorations de charges foncières comparées aux charges foncières déclarées par les foyers qui disposent d’un patrimoine immobilier similaire par exemple. Le décloisonnement des données et la mutualisation des travaux permise par le bureau en charge du datamining ont permis d’accroître l’efficacité de la programmation en améliorant le ciblage des dossiers étudiés.
 
 <!-- p. 63 -->
-<!-- entete-page: — 63 — -->
 
 Le développement de nouvelles techniques comme le text-mining.
 
@@ -1538,7 +1476,6 @@ Afin de répondre au besoin d’expertise et de soutien technique des agents en 
 Les avancées en matière de coopération internationale permettent aussi de renouveler certains axes de contrôle visant les particuliers. L’exploitation à compter de 2016 des données d’échange automatique d’informations « EAI » et l’élargissement continu des pays participant depuis lors au dispositif a permis d’étendre considérablement les possibilités de contrôle en matière de fraude fiscale. Ces informations sont exploitées par le bureau en charge du datamining et requêtables sur le fichier EVAFISC.
 
 <!-- p. 64 -->
-<!-- entete-page: — 64 — -->
 
 # Le ministre chargé de l’action et des comptes publics a annoncé en mai dernier la mise en place d’un grand plan de lutte contre la fraude. Plusieurs mesures méritent d’être soulignées, notamment (1) :
 
@@ -1559,7 +1496,6 @@ s’inspire de la création, en 1791, par l’Assemblée constituante, du premie
 un cadastre financier européen », 9 mars 2021
 
 <!-- p. 65 -->
-<!-- entete-page: — 65 — -->
 
 II.  LES RÉFORMES ENVISAGEABLES À ÉCHÉANCES PROCHES ET
 
@@ -1586,7 +1522,6 @@ i.  Un impôt répondant à des préoccupations anciennes mais dont la mise en �
 En particulier, la taxation de la détention d’un patrimoine est perçue comme une incitation, pour ses détenteurs, à en optimiser l’usage et à éviter les effets de stérilisation, ce qui inciterait à faire fructifier le capital oisif.
 
 <!-- p. 66 -->
-<!-- entete-page: — 66 — -->
 
 Dans la France du XIXe siècle (1), marquée par la prédominance des rentiers, de nombreux auteurs d’inspiration libérale ont ainsi plaidé pour un impôt incitant à rendre le capital financier productif, arguments repris, en 1977, par l’économiste Maurice Allais, prix Nobel d’économie.
 
@@ -1607,7 +1542,6 @@ Cet impôt a cependant été supprimé en 1986 (3).
 (1) Bastien Lignereux, Les impôts sur le patrimoine de 1789 à nos jours, op. cit, p. 62-67. (2) Loi n° 81-1160 du 30 décembre 1981 de finances pour 1982. (3) Loi n° 86-824 du 11 juillet 1986 de finances rectificative pour 1986. (4) Loi n° 88-1149 du 23 décembre 1988 de finances pour 1989.
 
 <!-- p. 67 -->
-<!-- entete-page: — 67 — -->
 
 Entre 1989 et 2005, les modifications ont majoritairement visé à renforcer l’imposition des hauts patrimoines, à travers des modifications du barème et une limitation des possibilités de réduire l’impôt dû :
 
@@ -1634,7 +1568,6 @@ Enfin, en 2011, le seuil d’assujettissement à l’ISF a été relevé de 800 
 (1) Article 6 de la loi n° 95-1346 de finances pour 1996. (2) Loi n° 2007-1223 du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat. (3) Article 1er loi n° 2011-900 du 29 juillet 2011 de finances rectificative pour 2011.
 
 <!-- p. 68 -->
-<!-- entete-page: — 68 — -->
 
 seulement deux tranches d’imposition (0,25 % jusqu’à 3 millions d’euros et 0,5 % au-delà), assorties d’une suppression du mécanisme de plafonnement.
 
@@ -1663,7 +1596,6 @@ Par ailleurs, le seuil d’imposition a été maintenu à 1,3 million d’euros,
 (1) Articles 885 N à 885 R anciens du CGI.
 
 <!-- p. 69 -->
-<!-- entete-page: — 69 — -->
 
 Enfin l’ISF pouvait être minoré par deux réductions d’impôt à vocation incitative :
 
@@ -1697,7 +1629,6 @@ Cela traduit le fait que, malgré les nombreux dispositifs de faveur, l’ISF b�
 (1) Article 885-0 V bis du CGI. (2) Article 880 V bis A du CGI. (3) Rapport d’information n° 42 fait au nom de la commission des finances du Sénat sur l’évaluation de la transformation de l’impôt sur la fortune en impôt sur la fortune immobilière et de la création du prélèvement forfaitaire unique, octobre 2019.
 
 <!-- p. 70 -->
-<!-- entete-page: — 70 — -->
 
 - Au total, il résultait de l’ensemble de ces paramètres, et particulièrement de l’exonération sans limite du patrimoine professionnel et du plafonnement de l’ISF à 75 % du revenu fiscal de référence, que l’ISF s’est progressivement transformé en un impôt combinant une assiette mitée et des taux élevés, ce qui n’a pas contribué à sa lisibilité et à son acceptabilité.
 
@@ -1720,7 +1651,6 @@ En effet, en 2012 (1), le Conseil constitutionnel a censuré la prise en compte 
 (1) Décision n° 2012-662 DC du 29 décembre 2012, Loi de finances pour 2013, cons. 95.
 
 <!-- p. 71 -->
-<!-- entete-page: — 71 — -->
 
 Pour les plus hauts patrimoines, le mécanisme pouvait même permettre d’« annuler » entièrement l’impôt.
 
@@ -1735,7 +1665,6 @@ DÉCLARÉS À L’ISF, SELON LEUR COMPOSITION
 Source : France stratégie, Comité d’évaluation des réformes de la fiscalité du capital.
 
 <!-- p. 72 -->
-<!-- entete-page: — 72 — -->
 
 ii.  Principalement motivée par un contexte de concurrence fiscale, la transformation de l’ISF en un impôt sur le seul patrimoine immobilier a restitué 3 milliards d’euros aux contribuables, très inégalement répartis
 
@@ -1758,7 +1687,6 @@ Le motif déterminant la suppression d’un prélèvement sur la détention du p
 (1) Article 31 de la loi n° 2017-1837 du 30 décembre 2017 de finances pour 2018.
 
 <!-- p. 73 -->
-<!-- entete-page: — 73 — -->
 
 À l’appui de la réforme, le Gouvernement a avancé qu’elle devrait répondre à un objectif de réallocation de l’épargne vers l’investissement qualifié de « productif ».
 
@@ -1785,7 +1713,6 @@ Les gains ont été concentrés sur les 0,5 % des ménages les plus aisés (soit
 (1) Joël Giraud, rapport n° 2169 relatif à l’application des mesures fiscales, juillet 2019. En 2018, 132 722 redevables ont été soumis à l’IFI, avec un patrimoine taxable de 309 milliards d’euros. (2) INSEE, Simulation des effets redistributifs de la transformation de l’ISF en IFI à l’aide du modèle Ines, décembre 2019. (3) Budget 2019 : quels effets pour les ménages ?, IPP, note n° 37, janvier 2019.
 
 <!-- p. 74 -->
-<!-- entete-page: — 74 — -->
 
 Selon France Stratégie (1), le passage à l’IFI a eu pour conséquence d’exonérer d’impôt sur le stock de patrimoine l’essentiel des contribuables les moins fortunés de l’ISF : au sein du premier décile de patrimoine ISF, neuf contribuables ISF de 2017 sur dix ne sont plus contribuables à l’IFI.
 
@@ -1810,7 +1737,6 @@ Alors que ces trois catégories de revenus financiers faisaient l’objet de ré
 Quelle taxation du capital, avant et après la réforme de 2018. p. 10. (2) Article 28 de la loi n° 2017-1837 du 30 décembre 2017 de finances pour 2018.
 
 <!-- p. 75 -->
-<!-- entete-page: — 75 — -->
 
 L’imposition des produits de cession du patrimoine mobilier non financier
 
@@ -1845,7 +1771,6 @@ Avant application de ces deux abattements, s’y ajoutait en outre un crédit d�
 (1) Loi n° 65-566 du 12 juillet 1965 modifiant l’imposition des entreprises et des revenus de capitaux mobiliers. (2) Article 93 de la loi n° 2003-1311 du 30 décembre 2003 de finances pour 2004. (3) Article 76 de la loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006. (4) Article 9 de la loi n° 2012-1509 du 29 décembre 2012 de finances pour 2013.
 
 <!-- p. 76 -->
-<!-- entete-page: — 76 — -->
 
 plafonné à 115 euros par redevable, qui a été supprimé par la loi de finances pour 2011 (1).
 
@@ -1862,7 +1787,6 @@ Si, concernant les dividendes, l’assujettissement au barème consistait à ré
 (1) Article 7 de la loi n° 2010-1657 du 29 décembre 2010 de finances pour 2011. (2) Article 10 de la loi n° 2007-1719 du 30 décembre 2005 de finances pour 2006. (3) Article 6 de la loi n° 2010-1657 du 29 décembre 2010 de finances pour 2011. (4) Article 20 de la loi n° 2011-1978 du 28 décembre 2011 de finances rectificative pour 2011. (5) Articles 9 à 11 de la loi n° 2012-1509 du 29 décembre 2012 de finances pour 2013. (6) Les personnes dont le foyer a un revenu fiscal de référence de moins de 50 000 euros (ou 75 000 euros pour les couples) pouvaient être dispensées de ce prélèvement.
 
 <!-- p. 77 -->
-<!-- entete-page: — 77 — -->
 
 <!-- tableau id=p077-t090 pages=77 -->
 - **Titre** : ÉVOLUTION DES TAUX DES PRÉLÈVEMENTS APPLICABLES AUX DIVIDENDES
@@ -1920,7 +1844,6 @@ Le tableau suivant présente l’évolution de la fiscalité appliquée, compte 
 (1) Ces revenus comprennent également les créances, les dépôts, les cautionnements et comptes courants, les bons de caisse et les bons de capitalisation. (2) Loi n° 65-997 du 29 novembre 1965 portant loi de finances pour 1966.
 
 <!-- p. 78 -->
-<!-- entete-page: — 78 — -->
 
 À l’instar du changement de régime fiscal applicable aux dividendes, la mise au barème obligatoire introduite par la loi de finances pour 2013, assortie d’un remplacement du PFL par un PFO, a abouti à une hausse significative du taux marginal d’imposition au barème de l’IR des produits de placement à revenu fixe, porté à 62 % (1).
 
@@ -1937,7 +1860,6 @@ Le tableau suivant présente l’évolution de ce taux, qui atteignait 19 % au d
 (1) En intégrant le taux marginal de l’impôt sur le revenu de 45 %, la surtaxe dite « Fillon » de 4 % et la déductibilité de 5,1 % de la CSG, le taux marginal au titre de l’IR est de 46,5 %. Avec les prélèvements sociaux de 15,5 %, on aboutit à un taux global de 62 %. (2) Loi n° 99-1172 du 30 décembre 1999 de finances pour 2000.
 
 <!-- p. 79 -->
-<!-- entete-page: — 79 — -->
 
 <!-- sommaire -->
 - ÉVOLUTION DES TAUX DE TAXATION DES PLUS-VALUES MOBILIÈRES (en %) Prélèvements sociaux Année PFL dont CSG PFL + PS (PS) 1966 15 0 – — p. 15
@@ -1954,7 +1876,6 @@ Le tableau suivant présente l’évolution de ce taux, qui atteignait 19 % au d
 - Tout en soumettant les plus-values mobilières au barème progressif de l’IR, la loi de finances pour 2013 a cherché à en atténuer les rigueurs, au moyen d’abattements pour durée de détention. À défaut, la constitutionnalité d’une imposition des plus-values à un taux élevé – comme le taux marginal du barème de l’IR – couplée à l’absence de prise en compte de l’érosion monétaire aurait été douteuse, car elle aurait méconnu les véritables capacités contributives du contribuable. Ces abattements ont été marqués par une très grande instabilité, qui a accru l’illisibilité globale de cette fiscalité pour les redevables. LES ABATTEMENTS POUR DURÉE DE DÉTENTION DE LA LOI DE FINANCES POUR 2013 Durée de détention Abattement 2 ans à moins de 4 ans 20 % 4 ans à moins de 6 ans 30 % Plus de 6 ans 40 % Source : commission des finances. À la suite des assises de l’entreprenariat et de la fronde des entrepreneurs dite « des pigeons » dans le courant de l’année 2013, la loi de finances pour 2014 (1) a revu le cadencement et les taux d’abattements adoptés l’année précédente et (1) Article 17 de la loi n° 2013-1278 du 29 décembre 2013 de finances pour 2014.
 
 <!-- p. 80 -->
-<!-- entete-page: — 80 — -->
 
 créé un abattement renforcé spécifiquement applicable aux créateurs d’entreprises, réservé aux cessions de titres de sociétés soumises à l’IS existant depuis moins de 10 ans et relevant de la catégorie des PME.
 
@@ -1993,7 +1914,6 @@ Le total de 30 % est en effet, concernant les dividendes :
 (1) Article 150-0 D ter du CGI.
 
 <!-- p. 81 -->
-<!-- entete-page: — 81 — -->
 
 - Le redevable a toutefois la possibilité d’opter pour une imposition au barème de l’IR lors de la déclaration en année n+1 et cette option est alors applicable à l’ensemble des revenus du capital entrant dans le champ du PFU (voir infra).
 
@@ -2022,7 +1942,6 @@ Dans le cas le plus fréquent, l’imposition est alors effectuée au barème pr
 (1) Bofip BOI-RSA-ES-20-10-20-50.
 
 <!-- p. 82 -->
-<!-- entete-page: — 82 — -->
 
 revenus de capitaux mobiliers.
 
@@ -2051,7 +1970,6 @@ Ce choix est logiquement minoritaire, dans la mesure où, sauf dans les cas de p
 Hubert Finances du 26 septembre 2014, affaire « Gaillochet » et n° 408867 du 15 février 2019, Royal Moto France.
 
 <!-- p. 83 -->
-<!-- entete-page: — 83 — -->
 
 Comme le montre le tableau suivant, entre 2018 et 2021, les montants d’IR établis, sur les avis d’imposition, par application du barème progressif, se sont élevés en moyenne à 675 millions d’euros par an, contre 5,3 milliards d’euros pour les montants d’IR résultant de l’application du PFU.
 
@@ -2090,7 +2008,6 @@ Il en irait de même dans le cas d’un contribuable qui aurait gonflé les abat
 - Inversement, au titre du droit à l’erreur, les contribuables qui n’ont pas opté pour l’imposition au barème au moment de leur déclaration de revenus peuvent formuler une demande tardive en ce sens.
 
 <!-- p. 84 -->
-<!-- entete-page: — 84 — -->
 
 Dans une réponse à une question écrite de la députée Valérie Rabault (1), publiée le 25 février 2020, le ministre de l’action et des comptes publics avait indiqué qu’en 2018, 8 millions de foyers imposés au PFU auraient eu intérêt à opter pour le barème progressif de l’IR.
 
@@ -2117,7 +2034,6 @@ La justification de cette exclusion des plus-values mobilières du champ de la r
 (1) Question écrite n° 24560 de Mme Valérie Rabault (lien).
 
 <!-- p. 85 -->
-<!-- entete-page: — 85 — -->
 
 modalités complexes de calcul de la plus-value taxable. Le contribuable a par exemple la faculté d’imputer les moins-values au titre d’une même année sur la plus-value de son choix. Pour les titres acquis avant le 1er janvier 2018, les contribuables peuvent arbitrer entre application du PFU et imposition au barème pour bénéficier des anciens abattements pour durée de détention qui demeurent applicables à ces titres.
 
@@ -2147,7 +2063,6 @@ RENDEMENT BUDGÉTAIRE À L’IR DE L’IMPÔT SUR LES REVENUS DES CAPITAUX
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: — 86 — -->
 
 9 000
 
@@ -2188,7 +2103,6 @@ Source : France Stratégie, Évaluation des réformes de la fiscalité du capita
 Inversement ces distributions avaient fortement baissé en 2013 à la suite de la mise au barème des revenus financiers des particuliers.
 
 <!-- p. 87 -->
-<!-- entete-page: — 87 — -->
 
 Les variations du rendement budgétaire à la hausse en 2018, comme à la baisse en 2013, sont ainsi une fonction directe de changements dans les distributions des dividendes de la part de contribuables disposant de la capacité de les contrôler.
 
@@ -2207,7 +2121,6 @@ En effet, France stratégie a constaté que les ménages ayant déclaré des div
 (1) France Stratégie, Évaluation des réformes de la fiscalité du capital – Actualisation des données, 20 octobre 2022.
 
 <!-- p. 88 -->
-<!-- entete-page: — 88 — -->
 
 La hausse des prélèvements sociaux sur l’ensemble des revenus du capital
 
@@ -2226,7 +2139,6 @@ ENTRE BRANCHES DE LA SÉCURITÉ SOCIALE
 Source : commission des comptes de la sécurité sociale. Les comptes de la sécurité sociale, septembre 2022. p. 61.
 
 <!-- p. 89 -->
-<!-- entete-page: — 89 — -->
 
 # c. La mise en place du PFU a permis de revoir le périmètre de certaines dépenses fiscales en matière d’épargne
 
@@ -2264,7 +2176,6 @@ Source : commission des comptes de la sécurité sociale. Les comptes de la séc
 (1) Conseil des prélèvements obligatoires, op. cit. p. 114.
 
 <!-- p. 90 -->
-<!-- entete-page: — 90 — -->
 
 # logement (CEL) et le versement d’une prime d’État, complémentaire du prêt immobilier accordé sur le fondement du plan.
 
@@ -2285,7 +2196,6 @@ Par ailleurs, les enjeux de la fiscalité de l’épargne salariale relevaient d
 (1) Assemblée nationale, Rapport d’information n° 1088 de M. Louis Margueritte et Mme Eva Sas, sur l’évaluation des outils fiscaux et sociaux de partage de la valeur dans l’entreprise, 12 avril 2023 (2) Assemblée nationale, Commission des finances, Mission d’information sur la rémunération de l’épargne populaire et des classes moyennes (lien).
 
 <!-- p. 91 -->
-<!-- entete-page: — 91 — -->
 
 i.  La normalisation de la fiscalité des revenus de l’assurance-vie doit être poursuivie
 
@@ -2306,7 +2216,6 @@ Cependant, cette dépense fiscale résulte principalement d’un stock d’encou
 - Apparus dans l’entre-deux-guerres, les contrats d’assurance-vie n’ont subi aucune fiscalité jusqu’à la loi de finances pour 1983 (2) qui a posé le principe de l’imposition des produits issus de ces contrats, tout en maintenant une exonération complète des contrats souscrits antérieurement, y compris au titre des primes versées par la suite. Il aura fallu attendre la loi de finances pour 2020 (3) pour qu’il soit mis fin à l’exonération complète des produits des contrats d’assurance-vie souscrits avant le 1er janvier 1983, les produits perçus à compter du 1er janvier 2020 (1) France Assureurs, communiqué de presse du 1er juin 2023 (lien). (2) Article 14 de la loi n° 82-1126 du 29 décembre 1982 de finances pour 1983. (3) Article 9 de la loi de finances pour 2020, résultant de l’adoption, par l’Assemblée nationale, d’un amendement de Jean-Noël Barrot.
 
 <!-- p. 92 -->
-<!-- entete-page: — 92 — -->
 
 et se rattachant à des primes versées depuis le 10 octobre 2019 étant désormais taxables.
 
@@ -2325,7 +2234,6 @@ L’accumulation, par couches successives, des régimes d’imposition distincts
 (1) Il s’agit de la date du dépôt du projet de loi de finances comportant cette mesure. (2) Décision n° 2013-682 DC du 19 décembre 2013, cons. 13 à 20.
 
 <!-- p. 93 -->
-<!-- entete-page: — 93 — -->
 
 IMPOSITION DES GAINS ISSUS DE CONTRATS D’ASSURANCE VIE
 
@@ -2363,7 +2271,6 @@ IMPOSITION DES GAINS ISSUS DE CONTRATS D’ASSURANCE VIE
 (1) I quater de l’article 125-0 A du CGI (2) Article 39 de la loi n° 2004-1484 du 30 décembre 2004 de finances pour 2006. (3) 1° du I de l’article 125-0 A du CGI.
 
 <!-- p. 94 -->
-<!-- entete-page: — 94 — -->
 
 - Indépendamment des contraintes liées aux droits acquis liés aux primes versés par le passé, les principaux avantages de la fiscalité des gains de l’assurance-vie sont donc, sous condition de durée de détention :
 
@@ -2386,7 +2293,6 @@ Un des motifs avancés pour cet alignement serait de rapprocher la fiscalité de
 Le régime de l’assurance-vie inciterait ainsi réellement à la détention longue, alors que ces incitations sont aujourd’hui détournées par la possibilité de « prendre date » en ouvrant un contrat sans pour autant y verser des sommes importantes dans un premier temps et de se servir seulement dans un second temps de ce support devenu fiscalement avantageux.
 
 <!-- p. 95 -->
-<!-- entete-page: — 95 — -->
 
 Les rapporteurs relèvent que, jusqu’à la loi de finances pour 1990 (1), le régime fiscal de l’assurance-vie était précisément fondé sur l’ancienneté réelle des versements et non sur la date d’ouverture du contrat.
 
@@ -2411,7 +2317,6 @@ Distribué depuis novembre 2019, il comprend un PER individuel, accueillant les 
 (1) Loi n° 89-935 du 29 décembre 1989 de finances pour 1990. (2) Articles L. 224-1 à L. 224-40 du code monétaire et financier. (3) Article 71 de la loi n° 2019-486 du 22 mai 2019 relative à la croissance et la transformation des entreprises, et ordonnance n° 2019-766 du 24 juillet 2019 portant réforme de l’épargne retraite.
 
 <!-- p. 96 -->
-<!-- entete-page: — 96 — -->
 
 À compter du départ à la retraite (1), le PER permet d’obtenir, à la liquidation du plan, le versement d’un capital ou une rente viagère, la loi PACTE ayant facilité la combinaison de ces deux modalités.
 
@@ -2443,7 +2348,6 @@ Néanmoins, les flux nets d’épargne retraite augmentent depuis 2018, avec 9 m
 (1) La loi autorise des cas de déblocage anticipé, dont le décès du conjoint, l’expiration des droits à chômage ou l’acquisition de la résidence principale.
 
 <!-- p. 97 -->
-<!-- entete-page: — 97 — -->
 
 MONTANTS DES FLUX NETS (COTISATIONS – PRESTATIONS)
 
@@ -2486,7 +2390,6 @@ En cas de faibles revenus d’activité ou de déficit professionnel, il est app
 (1) Article 163 quatervicies du CGI.
 
 <!-- p. 98 -->
-<!-- entete-page: — 98 — -->
 
 # l’IR mais financent des prestations de retraite qui sont imposées à l’IR en tant que revenus de remplacement lors de leur perception.
 
@@ -2513,7 +2416,6 @@ Si l’épargnant a fait le choix de ne pas déduire les versements initiaux de 
 (1) c du 4° bis de l’article 81 du CGI. (2) b bis du 5 de l’article 158 du CGI.
 
 <!-- p. 99 -->
-<!-- entete-page: — 99 — -->
 
 - en cas de sortie en capital, les sommes correspondant aux versements initialement inclus dans le revenu imposable sont exonérées d’IR, seuls les produits de l’épargne restant imposés au PFU ;
 
@@ -2534,7 +2436,6 @@ Il a également été proposé d’améliorer le traitement fiscal des sorties e
 Recommandation : Repenser le régime fiscal de l’épargne retraite afin que ses avantages ne soient pas concentrés sur les contribuables à hauts revenus.
 
 <!-- p. 100 -->
-<!-- entete-page: — 100 — -->
 
 # d. Les perspectives d’accroissement de la contribution des revenus financiers aux finances publiques ne sauraient être écartées
 
@@ -2563,7 +2464,6 @@ TAUX MARGINAL D’IMPOSITION DES DIVIDENDES DES PARTICULIERS
 (1) France Stratégie, Comité d’évaluation des réformes de la fiscalité du capital. Troisième rapport Avis du comité, octobre 2021 p. 10. (2) Article 233 sexies du CGI.
 
 <!-- p. 101 -->
-<!-- entete-page: — 101 — -->
 
 TAUX MARGINAL D’IMPOSITION DES PLUS-VALUES MOBILIÈRES DES PARTICULIERS
 
@@ -2591,7 +2491,6 @@ PUIS À L’IFI
 Source : France stratégie, Comité d’évaluation des réformes de la fiscalité du capital
 
 <!-- p. 102 -->
-<!-- entete-page: — 102 — -->
 
 Les travaux de France Stratégie ont porté en outre sur les départs et retours des contribuables « fortunés » qui déclarent plus de 50 000 à 100 000 euros de revenus mobiliers par an. Contrairement à l’analyse des départs et retours des assujettis à l’ISF-IFI, cela permet de conserver un périmètre d’observation constant dans le temps.
 
@@ -2612,7 +2511,6 @@ Le seul changement objectivable réside dans le fait que, parmi les contribuable
 De même, l’indisponibilité des données ne permet pas d’identifier si les ménages dont les dividendes ont fortement augmenté entre 2017 et 2018 ont réinvesti tout ou partie de ce surcroît de revenu dans les actions d’autres entreprises.
 
 <!-- p. 103 -->
-<!-- entete-page: — 103 — -->
 
 Pour ceux de ces ménages qui étaient, par ailleurs, assujettis à l’ISF, il a toutefois été possible de suivre l’évolution du patrimoine immobilier : il apparaît que pour les ménages dont les dividendes ont augmenté en 2018 d’un montant compris entre 100 000 et un million d’euros, le patrimoine immobilier a augmenté concomitamment, en moyenne, de 150 000 euros.
 
@@ -2637,7 +2535,6 @@ Depuis 2018, la baisse du taux d’IS a accru la rentabilité des entreprises, c
 Concernant le PFU, le principal apport de la réforme de 2017, à savoir son taux forfaitaire et son application uniforme aux différentes catégories de revenus financiers, peut, sans difficultés, être conservé dans la mesure où cette réforme a rendu la fiscalité du capital plus claire et lisible.
 
 <!-- p. 104 -->
-<!-- entete-page: — 104 — -->
 
 En revanche, il peut être envisagé de faire évoluer le taux du PFU, inchangé depuis cinq années, sans que la perspective d’une hausse modérée ne fasse immédiatement ressurgir le spectre de « l’instabilité fiscale ».
 
@@ -2662,7 +2559,6 @@ En 2017, la Belgique a porté de 27 % à 30 % le taux de sa retenue à la source
 - l’épargne des neuf premiers déciles prend rarement la forme d’une détention directe d’actions ou de droits sociaux mais plus fréquemment celle d’une détention intermédiée au travers d’investisseurs institutionnels et assortie de (1) Après application de la retenue à la source, la Suisse applique l’imposition selon le barème général de l’impôt sur le revenu (au niveau confédéral et cantonal), avec crédit d’impôt au titre de la retenue à la source, remboursable le cas échéant.
 
 <!-- p. 105 -->
-<!-- entete-page: — 105 — -->
 
 régimes fiscaux plus favorables (épargne réglementée, assurance-vie, épargne retraite, plans épargne en actions…).
 
@@ -2687,7 +2583,6 @@ En conséquence, ils proposent des « prélèvements exceptionnels et explicitem
 (lien).
 
 <!-- p. 106 -->
-<!-- entete-page: — 106 — -->
 
 Un prélèvement dédié, explicitement temporaire et calibré ex ante en fonction du coût anticipé de la transition pour les finances publiques serait ainsi assis sur le patrimoine financier des ménages les plus aisés.
 
@@ -2708,7 +2603,6 @@ Une démarche internationale visant à instaurer une contribution mondiale sur l
 2021 qui a défini différents types de règles globales de lutte contre l’érosion de la base d’imposition, suivies de commentaires adoptés le 11 mars 2022, et d’une série d’instructions complémentaires publiées le 2 février 2023.
 
 <!-- p. 107 -->
-<!-- entete-page: — 107 — -->
 
 Au demeurant, les ménages les plus fortunés ont disproportionnellement bénéficié, pour accroître leurs patrimoines, d’une fiscalité faible dans un contexte de concurrence fiscale internationale.
 
@@ -2731,7 +2625,6 @@ Comme l’ont établi les travaux de France Stratégie évaluant la réforme du 
 La hausse du volume des dividendes observée depuis la réforme de 2018 correspond ainsi essentiellement à une baisse de l’épargne des entreprises, donc à un déplacement des frontières, mouvantes, entre patrimoine privé des ménages et patrimoine financier des entreprises.
 
 <!-- p. 108 -->
-<!-- entete-page: — 108 — -->
 
 Ces constats sont nourris en particulier par des travaux récents de l’Institut des politiques publiques (1) qui ont montré l’incidence, sur l’imposition des revenus professionnels des très grandes fortunes, des mécanismes de mise en place de sociétés permettant d’y loger des revenus épargnés puis réinvestis sans subir autrement que marginalement une imposition personnelle, à l’IR, de ces revenus financiers.
 
@@ -2776,7 +2669,6 @@ La catégorie « intérêts » comprend les placements à vue et les intérêts 
 (1) Notes IPP, n° 92, juin 2023, Laurent Bach, Antoine Bozio, Arthur Guillouzouic, Clément Malgouyres, Quels impôts les milliardaires paient-ils ? 8 p. (lien)
 
 <!-- p. 109 -->
-<!-- entete-page: — 109 — -->
 
 Enfin, en parallèle, les sociétés non financières ont enregistré, en ressources, 180,1 milliards d’euros de dividendes.
 
@@ -2807,7 +2699,6 @@ En revanche, lorsque les conditions de niveau de participation ne sont pas satis
 (1) Articles 145 et 216 du CGI.
 
 <!-- p. 110 -->
-<!-- entete-page: — 110 — -->
 
 Cette QPFC est imposée au taux normal de l’IS acquitté par la société qui reçoit les dividendes, ce qui aboutit à une imposition effective de la remontée de dividendes de 1,25 % (25 % X 5 %), voire de 0,25 % (25 % X 1 %).
 
@@ -2830,7 +2721,6 @@ Elles peuvent procurer à leurs dirigeants des revenus « non visibles » (5) r�
 (1) a quinquies du I de l’article 219 du CGI. (2) Article 39 de la loi n° 2004-1485 du 30 décembre 2004 de finances rectificative pour 2004. (3) Article 4 de la loi n° 2011-1117 du 19 septembre 2011 de finances rectificative pour 2011. (4) Article 22 de la loi n° 2012-1509 du 29 décembre 2012 de finances pour 2013. (5) Revue de l’OFCE, 122 (2012) Guillaume Allègre, Matthieu Plane, Xavier Timbeau, Réformer la fiscalité du patrimoine, 32 p.
 
 <!-- p. 111 -->
-<!-- entete-page: — 111 — -->
 
 - Un propriétaire de sociétés peut ainsi, à son libre choix :
 
@@ -2857,7 +2747,6 @@ La loi de finances pour 2019 (2) a en outre élargi la portée de ce régime de 
 S’il vise à favoriser l’investissement dans les PME et à améliorer le financement de l’économie, ce mécanisme de report d’imposition de la plus-(1) Article 150-O B ter du CGI. (2) Article 115 de la loi n° 2018-1317 du 28 décembre 2018 de finances pour 2019.
 
 <!-- p. 112 -->
-<!-- entete-page: — 112 — -->
 
 value constatée lors d’apports de titres effectués à des sociétés contrôlées par l’apporteur constitue un avantage considérable et expose au risque que, de reports en reports, une plus-value croissante ne soit, au final, jamais imposée.
 
@@ -2880,7 +2769,6 @@ La part du revenu économique non prise en compte par le RFR ne serait donc, en 
 (1) Notes IPP, n° 92, juin 2023 op. cit. (2) L’IPP inclut dans le revenu économique les cotisations sociales non-contributives (maladie, famille), qui ne sont pas incluses dans le revenu fiscal, mais pas les cotisations sociales contributives (retraite et chômage) qui représentent une forme d’assurance obligatoire.
 
 <!-- p. 113 -->
-<!-- entete-page: — 113 — -->
 
 <!-- tableau id=p113-t090 pages=113 -->
 - **Titre** : DISTRIBUTION DES REVENUS EN 2016
@@ -2907,7 +2795,6 @@ Pour 75 ménages de « milliardaires », 97 % du revenu économique n’est pas 
 Ce constat est la conséquence logique de la très forte concentration des biens professionnels au sommet de la distribution des patrimoines, qui prennent alors la forme de titre de sociétés cotées ou non cotées, comme illustré par le graphique suivant, qui compare la part, dans le patrimoine des centiles et millimes supérieurs, des biens professionnels et des biens entrant dans l’assiette de l’ancien ISF.
 
 <!-- p. 114 -->
-<!-- entete-page: — 114 — -->
 
 RÉPARTITION DU PATRIMOINE DES TROIS CENTILES SUPÉRIEURS
 
@@ -2920,7 +2807,6 @@ En rapportant le RFR à l’ensemble des impôts personnels (IR, prélèvements 
 Cependant, les résultats sont très différents en rapportant l’ensemble de la fiscalité applicable au revenu économique, le prélèvement paraissant régressif à partir des 0,01 % les plus riches, dont les revenus, ainsi définis, ne supportent plus principalement l’impôt progressif sur le revenu mais avant tout l’impôt proportionnel sur les bénéfices des sociétés.
 
 <!-- p. 115 -->
-<!-- entete-page: — 115 — -->
 
 PROGRESSIVITÉ DE L’IMPOSITION DU REVENU ÉCONOMIQUE
 
@@ -2945,7 +2831,6 @@ Ce constat ne saurait cependant justifier l’absence de réforme et les rapport
 (1) 59 % en tenant compte de la contribution exceptionnelle sur les hauts revenus et des prélèvements sociaux.
 
 <!-- p. 116 -->
-<!-- entete-page: — 116 — -->
 
 Si les rapporteurs sont en effet convaincus que les groupes de sociétés sont utiles et nécessaires, en ce qu’ils constituent un outil de développement des entreprises, les dérives constatées sont quant à elles préjudiciables. Une société holding est vertueuse lorsque les dividendes qu’elle perçoit sont réinvestis ; elle devient problématique lorsque le capital y stagne.
 
@@ -2966,7 +2851,6 @@ Enfin, une imposition au taux « contrefactuel » de 59 % présenté par l’IPP
 (1) Directive 2011/96/UE du Conseil du 30 novembre 2011 concernant le régime fiscal commun applicable aux sociétés mères et filiales d’États membres différent. (2) Conseil constitutionnel, décision n° 2012-662 DC du 29 décembre 2012, considérants 86 à 96. Le Conseil a ainsi censuré l’intégration dans le calcul du plafonnement de l’ISF des bénéfices ou revenus que le redevable n’a pas réalisés ou dont il ne dispose pas et exigé qu’il soit « établi que ces biens sont, dans les faits, à la disposition de l’actionnaire ou de l’associé ».
 
 <!-- p. 117 -->
-<!-- entete-page: — 117 — -->
 
 - Le premier levier est d’accroître le taux de l’impôt sur les sociétés ou de le rendre progressif, puisqu’il s’agit, de fait, du premier impôt acquitté par les détenteurs du capital.
 
@@ -2987,7 +2871,6 @@ Compte tenu de la baisse du taux normal de l’IS depuis 2017, les rapporteurs c
 Cela permettrait de « mettre du sable » dans les rouages des mécanismes de défiscalisation des revenus financiers par le biais de remontées dans les comptes des holdings.
 
 <!-- p. 118 -->
-<!-- entete-page: — 118 — -->
 
 Recommandation : Pour faire mieux contribuer le patrimoine financier conservé dans des holdings patrimoniales, relever les différentes quotes-parts pour frais et charges (QPFC) applicables aux remontées de dividendes ou aux plus-values de cessions de participations dont elles bénéficient.
 
@@ -3012,7 +2895,6 @@ Cela passerait principalement par deux outils :
 - un prélèvement spécifique et supplémentaire, lors de la transmission des titres, assis sur les plus-values les plus importantes constatées dans le
 
 <!-- p. 119 -->
-<!-- entete-page: — 119 — -->
 
 patrimoine du donataire et du défunt, par exception au principe actuel selon lequel la transmission efface la plus-value constituée antérieurement.
 
@@ -3021,7 +2903,6 @@ Sur ces points, les rapporteurs renvoient aux observations détaillées dans la 
 * *    *
 
 <!-- p. 120 -->
-<!-- entete-page: — 120 — -->
 
 B.  LA FISCALITÉ DES SUCCESSIONS ET DES DONATIONS
 
@@ -3044,7 +2925,6 @@ Enfin, concernant la fiscalité des successions et donations d’entreprises, il
 2021.
 
 <!-- p. 121 -->
-<!-- entete-page: — 121 — -->
 
 L’OCDE recommande ainsi aux pays membres :
 
@@ -3075,7 +2955,6 @@ En outre, la fiscalité des successions et donations aurait un effet favorable s
 Elle permet en effet d’atténuer « l’effet Carnegie » qui résulte du fait que recevoir un héritage ou une donation peut conduire le bénéficiaire à accroître sa consommation et réduire son offre de travail. Cet effet serait plus élevé lorsque l’héritage est reçu tardivement, conduisant plus de personne ayant passé 50 ans à réduire leur activité si elles perçoivent des héritages, de façon croissante à mesure que les montants reçus augmentent.
 
 <!-- p. 122 -->
-<!-- entete-page: — 122 — -->
 
 - Les rapporteurs relèvent cependant que cette approche générale, favorable aux droits de succession et de donation, contraste avec la perception défavorable qu’en ont nos compatriotes, en tout cas telle qu’elle résulte d’enquêtes régulières dans l’opinion.
 
@@ -3100,7 +2979,6 @@ et ses dettes (passif). (3) La double imposition est évitée par l’imputation
 France en application de l’article 784 A du CGI.
 
 <!-- p. 123 -->
-<!-- entete-page: — 123 — -->
 
 donations, et qui s’appliquent selon le degré de proximité familiale unissant le donateur ou le défunt et le bénéficiaire.
 
@@ -3127,7 +3005,6 @@ Les donations de plus de quinze ans sont quant à elles dispensées de rapport f
 (TEPA).
 
 <!-- p. 124 -->
-<!-- entete-page: — 124 — -->
 
 procéder pour autant à de nouvelles réformes d’ensemble, et les principaux paramètres de cette fiscalité n’ont pas été modifiés depuis lors.
 
@@ -3154,7 +3031,6 @@ L’ensemble de ces dispositions a représenté une diminution du rendement annu
 2011-2017, p. 42. (5) Articles 6 à 8 de la lOI n° 2011-900 du 29 juillet 2011 de finances rectificative pour 2011.
 
 <!-- p. 125 -->
-<!-- entete-page: — 125 — -->
 
 respectivement de 35 à 40 % et de 40 à 45 % et aboutissant au barème présenté ci-après, demeuré inchangé depuis lors :
 
@@ -3185,7 +3061,6 @@ respectivement de 35 à 40 % et de 40 à 45 % et aboutissant au barème présent
 - il a porté de dix à quinze ans le délai de rappel des donations ainsi que, par cohérence, des donations-partages (5), des donations intergénérationnelles entre grands-parents et petits-enfants (6) et des « dons manuels » (7) dans un cadre familial, déjà mentionnés, (1) Article 777 du CGI, tableau I. (2) Article 8 de la loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006. (3) Article 790 du CGI. (4) Article 5 de la loi n° 2012-958 du 16 août 2012 de finances rectificative pour 2012. (5) Article 776 A du CGI. (6) Article 776 ter du CGI. (7) Article 790 G du CGI.
 
 <!-- p. 126 -->
-<!-- entete-page: — 126 — -->
 
 - enfin il est revenu sur l’ensemble des actualisations automatiques pour les seuils du barème des DMTG et pour la valeur des abattements applicables pour le calcul de la part nette taxable.
 
@@ -3213,7 +3088,6 @@ Si les successions entre conjoints sont exonérées de droits, les donations ent
 (1) Article 779 du CGI. (2) Article 777 du CGI, tableau II. (3) Articles 790 E et 790 F du CGI.
 
 <!-- p. 127 -->
-<!-- entete-page: — 127 — -->
 
 ÉVOLUTION DE LA PROPORTION DE SUCCESSIONS TAXABLES ET ÉVOLUTION DU MONTANT DE L’ABATTEMENT SUR UN HÉRITAGE REÇU PAR UN ENFANT
 
@@ -3240,7 +3114,6 @@ Les rectifications apportées en 2011 et en 2012 ont conduit, depuis lors, à un
 Il en résulte également une hausse des montants des droits versés. Comme le montre le tableau suivant, entre 2017 et 2021, le montant moyen des droits versés au titre des successions donnant lieu à paiement de droits est passé de 89 463 euros à 110 727 euros, en hausse de 21 264 euros (+ 23,8 %).
 
 <!-- p. 128 -->
-<!-- entete-page: — 128 — -->
 
 <!-- tableau id=p128-t090 pages=128 -->
 - **Titre** : ÉVOLUTION DES MONTANTS DE DROITS VERSÉS
@@ -3315,7 +3188,6 @@ Source : commission des finances, d’après les documents budgétaires.
 [^2]: 2 0 000
 
 <!-- p. 129 -->
-<!-- entete-page: — 129 — -->
 
 - d’un « effet de structure » (1) susceptible d’accroître durablement le taux moyen d’imposition de ces transmissions plus nombreuses, compte tenu d’une part de la baisse du nombre d’enfants par famille, qui réduit l’effet de la fiscalité plus favorable en ligne directe et notamment des abattements, et d’autre part, de la hausse des transmissions en ligne collatérale et entre non-parents, plus lourdement taxées (voir infra) ;
 
@@ -3338,7 +3210,6 @@ France. Revue de l’OFCE, 161 (2019), p. 136 et 137. (2) Assemblée nationale, 
 [^16]: 16 juillet 1998. p. 72.
 
 <!-- p. 130 -->
-<!-- entete-page: — 130 — -->
 
 i.  Le renouvellement régulier des donations personnelles
 
@@ -3373,7 +3244,6 @@ Ce phénomène pourrait être particulièrement marqué en France où l’on con
 (1) Clément Dherbécourt, op. cit.
 
 <!-- p. 131 -->
-<!-- entete-page: — 131 — -->
 
 L’AUGMENTATION DE LA PART DES DONATIONS DANS LES TRANSMISSIONS
 
@@ -3394,7 +3264,6 @@ Le bénéfice est retiré principalement par les patrimoines moyens et supérieu
 (1) CAE Focus n° 077-2021, op. cit, p. 5.
 
 <!-- p. 132 -->
-<!-- entete-page: — 132 — -->
 
 ii.  Les effets du traitement fiscal du démembrement de propriété
 
@@ -3430,7 +3299,6 @@ Lorsque l’usufruit est viager, le barème appliqué, codifié au I de l’arti
 Les usufruits peuvent également être constitués pour une durée fixe ; le II de l’article 669 du CGI estime dans ce cas l’usufruit à 23 % de la valeur de la propriété entière pour chaque période de dix ans, sans fraction et sans égard à l’âge de l’usufruitier.
 
 <!-- p. 133 -->
-<!-- entete-page: — 133 — -->
 
 Le barème de l’usufruit, institué en 1901 (1), n’a pas été modifié jusqu’à la revalorisation opérée par la loi de finances pour 2004 (2) (art. 19) afin de tenir compte de l’évolution de l’espérance de vie.
 
@@ -3453,7 +3321,6 @@ Dans le cas d’un bien immobilier, le prix d’acquisition à retenir pour le c
 (1) Article 13 de la loi du 25 février 1901 porte fixation du budget général des dépenses et des recettes de l’exercice 1901. (2) Article 19 de la loi n° 2003-1311 du 30 décembre 2003 de finances pour 2004.
 
 <!-- p. 134 -->
-<!-- entete-page: — 134 — -->
 
 Les donations assorties d’une réserve d’usufruit ne s’appliquent au demeurant pas seulement aux transmissions de biens immobiliers mais également aux transmissions de titres de société ou de contrats d’assurance-vie, ce qui peut faciliter la transmission de patrimoines considérables.
 
@@ -3476,7 +3343,6 @@ Enfin, outre les effets des donations et du démembrement de propriété, le niv
 - les transmissions intéressant les propriétés en nature de bois et forêts ou les parts de groupements forestiers sont exonérées de droits à concurrence (1) Articles 787 A et 787 B du CGI. (2) Article 790 A du CGI.
 
 <!-- p. 135 -->
-<!-- entete-page: — 135 — -->
 
 de trois quarts de leur montant, sous conditions de garanties de gestion durable (1) ;
 
@@ -3495,7 +3361,6 @@ Source : OCDE, 2021. Impôt sur les successions et les donations dans les pays d
 (1) Article 793 du CGI. (2) Article 793 et 793 bis du CGI. (3) Article 795 A du CGI.
 
 <!-- p. 136 -->
-<!-- entete-page: — 136 — -->
 
 - Ainsi que le relevait le CAE dans l’étude déjà mentionnée (1), les exonérations et exemptions fiscales françaises sont « généreuses par rapport à la norme fiscale et focalisées sur les actifs détenus en nombre par les individus les plus aisés ».
 
@@ -3514,7 +3379,6 @@ L’incidence des droits de succession est donc bien plus forte sur les « class
 (1) Conseil d’analyse économique, Repenser l’héritage, Les notes du CAE, n° 69, décembre 2021.p. 6.
 
 <!-- p. 137 -->
-<!-- entete-page: — 137 — -->
 
 figurant dans le millième des plus fortunés sont frappés d’un taux d’imposition deux fois supérieur à celui applicable aux héritiers du bas du décile supérieur, alors qu’ils disposent d’un patrimoine hérité près de 24 fois plus important… Si le prélèvement demeure progressif, on constate donc que la progressivité est fortement atténuée pour les patrimoines les plus importants.
 
@@ -3539,7 +3403,6 @@ Alors que jusqu’en 2006, l’administration fiscale réalisait des enquêtes r
 (1) Une demande en ce sens a également fait l’objet d’une question écrite de la députée Christine Pires Beaune, à laquelle l’administration n’a pas pu apporter les réponses attendues. Question écrite n° 32562, réponse publiée au Journal officiel le 5 janvier 2021 (lien).
 
 <!-- p. 138 -->
-<!-- entete-page: — 138 — -->
 
 finances publiques (DDFiP) ce qui permettait de suivre l’évolution de la distribution des successions, de donations et de leur taxation, depuis lors, l’administration n’a produit aucune information exploitable permettant de retracer les transmissions effectuées et les droits payés.
 
@@ -3564,7 +3427,6 @@ Les déclarations de donation constituent une source tout aussi précieuse puisq
 (1) Article 800 du CGI. Le dépôt de la déclaration n’est pas obligatoire lorsque l’actif brut successoral, soit la masse des biens avant déduction des dettes, est inférieur à 50 000 euros pour les transmissions en ligne directe et au conjoint survivant, pourvu que les personnes concernées n’aient pas bénéficié antérieurement de la part du défunt d’une donation ou d’un don manuel non enregistré ou non déclaré, et à 3 000 euros pour les transmissions aux autres héritiers (2) Décret n° 55-22 du 4 janvier 1955 portant réforme de la publicité foncière. (3) Article 730-1 du code civil. (4) Un présent d’usage est un cadeau d’un montant relativement modique fait à l’occasion d’un événement particulier (anniversaire, réussite à un examen, mariage, etc.). La modicité s’apprécie relativement aux ressources du donateur. La jurisprudence ne l’admet généralement pas si le présent excède 2 % du patrimoine ou 2,5 % du revenu annuel du donateur.
 
 <!-- p. 139 -->
-<!-- entete-page: — 139 — -->
 
 - Or, ainsi que les représentants de la DGFiP l’ont confirmé aux rapporteurs, les comptables publics des directions départementales contrôlent uniquement la liquidation des droits lors du dépôt des déclarations de succession et ne procèdent à aucune remontée statistique précise sur les patrimoines transmis et le détail des mesures fiscales qui leur ont été appliquées.
 
@@ -3587,7 +3449,6 @@ Il conviendra ensuite que l’administration procède, ou autorise des économis
 (1) Décret n° 2017-770 du 4 mai 2017 portant obligation pour les notaires d’effectuer par voie électronique leurs dépôts de documents auprès des services chargés de la publicité foncière.
 
 <!-- p. 140 -->
-<!-- entete-page: — 140 — -->
 
 Toute inertie en la matière ferait naître le soupçon d’une volonté de masquer les informations, en particulier sur les effets des dispositifs successoraux de faveur et leur concentration au bénéfice des contribuables les plus fortunés.
 
@@ -3620,7 +3481,6 @@ Recommandation :
 - Traiter de façon exhaustive les informations figurant dans les déclarations de donations et successions déterminer la progressivité effective des DMTG, et pour connaître l’incidence, à ce titre, du barème, des abattements et des dispositifs successoraux de faveur selon les niveaux de revenus et de patrimoine des bénéficiaires.
 
 <!-- p. 141 -->
-<!-- entete-page: — 141 — -->
 
 # b. Toute réforme du barème et des abattements des DMTG devra prioritairement réduire les écarts d’impositions entre lignes directe et indirecte
 
@@ -3635,7 +3495,6 @@ Cette approche paraît, à première vue, logique, puisque chacun a, en règle g
 Les écarts d’imposition appliquée sont en effet significatifs, comme le montre le tableau suivant.
 
 <!-- p. 142 -->
-<!-- entete-page: — 142 — -->
 
 COMPARAISON DES ABATTEMENTS ET TARIFS APPLICABLES SELON LE LIEN
 
@@ -3667,7 +3526,6 @@ On constate que l’abattement de 100 000 euros en ligne directe est d’un mont
 - Les éléments de comparaison européenne recueillis par les rapporteurs et présentés dans le tableau suivant montrent au demeurant qu’une différenciation des abattements et des tarifs selon le degré de parenté est appliquée de façon générale, sauf au Royaume-Uni. Mais on constate que la France se singularise par des taux marginaux bien plus élevés en ligne indirecte, même pour les petites transmissions.
 
 <!-- p. 143 -->
-<!-- entete-page: — 143 — -->
 
 <!-- tableau id=p143-t102 pages=143 -->
 - **Titre** : PRINCIPALES CARACTÉRISTIQUES DES ABATTEMENTS ET BARÈMES APPLICABLES AUX SUCCESSIONS ET DONATIONS DANS SIX ÉTATS EUROPÉENS
@@ -3684,7 +3542,6 @@ On constate que l’abattement de 100 000 euros en ligne directe est d’un mont
 - Ainsi que l’a souligné le CPO dans son rapport déjà mentionné, l’article 734 du code civil, fixant l’ordre dans lequel les héritiers sont appelés à succéder par différents liens de parenté, ne connaît pas la catégorie des enfants du conjoint alors qu’il mentionne les descendants des frères et sœurs. En conséquence, les transmissions aux enfants du conjoint sont soumises au taux le plus élevé de 60 %, applicable en l’absence de tout lien de parenté.
 
 <!-- p. 144 -->
-<!-- entete-page: — 144 — -->
 
 Cette différence de traitement entre enfants au sein d’une même famille « recomposée » paraît difficile à justifier. Elle pousse les parents concernés à recourir à des solutions complexes, via l’assurance-vie en particulier, voire par l’adoption de l’enfant du conjoint.
 
@@ -3701,7 +3558,6 @@ Source : CAE Focus n° 077-2021, décembre 2021, Repenser l’héritage : analys
 # La question des évolutions à apporter au barème et aux abattements des DMTG ne saurait donc être dissociée d’une approche d’ensemble fondée
 
 <!-- p. 145 -->
-<!-- entete-page: — 145 — -->
 
 sur une meilleure connaissance des patrimoines transmis et des prélèvements effectivement appliqués, afin que les évolutions soient correctement ciblées et budgétairement soutenables.
 
@@ -3726,7 +3582,6 @@ Or les tendances actuelles au vieillissement de la détention des patrimoines po
 (1) Les opérations de transmission anticipée ne doivent pas être vue uniquement sous l’angle fiscal. C’est bien le code civil qui rend ces opérations possibles, notamment avec l’outil des donations partages. (2) CPO, op. cit. p. 121.
 
 <!-- p. 146 -->
-<!-- entete-page: — 146 — -->
 
 - Les rapporteurs relèvent que, dans la mesure où les patrimoines élevés sont largement concernés par les techniques de planification successorale résultant du renouvellement de donations, assortie le cas échéant d’un démembrement de propriété, toute nouvelle mesure d’allègement des droits de donation, quelle qu’en soit la forme, présente le risque d’être contraire à la recherche d’une plus grande équité.
 
@@ -3747,7 +3602,6 @@ Ce dispositif, renouvelable tous les 15 ans, peut être considéré comme effica
 Recommandation : Adapter les bornes d’âge applicable à l’exonération de droits aux titres de dons de sommes d’argent consentis en pleine propriété dans un cadre familial.
 
 <!-- p. 147 -->
-<!-- entete-page: — 147 — -->
 
 - Si une nouvelle mesure encourageant les donations devait être mise en place sous la forme d’un abattement ad hoc, le rapporteur Jean-Paul Mattei considère qu’elle gagnerait à s’appliquer à toutes les donations, indifféremment du degré de parenté dans le cadre de familles recomposées.
 
@@ -3762,7 +3616,6 @@ Le montant de l’abattement devrait être fixé à un niveau assez élevé pour
 (1) Article 19 de la loi n° 2020-935 du 30 juillet 2020 de finances rectificative pour 2020.
 
 <!-- p. 148 -->
-<!-- entete-page: — 148 — -->
 
 Le dispositif conditionnel d’abattement sur les droits de donation établi
 
@@ -3791,7 +3644,6 @@ Dans cette même logique, Conseil supérieur du notariat a par exemple proposé 
 Afin d’encourager les donations anticipées, le rapporteur Jean-Paul Mattei recommande de privilégier la mise en place de dispositifs d’exonération de droits sous conditions d’emplois des sommes transmises, et appliqués indifféremment du lien de parenté dans le cadre de familles recomposées.
 
 <!-- p. 149 -->
-<!-- entete-page: — 149 — -->
 
 # d. Normaliser la fiscalité des transmissions hors successions
 
@@ -3818,7 +3670,6 @@ Depuis une loi de finances rectificative pour 2013 (5), s’y ajoute en outre un
 (1) France Assureurs, Les Français et l’assurance-vie, septembre 2021. Enquête réalisée par l’institut Opinion way.p 12. 61 % des personnes interrogées considèrent que « L’assurance-vie permet de transmettre son patrimoine dans de bonnes conditions », ce taux atteignant 80 % pour les personnes interrogées détentrices d’un contrat d’assurance-vie. (2) Article 757 B II du CGI. (3) Article 37 de la loi n° 98-1266 du 30 décembre 1998 de finances pour 1999. (4) Article 990 I du CGI. (5) Article 9 de la loi n° 2013-1279 du 29 décembre 2013 de finances rectificative pour 2013.
 
 <!-- p. 150 -->
-<!-- entete-page: — 150 — -->
 
 compte et pour au moins 33 % investis dans certains actifs définis (logement social et intermédiaire, économie sociale et solidaire, capital-risque, ETI).
 
@@ -3847,7 +3698,6 @@ Comme le montre le tableau ci-dessus, ce prélèvement ne s’applique qu’aux 
 (1) C’est la date de présentation par le Gouvernement de la mesure adoptée en loi de finances pour 1999. (2) Article 11 de la loi n° 2011-900 du 29 juillet 2011 de finances rectificative pour 2011. (3) Article 9 de la loi n° 2013-1279 du 29 décembre 2013 de finances rectificative pour 2013.
 
 <!-- p. 151 -->
-<!-- entete-page: — 151 — -->
 
 PRÉLÈVEMENT SUR LES SOMMES VERSÉES PAR LES ORGANISMES D’ASSURANCES
 
@@ -3877,7 +3727,6 @@ En outre, plus de 1 900 de ces bénéficiaires avaient reçu des transmissions d
 (1) Ces constats découlent de l’étude par l’économiste du CAE de la base de données FICOVIE, créée en 2016 à des fins de contrôle fiscal et qui couvre l’ensemble des contrats d’assurance-vie de plus de 7 500 euros (92 % du total des sommes transmises en France par assurance-vie).
 
 <!-- p. 152 -->
-<!-- entete-page: — 152 — -->
 
 Des pistes d’évolution pour élargir la base taxable ou rendre ce prélèvement plus équitable figurent dans un rapport transmis par le Gouvernement au Parlement en novembre 2021 en application de l’article 180 de la loi de finances pour 2020 (1) :
 
@@ -3906,7 +3755,6 @@ Si le PER a donné lieu à l’adhésion à un contrat d’assurance de groupe, 
 (1) Article 180 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020, résultant de l’adoption d’un amendement de Jean-Noël Barrot et de ses collègues du groupe MODEM et indépendants.
 
 <!-- p. 153 -->
-<!-- entete-page: — 153 — -->
 
 - en cas de décès avant 70 ans, la fiscalité des transmissions de contrats d’assurance vie est appliquée, avec un abattement de 152 500 euros sur la part revenant à chaque bénéficiaire, puis un prélèvement spécifique de 20 % jusqu’à 700 000 euros et de 31,25 % au-delà.
 
@@ -3929,7 +3777,6 @@ Cette proposition a cependant été rejetée en nouvelle lecture par l’Assembl
 (1) Article 3 octodecies C, résultant de l’adoption de l’amendement n°I-27 de M. Delcros et des membres du groupe Union Centriste.
 
 <!-- p. 154 -->
-<!-- entete-page: — 154 — -->
 
 la totalité du PER transmis aux héritiers au lieu des seules sommes correspondant à des versements déduits du revenu du titulaire lors de la constitution du plan.
 
@@ -3952,7 +3799,6 @@ Cette démarche visait à éviter que les héritiers d’un chef d’entreprise 
 À l’objectif de favoriser la continuité de l’actionnariat de l’entreprise au stade où, du fait du décès du dirigeant, elle est particulièrement vulnérable, s’est en outre ajouté celui de pousser les dirigeants d’entreprises à envisager leur transmission anticipée, tout en assurant une certaine stabilité de l’actionnariat lors de cette opération.
 
 <!-- p. 155 -->
-<!-- entete-page: — 155 — -->
 
 # a. Un dispositif très favorable, dont les conditions ont été continûment assouplies
 
@@ -3975,7 +3821,6 @@ En cas de donation en pleine propriété avant 70 ans, l’avantage fiscal peut 
 (1) Article 11 de la loi n° 99-1172 du 29 décembre 1999 de finances pour 2000. (2) Article 43 de la loi n° 2003-721 du 1er août 2003 pour l’initiative économique. (3) Article 28 de la loi n° 2005-882 du 2 août 2005 en faveur des petites et moyennes entreprises.
 
 <!-- p. 156 -->
-<!-- entete-page: — 156 — -->
 
 Le dispositif s’applique aux titres de la société opérationnelle objet du pacte (ou à une société holding qualifiée d’animatrice), mais également aux titres des sociétés dites interposées, dans la limite de deux niveaux d’interposition. Un mécanisme de prorata réserve le bénéfice de l’exonération à la fraction de la valeur des titres de la holding de tête correspondant à la participation détenue dans la société opérationnelle : les autres actifs détenus par la holding ne sont pas pris en compte.
 
@@ -4004,7 +3849,6 @@ En outre, l’article 24 de la loi de finances pour 2023, introduit par un amend
 (1) 3° du 2 de l’article 793 du CGI. (2) 4° du 1 de l’article 793 du CGI. L’exonération est conditionnée au fait que les statuts du groupement lui interdisent l’exploitation en faire-valoir direct, que les immeubles à destination agricole constituant le patrimoine du groupement aient été donnés à bail à long terme ou à bail cessible et que les parts aient été détenues depuis deux ans au moins par le donateur ou le défunt. (3) Article 46 de la loi n° 2018-1317 du 28 décembre 2018 de finances pour 2019.
 
 <!-- p. 157 -->
-<!-- entete-page: — 157 — -->
 
 - de nouvelles possibilités de cession ou donation des titres soumis au pacte pendant la phase de l’engagement collectif de conservation, à condition que la cession soit opérée au profit d’un autre associé de cet engagement ; dans ce cas, l’exonération partielle pour le cédant ou le donateur ne sera pas remise en cause en totalité mais seulement à hauteur des parts transmises ;
 
@@ -4027,7 +3871,6 @@ Alors qu’il devait jusqu’alors porter sur 20 % au moins des droits financier
 Les observations des praticiens et des instances représentatives des entrepreneurs ont ainsi contribué à l’actualisation, en décembre 2021, de la doctrine fiscale au Bulletin officiel des finances publiques (Bofip), apportant de nouvelles garanties de lisibilité et d’accessibilité du droit
 
 <!-- p. 158 -->
-<!-- entete-page: — 158 — -->
 
 - Dans un récent rapport sur les reprises et les transmissions d’entreprise (1),, une mission d’information de la délégation aux entreprises du Sénat recommande de ne pas apporter d’assouplissements supplémentaires au Pacte Dutreil, au motif que « vouloir aller plus loin dans l’exonération risquerait d’arriver à un résultat contraire à l’effet recherché : la pérennité du Pacte Dutreil risquerait d’être remise en cause, alors qu’il est précisément question de le sanctuariser ».
 
@@ -4046,7 +3889,6 @@ La constitutionnalité du dispositif dépend donc de l’intensité du lien entr
 MM. Michel Canévet, Rémi Cardon et Olivier Rietmann, fait au nom de la Délégation aux entreprises, 7 octobre 2022. (lien). (2) Conseil constitutionnel, décision° 95-369 DC du 28 décembre 1995, Loi de finances pour 1996.
 
 <!-- p. 159 -->
-<!-- entete-page: — 159 — -->
 
 Des propositions d’assouplissement supplémentaire du pacte Dutreil
 
@@ -4075,7 +3917,6 @@ Des propositions d’assouplissements supplémentaires ont été rejetées par l
 Ce montant, inchangé depuis plus de dix ans, y est qualifié d’« ordre de grandeur », avec un nombre de bénéficiaires « non déterminé ». Ainsi que l’avait relevé la sénatrice Christine Lavarde, ce chiffrage apparaît « extrêmement fragile, dans la mesure où il ne tient pas compte du coût lié aux donations et repose, pour les successions, sur une enquête statistique réalisée en 2006 » (1).
 
 <!-- p. 160 -->
-<!-- entete-page: — 160 — -->
 
 De fait, l’étude précitée du Conseil d’analyse économique a avancé une estimation de coût annuel autour de 2 à 3 milliards d’euros, sur le fondement de données, non confirmées aux rapporteurs par la DGFiP, indiquant un montant total d’actifs transmis de 8 milliards d’euros en 2018 et en 2019. Dans cet ensemble la valeur moyenne d’actifs transmis par pacte serait d’environ 5 millions d’euros, mais les pactes d’une valeur supérieure à 60 millions d’euros représenteraient 40 % du total.
 
@@ -4099,7 +3940,6 @@ Le recours aux pactes Dutreil a en effet connu une montée en puissance initiale
 (1) Sénat, rapport n° 515 de Christine Lavarde sur la proposition de loi n° 343 visant à moderniser la transmission d’entreprise, fait au nom de la commission des finances et déposé le 30 mai 2018, p. 31
 
 <!-- p. 161 -->
-<!-- entete-page: — 161 — -->
 
 NOMBRE DE PACTES DUTREIL SIGNÉS PAR AN
 
@@ -4146,7 +3986,6 @@ Cette évolution correspond sans aucun doute à l’objectif recherché par le l
 On constate que les pactes Dutreil sont généralement signés par un petit nombre de bénéficiaires mais que certains groupes à l’actionnariat familial très étendu peuvent associer dans un pacte Dutreil jusqu’à une vingtaine d’héritiers ou donataires.
 
 <!-- p. 162 -->
-<!-- entete-page: — 162 — -->
 
 NOMBRE DE DONATAIRES OU HÉRITIERS PAR PACTE, POUR LES PACTES SIGNÉS
 
@@ -4195,7 +4034,6 @@ Pour aussi intéressantes qu’elles soient, ces informations lacunaires ne dise
 S’il était constaté que des cessions de titres interviennent rapidement dès que s’achève la phase d’engagement individuel des titres, on pourrait considérer que le pacte Dutreil est largement détourné de son objet et utilisé principalement à des fins d’optimisation fiscale.
 
 <!-- p. 163 -->
-<!-- entete-page: — 163 — -->
 
 Les rapporteurs invitent donc l’administration fiscale à conduire, sans tarder, un chiffrage précis du coût du pacte Dutreil, l’absence d’une évaluation fiable pouvant laisser croire que le dispositif est opaque. Ils invitent également à un recensement de l’ensemble des informations figurant dans les déclarations de succession et de donation mentionnant une transmission de titres de sociétés, et de mettre ces informations à la disposition des centres de recherche qui pourront éclairer le débat public sur ces points essentiels.
 
@@ -4218,7 +4056,6 @@ Recommandation : Rassembler et diffuser des informations exhaustives sur l’uti
 - Les rapporteurs attirent cependant l’attention sur la législation allemande en la matière, alors que, pour justifier les avantages considérables accordés par le Dutreil dans sa forme actuelle, l’exemple des transmissions d’ETI allemandes a été fréquemment mis en avant lors des auditions de la mission d’information.
 
 <!-- p. 164 -->
-<!-- entete-page: — 164 — -->
 
 # La législation allemande module en effet fortement l’avantage fiscal en fonction du montant des biens transmis :
 
@@ -4241,7 +4078,6 @@ En effet, la contrainte de liquidité peut, sans difficulté, être levée au mo
 [^150]: 150 000 euros. Ainsi, lorsque la valeur du patrimoine professionnel ne dépasse pas ce montant, les biens sont totalement exonérés de droits. Si la valeur est supérieure, l’abattement est réduit de la moitié du montant excédant 150 000 euros.
 
 <!-- p. 165 -->
-<!-- entete-page: — 165 — -->
 
 Si les rapporteurs jugent souhaitable que soit mise en place une modulation de l’intensité de l’avantage fiscal procuré par le Dutreil, le critère de seuil retenu par la législation allemande n’apparaît pas opérant pour le rapporteur Jean-Paul Mattei, qui juge qu’il pourrait même être dangereux pour les grandes entreprises. Les rapporteurs s’accordent néanmoins que le fait qu’une réflexion soit menée sur la définition des actifs pouvant être transmis par Dutreil.
 
@@ -4262,7 +4098,6 @@ Les rapporteurs invitent à réfléchir à une évolution de la législation afi
 - Enfin, concernant le périmètre des activités ouvrant droit au bénéfice du Dutreil, les rapporteurs rappellent que le législateur a visé expressément les sociétés exerçant une activité « industrielle, commerciale, artisanale, agricole ou libérale ». Cela exclut logiquement les activités civiles de gestion par une société de son propre patrimoine immobilier, ce qui a conduit la doctrine fiscale à indiquer de façon expresse que sont exclues du bénéfice du Dutreil les « activités de loueurs d’établissements commerciaux ou industriels munis du mobilier ou du matériel nécessaire à leur exploitation » (2), c’est-à-dire les activités de location meublée. (1) Article 397 A (annexe 3 CGI). (2) Bofip, BOI-ENR-DMTG-10-20-40-10, paragraphe 15.
 
 <!-- p. 166 -->
-<!-- entete-page: — 166 — -->
 
 Or dans le cadre d’un contentieux opposant l’administration à des donataires de parts d’une société civile immobilière exerçant l’activité de location meublée qui avaient souhaité bénéficier du Dutreil, la Cour de cassation vient de rendre un jugement considérant que cette activité y est éligible, au motif que, bien que de nature civile, la location meublée est fiscalement imposée dans la catégorie des bénéfices industriels et commerciaux (1).
 
@@ -4273,7 +4108,6 @@ Pour faire échec à cette jurisprudence, le législateur doit donc intervenir, 
 (1) Cass. Com., 1er juin 2023, n° 22-15. 152.
 
 <!-- p. 167 -->
-<!-- entete-page: — 167 — -->
 
 \4.  Des réformes structurelles sont susceptibles de rendre la fiscalité des transmissions plus redistributrice
 
@@ -4298,7 +4132,6 @@ La progressivité peut dès lors être ajustée de façon fine :
 (1) Outre le Conseil d’analyse économique, dans la note précitée, cette proposition figure dans le rapport de la commission internationale présidée par Olivier Blanchard et Jean Tirole, Les grands défis économiques, (lien).
 
 <!-- p. 168 -->
-<!-- entete-page: — 168 — -->
 
 Les DMTG pourraient dès lors être plus résolument qualifiés d’« impôt sur la propriété en provenance d’un tiers », avec des tarifs croissants au-delà d’une certaine valeur des propriétés perçues tout au long d’une vie.
 
@@ -4323,7 +4156,6 @@ Le système fiscal serait donc neutre par rapport au libre choix des familles de
 Christine Pires Beaune et de plusieurs de ses collègues, visant à réformer la fiscalité des droits de succession et de donation : protéger les classes moyennes et populaires et mieux redistribuer les richesses (lien).
 
 <!-- p. 169 -->
-<!-- entete-page: — 169 — -->
 
 Du point de vue de celui qui va transmettre un patrimoine, la fiscalité ne serait donc pas aussi lisible qu’elle ne l’est aujourd’hui.
 
@@ -4346,7 +4178,6 @@ Le rapporteur Nicolas Sansu recommande ainsi de poursuivre les travaux économiq
 L’article 150–0 D du CGI prévoit que le gain net en cas de cession de valeurs mobilières correspond à la différence entre leur prix de vente et « en cas d’acquisition à titre gratuit, leur valeur retenue pour la détermination des droits de mutation ». L’article 150 VB du même code prévoit des dispositions analogues concernant les cessions de biens immobiliers.
 
 <!-- p. 170 -->
-<!-- entete-page: — 170 — -->
 
 Aucun impôt sur le revenu n’est donc payé sur la partie de la plus-value correspondant à la différence entre le prix d’acquisition historique et le prix évalué au moment de la transmission. Les droits de mutation acquittés au moment de la transmission à titre gratuit sont ainsi considérés comme effaçant la dette fiscale potentielle au titre des plus-values antérieures à la transmission.
 
@@ -4377,7 +4208,6 @@ La somme des impôts acquittés se serait alors élevée à 237 750 euros (soit 
 Source : commission des finances, d’après Guillaume Hannezo, FIPADDICT, La grande conversation, 2022 (lien).
 
 <!-- p. 171 -->
-<!-- entete-page: — 171 — -->
 
 - La transmission permet ainsi l’« effacement » au titre de l’impôt sur le revenu, d’une plus-value antérieurement restée « latente », et non imposée, dans le patrimoine du donataire ou du défunt.
 
@@ -4400,7 +4230,6 @@ De même, l’Allemagne ou la Suède prévoient que les titres de société entr
 (1) Guillaume Hannezo, FIPADDICT, op. cit. (2) Sénat, 20 novembre 2002. M. Philippe Marini, Rapport d’information fait au nom de la commission des finances sur les fiscalités des mutations à titre gratuit, p. 44.
 
 <!-- p. 172 -->
-<!-- entete-page: — 172 — -->
 
 historique, ce qui conduira à acquitter, lors de leur revente, la plus-value réalisée depuis l’origine.
 
@@ -4419,7 +4248,6 @@ Enfin, il conviendrait de réfléchir aux modalités selon lesquelles pourraient
 (1) Ce régime, défini à l’article 41 du CGI, prévoit cependant l’exonération de la plus-value en report si l’activité de l’entreprise transmise est poursuivie pendant au moins 5 ans.
 
 <!-- p. 173 -->
-<!-- entete-page: — 173 — -->
 
 - Les rapporteurs relèvent que le Conseil constitutionnel admet que le législateur transfère la charge d’imposition du donateur au donataire en cas de report d’imposition, dès lors que « lorsqu’il accepte la donation, le donataire a une connaissance exacte du montant et des modalités de l’imposition des plus-values placées en report qui grève les titres qu’il reçoit » (1).
 
@@ -4440,7 +4268,6 @@ Recommandation : Pour garantir un traitement fiscal plus équitable en cas de ce
 (1) Conseil constitutionnel, décision n° 2019–775 QPC du 12 avril 2019, cons. 7.
 
 <!-- p. 175 -->
-<!-- entete-page: — 175 — -->
 
 C.  FISCALITÉ DE L’IMMOBILIER
 
@@ -4455,7 +4282,6 @@ Source : Pierre Madec, Évolutions passées et réorientations possibles de la p
 La déconnexion entre les prix immobiliers et les coûts de construction est également importante à souligner et à analyser. Celle-ci illustre la place prise par le foncier dans la valorisation immobilière. À la fin des années 1990, le foncier représentait moins de 20 % du patrimoine immobilier total des ménages. Aujourd’hui, cette part atteint presque 50 %. Autrement dit, plus que la qualité des logements ou leur coût de production, c’est bien la localisation de ces derniers qui s’est fortement valorisée au cours des 20 dernières années.
 
 <!-- p. 176 -->
-<!-- entete-page: — 176 — -->
 
 Les prix du foncier répondent à une logique de compte à rebours
 
@@ -4476,7 +4302,6 @@ L’IFI est un impôt déclaratif, progressif et payable annuellement assis sur 
 (1) Loi n° 2017-1837 du 30 décembre 2017 de finances pour 2018. (2) Sous réserve, pour les personnes de nationalité étrangère, de l’application des conventions fiscales internationales.
 
 <!-- p. 177 -->
-<!-- entete-page: — 177 — -->
 
 La résidence fiscale au sens de l’article 4 B du CGI
 
@@ -4501,7 +4326,6 @@ En 2022, près de 164 000 foyers ont reçu de l’administration fiscale un avis
 (1) Par ailleurs, une exonération partielle d’IFI est prévue, sous conditions, en faveur des bois et forêts, des biens ruraux donnés à bail à long terme et de ceux donnés à bail cessible et des parts de groupements forestiers, de groupements fonciers agricoles et de groupements agricoles fonciers (CGI, art. 976). (2) DGFiP Statistiques | L’impôt sur la fortune immobilière en 2022, avril 2023.
 
 <!-- p. 178 -->
-<!-- entete-page: — 178 — -->
 
 <!-- tableau id=p178-t090 pages=178 -->
 - **Titre** : DONNÉES RELATIVES À L’ISF PUIS L’IFI ENTRE 2012 ET 2022
@@ -4534,7 +4358,6 @@ Au 1er janvier 2022, près de 71 500 foyers avaient déclaré un patrimoine immo
 (1) Ancien article 885 E du CGI, désormais abrogé. (2) « Quinquennat Macron : quelle évolution de la fiscalité des particuliers ? », Dalloz Actualités, 8 avril 2022, contribution de Frédéric Douet, professeur à l’Université Rouen-Normandie et membre du Conseil des prélèvements obligatoires.
 
 <!-- p. 179 -->
-<!-- entete-page: — 179 — -->
 
 NOMBRE DE FOYERS À L’IFI EN 2022 ET IFI MÉDIAN PAR FOYER
 
@@ -4564,7 +4387,6 @@ La part de la résidence principale dans le patrimoine immobilier imposable des 
 (1) « Quinquennat Macron : quelle évolution de la fiscalité des particuliers ? », Dalloz Actualités, 8 avril 2022.
 
 <!-- p. 180 -->
-<!-- entete-page: — 180 — -->
 
 constitue une part prépondérante de celui-ci. Pour les foyers dont le patrimoine taxable pèse entre 1,3 million et 2,5 millions d’euros, la résidence principale, après abattement, représente à elle seule un tiers des biens et des droits taxables. Ce pourcentage passe à 6 % pour les foyers qui disposent d’un patrimoine supérieur à 10 millions d’euros (1).
 
@@ -4579,7 +4401,6 @@ Dans une note de septembre 2022 (3), la fondation IFRAP compare le seuil d’ass
 (1) Ibid. (2) Sénat, Rapport d’information sur l’évaluation de la transformation de l’impôt sur la fortune (ISF) en impôt sur la fortune immobilière (IFI) et de la création du prélèvement forfaitaire unique (PFU) (3) Fondation IFRAP, « Il est urgent de revaloriser les barèmes de l’IR et de l’IFI », Samuel-Frédéric Servière, septembre 2022. (4) Tenu sur base trimestrielle par l’Insee.
 
 <!-- p. 181 -->
-<!-- entete-page: — 181 — -->
 
 ASSUJETTISSEMENT À L’ISF ET À L’IFI SI L’IMPÔT ÉTAIT INDEXÉ SUR LES PRIX DES
 
@@ -4600,7 +4421,6 @@ Il bénéficie principalement aux très hauts patrimoines, dont la valeur de la 
 (1) En retenant le taux d’inflation appliqué pour la revalorisation des seuils du barème de l’impôt sur le revenu voté en loi de finances (soit 5,4 %, d’après les dispositions de l’article 2 de la loi de finances pour 2023). (2) À condition de ne pas détenir le bien par le biais d’une SCI de gestion.
 
 <!-- p. 182 -->
-<!-- entete-page: — 182 — -->
 
 À la demande des rapporteurs, la DGFiP a réalisé une simulation d’un plafonnement de cet abattement :
 
@@ -4625,7 +4445,6 @@ Le plafonnement de l’IFI permet ainsi de limiter la somme de cet impôt et des
 (1) BOI-PAT-IFI-40-30-10.
 
 <!-- p. 183 -->
-<!-- entete-page: — 183 — -->
 
 Le plafonnement, un dispositif tiré des exigences constitutionnelles (1)
 
@@ -4662,7 +4481,6 @@ Cela pose en premier lieu une difficulté pour les redevables. L’évaluation p
 est contrôlé, sauf dispositions contraires, comme en matière de droits d’enregistrement. (3) Article 180 du livre des procédures fiscales (LPF).
 
 <!-- p. 184 -->
-<!-- entete-page: — 184 — -->
 
 contribuable doit alors régler le surplus d’IFI dû sur les trois dernières années, ainsi que les pénalités de retard prévues à l’article 1727 du CGI. En cas de sous-évaluation très significative, l’administration peut invoquer un manquement délibéré de la part du contribuable ; il est alors fait application, outre l’intérêt de retard, d’une majoration des droits de 40 % (1) (article 1729 du CGI).
 
@@ -4685,7 +4503,6 @@ Les rapporteurs recommandent également de réfléchir, alternativement, à la m
 droit.
 
 <!-- p. 185 -->
-<!-- entete-page: — 185 — -->
 
 Recommandation : Mettre en place un système de pré-remplissage des déclarations IFI par la DGFiP, et examiner la possibilité de mettre en place un système de tiers déclarants, qui serait sécurisant pour le contribuable et une garantie sur la qualité de la déclaration.
 
@@ -4706,7 +4523,6 @@ Les revenus locatifs inférieurs à 15 000 euros sont automatiquement soumis au 
 (6) Articles 29 à 31 du CGI.
 
 <!-- p. 186 -->
-<!-- entete-page: — 186 — -->
 
 régime BIC applicable pour la location meublée (cf. infra). Contrairement au régime micro-foncier, il est possible de constater un déficit foncier pouvant être déduit du revenu global de l’année. S’il excède un certain seuil (10 700 euros), la fraction de ce déficit foncier supérieure à ce seuil n’est pas déductible du revenu global mais peut être reportée et déduite durant six ans de l’ensemble des revenus (et durant dix ans des seuls revenus fonciers).
 
@@ -4727,7 +4543,6 @@ En application de l’article 155 du CGI, l’activité de location est exercée
 (1) Articles 34 et 35 A du CGI (définition des bénéfices industriels et commerciaux). (2) Le seuil est fixé à 72 600 € pour les revenus de l’année 2022. (3) Article 39C II du CGI. (4) Article 155 IV. du CGI.
 
 <!-- p. 187 -->
-<!-- entete-page: — 187 — -->
 
 En cas de location meublée professionnelle :
 
@@ -4755,7 +4570,6 @@ En cas de location meublée professionnelle :
 (1) Le seuil est fixé à 176 200 € pour les revenus de 2022. (2) Application de l’abattement pour durée de détention prévu par l’article 151 septies B du CGI, et de l’exonération des plus-values de cession prévue par l’article 151 septies du CGI lorsque les recettes annuelles sont inférieures ou égales à 90 000 euros. (3) Pour les locations de locaux d’habitation meublés. (4) Pour les locations de chambres d’hôtes et meublés de tourisme classés.
 
 <!-- p. 188 -->
-<!-- entete-page: — 188 — -->
 
 # b. La comparaison des différents régimes fiscaux montre un avantage fiscal en faveur de la location meublée non professionnelle et touristique de courte durée.
 
@@ -4778,7 +4592,6 @@ Corse et sur le territoire continental », juin 2022. (3) Les prélèvements obl
 \2018. (4) Mission IGF CGEDD « Évaluation de politique publique – Le logement locatif meublé », janvier 2016.
 
 <!-- p. 189 -->
-<!-- entete-page: — 189 — -->
 
 croissant étant donné le nombre croissant de contribuables optant pour le régime LMNP (+ 11 % par an en moyenne entre 2009 et 2013).
 
@@ -4799,7 +4612,6 @@ La DGFiP, auditionnée dans le cadre de cette mission, a toutefois alerté les r
 (1) Certains régimes ciblés visant des investissements spécifiques (par exemple le « Censi-Bouvard » ciblant les résidences étudiantes ou pour les personnes âgées et handicapées, dont le régime fiscal est aujourd’hui plus restrictif que le régime LMNP289) auraient vocation à être maintenus.
 
 <!-- p. 190 -->
-<!-- entete-page: — 190 — -->
 
 leurs charges déductibles dans le cadre du régime réel BIC les intérêts d’emprunt et l’amortissement des locaux lorsque le bien générant des loyers n’est pas la résidence principale du locataire, constituerait une première avancée en ce sens.
 
@@ -4824,7 +4636,6 @@ En application de l’article 232 du code général des impôts, une taxe annuel
 (1) Amendement I-3479 au projet de loi de finances pour 2023 déposé par M. Jean-Paul Mattei.
 
 <!-- p. 191 -->
-<!-- entete-page: — 191 — -->
 
 législateur (17 % de la valeur locative cadastrale la première année d’imposition puis 34 % les années suivantes).
 
@@ -4843,7 +4654,6 @@ Jusqu’au 31 décembre 2022, la taxe annuelle sur les logements vacants s’app
 (1) La notion de « logement vacant » a été précisée par le Conseil constitutionnel dans une décision n° 98-403 DC du 29 juillet 1998, Loi d’orientation relative à la lutte contre les exclusions . La TLV ne peut ainsi frapper que des logements habitables, vacants et dont la vacance tient à la seule volonté de leur détenteur. Ces critères ont été réaffirmés par le Conseil dans une décision n° 2012-662 DC du 29 décembre 2012, Loi de finances pour 2013.
 
 <!-- p. 192 -->
-<!-- entete-page: — 192 — -->
 
 La taxe sur les logements vacants a été progressivement renforcée (1)
 
@@ -4862,7 +4672,6 @@ La liste des communes où la taxe est instituée, en fonction des critères édi
 (1) Sénat, Rapport général sur le projet de loi de finances pour 2023 fait au nom de la commission des finances par M. Jean-François Husson, rapporteur général, Tome II, novembre 2022. (2) Décret n° 2013-392 du 10 mai 2013 relatif au champ d’application de la taxe annuelle sur les logements vacants instituée par l’article 232 du code général des impôts. (3) Décret n° 2015-1284 du 13 octobre 2015.
 
 <!-- p. 193 -->
-<!-- entete-page: — 193 — -->
 
 PÉRIMÈTRE D’APPLICATION DE LA TLV JUSQU’AU 31 DÉCEMBRE 2022
 
@@ -4875,7 +4684,6 @@ L’article 74 de la loi de finances pour 2023 modifie en outre le taux de la TL
 (1) Loi n° 2022-1726 du 30 décembre 2022 de finances pour 2023.
 
 <!-- p. 194 -->
-<!-- entete-page: — 194 — -->
 
 Article 232 du CGI dans sa rédaction en vigueur à compter du 1er janvier 2023
 
@@ -4904,7 +4712,6 @@ Il en résulte un taux marginal d’imposition des plus-values immobilières par
 (1) Article 10 de la loi n° 2003-1311 du 30 décembre 2003 de finances pour 2004.
 
 <!-- p. 195 -->
-<!-- entete-page: — 195 — -->
 
 EXEMPLES DE TAUX MARGINAUX DE TAXATION DES PLUS-VALUES IMMOBILIÈRES
 
@@ -4927,7 +4734,6 @@ Le régime des abattements a été particulièrement instable depuis 20 ans :
 (2) Article 1609 nonies G du CGI. (3) Article 10 de la loi n° 2003-1311 du 30 décembre 2003 de finances pour 2004. (4) Article 1er de la loi n° 2011-900 du 29 juillet 2011 de finances rectificative pour 2011. (5) Article 27 de la loi n° 2013-1278 du 29 décembre 2013 de finances pour 2014.
 
 <!-- p. 196 -->
-<!-- entete-page: — 196 — -->
 
 celle applicable aux prélèvements sociaux, selon les modalités présentées dans le tableau suivant.
 
@@ -4962,7 +4768,6 @@ Certes, la cession de la résidence principale vise, le plus souvent, à finance
 A minima, il pourrait donc être envisagé de n’appliquer l’exonération qu’à due proportion de la part de la valeur de la résidence principale cédée réinvestie dans l’acquisition d’une nouvelle résidence principale.
 
 <!-- p. 197 -->
-<!-- entete-page: — 197 — -->
 
 Une telle réforme présenterait l’avantage de ne pas pénaliser les parcours résidentiels tout en imposant le surcroît de plus-value.
 
@@ -4991,7 +4796,6 @@ Le rapporteur Nicolas Sansu recommande de mieux tenir compte de la capacité con
 - l’exonération du bien exproprié à la suite d’une déclaration d’utilité publique ou du bien cédé par un particulier ayant exercé son droit de délaissement, sous condition de remploi de l’intégralité de l’indemnité ou du prix de cession pour l’acquisition, la construction la reconstruction ou l’agrandissement d’immeubles dans un délai de 12 mois ;
 
 <!-- p. 198 -->
-<!-- entete-page: — 198 — -->
 
 - l’exonération du bien échangé dans le cadre de certaines opérations de remembrement urbain considérées comme des opérations intercalaires, et qui doivent être réalisées par l’intermédiaire d’associations foncières urbaines ou d’associations syndicales urbaines ;
 
@@ -5004,7 +4808,6 @@ Ces deux derniers dispositifs feront l’objet d’un rapport d’évaluation qu
 (1) Article 34 de la loi n° 2005-841 du 26 juillet 2005 relative au développement des services à la personne et portant diverses mesures en faveur de la cohésion sociale. (2) Ce dispositif, établi par la loi de finances pour 2021, remplace le régime d’abattement applicable aux cessions dans les zones tendues (zone A bis et A) éteint à compter du 31 décembre 2022. (3) Article 7 de la loi n° 2022-1726 du 30 décembre 2022 de finances pour 2023.
 
 <!-- p. 199 -->
-<!-- entete-page: — 199 — -->
 
 L’imposition des plus-values immobilières des personnes morales
 
@@ -5037,7 +4840,6 @@ En matière de biens immobiliers (article 151 septies B), il est appliqué un ab
 - Dans son rapport précité, le Conseil des prélèvements obligatoires avait estimé le coût budgétaire des abattements pour durée de détention à 3,6 milliards d’euros, dont 1,85 milliard d’euros au titre des prélèvements sociaux et 1,74 milliard d’euros au titre de l’IR.
 
 <!-- p. 200 -->
-<!-- entete-page: — 200 — -->
 
 # Surtout, le CPO relevait que le régime des abattements peut inciter à la rétention des biens dans le seul but d’être exonéré de la plus-value, ce qui va à l’encontre :
 
@@ -5056,7 +4858,6 @@ La chronique actuelle des abattements crée en outre des effets de seuil qui peu
 Plutôt que de nouvelles modifications de la chronique des abattements pour durée de détention, les rapporteurs suggèrent d’aller au-delà de cette approche « paramétrique » par la réforme systémique recommandée par le Conseil des prélèvements obligatoire dans son rapport précité : la suppression des abattements pour durée de détention et leur remplacement par une actualisation de la valeur d’acquisition du bien. Cette actualisation pourrait reposer par exemple sur la prise en compte de l’érosion monétaire (application de l’évolution de l’indice des prix à la consommation), ou bien encore sur la prise en compte du renchérissement du marché immobilier (application de l’évolution de l’indice du coût de la construction) ou de l’évolution du rendement des biens immobiliers (application de l’évolution de l’indice de référence des loyers pour les biens immobiliers bâtis et de l’évolution de l’indice national des fermages pour les biens immobiliers non bâtis).
 
 <!-- p. 201 -->
-<!-- entete-page: — 201 — -->
 
 # Il serait donc tenu compte du délai écoulé depuis la date d’acquisition du bien en renchérissant le prix d’acquisition selon un indice statistique objectif :
 
@@ -5077,7 +4878,6 @@ Le rapporteur Jean-Paul Mattei souligne qu’une telle mesure devrait être plan
 (1) Conseil constitutionnel, décision n° 2013-685 DC du 29 décembre 2013, considérant 46.
 
 <!-- p. 202 -->
-<!-- entete-page: — 202 — -->
 
 \5.  Les taxes foncières, un impôt à rénover
 
@@ -5105,7 +4905,6 @@ Les principaux biens imposables sont donc les suivants : habitation (maison ou a
 En 2021, le montant total des recettes de TFPB et TFNB s’élevait à 35,3 milliards d’euros, contre un peu moins de 33 milliards en 2016. La TFPB représente l’essentiel de ce montant.
 
 <!-- p. 203 -->
-<!-- entete-page: — 203 — -->
 
 Source : Cour des comptes, « Les taxes foncières. Exercices 2016-2021 » Observations définitives, 2023.
 
@@ -5118,7 +4917,6 @@ La charge des taxes foncières repose essentiellement sur les ménages. La Cour 
 (1) Cour des comptes, 2023, op. cit. La part des ménages, stable entre 2016 et 2020, a augmenté de 7 points à la suite de la réforme de 2021, qui réduit l’imposition des locaux industriels (2) Le reste étant dû par des personnes morales.
 
 <!-- p. 204 -->
-<!-- entete-page: — 204 — -->
 
 VENTILATION (EN %) DU RENDEMENT DE LA TAXE FONCIÈRE SUR LES PROPRIÉTÉS
 
@@ -5139,7 +4937,6 @@ Cependant, le constat est inversé en rapportant la taxe foncière au revenu des
 (1) Et pour quelques appartements de plus : Étude de la propriété immobilière des ménages et du profil redistributif de la taxe foncière, M. André et O. Meslin, INSEE Novembre 2021 stabilise ensuite entre 2 et 3 %, avant de diminuer à nouveau pour les 5 % de redevables les plus aisés.
 
 <!-- p. 205 -->
-<!-- entete-page: — 205 — -->
 
 PAR DE LA TAXE FONCIÈRE DANS LE REVENU DISPONIBLE DES MÉNAGES
 
@@ -5152,7 +4949,6 @@ La répartition du prélèvement par décile de revenus, communiquée par la DGF
 Pour corriger le caractère régressif de la TFPB, le rapporteur Nicolas Sansu recommande d’étudier l’encadrement de la contribution en fonction du RFR. Les pertes pour le bloc communal seront compensées par l’État.
 
 <!-- p. 206 -->
-<!-- entete-page: — 206 — -->
 
 # b. Une base d’imposition obsolète : la nécessité de repenser la valeur locative cadastrale
 
@@ -5177,7 +4973,6 @@ Depuis 1970, aucune révision générale des VLC n’a eu lieu, et une seule act
 1er janvier 1970 et le 1er janvier 1978. Ce coefficient a été calculé pour chaque département.
 
 <!-- p. 207 -->
-<!-- entete-page: — 207 — -->
 
 Cette ancienneté des bases de calcul a engendré de nombreuses incohérences par rapport à la valeur actuelle des biens sur le marché (1) : les valeurs locatives cadastrales ne reflètent que très imparfaitement le revenu fictif que rapporterait l’immeuble. Selon le CPO, la taxe foncière repose ainsi sur une base économique dont l’incohérence ne peut être que dénoncée.
 
@@ -5194,7 +4989,6 @@ L’article 106 de la loi de finances pour 2023 a décalé de deux ans le calend
 (1) Cour des comptes, « Les taxes foncières. Exercice 2016-2021 », Observations définitives, 2023. (2) En étaient ainsi exclus les locaux à usage d’habitation, les locaux industriels évalués selon la méthode comptable ainsi que les locaux professionnels évalués selon la méthode du barème. (3) Cour des comptes, op.cit.
 
 <!-- p. 208 -->
-<!-- entete-page: — 208 — -->
 
 Le report des travaux préparatoires et obligations déclaratives
 
@@ -5217,7 +5011,6 @@ ii.  Une mise à jour annuelle indiciaire qui déconnecte la taxe foncière de l
 Dans l’intervalle de deux actualisations prévues par l’article 1518 CGI, les valeurs locatives cadastrales sont, en application de l’article 1518 bis du CGI, majorées par application de coefficients forfaitaires fixés par la loi de finances de l’année. Depuis 2018, à la suite de la loi de finances pour 2017, les modalités permettant de fixer ce coefficient annuel ont été pérennisées – et dépendent de l’évolution de l’indice des prix à la consommation harmonisé (IPCH) constatée pour l’année écoulée. Le législateur fiscal n’a plus besoin d’intervenir expressément en loi de finances de l’année pour que cette actualisation intervienne, et il n’a jusqu’à présent jamais souhaité déroger à cette actualisation automatique. Comme le rappelait le CPO lors de son audition, la TF est ainsi déconnectée de l’évolution des marchés immobiliers locaux, créant des disparités territoriales et des inégalités entre contribuables.
 
 <!-- p. 209 -->
-<!-- entete-page: — 209 — -->
 
 Détail du calcul du coefficient de revalorisation
 
@@ -5238,7 +5031,6 @@ Selon le CPO, la révision des bases de la taxe foncière puis leur actualisatio
 Recommandation : Réfléchir à un critère de revalorisation annuelle des valeurs locatives cadastrales qui reflète davantage l’évolution des marchés immobiliers locaux.
 
 <!-- p. 210 -->
-<!-- entete-page: — 210 — -->
 
 DE LA VALEUR LOCATIVE 1970 À LA BASE TAXABLE DE LA TFPB
 
@@ -5285,7 +5077,6 @@ Plusieurs voix plaident en faveur d’un calcul de la taxe foncière sur la base
 (1) Ainsi qu’aux locaux affectés à une activité professionnelle non commerciale au sens l’article 92 du CGI, aux locaux affectés à un usage professionnel spécialement aménagés pour l’exercice d’une activité particulière mentionnée à l’article 1497 du CGI et aux locaux meublés conformément à leur destination et occupés à titre privatif par les sociétés, associations et organismes privés et qui ne sont pas retenus pour l’établissement de la cotisation foncière des entreprises, définis à l’article 1407 I 2° du CGI. (2) Sont exclus de la RVLLP les locaux industriels évalués selon la méthode comptable prévue à l’article 1499 et les locaux professionnels évalués selon la méthode du barème prévue à l’article 1501 du CGI. (3) Voir par exemple la question écrite du député Franck Marlin au ministre de l’Action et des comptes publics en date du 18 février 2020 (XVe législature). (4) Prévu à l’article 1518 III A du CGI. (5) Loi n° 2022-1726 du 30 décembre 2022 de finances pour 2023.
 
 <!-- p. 211 -->
-<!-- entete-page: — 211 — -->
 
 potentiel. Dans le contexte actuel, où l’évolution de la valeur des biens immobiliers a été durablement très supérieure à celle de leur rendement locatif, il est incontestable qu’une assiette ainsi modifiée présenterait un dynamisme et un surcroît de recettes pour les collectivités bien supérieurs à ce que pourrait procurer une revalorisation de la valeur locative cadastrale.
 
@@ -5304,7 +5095,6 @@ Dans son rapport 2009, le CPO regrettait l’absence de distinction des ménages
 Cette situation est encore plus prégnante concernant la TFPNB. Si dans le cas de la TFPB, l’habitation peut servir d’indice pour déceler, derrière la propriété, la nature juridique du propriétaire, rien ne permet, dans le cas des propriétés non bâties, de distinguer des biens qui seraient a priori plutôt la propriété des ménages et d’autres qui seraient les biens des producteurs (indépendants, entreprises…)
 
 <!-- p. 212 -->
-<!-- entete-page: — 212 — -->
 
 L’Association des maires de France et des présidents d’intercommunalités (AMF) a regretté durant son audition que la DGFiP ne puisse produire de telles données, qui constituent des informations importantes pour le pilotage de cet impôt.
 
@@ -5313,7 +5103,6 @@ Recommandation : Fournir aux décideurs locaux des informations statistiques pr�
 (1) Les rapporteurs font ici leur une recommandation de la Cour des comptes, faite dans le rapport précité.
 
 <!-- p. 213 -->
-<!-- entete-page: — 213 — -->
 
 \6.  Les droits de mutation à titre onéreux, un impôt essentiel dont l’impact sur les transactions immobilières doit être limité
 
@@ -5334,7 +5123,6 @@ Pour un nombre important d’actes constatant des mutations à titre onéreux d�
 (1) Bofip Enregistrement - BOI-ENR-DG-10 et BOI-ENR-DG-60. (2) Formalité créée par la loi n° 69-1168 du 26 décembre 1969 et généralisée depuis le 1er octobre 1970. (3) Sauf lorsqu’il s’agit d’échanges. (4) Seuls trois départements (Indre, Morbihan et Mayotte) n’ont pas adopté le taux maximal de TPF de 4,5 %.
 
 <!-- p. 214 -->
-<!-- entete-page: — 214 — -->
 
 Exemple de taxe additionnelle à la taxe de publicité foncière
 
@@ -5364,7 +5152,6 @@ Ressource importante des départements, les DMTO n’en demeurent pas moins une 
 L’association Départements de France (ADF) indiquait ainsi aux rapporteurs que le produit des DMTO encaissé au 30 avril 2023 était inférieur de plus de 12 % au produit des DMTO encaissé au 30 avril 2022.
 
 <!-- p. 215 -->
-<!-- entete-page: — 215 — -->
 
 <!-- tableau id=p215-t103 pages=215 -->
 - **Titre** : RENDEMENT DES DMTO CUMULÉS, COMPARAISON 2022/2023
@@ -5401,7 +5188,6 @@ Recommandation : Remédier à la perte du pouvoir de taux des départements du f
 À la différence d’autres formes d’imposition sur le patrimoine, les DMTO sont un impôt réel, frappant les biens du contribuable sans considération de sa situation personnelle, et un impôt proportionnel. Dans son rapport de 2009, le CPO indique ainsi que les DMTO peuvent ainsi constituer, pour les ménages, « un obstacle supplémentaire à l’acquisition d’un patrimoine immobilier, en particulier pour les ménages modestes et les primo-accédants, même s’ils n’ont pas constitué un facteur déterminant du comportement des ménages sur le marché immobilier au cours des dix dernières années ». Le CPO ajoute qu’« au regard du critère d’efficacité économique, les DMTO se présentent comme un prélèvement sur le flux, et sont de ce fait un obstacle à la liquidité du marché immobilier. Ils limitent également la mobilité résidentielle des ménages, ce qui accroît la rigidité du marché du travail ».
 
 <!-- p. 216 -->
-<!-- entete-page: — 216 — -->
 
 D’après le CPO, la France pratique une imposition des mutations à titre onéreux plus élevée que la moyenne européenne. Les DMTO représentaient ainsi 0,65 % du PIB en 2015, contre 0,4 % dans l’OCDE. La France se classe cependant derrière la Belgique, l’Italie, le Royaume-Uni et l’Espagne. Si le taux de DMTO en France n’est pas spécialement plus élevé que dans d’autres pays d’Europe, ces derniers ont pour beaucoup mis en place un mécanisme de progressivité de cet impôt ou des dispositifs de taux réduits, voire d’exonération pour les primo-accédants.
 
@@ -5425,7 +5211,6 @@ TAUX DE DMTO SUR LES IMMEUBLES À USAGE PRIVATIF
 (1) Possibilité pour les départements d’instituer des abattements (pour les immeubles à usage d’habitation ou de garage) et des réductions de taux (ventes par lots). Les conseils départementaux peuvent également voter dans des cas très précis des exonérations de droit d’enregistrement et de taxe de publicité foncière. https://www.impots.gouv.fr/sites/default/files/media/1_metier/3_partenaire/notaires/nid_11316_2022-05-31_dmto_2022_p_fiscal.pdf (2) Les barèmes sont différents pour l’Écosse et le Pays de Galles.
 
 <!-- p. 217 -->
-<!-- entete-page: — 217 — -->
 
 Au regard du handicap pour le parcours résidentiel que peuvent représenter les DMTO, les rapporteurs proposent ainsi de réfléchir à un mécanisme d’imputation des DMTO payés lors de la première acquisition d’une résidence principale sur les DMTO dont le redevable devra s’acquitter ultérieurement lors de l’achat de sa résidence principale suivante. Une telle option entraînera nécessairement une perte de recettes pour les départements, qui devra donner lieu à compensation.
 
@@ -5444,7 +5229,6 @@ La fiscalité applicable sera différente suivant le cas :
 (1) CGI, article 683, I.
 
 <!-- p. 218 -->
-<!-- entete-page: — 218 — -->
 
 - les cessions de droits sociaux d’une PMPI sont soumises à un droit d’enregistrement proportionnel fixé à 5 %, assis sur le prix exprimé par les parties dans l’acte de cession majoré du capital des charges augmentatives du prix (1).
 
@@ -5459,7 +5243,6 @@ Une mesure visant à aligner la fiscalité applicable à la cession de droits so
 BOI-ENR-DMTOI-40-10-20, §70.
 
 <!-- p. 219 -->
-<!-- entete-page: — 219 — -->
 
 # TRAVAUX DE LA COMMISSION
 
@@ -5480,7 +5263,6 @@ Ce contexte nous conduit à interroger le cadre actuel de la fiscalité du patri
 Nous concluons que la fiscalité actuelle du patrimoine n’est plus en adéquation avec les besoins contemporains qui appellent certaines évolutions. Nous formulons de nombreuses recommandations communes ainsi que des propositions individuelles qui reflètent les divergences politiques et philosophiques que nous avons eues sur des sujets tels que les donations ou la fiscalité du logement.
 
 <!-- p. 220 -->
-<!-- entete-page: — 220 — -->
 
 Ce rapport dresse des pistes d’évolution de la fiscalité au regard des défis contemporains.
 
@@ -5501,7 +5283,6 @@ En matière de donation et de transmission en ligne directe, il existe une tranc
 S’agissant du pacte Dutreil, il conviendrait d’apporter une définition précise au terme « activité » afin de sécuriser son utilisation. Initialement, ce texte visait à favoriser la transmission d’entreprises familiales. Il semble efficace, bien que nous disposions de peu de données.
 
 <!-- p. 221 -->
-<!-- entete-page: — 221 — -->
 
 En ce qui concerne les plus-values sur les cessions de parts transmises dans le cadre du pacte Dutreil, beaucoup considèrent qu’il serait souhaitable d’instaurer un mécanisme de sursis à imposition. Nous proposons que, dans le cadre d’un pacte Dutreil, si l’on cède ses titres, la plus-value puisse être calculée en prenant comme référence la valeur abattue des titres transmis et non pas leur valeur totale.
 
@@ -5518,7 +5299,6 @@ M. Nicolas Sansu, rapporteur. Je remercie Jean-Paul Mattei pour la loyauté et l
 Le projet de rapport que nous vous présentons vise à objectiver la réalité du patrimoine et sa constitution. Notre première remarque porte sur l’accroissement du patrimoine rapporté au produit intérieur brut (PIB) qui induit une accumulation vers le haut de l’échelle, dans le dernier décile, voire centile, voire les 0,1 %. Il ne s’agit pas de prendre parti mais d’observer les dynamiques. Comme le montrent de nombreuses études répertoriées dans le rapport, au sein de cette dynamique, la part de l’héritage devient prépondérante puisque l’héritage explique aujourd’hui en moyenne 60 % de la constitution des patrimoines contre seulement 35 % il y a cinquante ans. Cette distorsion, qui n’est pas propre à notre pays, peut, si l’on n’y prend pas garde, entraver le pacte social et fiscal. L’article 13 de la Déclaration des droits de l’homme et du citoyen, qui précise que chacun contribue selon ses facultés respectives à la charge commune, est-il respecté dans l’esprit, si ce n’est dans la lettre ? Force est de constater que le débat s’impose, car pour ma part, j’estime que les modifications successives ont entraîné notre architecture fiscale vers un impôt moins progressif et donc moins juste.
 
 <!-- p. 222 -->
-<!-- entete-page: — 222 — -->
 
 La fiscalité sur le patrimoine progresse en valeur parce que les patrimoines ont explosé sous le double effet d’un renchérissement de l’immobilier, bien au-delà de l’inflation, et d’une valorisation des actifs financiers, donc des revenus des capitaux mobiliers. La part de la fiscalité du patrimoine reste pourtant stable si on la rapporte à la valeur du patrimoine. Forts de ce constat posé par type de patrimoine (assurance-vie, immobilier, titres financiers), nous avons cherché à identifier des pistes de réflexion qui assurent le double objectif de favoriser le consentement à l’impôt, en retrouvant plus de justice fiscale, et de garantir un niveau de recettes compatible avec les choix politiques de notre pays en matière de service public, d’assurance-maladie, d’investissements publics au niveau national ou local.
 
@@ -5533,7 +5313,6 @@ Toutefois, nous manquons de données fiables sur certains dispositifs, notamment
 Enfin, nous avons abordé un sujet qui ne fait absolument pas l’objet d’un consensus, à savoir la proposition d’instaurer une imposition du flux successoral qui, à mon sens, constitue un outil pertinent pour lutter contre une société de l’héritage. Je pense que ce sujet ne doit pas être laissé en jachère et je ne doute pas que certains sauront s’y intéresser.
 
 <!-- p. 223 -->
-<!-- entete-page: — 223 — -->
 
 Ce sont, dessinées à grands traits, les lignes de force de ce rapport. Prenons-le pour ce qu’il est, à savoir un rapport et non pas une proposition de loi, bien qu’il puisse s’avérer judicieux d’en tirer quelques propositions de loi. Ce rapport consolide les données chiffrées sur plusieurs dizaines d’années et permet à chacun de l’utiliser pour que la fiscalité sur le patrimoine soit plus juste, plus utile et plus efficace.
 
@@ -5548,7 +5327,6 @@ Il rappelle que la répartition du patrimoine est de plus en plus inégalitaire.
 Si les inégalités de patrimoine se transmettent d’une génération à l’autre, et donc s’amplifient, comment pouvons-nous accepter un système qui n’apporte pas de réponse aux difficultés à se loger, se nourrir ou se soigner, c’est-à-dire à des besoins fondamentaux ? Comment pouvons-nous accepter de demander aux plus démunis de participer à l’effort nécessaire à la transition écologique, alors que ceux qui peuvent le plus ne font pas plus ? Une société qui permet à une minorité toujours plus petite d’hériter des richesses pendant que la quasi-totalité se voit léguer une dette climatique n’est pas acceptable. Les fondations des principes républicains sont ainsi minées.
 
 <!-- p. 224 -->
-<!-- entete-page: — 224 — -->
 
 Je rappelle - et le chef de l’État l’a confirmé à plusieurs reprises - que sur la question climatique nous sommes en guerre. Si nous sommes en guerre, il importe de procéder à des modifications fiscales importantes. L’impôt sur le revenu est né de la Première Guerre mondiale. Je me félicite donc que ce rapport contienne une recommandation partagée, à savoir la mise à contribution des plus riches afin de financer les investissements nécessaires à la transition écologique.
 
@@ -5563,7 +5341,6 @@ Au-delà des propositions partagées par les deux rapporteurs de ce rapport, je 
 À l’inverse, certaines recommandations communes me laissent perplexe, notamment la recommandation relative à l’adaptation des bornes d’âges applicables à l’exonération de droits de mutation pour les dons de sommes d’argent dans le cadre familial. Il s’agit là d’une possibilité de transmettre totalement dérogatoire, très avantageuse pour les personnes détenant de gros patrimoines qui peuvent se permettre de donner des grosses sommes d’argent à leurs enfants et petits-enfants. Je conteste le fait que les limites d’âge actuel de quatre-vingts ans pour le donateur et dix-huit ans pour le donataire soient excessives. En outre, j’attire votre attention sur le fait qu’en faisant sauter la borne des quatre-vingts ans, vous faciliterez encore plus le fait de pouvoir y avoir recours plusieurs fois au cours de la vie puisque cet avantage est reconstitué tous les quinze ans. Plus fondamentalement, je m’interroge quant à ce dispositif fiscal dérogatoire. Quel est son coût annuel ? Combien de personnes en bénéficient ? Dispose-t-on d’une évaluation sérieuse de l’intérêt qu’il représente ? Ne serait-il pas souhaitable de réfléchir à la suppression ou à un encadrement beaucoup plus strict d’un tel avantage fiscal ?
 
 <!-- p. 225 -->
-<!-- entete-page: — 225 — -->
 
 Malgré ces observations critiques, je vous félicite pour votre rapport.
 
@@ -5578,7 +5355,6 @@ Vous proposez de lancer une réflexion portant sur un impôt mondial sur le patr
 Vous proposez une légère augmentation du PFU. Il est intéressant de constater que, dans la majorité de vos propositions, vous vous placez dans un cadre international et nous savons que sans cohérence internationale, le risque de voir des personnes et des entreprises quitter notre territoire est important et prégnant. Le PFU se situe actuellement dans la moyenne internationale. Pourquoi envisagez-vous de l’augmenter ? Est-ce une pure proposition de rendement ?
 
 <!-- p. 226 -->
-<!-- entete-page: — 226 — -->
 
 Vous exposez un défaut de notre fiscalité du patrimoine qui me semble notable, à savoir qu’en cas de transmission d’un titre, sa valeur est soumise au barème des droits de mutation entre vifs ou suite au décès. Pour autant, la plus-value enregistrée par le donateur tout au long de la détention du titre n’est pas taxée en tant que telle. Elle est effacée par la transmission. Ce constat doit être étudié avec attention. Il constitue un des rouages qui génèrent un doute sur le fait que la plus-value de la réussite professionnelle des personnes les plus fortunées soit effectivement taxée un jour ou l’autre. Vous faites d’ailleurs une proposition à ce sujet dans le cadre du pacte Dutreil. Je considère pour ma part qu’il serait pertinent d’interroger le principe même de l’effacement de la plus-value lors de la transmission d’un actif mobilier. Comment pourrions-nous envisager de taxer ce type de plus-values, en déduisant bien entendu la plus-value de l’assiette des droits portant sur la transmission elle-même ?
 
@@ -5591,7 +5367,6 @@ M. Nicolas Sansu, rapporteur. Je reviens sur les propos du président Coquerel s
 Monsieur le rapporteur général s’interroge quant à notre souhait de remettre un peu de pression fiscale sur le patrimoine alors que la fiscalité dans ce domaine est déjà très dynamique. Les patrimoines ont explosé. Les revenus fiscaux sur le patrimoine ont augmenté de 42 %, mais les patrimoines ont augmenté de 50 %. Force est de constater que les plus hauts patrimoines contribuent moins, ce qui pose une question majeure, notamment en ce qui concerne le consentement à l’impôt. Ce sont des pistes de réflexion et je pense qu’il n’est pas souhaitable de s’en exonérer alors que nos concitoyens s’acquitteront de la taxe intérieure de consommation sur les produits énergétiques (TIPP) et de la TVA à des niveaux considérables et que les plus aisés ne font aucun effort.
 
 <!-- p. 227 -->
-<!-- entete-page: — 227 — -->
 
 L’impôt mondial sur les patrimoines serait un impôt progressif applicable aux plus riches, les ultra-multi-millionnaires et les milliardaires. Il serait intéressant de l’étudier attentivement afin de résoudre les crises climatique et migratoire que nous connaissons actuellement.
 
@@ -5606,7 +5381,6 @@ Vous soulignez que le flux et le stock de patrimoine en France sont marqués not
 S’agissant de la fiscalité du patrimoine, vous relevez à juste titre que cette fiscalité est parmi les plus lourdes de l’Union européenne et que la baisse des taux a permis d’augmenter le rendement des recettes fiscales. Vos propositions qui aggravent la fiscalité sur le flux de revenus et le stock de patrimoines me paraissent totalement contre-productives. En effet, elles se traduiraient par une diminution des recettes fiscales et elles entameraient l’attractivité de notre économie. Nous sommes à nouveau le premier pays d’accueil des investissements directs étrangers. La diminution de notre fiscalité du capital, encore très lourde, est clairement à l’origine de cette performance qui crée de la croissance et donc de l’emploi.
 
 <!-- p. 228 -->
-<!-- entete-page: — 228 — -->
 
 Les propositions qui concernent l’assurance-vie sont intéressantes et nourrissent le débat. Toutefois, si nous voulons constituer une réserve d’épargne suffisante pour financer l’investissement productif, il nous faut un cadre stable sans remise en cause des règles fiscales. L’instabilité fiscale est contre-productive. Elle entame la confiance dans l’épargne et tarit les sources de financement de notre investissement. Pour ma part, je suis très sceptique sur vos recommandations trois, quatre et treize qui introduisent de la complexité là où il faudrait de la simplification, qui augmentent les impôts sur l’assurance-vie et qui abîmeraient la seule voie de transmission à un tiers.
 
@@ -5623,7 +5397,6 @@ Vous proposez d’augmenter la flat tax de trois points. Ne craignez-vous pas qu
 Concernant la fiscalité immobilière, nous souhaitons supprimer l’IFI pour le remplacer par un IFF, impôt sur la fortune financière. Votre rapport souligne d’ailleurs que le patrimoine financier est plus inégalement réparti que le patrimoine immobilier. Nous souhaitons très sensiblement alléger les droits de succession, notamment sur la résidence principale qui ne concerne pas que les ménages les plus aisés, 58 % des Français étant propriétaires. Nous souhaitons également faciliter et augmenter le seuil des donations entre vifs. Nous partageons certains points sur la facilitation des transmissions, mais nous voudrions aller plus loin, de sorte à remettre sur le marché des fonds aujourd’hui thésaurisés. En période de crise du logement, cela pourrait peut-être aider soit à acquérir un bien, soit à réaliser des travaux de rénovation énergétique dans certains logements.
 
 <!-- p. 229 -->
-<!-- entete-page: — 229 — -->
 
 Enfin, nous voudrions également aller plus loin pour la transmission des petites entreprises, notamment pour les exploitations agricoles familiales, pour lesquelles il serait souhaitable de supprimer complètement les droits de succession.
 
@@ -5640,7 +5413,6 @@ Monsieur le rapporteur Mattei, la majorité à laquelle vous appartenez a diminu
 M. Marc Le Fur (LR). En effet, ce rapport est très intéressant et tout à fait remarquable. Je salue le travail de nos deux rapporteurs.
 
 <!-- p. 230 -->
-<!-- entete-page: — 230 — -->
 
 L’effet de rétention de l’impôt sur les plus-values immobilières me semble un sujet prégnant. J’ai noté également la proposition 17 sur l’indexation des abattements IFI, commune aux deux rapporteurs, et je m’en réjouis. Les propositions relatives à la flat tax ne sont pas inintéressantes. La flat tax concerne les revenus mobiliers, pourquoi ne proposez-vous pas l’équivalent sur le revenu immobilier qui ne bénéficie pas des mêmes avantages ? Le peu d’attrait des propriétaires pour l’investissement locatif pose des problèmes.
 
@@ -5653,7 +5425,6 @@ Vous soumettez l’idée de création d’un ISF vert sur les plus aisés, à l�
 Nous vivons actuellement une importante crise du logement qui risque de s’aggraver. Il convient d’identifier des mesures dans l’urgence afin de libérer du foncier et plusieurs propositions figurant dans ce rapport sont à ce titre très intéressantes. Vous suggérez la création d’un statut de l’investisseur immobilier afin d’encourager les particuliers à investir dans l’immobilier en respectant des conditions écologiques et sociales. Vous avancez également l’idée très ambitieuse de supprimer l’abattement pour durée de détention au titre des plus-values immobilières pour fluidifier le marché de l’immobilier et éviter la rétention foncière. Sur ce point, je partage le constat du président Mattei. Cette évolution doit néanmoins se faire progressivement. Pouvez-vous préciser la manière dont vous envisagez de procéder pour que cette réforme puisse entrer en vigueur sans trop de bouleversements à court terme ?
 
 <!-- p. 231 -->
-<!-- entete-page: — 231 — -->
 
 De nombreux acteurs économiques insistent également sur l’importance des prélèvements obligatoires portant sur le secteur du logement. Ils sont passés de 56,8 milliards d’euros en 2010 à 88,3 milliards d’euros en 2021. Comment expliquer cette augmentation ? Quels moyens proposez-vous pour éviter que ces augmentations de prélèvements obligatoires pèsent trop lourdement sur le propriétaire qui, souvent, s’est constitué un modeste patrimoine immobilier tout au long de sa vie pour assurer un complément de revenus à sa retraite ?
 
@@ -5672,7 +5443,6 @@ Je vous félicite d’écrire que notre pays a organisé la rétention foncière
 Le défi auquel nous devons faire face aujourd’hui consiste également à produire du logement, puisque le secteur de la production est en train de s’arrêter, et à s’occuper du stock en opérant des travaux de réhabilitation. Certains auteurs, des fiscalistes et des professionnels du logement, envisagent l’idée d’exclure de l’IFI les locations soumises à un plafond de ressources et un plafond de loyer, ainsi que celles pour lesquelles les propriétaires décideraient de les soumettre à des contraintes d’intérêt général. Qu’en pensez-vous ?
 
 <!-- p. 232 -->
-<!-- entete-page: — 232 — -->
 
 Mme Christine Arrighi (Écolo-NUPES). Je remercie nos collègues pour cet excellent rapport qui examine les mécanismes actuels de la fiscalité du patrimoine, pointant plusieurs aspects dont l’amélioration permettrait une plus grande justice fiscale et dégagerait des moyens supplémentaires pour faire face aux défis de la transition écologique.
 
@@ -5685,7 +5455,6 @@ Notre groupe soutient plusieurs de ces propositions et je retiendrai en particul
 M. Jean-Marc Tellier (GDR-NUPES). Ce rapport dresse un état des lieux nécessaire sur les inégalités de patrimoine et ouvre des perspectives fiscales pour y remédier. Plusieurs recommandations ont déjà été évoquées, notamment pour accroître la flat tax et mettre en place une contribution exceptionnelle sur le patrimoine. Ces propositions ne sont pas à la hauteur de celles que porte le groupe
 
 <!-- p. 233 -->
-<!-- entete-page: — 233 — -->
 
 GDR lors des différents PLF, mais il va de soi que si nous pouvions obtenir ces avancées, nous les prendrions.
 
@@ -5706,7 +5475,6 @@ M. Jean-Paul Mattei, rapporteur. Ce rapport constitue un document de travail qui
 En réponse à Daniel Labaronne, on peut en effet s’interroger quant à un éventuel effet pervers de l’augmentation de la flat tax. Le taux proposé est raisonnable. Je rappelle d’ailleurs qu’il est possible d’opter pour l’imposition au barème de l’impôt sur le revenu. La flat tax se décompose entre 12,8 % d’impôt sur le revenu et 17,2 % de prélèvements sociaux. J’entends bien que, quand on parle d’un dividende, l’impôt sur les sociétés est applicable. En cumul, la fiscalité sur les dividendes s’élève à 37,8 %. En comparaison, la tranche marginale de l’impôt sur le revenu s’élève à 45 %. Il est donc légitime de s’interroger quant à la contribution des revenus du travail au budget de l’État par rapport à celle des revenus du capital. La situation est un peu différente en matière d’imposition des plus-values sur les valeurs mobilières.
 
 <!-- p. 234 -->
-<!-- entete-page: — 234 — -->
 
 Les recettes diminueraient-elles en augmentant le taux du PFU ? Je n’en suis pas convaincu.
 
@@ -5721,7 +5489,6 @@ Je souhaitais mener cette mission car la fiscalité du patrimoine a été peu é
 S’agissant du foncier, nous sommes d’accord sur la proposition relative aux plus-values immobilières. En revanche, Nicolas Sansu ne partage pas l’idée de créer un statut de l’investisseur immobilier. Je rappelle qu’un amendement avait été adopté l’année dernière dans l’hémicycle, mais il n’a pas été retenu dans le cadre du 49-3. Il prévoyait la possibilité pour un investisseur d’opter pour la flat tax pour les revenus fonciers. Les revenus fonciers sont actuellement taxés au barème ce qui signifie qu’ils sont taxés à une tranche marginale d’impôt sur le revenu de 45 %, et même à 66,2 % en ajoutant la contribution exceptionnelle sur les hauts revenus et les prélèvements sociaux. Il convient ensuite d’ajouter le foncier bâti et l’IFI. C’est pourquoi on observe un vrai décrochage entre les revenus fonciers et les revenus du capital. C’est un constat.
 
 <!-- p. 235 -->
-<!-- entete-page: — 235 — -->
 
 S’agissant de l’IFI, l’un de vous mentionnait le paradoxe qui a consisté à ne retenir que l’immobilier dans son assiette. Il conviendra de tirer les conséquences des questions posées.
 
@@ -5742,7 +5509,6 @@ En réponse à mon collègue Jean-Marc Tellier, j’avais proposé de plafonner 
 M. Xavier Roseren (RE). Je remercie les rapporteurs pour ce rapport. Ma circonscription en Haute-Savoie, comme de nombreuses autres en France, connaît une situation critique en matière de logement et les habitants à l’année ne parviennent plus à se loger.
 
 <!-- p. 236 -->
-<!-- entete-page: — 236 — -->
 
 Vous mentionnez la fiscalité des logements meublés et celle des logements non meublés. Je partage la nécessité d’aligner progressivement la fiscalité de la location meublée non-professionnelle sur la fiscalité de la location nue de longue durée, ce qui permettrait de supprimer cette injustice fiscale. Le Conseil des prélèvements obligatoires préconise d’harmoniser le traitement fiscal des revenus immobiliers autour d’un régime foncier unique adapté, avec un taux d’abattement forfaitaire de l’ordre de 40 % et la possibilité d’un amortissement au réel. Selon vous, à quelle échéance ce type de mesure pourrait-il entrer en vigueur ?
 
@@ -5763,7 +5529,6 @@ Mme Marina Ferrari (Dem). Je vous remercie pour ce rapport très intéressant.
 S’agissant des droits de mutation à titre gratuit, vous préconisez d’adapter les bornes d’âge. Pourriez-vous nous apporter des précisions ? Quelle serait la borne d’âge qui vous semblerait la plus pertinente dans un objectif de garantir la continuité de l’activité économique ?
 
 <!-- p. 237 -->
-<!-- entete-page: — 237 — -->
 
 S’agissant des revenus immobiliers, vous mentionnez une fusion ou en tout cas une convergence entre les régimes de taxation. Faut-il y voir la volonté de créer un statut de l’investisseur immobilier qui s’occuperait non seulement de la fiscalité, mais également de la réglementation, des droits et devoirs de chacun et de la protection de l’investisseur ?
 
@@ -5782,7 +5547,6 @@ Je ne pense pas que la suppression de la taxe d’habitation ait entraîné une 
 M. Nicolas Sansu, rapporteur. S’agissant de la question relative au flux successoral, la proposition de Piketty est une belle construction intellectuelle qui mérite d’être approfondie. Dans le monde tel qu’il est, dans la France telle qu’elle est, je pense que l’application de cette proposition est trop complexe. En revanche, il convient de poursuivre la réflexion, tout comme il importe d’approfondir la réflexion relative au revenu économique disponible. Le flux successoral tel que le préconise Piketty consisterait à disposer d’un héritage de cent vingt mille euros à la naissance et qu’ensuite, tout le reste revienne à l’État. Ce n’est pas si simple à mettre en œuvre en France.
 
 <!-- p. 238 -->
-<!-- entete-page: — 238 — -->
 
 M. Jean-Paul Mattei, rapporteur. Le droit des successions est bâti sur le code civil. Les enfants et les conjoints paient moins de droits. Ces notions civilistes ont une grande influence sur notre fiscalité des droits de succession. Est-ce que c’est souhaitable ? Il convient d’y réfléchir. Il me semble que notre recommandation relative aux familles recomposées va en ce sens, mais elle appelle une modification de notre code civil.
 
@@ -5797,7 +5561,6 @@ La commission autorise, en application de l’alinéa 7 de l’article 145 du r�
 *       *
 
 <!-- p. 239 -->
-<!-- entete-page: — 239 — -->
 
 # CONTRIBUTION DES GROUPES POLITIQUES
 
@@ -5820,12 +5583,10 @@ S’agissant des réflexions du rapport sur la taxe foncière, le groupe RN souh
 S’agissant des positions sur l’évolution du pacte Dutreil, le groupe reste ouvert à toute évolution en la matière, dans l’esprit du rapport, en veillant en particulier à protéger la transmission d’entreprises agricoles.
 
 <!-- p. 240 -->
-<!-- entete-page: — 240 — -->
 
 Nous regrettons enfin que les questions de la taxation sur les transactions financières et de la taxation des superdividendes ne fassent pas partie des propositions du rapport.
 
 <!-- p. 241 -->
-<!-- entete-page: — 241 — -->
 
 # LISTE DES PERSONNES AUDITIONNÉES PAR LA MISSION D’INFORMATION
 
@@ -5858,7 +5619,6 @@ Attac : M. Vincent Drezet, membre du conseil d’administration
 Fédération des Associations Indépendantes de Défense des Épargnants pour la Retraite (FAIDER) : M. Guillaume Prache, président
 
 <!-- p. 242 -->
-<!-- entete-page: — 242 — -->
 
 Cercle des fiscalistes : M. Philippe Bruneau président, ancien directeur fiscal d’une grande banque, Me Bernard Monassier, notaire honoraire, ancien président de la chambre des notaires de Paris, président de family office, Me Jean François Desbuquois, avocat, et Me Jean Yves Mercier, avocat honoraire, ancien responsable de la doctrine fiscale de Francis Lefèvre
 
@@ -5887,7 +5647,6 @@ Force Ouvrière : Mme Hélène Fauvel, secrétaire confédérale en charge de l�
 CFTC : M. Bernard Laurent, professeur à l’EMLyon Business School, conseiller CFTC Ceser Auvergne-Rhône
 
 <!-- p. 243 -->
-<!-- entete-page: — 243 — -->
 
 CGT : M. Laurent Perin, secrétaire fédéral CGT Finances, et M. Victorien Pâté, conseiller confédéral
 

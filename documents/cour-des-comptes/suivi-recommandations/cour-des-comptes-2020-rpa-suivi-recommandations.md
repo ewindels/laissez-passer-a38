@@ -60,7 +60,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 3 Les infrastructures numériques de l’enseignement supérieur et de la recherche : une consolidation nécessaire ................................................... 213
 
@@ -89,7 +88,6 @@ L’objectif est de mettre l’accent sur une évolution majeure de l’action p
 Le sujet retenu pour ce premier exercice est « le numérique au service de la transformation de l’action publique », parce que le développement du numérique constitue une évolution majeure de nos sociétés dont les acteurs publics se sont progressivement emparés. Si la transformation numérique va au-delà de la seule informatisation des procédures et implique également une évolution des services, de leur organisation et de leurs méthodes, il est particulièrement intéressant de s’interroger sur les conditions de réussite de ces projets du point de vue des citoyens et dans une logique d’inclusion.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Les chapitres de cette deuxième partie prolongent des travaux antérieurs des juridictions financières sur la numérisation du service public1, son accessibilité2, les plateformes3 et les grands systèmes d’information ministériels4 ou encore les données publiques5.
 
@@ -126,7 +124,6 @@ Si l’ouverture des données de masse et la facilitation de leur utilisation co
 [^6]: 6 L’État plateforme consiste à envisager comme mettant à disposition de la société civile des ressources et laissant aux acteurs privés la liberté de développer des biens et des services finaux à l'aide de ces ressources.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 En particulier, de manière générale, l’équilibre reste difficile à trouver pour les acteurs publics entre protection de la vie privée et ouverture des données : on constate ainsi des lacunes dans l’application des dispositions du règlement général sur la protection des données (RGPD) dans les chapitres sur la numérisation de la demande de logement social, sur les services numériques de Pôle emploi ou sur le dossier pharmaceutique.
 
@@ -161,7 +158,6 @@ Le chapitre sur l’arrêt du programme SIRHEN met en évidence les défauts inh
 Dans la mise au point des projets, la partie numérique n’est pas toujours la plus importante. Sans simplification des procédures, leur numérisation risque d’être peu efficace et même de les rendre encore plus complexes. Le thème de la dématérialisation de la délivrance des titres montre bien comment la numérisation intégrale de procédures aussi complexes aurait justifié un travail approfondi de simplification préalable.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 La réussite de la transformation numérique de l’administration nécessite par ailleurs des investissements importants. Le chapitre sur les infrastructures numériques du ministère de l’enseignement supérieur et de la recherche souligne ainsi la nécessité de l’acquisition de calculateurs et d’équipements de stockage des données plus puissants mais aussi mieux sécurisés. Quant au chapitre sur Pôle emploi, il met en évidence que l’investissement dans l’acquisition de nouveaux matériels et le développement de nouveaux logiciels ne doivent pas conduire à négliger la maintenance des logiciels plus anciens qui constituent la base des systèmes d’information de nos organisations, comme le relevait également le rapport récent de la Cour consacré à la DGFiP.
 
@@ -206,7 +202,6 @@ Ce plan, mis en œuvre pour l’essentiel en 2017 et 2018, est à la croisée de
 Les objectifs de restructuration des services préfectoraux ont été globalement atteints malgré une préparation insuffisante et une mise en œuvre difficile des projets informatiques (I). Les leçons de cette expérience devraient permettre de mieux exploiter les potentialités ouvertes par la dématérialisation et de mettre au centre des réformes à venir la qualité du service rendu aux usagers (II).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ### I - Des objectifs atteints malgré une préparation insuffisante et une mise en œuvre difficile
 
@@ -247,7 +242,6 @@ Une évaluation sérieuse de l’impact potentiel du PPNG sur le dimensionnement
 Les opérations de traitement des CERT laissent aux préfectures une multitude de tâches résiduelles de tous ordres, qualifiées de « missions de proximité », pour lesquelles une première estimation chiffrait les besoins en ETP à environ 200 pour l’ensemble de la France. Bien que cette cible ait ensuite été portée à 241 ETP, elle reste très insuffisante par rapport aux besoins. En effet, les tableaux établis au printemps 2019 faisaient déjà état de 373 ETPT affectés à ces missions en 2018, et le ministère a encore ajouté depuis un renfort supplémentaire de 25 agents.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Ces missions de proximité n’avaient pas été assez précisément identifiées ni évaluées au démarrage du plan ; alors que la liste de 2016 tenait sur une page et demie, la plus récente remplit six pages pour environ 80 missions de nature très diverse. Leur importance et leur nombre, largement sous-estimés, ne vont pas diminuer. Dans de telles conditions, ces missions résiduelles n’ont pas pu être correctement anticipées ni prises en charge par les préfectures.
 
@@ -282,7 +276,6 @@ La dématérialisation de la délivrance des titres s’est effectuée à la dat
 Elle a nécessité la réalisation simultanée de plusieurs grands projets informatiques dont l’un, celui concernant les cartes grises, a connu des difficultés extrêmes. Son opérateur « naturel », l’ANTS, ne constitue qu’un maillon de la chaîne d’acteurs intervenant dans les projets informatiques du ministère de l’intérieur, acteurs nombreux, d’une maturité inégale pour la gestion de projets et éloignés géographiquement, ce qui n’a pas facilité l’adoption de méthodes efficaces pour la gestion du projet PPNG.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 <!-- tableau id=p022-t210 pages=22 -->
 - **Titre** : Tableau n° 1 : processus de production des titres sécurisés par les différents acteurs
@@ -326,7 +319,6 @@ Pour y remédier, le ministère de l’intérieur a renforcé les effectifs des 
 En matière de permis de conduire, la difficulté du projet informatique tenait à l’ancienneté et à la complexité du système existant, qui était obsolète. Un précédent projet de refonte de l’application avait échoué en 2013, entraînant la dépense en pure perte de 48 M€. Le nouveau projet s’est limité à dématérialiser les procédures existantes, sans les modifier.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Les problèmes rencontrés ont essentiellement touché les agents des préfectures et n’ont eu qu’un faible impact sur l’usager. La mise en ligne progressive des procédures numériques à partir de juin 2016 a permis une montée en puissance de la dématérialisation avant la fermeture définitive des guichets. Cette transition réussie n’a cependant pas corrigé l’obsolescence croissante du système informatique.
 
@@ -377,7 +369,6 @@ Source : Cour des comptes, données ANTS Le 6 novembre 2017 est la date de ferme
 Les premiers objectifs ont été atteints mais ce n’est qu’au cours de l’année 2020 que le plein effet de la réallocation des gains de productivité aux missions prioritaires pourra être totalement évalué.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ###### 1 - Des objectifs de restructuration atteints
 
@@ -420,7 +411,6 @@ Ajoutant à ces priorités les services « étrangers », confrontés en 2017 à
 Le PPNG s’est par ailleurs accompagné d’un « repyramidage » des emplois (cf. supra). Ses objectifs ambitieux (part des A et B portée de 43 % en 2010 à 58 % en 2020) doivent à terme permettre un renforcement qualitatif des services, essentiellement pour les missions prioritaires. Ils ont permis de donner aux agents de nouvelles perspectives sans les contraindre à une mobilité géographique non choisie. L’effet de dynamisation du repyramidage peut cependant s’épuiser. Il risque en effet de se révéler à terme davantage comme une mesure ayant facilité l’acceptation sociale du PPNG, en permettant notamment la promotion d’agents qui continuent à assurer le même métier, que comme le vecteur d’une progression qualitative des agents et des services au sein desquels ils exercent.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 En définitive, le risque est fort que, pour certaines des missions prioritaires initiales, les conditions d’exercice continuent de se dégrader. C’est en particulier le cas des fonctions de contrôle de légalité et budgétaire, dont la Cour avait demandé la consolidation sur la base de critères objectifs11, et qui ont peu bénéficié des redéploiements. En revanche, la mission de sécurité et de gestion des crises et la lutte contre la fraude semblent avoir été effectivement renforcées dans de nombreux départements.
 
@@ -457,7 +447,6 @@ L’ANTS a amélioré sa visibilité sur internet, même si les noms de domaine 
 [^12]: 12 Cour des comptes, L’accès aux services publics dans les territoires ruraux, communication au comité d’évaluation et de contrôle de l’Assemblée nationale, mars 2019, disponible sur www.ccomptes.fr.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Enfin, la disponibilité des procédures digitales est fragilisée par le fait que l’ANTS ne dispose pas d’un plan de continuité d’activité éprouvé, et opérationnel en cas de panne de ses systèmes d’information. Cette lacune crée un risque de rupture du service public de délivrance des titres. Elle doit être comblée sans délai.
 
@@ -492,7 +481,6 @@ En moyenne, l’ANTS fabrique un peu plus de 22 millions de titres par an : 11,5
 Les délais de délivrance des titres avant et après la dématérialisation ne sont pas directement comparables. La nouvelle procédure permet de tracer les délais en totalité, depuis l’ouverture de la demande de titres par l’usager sur internet jusqu’à la réception du titre à son domicile. Avant la réforme, certains de ces délais étaient masqués, comme celui dû aux déplacements des usagers en préfecture pour répondre aux demandes complémentaires des services instructeurs (aujourd’hui traitées par courriel).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Sur la période récente, en l’absence de demande complémentaire adressée à l’usager, le délai moyen de mise à disposition est de 15 jours pour les passeports et 16 jours pour les permis de conduire et les cartes d’identité. Mais, lorsqu’une demande complémentaire doit être adressée à l’usager, ces délais passent respectivement à 22, 23 et 24,5 jours. Or, le taux de demandes complémentaires est élevé, 37 % par exemple pour les permis de conduire. Il témoigne de l’adaptation limitée des usagers aux procédures dématérialisées, de la complexité des procédures, et de l’inadaptation des outils de communication de l’ANTS. À l’avenir, la réduction du délai de délivrance des titres résultera avant tout d’une simplification de la réglementation et d’une amélioration des interfaces internet, notamment de leur lisibilité pour les usagers.
 
@@ -525,7 +513,6 @@ L’envoi en lettre suivie des permis de conduire et des certificats d’immatri
 En 2017, pour mieux répondre aux difficultés que rencontrent les usagers les plus éloignés du numérique, le ministère a créé une instance ministérielle d’écoute. Ce forum institutionnel, dans lequel les usagers sont représentés par des associations, constitue un lieu d’échange sur les difficultés rencontrées et sur les solutions à mettre en place. L’administration a pris devant cette instance des engagements concrets d’amélioration, s’agissant par exemple de l’accès des personnes handicapées, qui font l’objet d’un suivi régulier.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Cette démarche intègre peu à peu l’évaluation régulière de la satisfaction des usagers face aux procédures de délivrance des titres. Les premiers résultats, encourageants, devront être suivis dans le temps. Une étude des réactions des usagers face aux pages internet a aussi été menée en 2018, afin d’en faire évoluer l’ergonomie. Cette démarche, bienvenue mais limitée à trois procédures liées aux cartes grises, a vocation à s’étendre.
 
@@ -556,7 +543,6 @@ Le CCC a subi de plein fouet les conséquences de l’impréparation du projet P
 La législation s’appliquant à l’immatriculation des véhicules est particulièrement complexe ; le texte définissant les règles applicables comporte 19 annexes techniques, recense 64 cas d’opérations différentes possibles différentes et détaille par exemple 39 sources d’énergie pour les véhicules, six sous-catégories pour enregistrer un side-car ou encore 26 sous-catégories pour enregistrer une benne ou une citerne.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 La numérisation intégrale de procédures aussi complexes aurait justifié un travail approfondi de simplification préalable. Or, le ministère a conclu dès 2015 que celle-ci n’était pas compatible avec le calendrier du projet. Ce choix explique largement les difficultés rencontrées en 2018.
 
@@ -593,7 +579,6 @@ La fraude documentaire et à l’identité constitue souvent la première étape
 Les quatre titres concernés par la réforme du PPNG y sont particulièrement sensibles car ils touchent à l’identité des personnes, à la sécurité routière et aux déplacements. L’ampleur de la fraude est par nature difficile à apprécier, d’autant plus que les résultats ne sont pas consolidés entre les différents acteurs de la lutte contre la fraude.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 La dématérialisation de la délivrance des titres, à l’origine de défis nouveaux à relever pour le ministère, lui a permis de développer de nouveaux outils de sécurisation et de détection, et de mieux organiser la lutte contre la fraude, qui s’est adaptée à la nouvelle configuration créée par le PPNG et le déploiement des CERT.
 
@@ -653,7 +638,6 @@ La Cour formule les recommandations suivantes à l’État :
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ###### RÉPONSE DU MINISTRE DE L’ACTION ET DES COMPTES PUBLICS
 
@@ -686,7 +670,6 @@ S'agissant de la quatrième recommandation, visant à prioriser la simplicité p
 S'agissant de la cinquième recommandation, préconisant de revenir sur la gratuité de l'échange de permis étrangers et de l'établissement de permis internationaux, cette réflexion est d'ores et déjà conduite pour les permis internationaux afin d'en limiter les demandes injustifiées. La fin de la gratuité de l'échange de permis étranger apparaîtrait, en revanche, inefficace pour en limiter le flux. Cet échange est obligatoire afin de pouvoir continuer à conduire en France après une année de résidence et le prix exigé pour ce titre n'aurait donc pas d'incidence.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 <!-- tableau id=p044-t154 pages=44 -->
 |  |
@@ -718,7 +701,6 @@ La Cour a examiné en 2019 la façon dont le ministère de la transition écolog
 Si elle constate une réelle volonté du ministère de la transition écologique et solidaire et de ses principaux opérateurs de s’engager dans la transformation numérique (I), elle estime qu’une telle transformation nécessite un investissement plus affirmé du ministère (II).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 ### I - Un engagement réel du ministère et de ses opérateurs dans la transformation numérique
 
@@ -753,7 +735,6 @@ Dans le cadre de l’ouverture des données publiques16, l’IGN propose, depuis
 [^16]: 16 Conformément à la loi n° 2016-1321 du 7 octobre 2016 pour une République numérique.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ###### Carte n° 1 : exemple de carte du Géoportail (littoral vendéen)
 
@@ -784,7 +765,6 @@ Le ministère a mis au point en 2018 un outil permettant de connaître instantan
 18 Un « hackathon » (contraction des termes « hacking » et marathon) est un rassemblement de développeurs sur une période courte (quelques jours en général). L’objectif est de produire un prototype applicatif proposant une solution à partir, le plus souvent, de l’utilisation de données. Le CGDD en a organisé quatre, consacrés respectivement à l’urbanisme au service de la construction durable (#HackUrba), aux thèmes des compteurs connectés (#CompteurConnect), de la biodiversité (#Hackbiodiv), et des risques naturels (#HackRisques). 19 Une start-up d’État est un service public numérique développé pour répondre à un problème lié à une politique publique : beta.gouv.fr est le réseau des incubateurs d’État. Trente start-up d’État sont actuellement en construction. 20 L'intrapreneuriat permet aux salariés d'une entreprise de mener un projet innovant en leur sein et de disposer d’une autonomie dans cette perspective tout en gardant leur statut. 21 kelrisks.beta.gouv.fr. 22 Kelrisks puise dans quatre bases de données disponibles : « Basias », la base des anciens sites industriels et activités de services ; « Basol », la base de données sur les sites et sols pollués ; « SIS », le secteur d’information sur les sols ; et la base des installations classées, inventaire des sites régis par la réglementation des installations classées pour la protection de l’environnement.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Autre exemple : Vigicrues, le site de prévision des crues, est une base de données ouverte au public dont l’utilisation est simple et intuitive et dont la fréquentation est importante (12 millions de visiteurs pour les trois dernières années)23. L’objectif à moyen terme, actuellement à l’étude, est de disposer sur le site d’avertissements personnalisés et de développer une version pour téléphone portable.
 
@@ -819,7 +799,6 @@ Le gain de temps pour les équipes d’inspection n’a toutefois pas fait l’o
 Les projets qui bénéficient de la fabrique numérique sont de taille modeste. Le coût de développement des six premiers outils développés lors du premier semestre 2018 s’est élevé à 651 000 €, celui des six suivants à 771 000 € ; à ces montants s’ajoute une masse salariale estimée au total à 754 000 €. La fabrique numérique cherche à mesurer l’impact de chaque développement, c’est-à-dire l’utilité du service proposé : cette mesure n’est que qualitative, car la mesure de l’impact, voire de l’économie réalisée, est complexe, compte tenu des modifications induites sur un ensemble d’autres tâches.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 Les enjeux, pour ces dispositifs innovants de taille modeste, sont celui du déploiement à grande échelle et celui de l’articulation avec l’infrastructure informatique ministérielle. Le secrétariat général du ministère dispose à cet effet d’experts chargés de veiller à cette cohérence26.
 
@@ -854,7 +833,6 @@ Engagé en 2018, ce projet qui devrait aboutir en 2020, concerne chaque année p
 En application du principe du guichet unique, les demandes de permis de construire, d'aménager ou de démolir et les déclarations préalables sont adressées sous pli recommandé avec accusé de réception ou déposées en mairie. L’instruction des dossiers, réalisée au sein de 2 600 centres, comprend une phase de consultation de différents services. Cette procédure est à l’origine de tâches chronophages, de coûts élevés de transmission, de saisies et ressaisies de données et de longs délais d’instruction.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Le coût global du projet de dématérialisation est estimé à 5,7 M€ sur
 
@@ -891,7 +869,6 @@ Pourtant, la DINSIC a mis à disposition des services de l’État une « métho
 [^30]: 30 Rapport n° 011536-01 de juillet 2019 d’audit de conseil sur la transition numérique et la gouvernance des systèmes d’information du MTES et du ministère de la cohésion des territoires et des relations avec les collectivités territoriales.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 En principe, tous les projets d’un montant supérieur à 9 M€ y sont obligatoirement soumis31. Mais, à ce jour, seuls quatre projets numériques du ministère ont fait l’objet d’une telle analyse : les deux projets interministériels (OSHIMAE32 et RENOIRH), le Géoportail développé par l’IGN et la solution « T3P » d’enregistrement des véhicules de tourisme avec chauffeur (en cours de lancement).
 
@@ -950,7 +927,6 @@ Le ministère devra, par ailleurs, se doter d’outils de suivi et d’évaluati
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 ###### RÉPONSE DU PREMIER MINISTRE
 
@@ -993,7 +969,6 @@ La stratégie numérique de l’Ademe, au service de la réalisation de ses miss
 [^35]: 35 Rapport de The Shift project « Pour une sobriété numérique » (/https://theshiftproject.org/article/pour-une-sobriete-numerique-rapport-shift/). 36 Appel à projets PERFECTO (https://appelsaprojets.ademe.fr/aap/PERFECTO2019-11). 37 Étude sur les objets.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 Ce modèle reproductible se veut être le nouveau standard des transformations numériques que l’Ademe pourrait promouvoir.
 
@@ -1020,7 +995,6 @@ Dix ans après sa généralisation dans les pharmacies d’officine, la Cour a d
 [^39]: 39 Loi n° 2007-121 du 30 janvier 2007 relative à l’organisation de certaines professions de santé. 40 Cour des comptes, « L’accès en ligne aux dossiers médicaux », in Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2008. 41 Cour des comptes, Le coût du dossier médical personnel depuis sa mise en place, communication à la commission des finances de l’Assemblée nationale, juillet 2012.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 ### I - Une montée en charge rapide au prix de l’acceptation de certaines imperfections
 
@@ -1053,7 +1027,6 @@ Le DP-Patient a été conçu pour sécuriser la dispensation des médicaments en
 [^42]: 42 Un système d’information est un ensemble organisé de ressources (matériels, logiciels, personnels, données et procédures) qui permet de regrouper, classer, traiter et diffuser de l’information dans un environnement donné. 43 Loi susmentionnée, créant l’article L. 161-36-4-2 du code de la sécurité sociale. Les dispositions relatives au dossier pharmaceutique figurent depuis la loi « Hôpital, patients, santé et territoires » du 21 juillet 2009 dans le code de la santé publique (art. L. 1111-23 et R. 1111-20-1 à R. 1111-20-11). 44 Le système recueille aussi des informations personnelles sur l’identité du bénéficiaire et sur la pharmacie où est réalisée la dispensation. 45 Loi n° 2011-2012 du 29 décembre 2011 relative au renforcement de la sécurité sanitaire du médicament et des produits de santé. 46 Loi n° 2016-41 du 26 janvier 2016 de modernisation de notre système de santé.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 Le recours au dossier pharmaceutique est particulièrement utile pour les patients qui consomment plusieurs médicaments ou qui sont atteints de maladies chroniques, et les personnes qui fréquentent plusieurs pharmacies, par exemple lors de déplacements ou d’achats de médicaments dans une pharmacie de garde. Il permet aussi de sécuriser la dispensation en cas d’oubli d’ordonnance.
 
@@ -1090,7 +1063,6 @@ La montée en charge rapide du dossier pharmaceutique et l’extension de ses fi
 Dès la conception du dossier pharmaceutique, le CNOP a anticipé les différentes potentialités de l’outil. Une vision stratégique de moyen terme des fonctionnalités et des usages possibles du dossier pharmaceutique a été élaborée et traduite dans les clauses des marchés informatiques sous la forme de tranches fermes ou conditionnelles. De plus, le CNOP a expérimenté chaque évolution majeure, pour évaluer sa faisabilité technique et son acceptabilité par les utilisateurs, et effectué un travail de conviction auprès des pharmaciens et des pouvoirs publics.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 Un audit informatique conduit par la Cour48 a permis de constater que le système informatique prenait en compte les meilleurs standards technologiques actuels et répondait aux exigences très fortes de disponibilité de l’outil, qui doit être utilisable en permanence et produire des résultats en quelques secondes. Le développement et l’hébergement du système informatique sont externalisés auprès d’un hébergeur de données de santé certifié. Plusieurs mesures de sécurité garantissent, par ailleurs, le respect des exigences de sécurité et de confidentialité des données du dossier pharmaceutique. Ces dernières sont chiffrées. L’accès aux dossiers individuels est réservé aux professionnels de santé, soumis au secret professionnel. Il repose aujourd’hui sur un système de double authentification par la présentation simultanée de la carte de professionnel de santé et de la carte Vitale du patient. Les accès des collaborateurs du CNOP et de l’hébergeur aux données sont étroitement encadrés.
 
@@ -1121,7 +1093,6 @@ En 2018, 60 % de la population disposait d’un dossier pharmaceutique actif50. 
 [^50]: 50 C’est-à-dire d’un dossier pharmaceutique consulté ou alimenté au moins une fois dans les douze derniers mois.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 ###### Graphique n° 2 : part de la population ayant un dossier pharmaceutique actif par tranche d’âge
 
@@ -1154,7 +1125,6 @@ Ainsi, le patient doit consentir à l’ouverture de son dossier pharmaceutique 
 [^51]: 51 P. Bedouch, J.-D. Bardet, Apport du dossier pharmaceutique sur les interventions pharmaceutiques en pharmacies d’officine ; étude IPADAM ou « interventions pharmaceutiques à propos du dossier pharmaceutique et de l’automédication ». 52 Rapport d’évaluation de l’usage de la base anonyme du DP du CNOP à des fins d’études épidémiologiques, EHESP, 2017.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 Toutefois, la portée réelle de cette procédure et son respect sont difficiles à documenter. La CNIL a été saisie d’une quinzaine de plaintes d’usagers et de pharmaciens pour des ouvertures sans consentement. Ce faible nombre pourrait s’expliquer par le déficit d’information des patients, qui ignorent souvent s’ils disposent ou non d’un dossier pharmaceutique. Par ailleurs, les deux contrôles menés auprès de l’hébergeur du dossier pharmaceutique par la CNIL en 2015 ont révélé l’existence de 7 362 dossiers inactifs53 (sur plus de 38 millions de dossiers actifs), qui auraient dû être supprimés54.
 
@@ -1189,7 +1159,6 @@ En outre, la durée de consultation des données par le pharmacien, limitée à 
 [^56]: 56 À compter du 1er juillet 2021, le DMP sera ouvert automatiquement sauf refus du patient, selon l’article 50 de la loi n° 2019-774 du 24 juillet 2019. 57 Ce système pourrait notamment prendre la forme d’une empreinte de carte Vitale, ou encore, à l’instar de ce qui est prévu pour le DMP, d’une saisie de critères d’identité (identifiant national de santé, nom, prénom, date de naissance, etc.). 58 La durée de conservation des données est quant à elle de 36 mois. 59 Elle est de 21 ans pour les vaccins et de 5 ans pour les médicaments biologiques depuis le décret du 24 février 2015 pris en application de l’article 47 de la LFSS pour 2014.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 ###### 3 - Développer l’usage du dossier pharmaceutique dans les établissements de santé
 
@@ -1224,7 +1193,6 @@ De plus, les grossistes-répartiteurs et les établissements de santé n’utili
 [^61]: 61 En revanche, le dossier pharmaceutique n’est pas, sous sa forme actuelle, un support adapté pour l’enregistrement des médicaments consommés lors d’une hospitalisation. Il ne correspond pas aux pratiques de délivrance à l’hôpital, effectuée directement dans les services et non au sein de la pharmacie à usage intérieur. De plus, les médicaments y sont délivrés à l’unité alors que le dossier pharmaceutique recense des boîtes.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 ###### 2 - Encourager l’exploitation du DP-Suivi sanitaire dans un cadre juridique clarifié
 
@@ -1257,7 +1225,6 @@ Le CNOP a adopté une approche volontariste, faisant du dossier pharmaceutique u
 [^64]: 64 Créée par la loi du 24 juillet 2019 relative à l’organisation et à la transformation du système de santé. 65 Dans son insertion sur les services publics numériques en santé du rapport public annuel de 2018, la Cour recommandait d’assurer l’apport effectif du dossier médical partagé aux parcours de soins.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 Par ailleurs, certaines complémentarités entre les deux outils sont trop peu exploitées. Ainsi, alors que la CNAM développe un module de rappel vaccinal dans le DMP, qui sera alimenté à titre volontaire par les professionnels de santé et les patients, les données du dossier pharmaceutique concernant les vaccins66 pourraient être utilisées pour ce projet. La CNAM expérimente aussi la prescription électronique, qui fournira des données sur les prescriptions et les délivrances de médicaments, proches de celles du dossier pharmaceutique. La généralisation de la prescription électronique de médicaments est prévue pour 2020. L’intégration dans le dossier pharmaceutique des données des prescriptions électroniques procurerait aux pharmaciens et aux médecins des établissements de santé des informations utiles sur les prescriptions passées, en attendant que le dossier médical partagé les leur fournisse.
 
@@ -1288,7 +1255,6 @@ En tout état de de cause, les évolutions futures devraient garantir l’accès
 [^67]: 67 Aussi appelé store applicatif.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -1336,7 +1302,6 @@ LE DOSSIER PHARMACEUTIQUE : UN OUTIL AU SERIVICE DE LA SANTÉ PUBLIQUE
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 ###### RÉPONSE DE LA MINISTRE DES SOLIDARITÉS ET DE LA SANTÉ
 
@@ -1371,7 +1336,6 @@ La Cnam partage la recommandation de la Cour visant à faire évoluer les condit
 La Cnam partage l’analyse de la Cour concernant la nécessité de raccorder le DP au DMP pour exploiter les complémentarités entre les deux outils et éviter toute concurrence entre eux. La Cour regrette que les travaux qui sont en cours en ce sens ne puissent aboutir avant 2023, mais il est important de rappeler la charge induite par des chantiers prioritaires, notamment la mise en place de la procédure de création automatique du DMP sauf opposition prévue à compter du 1er juillet 2021 par l’article 50 de la loi du 24 juillet 2019 relative à l'organisation et à la transformation du système de santé.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 Par ailleurs au sujet du carnet de vaccination, le rapport indique « alors que la CNAM développe un module de rappel vaccinal dans le DMP, qui sera alimenté à titre volontaire par les professionnels de santé et les patients, les données du dossier pharmaceutique concernant les vaccins pourraient être utilisées pour ce projet ». Il convient de préciser que les données relatives aux vaccins dans le dossier pharmaceutique concernent les vaccins délivrés en officines, sans indication sur leur réelle injection. Le module en cours de développement dans le DMP permettrait lui d’avoir l’information sur la date et l’identité du professionnel ayant vacciné le patient.
 
@@ -1406,7 +1370,6 @@ Enfin nous nous réjouissons qu’un audit informatique conduit par la Cour ait 
 - Sur le manque d’études sur la valeur ajoutée en matière de santé et de dépenses d’assurance maladie des différentes fonctionnalités du DP et sur celle de la BDA à des fins d’études épidémiologiques, nous voulons insister sur le fait que trois études ont été menées par des équipes scientifiques indépendantes de plusieurs CHU et de l’EHESP et constituent à notre connaissance des premières pour des systèmes d’information de santé d’envergure nationale. Ces études, qui ont selon nous montré des premiers résultats très encourageants, seront prochainement suivies par d’autres appels à projets auprès de la communauté scientifique.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 Sur le fait qu’une clarification du cadre juridique du DP Suivi sanitaire est une condition indispensable au développement de son utilisation et que cette base de données anonymes, mise en place par le CNOP, n’a fait l’objet d’aucune autorisation légale ni d’autorisation de la CNIL, ni d’information des pharmaciens ou des patients lors de l’ouverture de leur DP : il s’agit effectivement pour nous d’une base conçue pour suivre des volumes de médicaments dispensés, sans référence à des patients. En cela elle est très comparable à la base Medic’AM mise en libre accès par l’Assurance Maladie sur internet, à ceci près que les données de la BDA du CNOP sont disponibles dès J+1.
 
@@ -1445,7 +1408,6 @@ Recommandation n° 5 : à des fins de sécurisation de la chaîne du médicament
 Le CNOP adhère à cette recommandation. Des travaux sont en cours pour fournir un raccordement aux grossistes-répartiteurs et des évolutions sont actuellement à l’étude quant à la possibilité d’inclure de nouveaux critères dans le moteur de règles du DP-Ruptures pour qualifier au mieux les déclarations (entre autres, annuler une déclaration dès lors qu’un médicament équivalent a été fourni à la pharmacie).
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 Recommandation n° 6 : favoriser l’utilisation des données issues du dossier pharmaceutique en améliorant la qualité des données et en intégrant la base de données anonymes dans la plateforme des données de santé ;
 
@@ -1484,7 +1446,6 @@ Il ressort des investigations menées par la Cour sur la période 2012-2019, que
 [^69]: 69 La même année, les dépenses totales de Pôle emploi (hors allocations versées aux demandeurs d’emploi) s’élevaient à 5,5 Md€ et l’opérateur comptait 48 221 ETPT.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 ### I - Le développement de l’offre de services numériques : un axe stratégique majeur, des points de vigilance
 
@@ -1519,7 +1480,6 @@ Le développement des services numériques répond non seulement à la nécessit
 [^70]: 70 Les demandeurs d’emploi de catégorie A, B, C sont ceux qui sont tenus d’effectuer des actes de recherche d’emploi, qu’ils exercent (catégories B et C) ou non (catégorie A) une activité. 71 En juin 2019, le Premier ministre a annoncé une nouvelle hausse de 1 000 postes temporaires dès 2020. 72 Hors dépenses d’intervention.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 b) Une transformation numérique cohérente avec la stratégie
 
@@ -1558,7 +1518,6 @@ Si les services d’inscription, d’actualisation et de prise en charge financi
 Au-delà des importants services de base accessibles depuis l’espace personnel du demandeur d’emploi, Pôle emploi a développé l’« emploi store » (www.emploi-store.fr). Cette plateforme propose un nombre conséquent d’applications conçues par Pôle emploi (63) et par d’autres acteurs (248), et elle joue un rôle important dans la mise en œuvre opérationnelle de la stratégie de développement des services numériques. Certains des services qu’elle héberge sont aujourd’hui reconnus pour leur intérêt en termes de réponse à des besoins fondamentaux des demandeurs d’emploi. Des applications telles que « La bonne boîte » et « La bonne formation » offrent, de manière simple, des informations utiles sur des sujets clés de la recherche d’emploi (cibler une entreprise pour une candidature spontanée ou une formation adaptée au besoin du demandeur d’emploi).
 
 <!-- p. 98 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 b) Les services d’aide au recrutement
 
@@ -1593,7 +1552,6 @@ Enfin, par l’essor du numérique, Pôle emploi souhaite promouvoir l’approch
 [^75]: 75 L'intrapreneuriat permet aux salariés d'une entreprise de mener un projet innovant en leur sein et de disposer d’une autonomie dans cette perspective tout en gardant leur statut. Dix projets ont été développés dans ce cadre dont « La bonne boîte » et « La bonne formation ». 76 Les API ou « interfaces de programmation d’application », permettent la mise à disposition, de manière fonctionnelle, de différentes données relatives au secteur de l’emploi et de la formation. En mai 2019, 34 API étaient utilisées par 169 organismes, permettant notamment d’accéder aux offres d’emploi disponibles sur pole-emploi.fr. 77 Etalab coordonne les actions des administrations de l’État et leur apporte son appui pour faciliter la diffusion et la réutilisation de leurs informations publiques. 78 Il s’agit par exemple de l’association pour l’emploi des cadres, d’organismes de placement, de groupements d’employeurs ou de sociétés de presse. 79 « Mon potentiel professionnel » est une aide au diagnostic de la situation professionnelle des demandeurs d’emploi, qui identifie les compétences associées à son parcours antérieur, les compétences à valoriser dans le cadre de son projet professionnel et éventuellement les compétences manquantes. Il identifie sur cette base des formations et des offres d’emploi qui lui correspondent.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 ###### 4 - Un positionnement et une image modifiés sous l’effet du numérique
 
@@ -1630,7 +1588,6 @@ En outre, au-delà de cette question, l’approche que développe aujourd’hui 
 [^82]: 82 Pôle emploi estime ainsi que 13 % des demandeurs d’emploi sont « peu familiers avec le web » et qualifie 5 % d’entre eux de « non web ». 83 Mis en œuvre progressivement à compter de 2020, le « pack de démarrage » prévoit que tout demandeur d’emploi nouvellement inscrit se verra proposer jusqu’à deux demi-journées consacrées à l’analyse de sa situation et de ses compétences.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 COUR DES COMPTES -->
 
 ###### 2 - Le bilan décevant de l’« emploi store »
 
@@ -1671,7 +1628,6 @@ Mise en place en 2016, la dématérialisation complète de la procédure d’ins
 [^85]: 85 La modification de la procédure d’inscription a été rendue possible par le décret n° 2015-1264 du 9 octobre 2015 et par l’arrêté du 14 octobre 2015.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 COUR DES COMPTES -->
 
 Une autre évolution importante, en partie liée à la transformation numérique, est la modification des horaires d’ouverture au public des agences. Jusqu’en 201586, l’accueil « sur flux » en agence était ouvert toute la journée aux demandeurs d’emploi. Depuis cette date, Pôle emploi a restreint l’accueil des agences à la matinée : les après-midi sont désormais consacrés aux rendez-vous planifiés avec les demandeurs d’emploi et aux ateliers d’aide à la recherche d’emploi. En contrepartie, les demandeurs d’emploi disposent de l’adresse électronique de leur conseiller avec lequel ils peuvent correspondre par courriel.
 
@@ -1706,7 +1662,6 @@ La transformation numérique est appelée à se poursuivre et elle devrait offri
 [^87]: 87 Données publiques de Pôle emploi.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 COUR DES COMPTES -->
 
 Le développement numérique offre également l’occasion d’optimiser l’organisation territoriale de Pôle emploi. Le numérique rend possible de nouvelles formes d’organisation, comme la mutualisation des activités entre agences, les différents canaux de communication avec les bénéficiaires et le télétravail des conseillers. Dans un contexte de réaffirmation des besoins de proximité des services publics, les possibilités offertes par le numérique invitent à réfléchir à une évolution de l’organisation territoriale de Pôle emploi. La permanence de conseillers de Pôle emploi au sein des maisons France services89, comme l’élargissement des mutualisations d’activité entre agences, pourraient être explorés dans ce cadre.
 
@@ -1741,7 +1696,6 @@ Lors de la fusion entre l’ANPE et les Assedic en 2009, Pôle emploi mettait en
 Le développement du numérique et les enjeux de professionnalisation et de personnalisation du service rendu qu’il sous-tend ont conduit à revenir à une spécialisation des métiers de conseil. Le référentiel des métiers de Pôle emploi retient désormais deux filières de spécialisation : conseiller gestion des droits et conseiller emploi. Le métier de conseiller emploi se décline en trois dominantes : placement, entreprise et contrôle de la recherche d’emploi.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 COUR DES COMPTES -->
 
 La transformation numérique pousse ainsi à de profondes modifications du contenu des métiers et de l’environnement de travail en agence. Pôle emploi a accompagné ces changements par la mise en place d’une organisation spécifique et par un important effort de formation, des salariés comme de l’encadrement. Les derniers résultats du baromètre social 2018 révèlent cependant une difficulté des salariés à suivre le rythme soutenu des transformations90, pourtant appelées à se poursuivre.
 
@@ -1778,7 +1732,6 @@ Deux autres défis d’importance méritent également d’être soulignés. En 
 [^94]: 94 Système intégré de gestion modulaire des allocataires. 95 Un système d’information est un ensemble organisé de ressources (matériels, logiciels, personnels, données et procédures) qui permet de regrouper, classifier, traiter et diffuser de l’information dans un environnement donné.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 COUR DES COMPTES -->
 
 Enfin, le volume des données produites renforce les enjeux relatifs à la mise en conformité au règlement général sur la protection des données (RGPD). La mise en conformité au RGPD, fixée au 25 mai 2018, n’était pas encore finalisée en juillet 2019. Compte tenu de la sensibilité particulière de cette question, elle doit être une priorité des prochains mois.
 
@@ -1817,7 +1770,6 @@ En conséquence, la Cour formule les recommandations suivantes :
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 COUR DES COMPTES -->
 
 ###### RÉPONSE DE LA MINISTRE DU TRAVAIL
 
@@ -1838,7 +1790,6 @@ Sur ce plan, je suis convaincue que la généralisation du nouveau « pack de d�
 Je partage ensuite votre constat sur le caractère prioritaire à donner aux investissements liés à la modernisation du socle technique et applicatif de Pôle emploi. La mise en œuvre de ces investissements commence dès l’année prochaine avec le lancement de la refonte de l’application informatique SIGMA pour laquelle un budget de 75 millions d’euros est prévu sur un horizon de 4 ans. À travers le Fonds de transformation de l’action publique, l’État a également donné à Pôle emploi les moyens d’investir dans la mobilisation de l’intelligence artificielle afin d’optimiser l’accompagnement des demandeurs d’emploi et des entreprises. Les conseillers seront appuyés par cette nouvelle technologie dans le traitement des questions les plus simples venant des demandeurs d’emploi. Demandeurs d’emploi et conseillers pourront également bénéficier d’informations et suggestions de services adaptées au profil et à la recherche d’emploi de chacun. L’expérimentation du journal de la recherche d’emploi lancée en novembre dernier permettra d’évaluer les gains possibles, à la fois sur le plan quantitatif et qualitatif, dans l’accompagnement des demandeurs d’emploi grâce au repérage des situations de démobilisation et à la suggestion de services sur la base des informations renseignées par les demandeurs d’emploi au fil de leur recherche. Quant à l’accompagnement des entreprises, de nouvelles fonctionnalités permettront aux conseillers et aux entreprises de mieux évaluer le potentiel de chaque offre au regard de l’état du marché du travail.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 COUR DES COMPTES -->
 
 En dernier point, s’agissant de votre recommandation à Pôle emploi, aux ministères sociaux et à l’Unedic de mettre en œuvre un plan d'action en matière de gestion et de pilotage des données, j’indiquerais que les services des ministères sociaux collaborent effectivement avec Pôle emploi et l’Unedic dans un souci de fluidification des échanges de données permettant d’assurer une meilleure articulation des services des différents acteurs des politiques de l’emploi, de la formation professionnelle et de la cohésion sociale tout en garantissant le respect de la réglementation protectrice des droits des individus en matière de gestion des données personnelles. Notre ambition est d’améliorer les modalités de communication entre systèmes d’information afin de permettre un pilotage partagé des politiques et d’optimiser la prise en charge des publics dans la perspective du principe « dites-le nous une fois ».
 
@@ -1871,7 +1822,6 @@ Pour autant, je m’inscris en faux contre le constat de la Cour selon lequel «
 Je regrette que la Cour juge le bilan de l’Emploi store « décevant ». Je ne partage pas cet avis. Le foisonnement de l’offre de l’Emploi store, qui selon la Cour rendrait difficile son utilisation par les demandeurs d’emploi, est consubstantiel à sa philosophie : son objectif est de donner une visibilité sur le maximum de services à disposition des demandeurs d’emploi et des entreprises.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 COUR DES COMPTES -->
 
 L’utilisation de l’Emploi store répond à un vrai besoin. Comme l’étude restituée dans Eclairages et Synthèse #49 l’indique, en 2018 un quart des demandeurs d’emploi recherchant un emploi via internet avaient déjà consulté l’Emploi store (contre 12 % en 2016). Cette approche évaluative paraît plus convaincante que l’analyse de la fréquentation du site sur un mois réalisée par la Cour.
 
@@ -1900,7 +1850,6 @@ Enfin, les écarts dans les tailles de portefeuilles évoqués par la Cour sont,
 S’agissant de la qualité de service délivrée aux demandeurs d’emploi et aux entreprises, elle est régulièrement mesurée et s’est nettement renforcée entre 2015 et 2018 puisqu’elle a progressé de 9 points chez les demandeurs d’emploi (ICT 5) et de 6,3 points chez les entreprises (ICT 12). S’il n’est pas possible d’attribuer une part précise de cette évolution à l’apport des services numériques, il peut a minima être considéré que ces évolutions ont été un des moteurs de la progression générale de la satisfaction. D’autant plus que l’indicateur spécifiquement dédié à la qualité des services numériques (ICT 13) a progressé de 18 points entre 2015 et 2018, témoignant de la satisfaction des usagers sur nos services numériques.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 COUR DES COMPTES -->
 
 ###### 2.5. Sur la modernisation du socle applicatif et technique de Pôle emploi (recommandation n° 4)
 
@@ -1931,7 +1880,6 @@ En premier lieu, les recommandations visant à améliorer la détection précoce
 En effet, la détection des demandeurs d’emploi en difficulté avec le numérique et la proposition d’un accompagnement adapté à leurs besoins est un enjeu central dans leur parcours de retour à l’emploi durable. Nous avons investi cette question et apporté un éclairage dans une étude sur « Les demandeurs d’emploi face au numérique » parue en mai 2019. Par ailleurs, la nécessaire prise en compte des besoins et l’usage du numérique sont accrus, notamment par l’expérimentation du « journal de la recherche d’emploi », qui a vocation à concerner l’ensemble des inscrits dans leurs démarches mensuelles d’actualisation. Le « pack de démarrage », actuellement en déploiement progressif dans plusieurs agences Pôle emploi, devra permettre cette meilleure détection de la proximité au numérique et de ses usages. L’Unédic sera particulièrement attentive à l’évaluation de ce nouveau dispositif.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 COUR DES COMPTES -->
 
 Aussi, faudra-t-il rester vigilant aux aspects de développement de l’autonomie, d’adéquation avec les besoins des demandeurs d’emploi accompagnés et des usages du numérique. À ce sujet, nous avons publié en juillet 2019 une étude sur « L’autonomie vue par les demandeurs d’emploi » mettant en évidence la différence entre autonomie dans la recherche d’emploi et autonomie dans l’usage du numérique.
 
@@ -1970,7 +1918,6 @@ Des données du SNE, il ressort que moins d’une demande sur quatre (23 %) est 
 [^96]: 96 Pour un ménage de quatre personnes, ce plafond était compris entre 22 111 € et 30 521 € selon la zone pour prétendre à un logement financé par prêt locatif aidé d’intégration (PLAI). 97 Cf. Cour des comptes, Le logement social face au défi de l’accès des publics modestes et défavorisés, rapport d’évaluation d’une politique publique, La Documentation française, février 2017, disponible sur www.ccomptes.fr.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 COUR DES COMPTES -->
 
 Le délai d’attribution d’un logement est en moyenne de 17 mois à l’échelle nationale mais il varie en réalité fortement, de deux à 47 mois selon le département. Si cette durée dépend d’abord de la tension locale entre offre et demande de logements, elle justifie le souhait largement exprimé d’une procédure plus simple et plus transparente.
 
@@ -2003,7 +1950,6 @@ Source : Cour des comptes
 La loi n° 98-657 du 29 juillet 1998 a imposé une certification du dépôt des demandes, qui permet d’identifier chacune d’elles par un numéro unique départemental, puis la loi n° 2009-323 du 25 mars 2009 a créé le système national d’enregistrement (SNE) des demandes qui vise à améliorer l’équité et la transparence de l’accès au logement social. Enfin, la loi n° 2014-366 du 24 mars 2014, dite loi Alur, a rendu la numérisation accessible aux demandeurs, qui peuvent, en utilisant le portail numérique ouvert au public, se dispenser de se rendre à un guichet.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 COUR DES COMPTES -->
 
 L’État a confié depuis 2015 la gestion de ce SNE à un groupement d’intérêt public (GIP) soutenu par les services techniques du ministère chargé du logement. Outre l’enregistrement des demandes, le SNE attribue à chacune d’elles le numéro unique départemental et informe les demandeurs de l’obligation de renouvellement annuel de leur demande. Ce classement chronologique permet à chaque demandeur de faire valoir, auprès des commissions d’attribution, les droits liés à l’ancienneté de sa demande. La demande, une fois satisfaite, est radiée du fichier du département considéré mais cette radiation ne tient pas compte des éventuelles demandes formulées par le demandeur dans d’autres départements, sous d’autres numéros, ce qui explique la présence de doublons dans le fichier.
 
@@ -2040,7 +1986,6 @@ Les informations que le SNE est censé contenir ne sont pas complètes, en mati�
 [^100]: 100 Le coût du dépôt d’une demande est de 4,60 € au guichet contre 1,25 € via le portail. Le coût du renouvellement est 2,51 € au guichet contre 0,39 € via le portail (données 2018). 101 Le revenu fiscal de référence permet de vérifier l’éligibilité du demandeur, certains bailleurs sociaux se bornant à exiger des attestations de revenus datant de moins de trois mois.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 COUR DES COMPTES -->
 
 Le demandeur doit produire une simple copie de sa pièce d’identité, soumise à un contrôle minimal de cohérence et il peut renouveler sa demande sans mettre à jour son dossier. En conséquence, des demandeurs inéligibles (par exemple en raison de leurs revenus) peuvent être comptabilisés et augmenter indûment le nombre de demandes de logement social. Légitime, cette recherche de simplicité pour l’usager nuit aujourd’hui à la fiabilité globale du SNE et à sa mission statistique prévue par la loi.
 
@@ -2069,7 +2014,6 @@ La Cour a notamment relevé que les mentions légales requises par le règlement
 [^102]: 102 Le SNE ne retrace pas les modifications apportées à un dossier par des intervenants successifs : les informations, observations ou demandes saisies par un bailleur peuvent être supprimées ou modifiées par un autre bailleur.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 COUR DES COMPTES -->
 
 ##### C - Les limites de la relation en ligne avec le demandeur
 
@@ -2106,7 +2050,6 @@ Au vu des données de gestion figurant dans le SNE, alors que la part des demand
 [^104]: 104 Art. L. 441-2-6 du CCH. 105 Abstraction faite des demandes « mixtes », enregistrées en ligne et confirmées au guichet, qui représentent moins de 3 % du total.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 COUR DES COMPTES -->
 
 ###### Graphique n° 1 : répartition des attributions selon les modalités de dépôt de la demande
 
@@ -2152,7 +2095,6 @@ Pour autant, rien n’établit que les demandeurs passant par un guichet seraien
 [^108]: 108 On distingue les territoires tendus des territoires détendus en fonction du rapport entre l’offre et la demande de logement.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 COUR DES COMPTES -->
 
 Les bailleurs sociaux interrogés par la Cour jugent en majorité (58 %) les données saisies via le portail moins fiables que celles qui sont enregistrées au guichet. Ils précisent que les dossiers les mieux renseignés ont plus de chances d’être retenus lors de la préparation des commissions d’attribution. Mais les données réelles du SNE ne corroborent pas cette explication. À titre d’illustration, le revenu fiscal de référence est davantage renseigné dans les dossiers déposés en ligne.
 
@@ -2193,7 +2135,6 @@ Le SNE n’a pas été conçu comme un outil de préparation des commissions d�
 [^109]: 109 Art. R. 441-9 du CCH.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 COUR DES COMPTES -->
 
 Depuis 2014, ces bailleurs doivent développer une gestion partagée de la demande110. La loi Alur prévoit que tout établissement public de coopération intercommunale (EPCI) disposant d’un programme local de l’habitat adopte un plan de gestion partagée de la demande et d’information du demandeur. Le décret n° 2015-523 du 12 mai 2015 prévoit la mise en commun, via le SNE, d’informations relatives aux critères de priorité – droit au logement opposable (DALO), accords collectifs, plan départemental d’action pour le logement et l’hébergement des personnes défavorisées, aux contingents de réservation mobilisables et aux évènements intervenus dans le traitement du dossier.
 
@@ -2224,7 +2165,6 @@ La loi du 27 janvier 2017 confie au GIP SNE la mission de produire des statistiq
 [^113]: 113 Le contingent préfectoral est un droit de réservation au profit du préfet sur les logements des organismes HLM en contrepartie de la participation de l’État au financement de leur parc. 114 Les travailleurs sociaux (centres communaux d'action sociale, caisse d’allocations familiales, conseils départementaux, Fonds solidarité logement) identifient ces publics et sollicitent leur prise en charge sur le contingent préfectoral.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 COUR DES COMPTES -->
 
 Grâce aux données qu’il produit, le SNE contribue à la définition des politiques publiques locales, en complément d’autres acteurs (Observatoire de l’Habitat, Agence d’urbanisme, ADIL, etc.). Pour être utilisées  sans risque,   ces données doivent être mieux fiabilisées.
 
@@ -2251,7 +2191,6 @@ Selon les éléments recueillis par la Cour, notamment à partir des études men
 [^118]: 118 Table ronde sur « le numérique au service de l’accès au logement » organisée par l’ANIL en juin 2018 et réunissant l’ensemble des acteurs du logement social. 119 Une enquête de l’USH sur les pratiques numériques des locataires en 2017 révèle un usage d’internet à 60 % par ordinateur et 40 % par appareil mobile (tablette et téléphone confondus). Les statistiques de bienvéo.fr (basées sur 250 000 visiteurs) montrent un usage à 50 % par ordinateur et 43 % par mobile, le solde par tablette. 120 Étude conduite par le ministère chargé du logement auprès de 638 guichets situés en zone A bis et A sur la mise en place d’ordinateurs en libre-service facilitant l’accessibilité des demandeurs au PGP. 121 Étude de faisabilité relative à la mise en place de bornes interactives dans les guichets pour les demandeurs de logement social, juin 2018.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 COUR DES COMPTES -->
 
 Plutôt que l’accès informatique, le ministère s’attache à améliorer l’accessibilité des textes et des formulaires de son domaine de compétences en recourant au « français facile à lire et à comprendre » (FALC). Ce projet, qui inclut le numérique sans s’y limiter, est soutenu par la direction interministérielle des systèmes d'information et de communication de l'État (DINSIC)124, avec laquelle le ministère chargé du logement coopère pour améliorer la lisibilité des pages en ligne du portail grand public, du formulaire Cerfa numérique, des messages sms adressés aux usagers et des courriels de confirmation.
 
@@ -2282,7 +2221,6 @@ Les bailleurs sociaux du Puy-de-Dôme ont quasiment atteint leur objectif de num
 [^126]: 126 En 2018, le taux de pauvreté des locataires du parc HLM était de 31 % des ménages, contre 14 % en moyenne nationale (USH).
 
 <!-- p. 142 -->
-<!-- entete-page: 142 COUR DES COMPTES -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -2321,7 +2259,6 @@ Ces constats conduisent la Cour à formuler les recommandations suivantes adress
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 COUR DES COMPTES -->
 
 ###### RÉPONSE COMMUNE DE LA MINISTRE DE LA COHÉSION
 
@@ -2370,7 +2307,6 @@ Nous sommes très attentifs à ce que le traitement de la demande de logement so
 C’est pourquoi une réflexion sur les moyens permettant de corriger les dysfonctionnements constatés sera engagée par le ministère en partenariat avec l’Union Sociale pour l’Habitat, notamment pour sensibiliser les bailleurs sociaux.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 COUR DES COMPTES -->
 
 Le GIP SNE a en outre recruté en septembre 2019 un expert qui va suivre et analyser en continu les données de traitement des demandes de logement social en fonction du canal de dépôt. Les premiers résultats statistiques seront approfondis par une étude qualitative.
 
@@ -2401,7 +2337,6 @@ Elle a conduit en 2019 une enquête sur la transformation numérique du ministè
 Le ministère de l’agriculture et de l’alimentation ainsi que ses opérateurs sont à la fois producteurs et utilisateurs de données (sur les exploitations agricoles et les produits alimentaires, sur les aides agricoles européennes, sur les cultures et les cheptels…). Au cœur des systèmes d’information, ces données sont à la fois des outils au service des politiques publiques et la matière première de nouvelles utilisations (exploitations scientifiques ou commerciales, nouveaux services).
 
 <!-- p. 148 -->
-<!-- entete-page: 148 COUR DES COMPTES -->
 
 La diversité croissante des données, la forte augmentation de leur volume et la complexité de leurs régimes juridiques imposent au ministère de l’agriculture la mise en œuvre d’une politique cohérente de la donnée qui concilie circulation des données et protection de la vie privée, obligation renforcée par le règlement général sur la protection des données (RGPD) entré en vigueur en 2018.
 
@@ -2448,7 +2383,6 @@ Le MAA et ses opérateurs répertorient dans leurs bases de données un grand no
 [^128]: 128 Les aides européennes relèvent de la politique agricole commune (PAC) et sont financées par le Fonds européen agricole de garantie (FEAGA) et le Fonds européen de développement rural (FEADER). Pour la politique commune de la pêche (PCP), elles relèvent du Fonds européen pour les affaires maritimes et la pêche (FEAMP).
 
 <!-- p. 150 -->
-<!-- entete-page: 150 COUR DES COMPTES -->
 
 Le registre parcellaire graphique (RPG), base de données consacrée
 
@@ -2481,7 +2415,6 @@ La protection des secrets (par exemple celui de la vie privée ou celui des affa
 [^132]: 132 Article 111 du règlement (UE) n° 1306/2013 du Parlement et du Conseil du 17 décembre 2013 relatif au financement, à la gestion et au suivi de la politique agricole commune. 133 Les systèmes d’information et de gestion des aides de la PAC (dénommés ISIS et OSIRIS) ont connu des dysfonctionnements majeurs, sources d’importants retards de paiement des aides aux agriculteurs, ces cinq dernières années. Ils ont fait l’objet de plusieurs travaux des juridictions financières : Cour des comptes, La chaîne de paiement des aides agricoles (2014-2017) : une gestion défaillante, une réforme à mener, communication à la commission des finances du Sénat, juin 2018 ; Bilan du transfert aux régions de la gestion des fonds européens structurels et d'investissement (FESI), communication à la commission des finances, de l’économie générale et du contrôle budgétaire de l’Assemblée nationale, mai 2019, disponibles sur www.ccomptes.fr. La Cour y reviendra dans un rapport sur la conduite par l’État des grands projets numériques, à remettre à la commission des finances du Sénat en juin 2020.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 COUR DES COMPTES -->
 
 Ainsi, la CADA a rendu des avis très protecteurs du respect de la vie
 
@@ -2518,7 +2451,6 @@ L’action du MAA et de ses opérateurs se traduit, pour les usagers, par le rec
 [^136]: 136 L’article 45-1 de la loi n° 2014-1170 du 13 octobre 2014 d'avenir pour l'agriculture, l'alimentation et la forêt a introduit une disposition à l’article L. 231-1 du code rural autorisant la publication des données des contrôles vétérinaires selon des modalités définies réglementairement (décret n° 2016-1750 du 15 décembre 2016 organisant la publication des résultats des contrôles officiels en matière de sécurité sanitaire des aliments). 137 La CADA et la CNIL, en association avec les services d’Etalab, ont élaboré un guide portant sur l’ouverture des données qui n’est paru qu’en mai 2019 (CNIL, CADA, Etalab, Guide pratique de la publication en ligne et de la réutilisation des données publiques (« open data »), présentation du cadre juridique de l’ouverture des données).
 
 <!-- p. 154 -->
-<!-- entete-page: 154 COUR DES COMPTES -->
 
 Cette modernisation repose sur l’utilisation automatique des données au moyen de petits programmes informatiques appelés « interfaces de programmation applicatives » (API)138 dans les systèmes d’information. La mise en commun des bases de données publiques, leur accessibilité et le bon fonctionnement des API permettent aux applications de rechercher, de manière autonome, les informations utiles via internet.
 
@@ -2555,7 +2487,6 @@ Pour la campagne 2017, plus de 40 000 décisions ont été rendues. Le gain est 
 Ces quelques réalisations illustrent bien les évolutions que l’on est en droit d’attendre de l’exploitation efficace des données. Le MAA doit encore progresser : ainsi le principe « Dites-le nous une fois » n’est pas encore appliqué pour toutes les démarches et la simplification de l’ensemble des procédures administratives du MAA reste à venir.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 COUR DES COMPTES -->
 
 ##### B - Exploiter les données, une source d’innovation pour les politiques publiques
 
@@ -2586,7 +2517,6 @@ Prairies (2015)
 Sources : Images Copernicus/ Service de surveillance terrestre
 
 <!-- p. 158 -->
-<!-- entete-page: 158 COUR DES COMPTES -->
 
 L’application Alim’confiance est un service à destination du public. Cette application lui permet de consulter le résultat des inspections sanitaires des établissements de restauration (y compris de restauration collective) et des commerces alimentaires à partir d’une simple géolocalisation139. Les résultats d’inspection, disponibles pendant un an, sont présentés sous forme de quatre pictogrammes allant de « très satisfaisant » à « à améliorer d’urgence ». Le ministère a fait le choix, pour cette application, d’une solution achetée « sur étagère » plutôt que de développer un produit spécifique140.
 
@@ -2609,7 +2539,6 @@ Dans le domaine agricole, « l’internet des objets »141 produit des données 
 [^141]: 141 « L’internet des objets » désigne le réseau de dispositifs physiques et d’éléments intégrés aux appareils, logiciels ou capteurs, permettant à ces objets d’être connectés et d’échanger des données via internet.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 COUR DES COMPTES -->
 
 À l’étranger, de grandes entreprises commercialisent des engins dotés de capteurs : les données ainsi collectées appartiennent à l’entreprise, qui en autorise l’usage aux agriculteurs mais qui les valorise surtout pour son propre bénéfice, notamment auprès de compagnies d’assurance ou d’intervenants sur les marchés financiers. Cet usage des données peut ne pas être dans l’intérêt des agriculteurs, qui par exemple se retrouvent en position de faiblesse lors de la négociation de leurs prix par rapport aux acheteurs, du fait de l’asymétrie d’information entre eux. En France, de grandes compagnies internationales offrent déjà des outils intégrés collectant et analysant l’ensemble des données disponibles sur une exploitation, issues de matériels ou de bases de données extérieures.
 
@@ -2650,7 +2579,6 @@ Le MAA avait identifié les points à améliorer pour atteindre ses objectifs : 
 La Cour a d’ailleurs constaté, lors d’un précédent contrôle portant sur le FEAGA, que les services chargés de la PAC au sein de la direction générale de la performance environnementale et économique des entreprises (DGPE) n’avaient pas un accès aisé et permanent aux données issues des SI de gestion des aides de l’Agence de services et de paiement, mais à de simples extractions périodiques. La conception initiale de l'outil ne prévoyait pas un tel accès, et il n’a pas été jugé prioritaire de développer cette fonctionnalité, la priorité ayant été donnée, ces dernières années, aux adaptations nécessaires pour le paiement des aides.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 COUR DES COMPTES -->
 
 L’objectif d’achèvement de ces chantiers est fixé à 2022. Toutefois, à mi-2019, ces divers projets n’en étaient qu’à leur commencement, les calendriers détaillés n’étaient pas arrêtés et les moyens spécifiques ne leur étaient pas affectés. Il est vrai que la délégation au numérique du ministère ne compte que quatre agents.
 
@@ -2689,7 +2617,6 @@ La seule disponibilité sur internet des données ne suffit pas à garantir leur
 [^144]: 144 La méthode agile est un mode de développement de projets (fréquemment informatiques) reposant sur des itérations fréquentes avec les commanditaires. En se dispensant de cahiers des charges détaillé, la méthode agile recherche la satisfaction des besoins du commanditaire avec une forte mobilisation de ce dernier dans les tests des versions successives du produit final.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 COUR DES COMPTES -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -2719,7 +2646,6 @@ La Cour formule donc les recommandations suivantes à l’État :
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 COUR DES COMPTES -->
 
 ###### RÉPONSE DU PREMIER MINISTRE
 
@@ -2760,7 +2686,6 @@ Ce projet permettra :
 La DINUM porte également une attention toute particulière à la diffusion des données de référence, que le MAA utilise quotidiennement (ex. registre parcellaire graphique ou encore la base SIRENE). Ces bases de données sont essentielles pour le bon fonctionnement des politiques publiques et notamment celles portées par le MAA. C’est la raison pour laquelle l’État s’engage sur la diffusion de ces données mises à jour et sur des niveaux de performance et de disponibilité exigeants.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 COUR DES COMPTES -->
 
 De même, l’identité numérique est aussi un moyen de faciliter la circulation de l’information. France Connect a été mis en place au service des particuliers. Pour les entreprises, la stratégie TECH.GOUV prévoit de développer et déployer Pro Connect et l’écosystème associé. Les prochaines étapes seront de développer l’outil Pro Connect et de faire émerger un réseau d’acteurs concernés (fournisseurs d’identité, de services et de données, éditeurs).
 
@@ -2826,7 +2751,6 @@ Elle tient compte de la stratégie de transformation numérique adoptée par l�
 [^145]: 145 Cour des comptes, Les systèmes d’information de la DGFiP et de la DGDDI, communication à la commission des finances de l’Assemblée nationale, avril 2019 ; Relations aux usagers et modernisation de l’État – vers une généralisation des services publics numériques, communication au comité d’évaluation et de contrôle des politiques publiques de l’Assemblée nationale, janvier 2016 ; disponibles sur www.ccomptes.fr.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 COUR DES COMPTES -->
 
 Au terme de son enquête la Cour constate que les ministères économiques et financiers rencontrent des difficultés pour recruter et fidéliser les personnels informaticiens (I). Pour mener à bien leur transformation numérique, ils doivent mettre en place de nouveaux modes de recrutement et renforcer ceux qui existent (II) mais aussi développer leur attractivité (III).
 
@@ -2872,7 +2796,6 @@ En 2018, l’âge moyen du personnel chargé des systèmes d’information des m
 [^147]: 147 Direction générale des entreprises.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 COUR DES COMPTES -->
 
 À la DGFiP, 70 % du personnel chargé des systèmes d’information est affecté au sein du réseau territorial du service des systèmes d’information : sept directions des services informatiques auxquelles sont rattachés 36 établissements des services informatiques (ESI). Parmi les effectifs exerçant en administration centrale, 24 % relèvent de la direction des systèmes d’information, et 6 % du service à compétence nationale Cap Numérique, chargé de la maîtrise d’ouvrage des projets informatiques.
 
@@ -2903,7 +2826,6 @@ Les concours spécifiques de la DGFiP et de la DGDDI rencontrent des difficulté
 Ainsi, à la DGFiP, près de 35 % des postes de programmeurs (catégorie B) ouverts aux concours des trois dernières années n’ont pas été pourvus. En 2018, ce sont 80 % des postes d’informaticiens de catégories A et B ouverts à la Douane qui n’ont pas été pourvus, alors qu’en 2011 tous les postes ouverts l’avaient été.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 COUR DES COMPTES -->
 
 <!-- tableau id=p178-t198 pages=178 -->
 - **Titre** : Tableau n° 2 : nombre de postes offerts et pourvus aux concours
@@ -2956,7 +2878,6 @@ Cette insuffisance de jeunes diplômés dans des métiers en pleine évolution c
 Le turnover du personnel chargé des systèmes d’information, qui s’établit à 9 % dans les autres administrations, est maîtrisé à la DGFiP (7,1 %) mais élevé à la DGDDI (14 % en 2018) où il engendre des vacances de poste récurrentes. Cette direction n’est ainsi parvenue à remplacer que
 
 <!-- p. 180 -->
-<!-- entete-page: 180 COUR DES COMPTES -->
 
 84,4 % des départs en 2018 (96 % dans les autres administrations), les périodes de vacances sur certains postes pouvant atteindre 18 mois. Dès lors, à la Douane, les effectifs chargés des systèmes d'information (2,9 % des effectifs totaux) sont inférieurs aux besoins.
 
@@ -2995,7 +2916,6 @@ La Cour recommande aux ministères économiques et financiers d’augmenter leur
 [^151]: 151 Article 18 de la loi n° 2019-828 du 6 août 2019 de transformation de la fonction publique. 152 Préparation aux concours de catégorie A et B.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 COUR DES COMPTES -->
 
 ###### 2 - Financer les études d’ingénieurs des systèmes d’information contre l’engagement de servir l’État
 
@@ -3034,7 +2954,6 @@ Après l’arrivée dans le poste, la concurrence sur ces personnels de haut niv
 Les ministères économiques et financiers emploient peu d’ISIC, seulement 49 en 2018 ; ce nombre doit augmenter par une action combinée de la DGAFP et de la direction interministérielle du numérique (DINUM) (communication sur le concours), du ministère de l’intérieur (gestion plus interministérielle des affectations et carrière) et des ministères employeurs, parmi lesquels les ministères économiques et financiers (augmentation du nombre de places offertes, basculement progressif dans le corps des ISIC des personnels chargés des systèmes d’information).
 
 <!-- p. 184 -->
-<!-- entete-page: 184 COUR DES COMPTES -->
 
 ##### C - Accroître le nombre de contractuels
 
@@ -3082,7 +3001,6 @@ Ils devraient mieux mettre en valeur le fait qu’ils sont maîtres d’ouvrage 
 [^156]: 156 Concept défini dans l’article « The employer brand » en 1996 par Tim Ambler, chercheur anglais en théorie des organisations, et Simon Barrow, fondateur du cabinet de recrutement « People in Business ». 157 Audencia Junior Conseil, Junior-Entreprise d'Audencia Business School. 158 Les logiciels libres sont des logiciels dont le modèle de propriété intellectuelle laisse les utilisateurs libres de les utiliser à leur façon, de les modifier et de les diffuser.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 COUR DES COMPTES -->
 
 À ce jour, ces ministères n’ont pas conclu de partenariat avec des écoles d’ingénieurs. De même, alors qu’ils assurent la tutelle de l’École nationale de la statistique et de l’administration (ENSAE) et des écoles des Mines qui forment des talents dans les domaines du traitement de l’information, aucune action particulière pour le recrutement de jeunes diplômés (en dehors de ceux recrutés à l’Insee) n’avait été mise en œuvre jusqu’à récemment.
 
@@ -3109,7 +3027,6 @@ En ce qui concerne le télétravail, un décret du Premier ministre162 l’autor
 [^161]: 161 Piloté par un « facilitateur », appuyé par un « intrapreneur », ces organisations associent des start-up ou dans le cas de l’administration, des usagers. Par exemple, projet « Carte Blanche dans les territoires » lancé par le Premier ministre en décembre 2017 ou volet « évolution des services aux citoyens vers le numérique » du plan de transformation numérique des MEF. 162 Décret n° 2016-151 du 11 février 2016 relatif aux conditions et modalités de mise en œuvre du télétravail dans la fonction publique et la magistrature (décret d’application de l’article 133 de la loi n° 2012-347 du 12 mars 2012). 163 En France, les télétravailleurs du secteur privé, estimés à 8 % de la population active en 2009, auraient dépassé aujourd’hui 17 %. Ces chiffres sont inférieurs à la moyenne européenne qui s’approcherait de 20 %. Dans les pays scandinaves, le taux dépasse 30 %.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 COUR DES COMPTES -->
 
 ##### C - Mettre en place un pilotage ministériel renforcé
 
@@ -3158,7 +3075,6 @@ En conséquence, la Cour formule les recommandations suivantes à l’attention 
 ###### Réponse du Premier ministre .................................................................. 192
 
 <!-- p. 192 -->
-<!-- entete-page: 192 COUR DES COMPTES -->
 
 ###### RÉPONSE DU PREMIER MINISTRE
 
@@ -3211,7 +3127,6 @@ Lors du contrôle de suivi (2018-2019) qu’elle a mené après l’annonce de l
 Programme ambitieux, SIRHEN a connu une conduite heurtée provoquant des dérives nombreuses (I). Malgré une tentative de relance en 2017, des défaillances rédhibitoires ont conduit à son arrêt (II). Aujourd’hui, après treize années et 400 M€ investis dans un outil voué à disparaître, le ministère est revenu au point de départ pour moderniser son système d'information des ressources humaines (III).
 
 <!-- p. 196 -->
-<!-- entete-page: 196 COUR DES COMPTES -->
 
 ### I - Un ambitieux programme à la conduite chaotique et finalement arrêté
 
@@ -3248,7 +3163,6 @@ Néanmoins, en décembre 2014, la gestion de la paie d’une première catégori
 Ce dernier schéma est retenu en 2015, dans la conviction qu’il est impossible de revenir en arrière en raison de la très grande fragilité des systèmes de gestion RH du ministère. Ce choix est validé par le directeur du cabinet du ministre sous réserve d’une profonde refondation des paramètres clefs et d’une mise sous enveloppe financière du programme. Il est par ailleurs décidé de basculer dans SIRHEN la gestion des personnels de direction, soit 14 000 personnes.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 COUR DES COMPTES -->
 
 ##### C - En dépit d’une tentative de refondation, un programme désormais arrêté mais sans perspective définie
 
@@ -3285,7 +3199,6 @@ Dans son référé de 2016, la Cour recommandait en particulier de conforter le 
 Depuis son lancement, les modalités du pilotage du programme ont été l’objet de critiques et de refontes successives sans que jamais une organisation efficiente ne soit mise en place.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 COUR DES COMPTES -->
 
 Le pilotage stratégique s’est révélé incapable de suivre et faire respecter le cadrage calendaire et budgétaire du programme tout comme il s’est montré inapte à garantir l’alignement durable des acteurs et le suivi des prestations réalisées par des entreprises extérieures.
 
@@ -3324,7 +3237,6 @@ Si ce dérapage calendaire et, mécaniquement, budgétaire peut s’expliquer po
 Au total, l’inadaptation persistante du suivi financier n’a pas permis de garantir la concordance entre la consommation des crédits et les développements techniques attendus comme autant de jalons probants du respect du calendrier.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 COUR DES COMPTES -->
 
 ##### C - Malgré des défauts trop tardivement corrigés, un premier déploiement réussi
 
@@ -3359,7 +3271,6 @@ Surtout, la décision a été prise en l’absence de stratégie alternative. Pl
 [^168]: 168 À laquelle a succédé la direction interministérielle du numérique (DINUM), créée par un décret du 25 octobre 2019.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 COUR DES COMPTES -->
 
 ##### B - La sécurisation des SIRH enfin engagée
 
@@ -3392,7 +3303,6 @@ Le ministère plaide pour une approche nouvelle sur le plan financier, sortant d
 En l’absence d’indication précise concernant la ventilation de cette enveloppe annuelle, ce qui nécessite d’arrêter au préalable une trajectoire cible, il est impossible de porter une appréciation sur sa crédibilité. À terme, il sera nécessaire pour tirer un bilan financier complet, d’une part de comparer le coût futur de la modernisation des SIRH avec ce qu’aurait coûté l’achèvement du programme SIRHEN tel qu’estimé lors de son arrêt (soit environ 200 M€), d’autre part de sommer l’ensemble des dépenses exposées depuis l’engagement du processus de refonte des systèmes de gestion des ressources humaines du ministère en 2008.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 COUR DES COMPTES -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -3415,7 +3325,6 @@ Dans la perspective d’une modernisation toujours nécessaire, la Cour formule 
 ###### Réponse du Premier ministre .................................................................. 208
 
 <!-- p. 208 -->
-<!-- entete-page: 208 COUR DES COMPTES -->
 
 ###### RÉPONSE DU PREMIER MINISTRE
 
@@ -3456,7 +3365,6 @@ Les équipes en charge du pilotage du projet ont à cet effet été fortement re
 [^169]: 169 Utilisation de services applicatifs métier du marché mis à disposition et hébergés par un fournisseur tiers.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 COUR DES COMPTES -->
 
 L’action du ministère de l’éducation nationale et de la jeunesse s’inscrit donc en pleine cohérence avec les trois recommandations formulées par la Cour en conclusion de son projet d’insertion :
 
@@ -3493,7 +3401,6 @@ La révolution numérique en cours est marquée par l’explosion des données e
 Les infrastructures numériques constituent ainsi la couche basse des systèmes d’information. Ce sont ces équipements matériels, à l’exclusion des infrastructures logicielles, qui permettent d’assurer le traitement des données (supercalculateurs, grappes de serveurs, etc.), leur transport (fibres optiques, bornes wifi, routeurs informatiques, etc.) et leur stockage (serveurs informatiques, centres de données, etc.). L’exploitation des données et in fine la délivrance des services numériques reposent sur leur niveau de performance, d’accessibilité et de robustesse. La qualité de ces infrastructures constitue donc un enjeu majeur de compétitivité pour l’offre scientifique et pédagogique française.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 COUR DES COMPTES -->
 
 Source : Cour des comptes
 
@@ -3516,7 +3423,6 @@ Les infrastructures numériques se sont jusqu’ici adaptées à l’évolution 
 La recherche est à l’origine du développement de l’informatique et a fortiori du numérique. Le concept de « World Wide Web » a été mis au point au centre de recherche nucléaire (Cern) en 1989, pour que des scientifiques travaillant dans des universités du monde entier puissent s'échanger des informations. De fait, le dimensionnement des infrastructures numériques de l’enseignement supérieur et la recherche résulte à titre principal de la prise en compte des besoins de la recherche. Car ces besoins peuvent être hors normes : plus de 50 % du trafic du réseau national de l’ESR (Renater) est lié à la seule exploitation des données du grand collisionneur de particules du Cern.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 COUR DES COMPTES -->
 
 En France, en effet, l’enseignement supérieur est resté plus attentiste que la recherche face au développement du numérique. Les initiatives pédagogiques recourant au numérique (examens en ligne, classes inversées, simulation virtuelle pour les études de santé, cours en podcast, télésurveillance des examens, etc.) ne se sont multipliées que récemment et ne sont pas généralisées. De ce fait, elles n’ont pas encore modifié en profondeur la pédagogie, ainsi que le relevait en 2018 l’inspection générale de l'administration de l'éducation nationale et de la recherche (IGAENR)170.
 
@@ -3551,7 +3457,6 @@ En juin 2019, les trois supercalculateurs du Genci étaient ainsi classés parmi
 [^172]: 172 Rapport du conseil général des technologies de l’information et de l’IGAENR, La politique française dans le domaine du calcul scientifique, 2005. 173 Très grand centre de calcul (TGCC) du Commissariat à l'énergie atomique et aux énergies alternatives (CEA) à Bruyères-le-Châtel (Essonne), Institut du développement et des ressources en informatique (IDRIS) du Centre national pour la recherche scientifique (CNRS) à Orsay (Essonne) et Centre informatique national de l’enseignement supérieur (CINES) à Montpellier (Hérault). 174 État, CEA, CNRS, Institut national de recherche en informatique et en automatique (Inria) et conférence des présidents d’université. 175 Le centre de calcul de l’institut national de physique nucléaire et de physique des particules (IN2P3) du CNRS à Lyon est spécialisé dans le traitement de données massives.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 COUR DES COMPTES -->
 
 c) Des infrastructures hétérogènes selon les établissements
 
@@ -3586,7 +3491,6 @@ Si les réussites de Renater et Genci sont à saluer, l’élaboration des infra
 [^177]: 177 Ces enjeux sont de trois ordres : les consommations énergétiques (caractère « énergivore » du numérique) ; l’empreinte environnementale liée aux matériels (cycle de vie, matériaux rares, etc.) ; la capacité des établissements à mieux gérer leur empreinte écologique grâce au numérique (logique de smart campus). 178 Renater assure la connexion au réseau européen Géant, lui-même relié aux réseaux internationaux. Genci est l’interlocuteur français du programme européen PRACE.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 COUR DES COMPTES -->
 
 En dépit d’une stratégie numérique formalisée par le Mesri en 2013179 et d’un plan d’actions pour la modernisation des infrastructures et services numériques établi en 2015180, les objectifs de rationalisation des capacités de calcul et de stockage des données peinent à se concrétiser. D’autant que les instances de pilotage prévues dysfonctionnent. Le comité d’orientation du numérique, Codornum, ne se réunit plus depuis mars 2017. Les comités de pilotage (formation, systèmes d’information de l’ESR, science ouverte, infrastructures numériques) sont maintenus mais dépourvus de leur instance décisionnelle. Et une nouvelle feuille de route numérique ministérielle demeure en attente de publication.
 
@@ -3621,7 +3525,6 @@ D’une part, étant donné la sensibilité des informations qui peuvent transit
 [^181]: 181 Le plan de gestion des données décrit comment les données de recherche seront gérées pendant et après le projet, lesquelles seront partagées, diffusées et conservées.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 COUR DES COMPTES -->
 
 D’autre part, les établissements s’emparent trop peu de l’enjeu de la sécurité. Lors de l’enquête de la Cour, seuls 40 % des établissements d’enseignement supérieur ont déclaré disposer d’un document propre formalisant la politique de sécurité des systèmes d’information. La conservation des données critiques, notamment de la recherche, est un des points faibles. En effet, la très forte dispersion des salles machines ne permet pas des conditions de sécurité satisfaisantes (risque d’intrusion physique, d’incendie ou d’inondation, enjeu du maintien en conditions opérationnelles, etc.).
 
@@ -3660,7 +3563,6 @@ Ce double mouvement invite à concrétiser le projet de « cloud de l’ESR », 
 En dépit de l’accroissement notable des capacités, Genci estime toujours le taux de pression sur ses machines de l’ordre de deux heures demandées pour une allouée. Dans le même temps, les besoins s’accroissent183 alors que toutes les communautés scientifiques ne se sont pas encore saisies pleinement du potentiel offert par le calcul scientifique et la simulation numérique : le taux de renouvellement des équipes accédant aux heures de calcul des centres nationaux n’est ainsi que de 25 % par an. Les communautés n’ont en effet ni la même maturité ni les mêmes besoins.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 COUR DES COMPTES -->
 
 C’est à cette fin que le ministère et Genci cherchent à promouvoir une logique de « pyramide de calcul », articulant les différents niveaux de ressources en calcul (européen, national, mutualisé, local). Au-delà des capacités techniques, l’enjeu principal est d’accompagner les chercheurs vers le calcul scientifique, d’offrir une diversité et une souplesse des solutions techniques et de s’assurer de l’adéquation entre les besoins et les moyens utilisés. Les mésocentres jouent un rôle déterminant dans ce schéma grâce à leur proximité avec les équipes de recherche et la souplesse d’accès qu’ils offrent. Mais il n’existe à ce jour ni définition ni liste de ces derniers alors que tous ne répondent pas aux critères attendus. Des moyens de calcul ont ainsi parfois été acquis sans se soucier des conditions nécessaires à leur exploitation, notamment en termes de moyens humains.
 
@@ -3691,7 +3593,6 @@ Moderniser les infrastructures numériques de l’ESR nécessite d’adapter leu
 [^184]: 184 La moitié des réseaux est portée par une université, sans personnalité morale. 185 IGAENR, RENATER et les réseaux d’accès, octobre 2018.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 COUR DES COMPTES -->
 
 ##### A - Des coûts à évaluer, des modèles économiques à définir
 
@@ -3720,7 +3621,6 @@ De manière plus générale, les financements sur appels à projets préparent m
 En outre, dans les CPER, l’investissement dans les infrastructures numériques varie selon les régions et selon les générations de contrats. Pour la période 2015-2020, 79,47 M€ des programmes 150 et 172 ont été prévus pour accompagner plus de 327 M€ de projets numériques, dont la majeure partie correspond à la création ou la réhabilitation de learning centers. Si les réhabilitations immobilières engagées grâce aux contrats de CPER permettent une modernisation au cas général, tout comme dans le cadre du Plan Campus pour les sites qui en bénéficient, peu de CPER comportent des volets consacrés aux infrastructures numériques de l’ESR et encore moins anticipent l’exploitation des infrastructures acquises.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 COUR DES COMPTES -->
 
 S’agissant du PIA, peu d’actions jusqu’à présent ont ciblé les infrastructures numériques, en dehors de quelques cas isolés, à l’image des équipements d’excellence equip@meso et stockage. Des moyens ont été alloués à la modernisation d’infrastructures numériques mais dans le cadre de projets génériques du PIA, ce qui rend leur identification impossible. Des actions futures du PIA 3 seront en revanche réservées à cet objectif : 105 M€ de l’action « Programmes prioritaires de recherche » sont ainsi destinés au financement du plan en faveur de l’intelligence artificielle et 350 M€ sont affectés à l’action « équipements structurants pour la recherche » consacrée « au soutien d’équipements en lien direct avec la transition numérique ». Le secrétariat général pour l’investissement entend faire du modèle économique des projets un critère d’évaluation. Cette orientation est à soutenir au vu des écueils constatés par exemple pour le secteur de la bio-santé, confronté à l’absence de modèle économique de substitution lors de l’arrêt de financements du PIA en 2019.
 
@@ -3755,7 +3655,6 @@ Cette programmation des moyens financiers récurrents doit s’accompagner d’u
 [^191]: 191 Voir Cour des comptes, Le pilotage et le financement des très grandes infrastructures de recherche, communication à la commission des finances du Sénat, mai 2019, disponible sur www.ccomptes.fr.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 COUR DES COMPTES -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -3789,7 +3688,6 @@ Dans ce contexte, la Cour formule quatre recommandations à l’attention des po
 Destinataire n’ayant pas d’observation Administrateur général du Commissariat à l’énergie atomique et aux énergies alternatives (CEA)
 
 <!-- p. 232 -->
-<!-- entete-page: 232 COUR DES COMPTES -->
 
 ###### RÉPONSE DU MINISTRE DE L’ACTION ET DES COMPTES PUBLICS
 
@@ -3816,7 +3714,6 @@ S’agissant enfin des modalités de financement des infrastructures numériques
 Je souhaite remercier la Cour pour l’important travail de consolidation qu’elle a réalisé auprès d’un panel très complet d’établissements et d’infrastructures qui sont au cœur de la transformation numérique du Ministère de l’Enseignement Supérieur, de la Recherche et de l’Innovation (MESRI), et pour la qualité de son analyse, qui conforte les orientations déjà engagées et propose des pistes d’amélioration supplémentaires, formalisées par les recommandations n° 1, 2 et 4, que le ministère prendra en compte pour renforcer sa démarche de consolidation des infrastructures et services numériques.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 COUR DES COMPTES -->
 
 Les analyses développées par la Cour et les recommandations formulées en conclusion de ce projet d’insertion appellent de ma part les observations suivantes.
 
@@ -3863,7 +3760,6 @@ Je partage l’analyse de la Cour selon laquelle les besoins « recherche » dim
 De ce fait, les infrastructures supportent sans difficulté l’élargissement à d’autres besoins, et notamment ceux de l’enseignement supérieur. On note l’usage grandissant du numérique pour les besoins d’enseignement supérieur, l’intensification de leur développement et la nécessité dans ce domaine de s’appuyer sur une qualité de service importante.
 
 <!-- p. 236 -->
-<!-- entete-page: 236 COUR DES COMPTES -->
 
 Le Mesri prend note de la remarque de la Cour relative au manque d’affirmation du pilotage de la transformation numérique, et veillera à renforcer cette gouvernance pour poursuivre et conforter la démarche engagée.
 
@@ -3904,7 +3800,6 @@ La Cour fait également le constat que la gouvernance actuelle des infrastructur
 - de définir une posture vis à vis des offres de services en ligne opérées par les entreprises du numérique, tenant compte de la sensibilité des données de la recherche, de la politique de protection du patrimoine scientifique et technique de la nation et du règlement général de protection des données personnelles ;
 
 <!-- p. 238 -->
-<!-- entete-page: 238 COUR DES COMPTES -->
 
 - la mise en place de financements pérennes pour les infrastructures et les grands projets du numérique serait l’occasion de dédier des moyens à l’élévation du niveau de sécurité numérique des projets et acteurs du secteur.
 
@@ -3941,7 +3836,6 @@ LES INFRASTRUCTURES NUMÉRIQUES DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCH
 - L’accès à des systèmes Exascale permettra aux scientifiques de tirer pleinement parti de la convergence d’usages entre la simulation numérique et l’IA, couplant les codes de simulation avec des modèles appris, post-traitant à la volée les données générées par les simulations pour ne stocker que les données pertinentes et ainsi gagner temps et énergie, permettant un apprentissage massif et automatique (autoDL, autoML) de réseaux de neurones tout en développant une IA explicable (comme préconisé dans le rapport Villani) basée par exemple sur un couplage entre réseaux de neurones et IA symbolique. Il permettra aussi l’avènement de nouveaux usages comme le couplage des supercalculateurs avec les très grands instruments de recherche (TGIR) pour leur dimensionnement/calibration en amont mais aussi et surtout l’analyse et la valorisation de leurs résultats en aval, de par le volume des données générées par la nouvelle génération d’instruments (SKA, LSST, CTA, HL-LHC, séquenceurs génomiques, réseaux de capteurs, … Internet des objets) et répondra ainsi aux besoins de nouvelles communautés (médecine personnalisée, aide à la décision…).
 
 <!-- p. 240 -->
-<!-- entete-page: 240 COUR DES COMPTES -->
 
 - Enfin, dans un contexte de forte compétition internationale et de guerre commerciale naissante dans le domaine des technologies, l’accès à des systèmes Exascale permettra aux scientifiques français et européens de continuer à développer des compétences en matière de technologies (matérielles, logicielles et applicatives) ou de cyber-sécurité. De tels systèmes seront en outre un accélérateur de technologies et d’infrastructures propres, assurant un accès souverain à des moyens de calcul et de stockage de données aux chercheurs scientifiques et industriels européens.
 
@@ -3974,7 +3868,6 @@ La mission calcul-données du CNRS est mentionnée comme l’instrument d’une 
 Comme la Cour, le CNRS déplore l’absence d’une réelle « gouvernance du numérique » de l’ESR, susceptible de piloter les grandes orientations. Le CODORNUM n’a pas pu, ou su, joué ce rôle.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 COUR DES COMPTES -->
 
 La création du département « services et infrastructures numériques » est trop récente (mission créée au 1/07/2019, nomination du responsable fin octobre ou début novembre) pour reprocher au ministère le retard de publication d’une feuille de route numérique.
 
@@ -4015,7 +3908,6 @@ Cette offre s’appuie sur un socle national au CINES (Datacenter national labé
 1 Nous avons initié une série de rencontres en régions afin d’identifier les besoins et favoriser des synergies entre les besoins et notre engagement dans des projets de datacenters régionaux.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 COUR DES COMPTES -->
 
 2 Nous avons rencontré le département « services et infrastructures numériques » du MESRI en octobre. À cette occasion nous avons renouvelé notre engagement total et notre disponibilité (dans la continuité de notre participation depuis 2016 aux CoPil et ateliers InfraNum) pour participer à la construction et au pilotage d’une stratégie ESR partagée.
 
@@ -4054,7 +3946,6 @@ Partageant le constat de la Cour sur la fragmentation des moyens consacrés par 
 - Inria vient de lancer une démarche de mutualisation en interne, pour rapprocher la gestion ainsi que l’offre de services des clusters de centres comme Plafrim (Bordeaux), Gulliver (Saclay), NEF (Sophia), et les infrastructures nationales comme Grid’5000/FIT et leur évolution SILECS (sur la feuille de route TGIR), et SLICES, instrument mutualisé à l’échelle européenne par le biais d’une soumission à ESFRI. Cette démarche est rendue possible par des évolutions organisationnelles de l’institut conduites en 2019 : création d’un service national de développement technologique et d’une DSI unique. L’existence même de ces infrastructures nationales prouve qu’il est possible d’avoir une plateforme gérée de manière mutualisée mais qui offre une souplesse des solutions techniques, aussi bien pour des besoins d’expérimentation que de production.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 COUR DES COMPTES -->
 
 Cette démarche de mutualisation respecte la pyramide de calcul portée par GENCI : selon les besoins des équipes de recherche, nous les accompagnerons vers des infrastructures nationales dédiées comme GENCI, vers une infrastructure nationale distribuée comme Grid’5000, ou alors vers des infrastructures régionales comme les mésocentres, et in fine vers une infrastructure de centre. Ce choix ne doit plus être dicté par l’origine des financements mais bien par le niveau de service attendu.
 
@@ -4119,7 +4010,6 @@ L’année 2019 a été marquée par une révision de ce périmètre de suivi, d
 [^192]: 192 La loi de finances rectificative du 29 juillet 2011 a institutionnalisé le suivi des interventions de la Cour en posant des obligations à la fois pour les destinataires des observations et pour la Cour elle-même.
 
 <!-- p. 252 -->
-<!-- entete-page: 252 COUR DES COMPTES -->
 
 La Cour a décidé que le suivi annuel des recommandations ne porterait que sur les recommandations d’une seule année, l’année n-3, soit en 2019 les recommandations formulées dans les publications de l’année 2016. Ce périmètre permet en effet à la Cour de vérifier l’application de ses recommandations dans leur état « définitif » de mise en œuvre, à un horizon temporel qui laisse un temps raisonnable à leurs destinataires pour les appliquer ou, tout du moins, pour engager les réformes qu’elles induisent.
 
@@ -4165,7 +4055,6 @@ Ce système de cotation permet ainsi de refléter, le plus précisément possibl
 <!-- /tableau -->
 
 <!-- p. 254 -->
-<!-- entete-page: 254 COUR DES COMPTES -->
 
 À périmètre constant, l’augmentation du nombre de recommandations suivies en 2019, alors qu’il était plutôt stable lors des deux exercices précédents, s’explique notamment par un plus grand nombre de publications en 2016. Le cycle des travaux de la Cour l’a en effet conduite à publier davantage que l’année précédente, le nombre de rapports publics thématiques ou de rapports au Parlement étant variable d’une année sur l’autre.
 
@@ -4224,7 +4113,6 @@ Le tableau ci-après montre que, dans ces domaines de l’action publique, le su
 Ainsi, alors que respectivement 72,2 % et 78,8 % des recommandations de gestion des domaines « social » et « santé / sécurité sociale » sont totalement ou partiellement mises en œuvre trois années après leur publication, seulement 64,7 % et 57,9 % le sont quand il s’agit de recommandations de politique publique.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 COUR DES COMPTES -->
 
 En effet, les recommandations de gestion sont en général plus aisées et plus rapides à appliquer que les recommandations de politique publique qui nécessitent, pour la plupart, des évolutions législatives et réglementaires ou des négociations avec les représentants des groupes sociaux et professionnels concernés. En revanche, la mise en œuvre des recommandations de gestion, si elle appelle des évolutions des systèmes d’information ou des organisations internes, dépend des seuls organismes sociaux et de leurs autorités de tutelle.
 
@@ -4269,7 +4157,6 @@ Deux recommandations formulées dans le RBDE 2016 ont été largement mises en �
 [^194]: 194 Cour des comptes, Simplifier la collecte des prélèvements versées par les entreprises, rapport public thématique, La Documentation française, juillet 2016, disponible sur www.ccomptes.fr. 195 Cour des comptes, Les pensions de retraite des fonctionnaires : des évolutions à poursuivre, rapport public thématique, La Documentation française, octobre 2019, disponible sur www.ccomptes.fr.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 COUR DES COMPTES -->
 
 En effet, le périmètre des normes de dépenses a été profondément revu dans le cadre de la loi de programmation des finances publiques196 en distinguant :
 
@@ -4310,7 +4197,6 @@ Enfin, la recommandation de la Cour portant sur la décomposition des soldes, st
 Dans certains cas, les recommandations de la Cour sont prises en compte par le législateur. Dans d’autres, elles sont mises en œuvre par les organismes publics qui en font des leviers d’amélioration de leur gestion. Enfin, les recommandations peuvent avoir un effet sur l’élaboration et la conduite des politiques publiques. Les quelques exemples ci-après viennent illustrer les différents niveaux de prise en compte des recommandations de la Cour par les administrations et les organises contrôlés.
 
 <!-- p. 260 -->
-<!-- entete-page: 260 COUR DES COMPTES -->
 
 ##### A - La modification de certaines normes
 
@@ -4339,7 +4225,6 @@ En 2016, la Cour203 avait aussi appelé les pouvoirs publics et l’assurance ma
 [^200]: 200 Cour des comptes, « La lutte contre le tabagisme : une politique à consolider », in Rapport public annuel 2016, La Documentation française, février 2016, disponible sur www.ccomptes.fr. 201 Cour des comptes, « La lutte contre les maladies cardio-vasculaires : une priorité à donner à la prévention et à la qualité des soins », in Rapport sur l’application des lois de financement de la sécurité sociale, La Documentation française, octobre 2018, disponible sur www.ccomptes.fr. 202 Selon l’Observatoire français des drogues et des toxicomanie (OFDT), les effets se sont fait sentir dès le début de l’année 2017 (-12 % de quantités livrées en avril notamment). 203 Cour des comptes, « Les soins bucco-dentaires : une action publique à restaurer, une prise en charge à refonder », in Rapport sur l’application des lois de financement de la sécurité sociale, La Documentation française, septembre 2016, disponible sur www.ccomptes.fr.
 
 <!-- p. 262 -->
-<!-- entete-page: 262 COUR DES COMPTES -->
 
 La nouvelle convention, conclue le 21 juin 2018, a ainsi pour ambition de réorienter l’exercice des chirurgiens-dentistes vers davantage de prévention et de soins de conservation, en particulier pour les jeunes et les populations les plus fragiles. Ainsi, l’assurance maladie obligatoire prendra en charge à 100 % la réalisation d’un examen bucco-dentaire supplémentaire pour les jeunes, âgés de 21 ans et de 24 ans, et l’application de vernis fluoré pour les enfants présentant un risque élevé de caries. Par ailleurs, cette convention entend lever les obstacles financiers à des soins prothétiques indispensables, par la fixation de plafonds de facturation pour certains actes et la création d’un panier de soins prothétiques sans reste à charge pour l’assuré, dit « 100 % santé », qui entrera en vigueur de manière graduelle en 2020 et 2021. Pour ce panier, l’intervention combinée de l’assurance maladie et des assurances complémentaires ne laissera aucun reste à charge pour les assurés sociaux. Selon la CNAM, 70 % des actes prothétiques réalisés bénéficieraient d’un tarif opposable maximal, parmi lesquels plus de la moitié seront pris en charge à 100 %.
 
@@ -4388,7 +4273,6 @@ Dans le secteur de la culture, la Cour a publié en 2016 six rapports dont cinq 
 [^205]: 205 Cour des comptes, rapports particuliers sur la Comédie française, sur le Théâtre national de la Colline, sur le Théâtre national de Strasbourg et sur l’Opéra national de Paris ; « Les théâtres nationaux : des scènes d’excellence, des établissements fragilisés », in Rapport public annuel 2016, La Documentation française, février 2016, disponible sur www.ccomptes.fr.
 
 <!-- p. 264 -->
-<!-- entete-page: 264 COUR DES COMPTES -->
 
 83 % de ces recommandations sont aujourd’hui totalement (34 %) ou partiellement mises en œuvre (49 %), la proportion des recommandations totalement mises en œuvre variant d’un établissement à l’autre. Les améliorations constatées concernent aussi bien la mise en place d’un contrôle budgétaire et comptable que la maîtrise de la masse salariale, la gouvernance ou encore les ressources propres.
 
@@ -4423,7 +4307,6 @@ Une autre recommandation de la Cour portait sur l’amélioration de la mesure d
 Par ailleurs, les recommandations de la Cour visaient également à rationaliser et professionnaliser la gestion des missions locales. Une instruction du 16 mai 2019 sur la stratégie pluriannuelle de performance des missions locales insiste désormais bien sur cet objectif de professionnalisation. Par ailleurs, 10 % du financement des missions locales par l’État est désormais alloué selon des critères de performance.
 
 <!-- p. 266 -->
-<!-- entete-page: 266 COUR DES COMPTES -->
 
 Enfin, le contrat de génération, créé par la loi du 1er mars 2013, avait pour objectif de favoriser simultanément le recrutement des jeunes et le maintien dans l’emploi de salariés séniors, tout en préservant les compétences dans les entreprises grâce à leur transmission entre les générations. Dans son insertion au rapport public annuel 2016, la Cour avait constaté les limites inhérentes à la conception même de ce dispositif et l’écart très important entre les réalisations et les objectifs initiaux. Elle avait recommandé, s’il était décidé de le maintenir, de le réformer en profondeur. Le contrat de génération a été supprimé par l’ordonnance n° 2017-1387 du 22 septembre 2017.
 
@@ -4456,7 +4339,6 @@ Certaines recommandations font quant à elles l’objet d’un refus de mise en 
 [^207]: 207 Cour des comptes, Les politiques publiques de lutte contre la pollution de l’air, rapport d’évaluation pour le comité d’évaluation et de contrôle des politiques publiques de l’Assemblée nationale, janvier 2016, disponible sur www.ccomptes.fr.
 
 <!-- p. 268 -->
-<!-- entete-page: 268 COUR DES COMPTES -->
 
 En 2020, la Cour examinera à nouveau cette politique publique.
 
@@ -4499,7 +4381,6 @@ C’est également le cas de la recommandation formulée dans l’insertion au r
 [^209]: 209 Cour des comptes, Le logement des douaniers par la « Masse des douanes », référé, juillet 2016, disponible sur www.ccomptes.fr. 210 Cour des comptes, « L’Institut français du cheval et de l’équitation : une réforme mal conduite, une extinction à programmer », in Rapport public annuel 2016, La Documentation française, février 2016, disponible sur www.ccomptes.fr. 211 Cour des comptes, « Les transports ferroviaires régionaux en Île-de-France », in Rapport public annuel 2016, La Documentation française, février 2016, disponible sur www.ccomptes.fr.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 COUR DES COMPTES -->
 
 ###### ______________________ CONCLUSION ______________________
 
@@ -4524,7 +4405,6 @@ Destinataires de ces rapports, les CRTC en adressent une synthèse à la Cour, e
 Conformément à la loi, la période retenue cette année par les chambres régionales et territoriales des comptes, pour déterminer les collectivités et EPCI concernés par le suivi de leurs recommandations, courait du 1er octobre 2017 au 30 septembre 2018, période au cours de laquelle les rapports d’observations définitives, objets du suivi, ont été présentés à l’assemblée délibérante.
 
 <!-- p. 272 -->
-<!-- entete-page: 272 COUR DES COMPTES -->
 
 ###### Schéma n° 1 : élaboration du rapport de synthèse du suivi des recommandations des CRTC
 
@@ -4575,7 +4455,6 @@ LE SUIVI DE LA MISE EN ŒUVRE DES RECOMMANDATIONS DES JURIDICTIONS FINANCIÈRES
 Les CRTC ont reçu 332 rapports de suivi des ordonnateurs, lesquels fondent les synthèses de chaque CRTC qui viennent elles-mêmes alimenter la présente synthèse du rapport annuel. Celle-ci porte, au total, sur 2 182 recommandations effectivement suivies.
 
 <!-- p. 274 -->
-<!-- entete-page: 274 COUR DES COMPTES -->
 
 16 ordonnateurs n’ont pas satisfait à l’obligation légale de transmission de leur rapport de suivi : la région Hauts-de-France, la collectivité territoriale de Guyane (973), les départements de l’Eure (27) et de la Guadeloupe (971), la métropole Aix-Marseille-Provence (13), la communauté d’agglomération région Dieppoise (76), la communauté de communes du Pays Fertois (61), la communauté intercommunale du nord de la Réunion (974) et les communes des Andelys (27), de Bruay-la-Buissière (62), de Calvi (2B), de Léry (27), de Mortain puis Mortain-Bocage (51), de Port-de-Barques (17), de La Penne-sur-Huveaune (13) et de Maré (Nouvelle-Calédonie).
 
@@ -4622,7 +4501,6 @@ En matière de régularité, ressortent deux catégories de recommandations réc
 Une plus grande diversité caractérise les recommandations relevant de la performance, mais deux catégories tendent également à ressortir des synthèses : d’une part, celles relatives à la gouvernance et l’organisation (renforcement du contrôle interne, mise en place d’un règlement de service, conventionnement etc.) ; d’autre part, celles visant à accroître la qualité de la prévision et de l’exécution budgétaire (en fonctionnement comme en investissement).
 
 <!-- p. 276 -->
-<!-- entete-page: 276 COUR DES COMPTES -->
 
 En second lieu, les recommandations, de régularité comme de performance, peuvent être réparties par domaine en distinguant les recommandations liées aux ressources humaines, à la comptabilité, aux achats, à la gouvernance interne, à la situation financière, à la situation patrimoniale et aux relations avec les tiers.
 
@@ -4664,7 +4542,6 @@ Comme pour la Cour, un mécanisme de cotation rend compte des suites apportées 
 Cette année, 74,9 % des recommandations suivies par les chambre ont été mises en œuvre totalement ou partiellement, soit parce qu’elles sont en cours de mise en œuvre (26 %), soit parce qu’elles ne le sont que de manière incomplète (4,5 %).
 
 <!-- p. 278 -->
-<!-- entete-page: 278 COUR DES COMPTES -->
 
 <!-- tableau id=p278-t206 pages=278 -->
 - **Titre** : Tableau n° 4 : cotation des recommandations suivies en 2016, 2017 et 2018
@@ -4729,7 +4606,6 @@ Source : Cour des comptes
 Sans préjudice des vérifications effectuées à l’occasion de ce suivi, seuls les futurs contrôles, par les CRTC permettront de s’assurer de la portée réelle des recommandations et de leurs effets sur la qualité de la gestion publique locale.
 
 <!-- p. 280 -->
-<!-- entete-page: 280 COUR DES COMPTES -->
 
 Il n’en demeure pas moins que l’analyse des rapports de suites met en lumière des améliorations significatives de gestion réalisées par les collectivités et organismes contrôlés, dans des délais parfois brefs.
 
@@ -4770,7 +4646,6 @@ On peut aussi relever de nombreux cas de communes ou d’EPCI ayant mis en œuvr
 S’agissant des performances, il convient de mentionner, d’une part, le redressement des comptes de la commune d’Auriol (13) grâce à une réduction des investissements et à une réorganisation des services, d’autre part, la mise en place d’un système de tarification des cantines scolaires plus efficace par la communauté de communes de la Brenne-Val de Creuse (36). Enfin, on peut citer, dans le domaine des relations avec les tiers, l’établissement d’un formulaire unique de demande de subvention par la communauté de communes du Cœur d’Ostrevent (59).
 
 <!-- p. 282 -->
-<!-- entete-page: 282 COUR DES COMPTES -->
 
 ###### 3 - Des exemples de recommandations partiellement mises en œuvre
 
@@ -4809,7 +4684,6 @@ Dans d’autres cas, pour 87 d’entre elles, soit 4 % des recommandations suivi
 Ainsi, à La Réunion, la commune de Saint-Denis a indiqué n’avoir pas souhaité mettre en place une comptabilité analytique pour améliorer la facturation des services funéraires au regard de la modestie du budget en cause. En Polynésie, le maire de la commune de Faa’a (987) n’a pas voulu suivre la recommandation qui invitait la collectivité à assurer l’équilibre de certains budgets annexes par une tarification adaptée et a demandé de « retirer » cette obligation légale d’équilibre, qu’il estime irréalisable par les communes de Polynésie française.
 
 <!-- p. 284 -->
-<!-- entete-page: 284 COUR DES COMPTES -->
 
 ###### ______________________ CONCLUSION ______________________
 

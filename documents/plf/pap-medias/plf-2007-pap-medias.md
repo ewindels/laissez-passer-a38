@@ -78,12 +78,10 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2007 RÉCAPITULATION DES CRÉDITS MÉDIAS 7 -->
 
 ## RÉCAPITULATION DES CRÉDITS DE LA MISSION
 
 <!-- p. 8 -->
-<!-- entete-page: 8 MÉDIAS RÉCAPITULATION DES CRÉDITS PLF 2007 -->
 
 ## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME
 
@@ -97,7 +95,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2007 RÉCAPITULATION DES CRÉDITS MÉDIAS 9 -->
 
 ## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -116,7 +113,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 MÉDIAS RÉCAPITULATION DES CRÉDITS PLF 2007 -->
 
 ## PRÉSENTATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -137,7 +133,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2007 Programme n° 180 Presse 13 -->
 
 ## PROGRAMME 180
 
@@ -154,7 +149,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Presse Programme n° 180 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -173,7 +167,6 @@ La presse écrite contribue de manière essentielle à l’information des citoy
 - Objectif n° 1 : Contribuer au développement de l’Agence France-Presse
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2007 PROJET ANNUEL DE PERFORMANCES Programme n° 180 Presse 15 -->
 
 ## - Objectif n° 2 : Veiller à l’efficacité de la gestion de l’AFP Les indicateurs permettent de mesurer le degré de réalisation des objectifs fixés dans le COM. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -206,7 +199,6 @@ La presse écrite contribue de manière essentielle à l’information des citoy
 - INDICATEUR 5.1 : Effet de levier des aides directes à la presse - INDICATEUR 5.2 : Part de l’aide publique directe globale accordée à la presse quotidienne IPG
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Presse Programme n° 180 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -233,7 +225,6 @@ La presse écrite contribue de manière essentielle à l’information des citoy
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 180 Presse 17 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -258,7 +249,6 @@ La presse écrite contribue de manière essentielle à l’information des citoy
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Presse Programme n° 180 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 <!-- tableau id=p018-t237 pages=18 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -274,7 +264,6 @@ La presse écrite contribue de manière essentielle à l’information des citoy
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 180 Presse 19 -->
 
 ## ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -300,7 +289,6 @@ La presse écrite contribue de manière essentielle à l’information des citoy
 [^1]: 1 Les dépenses fiscales sont décrites dans le tome II de l’annexe au projet de loi de finances intitulée « Évaluation des voies et moyens ». Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier et précisées dans le projet annuel de performances. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure, la lettre « å » signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de cette annexe, mais figure en revanche dans le tome II de l’annexe « Évaluation des voies et moyens ». Le cas échéant, les dépenses fiscales sur impôts locaux relatives au programme sont présentées dans un autre tableau. La catégorie de « dépenses fiscales sur impôts locaux », introduite pour la première fois dans les Bleus du PLF 2007, élargit la notion de « dépense fiscale » à certaines mesures présentant un impact direct sur les ressources et les charges de l'État (mesures applicables aux impôts directs locaux compensées par l’État, et dégrèvements d’impôts directs locaux).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Presse Programme n° 180 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -321,7 +309,6 @@ Action n°01 (39,93%)
 Action n°02 (60,07%)
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 180 Presse 21 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -348,7 +335,6 @@ ACTION n° 01 : Abonnement de l’État à l’AFP
 ACTION n° 02 : Aides à la presse
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Presse Programme n° 180 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -367,7 +353,6 @@ Cette action regroupe les crédits du programme consacrés aux aides directes à
 - l’aide à la modernisation de la distribution de la presse quotidienne nationale accompagne l’effort de restructuration engagé par les Nouvelles messageries de la presse parisienne (NMPP), société de messageries à assurer la distribution de la presse quotidienne vendue au numéro, et contribue ainsi à la préservation des équilibres du système coopératif de distribution de la presse ;
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 180 Presse 23 -->
 
 - l'aide à la modernisation du réseau des diffuseurs de presse a pour objectif de contrer l’érosion des ventes au numéro en favorisant les investissements nécessaires pour améliorer les conditions d’exposition de la presse, l’attractivité des points de vente et l’informatisation des flux. Les aides à la modernisation intègrent également des dispositifs plus anciens mais récemment rénovés :
 
@@ -376,7 +361,6 @@ Cette action regroupe les crédits du programme consacrés aux aides directes à
 - l’aide à la modernisation de la presse quotidienne et assimilée d’information politique et générale qui permet le soutien des projets de développement du secteur et a fait l’objet d’une budgétisation dans le cadre de la loi de finances initiale pour 2006.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Presse Programme n° 180 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -414,7 +398,6 @@ Précisions méthodologiques : Ces données représentent le nombre de clients u
 Précisions méthodologiques : Les chiffres sur le réalisé sont donnés au taux de change réel. Les prévisions sont données au taux de change du COM et tiennent compte, pour 2006 et 2007, des aménagements introduits par l’avenant au contrat initial.  NB : Le montant des abonnements de l’Etat diffère de l’inscription en loi de finances dans la mesure où il est ici exprimé hors taxes. Sources des données : AFP, données certifiées par le commissaire aux comptes s’agissant du réalisé.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 180 Presse 25 -->
 
 ## OBJECTIF n° 2 : Veiller à l’efficacité de la gestion de l’AFP (du point de vue du citoyen)
 
@@ -443,7 +426,6 @@ Précisions méthodologiques : Les chiffres sur le réalisé sont donnés au tau
 Cet objectif est décliné à travers deux indicateurs qui visent à mesurer concrètement l’impact des aides directes à la presse. D’une part, l’évolution de la diffusion des titres les plus aidés, pris dans leur ensemble ; d’autre part, l’évolution de la diffusion des titres aidés à faibles ressources publicitaires et de petites annonces, qui constituent le « cœur de cible » du dispositif d’aides publiques en faveur de la diffusion de la presse. La cible commune retenue pour ces deux indicateurs, à savoir la stabilité de la diffusion des titres concernés, constitue un véritable critère de performance compte tenu de la tendance lourde, observable depuis plusieurs années, d’une forte érosion des ventes. S’agissant du premier indicateur, il permet d’observer que la baisse de la diffusion des titres les plus aidés entre 2004 et 2005 (-1,2 %) est nettement moins accusée que celle qui touche l’ensemble de la presse écrite payante (-2,6 % en volume d’après l’enquête réalisée en juillet 2006 par le département des statistiques, des études et de la documentation de la direction du développement des médias), dans un contexte notamment marqué par l’essor de la presse gratuite (d’information en particulier), la concurrence des autres médias (télévision, radio, Internet) et la désaffection des jeunes lecteurs. S’agissant du deuxième indicateur, il permet d’observer que les titres bénéficiant des aides au pluralisme voient l’érosion de leur vente plus que contenue (-0,3 %) par rapport à la presse aidée considérée globalement (-1,2 %). On observe ainsi que la presse aidée résiste mieux que ses concurrentes au mouvement structurel qui voit le volume des ventes continûment régresser.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Presse Programme n° 180 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 <!-- tableau id=p026-t254 pages=26 -->
 - **Titre** : INDICATEUR 3.1 : Diffusion des titres les plus aidés.
@@ -476,7 +458,6 @@ Ce deuxième objectif assigné à la politique publique des aides directes à la
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 180 Presse 27 -->
 
 Précisions méthodologiques : Le nombre retenu est celui des publications d’information politique et générale au sens de l’article D.19-2 du code des postes et des communications électroniques qui bénéficient à ce titre d’un agrément spécifique délivré par la commission paritaire des publications et agences de presse (CPPAP). Aux termes de cet article, présentent un caractère d’information politique et générale les publications qui « apport(ent) de façon permanente sur l’actualité politique et générale, locale, nationale ou internationale, des informations et des commentaires tendant à éclairer le jugement des citoyens ». Sources des données : Commission paritaire des publications et agences de presse (CPPAP).
 
@@ -511,12 +492,10 @@ Précisions méthodologiques : L’effet de levier des subventions attribuées d
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Presse Programme n° 180 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 Précisions méthodologiques : En application de l’article 39 bis du code général des impôts, sont assimilées aux quotidiens d’information politique et générale les publications hebdomadaires régionales. Sources des données : DDM
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 29 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -531,7 +510,6 @@ Précisions méthodologiques : En application de l’article 39 bis du code gén
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -575,7 +553,6 @@ Conformément au contrat d’objectifs et de moyens que l’État a signé avec 
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 31 -->
 
 Sous-action n° 1 : Aides à la diffusion - Sous-action n° 1-1 : Aide au transport postal de la presse d’information politique et générale L’accord signé le 22 juillet 2004 entre l’État, la presse et La Poste institue un nouveau dispositif d’aides publiques au transport postal de la presse. L’ancien système, dans lequel une subvention unique de 290 M€ était versée annuellement à l’opérateur postal, fait place à deux aides distinctes, correspondant à deux objectifs clairement identifiés :
 
@@ -588,7 +565,6 @@ Sous-action n° 1 : Aides à la diffusion - Sous-action n° 1-1 : Aide au transp
 - Sous-action n° 1-3 : Aide à l’impression décentralisée des quotidiens Un certain nombre de journaux recourent à l’impression décentralisée pour assurer leur impression en province. Cette technique présente pour les quotidiens un triple intérêt : elle permet un bouclage plus tardif pour les quotidiens nationaux, améliorant leur attractivité pour le lecteur ; elle autorise, le cas échéant, la réalisation de pages locales dans les imprimeries satellites ; elle allège les coûts de transport. Les règles régissant le fonds d’aide à l’impression décentralisée sont fixées par le décret n° 2004-595 du 22 juin 2004 modifié. Ce fonds est divisé en deux sections. La répartition des crédits entre les deux sections est effectuée par le directeur du développement des médias. Le bénéfice du fonds est réservé, depuis 2005, aux titres présentant le caractère « d’information politique et générale ». La 1ère section est destinée à alléger les coûts d’impression décentralisée des quotidiens appartenant à une société coopérative d’impression associant au moins trois sociétés éditrices n’ayant aucun lien capitalistique entre elles. Cette section est destinée à répondre aux difficultés spécifiques que rencontre le système coopératif d’impression décentralisée des quotidiens nationaux, dont il importe de préserver la pérennité. La 2nde section est destinée à rembourser en partie les dépenses résultant de l’utilisation par les quotidiens des réseaux et services de télécommunications pour leur transmission en vue de leur impression décentralisée.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 Pour les deux sections, les crédits alloués sont répartis entre les bénéficiaires au prorata du nombre de pages transmises pour le compte de chacun d’entre eux au cours de l’année précédant celle de l’attribution de l’aide. Les crédits nécessaires à l’attribution de cette aide s’élèvent, en 2007, à 200 000 €.
 
@@ -599,21 +575,18 @@ Pour les deux sections, les crédits alloués sont répartis entre les bénéfic
 - Sous-action n° 1-6 : Aide au portage de la presse L’aide au portage, réservée aux quotidiens, est destinée à soutenir le développement de ce mode de distribution des journaux qui présente, pour la presse quotidienne, un intérêt tout particulier en raison des contraintes qu’impose une distribution régulière et très matinale.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 33 -->
 
 Les règles régissant le fonds d’aide au portage de la presse sont fixées par le décret n° 98-1009 du 6 novembre 1998. Ce fonds d’aide est divisé en deux sections. La répartition des crédits entre les deux sections est effectuée par le directeur du développement des médias (le montant des crédits affectés à la 1ère section ne pouvant être supérieur à 25 % de la dotation globale du fonds). L’aide attribuée au titre de la 1ère section du fonds est fonction du nombre total d’exemplaires portés au cours de l’année précédant celle de l’attribution de l’aide (« aide au stock »). L’aide attribuée au titre de la 2nde section est fonction de la progression du nombre d’exemplaires portés au cours des deux années précédant celle de l’attribution de l’aide (« aide au flux »). Le montant total de la dotation demandée pour financer le fonds d’aide au portage de la presse est, pour 2007, de 8 250 000 €. Sous-action n° 2 : Aides au pluralisme - Sous-action n° 2-1 : Aide aux quotidiens nationaux d’information politique et générale à faibles ressources publicitaires L’aide aux quotidiens nationaux d’information politique et générale à faibles ressources publicitaires vise principalement à soutenir, d’une part, les titres qui, du fait de leur positionnement éditorial, bénéficient structurellement de recettes publicitaires faibles, et, d’autre part, les titres qui traversent de façon conjoncturelle des difficultés financières. Les règles régissant le fonds d’aide aux quotidiens nationaux d’information politique et générale à faibles ressources publicitaires sont fixées par le décret n° 86-616 du 12 mars 1986 modifié. Ce fonds d’aide est divisé en deux sections. La répartition des crédits entre les deux sections est effectuée par le directeur du développement des médias. L’aide attribuée au titre de la 1ère section du fonds bénéficie aux quotidiens répondant à certaines conditions relatives au prix de vente, à la diffusion et au tirage moyens et au pourcentage de recettes de publicité dans leurs recettes totales. L’aide attribuée au titre de la 2nde section bénéficie à des quotidiens qui ne sont pas éligibles à la 1ère section et qui répondent tout de même à un certain nombre de conditions relatives au prix de vente, à la diffusion et au tirage moyens et au pourcentage de recettes de publicité dans leurs recettes totales. Le montant total de crédits nécessaires pour financer, en 2007, les deux sections du fonds d’aide aux quotidiens nationaux d’information politique et générale à faibles ressources publicitaires atteindra 7 155 000 €.
 
 - Sous-action n° 2-2 : Aide aux quotidiens régionaux, départementaux et locaux d’information politique et générale à faibles ressources de petites annonces L’aide aux quotidiens locaux d’information politique et générale à faibles ressources de petites annonces a pour objet de concourir au maintien du pluralisme et à la préservation de l’indépendance des titres concernés. Les règles régissant le fonds d’aide aux quotidiens locaux d’information politique et générale à faibles ressources de petites annonces sont fixées par le décret n° 89-528 du 28 juillet 1989 modifié. Ce fonds d’aide est divisé en deux sections. La répartition des crédits entre les deux sections est effectuée par le directeur du développement des médias. L’aide attribuée au titre de la 1ère section du fonds bénéficie aux quotidiens locaux répondant à certaines conditions relatives au prix de vente, à la diffusion et au tirage moyens et au pourcentage de recettes de petites annonces dans leurs recettes publicitaires totales.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 L’aide attribuée au titre de la 2nde section bénéficie à des quotidiens locaux qui ne sont pas éligibles à la 1ère section mais qui répondent tout de même à un certain nombre de conditions relatives au prix de vente, à la diffusion et au tirage moyens ainsi qu’au pourcentage de recettes de petites annonces dans leurs recettes publicitaires totales et dont plus du quart de la diffusion payée est assurée par voie d’abonnement postal. Le total des crédits nécessaires pour financer l’aide aux quotidiens locaux d’information politique et générale à faibles ressources de petites annonces est, pour 2007, de 1 400 000 €. Sous-action n° 3 : Aides à la modernisation - Sous-action n° 3-1 : Aide à la modernisation sociale de la presse quotidienne d’information politique et générale L’aide à la modernisation sociale de la presse quotidienne d’information politique et générale, mise en place par l’article 135 de la loi de finances rectificative pour 2004 a pour objet d’accompagner le processus de modernisation professionnelle et sociale engagé par la presse quotidienne nationale, régionale et départementale, destiné à lui permettre de surmonter ses difficultés structurelles et conjoncturelles. Cette aide aux départs anticipés entre dans la catégorie des transferts aux ménages. S’agissant de la presse quotidienne nationale, le décret n° 2005-1096 du 2 septembre 2005 a déterminé les caractéristiques du dispositif spécifique de cessation d’activité mis en place pour les salariés de la presse parisienne. La convention cadre précisant les conditions d’âge des personnels éligibles, formalisant l’engagement de non-embauche des entreprises et déterminant la clé de répartition du dispositif entre l’État et la branche a été signée le 30 septembre 2005. Les premières conventions entre l’État et les entreprises du secteur ont été signées. S’agissant de la presse quotidienne en régions, le décret n°2006-657 du 2 juin 2006 a déterminé les caractéristiques du dispositif spécifique de cessation d’activité mis en place pour les salariés de la presse quotidienne régionale et départementale. Les conventions cadre précisant les conditions d’âge des personnels éligibles, formalisant l’engagement de non-embauche des entreprises et déterminant la clé de répartition du dispositif entre l’État et les branches ont été signées le 1er août 2006. Les premières conventions entre l’État et les entreprises du secteur seront signées à l’automne. En 2007, la participation de l’État au coût des départs anticipés pour la presse quotidienne nationale et la presse quotidienne en régions devrait atteindre 22,5 M€.
 
 - Sous-action n° 3-2 : Aide à la modernisation de la distribution de la presse quotidienne nationale Les coûts propres à la distribution des quotidiens vendus au numéro sont actuellement assumés par une seule société de messageries, les Nouvelles messageries de la presse parisienne (NMPP). Les NMPP supportent ainsi depuis plusieurs années d’importants déficits du fait des contraintes logistiques et d’urgence spécifiquement attachées à cette activité, auxquelles s’ajoutent les conditions d’emploi et de rémunération propres à la presse parisienne. La charge financière qui en résulte fragilise le système coopératif de distribution de la presse, qui repose sur la contribution solidaire des éditeurs de quotidiens et de publications. Dans ce contexte, le décret n° 2002-629 du 25 avril 2002 a institué une aide à la distribution de la presse quotidienne nationale d’information politique et générale. L’objectif initial de cette aide était d’accompagner le plan de modernisation mis en œuvre par les NMPP pour la période 2000-2003, en couvrant une partie des surcoûts spécifiques occasionnés par le traitement des quotidiens nationaux d’information politique et générale, lesquels concourent tout particulièrement à la défense du pluralisme et de la diversité de l’information. L’aide à la distribution a donc été reconduite à l’appui du nouveau plan de modernisation mis en œuvre par les NMPP pour la période 2004-2007 (décret n° 2004-1310 du 26 novembre 2004).
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 35 -->
 
 Après une année 2005 marquée par un nouveau retournement de conjoncture pour les NMPP, la poursuite du plan de modernisation appelle la consolidation du montant de l’aide publique. La dotation prévue pour permettre aux NMPP de réduire le déficit de la branche quotidienne s’élève à 8 M€ en 2007.
 
@@ -624,7 +597,6 @@ Après une année 2005 marquée par un nouveau retournement de conjoncture pour 
 - Sous-action n° 3-5 : Aide à la modernisation de la presse quotidienne et assimilée d’information politique et générale Créé en 1998, le fonds d’aide à la modernisation de la presse quotidienne et assimilée d’information politique et générale permet d’accorder des subventions aux entreprises et agences de presse pour la réalisation de projets de modernisation. Depuis sa création jusqu’au 31 décembre 2005, le fonds était adossé à un compte spécial du trésor (compte d’affectation spéciale n° 902-32 - 1ère section) lui-même alimenté par une taxe de 1 % sur certaines dépenses de publicité hors médias. Dans le cadre de la loi de finances initiale pour 2006, il a été procédé à la budgétisation de ce fonds, par ailleurs préconisée dans un rapport effectué par M. Loridant en 2004 au nom de la Commission des finances du Sénat. Dans ce contexte, la dotation budgétaire nécessaire compte tenu des besoins de modernisation du secteur s’élève, en 2007, à 27 M€, dont 4 M€ seront spécifiquement dédiés aux projets liés au développement de la lecture de la presse par les jeunes.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p036-t147 pages=36 -->
 - **Titre** : ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
@@ -635,7 +607,6 @@ Après une année 2005 marquée par un nouveau retournement de conjoncture pour 
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2007 Chaîne française d’information internationale Programme n° 116 39 -->
 
 ## PROGRAMME 116
 
@@ -652,7 +623,6 @@ Après une année 2005 marquée par un nouveau retournement de conjoncture pour 
 <!-- /sommaire -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Chaîne française d’information internationale Programme n° 116 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -683,7 +653,6 @@ Le choix des objectifs de performance du programme « Chaîne française d’inf
 - INDICATEUR 3.1 : Part de la masse salariale dans le budget total - INDICATEUR 3.2 : Coût de la grille de programme rapporté au budget total - INDICATEUR 3.3 : Frais généraux rapportés au budget
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2007 Chaîne française d’information internationale CRÉDITS DU PROGRAMME Programme n° 116 41 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -708,7 +677,6 @@ Le choix des objectifs de performance du programme « Chaîne française d’inf
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Chaîne française d’information internationale Programme n° 116 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -731,7 +699,6 @@ Le choix des objectifs de performance du programme « Chaîne française d’inf
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2007 Chaîne française d’information internationale CRÉDITS DU PROGRAMME Programme n° 116 43 -->
 
 <!-- tableau id=p043-t237 pages=43 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -744,7 +711,6 @@ Le choix des objectifs de performance du programme « Chaîne française d’inf
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Chaîne française d’information internationale Programme n° 116 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -758,7 +724,6 @@ Le choix des objectifs de performance du programme « Chaîne française d’inf
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 116 Chaîne française d’information internationale 45 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -767,7 +732,6 @@ Le programme 116 intitulé « Chaîne française d’information internationale 
 ACTION n° 01 : Chaîne d’information internationale
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Chaîne française d’information internationale Programme n° 116 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -780,7 +744,6 @@ La société diffuse deux programmes principaux :
 - un second programme principal multilingue, composé dans un premier temps de 75% de programmes en anglais et de 25% de programmes en français, diffusé prioritairement en Europe (dont la France), en Afrique et au Proche et Moyen Orient. Par ailleurs, dans les 7 mois suivant le démarrage de la diffusion du programme principal multilingue en décembre 2006, la société proposera des décrochages de la grille anglophone en arabe, sur la zone de diffusion du Proche et Moyen-Orient. Courant 2007, France 24 s’efforcera de conclure, sous réserve de l’obtention des autorisations nécessaires des autorités de concurrence, et au plus tard dans les six mois suivant ces autorisations, des contrats de reprise de ses programmes principaux, afin d’assurer leur diffusion en France par satellite en mode numérique et par câble dans la mesure où elle dispose des droits de diffusion afférents. De même, afin de desservir les autres zones prioritaires de diffusion, la société a pour objectif de conclure, au plus tard dans les six mois suivant l'ouverture de l'antenne, des contrats de diffusion avec les organismes gestionnaires des satellites, ainsi que des contrats de reprise de ses programmes avec les opérateurs de bouquets satellitaires, les câblo-opérateurs et tous autres distributeurs de services audiovisuels.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 116 Chaîne française d’information internationale 47 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -811,7 +774,6 @@ La chaîne accorde une large part aux sujets concernant le reste du monde, notam
 Précisions méthodologiques : Outre l’achat de programmes notamment à TF1, aux chaînes de France Télévisions et aux organismes de l’audiovisuel extérieur, la CFII développera elle-même des programmes, dont elle s’efforcera de céder les droits audiovisuels. Cet indicateur ne deviendra pourtant significatif qu’à partir d’un certain stade de développement de la chaîne. Sources de données : CFII et audit indépendant
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Chaîne française d’information internationale Programme n° 116 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 ## OBJECTIF n°3 : Optimiser la gestion de la CFII (du point de vue de l’usager et du contribuable)
 
@@ -848,7 +810,6 @@ Précisions méthodologiques : En 2006, les principales dépenses de la CFII con
 Précisions méthodologiques : Les frais généraux regroupent les coûts liés aux locaux, aux frais de gestion, à la communication institutionnelle, aux taxes et contributions, et aux frais de personnel administratif et de la direction générale. Sources de données : CFII et audit indépendant
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 116 Chaîne française d’information internationale 49 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -862,7 +823,6 @@ Précisions méthodologiques : Les frais généraux regroupent les coûts liés 
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Chaîne française d’information internationale Programme n° 116 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -902,7 +862,6 @@ En contrepartie de la mission d’intérêt général que la société exerce, l
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2007 Audiovisuel extérieur Programme n° 115 53 -->
 
 ## PROGRAMME 115
 
@@ -920,7 +879,6 @@ En contrepartie de la mission d’intérêt général que la société exerce, l
 <!-- /sommaire -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Audiovisuel extérieur Programme n° 115 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -941,7 +899,6 @@ La politique audiovisuelle extérieure du Gouvernement doit s’adapter en perma
 Pour assurer le rayonnement de ses idées, de sa culture et de sa langue dans le monde, la France peut aujourd’hui s’appuyer sur trois médias de masse audiovisuels, complémentaires par leurs modes de consommation : à la radio et à la télévision satellitaire s’ajoute désormais l’Internet qui, par ses caractéristiques techniques, économiques et sociologiques, est devenu en quelques années un média transfrontières encore plus efficace que les précédents. Chacun des trois médias dispose d’atouts propres et permet plus particulièrement de toucher des publics et des zones spécifiques. ⇒ La radio, média relativement déclinant dans les pays développés et émergents, reste en revanche un vecteur puissant dans les pays en développement (Afrique subsaharienne notamment) et joue souvent un rôle de premier plan dans les pays en situation de crise ou de post-crise. Le groupe RFI (incluant RMC Moyen-Orient) assure la présence française sur ce média. ⇒ La télévision est devenue le média dominant pour le grand public dans la plupart des pays et permet de proposer des contenus informatifs, culturels ou récréatifs dans des genres très variés, dont l’impact est renforcé par la puissance de l’image animée. La chaîne francophone TV5 Monde, dont la France assume plus de 80 % du financement, est l’opérateur télévisuel unique du programme 115. ⇒ En touchant plus d’un milliard d’internautes fin 2006, l’Internet est devenu un mass média mondial qui n’est plus réservé aux pays très développés d’Amérique du nord et d’Europe. Toutes les études démontrent en effet que, parmi les élites économiques et intellectuelles, et de plus en plus parmi les classes moyennes, l’utilisation de l’Internet se banalise et se développe de façon exponentielle, et ceci y compris dans les pays émergents ou en développement. RFI et TV5 Monde développent leur présence sur l’Internet. RFI devrait même à terme basculer la totalité de ses programmes sur l’Internet, à l’exception de l’Afrique et du monde arabe.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2007 PROJET ANNUEL DE PERFORMANCES Programme n° 115 Audiovisuel extérieur 55 -->
 
 ## B - Le soutien à la modernisation des médias du Sud
 
@@ -956,7 +913,6 @@ Avec le double objectif de contribuer à la diversité culturelle du monde en ai
 - INDICATEUR 2.1 : Coût annuel par téléspectateur (TV5 Monde) et coût de l’heure de première diffusion (RFI) - INDICATEUR 2.2 : Coût journalier des actions de coopération menées par CFI
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Audiovisuel extérieur Programme n° 115 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -981,7 +937,6 @@ Avec le double objectif de contribuer à la diversité culturelle du monde en ai
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 115 Audiovisuel extérieur 57 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1004,7 +959,6 @@ Avec le double objectif de contribuer à la diversité culturelle du monde en ai
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Audiovisuel extérieur Programme n° 115 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 <!-- tableau id=p058-t237 pages=58 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1017,7 +971,6 @@ Avec le double objectif de contribuer à la diversité culturelle du monde en ai
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 115 Audiovisuel extérieur 59 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -1031,7 +984,6 @@ Avec le double objectif de contribuer à la diversité culturelle du monde en ai
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Audiovisuel extérieur Programme n° 115 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -1072,14 +1024,12 @@ Dans le cadre de ce programme, le MAE s'appuie sur les acteurs suivants :
 - CIRT, filiale de la Sofirad, et actionnaire français de Médi 1.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 115 Audiovisuel extérieur 61 -->
 
 ## RÉCAPITULATION DES ACTIONS
 
 ACTION n° 01 : Audiovisuel extérieur
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Audiovisuel extérieur Programme n° 115 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -1088,7 +1038,6 @@ ACTION n° 01 : Audiovisuel extérieur
 Le programme 115 se compose d’une seule action qui intègre les activités de l’ensemble du programme.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 115 Audiovisuel extérieur 63 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1122,7 +1071,6 @@ Source des données : TV5 Monde et RFI. Mode de calcul : L'audience de TV5 Monde
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Audiovisuel extérieur Programme n° 115 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 Précisions méthodologiques Source de données et mode de calcul : Le taux de reprise est calculé en effectuant le ratio entre la durée de programmes CFI rediffusés par ses télévisions partenaires par la durée de programmes offerts par CFI à ses télévisions partenaires. Le taux de reprise globale par zone est une moyenne constituée à partir de l'ensemble des taux de reprise des télévisions partenaires dans les pays qui constituent cette zone. Cet indicateur est, à ce stade, construit à partir d’une enquête annuelle menée par CFI auprès de ses télévisions partenaires. La mise en place progressive d’un nouveau procédé, le « watermarking », procédé qui consiste à imprimer une marque imperceptible sur les programmes au moment de la diffusion, permettra de fiabiliser le calcul de cet indicateur. OBJECTIF n°2 : Optimiser la gestion de l’audiovisuel extérieur français (du point de vue du contribuable)
 
@@ -1151,12 +1099,10 @@ Précisions méthodologiques : Source des données : TV5 Monde et RFI TV5 Monde 
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 115 Audiovisuel extérieur 65 -->
 
 Précisions méthodologiques Source de données : CFI Mode de calcul :  Dépenses directes affectées aux actions de coopération menées par CFI / Nombre de jours consacrés à ces actions, en distinguant les actions par nature : assistance technique, expertise, formation et aide à la production. Cet indicateur ne peut être documenté qu’à partir de 2005, correspondant à la première « année pleine » pour l’activité de coopération de l’opérateur
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Audiovisuel extérieur Programme n° 115 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -1170,7 +1116,6 @@ Précisions méthodologiques Source de données : CFI Mode de calcul :  Dépense
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 115 Audiovisuel extérieur 67 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -1216,7 +1161,6 @@ Ces dotations doivent permettre, grâce à l’effort de rationalisation effectu
 RFI bénéficie depuis 2006 d’une économie annuelle pérenne de 5 M€ sur sa facture ondes courtes TDF et dispose encore de marges d’économies potentielles importantes, ce qui permet une diminution de sa dotation budgétaire.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Audiovisuel extérieur Programme n° 115 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 RFI bénéficie par ailleurs de dotations publiques complémentaires depuis le programme 825 intitulé « Radio », au sein du compte de concours financiers intitulé « Avances à l’audiovisuel public » qui retrace l’ensemble des opérations afférentes à la redevance audiovisuelle.
 
@@ -1243,7 +1187,6 @@ Dans un contexte d’effort important d’économies réalisées par CFI depuis 
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2007 ANALYSE DES COÛTS Programme n° 115 Audiovisuel extérieur 69 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1295,7 +1238,6 @@ Présentation des liens établis entre les actions du programme et d’autres pr
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Audiovisuel extérieur Programme n° 115 ANALYSE DES COÛTS PLF 2007 -->
 
 ## OBSERVATIONS
 

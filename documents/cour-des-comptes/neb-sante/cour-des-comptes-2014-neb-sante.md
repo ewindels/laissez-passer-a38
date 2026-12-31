@@ -36,7 +36,6 @@ errata: []
 ## 2014
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 # Santé
 
@@ -62,7 +61,6 @@ errata: []
 [^1]: 1 La mission Santé étant dépourvue de titre 2, ce plafond d'emplois ne concerne que ses dix opérateurs, y compris l’ANSèS (mais sans ADALIS). 2 Chiffrage retenu pour 2014 dans le PLF 2015.
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION SANTE 3 -->
 
 ## Sommaire
 
@@ -91,7 +89,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ## Synthèse
 
@@ -112,7 +109,6 @@ Comme en 2013, ces crédits supplémentaires ont été calibrés au plus juste, 
 Malgré la hausse de certaines de ses dépenses « incontournables » (formations médicales initiales, agence de santé de Wallis et Futuna, actions contentieuses), le programme 204 a dû faire face à deux reprises à une annulation de crédits (-47,9 M€ en août, -11,3 M€ en décembre).
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION SANTE 5 -->
 
 La dotation au FIR, passée de 130,9 M€ en LFI à 121,2 M€ en exécution, en a été particulièrement affectée ; les subventions pour charges de service public versées aux opérateurs du programme 204 ont été, quant à elles, amputées de 25 M€ par rapport à 2013 (et de 49,4 M€ par rapport à la LFI 2014).
 
@@ -129,7 +125,6 @@ En dépit de l’importance de ce montant, et malgré l’obligation introduite 
 Quelques-unes des modifications demandées par la Cour semblent avoir été prises en compte pour modifier certains des objectifs et indicateurs du PAP 2015. En attendant, la seule modification qu’ait connue la maquette en 2014 est la disparition des objectifs et indicateurs liés au Fonds CMU-C.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 <!-- tableau id=p006-t145 pages=6 -->
 |  |
@@ -151,7 +146,6 @@ Malgré le recours à la dette et aux débudgétisations pour limiter la dérive
 La Cour constate que seule la recommandation relative à la maîtrise des dépenses de fonctionnement courant et de personnel des opérateurs (recommandation n° 4) a été suivie d’effet.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION SANTE 7 -->
 
 Il n’a en revanche été donné aucune suite à ses recommandations relatives à la budgétisation de la dette AME (recommandation n° 1), à la refonte de la maquette de performance (recommandation n° 2), au réexamen et à l’évaluation des dépenses fiscales (recommandation n° 3).
 
@@ -168,7 +162,6 @@ Les observations de la Cour sur la programmation et la gestion 2014 la poussent 
 .
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ## Introduction
 
@@ -183,7 +176,6 @@ La mission Santé (1 298,4 M€ en PLF 2014) se compose de deux programmes plac�
 [^3]: 3 Par l’intermédiaire des agences régionales de santé (ARS). 4 Auxquels il faut ajouter l’agence de santé de Wallis et Futuna, la Haute Autorité de santé (HAS) et l’Agence des systèmes d’information partagés en santé (ASIP Santé), subventionnées (titre 6) sur les crédits du BOP DGOS. 5 Agence technique de l’information sur l’hospitalisation. 6 Centre national de gestion des praticiens hospitaliers et des personnels de direction de la fonction publique hospitalière. 7 L’unité opérationnelle correspondante, confiée à la DAJ, dépend des deux BOP (DGOS et DGS). 8 Y compris les moyens accordés à la Conférence nationale de santé, au Haut conseil de la santé publique (HCSP), à l’Institut de veille sanitaire (InVS), à l’Ecole des hautes études de santé publique (EHESP) et à l’Office national d’indemnisation des accidents médicaux (ONIAM). 9 Y compris les moyens alloués à l’Institut national de prévention et d’éducation à la santé (INPES et, via l’INPES, au GIP Addictions drogues alcool info service (ADALIS). 10 Y compris les moyens alloués à l’Institut national du cancer (INCa).
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION SANTE 9 -->
 
 \2. Le programme 183 « Protection maladie » (605 M€ en PLF 2014), sous la responsabilité du directeur de la sécurité sociale (DSS), ne comprend plus que deux actions, puisque l’action « Accès à la protection complémentaire » a été supprimée en LFI 2014 après le terme mis par la LFI 2013 au principe d’équilibre par l’Etat du Fonds CMU-C14 :
 
@@ -194,7 +186,6 @@ La mission Santé (1 298,4 M€ en PLF 2014) se compose de deux programmes plac�
 Les crédits retracés par ces deux programmes ne sont toutefois pas représentatifs de l’effort financier global consacré à la santé publique, dans la mesure où la mise en œuvre des actions de la mission relève de multiples partenaires institutionnels (organismes de sécurité sociale, agences sanitaires, agences régionales de santé, fonds financiers) qui 11 Y compris les moyens alloués à l’Agence nationale de sécurité sanitaire de l’alimentation, de l’environnement et du travail (ANSèS). 12 Y compris les moyens alloués à l’Etablissement de préparation et de réponse aux urgences sanitaires (EPRUS). 13 Y compris les moyens alloués à l’Agence de biomédecine (ABM) et à l’Agence nationale de sécurité du médicament et des produits de santé (ANSM). 14 La dotation de l’Etat au Fonds CMU étant nulle depuis la LFI 2009, cette suppression n’a eu  aucun impact financier. 15 Ces autres dispositifs donnent lieu à délégation de crédits aux services déconcentrés concernés (directions chargées de la cohésion sociale). 16 La participation versée a été de 47 M€ ou  47,5 M€ jusqu’en 2012 (50 M€ en LFI).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 bénéficient de financements conjoints de l’Etat et de l’assurance maladie, voire de financements exclusifs de cette dernière. En outre, les dépenses fiscales associées à la mission Santé, dépassent 3 327 M€, soit plus de deux fois et demie les crédits budgétés.
 
@@ -217,7 +208,6 @@ Les crédits du programme 204 se sont trouvés quelque peu diminués à la suite
 - d’autre part à « garantir le respect de la norme de dépense en valeur de l’État et à compenser une partie des diminutions de recettes décidées dans le cadre de l’examen de la première partie du PLF », en les amputant de 4 400 000 €17.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION SANTE 11 -->
 
 <!-- tableau id=p011-t227 pages=11 -->
 - **Titre** : Tableau n° 1 : De la programmation à l’exécution en 201418
@@ -261,7 +251,6 @@ Hormis ces LFR, seul un arrêté de report de crédits du 27 mars 2014 a impact�
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Il est frappant de constater la similitude entre les deux derniers exercices : la programmation et la gestion 2014 ne font que reprendre, en accentuant quelque peu les montants et l’ampleur des mouvements, la programmation et la gestion 2013.
 
@@ -288,7 +277,6 @@ Pour le programme 204, la programmation initiale 2014 tenait « compte de l’ex
 [^19]: 19 Qui n’était pourtant pas connue au moment de la budgétisation.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION SANTE 13 -->
 
 -Déployer des stratégies et des politiques de santé publique fondées sur les connaissances scientifiques disponibles ; - Réduire au minimum la vulnérabilité de la population face à des événements sanitaires graves menaçant la collectivité ; - Assurer un bon niveau de formation des professionnels de santé afin de garantir la qualité de l’offre de soins.
 
@@ -305,7 +293,6 @@ S’agissant du programme 183, les crédits demandés en PLF s’élevaient à 6
 [^20]: 20 Par une subvention de 19,4 M€. 21 Le « dérapage » constaté en 2013 pouvait pourtant déjà être anticipé au moment de la budgétisation 2014 (voir le PLFR 2013). 22 Elle s’est finalement élevée à 51,7 M€ au 31/12/2013.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 En 2014 comme en 2013, l’Etat ne verse plus de dotation au FIVA, alors même que le « résultat cumulé prévisionnel positif » qui avait justifié son annulation en 2013 a disparu depuis23.
 
@@ -320,7 +307,6 @@ Dans son avis du 4 mars 2014 relatif au programme 204, le CBCM conteste le class
 [^23]: 23 « Compte tenu de l’actualisation des dépenses au 31 décembre 2013, du niveau du résultat cumulé fin 2013 qui en découle (égal à zéro), la dotation de la branche AT-MP devrait être portée à 435 M€. » (PAP 2014) 24 Ces dépenses, qui consistent en remboursements de factures, résultent de l'application de dispositions législatives regroupées dans le Code de 1'action sociale et des familles. 25 Classées en dépenses obligatoires.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION SANTE 15 -->
 
 Il identifie également trois risques d'insoutenabilité budgétaire tenant d’abord à la sous-programmation des frais de justice de la DGS et de la DGOS, ensuite au besoin de financements supplémentaires de l'agence de Wallis-et- Futuna26, enfin au risque  d'insuffisance des crédits relatifs à la formation médicale initiale.
 
@@ -343,7 +329,6 @@ Celle du programme 204 a été, là aussi comme les autres années, porteuse d�
 [^26]: 26 L’avis au programme estime insuffisants les crédits ouverts (25 M€) pour cette agence et chiffre le besoin de financement complémentaire 2014 à 4 M€, hors dette. En exécution 2014, un abondement de crédits de 3 M€ a été alloué sur le programme 204 pour le financement des évacuations sanitaires et les crédits destinés à l’agence se sont finalement élevés à près de 29 M€ (10 M€ en février et juillet, 5 M€ fin octobre et 4 M€ en décembre). La dette de 23 M€ contractée envers le centre hospitalier de Nouméa au titre des exercices antérieurs n’a fait l’objet d’aucune ouverture de crédits supplémentaires.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 a) Programme 204
 
@@ -370,7 +355,6 @@ L’évolution de la réserve initiale en cours de gestion est résumée dans le
 [^27]: 27 Etablissement dont 1'équilibre financier a été jugé plus solide.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION SANTE 17 -->
 
 ###### Tableau n° 4 : Gestion de la réserve du programme 204
 
@@ -413,7 +397,6 @@ Source ; Cour, d’après données du ministère
 Le programme 204 a bénéficié d’un report, essentiellement en AE, par arrêté du 27 mars 2014 ; les autres mouvements de crédits sont intervenus par voie législative : LFR du 8 août (annulation de crédits sur le programme 204) et LFR du 29 décembre (annulation de crédits sur le programme 204 et abondement de crédits sur le programme 183).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 <!-- tableau id=p018-t197 pages=18 -->
 - **Titre** : Tableau n° 6 : Mouvements de crédits du programme 20428
@@ -458,7 +441,6 @@ Au sens strict, la fongibilité asymétrique ne s’applique pas à la mission S
 [^28]: 28 Même remarque que pour le tableau n° 1 à propos de la consommation réelle des AE, minorée de 815 056 €. 29 560 M€ moins la réserve de 42,3 M€.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION SANTE 19 -->
 
 Néanmoins des mouvements de gestion internes et des redéploiements ont pu être opérés entre unités de budgétisation du programme 204, par exemple pour faire face à des dépenses supplémentaires telles que :
 
@@ -483,7 +465,6 @@ Pour le programme 183, le montant des crédits non consommés s’élève à 97 
 Mais le taux de consommation de l’AME de droit commun est dépourvu de signification, puisque la dette vis-à-vis de la CNAMTS sert de variable d’ajustement. 30 Réponse du ministère au questionnaire de la Cour. Les AE sont engagés en totalité mais les CP sont répartis sur plusieurs années.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Après dégel de la réserve de précaution, notifié le 25 novembre, un versement de 44,1 M€ a été réalisé au titre de l’AME de droit commun, correspondant au total de la réserve (42,3 M€) et des crédits non délégués de la dotation « autres AME » (1,8 M€).
 
@@ -516,7 +497,6 @@ La loi n° 2012-1558 du 31 décembre 2012 de programmation des finances publique
 [^31]: 31 Partie qu’elle chiffrait à 13,3 M€. 32En 2013, cette insuffisance était de 13 M€.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION SANTE 21 -->
 
 La loi de finances initiale pour 2014 fixait le montant des CP à 1 295 471 562 €, un montant parfaitement compatible avec la trajectoire définie par la LPFP.
 
@@ -535,7 +515,6 @@ Depuis 2012, la structure de ces dépenses a été modifiée : les crédits allo
 [^33]: 33 Selon les schémas de déversement analytique du PAP 2014, le programme 124 contribue à hauteur de 48,544 M€ au programme 204 et 1,353 M€ au programme 183, donc à hauteur de 69,893 M€ à la mission Santé.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 <!-- tableau id=p022-t197 pages=22 -->
 - **Titre** : Tableau n° 9 :  Dépenses 2014 par titre et catégorie (en CP)
@@ -575,7 +554,6 @@ L’action « accès à la protection complémentaire » du programme 183 ayant 
 [^34]: 34 Pourtant classé parmi les « vingt plus gros opérateurs de l’Etat ».
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION SANTE 23 -->
 
 <!-- tableau id=p023-t233 pages=23 -->
 - **Titre** : Tableau n° 10 :  Onze opérateurs36
@@ -608,7 +586,6 @@ Les moyens en personnels de la mission Santé étant - comme ceux des ARS - impu
 Les PAP et RAP de la mission font état de dix opérateurs pour lesquels le programme 204 est chef de file, auxquels s’ajoute l’ANSèS, 35 Et improprement puisqu’ils incluent l’ATIH, le CNG, l’EHESP, l’INCa, l’INPES et ADALIS qui ne peuvent être considérées comme des agences (de sécurité) sanitaire au même titre que l’ABM, l’ANSèS (dont le programme chef de file n’est d’ailleurs pas le 204), l’ANSM, l’EPRUS ou l’InVS.’ 36 Dont l’un (ADALIS) est subventionné par l’INPES et l’autre (ANSèS) a pour chef de file le programme 206 Sécurité et qualité sanitaire de l’alimentation.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 opérateur multi-imputé. Mais les tableaux renseignés par le ministère n’incluent pas le GIP Addictions drogues alcool info service (ADALIS37), subventionné par l’INPES.
 
@@ -639,7 +616,6 @@ Trois agences ont bénéficié, par ailleurs, d’une augmentation de leurs effe
 [^37]: 37 38 ETP en LFI 2013, 37 ETP en réalisé 2013 et LFI 2914. 38 Seule l’ANSM a maintenu ses effectifs, une exception qui résulte des arbitrages rendus à l’occasion de la création de la nouvelle agence et des objectifs complémentaires qui lui ont été fixés en matière de pharmacovigilance et de lutte contre la contrefaçon des médicaments. 39 Ont contribué l’ABM (-1), l’ATIH (-2), le CNG (-3), l’INCa (-1) et l’INPES (-1).
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION SANTE 25 -->
 
 -l’ABM (1) pour répondre aux projets de recherche, au fonctionnement des registres et aux actions de coopérations internationales ; - l’ATIH (2) dans le cadre de l’élargissement de son périmètre d’intervention (notamment études de coûts sur les activités médico-sociales) ; - l’EHESP (36) pour répondre aux orientations du COP 2014-2018 qui renforcent ses activités de recherche et d’offre de formations professionnelles.
 
@@ -674,7 +650,6 @@ Outre la réserve de précaution, certains opérateurs – en fonction de leurs 
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Compte tenu de la réserve de précaution, des annulations complémentaires appliquées, d’un amendement parlementaire, les subventions pour charges de service public nettes versées en 2014 aux opérateurs atteignent 272,32 M€ contre un montant en LFI de 321,74 M€, soit une diminution de 49,42 M€ par rapport à la LFI 2014 et de 25 M€ par rapport à l’exécution 2013.
 
@@ -703,7 +678,6 @@ Les actions juridiques et contentieuses de la DGS (10 521 625 €) et de la DGOS
 [^40]: 40 En AE. En CP seuls 42 000 € ont été versés sur 2014.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION SANTE 27 -->
 
 #### C - Des dépenses d’intervention de nature très
 
@@ -726,7 +700,6 @@ c) D’autres dispositifs, au champ plus limité, ont un caractère plus discré
 - l’AME dite « humanitaire » : sont également possibles, par décision individuelle prise par le ministre compétent, des admissions pour soins hospitaliers ponctuels en France de personnes françaises ou étrangères qui ne résident pas en France. Cette AME, dite « humanitaire », n’a pas le caractère d’un droit pour lesdites personnes. Ce dispositif de prise en charge représente chaque année moins d’une centaine d’admissions.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 - les évacuations sanitaires d’étrangers résidant à Mayotte vers des hôpitaux de la Réunion et éventuellement vers la métropole.
 
@@ -761,7 +734,6 @@ Compte tenu de cette réforme, les dépenses du programme 183 ont évolué de la
 Mais ces chiffres ne correspondent pas à la réalité de la dépense AME, contrainte chaque année par le plafond des crédits disponibles ;
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION SANTE 29 -->
 
 ainsi la dette vis-à-vis de la CNAMTS n’a-t-elle cessé d’augmenter depuis 201141, comme le reflète le tableau suivant :
 
@@ -793,7 +765,6 @@ Alors que le montant prévu en PLF était de 130 871 236 €, l’arrêté du 31
 [^41]: 41 Fin 2010, l’Etat disposait au contraire d’un crédit de 15 M€ sur la CNAMTS. 42 En 2014, les dépenses de la CNAMTS à ce titre se sont élevées à 105 188 612,37 € (); leur montant était de 129 M€ en 2013. 43 Elles ne sont pas opérateurs du programme 204 mais du programme 124 qui leur verse leurs subventions pour charges de services publics.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ###### Le Fonds d’intervention régional (FIR)
 
@@ -812,7 +783,6 @@ Les missions 7 et 8 bénéficient d’un principe de fongibilité asymétrique q
 [^44]: 44 Un arrêté du 31 mars 2014 a fixé « pour l’année 2014 le montant des dotations des régimes obligatoires de base d’assurance maladie au fonds d’intervention régional des agences régionales de santé » (3,2 Md€). 45 Un autre arrêté du 31 mars 2014 a fixé « pour l’année 2014 le montant des crédits attribués aux agences régionales de santé au titre du fonds d’intervention régionale et le montant des transferts prévus à l’article L. 174-1-2 du code de la sécurité sociale ».
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION SANTE 31 -->
 
 En 2013, le périmètre et les actions financées par le FIR ont connu un élargissement important, par rapport aux enveloppes qui constituaient le fonds en 2012. L’enveloppe financière du FIR a été notamment complétée par :
 
@@ -835,7 +805,6 @@ Pour compenser la baisse des crédits en provenance du programme 204, les ressou
 [^46]: 46 Un cinquième groupe est constitué des ARS ultramarines.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Les dotations versées au FIR sur le programme 204 ont évolué de la façon suivante :
 
@@ -876,7 +845,6 @@ La subvention versée à l’agence de santé de Wallis et Futuna, budgétée à
 [^47]: 47 Arrêtés du 5 août 2014. 48 Arrêté du 22 août 2014.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION SANTE 33 -->
 
 c) Autres subventions
 
@@ -893,7 +861,6 @@ Un tel mode de financement pour une autorité indépendante constitue une origin
 [^49]: 49 En 2013, la subvention s’était élevée à 25,97 M€ ; jusqu’en 2012, le financement de cette agence du programme 123 Conditions de vie Outre-mer.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Même si on peut s’étonner de prime abord que les financements accordés à des organismes publics pour couvrir leurs frais de personnel ou de fonctionnement soient imputés sur le titre 6, la direction du budget renvoie à « la circulaire relative au cadre budgétaire et comptable des organismes publics et des opérateurs de l’Etat pour 2015 [qui] précise que le financement des organismes non opérateurs qui mettent en œuvre une politique publique de la compétence directe de l’Etat correspond à une dépense d’intervention ».
 
@@ -922,7 +889,6 @@ Source : Cour, à partir du RAP 2013 et du FIR
 [^50]: 50 Environ 150 associations qui possèdent une expertise parfois rare et qui sont capables d’atteindre certains publics particuliers. 51 Réponse DGS au questionnaire.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION SANTE 35 -->
 
 #### D - Des dépenses fiscales qui restent non évaluées, malgré un montant supérieur au double des dépenses
 
@@ -962,7 +928,6 @@ Par ailleurs, malgré l’obligation posée par l’article 18 de la loi de prog
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION SANTE 37 -->
 
 ### III - REGULARITE, DEMARCHE DE PERFORMANCE ET SOUTENABILITE
 
@@ -995,7 +960,6 @@ Mais la suppression de l’action 01 du programme 183, liée à la débudgétisa
 La réduction régulière du périmètre de la mission constitue une entorse à la règle de l’unité qui exige que le budget de l’Etat soit retracé dans un document unique, et à la règle de l’exhaustivité selon laquelle la loi de finances doit prévoir et autoriser l’ensemble des recettes et des dépenses de l’Etat.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Cela traduit une débudgétisation par transfert de financement de différentes activités et organismes sur la sécurité sociale ou par recours à des taxes affectées.
 
@@ -1012,7 +976,6 @@ Dans le compte rendu de gestion au 30 août 2014, le CBCM note d’ailleurs que 
 S’agissant de l’exercice budgétaire 2014, le principe de sincérité a donc été enfreint à deux reprises ; une première fois au moment de la budgétisation initiale (non prise en compte de la dette constatée à fin 2012, ni de la dérive des dépenses déjà flagrante mi-2013)), une seconde fois au moment de la préparation du collectif budgétaire (non prise en compte de la dette constatée  à fin 2013).
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION SANTE 39 -->
 
 #### B - Une performance intégralement transférée aux
 
@@ -1031,7 +994,6 @@ Quant aux trois indicateurs retenus comme « les plus représentatifs »56, ils 
 [^55]: 55 Par exemple, afin d’améliorer le système de défense sanitaire en vue de faire face aux menaces, « pourcentage cumulé des plans nationaux et des procédures ayant fait l’objet d’une révision ou d’un retour d’expérience sur une période de trois ans ». Mais que penser de la « consommation annuelle d’alcool par habitant de plus de 15 ans » ou du « pourcentage des étudiants en médecine s’orientant vers la médecine générale de premier recours » ? 56 Proportion de découvertes de séropositivité diagnostiquées à un stade SIDA, taux de participation au dépistage organisé du cancer du sein pour les femmes de 50 à 74 ans, consommation annuelle d’alcool par habitant de plus de 15 ans. 57 6,1 M€ +42,2 M€ (en comptant la totalité de la subvention pour charges de service public versée à l’INCa) + 4 M€. Ces chiffres ne tiennent compte ni des sommes consacrées à l’alcool par ADALIS ni des autres dépenses engagées par l’INPES ou les ARS sur ces sujets,.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 La DGS précise avoir, dans le PAP 2015, engagé un effort de réduction (9 indicateurs au lieu de 15) et restauré l’indicateur de prévalence du tabagisme quotidien  des jeunes. Elle ajoute que, dans l’attente du vote de la loi santé, un travail est en cours pour définir des objectifs et indicateurs d’état de santé pertinents et performants qui pourraient être consolidés dans le projet annuel de performance et dans le programme qualité et efficience 2016. Enfin, elle annonce qu’une réflexion sera engagée dans le cadre de la négociation des contrats pluriannuels d’objectifs et de moyens (CPOM) 2015-2017 des ARS et du renouvellement des contrats d’objectifs et de performance (COP) de certains opérateurs. Elle souligne toutefois les « limites de l’exercice, dans la mesure où les objectifs arrêtés au sein de chacun de ces documents ne portent ni sur le même périmètre d’action publique, ni sur les mêmes budgets, tandis qu’il incombe au responsable de programme / directeur d’établissement de s’engager sur des objectifs et indicateurs mesurant des résultats imputables à ses choix de gestion ».
 
@@ -1046,7 +1008,6 @@ a) Programme 204
 Les indicateurs 1.1 (taux de participation des associations aux instances de santé publique), 2.1 (proportion de découvertes de séropositivité diagnostiquées à un stade SIDA), 2.2 (taux de participation au dépistage organisé du cancer du sein pour les femmes de 50 à 74 ans) et 7.1 (délai de traitement des autorisations de mise sur le marché) associent chacun un indicateur et un sous-indicateur ; la DGS a choisi de retenir soit l’indicateur (2.2), soit les deux (2.1), soit un mix des deux (1.1 et 7.1).
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION SANTE 41 -->
 
 ###### Tableau n° 20 : Programme 204 - Objectifs, indicateurs, cibles et
 
@@ -1075,7 +1036,6 @@ Les indicateurs 1.1 (taux de participation des associations aux instances de san
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ###### Tableau n° 21 : Programme 183 - Objectifs, indicateurs, cibles et
 
@@ -1107,7 +1067,6 @@ L’utilisation des indicateurs pour la démarche globale de maîtrise des dépe
 [^58]: 58 Plus de la moitié des COP signés avec les dix opérateurs de la mission recensés plus haut, sont des COP de deuxième génération.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION SANTE 43 -->
 
 #### C - Une soutenabilité budgétaire assurée par des reports de charges croissants sur l’assurance maladie
 
@@ -1126,7 +1085,6 @@ La tendance est la même pour le programme 204, comme en témoigne le transfert 
 [^59]: 59 Qui fait suite à plusieurs années où la dotation de l’Etat avait été nulle. 60 Les ressources prévues pour 2015 sont : une dotation de l’Etat (10 M€), une dotation de la branche AT-MP (380 M€), d’autres produits (80 M€). 61 Il était de 89 M€ en 2013. 62 Transfert en contrepartie d’une compensation au niveau de la loi de finances pour 2014.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ### IV - RECOMMANDATIONS DE LA COUR
 
@@ -1147,7 +1105,6 @@ S’agissant de la budgétisation 2015, le montant de la dette fin 2013 (51,6 M�
 [^63]: 63 Dépenses 2013 = 702,2 M€ (auxquels s’ajoutent les 13 M€ dont s’est accrue en 2013 la dette vis-à-vis de la CNAMTS), dépenses 2014 = 703,8 M€. 64 Evolution tendancielle des effectifs de + 3,9 %, stabilité des coûts moyens des dépenses de santé prises en charge, annulation à compter du 1er janvier 2015 du coefficient de majoration des tarifs hospitaliers MCO.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION SANTE 45 -->
 
 De son côté, le ministère des finances et des comptes publics objecte que « les dettes et créances de l’Etat entre l’Etat et la sécurité sociale font l’objet d’un suivi global, […] la direction du budget demeure particulièrement vigilante sur le suivi de cette dette […] et certains dispositifs autres que l’AME ont vu leur dette apurée en fin de gestion 2014 afin de ne pas accroître l’endettement de l’Etat vis-à-vis de la sécurité sociale ».
 
@@ -1166,7 +1123,6 @@ Il n’y a eu en 201466 ni refonte de la maquette, ni même travaux préparatoir
 [^65]: 65 PAP 2015 pp. 110-111. 66 Voir supra (III-B) les travaux que conduit la DGS et l’étape intermédiaire que représente le PAP 2015.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 b) Dépenses fiscales
 
@@ -1187,7 +1143,6 @@ Selon le responsable du programme 204, il a été « appliqué aux opérateurs [
 S’agissant des agences sanitaires, seules concernées par cette recommandation, les chiffres attestent que le total des plafonds d’emplois comme celui des subventions pour charges de service public ont sensiblement baissé. On constate néanmoins que les emplois hors plafond n’ont pas nécessairement obéi à la même règle, et que des subventions du titre 6 sont ponctuellement venues pallier la baisse des subventions pour charges de service public.
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION SANTE 47 -->
 
 Il faut également noter que le projet de loi santé prévoit une « fusion » de l’InVS avec l’EPRUS et l’INPES, dont la traduction budgétaire devrait être une baisse du nombre d’emplois et de la subvention pour charges de service public du nouvel établissement par rapport au total attribué aux trois établissements actuels.
 
@@ -1208,7 +1163,6 @@ A ce titre, il conviendrait également de s’interroger sur le sens d’un prog
 Recommandation 3 : Procéder à la revue des dépenses fiscales de la mission Santé afin de pouvoir évaluer leur pertinence, mais aussi proposer leur suppression, leur diminution, leur meilleur ciblage, voire leur réaffectation.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ## ANNEXE 1 - SIGLES ET
 
@@ -1217,7 +1171,6 @@ Recommandation 3 : Procéder à la revue des dépenses fiscales de la mission Sa
 ABM Agence de biomédecine ACOSS Agence centrale des organismes de sécurité sociale ADALIS Addictions drogues alcool info-services AE / CP Autorisations d’engagement / Crédits de paiement AME Aide médicale de l’Etat ANSèS Agence nationale de sécurité sanitaire de l’alimentation, de l’environnement et du travail ANSM Agence nationale de sécurité du médicament et des produits de santé ARS Agence régionale de santé ASIP-Santé Agence des systèmes d'informations partagées de santé ATIH Agence technique de l’information sur l’hospitalisation AT-MP Accidents du travail – Maladies professionnelles BOP Budget opérationnel de programme CASF Code de l’action sociale et des familles CBCM Contrôleur budgétaire et comptable ministériel CMU –C Couverture maladie universelle – complémentaire CNAMTS Caisse nationale d’assurance maladie des travailleurs salariés CNG Centre national de gestion des praticiens hospitaliers et des personnels de direction de la fonction publique hospitalière CPOM Contrat pluriannuel d’objectifs et de moyens DAJ Direction des affaires juridiques DFAS Direction des affaires financières, des achats et des services DGOS Direction générale de l’organisation des soins DGS Direction générale de la santé DRICE Document de répartition initiale des crédits et des emplois DSS Direction de la sécurité sociale EHESP Ecole des hautes études de santé publique EPRUS Etablissement de préparation et de réponse aux urgences sanitaires
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION SANTE 49 -->
 
 <!-- tableau id=p049-t175 pages=49 -->
 |  |  |
@@ -1228,7 +1181,6 @@ ABM Agence de biomédecine ACOSS Agence centrale des organismes de sécurité so
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 ## ANNEXE 2 – PRINCIPALES DEPENSES D’INTERVENTION 2014
 

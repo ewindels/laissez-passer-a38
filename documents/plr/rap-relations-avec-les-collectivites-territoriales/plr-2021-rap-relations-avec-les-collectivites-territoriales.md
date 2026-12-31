@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -127,7 +126,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Relations avec les collectivités territoriales
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Relations avec les collectivités territoriales Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -160,7 +158,6 @@ Les AE de DSIL exceptionnelle ayant été ouvertes au second semestre de l’ann
 La DGD bibliothèques a été abondée en 2021 de 30 M€ en AE et 15 M€ en CP à partir du programme 363 de la mission plan de relance. 15 M€ en AE=CP ont été consommés en intégralité en 2021. 15 M€ supplémentaires en CP devront être transférés en 2022, pour permettre l’engagement des 15 M€ d’AE reportées de 2021 à 2022.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Relations avec les collectivités territoriales Mission 9 -->
 
 ##### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -191,7 +188,6 @@ Ce chiffre (provisoire) de 42 % est en légère baisse par rapport à l’anné
 L’écart entre la réalisation et l’objectif fixé ont amené à questionner les taux cibles de 25 à 35  % retenus. En effet, cette cible ne permet que de mesurer partiellement les effets de dispersion ou de concentration des subventions, une très vaste majorité des projets se situant dans une fourchette légèrement plus large, de 20 à 40  %. Le choix a donc été fait, pour 2022, de retenir un cible de 85 % des projets dont le taux de subvention est compris entre 20 et 50 %.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Relations avec les collectivités territoriales Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 ##### OBJECTIF 2 : Assurer la péréquation des ressources entre collectivités
 
@@ -246,7 +242,6 @@ Mode de calcul :
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Relations avec les collectivités territoriales Mission 11 -->
 
 Commentaires techniques
 
@@ -273,7 +268,6 @@ Légèrement inférieures aux résultats constatés sur l’année 2019, premiè
 S’agissant de la péréquation horizontale (indicateur 2.3), elle correspond, au niveau communal, au rapport entre le montant du fonds de solidarité des communes de la région Île-de-France (FSRIF) et du fonds national de péréquation des ressources communales et intercommunales (FPIC) et celui de la somme des potentiels financiers agrégés. Cet indicateur tend à baisser depuis 2018 : le FPIC a en effet été stabilisé alors que le potentiel financier agrégé des collectivités continue de croître.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Relations avec les collectivités territoriales Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 Au niveau départemental, la péréquation horizontale correspond au rapport entre le montant versé au titre du fonds de péréquation des droits de mutation à titre onéreux (DMTO), du fonds CVAE et du Fonds de solidarité pour les départements de la région Île-de-France (FSDRIF) et la somme des potentiels financiers des départements. L’indicateur traduit un renforcement sensible de la péréquation verticale en 2020, lié à la réforme du fonds DMTO (qui renforce la péréquation entre les départements).
 
@@ -282,7 +276,6 @@ Pour les régions, la suppression de la CVAE régionale a entraîné la mise en 
 Les modalités de la péréquation régionale ont été revues à compter de 2022 : le FPRR est remplacé par un nouveau fonds de solidarité dont le montant sera assis sur la dynamique de la fiscalité régionale. Ce fonds, dirigé vers les régions dont les ressources issues de la réforme de la taxe professionnelle sont les plus faibles, complétera la fraction de TVA attribuée à chaque région en compensation de la suppression de la CVAE et dont le montant intègre les montants attribués précédemment au titre du FPRR et du fonds national de garantie individuelle des ressources (FNGIR). L’indicateur actuel devra donc être revu.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2021 Récapitulation des crédits et des emplois Relations avec les collectivités territoriales Mission 13 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -316,7 +309,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Relations avec les collectivités territoriales Mission Récapitulation des crédits et des emplois PLR 2021 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -352,7 +344,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2021 Récapitulation des crédits et des emplois Relations avec les collectivités territoriales Mission 15 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -390,7 +381,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 119 : Concours financiers aux collectivités territoriales et à leurs groupements
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -425,7 +415,6 @@ Ainsi, le programme 119 poursuit deux objectifs principaux : d’une part, acco
 ##### INDICATEUR 1.5 : Effet de levier de la DPV
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2021 Concours financiers aux collectivités territoriales et à leurs groupements Objectifs et indicateurs de performance Programme n° 119 19 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -470,7 +459,6 @@ Source des données : préfectures
 Explications sur la construction de l’indicateur  : il s'agit du pourcentage que représente le volume des subventions accordées à des projets concourant à la transition écologique sur le volume total des engagements notifiés au titre de la dotation de soutien à l'investissement local (DSIL) et de la dotation d'équilibre des territoires ruraux (DETR). L’indicateur a été calculé sur la base de 24 719 projets.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### INDICATEUR
 
@@ -531,7 +519,6 @@ Source des données  : préfectures
 Explications sur la construction de l’indicateur : Les données de l’indicateur sont établies à partir d’une comptabilisation du montant annuel de l’investissement total des projets subventionnés au titre de la dotation politique de la ville (DPV), par l’ensemble des préfets, et du montant annuel total des subventions accordées par ceux-ci. Le premier chiffre est divisé par le second pour obtenir l’effet de levier annuel de la dotation.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2021 Concours financiers aux collectivités territoriales et à leurs groupements Objectifs et indicateurs de performance Programme n° 119 21 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -550,7 +537,6 @@ Concernant la DSIL, la part des projets contribuant à la transition écologique
 Sur la DETR, 20,22 % des projets sont recensés dans la catégorie « environnement ». Les données n’étant pas entièrement fiabilisées, ce chiffre est susceptible d’évoluer lorsque les résultats définitifs seront connus. Il s’agit toutefois d’une mesure relativement restrictive des projets concourant à la transition écologique, des projets contribuant à la transition écologique pouvant en effet être rattachés à plusieurs catégories de remontées des projets. En 2020, la catégorie de recensement « environnement » regroupait 15,57 % des projets. La part des projets concourant à la transition écologique est donc en hausse de 4,65 points, là aussi malgré l’attribution en 2021 de la DSIL exceptionnelle et de la DSIL « rénovation thermique ».
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 Objectifs et indicateurs de performance PLR 2021 -->
 
 L’indicateur 1.3 porte sur le délai séparant la décision de subvention de la fin de réalisation du projet subventionné au titre de la DETR. En 2021, il est de 23,94 mois contre 16,94 mois en 2020.
 
@@ -563,7 +549,6 @@ L’indicateur 1.4 mesure l’effet de levier de la DSIL, qui correspond au rapp
 L’indicateur 1.5 mesure l’effet de levier de la DPV, qui correspond au rapport entre le coût total des opérations subventionnées et le montant total des subventions attribuées. Il atteint 3,10 en 2021 (contre 2,90 en 2020), et dépasse donc la cible établie lors du PAP 2021 pour cet indicateur, correspondant à la réalisation 2018. L’effet combiné de la hausse du nombre de projets et du coût moyen des projets permet d’expliquer la progression de l’indicateur en 2021. En effet, après une légère baisse de l'effet de levier de la DPV en 2020 liée au ralentissement des investissements dans le contexte d’apparition de la crise sanitaire, les engagements de la DPV ont retrouvé leur niveau d’avant-crise en 2021.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2021 Concours financiers aux collectivités territoriales et à leurs groupements Présentation des crédits et des dépenses fiscales Programme n° 119 23 -->
 
 ## Présentation des crédits
 
@@ -626,7 +611,6 @@ L’indicateur 1.5 mesure l’effet de levier de la DPV, qui correspond au rappo
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -656,7 +640,6 @@ L’indicateur 1.5 mesure l’effet de levier de la DPV, qui correspond au rappo
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2021 Concours financiers aux collectivités territoriales et à leurs groupements Présentation des crédits et des dépenses fiscales Programme n° 119 25 -->
 
 <!-- tableau id=p025-t164 pages=25 lignes="Prévision LFI 2020|Consommation 2020" -->
 - **Titre** : 2020 / CRÉDITS DE PAIEMENT
@@ -703,7 +686,6 @@ L’indicateur 1.5 mesure l’effet de levier de la DPV, qui correspond au rappo
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -744,7 +726,6 @@ L’indicateur 1.5 mesure l’effet de levier de la DPV, qui correspond au rappo
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2021 Concours financiers aux collectivités territoriales et à leurs groupements Justification au premier euro Programme n° 119 27 -->
 
 ## Justification au premier euro
 
@@ -793,7 +774,6 @@ L’indicateur 1.5 mesure l’effet de levier de la DPV, qui correspond au rappo
 L’amendement n°1617, adopté en première lecture à l’Assemblée nationale, a créé au sein de la dotation générale de décentralisation des communes, une dotation de compensation correspondant à un transfert du réseau routier au profit de l’Eurométropole de Strasbourg, pour un montant de 4 055 922 € en AE=CP.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 Justification au premier euro PLR 2021 -->
 
 L’amendement n°910, adopté en première lecture au Sénat, a opéré sur cette nouvelle dotation un abondement complémentaire de +25 104 € en AE=CP. L’amendement a également ouvert +118 787 € en AE=CP afin de financer à titre pérenne le droit à compensation du syndicat mixte EPIDOR au titre de la dotation générale de décentralisation domaine public fluvial (DGD concours particuliers), et +84 063 € en AE=CP afin de compenser le transfert de 2 ETP au titre du concours aux ports maritimes (DGD concours particuliers).
 
@@ -829,7 +809,6 @@ En 2021, la réserve de précaution initiale sur le programme 119 s’élevait �
 - pour le versement d’une partie du reliquat de 115 M€ non ouvert en LFI pour le fonds de stabilisation des départements mais prévu par l’accord de méthode État/départements de décembre 2020 ;
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2021 Concours financiers aux collectivités territoriales et à leurs groupements Justification au premier euro Programme n° 119 29 -->
 
 Les mouvements de fongibilité interne au cours de 2021 sont intervenus de la façon suivante :
 
@@ -838,7 +817,6 @@ En AE, le reliquat de la dotation forfaitaire – titres sécurisés (DTS) de 5�
 En CP, la sous-exécution de la DTS a permis de financer les besoins au titre de la compensation du pacte productif (2,2 M€) ainsi que les besoins complémentaires au titre de la DSIL exceptionnelle (3,5  M€). Des mouvements de fongibilité ont également eu lieu entre les crédits des différentes dotations d’investissement, au niveau des SGAR principalement et à destination de la DSIL exceptionnelle.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p030-t188 pages=30 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -872,7 +850,6 @@ En CP, la sous-exécution de la DTS a permis de financer les besoins au titre de
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2021 Concours financiers aux collectivités territoriales et à leurs groupements Justification au premier euro Programme n° 119 31 -->
 
 Les dispositifs concernés par les restes à payer au 31 décembre 2021 sont la dotation d’équipement des territoires ruraux (DETR), la dotation politique de la ville (DPV), la dotation de soutien à l'investissement local (DSIL), la part projets de la dotation de soutien à l'investissement des départements (DSID) ainsi que la DSIL exceptionnelle, créée en cours de gestion 2020. Les AE engagées au titre de ces dotations pluriannuelles d’investissement génèrent des CP sur plusieurs années.
 
@@ -891,7 +868,6 @@ Le léger ralentissement du rythme de décaissement en CP en 2021 explique égal
 Les estimations des CP 2022 sur les engagements non couverts au 31 décembre 2021 (1  784,1 M€, soit +91,4 M€ par rapport à 2020) sont aussi influencées par ces récentes augmentations d'AE concernant les dotations d'investissement pluriannuelles du programme 119.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 Justification au premier euro PLR 2021 -->
 
 ### Justification par action
 
@@ -929,7 +905,6 @@ En LFI 2021, 1 046 M€ d’AE et 887,8 M€ de CP ont été ouverts, parmi le
 La totalité des CP disponibles a également été consommée à hauteur de 852,9 M€, soit un taux de consommation de 100,3 % des crédits disponibles. Afin de couvrir les besoins des territoires, une fongibilité interne a été effectuée à hauteur de 2,9 M€ en CP de la DSID vers la DETR. L’exécution 2021 des CP de la DETR est en hausse par rapport à 2019 (+37 M€ par rapport à 2019), mais en diminution par rapport à 2020 (-28,9 M€ par rapport à
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2021 Concours financiers aux collectivités territoriales et à leurs groupements Justification au premier euro Programme n° 119 33 -->
 
 2020). Cette diminution est cohérente avec les prévisions de consommation issues des échéanciers (les CP ouverts en LFI 2020 étaient ainsi supérieurs de 13 M€ aux CP ouverts en LFI 2021) et avec le niveau élevé de consommation de CP constaté en 2020 malgré la crise sanitaire, qui avait conduit à une surconsommation de 19  M€ des crédits disponibles financée par fongibilité interne. Par ailleurs, l’absence de dégel des AE pour financer de nouveaux projets de DETR en 2020 et en 2021 a pu également conduire à une inflexion du montant de CP versés par rapport à la prévision initiale.
 
@@ -958,7 +933,6 @@ La dotation de soutien aux communes pour la protection de la biodiversité » (
 La dotation « protection fonctionnelle », pour un montant de 3 M€ en AE=CP. Cette dotation assure, pour les communes de moins de 3 500 habitants, la compensation de l’obligation de souscrire une assurance destinée à couvrir les coûts engendrés par l'octroi de la protection fonctionnelle, selon un barème fixé par décret. Cette mesure, issue de la loi « engagement et proximité », permet de sécuriser les élus locaux dans l’exercice de leur mandat. La quasi-totalité des AE et des CP ont également été engagés au cours de l’exercice. Le reliquat de 87€ en AE et 189  € en CP a été demandé en report pour 2022.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 Justification au premier euro PLR 2021 -->
 
 Les 4 M€ ouverts au titre de la dotation communale d’insularité créée en 2017 ont été consommés en intégralité en 2021.
 
@@ -1003,7 +977,6 @@ L’action n° 2 regroupe les crédits de la DGD versée au bloc communal. Elle 
 [^1]: [1] Le fonds de stabilisation des départements (FSD) est rattaché à l’action 03
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2021 Concours financiers aux collectivités territoriales et à leurs groupements Justification au premier euro Programme n° 119 35 -->
 
 La réserve de précaution incluant le BOP n°2 des DGD dans son périmètre, le concours «  SCHS » a été gelé à hauteur de 74,4 M€ en AE = CP. Le dégel du 15 novembre 2021 a permis de payer l’intégralité de cette dotation. 100 % des AE et des CP ont été consommés en 2021, soit 90,6 M€.
 
@@ -1038,7 +1011,6 @@ Comme pour l’action n°1, un certain nombre de minorations d’engagements jur
 En 2021, l’architecture de la DSID en deux parts (part « projets » et part « péréquation ») a été maintenue. La LFI 2021 a ouvert 212 M€ en AE et 160,6 M€ en CP dont 48,7 M€ en AE = CP pour la part péréquation de la DSID. Ces crédits ont été engagés en quasi-totalité au 31 décembre 2021, à l’exception des crédits pour deux collectivités qui ont été demandés en reports sur 2022.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 Justification au premier euro PLR 2021 -->
 
 Diminués de la réserve de précaution, les crédits disponibles pour la part projets étaient de 152,2 M€ en AE et 107,1 M€ en CP. Au 31 décembre 2021, la quasi-totalité des AE a été engagée. La consommation des CP a continué d’augmenter (+14,8 M€ par rapport à l’exécution 2020 et +65,6 M€ par rapport à l’exécution 2019) mais est restée néanmoins inférieure à la prévision d’exécution pour 2021. En fin de gestion, les CP restants de la DSID ont été fongibilisés au sein du BOP n°1, pour couvrir à hauteur de 2,9 M€ le besoin complémentaire de CP au titre de la DETR, mais également à hauteur de 5,3 M€ le besoin complémentaire de CP au titre de la DSIL exceptionnelle. Le reliquat au 31 décembre de 29,4 M€ peut s’expliquer par les difficultés économiques conjoncturelles (pénuries de main d’œuvre et de matières premières) qui ont ralenti l’exécution des travaux et donc la transmission aux collectivités des demandes de paiement. Cette différence avec la consommation prévisionnelle ne s’accompagne pas d’une augmentation des minorations d’AE engagées et constitue donc un report de charge sur les exercices suivants. Les échéanciers seront réactualisés en conséquence en 2022.
 
@@ -1066,7 +1038,6 @@ Le fonds de stabilisation des départements est un dispositif de soutien vertica
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2021 Concours financiers aux collectivités territoriales et à leurs groupements Justification au premier euro Programme n° 119 37 -->
 
 L’action n° 4 du programme 119 regroupe les crédits affectés en 2021 à la dotation générale de décentralisation (DGD) de droit commun des départements (264,3 M€) et à la dotation générale de décentralisation fluviale compensant les charges du transport scolaire fluvial de personnes en Guyane (1,5 M€).
 
@@ -1104,7 +1075,6 @@ L’action n° 5 regroupe les crédits affectés :
 La consommation des crédits de la DGD des régions a été intégrale en AE = CP.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p038-t161 pages=38 -->
 - **Titre** : ACTION 06 – Dotation générale de décentralisation concours particuliers
@@ -1146,7 +1116,6 @@ Les crédits en AE = CP ont été consommés en quasi-totalité au 31 décembre 
 Concernant les AE de la DGD « bibliothèques », la demande de report est la conséquence directe du phasage des mouvements de crédits opérés au titre du plan de relance sur 2021 et 2022 pour une DGD gérée annuellement en AE=CP. Pour mémoire, 30 M€ en AE et 15 M€ en CP ont été transférés sur le programme 119 dans le cadre du décret de transfert n° 2021-84 du 28 janvier 2021. Ce mouvement a donc vocation à être complété en gestion 2022 par un second transfert à hauteur du solde de 15 M€ en CP.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2021 Concours financiers aux collectivités territoriales et à leurs groupements Justification au premier euro Programme n° 119 39 -->
 
 <!-- tableau id=p039-t161 pages=39 -->
 - **Titre** : ACTION 08 – Concours exceptionnels pour l'achat de masques
@@ -1175,7 +1144,6 @@ La LFI 2021 a ouvert 80 M€ d’AE supplémentaires, minorées d’un gel de 3
 Au 31 décembre 2021, la totalité des crédits a été consommée, soit 93,7 M€ en AE et 98,8 M€ en CP. Au total, sur les exercices 2020 et 2021, ce sont donc 227,9 M€ qui ont été consommés en AE=CP au titre de ce dispositif. Ce dispositif n’a pas vocation à être reconduit en 2022.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p040-t178 pages=40 -->
 - **Titre** : ACTION 09 – Dotation de soutien à l'investissement local exceptionnelle
@@ -1208,7 +1176,6 @@ Fin 2020, 575 M€ en AE avaient été consommées, le reliquat ayant été dem
 Au 31 décembre 2021, 158,2 M€ ont été consommés, soit un taux de consommation de 190 % des crédits disponibles en début de gestion. Le besoin complémentaire, s’élevant à 83,5 M€, a été financé par plusieurs mouvements en gestion. Le dégel intégral de la réserve de précaution a permis d’abonder cette ligne à hauteur de 74,7 M€ en CP. Le besoin complémentaire a par ailleurs été financé par la sous-exécution de la DTS à hauteur de 3,5 M€ et par un mouvement de fongibilité depuis les CP ouverts au titre de la DSID à hauteur de 5,3 M€.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2021 Concours financiers aux collectivités territoriales et à leurs groupements Justification au premier euro Programme n° 119 41 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1242,7 +1209,6 @@ Au 31 décembre 2021, 158,2 M€ ont été consommés, soit un taux de consomma
 # PROGRAMME 122 : Concours spécifiques et administration
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Concours spécifiques et administration Programme n° 122 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1269,7 +1235,6 @@ Le programme 122 « Concours spécifiques et administration » est doté d’un 
 ##### INDICATEUR 1.1 : Délai moyen de versement de l'aide aux collectivités locales pour leurs biens non assurables dans le cadre de la procédure d'indemnisation pour les dommages causés par les intempéries
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Concours spécifiques et administration Programme n° 122 45 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1304,7 +1269,6 @@ Une nouvelle procédure d'instruction des dossiers avait été mise en place au 
 L’année 2021 a été marquée par un dépassement des prévisions de la cible (6 mois) inscrite au PAP 2021. Cette situation s’explique par deux éléments : d’une part, un nombre important de dossiers présentant des dégâts supérieurs à 1 M €, pour lesquels la procédure d’instruction est plus longue car elle nécessite l’intervention d’une mission du CGEDD ou d’une mission interministérielle (lorsque le montant des dégâts est supérieur à 6 M€, comme pour la tempête Alex qui a eu lieu dans les Alpes-Maritimes en octobre 2020 ou les intempéries qui ont eu lieu dans le Sud-Ouest fin janvier – début février 2021) ; et d’autre part le contexte particulier de la crise sanitaire qui a pu générer des difficultés organisationnelles et ralentir le déroulement des missions d’inspection nécessaires à l’évaluation du montant des dégâts éligibles.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Concours spécifiques et administration Programme n° 122 Objectifs et indicateurs de performance PLR 2021 -->
 
 Si l'on exclut les six dossiers concernant des intempéries de fin 2019, en raison notamment de la situation exceptionnelle liée à la crise sanitaire avec le premier confinement et les restrictions de déplacements qui ont fortement compliqué les travaux déclaratifs et modifié le déroulement des missions d’inspection, allongeant ainsi les délais des différentes étapes de la procédure, les 27 autres délégations réalisées l'ont été dans un délai de 9,90 mois en moyenne. Par rapport à l’année 2020, 10 délégations supplémentaires de crédits aux préfectures ont été réalisées en 2021, contribuant à résorber le retard pris en raison de la crise sanitaire.
 
@@ -1313,7 +1277,6 @@ En outre, les délais d’instruction et de versement ne sont pas incompatibles 
 Enfin, le décret n° 2021-1291 du 4 octobre 2021 relatif aux dotations de l'État aux collectivités territoriales a précisé le rôle et le délai d'intervention des services de l’État chargés de procéder à l’évaluation des dégâts (préfets et missions d’inspection pour les événements les plus importants). Ces aménagements de la procédure visent à apporter des souplesses tout en garantissant une instruction rapide des demandes de subvention. Elles sont applicables aux événements climatiques survenus à compter du 1er janvier 2022.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Concours spécifiques et administration Programme n° 122 47 -->
 
 ## Présentation des crédits
 
@@ -1356,7 +1319,6 @@ Enfin, le décret n° 2021-1291 du 4 octobre 2021 relatif aux dotations de l'Ét
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Concours spécifiques et administration Programme n° 122 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1391,7 +1353,6 @@ Enfin, le décret n° 2021-1291 du 4 octobre 2021 relatif aux dotations de l'Ét
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Concours spécifiques et administration Programme n° 122 49 -->
 
 <!-- tableau id=p049-t152 pages=49 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1434,7 +1395,6 @@ Enfin, le décret n° 2021-1291 du 4 octobre 2021 relatif aux dotations de l'Ét
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Concours spécifiques et administration Programme n° 122 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p050-t136 pages=50 -->
 - **Titre** : ARRÊTÉS DE RATTACHEMENT DE FDC
@@ -1482,7 +1442,6 @@ Enfin, le décret n° 2021-1291 du 4 octobre 2021 relatif aux dotations de l'Ét
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Concours spécifiques et administration Programme n° 122 51 -->
 
 ## Justification au premier euro
 
@@ -1515,7 +1474,6 @@ En 2021, la majeure partie de ce reliquat tient aux délais incompressibles et n
 Une partie importante des crédits non consommés sur le programme à la fin de l’exercice budgétaire 2021, a été reportée notamment pour honorer les engagements pris par l’État dans le cadre de la reconstruction des vallées sinistrées dans les Alpes-Maritimes à la suite du passage de la tempête Alex, mais également pour faire face aux besoins prévisibles de crédits à décaisser au titre d’autres intempéries importantes survenues en fin d’année 2021.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Concours spécifiques et administration Programme n° 122 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p052-t136 pages=52 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -1552,7 +1510,6 @@ Les crédits reportés se décomposent de la manière suivante :
 - 44 493 € en AE et 46 840 € en CP pour le fonctionnement de l’observatoire des finances et de la gestion publique locales (OFGL).
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Concours spécifiques et administration Programme n° 122 53 -->
 
 - 65 000 € en AE et 94 438 € en CP sur l’action 2 « Administration des relations avec les collectivités locales » afin de financer des dépenses imprévues de matériels informatiques destinés à équiper les agents de la DGCL dans le contexte de la crise sanitaire, la publication et la livraison d’ouvrages commandés au mois de novembre 2020, ainsi que le paiement d’une partie des frais engagés sur l’exercice 2020, pour les opérations de vote dans le cadre des élections de renouvellement des représentants des communes et des EPCI du Conseil Supérieur de la Fonction publique territoriale.
 
@@ -1586,7 +1543,6 @@ Un fonds de concours a été créé en 2021 afin de rattacher la contribution fi
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Concours spécifiques et administration Programme n° 122 Justification au premier euro PLR 2021 -->
 
 En 2021, la réserve de précaution initiale s'est élevée à 7,77 M€ en AE et 7,68 M€ en CP, soit 4 % du montant des crédits ouverts en LFI en AE et en CP.
 
@@ -1609,7 +1565,6 @@ Les principaux mouvements de fongibilité interne réalisés depuis la ligne rel
 - prestations intellectuelles liées à des projets informatiques majeurs et structurants pour la DGCL assurées par la direction du numérique du ministère de l’intérieur (DNUM) à hauteur de 861 686 € en AE et 207 457 € en CP, et dont les crédits n’avaient pas été prévus en LFI 2021.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Concours spécifiques et administration Programme n° 122 55 -->
 
 <!-- tableau id=p055-t188 pages=55 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1643,7 +1598,6 @@ Les principaux mouvements de fongibilité interne réalisés depuis la ligne rel
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Concours spécifiques et administration Programme n° 122 Justification au premier euro PLR 2021 -->
 
 Les dispositifs comportant des restes à payer au 31 décembre 2021 sur le programme sont la dotation «  catastrophes naturelles » (DSEC), les reliquats des travaux divers d’intérêt local (TDIL - ancienne réserve parlementaire dont les engagements passés sont en cours d’extinction), le fonds de concours du FSUE, les projets informatiques structurants de la DGCL assurés par la DNUM, le dispositif de carte des maires et les subventions exceptionnelles pour les communes en difficulté financière.
 
@@ -1652,7 +1606,6 @@ Les restes à payer des TDIL sont établis par le bureau des cabinets du minist�
 Un important travail de fiabilisation des restes à payer de la DSEC a été réalisé en 2019 et poursuivi depuis. Un recensement exhaustif de l’ensemble des événements pour lesquels des engagements non couverts subsistent a été réalisé auprès des préfectures, qui a donné lieu à la réalisation d’un échéancier plus robuste.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Concours spécifiques et administration Programme n° 122 57 -->
 
 ### Justification par action
 
@@ -1700,7 +1653,6 @@ En AE comme en CP, le montant de crédits ouverts a été modifié par des mouve
 La consommation effective des crédits s’est élevée à 149 888 662 € en AE, soit un écart de + 20 028 639 €. L’écart en AE correspond à la prise en compte des minorations d’AE au titre des exercices antérieurs qui viennent, dans Chorus, réduire artificiellement la consommation en AE de l’année. En CP, la consommation effective est égale à la consommation figurant dans Chorus.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Concours spécifiques et administration Programme n° 122 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p058-t152 pages=58 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1732,7 +1684,6 @@ Ce dispositif a été déployé en 2021 vers :
 Compte-tenu des dossiers particuliers survenus en gestion concernant la commune du Teil en Ardèche, qui a vu une perte de bases d’imposition à la suite d’un séisme survenu en novembre 2019, les difficultés rencontrées par les communes corses, en plus des crédits ouverts en LFI 2021 à hauteur de 2 M€, un dégel de la réserve de précaution à hauteur de 1,532 M€ a été nécessaire, ainsi qu’un transfert de 1,375 M€ depuis le programme 174 pour les difficultés rencontrées par les communes corses.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Concours spécifiques et administration Programme n° 122 59 -->
 
 Des erreurs d’imputation dans CHORUS concernant le domaine fonctionnel sont à signaler pour les communes du Teil (241 000€) en Ardèche et la Communauté de communes Creuse Grand-Sud (170 000€) dans la Creuse, dont les dépenses ont été respectivement renseignées sous les domaines fonctionnels 0122-01-09 et 0122-02-02, au lieu de 0122-01-03. Ces erreurs expliquent les divergences apparaissant entre la consommation Chorus et le suivi des crédits effectué par la DGCL.
 
@@ -1775,7 +1726,6 @@ L’écart entre les crédits disponibles et les crédits consommés a fait l’
 - 113 259 € en AE et 65 798 € en CP au titre des crédits délégués aux préfectures et non consommés.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Concours spécifiques et administration Programme n° 122 Justification au premier euro PLR 2021 -->
 
 ##### FONDS DE SOUTIEN AUX COMMUNES TOUCHÉES PAR LE REDÉPLOIEMENT TERRITORIAL DES ARMÉES
 
@@ -1806,7 +1756,6 @@ Les crédits de ce fonds de concours ont été consommés à hauteur de 6 M€ 
 A la suite de la tempête Alex survenue dans les Alpes-Maritimes en octobre 2020, un fonds de reconstruction exceptionnel a été institué afin de soutenir des projets de reconstruction en complément de la dotation de solidarité en faveur de l’équipement des collectivités territoriales et de leurs groupements touchés par des événements climatiques ou géologiques, notamment des projets destinés à assurer la résilience et le développement des vallées sinistrées. Ce fonds, qui doit atteindre à terme 150 M€ et qui sera financé de manière pluriannuelle, a fait l’objet d’ouvertures de crédits en LFR-I pour 2021 à hauteur de 34,7 M€ en AE et 10,5 M€. Ces crédits n’ont pas pu être consommés en 2021, notamment en raison du délai nécessaire à l’identification et à la validation des projets par les instances de gouvernance du fonds, et sont intégralement en reportés.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Concours spécifiques et administration Programme n° 122 61 -->
 
 <!-- tableau id=p061-t251 pages=61 -->
 - **Titre** : ACTION 02 – Administration des relations avec les collectivités territoriales
@@ -1844,7 +1793,6 @@ En outre, 170 000 € en AE et en CP de dépenses relatives au dispositif d’
 La consommation 2021 réelle des crédits de l’action 2 s’est donc élevée à 3 195 585 € en AE et à 1 046 353 € en CP.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Concours spécifiques et administration Programme n° 122 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p062-t175 pages=62 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1876,7 +1824,6 @@ Pour la gestion 2021, les crédits informatiques relevant des dépenses d’inve
 - La loi n° 2019-1461 du 27 décembre 2019 relative à l'engagement dans la vie locale et à la proximité de l'action publique prévoit qu’à compter de leur désignation, les maires et les adjoints sont destinataires d'une carte d'identité tricolore attestant de leurs fonctions. Ce dispositif a été mis en place en 2021 avec une exécution de crédits de 1 856 314 € en AE et 445 634 € en CP. Ces montants correspondent en AE aux coûts fixes de mise en place du portail de commande et de lancement de la nouvelle carte (ce qui inclut notamment l’envoi d’identifiants de connexion à l’ensemble des communes de France et d’outre-mer), ainsi qu’au bon de commande pour la fourniture d’une carte à l’ensemble des maires, maires délégués et adjoints au maire, soit un peu plus de 140 000 bénéficiaires estimés compte tenu du recensement au sein du répertoire national des élus. L’exécution plus faible en CP correspond d’une part, au fait que les premières livraisons ne sont intervenues qu’en fin d’année, à partir du mois de novembre ce qui conduira à une facturation sur l’année 2022, et, d’autre part, que l’ensemble des élus éligibles à la carte ne l’a pas pour le moment commandée, celle-ci n’étant en effet pas obligatoire.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Concours spécifiques et administration Programme n° 122 63 -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -1906,7 +1853,6 @@ Les 170 000 € en AE =CP affichés comme transferts aux collectivités territ
 Cet écart s’explique notamment par un décalage de calendrier entre le moment où est réalisée la simulation de l’indexation pour la dotation globale de compensation de Nouvelle-Calédonie et l’actualisation de cette indexation.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Concours spécifiques et administration Programme n° 122 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p064-t152 pages=64 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1921,7 +1867,6 @@ Cet écart s’explique notamment par un décalage de calendrier entre le moment
 La quasi-totalité des crédits en AE et CP a été consommée en 2021. Cette action comprend la DGF Nouvelle-Calédonie (82 747 940 € consommés en AE = CP), la dotation globale de compensation (DGC) Nouvelle-Calédonie (exécutée à hauteur de 54 033 581 € en AE=CP), la DGC Polynésie Française (exécutée à hauteur de 2 202 421€ en AE = CP) et la DGC de Saint-Martin (4 433 738 € consommés en AE = CP).
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Concours spécifiques et administration Programme n° 122 65 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1943,7 +1888,6 @@ La quasi-totalité des crédits en AE et CP a été consommée en 2021. Cette ac
 # ANNEXES
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Relations avec les collectivités territoriales Annexes Objectifs et indicateurs de résultats des prélèvements sur recettes PLR 2021 -->
 
 ## Objectifs et indicateurs de résultats des prélèvements sur recettes
 
@@ -1962,7 +1906,6 @@ Elle a par ailleurs créé un fonds de solidarité des départements d’Île-de
 La loi de finances pour 2020 a procédé à un travail de rationalisation de la péréquation départementale assise sur les droits de mutation à titre onéreux en fusionnant les trois fonds préexistants (fonds de péréquation des DMTO, fonds de solidarité en faveur des départements, fonds de soutien interdépartemental). Cette réforme s’est aussi accompagnée d’un renforcement sensible de la péréquation à destination des départements les plus fragiles, les volumes prélevés passant en effet de 1,54 Md€ en 2019 à 1,68 Md€ en 2020 et encore 1,66 Md€ en 2021.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de résultats des prélèvements sur recettes Relations avec les collectivités territoriales Annexes 69 -->
 
 En réponse à la crise économique et sanitaire, la loi de finances rectificative du 30 juillet 2020 (LFR 3) a créé quatre PSR destinés à compenser les pertes de recettes des collectivités locales :
 
@@ -1999,7 +1942,6 @@ Source des données : Cet indicateur est renseigné annuellement par la DGCL.
 Mode de calcul : Cet indicateur prend en compte les rectifications relatives à toutes les composantes de la DGF et des fonds de péréquation horizontale au cours d’un exercice donné, qu’elles se rattachent ou non à cet exercice. Elles émanent essentiellement de la prise en compte de données erronées (voirie, logements sociaux…) fournies par les services déconcentrés de l’État. Les rectifications sans incidence financière ne sont pas comptabilisées.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Relations avec les collectivités territoriales Annexes Objectifs et indicateurs de résultats des prélèvements sur recettes PLR 2021 -->
 
 <!-- tableau id=p070-t152 pages=70 -->
 - **Titre** : INDICATEUR 1.2 : Dates de communication des dotations (du point de vue de l’usager)
@@ -2041,7 +1983,6 @@ Les dispositifs de péréquation verticale permettent de consacrer une part de l
 La péréquation verticale concerne également la DGF des établissements publics de coopération intercommunale (EPCI), avec une dotation d’intercommunalité d’un montant de 1,623 Md€ en 2021.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de résultats des prélèvements sur recettes Relations avec les collectivités territoriales Annexes 71 -->
 
 Les dispositifs de péréquation horizontale communaux visent à réduire les écarts de richesse entre les collectivités du bloc communal en prélevant une partie des ressources des communes et des EPCI les mieux dotés pour les reverser aux collectivités moins favorisées. Ce mécanisme, dont le coût pour l’État est nul, contribue à l’objectif de péréquation en répartissant de manière plus équitable les ressources au sein du bloc communal. Au fonds de solidarité des communes de la région Île-de-France (FSRIF), doté de 350 M€ par an depuis 2019 et destiné à réduire les inégalités entre les collectivités de la région Île-de-France, est venu s’ajouter depuis 2012 un dispositif à l’échelle nationale, le fonds national de péréquation des ressources intercommunales et communales (FPIC), dont l’objectif de ressources est fixé à 1 Md€ depuis 2016.
 
@@ -2078,7 +2019,6 @@ Précisions méthodologiques
 Source des données : Cet indicateur est renseigné annuellement par la DGCL.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Relations avec les collectivités territoriales Annexes Objectifs et indicateurs de résultats des prélèvements sur recettes PLR 2021 -->
 
 Mode de calcul :
 
@@ -2127,7 +2067,6 @@ Mode calcul : le sous-indicateur relatif à la péréquation horizontale commun
 Le sous-indicateur relatif à la péréquation horizontale départementale correspond au rapport entre le montant versé au titre du fonds de péréquation des droits de mutation à titre onéreux (DMTO), du fonds de péréquation de la cotisation de la valeur ajoutée (CVAE) et du fonds de solidarité des départements de la région d’Ile-de-France et la somme des potentiels financiers des départements. Ce sous-indicateur prend en compte les reversements au titre de ces fonds, et non les prélèvements. A compter de 2020, le fonds DMTO intègre les sommes auparavant reversées au titre du fonds de solidarité des départements (FSD) et du fonds de soutien interdépartemental (FSID). Pour neutraliser les variations de l’indicateur liées à des mesures de périmètre de la péréquation horizontale départementale, les résultats 2018 et 2019 ont été retraités. Le numérateur 2018 prend en compte le fonds DMTO, le fonds CVAE, le FSD. En 2019, il prend en compte ces mêmes dispositifs ainsi que le FSID, créé en loi de finances pour 2019.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de résultats des prélèvements sur recettes Relations avec les collectivités territoriales Annexes 73 -->
 
 L’introduction d’un sous-indicateur relatif à la péréquation horizontale régionale s’explique par la création en LFI 2013 d’un fonds national de péréquation des ressources des régions et de la collectivité territoriale de Corse. Dans la mesure où il n’est pas calculé de potentiel financier pour les régions, ce sous-indicateur est calculé par rapport aux ressources post taxe professionnelle des régions (CVAE, IFER, FNGIR), qui constituent l’assiette du fonds. Ce fonds était en voie d’extinction en 2021 et donc d’un montant réduit. Il est remplacé à compter de 2022.
 
@@ -2152,7 +2091,6 @@ Au niveau départemental, la péréquation horizontale correspond au rapport ent
 Pour les régions, la suppression de la CVAE régionale a entraîné la mise en extinction du fonds de péréquation des ressources des régions (FPRR) : les montants redistribués en 2020 ont été « basés » dans la fraction de TVA attribuée aux régions en remplacement de la CVAE à compter de 2021 ; le fonds s’est limité en 2021 à répartir la seule dynamique de la CVAE régionale observée entre 2019 et 2020. Son montant est donc passé de 185 M€ en 2020 à 41,2 M€ en 2021.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Relations avec les collectivités territoriales Annexes Objectifs et indicateurs de résultats des prélèvements sur recettes PLR 2021 -->
 
 Les modalités de la péréquation régionale ont été revues à compter de 2022 : le FPRR est remplacé par un nouveau fonds de solidarité dont le montant sera assis sur la dynamique de la fiscalité régionale. Ce fonds, dirigé vers les régions dont les ressources issues de la réforme de la taxe professionnelle sont les plus faibles, complétera la fraction de TVA attribuée à chaque région en compensation de la suppression de la CVAE et dont le montant intègre les montants attribués précédemment au titre du FPRR et du fonds national de garantie individuelle des ressources (FNGIR). L’indicateur actuel devra donc être modifié.
 
@@ -2184,7 +2122,6 @@ Le coefficient d’intégration fiscale (CIF) permet de mesurer l’intégration
 Source des données : cet indicateur est renseigné annuellement par la DGCL.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2021 Concours financiers de l'État aux collectivités territoriales Relations avec les collectivités territoriales Annexes 75 -->
 
 ## Concours financiers de l'État aux collectivités territoriales
 
@@ -2268,4 +2205,3 @@ Le présent tableau retrace les concours de l’État aux collectivités territo
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2021 Concours financiers de l'État aux collectivités territoriales Relations avec les collectivités territoriales Annexes 77 -->

@@ -46,7 +46,6 @@ Sénateurs
 (1) Cette commission est composée de : M. Jean-François Rapin, président ; MM. Alain Cadec, Ronan Le Gleut, Mme Gisèle Jourda, MM. Didier Marie, Claude Kern, Mme Catherine Morin-Desailly, M. Teva Rohfritsch, Mme Cathy Apourceau-Poly, MM. Cyril Pellevat, Louis Vogel, Mme Mathilde Ollivier, M. Ahmed Laouedj, vice-présidents ; Mme Marta de Cidrac, M. Daniel Gremillet, Mmes Florence Blatrix Contat, Amel Gacquerre, secrétaires ; MM. Georges Patient, Pascal Allizard, Jean-Michel Arnaud, Bruno Belin, François Bonneau, Mmes Valérie Boyer, Sophie Briante Guillemont, M. Pierre Cuypers, Mmes Karine Daniel, Brigitte Devésa, MM. Jacques Fernique, Christophe-André Frassa, Mmes Pascale Gruny, Nadège Havet, MM. Olivier Henno, Bernard Jomier, Mme Christine Lavarde, M. Dominique de Legge, Mme Audrey Linkenheld, MM. Vincent Louault, Louis-Jean de Nicolaÿ, Mmes Elsa Schalck, Silvana Silvani, M. Michaël Weber.
 
 <!-- p. 3 -->
-<!-- entete-page: - 3 - -->
 
 # SOMMAIRE
 
@@ -68,7 +67,6 @@ Sénateurs
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: - 4 - -->
 
 <!-- sommaire -->
 - G. UNE EXTENSION DU CONTRÔLE TECHNIQUE SUR ROUTE AUX VUL QUI DOIT RESTER PROPORTIONNÉE AUX MOYENS POUVANT RAISONNABLEMENT ÊTRE MIS À DISPOSITION — p. 37

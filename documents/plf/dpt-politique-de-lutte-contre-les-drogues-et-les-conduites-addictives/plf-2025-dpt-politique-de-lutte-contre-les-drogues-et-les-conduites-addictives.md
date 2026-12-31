@@ -108,7 +108,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 # La politique transversale
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Présentation stratégique de la politique transversale
 
@@ -127,7 +126,6 @@ La Stratégie interministérielle de mobilisation contre les conduites addictive
 La Stratégie interministérielle de mobilisation contre les conduites addictives 2023-2027 détermine une dizaine d’orientations stratégiques dans lesquelles est appelée à s’inscrire l’action publique, en particulier : doter chacun de la liberté de choisir, en renforçant les compétences psycho-sociales des individus et en leur fournissant une information claire sur les risques associés aux conduites addictives ; conforter le rôle de la sphère familiale ; assurer à chacun une prise en charge adaptée ; encadrer strictement la vente et la publicité des produits à risque et agir sur leur prix (alcool, tabac, jeux d’argent et hasard) ; réduire l’accessibilité et la disponibilité des produits stupéfiants ;
 
 <!-- p. 9 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 9 -->
 
 faire des milieux de vie des environnements plus protecteurs : milieux professionnels, établissements d’enseignement supérieur, établissements et services médico-sociaux, milieu pénitentiaire…
 
@@ -140,7 +138,6 @@ La population a été mieux informée sur les risques liés aux substances psych
 En ce qui concerne l’alcool, les nouveaux repères de consommation à moindre risque d’alcool, établis par un comité d’experts réunis par Santé publique France et l’Institut national du cancer, ont ainsi été portés à la connaissance des professionnels de santé et du grand public. Les dernières données publiées par Santé publique France en juin 2023 mettent en évidence une connaissance croissante des repères et une diminution sensible de la part de la population les dépassant. Pour mieux informer la population sur les risques liés à l’usage de stupéfiants, le Service d’information du Gouvernement a orchestré en 2021 une campagne relative aux risques liés à l’usage de cannabis, composée de plusieurs volets ; elle a été rediffusée en 2022. Après la diffusion en 2022 d’une campagne digitale d’information sur les réseaux sociaux, la MILDECA a produit en 2023, une série de 4 vidéos d’information sur les risques liés à la consommation de cocaïne. Deux vidéos mettent en scène des situations de la vie courante (le contexte de fête et la conduite automobile) et les deux autres des situations en milieu professionnel. En effet, si certains métiers sont plus exposés aux conduites addictives en raison de facteurs professionnels spécifiques (métiers physiquement difficiles ou à forte pression), la consommation de cocaïne est désormais observée dans de nombreux secteurs professionnels. Une rediffusion est prévue au second semestre 2024. Pour compléter le dispositif, un film d’animation sur la cocaïne a été produit invitant le consommateur à interroger sa propre consommation et sa relation au produit, et à demander de l’aide. Le film a été diffusé à l’ensemble des partenaires de la MILDECA et de l’achat d’espace a été réalisé auprès de medias communautaires gay et LGBT+ durant 6 semaines en mai. Un plan media est en cours pour une diffusion à l’été 2024. L’attention particulière accordée aux enfants et adolescents s’est traduite en particulier par l’accélération du déploiement de programmes de renforcement des compétences psycho-sociales. Dans le cadre principalement de partenariats développés entre les rectorats et les agences régionales de santé, des programmes (GBG dans l’enseignement primaire, Unplugged dans l’enseignement secondaire), dont l’efficacité a été établie en termes de prévention des comportements à risque, au terme d’études scientifiques robustes, sont désormais mis en œuvre en milieu scolaire dans toutes les régions. Le renforcement des compétences psycho-sociales constitue aussi l’objectif prioritaire des programmes de prévention développés dans l’enseignement agricole, dans des établissements tels que l’EPIDE ou au profit des jeunes confiés à la protection judiciaire de la jeunesse ou à l’aide sociale à l’enfance. L’enjeu est d’accélérer le déploiement de ces programmes, afin d’atteindre l’objectif gouvernemental que d’ici 2030 ans, au moins 40 % des enfants de 3 à 12 ans aient bénéficié d’interventions pluriannuelles de développement des compétences psychosociales. Conçu par Santé publique France, un référentiel sur les compétences psycho-sociales, publié en février 2022, destiné aux décideurs et aux acteurs de terrain, synthétise le bilan des connaissances scientifiques sur les CPS et fournit des repères pour l’action et la décision. Une stratégie nationale multisectorielle de déploiement des CPS a été formalisée en 2022 sous l’égide du ministère de la santé ; une instruction interministérielle a été adressée le 19 août 2022 à l’ensemble des préfets de région, des directeurs généraux d’ARS et des recteurs, afin d’en définir les modalités de mise en œuvre. Des feuilles de route ministérielles sont en cours de finalisation et devraient être arrêtées d’ici fin 2024. Les consultations jeunes consommateurs ont été consolidées et invitées à structurer leur intervention dans les différents milieux de vie des enfants (interventions hors les murs, consultations avancées).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Toujours principalement au profit des enfants et adolescents, la politique de lutte contre les conduites addictives s’est élargie au cours des dernières années à l’identification et à la prise en compte des usages problématiques des écrans, y compris des jeux vidéo. Des repères de bon usage et des outils d’aide à la parentalité ont été élaborés et diffusés auprès des familles (ouvrages en partenariat respectivement avec Bayard presse et l’EHESP, partenariat avec la FNEPE et l’association des ludothèques, application Faminum issue d’une expérimentation relevant des sciences comportementales. La gendarmerie et la police nationales s’intègrent dans cette logique via le dispositif « permis internet » en sensibilisant les jeunes sur les dangers liés à internet (harcèlements, discriminations, violences, radicalisation…). Dans le prolongement du rapport « Enfants et écrans » remis au Président de la République en avril 2024, des travaux interministériels sont en cours pour assurer la mise en œuvre des recommandations de la commission d’experts.
 
@@ -153,19 +150,16 @@ Compte tenu des prévalences et de l’ampleur des impacts des usages d’alcool
 La réduction des risques, telle que reconnue et encadrée par la loi de 2016, s’inscrit aussi au cœur de la politique de lutte contre les drogues. L’expérimentation des salles de consommation à moindre risque a pu aller à son terme et, au regard des résultats positifs de l’évaluation conduite par l’Inserm, le dispositif a été reconduit sous l’appellation des Haltes Soins Addictions. Une évaluation complémentaire des HSA a été confiée aux Hospices civils de Lyon en 2024.
 
 <!-- p. 11 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 11 -->
 
 La crise sanitaire liée à la Covid-19 a accéléré le déploiement de démarches dites d’« aller vers » et de meilleure prise en compte des problématiques addictives des publics les plus précaires. En particulier, un appel à manifestation d’intérêt a été lancé en 2021 conjointement par le Fonds addictions et la délégation interministérielle à l’hébergement et à l’accès au logement (DIHAL) pour soutenir des projets d’opérateurs des secteurs de l’accueil, de l’hébergement et du logement accompagné visant à intégrer dans les projets d’établissements et de services la prévention des conduites addictives. Une démarche analogue a été mise en œuvre depuis 2023 à destination des établissements et services de la protection de l’enfance, compte tenu de la vulnérabilité de ce public. Elle est élargie par certains opérateurs associatifs, avec le soutien des pouvoirs publics, à des établissements accueillant respectivement des personnes âgées et des personnes en situation de handicap. En ce qui concerne les rassemblements festifs, les préfectures mobilisent les acteurs locaux, afin de réduire les consommations à risque de substances psychoactives et les dommages tant sanitaires que sociaux (violences, troubles à l’ordre et à la tranquillité publics) associés. Les forces de sécurité intérieure participent à la lutte contre les conduites addictives au quotidien sur les routes et en lien avec les évènements festifs ponctuels en renforçant et adaptant les dispositifs de contrôle aux flux et festivités spécifiques à chaque territoire. La vie festive étudiante fait l’objet d’une vigilance particulière. La MILDECA a ainsi lancé deux appels à manifestation d’intérêt successifs pour soutenir des projets visant à concevoir des environnements plus protecteurs vis-à-vis des consommations à risque de substances psychoactives : en 2022, à destination des établissements d’enseignement supérieur, en partenariat avec le ministère de l’enseignement supérieur ; en 2023, à destination des grandes écoles, en partenariat avec la conférence des grandes écoles. Il s’agit aussi de prévenir les violences sexistes et sexuelles en limitant les consommations d’alcool, souvent présentes dans ce type d’infractions. Le Gouvernement a renforcé au cours des dernières années son soutien aux acteurs territoriaux, afin qu’ils forgent des alliances, indispensables à l’efficacité de l’action. Les sujets sont variés, à l’image du champ couvert par cette politique : alliance éducative pour renforcer les compétences psycho-sociales des enfants et adolescents ; constitution d’environnements protecteurs autour d’eux (respect de l’interdiction de vente aux mineurs, mise en place des maisons de confiance et de protection des familles) ; coordination renforcée entre les forces engagées dans la lutte contre le trafic de stupéfiants sous l’égide des nouvelles antennes de l’OFAST ; régulation de la vie festive locale, qu’elle soit régulière, dans certaines rues ou quartiers, ou occasionnelle (fêtes, festivals) ; articulation des acteurs de santé pour faciliter l’inscription des patients dans des parcours de santé lisibles, comportant une forte dimension d’aide à distance ; accompagnement des personnes vulnérables (exemple des usagers de crack à Paris ; diffusion de pratiques de réduction des risques dans les dispositifs d’accueil et d’hébergement ; expérimentation de dispositifs territoriaux de prévention de la participation des jeunes aux trafics de stupéfiants). La montée en puissance depuis 2018 du Fonds national de lutte contre les addictions, a également favorisé la coordination des acteurs. Les agences régionales de santé ont en effet défini des stratégies régionales de prévention des addictions, au-delà du périmètre des premiers plans régionaux de réduction du tabagisme. Celles-ci seront intégrées dans les nouveaux projets régionaux de santé, en cours d’élaboration. Les préfectures sont associées aux structures de gouvernance qui ont été mises en place, participent à la définition et à la mise en œuvre des orientations prioritaires et peuvent ainsi inscrire ce volet dans l’animation interministérielle globale dont elles ont la charge. Une impulsion forte a ainsi été donnée dans toutes les régions au développement des programmes de renforcement des compétences psycho-sociales des enfants et adolescents.
 
 Par ailleurs, cinq appels à projets ont été lancés par la MILDECA à destination des communes et intercommunalités, le dernier début 2024. Près de 80 collectivités sont ainsi désormais engagées dans la construction et la mise en œuvre d’un projet politique local, décliné en actions concrètes, afin de changer la donne à l’échelle d’un territoire, en matière de comportements à risque liés aux substances psychoactives ou de conduites addictives sans produit. En 2024, l’appel à projet à l’attention des communes et intercommunalités a porté sur la prévention de la participation des jeunes aux trafics de stupéfiants. Cette réalité touche nombre de territoires et l’appel à projet doit permettre de construire, en partenariat étroit avec les acteurs institutionnels et associatifs, une réponse locale en s’appuyant sur l’expérimentation LIMIT’S menée à Lille, Loos et Sarcelles entre 2020 et 2023. Par ailleurs, la MILDECA a mis un Guide du Maire face aux conduites addictives à disposition des élus locaux (2e édition à l’été 2022).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Annexe au projet de loi de finances : Document de politique transversale -->
 
 L’engagement du Gouvernement dans la lutte contre les trafics de stupéfiants s’est traduit par un plan global et ambitieux de lutte contre les trafics présenté en septembre 2019 et décliné en 55 mesures. L’Office anti-stupéfiant (OFAST) s’est mis en place, composé de policiers, de gendarmes et de douaniers. Son action est relayée par des antennes en région. Au plan territorial, 104 cellules de renseignement opérationnel sur les stupéfiants (CROSS) et deux CROSS thématiques (portuaire et aéroportuaire) réalisent un travail essentiel de collationnement de l’information aux fins de connaissance du trafic, d’action et de judiciarisation. Les résultats se caractérisent notamment par le déploiement de l’amende forfaitaire délictuelle en matière de stupéfiants et la multiplication des opérations de déstabilisation des points de deal. Ce travail est fondé sur un recensement des points de deal, désormais aussi grâce à la possibilité offerte aux citoyens de signaler ces points sur moncommissariat.fr et magendarmerie.fr. Plus globalement, l’action d’initiative des forces de sécurité intérieure s’est renforcée depuis le début des années 2020 avec une accélération des saisies de produits et des saisies d’avoirs criminels. Le Premier ministre a présidé respectivement le 18 mai 2021 et le 3 mars 2022 des comités interministériels de lutte contre les stupéfiants, confortant ainsi l’engagement du Gouvernement dans ce domaine. Un nouveau plan national de lutte contre les stupéfiants est en cours de finalisation. La stimulation de la recherche et la diffusion des productions scientifiques ont fait l’objet d’investissements significatifs, compte tenu de l’importance de pouvoir disposer de données objectives, dans un domaine très marqué par les représentations et les idées reçues. En complément de l’engagement très important permis par le Fonds national de lutte contre les addictions, la MILDECA soutient des projets de recherche scientifique (notamment sur l’offre de produits illicites, les lieux d’approvisionnement en tabac et la présence de l’alcool et des stupéfiants dans les violences sexistes et sexuelles) et des évaluations de dispositifs (l’expérimentation de prévention de la participation aux trafics de stupéfiants, les dispositifs relevant de la justice résolutive de problèmes et un programme d’accompagnement de détenus à l’arrêt du tabac). L’action internationale s’inscrit dans un contexte mondial en forte mutation - hausse générale de la production, du trafic et de la consommation de drogues à l’échelle mondiale, complexification des marchés et disponibilité croissante de ces substances sur internet - qui pose un défi majeur tant pour la santé que pour les services de contrôle. Dans ce contexte, les autorités françaises continuent à porter l’approche globale et équilibrée de lutte contre les drogues, articulée autour de la défense des droits de l’Homme, dans les instances internationales (notamment la Commission des Stupéfiants des Nations unies, INTERPOL, l’OMS et l’ONUDC) et européennes (notamment EUROPOL, FRONTEX et l’OSCE), et à accroître les actions de coopération, à travers notamment le déploiement de missions d’expertise destinées à former les forces de sécurité intérieure de pays partenaires sur tous les aspects de la lutte contre les narcotrafics. Dans le cadre de la Présidence française de l’Union européenne au premier semestre 2022, la MILDECA a présidé le Groupe Horizontal Drogues, pour faire avancer : la révision du mandat de l’Observatoire européen des drogues et des toxicomanies, devenue au 1er juillet 2024 l’Agence de l’Union européenne sur les drogues ; la réponse de l’UE à l’augmentation de l’offre et de la demande de cocaïne ; la prise en compte de l’impact environnemental de la production, du transport et de la consommation de drogues. Lorsque ces stratégies sont conduites en synergie, il est possible d’obtenir des résultats remarquables, telle que la baisse continue des consommations de tabac, d’alcool et de cannabis des élèves de 3e, mise en évidence dans une enquête publiée début 2022 par l’OFDT et confirmée pour les adolescents de 17 ans dans les résultats de l’enquête ESCAPAD publiés en mars 2023 par l’OFDT. Ces résultats encourageants permettent à la France d’améliorer ainsi très sensiblement son classement par rapport aux autres États participant à l’enquête HSBC publiée en 2024 par l’OMS.
 
 <!-- p. 13 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 13 -->
 
 #### Consommations des adolescents de 17 ans (2023 – OFDT)
 
@@ -192,7 +186,6 @@ OBJECTIF DPT-2029 : lutter contre la grande fraude douanière et la criminalité
 OBJECTIF DPT-2037 : Relever les défis de la mondialisation et du développement
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Évaluation des crédits consacrés à la politique transversale
 
@@ -231,7 +224,6 @@ OBJECTIF DPT-2037 : Relever les défis de la mondialisation et du développement
 # AXE 1 : Fonder l’action publique sur l’observation, la recherche, l'évaluation et la formation
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Objectifs concourant à la politique transversale de cet axe
 
@@ -272,7 +264,6 @@ Le corpus thématique de publications est construit à partir de 2 mots-clés co
 Limites et biais connus :
 
 <!-- p. 17 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 17 -->
 
 - Concernant les sous-indicateurs de publications, le WoS est une base de données constituée à partir d’une large sélection de revues scientifiques (environ 21 000 dans le monde). Les revues sont incorporées dans la base à partir de critères tels que l’existence d’un processus de sélection des articles sur la base de rapport par des pairs et le nombre de citations reçues par la revue. Le WoS ne reflète donc pas la totalité de la production des opérateurs de recherche, notamment pour les publications de diffusion locale.
 
@@ -303,7 +294,6 @@ Pour le sous-indicateur 4, des leviers spécifiques ont été déployés plus r�
 \1. le programme MOPGA, lancé en juin 2017, soutient les recherches relatives aux enjeux du changement climatique par l’accueil de chercheurs internationaux dans des unités de recherche des opérateurs. Ce programme a également été soutenu par le MEAE, et coordonné par le MESR, avec le financement d’étudiants en master et surtout de doctorants et de post-doctorants ;
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Annexe au projet de loi de finances : Document de politique transversale -->
 
 \2. le MESR a soutenu la mise en œuvre au sein de l’appel à projets générique de l’ANR d’un axe dédié à la science de la durabilité. Les premiers projets ont été financés en 2022.
 
@@ -312,7 +302,6 @@ Pour le sous-indicateur 4, des leviers spécifiques ont été déployés plus r�
 # AXE 2 : Prévenir, prendre en charge les populations les plus exposées et réduire les risques
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Objectifs concourant à la politique transversale de cet axe
 
@@ -355,7 +344,6 @@ LP : lycées professionnels.
 Pour les écoles publiques, les collèges, lycées d’enseignement général et technologique (LEGT) et lycées professionnels (LP) publics et privés sous contrat, les cibles tiennent compte des réalisations de 2023 et des leviers mobilisables par les équipes pour réduire la proportion d’incidents graves signalés. L’École doit se fonder sur le respect de l’autre, dans le cadre des lois et principes de la République, notamment le principe de laïcité. Respect dû à tout élève, comme l’élève et ses parents le doivent à l’institution et à ses représentants. L’éducation au respect de l’autre, à la citoyenneté et à la culture civique engage l’ensemble des enseignements dispensés, en particulier l’enseignement moral et civique, dont le programme est enrichi depuis la rentrée 2024, notamment par l’éducation aux médias et à l’information, et la participation à des projets éducatifs dans ces domaines jusqu’à 18 heures par an.
 
 <!-- p. 21 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 21 -->
 
 La lutte contre le harcèlement et le cyberharcèlement s’appuie sur la mise en œuvre du programme pHARe dans les écoles, collèges et lycées et sur le développement des compétences psychosociales des élèves dès l’école primaire ; le déploiement des plans de formation des personnels se poursuit.
 
@@ -396,7 +384,6 @@ Le troisième sous-indicateur - le second ciblé -, est établi en rapportant le
 Ces sous-indicateurs sont issus d’enquêtes spécifiques auprès des académies, dont le renseignement est favorisé par le déploiement des applications métiers des médecins et des infirmiers de l’éducation nationale.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### JUSTIFICATION DES CIBLES
 
@@ -443,7 +430,6 @@ Le nombre de consultations réalisées par étudiant inscrit à l’université 
 L’enquête a été réalisée en février 2024 et porte sur l’année 2023. 53 services sur 62 ont répondu. Le nombre de consultations par étudiant inscrit est de 0,36 par étudiant (ou encore 36 consultations pour 100 étudiants).
 
 <!-- p. 23 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 23 -->
 
 Ces résultats correspondent à l’année universitaire 2022-2023. L’augmentation de l’indicateur traduit le besoin des étudiants en accompagnement au sens large. Les résultats de l’année 2023 sont impactés par le contexte de dégradation de la santé mentale qui représente une part de l’accompagnement en santé des étudiants. Le calcul du nombre total de consultations assurées par les services de santé étudiante prend en compte la globalité de l’activité du service, en réponse aux besoins des étudiants sur ces différents champs : la prévention, l’accès aux soins et l’accompagnement social. L’indicateur prend en compte la réalisation des missions obligatoires des services de santé dont la réalisation de l’examen de santé prévu par le code de l’éducation ainsi que les actions de prévention sur les thématiques de santé mentale, santé sexuelle, addictions, vaccination... Il prend en compte le soin et les consultations spécialisées proposées aux étudiants (médecine générale, psychiatrie, gynécologie, nutrition…).
 
@@ -475,7 +461,6 @@ Elle répond également à l’objectif de faire face à l’accroissement des b
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Précisions méthodologiques
 
@@ -508,7 +493,6 @@ La formation des personnels visant à développer les compétences psychosociale
 Le nouveau programme d’enseignement moral et civique de l’école et du collège, enrichi de l’éducation aux médias et à l’information, inclut la connaissance des droits et devoirs dans l’espace numérique et les risques liés aux usages des réseaux sociaux ; les élèves des classes de CP, CM1 et 5e en bénéficient depuis la rentrée 2024. Les autorités académiques prennent en compte la dimension de la qualité de vie scolaire et du bien-être de l’élève, dans leur pilotage pédagogique et éducatif et leur dialogue avec les établissements, à partir d’indicateurs partagés permettant d’analyser les problématiques propres à chacun d’eux. La démarche d’autoévaluation des établissements, qui précède leur évaluation externe, tient compte de ces indicateurs, notamment pour apprécier la mise en œuvre de leur plan de prévention et de lutte contre le harcèlement. Des ressources mises à disposition sur le site Éduscol et sur celui du réseau CANOPÉ permettent à des écoles et établissements de s’engager dans une démarche globale d’amélioration du climat scolaire. Le guide « Une école bienveillante face aux situations de mal-être des élèves », destiné aux équipes éducatives des collèges et des lycées, vise à faire mieux connaître et repérer les signes de mal-être des élèves, pour savoir réagir et prévenir ces situations.
 
 <!-- p. 25 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 25 -->
 
 Le déploiement de la démarche globale « École promotrice de santé » a pour objectif l’amélioration du bien-être des élèves. Les professionnels de santé de l’éducation nationale accompagnent et soutiennent les élèves dont la santé psychique a pu être fragilisée par la crise sanitaire.
 
@@ -537,7 +521,6 @@ Avec le soutien budgétaire accru de ces dernières années, le nombre de prél�
 Pour les sportifs ne pratiquant pas un sport de haut niveau, la lutte contre le dopage demeure un sujet de santé publique. Moins nombreux, ces contrôles bénéficient néanmoins du travail de renseignement et de la mise en œuvre des enquêtes antidopage. Après les Jeux de Paris, l’objectif est de pérenniser les efforts réalisés pour cette catégorie de sportifs qui reste significative au sein de la population française.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### OBJECTIF DPT-2026 Favoriser les conditions d'insertion professionnelle des détenus
 
@@ -578,7 +561,6 @@ Fréquence : annuelle
 Depuis la fin de la période de crise sanitaire, l’activité des enseignants affectés en milieu pénitentiaire tend à reprendre un rythme et une organisation plus ordinaires. Dans ce contexte, et malgré l’augmentation de la population carcérale, la stabilité du sous-indicateur 3 montre la volonté du ministère de l’Éducation nationale et de la Jeunesse de soutenir la réponse aux besoins des personnes détenues à travers l’octroi de moyens supplémentaires. Le sous-indicateur 1 correspond à la refonte de ce sous-indicateur en distinguant les activités rémunérées, suivies par l’ATIGIP, des autres activités d’enseignement ou de formation. Dans les faits, les personnes détenues bénéficiant d’une formation générale sont toutes accompagnées par un enseignant de l’Éducation nationale, il se confond donc avec le sous-indicateur 2 pour les années à venir.
 
 <!-- p. 27 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 27 -->
 
 Pour le sous-indicateur 2, l’augmentation traduit la dynamique portée par la direction de l’administration pénitentiaire en lien avec les unités pédagogiques régionales pour augmenter la taille des groupes accueillis, le nombre de sessions de cours qualifiants et les facilités d’accès à de nouveaux espaces de cours ou de formation, notamment ceux dédiés aux formations professionnelles.
 
@@ -629,7 +611,6 @@ Les cibles ont été fixées en cohérence avec celles du Programme national de 
 - Améliorer la connaissance sur les dangers liés au tabac et les interventions pertinentes.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Après une baisse d’une ampleur inédite en France de la prévalence tabagique entre 2016 et 2019, celle-ci s’est stabilisée depuis, à un niveau important puisqu’environ 1 français sur 4 continue à fumer quotidiennement. Il reste aussi une préoccupation forte sur les catégories socioprofessionnelles les plus défavorisées (chômeurs, populations précaires, populations à faibles revenus, population sans diplôme, etc.) dont la prévalence augmente assez nettement avec un creusement des écarts de 13 points entre le tiers de la population ayant les revenus les plus bas et le tiers ayant les revenus les plus élevés. Concernant les prévalences du tabagisme quotidien selon le sexe, une baisse de la prévalence est observée depuis 2016 avec un écart qui diminue entre les hommes et les femmes : 7 points d’écart en 2016 (33 % chez les hommes et 26 % chez les femmes) et en 2022, 5.7 points d’écart (27,4 % chez les hommes et 21,7 % chez les femmes).
 
@@ -640,7 +621,6 @@ Chez les jeunes de 17 ans, la prévalence du tabagisme a baissé significativeme
 # AXE 3 : Renforcer la sécurité, la tranquillité publique et l’application de la loi
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Objectifs concourant à la politique transversale de cet axe
 
@@ -688,7 +668,6 @@ Aussi, les mesures alternatives qualitatives sont en hausse significative. Cette
 Le poids dans les mesures alternatives des mesures dites « qualitatives » augmente fortement sous l’effet de la prise en compte des avertissements pénaux probatoires mais également d’autres mesures qualitatives dont le panel s’est fortement développé ces dernières années (stages de prévention ou de sensibilisation, transactions, interdictions diverses, convention judiciaire, contribution citoyenne, …). Leur part devient de plus en plus importante dans les alternatives aux poursuites et ainsi d’un recours accru aux compositions pénales (+11 000 en 2023). A titre d’exemple de la montée en puissance de certaines mesures récentes, les différentes mesures d’interdictions mises en place globalement depuis 2021 tels que les interdictions de paraître, de contact avec la victime, de résider ou de paraître au domicile de résidence du couple, de contact entre coauteurs ou complices sont en forte augmentation avec 4 800 mesures en 2023 contre 96 en 2021 ou encore 1 048 en 2022. Face aux difficultés d’écoulement des affaires pénales et dans une volonté de répondre de façon adaptée à la gravité des faits dans des délais raisonnables, les mesures alternatives restent la variable d’ajustement idéale pour apporter une réponse pénale à des faites de moindre gravité, sans surcharger l’audiencement des tribunaux.
 
 <!-- p. 31 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 31 -->
 
 Dès lors, il parait cohérent d’envisager une forte progression de la part des alternatives, et parmi elles des mesures les plus qualitatives dans la période 2024-2027 en conformité avec la trajectoire affichée.
 
@@ -727,7 +706,6 @@ En ce qui concerne le nombre de tués parmi les jeunes conducteurs (moins de 2 a
 En 2023, 3 398 personnes sont décédées sur les routes de France métropolitaine et d’outre-mer. Ce bilan est inférieur de -4,3 % par rapport à 2022 et de -2,9 % par rapport à 2019, année de référence sur la décennie 2020-
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Annexe au projet de loi de finances : Document de politique transversale -->
 
 \2030. La France a signé les déclarations européennes de La Valette en 2017 et de Stockholm en 2020. Ainsi, elle s’est engagée à long terme dans la « vision zéro » (zéro tués et blessés graves en 2050) et a repris à son compte l’objectif en sécurité routière de l’ONU de réduire de moitié la mortalité routière et le nombre de blessés graves pour la décennie d’action 2020-2030 (par rapport au résultat 2019).
 
@@ -776,7 +754,6 @@ La gendarmerie nationale :
 - augmente le nombre de dépistages de produits stupéfiants en ciblant les lieux et les périodes correspondant aux comportements à risques. Une attention particulière sera portée sur les jeunes conducteurs. En outre, dans le cadre d’une instruction ministérielle, les doubles dépistages (stupéfiants et alcoolémie) sont renforcés à compter de 2024 afin de lutter contre le phénomène de polyconsommation.
 
 <!-- p. 33 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 33 -->
 
 ### INDICATEUR P152-2215-2215
 
@@ -823,7 +800,6 @@ La gendarmerie nationale :
 - maintient un niveau élevé de dépistages de l’alcoolémie en ciblant les lieux et les périodes correspondant aux comportements à risques. Des opérations de sécurité routière sont ainsi menées dans les zones accidentogènes, en fonction des pics de fréquentation, autour des établissements de nuit, des zones touristiques, et des périodes de fête en fonction des analyses réalisées au niveau local par les commandants d’unité. En outre, dans le cadre d’une instruction ministérielle, les doubles dépistages (stupéfiants et alcoolémie) sont renforcés à compter de 2024 afin de lutter contre le phénomène de polyconsommation.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### OBJECTIF DPT-2029 lutter contre la grande fraude douanière et la criminalité organisée
 
@@ -882,7 +858,6 @@ Afin d’améliorer la lutte contre les filières, la gendarmerie nationale :
 - assure au niveau européen le co-pilotage de la priorité criminalité environnementale du cycle EMPACT 2022-2025 et contribue au projet d’analyse criminalité environnementale.
 
 <!-- p. 35 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 35 -->
 
 Afin de renforcer la lutte contre les stupéfiants, elle :
 
@@ -939,7 +914,6 @@ Mode de calcul :
 - Indicateur 2.2.1 : « Nombre de personnes mises en cause pour trafic ou revente de produits stupéfiants » : nombre de personnes mises en cause enregistrées pour les index 55 et 56 pour l’année N (stupéfiants) ;
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - Indicateur 2.2.2 : « Nombre de procédures en matière d’aide à l’entrée, à la circulation et au séjour irrégulier d’un étranger » : nombre de procédures enregistrées pour l’index 70 pour l’année N (immigration clandestine) ;
 
@@ -962,7 +936,6 @@ Pour maintenir à la hausse le nombre de procédures réalisées à l’encontre
 # AXE 4 : Exercer une coordination des actions nationales et internationales
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Objectifs concourant à la politique transversale de cet axe
 
@@ -1003,7 +976,6 @@ En 2025, la part des versements du FED pour la stabilité internationale et la r
 #### Sous-indicateur 3 : « Part des versements du FED sur l’adaptation et l’atténuation face au changement climatique (marqueurs de Rio) »
 
 <!-- p. 39 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 39 -->
 
 En 2025, la part des versements du FED pour l’adaptation et l’atténuation face au changement climatique (marqueurs de Rio) devrait s’élever à 11,57 %, la cible étant stable par rapport à celle pour 2024 (11,93 %).
 
@@ -1024,7 +996,6 @@ En 2025, la part des versements du FED pour la santé devrait s’élever à 7,4
 # Présentation des crédits par programme
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P105 – Action de la France en Europe et dans le monde
 
@@ -1053,7 +1024,6 @@ Plusieurs services de la direction générale des Affaires politiques et de séc
 La sous-direction TCO est spécifiquement chargée du suivi des négociations et de l’élaboration des positions françaises sur le sujet « drogues » dans les enceintes internationales formelles (Union européenne, ONU/ Commission des Stupéfiants des Nations Unies, Organisation pour la Sécurité et la Coopération en Europe – OSCE, G7) et informelles (Groupe de Dublin réunissant les bailleurs internationaux en matière de lutte contre les drogues, dialogues régionaux), ainsi que du suivi de certains aspects opérationnels de la lutte contre le trafic de drogues et de précurseurs chimiques. Elle conduit parallèlement des dialogues politiques bilatéraux ou multilatéraux avec ses principaux partenaires sur la question des drogues. Elle mène ces activités sous couvert d’une coordination interministérielle étroite sur le sujet, notamment avec la Mission Interministérielle de Lutte contre les Drogues et les Conduites Addictives (MILDECA). En 2023, la sous-direction de la lutte contre le terrorisme et la criminalité organisée (ASD/TCO) a participé aux réunions du Groupe horizontal drogues qui ont notamment permis l’adoption de la révision du mandat de l’Observatoire européen des drogues et des toxicomanies (OEDT), devenu Agence de l’Union européenne sur les drogues (EUDA) depuis juillet 2024. ASD/TCO était en première ligne s’agissant de la préparation et de la participation aux dialogues entre l’Union européenne et les pays tiers. Dans le cadre de l’élaboration du plan national de lutte contre le trafic de stupéfiants de l’Office antistupéfiants (OFAST), ASD/TCO a piloté une mesure d’intensification de la coopération internationale (bilatérale et multilatérale)
 
 <!-- p. 43 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 43 -->
 
 avec les zones de production, de transit ou de rebond de produits stupéfiants à destination de l’Union européenne et de la France. ASD/TCO a également contribué à deux autres mesures du plan :
 
@@ -1080,7 +1050,6 @@ Par ailleurs, plusieurs pistes d’appui ont été définies pour répondre aux 
 Les travaux de la coalition mondiale contre les drogues de synthèse se sont poursuivis. ASD/TCO, en lien avec la MILDECA, anime et coordonne l’action interministérielle. La problématique tend à être abordée dans de nombreuses instances multilatérales et régionales, amenant la France à se positionner et faire valoriser ses actions en matière de prévention et de lutte contre les drogues de synthèse. La coalition se traduit par des réunions mensuelles et se poursuit au premier semestre 2024 par l’identification et l’identification de bonnes pratiques et le partage d’expériences entre les membres. ASD/TCO animera en interministériel avec la MILDECA à partir de l’automne 2024 les suites opérationnelles de la coalition, l’élaboration du rapport annuel et la mise en œuvre de certaines recommandations issues des travaux mensuels de la coalition.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Annexe au projet de loi de finances : Document de politique transversale -->
 
 II - Au sein de la direction des Nations Unies, des organisations internationales, des droits de l’Homme et de la francophonie (NUOI), la sous-direction des affaires politiques (NUOI/P) veille à la cohérence et à la coordination de la politique mondiale de lutte contre la drogue dans les enceintes onusiennes
 
@@ -1101,7 +1070,6 @@ Le réseau de coopérants, experts techniques internationaux de la police nation
 A cette coopération multizone s’ajoute un programme bilatéral dédié sur la Caraïbe qui permet d’organiser six ateliers et séminaires annuels au profit de 11 pays de la région (conformément au programme ALCORCA d’aide à la lutte contre le crime organisé dans la région des Caraïbes). Au total, le budget consacré par la DCSD s’élève à près de 400 000 €.
 
 <!-- p. 45 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 45 -->
 
 Dans la zone Afrique sub-saharienne, la DCSD maintient l’effort dans l’appui aux Forces de Sécurité Intérieures (FSI) des partenaires africains. La lutte contre les trafics, notamment de stupéfiants, est un segment sur lequel la coopération structurelle investit notamment sur le Golfe de Guinée, impacté par les arrivées de stupéfiants par le vecteur maritime (Mauritanie, Sénégal, Bénin, Guinée, Côte d’Ivoire), ainsi qu’au Nigéria et à Madagascar.
 
@@ -1124,7 +1092,6 @@ Dans la zone Amériques, deux projets sont spécifiquement consacrés à la lutt
 Enfin, dans la zone Afrique du Nord et Moyen-Orient, les pays bénéficiaires de missions d’expertise sont le Maroc, l’Égypte, la Jordanie, le Liban ainsi que l’Irak. Dans l’Indopacifique, les pays bénéficiaires sont l’Indonésie, le Cambodge, la Papouasie Nouvelle Guinée, le Sri-Lanka, et l’Australie.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### ACTIONS SUR LESQUELLES LES CRÉDITS SONT IMPUTES
 
@@ -1155,7 +1122,6 @@ La mise en œuvre des crédits sur le programme 105 concourant à la politique e
 #### Sur l’action 2 « Coopération bilatérale ».
 
 <!-- p. 47 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 47 -->
 
 A partir de 2022, les actions de lutte contre le trafic des stupéfiants menées par la Direction de la Coopération de Sécurité et de Défense (DCSD) sont prises en charge sur le programme 105. Les crédits initialement alloués au P209 ont désormais été entièrement transférés au sein du MEAE.
 
@@ -1176,7 +1142,6 @@ Ce programme d’une durée de quatre ans s’élève à un montant de total de 
 - Programme CZZ256501 portée par SOLTHIS visant à renforcer les droits et la santé sexuels et reproductifs, dont le VIH/Sida, en Afrique de l’Ouest (Côte d’Ivoire, Guinée, Mali et Sierra Léone) (phase n° 2) : Le projet « CAPacités » vise à améliorer la couverture des besoins en matière de VIH/Sida et de droits et santé sexuels et reproductifs au Mali, en Côte d’Ivoire, en Guinée et en Sierra Leone. Plus précisément, ce projet ambitionne de renforcer l’autonomisation et le pouvoir de décision des jeunes et adolescents, notamment ceux en situation de vulnérabilité, en Côte d’Ivoire, ainsi que leur accès à des services et interventions de qualité et adaptés en matière de santé sexuelle et reproductive. Il propose également d’améliorer le continuum d’offre de services VIH/Sida pour permettre un dépistage différencié via les autodiagnostics et une prise en charge adaptée des patients au Mali, en Sierra Léone et en Guinée. Enfin, il permet de renforcer les compétences de l’OSC Solthis afin de maximiser l’impact global de ses interventions.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le projet « CAPacités » a bénéficié d’une subvention de 3 M€ sur la période 2019–2021. Une subvention de 3,5 M€, soit 65 % du montant total de la tranche 2, a été accordée par le Comité ONG de l’AFD du 17 mai 2022 pour une période de 3 ans. Pour autant, il n’y a pas encore eu de décaissements en 2023, une situation amenée à évoluer à partir de 2024.
 
@@ -1199,7 +1164,6 @@ Pour le cycle de subventions 2020-2022 du Fonds mondial, ce sont plus de 6,4 Mds
 La contribution française au Fonds mondial sur 2020-2022, qui a représenté 10,2 % des financements totaux mobilisés sur le cycle (1,429 Mds USD sur 14 Mds USD), permet de valoriser une contribution moyenne en faveur de ces actions à hauteur de 10,23 M USD par an (incluant en plus des crédits versés au FMSTP et les crédits mis en œuvre au titre de L’Initiative). Sur le seul plan des versements budgétaires du MEAE au FMSTP, le montant valorisable au titre de la contribution française estimé sur cette politique transversale en 2023 est de 10,6 M€[1].
 
 <!-- p. 49 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 49 -->
 
 Pour le cycle de subventions 2023-2025 du Fonds mondial, la France a engagé 1,596 Mds EUR pour financer le Fonds mondial soit une hausse de 23 % par rapport au cycle précédent, dont 1,277 Mds € à verser directement au Fonds mondial (et 319 M€ alloués à L’Initiative). La reconstitution de ressources du Fonds a permis de mobiliser 15,67 Mds USD, soit une contribution française maintenue à 10,2 % du cycle 2023-2025 (incluant L’Initiative).
 
@@ -1218,7 +1182,6 @@ Dans le monde, environ 16 millions de personnes s’injectent des drogues et 3 m
 La situation est encore plus difficile pour les jeunes usagers de drogues et les femmes, qui présentent des facteurs de vulnérabilité multiples et sont sous-représentés dans les services de réduction des risques mais également de prévention, de dépistage et de traitement du VIH. L’Initiative inscrit son action selon une approche de réduction des risques adaptée aux besoins spécifiques des différents publics usagers de drogues. Fondée sur la justice et les droits humains, la réduction des risques se concentre sur le changement positif et le travail avec les personnes sans jugement, coercition, discrimination ou conditionnement d’un soutien à l’arrêt préalable de la consommation de drogues. L’Initiative soutient des projets qui visent à réduire au minimum les effets néfastes, sur les plans sanitaire, social et juridique, associés à la consommation de drogues, aux politiques et à la législation en matière de drogues tout en offrant des services complets d’accès aux soins, aux traitements y compris de substitution aux opiacés, à la prévention et aux droits.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Dans ce contexte et selon l’approche de réduction des risques, L’Initiative finance des projets de long-terme et des structures qui s’attachent à prendre en charge ces populations dans toute leur diversité et spécificité, à favoriser leur reconnaissance et empowerment et à répondre aux défis des nouveaux modes de consommation, telles que les drogues inhalées (crack, héroïne), notamment en Afrique de l’Ouest, ou encore les drogues de synthèse, très utilisées chez les jeunes en Asie du Sud-Est.
 
@@ -1235,7 +1198,6 @@ En 2023, 15,2 M€ valorisés sur le programme 209 ont été alloués (montants 
 Compte tenu de la mise en œuvre de projets sur plusieurs années et de leur engagement préalable par le comité de pilotage du programme, il est difficile d’estimer à ce stade les engagements qui seront réalisés pour les interventions auprès des populations usagères de drogues sur la deuxième moitié de 2024 et sur l’année 2025. Sont ainsi proposés pour 2024 et 2025 des projections d’engagements en intégrant un coefficient multiplicateur indexé sur la trajectoire budgétaire des engagements de l’Initiative.
 
 <!-- p. 51 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 51 -->
 
 Enfin, la contribution versée à l’ONUDC (L’Office des Nations unies contre la drogue et le crime) a été transférée du programme 209 au programme 105 en 2021 dans un souci de mise en cohérence des ressources allouées à la prévention des menaces transversales.
 
@@ -1264,7 +1226,6 @@ Les principales activités de la MILDECA sont les suivantes :
 #### 1. La coordination de l’action des pouvoirs publics
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Annexe au projet de loi de finances : Document de politique transversale -->
 
 La coordination interministérielle consiste en la préparation concertée d’une stratégie gouvernementale, formalisée depuis mars 2023 dans la stratégie interministérielle de mobilisation contre les conduites addictives 2023-2027. Elle comprend également l’animation de travaux interministériels et la conception d’outils communs d’information, de communication, de connaissance scientifique et de formation nécessaires à la conduite des actions des ministères.
 
@@ -1283,7 +1244,6 @@ La politique mise en œuvre vise à promouvoir la prévention par une parole pub
 Les conditions pour qu’une telle parole publique puisse trouver sa traduction sous forme d’une communication gouvernementale privilégiant la protection des individus, abordant les risques mais aussi sur les dispositifs d’aide, sont présentées dans la stratégie gouvernementale. L’accent est mis sur un renforcement de la prévention des conduites addictives en tenant compte de l’âge, des lieux de vie et des fragilités des populations. En lien étroit avec les ministères chargés de la santé et de l’Éducation nationale, afin de retarder l’âge des premières consommations, des actions sont conduites en faveur des enfants dès le plus jeune âge, des adolescents et de leurs familles, sur la base de programmes dont l’efficacité a été reconnue (en particulier, programmes de renforcement des compétences psycho-sociales ainsi que des compétences parentales). Le développement de la prévention des conduites addictives en milieu professionnel est également poursuivi, avec le déploiement depuis l’automne 2021 de la démarche ESPER, « Les Entreprises et les Services Publics s’Engagent Résolument ». Dans la mesure où la protection des jeunes implique aussi la constitution d’un environnement protecteur, limitant l’accès aux produits psychoactifs, le respect de l’interdit de vente de tabac, d’alcool et de jeux d’argent aux mineurs est un point de vigilance particulier. La MILDECA a accompagné entre 2022 et 2024 une expérimentation dans quatre régions, en lien étroit avec les préfectures concernées, pour changer la donne localement en matière de respect de l’interdiction de vente aux mineurs d’alcool, de tabac, de jeux d’argent et de hasard et de protoxyde d’azote. Sur la base de ces expérimentations, elle a travaillé en concertation avec le ministère de l’intérieur et de la justice pour préparer un protocole interministériel de contrôle de l’interdiction de vente aux mineurs des boissons alcoolisées, tel que prévu dans la stratégie interministérielle de mobilisation contre les conduites addictives 2023-2027 ; ce dernier a été signé en juillet 2024 par le secrétaire général du ministère de l’intérieur, le directeur général de la police nationale, le directeur général de la gendarmerie nationale, le préfet de police et le président de la MILDECA. S’agissant du repérage, de l’accompagnement et des prises en charge des consommations ou des addictions, la stratégie interministérielle, en lien avec le ministère chargé de la santé, prévoit d’améliorer l’organisation territoriale, la coordination des interventions et la qualité des pratiques, en particulier s’agissant des professionnels de santé de premier recours, du secteur médico-social et des services hospitaliers, ainsi qu’en adaptant ces pratiques aux situations des personnes les plus vulnérables socialement ou du fait de leur handicap.
 
 <!-- p. 53 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 53 -->
 
 #### 4. La poursuite de l’action internationale
 
@@ -1302,7 +1262,6 @@ Les priorités définies au niveau national sont relayées au niveau territorial
 Les orientations de la stratégie interministérielle de mobilisation contre les conduites addictives 2023-2027 sont appelées ont été déclinées en 2023-2024 dans le cadre de feuilles de route régionales et de plans d’action départementaux, élaborés par les préfectures, en lien avec les partenaires institutionnels territoriaux (agences régionales de santé, rectorats, procureurs, collectivités locales) et en fonction des spécificités locales. Il s’agit en particulier de prévenir les conduites addictives dès le plus jeune âge, par un renforcement des compétences psycho-sociales des enfants et l’aide à la parentalité ; de favoriser le repérage précoce, l’accompagnement et, le cas échéant, l’orientation des personnes ayant des consommations à risque de substances psychoactives ; de mieux accompagner la vie nocturne festive ; de faire respecter les interdits protecteurs tels que l’interdiction de vente aux mineurs de l’alcool, du tabac et des jeux d’argent ; d’assurer la sécurité au quotidien dans tous les quartiers. Pour faciliter la mise en œuvre de ces politiques locales, sont mis à disposition des préfectures des outils opérationnels, des référentiels, des exemples d’actions efficientes, ainsi que tout type de ressources utiles à une mise en œuvre harmonisée sur l’ensemble du territoire.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Annexe au projet de loi de finances : Document de politique transversale -->
 
 La MILDECA poursuit par ailleurs le soutien à la conception et à la mise en œuvre de projets locaux portés par des collectivités locales. Au niveau national, depuis 2018, la MILDECA a conventionné avec 81 communes ou intercommunalités sélectionnées dans le cadre d’un appel à projets national annuel. Ces 81 projets représentent un total de 8 828 368 € de subventions (de 4 000 € à 280 000 € par projet), issus du fonds de concours drogues. Ainsi ce sont plus de 8 millions d’habitants qui ont été ou sont concernés par ces projets en métropole et en outre-mer. Les communes et intercommunalités retenues sont de tailles diverses et constituent des environnements tant urbains que ruraux. En 2024, l’appel à projet à l’attention des communes et intercommunalités a porté sur la prévention de la participation des jeunes aux trafics de stupéfiants. Cette réalité touche nombre de territoires et l’appel à projet doit permettre de construire, en partenariat étroit avec les acteurs institutionnels et associatifs, une réponse locale en s’appuyant sur l’expérimentation LIMIT’S menée à Lille, Loos et Sarcelles entre 2020 et 2023.
 
@@ -1325,7 +1284,6 @@ PRÉSENTATION DU PROGRAMME CONCOURANT À LA POLITIQUE TRANSVERSALE
 Placé sous l’autorité du chef d’état-major des Armées (CEMA), le programme 178 « Préparation et emploi des forces » recouvre l’ensemble des ressources nécessaires à l’emploi opérationnel et à la préparation des forces – armées, directions et services – tels que définis par les contrats opérationnels déclinés des ambitions de la revue stratégique de défense et de sécurité nationale et de la loi de programmation militaire.
 
 <!-- p. 55 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 55 -->
 
 MANIÈRE DONT LE PROGRAMME PARTICIPE À LA POLITIQUE TRANSVERSALE
 
@@ -1368,7 +1326,6 @@ Après une année 2022 importante en terme de saisies réalisées par la Marine 
 La stratégie interministérielle de mobilisation contre les conduites addictives 2023-2027 reprend parmi ses orientations stratégiques celle visant à engager les entreprises et les services publics dans la prévention des conduites addictives en milieu professionnel.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le Service de santé des armées (SSA) réalise des actions pédagogiques au profit des armées et de son personnel lors de la formation initiale et continue, des actions préventives ainsi que des actions de dépistage et des projets de recherche.
 
@@ -1400,7 +1357,6 @@ Cette thématique fait l’objet d’une activité de recherche dans le service 
 - enquête nouvelle génération (ENG) portant sur la santé perçue et les besoins en matière de prévention exprimés par les militaires d’active, leurs familles et les retraités militaires qui a fait l’objet d’un rapport diffusé en 2021 et dont les données sont encore non valorisées à ce jour. Deux rapports thématiques sur la santé mentale, incluant l’usage d’alcool à risque, ont été produits fin 2022 ;
 
 <!-- p. 57 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 57 -->
 
 - étude sur l’état psychologique et la consommation d’alcool chez les gendarmes en postes isolés en Guyane, en collaboration avec la direction interarmées du service de santé de Guyane. Le recueil de données a eu lieu fin 2023 et un rapport d’étude est prévu pour fin 2024.
 
@@ -1429,7 +1385,6 @@ Cette communauté d’acteurs en promotion de la santé vise à créer une dynam
 #### 3. Participation à des programmes nationaux de réduction des conduites addictives
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le SSA participe également à des programmes nationaux pilotés par SPF tels que :
 
@@ -1462,7 +1417,6 @@ Les professionnels de santé du SSA bénéficient d’une formation au dépistag
 Le CESPA contribue à l’enseignement dans ce domaine à travers deux formations :
 
 <!-- p. 59 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 59 -->
 
 - comment accompagner vos patients vers un changement de comportement favorable à leur santé ?
 
@@ -1497,7 +1451,6 @@ Les dépenses du SSA sont imputées sur cette action. L’augmentation des dépe
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le programme 147 « Politique de la ville » de la mission « Cohésion des territoires » est chargé d’assurer l’égalité entre les territoires, de réduire les écarts de développement entre les quartiers défavorisés et leurs unités urbaines et d’améliorer les conditions de vie de leurs habitants.
 
@@ -1524,7 +1477,6 @@ Le programme « Ville Vie Vacances » (VVV) contribue à la prévention de l’e
 Ce programme qui concerne toutes les périodes de vacances scolaires (dont les vacances d’été pour environ la moitié des actions soutenues) s’adresse prioritairement aux enfants et jeunes, filles et garçons, âgés de 11 à 18 ans et habitant les QPV. Il concourt également à la prévention de la délinquance et participe de ce fait à la préservation de la tranquillité dans l’espace public. Il comprend notamment des actions non spécifiques régulièrement menées pendant les vacances scolaires par les clubs de prévention, les centres de loisirs et de jeunes de la police nationale ou encore par la protection judiciaire de la jeunesse, en charge d’un public jeune fragilisé, en difficulté d’insertion ou en décrochage scolaire et qui contribuent à prévenir toute conduite à risque des jeunes.
 
 <!-- p. 61 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 61 -->
 
 En 2023, les crédits de ce programme sur les thématiques de ce DPT ont représenté 986 565 €.
 
@@ -1541,7 +1493,6 @@ La gestion urbaine de proximité (GUP) contribue à l’effort de lutte contre l
 Au niveau local, le pilotage relève des préfets qui s’appuient, en fonction des territoires concernés, sur les préfets délégués pour l’égalité des chances ou les sous-préfets chargés de la politique de la ville, sur les services de l’État concernés, sur les délégués du préfet et sur le tissu associatif renforcé par le dispositif des adultes-relais, moteur de la médiation sociale dans les quartiers prioritaires.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P140 – Enseignement scolaire public du premier degré
 
@@ -1568,7 +1519,6 @@ Le programme 140 « Enseignement scolaire public du premier degré » regroupe l
 C’est notamment dans le cadre de l’enseignement des sciences ou de l’éducation physique et sportive que la prévention des conduites addictives s’insère le plus facilement. Elle s’appuie également sur les enseignements interdisciplinaires et projets pédagogiques et éducatifs mobilisant d’autres domaines, tels que la littérature, les arts visuels, l’enseignement moral et civique. Les enseignants peuvent également prévenir les conduites addictives en s’appuyant sur des situations quotidiennes de la vie de la classe ou dans le cadre de séquences spécifiquement consacrées à ces questions. Ils ont par ailleurs une grande latitude d’action quant aux choix des supports pédagogiques.
 
 <!-- p. 63 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 63 -->
 
 Le développement des CPS chez les enfants s’enrichit dorénavant d’une forte dimension pédagogique et s’ancre dans les pratiques de classe, en articulation avec les objectifs disciplinaires (sciences, langage, arts, éducation morale et civique…). Dans plus de 1 000 écoles du premier degré, ces compétences ont pu se développer dans le cadre de l’expérimentation de cours d’empathie, qui seront généralisés à la rentrée 2024.
 
@@ -1591,7 +1541,6 @@ Dans le second degré, les addictions et la lutte contre les conduites addictive
 Comme pour les enfants, le développement des CPS chez les jeunes s’enrichit d’une forte dimension pédagogique et s’ancre dans les pratiques de classe, en articulation avec les objectifs disciplinaires. Les enseignants sont formés de la même manière qu’au sein du premier degré de l’enseignement : présentation des orientations nationales sur le sujet, travail sur les représentations des sujets de drogue ou encore liens entre prévention et programmes scolaires figurent ainsi dans les programmes de formation.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P230 – Vie de l'élève
 
@@ -1624,7 +1573,6 @@ Des acteurs externes au système éducatif concourent aussi à la réalisation d
 Les associations partenaires de l’école proposent également des activités éducatives complémentaires aux enseignements dans le respect des projets d’établissement et menées en co-animation avec les équipes éducatives.
 
 <!-- p. 65 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 65 -->
 
 L’agrément du ministère de l’éducation nationale et de la jeunesse (MENJ) garantit que l’association respecte les principes de l’enseignement public. Plusieurs agréments nationaux ou académiques ont été délivrés à des structures telles que l’association Addictions France et la Fédération Addiction qui soutiennent des programmes de développement des compétences psychosociales à destination des élèves : Good Behavior Game (GBG) au primaire, Unplugged en collèges, Tabado en lycées. En outre, le sport scolaire contribue à favoriser le développement personnel de l’élève, l’apprentissage de la responsabilité et de la vie collective.
 
@@ -1649,7 +1597,6 @@ L’originalité de l’enseignement technique agricole réside, outre sa missio
 CONTRIBUTION DU PROGRAMME À LA POLITIQUE
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Annexe au projet de loi de finances : Document de politique transversale -->
 
 L’insertion sociale, si elle doit permettre à chacun d’appréhender les conditions de vie en société, doit intégrer les dimensions de prévention dans les domaines de la santé et des conduites addictives. La politique de prévention des conduites addictives menée par le ministère chargé de l’agriculture s’inscrit dans le cadre de la politique gouvernementale de promotion de la santé en milieu scolaire, de la stratégie nationale de santé et du plan national de mobilisation contre les addictions 2023-2027 porté par la Mission interministérielle de lutte contre les drogues et les conduites addictives (MILDECA).
 
@@ -1672,7 +1619,6 @@ Par ailleurs, la DGER a mis en place deux réseaux d’acteurs de prévention da
 Le programme de prévention propre à l’enseignement agricole a été étendu avec l’appui de la MILDECA et de Santé Publique France. Initié en 2016, ce programme porte notamment sur le développement des compétences psychosociales et fait l’objet d’une recherche-action depuis la rentrée scolaire 2021, dans le cadre du dispositif national d’appui de la DGER. Une convention signée fin 2022 entre la DGER et la MILDECA finance un programme destiné à combattre les conduites addictives en milieu professionnel avec une participation financière annuelle de 50 000 €. Un appel à projet « Prévenir les conduites addictives en milieu professionnel » a été lancé par la DGER en mars 2024, co-construit avec la MILDECA. Il prévoit d’accompagner sur 2 ans 6 établissements d’enseignement agricole dans la mise en œuvre de projets pédagogiques et éducatifs dès la rentrée 2024. L’appel à projets prévoit d’engager les apprenants, les équipes, les exploitations, les ateliers technologiques et les maîtres de stage et d’apprentissage, dans une démarche de culture de la prévention des conduites addictives en milieu professionnel. La moitié de ce programme est comptabilisé pour le présent DPT.
 
 <!-- p. 67 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 67 -->
 
 ÉVALUATION DES CRÉDITS CONSACRÉS À LA POLITIQUE TRANSVERSALE
 
@@ -1701,7 +1647,6 @@ La mission de la DGDDI en matière de lutte contre la fraude consiste à protég
 La douane assure le contrôle des flux de marchandises et d’argent liquide à l’entrée et à la sortie du territoire national, ainsi qu’à l’occasion de leur circulation à l’intérieur de nos frontières. Ce positionnement permet aux services douaniers d’intercepter les marchandises et les flux financiers illicites en amont de leur dispersion sur les marchés national et européen. À ce titre, la douane participe à la politique transversale de lutte contre les drogues et les conduites addictives.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Dans cette perspective, les services douaniers s’adaptent continuellement à l’évolution des méthodes employées par les organisations criminelles, qu’il s’agisse de l’apparition de produits stupéfiants ou de l’évolution des modes d’acheminement, tel que le fractionnement des envois lies aux facilités offertes par le développement du fret express qui suit l’évolution du commerce en ligne.
 
@@ -1726,7 +1671,6 @@ La douane s’est également pleinement engagée dans la lutte contre la grande 
 Ainsi, la quasi-totalité des constatations douanières sont ensuite traitées dans un cadre judiciaire, en flagrance dans un premier temps puis en enquête préliminaire ou dans le cadre d’une commission rogatoire avec saisine d’un juge d’instruction pour les dossiers les plus importants.
 
 <!-- p. 69 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 69 -->
 
 De ce fait, l’action de la douane en matière de stupéfiants s’inscrit pleinement dans le cadre interministériel du plan national de lutte contre les stupéfiants, dont l’Office anti-stupéfiants est le chef de file.
 
@@ -1753,7 +1697,6 @@ Les vecteurs de l’aérien et de la plaisance maritime demeurent importants com
 Le trafic de cannabis est un invariant de la politique du trafic de stupéfiants en France. Le cannabis reste la drogue la plus consommée en France et en Europe. Selon l’Observatoire français des drogues et des tendances addictives, le marché européen du cannabis est estimé à 9,3 Md€. En 2023, la douane a intercepté presque 70 tonnes de cannabis, réparties principalement entre résine (39,67 %) et herbe (40,06 %). Les 20 % restants correspondent du pollen de cannabis.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Annexe au projet de loi de finances : Document de politique transversale -->
 
 En dépit de la montée de vecteurs concurrents (fret postal et express, notamment), les convois routiers restent le vecteur privilégié d’acheminement du cannabis. Ainsi, la majorité du cannabis saisi en France par la Douane l’est sur le vecteur terrestre.
 
@@ -1786,7 +1729,6 @@ En 2023, la DGDDI a saisi plus de 9 tonnes de drogues sur ce vecteur. Ces saisie
 Ces montants, issus principalement des interceptions en haute mer réalisées en coopération avec d’autres États, illustrent le savoir-faire et de l’expertise de la douane française en matière de renseignement maritime. Ainsi, 89 % des cibles inscrites par la France au MAOC-N le sont par la direction nationale du renseignement et des enquêtes douanières, centrale de renseignement de la douane.
 
 <!-- p. 71 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 71 -->
 
 #### 2. La lutte contre les trafics de tabacs
 
@@ -1807,7 +1749,6 @@ La stratégie LCB-FT de la DGDDI, initiée en 2015 et qui a connu des résultats
 - saisir les fonds et l’argent liquide en vue d’en obtenir la confiscation en justice ;
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - et renforcer la coopération avec les administrations partenaires françaises et étrangères.
 
@@ -1844,7 +1785,6 @@ La loi du 18 juillet 2023 a introduit au moins trois modifications majeures dans
 Enfin, il s’agira pour la douane de répondre aux exigences du Groupe d’actions financières (GAFI), formulées dans son rapport d’évaluation mutuelle de la France, rendu public en mai 2022. Cela impliquera plus particulièrement de renforcer le caractère dissuasif des sanctions douanières, ainsi que d’accroître les saisies d’argent liquide et de fonds en infraction afin d’en obtenir la confiscation en justice.
 
 <!-- p. 73 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 73 -->
 
 La nouvelle stratégie douanière anti-blanchiment poursuit l’objectif global de lutter contre le blanchiment de capitaux et le financement de la criminalité organisée et du terrorisme, en identifiant les organisations criminelles, et en les privant de leurs ressources et des bénéfices liés à leurs activités illégales.
 
@@ -1871,7 +1811,6 @@ S’agissant de la lutte contre les consommations à risque d’alcool, la dép�
 Des travaux interministériels ont permis l’élaboration en 2024 d’un protocole relatif au contrôle du respect de l’interdiction de vente d’alcool aux mineurs, réunissant le Secrétariat général du ministère de l’intérieur, la DGPN, la DGGN, la Préfecture de police et la DACG, sous l’égide de la MILDECA. Ces travaux s’inscrivent dans le prolongement de la stratégie interministérielle de mobilisation contre les conduites addictives 2023-2027, adoptée en mars 2023, qui prévoyait une mesure phare n° 3 « Faire respecter l’interdiction de vente aux mineurs par un dispositif de contrôle continu et dissuasif, formalisé par un protocole interministériel ».
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le protocole, signé en juillet 2024, vise à rappeler le cadre légal existant, à prévoir des actions de communication spécifiques et à inviter les forces de sécurité intérieure à renforcer leurs actions de recherche et de constatation des infractions ainsi que des contrôles des débitants, et ce afin d’améliorer le respect de cet interdit protecteur.
 
@@ -1888,7 +1827,6 @@ Le dispositif d’accompagnement individualisé renforcé (AIR) consiste à prop
 Le prévenu fait l’objet d’un suivi sanitaire et social, piloté par un coordonnateur (infirmier du CSAPA ou membre de l’association de suivi du contrôle judiciaire du ressort) qui assure avec lui des bilans réguliers. Cet accompagnement consiste également en des rencontres régulières de l’individu avec le procureur de la République ou un membre de son parquet en présence du coordonnateur et dans le cadre d’un entretien motivationnel. A la fin de la période de suivi et avant l’audience, un rapport conjoint est rédigé par le coordinateur et le procureur de la République, adressé au prévenu, et transmis à la juridiction lors de l’audience.
 
 <!-- p. 75 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 75 -->
 
 Ces dispositifs de prise en charge poursuivent des objectifs concordants de prévention de la récidive et de lutte contre les addictions visant à limiter in fine les coûts des prises en charge correspondantes par une diminution des conduites à risque.
 
@@ -1905,7 +1843,6 @@ En ce qui concerne les stupéfiants, sans remettre en cause le principe de l’i
 A cet égard, et dans le plus strict respect du principe d’absence d’instructions individuelles du ministre de la justice dans l’exercice de l’action publique, la circulaire de politique pénale du garde des Sceaux du 19 septembre 2012 rappelle que le ministre de la justice peut néanmoins donner des instructions de politique pénale spécialisées par domaine (dont celui des stupéfiants ou de la santé publique par exemple), par territoire (zone frontalière, délinquance de quartier, lutte contre les organisations criminelles dans telle région,.) ou par événement (grande manifestation, rave party,). Ce fut notamment le cas lors de la dernière circulaire de politique pénale générale du garde des Sceaux en date du 20 septembre 2022, laquelle appelle à une attention particulière sur certains contentieux dont le trafic de stupéfiants et la criminalité organisée de manière globale.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Concernant en particulier les usagers de stupéfiants non toxicodépendants, les parquets sont invités à privilégier les réponses pénales ayant des vertus pédagogiques satisfaisantes pour les usagers. Le recours aux stages de sensibilisation aux dangers de l’usage de stupéfiants, à l’injonction thérapeutique et à l’ordonnance pénale délictuelle est ainsi privilégié. Une réponse particulière est apportée aux mineurs consommateurs de produits stupéfiants, pour lesquels il est rappelé que la réponse de l’autorité judiciaire doit être guidée par la situation personnelle et familiale du mineur et viser à privilégier les aspects éducatifs et sanitaires.
 
@@ -1920,7 +1857,6 @@ La DACG a par ailleurs participé, en lien avec la MILDECA, au bilan du plan nat
 Une circulaire de politique pénale a été diffusée le 13 juillet 2016, relative à l’ouverture des premières salles de consommation à moindre risque (SCMR), renommées Haltes Soins Addictions (HSA). La DACG a participé activement au suivi du déploiement de ces dispositifs innovants, mis en place à Paris et Strasbourg, afin de sécuriser les propositions d’évolution de ces structures. L’expérimentation des HSA s’étant avérée positive, leur pérennisation a été actée par la loi n° 2021-1754 du 23 décembre 2021 de financement de la sécurité sociale pour 2022 jusqu’au 31 décembre 2025. On dénombrait en 2023, 21 330 personnes condamnées pour usage de stupéfiants par les juridictions correctionnelles de première instance (y compris juridictions pour mineurs), dont 74 % par ordonnance pénale et 9 % par comparution sur reconnaissance préalable de culpabilité (CRPC).
 
 <!-- p. 77 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 77 -->
 
 <!-- tableau id=p077-t153 pages=77 -->
 - **Titre** : S’ajoutent à ces condamnations, 5 160 personnes pour lesquelles une composition pénale a été mise en œuvre en 2023.
@@ -1948,7 +1884,6 @@ Le dispositif JIRS a été parachevé par la loi du 23 mars 2019 (précitée), c
 Afin d’approfondir ces orientations et d’améliorer encore l’efficacité de l’action judiciaire, le recours à de nouveaux outils a été encouragé, tels que les instances de coordination (stratégique) et les bureaux de liaison (opérationnels) composés de magistrats issus de différents tribunaux touchés par des problématiques criminelles communes, destinées à développer des échanges d’information et des stratégies judiciaires concertées. Le 24 avril 2017, la
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Annexe au projet de loi de finances : Document de politique transversale -->
 
 DACG a diffusé une dépêche détaillant les principes qui régissent leur création et leur fonctionnement. Plusieurs instances de coordination et bureaux de liaison, consacrés aux trafics de stupéfiants ont depuis été mis en œuvre.
 
@@ -1963,7 +1898,6 @@ La DACG participe par ailleurs activement au plan national de lutte contre les t
 S’agissant des initiatives en termes de coordination et de formation des acteurs, La délégation aux affaires européennes et internationales (DAEI) a organisé en janvier 2023, avec le soutien de la DACG et le soutien financier de la MILDECA, un séminaire dédié à la problématique des trafics de stupéfiants et des ports rassemblant les autorités judiciaires et policières de France, d’Espagne, d’Italie, des Pays Bas, d’Allemagne et de Belgique. Les 15 et 16 janvier 2020, la DACG avait également organisé un séminaire financé par la MILDECA, portant sur la lutte contre les trafics de stupéfiants par voie maritime. Cette rencontre, associant notamment les magistrats des JIRS et de Polynésie française ainsi que des préfets maritimes et le secrétariat général de la mer, a permis de dresser le panorama des trafics de stupéfiants exponentiels empruntant la voie maritime, de partager les pratiques des différents services et de réfléchir en commun à l’amélioration de l’échange d’informations entre les différentes administrations. Dans la continuité, la DACG a participé, à l’initiative du procureur général de Papeete en novembre 2022, à un séminaire international relatif à la coopération judiciaire en matière de lutte contre les trafics de stupéfiants dans la zone pacifique, en particulier via le vecteur maritime.
 
 <!-- p. 79 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 79 -->
 
 Cette initiative a été renouvelée l’année suivante sur la Cour d’appel de Nouméa, la DACG ayant pris part du 28 au 30 novembre 2023 au séminaire international de lutte contre les trafics de stupéfiants organisé par le procureur général de ladite Cour, à Nouméa.
 
@@ -1976,7 +1910,6 @@ Par ailleurs, le groupe de liaison anti-drogue (GLAD) franco-espagnol, inauguré
 S’agissant enfin des initiatives européennes, la DACG participe activement, aux côtés du ministère de l’intérieur, à la coalition européenne de lutte contre le crime organisé créée en fin d’année 2021 à l’initiative des Pays-Bas, sur le renforcement de la coopération en matière de criminalité organisée, et principalement dédiée au sujet de la lutte contre les trafics de stupéfiants et la problématique portuaire. Concernant le volet patrimonial de l’action contre les trafics de stupéfiants, il s’appuie notamment sur la loi du 9 juillet 2010 qui a :
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - étendu à l’infraction de trafic de stupéfiants (art. 222-37 du code pénal) la peine complémentaire de confiscation générale de tout ou partie du patrimoine, définie à l’article 131-21 alinéa 6 du code pénal ;
 
@@ -1997,7 +1930,6 @@ Parallèlement, la dépêche du 11 avril 2018 relative à l’amélioration du d
 Le tableau ci-dessous recense le nombre de personnes condamnées pour trafic de stupéfiants, selon l’infraction principale visée. En 2023, 40 700 personnes ont été condamnées pour trafic de stupéfiants.
 
 <!-- p. 81 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 81 -->
 
 <!-- tableau id=p081-t127 pages=81 -->
 | Condamnations pour trafic de stupéfiant, selon l’infraction principale | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
@@ -2035,7 +1967,6 @@ Sous l’autorité du garde des Sceaux, ministre de la Justice, et avec le conco
 En 2024, le budget annuel s’élève à 5 milliards d’euros, dont près de 1,7 milliards de crédits hors dépenses de personnel alloués au programme 107. Au 1er janvier 2024, la DAP compte 43 746 agents. Outre l’administration centrale, 185 établissements pénitentiaires et 103 services pénitentiaires d’insertion et de probation (SPIP) constituent les services déconcentrés, répartis en dix directions interrégionales ; elle compte également deux services à compétence nationale (service national du renseignement pénitentiaire - SNRP) et l’agence du travail d’intérêt général et de l’insertion professionnelle - ATIGIP), ainsi qu’une école de formation (École nationale d’administration pénitentiaire - ENAP).
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Au 1er janvier 2024, on dénombre 272 253 personnes placées sous main de justice (PPSMJ). Celles-ci sont soit écrouées et détenues (75 897 personnes), soit écrouées et non détenues (15 750 personnes en placement à l’extérieur non hébergé ou en détention à domicile sous surveillance électronique), soit suivies en milieu ouvert (183 649 personnes en mesures pré-sentencielles, post-sentencielles ou en mesures de sûreté suite à une condamnation). Elles comprennent également l’ensemble des mineurs et jeunes majeurs suivis par la Protection judiciaire de la jeunesse (136 938 jeunes suivis dont 732 mineurs détenus). Contribution à la politique transversale
 
@@ -2060,7 +1991,6 @@ L’administration pénitentiaire participe également à l’amélioration des 
 - La consommation d’alcool est faible avec 16 % de personnes détenues ayant consommé de l’alcool au cours de leur incarcération, dont seulement 4 % en ayant consommé plusieurs fois. Ceci s’explique évidemment en partie par la difficulté à se procurer de l’alcool en détention.
 
 <!-- p. 83 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 83 -->
 
 La DAP mène également une expérimentation d’une unité de réhabilitation pour usagers de drogues (URUD) en milieu carcéral, mise en service en juin 2017, au centre de détention de Neuvic (Corrèze) dont le but est de permettre aux personnes détenues souhaitant poursuivre leur abstinence, l’accès à une unité spécifique, associée à différents dispositifs de réhabilitation.
 
@@ -2087,7 +2017,6 @@ Pour les personnels de surveillance (élèves surveillants et lieutenants) Le r�
 - Les produits stupéfiants ;
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - Les différents conditionnements ;
 
@@ -2138,7 +2067,6 @@ A titre d’information, dans le cadre de l’appel à projets lancé dans le ca
 - En 2024, la DAP a obtenu 1 190 114 € pour la mise en œuvre de 44 projets.
 
 <!-- p. 85 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 85 -->
 
 Par ailleurs, les dépenses de fonctionnement et de personnel liées aux actions d’éducation à la santé, à l’action des services pénitentiaires d’insertion et de probation et aux formations à destination des personnels pénitentiaires qui sont strictement dédiées à la thématique de la lutte contre les addictions ne peuvent être isolées de manière fiable au sein de l’ensemble des dépenses liées aux actions de réinsertion d’une part et de formation des personnels d’autre part. Les dépenses d’intervention sont pour leur part résiduelle, l’administration pénitentiaire ayant quasi exclusivement recours à des intervenants internes ou bénévoles sur ces thématiques.
 
@@ -2163,7 +2091,6 @@ Les montants ci-dessus recouvrent le versement de subventions à diverses associ
 La direction de la protection judiciaire de la jeunesse (DPJJ) est chargée au sein du ministère de la Justice de l’ensemble des questions intéressant la justice des mineurs[1] et de la concertation avec les acteurs de la justice et les institutions partenaires. En liaison avec les directions compétentes, elle en conçoit les normes et les cadres d’organisation. Depuis le décret du 25 avril 2017[2], elle anime et contrôle l’action du ministère public en matière de protection de l’enfance. La DPJJ garantit et assure, directement ou par les associations qu’elle habilite et finance, d’une part, la prise en charge des mineurs et jeunes majeurs qui lui sont confiés par les magistrats et, d’autre part, une aide aux décisions de l’autorité judiciaire en matière civile et pénale. Elle contrôle et évalue l’ensemble des structures publiques et associatives accueillant les mineurs sous mandat judiciaire.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Les moyens alloués à la DPJJ sont employés dans le souci d’une amélioration continue de la qualité de l’action menée en veillant notamment à l’insertion sociale des jeunes confiés par l’autorité judiciaire.
 
@@ -2206,7 +2133,6 @@ Ainsi, le travail sur les consommations de produits psychoactifs constitue un ax
 Ce travail s’appuie sur la démarche « PJJ promotrice de santé » engagée depuis 2013 pour améliorer la santé globale des jeunes, en agissant sur l’ensemble des déterminants de santé accessibles pendant leur prise en charge, dans une approche de promotion de la santé, la santé étant posée comme un moyen de réussir la prise en charge éducative. La prévention des consommations de produits psychoactifs, des conduites addictives, comme de l’implication dans le trafic, s’appuie sur les axes de travail identifiés par l’OMS favorisant l’amélioration de la santé et du bien-être d’une population[4]. Il s’agit ainsi de favoriser l’accès aux soins et à la prévention, de proposer un environnement d’accueil des mineurs cohérent et favorable à la réduction de leur consommation, de chercher à développer leurs compétences psychosociales et leur capacité à agir, si possible avec le soutien de leur famille. Et, au-delà même d’une prévention ciblant explicitement les conduites addictives, en incitant l’ensemble de l’institution à s’emparer d’une démarche de promotion de la santé, la DPJJ développe un socle favorable à la réussite éducative et à l’insertion des jeunes, à la prévention de la violence et des conduites à risque. En cela, la démarche de la DPJJ est en adéquation avec les recommandations scientifiques en matière de prévention des conduites addictives[5].
 
 <!-- p. 87 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 87 -->
 
 Par ailleurs, la DPJJ bénéficie de soutiens forts :
 
@@ -2235,7 +2161,6 @@ Les autres actions développées par la DPJJ :
 - Les actions de sensibilisation des mineurs : le projet de service doit permettre une prise en compte concertée qui se décline dans l’organisation du service et la prise en charge des jeunes au quotidien, la recherche de partenaires locaux et la réalisation d’interventions au profit des jeunes. Il est aussi possible d’intégrer une réflexion sur la consommation des professionnels (la santé des professionnels étant un objectif de la démarche « PJJ promotrice de santé »).
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le bilan de santé systématiquement proposé au mineur dès son accueil, permet un repérage plus approfondi de ses besoins en santé et suscite une démarche d’accompagnement du jeune consommateur en lien avec les partenaires du soin et de la prévention.
 
@@ -2256,7 +2181,6 @@ Enfin, dans le cadre d’une action de prévention du suicide des jeunes sous pr
 - La prévention des addictions et promotion de la santé à la PJJ (PAPS) est un projet porté par Fédération Promotion Santé, dont l’objectif principal est de mettre en œuvre une politique de prévention des conduites addictives et de réduction des risques, intégrée à la démarche « PJJ promotrice de santé ». Un financement de 321 00 euros a été alloué par la CNAM à la FNES pour la mise en œuvre, entre 2021 et 2024, de ce projet dont la première phase consiste en la réalisation d’un état des lieux des programmes existant de prévention des addictions au sein de la PJJ. La deuxième phase est, à partir de cet état des lieux, d’élaborer des stratégies d’actions - feuilles de route qui seront expérimentées sur quatre régions. A la suite, des évaluations de ces stratégies et des recommandations relatives à la politique de prévention des conduites addictives et de réduction des risques auprès des jeunes seront réalisées et diffusées auprès des professionnels. Ce bilan final étant attendu en juin 2024 ;
 
 <!-- p. 89 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 89 -->
 
 - Les narcotrafics dans la prise en charge éducative des mineurs et l’accompagnement des familles comportent des enjeux multiples : judiciaire, sécuritaire, économique et sanitaire. Le trafic de drogues pose des problématiques telles que la sécurité et la santé publique. Un projet d’élaboration d’un guide à destination des professionnels est en cours de réflexion. Des projets financés par le fond de concours MILDECA permettent la mise en place d’actions de prévention concernant la lutte contre l’entrée des jeunes dans le narcotrafic ainsi que la mise en place d’action de formation spécifique à destination des professionnels.
 
@@ -2283,7 +2207,6 @@ En 2023, le ministère chargé des outre-mer a consacré 23 000 € à la lutte 
 - un projet porté par l’association guyanaise de réduction des risques (AGRRR) qui vise à mettre en place des actions de réduction des risques et de promotion de la santé en lien avec l’usage de produits psychoactifs, afin d’améliorer le cadre événementiel pour le rendre plus sûr, promouvoir une culture festive responsable et réduire les prises de risques, les nuisances et les violences, à hauteur de 5 000 € ;
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - un projet porté par l’association Santé Addiction Outre-mer (SAOME) d’animation d’une dynamique de coopération régionale de lutte contre les conduites addictives entre La Réunion et Mayotte à hauteur de 8 000 €.
 
@@ -2316,7 +2239,6 @@ Comme indiqué dans les textes réglementaires régissant le premier cycle des q
 Néanmoins, pour le 1er cycle de médecine et d’odontologie, l’étudiant doit savoir reconnaître et interpréter les principales manifestations de dysfonctionnements neuropathologiques dont les conduites addictives.
 
 <!-- p. 91 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 91 -->
 
 Les étudiants du 1er cycle de maïeutique acquièrent des connaissances en addictologie sous l’angle juridique (droit et législation) mais l’item santé publique met aussi l’accent sur les conduites addictives. Textes de référence : arrêté du 22/03/2011 relatif au régime des études en vue du diplôme de formation générale en sciences médicales (annexe) ; arrêté du 22/03/2011 relatif au régime des études en vue du diplôme de formation générale en sciences odontologiques (annexe) ; arrêté du 22/03/2011 relatif au régime des études en vue du diplôme de formation générale en sciences pharmaceutiques (annexe) ; arrêté du 19/07/2011 relatif au régime des études en vue du diplôme de formation générale en sciences maïeutiques et l’ arrêté relatif au régime des études en vue du diplôme d’État de docteur en maïeutique (annexe).
 
@@ -2337,7 +2259,6 @@ L’addictologie est également abordée au cours du deuxième cycle des études
 Enfin, la formation à l’addictologie est présente dans la formation de base des pharmaciens, dont l’un des objectifs est de connaître les différents mécanismes d’actions des médicaments et des autres produits de santé ainsi que leurs risques de toxicité. Textes de référence : arrêté du 08/04/2013 relatif au régime des études en vue du premier et du deuxième cycle des études médicales ; arrêté du 08/04/2013 relatif au régime des études en vue du diplôme d’État de docteur en chirurgie dentaire ; arrêté du 11/03/2013 relatif au régime des études en vue du diplôme d’État de sage-femme ; arrêté du 08/04/2013 relatif au régime des études en vue du diplôme d’État de docteur en pharmacie.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### III – La formation spécialisée en addictologie en 3e cycle des études de médecine
 
@@ -2356,7 +2277,6 @@ La phase socle et la phase d’approfondissement du DES d’hépato-gastro-enté
 La formation en psychiatrie doit aussi fournir à l’étudiant des repères pratiques et thérapeutiques en addictologie lors de la phase socle. En phase d’approfondissement, un stage peut être effectué dans un service en addictologie.
 
 <!-- p. 93 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 93 -->
 
 L’option de psychiatrie de l’adulte doit par ailleurs permettre aux étudiants d’acquérir des connaissances relatives notamment à l’addiction comportementale.
 
@@ -2383,7 +2303,6 @@ Cet enseignement remplace les diplômes d’université d’alcoologie et étude
 L’objectif de cet enseignement, d’une durée d’un an, est d’apporter aux participants un ensemble de connaissances, de méthodes et de savoir-faire leur permettant de contribuer efficacement aux actions de santé vis-à-vis des différentes addictions (alcool, tabac, produits illicites, médicaments, addictions comportementales), tant sur le plan collectif (prévention, éducation pour la santé, dépistage) que sur le plan individuel (accompagnement social, prise en charge des patients, mise en œuvre de moyens thérapeutiques).
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### V – Les formations en addictologie enregistrées à l’Agence nationale du Développement professionnel continu (ANDPC)
 
@@ -2422,7 +2341,6 @@ Le décret n° 2020-1667 du 22 décembre 2020 élargit le périmètre du service
 - Le texte dispose également que « le service sanitaire peut exceptionnellement inclure la participation encadrée à des actions de dépistage, […], et en garantissant aux étudiants un temps de formation théorique et pratique d’une durée équivalente et en favorisant l’interprofessionnalité et l’interdisciplinarité ́ de l’apprentissage théorique et pratique ».
 
 <!-- p. 95 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 95 -->
 
 L’arrêté du 22 décembre 2020 modifiant l’arrêté du 12 juin 2018 susmentionné modifie en conséquence les objectifs de la formation en ajoutant la promotion de la santé à celui de la prévention primaire. Ces dispositions sont applicables depuis le 25 décembre 2020.
 
@@ -2451,7 +2369,6 @@ Une partie des crédits mobilisés sur le programme 231 action 3 en faveur de la
 Une partie de la CVEC est consacrée par les établissements d’enseignement supérieur à la mise en œuvre d’actions supplémentaires dans le domaine de la prévention des conduites addictives. Chaque année, les établissements publics à caractère scientifique, culturel et professionnel et les établissements publics administratifs d’enseignement supérieur relevant du ministère chargé de l’enseignement supérieur doivent consacrer à minima 15 % du financement de la base de 43 € perçus au titre de la CVEC par étudiant inscrit (46 € à partir de 2024), au financement des services de santé étudiante. Les acteurs
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le suivi de la protection de la santé des étudiants est assuré par les services de santé étudiante qui prennent en charge tous les étudiants, y compris les étudiants non-inscrits à l’université grâce à une convention établie entre le SSE et leur établissement. Les services de santé étudiante ont été réformés en 2023 dans l’objectif notamment de favoriser l’accès des étudiants au droit et à la santé. Ils voient leurs missions élargies autour de 3 piliers ; veille sanitaire, prévention et accès aux soins de premier recours. La prévention et la prise en charge des addictions sont intégrées au code de l’éducation par le décret relatif aux services universitaires et interuniversitaires de santé étudiante dont 31 sont érigés en centre de santé. La stratégie
 
@@ -2466,7 +2383,6 @@ De plus, la santé par les pairs est encouragée et 42 universités ont mis en p
 En matière de prévention, la collaboration entre la Mission Interministérielle de Lutte contre la Drogue et les Conduites Addictives (MILDECA) et la Direction générale de l’enseignement supérieur et de l’insertion professionnelle (DGESIP) s’est traduite depuis 2022 par l’accompagnement d’établissements d’enseignement supérieur dans la construction de projets pluriannuels de prévention et de promotion de la santé des étudiants dans un objectif global de lutte contre les conduites addictives.
 
 <!-- p. 97 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 97 -->
 
 Ces projets ont notamment pour objet de diffuser de bonnes pratiques de réduction des risques dans les campus. Quatre établissements d’enseignement supérieur, en hexagone et outre-mer déploient des actions spécifiques en matière de prévention des addictions en direction des étudiants et des personnels, en lien avec leurs territoires.
 
@@ -2489,7 +2405,6 @@ Les problématiques relatives à la médecine préventive, à la santé et à la
 Pour la grande majorité des établissements, le médecin et le psychologue ne sont pas basés sur site ; des partenariats sont mis en place avec les services universitaires et interuniversitaires de médecine préventive et de promotion de la santé.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Annexe au projet de loi de finances : Document de politique transversale -->
 
 La détection des étudiants en difficulté, notamment liées aux drogues et conduites addictives, est faite par les directeurs des études et de la vie étudiante, les enseignants et les pairs. L’accompagnement de ces étudiants est le plus souvent réalisé au moyen d’une cellule d’écoute et d’un relais vers les services universitaires de santé.
 
@@ -2518,7 +2433,6 @@ Ces textes ont été révisés en 2021 pour moderniser le contenu de ces trousse
 Cette refonte s’est traduite par deux textes :
 
 <!-- p. 99 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 99 -->
 
 - un décret en Conseil d’État, co-signé par le MSS et le MEFR, n° 20211766 du 22 décembre 2021 précisant les modalités de cette aide d’État. Conformément à la décision de la Commission européenne du 20 décembre 2011, le montant de l’aide d’État ne sera plus fixe comme auparavant, mais sera fonction des coûts présentés par chaque entreprise bénéficiaire, dans la limite d’un plafond d’aide fixé à 0,85 € TTC ;
 
@@ -2551,7 +2465,6 @@ L’action sur les déterminants de santé que sont les consommations et pratiqu
 La feuille de route relative à la stratégie décennale de lutte contre le cancer 2021-2030 a inscrit la volonté de poursuivre et d’amplifier la prévention consacrée aux deux principaux déterminants de santé et facteurs de cancers évitables, que sont les usages du tabac et de l’alcool. L’Agence nationale de santé publique (Santé publique France), principalement financée par des crédits de la sécurité sociale, développe une action également importante en matière de campagnes de prévention et d’accompagnement vers la prise en charge et d’élaboration d’outils structurants de promotion de la santé, en relation avec les différents acteurs de la santé publique tels que l’école, les collectivités territoriales et les associations. 2. L’addiction au tabac
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le tabac, avec plus de 200 morts par jour [1], est la première cause de la mortalité évitable et la première cause de cancer.
 
@@ -2566,7 +2479,6 @@ La consommation globale d’alcool dans la population française est au-dessus d
 L’enquête Escapad 2022 montre que les niveaux de consommations chez les jeunes de 17 ans ont baissé en 2022 par rapport à 2017, mais demeurent élevés. En 2022, l’alcool demeure la substance psychoactive la plus largement expérimentée à l’adolescence : 80,6 % des jeunes l’ont expérimenté au moins une fois (contre 85 % en 2017), 45,9 % ont connu au moins une ivresse (50,4 % en 2017) et trois jeunes sur cinq en ont bu au cours du mois écoulé. S’agissant des alcoolisations ponctuelles importantes (API), qui consistent à boire au moins 5 verres standard en 1 seule occasion, les tendances sont en baisse par rapport à 2017 mais demeurent élevées en 2022 : un tiers des jeunes de 17 ans (36,6 % contre 44,0 %) ont connu au moins une API au cours du mois, 13,6 % (contre 16,4 %) en ont connu au moins trois et 2,1 % (contre 2,7 %) au moins 10.
 
 <!-- p. 101 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 101 -->
 
 Des repères de consommation à moindre risque ont été publiés en 2017 et ont fait l’objet d’une campagne de communication grand public et auprès des professionnels de santé diffusée à 6 reprises entre 2019 et 2022 : « pour votre santé, c’est maximum 2 verres par jour et pas tous les jours ».
 
@@ -2595,7 +2507,6 @@ Le P204 vient principalement en soutien aux actions des associations et sociét�
 Pour faire face à ce fléau, une politique ambitieuse et cohérente a été mise en place depuis de nombreuses années, notamment avec le Programme national de réduction du Tabac (PNRT) 2014-2018, suivi du Programme national de lutte contre le tabac (PNLT) 2018-2022, puis du PNLT 2023-2027. Cette politique a porté ses fruits avec la baisse du nombre de fumeurs en France. En 2019, un peu moins d’un quart (24 %) des 18-75 ans fumaient quotidiennement contre 28.5 % en 2014, soit 1.9 millions de fumeurs quotidiens en moins.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Dans ce contexte, l’État a développé un arsenal de 26 mesures cohérentes, multisectorielles, réunies dans le PNLT 2023-2027. Cette politique a une double ambition : lutter contre les inégalités sociales de santé et protéger prioritairement les jeunes. L’appui du P204 est priorisé sur les actions structurantes qui viennent en soutien du PNLT.
 
@@ -2638,7 +2549,6 @@ Le P204 vient principalement en soutien :
 La majeure partie de la prévention et de la prise en charge sanitaires et sociales de la lutte contre les drogues relève de l’Assurance maladie. Cette contribution ne figure donc pas dans le corps du document de Politique Transversale ni dans l’annexe financière recensant les crédits votés en loi de finances pour le P 204.
 
 <!-- p. 103 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 103 -->
 
 Cependant, afin de disposer d’une vue exhaustive et complète de l’effort de l’État concernant le volet sanitaire et social de la lutte contre la drogue et les toxicomanies, il est important de préciser et de présenter en annexe de ce DPT les éléments disponibles concernant les crédits mobilisés par l’assurance maladie pour la prévention et la prise en charge des addictions.
 
@@ -2665,7 +2575,6 @@ Les CSAPA se caractérisent par :
 - Leur pluridisciplinarité : professionnels de santé et travailleurs sociaux pour une prise charge globale à la fois médicale, psychologique, sociale et éducative ;
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - Un accompagnement dans la durée : suivi du patient et de son entourage tout au long du parcours de soin autant que de besoin.
 
@@ -2698,7 +2607,6 @@ Les CAARUD s’adressent à des usagers de substances illicites qui ne sont pas 
 L’objectif est de prévenir ou de réduire, en s’adaptant aux besoins locaux, les effets négatifs liés à la consommation de stupéfiants y compris dans leur association avec d’autres substances psychoactives (alcool, médicaments, etc.) et, ainsi, à améliorer la situation sanitaire et sociale de ces consommateurs. Pour cela, les CAARUD assurent l’accueil collectif et individuel, l’information et le conseil personnalisé pour usagers de drogues ; l’intervention de proximité à l’extérieur du centre, en vue d’établir un contact avec les usagers ; la mise à disposition de matériel de prévention des infections ; le soutien aux usagers dans l’accès aux soins ; le soutien aux usagers dans l’accès aux droits, l’accès au logement et à l’insertion ou la réinsertion professionnelle ; et le développement d’actions de médiation sociale.
 
 <!-- p. 105 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 105 -->
 
 On dénombre actuellement 151 CAARUD.
 
@@ -2739,7 +2647,6 @@ Les principales missions des ELSA sont les suivantes :
 Les crédits afférents aux ELSA ont été basculés dans le fonds d’intervention régional (FIR) géré par les agences régionales de santé (ARS).
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Il convient de souligner le rôle clé des ELSA dans la prise en charge addictologique depuis la crise sanitaire du fait notamment de l’aggravation de la situation addictologique de certains patients. Les ELSA sont en effet l’un des maillons essentiels des dispositifs visant à améliorer la fluidité des parcours et la continuité des soins entre la ville et l’hôpital, et à éviter ainsi des ruptures de suivis ou de prise en charge. Ces équipes permettent un repérage précoce des conduites addictives et l’accès à des parcours de soins intégrés et gradués en fonction des besoins des personnes. Cependant, les confinements successifs ont exacerbé des troubles auxquels certaines personnes sont plus sensibles du fait de leurs pathologies associées, de la sévérité de leurs addictions, de leur difficulté d’accès aux soins et de leurs conditions de vie pour les plus démunies (absence d’hébergement, difficile accès à l’eau et à l’hygiène…). Dès lors, face à des constats de situations d’isolement, de ruptures de droits et de soins qui aggravent l’état de santé des publics précaires, mises en exergue et accentuées par la crise sanitaire, la mesure 27 de lutte contre les inégalités de santé du Ségur de la santé vise à mieux prendre en compte les problématiques sanitaires et sociales de ces populations afin de leur garantir une prise en charge adaptée, à l’hôpital comme en ville, intégrant des démarches d’aller-vers, a alloué des crédits nouveaux aux ELSA à hauteur de 10 M€ en 2021 (financement via le FIR). L’enveloppe de crédits avoisine ainsi désormais les 65 M€ au niveau national.
 
@@ -2766,7 +2673,6 @@ En dehors de la ligne Écoute cannabis, chaque ligne est associée à un site in
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 107 -->
 
 #### Ces crédits sont pour partie destinés à la maintenance, ingénierie des sites Jeprotegemonenfant.gouv.fr ; 1000 premiers jours
 
@@ -2787,7 +2693,6 @@ Une autre action phare menée par le gouvernement, dont le pilotage a été conf
 Dans le cadre de cet accompagnement de la parentalité numérique, le P304 subventionne également des associations menant des actions pour accompagner les familles sur les usages responsables et raisonné du numérique.Plus largement, au-delà de cet aspect de lutte contre un usage excessif des écrans, des actions sont financées sur le P304 pour aider les parents à adopter une posture qui ne soit ni de dramatisation, ni de banalisation des consommations de substances psychoactives ou de jeu d’argent et de hasard, conformément à une des pistes d’actions préconisées par la Stratégie interministérielle de mobilisation contre les conduites addictives 2023-2027 (SIMCA 2023-2027).
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P219 – Sport
 
@@ -2810,7 +2715,6 @@ La politique de l’État en matière de lutte contre le dopage est fondée sur 
 - la prévention, de manière à ce que les sportifs, ainsi que leur entourage, soient convenablement informés des risques et des dangers du dopage, et n’aient pas recours aux substances ou méthodes dopantes. La lutte contre le dopage contribue à la lutte contre les drogues et la toxicomanie. De nombreuses substances stupéfiantes comme les cannabinoïdes, les opiacés (dont l’héroïne) et les dérivés amphétaminiques figurent en effet sur la liste des substances interdites à destination des sportifs. Il convient toutefois de signaler que l’Agence mondiale antidopage (AMA), qui est le régulateur en matière de lutte contre le dopage au niveau international, a dans la dernière version du code qu’elle a publié, et que les acteurs de la lutte contre le dopage doivent appliquer depuis 2021, créé une nouvelle catégorie de substances interdites dénommées « substances d’abus ». La détection de substances d’abus que sont la cocaïne, l’héroïne, l’ecstasy et le cannabis (THC) chez un sportif est susceptible de sanctions désormais modérées : 1 à 4 mois de suspension au lieu de 2 à 4 ans auparavant s’il est possible de démontrer que la consommation a été faite à titre « récréatif ». Par ailleurs, l’AMA a maintenu sa position consistant à ne pas sanctionner l’usage des substances stupéfiantes hors compétition, notamment pendant les périodes d’entraînement ; notamment pour l’usage de la cocaïne, qu’elle ne considère pas comme étant contraire à l’esprit sportif pendant ces périodes. Le ministère des Sports et des Jeux Olympiques et Paralympiques (MSJOP) intervient aussi dans la lutte contre les trafics de produits dopants, prévu dans l’axe 3 de la stratégie interministérielle de mobilisation contre les conduites addictives (2023-2027, coordonné par la mission interministérielle de lutte contre les drogues et les conduites addictives (MILDECA) 2023-2027. Cela se traduit par le déploiement au niveau déconcentré du dispositif des Conseillers régionaux antidopage (CORAD), lequel a pour mission de créer et d’entretenir un réseau avec les administrations partenaires concernées. Ainsi, le ministère anime et coordonne les travaux de la commission régionale de lutte contre le trafic de substances ou méthodes dopantes. Il en assure le suivi et assure une veille permanente sur le sujet. Cet axe d’action a donné lieu à une nouvelle impulsion par la publication début 2024 d’une instruction rappelant l’importance du dispositif CORAD et des Commissions régionales de lutte contre le trafic de substances et méthodes dopantes en période préolympique, olympique et au-delà.
 
 <!-- p. 109 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 109 -->
 
 La politique de prévention du dopage, dont le pilotage et la coordination relèvent de manière conjointe du ministère des Sports, de la Jeunesse et de la Vie associative (MSJVA) et de l’AFLD, vise à sensibiliser les sportifs sur les risques que ces pratiques, contraires à l’éthique du sport, font peser sur leur santé. L’objectif est de parvenir à modifier leurs représentations et leurs comportements à l’égard du dopage. Dans ce cadre, le ministère met en œuvre une politique de prévention des conduites dopantes dans le sport, qui s’appuie sur l’élaboration d’actions de sensibilisation et la mise à disposition d’outils, notamment à l’attention des personnels de l’encadrement ainsi qu’aux sportifs afin de leur permettre de bien appréhender les conséquences des conduites dopantes. Ces actions sont conduites en mobilisant des compétences médicales, à travers l’implication des médecins conseillers régionaux des directions régionales académiques à la jeunesse à l’engagement et au sport (DRAJES), ainsi qu’en s’appuyant sur le réseau des antennes médicales de prévention du dopage (AMPD), qui mettent en place un dispositif de consultations spécialisées, proposent un suivi médical aux sportifs, mettent en œuvre des actions de prévention du dopage et contribuent à leur élaboration. Des activités spécifiques relatives à la prévention du dopage au bénéfice de l’ensemble des antennes peuvent leur être confiées comme la veille scientifique. Les antennes sont implantées au sein d’établissements de santé, et sont positionnées, pour certaines, dans un service d’addictologie. Des études ont été réalisées pour comprendre les liens, les risques et les actions possibles entre dopage et consommation de produits psychoactifs.
 
@@ -2837,7 +2741,6 @@ Il n’est pas possible d’isoler les crédits concourant à cette politique tr
 Des actions sont menées par le ministère de l’Éducation nationale et de la Jeunesse (MENJ) et sont mentionnées ci-dessous :
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### Le soutien aux associations
 
@@ -2854,7 +2757,6 @@ Un guide de la médiation « rassemblements festifs organisés par les jeunes »
 Le Service national universel (SNU), est une occasion de sensibiliser les jeunes volontaires, âgés de 15 à 17 ans, à leur propre santé et d’échanger sur les comportements à risque qui peuvent la compromettre (consommation d’alcool, de tabac ou de drogue, manque d’exercice physique ou mauvaise alimentation, rapports sexuels non protégés). La promotion de la santé développée au cours du séjour de cohésion vise à aider chaque jeune à s’approprier progressivement les moyens d’opérer des choix, d’adopter des comportements responsables en matière de santé pour lui-même et pour autrui. Les actions organisées en ce sens s’appuient sur les acteurs intervenant en matière de santé au cœur des territoires (agences régionales de santé, associations de prévention et d’éducation à la santé, établissements de santé, etc.). Par ailleurs, le séjour de cohésion – accueil collectif sous le régime de l’internat, encadré par des tuteurs – offre l’opportunité de repérer et d’orienter les jeunes en situation de dépendance, voire de les conforter dans leur démarche de sevrage. La formation des encadrants et plus particulièrement des référents sanitaires et des référents vie collective leur permet d’être sensibilisés sur cet objectif de prévention en matière d’addiction et tout particulièrement d’identification des signes d’alerte parmi les volontaires.
 
 <!-- p. 111 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 111 -->
 
 En 2023, 10 173 volontaires se sont engagés, durant la seconde phase du Service national universel, auprès de 730 structures associatives ou publiques intervenant dans le champ de la santé (centres hospitaliers, établissements d’enseignement, lieux d’accueil de jeunes, associations de promotion de la santé, service de santé aux armées). Les missions qui leur ont été confiées ont comporté notamment une dimension de sensibilisation aux conduites responsables en matière de santé auprès du grand public et tout particulièrement auprès de leurs pairs. Le Service Civique
 
@@ -2887,7 +2789,6 @@ Les crédits consacrés à cette politique transversale correspondent :
 - aux effectifs et aux moyens de la direction de la coopération internationale de sécurité (DCIS) contribuant à la coopération internationale en matière de lutte contre le narcotrafic ;
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - aux effectifs et aux moyens du service national de police scientifique (SNPS) mobilisé sur les activités analytiques relatives aux stupéfiants.
 
@@ -2936,7 +2837,6 @@ Les saisies de produits stupéfiants en 2023 sur l’ensemble du territoire par 
 - Amphétamines/méthamphétamines : 87 kg (-13 %).
 
 <!-- p. 113 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 113 -->
 
 Les avoirs criminels saisis par les services de la police nationale en matière de stupéfiants se sont élevés à 75,3 M€ (+3 % par rapport à 2022), soit 64 % du total des saisies d’avoir réalisées en France.
 
@@ -2961,7 +2861,6 @@ Certaines CROSS sont permanentes alors que d’autres ne le sont pas aux fins de
 En plus de son rôle de chef de file dans le plan national de lutte contre les stupéfiants, l’OFAST est particulièrement engagé dans les enceintes européennes de coopération et s’inscrit activement dans plusieurs priorités définies dans le cycle politique de l’Union Européenne. 2. La sécurité publique (SP) :
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Annexe au projet de loi de finances : Document de politique transversale -->
 
 La lutte contre les trafics de produits stupéfiants constitue une activité majeure pour la direction nationale de la sécurité publique et les effectifs des directions de la police nationale dans les territoires. Elle se concrétise notamment au travers de l’activité des brigades cynophiles.
 
@@ -2986,7 +2885,6 @@ Afin de mieux lutter contre les revendeurs de stupéfiants qui travaillent en di
 #### 5. La direction de la coopération internationale de sécurité (DCIS) :
 
 <!-- p. 115 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 115 -->
 
 Elle regroupe 77 services de sécurité intérieure (SSI) couvrant 160 pays notamment dans les zones du globe les plus affectées par le narcotrafic (Amérique du Sud, Caraïbes, Afrique de l’Ouest, Balkans, etc.). La DCIS est, par sa connaissance fine des services étrangers et de leurs besoins, pleinement associée à la lutte anti-drogue aux côtés de ses partenaires français. À ce titre, elle contribue au nouveau plan national de lutte contre les stupéfiants qui prend en compte les objectifs de coopération internationale à promouvoir en la matière. Ses personnels, parmi lesquels figurent 16 officiers de liaison spécialisés dans la lutte contre les stupéfiants, exercent à l’étranger un rôle de conseil auprès des autorités locales, dans tous les domaines relatifs à la sécurité. Ils pourvoient, tant sur le plan bilatéral que multilatéral, aux besoins locaux exprimés en termes de coopération technique et contribuent ainsi au retour en sécurité intérieure, en concertation avec les partenaires concernés.
 
@@ -3005,7 +2903,6 @@ Depuis la fin des mesures de confinement en 2021, une augmentation significative
 Le fichier STUPS comptabilisait à la fin de l’année 2023 un total de 73 285 fiches (+21,6 %/2021 et +4 %/2022), avec le développement de modules permettant le rapprochement entre échantillons de cocaïne ou d’héroïne.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### En matière de sécurité routière
 
@@ -3036,7 +2933,6 @@ La valorisation financière est réalisée en coûts moyens complets sur la base
 Les ETPT correspondent principalement :
 
 <!-- p. 117 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 117 -->
 
 - à l’emploi des enquêteurs dans la lutte contre les infractions à la législation sur les stupéfiants (à partir d’une clé de répartition fondée sur la part des infractions relatives à la législation sur les stupéfiants dans la délinquance générale) ;
 
@@ -3067,7 +2963,6 @@ La lutte contre les stupéfiants est omniprésente dans l’action de formation 
 Au premier niveau de l’action de la gendarmerie se trouve la lutte contre l’usage des stupéfiants : les infractions comptabilisées sont en forte augmentation (+11 % en 2023), grâce notamment à la mise en œuvre de l’amende forfaitaire délictuelle (AFD). L’AFD est ainsi utilisée dans 57 % des cas.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Aussi, à plus grande échelle, en application du plan gouvernemental de lutte contre les stupéfiants, les unités de la gendarmerie nationale demeurent fortement mobilisées pour démanteler tant les réseaux de trafiquants de drogue d’amplitudes diverses sévissant en ZGN, que les points de deal identifiés.
 
@@ -3094,7 +2989,6 @@ Ainsi, la gendarmerie a enregistré en 2023 une captation des avoirs criminels s
 Par son action, la gendarmerie a pu saisir (hors remises douanières) : 11,6 tonnes de cannabis (contre 15,5 tonnes en 2022), 4,8 t de cocaïne (contre 698 kg en 2022), 138 kg d’héroïne (contre 230 kg en 2022) et 38 519 cachets d’ecstasy (contre 68 200 cachets en 2022).
 
 <!-- p. 119 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 119 -->
 
 De plus, les efforts de la gendarmerie se sont aussi particulièrement portés sur l’augmentation des opérations coups de poing pour démanteler les points de deals (PDD). Ainsi et si l’offre de rue se maintient (709 points de deal recensés en ZGN), 1 215 opérations de démantèlement de points de deal ont été menées en 2023 (contre 615 en 2022). Ces opérations sur PDD se sont traduites par 930 gardes à vue et l’incarcération de 235 individus.
 
@@ -3137,7 +3031,6 @@ Concrètement, la GN s’investit en armant plus de 80 postes au sein de l’OFA
 Parmi ces effectifs, 30 personnels sont affectés dans des cellules de renseignement opérationnel sur les stupéfiants et participent à leur animation et au partage du renseignement. Le commandement du pôle renseignement de l’OFAST, l’un des trois pôles de l’office, est assuré actuellement par un colonel de gendarmerie.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Annexe au projet de loi de finances : Document de politique transversale -->
 
 La GN assure par ailleurs 19 pilotages des 65 Cellules de Renseignement Opérationnel Sur les Stupéfiants (CROSS). Elle pilote également 2 des 15 antennes OFAST (Polynésie et La Réunion) ainsi qu’un des 9 détachements OFAST (Saint-Martin).
 
@@ -3162,7 +3055,6 @@ De plus, il convient de renforcer l’arsenal juridique et se doter des outils j
 Dans cette optique, le CESAN porte des proposition d’évolutions législatives comme l’élargissement du champ d’application des techniques spéciales d’enquête en ajoutant un alinéa à l’article 706-73 du CPP. En effet, le rapport bénéfice/risque du trafic de médicaments est incomparable et attire de plus en plus les Groupes Criminels Organisés (GCO) en raison de la rentabilité du trafic alimenté par le système de santé (10 à 20 fois plus que celui de l’héroïne selon Interpol) et des peines beaucoup moins élevées dans le cadre du trafic de médicaments (maximum 7 ans d’emprisonnement contre perpétuité pour le trafic de stupéfiants). C’est pourquoi de plus en plus d’anciens acteurs de trafics de stupéfiants basculent vers le trafic de médicaments.
 
 <!-- p. 121 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 121 -->
 
 Ainsi, il est nécessaire d’élargir le champ d’application des techniques spéciales d’enquête aux trafics de médicaments afin de permettre aux enquêteurs d’agir plus efficacement pour démanteler ces GCO.
 
@@ -3183,7 +3075,6 @@ La quatrième édition de l’opération SHIELD (avril – octobre 2023) a été
 L’opération SHIELD a été intégrée dans la priorité européenne sur les atteintes à la propriété intellectuelle, les contrefaçons de marchandises et de devises. Une action opérationnelle lui est dédiée (OA 3.5), pilotée par les Carabiniers italiens et co-pilotée par l’OCLAESP et EUROPOL. 18 pays (États-Membres et tiers), ainsi que la Commission européenne, EUROJUST, FRONTEX, l’OLAF, la DEA, le service d’inspection postal (UPSIS), le service des douanes et de protection des frontières (USCBP) américain prennent part à cette opération, qui vise à démanteler les groupes criminels organisés impliqués dans les trafics de produits pharmaceutiques et dopants.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### La lutte contre les accidents de circulation routière causés par des conduites addictives
 
@@ -3214,7 +3105,6 @@ Ainsi, les unités de gendarmerie multiplient les opérations de contrôle à de
 Le programme 207 contribue à la politique de lutte contre les drogues au travers de ses actions contre la conduite sous l’emprise d’alcool et de produits stupéfiants.
 
 <!-- p. 123 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 123 -->
 
 En 2023, 3 398 personnes sont décédées sur les routes de France métropolitaine et d’outre-mer. Ce bilan est inférieur de -2,9 % par rapport à 2019 et de -4,3 % par rapport à 2022. L’année 2019 a été définie comme année de référence avant pandémie. L’année 2022 marque la reprise de déplacements sans contraintes sanitaires, mais les mobilités évoluent ; le télétravail est plus présent et les modes doux se développent.
 
@@ -3245,7 +3135,6 @@ Finalisée en 2023, l’étude STAGEVAL conduite par l’université de Strasbou
 - Avant leur interpellation, 38 % des stagiaires déclarent avoir déjà consommé du cannabis avant de prendre le volant d’une voiture, 25 % d’un vélo et 14 % d’une moto ou d’un scooter. La corrélation entre l’ancienneté de la consommation et la consommation de cannabis avant de prendre le volant est très élevée : 17 % pour les consommateurs de moins de 2 ans, 30 % pour les consommateurs de 2 à 5 ans et 56 % pour les consommateurs de plus de 5 ans. ;
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - Depuis leur interpellation, 24 % déclarent avoir de nouveau consommé de l’alcool ou du cannabis avant de prendre la route (voiture, moto, vélo, engins) ;
 
@@ -3270,7 +3159,6 @@ Les conducteurs alcoolisés dans les accidents mortels sont :
 - à 21 % des conducteurs âgés de 18 à 24 ans, à 28 % des conducteurs âgés de 25 à 34 ans, et à 19 % des conducteurs âgés de 35 à 44 ans.
 
 <!-- p. 125 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 125 -->
 
 Parmi les 25-34 ans, 26 % des conducteurs contrôlés dans les accidents mortels sont alcoolisés. Cette proportion est de 22 % pour les 18-24 ans et encore 20 % pour les 35-44 ans. Elle baisse fortement à partir de 65 ans (6 % pour les 65-74 ans).
 
@@ -3307,7 +3195,6 @@ En 2023, il est estimé que 1 251 personnes (soit 40 % des personnes tuées) ont
 - 23 % cumulent les deux.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Ces parts varient en fonction de l’âge : la part de l’alcool seul passe de 47 % pour les 18-24 ans, à 46 % pour les 25-34 ans, 54 % pour les 35-44 ans et 62 % pour les 45-54 ans. À l’inverse, la part des conducteurs cumulant les deux est respectivement de 24 %, 34 %, 18 % et 20 %.
 
@@ -3328,7 +3215,6 @@ L’enjeu de ces publications et de ces campagnes sera de changer l’image d’
 Parmi les 26 mesures annoncées par le ministre de l’intérieur en janvier 2015 figure la baisse du taux d’alcoolémie légale à 0,2 g/l sang pour les conducteurs novices, effectif depuis le 1er juillet 2015. En outre, les 3 000 médecins agréés du permis de conduire sont formés au repérage précoce et à l’intervention brève pour les addictions (alcool et stupéfiants). Des outils adaptés ont été mis à disposition de ces médecins par les préfectures. Conformément au décret n° 2016-1152 du 24 août 2016 relatif à la lutte contre la conduite après usage de substances ou plantes classées comme stupéfiants complété par l’arrêté du 13 décembre 2016 fixant les modalités du dépistage desdites substances, si le résultat d’un dépistage des stupéfiants est positif, les forces de police peuvent procéder à un second prélèvement de salive qu’ils enverront dans un laboratoire de biologie médicale. Ce prélèvement salivaire de confirmation de la présence de stupéfiants peut se substituer au prélèvement sanguin. Le prélèvement sanguin reste en revanche obligatoire si le conducteur sollicite une contre-expertise. Cette demande doit être formulée dès que le prélèvement salivaire est effectué.
 
 <!-- p. 127 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 127 -->
 
 La Cour de cassation a rappelé, dans son arrêt du 21 juin 2023 (chambre criminelle), que l’origine des stupéfiants détectés lors de l’analyse toxicologique était sans incidence sur la constitution de l’infraction de conduite après usage de stupéfiants. Ainsi, même si la positivité d’un conducteur au THC provient d’une consommation licite de CBD, celui-ci reste coupable de l’infraction. La recherche du CBD, son dosage et le ration CBD/THC deviennent donc inutiles.
 
@@ -3351,7 +3237,6 @@ Par ailleurs, le décret n° 2018-795 du 17 septembre 2018 relatif à la sécuri
 Lors de la comparution du contrevenant, le tribunal pourra décider de prolonger cette obligation, pour une durée maximale de 5 ans. Il pourra également choisir de moduler l’amende encourue jusqu’à un maximum de 4 500 euros, ce qui permettra de compenser le coût de l’installation de l’EAD. Cette mesure permet aux contrevenants de conduire et de conserver leur activité professionnelle tout en garantissant la sécurité des autres usagers de la route. L’efficacité du dispositif a été amplement démontrée à l’étranger.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Annexe au projet de loi de finances : Document de politique transversale -->
 
 A ce jour, 301 établissements ont obtenu une qualification de l’Union technique de l’automobile et du cycle (UTAC) ou du laboratoire national de métrologie et d’essais (LNE) et l’agrément des préfectures pour procéder à l’installation d’éthylotest anti-démarrage. Ces établissements sont, pour la majorité, déjà engagés dans un dispositif, plus ancien, visant à équiper les transports en commun d’éthylotest anti-démarrage. Actuellement, sept départements, dont cinq en métropole, sont toujours dépourvus de centres agréés. Pour améliorer cette situation, la délégation à la sécurité routière incite les associations professionnelles à proposer l’installation de nouveaux centres agréés.
 
@@ -3376,7 +3261,6 @@ Deux mesures concernant l’EAD ont également été prévues par le CISR du 17 
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 129 -->
 
 #### Présentation du programme :
 
@@ -3401,7 +3285,6 @@ A compter de 2020 et de la mise en place du programme 354, les moyens de fonctio
 L’estimation financière 2025 a été faite sur la base des hypothèses d’évolutions des crédits du programme 354 (en titre 2 et en hors titre 2), et elle est légèrement plus élevée qu’en 2024. L’exécution 2023 et les prévisions d’exécution 2024 intègrent ainsi, pour les dépenses de personnels les revalorisations des rémunérations induites par les mesures interministérielles de 2023. S’agissant des dépenses hors titre 2, elles évoluent à la hausse du fait de l’actualisation du coût sac-à-dos[i]. [i] Le coût du sac à dos par agent a fait l’objet d’une mise à jour pour les documents budgétaires annexés au PLF 2025 afin de tenir compte de plusieurs évolutions : l’évolution du périmètre des dépenses du programme 354 entrant dans le calcul du coût moyen par agent (notamment le transfert des dépenses numériques exécutées sur le programme 216 jusqu’en 2023 et transférées depuis sur le programme 354), l’évolution des effectifs de l’administration territoriale de l’État grâce au travail de fiabilisation réalisé par l’observatoire des effectifs et enfin l’évolution des crédits de représentation du corps préfectoral qui ont fait l’objet d’une réévaluation en 2021.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P172 – Recherches scientifiques et technologiques pluridisciplinaires
 
@@ -3428,7 +3311,6 @@ La recherche dans le domaine de la lutte contre les drogues et les toxicomanies 
 - L’Institut pour la Recherche en Santé Publique (IReSP) et l’INCa soutiennent la recherche sur les addictions par un dispositif composé de plusieurs appels à projets. L’IReSP et l’INCa lancent des AAP financés notamment par le Fonds national de lutte contre les addictions (FLCA), créé au sein de la Caisse nationale de l’Assurance Maladie (CNAM). L’AAP 2023 Addictions a été lancé en décembre 2022, ses premiers résultats ont été publiés en juillet 2023 et sont disponibles sur le site de l’IReSP : https ://iresp.net/appel_a_projets/appel-a-projets-2023-substances-psychoactives-et-comportements-avec-pouvoir-addictif/. Chaque année, l’IReSP et l’INCa organisent un évènement afin de mettre en lumière les recherches financées et de faire un état des lieux des connaissances sur un sujet précis. Le 30 mars 2023, la thématique portait sur « Jeunes et substances psychoactives : perspectives de recherche en prévention ». Cet évènement a permis de présenter un état des connaissances et d’aborder les enjeux de la recherche en sciences humaines et sociales et en santé publique autour de cette thématique.
 
 <!-- p. 131 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 131 -->
 
 - En 2024 et 2023, l’INCa a lancé des AAP spécifiques dans le cadre des actions tabac/alcool et du Plan Zéro Exposition en milieu scolaire. Pour mémoire, en 2022, l’INCa avait lancé quatre AAP et AAC pour soutenir la recherche sur les substances psychoactives (SPA), articulée aux priorités de la stratégie décennale de lutte contre les cancers et aux objectifs du Fonds national de lutte contre les addictions. À l’issue des processus de sélection, 50 projets/thèses de recherche ont été retenus pour financement par les comités scientifiques pour un budget total de plus de 11,488 M€ (AE), 6,544 M€ étant financés par l’INCa et 4,944 M€ par l’IReSP.
 
@@ -3449,6 +3331,5 @@ Il est à noter que si l’ANR n’a pas de guichet spécifique pour soutenir la
 - Identifier les facteurs de susceptibilité aux addictions, en s’intéressant tout particulièrement aux addictions sans substances, ainsi que les mécanismes impliqués dans leur développement, qui restent encore mal connus.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - Concernant le tabac, un besoin spécifique d’étude de l’effet des augmentations de prix sur la consommation a été formulé dans le cadre du programme national de lutte contre le tabac 2023-2027 ainsi qu’une demande de recherches concernant les arômes.

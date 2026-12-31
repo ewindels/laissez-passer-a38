@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2014
 
@@ -95,7 +94,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Contrôle de la circulation et du stationnement routiers
 
@@ -128,7 +126,6 @@ Le programme 751 « Radars » finance le déploiement de nouveaux dispositifs de
 Le présent CAS finance également le système de gestion des points du permis de conduire (envoi de lettres de retraits et de restitution de points), dont les dépenses sont portées par le programme 752. Il prendra également en charge les frais inhérents au remplacement des serveurs du système national du permis de conduire par ceux du nouveau permis de conduire.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Contrôle de la circulation et du stationnement routiers Mission PLF 2014 -->
 
 Le programme 753 contribue à la modernisation de la chaîne de traitement des infractions par la généralisation du procès-verbal électronique (PVé). En 2013, les forces de l’ordre seront dotées de 15 915 boîtiers de verbalisation électronique (dits PDA).
 
@@ -187,7 +184,6 @@ et crédits P 753 170 M€ 53 % 47 %
 #### Périmètre du CAS : 1 402 M€
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2014 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission Contrôle de la circulation et du stationnement routiers 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -215,7 +211,6 @@ et crédits P 753 170 M€ 53 % 47 %
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Contrôle de la circulation et du stationnement routiers Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2014 -->
 
 #### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR SECTION ET LIGNE
 
@@ -252,12 +247,10 @@ Les prévisions de recettes s'établissent pour 2014 à hauteur de 1,73 Md€, d
 - environ 0,07 Md€ sont liés à la progression prévisionnelle des amendes forfaitaires issues du contrôle automatisé (radars). Cette hausse prévisionnelle de recettes du contrôle automatisé s'explique par la poursuite du déploiement des radars de nouvelle génération ainsi que par la poursuite à terme systématique des conducteurs étrangers en infraction ;
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2014 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission Contrôle de la circulation et du stationnement routiers 11 -->
 
 - environ 0,03 Md€ de progression concernent les amendes forfaitaires hors contrôle automatisé (amendes issues du Pv électronique (Pvé) et carnets à souches) et les amendes forfaitaires majorées. S'agissant des amendes forfaitaires hors contrôle automatisé, on observe à mi-année 2013 une très forte montée en puissance des recettes issues des amendes Pvé et une forte baisse corrélative des recettes issues des amendes "carnets à souches". Néanmoins, l'ensemble des recettes Pvé et carnets à souches ont légèrement progressé à mi-année 2013 par rapport à l'exécution 2012 (+1,4%). Pour 2014, qui verra se poursuivre le déploiement du Pvé auprès des collectivités locales, il est également prévue une hausse de l'ensemble des recettes des amendes forfaitaires hors contrôle automatisé considérant l'effet positif de la substitution des "amendes carnets" à souches par les amendes Pvé. Concernant les amendes forfaitaires majorées, l'année 2012 avait enregistrée une baisse significative des recettes de cette nature par rapport à 2011 (-8,4%). Cette baisse avait été interprétée comme un effet de l'amélioration du taux de paiement spontané des amendes PVé au stade de l'amende forfaitaire (environ 60% observé) par rapport au taux qui était évalué pour les amendes "carnet à souches" autour de 45%. Néanmoins, cette tendance baissière des recettes des amendes forfaitaires majorées ne s'est pas confirmée au premier semestre 2013 malgré la confirmation d'un taux de paiement des amendes forfaitaires Pvé autour de 60% et un volume d'amendes forfaitaires émises par Pvé électronique beaucoup plus important en 2013. En effet, au premier semestre 2013 les recettes des amendes forfaitaires majorées enregistrent une hausse importante par rapport à l'exécution des recettes 2012 (+9,8%) qui est en partie liée à la hausse des recettes des amendes forfaitaires majorées issues des radars. Pour 2014, la prévision réalisée sur la base des données d'exécution à la mi-année 2013 concernant les amendes forfaitaires, majorées intègre une progression prudente par rapport à l'exécution 2012 de l'ordre de 4%.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Contrôle de la circulation et du stationnement routiers Mission RÉCAPITULATION DES CRÉDITS PLF 2014 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -283,7 +276,6 @@ Les prévisions de recettes s'établissent pour 2014 à hauteur de 1,73 Md€, d
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2014 Contrôle de la circulation et du stationnement routiers RÉCAPITULATION DES CRÉDITS Mission 13 -->
 
 #### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
@@ -310,7 +302,6 @@ Les prévisions de recettes s'établissent pour 2014 à hauteur de 1,73 Md€, d
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 751 -->
 
 # Radars
 
@@ -328,7 +319,6 @@ Les prévisions de recettes s'établissent pour 2014 à hauteur de 1,73 Md€, d
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Radars Programme n° 751 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -363,7 +353,6 @@ La politique de déploiement des radars automatiques décidée en 2002 et mise e
 Le parc de radars automatiques sera constitué à la fin de l’année 2013 d’environ 4 200 équipements,  permettant de couvrir la grande majorité des zones les plus dangereuses et accidentogènes du territoire.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2014 PROJET ANNUEL DE PERFORMANCES Programme n° 751 Radars 17 -->
 
 En 2014, le parc sera globalement maintenu à 4 200 équipements en assurant à la fois le renouvellement des systèmes les plus anciens et l’adaptation continue du parc aux enjeux de sécurité routière.
 
@@ -392,7 +381,6 @@ Enfin l’ANTAI poursuivra en 2014 ses efforts de modernisation du processus de 
 #### INDICATEUR 1.4 Disponibilité des radars
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Radars Programme n° 751 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -449,7 +437,6 @@ Remarque : Le graphique ci-dessous présente l’évolution de la vitesse moyenn
 Les prévisions et la cible tiennent compte de l’effet sur les comportements du déploiement des radars mobiles de nouvelle génération.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 751 Radars 19 -->
 
 L’évolution des vitesses moyennes depuis 2000 est la suivante (source des données : ONISR) :
 
@@ -514,7 +501,6 @@ Avertissement : La mesure de cet indicateur est entachée du même biais que cel
 Les prévisions et la cible tiennent compte de l’effet sur les comportements du déploiement des radars mobiles de nouvelle génération.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Radars Programme n° 751 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 L’évolution de la part des excès de vitesse supérieurs à 30 km/h est représentée par le graphique suivant (source des données : ONISR) :
 
@@ -598,7 +584,6 @@ La création de ce second sous-indicateur est consécutive à l’entrée en vig
 Les évolutions de la chaîne de traitement automatisé permettent d’améliorer progressivement la valeur de l’indicateur pour les véhicules immatriculés en France. A ce jour, environ 30 % des infractions ne donnent pas lieu à un avis de contravention pour des raisons techniques (absence de plaques à l’avant des motos, plaques sales, manque de luminosité pour lire les plaques d’immatriculation…) ou juridiques (présence de plusieurs véhicules sur la même photo, plaques étrangères non reconnues…).
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 751 Radars 21 -->
 
 La valeur pour l’année 2012 (72,5%) correspond à une situation exceptionnellement favorable. Après une légère baisse des prévisions pour 2013 et 2014, il est prévu une stabilisation à 72% à compter de 2015.
 
@@ -662,7 +647,6 @@ des radars concernant les véhicules ayant une immatriculation étrangère d'un 
 2011 2012 2013 2014 2015
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Radars Programme n° 751 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 #### INDICATEUR 1.4 : Disponibilité des radars
 
@@ -685,7 +669,6 @@ Mode de calcul : Il s’agit du rapport moyen annuel entre le nombre d’équipe
 Alors que la poursuite de la diversification des moyens de contrôle et le vieillissement du parc de radars n’avaient pas permis de conserver en 2010 et 2011 le niveau de disponibilité de 93% observé en 2009, l’année 2012 a enregistré un résultat exceptionnel avec un taux de disponibilité s’élevant à 94,5%. Cependant, la prévision actualisée pour 2013 a été revue légèrement à la baisse (soit 92% contre 93% prévu initialement) compte-tenu de la mise en place d’un nouveau marché de maintenance entraînant une nouvelle organisation du déroulement des prestations au cours du premier trimestre 2013. Ainsi, bien qu’une progression du taux de disponibilité des radars soit attendue à compter du second semestre 2013, il est probable que ce taux ne pourra pas atteindre la cible initiale de 93%. Pour 2014 et 2015, l’objectif de 93% est une cible réaliste, maintenant un juste équilibre entre taux de disponibilité et coûts de maintenance.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 751 Radars 23 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -714,7 +697,6 @@ Alors que la poursuite de la diversification des moyens de contrôle et le vieil
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Radars Programme n° 751 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 #### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -741,7 +723,6 @@ Alors que la poursuite de la diversification des moyens de contrôle et le vieil
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 751 Radars 25 -->
 
 <!-- tableau id=p025-t237 pages=25 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -762,7 +743,6 @@ Alors que la poursuite de la diversification des moyens de contrôle et le vieil
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -778,7 +758,6 @@ Alors que la poursuite de la diversification des moyens de contrôle et le vieil
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 27 -->
 
 #### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -843,7 +822,6 @@ Totaux 220 000 000
 L’évaluation des engagements non couverts par des paiements au 31/12/2013 s’élève à 67,5 M€. Ces engagements donneront lieu à des paiements sur l’année 2014. S’agissant d’un programme appartenant à un CAS, ce reste à payer ne nécessite pas d’ouverture de CP au titre de l’année 2014. Un montant de 1 817 763 € a été ajouté dans la rubrique des restes à payer au 31/12/2012 incluant les travaux de fin de gestion postérieurs au RAP 2012. Cette différence s’explique par une erreur technique dans la prise en compte de la consommation d’AE du P751, qui sera corrigée en 2014.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -896,7 +874,6 @@ L’action a pour finalité de tracer l’ensemble des dépenses relatives aux r
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 29 -->
 
 A ces coûts d’un montant de 60,15 M€ en AE et en CP s’ajoutent les coûts suivants :
 
@@ -921,7 +898,6 @@ En conséquence, les dépenses de fonctionnement concernent l’installation de 
 Le pilotage comprend la gestion du déploiement et de la maintenance des dispositifs au quotidien (présence de personnels des entreprises au sein du centre national de traitement de Rennes à des fins de télémaintenance et d’assistance technique), la supervision et la maintenance des télécommunications ainsi que l’assistance à maîtrise d’ouvrage, notamment dans le processus d’acquisition des équipements et prestations.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 Ces dépenses de fonctionnement couvrent, en AE et en CP, le pilotage du déploiement et du maintien en condition opérationnelle de :
 
@@ -975,7 +951,6 @@ Ces dépenses, pour un montant total de 25,67 M€ en AE et en CP, couvrent l’
 Par ailleurs, 1,71 M€ en AE et CP sont consacrés à l’acquisition de 104 véhicules des forces de l’ordre en remplacement de véhicules réformés.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 31 -->
 
 #### COÛTS SYNTHÉTIQUES
 
@@ -1026,7 +1001,6 @@ Remplacement d'anciens dispositifs et déploiement de nouveaux dispositifs au co
 Il est en ainsi prévu de remplacer notamment 220 radars mobiles par 110 radars mobiles-mobiles, 90 radars chantiers et 20 radars feux-rouges en 2014.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p032-t142 pages=32 -->
 - **Titre** : Maintenance sur l’année 2014 - Dispositifs moyens pondérés
@@ -1064,7 +1038,6 @@ La moyenne est calculée à partir de la somme, sur 12 mois, du nombre mensuel d
 Les dépenses de maintien en condition opérationnelle recouvrent les dépenses de maintenance préventive (nettoyage des vitres et vérifications réglementaires), les dépenses de maintenance curative pour faire face aux pannes et aux accidents ainsi qu’à l’évolution des logiciels. Ce poste intègre également les dépenses relatives au traitement du vandalisme.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 33 -->
 
 <!-- tableau id=p033-t140 pages=33 -->
 - **Titre** : Elles se répartissent comme suit :
@@ -1130,7 +1103,6 @@ Ces opérations liées à l’installation de panneaux d’annonce sont assimil�
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 Le coût d'installation d'un radar (hors radar mobile) comprend l'équipement de contrôle (radar, cabine, etc.) ainsi que les coûts relatifs au génie civil et au raccordement aux différents réseaux. Si le coût de l'équipement est globalement stable (sauf en cas de blindage de la cabine), celui relatif aux travaux de génie civil varie sensiblement en fonction du site retenu. 3. Pilotage du déploiement et du maintien en condition opérationnelle (23,18 M€ en AE et en CP)
 
@@ -1178,7 +1150,6 @@ Cette action couvre l'ensemble des dépenses relatives au traitement automatisé
 Depuis 2012, cette action retrace exclusivement les dépenses de l’Agence nationale de traitement automatisé des infractions (ANTAI) prises en charge par le programme 751 « Radars » au travers d’une subvention pour charges de service public ainsi que d’une dotation en fonds propres versée sous forme de subvention d’investissement.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 35 -->
 
 <!-- tableau id=p035-t149 pages=35 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1216,7 +1187,6 @@ La dotation en fonds propres (subvention d’investissement) permet d’assurer 
 En 2014, comme en 2013, la part de l’enveloppe dédiée au financement des dépenses d’investissement est versée en titre 7 et non en titre 3, afin de flécher l’utilisation de ces crédits.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 #### ACTION n° 03 Soutien au programme
 
@@ -1271,7 +1241,6 @@ Depuis la LFI 2013, le programme 751 prend en charge les frais de fonctionnement
 Au titre de 2014, comme en 2013, le montant des frais de fonctionnement à couvrir au titre du Programme 751 est évalué à 4,20 M€ en AE et en CP.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 37 -->
 
 <!-- tableau id=p037-t141 pages=37 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -1296,7 +1265,6 @@ Au titre de 2014, comme en 2013, le montant des frais de fonctionnement à couvr
 Étude spécifique (0,08 M€ en AE et en CP) : Le Laboratoire national de métrologie et d'essais apporte son expertise au département du contrôle automatisé (DCA) de la DSCR pour l'agrément des organismes de vérification des dispositifs de contrôle automatisé pour les franchissements d'une signalisation lumineuse fixe ou clignotante.
 
 <!-- p. 39 -->
-<!-- entete-page: PROGRAMME 752 -->
 
 # Fichier national du permis de conduire
 
@@ -1314,7 +1282,6 @@ Au titre de 2014, comme en 2013, le montant des frais de fonctionnement à couvr
 <!-- /sommaire -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Fichier national du permis de conduire Programme n° 752 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1335,7 +1302,6 @@ Ce programme s’inscrit dans la perspective générale du compte d’affectatio
 - l’amélioration de la sécurité routière en introduisant une nouvelle catégorie de permis (AM) pour la conduite des cyclomoteurs et des voiturettes. En 2014, les crédits du programme 752 porteront outre les dépenses relatives à l’information des titulaires d’un permis de conduire, les dépenses de maintenance courante et évolutive du fichier national ainsi que les dépenses relatives à l’hébergement et à l’exploitation des plates formes de production du nouveau permis sécurisé (serveurs et logiciels).
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2014 PROJET ANNUEL DE PERFORMANCES Programme n° 752 Fichier national du permis de conduire 41 -->
 
 En outre, et afin d’achever le déploiement du projet FAETON initié en 2010, le programme supportera les dépenses destinées à achever la conduite du projet et notamment les crédits résiduels relatifs à l’assistance à maîtrise d’ouvrage. Le responsable du programme s’appuie, pour l’exercice de sa fonction, sur les services du ministère de l’intérieur (délégation à la sécurité et de la circulation routières) et sur l’agence nationale des titres sécurisés (ANTS). La direction de l’application FAETON est confiée au service du Fichier national du permis de conduire (FNPC) implanté à Lognes. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1344,7 +1310,6 @@ En outre, et afin d’achever le déploiement du projet FAETON initié en 2010, 
 #### INDICATEUR 1.1 Evolution du nombre total de lettres de restitution et de retrait de points
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Fichier national du permis de conduire Programme n° 752 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1382,7 +1347,6 @@ Les lettres de restitution portent la référence « lettre 46 ». Elles sont co
 Les cibles pour 2015 ont été fixées respectivement à 7 700 000 lettres 46 et à 9 300 000 lettres 48. Elles sont stabilisées par rapport à 2014. Elles tiennent compte de la hausse constatée depuis 2012, et de la fin du déploiement du parc de radars fixes et mobiles fin 2013 avec 4 200 équipements. L’évolution du nombre de lettres 46 connaît une hausse importante entre la réalisation 2013 et la prévision 2013. En effet, depuis le 1er juillet 2011, le délai de restitution d’un point est passé de 1 an à 6 mois pour les excès de vitesse inférieurs à 20 km/h.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 752 Fichier national du permis de conduire 43 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1407,7 +1371,6 @@ Les cibles pour 2015 ont été fixées respectivement à 7 700 000 lettres 46 et
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Fichier national du permis de conduire Programme n° 752 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 #### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1430,7 +1393,6 @@ Les cibles pour 2015 ont été fixées respectivement à 7 700 000 lettres 46 et
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 752 Fichier national du permis de conduire 45 -->
 
 <!-- tableau id=p045-t237 pages=45 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1445,7 +1407,6 @@ Les cibles pour 2015 ont été fixées respectivement à 7 700 000 lettres 46 et
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Fichier national du permis de conduire Programme n° 752 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1459,7 +1420,6 @@ Les cibles pour 2015 ont été fixées respectivement à 7 700 000 lettres 46 et
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 752 Fichier national du permis de conduire 47 -->
 
 #### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1524,7 +1484,6 @@ Totaux 19 000 000 0 0 0
 Le solde des engagements non soldés au 31 décembre ne sera pas nul, comme l’indique l’échéancier ci-dessus, mais s’élèvera à 1 182 237 €. Il ne sera cependant pas nécessaire d’ouvrir des CP en loi de finances en 2014 pour les couvrir, en raison du report automatique des CP applicable au CAS. Ces engagements correspondent, comme en 2011 et en 2012, à des commandes de matériels et à des prestations d’assistance à maîtrise d’ouvrage pour lesquelles le service fait n’aura pu être attesté à la clôture de la gestion 2013.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Fichier national du permis de conduire Programme n° 752 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -1560,12 +1519,10 @@ Les crédits de cette action ont pour objet de financer, en 2014, l’édition e
 Les crédits demandés portent sur trois catégories de dépenses : - les dépenses relatives à l’édition et à l’affranchissement des courriers adressés aux titulaires de permis de conduire, soit au titre d’un retrait de points (lettres 48), soit au titre d’une restitution de points (lettres 46). Ces courriers estimés en 2014 à 17 millions font l’objet d’un marché triennal (2013-2015) avec l’Imprimerie nationale. La volumétrie retenue, en hausse par rapport à 2013 (+ 1,5 million de lettres), est justifiée par l’achèvement en 2013 du programme d’installation des radars fixes et mobiles (4 200 équipements pour l’ensemble du territoire à la fin de 2013). Ce poste de dépenses s’établit à 14,8 M€, le coût moyen par lettre étant de 0,87 € TTC (éditique et affranchissement compris) ;
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 752 Fichier national du permis de conduire 49 -->
 
 -la prise en charge des dépenses de tierce maintenance applicative (TMA) de l’application SNPC puis dans le courant de l’année 2014 du SI-FAETON. Ce poste de dépenses s’établit à 1,6 M€. - les dépenses d’exploitation et d’hébergement des plates-formes de l’application FAETON. Ce poste de dépenses représente 2,6 M€ pour la 1ère année d’exploitation.
 
 <!-- p. 51 -->
-<!-- entete-page: PROGRAMME 753 -->
 
 # Contrôle et modernisation de la politique de la circulation et du stationnement routiers
 
@@ -1584,7 +1541,6 @@ Les crédits demandés portent sur trois catégories de dépenses : - les dépen
 <!-- /sommaire -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1597,14 +1553,12 @@ Les crédits demandés portent sur trois catégories de dépenses : - les dépen
 La mise en œuvre de la dématérialisation de la gestion des infractions aux règles de la circulation routière sanctionnées par une amende forfaitaire s’est traduite à compter de 2011 par la réalisation du projet de procès-verbal électronique (PVe). L’objectif principal de cette réforme est de moderniser substantiellement, au profit des forces de l’ordre au sein de l’État et des collectivités territoriales (polices municipales), la gestion des amendes en substituant au carnet à souche des outils nomades de type PDA ou terminal informatique embarqué (TIE). A ce titre les forces de sécurité intérieure de l’État ont été dotées du PVé dans l’ensemble des départements de métropole et d’outre-mer en 2012, et le déploiement de la verbalisation électronique s’effectue progressivement au sein des collectivités territoriales volontaires. Cette réforme s’est traduite par la création par décret n° 2011-348 du 29 mars 2011 de l’Agence nationale de traitement automatisé des infractions (ANTAI), établissement public administratif placé sous tutelle du ministère de l’Intérieur. Cette agence succède à la direction du projet interministériel chargée du contrôle automatisé (DPICA). Le programme compte une unique action destinée à porter la subvention pour charges de service public versée à l’ANTAI au titre de sa mission de déploiement et de gestion du PVé pour le compte de l’État et des collectivités territoriales. La généralisation du PVe est achevée dans les services de l’État (services de police et de gendarmerie nationales) et déployée dans l’ensemble des régions, en métropole et outre-mer, depuis juin 2012, conformément au calendrier initial. La dotation complémentaire en PDA de la gendarmerie nationale est achevée depuis 2013, avec une dotation de 7 915 appareils sur un total de 15 915 PDA déployés au sein des services de l’Etat. Le nombre de messages d’infraction traités par semaine par le CNT de Rennes à partir du PVé est, sur les cinq premiers mois de 2013, de près de 1,6 millions de messages d’infraction par mois, contre 1,5 millions pour le contrôle automatisé. La mise en œuvre de la verbalisation électronique au sein des collectivités territoriales est en forte progression avec 19 communes de plus de 100 000 habitants raccordées et une prévision à fin 2013 de 33 communes. En outre, le nombre total de communes ayant commencé à verbaliser par le biais du Pvé était, en mai 2013, de 783, avec une prévision à fin 2013 supérieure à 1000 communes. En 2014, la totalité des communes de plus de 100 000 habitants devrait être couvertes (40 communes hors Paris) ainsi que 700 communes de 10 à 100 000 habitants. Pour 2014, l’objectif est d’atteindre un total de 23 millions d’avis de contravention traités par PVé, dont 6,4 millions pour l’État et 16,6 millions pour les collectivités territoriales (dont la Ville de Paris).  La prévision relative aux plaques étrangères est de 200 000 avis de contravention. En outre, il convient de souligner l’ouverture depuis le 19 avril 2013 aux collectivités territoriales, du centre d’appels de l’ANTAI dédié au Pvé, afin de favoriser notamment leur inscription au site antai.fr, opérationnel depuis la fin de l’année 2012. Les dépenses du programme 753 s’élèvent à 31,6 M€ pour 2014, sous la forme d’une subvention pour charges de service public relevant du Titre 3. Les dépenses de fonctionnement s’élèvent à 30,7 M€, dont 24,7 M€ au titre des dépenses d’éditique, d’affranchissement et de traitement des retours courrier (dont 7,5 M€ pour les amendes émises par les services de l’État, et 17,2 M€ pour celles émises par les polices municipales), ainsi que 6 M€ de dépenses de fonctionnement courant. Le programme porte enfin une partie de la masse salariale de l’agence (2,5 M€), 1/3 étant supporté par le programme 753, les 2/3 restants étant budgétés par le programme 751. Le responsable de programme dispose des services de la délégation à la sécurité et à la circulation routières pour l’exercice de sa mission. Il s’appuie sur l’ANTAI au titre du déploiement de la verbalisation électronique, opérateur de l’État dont il assure la tutelle. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2014 Contrôle et modernisation de la politique de la circulation et du stationnement routiers PROJET ANNUEL DE PERFORMANCES Programme n° 753 53 -->
 
 #### OBJECTIF 1 Assurer le déploiement de la généralisation du procès-verbal électronique au sein des services de l’Etat
 
 #### INDICATEUR 1.1 Part des procès-verbaux électroniques dans les contraventions de police de la circulation dressés par les services de l’Etat
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1637,7 +1591,6 @@ Le dénominateur correspond à l’ensemble des avis de contraventions aux règl
 La cible retenue pour 2015 est fixée à 90%. Elle correspond à l'objectif fixé dans le contrat d'objectif et de performance signé  entre l'Etat et l'ANTAI en mars 2012. Cette cible se justifie par le fait qu'en 2013, le plan de déploiement des PDA pour la police et la gendarmerie sera complètement achevé. Ainsi, en 2013, la prévision d'un taux de verbalisation de 80% devrait être réalisée. Par ailleurs, la réflexion en cours sur l'extension du PVe aux infractions de la 5ème classe (actuellement seules les contraventions de 4ème classe sont intégrées dans les PDA) devrait permettre d'atteindre la cible prévue en 2015 et à terme de se rapprocher des 100%.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2014 Contrôle et modernisation de la politique de la circulation et du stationnement routiers PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 753 55 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1662,7 +1615,6 @@ La cible retenue pour 2015 est fixée à 90%. Elle correspond à l'objectif fix�
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 #### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1685,7 +1637,6 @@ La cible retenue pour 2015 est fixée à 90%. Elle correspond à l'objectif fix�
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2014 Contrôle et modernisation de la politique de la circulation et du stationnement routiers PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 753 57 -->
 
 <!-- tableau id=p057-t237 pages=57 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1700,7 +1651,6 @@ La cible retenue pour 2015 est fixée à 90%. Elle correspond à l'objectif fix�
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1714,7 +1664,6 @@ La cible retenue pour 2015 est fixée à 90%. Elle correspond à l'objectif fix�
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2014 Contrôle et modernisation de la politique de la circulation et du stationnement routiers JUSTIFICATION AU PREMIER EURO Programme n° 753 59 -->
 
 #### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1777,7 +1726,6 @@ Totaux 31 559 321 0 0 0
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -1807,7 +1755,6 @@ L’évolution du montant de la subvention destinée à l’ANTAI en 2014 est co
 Cette enveloppe de 31,6 M€ est destinée à l’Agence nationale de traitement automatisé des infractions (ANTAI) en vue de couvrir les dépenses de fonctionnement induites par le déploiement du PVé (30,7 M€), ainsi qu’une quote-part de la masse salariale de l’agence (0,9 M€). La volumétrie des avis de contravention en 2014 est estimée à 23 millions dont 16,6 millions pour les collectivités territoriales et 6,4 millions pour les services de l’Etat. L’évolution à la baisse de cette subvention par rapport à 2013 (-1,2 M€) s’explique principalement par l’achèvement du programme d’équipement en matériel de verbalisation électronique des forces de l’ordre au sein de l’Etat en 2013. En 2014, l’ANTAI disposera au total d’un financement de l’État de 125,9 M€ en AE=CP, en tenant compte de la subvention versée par le programme 751 « radars » (94,3 M€).
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2014 Contrôle et modernisation de la politique de la circulation et du stationnement routiers OPÉRATEURS Programme n° 753 61 -->
 
 ## OPÉRATEURS
 
@@ -1840,7 +1787,6 @@ Cette enveloppe de 31,6 M€ est destinée à l’Agence nationale de traitement
 (1)  La réalisation 2012reprend la présentation du RAP 2012. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère. En 2012, les effectifs de l’ANTAI s’élevaient à 24 ETP pour un plafond fixé à 26 ETP. Sur ces 24 ETP affectés à l’opérateur, 6 étaient directement rémunérés par l’ANTAI et 18 étaient rémunérés par le ministère de l’intérieur contre remboursement de l’établissement aux programmes 176 « Police Nationale », 152 « Gendarmerie Nationale » de la Mission « Sécurité », et 216 « Conduite et pilotage des politiques de l’intérieur » de la Mission « Administration Générale Territoriale de l’Etat ». Ces 18 ETP pèsent sur le plafond d’emplois de ces programmes et n’apparaissent donc pas dans ce tableau récapitulatif consacré au programme 753. Le plafond d’emplois de l’opérateur est stable en LFI 2013 et PLF 2014 à 26 ETP.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 OPÉRATEURS PLF 2014 -->
 
 <!-- tableau id=p062-t154 pages=62 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -1858,7 +1804,6 @@ Cette enveloppe de 31,6 M€ est destinée à l’Agence nationale de traitement
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2014 Contrôle et modernisation de la politique de la circulation et du stationnement routiers OPÉRATEURS Programme n° 753 63 -->
 
 #### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -1899,7 +1844,6 @@ Cette généralisation a pour objectif de couvrir en 2014 85% des contraventions
 Il convient enfin de souligner le rendement supérieur du PVé par rapport aux carnets à souche et au timbre amende, au travers des critères de productivité, de recouvrement et de taux de contestation.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 OPÉRATEURS PLF 2014 -->
 
 #### 2 - Le pilotage stratégique de l’ANTAI
 
@@ -1942,7 +1886,6 @@ Conformément aux dispositions du décret du 29 mars 2011 et aux règles applica
 (1) voté
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2014 Contrôle et modernisation de la politique de la circulation et du stationnement routiers OPÉRATEURS Programme n° 753 65 -->
 
 <!-- tableau id=p065-t131 pages=65 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -1986,7 +1929,6 @@ Conformément aux dispositions du décret du 29 mars 2011 et aux règles applica
 (1) La réalisation 2012 reprend la présentation du RAP 2012. (2) LFI ou LFR le cas échéant. En 2012, les effectifs de l’ANTAI s’élevaient à 24 ETP pour un plafond fixé à 26 ETP. Sur ces 24 ETP affectés à l’opérateur, 6 étaient directement rémunérés par l’ANTAI et 18 étaient rémunérés par le ministère de l’intérieur contre remboursement de l’établissement aux programmes 176 « Police Nationale », 152 « Gendarmerie Nationale » de la Mission « Sécurité », et 216 « Conduite et pilotage des politiques de l’intérieur » de la Mission « Administration Générale Territoriale de l’Etat ». Le plafond d’emploi de l’opérateur est stable en PLF 2014 à 26 ETP (dont les 18 emplois précités), comme en LFI 2013.
 
 <!-- p. 67 -->
-<!-- entete-page: PROGRAMME 754 -->
 
 # Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières
 
@@ -2003,7 +1945,6 @@ Conformément aux dispositions du décret du 29 mars 2011 et aux règles applica
 <!-- /sommaire -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2020,7 +1961,6 @@ Le programme 754 « Contribution à l'équipement des collectivités territorial
 - la seconde, correspondant à 53 % du produit des autres amendes forfaitaires et des amendes forfaitaires majorées de la police de la circulation, après minoration au titre du financement des dépenses liées au déploiement du procès-verbal électronique supportées par le programme 753 « Contrôle et modernisation de la politique de la circulation et du stationnement routiers » et du montant attribué à l'Agence nationale pour la cohésion sociale et l'égalité des chances (ACSé) pour le financement du fonds instauré par l'article 5 de la loi n° 2007-297 du 5 mars 2007 relative à la prévention de la délinquance. Ce programme permet de prendre en compte le surplus de recettes engendrées par la généralisation du procès-verbal électronique qui a débuté en 2011. Les ressources supplémentaires générées par le déploiement de ce nouveau mode de verbalisation viennent consolider les moyens dont disposent les collectivités locales pour lutter contre la violence routière et améliorer les conditions de circulation. Le Comité des finances locales répartit le produit des amendes entre les collectivités territoriales. Les modalités de répartition mises en place permettent d’assurer une redistribution équitable et une mutualisation entre collectivités de niveaux différents et aux ressources inégales, notamment au regard des moyens pouvant être consacrés au contrôle du stationnement. La mise en place d’une politique efficiente en matière de sécurité routière est ainsi obtenue grâce aux projets innovants liés aux infrastructures routières et aux modes de transport financés par un grand nombre de collectivités territoriales. Les communes, EPCI et départements sont libres de choisir les opérations finançables par le produit des amendes de police en fonction des besoins prioritaires qu’ils identifient au plan local.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2014 Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES la circulation routières Programme n° 754 69 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2045,7 +1985,6 @@ Le programme 754 « Contribution à l'équipement des collectivités territorial
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 #### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2068,7 +2007,6 @@ Le programme 754 « Contribution à l'équipement des collectivités territorial
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2014 Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES la circulation routières Programme n° 754 71 -->
 
 <!-- tableau id=p071-t237 pages=71 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2081,7 +2019,6 @@ Le programme 754 « Contribution à l'équipement des collectivités territorial
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2095,7 +2032,6 @@ Le programme 754 « Contribution à l'équipement des collectivités territorial
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2014 Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de JUSTIFICATION AU PREMIER EURO la circulation routières Programme n° 754 73 -->
 
 #### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -2162,7 +2098,6 @@ Le programme 754 fonctionne sur une logique AE=CP. Il n’y a donc pas d’éch�
 La somme de 3 452 € concerne des CP non consommés en 2012 et reportés en 2013 pour la préfecture de l’Orne.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -2194,7 +2129,6 @@ En 2014, les dépenses du programme 754, d’un montant de 679,77 M€, se déco
 Le montant de ces dépenses correspond au niveau estimé des recettes encaissées au titre des amendes de la police de la circulation (hors amendes forfaitaires du contrôle automatisé).
 
 <!-- p. 75 -->
-<!-- entete-page: PROGRAMME 755 -->
 
 # Désendettement de l’État
 
@@ -2211,7 +2145,6 @@ Le montant de ces dépenses correspond au niveau estimé des recettes encaissée
 <!-- /sommaire -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Désendettement de l’État Programme n° 755 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2224,7 +2157,6 @@ Le montant de ces dépenses correspond au niveau estimé des recettes encaissée
 L’affectation au présent compte d’affectation spéciale de l’ensemble du produit des amendes de police de la circulation et du stationnement (exception faite des fractions affectées au FIPD et à l’AFITF) répond à une réforme d’ensemble. Cette réforme globale a pour objectif d’améliorer la lisibilité de la politique de sanction aux infractions au code de la route, tout en modernisant cette politique. La réforme globale a pour objectif d’améliorer la lisibilité de la politique de sanction aux infractions au code de la route, tout en modernisant cette politique. La réforme a ainsi permis de clarifier la gestion budgétaire des amendes de police en les rassemblant au sein du présent compte d’affectation spéciale et de porter la modernisation de l’action publique au travers du développement du procès verbal électronique (financé via le programme 753) qui permet la dématérialisation des amendes de police de la circulation à l’instar des celles issues du contrôle-sanction automatisé (programme 751). Le présent programme retrace ainsi le produit des amendes revenant à l’Etat sous forme de recettes non fiscales du budget général (ligne 2501 : « produit des amendes de police de la circulation et stationnement routiers »), conformément aux dispositions du c du 2° du B du I de l’article 62 de la loi du 29 décembre 2010 de finances pour 2011. Les recettes affectées au programme 755 puis reversées au budget général sont calculées selon la clef de répartition du produit des amendes entre l’Etat et les collectivités territoriales, arrêtées respectivement à 47% et 53% du produit des amendes forfaitaires (hors radars) et des amendes forfaitaires majorées après prélèvement au profit du FIPD et au profit du programme 753 (ANTAI). Pour mémoire, cette clef a été calculée sur la base de la répartition moyenne du produit des amendes hors radars forfaitaires et forfaitaires majorées entre l’Etat et les collectivités territoriales observée sur les années 2006 à 2009 et à donc été stabilisée à l’occasion de la réforme.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 755 Désendettement de l’État 77 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2249,7 +2181,6 @@ L’affectation au présent compte d’affectation spéciale de l’ensemble du 
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Désendettement de l’État Programme n° 755 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 #### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2272,7 +2203,6 @@ L’affectation au présent compte d’affectation spéciale de l’ensemble du 
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 755 Désendettement de l’État 79 -->
 
 <!-- tableau id=p079-t237 pages=79 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2285,7 +2215,6 @@ L’affectation au présent compte d’affectation spéciale de l’ensemble du 
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Désendettement de l’État Programme n° 755 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2299,7 +2228,6 @@ L’affectation au présent compte d’affectation spéciale de l’ensemble du 
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 755 Désendettement de l’État 81 -->
 
 #### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -2364,7 +2292,6 @@ Totaux 452 063 239 0 0 0
 Le versement des crédits au budget général se fait systématiquement en AE=CP ; il n’y a donc aucun engagement antérieur à couvrir par des CP ouverts au titre des exercices budgétaires suivants.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Désendettement de l’État Programme n° 755 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 #### JUSTIFICATION PAR ACTION
 

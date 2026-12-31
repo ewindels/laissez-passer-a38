@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2015
 
@@ -81,7 +80,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Financement des aides aux collectivités pour l’électrification rurale
 
@@ -106,7 +104,6 @@ a) les aides liées au financement d'une partie du coût des travaux de dévelop
 b) les frais liés à la gestion de ces aides.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Financement des aides aux collectivités pour l’électrification rurale Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2015 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -126,7 +123,6 @@ b) les frais liés à la gestion de ces aides.
 (+ : excédent ;   - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2015 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission Financement des aides aux collectivités pour l’électrification rurale 9 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
@@ -141,7 +137,6 @@ b) les frais liés à la gestion de ces aides.
 L’article 7 de la loi n° 2011-1978 du 28 décembre 2011 de finances rectificatives pour 2011 ayant institué le compte d’affectation spéciale intitulé « Financement des aides aux collectivités territoriales pour l’électrification rurale » (CAS FACÉ) définit les modalités de calcul de la contribution due par les gestionnaires de réseaux publics de distribution de l’électricité, codifiée à l’article L.2224-31 du code général des collectivités territoriales (CGCT) et alimentant ce compte. Cette contribution est assise sur le nombre de kilowattheures (kWh) distribués à des clients finals à partir des ouvrages exploités en basse tension l’année précédant celle du versement de la contribution. Le taux de la contribution est fixé annuellement par un arrêté des ministres chargés du budget et de l’énergie. L’arrêté du 30 juillet 2014 fixe le taux de cette contribution pour l’année 2014. Celui-ci est de 0,035119 centime d’euro par kWh pour les communes de moins de 2 000 habitants et de 0,175593 centime d’euro par kWh pour les autres communes. L’application d’un taux différencié entre les communes urbaines et rurales contribue à assurer une péréquation dans le financement des travaux de développement et d’adaptation des réseaux de distribution publique d’électricité.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Financement des aides aux collectivités pour l’électrification rurale Mission RÉCAPITULATION DES CRÉDITS PLF 2015 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -170,7 +165,6 @@ L’article 7 de la loi n° 2011-1978 du 28 décembre 2011 de finances rectifica
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2015 Financement des aides aux collectivités pour l’électrification rurale RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -185,7 +179,6 @@ L’article 7 de la loi n° 2011-1978 du 28 décembre 2011 de finances rectifica
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 793 -->
 
 # Électrification rurale
 
@@ -203,7 +196,6 @@ L’article 7 de la loi n° 2011-1978 du 28 décembre 2011 de finances rectifica
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Électrification rurale Programme n° 793 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -228,7 +220,6 @@ Le présent programme est la traduction financière du soutien aux actions de re
 ### INDICATEUR 2.2 Coût moyen du km de fil nu pris en charge par les aides du CAS FACE
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 793 Électrification rurale 15 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -258,7 +249,6 @@ L’objectif est mesuré par deux indicateurs, l’un ciblé sur l’évolution 
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Électrification rurale Programme n° 793 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 Précisions méthodologiques
 
@@ -303,7 +293,6 @@ Chiffres basés sur les stocks des inventaires 2011 et 2013 (valeur du stock 201
 L’effort poursuivi par les AODE est croissant au regard de la volonté de résorber les DMA, véritable enjeu local pour ces autorités.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 793 Électrification rurale 17 -->
 
 ### OBJECTIF n° 2 : Sécurisation des réseaux basse tension en fils nus
 
@@ -346,7 +335,6 @@ Précisions méthodologiques
 Les stocks de fil nu sont encore importants à ce jour. Les AODE ne sont pas toutes sensibles aux besoins de réduction de ces conducteurs, et certaines zones non sujettes aux vents violents ne nécessitent pas systématiquement le remplacement des fils nus. On peut prévoir un rythme de résorption de ces fils nus assez lent sur l’ensemble de la période.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Électrification rurale Programme n° 793 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -385,7 +373,6 @@ Les stocks de fil nu sont encore importants à ce jour. Les AODE ne sont pas tou
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 793 Électrification rurale 19 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -422,7 +409,6 @@ Les stocks de fil nu sont encore importants à ce jour. Les AODE ne sont pas tou
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Électrification rurale Programme n° 793 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
 <!-- tableau id=p020-t237 pages=20 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -437,7 +423,6 @@ Les stocks de fil nu sont encore importants à ce jour. Les AODE ne sont pas tou
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 793 Électrification rurale 21 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -460,7 +445,6 @@ Les stocks de fil nu sont encore importants à ce jour. Les AODE ne sont pas tou
 Les crédits du programme « Électrification rurale » sont répartis par type de travaux éligibles à un cofinancement. Chaque sorte d’opérations correspond à une action du programme et bénéficie à ce titre d’une enveloppe prévisionnelle de crédits. La définition technique de chaque type de travaux a été précisée par l’arrêté du 27 mars 2013 pris en application du décret n° 2013-46 du 14 janvier 2013 relatif aux aides pour l'électrification rurale (NOR: DEVR1305608A), mentionné au 9e alinéa du I de l’article L. 2224-31 du Code général des collectivités territoriales.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Électrification rurale Programme n° 793 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 <!-- tableau id=p022-t170 pages=22 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -495,7 +479,6 @@ Les crédits du programme « Électrification rurale » sont répartis par type 
 Le délai moyen de réalisation des projets aidés par le CAS, des études de maîtrise d’œuvre à l’achèvement des travaux, est estimé à quatre ans, avec des paiements de 35 % du total la première année d’exécution, de 38 % la deuxième, de 15 % la troisième et 12 % la dernière. L’engagement couvre le montant total de la subvention accordée par arrêté. À la fin de la troisième année suivant celle de l’engagement des aides, les subventions engagées non utilisées sont annulées (sauf dérogation justifiée). Les premiers budgets du CAS ont été bâtis sur le même rythme de consommation. Toutefois, les deux premières années de gestion du CAS relativisent fortement l’hypothèse d’une consommation de 35 % la première année. L’exécution de l’exercice 2014 devrait permettre de conforter cette analyse.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 793 Électrification rurale 23 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -542,7 +525,6 @@ Les travaux relatifs à la résorption des départs mal alimentés concernent le
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Électrification rurale Programme n° 793 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 Les travaux relatifs à l’extension des réseaux relèvent de l’application des dispositions de l’article L. 342-11 du code de l’énergie. ACTION n° 05 Enfouissement et pose en façade
 
@@ -589,7 +571,6 @@ Il s’agit de travaux réalisés pour des raisons esthétiques (intégration de
 Sont éligibles aux aides relevant de cette action, les travaux portant sur des départs dont le linéaire de la portion traitée comporte plus de 50 % de fils nus ─ hors fils nus faible section. Sont également éligibles à ces mêmes aides, les travaux permettant de résorber définitivement, et au titre d’une même et seule année, tous les départs mal alimentés restants du réseau basse tension en fils nus de faible section.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 793 Électrification rurale 25 -->
 
 ### ACTION n° 07 Sécurisation des fils nus de faible section
 
@@ -636,7 +617,6 @@ Les frais de fonctionnement du CAS concernent les frais logistiques et de foncti
 Cette action regroupe les frais et charges de fonctionnement de la mission en charge du financement de l’électrification rurale, issue d’une convention de gestion entre les services de l’État et le groupe Électricité de France
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Électrification rurale Programme n° 793 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 (EDF) incluant notamment la mise à disposition d’agents des industries électriques et gazières ainsi que la location de bureaux et de salles de réunion pour la tenue du Conseil à l’électrification rurale. Un effort d’optimisation des moyens de fonctionnement accordés à la mission en charge du financement de l’électrification rurale est par ailleurs envisageable, notamment dans la perspective d’un potentiel déménagement. ACTION n° 09 Déclaration d’utilité publique (Très haute tension)
 
@@ -673,7 +653,6 @@ Les demandes d’aides au titre de cette action doivent être présentées par l
 Cette action a pour objet d’aider au renforcement anticipé de départs de réseaux sous maîtrise d’ouvrage d’autorités organisatrices de la distribution d’électricité endommagés par des intempéries, voire à l’enfouissement de ces départs si cette opération est de nature à réduire les risques de destruction en cas d’intempéries ultérieures. Cette action était précédemment portée par le programme 794. Cette action prend donc en compte les engagements afférents à ce type de travaux uniquement depuis le 1er janvier 2013. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 793 Électrification rurale 27 -->
 
 <!-- tableau id=p027-t198 pages=27 -->
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
@@ -688,7 +667,6 @@ L’aide porte sur le surcoût relatif au renforcement ou à l'enfouissement des
 Les demandes d’aides doivent faire l’objet d’un dossier établi par l’autorité organisatrice de la distribution d’électricité, cosigné par le gestionnaire de réseau de distribution concerné et être présentées dans un délai maximum de six mois suivant la survenance des intempéries. L’avis du gestionnaire de réseaux concerné doit être sollicité ; en cas d’avis défavorable, l’avis du Conseil à l’électrification rurale mentionné au 9e alinéa du I de l’article L. 2224-31 du Code général des collectivités territoriales est également sollicité.
 
 <!-- p. 29 -->
-<!-- entete-page: PROGRAMME 794 -->
 
 # Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries
 
@@ -704,7 +682,6 @@ OPÉRATIONS DE MAÎTRISE DE LA DEMANDE D’ÉLECTRICITÉ, DE PRODUCTION D’ÉLE
 <!-- /sommaire -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries Programme n° 794 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -723,7 +700,6 @@ Le présent programme est la traduction financière du soutien apporté par le c
 ### INDICATEUR 1.2 Sites isolés ayant bénéficié d’une desserte en électricité en outre-mer
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2015 Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 794 31 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -745,7 +721,6 @@ Les aides de ce programme contribuent à assurer l’alimentation électrique de
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries Programme n° 794 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 Précisions méthodologiques
 
@@ -781,7 +756,6 @@ Tout comme les demandes de dossiers concernant les sites isolés en métropole. 
 Une opération sur le cirque de Mafate à la Réunion augmente sensiblement le nombre de dossiers pour 2014. Ce sont en tout, 316 opérations qui sont prévues en programmation sur 5 ans sur ce seul site de Mafate. En 2014, 17 dossiers sont instruits, et 60 dossiers sont prévus en moyenne à l’année sur le reste de la programmation.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2015 Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 794 33 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -814,7 +788,6 @@ Une opération sur le cirque de Mafate à la Réunion augmente sensiblement le n
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries Programme n° 794 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -845,7 +818,6 @@ Une opération sur le cirque de Mafate à la Réunion augmente sensiblement le n
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2015 Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 794 35 -->
 
 <!-- tableau id=p035-t237 pages=35 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -858,7 +830,6 @@ Une opération sur le cirque de Mafate à la Réunion augmente sensiblement le n
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries Programme n° 794 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -880,7 +851,6 @@ Les crédits du programme 794 sont répartis par type de travaux éligibles à u
 Il s’agit principalement d’opérations de travaux spécifiques et ponctuelles visant à proposer une solution technique et économique plus intéressante que celles proposées dans les travaux éligibles aux aides du programme 793.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2015 Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries JUSTIFICATION AU PREMIER EURO Programme n° 794 37 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -945,7 +915,6 @@ Totaux 7 400 000 8 244 017 3 033 136 1 930 000
 Le poids du programme 794 au sein du CAS FACÉ est de moindre ampleur, car celui-ci est mobilisable pour des actions ponctuelles sur le réseau, des actions sur des unités de production décentralisées d’électricité, notamment dans les départements et régions d’outre-mer (DROM) ou lorsqu’il s’agit d’encourager la production d’électricité à partir de sources renouvelables.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries Programme n° 794 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -988,7 +957,6 @@ La justification économique de chaque opération de production décentralisée 
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2015 Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries JUSTIFICATION AU PREMIER EURO Programme n° 794 39 -->
 
 Cette action a pour objet d’aider à la réalisation d’opérations de production à partir d’installations de proximité en zone non interconnectée, lorsque ces opérations sont justifiées économiquement en évitant ou en différant des solutions classiques d’extension qui se révéleraient plus coûteuses.
 
@@ -1030,7 +998,6 @@ La participation des autorités organisatrices de la distribution d’électrici
 L’intérêt économique peut s’apprécier opération par opération ou sur l’ensemble des opérations proposées. L'intérêt économique de chaque action de MDE est apprécié au moyen d'une fiche synthétique établissant une comparaison détaillée entre le coût actualisé de l'opération classique de renforcement évitée ou différée et celui de la solution alternative de MDE envisagée. L’intérêt économique peut s’apprécier opération par opération ou sur l’ensemble des opérations proposées par l’autorité organisatrice de la distribution d’électricité.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries Programme n° 794 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 ### ACTION n° 05 Déclaration d’utilité publique (Très haute tension) - (Engagements antérieurs au 1er janvier 2013)
 

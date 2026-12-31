@@ -33,7 +33,6 @@ errata: []
 #### Septembre 2021
 
 <!-- p. 3 -->
-<!-- entete-page: COUR DES COMPTES 3 -->
 
 # SOMMAIRE
 
@@ -70,7 +69,6 @@ errata: []
 21 RÉPONSES DE L’ADMINISTRATION ET DE L’ORGANISME CONCERNÉ
 
 <!-- p. 4 -->
-<!-- entete-page: 4 LE DÉPLOIEMENT PAR L’ANAH DU DISPOSITIF « MAPRIMERÉNOV’ » : PREMIERS ENSEIGNEMENTS -->
 
 # PROCÉDURES ET MÉTHODES
 
@@ -91,7 +89,6 @@ La collégialité intervient pour conclure les principales étapes des procédur
 L’enquête a été notifiée le 4 février 2021 à l’Agence nationale de l’habitat (Anah), à la direction du budget, au secrétariat général du ministère de la transition écologique, à la direction de l’habitat, de l’urbanisme et des paysages, à la direction générale de l’aménagement, du logement et de la nature.
 
 <!-- p. 5 -->
-<!-- entete-page: COUR DES COMPTES 5 -->
 
 L’entretien de fin de contrôle a eu lieu le 6 mai 2021, en présence du contre-rapporteur.
 
@@ -106,7 +103,6 @@ Le projet de rapport a été délibéré, le 7 juillet 2021 par la cinquième ch
 Il a été examiné et approuvé, le 15 juillet 2021, par le comité du rapport public et des programmes de la Cour des comptes, composé de M. Moscovici, Premier président, Mme Camby, rapporteure générale du comité, M. Andréani, Mme Podeur, MM. Charpy et Gautier, présidents de chambre de la Cour, MM.  Martin, Meddah, Lejeune, Advielle et Mme  Bergogne, présidents de chambres régionales et territoriales des comptes, M. Viola et Mme Soussia, présidents de section, Mme Hirsch, Procureure générale, entendue en ses avis.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 LE DÉPLOIEMENT PAR L’ANAH DU DISPOSITIF « MAPRIMERÉNOV’ » : PREMIERS ENSEIGNEMENTS -->
 
 # SYNTHÈSE
 
@@ -125,7 +121,6 @@ Celui-ci se traduit notamment par une multiplication de supports de communicatio
 Contrairement aux dispositifs antérieurs, notamment le programme « Habiter mieux agilité », les aides de MaPrimeRénov’ ne visent pas prioritairement à réduire la précarité énergétique des propriétaires très modestes mais à soutenir plus largement la rénovation énergétique.
 
 <!-- p. 7 -->
-<!-- entete-page: COUR DES COMPTES 7 -->
 
 Ainsi, MaPrimeRénov’ répond à des travaux simples et souvent uniques, tels que le changement de chauff age ou l’isolation de fenêtres, ce qui ne favorise pas le bouquet de travaux complémentaires qui permettrait souvent d’éliminer les passoires thermiques (logements en étiquettes F et G)1. Aucun gain de consommation énergétique minimal n’est requis.
 
@@ -134,7 +129,6 @@ C’est pourquoi une évaluation de l’effi  cacité de MaPrimeRénov’ dans l
 \1. Les passoires thermiques sont évaluées en 2020 à hauteur de 4,8 millions de logements.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 LE DÉPLOIEMENT PAR L’ANAH DU DISPOSITIF « MAPRIMERÉNOV’ » : PREMIERS ENSEIGNEMENTS -->
 
 ##### Conclusions principales de l’audit
 
@@ -155,7 +149,6 @@ MaPrimeRénov’ s’adresse à la quasi-totalité des propriétaires, sans gain
 - Recommandation 4 Évaluer, en 2023, l’impact de MaPrimeRénov’ dans la lutte contre la précarité énergétique des ménages les plus modestes (Ministère chargé du logement ; Ministère de la transition écologique)
 
 <!-- p. 9 -->
-<!-- entete-page: COUR DES COMPTES 9 -->
 
 # INTRODUCTION
 
@@ -184,7 +177,6 @@ Au-delà, la pérennité comme la stabilité du dispositif et de son financement
 2. Les gains énergétiques de ce programme ont été évalués à 43,7 % en moyenne par logement, soit 1 000 GWh économisés grâce aux travaux réalisés en 2020 et 176 000 t de CO2 économisées par an. 3. Cour des comptes, L’efficience des dépenses fiscales relatives au développement durable, communication à la commission des finances du Sénat, septembre 2016.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 LE DÉPLOIEMENT PAR L’ANAH DU DISPOSITIF « MAPRIMERÉNOV’ » : PREMIERS ENSEIGNEMENTS -->
 
 ### I - DE LA LUTTE CONTRE LA PRÉCARITÉ ÉNERGÉTIQUE À LA MASSIFICATION DE LA RÉNOVATION ÉNERGÉTIQUE : UN CHANGEMENT DE MODÈLE
 
@@ -221,7 +213,6 @@ Source : Cour des comptes d’après Sdes, MTE, septembre 2020
 4. Loi n° 2009-967 du 3 août 2009 de programmation relative à la mise en œuvre du Grenelle de l’environnement. 5. Loi n° 2010-788 portant engagement national pour l’environnement. 6. ONPE, les chiffres-clés de la précarité énergétique, janvier 2021.
 
 <!-- p. 11 -->
-<!-- entete-page: COUR DES COMPTES 11 -->
 
 La précarité énergétique peut relever de quatre causes : la vulnérabilité et la faiblesse des revenus des ménages ; la mauvaise qualité thermique du logement, liée à des désordres techniques ou au caractère défectueux du système de chauffage ; le coût de l’énergie et l’absence d’outils de compréhension et de maitrise de sa consommation.
 
@@ -250,7 +241,6 @@ La loi énergie climat puis la programmation pluriannuelle de l’énergie ont, 
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 LE DÉPLOIEMENT PAR L’ANAH DU DISPOSITIF « MAPRIMERÉNOV’ » : PREMIERS ENSEIGNEMENTS -->
 
 ##### B - MaPrimeRénov’ doit permettre la massification des rénovations
 
@@ -281,7 +271,6 @@ En effet, au-delà des aides de l’Anah, différents dispositifs et programmes 
 \7. Loi n° 2019-1479 du 28 décembre 2019. 8. Déciles : si l’on ordonne la distribution des revenus, les déciles sont les valeurs qui partagent cette distribution en 10 parties d’effectifs égaux. 9. Loi de finances n° 2020-1721 du 29 décembre 2020. 10. Soit un seul geste d’efficacité énergétique.
 
 <!-- p. 13 -->
-<!-- entete-page: COUR DES COMPTES 13 -->
 
 - la TVA à taux réduit de 5,5 %, qui s’applique aux équipements mais aussi aux travaux connexes à leur installation. Le nombre de bénéficiaires de cette mesure n’est pas connu, mais 310 000 entreprises ont déclaré à ce titre des travaux pour un montant de 1 250 M€ en 2020 ;
 
@@ -312,7 +301,6 @@ Ainsi, l’Agence sert d’intermédiaire dans le dispositif d’intervention qu
 Ce montage impose dès lors une gouvernance modifiée et parallèle de l’Agence, intégrant les services de l’État, par l’intermédiaire d’un comité de pilotage et d’un comité de trésorerie ad hoc.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 LE DÉPLOIEMENT PAR L’ANAH DU DISPOSITIF « MAPRIMERÉNOV’ » : PREMIERS ENSEIGNEMENTS -->
 
 ###### Une organisation adaptée à l’enjeu
 
@@ -335,7 +323,6 @@ Le site maprimerenov.gouv.fr permet le dépôt de la demande et le suivi de son 
 Pour réduire la fracture numérique, le réseau d’opérateurs d’accompagnement des usagers est mobilisé. Un guide de l’usager a été établi par l’Agence, dès février 2020, et actualisé en novembre 2020. Une vidéo présentant le parcours numérique de la demande d’aide est également disponible en ligne.
 
 <!-- p. 15 -->
-<!-- entete-page: COUR DES COMPTES 15 -->
 
 La dématérialisation vise à réduire les délais d’instruction et de paiement. Si ces délais ont été stabilisés en avril 2021 et sont conformes aux annonces (instruction effectuée en 17 jours en moyenne et paiement en 15 jours), l’information relative à ces délais reste quelque peu confuse : l’instruction est réalisée, d’après la banque de questions de décembre 2020, en deux mois maximum (au-delà, l’absence de réponse vaut rejet), mais dans un délai de quatre mois selon le site service-public.fr. Docaposte s’engage de son côté à instruire 80 % des demandes en cinq jours.
 
@@ -348,7 +335,6 @@ Au 30 juin 2021, 382 000 demandes avaient été déposées et 297 000 engagées 
 Source : Site France Relance, données au 31 décembre 2020
 
 <!-- p. 16 -->
-<!-- entete-page: 16 LE DÉPLOIEMENT PAR L’ANAH DU DISPOSITIF « MAPRIMERÉNOV’ » : PREMIERS ENSEIGNEMENTS -->
 
 Les dossiers MaPrimeRénov’ ont engendré, en 2020, 1,5 Md€ de travaux pour plus de 570 M€ de primes versées, soit une réversion de TVA estimée à 82 M€ et une création de recettes pour les collectivités au travers de la contribution foncière des entreprises (CFE).
 
@@ -371,7 +357,6 @@ Pour autant, le plan de relance présenté par le Premier ministre le 3 septembr
 12. Au moment où s’est achevé le contrôle de la Cour, l’Agence n’avait procédé à aucun recouvrement des dossiers non conformes à la suite des contrôles sur place effectués en 2020. Ces opérations ont été initiées seulement en 2021. Sur 249 dossiers non conformes, une procédure de retrait total ou partiel est engagée pour 190 dossiers.
 
 <!-- p. 17 -->
-<!-- entete-page: COUR DES COMPTES 17 -->
 
 ##### C - Un équilibre à trouver entre ambition quantitative et résultat qualitatif
 
@@ -394,7 +379,6 @@ De ce point de vue, les ratios de MaPrimeRénov’ se rapprochent de ceux consta
 \13. La confirmation de ces gains de performance énergétique dépend aussi des comportements quotidiens des occupants des logements, notamment dans l’usage des équipements de chauffage et de rafraîchissement qui peuvent provoquer un effet rebond en matière de consommation énergétique. 14. Le ministre des finances, de l’économie et de la relance de la France a déclaré devant l’Assemblée nationale le 15 juillet 2021 que, plutôt que des gestes de travaux uniques, MaPrimeRénov’ devra privilégier à terme la rénovation globale dont l’efficacité énergétique est plus grande.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 LE DÉPLOIEMENT PAR L’ANAH DU DISPOSITIF « MAPRIMERÉNOV’ » : PREMIERS ENSEIGNEMENTS -->
 
 Du point de vue de la population concernée, les deux dispositifs restaient centrés, en 2020, sur les ménages les plus précaires, de l’ordre de 64 % de ménages très modestes pour MaPrimeRénov’, contre 56 % pour « Habiter Mieux ». Avec l’élargissement en 2021 de l’assiette des ayants-droit de MaPrimeRénov’, ces résultats pourraient toutefois évoluer.
 
@@ -403,7 +387,6 @@ Dans le cadre des réflexions en cours au sein de l’Agence sur la pertinence d
 Si une convergence des dispositifs est souhaitable pour qu’ils soient mieux lisibles, il conviendra de veiller à conserver les plus-values de chaque aide.
 
 <!-- p. 19 -->
-<!-- entete-page: COUR DES COMPTES 19 -->
 
 # CONCLUSION
 
@@ -416,7 +399,6 @@ Alors que la loi n°2021-1104 du 22 août 2021 portant lutte contre le dérègle
 À l’article 155 de cette même loi, les performances énergétiques sont ramenées à l’obtention de l’étiquette C en lieu et place de la cible basse consommation (BBC). Des interrogations demeurent sur la capacité du dispositif MaPrimeRénov’ à financer sur le long terme des travaux lourds.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 LE DÉPLOIEMENT PAR L’ANAH DU DISPOSITIF « MAPRIMERÉNOV’ » : PREMIERS ENSEIGNEMENTS -->
 
 Dans son rapport « Rénover mieux : leçons d’Europe » de novembre 2020, le Haut-conseil pour le climat préconisait de « supprimer d’ici trois ans les aides aux gestes individuels pour MaPrimeRénov’ et les certificats d’économie d’énergie (CEE), et de n’offrir que des aides conditionnées à l’atteinte d’un niveau de performance (que l’aide soit globale ou qu’elle inclue un groupe de gestes cohérents avec un parcours global) et au recours à une assistance à la maîtrise d’ouvrage, qui doit devenir la clé de voûte du soutien public à la rénovation. ».
 
@@ -425,7 +407,6 @@ Le débat entre les tenants de la massification, qui permet d’espérer un prem
 C’est pourquoi une évaluation, au plus tard en 2023 et à laquelle la Cour serait susceptible de contribuer, sera nécessaire pour apprécier le flux réel des aides et des travaux réalisés, la simplicité et la rapidité d’instruction et de versement, ainsi que l’efficience énergétique, sociale et en matière de qualité de l’air du programme MaPrimeRénov’.
 
 <!-- p. 21 -->
-<!-- entete-page: COUR DES COMPTES 21 -->
 
 # RÉPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNÉS
 
@@ -436,7 +417,6 @@ C’est pourquoi une évaluation, au plus tard en 2023 et à laquelle la Cour se
 26 Réponse du Président de l’Agence nationale de l’habitat (Anah)
 
 <!-- p. 22 -->
-<!-- entete-page: 22 LE DÉPLOIEMENT PAR L’ANAH DU DISPOSITIF « MAPRIMERÉNOV’ » : PREMIERS ENSEIGNEMENTS -->
 
 ##### RÉPONSE DU PREMIER MINISTRE
 
@@ -459,7 +439,6 @@ Le Gouvernement souscrit pleinement à cette recommandation qui vise à unifier 
 Au cours de l’année 2020 et au début de l’année 2021, MaPrimeRénov’ a d’ores et déjà fait l’objet d’une intense communication et d’efforts de lisibilité à travers une campagne dédiée portée par l’ADEME, des informations spécifiques adressées à l’égard des artisans et la mobilisation des conseillers du réseau FAIRE qui sont les premiers relais de connaissance sur le dispositif vis-à-vis des ménages.
 
 <!-- p. 23 -->
-<!-- entete-page: COUR DES COMPTES 23 -->
 
 Par ailleurs, pour améliorer la connaissance des conseillers FAIRE sur les aides financières et spécialement MaPrimeRénov’, une cellule nationale d’appui à l’égard de leur réseau, composée d’agents de l’administration centrale, de l’Anah et de l’ADEME a été mise en place au 1er semestre 2021 et veille à stabiliser les éléments de doctrine ou lever des incompréhensions de fonctionnement du dispositif. En maîtrisant mieux les dispositifs, les conseillers sont en position de mieux informer les usagers.
 
@@ -480,7 +459,6 @@ Afin de pouvoir financer la dynamique actuellement observée, j’ai rendu des a
 La Cour recommande d’évaluer, avant la fin 2021, les gains énergétiques de MaPrimeRénov’ (Recommandation n°3).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 LE DÉPLOIEMENT PAR L’ANAH DU DISPOSITIF « MAPRIMERÉNOV’ » : PREMIERS ENSEIGNEMENTS -->
 
 Comme le note la Cour, la massification des travaux de rénovation énergétique concourt à l’objectif de baisse des émissions des logements. L’efficacité énergétique des rénovations bénéficiant d’aides publiques est essentielle pour notre capacité à assurer, dans la durée, la décarbonation de ce secteur et le renforcement des objectifs attendus dans le futur. Il importe donc de façon générale de poursuivre l’objectif de massification tout en continuant d’augmenter l’efficacité moyenne des rénovations réalisées.
 
@@ -501,7 +479,6 @@ Leur suivi sera poursuivi dans la durée notamment dans le cadre de l’observat
 Afin de lutter efficacement contre la précarité énergétique, les montants des forfaits de MaPrimeRénov’ diminuent lorsque les revenus du demandeur croissent, ce qui constitue un choix structurant par rapport au crédit d’impôt transition énergétique, désormais supprimé, qui ne tenait compte que du coût des travaux.
 
 <!-- p. 25 -->
-<!-- entete-page: COUR DES COMPTES 25 -->
 
 En 2020, MaPrimeRénov’ était ouverte uniquement aux ménages aux ressources modestes et très modestes, selon les plafonds de ressources de l’Anah : les ménages très modestes ont représenté 76 % du volume financier de la prime, contre 24 % pour les ménages modestes.
 
@@ -516,7 +493,6 @@ Je souhaite par ailleurs attirer l’attention de la Cour sur la question de la 
 Telles sont les observations que je souhaitais porter à votre connaissance.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 LE DÉPLOIEMENT PAR L’ANAH DU DISPOSITIF « MAPRIMERÉNOV’ » : PREMIERS ENSEIGNEMENTS -->
 
 ##### RÉPONSE DU PRÉSIDENT DE L’AGENCE NATIONALE DE L’HABITAT (Anah)
 

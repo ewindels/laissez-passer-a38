@@ -44,7 +44,6 @@ relatif à l’orientation et à la réussite des étudiants,
 ## PAR Mme Frédérique VIDAL, ministre de l’enseignement supérieur, de la recherche et de l’innovation
 
 <!-- p. 3 -->
-<!-- entete-page: – 3 – -->
 
 EXPOSÉ DES MOTIFS
 
@@ -61,7 +60,6 @@ Pour ce faire, il convient de renforcer de manière significative les articulati
 Cet effort en matière d’orientation est le socle sur lequel pourra se construire la nouvelle procédure d’entrée dans l’enseignement supérieur qui est mise en place au travers du présent projet de loi. Cette procédure est ordonnée autour d’un objectif global de personnalisation des parcours et des formations.
 
 <!-- p. 4 -->
-<!-- entete-page: – 4 – -->
 
 La procédure nationale d’inscription dans l’enseignement supérieur constitue la clef de voûte de cet effort de personnalisation. Elle était jusqu’alors organisée autour de critères limitatifs qui ont mécaniquement conduit, dans les formations où le nombre de candidatures excédait les capacités d’accueil, à user du mécanisme de départage par tirage au sort. 169 formations ont ainsi été concernées au cours du premier tour de la procédure « Admission Post Bac » en 2017.
 
@@ -76,7 +74,6 @@ Enfin, les dispositions du présent projet de loi permettront de diminuer, dès 
 En cohérence avec ces objectifs généraux, l’article 1er détermine les nouvelles modalités de l’accès au 1er cycle de l’enseignement supérieur. Il réaffirme le droit général d’accès à l’enseignement supérieur pour toute personne titulaire du baccalauréat et vient lui associer un objectif de politique publique, la réussite des étudiants, assorti d’un instrument qu’est la personnalisation des parcours et dispositifs d’accompagnement.
 
 <!-- p. 5 -->
-<!-- entete-page: – 5 – -->
 
 Afin d’assurer à chaque étudiant de bénéficier d’une juste information quant à l’accès et aux enjeux de chaque formation supérieure, cet article institue une procédure nationale de préinscription tout au long de l’année de terminale. Cette procédure permettra notamment aux candidats de prendre connaissance des attendus de chaque formation au cours de sa scolarité lycéenne. Les candidats seront ainsi informés de l’organisation des cursus de 1er cycle, du contenu des formations de leur choix et des possibilités d’insertion professionnelles qui y sont associées. Les candidats pourront également prendre connaissance des attendus de chaque formation, qui seront définis par chaque établissement au sein d’un cadre national.
 
@@ -87,7 +84,6 @@ Sur cette base et après analyse, les établissements seront en mesure de propos
 Lorsque les demandes d’inscription excèdent les capacités d’accueil d’une formation, les établissements d’enseignement supérieur prononcent les admissions dans les limites des capacités d’accueil compte tenu de la cohérence entre le projet de formation du candidat, les acquis de sa formation et ses compétences d’une part et les caractéristiques de la formation d’autre part.
 
 <!-- p. 6 -->
-<!-- entete-page: – 6 – -->
 
 Enfin, cet article confie au recteur le rôle de garant du bon fonctionnement de ces nouvelles modalités d’accès dans le premier cycle. En particulier, dès lors qu’aucune proposition n’aura été faite à un candidat, il appartiendra à l’autorité académique de lui proposer une inscription dans l’enseignement supérieur qui prenne en compte son projet. Une fois cette proposition acceptée par le candidat, l’inscription est prononcée par le recteur. Le droit d’accès des bacheliers aux formations du supérieur sera ainsi garanti.
 
@@ -102,7 +98,6 @@ L’article 3 conforte la couverture dont les étudiants bénéficient au titre 
 L’article 4 participe à l’amélioration des conditions d’accès et d’accueil dans l’enseignement supérieur par l’instauration d’une contribution destinée à favoriser l’accompagnement  social, sanitaire, culturel et sportif des étudiants. Elle financera également les actions de prévention et d’éducation à la santé à destination des étudiants.
 
 <!-- p. 7 -->
-<!-- entete-page: – 7 – -->
 
 Cette contribution unique se substituera au droit de médecine préventive, à la fraction des droits d’inscription allouée au fonds de solidarité pour le développement des initiatives étudiantes ainsi qu’aux cotisations facultatives instaurées par les établissements afin de bénéficier des activités sportives et culturelles qu’ils proposent.
 
@@ -119,7 +114,6 @@ Le bénéficiaire du droit de césure conserve sa qualité d’étudiant.
 Enfin, l’article 6 procède à des mesures de coordination textuelles et précise l’application du présent projet de loi outre-mer.
 
 <!-- p. 9 -->
-<!-- entete-page: – 9 – -->
 
 PROJET DE LOI
 
@@ -144,7 +138,6 @@ de la recherche et de l’innovation
 Signé : Frédérique VIDAL
 
 <!-- p. 10 -->
-<!-- entete-page: – 10 – -->
 
 ## Article 1er
 
@@ -177,7 +170,6 @@ I. – L’article L. 612-3 du code de l’éducation est ainsi modifié :
 « III. – Lorsque l’effectif des candidatures excède les capacités d’accueil d’une formation, les inscriptions sont prononcées par le président ou le directeur de l’établissement dans la limite des capacités d’accueil, au regard de la cohérence entre, d’une part, le projet de formation du candidat, les acquis de sa formation et ses compétences et, d’autre part, les caractéristiques de la formation.
 
 <!-- p. 11 -->
-<!-- entete-page: – 11 – -->
 
 # 8
 
@@ -196,7 +188,6 @@ I. – L’article L. 612-3 du code de l’éducation est ainsi modifié :
 « VII. – L’autorité académique propose aux candidats domiciliés dans la région académique auxquels aucune proposition d’admission n’a été faite dans le cadre de la procédure nationale de préinscription une inscription dans une formation en tenant compte, d’une part, des caractéristiques de cette dernière et, d’autre part, des acquis de leur formation et de leurs compétences. Cette proposition fait l’objet d’un dialogue préalable avec le candidat. Avec l’accord de ce dernier, l’autorité académique prononce son inscription dans la formation proposée. »  ;
 
 <!-- p. 12 -->
-<!-- entete-page: – 12 – -->
 
 # 12
 
@@ -243,7 +234,6 @@ b) Le deuxième alinéa est remplacé par les dispositions suivantes :
 c) Le quatrième alinéa est supprimé ;
 
 <!-- p. 13 -->
-<!-- entete-page: – 13 – -->
 
 # 7
 
@@ -294,7 +284,6 @@ b) Il est inséré, après l’article L. 162-1-12, l’article L. 262-2, qui de
 « 1° Les périodes d’études mentionnées au 1° de l’article L. 351-14-1, lorsque le régime d’assurance vieillesse de base des professions libérales est le premier régime d’affiliation à l’assurance vieillesse après lesdites études ; »
 
 <!-- p. 14 -->
-<!-- entete-page: – 14 – -->
 
 # 19
 
@@ -349,7 +338,6 @@ Toutefois :
 1° Tant qu’elles ne viennent pas à remplir à d’autres titres les conditions les conduisant à être rattachées à d’autres organismes pour la prise en charge de leurs frais de santé en cas de maladie ou de maternité, les personnes rattachées, au 31 août 2018, en tant qu’étudiants, pour une telle prise en charge, aux organismes délégataires mentionnés aux troisième et quatrième alinéas de l’article L. 160-17 du code de la sécurité sociale, dans sa rédaction antérieure à la présente loi, le demeurent au plus tard jusqu’aux dates mentionnées au 2°. À compter de ces dates, la prise en charge de leurs frais de santé en cas de maladie ou de maternité est assurée par les organismes du régime général ;
 
 <!-- p. 15 -->
-<!-- entete-page: – 15 – -->
 
 # 32
 
@@ -386,7 +374,6 @@ II. – Après l’article L. 841-4 du même code, il est ajouté un article L. 
 « Art. L. 841-5. – I. – Une contribution destinée à favoriser l’accompagnement social, sanitaire, culturel et sportif des élèves et étudiants et à conforter les actions de prévention et d’éducation à la santé réalisées à leur intention est instituée au profit des lycées publics ou privés sous contrat dispensant des formations d’enseignement supérieur, des établissements publics d’enseignement supérieur, des établissements d’enseignement supérieur privés d’intérêt général et des centres régionaux des œuvres universitaires et scolaires.
 
 <!-- p. 16 -->
-<!-- entete-page: – 16 – -->
 
 # 6
 
@@ -429,7 +416,6 @@ II. – Après l’article L. 841-4 du même code, il est ajouté un article L. 
 « V. – La contribution est acquittée auprès du centre régional des œuvres universitaires et scolaires dans le ressort territorial duquel l’établissement a son siège.
 
 <!-- p. 17 -->
-<!-- entete-page: – 17 – -->
 
 # 16
 
@@ -472,7 +458,6 @@ Après l’article L. 611-11 du même code, il est ajouté un article L. 611-11-
 I. – Au premier alinéa de l’article L. 681-1 et aux articles L. 683-1 et L. 684-1 du même code, la référence : « loi n° 2016-1828 du 23 décembre 2016 portant adaptation du deuxième cycle de l’enseignement supérieur français au système Licence-Master-Doctorat » est remplacée par la référence : « loi n°        du         relative à l’orientation et à la réussite des étudiants » et après la référence : « L. 611-8 » est insérée la référence : « L. 611-11-1 ».
 
 <!-- p. 18 -->
-<!-- entete-page: – 18 – -->
 
 # 2
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 1 -->
 
 ## ANALYSES DE L’EXECUTION DU BUDGET DE
 
@@ -37,7 +36,6 @@ errata: []
 #### MAI 2012
 
 <!-- p. 2 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 2 -->
 
 # Mission
 
@@ -66,7 +64,6 @@ Programme 142 – Enseignement supérieur et recherches agricoles
 ## Programme 231 – Vie étudiante
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 3 -->
 
 # Sommaire
 
@@ -95,7 +92,6 @@ Programme 142 – Enseignement supérieur et recherches agricoles
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 5 -->
 
 <!-- tableau id=p005-t222 pages=5 -->
 - **Titre** : Synthèse
@@ -120,7 +116,6 @@ D’autre part, l’architecture interne de la MIRES repose largement sur une lo
 En deuxième lieu, si la mission a bénéficié de crédits en augmentation et si le ministère de l’enseignement supérieur et de la recherche et les opérateurs qui lui sont rattachés ont été exonérés de l’effort de réduction des effectifs, la MIRES n’en fait pas moins apparaître un certain nombre de sujets de préoccupation au regard des crédits disponibles ou dépenses fiscales prévues et des besoins qui leur font face. Il s’agit en particulier de la dépense fiscale associée au crédit impôt recherche, des bourses versées aux étudiants et des engagements de la France vis-à-vis de l’agence spatiale européenne.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 La dette de contribution de la France auprès de l’agence spatiale européenne culmine à 441,3 M€ en 2011, en hausse de 80 M€ par rapport au point haut déjà atteint en 2010 et ce alors même que la dotation versée par l’Etat à ce titre a augmenté de 70 M€ en 2011. La perspective d’un apurement de cette dette désormais repoussée à 2015 fera peser dans les crédits de la MIRES jusqu’à cette date des charges héritées du passé.
 
@@ -129,7 +124,6 @@ La sous-budgétisation du programme 231 - Vie étudiante relevée par la Cour de
 La dépense fiscale associée au crédit impôt recherche était estimée dans le PLF 2011 à 2,275 Md€ pour une créance fiscale constituée par les entreprises de 5,094 Md€. La différence tient aux modalités selon lesquelles ces créances se traduisent sous forme de réduction d’impôt ou de remboursement direct, dont les conditions ont été par deux fois modifiées, en 2009 et en 2011, rendant les estimations particulièrement délicates à réaliser. En l’espèce, la question n’est pas de savoir si le niveau de la dépense fiscale à prendre en compte dans la construction des lois de finances va rejoindre celui des créances fiscales constituées par les entreprises mais quand cette évolution interviendra, avec un risque en termes de soutenabilité qui peut être estimé en valeur médiane à un montant de l’ordre de 2 Md€ à échéance 2013 ou 2014. Dès 2011, l’exécution fait apparaître un dépassement de plus de 575 M€ par rapport au cadrage du PLF, cadrage pourtant reproduit presqu’à l’identique dans le PLF 2012.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 7 -->
 
 La troisième et dernière série de difficultés a trait aux modalités financières du passage des universités aux responsabilités et compétences élargies, auxquelles 30 nouveaux établissements ont accédé en 2011, portant à 86 le nombre d’opérateurs gérés dans ce cadre. Les subventions pour charges de service public notifiées aux opérateurs du programme 150 - Recherche et enseignement supérieur s’élèvent en 2011 à 10,4 Md€ donnant un relief tout particulier aux conditions dans lesquelles ces dotations sont arbitrées, leur exécution suivie et présentée dans les documents budgétaires à destination du Parlement.
 
@@ -140,7 +134,6 @@ Plus généralement, les modalités de programmation des dotations allouées aux
 En outre, l’autonomie nouvelle dont bénéficient ces établissements ainsi que la place accrue dans le dispositif de recherche et d’enseignement supérieur qui leur est accordée plaident pour que soit renforcé le niveau d’information qui est fourni sur ces établissements dans le cadre des documents budgétaires, y inclus les investissements d’avenir. Il n’est en effet pour l’heure rendu compte de leurs données budgétaires que de façon globale.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ##### Appréciation de la Cour sur la gestion de la mission en 2011
 
@@ -165,7 +158,6 @@ Au titre de l’exercice 2011, la Cour formule neuf recommandations principales 
 - Mettre régulièrement à jour les données affichées s’agissant de la répartition des crédits par action et engager une réflexion sur le mode de calcul retenu pour la part de la masse salariale consacrée à la recherche au sein du programme 150 - Formations supérieures et recherche universitaire.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 9 -->
 
 - Rendre compte dans la partie opérateurs du programme 150 - Formations supérieures et recherche universitaire des budgets votés et exécutés par chacun des opérateurs passés aux responsabilités et compétences élargies selon un format permettant d’éviter d’alourdir à l’excès les documents annexés aux lois de finances. Réduire, le cas échéant, le volume des informations produites sur les opérateurs des autres programmes.
 
@@ -182,7 +174,6 @@ Au titre de l’exercice 2011, la Cour formule neuf recommandations principales 
 - Faire apparaître dans les RAP et les PAP les montants dont les opérateurs de la mission bénéficient au titre des investissements d’avenir, retracer les éventuels transferts de crédits budgétaires engendrés par la mise en œuvre des investissements d’avenir, veiller à la cohérence des actions menées dans ce cadre et de celles conduites au sein de la MIRES et inscrire les investissements d’avenir dans des indicateurs de performance.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 11 -->
 
 # Introduction
 
@@ -199,12 +190,10 @@ En second lieu, les crédits de la MIRES sont pour une très large part exécut�
 [^1]: 1 Soit 368,542 Md€ aux termes de l’article 82 de la LFI 2 « la principale priorité du Gouvernement », exposé général des motifs du PLF 2011, p.13 3 tome 2, p.139
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 MIRES se monte ainsi à 233 000 équivalents temps plein au terme de la LFI, soit plus de 90 % du plafond d’emploi de la mission et près des deux tiers des emplois des opérateurs de l’Etat. Dans ces conditions, la manière dont les subventions pour charges de service public sont attribuées aux opérateurs, dont ces derniers rendent compte de leur usage et dont il en est fait état dans les documents budgétaires à destination du Parlement revêt une importance décisive. Le déploiement dans les universités des responsabilités et compétences élargies qui s’est poursuivi en 2011 appelle à cet égard une attention particulière.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 13 -->
 
 ## I - LA PROGRAMMATION ET L’EXECUTION
 
@@ -225,7 +214,6 @@ En outre, la Cour recommande depuis plusieurs années que le périmètre du prog
 [^4]: 4 Une évolution est déjà intervenue dans la LFI 2011 avec le transfert du budget des centres de culture scientifique, technique et industrielle du programme 172 vers le programme 186, soit 3,6 M€. Comme ils en ont fait part dans leurs réponses aux observations provisoires de la Cour, le ministère de l’enseignement supérieur et de la recherche et le ministère de la culture et de la communication souhaitent connaître les conclusions de l’inspection qu’ils ont conjointement missionnée sur l’évolution des établissements d’enseignement supérieur relevant du ministère de la culture et de la communication, avant de se prononcer sur la redéfinition éventuelle du programme 186. 5 Des réponses aux observations provisoires de la Cour, il ressort que le ministère de l’agriculture est favorable à ce que soit organisé à moyen terme, comme cela est fait pour l’enseignement général, le déversement a posteriori des crédits de l’enseignement supérieur court du programme 143 vers le programme 142.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ##### Moyens consacrés à l'enseignement supérieur dans les différentes
 
@@ -259,7 +247,6 @@ La situation est moins problématique, s’agissant de la recherche. Les dotatio
 A ce stade, c’est le rapport sur les politiques nationales de recherche et de formations supérieures qui permet de donner une vision globale des crédits budgétaires destinés à ces politiques, qui plus est avec retard, s’agissant en particulier des crédits recherche. 6 Rapport sur les politiques nationales de recherche et de formations supérieures annexé au projet de loi de finances pour 2012, p.189.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 15 -->
 
 #### 2 - L’architecture de la mission et les fonctions de synthèse et de coordination
 
@@ -290,7 +277,6 @@ La mission est structurée dans une logique de responsables de programmes : deux
 [^7]: 7 Direction générale pour l’enseignement supérieur et l’insertion professionnelle 8 Direction générale pour la recherche et l’innovation
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Par delà l’énonciation des thématiques couvertes par ses programmes, l’architecture de la MIRES épouse de fait la manière dont la tutelle s’exerce sur les opérateurs, selon que celle-ci fait intervenir de manière exclusive ou quasi-exclusive le MESR (programmes 150, 231 et 172), est plus largement partagée avec d’autres ministères (programme 187 et 193) ou passe d’abord par d’autres ministères (programmes 190, 192, 191, 186 et 142). C’est ainsi plus à une logique de gestion qu’à une logique de politique publique que répond la structuration de la MIRES.
 
@@ -301,7 +287,6 @@ La Cour avait regretté dans ses précédentes notes d’exécution budgétaires
 De même, l’organisation interne du MESR a introduit une transversalité entre les politiques d’enseignement supérieur et de 9 Selon la réponse aux observations provisoires de la Cour transmise par la direction des affaires financières du MESR et concertées avec les responsables des programmes de la MIRES, le ministère de l’enseignement supérieur et de la recherche et le ministère de la défense sont opposés à cette proposition, le ministère de la défense estimant qu’une éventuelle évolution du programme 191 ne pourrait être étudiée que dans le cadre des travaux du prochain budget pluriannuel et de la prochaine loi de programmation militaire. 10 Au terme du décret du 26 novembre 2010, le ministre de l’enseignement supérieur et de la recherche « prépare les décisions du Gouvernement relatives à l’attribution des ressources et des moyens alloués par l’Etat dans le cadre de la mission interministérielle « Recherche et enseignement supérieur ». A cet effet, les autres ministres lui présentent leurs propositions de crédits de recherche. »
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 17 -->
 
 recherche avec des services communs aux deux directions générales (DGESIP et DGRI) sur les questions de stratégie territoriale, d’emploi scientifique, de grands projets immobiliers, d’information scientifique et technique et de politique documentaire. Un accord de service passé entre ces deux directions et la DGRH renforcera ces structures transversales afin de pouvoir assurer pleinement une coordination en matière d’emploi au service des politiques de recherche et de formation11.
 
@@ -318,7 +303,6 @@ Pour qu’une telle présentation soit totalement pertinente, il faudrait néanm
 Le programme 150 comporte 15 actions : 3 concernent les différents niveaux de formation avec, en LFI 2011, 2,7 Md€ pour la formation en licence, 2,3 Md€ pour la formation en master et 0,3 Md€ pour la formation en doctorat ; 7 actions correspondent aux grands champs de recherche, pour un total d’environ 3,5 Md€12. Ce découpage 11 DGESIP, réponse à la question 1 12 Réponse DGESIP à la question 1 apparaît vertueux en ce qu’il permet de relier les crédits budgétaires à des objectifs de politique publique.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Tout le problème est que les données présentées au travers de ces actions résultent d’un calcul effectué sur la base de l’ancien système de répartition des moyens des universités, le système dit San Rémo, pour l’année 2006. Depuis, seules les mesures nouvelles budgétaires clairement identifiées, comme le plan licence, viennent s’imputer sur l’action spécifiquement concernée. Pour le reste, la base évolue d’année en année de façon homothétique13.
 
@@ -331,7 +315,6 @@ La cartographie des budgets opérationnels de programme et des unités opératio
 [^13]: 13 Cf. réponse DGESIP à la question 4 14 Réponse DGESIP à la question 1
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 19 -->
 
 Faut-il modifier radicalement la structure de la MIRES ?
 
@@ -356,7 +339,6 @@ Le niveau d’information fourni dans les projets annuels de performances (PAP) 
 [^15]: 15 Cf. avis du contrôleur budgétaire et comptable ministériel du 15 mars 2011
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Ce choix, qui n’est pas nouveau, aboutit à une situation paradoxale dans laquelle il est rendu compte de l’académie des sciences de l’outre mer qui comporte 3 emplois, mais non d’universités comme Paris VI, Strasbourg ou Lyon 1 dont les crédits de masse salariale dépassent pour chacune 250 M€. Ce choix mérite d’être réexaminé maintenant que les universités sont pour leur quasi-totalité passées aux responsabilités et compétences élargies.
 
@@ -365,7 +347,6 @@ La loi sur les libertés et les responsabilités des universités du 10 août 20
 Il est vrai que l’adjonction aux RAP et PAP d’informations par université d’un niveau de détail comparable à ce qui existe pour les opérateurs du programme 187 poserait un problème de volume, alors même que les documents budgétaires fournis au titre de la MIRES sont déjà très consistants. L’ajout, à titre indicatif, d’un tableau récapitulant par université leur subvention pour charges de service public et leur budget global voté et exécuté ne viendrait toutefois qu’alourdir d’une à deux pages les RAP et les PAP, tout en apportant une information très précieuse. Par delà ce simple constat chiffré, des formes pourraient être trouvées pour rendre compte de façon un peu plus détaillée de la gestion des universités non pas dans leur ensemble chaque année mais, par exemple, par vague de contrats quinquennaux16.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 21 -->
 
 Recommandation n°1 : Redéfinir le périmètre du programme 186 - Recherche culturelle et culture scientifique, de sorte qu’il porte l’effort de recherche dans le domaine culturel. Supprimer le programme 191 - Recherche duale (civile et militaire) et intégrer les financements qu’il retrace dans les subventions versées au CNES et au CEA. Identifier au sein du programme 142 - Enseignement supérieur et recherche agricoles l’ensemble des moyens affectés à la recherche et à l’enseignement supérieur agricoles.
 
@@ -378,7 +359,6 @@ Recommandation n°4: Rendre compte dans la partie opérateurs du programme 150 -
 [^16]: 16 Dans sa réponse aux observations provisoires de la Cour, le directeur des affaires financières du MESR renvoie aux éléments déjà présentés dans les rapports et projets annuels de performance ainsi qu’aux réponses fournies aux questionnaires parlementaires, mettant en avant les difficultés techniques qui s’attachent à l’actualisation des montants par actions figurant dans les documents budgétaires et celles liées au nombre d’opérateurs concernés pour ce qui est du niveau d’information présenté sur les universités. La direction du budget quant à elle « partage le souci exprimé par la Cour d’améliorer l’architecture globale de la mission, de réaliser des efforts en matière de consolidation des moyens consacrés par l’Etat à la politique de recherche et d’enseignement supérieur et d’harmoniser les différentes composantes de la mission en matière de performance ». La réponse du directeur du budget aux observations provisoires de la Cour insiste notamment sur « les modifications ou adaptations à mettre en œuvre afin que la structure du programme 150 soit une image fidèle et réaliste de l’exécution des crédits, tout en conservant un haut niveau d’information à destination du Parlement», citant, parmi les moyens « d’offrir une présentation plus détaillée des opérateurs, en lien avec les enjeux qu’ils représentent », « une présentation regroupant par exemple les universités par typologie (généraliste, scientifique, avec ou sans médecine,…). »
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ##### finances. Réduire, le cas échéant, le volume des informations produites sur les opérateurs des autres programmes.
 
@@ -410,7 +390,6 @@ La comparaison des structures de consommation par titres de la MIRES entre 2007 
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 23 -->
 
 #### 2 - Les crédits 2011 au regard des crédits 2010
 
@@ -455,7 +434,6 @@ L’exécution se situe finalement en hausse de 256,19 M€ en AE et de 373 M€
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 25 -->
 
 ### C - LA PROGRAMMATION DES CREDITS
 
@@ -476,7 +454,6 @@ Le taux d’exécution s’établit en 2011 à 99,9 %. Ce résultat, comparable 
 [^17]: 17 avis du 22 février 2011 18 avis du 15 mars 2011 19 courrier du 1er avril 2011
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 #### 2 - Les dépenses sur cinq ans
 
@@ -505,7 +482,6 @@ Entre 2007 et 2011, les crédits de la MIRES ont connu une évolution particuli�
 [^20]: 20 Les évolutions des programmes 150 et 231 sont respectivement majorées et minorées par suite du transfert en 2010 depuis le programme 231 vers le programme 150 de la masse salariale et des effectifs de certains personnels universitaires.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 27 -->
 
 ## II - LE PILOTAGE DES MOYENS ALLOUES A
 
@@ -536,7 +512,6 @@ crédits ouverts a été respectée en AE et en CP (article 14 de la LOLF) ; −
 15 de la LOLF). Il n’en demeure pas moins que les crédits dont bénéficie la MIRES posent question au regard des principes d’annualité, d’unité et d’universalité (articles 1, 6 et 8 de la LOLF), s’agissant du mode de financement des investissements d’avenir, et au regard du principe de sincérité (article 32 de la LOLF) s’agissant des impasses budgétaires récurrentes du programme 231.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 #### 2 - Les conditions de gestion
 
@@ -577,7 +552,6 @@ Premièrement, comme les années précédentes, la Cour constate que la réserve
 [^21]: 21 La situation des EPSCP diffère de celle des EPST et des EPIC au regard de la circulaire 2MPAP du 19 juillet 2010, cette dernière ne s’appliquant pas aux EPSCP. Pour les EPST et les EPIC, la subvention notifiée pour la préparation des budgets n’est pas nette de la réserve, mais les arrêtés attributifs de subventions le sont.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 29 -->
 
 En deuxième lieu, le MESR gère des opérations immobilières d’ampleur dont le plan Campus sur lequel la précédente note d’exécution budgétaire avait porté l’accent. Dans son rapport public thématique de novembre 2011 intitulé « le campus de Jussieu : les dérives d’une réhabilitation mal conduite », la Cour relève que la compréhension des causes des dérives rencontrées dans cette opération et de la chaîne des responsabilités qui les a rendues possibles sont indispensables pour éviter que des situations semblables n’affectent les grands chantiers immobiliers universitaires projetés pour les années à venir dans le cadre du plan Campus et des investissements d’avenir.
 
@@ -592,7 +566,6 @@ S’agissant des mouvements intervenus en gestion sur les programmes recherche d
 Le décret du 30 novembre portant ouverture et annulation de crédits à titre d’avance a annulé 30,6 M€ en AE et 31,4 M€ en CP, dont - 27,2 M€ en AE et -28,2 M€ en CP sur le programme 172, avec un schéma reposant sur des redéploiements internes au sein du programme. Sur ces montants, 26,7 M€ en AE et 27,7M€ en CP ont été annulés pour permettre des ouvertures jugées nécessaires à l’exécution des programmes 150 et 231. Le décret du 9 décembre portant virement de crédits a enfin transféré 41,5M€ vers le programme 231.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 C’est ainsi que l’on constate une baisse des dépenses brutes du programme 172 tant en AE qu’en CP par rapport à 2010 (-97 M€ en CP ; -89 M€ en AE), plus sensible que celle qui était prévue par le PLF 2011 au regard du PLF 2010 (-45,4 M€ en CP).
 
@@ -603,7 +576,6 @@ S’agissant du programme 150, une annulation de crédits de 0,5 M€ en AE et C
 L’annulation par décret d’avance et les mouvements de fongibilité asymétrique ont été intégrés au schéma de fin de gestion du programme, la DGESIP estimant que « en fin de gestion, la ressource disponible sur le titre 3 du programme 150 s’est avérée insuffisante pour couvrir la totalité des dépenses de personnel des établissements passés aux responsabilités et compétences élargies »22. Le déficit de ressources au regard des besoins estimés a été également comblé par le dégel en AE et en CP des crédits de subventions pour charges de service public et des autres crédits hors partenariats public-privé sur la réserve de précaution, à hauteur de 69,9 M€. Au total, par rapport au schéma gestion prévu dans le cadre de la loi de finances pour 2011, les redéploiements effectués pour 22 Réponse à la question 10 combler la masse salariale des établissements passés aux RCE se sont montés à 99 M€23. Il est revenu au point III.d sur la pertinence de ces redéploiements.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 31 -->
 
 ##### Recommandation n°5 : Notifier les subventions pour charges de service public aux opérateurs nettes de la réserve de précaution.
 
@@ -620,7 +592,6 @@ La MIRES se caractérise par la part des emplois Etat affectés chez les opérat
 Le passage des universités aux RCE s’est traduit par la baisse des emplois rémunérés par l’Etat affectés chez les opérateurs (qui passent de 150 039 en 2008 à 25 039 en 2011) et la montée en puissance corrélative 23Soit la différence entre les notifications initiales de crédits aux établissements passés aux RCE et leurs notifications au 31 décembre 2011 (réponse de la direction du budget du 24 février 2012). Cette différence est rapportée à une exécution 2010 supérieure à hauteur de 50 M€ à celle prévue pour 2010 dans le cadre de la construction du PLF 2011, au calcul d’un GVT résiduel de 23 M€ pour les établissements passés aux RCE en 2009, 2010 et 2011, à des ajustements divers pour 9 M€ (dont le surcoût lié à l’affiliation des établissements aux Assedic) et à une surexécution du titre 2 en 2011 ayant limité les possibilités de fongibilité asymétrique à hauteur de 17 M€. 24 Les données fournies dans les RAP sont en ETPT pour le plafond d’emploi ministériel et en ETP pour le plafond d’emploi opérateurs.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 des emplois sous plafond rémunérés par les opérateurs (de 104 968 ETP en 2008 à 226 882 en 2011).
 
@@ -629,7 +600,6 @@ L’exécution 2010 fait apparaître un niveau d’emplois sous plafond en lég�
 .
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 33 -->
 
 <!-- tableau id=p033-t209 pages=33 -->
 |  | LFI 2011 › Plafond d'emploi ministériel (ETPT) › Emplois Etat hors opérate urs | LFI 2011 › Plafond d'emploi ministériel (ETPT) › Emplois Etat affectés dans les opérateurs | LFI 2011 › Plafond d'emplois opérateurs (ETP) › Emplois sous plafond rémunérés par les opérateurs | LFI 2011 › Total emplois sous plafond | Exécution 2011 › Plafond d'emploi ministériel (ETPT) › Emplois Etat hors opérateur s | Exécution 2011 › Plafond d'emploi ministériel (ETPT) › Emplois Etat affectés dans les opérateurs | Exécution 2011 › Plafond d'emplois opérateur s (ETP) › Emplois sous plafond rémunérés par les opérateurs | Exécution 2011 › Total emplois sous plafond |
@@ -675,7 +645,6 @@ MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR  34
 Plafond d’emploi ministériel en ETPT et plafond d’emploi opérateur en ETP
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 35 -->
 
 Si l’on examine plus particulièrement l’exécution des plafonds d’emplois pour les programmes gérés par le MESR, qui a été, ainsi que les opérateurs dont il assure la tutelle, exonéré de l’effort de réduction des effectifs, on constate une réduction des emplois sous plafond de 4 832 ETP entre 2008 et 2011.
 
@@ -718,7 +687,6 @@ Cette évolution s’est réalisée dans un contexte marqué par ailleurs par un
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Recommandation n°8 : Fiabiliser la prévision et le suivi des plafonds et des schémas d’emplois, en portant attention à la maîtrise des emplois hors plafond. Pour les établissements d’enseignement supérieur, rendre applicables les règles générales en matière de construction des plafonds d’emplois.
 
@@ -735,7 +703,6 @@ A compter du rapport annuel de performances publié en 2011 pour l’année 2010
 [^25]: 25 Réponse transmise par la direction des affaires financières du MESR en réponse aux observations provisoires de la Cour
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 37 -->
 
 Des réalisations présentées dans le PAP pour 2012, il ressort une évolution positive du pourcentage d’une classe d’âge titulaire d’un diplôme de l’enseignement supérieur au regard de l’ambition formulée en 2005, dans la loi d’orientation et de programme pour l’avenir de l’école, de porter ce taux à 50 % : de 44,4 % en 2007, ce taux est estimé pour 2012 à 48 %27. Le taux d’insertion professionnelle des jeunes diplômés est délicat à commenter, les résultats positifs prévus pour 2012 et 2013 n’ayant que le caractère de prévisions et les réalisations provisoires de 2010 se situant nettement en deçà des cibles fixées au sein des indicateurs du programme 150.
 
@@ -744,7 +711,6 @@ S’agissant des indicateurs liés au champ de la recherche, leur évolution est
 Le programme 172 - Recherches scientifiques et technologiques pluridisciplinaires s’est désormais doté d’indicateurs permettant de rapporter la part des publications françaises à celles d’un groupe de pays constitué par la France, l’Allemagne et le Royaume-Uni, indicateur qui neutralise l’effet de la montée en puissance des pays émergents. Toujours dans le champ de la recherche, les indicateurs des programmes 172, 187 et 193 ont été complétés afin de faire ressortir la part des publications des opérateurs du programme dans les domaines de pointe de la recherche ainsi que, pour le programme 172, la part des thématiques prioritaires de la stratégie nationale de recherche et d’innovation dans les projets présentés au titre des programmes de l’ANR non-thématiques (dits programmes blancs). Ces ajouts vont dans le sens souhaité par la Cour dans ses précédentes notes d’exécution budgétaires sur la MIRES. 26 Cf. présentation en annexe des indicateurs concernés 27 Par rapport aux indicateurs de l’OCDE, il est à relever que ce résultat favorable s’explique largement par la proportion plus élevée en France des formations diplômantes à bac+2.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Deux observations supplémentaires méritent d’être formulées sur ces indicateurs. La première porte sur les indicateurs rendant compte du crédit impôt recherche et est développée au point III.b. La seconde porte sur les indicateurs de production scientifique actuellement utilisés. Ceux-ci sont constitués par l’Observatoire des sciences et des techniques qui utilise le « Web of science », l’une des deux bases bibliographiques internationales de référence. Dans le cadre des documents de performance de la MIRES, ils sont calculés pour les sciences de la matière et les sciences de la vie et ne couvrent donc pas l’ensemble des champs scientifiques, les sciences humaines et sociales n’étant pas couvertes. Les raisons qui ont initialement justifié ce choix tiennent entre autres facteurs à la place des ouvrages dans le champ des sciences humaines et sociales, au fait que la notion de diffusion internationale n’est pas pertinente pour certaines disciplines.
 
@@ -757,7 +723,6 @@ Recommandation n°9 : S’agissant des indicateurs de performance, examiner selo
 [^28]: 28 Cf. note de l’OST en réponse à la Cour. 29 Réponse de la direction des affaires financières du MESR aux observations provisoires de la Cour
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 39 -->
 
 ## III - ANALYSES SPECIFIQUES DE CINQ
 
@@ -792,7 +757,6 @@ Le budget triennal 2009-2011 avait prévu une forte augmentation des crédits de
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Ainsi caractérisée, l’exécution 2011 ne débouche pas moins sur un résultat supérieur à ce que le budget triennal 2011-2013 a prévu : +203 M€ en AE, +320 M€ en CP. Le budget triennal 2011-2013 a en effet réduit le cadrage initial des dépenses pour 2011 au regard du triennal 2009-2011 (-1,07 Md€ en AE, -0,85 Md€ en CP) et prévoit une augmentation de ces crédits limitée à +0,46Md€ en AE et +0,43Md€ en CP à l’horizon 2013.
 
@@ -824,7 +788,6 @@ Ainsi caractérisée, l’exécution 2011 ne débouche pas moins sur un résulta
 La MIRES compte en 2011 dix-sept dépenses fiscales rattachées à titre principal et neuf rattachées à titre secondaire, soit deux dispositifs de moins qu’en 2007. En revanche, le coût de ces dispositifs est en nette augmentation par rapport à 2007 : +1,5Md€ au titre des dépenses fiscales rattachées à titre principal, soit une augmentation de 72 % en 4 ans et +0,9 Md€ au titre des dépenses fiscales rattachées à titre secondaire.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 41 -->
 
 <!-- tableau id=p041-t191 pages=41 -->
 - **Titre** : Dépenses fiscales rattachées à la MIRES
@@ -854,7 +817,6 @@ Toutefois, la hausse de la dépense fiscale liée au CIR a été concomitante d�
 [^30]: 30 Réponse DGRI à la question 44
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 a) Les indicateurs de performance associés au CIR
 
@@ -869,7 +831,6 @@ Un indicateur complémentaire figure dans le PAP depuis 2012. Il porte sur le ta
 [^31]: 31 Réponse DGRI à la question 46
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 43 -->
 
 b) La difficile prévision de la dépense fiscale
 
@@ -894,7 +855,6 @@ La Cour ne partage pas cette appréciation. En dépit de la qualité du travail 
 De fait, le calcul de la dépense fiscale associée au CIR repose d’abord sur une prévision du niveau de la créance des entreprises au titre de ce crédit d’impôt32. La créance fiscale est liée au niveau des dépenses 32 La créance fiscale correspond au montant du droit à réduction d’impôt obtenu par les entreprises pour une année n ; cette créance est imputée sur l’impôt sur les sociétés de l’entreprise pour l’année suivante ou les deux années qui suivent si l’imposition de R&D qui seront effectuées par les entreprises et à la part de celle-ci qui sera déclarée dans le cadre du CIR. L’objectif du CIR est de faire en sorte que, pour un niveau de production donné, la part des dépenses de R&D s’accroisse ; dans le même temps, ce type de dépenses a été par le passé particulièrement sensible à la conjoncture économique, les entreprises ayant eu tendance à réduire la part de la R&D dans des contextes de tension. Il est d’autant moins aisé de faire la part de ces deux évolutions potentiellement contradictoires que la réforme du CIR date de 2008, ce qui ne donne pas une profondeur temporelle suffisante pour avoir des points de référence dans le passé. Le scénario retenu dans le PAP 2012 est le scénario bas de la direction générale du trésor qui se situait entre le scénario du MESR et un scénario haut de la direction générale du trésor33.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Surtout, une fois le niveau de la créance constituée par les entreprises au titre d’une année donnée, le calcul de la dépense fiscale qui aura à être prise en compte dans la loi de finances est à l’heure actuelle particulièrement délicat. Le passage de la créance à la dépense est assuré par une clef de répartition. Cette dernière, après une analyse des données disponibles, a été maintenue à 40 % pour la première année, 10 % pour les deux années suivantes et 40 % pour la quatrième année.
 
@@ -905,7 +865,6 @@ n’est pas d’un montant suffisant, le solde faisant l’objet d’une restitu
 [^33]: 33 Réponse de la DGRI à la question 44
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 45 -->
 
 <!-- tableau id=p045-t191 pages=45 -->
 - **Titre** : Evolution de la créance et de la dépense fiscale pour le CIR (en M€)
@@ -929,7 +888,6 @@ De plus, si dans son économie actuelle, le CIR devait entraîner une hausse sup
 En fonction des paramètres retenus sur ces différents éléments, les hypothèses auxquelles il est possible d’aboutir sur la dépense fiscale à prendre en compte dans l’équilibre des lois de finances ultérieures peuvent sensiblement varier. Dans son annexe E relative au CIR, le rapport du comité d’évaluation des dépenses fiscales et des niches sociales de juin 2011 fournit des estimations reposant sur un scénario haut et un scénario bas. Dans le scénario haut, la dépense fiscale est estimée pour 2013 à 5,561 Md€, soit un différentiel de 3,461 Md€ par rapport au chiffre figurant dans le PAP 2012 et qui constitue la base budgétaire actuellement prise en compte ; dans le scénario bas, le différentiel à financer est limité à 844 M€ ; dans un scénario médian, ajouté par la Cour, il est de 2,15 Md€34.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 <!-- tableau id=p046-t222 pages=46 -->
 - **Titre** : Evaluation de l’évolution de la dépense fiscale (en M€)
@@ -954,7 +912,6 @@ Dès 2011, les données d’exécution font apparaître un dépassement de plus 
 [^34]: 34 Dans sa réponse aux observations provisoires de la Cour, la direction des affaires financières du MESR reconnaît que «l’évolution de la dépense fiscale de 2013 devrait connaître une augmentation en raison du cumul de la première tranche de la créance 2012 et des deuxième et troisième tranches des créances 2011 et 2010. En 2014, le montant de la dépense fiscale devrait atteindre celui de la créance, toutes choses égales par ailleurs… » 35 donnée DGFIP, cf. rapport d’exécution budgétaire de la mission « remboursements et dégrèvements »
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 47 -->
 
 Recommandation n°10 : S’agissant du crédit impôt recherche, faire apparaître les incertitudes qui entourent le chiffrage de la dépense fiscale et les risques qui pèsent sur la construction des projets de loi de finances à venir.
 
@@ -993,7 +950,6 @@ Le programme 231 qui est resté inchangé entre 2010 et 2011  est structuré en 
 [^36]: 36 Avant cette date, les dépenses de l’ANR étaient intégralement traitées en titre 3. La nouvelle imputation fait suite aux observations de la Cour sur les comptes 2008.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 - l’action 1 « aides directes » (80 % des crédits en LFI (CP) pour 2011) regroupe les bourses d’enseignement supérieur sur critères sociaux attribuées en fonction des ressources et des charges des parents appréciées par rapport à un barème national, les aides au mérite qui se présentent sous la forme d’un complément de bourse pour les étudiants bénéficiaires d’une bourse sur critères sociaux et des compléments de bourse (4ème terme), l’aide à la mobilité internationale en faveur des étudiants souhaitant suivre une formation supérieure à l’étranger, le fonds national d’aide d’urgence (FNAU) et le fonds de garantie des prêts aux étudiants (Oséo) ;
 
@@ -1010,7 +966,6 @@ Ces réformes ont eu un impact sur le nombre de boursiers, avec 115 000 nouveaux
 Le programme a été doté de 2 082 M€ (CP) en LFI pour 2011 ; 2 177 M€ (CP) ont été consommés en 2011. Le programme a fait l’objet de reports (2,13 M€) et de mouvements réglementaires (84,91 M€) : 43,4 M€ par décret d’avance plus 41,5 M€ par décret de virement en fin d’année 2011 (sur des crédits provenant de l’ANR), complétés par un redéploiement de crédits au sein du programme 231 au profit des bourses (amputation des crédits du CNOUS de 35 M€), ont été nécessaires pour faire face à la gestion 2011. Ces deux mouvements représentent 76,5 M€ de charges reportées sur l’exercice 2012.
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 49 -->
 
 Cette situation est récurrente au sein du programme 231. Elle résulte des facteurs suivants :
 
@@ -1025,7 +980,6 @@ Dans son « rapport sur les crédits du budget de l'Etat ouverts par décret d'a
 Deux phénomènes ont été critiqués par la Cour : « la sous-budgétisation en loi de finances du programme 231 et singulièrement des bourses sur critères sociaux, est une situation chronique dénoncée par la Cour depuis au moins trois ans à laquelle le Gouvernement n’est pas parvenu à remédier par une prévision plus réaliste et plus rigoureuse des effectifs d’étudiants boursiers ; les effectifs réels d’étudiants boursiers de l’année universitaire N-N+1 étant connus avec précision au cours des premières semaines de l’année civile N+1, il n’est pas normal que le Gouvernement attende la fin de la gestion pour procéder par décret d’avance aux ouvertures de crédit nécessaires, alors que celles-ci pourraient être portées par des lois de finances rectificatives au printemps ou à l’automne. »
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 A cet égard, la direction du budget déclare « partager la volonté de la Cour de parvenir à une évaluation plus efficace des reports de charge des bourses sur critères sociaux », tout en soulignant la difficulté de l’exercice, du fait du délai de traitement des flux de demandes et du paiement rétroactif tant du passage à l’échelon supérieur que de certains dossiers présentés en début d’année civile.37
 
@@ -1038,7 +992,6 @@ Le MESR couvre les engagements internationaux de l’Etat par le versement des c
 [^37]: 37 Réponse du directeur du budget aux observations provisoires de la Cour
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 51 -->
 
 Contribution française à l'ESA et évolution de la dette
 
@@ -1064,7 +1017,6 @@ D’abord prévue pour être résorbée en 2010, le contrat conclu entre l’Eta
 Par ailleurs, la Cour relève depuis plusieurs années que la budgétisation de ces opérations en AE=CP n’est pas conforme à l’article 8 de la LOLF38. Elle estime en effet que les engagements internationaux sont des engagements juridiques qui devraient faire l’objet d’une 38 La direction des affaires financières du MESR met quant à elle en avant le fait que ne seraient pas associés à ces données des échéanciers d’engagements juridiques précis de la part de l’ESA.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ouverture et d’une consommation d’AE incluant le stock des engagements passés à financer, tel qu’il figure dans les charges à payer de l’exercice.
 
@@ -1091,7 +1043,6 @@ A structure constante, les mesures nouvelles inscrites au PLF 2011, soit +22,655
 aboutissent à une économie nette de 42,749 M€, les majorations au titre du plan carrière et de la subvention au CNES étant compensées par des réductions pour les très grandes infrastructures de recherche, les dépenses de fonctionnement 39 DGESIP, réponse à la question 3 40 ANR, IHEST, OST, Académie des technologies, CNRS, INSERM, INRIA, INED, CEA, IPEV, Génopole, ANRS, INRA, CEMAGREF, IRD, CIRAD, BRGM, IFREMER, CNES 41 dont 47,654 M€ au titre du relèvement du taux de cotisation employeur aux pensions civiles et à l’allocation temporaire d’invalidité.
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 53 -->
 
 décidées au titre de la RGPP et les subventions du CEA civil. Par rapport au PLF, la LFI intègre une réduction supplémentaire des dotations de 6,854 M€. Conformément au nouveau cadre budgétaire et comptable, le budget des EPST est présenté selon un schéma croisant les natures de charges et les destinations de dépenses, la réserve de précaution étant isolée sur une ligne de destination spécifique, hors agrégats. Le budget des EPIC et des GIP est adopté sous la forme d’un compte de résultat prévisionnel et d’un tableau de financement abrégé prévisionnel et est exécuté selon le même format. Le budget initial des opérateurs et les décisions budgétaires modificatives font l’objet d’un examen préalable approfondi par le responsable de programme avec l’organisme et, le cas échéant, les autres ministères concernés42.
 
@@ -1106,7 +1057,6 @@ La DGESIP s’est dotée d’un pôle de contractualisation et de financement de
 [^42]: 42 Réponse de la DGRI à la question 58.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 La manière dont sont programmées et exécutées les dotations des établissements rattachés à la DGESIP et passés aux responsabilités et compétences élargies appelle une série d’observations.
 
@@ -1119,7 +1069,6 @@ S’agissant de la part de masse salariale de l’ex-titre 2 des établissements
 [^43]: 43 Réponse de la DGESIP à la question n°55 44 Réponse de la DGESIP à la question 23 45 Comme le souligne la direction des affaires financières du MESR dans sa réponse aux observations provisoires de la Cour, « la priorité du ministère a consisté à soutenir la mise en œuvre de la loi LRU qui a impliqué des changements et des montées en compétence et en technicité dans le pilotage et la gouvernance des universités. Afin de ne pas risquer de déstabiliser les établissements (de manière effective ou perçue), les redéploiements d’emplois mis en œuvre en 2009 n’ont pas été poursuivis les années ultérieures. »
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 55 -->
 
 Le cadrage de la masse salariale dans la LFI pour 2011 prévoyait le financement d’un niveau d’emplois stable et n’intégrait pas de financements au titre du GVT, en dehors des mesures catégorielles déjà décidées et financées en année pleine. Le niveau de GVT existant néanmoins pour l’année 2011, dit « GVT solde » a été estimé par le MESR à 0,7 % en moyenne, avec des situations contrastées selon les universités, allant de -1 % à +1,8 %. La question s’est dès lors posée de savoir s’il convenait d’adapter les dotations initialement notifiées pour tenir compte de ces estimations et, en particulier, de reprendre aux établissements dont le GVT était négatif les financements correspondants.
 
@@ -1132,7 +1081,6 @@ Ce système, son architecture d’ensemble et son ergonomie sont particulièreme
 [^46]: 46 Eléments recueillis auprès de la DAF du MESR 47 soit 18% des dotations globales des universités en 2011 48 L’économie générale du système d’allocation des moyens est présentée en annexe.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 5 % en fonction de critères de performance alors que, pour les 35 % de dotations allouées à la part recherche, 20 % le sont en fonction de l’activité et 15 % en fonction de la performance.
 
@@ -1147,7 +1095,6 @@ Ainsi décrite, la mise en œuvre des RCE constitue une occasion manquée du poi
 [^49]: 49 Courrier du 3 février 2011
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 57 -->
 
 b) L’exécution des dotations et son contrôle
 
@@ -1160,7 +1107,6 @@ Ces données doivent être prises avec précaution, des écarts techniques pouva
 Par delà les interrogations qu’elle soulève concernant les formes souhaitables de redéploiement entre établissements, cette situation pose la question du suivi et du contrôle de leur exécution budgétaire52. Le contrôle budgétaire des universités est réalisé par les recteurs, qui, selon 50 Réponse de la DGESIP à la question 58 51 cf. tableau détaillé en annexe 52 Défini aux articles 54 à 56 du décret du 27 juin 2008 relatif au budget et au régime financier des établissements publics à caractère scientifique, culturel et professionnel bénéficiant des responsabilités et compétences élargies les termes du décret du 27 juin 2008, « sollicite l’analyse du trésorier-payeur général territorialement compétent », selon des modalités établies par une convention de partenariat.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 En matière de masse salariale, les recteurs, avec l’appui des directeurs départementaux ou régionaux des finances publiques et sur la base d’un guide de contrôle diffusé en décembre 2010 et actualisé en novembre 2011, vérifient que le budget de l’établissement respecte le plafond d’emplois et apprécient la soutenabilité de la masse salariale au moment de l’établissement du budget initial et des décisions budgétaires modificatives. Ils visent également les demandes de recrutement de titulaires et vérifient leur compatibilité avec les plafonds d’emploi, dans le cadre défini par une circulaire. Le décompte lui-même des emplois et le suivi de la masse salariale sont automatisés, les rectorats disposant ainsi mensuellement de la consommation des emplois. Depuis 2011, le ministère a demandé aux rectorats de rendre compte trimestriellement de l’exécution des dépenses de personnel dans l’objectif de développer au sein des rectorats un contrôle budgétaire permettant de fournir au ministère une analyse critique des budgets et de leur exécution53.
 
@@ -1171,7 +1117,6 @@ Force est de constater que cette organisation n’a pas encore abouti aux résul
 [^53]: 53 Réponse de la DGESIP à la question 24 54 L’article 52 du décret du 27 juin 2008 précité en fixe le terme au 31.12.2012 55 Selon la réponse du directeur du budget aux observations provisoires de la Cour, la direction du budget « souscrit pleinement aux analyses de la Cour sur la masse salariale des universités et le modèle d’allocation des moyens et confirme la nécessité d’améliorer l’efficacité du contrôle budgétaire ». Elle insiste sur l’importance qui s’attache à « fixer les allocations initiales de crédits et les notifications complémentaires en référence à l’exécution réelle et non à une masse salariale transférée lors du passage aux RCE et continuant à évoluer de manière indépendante de la réalité de l’exécution », met en avant le fait que « l’allocation des moyens entres les établissements doit reposer sur des critères clairs et objectifs et des mécanismes de redéploiements entre universités sur-dotées et universités sous-dotées », avec « le besoin d’un contrôle budgétaire renforcé, réactif et efficace », domaine dans lequel « une circulaire commune MESR-MBCPRE est en cours de finalisation ».
 
 <!-- p. 59 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 59 -->
 
 Recommandation n°14 : Approfondir les mécanismes de dotation des subventions pour charges de service public aux opérateurs passés aux responsabilités et compétences élargies de façon à faire mieux apparaître les besoins effectifs des opérateurs et à adapter en conséquence leurs dotations, ce qui peut passer par des formes de mutualisation entre universités.
 
@@ -1212,7 +1157,6 @@ La MIRES a été la principale bénéficiaire des investissements d’avenir, po
 Les investissements d’avenir représentent une gamme diversifiée d’outils d’intervention : équipements d’excellence (équipex), laboratoires d’excellence (labex), initiatives d’excellence (idex) identifiés au terme de procédures de sélection par des jurys internationaux, auxquels s’ajoutent de nouveaux dispositifs de transferts de technologie (SATT et IRT), des mécanismes spécifiques pour certains secteurs de recherche (santé et biotechnologies, instituts hospitalo-universitaires, espace, aéronautique, nucléaire, énergies décarbonnées) ou à vocation géographique et immobilière (plateau de Saclay, opération campus).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 Ainsi les investissements d’avenir constituent un ensemble de dispositifs nouveaux qui couvrent un large spectre de la politique de la recherche, posant la question de leur articulation avec les dispositifs existants.
 
@@ -1223,7 +1167,6 @@ D'après la direction de la recherche et de l’innovation du MEEDTL, l’envelo
 La majorité des financements est attribuée par la voie d’appels à projets, répartis en deux vagues, la première entre l’été 2010 et l’été 2011 et la seconde désormais achevée. Pour ceux gérés par l’ANR, les montants effectivement décaissés en faveur des bénéficiaires, qui seront 56 Réponse de la DGESIP à la question 59 pour une large part des opérateurs de la MIRES, demeuraient limités à la fin 2011.
 
 <!-- p. 61 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 61 -->
 
 ##### Investissements d’avenir, montants décaissés au 31/12/2011 par
 
@@ -1253,7 +1196,6 @@ Les recettes perçues au titre des différents appels à projets doivent être c
 [^57]: 57 Réponse du directeur des affaires financières du ministère de l’enseignement supérieur et de la recherche aux observations provisoires de la Cour 58 Réponse du directeur du budget aux observations provisoires de la Cour
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 Dans son rapport d’information sur les financements extrabudgétaires de la recherche et de l’enseignement supérieur59, la mission d’évaluation et de contrôle de l’Assemblée nationale relève la difficulté de comptabiliser ces financements extrabudgétaires, leur gouvernance complexe et trop peu lisible ainsi que l’importance qui s’attache à garantir la régularité et l’efficacité de la dépense et à en minimiser l’impact sur le pilotage des finances publiques.
 
@@ -1262,7 +1204,6 @@ Recommandation n°15 : Faire apparaître dans les RAP et les PAP les montants do
 [^59]: 59 Enregistré le 7 décembre 2011 à la présidence de l’Assemblée nationale
 
 <!-- p. 63 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 63 -->
 
 ## IV - LES RECOMMANDATIONS DE LA COUR
 
@@ -1292,7 +1233,6 @@ Au titre de l’exercice 2010, la Cour avait formulé onze recommandations60 don
 [^60]: 60 reproduites en annexe
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 S’agissant enfin de l’opération Campus, un tableau de bord a été développé par le MESR qui rendra notamment possible l’élaboration du rapport annuel d’exécution, souhaité par la Cour et que le ministère est en mesure de s’engager à produire61.
 
@@ -1324,7 +1264,6 @@ Recommandation n°4: Rendre compte dans la partie opérateurs du programme 150 -
 [^61]: 61 réponse de la DGESIP
 
 <!-- p. 65 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 65 -->
 
 Recommandation n°5 : Notifier les subventions pour charges de service public aux opérateurs nettes de la réserve de précaution.
 
@@ -1345,7 +1284,6 @@ Recommandation n°12 : Ouvrir les autorisations d’engagement correspondant à 
 Recommandation n°13 : Formaliser les procédures permettant d’assurer que le contrôle budgétaire des opérateurs passés aux responsabilités et compétences élargies sera réalisé de façon efficace, sur la base de données facilement accessibles et dans une logique d’intervention préventive.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 Recommandation n°14 : Approfondir les mécanismes de dotation des subventions pour charges de service public aux opérateurs passés aux responsabilités et compétences élargies de façon à faire mieux apparaître les besoins effectifs des opérateurs et à adapter en conséquence leurs dotations, ce qui peut passer par des formes de mutualisation entre universités.
 

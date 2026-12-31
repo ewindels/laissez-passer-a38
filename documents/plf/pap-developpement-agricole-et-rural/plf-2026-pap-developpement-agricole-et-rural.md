@@ -98,7 +98,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Développement agricole et rural
 
 <!-- p. 6 -->
-<!-- entete-page: 6 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation du compte
 
@@ -115,7 +114,6 @@ Le compte d’affectation spéciale développement agricole et rural (CASDAR) se
 - en dépenses : les opérations relatives au développement agricole et rural.
 
 <!-- p. 7 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 7 -->
 
 ## Présentation stratégique de la mission
 
@@ -138,7 +136,6 @@ Deux thèmes prioritaires ont pour objectif d’apporter une meilleure contribut
 ##### Trois autres thèmes prioritaires ont pour objet d’améliorer la résilience de l’agriculture et des systèmes alimentaires face aux changements globaux et aux aléas biotiques, climatiques et économiques, dans une perspective de double
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 performance économique et environnementale mobilisant les solutions fondées sur la nature, la gestion des régulations naturelles, la génétique, la robotique, et réduisant l’utilisation d’intrants de synthèse :
 
@@ -165,7 +162,6 @@ Trois modalités sont retenues pour la mise en œuvre de la mission :
 - Des projets sélectionnés dans le cadre d’appels à projets, qui permettent d’explorer des sujets nouveaux dans un pas de temps plus court et prédéterminé afin de produire des connaissances, outils ou méthodes appliqués à l’agriculture, de stimuler l’innovation partagée entre réseaux d’acteurs et le renforcement des collaborations entre les acteurs d’une part et entre les différentes filières et les territoires ruraux d’autre part, et enfin de déployer les innovations en identifiant des leviers et conditions permettant d’intensifier et de massifier l’adoption par les agriculteurs.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 9 -->
 
 - Des « projets commissionnés », prévus par la note d’orientation du PNDAR susmentionnée. Ils peuvent être impulsés pour répondre à des besoins bien identifiés et prioritaires, par la conception d’une ou plusieurs innovations ciblées permettant aux filières de prévoir et mettre en œuvre le changement. Cette modalité est déjà mise en œuvre pour soutenir des projets ambitieux tels que les projets lauréats de l’AMI « Transitions & Souveraineté » lancé en 2024 et qui visent à accompagner l’adaptation et l’atténuation du changement climatique à différentes échelles et sous des angles complémentaires. Une attention particulière est portée à la mise en œuvre d’actions d’animation et de capitalisation transversale sur les différentes thématiques prioritaires, de manière à favoriser la coordination des travaux, à mesurer les avancées et à mobiliser l’ensemble des acteurs dans une logique de résultat.
 
@@ -176,7 +172,6 @@ Enfin, les travaux de suivi et d’évaluation du PNDAR seront amplifiés en 202
 La mission « Développement agricole et rural » a pour objectif de favoriser et d’accompagner la transition des systèmes agricoles, des filières et des territoires de manière à faire face aux défis sans précédent auxquels est confrontée l’agriculture. Il s’agit de renforcer la souveraineté alimentaire et la résilience de l’agriculture aux aléas économiques, au changement climatique et aux risques sanitaires, notamment via la transition des exploitations agricoles vers des systèmes sobres en intrants et en énergie, capables de stocker les gaz à effet de serre et favorables à la protection de la biodiversité. Sa mise en œuvre s’inscrit dans le cadre du Programme national de développement agricole et rural (PNDAR) qui vise à intensifier et massifier la transition des exploitations en combinant création de valeur économique et environnementale. Il est doté de 171 M€ pour 2026, en hausse par rapport à 2025, compte tenu des besoins pour soutenir les missions du PNDAR, et en particulier pour contribuer aux efforts de recherche et développement dans le cadre du plan d’action stratégique pour l’anticipation du potentiel retrait européen des substances actives et le développement de techniques alternatives pour la protection des cultures (PARSADA).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Équilibre du compte et évaluation des recettes
 
@@ -199,7 +194,6 @@ La mission « Développement agricole et rural » a pour objectif de favoriser e
 (+ : excédent ; - : charge)
 
 <!-- p. 11 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 11 -->
 
 ##### ÉVALUATION ET JUSTIFICATION DES RECETTES
 
@@ -212,7 +206,6 @@ La mission « Développement agricole et rural » a pour objectif de favoriser e
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -238,7 +231,6 @@ La mission « Développement agricole et rural » a pour objectif de favoriser e
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 13 -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2025, 2026, 2027 ET 2028
 
@@ -276,7 +268,6 @@ La mission « Développement agricole et rural » a pour objectif de favoriser e
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2025
 
@@ -298,7 +289,6 @@ La mission « Développement agricole et rural » a pour objectif de favoriser e
 # PROGRAMME 775 : Développement et transfert en agriculture
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -325,7 +315,6 @@ Agri, par le réseau des chambres d’agriculture, le réseau des ONVAR et les G
 - « Nombre d’agriculteurs impliqués dans des groupes en transition (GIEE, Écophyto-30 000) ».
 
 <!-- p. 17 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 17 -->
 
 ##### RECAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -336,7 +325,6 @@ Agri, par le réseau des chambres d’agriculture, le réseau des ONVAR et les G
 ##### INDICATEUR 1.2 : Nombre d'agriculteurs impliqués dans des groupes en transition agroécologique (GIEE- 30 000)
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Objectifs et indicateurs de performance
 
@@ -377,7 +365,6 @@ L’indicateur « nombre de documents de diffusion de connaissances inscrits dan
 L’augmentation régulière et significative du nombre de documents déposés sur RD-Agri depuis 2022, début de l’actuelle programmation PNDAR-CASDAR, est un indicateur témoignant de la forte implication des porteurs de programmes de développement agricole et rural.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 19 -->
 
 #### INDICATEUR
 
@@ -404,7 +391,6 @@ Le nombre d’agriculteurs impliqués dans des groupes en transition agroécolog
 La poursuite de cette dynamique est étroitement corrélée au montant de subvention CASDAR attribué chaque année à l’appel à projets « Animation des GIEE ».
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -437,7 +423,6 @@ La poursuite de cette dynamique est étroitement corrélée au montant de subven
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 21 -->
 
 <!-- tableau id=p021-t222 pages=21 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
@@ -478,7 +463,6 @@ La poursuite de cette dynamique est étroitement corrélée au montant de subven
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Justification au premier euro
 
@@ -505,7 +489,6 @@ Le ministère consulte également :
 - le comité scientifique des chambres d’agriculture (Chambres d’agriculture France) et d’autres comités scientifiques en tant que de besoin.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 23 -->
 
 ### Dépenses pluriannuelles
 
@@ -541,7 +524,6 @@ Le ministère consulte également :
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Justification par action
 
@@ -569,7 +551,6 @@ Les crédits du programme 775 financent :
 - Des appels à projets pour un montant total de 10 826 620 €, notamment pour l’animation des groupements d’intérêt économique et environnemental (GIEE), le soutien aux actions de développement agricole et rural conduites entre chambres et entre ONVAR, ainsi que la mise en œuvre des diagnostics modulaires, selon une clé de répartition à affiner.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 25 -->
 
 #### ACTION (0,0 %)
 
@@ -587,7 +568,6 @@ Les crédits du programme 775 financent :
 Les crédits de l’action 2 (30 000 € en AE = CP) financent les actions support du programme 775 telles que les frais de fonctionnement (déplacements, réunion, jury, stages, formations) ainsi que les frais engagés pour des travaux d’évaluation des programmes et des projets (comités scientifiques, évaluation externe...) ou de contrôle de l’utilisation des crédits par les corps de contrôle de l’État.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -619,7 +599,6 @@ Les crédits du programme 775 ont été engagés auprès des opérateurs dans le
 ##### CONSOLIDATION DES EMPLOIS DES OPERATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
 <!-- p. 27 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 27 -->
 
 <!-- tableau id=p027-t142 pages=27 -->
 - **Titre** : SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
@@ -642,7 +621,6 @@ Les crédits du programme 775 ont été engagés auprès des opérateurs dans le
 # PROGRAMME 776 : Recherche appliquée et innovation en agriculture
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -661,7 +639,6 @@ Le PNDAR s’appuie sur le financement d’actions structurantes sur la période
 Le financement apporté par le programme 776 permet un effet de levier pour obtenir des financements européens : un point d’attention particulier est ainsi porté à l’ancrage de l’action des ITA dans un cadre européen. Les ITA sont fortement incités à développer leur participation au programme cadre « Horizon Europe », en particulier dans le cadre du Partenariat européen pour l’innovation en agriculture (PEI Agri). De la même manière, les ITA sont également incités à s’inscrire dans les dynamiques de projet suscitées par le plan d’investissement « France 2030 », qui vise à investir massivement dans les technologies innovantes, et dont certains dispositifs ciblent le développement d’innovations par la recherche appliquée et l’expérimentation.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 31 -->
 
 Par ailleurs, il est nécessaire d’assurer une émulation et une mobilisation de l’ensemble des acteurs du continuum entre recherche, enseignement et développement pour élargir le spectre des innovations, favoriser les collaborations entre ces organismes et les acteurs économiques et ainsi accélérer l’adoption de ces nouvelles connaissances sur le terrain. C’est l’objet des trois appels à projets lancés du programme 776 pour l’obtention de financements pluriannuels depuis 2022. Ces appels à projets sont en nombre limité, avec des modalités administratives et financières communes, afin d’assurer leur lisibilité vis-à-vis des acteurs du développement agricole et rural et d’en diminuer les coûts de gestion. Les projets déposés doivent répondre obligatoirement aux enjeux prioritaires définis dans le PNDAR et en premier lieu à une échelle nationale. L’évaluation des projets est réalisée par des jurys scientifiques et techniques spécifiques et la désignation finale des lauréats par le ministère chargé de l’agriculture sur la base de cette évaluation.
 
@@ -682,14 +659,12 @@ Des actions transversales à l’ensemble de la mission « Développement agrico
 ##### INDICATEUR 1.1 : Capacité des instituts techniques agricoles à développer des partenariats multi-acteurs au niveau européen
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### INDICATEUR 1.2 : Capacité des ITA à diffuser leurs résultats auprès de différents publics (professionnel, grand public, français et international) via les médias traditionnels et numériques
 
 ##### INDICATEUR 1.3 : Audience des actions de diffusion et formation organisées par le réseau des instituts techniques agricoles
 
 <!-- p. 33 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 33 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -727,7 +702,6 @@ Le taux de succès du réseau ACTA-ITA rapporte le nombre annuel de projets laur
 La subvention prévisionnelle indique la valeur absolue de la somme des subventions prévisionnelles attribuées.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -760,7 +734,6 @@ La méthode de calcul de cet indicateur a été revue avec la nouvelle programma
 Le transfert et la valorisation sont des objectifs majeurs du PNDAR 2022-2027. Cet indicateur reflète la capacité du réseau ACTA-ITA à diffuser largement les résultats obtenus via les médias traditionnels et numériques. Depuis 2022, on observe une baisse importante des médias traditionnels (presse papier, livres et brochures), qui n’est pas compensée par la production d’articles équivalents dans des médias numériques. Aussi, le niveau global de l’indicateur a été revu à la baisse pour la période 2026-2028, pour tenir compte de cette tendance de fond, tout en gardant un objectif de progression pour la partie numérique. Depuis peu, les modes de communication ont beaucoup évolué au profit des réseaux sociaux notamment, dont les indicateurs ne sont pas pris en compte ici.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 35 -->
 
 #### INDICATEUR
 
@@ -790,7 +763,6 @@ Ces indicateurs reflètent la capacité du réseau ACTA-ITA à communiquer direc
 En cohérence avec les objectifs du PNDAR 2022-2027, une progression régulière est attendue. L’indicateur relatif aux journées techniques et formations organisées en direction des acteurs du conseil et des agriculteurs est revenu aux valeurs d’avant la crise sanitaire. Des temps forts de manifestations professionnelles proposées par le réseau soutiendront cette progression. Certaines manifestations étant bisannuelles, une variation interannuelle de l’indicateur est attendue : les cibles 2025 et 2027 peuvent être comparées au résultat 2023 et les cibles 2026 et 2028 au résultat 2024.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -823,7 +795,6 @@ En cohérence avec les objectifs du PNDAR 2022-2027, une progression régulière
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 37 -->
 
 <!-- tableau id=p037-t222 pages=37 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
@@ -864,7 +835,6 @@ En cohérence avec les objectifs du PNDAR 2022-2027, une progression régulière
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Justification au premier euro
 
@@ -881,7 +851,6 @@ En cohérence avec les objectifs du PNDAR 2022-2027, une progression régulière
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 39 -->
 
 ### Dépenses pluriannuelles
 
@@ -917,7 +886,6 @@ En cohérence avec les objectifs du PNDAR 2022-2027, une progression régulière
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Justification par action
 
@@ -979,7 +947,6 @@ Le soutien financier apporté par le programme 776 porte sur les actions relevan
 ##### Appels à projets
 
 <!-- p. 41 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 41 -->
 
 La note d’orientation PNDAR 2022-2027 prévoit la mise en place de trois appels à projets nationaux compétitifs visant à encourager les dynamiques partenariales et la sélection des projets sur des questions ciblées incluses dans les thématiques du PNDAR.
 
@@ -1002,7 +969,6 @@ Les projets commissionnés ont pour objectif de répondre de manière réactive 
 En accord avec les mesures annoncées dans la loi d’orientation pour la souveraineté alimentaire et le renouvellement des générations en agriculture et destinées à accélérer l’élaboration de solutions innovantes, l’appel à manifestation d’intérêt (AMI) « Transitions et Souveraineté » a été ouvert en mai 2024. Dans un souci de simplification, cet AMI vise à encourager l’émergence de solutions collectives innovantes accompagnant la transition des systèmes agricoles. Il s’inscrit dans les orientations du Programme National de Développement
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Agricole et Rural (PNDAR) 2022-2027 ainsi que dans les objectifs de la planification écologique. Son but est de contribuer à la souveraineté alimentaire, aux transitions agroécologique et climatique, et à la résilience aux aléas économiques, climatiques et sanitaires.
 
@@ -1032,7 +998,6 @@ Les crédits de l’action 2 du programme 776 permettent de couvrir notamment :
 Le maintien des crédits de la fonction support à 500 000 € en AE = CP permettra de couvrir des besoins en développements informatiques.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 43 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1072,7 +1037,6 @@ FranceAgriMer peut, enfin, être en charge de la mise en œuvre d’appels à pr
 ##### CONSOLIDATION DES EMPLOIS DES OPERATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p044-t142 pages=44 -->
 - **Titre** : SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT

@@ -34,7 +34,6 @@ errata:
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -311,7 +310,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Écologie, développement et mobilité durables
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Écologie, développement et mobilité durables Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -338,7 +336,6 @@ Les actions de l’État en matière de prévention des risques portent sur des 
 Dans le domaine de l’énergie et du climat, l’année 2022 a permis la mise en œuvre de la programmation pluriannuelle de l’énergie (PPE) et de la stratégie nationale bas carbone (SNBC) adoptées en avril 2020. Celles-ci permettent d’accompagner la transition énergétique, de relever le défi sanitaire de la qualité de l’air ainsi que de lutter contre le changement climatique et accompagner l’adaptation au changement climatique. Elles guident également l’action du ministère afin de mettre en œuvre une politique énergétique qui satisfasse à la fois aux impératifs de coûts, de sécurité d’approvisionnement et de transformation progressive du mix énergétique afin de relever le défi de la transition énergétique.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Écologie, développement et mobilité durables Mission 11 -->
 
 En 2022, des aides ciblées et des mesures de protection des consommateurs ont été amplifiées ou mises en œuvre pour faire face à la crise énergétique : mise en place de boucliers tarifaires sur la base d’un blocage de la hausse moyenne des tarifs réglementés de vente d’électricité et de vente de gaz, extension du bouclier tarifaire gaz à l’habitat collectif et mise en place d’une aide à l’acquisition du carburant. S’y est ajoutée la délivrance d’un chèque énergie exceptionnel ainsi que d’un chèque bois et d’un chèque fioul au second semestre 2022.
 
@@ -355,7 +352,6 @@ Le conseil d’orientation des infrastructures (COI) a continué ses travaux. Il
 L’année 2022 a été une nouvelle étape importante dans la consolidation des moyens affectés à la mer et l’amélioration de la visibilité des enjeux maritimes au sein de l’État, avec la création effective de la direction générale des affaires maritimes, de la pêche et de l’aquaculture (DGAMPA). Cette nouvelle direction générale a ainsi fusionné les deux principales directions d’administration centrale traitant du maritime, à savoir la direction des affaires maritimes (DAM) et la direction des pêches maritimes et de l’aquaculture (DPMA), à laquelle s’est ajouté le rattachement du pilotage des capitaineries des ports d’État. Dans le contexte de sortie de la crise sanitaire et de nouvelle organisation, les ressources financières ont permis à la DGAMPA de mener à bien des actions portant sur les principaux axes déterminés dans le projet annuel de performance 2022 : la sécurité maritime, une formation maritime de qualité, le soutien économique de la filière maritime et la préservation de l’environnement marin.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Écologie, développement et mobilité durables Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 En matière de sécurité maritime en 2022, des moyens importants ont été mobilisés pour la modernisation des CROSS. S’agissant de la formation, l’École nationale supérieure maritime (ENSM) a vu ses moyens budgétaires augmentés significativement pour lui permettre de mettre en œuvre la mesure du Fontenoy du maritime qui vise au doublement des officiers formés à l’horizon 2027/2030. Le soutien économique de la filière maritime s’est vu quant à lui renforcé par un nouveau dispositif de soutien aux entreprises d’armement maritime (SEAM) pour une durée de trois ans. Enfin, deux nouveaux dispositifs sont venus renforcer les moyens d’action en faveur de la préservation de l’environnement marin, mais également du patrimoine maritime : le fonds d’intervention maritime (FIM) et le plan Destination France.
 
@@ -372,7 +368,6 @@ Enfin, pour conforter l’attractivité du territoire français et favoriser l�
 Pour conclure, l’année 2022 a été une année de reprise d’activité post crise sanitaire fortement marquée par la crise énergétique. Les services du pôle ministériel ont poursuivi leurs efforts en matière de réorganisation, pour toujours mieux répondre aux enjeux de transition portés par le ministère.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Écologie, développement et mobilité durables Mission 13 -->
 
 ##### BILAN DES RÉFORMES
 
@@ -407,7 +402,6 @@ En 2022, la conduite des réformes des ministères de la transition écologique 
 - la poursuite de la réflexion sur le projet de Service public de la connaissance, piloté par le commissariat général au développement durable (CGDD), avec la mise en place d’une expérimentation en 2022 visant à un début de structuration d’une offre de service à vocation nationale sur quelques thématiques ciblées : énergies renouvelables (DREAL Grand Est) et rénovation énergétique des logements (DREAL Normandie) ;
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Écologie, développement et mobilité durables Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 - la poursuite des travaux préparatoires à l’évolution des fonctions support dans les territoires, concernant :
 
@@ -438,7 +432,6 @@ En s’appuyant tant sur le corpus méthodologique formalisé que sur les enseig
 Les premiers travaux se sont attachés à achever les matrices de coûts de deux expérimentations engagées l’année précédente auprès de deux directions du pôle ministériel : la première avec une direction « support », par la valorisation des coûts de formation, en déclinant le référentiel DB/DGFAP, et la seconde avec une direction métier -la DGAMPA- avec laquelle a été étudié le coût du contrôle de la pêche.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Écologie, développement et mobilité durables Mission 15 -->
 
 En parallèle, un travail de structuration du cadre méthodologique a été mené pour aboutir à la réalisation d’une boîte à outils. Conçu comme un « cockpit de pilotage des coûts » semi-automatisé et prêt à l’emploi, il peut être alimenté par les extractions de données de différents systèmes d’informations ou tableaux de suivi des services du MTE. Cet outil a été conçu pour être pédagogique, intuitif et didactique. Il vise à permettre un usage standardisé des données, tout en accompagnant opérationnellement les utilisateurs ministériels sur le sujet de la comptabilité analytique en leur mettant à disposition un outil qui guide leurs démarches de modélisation.
 
@@ -476,7 +469,6 @@ Sources des données :
 Bilan annuel des transports [1] en 2021 (daté d’octobre 2022) dont l’élaboration repose notamment sur le Service de la donnée et des études statistiques (SDES) du Commissariat général au développement durable (CGDD). Il est rappelé que le bilan annuel portant sur l’année n est publié chaque année, au plus tôt à la fin du premier semestre de l’année n+1.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Écologie, développement et mobilité durables Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 Ainsi, le Bilan annuel des transports en 2022 sera publié à la fin du second semestre de l’année 2023. Ce rythme de recueils et d’élaboration des données statistiques conduit à retenir des estimations à la date de publication du rapport annuel de performances (ici RAP 2022).
 
@@ -515,7 +507,6 @@ Pour l’année 2022, il est rappelé que les chiffres avancés sont encore des 
 [^1]: [1] Nouvelle dénomination du rapport de la Commission des Comptes des Transports de la Nation, suite à la suppression de cette Commission.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Écologie, développement et mobilité durables Mission 17 -->
 
 ##### Sous-indicateur 1.1.4 - Part modale du vélo dans les trajets domicile-travail
 
@@ -556,7 +547,6 @@ Le renforcement de la présence terrain en 2022 atteste de la pleine prise en co
 Les contrôles sur site constituent un des volets de la police des installations classées, avec l’instruction des dossiers ICPE, l’examen des études de danger, ou encore l’analyse des résultats d’analyse des rejets, qui peuvent se traduire notamment par des arrêtés préfectoraux complémentaires. Le temps consacré aux contrôles sur site est suivi tout particulièrement dans le cadre de cet indicateur pour s’assurer du maintien d’un bon équilibre entre temps d’instruction des dossiers et temps d’inspection sur site pour les inspecteurs des installations classées soumis à une charge de travail croissante (nouveaux enjeux à prendre en compte comme la réglementation REACH sur les substances chimiques dangereuses, plans régionaux santé environnement, mise en place des secteurs d’information sur les sols en application de la loi ALUR, rôle de chef de projet dans le cadre de la mise en place de l’autorisation environnementale unique...) ainsi qu’à des exigences de réduction des délais d’instruction des dossiers.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Écologie, développement et mobilité durables Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 Plusieurs mesures ont été engagées depuis 2016 pour préserver un équilibre satisfaisant entre les différentes composantes de la police des installations classées, qui doit se concentrer sur les enjeux prioritaires d’un point de vue risque accidentel et réduction des pollutions :
 
@@ -598,7 +588,6 @@ L’estimation ci-dessus porte sur les émissions territoriales de gaz à effet 
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Écologie, développement et mobilité durables Mission 19 -->
 
 L’ensemble des indicateurs mentionnés ci-dessus porte sur les émissions ayant lieu en France. Il peut être utile de les compléter par un autre indicateur, celui de l’empreinte carbone (parfois également appelé émissions de la consommation) qui privilégie le lieu de consommation. Les dernières données pour cet indicateur portent sur l’année 2021, année pour laquelle l’empreinte carbone des Français a été estimée légèrement en dessous de 9 TtCO2eq/hab (8,9 tCO2eq/hab.) par le service statistique du ministère en charge de l’environnement (SDES), contre 10,4 tCO2eq/hab en 2010, 9,2 tCO2eq/hab en 2019 et 8,3 tCO2eq/hab en 2020.
 
@@ -621,7 +610,6 @@ Le niveau d’émissions de 2021 hors UTCATF montre donc que le budget carbone i
 Les années 2020 et 2021 ont cependant été particulières, avec une forte baisse des émissions nationales compte tenu des mesures mises en place pour lutter contre la pandémie de Covid-19 (confinement, télétravail) : les évolutions sont donc à considérer avec prudence et ne suffisent pas à elles seules à représenter la tendance réelle des émissions de gaz à effet de serre.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Écologie, développement et mobilité durables Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -691,10 +679,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Écologie, développement et mobilité durables Mission 21 -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Écologie, développement et mobilité durables Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -842,10 +828,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Écologie, développement et mobilité durables Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Écologie, développement et mobilité durables Mission 25 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -951,7 +935,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Écologie, développement et mobilité durables Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 <!-- p. 27 -->
 
@@ -960,7 +943,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 203 : Infrastructures et services de transports
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Infrastructures et services de transports Programme n° 203 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -983,7 +965,6 @@ L’année a également été marquée par la signature du contrat de performanc
 La mise en œuvre du plan de relance ferroviaire a continué en 2022. Ainsi, malgré un impact persistant de la crise sanitaire au premier trimestre 2022 et l’impact de l’inflation, l’équilibre financier de SNCF Réseau a bénéficié du deuxième versement du plan de relance à hauteur de 1,761 Md€ à destination des investissements pour la régénération du réseau. Ces investissements sont essentiels pour améliorer la qualité du système ferroviaire au bénéfice de tous : entreprises ferroviaires, voyageurs et chargeurs. Au total, le plan de relance prévoit sur la période 2021-2024 un soutien sans précédent de 4,7 Md€ en faveur du secteur ferroviaire, dont 4,05 Md€ auront été octroyés au groupe SNCF via une recapitalisation de l’entreprise par l’État, 650 M€ abondant les crédits d’intervention budgétaire dédiés au financement d’investissements dans le secteur ferroviaire.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2022 Infrastructures et services de transports Bilan stratégique Programme n° 203 29 -->
 
 Par ailleurs, suite à l’annonce par le Président de la République fin 2021 d’une suppression progressive d’ici 2023 de la taxe sur le résultat des entreprises ferroviaires (TREF) et de la contribution de solidarité territoriale (CST), désormais inadaptées au nouveau contexte concurrentiel, l’année 2022 est donc la dernière année pour laquelle la SNCF s’est acquittée de la TREF.
 
@@ -1004,7 +985,6 @@ Pour la réduction des pics de bruit le long des LGV, l’État a poursuivi les 
 En ce qui concerne les trains d’équilibre du territoire (TET), dont l’État est autorité organisatrice, après une demande qui est restée affectée en 2021 par les conséquences de la crise sanitaire, en particulier lors du premier semestre 2021, le retour important des voyageurs dans les trains à partir de la période estivale de 2021 s’est confirmé durant toute l’année 2022, notamment sur les lignes transversales Bordeaux – Marseille, Nantes – Bordeaux, Nantes – Lyon et les trains de nuit. L’année 2022 a donc été marquée par une forte reprise de la fréquentation.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Infrastructures et services de transports Programme n° 203 Bilan stratégique PLR 2022 -->
 
 Les travaux de la section transfrontalière de la liaison ferroviaire Lyon-Turin se sont poursuivis sous la maîtrise d’ouvrage du promoteur public binational Tunnel Euralpin Lyon Turin (TELT). Fin 2022, 30 kilomètres de galeries ont été creusées, sur les 164 kilomètres au total.
 
@@ -1047,7 +1027,6 @@ Pour l’année 2022, au titre des grands projets routiers, les événements sui
 - Mise en service de la déviation de Gimont sur la RN124 en région Occitanie.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2022 Infrastructures et services de transports Bilan stratégique Programme n° 203 31 -->
 
 S’agissant du réseau routier national concédé, ont été réalisées des opérations de modernisation et de développement du réseau financées par les sociétés autoroutières, dans le cadre des contrats de concession et des plans d’investissements.
 
@@ -1076,7 +1055,6 @@ Enfin, dans l’optique de permettre au transport fluvial de marchandises d’ê
 La transformation de la Société du Canal Seine Nord Europe en établissement public local a eu lieu le 1 er avril 2020 comme le prévoyait la loi d’orientation des mobilités. Ce projet pour lequel l’État contribue à hauteur de 1,1 Md€ via l’AFITF, est subdivisé en quatre secteurs géographiques et deux secteurs techniques. Le secteur 1, de Compiègne à
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Infrastructures et services de transports Programme n° 203 Bilan stratégique PLR 2022 -->
 
 Pimprez, a fait l’objet d’une enquête publique débouchant sur une autorisation environnementale. Les premiers travaux d’importance marquant le début du « creusement du canal » ont débuté en septembre 2022. Pour les secteurs 2, 3 et 4, les demandes d’autorisation environnementales ont été demandées en août 2022 et l’instruction en vues des enquêtes publiques est en cours.
 
@@ -1097,7 +1075,6 @@ En France et à l’étranger, l’AIT négocie et met en œuvre des partenariat
 ##### La DGITM assure depuis 2022 le pilotage de la mise en œuvre du volet Transport de France 2030 dans le cadre du Comité de Pilotage Ministériel (CPM) opérationnel Transport qu’elle co-préside avec la direction générale des
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2022 Infrastructures et services de transports Bilan stratégique Programme n° 203 33 -->
 
 entreprises (DGE) (budget de soutien de l’ordre de 5 milliards d’euros). Le bilan budgétaire à fin 2022 est très satisfaisant avec plus de 900 M€ de soutien financier engagé au bénéfice de plus de 150 projets lauréats.
 
@@ -1126,7 +1103,6 @@ Suite à la publication des deux ordonnances d’application de la loi d’orien
 La France a tout d’abord participé activement à l’élaboration du règlement d’exécution UE 2022/1426 relatif à la réception par type des systèmes de conduite automatisés des véhicules entièrement automatisés, afin notamment de veiller à sa bonne articulation avec le dispositif français cité plus haut. La France dispose ainsi en 2022 d’un cadre législatif et réglementaire complet d’autorisation des services de transport routier automatisé, comprenant un volet européen relatif à l’homologation des véhicules entièrement automatisés, et un volet français relatif au processus d’autorisation de ces services.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Infrastructures et services de transports Programme n° 203 Bilan stratégique PLR 2022 -->
 
 L’élaboration de référentiels de démonstration de sécurité a été poursuivie en 2022, avec l’appui du Service technique des remontées mécaniques et des transports guidés, et en collaboration avec l’éco-système industriel, donnant lieu à la publication de plusieurs guides techniques relatifs à la démonstration du principe « Globalement au moins équivalent », à l’audit de sécurité en exploitation, aux missions des organismes qualifiés agréés pour l’évaluation de la sécurité et à la cybersécurité des systèmes de transport routier automatisés. Différents guides méthodologiques relatifs à la validation de sécurité ont également été publiés, notamment relatifs à l’utilisation des scénarios de conduite.
 
@@ -1149,7 +1125,6 @@ En matière de régulation du transport routier, l’année 2022 a vu l’entré
 Face aux effets de la crise sanitaire en matière de contrôle, l’action des services s’est davantage portée sur les contrôles en bord de route afin de limiter les risques de développement des pratiques irrégulières (cabotage irrégulier, développement de l’exercice illégal de l’activité de transporteur routier, etc.) et de s’assurer que les conducteurs routiers bénéficient de conditions sanitaires suffisantes, dans la continuité des actions entreprises dès 2020 et 2021. Par ailleurs, le renforcement du contrôle en entreprise opéré progressivement au cours de l’année 2021, notamment dans un cadre interministériel (DREETS, etc.) a permis de retrouver un niveau d’intervention équivalent en 2022 à celui de 2019.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2022 Infrastructures et services de transports Bilan stratégique Programme n° 203 35 -->
 
 La préparation du déploiement du contrôle sanction automatisé des surcharges illustre également les projets portés par le ministère pour moderniser les outils de contrôle.
 
@@ -1194,7 +1169,6 @@ L’année a également été marquée par la mise en place d’une aide financi
 ##### INDICATEUR 4.5 : Pourcentage de trains en grand retard (>30 minutes)
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Infrastructures et services de transports Programme n° 203 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1249,7 +1223,6 @@ Les opérations ferroviaires prises en compte dans le calcul du sous-indicateur 
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Infrastructures et services de transports Programme n° 203 37 -->
 
 (1) Montant de l’investissement estimé au stade de l’évaluation socio-économique.
 
@@ -1282,7 +1255,6 @@ Parmi les projets créateurs de valeur, le projet Nœud ferroviaire lyonnais (Vo
 Concernant 2022, et comme prévu l’an dernier, aucune opération routière d’un montant supérieur à 20  M€ pour lesquelles le bénéfice socio-économique doit être réglementairement calculé n’aura été initiée en travaux au cours de l’année 2021. En effet, la finalisation des opérations en travaux a été privilégiée en cette fin de CPER 2015-2020 prolongé en 2022
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Infrastructures et services de transports Programme n° 203 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### OBJECTIF 2 – Améliorer la qualité des infrastructures de transports
 
@@ -1334,7 +1306,6 @@ Périmètre : hors dépenses d’investissements, frais financiers et de contra
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Infrastructures et services de transports Programme n° 203 39 -->
 
 Commentaires techniques
 
@@ -1409,7 +1380,6 @@ Champ  : lignes du réseau ferré national de catégorie UIC 1 à 6 (nomenclatu
 [^3]: 3 – ouvrages dont la structure est altérée et nécessite des travaux de réparation, sans caractère d’urgence,
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Infrastructures et services de transports Programme n° 203 Objectifs et indicateurs de performance PLR 2022 -->
 
 Sources des données : SNCF-Réseau.
 
@@ -1442,7 +1412,6 @@ Les données sont dorénavant présentées sur les UIC 2 à 6 (y compris l’IDF
 Le coût provisoire des opérations d’entretien du réseau ferré réalisé en 2022 est en légère diminution ( -0,2 %) avec la prévision 2022 inscrite au PAP 2023 (54,5 k€).
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Infrastructures et services de transports Programme n° 203 41 -->
 
 ##### Indicateur 2.2 – État des ouvrages routiers et ferroviaires
 
@@ -1473,7 +1442,6 @@ En 2022, le taux de disponibilité avec évènements climatiques est de 97,45 %
 A titre d’information, le taux de disponibilité sans évènement climatique s’établit à 98,16 % en 2022, en légère baisse de 0,62 points. Cette légère diminution s’explique par quelques arrêts de navigation sur l’Yonne en raison d’espèces envahissantes, et de travaux non prévus sur la Meuse effectués pendant la période de chômage côté Belgique.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Infrastructures et services de transports Programme n° 203 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### OBJECTIF
 
@@ -1526,7 +1494,6 @@ Il est à noter que les cibles des sous-indicateurs 3.1.1 et 3.1.2 qui au PAP 20
 [^1]: [1] Nouvelle dénomination du rapport de la Commission des Comptes des Transports de la Nation, suite à la suppression de cette Commission.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Infrastructures et services de transports Programme n° 203 43 -->
 
 Commentaires techniques
 
@@ -1580,7 +1547,6 @@ Le sous-indicateur est le rapport du nombre de véhicules en infraction sur le n
 Cet indicateur, créé en 2006, permet d’apprécier le rééquilibrage, pour le transport de voyageurs et de marchandises, vers les modes alternatifs à la route, ferroviaire et fluvial pour le fret et vers les transports collectifs pour les voyageurs.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Infrastructures et services de transports Programme n° 203 Objectifs et indicateurs de performance PLR 2022 -->
 
 Dans un contexte de reprise progressive de l’activité après la crise sanitaire et les confinements, le transport intérieur de voyageurs (y compris aérien) s’établit en 2021 à 866,1 milliards de voyageurs kilomètres, soit une augmentation de 15,6 % par rapport à 2020. Le transport intérieur de voyageurs (hors aérien) suit une évolution comparable avec une augmentation de 15,3 % par rapport à 2020. Les transports individuels en véhicules particuliers ont la hausse la plus faible avec +7 %, ils étaient aussi les moins impactés par la crise. Les transports collectifs voient une hausse de 25,7 % (après une baisse de 41,8 % de 2019 à 2020), le niveau 2021 se fixant à 137,9 milliards de voyageurs kilomètres loin des 189,5 milliards de voyageurs kilomètres de 2019. La part relative des transports collectifs terrestres gagne 1 point, passant de 13,8 % en 2020 à 14,9 % en 2021, ce qui reste encore loin des 17,9 % de 2019.
 
@@ -1615,7 +1581,6 @@ La Plateforme nationale des fréquentations, administrée par l’association V�
 \1. Part de marché globale : la part des trafics portuaires des 6 grands ports maritimes (GPM) métropolitains (au 1 er juin 2021, les ports du Havre et de Rouen ont fusionné avec la création de l’établissement HAROPA PORT) par rapport aux ports européens de référence, qui était prévue à 12,1 % au PAP 2022, a atteint 12,5 % en 2022 (+0,61 point par rapport à 2021).
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Infrastructures et services de transports Programme n° 203 45 -->
 
 Au total sur l’année 2022, le trafic de l’ensemble des 6 GPM métropolitains a ainsi progressé de +6,7  % par rapport à l’année 2021, passant de 241,7 Mt à 257,5 Mt tandis que l’ensemble du trafic des ports européens de comparaison ne progresse que d’1,4 %.
 
@@ -1644,7 +1609,6 @@ Les contrôles sur les quais de chargement et de déchargement qui font partie d
 Par ailleurs, les équipements dont sont dotés les contrôleurs des transports terrestres permettent une amélioration de la recherche de la fraude, sous toutes ses formes : les outils d’aide à la détection de la fraude au tachygraphe et aux dispositifs anti-pollution (AdBlue) sont opérationnels et très performants.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Infrastructures et services de transports Programme n° 203 Objectifs et indicateurs de performance PLR 2022 -->
 
 Les services sont également incités à mener des campagnes de contrôles coordonnés avec les autres forces de contrôle et ciblés : cabotage, véhicules utilitaires légers, fraudes aux dispositifs anti-pollution et au tachygraphe.
 
@@ -1703,7 +1667,6 @@ Commentaires techniques
 Le taux de remplissage se calcule, tant pour les prévisions communiquées dans les PAP que celles communiquées dans les RAP, comme le rapport entre le nombre total de voyageurs-kilomètres et le nombre total de trains-kilomètres attendus au global sur l’ensemble du périmètre conventionné, divisé par le nombre moyen de places offertes par train (estimé à 500 places/train) ;
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Infrastructures et services de transports Programme n° 203 47 -->
 
 Source des données :
 
@@ -1768,7 +1731,6 @@ Pour les exercices 2020, 2021 et 2022, les données sont produites à partir des
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Infrastructures et services de transports Programme n° 203 Objectifs et indicateurs de performance PLR 2022 -->
 
 Commentaires techniques
 
@@ -1797,7 +1759,6 @@ Ce résultat est égal à la prévision 2022 indiquée dans le PAP 2023 (55 %) 
 La valeur de cet indicateur reste ainsi à confirmer sur la base des éléments qui seront communiqués par SNCF Voyageurs à l’autorité organisatrice dans le cadre du rapport annuel d’activité pour l’année 2022, qui doit être transmis au plus tard le 31 mai 2023. Le projet annuel de performances qui sera établi pour le projet de loi de finances pour 2024 permettra ainsi, comme pour l’indicateur précédent, de communiquer la valeur exacte de cet indicateur pour l’année 2022.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Infrastructures et services de transports Programme n° 203 49 -->
 
 ##### 4.3 – Régularité des services nationaux de transport conventionnés à 5 minutes
 
@@ -1828,7 +1789,6 @@ La régularité moyenne de chacune des lignes du périmètre conventionné sur l
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Infrastructures et services de transports Programme n° 203 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### 4.4 Pourcentage de trains supprimés
 
@@ -1874,7 +1834,6 @@ Un retour d’expérience est réalisé à chaque fois qu’intervient un grand 
 Il est supérieur aux prévisions communiquées dans le cadre du PAP 2022 (7,7 %) et dans le cadre du PAP 2023 (8,4 %). Cela s’explique par un nombre de grands retards plus important que prévu sur les lignes Bordeaux-Marseille
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Infrastructures et services de transports Programme n° 203 51 -->
 
 (20 %), Paris-Limoges-Toulouse (7,8 %), Nantes-Bordeaux (6,5 %) et Nantes-Lyon (9,9 %) à cause du gestionnaire d’infrastructure, de pannes matériel et des intempéries principalement, malgré des résultats relativement meilleurs sur la ligne Paris-Limoges-Toulouse (6 %).
 
@@ -1905,7 +1864,6 @@ PYRENEEN 10,2 %
 PARIS – BRIANÇON / NICE 15,9 %
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Infrastructures et services de transports Programme n° 203 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1984,7 +1942,6 @@ PARIS – BRIANÇON / NICE 15,9 %
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Infrastructures et services de transports Programme n° 203 53 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2022,7 +1979,6 @@ PARIS – BRIANÇON / NICE 15,9 %
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Infrastructures et services de transports Programme n° 203 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p054-t326 pages=54 lignes="Prévision LFI 2021|Consommation 2021" -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -2058,7 +2014,6 @@ PARIS – BRIANÇON / NICE 15,9 %
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Infrastructures et services de transports Programme n° 203 55 -->
 
 <!-- tableau id=p055-t222 pages=55 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2094,7 +2049,6 @@ PARIS – BRIANÇON / NICE 15,9 %
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Infrastructures et services de transports Programme n° 203 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2139,7 +2093,6 @@ PARIS – BRIANÇON / NICE 15,9 %
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Infrastructures et services de transports Programme n° 203 57 -->
 
 <!-- tableau id=p057-t136 pages=57 -->
 - **Titre** : ARRÊTÉS DE REPORT D'AENE
@@ -2190,7 +2143,6 @@ PARIS – BRIANÇON / NICE 15,9 %
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Infrastructures et services de transports Programme n° 203 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p058-t136 pages=58 -->
 - **Titre** : DÉCRETS DE TRANSFERT
@@ -2223,7 +2175,6 @@ PARIS – BRIANÇON / NICE 15,9 %
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Infrastructures et services de transports Programme n° 203 59 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -2272,7 +2223,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Infrastructures et services de transports Programme n° 203 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p062-t327 pages=62 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
@@ -2285,7 +2235,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Infrastructures et services de transports Programme n° 203 63 -->
 
 ## Justification au premier euro
 
@@ -2336,7 +2285,6 @@ Cette stratégie et cette programmation visent quatre objectifs :
 1° Réduire les inégalités territoriales et contribuer à l’objectif de cohésion des territoires métropolitains et ultra-marins, en renforçant l’accessibilité des villes moyennes et des territoires mal connectés aux métropoles, aux grandes agglomérations ou aux pays limitrophes, ainsi qu’au sein des agglomérations aux quartiers prioritaires de la politique de la ville, tout en veillant à limiter la consommation d’espaces naturels et l’étalement urbain ;
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Infrastructures et services de transports Programme n° 203 Justification au premier euro PLR 2022 -->
 
 2° Renforcer les offres de déplacements du quotidien, améliorer la qualité et la sécurité des réseaux routiers, ferroviaires et fluviaux et en assurer la pérennité, remédier à la saturation des villes et de leurs accès et améliorer les liaisons entre les territoires ruraux ou périurbains et les pôles urbains ;
 
@@ -2373,7 +2321,6 @@ Les crédits en LFI 2022 correspondent aux montants du PLF ajoutés de ceux du v
 - 2 040 506 € ont été retirés par un amendement d’ajustement sur le transfert du RRN Alsacien (-0,5 M€) qui contient aussi des économies prévues dans le cadre du plan achat du comité interministériel de la transformation publique (CITP) pour -1,5 M€ ;
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Infrastructures et services de transports Programme n° 203 65 -->
 
 - 32 M€ ont abondé le programme 203 afin de traduire les engagements pris par le Président de la République le 2 septembre 2021 en matière de développement des mobilités lors de l’annonce du Plan « Marseille en Grand ».
 
@@ -2402,7 +2349,6 @@ Le montant total hors AENE des reports accordés de 2021 vers 2022 s’est élev
 - Arrêté du 24 mars 2022 portant report de crédits : 6 640 000 € d’AE et € de 3 000 000 €de CP de crédits budgétaires.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Infrastructures et services de transports Programme n° 203 Justification au premier euro PLR 2022 -->
 
 Le montant des reports élevés sur les fonds de concours s’explique essentiellement par l’encaissement de 4  050 M€ de fonds de concours correspondant à la recapitalisation de la SNCF prévue au plan de relance de 2020. Les paiements sont réalisés sur plusieurs années.
 
@@ -2453,7 +2399,6 @@ La LFR 2 de fin d’année (Loi n° 2022-1499 du 1er décembre 2022 de finances
 - +20 M€ AE/CP pour les travaux d’insonorisation des riverains des aéroports (une compensation à la baisse de rendement de la TNSA) ;
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Infrastructures et services de transports Programme n° 203 67 -->
 
 - +9,9 M€ d’AE ont été ouverts en complément pour la compensation fret ;
 
@@ -2480,7 +2425,6 @@ Les attributions de produits perçues par le programme 203 sont plus minoritaire
 En AE, les fonds de concours (FDC) et attributions de produits (ADP) rattachés en 2022 se répartissent de la manière suivante par sous-action du programme (M€) :
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Infrastructures et services de transports Programme n° 203 Justification au premier euro PLR 2022 -->
 
 En CP, les fonds de concours et attributions de produits rattachés en 2022 se répartissent de la manière suivante (M€) :
 
@@ -2497,7 +2441,6 @@ En CP, les fonds de concours et attributions de produits rattachés en 2022 se r
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Infrastructures et services de transports Programme n° 203 69 -->
 
 ###### Montant de la réserve de précaution initiale
 
@@ -2512,7 +2455,6 @@ La réserve de précaution a été calculée selon les règles suivantes :
 Le montant de cette réserve initiale s’est élevé à 134,4 M€ en AE et 136,5 M€ en CP, soit environ 3,6 % de la LFI 2022 en CP.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Infrastructures et services de transports Programme n° 203 Justification au premier euro PLR 2022 -->
 
 ### Dépenses pluriannuelles
 
@@ -2562,7 +2504,6 @@ Le montant de cette réserve initiale s’est élevé à 134,4 M€ en AE et 13
 Les 27 contrats de plan État-région (CPER) 2015-2020, dont 5 au titre des régions d’outre-mer Guadeloupe, Guyane, Martinique, Mayotte et la Réunion ainsi que les contrats de plan interrégionaux Vallée de la Seine, Plan Rhône et Plan Seine ont été signés en 2015.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Infrastructures et services de transports Programme n° 203 71 -->
 
 Le mandat du 23 octobre 2020 donné par le Premier Ministre précise que les engagements des CPER 2015-20 en matière de mobilité courent jusqu’à 2022. La plupart des régions ont donc adopté des avenants de prolongation du volet mobilité des CPER jusqu’à 2022. En effet, une partie de l’enveloppe mobilité du plan de relance est consacrée à l’accélération des CPER sur 2020-22.
 
@@ -2605,7 +2546,6 @@ Les travaux de préparation de la contractualisation pour la période 2023 – 2
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Infrastructures et services de transports Programme n° 203 Justification au premier euro PLR 2022 -->
 
 Concernant spécifiquement l’outre-mer , la loi du 28 février 2017 de programmation relative à l’égalité réelle outre-mer (EROM) institue les plans et les contrats de convergence comme instruments de sa mise en œuvre. Les plans constituent des outils de planification à long terme sur 10 à 20 ans, les contrats de convergence et de transformation (CCT) étant les outils de contractualisation et de programmation. Ceux-ci se sont substitués à partir du 1 er janvier 2019 aux contrats État-région outre-mer (Guadeloupe, Martinique, Mayotte, La Réunion, Guyane) ainsi qu’aux contrats de développement (Saint-Pierre et Miquelon, Wallis et Futuna, Polynésie française). La Nouvelle-Calédonie qui a fait l’objet d’un référendum d’autodétermination le 12 décembre n’est pas concernée, à ce jour, par ce dispositif. Sur le volet mobilité de ces CCT à échéance 2022, l’État a ajouté près de 24  M€ sur le programme 203 aux crédits CPER non exécutés, portant sa part à 227,7 M€.
 
@@ -2640,7 +2580,6 @@ La section Est a été mise à disposition le 24 novembre 2016 pour une mise en 
 Trois types de coût composent le contrat :
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Infrastructures et services de transports Programme n° 203 73 -->
 
 a) Les coûts d’investissement (coûts de conception et de construction de la L2 intégrant les coûts de maîtrise d’ouvrage, de maîtrise d’œuvre et d’acquisitions foncières) font l’objet d’un cofinancement entre la région Provence-Alpes-Côte d’Azur (27,5 %), le département des Bouches-du-Rhône (22 ,5 %), la métropole Aix-Marseille-Provence (22,5 %) et l’État (27,5 %). Les paiements correspondants sont effectués :
 
@@ -2678,7 +2617,6 @@ Les chroniques indiquées ci-dessous ne tiennent pas compte de l’impact - à p
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Infrastructures et services de transports Programme n° 203 Justification au premier euro PLR 2022 -->
 
 ##### MARCHÉ DE PARTENARIAT / RÉALISATION DES CENTRES D'ENTRETIEN ET D'INTERVENTION (CEI) DU RÉSEAU ROUTIER NATIONAL NON CONCÉDÉ
 
@@ -2713,7 +2651,6 @@ Par un jugement en date du 18 juin 2015, la cour administrative d’appel (CAA) 
 En application de la loi n° 2019-816 du 2 août 2019 relative aux compétences de la Collectivité européenne d’Alsace (CEA), ci-après loi « Alsace », qui transfère à cette dernière les routes et autoroutes non concédées dans les départements du Bas-Rhin et du Haut-Rhin à compter du 1er janvier 2021, le CEI de Fellering, situé sur le territoire de la CEA, relève, en tant que dépendance du domaine public routier transféré à la CEA, de la pleine propriété de cette dernière. Ainsi, la CEA est, à compter de la date du transfert, subrogée à l’État dans les droits et obligations prévus par le contrat en ce qui concerne le CEI de Fellering. Comme l’État doit compenser à la CEA ce transfert selon les modalités de l’article 9 de la loi « Alsace », il versera directement au titulaire du contrat PPP la part de la redevance relative au CEI de Fellering. Si celle-ci est supérieure au droit à compensation de la CEA pour ce CEI, il émettra un titre de perception à l’encontre de la CEA.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Infrastructures et services de transports Programme n° 203 75 -->
 
 ##### Objectifs de performance assignés au partenaire privé
 
@@ -2739,7 +2676,6 @@ Outre le programme fonctionnel, et en cohérence avec la procédure « haute qu
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Infrastructures et services de transports Programme n° 203 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p076-t164 pages=76 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2773,7 +2709,6 @@ Outre le programme fonctionnel, et en cohérence avec la procédure « haute qu
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Infrastructures et services de transports Programme n° 203 77 -->
 
 ### Justification par action
 
@@ -2814,7 +2749,6 @@ Ces deux réserves conduisent à rendre inadaptée la valeur de la comparaison d
 Les opérations mises en service bénéficiaient jusqu’en 2018 d’un indicateur de performance mesurant l’écart entre l’estimation de leur coût en phase initiale (DUP ou déclaration de projet) et le coût final constaté. Selon les mêmes conditions de calcul que l’indicateur 1-1-2 (comparaisons réalisées aux conditions économiques de février 2014 avec utilisation de l’index de référence TP01), les évolutions constatées sont les suivantes pour les opérations mises en service en 2022 :
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Infrastructures et services de transports Programme n° 203 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p078-t170 pages=78 -->
 | Opérations | Estimation de l’avant-projet détaillé ou de la déclaration d’utilité publique (DUP) en M€ valeur fév. 2014 | Coût final (réel ou prévisionnel) en M€ valeur fév. 2014 | Évolution |
@@ -2875,7 +2809,6 @@ Les dix consommations de CP les plus élevées en investissement de l’année 2
 - A104 Contournement de Roissy : 15,3 M€
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Infrastructures et services de transports Programme n° 203 79 -->
 
 <!-- tableau id=p079-t172 pages=79 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2906,7 +2839,6 @@ Les dix consommations de CP les plus élevées en investissement de l’année 2
 L’action « Routes-entretien » comprend les dépenses relatives à l’entretien courant et préventif du réseau routier national non concédé, à l’exploitation, aux opérations de réhabilitation ou de rénovation et de réparation du patrimoine routier, à l’ingénierie sur les projets de développement, aux aménagements de sécurité (notamment relatifs aux tunnels routiers), ainsi qu’à la gestion du trafic et à l’information routière des usagers. Onze directions interdépartementales des routes (DIR) et trois services d’outre-mer (DGTM Guyane, DEAL Mayotte et DTAM Saint-Pierre-et-Miquelon) assurent chacun en moyenne l’entretien de 11 600 kilomètres d’axes structurants définis selon une logique d’itinéraire. Les dépenses relatives à cette action 04 sont issues des crédits votés en loi de finances et des rattachements de fonds de concours versés par l’AFITF et les collectivités territoriales. Elles se déclinent en deux sous-actions.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Infrastructures et services de transports Programme n° 203 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p080-t132 pages=80 -->
 | Sous-action | Libellé | Consommation d’AE | Consommation de CP |
@@ -2963,7 +2895,6 @@ La présentation des dépenses qui suit reprend l’exécution selon la nomencla
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Infrastructures et services de transports Programme n° 203 81 -->
 
 Les principales opérations financées en 2022 dans le cadre du programme de régénération routière sont les suivantes :
 
@@ -3032,7 +2963,6 @@ Les principales opérations financées en 2022 dans le cadre du programme de mis
 - Les travaux de mise en sécurité du tunnel de la Grand Mare
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Infrastructures et services de transports Programme n° 203 Justification au premier euro PLR 2022 -->
 
 Les opérations financées en 2022 dans le cadre du programme de régénération des ouvrages d’art via les crédits du plan de Relance sont les suivantes :
 
@@ -3099,7 +3029,6 @@ Les travaux sur les aires suivantes se sont poursuivis en 2022 :
 - Aire de Val de Creuse – A20 dans le Centre Val-de-Loire
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Infrastructures et services de transports Programme n° 203 83 -->
 
 - Aire de l’Aubrac – A75 en Occitanie
 
@@ -3143,7 +3072,6 @@ Les dépenses relatives à cette action qui a pour objet le financement du rése
 - un fonds de concours spécifique versé par la SNCF, comprenant notamment des dividendes de SNCF Voyageurs, reversé à SNCF Réseau en faveur d’investissements de régénération du réseau ferré national. Cette dotation s’inscrit dans le cadre de la maîtrise de l’endettement de SNCF Réseau et du renoncement par l’État aux dividendes de la SNCF au profit de SNCF Réseau, conformément aux objectifs de la loi n° 2014-872 du 4 août 2014 portant réforme ferroviaire (sous-action 41-06). En 2022, la société SNCF Voyageur a versé 168 M€ de dividendes à la SA SNCF. Compte tenu de résultats positifs de SNCF Réseau en 2022 et en prévision du fort impact de la sur-inflation en 2023, la SA SNCF n’a pas reversé ce montant à SNCF Réseau en 2022, le versement sera effectué début 2023. La dotation SNCF versée à SNCF Réseau a donc été financée par l’État dans le cadre du plan de relance. Le plan de relance prévoit d’une part un financement de 4,05 Md€ de l’État et d’autre part un montant de 600 M€ issus d’une partie des produits de cession du groupe SNCF à destination de SNCF Réseau.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Infrastructures et services de transports Programme n° 203 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p084-t140 pages=84 -->
 - **Titre** : Les dépenses en 2022 relatives à cette action 41 se déclinent ainsi :
@@ -3201,7 +3129,6 @@ Les crédits de cette sous-action correspondent aux financements issus de l’AF
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Infrastructures et services de transports Programme n° 203 85 -->
 
 Réseau ferré national (4 748 M€) – concours SNCF et compensation fret (41-02, 03, 04, 05 et 06)
 
@@ -3239,7 +3166,6 @@ En 2022, la convention et son avenant ont été soldé ; 1,2 M€ de CP ont é
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Infrastructures et services de transports Programme n° 203 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p086-t180 pages=86 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 42 – Voies navigables
@@ -3286,7 +3212,6 @@ La dépense globale de l’action 42 est très proche de la prévision de la LFI
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Infrastructures et services de transports Programme n° 203 87 -->
 
 DÉPENSES DE FONCTIONNEMENT
 
@@ -3330,7 +3255,6 @@ Les dépenses relatives à cette action qui a pour objet le financement des port
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Infrastructures et services de transports Programme n° 203 Justification au premier euro PLR 2022 -->
 
 La dépense globale de l’action est similaire à la prévision LFI en CP et légèrement supérieure en AE.
 
@@ -3366,7 +3290,6 @@ Le volet portuaire du plan France Relance a permis en 2022 de soutenir à hauteu
 Cette sous-action porte également le fonctionnement technique des capitaineries des ports (environ 400 k€ en 2022).
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Infrastructures et services de transports Programme n° 203 89 -->
 
 ##### Soutien des transports fluviaux et maritimes (43-03)
 
@@ -3413,7 +3336,6 @@ Les dépenses relatives à cette action qui concerne les transports collectifs e
 - la compensation des tarifs sociaux appliqués par SNCF Voyageurs à la demande de l’État (44-03) ;
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Infrastructures et services de transports Programme n° 203 Justification au premier euro PLR 2022 -->
 
 - les projets d’infrastructures cyclables au travers des fonds de concours versés par l’AFIT France sur le programme 203 (44-05) ;
 
@@ -3455,7 +3377,6 @@ La subvention annuelle versée à la SNCF au titre de la compensation des tarifs
 Au total 1 792,7 M€ d’AE et 313,3 M€ de CP ont été dépensés sur cette sous-action en 2022, essentiellement du fait de la signature d’une nouvelle convention décennale d’exploitation des trains d’équilibre du territoire de l’État (1 725,6 M€ d’AE et 250 M€ de CP) et des contributions versées aux régions autorités organisatrices (65,6 M€ d’AE et 62 M€ de CP).
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Infrastructures et services de transports Programme n° 203 91 -->
 
 <!-- tableau id=p091-t152 pages=91 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3507,7 +3428,6 @@ L’action 45 recouvre le soutien de l’État au développement de modes et de 
 Le niveau de dépense est inférieur à celui prévu par la LFI en raison du décalage en 2023 d’opérations relevant des infrastructures de transports combinés (45-01).
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Infrastructures et services de transports Programme n° 203 Justification au premier euro PLR 2022 -->
 
 ##### Infrastructures de transports combinés (45-01)
 
@@ -3547,7 +3467,6 @@ Le contrat de concession du nouveau service d’autoroute alpine n’a pas pu ê
 [^2]: [2] Dispositif institué au cours du deuxième semestre 2021 et approuvé par la Commission européenne pour la période 2021-2025, par sa décision C(2022) 7213 final du 10 octobre 2022.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Infrastructures et services de transports Programme n° 203 93 -->
 
 <!-- tableau id=p093-t178 pages=93 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 47 – Fonctions support
@@ -3596,7 +3515,6 @@ Les dépenses de fonctionnement représentent principalement les frais de foncti
 Les dépenses considérées concernent principalement l’étude, la réalisation et la maintenance des systèmes d’informations métiers de la DGITM. Les principaux systèmes d’information concernent la gestion de l’investissement routier, l’entretien et l’exploitation de la route, la gestion des services de transport, le contrôle des transports routiers et la sécurité portuaire.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Infrastructures et services de transports Programme n° 203 Justification au premier euro PLR 2022 -->
 
 ##### Subventions ART et EPSF (47-04)
 
@@ -3640,7 +3558,6 @@ En 2022, 1,9 M€ ont été engagés sur cette ligne.
 Les dépenses de l’action 50 « Transport routier » sont issues des crédits votés en loi de finances pour les sous-actions 02 et 03 et, pour la sous-action 01, des crédits du fonds de concours AFTIF.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Infrastructures et services de transports Programme n° 203 95 -->
 
 La sous-action 01 finance les aires de contrôle des véhicules de transport routier. Les sous-actions 02 et 03 financent respectivement :
 
@@ -3689,7 +3606,6 @@ Les dépenses de la sous-action 03 ont concerné en particulier :
 Hors l’enveloppe de 400 M€ dans le cadre du Plan de résilience, la dépense est légèrement supérieure aux prévisions compte tenu de l’attribution de crédits reports 2021 sur fonds de concours AFITF, ainsi que de l’attribution de crédits de paiement pour permettre de régler des dépenses engagées par les services déconcentrés en 2021, qui avaient subi des retards du fait des effets des mesures sanitaires.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Infrastructures et services de transports Programme n° 203 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p096-t172 pages=96 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3727,7 +3643,6 @@ L’écart entre prévision et réalisation en AE s’explique par des décalage
 Des travaux d’aménagement plus simples, plus rapides et moins coûteux que la dénivellation ont également été réalisés grâce au renouvellement, en 2022, de l’enveloppe « Aménagements » créée en 2020. 5,8 M€ d’AE ont ainsi pu être engagés. Parmi les opérations financées figurent par exemple l’amélioration de la sécurité des cheminements piétons ou modes doux à l’endroit des PN, l’amélioration de la voirie à proximité des PN ou des platelages, ou encore l’amélioration de la visibilité ou de la perception du PN (mise en place de panneaux de signalisation, …).
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Infrastructures et services de transports Programme n° 203 97 -->
 
 ###### Moyens d’exploitation de sécurité ferroviaire (51-02) :
 
@@ -3773,7 +3688,6 @@ L’action 52 permet de financer, sur crédits votés en loi de finances, l’en
 Les dépenses pour cette action sont inférieures à la prévision de la LFI (particulièrement en CP), notamment en raison du décalage d’opérations en 2023.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Infrastructures et services de transports Programme n° 203 Justification au premier euro PLR 2022 -->
 
 N.B : La consommation d’AE 2022 ci-dessus tient compte de mouvements relatifs à des soldes en 2022 d’engagements juridiques relatifs à des exercices antérieurs qui minorent l’exécution et à des mouvements de recyclages d’AE. Les commentaires ci-après écartent ces mouvements et se basent donc sur les engagements nouveaux 2022.
 
@@ -3816,7 +3730,6 @@ Les dépenses d’intervention comprennent principalement :
 En 2019, le Gouvernement a engagé une politique de soutien au développement raisonné des LAT en s’appuyant sur les propositions et recommandations issues des Assises du transport aérien. Cette politique a permis d’améliorer le désenclavement des collectivités desservies, avec des gains de temps significatifs pour les liaisons métropolitaines et en fournissant le mode de transport permettant de rallier Saint-Pierre-et-Miquelon ou des communes isolées de l’intérieur de la Guyane.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Infrastructures et services de transports Programme n° 203 99 -->
 
 La crise sanitaire et la chute du trafic aérien qu’elle a entraîné ont bouleversé l’économie de l’ensemble des LAT. Dans ce contexte, l’action de l’État au cours de ces trois dernières années a eu principalement pour objectif d’assurer la pérennité des lignes existantes.
 
@@ -3857,7 +3770,6 @@ Le ministère de l’outre-mer a également transféré au P203 1,45 M€ d’A
 Les dépenses en faveur du fonds de compensation des nuisances sonores à l’aéroport de Nantes-Atlantique ont été exécutées conformément aux prévisions (1 M€ d’AE et CP).
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Infrastructures et services de transports Programme n° 203 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p100-t152 pages=100 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3898,7 +3810,6 @@ Cette action correspond aux compensations exceptionnelles des pertes de recettes
 L’écart entre la dépense et la prévision LFI correspond à une subvention pour l’AFIT France de 50  M€ votée en LFR de fin d’année pour le financement des ouvrages d’art sur le réseau routier national.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Infrastructures et services de transports Programme n° 203 101 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -3952,7 +3863,6 @@ L’écart entre la dépense et la prévision LFI correspond à une subvention p
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Infrastructures et services de transports Programme n° 203 Justification au premier euro PLR 2022 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -3997,7 +3907,6 @@ L’écart entre la dépense et la prévision LFI correspond à une subvention p
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Infrastructures et services de transports Programme n° 203 103 -->
 
 <!-- tableau id=p103-t185 pages=103 -->
 - **Titre** : FISCALITÉ AFFECTÉE AUX OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
@@ -4012,7 +3921,6 @@ L’écart entre la dépense et la prévision LFI correspond à une subvention p
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Infrastructures et services de transports Programme n° 203 Opérateurs PLR 2022 -->
 
 ## Opérateurs
 
@@ -4043,7 +3951,6 @@ Au 1er janvier 2021, le droit de sécurité a été supprimé et remplacé par u
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2022 Infrastructures et services de transports Opérateurs Programme n° 203 105 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -4097,7 +4004,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Infrastructures et services de transports Programme n° 203 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p106-t144 pages=106 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -4160,7 +4066,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2022 Infrastructures et services de transports Opérateurs Programme n° 203 107 -->
 
 <!-- tableau id=p107-t141 pages=107 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -4221,7 +4126,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Infrastructures et services de transports Programme n° 203 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p108-t128 pages=108 -->
 - **Unité** : (en milliers d’euros)
@@ -4269,7 +4173,6 @@ L’Agence de financement des infrastructures de transport de France (AFIT Franc
 Placée sous la tutelle du Ministre en charge des transports, elle a pour mission de concourir, dans le respect des objectifs du développement durable et selon les orientations du Gouvernement, au financement de projets d’intérêt national, international ou ayant fait l’objet d’un contrat de plan ou d’une convention équivalente entre l’État et les régions, relatif à la réalisation ou à l’aménagement d’infrastructures routières, ferroviaires, fluviales, portuaires, y compris les équipements qui en sont l’accessoire indissociable, d’ouvrages de défense contre la mer, ainsi qu’à la création ou au développement de liaisons, ferroviaires, fluviales régulières de transport de fret, et de projets relatifs à la création ou au développement de transports collectifs de personnes, y compris l’acquisition des matériels de transport. Elle met en œuvre le volet transport du plan « France Relance » pour les parties relevant de ses statuts.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2022 Infrastructures et services de transports Opérateurs Programme n° 203 109 -->
 
 Les recettes de l’AFIT France sont assurées par des ressources affectées : part de la taxe intérieure de consommation des produits énergétiques (TICPE) ; redevance domaniale, contribution volontaire exceptionnelle (CVE) et part de la taxe d’aménagement du territoire (TAT) en provenance des sociétés concessionnaires d’autoroutes ; part du produit des amendes radars automatiques ; fraction de la taxe sur les billets d’avions (TSBA). Par ailleurs, les sociétés concessionnaires d’autoroute ne se sont pas acquittées de la CVE pour la deuxième année consécutive. La trajectoire 2022 a été ajustée en dépenses et recettes à l’occasion de 4 budgets rectificatifs  ; le dernier ayant fait en sus l’objet de trois modifications liées à la clause de souplesse pour optimiser les consommations. Enfin, le financement du Plan de relance est assuré spécifiquement à partir de crédits budgétaires en provenance de la mission Relance à hauteur de 660 M€.
 
@@ -4280,7 +4183,6 @@ Le détail des dépenses 2022 selon la nomenclature de l’agence qui correspond
 Le détail des dépenses 2022 par opération (y compris fonctionnement de l’agence) est le suivant (M€) :
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Infrastructures et services de transports Programme n° 203 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p110-t609 pages=110 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -4300,7 +4202,6 @@ Le détail des dépenses 2022 par opération (y compris fonctionnement de l’ag
 Les 742 M€ apportés par l’État correspondent à 82 M€ de subvention du P203 dans le cadre du projet « Marseille en Grand », et 660 M€ de subvention des programmes 362 et 364 de la mission dédiée au plan de relance.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2022 Infrastructures et services de transports Opérateurs Programme n° 203 111 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -4354,7 +4255,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Infrastructures et services de transports Programme n° 203 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p112-t140 pages=112 -->
 - **Titre** : La donnée sur le BI 2022 ci-dessus n’est pas modifiable. Un tableau est donc inséré ci-dessous :
@@ -4417,7 +4317,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2022 Infrastructures et services de transports Opérateurs Programme n° 203 113 -->
 
 <!-- tableau id=p113-t162 pages=113 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -4474,7 +4373,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2022.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Infrastructures et services de transports Programme n° 203 Opérateurs PLR 2022 -->
 
 #### OPÉRATEUR SGP - Société du Grand Paris
 
@@ -4497,7 +4395,6 @@ Le Grand Paris Express (GPE), associé au plan de mobilisation pour les transpor
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2022 Infrastructures et services de transports Opérateurs Programme n° 203 115 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -4549,7 +4446,6 @@ L’exécution 2022 est marquée la poursuite des travaux du Grand Paris Express
 En 2022, les recettes fiscales affectées se sont établies à 776 M€ auxquelles il faut ajouter 83 M€ d’autres recettes, comprenant notamment la refacturation du matériel roulant à Île-de-France Mobilités. Le montant total des recettes s’est élevé à 893 M€. La SGP a par ailleurs eu recours à l’emprunt pour un montant de 1,75 Md€ ; l’évolution du contexte macroéconomique en 2022 a conduit la SGP à adapter sa stratégie de financement en cours d’année.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Infrastructures et services de transports Programme n° 203 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p116-t175 pages=116 -->
 - **Titre** : TRÉSORERIE
@@ -4601,7 +4497,6 @@ La trésorerie s’élève à 13,6 Md€ à fin 2022, en baisse par rapport à 
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2022 Infrastructures et services de transports Opérateurs Programme n° 203 117 -->
 
 <!-- tableau id=p117-t141 pages=117 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -4657,7 +4552,6 @@ La trésorerie s’élève à 13,6 Md€ à fin 2022, en baisse par rapport à 
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Infrastructures et services de transports Programme n° 203 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p118-t127 pages=118 -->
 - **Unité** : (en milliers d'euros)
@@ -4707,7 +4601,6 @@ La consommation d’ ETPT sous plafond de la SGP s’élève à 911 ETPT, pour
 Voies navigables de France (VNF) gère le réseau de voies navigables de l’État qui lui a été confié, constitué de 6 700 km de voies navigables, de plus de 4 000 ouvrages d’art et de 40 000 hectares de domaine public en bordure de voie d’eau.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2022 Infrastructures et services de transports Opérateurs Programme n° 203 119 -->
 
 VNF est chargé de l’exploitation, l’entretien, la maintenance, l’amélioration et l’extension de ce réseau et de ses dépendances. Il assure la gestion hydraulique en conciliant les usages diversifiés de la ressource en eau. Il assure la promotion du transport fluvial pour contribuer au report modal conformément aux objectifs de développement durable et, en lien avec l’ensemble des acteurs locaux, du tourisme fluvial et des activités nautiques dans une logique d’aménagement du territoire.
 
@@ -4762,12 +4655,10 @@ L’année 2022 a été marquée :
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Infrastructures et services de transports Programme n° 203 Opérateurs PLR 2022 -->
 
 L’État a principalement versé près de 244,0 M€ de subvention pour charges de services publics (SCSP) à VNF sur l’exercice 2022. D’autres ressources en provenance de l’État viennent s’y ajouter à partir notamment du programme 203 « Infrastructures et services de transports », comprenant 5,0 M€ au titre du Plan d’Aide à la Modernisation et à l’Innovation (PAMI) qui permet de favoriser l’adaptation de la flotte fluviale aux exigences environnementales et logistiques.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2022 Infrastructures et services de transports Opérateurs Programme n° 203 121 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -4817,7 +4708,6 @@ Le financement de l’actif par l’État d’un total de 208 M€ comprend not
 Il est à noter que la redevance hydraulique est désormais comptabilisée en « Revenus d’activité et autres produits » et non plus en fiscalité affectée.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Infrastructures et services de transports Programme n° 203 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p122-t141 pages=122 -->
 - **Titre** : TRÉSORERIE
@@ -4877,7 +4767,6 @@ La trésorerie finale s’établit à 169 M€, en hausse de 48,5 M€ par rap
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2022 Infrastructures et services de transports Opérateurs Programme n° 203 123 -->
 
 <!-- tableau id=p123-t141 pages=123 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -4939,7 +4828,6 @@ La trésorerie finale s’établit à 169 M€, en hausse de 48,5 M€ par rap
 L’exécution 2022 du budget de Voies navigables de France a été marquée à nouveau par les niveaux record d’investissements, sous l’effet du plan de relance.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Infrastructures et services de transports Programme n° 203 Opérateurs PLR 2022 -->
 
 Les recettes de fonctionnement se sont établies à 451,8 M€ en 2022, en hausse de 29,5 M€ par rapport au budget initial. Cette augmentation s’explique notamment par le gain d’un contentieux sur la redevance hydraulique début 2022 (+14,2 M€), par l’indexation des tarifs de cette même redevance ou encore par l’encaissement de diverses avances de financement non prévues au budget (PAMI, financement de l’Union européenne). La SCSP s’établit à 244,0 M€, conformément au budget initial. Les dépenses de fonctionnement s’élèvent à 141,0 M€, en hausse de 8 M€ par rapport au budget initial, notamment sous l’effet de l’augmentation des prix de l’énergie. Les dépenses de personnel sont aussi en hausse de 3,3 M€, à 259,4 M€, en raison de la hausse du point d’indice des agents publics à mi-année.
 
@@ -4975,7 +4863,6 @@ La consommation d’ ETPT sous plafond de l’année s’élève à 4 054, nom
 # PROGRAMME 205 : Affaires maritimes
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Affaires maritimes Programme n° 205 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -5008,7 +4895,6 @@ En 2022, la subvention à la société nationale de sauvetage en mer (SNSM), act
 Pour consolider l’enseignement maritime du secondaire, la création d’un réseau des douze lycées professionnels maritimes (LPM) est en cours afin de travailler sur des problématiques transverses (communication, RH de la formation continue, notamment). Pour augmenter le niveau de qualification et l’accès à l’enseignement supérieur, un BTS mécatronique a été mis en place en 2022 et un travail sur la rénovation des BTS permettant de leur associer de nouvelles prérogatives a été initié en 2022.
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2022 Bilan stratégique Affaires maritimes Programme n° 205 127 -->
 
 S’agissant de la formation supérieure, l’École nationale supérieure maritime (ENSM), seule école en France à former les officiers de la marine marchande, est sollicitée pour répondre aux besoins des armateurs en officiers. Dans le cadre du Fontenoy du maritime, le doublement des officiers formés à l’horizon 2027/2030 a été acté. D’ores et déjà, l’ENSM a augmenté ses recrutements en 2022. Le prochain contrat d’objectifs et de performance (COP) est en cours d’élaboration. Il traduira les objectifs d’une école tournée vers les problématiques d’avenir notamment dans le domaine de la transition énergétique mais également sur l’ensemble des secteurs stratégiques porteurs d’avenir (énergies marines, management, éolienne, navires autonomes, cybersécurité ...).
 
@@ -5043,7 +4929,6 @@ Pour mener à bien l’ensemble de ces actions en faveur de l’environnement, 4
 Enfin, pour permettre la mise en œuvre de ces politiques publiques par l’ensemble des agents de l’administration maritime, les dépenses supports du programme se sont élevées à 11 M€ en AE et 10 M€ en CP.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Affaires maritimes Programme n° 205 Bilan stratégique PLR 2022 -->
 
 Le programme 205, renforcé des crédits relevant de la pêche et de l’aquaculture portés précédemment par le programme 149, va s’attacher en 2023 à valoriser et à renforcer les actions engagées pour répondre aux enjeux qui structurent la feuille de route confiée par la Première ministre : l’urgence climatique, la protection des océans et de la biodiversité marine, le développement d’une économie maritime durable garantissant la souveraineté économique, énergétique et alimentaire de la France, la décarbonation des navires, et enfin, la planification maritime pour une cohabitation de tous les usages en mer.
 
@@ -5072,7 +4957,6 @@ Le programme 205, renforcé des crédits relevant de la pêche et de l’aquacul
 ##### dans le cadre de la politique commune des pêches
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Affaires maritimes Programme n° 205 129 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -5121,7 +5005,6 @@ Commentaires techniques
 Le taux d’identification des navires pollueurs correspond au nombre des messages POLREP (échange d’information en cas d’événement de pollution ou de menace de pollution des mers) avec identification de la source du rejet illicite, rapporté au nombre total de messages POLREP confirmés, et hors pollutions accidentelles ou naturelles. L’identification met en œuvre l’ensemble des composantes de l’action de l’État en mer (AEM).
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Affaires maritimes Programme n° 205 Objectifs et indicateurs de performance PLR 2022 -->
 
 Un POLREP est « confirmé » lorsqu’un moyen de l’État a vérifié sur zone la nature du polluant. Il inclut les pollutions illicites issues de navires, les pollutions accidentelles, et les pollutions d’origine tellurique.
 
@@ -5177,7 +5060,6 @@ La cible 2022 des personnes sauvées a été atteinte. Si le nombre de personnes
 En 2022, 126 pollutions ont été confirmées par moyens d’États et recensées par les CROSS dans les eaux sous souveraineté ou juridiction française. Parmi ces dernières, 64 pollutions par hydrocarbure ou substance liquide nocive, hors pollutions accidentelles ou rejets licites ont été détectées. 5 d’entre elles ont été reliées à un navire source. Dans la plupart des cas il est difficile d’identifier la source, car ces pollutions sont généralement orphelines, peuvent être telluriques et ne nécessitent pas de moyen de lutte en mer. Le nombre de pollutions confirmées en 2022 traduit une baisse de 22 % par rapport à l’année 2021.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Affaires maritimes Programme n° 205 131 -->
 
 La France s’appuie également sur le programme européen de surveillance par satellite des pollutions en mer (CleanSeaNet). Ces détections ne constituent que des suspicions de pollutions, qui nécessitent une vérification sur zone pour déterminer s’il s’agit d’une pollution ou d’un phénomène naturel (algues, veine de courant, sédiments, etc.) Malgré cette limite, l’outil de détection satellitaire apporte une plus-value en particulier au large et pour les régions de l’outre-mer, compte tenu de la surface des zones à surveiller. Ce type de surveillance remplit également une fonction dissuasive.
 
@@ -5196,7 +5078,6 @@ Une évolution à la hausse de l’indicateur est constatée pour l’année 202
 Sous-indicateur n° 2    : en 2022, les centres de sécurité n’ont pas atteint les objectifs assignés par la Commission Européenne concernant le contrôle du taux de soufre dans les combustibles de navires (534 inspections pour un objectif de 594). Toutefois, le nombre d’infractions est en hausse. Quatre dépassements des normes applicables sur le taux de soufre ont été constatés en 2022 dont trois ont fait l’objet de poursuites pénales. L’utilisation des dispositifs de contrôle à distance des émissions des navires par drones mis à disposition par l’EMSA s’est poursuivi en 2022 contribuant à augmenter la surveillance des rejets des navires.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Affaires maritimes Programme n° 205 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### OBJECTIF 2 – Promouvoir la flotte de commerce et l'emploi maritime
 
@@ -5245,7 +5126,6 @@ La jauge retenue est la jauge des navires de transport maritime. Celle des navir
 Sources des données : Direction générale des affaires maritimes, de la pêche et de l’aquaculture
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Affaires maritimes Programme n° 205 133 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -5281,7 +5161,6 @@ Par « infraction », il faut entendre un procès-verbal d’infraction, un m�
 Source des données  : Direction générale des affaires maritimes, de l’aquaculture et de la pêche (DGAMPA), bilans mensuels d’activité et rapports de patrouille des unités du dispositif de contrôle et de surveillance (DCS).
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Affaires maritimes Programme n° 205 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### INDICATEUR
 
@@ -5329,7 +5208,6 @@ Sur l’indicateur 3.2, la variation s’explique sur les mêmes tendances de fo
 - enfin, implication toujours plus grande, notamment en Manche, de nos moyens sur d’autres missions dans le cadre de l’action de l’État en mer (gestion de la crise migratoire et brexit), détournant les moyens de la mission première : la police des pêches.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Affaires maritimes Programme n° 205 135 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -5380,7 +5258,6 @@ Sur l’indicateur 3.2, la variation s’explique sur les mêmes tendances de fo
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Affaires maritimes Programme n° 205 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -5423,7 +5300,6 @@ Sur l’indicateur 3.2, la variation s’explique sur les mêmes tendances de fo
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Affaires maritimes Programme n° 205 137 -->
 
 <!-- tableau id=p137-t222 pages=137 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -5461,7 +5337,6 @@ Sur l’indicateur 3.2, la variation s’explique sur les mêmes tendances de fo
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Affaires maritimes Programme n° 205 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -5506,7 +5381,6 @@ Sur l’indicateur 3.2, la variation s’explique sur les mêmes tendances de fo
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Affaires maritimes Programme n° 205 139 -->
 
 <!-- tableau id=p139-t136 pages=139 -->
 - **Titre** : ARRÊTÉS DE REPORT DE FDC
@@ -5557,7 +5431,6 @@ Sur l’indicateur 3.2, la variation s’explique sur les mêmes tendances de fo
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Affaires maritimes Programme n° 205 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p140-t136 pages=140 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -5568,7 +5441,6 @@ Sur l’indicateur 3.2, la variation s’explique sur les mêmes tendances de fo
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Affaires maritimes Programme n° 205 141 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -5598,7 +5470,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Affaires maritimes Programme n° 205 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p142-t149 pages=142 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
@@ -5617,7 +5488,6 @@ Cependant, la conjonction des différents facteurs (notamment la hausse du taux 
 [^1]: [1] Prix du conteneur de 40 pieds : 1 500 $ en juin 2020, 11 000 $ en septembre 2021, 2 500 $ en décembre 2022
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Affaires maritimes Programme n° 205 143 -->
 
 ## Justification au premier euro
 
@@ -5660,7 +5530,6 @@ Cependant, la conjonction des différents facteurs (notamment la hausse du taux 
 Lors de l’examen du PLF 2022 au Parlement, un amendement gouvernemental a minoré les crédits du programme 205 de 167 420 € en AE et CP au titre du plan d’économie d’achat (Amdt 2e lecture AN référencé II-935).
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Affaires maritimes Programme n° 205 Justification au premier euro PLR 2022 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -5705,7 +5574,6 @@ La décomposition des rattachements au titre de 2022 est présentée ci-dessous 
 - 1-1-00529 « Participation communautaire intervenant en remboursement de dossiers éligibles au FEAMP ainsi que la participation de l’EMSA (European Maritime Safety Agency) » : 2 600 366 € ;
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Affaires maritimes Programme n° 205 145 -->
 
 ##### Attributions de produits
 
@@ -5744,7 +5612,6 @@ Au cours de la gestion, les mouvements sur la réserve de précaution ont été 
 - annulation du solde restant de la réserve de précaution, soit 10 039 375 € en AE et 10 067 076 € en CP, dans le cadre de la loi n° 2022-1499 du 1er décembre 2022 de finances rectificative pour 2022 correspondant à la réserve initiale et au surgel de 3 M€ en gestion.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Affaires maritimes Programme n° 205 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p146-t164 pages=146 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -5778,7 +5645,6 @@ Au cours de la gestion, les mouvements sur la réserve de précaution ont été 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Affaires maritimes Programme n° 205 147 -->
 
 ### Justification par action
 
@@ -5814,7 +5680,6 @@ L’action 1 enregistre une exécution supérieure de +6,76 M€ en AE et +2,75
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Affaires maritimes Programme n° 205 Justification au premier euro PLR 2022 -->
 
 DÉPENSES DE FONCTIONNEMENT
 
@@ -5849,7 +5714,6 @@ DÉPENSES D’INVESTISSEMENT
 Après le retraitement des retraits d’engagements antérieurs, le total net des dépenses d’investissement réalisées en 2022 sur l’action 1 du programme s’élève à 10 745 043 € en AE et 7 908 108 € en CP.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Affaires maritimes Programme n° 205 149 -->
 
 ##### Surveillance du trafic maritime (CROSS) : 0,06 M€ en AE et 0,07 M€ en CP
 
@@ -5886,7 +5750,6 @@ Les dépenses d’intervention liées à la signalisation maritime correspondent
 Dans le cadre de la convention pluriannuel passée entre l’État et la Société nationale de sauvetage en mer, une subvention budgétaire a été versée pour un montant de 10,27 M€.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Affaires maritimes Programme n° 205 Justification au premier euro PLR 2022 -->
 
 Par ailleurs, une subvention budgétaire d’un montant de 0,05 M€ a été versée à la fédération d’entraide polynésienne de sauvetage en mer.
 
@@ -5927,7 +5790,6 @@ DÉPENSES DE FONCTIONNEMENT
 Après le retraitement des retraits d’engagements antérieurs, le total net des dépenses de fonctionnement réalisées en 2022 sur l’action 2 du programme s’élève à 26 277 285 € en AE et 25 896 607 € en CP.
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Affaires maritimes Programme n° 205 151 -->
 
 ##### Formation initiale des marins - École nationale supérieure maritime (ENSM) : 25,06 M€ en AE et CP
 
@@ -5962,7 +5824,6 @@ Il s’agit des versements de bourses effectués à destination des élèves des
 Les dépenses d’intervention destinées à la formation des marins se sont élevées à 0,17 M€ en AE et CP (0,15 M€ en AE et CP versés via l’ASP et 0,02 M€ à l’Institut national de plongée professionnelle).
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Affaires maritimes Programme n° 205 Justification au premier euro PLR 2022 -->
 
 ##### Aides et protection du monde maritime : 0,20 M€ en AE et 0,15 M€ en CP
 
@@ -6002,7 +5863,6 @@ DÉPENSES DE FONCTIONNEMENT
 Des dépenses de fonctionnement ont été exécutées marginalement sur l’action 3 pour couvrir des frais de gestion à hauteur de 0,34 M€ en AE et 0,47 M€ en CP.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Affaires maritimes Programme n° 205 153 -->
 
 DÉPENSES D’INTERVENTION
 
@@ -6042,7 +5902,6 @@ Après le retraitement des retraits d’engagements antérieurs, le total net de
 Toutes natures de crédits confondues, la dépense se ventile ainsi entre les sous-actions :
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Affaires maritimes Programme n° 205 Justification au premier euro PLR 2022 -->
 
 L’action 4 enregistre une exécution supérieure de +17,66 M€ en AE et inférieure de – 3,29 M€ en CP pour l’année 2022 par rapport à la prévision. La sur-exécution en AE s’explique principalement par le financement de mesures du plan tourisme portées par le programme (via report croisé en provenance du programme 357). La sous-exécution en CP s’explique par des décaissements moins importants que prévus au titre du fonds d’intervention maritime (FIM). Ces deux dispositifs (Plan tourisme et FIM) sont portés sur les lignes de dépenses « Plaisance et littoral  » et «  Coordination mer et littoral  ».
 
@@ -6081,7 +5940,6 @@ La part des dépenses de l’administration centrale représente 1,39 M€ en A
 Les dépenses de fonctionnement au titre du plan Polmar-terre ont permis l’achat centralisé de matériels de ramassage et de dépollution non immobilisables, ainsi que des équipements de protection individuelle (EPI) , d’assurer l’entretien des moyens de lutte conte les pollutions maritimes et de couvrir les frais de formation des personnels.
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Affaires maritimes Programme n° 205 155 -->
 
 ##### Plaisance et littoral : 1,51 M€ en AE et 1,50 M€ en CP
 
@@ -6122,7 +5980,6 @@ Par ailleurs, quelques dépenses d’investissement ont été imputées sur la l
 Ces dépenses concernent l’entretien immobilier des antennes locales de la DML.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Affaires maritimes Programme n° 205 Justification au premier euro PLR 2022 -->
 
 DÉPENSES D’INTERVENTION
 
@@ -6163,7 +6020,6 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 La consommation négative de – 650 € en AE correspond à un retrait sur engagement antérieur.
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Affaires maritimes Programme n° 205 157 -->
 
 <!-- tableau id=p157-t161 pages=157 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 05 – Soutien au programme
@@ -6206,7 +6062,6 @@ Après le retraitement des retraits d’engagements antérieurs, le total net de
 Les dépenses de fonctionnement de l’action 5 ont porté majoritairement en 2021 sur le fonctionnement courant des services déconcentrés des affaires maritimes (les quatre directions de métropole, les quatre directions d’outre-mer et les trois services en collectivités territoriales) pour 4,69 M€ en AE et 4,51 M€ en CP.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Affaires maritimes Programme n° 205 Justification au premier euro PLR 2022 -->
 
 Les dépenses de fonctionnement courant de l’administration centrale se sont élevées à 2,94  M€ en AE et à 2,36 M€ en CP. Elles concernent les frais de changement de résidence des agents civils et militaires affectés dans un service relevant du programme, les frais de mission des agents de centrale, les frais de raccordement au réseau interministériel de l’État pour tous les services du programme, la prise en charge des vivres en sites isolés et le fonctionnement du service du registre international français (RIF), situé à Marseille.
 
@@ -6233,7 +6088,6 @@ Une part importante de ces dépenses d’intervention concerne le FIM et les con
 Ces dépenses portent également les subventions versées aux associations de gestion des restaurants des CROSS (0,50 M€ en AE et CP) et autres diverses subventions en lien avec les affaires maritimes (0,14 M€ en AE et 0,13 M€ en CP).
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Affaires maritimes Programme n° 205 159 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -6285,7 +6139,6 @@ Les versements au CEREMA s’inscrivent dans le cadre du financement de différe
 - de la convention annuelle CEREMA engagée et payée à hauteur de 652 000 € sur le P205.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Affaires maritimes Programme n° 205 Justification au premier euro PLR 2022 -->
 
 Conformément à la convention financière passée entre l’État, l’ACOSS et l’ENIM relative à la compensation des exonérations liées à l’application de l’article L5553-11 du code des transports, les modalités de paiement à l’ENIM ont évolué en 2022. Les versements font désormais l’objet de 2 échéanciers distincts :
 
@@ -6338,7 +6191,6 @@ L’exécution sous plafond par rapport à un plafond fixé à 232 a été de 22
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2022 Opérateurs Affaires maritimes Programme n° 205 161 -->
 
 ## Opérateurs
 
@@ -6367,7 +6219,6 @@ L’École Nationale Supérieure Maritime (ENSM), unique opérateur du programme
 Dans le cadre de la loi de finance initiale, une dotation de subvention pour charge de service public a été définie à hauteur de 23 250 000 € pour l’exercice budgétaire 2022. Prenant en compte la mise en réserve de 290  926 € et le prélèvement destiné au financement de la contribution du P205 au projet de construction du nouveau site de l’ENSM de Nantes d’un montant de 400 000 €, il a finalement été versée la somme de 22 559 074 € sur cette ligne de gestion. A cela s’ajoute le versement complémentaire de 2 500 000 € accordé à l’établissement au titre de la subvention exceptionnelle d’investissement pour 2022, soit un total de 25 059 074 € versé à l’opérateur.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Affaires maritimes Programme n° 205 Opérateurs PLR 2022 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -6422,7 +6273,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2022 Opérateurs Affaires maritimes Programme n° 205 163 -->
 
 <!-- tableau id=p163-t348 pages=163 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -6467,7 +6317,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Affaires maritimes Programme n° 205 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p164-t141 pages=164 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -6523,7 +6372,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2022 Opérateurs Affaires maritimes Programme n° 205 165 -->
 
 <!-- tableau id=p165-t161 pages=165 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -6551,7 +6399,6 @@ L’exécution sous plafond par rapport à un plafond fixé à 232 a été de 22
 # PROGRAMME 113 : Paysages, eau et biodiversité
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Paysages, eau et biodiversité Programme n° 113 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -6580,7 +6427,6 @@ Suite aux épisodes de sécheresse de l’été 2022, un premier plan de résili
 Les réflexions initiées en 2022 sur l’adéquation entre usages et ressources seront approfondies en 2023 via le chantier eau de la planification écologique.
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2022 Bilan stratégique Paysages, eau et biodiversité Programme n° 113 169 -->
 
 ##### LA POLITIQUE RELATIVE À LA BIODIVERSITÉ
 
@@ -6605,7 +6451,6 @@ Concernant l’adaptation aux effets du changement climatique, la DGALN a coordo
 La protection des milieux littoraux et marins a été notamment portée en 2022 par la mise en œuvre du plan d’action pour la protection des cétacés, la consolidation du 5e programme d’action de l’Ifrecor (2022-2026), et les mesures mouillages écologiques du plan tourisme (4 M€). Sur le volet de la connaissance, on peut également citer le lancement du 2e cycle de mise en œuvre de la Directive Cadre Stratégie pour le Milieu Marin qui a permis une accélération marquée de la mise en œuvre opérationnelle d’actions de surveillance et de mesures concrètes.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Paysages, eau et biodiversité Programme n° 113 Bilan stratégique PLR 2022 -->
 
 ##### LA POLITIQUE NATIONALE DU PAYSAGE
 
@@ -6636,7 +6481,6 @@ En ce qui concerne les ressources minérales non énergétiques et le bois, la D
 ##### INDICATEUR 2.3 : Retour à la conformité en police de l'eau et de la nature
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Paysages, eau et biodiversité Programme n° 113 171 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -6687,7 +6531,6 @@ Mode de calcul : nombre de SAGE approuvés.
 L’indicateur de performance associé aux schémas d’aménagement et de gestion des eaux (SAGE) mesure l’avancement au niveau national de la gestion intégrée et concertée de la ressource en eau conduite à l’échelle des sous-bassins. Il porte sur le nombre de SAGE mis en œuvre (approuvés par arrêté préfectoral ou interpréfectoral), c’est-à-dire entrés en vigueur et produisant des effets concrets (en termes d’effets juridiques ou de réalisation d’actions).
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Paysages, eau et biodiversité Programme n° 113 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -6710,7 +6553,6 @@ L’indicateur relatif à l’ammonium, marqueur des pollutions liés à l’ass
 Ce sous-indicateur portant sur la mise en œuvre des SAGE mesure la mise en place de démarches facultatives de gestion intégrée de la ressource en eau au niveau local. Du fait de la pandémie Covid-19, un délai supplémentaire a été requis pour l’élaboration de certains SAGE, qui n’ont de fait pu être élaborés conformément à la cible 2022. Pour rappel, l’élaboration des SAGE se fait sur un temps long (en moyenne 8 années) et la finalisation peut par conséquent être avancée ou retardée selon certains facteurs indépendants. Enfin, l’année 2022 correspond à une fin de cycle pour les SAGE, ce qui explique une dynamique déclinante et un écart entre le niveau de réalisation par rapport à la cible fixée. Cet indicateur pourrait néanmoins évoluer pour le PLF2024, en lien avec la réforme de cet outil, en cours de construction. Cette réforme fait suite aux recommandations de l’étude évaluative nationale rendue en mars 2022 (étude commandée et pilotée par le MTECT) et devrait relancer la dynamique des SAGE.
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Paysages, eau et biodiversité Programme n° 113 173 -->
 
 #### OBJECTIF 2 – Préserver et restaurer la biodiversité
 
@@ -6760,7 +6602,6 @@ Mode de calcul : l’indicateur est calculé par le ratio suivant :
 - Dénominateur : surface totale du territoire national et des eaux sous juridiction française.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Paysages, eau et biodiversité Programme n° 113 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### INDICATEUR
 
@@ -6813,7 +6654,6 @@ Cet indicateur d’évolution de l’abondance des oiseaux communs est un indice
 Les résultats doivent être appréciés au regard de la tendance pluriannuelle, qui permet d’éclairer les travaux sur l’évaluation de la politique publique de préservation et de restauration de la biodiversité.
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Paysages, eau et biodiversité Programme n° 113 175 -->
 
 Le niveau de l’indicateur en 2022 (64), largement inférieur à la cible (73), illustre un phénomène multifactoriel d’appauvrissement de la faune aviaire : les communautés d’oiseaux s’uniformisent vers des compositions d’espèces peu spécialisées, présentes dans tous les milieux. En effet, alors que les espèces généralistes présentent des effectifs globalement en hausse, la situation est préoccupante pour les oiseaux spécialistes (indice 51). Les mêmes tendances sont observées à l’échelle de l’Europe. En conséquence, les cibles 2023 et suivantes sont révisées à la baisse par rapport au niveau fixé en PLF 2022 (indice de 73).
 
@@ -6830,7 +6670,6 @@ La stratégie nationale pour les aires protégées 2030 (SNAP), qui couvre l’e
 L’indicateur mesure le retour rapide à la conformité constaté par les services de police de l’eau et de la nature après la constatation d’un écart. Le retour à la conformité met un terme à la procédure administrative, indépendamment des suites pénales éventuelles. Pour l’année 2022, le pourcentage de retours à la conformité est de 41,6 %, soit une baisse en comparaison à 2021. Le délai de retour à la conformité peut néanmoins fortement varier selon la nature de la non conformité constatée.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Paysages, eau et biodiversité Programme n° 113 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -6873,7 +6712,6 @@ L’indicateur mesure le retour rapide à la conformité constaté par les servi
 <!-- /tableau -->
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Paysages, eau et biodiversité Programme n° 113 177 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -6908,7 +6746,6 @@ L’indicateur mesure le retour rapide à la conformité constaté par les servi
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Paysages, eau et biodiversité Programme n° 113 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p178-t222 pages=178 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -6946,7 +6783,6 @@ L’indicateur mesure le retour rapide à la conformité constaté par les servi
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Paysages, eau et biodiversité Programme n° 113 179 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -6988,7 +6824,6 @@ L’indicateur mesure le retour rapide à la conformité constaté par les servi
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Paysages, eau et biodiversité Programme n° 113 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p180-t136 pages=180 -->
 - **Titre** : ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
@@ -7039,7 +6874,6 @@ L’indicateur mesure le retour rapide à la conformité constaté par les servi
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Paysages, eau et biodiversité Programme n° 113 181 -->
 
 <!-- tableau id=p181-t136 pages=181 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -7060,7 +6894,6 @@ L’indicateur mesure le retour rapide à la conformité constaté par les servi
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Paysages, eau et biodiversité Programme n° 113 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -7089,7 +6922,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Paysages, eau et biodiversité Programme n° 113 183 -->
 
 <!-- tableau id=p183-t177 pages=183 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
@@ -7114,7 +6946,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Paysages, eau et biodiversité Programme n° 113 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -7163,7 +6994,6 @@ Les crédits inscrits en PLF 2022 en faveur du programme 113 représentaient 244
 L’examen parlementaire a fait évoluer cette dotation en la minorant, par voie d’amendement, de 0,28 M€ (AE=CP).
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Paysages, eau et biodiversité Programme n° 113 185 -->
 
 Il en résulte une enveloppe de crédits ouverts de 244,06 M€ en AE et 244,08 M€ en CP.
 
@@ -7204,7 +7034,6 @@ Le programme a reçu des reports de 1 187 101 € d’AE et 5 074 752 €
 Le programme bénéficie de 5 fonds de concours pour lesquels les rattachements en 2022 se sont élevés à 10 429 165 € en AE et 9 458 684 € en CP, minorés par une annulation de 1 266 410 € en AE et CP.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Paysages, eau et biodiversité Programme n° 113 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p186-t136 pages=186 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -7221,7 +7050,6 @@ Le programme bénéficie de 5 fonds de concours pour lesquels les rattachements 
 Pour l’exercice 2022, la réserve de précaution initiale a représenté un montant de 8,8  M€ (AE=CP). Elle a fait l’objet d’un dégel pour son intégralité en fin d’exercice (AE=CP) afin de permettre au programme de couvrir les besoins complémentaires ouverts par le PLFRII.
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Paysages, eau et biodiversité Programme n° 113 187 -->
 
 ### Dépenses pluriannuelles
 
@@ -7264,7 +7092,6 @@ A fin 2022, tous les CPER 2021-2027 n’ont pas été signés. Les agences de l�
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Paysages, eau et biodiversité Programme n° 113 Justification au premier euro PLR 2022 -->
 
 ##### CONTRATS DE CONVERGENCE ET DE TRANSFORMATION (CCT)
 
@@ -7290,7 +7117,6 @@ A fin 2022, tous les CPER 2021-2027 n’ont pas été signés. Les agences de l�
 Les montants transférés à l’action Guyane du PITE par l’OFB ne sont pas repris dans le tableau.
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Paysages, eau et biodiversité Programme n° 113 189 -->
 
 <!-- tableau id=p189-t164 pages=189 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -7324,7 +7150,6 @@ Les montants transférés à l’action Guyane du PITE par l’OFB ne sont pas r
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Paysages, eau et biodiversité Programme n° 113 Justification au premier euro PLR 2022 -->
 
 Le total des restes à payer s’élève à 93 millions d’euros, soit une hausse de +5 M€ par rapport à fin 2021 (88 M€). En effet, malgré la campagne de nettoyage réalisée en 2022, les restes à payer liés aux engagements 2022 sur l’indemnisation des dégâts de gibier (5,6 M€) ou ceux issus des mesures mouillages du plan tourisme dans les DOM (2,3 M€) expliquent cette tendance à la hausse. Il convient en outre de relever que les restes à payer sur contrats Natura 2000 terrestres représentent fin 2022 la somme de 12 M€. L’intégralité de ces dettes N2000 sera transférée aux conseils régionaux, ce qui devrait provoquer une baisse des restes à payer.
 
@@ -7343,7 +7168,6 @@ Les autres engagements antérieurs non couverts par des paiements au 31 décembr
 La part des restes à payer à échoir au cours de l’exercice 2023 est estimée à 41 M€.
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Paysages, eau et biodiversité Programme n° 113 191 -->
 
 ### Justification par action
 
@@ -7397,7 +7221,6 @@ L’action 1 « Sites, paysages et publicité » recouvre les activités de pr
 <!-- /tableau -->
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Paysages, eau et biodiversité Programme n° 113 Justification au premier euro PLR 2022 -->
 
 ##### 1. Politique du paysage et de la publicité : 2,94 M€ en AE et 2,63 M€ en CP
 
@@ -7426,7 +7249,6 @@ Les sites 7 classés en 2022 sont les suivants :
 Le décret n° 2022-794 du 5 mai 2022 met fin à l’inscription de sites inscrits au titre de l’article L. 341-1 du code de l’environnement, en raison de leur état de dégradation irréversible ou de leur couverture par une autre mesure de protection de niveau au moins équivalent, en application de l’article L. 341-1-2 du même code. Ce décret concerne 533 sites désinscrits, dont 503 sites couverts par une autre mesure de protection (site patrimonial remarquable, périmètre délimité des abords de monument historique, monument historique classé ou inscrit, réserve naturelle nationale), et 30 sites considérés en état de dégradation irréversible et comme ne pouvant être restaurés.
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Paysages, eau et biodiversité Programme n° 113 193 -->
 
 ##### 3. Opérations « Grands Sites » : 1,56 M€ en AE et 1,33 M€ en CP
 
@@ -7448,7 +7270,6 @@ Au 31 décembre 2022, la France compte une soixantaine d’OGS dont 21 reconnus 
 <!-- /tableau -->
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Paysages, eau et biodiversité Programme n° 113 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p194-t152 pages=194 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -7500,7 +7321,6 @@ L’action 2 a été renommée « Innovation, territorialisation et contentieux
 En LFI 2022, la dotation inscrite pour le paiement des contentieux était de 3,8 M€ (AE=CP). En effet, compte-tenu de l’imprévisibilité de ces dépenses, la budgétisation reprend par défaut le niveau des années passées.
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Paysages, eau et biodiversité Programme n° 113 195 -->
 
 <!-- tableau id=p195-t178 pages=195 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 07 – Gestion des milieux et biodiversité
@@ -7551,7 +7371,6 @@ L’action 7 « Gestion des milieux et biodiversité », dont l’exécution s
 La politique conduite en matière d’espaces marins s’appuie en partie sur la mise en œuvre des engagements pris au niveau communautaire et international par la France, mais également sur des impératifs propres, dans les domaines de l’amélioration des connaissances et de la protection du littoral et des milieux marins.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Paysages, eau et biodiversité Programme n° 113 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p196-t140 pages=196 -->
 - **Titre** : La répartition des consommations (en millions d’€) est la suivante :
@@ -7594,7 +7413,6 @@ Ces dépenses se décomposent en :
 - Des subventions dont 1,50 M€ (AE=CP) la contribution du MTE à l’établissement public du Mont Saint-Michel.
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Paysages, eau et biodiversité Programme n° 113 197 -->
 
 À ces crédits budgétaires, il convient d’ajouter les opérations financées au moyen du fonds de concours provenant de l’AFITF à hauteur de 5 M€ en AE = CP. Il s’agit de subventions accordées à des collectivités territoriales ou des groupements de collectivités ainsi qu’à des opérateurs ou des services de l’État pour la mise en œuvre d’opérations de gestion de l’érosion côtière et d’adaptation des territoires au recul du trait de côte, telles que préconisées par la stratégie nationale de gestion intégrée du trait de côte (travaux de gestion souple ou douce, étude, expertise sur l’évolution du trait de côte et sur les dynamiques hydrosédimentaires…).
 
@@ -7631,7 +7449,6 @@ L’année 2022 a été en particulier marquée par une actualité soutenue en m
 La protection des récifs coralliens et des cétacés tient en particulier une place d’importance dans les politiques de préservation des espèces marines notamment du fait de la responsabilité de la France dans ces domaines. Il est à noter que la préservation des récifs coralliens (action 37 a) ainsi que la protection des cétacés (action 43) font partie du Plan biodiversité.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Paysages, eau et biodiversité Programme n° 113 Justification au premier euro PLR 2022 -->
 
 ##### f. Lutte contre les pollutions marines (2,45 M€ en AE et 2,37 M€ en CP)
 
@@ -7672,7 +7489,6 @@ Enfin, le MTE a participé au financement à hauteur de 0,13 M€ (AE=CP) de la
 En complément, un amendement de 50 M€ visant à financer les travaux nécessaires à la mise à niveau des réseaux d’eau a été adopté lors du PLFRII. L’intégralité de ces crédits supplémentaires a été versée aux agences de l’eau en 2022 afin de financer les maîtres d’ouvrage en 2023.
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Paysages, eau et biodiversité Programme n° 113 199 -->
 
 b. Police de l’eau (3,74 M€ en AE et 3,94 M€ en CP)
 
@@ -7703,7 +7519,6 @@ Les opérations réalisées en 2022 portent essentiellement sur des travaux d’
 En complément, en application des règles européennes (DCE, règlement instituant des mesures de reconstitution du stock d’anguilles européennes) et françaises (Loi de 2006 sur l’eau et les milieux aquatiques, Grenelle de l’environnement), l’État a engagé un vaste plan national d’action pour la restauration de la continuité écologique des cours d’eau avec l’appui financier des agences de l’eau. En complément des crédits budgétaires, des crédits de fonds de concours provenant des agences de l’eau sont prévus chaque année (cf rubrique fonds de concours). La principale opération est en cours en Normandie : il s’agit, dans le département de la Manche, de l’arasement du barrage de
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Paysages, eau et biodiversité Programme n° 113 Justification au premier euro PLR 2022 -->
 
 Vézins sur la Sélune et la renaturation de la vallée éponyme. Le coût total de cette opération représente un montant de 40 M€ entièrement financé par fonds de concours de l’Agence de l’eau Seine-Normandie.
 
@@ -7746,7 +7561,6 @@ a. Trame verte et bleue (TVB) -0,6 M€ en AE et 1,04 M€ en CP
 - Les dépenses ont été majoritairement exécutées dans les régions sous la forme de subventions ou d’actions d’accompagnement en faveur de syndicats mixtes chargés de la gestion d’espaces protégés ou de collectivités qui s’engagent dans la mise en œuvre de la TVB. Les associations locales bénéficient également du soutien de l’État pour accompagner la mise en œuvre de la TVB et le rétablissement des continuités écologiques (conservatoires d’espaces naturels, association gestionnaires de réserves naturelles nationales (RNN), agences d’urbanisme…). Une enveloppe a également été mobilisée pour soutenir une des mesures phares de la SNB en vue de la réalisation de l’étude de faisabilité de la restauration du secteur dit de « la Trouée de Colombe » sur l’A48 (Isère). Cette étude permettra de lancer les travaux avant fin 2023.
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Paysages, eau et biodiversité Programme n° 113 201 -->
 
 - En administration centrale les dépenses ont porté sur des subventions en faveur d’établissements publics tels que l’IGN, ou le CEREMA. Ces travaux ont notamment porté sur le développement du Dispositifs de suivi des bocages (phase 2) et le développement des briques numériques constituant le système d’information passages à faune qui sera opérationnel en 2023. D’autres études, en cours de réalisation par le CEREMA, se sont poursuivies et se termineront en 2023 ; pollution lumineuse et infrastructures sportives, indicateurs de fragmentation des espaces naturels, identifications des points noirs TVB prioritaires, etc. Des associations comme FNE et Plante & Cité ont également été financées par l’administration centrale pour des actions d’intérêt national sur la TVB.
 
@@ -7777,7 +7591,6 @@ Les 22 conservatoires régionaux d’espaces naturels, ont reçu en 2022 un sout
 Ces aides sont destinées à couvrir une partie du fonctionnement de ces structures (fonctions transverses de direction et de secrétariat général) qui leur permettent de développer leur action foncière (acquisition et maîtrise d’usage) et de participer à l’élaboration des politiques régionales de biodiversité (contribution aux expertises et à la concertation requises). Les CREN bénéficient de financements publics divers (État, agences de l’eau, collectivités, Union Européenne).
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Paysages, eau et biodiversité Programme n° 113 Justification au premier euro PLR 2022 -->
 
 La Fédération des conservatoires d’espaces naturels (FCEN), qui représente et anime le réseau des CREN, a reçu une subvention de 460 000 € (AE=CP) au titre de l’appui au fonctionnement et du soutien au lancement d’un projet de fondation reconnue d’utilité publique (prise en charge d’un ETP).
 
@@ -7823,7 +7636,6 @@ Les crédits mobilisés visent à mettre en œuvre la politique communautaire po
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Paysages, eau et biodiversité Programme n° 113 203 -->
 
 Par ailleurs, en complément des crédits budgétaires, les crédits de fonds de concours européens provenant du FEADER et du FEDER ont été exécutés à hauteur de 1,9 M€ en AE et 1 M€ en CP.
 
@@ -7862,7 +7674,6 @@ Des subventions ont également été versées à l’association RNF pour son ac
 Une partie des crédits est destinée au financement de l’assistance technique nécessaire pour accompagner les porteurs de projets. Cette assistance apportée à la DEB comprend l’organisation de journées d’information, d’ateliers de montage et d’écriture de projet et l’appui aux Points de Contacts Nationaux (PCN) pour accompagner les porteurs de projets et répondre à leurs questions.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Paysages, eau et biodiversité Programme n° 113 Justification au premier euro PLR 2022 -->
 
 ###### 5. Connaissance et préservation de la biodiversité : 67,59 M€ AE et 58,90 M€ CP
 
@@ -7902,7 +7713,6 @@ L’acquisition, le partage, et la valorisation de connaissances sur la biodiver
 - Enfin, une subvention de 0,50 M€ a été une nouvelle fois attribuée au MNHN dans le cadre du chantier d’amélioration de son infrastructure informatique dont la sécurisation présente un enjeu très fort pour le MTECT (hébergement de l’inventaire national du patrimoine naturel INPN, application de dépôt des données brutes de biodiversité Depobio).
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Paysages, eau et biodiversité Programme n° 113 205 -->
 
 ##### b. Mobilisation des acteurs de la biodiversité (25,19 M€ en AE et 19,68 M€ en CP)
 
@@ -7933,7 +7743,6 @@ L’année 2022 a été marquée par la publication du plan d’action relatif a
 Parallèlement, un appel à projet, baptisé « opérations coup de poing » et disposant d’un budget spécifique de 1,4 M€ a été lancé en juin. Il visait à aider les structures gestionnaires à mener des travaux de gestion de populations végétales ou animales d’espèces exotiques envahissantes. 28 projets ont été financés (consommant l’intégralité de l’enveloppe), dont 9 en outre-mer. Les projets ont porté pour moitié sur des espèces végétales aquatiques, qui représentent des enjeux importants en terme de modification des milieux aquatiques, et ont un impact sur les activités économiques (navigation fluviale, pêche en eau douce, tourisme...).
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Paysages, eau et biodiversité Programme n° 113 Justification au premier euro PLR 2022 -->
 
 - Politique des grands prédateurs (7,47 M€ en AE et 7,4 M€ en CP)
 
@@ -7982,7 +7791,6 @@ Le montant total des subventions pour charges de service public (SCSP) s’élè
 Les détails de ces SCSP figurent dans la partie « Récapitulation des crédits et emplois alloués aux opérateurs de l’État » ci-après.
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Paysages, eau et biodiversité Programme n° 113 207 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -8069,12 +7877,10 @@ Les détails de ces SCSP figurent dans la partie « Récapitulation des crédit
 <!-- /tableau -->
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Paysages, eau et biodiversité Programme n° 113 Justification au premier euro PLR 2022 -->
 
 Les crédits alloués aux opérateurs depuis le budget général par le programme 113 en 2022 s’élèvent globalement (hors prestations, marchés ou conventions de quasi-régie) à 169 M€ en AE et à 174,3 M€ en CP, contre 106,7 M€ en AE et 104,1 M€ en CP en 2021, soit une hausse de 67 % en CP. Ce montant représente environ
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Paysages, eau et biodiversité Programme n° 113 209 -->
 
 53 % des AE et 56 % des CP du programme 113 en 2022. Cette forte augmentation s’explique principalement par le versement en fin de gestion de crédits exceptionnels aux agences de l’eau et à l’OFB, auxquels une enveloppe de 50 M€ a été allouée à la suite de l’adoption de la LFR n° 2 afin de renforcer l’accompagnement des collectivités territoriales dans leurs opérations de rénovation des réseaux d’alimentation en eau potable.
 
@@ -8104,7 +7910,6 @@ Concernant les dépenses de transferts (subventions), l’exécution s’élève
 - Un ensemble d’établissements publics sous cotutelle ou n’étant pas sous la tutelle du programme pour 43,6 M€ en AE et 49,9 M€ en CP, contre 41,45 M€ en AE et 40,4 M€ en CP en 2021. Ces financements ont été notamment destinés à l’Office national des forêts (missions d’intérêt général Biodiversité, Outre-mer et RENECOFOR, compensation dans le cadre de la création de la réserve intégrale au cœur du 11 e parc national), l’ASP (financement des contrats Natura 2000, indemnisation des éleveurs victimes de grands prédateurs), le CEREMA (convention relative à la mise en œuvre du programme « sentier de nature » du plan tourisme), l’IFREMER (programme d’actions 2019-2023 d’appui scientifique et technique pour la mise en œuvre de la DCSMM, appui à l’exploration des grands fonds marins 2022-2031), ou encore le BRGM (appui au déploiement de DUPLOS, au pilotage et à la coordination de la DCSMM, participation à l’inventaire national du patrimoine géologique et à la ressource de l’eau et au programme CARHAB, appui à l’exploration des grands fonds marins 2022-2031).
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Paysages, eau et biodiversité Programme n° 113 Justification au premier euro PLR 2022 -->
 
 Concernant les dotations en fonds propres, l’exécution s’élève à 5 M€ en AE et 4,5 M€ en CP, contre 4,18 M€ en AE et 3,81 M€ en CP en 2021, avec :
 
@@ -8123,7 +7928,6 @@ Concernant les dotations en fonds propres, l’exécution s’élève à 5 M€
 - Autres travaux (0,19 M€ en CP) : travaux liés à la prévention des incendies à Port-Cros, subvention pour la rénovation du local de stockage de banques de graines au Hameau de Porquerolles, ou encore financement d’une étude d’un dispositif épuratoire expérimental, adapté aux conditions du cœur forestier du Parc National de Guadeloupe.
 
 <!-- p. 211 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Paysages, eau et biodiversité Programme n° 113 211 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -8167,7 +7971,6 @@ Concernant les emplois hors plafond ceux-ci s’élèvent en 2022 à 276 ETPT (
 - Le nombre d’apprentis, 36 ETPT contre 27 ETPT en 2021, augmente de manière marquée (+9 ETPT soit +33 %), essentiellement pour l’OFB (+4 ETPT) et pour les parcs nationaux (+3 ETPT), mais également avec une hausse de 2 ETPT pour le CELRL et les agences de l’eau ;
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Paysages, eau et biodiversité Programme n° 113 Justification au premier euro PLR 2022 -->
 
 - On observe à l’inverse la poursuite de la diminution des contrats aidés, à 49 ETPT contre 53 ETPT en 2021, avec -4 ETPT pour l’OFB, l’établissement ayant fait le choix de pérenniser un certain nombre d’emplois administratifs au sein de services départementaux occupés depuis des années par des contrats aidés. Dès lors, certains contrats n’ont pas été reconduits, entraînant une exécution légèrement plus limitée qu’en 2021. Une réflexion est actuellement menée concernant l’identification des nouveaux besoins pouvant être couverts par ce type de recrutement au sein de l’établissement).
 
@@ -8209,7 +8012,6 @@ Le schéma d’emplois global des opérateurs a quant à lui été exécuté à 
 <!-- /tableau -->
 
 <!-- p. 213 -->
-<!-- entete-page: PLR 2022 Paysages, eau et biodiversité Opérateurs Programme n° 113 213 -->
 
 ## Opérateurs
 
@@ -8240,7 +8042,6 @@ Ils intègrent par ailleurs les mesures annoncées lors de la conclusion de la p
 La loi de finances pour 2018 a plafonné les redevances des agences de l’eau à 2 105 M€ par an, soit 12,63 Md€ sur la période des 11e programmes d’intervention. Afin d’élargir ces ressources à des contributions dans le champ des atteintes à la biodiversité, la loi de finances pour 2020 a instauré le recouvrement de la redevance cynégétique et du droit de timbre associé (perçus jusqu’en 2019 par l’ONCFS) par les agences de l’eau. Aussi, le plafond annuel de redevances a été augmenté de 51,62 M€ (soit à hauteur de 2 156,62 M€ par an) pour tenir compte de cet effet de périmètre, avec une augmentation équivalente de la contribution des agences de l’eau à l’OFB. Enfin, la loi de finances pour 2021 a intégré sous plafond la part de redevances pour pollutions diffuses perçue par les agences, ressource dédiée au financement annuel du volet national du programme Écophyto, plafonné à 41 M€ par an (soit un plafond global de redevances de 2 197,62 M€ par an), et a augmenté parallèlement la contribution annuelle des agences de l’eau à l’OFB de 41 M€.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Paysages, eau et biodiversité Programme n° 113 Opérateurs PLR 2022 -->
 
 Les contrats d’objectifs et de performance (COP) pour 2019-2024, adoptés par les CA des agences fin 2019, ont été signés par la ministre de la transition écologique et solidaire le 3 mars 2020. Ils comprennent des indicateurs communs à l’ensemble des agences avec des cibles néanmoins variables selon les enjeux de chaque bassin. Des objectifs de performance sont fixés dans chacun des principaux domaines d’intervention des agences (restaurer les milieux aquatiques, économiser la ressource en eau, etc.) et en matière de fonctions transverses.
 
@@ -8267,7 +8068,6 @@ Ainsi, le bilan de l’année 2022 traduit non seulement les résultats atteints
 La rationalisation des achats des agences se poursuit, notamment dans le cadre des chantiers de mutualisations inter agences et le recours à des marchés mutualisés inter agences (pour la surveillance des milieux aquatiques par exemple), et avec la mise en œuvre d’un plan de communication national pour l’ensemble des agences de l’eau, décliné par la stratégie de communication institutionnelle adoptée en janvier 2021.
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2022 Paysages, eau et biodiversité Opérateurs Programme n° 113 215 -->
 
 L’année 2022 a vu se poursuivre la mise en œuvre du plan de renforcement d’envergure des mutualisations inter-agences adopté en 2018 pour les années 2019-2022. Dans ce cadre, la DSIUN inter-agences, effective depuis le 1 er septembre 2020, a connu sa deuxième année de pleine activité. Le recrutement d’un nouveau directeur le 3 janvier 2022, l’évolution des procédures internes de décision (avec en particulier le rôle des COSTRAT), conjugués à des recrutements sur les postes vacants, ont conduit à une amélioration de la situation de la DSIUN, dont le plan de charges demeure important. L’activité 2022 a ainsi été très soutenue, avec la nécessité de concilier maintien des systèmes d’information existants et continuité des projets lancés. De plus, la poursuite des travaux sur les deux chantiers majeurs relatifs aux futurs systèmes d’information pour la gestion financière (SIGF) et la gestion des aides (SI Aides), devant être opérationnels début 2025, a fortement mobilisé la DSIUN ainsi que les équipes-métiers.
 
@@ -8304,7 +8104,6 @@ L’agence de l’eau Loire-Bretagne a également reçu 0,45 M€ du Ministère
 Par ailleurs à la suite de l’adoption de la LFR n° 2, une enveloppe de 48,3 M€ a été allouée sur le programme 113 aux 6 agences de l’eau (AE = CP) afin de contribuer au financement par les collectivités territoriales pour leurs opérations de rénovation des réseaux d’alimentation en eau potable visant à réduire les fuites. Ces subventions sont venues abonder la trésorerie des opérateurs de manière conjoncturelle, les crédits ayant vocation à être rapidement engagés et payés, dès 2023.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Paysages, eau et biodiversité Programme n° 113 Opérateurs PLR 2022 -->
 
 Sur le programme 113, un financement de 0,1 M€ (AE = CP) a été alloué à l’agence de l’eau Adour-Garonne dans le cadre de la campagne de sensibilisation du public aux enjeux de l’eau, avec la diffusion de programmes courts sur France Télévisions.
 
@@ -8351,7 +8150,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 Le montant total des dépenses prévisionnelles des 6 agences de l’eau ajustées (y compris les dotations aux amortissements de 18,5 M€ et les investissements, dont les avances) était de 2,771 Mds€. Ces dépenses totales ont été exécutées à hauteur de 2,701 Mds€ (dont 19 M€ de dotations aux amortissements), soit 97,5 % des budgets rectifiés.
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2022 Paysages, eau et biodiversité Opérateurs Programme n° 113 217 -->
 
 Les recettes totales (dont les reprises sur amortissements de 47,1 M€, contre 1,5 M€ prévus) sont, quant à elles, supérieures aux prévisions rectifiées, soit de 2,744 Mds€ (contre 2,600 Mds€ prévus). Cet écart s’explique principalement par des redevances émises (2,310 Mds€) supérieures aux prévisions (2,234 Mds€) et des produits non prévus liés aux crédits alloués fin 2022 dans le cadre de la LFR2022 (rénovation des réseaux d’eau potable).
 
@@ -8411,7 +8209,6 @@ Seine-Normandie : 418,7 M€
 <!-- /tableau -->
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Paysages, eau et biodiversité Programme n° 113 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p218-t143 pages=218 -->
 - **Unité** : (en milliers d'euros)
@@ -8464,7 +8261,6 @@ Seine-Normandie : 418,7 M€
 <!-- /tableau -->
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2022 Paysages, eau et biodiversité Opérateurs Programme n° 113 219 -->
 
 <!-- tableau id=p219-t187 pages=219 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -8518,7 +8314,6 @@ Ce plafond de dépenses est défini en autorisations d’engagement sur la péri
 - le « domaine 1 » constitué des actions de connaissance, de planification et de gouvernance qui rassemblent l’acquisition des données, la surveillance, la prospective, la communication et le soutien aux acteurs nationaux et internationaux de la politique de l’eau et de la biodiversité, ainsi que les dépenses liées aux redevances et aux interventions ;
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Paysages, eau et biodiversité Programme n° 113 Opérateurs PLR 2022 -->
 
 - le « domaine 2 » constitué des mesures générales de gestion de l’eau (eau potable et assainissement) qui regroupent l’ensemble des investissements relatifs aux équipements en infrastructures (petit cycle) dans une logique de solidarité envers les territoires ;
 
@@ -8555,7 +8350,6 @@ Les charges de régularisation difficilement estimables et maîtrisables, repré
 L’enveloppe « interventions  » représente l’essentiel des dépenses des agences (de l’ordre de 91 %) soit 2 391,3 M€ en AE et 2 224,3 M€ en CP (2 517,3 M€ en AE et 2 157,8 M€ en CP en 2021). Par rapport aux budgets initiaux, les crédits d’intervention ont été consommés à hauteur de 101,8 % en AE et 96,2 % en CP (en 2021, 107,79 % en AE et 97,52 % en CP). A noter que des ajustements à la hausse en AE et en CP ont eu lieu dans le cadre des budgets rectificatifs, pour notamment intégrer le plan de résilience de 100 M€ et ajuster les CP selon les rythmes de paiements.
 
 <!-- p. 221 -->
-<!-- entete-page: PLR 2022 Paysages, eau et biodiversité Opérateurs Programme n° 113 221 -->
 
 Exécution des AE  : L’exécution des dépenses d’interventions par rapport aux budgets rectificatifs atteint 96 % en AE, soit une consommation satisfaisante des dotations prévues.
 
@@ -8606,7 +8400,6 @@ Exécution des CP : L’exécution est inférieure à la prévision, soit 2 224
 - Les écarts aux prévisions constatés, importants pour Artois-Picardie et Seine-Normandie, proviennent principalement de la conjoncture économique. En effet, on relève globalement un allongement de la durée de réalisation des opérations aidées du fait du ralentissement de l’activité économique et des délais d’approvisionnement croissants., décalant ainsi les demandes de paiement des aides par les bénéficiaires.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Paysages, eau et biodiversité Programme n° 113 Opérateurs PLR 2022 -->
 
 Enfin, l’enveloppe « investissement » est réalisée à hauteur de 93,6 % en AE et 89,3 % en CP des prévisions rectifiées. Ce poste représente un peu plus de 2 % des dépenses des agences avec 63,8 M€ en AE (20 M€ en 2021) et 65,1 M€ en CP (14,9 M€ en 2021).
 
@@ -8641,7 +8434,6 @@ L’équilibre financier tient compte des opérations non budgétaires donnant l
 - S’agissant des encaissements, principalement constitués des remboursements d’avances par les bénéficiaires d’aides des agences de l’eau, ils s’élèvent à 219,9 M€ (227,2 M€ prévus), et sont en baisse par rapport à 2021 (229,9 M€), du fait de la diminution des avances octroyées dans le cadre des 11es programmes.
 
 <!-- p. 223 -->
-<!-- entete-page: PLR 2022 Paysages, eau et biodiversité Opérateurs Programme n° 113 223 -->
 
 - De plus, pour les agences de l’eau Adour-Garonne, Artois-Picardie et Loire-Bretagne, s’y ajoutent en encaissements et en décaissements, le recouvrement et le reversement des redevances mutualisées (cynégétique, protection du milieu, pollutions diffuses et élevage), perçues pour le compte des autres agences, comptabilisées en comptes de tiers. Enfin, en 2022, l’agence de l’eau Rhône Méditerranée Corse a procédé au premier acompte de remboursement (5 M€) relatif à l’avance de trésorerie (d’un total de 10 M€) que l’agence Artois-Picardie lui avait faite en 2019, inscrit à la fois en encaissement (AEAP) et en décaissement (AERMC).
 
@@ -8685,7 +8477,6 @@ Les restes à payer (RAP) demeurent stables de 2021 à 2022, soit de l’ordre d
 <!-- /tableau -->
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Paysages, eau et biodiversité Programme n° 113 Opérateurs PLR 2022 -->
 
 (1) La réalisation reprend la présentation du RAP 2021.
 
@@ -8712,7 +8503,6 @@ Le Conservatoire de l’espace littoral et des rivages lacustres (CELRL) mène, 
 Au 31 décembre 2022, grâce à la signature de 477 actes d’acquisition, le domaine du Conservatoire atteint 214  692 hectares soit 1 844 hectares supplémentaires de surfaces protégées par rapport à 2021, dont 400 hectares de milieux humides. Il est à noter également en 2022 quatre donations et cessions à l’euro symbolique de 0,4 ha (pour 0,1  M€). En 2022 ont notamment été acquis 73 hectares de zones humides à Sainte-Marie-Des-Marais (Aude), 60 hectares pour la bastide de Saint-Saturnin (lac de Sainte-Croix, Alpes-de-Haute-provence) pour faciliter la gestion pastorale ou encore 45,5 hectares dans les marais d’Yves (Charente-Maritime) pour la préservation et la mise en valeur de la baie d’Yves après la résorption d’une ancienne décharge située en bord de mer. Parmi les terrains affectés en 2022 figurent aussi le site du Cap Bénat (Var) pour 13,7 hectares qui va permettre de rétablir la continuité du sentier du littoral.
 
 <!-- p. 225 -->
-<!-- entete-page: PLR 2022 Paysages, eau et biodiversité Opérateurs Programme n° 113 225 -->
 
 Les obligations de propriétaire du Conservatoire impliquent la réalisation d’une part de travaux de restauration du patrimoine naturel, culturel et bâti et, d’autre part de travaux d’aménagement des sites principalement destinés à améliorer l’accueil du public ou à faciliter certains usages, tout en assurant la préservation des espaces naturels (démolitions pour remise à l’état naturel de parcelles, maintien des usages compatibles avec les objectifs de conservation des sites, maîtrise de la fréquentation touristique…).
 
@@ -8735,7 +8525,6 @@ Le projet Mondes Nouveaux, initié en 2021 dans le cadre du volet culture de Fra
 Le Conservatoire a également organisé en 2022 différents évènements destinés à sensibiliser les acteurs et les scolaires aux enjeux de préservation du littoral et aux conséquences du changement climatique sur les littoraux : opération « rives et rivages par satellite », en partenariat avec le CNES et Airbus, exposition « Rivages en mouvement » explicitant les évolutions du trait de côte français depuis 1850 jusqu’à aujourd’hui, 4e édition d’une WEB TV « Comprendre la biodiversité pour mieux la protéger ».
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Paysages, eau et biodiversité Programme n° 113 Opérateurs PLR 2022 -->
 
 L’année 2022 a aussi été une année de développement et de partage des connaissances : la plateforme d’enregistrement, de partage et de valorisation des données liées au patrimoine naturel des sites du Conservatoire (Visiolittoral) concatène ainsi près de 4 millions de données. Le Conservatoire a reversé au Système d’information sur le patrimoine naturel (SINP) près de 650 000 données.
 
@@ -8787,7 +8576,6 @@ Le Conservatoire a développé son action à l’internationale :
 <!-- /tableau -->
 
 <!-- p. 227 -->
-<!-- entete-page: PLR 2022 Paysages, eau et biodiversité Opérateurs Programme n° 113 227 -->
 
 Les financements alloués au Conservatoire du littoral par l’État au titre du programme 113 (en CP) s’élèvent en 2022 à 5,09 M€, contre 0,54 M€ en 2021, après correction d’erreurs.
 
@@ -8810,7 +8598,6 @@ D’autres crédits de l’État ont également alloués au Conservatoire en pro
 - 0,562 M€ du programme 175 au titre de la restauration de la maison du directeur sur les Îles du Salut, de la mise en valeur et de la restauration du phare de Grave, ainsi que de la restauration de la Villa Rayolet ;
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Paysages, eau et biodiversité Programme n° 113 Opérateurs PLR 2022 -->
 
 - 0,526 M€ du programme 162 dans le cadre de la convention triennale pour financer les travaux de conciliation et d’animation de l’acquisition de foncier en zones sensibles à la problématique des algues vertes en Bretagne ainsi que pour la mise en valeur du fortin de Girolata dans le cadre du volet « culture et patrimoine » du plan exceptionnel d’investissement (PEI) pour la Corse ;
 
@@ -8849,7 +8636,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 229 -->
-<!-- entete-page: PLR 2022 Paysages, eau et biodiversité Opérateurs Programme n° 113 229 -->
 
 <!-- tableau id=p229-t141 pages=229 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -8886,7 +8672,6 @@ Le fonds de roulement augmente de 4,1 M€ par rapport à 2021 pour s’élever
 Le niveau de la trésorerie progresse pour la cinquième année consécutive (+6,2 M€ en 2022) pour atteindre 12,8 M€, notamment en raison de l’excédent budgétaire. Par ailleurs d’importantes subventions ont été versées par l’État en fin d’exercice, alors que les dépenses ainsi préfinancées n’ont pas été réalisées par le Conservatoire sur l’exercice 2022.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Paysages, eau et biodiversité Programme n° 113 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p230-t144 pages=230 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -8947,7 +8732,6 @@ Le niveau de la trésorerie progresse pour la cinquième année consécutive (+6
 <!-- /tableau -->
 
 <!-- p. 231 -->
-<!-- entete-page: PLR 2022 Paysages, eau et biodiversité Opérateurs Programme n° 113 231 -->
 
 <!-- tableau id=p231-t141 pages=231 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -8997,7 +8781,6 @@ L’activité opérationnelle de l’établissement représente une part substan
 Les dépenses de personnel se sont établies à 11,1 M€, soit une hausse de 6,6 % par rapport à 2021 (10,4 M€). Celle-ci s’explique par la mise en œuvre de la position normale d’activité proposée en 2022 aux fonctionnaires de catégorie C, la hausse du point d’indice, le versement de l’indemnité inflation, du forfait télétravail et du remboursement forfaitaire de complémentaire santé. Les traitements et salaires bruts (hors cotisations patronales) ont augmenté de
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Paysages, eau et biodiversité Programme n° 113 Opérateurs PLR 2022 -->
 
 482 k€ (+7,4 %) par rapport à 2021. Les cotisations patronales (y compris pour pensions civiles) suivent ce rythme avec un accroissement de 251 k€. Par ailleurs, on peut noter la consommation de 118 mois de vacation dont 22 mois correspondent à des décalages de recrutements (1,8 ETPT sur toute l’année), en légère baisse par rapport à 2021.
 
@@ -9022,7 +8805,6 @@ Les recettes globalisées représentent 62 % des recettes en 2022 (71 % en 202
 La principale ressource de l’établissement (56 % des recettes en 2022) est la Taxe Annuelle sur les Engins Maritimes à Usage Personnel (TAEMUP, ex DAFN). L’affectation du TAEMUP est plafonnée à hauteur de 40 M€ depuis la loi de finances initiale pour 2022. A ce plafond législatif correspond un plafond réel de 39  M€ encaissables par le Conservatoire (40 M€ dont sont déduits 2,5 % de frais d’assiette). A compter du 1er janvier 2022, le DAFN a été renommé taxe annuelle sur les engins maritimes à usage privé (TAEMUP) et sa gestion a été prise en charge par la Direction générale des affaires maritimes, de la pêche et de l’aquaculture (DGAMPA) et la Direction des générales des finances publiques (DGFIP). La mise en place du nouveau système de recouvrement a occasionné un léger retard dans les encaissements de début d’année mais le plafond a pu être atteint à l’automne. Le Conservatoire a perçu 39 M€ de TAEMUP en 2022. Après avoir progressé en 2019 du fait du gel des abattements vétusté, mesure adoptée dans le cadre de la loi de finances pour 2019, la recette avait cessé de croître en 2020 ( -0,1 M€) vraisemblablement sous l’effet de la crise sanitaire. Un effet de rattrapage a probablement eu lieu en 2021. La première année de gestion par la DGAMPA et la DGFIP a permis d’atteindre un niveau d’encaissement très proche de celui de 2021.  Le TAEMUP reste essentiellement perçue par l’établissement à partir du mois de mars. Cette saisonnalité particulière de la ressource principale de l’établissement impose une gestion prudente de la trésorerie sur le début d’année afin de pouvoir garantir le fonctionnement normal et attendu de l’établissement au cours du premier trimestre.
 
 <!-- p. 233 -->
-<!-- entete-page: PLR 2022 Paysages, eau et biodiversité Opérateurs Programme n° 113 233 -->
 
 Les versements de la taxe sur les passagers maritimes embarqués à destination d’espaces naturels protégés (« taxe Barnier ») ont atteint 0,8 M€ en 2022 contre 0,6 M€ en 2021, en nette progression. Cette progression s’explique par l’atteinte de niveau de recettes proches voire supérieurs à celui antérieur à la crise Covid et par l’ajout de nouvelles destinations, notamment l’Île aux Oiseau en Gironde (94 216 € en 2022). Cette ressource est reversée aux gestionnaires insulaires au profit des sites concernés.
 
@@ -9057,7 +8839,6 @@ Le solde budgétaire positif (+6,2 M€ soit un excédent représentant 8,9 % 
 Le niveau de la trésorerie progresse pour la cinquième année consécutive (+6,2 M€ en 2022) pour atteindre 12,785 M€, notamment du fait de l’accroissement de l’activité (commandes de travaux d’aménagement pour l’essentiel) sur le dernier trimestre, du fait du plan de relance.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Paysages, eau et biodiversité Programme n° 113 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p234-t164 pages=234 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -9099,7 +8880,6 @@ Les principaux résultats au titre de la dernière année de mise en œuvre du C
 - Modification du mode de l’alimentation du SIEMP avec les données des stations piézométriques de la Région Nouvelle-Aquitaine, désormais par l’outil national Hub’Eau piézomètrie plus fiable ;
 
 <!-- p. 235 -->
-<!-- entete-page: PLR 2022 Paysages, eau et biodiversité Opérateurs Programme n° 113 235 -->
 
 - Équipement de 9 sites avec les sondes limnimétriques télétransmises et de 7 sites avec des sondes non télétransmises directement disponibles sur le SIEMP, soit un nombre de stations de mesure alimentant le SIEMP de 190 sondes télétransmises, 44 sondes automatiques, 59 échelles limnimétriques ;
 
@@ -9131,7 +8911,6 @@ En 2022, aucun achat mutualisé n’a été réalisé. En effet, en l’absence 
 La subvention pour charges de service public (SCSP) du programme 113 (0,501 M€ en 2022), outre le financement des dépenses de personnel et des frais de structure, a permis d’accompagner les contrats de marais, outils phares de l’EPMP, qui visent à contractualiser avec les associations syndicales de marais des mesures vertueuses de gestion des niveaux d’eau. La SCSP demeure stable depuis plusieurs années, et en 2022 la SCSP de l’établissement a été exonérée de mise en réserve.
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Paysages, eau et biodiversité Programme n° 113 Opérateurs PLR 2022 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -9180,7 +8959,6 @@ Le résultat comptable est déficitaire de -0,16 M€, contre -0,34 M€ en 20
 Avec une insuffisance d’autofinancement d’un montant de 0,13 M€, des investissements de 0,04 M€ et des ressources d’investissement de 0 M€, le fonds de roulement diminue de -0,17 M€ par rapport à 2021, dont une baisse du fonds de roulement sur fonds propres de 0,05 M€ et une diminution du fonds de roulement relatif au PITE de -0,12 M€.
 
 <!-- p. 237 -->
-<!-- entete-page: PLR 2022 Paysages, eau et biodiversité Opérateurs Programme n° 113 237 -->
 
 Ainsi, au 31 décembre 2022, le fonds de roulement s’établit à 1,03 M€ (contre 1,21 M€ fin 2021), dont 1,01 M€ sur fonds propres et 0,02 M€ lié au PITE. La sous-réalisation des dépenses en 2022 explique le niveau légèrement supérieur du fonds de roulement par rapport à la prévision, soit de 0,239 M€ (dont 0,218 k€ sur fonds propres).
 
@@ -9234,7 +9012,6 @@ Fin 2022, le fonds de roulement correspond à 6,9 mois de dépenses, permettant 
 <!-- /tableau -->
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Paysages, eau et biodiversité Programme n° 113 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p238-t141 pages=238 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -9294,7 +9071,6 @@ Fin 2022, le fonds de roulement correspond à 6,9 mois de dépenses, permettant 
 Le budget initial (BI) 2022, voté par le conseil d’administration le 22 novembre 2021, a fait l’objet de trois budgets rectificatifs (BR). En exécution, les écarts à la prévision relèvent de l’ajustement des montants prévisionnels avec les montants exécutés en AE et en CP et du report de certaines dépenses en 2023 suite à des glissements de calendrier. On peut souligner cependant que l’étude phytosociologique du site Natura 2000, inscrite au BR2, n’a pu être engagée du fait d’une consultation infructueuse.
 
 <!-- p. 239 -->
-<!-- entete-page: PLR 2022 Paysages, eau et biodiversité Opérateurs Programme n° 113 239 -->
 
 L’exercice 2022 a été marqué par des engagements réalisés à hauteur de 98,9 % des prévisions initiales et de 78,4 % pour les paiements, avec des recettes exécutées à 102,7 %. Le budget initial ayant fait l’objet de trois budgets rectificatifs, ces taux sont ramenés respectivement à 90 %, 79,6 % et 93,8 %.
 
@@ -9323,7 +9099,6 @@ Le montant des AE et des CP pour les interventions sur fonds propres sont stable
 Par rapport au BR3, on constate une légère sous-exécution en AE, relative aux interventions sur fonds propres, et une sous-exécution plus importante en CP, dont 40,7 % pour le PITE. Les travaux financés sur fonds propres ont un calendrier d’exécution très aléatoire, d’où la difficulté d’effectuer une prévision de paiement fiable. A noter une diminution progressive logique des AE et CP sur le PITE sur les trois dernières années et une stabilité en AE et CP sur fonds propres sur les deux dernières années.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Paysages, eau et biodiversité Programme n° 113 Opérateurs PLR 2022 -->
 
 Enfin, les dépenses d’investissement réalisées à 70,4 % en AE et 83,4 % en CP par rapport à la prévision révisée se situent à hauteur de 0,02 M€ (0,09 M€ en 2021) en AE et 0,04 M€ (0,07 M€ en 2021) en CP.
 
@@ -9366,7 +9141,6 @@ Globalement, les engagements relatifs aux opérations de gestion de l’eau et d
 Comme évoqué précédemment, le solde budgétaire déficitaire (-0,10 M€), complété des encaissements non budgétaires légèrement supérieurs aux décaissements, amène à un prélèvement de trésorerie de 0,08 M€, contre 0,42 M€ prévus. Cette variation de trésorerie se décompose en un abondement de 157,2 k€ de la trésorerie non fléchée (fonds propres) et un prélèvement de 239,2 k€ de la trésorerie fléchée (PITE).
 
 <!-- p. 241 -->
-<!-- entete-page: PLR 2022 Paysages, eau et biodiversité Opérateurs Programme n° 113 241 -->
 
 L’écart à la prévision s’explique principalement par la sous-réalisation des dépenses sur les quatre enveloppes, cumulée à l’incidence d’exécution de l’OUGC. A noter que les dépenses de l’OUGC impactent la trésorerie non fléchée de l’établissement et qu’aucune dépense n’a été exécutée à ce titre en 2022, contrairement à la prévision, ce qui augmente la trésorerie sur fonds propres. De plus, l’impact sur le prélèvement moindre de trésorerie fléchée résulte essentiellement de la sous-exécution des CP intervention au titre du PITE.
 
@@ -9396,7 +9170,6 @@ Le niveau de la trésorerie en fonds propres au 31 décembre 2022 (1 015 511,3
 <!-- /tableau -->
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Paysages, eau et biodiversité Programme n° 113 Opérateurs PLR 2022 -->
 
 (1) La réalisation reprend la présentation du RAP 2021.
 
@@ -9429,7 +9202,6 @@ Depuis le 1er janvier 2020, l’Office français de la biodiversité (OFB) assur
 - fin 2022 68 % d’aires protégées gérées ou cogérées disposent de plans de gestion valides ;
 
 <!-- p. 243 -->
-<!-- entete-page: PLR 2022 Paysages, eau et biodiversité Opérateurs Programme n° 113 243 -->
 
 - en matière de police de l’environnement, l’OFB a réalisé en 2022 6 406 avis techniques, 567 rapports de manquement administratif (RMA), 2 330 procédures eau et milieux aquatiques, 384 procédures espaces naturels habitats et patrimoine, 1 061 procédures espèces et leurs habitats, 1 073 procédures police de la chasse, 342 procédures police de la pêche, 37 procédures en matière de police sanitaire. Si le nombre d’avis techniques et de RMA a augmenté entre 2021 et 2022, le nombre de procédures judiciaires de l’OFB en 2022 a légèrement diminué par rapport à 2021 ;
 
@@ -9462,7 +9234,6 @@ Le premier plan d’actions développement durable s’est matérialisé par le 
 Parallèlement l’OFB a réalisé des documents structurants, comme le bilan de gaz à effet de serre, le plan de mobilité et le plan de sobriété énergétique qui permettront d’identifier des actions prioritaires à mener.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Paysages, eau et biodiversité Programme n° 113 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p244-t149 pages=244 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -9514,7 +9285,6 @@ Pour le programme 113 hors SCSP (6,3 M€ en CP), les financements recouvrent n
 -0,209 M€ de subventions LIFE (Marha, Artisan, Wolfalpes) ;
 
 <!-- p. 245 -->
-<!-- entete-page: PLR 2022 Paysages, eau et biodiversité Opérateurs Programme n° 113 245 -->
 
 -0,024 M€ dans le cadre d’un contrat Natura 2000 en mer concernant la réalisation d’un état des lieux de la banque de graines des zostères naines ;
 
@@ -9543,7 +9313,6 @@ D’autres crédits de l’État ont également été versés à l’OFB pour 5,
 - programme 149 (1,878 M€), dont 9 k€ sur le projet préfiguration du Réseau National Écobordure, ainsi que 1 870 k€ concernant le premier versement de la subvention de la DGAMPA pour le projet OBSCAMe+, qui correspond à la collecte de donnée sur 100 fileyeurs par caméra embarquée dans le cadre du plan d’action pour réduire les captures accidentelles de dauphin commun dans le Golfe de Gascogne et de l’avis motivée de la Commission européenne de juillet 2022 (DHFF).
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Paysages, eau et biodiversité Programme n° 113 Opérateurs PLR 2022 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -9591,7 +9360,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 Le résultat comptable est excédentaire à hauteur de 40,1 M€, contre une prévision de déficit de 24,9 M€, pour des raisons similaires à celles justifiant le solde budgétaire. L’écart entre le résultat net comptable (40,1  M€) et le solde budgétaire (8,2 M€) s’explique principalement par un décalage entre des constatations de recettes en comptabilité très supérieures aux dépenses constatées : il matérialise des restes à recouvrer en augmentation, notamment sur des entités publiques (23 M€). En effet, l’ensemble des recettes de l’observatoire éolien en mer à hauteur de 18,205 M€ a par exemple été titré à la demande de l’agence comptable.
 
 <!-- p. 247 -->
-<!-- entete-page: PLR 2022 Paysages, eau et biodiversité Opérateurs Programme n° 113 247 -->
 
 Aussi, avec une capacité d’autofinancement d’un montant de 50,3 M€, des investissements de 7,3 M€ et des ressources d’investissement de 13 M€, le fonds de roulement augmente de 38 M€ par rapport au fonds de roulement issu de l’exécution fin 2021 (97,6 M€). Ainsi, au 31 décembre 2022, le fonds de roulement s’établit à un niveau de 135,9 M€, contre une prévision de 58,92 M€, du fait principalement de la sous exécution de certaines dépenses.
 
@@ -9643,7 +9411,6 @@ Aussi, avec une capacité d’autofinancement d’un montant de 50,3 M€, des 
 <!-- /tableau -->
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Paysages, eau et biodiversité Programme n° 113 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p248-t141 pages=248 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -9707,7 +9474,6 @@ Aussi, avec une capacité d’autofinancement d’un montant de 50,3 M€, des 
 <!-- /tableau -->
 
 <!-- p. 249 -->
-<!-- entete-page: PLR 2022 Paysages, eau et biodiversité Opérateurs Programme n° 113 249 -->
 
 Le budget initial (BI) 2022, voté par le conseil d’administration (CA) le 30 novembre 2021 a fait l’objet de quatre budgets rectificatifs (BR) en cours d’année pour tenir compte du report de certaines dépenses initialement prévues en 2021 pour finaliser des opérations en cours, de l’inscription de nouvelles opérations, de transferts de crédits entre nature de dépenses ou l’augmentation des enveloppes, de mises à jour de dossiers afférents aux conventions de recettes fléchées, des conventions partenariales ou de mécénats, de l’ajustement des prévisions de recettes et des perspectives de fin de gestion. In fine, l’année 2022 se caractérise par un niveau de réalisation proche de la dernière prévision rectifiée, soit en dépenses à hauteur de 96,7 % en AE et 90,7 % en CP, et de 99,3 % en recettes.
 
@@ -9736,7 +9502,6 @@ Par rapport à 2021, les dépenses progressent respectivement de +18,9 % en AE 
 - Les dépenses d’approvisionnements et supports (équipements de bureau, équipement des agents de terrain, entretien des véhicules et assurances diverses, matériel informatique, etc.) : ces charges progressent de +10,6 % entre 2021 et 2022 (14 M€) mais avec des disparités fortes selon les différents postes. Les variations les plus importantes concernent l’habillement et les équipements (700 k€ en AE), les assurances avec une forte baisse liée à un décalage de paiement sur 2023 (350 k€ assurance flotte automobile), les services informatiques (+830 k€ de sécurisation et modernisation des SI, renouvellement des prestations de maintenance des datas center).
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Paysages, eau et biodiversité Programme n° 113 Opérateurs PLR 2022 -->
 
 - Documentations, colloques et communication (3,6 M€) : ce poste de dépense augmente de 18 % entre 2021 et 2022. Alors que les dépenses de communication diminuent de 5,6 %, celles liées à l’organisation de colloques sont, elles, en augmentation de 67,4 % traduisant l’intensité de l’activité de l’OFB en 2022 en la matière ;
 
@@ -9761,7 +9526,6 @@ Au global, les dépenses reflètent les missions confiées à l’OFB. Elles con
 - L’appui aux stratégies, le soutien aux acteurs et la mobilisation citoyenne sont destinés principalement aux grands partenariats associatifs, à la formation et la mobilisation des acteurs, aux programmes d’éducation à l’environnement et aux ARB ou encore au programme Agrifaune. Ils atteignent 20,8 M€ en AE et 18 M€ en CP. Il convient de noter également des dépenses de 0,3 M€ pour les interventions en appui à des projets inter-parcs nationaux ;
 
 <!-- p. 251 -->
-<!-- entete-page: PLR 2022 Paysages, eau et biodiversité Opérateurs Programme n° 113 251 -->
 
 - L’ensemble des moyens d’intervention dévolus à la police, à la connaissance et à l’expertise regroupent les partenariats avec de grands opérateurs publics ou parapublics sous la forme de subventions ou de contrats. Les montants alloués à ces opérations se sont élevés à 43,8 M€ en AE et 29,2 M€ en CP. Des efforts accrus sont à noter pour l’Unité conjointe Patrinat (5,6 M€) et les délégations de façade maritime, notamment méditerranée (3,4 M€). L’ensemble des interventions portant sur la recherche et l’appui scientifique (15,4 M€) s’est porté en particulier dans les domaines des écosystèmes aquatiques (5,9 M€), de la santé de la faune, du fonctionnement des écosystèmes agricoles (2,4 M€) et de l’anthropisation et le fonctionnement des écosystèmes terrestres (2,4 M€). ;
 
@@ -9786,7 +9550,6 @@ Les dépenses d’investissement s’élèvent à 17,8 M€ en AE et 12,7 M€
 - Les travaux (4,5 M€ en AE dont 3 653 k€ pour le projet de rénovation de Rochefort et 2,186 M€ en CP dont 0,75 M€ pour Rochefort). Les projets les plus significatifs menés en 2022 sont l’aménagement du plateau de la rue de l’Égalité à Vincennes, l’installation de trois pompes à chaleur et l’accompagnement des travaux pour le site de Eu ;
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Paysages, eau et biodiversité Programme n° 113 Opérateurs PLR 2022 -->
 
 - Concernant les dépenses informatiques (6,6 M€ en AE prenant en compte la refonte des systèmes d’information Labeau et Sise Agrelab et la création du Data Center de Saint- Benoist, et 4,37 M€ en CP), la sur-exécution des crédits d’investissement s’explique principalement au niveau des infrastructures par la rationalisation des datas centers avec le regroupement sur le site de Saint – Benoist, le renouvellement de matériels obsolètes et des développements supplémentaires pour l’application logicielle OSCEAN. Au niveau des postes de dépenses en CP, les lignes principales sont l’acquisition et le développement de logiciels métiers et/ou d’application de système d’information et l’achat de matériel.
 
@@ -9817,7 +9580,6 @@ Les recettes fléchées s’élèvent à 98,2 M€, en hausse de 30 M€ par r
 - Des autres financements publics fléchés pour 44,7 M€, répartis entre les 41 M€ au titre du reversement de la part de redevance pour pollutions diffuses perçue par les agences de l’eau destinée au financement du programme national « Écophyto », et les 3,3 M€ issus de recettes fléchées sur conventions diverses, inférieur au prévisionnel en raison de la non-concrétisation de deux projets et du décalage d’un certain nombre d’opérations ;
 
 <!-- p. 253 -->
-<!-- entete-page: PLR 2022 Paysages, eau et biodiversité Opérateurs Programme n° 113 253 -->
 
 - Des autres recettes propres fléchées pour 0,653 M€, en hausse par rapport à 2021 (0,366 M€) correspondant essentiellement à des opérations de mécénat (GMF, etc.).
 
@@ -9853,7 +9615,6 @@ Les engagements hors bilan s’élèvent à 330,57 M€ fin 2022 contre 282,2 
 Le plafond d’emplois de l’OFB s’élevait en LFI 2022, hors transferts d’effectifs, à 2 638 ETPT, au même niveau qu’en LFI 2021. En prenant en compte le transfert de 5 ETPT du programme 217 au titre de la gestion des corps de l’environnement TE/ATE, le plafond d’emplois de l’établissement s’élève à 2 643 ETPT. Le plafond d’emplois effectivement notifié s’est établi à 2 640 ETPT suite aux mouvements en gestion du responsable de programme de -3 ETPT, du fait de la mise à disposition d’agents des agences de l’eau auprès de l’OFB de 2 ETPT et du transfert temporaire d’1 ETPT de l’OFB au profit des agences de l’eau en appui à leur démarche de mutualisation inter-agences s’y ajoute.
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Paysages, eau et biodiversité Programme n° 113 Opérateurs PLR 2022 -->
 
 En exécution 2022, les emplois sous plafonds se sont élevés à 2 621,45 ETPT, soit 99,3 % du plafond d’emplois. La légère sous-exécution s’explique notamment par des difficultés d’attractivité dans la fonction publique et des vacances moyennes de poste plus longues que 2021.
 
@@ -9876,7 +9637,6 @@ Suite à la tempête Alex qui a touché les Alpes Maritimes en fin d’année 20
 L’année 2022 a été significativement affectée par une longue sécheresse et des hausses de températures qui ont nécessité un renforcement de la vigilance quant aux feux de forêts. Le parc national de Port-Cros a mené de nombreuses actions de communication et de sensibilisation du public, dans le cadre de la Grande cause du parc national dès 2021. Pour le parc national des Calanques, pour la première fois, tous les massifs des Bouches-du-Rhône ont été interdits d’accès au public pendant 9 jours consécutifs. Au total, le massif des Calanques aura été interdit d’accès 15 jours pendant la période d’accès réglementée. Les parcs de montagne ont aussi été touchés par d’importantes pénuries d’eau (arrêt anticipé du gardiennage mi-juillet pour certains refuges).
 
 <!-- p. 255 -->
-<!-- entete-page: PLR 2022 Paysages, eau et biodiversité Opérateurs Programme n° 113 255 -->
 
 En 2022, la période estivale a connu une forte reprise de la fréquentation touristique, qui doit être conciliée avec la préservation des espaces (parcs nationaux des Calanques et de Port-Cros). La faible connaissance du public de certains milieux naturels et des contraintes réglementaires qui s’appliquent dans un espace protégé a généré une forte mobilisation des équipes de terrain pour limiter les conflits d’usage et les atteintes aux milieux naturels.
 
@@ -9901,7 +9661,6 @@ A l’issue de 15 ans de travail, le parc national du Mercantour et ses partenai
 Le parc national de Forêts a déployé en 2022 un large réseau de 28 pièges photographiques permettant d’étudier la faune sauvage et réaliser une veille sur la présence des grands prédateurs sur le territoire. Pour cette étude, le parc a bénéficié de l’appui du réseau national loup-lynx de l’OFB et mobilise les personnels mobilisés de l’ONF.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Paysages, eau et biodiversité Programme n° 113 Opérateurs PLR 2022 -->
 
 ##### Protéger et restaurer les patrimoines naturel, culturel et paysager exceptionnels
 
@@ -9922,7 +9681,6 @@ Afin de protéger leur patrimoine exceptionnel, les parcs nationaux assurent des
 Pour le parc amazonien de Guyane, la lutte contre l’orpaillage illégal est restée en 2022 une activité hautement prioritaire compte-tenu de ses impacts sur le patrimoine naturel et sur la qualité de vie des habitants. L’attribution de moyens financiers exceptionnels dans le cadre de la déclinaison de la SNAP a permis de conduire des opérations héliportées ciblées sur des secteurs prioritaires. Plus de 16 missions héliportées de 2 jours ont pu être menées en 2022, ces actions permettant une baisse exceptionnelle du nombre de sites illégaux (de 159 en 2020 à moins de 100 en août 2022.
 
 <!-- p. 257 -->
-<!-- entete-page: PLR 2022 Paysages, eau et biodiversité Opérateurs Programme n° 113 257 -->
 
 ##### Accompagner les acteurs dans une logique de développement durable
 
@@ -9947,7 +9705,6 @@ Pour accueillir le public lors de la saison estivale, le parc national de Port-C
 Avec plus de 3 millions de visiteurs par an, le parc national des Calanques est très exposé, depuis sa création, au phénomène d’hyper-fréquentation. En 2022, le parc a expérimenté le contingentement de la calanque de Sugiton durant la période estivale afin de lutter contre l’érosion forte et rapide des lieux due à la fréquentation touristique. Cette action a connu un relais médiatique important, plaçant la question de la fréquentation des espaces protégés dans le débat public national (3500 visiteurs par jours contre 400 places ouvertes chaque jour avec le contingentement). Le parc a également déployé un dispositif de 55 saisonniers, dont 29 éco-gardes pour orienter, informer et sensibiliser les visiteurs.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Paysages, eau et biodiversité Programme n° 113 Opérateurs PLR 2022 -->
 
 L’éducation à l’environnement et au développement durable (EEDD) auprès du public scolaire constitue également une des missions primordiales des parcs nationaux, afin de sensibiliser les scolaires à la richesse de leur patrimoine et les rendre acteurs de la protection et de la valorisation de celui-ci. Des dispositifs d’aires éducatives terrestres ont ainsi été déployés dans plusieurs parcs, pour engager les élèves dans une démarche participative et éco-citoyenne à travers l’exploration et la gestion d’un espace naturel ou semi-naturel mis à leur disposition.
 
@@ -9974,7 +9731,6 @@ Les projets sont d’une grande diversité :
 - Projets de restauration écologique et protection de la biodiversité, par exemple la restauration des écosystèmes et l’adaptation au changement climatique pour le parc national de Port-Cros.
 
 <!-- p. 259 -->
-<!-- entete-page: PLR 2022 Paysages, eau et biodiversité Opérateurs Programme n° 113 259 -->
 
 - Création d’un espace autour d’un projet éducatif valorisant la participation citoyenne et la biodiversité (future antenne ouest du parc national de la Réunion à TroisBassins).
 
@@ -10028,7 +9784,6 @@ Parmi ces crédits, ce sont notamment les crédits du programme 362 « Écologi
 - le volet rénovation énergétique des bâtiments publics au PNPC à hauteur de 4,26 M€ en CP pour la restauration thermique du hameau de Porquerolles.
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Paysages, eau et biodiversité Programme n° 113 Opérateurs PLR 2022 -->
 
 Le programme 113 a par ailleurs alloué 6,793 M€ de CP en 2022 aux 11 parcs nationaux, dont 4,048 M€ de dotations de fonds propres et 2,745 M€ de transferts, dont l’objet des principales subventions sont présentés ci-dessous :
 
@@ -10061,7 +9816,6 @@ Des crédits d’autres programmes de l’État ont également été versés pou
 -0,03 M€ du programme 123 au titre des contreparties nationales dans le cadre de la mobilisation de fonds FEDER ÉcoDOM-3E à la Réunion concernant l’état des connaissances sur les données existantes et sur les méthodes de lutte contre les EEE et le programme opérationnel FEDER île de La Réunion 2014-2020, ainsi que la lutte contre les EEE animales.
 
 <!-- p. 261 -->
-<!-- entete-page: PLR 2022 Paysages, eau et biodiversité Opérateurs Programme n° 113 261 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -10111,7 +9865,6 @@ Du point de vue comptable on observe un résultat négatif (-3,93 M€), contre
 Le niveau du fonds de roulement des parcs nationaux augmente ainsi de 20 % entre 2021 et 2022 (+5,4 M€) pour s’élever à 32,14 M€ contre 26,77 M€ en 2021. Cette hausse s’explique notamment par des encaissements supérieurs aux décaissements pour les projets cofinancés, essentiellement liées aux projets du plan de relance (volets biodiversité et rénovation énergétique), ainsi que par des décalages dans la réalisation de plusieurs projets. Cependant sont déjà fléchés sur le fonds de roulement des décaissements relatifs aux restes à payer.
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Paysages, eau et biodiversité Programme n° 113 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p262-t162 pages=262 -->
 - **Titre** : TRÉSORERIE
@@ -10185,7 +9938,6 @@ Le niveau du fonds de roulement des parcs nationaux augmente ainsi de 20 % entr
 <!-- /tableau -->
 
 <!-- p. 263 -->
-<!-- entete-page: PLR 2022 Paysages, eau et biodiversité Opérateurs Programme n° 113 263 -->
 
 <!-- tableau id=p263-t383 pages=263 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -10227,7 +9979,6 @@ Le niveau du fonds de roulement des parcs nationaux augmente ainsi de 20 % entr
 L’exercice 2022 a été marqué par un niveau de réalisation de plus de 100 % des prévisions de dépenses du BI en AE, 93 % des prévisions de dépense en CP, et 99 % des prévisions de recettes. Cette exécution témoigne de l’impact du plan de relance sur les décaissements, avec des aléas liés aux travaux, ainsi que d’un très bon niveau d’encaissement.
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Paysages, eau et biodiversité Programme n° 113 Opérateurs PLR 2022 -->
 
 \1. Les dépenses des Parcs nationaux s’élèvent en 2022 à 99,76 M€ en AE et à 94,85 M€ en CP (dont 21 % de dépenses liées à des opérations sur recettes fléchées). En 2021, celles-ci s’élevaient à 96 M€ en AE et à 85,58 M€ en CP, soit une hausse de % en AE et de % en CP entre 2021 et 2022.
 
@@ -10250,7 +10001,6 @@ Les dépenses de fonctionnement s’élèvent à 24,25 M€ en AE et à 21,14 
 La forte hausse de 60 % des restes à payer de fonctionnement entre 2021 et 2022 (40 % des restes à payer totaux fin 2022) s’explique principalement par le report de paiements pour les opérations liées au plan de relance, ainsi que par les paiements à venir dans le cadre de marchés ou de conventions partenariales pluriannuelles. Cette hausse s’explique également par s’explique notamment par de nouveaux engagements pluriannuels du 11 e parc national (locations immobilières, location longue durée de véhicules) ainsi que par le loyer global de la maison du Mont Lozère engagé en 2021, auxquels s’ajoutent notamment des dépenses d’entretien et de fonctionnement des bâtiments.
 
 <!-- p. 265 -->
-<!-- entete-page: PLR 2022 Paysages, eau et biodiversité Opérateurs Programme n° 113 265 -->
 
 Les dépenses d’intervention s’élèvent en 2022 à 2,5 M€ en AE (dont 0,45 M€ pour le plan de relance) et à 2,13 M€ en CP (dont 0,38 M€ pour le plan de relance) contre 2,88 M€ en AE et 1,55 M€ en CP en 2021, soit une baisse de 13 % en AE et une hausse de 37 % en CP, qui s’explique notamment par le plan de relance. Ces dépenses représentent 2 % des CP des parcs nationaux, stable par rapport à 2021.
 
@@ -10281,7 +10031,6 @@ Les restes à payer d’investissement augmentent de 12 % entre 2021 et 2022 (4
 - Les recettes liées à la fiscalité affectée (taxe sur les transports de passagers maritimes à destination des espaces naturels protégés ou « taxe Barnier ») connaissent une hausse de 22 % par rapport à 2021 à 0,952 M€ contre 0,78 M€ en 2021 (1 % des recettes), du fait d’une exécution revenue au niveau d’avant crise sanitaire de la COVID19, et dépassant les montants 2019.
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Paysages, eau et biodiversité Programme n° 113 Opérateurs PLR 2022 -->
 
 - Les recettes propres, qui s’élèvent à 3,07 M€ en 2022 contre 3,08 M€ en 2021, soit une quasi-stabilité, et représentent 3 % des recettes totales. Cette évolution s’explique par le report en 2023 de la vente de biens immobiliers, malgré la cession de la Maison Moisand aux Écrins, et par la perception du protocole d’accord transactionnel avec le domaine viticole Perzinsky (0,3 M€) en 2021, ainsi que par la légère baisse des régies de recettes dans certains parcs.
 
@@ -10306,7 +10055,6 @@ Ce niveau de trésorerie en hausse doit néanmoins être mobilisé pour couvrir 
 Au total, les restes à payer s’élèvent à 26,23 M€ à fin 2021 contre 22,26 M€ à fin 2021, soit une hausse globale de 18 %. Les CP 2022 sur AE d’années antérieures s’élèvent à 42 % des CP en 2022. Le montant des restes à payer doit être mis en regard du niveau de trésorerie à fin 2022, leur taux de couverture par la trésorerie s’élève ainsi à 85  %, contre 87 % fin 2021. Cette hausse peut également s’expliquer de manière plus conjoncturelle par des retards de traitement des factures et des paiements en fin d’exercice du fait de difficultés de personnels à l’Agence comptable.
 
 <!-- p. 267 -->
-<!-- entete-page: PLR 2022 Paysages, eau et biodiversité Opérateurs Programme n° 113 267 -->
 
 <!-- tableau id=p267-t164 pages=267 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -10346,7 +10094,6 @@ Les autres emplois en fonction dans les parcs nationaux sont constitués en 2022
 # PROGRAMME 159 : Expertise, information géographique et météorologie
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Expertise, information géographique et météorologie Programme n° 159 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -10377,7 +10124,6 @@ Issu depuis 2014 de la fusion de 11 services de l’État, auxquels il convient 
 ##### Le Cerema dispose d’un maillage territorial d’une trentaine d’implantations situées en dehors de Paris et capitalise ainsi les expériences des territoires pour proposer des solutions innovantes et concrètes. Il est partenaire de l’Agence
 
 <!-- p. 271 -->
-<!-- entete-page: PLR 2022 Expertise, information géographique et météorologie Bilan stratégique Programme n° 159 271 -->
 
 nationale pour la cohésion des territoires (ANCT). Enfin, il valorise les connaissances dans ses domaines d’expertise en publiant 1500 références par an.
 
@@ -10406,7 +10152,6 @@ L’information géographique constitue un moyen d’expertise essentiel pour la
 ##### Le contrat d’objectifs et de performance (COP) relatif à la période 2020-2024, fixe à l’IGN des orientations stratégiques pour répondre aux attentes et enjeux des pouvoirs publics, en particulier développer l’appui aux politiques publiques
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Expertise, information géographique et météorologie Programme n° 159 Bilan stratégique PLR 2022 -->
 
 dans le cadre d’une relation de conseil et de partenariat avec les porteurs de ces politiques, et devenir un acteur de référence dans l’intermédiation de communautés d’utilisateurs ou de producteurs de donnes géolocalisées.
 
@@ -10435,7 +10180,6 @@ Les quelques exemples suivants illustrent son activité 2022 :
 - le développement de synergies avec le secteur privé, avec notamment un recensement des expériences inspirantes qui a été mené ainsi que la définition des finalités de la démarche « Datalliance » et la constitution d’une équipe porteuse ;
 
 <!-- p. 273 -->
-<!-- entete-page: PLR 2022 Expertise, information géographique et météorologie Bilan stratégique Programme n° 159 273 -->
 
 - pour une démocratisation des cartes sur le web et les smartphones, les ambitions en vue de pouvoir aller à la rencontre des utilisateurs publics et privés en 2023 ont été précisées, notamment dans le cadre de l’organisation de « rencontres de la cartographie » à travers la France ;
 
@@ -10468,7 +10212,6 @@ Le développement de l’agilité de l’établissement et de l’innovation dan
 ##### Météo-France va renforcer ses actions dans tous les domaines de la responsabilité sociale des organisations, en particulier en matière de qualité de vie au travail et de réduction de ses impacts environnementaux. L’établissement
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Expertise, information géographique et météorologie Programme n° 159 Bilan stratégique PLR 2022 -->
 
 s’est donné un plan d’actions ambitieux dédié à la maîtrise et la réduction de ses impacts environnementaux avec notamment l’engagement d’une réduction de 20 % de ses émissions de gaz à effet de serre d’ici 2026.
 
@@ -10491,7 +10234,6 @@ Cette amélioration était très attendue par les interlocuteurs institutionnels
 Enfin, dans le cadre de la mise en place d’une politique RSE ambitieuse, soucieuse de la qualité de vie au travail de ses agents, un projet social accompagnant le COP 2022-2026 a été finalisé en 2022 en concertation étroite avec les organisations syndicales, dans un souci de maintenir un dialogue social de qualité. Ce projet social constitue la feuille de route de l’établissement dans le domaine des ressources humaines pour les quatre prochaines années.
 
 <!-- p. 275 -->
-<!-- entete-page: PLR 2022 Expertise, information géographique et météorologie Bilan stratégique Programme n° 159 275 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -10514,7 +10256,6 @@ Enfin, dans le cadre de la mise en place d’une politique RSE ambitieuse, souci
 ##### INDICATEUR 4.1 : Contribuer à l’information publique relative à l’environnement et au développement durable
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Expertise, information géographique et météorologie Programme n° 159 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -10568,7 +10309,6 @@ Pour le Cerema
 Numérateur : nombre de publications référencées dans le programme d’activité présenté annuellement au conseil d’administration.
 
 <!-- p. 277 -->
-<!-- entete-page: PLR 2022 Expertise, information géographique et météorologie Objectifs et indicateurs de performance Programme n° 159 277 -->
 
 = nombre d’éditions, guides, plaquettes et articles, nombre de notes méthodologiques, nombre de rapports d’expertises ou d’études ou de thèses, nombre de communications écrites lors de colloques et conférences nationales ou internationales.
 
@@ -10629,7 +10369,6 @@ Sous-indicateur 1.2.1
 Le ratio de ressources propres permet de rapporter le montant des ressources propres au budget total de l’établissement.
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Expertise, information géographique et météorologie Programme n° 159 Objectifs et indicateurs de performance PLR 2022 -->
 
 L’indicateur est calculé par le ratio suivant :
 
@@ -10686,7 +10425,6 @@ Il faut toutefois se garder de comparaisons quantitatives fines, compte tenu des
 Le résultat attendu est d’environ une publication par an et par chercheur (ou assimilé) en moyenne. Son augmentation n’est pas visée afin de ne pas nuire aux autres activités importantes pour l’établissement (enseignement, expertise, transfert, etc.). L’IGN veille à sa stabilité car le ratio actuel est déjà fort pour un établissement qui réalise principalement des recherches finalisées. En effet, les publications ne sont pas les seules productions des chercheurs, qui contribuent également à des projets de recherche, à des développements de prototypes recherche, ou à de la valorisation. Quand le nombre de publications est plus bas, cela signifie qu’ils ont davantage œuvré aux processus de recherche et d’innovation, ce qui répond à ses missions en la matière. C’est pourquoi la cible doit rester supérieure mais proche de 1.
 
 <!-- p. 279 -->
-<!-- entete-page: PLR 2022 Expertise, information géographique et météorologie Objectifs et indicateurs de performance Programme n° 159 279 -->
 
 L’écart entre la réalisation et la prévision s’explique par la clôture de gestion anticipée en 2021, compte tenu de la nouvelle organisation financière mise en place au Cerema. En effet, alors que les prévisions initiales de recettes propres s’élevaient à 37,1 M€, l’exécution s’établit à 35,5 M€, mais ne tient pas compte des sommes encaissées tardivement en décembre 2021, postérieurement à la date de fin de gestion, qui n’ont donc pas pu être comptabilisées, à hauteur de 3,5 M€.
 
@@ -10723,7 +10461,6 @@ La comparaison entre la cible 2022 et l’exécuté 2022 (cf. compte financier 2
 - dénominateur : la baisse des recettes (hors celles prises en compte dans le numérateur) est principalement liée aux dotations d’investissement portant sur les recettes du nouveau projet LIDAR HD et aux autres subventions (-16 M€ au total).
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Expertise, information géographique et météorologie Programme n° 159 Objectifs et indicateurs de performance PLR 2022 -->
 
 ###### 3- Pour Météo-France
 
@@ -10782,7 +10519,6 @@ L’optimisation de cet indicateur est liée à la mise en place des actions sui
 - une politique de développement de l’usage des flux (par opposition à celui des données téléchargées ou des données livrées sur support physique) ;
 
 <!-- p. 281 -->
-<!-- entete-page: PLR 2022 Expertise, information géographique et météorologie Objectifs et indicateurs de performance Programme n° 159 281 -->
 
 - une politique de diversification des données diffusées pour le compte de partenaires ;
 
@@ -10832,7 +10568,6 @@ Sous-indicateur 3.1.1  : Les résultats ont été validés par le comité inter
 Sous-indicateur 3.1.2  : Résultat basé sur une combinaison d’indicateurs calculés selon une procédure définie et publiée au niveau international.
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Expertise, information géographique et météorologie Programme n° 159 Objectifs et indicateurs de performance PLR 2022 -->
 
 Mode de calcul  :
 
@@ -10863,7 +10598,6 @@ Au cours de l’année 2022, on dénombre 71 épisodes de vigilance orange ou ro
 Le sous-indicateur 3.1.2 finit l’année 2022 avec une valeur de 75,5 %, en retrait par rapport à sa valeur de 2021. Cette baisse du sous-indicateur s’explique par des conditions climatiques exceptionnelles en 2022, notamment une sécheresse durable. En effet, le sous-indicateur évalue les performances de la prévision AROME par comparaison à une référence qui est la persistance. Dans le contexte de l’année 2022 avec de longues successions de jours sans pluie, la référence, qui est la prévision par persistance des événements (précipitations, rafales de vent) observés la veille, obtient de très bonnes performances, et la prévision AROME, même si performante pour prévoir ce type de temps, a du mal à se différencier de la référence. Il en résulte des valeurs du sous-indicateur faibles dans ces situations, expliquant la baisse du sous-indicateur en 2022.
 
 <!-- p. 283 -->
-<!-- entete-page: PLR 2022 Expertise, information géographique et météorologie Objectifs et indicateurs de performance Programme n° 159 283 -->
 
 La même procédure de calcul du sous-indicateur 3.1.2, appliquée aux prévisions du modèle global ARPEGE (modèle de Météo-France) et du modèle global IFS (modèle du Centre Européen de prévision à moyen terme), montre également un retrait de 3 à 4 points de l’indicateur en 2022 par rapport à 2021. Cela confirme que les valeurs plus faibles du sous-indicateur 3.1.2 sont liées au contexte météorologique rencontré en 2022, plutôt qu’à une baisse de qualité du modèle AROME en lui-même.
 
@@ -10910,7 +10644,6 @@ Cette évolution favorable s’explique principalement par la progression des co
 Ce constat favorable vient confirmer que les enjeux environnementaux sont portés par l’actualité et suscitent de façon générale un intérêt croissant.
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Expertise, information géographique et météorologie Programme n° 159 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits
 
@@ -10957,7 +10690,6 @@ Ce constat favorable vient confirmer que les enjeux environnementaux sont porté
 <!-- /tableau -->
 
 <!-- p. 285 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Expertise, information géographique et météorologie Programme n° 159 285 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -10996,7 +10728,6 @@ Ce constat favorable vient confirmer que les enjeux environnementaux sont porté
 <!-- /tableau -->
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Expertise, information géographique et météorologie Programme n° 159 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p286-t222 pages=286 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -11031,7 +10762,6 @@ Ce constat favorable vient confirmer que les enjeux environnementaux sont porté
 <!-- /tableau -->
 
 <!-- p. 287 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Expertise, information géographique et météorologie Programme n° 159 287 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -11075,7 +10805,6 @@ Ce constat favorable vient confirmer que les enjeux environnementaux sont porté
 <!-- /tableau -->
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Expertise, information géographique et météorologie Programme n° 159 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p288-t136 pages=288 -->
 - **Titre** : DÉCRETS D'AVANCE
@@ -11125,7 +10854,6 @@ Ce constat favorable vient confirmer que les enjeux environnementaux sont porté
 <!-- /tableau -->
 
 <!-- p. 289 -->
-<!-- entete-page: PLR 2022 Expertise, information géographique et météorologie Justification au premier euro Programme n° 159 289 -->
 
 ## Justification au premier euro
 
@@ -11174,7 +10902,6 @@ Concernant l’action 10, les paiements sur des engagements des années antérie
 Un amendement est venu modifier les crédits inscrits en PLF 2022.
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Expertise, information géographique et météorologie Programme n° 159 Justification au premier euro PLR 2022 -->
 
 L’amendement gouvernemental n° 935 déposé à l’Assemblée nationale a diminué les crédits en LFI à hauteur de 143 024 €, au bénéfice de la mise en œuvre du plan d’économies sur les achats de l’État.
 
@@ -11213,7 +10940,6 @@ Par ailleurs, le programme 159 a bénéficié de mesures complémentaires tels q
 - d’un transfert de crédits correspondant à une aide exceptionnelle aux 17 étudiants boursiers de l’école nationale de météorologie à hauteur de 1 700 € en provenance du programme 231 « Vie étudiante » ;
 
 <!-- p. 291 -->
-<!-- entete-page: PLR 2022 Expertise, information géographique et météorologie Justification au premier euro Programme n° 159 291 -->
 
 - d’un décret de virement n° 2022-1517 du 5 décembre 2022 portant virement de crédits de crédits d’un montant de 46 080 € en AE et CP en provenance du programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables » et à destination du BOP CGDD destiné au financement de l’évaluation de l’expérimentation des paiements pour services environnementaux (PSE).
 
@@ -11240,7 +10966,6 @@ S’agissant des attributions de produits, le programme 159 a reçu 8 566,61 �
 La réserve de précaution du programme 159, à hauteur de 6 012 765 € en AE et CP, a été intégralement levée permettant de verser en gestion 2022 une subvention pour charges de service public complémentaire à l’établissement Météo-France.
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Expertise, information géographique et météorologie Programme n° 159 Justification au premier euro PLR 2022 -->
 
 ### Dépenses pluriannuelles
 
@@ -11274,7 +10999,6 @@ Les informations présentées ci-dessous sont cohérentes avec le dossier soumis
 <!-- /tableau -->
 
 <!-- p. 293 -->
-<!-- entete-page: PLR 2022 Expertise, information géographique et météorologie Justification au premier euro Programme n° 159 293 -->
 
 ##### COÛT ET DURÉE DU PROJET
 
@@ -11312,7 +11036,6 @@ Les éléments de base de l’infrastructure Géoplateforme (socle technique d�
 De plus, depuis la dernière publication du RAP, nous avons précisé avec le titulaire les calendriers de mise à disposition des fonctions socle de la Géoplateforme. Compte-tenu des explications évoquées ci-dessus, la date de fin du projet a été décalée de janvier 2024 à juin 2024.
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Expertise, information géographique et météorologie Programme n° 159 Justification au premier euro PLR 2022 -->
 
 ##### GAINS DU PROJET
 
@@ -11351,7 +11074,6 @@ Deux points d’attention se sont confirmés ces derniers mois.
 Le chantier de migration des données est, sans conteste, sur le chemin critique du projet et les projections « théoriques » actuelles conduisent à une fin de chantier en septembre. Ces projections doivent être éprouvées d’ici fin février grâce aux tests programmés en environnement réel afin de mesurer précisément les débits de copie de données et d’en déduire les calendriers associés et les éventuelles mesures à prendre pour raccourcir les délais.
 
 <!-- p. 295 -->
-<!-- entete-page: PLR 2022 Expertise, information géographique et météorologie Justification au premier euro Programme n° 159 295 -->
 
 Le planning opérationnel de construction de l’ensemble des services du socle de la Géoplateforme et de migration des données impose de devoir assurer la continuité de service de l’infrastructure du Géoportail jusque la fin 2023, pour permettre aux utilisateurs de basculer entre les 2 systèmes en bénéficiant d’un temps de recouvrement d’au moins trois mois. Les modalités pour assurer cette continuité de service (maintenance et infogérance) sont en cours de précision.
 
@@ -11374,7 +11096,6 @@ L’évaluation des gains est réalisée sur les deux années les plus représen
 Le délai de retour en années n’apparaît pas comme un indicateur pertinent. En effet, sur le seul périmètre de l’IGN, le coût excède le gain total. Il s’agit de développer un service au bénéfice des citoyens, développeurs et décideurs. L’objectif est d’offrir un accès à des informations géographiques fiables pour comprendre les territoires, définir les politiques publiques, développer la dématérialisation de l’administration, l’information des citoyens et l’économie numérique.
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Expertise, information géographique et météorologie Programme n° 159 Justification au premier euro PLR 2022 -->
 
 ##### GÉOPORTAIL
 
@@ -11421,7 +11142,6 @@ Au regard de l’exploitation, l’année 2021 a permis de finaliser les travaux
 L’année 2021 est également l’année d’ouverture des données IGN sous licence ouverte Etalab qui s’est traduite par une augmentation de l’usage des services du Géoportail. En juillet 2021, le nouveau site Géoservices, vitrine des données et services du Geoportail, a été mis en production ce qui permet d’appuyer cette démarche d’ouverture.
 
 <!-- p. 297 -->
-<!-- entete-page: PLR 2022 Expertise, information géographique et météorologie Justification au premier euro Programme n° 159 297 -->
 
 ##### GAINS DU PROJET
 
@@ -11465,7 +11185,6 @@ Le délai de retour en années n'apparaît pas comme un indicateur pertinent. En
 <!-- /tableau -->
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Expertise, information géographique et météorologie Programme n° 159 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p298-t164 pages=298 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -11502,7 +11221,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 « La totalité des restes-à-payer au programme en 2022 est constituée d’engagements sur l’action 10 correspondant à l’action du CGDD et des DREAL au titre des crédits qu’elles reçoivent du programme 159 ».
 
 <!-- p. 299 -->
-<!-- entete-page: PLR 2022 Expertise, information géographique et météorologie Justification au premier euro Programme n° 159 299 -->
 
 ### Justification par action
 
@@ -11548,7 +11266,6 @@ Parmi les actions déployées :
 - la structuration d’une communauté des territoires démonstrateurs de la transition écologique au service du portage de la transition écologique de manière transverse au projet des territoires, en s’appuyant en particulier sur les contrats de relance et de transition écologique (CRTE).
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Expertise, information géographique et météorologie Programme n° 159 Justification au premier euro PLR 2022 -->
 
 En outre, une partie de ces crédits est mobilisée par les DREAL :
 
@@ -11583,7 +11300,6 @@ Le budget de l’action 10 est mobilisé sur les objectifs suivants :
 - développer la mobilisation des données au profit de nos politiques en appui de l’administrateur ministériel des données « AMD ». Il s’agit de déployer la mise en œuvre de la feuille de route de la donnée, des algorithmes et des codes sources et la feuille de route intelligence artificielle et transition écologique. Cela conduit à industrialiser l’ « offre de services données », à valeur ajoutée aux acteurs sur la base de cas d’usages, d’accompagner la mission connaissance dans sa nouvelle organisation territoriale en services déconcentrés, et se concrétise par le développement de preuves de concept (POC) démonstratifs, et de projets innovants et structurants.
 
 <!-- p. 301 -->
-<!-- entete-page: PLR 2022 Expertise, information géographique et météorologie Justification au premier euro Programme n° 159 301 -->
 
 - accompagner l’écosystème français des start-up, PME et incubateurs « greentech » qui innovent au service de la transition écologique. Il s’agit de développer l’offre de service pour ces startups et en particulier celles labellisées « Greentech Innovation » et notamment leur valorisation en lien avec French Tech, BPI et Business France. On peut citer à titre d’exemple d’action : 2 étapes du tour de France sur l’achat public innovant pour mettre en relation startup et donneur d’ordre publics, et la rencontre annuelle « Meetup Greentech » à l’automne.
 
@@ -11608,7 +11324,6 @@ Au titre de son activité sur les données, il incube des projets et accompagne 
 Le CGDD est administrateur général des données du pôle ministériel. L’Écolab est chargé en lien avec le secrétariat général d’élaborer et d’animer la feuille de route donnée, algorithmes et codes sources et de la feuille de route « intelligence artificielle du pôle ministériel.
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Expertise, information géographique et météorologie Programme n° 159 Justification au premier euro PLR 2022 -->
 
 L’Écolab assure aussi, notamment dans le cadre de ses fonctions relatives à l’action 12 sur l’information géographique, le secrétariat général du Conseil national de l’Information géographique (CNIG).
 
@@ -11641,7 +11356,6 @@ Ces montants concernent le fonctionnement courant du cabinet du CGDD.
 Les dépenses d’investissement du CGDD ont été de 144 088 € en AE et 85 10 € en CP pour des projets statistiques.
 
 <!-- p. 303 -->
-<!-- entete-page: PLR 2022 Expertise, information géographique et météorologie Justification au premier euro Programme n° 159 303 -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -11674,7 +11388,6 @@ La quasi-totalité des actions financées correspond à la mise en œuvre des ex
 - le fonctionnement du catalogue central « INSPIRE » pour la France (Géocatalogue), destiné à fournir les services de recherche exigés par la directive éponyme (articles L. 127-2, L. 127-4 et L. 127-7 du code de l’environnement). Le Géocatalogue est mis en œuvre par le BRGM dans le cadre d’une convention annuelle.
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Expertise, information géographique et météorologie Programme n° 159 Justification au premier euro PLR 2022 -->
 
 - la mise en œuvre de plateformes régionales de mutualisation de l’information géographique (plates-formes Prodige) conformes aux prescriptions de la directive et permettant aux services de l’État dans les régions de répondre aux exigences de la directive en matière de partage des données géographiques avec les collectivités territoriales (article L. 127-8 du code de l’environnement).
 
@@ -11704,7 +11417,6 @@ Ce centre de ressources et d’expertise scientifique et technique interdiscipli
 Désormais, son expertise sera ouverte à l’État mais aussi aux collectivités territoriales et à leurs groupements qui pourront demander à adhérer au Cerema. Des représentants des collectivités et groupements ayant adhéré au Cerema siègeront au CA et au sein des autres instances décisionnelles de l’établissement qui seront installées avant la fin du premier semestre 2023.
 
 <!-- p. 305 -->
-<!-- entete-page: PLR 2022 Expertise, information géographique et météorologie Justification au premier euro Programme n° 159 305 -->
 
 <!-- tableau id=p305-t152 pages=305 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -11736,7 +11448,6 @@ Le législateur a considéré, avec la loi n° 2019-753 du 22 juillet 2019 port
 Le Cerema a vocation à accompagner de manière croissante les collectivités sur ses champs de compétences. Cette ambition se traduit par la mise en œuvre de l’article 159 de la loi n° 2022-217 du 21 février 2022 relative à la différenciation, la décentralisation, la déconcentration et portant diverses mesures de simplification de l’action publique locale (dite « 3DS »). Par cet article, le législateur et le Gouvernement renforce le rôle d’expertise et d’assistance du Cerema au profit des collectivités territoriales et de leurs groupements en mettant en place les conditions permettant la reconnaissance d’une situation de quasi-régie (au sens de l’article L. 2511-3 du code de la commande publique)  ; « quasi-régie conjointe » entre d’une part, l’État et certaines collectivités territoriales ou leurs groupements et, d’autre part, le Cerema.
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Expertise, information géographique et météorologie Programme n° 159 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p306-t180 pages=306 -->
 - **Titre** : ACTION 12 – Information géographique et cartographique
@@ -11775,7 +11486,6 @@ En 2022, l’IGN a consacré 71,69 M€ au titre de la sous-action 1, pour ses 
 Avec le nouveau projet d’établissement lancé en 2019, la signature du Contrat d’objectifs et de performance 2020-2024 et la gratuité des données au 1er janvier 2021, l’IGN réinvente son modèle économique dans le contexte de la décroissance rapide de ses recettes commerciales. L’IGN s’est notamment recentré sur la production de référentiels d’informations géographiques et forestières pour ses partenaires publics et sur des grands projets d’appui aux politiques publiques. La SCSP contribue ainsi aux côtés de financements directs issus des porteurs de politiques publiques à la réalisation des projets et livrables produits et livrés ou publiés par l’Institut.
 
 <!-- p. 307 -->
-<!-- entete-page: PLR 2022 Expertise, information géographique et météorologie Justification au premier euro Programme n° 159 307 -->
 
 Les principales réalisations 2022 sont les suivantes :
 
@@ -11818,7 +11528,6 @@ pour les activités constituant l’infrastructure en données géographiques :
 - En interaction avec le projet ci-dessus, la poursuite du programme de production d’une cartographie des habitats naturels (CarHab) avec la production de données sur une vingtaine de départements ;
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Expertise, information géographique et météorologie Programme n° 159 Justification au premier euro PLR 2022 -->
 
 - L’acquisition d’images haute résolution sur une dizaine de départements, pour la constitution de plans de corps de rue simplifié (PCRS) destinés à positionner précisément les réseaux enterrés sensibles, dans le cadre de la réforme anti-endommagement des réseaux enterrés ;
 
@@ -11845,7 +11554,6 @@ En matière de recherche, près de 50-60 articles, relus par les pairs, ont ét�
 L’ENSG participe activement, par l’apport d’expertise de ses enseignants et enseignants-chercheurs, au montage de projets IGN transformant et participe également à la constitution d’un socle technologique, par la montée en maturité de composants technologiques s’appuyant sur des résultats de recherche, voire à la valorisation des résultats de la recherche en externe.
 
 <!-- p. 309 -->
-<!-- entete-page: PLR 2022 Expertise, information géographique et météorologie Justification au premier euro Programme n° 159 309 -->
 
 <!-- tableau id=p309-t178 pages=309 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 13 – Météorologie
@@ -11879,7 +11587,6 @@ En tant que service météo-climatique national, Météo-France est également c
 Pour répondre aux enjeux météo-climatiques et aux attentes sociétales, Météo-France déploie une stratégie de recherche pleinement intégrée aux missions opérationnelles de l’établissement, l’objectif étant d’améliorer les outils de production d’informations météo-climatiques globales et locales tout en progressant dans la compréhension des processus et leur formulation dans les modèles numériques.
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Expertise, information géographique et météorologie Programme n° 159 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p310-t211 pages=310 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -11892,7 +11599,6 @@ Pour répondre aux enjeux météo-climatiques et aux attentes sociétales, Mét�
 <!-- /tableau -->
 
 <!-- p. 311 -->
-<!-- entete-page: PLR 2022 Expertise, information géographique et météorologie Justification au premier euro Programme n° 159 311 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -11940,7 +11646,6 @@ Pour répondre aux enjeux météo-climatiques et aux attentes sociétales, Mét�
 <!-- /tableau -->
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Expertise, information géographique et météorologie Programme n° 159 Justification au premier euro PLR 2022 -->
 
 ##### Remarque de Méteo-france pour justifier son chiffre
 
@@ -11990,7 +11695,6 @@ Dans la continuité de 2021, la politique de recrutement de l’IGN en 2022 est 
 - l’anticipation des besoins en compétences nouvelles impliquées par la mise en œuvre de la feuille de route issue de la démarche des Géocommuns et traduite dans le cadre d’un engagement pluriannuel d’objectifs et de moyens (EPOM) pour 2022-2024 : intelligence artificielle, science des data, services numériques, conduite de projet, pilotage de sous-traitance et métiers du collaboratif ;
 
 <!-- p. 313 -->
-<!-- entete-page: PLR 2022 Expertise, information géographique et météorologie Justification au premier euro Programme n° 159 313 -->
 
 - le renouvellement des viviers de fonctionnaires sur les métiers historiques de l’IGN (information géographique) et ses grands projets ainsi que le maintien des ressources consacrées à l’inventaire forestier. Cela se traduit notamment par une augmentation de la taille des promotions d’ingénieurs en scolarité à l’ENSG.
 
@@ -12027,7 +11731,6 @@ Le schéma d’emplois 2022 a été fixé à -40 ETP en loi de finances initial
 Cependant, compte tenu de la sur-exécution du schéma d’emplois 2021 (2,25 suppressions de postes en plus par rapport à ce qui était demandé), la cible 2022 a été réajustée à la baisse. Ainsi, l’objectif à atteindre cette année est de -38 ETP, avec en sus le transfert de 1 ETP vers la DGITM du fait du transfert des missions d’affectataires des fréquences des ports et de la navigation maritime et fluviale. Compte tenu des données exécutées, le schéma d’emplois de l’établissement est établi à -41,65 ETP, soit 2,65 suppressions de postes supplémentaires par rapport à la cible fixée pour 2022.
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Expertise, information géographique et météorologie Programme n° 159 Justification au premier euro PLR 2022 -->
 
 ###### Pour IGN :
 
@@ -12076,7 +11779,6 @@ D’un point de vue effectifs, le schéma d’emplois fixé à l’établissemen
 La consommation en ETPT s’élève à 2561,2, soit une sous-consommation de 19,8 ETPT sur le plafond d’emplois fixé pour 2022 (2581 ETPT). Le respect du plafond d’emploi a été réalisé grâce à un suivi plus centralisé des procédures de recrutements. L’impossibilité de recrutement pendant la période des élections sur une durée de 2 mois et des durées de vacances de postes plus importantes compte tenu des difficultés de recrutement ont également pesé sur les emplois.
 
 <!-- p. 315 -->
-<!-- entete-page: PLR 2022 Expertise, information géographique et météorologie Opérateurs Programme n° 159 315 -->
 
 ## Opérateurs
 
@@ -12115,7 +11817,6 @@ Le modèle ARPEGE est devenu le 2e meilleur modèle mondial sur l’Europe, deva
 - un premier niveau d’information infra-départemental permettant de cibler un zonage géographique plus fin que le département pour les phénomènes « vagues/submersion » et « avalanches ».
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Expertise, information géographique et météorologie Programme n° 159 Opérateurs PLR 2022 -->
 
 Cette amélioration était très attendue des interlocuteurs institutionnels de Météo-France et permet aux préfectures et services de la sécurité civile d’anticiper davantage leurs prises de décisions opérationnelles de protection des citoyens lors de l’arrivée d’un phénomène météorologique extrême.
 
@@ -12144,7 +11845,6 @@ Cette amélioration était très attendue des interlocuteurs institutionnels de 
 - Une étape majeure a été franchie avec le déploiement de la première version de Métronome, qui remplace progressivement l’outil Menhir.
 
 <!-- p. 317 -->
-<!-- entete-page: PLR 2022 Expertise, information géographique et météorologie Opérateurs Programme n° 159 317 -->
 
 - Le projet 3P a également continué à construire la nouvelle infrastructure et précisé les nouvelles méthodes de travail. De premières expérimentations ont eu lieu et vont se poursuivre de manière à consolider la nouvelle organisation de la prévision.
 
@@ -12169,7 +11869,6 @@ o Une nouvelle procédure d’alerte et de traitement de l’ensemble des viole
 - Les mesures du plan écoresponsable ont été complétées par un plan de sobriété énergétique.
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Expertise, information géographique et météorologie Programme n° 159 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p318-t175 pages=318 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -12213,7 +11912,6 @@ Par rapport aux prévisions prises en compte dans le cadre de la LFI, Météo-Fr
 - un complément de 6,0 M€ apporté à la subvention pour charges de service public versé en prévision de la nouvelle augmentation du coût des fluides en 2023 (dépenses prévues supérieures de plus de 10 M€ à celles de 2022) et du déficit qu’elle va induire sur le budget 2023.
 
 <!-- p. 319 -->
-<!-- entete-page: PLR 2022 Expertise, information géographique et météorologie Opérateurs Programme n° 159 319 -->
 
 Ainsi, le montant perçu au titre du programme 159 intègre cette année :
 
@@ -12258,7 +11956,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Expertise, information géographique et météorologie Programme n° 159 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p320-t141 pages=320 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -12296,7 +11993,6 @@ L’accent reste également mis sur les opérations de rénovation thermique des
 S’agissant de l’enveloppe de fonctionnement, en complément des lignes dédiées aux dépenses de fluides, d’autres augmentations sont notées. Elles concernent les dépenses de fonctionnement et de maintenance des réseaux d’observation (impact de l’inflation sur le coût de ces certaines matières premières), la recherche (poids financier de l’opération de maintenance de l’avion de recherche), les projets engagés avec le financement de l’Union Européenne (projets DEODE et CAMS2-40 en particulier), la formation continue et les dépenses liées aux déplacements des agents (mais, sur ce sujet, le niveau de dépenses reste inférieur d’environ 20 % à celui observé antérieurement à la crise sanitaire).
 
 <!-- p. 321 -->
-<!-- entete-page: PLR 2022 Expertise, information géographique et météorologie Opérateurs Programme n° 159 321 -->
 
 D’un point de vue effectifs, le schéma d’emplois fixé à l’établissement a été respecté. Au 31 décembre, il s’établit à -60,4 ETP. La masse salariale « sous plafond » s’établit à 237,1 M€, en légère baisse par rapport à 2022 (-475 k€), l’impact du schéma d’emplois sur cette évolution (-4,7 M€) étant compensé notamment par celui de la revalorisation du point d’indice (+3,15 M€) et par le poids des mesures engagées dans le cadre de la restructuration de l’établissement (dépenses liées aux indemnités de départ volontaire en hausse de plus de 1,4 M€).
 
@@ -12336,7 +12032,6 @@ L’écart identifié ici s’explique principalement par :
 <!-- /tableau -->
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Expertise, information géographique et météorologie Programme n° 159 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p322-t130 pages=322 -->
 - **Unité** : (en milliers d'euros)
@@ -12391,7 +12086,6 @@ L’écart identifié ici s’explique principalement par :
 <!-- /tableau -->
 
 <!-- p. 323 -->
-<!-- entete-page: PLR 2022 Expertise, information géographique et météorologie Opérateurs Programme n° 159 323 -->
 
 <!-- tableau id=p323-t141 pages=323 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -12452,7 +12146,6 @@ Le respect du schéma d’emplois de -60 ETP a été atteint, via un suivi plus
 Quant au plafond d’emplois fixé à 2581 ETPT, l’établissement termine l’année à 2561,2 ETPT.
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Expertise, information géographique et météorologie Programme n° 159 Opérateurs PLR 2022 -->
 
 #### OPÉRATEUR IGN - Institut national de l'information géographique et forestière
 
@@ -12475,7 +12168,6 @@ En parallèle, pour réussir pleinement son repositionnement, l’IGN a déploy�
 Cette démarche s’accompagne d’un plan de recrutement et d’un programme d’accompagnement RH porté par le management de l’IGN. L’IGN a entamé une démarche de GPEEC en déterminant avec chacune de ses directions métiers, les emplois en croissance, ceux en décroissance (en lien avec une disparition progressive d’activités ou une requalification des compétences), et les nouveaux emplois. Ce travail doit amener à préciser les compétences nouvelles à acquérir ou à renforcer. Sur les 150 compétences nouvelles, nécessaires à la réalisation des ambitions de la démarche géo-communs, la moitié environ des besoins devra être pourvue par un plan de recrutements, et l’autre moitié par des mobilités internes, voire des reconversions qui impliqueront des actions de bilan de compétences, de formation et dans certains cas de mobilité géographique en lien avec l’évolution de certaines activités (imprimerie par exemple).
 
 <!-- p. 325 -->
-<!-- entete-page: PLR 2022 Expertise, information géographique et météorologie Opérateurs Programme n° 159 325 -->
 
 Ces actions s’appuieront sur les dispositifs gouvernementaux existants tels que les plans d’action pour rendre plus attractifs les métiers du numérique dans la fonction publique, les nouvelles possibilités de recrutement ouvertes par la loi de transformation de la fonction publique du 6 août 2019 ou des évolutions réglementaires spécifiques aux corps propres de l’IGN comme le plan de requalification des géomètres, ainsi que des plans d’accompagnement individuels et collectifs.
 
@@ -12526,7 +12218,6 @@ Ces actions s’appuieront sur les dispositifs gouvernementaux existants tels qu
 <!-- /tableau -->
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Expertise, information géographique et météorologie Programme n° 159 Opérateurs PLR 2022 -->
 
 Le montant de SCSP (84,3 M€) correspond au niveau de SCSP dite « historique », stable par rapport au niveau de SCSP historique versée en 2021.
 
@@ -12541,7 +12232,6 @@ Par ailleurs, l’IGN a bénéficié du versement de subventions exceptionnelles
 - une subvention dans le cadre de la loi de programmation de la recherche : l’IGN a bénéficié du versement de 0,01 M€.
 
 <!-- p. 327 -->
-<!-- entete-page: PLR 2022 Expertise, information géographique et météorologie Opérateurs Programme n° 159 327 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -12596,7 +12286,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 328 -->
-<!-- entete-page: 328 Expertise, information géographique et météorologie Programme n° 159 Opérateurs PLR 2022 -->
 
 L’IGN dégage un résultat net positif en 2022 de 7,47 M€ en progression de 3,18 M€ par rapport à l’année précédente. Ce résultat peut toutefois être atténué par l’effet de la reprise sur provision de 4,28  M€ constituée en 2021 pour constater l’obligation de paiement ultérieur de la dette d’indemnité spéciale due aux membres des corps techniques de l’IGN à la suite de leur passage au RIFSEEP. Ce paiement de 4,69 M€ réalisé dès 2022 a en effet été compensé par ailleurs par une subvention dédiée de 4,16 M€ accordée par l’État.
 
@@ -12643,7 +12332,6 @@ La trésorerie fin 2022 est d’un montant de 32,9 M€. Elle est en diminution
 <!-- /tableau -->
 
 <!-- p. 329 -->
-<!-- entete-page: PLR 2022 Expertise, information géographique et météorologie Opérateurs Programme n° 159 329 -->
 
 <!-- tableau id=p329-t141 pages=329 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -12707,7 +12395,6 @@ La trésorerie fin 2022 est d’un montant de 32,9 M€. Elle est en diminution
 <!-- /tableau -->
 
 <!-- p. 330 -->
-<!-- entete-page: 330 Expertise, information géographique et météorologie Programme n° 159 Opérateurs PLR 2022 -->
 
 Le solde budgétaire de l’IGN est déficitaire de 5,8 M€ à fin 2022 principalement lié à un décalage de recettes sur un projet mené avec le ministère des Armées (Géomaps 2) dont le versement est parvenu tout début janvier 2023.
 
@@ -12753,7 +12440,6 @@ Ces consommations d’AE et de CP résultent :
 Concernant les emplois sous-plafond, le plafond d’emplois a été fixé en LFI 2021 à 1  471 ETPT incluant une dotation spécifique de 74 ETPT pour recruter des CDD nécessaires au projet Registre Parcellaire Graphique (RPG) au bénéfice du MASA. En LFI 2022, ce même plafond a été fixé à 1 447 ETPT, incluant une dotation spécifique de 60 ETPT pour le RPG. Avec l’accord de la direction du budget, les effectifs du projet RPG ne sont pas comptabilisés dans le décompte du schéma d’emploi. A titre d’information, 110 agents étaient présents dans les effectifs de l’IGN au 31/12/2021 et 147 au 31/12/2022.
 
 <!-- p. 331 -->
-<!-- entete-page: PLR 2022 Expertise, information géographique et météorologie Opérateurs Programme n° 159 331 -->
 
 #### OPÉRATEUR CEREMA - Centre d'études et d'expertise sur les risques, l'environnement, la mobilité et l'aménagement
 
@@ -12834,7 +12520,6 @@ Les recettes sont supérieures aux prévisions du point de vue du plan d’affai
 <!-- /tableau -->
 
 <!-- p. 333 -->
-<!-- entete-page: PLR 2022 Expertise, information géographique et météorologie Opérateurs Programme n° 159 333 -->
 
 Le Cerema a obtenu un financement du Fonds pour la transformation de l’action publique (FTAP) de 12,3 M€ sur 4 ans (pour un montant total de dépenses de 15,7 M€), pour la mise en œuvre de sa démarche de transformation et permettre d’atteindre les objectifs fixés en interne et en externe.
 
@@ -12863,7 +12548,6 @@ Un financement complémentaire de 50 M€ a été décidé par le MTE.Il est d�
 Les financements provenant des directions générales de l’administration centrale se sont élevés à 10,6 M€. Les principales conventions signées en 2022 sont : la convention annuelle avec la DGALN (1,4 M€), la convention avec la DGAMPA (0,9 M€), la convention annuelle avec la DGPR (1 M€) et la convention annuelle avec la DSR (0,7 M€).
 
 <!-- p. 334 -->
-<!-- entete-page: 334 Expertise, information géographique et météorologie Programme n° 159 Opérateurs PLR 2022 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -12917,7 +12601,6 @@ Concernant les biens transférés par l’État, la dotation est de 3,8 M€, c
 La reprise sur provisions, d’un montant de 16,7 M€ s’explique principalement par la compensation ISS qui avait été provisionnée en 2021 et qui sera payée aux agents en février 2022 (12,8 M€).
 
 <!-- p. 335 -->
-<!-- entete-page: PLR 2022 Expertise, information géographique et météorologie Opérateurs Programme n° 159 335 -->
 
 Au total, le bénéfice du Cerema s’élève à environ 91 M€ du fait de recettes exceptionnelles dont le programme ouvrages d’art à destination des collectivités, le programme ouvrage d’art n° 1, le plan tourisme, l’astreinte qualité de l’air.
 
@@ -12961,7 +12644,6 @@ Le solde des décaissements et encaissements non budgétaires s’établissent �
 <!-- /tableau -->
 
 <!-- p. 336 -->
-<!-- entete-page: 336 Expertise, information géographique et météorologie Programme n° 159 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p336-t130 pages=336 -->
 - **Unité** : (en milliers d'euros)
@@ -13024,7 +12706,6 @@ Le solde des décaissements et encaissements non budgétaires s’établissent �
 <!-- /tableau -->
 
 <!-- p. 337 -->
-<!-- entete-page: PLR 2022 Expertise, information géographique et météorologie Opérateurs Programme n° 159 337 -->
 
 <!-- tableau id=p337-t141 pages=337 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -13086,7 +12767,6 @@ Compte tenu de l’exécution budgétaire 2021 en recettes et en dépenses, déc
 <!-- /tableau -->
 
 <!-- p. 338 -->
-<!-- entete-page: 338 Expertise, information géographique et météorologie Programme n° 159 Opérateurs PLR 2022 -->
 
 Le solde budgétaire du Cerema retraité des éléments exceptionnels pour 2022 est de 7 380 k€.
 
@@ -13124,7 +12804,6 @@ Concernant les emplois hors plafond, la situation 2022 est la suivante :
 # PROGRAMME 181 : Prévention des risques
 
 <!-- p. 340 -->
-<!-- entete-page: 340 Prévention des risques Programme n° 181 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -13147,7 +12826,6 @@ Lancé en mai 2021 pour la période 2021-2025, le 4e Plan National Santé Enviro
 En complément, dans le domaine de l’économie circulaire et des déchets, l’année 2022 a été consacrée à la poursuite de la mise en œuvre de la loi relative à la lutte contre le gaspillage et à l’économie circulaire. Cette loi s’articule autour de quatre grandes orientations : mettre fin aux différentes formes de gaspillage, renforcer l’information du consommateur, mobiliser les industriels pour transformer les modes de production, améliorer la collecte et le tri des déchets et enfin lutter contre les dépôts sauvages. La loi doit notamment permettre de réduire la quantité de déchets à gérer par les collectivités locales, d’aller vers le retrait du marché des emballages en plastique à usage unique d’ici
 
 <!-- p. 341 -->
-<!-- entete-page: PLR 2022 Bilan stratégique Prévention des risques Programme n° 181 341 -->
 
 2040, la fin du suremballage des fruits et légumes et la fin de la vaisselle jetable pour la restauration sur place en 2023. À titre d’exemple, les textes d’application relatifs à la proportion d’emballages réemployés à mettre sur le marché et à la mise en place de nouvelles filières à responsabilités élargies des producteurs (REP) telle que celle sur les produits et matériaux du bâtiment ont été publiés. Un nouvel outil permettant la dématérialisation des bordereaux de suivi des déchets dangereux grâce à la plateforme « Trackdéchets » a par ailleurs été développé pour une mise en place progressive tout au long de l’année 2022.
 
@@ -13164,7 +12842,6 @@ En complément à la prévention des risques anthropiques, la politique de prév
 Dans le domaine du risque inondations, les événements des dernières années (crues de l’automne 2018 dans l’Aude, tempête Alex dans les Alpes maritimes en 2020) ont montré l’efficacité du dispositif de surveillance et de prévision mis en place par l’État (Vigicrues et Vigicrues Flash) qui s’inscrit dans une démarche d’amélioration continue. Plusieurs chantiers importants ont ainsi été poursuivis en 2022 visant d’une part l’amélioration des outils avec le développement de modèles plus performants et d’autre part l’enrichissement des services offerts aux usagers ; l’année 2022 a ainsi vu l’ouverture de l’Hydroportail (le site de référence d’accès en opendata aux données hydrométriques et hydrologiques sur l’ensemble des cours d’eau français, y compris outre-mer) en janvier et le déploiement de l’application gratuite smartphone Vigicrues en octobre. L’action des services de l’État s’est également appuyée sur l’expertise de plusieurs opérateurs dont Météo-France, INRAE, CEREMA ou le SHOM pour la modélisation des phénomènes surveillés. Avec l’appui de la DGPR, Météo-France a enrichi en novembre 2022 son dispositif de vigilance en l’étendant temporellement au lendemain ; un zonage plus précis que celui du département est également mis en place progressivement pour certains phénomènes comme celui de vagues- submersion marine.
 
 <!-- p. 342 -->
-<!-- entete-page: 342 Prévention des risques Programme n° 181 Bilan stratégique PLR 2022 -->
 
 Le Fonds de prévention des risques naturels majeurs (FPRNM) qui assure l’essentiel du financement de la politique de prévention des risques naturels et hydrauliques, est intégré depuis 2021 au budget de l’État sur le programme 181, via une action 14 spécifique. Il a connu en 2022 une mobilisation importante tant en autorisations d’engagement (229  M€) qu’en crédits de paiement (215 M€).
 
@@ -13197,7 +12874,6 @@ La crise sanitaire a certes engendré quelques décalages temporels de travaux, 
 ##### INDICATEUR 4.1 : Maîtrise des délais de publication des décisions de l'Autorité de sûreté nucléaire
 
 <!-- p. 343 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Prévention des risques Programme n° 181 343 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -13236,7 +12912,6 @@ Le renforcement de la présence terrain en 2022 atteste de la pleine prise en co
 Les contrôles sur site constituent un des volets de la police des installations classées, avec l’instruction des dossiers ICPE, l’examen des études de danger, ou encore l’analyse des résultats d’analyse des rejets, qui peuvent se traduire notamment par des arrêtés préfectoraux complémentaires. Le temps consacré aux contrôles sur site est suivi tout particulièrement dans le cadre de cet indicateur pour s’assurer du maintien d’un bon équilibre entre temps d’instruction des dossiers et temps d’inspection sur site pour les inspecteurs des installations classées soumis à une charge de travail croissante (nouveaux enjeux à prendre en compte comme la réglementation REACH sur les substances chimiques dangereuses, plans régionaux santé environnement, mise en place des secteurs d’information sur les sols en application de la loi ALUR, rôle de chef de projet dans le cadre de la mise en place de l’autorisation environnementale unique...) ainsi qu’à des exigences de réduction des délais d’instruction des dossiers.
 
 <!-- p. 344 -->
-<!-- entete-page: 344 Prévention des risques Programme n° 181 Objectifs et indicateurs de performance PLR 2022 -->
 
 Plusieurs mesures ont été engagées depuis 2016 pour préserver un équilibre satisfaisant entre les différentes composantes de la police des installations classées, qui doit se concentrer sur les enjeux prioritaires d’un point de vue risque accidentel et réduction des pollutions :
 
@@ -13279,7 +12954,6 @@ Mode de calcul :
 Somme des « Tonnages annuels de déchets réduits et/ou valorisés matière prévisionnels » sur les opérations engagées juridiquement dans l’année ayant fait l’objet d’une aide ADEME et n’allant plus en stockage ou en incinération.
 
 <!-- p. 345 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Prévention des risques Programme n° 181 345 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -13322,7 +12996,6 @@ L’efficience de l’indicateur est mesurée en fonction des deux étapes majeu
 Source des données  : les DREAL renseignent de façon annuelle le nombre de TRI couverts par un PAPI sur leur région. Ces données intègrent les programme d’études préalables (précédemment désignés PAPI d’intention) ou les PAPI avec convention signée et non échue. Ce suivi s’appuie sur l’application SAFPA (suivi administratif et financier des PAPI).
 
 <!-- p. 346 -->
-<!-- entete-page: 346 Prévention des risques Programme n° 181 Objectifs et indicateurs de performance PLR 2022 -->
 
 Mode de calcul : .
 
@@ -13373,7 +13046,6 @@ En ce qui concerne le taux de territoire à risques importants d’inondation (T
 Pour la fiabilité de la carte de vigilance « crues », la valeur de l’indicateur en 2022 est de 85 % en cohérence avec la stabilité visée. L’année 2022, plutôt clémente concernant les inondations, a été marquée par un épisode de crues majeur, de niveau rouge en janvier, avec des crues généralisées sur la quasi-totalité du pays, et qui ont été particulièrement importantes dans les départements des Landes et des Pyrénées-Atlantiques. Le sud-ouest et le nord du pays ont également été concernés par plusieurs épisodes de niveau orange durant l’année. Globalement sur ces épisodes, la pertinence et l’anticipation de la vigilance ont été satisfaisantes au regard des données disponibles.
 
 <!-- p. 347 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Prévention des risques Programme n° 181 347 -->
 
 #### OBJECTIF
 
@@ -13419,7 +13091,6 @@ L’indicateur de suivi des délais de signature des décisions de l’ASN recou
 - l’installation du nouveau régime de l’enregistrement dans le domaine du nucléaire de proximité s’est poursuivie en 2022 avec un accompagnement renforcé des assujettis dans l’utilisation des téléservices compte-tenu de certaines difficultés techniques et ergonomiques du portail ;
 
 <!-- p. 348 -->
-<!-- entete-page: 348 Prévention des risques Programme n° 181 Objectifs et indicateurs de performance PLR 2022 -->
 
 - l’utilisation des téléservices par les assujettis a induit un gain de temps dans l’instruction des demandes déposées. Cependant, l’évolution des régimes administratifs n’est pas encore pleinement acquise par les assujettis. En conséquence, de nombreuses demandes de compléments ont été formulées en 2022 avec une qualité et des délais de réponses très hétérogènes.
 
@@ -13462,7 +13133,6 @@ Enfin, afin de faciliter ses échanges avec les assujettis, l’ASN va poursuivr
 Compte-tenu des changements en cours et envisagés dans le cadre de la mise en œuvre de l’approche graduée de son contrôle et de sa transformation numérique avec le développement de nouveaux outils, l’ASN va commencer à analyser l’impact de ces actions sur la durée de ses instructions. Dans un second temps, un travail portant sur l’évolution des indicateurs pourra être considéré.
 
 <!-- p. 349 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Prévention des risques Programme n° 181 349 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -13521,7 +13191,6 @@ Compte-tenu des changements en cours et envisagés dans le cadre de la mise en �
 <!-- /tableau -->
 
 <!-- p. 350 -->
-<!-- entete-page: 350 Prévention des risques Programme n° 181 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -13549,7 +13218,6 @@ Compte-tenu des changements en cours et envisagés dans le cadre de la mise en �
 <!-- /tableau -->
 
 <!-- p. 351 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Prévention des risques Programme n° 181 351 -->
 
 <!-- tableau id=p351-t164 pages=351 lignes="Prévision LFI 2021|Consommation 2021" -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -13605,7 +13273,6 @@ Compte-tenu des changements en cours et envisagés dans le cadre de la mise en �
 <!-- /tableau -->
 
 <!-- p. 352 -->
-<!-- entete-page: 352 Prévention des risques Programme n° 181 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p352-t328 pages=352 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -13635,7 +13302,6 @@ Compte-tenu des changements en cours et envisagés dans le cadre de la mise en �
 <!-- /tableau -->
 
 <!-- p. 353 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Prévention des risques Programme n° 181 353 -->
 
 <!-- tableau id=p353-t136 pages=353 -->
 - **Titre** : ARRÊTÉS DE RATTACHEMENT DE FDC
@@ -13681,7 +13347,6 @@ Compte-tenu des changements en cours et envisagés dans le cadre de la mise en �
 <!-- /tableau -->
 
 <!-- p. 354 -->
-<!-- entete-page: 354 Prévention des risques Programme n° 181 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p354-t136 pages=354 -->
 - **Titre** : ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
@@ -13731,7 +13396,6 @@ Compte-tenu des changements en cours et envisagés dans le cadre de la mise en �
 <!-- /tableau -->
 
 <!-- p. 355 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Prévention des risques Programme n° 181 355 -->
 
 <!-- tableau id=p355-t136 pages=355 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -13742,7 +13406,6 @@ Compte-tenu des changements en cours et envisagés dans le cadre de la mise en �
 <!-- /tableau -->
 
 <!-- p. 356 -->
-<!-- entete-page: 356 Prévention des risques Programme n° 181 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -13772,7 +13435,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 357 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Prévention des risques Programme n° 181 357 -->
 
 <!-- tableau id=p357-t149 pages=357 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
@@ -13805,7 +13467,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 358 -->
-<!-- entete-page: 358 Prévention des risques Programme n° 181 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -13856,7 +13517,6 @@ Un amendement a modifié le PLF 2022 du programme 181 :
 L’amendement de l’Assemblée nationale II-935 a minoré la ressource du programme de 408 865 € en AE et CP, dans le cadre de la mise en œuvre du plan d’économies sur les achats de l’État.
 
 <!-- p. 359 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Prévention des risques Programme n° 181 359 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -13897,7 +13557,6 @@ Le décret d’avance n° 2022-512 du 7 avril 2022 a annulé 27 294 955 € 
 La loi de finances rectificative du 1er décembre 2022 a annulé 15 294 955 € en AE et 15 560 483 € en CP. Cette annulation hors titre 2 a porté sur toutes les actions du programme à l’exception de l’action 14 car les crédits du Fonds de prévention des risques naturels majeurs (FPRNM) ont été exonérés de mise en réserve pour cet exercice.
 
 <!-- p. 360 -->
-<!-- entete-page: 360 Prévention des risques Programme n° 181 Justification au premier euro PLR 2022 -->
 
 ##### Répartition pour mesures générales
 
@@ -13938,7 +13597,6 @@ Les consommations 2022 se sont élevées à 0,33 M€ en AE et CP. Ces crédit
 La non consommation des crédits ouverts sur l’exercice 2022 est de 5,14 k€ en AE et CP. Elle correspond à des remboursements intervenus tardivement. Compte tenu des dates limites applicables à la fin de gestion, il n’a pas été possible de consommer ces AE/CP.
 
 <!-- p. 361 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Prévention des risques Programme n° 181 361 -->
 
 - Fonds de concours FEDER : 23-1-1-00185 - « Participation du FEDER aux actions dans le domaine des risques naturels et hydrauliques ».
 
@@ -13975,7 +13633,6 @@ Cette attribution de produits s’inscrit notamment dans le cadre des convention
 Sur les 100 k€ en AE et CP prévus en LFI 2022, 0,67 M€ en AE et CP ont fait l’objet d’un rattachement au cours de l’exercice.
 
 <!-- p. 362 -->
-<!-- entete-page: 362 Prévention des risques Programme n° 181 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p362-t136 pages=362 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -14021,7 +13678,6 @@ Par ailleurs, dans le cadre de l’action 9, un mouvement de fongibilité asym�
 <!-- /tableau -->
 
 <!-- p. 363 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Prévention des risques Programme n° 181 363 -->
 
 La totalité des emplois et des dépenses de personnel de l’action 09 du programme 181 «  Prévention des risques » concerne l’Autorité de sûreté nucléaire (ASN). La consommation du plafond d’emplois au titre de 2022 s’établit à 444 ETPT (moyenne annuelle), soit 1 ETPT en deçà du plafond des autorisations d’emplois prévu en loi de finances initiale (445 ETPT).
 
@@ -14066,7 +13722,6 @@ Les flux de sorties et d’entrées, respectivement 44 et 51 ETP, concernent pr
 <!-- /tableau -->
 
 <!-- p. 364 -->
-<!-- entete-page: 364 Prévention des risques Programme n° 181 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p364-t127 pages=364 -->
 - **Unité** : (en ETP)
@@ -14119,7 +13774,6 @@ Les activités de l’ASN ne permettent pas d’accueillir des apprentis.
 (2) congé de longue durée (CLD), congé de fin d’activité (CFA)
 
 <!-- p. 365 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Prévention des risques Programme n° 181 365 -->
 
 L’ASN prend en charge, en termes de ressources humaines, la gestion de premier niveau  (affectations, régime de travail, gestion des absences, formation, etc.) de l’ensemble de son personnel. La gestion sur le plan réglementaire (avancements, mobilités, etc.) est assurée par les gestionnaires des corps des ministères d’origine des personnels considérés. Il en est de même pour le suivi de la paie et de l’ensemble des actes associés  (maladie, accidents de travail, etc.) qui sont assurés par les services du ministère de l’Économie, des finances et de la souveraineté industrielle et numérique dans le cadre d’une délégation de gestion.
 
@@ -14156,7 +13810,6 @@ Le financement de ces mesures, non prévues en LFI, a nécessité en gestion le 
 S’agissant des prestations sociales et allocations diverses, le montant de 189 064 € prend en compte le versement de diverses prestations dont notamment les remboursements forfaitaires de transports (100 000 €), l’allocation aux enfants handicapés (11 000 €) ou l’allocation de retour à l’emploi (18 000 €).
 
 <!-- p. 366 -->
-<!-- entete-page: 366 Prévention des risques Programme n° 181 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p366-t175 pages=366 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -14202,7 +13855,6 @@ La dépense annuelle relative au CAS « Pensions » est passée de 9,9 M€ e
 Par ailleurs, l’ASN a mis en œuvre une mesure de fongibilité asymétrique en 2022 à hauteur de 7,7  M€ afin de permettre le remboursement des personnels mis à disposition.
 
 <!-- p. 367 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Prévention des risques Programme n° 181 367 -->
 
 <!-- tableau id=p367-t136 pages=367 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -14243,7 +13895,6 @@ Par ailleurs, pour assurer la restauration collective de l’ensemble de ses per
 Enfin, l’ASN assure les prestations de surveillance médicale (220 040 €) pour ses agents (surveillance médicale pour les agents exposés aux rayonnements ionisants et médecine de prévention pour les agents du siège). Ces prestations concernent tous les agents en poste à l’ASN (fonctionnaires, contractuels et agents mis à disposition).
 
 <!-- p. 368 -->
-<!-- entete-page: 368 Prévention des risques Programme n° 181 Justification au premier euro PLR 2022 -->
 
 ### Dépenses pluriannuelles
 
@@ -14277,7 +13928,6 @@ En ce qui concerne les CPER 2015-2020 de l’ADEME, le cumul des engagements sur
 En ce qui concerne les CPER 2021-2027 de l’ADEME, le montant contractualisé global est prévu à hauteur de 870  M€. A ce jour, tous les CPER 2021-2027 ont été signés hormis dans les régions suivantes  : Corse, Nouvelle Aquitaine et Normandie. De premiers engagements réalisés par l’ADEME dans ces régions seront cependant rattachés a posteriori aux CPER 2021-2027 et sont donc comptabilisés dans l’état d’avancement. A ce jour, 193 M€ d’AE ont été engagés, correspondant à un taux d’exécution de 22 % des crédits contractualisés. En matière de crédits de paiements, le taux d’exécution à fin 2022 atteint 18 % des AE engagés.
 
 <!-- p. 369 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Prévention des risques Programme n° 181 369 -->
 
 ##### CONTRATS DE CONVERGENCE ET DE TRANSFORMATION (CCT)
 
@@ -14313,12 +13963,10 @@ Les crédits du FPRNM contribuent également au financement des contrats de conv
 L’élaboration des projets financés au titre des CCT 2019-2022 concerne essentiellement des études et des travaux de prévention des inondations, dont les actions contractualisées au titre de programmes d’actions de prévention des inondations, ainsi que la prévention du risque sismique aux Antilles. Ces opérations nécessitent une phase d’études importante et la mobilisation de plusieurs partenaires financiers.
 
 <!-- p. 370 -->
-<!-- entete-page: 370 Prévention des risques Programme n° 181 Justification au premier euro PLR 2022 -->
 
 Pour l’ADEME, tous les contrats de convergence et de transformation donneront lieu à un avenant de prolongation d’un an sur 2023, en cours de négociation. L’actualisation – en intégrant l’année 2023 – du montant contractualisé global devrait s’élever à 63 M€. Les engagements 2022 de l’ADEME s’élèvent à 9,7 M€ et aboutissent à un taux d’exécution de 88 % de la contractualisation prévisionnelle 2019-2023 en en intégrant les AE initialement contractualisées dans le CCT Guyane et fléchées vers le PITE Guyane. À fin 2022, le cumul des engagements atteint 56  M€. Près de 60 % des engagements concernent le fonds économie circulaire, suivi des approches territoriales (environ 13  % des AE) et du bâtiment (environ 6 % des AE). En matière de crédits de paiement, le taux d’exécution à fin 2022 est de 31 % avec des engagements à couvrir jusqu’en 2027.
 
 <!-- p. 371 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Prévention des risques Programme n° 181 371 -->
 
 <!-- tableau id=p371-t164 pages=371 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -14352,7 +14000,6 @@ Pour l’ADEME, tous les contrats de convergence et de transformation donneront 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 372 -->
-<!-- entete-page: 372 Prévention des risques Programme n° 181 Justification au premier euro PLR 2022 -->
 
 Fin 2022, les engagements non couverts par des paiements s’élèvent à 802 M€. Leur diminution par rapport au précédent constat à fin 2021 (814 M€) traduit notamment :
 
@@ -14363,7 +14010,6 @@ Fin 2022, les engagements non couverts par des paiements s’élèvent à 802 M
 Hors FPRNM et hors bail ASN, les restes à payer du programme à fin 2022 s’établissent à 174 M€. Ce résultat, en diminution par rapport à celui constaté à fin 2021 (178 M€), traduit la mobilisation des services pour poursuivre la clôture des engagements antérieurs dont les opérations sont terminées.
 
 <!-- p. 373 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Prévention des risques Programme n° 181 373 -->
 
 ### Justification par action
 
@@ -14404,7 +14050,6 @@ En application de l’article L.541-10-2-1 du code de l’environnement, l’art
 <!-- /tableau -->
 
 <!-- p. 374 -->
-<!-- entete-page: 374 Prévention des risques Programme n° 181 Justification au premier euro PLR 2022 -->
 
 DÉPENSES DE FONCTIONNEMENT
 
@@ -14445,7 +14090,6 @@ Pour le Haut conseil des biotechnologies dont les crédits de fonctionnement ont
 Des crédits du programme ont également été mobilisés pour les frais de fonctionnement du Pôle National des Transferts Transfrontaliers des Déchets (PNTTD) que la DREAL Grand Est prend en charge.
 
 <!-- p. 375 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Prévention des risques Programme n° 181 375 -->
 
 ##### Risques technologiques
 
@@ -14485,7 +14129,6 @@ La loi du 28 juin 2006 confie à l’Agence nationale pour la gestion des déche
 <!-- /tableau -->
 
 <!-- p. 376 -->
-<!-- entete-page: 376 Prévention des risques Programme n° 181 Justification au premier euro PLR 2022 -->
 
 Initialement programmés en fonctionnement courant, les crédits consommés en titre 5 s’inscrivent en grande partie dans le cadre de la refonte du système d’information de l’inspection des installations classées (GUNenv) et de son intégration dans un portail unique regroupant tous les systèmes d’informations concernant les installations classées.
 
@@ -14530,7 +14173,6 @@ L’écart constaté entre la LFI et son exécution s’explique notamment par l
 Les derniers PPRT restant à approuver nécessitent des études techniques et économiques complexes. Plusieurs options de réduction du risque à la source peuvent être examinées par l’exploitant (mesures supplémentaires) et sont dimensionnantes pour les mesures d’urbanisation qui seront prescrites par le PPRT.
 
 <!-- p. 377 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Prévention des risques Programme n° 181 377 -->
 
 Les principales dépenses ainsi réalisées en 2022 au titre des mesures supplémentaires faisant l’objet d’un cofinancement par l’État concernent la plate-forme de Fos-sur-Mer en région Provence-Alpes-Côte d’Azur, la vallée de la chimie en Auvergne-Rhône-Alpes ainsi que le site de Saint-Pierre des Corps en Centre-Val de Loire.
 
@@ -14581,7 +14223,6 @@ Après le retraitement des retraits d’engagements antérieurs, le total réel 
 <!-- /tableau -->
 
 <!-- p. 378 -->
-<!-- entete-page: 378 Prévention des risques Programme n° 181 Justification au premier euro PLR 2022 -->
 
 ##### Santé - Environnement et économie circulaire
 
@@ -14602,7 +14243,6 @@ D’autres subventions ont été versées en soutien aux initiatives internation
 L’exécution de la LFI 2022 correspond notamment aux subventions des secrétariats permanents pour la prévention des pollutions industrielles (SPPPI) destinés à favoriser la concertation autour des sites à risque, aux commissions de suivi de sites (CSS), ainsi qu’aux subventions des associations jouant un rôle dans la diffusion et l’appropriation de la culture du risque telle que l’AFNOR (association de normalisation), le CITEPA (centre interprofessionnel technique d’études de la pollution atmosphérique), l’association AMARIS (association nationale des collectivités pour la maîtrise des risques technologiques majeurs) ou les associations environnementales intervenant dans le domaine des risques technologiques (Robin des Bois...).
 
 <!-- p. 379 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Prévention des risques Programme n° 181 379 -->
 
 <!-- tableau id=p379-t161 pages=379 -->
 - **Titre** : ACTION 09 – Contrôle de la sûreté nucléaire et de la radioprotection
@@ -14648,7 +14288,6 @@ Le solde des CP de la LFI non consommés par l’action 09 (705 k€) a été r
 <!-- /tableau -->
 
 <!-- p. 380 -->
-<!-- entete-page: 380 Prévention des risques Programme n° 181 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p380-t140 pages=380 -->
 - **Titre** : DÉPENSES DE FONCTIONNEMENT
@@ -14698,7 +14337,6 @@ A ce titre, les principaux postes de dépenses ont permis de financer en 2022 no
 - des événements institutionnels (conférence des CLI) ;
 
 <!-- p. 381 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Prévention des risques Programme n° 181 381 -->
 
 - la documentation (médiathèque, infographie…), les guides, les abonnements et la veille médiatique ;
 
@@ -14749,7 +14387,6 @@ Les crédits consommés au titre du fonctionnement opérationnel des services de
 - les prestations et achats divers (équipements de protection individuelle, fournitures, dosimètres).
 
 <!-- p. 382 -->
-<!-- entete-page: 382 Prévention des risques Programme n° 181 Justification au premier euro PLR 2022 -->
 
 Une partie des dépenses de fonctionnement de l’ASN s’impute sur le programme 218 «  conduite et pilotage des politiques économiques et financières ». Ce financement est assuré par un transfert de crédits intervenant chaque année du programme 181 vers le programme 218. Le montant du transfert a été de 1,2 M€ en AE et CP en 2022.
 
@@ -14793,7 +14430,6 @@ Ainsi, le montant total des subventions versées en 2022 s’établit à 1,46 M
 Après le retraitement des retraits d’engagements antérieurs, le total net des dépenses réalisées en 2022 sur l’action 10 du programme s’élève à 39 732 588 € en AE et 36 851 664 € en CP.
 
 <!-- p. 383 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Prévention des risques Programme n° 181 383 -->
 
 Aucun crédit du FEDER 23-1-1-00185 n’a été rattaché au programme au cours de l’exercice malgré une prévision de 159,2 k€ en LFI 2022.
 
@@ -14838,7 +14474,6 @@ Après le retraitement des retraits d’engagements antérieurs (REJB et recycla
 <!-- /tableau -->
 
 <!-- p. 384 -->
-<!-- entete-page: 384 Prévention des risques Programme n° 181 Justification au premier euro PLR 2022 -->
 
 En ce qui concerne la prévention des risques naturels, les crédits ont principalement contribué au développement de la base de gestion assistée des procédures administratives relatives aux risques (GASPAR), à plusieurs études de connaissances sur les risques terrestres, ainsi qu’à l’organisation de formations métiers.
 
@@ -14876,7 +14511,6 @@ La DGPR s’est appuyée sur un réseau d’opérateurs dont les interventions s
 S’y ajoutent notamment deux décisions attributives de SCSP complémentaires, l’une de 110 k€ en AE et CP au bénéfice du BRGM pour des actions dans le domaine des risques naturels, l’autre de 872 k€ en AE/CP au bénéfice de Météo-France en soutien au financement des coûts de fonctionnement associés à la mise en place et à l’exploitation des réseaux d’observations (radars, houlographes, pluviomètres du réseau d’observation au sol Salamandre).
 
 <!-- p. 385 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Prévention des risques Programme n° 181 385 -->
 
 DÉPENSES D’INVESTISSEMENT
 
@@ -14917,7 +14551,6 @@ TRANSFERTS AUX ENTREPRISES
 Les principales dépenses ont été consacrées au financement de travaux de sécurisation des barrages domaniaux de Saint-Cricq et de Bouillac en Occitanie. Elles concourent également à l’appui du BRGM auprès des services déconcentrés pour la réalisation de retour d’expérience ou diagnostics post-événements et au financement de travaux identifiés par ces diagnostics..
 
 <!-- p. 386 -->
-<!-- entete-page: 386 Prévention des risques Programme n° 181 Justification au premier euro PLR 2022 -->
 
 Les crédits ont également contribué à des opérations de réduction de la vulnérabilité des exploitations agricoles contre le risque inondation dans le cadre du Plan Rhône.
 
@@ -14964,7 +14597,6 @@ Les subventions versées en 2022 aux associations, établissements publics et or
 - l’acquisition de connaissances sur l’aléa sismique à Mayotte et la surveillance du risque volcanique aux Antilles et à la Réunion (au travers d’acteurs comme l’AFPS, ou le CNRS…).
 
 <!-- p. 387 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Prévention des risques Programme n° 181 387 -->
 
 En ce qui concerne la prévention des risques hydrauliques, les subventions versées à Météo-France s’inscrivent dans le cadre d’une nouvelle convention cadre 2022-2026 et du solde de la convention antérieure.
 
@@ -15005,7 +14637,6 @@ Après le retraitement des retraits d’engagements antérieurs, le total net de
 Les crédits non consommés sur l’action 11 ont fait l’objet de redéploiements en gestion afin de couvrir des dépenses des actions 01 et 10 du programme.
 
 <!-- p. 388 -->
-<!-- entete-page: 388 Prévention des risques Programme n° 181 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p388-t152 pages=388 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -15047,7 +14678,6 @@ Les conventions antérieures à 2022 ont donné lieu au paiement de 4,7  M€, 
 Par ailleurs, les dépenses 2022 comprennent le versement d’indemnisations pour compenser la moins-value de biens immobiliers à la suite de dommages miniers, dont l’exploitant est disparu ou défaillant (principalement Charbonnages de France), ainsi que des frais d’expertise et d’avocat en lien avec des contentieux miniers.
 
 <!-- p. 389 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Prévention des risques Programme n° 181 389 -->
 
 <!-- tableau id=p389-t140 pages=389 -->
 - **Titre** : SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
@@ -15087,7 +14717,6 @@ La LFI 2022 prévoyait 1,5 M€ AE/CP pour l’indemnisation de victimes de dom
 Acteur essentiel de la transition énergétique et environnementale, l’ADEME participe à la mise en œuvre des politiques publiques dans les domaines de l’environnement, de l’énergie et du développement durable. Afin de leur permettre de progresser dans leur démarche environnementale, l’Agence met à la disposition des entreprises, des collectivités locales, des pouvoirs publics et du grand public, ses capacités d’expertise et de conseil. Elle aide en outre au financement de projets de recherche, d’études et d’investissements en matière de gestion et de valorisation des déchets, de préservation des sols, d’efficacité énergétique, d’énergies renouvelables, de qualité de l’air, de mobilité, d’atténuation du changement climatique et d’adaptation à ses effets.
 
 <!-- p. 390 -->
-<!-- entete-page: 390 Prévention des risques Programme n° 181 Justification au premier euro PLR 2022 -->
 
 Dans le cadre de la programmation pluriannuelle de l’énergie, de la loi relative à l’énergie et au climat du 8  novembre 2019 ainsi que de la loi du 10 février 2020 relative à la lutte contre le gaspillage et à l’économie circulaire, l’ADEME poursuit et amplifie la réalisation des objectifs de la loi relative à la transition énergétique pour la croissance verte, du plan climat et de la feuille de route économie circulaire auxquels ses actions contribuent et qui nécessitent des soutiens financiers pour déclencher des modifications sociales et économiques, notamment au travers du fonds chaleur ou du fonds économie circulaire. Ce financement permet également à l’Agence de garantir les interventions pour la mise en sécurité des sites et sols pollués à responsable défaillant, et de réaliser sa montée en puissance sur les nouveaux fonds d’intervention (mobilité, hydrogène).
 
@@ -15119,7 +14748,6 @@ Le montant de la dotation de l’État du P181 s’est établi à 589 M€ cont
 En 2022, l’opérateur a également bénéficié du versement de 40 k€ en AE et CP par le programme 181, en provenance d’un transfert du programme 352 « Innovation et transformation numériques » pour le financement de la prolongation des contrats de deux entrepreneurs d’intérêt général sur le défi « BatID ».
 
 <!-- p. 391 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Prévention des risques Programme n° 181 391 -->
 
 Le niveau de financement de l’ADEME depuis 2018 a permis de doter l’établissement des crédits nécessaires pour honorer ses engagements passés et les paiements associés à réaliser.
 
@@ -15161,7 +14789,6 @@ L’exercice 2022 a été la deuxième année de mise en œuvre du 5ème contra
 Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du rapport annuel de performances pour l’INERIS.
 
 <!-- p. 392 -->
-<!-- entete-page: 392 Prévention des risques Programme n° 181 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p392-t178 pages=392 -->
 - **Titre** : ACTION 14 – Fonds de prévention des risques naturels majeurs
@@ -15194,7 +14821,6 @@ La sous-action 02 « Plan séisme Antilles » porte notamment le financement d
 Pour la sous-action 03 « mesures individuelles réduction vulnérabilité (hors plan d’action) (dont acquisitions de biens et expropriations) », l’opération la plus significative est la convention avec l’EPF (établissement public foncier) PACA pour les acquisitions amiables et expropriations des habitations ayant subi la tempête Alex d’octobre 2020 dans les Alpes-Maritimes (60 M€ AE en 2021) avec notamment, en 2022, 27,8 M€ de CP. En autorisations d’engagement, le FPRNM a notamment subventionné une opération d’acquisitions amiables de biens menacés par des risques naturels majeurs pour 1,4 M€.
 
 <!-- p. 393 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Prévention des risques Programme n° 181 393 -->
 
 La sous-action 04 « Connaissance et évaluation des risques naturels (hors plans d’action) » a été mobilisée pour le financement des actions d’informations préventives sur les risques comme les campagnes de sensibilisation du grand public sur les pluies et inondations, les incendies de forêt et de végétation, pour l’édition 2022 des Assises nationales des risques naturels, pour le financement du programme d’actions du Réseau de surveillance volcanologique et sismologique de Mayotte (REVOSIMA) ainsi que pour la préparation et l’élaboration des plans de prévention des risques naturels.
 
@@ -15238,7 +14864,6 @@ Les crédits de fonctionnement, fortement mobilisés en 2022 sur l’action 14 
 Ces crédits ont ainsi financé des actions d’information préventive sur les risques majeurs telles que les campagnes de sensibilisation « pluies-inondations » ainsi que sur les incendies de forêt. Ils ont également contribué à la préparation et l’élaboration de plans de préventions de risques ainsi qu’à la caractérisation de risques naturels tels que les aléas de mouvements de terrain.
 
 <!-- p. 394 -->
-<!-- entete-page: 394 Prévention des risques Programme n° 181 Justification au premier euro PLR 2022 -->
 
 ##### Opérations de prévention du risque sismique pour les immeubles domaniaux utiles à la gestion de crise
 
@@ -15286,7 +14911,6 @@ DÉPENSES POUR IMMOBILISATIONS CORPORELLES
 Le poste principal des dépenses d’investissement réalisées en 2022 sur l’action 14 du programme, s’inscrit dans le cadre de marchés de travaux de confortement parasismique, de réhabilitation de bâtiments existants ou de construction d’extensions au titre du Plan Séisme Antilles (PSA), en Martinique, mais aussi en Guadeloupe dont le principal bénéficiaire concerne le palais d’Orléans, siège de sa préfecture.
 
 <!-- p. 395 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Prévention des risques Programme n° 181 395 -->
 
 ##### Acquisitions et expropriations de biens et relogement portés par l’État
 
@@ -15331,7 +14955,6 @@ Les transferts aux entreprises ont contribué en 2022 au financement des mesures
 Le FPRNM contribue au financement de nombreuses opérations visant une meilleure connaissance des risques naturels, notamment les études nécessaires à l’acquisition de ces connaissances qui sont des données indispensables comme première étape de mise en œuvre de toute politique de prévention. Cet état des lieux est ensuite partagé avec l’ensemble des parties prenantes.
 
 <!-- p. 396 -->
-<!-- entete-page: 396 Prévention des risques Programme n° 181 Justification au premier euro PLR 2022 -->
 
 ##### Prévention du risque sismique
 
@@ -15352,7 +14975,6 @@ TRANSFERTS AUX AUTRES COLLECTIVITÉS
 En fonction du statut des organismes bénéficiaires, les crédits du FPRNM ont également financé des transferts aux autres collectivités, plus particulièrement pour des actions de connaissances des risques naturels et d’information préventive, notamment via des associations spécialisées dans la prévention des catastrophes, dans le but de développer la culture du risque. Ces crédits ont aussi permis de financer le programme pluriannuel «  programme national Lidar Haute Densité (HD) » afin d’obtenir une couverture complète du territoire national en données 3D qui permettront ensuite de mieux modéliser les phénomènes.
 
 <!-- p. 397 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Prévention des risques Programme n° 181 397 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -15433,14 +15055,12 @@ En fonction du statut des organismes bénéficiaires, les crédits du FPRNM ont 
 <!-- /tableau -->
 
 <!-- p. 398 -->
-<!-- entete-page: 398 Prévention des risques Programme n° 181 Justification au premier euro PLR 2022 -->
 
 La définition et la mise en œuvre de la politique de l’État en matière de prévention des risques naturels, technologiques et miniers font appel au concours de nombreux opérateurs – établissements publics administratifs, industriels et commerciaux, ou à caractère scientifique, groupements publics, associations, etc. – qui bénéficient, au titre de leurs missions de recherche, d’expertise, de contrôle ou encore de prévention, d’un financement du programme 181 « Prévention des risques ». Le programme porte en particulier le financement de l’Agence de l’environnement et de la maîtrise de l’énergie, dont il constitue l’essentiel des ressources.
 
 Les subventions pour charges de service public et transferts versés en 2022 aux opérateurs du programme sont présentés dans la JPE de chacune des actions concernées du programme.
 
 <!-- p. 399 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Prévention des risques Programme n° 181 399 -->
 
 Sur l’action 1 du programme, les subventions versées à l’Agence nationale de sécurité sanitaire de l’alimentation, de l’environnement et du travail (ANSES) ont été supérieures aux prévisions de la LFI afin de contribuer au financement du programme national de recherche en environnement santé travail (PNR EST) et de l’élaboration de la 3 e étude de l’alimentation totale (EAT3).
 
@@ -15469,7 +15089,6 @@ Les transferts alloués en 2022 aux autres opérateurs qui ne relèvent pas du 
 L’appui du CEREMA aux budgets opérationnels de programme (BOP) déconcentrés a également donné lieu au versement de subventions : en région Bourgogne Franche-Comté dans le cadre du plan régional santé environnement (PRSE4) et à la Réunion pour l’élaboration du diagnostic de la santé environnementale des habitants.
 
 <!-- p. 400 -->
-<!-- entete-page: 400 Prévention des risques Programme n° 181 Justification au premier euro PLR 2022 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -15513,7 +15132,6 @@ L’appui du CEREMA aux budgets opérationnels de programme (BOP) déconcentrés
 Pour l’ADEME, en 2022, la poursuite du portage du plan de relance dans ses domaines d’intervention a été complétée par le portage de France 2030 qui a prévu la création de 65 postes correspondant à 42 ETPT et reposant sur une estimation à pourvoir l’essentiel desdits postes au premier semestre 2022. Compte tenu des délais de recrutement et des périodes de préavis, cela a conduit à une exécution en ETPT 2022 de 905,6 ETPT et une réalisation de 938,7 en ETP à fin 2022. Pour l’INERIS, le plafond d’emplois en 2022 a été légèrement sous-exécuté essentiellement en raison des difficultés de recrutement, notamment sur des profils techniques aux compétences rares. Aussi, pour tenir compte des aléas de recrutement, et bénéficiant d’une augmentation du plafond d’emploi en 2023 de 2  ETPT, l’Institut a anticipé et lancé dès le début du troisième trimestre 2022 le plan de recrutement 2023.
 
 <!-- p. 401 -->
-<!-- entete-page: PLR 2022 Opérateurs Prévention des risques Programme n° 181 401 -->
 
 ## Opérateurs
 
@@ -15540,7 +15158,6 @@ La contractualisation des projets a été réalisée au sein de l’outil de ges
 D’un point de vue performance, sur les 21 indicateurs du contrat d’objectif et de performance (COP) pour la période 2020-2023, les cibles ont été atteintes pour 18 d’entre eux, 2 indicateurs présentent un résultat proche de la cible et 2 indicateurs n’ont pas été atteints.
 
 <!-- p. 402 -->
-<!-- entete-page: 402 Prévention des risques Programme n° 181 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p402-t149 pages=402 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -15589,7 +15206,6 @@ D’un point de vue performance, sur les 21 indicateurs du contrat d’objectif 
 <!-- /tableau -->
 
 <!-- p. 403 -->
-<!-- entete-page: PLR 2022 Opérateurs Prévention des risques Programme n° 181 403 -->
 
 L’ADEME a perçu 894 M€ de recettes en 2022 et reste très majoritairement financée pour ses opérations non-préfléchées par des dotations de l’État (95 %), perçues sous la forme d’une subvention pour charges de service public au titre du programme 181 « Prévention des risques » pour 577 M€. Concernant cette SCSP, l’écart entre la prévision et la réalisation correspond à la mise en réserve.
 
@@ -15626,7 +15242,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 404 -->
-<!-- entete-page: 404 Prévention des risques Programme n° 181 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p404-t141 pages=404 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -15679,7 +15294,6 @@ Parallèlement aux dotations, les reprises de provisions s’élèvent à 19,4 
 <!-- /tableau -->
 
 <!-- p. 405 -->
-<!-- entete-page: PLR 2022 Opérateurs Prévention des risques Programme n° 181 405 -->
 
 <!-- tableau id=p405-t130 pages=405 -->
 - **Unité** : (en milliers d'euros)
@@ -15758,7 +15372,6 @@ Parallèlement aux dotations, les reprises de provisions s’élèvent à 19,4 
 <!-- /tableau -->
 
 <!-- p. 406 -->
-<!-- entete-page: 406 Prévention des risques Programme n° 181 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p406-t402 pages=406 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -15800,7 +15413,6 @@ Parallèlement aux dotations, les reprises de provisions s’élèvent à 19,4 
 L’ADEME a perçu 894 M€ de recettes en 2022 et reste très majoritairement financée par des dotations de l’État (95 %), perçues sous la forme d’une subvention pour charges de service public au titre du programme 181 «  Prévention des risques » pour 577 M€.
 
 <!-- p. 407 -->
-<!-- entete-page: PLR 2022 Opérateurs Prévention des risques Programme n° 181 407 -->
 
 A cela, s’ajoutent les versements pour 254 M€ au titre des programmes 362 « Écologie » et 364 « Cohésion » du plan de relance enregistrés en recette fléchée, mais également 16 M€ pour les actions « Destination France » au titre des programmes 203 « infrastructure et services de transports », 159 « expertise, information géographique et météorologie » et 181 « Prévention des risques ».
 
@@ -15837,7 +15449,6 @@ Enfin, les dépenses liées à la mise en sécurité des sites pollués à respo
 Sur l’enveloppe d’intervention, le rythme de paiement a été marqué par l’activité en année pleine du centre de paiement des aides mis en place en 2021, professionnalisant cette activité.
 
 <!-- p. 408 -->
-<!-- entete-page: 408 Prévention des risques Programme n° 181 Opérateurs PLR 2022 -->
 
 Par programme budgétaire, les réalisations notables sont les suivantes :
 
@@ -15870,7 +15481,6 @@ S’agissant des dépenses réalisées par l’ADEME et financées par des resso
 Le solde budgétaire traduit l’écart entre les décaissements des dépenses et les encaissements des recettes. Il est plus élevé que prévu en raison des moindres dépenses d’intervention sur le plan de relance notamment et des recettes plus élevées sur ce programme également. Le solde budgétaire du budget principal est un excédent de 46,747  M€ et le solde budgétaire du budget annexe un déficit de 8,816 M€.
 
 <!-- p. 409 -->
-<!-- entete-page: PLR 2022 Opérateurs Prévention des risques Programme n° 181 409 -->
 
 <!-- tableau id=p409-t161 pages=409 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -15907,7 +15517,6 @@ Le groupement d’intérêt public « GEODERIS » a été créé en 2001 et a 
 Déchets de l’industrie extractive  : Dans la continuité de l’inventaire des déchets miniers issus de l’industrie extractive en application de l’article 20 de la directive européenne 2006/21/CE (inventaire dit « DDIE ») achevé en 2012, ont été lancées, en 2022, 3 nouvelles études environnementales et sanitaires (Puy-les-Vignes (87), Vallauria (06) et Borie-Chambonnet (43)).
 
 <!-- p. 410 -->
-<!-- entete-page: 410 Prévention des risques Programme n° 181 Opérateurs PLR 2022 -->
 
 GEODERIS a poursuivi son appui aux directions régionales de l’environnement, de l’aménagement et du logement (DREAL) pour l’intégration des données environnementales issues des études DDIE dans l’outil relatif aux secteurs d’information sur les sols (SIS).
 
@@ -15929,7 +15538,6 @@ Inventaire des Risques Miniers (IRM)  : GEODERIS réalise, selon les régions, 
 L’écart entre la prévision et la réalisation correspond à la mise en réserve.
 
 <!-- p. 411 -->
-<!-- entete-page: PLR 2022 Opérateurs Prévention des risques Programme n° 181 411 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -15983,7 +15591,6 @@ L’écart entre le montant indiqué de SCSP reçu et celui figurant dans le com
 <!-- /tableau -->
 
 <!-- p. 412 -->
-<!-- entete-page: 412 Prévention des risques Programme n° 181 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p412-t162 pages=412 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -16030,7 +15637,6 @@ L’Ineris est un établissement public à caractère industriel et commercial (
 L’Ineris apporte une expertise forte et indépendante en appui aux politiques publiques de prévention des risques, alimentée par ses connaissances de pointe issues de la recherche, et son expertise de terrain issue de son activité de service aux entreprises. Ses missions d’appui aux politiques publiques sont menées, pour l’essentiel, en tant qu’opérateur de l'État du programme « prévention des risques » du ministère de la Transition écologique. Sa participation au LCSQA relève du programme « énergie, climat et après-mine ».
 
 <!-- p. 413 -->
-<!-- entete-page: PLR 2022 Opérateurs Prévention des risques Programme n° 181 413 -->
 
 En cohérence avec la mise en œuvre de son contrat d’objectifs et de performance (COP) 2021-2025, et les priorités d’action des pouvoirs publics, une refonte des programmes d’appui a été menée en 2021 afin d’organiser et de faciliter le pilotage stratégique et la lisibilité des activités.
 
@@ -16074,7 +15680,6 @@ En cohérence avec la mise en œuvre de son contrat d’objectifs et de performa
 <!-- /tableau -->
 
 <!-- p. 414 -->
-<!-- entete-page: 414 Prévention des risques Programme n° 181 Opérateurs PLR 2022 -->
 
 L’INERIS a reçu en 2022 trois subventions pour charges de service public :
 
@@ -16111,7 +15716,6 @@ Avertissement Le compte financier de l’opérateur a été certifié par un com
 <!-- /tableau -->
 
 <!-- p. 415 -->
-<!-- entete-page: PLR 2022 Opérateurs Prévention des risques Programme n° 181 415 -->
 
 <!-- tableau id=p415-t141 pages=415 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -16156,7 +15760,6 @@ Avertissement Le compte financier de l’opérateur a été certifié par un com
 <!-- /tableau -->
 
 <!-- p. 416 -->
-<!-- entete-page: 416 Prévention des risques Programme n° 181 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p416-t130 pages=416 -->
 - **Unité** : (en milliers d'euros)
@@ -16224,7 +15827,6 @@ Avertissement Le compte financier de l’opérateur a été certifié par un com
 <!-- /tableau -->
 
 <!-- p. 417 -->
-<!-- entete-page: PLR 2022 Opérateurs Prévention des risques Programme n° 181 417 -->
 
 <!-- tableau id=p417-t237 pages=417 -->
 - **Unité** : (en milliers d'euros)
@@ -16261,7 +15863,6 @@ Les dépenses de personnel sont à 43,2 M€ AE CP. Du fait des recrutements d�
 Les dépenses de fonctionnement sont de 21,4 M€ en AE et de 19,0 M€ en CP. Des facteurs de hausse des CP sont la reprise post-pandémique des dépenses des déplacements, notamment les voyages à l’étranger, et les dépenses d’intérim, en lien avec la non-réalisation de certains recrutements.
 
 <!-- p. 418 -->
-<!-- entete-page: 418 Prévention des risques Programme n° 181 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p418-t164 pages=418 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -16289,7 +15890,6 @@ Pour l’INERIS, le plafond d’emplois en 2022 a été légèrement sous-exécu
 # PROGRAMME 174 : Énergie, climat et après-mines
 
 <!-- p. 420 -->
-<!-- entete-page: 420 Énergie, climat et après-mines Programme n° 174 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -16322,7 +15922,6 @@ Pour l’année 2022, le programme 174 a globalement réalisé ses objectifs.
 S’agissant de l’objectif n° 1 de réduction des émissions des véhicules neufs, le malus automobile et les dispositifs d’aides à l’acquisition de véhicules propres (bonus écologique et prime à la conversion) ont évolué afin de maintenir leur effet incitatif en s’adaptant tant aux évolutions du comportement à l’achat des consommateurs qu’aux évolutions techniques des constructeurs. Ces adaptations ont permis une nouvelle baisse des émissions moyennes de CO 2 des voitures particulières neuves, à 84,8 g/km NEDC (contre 89,1 g/km en 2021), qui s’inscrit dans la continuité de la très forte baisse intervenue depuis 2020.
 
 <!-- p. 421 -->
-<!-- entete-page: PLR 2022 Bilan stratégique Énergie, climat et après-mines Programme n° 174 421 -->
 
 Les résultats de l’objectif n° 2 de maîtrise de la consommation d’énergie et de développement de l’usage des énergies renouvelables sont globalement satisfaisants. Le fonds chaleur contribue dans ce cadre au développement de la chaleur renouvelable, comme le rappelle la programmation pluriannuelle de l’énergie (PPE), en finançant des projets de production de chaleur à partir de sources renouvelables (biomasse, solaire thermique, géothermie) dans un objectif de réduction de la facture énergétique et des émissions de CO2. Depuis 2009, le nombre de tonnes équivalents-pétrole (tep) par an ainsi produit correspond aux objectifs fixés pour la période. Le rapport entre le montant des aides fournies par l’Agence de l’environnement et de la maîtrise de l’énergie (ADEME) et la quantité de tep produites par des énergies renouvelables reste pour sa part stable sur le long terme, aux alentours de 4 à 5  €/MWh en moyenne sur les dix dernières années (hors fonds air et approvisionnement bois). On observe toutefois une hausse de ce taux depuis 2021 en raison de la hausse des coûts des matières premières et d’une complexité croissante des projets qui nécessitent des niveaux d’aides plus élevés.
 
@@ -16349,7 +15948,6 @@ Enfin, s’agissant de l’objectif n° 4 relatif au chèque énergie, les donn
 ##### INDICATEUR 4.1 : Taux d'usage du chèque énergie
 
 <!-- p. 422 -->
-<!-- entete-page: 422 Énergie, climat et après-mines Programme n° 174 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -16378,7 +15976,6 @@ Les émissions moyennes des voitures particulières neuves, stables autour de 12
 Ces trois dernières années ont été marquées par une forte baisse des émissions moyennes de CO 2 des voitures particulières neuves grâce d’une part, au durcissement du barème du malus, visant à maintenir son effet incitatif (baisse de son seuil de déclenchement de 5 g/km par an et relèvement de son plafond de montant de 10 000 € par an), et, d’autre part, à l’application de l’objectif européen contraignant de réduction des émissions moyennes de CO 2 des voitures particulières neuves s’appliquant aux constructeurs automobiles qui ont, combinés aux aides mises en place, entraîné notamment une forte augmentation des ventes de véhicules électrifiés.
 
 <!-- p. 423 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Énergie, climat et après-mines Programme n° 174 423 -->
 
 #### OBJECTIF
 
@@ -16422,7 +16019,6 @@ L’indicateur pour la géothermie respecte la cible fixée. On constate toutefo
 Le tableau ci-dessous illustre de façon plus globale l’évolution des aides de l’ADEME en fonction de l’énergie produite (en megawattheure). Le rapport €/MWh est ici une moyenne du coût sur une période estimée de 20 ans d’exploitation et pour l’ensemble des filières, ce qui explique la différence de montant avec l’indicateur 2.1 qui présente un taux annuel par filière. L’indicateur 2.1 ne tient compte ni des réseaux de chaleur, ni des installations de récupération de chaleur fatale. Le tableau ci-dessous présente des données toutes filières confondues.
 
 <!-- p. 424 -->
-<!-- entete-page: 424 Énergie, climat et après-mines Programme n° 174 Objectifs et indicateurs de performance PLR 2022 -->
 
 <!-- tableau id=p424-t152 pages=424 -->
 |  | Nombre d’installations | Aide ADEME (M€) | TWh/an | Rapport €/MWh (sur 20 ans) |
@@ -16461,7 +16057,6 @@ La hausse de cet indicateur traduit en partie une moindre efficience des aides d
 - le ratio concernant les projets de méthanisation en 2022 a fortement augmenté par rapport à 2021, en raison de quelques gros projets moins efficients que les années antérieures (aidés auparavant sur le Fonds Économie Circulaire), ayant un fort impact sur le ratio moyen ;
 
 <!-- p. 425 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Énergie, climat et après-mines Programme n° 174 425 -->
 
 - de nombreux projets BCIAT, particulièrement efficients, sont désormais aussi aidés par d’autres budgets que le Fonds chaleur (plan de relance, France 2030) et on constate une hausse du ratio €/MWh de ces dossiers en 2022.
 
@@ -16503,7 +16098,6 @@ L’ensemble des indicateurs mentionnés ci-dessus porte sur les émissions ayan
 Source des données : inventaire provisoire des émissions de gaz à effet de serre du 15 janvier 2023 au titre de l’année 2021  ; émissions vérifiées pour l’ESD et l’ETS mises à disposition par l’Agence Européeene de l’Environnement (EEA) ; Population Insee ; empreinte carbone issue du SDES.
 
 <!-- p. 426 -->
-<!-- entete-page: 426 Énergie, climat et après-mines Programme n° 174 Objectifs et indicateurs de performance PLR 2022 -->
 
 Mode de calcul  : la comptabilité des émissions de gaz à effet de serre est détaillée dans le rapport national d’inventaire communiqué au secrétariat de la convention cadre des Nations Unies sur le changement climatique.
 
@@ -16542,7 +16136,6 @@ Commentaires techniques
 Le chiffre de réalisation 2022 est un chiffre provisoire pour la campagne 2022 dont le déroulement est toujours en cours. Le taux de réalisatoin est supérieur de 3 % à celui du chèque énergie 2021, à date équivalente et on peut donc attendre un taux de réalisation final plus élevé pour le chèque énergie 2022.
 
 <!-- p. 427 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Énergie, climat et après-mines Programme n° 174 427 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -16551,7 +16144,6 @@ Les taux d’usage des campagnes 2020 et 2021 sont désormais stabilisés. Le ta
 S’agissant du chiffre du taux d’usage 2022 indiqué dans le tableau, il s’agit d’un résultat provisoire avec les données arrêtées au 31/12/2022. Il ne peut donc être comparé à ce stade aux données définitives pour les chèques des campagnes 2018 à 2020, dans la mesure où les chèques de la campagne 2022 peuvent être utilisés jusqu’au 31 mars 2023. Les données provisoires dessinent toutefois une nette amélioration du taux d’usage, de 3 point supérieur à celui de la campagne 2021 à la même date. L’objectif de taux d’usage pourrait ainsi être atteint pour la campagne 2022.
 
 <!-- p. 428 -->
-<!-- entete-page: 428 Énergie, climat et après-mines Programme n° 174 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -16606,7 +16198,6 @@ S’agissant du chiffre du taux d’usage 2022 indiqué dans le tableau, il s’
 <!-- /tableau -->
 
 <!-- p. 429 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Énergie, climat et après-mines Programme n° 174 429 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -16653,7 +16244,6 @@ S’agissant du chiffre du taux d’usage 2022 indiqué dans le tableau, il s’
 <!-- /tableau -->
 
 <!-- p. 430 -->
-<!-- entete-page: 430 Énergie, climat et après-mines Programme n° 174 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p430-t222 pages=430 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -16688,7 +16278,6 @@ S’agissant du chiffre du taux d’usage 2022 indiqué dans le tableau, il s’
 <!-- /tableau -->
 
 <!-- p. 431 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Énergie, climat et après-mines Programme n° 174 431 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -16730,7 +16319,6 @@ S’agissant du chiffre du taux d’usage 2022 indiqué dans le tableau, il s’
 <!-- /tableau -->
 
 <!-- p. 432 -->
-<!-- entete-page: 432 Énergie, climat et après-mines Programme n° 174 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p432-t136 pages=432 -->
 - **Titre** : DÉCRETS DE VIREMENT
@@ -16760,7 +16348,6 @@ S’agissant du chiffre du taux d’usage 2022 indiqué dans le tableau, il s’
 <!-- /tableau -->
 
 <!-- p. 433 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Énergie, climat et après-mines Programme n° 174 433 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -16815,10 +16402,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 436 -->
-<!-- entete-page: 436 Énergie, climat et après-mines Programme n° 174 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- p. 437 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Énergie, climat et après-mines Programme n° 174 437 -->
 
 <!-- tableau id=p437-t177 pages=437 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (3)
@@ -16844,7 +16429,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 438 -->
-<!-- entete-page: 438 Énergie, climat et après-mines Programme n° 174 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p438-t177 pages=438 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (3)
@@ -16859,7 +16443,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 439 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Énergie, climat et après-mines Programme n° 174 439 -->
 
 ## Justification au premier euro
 
@@ -16904,7 +16487,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 Les crédits prévus en PLF 2022 ont été modifiés à la suite d’un amendement du Gouvernement réduisant de 0,1 M€ en autorisations d’engagement et en crédits de paiement la dotation du programme 174 (amendement n° AN II-935), au titre de la mise en œuvre du plan d’économies sur les achats de l’État.
 
 <!-- p. 440 -->
-<!-- entete-page: 440 Énergie, climat et après-mines Programme n° 174 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p440-t136 pages=440 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -16919,7 +16501,6 @@ Les crédits prévus en PLF 2022 ont été modifiés à la suite d’un amendeme
 <!-- /tableau -->
 
 <!-- p. 441 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Énergie, climat et après-mines Programme n° 174 441 -->
 
 ### Dépenses pluriannuelles
 
@@ -16935,7 +16516,6 @@ Les crédits prévus en PLF 2022 ont été modifiés à la suite d’un amendeme
 <!-- /tableau -->
 
 <!-- p. 442 -->
-<!-- entete-page: 442 Énergie, climat et après-mines Programme n° 174 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p442-t164 pages=442 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -16969,7 +16549,6 @@ Les crédits prévus en PLF 2022 ont été modifiés à la suite d’un amendeme
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 443 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Énergie, climat et après-mines Programme n° 174 443 -->
 
 Le montant total estimé de 1 773 151 266 € de CP 2023 qui serviront à couvrir des engagements de 2022 et d’années antérieures comprend :
 
@@ -16990,7 +16569,6 @@ Le montant total estimé de 1 773 151 266 € de CP 2023 qui serviront à co
 - 0,16 M€ de frais de gestion restants sur la mesure carburant.
 
 <!-- p. 444 -->
-<!-- entete-page: 444 Énergie, climat et après-mines Programme n° 174 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -17030,7 +16608,6 @@ Les principaux postes de dépenses sont les suivants :
 Ces dépenses concernent principalement (pour 64,7 M€ en AE et 32 M€ en CP) les études préalables à l’implantation des éoliennes en mer. Elles enregistrent une très forte augmentation par rapport à 2021 et ont dépassé en 2022 en AE le montant prévisionnel de crédits alloués en loi de finance initiale. Cette hausse s’explique par la nécessité de disposer des études techniques dites de « dérisquages » des sites de projets éolien en mer en amont des procédures de désignation des lauréats aux appels d’offre et par la réalisation des états initiaux de l’environnement sur ces même zones. Ces études sont conduites par l’État suite à la loi ESSOC du 10 Août 2018 et permettent une accélération du calendrier de réalisation des projets ainsi qu’une optimisation de leur coût. En 2022, ont été ainsi lancées ou poursuivies les études techniques et environnementales pour les AO4 et AO8 (1GW et 1,5 GW d’éolien posé en centre Manche), AO5 et son extension future (750 MW d’éolien flottant au sud de la Bretagne), AO6 et ses extensions futures (2x750 MW d’éolien flottant en Méditerranée), AO7 et son extension future (2 GW d’éolien en mer en sud Atlantique).
 
 <!-- p. 445 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Énergie, climat et après-mines Programme n° 174 445 -->
 
 Par ailleurs, l’année 2022 correspond à la première année de mise en œuvre de l’Observatoire éolien en mer annoncé par le Premier ministre en 2021 et au lancement des premières études environnementales associées.
 
@@ -17077,7 +16654,6 @@ Les dépenses 2022 s’élèvent à 3,6 M€, soit un montant supérieur à la 
 - Le traitement du désentreposage des terres Bayard, en vue d’un stockage sur le centre industriel de regroupement, d’entreposage et de stockage (CIRES), a été arrêté début 2022 suite à la découverte d’amiante. Un avenant financier a été signé avec le titulaire du marché afin de prendre en compte les spécificités de traitement. Les procédures et modes opératoires ont été revus en conséquence et le chantier a repris début 2023. L’élaboration de l’édition 2022 de l’inventaire national des matières et déchets radioactifs prévu à l’article L. 542-12 du code de l’environnement (660 k€).
 
 <!-- p. 446 -->
-<!-- entete-page: 446 Énergie, climat et après-mines Programme n° 174 Justification au premier euro PLR 2022 -->
 
 - La collecte et la prise en charge aidée d’objets radioactifs (257 k€), hors filière électronucléaire, tels que les minéraux, les sels radioactifs naturels (radium, thorium), les objets au radium et les paratonnerres. Conformément à la doctrine validée par la commission nationale des aides dans le domaine radioactif (CNAR), sont éligibles à cette prise en charge les particuliers, les services de secours ainsi que dans certains cas les communes, les établissements hospitaliers et les établissements d’enseignement primaire et secondaire ;
 
@@ -17116,7 +16692,6 @@ Les autres dépenses de transferts aux entreprises correspondent à l’engageme
 Le total des dépenses de transferts aux entreprises détaillé ci-dessous présente une différence avec le tableau des éléments de la dépense par nature. Cette différence provient d’un retrait d’engagement.
 
 <!-- p. 447 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Énergie, climat et après-mines Programme n° 174 447 -->
 
 ##### Revitalisation des territoires en reconversion énergétique (306 784 € EN AE ; 536 248 € EN CP)
 
@@ -17156,7 +16731,6 @@ Ces dépenses, en 2022, correspondent principalement à des travaux de structura
 <!-- /tableau -->
 
 <!-- p. 448 -->
-<!-- entete-page: 448 Énergie, climat et après-mines Programme n° 174 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p448-t152 pages=448 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -17188,7 +16762,6 @@ La loi du 17 août 2015 relative à la transition énergétique pour la croissan
 En 2022, environ 5,8 millions de ménages ont bénéficié du chèque énergie. Un montant de 828,1 M€ a été engagé pour les chèques à destination des particuliers. 14,5 M€ de chèques ont été engagés et payés au titre du financement de l’aide spécifique aux résidences sociales (55 000 logements accompagnés). Des engagements supplémentaires en lois de finances rectificatives ont par ailleurs été prévus et effectués, dans un contexte de forte hausse des prix de l’énergie, avec la mise en place d’une campagne exceptionnelle du chèque énergie à la fin de l’année 2022 pour un montant de 1 779,2 M€ en AE, d’un chèque « énergie fioul » (225,3 M€) et d’un chèque « énergie bois » (224,2 M€).
 
 <!-- p. 449 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Énergie, climat et après-mines Programme n° 174 449 -->
 
 Sur ces engagement, un total de 1 841,9 M€ de CP ont été versés. Ils correspondent aux paiements des chèques énergie de la campagne de 2022 (712,8 M€) et des chèques énergie de la campagne 2021 (20,3 M€), aux paiements des deux campagnes exceptionnelles de 2021 (124,7 M€) et 2022 (867,6 M€) et aux premiers versements des chèques fioul (51,9 M€) et bois (50 M€).
 
@@ -17220,7 +16793,6 @@ Au 31 décembre 2022, 4 497 365 203 euros ont été versés par l’Agence de
 Les fonds restant dans les comptes de l’Agence de services et de paiement doivent lui permettre de couvrir l’aide due au mois de décembre et le reliquat d’aide éventuel pour les stockistes intermédiaires ou les fournisseurs de gaz naturel pour véhicules.
 
 <!-- p. 450 -->
-<!-- entete-page: 450 Énergie, climat et après-mines Programme n° 174 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p450-t161 pages=450 -->
 - **Titre** : ACTION 03 – Aides à l'acquisition de véhicules propres
@@ -17262,7 +16834,6 @@ Le montant exécuté au titre du bonus sur le programme 174 est complété par l
 Une baisse de 1 000 € du barème du bonus pour les véhicules électriques était initialement prévue au 1 er janvier 2022. Dans un contexte de tension sur les chaînes d’approvisionnement des constructeurs lié à la crise des semi-conducteurs, et de forte hausse des prix des carburants, ce barème a été successivement prolongé par un premier décret du 29 décembre 2021 pour six mois (jusqu’au 1er juillet 2022), puis par un second décret du 29 juin 2022 pour une nouvelle période de six mois.
 
 <!-- p. 451 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Énergie, climat et après-mines Programme n° 174 451 -->
 
 Depuis le 1er juillet 2022, par décret du 29 juin 2022, le taux d’émissions de CO2 permettant de bénéficier du montant de bonus maximum (6 000 €) est abaissé de 20 à 0 gramme par kilomètre. Ainsi, seuls les véhicules neufs fonctionnant à l’électricité et/ou à l’hydrogène y sont éligibles. Les véhicules hybrides rechargeables neufs émettant entre 1 et 50 grammes de CO2 par kilomètres peuvent bénéficier d’un montant de bonus moins élevé (1 000 €). Ce même décret de juin 2022 rehausse le plafond maximum d’acquisition de 45 000 € à 47 000 € TTC pour qu’une voiture particulière neuve fonctionnant à l’électricité et/ou à l’hydrogène bénéficie du montant maximal du bonus.
 
@@ -17294,7 +16865,6 @@ La loi n° 2022-1157 du 16 août 2022 de finances rectificative pour 2022 a ouv
 <!-- /tableau -->
 
 <!-- p. 452 -->
-<!-- entete-page: 452 Énergie, climat et après-mines Programme n° 174 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p452-t172 pages=452 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -17337,7 +16907,6 @@ L’agence a deux missions principales :
 Pour couvrir ces dépenses, les recettes totales sont de 256,3 M€, y compris les ressources propres de l’agence (3,7 M€). Ces ressources proviennent principalement d’une subvention d’intervention du programme 174  : d’un total de 240,5 M€ ; celle-ci représente, avec la subvention pour charges de service public, près de 94 % des recettes totales et couvre 94 % des dépenses.
 
 <!-- p. 453 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Énergie, climat et après-mines Programme n° 174 453 -->
 
 En 2022, l’agence a géré les droits de 78 595 personnes contre 86 344 en 2021, soit une baisse de 9 % du nombre des bénéficiaires. Il s’agit d’anciens personnels ou de leurs conjoints, tous régis par le statut du mineur, de diverses substances, le secteur du charbon représentant plus des trois quarts de cette population. L’âge moyen des bénéficiaires est de 77 ans pour les ayants droit et de 85 ans pour les veuves. Un même bénéficiaire peut recevoir plusieurs prestations (par exemple chauffage et logement).
 
@@ -17366,7 +16935,6 @@ La CNIEG est chargée de servir, pour le compte de l’État, les pensions de re
 En application du décret n° 2004-1286 du 26 novembre 2004 autorisant le transfert à l’État par l’Entreprise minière et chimique de sa participation dans la société MDPA, ces dernières ont été directement rattachées à l’État, à compter du 1er janvier 2005. Jusqu’à fin 2008, les fonds alloués aux MDPA ont permis de financer les différents aspects (notamment environnementaux) de la gestion de l’après-mine dans le bassin potassique. Par décision du 9 décembre 2008, l’assemblée générale extraordinaire des actionnaires des MDPA a décidé de procéder, sur demande des administrations, à la dissolution de la société anonyme. La société MDPA est entrée en liquidation amiable à compter du 1er janvier 2009.
 
 <!-- p. 454 -->
-<!-- entete-page: 454 Énergie, climat et après-mines Programme n° 174 Justification au premier euro PLR 2022 -->
 
 Depuis cette date, les fonds alloués aux MDPA permettent de couvrir le coût de la structure de liquidation (charges de personnel et autres dépenses de fonctionnement), ainsi que le coût des travaux d’entretien des installations et bâtiments de surface d’une part, des installations souterraines d’autre part. Depuis 2013, le montant de ces fonds prend également en compte les dépenses supplémentaires liées à la réalisation programmée des travaux de fermeture définitive du site de stockage de Stocamine. Dans le domaine environnemental, les travaux de réhabilitation (en particulier traitement des terrils dissous) sont terminés, hors Stocamine. Les opérations de cession immobilière ont été achevées en 2014.
 
@@ -17391,7 +16959,6 @@ Néanmoins, au vu des inquiétudes des citoyens, une étude technique et financi
 L’étude démontre que les conditions au déstockage complémentaire posées par la mission parlementaire de 2018 ne sont pas réunies. Les avantages potentiels d’un déstockage complémentaire des déchets encore accessibles sont très limités en regard des risques pour les travailleurs, et pour l’environnement pour le transport et le restockage.
 
 <!-- p. 455 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Énergie, climat et après-mines Programme n° 174 455 -->
 
 Le 18 janvier 2021, la ministre de la transition écologique a annoncé l’engagement du confinement du stockage sans déstockage complémentaire. Le 15 octobre 2021, la Cour d’appel administrative de Nancy a décidé d’annuler l’arrêté préfectoral de 2017 autorisant l’enfouissement des déchets. Le jugement ne remet pas en cause la décision de confiner définitivement les déchets mais porte sur l’insuffisance des capacités techniques et financières de la société des Mines de potasse d’Alsace (MDPA), qui exploite StocaMine.
 
@@ -17408,7 +16975,6 @@ Le ministère de la transition écologique a présenté un pourvoi à l’encont
 En l’état actuel des procédures, les travaux de confinement ne pourront reprendre que lorsque la procédure d’autorisation environnementale sera achevée, c’est-à-dire au plus tôt en septembre 2023.
 
 <!-- p. 456 -->
-<!-- entete-page: 456 Énergie, climat et après-mines Programme n° 174 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p456-t178 pages=456 -->
 - **Titre** : ACTION 05 – Lutte contre le changement climatique et pour la qualité de l'air
@@ -17449,7 +17015,6 @@ Les dépenses sont négatives du fait d’une double opération de rétablisseme
 Nota bene : l’action lutte contre le changement climatique est financée à la fois sur la catégorie 31 et sur la catégorie 64. Au total, le montant de cette action, toutes catégories confondues, s’élève à 2 055 552 € en AE et 1 572 368 € en CP).
 
 <!-- p. 457 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Énergie, climat et après-mines Programme n° 174 457 -->
 
 Au titre des politiques d’atténuation du changement climatique :
 
@@ -17486,7 +17051,6 @@ Nota bene : l’appui à la réalisation des Plans de protection de l’atmosph
 La directive européenne 2008/50/CE dite directive « qualité de l’air » prévoit que les États membres mettent en place des plans d’action dans les zones où des dépassements des valeurs limites de la qualité de l’air sont constatés, au plus tard 18 mois après constat du dépassement. Ces plans de protection de l’atmosphère (PPA), établis par les préfets après une large consultation des parties prenantes au niveau local, sont mis en œuvre, en France, dans les agglomérations de plus de 250 000 habitants ou dans les zones où les valeurs limites réglementaires sont dépassées ou risquent de l’être. Les PPA définissent les objectifs et les mesures, réglementaires ou portées par les acteurs locaux, permettant de ramener, à l’intérieur des zones concernées, les concentrations en polluants atmosphériques à un niveau inférieur aux valeurs limites réglementaires. Les actions portées localement dans les PPA viennent compléter les actions portées par le plan national de réduction des émissions de polluants atmosphériques.
 
 <!-- p. 458 -->
-<!-- entete-page: 458 Énergie, climat et après-mines Programme n° 174 Justification au premier euro PLR 2022 -->
 
 Dans les territoires les plus touchés par la pollution atmosphérique (territoires en contentieux européen NO2 ou contentieux au Conseil d’État), les préfets ont mobilisé les parties prenantes pour élaborer, à la demande du ministère, des feuilles de route opérationnelles et multi-partenariales en 2018. Ces feuilles de route complètent les plans de protection de l’atmosphère.
 
@@ -17517,7 +17081,6 @@ Les CEE imposent aux fournisseurs d’énergie de développer les économies d�
 Afin de lutter contre l’utilisation frauduleuse de ce dispositif par certaines sociétés (travaux inexistants, malfaçons, surestimations des CEE demandés, non-respect des critères de performance, etc.), les moyens financiers dédiés au contrôle ex-post des CEE ont été à nouveau renforcés en 2022. Après deux premiers marchés de contrôles passé par le Pôle national des certificats d’économies d’énergie (PNCEE) en 2019 et 2021, confié à des organismes accrédités par le COFRAC, afin de vérifier l’existence des travaux et le respect des exigences techniques de certaines opérations ayant donné lieu à la génération de CEE, un nouveau marché a été notifié en 2022. Le but est d’intensifier cette politique de contrôles sur site. Une démarche de contrôle par publipostage de questionnaires a également été initiée en 2021, et reconduite en 2022 sur un panel élargi d’opérations compte tenu du succès de la première campagne de 2021.
 
 <!-- p. 459 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Énergie, climat et après-mines Programme n° 174 459 -->
 
 ##### Contrôle de la qualité des carburants (584 867 € en AE ; 766 844 € en CP)
 
@@ -17552,7 +17115,6 @@ Ces dépenses concernent principalement une étude relative aux émissions de po
 - Dépenses concourant à la politique de surveillance de la qualité de l’air (33 000 € en AE et 367 743 € en CP) : ces dépenses financent notamment la convention relative au PCAE végétal passée avec l’ASP et la région Pays-de -la -Loire ainsi que diverses dépenses liées à l’organisation du Conseil national de l’air.
 
 <!-- p. 460 -->
-<!-- entete-page: 460 Énergie, climat et après-mines Programme n° 174 Justification au premier euro PLR 2022 -->
 
 - Animation et promotion de la transition énergétique (116 194 € en AE ; 74 846 € en CP) : les crédits mobilisés ont notamment permis de financer des actions de communication sur le mix énergétique.
 
@@ -17589,7 +17151,6 @@ En 2022, le LCSQA a poursuivi ses travaux d’appui scientifique, technique et s
 Dans ce cadre, il a également poursuivi ses travaux de caractérisation chimique des sources de particules (programme CARA) et l’assistance aux associations agréées de surveillance de la qualité de l’air (Aasqa) concernant l’outil Prev’air Urgence afin de fournir au dispositif les informations nécessaires à l’étude de la contribution des différentes sources de particules fines, mais également de transmettre des informations en temps réel sur la composition de ces dernières en cas d’épisode de pollution d’ampleur nationale.
 
 <!-- p. 461 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Énergie, climat et après-mines Programme n° 174 461 -->
 
 Le LCSQA a par ailleurs participé au renforcement du suivi et du pilotage des coûts du dispositif de surveillance en apportant un appui aux DREAL et à la DGEC pour l’instruction des demandes de subventions d’investissement des Aasqa.
 
@@ -17618,7 +17179,6 @@ Ces dépenses concernent les dépenses de DREAL relatives à l’appui à l’é
 Ces dépenses concernent principalement l’appui de l’État aux actions « Grenoble Capitale verte » et « Paris Ville Respirable » (voir le détail sur les PPA dans la catégorie « dépenses de fonctionnement autre que personnel »).
 
 <!-- p. 462 -->
-<!-- entete-page: 462 Énergie, climat et après-mines Programme n° 174 Justification au premier euro PLR 2022 -->
 
 ##### Subventions aux Associations agréées de surveillance de la qualité de l’air (21 013 534 € en AE et 21 201 383 € en CP)
 
@@ -17667,7 +17227,6 @@ Sur cette action, les principales réalisations financées sont les suivantes :
 - une contribution au projet de METEO FRANCE de développement d’une plate-forme de calcul d’indicateurs agro-climatiques qui doit permettre de proposer une offre adaptée à chaque contexte agricole permettant d’anticiper les impacts probables du changement climatique sur l’agriculture et d’initier des stratégies d’adaptation afin de limier les dégâts infligés directement aux cultures et d’évaluer les coûts associés directs et indirects de ces dégâts (390 000 € en AE et 72 500 € en CP) ;
 
 <!-- p. 463 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Énergie, climat et après-mines Programme n° 174 463 -->
 
 - une contribution à l’association « France nature environnement » a été versée pour sa contribution à la mise en œuvre du plan national d’adaptation au changement climatique (55 000 € en AE et en CP) ;
 
@@ -17703,7 +17262,6 @@ Des dépenses d’investissement ont été réalisées par le LCSQA qui s’est 
 La différence entre le total des dépenses détaillé ci-dessous et le total du tableau des éléments de la dépense par nature provient de retraits d’engagements.
 
 <!-- p. 464 -->
-<!-- entete-page: 464 Énergie, climat et après-mines Programme n° 174 Justification au premier euro PLR 2022 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CAT.31) (34 195 962 € EN AE ; 26 488 088 € EN CP)
 
@@ -17736,7 +17294,6 @@ La forte augmentation de la consommation de cette ligne par rapport aux années 
 Cette dépense résiduelle correspond à un trop perçu reversé à l’agence autrichienne de l’énergie.
 
 <!-- p. 465 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Énergie, climat et après-mines Programme n° 174 465 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -17803,7 +17360,6 @@ Cette dépense résiduelle correspond à un trop perçu reversé à l’agence a
 <!-- /tableau -->
 
 <!-- p. 466 -->
-<!-- entete-page: 466 Énergie, climat et après-mines Programme n° 174 Justification au premier euro PLR 2022 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -17829,7 +17385,6 @@ Cette dépense résiduelle correspond à un trop perçu reversé à l’agence a
 <!-- /tableau -->
 
 <!-- p. 467 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Énergie, climat et après-mines Programme n° 174 467 -->
 
 <!-- tableau id=p467-t136 pages=467 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -17861,7 +17416,6 @@ La réalisation du schéma d’emploi pour l’ensemble des opérateurs (ANDRA, 
 <!-- /tableau -->
 
 <!-- p. 468 -->
-<!-- entete-page: 468 Énergie, climat et après-mines Programme n° 174 Opérateurs PLR 2022 -->
 
 ## Opérateurs
 
@@ -17898,7 +17452,6 @@ Concernant les terres entreposées sur l’installation nucléaire de base (INB)
 L’ANDRA est placée sous la tutelle des ministères chargés de l’énergie, de l’environnement et de la recherche. Elle est liée à l’État par un contrat d’objectifs et de performance (COP) sur la période 2022-2026 qui définit des orientations et fixe des objectifs pour chacune de ses différentes missions, dans le cadre défini par les dispositions du chapitre II « Dispositions particulières à la gestion durable des matières et des déchets radioactifs » du titre IV « Déchets » du Livre V « Prévention des pollutions, des risques et des nuisances » de la partie législative du code de l’environnement.
 
 <!-- p. 469 -->
-<!-- entete-page: PLR 2022 Énergie, climat et après-mines Opérateurs Programme n° 174 469 -->
 
 Ses priorités stratégiques sont pour l’essentiel transverses à l’organisation managériale de l’ANDRA et conçues pour disposer d’une lisibilité au-delà de la période quinquennale du contrat. Elles sont issues d’une démarche de construction collective menée avec l’encadrement de l’agence et partagée en interne avec l’ensemble du personnel. Elle s’est enrichie d’une écoute des parties prenantes externes : producteurs, évaluateurs, partenaires et ONG.
 
@@ -17945,7 +17498,6 @@ S’agissant de l’exploitation des centres industriels de l’Andra :
 - Projet d’Augmentation de la capacité de stockage du Cires (ACACI) : Le projet a été lancé en 2021. Il vise à étendre la capacité d’accueil de l’installation à 900 000 m³ de déchets de très faible activité (TFA), et à permettre à l’Andra de continuer à exploiter le centre pour 10 années supplémentaires. Après une concertation préalable volontaire en 2021, sous l’égide de deux garants nommés par la commission nationale du débat public, l’année 2022 a été consacrée à la préparation du dossier de demande d’autorisation environnementale avec un dépôt en préfecture prévu en 2023.
 
 <!-- p. 470 -->
-<!-- entete-page: 470 Énergie, climat et après-mines Programme n° 174 Opérateurs PLR 2022 -->
 
 - Signature du nouveau contrat de prise en charge des déchets sur le centre de stockage de l’Aube (CSA) pour la période 2022-2026 permettant d’avoir une meilleure couverture des frais fixes du centre avec effet rétroactif au 1er janvier 2022.
 
@@ -17978,7 +17530,6 @@ L’impact sur le résultat des activités, bien que plus faible qu’attendu, e
 <!-- /tableau -->
 
 <!-- p. 471 -->
-<!-- entete-page: PLR 2022 Énergie, climat et après-mines Opérateurs Programme n° 174 471 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -18033,7 +17584,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 472 -->
-<!-- entete-page: 472 Énergie, climat et après-mines Programme n° 174 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p472-t141 pages=472 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -18083,7 +17633,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 L’Agence nationale pour la garantie des droits des mineurs (ANGDM), établissement public administratif créé par la loi n° 2004-105 du 3 février 2004, a pour mission de prendre la suite des exploitants miniers au fur et à mesure de leur disparition, notamment des Charbonnages de France qui ont été mis en liquidation au 1er janvier 2008. Elle assure ainsi, pour les mineurs encore actifs, les obligations de l’employeur ayant disparu afin de garantir les engagements sociaux pris envers ses salariés. Elle peut, en outre, gérer les mêmes droits pour le compte d’entreprises minières et ardoisières en activité.
 
 <!-- p. 473 -->
-<!-- entete-page: PLR 2022 Énergie, climat et après-mines Opérateurs Programme n° 174 473 -->
 
 A ce titre, l’ANGDM verse aux anciens mineurs ou à leurs conjoints survivants les prestations prévues par le statut du mineur et les différents protocoles et règlements applicables dans les entreprises disparues. Dans ce cadre, l’agence a géré, en 2021, 86 344 ayants droit (nombre annuel moyen). Ils étaient 78 595 en 2022 (effectifs moyens), soit une baisse globale de 9 %. Les ayants droit reçoivent des indemnités de logement ou de chauffage, des prestations de préretraite ou des indemnités de cessation d’activité. Par ailleurs, l’ANGDM permet à 16  541 personnes d’être logées gratuitement et mène à cet effet une politique d’adaptation de ces logements aux populations âgées.
 
@@ -18114,7 +17663,6 @@ L’agence assure également, depuis le 1er avril 2012, la gestion de l’action
 Le total des recettes de l’agence est de 290,8 M€, dont 252,7 M€ issu du programme 174 et 34,5 M€ issu de l’Action sanitaire et sociale (ASS) et 3,7 M€ de ressources propres, qui proviennent essentiellement des refacturations des personnels mis à disposition, du recouvrement d’indus et de cotisations sociales.
 
 <!-- p. 474 -->
-<!-- entete-page: 474 Énergie, climat et après-mines Programme n° 174 Opérateurs PLR 2022 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -18171,7 +17719,6 @@ Les écarts entre comptabilité budgétaire et comptabilité générale résulte
 <!-- /tableau -->
 
 <!-- p. 475 -->
-<!-- entete-page: PLR 2022 Énergie, climat et après-mines Opérateurs Programme n° 174 475 -->
 
 Le solde budgétaire, calculé par différence entre les encaissements et les décaissements, fait apparaître un excédent de 0,7 M€ sur le P174 après les déficits de 6,8 M€ en 2021, de 10,4 M€ en 2020 et 30,4 M€ en 2019.
 
@@ -18242,7 +17789,6 @@ La trésorerie finale est de 11,9 M€ contre 11,1 M€ au 31/12/2020 soit une
 <!-- /tableau -->
 
 <!-- p. 476 -->
-<!-- entete-page: 476 Énergie, climat et après-mines Programme n° 174 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p476-t359 pages=476 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -18282,7 +17828,6 @@ La trésorerie finale est de 11,9 M€ contre 11,1 M€ au 31/12/2020 soit une
 <!-- /tableau -->
 
 <!-- p. 477 -->
-<!-- entete-page: PLR 2022 Énergie, climat et après-mines Opérateurs Programme n° 174 477 -->
 
 <!-- tableau id=p477-t136 pages=477 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -18322,7 +17867,6 @@ Créé en 1961, le Centre interprofessionnel technique d’études de la polluti
 En France, le CITEPA remplit, à la demande du ministère chargé de l’environnement, la fonction de centre national de référence des émissions dans l’air en application de l’arrêté du 24 août 2011 relatif au système national d’inventaires d’émissions et de bilans dans l’atmosphère (SNIEBA) pour mettre en œuvre certaines dispositions issues du code de l’environnement notamment au chapitre IX Effet de serre du titre II Air et atmosphère du livre II Milieux physiques de la partie législative du code de l’environnement. À ce titre, le CITEPA détermine régulièrement les quantités de polluants et de gaz à effet de serre rejetées dans l’atmosphère provenant de différentes sources prolongeant et confirmant ainsi une compétence et une expérience acquises depuis le milieu des années 1960. Il a notamment développé dans les années 1980 et 1990 une méthodologie de réalisation de ces inventaires (CORINAIR), reconnue et utilisée au niveau de l’Europe entière. L’activité du CITEPA en matière d’inventaires d’émissions revêt un intérêt particulièrement important dans la mesure où elle constitue l’un des éléments indispensables au regard des engagements souscrits par la France (Kyoto, Göteborg, directives européennes sur les plafonds d’émissions de polluants, grandes installations de combustion, etc.). La production des inventaires d’émissions, la réalisation d’activités associées (audits des Nations Unies, audits des Parties tierces, cohérence avec les autres instruments de la politique environnementale telles que projections, mécanismes de marché quotas CO2, projets domestiques, etc.), sont des actions essentielles pour que la France respecte ses diverses obligations.
 
 <!-- p. 478 -->
-<!-- entete-page: 478 Énergie, climat et après-mines Programme n° 174 Opérateurs PLR 2022 -->
 
 ##### Gouvernance et pilotage stratégique
 
@@ -18347,7 +17891,6 @@ La production des inventaires d’émission et les activités associées (audits
 S’appuyant sur son expérience et son expertise en matière d’inventaires d’émissions de gaz à effet de serre, le CITEPA propose depuis le mois de novembre 2020 un baromètre mensuel des émissions cohérent avec la méthodologie de l’inventaire, sur la base des données statistiques mensuelles disponibles. Même s’il s’appuie sur des données provisoires, ce baromètre permet de suivre, chaque trimestre, les tendances d’émissions sans attendre la consolidation des inventaires officiels. Des comparaisons avec l’inventaire national ont confirmé la grande fiabilité de cet indicateur. Le temps de réactivité par rapport aux émissions réelles ne cesse de s’améliorer.
 
 <!-- p. 479 -->
-<!-- entete-page: PLR 2022 Énergie, climat et après-mines Opérateurs Programme n° 174 479 -->
 
 <!-- tableau id=p479-t149 pages=479 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -18394,7 +17937,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 480 -->
-<!-- entete-page: 480 Énergie, climat et après-mines Programme n° 174 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p480-t141 pages=480 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -18444,7 +17986,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 481 -->
-<!-- entete-page: PLR 2022 Énergie, climat et après-mines Opérateurs Programme n° 174 481 -->
 
 <!-- tableau id=p481-t136 pages=481 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -18470,7 +18011,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 # PROGRAMME 345 : Service public de l'énergie
 
 <!-- p. 484 -->
-<!-- entete-page: 484 Service public de l'énergie Programme n° 345 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -18501,7 +18041,6 @@ Le programme 345 assure ainsi depuis 2021 le financement de cinq grandes mission
 - financer la péréquation tarifaire afin d’assurer un même tarif réglementé de vente de l’électricité sur tout le territoire national français, y compris dans les zones non interconnectées au niveau métropolitain continental d’électricité ;
 
 <!-- p. 485 -->
-<!-- entete-page: PLR 2022 Bilan stratégique Service public de l'énergie Programme n° 345 485 -->
 
 - financer le soutien de la production d’électricité à partir d’installations de cogénération au gaz naturel afin de réaliser des économies d’énergie ;
 
@@ -18524,7 +18063,6 @@ La cogénération au gaz naturel, qui consiste en la production simultanée d’
 Le soutien du développement des effacements de consommation vise à disposer de moyens de flexibilité efficaces et respectueux de l’environnement pour répondre notamment à la pointe de consommation constatée en hiver, en évitant la construction de moyens de pointe émetteurs de CO 2. En outre, ils contribuent à la transition énergétique et accompagnent le développement des énergies renouvelables en apportant une réponse structurelle à l’enjeu croissant de l’intermittence de la production électrique en France et en Europe. Enfin, ils peuvent permettre des économies d’énergie qui se traduisent par des baisses de factures, notamment pour les ménages.
 
 <!-- p. 486 -->
-<!-- entete-page: 486 Service public de l'énergie Programme n° 345 Bilan stratégique PLR 2022 -->
 
 La loi relative à la transition énergétique pour la croissance verte a introduit à ce titre un nouveau cadre de soutien aux effacements de consommation. Ainsi, l’article L.271-4 du code de l’énergie, dans sa rédaction résultant de l’article 168 de la loi précitée, prévoit que « lorsque les capacités d’effacement ne répondent pas aux objectifs de la programmation pluriannuelle de l’énergie mentionnée à l’article L. 141-1 ou lorsque leur développement est insuffisant au vu des besoins mis en évidence dans le bilan prévisionnel pluriannuel mentionné à l’article L. 141-8, l’autorité administrative peut recourir à la procédure d’appel d’offres, en distinguant, le cas échéant, les différentes catégories d’effacements, en particulier ceux ayant pour effet une économie d’énergie en application du deuxième alinéa de l’article L. 271-1.  » Les dépenses afférentes sont prises en charge par le programme 345 au titre des charges de service public de l’énergie.
 
@@ -18547,7 +18085,6 @@ Jusqu’en 2015, la compensation des charges de service public de l’énergie (
 Ces contributions étaient reversées à la Caisse des dépôts et consignations, qui, sur instruction de la Commission de régulation de l’énergie, reversait les compensations correspondantes aux opérateurs supportant des charges de service public.
 
 <!-- p. 487 -->
-<!-- entete-page: PLR 2022 Bilan stratégique Service public de l'énergie Programme n° 345 487 -->
 
 A partir du 1er janvier 2016, les charges de service public ont été inscrites au budget de l’État - sur le programme 345 « Service public de l’énergie » et sur le compte d’affectation spéciale « Transition énergétique ».
 
@@ -18564,7 +18101,6 @@ A partir du 1er janvier 2016, les charges de service public ont été inscrites 
 ##### INDICATEUR 2.1 : Volume de biométhane injecté
 
 <!-- p. 488 -->
-<!-- entete-page: 488 Service public de l'énergie Programme n° 345 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -18593,7 +18129,6 @@ La part des énergies renouvelables a représenté 23,8 % de l’énergie élec
 En 2022, la production d’électricité renouvelable s’est ainsi élevée à 108,8 TWh (53,6 TWh d’hydroélectricité renouvelable, 37,1 TWh d’éolien, 18,1 TWh de photovoltaïque).
 
 <!-- p. 489 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Service public de l'énergie Programme n° 345 489 -->
 
 #### OBJECTIF 2 – Contribuer à l'injection annuelle de 6 TWh de biométhane à l'horizon 2023
 
@@ -18618,7 +18153,6 @@ L’indicateur se base sur les données relevées par les gestionnaires de rése
 La production de biométhane injecté dans un réseau de gaz naturel a fortement augmenté en 2022 (7,0 TWh) par rapport à 2021 (4,3 TWh). Le nombre élevé de nouvelles installations de production de méthane mises en service dans le cadre du guichet tarifaire a permis de dépasser légèrement la cible prévue pour 2022.
 
 <!-- p. 490 -->
-<!-- entete-page: 490 Service public de l'énergie Programme n° 345 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits
 
@@ -18691,7 +18225,6 @@ La production de biométhane injecté dans un réseau de gaz naturel a fortement
 <!-- /tableau -->
 
 <!-- p. 491 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Service public de l'énergie Programme n° 345 491 -->
 
 <!-- tableau id=p491-t390 pages=491-492 lignes="Prévision LFI 2022|Consommation 2022" -->
 - **Titre** : 2022 / CRÉDITS DE PAIEMENT
@@ -18750,7 +18283,6 @@ La production de biométhane injecté dans un réseau de gaz naturel a fortement
 <!-- /tableau -->
 
 <!-- p. 492 -->
-<!-- entete-page: 492 Service public de l'énergie Programme n° 345 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -18797,7 +18329,6 @@ La production de biométhane injecté dans un réseau de gaz naturel a fortement
 <!-- /tableau -->
 
 <!-- p. 493 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Service public de l'énergie Programme n° 345 493 -->
 
 <!-- tableau id=p493-t706 pages=493-494 lignes="Prévision LFI 2021|Consommation 2021" -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -18844,10 +18375,8 @@ La production de biométhane injecté dans un réseau de gaz naturel a fortement
 <!-- /tableau -->
 
 <!-- p. 494 -->
-<!-- entete-page: 494 Service public de l'énergie Programme n° 345 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- p. 495 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Service public de l'énergie Programme n° 345 495 -->
 
 <!-- tableau id=p495-t152 pages=495 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -18894,7 +18423,6 @@ La production de biométhane injecté dans un réseau de gaz naturel a fortement
 <!-- /tableau -->
 
 <!-- p. 496 -->
-<!-- entete-page: 496 Service public de l'énergie Programme n° 345 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -18970,7 +18498,6 @@ La production de biométhane injecté dans un réseau de gaz naturel a fortement
 <!-- /tableau -->
 
 <!-- p. 497 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Service public de l'énergie Programme n° 345 497 -->
 
 <!-- tableau id=p497-t454 pages=497 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -18994,7 +18521,6 @@ La production de biométhane injecté dans un réseau de gaz naturel a fortement
 <!-- /tableau -->
 
 <!-- p. 498 -->
-<!-- entete-page: 498 Service public de l'énergie Programme n° 345 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p498-t164 pages=498 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -19030,7 +18556,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 Les 559 908,90 € restants à payer au 31 décembre 2022 correspondent aux frais de gestion de l’aide carburant et du bouclier tarifaire gaz et seront payés courant 2023.
 
 <!-- p. 499 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Service public de l'énergie Programme n° 345 499 -->
 
 ##### Crédits inscrits et exécutés sur le programme 345 pour l’année 2022
 
@@ -19072,7 +18597,6 @@ Au 31 décembre 2022, ces engagements hors bilan en métropole continentale sont
 (1) notamment gaz de mine, géothermie, incinération
 
 <!-- p. 500 -->
-<!-- entete-page: 500 Service public de l'énergie Programme n° 345 Justification au premier euro PLR 2022 -->
 
 L’actualisation de ces montants au taux des obligations assimilables du Trésor (OAT 2036 au 31/12/2022) porte le total des engagements hors bilan relatifs à la politique de soutien de l’État aux énergies renouvelables et à la cogénération gaz en métropole continentale au 31 décembre 2022 à 57,7 Md€ (contre 64,6 Md€ en euros courants).
 
@@ -19099,7 +18623,6 @@ Pour la trajectoire du gaz, les cotations de prix à terme du gaz pour 2023 à 2
 <!-- /tableau -->
 
 <!-- p. 501 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Service public de l'énergie Programme n° 345 501 -->
 
 Trajectoires de prix retenus dans le calcul des EHB 2022 (source : Direction générale de l’énergie et du climat)
 
@@ -19118,7 +18641,6 @@ https ://www.ecologique-solidaire.gouv.fr/comite-gestion-des-charges-service-pub
 Dans son quatrième rapport annuel, publié début 2023, le comité évaluait le coût total des engagements pris par l’État entre le début des années 2000 et fin 2021 en matière de soutien aux énergies renouvelables et à la cogénération au gaz naturel en métropole continentale, et financés au titre des charges de service public de l’énergie, entre 119 et 192 Md€, en fonction des scénarios retenus pour l’évolution du prix de marché de l’électricité. Sur ces montants, le soutien à la production d’électricité (énergies renouvelables et cogénération au gaz naturel) représente entre 105 et 174 Md€ d’engagements à fin 2021, soit près de 90 % du total, principalement au titre des filières suivantes : le photovoltaïque pré-moratoire (environ 35-38 Md€), l’éolien terrestre (entre 12 et 44 Md€), l’éolien en mer (entre 18 et 28 Md€) et le photovoltaïque post-moratoire (entre 13 et 25 Md€). Le soutien à la production de biométhane représente de son côté 13 à 15 Md€ d’engagements à fin 2020, soit environ 8-11 % du total.
 
 <!-- p. 502 -->
-<!-- entete-page: 502 Service public de l'énergie Programme n° 345 Justification au premier euro PLR 2022 -->
 
 Enfin, selon le comité, entre 70 et 143 Md€ d’engagements, soit entre 59 % et 74 % du total, restent à payer dans les années à venir selon une chronique qui, eu égard aux dates d’engagements et à la durée des contrats, s’étale jusqu’en 2048 (bien que marginalement après 2044). Les montants déjà payés entre le début des années 2000 et fin 2021 s’élèvent quant à eux à 49 Md€.
 
@@ -19151,7 +18673,6 @@ Le reste à payer des engagements pris avant fin 2021 dans le scénario PPE 56 s
 Source : rapport du Comité de gestion des charges de service public de l’énergie sur l’exercice 2021 (p.34) Chronique prospective à horizon 2048 des charges correspondantes aux restes à payer pour les engagements pris jusqu’à fin 2021 (élaboré sur la base de données CRE et MTE/DGEC)
 
 <!-- p. 503 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Service public de l'énergie Programme n° 345 503 -->
 
 La détermination des engagements et des dépenses induites sur l’ensemble de la durée d’engagement dépend de facteurs exogènes et incertains, notamment de l’évolution des prix de marché de l’électricité. Ainsi, une variation de 10 €/MWh à la hausse ou à la baisse des prix de marché sur la période 2022 à 2048 se traduit par une variation des restes à payer au titre des engagements pris jusqu’à fin 2021 pour le soutien aux énergies renouvelables et à la cogénération en métropole continentale d’environ 15,3 Mds€, soit de l’ordre de 13 % des engagements restant à payer. Il convient de noter que le montant du reste à payer évolue dans le sens inverse des évolutions de prix de marché.
 
@@ -19179,7 +18700,6 @@ Enfin, il faut rappeler que s’ajouteront à cette chronique prévisionnelle le
 (https ://www.ecologie.gouv.fr/sites/default/files/Avis-CGCSPE-PPE2019.pdf).
 
 <!-- p. 504 -->
-<!-- entete-page: 504 Service public de l'énergie Programme n° 345 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -19217,7 +18737,6 @@ En outre, les montants budgétés par actions ne correspondent pas exactement au
 - de la prise en compte des régularisations des charges au titre des années 2020 (constaté) et 2021 (mise à jour) dans les charges à compenser aux opérateurs selon la délibération de la Commission de régulation de l’énergie du 15 juillet 2021 rectifiée le 7 octobre 2021.
 
 <!-- p. 505 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Service public de l'énergie Programme n° 345 505 -->
 
 Dans l’optique d’une meilleure programmation, des reventilations de crédits ont été opérées entre les actions pour équilibrer les dépenses si certaines avaient des besoins de financement plus élevés que d’autres. Ainsi, une reventilation des crédits disponibles sur les actions 09, 10, 11, 12 et 15 a permis d’augmenter le montant versé sur les actions 13 et 14 et, surtout d’abonder les mesures nouvelles de l’action 17.
 
@@ -19251,7 +18770,6 @@ Selon la délibération de la Commission de régulation de l’énergie du 13 ju
 Les crédits ouverts en 2022 ont permis de payer le solde des charges pour 2021 ainsi qu’une partie des charges pour 2022. Le solde des charges à compenser pour 2022, intégrant les régularisations 2020-2021, a été versé en janvier 2023.
 
 <!-- p. 506 -->
-<!-- entete-page: 506 Service public de l'énergie Programme n° 345 Justification au premier euro PLR 2022 -->
 
 #### SOUS-ACTION
 
@@ -19294,7 +18812,6 @@ Par ailleurs, au cours de l’année 2022,3 831 MW de demandes de contrats ont 
 Les crédits ouverts en 2022 ont permis de payer le solde des charges pour 2021 ainsi qu’une partie des charges pour 2022. Le solde des charges à compenser pour 2022, intégrant les régularisations 2020-2021, a été versé en janvier 2023.
 
 <!-- p. 507 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Service public de l'énergie Programme n° 345 507 -->
 
 #### SOUS-ACTION
 
@@ -19319,7 +18836,6 @@ Selon la délibération de la Commission de régulation de l’énergie du 13 ju
 Les crédits ouverts en 2022 ont permis de payer le solde des charges pour 2021 ainsi qu’une partie des charges pour 2022. Le solde des charges à compenser pour 2022, intégrant les régularisations 2020-2021, a été versé en janvier 2023.
 
 <!-- p. 508 -->
-<!-- entete-page: 508 Service public de l'énergie Programme n° 345 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p508-t178 pages=508 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 10 – Soutien à l'injection de biométhane
@@ -19358,7 +18874,6 @@ La présente action vise à compenser les opérateurs de ce surcoût.
 Le montant des charges évaluées correspondait à une prévision de production de l’ordre de 8,5 TWh en 2022. La réalisation de cette prévision en nette hausse, qui reposait sur les déclarations des opérateurs, demeurait toutefois incertaine au regard du taux de chute des projets et de la date de mise en service effective des installations.
 
 <!-- p. 509 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Service public de l'énergie Programme n° 345 509 -->
 
 7,0 TWh ont effectivement été injectés sur le réseau en 2022, en ligne avec la prévision actualisée. L’objectif de la programmation pluriannuelle de l’énergie de contribuer à l’injection annuelle de 6 TWh de biométhane à l’horizon 2023 a donc été atteint avec une année d’avance.
 
@@ -19396,7 +18911,6 @@ Ces zones regroupent notamment : la Corse, les départements et régions d’ou
 Les crédits de l’action 11 « Soutien dans les zones non interconnectées au réseau métropolitain » financent les charges résultant de deux missions de service public de l’énergie complémentaires : d’une part, la transition énergétique des territoires et, d’une part, la péréquation tarifaire, qui permet aux consommateurs de ces territoires de bénéficier de prix de l’électricité comparables à ceux applicables en métropole continentale alors même que les coûts de production de l’électricité dans ces zones sont sensiblement supérieurs à ceux de la métropole.
 
 <!-- p. 510 -->
-<!-- entete-page: 510 Service public de l'énergie Programme n° 345 Justification au premier euro PLR 2022 -->
 
 Il en résulte pour les opérateurs historiques, EDF Systèmes énergétiques insulaires (EDF SEI), Électricité de Mayotte (EDM) et Eau et Électricité de Wallis-et-Futuna (EEWF), des surcoûts qui font l’objet d’une compensation par l’État.
 
@@ -19433,7 +18947,6 @@ Les crédits ouverts en 2022 ont permis de payer le solde des charges pour 2021 
 <!-- /tableau -->
 
 <!-- p. 511 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Service public de l'énergie Programme n° 345 511 -->
 
 La cogénération désigne le processus de production simultanée de chaleur et d’électricité, qui permet d’atteindre des rendements énergétiques globaux supérieurs à ceux obtenus via la production séparée de chaleur (chaudières) et d’électricité (centrales électriques). La cogénération permet ainsi de générer des économies d’énergie primaire, ce qui contribue à l’atteinte des objectifs de réduction de la consommation énergétique.
 
@@ -19468,7 +18981,6 @@ Les crédits ouverts en 2022 ont permis de payer le solde des charges pour 2021 
 <!-- /tableau -->
 
 <!-- p. 512 -->
-<!-- entete-page: 512 Service public de l'énergie Programme n° 345 Justification au premier euro PLR 2022 -->
 
 Cette dépense correspond au financement des appels d’offres prévus par l’article L. 271-4 du code de l’énergie depuis 2018 et visant à développer les capacités d’effacement de consommation électrique.
 
@@ -19505,7 +19017,6 @@ Cette action assure le financement des dispositifs d’aide aux ménages en situ
 <!-- /tableau -->
 
 <!-- p. 513 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Service public de l'énergie Programme n° 345 513 -->
 
 #### SOUS-ACTION
 
@@ -19536,7 +19047,6 @@ Cette sous-action compense trois dispositifs sociaux :
 - La tarification spéciale de solidarité (TSS) a été remplacée au 1 er janvier 2018 par le chèque énergie. Dans sa délibération du 15 juillet 2020, la Commission de régulation de l’énergie ne fait état d’aucune prévision de dépense de la part des opérateurs de frais relatifs à la tarification spéciale au titre de l’année 2021.
 
 <!-- p. 514 -->
-<!-- entete-page: 514 Service public de l'énergie Programme n° 345 Justification au premier euro PLR 2022 -->
 
 - Les protections associées au chèque énergie, qui a remplacé depuis le 1er janvier 2018 sur l’ensemble du territoire les anciens tarifs sociaux de l’énergie, et dont le financement a été transféré en 2020 sur le programme 174 « Énergie, climat et après-mines ». Le programme 345 continue de financer les compensations de charges, évaluées par la Commission de régulation de l’énergie, des fournisseurs concernant les services liés à la fourniture des bénéficiaires du chèque énergie.
 
@@ -19577,7 +19087,6 @@ Les crédits ouverts en 2022 ont permis de payer le solde des charges pour 2021 
 <!-- /tableau -->
 
 <!-- p. 515 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Service public de l'énergie Programme n° 345 515 -->
 
 #### SOUS-ACTION
 
@@ -19604,7 +19113,6 @@ Cette disposition renvoie aux « compléments de prix », appliqués aux fourn
 Ces nouvelles dispositions n’engendrent en principe pas de dépenses nouvelles pour le budget de l’État. Au contraire, elles permettent potentiellement de réduire les versements devant être apportés par le budget de l’État pour la compensation des charges de service public de l’énergie d’EDF.
 
 <!-- p. 516 -->
-<!-- entete-page: 516 Service public de l'énergie Programme n° 345 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p516-t161 pages=516 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 17 – Mesures exceptionnelles de protection des consommateurs
@@ -19644,7 +19152,6 @@ En outre, toujours dans le but d’aider les consommateurs à faire face à l’
 <!-- /tableau -->
 
 <!-- p. 517 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Service public de l'énergie Programme n° 345 517 -->
 
 #### SOUS-ACTION
 
@@ -19673,7 +19180,6 @@ Les ménages n’ont aucune démarche à effectuer pour bénéficier de cette ai
 Le dispositif d’aide est également ouvert aux résidences à caractère social (logements-foyers, résidences universitaires et résidences service, lieux d’hébergement pour demandeurs d’asile, centres d’hébergement et de réinsertion sociale), dont les charges ne sont pas forcément récupérables, mais qui se retrouvent dans une situation financière difficile, dans la mesure où les redevances des résidents sont contraintes et déterminées de manière forfaitaire.
 
 <!-- p. 518 -->
-<!-- entete-page: 518 Service public de l'énergie Programme n° 345 Justification au premier euro PLR 2022 -->
 
 Ce second dispositif est géré par l’Agence de services et de paiement (ASP).
 
@@ -19688,7 +19194,6 @@ Une aide exceptionnelle en faveur de l’acquisition de carburants au bénéfice
 L’ASP a été mandatée pour assurer la gestion de cette aide au nom et pour le compte de l’État. L’ASP rembourse les metteurs sur le marché du montant de la ristourne sur les carburants pour les consommateurs de carburant, ristourne imposée par le gouvernement, qui était de 15 centimes HT pour la période concernée par le programme 345. En complément, une avance remboursable aux petites stations de 3 000 euros a été consentie afin de ne pas faire peser sur elle la charge de trésorerie liée à la mise en œuvre de l’aide. De même, les stockistes ont bénéficié d’un dispositif d’aide calqué sur la procédure de reprise de reprise sur stock, soldé en fin de période.
 
 <!-- p. 519 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Service public de l'énergie Programme n° 345 519 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -19710,7 +19215,6 @@ L’ASP a été mandatée pour assurer la gestion de cette aide au nom et pour l
 # PROGRAMME 217 : Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables
 
 <!-- p. 522 -->
-<!-- entete-page: 522 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -19741,7 +19245,6 @@ Après deux exercices fortement perturbés par la crise sanitaire et le report d
 - l’exemplarité en termes d’éco et de socio-responsabilité par la promotion du plan d’actions « services publics éco-responsables » et l’insertion des clauses environnementales et sociales dans les contrats d’achats publics.
 
 <!-- p. 523 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques de l'écologie, du développement et de la Bilan stratégique mobilité durables Programme n° 217 523 -->
 
 Le dispositif de performance du programme est quant à lui resté centré autour des cinq indicateurs communs aux programmes support, déclinés en deux objectifs de rationalisation de la gestion des moyens (objectif n°  1 : « Être une administration exemplaire au regard du développement durable, dans la maîtrise des moyens de fonctionnement ») et d’adaptation des compétences des agents et des services pour répondre au mieux aux missions et à leurs évolutions, dans un contexte de réformes (objectif n° 2 :« Appliquer une politique responsable en matière de ressources humaines »). Si les différents indicateurs ont à nouveau été marqués par les conséquences sur la gestion de la crise sanitaire, des avancées significatives ont été constatées dans la mise en place d’un environnement de travail numérique adaptés aux nouveaux modes de fonctionnement (présentiel/distanciel), à la dématérialisation des procédures et des processus et au renforcement de la résilience et de la sécurité. De même, des avancées significatives ont été constatées dans les travaux de densification des espaces, la réduction des consommations d’énergie, ou encore, la maîtrise de l’empreinte carbone.
 
@@ -19762,7 +19265,6 @@ Le dispositif de performance du programme est quant à lui resté centré autour
 ##### INDICATEUR 2.2 : Taux d'emploi des travailleurs handicapés au sein du pôle ministériel
 
 <!-- p. 524 -->
-<!-- entete-page: 524 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -19825,7 +19327,6 @@ Source des données  :
 - dénominateur : informations issues du système d’information dédié à la gestion des ressources humaines, croisées avec des outils de suivi de la sous-direction.
 
 <!-- p. 525 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques de l'écologie, du développement et de la Objectifs et indicateurs de performance mobilité durables Programme n° 217 525 -->
 
 #### INDICATEUR
 
@@ -19893,7 +19394,6 @@ Les données nécessaires au calcul de l’indicateur sont extraites de l’appl
 Le résultat 2022, 1 544 €/poste, est inférieur à la cible, qui avait été fixée à 1 650 €/poste. Cela s’explique par le fait que le chantier qui prévoyait le passage à une solution bureautique/travail collaboratif en offre cloud a été reporté pour tenir compte du préalable exigé par la DINUM de l’existence d’un hébergement sur un cloud français de toute offre bureautique. Ce report a également touché les opérations relatives au « Travail collaboratif avec Sharepoint et Office Microsoft » qui devaient adapter les outils collaboratifs au passage à Office 365.
 
 <!-- p. 526 -->
-<!-- entete-page: 526 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### Indicateur 1.2 : « efficience de la gestion immobilière »
 
@@ -19938,7 +19438,6 @@ Cette notion recouvre les agents consacrant la majeure partie de leur temps de t
 Cette notion recouvre la globalité des effectifs gérés, totalement ou partiellement, consommant pour l’essentiel le plafond d’autorisations d’emplois (PAE). Les effectifs gérés sont exprimés en agents physiques et non en ETP (une quotité de travail inférieure au temps plein n’induit pas un allègement de l’activité des gestionnaires) ; la part des effectifs transférés aux collectivités dans le cadre de la décentralisation, qui demeurent gérés soit intégralement (en position de mise à disposition des Conseils départementaux), soit partiellement (en position de détachement sans limitation de durée) par les MTECT-MTE-SE MER, est intégrée à l’assiette des effectifs gérés après application d’un « coefficient correcteur » autorisé.
 
 <!-- p. 527 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques de l'écologie, du développement et de la Objectifs et indicateurs de performance mobilité durables Programme n° 217 527 -->
 
 Source des données  :
 
@@ -19991,7 +19490,6 @@ Le pôle ministériel s’est fixé dans cet accord des objectifs ambitieux visa
 L’année 2022 a été également l’occasion de négocier la nouvelle convention avec le FIPHFP qui couvre la période 2023-2026. Une hausse du budget destiné à l’accompagnement des personnes en situation de handicap a été actée dans ce nouveau document portant la part du FIPHFP de 2 M€ à 2,5 M€ outre la part employeur. Un fonds ministériel dédié à l’innovation, à un appel à projet ainsi qu’à la prise en charge de dépenses non financées par le FIPHFP a enfin été mis en place en 2022. Son montant annuel s’élève à 300 000 €.
 
 <!-- p. 528 -->
-<!-- entete-page: 528 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -20038,7 +19536,6 @@ L’année 2022 a été également l’occasion de négocier la nouvelle convent
 <!-- /tableau -->
 
 <!-- p. 529 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques de l'écologie, du développement et de la Présentation des crédits et des dépenses fiscales mobilité durables Programme n° 217 529 -->
 
 <!-- tableau id=p529-t164 pages=529 lignes="Prévision LFI 2022|Consommation 2022" -->
 - **Titre** : 2022 / CRÉDITS DE PAIEMENT
@@ -20081,7 +19578,6 @@ L’année 2022 a été également l’occasion de négocier la nouvelle convent
 <!-- /tableau -->
 
 <!-- p. 530 -->
-<!-- entete-page: 530 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -20123,7 +19619,6 @@ L’année 2022 a été également l’occasion de négocier la nouvelle convent
 <!-- /tableau -->
 
 <!-- p. 531 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques de l'écologie, du développement et de la Présentation des crédits et des dépenses fiscales mobilité durables Programme n° 217 531 -->
 
 <!-- tableau id=p531-t164 pages=531 lignes="Prévision LFI 2021|Consommation 2021" -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -20163,7 +19658,6 @@ L’année 2022 a été également l’occasion de négocier la nouvelle convent
 <!-- /tableau -->
 
 <!-- p. 532 -->
-<!-- entete-page: 532 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p532-t222 pages=532 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -20203,7 +19697,6 @@ L’année 2022 a été également l’occasion de négocier la nouvelle convent
 <!-- /tableau -->
 
 <!-- p. 533 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques de l'écologie, du développement et de la Présentation des crédits et des dépenses fiscales mobilité durables Programme n° 217 533 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -20257,7 +19750,6 @@ L’année 2022 a été également l’occasion de négocier la nouvelle convent
 <!-- /tableau -->
 
 <!-- p. 534 -->
-<!-- entete-page: 534 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p534-t228 pages=534 -->
 - **Titre** : ARRÊTÉS DE REPORT D'AENE
@@ -20297,7 +19789,6 @@ L’année 2022 a été également l’occasion de négocier la nouvelle convent
 <!-- /tableau -->
 
 <!-- p. 535 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques de l'écologie, du développement et de la Présentation des crédits et des dépenses fiscales mobilité durables Programme n° 217 535 -->
 
 <!-- tableau id=p535-t136 pages=535 -->
 - **Titre** : DÉCRETS D'AVANCE
@@ -20346,7 +19837,6 @@ L’année 2022 a été également l’occasion de négocier la nouvelle convent
 <!-- /tableau -->
 
 <!-- p. 536 -->
-<!-- entete-page: 536 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -20383,7 +19873,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 537 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques de l'écologie, du développement et de la Justification au premier euro mobilité durables Programme n° 217 537 -->
 
 ## Justification au premier euro
 
@@ -20434,7 +19923,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 Total des autorisations de fongibilité asymétrique délivrées au programme : 27 551 331 €.
 
 <!-- p. 538 -->
-<!-- entete-page: 538 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p538-t136 pages=538 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -20483,7 +19971,6 @@ Au cours de la gestion 2022, le programme 217 a été modifié par les mouvement
 - arrêté du 28 février 2022 portant report de crédits (reports généraux) : 1 187 101 € en AE et 5 704 752 en CP.
 
 <!-- p. 539 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques de l'écologie, du développement et de la Justification au premier euro mobilité durables Programme n° 217 539 -->
 
 2) Décret n° 2022-934 du 27 juin 2022 portant transferts de crédits : +2 555 577 € en AE et +2 461 577 € en CP (dont +446 485 € en titre 2) et 18 ETPT
 
@@ -20520,7 +20007,6 @@ Pour les crédits hors titre 2 :
 - divers transferts au titre des prestations informatiques mutualisées, pour un solde de +230 855 € en AE et +136 855 € en CP.
 
 <!-- p. 540 -->
-<!-- entete-page: 540 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 Justification au premier euro PLR 2022 -->
 
 ##### 3) Décret n° 2022-935 du 27 juin 2022 portant virement de crédits :
 
@@ -20569,7 +20055,6 @@ Pour les crédits hors titre 2 :
 - revalorisation de la valeur du point d’indice de la fonction publique de 3,5 % au 1er juillet 2022 annoncée lors du rendez-vous salarial 2022, y compris pour les marins du commerce et les ouvriers des parcs et ateliers (OPA) ;
 
 <!-- p. 541 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques de l'écologie, du développement et de la Justification au premier euro mobilité durables Programme n° 217 541 -->
 
 - versement des droits relatifs à l’indemnité spécifique de service et l’indemnité spéciale (soldes ISS) ;
 
@@ -20622,7 +20107,6 @@ Hors titre 2, les fonds de concours et attributions de produits se sont élevés
 Le montant des crédits hors titre 2 mis en réserve s’est élevé à 6 213 320 € en AE et 7 916 781 € en CP (réserve initiale).
 
 <!-- p. 542 -->
-<!-- entete-page: 542 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 Justification au premier euro PLR 2022 -->
 
 Cette mise en réserve a été modifiée par les mouvements suivants au cours de la gestion 2022 :
 
@@ -20670,7 +20154,6 @@ Les mesures de transfert en LFI qui ont été recensées en colonne 7 correspond
 - 54 ETPT entrants au bénéfice de l’action 11 (personnels relevant du ministère de la mer) et de l’action 7 (crédits d’action sociale) en provenance du programme 302 « Facilitation et sécurisation des échanges » de la direction générale des douanes et droits indirects (DGDDI) du ministère de l’économie, des finances et de la souveraineté industrielle et numérique, correspondant au transfert lié à la francisation des navires et du droit annuel de francisation et de navigation ;
 
 <!-- p. 543 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques de l'écologie, du développement et de la Justification au premier euro mobilité durables Programme n° 217 543 -->
 
 - 12 ETPT entrants au bénéfice de l’action 7 (pilotage, support, audit et évaluations) en provenance du programme 124 « Conduite et soutien des politiques sanitaires et sociales » des ministères en charge des solidarités et de la santé, correspondant au transfert lié à la création du service public de la rue au logement (SPRULO) ;
 
@@ -20699,7 +20182,6 @@ La correction technique présentée en colonne 8 recouvre :
 - les effets du repyramidage liés aux promotions.
 
 <!-- p. 544 -->
-<!-- entete-page: 544 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p544-t149 pages=544 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -20738,7 +20220,6 @@ La consommation d’emplois 2022 au périmètre de gestion du programme 217 s’
 Dans l’analyse de cette sous-consommation du plafond d’emplois, il convient de distinguer l’action 22 (cette action correspond aux effectifs mis à disposition des collectivités territoriales en application de la loi relative aux libertés et aux responsabilités locales (LRL) du 13 août 2004, de la loi « parcs » n° 2009-1291 du 26 octobre 2009 et de la loi du 27 janvier 2014 de modernisation de l’action publique territoriale et d’affirmation des métropoles correspondant au transfert des parties de services de l’État participant aux missions de gestion du fonds européen de développement régional). En effet, chaque année, la LFI est construite sur des hypothèses qui font l’objet d’ajustements en gestion, notamment sur les droits d’option ou sur les postes devenant vacants en année n. L’écart entre ces prévisions et le réel constaté en gestion induit un écart corrigé dans la loi de finances pour l’année suivante.
 
 <!-- p. 545 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques de l'écologie, du développement et de la Justification au premier euro mobilité durables Programme n° 217 545 -->
 
 Hors action 22 correspondant aux personnels transférés aux collectivités territoriales, la sous-consommation du plafond d’emplois 2022 s’établit à 236 ETPT.
 
@@ -20778,7 +20259,6 @@ Les évolutions des parts relatives de chaque type de service dans le total des�
 L’administration centrale comprend : les effectifs de l’action 07 (secrétariat général, inspection générale de l’environnement et du développement durable – IGEDD – hors inspecteurs des missions d’inspection générale territoriales) ; de l’action 08 (direction générale des infrastructures, des transports et des mobilités – DGITM –) ; de l’action 11 (direction générale des affaires maritimes, de la pêche et de l’aquaculture – DGAMPA –) ; de l’action 13 (direction générale de l’aménagement, du logement et de la nature/direction de l’eau et de la biodiversité – DGALN/DEB –) ; de l’action 15 (direction générale de l’aménagement, du logement et de la nature/direction de l’habitat de l’urbanisme et des paysages – DGALN/DHUP) ; de l’action 16 (direction générale de la prévention des risques – DGPR –) ; de l’action 23 (direction générale de l’énergie et du climat – DGEC –) ; de l’action 28 (commissariat général au développement durable).
 
 <!-- p. 546 -->
-<!-- entete-page: 546 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 Justification au premier euro PLR 2022 -->
 
 Les services régionaux  comprennent : les effectifs des services régionaux et interrégionaux ou inter-départementaux, soit ceux des directions régionales de l’environnement, de l’aménagement et du logement (DREAL), de la direction régionale et interdépartementale de l’environnement, de l’aménagement et transports d’Île-de-France (DRIEAT), de la direction régionale et interdépartementale de l’hébergement et du logement d’Île-de-France (DRIHL), des directions interrégionales de la mer (DIRM), des directions interdépartementales des routes (DIR) et des directions de l’environnement, de l’aménagement et du logement (DEAL).
 
@@ -20814,7 +20294,6 @@ En 2022, le programme 217 a regroupé les emplois du pôle ministériel à l’e
 L’outil « Système d’agrégation en ligne du suivi d’activité » (SALSA) ainsi que le système d’information de gestion des ressources humaines RenoiRH constituent l’outil de base pour cet exercice, qui est complété au besoin par des données issues d’autres outils de suivi des effectifs (INDIA-Rému ou l’Observatoire des rémunérations).
 
 <!-- p. 547 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques de l'écologie, du développement et de la Justification au premier euro mobilité durables Programme n° 217 547 -->
 
 La ventilation des emplois par programme de politique publique prévue en 2022 est globalement respectée en exécution.
 
@@ -20859,7 +20338,6 @@ Les dépenses de prestations sociales du programme 217 s’élèvent en 2022 à 
 - les allocations de retour à l’emploi qui ont concerné 940 agents pour un montant de 5,34 M€.
 
 <!-- p. 548 -->
-<!-- entete-page: 548 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p548-t149 pages=548 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -20915,7 +20393,6 @@ La revalorisation de 3,5 % de la valeur du point d’indice de la fonction publ
 Le GVT positif s’est élevé à 23,8 M€, soit un taux de 1,92 %, tandis que le GVT négatif a généré une économie de 16,57 M€ soit 0,86 % de la masse salariale totale consommée. Au total, le glissement vieillesse technicité a présenté en 2022 un solde de 7,28 M€, soit 0,38 % de la masse salariale totale consommée.
 
 <!-- p. 549 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques de l'écologie, du développement et de la Justification au premier euro mobilité durables Programme n° 217 549 -->
 
 La ligne « Autres » de la rubrique « Rebasage de dépenses au profil atypique – hors GIPA » intègre principalement le versement des droits relatifs à l’indemnité spécifique de service et l’indemnité spéciale (soldes ISS) suite à la bascule au RIFSEEP des corps techniques réalisée en 2021 (75,8 M€) et celle des IPEF réalisée auparavant (1,21 M€), les dépenses couvertes par fonds de concours 2022 (8,92 M€), dont principalement la rémunération des OPA mis à disposition en application de la loi du 26 octobre 2009, les rétablissements de crédits ( -8,88 M€), les indemnités spécifiques de rupture conventionnelle (1,74 M€) et l’aide exceptionnelle inflation (1,01 M€).
 
@@ -20964,7 +20441,6 @@ Les coûts moyens prévus dans le projet annuel de performance pour l’année 2
 <!-- /tableau -->
 
 <!-- p. 550 -->
-<!-- entete-page: 550 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 Justification au premier euro PLR 2022 -->
 
 Au titre de l’année 2022, les personnels du MTECT ont bénéficié de mesures catégorielles à hauteur de 14,6 M€ (hors CAS pensions), dont notamment la poursuite de la mise en œuvre du protocole « Parcours professionnels, carrières et rémunérations » (0,82 M€), la bascule au RIFSEEP des corps techniques et la fonctionnarisation des postes et l’application de cotations différenciées au regard des fonctions exercées (5,89 M€), des mesures indemnitaires en faveur des ouvriers des parcs et ateliers (1,05 M€), des catégories B (1,03 M€), des catégories C (0,97 M€) et des militaires dans le cadre de la nouvelle politique de rémunération des militaires (0,66 M€).
 
@@ -20987,7 +20463,6 @@ Cette enveloppe a été abondée en cours de gestion, permettant de mettre en œ
 Les montants de la colonne « Réalisation Titre 3 » intègrent aussi les dépenses imputées en titre 6.
 
 <!-- p. 551 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques de l'écologie, du développement et de la Justification au premier euro mobilité durables Programme n° 217 551 -->
 
 ### Dépenses pluriannuelles
 
@@ -21036,7 +20511,6 @@ La signature des contrats a été réalisée le 30 septembre 2014, avec la soci�
 <!-- /tableau -->
 
 <!-- p. 552 -->
-<!-- entete-page: 552 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p552-t164 pages=552 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -21070,7 +20544,6 @@ La signature des contrats a été réalisée le 30 septembre 2014, avec la soci�
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 553 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques de l'écologie, du développement et de la Justification au premier euro mobilité durables Programme n° 217 553 -->
 
 Le montant des restes à payer (engagements non couverts par des paiements) constatés à l’issue de la gestion 2021 était de 614,28 M€. Le montant des engagements relevés dans Chorus pour la gestion 2022 est de 207,12 M€.
 
@@ -21085,7 +20558,6 @@ Ce montant total des restes à payer enregistrés fin 2022 est en baisse de 48,9
 En 2023, un volume de CP de 68,52 M€ sera consacré au règlement de ces restes à payer. L’essentiel de ces paiements est constitué des échéances des contrats du bail emphytéotique de la Grande Arche et du crédit-bail de la tour Séquoia, qui s’exécutent sur plus de vingt annuités.
 
 <!-- p. 554 -->
-<!-- entete-page: 554 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -21132,7 +20604,6 @@ En 2023, un volume de CP de 68,52 M€ sera consacré au règlement de ces rest
 <!-- /tableau -->
 
 <!-- p. 555 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques de l'écologie, du développement et de la Justification au premier euro mobilité durables Programme n° 217 555 -->
 
 Après le traitement des retraits d’engagements antérieurs (REJB et recyclages), le total réel des dépenses de fonctionnement courant au titre de la sous-action 1 s’élève à 801 683 € en AE et 796 017 € en CP.
 
@@ -21178,7 +20649,6 @@ Les principaux écarts avec la prévision sont les suivants :
 - sur les dépenses d’information et de communication, le programme 217 a pris en charge la campagne de communication « France services », pour un montant de 2,4 M€, financé par un transfert en provenance de la direction générale des collectivités locales, ainsi que des dépenses événementielles non prévues (COP 27, COP 15, salon des maires, présentation du plan de sobriété, conseils nationaux de la refondation) ;
 
 <!-- p. 556 -->
-<!-- entete-page: 556 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 Justification au premier euro PLR 2022 -->
 
 - sur les dépenses de documentation, le retard pris par la notification du marché interministériel Lexis-Nexis a occasionné un surcoût, compte tenu de la nécessité d’engager un marché de régularisation. Une partie de l’écart s’explique aussi par le décalage des refacturations de dépenses documentaires aux programmes métiers de 2022 à 2023 ;
 
@@ -21223,7 +20693,6 @@ Concernant l’exploitation et la maintenance des bâtiments, le niveau d’enga
 Par ailleurs, les dépenses relatives à la sécurité incendie sont plus élevées que la prévision, cette dernière tenant compte de rétablissements de crédits.
 
 <!-- p. 557 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques de l'écologie, du développement et de la Justification au premier euro mobilité durables Programme n° 217 557 -->
 
 En revanche, les dépenses de loyers ont été plus faibles que prévu, compte tenu des montants des taxes et des charges au titre du BEA de l’Arche.
 
@@ -21263,7 +20732,6 @@ S’agissant de la construction de l’environnement numérique, l’écart est 
 Par ailleurs, concernant la politique technique et fonctionnement des infrastructures, l’écart s’explique en partie par le report du chantier prévoyant le passage à une solution bureautique/travail collaboratif en « offre cloud », à des dépenses de consolidation des infrastructures d’hébergement et, en raison du contexte international, à des commandes passées avant l’échéance des marchés afin d’éviter toute rupture de service. De plus, il y a eu des ajustements en cours d’année selon les besoins réels notamment pour ce qui concerne les cartes agents. Enfin, l’écart est également lié à la revalorisation des accès au RIE car même si le nouveau marché est globalement plus favorable sur les coûts d’abonnement, le changement d’opérateurs d’une grande partie des liaisons génère des coûts de mise en œuvre significatifs.
 
 <!-- p. 558 -->
-<!-- entete-page: 558 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 Justification au premier euro PLR 2022 -->
 
 Enfin, en ce qui concerne les crédits relatifs à l’exploitation et évolution des systèmes d’information des activités support, l’écart est lié notamment à des décalages dans la réalisation de projets (notamment dans le domaine finances et la « repriorisation » de projets SI au sein du secrétariat général), à la prise en charge d’un nouveau projet visant à la dématérialisation du courrier au sein du SG, au report de la refonte de l’outil de suivi des activités juridiques et surtout, au décalage dans la production des recettes de certains projets, ce qui a permis de financer en partie les besoins de consolidation des infrastructures.
 
@@ -21296,7 +20764,6 @@ La dépense globale d’action sociale et prévention des risques professionnels
 La consommation en AE et CP des activités de formation est moindre que la prévision. En effet, dans un contexte de prudence sur le plan sanitaire, un grand nombre de formations se sont encore tenues en distanciel, générant des économies importantes en 2022 en matière de déplacement et de fonctionnement. Par ailleurs, le renouvellement d’un bail prévu en 2022 a dû être différé à 2023 en raison de retards de transmission du bailleur.
 
 <!-- p. 559 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques de l'écologie, du développement et de la Justification au premier euro mobilité durables Programme n° 217 559 -->
 
 Concernant les dépenses de personnel HT2, l’écart très significatif entre prévision et exécution s’explique par l’imputation sur cette activité de crédits issus d’un mouvement de fongibilité asymétrique destiné à permettre des versements de crédits de rémunération pour les opérateurs du ministère (26,72 M€ imputés sur cette activité, hors ENTPE et ENPC, et 27,55 M€ au total).
 
@@ -21330,7 +20797,6 @@ Par ailleurs, les dépenses relatives au partenariat associatif restent globalem
 Après le retraitement des retraits d’engagements antérieurs (REJB et recyclages), le total réel des dépenses de fonctionnement courant au titre de la sous-action 7 s’élève à 1 103 432 € en AE et 1 121 213 € en CP pour une prévision de 697 101 € en AE et en CP.
 
 <!-- p. 560 -->
-<!-- entete-page: 560 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 Justification au premier euro PLR 2022 -->
 
 L’écart à la prévision en AE et CP s’explique notamment par un virement de crédits de la direction générale de la prévention des risques (DGPR) pour pourvoir aux besoins d’installation d’un bureau enquête accident «  Risques » (BEA-RI) mis en place consécutivement à l’accident industriel survenu le 26 septembre 2019 à Rouen (incendie de l’usine Lubrizol).
 
@@ -21372,7 +20838,6 @@ L’écart entre la prévision et l’exécution est détaillé dans le volet «
 <!-- /tableau -->
 
 <!-- p. 561 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques de l'écologie, du développement et de la Justification au premier euro mobilité durables Programme n° 217 561 -->
 
 <!-- tableau id=p561-t161 pages=561 -->
 - **Titre** : ACTION 09 – Personnels oeuvrant pour les politiques du programme "Sécurité et éducation routières"
@@ -21416,7 +20881,6 @@ L’écart entre la prévision et l’exécution est détaillé dans le volet «
 <!-- /tableau -->
 
 <!-- p. 562 -->
-<!-- entete-page: 562 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p562-t191 pages=562 -->
 - **Titre** : ACTION 13 – Personnels œuvrant pour la politique de l'eau et de la biodiversité
@@ -21451,7 +20915,6 @@ L’écart entre la prévision et l’exécution est détaillé dans le volet «
 <!-- /tableau -->
 
 <!-- p. 563 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques de l'écologie, du développement et de la Justification au premier euro mobilité durables Programme n° 217 563 -->
 
 <!-- tableau id=p563-t152 pages=563 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -21487,7 +20950,6 @@ L’écart entre la prévision et l’exécution est détaillé dans le volet «
 <!-- /tableau -->
 
 <!-- p. 564 -->
-<!-- entete-page: 564 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p564-t161 pages=564 -->
 - **Titre** : ACTION 18 – Personnels relevant de programmes d'autres ministères
@@ -21532,7 +20994,6 @@ L’écart entre la prévision et l’exécution est détaillé dans le volet «
 <!-- /tableau -->
 
 <!-- p. 565 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques de l'écologie, du développement et de la Justification au premier euro mobilité durables Programme n° 217 565 -->
 
 <!-- tableau id=p565-t194 pages=565 -->
 - **Titre** : ACTION 23 – Personnels œuvrant pour les politiques de l'énergie et du climat
@@ -21567,7 +21028,6 @@ L’écart entre la prévision et l’exécution est détaillé dans le volet «
 Après le retraitement des retraits d’engagements antérieurs (REJB et recyclages), le total réel des dépenses de fonctionnement courant au titre de l’action 25 s’élève à 2 294 006 € en AE et 1 841 575 € en CP.
 
 <!-- p. 566 -->
-<!-- entete-page: 566 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p566-t152 pages=566 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -21613,7 +21073,6 @@ Après le retraitement des retraits d’engagements antérieurs (REJB et recycla
 <!-- /tableau -->
 
 <!-- p. 567 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques de l'écologie, du développement et de la Justification au premier euro mobilité durables Programme n° 217 567 -->
 
 Les crédits de l’ACNUSA de titre 3 sont destinés à couvrir ses dépenses dans les 4 domaines suivants  : fonctionnement général, études, communication et documentation et le contentieux.
 
@@ -21646,7 +21105,6 @@ L’année 2022 n’a pas connu d’événement exceptionnel. Les dépenses conc
 L’écart s’explique par le rythme de traitement des contentieux par le tribunal administratif et la cour administrative d’appel de Paris. Le nombre de recours traités par les juridictions administratives en 2022 a permis de réduire le stock des dossiers en instance. Les décisions favorables à l’Autorité ne dissuadent cependant pas les personnes poursuivies à se lancer dans de nouveaux recours.
 
 <!-- p. 568 -->
-<!-- entete-page: 568 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p568-t161 pages=568 -->
 - **Titre** : ACTION 27 – Commission de régulation de l'énergie (CRE)
@@ -21682,7 +21140,6 @@ De plus, une dotation de fin d’année en CP, a permis d’anticiper le paiemen
 Il est par ailleurs à noter que deux conventions de sous-location ont été signées en 2022 pour 3 des 7 étages occupés par la CRE.
 
 <!-- p. 569 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques de l'écologie, du développement et de la Justification au premier euro mobilité durables Programme n° 217 569 -->
 
 #### ACTION
 
@@ -21708,7 +21165,6 @@ Il est par ailleurs à noter que deux conventions de sous-location ont été sig
 <!-- /tableau -->
 
 <!-- p. 570 -->
-<!-- entete-page: 570 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 Justification au premier euro PLR 2022 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -21757,7 +21213,6 @@ En projet de loi de finances 2022, les subventions pour charges de service publi
 Ces montants ont été ramenés respectivement à 26,93 M€ et 19,19 M€ après mise en réserve.
 
 <!-- p. 571 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques de l'écologie, du développement et de la Justification au premier euro mobilité durables Programme n° 217 571 -->
 
 Compte tenu des mouvements intervenus en gestion, le montant des crédits finalement alloués aux deux opérateurs de l’État (sur la catégorie 32 et relevant de l’action 5) s’est élevé en 2022 à 47,09 M€, dont 27,14 M€ pour l’ENPC et 19,95 M€ pour l’ENTPE.
 
@@ -21812,7 +21267,6 @@ L’ENTPE et l’ENPC ont consommé la totalité de leurs emplois sous plafond.
 <!-- /tableau -->
 
 <!-- p. 572 -->
-<!-- entete-page: 572 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 Opérateurs PLR 2022 -->
 
 ## Opérateurs
 
@@ -21853,7 +21307,6 @@ Conseil d’administration : 24 membres dont :
 Contrôleur budgétaire : CBCM au MTECT (contrôle budgétaire a posteriori)
 
 <!-- p. 573 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques de l'écologie, du développement et de la Opérateurs mobilité durables Programme n° 217 573 -->
 
 <!-- tableau id=p573-t149 pages=573 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -21901,7 +21354,6 @@ Contrôleur budgétaire : CBCM au MTECT (contrôle budgétaire a posteriori)
 <!-- /tableau -->
 
 <!-- p. 574 -->
-<!-- entete-page: 574 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 Opérateurs PLR 2022 -->
 
 Le montant en LFI 2022 de la SCSP de l’ENPC s’élevait à 27,30 M€, soit après mise en réserve, une dotation initiale de 26,93 M€. Le programme 217 a aussi versé :
 
@@ -21942,7 +21394,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 575 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques de l'écologie, du développement et de la Opérateurs mobilité durables Programme n° 217 575 -->
 
 <!-- tableau id=p575-t141 pages=575 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -21982,7 +21433,6 @@ Le fonds de roulement de 13,77 M€ est en diminution par rapport à 2021 (14,7
 La capacité d’autofinancement s’est elle aussi amenuisée compte tenu des résultats en baisse (0,41  M€) par rapport à 2021 (3,23 M€).
 
 <!-- p. 576 -->
-<!-- entete-page: 576 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p576-t141 pages=576 -->
 - **Titre** : TRÉSORERIE
@@ -22022,7 +21472,6 @@ Le ratio de liquidité est de 167 jours soit une baisse de 35 jours par rapport 
 <!-- /tableau -->
 
 <!-- p. 577 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques de l'écologie, du développement et de la Opérateurs mobilité durables Programme n° 217 577 -->
 
 <!-- tableau id=p577-t130 pages=577 -->
 - **Unité** : (en milliers d'euros)
@@ -22086,7 +21535,6 @@ Le ratio de liquidité est de 167 jours soit une baisse de 35 jours par rapport 
 <!-- /tableau -->
 
 <!-- p. 578 -->
-<!-- entete-page: 578 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p578-t127 pages=578 -->
 - **Unité** : (en milliers d'euros)
@@ -22141,7 +21589,6 @@ En 2022, la réalisation des emplois autorisés se situe à 473 ETPT, dont 307�
 Les 24 autres emplois en fonction dans l’opérateur correspondent aux 25 ingénieurs des ponts, des eaux et des forêts mis à disposition de l’ENPC à titre gratuit. Pour rappel, l’ENPC bénéficie du régime des « responsabilités et compétences élargies » (RCE) depuis le 1er janvier 2016.
 
 <!-- p. 579 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques de l'écologie, du développement et de la Opérateurs mobilité durables Programme n° 217 579 -->
 
 #### OPÉRATEUR ENTPE - Ecole nationale des travaux publics de l'Etat
 
@@ -22184,7 +21631,6 @@ Présidente du Conseil d’administration  : Élisabeth Crépon
 Contrôleur budgétaire : CBCM au MTECT (contrôle budgétaire a posteriori)
 
 <!-- p. 580 -->
-<!-- entete-page: 580 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p580-t149 pages=580 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -22237,7 +21683,6 @@ Plusieurs opérations, permettant des économies d’énergie, une baisse des é
 - gestion des eaux pluviales, des eaux de nappe ;
 
 <!-- p. 581 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques de l'écologie, du développement et de la Opérateurs mobilité durables Programme n° 217 581 -->
 
 - rénovation de la piscine et de ses vestiaires ;
 
@@ -22293,7 +21738,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 Les autres subventions, revenus d’activité et autres produits sont légèrement en hausse par rapport à 2021. Le résultat est bénéficiaire (0,79 M€), dans une moindre mesure qu’en 2021 (1,75 M€).
 
 <!-- p. 582 -->
-<!-- entete-page: 582 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 Opérateurs PLR 2022 -->
 
 Le BI présentait un résultat prévisionnel déficitaire de 0,066 M€ alors que le résultat du compte financier fait apparaître un excédent de 0,79 M€, soit un écart de +0,85 M€. Cet écart est expliqué par des avances reçues plus tôt que prévu sur un projet européen, des écarts sur les estimations de payes, charges et dossiers de vacations non aboutis pour être mis en paye et des dépenses dans le cadre du marché UGAP ayant dû être reportées. D’autre part, les travaux réalisés permettent de réaliser les premières économies de fluides. Il y a par ailleurs un décalage entre le versement de l’intracting et le non-paiement des sommes dues au titre de la mise en place du nouveau SI pour insatisfaction, et enfin des reports de travaux.
 
@@ -22333,7 +21777,6 @@ L’écart par rapport au montant inscrit au budget initial s’explique par des
 <!-- /tableau -->
 
 <!-- p. 583 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques de l'écologie, du développement et de la Opérateurs mobilité durables Programme n° 217 583 -->
 
 <!-- tableau id=p583-t130 pages=583 -->
 - **Unité** : (en milliers d'euros)
@@ -22397,7 +21840,6 @@ L’écart par rapport au montant inscrit au budget initial s’explique par des
 <!-- /tableau -->
 
 <!-- p. 584 -->
-<!-- entete-page: 584 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p584-t127 pages=584 -->
 - **Unité** : (en milliers d'euros)
@@ -22454,7 +21896,6 @@ Le schéma d’emplois 2022 a été conforme à la LFI (maintien par rapport à 
 # PROGRAMME 355 : Charge de la dette de SNCF Réseau reprise par l'État (crédits évaluatifs)
 
 <!-- p. 586 -->
-<!-- entete-page: 586 Charge de la dette de SNCF Réseau reprise par l'État (crédits évaluatifs) Programme n° 355 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -22471,7 +21912,6 @@ Les crédits du programme correspondent aux charges d’intérêt résultant de 
 Le responsable du programme est le directeur général du Trésor, auquel est rattachée l’Agence France Trésor (AFT), service à compétence nationale chargé de la gestion des emprunts et de la trésorerie de l’État. L’AFT assure la mise en paiement des échéances de la dette reprise de SNCF Réseau. Les crédits de ce programme sont évaluatifs, comme pour la charge sur la dette d’État, car une partie des emprunts est à taux variables ou indexée sur l’inflation. La charge budgétaire sur ces emprunts dépend de l’évolution des taux d’intérêt ou de l’inflation, qui ne sont pas sous le contrôle de l’administration.
 
 <!-- p. 587 -->
-<!-- entete-page: PLR 2022 Charge de la dette de SNCF Réseau reprise par l'État (crédits évaluatifs) Présentation des crédits et des dépenses fiscales Programme n° 355 587 -->
 
 ## Présentation des crédits
 
@@ -22506,7 +21946,6 @@ Le responsable du programme est le directeur général du Trésor, auquel est ra
 <!-- /tableau -->
 
 <!-- p. 588 -->
-<!-- entete-page: 588 Charge de la dette de SNCF Réseau reprise par l'État (crédits évaluatifs) Programme n° 355 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -22547,7 +21986,6 @@ Le responsable du programme est le directeur général du Trésor, auquel est ra
 <!-- /tableau -->
 
 <!-- p. 589 -->
-<!-- entete-page: PLR 2022 Charge de la dette de SNCF Réseau reprise par l'État (crédits évaluatifs) Présentation des crédits et des dépenses fiscales Programme n° 355 589 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -22570,7 +22008,6 @@ Le responsable du programme est le directeur général du Trésor, auquel est ra
 <!-- /tableau -->
 
 <!-- p. 590 -->
-<!-- entete-page: 590 Charge de la dette de SNCF Réseau reprise par l'État (crédits évaluatifs) Programme n° 355 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -22609,7 +22046,6 @@ Les crédits portés par ce programme visent à enregistrer la charge de la dett
 <!-- /tableau -->
 
 <!-- p. 591 -->
-<!-- entete-page: PLR 2022 Charge de la dette de SNCF Réseau reprise par l'État (crédits évaluatifs) Justification au premier euro Programme n° 355 591 -->
 
 <!-- tableau id=p591-t164 pages=591 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -22643,7 +22079,6 @@ Les crédits portés par ce programme visent à enregistrer la charge de la dett
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 592 -->
-<!-- entete-page: 592 Charge de la dette de SNCF Réseau reprise par l'État (crédits évaluatifs) Programme n° 355 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -22684,7 +22119,6 @@ La structure à fin 2022 des engagements est présentée ci-après, par type d�
 <!-- /tableau -->
 
 <!-- p. 593 -->
-<!-- entete-page: PLR 2022 Charge de la dette de SNCF Réseau reprise par l'État (crédits évaluatifs) Justification au premier euro Programme n° 355 593 -->
 
 ##### Ventilation par année d’échéance du principal de la dette de SNCF Réseau reprise par l’État
 

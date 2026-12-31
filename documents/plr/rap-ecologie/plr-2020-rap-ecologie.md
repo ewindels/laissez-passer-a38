@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -287,7 +286,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 ## ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Écologie développement et mobilité durables Mission PLR 2020 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -322,7 +320,6 @@ L’État continue également de soutenir le développement des transports urbai
 En matière de mobilités actives, à l’issue de l’appel à projets lancé en 2020, 186 projets lauréats, sur 127 territoires bénéficieront d’une aide totale de 70 M€ de subventions afin de réaliser des projets d’aménagements cyclables dont le budget total se monte à 425 M€. Concernant la mobilité partagée, le Gouvernement a poursuivi la mobilisation pour le covoiturage du quotidien, avec l’objectif de tripler le nombre de trajets covoiturés d’ici 2024. Dans ce cadre a été développée la start-up d’État « Preuve de covoiturage » destinée à faciliter la mise en place de dispositifs d’aides financières par les collectivités locales et les entreprises.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2020 Écologie développement et mobilité durables Mission 11 -->
 
 Dans le secteur du transport routier, l’année 2020 a également été marquée par les négociations relatives à la mise en place d’un accord avec le Royaume-Uni, à la suite de son retrait de l’Union européenne et la préparation des mesures spécifiques aux transports routiers, indispensables à une continuité des échanges économiques.
 
@@ -347,7 +344,6 @@ Le ministère a également coordonné les travaux des groupes de travail sur l�
 Les actions de l’État en terme de prévention des risques répondent à des problématiques toujours plus d'actualité : crise sanitaire, accidents industriels, crues violentes dans l’Arc méditerranéen accentuées par le réchauffement climatique. En 2020, le ministère s’est mobilisé autour de la gestion des risques liés aux produits chimiques, notamment biocides, la promulgation de la loi anti-gaspillage et ses textes d’application pour tracer une perspective de retrait progressif des plastiques à usage unique et les conséquences de l’incendie dit de "Lubrizol" en 2019. L’Autorité de sûreté nucléaire  (ASN) a multiplié les actions prospectives pour la poursuite du fonctionnement des réacteurs nucléaires au-delà de 40 ans ou pour les conditions du démarrage de l’EPR de Flamanville. Enfin, l’accélération des programmes d’action de prévention des inondations et la budgétisation du fonds de prévention des risques naturels majeurs (dit "fonds Barnier") ainsi que le renforcement du plan contre les risques sismiques aux Antilles permettent de mieux anticiper. De nombreux opérateurs appuient l'État dans ces politiques publiques, dont l'Agence de la transition écologique (ADEME), qui poursuit des objectifs ambitieux en matière de transformations sociales et économiques. Elle mène, en France, de nombreuses actions auprès des différents acteurs dans le domaine de la transition énergétique et environnementale.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Écologie développement et mobilité durables Mission PLR 2020 -->
 
 La prévision et la recherche météorologiques et climatiques constituent par ailleurs des activités essentielles à la sécurité des personnes et des biens. Météo-France se doit donc d’être à la pointe de la recherche et des dernières avancées scientifiques en la matière. Ainsi, le renouvellement des moyens de calcul intensif de l’établissement (supercalculateur) a été engagé en 2019 dans le but d’augmenter les capacités de calcul d’un facteur 5. Grâce à la mise en route du supercalculateur fin 2020, Météo-France dispose d’une infrastructure de calcul intensif, avec un niveau de performance global qui se rapproche de celui des pays les mieux positionnés en la matière (États-Unis, Japon, Royaume-Uni). Ce projet est matérialisé dans le contrat entre le ministère de la transition écologique, le ministère des comptes publics et Météo-France, qui a sécurisé les ressources financières apportées par l’État à l’établissement sur cinq ans. Des crédits du fonds pour la transformation de l’action publique permettent également d’accompagner le plan de transformation de l’établissement.
 
@@ -362,7 +358,6 @@ Avec plus de 190 000 dossiers de demande d’aide déposés à l’ANAH, la pri
 La mobilisation constante de la société est indispensable pour accélérer la transition écologique. Depuis sa création, le ministère assure une mission d’éducation, de sensibilisation et de mobilisation. Une nouvelle étape a été franchie avec la convention citoyenne pour le climat dont les propositions ont été présentées en juin 2020. Réunissant 150 citoyens, la convention a formulé 149 propositions pour atteindre une baisse d’au moins 40 % des Émissions de gaz à effet de serre d’ici 2030. Les travaux pour la mise en œuvre des mesures se poursuivront en 2021. La mobilisation passe aussi par l’engagement des agents de l’État. C’est l’objectif du plan Services publics écoresponsables. Lancé par le 4ème Conseil de défense écologique, qui s'est tenu le 12 février 2020, il a pour ambition d’accélérer la transition écologique des services publics dans leur fonctionnement et leurs missions.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2020 Écologie développement et mobilité durables Mission 13 -->
 
 ### BILAN DES RÉFORMES
 
@@ -403,7 +398,6 @@ L’année 2020 a vu l’aboutissement de réformes structurantes relevant des p
 Au-delà de la poursuite du programme pluriannuel de modernisation « AM 2022 », les principales réformes concernant les affaires maritimes en 2020 sont le basculement des entreprises du secteur à la déclaration sociale nominative (DSN) qui se poursuit en 2021 et la rationalisation des implantations des écoles relevant du programme 205 (ENSM et ENSAM) et de l'UCEM pour préparer son déménagement en 2021 sur le site du CVRH de Nantes.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Écologie développement et mobilité durables Mission PLR 2020 -->
 
 ### CONTRIBUTION AU PLAN FRANCE RELANCE
 
@@ -438,7 +432,6 @@ Dans le cadre de ce projet, les démarches mises en place devront répondre aux 
 Les réflexions s’appuieront sur des compétences financières et une vision métier pour identifier les indicateurs de coûts pertinents et construire un modèle à partir des données opérationnelles (métier et ressources humaines), comptables ou budgétaires.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2020 Écologie développement et mobilité durables Mission 15 -->
 
 <!-- tableau id=p015-t150 pages=15 lignes=AE|CP -->
 - **Titre** : CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
@@ -491,7 +484,6 @@ Dans ce cadre, la mission Écologie, développement et mobilité durables a cont
 - A hauteur de 575 M€ en AE et 455 M€ en CP à « MaPrimeRénov’ », nouveau dispositif issu de la réforme du crédit d'impôt transition énergétique
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Écologie développement et mobilité durables Mission PLR 2020 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -533,7 +525,6 @@ Dans ce cadre, la mission Écologie, développement et mobilité durables a cont
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2020 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Écologie développement et mobilité durables Mission 17 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -603,10 +594,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Écologie développement et mobilité durables Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2020 -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2020 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Écologie développement et mobilité durables Mission 19 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -762,10 +751,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2020 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Écologie développement et mobilité durables Mission 21 -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Écologie développement et mobilité durables Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -871,7 +858,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2020 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Écologie développement et mobilité durables Mission 23 -->
 
 <!-- p. 25 -->
 
@@ -882,7 +868,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 ## INFRASTRUCTURES ET SERVICES DE TRANSPORTS
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Infrastructures et services de transports Programme n° 203 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -905,7 +890,6 @@ Parallèlement, en réponse à la situation préoccupante des lignes de desserte
 Les trains d’équilibre du territoire (TET), dont l’État est autorité organisatrice, ont été impactés en 2020 par la crise sanitaire avec une baisse de fréquentation de près de 35 %. Le plan de relance comprend 100 M€ d’investissements pour la rénovation de matériel roulant et d’installations de maintenance.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2020 Infrastructures et services de transports BILAN STRATÉGIQUE Programme n° 203 27 -->
 
 Les travaux de la section transfrontalière de la liaison ferroviaire Lyon-Turin se sont poursuivis sous la maîtrise d’ouvrage du promoteur public binational Tunnel Euralpin Lyon Turin (TELT). Fin 2020, près de 30 kilomètres de galeries ont été creusées, sur les 164 kilomètres au total.
 
@@ -934,7 +918,6 @@ La transformation de la Société du Canal Seine Nord Europe en établissement p
 Dans le domaine portuaire, les opérations d’investissement se sont poursuivies, et le soutien du plan de relance a permis d’engager 30 M€ supplémentaires en 2020 en faveur de la transition écologique des ports (électricité à quai, report modal …). L’année 2020 a également été marquée par la poursuite des travaux de préfiguration du nouvel établissement HAROPA, intégrant les ports de l’axe Seine (Le Havre, Rouen et Paris), qui sera créé au 1er juin 2021.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Infrastructures et services de transports Programme n° 203 BILAN STRATÉGIQUE PLR 2020 -->
 
 En ce qui concerne l’intermodalité dans le domaine du fret, le soutien et l’accompagnement à la mise en œuvre de solutions de report modal alternatives au transport routier de longue distance, s’appuyant sur des services de transport combiné par caisse, d’autoroutes ferroviaires/ferroutage et d’autoroutes de la mer, se sont poursuivis. Ceci se traduit notamment par la prolongation de l’aide au transport combiné déjà existante pour une nouvelle période de 5 ans ayant reçu l’accord de la Commission européenne le 29 octobre 2019.
 
@@ -959,7 +942,6 @@ Le programme d’engagements volontaires pour l'environnement qui permet un acco
 La mobilisation des moyens du PIA dans le cadre de la gouvernance en place s’est poursuivie sur le sujet (trains hydrogène par exemple).
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2020 Infrastructures et services de transports BILAN STRATÉGIQUE Programme n° 203 29 -->
 
 Dans le secteur du transport routier, l’année 2020 a été marquée par l’adoption du paquet Mobilité I qui conduit à des avancées significatives pour une concurrence équilibrée et pour une meilleure protection des salariés du secteur accompagnées d’un renforcement des moyens de contrôle. L’année 2020 a également été marquée par les négociations relatives à la mise en place d’un accord avec le Royaume-Uni, à la suite de sa sortie de l’Union européenne et la préparation des mesures spécifiques aux transports routiers, indispensables à une continuité des échanges économiques.
 
@@ -992,7 +974,6 @@ L’impact de la crise sanitaire a pu être maîtrisé à la fois en matière de
 ### INDICATEUR 3.3 Contrôle des transports routiers
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Infrastructures et services de transports Programme n° 203 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1050,7 +1031,6 @@ Champ : opérations de développement du réseau routier national non concédé.
 Sources des données : système d’informations financières DGITM (direction générale des infrastructures, des transports et de la mer).
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Infrastructures et services de transports Programme n° 203 31 -->
 
 Le calcul de ce sous-indicateur repose sur le montant de l’investissement et sur le bénéfice socio-économique actualisé (1).
 
@@ -1097,7 +1077,6 @@ Le bilan socio-économique de la remise à niveau de la ligne Lourches-Valencien
 Dans le domaine routier, trois opérations pour lesquelles la rentabilité socio-économique est calculée ont fait l’objet d'une première affectation d'autorisations d'engagement au titre des travaux en 2019. La réalisation 2020 est de 3,3 (valeur médiane). Celle-ci est strictement conforme à la prévision actualisée.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Infrastructures et services de transports Programme n° 203 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Il est à noter que cette valeur est plutôt élevée pour les projets routiers (ceux-ci présentent de manière usuelle un Bénéfice sur Investissement (B/I) compris entre 1,5 et 2,5) et bénéficie de la très forte rentabilité socio-économique de la desserte du Bassin d’Arcachon. En effet, cette opération affiche un B/I de 46 en raison d’une très forte amélioration des conditions de circulation sur l’axe après aménagement sachant que celui-ci présente actuellement régulièrement de très importantes zones de congestion.
 
@@ -1146,7 +1125,6 @@ Périmètre : hors dépenses d'investissements, frais financiers et de contract
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Infrastructures et services de transports Programme n° 203 33 -->
 
 Commentaires techniques
 
@@ -1208,7 +1186,6 @@ Sources des données  : système d’information image qualité des ouvrages d�
 La démarche « Image qualité des ouvrages d’art du réseau routier national (IQOA) », mise en œuvre depuis 1995, permet d’évaluer l’État des ouvrages d’art du réseau routier national à partir de catalogues de désordres permettant de les classer suivant leur État et d’identifier ceux susceptibles de poser des problèmes structurels. Un tiers environ des ouvrages est inspecté chaque année.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Infrastructures et services de transports Programme n° 203 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 L’ensemble des données recueillies par la démarche lQOA est traduit par un classement de l’État des ouvrages d’art :
 
@@ -1255,7 +1232,6 @@ Les arrêts de navigation sont saisis sur la base « Avis à la batellerie ».
 Le coût provisoire 2020 des opérations de régénération du réseau ferré s’établit à un niveau élevé par rapport à 2019 et au coût prévisionnel 2020 (+5,8% par rapport à 2019 et +9% par rapport à la prévision actualisée). Le coût du GOPEQ est fortement influencé par le coût de production en "Suites Rapides" (méthode de renouvellement rapide des voies par l’utilisation d’une usine roulante, intégrant une succession d’engins de travaux mécanisés lourds, intervenant de façon simultanée et réalisée par des entreprises externes), qui représente environ 60 à 65% des GOPEQ réalisés. Ces écarts importants s’expliquent par le fait que la production a été très perturbée par la crise sanitaire liée à l’épidémie de Covid-19. En effet, des chantiers ont été préparés et finalement reportés avec pour conséquence des dépenses comptabilisées sans production ; d’autres ont vu leur durée de réalisation allongée pour assurer un maximum de production ; d’autres encore ont fait l’objet d’arbitrages au profit du traitement de zones en urgence (mesures conservatoires pour éviter une baisse de performance). Enfin, des surcoûts au titre de l’application des mesures sanitaires ont été supportés par les entreprises de travaux publics, et répercutés dans les comptes de SNCF Réseau.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Infrastructures et services de transports Programme n° 203 35 -->
 
 ### Indicateur 2.1.2 — Coût kilométrique moyen des opérations d’entretien du réseau ferré
 
@@ -1294,7 +1270,6 @@ A titre d’information, le taux de disponibilité sans événements climatiques
 La crise sanitaire liée à la Covid 19 n’a pas eu d’incidence sur le taux de disponibilité du réseau à grand gabarit, celui-ci étant resté navigable durant toute la période de la crise sanitaire.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Infrastructures et services de transports Programme n° 203 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### OBJECTIF
 
@@ -1341,7 +1316,6 @@ Enfin, la source des données du sous-indicateur relatif à la part modale du v�
 [^1]: [1] Nouvelle dénomination du rapport de la Commission des Comptes des Transports de la Nation, suite à la suppression de cette Commission.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Infrastructures et services de transports Programme n° 203 37 -->
 
 Commentaires techniques
 
@@ -1393,7 +1367,6 @@ Ce sous-indicateur mesure l’activité de contrôle au regard de l’ensemble d
 Le sous-indicateur est le rapport du nombre de véhicules en infraction sur le nombre total des véhicules contrôlés en bord de route de l’année considérée.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Infrastructures et services de transports Programme n° 203 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1428,7 +1401,6 @@ Les résultats de l’enquête de mobilité des personnes parue en 2020 a permis
 Ces résultats sont d’abord la conséquence des impacts économiques exceptionnels liés à la crise sanitaire en 2020 sur le transport maritime. L’activité des ports a été impactée à partir de mars 2020, avec le début du premier confinement national. Compte tenu de la persistance de la crise sanitaire au niveau mondial, cette tendance s’est confirmée, et les 7GPM ont continué de perdre des trafics. Au total sur l’année 2020, l’ensemble des 7 GPM métropolitains a perdu - 13,6% de trafic portuaire par rapport à l’année 2019, passant de 268 Mt à 231,6 Mt.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Infrastructures et services de transports Programme n° 203 39 -->
 
 Les résultats des GPM français ont également été affectés par les mouvements sociaux liés à la réforme des retraites, entre décembre 2019 et janvier 2020. Ces mouvements ont notamment fortement impacté le port du Havre.
 
@@ -1459,7 +1431,6 @@ Par ailleurs, les équipements dont sont dotés les contrôleurs des transports 
 Les services sont également incités à mener des campagnes de contrôles coordonnés et ciblés : cabotage, véhicules utilitaires légers, fraudes aux dispositifs anti-pollution et au tachygraphe.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Infrastructures et services de transports Programme n° 203 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1538,7 +1509,6 @@ Les services sont également incités à mener des campagnes de contrôles coord
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Infrastructures et services de transports Programme n° 203 41 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1573,7 +1543,6 @@ Les services sont également incités à mener des campagnes de contrôles coord
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Infrastructures et services de transports Programme n° 203 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p042-t327 pages=42 lignes="Prévision LFI 2019|Consommation 2019" -->
 - **Titre** : 2019 / CRÉDITS DE PAIEMENT
@@ -1598,7 +1567,6 @@ Les services sont également incités à mener des campagnes de contrôles coord
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Infrastructures et services de transports Programme n° 203 43 -->
 
 <!-- tableau id=p043-t226 pages=43 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1634,7 +1602,6 @@ Les services sont également incités à mener des campagnes de contrôles coord
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Infrastructures et services de transports Programme n° 203 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1679,7 +1646,6 @@ Les services sont également incités à mener des campagnes de contrôles coord
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Infrastructures et services de transports Programme n° 203 45 -->
 
 <!-- tableau id=p045-t136 pages=45 -->
 - **Titre** : ARRÊTÉS DE REPORT D'AENE
@@ -1729,7 +1695,6 @@ Les services sont également incités à mener des campagnes de contrôles coord
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Infrastructures et services de transports Programme n° 203 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p046-t136 pages=46 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -1750,7 +1715,6 @@ Les services sont également incités à mener des campagnes de contrôles coord
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Infrastructures et services de transports Programme n° 203 47 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1788,10 +1752,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Infrastructures et services de transports Programme n° 203 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Infrastructures et services de transports Programme n° 203 49 -->
 
 <!-- tableau id=p049-t150 pages=49 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
@@ -1804,7 +1766,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1855,7 +1816,6 @@ Cette stratégie et cette programmation visent quatre objectifs :
 1° Réduire les inégalités territoriales et contribuer à l'objectif de cohésion des territoires métropolitains et ultra-marins, en renforçant l'accessibilité des villes moyennes et des territoires mal connectés aux métropoles, aux grandes agglomérations ou aux pays limitrophes, ainsi qu'au sein des agglomérations aux quartiers prioritaires de la politique de la ville, tout en veillant à limiter la consommation d'espaces naturels et l'étalement urbain ;
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 51 -->
 
 2° Renforcer les offres de déplacements du quotidien, améliorer la qualité et la sécurité des réseaux routiers, ferroviaires et fluviaux et en assurer la pérennité, remédier à la saturation des villes et de leurs accès et améliorer les liaisons entre les territoires ruraux ou périurbains et les pôles urbains ;
 
@@ -1894,7 +1854,6 @@ Quatre mesures sont venues impacter directement le programme 203 au cours du dé
 - L’amendement II-26 adopté par l’Assemblée nationale procède à une diminution des crédits du programme à hauteur de 12 150 148 €.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 - L’amendement II-963 adopté par l’Assemblée nationale procède à une diminution des crédits du programme à hauteur de 500 000 €.
 
@@ -1931,7 +1890,6 @@ Le montant total des décrets d’annulation de crédits 2020 sur le programme 2
 Ces décrets ont permis à l’État de rembourser des trop-perçus versés par les collectivités suite à des achèvements d’opérations.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 53 -->
 
 Le programme 203 a par ailleurs été concerné par deux décrets de transfert pour un montant global de +5 513 276 € d’AE/CP :
 
@@ -1964,7 +1922,6 @@ Enfin depuis 2017, un fonds de concours de SNCF est versé à SNCF Réseau pour 
 Les attributions de produits perçues par le programme 203 sont plus minoritaires et concernent notamment le paiement de prestations réalisées par les services techniques centraux de la DGITM.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 En AE, les fonds de concours (FDC) et attributions de produits (ADProduits) rattachés en 2020 se répartissent de la manière suivante par action du programme :
 
@@ -1982,7 +1939,6 @@ En CP, les fonds de concours et attributions de produits rattachés en 2020 se r
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 55 -->
 
 #### Montant de la réserve de précaution initiale
 
@@ -1999,7 +1955,6 @@ Par ailleurs, la fongibilité au sein du programme a permis de financer les prin
 - 20 M€ ont été transférés de l’investissement routier (sous-action 01, 10 M€) et de la régénération routière (sous-action 04-01, 10 M€) vers l’entretien routier (sous-action 04-02) pour contribuer aux frais de fonctionnement des DIR (fonction d’ingénierie routière des DIR liée aux investissements).
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -2042,7 +1997,6 @@ Le mandat du 23 octobre 2020 donné par le Premier ministre précise que les eng
 Concernant spécifiquement l’outre-mer , la loi du 28 février 2017 de programmation relative à l’égalité réelle outre-mer (EROM) institue les plans et les contrats de convergence comme instruments de sa mise en œuvre. Les plans constituent des outils de planification à long terme sur 10 à 20 ans, les contrats de convergence et de transformation
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 57 -->
 
 (CCT) étant les outils de contractualisation et de programmation. Ceux-ci se sont substitués à partir du 1 er janvier 2019 aux contrats État-région outre-mer (Guadeloupe, Martinique, Mayotte, La Réunion, Guyane) ainsi qu’aux contrats de développement (Saint-Pierre et Miquelon, Wallis et Futuna, Polynésie française). La Nouvelle-Calédonie qui a fait l’objet d’un référendum d’autodétermination le 04 novembre n’est pas concernée, à ce jour, par ce dispositif. Sur le volet mobilité de ces CCT à échéance 2022, l’État a ajouté près de 24 M€ sur le programme 203 aux crédits CPER non exécutés, portant sa part à 227,7 M€.
 
@@ -2074,7 +2028,6 @@ Le taux d’avancement national des CPER (pour les crédits de l’État mis en 
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### MARCHÉS DE PARTENARIAT
 
@@ -2111,7 +2064,6 @@ ii) à compter de la mise à disposition des ouvrages : uniquement par l’Éta
 b) Les coûts de financement, financés par l’État seul : les paiements correspondants sont effectués par des redevances spécifiques, payées en titre 3 par le programme 203, versées semestriellement au moyen de fonds de concours de l'AFITF à compter de la mise à disposition des ouvrages jusqu’à la fin du contrat.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 59 -->
 
 c) Les coûts de fonctionnement, financés par l’État seul : ces coûts sont également payés par des redevances spécifiques versées semestriellement à compter de la mise à disposition des ouvrages jusqu’à la fin du contrat. La part des coûts de fonctionnement correspondant aux coûts liés aux grosses réparations et au renouvellement des ouvrages et équipements est couverte par des fonds de concours de l’AFITF. Le reste des coûts de fonctionnement (les coûts de gestion, les dépenses d’entretien courant, de maintenance et de gestion technique de la L2, ainsi que celles relatives aux fluides) est couvert par le budget propre du programme 203.
 
@@ -2155,7 +2107,6 @@ Cette restructuration du réseau routier national et les conséquences sur son e
 Ces centres accueillent 1 250 agents du ministère chargés de l’entretien des routes nationales et abritent les moyens techniques et matériels permettant de gérer, d’exploiter et d’entretenir le réseau routier national non concédé.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 L’importance de ce programme de construction à réaliser sur une période courte ainsi que la nécessité d’adopter une organisation particulière tenant compte des moyens humains et financiers ont conduit à envisager le recours à un contrat de partenariat public-privé.
 
@@ -2197,7 +2148,6 @@ L’atteinte des performances par le futur titulaire s’apprécie par rapport a
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 61 -->
 
 <!-- tableau id=p061-t157 pages=61 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2232,7 +2182,6 @@ L’atteinte des performances par le futur titulaire s’apprécie par rapport a
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2268,7 +2217,6 @@ De plus, conformément à la démarche de sincérisation des engagements, le con
 Il est constaté en conséquence, dans ce contexte exceptionnel, que les dépenses exécutées sur l’action 01 en 2020 sont très supérieures aux prévisions en AE (+29,9%) en raison des crédits supplémentaires mis en place (plan de relance et effet relatif aux modalités d’affectation pour les opérations nouvelles). Parallèlement, la consommation de crédits de paiement est sensiblement inférieure (–6,8%) aux prévisions en raison des perturbations sur les chantiers dues à la crise sanitaire de la Covid-19.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 63 -->
 
 Ces crédits ont permis de mettre en service en 2020 les opérations contractualisées dans les CPER suivantes :
 
@@ -2301,7 +2249,6 @@ Les dix affectations d’AE les plus élevées de l’année 2020, en part État
 - RN124 - Déviation de Gimont : 15,86 M€
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les dix consommations de CP les plus élevées en investissement de l’année 2020 correspondent aux tranches fonctionnelles des opérations suivantes
 
@@ -2358,7 +2305,6 @@ Les dix consommations de CP les plus élevées en investissement de l’année 2
 L’action « Routes-entretien » comprend les dépenses relatives à l’entretien courant et préventif du réseau routier national non concédé, à l’exploitation, aux opérations de réhabilitation ou de rénovation et de réparation du patrimoine routier, à l’ingénierie sur les projets de développement, aux aménagements de sécurité (notamment relatifs aux tunnels routiers), ainsi qu’à la gestion du trafic et à l’information routière des usagers. Onze directions interdépartementales des routes (DIR) assurent chacune en moyenne l’entretien de 11 000 kilomètres d’axes structurants définis selon une logique d’itinéraire.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 65 -->
 
 Les dépenses relatives à cette action 04 sont issues des crédits votés en loi de finances et des rattachements de fonds de concours versés par l’AFITF et les collectivités territoriales.
 
@@ -2399,7 +2345,6 @@ La présentation des dépenses qui suit reprend l’exécution selon la nomencla
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 #### 04-01 Régénération routière
 
@@ -2472,7 +2417,6 @@ Les principales opérations financées en 2020 dans le cadre du programme de ré
 - RN101 VRU - la requalification environnementale (protection de la ressource en eau et faune) – Auvergne-Rhône-Alpes ;
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 67 -->
 
 Les principales opérations financées en 2020 dans le cadre du programme de mise en sécurité des tunnels du réseau routier national sont les suivantes :
 
@@ -2536,7 +2480,6 @@ Les principales actions financées en 2020 dans le cadre du programme d'actions 
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p068-t330 pages=68 -->
 - **Titre** : CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
@@ -2569,7 +2512,6 @@ Les dépenses relatives à cette action, qui a pour objet le financement du rés
 - un fonds de concours spécifique abondé par la SNCF, comprenant notamment des dividendes de SNCF Voyageurs, reversés à SNCF Réseau pour financer les investissements de régénération du réseau ferré national. Cette dotation s’inscrit dans le cadre de la maîtrise de l’endettement de SNCF Réseau et traduit le renoncement par l’État aux dividendes de la SNCF au profit de SNCF Réseau, conformément aux objectifs de la loi n°2014-872 du 4 août 2014 portant réforme ferroviaire (sous-action 41-06).
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 69 -->
 
 <!-- tableau id=p069-t140 pages=69 -->
 - **Titre** : Les dépenses en 2020 relatives à cette action 41 se déclinent ainsi :
@@ -2619,7 +2561,6 @@ Les crédits de cette sous-action correspondent aux financements issus de l’AF
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Réseau ferré national (2 437 M€) – concours SNCF et compensation fret (41-02, 03, 04, 05 et 06)
 
@@ -2675,7 +2616,6 @@ Année de mise en service
 La quasi-totalité des dépenses de l’action 41 correspond au titre 6.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 71 -->
 
 <!-- tableau id=p071-t168 pages=71 -->
 - **Titre** : CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
@@ -2712,7 +2652,6 @@ Les dépenses en 2020 relatives à cette action 42 se déclinent ainsi :
 La dépense globale de l’action 42 est très proche de la prévision de la LFI, la SCSP versée à VNF correspond en effet à environ 98 % des crédits de l’action en 2020.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p072-t145 pages=72 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2755,7 +2694,6 @@ Les dépenses d’intervention en 2020 portent sur la subvention versée à l’
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 73 -->
 
 Les dépenses relatives à cette action qui a pour objet le financement des ports concernent :
 
@@ -2780,7 +2718,6 @@ Cette sous-action porte principalement les dépenses d’entretien des accès et
 Cette sous-action porte également le fonctionnement technique des capitaineries des ports (environ 470 k€ en 2020).
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### Soutien des transports fluviaux et maritimes (43-03)
 
@@ -2832,7 +2769,6 @@ Les dépenses relatives à cette action qui a pour objet de financer les transpo
 - les projets d'infrastructures vélo (mobilité active) au travers des fonds de concours versés par l’AFITF sur le programme 203 (44-05).
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 75 -->
 
 <!-- tableau id=p075-t147 pages=75 -->
 - **Titre** : Les consommations de l’action 44 par sous-action se présentent de la manière suivante :
@@ -2871,7 +2807,6 @@ La subvention annuelle versée à la SNCF au titre de la compensation des tarifs
 Le premier appel à projets « fonds mobilité active : continuités cyclables » a été lancé fin 2018 et le deuxième fin 2019 (avec deux sessions). Les projets lauréats du premier appel à projets ont été désignés en 2019 et le conventionnement des opérations lauréates se poursuit. Pour les plus petites opérations, le financement est supporté par la sous-action 44-05 créée à cet effet sur le programme 203 (dépenses de 19,4 M€ d’AE et 2 M€ de CP en 2020). Les opérations plus importantes en montant sont financées directement par l’AFITF.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p076-t145 pages=76 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2916,7 +2851,6 @@ L’action 45 recouvre le soutien de l’État au développement de modes et de 
 Les consommations de l’action 45 par sous-action (ou domaine fonctionnel dans chorus) se présentent, pour l’exercice 2020, de la manière suivante :
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 77 -->
 
 L’écart entre prévision et exécution sur l'action 45 est principalement dû, en AE, à l’évolution en cours d’année entre la prévision de 21 M€ d'AE de fonds de concours à verser par l’AFITF et les fonds de concours effectivement versés par l’Agence en application du dernier budget rectificatif (10,5 M€). La dépense en CP est du même ordre que celle de la prévision.
 
@@ -2952,7 +2886,6 @@ Le contrat de concession du nouveau service d’autoroute alpine n’a pas pu ê
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -3000,7 +2933,6 @@ Ces études ont été conduites pour partie avec les organismes du réseau scien
 Les dépenses d’intervention (2,7 M€) concernent la part du programme d’études stratégiques de la DGITM nécessitant des subventions à divers organismes techniques, associations ou établissements publics.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 79 -->
 
 ### Administration et service (47-02)
 
@@ -3050,7 +2982,6 @@ Les sous-actions 02 et 03 financent respectivement :
 - les dépenses liées à la régulation du secteur des transports routiers.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les consommations en 2019 de l’action 50 par sous-action se présentent de la manière suivante :
 
@@ -3093,7 +3024,6 @@ Les dépenses de la sous-action 03 ont concerné en particulier :
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 81 -->
 
 ### ACTION
 
@@ -3131,7 +3061,6 @@ Des programmes d’aménagements de passages à niveau ont été mis en place gr
 De plus, 5,3 M€ d’AE ont permis le financement du surcoût des travaux du tunnel ferroviaire de Meudon.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p082-t145 pages=82 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3174,7 +3103,6 @@ Elles concernent le fonctionnement et l’entretien des aéroports exploités en
 Les autres dépenses sont relatives à diverses prestations d’assistance et de conseil liées à la mise en œuvre des contrats de concession dont l’État est autorité concédante pour 2,84 M€ en AE et 2,02 M€ en CP.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 83 -->
 
 Les dépenses d’investissement s’élèvent en 2020 à 7,03 M€ en AE et à 1,83 M€ en CP (11,93 M€ en AE et 4,22 M€ en CP en LFI).
 
@@ -3213,7 +3141,6 @@ Les liaisons aériennes d'aménagement du territoire permettent d'assurer la con
 Dans le cadre de la crise sanitaire liée à l’épidémie de Covid-19, une dérogation aux règles habituelles de financement des LAT a par ailleurs été établie, afin que la contribution de l’État se maintienne aux niveaux prévisionnels et ne soit pas réduite par le faible trafic constaté. Le décret n°2020-1388 du 13 novembre 2020 a ainsi évité que les collectivités aient à se substituer à l’État pour le versement de près de 3 M€ aux LAT en cours lors du premier confinement.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 En outre, le programme 203 a permis en 2020, pendant la crise sanitaire, grâce à un transfert de 3,8 M€ du programme 123 :
 
@@ -3255,7 +3182,6 @@ En résumé, 16,68 M€ ont été engagés au titre des LAT en 2020 (détail de 
 Le fonds de compensation des nuisances sonores pour l’aéroport de Nantes-Atlantique a été exécuté conformément aux prévisions (1 M€ d’AE et CP), en hausse par rapport à 2019 (0,7 M€).
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 85 -->
 
 <!-- tableau id=p085-t145 pages=85 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3299,7 +3225,6 @@ Le recours au budget général a permis d’éviter l’effet pro-cyclique indui
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -3338,7 +3263,6 @@ Le recours au budget général a permis d’éviter l’effet pro-cyclique indui
 Les principales dépenses du programme 203 pour les opérateurs sont la subvention pour charges de service public de Voies navigables de France pour 248 M€ et le versement exceptionnel à l'AFITF de 250 M€ afin de compenser la baisse de recette prévisionnelle liée à la crise sanitaire. Les autres dépenses sont constituées de dépenses d'intervention pour des opérateurs d'autres programmes en particulier pour des études et la recherche.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 87 -->
 
 ### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -3388,7 +3312,6 @@ La SCSNE a été transformée en établissement public local courant 2020 ; l'é
 Le schéma d'emplois réalisé des opérateurs du programme 203 s'élève à +184 ETP, dont +296 ETP pour la SGP et - 112 ETP pour VNF. La hausse des emplois de la SGP témoigne de la montée en puissance de l'établissement ainsi que des travaux de réalisation du Grand Paris Express.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p088-t145 pages=88 -->
 - **Titre** : FISCALITÉ AFFECTÉE AUX OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
@@ -3404,7 +3327,6 @@ Le schéma d'emplois réalisé des opérateurs du programme 203 s'élève à +18
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2020 Infrastructures et services de transports OPÉRATEURS Programme n° 203 89 -->
 
 ## OPÉRATEURS
 
@@ -3436,7 +3358,6 @@ A partir du 1er janvier 2021, le droit de sécurité sera supprimé et remplacé
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Infrastructures et services de transports Programme n° 203 OPÉRATEURS PLR 2020 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -3479,7 +3400,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2020 Infrastructures et services de transports OPÉRATEURS Programme n° 203 91 -->
 
 <!-- tableau id=p091-t144 pages=91 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -3542,7 +3462,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Infrastructures et services de transports Programme n° 203 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p092-t142 pages=92 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3599,7 +3518,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2020.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2020 Infrastructures et services de transports OPÉRATEURS Programme n° 203 93 -->
 
 ### AFITF - AGENCE DE FINANCEMENT DES INFRASTRUCTURES DE TRANSPORT DE FRANCE
 
@@ -3625,7 +3543,6 @@ Les recettes de l’AFITF sont assurées par des ressources affectées : part d
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Infrastructures et services de transports Programme n° 203 OPÉRATEURS PLR 2020 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -3672,7 +3589,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 Le compte financier 2020 a été adopté lors de la séance du Conseil d’administration du 27 janvier 2021. Le compte financier de l’opérateur n’est pas certifié par un commissaire aux comptes.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2020 Infrastructures et services de transports OPÉRATEURS Programme n° 203 95 -->
 
 <!-- tableau id=p095-t144 pages=95 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -3727,7 +3643,6 @@ Le compte financier 2020 a été adopté lors de la séance du Conseil d’admin
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Infrastructures et services de transports Programme n° 203 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p096-t142 pages=96 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3777,7 +3692,6 @@ La Société du Grand Paris (SGP) est un établissement public de l’État à c
 Le Grand Paris Express (GPE), associé au plan de mobilisation pour les transports porté par Île-de-France Mobilités et la région Île-de-France, constitue un plan unique de modernisation et de développement du réseau de transport francilien qui vise à renforcer la compétitivité et l’attractivité du territoire tout en améliorant la qualité de vie de ses usagers. La réalisation du GPE dans le schéma qui a été présenté le 6 mars 2013 par le Premier ministre implique la construction de plus de 200 km de lignes de métro automatique et de près de 70 nouvelles gares. Ce projet représente ainsi un défi technique et opérationnel de grande ampleur. Le coût de ce projet est aujourd’hui estimé à 42 Md€ courants.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2020 Infrastructures et services de transports OPÉRATEURS Programme n° 203 97 -->
 
 Le financement de la SGP repose sur des taxes affectées et le recours à l’emprunt.
 
@@ -3822,7 +3736,6 @@ Avertissement Le compte financier de l’opérateur a été certifié par un com
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Infrastructures et services de transports Programme n° 203 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p098-t142 pages=98 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -3864,7 +3777,6 @@ En 2020, les ressources encaissées se sont établies à 837 M€, principaleme
 Les autres produits sont composés majoritairement du remboursement du matériel roulant par Île-de-France Mobilités (79 M€), de subventions et de recettes locatives (11 M€).
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2020 Infrastructures et services de transports OPÉRATEURS Programme n° 203 99 -->
 
 <!-- tableau id=p099-t144 pages=99 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -3939,7 +3851,6 @@ Les autres produits sont composés majoritairement du remboursement du matériel
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Infrastructures et services de transports Programme n° 203 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p100-t387 pages=100 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3981,7 +3892,6 @@ Les autres produits sont composés majoritairement du remboursement du matériel
 En 2020, le solde budgétaire de la SGP s’est établi en déficit de 2,7 Md€. Comme en 2019, la SGP a recouru à l’emprunt pour répondre à son besoin de financement. La SGP a ainsi contracté 11,1 Md€ de nouveaux emprunts en 2020.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2020 Infrastructures et services de transports OPÉRATEURS Programme n° 203 101 -->
 
 <!-- tableau id=p101-t161 pages=101 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -4026,7 +3936,6 @@ L’action de VNF est caractérisée par trois grands axes :
 A la suite de l’audit rendu fin 2017 relatif à l’État du réseau fluvial géré par VNF, la loi n° 2019-1428 du 24 décembre 2019 d’orientation des mobilités (LOM) a confirmé la priorité conférée à la régénération des réseaux existants. Dès 2018, la subvention de régénération de l'AFITF a été progressivement augmentée et s’est accompagnée d’une subvention spécifique dédiée à la modernisation des méthodes d’exploitation pour renforcer la productivité et la fiabilité de l’exploitation.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Infrastructures et services de transports Programme n° 203 OPÉRATEURS PLR 2020 -->
 
 La LOM dispose en son article 148 que Voies navigables de France conclut avec l’État un contrat d'une durée de dix ans, actualisé tous les trois ans, comprenant une trajectoire financière. Ce contrat permettra de doter l’établissement d’une vision pluriannuelle pour la programmation de ses opérations d’investissements. Il devrait être signé en 2021.
 
@@ -4061,7 +3970,6 @@ L’année 2020 a été marquée :
 L’État a essentiellement versé 246,4 M€ de subvention pour charges de service public (SCSP) à VNF sur l’exercice 2020. D'autres ressources en provenance de l'État viennent s'y ajouter à partir du programme 203 "Infrastructures et services de transports", essentiellement 1 538 k€ en AE et CP au titre du Plan d'Aide à la Modernisation et à l'Innovation (PAMI) qui permet de favoriser l’adaptation de la flotte fluviale aux exigences environnementales et logistiques. La ressource de 71 k€ en AE et CP en provenance du programme 723 "Opérations immobilières et entretien des bâtiments de l'État" correspond à des reversements de produits de cession.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2020 Infrastructures et services de transports OPÉRATEURS Programme n° 203 103 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -4113,7 +4021,6 @@ Les dettes financières de 72 M€ correspondent aux redevances d’investisseme
 L'investissement comprend 3,7 M€ d'"autres emplois" dont une grande partie correspond à des opérations de corrections d'amortissements en raison de mises en service tardives.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Infrastructures et services de transports Programme n° 203 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p104-t164 pages=104 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -4172,7 +4079,6 @@ L'investissement comprend 3,7 M€ d'"autres emplois" dont une grande partie cor
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2020 Infrastructures et services de transports OPÉRATEURS Programme n° 203 105 -->
 
 <!-- tableau id=p105-t142 pages=105 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -4228,7 +4134,6 @@ Les recettes fléchées s'établissent à 156,8 M€ et comprennent le soutien a
 Hors masse salariale, les dépenses de VNF concernent principalement l’entretien, la modernisation et la régénération du réseau des voies navigables, que ce soit en fonctionnement (87,3 M€ en CP) ou en investissement (196,8M€ en CP).
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Infrastructures et services de transports Programme n° 203 OPÉRATEURS PLR 2020 -->
 
 ### Commentaire général sur l’exécution 2020
 
@@ -4267,7 +4172,6 @@ La consommation des ETPT sous plafond s’élève à 4 155, soit -17 ETPT par ra
 Conformément à l’article 134  de la loi n° 2019-1428 du 24 décembre 2019 d'orientation des mobilités et à son décret d’application n° 2020-228 du 10 mars 2020 modifiant le décret n° 2017-427 du 29 mars 2017 relatif à la Société du Canal Seine-Nord Europe, cet établissement public national a été transformé en établissement public local à caractère industriel et commercial le 1er avril 2020.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2020 Infrastructures et services de transports OPÉRATEURS Programme n° 203 107 -->
 
 <!-- tableau id=p107-t150 pages=107 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -4304,7 +4208,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Infrastructures et services de transports Programme n° 203 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p108-t142 pages=108 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -4361,7 +4264,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2020 Infrastructures et services de transports OPÉRATEURS Programme n° 203 109 -->
 
 <!-- tableau id=p109-t142 pages=109 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -4426,7 +4328,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 ## AFFAIRES MARITIMES
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Affaires maritimes Programme n° 205 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -4455,7 +4356,6 @@ Près de 37 M€ en AE et en CP ont été consacrés à la surveillance du trafi
 Concernant la promotion de la flotte de commerce et l'emploi maritime (objectif n°2), si les réformes récentes de l'enseignement maritime ont contribué à renforcer l'attractivité des métiers de la mer et permis de soutenir la qualification de cette population active œuvrant dans un domaine particulièrement soumis à la concurrence internationale, la crise sanitaire liée à la Covid-19 a fortement impacté le secteur, induisant la baisse des indicateurs de performances associés.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2020 BILAN STRATÉGIQUE Affaires maritimes Programme n° 205 113 -->
 
 Les différentes structures d'enseignement et de formation relevant de l’action 2 du programme (lycées professionnels maritimes et équivalents en outre-mer, ENSM, ENSAM) ont également été impactées par la crise et dû s'adapter pour poursuivre leurs missions. L’action 2 a disposé en 2020 de près de 26 M€ en AE et CP. Outre la formation des gens de mer, l’action 2 a aussi porté sur la protection sanitaire et sociale et les développements informatiques pour les élèves et gens de mer compris.
 
@@ -4490,7 +4390,6 @@ INDICATEUR 2.1 Taux des actifs maritimes (employés dans les domaines maritime e
 ### INDICATEUR 3.2 Contrôles menés par le dispositif de contrôle et de surveillance des affaires maritimes (DCS) dans le cadre de la politique commune des pêches
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Affaires maritimes Programme n° 205 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4541,7 +4440,6 @@ Les données 2018, 2019 et 2020 incluent les pollutions observées en métropole
 Source des données  : statistiques des centres régionaux opérationnels de surveillance et de sauvetage (CROSS).
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Affaires maritimes Programme n° 205 115 -->
 
 ### INDICATEUR 1.3 – Contrôle des navires
 
@@ -4585,7 +4483,6 @@ En 2020, CleanSeaNet a fourni 217 des 423 signalements reçus totaux par les CRO
 La fréquence des comportements délictuels et des flagrants délits semble désormais stabilisée à un très faible niveau, confirmant l’utilité de la surveillance préventive mise en œuvre par les services de l’État impliqués dans la mission de surveillance et de la politique pénale associée.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Affaires maritimes Programme n° 205 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 L’amélioration des techniques d’identification des navires pollueurs a eu un effet dissuasif important, car le nombre de pollutions détectées a diminué. Néanmoins, l’identité des navires qui continuent d’effectuer des rejets polluants reste difficile à établir, et nécessite l’intervention de moyens de contrôle, notamment aériens.
 
@@ -4619,7 +4516,6 @@ Les diplômés qui ne sont plus recensés en tant que marins sous pavillon fran�
 Le taux de réponse à ces enquêtes est très faible : 20,2 % pour les diplômés 2016 non marins enquêtés par messagerie en 2019 et 39,7 % des diplômés 2016 non marins enquêtés par téléphone en 2019.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Affaires maritimes Programme n° 205 117 -->
 
 Chaque taux d’activité des diplômés de l’enseignement maritime, supérieur d’une part et secondaire d’autre part, agrège le taux d’insertion professionnelle des diplômés identifiés comme marins sous pavillon français et celui des diplômés faisant l’objet de l’enquête qui ne sont donc plus sous pavillon français.
 
@@ -4661,7 +4557,6 @@ Il convient de souligner l’effort des établissements scolaires concernés, ta
 Le taux de marins connectés au portail a fortement progressé depuis la dématérialisation des titres professionnels maritimes mis en service en mai 2020 (passé de 36 % à 72 %).
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Affaires maritimes Programme n° 205 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 S’agissant de l’évolution de l’emploi dans la filière du commerce maritime (indicateur 2.2), les chiffres 2020 sont encore provisoires en raison du calendrier de remontée des données statistiques. Ils sont donc susceptibles d’être affinés en cours d’année.
 
@@ -4710,7 +4605,6 @@ Mode de calcul : Ratio entre la cible des contrôles décidée en comité de pi
 Un jour de mer est comptabilisé pour le moyen dès lors qu’il effectue une sortie à la mer sous ordre de mission du centre national de surveillance des pêches (CNSP). En cas de contrôle d’opportunité diligenté par le CNSP, un jour de mer est décompté à partir de 4 heures d’intervention. Sont inclus les contrôles en mer des navires de pêche professionnels et de plaisance professionnelle.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Affaires maritimes Programme n° 205 119 -->
 
 Une inspection au débarquement correspond à un contrôle d’un navire à quai, sur les lieux de débarquement du produit de la pêche. Sont inclus les contrôles au débarquement des navires de pêche professionnels et de plaisance professionnelle.
 
@@ -4719,7 +4613,6 @@ Une inspection au débarquement correspond à un contrôle d’un navire à quai
 La crise sanitaire a fortement impacté à la baisse le nombre de contrôles en mer. L'activité s'est en partie reportée sur le contrôle au débarquement. La crise sanitaire a en effet imposé des modalités de navigation très restrictives pour les navires hauturiers des affaires maritimes (limitation à un agent par cabine), ce qui a lourdement entravé l'effort de contrôle. Les marins non embarqués se sont donc davantage investis dans les contrôles à terre.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Affaires maritimes Programme n° 205 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4770,7 +4663,6 @@ La crise sanitaire a fortement impacté à la baisse le nombre de contrôles en 
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Affaires maritimes Programme n° 205 121 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4813,7 +4705,6 @@ La crise sanitaire a fortement impacté à la baisse le nombre de contrôles en 
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Affaires maritimes Programme n° 205 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p122-t226 pages=122 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4849,7 +4740,6 @@ La crise sanitaire a fortement impacté à la baisse le nombre de contrôles en 
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Affaires maritimes Programme n° 205 123 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4895,7 +4785,6 @@ La crise sanitaire a fortement impacté à la baisse le nombre de contrôles en 
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Affaires maritimes Programme n° 205 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p124-t136 pages=124 -->
 - **Titre** : ARRÊTÉS DE REPORT DE FDC
@@ -4942,7 +4831,6 @@ La crise sanitaire a fortement impacté à la baisse le nombre de contrôles en 
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Affaires maritimes Programme n° 205 125 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -4973,7 +4861,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Affaires maritimes Programme n° 205 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p126-t150 pages=126 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
@@ -4986,7 +4873,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Affaires maritimes Programme n° 205 127 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5035,7 +4921,6 @@ Lors de l’examen du PLF 2020, trois amendements ont eu une influence sur le pr
 3/ +32 282 €, dans le cadre du « rendez-vous salarial ».
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### MODIFICATIONS DE MAQUETTE
 
@@ -5078,7 +4963,6 @@ Les mouvements de crédits ont concerné principalement :
 - le dégel, en loi de finances rectificative IV, de la réserve de précaution du programme à hauteur de 5 888 778 € en AE et de 5 937 978 € en CP ainsi que l'ouverture de 19 246 125 € en AE et de 19 196 925 € en CP de crédits supplémentaires afin de financer l’aide exceptionnelle pour 2021 octroyée aux armateurs de ferries (action 3) .
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Affaires maritimes Programme n° 205 129 -->
 
 ### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -5108,7 +4992,6 @@ Fonds n° 2-3-00623 : rémunération de prestations fournies par les services de
 La gestion du programme en 2020 s'est caractérisée par le dégel en fin d'année (LFR-IV) de la réserve de précaution (5 888 778 € en AE et 5 937 978 € en CP) pour conforter les 19,2 M€ de crédits supplémentaires, afin de venir en aide aux armateurs ferries en 2021.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -5126,7 +5009,6 @@ La gestion du programme en 2020 s'est caractérisée par le dégel en fin d'ann�
 Après avoir versé en 2019, 0,25 M€ en AE et CP, par transfert au ministère de l'enseignement supérieur et de la recherche (programme P 150 : Formations supérieures et recherche universitaire), le programme a transféré au MESRI, en 2020, 0,3 M€ de crédits en AE et CP pour préparer l'installation de l'ENSM en 2022 sur le site de l'École Centrale de Nantes. La convention de financement de cette opération, passée entre le MTE/MMer et le MESRI s'élève à 1,3 M€.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Affaires maritimes Programme n° 205 131 -->
 
 <!-- tableau id=p131-t157 pages=131 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -5163,7 +5045,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 Les CP consommés en 2020 sur des engagements réalisés en 2020 ont été estimés à 96% des crédits totaux consommés en 2020.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5210,7 +5091,6 @@ En centrale, 3,78 M€ en AE et 3,99 M€ en CP ont été consacrés au foncti
 Pour l'exécution des missions incombant à ces services et aux centres spécialisés dans le secours en mer du Pacifique (Nouvelle Calédonie et Polynésie française), des dépenses ont également été réalisées par le biais de conventions et de partenariats, notamment l'abonnement aux bases de données Lloyd's, Equasis, et le contrat de diffusion des renseignements de sécurité maritime Navtex, à partir de la station anglaise de Niton. L’année 2020 a été marquée par le règlement d'un protocole transactionnel à hauteur de 0,575 M€ en AE et CP pour solder un dû envers Navtex.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Affaires maritimes Programme n° 205 133 -->
 
 Le budget 2020 a également permis de couvrir le fonctionnement du centre français de traitement des alertes de détresse COPAST-SARSAT (French Mission Control Center - FMCC) et la contribution annuelle de la France au fonctionnement du centre spécialisé de Nouméa, dans le cadre de la convention signée avec l'office des postes et télécommunications (OPT) de Nouvelle-Calédonie.
 
@@ -5243,7 +5123,6 @@ Les crédits alloués au Bureau d'enquêtes sur les événements de mer ont perm
 Deux enquêtes ouvertes en 2019 ont généré en 2020 des dépenses liées à des études confiées à des prestataires externes, l'une concernant le naufrage du canot tout temps de la SNSM des Sables d'Olonne (pour un montant total de 0,012 M€) et l'autre concernant le naufrage d'un navire thonier congélateur au large des côtes d'Afrique de l'ouest (pour un montant de 0,006 M€).
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### Dépenses d'investissement : 3,43 M€ en AE et 3,51 M€ en CP
 
@@ -5276,7 +5155,6 @@ Les dépenses d’intervention liées à la signalisation maritime (0,34 M€ e
 Les crédits de fonctionnement ont également permis de renouveler l'adhésion annuelle aux trois mémorenda régionaux ou memorandum of understanding (Mou) - MoU Paris, MoU Océan Indien et MoU Caraïbes - accords entre nations maritimes pour harmoniser les contrôles des navires, celui de Paris donnant accès à la base Thétis, pour le contrôle des navires dans le cadre des obligations communautaires - directive 2009/16/CE. Ces dépenses ont représenté 0,37 M€ en AE et 0,33 M€ en CP.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Affaires maritimes Programme n° 205 135 -->
 
 ### ACTION
 
@@ -5327,7 +5205,6 @@ La reprise a été très progressive et les mesures sanitaires n'ont pas permis 
 Les dépenses de fonctionnement de l'action 2 ont porté très majoritairement sur le soutien à la formation initiale comprenant la subvention pour charge de service public versée à l'unique opérateur du programme (cf. partie opérateur du présent rapport), l'École nationale supérieure d'enseignement maritime (ENSM), pour 18,02 M€ en AE et CP.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 L'autre versant des dépenses de fonctionnement (1,09 M€ et 1,11 M€) a concerné les actions en faveur des gens de mer, comprenant principalement les frais courants des services de santé des gens de mer (SSGM) en services déconcentrés, la prévention des risques professionnels maritimes et la protection sanitaire et sociale des marins. À elle seule, cette dernière a représenté en 2020 0,91 M€ en AE et 0,92 M€ en CP.
 
@@ -5370,7 +5247,6 @@ Par rapport à la prévision initiale (LFI 2020), l'exécution montre une sous-c
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Affaires maritimes Programme n° 205 137 -->
 
 ### Dépenses d'intervention : 70,35 M€ en AE et CP :
 
@@ -5414,7 +5290,6 @@ L'activité a été contrastée avec d’une part une activité ralentie par la 
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### Action 4, Action interministérielle de la mer : 11,46 M€ en AE et 17,23 M€ en CP
 
@@ -5455,7 +5330,6 @@ Ces crédits ont été essentiellement mobilisés par des services déconcentré
 Les dépenses de fonctionnement liées à la coordination mer et littoral se sont élevées à 0,1 M€ en AE et 0,01 M€ en CP en 2020, pour 1/3 en administration centrale et 2/3 en services déconcentrés.
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Affaires maritimes Programme n° 205 139 -->
 
 ### Dépenses d'investissement : 4,96 M€ en AE et 11,48 M€ en CP
 
@@ -5507,7 +5381,6 @@ Par rapport à la prévision initiale (LFI 2020), et malgré une majoration par 
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### Action 5 Soutien au programme : 9,30 M€ en AE et 9,12 M€ en CP
 
@@ -5528,7 +5401,6 @@ Les dépenses d'investissement ont essentiellement concerné des achats de biens
 Les dépenses de transfert sur l'action 5 se sont élevées en 2020 à 0,43 M€ en AE et à 0,41 M€ en CP. Elles ont concerné par ordre d'importance des transferts aux ménages (0,39 M€ en AE et CP) au titre de l'indemnisation des victimes blessées et familles des marins décédés dans l'accident de la SNSM au large des Sables-d'Olonne en juin 2019 , des transferts aux entreprises (0,03 M€ en AE et 0,01 M€ en CP) et des subventions allouées à des associations en lien avec les affaires maritimes (0,008 K€ en AE et CP).
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Affaires maritimes Programme n° 205 141 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -5576,7 +5448,6 @@ Le transfert à l'ENSM correspond à la subvention pour charges de service publi
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p142-t168 pages=142 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -5597,7 +5468,6 @@ Le transfert à l'ENSM correspond à la subvention pour charges de service publi
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Affaires maritimes Programme n° 205 143 -->
 
 ## OPÉRATEURS
 
@@ -5626,7 +5496,6 @@ Un coup de frein brutal sur les investissements, en partie voulu (décalage de p
 Le total de subventions pour charges de service public s'élève à 18,023 M€ en AE et en CP en 2020 ; en raison d'une erreur d'imputation, le montant indiqué dans le tableau ci-dessus est majoré et s'établit à 18 046 M€ en AE et en CP.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Affaires maritimes Programme n° 205 OPÉRATEURS PLR 2020 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -5674,7 +5543,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 La ressource fiscale (25 K€) correspond à la contribution à la vie étudiante et de campus (CVEC) perçue par l'opérateur.
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Affaires maritimes Programme n° 205 145 -->
 
 <!-- tableau id=p145-t144 pages=145 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -5739,7 +5607,6 @@ La ressource fiscale (25 K€) correspond à la contribution à la vie étudiant
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Affaires maritimes Programme n° 205 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p146-t142 pages=146 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -5800,7 +5667,6 @@ L’exécution du budget 2021 et notamment le rattrapage des paiements décalés
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2020.
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Affaires maritimes Programme n° 205 147 -->
 
 Le montant des dépenses de personnel au titre de l’année 2020 s’élève à 16 485k€. Ces dépenses se répartissent ainsi :
 
@@ -5829,7 +5695,6 @@ Par ailleurs, en 2021, les autorisations d’engagement au titre des dépenses d
 ## PAYSAGES, EAU ET BIODIVERSITÉ
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Paysages eau et biodiversité Programme n° 113 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -5854,7 +5719,6 @@ Enfin, afin de redonner aux acteurs des capacités d’actions, la DGALN a accom
 Les actions de la DGALN pour préserver et gérer efficacement et durablement la ressource eau se sont traduites en 2020 par la mise en œuvre des mesures prévues par les Assises de l'eau lors des séquences de 2018 et de 2019, le lancement de la concertation sur le plan d’actions nitrates (PAN), la poursuite des travaux engagés sur le Plan Écophyto II+, le renforcement du dispositif réglementaire pour protéger les captages d’eau prioritaires, l’aboutissement de la première phase de la révision de la nomenclature des installations, ouvrages, travaux et activités (IOTA) relevant de la loi sur l’eau, le suivi de la deuxième année de mise en œuvre des 11èmes Programmes d’intervention (2019-2024) des agences de l’eau, le lancement des travaux préparatoires à l’élaboration des schémas directeurs d’aménagement et de gestion des eaux (SDAGE) 2022-2027 et des programmes de mesure, des travaux destinés à faciliter la mise en solution de la réutilisation des eaux non conventionnelles, la publication d’une carte inédite d’anticipation du risque sécheresse et le suivi des projets de territoire pour la gestion de l’eau (PTGE) et des problématiques de gestion quantitative de l’eau.
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2020 BILAN STRATÉGIQUE Paysages eau et biodiversité Programme n° 113 151 -->
 
 En matière de protection des espaces, la DGALN a conduit, tout au long de l’année 2020, les travaux d’élaboration de la stratégie nationale pour les aires protégées, qui structure la politique nationale de préservation des espaces naturels pour les dix prochaines années (la stratégie a été publiée en janvier 2021). A cette occasion, la DGALN a conduit une large concertation de quinze mois qui a rassemblé l’ensemble des parties prenantes, dont les instances nationales de la biodiversité. L'objectif est de développer un réseau d’aires protégées fonctionnel sur tout le territoire national tant en métropole qu'en outre-mer. Au sein des différents types d’espaces protégés, le réseau Natura 2000 regroupe en 2020 1 773 sites, s’étendant sur plus de 7 millions d’hectares terrestres (soit 12,9 % du territoire national métropolitain) et sur plus de 12 millions d’hectares marins (soit 34 % de la surface marine – ZEE). Concernant les parcs nationaux, le 11ème parc national des forêts de Bourgogne et de Franche-Comté a connu sa première année d’exercice en 2020.
 
@@ -5875,7 +5739,6 @@ Les résultats des indicateurs relatifs au bon État des masses d’eau sont en 
 Si l’érosion de l’abondance des oiseaux communs a été ralentie, ce qui montre l’efficacité des politiques de lutte contre la dégradation des milieux, les objectifs de tendance à la hausse ne sont pas atteints. Les actions de mobilisation des acteurs œuvrant dans les secteurs d’activités potentiellement à l’origine du déclin de la biodiversité, menées dans le cadre du programme 113 grâce à la dynamique des Agences régionales pour la biodiversité (ARB) et les stratégies régionales pour la biodiversité devraient donner des résultats rapidement. Ces résultats sont également dépendants de l’évolution des pratiques agricoles.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Paysages eau et biodiversité Programme n° 113 BILAN STRATÉGIQUE PLR 2020 -->
 
 Concernant les aires protégées, le nombre de sites Natura 2000 en animation est en léger recul (autour de 88%), notamment en raison des difficultés à mettre en place le dispositif outre-mer. Le réseau des aires protégées et sous protection forte augmente, dans le cadre de l’objectif présidentiel qui est d’atteindre en 2022 30% d’aires protégées sur le territoire national et les eaux sous juridiction ou souveraineté française, dont un tiers sous protection forte. Les indicateurs associés ont été redéfinis et seront mis à jour en 2021.
 
@@ -5896,7 +5759,6 @@ La cible des indicateurs sur les retours à la conformité suite à des contrôl
 ### INDICATEUR 2.3 Retour à la conformité en police de l'eau et de la nature
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Paysages eau et biodiversité Programme n° 113 153 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5947,7 +5809,6 @@ Mode de calcu l : nombre de SAGE approuvés
 L’indicateur de performance associé aux schémas d'aménagement et de gestion des eaux (SAGE) mesure l’avancement au niveau national de la gestion intégrée et concertée de la ressource en eau conduite à l'échelle des sous-bassins. Il porte sur le nombre de SAGE mis en œuvre (approuvés par arrêté préfectoral ou interpréfectoral), c'est-à-dire entrés en vigueur et produisant des effets concrets (en termes d'effets juridiques ou de réalisation d'actions).
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Paysages eau et biodiversité Programme n° 113 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -5991,7 +5852,6 @@ L’indice d’abondance apporte des données objectives sur la présence des oi
 Il est issu d’un mode de collecte directe sur le terrain, (indicateur issu de la base Suivi Temporel des Oiseaux Communs (STOC), livré par le Muséum National d’Histoire Naturelle (MNHN) qui coordonne le programme depuis 1989. L’indicateur fait référence à une liste d’oiseaux classés par catégories et habitats. Au total, 115 espèces sont utilisées pour construire cet indicateur. Si une espèce est plus abondante dans un habitat que ce que prédirait une répartition homogène dans les trois habitats, elle est dite « spécialiste » de cet habitat (milieux agricoles, bâtis et forestiers). Si une espèce ne présente pas de biais de répartition entre les habitats, elle est dite généraliste.
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Paysages eau et biodiversité Programme n° 113 155 -->
 
 Environ un millier d’observateurs répartis à travers la France métropolitaine mettent en œuvre un protocole de terrain standardisé pour caractériser l’avifaune.
 
@@ -6052,7 +5912,6 @@ Numérateur : surface du territoire national couvert par une zone de protection 
 Dénominateur : surface du territoire national (terre et eaux sous juridiction ou souveraineté)
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Paysages eau et biodiversité Programme n° 113 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### INDICATEUR 2.3 – Retour à la conformité en police de l'eau et de la nature
 
@@ -6097,7 +5956,6 @@ Néanmoins, les objectifs de tendance à la hausse (72 pour 2020) ne sont pas at
 Au-delà de la politique environnementale, les politiques d’aménagement du territoire et les politiques agricoles prenant en compte les enjeux de protection du patrimoine naturel ont aussi des conséquences favorables pour la biodiversité en général et les populations d'oiseaux en particulier.
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Paysages eau et biodiversité Programme n° 113 157 -->
 
 ### Sous-indicateur 2.1.2 : "Nombre de sites Natura 2000 en phase d'animation"
 
@@ -6140,12 +5998,10 @@ L'année 2020 a été marquée par une augmentation très sensible du pourcentag
 - Ensuite, la volumétrie très importante des contrôles consacrés à la réglementation publicité en 2020, contrôles pour lesquels les régularisations peuvent être très rapides, a largement contribué à la progression de l'indicateur. En 2020, les retours à la conformité pour la seule police de la publicité s'établissent à 69%.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Paysages eau et biodiversité Programme n° 113 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 En 2020, les services de police de l'eau et de la nature ont dû s'adapter aux contraintes de déplacements liées au contexte de crise sanitaire. Dans un premier temps, les contrôles sur le terrain qui pouvaient être reportés ont pu être reportés, tandis que les interventions qui demeuraient nécessaires ont été maintenues. En outre, les délais associés à certaines mesures de police administrative ont été prorogées de sorte à permettre à la personne mise en cause de régulariser sa situation. Il en résulte une incidence importante quant à l'activité de la police de l'eau et de la nature en 2020 mais également en 2021 s'agissant du suivi des non-conformités.
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Paysages eau et biodiversité Programme n° 113 159 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -6188,7 +6044,6 @@ En 2020, les services de police de l'eau et de la nature ont dû s'adapter aux c
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Paysages eau et biodiversité Programme n° 113 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -6223,7 +6078,6 @@ En 2020, les services de police de l'eau et de la nature ont dû s'adapter aux c
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Paysages eau et biodiversité Programme n° 113 161 -->
 
 <!-- tableau id=p161-t225 pages=161 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -6262,7 +6116,6 @@ En 2020, les services de police de l'eau et de la nature ont dû s'adapter aux c
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Paysages eau et biodiversité Programme n° 113 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -6302,7 +6155,6 @@ En 2020, les services de police de l'eau et de la nature ont dû s'adapter aux c
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Paysages eau et biodiversité Programme n° 113 163 -->
 
 <!-- tableau id=p163-t136 pages=163 -->
 - **Titre** : ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
@@ -6350,7 +6202,6 @@ En 2020, les services de police de l'eau et de la nature ont dû s'adapter aux c
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Paysages eau et biodiversité Programme n° 113 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -6379,7 +6230,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Paysages eau et biodiversité Programme n° 113 165 -->
 
 <!-- tableau id=p165-t150 pages=165 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
@@ -6404,7 +6254,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Paysages eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6439,7 +6288,6 @@ Les retraits d’engagement sur exercices antérieurs (REJB n’ayant pas fait l
 Les reliquats de crédits non consommés représentent 18,34 M€ en AE et 34,65 M€ en CP, dont 73 % des AE et 37 % des CP relevant de fonds de concours. Le solde en CP est majoritairement constitué des crédits dédiés au financement de l’indemnisation des propriétaires de l’immeuble Le Signal (7 M€) et à l’organisation du congrès mondial de la nature de l’UICN, initialement prévu pour juin 2020 et reporté à septembre 2021 en raison de la crise sanitaire.
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Paysages eau et biodiversité Programme n° 113 167 -->
 
 <!-- tableau id=p167-t136 pages=167 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -6478,7 +6326,6 @@ Au cours de l'exercice 2020, le programme 113 a fait l’objet des mouvements r�
 - un transfert entrant de 505 847 € (AE=CP) depuis le fonds d'Accompagnement interministériel Ressources humaines destiné au financement de l’Office français de la biodiversité (OFB).
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Paysages eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -6515,7 +6362,6 @@ Elle a fait l’objet d’un dégel en cours d’exercice à hauteur de 7 M€ e
 En CP, un dégel de 7M€ a eu lieu en fin d'année à l'occasion du schéma de fin de gestion et n’apparaît donc pas dans ce tableau. Ce dégel accompagné d'un report permet le paiement de l'indemnisation des propriétaires du Signal, qui intervient en 2021. Le solde de 410 169 € en CP a été annulé par la loi de finances rectificative du 30 novembre 2020.
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Paysages eau et biodiversité Programme n° 113 169 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -6554,7 +6400,6 @@ Ainsi, pour le programme 113 qui s’était engagé à consacrer 17,32 M€ au f
 De même, à compter de la contractualisation des contrats de convergence et de transformation (CCT) en outre-mer, les engagements nouveaux de l’AFB puis de l’OFB sont portés sur les CCT (cf. infra). En conséquence, les CPER 2015-2020 ne portent plus que les paiements liés aux engagements pris antérieurement au 1er janvier 2019. Les engagements au titre des CPER 2015-2020 sont donc définitivement arrêtés à 75,1 M€.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Paysages eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### CONTRATS DE CONVERGENCE ET DE TRANSFORMATION (CCT)
 
@@ -6589,7 +6434,6 @@ Dans le tableau ci-dessus, pour ce qui est du CCT de la Guyane, seuls sont recen
 Les crédits contractualisés pour l’OFB au titre des CCT 2019-2022 s’élèvent à 78,8 M€, dont 7,6 M€ au titre de la contribution de l’OFB au PITE Guyane (sur une enveloppe de 10,4 M€ programmés pour le CCT Guyane).
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Paysages eau et biodiversité Programme n° 113 171 -->
 
 <!-- tableau id=p171-t157 pages=171 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -6626,7 +6470,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 Le solde au 31 décembre 2020 des engagements non couverts par des crédits de paiement est arrêté à la somme de 99,2 M€. Le montant des restes à payer du programme 113 est en augmentation par rapport au constat fait à la fin 2019 (93,40 M€).
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Paysages eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les engagements antérieurs non couverts par des paiements au 31 décembre 2020 sont principalement constitués :
 
@@ -6643,7 +6486,6 @@ Les engagements antérieurs non couverts par des paiements au 31 décembre 202
 - des dispositifs mis en œuvre en matière d’espaces protégés et de la trame verte et bleue (TVB) pour environ 7 M€ soit 7 % de l’ensemble des engagements restant à couvrir sur le programme. Parmi ces restes, figurent les subventions d’investissement versées aux parcs nationaux pour 1,7 M€.
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Paysages eau et biodiversité Programme n° 113 173 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -6671,7 +6513,6 @@ Les services déconcentrés assurent le classement des sites majeurs identifiés
 La cible de classement de 2 % du territoire national suppose de classer 260 nouveaux sites. Le classement de 30  000 nouveaux hectares est une cible annuelle pour le triennal.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Paysages eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p174-t145 pages=174 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6710,7 +6551,6 @@ En administration centrale, les dépenses constatées représentent 0,92 M€ e
 Le décalage constaté entre la prévision et l’exécution s’explique essentiellement par l’impact de la crise sanitaire. En effet, la politique publique « paysage » vise notamment à sensibiliser le grand public à la démarche paysagère à travers l’organisation d’évènements en lien avec le paysage. Du fait de l’annulation de nombreux évènements en raison du contexte sanitaire, certaines manifestations comme les journées du paysage, le Printemps des paysages (en lien avec le Printemps des poètes), ou encore le Tour de France des paysages n’ont pu se tenir ou se sont tenus dans un format dématérialisé, ce qui a considérablement réduit les coûts liés notamment aux frais de déplacements.
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Paysages eau et biodiversité Programme n° 113 175 -->
 
 Outre l’organisation de tels évènements, le ministère soutient également les acteurs intervenant dans le domaine des paysages tels la Fédération des parcs naturels régionaux de France (FPNRF), la Fédération française des paysages (FFP), le Collectif des paysages de l’après-pétrole, le Réseau des grands sites de France (RGSF) ou encore l’association des paysagistes conseils de l’État (APCE) qui accompagnent les actions de l’État via la publication d’ouvrages, la création d’outils visant à mieux intégrer le paysage dans les projets d’aménagement ou encore la promotion de projets ou de travaux exemplaires (organisation de prix du paysage notamment). L’enveloppe destinée en administration centrale à ces structures associatives a représenté 0,35 M€ (AE=CP).
 
@@ -6737,7 +6577,6 @@ Enfin, le lancement du site Objectif Paysage en 2020 permet de promouvoir la pol
 La politique des sites résulte d’une législation mise en place par la loi du 21 avril 1906 organisant la protection des sites et monuments naturels de caractère artistique et confortée par la loi du 2 mai 1930 relative à la protection des monuments naturels et des sites (articles L. 341-1 à 22 du code de l’environnement). Cette politique des sites d’exception comprend plusieurs phases : la préservation avec l’inscription ou le classement, puis la valorisation et la gestion du site au niveau national ou international avec respectivement les « Opérations grands sites » (OGS) ou l’inscription sur la liste du patrimoine mondial.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Paysages eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les sites classés en 2020 sont les étangs de Saint-Blaise et la forêt de Castillon, classé par décret le 28 février 2020 (Bouches du Rhône, PACA), l’ensemble formé par le parc de la Garenne et les jardins du Roy de Nérac, site classé par décret le 3 juillet 2020, (Lot-et-Garonne, Nouvelle aquitaine), les vallons de l'ouest lyonnais, site classé par décret du 25 septembre 2020, (département du Rhône, AURA).
 
@@ -6768,7 +6607,6 @@ Pour les Opérations Grands Sites (OGS), au niveau central un montant de 0,16 
 Les dépenses liées à la politique du patrimoine mondial ont été en priorité consacrées à la gestion des biens naturels et mixtes français inscrits sur la Liste du patrimoine mondial, avec par exemple l’organisation en 2020 d’un atelier technique « Enjeux de gestion du Bien Pitons, cirques et remparts de l’île de la Réunion ». Les crédits délégués aux services déconcentrés ont contribué à la mise en œuvre des plans de gestion des biens ainsi qu’à des actions de communication autour de la Valeur universelle exceptionnelle de ces biens. Par ailleurs, l’accompagnement des nouvelles candidatures a été poursuivi, notamment par l’appui financier à la collectivité territoriale de Martinique dans le cadre du contrat de convergence et de transformation.
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Paysages eau et biodiversité Programme n° 113 177 -->
 
 Les crédits ont également été mobilisés dans le cadre du soutien apporté par le ministère aux partenaires dans le domaine du patrimoine mondial : le Comité français de l’Union internationale pour la conservation de la nature (UICN), l’Association des biens français du patrimoine mondial (ABFPM), la section française du Conseil international des monuments et des sites (ICOMOS) pour le financement d’études, d’évènements, d’actions de formations ou encore d’animations de réseaux.
 
@@ -6808,7 +6646,6 @@ L’administration centrale concentre la quasi-totalité de l’exécution. Ces 
 Les dépenses concernent principalement les frais de mission, de représentation et de communication de l’administration centrale, mais également la formation des agents de la direction générale. L’exécution des services en régions correspond à de mauvaises imputations puisqu’ils ne sont pas concernés par ce volet de la sous-action logistique et formation.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Paysages eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 En matière de formation, l’offre de formation nationale a pour objectif de consolider les compétences des agents ou de former de nouveaux agents lors de leur prise de poste. Les actions en maîtrise d’ouvrage locale complètent utilement l’offre nationale en prenant en compte les problématiques locales.
 
@@ -6841,7 +6678,6 @@ En premier lieu, les contentieux de l’eau, de la biodiversité et des sites (0
 - et enfin de la publicité avec 0,01 M€ (AE=CP), soit un niveau équivalent à ceux constatés en 2019 et 2018.
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Paysages eau et biodiversité Programme n° 113 179 -->
 
 En second lieu, les contentieux de l’ingénierie publique (0,28 M€ en AE=CP), stables au regard de 2019, mais en très nette baisse par rapport à 2018 (2 M€) devraient connaître une assez lente diminution en raison de l’extinction progressive de la responsabilité de l’État dans la mise en œuvre de la garantie décennale (concernant les installations telles que les stations d’épuration, les digues, etc.).
 
@@ -6884,7 +6720,6 @@ Les subventions pour charges de service public (SCSP) sont versées exclusivemen
 Les autres dépenses affichées en catégorie 32 relèvent d’erreurs d’imputations commises en services déconcentrés.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Paysages eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 L’action 7 « Gestion des milieux et biodiversité » est composée des six sous actions suivantes :
 
@@ -6929,7 +6764,6 @@ L’exécution au-delà des prévisions pour ce qui concerne la sous-action rela
 La politique conduite en matière d’espaces marins s’appuie en partie sur la mise en œuvre des engagements pris au niveau communautaire et international par la France, mais également sur des impératifs propres, que ce soit dans les domaines de la protection du littoral ou de la connaissance des milieux marins.
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Paysages eau et biodiversité Programme n° 113 181 -->
 
 <!-- tableau id=p181-t126 pages=181 -->
 - **Titre** : en M€
@@ -6971,7 +6805,6 @@ L’Agence de services et de paiement (ASP) a été mobilisée dans le cadre la 
 Par ailleurs, des associations telles le CEDRE, Mer-Terre, Surfrider, FNE ou encore Humanité et biodiversité ont également été sollicitées en tant qu’acteurs de terrain. L’enveloppe consacrée à ces acteurs incontournables a représenté 1,4 M€ (AE=CP) dont près de 0,70 M€ au CEDRE qui jour un rôle majeur en matière de lutte contre les déchets marins.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Paysages eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 b) Domaine public maritime naturel (DPM), protection du littoral et gestion intégrée du trait de côte : AE = 11,39 M€ – CP = 3,54 M€
 
@@ -7006,7 +6839,6 @@ En LFI, la prévision de dépenses sur ce dispositif était de 2,59 M€ en AE e
 La moitié de ces dépenses a été réalisée par les services déconcentrés (0,27 M€ en AE et 0,46 M€ en CP), notamment à travers l’appui en faveur d’associations œuvrant dans la mise en œuvre des 8 plans nationaux d’actions (esturgeon européen, tortues marines, albatros d’Amsterdam, Dugong, …).
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Paysages eau et biodiversité Programme n° 113 183 -->
 
 À côté de ces PNA, la protection des récifs coralliens tient une place d’importance dans les politiques de préservation des espèces marines notamment du fait de son érosion. Cette action passe notamment par le soutien en faveur d’associations dans le cadre de l’Initiative Française pour les récifs coralliens (IFRECOR). C’est l’exemple de Reef Check France (RCF).
 
@@ -7046,7 +6878,6 @@ Par ailleurs, 0,73 M€ en AE et 0,63 M€ en CP ont été alloués aux associat
 Enfin, le MTE a participé au financement à hauteur de 0,13 M€ (AE=CP) de la Commission internationale pour la protection du Rhin et la Commission internationale pour la protection des eaux du Léman.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Paysages eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 b) Police de l’eau : AE = 4,15 M€ – CP = 3,88 M€
 
@@ -7081,7 +6912,6 @@ Les inondations survenues dans l’Aude en 2018 constituent un exemple de ces ph
 Pour ce qui concerne le Plan Loire grandeur nature (PLGN), spécialement dédié à l’entretien régulier du DPF sur le bassin hydrographique de la Loire, les dépenses ont représenté 1,07 M€ en AE et 1,17 M€ en CP.
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Paysages eau et biodiversité Programme n° 113 185 -->
 
 En complément, en application des règles européennes (DCE, règlement instituant des mesures de reconstitution du stock d’anguilles européennes) et française (loi sur l’eau et les milieux aquatiques, Grenelle de l’environnement), l’État a engagé un vaste plan national d’action pour la restauration de la continuité écologique des cours d’eau avec l’appui financier des agences de l’eau.
 
@@ -7112,7 +6942,6 @@ L’exercice 2020 a vu la poursuite du chantier relatif au cadastre minier numé
 Dans les services déconcentrés, dont l’exécution totale a été de 0,53 M€ en AE et 0,62 M€ en CP, le BRGM est également sollicité particulièrement dans le cadre de la réalisation des schémas régionaux des carrières. En Guyane, par exemple, il est davantage tourné vers la gestion durable de la filière minière, notamment aurifère.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Paysages eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### 3. Trame verte et bleue et autres espaces protégés : AE = 40,17 M€ – CP = 40,95 M€
 
@@ -7162,7 +6991,6 @@ A cela doit s’ajouter le montant alloué à la collectivité d’outre-mer Ter
 Enfin, l’association Réserves naturelles de France (RNF) qui fédère le réseau des réserves naturelles a bénéficié d’un soutien financier de 0,53 M€ (AE=CP).
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Paysages eau et biodiversité Programme n° 113 187 -->
 
 - Les conservatoires régionaux des espaces naturels (CREN) : AE=1,97 M€ – CP=1,95 M€
 
@@ -7209,7 +7037,6 @@ Les dotations en fonds propres ont couvert en 2020 des besoins en investissement
 - financement de la réalisation d’une plateforme d’observation de la 2ème chute du Carbet, installation de mouillages écologiques sur des sites très fréquentés par le public ou le développement du balisage réglementaire des engins de pêche (0,05 M€).
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Paysages eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les parcs nationaux ont également bénéficié de crédits d’intervention à hauteur de 0,88 M€ en AE et 0,81 M€ en CP sous la forme de subvention de fonctionnement.
 
@@ -7252,7 +7079,6 @@ Au niveau national, elle a porté sur le soutien à l’animation du réseau des
 Elle inclut l’aide apportée au Centre thématique européen sur la diversité biologique (CTE) de l’Agence européenne pour l’environnement, dont l’antenne « biodiversité », hébergée par le Muséum national d’histoire naturelle (MNHN), est notamment chargée de la réalisation des expertises relatives à la suffisance et à la cohérence des réseaux Natura 2000 européens (0,15 M€ en AE=CP) mais également celle en faveur de la FPNRF (0,10 M€ en AE =CP).
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Paysages eau et biodiversité Programme n° 113 189 -->
 
 Le financement de l’application SIN2 qui concerne le suivi des projets Natura 2000 a quant à lui représenté une dépense de 0,12 M€ en AE et 0,14 M€ en CP.
 
@@ -7293,7 +7119,6 @@ Parmi les dépenses inscrites dans cette sous-action, figure le financement de l
 <!-- /tableau -->
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Paysages eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 a) Inventaires et expertises : AE = 19,47 M€ – CP = 18,70 M€
 
@@ -7336,7 +7161,6 @@ Le MTE a également apporté dans le cadre de cette politique une contribution d
 Dans les services déconcentrés, l’exécution s’est élevée à 1,90 M€ en AE et 1,83 M€ en CP une large partie en faveur d’associations locales notamment pour la mise en œuvre de projets sur les connaissances.
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Paysages eau et biodiversité Programme n° 113 191 -->
 
 - Mobilisation des acteurs de la biodiversité
 
@@ -7375,7 +7199,6 @@ Le MTE apporte également des subventions aux associations intervenant dans le d
 Au total, la prise en charge de la politique des grands prédateurs par le ministère de l’écologie a représenté en 2020 un coût proche de 10 M€ conforme à la prévision.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Paysages eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 c) Organisation du Congrès mondial de la nature 2020 : AE = 1,33 M€ en AE – CP = 3,90 M€
 
@@ -7386,7 +7209,6 @@ Néanmoins, la crise sanitaire apparue en 2020 a bouleversé l’organisation de
 L’exécution constatée en 2020 s’est résumée aux dépenses incontournables préalables à la tenue du congrès (location du site, aménagement, convention d’accueil UICN, organisateur professionnel de congrès, …).
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Paysages eau et biodiversité Programme n° 113 193 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -7454,7 +7276,6 @@ L’exécution constatée en 2020 s’est résumée aux dépenses incontournable
 <!-- /tableau -->
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Paysages eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les crédits versés aux opérateurs depuis le budget général ne représentent qu’une partie du financement global des opérateurs du programme 113.
 
@@ -7465,7 +7286,6 @@ En effet les ressources affectées constituent l’essentiel du financement glob
 - ou indirectement avec la contribution des agences de l’eau à l’OFB à hauteur de 331,89 M€ en 2020, ainsi que la contribution de l’OFB aux parcs nationaux à hauteur de 66,5 M€ en 2020. La contribution des agences de l’eau à l’OFB a augmenté de 51,62 M€ par rapport à 2019 afin de compenser le transfert des taxes affectées indiquées ci-dessus. La contribution de l’OFB aux parcs nationaux a augmenté quant à elle de 3,2 M€ par rapport à 2019, afin d’une part de pouvoir financer le parc national de Forêts d’une dotation de fonctionnement de 1,5 M€ et d’autre part afin de compenser une partie du surcoût généré par la mise en œuvre des mesures générales et catégorielles (PPCR, quasi-statut, RIFSEEP et future requalification des ATE en TE) et de réévaluer les dotations de fonctionnement de certains établissements publics de parcs nationaux..
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Paysages eau et biodiversité Programme n° 113 195 -->
 
 Le financement des opérateurs doit de ce fait être appréhendé de manière plus globale, dans le cadre du respect de la norme globale de dépenses.
 
@@ -7497,7 +7317,6 @@ Les crédits de dotations en fonds propres (compte budgétaire 72) ont été ver
 <!-- /tableau -->
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Paysages eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 La dotation en fonds propres allouée aux parcs nationaux en 2020 a été augmentée de 0,5 M€ en gestion 2020. En effet, un abondement pérenne de 500 000 € lié à un amendement parlementaire concernant les effectifs des parcs nationaux (cf. ci-dessous la partie « consolidation des emplois ») a été entériné en LFI 2020 et a été affecté en gestion à la dotation en fonds propres. Fin 2020 les restes à payer sur l’enveloppe de dotation en fonds propres des parcs nationaux s’élèvent à 1,6 M€.
 
@@ -7535,7 +7354,6 @@ Enfin, une subvention exceptionnelle de 0,094 M€ a été allouée au parc nati
 <!-- /tableau -->
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Paysages eau et biodiversité Programme n° 113 197 -->
 
 <!-- tableau id=p197-t114 pages=197 -->
 | Opérateur Réalisation 2019 Prévision 2020 Réalisation2020 | ETPT rémunérés par ce programme ou d'autres | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
@@ -7577,7 +7395,6 @@ La sous exécution de 61 ETPT par rapport au plafond fixé en LFI s’explique e
 - les agences de l’eau (1 522 ETPT consommés pour un plafond d’emplois notifié en gestion de 1 540 ETPT soit un écart de 18 ETPT). Outre le contexte de crise sanitaire qui a contribué à allonger les délais de recrutement de certains postes et n’a pas permis de finaliser l’ensemble des procédures de recrutement, de même que des départs imprévus d’agents en mobilité en cours d’année pour certaines agences à la suite à leur réussite à des concours de déprécarisation expliquent cette sous-exécution. Certaines agences rencontrent également un problème de faible attractivité de leur territoire, rendant difficile certains recrutements de CDD de courte durée.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Paysages eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Concernant les emplois hors plafond ceux-ci s’élèvent en 2020 à 214 ETPT contre 216 ETPT en 2019 (211 ETPT si on raisonne à périmètre constant hors services civiques), soit globalement une quasi-stabilité. Toutefois cette stabilité apparente ne doit pas cacher une poursuite des dynamiques déjà entamées depuis quelques années. On constate d’une part la poursuite d’une hausse des emplois hors plafond sur conventions fléchées (127 ETPT en 2020 contre 107 ETPT en 2019), soit une hausse de 20 ETPT (+19 %) notamment pour les parcs nationaux (+43%). On observe à l’inverse la poursuite de la diminution des contrats aidés, à 62 ETPT (-15 ETPT, par rapport à 2019 soit -19%), notamment pour l’OFB et les parcs nationaux. Le nombre d’apprentis, 24 ETPT en 2020, diminue également, toutefois de manière moins marquée, essentiellement pour les agences de l’eau et le CELRL, du fait de la crise sanitaire en 2020, qui a freiné l'ouverture et le recrutement de nouveaux emplois d’apprentis.
 
@@ -7621,7 +7438,6 @@ Pour le parc national de Forêts, l’arrivée en 2021 du directeur de l’étab
 <!-- /tableau -->
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2020 Paysages eau et biodiversité OPÉRATEURS Programme n° 113 199 -->
 
 ## OPÉRATEURS
 
@@ -7654,7 +7470,6 @@ Aussi, le bilan de l’année 2020 traduit non seulement les résultats atteints
 - la poursuite du plan de mutualisation inter-agences ambitieux, constitué de 14 thématiques et 36 chantiers, adopté en 2018 pour les années 2019-2022 et dont plusieurs chantiers se concrétisent à l’instar de la direction des systèmes d’information et des usages numériques (DSIUN) commune aux six agences ;
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Paysages eau et biodiversité Programme n° 113 OPÉRATEURS PLR 2020 -->
 
 - la poursuite dynamique de mise en œuvre des 11èmes programmes d’intervention 2019-2024, dans un contexte contraint et difficile ;
 
@@ -7686,7 +7501,6 @@ Par ailleurs, avec l’impact de la crise sanitaire sur l’activité, les persp
 <!-- /tableau -->
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2020 Paysages eau et biodiversité OPÉRATEURS Programme n° 113 201 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -7734,7 +7548,6 @@ Le montant total des dépenses prévisionnelles des 6 agences de l’eau (y comp
 Par ailleurs, compte tenu des différences entre le périmètre des enveloppes budgétaires de « personnel », « fonctionnement » et « intervention » et celui des masses « personnel », « fonctionnement » et « intervention » en comptabilité générale, la comparaison s’avère délicate, notamment la contribution à l’OFB comptabilisée dans les interventions en dépenses budgétaires est inscrite en fonctionnement en comptabilité générale. En outre les aides payées sous forme d’avances remboursables par les agences l’eau figurent dans le tableau d’équilibre financier en comptabilité budgétaire mais constituent des besoins en comptabilité générale.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Paysages eau et biodiversité Programme n° 113 OPÉRATEURS PLR 2020 -->
 
 Les recettes totales (dont les reprises sur amortissements de 15,6 M€) sont, quant à elles, supérieures aux prévisions initiales, soit de 2,407 Mds€. Cet écart s’explique principalement par des redevances perçues (2,136 Mds€) supérieures aux prévisions, et des remboursements d’avances de 239,22 M€.
 
@@ -7781,7 +7594,6 @@ L’apport au fonds de roulement, après prise en compte des emplois et des ress
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2020 Paysages eau et biodiversité OPÉRATEURS Programme n° 113 203 -->
 
 <!-- tableau id=p203-t142 pages=203 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -7831,7 +7643,6 @@ L’apport au fonds de roulement, après prise en compte des emplois et des ress
 <!-- /tableau -->
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Paysages eau et biodiversité Programme n° 113 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p204-t128 pages=204 -->
 - **Unité** : (en milliers d'euros)
@@ -7878,7 +7689,6 @@ L’écart à la prévision traduit les phénomènes suivants observés dans ce
 - des candidatures aux postes vacants moins nombreuses et des conditions de sélection plus difficiles à organiser, d’où des projets suspendus ou abandonnés, avec pour Rhin-Meuse, la problématique traditionnelle supplémentaire pour recruter due à la concurrence spécifique du Luxembourg.
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2020 Paysages eau et biodiversité OPÉRATEURS Programme n° 113 205 -->
 
 Les dépenses de personnel sont quasiment stables de 2019 à 2020 (-0,17%) en dépit des réductions d’effectifs (-3% en ETPT). Cette évolution est variable suivant les agences : en hausse pour Artois-Picardie, Loire-Bretagne, Rhône-Méditerranée Corse et Seine-Normandie, et en baisse pour Adour-Garonne et Rhin-Meuse. En effet, la baisse des dépenses de personnel de 2019 à 2020 n’est pas proportionnelle à celle des effectifs pour les raisons suivantes :
 
@@ -7905,7 +7715,6 @@ Les charges de régularisation principalement constituées de remboursements de 
 L’enveloppe « interventions  » représente l’essentiel des dépenses des agences (92% soit 2 159,2 M€ en AE et 2011,2 M€ en CP). Par rapport aux budgets initiaux, les crédits d’intervention ont été consommée à 101,4% en AE et 96,1% en CP (en 2019, 92,9% en AE et 90,7% en CP). Celle-ci augmente de 10% en AE et de 4% en CP par rapport à 2019. Des ajustements à la hausse ont eu lieu en cours d’année, les agences ayant décidé de prendre des mesures d’urgence de soutien aux porteurs de projet : financement de travaux complémentaires, accélération des versements, évolutions des interventions notamment par des appels à projets spécifiques pour soutenir l’activité économique dans le domaine de l’eau et de la biodiversité, en particulier l’appui aux collectivités pour réamorcer les investissements au service de la transition écologique. En fin de compte, l’exécution des dépenses d’interventions par rapports aux budgets rectificatifs de mi-année atteint 96,9% en AE et 93,3% en CP, ce qui montre que les mesures de soutien n’ont pas permis de consommer l’ensemble de la prévision rehaussée. Cela peut traduire également que l’engagement des projets n’a pas pu être réalisé aussi rapidement que souhaité sachant par ailleurs que le plan de relance pour 2021 était en préparation et allait donner lieu à des crédits dédiés l’année suivant 2020
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Paysages eau et biodiversité Programme n° 113 OPÉRATEURS PLR 2020 -->
 
 Aussi, les interventions d’un montant global d’AE de 2 159,2 M€ se répartissent comme suit :
 
@@ -7956,7 +7765,6 @@ En matière de recettes, globalement, celles-ci augmentent de 1% entre 2019 et 2
 Afin de diversifier les redevances des agences de l'eau et d'élargir ces ressources à des contributions dans le champ des atteintes à la biodiversité, et dans la perspective de conforter le rôle des agences comme opérateurs principaux du financement des politiques de l'eau et de la biodiversité), la loi de finances pour 2020 a prévu que les agences de l’eau recouvrent désormais la redevance cynégétique et le droit de timbre associé, perçus jusqu’en 2019 par l’ONCFS.
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2020 Paysages eau et biodiversité OPÉRATEURS Programme n° 113 207 -->
 
 En parallèle, le plafond annuel de redevances a été augmenté de 51,62 M€ (soit de 2 156,62 M€ par an) pour tenir compte de cet effet de périmètre. En parallèle, la contribution des agences de l’eau à l’OFB a progressé également de 51,62 M€ pour compenser ce transfert et tenir compte de la fusion de l’ex-ONCFS dans le nouvel OFB. Ce plafond de recettes ne comprend pas la part de redevances pour pollutions diffuses perçue par les agences et reversée à l'OFB, au titre du financement annuel du volet national du programme Ecophyto, plafonné à 41 M€ par an par l’article L213-10-8 du code de l’environnement.
 
@@ -7987,7 +7795,6 @@ Compte tenu des éléments présentés précédemment, le niveau global de trés
 Les restes à payer propres aux subventions accordées sont couverts à environ 17% par la trésorerie.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Paysages eau et biodiversité Programme n° 113 OPÉRATEURS PLR 2020 -->
 
 Compte tenu des engagements réalisés relativement soutenus durant cette deuxième année de mise en œuvre du 11e programme et de ceux du 10e programme, particulièrement élevés des dernières années, le niveau de trésorerie supérieur à celui initialement prévu fin 2019 permettra de faire face aux crédits de paiement à venir et aux versements d’avances remboursables.
 
@@ -8023,7 +7830,6 @@ Le schéma d’emplois de l’ensemble des agences de l’eau, fixé à -40 ETP 
 Les emplois hors plafond des agences de l’eau (8,87 ETPT en 2020) correspondent à des apprentis, chiffre qui apparaît légèrement en baisse par rapport à 2019 (11,95 ETPT), du fait de la crise sanitaire qui n'a pas permis d'accueillir les apprentis dans des conditions optimales, ralentissant ainsi les recrutements.
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2020 Paysages eau et biodiversité OPÉRATEURS Programme n° 113 209 -->
 
 ### CELRL - CONSERVATOIRE DE L'ESPACE LITTORAL ET DES RIVAGES LACUSTRES
 
@@ -8042,7 +7848,6 @@ Responsable du bon État de son patrimoine, le Conservatoire du littoral travail
 En 2020, 327 structures assurent la gestion pérenne des sites du Conservatoire en 2020. Afin de soutenir les gestionnaires associatifs les plus en difficulté du fait de la crise sanitaire, le conseil d’administration de l’établissement a approuvé fin juin 2020 le principe d’une aide exceptionnelle (6 structures sont concernées pour un montant total de 166 000 €). L’opération « Littoral 2020-sauvons nos poussins » conduite avec succès par le Conservatoire du littoral, l’Office français de la biodiversité, la Ligue pour la protection des oiseaux France, l’Office national des forêts et Rivages de France, avec l’appui des gestionnaires des sites du Conservatoire a permis de sauvegarder plus de 50 % des nichées d’oiseaux tels que le Gravelot à collier interrompu et la Sterne naine. L’évaluation simple de l’État de ses sites a également été poursuivie en 2020 avec quatre rencontres en présence de groupes d’experts régionaux et la finalisation de la seconde session d’évaluation pour les délégations Manche Mer du Nord et Provence-Alpes-Côte d’Azur. Par ailleurs, l’établissement a renouvelé en 2020 de nombreux partenariats avec des collectivités territoriales, notamment avec le Département de Seine-Maritime ou la Communauté d’agglomération du Cotentin et malgré le contexte de crise sanitaire, 5 rencontres régionales des gardes et agents du littoral ont pu être organisées pour pérenniser la bonne dynamique du réseau et aboutir à une vision commune de la gestion des sites.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Paysages eau et biodiversité Programme n° 113 OPÉRATEURS PLR 2020 -->
 
 En 2020, le savoir-faire et les valeurs du Conservatoire ont également été valorisés à l’international au travers des missions d’expertise d’accompagnement de partenaires sur des démarches de cogestion de sites côtiers et insulaires en Méditerranée et sur les rivages africains, sur les enjeux de protection et de résilience des îles et les solutions mises en place pour faire face aux nouveaux enjeux affectant le territoire (écologique, sanitaire, économique) dans le cadre de la 7e édition de l’événement international Celebrate islands, co-portée avec les associations PIM et SMILO ou encore sur le thème de l’adaptation des côtes aux changements climatiques dans le cadre de la 2e rencontre des Agences littoral d’Europe et de Méditerranée organisée au Monténégro.
 
@@ -8082,7 +7887,6 @@ Au titre des sites et paysages (0,138 M€), le programme 113 a financé l'adap
 Les crédits d’intervention du programme 113 ont également permis de cofinancer (0,019 M€) notamment la mise en défens de colonies de chiroptères dans l'Aude, ou encore des tests de destructions de l'agame des colons à la Réunion.
 
 <!-- p. 211 -->
-<!-- entete-page: PLR 2020 Paysages eau et biodiversité OPÉRATEURS Programme n° 113 211 -->
 
 D’autres crédits de l’État ont également affectés au Conservatoire en provenance d’autres programmes  pour 0,875 M€ :
 
@@ -8123,7 +7927,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Paysages eau et biodiversité Programme n° 113 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p212-t142 pages=212 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -8167,7 +7970,6 @@ Il est à souligner une coquille au BI 2020 lors de la saisie des éléments : l
 <!-- /tableau -->
 
 <!-- p. 213 -->
-<!-- entete-page: PLR 2020 Paysages eau et biodiversité OPÉRATEURS Programme n° 113 213 -->
 
 <!-- tableau id=p213-t130 pages=213 -->
 - **Unité** : (en milliers d'euros)
@@ -8231,7 +8033,6 @@ Il est à souligner une coquille au BI 2020 lors de la saisie des éléments : l
 <!-- /tableau -->
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Paysages eau et biodiversité Programme n° 113 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p214-t141 pages=214 -->
 - **Unité** : (en milliers d'euros)
@@ -8272,7 +8073,6 @@ Les dépenses en 2020, hors crédits de personnel, s’établissent en autorisat
 - les dépenses de diffusion et de valorisation de l’activité de l’établissement ont été comptabilisées à hauteur de 0,6 M€ (communication et coopération internationale), contre 0,7 M€ en 2019. Les actions de diffusion à l’international sont menées dans le cadre de partenariats (Agence de l’eau Rhône Méditerranée-
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2020 Paysages eau et biodiversité OPÉRATEURS Programme n° 113 215 -->
 
 Corse, Agence Française de Développement, Ville de Marseille…). Le Conservatoire finance son action de coopération internationale sur ses fonds propres à hauteur de 0,2 M€. Au-delà, l’activité opérationnelle est intégralement couverte par des recettes équivalentes.
 
@@ -8303,7 +8103,6 @@ Le DAFN est essentiellement perçu par l’établissement à partir du mois de m
 - d’autres produits divers à hauteur de 0,9 M€ contre 0,7 M€ en 2019. Il s’agit de divers produits liés à l’activité (indemnisations d’assurance, produits de cession de véhicules, IJSS, trop perçus sur salaires, avoirs, intérêts financiers de sommes consignées, dégrèvement de taxes foncières, contentieux…).
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Paysages eau et biodiversité Programme n° 113 OPÉRATEURS PLR 2020 -->
 
 Les recettes fléchées représentent 20% des recettes en 2020 (22% en 2019).
 
@@ -8348,7 +8147,6 @@ Le niveau de la trésorerie progresse pour la troisième année consécutive (+ 
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2020.
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2020 Paysages eau et biodiversité OPÉRATEURS Programme n° 113 217 -->
 
 En 2020, les moyens humains de l’établissement ont été préservés avec l’absence de suppression de poste permanent et un schéma d’emplois nul. Les autorisations d’emploi sous plafond ont été pleinement mobilisées avec 140 ETPT en exécution pour 140 ETPT votés (et 132 ETP), comme en 2019.
 
@@ -8379,7 +8177,6 @@ Les résultats suivants peuvent être soulignés au titre de l’année 2020 :
 - Poursuite des travaux dans le cadre de la stratégie foncière à l’échelle du marais poitevin, relatifs à la déclinaison plus opérationnelle des orientations cadres validées fin 2018 (eau, biodiversité, agriculture et gouvernance) ;
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Paysages eau et biodiversité Programme n° 113 OPÉRATEURS PLR 2020 -->
 
 - Finalisation des diagnostics hydrauliques et lancement de diagnostics environnementaux et agricoles actuellement en cours et 1 diagnostic de territoire achevé ;
 
@@ -8412,7 +8209,6 @@ La subvention pour charges de service public (SCSP) du programme 113 (0,487 M€
 Par ailleurs des financements à hauteur de 0,741 M€ ont été reçus en provenance de l’action 6 du programme 162 (Interventions territoriales de l’État sur le Marais poitevin). Ces crédits, imputés en SCSP par le P162 mais en subventions de l'État fléchés par l'établissement, ont été ont été exclusivement consacrés à la couverture des restes à payer en vue de la clôture de l'action en fin d'exercice 2020 afin de solder des opérations de gestion de l’hydraulique (opérations sur le domaine public fluvial géré par l’institution interdépartementale du bassin de la Sèvre niortaise, contrat de territoire milieu aquatique, etc.) et des opérations de préservation de la biodiversité (passes à poissons, contrats de marais, etc.).
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2020 Paysages eau et biodiversité OPÉRATEURS Programme n° 113 219 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -8462,7 +8258,6 @@ Le résultat comptable est excédentaire à hauteur de 0,14 M€, contre un déf
 Ainsi, au 31 décembre 2020, le fonds de roulement s’établit à 1,52 M€ (contre 1,36 M€ en 2019, en hausse de 12%), dont 1,13 M€ sur fonds propres et 0,39 M€ lié au PITE.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Paysages eau et biodiversité Programme n° 113 OPÉRATEURS PLR 2020 -->
 
 Il est à souligner une coquille au BI 2020 lors de la saisie des éléments : les montants des autres subventions ont été saisis par erreur sur la ligne de fiscalité affectée.
 
@@ -8523,7 +8318,6 @@ Il est à souligner une coquille au BI 2020 lors de la saisie des éléments : l
 <!-- /tableau -->
 
 <!-- p. 221 -->
-<!-- entete-page: PLR 2020 Paysages eau et biodiversité OPÉRATEURS Programme n° 113 221 -->
 
 <!-- tableau id=p221-t142 pages=221 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -8577,7 +8371,6 @@ L’activité opérationnelle de l’établissement représente une part substan
 Globalement les engagements relatifs aux opérations de gestion de l’eau et de la biodiversité sont en baisse par rapport à ceux de 2019. Les CP quant à eux demeurent d’un niveau quasiment équivalent, l’année 2019 ayant été marquée par une hausse significative des crédits PITE en CP liée à la fin de programmation. On notera également un quasi équilibre entre les dépenses relatives à la gestion de l’eau et de la biodiversité, bien que leur part respective dans les dépenses totales se soit inversée. La baisse des dépenses liées à l’administration et la logistique reflète l’impact de la crise sanitaire sur l’activité interne de l’établissement, comme exposé infra.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Paysages eau et biodiversité Programme n° 113 OPÉRATEURS PLR 2020 -->
 
 Les dépenses de personnel s’élèvent à 0,59 M€ (23% du total des CP), contre 0,58 M€ en 2019, soit une légère hausse par rapport à 2019, qui résulte de l’effet simultanée de la baisse de rémunération d’une agente en congé parental puis à temps partiel, et de l’augmentation de rémunération de trois agents suite à un changement d’échelon, une promotion et un changement de statut.
 
@@ -8602,7 +8395,6 @@ Les recettes encaissées s’élèvent à 2,62 M€, contre 2,43 M€ en 2019, s
 Les recettes globalisées représentent 50,5% des recettes de l’établissement en 2020 contre 54% en 2019, et atteignent 1,33 M€ (1,32 M€ en 2019), soit une légère hausse de 1,5% par rapport à 2019.
 
 <!-- p. 223 -->
-<!-- entete-page: PLR 2020 Paysages eau et biodiversité OPÉRATEURS Programme n° 113 223 -->
 
 En effet, la subvention pour charges de service public (0,49 M€ comme en 2019) et la dotation complémentaire de fonctionnement de l’AELB (0,85 M€ contre 0,82 M€ en 2019) demeurent globalement stables (+1%). Les recettes propres sont essentiellement constituées de remboursements divers.
 
@@ -8628,7 +8420,6 @@ Le niveau de la trésorerie sur fonds propres au 31 décembre 2020, cumulé avec
 <!-- /tableau -->
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Paysages eau et biodiversité Programme n° 113 OPÉRATEURS PLR 2020 -->
 
 (1) La réalisation reprend la présentation du RAP 2019.
 
@@ -8659,7 +8450,6 @@ Elles se déclinent de la façon suivante :
 On peut citer comme actions significatives menées en 2020 la poursuite de la mise en place de nouvelles coopérations avec les régions (installations de deux agences régionales de la bidoviersité (ARB) en 2020 en Bretagne et en Bourgogne-Franche-Comté). On peut également noter le succès des Atlas de la biodiversité communale (ABC), et la mise en place de l'initiative des "engagés pour la nature" avec une campagne de presse pour présenter les 3 programmes qui la composent à destination des collectivités (les Territoires engagés pour la nature) avec 230 collectivités, à destination des entreprises (plus d'une centaines d'entreprises adhérentes), et des association, fondations (les partenaires engagés pour la nature).. On peut également noter le déploiement du projet LIFE intégré
 
 <!-- p. 225 -->
-<!-- entete-page: PLR 2020 Paysages eau et biodiversité OPÉRATEURS Programme n° 113 225 -->
 
 Artisan (Accroître la Résilience des Territoires au changement climatique par l’Incitation aux Solutions d’adaptation fondées sur la Nature), piloté par l’OFB, avec 28 bénéficiaires associés. Il participe à la mise en œuvre du deuxième Plan national d'adaptation au changement climatique (PNACC-2) et du Plan biodiversité. À travers la mise en œuvre de 40 actions, le projet Life intégré ARTISAN doit permettre la création d'un cadre propice au déploiement à toutes les échelles des Solutions d'adaptation fondées sur la Nature.
 
@@ -8693,7 +8483,6 @@ Pour le programme 113 (2,845 M€ en CP), ces dernières recouvrent notamment :
 - Pour 0,64 M€ ces crédits ont permis de cofinancer des opérations globalisées et/ou plutôt pérennes (annuelles) menées par l’OFB, dont notamment 0,506 M€ au titre du FAIRH (Fonds d’accompagnement interministériel des ressources humaines), par transferts de crédits du programme 351 afin d’aider à la création et à la restructuration de l’Établissement, ou encore 0,114 M€ au titre de la participation annuelle au fonctionnement de la réserve naturelle de la baie de l'Aiguillon gérée par l’OFB.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Paysages eau et biodiversité Programme n° 113 OPÉRATEURS PLR 2020 -->
 
 - Concernant les crédits finançant des opérations fléchées pour 2,2 M€, une subvention à hauteur de 2 M€ a été allouée à l’OFB pour permettre d’assurer le financement global de l’appel à projets pour la mobilisation des associations pour la biodiversité (MobBiodiv). On peut noter également un financement au titre du projet LIFE MarHa (0,1 M€), la participation à l’élaboration du futur plan national d’action « tourterelle des bois" et en faveur des tortues marines en Guyane, ainsi qu’au plan de conservation des tortues marines de Guyane, la mise en œuvre du suivi de la population de hamsters dans le cadre du PNA "Hamster Commun", ou une subvention au titre du Life Woolfalps.
 
@@ -8726,7 +8515,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 227 -->
-<!-- entete-page: PLR 2020 Paysages eau et biodiversité OPÉRATEURS Programme n° 113 227 -->
 
 <!-- tableau id=p227-t142 pages=227 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -8768,7 +8556,6 @@ Il est à souligner une coquille au BI 2020 lors de la saisie des éléments : l
 <!-- /tableau -->
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Paysages eau et biodiversité Programme n° 113 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p228-t130 pages=228 -->
 - **Unité** : (en milliers d'euros)
@@ -8817,7 +8604,6 @@ Il est à souligner une coquille au BI 2020 lors de la saisie des éléments : l
 <!-- /tableau -->
 
 <!-- p. 229 -->
-<!-- entete-page: PLR 2020 Paysages eau et biodiversité OPÉRATEURS Programme n° 113 229 -->
 
 <!-- tableau id=p229-t142 pages=229 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -8865,7 +8651,6 @@ Hors dépenses de personnel et hors contribution aux parcs nationaux, les dépen
 Les dépenses de personnel (42% des dépenses totales en CP) s'élèvent en 2020 à 181,34 M€ en AE et en CP, soit une exécution de 98,3%, contre 184,5 M€ inscrits en budget initial et 182,01 M€ en 2019. En 2020 et dans un contexte de crise sanitaire, l’OFB a assuré la reprise des paies de près de 1300 agents de l’ex-AFB dans l’outil de paie de l’ex-ONCFS.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Paysages eau et biodiversité Programme n° 113 OPÉRATEURS PLR 2020 -->
 
 L’année 2020 a été marquée notamment par la mise en œuvre des mesures salariales liées à la création de l’établissement à savoir un complément indemnitaire annuel au bénéfice des corps de l’environnement (631 K€) et l’harmonisation des pratiques indemnitaires pour les agents du quasi statut affectés en Outre-mer par le versement d’une majoration de traitement dans les mêmes proportions que celle allouée aux fonctionnaires (102  K€). De plus, l’écart à la prévision s’explique essentiellement par l’ajustement du socle 2019 et des mesures 2019 non reconductibles (+17 K€) au regard de la masse salariale 2019 réellement exécutée, l’impact du schéma d’emploi (-163 K€) et le Glissement Vieillesse Technicité plus dynamique que prévu initialement (+273 K€), l’absence de versement de la prime de restructuration de services et de l’indemnité de départ volontaire dans l’attente de la définition de la doctrine de l’établissement (-1,2 M€), le décalage ou la non mise en œuvre de certaines mesures salariales pour les agents relevant du quasi statut, le RIFSEEP (-645 K€) et le différé d’entrée en vigueur de l’indemnité de fin de contrat dans la fonction publique (-405 K€), la minoration de la subvention accordée à l’association des personnels de l’OFB (-598 K€) au regard des dépenses réelles, une augmentation des allocations chômage (ARE) plus faible qu’envisagée (-87 K€), et l’augmentation relative au rachat des jours CET et de l’indemnité de congés non pris (+119 K€).
 
@@ -8884,7 +8669,6 @@ Les conventions sur recettes fléchées (1% des CP de fonctionnement) ont été 
 Les dépenses d'intervention (48% des dépenses totales en AE et 45% en CP) atteignent 218,4 M€ en AE et 193,4 M€ en CP, et 151,9 M€ en AE et 126,9 M€ en CP hors contribution aux parcs nationaux de 66,5 M€ en 2020. Elles ont été exécutées à hauteur de 99,4% en AE et 94,3% en CP et atteignent près de 100% des prévisions hors recettes fléchées, par rapport au dernier budget rectificatif. L’exécution par rapport au BI est de 109% en AE et 101% en CP. Le premier budget rectificatif de 2020 avait en effet relevé la prévision d’AE d’intervention de 17 M€ à 217,6 M€.
 
 <!-- p. 231 -->
-<!-- entete-page: PLR 2020 Paysages eau et biodiversité OPÉRATEURS Programme n° 113 231 -->
 
 Ces dépenses augmentent de 20% en AE et de 17% en CP par rapport à 2019, et de 29% (+34 M€) en AE et de 24% en CP (+25 M€) hors contribution aux parcs nationaux.
 
@@ -8915,7 +8699,6 @@ Concernant le projet de véhicules « Police de l’Environnement » (2 126 K
 Enfin, au niveau des directions nationales et régionales, les crédits utilisés pour le mobilier et les petits matériels pour les services administratifs, les équipements pour les agents de terrain (matériels techniques, jumelles, longues vues, armement, etc.) et les matériels scientifiques (GPS, balises, matériels de captures, appareillages pour laboratoire), ont été consommés à hauteur de 52% en AE (809 K€) et de 41% en CP (1 180 K€). Cette sous exécution est en partie liée à la mise en place tardive du catalogue Équipement pour l’OFB, suite aux travaux engagés en matière de mutualisation et de rationalisation.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Paysages eau et biodiversité Programme n° 113 OPÉRATEURS PLR 2020 -->
 
 De même les opérations sur recettes fléchées, principalement les achats du matériel pour le suivi et l’étude des populations, compte tenu des décalages précités, les taux de consommation sont de 35% en AE (195Kk€) et de 35% en CP (231 K€).
 
@@ -8944,7 +8727,6 @@ Les recettes fléchées proviennent :
 En raison des écarts aux prévisions de dépenses exposés supra et d’un taux d’encaissement de recettes totales de près de 100%, le solde budgétaire déficitaire, prévu à hauteur de 10M€ dans le budget initial puis 23,51 M€ dans le dernier budget rectificatif23,52 M€, s’établit en définitive à 5,99 M€ en 2020 de déficit, contre un déficit de 19,1  M€ fin 2019.
 
 <!-- p. 233 -->
-<!-- entete-page: PLR 2020 Paysages eau et biodiversité OPÉRATEURS Programme n° 113 233 -->
 
 A ce déficit budgétaire s’ajoutent les opérations non comptabilisées en comptabilité budgétaire avec :
 
@@ -8989,7 +8771,6 @@ Fin 2020, le taux de couverture des restes à payer par la trésorerie atteint 4
 <!-- /tableau -->
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Paysages eau et biodiversité Programme n° 113 OPÉRATEURS PLR 2020 -->
 
 (1) La réalisation reprend la présentation du RAP 2019.
 
@@ -9012,7 +8793,6 @@ On peut également noter en 2020 24 ETPT de mises à disposition, montant stable
 L’année 2020 a été marquée par l’impact de la crise sanitaire sur l’activité et l’organisation des établissements publics de parcs nationaux (reports de projets, annulation d’évènements, notamment d’accueil et de sensibilisation des publics). Les activités de terrain (acquisition de connaissances, surveillance du territoire, accueil du public) ont été considérablement réduites lors du premier confinement correspondant aux mois de mars et d’avril 2020, et se sont déroulées en veillant au respect du protocole sanitaire en vigueur pour assurer la sécurité des agents sur le terrain et dans les bureaux. Les établissements publics se sont rapidement adaptés afin d’accroître les modalités de travail à distance pour les agents travaillant au siège. Les parcs nationaux ont été confrontés à une augmentation sans précédent de la fréquentation touristique de leur territoire pendant la saison estivale. La faible connaissance d’un public nouveau de certains milieux géographiques (méditerranéens, montagnards) et des contraintes règlementaires qui s’appliquent dans un espace protégé, a généré une forte mobilisation des équipes de terrain. Les principaux enjeux ont consisté à limiter les conflits d’usage et les atteintes aux milieux naturels.
 
 <!-- p. 235 -->
-<!-- entete-page: PLR 2020 Paysages eau et biodiversité OPÉRATEURS Programme n° 113 235 -->
 
 Malgré ces aléas, les parcs nationaux ont assuré la continuité de leurs activités sur le territoire, ce qui a limité le report de dépenses en fin d’année liés à la conduite des projets. En revanche, ils enregistrent une diminution de leurs recettes propres (vente des produits des boutiques) et fiscales (diminution de la taxe sur les transports de passagers maritimes à destination des espaces naturels protégés dite taxe « Barnier »).
 
@@ -9033,7 +8813,6 @@ Les parcs nationaux de montagne (Vanoise, Mercantour, Écrins et Cévennes) ont 
 Des équipes d’agents vacataires non assermentés, des volontaires de service civique et des agents de la garde régionale forestière renforcent les équipes des parcs des Calanques et de Port-Cros en période estivale, en partenariat avec la région et les SDIS concernés. Ainsi, 26 agents ont été mobilisés dans ce cadre au parc des Calanques en 2020, ainsi que 12 gardes régionaux forestiers spécifiquement tournés vers la prévention du risque incendie.
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Paysages eau et biodiversité Programme n° 113 OPÉRATEURS PLR 2020 -->
 
 Acquisition et diffusion des connaissances : la connaissance des patrimoines naturels, culturels et paysagers constitue un enjeu scientifique (amélioration des connaissances fondamentales des territoires, de leur biodiversité et des usages qui y sont pratiqués), économique (valorisation des patrimoines dont les patrimoines génétiques et des savoir-faire associés) et d’efficience des financements publics des établissements de parcs nationaux.
 
@@ -9056,7 +8835,6 @@ Les crédits consacrés par les parcs au soutien de ces actions sont mobilisés 
 Les parcs nationaux promeuvent la marque Esprit Parc national, créée en 2015. La marque est régie par un règlement d’usage générique publié à l’INPI et par des règlements d’usages catégoriels par grande famille de produits et de services. Déployée sur 9 parcs nationaux, elle implique plus de 536 bénéficiaires et près de 1000 produits ou services marqués. En 2020, le parc amazonien de Guyane a engagé le déploiement de la marque sur le territoire du Sud Guyane. Une première brochure présentant les ambitions et valeurs de cette marque commune aux parcs nationaux a été réalisée et diffusée auprès des potentiels bénéficiaires.
 
 <!-- p. 237 -->
-<!-- entete-page: PLR 2020 Paysages eau et biodiversité OPÉRATEURS Programme n° 113 237 -->
 
 Protection et restauration du patrimoine naturel, culturel et paysager : en vue de restaurer et de maintenir un bon État de conservation des patrimoines dont ils assurent la gestion, les établissements publics mènent de nombreuses opérations : mesures agro-environnementales et climatiques dans les parcs montagnards pour préserver les espèces et les milieux et adapter la gestion agro-pastorale pour concilier biodiversité et production, lutte contre les espèces invasives végétales et animales (figuier de barbarie, agave d'Amérique, griffes de sorcière au parc des Calanques, chats et chiens à la Réunion, griffes de sorcière et rats noirs sur l’île de Bagaud à Port-Cros), réintroduction d'espèces emblématiques, (bouquetin des Alpes et bouquetin ibérique dans les parcs des Écrins, Mercantour et Pyrénées), projets « Life + » consacrés à différentes espèces et écosystèmes (gypaètes barbus, oiseaux marins, pétrel, forêt sèche, etc.), implication dans l'exécution des plans nationaux d'actions (Loup, chiroptères, etc.).
 
@@ -9077,7 +8855,6 @@ Les actions d’information à destination des populations locales ont été int
 Montée en puissance du parc national de Forêts : consacrant l’aboutissement d’un projet lancé en 2009, le Parc national de forêts (PNFor) a été créé par le décret n°2019-1132 du 6 novembre 2019. En 2020, l’établissement public s’est investi dans de nombreux chantiers pour consolider son organisation et son fonctionnement. Il a ainsi achevé la phase d’adhésion des communes à sa charte, lancée le 18 novembre 2019 par la préfecture de la région Grand Est. Achevée en juin 2020, cette phase s’est traduite par l’adhésion de 95 des 127 communes de l’aire optimale d’adhésion à la charte du parc. Le taux élevé d’adhésion des communes à la charte du PNFor (75%) traduit la dynamique et les fortes attentes du territoire vis-à-vis de l’établissement public.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Paysages eau et biodiversité Programme n° 113 OPÉRATEURS PLR 2020 -->
 
 Le conseil d’administration de l’établissement public a également été constitué au cours de l’été 2020. Un arrêté préfectoral désigne les 54 membres du conseil d’administration, qui a été installé le 23 septembre 2020.
 
@@ -9100,7 +8877,6 @@ Enfin des efforts ont également été faits pour rationaliser les frais de fonc
 - les parcs nationaux de Forêts, du Mercantour, des Pyrénées, de Port-Cros et de la Vanoise ont intégré en 2020 le service facturier (SFACT), après une expérimentation en 2019 avec le parc national des Calanques. Les parcs 11 nationaux disposent d’une feuille de route afin d’intégrer progressivement le service facturier par convention adoptée par chaque CA de parc.
 
 <!-- p. 239 -->
-<!-- entete-page: PLR 2020 Paysages eau et biodiversité OPÉRATEURS Programme n° 113 239 -->
 
 <!-- tableau id=p239-t150 pages=239 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -9139,7 +8915,6 @@ Il est à noter également des subventions exceptionnelles versées à trois par
 Deux parcs ont par ailleurs bénéficié de dotations complémentaires exceptionnelles de 0,512 M€ pour financer des dépenses de la masse salariale. Une subvention a été accordée au PNCal en 2020 afin de financer le programmes d’actions visant à assurer l’accueil des congressistes lors du congrès mondial de l’UICN initialement prévu en 2020 (0,451 M€). Une dotation exceptionnelle de 0,04 M€ pour permettre l'indemnisation d'importants dégâts d'ours aux exploitants locaux a également été versée au PNP, ainsi que pour le financement de l'organisation des animations prévues à l'occasion des 50 ans du parc des Cévennes (0,03 M€) ou l'accompagnement des collectivités dans un plan pluriannuel de rénovation d’équipement pastoraux (0,025 M€).
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Paysages eau et biodiversité Programme n° 113 OPÉRATEURS PLR 2020 -->
 
 Concernant la connaissance des milieux marins, 0,125 M€ ont été versés pour l'animation et la recherche du sanctuaire Pélagos. Au titre de la participation des parcs nationaux au PNA Loup, le P113 leur a versé 0,161 M€ en 2020. Le P113 a participé à hauteur de 0,093 M€ au projet européen LIFE+ Forêt sèche en 2020. On peut noter également une subvention de 0,02 M€ au PAG dans le cadre du projet RENFORESAP.
 
@@ -9154,7 +8929,6 @@ Des crédits d’autres programmes de l’État ont également été versés pou
 - 0,007 M€ du programme 123 au titre de la contrepartie nationale dans le cadre du FEDER île de La Réunion 2014-2020.
 
 <!-- p. 241 -->
-<!-- entete-page: PLR 2020 Paysages eau et biodiversité OPÉRATEURS Programme n° 113 241 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -9204,7 +8978,6 @@ Du point de vue comptable on observe un résultat déficitaire (-0,915 M€), to
 Il est à souligner une coquille au BI 2020 lors de la saisie des éléments : les montants des autres subventions et de la fiscalité affectée ont été inversés.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Paysages eau et biodiversité Programme n° 113 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p242-t142 pages=242 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -9269,7 +9042,6 @@ Il est à souligner une coquille au BI 2020 lors de la saisie des éléments : l
 <!-- /tableau -->
 
 <!-- p. 243 -->
-<!-- entete-page: PLR 2020 Paysages eau et biodiversité OPÉRATEURS Programme n° 113 243 -->
 
 <!-- tableau id=p243-t165 pages=243 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -9317,7 +9089,6 @@ Les dépenses consacrées aux fonctions opérationnelles des parcs nationaux s'�
 Les dépenses de personnel des parcs nationaux s’élèvent à 54,36 M€ en 2020, et à 53,9 M€ hors 11e parc contre 53,11 M€ en 2019 (AE = CP). Cela représente une hausse maîtrisée de 1% entre 2019 et 2020. Ces dépenses représentent 68 % des dépenses en CP des parcs nationaux, niveau stable par rapport à 2019 avec cependant une proportion qui varie entre 60 % et 79 % du total des CP pour les 10 parcs historiques (et 41 % pour le 11e parc).
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Paysages eau et biodiversité Programme n° 113 OPÉRATEURS PLR 2020 -->
 
 Concernant les emplois sous plafond, les ETPT augmentent de 0,1 % et la masse salariale sous plafond de 0,4 % entre 2019 et 2020 (49,7 M€ contre 49,6 M€) hors 11e parc, et de 1% (à 50,2 M€) en prenant en compte les données du 11e parc), représentant 92 % des dépenses de personnel
 
@@ -9344,7 +9115,6 @@ Cette diminution, que l’on retrouve à la fois dans les dépenses de fonctionn
 Concernant les dépenses supports, l’effet de la crise sanitaire a été double :
 
 <!-- p. 245 -->
-<!-- entete-page: PLR 2020 Paysages eau et biodiversité OPÉRATEURS Programme n° 113 245 -->
 
 - une réduction des dépenses en raison du premier confinement ainsi qu’au recours massif à la visioconférence de - 250 K€ environ (postes nettoyage, carburant/péage, chauffage, énergie et fluides, frais de mission et de réception, frais de déplacement, formations, communications, organisation des instances, frais postaux et de télécommunications, fournitures administratives, dépenses liées aux articles et produits vendus dans les maisons du parc) ;
 
@@ -9369,7 +9139,6 @@ En 2020, les dépenses ont notamment porté, outre sur les projets européens co
 - la réhabilitation des infrastructures d'accueil (30 % des CP) comme la réhabilitation du refuge de Prariond, des travaux de remplacement des menuiseries et de la toiture du refuge du Bois, ainsi que la réfection de la maison des gardes de Méribel (Vanoise), la poursuite ou la finalisation de constructions ou de réhabilitations et d'aménagements sur des maisons de parc (Guyane avec les maisons de parcs de Maripasoula et Camopi, Mercantour, Cévennes), travaux de réaménagement du parking de Vallouise (Écrins), des travaux importants d’aménagement de sentiers et sur les pistes (Mercantour, Calanques notamment) et de signalétique, travaux sur le lactosérum et le programme expérimental sur la gestion environnementale exemplaire (volet énergétique et assainissement en site isolé, au refuge d’Ayous dans les Pyrénées ;
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Paysages eau et biodiversité Programme n° 113 OPÉRATEURS PLR 2020 -->
 
 - travaux sur des bâtiments à caractère patrimonial (21 % des CP) comme les travaux de restauration et d’aménagement du Fort du Moulin et les premiers travaux du Fort du Pradeau, les travaux dans le Fort Sainte-Agathe (Port-Cros), maîtrise d’œuvre des travaux de réhabilitation de la Villa Michel Simon (Calanques), ou la mise en œuvre du projet 1% artistique et l’équipement pour les ateliers de valorisation du patrimoine (Réunion) ;
 
@@ -9396,7 +9165,6 @@ Les autres financements de l'État correspondent aux subventions de fonctionneme
 Les recettes liées à la fiscalité affectée (taxe sur les transports de passagers maritimes à destination des espaces naturels protégés ou "taxe Barnier") connaissent globalement une forte baisse de 29% par rapport à 2019 à 0,614 M€ (1 % des recettes), du fait de la crise sanitaire et des mesures de confinement qui ont fortement impacté cette recette.
 
 <!-- p. 247 -->
-<!-- entete-page: PLR 2020 Paysages eau et biodiversité OPÉRATEURS Programme n° 113 247 -->
 
 Les recettes propres, qui s'élèvent à 2,8 M€ en 2020 contre 3,2 M€ en 2019, diminuent de 12%, et représentent 3,5% des recettes totales.
 
@@ -9417,7 +9185,6 @@ Le solde budgétaire excédentaire et le rétablissement de la trésorerie est l
 A cet excédent budgétaire de 0,684 M€ (0,174 M€ hors 11e parc) s’ajoutent les opérations non comptabilisées en comptabilité budgétaire, entraînant un prélèvement de la trésorerie de 0,325 M€, qui se décompose en un prélèvement sur la trésorerie fléchée de 1,741 M€ (matérialisant l’autofinancement des opérations par les établissements), et un abondement de la trésorerie non fléchée de 2,07 M€. Concernant les encaissements et décaissements liés aux opérations au nom et pour le compte de tiers (0,751 M€ en décaissements et 0,821 M€ en encaissements), outre les opérations relatives à l'encaissement et au décaissement de la TVA collectée ou déductible, ces opérations concernent des projets, notamment européens, que les parcs nationaux doivent ensuite reverser à des partenaires en tant que chef de file sur ces projets (programme FEDER pour les forêts anciennes pour le PNC, Alcotra Lemed IBEX pour le PNE, POIA Birdski pour le PNV ou encore les programmes "marques" du FEDER et du FNADT pour le PNM avec remboursement de leur part à deux parcs). Concernant les prêts, des avances de trésorerie (donc des prêts) IPAMAC ont été comptabilisées pour régularisation car comptabilisées à tort en compte de tiers en 2019, ainsi que l'avance 2020 pour l’expérimentation de nouvelles formes d’itinérance. Des cautions de nouveaux bailleurs ont également été comptabilisées.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Paysages eau et biodiversité Programme n° 113 OPÉRATEURS PLR 2020 -->
 
 Les autres décaissements et encaissements non budgétaires regroupent notamment un reversement à un partenaire qui n’a pu être réalisé en 2020.
 
@@ -9452,7 +9219,6 @@ Le schéma d'emplois fixé au PLF 2020 s’élevait à -3 ETP mais a été ramen
 Ce schéma a été sous-exécuté avec une réalisation à + 9,4 ETP, soit une exécution à 753,2 ETP fin 2020 pour un objectif de 754,5 ETP.
 
 <!-- p. 249 -->
-<!-- entete-page: PLR 2020 Paysages eau et biodiversité OPÉRATEURS Programme n° 113 249 -->
 
 Cette sous-exécution s’explique notamment par l’arrivée en janvier 2021 du directeur du 11e parc national, au lieu de décembre 2020, et également par de nombreuses modifications de quotités de temps de travail d’agents, ainsi que le temps partiel thérapeutique de 2 agents.
 
@@ -9469,7 +9235,6 @@ Les autres emplois en fonction dans les parcs nationaux sont constitués en 2020
 ## EXPERTISE, ÉCONOMIE SOCIALE ET SOLIDAIRE, INFORMATION GÉOGRAPHIQUE ET MÉTÉOROLOGIE
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Expertise économie sociale et solidaire information géographique et météorologie Programme n° 159 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -9502,7 +9267,6 @@ Formé en 2014 de la fusion de 11 services de l’État auxquels il convient d'a
 Le Cérema dispose d'un maillage territorial d'une trentaine d'implantations situées en dehors de Paris et capitalise ainsi les expériences des territoires pour proposer des solutions innovantes et concrètes. Le Cérema est un partenaire de l’Agence nationale pour la cohésion des territoires (ANCT) et un acteur de la mise en œuvre des politiques publiques portées par l'État ou les collectivités territoriales et leurs groupements. Enfin, il valorise les connaissances dans ses domaines d'expertise en  publiant près de 2 000 références par an.
 
 <!-- p. 253 -->
-<!-- entete-page: PLR 2020 Expertise économie sociale et solidaire information géographique et BILAN STRATÉGIQUE Programme n° 159 météorologie 253 -->
 
 L’action 12 porte la SCSP de l’Institut national de l’information géographique et forestière (IGN) et les crédits de la mission d’information géographique intégrée à la direction de la recherche et de l’innovation du CGDD.
 
@@ -9523,7 +9287,6 @@ L'action 13 du programme 159 concerne le financement des attributions de l'État
 Dans le cadre du programme « Action Publique 2022 » et dans le respect des ambitions du contrat d’objectifs et de performance 2017-2021, l'établissement est aujourd'hui engagé dans un projet de transformation qui vise à améliorer le service rendu à la collectivité dans un souci de plus grande efficience. Les objectifs poursuivis portent notamment sur l’évolution de sa présence territoriale, l’adaptation des apports respectifs de la prévision numérique et de l’expertise humaine à la valeur ajoutée de l’établissement, la réforme de ses modalités d’organisation du travail, le maintien de son soutien à la recherche et à l’innovation en matière de météorologie et de prévention des risques.
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Expertise économie sociale et solidaire information géographique et météorologie Programme n° 159 BILAN STRATÉGIQUE PLR 2020 -->
 
 L'exercice 2020 s’inscrit dans le cadre du contrat pluriannuel 2018-2022 conclu avec les ministères de la transition écologique et des comptes publics. Les engagements de l'établissement, notamment en termes de réduction de la masse salariale, ont été respectés.
 
@@ -9546,7 +9309,6 @@ En 2020, le HCESSIS a financé le DLA qui permet aux structures de l’ESS emplo
 En juillet 2020, suite à la nomination au sein du gouvernement de la Secrétaire d'État auprès du ministre de l'économie, des finances et de la relance, chargée de l'économie sociale et solidaire et responsable, l’action 14 est passée sous l’autorité du ministère de l’économie, des finances et de la relance.
 
 <!-- p. 255 -->
-<!-- entete-page: PLR 2020 Expertise économie sociale et solidaire information géographique et BILAN STRATÉGIQUE Programme n° 159 météorologie 255 -->
 
 <!-- tableau id=p255-t182 pages=255 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
@@ -9567,7 +9329,6 @@ En juillet 2020, suite à la nomination au sein du gouvernement de la Secrétair
 <!-- /tableau -->
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Expertise économie sociale et solidaire information géographique et météorologie Programme n° 159 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -9632,7 +9393,6 @@ Sous-indicateur 1.1.2
 Indicateur N= Nombre de publications N-1/ Nombre de chercheurs N-1.
 
 <!-- p. 257 -->
-<!-- entete-page: PLR 2020 Expertise économie sociale et solidaire information géographique et OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 159 météorologie 257 -->
 
 Sont considérés comme chercheurs publiant, les agents IGN qui sont titulaires d’un doctorat et qui sont chercheurs statutaires ou ingénieurs-docteurs sur un poste de chercheur ou d’enseignant-chercheur. Le nombre de chercheurs est compté sur la base du temps effectif d’activité consacré à la recherche. Un chercheur à temps partiel ne comptabilisera que la quotité du temps consacré à l’activité de recherche.
 
@@ -9687,7 +9447,6 @@ L’indicateur est calculé par le ratio suivant :
 Le calcul du taux de ressources propres est exprimé sur la base des recettes encaissées en comptabilité budgétaire.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Expertise économie sociale et solidaire information géographique et météorologie Programme n° 159 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Sous-indicateur 1.2.2
 
@@ -9736,7 +9495,6 @@ Il faut toutefois se garder de comparaisons quantitatives fines, compte tenu des
 Le résultat attendu est d’environ d’une publication par an et par chercheur (ou assimilé) en moyenne. Son augmentation n’est pas visée car ce serait au détriment d’autres activités importantes pour l’établissement (enseignement, expertise, transfert, etc.). L’IGN veille à sa stabilité car le ratio actuel est déjà fort pour un établissement qui réalise principalement des recherches finalisées. En effet, les publications ne sont pas les seules productions des chercheurs, qui contribuent également à des projets de recherche, à des développements de prototypes recherche, ou à de la valorisation. Quand le nombre de publications est plus bas, cela signifie qu’ils ont davantage œuvré aux processus de recherche et d’innovation, ce qui répond à ses missions en la matière. C’est pourquoi la cible doit rester supérieure mais proche de 1.
 
 <!-- p. 259 -->
-<!-- entete-page: PLR 2020 Expertise économie sociale et solidaire information géographique et OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 159 météorologie 259 -->
 
 #### 3- Pour Météo-France
 
@@ -9767,7 +9525,6 @@ La prévision actualisée pour 2020 intégrée dans le PAP 2021 a donc été cal
 L’indicateur « Ressources propres » est en hausse par rapport à celui de l’année précédente et atteint la cible fixée pour 2020 (10,5%).
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Expertise économie sociale et solidaire information géographique et météorologie Programme n° 159 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Ce résultat doit néanmoins être relativisé, cet indicateur étant dépendant du montant des recettes prises en compte au niveau du dénominateur, et notamment de la subvention EUMETSAT (versée par le ministère de l’enseignement supérieur, de la recherche et de l’innovation au titre du programme 193) qui peut fluctuer assez significativement d’une année sur l’autre. En 2020, la baisse constatée de cette subvention (-32 M€) explique ainsi le bon niveau du taux de « ressources propres ».
 
@@ -9810,7 +9567,6 @@ Les chiffres de 2017 à 2020 ont été mis à jour en fonction de cette nouvelle
 Il est rappelé que la démarche spécifique relative aux "actions de partenariat et d'innovation, notamment avec les collectivités territoriales" (API), identifiées comme telles, a été abandonnée par l'établissement à compter de 2019, ce qui ne permet plus de renseigner l'indicateur qui prenait appui sur cette notion.
 
 <!-- p. 261 -->
-<!-- entete-page: PLR 2020 Expertise économie sociale et solidaire information géographique et OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 159 météorologie 261 -->
 
 ### OBJECTIF
 
@@ -9877,7 +9633,6 @@ Avec le remplacement progressif de l’infrastructure du Géoportail par celle d
 La prévision d’augmentation du volume de données (consultées et téléchargées) pour l’année 2021 est reconsidérée en augmentation de 100 To par rapport à ce qui a été mesuré pour l’année 2020.
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Expertise économie sociale et solidaire information géographique et météorologie Programme n° 159 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 La fin de la migration de l’infrastructure du Géoportail a permis une reprise plus significative de la tendance haussière constatée ces dernières années, malgré quelques instabilités en cours de traitement et la finalisation de la mise à niveau de l’écosystème. La crise sanitaire a toutefois limité la croissance des usages en 2020 tout en apportant des usages imprévus fortement consommateurs de données tels que la consultation des périmètres de déplacements autorisés.
 
@@ -9923,7 +9678,6 @@ Sous-indicateur 4.1.2 :
 Cet indicateur exprimé en pourcentage mesure la concordance entre les mesures réalisées par des stations automatiques au sol et la prévision numérique à échelle fine Arome de courte échéance (forcée par Arpège) à proximité de ces stations. Il tient compte de l’occurrence de quatre types de conditions météorologiques (rafales d’au moins 40 km/h, cumul de pluie sur 6h d’au moins 0,5mm, 2mm, et 5mm) et sur quatre échéances de prévision (6h, 12h, 18h, 24h). Il combine les événements de l’ensemble de l’année.
 
 <!-- p. 263 -->
-<!-- entete-page: PLR 2020 Expertise économie sociale et solidaire information géographique et OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 159 météorologie 263 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -9960,7 +9714,6 @@ Enfin, le sous-indicateur 4.1.2 AROME (79%) est nettement meilleur que celui des
 <!-- /tableau -->
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Expertise économie sociale et solidaire information géographique et météorologie Programme n° 159 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Commentaires techniques
 
@@ -9997,7 +9750,6 @@ L’emploi devrait continuer de croître dans les éco-activités en 2019, compt
 Remarque : Du fait du délai nécessaire à la conclusion des enquêtes statistiques, les données 2019 ne seront disponibles qu'en mai 2021.
 
 <!-- p. 265 -->
-<!-- entete-page: PLR 2020 Expertise économie sociale et solidaire information géographique et PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 159 météorologie 265 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -10048,7 +9800,6 @@ Remarque : Du fait du délai nécessaire à la conclusion des enquêtes statisti
 <!-- /tableau -->
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Expertise économie sociale et solidaire information géographique et météorologie Programme n° 159 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -10091,7 +9842,6 @@ Remarque : Du fait du délai nécessaire à la conclusion des enquêtes statisti
 <!-- /tableau -->
 
 <!-- p. 267 -->
-<!-- entete-page: PLR 2020 Expertise économie sociale et solidaire information géographique et PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 159 météorologie 267 -->
 
 <!-- tableau id=p267-t225 pages=267 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -10129,7 +9879,6 @@ Remarque : Du fait du délai nécessaire à la conclusion des enquêtes statisti
 <!-- /tableau -->
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Expertise économie sociale et solidaire information géographique et météorologie Programme n° 159 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -10169,7 +9918,6 @@ Remarque : Du fait du délai nécessaire à la conclusion des enquêtes statisti
 <!-- /tableau -->
 
 <!-- p. 269 -->
-<!-- entete-page: PLR 2020 Expertise économie sociale et solidaire information géographique et PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 159 météorologie 269 -->
 
 <!-- tableau id=p269-t136 pages=269 -->
 - **Titre** : ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
@@ -10208,7 +9956,6 @@ Remarque : Du fait du délai nécessaire à la conclusion des enquêtes statisti
 <!-- /tableau -->
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Expertise économie sociale et solidaire information géographique et météorologie Programme n° 159 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -10249,7 +9996,6 @@ Concernant l’action 10, les paiements sur des engagements des années antérie
 Concernant l’action 14, au 31/12/2020, le HCESSIS présente des restes à payer de l’ordre de 7,13 M€. Le HCESSIS étant passé sous l’autorité du ministère de l’économie, des finances et de la relance à compter du 15 juillet 2020, ces restes à payer ont donc été transférés au MEFR.
 
 <!-- p. 271 -->
-<!-- entete-page: PLR 2020 Expertise économie sociale et solidaire information géographique et JUSTIFICATION AU PREMIER EURO Programme n° 159 météorologie 271 -->
 
 <!-- tableau id=p271-t136 pages=271 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -10289,7 +10035,6 @@ Les fonds de concours reçus en 2020 sont quasiment tous des remboursements de p
 La réserve de précaution du programme 159 (6 631 995 € en AE/CP) a été intégralement levée par la loi de finances rectificative n° 2020-1473 du 30 novembre 2020.
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Expertise économie sociale et solidaire information géographique et météorologie Programme n° 159 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -10334,7 +10079,6 @@ Le Géoportail est accessible via le site de consultation https://www.geoportail
 L’année 2020 a été principalement marquée par la fin de l’audit de sécurisation du Géoportail porté par la DINUM et la réception de la migration du Géoportail. La phase de sécurisation lancée à l'issue de l'audit de sécurisation a bien avancé sur l'ensemble des axes (maîtrise fonctionnelle, pratiques d'exploitation, disponibilité des services, etc.) sans pour autant garantir un niveau de service maîtrisé. Le niveau de disponibilité et de performance de certains géoservices sur l’année 2020 reste en dessous des objectifs attendus par l’IGN.
 
 <!-- p. 273 -->
-<!-- entete-page: PLR 2020 Expertise économie sociale et solidaire information géographique et JUSTIFICATION AU PREMIER EURO Programme n° 159 météorologie 273 -->
 
 Conformément à ce qui avait été annoncé, dans le RAP 2019, l’IGN a lancé la procédure de clôture du projet et a soumis le bilan du projet Géoportail sur le site « démarches-simplifiées » en décembre 2020 selon la procédure en vigueur. La soutenance s’est tenue le 22 janvier 2021 en présence de la DINUM et du MTE. Elle a permis de valider la sortie du Géoportail du Panorama des grands projets SI de l’État.
 
@@ -10376,7 +10120,6 @@ Pour faire suite à l’audit de sécurisation du Géoportail, un plan d’actio
 <!-- /tableau -->
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Expertise économie sociale et solidaire information géographique et météorologie Programme n° 159 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p274-t155 pages=274 -->
 - **Titre** : Génération 2007 - 2014
@@ -10410,12 +10153,10 @@ Dans le cadre du CCT 2019-2022 de la Réunion, le MTE a contribué en 2020 à de
 - Une subvention de 11 500 € en AE et CP versée à l’Association MANGUE SOLIDAIRE pour la création d’une boutique coopérative à Saint-Denis, dans les quartiers dits propriétaires, à l’attention des habitants et de tous les publics intéressés dans la démarche citoyenne et éco responsable. L’association a pour objectif de proposer aux habitants des quartiers dits « prioritaires » de la ville de Saint-Denis, une boutique solidaire, où le client adhérent est co-propriétaire. Cette nouvelle formule de co-gestion volontaire est basée sur le respect de l’environnement à travers une charte de qualité des produits à l’attention de tous les fournisseurs de la boutique. La boutique vise à favoriser les produits des agriculteurs locaux et de qualités. L'association Mangue solidaire souhaite par le biais de son action favoriser le lien social entre les générations et les populations ;
 
 <!-- p. 275 -->
-<!-- entete-page: PLR 2020 Expertise économie sociale et solidaire information géographique et JUSTIFICATION AU PREMIER EURO Programme n° 159 météorologie 275 -->
 
 - une subvention de 11 500 € en ae et cp versée à l’association LES PETITS DÉBROUILLARDS DE LA RÉUNION , pour la création de l’outil pédagogique « be cycle » à l’attention des jeunes et enfants des écoles et collèges du territoire, autour des thématiques tels : l’eau, les déchets, l’air, l’énergie, l’économie circulaire, le climat, en lien avec les odd (objectifs du développement durable), qui comportent 17 axes. L’association a pour objectif la création de 3 parcours éducation PEAC (parcours d’éducation artistique et culturelle), en partenariat avec le Rectorat, le CFAA de Saint-Paul, en développant des nouveaux outils de médiation sur l’alimentation et l’agriculture à destination des écoles et collèges, sur les thématiques de jardin bio, l’alimentation saine et durable, les métiers d’agriculteurs visant le cursus de la nouvelle licence en agriculture biologique. Le Projet éducatif Be cycle, est doté de 6 séances pédagogiques sur 6 thématiques amenant à la réflexion et à la compréhension des enjeux de la transition écologique, à travers 4 axes forts : l’engagement : pour amener à l’esprit critique ; la solidarité : pour faciliter le partage ; le développement durable : pour mieux faire comprendre pour mieux agir ; les sciences : pour apprendre, dialoguer et faire ses choix.
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Expertise économie sociale et solidaire information géographique et météorologie Programme n° 159 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p276-t157 pages=276 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -10450,7 +10191,6 @@ Dans le cadre du CCT 2019-2022 de la Réunion, le MTE a contribué en 2020 à de
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 277 -->
-<!-- entete-page: PLR 2020 Expertise économie sociale et solidaire information géographique et JUSTIFICATION AU PREMIER EURO Programme n° 159 météorologie 277 -->
 
 Le montant total des restes à payer fin 2020 de 10 774 569 € se déclinent ainsi :
 
@@ -10463,7 +10203,6 @@ Le montant total des restes à payer fin 2020 de 10 774 569 € se déclinent ai
 Ainsi, l'estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020, en ne considérant que les restes à payer du CGDD, est de 3 124 173 €.
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Expertise économie sociale et solidaire information géographique et météorologie Programme n° 159 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -10505,7 +10244,6 @@ L'analyse de l'exécution des crédits de l'action 10 doit être faite sur les m
 Les dépenses de fonctionnement du CGDD (après retraitements) ont été de 8 245 831 € en AE et de 8 773 402 € en CP, se répartissent comme suit :
 
 <!-- p. 279 -->
-<!-- entete-page: PLR 2020 Expertise économie sociale et solidaire information géographique et JUSTIFICATION AU PREMIER EURO Programme n° 159 météorologie 279 -->
 
 ### 1. Études en matière d'évaluation et d'intégration du développement durable dans les politiques publiques : 1 213 953 € en AE et 1 427 460 € en CP
 
@@ -10540,7 +10278,6 @@ Ces crédits permettent d'assurer le financement du service de la recherche et d
 Dans le cadre de la supervision générale des données, le service de la recherche et de l’innovation est en outre chargé, en lien avec le secrétariat général, d’élaborer et d’animer la stratégie du ministère en matière de donnée. Sous le pilotage du CGDD (SRI), l'initiative Ecolab (ex-GreenTech verte) a poursuivi son développement sur les différentes thématiques du ministère. Le CGDD assure l'accompagnement des start-up, ainsi que l'organisation d'événements visant à la promotion des innovations et de l'usage du numérique au service des politiques ministérielles.
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Expertise économie sociale et solidaire information géographique et météorologie Programme n° 159 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### 4. Études et enquêtes en matière d'observation et de statistiques : 3 923 371 € en AE et 4 038 341 € en CP
 
@@ -10567,7 +10304,6 @@ Ces montants concernent le fonctionnement courant du Cabinet du CGDD et ceux de 
 Il est à noter qu'à partir de 2021, les dépenses du SDSED seront imputées sur une activité dédiée et seront donc différenciées de celles du Cabinet.
 
 <!-- p. 281 -->
-<!-- entete-page: PLR 2020 Expertise économie sociale et solidaire information géographique et JUSTIFICATION AU PREMIER EURO Programme n° 159 météorologie 281 -->
 
 ### DÉPENSES D'INTERVENTION
 
@@ -10606,7 +10342,6 @@ Cette enveloppe couvre le financement de la contribution du MTES au GIS Sol (gro
 Les interventions en matière de pilotage du réseau scientifique et technique (RST) traduisent les actions d’animation de la communauté scientifique nationale, au même titre que les dépenses de fonctionnement sur cette ligne. A ce titre, on peut relever le soutien aux activités françaises de normalisation ou au centre d'études et d'expertise en biomimétisme.
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Expertise économie sociale et solidaire information géographique et météorologie Programme n° 159 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### 6. Interventions transversales et stratégiques : 20 000 € en AE et 20 000 € en CP
 
@@ -10642,7 +10377,6 @@ Le Cérema est un établissement public à caractère administratif créé le 1e
 <!-- /tableau -->
 
 <!-- p. 283 -->
-<!-- entete-page: PLR 2020 Expertise économie sociale et solidaire information géographique et JUSTIFICATION AU PREMIER EURO Programme n° 159 météorologie 283 -->
 
 ### ACTION
 
@@ -10693,7 +10427,6 @@ En 2020, l’IGN a consacré 73,44 M€ au titre de la sous-action 1, pour ses m
 Dans la continuité de la nouvelle organisation mise en place en 2019, le plan d’activités 2020 de l’IGN est marqué par une prise en compte plus large des besoins particuliers des politiques publiques, par un souci accru d’accompagner les communautés d’usage ainsi que par la mise en place ou la consolidation de programmes de transformation des méthodes ou des capacités mises en jeu par l’IGN pour répondre aux besoins.
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Expertise économie sociale et solidaire information géographique et météorologie Programme n° 159 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Au cœur des activités de l’IGN, sa mission de producteur de données en appui aux politiques publiques regroupe un ensemble de productions qui font de l’IGN un acteur important de la modernisation numérique de l’État.
 
@@ -10724,7 +10457,6 @@ En 2020, l’IGN a également poursuivi sa mission d’acquisition de vues aéri
 Dans le cadre d’un appel à projets issu du Fonds pour la transformation de l’action publique, l’IGN a proposé un projet consistant en la mise en place d’un grand équipement numérique de données Lidar à haute densité visant à moderniser l’appréhension du territoire au service de nombreuses politiques publiques : agriculture, prévention des risques naturels, gestion de la ressource forestière, aménagement du territoire, transition énergétique, archéologie… Désormais lauréat de cet appel à projets, l’IGN a initié la mise en œuvre de ce projet structurant pour l’établissement. Enfin, fin 2020 et au titre de sa contribution au plan de relance de l’État, l’IGN a annoncé la mise à disposition sous licence gratuite et libre de ses données publiques à partir du 1er janvier 2021 (au lieu du 1er janvier 2022 prévu initialement), dans le but de développer de nouveaux usages autour des données géographiques et forestières.
 
 <!-- p. 285 -->
-<!-- entete-page: PLR 2020 Expertise économie sociale et solidaire information géographique et JUSTIFICATION AU PREMIER EURO Programme n° 159 météorologie 285 -->
 
 ### 12.2 - Recherche dans le domaine de l’information géographique (12,96 M€) en AE et en CP)
 
@@ -10753,7 +10485,6 @@ La quasi-totalité des actions financées correspond à la mise en œuvre des ex
 - Les activités d’animation exercées par l’AFIGÉO pour la communauté des acteurs du domaine de l’information géographique. Cette action a pour objectif d'accompagner le projet de transformation du modèle économique, présenté par l’association pour consolider sa mission de développement du secteur de l’information géographique et d’animation des acteurs du domaine, ce qui rejoint les objectifs de politique publique dans le secteur de l’information géographique en France.
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Expertise économie sociale et solidaire information géographique et météorologie Programme n° 159 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -10787,7 +10518,6 @@ En tant que service météo-climatique national, Météo-France est également c
 Pour répondre aux enjeux météo-climatiques et aux attentes sociétales, Météo-France déploie en outre une stratégie de recherche pleinement intégrée aux missions opérationnelles de l’établissement ; l’objectif étant d’améliorer les outils de production d’informations météo-climatiques globales et locales tout en progressant dans la compréhension des processus et leur formulation dans les modèles numériques.
 
 <!-- p. 287 -->
-<!-- entete-page: PLR 2020 Expertise économie sociale et solidaire information géographique et JUSTIFICATION AU PREMIER EURO Programme n° 159 météorologie 287 -->
 
 <!-- tableau id=p287-t158 pages=287 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -10834,7 +10564,6 @@ Le fonds d’accompagnement interministériel des ressources humaines (0,87 M€
 Une dotation spécifique de 7,7 M€ a en outre été accordée à l’opérateur en 2020 dans le cadre du financement pluri-annuel 2019/2022 des surcoûts liés au remplacement de son supercalculateur.
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Expertise économie sociale et solidaire information géographique et météorologie Programme n° 159 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les opérations menées dans ce cadre se sont poursuivies en 2020 pour :
 
@@ -10874,7 +10603,6 @@ Le HCESSIS qui depuis le 1er janvier 2021 est rattaché directement au programme
 <!-- /tableau -->
 
 <!-- p. 289 -->
-<!-- entete-page: PLR 2020 Expertise économie sociale et solidaire information géographique et JUSTIFICATION AU PREMIER EURO Programme n° 159 météorologie 289 -->
 
 ### Dépenses de fonctionnement
 
@@ -10899,14 +10627,12 @@ Au cœur de la politique menée par le HCESSIS, le programme French Impact a pou
 Le HCESSIS a favorisé également le développement de l’investissement à impact en soutenant la mise en œuvre des contrats à impact social (CIS) déjà initiés dans le cadre de l’expérimentation lancée en 2015. Les CIS constituent un mécanisme de financement innovant de l’action publique où des investisseurs privés financent des structures portant des projets sociaux ou environnementaux, le remboursement de l’investissement intervenant que si les objectifs fixés en ante sont atteints. C’est alors un tiers payeur, en l’occurrence l’État qui assure le remboursement des investisseurs en fonction des résultats obtenus (1,4 M€ en AE et 532 k€ en CP).
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Expertise économie sociale et solidaire information géographique et météorologie Programme n° 159 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### 2. Dispositif local d'accompagnement (9,94 M€ en AE et 9,96 M€ en CP)
 
 Ce dispositif est destiné à accompagner la consolidation et le développement des entreprises de l’ESS. Cofinancé par l’État, la Caisse des dépôts, le Fonds social européen et les collectivités territoriales, le DLA accompagne à travers un réseau d’opérateurs régionaux et départementaux environ 6 000 entreprises de l’ESS chaque année. Cet accompagnement, à destination principalement des associations, se traduit par des missions d’ingénierie sur leurs projets stratégiques, leur organisation interne, leurs compétences internes, leur modèle économique, leurs projets de regroupements et de partenariats. Ces crédits sont délégués aux services déconcentrés du Ministère du Travail.
 
 <!-- p. 291 -->
-<!-- entete-page: PLR 2020 Expertise économie sociale et solidaire information géographique et JUSTIFICATION AU PREMIER EURO Programme n° 159 météorologie 291 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -10950,7 +10676,6 @@ Ce dispositif est destiné à accompagner la consolidation et le développement 
 <!-- /tableau -->
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Expertise économie sociale et solidaire information géographique et météorologie Programme n° 159 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 La directive européenne 2007/2/CE (Inspire), entrée en vigueur le 15 mai 2007 et totalement transposée dans le droit français, impose à chaque État membre de mettre en ligne des services gratuits de catalogage et de recherche de données géographiques ainsi que des services gratuits de consultation cartographique et des services de téléchargement.
 
@@ -10988,7 +10713,6 @@ Le plafond d’emplois a été fixé en LFI 2020 à 1 433 ETPT. La réalisation 
 Le dépassement du plafond d’emploi a été autorisé afin de répondre à la demande du ministère de l’agriculture et de l’alimentation (MAA) sur le projet RPG, nécessitant le recrutement d’une quarantaine d’agents contractuels.
 
 <!-- p. 293 -->
-<!-- entete-page: PLR 2020 Expertise économie sociale et solidaire information géographique et JUSTIFICATION AU PREMIER EURO Programme n° 159 météorologie 293 -->
 
 <!-- tableau id=p293-t136 pages=293 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -11009,7 +10733,6 @@ Le dépassement du plafond d’emploi a été autorisé afin de répondre à la 
 Le Cérema a sur-exécuté son schéma d'emplois de 15 ETP. La mise en œuvre de Cerem’Avenir s’est opérée plus tardivement que prévue, avec notamment des publications de postes sur la fin d’année, répondant aux objectifs stratégiques de l’établissement. Ce décalage en gestion a dès lors influé sur les effectifs au 31 décembre et par conséquent sur le schéma d’emplois de l’établissement.
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Expertise économie sociale et solidaire information géographique et météorologie Programme n° 159 OPÉRATEURS PLR 2020 -->
 
 ## OPÉRATEURS
 
@@ -11038,7 +10761,6 @@ Les opérations de transformation de l’établissement inscrites dans le cadre 
 La crise sanitaire a cependant engendré des retards sur une des principales réformes à venir conduisant à une évolution profonde du métier de prévisionniste vers la « météorologie conseil » dont l’activité principale sera l’accompagnement des clients dans l’utilisation des productions de Météo-France. Les activités de saisie d’expertise, rédaction de bulletins notamment, devront alors être largement automatisées et permettront ce recentrage des activités des prévisionnistes vers la « météorologie conseil ». Pour s’y préparer, plusieurs projets visant à automatiser une partie des prévisions et des productions de l’établissement sont en cours de développement et devaient être opérationnels en 2021. La réalisation de ces projets a été impactée par le confinement. En particulier, les tests des outils et les formations des agents qui devaient commencer en 2020 n’ont pas pu être lancés. Ces décalages de projets emportent des conséquences organisationnelles – et principalement sur la suppression associée des postes de Prévisionnistes Amont Régionaux, et la mise en place effective des postes de « Météorologistes Conseils ». L’estimation actuelle est de 35 ETP qui ne pourront pas être supprimés en 2022 comme cela était prévu initialement.
 
 <!-- p. 295 -->
-<!-- entete-page: PLR 2020 Expertise économie sociale et solidaire information géographique et OPÉRATEURS Programme n° 159 météorologie 295 -->
 
 L’année 2020 a également été marquée par la validation par le MTE d’une nouvelle organisation territoriale de Météo-France dans les Alpes et les Pyrénées s'appuyant sur 6 sites de proximité regroupés en 3 centres « montagne » :
 
@@ -11061,7 +10783,6 @@ En matière de communication digitale, Météo-France a mené à terme en 2020 l
 Météo-France a également achevé la refonte de son portail internet, avec pour objectif de rationaliser et simplifier le service rendu aux utilisateurs. Lancé le 3 août 2020, le site meteofrance.com regroupe désormais les prévisions météorologiques, les données météo-climatiques, les contenus éditoriaux de référence sur les sciences de l'atmosphère, ainsi que le journal d'actualités. Principale publication de l'établissement (438 millions de visiteurs, 1.07 milliard de pages vues), ce site contribue à diffuser largement les prévisions, l'information de vigilance, mais aussi à travers ses contenus éditoriaux, à sensibiliser aux risques d'origine météorologique et aux enjeux climatiques et à répondre aux questions des citoyens sur les thèmes de la météorologie et du climat.
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Expertise économie sociale et solidaire information géographique et météorologie Programme n° 159 OPÉRATEURS PLR 2020 -->
 
 En matière d’appui aux politiques publiques, et dans le cadre d’une convention passée avec le Ministère de la Transition Écologique en 2019, un dispositif de surveillance des algues sargasses a été mis en place sur le secteur des Antilles françaises et de la Guyane. Le dispositif s’est consolidé en 2020 et s’appuie sur une détection satellitaire des radeaux de sargasses et sur la prévision de la dérive de ces radeaux afin d’en tirer une anticipation du risque d’échouage sur les plages concernées.
 
@@ -11084,7 +10805,6 @@ En réponse à ces évolutions, la stratégie scientifique 2020-2030 repose sur 
 - Renforcer la dynamique de coopérations nationales et internationales, dans une logique de complémentarité optimisée, en veillant à la convergence avec le Centre Européen de Prévision Météorologique à Moyen Terme (CEPMMT).
 
 <!-- p. 297 -->
-<!-- entete-page: PLR 2020 Expertise économie sociale et solidaire information géographique et OPÉRATEURS Programme n° 159 météorologie 297 -->
 
 Enfin, en matière de ressources humaines, l’établissement a mené à bien, dans le respect du dialogue social, plusieurs chantiers d’envergure en 2020 :
 
@@ -11127,7 +10847,6 @@ Enfin, en matière de ressources humaines, l’établissement a mené à bien, d
 <!-- /tableau -->
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Expertise économie sociale et solidaire information géographique et météorologie Programme n° 159 OPÉRATEURS PLR 2020 -->
 
 Programme 193 "Recherche spatiale" : La France contribue au fonctionnement de l'organisme européen en charge de la gestion des satellites météorologiques EUMETSAT. Météo-France dispose pour cela d'une subvention spécifique provenant du Ministère de la Recherche (et versée au titre du programme 193 "Recherche spatiale"), que l'établissement complète par une contribution sur ses fonds propres (fixée chaque année à 2,8 M€).
 
@@ -11160,7 +10879,6 @@ Avertissement Le compte financier de l’opérateur a été certifié par un com
 <!-- /tableau -->
 
 <!-- p. 299 -->
-<!-- entete-page: PLR 2020 Expertise économie sociale et solidaire information géographique et OPÉRATEURS Programme n° 159 météorologie 299 -->
 
 <!-- tableau id=p299-t142 pages=299 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -11204,7 +10922,6 @@ Il convient par ailleurs de noter, cette année, l’intégration dans les compt
 Ces écritures sont sans impact sur le résultat comptable et sur l’évolution du fonds de roulement, les montants pris en compte en dépenses et en recettes étant équivalents.
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Expertise économie sociale et solidaire information géographique et météorologie Programme n° 159 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p300-t144 pages=300 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -11275,7 +10992,6 @@ Ces écritures sont sans impact sur le résultat comptable et sur l’évolution
 <!-- /tableau -->
 
 <!-- p. 301 -->
-<!-- entete-page: PLR 2020 Expertise économie sociale et solidaire information géographique et OPÉRATEURS Programme n° 159 météorologie 301 -->
 
 <!-- tableau id=p301-t275 pages=301 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -11328,7 +11044,6 @@ Ces écritures sont sans impact sur le résultat comptable et sur l’évolution
 <!-- /tableau -->
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Expertise économie sociale et solidaire information géographique et météorologie Programme n° 159 OPÉRATEURS PLR 2020 -->
 
 (1) La réalisation reprend la présentation du RAP 2019.
 
@@ -11347,7 +11062,6 @@ L’année 2020 a en outre permis de démontrer la capacité de mobilisation imm
 Enfin, l’année 2020 a vu se consolider de nouveaux grands projets répondant aux nouvelles orientations du COP. La participation active de l’IGN, aux côtés du CEREMA et de l’Institut national de recherche pour l'agriculture, l'alimentation et l'environnement – INRAE, à la création d’un processus automatisé de production et de mise à jour de données de description de l’occupation des sols, s‘appuyant sur les progrès en matière de télédétection et d’intelligence artificielle, a abouti à un premier prototype très encourageant sur le bassin d’Arcachon. Ces résultats seront améliorés courant 2021 en vue de lancer un déploiement national l’année suivante, au profit de politiques publiques d’aménagement du territoire et de protection de l’environnement, en particulier pour le suivi de l’artificialisation des sols.
 
 <!-- p. 303 -->
-<!-- entete-page: PLR 2020 Expertise économie sociale et solidaire information géographique et OPÉRATEURS Programme n° 159 météorologie 303 -->
 
 <!-- tableau id=p303-t150 pages=303 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -11394,7 +11108,6 @@ Enfin, l’année 2020 a vu se consolider de nouveaux grands projets répondant 
 Le montant indiqué dans la colonne prévision LFI 2020 pour le P159 correspond au montant PLF 2020, il ne tient pas compte de l'amendement rabot n°II-26 du 15 novembre 2019 réduisant la dotation de l'IGN de 894 701 € en AE et CP. Le montant LFI 2020 est de 87 621 885 € en AE et CP.
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Expertise économie sociale et solidaire information géographique et météorologie Programme n° 159 OPÉRATEURS PLR 2020 -->
 
 La subvention pour charges de service public (SCSP) versée par le programme 159 pour 2020 sur le budget de l’IGN s’élève à 86,41 M€. Ce montant se répartit à 85% dans la sous-action 12.1 « Production de l’information géographique » (73,45 M€) et à 15 % dans la sous-action 12.2 « Recherche dans le domaine de l’information géographique » (12,96 M€).
 
@@ -11429,7 +11142,6 @@ Avertissement Le compte financier de l’opérateur a été certifié par un com
 <!-- /tableau -->
 
 <!-- p. 305 -->
-<!-- entete-page: PLR 2020 Expertise économie sociale et solidaire information géographique et OPÉRATEURS Programme n° 159 météorologie 305 -->
 
 <!-- tableau id=p305-t142 pages=305 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -11469,7 +11181,6 @@ Le montant des investissements en emplois figurant sur la situation patrimoniale
 <!-- /tableau -->
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Expertise économie sociale et solidaire information géographique et météorologie Programme n° 159 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p306-t130 pages=306 -->
 - **Unité** : (en milliers d'euros)
@@ -11537,7 +11248,6 @@ Le montant des investissements en emplois figurant sur la situation patrimoniale
 <!-- /tableau -->
 
 <!-- p. 307 -->
-<!-- entete-page: PLR 2020 Expertise économie sociale et solidaire information géographique et OPÉRATEURS Programme n° 159 météorologie 307 -->
 
 <!-- tableau id=p307-t252 pages=307 -->
 - **Unité** : (en milliers d'euros)
@@ -11579,7 +11289,6 @@ Les dépenses pour compte de tiers correspondent aux opérations liées à la TV
 Les effectifs sous-plafond représentent en fin d’année 1 428 ETP et 1 439 ETPT, soit une sur exécution de 6 ETPT par rapport au plafond d’emploi. Cette exécution s’explique par l’engagement de l’IGN sur le projet RPG, à la demande du MAA, et pour lequel il a été nécessaire de recruter une quarantaine de contractuels en renfort de septembre à décembre. Courant septembre 2020 des arbitrages rendus après concertation des tutelles ont permis à l’IGN de dépasser son plafond d’emploi de +10 ETPT. L’IGN a pu tenir cet engagement en ralentissant son plan de recrutement en fin d’année ce qui lui a permis d’absorber la moitié des presque 12 ETPT qu’ont représenté ces CDD de renfort pour le RPG. Dans le même temps, l’établissement respecte le plafond d’ETP fixé par le contrôleur budgétaire (cf. note n°2020-016) du 20 mars 2020.
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Expertise économie sociale et solidaire information géographique et météorologie Programme n° 159 OPÉRATEURS PLR 2020 -->
 
 ### CEREMA - CENTRE D'ÉTUDES ET D'EXPERTISE SUR LES RISQUES, L'ENVIRONNEMENT, LA MOBILITÉ ET L'AMÉNAGEMENT
 
@@ -11646,10 +11355,8 @@ L’impact de la crise sanitaire de 2020 sur le Cérema s’est traduite par un 
 <!-- /tableau -->
 
 <!-- p. 309 -->
-<!-- entete-page: PLR 2020 Expertise économie sociale et solidaire information géographique et OPÉRATEURS Programme n° 159 météorologie 309 -->
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Expertise économie sociale et solidaire information géographique et météorologie Programme n° 159 OPÉRATEURS PLR 2020 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -11705,7 +11412,6 @@ Le montant total des produits encaissables constaté dans le compte financier 20
 La SCSP s’est élevée à 211,9 M€ : le Cerema a bénéficié d’une levée de réserve pour 2 M€ au titre de la crise sanitaire et d’une dotation exceptionnelle de 16,23 M€, afin de régulariser des arriérés fiscaux des ex-CETE, issus d’un différend né très antérieurement à la création du Cerema au début des années 2000.
 
 <!-- p. 311 -->
-<!-- entete-page: PLR 2020 Expertise économie sociale et solidaire information géographique et OPÉRATEURS Programme n° 159 météorologie 311 -->
 
 En termes de recettes propres suivies dans le cadre du plan d’affaires, alors que les prévisions initiales s’élevaient à 34,7 M€, l’établissement a accusé pendant de longs mois une faible activité qui laissait estimer un atterrissage à 28,7 M€, correspondant à quasiment deux mois d’interruption d’activité.
 
@@ -11750,7 +11456,6 @@ Au total, la sous-exécution en dépenses et les efforts importants de l’étab
 <!-- /tableau -->
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Expertise économie sociale et solidaire information géographique et météorologie Programme n° 159 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p312-t130 pages=312 -->
 - **Unité** : (en milliers d'euros)
@@ -11813,7 +11518,6 @@ Au total, la sous-exécution en dépenses et les efforts importants de l’étab
 <!-- /tableau -->
 
 <!-- p. 313 -->
-<!-- entete-page: PLR 2020 Expertise économie sociale et solidaire information géographique et OPÉRATEURS Programme n° 159 météorologie 313 -->
 
 <!-- tableau id=p313-t142 pages=313 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -11878,7 +11582,6 @@ Au total, la sous-exécution en dépenses et les efforts importants de l’étab
 ## PRÉVENTION DES RISQUES
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Prévention des risques Programme n° 181 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -11901,7 +11604,6 @@ En complément, dans le domaine de l’économie circulaire et des déchets, l�
 Dans le cadre de la programmation pluriannuelle de l’énergie, de la loi énergie et climat du 8 novembre 2019, de la loi AGEC, ainsi que du plan de relance, l’ADEME poursuit des objectifs ambitieux notamment au travers du fonds chaleur ou du fonds économie circulaire. Cet opérateur intervient pour la mise en sécurité des sites et sols pollués à responsable défaillant, et met en œuvre de nouveaux fonds d’intervention (air, mobilité, hydrogène).
 
 <!-- p. 317 -->
-<!-- entete-page: PLR 2020 BILAN STRATÉGIQUE Prévention des risques Programme n° 181 317 -->
 
 Dans une logique de retour d’expérience et d’amélioration continue, à la suite à l’incendie des sites de Lubrizol et Normandie Logistique de septembre 2019, la DREAL et la DGPR ont contribué aux différentes missions qui se sont tenues : enquête administrative, mission d’information de l'Assemblée nationale, commission d'enquête du Sénat. Un plan d’actions du Gouvernement en matière de prévention et de gestion des risques industriels a été présenté le 11 février 2020 par la ministre. Le retour d’expérience de cet accident a conduit à faire évoluer les textes réglementaires  : 2 décrets et 5 arrêtés ministériels ont renforcé le cadrage réglementaire des sites Seveso, des entrepôts de stockage de matières combustibles et des sites de stockage de liquides inflammables.
 
@@ -11926,7 +11628,6 @@ Par ailleurs, l’amélioration en 2020 du cahier des charges des programmes d�
 En Outre-mer, l’action de l’État a été renforcée sur ces territoires particulièrement exposés dans le cadre du Plan Séisme Antilles et du lancement de sa troisième phase en 2021. L’année 2020 a également été marquée par la poursuite de l’acquisition de connaissances sur le phénomène de séismes en essaim de Mayotte.
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Prévention des risques Programme n° 181 BILAN STRATÉGIQUE PLR 2020 -->
 
 De manière transversale à tous les aléas, la sensibilisation et l’information adéquate de chaque acteur est indispensable afin que chacun adopte le bon comportement en cas d’événements majeurs. Depuis 2019, l’État a engagé un important chantier de modernisation de l’outil de suivi des procédures administratives (Gaspar) et de diffusion d’information vers le public (plateforme Géorisques), afin de faciliter l’information acquéreur-locataire dont le format dématérialisé sera opérationnel début 2021. En outre, l’État réalise depuis 2016 une campagne spécifique d’information sur les crues cévenoles sur l’arc méditerranéen, particulièrement dangereuses pour les vies humaines, et depuis 2018, une campagne d’information spécifique dédiée à la prévention des incendies de forêt.
 
@@ -11949,7 +11650,6 @@ La crise sanitaire a certes engendré quelques décalages temporels de travaux, 
 <!-- /tableau -->
 
 <!-- p. 319 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Prévention des risques Programme n° 181 319 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -11984,7 +11684,6 @@ En 2020, le nombre de contrôles des installations classées sur les effectifs d
 La mise en place de l’autorisation unique applicable depuis mars 2017 nécessite un investissement très fort en termes de coordination de la part de l’inspection des installations classées. Cette simplification pour les pétitionnaires induit une complexification pour l’administration : coûts d’appropriation et de montée en puissance de la procédure, hausse des coûts de coordination constatés. Le maintien des contrôles au niveau de 2019 atteste de la pleine prise en compte de cette ambition par l’inspection des installations classées, compte tenu des missions supplémentaires à réaliser.
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Prévention des risques Programme n° 181 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Les contrôles sur site constituent un des volets de la police des installations classées, avec l’instruction des dossiers ICPE, l’examen des études de danger, ou encore l’analyse des résultats d’analyse des rejets, qui peuvent se traduire notamment par des arrêtés préfectoraux complémentaires. Le temps consacré aux contrôles sur site est suivi tout particulièrement dans le cadre de cet indicateur pour s’assurer du maintien d’un bon équilibre entre temps d’instruction des dossiers et temps d’inspection sur site pour les inspecteurs des installations classées soumis à une charge de travail croissante (nouveaux enjeux à prendre en compte comme la réglementation REACH sur les substances chimiques dangereuses, plans régionaux santé environnement, mise en place des secteurs d’information sur les sols en application de la loi ALUR, rôle de chef de projet dans le cadre de la mise en place de l’autorisation environnementale unique,...) ainsi qu’à des exigences de réduction des délais d’instruction des dossiers.
 
@@ -12027,7 +11726,6 @@ Le fonds déchets de l’ADEME a été transformé en 2020 en un fonds économie
 Ce nouvel indicateur rend compte du soutien à l’investissement sur la période 2020-2023. Les aides de l’ADEME permettent de créer des capacités nouvelles de traitement de déchets qui participent à leur valorisation. L’intérêt de ces aides est qu’il s’agit d’un effet levier qui permet de mobiliser également des financements privés.
 
 <!-- p. 321 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Prévention des risques Programme n° 181 321 -->
 
 Définition de l’indicateur :
 
@@ -12068,7 +11766,6 @@ En 2021 et 2022, l’abondement du fonds économie circulaire par le plan France
 <!-- /tableau -->
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Prévention des risques Programme n° 181 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Commentaires techniques
 
@@ -12115,7 +11812,6 @@ Les deux indicateurs relatifs à la réduction de la vulnérabilité des personn
 En outre, l’indicateur relatif au taux cumulé d’approbation des PPRN ne représente que partiellement le travail d’amélioration réalisé. En effet, cet indicateur ne prend pas en compte le travail de révision des PPRN (déjà approuvés) qui est réalisé afin d’actualiser soit la cartographie de l’aléa, soit d’adapter le règlement du PPR. Le taux 2020 est stable. Les procédures d’approbation ont été limitées avec des retards et/ou reports constatés en lien avec le contexte sanitaire, Les annulations de PPRN approuvés suite à des contentieux et l’allongement des délais de concertation avec les collectivités territoriales sont également des facteurs explicatifs de cette situation.
 
 <!-- p. 323 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Prévention des risques Programme n° 181 323 -->
 
 En ce qui concerne la fiabilité de la carte de vigilance « crues », la valeur de l’indicateur en 2020 est de 84 % en cohérence avec la stabilité visée autour de 85 %. L’année 2020 a été marquée par 15 événements hydrométéorologiques notables (conduisant à une vigilance orange ou rouge) dont la tempête Gloria en début d’année qui a touché les départements de l’ouest Méditerranée, la tempête Alex qui a frappé violemment le sud-est (vigilance rouge) et plusieurs épisodes orageux sur le sud du territoire. Globalement, la pertinence et l’anticipation de la vigilance ont été très satisfaisantes au regard des données disponibles et des incertitudes.
 
@@ -12155,7 +11851,6 @@ Les décisions de l’ASN sont classées en 6 catégories pour lesquelles est f
 <!-- /tableau -->
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Prévention des risques Programme n° 181 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -12196,7 +11891,6 @@ Par ailleurs, plusieurs arrêtés et décisions de l’ASN appelés par les déc
 En conséquence, plusieurs activités vont être amenées à changer de régime et l’impact sur les délais de référence (maintien ou raccourcissement) devra être évalué.
 
 <!-- p. 325 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prévention des risques Programme n° 181 325 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -12247,7 +11941,6 @@ En conséquence, plusieurs activités vont être amenées à changer de régime 
 <!-- /tableau -->
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Prévention des risques Programme n° 181 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -12290,7 +11983,6 @@ En conséquence, plusieurs activités vont être amenées à changer de régime 
 <!-- /tableau -->
 
 <!-- p. 327 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prévention des risques Programme n° 181 327 -->
 
 <!-- tableau id=p327-t342 pages=327 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -12323,7 +12015,6 @@ En conséquence, plusieurs activités vont être amenées à changer de régime 
 <!-- /tableau -->
 
 <!-- p. 328 -->
-<!-- entete-page: 328 Prévention des risques Programme n° 181 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p328-t152 pages=328 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -12368,7 +12059,6 @@ En conséquence, plusieurs activités vont être amenées à changer de régime 
 <!-- /tableau -->
 
 <!-- p. 329 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prévention des risques Programme n° 181 329 -->
 
 <!-- tableau id=p329-t136 pages=329 -->
 - **Titre** : ARRÊTÉS DE REPORT D'AENE
@@ -12417,7 +12107,6 @@ En conséquence, plusieurs activités vont être amenées à changer de régime 
 <!-- /tableau -->
 
 <!-- p. 330 -->
-<!-- entete-page: 330 Prévention des risques Programme n° 181 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p330-t136 pages=330 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -12437,7 +12126,6 @@ En conséquence, plusieurs activités vont être amenées à changer de régime 
 <!-- /tableau -->
 
 <!-- p. 331 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prévention des risques Programme n° 181 331 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -12475,7 +12163,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 332 -->
-<!-- entete-page: 332 Prévention des risques Programme n° 181 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p332-t178 pages=332 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
@@ -12498,7 +12185,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 333 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 333 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -12543,7 +12229,6 @@ Total des autorisations de fongibilité asymétrique délivrées au programme : 
 En titre 2, l’amendement AN-II-1140 a majoré de 450 K€ les autorisations d’engagement et les crédits de paiement alloués aux dépenses de personnel (titre 2) de l’action 09 - « Contrôle de la sûreté nucléaire et de la radioprotection » du programme 181, afin de financer l'augmentation de 5 ETPT supplémentaires.
 
 <!-- p. 334 -->
-<!-- entete-page: 334 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Par rapport au PLF 2020 hors titre 2, l’amendement AN n° II-26-Écologie a :
 
@@ -12578,7 +12263,6 @@ En 2020, des annulations sont intervenues dans le cadre de la LFR n°2020-1473 d
 En titre 2, l’annulation de 240 608 € en AE et CP correspond à la réserve de précaution initiale de l’action 09 du programme, qui porte les effectifs et la masse salariale de l’ASN.
 
 <!-- p. 335 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 335 -->
 
 Hors titre 2, 21 352 606 € en AE et 17 359 747 € en CP ont également fait l’objet d’une annulation :
 
@@ -12621,7 +12305,6 @@ Les crédits non consommés s’élèvent à 0,07 M€ en AE et 2,10 M€ en C
 Ce fonds de concours créé en 2003, a bénéficié d’un report de crédits de 2019 sur 2020 de 3 K€ en AE et CP et de nouveaux rattachements pour 0,66 M€ en AE et CP.
 
 <!-- p. 336 -->
-<!-- entete-page: 336 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les consommations 2020 se sont élevées à 0,66 M€ en AE et CP. Ces crédits concernent la participation de l’ASN aux expertises du groupement européen RISKAUDIT et le remboursement des quotes-parts versées à l’association HERCA qui réunit les autorités européennes en charge du contrôle de la radioprotection en Europe. L’ASN assure le secrétariat de HERCA dont elle prend en charge l’ensemble des dépenses qui lui sont ensuite remboursées par les différents pays adhérents.
 
@@ -12662,7 +12345,6 @@ Cette attribution de produits s’inscrit notamment dans le cadre des convention
 Les AE et CP rattachés en 2020 (8 K€) ont été consommés à hauteur de 6 K€ au cours de l’exercice, le solde correspondant à un rattachement tardif intervenu en janvier 2021 donc après la clôture de la gestion 2020.
 
 <!-- p. 337 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 337 -->
 
 <!-- tableau id=p337-t136 pages=337 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -12709,7 +12391,6 @@ Dans le cadre de l’action 09 « Contrôle de la sûreté nucléaire et de la 
 <!-- /tableau -->
 
 <!-- p. 338 -->
-<!-- entete-page: 338 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 La totalité des emplois et des dépenses de personnel de l'action 09 de ce programme concerne l’ASN. La consommation d’emplois au titre de 2020 s’établit à 425 ETPT, soit 15 ETPT en deçà du plafond des autorisations d’emplois prévu en LFI (440 ETPT).
 
@@ -12755,7 +12436,6 @@ Les flux de sorties et d’entrées, respectivement 50 et 57 ETP, concernent pri
 <!-- /tableau -->
 
 <!-- p. 339 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 339 -->
 
 Au 31 décembre 2020, l’ASN emploie, hors salariés mis à disposition, 446 ETP dont 231 dans les services centraux, 212 dans les onze divisions territoriales et 3 à l’étranger (autorités de sûreté étrangères, organisation internationale). Pour mémoire, le nombre d’agents mis à disposition de l’ASN fin 2020 s’établit à 81.
 
@@ -12798,7 +12478,6 @@ Les activités de l'ASN et les besoins en tant qu'employeur ne requièrent pas l
 (2) congé de longue durée (CLD), congé de fin d’activité (CFA)
 
 <!-- p. 340 -->
-<!-- entete-page: 340 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 L’ASN prend en charge, en termes de ressources humaines, la gestion de premier niveau  (affectations, régime de travail, gestion des absences, formation, etc.) de l’ensemble de son personnel. La gestion sur le plan réglementaire (avancements, mobilités, etc.) est assurée par les gestionnaires des corps des ministères d’origine des personnels considérés. Il en est de même pour le suivi de la paie et de l’ensemble des actes associés  (maladie, accidents de travail, etc.) qui sont assurés par les services des ministères économique et financier dans le cadre d’une délégation de gestion.
 
@@ -12862,7 +12541,6 @@ Au sein des prestations sociales et allocations diverses, un montant de 6 556 �
 <!-- /tableau -->
 
 <!-- p. 341 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 341 -->
 
 L’augmentation de la masse salariale entre 2019 et 2020 tient compte de l’évolution des effectifs de l’ASN, des flux d’entrée et de sortie constatés et valorisés en 2020 et des divers facteurs d’évolution de la masse salariale (tels que l’indemnisation des jours CET, les mesures statutaires). Les effectifs ont évolué de 2,5 ETPT (moyenne annuelle) passant de 422 ETPT en 2019 à 424,53 ETPT en 2020.
 
@@ -12885,7 +12563,6 @@ L’ASN recrute des agents expérimentés afin de pouvoir répondre aux besoins 
 Au regard du nombre réduit de mouvements, les coûts moyens des catégories B et C ne sont pas représentatifs.
 
 <!-- p. 342 -->
-<!-- entete-page: 342 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p342-t136 pages=342 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -12926,7 +12603,6 @@ En outre, l’ASN assure les prestations de surveillance médicale pour ses agen
 Enfin, l’ASN alloue une subvention à l’association qui regroupe l’ensemble de ses personnels.
 
 <!-- p. 343 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 343 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -12973,7 +12649,6 @@ Enfin, l’ASN alloue une subvention à l’association qui regroupe l’ensembl
 <!-- /tableau -->
 
 <!-- p. 344 -->
-<!-- entete-page: 344 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p344-t173 pages=344 -->
 - **Titre** : Dans le cadre des CPER 2015-2020 et des CCT 2019-2022, les crédits du Fonds de prévention des risques naturels majeurs (FPRNM) s’élèvent à :
@@ -12996,7 +12671,6 @@ Sur la programmation CPER 2015-2020, le taux d’engagement de l’ADEME s’él
 Le bilan intermédiaire des CCT est également favorable pour l’ADEME, avec, à mi-parcours (2019, 2020), 52 % d’engagement des crédits contractualisés. La thématique déchets – économie circulaire est dans ces programmations prioritairement fléchés : elle a concentré 64 % des engagements sur les 2 premières années.
 
 <!-- p. 345 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 345 -->
 
 <!-- tableau id=p345-t157 pages=345 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -13035,7 +12709,6 @@ Fin 2020, les engagements non couverts par des paiements s'élèvent à 186M€ 
 Ce résultat est en nette diminution par rapport à celui observé un an auparavant, dans le RAP 2019. Il traduit la mobilisation des services centraux et déconcentrés pour poursuivre la clôture des engagements antérieurs du P181 dont les opérations étaient terminées.
 
 <!-- p. 346 -->
-<!-- entete-page: 346 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -13090,7 +12763,6 @@ En ce qui concerne les crédits de FDC « bruit » et « éco-organismes »,
 <!-- /tableau -->
 
 <!-- p. 347 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 347 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -13123,7 +12795,6 @@ Ceci explique une partie de l'écart constaté entre la LFI et son exécution ai
 Ces crédits ont été redéployés pour le financement de subventions pour charges de service public (catégorie 32) et de transferts (titre 6), notamment pour soutenir les projets de recherche en matière de perturbateurs endocriniens.
 
 <!-- p. 348 -->
-<!-- entete-page: 348 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 En 2020, la campagne nationale de communication sur la prévention et la gestion des déchets a été financée sur les crédits  du FDC éco-organismes à hauteur de 0,1 M€ en AE et 0,9 M€ en CP. Les CP mobilisés ont financé le solde de la campagne 2019. Compte tenu du rattachement tardif des crédits du FDC éco-organismes, l’engagement de la campagne nationale 2020 a également nécessité la mobilisation d'AE budgétaires du programme à titre d'avance, pour 3,5 M€.
 
@@ -13152,7 +12823,6 @@ SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 Après le retraitement des retraits d’engagements antérieurs (REJB et recyclages), le total réel des subventions versées pour charges de service public au titre de l’action 01 s’élève à 51 067 510 € en AE et CP.
 
 <!-- p. 349 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 349 -->
 
 <!-- tableau id=p349-t114 pages=349 -->
 |  | AE › LFI | AE › conso | CP › LFI | CP › conso |
@@ -13191,7 +12861,6 @@ Une subvention pour charges de service public et non prévue en LFI a par ailleu
 Initialement programmés en fonctionnement courant, les crédits consommés en titre 5 s’inscrivent en grand partie dans le cadre de la refonte du système d’information de l’inspection des installations classées (GUN S3IC) et de son intégration dans un portail unique regroupant tous les systèmes d’informations interférant avec les installations classées.
 
 <!-- p. 350 -->
-<!-- entete-page: 350 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES D’INTERVENTION
 
@@ -13236,7 +12905,6 @@ L’écart constaté entre la LFI et son exécution s’explique notamment par 
 - la poursuite des travaux relatifs à l’élaboration d’un guide de bonnes pratiques pour l’installation, l’utilisation et le démantèlement des terrains de sport utilisant des granulats de caoutchouc recyclés en raison du projet de restriction REACH, règlement de l’Union européenne relatif aux micro-plastiques.
 
 <!-- p. 351 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 351 -->
 
 ### Risques technologiques : 2,3 M€ en AE/ 10,3 M€ en CP
 
@@ -13277,7 +12945,6 @@ Malgré une consommation en progression par rapport à l'année précédente, le
 - les délais réglementaires inhérents aux procédures administratives et judiciaires nécessaires à la mise en œuvre de ces mesures. En effet, dans le cas d'un délaissement, les propriétaires de biens ont un délai de 6 ans à compter de la signature de la convention de financement des mesures foncières ou de la mise en place du financement par défaut, pour mettre en demeure la collectivité d'acquérir le bien. À ce délai, s'ajoute celui de la procédure d'expropriation (environ 2 ans d'après le retour d'expérience).
 
 <!-- p. 352 -->
-<!-- entete-page: 352 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### TRANSFERTS AUX AUTRES COLLECTIVITÉS
 
@@ -13308,7 +12975,6 @@ L'exécution de la LFI 2020 correspond notamment aux subventions des secrétaria
 L'écart de 500 K€ en CP constaté entre la LFI 2020 et son exécution correspond à une mesure supplémentaire relevant des PPRT, qui a été imputée en catégorie 64.
 
 <!-- p. 353 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 353 -->
 
 ### DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
@@ -13349,7 +13015,6 @@ Compte tenu de ces retraitements, la consommation pour 2020, tous titres confond
 Les crédits ouverts en 2020 sur le FDC 23-1-1-846 et l’ADP 23-2-2-063 de l’ASN ont été intégralement consommés, à l’exception de 2 K€ en AE et en CP qui pour l’essentiel ont été rattachés tardivement et sont reportés sur la gestion 2021.
 
 <!-- p. 354 -->
-<!-- entete-page: 354 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p354-t145 pages=354 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -13394,7 +13059,6 @@ Les crédits dédiés au fonctionnement hors titre 2 de l’action 09 du program
 Les crédits de fonctionnement de la LFI 2020 incluent 0,5 M€ en AE et en CP au titre des prévisions de rattachements de crédits liés aux fonds de concours et attribution de produits de l’ASN. Le total des crédits ouverts par la voie des reports de FDC et des nouveaux rattachements de FDC et ADP a atteint 0,7 M€ en AE et en CP. La quasi-intégralité de ces recettes a été consommée en 2020, à l’exception d’un solde de 2 K€ principalement constitué de quelques rattachements tardifs constatés fin 2020 et qui fait l’objet d’un report sur l’exercice 2021.
 
 <!-- p. 355 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 355 -->
 
 Les écarts constatés entre les prévisions 2020 (11 M€ en AE et 16 M€ en CP) et la consommation (17,7 M€ en AE et 18 M€ en CP) s’expliquent par :
 
@@ -13451,7 +13115,6 @@ Les dépenses de fonctionnement directes et identifiables des onze divisions ter
 L’activité en matière de formation a été adaptée au contexte de la crise sanitaire, en limitant les conséquences sur le processus de décisions d’habilitations. Au 31 décembre 2020, l’ASN compte 320 inspecteurs de la sûreté nucléaire ou de la radioprotection ayant au moins une habilitation, soit près de 60 % des 530 agents de l’ASN. Près de 2300 jours de formation ont été dispensés aux agents de l’ASN au cours de 130 sessions de 80 stages différents en présentiel ou en visioconférence (à cela, il convient de tenir compte du volume d’heures important lié à l’autoformation). Parmi ces formations, en 2020, l’enjeu financier principal a porté sur les formations des cursus sûreté nucléaire (notamment la formation « centrales à eau sous pression »).
 
 <!-- p. 356 -->
-<!-- entete-page: 356 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### Fonctionnement opérationnel
 
@@ -13496,7 +13159,6 @@ Ainsi, le montant total des subventions versées en 2020 s’établit à 1,3 M�
 - 0,1 M€ en AE et en CP au titre des autres subventions.
 
 <!-- p. 357 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 357 -->
 
 ### ACTION
 
@@ -13534,7 +13196,6 @@ Les nouveaux rattachements au titre du FDC PLGN 23-1-2-824 étaient évalués en
 <!-- /tableau -->
 
 <!-- p. 358 -->
-<!-- entete-page: 358 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -13571,7 +13232,6 @@ En 2020, les dépenses de fonctionnement courant de l’action 10 ont été sup�
 Après le retraitement des retraits d’engagements antérieurs (REJB et recyclages), le total réel des subventions pour charges de service public de l’action 10 s’élève à 8 058 456 € en AE et 8 028 456 € en CP.
 
 <!-- p. 359 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 359 -->
 
 <!-- tableau id=p359-t114 pages=359 -->
 |  |  | AE › LFI | AE › Conso | CP › LFI | CP › Conso |
@@ -13608,7 +13268,6 @@ La DGPR s’est appuyée sur un réseau d’opérateurs dont les interventions s
 S’y ajoute une décision attributive de SCSP complémentaire de 400 K€ en AE/CP au bénéfice de l’ONF afin de couvrir les coûts complets de l’opérateur au titre de la connaissance et de la surveillance des risques naturels. L’opérateur a en effet été amené à renforcer son soutien technique et scientifique auprès de la DGPR pour les actions de restauration des terrains en montagne (RTM), le confortement des dunes contre les submersions marines et la défense de la forêt contre les incendies.
 
 <!-- p. 360 -->
-<!-- entete-page: 360 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES D’INVESTISSEMENT
 
@@ -13651,7 +13310,6 @@ TRANSFERTS AUX ENTREPRISES
 Les dépenses ont été consacrées à un appui ponctuel du BRGM auprès des services déconcentrés pour la réalisation de retour d’expérience ou diagnostics post-événements.
 
 <!-- p. 361 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 361 -->
 
 Les CP payés correspondent en grande partie à une subvention pour des travaux de mise en transparence hydraulique du remblai ferroviaire entre Arles et Tarascon, en zone inondable dans le cadre dune convention entre l’État et SNCF Réseau. Cette action s’inscrit dans le cadre du Plan Rhône.
 
@@ -13696,7 +13354,6 @@ TRANSFERTS AUX AUTRES COLLECTIVITÉS
 En ce qui concerne la prévention des risques naturels, les phénomènes naturels spécifiques et récents (glaciers de Taconnaz en Haute-Savoie, volcanisme et séismes à Mayotte...) ont nécessité le versement de subventions complémentaires par rapport aux prévisions initiales visant à améliorer leurs connaissances.
 
 <!-- p. 362 -->
-<!-- entete-page: 362 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Dans ce cadre, les subventions versées en 2020 aux associations, établissements publics et organismes scientifiques ont favorisé des actions ciblées pour :
 
@@ -13739,7 +13396,6 @@ Les CP mobilisés pour l'accompagnement du second cycle de la directive inondati
 <!-- /tableau -->
 
 <!-- p. 363 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 363 -->
 
 Dans le contexte de la budgétisation des crédits du fonds de prévention des risques naturels majeurs (FPRNM) à compter de 2021, les principaux postes de dépenses du fonds pour l’année 2020 sont présentés dans le rapport annuel de performances 2020 du programme 181. Ces éléments contribuent à informer le Parlement sur le dernier exercice de mobilisation du FPRNM en gestion extrabudgétaire.
 
@@ -13772,7 +13428,6 @@ Les mesures de délocalisations (biens exposés et sinistrés) ont été forteme
 Concernant les digues domaniales, plusieurs programmes de travaux en cours se sont poursuivis pour plus de 30 M€ de crédits délégués en 2020. Les financements ont concerné majoritairement des opérations inscrites dans le cadre du Plan Loire Grandeur Nature (PLGN) pour 20,4 M€ avec des travaux de confortement sur les digues de la Loire dans les départements d’Indre-et-Loire et du Maine-et-Loire. D’autres opérations ont également été réalisées sur des digues dans les départements de l’Aisne (3,8 M€) et de Haute-Savoie (5,6 M€).
 
 <!-- p. 364 -->
-<!-- entete-page: 364 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -13820,7 +13475,6 @@ Les dépenses de fonctionnement courant relatives à l’établissement des plan
 Le programme 181 a participé à la phase de consolidation du projet dénommé « CAMINO », pour l’élaboration d’un cadastre minier numérique ouvert, dans le cadre de la « Fabrique numérique » de l’État.
 
 <!-- p. 365 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 365 -->
 
 Les travaux de sécurité sur les anciens sites miniers, réalisés en 2020 par le département de prévention et de sécurité minière (DPSM) du BRGM, s’inscrivent dans le cadre d’une convention conclue en 2020 pour 7,5 M€ en AE et dont les premiers paiements se sont élevés à 1,9 M€. Les paiements au titre de conventions antérieures à 2020 ont atteints 4 M€, notamment pour les travaux de mise en sécurité du dépôt de Montredon sur le site de Salsigne (Aude), les travaux de modernisation de la station de relevage des eaux de Godion (Nord) et le comblement de cavités sur la commune du Pradal (Hérault)
 
@@ -13851,7 +13505,6 @@ Les crédits versés à l’opérateur en 2020 ont été utilisés pour la surve
 En LFI 2020, il avait été évalué un besoin de 0,9 M€ en AE et CP dans l’éventualité où des procédures d’expropriation seraient à financer pour des biens exposés à des risques inhérents aux anciennes exploitations minières mais aucune procédure d’expropriation n’a fait l’objet d’immobilisations corporelles au cours de l’exercice.
 
 <!-- p. 366 -->
-<!-- entete-page: 366 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES D’INTERVENTION
 
@@ -13883,7 +13536,6 @@ Acteur essentiel de la transition énergétique et environnementale, l’ADEME p
 Dans le cadre de la programmation pluriannuelle de l’énergie, de la loi relative à l'énergie et au climat du 8 novembre 2019 ainsi que de la loi du 10 février 2020 relative à la lutte contre le gaspillage et à l'économie circulaire, l’ADEME poursuit et amplifie la réalisation des objectifs de la loi relative à la transition énergétique pour la croissance verte, du plan climat et de la feuille de route économie circulaire auxquels ses actions contribuent et qui nécessitent des soutiens financiers pour déclencher des modifications sociales et économiques, notamment au travers du fonds chaleur ou du fonds économie circulaire. Ce financement permet également à l’Agence de garantir les interventions pour la mise en sécurité des sites et sols pollués à responsable défaillant, et de réaliser sa montée en puissance sur les nouveaux fonds d’intervention (mobilité, hydrogène).
 
 <!-- p. 367 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 367 -->
 
 Le financement de l’agence, auparavant effectué par une affectation d’une part du produit de la taxe générale sur les activités polluantes (TGAP) plafonnée à 448,7 M€, a été remplacé par une dotation budgétaire du programme 181 depuis 2018. Ce mode de financement présente l’avantage d’une plus grande souplesse en termes de trésorerie infra-annuelle. En outre, ce mode de financement permet une meilleure lisibilité du budget général et des dépenses publiques afférentes aux politiques publiques dont chaque ministre est chargé de rendre compte au Parlement.
 
@@ -13924,14 +13576,12 @@ Avec cette dotation, le grand plan d'investissement assure le soutien des fonds 
 En 2020, au titre du « Fonds chaleur », l’agence a ainsi pu mobiliser 350 M€ d’autorisations d’engagement (en hausse de 55 M€ par rapport à 2019) pour soutenir le développement des investissements de production et de réseaux de distribution de chaleur renouvelable. 528 projets ont ainsi pu être soutenus, qui, une fois mis en service, permettront de produire 4 TWh/an. Les Émissions de CO2 évitées par ces nouvelles installations s’élèvent à 850 000 tCO2 par an.
 
 <!-- p. 368 -->
-<!-- entete-page: 368 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Le programme « Qualité de l’air – mobilité durable » a été doté d’un budget initial de 70 M€, soit une augmentation de 35% permettant notamment la montée en puissance du volet mobilité du plan Hydrogène. En particulier, sur l’année 2020, 50 M€ ont été engagés pour 15 stations déployées, 650 véhicules légers et plus de 100 véhicules lourds H2. Ces projets permettront d’éviter 11 000 tCO2 par an.
 
 Enfin, concernant le programme de lutte contre le gaspillage « TPE & PME gagnantes sur tous les coûts », l’ADEME a passé le relais à BPI France pour assurer la prise en charge et la diffusion de l’outil diag-ecoflux et l’accompagnement des entreprises de moins de 250 salariés de l’industrie, de la distribution, de la restauration et de l’artisanat pour identifier leurs pertes énergie-matières-déchets et leur proposer un plan d’actions pour les réduire et réaliser des économies.
 
 <!-- p. 369 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 369 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -13993,7 +13643,6 @@ Enfin, concernant le programme de lutte contre le gaspillage « TPE & PME gagna
 <!-- /tableau -->
 
 <!-- p. 370 -->
-<!-- entete-page: 370 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 La définition et la mise en œuvre de la politique de l’État en matière de prévention des risques naturels, technologiques et miniers font appel au concours de nombreux opérateurs – établissements publics administratifs, industriels et commerciaux, ou à caractère scientifique, groupements publics, associations, etc. – qui bénéficient, au titre de leurs missions de recherche, d’expertise, de contrôle ou encore de prévention, d’un financement du programme 181 « Prévention des risques ». Le programme porte en particulier le financement de l’Agence de l’environnement et de la maîtrise de l’énergie, dont il constitue l’essentiel des ressources.
 
@@ -14021,7 +13670,6 @@ La définition et la mise en œuvre de la politique de l’État en matière de 
 <!-- /tableau -->
 
 <!-- p. 371 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 371 -->
 
 <!-- tableau id=p371-t164 pages=371 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -14042,7 +13690,6 @@ La définition et la mise en œuvre de la politique de l’État en matière de 
 Les plafonds des autorisations d’emplois des opérateurs dont le programme est chef de file (Agence de l'environnement et de la maîtrise de l'énergie et Institut national de l'environnement industriel et des risques) ont été respectés avec une réalisation du schéma d’emplois de l’année 2020 conforme à la prévision de la loi de finances initiale.
 
 <!-- p. 372 -->
-<!-- entete-page: 372 Prévention des risques Programme n° 181 OPÉRATEURS PLR 2020 -->
 
 ## OPÉRATEURS
 
@@ -14065,7 +13712,6 @@ Malgré des conditions de travail plus difficiles pour le personnel de l’agenc
 En terme de performance, sur les 21 indicateurs du contrat d’objectif et de performance (COP) pour la période 2020 – 2023, les cibles ont été atteintes pour 16 d’entre eux, 2 résultats n’ont pu être collectés, et 3 indicateurs ne sont pas atteints.
 
 <!-- p. 373 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Prévention des risques Programme n° 181 373 -->
 
 <!-- tableau id=p373-t150 pages=373 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -14106,7 +13752,6 @@ Depuis 2018, l’agence ne perçoit plus de taxe affectée et est principalement
 Le montant de cette dotation de l’État apportée par le P 181, s’est établi à 571,3 M€. L'écart avec la prévision provient d'un amendement à la loi de finances, de l'application de la réserve de précaution initiale, d'un ajustement en gestion pour 2 M€ suite au transfert de missions relatives à la qualité de l’air à la DGEC (programme AGR’AIR) et 0,2 M€ pour la prise en charge du financement de l’étude de rationalisation de la fonction de gestion par la DGPR.
 
 <!-- p. 374 -->
-<!-- entete-page: 374 Prévention des risques Programme n° 181 OPÉRATEURS PLR 2020 -->
 
 En 2017, l’État a conforté le rôle de l’ADEME en tant qu’opérateur du PIA3 pour un montant total d’AE d’1 milliard d’euros complémentaires, dont 600 millions en aides d’État et 400 millions en fonds propres, répartis sur 3 actions distinctes soit nouvelles soit dans la continuité des actions menées dans le cadre du PIA :
 
@@ -14149,7 +13794,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 375 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Prévention des risques Programme n° 181 375 -->
 
 <!-- tableau id=p375-t142 pages=375 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -14183,7 +13827,6 @@ Concernant les charges, leur décomposition entre enveloppes est la suivante :
 - Concernant enfin les dépenses d’intervention , le rythme des demandes de versements est inférieur à celui initialement prévu, malgré la mise en place d’avances à notification pour soutenir les bénéficiaires économiquement. Un retard d’avancement sur les unités de méthanisation en injection a été constaté, mais également un retard des appels de fonds sur des investissements liés à des opérations de valorisation organique. Un versement de 20 M€ a été effectué pour la dotation d’un fonds de garantie avec BPI France Financement, dotation in fine comptabilisée en investissement.
 
 <!-- p. 376 -->
-<!-- entete-page: 376 Prévention des risques Programme n° 181 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p376-t144 pages=376 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -14248,7 +13891,6 @@ Concernant les charges, leur décomposition entre enveloppes est la suivante :
 <!-- /tableau -->
 
 <!-- p. 377 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Prévention des risques Programme n° 181 377 -->
 
 <!-- tableau id=p377-t163 pages=377 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -14310,7 +13952,6 @@ Le solde budgétaire du compte financier 2020 de 1917 K€ correspond à la cont
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2020.
 
 <!-- p. 378 -->
-<!-- entete-page: 378 Prévention des risques Programme n° 181 OPÉRATEURS PLR 2020 -->
 
 Le plafond d’emplois, inscrit en loi de finances à 858 ETPT, présente une sous-exécution de 5 postes. Cette sous-exécution résulte très largement d’une conjonction d’évènements qui se sont succédés au cours de 2020 avec de forts impacts sur l’activité des ressources humaines notamment en terme de recrutement, en particulier :
 
@@ -14335,7 +13976,6 @@ Déchets de l’industrie extractive Dans la continuité de l’inventaire des d
 Gaz de mine GEODERIS a achevé en grande partie le travail d’inventaire des sites des bassins houillers susceptibles de faire l’objet d’une étude d’aléas « gaz de mine » en s’appuyant sur les informations disponibles dans les phases informatives des études d’aléas « mouvements de terrain » prioritaires de l’opération inventaire des risques miniers (IRM). En 2020, il a été finalisé les synthèses sur les mesures de gaz effectuées sur les sites de Ronchamp (70) et bassin Alésien Rochebelle (30). Il a également été établi des campagnes de mesures de gaz qui permettront de juger de la pertinence de réaliser une étude d’aléa lié à l’Émission de gaz de mine sur le bassin de Gardanne (13), Meissex (63) et Graissessac (34).
 
 <!-- p. 379 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Prévention des risques Programme n° 181 379 -->
 
 Inventaire des Risques Miniers (IRM) GEODERIS réalise, selon les régions, des inventaires des ouvrages débouchant au jour (ODJ), des hiérarchisations de risques corporels et des propositions de mise en sécurité à partir de demandes émanant des DREAL : •inventaires spécifiques sur des sites à la demande des DREAL, •inventaires et bilan sur des sites où GEODERIS a déjà réalisé des études (études d’aléas mouvement de terrain, inventaire DDIE, audits spécifiques…) pendant lesquelles la présence d’ouvrages ouverts a été découverte. Les inventaires concernent essentiellement la revue des ouvrages cités et documentés dans les études d’aléas.
 
@@ -14375,7 +14015,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 380 -->
-<!-- entete-page: 380 Prévention des risques Programme n° 181 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p380-t142 pages=380 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -14430,7 +14069,6 @@ Le compte de résultat est bénéficiaire du fait notamment de certaines études
 Les emplois du GIP GEODERIS sont mis à disposition par l'INERIS et le BRGM contre remboursement. Ces emplois sont tous comptabilisés dans les effectifs de ces derniers.
 
 <!-- p. 381 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Prévention des risques Programme n° 181 381 -->
 
 ### INERIS - INSTITUT NATIONAL DE L'ENVIRONNEMENT INDUSTRIEL ET DES RISQUES
 
@@ -14475,7 +14113,6 @@ En 2020, l’institut a poursuivi ses programmes de recherche visant à mieux co
 <!-- /tableau -->
 
 <!-- p. 382 -->
-<!-- entete-page: 382 Prévention des risques Programme n° 181 OPÉRATEURS PLR 2020 -->
 
 Programme 181 : la subvention du programme 181 reçue en 2020 s'élève à 39 884 k€. Ce montant correspond à trois composantes distinctes : la SCSP prévue en LFI diminuée de la réserve de précaution (27 364 k€) à laquelle s'est ajoutée une SCSP spécifique de 20 k€ versée par la DRIEE, une dotation exceptionnelle de 11 M€ au titre du contentieux taxes sur les salaires et une dotation exceptionnelle de 1,5 M€ pour compensation de pertes de recettes liées à la crise Covid. Par ailleurs, dans les suites de l'accident Lubrizol, une dotation en fonds propres de 2 M€ en AE / CP a été allouée à l'INERIS par le programme 181 destinée à financer l'acquisition de matériels de mesure à déployer sur le territoire national en cas d'accident industriel.
 
@@ -14512,7 +14149,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 383 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Prévention des risques Programme n° 181 383 -->
 
 <!-- tableau id=p383-t142 pages=383 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -14550,7 +14186,6 @@ En conséquence, le compte financier 2020 présente :
 - une part d’activité de la recherche et une part de chiffre d’affaires commercial tiers inférieures aux cibles du Contrat d’objectifs et de performance.
 
 <!-- p. 384 -->
-<!-- entete-page: 384 Prévention des risques Programme n° 181 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p384-t144 pages=384 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -14615,7 +14250,6 @@ En conséquence, le compte financier 2020 présente :
 <!-- /tableau -->
 
 <!-- p. 385 -->
-<!-- entete-page: PLR 2020 OPÉRATEURS Prévention des risques Programme n° 181 385 -->
 
 <!-- tableau id=p385-t163 pages=385 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -14680,7 +14314,6 @@ En conséquence, le compte financier 2020 présente :
 ## ÉNERGIE, CLIMAT ET APRÈS-MINES
 
 <!-- p. 388 -->
-<!-- entete-page: 388 Énergie climat et après-mines Programme n° 174 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -14713,7 +14346,6 @@ S’agissant de l’objectif n°1 de réduction des Émissions des véhicules ne
 Les résultats de l’objectif n°2 de maîtrise de la consommation d’énergie et de développement de l’usage des énergies renouvelables sont globalement satisfaisants. Le fonds chaleur contribue dans ce cadre au développement de la chaleur renouvelable, comme le rappelle la programmation pluriannuelle de l’énergie (PPE), en finançant des projets de production de chaleur à partir de sources renouvelables (biomasse, solaire thermique, géothermie) dans un objectif de réduction de la facture énergétique et des Émissions de CO2. Entre 2009 et 2020, le nombre de tonnes équivalents-pétrole (tep) par an ainsi produit correspond aux objectifs fixés pour la période. Le rapport entre le montant des aides fournies par l’Agence de l’environnement et de la maîtrise de l’énergie (ADEME) et la quantité de tep produites par des énergies renouvelables reste pour sa part stable sur le long terme, aux alentours de 4 à 5  €/MWh en moyenne sur les dix dernières années (hors fonds air et approvisionnement bois).
 
 <!-- p. 389 -->
-<!-- entete-page: PLR 2020 BILAN STRATÉGIQUE Énergie climat et après-mines Programme n° 174 389 -->
 
 L’objectif n°3 relatif à la réduction des Émissions de gaz à effet de serre constitue un objectif structurant des politiques énergétiques et environnementales de la France. La loi relative à la transition énergétique pour la croissance verte a fixé un objectif national de réduction des Émissions de gaz à effet de serre de 40  % en 2030 par rapport à 2005 et la loi n° 2019-1147 relative à l’énergie et au climat du 8 novembre 2019 fixe désormais pour la France l’objectif d’atteindre la neutralité carbone en 2050. La trajectoire visée pour y parvenir est précisée par la stratégie nationale « bas carbone » (SNBC) et les budgets « carbones » révisés publiés en avril 2020.
 
@@ -14735,7 +14367,6 @@ Enfin, s’agissant de l’objectif n°4 relatif au chèque énergie, les donné
 <!-- /tableau -->
 
 <!-- p. 390 -->
-<!-- entete-page: 390 Énergie climat et après-mines Programme n° 174 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -14777,7 +14408,6 @@ Les Émissions moyennes des véhicules, stabilisées aux alentours de 110 g CO2
 <!-- /tableau -->
 
 <!-- p. 391 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Énergie climat et après-mines Programme n° 174 391 -->
 
 Commentaires techniques
 
@@ -14818,7 +14448,6 @@ Le tableau ci-dessous illustre de façon plus globale l’évolution des aides d
 <!-- /tableau -->
 
 <!-- p. 392 -->
-<!-- entete-page: 392 Énergie climat et après-mines Programme n° 174 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Sur la base d’une durée de vie de 20 ans des équipements financés, le coût pour la puissance publique de l’énergie produite est de 4,43 €/MWh en 2020 qui est dans la moyenne des années précédentes sachant que le ratio 2019 était plutôt de 4,35 €/MWh en 2019 (si l’on exclut 2 projets très performants qui l’on fait passer à 3,88 €/MWh), soit un ratio très performant.
 
@@ -14839,7 +14468,6 @@ On peut donc considérer l’année 2020 comme une bonne année avec un budget d
 Dans les prochaines années, les projets seront plus difficiles à monter, plus petits et/ou plus complexes, ce qui laisse penser qu’une augmentation progressive du ratio sera observée. Le niveau de contribution climat-énergie (CCE) joue aussi un rôle direct et important sur ce ratio. Les enjeux de développement du nombre de projets sont importants, notamment pour les projets territoriaux et pour les projets industriels.
 
 <!-- p. 393 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Énergie climat et après-mines Programme n° 174 393 -->
 
 ### OBJECTIF
 
@@ -14883,7 +14511,6 @@ Les derniers résultats complets disponibles pour les inventaires d’Émissions
 En 2019, les Émissions de gaz par effet de serre avec « utilisation des terres, changement d'affectation des terres et foresterie » (UTCATF) par habitant sont en baisse de 1,6 % par rapport à 2018. Elles sont en diminution de 35,3 % par rapport à 1990.
 
 <!-- p. 394 -->
-<!-- entete-page: 394 Énergie climat et après-mines Programme n° 174 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Les Émissions nationales de gaz à effet de serre se sont élevées en 2019 à 406 MtCO2e pour les Émissions «  avec UTCATF » et à 437 MtCO2e « hors UTCATF ».
 
@@ -14920,12 +14547,10 @@ Le chiffre de réalisation 2020 est un chiffre provisoire pour la campagne 2020 
 Les taux d’usage des campagnes 2018 et 2019 sont désormais stabilisés tandis que les contours du taux d’usage de la campagne 2020 ne sont pas encore représentatifs du taux d’usage final. La comparaison des campagnes entre elles est difficile compte tenu des différences de périmètres et du nombre de bénéficiaires correspondants : 3,6 millions en 2018, 5,7 millions en 2019 (5,5 millions en 2020). Le taux d’usage a progressé chaque année à la hausse (même si les bénéfices d’apprentissage ou d’automatisation du dispositif escomptés ont été atténués du fait de l’augmentation de plus de 2 millions de ménages entre 2018 et 2019) et cette tendance haussière se renforce pour 2020 malgré la crise sanitaire qui a fortement affecté les premiers mois de la campagne 2020 : après un ralentissement de l’efficacité du dispositif au début de la campagne lancée au mois d’avril dernier, le taux d’usage a bénéficié d’un fort rattrapage au cours du reste de l’année et a atteint un niveau de 1,4 points supérieur à celui de la campagne précédente au 31 décembre 2020. La progression de l’utilisation du chèque énergie est notable dans un contexte de généralisation et d’extension à de nouveaux bénéficiaires depuis l’année 2018.
 
 <!-- p. 395 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Énergie climat et après-mines Programme n° 174 395 -->
 
 S'agissant du chiffre du taux d'usage 2020 indiqué dans le tableau, il s'agit d'un résultat provisoire avec les données arrêtées au 31/12/2020. Il ne peut donc être comparé à ce stade aux données définitives pour les chèques des campagnes 2017-2018-2019, dans la mesure où les chèques de la campagne 2020 continueront à être utilisés durant le premier semestre 2021. Les données provisoires dessinent toutefois la perspective d’un taux d’usage inférieur à la prévision actualisée.
 
 <!-- p. 396 -->
-<!-- entete-page: 396 Énergie climat et après-mines Programme n° 174 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -14980,7 +14605,6 @@ S'agissant du chiffre du taux d'usage 2020 indiqué dans le tableau, il s'agit d
 <!-- /tableau -->
 
 <!-- p. 397 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Énergie climat et après-mines Programme n° 174 397 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -15019,7 +14643,6 @@ S'agissant du chiffre du taux d'usage 2020 indiqué dans le tableau, il s'agit d
 <!-- /tableau -->
 
 <!-- p. 398 -->
-<!-- entete-page: 398 Énergie climat et après-mines Programme n° 174 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p398-t226 pages=398 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -15054,7 +14677,6 @@ S'agissant du chiffre du taux d'usage 2020 indiqué dans le tableau, il s'agit d
 <!-- /tableau -->
 
 <!-- p. 399 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Énergie climat et après-mines Programme n° 174 399 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -15095,7 +14717,6 @@ S'agissant du chiffre du taux d'usage 2020 indiqué dans le tableau, il s'agit d
 <!-- /tableau -->
 
 <!-- p. 400 -->
-<!-- entete-page: 400 Énergie climat et après-mines Programme n° 174 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p400-t136 pages=400 -->
 - **Titre** : DÉCRETS DE TRANSFERT
@@ -15134,7 +14755,6 @@ S'agissant du chiffre du taux d'usage 2020 indiqué dans le tableau, il s'agit d
 <!-- /tableau -->
 
 <!-- p. 401 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Énergie climat et après-mines Programme n° 174 401 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -15178,7 +14798,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 403 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Énergie climat et après-mines Programme n° 174 403 -->
 
 <!-- tableau id=p403-t584 pages=403-404 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (3)
@@ -15193,7 +14812,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 404 -->
-<!-- entete-page: 404 Énergie climat et après-mines Programme n° 174 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p404-t329 pages=404 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (2)
@@ -15219,10 +14837,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 405 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Énergie climat et après-mines Programme n° 174 405 -->
 
 <!-- p. 406 -->
-<!-- entete-page: 406 Énergie climat et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -15267,7 +14883,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 Les crédits prévus en PLF 2020 ont été modifiés à la suite d’un amendement déposé par le Gouvernement réduisant de 3,55 M€ en autorisations d’engagement et en crédits de paiement la dotation du programme 174 (amendement n° AN II-26). Cet amendement a dans le même temps augmenté les crédits du programme à hauteur de 2 124 € en autorisations d’engagement et en crédits de paiement afin de tenir compte de la revalorisation du barème de remboursement des frais de repas pour les agents publics en formation ou en mission.
 
 <!-- p. 407 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Énergie climat et après-mines Programme n° 174 407 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -15291,7 +14906,6 @@ En application de la loi de finances rectificative n°2020-1473  du 30 novembre
 <!-- /tableau -->
 
 <!-- p. 408 -->
-<!-- entete-page: 408 Énergie climat et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -15309,7 +14923,6 @@ En application de la loi de finances rectificative n°2020-1473  du 30 novembre
 L’État a ouvert 1,5 M€ en AE et CP en 2020 au titre du contrat de plan État-Région de l’Île-de-France, dans le cadre du financement de l’observatoire de la qualité de l’air AirParif.
 
 <!-- p. 409 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Énergie climat et après-mines Programme n° 174 409 -->
 
 <!-- tableau id=p409-t157 pages=409 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -15344,7 +14957,6 @@ L’État a ouvert 1,5 M€ en AE et CP en 2020 au titre du contrat de plan Éta
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 410 -->
-<!-- entete-page: 410 Énergie climat et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Le montant total estimé de 335 238 284  € de CP 2021 qui serviront à couvrir des engagements de 2020 et d’années antérieures comprend :
 
@@ -15367,7 +14979,6 @@ Pour information, s’ajoutent également des restes à payer issus du changemen
 - 1,5 M€ au titre des restes à payer d’engagements pris sur le programme 345 pour les contentieux Messer.
 
 <!-- p. 411 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Énergie climat et après-mines Programme n° 174 411 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -15410,7 +15021,6 @@ Ces dépenses concernent principalement des prestations de conseils juridiques e
 Ces dépenses concernent la mise en sécurité d’ouvrages dont la concession est échue dans l’attente de trouver un acheteur ou d’engager leur démolition.
 
 <!-- p. 412 -->
-<!-- entete-page: 412 Énergie climat et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### Programmation pluriannuelle de l’énergie (PPE) et PPE des zones non interconnectés (ZNI) (33 104 € en AE ; 56 996 € en CP)
 
@@ -15455,7 +15065,6 @@ Les dépenses 2020 s’élèvent à 2,574 M€, soit un montant légèrement su
 Le total des dépenses de transferts aux entreprises détaillé ci-dessous présente une différence de 29 220,28 € en AE avec le tableau des éléments de la dépense par nature. Cette différence provient de retrait d’engagements.
 
 <!-- p. 413 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Énergie climat et après-mines Programme n° 174 413 -->
 
 ### Conseil supérieur de l’énergie (231 252 € en AE et en CP)
 
@@ -15496,7 +15105,6 @@ En accompagnement de la fermeture de la centrale de Fessenheim, la préfecture d
 ### Dépenses des DREAL en matière de sécurisation des barrages (14 300 € en AE et en CP).
 
 <!-- p. 414 -->
-<!-- entete-page: 414 Énergie climat et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -15536,7 +15144,6 @@ Plus de 53 000 ménages ayant achevé leurs travaux ont perçu une prime en 202
 Le dispositif, mis en place en avril 2020, au début de la crise sanitaire, a enregistré un certain retard dans le traitement des dossiers. Des échanges complémentaires avec les bénéficiaires afin de compléter ou rendre conformes les dossiers avant instruction ont contribué à l'allongement des délais de traitement.
 
 <!-- p. 415 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Énergie climat et après-mines Programme n° 174 415 -->
 
 Les ménages aux revenus très modestes, qui bénéficient de montants de primes plus élevés, représentent 64 % des bénéficiaires. Les travaux les plus fréquemment financés concernent le remplacement de systèmes de chauffage  : installation de chaudières gaz très haute performance énergétique, poêles à granulés et pompes à chaleur air/eau.
 
@@ -15577,7 +15184,6 @@ Ce dispositif, contrairement au CITE, n'est plus déterminé en fonction du prix
 En 2020, 575 M€ en AE et 455 M€ en CP ont été versés sur cette action au titre du grand plan d'investissement.
 
 <!-- p. 416 -->
-<!-- entete-page: 416 Énergie climat et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -15627,7 +15233,6 @@ Les évolutions du bonus écologique, en vigueur jusqu’au 30 juin 2021, sont l
 - instauration d’un bonus de 2 000 € pour l’achat d’un véhicule hybride rechargeable dont l’autonomie est supérieure à 50 kilomètres.
 
 <!-- p. 417 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Énergie climat et après-mines Programme n° 174 417 -->
 
 Au titre du bonus écologique, 398,8 M€ en AE et 398,7 M€ en CP ont été versés aux ménages et 205,7 M€ en AE et en CP à des personnes morales. 6,9 M€ en AE et 9,1 M€ en CP ont permis de financer les frais de gestion du bonus et de la prime à la conversion. Une contribution internationale d’un montant de 11 250 € a été versée à l’OCDE pour l’initiative sur les véhicules électriques de la Clean Energy Ministerial.
 
@@ -15661,7 +15266,6 @@ Afin d'aider les ménages propriétaires de ce type de véhicule à acheter un v
 La prime peut s'élever jusqu'à 3 000 € pour l'achat d'un véhicule thermique neuf ou d'occasion et jusqu'à 5 000 € pour l'achat d'un véhicule électrique ou hybride rechargeable neuf ou d'occasion.
 
 <!-- p. 418 -->
-<!-- entete-page: 418 Énergie climat et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Elle est doublée pour les 20% des ménages les plus modestes et les actifs qui ne paient pas d'impôts et parcourent une longue distance pour se rendre à leur lieu de travail (60 km).
 
@@ -15705,7 +15309,6 @@ En 2020, la programmation budgétaire se limite aux seuls frais de gestion de l�
 Ces dépenses correspondent au paiement de contentieux « sociaux », essentiellement liés à la reconnaissance de maladies professionnelles, que l’État prend à sa charge à la suite de la clôture de la liquidation de Charbonnages de France en 2018.
 
 <!-- p. 419 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Énergie climat et après-mines Programme n° 174 419 -->
 
 ### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC (CAT.32) (12 485 632 € EN AE ET EN CP)
 
@@ -15740,7 +15343,6 @@ Les droits des mineurs qui relèvent du régime spécial de sécurité sociale d
 - Mines de potasse d'Alsace : le plan social du 22 mai 1997 prévoit un certain nombre de dispositif de reconversion et de mesures d'âge, à la charge de l'État depuis le 1er janvier 2005.
 
 <!-- p. 420 -->
-<!-- entete-page: 420 Énergie climat et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Le nombre de bénéficiaires de ces prestations diminue régulièrement, les sortants du dispositif (ceux qui font valoir leurs droits à la retraite du régime minier) étant plus nombreux que les entrants (les actifs qui font valoir leurs droits à une retraite anticipée).
 
@@ -15765,7 +15367,6 @@ Sur cette base, l’exploitant a déposé auprès du préfet, en janvier 2015, u
 Parallèlement, les opérations en vue du retrait partiel des déchets, engagées en 2014, se sont poursuivies jusqu’à la fin de l’année 2017, date à laquelle l’objectif de retrait de 93 % des déchets mercuriels a été atteint. Ces opérations se sont avérées plus complexes et plus longues que prévu, en raison des contraintes techniques (reconditionnement systématique des fûts de déchets, nécessité de décontaminer les sols et de procéder à des travaux de havage dans les galeries, etc.) et surtout de la dégradation de la tenue minière des galeries, qui présente des risques élevés pour la sécurité des travailleurs.
 
 <!-- p. 421 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Énergie climat et après-mines Programme n° 174 421 -->
 
 À la suite d’une mission d’expertise confiée au Bureau de recherches géologiques minières (BRGM), le ministre de la transition écologique et solidaire a rencontré les élus du territoire en février 2019 et confirmé le choix du confinement en s’entourant des garanties les plus strictes en matière de protection de la nappe phréatique. A la suite des propositions des élus locaux et des inquiétudes des citoyens, le ministère a lancé une étude technique et financière sur la faisabilité de la poursuite d’un déstockage partiel en parallèle de la poursuite du confinement.
 
@@ -15799,7 +15400,6 @@ Des travaux de maintenance et de remplacement des installations minières, prép
 <!-- /tableau -->
 
 <!-- p. 422 -->
-<!-- entete-page: 422 Énergie climat et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p422-t145 pages=422 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -15837,7 +15437,6 @@ Plusieurs directives européennes (directive 98/70/CE modifiée par les directiv
 Ces opérations ont été confiées à un prestataire privé par un marché pluriannuel. Durant l’année 2018, le marché a été renouvelé par un appel d’offres pour une durée de quatre ans de 2019-2022. En 2020, 669 échantillons de carburants ont été prélevés dans 227 stations-service (207 stations-services en Métropole et 20 dans les DOM). Ces échantillons ont donné lieu à plus de 18 000 analyses. 190 échantillons de combustibles ont été prélevés dans 90 dépôts et ont conduit à la réalisation de plus de 4 000 analyses. Le choix des stations-service et des dépôts contrôlés est effectué par la DGEC, par tirage au sort chaque trimestre.
 
 <!-- p. 423 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Énergie climat et après-mines Programme n° 174 423 -->
 
 Sur l’année 2020, vingt-sept analyses ont mis en évidence des non-conformités aux spécifications réglementaires applicables aux carburants et aux combustibles (soit moins de 0,2%).
 
@@ -15870,7 +15469,6 @@ b) Au titre des politiques d’atténuation du changement climatique :
 - Au titre du volet efficacité énergétique, le programme 174 a notamment couvert le soutien aux travaux menés par l’association technique énergie environnement (ATEE), dans le cadre d’une convention pluriannuelle d’objectifs. L’ATEE joue un rôle important dans le cadre du dispositif des certificats d'économies d'énergie. Elle anime un réseau d'experts chargés de proposer de nouvelles fiches d'opérations standardisées ou des améliorations de fiches existantes. De plus, l'ATEE participe à la promotion du dispositif en organisant des sessions de formation ou en consacrant une rubrique au sujet dans sa revue Énergie Plus. Enfin, elle anime des réunions de concertation entre parties prenantes du dispositif, notamment les fournisseurs d'énergie obligés, afin de dégager des positions sur l'évolution du dispositif.
 
 <!-- p. 424 -->
-<!-- entete-page: 424 Énergie climat et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 c) Au titre des politiques d’adaptation au changement climatique :
 
@@ -15909,7 +15507,6 @@ L’activité de surveillance du marché affichait en trajectoire initiale un bu
 Le calendrier d’adoption des textes d’application (ordonnances et décrets) de la loi d’orientation des mobilités (LOM) a décalé la mise en œuvre des activités de surveillance du marché sur le dernier quadrimestre de l’année 2020. Compte tenu de ce décalage de publication des textes, la prévision budgétaire pour 2020 a été ajustée.
 
 <!-- p. 425 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Énergie climat et après-mines Programme n° 174 425 -->
 
 La ligne a permis d’engager en 2020 :
 
@@ -15958,7 +15555,6 @@ Il s’agit de dépenses de DREAL relatives à la qualité de l’air, imputées
 Une convention avec l’UTAC a été signée en 2017 pour une durée de trois ans. Elle couvre l’ensemble des travaux et études liés à la mise en place de la réglementation technique automobile des véhicules et équipements réceptionnés conformément aux directives communautaires et mesures internationales. Cela se traduit notamment par la définition des procédures de contrôle et de vérification ainsi que la réalisation d’essais de conformité préalables à la commercialisation des produits.
 
 <!-- p. 426 -->
-<!-- entete-page: 426 Énergie climat et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### Laboratoire central de surveillance de la qualité de l’air (LCSQA) (3 799 326 € en AE et en CP)
 
@@ -15993,7 +15589,6 @@ Ces dépenses résiduelles concernent les plans de protection de l’atmosphère
 Ces dépenses concernent principalement à l’amélioration de la qualité de l’air. Le total des dépenses de transferts aux collectivités détaillé ci-dessous présente une différence de 60 802 € en AE avec le tableau des éléments de la dépense par nature. Cette différence provient de plusieurs retraits d’engagements.
 
 <!-- p. 427 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Énergie climat et après-mines Programme n° 174 427 -->
 
 ### Dépenses concourant à la politique de surveillance de la qualité de l’air (20 850 466 € en AE ; 20 673 268 € en CP)
 
@@ -16036,7 +15631,6 @@ Pour 2020, les trois missions d’ATMO France soutenues par l’État étaient l
 - Les missions relatives à la sensibilisation et à la communication ainsi qu’aux événements nationaux et internationaux (rénovation du site Internet d’ATMO France, contribution à l’élaboration du rapport annuel de surveillance des pollens, etc.).
 
 <!-- p. 428 -->
-<!-- entete-page: 428 Énergie climat et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ii) Réseau national de surveillance aérobiologique (RNSA) (85 000 € en AE et en CP) : une convention a été conclue en 2019 entre la DGEC et l’association RNSA, sur le thème de la surveillance des pollens et des moisissures dans l’air ambiant, de l’information, de la formation des techniciens à l’analyse pollinique et à la gestion des capteurs, etc.
 
@@ -16074,7 +15668,6 @@ Des dépenses d’investissement ont été réalisées par le LCSQA qui s’est 
 <!-- /tableau -->
 
 <!-- p. 429 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Énergie climat et après-mines Programme n° 174 429 -->
 
 <!-- tableau id=p429-t145 pages=429 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -16117,7 +15710,6 @@ Ces dépenses concernent notamment l’hébergement et la gestion de la plate-fo
 Il s’agit principalement de l’organisation de conférences, de la réalisation de brochures et de traductions et de frais de restauration.
 
 <!-- p. 430 -->
-<!-- entete-page: 430 Énergie climat et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -16165,7 +15757,6 @@ Il s’agit principalement de l’organisation de conférences, de la réalisati
 <!-- /tableau -->
 
 <!-- p. 431 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Énergie climat et après-mines Programme n° 174 431 -->
 
 Un total de 2,8 Md€ en AE et de 2,7 Md€ en CP ont été transférés à divers opérateurs en 2020 dont :
 
@@ -16224,7 +15815,6 @@ Un total de 2,8 Md€ en AE et de 2,7 Md€ en CP ont été transférés à dive
 <!-- /tableau -->
 
 <!-- p. 432 -->
-<!-- entete-page: 432 Énergie climat et après-mines Programme n° 174 OPÉRATEURS PLR 2020 -->
 
 ## OPÉRATEURS
 
@@ -16259,7 +15849,6 @@ L’ANDRA intervient dans la mise en œuvre de l’action n°01 « Politique de
 L’ANDRA est placée sous la tutelle des ministères chargés de l'énergie, de l’environnement et de la recherche. Elle est liée à l’État par un contrat d’objectifs sur la période 2017-2021 qui définit des orientations et fixe des objectifs pour chacune de ses différentes missions, dans le cadre défini par les dispositions du chapitre II « Dispositions particulières à la gestion durable des matières et des déchets radioactifs » du titre IV « Déchets » du Livre V « Prévention des pollutions, des risques et des nuisances » de la partie législative du code de l’environnement.
 
 <!-- p. 433 -->
-<!-- entete-page: PLR 2020 Énergie climat et après-mines OPÉRATEURS Programme n° 174 433 -->
 
 Ses priorités stratégiques sont pour l’essentiel transverses à l’organisation managériale de l’ANDRA et conçues pour disposer d’une lisibilité au-delà de la période quinquennale du contrat. Elles sont issues d’une démarche de construction collective menée avec l’encadrement de l’agence et partagée en interne avec l’ensemble du personnel. Elle s’est enrichie d’une écoute des parties prenantes externes : producteurs, évaluateurs, partenaires et ONG.
 
@@ -16310,7 +15899,6 @@ Autres activités de l’Andra :
 - L’opération de désentreposage des terres Bayard entreposée sur le centre CEA de Cadarache a été initiée, suite à l’obtention d’une subvention exceptionnelle de la DGPR (programme 181) de 4 M€, avec du retard en raison de la crise sanitaire.
 
 <!-- p. 434 -->
-<!-- entete-page: 434 Énergie climat et après-mines Programme n° 174 OPÉRATEURS PLR 2020 -->
 
 - Plusieurs accords de partenariat ont été signés notamment avec le CEA et EDF, en vue de poursuivre les efforts de R&D sur le long terme.
 
@@ -16346,7 +15934,6 @@ Impact de la crise sanitaire :
 <!-- /tableau -->
 
 <!-- p. 435 -->
-<!-- entete-page: PLR 2020 Énergie climat et après-mines OPÉRATEURS Programme n° 174 435 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -16398,7 +15985,6 @@ Les écarts entre l'exécution réelle 2020 et le budget initial concernent deux
 - Les investissements : l’augmentation porte principalement sur les immobilisations financières dédiées à la sécurisation des charges nucléaires selon la réglementation prévue par le code de l’environnement. Cette augmentation fait suite à une réévaluation des provisions constituées par l’Agence pour les charges de gestion des déchets radioactifs placés sous sa responsabilité financière, et des risques associés.
 
 <!-- p. 436 -->
-<!-- entete-page: 436 Énergie climat et après-mines Programme n° 174 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p436-t142 pages=436 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -16448,7 +16034,6 @@ L’écart est lié à deux facteurs :
 - des décalages dans les recrutements des salariés (profils complexes à recruter, contexte 2020 marqué par la crise sanitaire).
 
 <!-- p. 437 -->
-<!-- entete-page: PLR 2020 Énergie climat et après-mines OPÉRATEURS Programme n° 174 437 -->
 
 ### ANGDM - AGENCE NATIONALE POUR LA GARANTIE DES DROITS DES MINEURS
 
@@ -16477,7 +16062,6 @@ L’exercice 2020 est déficitaire de 10,42 M€. Ce solde budgétaire négatif 
 Le total des dépenses, toutes enveloppes confondues, s’élèvent à 296,27 M€, soit une baisse de 7,82  % par rapport à 2019. Malgré la crise sanitaire, l’agence a assuré la continuité du service aux ayants-droit, tout en faisant évoluer ses moyens d’action pour tenir compte du contexte de pandémie.
 
 <!-- p. 438 -->
-<!-- entete-page: 438 Énergie climat et après-mines Programme n° 174 OPÉRATEURS PLR 2020 -->
 
 Dans cet ensemble, les dépenses d’intervention affectées aux prestations légales, financées essentiellement par le programme 174, constituent la première nature de dépenses avec un total de 283,66 M€ pour une prévision de 284,12 M€. La prévision a fait l’objet d’un seul ajustement dans le cadre d’un budget rectificatif voté le 3 novembre 2020 afin de prendre en compte l’indemnisation des mineurs licenciés pour faits de grève à la suite de la décision du Conseil constitutionnel du 18 septembre 2020 avec une majoration des crédits de 737 k€ (voir infra). Cette première enveloppe de dépenses diminue de 24,5 M€ soit – 7,98 % ce qui suit la tendance de la fonte des effectifs d’ayants-droit.
 
@@ -16504,7 +16088,6 @@ Enfin, les dépenses d’investissement ont été de 1 117 k€ pour une prévi
 Les recettes totales sont de 285,8 M€. Elles proviennent à titre principal des deux subventions du programme 174 : d’un total de 279,42 M€, elles représentent près de 98 % des recettes totales et couvrent 94,3 % des dépenses (12,48 M€ pour la SCSP et 266,94 M€ pour la subvention d’intervention). A ces deux subventions financées sur le programme 174 s’ajoute une dotation du ministère de la Justice versée à la fin du mois de décembre 2020 à hauteur de 737 k€ pour assurer le versement des premières allocations payées aux mineurs licenciés abusivement pour fait de grève en 1948 et 1952. S’y ajoutent des recettes propres, d’un montant total de 5,69 M€, provenant principalement de refacturations des actifs mis à disposition.
 
 <!-- p. 439 -->
-<!-- entete-page: PLR 2020 Énergie climat et après-mines OPÉRATEURS Programme n° 174 439 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -16552,7 +16135,6 @@ Avertissement Le compte financier de l’opérateur a été certifié par un com
 La présence d’un résultat comptable déficitaire s’explique en partie par l’impact des opérations d’ordre. Toutefois, l’agence dispose d’un fonds de roulement positif de 9,4 M€, même si celui-ci est en diminution (-13,6 M€ par rapport à 2019).
 
 <!-- p. 440 -->
-<!-- entete-page: 440 Énergie climat et après-mines Programme n° 174 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p440-t144 pages=440 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -16619,7 +16201,6 @@ La présence d’un résultat comptable déficitaire s’explique en partie par 
 <!-- /tableau -->
 
 <!-- p. 441 -->
-<!-- entete-page: PLR 2020 Énergie climat et après-mines OPÉRATEURS Programme n° 174 441 -->
 
 <!-- tableau id=p441-t165 pages=441 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -16681,7 +16262,6 @@ La présence d’un résultat comptable déficitaire s’explique en partie par 
 Les 152 emplois mentionnés dans la partie « Autres emplois » correspondent aux emplois dédiés à l’action sanitaire et sociale rémunérés sous enveloppe de la Caisse sécurité sociale dans les mines (CANSSM).
 
 <!-- p. 442 -->
-<!-- entete-page: 442 Énergie climat et après-mines Programme n° 174 OPÉRATEURS PLR 2020 -->
 
 ### CITEPA - CENTRE INTERPROFESSIONNEL TECHNIQUE D'ÉTUDES DE LA POLLUTION ATMOSPHÉRIQUE
 
@@ -16710,7 +16290,6 @@ L’activité en France du CITEPA en 2020 s’inscrit dans un contexte particuli
 - Participation du CITEPA au groupe de travail de la Direction Générale du Climat (DG Clima) sur les inventaires de gaz à effet de serre.
 
 <!-- p. 443 -->
-<!-- entete-page: PLR 2020 Énergie climat et après-mines OPÉRATEURS Programme n° 174 443 -->
 
 La production des inventaires d’Émission et les activités associées (audits des Nations-Unies, audits des parties tierces, cohérence avec les autres instruments de la politique environnementale tels que projections, mécanismes de marché comme les quotas CO2) sont des activités essentielles pour que la France se conforme à ses obligations dans le cadre de différents dispositifs européens et internationaux (Kyoto, Göteborg, directives européennes sur les plafonds d’Émissions de polluants, grandes installations de combustion). En cas de travaux d’inventaires jugés non satisfaisants, la France pourrait être non éligible à certains protocoles, comme celui de Kyoto, ce qui la priverait ainsi de l’accès au marché des quotas.
 
@@ -16741,7 +16320,6 @@ S’appuyant sur son expérience et son expertise en matière d’inventaires d�
 La  subvention versée au CITEPA par le programme  174 est globalement stable par rapport à 2019. Les 133 k€  de transferts correspondent au financement de travaux sur les questions technico économiques de la Convention sur la pollution atmosphérique transfrontière à longue distance (CLRTAP).
 
 <!-- p. 444 -->
-<!-- entete-page: 444 Énergie climat et après-mines Programme n° 174 OPÉRATEURS PLR 2020 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -16784,7 +16362,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 445 -->
-<!-- entete-page: PLR 2020 Énergie climat et après-mines OPÉRATEURS Programme n° 174 445 -->
 
 <!-- tableau id=p445-t142 pages=445 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -16836,7 +16413,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 ## SERVICE PUBLIC DE L'ÉNERGIE
 
 <!-- p. 448 -->
-<!-- entete-page: 448 Service public de l'énergie Programme n° 345 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -16869,7 +16445,6 @@ La péréquation tarifaire permet aux consommateurs des zones non interconnecté
 Le financement du chèque énergie, qui a remplacé depuis le 1er janvier 2018 sur l’ensemble du territoire les anciens tarifs sociaux de l’énergie, est transféré sur le programme 174 « Énergie, climat et après-mines ». Cependant, le programme 345 continue de financer les compensations de charges de service public de l’énergie, évaluées par la Commission de régulation de l’énergie, des entreprises des secteurs de l’électricité et du gaz concernant la protection des consommateurs en situation de précarité énergétique.
 
 <!-- p. 449 -->
-<!-- entete-page: PLR 2020 BILAN STRATÉGIQUE Service public de l'énergie Programme n° 345 449 -->
 
 La cogénération, qui consiste en la production simultanée d’électricité et de chaleur, fait l'objet en France de dispositifs de soutien depuis la fin des années 1990. Les installations présentent de meilleurs rendements énergétiques que les centrales électriques classiques (environ 80-90 % contre 50-55 % pour les centrales à cycle combiné gaz, 35-40 % pour les centrales au charbon et 30-35 % pour les centrales au fioul) et contribuent de ce fait à l’amélioration de l’efficacité énergétique et à la réduction de la consommation d’énergie primaire. Cependant, afin de répondre à l’urgence climatique, il est nécessaire de limiter au maximum l’utilisation de combustibles fossiles, dont le gaz naturel fait partie. Ainsi, la Programmation pluriannuelle de l’énergie (PPE) prévoit la fin progressive du soutien à cette filière, en cohérence avec l’objectif de neutralité climatique que la France s’est fixé à l’horizon 2050.
 
@@ -16902,7 +16477,6 @@ Lors de l'exercice 2020, le programme 345 a également retracé d'autres dépens
 Les charges de service public de l’énergie sont évaluées par la Commission de régulation de l’énergie au plus tard le 15 juillet de l’année N pour l’année N+1.
 
 <!-- p. 450 -->
-<!-- entete-page: 450 Service public de l'énergie Programme n° 345 BILAN STRATÉGIQUE PLR 2020 -->
 
 Les charges prévisionnelles pour l’année N+1 à payer en N+1 comprennent :
 
@@ -16923,7 +16497,6 @@ Ainsi, concernant le programme 345 « Service public de l’énergie », les c
 Certaines dépenses telles celles relevant du budget du Médiateur national de l’énergie, les frais réglés à la Caisse des dépôts et consignations et les intérêts liés au remboursement à EDF du déficit de compensation accumulé au 31 décembre 2015 sont exécutées entièrement en année N.
 
 <!-- p. 451 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Service public de l'énergie Programme n° 345 451 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -16982,7 +16555,6 @@ Certaines dépenses telles celles relevant du budget du Médiateur national de l
 <!-- /tableau -->
 
 <!-- p. 452 -->
-<!-- entete-page: 452 Service public de l'énergie Programme n° 345 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -17026,7 +16598,6 @@ Certaines dépenses telles celles relevant du budget du Médiateur national de l
 <!-- /tableau -->
 
 <!-- p. 453 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Service public de l'énergie Programme n° 345 453 -->
 
 <!-- tableau id=p453-t347 pages=453 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -17058,7 +16629,6 @@ Certaines dépenses telles celles relevant du budget du Médiateur national de l
 <!-- /tableau -->
 
 <!-- p. 454 -->
-<!-- entete-page: 454 Service public de l'énergie Programme n° 345 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p454-t136 pages=454 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -17069,7 +16639,6 @@ Certaines dépenses telles celles relevant du budget du Médiateur national de l
 <!-- /tableau -->
 
 <!-- p. 455 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Service public de l'énergie Programme n° 345 455 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -17116,7 +16685,6 @@ Certaines dépenses telles celles relevant du budget du Médiateur national de l
 Les crédits prévus dans le projet de loi de finances pour 2020 ont été modifiés à la suite d’un amendement (AN-II 26) déposé par le Gouvernement qui réduit de 560 000 € en AE et CP la dotation du programme 345. Cette réduction a été inscrite sur l’action 1 « Solidarités avec les zones non interconnectées ».
 
 <!-- p. 456 -->
-<!-- entete-page: 456 Service public de l'énergie Programme n° 345 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p456-t171 pages=456 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -17132,7 +16700,6 @@ Les crédits prévus dans le projet de loi de finances pour 2020 ont été modif
 La réserve de précaution était de 4 % sur les crédits hors titre 2. Le Gouvernement a pris la décision de dégeler la totalité de cette réserve en loi de finances rectificative.
 
 <!-- p. 457 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Service public de l'énergie Programme n° 345 457 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -17169,14 +16736,12 @@ La réserve de précaution était de 4 % sur les crédits hors titre 2. Le Gouv
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 458 -->
-<!-- entete-page: 458 Service public de l'énergie Programme n° 345 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les charges de service public du programme 345 s’exécutent en autorisations d’engagement et crédits de paiement égaux (« AE = CP »), et ne génèrent donc pas de restes à payer.
 
 Conformément au calendrier de compensation des charges de service public de l’énergie prévu par le code de l’énergie, qui implique que le dernier versement de la compensation au titre d’une année donnée est réalisé au début de l’année suivante, il faut noter que devront être payés en 2021 les derniers versements au titre de 2020 à la fois pour le programme 345 (494 M€) et pour le compte d’affectation spéciale « Transition énergétique » (42 M€) dont les dépenses sont portées par le programme 345 à partir de 2021.
 
 <!-- p. 459 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Service public de l'énergie Programme n° 345 459 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -17204,7 +16769,6 @@ Les crédits ouverts en 2021 ont permis de payer le solde des charges pour 2019 
 La loi de finances rectificative du 30 novembre 2020 a ouvert 560 000 € en AE et CP sur le programme 345 pour compenser la réduction, portée par l’action 1, des crédits du programme d’un même montant par amendement au projet de loi de finances pour 2020 (voir ci-dessus). 14,3 M€ en AE et CP ont également été ouverts par cette même loi pour tenir compte d’une réévaluation à la hausse par la délibération de la Commission de régulation de l’énergie du 15 juillet 2020 des charges de service public de l’énergie dues à EDF au titre de 2019 et 2020. Des crédits disponibles dus à la sous-exécution des crédits de l’action 2 « Protection des consommateurs en situation de précarité énergétique », ont également été reventilés sur l’action 1.
 
 <!-- p. 460 -->
-<!-- entete-page: 460 Service public de l'énergie Programme n° 345 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p460-t145 pages=460 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -17240,7 +16804,6 @@ Les tarifs sociaux de l’énergie ont été abrogés fin 2017 et remplacés par
 Les fournisseurs, opérateurs du service public de l'énergie, peuvent bénéficier de la prise en charge d’une partie de leur contribution au fonds de solidarité logement. L’arrêté du 6 avril 2018 fixant le montant et la limite de compensation des contributions des fournisseurs d’électricité au fonds de solidarité pour le logement réforme les règles de compensation des fournisseurs : celle-ci est portée à un euro par client résidentiel titulaire d’un contrat dont la puissance électrique souscrite est égale ou inférieure à 36 kVA au 1 er janvier de l’année considérée, dans la limite de 90 % de leur contribution. Cette évolution vise à préserver le caractère incitatif du fonds de solidarité logement pour les fournisseurs, tout en participant à l’objectif de maîtrise des dépenses publiques.
 
 <!-- p. 461 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Service public de l'énergie Programme n° 345 461 -->
 
 Après la reventilation des charges négatives des sous-action 01 « Tarif de Première nécessité » et 04 « Afficheurs déportés de la consommation d'énergie » (au total, - 5,4 M€ pour ces deux sous-actions), 22,4 M€ de charges ont été payées en 2020 (12,3 M€ de solde des charges 2019 et 10,1 M€ de charges pour 2020), complétées par un versement de 913,6 k€ en janvier 2021.
 
@@ -17269,7 +16832,6 @@ Le financement du chèque énergie, qui a remplacé depuis le 1er janvier 2018 s
 <!-- /tableau -->
 
 <!-- p. 462 -->
-<!-- entete-page: 462 Service public de l'énergie Programme n° 345 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -17307,7 +16869,6 @@ Le solde de 120,1 M€ de charges pour 2019 a été payé en janvier 2020, 613,7
 La prime transitoire à la capacité pour les centrales de cogénérations de plus de 12 MW a pris fin au 31 décembre 2016. Le solde de 14,7 M€ de charges pour 2019 a été payé en janvier 2020. D’après la délibération du 11 juillet 2019 de la Commission de régulation de l’énergie, il n’y a pas plus de charges pour 2020 au titre de cette sous-action.
 
 <!-- p. 463 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Service public de l'énergie Programme n° 345 463 -->
 
 <!-- tableau id=p463-t168 pages=463 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -17341,7 +16902,6 @@ La loi de finances rectificative du 30 novembre 2020 a autorisé une ouverture d
 Au total, 41,3 M€ ont donc été payés en 2020.
 
 <!-- p. 464 -->
-<!-- entete-page: 464 Service public de l'énergie Programme n° 345 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p464-t145 pages=464 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -17382,7 +16942,6 @@ La subvention au Médiateur national de l’énergie, qui représente la seule s
 <!-- /tableau -->
 
 <!-- p. 465 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Service public de l'énergie Programme n° 345 465 -->
 
 ### ACTION
 
@@ -17420,7 +16979,6 @@ https://ec.europa.eu/competition/elojade/isef/case_details.cfm?proc_code=3_SA_61
 <!-- /tableau -->
 
 <!-- p. 466 -->
-<!-- entete-page: 466 Service public de l'énergie Programme n° 345 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -17454,7 +17012,6 @@ La contribution au service public de l’énergie (CSPE) antérieure à la réfo
 ## CONDUITE ET PILOTAGE DES POLITIQUES DE L'ÉCOLOGIE, DU DÉVELOPPEMENT ET DE LA MOBILITÉ DURABLES
 
 <!-- p. 468 -->
-<!-- entete-page: 468 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -17487,7 +17044,6 @@ Même si la gestion a été perturbée par la crise sanitaire et le report d’u
 - l’exemplarité en termes d'éco et socio-responsabilité par la promotion du plan d’actions « services publics éco-responsables » et l’insertion des clauses environnementales et sociales dans les contrats d’achats publics ;
 
 <!-- p. 469 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage des politiques de l'écologie du développement et de la BILAN STRATÉGIQUE mobilité durables Programme n° 217 469 -->
 
 - la mise en œuvre des orientations gouvernementales en matière de renforcement de la proximité des services de l’État avec les territoires.
 
@@ -17498,7 +17054,6 @@ S’agissant de l’objectif n° 1, les résultats du dispositif de performance 
 Quant à l’objectif n° 2, il maintient une bonne performance par rapport à l’année 2019. Le résultat 2020 du ratio d’efficience de la gestion des ressources humaines (2,95 %) est conforme à la prévision initiale du PAP 2020 (2,90 %) et confirme la poursuite de la trajectoire de rationalisation des effectifs support. Concernant le taux d’emploi des travailleurs handicapés, le résultat prévisionnel de 8,55 % démontre une fois de plus la politique volontariste des ministères en faveur des travailleurs handicapés. Il convient de noter que le taux d’emploi légal est de 6 %.
 
 <!-- p. 470 -->
-<!-- entete-page: 470 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -17559,7 +17114,6 @@ Source des données  :
 - dénominateur : informations issues du système d’information dédié à la gestion des ressources humaines, croisées avec des outils de suivi de la sous-direction.
 
 <!-- p. 471 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage des politiques de l'écologie du développement et de la OBJECTIFS ET INDICATEURS DE PERFORMANCE mobilité durables Programme n° 217 471 -->
 
 ### INDICATEUR 1.2 – Efficience de la gestion immobilière
 
@@ -17623,7 +17177,6 @@ Les données nécessaires au calcul de l’indicateur sont extraites de l’appl
 Les enjeux de la transformation numérique impliquent une adaptation constante des matériels et équipements aux nouveaux usages. Le déclenchement des plans de continuité d’activité ministériels lié à la crise sanitaire de la Covid-19 en a été une illustration très concrète. Des investissements importants ont en effet été nécessaires pour mieux équiper les agents de matériels permettant le travail à distance et pour améliorer la disponibilité des services de télécommunications. Les charges d’administration des parcs d’ordinateurs et de téléphones portables sont également plus importantes.
 
 <!-- p. 472 -->
-<!-- entete-page: 472 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Ces éléments se traduisent par une évolution à la hausse de l’indicateur tant par rapport à la réalisation 2019 (1  302 €/ poste) que par rapport à la prévision initiale 2020 (1 069 €/poste, qui ne prenait toutefois pas en compte les dépenses de téléphonie), le ratio atteignant 1 375 € par poste de travail en 2020. Ce ratio exécuté s’avère toutefois inférieur à la prévision actualisée en PAP 2021, qui s’établissait à 1 392 € par poste.
 
@@ -17672,7 +17225,6 @@ Cette notion recouvre les agents consacrant la majeure partie de leur temps de t
 Cette notion recouvre la globalité des effectifs gérés, totalement ou partiellement, consommant pour l’essentiel le plafond d’autorisations d’emplois (PAE). Les effectifs gérés sont exprimés en agents physiques et non en ETP (une quotité de travail inférieure au temps plein n’induit pas un allègement de l’activité des gestionnaires) ; la part des effectifs transférés aux collectivités dans le cadre de la décentralisation, qui demeurent gérés soit intégralement (en position de mise à disposition des Conseils départementaux), soit partiellement (en position de détachement sans limitation de durée) par les MTE-MCTRCT-MMER, est intégrée à l’assiette des effectifs gérés après application d’un « coefficient correcteur » autorisé.
 
 <!-- p. 473 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage des politiques de l'écologie du développement et de la OBJECTIFS ET INDICATEURS DE PERFORMANCE mobilité durables Programme n° 217 473 -->
 
 Source des données  :
 
@@ -17713,7 +17265,6 @@ La diminution de 0,09 points s’inscrit dans la continuité des efforts qui so
 Le résultat de l’année 2020 ne sera connu qu’en avril-mai 2021. Le taux indiqué pour 2020 correspond en conséquence au maintien de la performance 2019, à savoir 8,55 %. Ce taux élevé témoigne de l’investissement du ministère dans la politique de recrutement, d’inclusion et de maintien dans l’emploi des personnes en situation de handicap. Une nouvelle convention de financement avec le FIPHFP sur la période 2019-2022 a été signée en 2019.
 
 <!-- p. 474 -->
-<!-- entete-page: 474 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -17772,7 +17323,6 @@ Le résultat de l’année 2020 ne sera connu qu’en avril-mai 2021. Le taux in
 <!-- /tableau -->
 
 <!-- p. 475 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage des politiques de l'écologie du développement et de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES mobilité durables Programme n° 217 475 -->
 
 <!-- tableau id=p475-t348 pages=475-476 lignes="Prévision LFI 2020|Consommation 2020" -->
 - **Titre** : 2020 / CRÉDITS DE PAIEMENT
@@ -17827,7 +17377,6 @@ Le résultat de l’année 2020 ne sera connu qu’en avril-mai 2021. Le taux in
 <!-- /tableau -->
 
 <!-- p. 476 -->
-<!-- entete-page: 476 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -17881,7 +17430,6 @@ Le résultat de l’année 2020 ne sera connu qu’en avril-mai 2021. Le taux in
 <!-- /tableau -->
 
 <!-- p. 477 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage des politiques de l'écologie du développement et de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES mobilité durables Programme n° 217 477 -->
 
 <!-- tableau id=p477-t585 pages=477-478 lignes="Prévision LFI 2019|Consommation 2019" -->
 - **Titre** : 2019 / CRÉDITS DE PAIEMENT
@@ -17933,10 +17481,8 @@ Le résultat de l’année 2020 ne sera connu qu’en avril-mai 2021. Le taux in
 <!-- /tableau -->
 
 <!-- p. 478 -->
-<!-- entete-page: 478 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- p. 479 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage des politiques de l'écologie du développement et de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES mobilité durables Programme n° 217 479 -->
 
 <!-- tableau id=p479-t226 pages=479 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -17977,7 +17523,6 @@ Le résultat de l’année 2020 ne sera connu qu’en avril-mai 2021. Le taux in
 <!-- /tableau -->
 
 <!-- p. 480 -->
-<!-- entete-page: 480 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -18028,7 +17573,6 @@ Le résultat de l’année 2020 ne sera connu qu’en avril-mai 2021. Le taux in
 <!-- /tableau -->
 
 <!-- p. 481 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage des politiques de l'écologie du développement et de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES mobilité durables Programme n° 217 481 -->
 
 <!-- tableau id=p481-t136 pages=481 -->
 - **Titre** : ARRÊTÉS DE REPORT DE FDC
@@ -18076,7 +17620,6 @@ Le résultat de l’année 2020 ne sera connu qu’en avril-mai 2021. Le taux in
 <!-- /tableau -->
 
 <!-- p. 482 -->
-<!-- entete-page: 482 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -18113,7 +17656,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 483 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage des politiques de l'écologie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 483 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -18174,7 +17716,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 484 -->
-<!-- entete-page: 484 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Total des autorisations de fongibilité asymétrique délivrées au programme : 50 000 €.
 
@@ -18207,7 +17748,6 @@ L’amendement AN n°1063, impactant les crédits de personnel du programme a é
 - -149 355 €, de crédits de titre 2 au titre de l’ajustement de la compensation aux départements du transfert des services chargés de l’équipement en application de l’article 6 de la loi n° 85-1098 du 11 octobre 1985.
 
 <!-- p. 485 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage des politiques de l'écologie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 485 -->
 
 Par ailleurs, l’amendement  AN n°II-1140  est  également  intervenu en minoration  de  la  ressource à  hauteur  de -450 000 €, dont  -100 000 € CAS Pensions, afin d’augmenter les autorisations d’engagement et les crédits de paiement alloués aux dépenses de personnel (titre 2) de l’action 09 - « Contrôle de la sûreté nucléaire et de la radioprotection » du programme 181. Cela afin de faire croître l’effectif de l’Autorité de sûreté nucléaire (ASN) de 5 ETPT.
 
@@ -18246,7 +17786,6 @@ Le  solde  des  transferts  de  crédits  entrants  et  sortants  en  
 - Transfert sortant de - 182 577 € et - 3 ETPT à destination du ministère de l’intérieur (programme 176 – Police nationale) au titre du Service national des enquêtes administratives de sécurité (SNEAS).
 
 <!-- p. 486 -->
-<!-- entete-page: 486 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 2 ) Décret n° 2020-1448 du 24 novembre 2020 : - 539 664 € et - 7 ETPT dont
 
@@ -18291,7 +17830,6 @@ Loi de finances rectificative :
 - loi n°2020-1473 du 30 novembre 2020 de finances rectificative pour 2020 : - 4 438 035 € en AE et - 5 566 015 € en CP annulés, issus de la réserve de précaution du programme.
 
 <!-- p. 487 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage des politiques de l'écologie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 487 -->
 
 ### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -18331,7 +17869,6 @@ Le montant des crédits hors titre 2 mis en réserve en 2020 s’est élevé à 
 Les crédits de titre 2 mis en réserve en 2020 ont  fait l'objet d'une annulation partielle par la loi n°2020-1473 du 30 novembre 2020 de finances rectificative pour 2020.
 
 <!-- p. 488 -->
-<!-- entete-page: 488 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -18375,7 +17912,6 @@ Les mesures de transfert en LFI qui ont été recensées en colonne 7 correspond
 - au transfert de - 1 ETPT depuis l’action 07 (Conduite et pilotage des politiques de l’écologie, du développement et de la mobilité durables) vers le programme 124 « Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative » du ministère des solidarités et santé, correspondant à un transfert pour la délégation interministérielle à la prévention et à la lutte contre la pauvreté des enfants et des jeunes (DILPEJ) ;
 
 <!-- p. 489 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage des politiques de l'écologie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 489 -->
 
 - au transfert de - 3 ETPT depuis l’action 08 (Infrastructures et services de transport) et 1ETPT depuis l’action 23 (énergie climat et après mines) vers le programme 753 « Contrôle et modernisation de la politique de circulation et du stationnement routier» du ministère de l’intérieur, correspondant à la mise en œuvre de la loi d’orientation des mobilités (LOM) par l’Agence nationale de traitement automatisé des infractions (ANTAI) ;
 
@@ -18420,7 +17956,6 @@ VOLUME ET STRUCTURE DES EMPLOIS
 Sur le programme 217, les emplois disponibles en gestion s’élevaient à 38 061 ETPT. Le périmètre de gestion prend en compte les effectifs reçus par transfert en gestion, soit 1 146 ETPT.
 
 <!-- p. 490 -->
-<!-- entete-page: 490 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 La consommation d’emplois 2020 au périmètre de gestion du programme 217 s’établit à 37 926 ETPT, soit une sous-consommation de 135 ETPT par rapport au plafond disponible en gestion.
 
@@ -18456,7 +17991,6 @@ Services régionaux : effectifs des DREAL, DEAL, DIR, DIRM, DM, DR IDF (DRIEA, D
 Services départementaux : effectifs des DDT, DDT(M), autres DDI et préfectures.
 
 <!-- p. 491 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage des politiques de l'écologie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 491 -->
 
 Autres : effectifs des écoles (élèves et personnels le cas échéant) pris en charge par le budget général (ENTE, ENTPE, ENPC, ENGEES) ; les autorités administratives indépendantes (CNDP, ACNUSA, CRE) ; les services en collectivités d'outre-mer ; les services particuliers ; les mises à disposition sortantes ; les effectifs correspondant aux transferts en gestion entrants pour rémunérer des effectifs à statut MTES/MCTRCT œuvrant pour des missions d'autres programmes que les programmes MTES/MCTRCT (services départementaux de l'architecture et du patrimoine (SDAP), etc.); les services à compétence nationale et structures particulières (COM, CMVRH, STRMTG, CETU, APB, etc.); les agents mis à disposition des collectivités territoriales (action 22).
 
@@ -18495,7 +18029,6 @@ Nombre d’apprentis pour l’année scolaire 2019-2020 :  390
 Les indicateurs de gestion des ressources humaines font l’objet d’une présentation détaillée dans le volet performances du programme 217.
 
 <!-- p. 492 -->
-<!-- entete-page: 492 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p492-t161 pages=492 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -18563,7 +18096,6 @@ Les dépenses de prestations sociales du programme 217 se sont élevées en 2020
 <!-- /tableau -->
 
 <!-- p. 493 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage des politiques de l'écologie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 493 -->
 
 Les principales mesures de transfert et de périmètre impactant le retraitement de l’exécution 2019 sont :
 
@@ -18586,7 +18118,6 @@ La ligne « Autres » de la rubrique "Rebasage de dépenses au profil atypique
 La ligne « Autres » de la rubrique « autres variations des dépenses de personnel » comprend notamment l’impact de la suppression de l’indemnité compensatrice CSG de 1998 et son remplacement par l’indemnité dégressive au 1er  mai 2015 (-0,16 M) ainsi que la réduction du volume d'heures supplémentaires réalisées en 2020 (-3,40 M€).
 
 <!-- p. 494 -->
-<!-- entete-page: 494 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p494-t136 pages=494 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -18627,7 +18158,6 @@ En ce qui concerne les coûts moyens, les prévisions retenues en PAP 2020 étai
 Au titre de l’année 2020, les personnels des MTE-MCTRCT-MM ont bénéficié de mesures catégorielles à hauteur de 12,05 M€ (hors CAS pensions), dont notamment la poursuite de la mise en œuvre du protocole « Parcours professionnels, carrières et rémunérations » (5,27 M€) et la poursuite de la mise en œuvre du régime indemnitaire tenant compte des fonctions, des sujétions, de l'expertise et de l'engagement professionnel (4,04 M€).
 
 <!-- p. 495 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage des politiques de l'écologie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 495 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -18667,7 +18197,6 @@ L’option d’achat prévue dans le bail civil a été levée le 30 juin 2015,
 Le crédit-bail doit se terminer le 31 janvier 2033 et le coût global du contrat sur l’ensemble de la période est de 622,24 M€.
 
 <!-- p. 496 -->
-<!-- entete-page: 496 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p496-t126 pages=496 lignes=AE|CP -->
 |  |  | 2018 et avant › Prévision | 2018 et avant › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2022 › Prévision | 2023 et après › Prévision |
@@ -18683,7 +18212,6 @@ Le crédit-bail doit se terminer le 31 janvier 2033 et le coût global du contra
 La consommation correspond à la prévision pour l’investissement et le financement. Elle est en retrait pour le fonctionnement du fait de la composante fiscale.
 
 <!-- p. 497 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage des politiques de l'écologie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 497 -->
 
 <!-- tableau id=p497-t163 pages=497 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -18721,7 +18249,6 @@ La consommation correspond à la prévision pour l’investissement et le financ
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 498 -->
-<!-- entete-page: 498 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Le montant des restes à payer (engagements non couverts par des paiements) constatés à l’issue de la gestion 2019 était de 689,44 M€ (cellule R3). Le montant des engagements relevés dans Chorus pour la gestion 2020 est de 184,71 M€ (cellule E2).
 
@@ -18736,7 +18263,6 @@ Ce montant total des restes à payer enregistrés fin 2020 est en baisse de 40 M
 En 2021, un volume de CP de 67,7 M€ (cellule P5) sera consacré au règlement de ces restes à payer. L’essentiel de ces restes à payer est constitué des échéances des contrats du bail emphytéotique de la Grande Arche et du crédit-bail de tour Séquoia, qui s’exécutent sur plus de vingt annuités.
 
 <!-- p. 499 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage des politiques de l'écologie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 499 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -18782,7 +18308,6 @@ L’écart entre la prévision et la réalisation est habituel en matière de d�
 L’année 2020 poursuit une tendance à la diminution des indemnisations versées par l’État au titre des accidents de la circulation, en conséquence de la fin du principe de l’auto-assurance.
 
 <!-- p. 500 -->
-<!-- entete-page: 500 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -18824,7 +18349,6 @@ Compte tenu d’une gestion maîtrisée des moyens et la baisse des déplacement
 B. FONCTIONNEMENT COURANT DE L’ADMINISTRATION CENTRALE : 21 477 125 € en AE et 20 134 665 € en CP, pour une prévision de 23,2 M€ en AE et 22,2 M€ en CP.
 
 <!-- p. 501 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage des politiques de l'écologie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 501 -->
 
 - information et communication : 2 709 117 € en AE et 2 578 435 € en CP, pour une prévision de 2,1 M€ en AE et en CP.
 
@@ -18873,7 +18397,6 @@ C. IMMOBILIER DE L’ADMINISTRATION CENTRALE : 29 714 513 € en AE et 71 71
 \1. Loyers marchands et charges locatives : 18 773 807 € en AE et 54 284 891 € en CP, pour une prévision de 16,2 M€ en AE et 45,2 M€ en CP.
 
 <!-- p. 502 -->
-<!-- entete-page: 502 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 En CP, l’écart à la prévision s’explique du fait de dépenses imputées à tort sur le titre 5 alors qu’elles étaient budgétées sur le titre 3.
 
@@ -18916,7 +18439,6 @@ A. POLITIQUE TECHNIQUE ET FONCTIONNEMENT DES INFRASTRUCTURES INFORMATIQUES DU MI
 L'écart correspond au budget nécessaire à un déploiement généralisé du télétravail, non prévu au moment du PLF 2020 (messagerie pour les 40 000 agents du pôle ministériel et travail collaboratif avec Sharepoint et office pour les 5000 agents d'administration centrale).
 
 <!-- p. 503 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage des politiques de l'écologie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 503 -->
 
 \2. Service d’hébergement applicatif : 8 957 051€ en AE et 8 309 626 € en CP, pour une prévision globale de 6 M€ en AE et en CP.
 
@@ -18957,7 +18479,6 @@ Ces projets mobilisant des compétences spécifiques font l'objet de sous-traita
 \3. Autres systèmes d’information : 1 279 060 € en AE et 943 460 € en CP, pour une prévision de 1,04 M€ en AE et en CP.
 
 <!-- p. 504 -->
-<!-- entete-page: 504 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p504-t140 pages=504 -->
 - **Titre** : Le tableau ci-dessous détaille les prévisions et l’exécution des dépenses de fonctionnement de ces autres SI.
@@ -19017,7 +18538,6 @@ L’analyse de l’exécution des crédits de l’action 5 hors titre 2 se fait 
 <!-- /tableau -->
 
 <!-- p. 505 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage des politiques de l'écologie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 505 -->
 
 Les dépenses de fonctionnement pour l’action 5 s’établissent à 71 834 472 € en AE et 71 147 507 € en CP. L’écart entre ces montants et ceux affichés dans le tableau ci-dessus est dû aux corrections techniques évoquées dans la présentation de l’action 5.
 
@@ -19044,7 +18564,6 @@ Une partie des crédits programmés en fonctionnement a été imputée en dépen
 La diminution de la dépense de restauration s’explique par la fermeture d’une partie des restaurants administratifs pendant plusieurs mois en raison de la crise sanitaire et par la moindre fréquentation de ceux-ci pendant cette même période.
 
 <!-- p. 506 -->
-<!-- entete-page: 506 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### 4. Crédits d’initiative locale : 2 531 613 € en AE et 2 083 564 € en CP, pour une prévision de 0,8 M€ en AE et CP.
 
@@ -19085,7 +18604,6 @@ L’écart entre la prévision et l’exécution s’explique par le contexte sa
 L’exécution est globalement conforme à la prévision. Cependant, du fait du contexte sanitaire, les frais d’organisation, notamment de déplacements, ont été réduits.
 
 <!-- p. 507 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage des politiques de l'écologie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 507 -->
 
 \3. Centres de valorisation des ressources humaines (CVRH) et Centre d’évaluation, de documentation et d’innovation pédagogiques (CEDIP), 3 499 417 € en AE et 3 450 569 € en CP, pour une prévision de 5,4 M€ en AE et 5 M€ en CP.
 
@@ -19129,7 +18647,6 @@ L'écart s'explique par la crise sanitaire qui n'a permis d'obtenir que la moiti
 L’analyse de l’exécution des crédits de l’action 6 se fait sur les montants des réimputations effectuées en gestion (impact de −16 061 € en AE et – 3 983 € en CP) et des retraits d’AE réalisés après la clôture d’engagements juridiques antérieurs à 2020 (impact de + 11 425 €), soit 12 754 594 € en AE et 12 693 556 € en CP
 
 <!-- p. 508 -->
-<!-- entete-page: 508 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p508-t168 pages=508 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -19173,7 +18690,6 @@ Bien que budgétés intégralement en titre 6, ces crédits ont également été
 \3. Appui et soutien des intérêts français dans le dispositif international : 32 000 € en AE et en CP, pour une prévision de 0,01 M€ en AE et en CP.
 
 <!-- p. 509 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage des politiques de l'écologie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 509 -->
 
 Bien que budgétés intégralement en titre 6, ces crédits ont également été exécutés en titre 3 (794  €) en AE et en CP. L’exécution totale est de 25 794 € en AE et en CP.
 
@@ -19219,7 +18735,6 @@ Bien que budgétés intégralement en titre 6, ces crédits ont également été
 <!-- /tableau -->
 
 <!-- p. 510 -->
-<!-- entete-page: 510 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p510-t168 pages=510 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -19267,7 +18782,6 @@ Bien que budgétés intégralement en titre 6, ces crédits ont également été
 <!-- /tableau -->
 
 <!-- p. 511 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage des politiques de l'écologie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 511 -->
 
 <!-- tableau id=p511-t158 pages=511 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -19316,7 +18830,6 @@ Bien que budgétés intégralement en titre 6, ces crédits ont également été
 <!-- /tableau -->
 
 <!-- p. 512 -->
-<!-- entete-page: 512 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Des crédits pour un montant de 231 € en AE et en CP ont été exécutés en titre 3 et correspondent à une erreur d’imputation.
 
@@ -19358,7 +18871,6 @@ Des crédits pour un montant de 231 € en AE et en CP ont été exécutés en t
 <!-- /tableau -->
 
 <!-- p. 513 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage des politiques de l'écologie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 513 -->
 
 ### ACTION
 
@@ -19411,7 +18923,6 @@ Des crédits pour un montant de 765 € en AE et en CP ont été exécutés en t
 <!-- /tableau -->
 
 <!-- p. 514 -->
-<!-- entete-page: 514 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -19460,7 +18971,6 @@ Des crédits pour un montant de 765 € en AE et en CP ont été exécutés en t
 <!-- /tableau -->
 
 <!-- p. 515 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage des politiques de l'écologie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 515 -->
 
 ### ACTION
 
@@ -19502,7 +19012,6 @@ Rattachements de crédits par voie de fonds de concours et d’attributions de p
 L’écart à la prévision s’explique par le recours à d’autres modes que les fonds de concours pour les financements de débats publics. Seuls deux débats publics sur six ont été financés par les fonds de concours. Les quatre autres débats ont été financés sous forme de délégation de gestion données à la CNDP par les responsables de BOP, s'agissant de débats publics sur des projets dont la maîtrise d’ouvrage est assurée par des ministères (de l'Écologie ou de l'Agriculture).
 
 <!-- p. 516 -->
-<!-- entete-page: 516 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Ces fonds ce concours ont été consommés à hauteur de 1,2 M€ en AE et 1,04 M€ en CP.
 
@@ -19540,7 +19049,6 @@ Grâce à l'adossement aux fonctions supports du MTE, les dépenses de fonctionn
 Les frais de justice ont atteint en 2020 un niveau élevé compte tenu des nombreux contentieux à l’encontre de décisions prises par l’Autorité en 2017 et 2018.
 
 <!-- p. 517 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage des politiques de l'écologie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 517 -->
 
 ### ACTION
 
@@ -19589,7 +19097,6 @@ Bien que budgétés intégralement en titre 3, ces crédits ont également été
 <!-- /tableau -->
 
 <!-- p. 518 -->
-<!-- entete-page: 518 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### 1. Activités
 
@@ -19623,7 +19130,6 @@ Les dépenses d'intervention, exécutées en titre 6, étaient prévues en titre
 <!-- /tableau -->
 
 <!-- p. 519 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage des politiques de l'écologie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 519 -->
 
 <!-- tableau id=p519-t145 pages=519 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -19638,7 +19144,6 @@ Les dépenses d'intervention, exécutées en titre 6, étaient prévues en titre
 <!-- /tableau -->
 
 <!-- p. 520 -->
-<!-- entete-page: 520 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -19685,7 +19190,6 @@ Compte tenu des redéploiements intervenus en gestion, le montant des crédits f
 <!-- /tableau -->
 
 <!-- p. 521 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage des politiques de l'écologie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 521 -->
 
 <!-- tableau id=p521-t164 pages=521 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -19720,7 +19224,6 @@ Quand à l’ENTPE, elle a consommé la totalité de ses emplois sous plafond.
 <!-- /tableau -->
 
 <!-- p. 522 -->
-<!-- entete-page: 522 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 OPÉRATEURS PLR 2020 -->
 
 ## OPÉRATEURS
 
@@ -19798,7 +19301,6 @@ Contrôleur budgétaire :  CBCM au MTE (contrôle budgétaire a posteriori)
 <!-- /tableau -->
 
 <!-- p. 523 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage des politiques de l'écologie du développement et de la OPÉRATEURS mobilité durables Programme n° 217 523 -->
 
 En LFI 2020, la SCSP s’est élevée à 27 223 k€, soit après mise en réserve, une dotation initiale de 26 764 k€, à laquelle s’est rajoutée en fin d’année 2020 une dotation supplémentaire exceptionnelle mobilisée par le programme de 450 k€ pour l’acquisition d’un logiciel budgétaire et comptable. La SCSP permet à l’ENPC de couvrir ses charges de personnel sous plafond d’emplois et ses charges d’exploitation (fonctionnement courant, entretien et maintenance).
 
@@ -19811,7 +19313,6 @@ Le programme 141 « Enseignement scolaire public du second degré » a opéré
 Plusieurs programmes (P112, P174, P190, P205) ont opéré des transferts pour un total de 24  K€ dans le cadre des séquences pédagogiques (groupe d’analyse d’action publique, mission professionnelle) du Mastère spécialisé « politiques et actions publiques pour le développement durable », formation de référence des ingénieurs des ponts, des eaux et des forêts.
 
 <!-- p. 524 -->
-<!-- entete-page: 524 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 OPÉRATEURS PLR 2020 -->
 
 D’autres programmes (P135, P144, P185) ont contribué à hauteur de faibles montants.
 
@@ -19863,7 +19364,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 L’École nationale des ponts et chaussées (ENPC) a disposé en 2020 d’un budget global de 47,41 M€ dont 57  % proviennent de la subvention pour charge de service public.
 
 <!-- p. 525 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage des politiques de l'écologie du développement et de la OPÉRATEURS mobilité durables Programme n° 217 525 -->
 
 Les autres ressources (43 %) sont principalement liées aux recettes des contrats de recherche et aux droits de scolarité, ainsi qu’à la taxe d’apprentissage.
 
@@ -19932,7 +19432,6 @@ L’ENPC clôture donc l’exercice 2020 avec un bénéfice de 470 K€.
 <!-- /tableau -->
 
 <!-- p. 526 -->
-<!-- entete-page: 526 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p526-t297 pages=526 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -19974,7 +19473,6 @@ L’ENPC clôture donc l’exercice 2020 avec un bénéfice de 470 K€.
 Le solde budgétaire est positif et est de 1 331 k€, du fait notamment d’une sous-exécution dans les dépenses d’investissement (effet crise sanitaire).
 
 <!-- p. 527 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage des politiques de l'écologie du développement et de la OPÉRATEURS mobilité durables Programme n° 217 527 -->
 
 <!-- tableau id=p527-t136 pages=527 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -20021,7 +19519,6 @@ Les ingénieurs et docteurs formés à l’ENTPE sont en capacité de répondre 
 Dans les domaines de sa compétence, l’école mène des actions de recherche à travers cinq laboratoires de recherche propres ou communs à d’autres organismes dans lesquels travaille une centaine de doctorants. Elle participe à la diffusion des connaissances et conduit des actions internationales.
 
 <!-- p. 528 -->
-<!-- entete-page: 528 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 OPÉRATEURS PLR 2020 -->
 
 ### Gouvernance et pilotage stratégique
 
@@ -20071,7 +19568,6 @@ En LFI 2020, la SCSP s’est élevée à 19 528 k€, soit après mise en rése
 Par ailleurs, le programme 723 « Opérations immobilières et entretien des bâtiments de l’État » a opéré vers l’ENTPE un transfert de 198 k€ au titre du financement de travaux sur les bâtiments permettant des économies d’énergie (opération dite à gain rapide – TIGRE – dans le cadre du Plan de relance).
 
 <!-- p. 529 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage des politiques de l'écologie du développement et de la OPÉRATEURS mobilité durables Programme n° 217 529 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -20123,7 +19619,6 @@ Malgré une baisse de la SCSP de 406 k€, on constate une hausse des autres res
 L’ENTPE clôture l’exercice 2020 avec un résultat positif de 1 048 k€, notamment compte-tenu d'une réalisation en dépenses inférieure à la prévision, du fait de sous-consommations résultant de la crise COVID en matières de dépenses de fonctionnement et de personnel.
 
 <!-- p. 530 -->
-<!-- entete-page: 530 Conduite et pilotage des politiques de l'écologie du développement et de la mobilité durables Programme n° 217 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p530-t144 pages=530 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -20188,7 +19683,6 @@ L’ENTPE clôture l’exercice 2020 avec un résultat positif de 1 048 k€, no
 <!-- /tableau -->
 
 <!-- p. 531 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage des politiques de l'écologie du développement et de la OPÉRATEURS mobilité durables Programme n° 217 531 -->
 
 <!-- tableau id=p531-t142 pages=531 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -20262,7 +19756,6 @@ Le schéma d’emplois 2020 a été réalisé à hauteur de -3 ETP, conformémen
 ## CHARGE DE LA DETTE DE SNCF RÉSEAU REPRISE PAR L'ÉTAT (CRÉDITS ÉVALUATIFS)
 
 <!-- p. 534 -->
-<!-- entete-page: 534 Charge de la dette de SNCF Réseau reprise par l'État (crédits évaluatifs) Programme n° 355 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -20279,7 +19772,6 @@ Les crédits du programme correspondent aux charges d'intérêt attachées à la
 Le responsable du programme est le directeur général du Trésor, auquel est rattachée l'Agence France Trésor (AFT), service à compétence nationale chargé de la gestion des emprunts et de la trésorerie de l’État. L'AFT assure la mise en paiement des échéances de la dette reprise de SNCF Réseau. Les crédits de ce programme sont évaluatifs, comme pour la charge sur la dette d’État, car une partie des emprunts est à taux variables ou indexée sur l’inflation. La charge budgétaire sur ces emprunts dépend de l’évolution des taux d’intérêt ou de l’inflation, sur laquelle l'État n'a pas de pouvoir de décision.
 
 <!-- p. 535 -->
-<!-- entete-page: PLR 2020 Charge de la dette de SNCF Réseau reprise par l'État (crédits évaluatifs) PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 355 535 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -20314,7 +19806,6 @@ Le responsable du programme est le directeur général du Trésor, auquel est ra
 <!-- /tableau -->
 
 <!-- p. 536 -->
-<!-- entete-page: 536 Charge de la dette de SNCF Réseau reprise par l'État (crédits évaluatifs) Programme n° 355 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -20355,7 +19846,6 @@ Le responsable du programme est le directeur général du Trésor, auquel est ra
 <!-- /tableau -->
 
 <!-- p. 537 -->
-<!-- entete-page: PLR 2020 Charge de la dette de SNCF Réseau reprise par l'État (crédits évaluatifs) PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 355 537 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -20377,7 +19867,6 @@ Le responsable du programme est le directeur général du Trésor, auquel est ra
 <!-- /tableau -->
 
 <!-- p. 538 -->
-<!-- entete-page: 538 Charge de la dette de SNCF Réseau reprise par l'État (crédits évaluatifs) Programme n° 355 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -20416,7 +19905,6 @@ Les crédits portés par ce programme visent à enregistrer la charge de la dett
 <!-- /tableau -->
 
 <!-- p. 539 -->
-<!-- entete-page: PLR 2020 Charge de la dette de SNCF Réseau reprise par l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 355 539 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -20453,7 +19941,6 @@ Les crédits portés par ce programme visent à enregistrer la charge de la dett
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 540 -->
-<!-- entete-page: 540 Charge de la dette de SNCF Réseau reprise par l'État (crédits évaluatifs) Programme n° 355 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -20496,7 +19983,6 @@ La structure à fin 2020 des engagements est présentée ci-après, par type d'e
 <!-- /tableau -->
 
 <!-- p. 541 -->
-<!-- entete-page: PLR 2020 Charge de la dette de SNCF Réseau reprise par l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 355 541 -->
 
 ### Ventilation par année d'échéance du principal de la dette de SNCF Réseau reprise par l'État
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2019
 
@@ -102,7 +101,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Médias livre et industries culturelles
 
@@ -116,7 +114,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Médias livre et industries culturelles Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2019 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -135,7 +132,6 @@ Dans le prolongement de l’appel à projets conduit avec succès en 2015 a ét�
 Présentes également sur tout le territoire, au plus près des populations, les radios associatives constituent, depuis la libéralisation des ondes au début des années quatre-vingt, un acteur irremplaçable du paysage médiatique français, qui là encore contribue de manière décisive à l’expression du pluralisme et à la cohésion sociale. Réformé en 2015 afin d’encourager encore plus efficacement les radios qui remplissent le plus activement la mission de communication sociale de proximité que le législateur leur a reconnue, le fonds de soutien à l’expression radiophonique locale (FSER) a vu ses moyens maintenus en 2019 à leur plus haut niveau historique atteint en LFI 2017, soit 30,75 M€, dans un contexte marqué par l’augmentation du nombre de radios éligibles autorisées à émettre par le Conseil supérieur de l’audiovisuel, et par la diminution des autres ressources dont elles bénéficient par ailleurs.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2019 BILAN DE LA PROGRAMMATION PLURIANNUELLE Médias livre et industries culturelles Mission 9 -->
 
 S’agissant du livre et de la lecture, la politique de l’État a pour objectif fondamental de soutenir le développement et la diversité de la création littéraire et de promouvoir la diffusion la plus large possible du livre et des pratiques de lecture. La régulation de l’économie du livre et les interventions en faveur du secteur ont ainsi pour ambition, dans un environnement évolutif, de préserver la diversité et la qualité de la création en maintenant les équilibres vertueux qui prévalent entre les différents acteurs de la filière, une attention renforcée étant portée au réseau des librairies indépendantes. Le développement de la lecture sur tout le territoire et en faveur de tous les publics, en particulier dans les territoires insuffisamment couverts, est également l’une des priorités du ministère de la culture, de même que l’adaptation de la Bibliothèque nationale de France (BnF) à un environnement en mutation et la valorisation du patrimoine des bibliothèques territoriales, qui constituent des enjeux de long terme. Enfin, l’accompagnement des projets de développement numérique, portés aussi bien par les acteurs de la création (éditeurs) et de la diffusion (libraires) que par les institutions patrimoniales, reste un des axes forts de la politique ministérielle en faveur du livre et de ses usages.
 
@@ -150,7 +146,6 @@ Enfin, en 2019, le ministère de la Culture a conforté le soutien en direction 
 Le programme 180 « Presse et Médias » regroupe depuis 2017 les crédits dédiés à l’Agence France Presse (action 1), les aides de l’État allouées à la presse écrite (action 2), et les crédits consacrés respectivement aux médias de proximité (action 5), au Fonds de soutien à l’expression radiophonique locale (action 6) et enfin à la Compagnie internationale de radio et télévision (action 7).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Médias livre et industries culturelles Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2019 -->
 
 En 2019, la montée en puissance des dispositifs issus des réformes récentes se poursuit et se confirme. C’est le cas notamment pour le fonds de soutien à l’émergence et à l’innovation dans la presse qui a poursuivi l’octroi de bourses à des publications et sites de presse émergents ainsi que le financement de programmes d’incubation dédiés aux médias émergents. L’année 2019 a également été marquée par le lancement du deuxième appel à projet pour les programmes de recherche et développement. Le Fonds stratégique pour le développement de la presse, dont les taux d’intervention ont été rehaussés en 2016, a connu depuis un regain d’attractivité. En 2019,   il continue d’être impacté par le transfert, acté en LFI, de 9 M€ vers l’aide à la distribution de la presse quotidienne nationale, c’est-à-dire vers la messagerie Presstalis, dont la situation économique a nécessité un soutien accru, décidé d’un commun accord avec les éditeurs membres des coopératives de Presstalis. Parallèlement, le secteur de la distribution de la presse vendue au numéro a été modernisé, dans la continuité des principes fondateurs posés par la loi Bichet (loi n° 2019-1063 du 18 octobre 2019 relative à la modernisation de la distribution de la presse). Le soutien aux diffuseurs de presse a également été intensifié, avec notamment la généralisation, en 2017, de l’exonération de contribution économique territoriale et la hausse de la dotation budgétaire de l’aide à leur modernisation.
 
@@ -171,7 +166,6 @@ Enfin, la troisième édition de la « Nuit de la lecture » organisée en janvi
 ### Le ministère de la culture a par ailleurs poursuivi son action en faveur des différents acteurs de la chaîne du livre, qui s’appuie à la fois sur des interventions directes, sur des mesures de régulation et sur des études intéressant le
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2019 BILAN DE LA PROGRAMMATION PLURIANNUELLE Médias livre et industries culturelles Mission 11 -->
 
 secteur du livre. L’action publique en faveur de l’économie du livre a été mobilisée autour des problématiques sociales et fiscales concernant les auteurs.
 
@@ -194,7 +188,6 @@ L’indicateur retraçant la diffusion de la presse cherche à évaluer l’impa
 La fréquentation des sites de presse en ligne tend, quant à elle, à se stabiliser, après plusieurs années de forte augmentation (au début des années 2010) liées à l’éclosion de ces nouveaux vecteurs d’information. Face à la multiplication des supports numériques, la lecture de la presse en ligne est désormais comptabilisée non seulement sur les supports fixes (ordinateurs), mais aussi sur les supports mobiles (téléphones portables, tablettes). En 2019, la fréquentation des sites d’actualité repart à la hausse par rapport à 2018, mais il est encore trop tôt pour se prononcer sur les déterminants de cette tendance.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Médias livre et industries culturelles Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2019 -->
 
 S’agissant du livre et de la lecture, la stratégie de l’État poursuit deux objectifs essentiels : favoriser l’accès du public aux bibliothèques d’une part, et le développement de la lecture ainsi que le soutien à la création et à la diffusion du livre d’autre part. Traduisant le soutien à la lecture publique, l’indicateur retraçant la fréquentation des bibliothèques mesure la fréquentation physique des deux grandes bibliothèques nationales (BnF et Bpi) et celle des bibliothèques municipales.
 
@@ -234,7 +227,6 @@ S’agissant enfin des bibliothèques publiques, elles affichent une performance
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2019 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Médias livre et industries culturelles Mission 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -268,7 +260,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Médias livre et industries culturelles Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2019 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -296,7 +287,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2019 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Médias livre et industries culturelles Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -334,7 +324,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PROGRAMME 180 -->
 
 # Presse et médias
 
@@ -350,7 +339,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Presse et médias Programme n° 180 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -377,7 +365,6 @@ En 2019, dans la continuité des actions menées en 2018, une attention particul
 Créé en 2016, le fonds de soutien à l’émergence et à l’innovation dans la presse (FSEIP) est désormais déployé dans ses trois composantes : les bourses d’émergence accordées à des publications ou des services de presse en ligne en phase de conception ou ayant récemment démarré leur activité ; le soutien à des programmes d’incubation dédiés aux médias émergents et aux fournisseurs de solutions (techniques, graphiques, éditoriales, commerciales, etc.) ; enfin l’attribution d’aides à des programmes de recherche et de développement, devant profiter à l’ensemble du secteur de la presse.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2019 BILAN STRATÉGIQUE Presse et médias Programme n° 180 19 -->
 
 La réforme du fonds stratégique pour le développement de la presse (FSDP), menée en 2016, avait permis de renforcer la place de l'innovation dans les critères de sélection des projets. Cette réforme avait également permis de rehausser les taux de subvention, notamment pour les PME de moins de 25 personnes, pour les titres fragiles bénéficiant des aides au pluralisme et pour les médias émergents. Ces derniers bénéficient depuis d’un taux super-bonifié porté à 70 % de leurs dépenses éligibles. Pour ces médias émergents, de nouvelles dépenses sont également éligibles, y compris en matière de conception éditoriale, pour une durée toutefois limitée dans le temps. Par ailleurs, les aides du FSDP ont été maintenues pour les services de presse en ligne qui développent l’information professionnelle ou qui favorisent l’accès au savoir et à la formation, la diffusion de la pensée, le débat d’idées, la culture générale et la recherche scientifique. Dans le cadre du protocole d’accord relatif au sauvetage de Presstalis, les crédits du FSDP ont été diminués de 9 M€ en 2019, conformément à l’accord multipartite conclu avec les coopératives des éditeurs de la presse quotidienne nationale et des magazines distribués par Presstalis (v. supra).
 
@@ -396,7 +383,6 @@ Pour soutenir le réseau des diffuseurs de presse indépendants, la loi de finan
 Après une expérimentation réussie en 2015, un fonds pérenne de soutien aux médias d’information sociale de proximité a été créé par le décret n° 2016-511 du 26 avril 2016. En 2019, 130 médias couvrant en priorité des quartiers prioritaires de la politique de la ville et des zones de revitalisation rurale ont ainsi bénéficié d’un soutien de l’État. Ce fonds poursuit la double finalité de soutenir la diversité médiatique et d'en assurer la diffusion auprès des citoyens sur l’ensemble du territoire.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Presse et médias Programme n° 180 BILAN STRATÉGIQUE PLR 2019 -->
 
 En matière fiscale, la loi de finances pour 2018 a prorogé jusqu’en 2021 les dispositions de l’article 199 terdecies 0-C du code général des impôts qui octroient une réduction d’impôt aux particuliers qui souscrivent au capital d’entreprises de presse ainsi qu’à des sociétés dont l’objet exclusif est la prise de participation au capital d’entreprises de presse, à l’instar des "sociétés des lecteurs". Cette prorogation a été assortie d’une clarification des règles relatives aux taux de réduction applicables. Désormais, si un particulier investit dans une société qui a pour objet statutaire exclusif de détenir des parts d’une entreprise ayant le statut d’entreprise solidaire de presse d’information, la réduction d’impôt s’élève à 50 % du montant des souscriptions, contre 30 % précédemment.
 
@@ -429,7 +415,6 @@ Enfin, le programme 180 « Presse et médias » porte, depuis 2017, les crédits
 ### INDICATEUR 4.1 Part des subventions sélectives au sein du Fonds de soutien à l'expression radiophonique
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Presse et médias Programme n° 180 21 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -477,7 +462,6 @@ L’AFP enregistre des opérations dans 90 devises différentes environ, chaque 
 Source des données  : AFP.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Presse et médias Programme n° 180 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -498,7 +482,6 @@ Ce taux recouvre un taux de croissance de +5,3 % des charges de personnel, prin
 Les autres charges d’exploitation seraient maîtrisées, et diminueraient de -0,5 %.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Presse et médias Programme n° 180 23 -->
 
 ### OBJECTIF 2
 
@@ -534,7 +517,6 @@ Le premier indicateur (2.1.1) mesure l’évolution de la diffusion de la presse
 Le sous-indicateur 2.1.2 quantifie l’évolution du nombre de visites des sites d’actualité ou d’information généraliste, au moment où le développement de la presse sur ce support prend de plus en plus d’importance dans le secteur. Une progression croissante de la fréquentation des services de presse en ligne est observée. Par ailleurs, devant la multiplication des supports numériques, la lecture de la presse en ligne est maintenant comptabilisée non seulement sur les sites web fixes (ordinateurs), comme c’était le cas dans les précédents documents budgétaires, mais aussi (depuis le PAP 2017) sur les sites web mobiles (téléphones portables), les applications pour mobiles et celles pour tablettes. Selon ce périmètre plus extensif, le nombre total de visites des sites d’actualité et d’information généraliste, sur tous les supports numériques, a ainsi connu une augmentation de 9,3 % entre 2016 et 2017, liée en partie au contexte des échéances électorales, une quasi stabilité (très légère baisse de 0,4 %) entre 2017 et 2018 et à nouveau une augmentation de 3,7 % entre 2018 et 2019, liée en partie au contexte des élections européennes. Les fortes augmentations mesurées au début des années 2010 étaient liées à l’émergence de ces supports d’information. La progression annuelle devrait se stabiliser dans les années à venir. Plusieurs raisons peuvent notamment l’expliquer : l’absence d’innovation technologique majeure récente et le manque relatif de formules d’abonnement véritablement attractives, les répercussions de la crise économique et le déplacement vers des supports diversifiés.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Presse et médias Programme n° 180 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### OBJECTIF 3
 
@@ -579,7 +561,6 @@ S’agissant des aides à l’investissement attribuées dans le cadre du fonds 
 Le deuxième indicateur (3.2) mesure la part que représentent les aides attribuées aux titres d’information politique et générale au sein des aides à la presse écrite. Les aides directes sont, conformément à leur ambition, bien plus ciblées sur la presse d’information politique et générale que les aides indirectes.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Presse et médias Programme n° 180 25 -->
 
 En 2019, 99 % des aides directes ont profité aux titres d’information politique et générale, ce qui correspond entièrement à l’objectif fixé pour 2020. Cette proportion est la même qu’en 2018 et s’explique, premièrement, par un volume global d’intervention du fonds stratégique pour le développement de la presse moins important du fait de la compensation versée à Presstalis et, deuxièmement, par un ciblage renforcé vers l’IPG au sein de ce même volume.
 
@@ -618,7 +599,6 @@ L’objectif « Soutenir les efforts des radios associatives dans leurs missions
 L’indicateur 4.1 « Part des subventions sélectives à l’expression radiophonique locale » rattaché à cet objectif vise à mesurer l’impact de la subvention sélective au regard de la réforme de 2015. Le sous-indicateur retenu correspond au montant total de subventions sélectives rapporté au budget annuel du FSER.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Presse et médias Programme n° 180 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 La part du budget du FSER consacrée aux subventions sélectives traduit le caractère incitatif du dispositif, étant souligné que cette part doit rester limitée, sauf à remettre en cause le principe de soutien automatique destiné aux radios. En 2019, le montant ainsi distribué en subvention sélective a été de 6,3 M€, contre 6,4 M€ en 2018.
 
@@ -637,7 +617,6 @@ Cet indicateur traduit la volonté d’inciter les radios bénéficiaires de l�
 Depuis plusieurs années, la part moyenne des ressources propres des radios associatives tend à se stabiliser autour de 60 % : les documents budgétaires fournis par les radios traduisent en effet leurs difficultés à diversifier davantage leurs sources de financement et reflètent en outre une tendance à la diminution de certaines ressources, notamment les subventions publiques autres que celles provenant du FSER.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Presse et médias Programme n° 180 27 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -688,7 +667,6 @@ Depuis plusieurs années, la part moyenne des ressources propres des radios asso
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Presse et médias Programme n° 180 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -731,7 +709,6 @@ Depuis plusieurs années, la part moyenne des ressources propres des radios asso
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Presse et médias Programme n° 180 29 -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
@@ -775,7 +752,6 @@ Depuis plusieurs années, la part moyenne des ressources propres des radios asso
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Presse et médias Programme n° 180 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 <!-- tableau id=p030-t136 pages=30 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -786,7 +762,6 @@ Depuis plusieurs années, la part moyenne des ressources propres des radios asso
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Presse et médias Programme n° 180 31 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -816,7 +791,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Presse et médias Programme n° 180 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 <!-- tableau id=p032-t149 pages=32 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
@@ -840,7 +814,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Presse et médias Programme n° 180 33 -->
 
 <!-- tableau id=p033-t177 pages=33 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
@@ -854,7 +827,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Presse et médias Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -897,7 +869,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 Les crédits inscrits dans le projet de loi de finances pour 2019 pour le programme «  Presse et médias » s’établissaient à 280 951 939 € en AE et en CP. L’écart avec les crédits ouverts en loi de finances initiale (284  047 363 € en AE et 280 047 363 € en CP) s’explique par un abondement de 4 000 000 € en AE et une minoration de 904 576 € en AE et en CP, résultant de deux amendements gouvernementaux.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Presse et médias Programme n° 180 35 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -937,7 +908,6 @@ Une levée partielle de la réserve de précaution a été accordée le 19 novem
 Seul un montant de 1 270 302 € en AE et en CP est resté bloqué au programme et a fait l’objet d’une annulation en loi de finances rectificative (LFR n° 2019-1270 du 2 décembre 2019).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Presse et médias Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p036-t157 pages=36 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -971,7 +941,6 @@ Seul un montant de 1 270 302 € en AE et en CP est resté bloqué au program
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Presse et médias Programme n° 180 37 -->
 
 S’agissant des engagements 2019 et antérieurs non couverts par des paiements au 31/12/2019, le montant de 42 963 004 € s’explique comme suit :
 
@@ -1014,7 +983,6 @@ Le montant estimé des CP 2020 sur engagements non couverts par des paiements a
 - le fonds de soutien à l’émergence et l’innovation dans la presse.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Presse et médias Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1054,7 +1022,6 @@ Le cadre des relations entre l’État et l’AFP défini par le contrat d’obj
 Le montant versé correspond au coût de la prestation achetée par l’État à l’Agence, soit la fourniture en continu de fils d’information pour l’ensemble de l’administration centrale de l’État (tous ministères confondus) et de ses services déconcentrés. L’identification des besoins de l’État a fait l’objet d’un travail dans chaque ministère, service par service. La tarification appliquée à ces besoins est identique à celle appliquée par l’Agence à ses autres clients mais un rabais commercial a été appliqué compte tenu de l’importance du contrat pour l’Agence. La convention d’abonnement a été prorogée par tacite reconduction pour une période de 5 ans à compter du 31 décembre 2018.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Presse et médias Programme n° 180 39 -->
 
 <!-- tableau id=p039-t136 pages=39 -->
 - **Titre** : DÉPENSES D'INTERVENTION
@@ -1082,7 +1049,6 @@ La compensation des MIG par l’État était définie dans le COM 2014-2018. Si
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Presse et médias Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p040-t145 pages=40 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1128,7 +1094,6 @@ Les consommations recensées sous la catégorie « transferts aux autres collec
 Les dépenses recensées sous la catégorie « transferts aux entreprises » correspondent aux autres aides à la presse, à l’exception des avances remboursables gérées par le FSDP.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Presse et médias Programme n° 180 41 -->
 
 ### Sous-action n° 1 : Aides à la diffusion
 
@@ -1163,7 +1128,6 @@ Le dispositif d’aide ainsi réformé reste divisé en deux sections.
 La première section soutient les éditeurs de presse pour le portage de leur propre titre, en fonction du taux de progression du nombre d’abonnés portés entre les années N-4 et N-1. Le taux de portage est calculé en divisant le nombre total d’exemplaires individuels portés par le nombre total d’exemplaires individuels portés et postés, pour l’année considérée. Pour chaque titre, une aide à l’exemplaire porté est déterminée en multipliant la progression du taux de portage exprimée en points de pourcentage par un coefficient fixé annuellement par arrêté du ministre chargé de la communication et du ministre chargé du budget. Pour 2019, afin de répartir l’ensemble de l’enveloppe budgétaire, ce coefficient a été fixé à 0,016 € (comme en 2018). L’aide à l’exemplaire est plafonnée par un montant également fixé par arrêté. Le plafond en 2019 a été maintenu à 0,13 € (comme en 2018), afin de répartir la totalité des crédits disponibles. L’aide de la première section est ensuite déterminée en multipliant l’aide à l’exemplaire porté par le nombre total d’exemplaires portés l’année précédant celle de la demande d’aide.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Presse et médias Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Une bonification est calculée pour les quotidiens ayant bénéficié de l’aide aux publications nationales d’information politique et générale à faibles ressources publicitaires ou de l’aide aux quotidiens régionaux, départementaux et locaux d’information politique et générale à faibles ressources de petites annonces. Cette bonification est attribuée chaque année en multipliant le nombre total d’exemplaires individuels portés l’année précédente par un coefficient de 0,17 €.
 
@@ -1196,7 +1160,6 @@ Le montant total de la dotation pour financer le fonds d’aide au portage de la
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Presse et médias Programme n° 180 43 -->
 
 - Sous-action n° 1-4 : Exonération des charges patronales pour les vendeurs-colporteurs et porteurs de presse
 
@@ -1233,7 +1196,6 @@ L’aide attribuée au titre de la troisième section bénéficie à des quotidi
 En 2019, les trois principaux bénéficiaires de ce dispositif ont perçu 9 134 859 €, soit 89 % de l’aide destinée aux quotidiens (contre 88,8 % en 2018).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Presse et médias Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p044-t114 pages=44 -->
 |  | Nombre de bénéficiaires | Aide versée au titre de 2019 | Montant moyen de l’aide 2019 |
@@ -1287,7 +1249,6 @@ L’aide aux quotidiens locaux d’information politique et générale à faible
 Les règles régissant le fonds sont fixées par le décret n° 89-528 du 28 juillet 1989 modifié. Le fonds est divisé en deux sections. La répartition des crédits entre les deux sections est effectuée par le directeur général des médias et des industries culturelles.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Presse et médias Programme n° 180 45 -->
 
 L’aide attribuée au titre de la première section du fonds bénéficie aux quotidiens locaux répondant à certaines conditions relatives au prix de vente, à la diffusion et au tirage moyens ainsi qu’au pourcentage de recettes de petites annonces dans leurs recettes publicitaires totales (moins de 5 %).
 
@@ -1318,7 +1279,6 @@ La deuxième section est réservée aux hebdomadaires qui, ayant satisfait aux c
 La troisième section s’adresse aux publications éligibles autres que les hebdomadaires. Elle a été créée par le décret n° 2016-1161 du 26 août 2016. Elle est destinée à favoriser la diffusion des publications respectant, comme la première section, un certain nombre de conditions (principalement en matière de contenu et de nombre de parutions). L’aide attribuée à chaque titre est calculée en multipliant le montant unitaire de subvention (0,14 € en 2019) par le nombre d’exemplaires effectivement vendus au cours de l’année précédant l’année d’attribution de l’aide. La diffusion totale prise en compte ne peut toutefois être inférieure à 20 000 exemplaires ni supérieure à 200 000 exemplaires.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Presse et médias Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Le décret n° 2016-1161 du 26 août 2016 a en outre plafonné cette aide à 25 % du total des crédits de ce dispositif pour un seul groupe de presse. Ce décret a également prorogé le fonds jusqu’au 31 décembre 2018. Afin de pouvoir attribuer les aides au titre du fonds en 2019, il a été nécessaire de renouveler sa base juridique par une modification du décret de 2004. Le décret modificatif n° 2019-1291 du 4 décembre 2019 est donc venu proroger le fonds jusqu’en 2022.
 
@@ -1350,7 +1310,6 @@ Les crédits ouverts en LFI 2019 pour cette aide étaient de 300 000 €. En 
 Le montant de l’aide en 2019 s’est cependant élevé à 219 141 €, dont 114 084 € pour la PQN et 105 057 € pour la PQR-PQD ; aucun besoin de financement n’a été constaté suite aux excédents de trésorerie résultant de la gestion des années précédentes (avec notamment un surcoût moindre qu’escompté après impact réel des réformes des retraites successives).
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Presse et médias Programme n° 180 47 -->
 
 Depuis 2006, 436 salariés de la PQN et 1 354 salariés de la presse quotidienne en régions (PQR et PQD) ont adhéré au dispositif. L’entrée dans le dispositif est close depuis le 31 décembre 2011. Compte tenu des départs à la retraite, le nombre de bénéficiaires décroît massivement à partir de l’année 2013, même si les conditions d’âge ont été modifiées en application de la loi n° 2010-1330 du 9 novembre 2010 portant réforme des retraites et de la loi n° 2011-1906 du 21 décembre 2011 de financement de la sécurité sociale pour 2012, puis à nouveau par le décret n° 2012-847 du 2 juillet 2012 relatif à l’âge d’ouverture du droit à pension de vieillesse. Le nombre de bénéficiaires en 2019 s’est élevé à 6 (13 en 2018, 15 en 2017, 56 en 2016, 106 en 2015) pour la presse quotidienne nationale et à 8 (20 en 2018, 47 en 2017, 96 en 2016, 232 en 2015) pour la presse quotidienne en régions.
 
@@ -1383,7 +1342,6 @@ Au total, sur ce dispositif, un montant de 27 850 000 € a été versé en 2
 Instituée par l’article 134 de la loi de finances rectificative pour 2004, l’aide à la modernisation des diffuseurs de presse est une subvention directe à l’investissement, accordée sous certaines conditions aux diffuseurs qui souhaitent informatiser leur point de vente ou moderniser leur mobilier. Ce dispositif a pour objet d’accompagner le réseau des diffuseurs dans l’effort de modernisation qu’ils doivent accomplir pour améliorer leur performance commerciale, dont dépend directement la diffusion de la presse vendue au numéro.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Presse et médias Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Le taux de la subvention représente 40 % du montant total hors taxes des dépenses prises en compte (80 % pour les exploitants de kiosque à journaux), avec un plafond fixé respectivement à 5 600 € pour les projets de modernisation de l’espace de vente et à 4 500 € pour les projets de modernisation informatique.
 
@@ -1412,7 +1370,6 @@ Pour chaque projet individuel, la subvention peut représenter jusqu’à 40 % 
 Les décisions d’attribution de subvention excédant 75 000 € sont prises après avis d’un comité d’orientation.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Presse et médias Programme n° 180 49 -->
 
 En 2019, comme en 2018, pour faire face aux difficultés de l’entreprise de messagerie Presstalis, 9 M€ ont été transférés du FSDP à l’aide à la modernisation de la distribution de la presse quotidienne nationale (ensuite reversée à la messagerie Presstalis). En contrepartie, les éditeurs membres des coopératives des quotidiens et des magazines se sont engagés à ne pas déposer de dossiers au FSDP, durant quatre ans.
 
@@ -1463,7 +1420,6 @@ Compte tenu des délais d’instruction des dossiers, les engagements et paiemen
 Il doit enfin être relevé que des écritures comptables correspondant à des retraits d’engagement d’années antérieures ont été opérées sur le dispositif, bloquant ainsi 1 423 664 € d’AE.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Presse et médias Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 - Sous-action n° 3-5 : Fonds de soutien à l’émergence et l’innovation dans la presse
 
@@ -1503,7 +1459,6 @@ Les dossiers de bourses d’émergence seront examinés au deuxième semestre 20
 Pour les « Prêts et avances », il s’agit des avances remboursables du fonds stratégique pour le développement de la presse, ainsi que des anciens fonds dont il a pris la suite. La consommation négative affichée en AE provient des écritures comptables de régularisation prises en compte dans le calcul du montant (en 2019, le montant des engagements juridiques s’élève à 0 €, celui des mouvements d’AE sur engagements juridiques d’années antérieures à - 64 565 €, soit un solde du même montant).
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Presse et médias Programme n° 180 51 -->
 
 Tableau récapitulatif des aides à la presse demandé par la Cour des Comptes dans ses recommandations dans le cadre de la NEB MLIC. Seules les données certaines sont indiquées. Les dispositifs sociaux ainsi que le déficit résiduel supporté par La Poste sur son compte presse qui contribuent également au soutien du secteur sont mentionnés mais non chiffrés ici.
 
@@ -1554,7 +1509,6 @@ Tableau récapitulatif des aides à la presse demandé par la Cour des Comptes d
 Les médias de proximité, citoyens et participatifs, contribuent à la vigueur du débat démocratique en donnant la parole aux habitants des territoires, urbains et ruraux, et en favorisant son partage dans l’espace public. Dynamiques mais précaires, souvent nouveaux et de petite taille, ces magazines, webradios, webtélés, webzines, etc. agissent notamment à destination des jeunes dans les quartiers prioritaires de la politique de la ville, ou encore dans les zones rurales à revitaliser. Ils apportent ainsi une contribution essentielle au lien social sur les territoires, et participent en outre à la valorisation et au changement d’image de ces territoires. Enfin, ils permettent à un large public de se familiariser avec la pratique journalistique, participant ainsi de l’objectif d’éducation aux médias.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Presse et médias Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Les pouvoirs publics ont décidé d’engager une politique volontariste et durable en faveur des médias de proximité qui œuvrent sur les territoires et n’étaient pas couverts jusqu’alors par les dispositifs de soutien existants, à destination de la presse en particulier. Un fonds pérenne, intitulé Fonds de soutien aux médias d’information sociale de proximité (FSMISP), a ainsi été créé à cette fin par le décret n° 2016-511 du 26 avril 2016. À partir de la LFI 2017, le dispositif a été rattaché au programme 180 « Presse et médias ».
 
@@ -1584,7 +1538,6 @@ Depuis sa création, en 1982, le FSER a permis le développement puis la consoli
 Ainsi, au 31 décembre 2018 (date des dernières données validées par le CSA), on comptait, en France métropolitaine : d’une part, 564 radios associatives non commerciales de catégorie A autorisées à titre permanent sur 1 119,5 fréquences; d’autre part, 142 radios associatives dans les départements et collectivités d’outre-mer détenant 289 fréquences (soit en tout 67 % des radios privées et 23 % des fréquences) (source : Conseil supérieur de l’audiovisuel).
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Presse et médias Programme n° 180 53 -->
 
 L’aide aux radios associatives, prévue à l’article 80 de la loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication, est attribuée par le ministre de la culture et versée dans le cadre du FSER. Cette aide publique est attribuée aux radios locales associatives accomplissant une mission de communication sociale de proximité, lorsque leurs ressources publicitaires sont inférieures à 20 % de leur chiffre d’affaires total. Chaque année, près de 700 radios associatives (681 en 2019) bénéficient de l’aide du FSER.
 
@@ -1621,7 +1574,6 @@ Par ailleurs, les crédits de fonctionnement du FSER peuvent couvrir des frais d
 En 2019, 97 % des radios associatives autorisées ayant sollicité l’aide du FSER ont effectivement bénéficié des subventions du FSER.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Presse et médias Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Au titre de l’année 2019, en application des arrêtés de barèmes du 8 août 2018, le montant des subventions attribuées aux radios locales associatives s’est élevé à   30 579 969 € et se décompose comme suit :
 
@@ -1667,7 +1619,6 @@ La CIRT a bénéficié d’une dotation publique stable d’un montant de 1 666 
 Les charges prévisionnelles de la CIRT se sont élevées, pour cette année, à 1 620 530 € et correspondent essentiellement aux rémunérations des journalistes francophones mis à la disposition de la radio franco-marocaine Médi1.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Presse et médias Programme n° 180 55 -->
 
 ### résultat
 
@@ -1676,7 +1627,6 @@ Pour cet exercice, l’activité de la société a pu se poursuivre jusqu’à f
 Selon les dernières estimations, (les comptes 2019 n’étant pas encore disponibles), le versement de la subvention d’exploitation a permis à la société d’atteindre l’équilibre. Au 31 décembre 2019, la société constatait un solde de trésorerie positif de 45 k€.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Presse et médias Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -1694,7 +1644,6 @@ Selon les dernières estimations, (les comptes 2019 n’étant pas encore dispon
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PROGRAMME 334 -->
 
 # Livre et industries culturelles
 
@@ -1711,7 +1660,6 @@ Selon les dernières estimations, (les comptes 2019 n’étant pas encore dispon
 <!-- /sommaire -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Livre et industries culturelles Programme n° 334 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1738,7 +1686,6 @@ Tout d’abord, les problématiques sociales et fiscales concernant les auteurs 
 Le comité de pilotage interministériel pour le développement d’une édition numérique nativement accessible a établi en 2018 un plan stratégique, décliné en plusieurs axes d’actions qui sont aujourd’hui mises en œuvre pour améliorer l’accès des personnes en situation de handicap à l’offre éditoriale, ceci dans la perspective de l’entrée en vigueur des exigences de la directive « Acte européen d’accessibilité » en 2025. Ce comité réunit, outre l’ensemble des administrations et établissements publics concernés, les organisations représentant les personnes handicapées ainsi que celles représentant les différents acteurs concernés de la chaîne du livre (éditeurs, libraires, bibliothécaires).
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2019 BILAN STRATÉGIQUE Livre et industries culturelles Programme n° 334 59 -->
 
 Le contexte européen a été marqué par l’adoption le 17 avril 2019 de la directive sur le droit d’auteur dans le marché unique numérique (le secteur du livre étant particulièrement concerné par les dispositions relatives aux exceptions, ainsi que par celles ayant trait à la gestion collective) dont les travaux de transposition, déjà entamés, doivent aboutir avant juin 2021.
 
@@ -1759,7 +1706,6 @@ Pour sa troisième édition en janvier 2019, la « Nuit de la lecture » dans 
 En matière de soutien aux industries culturelles, l’année 2019 a permis la consolidation des éditions régionales et internationales du forum « Entreprendre dans la culture » : l’événement s’est ainsi exporté à Mannheim en Allemagne, à Dakar au Sénégal, et à Montréal au Canada. Cette manifestation de promotion et de valorisation de l’entrepreneuriat culturel permet ainsi d’apporter des informations concrètes aux professionnels de la culture, ainsi qu’aux étudiants qui souhaiteraient entreprendre dans le secteur culturel, afin de les accompagner dans leur professionnalisation et le développement de leur structure. Le succès de la seconde édition de l’appel à projets dédié aux structures proposant des dispositifs d’accompagnement aux jeunes entreprises du champ culturel, et qui a distingué une trentaine d’entreprises réparties sur tout le territoire national, témoigne également du dynamisme de l’entrepreneuriat culturel dans notre pays.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Livre et industries culturelles Programme n° 334 BILAN STRATÉGIQUE PLR 2019 -->
 
 L’année 2019 aura également été marquée par le lancement au mois de novembre des États généraux des industries culturelles et créatives, en lien avec le ministère de l’Europe et des affaires étrangères et le ministère de l’Économie et des finances. Cette démarche vise à préparer l’installation en 2020 d’un Comité stratégique de filière, préalable à l’élaboration d’un contrat de filière.
 
@@ -1774,7 +1720,6 @@ Enfin, la prorogation de l’aide à l’emploi dans l’édition phonographique
 Sur le plan de la structuration de la filière musicale, la mission de préfiguration du Centre national de la Musique confiée par le Premier ministre aux députés Émilie Cariou et Pascal Bois a rendu son rapport en janvier 2019. Ces travaux se sont concrétisés par l’adoption de la loi du 30 octobre 2019 relative à la création du Centre national de la musique (CNM), nouvel organisme créé au 1er janvier 2020, sous la forme d’un établissement public à caractère industriel et commercial. L’objectif de ce centre est de rassembler la filière musicale et de mieux répondre aux enjeux de diversité culturelle, de soutien économique, de développement international et d’action territoriale, dans une logique d’intérêt général. Il est destiné à regrouper, sur la base du volontariat, outre le Centre national de la Chanson, des Variétés et du Jazz (CNV) auquel il se substitue, les organismes d’intérêts général de la filière de statut associatif (FCM - Fonds pour la création musicale, Burex - Bureau export de la musique française, IRMA - Centre d’information et de ressources pour les musiques actuelles, CALIF - Club action des labels et disquaires indépendants français), ainsi que les dispositifs d’aides et leviers d’actions afférents. Parallèlement aux travaux législatifs, l’année 2019 aura permis la constitution d’un comité opérationnel regroupant auprès du ministère de la culture les représentants de ces différentes structures, afin de définir la gouvernance et l’organisation administrative du CNM, et pour élaborer ses modalités de fonctionnement sur les plans juridiques, budgétaires, sociaux, informatiques et immobiliers. Ces travaux ont vocation à se poursuivre au premier semestre 2020, à l’issue duquel les organismes associatifs devraient prononcer leur dissolution, afin de parvenir à la mise en place opérationnelle complète de l’établissement.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2019 BILAN STRATÉGIQUE Livre et industries culturelles Programme n° 334 61 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -1791,7 +1736,6 @@ Sur le plan de la structuration de la filière musicale, la mission de préfigur
 ### INDICATEUR 2.2 Part de marché des librairies indépendantes
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Livre et industries culturelles Programme n° 334 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1840,7 +1784,6 @@ Le périmètre du 1er sous-indicateur a été modifié dans le cadre du PAP 2015
 Sources des données : système d’information de la BnF
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Livre et industries culturelles Programme n° 334 63 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1861,7 +1804,6 @@ De manière générale, la tendance de fond en matière de fréquentation des bi
 À fin 2019, le nombre total de monographies accessibles directement et en texte intégral dans Gallica et Gallica intramuros s’élève à 537 463 titres, pour 609 755 volumes différents (monographies en plusieurs volumes). Ce total inclut à la fois les monographies numérisées issues des fonds de la BnF et celles de bibliothèques partenaires. Le nombre de nouvelles monographies a progressé par rapport à l’année précédente. Par ailleurs, l’établissement a mis en place une chaîne interne d’océrisation (technique de econnaissance optique de caractère), qui a permis de traiter, en 2019, 13 millions de pages.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Livre et industries culturelles Programme n° 334 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### OBJECTIF 2
 
@@ -1909,7 +1851,6 @@ Sources des données : Enquête Kantar TNS – Sofres réalisée auprès d’un 
 La diversité, la vitalité et la plus large diffusion possible de la création constituent les principales finalités de la politique culturelle de l’économie du livre. A ce titre, l’indicateur 2.1 relatif au renouvellement de la création éditoriale permet de recenser la population nouvellement bénéficiaire d’aides à la création (premier sous-indicateur) et de refléter le dynamisme de la création auquel les politiques publiques peuvent contribuer indirectement à travers le contexte réglementaire (second sous-indicateur). Par ailleurs, il importe de souligner le rôle de la librairie indépendante dans la viabilité économique des projets éditoriaux. Une surveillance de sa part de marché (indicateur 2.2) est nécessaire au pilotage des politiques publiques du secteur, même si une diminution tendancielle semble inéluctable, compte tenu des pratiques d’achat et du développent du numérique.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Livre et industries culturelles Programme n° 334 65 -->
 
 #### 1. Renouvellement de la création éditoriale (indicateur 2.1)
 
@@ -1936,7 +1877,6 @@ Il convient cependant de souligner que l’apparente stabilité des ventes en li
 La bonne résistance des librairies en 2019, comme les bonnes performances des grandes surfaces spécialisées et des ventes en ligne hors clubs, auxquelles s’ajoutent les incertitudes liées à la crise du coronavirus, conduisent à ne pas réviser la cible 2020.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Livre et industries culturelles Programme n° 334 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1975,7 +1915,6 @@ La bonne résistance des librairies en 2019, comme les bonnes performances des g
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Livre et industries culturelles Programme n° 334 67 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2006,7 +1945,6 @@ La bonne résistance des librairies en 2019, comme les bonnes performances des g
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Livre et industries culturelles Programme n° 334 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
@@ -2042,7 +1980,6 @@ La bonne résistance des librairies en 2019, comme les bonnes performances des g
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Livre et industries culturelles Programme n° 334 69 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2082,7 +2019,6 @@ La bonne résistance des librairies en 2019, comme les bonnes performances des g
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Livre et industries culturelles Programme n° 334 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -2113,7 +2049,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 71 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2154,7 +2089,6 @@ Les crédits inscrits dans la loi de finances initiale pour 2019 pour le program
 Au cours de l’année, le solde des mouvements réglementaires et législatifs a diminué le montant des crédits ouverts de 3 073 502 € en AE et de 2 990 324 € en CP.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Ces mouvements se décomposent comme suit :
 
@@ -2192,7 +2126,6 @@ Une levée partielle de la réserve de précaution a été accordée le 19 novem
 Le solde a fait l’objet d’une annulation dans le cadre de la loi de finances rectificative (LFR n°  2019-1270 du 2 décembre 2019), pour un montant de 4 936 224 € en AE et 5 007 931 € en CP.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 73 -->
 
 <!-- tableau id=p073-t157 pages=73 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2226,7 +2159,6 @@ Le solde a fait l’objet d’une annulation dans le cadre de la loi de finances
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Le montant des engagements non couverts par des paiements au 31/12/2018, soit 45 663 187 €, se décompose comme suit :
 
@@ -2267,7 +2199,6 @@ Le montant prévisionnel des CP 2020 sur engagements non couverts au 31/12/2019,
 - 1 346 336 € au titre des autres restes à payer.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 75 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2316,7 +2247,6 @@ Le montant prévisionnel des CP 2020 sur engagements non couverts au 31/12/2019,
 Ces crédits sont intégrés au sein des sous-actions 3 « Développement de la lecture et des collections » et 4 « Édition, librairie et professions du livre ».
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Les dépenses de fonctionnement exécutées en 2019 correspondent principalement aux dépenses liées au droit de prêt en bibliothèque (9 410 000 €). Le droit de prêt en bibliothèque constitue l’un des principaux dispositifs de l’action en faveur de l’économie du livre. La loi du 18 juin 2003 relative à la rémunération au titre du prêt en bibliothèque et renforçant la protection sociale des auteurs a mis en place une rémunération des auteurs et des éditeurs pour le prêt de leurs livres en bibliothèque. Cette rémunération est financée par l’État, sur la base d’un forfait par lecteur inscrit, et par les bibliothèques de prêt, sous la forme d’un versement de 6 % du prix des livres achetés par ces dernières. Ce dispositif permet également le financement d’un régime de retraite complémentaire au profit des écrivains et traducteurs, ainsi qu’aux illustrateurs de livres depuis le 1er janvier 2010 (art. 45 de la loi du 12 mai 2009).
 
@@ -2362,7 +2292,6 @@ Les crédits dédiés à la subvention pour charges de service public attribuée
 Les crédits dédiés à la subvention pour charges de service public attribuée au Centre national du livre (Cnl) sont intégrés à la sous-action 4 « Édition, librairies et professions du livre » de l’action 1 du programme. L’écart entre la subvention effectivement versée (23 665 057 €) et la prévision initiale (24 518 000 €) tient à l’annulation des crédits de la réserve de précaution.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 77 -->
 
 Le montant supplémentaire de 30 000 € apparaissant par ailleurs en exécution au titre des subventions pour charges de service public s’explique par l’imputation par erreur en catégorie 32 d’une subvention allouée par la DRAC Hauts de France à l’Université de Lille pour des actions de formation.
 
@@ -2398,7 +2327,6 @@ La participation de la BnF s’effectue par l’abondement d’un fonds de conco
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p078-t136 pages=78 -->
 - **Titre** : DÉPENSES D'INTERVENTION
@@ -2442,7 +2370,6 @@ Les crédits alloués aux bibliothèques municipales ou intercommunales pour des
 Ces crédits d’intervention ont été attribués à différentes structures intervenant en faveur du patrimoine écrit, telles que la Fédération des maisons d’écrivains et patrimoines littéraires, l’Association française de normalisation (AFNOR), le Cercle de la librairie.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 79 -->
 
 #### 3. Soutien au développement de la lecture (444 500 € en AE et en CP) :
 
@@ -2477,7 +2404,6 @@ De manière générale, les crédits d’intervention délégués aux DRAC au ti
 - diverses manifestations en faveur du développement de la lecture (426 000 €) comprenant les crédits alloués par la DRAC Île-de-France à la Maison des écrivains et de la littérature (400 000 €).
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### SOUS-ACTION 04 : ÉDITION, LIBRAIRIE ET PROFESSIONS DU LIVRE
 
@@ -2511,7 +2437,6 @@ Les crédits consommés au titre de la sous-action 4 ont principalement permis :
 Ces crédits correspondent aux subventions d’investissement respectivement versées à la Bibliothèque nationale de France (21 374 240 € en AE et en CP), à la Bibliothèque publique d’information (513 650 € en AE et 2 832 160 € en CP) et au Centre national du livre (194 000 € en AE et en CP).
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 81 -->
 
 <!-- tableau id=p081-t152 pages=81 -->
 - **Titre** : Conformément à la recommandation formulée par la Cour dans le cadre de la note d'exécution budgétaire 2019, les crédits dédiés au livre et à lecture sont récapitulés dans les tableaux ci-dessous :
@@ -2553,7 +2478,6 @@ Ces crédits correspondent aux subventions d’investissement respectivement ver
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Action 02
 
@@ -2604,7 +2528,6 @@ Ces dépenses correspondent :
 - à la subvention allouée au Bureau export de la musique française, organisme de soutien à l’export de la filière musicale tant en matière de spectacle vivant et que de musique enregistrée (2 664 400 € en AE et en CP) ;
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 83 -->
 
 - aux aides versées au Club action des labels indépendants français (250 000 €), au Fonds pour la création musicale (262 200 €), aux Allumés du jazz (80 000 €), à l’association des Victoires de la musique (75 440 €) et à la Fédération nationale des labels indépendants (70 000 €) ;
 
@@ -2637,7 +2560,6 @@ La HADOPI a bénéficié en 2019 d’une subvention de 8 387 943 €, représent
 La HADOPI indemnise par ailleurs les fournisseurs d’accès à Internet, selon les modalités fixées par le décret n° 2017-313 du 9 mars 2017 relatif aux modalités de compensation des surcoûts identifiables et spécifiques des prestations assurées par les opérateurs de communications électroniques à la demande de la Haute autorité pour la diffusion des œuvres et la protection des droits sur internet.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -2691,7 +2613,6 @@ La HADOPI indemnise par ailleurs les fournisseurs d’accès à Internet, selon 
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 85 -->
 
 <!-- tableau id=p085-t114 pages=85 -->
 | Opérateur Réalisation 2018 Prévision 2019 Réalisation2019 | ETPT rémunérés par ce programme ou d'autres | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
@@ -2745,7 +2666,6 @@ La HADOPI indemnise par ailleurs les fournisseurs d’accès à Internet, selon 
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLR 2019 -->
 
 ## OPÉRATEURS
 
@@ -2780,7 +2700,6 @@ Enfin, dans l’objectif de repenser sa stratégie immobilière, la BnF a lancé
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2019 Livre et industries culturelles OPÉRATEURS Programme n° 334 87 -->
 
 La subvention pour charges de service public connaît une diminution de -1 580 444 € en AE et en CP par rapport à la LFI 2019 correspondant, d’une part, au montant de la réserve de précaution (- 2 147 444 €) ajusté d’une ventilation de crédits interne au programme à hauteur de 90 000 € et, d’autre part, d’un complément en gestion de 477 000 € pour contribuer au plan de rattrapage indemnitaire de l’établissement. Ce montant intègre notamment 21  000 € au titre de l’égalité femmes/hommes au sein de l’établissement.
 
@@ -2813,7 +2732,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLR 2019 -->
 
 <!-- tableau id=p088-t141 pages=88 -->
 - **Titre** : TABLEAU DE FINANCEMENT ABRÉGÉ
@@ -2873,7 +2791,6 @@ Le résultat de l’année 2019 est supérieur aux prévisions initiales grâce 
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2019 Livre et industries culturelles OPÉRATEURS Programme n° 334 89 -->
 
 <!-- tableau id=p089-t175 pages=89 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -2933,7 +2850,6 @@ Le résultat de l’année 2019 est supérieur aux prévisions initiales grâce 
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLR 2019 -->
 
 Le solde budgétaire de l’année 2019 est supérieur aux prévisions initiales grâce à une baisse des dépenses (-8  % soit -19,8 M€), principalement portée par une diminution de l’enveloppe d’investissement (-34 % soit -17,5 M€), qui compense largement la diminution des recettes (-5 % soit -11,6 M€) marquée notamment par une baisse des recettes fléchées (-54 % soit -9M€) et notamment des recettes propres fléchées (-8,5 M€) correspondant à certaines dépenses d’investissement. En conséquence, le solde budgétaire, bien que déficitaire, est en nette amélioration de -11,9 M€ à -3,7 M€.
 
@@ -2965,7 +2881,6 @@ Les besoins de trésorerie s’établissent au CF 2019 à 5,033 M€ contre 13,
 Le nombre d’équivalents temps plein travaillés (ETPT) en fin d’exercice s’établit à 2 142 ETPT sous plafond et 6 ETPT hors-plafond, contre 2180 ETPT retenus en BI 2019 pour les emplois sous plafond.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2019 Livre et industries culturelles OPÉRATEURS Programme n° 334 91 -->
 
 ### BPI - BIBLIOTHÈQUE PUBLIQUE D'INFORMATION
 
@@ -3003,7 +2918,6 @@ En matière de rationalisation des fonctions support, la Bpi s’est engagée da
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLR 2019 -->
 
 La subvention pour charges de service public connaît un écart de -281 698 € en AE et en CP par rapport à la LFI, correspondant au montant de la réserve de précaution (-132 586 €) ajusté d’un transfert de -149 112 € en AE et en CP vers la dotation en fonds propres de l’établissement pour contribuer au financement du projet de rénovation des espaces publics de la Bpi.
 
@@ -3053,7 +2967,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2019 Livre et industries culturelles OPÉRATEURS Programme n° 334 93 -->
 
 Le résultat de l’année 2019 est supérieur aux prévisions initiales grâce à une baisse des charges (-6,5 % soit -493  k€) portée principalement par une masse salariale maîtrisée (-18 % soit -565 k€) qui compense la légère augmentation des charges de fonctionnement (+1,6 % soit +71 k€). Par ailleurs, la hausse des produits (+1,9 % soit +144 k€) permet de dégager un résultat patrimonial de 728 k€ et une CAF de 901 k€, supérieure aux prévisions. La légère diminution de l’investissement et la hausse parallèle des ressources permettent de constater un niveau de trésorerie et de fonds de roulement plus élevé que prévu.
 
@@ -3096,7 +3009,6 @@ Le résultat de l’année 2019 est supérieur aux prévisions initiales grâce 
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLR 2019 -->
 
 <!-- tableau id=p094-t141 pages=94 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -3158,7 +3070,6 @@ Le résultat de l’année 2019 est supérieur aux prévisions initiales grâce 
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2019 Livre et industries culturelles OPÉRATEURS Programme n° 334 95 -->
 
 Le déficit du solde budgétaire de l’année 2019 est inférieur aux prévisions initiales de 532 k€ grâce à une diminution des dépenses de 683 k€ porté par les dépenses de personnel (-366 k€) et les dépenses de fonctionnement (-385 k€) tandis que les recettes évoluaient marginalement à la baisse (-151 k€).
 
@@ -3199,7 +3110,6 @@ Les autorisations d’emploi notifiées en 2019 étaient de :
 - 60 ETPT pour la plafond d’emplois de la Bpi (T3) pour une réalisation de 42 ETPT, similaire à 2018.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLR 2019 -->
 
 Par ailleurs, le nombre d’emplois hors plafond s’est établi à 6 ETPT en 2019 dont 2 contrats aidés pour un plafond d’emploi fixé à 7 ETPT.
 
@@ -3228,7 +3138,6 @@ Depuis le terme de son mandat le 21 octobre 2018, le président assure l’inté
 En matière immobilière, le CNL, qui avait fait adopter son schéma pluriannuel de stratégie immobilière (SPSI) 2017-2021 par son conseil d’administration en juin 2018, a finalisé ses travaux d’accessibilité en janvier 2019, répondant ainsi à ses obligations réglementaires. Le CNL a en outre poursuivi sa gestion vertueuse qui s’est traduite en matière de fonctionnement par 47 k€ de gains achats réalisés en 2019 et des dépenses immobilières en diminution par rapport à l'exercice précédent.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2019 Livre et industries culturelles OPÉRATEURS Programme n° 334 97 -->
 
 <!-- tableau id=p097-t149 pages=97 -->
 - **Titre** : FINANCEMENT DE L'ÉTAT
@@ -3271,7 +3180,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLR 2019 -->
 
 <!-- tableau id=p098-t141 pages=98 -->
 - **Titre** : TABLEAU DE FINANCEMENT ABRÉGÉ
@@ -3331,7 +3239,6 @@ Le résultat de l’année 2019 est supérieur aux prévisions initiales grâce 
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2019 Livre et industries culturelles OPÉRATEURS Programme n° 334 99 -->
 
 <!-- tableau id=p099-t175 pages=99 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -3391,7 +3298,6 @@ Le résultat de l’année 2019 est supérieur aux prévisions initiales grâce 
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLR 2019 -->
 
 Le solde budgétaire de l’année 2019 est supérieur aux prévisions initiales (+888 k€) grâce à une baisse des dépenses (-761 k€ soit -3 %) portée par une maîtrise des dépenses de personnel (-247 k€ soit -6 %) et une régulation des dépenses d’intervention (-355 k€ soit -2 %) tandis que le niveau de recettes évolue à la hausse (+128 k€ soit +0,5 %) par une augmentation des recettes propres globalisées (+110 k€ soit +137 %).
 
@@ -3425,7 +3331,6 @@ Par ailleurs, le versement des aides accordées par l’établissement aux bén�
 Le CNL a respecté le plafond d’emplois notifié par le ministère de la Culture. L’exécution 2019 s’établit à 48,99 ETPT pour le titre 3 (plafond de 49 ETPT) et à 14 ETPT pour le titre 2 (plafond de 16 ETPT). Par ailleurs, l’établissement ne dispose pas d’emplois hors-plafond.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2019 Livre et industries culturelles OPÉRATEURS Programme n° 334 101 -->
 
 ### CNC - CENTRE NATIONAL DU CINÉMA ET DE L'IMAGE ANIMÉE
 
@@ -3450,7 +3355,6 @@ Dominique Boutonnat a été nommé président du CNC à l’issue du Conseil des
 Concernant l’activité de l’établissement, une nouvelle direction du numérique, dont la double mission est d’accompagner la transformation numérique des filières d’une part et celle du Centre d’autre part, a été créée. Elle est en charge du soutien à l’ensemble des technologies numériques et innovantes (industries techniques et innovation, vidéo et création numérique) et pilote le chantier interne de modernisation et de sécurisation des systèmes d’information de l’établissement. Cette création s’inscrit pleinement dans le plan « Action Publique 2022 » de transformation numérique de l’État.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLR 2019 -->
 
 Enfin, le bilan de l’opération de regroupement des équipes parisiennes a été dressé, après une première année de pleine occupation du nouveau siège du CNC situé boulevard Raspail : près d’1,5 M€ d’économies annuelles en termes de coûts de gestion ont été réalisées, et des travaux d’amélioration de la consommation d’énergie devraient permettre à terme des gains supplémentaires.
 
@@ -3476,7 +3380,6 @@ Enfin, le bilan de l’opération de regroupement des équipes parisiennes a ét
 Le CNC a perçu en 2019, 318 k€ au titre du dispositif pour la création artistique multimédia et numérique (Dicréam), mécanisme d’aide cofinancé entre le CNC, le ministère de la Culture et le Centre national du livre. Ces crédits sont répartis comme suit : 238 k€ de la DGCA via le programme 131 et 80 k€ au titre du SG du ministère de la Culture via le programme 224.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2019 Livre et industries culturelles OPÉRATEURS Programme n° 334 103 -->
 
 ### COMPTE FINANCIER 2019
 
@@ -3526,7 +3429,6 @@ Le résultat net comptable négatif (-23,8 M€) s’explique principalement par
 L’exécution 2019 se traduit par une capacité d’autofinancement de 34,2 M€, en amélioration par rapport au BI 2019 qui prévoyait une insuffisance de financement de -3 M€.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLR 2019 -->
 
 Le niveau du fonds de roulement au 31/12/2019 (655,0 M€) est en augmentation de 51,0 M€ par rapport au niveau constaté au 31/12/2018 (603,9 M€), principalement en raison de la mise sous séquestre (au compte 165, cf. tableau « Endettement et engagement hors bilan » infra) et du provisionnement (au compte 15) des sommes reçues au titre des redressements opérés par le CNC à la suite de contrôles de TST et sur lesquels les redevables concernés ont introduit des contestations (36,9 M€).
 
@@ -3595,7 +3497,6 @@ Le niveau du fonds de roulement au 31/12/2019 (655,0 M€) est en augmentation 
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2019 Livre et industries culturelles OPÉRATEURS Programme n° 334 105 -->
 
 <!-- tableau id=p105-t359 pages=105 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3637,7 +3538,6 @@ Le niveau du fonds de roulement au 31/12/2019 (655,0 M€) est en augmentation 
 Le solde budgétaire enregistré au compte financier 2019 (-20,2 M€) est très légèrement inférieur à la prévision de déficit inscrite en BI 2019 (-22,2 M€), en lien principalement avec un surcroît de recettes enregistré (enregistrements de plus-values de taxes affectées).
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLR 2019 -->
 
 Le montant total des engagements réalisés en 2019 s’élève à 767,8 M€, ce qui est conforme aux autorisations d’engagement ouvertes en BI 2019 (767,3 M€).
 
@@ -3675,7 +3575,6 @@ Les 7,9 ETPT hors plafond correspondent pour l'année 2019 à :
 L'écart entre les années 2018 et 2019 sur les contrats aidés est dû à l’évolution des enveloppes de contrats déployées globalement par l’État. À partir du second semestre 2017, les enveloppes consacrées à ce dispositif, et plus particulièrement les emplois d'avenir, ont été notablement réduites.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2019 Livre et industries culturelles OPÉRATEURS Programme n° 334 107 -->
 
 Au premier semestre 2018, les anciennes formes de contrats aidés ont été remplacées par le parcours emploi compétence "le PEC". En 2019 on constate que ce dispositif reste déployé dans des volumes beaucoup plus limités que ceux correspondant aux anciennes formes de contrats aidés.
 
@@ -3728,7 +3627,6 @@ Aucun changement n’est intervenu dans la gouvernance en 2019. Le contrat d’o
 Rappel : pour ses activités ouvertes au public, la Cinémathèque française est attributaire du bâtiment 51 rue de Bercy via une convention d’occupation d’une durée de 50 ans à compter du 1 er janvier 2014. Ce bâtiment construit il y a près de 20 ans commence à montrer des signes de vieillissement et nécessite des dépenses d’entretien de plus en plus importantes.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLR 2019 -->
 
 Par ailleurs, et pour la conservation et le stockage de ses collections, elle occupe via une convention des surfaces du Fort de Saint Cyr mises à sa disposition par le Centre national du cinéma et de l’image animée  et elle loue des locaux de stockage auprès de bailleurs privés, Chenue (boulevard Ney), et TS Lumière (avenue des Terroirs de France).
 

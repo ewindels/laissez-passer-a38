@@ -9,7 +9,7 @@
 
 ## Anomalies
 
-130766 anomalies dans 3677 documents : 130763 à examiner, 3 venant de la source (`errata` sans `correct`).
+127749 anomalies dans 3663 documents : 127746 à examiner, 3 venant de la source (`errata` sans `correct`).
 
 | Détecteur | À examiner | Venant de la source | Documents |
 | --- | --- | --- | --- |
@@ -22,7 +22,6 @@
 | `couverture-en-titres` | 2687 | 0 | 2687 |
 | `donnee-en-tete` | 224 | 0 | 37 |
 | `en-tete-repete` | 25919 | 0 | 2401 |
-| `folio-en-entete` | 3000 | 0 | 3000 |
 | `legende-dans-en-tete` | 412 | 0 | 276 |
 | `masse-salariale-en-texte` | 43 | 0 | 23 |
 | `montant-en-double` | 1157 | 0 | 549 |
@@ -32,7 +31,7 @@
 | `pied-de-tableau-hors-bloc` | 751 | 0 | 561 |
 | `plusieurs-montants` | 4976 | 0 | 1206 |
 | `rangee-coupee` | 996 | 0 | 516 |
-| `saut-niveau-titre` | 49984 | 0 | 3345 |
+| `saut-niveau-titre` | 49967 | 0 | 3345 |
 | `sommaire-en-tableau` | 1 | 0 | 1 |
 | `somme-des-actions` | 4 | 0 | 3 |
 | `sous-code-sans-niveau` | 185 | 0 | 61 |

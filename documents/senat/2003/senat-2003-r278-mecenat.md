@@ -48,7 +48,6 @@ Voir les numéros: Assemblée nationale (12e législ.) : 678, 690 et T.A. 109 S�
 Impôts et taxes.
 
 <!-- p. 2 -->
-<!-- entete-page: - 3 - -->
 
 # SOMMAIRE
 
@@ -84,7 +83,6 @@ Impôts et taxes.
 <!-- /sommaire -->
 
 <!-- p. 3 -->
-<!-- entete-page: - 4 - -->
 
 <!-- sommaire -->
 - AUDITION DE M. JEAN-JACQUES AILLAGON, ministre de la culture et de la communication — p. 46
@@ -93,7 +91,6 @@ Impôts et taxes.
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: - 5 - -->
 
 # INTRODUCTION
 
@@ -112,7 +109,6 @@ S’agissant d’activités d’intérêt général, il est légitime de leur ac
 Ce texte d’une portée très générale, bien qu’il soit présenté au Parlement par M. Jean-Jacques Aillagon, ministre de la culture et de la communication, constitue un grand progrès, qui devrait mettre la France au niveau de ses principaux partenaires.
 
 <!-- p. 5 -->
-<!-- entete-page: - 6 - -->
 
 La révolution que ce texte a pour ambition de déclencher, dans une conjoncture dont on répétera souvent tout au long de ce rapport qu’elle est peu propice à de grandes largesses fiscales, soulève cependant une série de questions techniques et surtout de principe.
 
@@ -123,7 +119,6 @@ Mais une autre, moins importante, certes, est la question de la banalisation rel
 Certes, on peut se rallier à l’option du gouvernement qui a consisté à faire l’économie d’une grande loi sur les fondations pour, respectant la nature traditionnellement prétorienne du droit français en la matière, s’en remettre à la sagesse du Conseil d’État pour mettre au point les statuts-types modernisés. Il n’en reste pas moins que l’on peut légitimement se demander si le régime des fondations est suffisamment attractif par rapport à celui des autres organismes d’intérêt général.
 
 <!-- p. 6 -->
-<!-- entete-page: - 7 - -->
 
 # EXPOSÉ GÉNÉRAL
 
@@ -146,7 +141,6 @@ La meilleure façon de souligner le caractère très général de ce texte, est 
 On peut rappeler qu’en l’état actuel de la rédaction très générale de l’article 200 du code général des impôts, peuvent bénéficier de dons ouvrant droit à un avantage fiscal des « œuvres ou organismes d’intérêt général ayant un caractère philanthropique, éducatif, scientifique, social, humanitaire, sportif, familial, culturel ». Comme si cette énumération n’était pas exhaustive, le législateur précise que sont également visés, les organismes d’intérêt général « concourant à la mise en valeur du patrimoine artistique, à la défense de l’environnement naturel ou à la diffusion de la culture, de la langue et des connaissances scientifiques françaises ». C’est dire que la générosité ouvrant droit à un avantage fiscal, peut s’exercer dans presque tous les domaines, dès lors qu’il s’agit d’une activité « d’intérêt général ».
 
 <!-- p. 7 -->
-<!-- entete-page: - 8 - -->
 
 S’il n’est pas exigé explicitement que le don concerne des bénéficiaires français ou présents sur le territoire national, dans les faits, l’organisme bénéficiaire doit exercer son activité sur le territoire national. Ce principe a été toutefois adapté, s’agissant des associations françaises qui ont pour objet de recueillir des dons et d’organiser, à partir de la France, un programme humanitaire d’aide en faveur des populations en détresse dans le monde. En outre, certains organismes concourant à la diffusion de la culture, de la langue et des connaissances françaises, sont éligibles à l’avantage fiscal, dès lors qu’ils exercent pour partie leur activité culturelle en France. La réduction d’impôt est toutefois refusée lorsque les dons sont faits directement à des organismes, comme les lycées français, exerçant leur activité uniquement à l’étranger.
 
@@ -163,7 +157,6 @@ Non seulement la définition des organismes d’intérêt général susceptibles
 Jusqu’à présent, les organismes sans but lucratif procédant à la fourniture gratuite de repas ou favorisant le logement de personnes en difficulté étaient les seuls à bénéficier de la réduction d’impôt maximale de 60 %. Cette uniformisation est un gage de lisibilité, mais elle a l’inconvénient de mettre sur le même plan tous les organismes d’intérêt général, alors même que certaines d’entre elles pourraient apparaître comme poursuivant des objets prioritaires du point de vue de la solidarité sociale.
 
 <!-- p. 8 -->
-<!-- entete-page: - 9 - -->
 
 En outre, on aurait tort de méconnaître la novation introduite par le présent projet de loi s’agissant des entreprises, pour lesquelles on passe d’un régime de déduction des résultats à un régime de réduction d’impôts. Sous réserve des limites liées au respect de l’objet social de l’entreprise, un tel système aboutit au quasi-doublement de l’avantage fiscal.
 
@@ -186,7 +179,6 @@ C’est également au niveau réglementaire qu’il va s’efforcer d’encourag
 ## Le présent projet de loi se contente de mesures très ponctuelles. Il s’agit, d’une part, de l’augmentation de l’abattement spécifique, dont
 
 <!-- p. 9 -->
-<!-- entete-page: - 10 - -->
 
 bénéficient les fondations reconnues d’utilité publique, qui passe de 15.000 à 30.000 euros ; et d’autre part, de la mise en place d’un mécanisme spécifique à l’article 4 permettant à une fondation reconnue d’utilité publique de recevoir des héritiers une somme en numéraire en franchise de droits de succession.
 
@@ -205,7 +197,6 @@ En quatrième lieu, l’Assemblée nationale a adopté, à l’initiative du rap
 Enfin, l’Assemblée nationale a adopté sur proposition du gouvernement l’extension du dispositif d’incitation fiscale, entré récemment en application dans le cadre de la loi relative aux musées de France, aux Trésors nationaux présents sur les marchés internationaux afin de favoriser leur retour ou leur entrée en France.
 
 <!-- p. 10 -->
-<!-- entete-page: - 11 - -->
 
 ## II. UNE SÉRIE DE QUESTIONS TECHNIQUES OU DE PRINCIPE EN SUSPENS
 
@@ -228,7 +219,6 @@ Ce montant correspond à :
 - 8 millions d’euros, pour le passage de 10 % à 20 % du plafond des dons déductibles en pourcentage du revenu imposable.
 
 <!-- p. 11 -->
-<!-- entete-page: - 12 - -->
 
 Ces chiffres sont à comparer à l’augmentation de la dépense fiscale qui figure dans le tome II du fascicule « Évaluation des voies et moyens », soit 390 millions d’euros. A cet égard, l’on remarque que l’augmentation prévue représente pour la seule conséquence de l’augmentation du taux de la réduction, 16 % de la dépense, chiffre cohérent avec le fait qu’une partie des dons, celle allant vers les organismes d’aide aux personnes en difficulté, profite déjà du taux maximal de réduction d’impôt de 60 %.
 
@@ -249,7 +239,6 @@ La question du suivi des dons par les donateurs, comme celle du contrôle par l�
 ## Il faut rappeler qu’en application de la loi n° 93-122 du 29 janvier 1993, les associations ayant reçu annuellement de l’État, de ses établissements publics ou des collectivités locales une subvention de plus de
 
 <!-- p. 12 -->
-<!-- entete-page: - 13 - -->
 
 150.000 euros sont tenues à certaines obligations : tenue d’une comptabilité, présence d’un commissaire aux comptes :
 
@@ -268,7 +257,6 @@ Enfin, les Chambres régionales des comptes peuvent exercer un contrôle sur les
 [^1]: 1 C’est seulement dans le cas où la loi n’impose pas à un organisme de nommer un commissaire aux comptes qu’il est possible de désigner une autre personne qu’un commissaire aux comptes inscrit qui, sous un autre titre, effectuera contractuellement une mission particulière définie par les statuts ou par un autre organe de l’association. On note que ce commissaire aux comptes est désigné pour six exercices et reste en fonction même si les conditions ayant déclenché sa nomination, ne sont plus satisfaites par ailleurs. 2 L’inspection générale des finances en application d’une ordonnance du 23 septembre 1958 et des comptables supérieurs du Trésor en application de la loi du 12 avril 1996. Ces mêmes organismes sont soumis au contrôle spécifique de l’inspection générale de l’administration du ministère de l’intérieur, ou des inspections générales ministérielles et notamment de l’inspection générale des affaires sociales.
 
 <!-- p. 13 -->
-<!-- entete-page: - 14 - -->
 
 Ce bref rappel est l’occasion de montrer que le contrôle existant actuellement est très étendu. Il n’est manifestement pas dans l’esprit de ce texte, qui, pour reprendre l’expression de notre collègue député Laurent Hénart, rapporteur, s’analyse comme marquant le passage d’une « culture de suspicion à l’égard des fondations et du monde associatif » à une « culture de confiance », de prévoir des contrôles aussi tatillons.
 
@@ -283,7 +271,6 @@ Toute la question est de savoir :
 En l’occurrence, il convient de se déterminer par rapport aux différentes obligations de transparence et possibilités de contrôle envisageables. Du moins au plus contraignant, on aurait ainsi le choix entre : la simple communication sur demande des comptes de l’association à toute personne ayant un intérêt pour le demander et, notamment, à un donateur ; la publication des comptes ou leur mise à disposition dans une administration ou sur Internet ; la certification des comptes dans des conditions à déterminer ; le contrôle enfin au-dessus d’un certain seuil des inspections sectorielles compétentes et de la Cour des comptes.
 
 <!-- p. 14 -->
-<!-- entete-page: - 15 - -->
 
 ## 3. Le problème des dons en nature et de l’articulation du texte avec certaines dispositions fiscales
 
@@ -304,7 +291,6 @@ On peut notamment se demander, dès lors que sera supprimée l’interdiction po
 [^1]: 1 Faudra-t-il appliquer le tarif –dont la commission des finances a maintes fois souligné le caractère obsolète– de l’article 762 du code général des impôts ? Quelle que soit la réponse apportée à cette question, il paraît logique de ne retenir que la valeur « économique » du bien considéré, en tenant donc compte de la réserve d’usufruit.
 
 <!-- p. 15 -->
-<!-- entete-page: - 16 - -->
 
 revenu dû par cette dernière au titre de la période allant jusqu’à la date de son décès et payé par ses héritiers.
 
@@ -323,7 +309,6 @@ Votre rapporteur n’a pas souhaité proposer des amendements sur ces questions 
 Le souci de simplification et donc d’uniformisation des règles doit trouver ses limites naturelles dans la prise en compte des différences de situation objective. A cet égard, on peut se demander si l’on n’est pas allé trop loin s’agissant tant des organismes à vocation humanitaire que des fondations.
 
 <!-- p. 16 -->
-<!-- entete-page: - 17 - -->
 
 ## La volonté du gouvernement d’aboutir à un texte simple et lisible, l’a conduit à supprimer toute discrimination positive en faveur des organismes d’intérêt général venant en aide aux personnes les plus démunies.
 
@@ -334,7 +319,6 @@ Tout en considérant qu’il était impossible d’augmenter encore le taux de l
 De même, une autre conséquence du texte, surtout après le vote de l’Assemblée nationale, est la relative banalisation du statut des fondations. Il est paradoxal que ce texte aboutisse à fondre dans le droit commun le régime fiscal des fondations, alors que ces organismes se distinguent précisément des associations, même reconnues d’utilité publique, en ce qu’elles doivent vivre en principe essentiellement des seuls revenus de leurs dotations.
 
 <!-- p. 17 -->
-<!-- entete-page: - 18 - -->
 
 ## III. LES PROPOSITIONS DE VOTRE RAPPORTEUR
 
@@ -359,7 +343,6 @@ Votre commission des finances a pris acte de ce que le gouvernement avait admis 
 En outre, elle a estimé qu’il en résulterait une sécurité fallacieuse dans la mesure où les organismes concernés sauraient qu’ils ont de très faibles chances d’être contrôlés.
 
 <!-- p. 18 -->
-<!-- entete-page: - 19 - -->
 
 Telles sont les raisons pour lesquelles, votre commission des finances a préféré substituer au contrôle de la Cour des comptes ceux de l’inspection générale des finances et des inspections générales des ministères techniques compétentes en la matière.
 
@@ -376,7 +359,6 @@ Ainsi, selon votre commission, le pourcentage de 20 % serait porté à 25 % pour
 [^1]: 1 Le taux de 90 % applicable aux versements effectués par les entreprises pour permettre l’achat par l’État de Trésors nationaux, évoqué fréquemment pour justifier des demandes d’augmentation du niveau de la réduction, ne doit pas, selon votre rapporteur, être considéré comme correspondant à une réduction d’impôt mais plutôt, si ce n’est comme une sorte de dation en paiement d’impôt sur les sociétés, du moins comme un paiement affecté de l’impôt, combiné avec une action de mécénat d’une entreprise. D’un côté, c’est bien l’Etat qui a décidé de l’achat, et c’est lui qui paye. Simplement, au lieu d’inscrire les crédits au budget du ministère de la culture, il accepte une moins-value de recettes qui a le grand avantage de ne pas comporter « d’effet de cliquet » ; de même, si les crédits, étaient mis en réserve « au cas où », la tentation serait grande de les utiliser. De l’autre, une entreprise peut mener une action de mécénat particulièrement visible, dans laquelle l’avantage diffus de notoriété et d’image citoyenne passe par un effort financier égal à 10 % de la valeur de l’œuvre.
 
 <!-- p. 19 -->
-<!-- entete-page: - 20 - -->
 
 ## 3. Aménager le régime des achats d’art contemporain
 
@@ -391,7 +373,6 @@ Certes, la transformation du système de déduction de charges en un système de
 Une des raisons de l’échec de ce dispositif est sans doute le caractère excessivement rigoureux de l’obligation d’exposition attachée à cette possibilité d’amortissement des œuvres. Aussi, vous est-il proposé de limiter l’obligation à la seule durée pendant laquelle l’œuvre est en cours d’amortissement, et de prévoir qu’il s’agit d’un lieu accessible au public étant entendu que cette accessibilité doit être définie de la façon la plus souple possible.
 
 <!-- p. 20 -->
-<!-- entete-page: - 21 - -->
 
 ## *
 
@@ -408,7 +389,6 @@ La France devrait rattraper son retard. Il ne faudrait pas d’ailleurs s’éto
 Nul doute en effet que l’impulsion ainsi donnée au mécénat sera d’autant plus vigoureuse que la baisse des prélèvements obligatoires sera plus forte.
 
 <!-- p. 21 -->
-<!-- entete-page: - 22 - -->
 
 # EXAMEN DES ARTICLES
 
@@ -433,7 +413,6 @@ Le taux de 60 % est désormais valable pour toutes les catégories d’organisme
 De même, le seuil de 20 % est valable pour les dons effectués en faveur de toutes les catégories d’organismes, ce qui n’a pas toujours été le cas dans le passé.
 
 <!-- p. 22 -->
-<!-- entete-page: - 23 - -->
 
 ## On peut rappeler que le régime en vigueur ces dernières années était relativement complexe. On devait distinguer
 
@@ -456,7 +435,6 @@ Le seuil de 60 % ayant paru un maximum qu’il ne fallait pas dépasser si l’o
 ## Pour limiter, autant que faire se peut les problèmes de gestion, compte tenu notamment des possibilités de report, il a été prévu que ce plafond ne serait valable qu’à la condition que le don pris en compte concerne exclusivement les organismes d’aide aux personnes en difficulté.
 
 <!-- p. 23 -->
-<!-- entete-page: - 24 - -->
 
 Dans un tout autre ordre d’idée, votre commission des finances a voulu mentionner dans l’énumération des activités des organismes d’intérêt général non seulement la mise en valeur des patrimoines mais encore l’encouragement à la création contemporaine.
 
@@ -473,7 +451,6 @@ Le dispositif de rescrit prévoyait qu’en cas de silence de l’administration
 ## Il est proposé au Sénat d’adopter un amendement déplaçant cette disposition dans le livre de procédure fiscale pour des raisons de cohérence et
 
 <!-- p. 24 -->
-<!-- entete-page: - 25 - -->
 
 pour bien signifier qu’elle est valable aussi bien pour le bénéfice de l’article 200 que pour celui de l’article 238 bis.
 
@@ -482,7 +459,6 @@ La rédaction proposée, certes moins lisible que celle adoptée par l’Assembl
 ## Décision de la commission : votre commission vous propose d’adopter cet article ainsi modifié.
 
 <!-- p. 25 -->
-<!-- entete-page: - 26 - -->
 
 ## ARTICLE PREMIER BIS (nouveau)
 
@@ -503,7 +479,6 @@ Sur le plan formel, elle s’est ralliée à la rédaction adoptée par l’Asse
 ## Décision de la commission : votre commission vous propose d’adopter cet article sans modification.
 
 <!-- p. 26 -->
-<!-- entete-page: - 27 - -->
 
 ## ARTICLE PREMIER TER (nouveau)
 
@@ -524,7 +499,6 @@ Si la tenue d’une comptabilité n’est pas juridiquement une obligation, de n
 En application de dispositions légales ou réglementaires, une série d’associations et notamment les associations ayant une activité économique, celles agréées par une autorité publique ou celles concernant des activités diverses, telles la pêche, les courses de chevaux, les organismes de formation, etc. doivent respecter des prescriptions en matière comptable.
 
 <!-- p. 27 -->
-<!-- entete-page: - 28 - -->
 
 De même, les statuts-types des associations reconnues d’utilité publique prévoient l’établissement de comptes annuels, ainsi qu’un rapport annuel. Même si leur contenu n’est pas réglementé, il faut pour appliquer ces prescriptions se référer au code de commerce.
 
@@ -539,7 +513,6 @@ On note que cette loi prévoit non seulement l’établissement de comptes-rendu
 1 Article 10 de la loi n° 2000-321 du 12 avril 2000 : « Les budgets et les comptes des autorités administratives mentionnées à l'article 1er et dotées de la personnalité morale sont communicables à toute personne qui en fait la demande, dans les conditions prévues par la loi n° 78-753 du 17 juillet 1978 précitée. La communication de ces documents peut être obtenue tant auprès de l'autorité administrative concernée que de celles qui les détiennent. L'autorité administrative qui attribue une subvention doit, lorsque cette subvention dépasse un seuil défini par décret, conclure une convention avec l'organisme de droit privé qui en bénéficie, définissant l'objet, le montant et les conditions d'utilisation de la subvention attribuée. Lorsque la subvention est affectée à une dépense déterminée, l'organisme de droit privé bénéficiaire doit produire un compte rendu financier qui atteste de la conformité des dépenses effectuées à l'objet de la subvention. Le compte rendu financier est déposé auprès de l'autorité administrative qui a versé la subvention dans les six mois suivant la fin de l'exercice pour lequel elle a été attribuée. Le budget et les comptes de tout organisme de droit privé ayant reçu une subvention, la convention prévue au présent article et le compte rendu financier de la subvention doivent être communiqués à toute personne qui en fait la demande par l'autorité administrative ayant attribué la subvention ou celles qui les détiennent, dans les conditions prévues par la loi n° 78-753 du 17 juillet 1978 précitée. Les organismes de droit privé ayant reçu annuellement de l'ensemble des autorités administratives une subvention supérieure à un montant fixé par décret doivent déposer à la préfecture du département où se trouve leur siège social leur budget, leurs comptes, les conventions prévues au présent article et, le cas échéant, les comptes rendus financiers des subventions reçues pour y être consultés ».
 
 <!-- p. 28 -->
-<!-- entete-page: - 29 - -->
 
 Les associations ayant reçu annuellement une subvention supérieure à 150.000 euros doivent déposer à la préfecture du département de leur siège social leur budget, leurs comptes et l’occasion, le cas échéant, d’un compte-rendu financier des subventions reçues. Effectivement, lorsqu’une subvention est affectée à une dépense déterminée, l’association bénéficiaire doit établir un compte-rendu financier qui atteste de la dépense effectuée suivant un modèle défini par voie réglementaire.
 
@@ -550,7 +523,6 @@ Compte tenu des considérations développées dans l’exposé général, votre 
 ## Décision de la commission : votre commission vous propose d’adopter cet article ainsi modifié.
 
 <!-- p. 29 -->
-<!-- entete-page: - 30 - -->
 
 ## ARTICLE 2
 
@@ -571,7 +543,6 @@ Il s’agit de marquer aussi nettement que possible la spécificité des fondati
 ## Décision de la commission : votre commission vous propose d’adopter cet article ainsi modifié.
 
 <!-- p. 30 -->
-<!-- entete-page: - 31 - -->
 
 ## ARTICLE 3
 
@@ -594,7 +565,6 @@ On note que certains organismes reconnus d’utilité publique peuvent recevoir 
 Le nouveau régime est à la fois plus simple et plus incitatif.
 
 <!-- p. 31 -->
-<!-- entete-page: - 32 - -->
 
 Il est plus incitatif parce que la réduction d’impôt sur les sociétés est portée à 60 % des sommes versées et parce que le plafond est porté à 5 ‰ du chiffre d’affaires.
 
@@ -615,14 +585,12 @@ En l’occurrence, il est proposé de prévoir d’une part, la limitation de l�
 Dans le même esprit d’encouragement à l’art contemporain, votre commission des finances  vous propose d’expliciter la notion d’intérêt général en prévoyant que les organismes peuvent non seulement avoir pour objet la mise en valeur du patrimoine artistique, mais comprendre également l’encouragement à la création contemporaine.
 
 <!-- p. 32 -->
-<!-- entete-page: - 33 - -->
 
 Cette proposition, symétrique de celle déjà faite à l’article 200 précité, est plus emblématique que véritablement indispensable, car il s’agit simplement de faire préciser, par le gouvernement, que la création contemporaine peut effectivement faire partie des objectifs des organismes d’intérêt général susceptibles de recevoir des dons ouvrant droit à l’avantage fiscal.
 
 ## Décision de la commission : votre commission vous propose d’adopter cet article ainsi modifié.
 
 <!-- p. 33 -->
-<!-- entete-page: - 34 - -->
 
 ## ARTICLE 4
 
@@ -645,7 +613,6 @@ En application de l’article 795 du code général des impôts, certains organi
 4° - les associations cultuelles, union d’associations cultuelles et congrégations autorisées.
 
 <!-- p. 34 -->
-<!-- entete-page: - 35 - -->
 
 5° - l’office national des anciens combattants et victimes de guerre ainsi que les associations recevant des dons ou legs affectés par la volonté expresse du donateur testateur à l’érection de monuments commémoratifs de guerre.
 
@@ -670,7 +637,6 @@ Dans tous les cas, la fondation ou l’association bénéficie d’un abattement
 L’objet du présent article, tel qu’il est issu des délibérations de l’Assemblée nationale tend à permettre aux héritiers d’une succession de transmettre en franchise de droits de mutation à une fondation ou à une association reconnue d’utilité publique d’intérêt général une somme d’argent provenant de ladite succession. L’extension aux associations résulte d’un amendement de l’Assemblée nationale.
 
 <!-- p. 35 -->
-<!-- entete-page: - 36 - -->
 
 Deux caractéristiques sont à remarquer dans le mécanisme proposé :
 
@@ -697,7 +663,6 @@ Votre commission des finances s’est interrogée sur le point de savoir s’il 
 Il est d’autant plus cohérent de laisser le choix et d’admettre le don de biens en nature que ceux-ci sont admissibles au titre de l’article 200 sans aucune restriction a priori.
 
 <!-- p. 36 -->
-<!-- entete-page: - 37 - -->
 
 On peut même ajouter que, s’il peut paraître généreux d’admettre la déductibilité des dons de biens immobiliers au titre de l’impôt sur le revenu dans la mesure où le donateur s’il avait vendu aurait eu à supporter l’impôt sur les plus-values, il n’en est pas de même du don d’un bien immobilier reçu par héritage, puisque celui-ci entre dans le patrimoine de l’héritier à la valeur déclarée dans la succession sans application de l’impôt sur les plus-values au niveau du patrimoine du défunt.
 
@@ -710,7 +675,6 @@ Ce souci de cohérence aboutit à inclure parmi les bénéficiaires du dispositi
 ## Décision de la commission : votre commission vous propose d’adopter cet article ainsi modifié.
 
 <!-- p. 37 -->
-<!-- entete-page: - 38 - -->
 
 ## ARTICLE 4 BIS (nouveau)
 
@@ -725,7 +689,6 @@ On note que l’expression d’« établissement de coopération » recouvre tou
 ## Décision de la commission : votre commission vous propose d’adopter cet article sans modification.
 
 <!-- p. 38 -->
-<!-- entete-page: - 39 - -->
 
 ## ARTICLE 5
 
@@ -744,7 +707,6 @@ Le 2° de l’article premier du présent projet de loi a tiré, par anticipatio
 ## Décision de la commission : votre commission vous propose d’adopter cet article sans modification.
 
 <!-- p. 39 -->
-<!-- entete-page: - 40 - -->
 
 ## ARTICLE 6 (nouveau)
 
@@ -765,7 +727,6 @@ De l’autre, une entreprise peut mener une action de mécénat particulièremen
 ## En dépit du taux très élevé du crédit d’impôt, il faut reconnaître que ce mécanisme connaît un début d’application relativement timide, puisqu’on
 
 <!-- p. 40 -->
-<!-- entete-page: - 41 - -->
 
 ne compte, pour l’instant, qu’un seul cas d’acquisition : une série de panneaux du peintre Jean-Baptiste Oudry ont pu ainsi rejoindre les collections du musée du Louvre.
 
@@ -786,7 +747,6 @@ Ce qui est souhaitable, c’est que des œuvres essentielles, tel « Le Jardinie
 ## Décision de la commission : votre commission vous propose d’adopter cet article sans modification.
 
 <!-- p. 41 -->
-<!-- entete-page: - 42 - -->
 
 ## ARTICLE 7 (nouveau)
 
@@ -805,7 +765,6 @@ En outre, il reste à expliciter la notion de certification des comptes mentionn
 La nomination d’un commissaire aux comptes n’est pas obligatoire, toutefois elle est imposée pour un grand nombre d’associations, soit en vertu d’une obligation légale ou réglementaire touchant notamment aux associations ayant une activité économique d’une certaine taille, ou à diverses associations spécialisées (fédérations sportives, centres de formation, etc…), soit parce que l’organisme reçoit plus de 150.000 euros de subventions publiques. On note qu’en dessous de ce seuil, les associations bénéficiant d’une aide supérieure à
 
 <!-- p. 42 -->
-<!-- entete-page: - 43 - -->
 
 75.000 euros doivent établir un bilan certifié conforme, ce qui semble leur imposer d’appliquer le plan comptable des associations.
 
@@ -826,7 +785,6 @@ En outre, prévoir la compétence de la Cour des comptes constitue une protectio
 En revanche, il est plus difficile de suivre la Cour des comptes lorsqu’elle estime que le contrôle des associations bénéficiant de l’avantage fiscal relève des services fiscaux.
 
 <!-- p. 43 -->
-<!-- entete-page: - 44 - -->
 
 Ceux-ci procèdent à un contrôle de régularité et non d’opportunité. Or, il ne s’agit pas simplement de savoir si l’argent des dons dans lequel l’État est désormais majoritaire, n’a pas été détourné à des fins personnelles, mais aussi d’évaluer l’efficacité de l’action soutenue par l’État.
 
@@ -835,7 +793,6 @@ Telle est la raison pour laquelle votre commission des finances a, sur propositi
 ## Décision de la commission : votre commission vous propose d’adopter cet article ainsi modifié.
 
 <!-- p. 44 -->
-<!-- entete-page: - 45 - -->
 
 ## ARTICLE 8 (nouveau)
 
@@ -852,7 +809,6 @@ Votre commission des finances approuve cette initiative sous réserve des observ
 ## Décision de la commission : votre commission vous propose d’adopter cet article sans modification.
 
 <!-- p. 45 -->
-<!-- entete-page: - 46 - -->
 
 # AUDITION DE M. JEAN-JACQUES AILLAGON, ministre de la culture et de la communication
 
@@ -873,7 +829,6 @@ C’est dans cette perspective que le projet de loi prévoyait un certain nombre
 - l’augmentation, de 50 % à 60 % du don, de la réduction d’impôt dont bénéficiaient les particuliers en cas de dons à des œuvres d’intérêt général ;
 
 <!-- p. 46 -->
-<!-- entete-page: - 47 - -->
 
 - le doublement, de 10 % à 20 %, du plafond que pouvaient représenter les dons en pourcentage du revenu imposable ;
 
@@ -900,7 +855,6 @@ En ce qui concernait les fondations, le ministre a insisté sur les mesures posi
 - enfin, une extension du dispositif d’incitations fiscales relatif aux trésors nationaux, permettant de favoriser l’entrée ou le retour en France d’œuvres d’art exceptionnelles présentes sur les marchés internationaux.
 
 <!-- p. 47 -->
-<!-- entete-page: - 48 - -->
 
 Le ministre s’est déclaré ensuite ouvert à la possibilité d’améliorer le texte du projet de loi pour permettre à toutes les institutions du spectacle vivant -festivals, orchestres, ensembles musicaux, compagnies dramatiques-de bénéficier du mécénat, afin que le statut fiscal de ces organismes ne puisse faire obstacle au bénéfice du mécénat pourvu que leur gestion soit désintéressée.
 
@@ -915,7 +869,6 @@ Après avoir évoqué la question d’éventuelles réductions d’impôt en mat
 Enfin, il a demandé au ministre des précisions sur les nouveaux statuts-types applicables aux fondations et a conclu son intervention en considérant qu’il y avait un important travail de communication à mener, dans la mesure où, il l’avait lui-même constaté en rencontrant des chefs d’entreprise, l’opinion n’était pas véritablement consciente de la révolution que constituait ce texte en matière de mécénat.
 
 <!-- p. 48 -->
-<!-- entete-page: - 49 - -->
 
 Répondant au rapporteur de la commission des finances, M. Jean-Jacques Aillagon, ministre de la culture, a d’abord rappelé que ce texte était un compromis entre « l’idéal et le possible » et qu’il avait dû tenir compte d’une conjoncture financière difficile, rendant hommage à cette occasion à la compréhension dont avait fait preuve M. Alain Lambert, ministre délégué au budget et à la réforme budgétaire.
 
@@ -934,7 +887,6 @@ Notant le caractère généraliste du dispositif proposé, il s’est interrogé
 ## Il s’est demandé si, au-delà des mesures proposées par le projet de loi, il ne serait pas opportun d’assouplir encore le régime fiscal des fondations reconnues d’utilité publique, afin de tenir compte du statut juridique
 
 <!-- p. 49 -->
-<!-- entete-page: - 50 - -->
 
 spécifique de ces organismes. Par ailleurs, il a souhaité obtenir des précisions sur les mesures réglementaires prises pour assouplir leur régime juridique.
 
@@ -951,7 +903,6 @@ Il a indiqué, en outre, que serait proposée, dans le cadre du projet de loi de
 En réponse à M. Philippe Marini, rapporteur général de la commission des finances, qui appelait l’attention du ministre de la culture sur l’intérêt qu’il y aurait à encourager la remise de monuments historiques restaurés à une fondation chargée de les animer et de les ouvrir au public,
 
 <!-- p. 50 -->
-<!-- entete-page: - 51 - -->
 
 M. Jean-Jacques Aillagon a indiqué que, s’il partageait, à titre personnel, le souci ainsi exprimé, d’ailleurs non seulement pour les monuments historiques mais également pour les œuvres d’art, il fallait tenir compte des contraintes budgétaires et donc se rapprocher du ministre délégué au budget.
 
@@ -966,14 +917,12 @@ S’appuyant notamment sur l’exemple du dispositif introduit par la loi relati
 Au sujet des organismes d’aides aux personnes démunies dont la situation avait inquiété M. Michel Charasse, le ministre de la culture a fait savoir qu’il serait toujours possible de réagir au cas où ils auraient effectivement des difficultés à maintenir leurs ressources. Il a également précisé en réponse aux questions de M. Michel Charasse qu’il fallait trouver le bon niveau du seuil au-dessus duquel on pouvait raisonnablement imposer des obligations de publicité ou de certification des comptes des associations.
 
 <!-- p. 51 -->
-<!-- entete-page: - 52 - -->
 
 Répondant à M. Ivan Renar, M. Jean-Jacques Aillagon a souligné l’intérêt d’une approche progressive et pragmatique des réformes législatives dans le domaine culturel. Il a relevé que le mécénat s’orientait de plus en plus vers le soutien à des projets publics, à l’image de la manifestation Lille 2004. Il a souligné toutefois la nécessité de promouvoir des dispositifs souples permettant aux actions de mécénat de s’orienter dans le sens souhaité par ceux qui en prenaient l’initiative.
 
 Prenant acte du souci exprimé par M. Philippe Richert, il a indiqué qu’il conviendrait d’assurer une large promotion des modifications introduites par le projet de loi afin d’en garantir l’efficacité.
 
 <!-- p. 52 -->
-<!-- entete-page: - 53 - -->
 
 # EXAMEN EN COMMISSION
 
@@ -992,7 +941,6 @@ D’autre part, le rapporteur a évoqué les grandes lignes des mécanismes fisc
 - le régime du mécénat d’entreprise était profondément transformé par la substitution au système actuel de déduction de charges du résultat imposable, d’un mécanisme de réduction d’impôt de 60 %, soit le même taux que celui applicable aux particuliers. Parallèlement, le plafond des déductibilités était unifié et porté à 5 ‰ avec une possibilité de report des excédents sur les quatre exercices suivants.
 
 <!-- p. 53 -->
-<!-- entete-page: - 54 - -->
 
 M. Yann Gaillard, rapporteur, a ensuite évoqué les autres sujets abordés par le texte notamment en matière de régime fiscal des fondations et associations reconnues d’utilité publique, ainsi que des organismes d’aide aux personnes en difficulté dont la spécificité ne lui semblait pas suffisamment reconnue dans le droit existant.
 
@@ -1015,7 +963,6 @@ Puis la commission a procédé à l’examen des articles.
 A l’article premier, la commission a adopté, sur proposition du rapporteur, trois amendements :
 
 <!-- p. 54 -->
-<!-- entete-page: - 55 - -->
 
 - le premier, à caractère essentiellement rédactionnel, tendant à prévoir que les organismes d’intérêt général pouvaient concourir non seulement à la mise en valeur du patrimoine artistique mais aussi à un encouragement à la création contemporaine ;
 
@@ -1040,7 +987,6 @@ A l’article 7, la commission a adopté un amendement prévoyant que les organi
 ## A l’issue d’un ultime échange de vues, la commission a adopté l’ensemble du projet de loi ainsi modifié.___
 
 <!-- p. 55 -->
-<!-- entete-page: - 57 - -->
 
 # TABLEAU COMPARATIF
 
@@ -1065,7 +1011,6 @@ A l’article 7, la commission a adopté un amendement prévoyant que les organi
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: - 58 - -->
 
 <!-- tableau id=p056-t065 pages=56-57 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -1090,10 +1035,8 @@ A l’article 7, la commission a adopté un amendement prévoyant que les organi
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: - 59 - -->
 
 <!-- p. 58 -->
-<!-- entete-page: - 60 - -->
 
 Texte en vigueur
 
@@ -1126,7 +1069,6 @@ Un décret en Conseil d'État fixe les conditions de cette reconnaissance et les
 6° Sans modification.
 
 <!-- p. 59 -->
-<!-- entete-page: - 61 - -->
 
 <!-- tableau id=p059-t065 pages=59 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -1143,7 +1085,6 @@ Toutefois, pour l'application du 3, les reçus délivrés pour les dons et les c
 \6. Par dérogation aux dispositions du premier alinéa du 5 et jusqu'à l'imposition des
 
 <!-- p. 60 -->
-<!-- entete-page: - 62 - -->
 
 <!-- tableau id=p060-t065 pages=60-68 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -1210,14 +1151,12 @@ Toutefois, pour l'application du 3, les reçus délivrés pour les dons et les c
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: - 70 - -->
 
 \3. Lorsque les limites fixées aux 1 et 2 sont dépassées au cours d'un exercice, l'excédent peut être déduit des résultats des cinq exercices suivants, après déduction des versements effectués au titre de chacun de ces exercices, sans qu'il puisse en résulter un dépassement des plafonds de déductibilité définis à ces mêmes 1 et 2.
 
 \4. La déduction mentionnée au 1 peut être effectuée, dans la limite prévue au premier alinéa du 2, pour les dons faits à des organismes, dont la gestion est désintéressée et ayant pour objet exclusif de participer, par le versement d'aides financières non rémunérées, à la création d'entreprises, à la reprise d'entreprises en difficulté et au financement d'entreprises de moins de cinquante salariés. Une entreprise est considérée comme étant en difficulté lorsqu'elle fait l'objet d'une procédure de redressement judiciaire ou lorsque sa situation financière rend imminente sa cessation d'activité. Le montant des aides versées chaque année à une entreprise ne devra pas excéder
 
 <!-- p. 69 -->
-<!-- entete-page: - 71 - -->
 
 Texte en vigueur
 
@@ -1246,7 +1185,6 @@ Un décret en Conseil d'État fixe les conditions d'application du présent arti
 \5. Les organismes mentionnés au premier alinéa du 2 peuvent, lorsque leurs statuts ont été approuvés à ce titre par décret en Conseil d'État, recevoir des versements pour le
 
 <!-- p. 70 -->
-<!-- entete-page: - 72 - -->
 
 <!-- tableau id=p070-t065 pages=70 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -1262,7 +1200,6 @@ Un décret en Conseil d'État fixe les conditions d'application du présent arti
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: - 73 - -->
 
 <!-- tableau id=p071-t065 pages=71 -->
 | Texte en vigueur | Texte du projet de loi |  | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -1277,7 +1214,6 @@ Un décret en Conseil d'État fixe les conditions d'application du présent arti
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: - 74 - -->
 
 <!-- tableau id=p072-t065 pages=72-75 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -1318,10 +1254,8 @@ Un décret en Conseil d'État fixe les conditions d'application du présent arti
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: - 77 - -->
 
 <!-- p. 76 -->
-<!-- entete-page: - 78 - -->
 
 <!-- tableau id=p076-t065 pages=76 -->
 | Texte en vigueur | Texte du projet de loi | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -1333,7 +1267,6 @@ Un décret en Conseil d'État fixe les conditions d'application du présent arti
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: - 79 - -->
 
 Texte en vigueur
 
@@ -1374,7 +1307,6 @@ Alinéa supprimé.
 L’article L. 111-8 du code des juridictions financières est complété par deux alinéas ainsi rédigés :
 
 <!-- p. 78 -->
-<!-- entete-page: - 80 - -->
 
 <!-- tableau id=p078-t065 pages=78-79 -->
 | Texte en vigueur |  | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -1394,4 +1326,3 @@ L’article L. 111-8 du code des juridictions financières est complété par de
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: - 81 - -->

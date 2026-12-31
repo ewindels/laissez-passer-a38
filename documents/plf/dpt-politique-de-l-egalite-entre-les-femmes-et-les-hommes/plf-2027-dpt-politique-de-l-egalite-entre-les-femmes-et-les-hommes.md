@@ -188,7 +188,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 # La politique transversale
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Présentation stratégique de la politique transversale
 
@@ -211,7 +210,6 @@ Dans les territoires, la politique de l’égalité entre les femmes et les homm
 1.1. Le Plan interministériel « Toutes et tous égaux » 2023-2027, feuille de route de la politique transversale, complétée par des stratégies spécifiques Le Plan interministériel pour l’égalité entre les femmes et les hommes « Toutes et tous égaux » 2023-2027 s’inscrit dans le sillon tracé lors du Comité interministériel à l’égalité entre les femmes et les hommes (CIEFH), le 8 mars 2018, et du Grenelle de lutte contre les violences conjugales organisé en 2019. Il constitue la feuille de route gouvernementale autour de quatre axes prioritaires :
 
 <!-- p. 11 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 11 -->
 
 - Amplifier la lutte contre les violences faites aux femmes, premier pilier de la grande cause, afin d’assurer leur protection immédiate et la prise en charge des victimes sur l’ensemble du territoire et de sanctionner les auteurs de violences sexuelles de manière plus effective. Une nouvelle étape décisive sera franchie cette année grâce à la loi intégrale ;
 
@@ -232,7 +230,6 @@ Néanmoins, les violences sexistes et sexuelles (VSS) constituent un phénomène
 La proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants, examinée à l’Assemblée nationale depuis le 1er octobre 2026, a notamment pour objectifs de réformer le système judiciaire et renforcer la réponse pénale aux VSS, et de créer un cadre juridique adéquat pour la lutte contre les cyberviolences sexistes et sexuelles. Elle comprend aussi un volet important relatif à la prévention et à la formation des professionnels (forces de sécurité, magistrats, professionnels de santé, enseignants, employeurs et salariés).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### Cette proposition de loi s’inscrit dans une stratégie globale et coordonnée mobilisant l’ensemble du Gouvernement autour de cinq objectifs stratégiques :
 
@@ -267,7 +264,6 @@ Le DPT Égalité est structuré en sept axes stratégiques : le premier est déd
 - Axe 3 : Améliorer la santé des femmes ;
 
 <!-- p. 13 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 13 -->
 
 - Axe 4 : Promouvoir l’égalité professionnelle et l’autonomisation économique des femmes ;
 
@@ -296,7 +292,6 @@ Les crédits mobilisés au titre du déploiement de la politique sur le territoi
 L’augmentation de la somme des crédits concourant à la politique transversale résulte d’une identification plus fine et plus exacte des crédits de la part des ministères responsables des programmes en cohérence avec les recommandations émises par l’inspection des Finances (IGF) et l’inspection des affaires sociales (IGAS) dans le cadre de leur mission relative à la budgétisation intégrant l’égalité (BIE) conduite en 2024-2025.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Au total, 69 programmes (contre 64 en 2026) participent à l’élaboration du DPT au titre du PLF 2027, dont 56 valorisent leurs crédits (contre 53 en 2026). 13 programmes, qui n’ont pas la capacité de produire une valorisation de leurs crédits, participent uniquement par une contribution littéraire (11 en 2026).
 
@@ -355,7 +350,6 @@ Le ministère chargé de l’Égalité entre les femmes et les hommes inscrit so
 Ils soutiennent en premier lieu les associations spécialisées, au niveau national et dans les territoires, qui portent des dispositifs d’information, d’orientation et d’accompagnement des femmes victimes de toutes formes de violences et contribuent à la prise en charge des auteurs de violences conjugales. Ils sont également destinés au soutien des associations, agréées par les préfets, pour leurs missions d’accès aux droits.
 
 <!-- p. 15 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 15 -->
 
 Le P137 est également impacté par la dynamique de l’aide universelle d’urgence pour les victimes de violences conjugales et de l’aide financière d’insertion sociale pour les personnes en parcours de sortie de la prostitution, dont le montant a été revalorisé au niveau du RSA au 1er décembre 2025. Enfin, les crédits le P137 soutiennent des actions structurantes et des initiatives innovantes pour favoriser l’autonomie économique des femmes, promouvoir l’égalité professionnelle entre les femmes et les hommes et diffuser la culture de l’égalité dès le plus jeune âge, dans le cadre de partenariats engageant différents acteurs et financeurs locaux, nationaux et européens.
 
@@ -378,7 +372,6 @@ En 2019, à l’issue du Grenelle de lutte contre les violences conjugales, plus
 #### La politique publique en matière de santé tend à mieux prendre en compte le genre pour analyser plus précisément les pathologies, formuler de nouvelles hypothèses de recherche et construire des stratégies de prévention et de
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Annexe au projet de loi de finances : Document de politique transversale -->
 
 traitement. La stratégie nationale de santé à 10 ans, proposée en 2023, a pour ambition d’intégrer une dimension de genre. La stratégie nationale de santé sexuelle 2017-2030 vise à améliorer la santé sexuelle et reproductive dans une démarche globale. Dans le cadre du Plan interministériel pour l’égalité entre les femmes et les hommes 2023-2027, un axe dédié est consacré à la santé des femmes, avec pour objectif d’élaborer une stratégie globale visant à améliorer la santé sexuelle et reproductive, à mieux prendre en compte les spécificités de la santé des femmes et à renforcer leur accès aux soins. La stratégie nationale de lutte contre l’endométriose, lancée en 2022, prévoit d’améliorer la prise en charge de cette maladie encore trop mal diagnostiquée. Enfin, la liberté de recourir à l’IVG, droit fondamental des femmes à disposer de leur corps, est inscrite dans la Constitution depuis 2024. Les violences sexistes et sexuelles constituent également un enjeu majeur de santé publique. Elles touchent très majoritairement les femmes et entraînent des conséquences durables : traumatismes physiques, troubles psychiques, conduites à risque, difficultés de santé sexuelle et reproductive. Elles restent néanmoins insuffisamment repérées dans le système de santé. La formation des professionnels au dépistage systématique et à l’orientation des victimes constitue un levier essentiel.
 
@@ -397,7 +390,6 @@ La stratégie déployée à l’échelle interministérielle repose sur l’impl
 La directive européenne du 10 mai 2023 sur l’égalité et la transparence des rémunérations prévoit de renforcer l’application du principe d’égalité des rémunérations entre les femmes et les hommes pour un même travail ou un travail de même valeur par la transparence des rémunérations et les mécanismes d’application du droit. Le projet de loi portant transposition de la directive européenne sur la transparence salariale, présenté en Conseil des ministres le 10 septembre 2026, prévoit de faire évoluer l’Index national.
 
 <!-- p. 17 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 17 -->
 
 #### Dans le cadre du nouvel écosystème pour l’emploi dessiné par la loi pour le plein emploi de décembre 2023, l’accord-cadre avec France Travail est renouvelé en 2026 pour intégrer pleinement les enjeux d’égalité entre les femmes et les hommes à la réforme.
 
@@ -422,7 +414,6 @@ Une attention particulière est portée aux temps péri et extra scolaires, à l
 La contribution des ministères à la réalisation de cet objectif de la politique transversale s’élève à 2,52 Mds€ en CP pour 2027. La pauvreté et l’exclusion sociale, quelle qu’en soit la forme, touchent davantage, et de manière disproportionnée, les femmes. Le système socio-fiscal français est une brique fondamentale de la prévention de la pauvreté des
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### femmes ; aussi les ministères chargés du Logement, des Solidarités, du Travail et de l’Emploi, et des Outre-mer sont les principaux contributeurs de cet axe.
 
@@ -445,14 +436,12 @@ La mobilisation en faveur du fonds de soutien aux organisations féministes (FSO
 Selon le Conseil de l’Europe, la budgétisation intégrant l’égalité (BIE) peut être définie comme « une application de l’approche intégrée de l’égalité entre les femmes et les hommes dans le processus budgétaire, impliquant une évaluation des budgets existants dans une perspective de genre à tous les niveaux du processus budgétaire, ainsi qu’une restructuration des revenus et des dépenses dans le but de promouvoir l’égalité entre les femmes et les hommes. » Il s’agit à la fois d’une démarche analytique et informative visant à prendre en compte la perspective de genre dans tout le cycle du processus budgétaire, et d’une démarche transformative, puisqu’elle prévoit également, le cas échéant, de réorienter les recettes et les dépenses afin de prendre en compte l’objectif d’égalité (ou une réduction des inégalités) entre les femmes et les hommes. Dans le sillage de nombreux pays de l’OCDE et de l’Union européenne, et d’une pratique qui se développe dans les collectivités territoriales, l’État français s’engage dans une première mise en œuvre de la budgétisation intégrant l’égalité.
 
 <!-- p. 19 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 19 -->
 
 #### Ainsi, d’une part, les ministères contributeurs à ce présent DPT sont particulièrement attentifs à valoriser leurs actions et leurs crédits participant à la mise en œuvre de la politique d’égalité entre les femmes et les hommes.
 
 D’autre part, un nouveau Jaune « Impact du budget sur l’égalité entre les femmes et les hommes » a été annexé pour la première fois au PLF 2026, avec l’éducation comme première thématique, et notamment un focus sur « Filles et Maths ». Pour 2027, cet exercice approfondit la question de l’éducation et de l’orientation avec le ministère de l’Éducation nationale autour du plan « Filles et Maths ». Il comporte également une présentation des objectifs du plan « Femmes et agriculture », initié en février 2026 par le ministère de l’Agriculture, de l’Agroalimentaire et de la Souveraineté alimentaire, ainsi qu’une présentation par les ministères économiques et financiers de la réforme de l’individualisation du taux d’imposition sur les revenus, effective depuis septembre 2025. Les thématiques et les ministères concernés ont vocation à être étendus lors des prochains exercices budgétaires. Ainsi, les deux exercices, DPT « Égalité » et Jaune « Impact du budget sur l’égalité » sont complémentaires : le DPT donne une photographie annuelle de l’engagement de l’État, alors que le Jaune propose une perspective de transformation grâce aux politiques publiques.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### RECAPITULATION DES AXES, SOUS-AXES ET OBJECTIFS DE PERFORMANCE
 
@@ -501,7 +490,6 @@ OBJECTIF DPT-73 : Améliorer la mobilité des étudiantes étrangères vers les 
 OBJECTIF DPT-74 : Augmenter la part des crédits bilatéraux ayant un marqueur "genre" OBJECTIF DPT-76 : Augmenter la part des femmes dans les formations et stages financés par la DCSD
 
 <!-- p. 21 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 21 -->
 
 ## Évaluation des crédits consacrés à la politique transversale
 
@@ -577,7 +565,6 @@ OBJECTIF DPT-74 : Augmenter la part des crédits bilatéraux ayant un marqueur "
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 23 -->
 
 #### AUTRES PROGRAMMES CONCOURANT A LA POLITIQUE TRANSVERSALE
 
@@ -600,7 +587,6 @@ P109 Aide à l'accès au logement Axe : Promouvoir les droits des femmes à l’
 # AXE 1 : Egalité entre les femmes et les hommes
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Objectifs concourant à la politique transversale de cet axe
 
@@ -627,7 +613,6 @@ Depuis le 2 février 2026, une nouvelle modalité de réponse a été mise en pl
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 27 -->
 
 Précisions méthodologiques
 
@@ -670,7 +655,6 @@ Mode de calcul :
 1.2.1 : Nombre de femmes victimes d’au moins une forme de violence / nombre total de femmes reçues par les CIDFF.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Annexe au projet de loi de finances : Document de politique transversale -->
 
 1.2.2 : Nombre de femmes reçues en entretien, en situation de monoparentalité / Nombre de femmes bénéficiaires ayant un enfant à charge. Définition de femme en situation de monoparentalité utilisée : toute femme ayant un enfant à charge et étant soit veuve, soit en cours de séparation, soit célibataire est considérée comme étant en situation de monoparentalité.
 
@@ -701,7 +685,6 @@ La trajectoire sera notamment soutenue par l’extension des conventions plurian
 L’égalité professionnelle s’inscrit parmi les priorités du Plan interministériel pour l’égalité entre les femmes et les hommes « Toutes et tous égaux » 2023-2027. Les crédits du programme 137 soutiennent des projets structurants à fort impact portés par une trentaine d’associations nationales. Ils permettent aussi d’impulser, en partenariat avec des collectivités territoriales et des acteurs locaux, des projets pour développer l’entrepreneuriat des femmes, soutenir l’insertion professionnelle des femmes les plus éloignées de l’emploi ou encore promouvoir la mixité des filières, en particulier dans les secteurs professionnels en tension ou d’avenir comme le numérique.
 
 <!-- p. 29 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 29 -->
 
 Sur les territoires, cette politique est mise en œuvre par le réseau régional des droits des femmes (DRDFE et DREETS). Au regard des compétences en matière de développement économique confiées aux conseils régionaux, les actions en faveur de l’égalité professionnelle et de l’autonomie économique des femmes s’inscrivent logiquement dans des partenariats avec les régions, notamment à travers les plans d’actions régionaux en faveur de l’entrepreneuriat des femmes (PAREF).
 
@@ -733,7 +716,6 @@ Sous indicateur 2.1.1 : Ratio (%) = crédits du programme 137 exécutés par le 
 Sous-indicateur 2.1.2 : Ratio (%) = subventions du programme 137 versées aux projets associatifs dédiés à l’égalité professionnelle au niveau central / montant des recettes totales (P137 et hors P137) de ces projets (moyenne).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Sources  : Suivi au niveau du service central et enquête auprès des directrices régionales et directeurs régionaux aux droits des femmes (DRDFE) ; comptes-rendus financiers des partenaires associatifs ; consolidation DGCS-SDFE.
 
@@ -754,7 +736,6 @@ Afin de renforcer cette dynamique, la première stratégie nationale de lutte co
 Le décret n° 2025-1444 du 30 décembre 2025 élargit les missions et la composition des commissions départementales aux acteurs de la protection de l’enfance. Une circulaire interministérielle est en préparation afin de préciser les modalités de mise en œuvre de la stratégie nationale dans les départements, ainsi qu’un guide pratique destiné à l’ensemble des membres des commissions départementales. Le nombre de PSP est en progression avec 921 personnes en PSP en 2025 (898 en 2024) et 2547 personnes suivant ou ayant suivi un PSP depuis 2017. 128 associations locales sont agréées pour accompagner les personnes en PSP.
 
 <!-- p. 31 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 31 -->
 
 Les moyens financiers qui leur sont alloués sur le programme 137 visent à soutenir la montée en charge de leur activité et à améliorer leur accompagnement. En 2026, l’appel à projets régional de 3,9 M€ financé par les crédits du fonds AGRASC permet de soutenir 53 projets associatifs dans les territoires et 5 projets d’ampleur nationale.
 
@@ -791,7 +772,6 @@ La mise en œuvre de la première stratégie nationale de lutte contre la prosti
 La progression attendue du nombre de personnes engagées dans un PSP conduit à renforcer les moyens consacrés en 2027 à leur accompagnement par les associations agréées (+9,6 % par rapport à la LFI 2026).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Programmes concourant à la politique transversale de cet axe
 
@@ -820,7 +800,6 @@ La prévention et la lutte contre les violences sexistes et sexuelles est une pr
 En 2027, la priorité sera donnée au financement des actions de cette politique prioritaire. Les crédits du programme 137 soutiennent en premier lieu les associations qui portent les dispositifs d’information, d’orientation et d’accompagnement des femmes victimes de toutes formes de violences, et contribuent à la prise en charge des auteurs de violences conjugales.
 
 <!-- p. 33 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 33 -->
 
 La plateforme nationale d’écoute téléphonique pour les femmes victimes de violences 3919 est en service 24h/24 et 7j/7 depuis 2021.
 
@@ -841,7 +820,6 @@ Afin de faciliter la structuration et le déploiement de ces actions, 24 convent
 L’index de l’égalité professionnelle entre les femmes et les hommes qui mesure les écarts de rémunérations, est désormais étendu aux trois versants de la fonction publique. Il va évoluer à la suite de l’adoption en mai 2023 de la directive européenne sur la transparence salariale qui devrait être transposée en droit français en 2026. Une nouvelle impulsion sera donnée au label Égalité professionnelle à travers le rapprochement avec le label Diversité afin de simplifier les démarches des entreprises et des organismes publics.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Les actions visant à favoriser la mixité des métiers et l’élargissement des orientations professionnelles seront poursuivies, notamment dans les secteurs de l’informatique, du numérique et des nouvelles technologies, pour encourager les filles à choisir ces filières et agir sur les stéréotypes et les représentations genrées.
 
@@ -866,7 +844,6 @@ Enfin, les orientations de la diplomatie féministe répondent aux priorités d�
 # AXE 2 : Combattre les violences faites aux femmes, protéger les victimes et prévenir la récidive
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Présentation
 
@@ -897,7 +874,6 @@ Parallèlement, des stratégies nationales spécifiques ont été déployées af
 - le Plan national de lutte contre les mutilations sexuelles féminines, lancé en 2019, repose sur quatre objectifs : sensibilisation, prévention et repérage ; accompagnement et prise en charge ; amélioration des connaissances ; coordination locale renforcée. Il a été complété en 2025 par un Plan francilien de lutte contre les mutilations sexuelles féminines, compte tenu de la prévalence de ces violences sur ce territoire ;
 
 <!-- p. 37 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 37 -->
 
 - face aux évolutions du système prostitutionnel, marquées notamment par le développement de nouvelles formes d’exploitation sexuelle, l’essor des pratiques en ligne et l’augmentation préoccupante des situations de prostitution chez les mineures, la première Stratégie nationale de lutte contre le système prostitutionnel et l’exploitation sexuelle a été lancée le 2 mai 2024. Elle poursuit les actions engagées dans le cadre du plan de lutte contre la prostitution des mineurs de 2021 et vise à renforcer la lutte contre toutes les formes de prostitution et d’exploitation sexuelle, conformément à la loi du 13 avril 2016 ;
 
@@ -936,7 +912,6 @@ Depuis 2019, le cadre juridique de protection des victimes a été substantielle
 - le renforcement du suivi des auteurs de violences conjugales, notamment lors de leur sortie de détention, afin de prévenir la récidive et de mieux protéger les victimes (décret du 24 décembre 2021) ;
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### Lutte contre les violences sexuelles et sexistes
 
@@ -977,7 +952,6 @@ Cet arsenal normatif s’est accompagné du déploiement de nombreux dispositifs
 - le déploiement de la procédure de dépôt de plainte dans les hôpitaux ;
 
 <!-- p. 39 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 39 -->
 
 - la création de 11 700 places d’hébergement dédiées aux femmes victimes de violences, dont le nombre a plus que doublé depuis 2017.
 
@@ -1014,7 +988,6 @@ La protection des victimes s’inscrit également dans une approche prenant en c
 #### Une politique renforcée de suivi des auteurs et de prévention de la récidive
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Annexe au projet de loi de finances : Document de politique transversale -->
 
 La lutte contre les violences faites aux femmes implique également d’agir auprès des auteurs afin de prévenir la récidive et de mieux évaluer la dangerosité des situations :
 
@@ -1041,7 +1014,6 @@ Enfin, le ministère chargé de l’Égalité soutient des dispositifs spéciali
 Si des avancées majeures ont été réalisées ces dernières années, la poursuite de cette mobilisation demeure nécessaire pour renforcer le repérage des violences, améliorer l’accès aux dispositifs d’accompagnement, garantir une prise en charge homogène sur l’ensemble du territoire et agir durablement sur les causes structurelles des violences faites aux femmes.
 
 <!-- p. 41 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 41 -->
 
 ## Objectifs concourant à la politique transversale de cet axe
 
@@ -1089,7 +1061,6 @@ LEGT : lycées d’enseignement général et technologique.
 LP : lycées professionnels.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### JUSTIFICATION DES CIBLES
 
@@ -1123,7 +1094,6 @@ Au lycée professionnel enfin, après une amélioration constatée depuis 2024 e
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 43 -->
 
 Précisions méthodologiques
 
@@ -1166,7 +1136,6 @@ Pour lutter contre les violences physiques crapuleuses, la gendarmerie nationale
 L’évolution du nombre de victimes de violences physiques non crapuleuses et sexuelles rend compte des actions visant notamment à favoriser la dénonciation des faits et la prise en charge des victimes :
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - le traitement systématique de toutes les situations de VIF, avec une doctrine rénovée entraînant l’ouverture obligatoire d’une enquête et des actions préventives (saisie des armes, inscription SIP …) ;
 
@@ -1212,7 +1181,6 @@ Le nombre de victimes de violences physiques non crapuleuses et violences sexuel
 Les consolidations effectuées par le SSMSI après la remontée de données, ainsi que la requalification de procédures peuvent entraîner a posteriori des modifications de données des RAP et des PAP.
 
 <!-- p. 45 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 45 -->
 
 Source des données :
 
@@ -1241,7 +1209,6 @@ Selon l’enquête « Vécu et ressenti en matière de sécurité » (VRS) mené
 La lutte contre toutes les formes de violences faites aux femmes constitue le premier pilier de la politique publique d’égalité entre les femmes et les hommes, érigée en grande cause depuis 2017. Des actions spécifiques sont mises en œuvre en matière d’accueil, d’écoute et d’orientation des victimes, au travers notamment d’un service d’accueil téléphonique apportant une écoute spécifique, un conseil de premier niveau et une orientation vers les structures locales les plus adaptées. Un soutien financier est ainsi apporté au « 3919 », numéro d’appel, d’écoute et d’orientation à destination des femmes victimes de toutes formes de violences. Il est anonyme et accessible 7 jours sur 7 et 24h sur 24 (depuis 2021), gratuit depuis les téléphones fixes et mobiles en métropole, comme en Outre-mer.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Ce service s’appuie sur la permanence téléphonique « 3919 – Violences Femmes info », gérée par la Fédération nationale solidarité femmes (FNSF), et sur la mise en réseau avec les autres numéros téléphoniques nationaux et les activités portées par leurs principaux partenaires associatifs avec lesquels une convention de partenariat a été conclue. Le 3919 assure ainsi un premier accueil des femmes victimes de violences, en les orientant vers les associations nationales ou locales partenaires les mieux à même d’apporter une réponse adaptée, complète, directe sur les violences faites aux femmes en particulier au sein du couple. Ce dispositif a évolué vers un fonctionnement 7 jours sur 7 et 24h sur 24. L’amplitude des horaires d’ouverture précédemment proposée n’était en effet pas suffisante, affectant notamment la prise en charge de certains appels émis depuis l’Outre-mer. Par ailleurs, depuis fin 2023, un système d’interprétariat simultané est déployé afin de lever les barrières linguistiques rencontrées par les femmes allophones et créolophones en Outre-mer. Ce dispositif propose plus de 200 langues, parmi lesquelles le créole antillais, l’aluku (Guyane), le créole des Antilles françaises, le créole haïtien et le mahorais. En 2025, pour répondre aux besoins spécifiques de La Réunion, l’offre a été élargie au créole réunionnais. La plateforme téléphonique a aussi été rendue accessible aux personnes en situation de handicap. Ces évolutions répondent aux engagements conventionnels contractés au niveau international par la France. Dans ce contexte de montée en charge de l’activité de la plateforme téléphonique, un indicateur permet de suivre les engagements contractuels définis avec la structure gestionnaire en matière d’amélioration des taux de réponse aux appels.
 
@@ -1278,14 +1245,12 @@ Les travaux engagés depuis 2022 par la FNSF ont permis de renforcer l’équipe
 L’évolution constatée entre 2024 et 2025 (-3 points) s’explique par l’augmentation importante du nombre d’appels reçus (+12 % par rapport à 2024), conjuguée à l’allongement du temps d’écoute résultant de situations souvent plus complexes et de violences plus abondamment verbalisées. Afin d’enrichir le travail d’écoute et renforcer les compétences mobilisées pour répondre aux appelantes et à leurs récits de plus en plus complexes, de nombreuses formations et des actions d’accompagnement ont été organisées en 2025 et 2026.
 
 <!-- p. 47 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 47 -->
 
 Enfin, il convient de souligner que la ligne a été particulièrement visée en 2025 par des appels « parasites » (+10 % en 2025) à très forte dimension masculiniste au détriment des publics pour lesquels cette ligne a été mise en service, réduisant mécaniquement les capacités de prise en charge des appels relevant de l’objet du 3919.
 
 La progression de la qualité de service a néanmoins été maintenue pour 2026 et doit se poursuivre les années suivantes. L’objectif est d’atteindre un taux d’appels traités de 95 % et de le maintenir à ce niveau à la faveur d’un renforcement du fonctionnement de la plateforme. Cette dynamique continuera d’être soutenue par les moyens humains renforcés prévus par la convention d’objectifs et de moyens conclue pour la période 2024-2026 (5,3 M€ par an), qui sera renouvelée pour la période 2027-2029.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Programmes concourant à la politique transversale de cet axe
 
@@ -1314,7 +1279,6 @@ Les femmes s’avèrent particulièrement exposées à certaines formes de vols 
 À ce titre, la police nationale est mobilisée pour améliorer l’accueil, aussi bien physique que numérique.
 
 <!-- p. 49 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 49 -->
 
 - L’accueil physique L’accueil physique reste le premier contact entre l’usager/victime et la police nationale. Créés en 2014 dans chaque service de sécurité publique, les référents accueil sont au nombre de 523. Ils sont chargés d’organiser, de coordonner et d’évaluer le service d’accueil du commissariat. Ils sont les conseillers techniques du chef de service et apportent un soutien aux agents assurant la mission d’accueil. La qualité de l’accueil du public repose d’abord sur une information claire et exhaustive. A cette fin, la police nationale a standardisé et rationalisé les affichages obligatoires conformément à l’instruction DGPN n° 16/2025 du 3 juillet 2025 portant sur les modalités d’accueil du public dans les services territoriaux de la police nationale.
 
@@ -1333,7 +1297,6 @@ Par ailleurs, le déploiement de nouveaux dispositifs numériques, tels que « v
 La PNAV, créée par le décret n° 2022-337 du 10 mars 2022 en lieu et place du portail de signalement des violences sexuelles et sexistes (PSVSS), a élargi son champ à toutes les formes de violence et permet la prise en compte de nouvelles infractions telles que les violences conjugales, le cyber harcèlement, la haine, les infractions discriminatoires. Ce signalement prend la forme d’une conversation personnalisée et adaptée avec un policier formé, disponible 24h/24 et 7 jours sur 7. La plateforme est accessible via les sites www.masecurite.fr, www.service-public.fr et www.arretonslesviolences.gouv.fr.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Annexe au projet de loi de finances : Document de politique transversale -->
 
 A chaque prise de contact, dans le cas où l’usager a laissé ses coordonnées, une fiche de signalement est rédigée en vue d’un dépôt de plainte ou pour sensibiliser s’agissant d’une problématique locale à prendre en compte. En cas de refus de dépôt de plainte et malgré l’existence d’une infraction pénale, le policier de la plateforme doit tout de même orienter la personne vers des dispositifs de prise en charge des victimes. Dans tous les cas, l’accent doit être mis sur la prise de plainte, surtout si les faits sont récents.
 
@@ -1360,7 +1323,6 @@ Les services de police sont organisés pour prendre en charge les victimes de vi
 Depuis 2020, le dispositif bracelet anti-rapprochement (BAR) a été déployé sur l’ensemble du territoire national. Il consiste à contrôler, par le biais d’un système de surveillance électronique mobile, l’interdiction faite à une personne surveillée de se rapprocher de la victime afin d’éviter la commission ou la réitération de violences conjugales.
 
 <!-- p. 51 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 51 -->
 
 - Expérimenté en novembre 2021, le dispositif de prises de plainte hors des locaux de police au profit des victimes de violences conjugales, intrafamiliales et sexuelles a été généralisé début 2023. Les victimes de ces infractions se voient ainsi proposer la possibilité de déposer plainte en milieu hospitalier, dans les locaux d’associations d’aide aux victimes et dans les maisons des femmes (structures de prise en charge pluridisciplinaires des femmes victimes de violences). Au 1er juin 2025, 166 conventions ont été signées par la police nationale (hors PP) avec 421 établissements de santé (dont 354 hôpitaux). Plus de 635 plaintes ont été prises hors les murs dont 80 % en structures hospitalières ;
 
@@ -1379,7 +1341,6 @@ En 2025, la police nationale compte 80 psychologues en commissariat (dont 5 en O
 Les délégations départementales/locales d’aide aux victimes offrent un accompagnement individualisé et pluridisciplinaire des victimes. Les démarches proactives des services territoriaux de police auprès des acteurs locaux ont permis de densifier progressivement le maillage territorial des intervenants sociaux en commissariat (ISC), lesquels sont désormais présents sur le ressort de la quasi-totalité des directions départementales de police nationale. Outre leur action auprès des victimes, ces professionnels interviennent également au profit des tiers (familles de victimes, témoins notamment) et des auteurs dans un objectif de prévention de la récidive.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### II. LA FORMATION ET LA SENSIBILISATION DES PERSONNELS DE LA POLICE NATIONALE A L’ÉGALITÉ FEMMES-HOMMES
 
@@ -1404,7 +1365,6 @@ La sensibilisation des agents de la police nationale au cours de leur carrière 
 Elle est obligatoire pour les policiers de voie publique primo-intervenants, les plaintiers, les enquêteurs, les opérateurs CIC et les personnels chargés de l’accueil.
 
 <!-- p. 53 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 53 -->
 
 - La formation « Les violences conjugales » est une formation spécialisée, proposée dans le cadre du « Cursus Violences Intra-Familiales » proposé aux policiers généralistes susceptibles de traiter ce type d’affaires. Elle est également inscrite, dans un format enrichi et plus long, dans le cadre du « Cursus Brigade de Protection des Familles (BPF) » réservé aux enquêteurs affectés dans ces unités.
 
@@ -1439,7 +1399,6 @@ Cette formation inclut l’étude des récents dispositifs et instructions spéc
 Le programme 162 – Interventions territoriales de l’État (PITE) sera composé, en 2027, de huit actions régionales ou interrégionales, de nature interministérielle, présentant un enjeu territorial majeur et la nécessité d’une rapidité d’action de l’État ou d’accélération d’un plan complexe. Inscrire ces actions au PITE contribue à optimiser leur mise en œuvre, en mettant à la disposition du préfet de région une enveloppe budgétaire unique et interministérielle.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
 
@@ -1466,7 +1425,6 @@ Les actions liées à la mise en œuvre de cet objectif sont financées à haute
 La gendarmerie nationale a pour mission d’assurer la paix et la sécurité publiques sur près de 95 % du territoire national. Le programme 152 porte les crédits destinés à assurer l’ordre et la sécurité publiques, la sécurité routière, les missions de police judiciaire et de concours à la justice, les ressources humaines et logistiques et l’exercice des missions militaires.
 
 <!-- p. 55 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 55 -->
 
 #### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
 
@@ -1513,7 +1471,6 @@ La parole des victimes de violences conjugales et sexuelles est délicate à rec
 Depuis le début de l’année 2026, ce sont en moyenne près de 600 demandes qui sont quotidiennement traitées (et plus d’1,4 million d’interactions traitées depuis la création de la BNUM en 2018). La satisfaction du service apporté par la brigade numérique reste à un niveau élevé avec une note de 9,1/10 laissée par les usagers. Les victimes peuvent désormais être orientées et accompagnées de chez elles dans leurs premières démarches par des gendarmes formés. En 2025, la brigade numérique a ainsi reçu 8 870 signalements liés aux violences sexuelles, sexistes conjugales ou intrafamiliales ayant donné lieu à la rédaction de 2 948 procédures et générés le déclenchement de 874 interventions.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Afin d’encourager les dépôts de plaintes, l’action de la gendarmerie s’inscrit en outre dans une démarche partenariale, tant avec les différentes plateformes de signalement et d’accompagnement des victimes (protocole de coopération opérationnelle avec le numéro d’écoute national « 3919 - Violences femmes info »), qu’avec d’autres partenaires institutionnels (conventions avec les établissements hospitaliers pour recueillir des plaintes directement à l’hôpital).
 
@@ -1542,7 +1499,6 @@ Au niveau local, la gendarmerie a créé des structures et des moyens consacrés
 - 100 officiers adjoints prévention de la délinquance (OAP), adjoints aux commandants de groupement de gendarmerie départementale (GGD), en charge des fonctions de correspondants départementaux de
 
 <!-- p. 57 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 57 -->
 
 « lutte contre les violences intrafamiliales », suivent et animent, en partenariat avec les différents acteurs locaux, les actions conduites dans ce domaine ;
 
@@ -1573,7 +1529,6 @@ Une circulaire interne à la gendarmerie apporte des précisions sur les droits 
 L’ensemble de ces mesures a été renforcé par la création du Fichier de Prévention des Violences Intrafamiliales (FPVIF). Déployé sur l’ensemble du territoire depuis 2024, le FPVIF permet la consultation simultanée d’informations contenues dans 7 fichiers ciblés (TAJ, FPR, SIA, FINIADA, BDSP SIP, FNPC, PPN), afin de disposer d’une vision globale de la situation judiciaire et pénale d’un mis en cause/prévenu/auteur ou d’une victime de violences conjugales.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### 1.7. Lutter contre la délinquance associée : la traite des êtres humains et les crimes de haine
 
@@ -1600,7 +1555,6 @@ Un nouveau plan d’action pour la promotion de l’égalité, de la diversité 
 Pour y parvenir, la mission des 750 référents égalité et diversité (RED) consiste à mener des campagnes de sensibilisation destinées à prévenir et traiter les situations de harcèlements, de discriminations (stéréotypes/préjugés) et de violences. Capteurs d’alerte, ils relayent aux échelons de commandement toutes les situations dont ils ont connaissance au titre notamment de la prévention des risques professionnels, et aident à orienter les victimes vers les intervenants spécialisés (médecins, psychologues, assistants sociaux, concertation, etc.) le cas échéant. En 2025, le réseau des RED a ainsi sensibilisé 20 285 militaires et civils.
 
 <!-- p. 59 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 59 -->
 
 Par ailleurs, tous les personnels de la gendarmerie sont sensibilisés à ces sujets lors de leur formation initiale et dans le cadre de la formation tout au long de la vie professionnelle. A ce titre, 9 168 élèves ont suivi les cours de déontologie dont le module relatif aux discriminations sur l’année de scolarité 2025.
 
@@ -1633,7 +1587,6 @@ Le programme 216 « Conduite et pilotage des politiques de l’intérieur », pi
 - ainsi qu’aux moyens généraux du ministère de l’intérieur, du secrétariat général du comité interministériel de prévention de la délinquance et de la radicalisation (SG-CIPDR) et du fonds associé, le fonds interministériel de prévention de la délinquance (FIPD).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
 
@@ -1664,7 +1617,6 @@ L’expertise de terrain et les retours d’expérience ont permis d’articuler
 \2. Promouvoir une culture de l’égalité professionnelle et de la diversité : il s’agit de renforcer les dispositifs de formation à tous les niveaux d’organisation du ministère pour construire une réelle culture de l’égalité et sensibiliser tous les agents par des actions de communication. 3. Agir pour l’égalité des rémunérations et des trajectoires professionnelles : au cours des dix dernières années, le ministère s’est fortement engagé dans la féminisation des emplois, notamment ceux de l’encadrement supérieur. En 2025, les femmes représentaient 37,7 % de l’encadrement supérieur du ministère, soit plus de 10 points supplémentaires en 10 ans. Le plan prévoit d’analyser l’impact de facteurs qui induisent des écarts de rémunération (congés familiaux, temps partiel, sur-représentation des corps, démographie des corps, mobilité, etc.). En 2025, le taux de primo-nominations équilibrées est passé à 43,6 % au ministère de l’intérieur (au lieu de 39,39 % en 2024).
 
 <!-- p. 61 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 61 -->
 
 \4. Favoriser l’équilibre entre la vie professionnelle, personnelle et familiale : l’équilibre vie professionnelle - vie privée constitue un enjeu d’égalité professionnelle. Le plan vise notamment à faciliter le retour à la vie professionnelle qui fait suite au congé maternité et/ou l’obtention d’une place en crèche et à développer des outils au service du déploiement du télétravail. 5. Lutter contre les violences sexistes et sexuelles : le plan vise à mieux sensibiliser sur le sujet des violences sexistes et sexuelles, à impliquer et responsabiliser l’encadrement, à agir après un fait de violences et à accompagner les victimes.
 
@@ -1687,7 +1639,6 @@ Quelques exemples d’actions peuvent être citées :
 Dès 2020, la stratégie nationale de prévention de la délinquance (2020-2024) a consacré la prévention des violences faites aux femmes et l’aide aux victimes comme un programme prioritaire de la politique de prévention de la délinquance. Elle a ainsi créé une nouvelle dynamique mobilisant autour d’elle les services de l’État, les collectivités territoriales et les réseaux associatifs, dans une logique interministérielle. La nouvelle stratégie nationale de prévention de la délinquance (2026-2030), diffusée en avril 2026, conforte cette priorité au sein du programme D de prévention de la délinquance piloté par le Secrétariat général du Comité interministériel de Prévention de la Délinquance (SG-CIPDR). En 2025 et 2026, la circulaire d’orientation annuelle pour l’emploi des crédits du fonds interministériel de prévention de la délinquance (FIPD) a poursuivi ses recommandations en faveur de l’égalité entre les femmes et les hommes par la priorisation de la prévention et de lutte contre les violences. Le soutien aux partenaires sur le terrain repose sur des co-financements auxquels le FIPD contribue par sa dotation déconcentrée en préfecture. Ce pilotage, au plus près des réalités, laisse une large place à l’initiative locale et au droit à l’expérimentation.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Concernant l’exécution des crédits 2025, les préfectures ont poursuivi leur effort en direction des victimes les plus vulnérables. De manière concrète, la prévention de la délinquance a mobilisé sur ce sujet près de 18,5 M€ en AE et 19,1 M€ en CP, représentant près de 40 % de l’enveloppe du SG-CIPDR.
 
@@ -1725,7 +1676,6 @@ La politique publique en matière d’accès au droit et à la justice permet à
 Le programme 101 met en œuvre les quatre composantes de cette politique : l’aide juridictionnelle (action 1), l’aide à l’accès au droit (action 2), l’aide aux victimes d’infractions pénales (action 3), la médiation (dont la médiation familiale) et les espaces de rencontre (action 4).
 
 <!-- p. 63 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 63 -->
 
 #### 1. L’aide juridictionnelle
 
@@ -1751,7 +1701,6 @@ L’aide juridictionnelle contribue plus spécifiquement à la lutte contre les 
 L’aide à l’accès au droit est mise en œuvre par les 101 conseils départementaux de l’accès au droit (CDAD) et par les 4 conseils de l’accès au droit (CAD) en leur qualité de pilotes de la politique publique d’aide à l’accès au droit à l’échelle d’un territoire. En 2025, les CDAD/CAD ont participé au financement de 3 051 point-justice (dont 149 maisons de justice et du droit – MJD - et 1 030 Point-Justice dans les structures France Services répartis sur l’ensemble du territoire national) qui proposent une offre en termes d’information ou de consultation juridique qui peut être soit généraliste, soit à destination de publics spécifiques comme les femmes victimes de violences intrafamiliales (VIF). En 2025, il existait 25 Point-Justice « femmes victimes de VIF ». Ces structures ont reçu 9 975 personnes.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Dans tous les Point-Justice confondus, 50 244 personnes ont été reçues pour des questions liées aux VIF.
 
@@ -1784,7 +1733,6 @@ Parmi les modalités de l’accompagnement dispensé par les associations locale
 - Le « téléphone grave danger » prévu à l’article 41-3-1 du code de procédure pénale, qui est attribué par le procureur de la République aux personnes victimes de violences en cas de grave danger (violences de la part du conjoint ou ex-conjoint, partenaire ou ex-partenaire lié par un pacte civil de solidarité, concubin ou ex-concubin, viol). Il permet à la victime d’alerter immédiatement, via une plate-forme de téléassistance, les forces de l’ordre et de bénéficier d’interventions prioritaires. Fin 2025, 7 170 TGD étaient déployés dans les juridictions.
 
 <!-- p. 65 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 65 -->
 
 - Le bracelet anti-rapprochement (BAR), dispositif permettant de déclencher un système d’alerte lorsqu’un porteur de bracelet s’approche d’une victime. Le programme 101 finance l’accompagnement, par les associations d’aide aux victimes, des femmes dont le conjoint ou ex-conjoint violent est porteur du bracelet.
 
@@ -1803,7 +1751,6 @@ La loi n° 2019-1480 du 28 décembre 2019 visant à agir contre les violences co
 En 2025, le ministère de la Justice a subventionné 187 services ou associations gérant un espace de rencontre, dont 105 œuvraient également en matière de médiation familiale.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P107 – Administration pénitentiaire
 
@@ -1828,7 +1775,6 @@ Dans l’exercice de ses missions, l’administration pénitentiaire participe �
 - L’organisation d’activités en mixité de genre en détention : cette possibilité favorise l’égal accès aux activités et notamment aux activités de travail et de formation professionnelle, eu égard à la très faible proportion de femmes parmi les personnes détenues. L’ordonnance n° 2022-1336 du 19 octobre 2022 relative aux droits sociaux des personnes détenues a modifié l’article L. 411-3 du code pénitentiaire comme suit : « Les activités sont organisées de façon mixte, sous réserve du maintien du bon ordre et de la sécurité des établissements », faisant de la mixité le principe d’organisation des activités pour les établissements accueillant des femmes et des hommes détenus. Afin de faciliter la surveillance des activités en mixité, le décret n° 2023-1169 du 12 décembre 2023 portant diverses mesures relatives aux activités de travail des personnes détenues a modifié l’article R211-1 du code pénitentiaire. Celui-ci est désormais rédigé comme suit : « Les femmes et les hommes sont détenus dans des établissements pénitentiaires distincts ou dans des quartiers distincts d’un même établissement. Dans ce dernier cas, toutes dispositions doivent être prises pour qu’aucune communication entre les uns et les autres ne soit possible, à l’exception des activités organisées sur le fondement des dispositions de l’article L. 411-3, au cours et à l’occasion desquelles les femmes et les hommes peuvent communiquer. Les femmes détenues ne sont surveillées que par des personnels féminins. Toutefois, l’encadrement peut comporter des personnels masculins. En outre, les personnels surveillant des activités organisées de façon mixte peuvent être des personnels tant féminins que masculins ». Une note nationale a été diffusée fin 2025 afin d’accompagner les personnels pénitentiaires dans l’organisation concrètes d’activités en mixité de genre, comportant notamment en annexes un modèle de note de service, un recueil de bonnes pratiques et une charte de bonne conduite.
 
 <!-- p. 67 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 67 -->
 
 - En décembre 2023, la DGAP a signé une convention de partenariat avec la Fédération nationale des centres d’information sur les droits des femmes et des familles (FNCIDFF). Le montant de la subvention accordée chaque année est de 10 000 €. L’intervention des CIDFF auprès des PPSMJ et notamment des femmes détenues, est particulièrement pertinente compte tenu des problématiques rencontrées par ce public : précarité économique, difficultés à trouver un emploi et un logement, traumatismes liés aux violences subies pendant l’enfance. Par ailleurs, aborder les questions relatives à l’égalité femmes-hommes auprès de l’ensemble de la population pénale participe à la prévention de la récidive et est un vecteur efficace d’insertion des PPSMJ. Les actions mises en œuvre par le réseau des CIDFF peuvent prendre les formes suivantes : développement de l’autonomie des femmes (accès au droit, parentalité, lutte contre les violences de genre, insertion socio-professionnelle, etc.) ; sensibilisation des PPSMJ à l’égalité femmes-hommes ; soutien à la parentalité auprès des PPSMJ ; sensibilisation des personnels pénitentiaires aux enjeux liés à l’égalité femmes-hommes.
 
@@ -1839,7 +1785,6 @@ Dans l’exercice de ses missions, l’administration pénitentiaire participe �
 - En ce qui concerne plus spécifiquement la lutte contre les violences conjugales, et dans un souci constant de renforcer la prise en charge de ces auteurs, l’administration pénitentiaires a multiplié les outils afin de s’adapter à la spécificité de ces infractions, de leurs auteurs, à leur capacité d’élaboration, d’évolution et aux facteurs internes et externes de récidive évalués.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Dans le cadre des mesures d’urgence annoncées le 3 septembre 2019 lors du « Grenelle de lutte contre les violences conjugales », le ministère de la Justice s’est engagé à mettre en place un dispositif de bracelet anti-rapprochement (BAR) permettant de déterminer, en temps réel, la position du porteur du bracelet par rapport à celle de la personne protégée, à l’aide de dispositifs de géolocalisation remis à chacun. Dès que le porteur s’approche à une distance déterminée de la personne protégée, le système génère un signal qui va déclencher, de la part des opérateurs de télésurveillance employés par le prestataire privé en charge de la gestion des alarmes :
 
@@ -1852,7 +1797,6 @@ Le BAR été déployé progressivement depuis septembre 2020 et est désormais a
 Dans le cadre d’une expérimentation se déroulant jusqu’à fin 2026 (une prolongation jusqu’en juin 2027 étant envisagée), le contrôle judiciaire avec placement probatoire (CJPP) vient compléter l’arsenal judiciaire en matière de lutte contre les violences conjugales en permettant l’éviction immédiate du conjoint violent en pré-sententiel dans le cadre d’un contrôle judiciaire, comme en post-sententiel, dans le cadre d’un placement extérieur ou, depuis juin 2025, d’un sursis probatoire (dans la continuité ou non d’un contrôle judiciaire). Ce dispositif expérimental repose sur une obligation prononcée par l’autorité judiciaire de fixer sa résidence au sein d’une structure ainsi que sur une prise en charge globale de l’auteur, sur le plan sanitaire, social et éducatif, assurée par une association habilitée, ainsi que par le SPIP. L’expérimentation, qui a débuté sur deux sites fin 2020, a été étendue depuis le 1er avril 2022 à 8 autres territoires (1 par DISP), offrant ainsi 165 places d’hébergement. Le site de Rennes a fermé fin 2025. Le dispositif comprend donc 150 places actuellement sur le territoire national, réparties sur 9 sites. Au 30 juin 2026, près de 829 personnes ont été prises en charge dans le cadre d’un CJPP en pré-sentenciel et 264 personnes en post-sententiel. Dans le cadre d’un marché public alloti, la DGAP finance intégralement cette expérimentation pour quatre ans avec un budget inscrit en LFI à hauteur de 2,6 M€ par an. Une mission commune entre l’Inspection générale de la Justice et l’Inspection générale de l’administration pénitentiaire est en cours afin d’évaluer l’hypothèse d’une extension du dispositif à d’autres sites ainsi que les modalités de celle-ci.
 
 <!-- p. 69 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 69 -->
 
 La DGAP s’est également saisie de la technologie de la réalité virtuelle pour construire un film de 12 min tourné en 360° ayant pour objet d’immerger les auteurs de violences conjugales dans un film mettant en scène les violences conjugales, en incarnant successivement l’auteur des violences, la victime et l’enfant témoin. En changeant de position, en devenant la victime, l’auteur est amené à changer de perception sur ses violences et à ressentir les émotions qui sont celles des victimes. Cet outil, utilisé dans le cadre d’une prise en charge globale par les CPIP, permet également aux auteurs d’identifier l’ensemble des typologies de violences et des mécanismes coercitifs abordés à travers le film. Expérimenté depuis octobre 2021 sur 4 sites (Meaux, Laval, Lyon et Villepinte) et accompagné d’une recherche évaluative, cet outil a bien été accueilli par les PPSMJ. Selon les professionnels, il facilite l’introspection et la verbalisation. Ces premiers résultats encourageants ont conduit le DGAP à étendre l’expérimentation à 10 sites supplémentaires depuis le 1er novembre 2023, avec au moins un site expérimentateur par direction interrégionale des services pénitentiaires. 263 PPSMJ ont participé à la recherche évaluative accompagnant l’expérimentation. Le rapport définitif a été remis en juillet 2026. Ce dernier constate que l’évaluation de l’outil par les professionnels est extrêmement positive en tant que levier pour travailler le déni et la minimisation. La recherche est donc favorable à une généralisation du dispositif comme outil de médiation dans le cadre d’une prise en charge globale et structurée. Depuis 2008, les SPIP développent et animent des dispositifs de prise en charge collective à l’attention des PPSMJ en milieux ouvert et fermé. Ces dispositifs diversifiés visent systématiquement à instaurer une dynamique de groupe et une interactivité entre les participants. À titre d’exemple, les SPIP mettent en œuvre, dans le cadre de leur action en faveur de l’égalité femmes-hommes, des programmes de prévention de la récidive (PPR) consacrés à cette thématique. Ces PPR portent notamment sur la prévention et la lutte contre les violences conjugales, intrafamiliales et/ou sexuelles. En 2025, 133 de ces programmes ont été mis en place par le SPIP.
 
@@ -1865,7 +1809,6 @@ Conformément au plan annuel de la formation 2025 édité par la DGAP, au schém
 A l’issue de la formation, les apprenants sont en mesure de décliner le cadre réglementaire et le rôle de la hiérarchie, d’identifier les engagements étatiques, de définir les stéréotypes, préjugés, discriminations, VSS et consentement, de déconstruire les mécanismes de banalisation, de prendre conscience de situations et de comportements sexistes y compris Iors des stages, de repérer les acteurs et dispositifs ressources et de décliner le guide de prise en charge des personnels victimes d’incidents.
 
 <!-- p. 71 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 71 -->
 
 ### PROGRAMME P166 – Justice judiciaire
 
@@ -1896,7 +1839,6 @@ Dans la continuité du Grenelle de lutte contre les violences conjugales de 2019
 En matière de lutte contre les violences intrafamiliale (violences faites aux femmes et aux mineurs), le décloisonnement et la circularisation de l’information constituent des réflexes professionnels indispensables à une bonne appréciation du danger. Pour permettre aux juridictions d’adapter leur organisation à cette priorité gouvernementale, les différents travaux du ministère de la Justice dans le cadre du Grenelle des violences conjugales à partir de 2019 ont abouti à une modélisation transversale des circuits de traitement des affaires de violences intrafamiliales afin d’offrir aux juridictions la possibilité :
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - Soit de mettre en œuvre une filière de l’urgence, car toutes ne s’étaient pas encore concrètement emparées de cette question, pour diverses raisons, et devaient être accompagnées sur cette voie ;
 
@@ -1919,7 +1861,6 @@ La lutte contre les violences intra-familiales implique en effet de structurer l
 Le volume d’affaires terminées en matière de violences intrafamiliales atteint plus de 220 000 affaires en 2025. S’agissant des violences sexistes et sexuelles, les tribunaux correctionnels, les juridictions pour enfants et les tribunaux de police ont rendu en la matière 67 000 décisions en 2025. Par ailleurs, on estime le nombre d’affaires portées devant les cours d’assises et les cours criminelles départementales liées aux violences sexistes et sexuelles de l’ordre de 2 100 en 2025. Les décisions rendues en matière de violences conjugales sont en augmentation continue et sont au nombre de 52 000 en 2025. Le nombre d’affaires nouvelles en matière d’ordonnances de protection a plus que doublé ces dernières années avec 6 829 affaires nouvelles en 2024 contre 3 100 en 2017[1]. Alors qu’on dénombrait 82 000 personnes mises en cause dans des affaires de violences conjugales orientées en 2017, elles étaient 167 000 en 2025.
 
 <!-- p. 73 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 73 -->
 
 #### Moyens Humains
 
@@ -1946,7 +1887,6 @@ Depuis la première vague de déploiement initiée en novembre 2023 :
 - 31 juridictions de second degré soit 86 % ont été déployées ;
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - Toutes les juridictions du premier degré ont été déployées, à l’exception des tribunaux de première instance (TPI) de MAT UTU (Nouméa) et le TPI de Saint-Pierre et Miquelon.
 
@@ -1967,7 +1907,6 @@ Entre le 5 septembre 2019, date du premier arrêt d’une cour criminelle dépar
 [5] Article 186-3 du CPP
 
 <!-- p. 75 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 75 -->
 
 ### PROGRAMME P310 – Conduite et pilotage de la politique de la justice
 
@@ -1998,7 +1937,6 @@ Depuis 2018, et plus encore depuis 2020 le ministère de la justice (MJ) a engag
 - Signé un nouvel accord relatif à l’égalité professionnelle entre les femmes et les hommes 2024-2025. Cet engagement en faveur de l’égalité professionnelle est issu d’une dynamique collective menée conjointement par le secrétariat général, la haute fonctionnaire à l’égalité et à la diversité et les référentes et référents égalité diversité, en partenariat avec les représentants des organisations syndicales représentatives.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Cet accord a prévu la création de 9 postes de déléguées et délégués à l’égalité et à la diversité rattachés fonctionnellement à la Haute fonctionnaire à l’égalité et à la diversité et hiérarchiquement aux DIR-SG.
 
@@ -2040,7 +1978,6 @@ En complément, la démarche d’obtention des deux labels égalité professionn
 Depuis la signature du premier accord sur l’égalité professionnelle, le 20 janvier 2020, le ministère n’a cessé de marquer son engagement en la matière. Cet engagement s’est notamment traduit par une pleine mobilisation de l’ensemble des directions et services, par la création du réseau de référents égalité-diversité ainsi que par l’élaboration d’un grand nombre d’outils de sensibilisation.
 
 <!-- p. 77 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 77 -->
 
 Cet accord étant arrivé à échéance au cours du second semestre 2023, le ministère a souhaité renouveler ses ambitions avec de nouveaux engagements pour la période 2024-2026 en ouvrant une nouvelle négociation pour élaborer un deuxième accord relatif à l’égalité professionnelle. Ce dernier a pour objectif de garantir d’une part, la réelle effectivité des mesures appliquées auprès de l’ensemble des personnels du ministère sur l’ensemble du territoire et, d’autre part, de s’assurer, en concertation avec les référents et représentants syndicaux, de la pleine appropriation des actions issues des accords égalité.
 
@@ -2071,7 +2008,6 @@ Ce réseau d’administration centrale est décliné sur le territoire par direc
 Ces déléguées et délégués à l’égalité et à la diversité ont pour mission d’accompagner le déploiement de la politique publique d’égalité professionnelle sur l’ensemble du territoire, de coordonner les actions de l’ensemble des directions, de représenter la Haute fonctionnaire en charge de l’égalité et la diversité sur leur territoire en interministériel.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Ce renfort de moyen répond à la nécessité de créer de véritables relais de l’égalité sur le territoire afin de réussir la diffusion et l’appropriation de l’égalité professionnelle en privilégiant la proximité avec les agentes et agents de terrain et s’assurer que les mesures travaillées leur soient adaptées.
 
@@ -2096,7 +2032,6 @@ Un numéro vert ministériel dédié au soutien psychologique individuel a été
 Deux grands projets sont en cours de réalisation au ministère de la justice pour lesquels la direction générale de l’administration et de la fonction publique (DGAFP) verse une subvention dans le cadre du Fonds en faveur de l’égalité professionnelle (FEP). Il s’agit d’une part de l’achat de casques de réalité virtuelles, qui vont permettre de sensibilisé par le biais d’un nouvel outil des agents par sessions de 10 personnes sur les thématiques d’égalité professionnelle et de violence sexuelles et sexistes. D’autre part, le ministère a obtenu un fond pour mettre en place un baromètre du sexisme avec l’appui d’un prestataire spécialisé dans la mise en place d’enquête.
 
 <!-- p. 79 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 79 -->
 
 #### d. Les chèques emplois services universels
 
@@ -2131,7 +2066,6 @@ En effet, l’association reconnue d’utilité publique créée en 1921, l’or
 En 2025, une enveloppe budgétaire spécifique était consacrée à la stratégie de communication portée par la Haute fonctionnaire à l’égalité femmes-hommes et à la diversité. Dans ce cadre, une action de sensibilisation a été menée en le 24 novembre 2025 sous la forme d’une représentation théâtrale sur le site Olympe de Gouge (pièce « Après coups » par Les Pies ME). Cette pièce abordait, sur un mode pédagogique, les enjeux relatifs à la place de la femme dans la société, ainsi que la problématique des violences conjugales.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Cette action visait à mobiliser les agents autour des politiques d’égalité, à favoriser la prise de conscience collective et à encourager l’évolution des représentations et des comportements au sein de l’institution.
 
@@ -2164,7 +2098,6 @@ Suivront d’ici le printemps 2027 :
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 81 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -2195,7 +2128,6 @@ La priorité donnée à la mise en sécurité des femmes victimes de violences e
 En 2020, 2021, 2022 et 2023 le gouvernement s’est engagé à créer chaque année 1 000 places supplémentaires au sein de structures d’hébergement d’urgence ou de logements conventionnés à l’allocation logement temporaire (ALT1). Afin de renforcer l’accompagnement spécialisé, les places ouvertes à partir de 2021 ont bénéficié d’un doublement de l’enveloppe dédiée, en année pleine (5,7 M€ pour les places de 2020 contre 10 M€ pour les places de 2021, 2022 et 2023). Les places d’hébergement d’urgence ont ainsi bénéficié d’une revalorisation de 30 % passant de 25 € à 35 € en moyenne par jour et par place, et les places conventionnées à l’ALT1 ont été portées en moyenne à 20 € par jour.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Annexe au projet de loi de finances : Document de politique transversale -->
 
 La répartition des 1 000 dernières places, à l’été 2023, a ciblé en priorité les départements les moins pourvus, de manière à améliorer le maillage territorial de l’offre. Pour cela, elle s’est appuyée sur deux indicateurs : le nombre de faits de violences conjugales déclarés par département (données du service statistique ministériel de la sécurité intérieure) et les taux d’équipement départementaux (nombre de places spécialisées pour 10 000 habitants). Au niveau national, le taux d’équipement est passé de 1,36 place pour 10 000 habitants en 2021 à 1,67 place en décembre 2025.
 
@@ -2216,7 +2148,6 @@ C’est dans cette dynamique qu’en 2025, un annuaire dématérialisé des num�
 Parmi les femmes sans domicile, les femmes enceintes et/ou avec un nouveau-né constituent un public particulièrement vulnérable, qui nécessite un accompagnement sanitaire, médical et social spécifique. Pour répondre aux besoins croissants d’hébergement pour ce public, le gouvernement a annoncé la création en 2021 de 1 500 places dédiées, pour un montant de 22 M€. Fort de ses résultats, le dispositif a été pérennisé en 2024 dans le cadre du Pacte des Solidarités.
 
 <!-- p. 83 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 83 -->
 
 #### Axe 5 : Prévenir et lutter contre les violences faites aux femmes au sein des structures d’hébergement mixtes et favoriser la cohabitation respectueuse
 
@@ -2251,7 +2182,6 @@ Tous ces agents coordonnent et animent les politiques nationales, proposent des 
 Les moyens de fonctionnement des services régionaux aux droits des femmes et à l’égalité de métropole relèvent du programme 354 « Administration territoriale de l’État » piloté par le secrétariat général du gouvernement (SGG). L’évaluation des crédits repose sur la rémunération des personnels mettant en œuvre la politique de l’égalité entre les femmes et les hommes.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Exécution 2025 : la contribution du programme 155 s’élève à 14,6 M€ en crédits de Titre 2, crédits CAS pensions compris et est établie sur la base des effectifs mobilisés sur les politiques d’égalité, conformément aux résultats de l’enquête activité « Enquête sur les Affectations Opérationnelles » (EAO) de 2025 et à la situation de l’administration centrale.
 
@@ -2276,7 +2206,6 @@ Concernant les transports, l’action « Intégrer une dimension lutte contre le
 # AXE 3 : Améliorer la santé des femmes
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Présentation
 
@@ -2303,7 +2232,6 @@ D’autres évolutions appellent une vigilance accrue :
 - les cancers colorectaux progressent également chez les femmes, notamment autour de 40 ans. Les maladies cardiovasculaires représentent toutefois la deuxième cause de décès des femmes (et la première chez les plus de 85 ans). Elles constituent un enjeu majeur pour la santé des femmes : longtemps associées à un risque principalement masculin, elles restent insuffisamment repérées chez les femmes, alors que certains facteurs de risque et manifestations cliniques leur sont spécifiques. Les symptômes peuvent en effet être atypiques chez les femmes, contribuant à des retards de diagnostic et à une prise en charge moins rapide.
 
 <!-- p. 87 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 87 -->
 
 Les maladies cardio-neurovasculaires représentent près de 21 % des décès en France en 2022. En 2023, plus de 72 000 femmes sont décédées d’une maladie du cœur, soit près de 200 chaque jour. Leur mortalité progresse légèrement chez les femmes, contrairement à une stabilité observée chez les hommes. Elles concernent particulièrement les femmes âgées mais pas seulement car les femmes peuvent présenter des risques spécifiques (grossesse, complications hypertensives ou liée à la contraception hormonale, ménopause), auxquels s’ajoutent des facteurs comportementaux croissants comme le tabagisme, la sédentarité, l’alcool ou le stress.
 
@@ -2322,7 +2250,6 @@ Les violences sexistes et sexuelles constituent un enjeu majeur de santé publiq
 La santé mentale constitue également un enjeu majeur. 27 % des femmes estiment être plus affectées, notamment les 18-35 ans, et 64 % des Français souhaitent mieux s’informer. En 2021, 5,2 millions de femmes ont été traitées pour des troubles psychiques ou par psychotropes, soit près de deux fois plus que les hommes. Les périodes de vie spécifiques (grossesse, post-partum, ménopause, vieillissement), les violences et la précarité constituent des facteurs aggravants. La période périnatale est particulièrement sensible : environ 20 % des femmes présentent des troubles psychiques pendant cette période. Dans l’année suivant l’accouchement, le suicide constitue la première cause de mortalité maternelle.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Les femmes consomment presque deux fois plus de traitements psychotropes (antidépresseurs, anxiolytiques, hypnotiques, neuroleptiques). Le plus souvent, il s’agit de traitements prescrits pour des troubles anxieux ou dépressifs. En 2024, 15 % des jeunes filles de 17 ans présentent un risque important de dépression, et 24 % ont déclaré des pensées suicidaires au cours des 12 derniers mois. Par ailleurs, les tentatives de suicide sont davantage commises par les filles (5,5 %) que par les garçons (2,5 %). Enfin, les troubles des conduites alimentaires (TCA) concernent davantage les femmes. Ces différences de prévalence des troubles de la santé mentale entre les hommes et les femmes persistent jusqu’aux dernières périodes de leur vie.
 
@@ -2355,7 +2282,6 @@ L’accès à la santé sexuelle et reproductive constitue un enjeu majeur d’a
 - prise en charge intégrale de la contraception pour les jeunes femmes jusqu’à 25 ans depuis 2022 ;
 
 <!-- p. 89 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 89 -->
 
 - prise en charge de la contraception d’urgence sans prescription et sans avance de frais pour toutes les femmes depuis 2023 ;
 
@@ -2384,7 +2310,6 @@ Au-delà des actions de prévention et d’accès aux soins, les politiques publ
 - le renforcement de la santé périnatale et de la santé mentale des femmes. L’entretien postnatal précoce obligatoire, mis en place depuis 2022, vise à repérer les fragilités psychiques après l’accouchement. Des parcours territoriaux dédiés à la prise en charge des fausses couches et de la dépression du post-partum sont également développés. Depuis 2024, le délai de carence en cas d’arrêt maladie après une fausse couche ou une interruption médicale de grossesse est supprimé afin de mieux accompagner les femmes concernées. Le dispositif « Mon soutien psy », accessible directement sans prescription depuis juin 2024, permet accès à un accompagnement psychologique dont les femmes sont en fait les bénéficiaires majoritaires. Le dispositif a par ailleurs été renforcé avec une prise en charge pouvant aller jusqu’à 12 séances par an et un élargissement du réseau de psychologues conventionnés. La prévention des consommations d’alcool pendant la grossesse fait également l’objet d’un renforcement, avec des recommandations de la Haute Autorité de santé visant à améliorer le repérage, l’information et l’accompagnement des femmes enceintes, afin de prévenir les troubles causés par l’alcoolisation fœtale.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - la ménopause est désormais intégrée dans les actions de prévention tout au long de la vie, notamment à travers les bilans de prévention de l’Assurance maladie, avec une attention particulière portée à la santé cardiovasculaire, à la santé osseuse, à la santé mentale et au maintien de la qualité de vie, entre 45 et 50 ans.
 
@@ -2397,7 +2322,6 @@ Au-delà des actions de prévention et d’accès aux soins, les politiques publ
 La santé des femmes constitue un enjeu majeur d’égalité et de santé publique. Les progrès réalisés ces dernières années doivent être poursuivis afin de mieux prévenir les risques spécifiques, réduire les retards de diagnostic, améliorer l’accès aux soins et intégrer pleinement les dimensions biologiques, sociales et liées au genre dans les politiques sanitaires.
 
 <!-- p. 91 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 91 -->
 
 ## Objectifs concourant à la politique transversale de cet axe
 
@@ -2438,7 +2362,6 @@ Le taux de participation - spécifique du programme - calculé pour la populatio
 Pour les années 2024 et 2025, compte tenu de la non-disponibilité des données relatives aux personnes exclues du programme national de dépistage du cancer colorectal, seuls les taux de participation-population cible, et non ceux de participation de la population éligible [dénominateur plus petit que la population cible], ont pu être calculés par l’ANSP. La comparaison avec les années antérieures n’est donc pas possible.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### JUSTIFICATION DES CIBLES
 
@@ -2477,7 +2400,6 @@ Source des données :
 Agence nationale de santé publique (ANSP, dit Santé publique France) pour le traitement des données 2025, à partir des données d’invitations et de participation fournies par les centres régionaux de coordination des dépistages des cancers et l’Assurance Maladie.
 
 <!-- p. 93 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 93 -->
 
 Mode de calcul de l’indicateur :
 
@@ -2490,7 +2412,6 @@ Pour les années 2024 et 2025, compte tenu de la non-disponibilité des données
 La prévision d’évolution a été revue en lien avec l’objectif national de 65 % fixé dans la stratégie décennale 2021-2030 de lutte contre les cancers ainsi que de dépasser l’objectif d’1 million de dépistages supplémentaires à horizon 2025, qui inclut le dépistage organisé du cancer colorectal. Ces objectifs concordent avec ceux de la feuille de route ministérielle « Priorités Dépistages » 2024-2028 et avec les objectifs européens.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Programmes concourant à la politique transversale de cet axe
 
@@ -2529,7 +2450,6 @@ Les objectifs de santé du ministère trouvent un écho particulier au travers d
 Les actions menées spécifiquement en faveur de la santé des femmes ne sont pas de nature, dans leur grande majorité, à contribuer à une plus grande égalité entre les hommes et les femmes. Toutefois, le renforcement des actions de santé concernant spécifiquement les femmes contribue à améliorer leur espérance de vie en bonne santé qui est relativement peu favorable dans notre pays.
 
 <!-- p. 95 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 95 -->
 
 #### CONTRIBUTION À LA POLITIQUE TRANSVERSALE EN FAVEUR DE L’ÉGALITÉ
 
@@ -2552,7 +2472,6 @@ Sur le plan de la santé mentale, la DGS soutient la Fédération Française Ano
 Il est à noter que l’essentiel des dépenses de santé sont portées par la sécurité sociale et les collectivités territoriales, et ne peuvent être valorisées dans le cadre du budget de l’État. La prévention du cancer du col de l’utérus repose pour partie sur la vaccination des adolescents dès 11 ans contre les infections à papillomavirus humains (HPV). Ces dépenses sont portées par les ARS via le fonds d’intervention régional (12 M€ en 2025) et par l’assurance maladie. L’agence nationale de santé publique dite Santé publique France, entièrement financée par l’Assurance maladie (AM), a pour mission d’améliorer et de protéger la santé des populations. Elle finance notamment des enquêtes et de nombreuses campagnes d’information et de prévention portant sur l’essentiel des déterminants de santé.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Bien que non uniquement destinées à la santé des femmes, les actions de prévention des pathologies cardio-vasculaires, des autres maladies chroniques, et de lutte contre l’obésité mises en œuvre par les ARS, ainsi que leur financement des centres régionaux de dépistage néonatal et des actions d’éducation à la sexualité, contribuent à l’amélioration et à la préservation de celles-ci.
 
@@ -2579,7 +2498,6 @@ Le programme 231 contribue à la mise en œuvre de la politique d’égalité en
 Les protections périodiques sont un produit de première nécessité : une femme sur trois est confrontée à la précarité menstruelle notamment chez les jeunes. L’absence de protection hygiénique en quantité suffisante peut être un facteur d’exclusion sociale et d’inégalités. Le gouvernement, dont la grande cause du quinquennat est de lutter contre les inégalités entre les hommes et les femmes, s’est engagé à prendre des actions concrètes pour y remédier.
 
 <!-- p. 97 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 97 -->
 
 Depuis 2021, 963 distributeurs de protections périodiques gratuites ont été installés, dont 214 dans les structures de restauration et 749 dans les résidences étudiantes. En outre, selon l’enquête nationale vie étudiante 2025 sur l’année universitaire 2023-2024, le nombre de distributeurs de protections périodiques gratuites s’élève à 2 691 dans les 116 structures autres que celles gérées par le réseau des œuvres ayant répondu.
 
@@ -2606,7 +2524,6 @@ Ainsi dans ces enquêtes, des inégalités apparaissent dans certains domaines c
 Le programme 231 contribue en 2027 au financement de la ligne d’écoute, d’accompagnement et de signalement des situations de violences, de harcèlement et de discrimination, opérée par la coordination nationale d’aide aux étudiants (Cané). Cette ligne d’écoute, désormais joignable au 30 40, numéro à 4 chiffres plus facilement mémorisable, permet aux étudiants d’échanger avec une équipe pluridisciplinaire — psychologues, éducateurs, juristes — chargée de les écouter, de les informer et de les orienter vers les dispositifs les plus adaptés à leur situation.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Les services de santé étudiante (SSE) ont été réformés en 2023. Cette réforme de la santé étudiante a pour objet notamment de favoriser l’accès des étudiants au droit et à la santé. Ces services contribuent, par leurs missions sociales, de prévention et de soins, à l’égalité entre les sexes. Leurs missions ont été élargies par décret (il y est souligné que les SSE sont notamment en charge de la santé sexuelle), et parmi les 63 SSE du territoire, 31 d’entre eux sont érigés à ce jour en centre de santé.
 
@@ -2631,7 +2548,6 @@ La bibliothèque universitaire Éducation de Lyon Croix-Rousse et la mission ég
 # AXE 4 : Promouvoir l’égalité professionnelle et l'autonomisation économique des femmes
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Présentation
 
@@ -2656,7 +2572,6 @@ Les derniers textes ont eu des effets importants concernant les négociations de
 La loi pour la liberté de choisir son avenir professionnel du 5 septembre 2018, qui réforme la formation professionnelle et l’apprentissage, a introduit la dimension égalité professionnelle auprès des organismes de formation et dans les processus d’orientation afin de favoriser l’élargissement des choix professionnels des femmes et des hommes.
 
 <!-- p. 101 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 101 -->
 
 Cette loi a également acté la création de l’Index égalité professionnelle entre les femmes et les hommes, que chaque entreprise doit publier chaque année. Il est calculé au moyen de 4 ou 5 indicateurs selon que l’entreprise compte entre 50 et 250 salariés ou compte plus de 250 salariés, permettant le passage d’une obligation de moyens à une obligation de résultats. Au 1er mars 2026, 83,5 % des entreprises avaient répondu à l’Index (contre 77 % en 2024, 61 % en 2022/2021 et 54 % en 2020). La note moyenne reste stable en 2025, à 88,5 points sur 100. 93 % des entreprises dont la note est calculable ont une note égale ou supérieure à 75/100. La parité parmi les dix plus hautes rémunérations demeure l’un des principaux points de progression. La loi du 5 septembre 2018 prévoit également que les salariés à temps partiel, qui sont à 80 % des femmes, aient les mêmes droits à la formation que les salariés à temps plein. Pour lutter contre les violences sexistes et sexuelles, un référente ou une référent élu du personnel, est désigné dans les CSE (Comité social et économique) de toutes les entreprises, et un référente ou une référent ressources humaines est nommé dans les entreprises de 250 salariés ou plus. Les inspecteurs et inspectrices du travail et les professionnels et professionnelles de la médecine du travail sont désormais formés de manière systématique pour prévenir les situations de violence, apporter une réponse adéquate, et accompagner les victimes. L’obligation de publier l’Index égalité professionnelle a été étendue aux trois versants de la fonction publique avec la loi du 19 juillet 2023 visant à renforcer l’accès des femmes aux responsabilités dans la fonction publique. Les premiers résultats de l’Index pour la fonction publique d’État ont été publiés en décembre 2023. La fonction publique territoriale (décret du 13 juillet 2024) et hospitalière (décret du 21 octobre 2024) l’appliquent désormais également.
 
@@ -2683,7 +2598,6 @@ L’accord du 30 novembre 2018 et la loi de transformation de la fonction publiq
 - La création de 1 000 places en crèches supplémentaires sur trois ans.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Annexe au projet de loi de finances : Document de politique transversale -->
 
 S’agissant de l’accès des femmes aux hautes responsabilités dans la fonction publique, la loi du 19 juillet 2023 prévoit également le relèvement de 40 à 50 % en 2026 du quota de primo-nominations des personnes du sexe sous-représenté et l’élargissement des emplois concernés par les quotas. il s’agit du dispositif des nominations équilibrées (dne) qui a été élargi à des emplois fonctionnels. en 2023, le dne concernait environ 6 700 emplois dans les trois versants de la fonction publique. depuis 2024, son champ d’application a connu une extension majeure. il couvre désormais près de 9 500 emplois. Depuis 2026, un nouveau congé supplémentaire de naissance complète le congé de maternité, paternité ou d’adoption. D’une durée de un ou deux mois pour chacun des parents, il vise une meilleure conciliation entre vie familiale et vie professionnelle, ainsi que l’implication des pères et le retour des femmes à l’emploi.
 
@@ -2714,7 +2628,6 @@ L’Agence nationale pour l’amélioration des conditions de travail (Anact), v
 La progression continue du taux d’emploi des femmes s’est traduite par une féminisation des effectifs dans certains métiers et d’un essor des professions occupées majoritairement par les femmes. Aujourd’hui, seuls 20,8 % des travailleurs appartiennent à une famille professionnelle mixte, au sens d’une répartition d’hommes et de femmes située dans une fourchette de 40 % à 60 %, même si ce taux a plus que doublé depuis le milieu des années 1980.
 
 <!-- p. 103 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 103 -->
 
 Les exercices de prospective économique montrent que les métiers « en tension » sont aussi ceux présentant un plus faible taux de mixité : à prédominance masculine, tels que les métiers du bâtiment, du transport et de la logistique, mais aussi à prédominance féminine, tels que les métiers d’aide et de soins aux personnes, les métiers d’enseignant et les personnels de ménage.
 
@@ -2733,7 +2646,6 @@ Les différents accords-cadres nationaux d’engagement de développement de l�
 L’insertion professionnelle et l’autonomie économique des femmes constituent des enjeux sociaux et économiques essentiels. Conditions de justice sociale et de l’égalité réelle entre les femmes et les hommes, ces questions revêtent aussi des dimensions importantes de performance économique et d’attractivité des organisations professionnelles. Favoriser l’insertion socio-économique des femmes est donc au cœur des préoccupations du ministère chargé de l’Égalité entre les femmes et les hommes.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Depuis 2013, le ministère chargé de l’Égalité entre les femmes et les hommes, le ministère du Travail et France Travail sont signataires d’un accord-cadre en faveur de l’insertion économique des femmes et de l’égalité professionnelle entre les femmes et les hommes. Combinant une approche nationale et territoriale, cet accord-cadre a été renouvelé une quatrième fois pour la période 2021-2024 avec l’objectif de renforcer la gouvernance nationale et locale de la politique de l’égalité femmes-hommes en matière d’emploi, de lutter contre les stéréotypes sexistes, de favoriser la mixité des métiers et de faciliter le retour à l’emploi des femmes en agissant sur les freins spécifiques (violences, garde d’enfants, mobilité, etc.). Dans le cadre du nouvel écosystème pour l’emploi dessiné par la loi pour le plein emploi de décembre 2023, cet accord-cadre est renouvelé en 2026 pour intégrer pleinement les enjeux d’égalité entre les femmes et les hommes à la réforme. Pour contribuer à l’autonomie économique des femmes, des services emploi sont progressivement créés au sein du réseau des CIDFF (centre d’informations sur les droits des femmes et des familles), sous l’impulsion, le financement et la coordination du ministère chargé de l’Égalité entre les femmes et les hommes. Ces dispositifs proposent un accompagnement global vers l’emploi, l’insertion socioprofessionnelle, la levée des freins périphériques à l’emploi. Ils s’adressent aux femmes les plus éloignées de l’emploi, souvent en situation de vulnérabilité, notamment les femmes victimes de violences, les femmes primo-arrivantes et les mères isolées.
 
@@ -2748,7 +2660,6 @@ Des dispositifs ciblés, comme la Garantie Égalité Femmes de France Active, pe
 nt lorsqu’elles sont éloignées de l’emploi ou en situation de précarité.
 
 <!-- p. 105 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 105 -->
 
 ## Objectifs concourant à la politique transversale de cet axe
 
@@ -2790,7 +2701,6 @@ Mode de calcul :
 L’indicateur « Pourcentage d’une classe d’âge obtenant un diplôme de l’enseignement supérieur en formation initiale » est un indicateur « synthétique » dont la valeur est obtenue en calculant, pour chaque âge, le rapport du nombre de lauréats à la population totale de cet âge et en faisant la somme de ces taux par âge, dans une tranche d’âge de 17 à 33 ans.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Les diplômes retenus sont les premiers diplômes de l’université (DUT, DEUST, licence), les BTS et les autres diplômes : diplômes des formations paramédicales et sociales, des écoles supérieures d’enseignement artistique et culturel, des écoles d’ingénieurs, des écoles de commerce, administratives, de journalisme, juridiques, vétérinaires, etc. Seuls les diplômes de formation initiale sont pris en compte (régime scolaire et apprentissage à partir de 2023).
 
@@ -2818,7 +2728,6 @@ La forte baisse de l’indicateur observée en 2022 est liée à plusieurs facte
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 107 -->
 
 #### JUSTIFICATION DES CIBLES
 
@@ -2851,7 +2760,6 @@ Pour les diplômés de BTS, l’insertion professionnelle dans le dispositif Ins
 Cette intégration de l’emploi salarié public à partir de la cohorte des sortants en 2022 constitue une rupture de série, limitant la comparabilité des résultats avec les cohortes précédentes.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Annexe au projet de loi de finances : Document de politique transversale -->
 
 L’emploi stable correspond aux diplômés en emploi sous contrat de CDI, sous statut de la Fonction publique ou en qualité de travailleur indépendant.
 
@@ -2897,7 +2805,6 @@ Les jeunes en insertion professionnelle ayant obtenu leur diplôme sont interrog
 Ne sont pas pris en compte les poursuites d’études (par voie scolaire ou apprentissage), les stages dans le cadre d’une formation par voie scolaire et les situations de non recherche d’emploi.
 
 <!-- p. 109 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 109 -->
 
 Cependant les taux d’emploi ne sont pas comparables par diplôme car les statistiques sont issues d’enquêtes différentes. Les dates d’interrogation des diplômés varient en effet de 7 mois après l’obtention du diplôme pour les BTS à 3 ans pour les titulaires de Doctorat.
 
@@ -2946,7 +2853,6 @@ Précisions méthodologiques
 A partir de 2023, insertion professionnelle observée à 18 mois.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### JUSTIFICATION DES CIBLES
 
@@ -2987,7 +2893,6 @@ A partir de 2023, insertion professionnelle observée à 18 mois.
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 111 -->
 
 #### JUSTIFICATION DES CIBLES
 
@@ -3032,7 +2937,6 @@ A partir de 2023, insertion professionnelle observée à 18 mois.
 ##### Années antérieures
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p112-t128 pages=112 -->
 |  | Unité | 2016 | 2017 | 2018 | 2019 | 2020 |
@@ -3066,7 +2970,6 @@ A partir de 2023, insertion professionnelle observée à 18 mois.
 - Programme 111 : Améliorer la qualité de l’emploi et des relations de travail Dans le double contexte de la mondialisation et de l’individualisation croissante des relations du travail, la politique du travail a, de manière constante depuis le début des années 1980, accordé une importance croissante à la négociation collective dans l’élaboration de la norme sociale. Elle s’est notamment illustrée au travers de l’élargissement du champ des obligations de négocier (salaires, égalité professionnelle entre les femmes et les hommes, emploi des seniors, contrat de génération…). L’ordonnance n° 2017-1385 du 22 septembre 2017 relative au renforcement de la négociation collective a conforté cette place en donnant une plus grande légitimité aux accords d’entreprises, qui sont désormais conclus selon une règle majoritaire.
 
 <!-- p. 113 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 113 -->
 
 L’égalité professionnelle fait partie des domaines dans lesquels les stipulations négociées au niveau de la branche priment sur les conventions et accords d’entreprise, sauf lorsque ces derniers assurent des garanties au moins équivalentes.
 
@@ -3097,7 +3000,6 @@ Enfin, la directive européenne 2023-970 dite « transparence salariale », en c
 - Les critères permettant d’évaluer si des salariés sont dans une situation comparable au regard de la valeur du travail. 3) Renforçant les mécanismes d’exécution par :
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - Des garanties en termes de droit à l’indemnisation ;
 
@@ -3131,7 +3033,6 @@ Lorsque la note globale de l’Index est inférieure à 85 points, l’employeur
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 115 -->
 
 Précisions méthodologiques
 
@@ -3166,7 +3067,6 @@ Le second sous indicateur mesure la qualité du résultat global des entreprises
 L’égalité professionnelle s’inscrit parmi les priorités du Plan interministériel pour l’égalité entre les femmes et les hommes « Toutes et tous égaux » 2023-2027. Les crédits du programme 137 soutiennent des projets structurants à fort impact portés par une trentaine d’associations nationales. Ils permettent aussi d’impulser, en partenariat avec des collectivités territoriales et des acteurs locaux, des projets pour développer l’entrepreneuriat des femmes, soutenir l’insertion professionnelle des femmes les plus éloignées de l’emploi ou encore promouvoir la mixité des filières, en particulier dans les secteurs professionnels en tension ou d’avenir comme le numérique.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Sur les territoires, cette politique est mise en œuvre par le réseau régional des droits des femmes (DRDFE et DREETS). Au regard des compétences en matière de développement économique confiées aux conseils régionaux, les actions en faveur de l’égalité professionnelle et de l’autonomie économique des femmes s’inscrivent logiquement dans des partenariats avec les régions, notamment à travers les plans d’actions régionaux en faveur de l’entrepreneuriat des femmes (PAREF).
 
@@ -3199,7 +3099,6 @@ Sous-indicateur 2.1.2 : Ratio (%) = subventions du programme 137 versées aux pr
 Sources  : Suivi au niveau du service central et enquête auprès des directrices régionales et directeurs régionaux aux droits des femmes (DRDFE) ; comptes-rendus financiers des partenaires associatifs ; consolidation DGCS-SDFE.
 
 <!-- p. 117 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 117 -->
 
 #### JUSTIFICATION DES CIBLES
 
@@ -3210,7 +3109,6 @@ En 2025, les crédits du P137 consacrés à des projets nationaux et locaux en f
 L’effet levier se mesure dans la durée et se traduit par une baisse ou une stabilisation de la cible, ce qui doit être interprété comme la pérennisation et la structuration des autres partenariats financiers (hors crédits du P137) mobilisés par les porteurs de projets. Ainsi, le taux de cofinancement moyen de 24 % observé pour 2025 apparaît comme bien plus avancé que celui fixé par la trajectoire initialement envisagée (42 %). La cible est donc rectifiée pour 2027 et les années suivantes, avec l’objectif de pérenniser les autres partenariats financiers (hors crédits du P137) mobilisés par les porteurs de projets.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Programmes concourant à la politique transversale de cet axe
 
@@ -3239,7 +3137,6 @@ S’agissant de l’action 2 « Action sociale interministérielle », le progra
 #### 1. L’égalité professionnelle au cœur de la professionnalisation des recrutements des instituts régionaux d’administration (IRA) – Action 1
 
 <!-- p. 119 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 119 -->
 
 Les concours d’accès aux instituts régionaux d’administration sont organisés par le ministère chargé de la fonction publique. Ils s’inscrivent dans le cadre de la professionnalisation des modes de recrutement dans la fonction publique.
 
@@ -3264,7 +3161,6 @@ Pour la session 2026, les femmes représentent 64,5 % du nombre d’inscrits con
 Enfin, dans le cadre des dispositions du statut général visant à concourir à une représentation équilibrée des femmes et des hommes dans les jurys (minimum 40 % de personnes de chaque sexe), la DGAFP veille à une composition paritaire des jurys des IRA. Lors de la session 2026, une parité totale a été observée : l’épreuve d’admission qui consiste en un entretien avec le jury comprenait un jury composé de 50 % de femmes (52 % en 2025 et 50 % 2024).
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### 2. Le bilan genré des Prépas Talents
 
@@ -3285,7 +3181,6 @@ Au sein des Prépas Talents, les femmes s’orientent le plus souvent vers les c
 Les résultats obtenus par les élèves femmes sont encourageants. Selon les résultats de la dernière promotion sortante (2024-2025), les femmes affichent un taux d’admissibilité de 34 % et de 24 % pour l’admission. Ce sont donc plus de 225 femmes qui ont réussi les concours en 2025 à l’issue de leur scolarité en Prépas Talents (sur 936 femmes inscrites en 2024-2025).
 
 <!-- p. 121 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 121 -->
 
 #### 3. Le fonds en faveur de l’égalité professionnelle et bilan de l’appel à projet 2026 – Action 3
 
@@ -3321,7 +3216,6 @@ Malgré une période plus courte de dépôt des candidatures, le nombre de dossi
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Depuis 2023, il est ainsi observé un nombre plus important de dossiers déposés par la FPT que pour les deux autres versants de la fonction publique. La FPT a connu une forte augmentation du nombre de projets, passant de 40 en 2023 à 79 en 2024, soit une hausse de 97,5 %. En 2025, le nombre de projets a légèrement diminué à 75, avant de remonter à 82 en 2026, soit une augmentation de 9,3 %.
 
@@ -3358,7 +3252,6 @@ En 2023, FEP a permis de cofinancer 31 projets sur les 40 présents pour un mont
 #### Pour l’appel à projet 2026, 82 dossiers ont été reçus pour la FPT, avec un coût moyen de 22 354€
 
 <!-- p. 123 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 123 -->
 
 À noter la surreprésentation du bloc communal qui est plus marquée qu’en 2025 (49 % en 2026 contre 40 % en 2025).
 
@@ -3385,7 +3278,6 @@ La loi prévoit que les employeurs de la fonction publique comptant au moins 50 
 Le décret n° 2023-1136 du 5 décembre 2023 concerne la mesure et à la réduction des écarts de rémunération entre les femmes et les hommes dans la fonction publique de l’État. Le décret n° 2023-1137 du 5 décembre 2023 précise les modalités de calcul des indicateurs et de la note sur 100. Les décrets d’application de ce dispositif à la fonction publique territoriale sont entrés en vigueur le 14 juillet 2024[1]. Ils précisent notamment le champ d’application, la cible ainsi que les quatre indicateurs retenus pour ce versant. La mise en œuvre de l’index dans la fonction publique hospitalière est régie par deux décrets en date du 21 octobre 2024 : le décret n° 2024-948 relatif à la mesure et à la réduction des écarts de rémunération entre les femmes et les hommes dans la fonction publique hospitalière et le décret n° 2024-949 fixant les modalités de calcul des indicateurs définis à l’article 1er du décret précédent.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Les employeurs publics concernés par les obligations de l’index sont les départements ministériels, les établissements publics administratifs, les régions, les départements, les communes et EPCI de plus de 40 000 habitants, le CNFPT, ainsi que les établissements publics de santé et médico-sociaux.
 
@@ -3419,7 +3311,6 @@ Tous les départements ministériels disposent d’une note supérieure à la ci
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 125 -->
 
 Entre 2023 (année de première déclaration pour la FPE sur les données 2022) et 2025 (sur les données 2024) :
 
@@ -3444,7 +3335,6 @@ Sur les 89 index des établissements publics à caractère administratif qui ont
 ##### 1) Un taux de réponse à améliorer mais des notes dans leur grande majorité supérieures à 75
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Annexe au projet de loi de finances : Document de politique transversale -->
 
 La DGCL recense les index des collectivités territoriales par l’intermédiaire des préfectures. Au 16 décembre 2025, date de transmission par la DGCL des remontées statistiques, 59 préfectures sur 101 avaient communiqué les résultats pour leur département, soit un taux de réponse de 58 %. Ces préfectures ont communiqué les résultats 2025 de 624 collectivités territoriales.
 
@@ -3483,7 +3373,6 @@ Malgré cette stabilité globale, 76 structures ont connu une évolution signifi
 Pour la fonction publique hospitalière, la remontée et l’exploitation des résultats de l’index des rémunérations n’avaient pas pu être conduites en 2024 par les services de la direction générale de l’offre de soins (DGOS), ne permettant pas la publication des index au 31 décembre 2024. En 2025, la DGOS a transmis à la DGAFP, le 24 décembre, les résultats relatifs aux établissements relevant de ce versant. Cette transmission a permis la publication d’une première photographie consolidée des résultats de l’index pour les établissements de la fonction publique hospitalière.
 
 <!-- p. 127 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 127 -->
 
 Au 24 décembre 2025, 605 établissements hospitaliers ont transmis leurs résultats. Parmi eux, 440 établissements, soit environ 73 %, atteignent la note minimale réglementaire de 75/100. Ces premiers résultats traduisent une situation globalement satisfaisante, tout en mettant en évidence des marges de progression pour une part significative des établissements.
 
@@ -3502,7 +3391,6 @@ Pour la fonction publique de l’État, en 2025, sur 5 839 emplois concernés pa
 Tous les ministères ont rempli leur objectif sauf deux. L’un pour une unité manquante et l’autre pour deux unités manquantes. Le ministère de l’Économie et des Finances est celui qui n’a manqué l’objectif qu’à une unité près : sur 128 primo-nominations en 2025, 50 concernaient des femmes, soit 39 %. Les services du Premier ministre constituent le second cas, à deux unités près : sur 20 primo-nominations, 6 concernaient des femmes, soit 30 %, avec la même précision selon laquelle l’objectif n’a pas été atteint à deux unités près.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Les données pour la FPT et la FPH ne sont pas encore publiées sur le site de la DIESE.
 
@@ -3515,7 +3403,6 @@ Les principaux dispositifs publics et sociaux visent à améliorer la conciliati
 ##### 1) Le CESU garde d’enfants 0-6 ans
 
 <!-- p. 129 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 129 -->
 
 Le CESU permet aux parents de financer une garde d’enfants à domicile (assistante maternelle agréée ou entreprise de services à la personne) avec un crédit d’impôt de 50 % des dépenses engagées (plafonné à 840 € par enfant et par an, soit un crédit maximal de 420 €).
 
@@ -3544,7 +3431,6 @@ Ces résultats doivent cependant être nuancés au regard de plusieurs limites e
 Le dispositif de logement d’urgence répond à un ensemble de situations où l’urgence sociale et familiale impose une intervention rapide. Ces situations recouvrent des réalités variées mais convergentes dans leur gravité : violences intrafamiliales, sinistres et évacuations sanitaires liés à un logement insalubre, changements de situation familiale, tels que séparation ou divorce, pertes de logement consécutives à une expulsion, difficultés financières particulièrement aiguës pour les familles monoparentales, ou encore accidents de la vie touchant à la santé des agents.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Annexe au projet de loi de finances : Document de politique transversale -->
 
 L’ampleur de ces situations se mesure à travers leur répartition territoriale, qui révèle des disparités marquées entre les régions. L’Île-de-France concentre à elle seule 222 agents en situation d’urgence sociale et familiale, un chiffre qui traduit la pression particulière exercée sur le logement dans cette région. Viennent ensuite les Hauts-de-France avec 33 agents concernés, la Normandie avec 30 agents, la Nouvelle-Aquitaine avec 24 agents, et le Grand Est avec 22 agents. Les Pays de la Loire comptent 10 agents en difficulté, la Réunion 9, l’Occitanie 5, la Bourgogne-Franche-Comté 4, tandis que le Centre-Val de Loire et la Martinique enregistrent chacun un seul agent concerné.
 
@@ -3581,7 +3467,6 @@ En complément, au sein de la DGAFP :
 - Le département de l’action sociale (5DAS) est en chargé du suivi de la politique de la famille (CESU, berceaux, chèques-vacances, logements d’urgence).
 
 <!-- p. 131 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 131 -->
 
 - Le département de la synthèse et de la prospective salariales (4SAGE) apporte son expertise en matière de rémunération en ce qui concerne la transposition de la directive « transparence salariale » : travaux législatifs et réglementaires liés à la transposition de la directive « transparence des rémunérations », participation aux différents groupes de travail (ateliers organisés par la Commission européenne, groupe de travail interministériel animé par la Direction générale du travail, réunions interservices avec les employeurs, groupe de travail avec les organisations syndicales).
 
@@ -3612,7 +3497,6 @@ les décrets no 2024-801 du 13 juillet 2024 relatif à la mesure et à la réduc
 [^6]: [6] Via les décrets no 2023-1136 du 5 décembre 2023 relatif à la mesure et à la réduction des écarts de rémunération entre les femmes et les hommes
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Annexe au projet de loi de finances : Document de politique transversale -->
 
 2024-949 du 21 octobre 2024 fixant les modalités de calcul des indicateurs définis à l’article 1er du décret no 2024-948 du 21 octobre 2024 relatif à la mesure et à la réduction des écarts de rémunération entre les femmes et les hommes dans la fonction publique hospitalière.
 
@@ -3643,7 +3527,6 @@ Ainsi, le taux de déclarants s’est nettement amélioré, passant de 72 % en 2
 [^7]: [7] La difficulté pour les collectivités et les établissements pour remplir cet indicateur réside dans les modalités de calcul de l’index. Pour rappel, pour qu’un indicateur soit calculable, il est nécessaire que soient comptabilisés a minima 10 femmes et 10 hommes. Il convient donc que soient promus au minimum 20 agents au cours de l’année. Empiriquement, cette condition est très peu satisfaite pour les collectivités et établissements publics qui se situent juste au-dessus du seuil du champ de l’index, soit juste au-dessus des 40 000 habitants et des 50 agents permanents.
 
 <!-- p. 133 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 133 -->
 
 En 2026, plusieurs dispositifs et outils d’accompagnement des entreprises dans l’application des obligations liées à l’Indexperdurent :
 
@@ -3681,7 +3564,6 @@ Les ETP et masses salariales consacrés à l’égalité professionnelle ont ét
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - Pour les agents de contrôle des unités territoriale de l’inspection du travail, l’hypothèse suivante a été retenue afin de permettre d’appréhender ces deux données : 5,2 % des suites à interventions portent sur l’égalité professionnelle en 2025 (source : Delphes extraction au 26/01/2026, suites contenant des références juridiques relatives au sujet incontournable égalité professionnelle). Bien que ces données ne permettent pas directement d’estimer la part d’ETP dédiée à cette politique transversale, les enquêtes étant souvent complexes, une évaluation de la part d’ETP consacrée à l’égalité professionnelle est proposée, dans l’esprit de la démarche globale induite par le DPT Égalité, en retenant le taux de 5,2 % des ETP.
 
@@ -3718,7 +3600,6 @@ Le législateur a ainsi fait de la négociation collective le levier central de 
 Ainsi, lors de l’examen des accords de branche relatifs à l’égalité professionnelle dans le cadre de la procédure d’extension, des observations sont régulièrement formulées par la direction générale du travail, sous la forme d’appels à l’attention. Pour la plupart, elles rappellent aux signataires que la négociation n’est pas achevée dès lors que les mesures proposées au niveau de la branche n’ont pas fait l’objet de transmission et d’examen préalable d’éléments quantitatifs ou qualitatifs de diagnostic sur la situation comparée des femmes et des hommes.
 
 <!-- p. 135 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 135 -->
 
 Afin de parvenir à l’égalité professionnelle entre les femmes et les hommes, la loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel, complétée par la loi n° 2021-1774 du 24 décembre 2021 visant à accélérer l’égalité économique et professionnelle, ainsi que ses décrets d’application n° 2019-15 du 8 janvier 2019, n° 2019-382 du 29 avril 2019, n° 2021-265 du 10 mars 2021 et n° 2022-243 du 25 février 2022, ont soumis les entreprises d’au moins 50 salariés à une obligation de transparence et de résultat, en instaurant l’Index de l’égalité professionnelle. Ce cadre juridique permet aux entreprises de mesurer de façon objective les écarts de rémunération et de situation entre les femmes et les hommes, tout en identifiant les leviers sur lesquels agir pour mettre fin à ces écarts dans un délai maximum de trois ans.
 
@@ -3735,7 +3616,6 @@ Au 1er mars 2026, 57 % des entreprises ont procédé à leur déclaration (contr
 Afin d’accompagner les entreprises dans l’appropriation de ce nouveau dispositif, une foire aux questions a été mise en ligne en 2022 sur le site du ministère en charge du travail, elle permet de répondre aux interrogations des employeurs les plus fréquentes. En outre, un portail permettant aux entreprises de déclarer leurs écarts éventuels de représentation a été mis en ligne en novembre 2022.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Annexe au projet de loi de finances : Document de politique transversale -->
 
 L’égalité professionnelle constitue l’un des sujets incontournables du système d’inspection du travail, défini dans le plan national d’action 2026-2029. Chaque DREETS établit une feuille de route qui comprend des actions d’accompagnement à visée pédagogique à destination des entreprises et des partenaires sociaux, un renforcement du contrôle (avec un ciblage des entreprises) ajusté à la situation régionale, la mobilisation de mises en demeure et sanctions, avec comme objectif une augmentation du taux de couverture des entreprises par un accord ou un plan d’action, et le respect de la nouvelle règlementation relative à l’Index de l’égalité professionnelle entre les femmes et les hommes. Il s’agit, à terme, de s’assurer du respect de l’impératif de transparence sur les écarts de rémunération puis du rattrapage effectif des écarts constatés. L’accent est également mis sur la formation initiale et continue des agents de contrôle sur ces questions. En outre, un système d’information a été développé au profit des agents de contrôle afin de cibler les entreprises qui ne respectent pas leurs obligations.
 
@@ -3754,7 +3634,6 @@ La contribution de l’Anact tournée vers l’amélioration du dialogue social 
 Par ailleurs, le plan Santé au Travail 2021-2025 a visé dans son action 3.3 à faire des démarches QVCT (Qualité de Vie et des Conditions de Travail) de véritables leviers d’égalité femmes-hommes au travers notamment de deux leviers : la prise en compte des expositions différenciées des hommes et des femmes (DUERP, ainsi qu’avec les services de prévention et de santé au travail) et la prévention des violences sexistes et sexuelles (outillage ad hoc pour les TPE PME).
 
 <!-- p. 137 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 137 -->
 
 De fait, l’action 3.3 s’est traduite en 2023, 2024 et 2025 par le lancement et l’animation par l’Anact avec le soutien de la DGT de deux groupes de travail :
 
@@ -3781,7 +3660,6 @@ De la même façon, la question de l’Égalité est portée dans le cadre des d
 Ainsi en 2025, dans la continuité du suivi des temps des projets dédiés ou intégrant l’égalité, la mobilisation de l’établissement est similaire à celle de 2024 avec 1 636 jours au total (1 626 jours en 2024). Ce nombre de jours correspond à un budget de 629 860 € pour 2025 contre 614 628 € en 2024.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Pour la période 2026-2030, l’objectif « Mieux prendre en compte les enjeux d’égalité professionnelle » a été inscrit dans le nouveau contrat d’objectifs et de performance (COP), conclu entre l’Anact et l’État et signé le 15 juin 2026.
 
@@ -3798,7 +3676,6 @@ En outre, l’État participe au financement de la formation économique, social
 Enfin, dans le cadre de la formation continue des conseillers prud’hommes (subvention de 36,9 M€ au titre du P 111 pour la période 2026-2029) délivrées par les organismes de formation des organisations syndicales et patronales et les instituts du travail, les thématiques telles que l’égalité de traitement ou la lutte contre la discrimination sur le lieu de travail sont intégrées aux programmes des stages de formation. A l’occasion du renouvellement des agréments des organismes de formation et des instituts du travail par l’arrêté du 18 novembre 2025 fixant la liste des organismes et établissements publics d’enseignement supérieur agréés au titre de l’article R. 1442-2 du code du travail pour assurer la formation continue des conseillers prud’hommes et du renouvellement des conventions financières pour le cycle de formation prud’homale 2026-2029, la priorité devant être accordée à ces thématiques a été rappelée aux acteurs des formations.
 
 <!-- p. 139 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 139 -->
 
 ### PROGRAMME P134 – Développement des entreprises et régulations
 
@@ -3830,7 +3707,6 @@ La Direction générale des entreprises (DGE) est missionnée pour travailler su
 Les montants correspondent à une estimation des coûts moyens proratisés relatifs aux différents agents de la DGE impliqués dans le suivi des mesures détaillées ci-dessous.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
 
@@ -3851,7 +3727,6 @@ En 2025, selon le Baromètre sur l’Entrepreneuriat des femmes en France[1], 39
 La commission Compétences et attractivité des métiers de l’industrie du Conseil National de l’Industrie (CNI) a pour mission principale de promouvoir les métiers industriels, d’améliorer leur attractivité et de répondre aux tensions de recrutement en s’attachant particulièrement à la féminisation des métiers industriels. Elle rassemble l’État, les filières industrielles, les organisations syndicales et patronales pour identifier et mettre en œuvre des actions concrètes. En matière de féminisation des métiers de l’industrie, elle agit pour sensibiliser et mieux orienter les jeunes filles dès le collège vers les filières techniques et scientifiques, notamment via des événements comme la Semaine de l’industrie ou en informant les filières sur les dispositifs de découverte des métiers ou de stages de seconde. Elle diffuse également des guides de bonnes pratiques pour attirer les jeunes filles vers les filières[3]. La DGE souhaite également favoriser l’orientation des jeunes filles et des femmes vers les métiers du numérique, et est pleinement mobilisée sur les sujets d’attractivité et de découverte de ces métiers, en contribuant notamment au pilotage de l’appel à manifestation d’intérêt « Compétences et métiers d’avenir » de France 2030. Aujourd’hui, seulement un quart (24 %) des emplois dans les professions du numérique est occupé par des femmes[4], et 22 % dans celles de l’intelligence artificielle[5]. La DGE suit et contribue au programme Tech pour Toutes, qui a pour ambition de faire du numérique un secteur pleinement égalitaire entre les femmes et les hommes. Elle valorise les actions de ce programme auprès des entreprises : dispositifs de mentorat, accueil de stagiaires (stages de seconde, dispositif « Vis ma vie en entreprise »), organisation de journées portes ouvertes, job datings dédiés à l’alternance ou au premier emploi. L’objectif de ce programme est de diffuser une véritable culture de l’égalité au sein des entreprises et de leur écosystème. Enfin, afin de favoriser la mixité des métiers et l’entrepreneuriat féminin dans l’artisanat, la stratégie nationale en faveur de l’artisanat, élaborée en juillet 2025, intègre un volet relatif à l’attractivité des métiers, la promotion de la mixité et la lutte contre les stéréotypes liés au genre. L’artisanat est un secteur fortement marqué par les stéréotypes de genre (2 % de femmes dans la maçonnerie, 4 % d’hommes dans les soins de beauté), alors même qu’il connaît des tensions de recrutement. Si la mixité a globalement progressé au cours des dernières décennies, des défis persistants demeurent, et soulignent la nécessité de poursuivre les efforts en vue d’une amélioration continue de la représentation féminine dans ce secteur, avec en parallèle des efforts menés pour accroître la représentation masculine dans les secteurs très féminisés. Le déploiement des actions en faveur de l’égalité femmes-hommes prévues au sein de la stratégie nationale est en cours, et permettra de maximiser l’impact des actions déjà entreprises par le secteur et de diffuser les bonnes pratiques au sein des entreprises.
 
 <!-- p. 141 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 141 -->
 
 #### 3. Depuis 2020, la DGE déploie une politique employeur ambitieuse en faveur de l’égalité professionnelle entre les femmes et les hommes.
 
@@ -3884,7 +3759,6 @@ La DGE développe également une culture de l’égalité à travers des actions
 [^6]: [6] Le plan de la DGE pour l’égalité professionnelle, la mixité et la diversité est disponible ici : Égalité professionnelle, mixité et diversité à la DGE | Direction générale des Entreprises
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -3913,7 +3787,6 @@ Cet engagement se traduit concrètement par la création et la mise en œuvre d�
 - La réalisation d’une cartographie de la mixité qui fait l’objet d’un financement FEP.
 
 <!-- p. 143 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 143 -->
 
 #### Il s’articule autour de 5 axes :
 
@@ -3942,7 +3815,6 @@ Des réseaux de femmes se développent et ont été renforcés, à commencer par
 Différents partenariats ont par ailleurs été développés avec des acteurs spécifiques permettant à la fois de bénéficier de leur expertise, de partager les expériences et de développer des actions ciblées conjointement : c’est le cas de l’engagement en faveur de l’initiative « #StOpE » au sexisme dit ordinaire au sein de l’Association Française des Managers de la Diversité. Par ailleurs, de nombreux réseaux œuvrant pour l’égalité ont participé à l’organisation du forum « Femmes et économie » du 13 mars 2026 : réseaux de femmes dans les secteurs privé et public et associations œuvrant pour l’égalité femmes-hommes. Ces mêmes organisations participent également au comité de pilotage de l’organisation du prochain Forum femmes et économie du 8 mars 2027 et contribuent à enrichir la réflexion sur les politiques publiques en faveur de l’égalité portées par les MEF (Financi’Elles, Women for CEO, femmes de la DGFIP, men@work, Sista, FNCIDFF, la collective des mères isolées, Femmes ingénieures, BPW, Femmes de Bercy, etc.). Les acteurs de prévention, les personnels RH et l’ensemble de la ligne managériale notamment sont par ailleurs mobilisés pour œuvrer au quotidien autour des enjeux de l’égalité professionnelle.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### Favoriser l’articulation entre la vie professionnelle et la vie personnelle
 
@@ -3959,7 +3831,6 @@ Au titre de l’année 2024, l’index égalité professionnelle du ministère a
 Pour favoriser la progression de carrière des femmes vers et dans les postes à hautes responsabilités au sein des MEF, plusieurs dispositifs ont déjà été mis en place et renforcés ces dernières années. Le programme ministériel VirtuOses a ainsi été reconduit. Ce dispositif permet d’accompagner chaque année une soixantaine de femmes (30 cadres confirmées et 30 cadres supérieures) à travers un parcours de formation axé sur le partage d’expérience, la confiance en soi, la projection de parcours professionnels et la mise en réseau inter directionnel.
 
 <!-- p. 145 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 145 -->
 
 Lutter contre les stéréotypes de genre pour favoriser l’égalité dans les parcours professionnels constitue également une priorité.
 
@@ -3986,7 +3857,6 @@ Par ailleurs, afin de mettre en visibilité les dispositifs ministériels de sig
 Une cellule d’écoute psychologique est également accessible à l’ensemble des agentes et agents, par téléphone.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Pour accompagner les personnes signalant des faits de violences : les médecins du travail et les assistantes et assistants de service social sont particulièrement mobilisés. Ces personnes ressources sont en lien avec des associations spécialisées qui permettent un accompagnement renforcé dans certaines situations. Les référentes et référents directionnels diversité et égalité professionnelle et les responsables RH sont également impliqués dans le suivi de la procédure de signalement pour informer et conseiller les victimes à chaque étape de celle-ci. La sensibilisation et la formation
 
@@ -4001,7 +3871,6 @@ Un parcours de formation sur la lutte contre les discriminations, les VSS, l’�
 Les violences intrafamiliales et conjugales font l’objet d’une attention particulière dans l’accord ministériel en faveur de l’égalité, qui prévoit notamment la création d’un cadre d’accompagnement et de soutien pour les victimes, regroupant l’ensemble des dispositifs pouvant être actionnés, dont un accompagnement psychosocial, un soutien matériel et financier, la mise en place de conditions de travail sécurisées, l’accès facilité à un changement d’affectation géographique, à un logement, ou encore des mesures facilitant le dépôt de plainte. Dans ce cadre, les MEF ont conduit en novembre 2024, puis au printemps 2026, une enquête qui vise à mieux connaître les situations de violences intrafamiliales auprès des médecins, infirmières et infirmiers du travail et des assistantes et assistants de service social. Elle révèle que les violences conjugales constituent un sujet bien identifié par les acteurs, particulièrement par les services sociaux en première ligne. 81 % des assistantes et assistants de service social (ASS) ont déjà accompagné ces situations depuis leur prise de fonction. C’est le cas pour 48 % des personnels de santé au travail.
 
 <!-- p. 147 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 147 -->
 
 #### Développer une démarche globale et intégrée en faveur de l’égalité dans les politiques publiques menées
 
@@ -4018,7 +3887,6 @@ Le 13 mars 2026, le premier Forum « Femmes et économie » a vu le jour. Centr�
 L’ouverture au niveau international est déjà en cours, puisque le ministère a contribué financièrement aux travaux internationaux menés depuis le début de l’année 2022 en faveur de la création de la Norme AFNOR ISO 53800 relative à l’égalité entre les femmes et les hommes au sein de 164 pays de l’ISO. La DDEP est intervenue dans un atelier sur le genre organisé par l’École régionale d’Administration Publique (ReSPA) à Podgorica au Monténégro, dans la perspective des adhésions des pays des Balkans occidentaux à l’Union Européenne.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### Perspectives au titre de l’année 2027
 
@@ -4061,7 +3929,6 @@ Le programme 150 vise à permettre à chaque étudiante et à chaque étudiant d
 L’égalité entre les femmes et les hommes a été déclarée par le président de la République « grande cause nationale » de son deuxième quinquennat. Le ministère de l’Enseignement supérieur, de la Recherche et de l’Espace inscrit pleinement ses actions autour de cet enjeu prioritaire, en poursuivant le déploiement des politiques en faveur de l’égalité, au sein des établissements de l’enseignement supérieur et de la recherche, publics ou privés. L’engagement du ministère se traduit notamment par la mise à disposition de données chiffrées qui contribuent à objectiver les inégalités qui persistent. Suivre l’évolution des données permet de renforcer la politique du ministère autour d’axes prioritaires.
 
 <!-- p. 149 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 149 -->
 
 ##### Identifier et objectiver les inégalités entre les femmes et les hommes par la production de données chiffrées
 
@@ -4078,7 +3945,6 @@ La part des femmes dans les recrutements actuels demeure encore en-dessous du se
 D’une manière plus générale, lorsque la hiérarchie des postes universitaires s’élève, la proportion des femmes diminue. En 2023, 50 % des promus à la hors classe des MCF sont des femmes. Elles représentent 41 % des lauréats des professeurs des universités. Comme pour les étudiants, la part des femmes varie selon les disciplines : en 2023, pour les enseignants- chercheurs, la part des femmes est de 64 % en langues et littérature, 49 % en biologie et biochimie, 46 % en sciences humaines, 46 % en droit et science politique, 15 % en mathématiques, 24 % en informatique, 23 % physique et 20 % en sciences de l’ingénieur[7]. Enfin, pour les personnels non enseignants de l’enseignement supérieur, la part des femmes est de 63 % déclinée comme suit : 88 % pour les adjoints administratifs, 85 % pour les secrétaires administratifs, 77 % de bibliothécaires, 53 % pour les ingénieurs d’études et 40 % pour les ingénieurs de recherche.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Annexe au projet de loi de finances : Document de politique transversale -->
 
 En 2023, parmi les personnels non-enseignants, 6 % des femmes et 1 % des hommes sont à temps partiel. Cette part diminue depuis 2019 tout en restant nettement supérieure à celle des hommes. Le ministère de l’Enseignement supérieur, de la Recherche et de l’Espace fait de l’égalité entre les femmes et les hommes l’un des piliers de sa politique. Il agit de manière transversale afin de garantir un environnement d’étude et de travail respectueux de l’égalité de chacune et chacun.
 
@@ -4095,7 +3961,6 @@ Au total, 11,4 M€ ont été consacrés à sa mise en œuvre. Parmi les réalis
 - La politique de lutte contre les violences et les discriminations LGBTQI+phobes. Le ministère a publié son guide « Lutter contre les violences et les discriminations fondées sur l’orientation sexuelle, l’identité de genre et la sexuation dans l’enseignement supérieur et la recherche ». Quatre ans après la première édition, ce guide, entièrement mis à jour, est un outil de référence pour toute la communauté de l’ESR. Il précise notamment le cadre national en matière de respect et de prise en compte de l’identité de genre. Par ailleurs, en 2025-2026, le ministère a renouvelé son soutien aux associations spécialisées dans la défense des droits des personnes LGBTQI+ (OUTrans, Autre Cercle) et à la Chaire LGBTQI+, afin de renforcer la recherche sur ces enjeux et de poursuivre les actions de prévention et de sensibilisation auprès des établissements de l’ESR. Ces actions se poursuivront dans le cadre du prochain plan interministériel de lutte contre la haine et les discriminations anti-LGBT+.
 
 <!-- p. 151 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 151 -->
 
 #### AXE 2 - Favoriser la mixité des filières
 
@@ -4114,7 +3979,6 @@ L’Inspection générale de l’éducation, du sport et de la recherche a la mi
 Il en ressort que la réorganisation de la voie générale n’a pas engendré de modifications profondes de la répartition femmes/hommes dans les grands champs de formation. Les données analysées par l’IGESR montrent une stabilité globale sur les trois dernières années (l’année 2020 étant la dernière année avant la réforme du bac général et technologique) de la part des filles dans les filières scientifiques post-bac. On observe Cette stabilité est observée dans les formations non sélectives comme les licences, mais aussi dans les formations sélectives comme les CPGE. Une analyse du recrutement des CPGE scientifiques montre la forte autocensure des filles dans l’accès à ces formations : un fort différentiel en termes de candidatures et une tendance plus forte que chez les garçons à accepter des propositions d’admission. Au regard de l’importance des enjeux de mixité, la mission IGESR recommande, en complément des actions de sensibilisation indispensables en amont, d’afficher des objectifs de mixité, à l’instar des recommandations émises pour le lycée dans le rapport « Faire de l’égalité filles-garçons une nouvelle étape dans la mise en œuvre du lycée du
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Annexe au projet de loi de finances : Document de politique transversale -->
 
 XXIe siècle ». Elle évoque également une possible évolution réglementaire permettant de prendre en compte ce critère dans l’examen des vœux.
 
@@ -4139,7 +4003,6 @@ Le ministère conduit une politique d’égalité professionnelle qui concerne �
 Depuis 2022, le ministère est titulaire des labels « Égalité professionnelle entre les femmes et les hommes » et « Diversité ». Au printemps 2026, il a engagé le renouvellement. Cette nouvelle phase d’audit a permis d’évaluer les actions engagées, les dispositifs déployés et leur appropriation au sein du ministère. À l’issue des auditions, les auditeurs ont constaté la résorption des insuffisances relevées lors du précédent audit et ont ouvert la voie au renouvellement de la labellisation, sous réserve de l’examen du rapport par la commission nationale du label à l’automne 2026.
 
 <!-- p. 153 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 153 -->
 
 - L’adoption d’un nouveau Plan d’action national égalité professionnelle entre les femmes et les hommes
 
@@ -4158,7 +4021,6 @@ Dans le cadre de l’accompagnement des référentes et référents, des cycles 
 - L’index égalité professionnelle du ministère de l’Enseignement supérieur, de la Recherche et de l’Espace L’article 9 de la loi n° 2023-623 du 19 juillet 2023 visant à renforcer l’accès des femmes aux responsabilités dans la fonction publique oblige les départements ministériels et établissements publics de l’État gérant au moins cinquante agents à publier, chaque année les indicateurs relatifs aux écarts de rémunération entre les femmes et les hommes ainsi que les actions mises en œuvre pour les supprimer. Par ailleurs, le ministère contribue, à l’échelle européenne à affermir la position volontariste de la France en matière d’égalité. Il a soutenu le portage de l’action « Renforcer l’égalité de genre et inclusive dans le cadre de la préparation du programme stratégique de l’Espace Européen de la Recherche (EER). Il a également participé au sous-groupe de l’action dédiée à l’égalité de l’Espace Européen de la Recherche et contribué à l’élaboration d’un « Code de conduite Zéro Tolérance » contre les violences de genre dans l’ESR européen.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - La loi du 31 juillet 2025 : renforcer les politiques d’égalité et de diversité dans les établissements La loi n° 2025-732 du 31 juillet 2025 relative à la lutte contre l’antisémitisme dans l’enseignement supérieur constitue une étape importante dans la structuration des politiques d’égalité et de diversité au sein des établissements. Elle rend obligatoire, dans les établissements publics à caractère scientifique, culturel et professionnel (EPSCP) et les établissements d’enseignement supérieur privés d’intérêt général (EESPIG), la création d’une mission « égalité et diversité ». Celle-ci coordonne les politiques de promotion de l’égalité entre les femmes et les hommes et de lutte contre les VSS, le racisme, l’antisémitisme et les autres discriminations. Elle comprend un référent exclusivement chargé de la prévention, de la détection et du traitement des faits de racisme et d’antisémitisme et assure le fonctionnement d’un dispositif de signalement intégrant explicitement ces faits (décret n° 2025-1433 du 29 décembre 2025).
 
@@ -4187,7 +4049,6 @@ Ce prix pourrait être amené à être financé par le P172 à compter de 2027.
 [^7]: [7] DGRH, 2021, note n° 10
 
 <!-- p. 155 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 155 -->
 
 ### PROGRAMME P172 – Recherches scientifiques et technologiques pluridisciplinaires
 
@@ -4224,7 +4085,6 @@ Malgré des avancées notables au cours des dernières années, la parité n’e
 Dans l’ensemble des administrations, la présence des femmes dans la R&D s’élève à 49 %. Celles-ci représentent 63 % du personnel de soutien, mais seulement 42 % des chercheurs. Dans la recherche publique, la part des femmes parmi les chercheurs demeure inférieure à 45 %, comme en 2012. Cette proportion a toutefois progressé dans les universités et établissements d’enseignement supérieur, avec une hausse de six points en dix ans.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Ces écarts concernent également les carrières académiques. En 2023, les femmes représentent 33 % des directeurs de recherche et professeurs, mais 45 % des chargés de recherche et 44 % des doctorants. Enfin, entre 2000 et 2025, sur les 681 distinctions attribuées par quatre organismes publics de recherche (INRIA, CNRS, Inserm, INRAE), 51 % ont été attribuées à des femmes, ce qui traduit une progression dans la reconnaissance des parcours scientifiques féminins.
 
@@ -4245,7 +4105,6 @@ Créé en 2001 et placé sous le patronage d’Irène Joliot-Curie, prix Nobel d
 Hors frais de gestion, la dotation totale atteint 120 000 euros, répartie entre un prix « Femme scientifique de l’année » (40 000 euros), un prix « Jeune femme scientifique » désormais attribué à trois lauréates (3 × 20 000 euros), et un prix « Femme recherche et entreprise » (20 000 euros). Depuis 2023, l’évolution de la catégorie « Jeune femme scientifique » a permis de récompenser un plus grand nombre de jeunes chercheuses, en renforçant ainsi le rôle du prix comme levier d’encouragement des nouvelles générations.
 
 <!-- p. 157 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 157 -->
 
 Un Prix de l’Engagement, doté de 40 000 euros et financé via le P150, complète depuis 2020 ce dispositif. Il distingue une femme scientifique qui s’est particulièrement investie dans la transmission des savoirs et dans l’orientation des jeunes filles vers les carrières scientifiques et technologiques. La cérémonie de remise, organisée chaque année avec l’Académie des sciences et l’Académie des technologies, constitue un moment fort de reconnaissance et de valorisation des parcours scientifiques féminins.
 
@@ -4268,7 +4127,6 @@ Le programme 172 soutient également chaque année, dans le cadre de l’appel �
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -4283,7 +4141,6 @@ La part de femmes dans les cursus ingénieur, vétérinaire et paysagiste est é
 Pour déconstruire les stéréotypes, l’enseignement supérieur agricole développe de nombreuses actions en faveur de l’égalité des chances entre les femmes et les hommes, et de la sensibilisation des apprenants et des enseignants à l’approche liée au genre. Ces dispositifs s’inscrivent dans le cadre des différents comités interministériels pour l’égalité entre les femmes et les hommes et de la convention interministérielle pour l’égalité entre les filles et les garçons, les femmes et les hommes dans le système éducatif que le ministère chargé de l’agriculture signe régulièrement depuis le début des années 2000 et qui a été renouvelée pour la période 2019-2024. Celle-ci s’articule autour de 5 grands domaines d’actions, déclinés en objectifs, eux-mêmes précisés par des mesures concrètes et qui pourront être évalués grâce à la mise en place d’indicateurs communs :
 
 <!-- p. 159 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 159 -->
 
 - piloter la politique d’égalité au plus près des élèves et étudiants ;
 
@@ -4346,7 +4203,6 @@ De nouvelles initiatives ont été menées en 2025–2026 : VétAgro Sup (VAS) a
 - Axe 3 : Poursuivre la diffusion de la culture de l’égalité et la lutte contre les VSS.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - Axe 4 : Améliorer l’articulation vie professionnelle/vie privée.
 
@@ -4385,7 +4241,6 @@ Le programme 224 « Soutien aux politiques du ministère de la Culture » est ra
 - La Haute Fonctionnaire à l’égalité, la diversité et la prévention des discriminations (HFEDPD) participe à la définition et à l’impulsion de la politique de promotion de l’égalité, en interne comme en direction des secteurs professionnels. A ce titre, elle coordonne la mise en œuvre du plan « Toutes et tous égaux 2023 – 2027 » en particulier l’Axe 4 (Culture de l’égalité) et assure le suivi des labellisations AFNOR Égalité professionnelle et Diversité du ministère et de ses établissements publics. Elle contribue à l’édition annuelle de l’Observatoire de l’égalité entre les femmes et les hommes dans la culture et la communication, pilotée par le département des études et de la prospective, des statistiques et de la documentation (DEPS-DOC). Elle encourage d’autres initiatives d’études plus sectorielles qui viennent affiner cette observation. Par ailleurs, la HFEDPD soutient des actions favorisant l’égalité entre les femmes et les hommes dans le secteur culturel.
 
 <!-- p. 161 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 161 -->
 
 - En phase avec l’Axe 1 du Plan Toutes et tous égaux 2023-2027 (lutte contre les violences faites aux femmes), le ministère de la Culture a déployé un nouveau plan renforcé de lutte contre les violences et le harcèlement sexistes et sexuels (2025-2027), coordonné par la HFEDPD, mis en œuvre avec le SRH en direction des agentes et des agents, et déployé avec le soutien des directions générales dans l’ensemble du périmètre d’action du ministère
 
@@ -4420,7 +4275,6 @@ Dès lors, le ministère s’est engagé sur la résorption des écarts de rému
 Le ministère est particulièrement vigilant à l’égard de la nomination de femmes aux postes de responsabilité, en administration centrale et déconcentrée, dans les services à compétence nationale, dans les établissements publics placés sous sa tutelle, y compris dans les établissements dont il partage la tutelle avec d’autres ministères, et dans l’ensemble des structures labellisées.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Au 1er janvier 2026, on observe :
 
@@ -4445,7 +4299,6 @@ Le ministère a également mis en place un partenariat avec la section régional
 L’ensemble des actions mises en œuvre en interne s’appuie sur un réseau de référentes et référents égalité et prévention des discriminations, co-animé avec la Mission égalité diversité du Service des ressources humaines.
 
 <!-- p. 163 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 163 -->
 
 #### a. Coordination de la mise en œuvre des mesures du plan Toutes et Tous Égaux
 
@@ -4480,7 +4333,6 @@ Par ailleurs, le ministère de la Culture soutient des initiatives d’enquête 
 - l’étude du Lab femmes de cinéma, avec un comparatif au niveau européen ;
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - l’étude de l’Université de Picardie portant sur les inégalités au sein de la profession de guide conférencier et conférencière ;
 
@@ -4513,7 +4365,6 @@ Un cinquième volet concerne spécifiquement les mineurs dans leurs pratiques ar
 Dès l’automne 2025, un plan de formation renforcé a été mis en place pour former prioritairement les comités de direction des différents services de l’administration centrale et des services déconcentrés et les nouveaux encadrants. Des modules ont aussi été organisés pour les enseignants des écoles nationales supérieures, les conseillers sectoriels dans les services déconcentrés, et pour les équipes de unités départementales d’architecture, en prenant en compte la spécificité de leurs métiers et des interactions avec les acteurs culturels de terrain. En activant différentes modalités prévues dans le marché Valeurs de la République : sensibilisation, webinaires, formation de type « forum », le déploiement de ces formations s’est poursuivi en 2026.
 
 <!-- p. 165 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 165 -->
 
 11 086 agents du ministère de la Culture ont été formés à la lutte contre les VHSS entre 2019 et 2025. De 2019 à 2025, le ministère a engagé un budget de 496 929 € pour l’ensemble de ces formations.
 
@@ -4540,7 +4391,6 @@ L’action du ministère de la Culture en matière de soutien à la création re
 L’ensemble des subventions versées par le programme 131 « Création » est conditionné à des objectifs d’égalité entre les femmes et les hommes dans le secteur de la création artistique. Il s’agit tout autant de rejoindre les objectifs de l’Axe 3 du plan Toutes et tous égaux qui concerne l’égalité professionnelle et économique, que de mettre en œuvre une culture de l’égalité dans le champ de la création artistique comme y engage l’Axe 4 de plan interministériel. Tout d’abord, dans la mesure où les objectifs de parité femmes-hommes sont inscrits dans le cadre des textes qui régissent le soutien du ministère de la Culture au secteur. On les retrouve en effet dans les cahiers des charges des labels de la création pour l’accès aux moyens de production et de diffusion artistiques ; dans le soutien aux équipes artistiques indépendantes, etc. Par ailleurs, l’insertion dans les conventions pluriannuelles d’objectifs d’une obligation de mettre en place une politique de lutte contre les Violences et le Harcèlement Sexistes et Sexuels (VHSS) conditionne depuis 2022 l’accès aux aides financières du ministère pour les demandeurs de subvention sur le programme 131 « Création ». La lutte contre les VHSS constitue un des volets majeurs de la politique Égalité.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Les indicateurs présentés dans le volet performance du programme 131 ne sont pas des indicateurs genrés. Toutefois, la direction générale de la création artistique (DGCA) s’est engagée dans la démarche ministérielle d’observation et de collecte des données relatives à l’égalité pour ce qui concerne notamment l’encadrement des établissements culturels de l’État, la nomination des directions des lieux labellisés et la programmation des principales structures subventionnées de la création artistique. Depuis plusieurs années, une attention particulière est portée à l’amélioration de la parité femmes-hommes à la tête des 386 institutions labellisées implantées sur tout le territoire. La parité et l’égalité des chances dans le champ artistique sont des principes inscrits dans la loi du 7 juillet 2016 relative à la liberté de la création, à l’architecture et au patrimoine. Dans le cadre des textes d’application de cette dernière, l’objectif de la parité́ d’accès à la programmation a été intégré dans les cahiers des charges des établissements labellisés de la création artistique.
 
@@ -4563,7 +4413,6 @@ Labels des arts visuels : Fonds Régionaux d’Arts Contemporain, Centres d’ar
 - Part des femmes à la tête des structures culturelles soutenues financièrement par le programme 131
 
 <!-- p. 167 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 167 -->
 
 Pour les 13 opérateurs relevant du programme 131 pour le spectacle vivant et les arts visuels, le nombre de femmes aux postes de direction s’élève à 4 début janvier 2026 (Centre national de la danse, Théâtre national de la Colline, Théâtre national de Strasbourg, Établissement public du parc et de la grande Halle de la Villette), soit près d’un tier des postes de direction.
 
@@ -4582,7 +4431,6 @@ Parmi les différentes fonctions, ce sont les autrices qui sont le moins bien re
 Dans les arts visuels, les acquisitions d’œuvres d’artistes femmes par le Fonds national d’art contemporain et les Fonds régionaux d’art contemporain sont, avec quelques variations selon les années, très proches de la parité (47 % pour le FNAC en 2024, 48 % pour les FRAC). La progression la plus notable concerne les expositions monographiques : entre 2018 et 2024, celles consacrées aux femmes ont progressé de 29 à 48 % pour les FRAC et de 41 à 46 % pour les Centres d’art. Pour les FRAC, la part de femmes parmi l’ensemble des artistes exposés (expositions monographiques et collectives confondues) est passée de 25 à 40 % sur la même période.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - Soutien aux équipes artistiques indépendantes dirigées par des femmes
 
@@ -4595,7 +4443,6 @@ L’augmentation significative des moyens financiers mobilisés sur le P131 depu
 En 2025, 61 % des projets et des montants des AIC ont été attribuées à des femmes et 59 % des AIA ont été attribuées à des artistes femmes, représentant 58 % des crédits dédiés.
 
 <!-- p. 169 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 169 -->
 
 ### PROGRAMME P334 – Livre et industries culturelles
 
@@ -4631,7 +4478,6 @@ A partir de 2024, conformément au plan Toutes et Tous Égaux (Axe 4), tout nouv
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### Au sein des opérateurs du programme :
 
@@ -4664,7 +4510,6 @@ Afin de vérifier les effets et le suivi des mesures rappelées par la Charte, c
 Depuis 2020, la BPI se mobilise en matière de formation de l’ensemble du personnel en particulier sur les violences sexistes et sexuelles.
 
 <!-- p. 171 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 171 -->
 
 La BPI fait de l’égalité un axe transversal de son programme culturel, en veillant à donner de la visibilité aux femmes dans l’ensemble des manifestations, programmations et activités déployées, ou encore par la mise en valeur des auteures et des réalisatrices dans les différents festivals organisés.
 
@@ -4687,7 +4532,6 @@ Conformément aux engagements pris dans sa feuille de route égalité et inclusi
 Le CNM s’est doté, dès 2020, d’un protocole de lutte contre les VHSS ainsi que d’un dispositif de soutien pour les projets en faveur de l’égalité hommes-femmes. L’affiliation à l’établissement, ouvrant droit au bénéfice des aides du CNM, est conditionnée pour les structures à la signature du protocole et fourniture d’une attestation de formation à la lutte contre les VHSS. Le CNM a également publié, en 2024, une feuille de route donnant les grandes orientations de l’établissement en la matière, et organise tous les deux ans des Assises de l’égalité et de l’inclusion, qui réunissent les professionnels de la filière musicale pour discuter de ces enjeux et ainsi faire le bilan des actions menées par le CNM en la matière. Le 27 mars 2025, les Assises de l’égalité et de l’inclusion, à La Vapeur (Dijon) ont été un véritable succès et ont permis de réunir 190 personnes sur site et 357 personnes connectées au livestream.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Dès sa création, le CNM a mis en place un dispositif d’aides sélectives destiné à soutenir les structures professionnelles de la filière musicale qui développent des projets structurants en faveur de l’égalité femmes/hommes et de la prévention des violences sexistes et sexuelles. Elle vise à prendre en charge les dépenses des structures dont l’activité principale est de favoriser l’égalité, la diversité et l’inclusion dans le secteur musical, ou les dépenses liées à des projets d’observation, de sensibilisation, de formation, d’accompagnement professionnel et de visibilité. En 2025, le CNM a soutenu 41 projets dans le cadre de ce dispositif, pour un montant de 1 M€, en baisse de 30 % en montant par rapport à 2024 eu égard au développement du soutien en faveur de l’égalité exercé via les critères de transformation.
 
@@ -4712,7 +4556,6 @@ Afin de disposer d’une connaissance fine du secteur, le CNC a mis en place en 
 Depuis le 1er janvier 2023, les aides sélectives ou automatiques à la production d’œuvres audiovisuelles sont conditionnées au dépôt, par les demandeurs d’aides, de données relatives au nombre d’hommes et de femmes occupant des postes clés dans la production de l’œuvre.
 
 <!-- p. 173 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 173 -->
 
 #### Parité des présidences et des membres de l’ensemble des commissions
 
@@ -4737,7 +4580,6 @@ Par ailleurs, depuis 2020, le CNC a mené un important travail sur la parité da
 En 2025, neuf films réalisés par des femmes s’ajoutent aux films réalisés ou co-réalisés par des femmes soutenus par le CNC dans le cadre du dispositif d’aide à la numérisation des œuvres cinématographiques de patrimoine, portant à 123 films le nombre de films aidés.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P361 – Transmission des savoirs et démocratisation de la culture
 
@@ -4778,7 +4620,6 @@ AU TITRE DE L’ACTION 1 : La stratégie ministérielle de l’enseignement sup�
 - S’engager à créer des conditions d’apprentissage saines et solidaires, en développant des outils tels qu’une charte éthique encadrant les relations pédagogiques et professionnelles.
 
 <!-- p. 175 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 175 -->
 
 #### 1. Égalité, parité et lutte contre les discriminations dans l’organisation des écoles
 
@@ -4801,7 +4642,6 @@ Parallèlement, le CNESERAC s’est doté d’un modèle de charte des relations
 Dès janvier 2017, le ministère s’est doté d’une cellule externe d’écoute et d’aide juridique et psychologique. La cellule externe est à la disposition des 30 000 agents et des 37 000 élèves, inscrits au sein du réseau des établissements d’enseignement supérieur Culture.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Par ailleurs, un plan de formation spécifique à la lutte et à la prévention contre les violences et le harcèlement sexistes et sexuels a été mis en place dès 2019 au sein du ministère de la Culture, des établissements publics sous sa tutelle et de l’Enseignement Supérieur Culture. Une formation « Égalité professionnelle entre les femmes et les hommes et la lutte contre les violences sexistes et sexuelles » est intégrée à ce plan.
 
@@ -4835,7 +4675,6 @@ Les données sont collectées au moyen d’une enquête mise en place depuis 200
 <!-- /tableau -->
 
 <!-- p. 177 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 177 -->
 
 Pour ce qui est du nombre d’étudiants ayant suivi un cursus d’enseignement supérieur Culture pour l’année universitaire 2023-2024, le taux de féminisation est de 65 %.
 
@@ -4852,7 +4691,6 @@ Pami les structures qui concourent à cette réflexion, peuvent ainsi être cit�
 Par ailleurs, une certification spécifique à destination des professeurs de chant choral est à l’étude et fait l’objet d’un travail de co-construction avec les acteurs de la filière. Cette certification vise à renforcer la formation des chefs de chœurs professionnels ou bénévoles à la prévention, au repérage et à la prise en compte des situations de violences et de harcèlement sexistes et sexuels au sein des chorales d’enfants et de jeunes mineurs. D’autre part, les conventions pluriannuelles d’objectifs (CPO) conclues entre le ministère de la Culture et les fédérations, associations nationales et mouvements d’Éducation populaire (notamment les MJC de France, Les Ceméa, la Ligue de l’enseignement, les Francas, la Fédération Léo Lagrange, etc.) et de Solidarité (Secours populaire, Cultures du cœur, Fondation pour le logement des défavorisés, ATD Quart Monde, etc.) contribuent, de manière transversale, aux objectifs de promotion de l’égalité entre les femmes et les hommes. Ces conventions quadriennales ont été renouvelées en 2026 pour la période 2026-2029. Cette contribution se traduit d’abord par l’inscription des conventions dans le cadre du plan interministériel « Toutes et tous égaux » pour l’égalité entre les femmes et les hommes, explicitement mentionné parmi les textes de référence de chaque convention.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Les conventions soulignent par ailleurs que les parcours d’éducation artistique et culturelle constituent des opportunités de promotion de l’égalité entre les femmes et les hommes, du respect de l’autre et de l’inclusion, en prévoyant une attention particulière aux actions de lutte contre les stéréotypes et contre toutes les formes de discrimination.
 
@@ -4879,7 +4717,6 @@ Sous la responsabilité de la secrétaire générale du Gouvernement, le program
 L’égalité professionnelle entre les femmes et les hommes est un enjeu majeur porté par les services du Premier ministre ainsi que par les organisations syndicales.
 
 <!-- p. 179 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 179 -->
 
 Les services du Premier ministre ont obtenu en 2024 le renouvellement des labels Égalité et Diversité qui avaient été attribués par l’AFNOR en 2020. Ceci confirme l’engagement durable et efficace de l’ensemble des services du Premier ministre dans la lutte contre les discriminations et la mise en œuvre d’actions en faveur de l’égalité professionnelle et de la mixité dans les services menées depuis plusieurs années.
 
@@ -4906,7 +4743,6 @@ L’année 2025 a été consacrée à la poursuite du déploiement de l’accord
 Axe 2 : Mettre en œuvre un plan d’action visant à résorber les écarts de rémunération femmes/hommes
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - Afin de poursuivre la lutte contre les écarts de rémunération, des études ont été réalisées sur les différents éléments de la rémunération tels que le RIFSEEP ou le CIA afin de rechercher d’éventuels biais de discrimination ;
 
@@ -4945,7 +4781,6 @@ Axe 5 : Renforcer la gouvernance transverse de la politique d’égalité et le 
 - Un comité de pilotage avec les différentes entités des SPM s’est tenu en 2025 afin de présenter l’avancement des travaux en matière d’égalité et de diversité tandis que de nombreux groupes de travail se sont tenus avec les organisations syndicales tout au long de l’année ;
 
 <!-- p. 181 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 181 -->
 
 - Les référents égalité diversité, qui disposent d’une lettre de mission, sont dorénavant bien connus par les agents de leurs entités respectives grâce à une campagne d’affichage. Une réunion de ce réseau se tient environ tous les 2 mois et des ateliers sur différentes thématiques ont été organisés ;
 
@@ -4982,7 +4817,6 @@ Axe 2 : Mettre en œuvre un plan d’action visant à résorber les écarts de r
 - A l’occasion de la mise en place du congé supplémentaire de naissance, une communication a été diffusée aux agents et un guide de la parentalité sera publié au second semestre 2026. Ce guide vise à informer sur les droits en matière de parentalité, faire connaître les dispositifs existants au sein des services du Premier ministre et accompagner les agents et encadrants dans les démarches ;
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - Des ateliers de co-développement dédiés à la parentalité vont être mis en place à partir du second semestre, répondant ainsi à une action du plan relative à la constitution d’une communauté de parents des SPM ;
 
@@ -5019,7 +4853,6 @@ Axe 1 : Poursuivre et développer la diffusion de la culture de l’égalité pr
 - Un évènement est prévu début 2027 avec les services RH pour faire la promotion du plan de formation 2027 et des examens professionnels avec l’intervention de lauréates afin de valoriser ces dispositifs. Une présentation des conseillères en évolution professionnelle et de leur rôle sera également proposée afin d’inciter les agents à mener une réflexion sur leur parcours professionnel ;
 
 <!-- p. 183 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 183 -->
 
 - Par ailleurs, le réseau des femmes organisera des ateliers sur la prise de parole (entretien de recrutement, négociation salariale, avancement).
 
@@ -5060,7 +4893,6 @@ Un parcours de formations obligatoires a été mis en place pour les nouveaux ar
 Pour la 2e année consécutive, le SGDSN a mis en œuvre un baromètre social intégrant la thématique de l’égalité F/H dans le traitement des commentaires anonymes des agents.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Par ailleurs, les travaux préparatoires aux commissions d’avancement du personnel titulaire et à la sélection dans les viviers de l’encadrement supérieur, ainsi que dans les formations de haut niveau (IHEDN, CHEDE, CHEE, CHESP), ont pris en compte la culture de l’égalité F/H.
 
@@ -5085,7 +4917,6 @@ Au cours de l’année 2026, la cellule communication du SGDSN poursuit la valor
 En 2027, l’animation de stands de sensibilisation sur les thèmes de l’égalité femmes/hommes ou de lutte contre le sexisme sera poursuivie, avec l’objectif d’étendre l’activité aux autres sites parisiens ou en région du SGDSN. La montée en puissance du réseau des référents « « Égalité - Diversité - Lutte contre les violences sexistes et sexuelles - Prévention des risques psychosociaux » du SGDSN permettra également de renforcer les actions dans ce domaine.
 
 <!-- p. 185 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 185 -->
 
 Enfin, les sessions de formations obligatoires se poursuivront, tant pour les nouveaux arrivants que pour les managers.
 
@@ -5122,7 +4953,6 @@ Cette campagne a obtenu le prix pédagogique de l’année par les « Cas d’OR
 - La publication de deux doubles pages dans le magazine Science & Vie Junior (583K exemplaires distribués), destiné aux jeunes filles de 11 à 18 ans, afin de les informer, les inspirer et encourager leur orientation vers les métiers d’avenir ;
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - Violences sexistes et sexuelles axées sur la notion du consentement : une campagne pour sensibiliser sur la nécessité de permettre à autrui d’exprimer un consentement libre, explicite et formulé de manière enthousiaste, en rappelant que le consentement ne peut en aucun cas se déduire d’un silence. Création d’une série micro-fiction « Le monde sans Consentement » sur Simone (140 k€ - 7,15M reach réalisés au global des vidéos) : des saynètes humoristiques et absurdes dans lesquelles les personnages agissent dans des situations du quotidien sans demander le moindre accord à l’autre. Création d’une vidéo longue « Génération » sur Pluriel et 3 déclinaisons courtes d’échange entre deux femmes de deux générations, l’une raconte un passé sans consentement, l’autre incarne une génération plus consciente. Cette campagne a obtenu le prix argent « La Nuit des Rois » dans la catégorie « Good and Impact ».
 
@@ -5153,7 +4983,6 @@ Les dispositifs médias sont en cours de définition. A date, seul le partenaria
 - We Love Green x En avant toute(s) x SIG : création d’une safe place au cœur du festival (50 k€ ; environ 1 000 personnes sensibilisées sur le stand) afin de permettre aux visiteurs de venir respirer entre les concerts. En partenariat avec différentes associations, l’objectif était de sensibiliser les festivaliers sur des sujets d’intérêt général tels que la santé mentale, la lutte contre les VSS et la sécurité routière. De nombreux autres projets sont en cours de construction ou à l’état de projet. Leur déploiement se fera sur la fin de l’année 2026 ou lors de la première moitié de l’année 2027.
 
 <!-- p. 187 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 187 -->
 
 #### En 2027 :
 
@@ -5180,7 +5009,6 @@ Depuis lors, l’Institut poursuit et consolide son engagement à travers la mis
 L’établissement a par ailleurs poursuivi ses actions en faveur de l’égalité salariale. Cette dynamique se reflète dans les résultats de l’index de l’égalité professionnelle publié en 2025 au titre de l’année 2024, pour lequel l’INSP obtient un score de 88,5 points après pondération, confirmant les progrès réalisés en matière de réduction des écarts de rémunération.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Doté d’une référente Égalité, l’INSP participe pleinement aux comités de pilotage et de suivi des services du Premier ministre et au réseau des référents animé par la DSAF. L’institut déploie par ailleurs des dispositifs de signalement ministériels et des dispositifs en propre, au plus près de ses publics (cellule de signalement interne, psychologue du travail, désignation d’une référente violences sexistes et sexuelles parmi les représentants du personnel, référente parentalité). L’INSP s’appuie également sur l’organisation de journées spéciales pour mener des actions de sensibilisation, notamment lors de la journée de lutte contre le sexisme le 25 janvier ou de la journée internationale des droits des femmes, le 8 mars. A l’occasion de ces journées, l’INSP a pu déployer des sessions de sensibilisation à l’égalité professionnelle auprès des agents et participer à des conférences organisées par les services du Premier ministre et promouvoir des conférences autour de la santé de la femme proposées par la prestation complémentaire en matière de santé.
 
@@ -5199,7 +5027,6 @@ Concernant la formation continue, une nouvelle promotion de cadres a participé 
 Autour de la journée du 8 mars 2026, le Directeur de l’INSP a dévoilé la nouvelle signalétique des deux amphithéâtres portant désormais les noms d’Yvette Chassagne et de Simone Veil, deux figures majeures de l’histoire intellectuelle et administrative française. L’institut a par ailleurs procédé à l’actualisation de son document unique d’évaluation des risques professionnels en intégrant une évaluation différenciée des risques professionnels entre les femmes et les hommes, afin de garantir une prévention adaptée et de mieux prendre en compte les effets potentiellement distincts des conditions de travail sur la santé des agents.
 
 <!-- p. 189 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 189 -->
 
 Dans le cadre de la politique de l’établissement en faveur de l’égalité professionnelle, de la qualité de vie au travail et de la conciliation entre vie professionnelle et vie personnelle, l’institut a ouvert le 1er juin 2026 une salle de parentalité sur son site strasbourgeois accessible aux parents et futurs parents. Un même espace est en cours de réalisation sur le site parisien. Cette ouverture a été l’occasion de rappeler le dispositif d’accompagnement déployé par l’institut au bénéfice des agents et des élèves lors de leur entrée dans la parentalité par la mise en œuvre des entretiens pré et post congés de maternité, de paternité et d’adoption, en présence du supérieur hiérarchique direct et de la référente parentalité. A date, pour l’année 2026, 10 entretiens ont été réalisés au bénéfice du personnel et des élèves. L’institut poursuit par ailleurs son action de lutte contre la précarité menstruelle.
 
@@ -5218,7 +5045,6 @@ La féminisation de l’encadrement supérieur de la fonction publique constitue
 Par ailleurs dans le cadre des évènements organisés lors 8 mars, la DIESE a organisé une visite au musée d’Orsay autour du statut et de la représentation de la femme au XIXe siècle, visite à laquelle étaient conviés les cadres dirigeants, les hauts fonctionnaires à l’égalité et les « Talentueuses ».
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Enfin, une publication LinkedIn mettant en valeur les femmes nommées à des postes de cadres dirigeants au sein de l’État en 2025 et diffusé leurs conseils à l’attention des femmes souhaitant poursuivre un parcours ambitieux au sein de la fonction publique  a rencontré une nouvelle fois un très grand succès (49 000 vues).
 
@@ -5245,7 +5071,6 @@ En 2027, le programme « Talentueuses » sera reconduit selon une architecture e
 Des actions visant à promouvoir l’égalité entre les femmes et les hommes pourront également être menées, notamment à l’occasion de la Journée internationale des droits des femmes.
 
 <!-- p. 191 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 191 -->
 
 #### 6. Direction interministérielle du numérique (DINUM)
 
@@ -5272,7 +5097,6 @@ Au second semestre, le programme ADA sera reconduit avec une nouvelle promotion 
 En 2027 : En 2027, la DINUM poursuivra le développement de ses actions en faveur de l’égalité dans le numérique de l’État en renforçant les dynamiques interministérielles engagées.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le réseau ÉLAN poursuivra son développement avec l’objectif de doubler le nombre de membres inscrits d’ici fin 2027, en s’appuyant sur une programmation co-construite avec ses bénéficiaires afin de renforcer le développement professionnel des agentes et agents du numérique de l’État.
 
@@ -5295,7 +5119,6 @@ Ces éléments démontrent l’implication réelle et continue, depuis plusieurs
 Le HCSP, de par la nature de ses travaux publiés, sensibilise à l’égalité entre les femmes et les hommes à travers notamment la réalisation d’études et de rapports. Des événements type colloque ou webinaire sont également organisés.
 
 <!-- p. 193 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 193 -->
 
 En 2025 : Dans le cadre de ses travaux, le HCSP a publié en mai 2025 un rapport intitulé « Lutte contre les stéréotypes filles-garçons : quel bilan de la décennie, quelles priorités d’ici 2030 ? » qui a fait l’objet d’une présentation grand public.
 
@@ -5326,7 +5149,6 @@ Deux actions de formations se sont déroulées en juin et octobre réunissant 30
 Un dispositif identique est reconduit proposant deux actions de sensibilisation sur l’année (début juillet puis en octobre). Par ailleurs, une information plus spécifique sera faite à l’occasion du séminaire de rentrée qui se déroule chaque année en septembre.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### 9. Comité d’indemnisation des victimes des essais nucléaires (CIVEN)
 
@@ -5355,7 +5177,6 @@ En 2027 : Le CIVEN poursuivra les actions de communication engagées depuis 2024
 <!-- /tableau -->
 
 <!-- p. 195 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 195 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -5376,7 +5197,6 @@ Il contribue également sur le territoire à la sensibilisation des enfants à l
 L’intervention de l’institution en faveur de l’égalité est donc fréquente. La valorisation de l’effort financier repose, d’une part, sur une partie des dépenses de ses personnels, travaillant directement ou indirectement sur ces champs, d’autre part, sur son travail de production, de promotion et d’animation d’instances et de réseaux (comités d’entente, secteurs associatifs, actions locales…). Les actions développées ci-dessous, si elles abordent in fine les initiatives liées à la politique d’égalité entre les femmes et les hommes au sein de l’institution, comme toute administration avec un objectif d’ambition assumée, visent aussi et surtout à mettre en avant son activité externe liées à l’exercice de ses missions et sa contribution à la politique transversale d’égalité.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Annexe au projet de loi de finances : Document de politique transversale -->
 
 2025 : En 2025, le nombre d’ETPT consacrés directement à cette politique est estimé à 7,1 ETPT. L’institution a poursuivi sa mission en faveur de la lutte contre les discriminations et de la promotion de l’égalité, qu’il s’agisse du traitement des réclamations, de l’animation de la plateforme antidiscriminations.fr, d’interventions devant le Parlement, et d’autres activités de promotion de l’égalité (études, rapports, interventions extérieures, formations, etc.).
 
@@ -5411,7 +5231,6 @@ En 2025, l’institution a publié plusieurs études issues de travaux de recher
 - Le rapport « Le droit à l’orientation dans l’enseignement secondaire : un droit à déployer pour tous les jeunes » (juin 2025). À travers une analyse approfondie et des témoignages de jeunes, ce rapport met en lumière une politique publique morcelée, parfois illisible pour les élèves et leurs familles, et appelle à une véritable reconnaissance du droit à l’orientation comme un droit fondamental de l’enfant. Il formule plusieurs recommandations pour garantir un accompagnement adapté, lisible et équitable sur l’ensemble du territoire, notamment en renforçant la coordination des acteurs, la formation des enseignants, et l’accessibilité des structures dédiées. Il consacre un chapitre à la lutte contre les inégalités filles-garçons et les biais de genre dans l’orientation scolaire ;
 
 <!-- p. 197 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 197 -->
 
 - La contribution au Rapport biennal de la DGAFP sur la diversité et la lutte contre les discriminations dans la fonction publique - Édition 2023 (publié en février 2025 par la DGAFP). Cette contribution dresse un état des lieux de l’ampleur et des mécanismes de discriminations dans les trois versants de la fonction publique et formule des recommandations pour que les employeurs publics améliorent la défense et la protection des victimes et des témoins de discriminations et mettent en œuvre des politiques ambitieuses de prévention des discriminations. Les questions de discriminations fondées sur le sexe et la grossesse sont abordées, les enjeux d’égalité femmes/emploi dans l’emploi (carrières et rémunération) et du traitement des situations de harcèlement sexiste et sexuel sont approfondis ;
 
@@ -5430,7 +5249,6 @@ Les interventions extérieures et actions en matière de formation des professio
 - Intervention des équipes du Défenseur des droits lors d’un séminaire des référents mixité-lutte contre les discriminations des services d’incendie et de secours (13 mai 2025) : « Signalements : de la mise en place du dispositif de recueil des signalements à l’enquête administrative).
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Annexe au projet de loi de finances : Document de politique transversale -->
 
 2026 : En 2026, le nombre d’ETPT consacrés directement à cette politique est estimé à 7,1 ETPT. Comme en 2025, les actions, suivantes du Défenseur des droits ont un lien direct avec la mise en œuvre de la politique transversale d’égalité femmes-hommes :
 
@@ -5465,7 +5283,6 @@ En 2026, l’institution a publié plusieurs études issues de travaux de recher
 - L’étude « Trajectoires et expériences professionnelles des descendants d’immigrés diplômés du supérieur selon le genre et l’origine : Approche par méthodes mixtes » – février 2026. Réalisée à partir de l’exploitation des données de l’enquête Trajectoires et Origines (TeO2) réalisée en 2019-2020 par l’Ined et l’Insee, et d’une post-enquête qualitative menée auprès de 38 personnes descendantes d’immigrés toutes diplômées du supérieur, l’étude montre que l’accès aux diplômes du supérieur varie beaucoup selon l’origine et le genre. Les femmes, quelle que soit leur origine, sont plus diplômées que les hommes, mais restent moins souvent diplômées du supérieur que les femmes sans ascendance migratoire. L’étude met également en évidence des inégalités de trajectoires professionnelles, en particulier parmi les femmes diplômées : à niveau de diplôme équivalent, les descendantes d’immigrés subsahariens, marocains et tunisiens connaissent plus fréquemment des parcours discontinus que les femmes sans ascendance migratoire et ces parcours sont plus souvent marqués par des périodes de chômage et des changements fréquents d’emplois ;
 
 <!-- p. 199 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 199 -->
 
 - La contribution du Défenseur des droits au rapport biennal de la DGAFP relatif à la lutte contre les discriminations et à la prise en compte de la diversité de la société française dans la fonction publique – Édition 2026 dresse un état des lieux des discriminations dans les trois versants de la fonction publique et formule des recommandations à l’attention des employeurs publics pour mieux prévenir et sanctionner les discriminations. Les discriminations fondées sur le sexe, les enjeux d’égalité femmes/emploi dans l’emploi (carrières et rémunération) et du traitement des situations du harcèlement sexiste et sexuel comme les enjeux de transposition de la directive Transparence salariale y sont traités. Le rapport devrait être publié par la DGAFP fin septembre 2026 ;
 
@@ -5482,7 +5299,6 @@ L’année 2026 a également été l’occasion de célébrer les 20 ans du prog
 Les publications prévues au second semestre 2026 (notamment) :
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - Avis sur la transposition de la directive européenne 2023/970 visant à renforcer l’application du principe de l’égalité des rémunérations entre les femmes et les hommes pour un même travail ou un travail de même valeur par la transparence des rémunérations et les mécanismes d’application du droit ;
 
@@ -5511,7 +5327,6 @@ Les diagnostics réalisés préalablement aux audits de labellisation– qui ava
 Le groupe de suivi « diversité-égalité » a lancé différents travaux tandis que le bilan des actions en faveur de l’égalité professionnelle a été présenté aux membres de ce groupe. 8 membres de ce groupe de suivi, dont des représentants du personnel, ont en outre été formés à la prévention des violences sexistes et sexuelles, pour un coût de 5 280 €. L’Arcom porte une attention particulière à offrir aux femmes, qui constituent 58 % des agents, et aux hommes les mêmes perspectives de carrière et à garantir l’égalité de traitement en matière de rémunération. Depuis 2019, le régime indemnitaire des agents de l’Arcom a été réformé ; il a été institué un dispositif d’IFSE et de CIA qui garantit à tous les agents d’un même groupe de fonctions et d’un même grade un niveau de primes équivalent. Ce régime indemnitaire a été étendu aux agents hors catégorie le 1er janvier 2025 en lieu et place de la prime de rendement individuelle qu’ils percevaient jusqu’alors. Les actions menées en faveur de l’équité salariale ont permis de réduire les écarts de rémunération entre 2024 et 2025 : de 5,62 % à 4,68 % pour les agents de catégorie A, de 2,14 % à 1,46 % pour les agents de catégorie B, de 3,73 % à 2,76 % pour les agents hors catégorie. La proportion de femmes parmi les encadrants est quant à elle passée de 48 % en 2024 à 52 % en 2025.
 
 <!-- p. 201 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 201 -->
 
 Une révision des barèmes de prise en charge du restaurant interentreprises des locaux du siège a permis de favoriser les agents de catégorie B, majoritairement des femmes.
 
@@ -5528,7 +5343,6 @@ Dans le cadre de l’exercice de ses missions, l’Arcom rend compte de la repr�
 2027 : En 2027 entrera en vigueur le plan d’action égalité renforcé, intégrant la poursuite des actions en faveur de l’équité salariale avec pour objectif de supprimer tout écart de rémunération non justifié à l’horizon 2028. 2027 verra également le renforcement de la formation sur l’égalité professionnelle ainsi que de la prise en compte de la santé menstruelle des femmes, avec le recours facilité au télétravail
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### 3. Commission nationale de l’informatique et des libertés (CNIL) 2025 :
 
@@ -5565,7 +5379,6 @@ En 2026, la CNIL a poursuivi son action en faveur de l’égalité professionnel
 - La participation à l’état des lieux et au diagnostic de la politique d’égalité professionnelle.
 
 <!-- p. 203 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 203 -->
 
 La CNIL a présenté en comité social d’administration un plan d’actions pluriannuel en faveur de l’égalité professionnelle Femmes-Hommes couvrant la période 2026-2027. Ce dispositif définit la stratégie en la matière et précise les objectifs à atteindre, les indicateurs de suivi ainsi que le calendrier de mise en œuvre.
 
@@ -5596,7 +5409,6 @@ La HATVP déploie une politique d’égalité hommes/femmes dans plusieurs domai
 La formation est le principal poste de dépense de la politique d’égalité entre les hommes et les femmes de la HATVP. Ainsi, en 2025, les dépenses en formations se sont élevées à 45 000 €. En plus de formations destinées à soutenir le passage d’un concours ou d’une sélection interne, la HATVP s’attache à construire des parcours professionnels qualifiants pour favoriser les progressions de carrière. Pour l’année 2025, cette politique de valorisation des compétences a permis à deux agentes de bénéficier d’une promotion sans biais de genre, l’expérience et les compétences étant les seuls critères de sélection retenus.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Les agents de la HATVP bénéficient par ailleurs d’autorisations d’absence élargies afin de permettre à tout un chacun de gérer au mieux ses sujets personnels notamment les événements familiaux et parentaux, santé, participation à des évènements civiques…
 
@@ -5621,7 +5433,6 @@ Enfin, des actions de communication et sportives sont organisées en faveur de l
 2025 : En 2025, la Commission a mis en place une campagne d’information rappelant à ses agents les droits ouverts par la parentalité dans un objectif d’égal accès de toutes et tous à l’information.
 
 <!-- p. 205 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 205 -->
 
 En outre, la poursuite d’une politique de recrutement centrée sur les compétences s’est traduite par l’emploi de 11 femmes et 11 hommes parmi ses agents. S’agissant de ses membres, l’article L. 831-1 du code de la sécurité intérieure assure l’égale représentation des hommes et des femmes lors de leur désignation ou nomination.
 
@@ -5652,7 +5463,6 @@ Le programme 624 « Pilotage et ressources humaines » intègre la totalité des
 L’égalité professionnelle entre les femmes et les hommes est un enjeu fortement porté par la DILA, qui mène de manière continue un ensemble d’actions en faveur de cette égalité. Dans le cadre de la labellisation Égalité et Diversité des services du Premier ministre, la DILA s’est impliquée dans un processus d’amélioration continue de ses procédures de gestion des ressources humaines et de diffusion, à tous les niveaux hiérarchiques, d’une culture de l’égalité et de la diversité, afin d’obtenir des résultats concrets.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### En 2025
 
@@ -5689,7 +5499,6 @@ Deux actions sont menées pour maîtriser et réduire les écarts de rémunérat
 - revalorisation triennale du régime indemnitaire des fonctionnaires et de la rémunération des contractuels de droit public. Les décisions prises lors de ces campagnes s’appuient sur l’analyse comparative des situations hommes/femmes.
 
 <!-- p. 207 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 207 -->
 
 S’agissant de la parentalité, une attention particulière est portée aux femmes enceintes et aux parents adoptants, dont les parcours professionnels peuvent être impactés. Pour mieux les accompagner, la DILA a mis en place des entretiens pré/post-maternité, avant le départ et à la reprise du congé.
 
@@ -5720,7 +5529,6 @@ Au premier semestre 2026, une expérimentation des entretiens de milieu de carri
 À l’occasion de la Journée internationale des droits des femmes de 2026, un atelier participatif consacré aux parcours professionnels des femmes a été organisé. Ouvert à l’ensemble des agentes et agents, cet événement avait pour objectif de faire émerger, grâce à une démarche d’intelligence collective, des propositions concrètes en faveur de l’égalité professionnelle, en identifiant les principaux défis rencontrés par les femmes dans le monde du travail, ainsi que les leviers d’action pouvant être mobilisés au sein de la DILA.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Des communications sont diffusées très régulièrement via les différents canaux de communication interne (DILANET, La Gazette, écrans TV) et diverses actions sont menées à l’occasion d’évènements (journée internationale des droits des femmes, etc.). Un document rassemblant l’ensemble de ces actions de communication est constitué par le département de la communication. Il aborde les thématiques suivantes :
 
@@ -5757,7 +5565,6 @@ Les actions suivantes seront notamment engagées ou poursuivies :
 - mise en œuvre des évolutions relatives à la prise en compte de la rémunération dans les procédures de recrutement ;
 
 <!-- p. 209 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 209 -->
 
 - déploiement du programme d’actions visant à accompagner les agents en amont de leur départ à la retraite ;
 
@@ -5792,7 +5599,6 @@ Les trois armées dispensent un grand nombre de formations consacrées à l’é
 - Au cours de l’année 2025, la Marine nationale a formé plus de 14 000 personnels. Cette démarche a concerné 5 496 élèves et 588 enseignants-encadrants au sein de ses écoles, ainsi que 8 655 marins en unités. Parallèlement, 200 futurs commandants du haut encadrement ont été formés. Sur des sujets transversaux,
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Annexe au projet de loi de finances : Document de politique transversale -->
 
 30 membres de jurys de concours ont été sensibilisés aux biais cognitifs, 300 RME ont été formés, et 7 906 marins ont bénéficié d’une sensibilisation aux risques HVS-D grâce à la mission THEMIS. Par ailleurs, la Marine nationale focalise des clips de recrutement sur des profils féminins et dédie des crédits à de l’achat de médias et à la création publicitaire mettant en avant des femmes. Enfin, elle poursuit en 2025 et 2026 son partenariat avec l’association « Elles bougent ». Sans chiffrage associé à ce stade, le programme 178 est également porteur de crédits dans le cadre de l’adaptation de l’habillement et de la protection balistique au personnel féminin. Cette adaptation prend la forme de plusieurs projets :
 
@@ -5827,7 +5633,6 @@ L’augmentation des crédits dédiés à la politique en faveur de l’égalit�
 Au sein de la mission « Défense », le programme 212 « Soutien de la politique de la défense », sous la responsabilité du secrétaire général pour l’administration (SGA), rassemble les fonctions transverses de direction et de soutien mutualisé au profit du ministère des Armées (HT2). Il regroupe les missions portées par le SGA (pilotage des politiques transverses du ministère, réalisation de prestations de soutien aux personnels et aux services du ministère et la mission générale de modernisation de l’administration du ministère). Le programme porte également l’ensemble des crédits de personnel (T2) du ministère afin d’assurer une meilleure maîtrise de la masse salariale et une adéquation entre emplois et compétences.
 
 <!-- p. 211 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 211 -->
 
 #### CONTRIBUTION DU PROGRAMME À LA POLITIQUE EN FAVEUR DE L’ÉGALITÉ
 
@@ -5864,7 +5669,6 @@ Une nouvelle version du plan Mixité sera diffusée en 2026. La stratégie se co
 - ancrer l’égalité dans la durée par un pilotage chiffré et mesurable.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Annexe au projet de loi de finances : Document de politique transversale -->
 
 En s’appuyant sur l’accord interministériel relatif à l’égalité professionnelle entre les femmes et les hommes dans la fonction publique du 30 novembre 2018, et conformément à l’article 80 de la loi n° 2019-828 du 6 août 2019 de transformation de la fonction publique, le ministère a élaboré un plan « égalité professionnelle entre les femmes et les hommes civils du ministère des Armées » (2021-2023).
 
@@ -5889,7 +5693,6 @@ Le ministère conduit également des actions spécifiques en faveur des femmes e
 Par ailleurs, il fait mener tous les ans, sous le pilotage de la DICoD, des sondages vers des publics internes et externes sur les thèmes de la mixité et de l’égalité ainsi que sur l’action de la cellule Thémis. Son engagement lui a ainsi permis d’obtenir les labels « Égalité » et « Diversité » en mai 2022. Un audit de suivi a été conduit en 2024, qui a confirmé le maintien des labels. Le ministère s’est engagé lors de l’observatoire de la parité de 2025 à renouveler ces labels, et la HFED - Mixité a pris attache avec l’AFNOR pour préparer les audits 2026, portant respectivement sur l’Égalité et la Diversité.
 
 <!-- p. 213 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 213 -->
 
 Enfin, le ministère poursuit son action pour faire connaître les engagements de la France sur les questions de mixité sur la scène internationale, notamment à travers un partage d’expérience avec les organisations internationales (OTAN, UE, OSCE, etc.) et avec les pays alliés. Il a organisé en septembre 2024 un séminaire franco-suédois sur le sujet, et accueilli le programme European orientations on global security (EOGS), séminaire de formation politico-militaire d’officiers supérieurs féminins alliés et partenaires de l’OTAN, en novembre 2024. Exécuté 2025 :
 
@@ -5924,7 +5727,6 @@ Cette trajectoire se poursuivra au projet de loi de finances (PLF) pour 2027. À
 Le programme « Soutien aux prestations de l’aviation civile » exerce au bénéfice des programmes opérationnels de la mission « Contrôle et exploitation aériens » une gestion mutualisée de différentes prestations, notamment dans les domaines des ressources humaines, financiers, de la politique immobilière et des systèmes d’information. Ainsi, il porte les actions transversales et structurantes au profit de la DGAC.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Annexe au projet de loi de finances : Document de politique transversale -->
 
 L’objectif est d’optimiser le coût de ces fonctions, tout en cherchant à offrir le meilleur service à l’ensemble des directions de la DGAC qui peuvent ainsi se consacrer à leur cœur de métier. Il contribue activement aux objectifs stratégiques de la DGAC, en fournissant aux services les moyens et outils leur permettant de développer leurs métiers au service du transport aérien. Le programme 613 comprend, également, la subvention pour charges de service public versée par la DGAC à l’École Nationale de l’Aviation Civile (ENAC), établissement public à caractère scientifique, culturel et professionnel, qui lui est rattaché.
 
@@ -5943,7 +5745,6 @@ En 2025, ce sont près de 400 agents DGAC qui ont suivi au moins une des actions
 En synthèse, les dépenses de formation en faveur de l’égalité entre les femmes et les hommes s’établissent ou se projette de la manière suivante :
 
 <!-- p. 215 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 215 -->
 
 <!-- tableau id=p215-t113 pages=215 -->
 | Année | AE | CP |
@@ -5974,7 +5775,6 @@ S’agissant des dispositifs d’aide aux devoirs, une prestation de soutien sco
 Enfin, certains opérateurs participent à la mise en œuvre du programme. Créée en 1949, l’ENAC (École Nationale de l’Aviation Civile) est un EPSCP-GE (établissement public à caractère scientifique, culturel et professionnel - Grand Établissement) depuis le 1er mai 2018, sous tutelle de la direction générale de l’Aviation civile (DGAC). Elle bénéficie d’une subvention pour charges de service public financée par le programme 613 « Soutien aux prestations de l’aviation civile ». Plus grande école aéronautique européenne, implantée sur neuf sites géographiques et dont le siège est à Toulouse, l’ENAC délivre des diplômes propres et des diplômes nationaux dans les domaines du transport aérien. Les trois thématiques principales de formation de l’établissement sont le contrôle aérien, le pilotage et l’ingénierie aéronautique.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Annexe au projet de loi de finances : Document de politique transversale -->
 
 La démarche égalité femmes/hommes à l’ENAC a été initiée dès 2013 avec la création de la charte égalité et la définition d’un premier plan égalité en 2014. Le plan d’action égalité professionnelle 2024-2026 a été défini dans la continuité des précédents afin de mettre en place des actions permettant à moyen et à long terme d’augmenter le nombre de femmes dans les formations dispensées par l’ENAC mais aussi de traiter tous les enjeux en matière d’égalité professionnelle.
 
@@ -6003,7 +5803,6 @@ Le programme 205 « Mer, pêche et aquaculture  » porte les crédits budgétair
 - Un soutien volontariste à l’économie bleue et à l’emploi maritime ;
 
 <!-- p. 217 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 217 -->
 
 - La promotion d’un pavillon français de haute qualité ;
 
@@ -6040,7 +5839,6 @@ Dans ce cadre, les actions suivantes ont eu lieu ou sont en cours pour la pério
 - Refonte de l’outil permettant de mesurer les évolutions du secteur au regard de l’objectif d’égalité entre les femmes et les hommes ;
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - Accompagnement des institutions et associations œuvrant pour la promotion de la mixité du secteur maritime ;
 
@@ -6057,7 +5855,6 @@ Dans les lycées professionnels maritimes (LPM), la mixité est encore faible bi
 Le plan de prévention et de lutte contre les violences sexistes et sexuelles et le harcèlement, appelé plan Vigie, initié en septembre 2024 concerne toutes les situations portant atteinte à la sécurité et au bien-être des élèves, des étudiants et des personnels des lycées professionnels maritimes. Il s’articule autour de 3 axes :
 
 <!-- p. 219 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 219 -->
 
 - Repérer les situations (enquête annuelle, signaux faibles) ;
 
@@ -6076,7 +5873,6 @@ De plus, la réglementation interne à l’ENSM a été enrichie sur la question
 Le Ministère chargée de la mer et de la pêche, soucieux de promouvoir l’égalité entre les femmes et les hommes et l’inclusivité dans le secteur maritime, a mené plusieurs actions de sensibilisation au cours des dernières années, notamment par le biais de plusieurs campagnes de communication. Avec « La mer embauche » (vidéos diffusées sur les réseaux sociaux et partenariat avec Explore Media, kits de communication à destination des acteurs de la formation maritime), les parcours d’étudiantes et d’étudiants en lycées professionnels maritimes ainsi que de jeunes professionnelles et professionnels (aquaculture, marine marchande, transformation de produits de la pêche, etc.) ont été expliqués et valorisés afin d’inciter la nouvelle génération à suivre des cursus maritimes. L’objectif était de présenter la diversité des métiers de la mer et de démontrer que ces carrières ne sont pas réservées aux hommes. La campagne intitulée « Face au harcèlement, toutes et tous sur le pont !" (Affiches et visuels diffusés sur les réseaux sociaux et disposés dans les lieux de vie des marins), le Ministère, le Service social maritime et le Centre ressource d’aide psychologique en mer ont non seulement souhaité sensibiliser le monde maritime à l’importance de la lutte contre les violences sexistes et sexuelles mais également proposer aux armateurs des éléments de communication pour informer les marins sur les bons comportements à adopter. Enfin, deux campagnes de recrutement ont été menées, la première centrée sur les officiers de ports et leur adjoint (visuels diffusés sur les réseaux sociaux et partenariat avec Le Marin), la seconde présentant un panel des métiers de l’administration de la mer (vidéos diffusées sur les réseaux sociaux lors d’une série d’été). La direction générale des affaires maritimes, de la pêche et de l’aquaculture a eu à cœur, avec ce dispositif, d’illustrer la diversité des profils occupants les postes présentés et de montrer que les femmes y ont toute leur place. La communication événementielle met également l’accent sur l’égalité professionnelle, avec la présentation des premiers lauréats des Trophées de la mixité femmes-hommes du maritime, en septembre 2024. Cinq entreprises ont été récompensées pour leurs actions en faveur de l’égalité professionnelle et de la mixité dans les secteurs du maritime par l’association Wista France et le Ministère (Coût annuel : 4 000 €).
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Annexe au projet de loi de finances : Document de politique transversale -->
 
 En complément, le Ministère a souhaité également s’appuyer sur le fonds d’intervention maritime (FIM). Le FIM, mis en place de 2022 à 2024, a permis de favoriser la réalisation de projets dans de nombreux champs du maritime dont la formation des métiers de la mer ainsi que les actions « favorisant l’attractivité des métiers et notamment leur féminisation » (coût pour l’année 2026 : 38 000 €). Parmi les projets les plus marquants peuvent être cités :
 
@@ -6103,7 +5899,6 @@ En complément, le Ministère a souhaité également s’appuyer sur le fonds d�
 Le programme 156 « Gestion fiscale et financière de l’État et du secteur public local » porte les moyens de la Direction générale des Finances publiques (DGFiP), qui assure les missions de gestion des finances publiques, de recouvrement des recettes, de paiement des dépenses publiques, de tenue de la comptabilité de l’État et des collectivités territoriales, ainsi que de gestion du patrimoine immobilier de l’État. La politique de l’égalité entre les femmes et les hommes est portée à la DGFiP par le bureau Conditions de vie au travail et diversité du Service des ressources humaines. Une cheffe de pôle (référente nationale égalité professionnelle et diversité), son adjoint et deux chargées de mission y sont dédiés. Au niveau local, cette politique est relayée par huit référents égalité professionnelle et diversité nommés dans chaque délégation interrégionale.
 
 <!-- p. 221 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 221 -->
 
 #### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
 
@@ -6138,7 +5933,6 @@ La mixité des métiers et des grades constitue un enjeu majeur pour la DGFiP en
 À cette fin, la DGFiP veille à procéder à l’examen paritaire des candidatures (jurys, entretiens), et vise l’équilibre des genres dans tout recrutement. La DGFIP a réalisé en 2025 un « Guide du recruteur » qui fournit des préconisations et des bonnes pratiques afin d’éviter les discriminations et les biais durant les recrutements.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Pour renforcer la mixité au sein de la DGFiP, le plan intègre des actions de formation à la lutte contre les stéréotypes de genre à destination des cadres recruteurs, et la valorisation de rôles modèles inspirants dans les actions d’attractivité internes et externes, en particulier dans les métiers du numérique où les femmes sont sous-représentées.
 
@@ -6165,7 +5959,6 @@ Facteur d’égalité professionnelle, la DGFiP est impliquée depuis de nombreu
 En 2026, la DGFiP a élaboré une charte des temps incluant les pratiques de déconnexion, prévue dans le plan d’actions, et a communiqué activement auprès de l’ensemble des agents sur la mise en œuvre du congé supplémentaire de naissance à partir du 1er juillet 2026.
 
 <!-- p. 223 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 223 -->
 
 En 2027, le plan prévoit la rédaction d’une fiche réflexe relative aux dispositifs mis en place pour les proches aidants. Afin de valoriser l’ensemble des actions menées en matière d’égalité professionnelle, la DGFiP diffuse un bilan annuel.
 
@@ -6190,7 +5983,6 @@ En 2026, le réseau a retenu la thématique des inégalités financières entre 
 L’année 2027 sera consacrée à la poursuite de la mise en œuvre du plan d’action en faveur de l’égalité professionnelle de la DGFiP (2025-2027), ainsi qu’au renouvellement du label Égalité professionnelle délivré par l’AFNOR.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P220 – Statistiques et études économiques
 
@@ -6205,7 +5997,6 @@ Les données genrées et les études sur l’égalité femmes-hommes sont mises 
 Sur l’ensemble du territoire, l’Insee produit des études locales sur ces mêmes sujets et mène des actions pour sensibiliser les jeunes aux statistiques, le plus souvent dans le cadre de partenariat entre les directions régionales et les rectorats, notamment dans 10 régions (Ex : Bourgogne-Franche-Comté, Provence-Alpes-Côte d’Azur…etc.). Le programme annuel de travail et d’études de l’Insee est validé en Codir (comité de direction) et la direction veille à ce que les thématiques relatives à la pauvreté, les inégalités de trajectoires et l’égalité femmes- hommes soient présentes. La déclinaison est ensuite régionale. Par ailleurs, les travaux du Conseil national de l’information statistique (Cnis) concourent à l’établissement du programme de la statistique publique pour l’année suivante. Il examine chaque nouveau projet (enquête, recensement, répertoire, panel, exploitation de fichiers administratifs) présenté par l’Insee et les services statistiques ministériels, mais aussi par toutes les institutions qui contribuent à la construction de la statistique publique, comme l’Ined, le Cereq ou l’Inserm6. Le Cnis associe à ses réflexions la société civile prenant ainsi en compte les préoccupations sociétales, et tout particulièrement l’égalité femmes-hommes. L’Insee est également partenaire de nombreux organismes institutionnels français (Ined, Cnaf, Éducation nationale[4], Universités, Haut-commissaire à la pauvreté, HCFEA, CNLE, ANCT[5], ATD Quart monde, rectorats en région…) et européens participant ainsi à des études multipartenariales et européennes confrontant ainsi la position de la France aux autres pays européens.
 
 <!-- p. 225 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 225 -->
 
 #### EN MATIERE D’EGALITE FEMMES-HOMMES
 
@@ -6252,7 +6043,6 @@ Le programme « facilitation et sécurisation des échanges » regroupe les moye
 [^5]: [5] HCFEA : Haut Conseil de la famille, de l’enfance et de l’âge
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### CONTRIBUTION A LA POLITIQUE D’EGALITE ENTRE LES FEMMES ET LES HOMMES
 
@@ -6271,7 +6061,6 @@ La prévention et le traitement des violences sexistes et sexuelles constituent 
 La professionnalisation de ces acteurs s’est poursuivie en 2025 : 70 assistants et conseillers de prévention ont notamment été formés au recueil de la parole sous la conduite d’une psychologue du travail de la DGDDI, tandis que le réseau des correspondants sociaux/référents handicap a été formé aux techniques d’écoute et d’entretien. La sensibilisation intervient également dès la formation initiale, avec 250 stagiaires des deux écoles douanières formés ou sensibilisés aux violences sexistes et sexuelles et aux agissements à caractère sexuel au travail en 2025, et en formation continue dans les directions inter-régionales. Les agents disposent de plusieurs voies de signalement, parmi lesquelles le dispositif ministériel externalisé (« Qualisocial ») et la fiche interne de signalement. En complément, la DGDDI engage en 2026 l’expérimentation de l’applicatif « Signal Douane », dispositif dématérialisé destiné à faciliter et sécuriser le recueil et le traitement des signalements. Le plan d’action 2026-2028 prévoit parallèlement de poursuivre la professionnalisation des enquêtes administratives et de renforcer la communication sur les suites disciplinaires apportées aux agissements en matière de violences sexistes et sexuelles avérés. Des initiatives innovantes sont également développées localement. Dans la circonscription de Bretagne-Pays de la Loire, la formation spécialisée de service de la direction de Bretagne a ainsi financé une action de sensibilisation immersive à la prévention du sexisme au travail au moyen de casques de réalité virtuelle. Autour du thème « Humour et drague », les agents sont placés dans la situation de personnes cibles ou témoins d’agissements sexistes afin de favoriser une prise de conscience de ces comportements et de leurs conséquences sur les collectifs et la qualité de vie au travail.
 
 <!-- p. 227 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 227 -->
 
 #### Accompagner les victimes de violences intrafamiliales
 
@@ -6298,7 +6087,6 @@ La DGDDI poursuit enfin ses travaux visant à mieux prendre en compte les besoin
 La DGDDI poursuit une politique visant à réduire les freins à la mixité dans des métiers historiquement marqués par une forte segmentation genrée, notamment dans la branche de la surveillance.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Une attention particulière est portée à l’adaptation des équipements et effets professionnels aux morphologies féminines. Le plan 2026-2028 prévoit de poursuivre les travaux engagés sur les effets d’habillement et les équipements des agentes des branches surveillance et opérations commerciales, en associant les utilisatrices à leur conception et à leur évaluation.
 
@@ -6323,7 +6111,6 @@ L’accompagnement des proches aidants est également renforcé : le guide minis
 Enfin, compte tenu des contraintes liées aux horaires atypiques de certains métiers douaniers, le plan prévoit le développement, à l’horizon 2027, de partenariats nationaux ou locaux destinés aux parents d’enfants de moins de
 
 <!-- p. 229 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 229 -->
 
 13 ans. Ces orientations sont complétées par les prestations de la Mutuelle des Douanes, avec une aide à la garde d’enfants pouvant atteindre 180 € par foyer et par an et une aide renforcée jusqu’à 500 € par an pour les familles monoparentales.
 
@@ -6338,7 +6125,6 @@ Le Réseau des femmes de la Douane, créé dans le prolongement d’un webinaire
 # AXE 5 : Construire la culture de l'égalité des sexes, dès le plus jeune âge
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Présentation
 
@@ -6373,7 +6159,6 @@ Les inégalités et les stéréotypes de genre se mettent en place dès le plus 
 Les stéréotypes et représentations sexistes sont encore très présents, y compris dans le sport, dans la culture, les médias et la publicité. Ils enferment les femmes et les hommes dans des attitudes et des rôles sexués, conduisent les filles et les garçons à faire des choix, qui ne sont pas toujours en adéquation avec leurs capacités ou leurs aspirations profondes. L’action auprès de la jeunesse est fondamentale pour changer la société. Elle doit par ailleurs, pour être efficace, être relayée par d’autres initiatives dans les médias, la publicité, le sport ou les pratiques culturelles.
 
 <!-- p. 233 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 233 -->
 
 #### 2. Les politiques publiques pour la promotion d’une culture de l’égalité a. Les engagements du ministère chargé de l’Éducation nationale
 
@@ -6398,7 +6183,6 @@ Depuis la rentrée 2022-2023, les établissements du second degré peuvent par a
 #### b. L’éducation à la vie affective, relationnelle et sexuelle
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Annexe au projet de loi de finances : Document de politique transversale -->
 
 En outre, l’effort pour le développement des séances d’éducation à la sexualité, définies par le Code de l’éducation (obligatoire depuis la loi n° 2001-588 du 4 juillet 2001, se poursuit. L’article L. 312-16 du code de l’éducation précise qu’elle doit être dispensée dans les écoles, les collèges et les lycées à raison d’au moins trois séances annuelles par groupe d’âge homogène) et les circulaires du 12 septembre 2018 et du 30 septembre 2022, se poursuit dans le cadre de la démarche « école promotrice de santé ». L’éducation à la sexualité vise principalement le développement de comportements responsables et respectueux de soi et des autres. Cette éducation vise également à développer des compétences psychosociales essentielles à la construction de la vie sociale. En cela, elle s’inscrit pleinement dans les missions de l’École qui joue un rôle essentiel dans la construction individuelle et sociale des enfants et des adolescents, en tant que futurs citoyens. Elle prend notamment appui sur le développement des compétences psychosociales et vise à favoriser l’estime de soi, le respect de soi et d’autrui, ainsi que l’acceptation des différences. Son approche globale et positive est adaptée à chaque âge et à chaque niveau d’enseignement. L’éducation à la sexualité se fonde sur les valeurs laïques et humanistes ; les principes éthiques définis par la circulaire du 12 septembre 2018 rappellent la nécessité d’assurer les séances dans un climat de confiance. A la suite de la saisine du ministre de l’Éducation nationale, le Conseil Supérieur des Programmes (CSP) a publié, au printemps 2024, un projet de programme d’éducation à la sexualité depuis le cours préparatoire jusqu’à la classe de terminale. Ce programme se fonde sur une progression adaptée à l’âge des élèves et vise notamment la promotion de l’égalité entre les femmes et les hommes et la prévention des violences et cyberviolences sexuelles et sexistes. Les contenus de cette éducation sont construits en deux étapes différenciés et complémentaires : une éducation à la vie affective et relationnelle pour l’école maternelle et élémentaire, une éducation à la vie affective et relationnelle, et à la sexualité pour le collège et le lycée. La mise en œuvre de ces séances prévoit la contribution de l’ensemble des personnels de l’Éducation nationale, soit via des séances dédiées, soit dans le cadre des séances disciplinaires. Les nouveaux programmes d’éducation à la vie affective relationnelle et sexuelle - EVAR(S) ont été publiés le 3 février 2025 pour une mise en application à la rentrée scolaire 2025. Les modalités de mise en œuvre par le personnel de l’éducation nationale sont définies par la circulaire du 4 février 2025. Une enquête afférente à leur réalisation est prévue annuellement.
 
@@ -6411,7 +6195,6 @@ Par ailleurs, depuis 2020, le ministère chargé de l’Égalité entre les femm
 La promotion de la mixité dans les filières de formation et les métiers a constitué une priorité de l’action du ministère chargé de l’Égalité entre les femmes et les hommes dès 2014, en lien avec le ministère chargé de l’Éducation nationale. Elle s’est appuyée sur les initiatives des collectivités territoriales, les actions des universités et celles des branches professionnelles. Elle concerne les filles comme les garçons et s’applique aux voies de formation initiale − dont l’apprentissage − et continue, ainsi que pour les emplois aidés. Certains secteurs particulièrement marqués par les déséquilibres ont été sensibilisés : petite enfance, social et médico-social, métiers du développement durable, informatique et sciences, etc.
 
 <!-- p. 235 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 235 -->
 
 Le plan interministériel « Toutes et tous Égaux » comprend de nombreuses mesures visant à développer une plus grande mixité des métiers et des orientations professionnelles. L’un des objectifs principaux de l’axe 3 relatif à l’égalité professionnelle et économique est de favoriser une plus grande mixité des métiers. De manière complémentaire, l’axe 4 du plan interministériel pour l’égalité entre les femmes et les hommes est d’agir dès l’école, par exemple, par le dispositif « Tech pour toutes » qui propose un accompagnement global à 10 000 jeunes femmes désirant poursuivre des études supérieures dans les filières de la tech et du numérique en agissant sur l’ensemble des freins identifiés (ressources financières, confiance en soi…), ou encore en encourageant les actions favorisant la découverte des métiers et l’orientation non genrée dans les filières non mixtes ou peu mixtes (forums, rencontres avec des rôles modèles, stages, découverte des métiers). Porté par le ministère chargé de l’Éducation nationale, le plan « Filles et maths  » a été déployé à la rentrée 2025 et contribuera à la mise en œuvre des mesures du plan interministériel visant à favoriser la mixité des filières. Il vise trois objectifs :
 
@@ -6438,7 +6221,6 @@ En janvier 2024, le ministère chargé de l’Éducation nationale, en lien avec
 Dans le champ culturel et des médias, l’action menée vise à donner toute leur place aux femmes dans la sphère culturelle, qu’il s’agisse de la direction des institutions culturelles, de la participation aux activités culturelles et dans les médias ou encore de lutter contre les représentations sexistes et les violences sexistes et sexuelles dans les secteurs audiovisuel et numérique. La loi du 4 août 2014 pour l’égalité réelle entre les femmes et les hommes a ainsi accompagné cette évolution en donnant notamment de nouvelles attributions à l’Autorité de régulation de la communication audiovisuelle et numérique (ARCOM).
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Annexe au projet de loi de finances : Document de politique transversale -->
 
 La pratique sportive concourt également à l’insertion sociale des jeunes, filles et garçons. De nouvelles modalités de coopération avec les établissements scolaires ont été mises en œuvre à l’occasion du déploiement du label « Génération 2024 ». Il s’agissait d’un enjeu déterminant pour développer une culture de la pratique d’activités physiques et sportives chez les jeunes filles et tout au long de la vie. La pratique sportive féminine régulière augmente, avec 61 %de pratiquantes régulières en 2025. La place des femmes dans le sport pourrait être améliorée par l’augmentation du taux de licences féminines, qui s’élevait à 39 % en 2024.
 
@@ -6447,7 +6229,6 @@ La promotion de la pratique sportive des jeunes filles et des femmes contribue �
 La visibilité du sport féminin dans l’audiovisuel est également renforcée via des opérations de communication dédiées, des conventions conclues avec le service public, la promotion de la diffusion d’événements sportifs féminins majeurs, ainsi que par le maintien, avec l’Agence nationale du sport, du fonds d’aide à la production audiovisuelle, qui vise à accompagner la médiatisation du sport féminin ainsi que de la pratique des parasport.
 
 <!-- p. 237 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 237 -->
 
 ## Objectifs concourant à la politique transversale de cet axe
 
@@ -6481,7 +6262,6 @@ Conduire le maximum de jeunes à l’obtention du diplôme correspondant à leur
 <!-- /tableau -->
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Précisions méthodologiques
 
@@ -6514,7 +6294,6 @@ Ces cibles s’inscrivent dans une démarche active de promotion de l’égalit�
 ▬ Programme 141 : Enseignement scolaire public du second degré ▬ Programme 143 : Enseignement technique agricole
 
 <!-- p. 239 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 239 -->
 
 Selon l’INSEE, en 2025 le taux de chômage des non diplômés était de 14,7 % contre 7,7 % pour l’ensemble de la population active, et seuls 5,3 % des diplômés à Bac+2 ou plus étaient au chômage. Favoriser la poursuite d’études des jeunes après le lycée constitue donc une priorité.
 
@@ -6551,7 +6330,6 @@ Les relations entre l’école, l’entreprise et le monde de la recherche sont 
 <!-- /tableau -->
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Précisions méthodologiques
 
@@ -6606,7 +6384,6 @@ Cet indicateur est à différencier du taux de poursuite des nouveaux bacheliers
 La politique d’orientation des lycéens vers l’enseignement supérieur vise à renforcer le niveau de qualification des jeunes et à favoriser leur insertion professionnelle. Cette dynamique est amplifiée depuis la rentrée 2025 avec le déploiement des mesures du Plan Avenir : un plan pluriannuel d’éducation à l’orientation (PPO) dans chaque établissement, quatre demi-journées dédiées par an à partir de la classe de 5e, la formation initiale des enseignants, la formation continue des professeurs principaux de 3e, le renforcement du lien avec les familles, la mise à disposition d’indicateurs et leur présentation en conseil d’administration notamment, ou encore la mise en place de la plateforme Avenir(s) servant de support aux élèves dans leur parcours et aux enseignants dans leur accompagnement. Entre 2024 et 2025, le « taux de poursuite d’études des nouveaux bacheliers » dans l’enseignement supérieur et la « proportion d’élèves de familles appartenant aux PCS défavorisées parmi les élèves de CPGE » ont baissé tandis que le « taux de poursuite dans les quatre filières de l’enseignement supérieur des nouveaux bacheliers issus de familles appartenant à des PCS défavorisées » a connu une progression importante (+4,4 points), dépassant la cible fixée. Le renforcement de la pédagogie de l’orientation doit conduire à une reprise de la progression du taux de poursuite des nouveaux bacheliers dans l’enseignement supérieur, notamment pour les garçons dont le taux de poursuite est inférieur à celui des filles. La cible est maintenue à un niveau stabilisé à l’horizon 2029 pour tenir compte des effets anticipés du renforcement de l’exigence de maîtrise du français au baccalauréat sur l’accès à l’enseignement supérieur et de l’objectif parallèle d’insertion dans l’emploi des bacheliers professionnels. L’ambition reste volontariste pour la poursuite d’études des bacheliers issus de familles appartenant à des PCS défavorisées. Les mesures de soutien au projet d’orientation du Plan Avenir s’accompagnent d’une meilleure valorisation, sur la plateforme d’information, des quotas de boursiers dans les formations de Parcoursup et des aides à la mobilité. Le taux de poursuite des bacheliers professionnels vers une STS a perdu 0,5 point entre 2024 et 2025. Le soutien à la poursuite d’études et les dispositifs d’accompagnement à l’orientation et de sécurisation des parcours des plans Avenir, Avenir pro et Avenir pro + contribueront à soutenir le taux d’accès vers les STS avec pour enjeu principal, au-delà de l’augmentation des flux d’entrants, le maintien en formation jusqu’au diplôme. Le « taux de poursuite des bacheliers technologiques vers un BUT » poursuit sa progression. Le renforcement de l’information sur l’orientation et la révision des programmes de STI2D permettra de mieux accompagner les bacheliers technologiques, en particulier les filles, vers les BUT notamment scientifiques et industriels, porteurs d’opportunités dans les métiers d’avenir.
 
 <!-- p. 241 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 241 -->
 
 ### INDICATEUR P143-404-405
 
@@ -6650,7 +6427,6 @@ Taux d’emploi à 6 mois et 18 mois : ratio entre l’effectif de sortants en e
 Champ :
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Annexe au projet de loi de finances : Document de politique transversale -->
 
 France hors Mayotte. Sortants en 2023 d’une dernière année de formation professionnelle de niveau CAPa à BTSA en lycée public ou privé sous contrat relevant du ministère de l’Agriculture, 6 mois et 18 mois après la fin des études (pour le taux d’emploi).
 
@@ -6695,7 +6471,6 @@ Source des données :
 Dispositif d’accès aux données de l’enseignement agricole OpenDataSoft, alimenté par la base nationale de données des examens (DéciEA en juin et septembre, INDEXA2 pour la session décalée de décembre) de la direction générale de l’enseignement et de la recherche (DGER, ministère de l’Agriculture et de la Souveraineté alimentaire). A ces chiffres sont ajoutées les données des apprenants de l’enseignement agricole inscrits au baccalauréat scientifique organisé par l’éducation nationale (données Direction de l’évaluation, de la prospective et de la performance DEPP).
 
 <!-- p. 243 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 243 -->
 
 Mode de calcul :
 
@@ -6724,7 +6499,6 @@ Conformément aux dispositions du code du sport (articles L.100-1 et L.100-2), l
 Le premier indicateur rend compte des subventions allouées par l’Agence nationale du sport (ANS). Ces subventions constituent un soutien à des associations locales dont l’action met en œuvre les priorités ministérielles de réduction des inégalités d’accès à la pratique sportive, de développement du sport comme facteur de santé, de soutien à la professionnalisation de l’encadrement et de protection des usagers. Ces associations locales constituent le maillage le plus adapté à des politiques de proximité.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le développement du sport pour tous nécessite un soutien renforcé aux actions visant les publics les plus éloignés de la pratique et les territoires carencés. Ainsi, l’Agence nationale du sport apporte un soutien particulier aux projets à destination de publics prioritaires. Le MSJVA mesure la proportion des subventions des crédits déconcentrés de l’ANS affectés à ces publics, en distinguant les projets en direction des personnes en situation de handicap, des jeunes filles et des femmes, des publics socialement défavorisés. Les évolutions, notamment des taux de licences féminines, de manière générale et dans les quartiers prioritaires de la politique de la ville (QPV), font l’objet d’un suivi rigoureux permettant d’identifier et de mettre en évidence les écarts de pratique par rapport au taux de licences délivrées au plan national.
 
@@ -6765,7 +6539,6 @@ Statistique OSIRIS « Féminin » dans la rubrique « Genre du public bénéfici
 Statistique OSIRIS « Quartiers politique de la ville (QPV) », « Communes ZRR », « Quartier Ultra Prioritaire (PNRU) », « autres territoires ruraux / et urbains carencés en Outre-mer », « Communes ZRR./bassins de vie pop > 5 % ZRR » et « Communes en contrats de ruralité » dans la rubrique « statut du territoire ».
 
 <!-- p. 245 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 245 -->
 
 - Sous-indicateur 1.2.4 :
 
@@ -6817,7 +6590,6 @@ Le calcul de l’indicateur du taux de licences dans les quartiers prioritaires 
 Le site internet « HandiGuide des sports » permet de cibler les structures accueillant réellement des personnes en situation de handicap.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### JUSTIFICATION DES CIBLES
 
@@ -6840,12 +6612,10 @@ Il repose sur trois principes fondamentaux : l’accessibilité, la mixité et l
 Ainsi, chaque jeune qui émet le souhait de réaliser une mission de Service Civique doit pouvoir obtenir satisfaction. De plus, la mixité sociale suppose de permettre aux jeunes, quelles que soient leurs difficultés, leur niveau de qualification et leur lieu d’habitation, de s’engager au service d’un projet collectif.
 
 <!-- p. 247 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 247 -->
 
 L’indicateur 163-2289-12357 permet de vérifier que le Service Civique est accessible à tous les jeunes, notamment aux jeunes considérés comme en étant éloignés.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Programmes concourant à la politique transversale de cet axe
 
@@ -6884,7 +6654,6 @@ Le programme 140 contribue également à répondre aux objectifs de la conventio
 - la lutte contre les violences et cyberviolences sexistes et sexuelles ;
 
 <!-- p. 249 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 249 -->
 
 - une politique d’orientation en faveur d’une plus grande mixité des filières et des métiers.
 
@@ -6899,7 +6668,6 @@ Le programme 140 contribue à la politique éducative en faveur de l’égalité
 - la formation de l’ensemble des personnels, levier essentiel pour la mise en œuvre d’une pédagogie égalitaire dans les classes, se renforce avec la poursuite de la mise en œuvre du « cahier des charges pour un continuum de formation obligatoire des personnels enseignants et d’éducation à l’égalité », à la fois en formation initiale dans les Instituts nationaux supérieurs du professorat et de l’éducation (INSPÉ) et en formations continue. L’égalité filles- garçons est une thématique inscrite dans le Schéma directeur de la formation continue des personnels 2025-2029 (Axe VI, action 22).
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Annexe au projet de loi de finances : Document de politique transversale -->
 
 La formation des personnels constitue, par ailleurs, le premier volet du plan « Filles et maths » mis en œuvre depuis la rentrée de septembre 2025 :
 
@@ -6924,7 +6692,6 @@ La formation des personnels constitue, par ailleurs, le premier volet du plan «
 Le programme 141 a pour premier objectif de conduire le maximum de jeunes au niveau de compétences attendu en fin de formation initiale et à l’obtention des diplômes correspondants. Il a également pour objet de participer à la formation de futurs citoyens.
 
 <!-- p. 251 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 251 -->
 
 #### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
 
@@ -6959,7 +6726,6 @@ Le programme 141 contribue également à répondre aux objectifs de la conventio
 - la mise en œuvre des séances d’éducation à la sexualité contribue également au développement de cette politique, dont les contenus sont désormais encadrés par un programme national d’éducation à la vie affective, relationnelle et à la sexualité, pour le second degré, qui est entré en vigueur à la rentrée 2025. Afin d’accompagner son déploiement et son effectivité, le ministère a mis en œuvre des actions de formation et publié des ressources pédagogiques. Pour les formations, un séminaire national a été organisé depuis la publication des programmes à destination des équipes académiques de pilotage en éducation à la sexualité, afin de réfléchir collectivement aux enjeux pédagogiques et organisationnels liés à la mise en œuvre du programme. En complément, deux modules d’auto-formation, déclinés pour le second degré, ont été mise en ligne sur la plateforme d’auto-formation du ministère, Magistère. Pour compléter ces formations, des livrets pédagogiques, proposant trois séances spécifiques pour chaque niveau de classe, chacune visant des objectifs d’apprentissage du programme, sont également produits afin d’accompagner les personnels dans la compréhension des grandes intentions du programme et de leur mise en œuvre. La programmation annuelle des trois séances d’ÉVAR-S est présentée en comité d’éducation à la santé, à la citoyenneté et à l’environnement (CESCE). À ce jour, pour le second degré, les livrets pédagogiques des classes de sixième, seconde et première ont été publiés sur le portail Éduscol. En juin 2026, une enquête complète sur le pilotage, la mise en œuvre et le contenu des séances a été réalisée. Dans le second degré, un collégien sur quatre a bénéficié des trois séances d’EVARS et, au lycée, ce taux est de 15 % ;
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - le développement des compétences psychosociales, premier levier de l’éducation à la sexualité et à la promotion de relations égalitaires et de qualité, fait également l’objet d’une politique volontariste dans le cadre de la mise en œuvre de la stratégie interministérielle de développement des compétences psychosociales chez les enfants et les jeunes sur la période 2022-2037. La publication de la feuille de route pour la mise en œuvre de la stratégie interministérielle de développement des compétences psychosociales, accompagnée de la note de cadrage pour une culture commune en faveur du développement des compétences psychosociales à l’école, permet de fixer pour les cinq années à venir le cadre et les priorités à mettre en œuvre. La feuille de route précise la spécificité du développement des CPS en contexte scolaire et détaille le plan d’actions à décliner à toutes les échelles à travers cinq axes : comprendre, piloter, former, communiquer, évaluer. La note de cadrage ministérielle précise les modalités du développement des CPS à l’École, de manière intégrée aux disciplines, au service des apprentissages et du climat scolaire ;
 
@@ -6974,7 +6740,6 @@ Le programme 141 contribue également à répondre aux objectifs de la conventio
 - une charte rappelant le rôle des gestes professionnels dans la promotion de l’égalité, déclinée pour le second degré, a également été mise à disposition afin d’être affichée dans les salles des personnels. Elle constitue un support de sensibilisation et de formation aux enjeux de pédagogie égalitaire ;
 
 <!-- p. 253 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 253 -->
 
 - l’accompagnement de choix d’orientation favorisant la mixité : Le plan Avenir, lancé le 5 juin 2025, marque une étape importante dans l’accompagnement des choix d’orientation, avec l’ambition affirmée d’en faire un véritable levier d’émancipation individuelle et de justice sociale. Il s’inscrit dans la continuité du parcours Avenir et des actions menées depuis plusieurs années pour lutter contre les inégalités sexuées, sociales, culturelles et territoriales. Ce plan renforce l’éducation à l’orientation du collège jusqu’à l’enseignement supérieur, en intégrant de nouvelles mesures destinées à ouvrir les perspectives des élèves et à combattre les déterminismes de genre ou d’origine. Chaque établissement doit désormais élaborer un plan pluriannuel d’éducation à l’orientation, garantissant la mise en place d’actions concrètes de découverte des métiers et des formations, ainsi qu’un accompagnement progressif des élèves dans la construction de leur projet d’avenir. Pour permettre cette ouverture, quatre demi-journées annuelles dédiées à la découverte des métiers et des formations seront organisées pour l’ensemble des élèves, de la classe de 5e à la terminale. Le plan s’appuie également sur la plateforme Avenir(s) de l’Onisep, véritable socle pédagogique pour les équipes éducatives, qui propose près de 800 ressources, dont certaines spécifiquement conçues pour lutter contre les stéréotypes de genre et encourager la mixité dans les choix de formation et les parcours professionnels. Une interface de mise en relation avec des rôles modèles féminins est intégrée à cette plateforme afin de faciliter les rencontres. Afin d’accompagner efficacement les jeunes dans leurs réflexions et de rendre les personnels pleinement acteurs de cette démarche, 30 000 professeurs principaux de classe de 3e ont été formés en 2025-2026. Cette première étape s’inscrit dans un projet plus vaste visant à former l’ensemble des professeurs principaux des collèges et lycées. Ainsi, le plan Avenir donne une nouvelle dimension à l’accompagnement à l’orientation, en liant étroitement la découverte des métiers, la lutte contre les stéréotypes et la formation des personnels, pour que chaque élève puisse construire un projet ambitieux, affranchi des assignations sociales, territoriales et de genre.
 
@@ -6995,7 +6760,6 @@ La contribution financière du programme « Enseignement privé du premier et du
 Le programme « Enseignement privé du premier et du second degrés » (P139) regroupe les moyens accordés aux établissements privés sous contrat, qui couvrent la rémunération des enseignants et les dépenses de fonctionnement des classes sous contrat ; les établissements d’enseignement privés peuvent passer avec l’État, sous certaines conditions, en vertu des articles L 442-5 et L 442-12 du code de l’éducation, un contrat simple (premier degré et enseignement adapté) ou d’association (écoles, collèges et lycées).
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Annexe au projet de loi de finances : Document de politique transversale -->
 
 En contrepartie, ces établissements mettent en place les structures pédagogiques et les programmes d’enseignement existant dans l’enseignement public. De ce fait, les établissements d’enseignement privés sous contrat participent au service public de l’éducation, tout en maintenant leur caractère propre
 
@@ -7008,7 +6772,6 @@ Comme dans l’enseignement public, la mixité filles-garçons progresse depuis 
 Ces résultats témoignent des efforts fournis par les établissements privés sous contrat pour lutter contre les stéréotypes de genre et l’autocensure des élèves dans leur choix d’orientation. La progression du nombre d’établissements labellisés « Égalité filles-garçons », passé de 15 au cours de l’année scolaire 2022-2023 à 34 en 2024-2025, illustre leur engagement croissant en faveur de l’égalité entre les filles et les garçons.
 
 <!-- p. 255 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 255 -->
 
 ### PROGRAMME P230 – Vie de l'élève
 
@@ -7045,7 +6808,6 @@ Le programme 230 contribue également à répondre aux objectifs de la conventio
 Le socle commun de connaissances, de compétences et de culture intègre le respect des autres et de l’autre genre, ainsi que le refus des discriminations, dans les attitudes à acquérir par tout élève au cours de sa scolarité obligatoire. Le programme « Vie de l’élève » contribue à la lutte contre les stéréotypes de genre qui alimentent les violences faites aux femmes à travers un apprentissage du respect mutuel tout au long de la scolarité, dans les enseignements, les actions éducatives et la vie scolaire. Y concourent :
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - l’éducation à la sexualité en milieu scolaire, inscrite à l’article L312-16 du Code de l’éducation, et qui est conçue comme une composante essentielle de la construction de la personne et de l’éducation du citoyen. Les contenus de cette éducation sont désormais encadrés par un programme national construit en deux étapes différenciées et complémentaires : une éducation à la vie affective et relationnelle pour l’école maternelle et l’école élémentaire, une éducation à la vie affective et relationnelle, et à la sexualité pour le collège et le lycée. Le programme est entré en application depuis la rentrée 2025. Des partenaires, notamment des associations complémentaires de l’enseignement public, détentrices d’un agrément de l’Éducation nationale et pouvant bénéficier de subventions de la part du ministère, peuvent être associés par les personnels du ministère de l’Éducation nationale, responsables des séances, pour contribuer à leur organisation. Leur intervention est anticipée et coordonnée en lien avec les enseignements ;
 
@@ -7068,7 +6830,6 @@ Un travail a également été engagé avec le service national téléphonique de
 - La politique de soutien aux associations complémentaires de l’enseignement public, par des subventions et la délivrance d’agréments nationaux et/ou académiques. Des subventions ont été accordées, au niveau national, à des associations spécialisées sur l’égalité entre les filles et les garçons et la prévention du sexisme. S’y ajoute une part des moyens accordés aux grandes associations généralistes, dont l’une des priorités d’intervention, fixée par le ministère, est celle de l’égalité entre les filles et les garçons.
 
 <!-- p. 257 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 257 -->
 
 ### PROGRAMME P214 – Conduite et soutien des politiques de l’enseignement, de la recherche, de la jeunesse, de la vie associative et des sports
 
@@ -7105,7 +6866,6 @@ Les missions des référents égalités sont les suivantes :
 - assurer la coordination nécessaire avec le (la) référent(e) handicap, probité et RSE de façon à contribuer à la cohérence et à la synergie des politiques égalitaires et inclusives externes et internes.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Il existe un référent par académie, soit trente personnes, dont le temps de travail consacré à l’égalité professionnelle entre les femmes et les hommes se décompose ainsi :
 
@@ -7142,7 +6902,6 @@ Dans le cadre de la mise en œuvre du Plan interministériel pour l’égalité 
 3.Actions de communication sur l’égalité entre les femmes et les hommes. Les actions sont pilotées par un comité réunissant la délégation à la communication (DELCOM), les principales directions métiers et des académies et complété par des groupes de travail ad hoc.
 
 <!-- p. 259 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 259 -->
 
 Les objectifs sont notamment, en interne, d’informer et sensibiliser l’ensemble des personnels et de diffuser les outils existants ; et, vers l’externe, de sensibiliser jeunes et familles et de lutter contre les stéréotypes, les violences et discriminations.
 
@@ -7177,7 +6936,6 @@ Elles ont fait l’objet d’un audit de l’AFNOR (mai-juin 2026) dans le cadre
 Dans les données qu’elle produit et les études qu’elle mène sur les élèves, apprentis et personnels, la DEPP intègre systématiquement une distinction filles-garçons et femmes-hommes rendant compte des différences :
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - pour les élèves et apprentis : en termes de parcours, d’orientation, de compétences, de réussite aux examens, ou de victimation ;
 
@@ -7208,7 +6966,6 @@ L’objectif du programme 219 « Sport » est de promouvoir et d’accompagner, 
 Une importante partie des crédits concourant à la politique de l’égalité entre les femmes et les hommes est, depuis 2020, portée par l’Agence nationale du sport (ANS). L’opérateur a notamment pour mission d’assurer le soutien financier des fédérations sportives aux niveaux national et local. En 2025, le montant alloué était de 1,5 M€ et a été reconduit en LFI 2026. Pour 2027, le montant reste identique.
 
 <!-- p. 261 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 261 -->
 
 Le développement et la promotion de la place des femmes dans le sport constituent un enjeu majeur pour le sport français et la société en général. Le ministère s’engage depuis plusieurs années à identifier les leviers de développement du sport au féminin, que ce soit pour le développement du sport pour toutes, du sport de haut niveau ou de l’engagement des femmes dans les fonctions dirigeantes ou d’arbitrage.
 
@@ -7229,7 +6986,6 @@ Pourtant, cette embellie ne doit pas masquer la persistance d’inégalités str
 Les licences annuelles féminines continuent à progresser relativement plus vite que celles des hommes (+4,3 % en 2024, contre 3,4 % pour les hommes, +9,7 % en 2023 contre 7,2 % pour les hommes). Toutefois, le taux de féminisation sur l’ensemble des licenciés progresse très lentement (38,9 % en 2024 et 38,6 % en 2023). Les femmes pratiquent presque autant que les hommes mais elles sont moins nombreuses à détenir une licence. Cela signifie que la progression de la pratique passe par des formes non fédérales. La pratique sportive féminine régulière a augmenté de 10 points entre 2018 et 2025, avec 61 % de pratiquantes régulières (contre 51 % en 2018).
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Des travaux de rédaction d’une nouvelle feuille de route 2026-2030 relatives aux actions en faveur du développement et la promotion de la place des femmes dans le sport ont été engagés. Ils s’inscrivent dans la continuité de la feuille de route IPCS et s’appuient sur des rapports récents, notamment celui du Haut Conseil à l’Égalité entre les femmes et les hommes.
 
@@ -7262,7 +7018,6 @@ En 2025, l’ANS a attribué 19,03 M€ (soit plus de 14 % des crédits territor
 En 2025, pour la 6e édition de l’appel à projets « Impact 2024 » visant à soutenir des projets innovants en matière d’éducation, d’insertion professionnelle, d’inclusion, de santé et de développement durable, 93 projets sur 1 070 avaient pour objectif principal la promotion de la pratique sportive à destination des femmes et des jeunes filles pour un montant total de près de 0,7 M€, contre 0,5 M€ en 2024. Par ailleurs, sur les 111 fédérations en contrat de développement ainsi que le CPSF et le CNOSF, 51 ont mis en place une ou plusieurs actions dédiées strictement à un public féminin pour un montant global de 1,57 M€, soit 5,7 % de l’enveloppe globale réservée aux contrats de développement (27,7 M€ - accompagnement PSF et ESQ nationaux compris).
 
 <!-- p. 263 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 263 -->
 
 #### Plans de féminisation et lutte contre les stéréotypes
 
@@ -7289,7 +7044,6 @@ Pour accompagner cette évolution, le ministère des Sports, de la jeunesse et d
 Un groupe de travail associant les fédérations a été installé le 2 juillet 2026 afin d’accompagner les évolutions statutaires nécessaires à l’application, dans les instances régionales, des dispositions de la loi visant à démocratiser le sport en France relatives à la parité. Piloté par la Direction des Sports, cet échange a réuni le CNOSF, le Centre Nantais de Sociologie et la Fédération Française de Handball autour des enjeux et du calendrier de la parité dans la gouvernance sportive régionale d’ici 2028, de l’accompagnement ministériel des fédérations, du dispositif du Club des 300, ainsi que des leviers favorisant l’appropriation de la parité et l’accès des femmes aux responsabilités sportives.
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Annexe au projet de loi de finances : Document de politique transversale -->
 
 c. La féminisation de l’encadrement technique des activités physiques et sportives et de la fonction d’arbitre Les femmes restent sous-représentées dans la filière sport : 37,9 % des emplois (INSEE 2020) et 34 % des postes d’éducateurs sportifs titulaires d’une carte professionnelle (227 973 au 21/12/2024) sont occupés par des femmes.
 
@@ -7318,7 +7072,6 @@ Des avancées réglementaires renforcent la prise en compte des parcours de vie 
 Au niveau de la répartition des moyens attribués aux fédérations, il n’est pas fait de différence entre les populations dans la mesure où le projet de performance est considéré quel que soit le genre du sportif. Le coût total de l’enveloppe concernant les contrats de performance pour l’année 2025 est de 87,5 M€, dont 9 M€ sont spécifiquement consacrés à des actions à destination des publics féminins (soit 10,2 %) et 12 M€ à destination des publics masculins (soit 13,7 %). Une majorité d’actions est à destination des publics mixtes : 56,5 M€ dédiés, soit 76,1 %.
 
 <!-- p. 265 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 265 -->
 
 Concernant le soutien à l’encadrement technique et scientifique, il est à noter que les crédits alloués ne tiennent pas compte du genre de l’encadrement mais du genre des collectifs accompagnés. Ainsi, sur les 14 M€ alloués en 2025, 1,3 M€ ont été spécifiquement consacrés à l’encadrement de publics féminins (soit 9,2 %), 1,5 M€ à l’encadrement de publics masculins (soit 10,7 %) et 11,2 M€ à l’encadrement des publics mixtes (soit 80 %).
 
@@ -7347,7 +7100,6 @@ f. La garantie du respect et de l’intégrité des pratiquantes dans les clubs
 Les politiques publiques relatives à la prévention s’appuient sur l’action coordonnée et complémentaire de l’ensemble des trois réseaux du ministère, par l’intermédiaire de référents : au sein des fédérations, des établissements publics, et des services déconcentrés. Ils assurent ainsi le déploiement de plans stratégiques de prévention portant sur la mise en œuvre du contrôle d’honorabilité, la mise en place de sessions de sensibilisation et/ou de formations, la communication autour de la prévention des violences, le circuit de traitement des signalements et l’accompagnement des victimes. Les situations de violences visées par ces actions de prévention sont notamment les violences sexistes et sexuelles. Afin d’assurer la mise en place de ces actions, le ministère propose depuis plusieurs années un appel à manifestation d’intérêt permettant de soutenir des associations identifiées comme étant spécialistes de la prévention de toutes les formes de violences et de discriminations dans le sport.
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Pour l’année 2024-2025, 22 associations ont été financées par cet intermédiaire pour un montant de 0,6 M€, un montant constant comparativement à l’année 2023-2024 (0,6 M€ pour 27 associations) mais en forte hausse comparativement à l’année 2022-2023 (0,4 M€ pour 12 associations). Pour l’année 2025-2026, l’enveloppe a été maintenue à 0,6 M€. Le même montant a été reconduit pour l’année 2026-2027.
 
@@ -7364,7 +7116,6 @@ Depuis 2021, le déploiement du SI-Honorabilité a en outre permis de procéder 
 Ce dispositif a été complété par la loi n° 2024-201 du 8 mars 2024 visant à renforcer la protection des mineurs et l’honorabilité dans le sport qui organise notamment l’annualité du contrôle d’honorabilité, l’obligation de transmission des signalements par les fédérations et les présidents de club aux autorités de l’État.
 
 <!-- p. 267 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 267 -->
 
 ##### g. La mise en place d’un label « Terrain d’égalité »
 
@@ -7408,7 +7159,6 @@ Sa création s’inscrivait dans le cadre du Plan Héritage de l’État pour Pa
 Le programme 163 « Jeunesse et vie associative » regroupe une partie des crédits alloués aux politiques en faveur de la jeunesse, de l’éducation populaire et du développement de la vie associative. Ces questions de politique publique sont, par nature, partagées entre de multiples acteurs. Les politiques de jeunesse, comme celles qui accompagnent la vie associative ou l’éducation populaire font l’objet d’une mobilisation interministérielle importante.
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Ces politiques revêtent également une dimension partenariale : elles sont construites en lien avec l’ensemble des échelons des collectivités territoriales, et en étroite collaboration avec les acteurs associatifs.
 
@@ -7435,7 +7185,6 @@ S’agissant de l’OFQJ, en 2025, la participation féminine s’élevait à 58
 L’OFAJ est par ailleurs doté d’un plan diversité et égalité en faveur de l’égalité des sexes et de la lutte contre les discriminations. Il s’applique au sein de l’OFAJ et donne des orientations dans le cadre des projets mis en place par les partenaires. Au-delà de ce cadre général, certains projets financés tendent expressément à promouvoir l’égalité homme femme. L’OFAJ s’appuie également sur un plan d’orientation pour la période 2026-2028, dont l’un des axes stratégiques consiste à adapter les échanges aux défis qui se posent aux jeunes et qui comprend une action visant notamment à sensibiliser les partenaires à la lutte contre les violences sexistes et sexuelles. A noter cependant, lorsque l’objectif du projet le justifie, certaines activités peuvent s’adresser exclusivement aux femmes, comme par exemple la mise en place de mentorat pour les jeunes femmes professionnelles dans le domaine culturel (OFAJ) ou d’actions dans le champ du « leadership » ou de l’entreprenariat féminin et l’inclusion (OFQJ). Le programme 163 contribue financièrement à hauteur de 2,5 M€ pour le Fonds Citoyen franco-allemand créé par le Traité d’Aix-la-Chapelle de 2019. Ce Fonds permet à des citoyennes et citoyens engagés de développer des projets franco-allemands communs et intergénérationnels. Des projets de rencontres et d’échanges favorisant la mise en place, l’approfondissement ou le renouvellement des relations franco-allemandes sont encouragés afin de permettre à de nouveaux groupes cibles de participer à un échange entre les deux pays.
 
 <!-- p. 269 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 269 -->
 
 Parmi les thématiques des projets subventionnés qui sont prioritairement soutenues par le Fonds citoyen figurent notamment :
 
@@ -7460,7 +7209,6 @@ L’obtention de l’agrément en tant qu’association de jeunesse et d’éduc
 Des associations dédient leur projet associatif à la lutte pour les droits des femmes. La DJEPVA a ainsi soutenu en 2025 :
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - L’association Fédération Léo Lagrange œuvre à l’égalité de chances pour tous les jeunes dans le cadre d’un partenariat de 0,25 M€ par an ;
 
@@ -7493,7 +7241,6 @@ Une webconférence a été organisée sur ce sujet, disponible sur le site de l�
 [^2]: [2] https ://injep.fr/publication/ce-que-les-jeunes-font-a-lordre-du-genre-pratiques-et-identifications-minoritaires/
 
 <!-- p. 271 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 271 -->
 
 ### PROGRAMME P143 – Enseignement technique agricole
 
@@ -7518,7 +7265,6 @@ L’enseignement agricole est engagé de longue date dans la promotion des valeu
 Les débouchés professionnels de l’enseignement agricole sont multiples, sans différence de genre même si certains stéréotypes restent présents lors de l’orientation des filles et des garçons vers les filières d’emploi. La répartition par genre des effectifs de l’enseignement agricole en formation initiale scolaire (dont le niveau BTSA en supérieur court), selon les secteurs professionnels et en formation générale, est la suivante en 2025-2026 :
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p272-t113 pages=272 -->
 |  | Femmes | Hommes |
@@ -7551,7 +7297,6 @@ Plus précisément, la DGER pilote l’action 20 bis qui correspond au déploiem
 La mise en place d’un dispositif de remontée des faits de violence depuis août 2025 permet de mieux quantifier les VSS. Cette connaissance permettra d’adapter nos futures politiques éducatives sur le sujet. Au sein des établissements, l’enseignement agricole veille à la sensibilisation des apprenants à l’égalité entre les filles et les garçons, au respect pour autrui ou encore à la lutte contre les discriminations. Cette contribution se concrétise au niveau du programme 143 « Enseignement technique agricole » à travers notamment la rémunération des professeurs d’éducation socio-culturelle (ESC) dont 10 % de cet enseignement est pris en compte pour ce DPT. L’ESC est un enseignement spécifique à l’enseignement agricole qui a notamment pour but de former les futurs citoyens en leur donnant les moyens de comprendre le monde qui les entoure et d’agir et de communiquer selon les valeurs démocratiques de notre société. En complément, des cours d’éducation morale et civique (à raison de 25 % de l’enseignement) sont consacrés à cette thématique ainsi que des cours d’éducation à la santé et à la sexualité, de la 4e au cycle terminal.
 
 <!-- p. 273 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 273 -->
 
 Le volume d’heures d’enseignements correspondant a représenté un coût de 16,3 M€ en 2025 et de 16,5 M€ en 2026. Il est estimé à 16,7 M€ en 2026.
 
@@ -7572,7 +7317,6 @@ Des interventions d’associations partenaires sont organisées dans le cadre de
 Enfin, consciente de l’impact des réseaux sociaux sur les jeunes, la DGER va organiser en partenariat avec E-enfance (3018) des webinaires sur les moyens de lutter contre la désinformation et la radicalisation (courant complotiste, masculinisme, cyberharcèlement). L’ensemble des actions menées en faveur de l’égalité femmes-hommes peut ainsi être estimé à 16,4 M€ en 2025, 16,6 M€ en 2026 et 16,8 M€ en 2027 au titre du programme 143 « Enseignement technique agricole ».
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P215 – Conduite et pilotage des politiques de l'agriculture
 
@@ -7607,7 +7351,6 @@ Au-delà, les atouts du ministère dans la conduite de la politique égalité et
 - La densité et la qualité de la communication interne : plan de communication, synergies entre les différents réseaux (correspondants communication et référents égalité-diversité), diversité des supports de communication interne, …
 
 <!-- p. 275 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 275 -->
 
 - La formation des personnes impliquées dans la mise en œuvre des politiques en matière d’égalité et de diversité et son suivi rapproché.
 
@@ -7634,7 +7377,6 @@ Mission : Culture Responsable du programme : Delphine Christophe, Directrice gé
 La politique de l’État en matière de patrimoine culturel et architectural s’appuie sur le développement des synergies entre les différents acteurs des politiques culturelles et tout particulièrement sur les partenariats entre l’État et les collectivités territoriales. Dans ce cadre, le programme 175 « Patrimoines » finance les politiques publiques destinées à constituer, préserver, enrichir et mettre en valeur les monuments historiques, les sites patrimoniaux, le patrimoine muséal, archéologique, archivistique, immatériel et le développement de l’architecture et à en assurer la diffusion auprès du public le plus large.
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -7661,7 +7403,6 @@ L’observation de quelques grandes expositions au cours de la période 2018-202
 - Le Centre Pompidou a repris le 1er janvier 2026 les missions de de l’Association AWARE (Archives of Women Artists, Research and Exhibitions) dont l’objectif est de promouvoir le partage de données et de documents sur les artistes femmes, des projets éditoriaux, la co-organisation d’événements et de manifestations culturelles, la production de contenus sonores et de projets de recherche. Ce partage de données intervient en lien avec d’autres établissements, tel le musée du quai Branly-Jacques Chirac.
 
 <!-- p. 277 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 277 -->
 
 - Le musée du quai Branly-Jacques Chirac présente quant à lui une programmation en lien avec l’égalité des genres.
 
@@ -7692,7 +7433,6 @@ L’observation de quelques grandes expositions au cours de la période 2018-202
 - La Cité de l’architecture et du patrimoine (CAPA), principal opérateur du ministère de la Culture en matière de diffusion de l’architecture, accorde également une attention prioritaire aux femmes architectes, que ce soit dans le cadre de l’enrichissement des collections de son musée ou de son centre d’archives. L’école de Chaillot, qui fait partie intégrante de la CAPA, est également investie dans les questions d’égalité femmes-hommes, en particulier dans la composition de ses jurys et dans ses processus de sélection des candidats.
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P180 – Presse et médias
 
@@ -7715,7 +7455,6 @@ Une subvention d’exploitation d’un montant maximum de 218 066 € lui a ét�
 Parité au sein de l’AFP : l’Agence a obtenu la note de 99/100 en 2025, en hausse d’un point par rapport à 2024 et après un net progrès entre 2022 et 2023[1]. L’agence continue ses efforts concernant la réduction des écarts de rémunération et de promotion entre les femmes et les hommes. La part des femmes parmi les 100 plus hautes rémunérations s’élève à 43 %, et à 30 % concernant les 10 plus hautes rémunérations. La proportion de femmes dans l’encadrement est en augmentation, passant de 29 % en 2024 à 37 % en 2025.
 
 <!-- p. 279 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 279 -->
 
 Enfin, l’indicateur n° 17 du contrat d’objectifs et de moyens 2024-2028 évalue la mise en place des outils permettant une meilleure représentation des femmes dans les contenus proposés par l’Agence. Partant du constat d’une représentation trois fois moindre des femmes parmi les experts cités dans la presse, l’AFP a mis en place un partenariat avec le réseau 2GAP qui permet d’accéder à un carnet de contacts d’expertes en France issues de 75 réseaux professionnels de femmes et, pour l’international, à une base de données regroupant le contact de femmes expertes selon les pays et les thématiques. En parallèle, l’AFP travaille sur la mise en place d’un outil de mesure automatisé de la représentation genrée dans ses contenus, soutenu par le FSEIP.
 
@@ -7806,10 +7545,8 @@ L’index égalité professionnelle moyen des éditeurs de presse s’élève à
 <!-- /tableau -->
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- p. 281 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 281 -->
 
 TOTAL 89,75
 
@@ -7838,7 +7575,6 @@ France Télévisions déploie des dispositifs éditoriaux renforcés visant à p
 [^2]: [2] Tel qu’identifié par les codes NAF 18.11Z, 58.13Z et 58.14.Z
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le documentaire Red Flags – C’est pas ça l’amour diffusé sur france.tv est consacré aux mécanismes de l’emprise psychologique dans les relations amoureuses, notamment chez les jeunes femmes, tandis que la fiction Laura aborde le sujet des violences conjugales et du féminicide à travers un récit inspiré de faits réels.
 
@@ -7865,7 +7601,6 @@ S’agissant spécifiquement de son offre destinée à la jeunesse, France Tél�
 Le groupe assure enfin la médiatisation du sport féminin et masculin avec le même niveau d’exigence éditoriale. Il a diffusé en 2025 de grandes compétitions féminines (tournoi des Six Nations Féminin, finale de la Coupe de France de football féminine, Tour de France Femmes…) et exposé de manière continue des sportives dans les magazines sportifs tels que Stade 2 et Tout le sport. France Télévisions est engagé dans l’opération de l’Arcom « Sport Féminin Toujours » contribuant à inscrire la pratique sportive féminine dans la normalité des grilles de programmation. Le groupe est signataire de la Charte égalité femmes-hommes dans les rédactions sportives élaborée par l’Association Femmes Journalistes de Sport (FJS).
 
 <!-- p. 283 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 283 -->
 
 En 2027, France Télévisions continuera de mettre en œuvre des actions concourant à construire la culture de l’égalité entre les sexes conformément aux obligations qui lui incombent.
 
@@ -7892,7 +7627,6 @@ Le comité interministériel à l’intégration du 5 juin 2018 a validé la mes
 Ces places se répartissent actuellement comme suit :
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - Centres d’accueil des demandeurs d’asile (CADA) : 125 places ;
 
@@ -7925,7 +7659,6 @@ Les femmes primo-arrivantes, qu’elles soient bénéficiaires d’une protectio
 L’intégration des femmes, à la fois sociale et professionnelle, constitue une priorité d’action de la direction de l’intégration et de l’accès à la nationalité (DIAN) et des services de l’État en charge de la politique d’intégration sur les territoires.
 
 <!-- p. 285 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 285 -->
 
 \1. Les femmes étrangères rencontrent plus de difficultés que les hommes pour s’insérer professionnellement Plus de la moitié des signataires du contrat d’intégration républicaine (CIR) sont des femmes (51 % en 2025). Parmi ces femmes :
 
@@ -7966,7 +7699,6 @@ L’intégration par l’emploi des étrangers primo-arrivants et notamment des 
 Cette priorité est partagée avec le ministère du Travail et des Solidarités par une instruction conjointe des deux ministres du 26 juin 2025 qui vise à favoriser l’insertion dans l’emploi des étrangers en situation régulière, particulièrement dans les métiers en tension, avec une attention portée sur les actions visant à lever les freins à l’insertion professionnelle des femmes étrangères, en moyenne plus éloignées de l’emploi. À cette fin, l’instruction mobilise les préfets de région afin qu’ils identifient et coordonnent l’ensemble des leviers territoriaux en matière d’emploi, de formation et d’intégration, dans le cadre d’une stratégie régionale.
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Annexe au projet de loi de finances : Document de politique transversale -->
 
 L’instruction ministérielle du 7 avril 2026, relative aux priorités de la politique d’intégration des étrangers primo-arrivants dont les bénéficiaires de la protection internationale, fixe l’objectif d’une action territoriale renforcée pour favoriser l’intégration par l’emploi des étrangers et la mobilisation des acteurs économiques. L’insertion professionnelle des femmes étrangères en est un axe prioritaire, par :
 
@@ -7991,7 +7723,6 @@ Pour renforcer la prise en compte de ces thèmes dans la formation civique, sont
 - Le dispositif OEPRE, co-piloté par le ministère de l’Intérieur et le ministère de l’Éducation nationale depuis 2008, vise à offrir aux parents d’élèves primo-arrivants volontaires, un espace d’apprentissage au sein des établissements scolaires centré sur l’enseignement du français, la découverte des valeurs de la République et le fonctionnement du système éducatif. En pratique, le programme OEPRE bénéficie à plus de 90 % à des femmes, mères de famille. En 2024-2025, près de 20 700 femmes ont ainsi suivi ce programme, dans le cadre de 1 210 ateliers ayant bénéficié à 23 050 parents au total. Le bilan 2025-2026 est à venir. OEPRE permet de mobiliser un public parfois faiblement socialisé du fait des charges familiales. Les ateliers représentent parfois une première approche de langue française et du fonctionnement des institutions françaises. C’est souvent une première étape importante, dans leur parcours d’intégration, qui bénéficie également à leurs enfants en contribuant à leur réussite scolaire. La participation du ministère de l’Intérieur au plan interministériel « Toutes et tous égaux »
 
 <!-- p. 287 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 287 -->
 
 Le projet « Ambassadrices de l’égalité » co-piloté par le ministère de l’Intérieur et le ministère de l’Égalité entre les femmes et les hommes et de la Lutte contre les discriminations s’inscrit dans le cadre de la mise en œuvre du plan interministériel pour l’égalité entre les femmes et les hommes 2023-2027 « Toutes et tous égaux ». Il vise à développer des ateliers de sensibilisation sur l’égalité entre les femmes et les hommes à destination des étrangers primo-arrivants. Ces ateliers ont la particularité d’être animés par des femmes étrangères installées depuis plus de cinq ans en France, ayant un parcours d’intégration réussi, et pouvant jouer un rôle de pair. Ils sont déployés sur 10 territoires en 2025 (participation financière de 100 000 € en AE-CP en 2025, reconduite en 2026).
 
@@ -8010,7 +7741,6 @@ Plusieurs projets nationaux sont financés sur les crédits du programme 104, no
 - Le GAMS (Groupement pour l’abolition des mutilations sexuelles féminines) est soutenu par les crédits du programme 104 dans le cadre de ses actions de formation des professionnels et d’information à destination des étrangers primo-arrivants sur les thématiques des mutilations sexuelles féminines, des mariages forcés, et autres pratiques traditionnelles néfastes. Ce projet vise en particulier à animer le réseau national, contribuer à améliorer les pratiques des professionnels, améliorer et enrichir le centre de ressources digitales sur ces thématiques, développer les partenariats au niveau national, régional et local, afin d’améliorer la connaissance des problématiques et la diffusion des bonnes pratiques (financement de 70 000 € en AE-CP en 2026).
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P182 – Protection judiciaire de la jeunesse
 
@@ -8041,7 +7771,6 @@ La contribution financière du programme 182 à la politique d’égalité entre
 Avec la société civile, ses partenaires institutionnels (ministères de la culture, des sports, etc.) et associatifs, la DPJJ participe au soutien de nombreux projets qui promeuvent, de façon directe ou indirecte, l’égalité entre les femmes et les hommes ainsi que le respect mutuel. Les axes d’interventions privilégiés sont la citoyenneté, le vivre-ensemble, la mixité et l’acceptation des différences. Dans le champ de l’inclusion par le sport et la culture, la DPJJ travaille avec de nombreux partenaires afin de garantir et favoriser la prise en compte de la mixité. Elle s’appuie notamment sur ses manifestations nationales qui intègrent différentes dispositions en faveur de la mixité : révision des conditions de participation aux activités/épreuves, stands et/ou ateliers dédiés, formations spécifiques consacrées à l’inclusion par le sport pour toutes et tous. La mixité est également prise en compte lors du choix des parrains et marraines. Certaines éditions font de l’égalité femmes-hommes la thématique centrale.
 
 <!-- p. 289 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 289 -->
 
 En lien étroit avec l’Éducation nationale, la DPJJ participe à la généralisation des séances d’éducation à la citoyenneté, par l’évocation de la question du respect mutuel entre les sexes et la prévention des violences à caractère sexiste ou sexuel. Les structures de la DPJJ sont notamment mobilisées par la mise en œuvre des stages de lutte contre le sexisme et de sensibilisation à l’égalité entre les femmes et les hommes, de responsabilisation pour la prévention et la lutte contre les violences sexistes et au sein du couple, de sensibilisation à la lutte contre l’achat d’actes sexuels. Ils le sont également avec le stage de citoyenneté, le stage de formation civique et les animations pédagogiques sur l’accès au droit.
 
@@ -8052,7 +7781,6 @@ En matière d’accueil des jeunes filles, la mixité des établissements et ser
 Le portage de la mixité comme levier d’intégration sociale constitue un enjeu majeur pour l’institution. En effet, le faible nombre de filles (environ 10 % des prises en charge) rend parfois difficile leur intégration dans des structures collectives. Dans le cadre de la mise en œuvre des projets d’accompagnement individualisé, la mixité est prise en compte par l’ensemble des professionnels, et participe à l’éducation des adolescents et adolescentes. Dans ce cadre, la DPJJ met à disposition des professionnels un document thématique dédié pour réaffirmer le principe de mixité filles-garçons et soutenir leurs pratiques en dotant les équipes d’outils adaptés. Pour ce qui concerne la détention, des dispositions spécifiques sont prévues en matière de conditions d’accueil et de prise en charge des jeunes filles mineures incarcérées, notamment s’agissant de lutter contre leur isolement, de veiller au maintien des liens familiaux et de consolider les interventions éducatives qui leur sont destinées. Ainsi, la note du 24 août 2017 relative à l’action éducative conduite par le milieu ouvert auprès des jeunes détenus, rappelle qu’une attention particulière doit être portée à l’incarcération des publics minoritaires, dont les mineures. Dans le cadre des travaux conjoints portés avec la direction générale de l’administration pénitentiaire (DGAP), la prise en charge des jeunes filles détenues fait l’objet d’une attention spécifique : le futur référentiel de labellisation des établissements pour mineurs (EPM) et quartiers mineurs (QM) insiste sur la prise en compte des publics à « besoins spécifiques ». Dans le cadre du plan de lutte antiterroriste, la DPJJ a créé, en avril 2015, la cellule d’accompagnement à la laïcité et de prévention de la radicalisation (CALPRA). Cette mission est composée d’un réseau de 74 référents laïcité et citoyenneté répartis sur l’ensemble du territoire. Du fait de la stratégie de prévention des radicalisations, la CALPRA a pour mission de poursuivre et d’approfondir le travail engagé par la DPJJ au titre de la citoyenneté et, notamment, partager et tenter de faire adhérer les mineurs pris en charge à une conception de la société basée sur les valeurs de respect de soi et de l’autre, de vivre ensemble, de solidarité et de tolérance. Ainsi, certaines actions mises en place dans le cadre des financements du plan de lutte contre les actes de terrorisme visent à promouvoir les valeurs de la République et la lutte contre toutes formes de discriminations. Sa mission ne porte pas en tant que telle sur l’égalité filles-garçons. Cependant, l’influence de la propagande masculiniste est un phénomène qui se lit à l’échelle de la PJJ, moins dans les qualifications pénales, que dans la validation par certains jeunes – garçons et filles – de considérations sexistes et ouvertement homophobes, leur fascination pour les modèles binaires et leur représentation genrée et stéréotypée des rapports sociaux. Le développement de cette nouvelle forme de radicalité fait l’objet d’une attention particulière au regard de la vulnérabilité de ces jeunes, réceptifs aux idéologies radicales et pour certains d’entre eux, bien que minoritaires, qui sont passés à l’acte criminel. Enfin, concernant le dispositif relatif aux mineurs non accompagnés (MNA), la proportion des filles augmente tendanciellement depuis 2015 et cette hausse a repris en 2025, après deux années de relative stabilité : les jeunes filles MNA représentent en 2025, 11,6 % du total des MNA confiés par décision judiciaire (contre 8,3 % en 2023 et
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Annexe au projet de loi de finances : Document de politique transversale -->
 
 8,6 % en 2024). Elles proviennent en majorité, en 2025, de République démocratique du Congo, de Côte d’Ivoire et de Guinée. Les motifs de leur migration sont souvent spécifiques : mariages forcés précoces, mutilations sexuelles féminines. En outre, les filles MNA sont surexposées aux risques de violences sexuelles et de genre dans leur pays d’origine, au cours de leur parcours migratoire et à leur arrivée en Europe. Enfin, certaines jeunes filles arrivent en France dans le cadre de réseaux de traite des êtres humains (TEH), à des fins d’exploitation sexuelle notamment. Dans ce contexte, des actions visant à mieux identifier et protéger les victimes de TEH se développent, en lien avec l’autorité judiciaire, les conseils départementaux et en partenariat avec la mission interministérielle pour la protection des femmes contre les violences et la lutte contre la traite des êtres humains (MIPROF).
 
@@ -8079,7 +7807,6 @@ La loi n° 2014-173 du 21 février 2014 de programmation pour la ville et la coh
 Le programme 147 vise principalement, à travers le dispositif des contrats de ville :
 
 <!-- p. 291 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 291 -->
 
 - à lutter contre les inégalités de tout ordre et les concentrations de pauvreté ;
 
@@ -8114,7 +7841,6 @@ Le cadre de la nouvelle génération de contrats de ville a été précisé par 
 Une instruction du 4 janvier 2024 fixe les orientations de leur gouvernance autour de trois objectifs : une mobilisation partenariale élargie à l’échelle de chaque territoire, la participation citoyenne à prendre en compte pour l’élaboration des contrats de ville et leur articulation avec l’ensemble des contractualisations existantes sur le territoire.
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE DE L’ÉGALITÉ
 
@@ -8133,7 +7859,6 @@ Depuis 2025, ces indicateurs sont mentionnés au niveau de la mission « Cohési
 Plus généralement, certains dispositifs animés au titre de la politique de la ville contribuent notablement à l’égalité entre les femmes et les hommes : En ce qui concerne la démarche d’égalité femmes-hommes  : l’instruction du 22 janvier 2019 et la circulaire du 7 mars 2019 donnent des orientations et des moyens d’intervention de la politique de la ville en matière d’égalité femmes-hommes. Dans ce prolongement, la note technique du 7 août 2019 impulse la mise en place de « l’expérimentation du budget intégrant l’égalité dans les contrats de ville (BOP 147) ». En introduisant la question de l’égalité à travers la lecture d’un budget d’une action, l’objectif est d’évaluer les crédits favorables, défavorables ou neutres s’agissant de l’égalité femmes- hommes. Cette méthode a pour objectif de dresser un état des lieux en termes de discrimination. A cet effet, en 2021, 26 services d’administrations ont été auditionnés. Pour un tiers d’entre eux une grille d’analyse a été produite, puis transmise aux associations et a permis de sensibiliser les structures associatives à l’égalité. Le binôme Délégué du préfet/Délégué à l’égalité femmes-hommes est décisif dans l’impulsion de la démarche. Pour d’autres, la crise sanitaire n’a pas permis de s’approprier la démarche. Pour ce qui relève de l’accès aux droits et de l’accompagnement des victimes de violences (violences intrafamiliales et harcèlement)  : un certain nombre d’actions sont réalisées en faveur des femmes, par exemple des actions de sensibilisation et d’accueil pour les victimes de violence. Des actions en faveur de la lutte contre le sexisme ou encore de la promotion des femmes dans le sport sont également mises en œuvre. D’autre part, des partenariats associatifs sont construits localement et nationalement pour renforcer l’accueil des femmes et leur accompagnement.
 
 <!-- p. 293 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 293 -->
 
 En matière éducative  : le programme de réussite éducative (PRE) repose sur l’approche globale des difficultés rencontrées par les enfants repérés dans le cadre scolaire par une équipe pluridisciplinaire de soutien. La construction de parcours individualisés d’accompagnement social et éducatif pour les enfants (2 à 16 ans), avec leur famille, vise à surmonter ou atténuer les obstacles sociaux, familiaux, psychologiques ou sanitaires qui s’opposent à la réussite scolaire et éducative des jeunes concernés. En 2024, des crédits d’un montant de 66,1 M€ ont été consacrés à ce programme.
 
@@ -8156,7 +7881,6 @@ Dans le champ de l’insertion sociale et professionnelle, le public féminin ac
 Dans le cadre du contrat d’objectifs et de performance (COP) 2022-2024, l’EPIDE s’était vu fixer une priorité : renforcer le recrutement de deux populations cibles, les jeunes issus des quartiers relevant de la politique de la ville, et les jeunes femmes. Le nouveau contrat d’objectifs et de performance (COP) 2025-2027, signé le 30 juin 2025, consolide ces priorités en fixant des objectifs cibles de recrutement de 40 % de volontaires issus des quartiers prioritaires de la politique de la ville et 35 % de volontaires féminines en 2027.
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Pour répondre à ces objectif, la stratégie de l’établissement repose sur plusieurs axes :
 
@@ -8185,7 +7909,6 @@ Enfin, en matière de politique associative et d’activité de loisirs, le prog
 <!-- /tableau -->
 
 <!-- p. 295 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 295 -->
 
 PRÉSENTATION DU PROGRAMME
 
@@ -8212,7 +7935,6 @@ Enfin l’accompagnement en matière de santé constituera un des dispositifs d�
 Par ailleurs l’évènement annuel du 16 mars (plus de 150 personnes présentes) a porté plus sur le thème égalité et mixité dans la sphère publique. La Première présidente, Amélie de Montchalin, a posé un cap clair : l’égalité ne doit plus être pensée comme un horizon lointain ou un principe abstrait, mais doit s’incarner dans les pratiques quotidiennes, les parcours professionnels et les modes de gouvernance.
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Afin d’assurer le renouvellement (et les audits afférents) du double label égalité-diversité, 57 000 € en AE ont été prévus.
 
@@ -8243,7 +7965,6 @@ En 2025 : L’année 2025 a été la première année de mise en œuvre des 33 m
 - l’élaboration d’une circulaire d’application pour accompagner les managers dans la déclinaison locale du protocole égalité ;
 
 <!-- p. 297 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 297 -->
 
 - la construction avec les parties prenantes d’un dispositif d’accompagnement des victimes et témoins de violences sexuelles et sexistes et de violences intra-familiales ;
 
@@ -8270,7 +7991,6 @@ Enfin, 2026 est également l’année de changement de prestataire pour assurer 
 2027 verra enfin la finalisation de la mise en œuvre du deuxième protocole d’accord relatif à l’égalité professionnelle entre les femmes et les hommes de la juridiction administrative.
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P843 – Radio France
 
@@ -8293,7 +8013,6 @@ Ces obligations sont complétées sur le champ règlementaire par certaines disp
 A travers ces différentes obligations, Radio France concourt à la mise en œuvre du Plan interministériel pour l’égalité entre les femmes et les hommes « Toutes et tous égaux » 2023-2027. Il n’est toutefois pas possible d’isoler au sein de la dotation globale allouée par l’État à l’entreprise les moyens spécifiquement dédiés à des actions concourant aux axes du Plan.
 
 <!-- p. 299 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 299 -->
 
 #### 1. Combattre les violences faites aux femmes, protéger les victimes et prévenir la récidive
 
@@ -8318,7 +8037,6 @@ Radio France participe aux réflexions de l’Association française des orchest
 En 2027, Radio France continuera de mettre en œuvre des actions concourant à construire la culture de l’égalité entre les sexes conformément aux obligations qui lui incombent.
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P844 – France Médias Monde
 
@@ -8341,7 +8059,6 @@ FMM inscrit ses actions en faveur de la promotion de l’égalité entre les fem
 #### Promouvoir les droits des femmes à l’international
 
 <!-- p. 301 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 301 -->
 
 FMM mène une politique éditoriale active afin que ses antennes, essentiellement destinées aux publics internationaux, contribuent à promouvoir les droits des femmes dans le monde.
 
@@ -8368,7 +8085,6 @@ En 2027, FMM continuera de mettre en œuvre des actions concourant à promouvoir
 # AXE 6 : Agir contre la pauvreté et l'exclusion sociale
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Présentation
 
@@ -8385,7 +8101,6 @@ Parmi les publics les plus vulnérables, les femmes en situation de handicap son
 Les femmes âgées sont davantage touchées par la précarité, plus victimes de violences et de comportements sexistes. Elles touchent une pension de retraite inférieure en moyenne à 39,6 % à celle des hommes, en raison, notamment pour les anciennes générations, d’une participation inférieure au marché du travail et de carrières moins favorables. Avec une espérance de vie plus élevée que celle des hommes, les femmes sont davantage concernées par la perte d’autonomie ou l’isolement.
 
 <!-- p. 305 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 305 -->
 
 Ainsi, de nombreux travaux et études ont montré que les femmes et les hommes en situation de précarité sont confrontés à des obstacles et contraintes spécifiques à leur genre, et ne disposent pas des mêmes possibilités d’amélioration de leur condition. Les inégalités entre les femmes et les hommes sont largement issues de représentations sexuées, de normes sociales et d’une spécialisation des rôles, en particulier dans le partage des tâches domestiques et familiales, qui est une source majeure de ces inégalités. La répartition sexuée des tâches au sein du couple, l’organisation des services publics ou les organisations de travail font essentiellement peser sur les femmes l’articulation des différents temps de vie. Elles exposent fortement les femmes au temps partiel contraint et à la précarité, dans la vie professionnelle comme à la retraite, en particulier lorsqu’elles ne vivent pas en couple.
 
@@ -8410,7 +8125,6 @@ Pour assurer son déploiement, le Pacte mobilise l’ensemble de la société : 
 De nombreuses mesures ont été mises en place, notamment avec le soutien de la Branche famille de la Sécurité sociale, au travers de prestations aménagées pour prendre en compte la spécificité de la monoparentalité. Les prestations de solidarité (RSA et prime d’activité) destinées aux foyers les plus modestes sont favorables aux familles monoparentales. Les droits au RSA et à la prime d’activité s’apprécient sur la base de déclarations trimestrielles de ressources et sont calculés à partir d’un montant forfaitaire variant notamment selon la situation familiale et les ressources du foyer. Le RSA et la prime d’activité sont des prestations « familialisées », les enfants à charge au sein du foyer étant pris en compte pour la détermination de leur montant. La majoration s’élève à 50 % pour la première personne à charge (conjoint ou, pour une personne isolée, premier enfant à charge), puis 30 % pour les deux premiers enfants pour un couple ou pour le deuxième enfant pour une personne isolée, et 40 % pour chaque enfant supplémentaire.
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Par ailleurs, les bénéficiaires du RSA ou de la prime d’activité peuvent percevoir une majoration « parent isolé ». La durée de cette majoration est limitée dans le temps : elle est versée jusqu’aux trois ans de l’enfant le plus jeune ou pendant douze mois lorsque l’isolement survient après les trois ans de l’enfant le plus jeune.
 
@@ -8429,7 +8143,6 @@ Les prestations familiales légales sont aménagées pour prendre en compte la m
 - Le Pack nouveau départ en place depuis le 1er décembre 2023 dans 5 départements pilotes vise à lever les obstacles au départ des victimes de violences conjugales et de sécuriser leur parcours de sortie de ces violences, par l’organisation d’une prise en charge rapide et coordonnée, avec un accompagnement personnalisé à même de répondre à l’ensemble de leurs besoins (ouverture accélérée de droits sociaux, hébergement, logement, soutien psychologique, réinsertion sociale et professionnelle,etc.).
 
 <!-- p. 307 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 307 -->
 
 - L’aide universelle d’urgence aux victimes de violences conjugales (AUUVVC), est une prestation légale qui consiste à soutenir les victimes de violences conjugales. Cette aide peut prendre la forme, selon la situation financière et sociale de la victime et de la présence d’enfants à charge, d’une aide financière non remboursable (subvention) ou d’une aide financière remboursable (prêt sans intérêt). Il n’est pas nécessaire d’avoir un enfant à charge, cependant le nombre d’enfant a un impact sur le montant de l’aide. Est considéré comme enfant à charge au sens de l’AUUVVC l’enfant de moins 18 ans pour lequel le demandeur a l’autorité parentale ou de moins de 21 ans pour lequel le demandeur avait l’autorité parentale avant ses 18 ans, qu’il soit présent ou qu’il ait quitté le foyer (qu’il soit allocataire ou non).
 
@@ -8452,7 +8165,6 @@ La loi du 8 août 2016 relative au travail, à la modernisation du dialogue soci
 La santé menstruelle et l’accès à des protections périodiques constituent un sujet majeur d’égalité entre les femmes et les hommes. Selon une étude Opinion Way pour Règles élémentaires, en 2023, près de 4 millions de femmes âgées de 18 à 50 ans seraient concernées par la précarité menstruelle. 44 % des 18-24 ans rencontreraient des difficultés à se procurer des protections en quantité suffisantes et 330 000 jeunes n’ont régulièrement pas accès à des protections périodiques. Ces chiffres sont confortés par le dernier baromètre Hygiène et précarité IFOP et Dons solidaires d’avril 2025.
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Annexe au projet de loi de finances : Document de politique transversale -->
 
 En 2023, une enveloppe de 5,3 M€ a été dédiée à cet effet, pour atteindre des publics spécifiques et précaires, tels que les femmes détenues, les femmes en situation de précarité et les élèves du secondaire dans les quartiers prioritaires ou ruraux. Cette enveloppe a été portée à 7,9 M€ en 2025. Ces mesures figurent dans l’axe 3 du Pacte des solidarités (Lutter contre l’exclusion) avec la mise en œuvre d’un plan d’action « femmes précaires », pour accompagner 1,7 million de femmes et de jeunes femmes d’ici 2027. Elles sont également inscrites dans le Plan interministériel pour l’égalité entre les femmes et les hommes 2023-2027.
 
@@ -8467,7 +8179,6 @@ Le ministère chargé du Travail s’appuie sur les opérateurs du service publi
 L’année 2025 a été marquée par la poursuite, d’une part, des efforts de remobilisation et d’accompagnement des publics les plus éloignés du marché du travail, par le biais notamment du contrat d’engagement jeune (CEJ) et de l’insertion par l’activité économique (IAE), et, d’autre part, de la transformation de la politique de l’emploi des travailleurs handicapés. L’engagement du service public de l’emploi a été formalisé au sein de l’accord-cadre 2021-2024 sur l’égalité femmes-hommes entre l’État et France Travail, prolongé pour 2025. Dans le cadre du nouvel écosystème pour l’emploi dessiné par la loi pour le plein emploi de décembre 2023, cet accord-cadre est renouvelé en 2026 pour intégrer pleinement les enjeux d’égalité entre les femmes et les hommes à la réforme.
 
 <!-- p. 309 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 309 -->
 
 Concernant la levée des freins rencontrés par les jeunes parents pour la recherche et au retour à l’emploi, France Travail propose l’Aide à la Garde d’Enfants (AGE), qui permet, sous-condition de ressources, la prise en charge directe d’une partie des frais de garde engendrés par une reprise d’emploi ou une entrée en formation d’un demandeur d’emploi.
 
@@ -8478,7 +8189,6 @@ En matière de formation professionnelle, le ministère poursuit le déploiement
 Pour lutter contre les représentations limitantes qui peuvent freiner l’entrée sur le marché du travail des femmes, l’outil de la période de mise en situation en milieu professionnel (PMSMP) est également mobilisé, en faisant découvrir à des femmes des métiers dits « masculins » et en déconstruisant les stéréotypes genrés qui y sont attaché.
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Objectifs concourant à la politique transversale de cet axe
 
@@ -8538,7 +8248,6 @@ Un demandeur d’emploi peut être comptabilisé autant de fois qu’il est pré
 Biais : évolution du nb d’inscrits à FT car si la DEFM augmente fortement, plus de poids sera donné aux mois de fin d’année et inversement.
 
 <!-- p. 311 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 311 -->
 
 #### JUSTIFICATION DES CIBLES
 
@@ -8593,7 +8302,6 @@ Biais et limites :
 Un demandeur d’emploi peut être comptabilisé autant de fois qu’il sort de formations prises en compte
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### JUSTIFICATION DES CIBLES
 
@@ -8637,7 +8345,6 @@ Emploi :
 [^1]: [1] Les formations ayant pour objectif une insertion rapide sur le marché du travail. Certains « formacodes » sont exclus, car ils ne sont pas considérés comme permettant un accès direct à l’emploi à l’issue de la formation (notamment les formations de développement personnel, de remise à niveau, d’orientation, linguistiques ou de préparation au permis de conduire…).
 
 <!-- p. 313 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 313 -->
 
 Emploi durable :
 
@@ -8679,7 +8386,6 @@ Toutefois, il est à noter que la réduction du nombre de contrats et le recentr
 <!-- /tableau -->
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Précisions méthodologiques
 
@@ -8727,7 +8433,6 @@ Au regard des taux de présence en emploi dans les différents types de structur
 <!-- /tableau -->
 
 <!-- p. 315 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 315 -->
 
 Précisions méthodologiques
 
@@ -8768,7 +8473,6 @@ L’action du SMA se caractérise par deux démarches complémentaires concouran
 Taux d’insertion des volontaires stagiaires : Les taux d’insertion du SMA sont logiquement et directement corrélés à la conjoncture économique des territoires. Plusieurs études et analyses internes le démontrent (par exemple, la comparaison dans la durée entre l’indicateur du climat des affaires, édité par l’IEDOM, et le taux d’insertion du SMA révèle une corrélation évidente). Or la conjoncture économique et le marché de l’emploi des DROM et COM du Pacifique, quoique variables selon les territoires, affichent une tendance globale à la baisse depuis fin 2022, tendance particulièrement marquée en Nouvelle-Calédonie. Pour autant, le taux d’insertion des volontaires stagiaires reste stable entre 2024 et 2025, la performance 2025 affichant un résultat remarquable avec un taux d’insertion de 80 % malgré la conjoncture économique, la crise socio-politique en Nouvelle-Calédonie, le passage de Chido et la crise de l’eau à Mayotte, ou encore la crise de la vie chère aux Antilles.
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Annexe au projet de loi de finances : Document de politique transversale -->
 
 La multiplicité d’évènements ayant un impact sur l’économie des territoires ultramarins en 2024 et 2025 (passage des cyclones Chido sur Mayotte et Garance sur La Réunion, épidémie de Chikungunya à La Réunion, émeutes de 2024 en Nouvelle-Calédonie), ainsi qu’une conjoncture économique structurellement baissière depuis 3 ans, ne permettent pas d’envisager à court terme une hausse du niveau de performance d’insertion. Maintenir malgré la conjoncture économique et le durcissement du marché de l’emploi, un taux d’insertion à 80 % est plus réaliste et constitue déjà une performance sans équivalent. Taux d’insertion des volontaires féminines du SMA :
 
@@ -8804,7 +8508,6 @@ L’insertion professionnelle à laquelle l’indicateur fait référence est un
 Compte tenu du calendrier de restitution de l’indicateur annuel N (février N+1), les données d’insertion sont calculées pour les bénéficiaires ayant terminé leur formation entre le 1er juillet N-1 et le 30 juin N – permettant ainsi d’avoir des données sur 12 mois avec le recul de 6 mois nécessaire. Sont comptabilisés dans le public « Jeunes », les bénéficiaires de 16 à 25 ans inclus au moment de l’entrée dans la formation.
 
 <!-- p. 317 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 317 -->
 
 L’insertion professionnelle des femmes est calculée pour l’ensemble des bénéficiaires féminines, de 16 à 25 ans inclus.
 
@@ -8841,7 +8544,6 @@ Mode de calcul :
 Numérateur : « nombre de sortants occupant un emploi salarié six mois après leur sortie d’études » d’une dernière année d’un cycle de formation professionnelle de niveau CAP à bac+2, dispensée dans un OFA.
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Dénominateur : nombre de sortants d’une dernière année d’un cycle de formation professionnelle de niveau CAP à bac+2, dispensée dans un OFA.
 
@@ -8878,7 +8580,6 @@ Des travaux sont également en cours pour élargir ces indicateurs à l’enseig
 <!-- /tableau -->
 
 <!-- p. 319 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 319 -->
 
 Précisions méthodologiques
 
@@ -8919,7 +8620,6 @@ Le sous-indicateur 2.2.2, inférieur au premier par construction nous renseigne 
 Au regard des premières années de mise en œuvre de la prestation, les objectifs fixés pour chaque sous-indicateur se veulent ambitieux sans être irréalistes. Pour le premier, il est fixé à 92,5 % en 2024 et 2025. La prime d’activité étant versée dès le premier euro d’activité, une part non négligeable de bénéficiaires pourrait n’avoir travaillé que quelques heures au cours du trimestre de référence et ne pas prétendre à la bonification individuelle. La cible était fixée à 39,0 % pour les conjoints de personnes déjà bénéficiaires de la bonification pour 2024 : cet indicateur traduisait l’objectif d’accroissement de la bi-activité qui augmente les chances de sortir du dispositif pour dépassement de ressources. La reprise économique observée en 2022 et début 2023 expliquait la prévision à la hausse de cette cible. Néanmoins, compte-tenu de la situation atone de l’économie française fin 2023, cet indicateur n’a pas autant progressé qu’attendu. Les cibles pour 2025 des sous-indicateurs sont donc maintenues à leur niveau 2024 tout en conservant une progression de ceux-ci à horizon 2027. Le sous-indicateur 2.2.3 (Part des femmes bénéficiaires de la prime d’activité qui ouvre droit à une bonification), se veut également ambitieux puisqu’il cible 78,5 % de femmes bénéficiaires de la prime d’activité ouvrant droit à une bonification en 2024. Cet objectif s’inscrit en effet dans le cadre plus large des politiques menées en faveur de l’égalité professionnelle entre les femmes et les hommes et s’inscrit dans la volonté politique de favoriser le maintien dans l’emploi des femmes.
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Programmes concourant à la politique transversale de cet axe
 
@@ -8950,7 +8650,6 @@ Depuis quelques années, le chômage touche proportionnellement autant les femme
 Les femmes rencontrent des freins spécifiques face à l’emploi, notamment la garde d’enfant qui repose le plus souvent sur les femmes, et à plus forte raison pour les familles monoparentales. Ainsi, elles sont beaucoup plus fréquemment sans emploi ou à temps partiel pour des raisons liées aux enfants. Cette situation est parfois contrainte, surtout chez les mères employées ou ouvrières, pour des raisons financières ou en raison de l’absence de solution d’accueil.
 
 <!-- p. 321 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 321 -->
 
 Le ministère s’appuie sur les opérateurs du service public de l’emploi et notamment l’opérateur France Travail pour développer des actions en faveur de l’emploi des femmes et de la levée des freins périphériques, en complémentarité d’une action volontariste pour la mixité des métiers. Il s’agit, en effet, à la fois d’un objectif nécessaire à la diminution des inégalités de rémunération, en partie causée par la concentration des femmes dans les secteurs les moins rémunérateurs, et un impératif économique pour faire face aux conséquences négatives de la ségrégation professionnelle genrée. Les enquêtes « Besoins en main-d’œuvre », publiées chaque année par France Travail, témoignent ainsi que les secteurs les moins mixtes sont les secteurs où les employeurs expriment le plus de difficultés dans leur projet de recrutement.
 
@@ -8963,7 +8662,6 @@ France Travail déploie un ensemble d’actions en faveur de l’égalité via n
 Par ailleurs, France Travail a renforcé son action en matière de prévention et de lutte contre les violences faites aux femmes. À cette fin, plusieurs outils ont été déployés pour accompagner les agents dans le repérage, l’orientation et l’accompagnement des usagères victimes de violences. Ces ressources comprennent un kit opérationnel, un module de formation en ligne accessible sur l’Académie France Travail, ainsi que différents supports de sensibilisation et de communication (podcasts, articles, conférences). Par ailleurs, des violentomètres et des affiches de sensibilisation ont été diffusés dans l’ensemble des agences et des structures du réseau afin de mieux informer les usagères, de faciliter le repérage des situations de violences et d’orienter les victimes vers les dispositifs d’accompagnement adaptés. Concernant la levée des freins rencontrés par les jeunes parents pour la recherche et au retour à l’emploi, France Travail propose l’Aide à la Garde d’Enfants (AGE), qui permet, sous-condition de ressources, la prise en charge directe d’une partie des frais de garde engendrés par une reprise d’emploi ou une entrée en formation d’un demandeur d’emploi. En 2025, 16 300 aides ont été accordées (+36 % pour rapport à 2024) pour un montant total d’environ 7 millions d’euros, traduisant une montée en puissance continue depuis la rénovation et l’élargissement de l’ancienne Aide à la Garde d’Enfants pour les parents isolés (AGEPI) en 2024. En 2026, a été aussi mise en place une nouvelle interface de demande, plus simple et plus intuitive, qui permet de faciliter les démarches des demandeuses et demandeurs d’emploi et à leur offrir davantage d’autonomie dans le dépôt et le suivi de leur demande. Des ateliers d’information pour faire connaître cette Aide à la Garde d’enfants, ainsi que les dispositifs à destination des proches-aidants, ont été déployés en 2024-2025, notamment en partenariat avec les Centres d’Information sur les Droits des Femmes et des Familles (CIDFF). Selon une étude nationale sur la proche aidance réalisée par France
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Travail en octobre 2024, 13 % des demandeurs d’emploi se déclarent « proches aidants », parmi lesquels 59 % rencontrent des difficultés dans leur recherche d’emploi. Les conseillers FT repèrent les situations d’aidance (la question est posée dès le script d’inscription et peut être abordée dans les entretiens de suivi), donnent un premier niveau d’informations (notamment sur les aides financières existantes – AJPA, AJPP, AJAP, AEEH), appuient la valorisation des compétences acquises et orientent vers les associations spécialisées. Concernant l’insertion professionnelle des femmes, France Travail a développé des actions spécifiques (Dispositif Territorial d’Accompagnement -DTA-), co-financés par le FSE+ et prenant la forme d’un accompagnement intensif et personnalisé, d’une durée de 6 à 12 mois afin de répondre aux besoins des territoires et des publics. Ces dispositifs sont déclinés pour être centrés sur des publics fragilisés sur le marché du travail, par le biais d’actions positives, comme le DTA quartiers prioritaires de la Ville (9 056 personnes accompagnées en 2025 dont 4 232 femmes, soit 46,73 %), le DTA Séniors (4 026 personnes accompagnées en 2025, dont 2 224 femmes, soit 55,24 %) et le DTA Licenciés pour Inaptitude (868 personnes accompagnées en 2025 dont 534 femmes soit 61,52 %. Enfin, un DTA spécifique aux « femmes en difficulté d’insertion » est aussi en place avec 3 734 bénéficiaires en 2025.
 
@@ -8976,7 +8674,6 @@ Par ailleurs, l’outil de la période de mise en situation en milieu profession
 Un effort particulier est enfin mis sur la féminisation de l’entreprenariat avec 54,6 % de femmes (soit 47 347 demandeuses d’emploi) bénéficiaires en 2025 de la prestation Activ’Créa, dispositif d’accompagnement sur trois mois à la création et/ou à la reprise d’une entreprise. Sur cette thématique de l’entreprenariat des femmes, axe fort du plan interministériel à l’égalité entre les femmes et les hommes 2023-2027, France Travail a signé deux conventions en 2025 :
 
 <!-- p. 323 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 323 -->
 
 - Une convention avec Cap Créa, qui englobe des gros porteurs sur l’entrepreneuriat des femmes (Action’elles, Femmes des Territoires, Force Femmes, Fédération Les Premières) ;
 
@@ -8997,7 +8694,6 @@ Les DREETS sont, quant à elles, pleinement engagés pour financer des projets e
 La DGEFP et ses services déconcentrés veillent enfin à adopter une approche intégrée de l’égalité dans l’ensemble des appels à projets FSE+, en y incluant des clauses permettant d’évaluer les structures candidates au regard des mesures qu’elles mettent en œuvre pour garantir l’égalité et la non-discrimination.
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P103 – Accompagnement des mutations économiques et développement de l'emploi
 
@@ -9036,7 +8732,6 @@ La formation professionnelle des personnes en recherche d’emploi est un atout 
 Depuis 2017, conformément aux articles L. 5315-1 et L. 5315-2 du code du travail, l’Afpa (Agence nationale pour la formation professionnelle des adultes) contribue à l’égal accès des femmes et des hommes à la formation professionnelle, à la promotion de la mixité des métiers ainsi qu’au développement de nouveaux métiers et de nouvelles compétences en appui des politiques publiques de l’emploi, de la formation professionnelle et des transitions économiques, écologiques et sociales.
 
 <!-- p. 325 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 325 -->
 
 Dans cette perspective, l’Afpa conduit un travail d’ingénierie sensible au genre au travers des incubateurs de compétences afin de concevoir des certifications et des parcours de formation répondant aux besoins des métiers d’avenir. Une attention particulière est portée, dès leur conception, à l’ensemble de l’architecture du dispositif : conditions d’entrée en formation (prérequis strictement nécessaires au regard des compétences visées), modalités de sourcing (communication inclusive, diversification des canaux de recrutement…), organisation des plateaux techniques (équipements et outillages accessibles à différentes morphologies, aménagement des espaces favorisant l’inclusion, notamment grâce à des vestiaires et sanitaires adaptés), supports pédagogiques (illustrations et exemples représentatifs de la diversité des publics), modalités d’accompagnement tout au long de la formation afin de prendre en compte les besoins spécifiques et de prévenir toute forme de discrimination liée au genre, ainsi qu’à la représentation des métiers dans les actions de communication afin de lutter contre les stéréotypes. Cette approche vise à prévenir les mécanismes susceptibles de produire ou de renforcer des discriminations, à favoriser une représentation plus ouverte des métiers d’avenir et à sécuriser l’accès des femmes comme des hommes aux compétences émergentes.
 
@@ -9049,7 +8744,6 @@ L’Afpa a également poursuivi le déploiement des ateliers « C’est mon choi
 En 2025, 63 ateliers « C’est mon choix professionn’Elle » ont ainsi été organisés sur l’ensemble du territoire, au bénéfice de 384 femmes. Par ailleurs, une nouvelle offre d’accompagnement en cours de formation, financée par la DGEFP, est expérimentée en 2026. Elle vise à sécuriser les parcours des publics prioritaires, notamment des femmes confrontées à des freins sociaux, professionnels ou personnels susceptibles de fragiliser leur parcours de formation, en renforçant l’accompagnement individualisé afin de prévenir les ruptures et de favoriser l’accès à la qualification puis à l’emploi. Cette offre d’accompagnement est systématiquement proposée aux femmes intégrant des formations où elles sont très peu nombreuses, afin de sécuriser les parcours et prévenir d’éventuelles difficultés. Dans le cadre de ses missions d’appui et de conseil aux acteurs du Conseil en évolution professionnelle (CEP), la DGEFP a confié à l’Afpa la réalisation d’une étude nationale portant sur la prise en compte de la mixité entre les femmes et les hommes dans les pratiques d’orientation et d’accompagnement. Conduite auprès des opérateurs du
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Annexe au projet de loi de finances : Document de politique transversale -->
 
 CEP (France Travail, Cap emploi, Missions Locales, Apec, opérateurs régionaux du CEP et CIDFF), cette étude vise à analyser les pratiques professionnelles, à outiller les conseillers afin de lutter contre les stéréotypes de genre dans l’accompagnement des bénéficiaires et à valoriser les initiatives déjà déployées sur les territoires en faveur de la mixité professionnelle. Lancée en juin 2025, cette étude doit rendre ses conclusions à l’automne 2026.
 
@@ -9070,7 +8764,6 @@ Présenté en 2017, le PIC finance depuis des actions visant à développer les 
 Plusieurs projets ont été spécifiquement dédiés au retour à l’emploi des femmes et à la réduction des inégalités sur le marché de l’emploi. A titre d’exemple, l’appel à projet a financé le programme « Women In Digital », lancé par Social Builder, dispositif de retour vers l’emploi via une formation au numérique, exclusivement réservé aux femmes. Ce programme de formation en trois étapes, sans prérequis technique ou de diplôme doit permettre aux femmes de trouver rapidement un emploi stable dans le secteur du numérique. Le programme « Des Étoiles et des Femmes » a également bénéficié d’un soutien. Ce programme créé par l’association Festin permet de rendre accessible le CAP cuisine aux femmes issues des quartiers prioritaires, avec plus de 1 000 femmes accompagnées depuis 2015, un taux de réussite du CAP cuisine de 97 % et un retour à l’emploi de 70 % dans l’année suivant la formation.
 
 <!-- p. 327 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 327 -->
 
 En outre, le Plan d’investissement dans les compétences (PIC) permet le financement de la prestation de France Travail « Valoriser son image professionnelle » (VSI). Ce parcours de 2 à 3 semaines comprend des temps individuels et des séquences collectives vise à :
 
@@ -9095,7 +8788,6 @@ La loi du 5 septembre 2018 pour la liberté de choisir son avenir professionnel 
 La création d’entreprise est un levier puissant d’emploi et d’innovation. Pourtant, seulement un tiers des entreprises françaises sont dirigées par des femmes, qui souffrent de difficultés d’accès au crédit plus importantes que les hommes. Face à ce constat, le soutien à l’entreprenariat des femmes est un des axes forts du plan interministériel à l’égalité entre les femmes et les hommes 2023-2027.
 
 <!-- p. 328 -->
-<!-- entete-page: 328 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le Fonds de Cohésion Sociale (FCS) a notamment pour objectif de garantir des microcrédits professionnels et personnels accordés à des demandeurs d’emploi, créateurs et repreneurs d’entreprise en difficultés, pour permettre leur insertion sociale et professionnelle. Pour le Fonds de cohésion sociale, le bilan 2025 fait état de 50 % de dossiers bénéficiant à des femmes. Il s’agit de la traduction des efforts fournis à l’égard de l’accès aux crédits des femmes à travers la « garantie égalité femmes ». Ce dispositif permet de couvrir jusqu’à 80 % d’un emprunt bancaire.
 
@@ -9112,7 +8804,6 @@ En outre, la mobilisation et l’accompagnement des entreprises en faveur de l�
 Enfin, la DGEFP valorise, encourage et structure l’engagement des entreprises en faveur de la diversité et de la lutte contre toutes les formes de discrimination à travers le pilotage, avec la DGAFP, du Label Diversité. Créé par l’État en 2008 avec les partenaires sociaux et des experts de l’ANDRH, il vise à reconnaître et promouvoir les actions effectives des employeurs en matière de diversité dans le cadre de la gestion des ressources humaines (recrutement, intégration, gestion des carrières, prévention des violences et discriminations…) avec la réalisation d’audits approfondis tous les 2 ans. Le Label Diversité s’attache ainsi à prévenir les discriminations fondées sur un ou plusieurs des 26 critères de discrimination définis par la loi dont le sexe, l’identité de genre, la situation familiale ou la grossesse. En 2025, 9 nouvelles structures ont été labélisées et 11 ont vu leur labélisation renouvelée pour 4 ans, portant le nombre de structures labélisées à 107 organismes privés et publics, couvrant près d’1,4 millions d’actifs. En parallèle, la DGEFP est membre actif de la commission du Label Égalité Professionnelle entre les femmes et les hommes, piloté par le Service Droits des Femmes et Égalité femmes-hommes de la Direction Générale de la Cohésion Sociale (DGCS).
 
 <!-- p. 329 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 329 -->
 
 #### 6. Le repérage des publics les plus éloignés de l’emploi
 
@@ -9151,7 +8842,6 @@ L’analyse des situations à la sortie de parcours met en évidence des taux de
 <!-- /tableau -->
 
 <!-- p. 330 -->
-<!-- entete-page: 330 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -9174,7 +8864,6 @@ Ces crédits n’ont pas été reconduits en 2026 et 2027.
 S’agissant de l’égalité entre les femmes et les hommes, un des indicateurs du P157 porte sur l’accès des femmes, étant précisé que les travailleurs de sexe masculin restent majoritaires en matière d’accès au milieu protégé (62 % selon l’étude « le handicap en chiffre » DREES 2023). Les déséquilibres d’accès se réduisent progressivement, mais les évolutions à venir sont largement fonction des projets de vie professionnelle des populations en situation de handicap.
 
 <!-- p. 331 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 331 -->
 
 A cet égard, il est essentiel également que les femmes aient accès aux actions de formation destinées à favoriser leur montée en compétences pour ouvrir à une plus grande diversité de parcours professionnel, en milieu protégé ou sur le marché du travail. Un des axes stratégiques de la convention pluriannuelle conclue avec l’OPCO Santé (Opérateur de compétences du secteur privé de la santé) consiste à veiller et agir pour que les femmes en ESAT aient un accès aux actions de formation à égalité avec les travailleurs masculins.
 
@@ -9191,7 +8880,6 @@ Dans la continuité de la CNH de 2023, et en application de la loi « Pour le pl
 Afin de soutenir les personnes en situation de handicap, la loi du 16 août 2022 portant mesures d’urgence pour la protection du pouvoir d’achat a acté la déconjugalisation de l’allocation adulte handicapé (AAH) en excluant les ressources du conjoint de la base-ressource utilisée pour le calcul de son montant et en supprimant la majoration du plafond de ressources applicable aux couples. La disposition prévoit également un maintien du calcul conjugalisé de la prestation pour les bénéficiaires en couple perdants à la déconjugalisation, afin de ne pas les pénaliser. L’AAH de ces bénéficiaires est cependant déconjugalisée dès lors que ce mode de calcul ne les désavantage plus. La déconjugalisation a été mise en œuvre au 1er octobre 2023. Toute déconjugalisation est définitive et, pour les nouveaux entrants dans la prestation, l’AAH est nécessairement déconjugalisée. En octobre 2023, la déconjugalisation a bénéficié à 63 000 personnes : 22 000 entrants dans la prestation (qui n’auraient pas bénéficié de l’AAH sans la réforme) pour un montant moyen gagné d’environ 560 €, et 41 000 personnes déjà bénéficiaires de l’AAH, gagnantes du fait de la réforme, avec un gain moyen d’environ 320 €. A partir de micro-simulations, il est estimé par la CNAF que parmi les personnes gagnantes, environ 48 000 sont des femmes, qui représentent donc 76 % des personnes gagnantes. Le nombre d’entrées liées à la réforme est désormais négligeable : on estime ainsi qu’en fin de montée en charge, c’est-à-dire en 2026, la déconjugalisation aurait entraîné l’arrivée de 40 000 nouveaux bénéficiaires d’AAH en couple.
 
 <!-- p. 332 -->
-<!-- entete-page: 332 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le profil des bénéficiaires de l’AAH a évolué progressivement après sa déconjugalisation. Avant la réforme, le nombre de bénéficiaires de l’AAH augmentait déjà pour les hommes comme pour les femmes. Après la réforme, sa croissance est plus marquée, du fait de l’entrée de nouveaux bénéficiaires, et elle apparaît nettement plus marquée pour les femmes. En effet, avant réforme, 48 % des bénéficiaires de l’AAH étaient des femmes contre 50 % en décembre 2025. Ce résultat s’explique par le fait que les femmes en situation de handicap étaient plus fréquemment en couple que les hommes avec des personnes ayant des ressources ; du fait de la réforme, elles peuvent désormais percevoir de l’AAH.
 
@@ -9210,7 +8898,6 @@ Le profil des bénéficiaires de l’AAH a évolué progressivement après sa d�
 Le programme 304 « Inclusion sociale et protection des personnes » est le support des dépenses de l’État relatives à la lutte contre la pauvreté, ainsi que des dépenses concourant à l’inclusion sociale et la protection des personnes. Concernant l’égalité Femme-Homme, il intervient particulièrement sur des actions suivantes :
 
 <!-- p. 333 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 333 -->
 
 #### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
 
@@ -9243,7 +8930,6 @@ b. Fonds d’Innovation pour la Petite Enfance
 Dans la continuité de l’appel à manifestation d’intérêt (AMI) « Accueil pour tous » et sur la base d’un bilan positif a été lancé en 2023 le Fonds d’Innovation pour la Petite Enfance (FIPE), d’un montant annuel de 10 M€ pour 3 ans (2023-2025). Abondé à parité par l’État (sur le P304) et la branche famille, ce fonds a pour vocation d’amplifier la dynamique déjà engagée en faveur d’un accroissement et d’une diversification des modes d’accueil du jeune enfant, au bénéfice de l’ensemble des familles tout en portant une attention particulière à celles dont les besoins peuvent être plus spécifiques ou qui sont éloignées des dispositifs d’accès aux modes d’accueil formels. En outre, il s’inscrit dans la réforme de la politique d’accueil du jeune enfant, avec pour ambition de permettre d’accélérer la mise en œuvre du service public de la petite enfance en tout point du territoire national. Un bilan effectué des projets financés est en cours d’élaboration par les DDETS et disponible à la fin de l’année 2026.
 
 <!-- p. 334 -->
-<!-- entete-page: 334 Annexe au projet de loi de finances : Document de politique transversale -->
 
 c. Actions menées au titre de l’accompagnement des séparations
 
@@ -9278,7 +8964,6 @@ b. Action de protection des mineurs contre l’exposition à des contenus pornog
 Selon les derniers chiffres publiés en mai 2023 par l’Arcom, la part des mineurs fréquentant ces sites a considérablement augmenté en 5 ans, passant de 19 % en 2017 à 28 % en 2022. Environ 8 % des mineurs, soit 500 000 jeunes, consultent des sites pornographiques quotidiennement. Plus de la moitié des garçons de 12 à 13 ans se rendent sur des sites adultes et y passent en moyenne une heure chaque mois. Or, une exposition précoce et/ou une surexposition aux écrans à des contenus inappropriés peut avoir des effets néfastes.
 
 <!-- p. 335 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 335 -->
 
 Afin de mieux accompagner les parents, les enfants et les professionnels face à cette problématique, le gouvernement a lancé en 2021 le site jeprotegemonenfant.gouv.fr. Cette plateforme d’information et d’accompagnement vise à fournir des outils, des conseils et des ressources pratiques (y compris concernant les dispositifs de contrôle parental), pour mieux protéger les mineurs, d’une part contre la pornographie en ligne et, d’autre part, d’une surexposition aux écrans et/ou d’une exposition à des contenus inadaptés. Ce site fait aujourd’hui l’objet d’un projet de refonte afin de mieux répondre aux besoins des parents en vue d’un usage maîtrisé et protégé des outils numériques par leurs enfants.
 
@@ -9297,7 +8982,6 @@ L’axe 4 de la stratégie de lutte contre le système prostitutionnel et l’ex
 - Sensibiliser, communiquer, prévenir et repérer
 
 <!-- p. 336 -->
-<!-- entete-page: 336 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - Orienter, accompagner et prendre en charge les mineurs victimes
 
@@ -9328,7 +9012,6 @@ Le programme « Aide à l’accès au logement » se déploie sur deux axes :
 - Le second axe correspond à la politique de solidarité pour l’accès au logement décent, qui nécessite une mobilisation de tous les acteurs et une cohérence d’action. Outre les concours financiers qu’il apporte, l’État s’assure de l’efficacité de ses actions via notamment la réglementation sur les aides personnelles au logement (conditions d’octroi, barèmes).
 
 <!-- p. 337 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 337 -->
 
 Comme pour les années précédentes, il n’est pas possible de valoriser précisément le montant de crédits du P109 concourant à la politique de l’égalité entre les genres – les APL ne contenant pas de critères genrés. Les crédits budgétaires ouverts en loi de finances pour 2026 en faveur de l’action 1 du P109 (aides au logement) s’élèvent à 16 563 M€.
 
@@ -9355,7 +9038,6 @@ Enfin, plus de la moitié des familles monoparentales allocataires d’une aide 
 Le programme 138 « emploi Outre-mer », composé de quatre actions, vise à soutenir les entreprises ultramarines, à maintenir leur compétitivité et à renforcer l’insertion professionnelle des populations locales, au travers de plusieurs dispositifs.
 
 <!-- p. 338 -->
-<!-- entete-page: 338 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
 
@@ -9394,7 +9076,6 @@ D’un point de vue méthodologique, le SMA comptabilise chaque volontaire comme
 <!-- /tableau -->
 
 <!-- p. 339 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 339 -->
 
 Taux d’insertion des volontaires féminines 79,10 % 73,7 % 83,5 % 77 % 70,29 %* 72,25
 
@@ -9429,7 +9110,6 @@ Le programme 123 « conditions de vie Outre-mer » de la mission Outre-mer mobil
 L’action n° 2 « Aménagement du territoire » du programme 123 se rapporte principalement aux contrats de convergence et de transformation (CCT), prévus par la loi n° 2017-256 du 28 février 2017 de programmation relative à l’égalité réelle Outre-mer, au contrat de développement et transformation (CDT) en Polynésie Française et au contrat de développement (CDEV) de la Nouvelle-Calédonie. L’intégralité des contrats pour la période 2024-2027 ont été signés en 2024. Ces contrats présentent l’ensemble des engagements financiers conclus entre les collectivités locales signataires et l’État sur plusieurs volets thématiques. Ils ont pour objectif de réduire les écarts de développement persistants avec l’Hexagone.
 
 <!-- p. 340 -->
-<!-- entete-page: 340 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Dans ce cadre contractuel entre l’État et les collectivités territoriales ultramarines, certains projets interviennent dans le champ de la politique d’égalité femmes-hommes.
 
@@ -9452,7 +9132,6 @@ A ce titre, en 2025, l’action 4 du programme 123 a financé plusieurs associat
 - Les associations « Amazones » pour un accompagnement des femmes atteintes de cancer, pour un total de 19 600 € (10 000 € pour Amazones Paris pour un projet d’accueil de femmes atteintes de cancer en évacuation sanitaire dans l’Hexagone et 9 600 € pour la Fédération Amazones pour l’aide à la structuration de la fédération) ;
 
 <!-- p. 341 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 341 -->
 
 - Le mouvement français pour le planning familial (MFPF), en matière de santé sexuelle, de lutte contre les violences faites aux femmes, d’appui au secteur associatif (formation de conseillères conjugales et familiales, de femmes-relais, rôle de conseil, échanges avec les associations de l’Hexagone, etc.). En 2025, une subvention de 70 000 € a été versée au MFPF ;
 
@@ -9465,7 +9144,6 @@ De plus, l’année 2025 marque la deuxième année de la convention pluriannuel
 # AXE 7 : Promouvoir les droits des femmes à l’international
 
 <!-- p. 344 -->
-<!-- entete-page: 344 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Présentation
 
@@ -9486,7 +9164,6 @@ Au sein du MEAE, cette ambition s’accompagne d’une politique active en faveu
 La stratégie internationale pour une diplomatie féministe (2025-2030) renforce le dialogue bilatéral de la France sur l’égalité de genre et les droits des femmes et des filles. Les postes diplomatiques, Ambassadeurs et Ambassadrices, sont encouragés à intégrer ces enjeux dans leur plan d’action et à l’ordre du jour de leurs échanges politiques, leurs projets de coopération et leurs partenariats avec les autorités nationales, les organisations internationales et la société civile. Une attention particulière est portée à la promotion des droits et santé sexuels et reproductifs, à la lutte contre les violences fondées sur le genre (promotion de la Convention d’Istanbul), et le soutien aux organisations féministes (Fonds de soutien aux organisations féministes).
 
 <!-- p. 345 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 345 -->
 
 La montée en compétences des agents constitue également un axe important. Le MOOC « Genre et développement », lancé en 2022 par le MEAE, l’AFD et Expertise France, a déjà rassemblé près de 6 000 participants, tandis que l’Académie diplomatique propose plusieurs formations sur l’égalité, la diplomatie féministe et les violences sexistes et sexuelles.
 
@@ -9511,7 +9188,6 @@ La France a soutenu l’élaboration de la recommandation générale 40 du Comit
 Elle mène des démarches pour l’universalisation de la Convention d’Istanbul, instrument juridique international le plus abouti pour mettre fin aux violences faites aux femmes. Ces démarches ont mené à des adhésions récentes : la Moldavie, le Royaume-Uni, l’Ukraine (2022) et l’UE (2023). A. Structuration de réseaux et de coopérations stratégiques
 
 <!-- p. 346 -->
-<!-- entete-page: 346 Annexe au projet de loi de finances : Document de politique transversale -->
 
 La France est membre du Groupe des politiques étrangères féministes (Feminist Foreign policy plus, FFP+) et en tenait la co-présidence avec la Colombie en 2025.
 
@@ -9534,7 +9210,6 @@ La France soutient plusieurs priorités majeures de sa diplomatie féministe :
 - Lutte contre les violences sexuelles et fondées sur le genre : le financement du Fonds mondial pour les survivantes et survivants de violences sexuelles liées aux conflits (Global Survivors Fund, GSF), fonds multilatéral de premier plan dans le soutien aux survivants de violences sexuelles dans les théâtres de crises, co-fondé lors de la présidence française du G7 en 2019 par les prix Nobel de la Paix Mme Nadia Murad et Dr. Denis Mukwege. La France a apporté un soutien financier de 19,2 M€ pour la période 2019-2026, dont 5 M€ via le CDCS pour les projets en Ukraine, se positionnant comme premier contributeur cumulé. La France a également versé en 2023, ainsi qu’en 2024, une contribution volontaire de 140 000 € au Fonds de soutien aux victimes de la CPI.
 
 <!-- p. 347 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 347 -->
 
 - Autonomisation économique des femmes : plusieurs pays du G7, dont la France, s’étaient engagés à contribuer à l’initiative AFAWA (Affirmative Finance Action for Women in Africa) portée par la Banque africaine de développement (BAD) qui a pour but de favoriser l’accès des femmes entrepreneures aux financements sur le continent africain.
 
@@ -9555,14 +9230,12 @@ Les plans d’action des ambassades doivent désormais comporter systématiqueme
 Une formation en ligne sur les VSS a été rendue obligatoire pour tous les agents du ministère en 2024, à travers le plan en faveur de l’égalité professionnelle entre les femmes et les hommes, qui conditionne l’examen de leur affectation à l’étranger.
 
 <!-- p. 348 -->
-<!-- entete-page: 348 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Enfin, une convention de partenariat a été signée par la Secrétaire générale du ministère avec l’association JamaisSansElles pour promouvoir la parité, ou, du moins, la mixité des invitées et invités, des participantes et participants aux réunions, intervenantes et intervenants dans les événements organisés en poste et en centrale. Cette convention s’applique à l’ensemble du réseau pour lutter contre toute forme de sexisme.
 
 [^1]: [1] Il est à noter qu’il n’existe pas de définition universellement partagée de la diplomatie féministe, chaque État étant libre d’établir ses propres définitions et priorités.
 
 <!-- p. 349 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 349 -->
 
 ## Objectifs concourant à la politique transversale de cet axe
 
@@ -9599,7 +9272,6 @@ Le périmètre concerné par cet indicateur est restreint aux universités.
 Le maintien de la tendance est souhaité pour 2025 et une analyse plus fine pourra permettre d’analyser ces données en fonction des domaines d’études choisis par les étudiantes étrangères en mobilité en France, afin d’assurer une représentation égalitaire au sein d’un plus grand nombre de filières.
 
 <!-- p. 350 -->
-<!-- entete-page: 350 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### OBJECTIF DPT-74 Augmenter la part des crédits bilatéraux ayant un marqueur "genre"
 
@@ -9652,7 +9324,6 @@ P209.
 La part des crédits bilatéraux ayant pour objectif principal ou significatif l’égalité de genre (CAD2 et CAD1 selon le marqueur de l’OCDE) a connu une forte progression en 2024 à la faveur d’un travail approfondi visant l’intégration systématique du genre dans les financements, sur tous les financiers à la main du ministère et des opérateurs de l’APD, et de nouveaux engagements financiers bilatéraux dans le cadre du Fonds de soutien aux organisations féministes (FSOF), renouvelé en 2023 pour 5 ans et qui a mobilisé cette année-là 59 M€ au total. La part de crédits en faveur de l’égalité entre les femmes et les hommes atteinte en 2024 devrait se maintenir.
 
 <!-- p. 351 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 351 -->
 
 ### OBJECTIF DPT-76 Augmenter la part des femmes dans les formations et stages financés par la DCSD
 
@@ -9675,7 +9346,6 @@ La part des crédits bilatéraux ayant pour objectif principal ou significatif l
 Dans le cadre de la mise en œuvre du 3e plan national d’action femmes paix et sécurité 2021-2025, la DCSD s’est dotée d’un indicateur mesurant la part de femmes bénéficiant d’un de ses financements pour suivre une formation ou un stage. Est attendue une hausse progressive de ce taux à partir d’un point plutôt bas du fait de la faible représentation des femmes au sein des structures de défense et de sécurité de nombreux États. La cible 2024 prévoit une légère baisse des effectifs féminins. La DCSD constate cependant une réaction positive des États partenaires à ses incitations à présenter la candidature de femmes. La tendance observée depuis 2022 devrait donc se poursuivre en 2025.
 
 <!-- p. 352 -->
-<!-- entete-page: 352 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Programmes concourant à la politique transversale de cet axe
 
@@ -9718,7 +9388,6 @@ Le programme 209 « Solidarité à l’égard des pays en développement » part
 <!-- /tableau -->
 
 <!-- p. 353 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 353 -->
 
 #### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE D’ÉGALITÉ
 
@@ -9743,7 +9412,6 @@ ACTIONS SUR LESQUELLES LES CRÉDITS SONT IMPUTES
 Afin de mesurer la traduction des engagements politiques et des orientations stratégiques en matière d’égalité femmes-hommes, le marqueur genre développé par le Comité d’aide au développement (CAD) de l’OCDE est un indicateur politique qui permet d’évaluer l’affectation des ressources des bailleurs de fonds visant à promouvoir l’égalité de genre. Le marqueur genre permet de noter les programmes d’aide publique au développement selon un système de notation à trois valeurs portées par le CAD de l’OCDE : aveugle à l’objectif (marqueur 0) ; objectif significatif (marqueur 1), objectif principal (marqueur 2). Seuls les projets/programmes marqués « objectif significatif » ou « objectif principal » (marqueurs 1 ou 2 respectivement) sont comptabilisés par le CAD au titre de l’aide publique au développement contribuant à l’égalité de genre. Le rapport annexé à la loi du 4 août 2021 de programmation relative au développement solidaire et à la lutte contre les inégalités mondiales fixe l’objectif suivant : « en 2025, 75 % des volumes annuels d’engagements de l’aide publique au développement bilatérale programmable française aient l’égalité entre les femmes et les hommes pour objectif principal ou significatif et 20 % pour objectif principal ».
 
 <!-- p. 354 -->
-<!-- entete-page: 354 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le rapport annexé à la loi du 4 août 2021 de programmation relative au développement solidaire et à la lutte contre les inégalités mondiales fixe l’objectif suivant : « en 2025, 75 % des volumes annuels d’engagements de l’aide publique au développement bilatérale programmable française aient l’égalité entre les femmes et les hommes pour objectif principal ou significatif et 20 % pour objectif.
 
@@ -9766,7 +9434,6 @@ FNUAP : conseiller en partenariats stratégiques sur les droits et la santé sex
 Banque Mondiale : expert technique sénior spécialiste de l’égalité de genre dans le domaine de l’éducation, au siège à Washington Haut-Commissariat aux Réfugiés : administrateur principal chargé de la protection (âge, genre et diversité) à la Division de la protection internationale (DIP) du Haut-Commissariat aux réfugiés des Nations Unies (HCR), à Genève.
 
 <!-- p. 355 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 355 -->
 
 #### 3. Les projets financés via l’AFD sur le P209 (392,4 M€ en AE et 540 M€ en CP en 2025)
 
@@ -9789,7 +9456,6 @@ En 2025, l’AFD a mobilisé 40,8 M€ de subventions pour la mise en œuvre de 
 Par ailleurs, à travers les Fonds Équipe France et les projets du Centre de crise et de soutien (CDCS), le MEAE a mobilisé 13,7 M€ en faveur du FSOF. En 2025, deux appels à projets thématiques ont été lancés sur le canal 1 du FSOF en faveur de (i) les violences basées sur le genre facilitées par la technologie et (ii) les droits et la santé sexuels et reproductifs des jeunes et adolescentes.
 
 <!-- p. 356 -->
-<!-- entete-page: 356 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le projet « Féministes En Action » a également bénéficié d’un financement additionnel (top-up) permettant la poursuite du programme.
 
@@ -9816,7 +9482,6 @@ En 2025, ce sont 15 nouveaux projets CAD1 et CAD2 qui ont été financés (86,5 
 En 2025, plus de 150 organisations locales féministes étaient financées par l’AFD dans les pays de crise et de conflits (Ukraine, Liban, Palestine, Tchad, Bénin, Cameroun, RDC…) L’effondrement des moyens en subventions allouées à l’AFD en 2025 et en 2026 menace directement la capacité de l’AFD à maintenir son soutien à ces partenaires qui sont en première ligne, contribuant à accroître les risques de violences basées sur le genre dans les zones de crise et de conflits, et le long des parcours migratoires.
 
 <!-- p. 357 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 357 -->
 
 #### 4. L’aide humanitaire bilatérale
 
@@ -9855,7 +9520,6 @@ Au total, 184 projets ont été financés en 2025 pour un montant de 199.6 M€.
 Cette part importante de projets ayant un impact positif sur l’égalité de genre s’inscrit pleinement dans la Stratégie Humanitaire de la République française (SHRF) 2023-2027 dont l’un des objectifs est d’atteindre d’ici 2027 au moins 85 % des financements humanitaires intégrant les enjeux liés à l’égalité de genre et les droits des femmes et des filles. Le léger recul entre 2023 – année qui avait été marquée par une augmentation significative de cette priorité dans les projets financés par rapport aux années antérieure- et 2025 est lié en particulier à la baisse globale des ressources consacrées à la solidarité internationale qui conduit les ONG à recentrer leurs activités sur de l’aide d’urgence (nutrition, santé, eau). Dans le cadre de sa réponse d’urgence consistant à de l’envoi d’aide en nature pour répondre aux besoins immédiats des populations, le CDCS s’est doté en 2026, via un nouveau marché public, d’une capacité d’acheter, de prépositionner et d’envoyer des kits de dignités. Ces kits au standards UNFPA sont composés de marchandises d’hygiène et de protection pour les femmes et les filles. Le CDCS a continué de renforcer son action dans la lutte contre les violences sexuelles dans le cadre des projets humanitaires ou de stabilisation qu’il soutient, articulés autour de trois priorités thématiques (la lutte contre les violences faites aux femmes, l’accès aux services sociaux et l’autonomisation économique des femmes, la promotion du rôle des femmes dans la résolution des conflits et la sortie de crise). Le CDCS s’attache en outre à financer des projets soutenant des organisations féministes, valorisés dans le cadre du Fonds de soutien aux organisations féministes (FSOF), notamment au Yémen, en Afghanistan, au Soudan ou encore en Ukraine. Ainsi, les conventions de subvention de projets ont été modifiées avec l’ajout d’un article dédié à la lutte contre le harcèlement et les abus sexuels (article 9.2) qui dispose que : « L’organisation s’engage à se doter de tous les moyens nécessaires pour lutter avec fermeté contre l’exploitation, les abus et le harcèlement sexuels. Elle s’engage à mettre en œuvre des mécanismes de prévention, de suivi et de réaction efficaces. L’organisation informera du contenu du présent article les partenaires locaux qui mettent en œuvre les activités directement auprès des bénéficiaires ». Cette disposition contractuelle est spécifiquement vérifiée lors des audits de projets. Dans la même ligne, un dispositif d’alerte et de remontée d’informations vers le CDCS a été mis en place. Il vise à permettre à toute personne pouvant avoir connaissance de faits illégaux, y compris viol, harcèlement sexuel, agression sexuelle, d’alerter le CDCS dans les plus brefs délais. L’objectif est de considérer chacun comme étant un potentiel lanceur d’alerte dans le processus de démarrage, de mise en œuvre et de clôture d’un projet qui serait financé par le CDCS.
 
 <!-- p. 358 -->
-<!-- entete-page: 358 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Lorsqu’un projet est porté par un nouveau partenaire, la cellule audit du CDCS établit systématiquement une cartographie des risques de l’organisation en lui demandant de fournir des documents relatifs à ses procédures internes. Cette cartographie comprend un volet sur les procédures de lutte contre le harcèlement sexuel.
 
@@ -9872,7 +9536,6 @@ Par ailleurs, le CDCS contribue à l’élaboration du quatrième plan national 
 - L’Initiative française pour la sécurité alimentaire et la nutrition (IFSAN), anciennement Aide alimentaire programmée (AAP) est le principal dispositif de la France visant à lutter conte l’insécurité alimentaire et la malnutrition, à travers des projets d’urgence et de soutien à la résilience des populations.
 
 <!-- p. 359 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 359 -->
 
 - L’égalité de genre figure parmi les trois objectifs prioritaires de l’instrument aux côtés de l’alimentation scolaire et de la lutte contre la malnutrition. Dans ce cadre, les projets de l’IFSAN intègrent le marqueur genre de l’OCDE. Est demandé explicitement aux partenaires de l’IFSAN en période d’instruction à ce que l’ensemble des projets fasse de l’égalité de genre un objectif important (CAD1) ou significatif (CAD2)
 
@@ -9903,7 +9566,6 @@ Ces projets ont eu des thématiques variées comme :
 \4. Diplomatie féministe : soutien aux initiatives de diplomatie féministe, lutte contre les violences de genre. Renforcement des capacités des femmes dans divers secteurs. 5. Santé et bien-être : projets de santé reproductive, lutte contre le cancer, soutien aux femmes vulnérables. 6. Sport et loisirs : tournois sportifs féminins, activités sportives inclusives.
 
 <!-- p. 360 -->
-<!-- entete-page: 360 Annexe au projet de loi de finances : Document de politique transversale -->
 
 \7. Médias et communication : soutien aux festivals de cinéma, débats publics, podcasts sur les droits des femmes.
 
@@ -9930,7 +9592,6 @@ A travers sa contribution, la France apporte son soutien aux femmes et aux fille
 Cette coopération permet à la France de renforcer sa relation avec des partenaires prioritaires (Jordanie - élaboration du plan d’action Femmes, paix et sécurité), de renforcer les synergies et les capacités des officiers militaires féminins francophones (Maroc – cours pour les femmes en uniforme), de lutter contre les violences fondées sur le genre dans les contextes de crise (Birmanie - assistance aux victimes de violences) et d’encourager le relèvement de la population des pays en crise (Ukraine – renforcement des capacités dans le domaine numérique, soutien à l’autonomisation économique de plus de 1100 Ukrainiennes dans le domaine de l’entreprenariat en ligne).
 
 <!-- p. 361 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 361 -->
 
 - FNUAP (1,3 M€ en 2025 et 2,2 M€ en 2026) L’action du FNUAP est centrée sur la mise en œuvre des droits et santé sexuels et reproductifs et le suivi des évolutions démographiques, y compris dans les situations de crise et de conflit. Le Fonds dispose d’une capacité opérationnelle importante en pouvant intervenir dans plus de 150 pays.
 
@@ -9951,7 +9612,6 @@ Depuis sa création, la France a apporté à GSF un soutien financier à hauteur
 Les 2 M€ additionnels en 2026 (1 M€ par la Mission de la diplomatie féministe et de l’éducation, 1 M€ par le Centre de crise et de soutien) qui finance notamment les activités du fonds en Ukraine, qui se distingue par ses résultats significatifs et est désormais reconnu comme un projet de référence pour GSF et les partenaires de terrain. En 2025, en Ukraine, une indemnisation provisoire urgente a été fournie au bénéfice de 734 survivants et plus de 600 demandes d’indemnisation provisoire d’urgence supplémentaires. En 2025, le Fonds a pu offrir des mesures de réparation temporaires à 3 986 survivantes en seulement un an (et a appuyé environ 18,760 membres de familles des survivantes), un nombre presque équivalent à celui des 4 327 personnes aidées au cours des quatre années précédentes.
 
 <!-- p. 362 -->
-<!-- entete-page: 362 Annexe au projet de loi de finances : Document de politique transversale -->
 
 La portée stratégique, opérationnelle et géographique continue d’illustrer l’envergure des projets, lui permettant de se positionner progressivement comme un acteur de premier plan.
 
@@ -9976,7 +9636,6 @@ Le Directeur Général de la mondialisation (DGM) est le responsable du programm
 Le champ sectoriel et géographique de la Stratégie internationale de la France pour une diplomatie féministe comprend l’ensemble du réseau diplomatique et les opérateurs du ministère qui sont pleinement intégrés au dispositif. L’AFD, en tant qu’opérateur pivot en charge de la mise en œuvre de la politique française de développement et de solidarité internationale joue naturellement un rôle central pour mobiliser l’aide publique au développement de la France en matière de promotion et de défense de l’égalité de genre. C’est notamment par l’AFD que transitent les subventions aux ONG (don-ONG).
 
 <!-- p. 363 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 363 -->
 
 ### PROGRAMME P105 – Action de la France en Europe et dans le monde
 
@@ -10015,7 +9674,6 @@ A l’instar de l’année précédente, marquée par une intensification des ac
 En effet, grâce au soutien de la sous-direction des parcours de la DRH du ministère, l’obligation faite aux agents de suivre une formation de lutte contre les violences sexistes et sexuelles sur la plateforme MENTOR, avant tout changement d’affectation depuis janvier 2025, a été pérennisée cette année. De même, les actions de formation relatives à l’égalité professionnelle entre les femmes et les hommes figurent parmi les formations obligatoires dans le cadre du parcours de titularisation des lauréats de concours. Elles sont également au programme du cycle des contractuels du ministère.
 
 <!-- p. 364 -->
-<!-- entete-page: 364 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Par ailleurs, un travail particulier a également été mené en lien avec la délégation aux familles, afin de pouvoir mieux informer et soutenir les conjoints, conjointes et/ou partenaires d’agents ou agentes dans leur recherche d’emploi. A ce titre, l’ADC finance des bourses qualifiantes pour ce public. Reconduite en 2026, ces actions en faveur des conjoints/partenaires d’agents ont vocation à être renouvelées chaque année.
 
@@ -10054,7 +9712,6 @@ Le Haut fonctionnaire à l’égalité des droits et à la diversité, Ambassade
 - Mobilisation des services le 25 novembre 2025 pour une photo autour de la Ministre déléguée à la Francophonie, des Partenariats internationaux et des Français de l’étranger sur le parvis du site de Convention à Paris ;
 
 <!-- p. 365 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 365 -->
 
 - Organisation de sensibilisations à la lutte contre les violences sexistes et sexuelles avec la Cellule Tolérance Zéro fin 2025 et début 2026 ;
 
@@ -10087,7 +9744,6 @@ En liaison avec la chargée de mission auprès du Haut fonctionnaire à l’éga
 En 2026, la CTZ a été dotée de 1500 € en frais de mission et de 100 € en frais de représentation. Ces crédits lui ont notamment permis d’effectuer une mission à Berlin pour prendre contact avec la cellule équivalente au sein de l’Auswaertiges Amt.
 
 <!-- p. 366 -->
-<!-- entete-page: 366 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### Task Force égalité professionnelle, diversité et inclusion
 
@@ -10120,7 +9776,6 @@ En 2025-2026, les actions principales à retenir sont les suivantes :
 Le programme 185 « Diplomatie culturelle et d’influence », placé sous la responsabilité de la Direction générale de la mondialisation (DGM) au sein du MEAE, porte les crédits consacrés à la politique culturelle, linguistique, universitaire, scientifique et d’attractivité de la France à l’international. Il s’appuie sur le réseau de coopération et d’action culturelle dont les services de coopération et d’action culturelle des ambassades (SCAC), les établissements à autonomie financière (EAF) que sont les Instituts français (IF) et les Instituts français de recherche à l’étranger (IFRE) et les alliances françaises (AF). Il s’appuie également sur 3 opérateurs : l’Agence pour l’enseignement du français à l’étranger (AEFE), l’Institut français et Campus France.
 
 <!-- p. 367 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 367 -->
 
 Les crédits du P185 sont imputés depuis 2026 dans 4 actions différentes : 8) Appui au réseau culturel et de coopération ; 9) Mobilité étudiante ; 10) Opérateurs ; 11) Crédits centraux.
 
@@ -10162,7 +9817,6 @@ Plus concrètement, cela se traduit par des actions en interne visant à promouv
 De même Campus France s’est engagé sur la thématique de l’égalité femmes-hommes par la promotion des femmes au statut de cadres et par la promotion de femmes aux postes de manager au sein de son institution. En outre, dans l’objectif de faciliter la conciliation entre vie professionnelle et vie familiale pour les femmes enceintes, un avenant à l’accord d’entreprise du 15 octobre 2013, relatif à la durée et à l’aménagement du temps de travail, a été signé dès
 
 <!-- p. 368 -->
-<!-- entete-page: 368 Annexe au projet de loi de finances : Document de politique transversale -->
 
 2016 avec des dispositions particulièrement favorables. A partir du quatrième mois de grossesse, les salariées peuvent bénéficier d’une réduction horaire journalière d’une heure sans perte de salaire. L’accord d’entreprise permet également aux femmes reprenant après un congé maternité de ne travailler qu’à mi-temps les deux premières semaines, rémunérées à 100 %.
 
@@ -10177,7 +9831,6 @@ Le COP 2026-2028 est en cours d’élaboration. Ce nouveau COP intégrera les ob
 Le rapport du Haut Conseil à l’Égalité entre les femmes et les hommes remis le 18 novembre 2020 au ministre de l’Europe et des affaires étrangères ainsi qu’à la ministre déléguée chargée de l’égalité entre les femmes et les hommes, recommande de poursuivre et d’amplifier la diplomatie féministe de la France dans toutes ses dimensions notamment l’éducation. Si les étudiantes représentent 54 % des étudiants internationaux en France, cette moyenne masque des divergences selon les zones géographiques. Elles ne représentent que 43 % des étudiants en provenance d’Afrique subsaharienne. Leur représentation diminue également en fonction du niveau d’études : elles composent 56 % des étudiants étrangers au niveau Licence, 53 % au niveau Master et 43 % au niveau Doctorat. Quant aux domaines d’études, alors que les étudiantes représentent les 2/3 des étudiants internationaux dans les écoles d’art, ce pourcentage est encore de 33 % seulement pour les écoles d’ingénieurs, dans le cadre de l’effort de rééquilibrage en cours. Dans le cadre de ses missions de promotion et de communication, Campus France accompagnera les postes, notamment à travers les formations des responsables d’espaces Campus France, pour intégrer une communication spécifique en direction des femmes dans les actions de promotion. Cette communication s’inscrira en cohérence avec la sélection des boursiers opérée par le MEAE qui donnera des recommandations aux postes pour féminiser les jurys et commissions de bourses et échanges d’expertise. Le MEAE mettra en œuvre ces recommandations dans ses propres jurys (programmes centraux), en lien avec le MESRE.
 
 <!-- p. 369 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 369 -->
 
 ### PROGRAMME P151 – Français à l'étranger et affaires consulaires
 
@@ -10196,7 +9849,6 @@ La lutte contre les violences faites aux femmes françaises à l’étranger est
 Chacun des cas de violences faites aux femmes signalées à ce ministère, en France comme à l’étranger, fait donc l’objet d’un suivi sur mesure de la part de ses services. 210 agents consulaires référents « lutte contre les VFF » ont d’ailleurs été désignés dans 123 postes consulaires. Ils ont reçu des formations spécifiques conçues par le MEAE avec le soutien de la MIPROF. Des rapatriements avec avance de frais par l’État peuvent être organisés si la victime ou ses proches en France ne peuvent assumer financièrement son retour. En 2025, ce sont 8 femmes, accompagnées de leurs enfants dans trois des cas, qui ont été prises en charge financièrement pour leur retour en France.
 
 <!-- p. 370 -->
-<!-- entete-page: 370 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P110 – Aide économique et financière au développement
 
@@ -10227,7 +9879,6 @@ Le programme 110, dont les crédits s’élèvent dans le projet de loi de finan
 Le programme finance un nombre important d’opérations visant l’égalité femmes-hommes dans les économies en développement. La très grande majorité des institutions et programmes qu’il soutient intègrent cet objectif dans leurs orientations stratégiques. En particulier, le groupe Banque mondiale, les principales banques régionales de développement et, au niveau national, l’Agence française de développement sont dotés de stratégies « genre ». Ils s’efforcent d’une part d’intégrer de manière transversale une dimension égalité femmes-hommes dans la majorité de leurs interventions et, d’autre part, ils conduisent des projets ciblant spécifiquement l’égalité femmes-hommes, notamment en Afrique.
 
 <!-- p. 371 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 371 -->
 
 Les montants de crédits retracés dans le tableau ci-dessus correspondent pour l’essentiel (cf. note méthodologique) à la part des interventions financées par le programme ayant un « objectif genre » « principal » ou « significatif » selon les statistiques d’APD de l’OCDE ou, pour les bonifications de prêts de l’AFD aux États étrangers, selon le marqueur genre issu du système de notation interne de l’AFD. Ces données sont à considérer avec précaution, étant tributaires de la déclaration à l’OCDE par les organismes bénéficiaires des financements du programme de l’objectif genre de leurs actions. L’inclusion de ce « marqueur genre » dans les statistiques reste aujourd’hui inégale selon les organisations. De plus, les contributions de base aux organisations multilatérales sont exclues du champ d’application du marqueur genre, l’OCDE considérant que l’intention du donateur ne peut être clairement établie pour ces activités. Cette règle de comptabilisation concerne notamment l’ensemble des activités rapportées liées à l’AID, au FAD et au Fonds asiatique de développement (FAsD), qui sont les principales organisations en montant, ce qui réduit drastiquement la part de l’APD identifiée comme concourant à l’égalité femmes-hommes.
 
@@ -10252,7 +9903,6 @@ Note méthodologique : Pour les autres contributions multilatérales (AID, Group
 La part des bonifications des prêts de l’AFD aux États étrangers contribuant au genre a, quant à elle, été calculée sur la base de la proportion des prêts bonifiés de l’AFD en 2024 ayant un marqueur genre principal ou significatif (83 %) selon le système de notation interne à l’AFD. L’attribution du marqueur repose la notation du dispositif interne d’Analyse et Avis Développement Durable de l’AFD, qui évalue chaque projet sur une échelle de -2 à +3 à partir de critères détaillés propres à chaque dimension (accès aux droits, autonomisation économique, lutte contre les discriminations, etc.). Cette notation est ensuite retranscrite selon la nomenclature du système de marquage de l’OCDE : les projets notés +2 sont classés en marqueur « significatif », ceux notés +3 en marqueur « principal ». Ce coefficient a connu une forte augmentation entre 2023 (59 %) et 2024 (83 %).
 
 <!-- p. 372 -->
-<!-- entete-page: 372 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Un coefficient de 100 % est appliqué automatiquement aux activités liées à l’inclusion financière des femmes.
 
@@ -10289,7 +9939,6 @@ Le programme budgétaire 384, mis en place à compter de l’année 2025 s’est
 [^1]: [1] Le marqueur genre est une variable facultative de la déclaration transmise annuellement par les organismes multilatéraux à l’OCDE. De plus, les contributions de base aux organisations multilatérales sont exclues du champ d’application du marqueur genre, l’OCDE considérant que l’intention du donateur ne peut être clairement établie pour ces activités. Ainsi, ce champ n’a pas été renseigné pour les projets du FAD, du FAsD ainsi qu’une partie des projets de l’AID. Attention, un marqueur non renseigné pour un projet ne signifie pas qu’il ne vise pas l’objectif d’égalité femmes hommes, cela indique seulement que la portée du projet n’a pas été évaluée dans cette thématique.
 
 <!-- p. 373 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 373 -->
 
 #### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE D’ÉGALITÉ
 
@@ -10324,7 +9973,6 @@ Le PME aide les pays partenaires à renforcer leurs systèmes éducatifs, à aug
 Le PME met aussi l’accent sur la scolarisation des filles. Plus de la moitié de la contribution de la France a été utilisée intégralement pour soutenir des activités liées à l’égalité de genre. Dans le cadre du cycle actuel (2021-2025) la France est le troisième plus gros bailleur du PME avec une contribution annoncée de 333 M€. En 2025, 8,8 M€ ont été versés via le P384. Le reliquat non versé de l’engagement contractuel du cycle précédent représente 66,6 M€ et a été honoré en mai 2026 depuis le P384. Pour le cycle 2026-2030, la France prévoit de se réengager à hauteur de 60 M€.
 
 <!-- p. 374 -->
-<!-- entete-page: 374 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - FNUAP supplies – 18 M€ en 2026 pour honorer le dernier versement dû du cycle 2021-2025 Le Partenariat Supplies, programme phare du FNUAP depuis 2007 en matière de santé sexuelle et reproductive, est devenu après le démantèlement d’USAID en 2025 le premier fournisseur mondial de contraceptifs modernes. Il opère dans 54 pays partenaires en tant que plateforme d’achats et mécanisme de co-financement (matching fund), mais également via des opérations de renforcement des systèmes de santé nationaux visant à améliorer les chaînes d’approvisionnement en produits contraceptifs et d’hygiène menstruelle, la planification, les capacités de gestion, et l’intégration des services de santé reproductive dans les systèmes publics. La France s’est engagée à soutenir le programme à hauteur de 90 M€ de 2021 à 2025. En 2025, le programme Supplies aura permis d’éviter 10 millions de grossesses non désirées, 3 millions d’avortements non sécurisés et permis une économie de 754 M$ en coûts directs de soins de santé.
 
@@ -10353,7 +10001,6 @@ En raison des contraintes budgétaires, les engagements en faveur du FSOF sont r
 - Le canal 2 – Guichet Initiatives OSC : 1,8 M€ sur le P209
 
 <!-- p. 375 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 375 -->
 
 - Le canal 3 – Outils MEAE : 6,25 M€ (sur le P209), dont 1,5 M€ sur l’enveloppe Droits et Santé Sexuels et Reproductifs des crédits centraux de la Direction Affaires globales (P384). En 2027, sous réserve des validations en cours, un montant de 5 M€ est programmé pour le FSOF sur le P384.
 
@@ -10384,7 +10031,6 @@ Le pôle ministériel mène une politique active en matière d’égalité profe
 Cette politique découle des réglementations en vigueur et des grandes politiques gouvernementales en la matière. Au niveau de notre département ministériel, un plan d’action triennal a été publié début 2026 sur l’égalité professionnelle entre les femmes et les hommes.
 
 <!-- p. 376 -->
-<!-- entete-page: 376 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le plan d’action précédent se trouve consolidé, et de nouvelles actions sont mises en place, notamment sur la santé des femmes (par exemple sensibilisation et facilitation de l’accès au télétravail pour les femmes souffrant de pathologies menstruelles invalidantes), la parentalité, les violences intrafamiliales, l’évaluation de l’égalité chez les encadrants, la mise en place de parcours de formation, etc.
 
@@ -10405,7 +10051,6 @@ Le budget prévisionnel détaillé est en annexe, pour un coût estimé total de
 ETPT estimés : 1 ETPT A (organisation au niveau national) +2 ETPT A dans les services déconcentrés ou non (organisation, + parfois formation par formateur interne), soit 3 ETPT A (278 275 €). Coûts prévisionnels formation :
 
 <!-- p. 377 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 377 -->
 
 - Le parcours OSER ! Pour augmenter la présence de femmes dans l’encadrement au sein de notre ministère, le programme OSER ! va être à nouveau proposé en 2027 à une dixième promotion, la 9e se terminant au printemps 2027. Chaque promotion réunit une vingtaine de femmes qui souhaitent avancer dans leur carrière et se voient proposer une réflexion collective à partir de rencontres avec des femmes inspirantes. Coût estimé : (prestataire externe + divers repas ou location de salle) :18 100 € TTC.
 
@@ -10414,7 +10059,6 @@ ETPT estimés (traitement des candidatures, organisation, participant, coach int
 Une réflexion est en cours pour parer le sentiment d’exclusion des hommes cadres, et contribuer à la prévention contre le masculinisme. Cette action pourrait aboutir en 2027 avec le lancement d’un parcours test pour les hommes cadres. Le coût en ETPT pourrait être proche de celui de OSER !, avec plus de prototypage : 20 000 € TTC et 0,15 ETPT A+ (16 782 €).
 
 <!-- p. 378 -->
-<!-- entete-page: 378 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - La labellisation égalité-diversité AFNOR
 
@@ -10449,7 +10093,6 @@ Depuis septembre 2023, le point focal « négociatrice genre et climat » pour l
 En 2026, dans un contexte marqué par un recul mondial des droits des femmes et de l’égalité de genre, le pôle ministériel a continué de porter une voix ambitieuse et progressiste afin d’assurer une mise en œuvre effective du nouveau Plan d’action Genre et préserver les acquis obtenus dans les négociations climatiques.
 
 <!-- p. 379 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 379 -->
 
 En matière de biodiversité, la France dispose également d’un Point Focal National Genre et Biodiversité depuis la création de ce rôle par la Convention pour la Diversité Biologique (CDB) en 2023. La France avait fortement œuvré, en préparation (notamment sous présidence française du Conseil de l’Union européenne au premier semestre 2022) et à l’occasion de la COP 15 de la CDB en décembre 2022, en faveur de la création de ce rôle. À cette même COP, elle a par ailleurs défendu une révision ambitieuse du plan d’action sur le genre de la CDB, et l’adoption d’une cible dédiée à la représentation et la participation pleines, équitables, inclusives et effectives des femmes dans la prise de décision sur la biodiversité dans le Cadre mondial pour la biodiversité de Kunming-Montréal (cible 23). Le ministère s’est donc fortement impliqué dans l’élaboration d’objectifs et d’actions visant à intégrer pleinement les enjeux de genre aux négociations sur la biodiversité.
 
@@ -10472,7 +10115,6 @@ Dans le cadre des COP de la CCNUCC, de la CDB ou de la CNULCD, la France porte e
 La direction de l’action européenne et internationale (DAEI) travaille également en concertation avec les partenaires externes, notamment les établissements publics sous tutelle des ministères, et ses partenaires Cités Unies France et la Fédération nationale des agences d’urbanisme (FNAU), qui assure le portage du secrétariat technique du Partenariat Français pour la Ville et les Territoires (PFVT), pour le montage d’événements sur l’égalité entre les femmes et les hommes lors de manifestations multilatérales et d’actions de promotion des savoir-faire français.
 
 <!-- p. 380 -->
-<!-- entete-page: 380 Annexe au projet de loi de finances : Document de politique transversale -->
 
 La DAEI veille en outre à ce que la question de l’égalité entre les femmes et les hommes soit impérativement prise en compte aux côtés des critères environnementaux et économiques, dans l’attribution des aides projets relevant de la direction générale du Trésor : Fonds d’Études et d’aide au secteur privé (FASEP), prêts du Trésor. Ce critère est en effet dorénavant explicitement intégré dans la grille d’évaluation des appels à projets. Il permet ainsi de conditionner l’aide financière à l’intégration des femmes dans le montage et la mise en œuvre des projets, ainsi qu’à l’organisation d’ateliers ou de formations spécifiques.
 

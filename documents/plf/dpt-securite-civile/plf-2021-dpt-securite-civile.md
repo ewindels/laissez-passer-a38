@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -74,7 +73,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: LA POLITIQUE TRANSVERSALE -->
 
 # Sécurité civile
 
@@ -83,7 +81,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## SÉCURITÉ CIVILE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Sécurité civile DPT LA POLITIQUE TRANSVERSALE PLF 2021 -->
 
 ## LISTE DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -102,7 +99,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Sécurité civile DPT 9 -->
 
 # PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE
 
@@ -125,7 +121,6 @@ L’action de l’État en matière de prévention des risques est portée, au s
 Un opérateur de l’État (Météo-France) et plusieurs autres ministères apportent aussi un concours important à la politique inter-services et interministérielle de sécurité civile.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Sécurité civile DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2021 -->
 
 L’établissement public Météo-France (programme 159 « Expertise, information géographique et météorologie ») assure les attributions de l’État en matière de sécurité météorologique des personnes et des biens, il est ainsi au centre du dispositif d’alerte en matière de risques d’origine météorologique. Les services du ministère compétents en matière d’écologie (programme 181 « Prévention des risques », programme 205 « Sécurité et affaires maritimes ») tiennent un rôle central dans la prévention des risques naturels et technologiques. Il en est de même du ministère chargé de la santé – pour les urgences sanitaires (programme 204 « Prévention, sécurité sanitaire et offre de soins ») et du ministère chargé de l’agriculture (programme 149 « Forêt ») pour la lutte précoce contre les feux de forêts.
 
@@ -146,7 +141,6 @@ Dans ce schéma, désormais, la direction des sapeurs-pompiers intègre mieux l�
 Enfin, il incombe à la DGSCGC d’armer le centre interministériel de crise (CIC) de Beauvau, lorsque son activation est décidée par le Premier Ministre. Il en est de même à compter du 1er septembre 2020 pour la cellule interministérielle d’information du public et d’aide aux victimes (C2IPAV) également localisée sur le site de Beauvau.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Sécurité civile DPT 11 -->
 
 ## RÉCAPITULATION DES AXES, SOUS-AXES ET OBJECTIFS DE PERFORMANCE
 
@@ -175,7 +169,6 @@ OBJECTIF DPT-1169 : Améliorer la sécurité maritime
 OBJECTIF DPT-102 : Optimiser la neutralisation des engins explosifs
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Sécurité civile DPT LA PRÉVENTION DES RISQUES PLF 2021 -->
 
 # AXE 1 : LA PRÉVENTION DES RISQUES
 
@@ -200,7 +193,6 @@ Depuis septembre 2015, l'ensemble des acteurs de la sécurité civile ont accès
 Ce nouveau produit renseigne sur la probabilité de survenue de situations pouvant conduire à une mise en vigilance orange ou rouge, ce qui permet de mieux anticiper les situations à risques.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2021 LA PRÉVENTION DES RISQUES Sécurité civile DPT 13 -->
 
 ## INDICATEUR P159-582-14816
 
@@ -248,7 +240,6 @@ Pour être utile, le dispositif de vigilance doit permettre d’anticiper les é
 L’objectif pour 2023 est de faire progresser le taux d’événements détectés avec une anticipation supérieure à 3 heures, délai nécessaire pour mobiliser efficacement les moyens de la sécurité civile.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Sécurité civile DPT LA PRÉVENTION DES RISQUES PLF 2021 -->
 
 ## Sous-indicateur 582-14816.2
 
@@ -289,7 +280,6 @@ La notion de « sécurité industrielle » est directement corrélée aux risq
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2021 LA PRÉVENTION DES RISQUES Sécurité civile DPT 15 -->
 
 Précisions méthodologiques
 
@@ -328,7 +318,6 @@ Dans le cadre des orientations stratégiques de l’inspection des installations
 Si les catastrophes naturelles sont rarement évitables, il existe des moyens d’en atténuer les effets. La politique de prévention des risques naturels repose sur les composantes majeures suivantes : connaissance des aléas et des risques, prévision et surveillance, information du public, prise en compte du risque dans l’aménagement notamment par l’intermédiaire des plans de prévention des risques naturels, soutien aux travaux de réduction de la vulnérabilité, contrôle des ouvrages, préparation à la gestion de crise et retour d’expérience. Tous ces axes de travail concourent à un même et seul objectif : la réduction de la vulnérabilité.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Sécurité civile DPT LA PRÉVENTION DES RISQUES PLF 2021 -->
 
 L’accent est notamment mis sur la poursuite de l’élaboration des plans de prévention des risques naturels (PPRN) là où ils sont prioritaires, en particulier sur le littoral et les grandes agglomérations exposées à des risques élevés. Ces procédures passent par le renforcement de la concertation avec la population et l’association des collectivités territoriales pour la mise en œuvre de stratégies locales de prévention partagées, conformément aux orientations fixées par la circulaire du 3 juillet 2007 relative à la consultation des acteurs, la concertation avec la population et l’association des collectivités territoriales dans les PPRN.
 
@@ -349,7 +338,6 @@ L’indicateur 10622-2814 permet de suivre la progression des orientations en m
 La tempête Xynthia a créé une prise de conscience de la dangerosité des submersions marines et entraîné une accélération en matière de prévention des risques.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2021 LA PRÉVENTION DES RISQUES Sécurité civile DPT 17 -->
 
 Le plan national submersions rapides symbolise cette nouvelle politique. De la protection des habitations, à la sécurité des barrages et des digues en passant par l’amélioration des systèmes d’alertes et de vigilance, ce plan décline de manière concrète les actions de l’État pour assurer la sécurité des personnes dans les zones exposées aux phénomènes brutaux de submersions rapides. Il incite aussi les collectivités territoriales compétentes en matière d’urbanisme et souvent maître d’œuvre à se mobiliser. Il vise enfin, en lien avec le ministère de l’intérieur, à renforcer la culture du risque.
 
@@ -390,7 +378,6 @@ En outre, l’instruction du gouvernement du 6 février 2019 relative aux thème
 Aussi, l’augmentation du nombre de contentieux entraînant des annulations des PPRN approuvés ainsi que l’allongement des délais de concertation avec les collectivités territoriales, justifie une évolution annuelle de l’ordre d’un point de l’indicateur jusqu’en 2023.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Sécurité civile DPT LA PRÉVENTION DES RISQUES PLF 2021 -->
 
 ## INDICATEUR P181-10622-2814
 
@@ -437,7 +424,6 @@ La sûreté nucléaire s’attache à prévenir les accidents et à en minimiser
 L’ASN propose au gouvernement la réglementation qui encadre les activités nucléaires civiles et en précise les modalités d’application. Elle autorise et inspecte les installations et les activités nucléaires. Elle veille tout particulièrement à ce que ses décisions soient proportionnées aux enjeux et conduites dans des délais maîtrisés, et qu’elles favorisent le développement d’une culture de sûreté nucléaire et de radioprotection chez tous les acteurs concernés.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2021 LA PRÉVENTION DES RISQUES Sécurité civile DPT 19 -->
 
 Le principe fondamental de la sûreté nucléaire et de la radioprotection est celui de la responsabilité de celui qui entreprend une activité nucléaire ou exploite une installation. Dans ses décisions et ses actions, l’ASN veille au respect de ce principe. En conséquence, la contribution directe de l’ASN à l’évolution des indicateurs quantitatifs de sûreté nucléaire et de radioprotection est rarement dissociable de celle des exploitants.
 
@@ -483,7 +469,6 @@ L’indicateur de suivi des délais de signature des décisions de l’ASN recou
 En 2019, l’ASN a conduit 1 642 instructions, dont 92 % ont respecté les délais réglementaires. Une part importante de ces demandes est instruite en vertu du code de la santé publique (85 %) et concerne le nucléaire de proximité, médical ou industriel.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Sécurité civile DPT LA PRÉVENTION DES RISQUES PLF 2021 -->
 
 Dans le domaine du nucléaire de proximité, plusieurs arrêtés et décisions de l’ASN appelés par les décrets de transposition de la directive n° 2013/59/Euratom du Conseil du 5 décembre 2013 fixant les normes de base relatives à la protection sanitaire contre les dangers résultant de l'exposition aux rayonnements ionisants ont été publiés en 2019. Ils introduisent des modifications des régimes administratifs des activités industrielles, médicales et de recherche, dont la création d'un nouveau régime d'enregistrement.
 
@@ -514,7 +499,6 @@ Au cours des trois prochaines années, l'ASN sera confrontée à des enjeux qui 
 - Les 4emes visites décennales des réacteurs électronucléaires viennent de commencer et demandent un investissement conséquent de l’ASN, en particulier de la part de ses agents en divisions.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2021 LA GESTION DES RISQUES ET DES CRISES DE SÉCURITÉ CIVILE Sécurité civile DPT 21 -->
 
 # AXE 2 : LA GESTION DES RISQUES ET DES CRISES DE SÉCURITÉ CIVILE
 
@@ -557,7 +541,6 @@ Dans le cadre des PPI, les préfectures organisent des exercices réguliers de s
 Des visites de la commission de sécurité sont périodiquement organisées dans les ERP et les IGH pour s’assurer de leur conformité aux normes de sécurité préventive contre les risques d’incendie et de panique (sur la base de l'article GE 4 de l'arrêté du 25 juin 1980 modifié relatif au règlement de sécurité contre les risques d'incendie et de panique dans les ERP et à l’article GH 4 de l’arrêté du 30 décembre 2011 portant règlement de sécurité pour la construction des IGH et leur protection contre les risques d'incendie et de panique). La périodicité des visites varie en fonction de la catégorie et du type d’établissement. À l’issue de la visite, la commission émet un avis favorable, quasi systématiquement assorti de prescriptions, ou, si les conditions d’exploitation de l’établissement constituent un risque pour le public, un avis défavorable. Lorsque l’avis est défavorable, la mise en conformité de l’établissement peut être prescrite sous délais. Dans cette hypothèse, il n'est pas prononcé d’arrêté de fermeture. À l’issue des délais impartis, une nouvelle visite de la commission est organisée. Si elle constate que tous les travaux nécessaires à la mise en conformité de l’établissement ont été réalisés, l’avis défavorable est levé. Dans le cas contraire, le maire ou le préfet peut prendre un arrêté de fermeture. La prévention des risques est évaluée par le suivi du «  taux de respect de la périodicité des visites de contrôle obligatoires par la commission de sécurité des ERP et des IGH ».
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Sécurité civile DPT LA GESTION DES RISQUES ET DES CRISES DE SÉCURITÉ CIVILE PLF 2021 -->
 
 ## INDICATEUR P354-41-12585
 
@@ -600,7 +583,6 @@ Au regard de la relative stabilité du résultat de cet indicateur ces dernière
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2021 LA GESTION DES RISQUES ET DES CRISES DE SÉCURITÉ CIVILE Sécurité civile DPT 23 -->
 
 Précisions méthodologiques
 
@@ -643,7 +625,6 @@ Cet objectif répond à l’action 11 « Préparation et gestion des crises »
 La surface de terrain brûlé est fonction de l’intensité de l’aléa climatique pendant la « saison feux ». L’indicateur 1.1 permet, d’une part, d’apprécier l’efficacité globale des mesures mises en œuvre pour assurer la maîtrise des feux de forêt et en limiter la propagation, et d’autre part, de rendre compte de l’efficacité de l’organisation de la collaboration entre l’État et les SDIS dans le domaine des feux de forêt. L’exploitation de cet indicateur est délicate, compte tenu du caractère très variable de l’aléa.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Sécurité civile DPT LA GESTION DES RISQUES ET DES CRISES DE SÉCURITÉ CIVILE PLF 2021 -->
 
 Celle-ci n’est pertinente que sur une durée de plusieurs années afin de consolider les tendances. Il comprend les deux sous-indicateurs suivants :
 
@@ -705,7 +686,6 @@ S'agissant de la prévision 2021 et de la cible, elles sont maintenues à 96% po
 L’action en faveur de l’amélioration de la sécurité maritime conduite dans le cadre du programme « Affaires maritimes » s’inscrit dans l’effort de protection de la population qui caractérise la politique interministérielle de sécurité civile.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2021 LA GESTION DES RISQUES ET DES CRISES DE SÉCURITÉ CIVILE Sécurité civile DPT 25 -->
 
 Cette action s’appuie notamment sur l’activité des centres régionaux opérationnels de surveillance et de sauvetage (CROSS) de métropole et d’outre-mer. Dans le domaine du sauvetage en mer, la société nationale de sauvetage en mer (SNSM), qui est une association, joue un rôle important.
 
@@ -754,7 +734,6 @@ La cible est maintenue à un niveau égal ou supérieur à 98 %, mais n’a pas
 Les dépenses du P161 relatives à cet objectif sont portées par l’action 12. Elles concernent la collecte et la neutralisation des engins explosifs par les démineurs de la sécurité civile. Le personnel du groupement d’intervention du déminage (GID) assure une disponibilité permanente pour les missions de protection de la population et de lutte antiterroriste.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Sécurité civile DPT LA GESTION DES RISQUES ET DES CRISES DE SÉCURITÉ CIVILE PLF 2021 -->
 
 À ce titre, il assume deux activités principales :
 
@@ -801,7 +780,6 @@ Mais la destruction est surtout fonction de la disponibilité des sites de destr
 Pour cause de crise sanitaire, les opérations de destruction ont été limitées jusqu'en avril 2020. Une forte campagne de destruction a commencé en mai permettant la destruction nette (destruction-collecte) de 50 tonnes de munitions explosives sur les mois de mai et de juin, pour une évolution totale de -4,11% du stock total de munitions anciennes sur le premier semestre. Les opérations de collecte augmentant traditionnellement au second semestre et les possibilités de destruction diminuant, le stock global devrait demeurer stable sur le reste de l'année. La prévision 2021 revient à hauteur de celle prévue initialement pour 2020 sous réserve que la crise sanitaire actuelle ne se prolonge pas au-delà de 2020.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2021 LA GESTION DES RISQUES ET DES CRISES DE SÉCURITÉ CIVILE Sécurité civile DPT 27 -->
 
 ## INDICATEUR P161-11332-12609
 
@@ -849,7 +827,6 @@ Sur le premier semestre, les résultats sont globalement conformes aux objectifs
 S'agissant de 2021, un retour aux prévisions initiales 2020 est anticipé hors prolongation possible de la crise sanitaire actuelle.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Sécurité civile DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 # PRÉSENTATION DES CRÉDITS PAR PROGRAMME
 
@@ -888,10 +865,8 @@ S'agissant de 2021, un retour aux prévisions initiales 2020 est anticipé hors 
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Sécurité civile DPT 29 -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Sécurité civile DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 ## PRÉSENTATION DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -921,7 +896,6 @@ Parmi les six actions du programme, l’action 1 « Coordination de la sécuri
 Il est rappelé que depuis 2020, les moyens de fonctionnement courant (à l'exception des dépenses immobilières) sont isolés au sein de l'action 5 du programme.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Sécurité civile DPT 31 -->
 
 Selon les échelons territoriaux, la sécurité civile relève de la responsabilité :
 
@@ -958,7 +932,6 @@ La composition de l’EMIZ a vocation à être interministérielle (article 16 
 Au sein de l’EMIZ, un centre opérationnel zonal assure de manière permanente une veille de l’activité des départements et assure la liaison avec le niveau central, en l’occurrence le centre opérationnel de gestion interministérielle des crises (COGIC).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Sécurité civile DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 En cas de crise, un centre opérationnel de zone (COZ) renforcé constitué de représentants des services déconcentrés au niveau zonal est activé au profit du préfet de zone et du préfet délégué à la défense et à la sécurité. Il aura notamment pour fonction de coordonner l’action des départements pour des crises dépassant le territoire de l’un d’entre eux, ainsi que de répartir les moyens de la zone, voire les moyens nationaux. Dans les situations de crises majeures, le COZ est le relais territorial du COGIC pour la transmission des directives de la cellule interministérielle de crise (CIC).
 
@@ -986,7 +959,6 @@ Le programme 149 qui s’intitule « Compétitivité et durabilité de l’agr
 En fonction des risques inhérents à la vulnérabilité de certains territoires, la politique forestière, définie par le ministère chargé de la Forêt (ministère de l’agriculture et l’alimentation – MAA), complète la politique de sécurité civile et représente une composante essentielle de la protection durable des territoires contre les risques liés à la neige, à l’eau, à la stabilisation des dunes domaniales et au couvert végétal (notamment feux de forêt).
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Sécurité civile DPT 33 -->
 
 ## ACTIONS SUR LESQUELLES LES CRÉDITS SONT IMPUTÉS
 
@@ -1015,7 +987,6 @@ Elles concernent la DFCI dans la zone méditerranéenne, la RTM dans les Alpes e
 La directrice générale de la performance économique et environnementale des entreprises (DGPE) est la responsable de ces actions.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Sécurité civile DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 ### Sous-action 149-26-06 (acquisition de forêts par l’État ou les collectivités territoriales)
 
@@ -1050,7 +1021,6 @@ Une partie de ces actions est également mise en œuvre par l'ONF notamment dans
 Avec plus de 5 000 kilomètres de côtes et 11 millions de kilomètres carrés de zone économique exclusive (ZEE), la France dispose du 2ᵉ domaine maritime dans le monde. Ses approches maritimes, notamment le long des façades de la Manche et de la Mer du Nord, figurent parmi les plus fréquentées du globe, sans oublier la part représentée par les Outre-mer. Les questions liées à la sécurité maritime, à la sûreté, à la protection de l’environnement et à la pêche revêtent donc une importance toute particulière et constituent un enjeu de société majeur, dont la prise en compte a un impact sur l’ensemble des missions relevant des affaires maritimes.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Sécurité civile DPT 35 -->
 
 La sécurité maritime est, dans toutes ses composantes, une priorité du programme 205. L'action en faveur de son amélioration s'inscrit dans l'effort de protection de la population qui caractérise la politique interministérielle de sécurité civile. Cette action s'appuie notamment sur l'activité des centres régionaux opérationnels de surveillance et de sauvetage (CROSS).
 
@@ -1074,7 +1044,6 @@ Deux composantes du programme des affaires maritimes concourent à cette politiq
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Sécurité civile DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Les risques naturels, les risques technologiques, les risques miniers et les risques pour la santé d’origine environnementale — domaines de responsabilité de la direction générale de la prévention des risques (DGPR) — se concrétisent par des catastrophes aux conséquences humaines, économiques et environnementales majeures. Les victimes sont particulièrement nombreuses dans les pays où la prévention des risques et la gestion de crise sont insuffisantes tandis que les conséquences économiques se concentrent dans les pays développés.
 
@@ -1107,7 +1076,6 @@ Le programme porte en outre, depuis 2018, le financement de l’Agence de l’En
 L’accroissement des exigences communautaires et la multiplicité des conventions internationales imposent d’honorer des engagements, tant qualitatifs que quantitatifs, afin d’atteindre un niveau élevé de protection des populations, des biens et des milieux écologiques. Tel est le cas par exemple de la mise en œuvre du règlement REACH (réglementation des produits chimiques) et des réglementations sur les biocides, dont les produits phytosanitaires. Le caractère transversal de ce programme requiert la participation d’autres missions (« Agriculture, alimentation, forêt et affaires rurales », « Outre-mer ») et l’intervention de partenaires variés et de nombreux opérateurs de l’État afin de répondre à l’attente des citoyens.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Sécurité civile DPT 37 -->
 
 D’importantes actions de simplification ont été engagées depuis 2016 comme par exemple la dématérialisation de la procédure de déclaration pour les installations classées ou bien l’entrée en vigueur de l’autorisation environnementale unique qui regroupe en un seul acte différentes autorisations et se traduit ainsi par une réelle simplification pour le pétitionnaire.
 
@@ -1140,7 +1108,6 @@ Elle intègre la lutte contre les pollutions générées par les installations i
 Dans le cadre de la réduction des risques technologiques, un enjeu majeur pour le programme réside dans la fin de l’approbation, et  la mise en œuvre des plans de prévention des risques technologiques (PPRT). L’exécution des mesures foncières, des mesures supplémentaires de réduction des risques et l’accompagnement des riverains pour la réalisation des travaux de renforcement, continuera de représenter une part importante des engagements financiers du programme.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Sécurité civile DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Dans le domaine des déchets et de l’économie circulaire, la politique de réduction de déchets et de développement de leur valorisation (réutilisation, recyclage, valorisation énergétique) ainsi que de soutien à la mise en œuvre d’une véritable économie circulaire s’appuient sur la feuille de route « économie circulaire » adoptée le 23 avril 2018 par le Gouvernement et la loi relative à la lutte contre le gaspillage et à l’économie circulaire promulguée en février 2020. L’important chantier de concertation et de publication des textes réglementaires d’application se poursuit.
 
@@ -1161,7 +1128,6 @@ L’ASN prendra position sur la partie générique du réexamen des réacteurs d
 La décision conjointe de la ministre de la Transition écologique et solidaire et du président de l’ASN, précisant la manière dont seront pris en compte les enseignements du débat public sur la gestion des matières et des déchets radioactifs (https://www.asn.fr/Lexique/D/Dechets-radioactifs) a été publiée en février 2020. L’ASN poursuivra son implication et s’attachera à contribuer efficacement à une concertation de qualité avec les parties prenantes.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Sécurité civile DPT 39 -->
 
 L’ASN poursuivra également son action dans le domaine de la radioprotection dans le milieu médical. Le nombre d’événements significatifs de radioprotection déclarés par les professionnels de santé est demeuré très faible en 2019 au regard du nombre d’actes réalisés sur les patients chaque année et de la complexité de certains de ces actes. Toutefois, une attention particulière doit être maintenue, en raison de la haute technicité de certains actes médicaux et de la chaîne d’acteurs impliqués.
 
@@ -1194,7 +1160,6 @@ Dans le domaine du risque inondations, les événements récents (crues de la Se
 La gestion des milieux aquatiques et la prévention des inondations (GEMAPI) se mettent en place depuis le 1 er janvier 2018 avec la prise de compétence GEMAPI par les établissements publics de coopération intercommunale (EPCI) à fiscalité propre. L’accompagnement des collectivités par les services de l’État dans la mise en œuvre de cette nouvelle compétence reste une priorité forte, notamment pour la déclaration des systèmes d’endiguement.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Sécurité civile DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Concernant l’Outre-mer, la nomination d’un délégué interministériel aux risques majeurs en 2019 a permis de renforcer l’action de l’État sur ces territoires particulièrement exposés au risque sismique. L’efficacité du Plan Séisme Antilles (PSA) a été renforcée, notamment via un accroissement des aides du fonds de prévention les risques naturels majeurs en 2019 et 2020. Une troisième phase du PSA, en cours d’élaboration, entrera en vigueur en 2021.
 
@@ -1215,7 +1180,6 @@ L’INERIS intervient au profit des pouvoirs publics, dans la durée mais égale
 L’INERIS a pour ambition d’être l’expert public national de référence, reconnu au niveau européen, sur la maîtrise des risques que les activités économiques font peser sur la sécurité des biens et des personnes, la santé et l’environnement, au service des gestionnaires des risques publics et privés.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Sécurité civile DPT 41 -->
 
 <!-- tableau id=p041-t152 pages=41 -->
 - **Titre** : P204 PRÉVENTION, SÉCURITÉ SANITAIRE ET OFFRE DE SOINS
@@ -1249,7 +1213,6 @@ Au sein de la direction générale de la santé, le Centre opérationnel de rég
 La préparation de la réponse aux situations sanitaires exceptionnelles s’inscrit pleinement dans les objectifs fixés par le Livre blanc sur la défense et la sécurité nationale. Il s’agit, dans les cas de menaces graves (catastrophe naturelle, accident technologique de grande ampleur, attentat massif, pandémie, etc.), pour l’État et l’ensemble des pouvoirs publics d’organiser la gestion de la crise et de mettre en œuvre les moyens pour secourir les victimes ou diminuer les risques pour la population. Dans ce cadre, la direction générale de la santé participe, en lien avec l’ensemble des directions du ministère chargé de la santé et des agences de sécurité sanitaire, à l’élaboration et à l’actualisation de plans ou guides ayant pour finalité de faciliter la mise en œuvre la plus rapide possible des organisations et des actions pertinentes en réponse à une situation sanitaire d’urgence ou d’exception. Ils consistent, pour chaque situation déjà identifiée, en des documents détaillant notamment les procédures à respecter, les actions appropriées à mettre en œuvre et les acteurs responsables. Sont incluses dans ces documents la participation à des exercices, ainsi que l’élaboration et l’exploitation des retours d’expérience. Ces plans ou guides sont mis en œuvre au niveau local par les préfets et les agences régionales de santé.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Sécurité civile DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 ## L’Agence nationale de santé publique (ANSP = Santé publique France)
 
@@ -1284,7 +1247,6 @@ Les dépenses exécutées ou programmées sur l’action 16 du programme 204 o
 - la préparation des crises sanitaires via le fonctionnement de la cellule d’intervention biologique d’urgence (CIBU).
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Sécurité civile DPT 43 -->
 
 ## Services et opérateurs participant à la mise en œuvre du programme
 
@@ -1312,7 +1274,6 @@ En soutenant la production des connaissances scientifiques, ce programme contrib
 Le CENALT (Centre national d’alerte aux tsunamis) est opérationnel depuis le 1er juillet 2012 en Méditerranée et depuis juillet 2013 en Atlantique Nord-Est. Il fonctionne en permanence et permet de diffuser une alerte aux autorités de sécurité civile dans les 15 minutes qui suivent un évènement sismique pouvant conduire à un tsunami sur les côtes françaises métropolitaines. Depuis septembre 2016, le CENALT est accrédité auprès de l’UNESCO en tant que « tsunami service provider » pour les pays riverains du bassin méditerranéen et de l’Atlantique Nord-Est.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Sécurité civile DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Les investissements et crédits nécessaires à la création et à la mise en fonctionnement du CENALT ont été financés à 100 % par l’État, dans le cadre d’une convention regroupant le ministère de l’écologie, le ministère de l’intérieur, le CEA, le SHOM et le CNRS en engageant la participation de l’État sur la période 2009-2013 (montant de 14 M€ environ pris en charge à 100 % à parité par les deux ministères).
 
@@ -1346,7 +1307,6 @@ La création et l’exploitation du centre national d’alerte aux tsunamis (CEN
 Le programme 159 « Expertise, économie sociale et solidaire, information géographique et météorologie » regroupe depuis le PLF 2017 les politiques transversales au service de la transition écologique au travers notamment des subventions pour charges de service public des trois opérateurs suivants : le Centre d’études et d’expertise pour les risques, l’environnement, la mobilité et l’aménagement (CEREMA), l’Institut national de l’information géographique et forestière (IGN) et Météo-France.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Sécurité civile DPT 45 -->
 
 Ces opérateurs, placés sous la tutelle du service de la recherche et de l’innovation (SDRI) du commissariat général au développement durable (CGDD), au sein du ministère de la transition écologique et solidaire (MTES) interviennent sur des politiques transversales au service de la transition écologique, en s’appuyant fortement sur l’expertise scientifique et technique, et avec une forte dimension territoriale :
 
@@ -1389,7 +1349,6 @@ ll s’agit d’un domaine sur lequel Météo-France porte un effort particulier
 Cette action constitue la mission principale et le cœur de l’activité opérationnelle de Météo-France, dont elle mobilise l’ensemble des moyens et l’essentiel des compétences.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Sécurité civile DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Cette action couvre différentes activités, décrites ci-après, selon la logique fonctionnelle propre au processus de production météorologique :
 
@@ -1408,7 +1367,6 @@ Cette action couvre différentes activités, décrites ci-après, selon la logiq
 La sous-action 13.2 porte sur la recherche dans le domaine météo-climatique. Bien qu’elle n’intervienne pas directement dans la politique interministérielle de sécurité civile, certaines de ses activités ont néanmoins un apport indéniable pour celle-ci. Il s’agit des travaux de recherche que mène Météo-France pour développer les capacités d’observation et de modélisation qui permettront de mieux anticiper les aléas dans le futur, et pour caractériser l’évolution possible du risque météorologique avec le changement climatique.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Sécurité civile DPT 47 -->
 
 <!-- tableau id=p047-t152 pages=47 -->
 - **Titre** : P161 SÉCURITÉ CIVILE
@@ -1449,7 +1407,6 @@ Enfin, pour permettre une continuité dans l’adéquation des réponses apport�
 - le Centre National Civil et Militaire de Formation et d'Entraînement aux Evénements de nature nucléaire, radiologique, biologique, chimique et explosive (CNCMFE NBRC-E), situé à Aix-en-Provence, qui a pour mission d'améliorer les capacités d'intervention face aux menaces et aux risques de nature nucléaire, radiologique, biologique, chimique et explosive. Il exerce des missions interministérielles pour le compte du ministère de la défense, du ministère en charge de la santé et du ministère de l'intérieur,
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Sécurité civile DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 - le système d’alerte et d’information de la population (SAIP), succédant ainsi au réseau national d’alerte. Ce système repose sur l’association des sirènes (de l’État, des communes et des industriels soumis à un plan particulier d’intervention) avec d’autres vecteurs ; radio, télévision, réseaux sociaux... Les sirènes d'alerte sont activées à partir d'un logiciel mis à disposition des autorités. L’installation de nouvelles sirènes et la connexion de sirènes existantes sont centrées sur des aires géographiques soumises à des risques à cinétique rapide (industriels, crues torrentielles, etc.) – dit bassins d’alerte.
 
@@ -1464,7 +1421,6 @@ La sous-action 2 « Préparation et intervention des moyens nationaux terrestre
 La sous-action 3 « Préparation et intervention des moyens nationaux aériens – Hélicoptères » regroupe les crédits nécessaires à l’activité de secours à la personne par hélicoptère en milieux difficiles (littoral, montagne). Les dépenses réalisées permettent d’assurer le soutien, la préparation et la formation des équipages ainsi que la maintenance de premier et deuxième niveaux des machines. Ces dernières sont soumises à des visites techniques périodiques toutes les 800 heures de vol effectuées au centre de maintenance du groupement d’hélicoptères de la sécurité civile (GHSC) situé à Nîmes. Les 34 machines de la flotte permettent de maintenir le service dans les 23 bases locales en métropole et outre-mer 24 heures sur 24 toute l’année et des détachements temporaires supplémentaires en montagne (Alpes et Pyrénées) et sur les littoraux atlantique (Lacanau) et méditerranéen (Le Luc) pendant les périodes de fortes fréquentation touristique.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Sécurité civile DPT 49 -->
 
 La sous-action n°4 « Préparation et intervention des moyens nationaux du déminage" identifie les crédits consacrés à la collecte, la neutralisation et la destruction des munitions de guerre, aux interventions sur objets suspects, à l'assistance aux services d’intervention spécialisés (RAID, GIGN, BRI, DGSI…) dans le cadre de la lutte antiterroriste, à la sécurisation des voyages officiels ainsi qu'à l'expertise au bénéfice des autorités judiciaires ou la réalisation de formation de services spécialisés français ou étrangers. Ils permettent aux 25 centres de déminage locaux d'assurer un service permanent dans ce champ de compétences de manière adéquate sur l’ensemble du territoire ainsi que le fonctionnement du centre de formation et de soutien et le centre de stockage de munitions chimiques. En 2019, le niveau d'activité des démineurs est resté stable par rapport à 2018. Une baisse d’activité a été constaté pendant l'état d'urgence sanitaire qui a conduit à demander un effort particulier au second semestre 2020 sur la destruction des munitions stockées afin d'éviter la saturation des capacités ;
 
@@ -1507,7 +1463,6 @@ La veille sur les causes d’accident de la vie courante est toujours présente 
 Le ministère de l’intérieur contribue également au financement de l’École nationale supérieure des officiers de sapeurs-pompiers (ENSOSP) aux côtés du Centre national de la fonction publique territoriale (CNFPT) et des SDIS.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Sécurité civile DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 L’action n° 14 « soutien à la politique de sécurité civile » reprend toutes les fonctions de soutien général du programme :
 

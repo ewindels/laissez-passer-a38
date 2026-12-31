@@ -106,7 +106,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 # La politique transversale
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Présentation stratégique de la politique transversale
 
@@ -137,7 +136,6 @@ La politique de sécurité routière a pour finalité la lutte contre l’inséc
 - Le ministère de l’Éducation Nationale assure le continuum éducatif de la maternelle au lycée et des centres de formation d’apprentis. Il délivre les attestations scolaires de sécurité routière ;
 
 <!-- p. 9 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 9 -->
 
 - Le ministère de la Justice gère le contentieux de la circulation routière : non-respect des règles de conduite, atteintes involontaires à la personne, infractions relatives à la situation administrative ainsi que celles visant à échapper au contrôle des forces de l’ordre ;
 
@@ -178,7 +176,6 @@ Afin d’éclairer leurs décisions, les pouvoirs publics et le CISR bénéficie
 - répression des comportements les plus dangereux (alcool, stupéfiants et vitesse) et en parallèle, indulgence pour les fautes d’inattention (petits excès de vitesse) : renforcement de la lutte contre la conduite après usage de stupéfiants, renforcement du régime du dispositif « éthylotest antidémarrage préfectoral », transformation en délit
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### de la contravention pour grand excès de vitesse et assouplissement des sanctions administratives des petits excès de vitesse.
 
@@ -213,7 +210,6 @@ De surcroît, 53 postes d’inspecteurs du permis de conduire et de la sécurit�
 #### En France métropolitaine, 3 193 personnes sont décédées en 2024, soit 26 tués de plus qu’en 2023 (+0,8 %). Par rapport à 2019 la tendance est à la baisse (-1,6 %).
 
 <!-- p. 11 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 11 -->
 
 D’après la méthode d’estimation ONISR-Université Gustave Eiffel (Registre du Rhône) appliquée aux accidents corporels enregistrés par les forces de l’ordre en 2024, 236 000 personnes ont été blessées en 2024 sur les routes de France métropolitaine, dont 16 000 gravement. L’évolution du nombre de blessés, toutes gravités confondues, est estimée en hausse par rapport à 2023 (+0,3 %) et stable pour les blessés graves.
 
@@ -242,7 +238,6 @@ Les déplacements les plus à risque de blessures permanentes sont ceux réalis�
 - les déplacements en deux-roues motorisé représentent 23 % de la mortalité, 32 % des blessés graves, et 36 % des blessés qui garderont des séquelles. 720 usagers de deux-roues motorisé sont décédés (dont 123 en cyclomoteur, 81 en motocyclette légère et 495 en motocyclette lourde), soit +2 %.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - les déplacements en véhicule de tourisme représentent 48 % de la mortalité, 30 % des blessés graves, et 15 % des blessés qui garderont des séquelles. 1 518 occupants de véhicule de tourisme sont décédés, un résultat stable.
 
@@ -279,7 +274,6 @@ OBJECTIF DPT-127 : Sanctionner les infractions au code de la route
 OBJECTIF DPT-2854 : Lutter contre les vitesses excessives et les comportements à risque OBJECTIF DPT-2841 : Lutter contre l’alcool et les pratiques addictives au volant
 
 <!-- p. 13 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 13 -->
 
 ## Évaluation des crédits consacrés à la politique transversale
 
@@ -318,7 +312,6 @@ OBJECTIF DPT-2854 : Lutter contre les vitesses excessives et les comportements �
 # AXE 1 : L'éducation routière à tous les âges
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Objectifs concourant à la politique transversale de cet axe
 
@@ -345,7 +338,6 @@ Par ailleurs, le réseau des coordonnateurs académiques et des correspondants d
 - un permis de qualité, fluidifié et moins cher, - créer un parcours d’e-formation à la mobilité tout au long de la vie, - élargir l’accès à la conduite des véhicules du groupe lourd aux personnes en situation de handicap.
 
 <!-- p. 17 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 17 -->
 
 Le programme 140 «  Enseignement scolaire public du premier degré  » regroupe l’ensemble des moyens mis en œuvre par l’État dans le cadre de l’enseignement scolaire public du premier degré.
 
@@ -364,7 +356,6 @@ Par ailleurs, différentes situations pédagogiques mises en œuvre à l’écol
 L’éducation à la sécurité routière s’inscrit dans une politique interministérielle et repose sur un partenariat associatif permettant la mise en œuvre d’actions de sensibilisation et de prévention dans les écoles et établissements. Ces actions sont complémentaires aux enseignements menés dans le respect des projets d’établissement et en co-animation avec les équipes éducatives. Le programme 214 « Soutien de la politique de l’éducation nationale » contribue à la mise en œuvre de l’éducation à la sécurité routière (ESR), à travers le Centre national d’enseignement à distance (CNED), qui assure la maîtrise d’ouvrage et la maintenance de la plateforme de préparation aux attestations de sécurité routière :
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - de niveau 1 (ASSR1) à destination des élèves de 5e permettant de s’inscrire à la préparation du brevet de sécurité routière (BSR) afin de pouvoir conduire un cyclomoteur.
 
@@ -395,7 +386,6 @@ Dans le cadre des actions préventives à l’attention des élèves de l’ense
 Le dispositif « permis piéton » bénéficie d’une convention tripartite – Ministère de l’intérieur, Association des Maires de France et association Prévention MAIF - renouvelée début avril 2019. L’objectif est, d’une part, de former tous les élèves du primaire et du secondaire à devenir autonomes et responsables dans leurs déplacements piétons ; d’autre part, de les initier au développement durable. A ce titre, en 2024, 51 220 personnes ont été sensibilisés par les policiers (43 877 en 2023) et 20 132 « permis piétons » ont été remis (26 147 en 2023) à travers 1 822 actions de prévention (1 706 en 2023). À cela s’ajoutent les 1 831 actions déployées dans le cadre du « permis vélo » (1 770 en 2023) avec 48 245 personnes sensibilisées et 22 726 permis ont été distribués (22 327 en 2023).
 
 <!-- p. 19 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 19 -->
 
 Parallèlement à ces « permis », d’autres actions sont mises en œuvre par les services territoriaux de la sécurité publique, en coopération avec les partenaires de la sécurité routière, telles que :
 
@@ -410,7 +400,6 @@ Les actions de prévention organisées par le programme 182 « Protection judici
 En amont de l’obtention de ces examens, la direction de la PJJ (DPJJ) accompagne les mineurs pris en charge dans leur réinscription au sein d’un parcours de formation. À titre d’exemple, l’accord-cadre signé le 22 juin 2021 avec la direction du service national et la direction de l’administration pénitentiaire poursuit cet objectif. En effet, ce protocole fixe le cadre d’organisation des journées « défense et citoyenneté en milieu carcéral et en milieu ouvert » pour les jeunes recensés de 16 à 25 ans. Cette démarche leur permet d’être en règle avec les obligations du Code du service national avant la fin de leur prise en charge ou de leur temps de détention. Le passage d’examens et de concours soumis à l’autorité publique, dont font partie les attestations et brevets de sécurité routière ainsi que le permis de conduire, s’inscrit dans le processus de réinsertion. En complément de cette démarche, plusieurs services éducatifs en détention organisent annuellement des « journées sécurité routière » au bénéfice des mineurs incarcérés. Ces actions s’inscrivent dans le cadre de partenariats nationaux ou locaux avec des associations ou services tels que la mission interministérielle de lutte contre les drogues et les conduites addictives (MILDECA), à l’établissement pour mineurs (EPM) de Quiévrechaîn (59), ou l’association française des traumatisés crâniens et les services départementaux de sécurité routière, à l’EPM d’Orvault (44). Afin d’apporter des cours de conduite aux jeunes pris en charge, les professionnels de la PJJ doivent être titulaires du brevet pour l’exercice de la profession d’enseignant de la conduite automobile et de la sécurité routière (BEPECASER) ou travailler en partenariat avec des auto-écoles. Les actions de formation des professionnels sont proposées par l’École nationale de protection judiciaire de la jeunesse (ENPJJ).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Dans le cadre de l’allocation de crédits « justice de proximité », des conventions locales permettent aux services de la PJJ de travailler à la construction de l’offre de stages et de modules de réparation, en partenariat avec diverses associations de prévention routière, d’association de familles de victimes, la Croix-Rouge. Ces mesures et peines visent à éviter la réitération des comportements dangereux par les conducteurs : notamment les conduites sans permis relativement fréquentes chez les mineurs, qui s’initient souvent dans des conduites à risque sans avoir conscience du danger encouru pour eux-mêmes et pour les autres. La mise en œuvre de ces mesures est une occasion pour reprendre les faits et le contexte ayant donné lieu à la décision judiciaire, dans un travail et un débat avec les jeunes sur les comportements à risque (transgression, alcool, stupéfiants, vitesse). De même, leur sont fournis à cette occasion, différents éléments techniques de compréhension et de formation à la conduite. Ce travail est mené avec tous les services exerçant des mesures de réparation pénale. Il peut être conduit en lien avec les acteurs œuvrant dans le champ de la politique de prévention de la délinquance tels que la police nationale (programme 176) et la gendarmerie nationale (programme 152). Pour précision, dans le cadre de comportements sous l’empire de substances psychotropes diverses, particulièrement dangereuses lors de la conduite d’un véhicule à moteur, un stage de sensibilisation aux dangers sur l’usage de produits stupéfiants, peut également être ordonné par le procureur de la République et mis en œuvre par les services de la PJJ.
 
@@ -425,7 +414,6 @@ A ce titre plusieurs exemples :
 - les manifestations nationales notamment le « challenge Michelet, le Trophée sport aventure » et les Parcours du goût prévoient chaque année des ateliers de sensibilisation et d’éducation à la sécurité routière (voiture tonneau, test de conduite de voiture et/ou deux roues sur simulateur, clip de prévention, parcours avec lunettes de simulation d’alcoolémie/drogues).
 
 <!-- p. 21 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 21 -->
 
 ### OBJECTIF DPT-122 Développer l'éducation routière tout au long de la vie
 
@@ -450,7 +438,6 @@ La conduite encadrée s’adresse aux usagers à partir de 16 ans qui suivent un
 La conduite supervisée, accessible à 18 ans, permet à l’usager d’acquérir davantage d’expérience avec un accompagnateur choisi parmi les proches, titulaire du permis de conduire de catégorie B depuis au moins 5 ans. Le cadre juridique d’un nouvel accès à cette formule, après un échec à l’examen sous réserve, pour le candidat, d’avoir validé, lors de l’épreuve, des compétences minimales de conduite préalablement définies est en cours de finalisation.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Annexe au projet de loi de finances : Document de politique transversale -->
 
 En l’absence de vecteur législatif adapté, l’âge d’accès à ce mode d’apprentissage n’a pu être mis en adéquation avec l’abaissement à 17 ans de l’âge d’obtention de la catégorie B du permis de conduire (article L. 211-4 du code de la route).
 
@@ -471,7 +458,6 @@ La réforme du permis de conduire deux-roues motorisé, entrée en vigueur le 1e
 Ce label, gratuit, repose sur une démarche volontaire des établissements agréés (écoles de conduite et écoles de conduite associatives), et répond à plusieurs enjeux pour le consommateur, l’État et les financeurs, à savoir : délivrer une information transparente et claire pour le consommateur lui permettant de choisir son établissement agréé en toute connaissance de cause et dispenser une formation de qualité pour devenir un conducteur responsable, respectueux des autres et de l’environnement. Il permet également aux écoles de conduite et aux associations engagées dans cette démarche de qualité d’accéder à des droits ou à des dispositifs particuliers conformément à l’article L. 213-9 du code de la route. A ce jour 5 053 écoles de conduite et associations agréées disposent du label ministériel ou d’un label équivalent reconnu par le ministère de l’Intérieur.
 
 <!-- p. 23 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 23 -->
 
 Les organismes de formation doivent répondre aux critères de qualité concernant leurs actions de formation conformément à la loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel prévoit que depuis le 1er janvier 2022. Ces sept critères sont précisés dans le décret n° 2019-565 du 6 juin 2019 relatif au référentiel national sur la qualité des actions concourant au développement des compétences. Par délibération n° 2019-12-317 du 19 décembre 2019, notifiée le 23 décembre 2019, le conseil d’administration de France compétences a reconnu le ministère de l’Intérieur en tant qu’instance de labellisation. Par délibération n° 2022-12-406 du 15 décembre 2022 notifié le 21 décembre 2022, le Conseil d’administration de France compétences a reconnu pour une durée de trois ans et à compter du 1er janvier 2023, le ministère de l’Intérieur en qualité d’instance de labellisation pour le périmètre actions de formation. Ainsi, le processus de labellisation du ministère de l’Intérieur est reconnu par la marque « Qualiopi » dont la certification pourra continuer à être délivrée, en complément du label ministériel, aux établissements agréés et labellisés ayant un numéro de déclaration d’activités pour bénéficier des fonds publics de la formation professionnelle continue. A ce jour parmi les 5 053 écoles de conduite et associations agréées et labellisées, 2 645 sont certifiées Qualiopi.
 
@@ -494,7 +480,6 @@ Peuvent également contracter un prêt « permis à un euro par jour » :
 - les candidats qui n’ont pas encore bénéficié du dispositif lors d’une première formation n’ayant pas été poursuivie jusqu’à son terme ;
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - les candidats au permis de conduire inscrits à une formation préparatoire au permis de conduire des catégories A1 (moto légère) et A2 (moto d’une puissance moyenne).
 
@@ -511,7 +496,6 @@ Le programme 176 « Police nationale » contribue au développement de l’éduc
 Des actions régulières de prévention routière sont menées par la police nationale en milieu scolaire auprès des plus jeunes, des adolescents et des étudiants, dans les entreprises, les foyers de personnes âgées, les collectivités territoriales, les sociétés de transports en commun, les associations, les clubs sportifs, etc. Ces opérations d’information et d’éducation routière sont le fruit d’un travail de terrain quotidien auprès des partenaires de la direction nationale de la sécurité publique. De nombreux dispositifs sont mis en place pour les plus jeunes, tels que celui du « permis piéton », qui a pour double objectif de former tous les élèves du primaire comme du secondaire à devenir autonomes et responsables dans leurs déplacements piétons et de les initier au développement durable, que ces formations soient dispensées en milieu scolaire ou en dehors. Ce dispositif bénéficie d’une nouvelle convention, signée le 8 avril 2019, faisant intervenir le conseiller prévention et coopération de la sécurité intérieure, l’association prévention MAIF et l’Association des Maires de France. En 2024, 1 822 actions ont permis de sensibiliser 51 220 personnes et de délivrer ledit permis à 20 132 d’entre eux. Depuis 2015, 203 108 « permis piéton » ont été distribués. À cela s’ajoutent les 1 831 actions déployées en 2024 dans le cadre du « permis vélo » avec 48 245 personnes sensibilisées et 22 736 permis distribués. Parallèlement, d’autres opérations sont déployées, en coopération avec les partenaires de la sécurité routière, telles que des actions de sensibilisation mises en place auprès des collégiens et lycéens sur l’usage des engins de déplacement personnel motorisés, mais également auprès des jeunes conducteurs sur l’alcool au volant, la vitesse, l’usage des stupéfiants, le port de la ceinture, l’usage du téléphone portable, la somnolence et, plus récemment, sur les rodéos. Des simulations ainsi que des démonstrations sont proposées dans certains départements.
 
 <!-- p. 25 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 25 -->
 
 Pour les nouveaux engins de déplacement personnel motorisés EDPM (trottinettes électriques, monoroues, gyropodes...), des parcours sont également proposés avec, parfois, remise de « permis » (TROTTI-LICENCE prix IDSR 2022). En 2023, certaines brigades motocyclistes ont également participé à des actions de prévention destinées aux usagers de véhicules à deux roues. Des activités de communication auprès du grand public sont également réalisées avec l’organisation d’ateliers visant à le sensibiliser aux risques routiers avec distribution de flyers, d’éthylotests, de brassards lumineux.
 
@@ -528,7 +512,6 @@ En matière de formation continue, la police nationale veille à la professionna
 5 683 policiers et 1 743 policiers adjoint ont bénéficié de ces diverses formations au cours de l’année 2024.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### INDICATEUR P207-835-12996
 
@@ -580,7 +563,6 @@ Les confinements et les classes d’âge particulièrement nombreuses, liées au
 L’augmentation de l’enveloppe des examens supplémentaires (140 670 examens) en 2025, la hausse du plafond d’emplois des inspecteurs de 15 ETP en 2023 et de 38 ETP en 2024, le recrutement d’inspecteurs via les concours en 2025 pour combler au maximum les postes vacants ainsi que la mobilisation des examinateurs, des délégués et des inspecteurs des permis de conduire et de la sécurité routière doivent permettre de réduire les délais d’attente aux examens à partir de l’année 2026.
 
 <!-- p. 27 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 27 -->
 
 2/ Coût unitaire d’obtention du permis de conduire La diminution du coût unitaire d’obtention du permis de conduire a démarré en 2022 avec une baisse de plus de 13 €. On relève cependant une augmentation du coût unitaire de plus de 20 € à partir de 2024. La diminution du coût unitaire devrait reprendre en 2026 avec l’augmentation du nombre d’examens du permis de conduire à l’issue des périodes de formation initiale des inspecteurs du permis de conduire nouvellement recrutés.
 
@@ -589,7 +571,6 @@ L’augmentation de l’enveloppe des examens supplémentaires (140 670 examens)
 # AXE 2 : La prévention pour une meilleure protection des usagers
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Objectifs concourant à la politique transversale de cet axe
 
@@ -618,7 +599,6 @@ L’analyse des différentes catégories d’usagers au niveau des accidents mor
 - Une prédominance des accidents mortels entre les piétons et véhicules légers ;
 
 <!-- p. 31 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 31 -->
 
 - L’implication des bus et poids-lourds dans un sixième des accidents mortels (proportion en baisse depuis deux ans) ;
 
@@ -645,7 +625,6 @@ En 2024, le parc de radars embarqués affectés aux activités de sécurité pub
 - L’activité délictuelle des services de sécurité publique est quant à elle en hausse de 7,63 %. Au cours de l’année 2024, les effectifs de sécurité publique ont relevé 331 917 délits au code de la route (rodéos motorisés inclus), soit
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Annexe au projet de loi de finances : Document de politique transversale -->
 
 23 692 de plus que l’année précédente. Cette hausse concerne principalement les défauts d’assurance (+16,2 %), les délits liés aux plaques d’immatriculation (+10,5 %), les infractions liées au permis de conduire (+7,4 %), les délits de fuite (+4,6 %), et les conduites sous l’influence de produits stupéfiants (+0,34 %). A contrario, les délits pour les conduites en état d’alcoolémie sont en baisse de 4,4 %, tout comme les refus d’obtempérer (-1,3 %). Les rodéos, quant à eux, sont en baisse de 0,7 %. L’utilisation des tablettes et smartphones NEO pour la verbalisation est parfaitement assimilée par les services. On peut noter que 38 % des infractions liées au « permis ne correspondant pas à la catégorie » et au « défaut de permis de conduire » étaient traitées par la procédure d’amende forfaitaire délictuelle en 2024 contre 32 % en 2023. Ce taux s’élève à 76 % pour l’infraction « de circulation d’un véhicule terrestre à moteur sans assurance ». En 2024, 1 573 010 verbalisations l’ont été par procès-verbal électronique (PVe), soit 99 % des infractions relevées.
 
@@ -668,7 +647,6 @@ La police scientifique contribue également à lutter contre l’insécurité ro
 3/ Multiplication des actions de prévention et de sensibilisation Parallèlement à ces différents dispositifs et mesures en faveur de l’éducation pour une meilleure sécurité routière, la police nationale met en place plusieurs actions d’information, de prévention et de sensibilisation au bénéfice du grand public (« permis piéton », « permis vélo », journées et ateliers de communication…). Ainsi et pour exemple, les activités de la sécurité publique ont porté sur 127 857 usagers en 2024. Ont été organisés à la sortie des établissements scolaires, en lien avec les chefs d’établissements et les associations de parents d’élèves, des évènements préventifs portant sur les deux roues motorisées, les engins de déplacements personnel motorisés, les cycles, mais également sur les équipements de sécurité des utilisateurs de ces moyens de locomotion (port des gants et du casque, brevet de sécurité routière…). La préfecture de police a mené 2 076 actions au profit de 81 521 usagers dans l’agglomération parisienne. Le programme 207 « Sécurité et éducation routière » mène une action diversifiée pour améliorer la sécurité routière.
 
 <!-- p. 33 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 33 -->
 
 L’action locale de l’État en matière de sécurité routière est encadrée par le Document général d’orientation (DGO), document programmatique pluriannuel (5 ans) élaboré sous la coordination des préfets en partenariat avec les acteurs locaux : collectivités territoriales, ensemble des services de l’État œuvrant dans la sphère de la sécurité routière (forces de l’ordre, justice, éducation, santé), associations et partenaires acteurs de la sécurité routière.
 
@@ -683,7 +661,6 @@ La DSR pilote également l’opération « La route se partage » présente sur 
 Au niveau national, la DSR soutient les actions que mènent des associations qui agissent sur tout le territoire en faveur de la lutte contre l’insécurité routière dans le cadre d’un appel à projet national (AAP), pour un montant, en dotation initiale, de 1,4 M€ en 2025 qui permet le versement de subventions à une vingtaine d’associations partenaires.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Parallèlement, le programme finance des actions de communication qui se traduisent notamment par la réalisation de campagnes de communication et d’information diffusées sur différents médias (télévision, radio, presse, affichage et internet).
 
@@ -714,7 +691,6 @@ En 2025, les thèmes de campagne et les publics visés seront notamment définis
 En parallèle, la stratégie de communication diversifie ses vecteurs de communication.
 
 <!-- p. 35 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 35 -->
 
 Tout au long de l’année, la radio assure une présence régulière sous la forme d’un fil rouge ciblé sur un spectre plus large de thèmes. La dynamisation des réseaux sociaux s’est également accentuée pour offrir un contenu éditorial riche, créatif et complémentaire des campagnes nationales, mais aussi pour réagir plus facilement à l’actualité et mieux s’ouvrir à la discussion. L’utilisation des réseaux sociaux a permis aussi d’agir avec plus de force et d’efficacité auprès des jeunes, qui constituent une cible prioritaire en termes de prévention. En l’absence de crise sanitaire, la Délégation à la sécurité routière participe également à des événements nationaux ou des manifestations festives comme Solidays. Ainsi, en 2023, les préfectures des départements de Charente-Maritime (Francofolies de la Rochelle) et du Cher (Printemps de Bourges) ont été soutenues directement par la DSR pour mener à bien des ateliers de sensibilisation et d’information dans le cadre de ces manifestations culturelles d’envergure nationale. Chacune de ces différentes actions donne lieu à des relations presse et des relations publiques soutenues.
 
@@ -737,7 +713,6 @@ En 2024, 456 piétons ont été tués dans un accident de la route, en hausse pa
 En 2024, 720 usagers de deux-roues motorisés sont décédés en France métropolitaine et 5 100 ont été blessés gravement. Cela représente 23 % des décès sur les routes de France métropolitaine et 32 % des blessés graves, alors que ce mode de déplacement constitue moins de 2 % du trafic motorisé. Le nombre d’usagers de 2RM tués sur les routes a diminué de – 24 % entre 2010 et 2024. Cette baisse est surtout portée par l’abaissement de la mortalité des usagers de deux-roues motorisés en agglomération (231 tués, en baisse de -20 %). La mortalité des usagers de deux-roues motorisés âgés de 25-34 ans, habituellement très élevée, connaît également une forte baisse. 94 % des tués sont des hommes. 4/ Utilisateurs d’engins de déplacement personnel motorisé (EDPm)
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Annexe au projet de loi de finances : Document de politique transversale -->
 
 En 2024, 45 utilisateurs d’EDPm (trottinettes électriques, gyroroues…) ont été tués dans un accident de la route. Les deux-tiers des tués en EDPm ont entre 18 et 44 ans. Le nombre estimés d’utilisateurs d’EDPm blessés gravement ne cesse de croître depuis 2019, cette augmentation s’est même accélérée depuis début 2021. Plus de 800 utilisateurs d’EDPm ont été blessés gravement ; ils représentent 5 % des blessés graves. 5/ Séniors (65 ans et plus)
 
@@ -750,7 +725,6 @@ En 2024, 900 seniors sont décédés dans un accident de la route, dont 365 âg�
 2/ Cyclistes : un projet de décret en cours de publication relatif aux engins de déplacement personnel motorisés et aux cycles, et modifiant le code de la route met en application certaines mesures du Plan vélo et mobilités actives du 14 septembre 2018, du Plan vélo et marche du 5 mai 2023, ainsi que du Plan national pour mieux réguler les trottinettes électriques. Il vise à améliorer la visibilité des cycles et engins de déplacement personnel motorisés, en autorisant l’installation de dispositifs d’éclairages ou de signalisation complémentaires sur le cycle, sur l’engin de déplacement personnel motorisé (EDPM), ou portés par le conducteur. Il vise également à faciliter la circulation à deux de front des cyclistes, en supprimant l’obligation pour eux de se rabattre, sur les voies vertes, les aires piétonnes et les zones de rencontres. 3/ Engins de déplacement personnel motorisés (EDPM) : le décret n° 2022-31 du 14 janvier 2022 relatif à la réglementation des cyclomobiles légers et modifiant le code de la route prévoit que les cyclomobiles légers bénéficient de mêmes règles de circulation, d’âge minimal, ou de port d’équipement de protection individuelle que celles s’appliquant aux engins de déplacement personnel motorisés. Le décret n° 2023-848 du 31 août 2023 relatif à la réglementation des engins de déplacement personnel motorisés a rehaussé la sanction prévue pour les comportements les plus dangereux. Désormais, la circulation des engins de déplacement personnel motorisés et des cyclomobiles légers sur une voie de circulation qui leur est interdite ainsi que le transport de passagers sur ces engins sont sanctionnés de l’amende prévue pour la contravention de quatrième classe au lieu d’une contravention de deuxième classe. Par ailleurs, ce décret a relevé de 12 à 14 ans l’âge minimal pour conduire les engins de déplacement personnels motorisés et les cyclomobiles légers. 4/ Séniors : en 2022, avec 379 personnes tuées, les 65 ans et plus représentent 36 % de la mortalité en agglomération (contre 22 % sur routes hors agglomération). Près de 50 % des piétons décédés en agglomération ont 75 ans ou plus ; cette part est beaucoup plus élevée que sur les autres réseaux (11 %).
 
 <!-- p. 37 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 37 -->
 
 Le Comité interministériel de la sécurité routière du 9 janvier 2018 a adopté différentes mesures pour renforcer la protection des piétons. Le décret n° 2018-795 du 17 septembre 2018 relatif à la sécurité routière a modifié le code de la route pour mettre en œuvre notamment deux de ces mesures :
 
@@ -777,7 +751,6 @@ Le programme 207 mène des actions de communication ciblées sur toutes les cat�
 La sécurité routière a décidé de s’adresser directement aux enfants de 6 à 10 ans, usagers vulnérables, de manière ludique et pédagogique par l’intermédiaire d’un personnage convivial, Elliot le pilote. L’année 2025 a été marquée par le renouvellement du partenariat avec Mon petit quotidien et les titres enfants du groupe Bayard. Les campagnes Sam sur le thème de l’alcool au volant visant plus particulièrement les 17-25 ont été thématisées en 2025 sur la célébration des 20 ans de Sam. Les vecteurs de communication sont spécialement adaptés aux jeunes : partenariats de contenu éditorial avec les radios préférées des jeunes, avec les radios NRJ, Skyrock, et Fun radio, opération événementielle à l’occasion de festivals de musique (Eurockéennes, Solidays, Rose Festival, etc.), présence de la sécurité routière sur les réseaux sociaux, diffusion de messages adaptés à la cible jeune sur internet, etc.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Annexe au projet de loi de finances : Document de politique transversale -->
 
 En octobre 2025, une campagne d’affichage au niveau national est diffusée pour prendre la parole sur le sujet du partage de la route destinée à l’ensemble des usagers de la route et notamment les plus vulnérables (deux roues, cyclistes, trottinettistes…), complétée par un dispositif sur les réseaux sociaux. D’autres outils de communication sont prévus et seront mis à disposition des différents acteurs locaux afin que tout le monde participe à la mise en œuvre d’une nouvelle « cordialité routière ».
 
@@ -794,7 +767,6 @@ Concernant les piétons, la gendarmerie intervient essentiellement dans le cadre
 Parallèlement, l’opération « tranquillité seniors », d’abord destinée à prévenir les actes de délinquance à l’encontre des personnes âgées, est également devenu le cadre d’interventions sur la sécurité routière (remises à niveau sur le code de la route et sensibilisation sur les effets secondaires de la prise de médicaments). Des opérations ponctuelles envers les seniors sont également menées par les unités. Depuis trois ans, la gendarmerie sous l’égide de la Délégation à la Sécurité Routière participe aux actions de sensibilisation sur le bon attachement des enfants dans les véhicules. L’opération, sur une période d’une semaine vise à sensibiliser enfants et parents sur le transport en sécurité dans les véhicules de tourisme, dans les cars scolaires et à vélo.
 
 <!-- p. 39 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 39 -->
 
 La police nationale, programme 176, dénombre pour l’année 2024, un bilan en zone police en baisse de 4 % (-29 tués) par rapport à l’année 2023 du nombre de tués. Selon les premières données provisoires issues des remontées rapides et des bulletins provisoires d’analyse des accidents de la circulation (préBAAC), le nombre de tués au 1er semestre 2025 serait en hausse de 5,3 % (+11 tués) par rapport à la même période en 2024.
 
@@ -815,7 +787,6 @@ Les personnes tuées dans un trajet lié au travail sont très majoritairement d
 Les deux-roues motorisés représentent une part importante de la mortalité des trajets domicile-travail : ils représentent 40 % des tués tous modes de déplacement confondus en agglomération et 34 % sur les routes hors agglomération ou autoroutes, ce mode n’étant utilisé que pour 2 % des temps de trajets liés au travail. Les usagers de motos lourdes représentent deux tiers des personnes tuées en 2RM.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Pour les trajets domicile-travail en agglomération, les piétons (16 % des tués tous modes confondus) et les cyclistes sont également fortement touchés (11 %). De plus, 7 usagers ont été tués en 2024 sur un EDPm. Les transports en commun routiers représentent 5 % des trajets domicile-travail, mais on ne dénombre aucun tué en 2024. Sur les routes hors agglomération ou les autoroutes, les personnes tuées lors d’un trajet domicile-travail le sont principalement en véhicule de tourisme (56 % des tués tous modes confondus). Enfin, pour les trajets professionnels, les véhicules utilitaires et les poids lourds représentent chacun un quart des usagers tués en 2024.
 
@@ -834,7 +805,6 @@ Le risque routier professionnel est un risque professionnel majeur : chaque ann�
 Pourtant, et en dépit de sa gravité, le risque routier professionnel suscite une attention encore trop insuffisante de la part des entreprises, des représentants du personnel et des salariés. Bien souvent, la conduite n’est pas considérée comme faisant pleinement partie de l’activité professionnelle et peu d’actions de prévention spécifiques à ce risque sont déployées au sein de l’entreprise alors même que les déplacements routiers liés au travail continuent à être structurants dans la mobilité quotidienne. Pour l’ensemble de ces raisons, la sécurité routière au travail est une priorité essentielle pour le ministère chargé du travail, en vue de réduire le nombre d’accidents du travail graves et mortels. Les ambitions du gouvernement ont été renforcées et renouvelées dans le cadre du quatrième plan santé au travail (PST4) couvrant la période 2021-2025 et du plan national de prévention des accidents du travail graves et mortels (PATGM) publié en mars 2022. L’ensemble des acteurs de la prévention est pleinement mobilisé dans ce cadre, qui associe les partenaires sociaux. La mise en œuvre de cette stratégie suppose que l’action commune de nos services soit poursuivie et amplifiée, au niveau national comme au niveau local, afin de traduire les objectifs contenus dans les plans par des actions concrètes, lisibles et ayant un impact tangible sur l’efficacité de la politique de prévention.
 
 <!-- p. 41 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 41 -->
 
 #### 1/ Les ambitions du ministère du travail en matière de prévention du risque routier professionnel, déclinées dans le PATGM publié en mars 2022
 
@@ -855,7 +825,6 @@ Cette action s’inscrit désormais dans le cadre de la mise en œuvre de la mes
 La DGT a contribué tout d’abord à l’élaboration de la COG 2024-2027 de la branche AT MP, afin que les objectifs assignés soient pleinement en phase avec ceux du PST 4 et du plan ATGM. La mise en œuvre de ces plans suppose, en outre, que l’ensemble des acteurs soient étroitement coordonnés et puissent mener des actions communes.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Dans cette optique, le PST3 avait donné lieu à la rédaction par nos services, de manière conjointe, d’une instruction aux Directions régionales de l’économie, de l’emploi, du travail et des solidarités (DREETS) et aux préfectures. Cette instruction commune, signée le 17 décembre 2018 et publiée au bulletin officiel du ministère du travail de janvier 2019, a ainsi défini le cadre de mise en œuvre des orientations relatives au risque routier professionnel annoncées par le Gouvernement lors du CISR du 9 janvier 2018.
 
@@ -882,7 +851,6 @@ Une convention nationale de partenariat a été signée le 4 juillet 2023 par la
 Dans ce cadre, un site web « En route pour la prévention » dédié à la prévention du risque routier professionnel dans le secteur du transport routier de marchandises et du déménagement a notamment été lancé en 2025.
 
 <!-- p. 43 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 43 -->
 
 Au niveau déconcentré, l’instruction interministérielle DSR/DGT du 15 juillet 2024 fixe pour objectif la déclinaison des conventions nationales de branche et la poursuite des actions de sensibilisation, en particulier par la création et le développement des clubs d’entreprises sécurité routière qui visent les PME et TPE sur leur bassin d’emploi.
 
@@ -911,7 +879,6 @@ Le programme 203 « Infrastructures et services de transports » participe à la
 - d’un ensemble de démarches dédiées à la sécurisation des itinéraires routiers (dépenses pour sécuriser notamment les tunnels) ;
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - du maintien de la sécurité d’usage du réseau routier national non concédé (dépenses de fonctionnement et d’investissement : surveillance du réseau, entretien courant, interventions sur événements, service hivernal, gestion du trafic, gestion de crise, information routière) et de la qualité de son patrimoine (entretien spécialisé et rénovation des routes, ouvrages d’art et équipements) ;
 
@@ -942,7 +909,6 @@ Au sein du programme 159, le Centre d’études et d’expertise sur les risques
 Le CEREMA porte ainsi un certain nombre d’actions telles que la tenue à jour et l’évolution des guides de référence sur la conception générale des infrastructures, en y mettant au centre les problématiques de sécurité routière (conception géométrique des infrastructures routières et optimisation de leur usage, signalisation, aménagement de l’espace public, transports collectifs, mobilité des usagers vulnérables). Ainsi deux notes ont été publiées en 2024 : l’une portant sur les recommandations pour l’implantation des dispositifs d’alerte sonore permanents, l’autre sur l’évaluation de la vitesse des poids lourds en rampe.
 
 <!-- p. 45 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 45 -->
 
 Le CEREMA assiste la délégation à la sécurité routière (DSR) et la direction générale des infrastructures de transports et des mobilités (DGITM) dans l’écriture de la réglementation en matière d’équipements de la route et de signalisation. Il contribue à l’écriture des normes et doctrines françaises et européennes. Le CEREMA propose de nouveaux panneaux et teste leur compréhension pour prendre en compte les évolutions de notre société. Il contribue à définir les protocoles d’homologation. Il propose à l’ensemble de la communauté technique une foire aux questions. Le CEREMA émet des avis sur la conception des projets d’infrastructures au service de l’ensemble des acteurs, qu’il s’agisse des maîtres d’ouvrages de projets (collectivités territoriales, services de l’État), de l’État concédant (aménagements sur autoroute en service, mise en place de nouvelles concessions, etc.), ou encore des sociétés concessionnaires d’autoroutes.
 
@@ -961,7 +927,6 @@ Le CEREMA se positionne auprès des collectivités locales qui gèrent environ u
 Il produit des fiches de retour d’expérience de démarches de sécurité mises en œuvre par divers gestionnaires de réseaux secondaires pour partager les meilleures expériences. Il anime par des webinaires type « rendez-vous mobilité » la communauté technique, partageant le savoir-faire et les résultats des études et recherches au sein de communauté technique État, collectivités, bureaux d’études, notamment sur l’accidentologie, les outils, méthodes, données. Il propose des formations pour aider à la montée en compétence pour les nouveaux venus dans ce domaine.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ##### 4/ Les actions pour la sécurité des équipes intervenant sur la route
 
@@ -992,7 +957,6 @@ d) Réalisation, aménagement, rénovation et sécurisation d’itinéraires cyc
 Ces opérations et projets sont détaillés dans le rapport précisant l’utilisation par l’AFITF et par les collectivités locales, des recettes qui leur sont versées par le compte d’affectation spéciale « Contrôle de la circulation et du stationnement routiers ». Ce rapport est joint en annexe du projet de loi de finances de l’année.
 
 <!-- p. 47 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 47 -->
 
 ### OBJECTIF DPT-126 Prévenir en renforçant la sécurité des véhicules
 
@@ -1017,7 +981,6 @@ Pour mémoire, l’activité du contrôle technique périodique des véhicules e
 Les vérifications et épreuves des citernes routières fixes, démontables ou en batteries et de leurs équipements ainsi que les épreuves et essais des flexibles sont effectués par des organismes agréés par le ministère en charge des transports. Le contrôle de l’activité de ces organismes est assuré par les DREAL dans le cadre d’actions menées au niveau local (supervision d’un contrôleur sur le site de l’intervention de l’organisme agréé) et au niveau régional (visite approfondie au siège ou dans une agence de l’organisme agréé). Cette surveillance a porté en 2024 sur 47 actions de surveillance ayant pour objectif de contrôler l’application des dispositions qui ont conduit à l’agrément et de s’assurer du niveau satisfaisant de la prestation de l’intervenant. Par ailleurs, les études et travaux pré-réglementaires, nécessaires à l’évolution des dispositions administratives et techniques de la réception des véhicules à moteur et de leurs équipements, visent à introduire dans le droit communautaire et la réglementation technique européenne et internationale les propositions prioritaires des experts nationaux et les argumentaires scientifiques correspondants du point de vue de la sécurité des véhicules et de leurs équipements. Ces études et travaux concernent plus particulièrement :
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - la procédure de réception et d’exploitation des données (amélioration des échanges en matière de réception européenne, …) ;
 
@@ -1042,7 +1005,6 @@ Le SSMVM définit annuellement un plan de contrôle et est chargé de recevoir e
 Une part significative de ces procédures consiste à mener l’évaluation prévue à l’article 51 du règlement (UE) 2018/858. Dans le cas où cette évaluation conduirait à caractériser un risque grave, la mise en œuvre d’un rappel en application de l’article 52 du règlement (UE) 2018/858 et de l’article R. 321-14-1 du Code de la route serait imposée aux constructeurs. Enfin, le SSMVM a été fortement sollicité au cours de l’année dans le cadre du dossier des véhicules équipés d’airbags Takata. En effet, des véhicules de très nombreuses marques sont équipés d’airbags Takata contenant du nitrate d’ammonium en phase stabilisée. L’explosion commandée de ce nitrate d’ammonium génère le gaz destiné à gonfler l’airbag afin de permettre son déploiement en cas de choc. Or, le nitrate d’ammonium est sensible à l’humidité ; son exposition pendant un temps long à des conditions de température et d’humidité suffisamment sévères conduit à la dégradation progressive de cette matière active. Cette altération provoque, en cas d’activation, une combustion trop rapide pouvant conduire à une rupture du générateur. Cette rupture provoque la projection d’éclats dans la face du conducteur ou du passager, avec pour conséquences des blessures graves voire un décès.
 
 <!-- p. 49 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 49 -->
 
 L’article 14 du règlement européen 2018/858 impose aux constructeurs, lorsqu’un véhicule ou un composant présente un risque grave, de prendre des mesures et d’en informer l’autorité ayant homologué le véhicule et le service de surveillance du marché des véhicules (SSMVM en France).
 
@@ -1055,7 +1017,6 @@ L’activité de surveillance du marché s’inscrit pleinement dans le cadre du
 # AXE 3 : La lutte contre le non-respect du code de la route
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Objectifs concourant à la politique transversale de cet axe
 
@@ -1074,7 +1035,6 @@ Initiée en 1959 avec la première ordonnance sanctionnant l’ivresse au volant
 1/ Le recours à l’éthylotest antidémarrage En 60 ans, la prise en compte de la conduite sous l’influence de l’alcool a largement évolué. L’abaissement successif des différents taux (dans l’air ou dans le sang) en est l’élément le plus visible et donc le plus connu, avec aujourd’hui un seuil légal de 0,25 mg/litre d’air expiré pour l’ensemble des conducteurs à l’exception des chauffeurs de transport en commun et des conducteurs novices pour lesquels le taux ne doit pas dépasser 0,10 mg/litre (mesure du CISR de 2015 pour les conducteurs novices). En parallèle de cet abaissement, les sanctions pénales ont progressivement été graduées et aggravées. Ainsi le premier seuil d’infraction est aujourd’hui sanctionné d’une contravention de 4e classe (135 €) quand la récidive fait encourir à son auteur une peine d’emprisonnement pouvant aller jusqu’à 4 ans, une amende de 9000 €, l’annulation obligatoire du permis de conduire (depuis la Loi n° 2019-1428 du 24/12/2019) et la confiscation obligatoire du véhicule. En complément de ces mesures et dans un objectif de responsabilisation et d’accompagnement des conducteurs contrôlés en état d’alcoolémie, conformément aux objectifs du CISR du 9 janvier 2018, la Délégation à la sécurité routière a développé et soutenu le dispositif d’éthylotest antidémarrage. Ainsi depuis le décret n° 2018-795 du 17 septembre 2018, l’article R.224-6 du code de la route permet au préfet de restreindre le droit de conduire d’un conducteur ayant commis une infraction en matière d’alcool pour une durée ne pouvant excéder un an, aux seuls véhicules équipés d’un éthylotest antidémarrage (EAD). Ce dispositif empêche le démarrage du véhicule sur lequel il est installé lorsque le conducteur présente une alcoolémie supérieure à 0,10 mg/l d’air expiré. Volontairement voulu comme non-contraignant, les conducteurs concernés sont donc libres d’installer un EAD sur leur véhicule afin de pouvoir conduire ou de renoncer à conduire. Pendant toute la durée de la mesure, leur permis est conservé par l’administration et l’arrêté du préfet vaut droit à conduire. Les efforts des services de la DSR et des préfectures ont permis la signature, en 2023, de plus de 19 000 arrêtés administratifs (8 000 en 2019) qui se sont concrétisés par l’installation de près de 9 000 dispositifs (source syndicat d’installateurs). Par ailleurs, des travaux visant à améliorer la coordination entre les décisions administratives et judiciaires se sont concrétisés par la parution du décret n° 2020-605 du 18 mai 2020 qui clarifie notamment les règles d’articulation entre décisions administratives et judiciaires. Sur la même période, les décisions judiciaires d’EAD sont ainsi passées de 7 000 à près de 17 000 dont plus de 9 000 au titre de la peine complémentaire obligatoire en cas de récidive introduite par la Loi LOM du 24 décembre 2019. Depuis le 27 mars 2024 et la signature d’une convention partenariale avec l’Association syndicale des activités de contrôle liées au transport (ASAC), qui fédère 75 % de 300 installateurs présents sur le territoire national, la DSR connaît désormais la volumétrie d’appareils installés, donnée indispensable pour l’évaluation du dispositif. Par ailleurs, il a été décidé lors du CISR du 17 juillet 2023 d’alourdir les sanctions prévues pour les personnes conduisant un véhicule non-équipé d’un EAD malgré une décision préfectorale en ce sens.
 
 <!-- p. 53 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 53 -->
 
 ##### 2/ La mise en fourrière administrative
 
@@ -1087,7 +1047,6 @@ Tout comme la mise en fourrière administrative, la rétention du permis de cond
 4/ Les perspectives dans la lutte contre les conduites après usage de stupéfiants Lors du CISR du 17 juillet 2023, un certain nombre de mesures ont été décidées afin de renforcer la lutte contre la conduite après usage de stupéfiants. Ainsi, lorsque cette infraction sera constatée, elle donnera lieu à une suspension administrative automatique du permis de conduire, sans préjudice de la décision judiciaire à venir. Le préfet ne pourra plus que moduler la durée. Enfin, en cas de conduite après usage de stupéfiants aggravée par un état alcoolique, l’immobilisation et la mise en fourrière seront systématisés et sa confiscation obligatoire. La perte de points sera aggravée en la portant à 8 au lieu de 6 aujourd’hui.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le programme 207 « Sécurité et éducation routières » contribue à la politique de lutte contre les drogues et toxicomanies au travers de ses actions contre la conduite sous l’emprise d’alcool et de produits stupéfiants.
 
@@ -1116,7 +1075,6 @@ Les analyses relatives aux stages de sensibilisation à la sécurité routière 
 - la nature de l’infraction ayant conduit au stage de sensibilisation à la sécurité routière est dans 57 % des cas la conduite de véhicule sous l’emprise d’un état alcoolique et dans 20 % la conduite d’un véhicule en ayant fait usage de substances ou plantes classées comme stupéfiants ;
 
 <!-- p. 55 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 55 -->
 
 - parmi les modules composant le stage de sensibilisation, celui sur l’alcool a le plus intéressé les participants (41 %), avant celui portant sur la sécurité routière (20 %). 46 % des stagiaires considèrent qu’aucun module n’était moins intéressant que les autres ;
 
@@ -1143,7 +1101,6 @@ Le rapport conclut également qu’en faisant cesser la consommation nocive d’
 - la participation au marché du travail et la productivité s’améliorer, permettant un gain de 10,6 milliards d’€ par an. Par ailleurs, le projet scientifique TARPON conduit par l’INSERM (Institut national de la santé et de la recherche médicale) propose de construire un outil de surveillance et de recherche fondé sur les bases de données du système d’information des urgences en France. La classification automatique par type de véhicule des victimes d’accidents de la circulation se présentant aux urgences du CHU de Bordeaux de 2013 à 2020 a permis de constater que parmi les victimes d’accidents qui présentent aux urgences des signes d’alcoolisation, 11 % étaient des cyclistes, 8 % des conducteurs de véhicules légers, 8 % des usagers de deux-roues motorisés et 10 % des piétons. Les résultats finaux montrent une très forte augmentation de la proportion de victimes alcoolisées au-delà de minuit – laquelle est plus importante pour les usagers de trottinettes et de bicyclettes. Pour ces derniers, il existe une augmentation de la gravité des blessures avec le non port du casque et une relation forte entre alcoolisation et non-port du casque. La suite de ce projet, TARPON phase II, permettra d’étendre l’analyse à 15 nouveaux territoires français.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le soutien aux études portant sur l’alcool et les stupéfiants en lien avec la sécurité routière est donc essentiel et nécessite des recherches supplémentaires, tel que le souligne l’Union européenne dans ce rapport de 2022 « Prevention of driving under the influence of alcohol and drugs ». Les recommandations soulignent la nécessité de développer la recherche sur les drogues en relation avec les troubles de la conduite et le risque d’accident, en particulier les médicaments psychoactifs et les nouvelles substances psychoactives, mais aussi la nécessité de réaliser des recherches supplémentaires sur l’effet de l’alcool sur la conduite. A cette fin, le projet « Analyse des conséquences de l’Alcool et des Stupéfiants en Sécurité Routière (Alcool et stupéfiants) », débuté en 2024 par le CEREMA et la société Ergo-centre, vise à améliorer la connaissance sur l’alcool et les stupéfiants en analysant à la fois les données relatives aux accidents mortels en France et en Europe, ainsi que les données du permis à points. L’étude a notamment permis d’approfondir les connaissances sur les politiques et règlementations au niveau européen. Ainsi, l’analyse des différentes pratiques et conditions de dépistages a permis d’établir que la France, avec l’Espagne et la Belgique sont les seuls à réaliser une seconde analyse en laboratoire agréé pour établir une preuve en cas de poursuites pénales.
 
@@ -1166,7 +1123,6 @@ L’enjeu de la campagne sera de changer l’image d’un usage perçu comme ano
 Lors de ce CISR, un certain nombre de mesures ont été décidées afin de renforcer la lutte contre la conduite après usage de stupéfiants et prévenir sa récidive.
 
 <!-- p. 57 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 57 -->
 
 Lorsque la conduite après stupéfiants sera constatée, à l’occasion d’un contrôle ou d’un grave accident ou mortel, elle donnera lieu à une suspension administrative du permis de conduire automatique, sans préjudice de la décision judiciaire à venir. Le préfet ne pourra plus que moduler sa durée. Dans les mêmes conditions, le préfet aura obligation de procéder à la suspension du permis de conduire pour le délit de conduite en état alcoolique. Enfin, en cas de conduite après usage de stupéfiants aggravée par un état alcoolique, l’immobilisation et la mise en fourrière du véhicule seront systématisées et sa confiscation obligatoire. La perte de points sera aggravée en la portant à 8 en cas de condamnation pour conduite après usage de stupéfiants aggravée par un état alcoolique. Enfin, l’objectif est aussi de renforcer le régime juridique applicable au dispositif « éthylotest antidémarrage préfectoral » afin de compléter le dispositif existant. Il y aura une interdiction à tout conducteur de conduire tout véhicule qui n’est pas équipé d’un EAD, alors qu’une décision préfectorale a été prise, suite à la constatation par les forces de l’ordre d’une conduite sous l’empire d’un état alcoolique. L’objectif est de limiter le nombre de conducteurs prenant la route avec une alcoolémie excessive.
 
@@ -1183,7 +1139,6 @@ Au cours de l’année 2024, les effectifs de la sécurité publique ont réalis
 En Île-de-France, chaque mois, des opérations régionales de contrôles coordonnés dits « alcoolémie et stupéfiants » sont organisées en lien avec la préfecture de police de Paris (PP). Les unités des compagnies autoroutières et les unités motocyclistes de la direction centrale des compagnies républicaines de sécurité (CRS) sont également engagées dans la lutte contre l’insécurité routière et procèdent à des contrôles ponctuels ou organisés dans le cadre d’opérations d’envergure en application du plan national de lutte contre l’insécurité routière. Les opérations de contrôle liées à l’alcoolémie et aux stupéfiants enregistrent, en 2024, une hausse respective de 1,9 % et 9,4 %. L’intensification de la lutte contre les stupéfiants, en 2024, s’observe également au niveau des dépistages réalisés, qui sont en hausse de 10 %, alors qu’ils sont en baisse de 3,9 % pour l’alcoolémie. Le nombre de dépistages positifs est en baisse de 4,9 % pour l’alcoolémie et en hausse de 1,5 % pour les stupéfiants, avec un taux de positivité de 10 % pour l’alcoolémie et de 28,9 % pour les stupéfiants.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Suite à ces opérations de contrôle effectuées par les services de police (SP, CRS et PP), 47 861 infractions d’alcoolémie (+0,25 % par rapport à 2023) et 33 416 infractions stupéfiants (+1,9 %) ont été relevées au cours de l’année 2024.
 
@@ -1204,7 +1159,6 @@ Enfin, afin d’assurer son extension en matière administrative et de renforcer
 Le champ d’application des mesures de rétention et de suspension administratives du permis de conduire (articles L.224-1 et L. 224-2 du Code de la route) est étendu aux cas :
 
 <!-- p. 59 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 59 -->
 
 - D’accident mortel lorsqu’il existe une ou plusieurs raisons plausibles de soupçonner que le conducteur a commis une infraction en matière d’usage du téléphone tenu en main ;
 
@@ -1227,7 +1181,6 @@ Cette même loi rend obligatoire la confiscation dans l’hypothèse d’une con
 En cas de condamnation en récidive pour des faits de conduite en état d’ivresse manifeste, sous l’empire d’un état alcoolique ou de refus de se soumettre aux vérifications, l’article L. 234-13 du Code de la route substitue désormais à l’annulation de plein droit du permis de conduire avec interdiction de solliciter la délivrance d’un nouveau permis pendant trois ans au plus, l’annulation de plein droit du permis de conduire avec interdiction de conduire un véhicule qui ne soit pas équipé par un professionnel agréé ou par construction d’un dispositif homologué d’anti-démarrage par éthylotest électronique pour une durée de trois ans au plus.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Annexe au projet de loi de finances : Document de politique transversale -->
 
 La loi n° 2025-622 du 9 juillet 2025 créant l’homicide routier et visant à lutter contre les violences routières prévoit pour les infractions d’homicide et de blessures le cumul de l’interdiction de conduire un véhicule non équipé d’un dispositif d’anti-démarrage par éthylotest électronique pendant cinq ans au plus avec la peine d’annulation ou de suspension du permis de conduire. Elle s’applique alors pour la durée fixée par la juridiction à l’issue de l’exécution de cette peine.
 
@@ -1244,7 +1197,6 @@ Enfin, avec la loi n° 2025-622 du 9 juillet 2025 créant l’homicide routier e
 Le programme 204 « Prévention, sécurité sanitaire et offre de soins » contribue de façon essentielle à la lutte contre les violences routières par son action de prévention des consommations à risque (alcool, drogues illicites et licites) impliquées dans de nombreux accidents de la route : l’alcool restant la première cause de mortalité sur les routes.
 
 <!-- p. 61 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 61 -->
 
 Ce programme participe à l’effort de connaissance des principaux risques auxquels les usagers de la route sont exposés, apporte sa contribution financière à des associations luttant contre l’alcoolisation et la dépendance aux substances addictives, vient en soutien d’une politique réglementaire et législative visant à durcir les conditions d’accès à l’alcool, notamment pour les plus jeunes.
 
@@ -1285,7 +1237,6 @@ Source des données
 Direction générale de la gendarmerie nationale (DGGN).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### JUSTIFICATION DES CIBLES
 
@@ -1332,7 +1283,6 @@ Direction générale de la gendarmerie nationale (DGGN).
 En 2024, la conduite après usage de stupéfiants représente 2,4 % des causes principales d’accidents (comme en 2023).
 
 <!-- p. 63 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 63 -->
 
 En 2024, la gendarmerie a réalisé 1 085 346 dépistages (871 584 dépistages en 2023) soit une hausse de +24,5 %, démontrant la forte mobilisation de la gendarmerie et l’application continue des directives ministérielles de mai 2021 dans la lutte contre les stupéfiants en une priorité nationale.
 
@@ -1381,7 +1331,6 @@ Précisions méthodologiques
 Source des données : DNSP, PP et DCCRS
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Mode de calcul : Somme au 31/12/N
 
@@ -1410,7 +1359,6 @@ Pour lutter contre ces comportements à risque et encadrer les nouveaux modes de
 Aux termes de l’article R. 412-6-1 du code de la route, l’usage d’un téléphone tenu en main et le port à l’oreille, par le conducteur d’un véhicule en circulation, de tout dispositif susceptible d’émettre du son, (à l’exception des appareils électroniques correcteurs de surdité) est punie d’une amende de quatrième classe et d’un retrait de trois points sur le permis de conduire.
 
 <!-- p. 65 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 65 -->
 
 Selon l’Université Gustave Eiffel et l’Inserm2, un accident corporel sur dix est lié à l’utilisation du téléphone en conduisant. Téléphoner avec ou sans kit mains libres conduit au même niveau de risque, de par la composante cognitive et auditive de l’action. En 2022, 528 213 infractions (430 426 en 2021) ont concerné l’utilisation du téléphone/oreillette au volant.
 
@@ -1429,7 +1377,6 @@ En revanche, la mesure 25 relative au petits excès de vitesse, évoquée ci-apr
 Afin de mieux prendre en compte les victimes, il était prévu de créer une qualification d’homicide routier et de blessures routières. La proposition de loi précitée créant l’homicide routier et visant à lutter contre la violence routière, dont l’examen par le parlement est suspendu, prévoyait la création d’un homicide routier en lieu et place de l’actuel « homicide involontaire commis à l’occasion de la conduite d’un véhicule terrestre à moteur » de l’article 221-6-1 du code pénal, que les faits soient aggravés ou non. Il était également proposé que les blessures involontaires occasionnées par le conducteur prévues aux articles 222-19-1 et 222-20-1 soient renommées « blessures routières ».
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Annexe au projet de loi de finances : Document de politique transversale -->
 
 2/ S’agissant de la lutte contre les comportements les plus dangereux Figurent notamment parmi ces mesures :
 
@@ -1460,7 +1407,6 @@ Les infractions rodéos et refus d’obtempérer, particulièrement accidentogè
 Les services de la police nationale (programme 176) restent également mobilisés pour lutter contre les vitesses excessives et les comportements à risque. Les services de sécurité publique ont constaté 122 897 infractions à la vitesse (hors contrôles de vitesse au moyen d’équipement (CSA)) en 2024, soit une diminution de 1,3 %.
 
 <!-- p. 67 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 67 -->
 
 Pour mener ces opérations de contrôle, les services territoriaux de sécurité publique disposaient, en 2024, d’un parc de radars embarqués de 146 équipements : 114 équipements de terrain embarqués débarquables (ETED) et 34 équipements de terrain mobiles (ETM).
 
@@ -1485,7 +1431,6 @@ Le programme 166 « Justice Judiciaire » inscrit ses actions dans le cadre fix�
 La politique du garde des Sceaux en matière de circulation routière s’est inscrite dans le prolongement des orientations gouvernementales définies depuis 2002, autour de la prévention des comportements à risque et de la responsabilisation des auteurs d’infractions.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Dans la majorité des juridictions, le traitement de ce contentieux de masse est facilité par un recours accru aux nouvelles technologies et une diversification des réponses pénales, notamment par le recours aux procédures simplifiées et l’enrichissement du contenu des mesures alternatives aux poursuites.
 
@@ -1504,7 +1449,6 @@ Le service pénitentiaire d’insertion et de probation (SPIP) assure essentiell
 Il y a eu 105 stages de sécurité routière en 2024 dont 92 ont été organisés dans le cadre du label qualité décrit ci-dessous. 829 personnes sous main de justice y ont participé (666 dans le cadre du LQ). Depuis 2023, l’administration pénitentiaire s’est engagée dans un objectif de développement des actions collectives à destination des PPSMJ au travers de l’expérimentation d’un « label qualité » délivré par les SPIP sur la base d’un cahier des charges national et qui vise à renforcer la structuration du partenariat associatif sous pilotage et contrôle du SPIP.
 
 <!-- p. 69 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 69 -->
 
 Le périmètre de l’expérimentation concerne, outre des actions relatives à l’insertion sociale, les 9 stages post-sententiels prévus à l’article 131-5-1 du Code pénal, dont le stage de sensibilisation à la sécurité routière. Concernant ce dernier, sur les 40 SPIP actuellement expérimentateurs, 18 SPIP ont choisi de confier à une association prestataire, sous pilotage, des stages de prévention routière.
 
@@ -1539,7 +1483,6 @@ Source des données : Observatoire national interministériel de la sécurité r
 Mode de calcul : l’ONISR fait réaliser des mesures de vitesse sur un panel de 135 points situés sur les différents réseaux routiers (autoroutes, routes hors agglomérations, voies urbaines). Ces mesures sont indépendantes de celles réalisées par les forces de l’ordre, en particulier celles réalisées par les dispositifs de contrôle automatisé. Depuis 2020, un nouveau prestataire privé applique une nouvelle méthode de mesures des vitesses :le recueil des vitesses est automatisé et enregistré par des appareils de mesure qui restent posés une semaine au moins en bord de voie, ce qui permet d’obtenir des données beaucoup plus représentatives.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### INDICATEUR P751-3464-10193
 
@@ -1589,7 +1532,6 @@ Indicateur 1.2.1. « Pourcentage relatif seulement aux immatriculations françai
 - au dénominateur : nombre de dossiers d’infraction pour des infractions relevées au cours de l’année considérée par les dispositifs de contrôle automatisé des vitesses impliquant des véhicules reconnus avec une plaque d’immatriculation française, auquel s’ajoute une estimation des plaques françaises parmi les plaques non reconnues et auquel on retire les dossiers d’infraction de non infraction, les dossiers d’infraction réimmatriculés CACIR, les dossiers d’infraction avec règle de non-conformité validée et les dossiers d’infraction avec recatégorisation poids lourds – véhicules légers pour les véhicules reconnus avec une plaque française et estimés avec une plaque française parmi les plaques non reconnues.
 
 <!-- p. 71 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 71 -->
 
 Indicateur 1.2.2. « Pourcentage relatif aux immatriculations étrangères » :
 
@@ -1622,7 +1564,6 @@ Dans la lutte contre les excès de vitesse, principale cause des accidents de la
 Le programme 751 « Structures et dispositifs de sécurité routière » a pour but, avec le concours du programme 152 « Gendarmerie nationale » et du programme 176 « Police nationale », d’amener les automobilistes à respecter le code de la route, plus particulièrement les limitations de vitesse, en suscitant une modification de leur comportement par la plus grande probabilité de contrôle, grâce au déploiement et au développement des différents dispositifs de contrôle automatisé.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Annexe au projet de loi de finances : Document de politique transversale -->
 
 La politique de déploiement des radars automatiques décidée en 2002 et mise en œuvre à partir de 2003 a fortement contribué à la baisse de la mortalité sur les routes au cours des 10 dernières années. Aussi le Comité interministériel de la sécurité routière (CISR) du 2 octobre 2015 a décidé d’un certain nombre de mesures afin d’approfondir la stratégie radar permettant de mieux respecter les limitations de vitesse et donc d’intensifier la lutte contre les comportements dangereux.
 
@@ -1645,7 +1586,6 @@ En 2026, des travaux seront réalisés pour renforcer d’une part de la communi
 Tout ce dispositif est géré par le système d’information d’éducation routière et du permis de conduire, regroupant à la fois le système national des permis de conduire et RDVpermis, en charge de la gestion des examens. Pour s’assurer d’une meilleure efficience dans l’exécution des sanctions des infractions au code de la route, une interconnexion avec le système d’information avec le ministère de la justice est à l’étude, dans l’objectif de télétransmettre de manière sécurisée l’ensemble des décisions de justice impactant les droits à conduire ou donnant lieu à retrait de points.
 
 <!-- p. 73 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 73 -->
 
 Opérateur du ministère de l’intérieur financé à la fois sur le programme 753 « Contrôle et modernisation de la politique de la circulation et du stationnement routiers » et le programme 751 « Structures et dispositifs de sécurité routière », l’Agence Nationale de Traitement Automatisé des Infractions (ANTAI) a pour principale mission le traitement automatisé des infractions faisant l’objet d’une amende forfaitaire. L’infraction étant constatée soit par radar automatique soit par les forces de l’ordre via leur terminal mobile. Depuis 2018, elle traite également les forfaits de post-stationnement des collectivités locales et les premières amendes délictuelles forfaitisées.
 
@@ -1662,7 +1602,6 @@ La mise en œuvre de la dématérialisation de la gestion des infractions aux r�
 Le déploiement du procès-verbal électronique a été intégralement réalisé pour l’ensemble des services de l’État (police et gendarmerie nationales) depuis juin 2012. Dans le cadre d’une convention pluriannuelle de partenariat 2017/2020, les outils de verbalisation des forces de l’ordre ont été remplacés par des équipements plus performants dans le cadre du projet NEO (Nouvel Équipement Opérationnel) visant à mettre à disposition des policiers et des gendarmes des terminaux connectés (smartphones et tablettes) pour accéder aux applications métiers et aux fichiers de la sécurité intérieure. Ces terminaux multi applicatifs intègrent le logiciel PVe.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le déploiement du dispositif PVe s’effectue également auprès des collectivités territoriales volontaires. Fin juin 2025, 4 900 communes utilisent ainsi une solution de verbalisation électronique, dont la quasi-totalité des villes de plus de 50 000 habitants. En 2024, les communes équipées du PVe ont généré 7,8 millions d’avis de contravention (ACO) initiaux contre 7,9 millions en 2023. Au total, 12,6 millions d’ACO initiaux PVe ont été envoyés en 2024 (forces de sécurité intérieure, collectivités territoriales et autres services), chiffre stable par rapport à 2023. Dans le cadre de la loi n° 2014-58 du 27 janvier 2014 de modernisation de l’action publique territoriale et d’affirmation des métropoles, l’ANTAI met en œuvre la décentralisation du stationnement payant qui est effective depuis le 1er janvier 2018 avec le traitement des forfaits de post stationnement (FPS). Le stationnement payant sur voirie est devenu de fait une question domaniale et l’usager doit désormais s’acquitter d’une redevance pour occupation du domaine public en ayant le choix entre régler les droits d’occupation de la voirie au début du stationnement ou, a posteriori, sous la forme d’un FPS. Toutes les collectivités territoriales qui mettent en œuvre le stationnement payant sur leur territoire doivent passer une convention avec l’ANTAI :
 
@@ -1679,7 +1618,6 @@ Par ailleurs, dans le cadre de la loi n° 2016-1547 du 18 novembre 2016 de moder
 Les missions de proximité restent assurées par chaque préfecture. Le programme 354 porte également les crédits de fonctionnement courant ainsi que les crédits immobiliers des personnels de la sécurité routière en poste dans les services déconcentrés.
 
 <!-- p. 75 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 75 -->
 
 L’objectif « d’assurer la gestion des droits à conduire et l’information des titulaires de permis de conduire quant à leur solde de point » permet de souligner les évolutions du comportement des conducteurs contrevenants en matière de sécurité routière.
 
@@ -1698,7 +1636,6 @@ Les données du contentieux de la sécurité routière sont situées en annexe d
 Les dispositions de l’article 11 de la loi n° 2022-52 du 24 janvier 2022 relative à la responsabilité pénale et à la sécurité intérieure ont eu pour objectif de renforcer l’aspect dissuasif de la législation pénale en matière de refus d’obtempérer. La répression de ce délit est passée d’un an d’emprisonnement et de 7 500 euros d’amende à deux ans d’emprisonnement et 15 000 euros d’amende. Des peines complémentaires sont également encourues, telles que la suspension du permis de conduire, la peine de travail d’intérêt général, la confiscation du véhicule ou encore le stage de sensibilisation à la sécurité routière. La peine complémentaire de suspension du permis de conduire ne peut par ailleurs plus être assortie du sursis ni limitée à la conduite en dehors de l’activité professionnelle. La loi du 24 janvier 2022 ajoute enfin aux peines complémentaires encourues, celle de la confiscation du véhicule dont le condamné s’est servi pour commettre l’infraction, s’il en est le propriétaire ou, sous réserve des droits du propriétaire de bonne foi, s’il en a la libre disposition, à la condition, dans ce second cas, que le propriétaire dont le titre est connu ou qui a réclamé cette qualité au cours de la procédure ait été mis en mesure de présenter ses observations sur la mesure de confiscation envisagée par la juridiction de jugement aux fins, notamment, de faire valoir le droit qu’il revendique et sa bonne foi. En cas de récidive, la peine complémentaire d’annulation de plein droit du permis de conduire avec interdiction de solliciter la délivrance d’un nouveau permis pendant trois ans au plus est également encourue. Il donne également lieu à la réduction de la moitié du nombre maximal de points du permis de conduire. Lorsque le refus d’obtempérer est aggravé par l’exposition d’autrui à un risque de mort ou de blessures de nature à entraîner une mutilation ou une infirmité permanente il est réprimé des peines de cinq ans d’emprisonnement et 75 000 euros d’amende ou sept ans et 100 000 euros d’amende si les victimes sont des forces de l’ordre. Il donne alors lieu à l’annulation du permis de conduire, avec interdiction de solliciter un nouveau permis pendant une durée ne pouvant excéder cinq ans.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Annexe au projet de loi de finances : Document de politique transversale -->
 
 La circulaire du 20 juillet 2023 de politique pénale en matière routière, dans le prolongement de la circulaire de politique pénale générale du 20 septembre 2022, rappelle l’importance d’apporter des réponses systématiques, rapides et les plus fermes possibles contre toutes infractions troublant gravement l’ordre public ou portant atteinte aux personnes dépositaires de l’autorité publique, en particulier dans le cadre des refus d’obtempérer. Elle invite ainsi les parquets à privilégier la procédure de comparution immédiate pour les faits les plus graves. 2/ Le renforcement de la lutte contre les rodéo-motorisés
 
@@ -1715,7 +1652,6 @@ L’attention des procureurs de la République est rappelée sur l’intérêt d
 # Présentation des crédits par programme
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P107 – Administration pénitentiaire
 
@@ -1752,7 +1688,6 @@ Outre l’administration centrale, 185 établissements pénitentiaires et 103 se
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 79 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -1797,7 +1732,6 @@ Le responsable du programme n’est pas en mesure d’évaluer le coût de sa co
 Le programme 140 « Enseignement scolaire public du premier degré » relève du ministère de l’Éducation nationale, de l’Enseignement supérieur et de la Recherche (MENESR) et regroupe l’ensemble des moyens mis en œuvre par l’État dans le cadre de l’enseignement scolaire public du premier degré. Sa mise en œuvre est fortement déconcentrée : sous l’autorité des recteurs d’académie, l’enseignement primaire est piloté au niveau départemental par les inspecteurs d’académie — directeurs académiques des services de l’éducation nationale (IA-DASEN).
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Les crédits déployés visent à conduire les élèves vers la maîtrise de connaissances et compétences exigibles au terme de la scolarité primaire. L’acquisition d’un socle commun de connaissances, de compétence et de culture est essentielle à la poursuite d’une scolarité au collège dans de bonnes conditions.
 
@@ -1822,7 +1756,6 @@ Le programme 141 « Enseignement scolaire public du second degré » relève du 
 Les crédits déployés visent à amener les élèves au niveau de compétences attendues en fin de formation initiale ainsi qu’à l’obtention des diplômes correspondants. L’enseignement secondaire est structuré en deux cycles complémentaires dispensés dans des établissements publics locaux d’enseignement (EPLE) distincts, relevant du collège et du lycée.
 
 <!-- p. 81 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 81 -->
 
 #### ÉVALUATION DES CRÉDITS CONSACRÉS À LA POLITIQUE DE SÉCURITÉ ROUTIÈRE
 
@@ -1854,7 +1787,6 @@ Ce programme porte les moyens humains et financiers de la gendarmerie nationale.
 L’action de la gendarmerie nationale a pour objet principal d’assurer la paix et la sécurité publique de manière permanente sur près de 96 % du territoire national, soit l’essentiel des axes routiers (plus de 900 000 km de voies). Elle consacre ainsi près de 8 % de son activité totale à des missions de sécurité routière.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Annexe au projet de loi de finances : Document de politique transversale -->
 
 L’action n° 02 du programme 152 est dédiée à la sécurité routière. Cette action se structure autour des missions de lutte contre l’insécurité routière et de gestion des flux de circulation. L’objectif de renforcement de l’efficacité dans la lutte contre l’insécurité routière repose sur une utilisation optimale des moyens dédiés adaptés aux comportements des usagers.
 
@@ -1889,7 +1821,6 @@ Les ETPT correspondent principalement à :
 Le programme 159 « Expertise, économie sociale et solidaire, information géographique et météorologie » regroupe les subventions pour charges de service public des trois opérateurs suivants : centre d’études et d’expertise pour les risques, l’environnement, la mobilité et l’aménagement (CEREMA), institut national de l’information géographique et forestière (IGN) et Météo-France.
 
 <!-- p. 83 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 83 -->
 
 Ces opérateurs, placés sous la tutelle du service de la recherche et de l’innovation (SRI) du ministère de la Transition écologique et de la Cohésion des territoires, interviennent sur des politiques transversales au service de la transition écologique, en s’appuyant fortement sur l’expertise scientifique et technique, et avec une forte dimension territoriale :
 
@@ -1922,7 +1853,6 @@ Les objectifs généraux retenus pour l’action « Conduite de la politique pé
 En outre, le ministère de la Justice contribue à l’effort interministériel en mettant un conseiller technique à la disposition de la DSR.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### ÉVALUATION DES CRÉDITS CONSACRÉS À LA POLITIQUE DE SÉCURITÉ ROUTIÈRE
 
@@ -1953,7 +1883,6 @@ La part des dépenses de fonctionnement courant concourant à la politique de s�
 Le programme 174 « Énergie, climat et après-mines » relève du ministère de la Transition énergétique. Il est placé sous la responsabilité du directeur général de l’énergie et du climat.
 
 <!-- p. 85 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 85 -->
 
 Les crédits portés par le programme « Énergie, climat et après-mines » concourent au financement de trois objectifs principaux :
 
@@ -1978,7 +1907,6 @@ Le SSMVM définit un plan de contrôle annuel, ce service est chargé de recevoi
 Le Ministère finance la location des centres de contrôles techniques, location qui est indispensable pour effectuer les opérations de réceptions de véhicules qui sont réalisées dans des installations privées dans le cadre de conventions. Le nombre de réceptions réalisées chaque année, qui dépend directement des demandes des particuliers et des professionnels, est de l’ordre de 25 500 par an.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P176 – Police nationale
 
@@ -2009,7 +1937,6 @@ L’action 3 « Sécurité routière » du programme « Police nationale » port
 Les coûts sont obtenus à partir des dépenses de personnel (actions 3 et 6 du programme) auxquelles sont ajoutés les coûts d’équipement, investissement et fonctionnement (HT2 – action 6 du programme) suivant les clefs de répartition calculées dans le cadre de la comptabilité analytique.
 
 <!-- p. 87 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 87 -->
 
 ### PROGRAMME P182 – Protection judiciaire de la jeunesse
 
@@ -2044,7 +1971,6 @@ Les crédits du programme 182 pris en compte dans le document de politique trans
 - les crédits de personnels correspondant à l’action éducative des personnels de la PJJ dans leur accompagnement au quotidien des mineurs sous main de justice. Il s’agit d’estimations. En 2024, l’ensemble de ces activités a mobilisé l’équivalent de 79,4 ETPT ;
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - les dépenses hors titre 2 correspondant au montant des subventions versées à des associations agissant en partenariat avec la DPJJ pour des actions de prévention menées en direction des mineurs. Il s’agit de dépenses d’intervention (Titre 6).
 
@@ -2083,7 +2009,6 @@ La part de la subvention pour charge de service public consommée dans le domain
 - 3. Aménager et protéger les territoires.
 
 <!-- p. 89 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 89 -->
 
 ### PROGRAMME P203 – Infrastructures et services de transports
 
@@ -2118,7 +2043,6 @@ Le programme 203 participe à l’objectif n° 4 via son action 04 qui comprend 
 - sous-action 04-02 « Entretien du réseau routier national » : financée par des crédits votés en loi de finances, elle correspond aux dépenses relatives à l’entretien courant et préventif, à l’exploitation du réseau routier national non concédé ainsi qu’aux frais de fonctionnement, dont ceux d’ingénierie, des directions interdépartementales des routes (DIR). Onze DIR et trois services d’outre-mer, en Guyane, à Mayotte et à Saint-Pierre-et-Miquelon, assurent cet entretien.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Action 50 « Transport routier », sous-action 50-03 « Contrôle du transport routier » La sous-action 50-03 du P203 participe également à cet objectif de sécurité routière en mettant en œuvre une politique de contrôle des différentes réglementations applicables au transport routier de marchandises et de voyageurs sur l’ensemble du réseau routier. Cette sous-action comprend :
 
@@ -2169,7 +2093,6 @@ Le programme 204 « Prévention, sécurité sanitaire et offre de soins » est p
 La contribution de la direction générale de la santé (DGS) à la politique de sécurité routière consiste essentiellement en une sensibilisation aux conséquences sanitaires et autres des usages nocifs de ces substances psychoactives (alcool et substances illicites). Cette politique axée sur l’information et la prévention vise à entraîner une diminution des usages nocifs des produits concernés.
 
 <!-- p. 91 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 91 -->
 
 La DGS participe au Conseil national de la sécurité routière (CNSR) et plus particulièrement à la commission « alcool, stupéfiants, vitesse ».
 
@@ -2200,7 +2123,6 @@ Ce programme est le « chef de file » du présent document de politique transve
 L’intégralité des crédits du programme 207 est mobilisée en faveur de la politique de sécurité routière.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P214 – Soutien de la politique de l'éducation nationale
 
@@ -2239,7 +2161,6 @@ Depuis le 1er janvier 2024, le Centre national d’enseignement à distance (CNE
 Le programme 216 « Conduite et pilotage des politiques de l’intérieur » relève du ministère de l’Intérieur. Il est sous la responsabilité du secrétaire général de ce ministère.
 
 <!-- p. 93 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 93 -->
 
 Ce programme porte les fonctions de pilotage du ministère de l’Intérieur au travers des activités d’état-major, d’expertise, de conseil et de contrôle qu’il assure. Il veille à la cohérence du soutien apporté par les fonctions support à dimension transversale exercées par le secrétariat général, assurant une gestion mutualisée de différentes prestations au profit des directions et services de l’ensemble du ministère. Il regroupe l’ensemble des crédits relatifs aux affaires juridiques et contentieuses du ministère, ceux du fonds interministériel de prévention de la délinquance (FIPD) et, depuis le 1er janvier 2020, les crédits de fonctionnement des secrétariats généraux pour l’administration du ministère de l’Intérieur (SGAMI), hors Île-de-France. Enfin, depuis le 1er janvier 2024, il porte les crédits de deux directions nouvellement créées conformément aux orientations figurant dans la loi d’orientation et de programmation du ministère de l’Intérieur (LOPMI) du 24 janvier 2023 : la direction de la transformation numérique (DTNUM) et la direction des entreprises et partenariats de sécurité et des armes (DEPSA).
 
@@ -2266,7 +2187,6 @@ Les dépenses consacrées à la politique « sécurité routière » par la sous
 L’organisation de ces recrutements engendre des dépenses de locations de salle et de formations des membres de jury aux techniques de recrutement. A celles-ci s’ajoutent les dépenses liées aux déplacements des membres de jury pour leur participation aux réunions préparatoires, aux épreuves orales, ainsi que le paiement de leurs vacations (sur le titre 2), l’organisation de préparations au bénéfice de tous les agents du ministère, quelle que soit leur zone géographique d’affectation. Ces préparations aux concours et examens sont réalisées dans le cadre d’un marché public conclu avec l’INSERR (Institut national de la sécurité routière et de la recherche).
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Dans le cadre du parcours du cycle supérieur d’études territoriales de niveau I (CSET I), il est consacré une demi-journée à la politique « sécurité routière » à destination des nouveaux directeurs de cabinet. Deux sessions par an sont organisées. Elles sont animées par des intervenants de la direction de la sécurité routière et un sous-préfet faisant part de son retour d’expérience. Ces demi-journées ne donnent lieu à aucune dépense.
 
@@ -2293,7 +2213,6 @@ c) Déterminants de la programmation 2025 :
 L’année 2025 est marquée par l’organisation de deux concours d’IPCSR3 à la demande de la Délégation à la sécurité routière, en raison de la dégradation des effectifs et des fortes tensions qui pèsent sur les délais d’attente pour passer l’examen.
 
 <!-- p. 95 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 95 -->
 
 Concernant le premier concours, 76 postes ont été ouverts. Ce sont 53 candidats externes qui ont été retenus sur la liste principale et 33 sur la liste complémentaire. En revanche, le jury n’a pas souhaité recruter au-delà de 12 candidats pour le concours interne en raison du niveau insuffisant. La liste complémentaire du concours externe pourra utilement être mobilisée pour combler les 11 postes manquants du concours interne. L’action de communication du BRPP a permis une légère augmentation du nombre d’inscrits (+2,69 %). Toutefois, il convient de relever que, structurellement, le taux de présence aux épreuves est bas (43,60 %). Concernant le second concours, il est actuellement en cours. Il a été autorisé pour un total de 27 postes (19 au concours externe et 8 au concours interne). L’organisation de ce second concours, non programmé initialement et donc non budgété, a impliqué une surcharge de travail et un surcoût financier.
 
@@ -2310,7 +2229,6 @@ Les dépenses d’action sociale sont financées principalement par des crédits
 Les dépenses Hors Titre 2 (870 k€) correspondent principalement aux dépenses d’action sociale (au prorata des effectifs gérés par la DRH), et s’inscrivent dans le cadre des différentes politiques sociales (médecine de prévention, restauration, arbre de Noël…). La dépense a légèrement augmenté par rapport à 2023 (+9 %), compte tenu des besoins en restauration collective.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P217 – Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables
 
@@ -2341,7 +2259,6 @@ S’agissant de l’action 217-08 intitulée « Personnels œuvrant pour les pol
 Au total, cela représente 41,8 % des agents rémunérés au titre de l’action 23 du programme 217.
 
 <!-- p. 97 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 97 -->
 
 ### PROGRAMME P219 – Sport
 
@@ -2374,7 +2291,6 @@ Le montant des crédits consacrés à cette politique est complété, depuis 202
 À titre exceptionnel, se sont ajoutés en 2024, 200 000 € à la FFC et à l’USEP pour mettre en œuvre le savoir-rouler dans les grandes villes (voir au-dessus).
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Ces crédits viennent en complément des actions financées par l’Agence nationale du sport dans le cadre des projets sportifs fédéraux, et des projets sportifs territoriaux pour lesquels des actions Savoir Rouler à Vélo sont éligibles depuis 2022.
 
@@ -2414,7 +2330,6 @@ Le ministère de l’Intérieur est chargé des missions relatives à la sécuri
 - d’autre part, les crédits de fonctionnement et d’investissement du réseau des préfectures, des sous-préfectures, des SGAR, des DDI et des DR sous l’autorité des préfets en France métropolitaine et dans les départements, régions, collectivités uniques d’outre-mer, les hauts commissariats et les administrations supérieures et la préfecture de police pour le département des Bouches-du-Rhône En matière de sécurité routière, le programme 354 participe au financement du service du permis de conduire en dédiant une partie des effectifs des préfectures à la gestion de ce titre.
 
 <!-- p. 99 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 99 -->
 
 L’instruction des dossiers de droits à conduire est effectuée dans un des 23 centres d’expertise et de ressources titres (CERT) dédiés aux droits à conduire (19 CERT en métropole, 3 en Outre-mer, 1 à la Préfecture de police de Paris qui ne relève pas du programme 354). La fabrication des titres relève de la compétence de l’ANTS qui a en charge le contrôle de la production et de la sécurisation des titres effectuées par l’Imprimerie nationale. Les missions de proximité restent assurées par chaque préfecture. Le programme 354 porte également les crédits de fonctionnement courant ainsi que les crédits immobiliers des personnels de la sécurité routière en poste dans les services déconcentrés.
 
@@ -2451,7 +2366,6 @@ L’évaluation de la contribution financière, de ces deux actions, à la sécu
 Le programme 751 « Structures et dispositifs de sécurité routière » relève du ministère de l’Intérieur. Il est placé sous la responsabilité de la déléguée à la sécurité routière.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Ce programme a pour finalité la lutte contre l’insécurité routière afin de réduire le nombre de personnes tuées ou blessées sur les routes en France. Il couvre l’action et les moyens mis en œuvre par l’État dans le cadre du système de contrôle automatisé, à l’exception des moyens humains nécessaires à la mise en œuvre des dispositifs mobiles et des moyens humains de l’État alloués au traitement automatisé des infractions.
 
@@ -2482,7 +2396,6 @@ Ce programme est dédié au développement du procès-verbal électronique (PVé
 L’intégralité des crédits du programme 753 est mobilisée en faveur de la politique de sécurité routière sous la forme d’une subvention pour charges de service public versée à l’Agence nationale de traitement automatisé des infractions (ANTAI).
 
 <!-- p. 101 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 101 -->
 
 ### PROGRAMME P754 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières
 
@@ -2509,7 +2422,6 @@ L’intégralité des crédits du programme 754 est considérée comme mobilisé
 # Annexes
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Programme d'études et de recherche
 
@@ -2558,7 +2470,6 @@ Pour répondre aux nouveaux enjeux de sécurité routière, la Délégation à l
 - les spécificités territoriales.
 
 <!-- p. 105 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 105 -->
 
 La Délégation à la sécurité routière publie ainsi, chaque année, un appel à projets qui s’adresse à toutes les communautés scientifiques et à tous les acteurs impliqués dans la recherche en matière de sécurité routière. Les études et recherches retenues à l’issue de cet appel à projets sont soutenues par le programme 207 « Sécurité et éducation routières » et le programme 751 « Structures et dispositifs de sécurité routière ».
 
@@ -2593,7 +2504,6 @@ Dans le cadre de son appel à projets d’études et de recherches adressé à t
 Évaluation de la somnolence et du risque accidentel dans une population de patients à risque, une cohorte en soins courants. Cette étude consiste en une évaluation des pratiques actuelles de mesure de la somnolence objective par test de maintien de l’éveil (TME). Le projet compare les résultats des TME à des modes de détection de la somnolence par questionnaire et/ou des tests automatisés. Les résultats permettront d’adresser les TME uniquement aux patients pour lesquels une somnolence sévère contre-indiquant la conduite est fortement suspectée. Les données produites cherchent à faire progresser les connaissances et la prévention du risque lié à la somnolence au volant.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - Ville 30 – Produire une méthodologie pour évaluer les effets du passage à 30 km/h. Produire des éléments de connaissances sur l’impact de la « ville 30 » : bilan socio-économique lorsque la taille de l’agglomération le permet, évaluation plus qualitative dans les autres cas (2023-2026) ;
 
@@ -2634,7 +2544,6 @@ Analyse du dispositif global de sécurité routière en Guadeloupe et accompagne
 - SPOTE : Spécificités des populations et impact des territoires sur le devenir intrahospitalier des victimes d’accidents de la route pris en charge en soins critiques en France entre 2013 et 2027 (2023-2027) ;
 
 <!-- p. 107 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 107 -->
 
 - Sécurité routière aux Antilles : représentation sociale de la conduite et du rapport au risque de la mobilité motorisée chez les guadeloupéens et martiniquais. Cibler les rapports à la conduite, au risque et au sentiment d’invulnérabilité chez les populations étudiées. Identifier des leviers de changements de comportements (2024-2026) ;
 
@@ -2675,7 +2584,6 @@ FOCUS : Prévalence NPS (2024-2025) Prévalence des nouveaux produits de synthè
 Le Centre d’études et d’expertise sur les risques, l’environnement, la mobilité et l’aménagement (CEREMA) intervient auprès de l’État, des collectivités et des entreprises pour les aider à agir en vue d’atteindre les objectifs de réduction de l’accidentalité en France. En application de la loi du 21 février 2022 relative à la différenciation, la décentralisation, la déconcentration et portant diverses mesures de simplification de l’action publique locale dite « loi 3DS », la modification statutaire de l’établissement par le décret n° 2022-897 du 16 juin 2022 a introduit la possibilité pour les collectivités territoriales et leurs groupements d’adhérer à l’établissement, de façon à pouvoir, sous certaines conditions, bénéficier de façon simplifiée de l’expertise du CEREMA.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Les principales études menées dans le cadre de la sécurité routière sont :
 
@@ -2722,7 +2630,6 @@ Les études menées par l’Université Gustave Eiffel recouvrent les 7 thémati
 \7. Le management de la sécurité routière, observation de l’insécurité routière.
 
 <!-- p. 109 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 109 -->
 
 ## Contentieux judiciaire de la sécurité routière
 
@@ -2741,7 +2648,6 @@ Le décret d’application concernant la forfaitisation des délits routiers a �
 Une expérimentation a été menée à compter de novembre 2018 auprès des unités de police et de gendarmerie de Rennes, Créteil et Lille avec une généralisation du dispositif pour l’ensemble du territoire national à compter du 14 janvier 2019. La forfaitisation de ces délits routiers a donné lieu à une circulaire DACG-DSJ du 16 novembre 2018 ainsi qu’à une dépêche DSJ du 16 janvier 2019 au jour de sa généralisation à l’ensemble du territoire national. Actuellement, les amendes forfaitaires délictuelles (AFD) ne sont ni inscrites au Casier judiciaire, ni saisies dans Cassiopée, mais sont depuis peu disponibles dans l’application de l’ANTAI. Le tableau ci-dessous fournit les volumes annuels d’AFD dressées par les services de police et de gendarmerie pour les infractions routières. En 2022, la part des AFD (sans contestation ni majoration du fait d’un paiement hors délais) parmi les reçues est de 21 %. Certaines amendes émises ne sont en effet pas reçues car le mis en cause ne peut pas être retrouvé (problème d’identité, d’adresse…). Ces AFD ne sont pas intégrées dans les indicateurs donnés dans la suite de ce rapport.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p110-t140 pages=110 -->
 - **Titre** : Nombre d’amendes forfaitaires délictuelles émises en matière de délits routiers par les services de police et de gendarmerie en 2023
@@ -2759,7 +2665,6 @@ Une expérimentation a été menée à compter de novembre 2018 auprès des unit
 En 2023, hors tribunaux de police, 227 000 condamnations ont sanctionné 328 600 infractions à la sécurité routière[1], ce qui représente 42 % de l’ensemble des condamnations. Les infractions liées au non-respect des règles de conduite constituent le principal groupe d’infractions sanctionnées, représentant 64 % des condamnations prononcées et 50 % des infractions sanctionnées en 2023, en matière de sécurité routière. Sur la même année, les infractions papiers représentent 27 % des condamnations et 38 % des infractions sanctionnées. Les infractions visant à faire obstacle aux contrôles, parmi lesquelles les délits de fuite et les refus d’obtempérer, représentent 5 % des condamnations et 8 % des infractions sanctionnées en 2023. Enfin, les atteintes corporelles involontaires par conducteur, avec ou sans état alcoolique ou usage de stupéfiants, pèsent pour 3 % des condamnations et 2 % des infractions sanctionnées.
 
 <!-- p. 111 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 111 -->
 
 #### Vue d’ensemble des condamnations et des infractions du contentieux de la circulation routière
 
@@ -2768,7 +2673,6 @@ Légende : sd : semi-définitive p : provisoire Pour faire face à l’augmentat
 En 2023, sur les 227 000 procédures, la proportion d’ordonnances pénales (139 400) est plus élevée (61 %), devant celles des jugements au tribunal (21 %, 47 200 jugements) et des ordonnances d’homologation dans le cas d’une CRPC (18 %, 40 300 ordonnances)
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### Contentieux de la circulation routière selon le type de procédure judiciaire en 2023
 
@@ -2779,7 +2683,6 @@ Par nature d’infraction, les condamnations par ordonnance pénale sont netteme
 La conduite en état alcoolique représente 48 % des infractions principales condamnées relatives aux règles de conduite en 2023 et 69 800 condamnations de ce contentieux ont été prononcées à titre d’infraction principale, dont 20 % en état de récidive légale. Entre 2000 et 2007, le nombre de condamnations pour conduite en état alcoolique a fortement augmenté avec notamment deux années de forte hausse en 2005 (+14 %) et en 2006 (+20 %), le maximum étant atteint en 2007 avec 154 800 condamnations. Depuis, le nombre de condamnations pour conduite en état alcoolique est tendanciellement orienté à la baisse.
 
 <!-- p. 113 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 113 -->
 
 Sur les 69 800 condamnations prononcées pour une infraction principale de conduite en état alcoolique en 2023, plus des trois-quarts (78 %) ne sanctionnent qu’une infraction. Pour les autres condamnations, sanctionnant plusieurs infractions, neuf sur dix relèvent du champ de la sécurité routière.
 
@@ -2798,14 +2701,12 @@ Afin de lutter efficacement contre les infractions routières, qu’elles soient
 Ainsi, depuis 2017, des ateliers réguliers réunissant l’ANTAI, la DACG, le parquet de Rennes et les autorités compétentes des Pays-Bas (pays partenaire de l’expérimentation) ont permis de mettre en œuvre des échanges dématérialisés de sanctions pécuniaires, dans un premier temps dans le sens France vers Pays-Bas, afin d’améliorer leur recouvrement - et partant de diminuer les commissions d’infractions à la sécurité routière. La DACG a été acteur à ce titre du projet E-Codex visant à concevoir un outil d’échanges dématérialisés entre les Pays-Bas et la France.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### Profil et caractéristiques des condamnés Caractéristiques des condamnés pour les infractions « papiers » en 2023
 
 En 2023, parmi les 19 200 condamnations prononcées pour des infractions de conduite d’un véhicule sans permis, neuf sur dix (92 %) concernait des hommes. L’âge médian au moment des faits des auteurs d’infractions papier est compris entre 28 et 32 ans selon le type d’infraction « papiers ». Près de quatre condamnations sur dix pour conduite d’un véhicule sans permis concernent des moins de 25 ans tandis que près de huit condamnations sur dix pour conduite malgré la suspension du permis de conduire sont à imputer à des personnes de plus de 25 ans.
 
 <!-- p. 115 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 115 -->
 
 #### Caractéristiques des condamnés pour conduite en état alcoolique, sous emprise de stupéfiants ou pour atteinte involontaire à la personne en 2023
 
@@ -2816,7 +2717,6 @@ L’implication du ministère de la Justice dans le contrôle automatisé, déci
 Le procès-verbal électronique, qui rationalise la chaîne de traitement contraventionnelle en diminuant les coûts de traitement, est désormais généralisé.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Annexe au projet de loi de finances : Document de politique transversale -->
 
 La saisie et la confiscation des véhicules impliqués dans des infractions routières sont pratiquées par les juridictions, en particulier en cas d’infractions commises en état de récidive légale. Dans sa circulaire de politique pénale générale du 1er octobre 2020, de même que dans sa circulaire du 20 juillet 2023 relative à la politique pénale en matière routière, le ministre de la Justice a encouragé les parquets à développer, notamment dans le cadre des rodéos urbains, les moyens nécessaires à une mise en œuvre rapide et systématique de la saisie des véhicules. Conscient des contraintes liées aux frais de justice générés par le gardiennage des véhicules saisis, le ministre de la Justice a, par circulaire du 18 juin 2021, invité les parquets à conclure, avec les collectivités publiques, des protocoles permettant la prise en charge, par les collectivités territoriales, à titre gracieux, des engins motorisés saisis dans le cadre des rodéos motorisés.
 
@@ -2843,7 +2743,6 @@ La loi du 18 novembre 2016 de modernisation de la justice du XXIe siècle a modi
 Décidée lors du Comité interministériel de sécurité routière du 2 octobre 2015, la création d’un fichier des assurés (FVA) a été introduite dans la loi de modernisation de la justice du XXIe siècle du 18 novembre 2016. Le décret n° 2018-644 du 20 juillet 2018 a précisé les modalités de constitution, d’alimentation et de consultation de ce fichier. Constitué par l’Association pour la gestion des informations sur le risque en assurance (AGIRA), ce fichier contient les informations relatives aux contrats souscrits par les assurés : l’immatriculation du véhicule, le nom de l’assureur et le numéro du contrat avec sa période de validité. Toutes ces données sont mises à la disposition des forces de l’ordre depuis le 1er janvier 2019. La création de ce fichier va de pair avec le contrôle de l’assurance des véhicules à partir du dispositif de contrôle automatisé prévu par le CISR du 2 octobre 2015. Le dispositif s’appuiera sur le fichier des véhicules assurés. Concrètement, dès lors qu’une contravention aura été constatée par le CACIR à partir d’un radar, le FVA sera consulté afin de vérifier si le véhicule incriminé était assuré. Dans le cas contraire, un avis d’amende forfaitaire délictuelle sera adressé au titulaire du certificat d’immatriculation, postérieurement à l’avis de contravention. Ce système donnera une efficacité majeure au FVA, en permettant le contrôle d’un très grand nombre de véhicules en circulation, soit tous ceux ayant fait l’objet d’une infraction constatée à l’aide d’un radar. La date de lancement du contrôle automatisé du défaut d’assurance n’est pas encore fixée. Une phase d’expérimentation et de prévention a déjà eu lieu entre la fin de l’année 2019 et le début de l’année 2020.
 
 <!-- p. 117 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 117 -->
 
 La loi de modernisation de la justice du XXIe siècle a créé une infraction (contravention de 4e classe) visant à réprimer les infractions commises avec des véhicules de société. L’article L.121-6 nouveau du Code de la route, dont les dispositions sont effectives depuis le 1er janvier 2017, prévoit en effet que lorsqu’une infraction à la vitesse maximale autorisée a été commise « avec un véhicule dont le titulaire du certificat d’immatriculation est une personne morale ou qui est détenu par une personne morale, le représentant légal de cette personne morale doit indiquer (…) dans un délai de quarante-cinq jours à compter de l’envoi ou de la remise de l’avis de contravention, à l’autorité mentionnée sur cet avis, l’identité et l’adresse de la personne physique qui conduisait ce véhicule, à moins qu’il n’établisse l’existence d’un vol, d’une usurpation de plaque d’immatriculation ou de tout autre événement de force majeure ». La DACG a diffusé une circulaire le 29 janvier 2019 concernant cette infraction.
 

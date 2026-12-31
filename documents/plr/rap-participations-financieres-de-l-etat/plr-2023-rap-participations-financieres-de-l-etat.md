@@ -102,7 +102,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Participations financières de l'État
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation du compte
 
@@ -145,7 +144,6 @@ e) les remboursements de créances résultant d’autres interventions financiè
 b) les dotations au Fonds de réserve pour les retraites ;
 
 <!-- p. 9 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 9 -->
 
 c) les augmentations de capital, les avances d’actionnaires et prêts assimilés, ainsi que les autres investissements financiers de nature patrimoniale de l’État ;
 
@@ -162,7 +160,6 @@ Ces cessions constituent de droit l’essentiel des recettes du compte, distinct
 Le Commissaire aux participations de l’État, directeur général du service à compétence nationale « Agence des participations de l’État » (APE), est responsable des deux programmes rattachés au compte.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Équilibre du compte et recettes
 
@@ -206,7 +203,6 @@ L’OPAS EDF, initiée en 2022, s’étant prolongée tout au long du 1er semest
 Ainsi, à l’issue du financement en 2023 (i) de l’OPAS d’EDF (5 200,80 M€), (ii) des opérations typées COVID (37,80 M€), le report de solde de 2022 sur 2023 s’élevait à un niveau intermédiaire de 1 507,95 M€.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 11 -->
 
 2de étape - Sur le report de solde restant et les recettes 2023, le financement des opérations hors OPAS EDF et hors COVID Les opérations hors OPAS EDF et hors COVID, représentant un montant total de 10 335,51 M€, ont bénéficié, pour leur financement, exclusivement des recettes perçues en 2023, ces dernières s’élevant à 13 215,32 M€, dont 3 500 M€ au titre de la reprise de dotation en numéraire initialement consentie à l’EPIC Bpifrance au titre du Fonds pour l’innovation et l’industrie (FII) en 2018. Dans ces conditions, il n’a par ailleurs pas été nécessaire de recourir à un abondement supplémentaire du CAS PFE à partir des crédits du programme 367 disponibles en 2023 (soit 2 000 M€).
 
@@ -219,7 +215,6 @@ La loi de finances initiale pour 2024 prévoyait une dotation auprès de la Cais
 Or, après l’encaissement d’une recette PIA de 1,83 M€ qui, en vertu de l’article 3.6 de la convention du 29 décembre 2015 entre l’État et la CDC relative au programme d’investissements d’avenir (action « Fonds de fonds de retournement »), devait être reversée à l’État à des fins de désendettement via le programme 732, un virement de 1 838 865 € (AE=CP) du programme 731 vers le programme 732 s’est avéré nécessaire, le programme 732 ne disposant plus d’aucun crédit disponible à l’issue de la première opération de désendettement à hauteur de 6 586 M€. C’est ainsi qu’au final, une dotation globale de 6 588 M€ a été versée à la Caisse de la dette publique en 2023.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### RECETTES CONSTATÉES ET JUSTIFICATION DES ÉCARTS
 
@@ -250,7 +245,6 @@ Le produit de la cession était initialement évalué à hauteur de 500 M€ (so
 - Versement de trois soultes en espèces d’un montant total de 9,82 € suite à la conversion en actions de 218 696 598 obligations à option de conversion et/ou d’échange en actions nouvelles et/ou existantes (OCEANEs) EDF détenues par l’État intervenue comme suit : 87 831 655 OCEANEs ont été converties le 22 février 2023 en 113 215 003 actions nouvelles avec versement d’une soulte en espèces de 3,5 €, puis 130 784 645 OCEANEs ont été converties le 24 mai 2023 en 168 581 407 actions nouvelles avec versement d’une soulte de 4,86 €, enfin 80 298 OCEANEs ont été converties le 13 juin 2023 en 103 504 actions nouvelles avec versement d’une soulte de 1,46 €.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 13 -->
 
 ###### B) Au titre du périmètre hors APE :
 
@@ -281,7 +275,6 @@ B) Au titre du périmètre hors APE : 0 €
 - Le reversement de produits suite à une réduction de capital de la société SOGEPA évalué à 29 M€ en PLF pour 2023 n’est pas intervenu.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ###### Ligne 04
 
@@ -320,7 +313,6 @@ Certains abondements ont été revus à la baisse dès lors que les opérations 
 Par ailleurs, aucun versement n’est intervenu sur le CAS PFE en provenance du programme 367 aux fins de financement d’opérations relevant du périmètre APE.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 15 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -354,7 +346,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -378,7 +369,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 17 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -408,7 +398,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 731 : Opérations en capital intéressant les participations financières de l'État
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -435,7 +424,6 @@ En 2023, l’État a poursuivi ses mesures d’accompagnement des entreprises po
 De manière plus ponctuelle et ciblée, l’État a également accompagné le groupe Air France-KLM au cours du 1er semestre 2023 dans les opérations de remboursement des aides en recapitalisation accordée en 2021 par l’État et ce afin d’en lever les contraintes opérationnelles associées. Dans le même temps, l’État a procédé à la souscription à de nouveaux TSS à durée indéterminée d’un montant total de 728 M€, l’ensemble de ces opérations permettant ainsi au groupe de retrouver ses marges de manœuvre dans un contexte de reprise rapide de l’activité du secteur aérien.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 21 -->
 
 1.2- Au-delà de la crise sanitaire, l’État a également été confronté au conflit russo-ukrainien qui, en amplifiant certains risques économiques et notamment les tensions énergétiques, a conduit l’État actionnaire à renforcer l’indépendance énergétique de la France à travers notamment la reprise du contrôle de l’intégralité du capital d’EDF pour 9,66 Md€.
 
@@ -456,7 +444,6 @@ En 2023, l’État actionnaire a poursuivi sa feuille de route pour intensifier 
 L’APE incite également à la prise en compte de critères RSE, notamment liés à l’impact carbone, dans les critères de rémunération variable des dirigeants. A la suite de l’envoi à toutes les entreprises du périmètre de l’APE d’une charte RSE en avril 2021, les premiers résultats s’avèrent très encourageants. Ainsi, 100 % des entreprises du portefeuille coté et 57 % du portefeuille non coté se sont dotées d’un objectif de réduction des gaz à effet de serre (GES). Pour 64 % des entreprises du portefeuille coté, cet objectif de réduction des GES est aligné avec l’Accord de Paris, et 27 % d’entre elles sont engagées dans la démarche de certification afin d’attester de cet alignement1. En fin d’année 2022, l’APE a pris toute sa part aux travaux relatifs au projet de loi « Industrie verte » et continue de s’engager en faveur de la transition écologique des entreprises de son périmètre.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 De la même façon, l’État actionnaire est attentif aux mécanismes mis en œuvre par les entités du portefeuille tels que la participation aux résultats, l’intéressement, l’actionnariat salarié, ainsi garants de la préservation de l’intérêt social et du partage de la valeur.
 
@@ -485,7 +472,6 @@ Enfin, ce programme n’appréhende pas les moyens humains et de fonctionnement 
 ##### INDICATEUR 2.2 : Taux des commissions versées par l'État à ses conseils
 
 <!-- p. 23 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 23 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -532,7 +518,6 @@ Les capitaux employés n’ont pas été déterminés à la date du présent rap
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Commentaires techniques
 
@@ -580,7 +565,6 @@ Par ailleurs, le TSR, en 2023, n’inclus plus EDF qui faisait l’objet d’une
 Le taux de rendement de l’actionnaire (TSR) représente l’enrichissement lié à la détention d’actions sur une période donnée : plus-value potentielle ou réalisée et perception de dividendes. Le rendement actionnarial total (TSR) du portefeuille coté de l’État (prenant en compte la variation des valeurs boursières, les produits de cession nets des investissements et les dividendes reçus) s’établit à +19,4 % en 2023 (hors EDF), proche de celui du CAC 40 (indice CAC 40 GR à +20,1 %), et proche de la performance du portefeuille de 2022 (+21,4 %).
 
 <!-- p. 25 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 25 -->
 
 Le TSR de l’État s’explique principalement par la bonne performance des cours des sociétés composant son portefeuille. En 2023, le portefeuille coté de l’État a réalisé une hausse de +15,7 %, et représentait une valeur totale de 50,2 milliards d’euros au 31 décembre 2023, à comparer avec le CAC 40 qui a été en hausse de +16,5 % sur la même période. Cela fait suite à la déjà très bonne performance du portefeuille coté de l’État en 2022 (+28,5 %, ou +10,6 % hors EDF vs. CAC 40 - 9,5 %). Parmi les lignes d’investissement coté de l’État, l’on peut noter :
 
@@ -613,7 +597,6 @@ Les entités, principales contributrices en matière de versement de dividendes 
 - FDJ : 54 M€ - LA POSTE : 36 M€
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 #### OBJECTIF 2 – Assurer le succès des opérations de cessions des participations financières
 
@@ -669,7 +652,6 @@ Commentaires techniques
 Source des données : contrats d’études préalables aux placements et contrats de placements
 
 <!-- p. 27 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 27 -->
 
 Mode de calcul :
 
@@ -696,7 +678,6 @@ Le taux des commissions versées par l’État à ses conseils est égal à : Mo
 Au titre de 2021, 2022 et 2023 : aucune opération de cession n’est retenue dans le calcul de l’indicateur.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation des crédits
 
@@ -747,7 +728,6 @@ Au titre de 2021, 2022 et 2023 : aucune opération de cession n’est retenue da
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 29 -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -790,7 +770,6 @@ Au titre de 2021, 2022 et 2023 : aucune opération de cession n’est retenue da
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p030-t222 pages=30 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -811,7 +790,6 @@ Au titre de 2021, 2022 et 2023 : aucune opération de cession n’est retenue da
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 31 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -842,7 +820,6 @@ Au titre de 2021, 2022 et 2023 : aucune opération de cession n’est retenue da
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Justification au premier euro
 
@@ -883,7 +860,6 @@ Au titre de 2021, 2022 et 2023 : aucune opération de cession n’est retenue da
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 33 -->
 
 <!-- tableau id=p033-t171 pages=33 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -917,7 +893,6 @@ Au titre de 2021, 2022 et 2023 : aucune opération de cession n’est retenue da
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Justification par action
 
@@ -953,7 +928,6 @@ L’État peut également procéder à des opérations en capital dans deux autr
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 35 -->
 
 Les opérations retracées à l’action 1 au titre de l’année 2022 intéressent les entités suivantes : Pour les entités relevant du périmètre APE : 888 M€ (exactement 888 417 745,76 €)
 
@@ -972,7 +946,6 @@ Dans ce contexte, l’État, conformément à l’arrêté en date du 15 juin 20
 - Financement des plans de transformation dans le secteur audiovisuel : 38 M€ (exactement 37 976 666 €) Conformément à l’arbitrage interministériel du 11 décembre 2018 concluant à un financement partiel du plan de transformation des sociétés de l’audiovisuel public et dans le cadre du plan de transformation de France Télévisions,
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Radio France et France Médias Monde engagé dès 2020, l’État a souscrit à sept augmentations de capital entre 2020 et 2022 réparties comme suit :
 
@@ -993,7 +966,6 @@ Radio France et France Médias Monde engagé dès 2020, l’État a souscrit à 
 - Banques multilatérales de développement (BIRD, SFI, BAfD, BOAD) : 136,44 M€ (exactement 136 441 069,76 €) - La France a pris l’engagement en 2011 de contribuer aux recapitalisations de plusieurs banques multilatérales de développement, engagement qui porte à la fois sur le montant des actions à souscrire et sur un calendrier de versement impératif. Ces recapitalisations sont réalisées à partir du CAS PFE. C’est au titre de cet engagement qu’est intervenu en 2023 un dernier versement auprès de la Banque ouest-africaine de développement (BOAD) à hauteur de 0,5 M€ (très exactement 487 837 €). Par la suite, en application de la décision du Conseil d’administration n° 019/2022/CA/BOAD du 20 septembre 2022, la France s’est engagée à participer à une nouvelle augmentation de capital de la Banque ouest africaine de développement (BOAD). En vertu de la loi n° 2021-1900 du 30 décembre 2021 de finances pour 2022 (Article 173) d’une part, de la loi n° 2022-1726 du 30 décembre 2022 de finances pour 2023 (Article 153) d’autre part, la France a été autorisée à souscrire effectivement au capital de la BOAD dans la limite d’un montant total de 70 M€ de nouvelles parts, dont 28 M€ de parts appelés et 42 M€ de parts appelables.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 37 -->
 
 Ainsi, conformément à l’instrument de souscription signée le 12 juin 2023, les parts sont libérées suivant un échéancier fixé pour la période 2023-2026 en quatre tranches égales d’un montant de 6,997 M€. En conséquence, un premier versement à hauteur de 6 997 410 € est intervenu au titre de cette seconde augmentation de capital le 19 juillet 2023.
 
@@ -1016,7 +988,6 @@ En application de la résolution n° 272 adoptée le 16 avril 2020 par le Consei
 - Agence française de développement : 150 M€ À partir du CAS « Participations financières de l’État » préalablement abondé en recettes via le programme 365, l’État a procédé, comme en 2021 et 2022, à un nouveau renforcement des fonds propres de l’AFD par voie de dotation en capital à hauteur de 150 M€. Parallèlement à ce versement, l’AFD a effectué un remboursement partiel anticipé à due concurrence de prêts de ressource à condition spéciale (RCS) octroyés via le programme 853. Cette conversion est essentielle au déploiement de l’activité de l’AFD, dans le respect du cadre prudentiel auquel elle est soumise en tant que société de financement (CRR2). En effet, du fait d’un changement réglementaire, les RCS ne sont plus prises en compte dans le calcul du ratio grands risques auquel l’agence est soumise depuis juin 2021.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p038-t161 pages=38 -->
 - **Titre** : ACTION 03 – Achats ou souscriptions de titres, parts ou droits de société
@@ -1053,7 +1024,6 @@ Pour rappel en 2022 :
 - Lancée le 24 novembre 2022 après avis conforme rendu par l’AMF le 22 novembre 2022, l’OPAS d’EDF, devait initialement être clôturée le 22 décembre 2022, soit au terme d’une période de 21 jours de négociation, à l’issue de laquelle l’État pouvait devenir détenteur à hauteur de 100 % du capital d’EDF.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 39 -->
 
 Or, à la suite du recours déposé devant la Cour d’appel de Paris le 2 décembre 2022 aux fins d’annulation de la décision de conformité de l’offre publique accompagné d’une demande de sursis à exécution de celle-ci, l’offre publique a été prorogée en application des dispositions de l’article 231-34 du règlement général, et s’est poursuivie sur le mois de décembre 2022, puis sur 2023.
 
@@ -1082,7 +1052,6 @@ Ainsi, l’OPAS EDF et le retrait obligatoire ont induit un coût total de 9 666
 En contrepartie du rachat par Air France-KLM auprès de l’État à hauteur de 728 M€ de 5 950 TSSDI de type NR6 auxquels l’État a souscrit en 2021 au titre des aides en recapitalisation accordées à la Société en période de crise sanitaire, l’État a souscrit à hauteur du même montant les 17 mars 2023 et 19 avril 2023 à 3204 TSS typés Mars 2023 et 4074 TSS typés Avril 2023, ces titres relevant d’un cadre juridique différent dépourvu des contraintes associées aux précédents TSS souscrits en 2021. L’ensemble de ces opérations ont permis à la société Air France-KLM de retrouver ses marges de manœuvre s’agissant notamment de l’usage des fonds levés lors de ses émissions de titres.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 - Exxelia : Achat d’une action Exxelia International : 3,51 € Conformément à l’arrêté du 24 mars 2023 décidant l’acquisition par l’État d’une participation au capital de la société Exxelia International SAS, l’État a acquis, le 11 avril 2023, une action de la société Exxelia International SAS auprès de la société Écho 1 SAS, au prix de 3,51 €.
 
@@ -1121,7 +1090,6 @@ Les dotations aux fonds publics de capital risque sont une illustration de ce ty
 Suite à la non reconduction du Programme 358 à la fin de la gestion 2022, le solde comptable dédié au financement des opérations typées COVID/RELANCE a été intégralement reporté sur le CAS PFE et réservé au Fonds Ace Aéro Partenaires, Fonds France Nucléaire, Fonds Automobile.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 41 -->
 
 Au 1er janvier 2023, le report de solde COVID/RELANCE s’est élevé à 234,675 M€ à partir duquel ont été financées les opérations suivantes :
 
@@ -1134,7 +1102,6 @@ Le portefeuille d’entreprises du fonds Ace Aéro Partenaires est maintenant co
 - Fonds France Nucléaire : 10 M€ Le Fonds France Nucléaire dont le gestionnaire de fonds est la société de gestion française SIPAREX, vise à accompagner les PME et ETI, majoritairement établies en France et possédant un savoir-faire important pour l’industrie nucléaire française. Il a pour objectif un montant de 200 M€ d’investissements et sera souscrit à hauteur de 100 M€ au maximum par l’État et à hauteur de 100 M€ par EDF. Il intervient principalement en minoritaire dans des opérations de financement en fonds propres ou quasi-fonds propres dans le cadre d’opérations de consolidation (fusion ou acquisition), de renforcement du capital (réorganisation ou restructuration) ou de croissance organique. Conformément à l’arrêté du 07 octobre 2021 du ministre de l’économie, des finances et de la relance, l’État a souscrit au Fonds France Nucléaire le 12 octobre 2021 à hauteur de 50 000 parts du Fonds pour un montant total de 50 M€. Au titre de cette souscription, deux libérations sont intervenues à ce jour pour un montant global de 20 M€, dont une libération à hauteur de 10 M€ le 26 octobre 2021 et la seconde libération à hauteur de 10 M€ le 24 mars 2023. À l’issue de ces opérations, le solde comptable disponible pour le financement des opérations COVID/Relance s’élève à 196,89 M€ (exactement 196 887 500 €).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 II - Concernant les opérations financées non typées COVID/RELANCE - Programmes d’investissements d’avenir (PIA 3 et PIA 4) et France 2030 : 1 990 M€ Dans le cadre des Programmes d’investissements d’avenir et de France 2030, et conformément aux décisions du Premier ministre, il a été procédé au versement d’un montant global de 1 990 M€ en 2023 imputable sur l’action n° 4, réparti entre les actions suivantes :
 
@@ -1157,7 +1124,6 @@ Or, afin de sécuriser durablement le tissu industriel des PME dans un contexte 
 À la suite de cette nouvelle souscription, une huitième libération est intervenue le 31 mars 2023 à hauteur de 10 M€ après abondement préalable du CAS PFE à due concurrence à partir du programme 144 « Environnement et prospective de la politique de Défense ».
 
 <!-- p. 43 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 43 -->
 
 ##### - Fonds Innovation Défense : 20 M€
 
@@ -1185,7 +1151,6 @@ Les opérations pouvant donner lieu à de tels frais ou commissions sont :
 -les cessions de titres, parts ou droits de sociétés détenus directement ; - les augmentations de capital, les avances d’actionnaire et prêts assimilés, ainsi que les autres investissements financiers de nature patrimoniale de l’État ; - les achats ou souscriptions de titres, de parts ou droits de sociétés.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p044-t152 pages=44 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1233,7 +1198,6 @@ c) 0,52 M€ versés à la Société Générale au titre du remboursement des fr
 # PROGRAMME 732 : Désendettement de l'État et d'établissements publics de l'État
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1260,7 +1224,6 @@ Tandis que la part affectée à l’apurement de la dette née de la crise sanit
 Parallèlement, et comme indiqué dans le paragraphe « Équilibre du compte et recettes », une dotation supplémentaire de 1,83 M€ (exactement 1 838 865 €) a également été versée à la Caisse de la dette publique le 14 décembre 2023 au titre du désendettement de l’État (hors périmètre Covid). Cette dotation supplémentaire fait suite à l’encaissement, sur le CAS PFE, d’une recette PIA de 1,83 M€ au titre des programmes d’investissements d’avenir (action « fonds de fonds de retournement ») destinée à être reversée à l’État à des fins de désendettement conformément à l’article 3.6 de la convention du 29 décembre 2015 entre l’État et la Caisse des dépôts et consignations. Les crédits correspondants ont été positionnés sur le P732 à partir du P731 par décret de virement.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 47 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -1271,7 +1234,6 @@ Parallèlement, et comme indiqué dans le paragraphe « Équilibre du compte et 
 ##### INDICATEUR 1.2 : Part des ressources consacrées au désendettement de l'État et d'administrations publiques
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1316,7 +1278,6 @@ A ce premier désendettement, s’est ajouté un second versement auprès de la 
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 49 -->
 
 Commentaires techniques
 
@@ -1333,7 +1294,6 @@ Lors de l’établissement de la cible à hauteur de 62,54 %, le niveau de réin
 Au titre de l’exécution 2023, le niveau d’investissement a été moindre qu’attendu, soit 8 985,8 M€ alors que le niveau de désendettement a été légèrement supérieur à celui prévue, soit 6 588 M€, augmentant ainsi le ratio désendettement/réinvestissement.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation des crédits
 
@@ -1368,7 +1328,6 @@ Au titre de l’exécution 2023, le niveau d’investissement a été moindre qu
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 51 -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1410,7 +1369,6 @@ Au titre de l’exécution 2023, le niveau d’investissement a été moindre qu
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1432,7 +1390,6 @@ Au titre de l’exécution 2023, le niveau d’investissement a été moindre qu
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 53 -->
 
 ## Justification au premier euro
 
@@ -1465,7 +1422,6 @@ Au titre de l’exécution 2023, le niveau d’investissement a été moindre qu
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p054-t171 pages=54 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1499,7 +1455,6 @@ Au titre de l’exécution 2023, le niveau d’investissement a été moindre qu
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 55 -->
-<!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 55 -->
 
 ### Justification par action
 
@@ -1523,7 +1478,6 @@ Or comme indiqué précédemment, ces cessions ont été momentanément interrom
 Pour autant, eu égard à la nécessité d’amortir la dette de l’État liée à la crise sanitaire liée à la Covid-19, la Caisse de la dette publique (CDP) devrait se voir dotée de ressources en capital au cours des prochaines années, afin de contribuer à l’amortissement de cette dette. À titre exceptionnel et compte tenu de la forte incidence budgétaire des dotations correspondantes, ainsi que d’un contexte de marché conjoncturellement peu propice à la réalisation de cessions, les dépenses réalisées à ce titre à partir du programme 732 pourront se voir financées par des abondements budgétaires, réalisés au moyen du programme 369 du budget général, intitulé « Amortissement de la dette de l’État liée à la Covid-19 ».
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p056-t152 pages=56 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE

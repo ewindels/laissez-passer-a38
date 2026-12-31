@@ -155,7 +155,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Transformation et fonction publiques
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -180,7 +179,6 @@ En 2025, dans le contexte de consolidation de son rôle stratégique liée notam
 En matière de formation des fonctionnaires, l’année 2025 a été marquée par la réforme de la scolarité des instituts régionaux d’administration (IRA), destinée à augmenter le nombre d’élèves pour répondre aux besoins des administrations. Dans ce cadre, un nouveau site de l’IRA de Lille a ouvert à Nanterre en octobre 2025 afin d’optimiser l’exploitation du vivier de candidats potentiels en Île-de-France.
 
 <!-- p. 9 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 9 -->
 
 Les crédits d’action sociale interministérielle financent plusieurs dispositifs destinés à améliorer les conditions de vie des agents publics : chèques-vacances, chèque emploi service universel pour la garde d’enfants, aide à l’installation des personnels de l’État, réservation de places en crèche ou de logements. A la suite du décret du 17 juin 2024 instaurant la rente temporaire d’éducation et la rente viagère pour handicap au bénéfice des ayants droit des agents de l’État, celles-ci sont rattachées au programme. Les travaux conduits en 2025 par le CISIRH ont permis de poursuivre la transformation numérique de la gestion des ressources humaines de l’État avec l’extension du système d’information RenoiRH, la généralisation progressive de l’outil d’évaluation professionnelle Estève et le développement de nouveaux services numériques, dont l’offre « RenoiRH Paie » destinée aux établissements publics.
 
@@ -197,14 +195,12 @@ L’année 2025 a été marquée par l’engagement de la DITP dans l’exercice
 La DITP soutient la transformation des administrations à travers le fonds pour la transformation de l’action publique (FTAP) qui finance des projets structurants dans les domaines de la transformation numérique, de la simplification des démarches et de la modernisation des organisations. Parmi les projets ayant produit des résultats significatifs en 2025 figurent notamment Telemac pour la modernisation des contrôles douaniers, France Identité Numérique pour l’identification sécurisée en ligne et le programme LIDAR de l’IGN pour la production de données géographiques en open data. Au sein du programme 368, l’année 2025 a vu la poursuite de la montée en charge de l’Agence de conseil interne de l’État, qui accompagne les grands chantiers de transformation.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLRG – RAP – Budget général / Budget annexe -->
 
 Le programme interministériel « Services Publics + » poursuit son déploiement afin d’instaurer une démarche d’amélioration continue du service rendu aux usagers. La plateforme associée permet de publier les résultats de qualité de service et de recueillir les retours des usagers via le dispositif « Je donne mon avis ». En 2025, le nouveau « Label Services Publics + » a été attribué à vingt-six services représentant centre-trente-quatre points de contact avec le public.
 
 La DITP œuvre également à l’amélioration de l’accessibilité des services publics. Le « plan téléphone », lancé en 2023, vise notamment à atteindre un taux de décroché de 85 % pour l’accueil téléphonique des administrations. La simplification administrative constitue enfin un levier majeur d’efficacité. Le dispositif « France Simplification », piloté avec les préfets, permet d’identifier et de résoudre les difficultés rencontrées localement dans la mise en œuvre des politiques publiques. En 2025, cinq-cent-vingt dossiers ont été traités, dont quatre-cent-vingt-trois résolus.
 
 <!-- p. 11 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 11 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -249,7 +245,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION
 
@@ -291,7 +286,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 13 -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE
 
@@ -355,14 +349,12 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- p. 15 -->
 
 # PROGRAMME 348 : Performance et résilience des bâtiments de l'État et de ses opérateurs
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -385,7 +377,6 @@ L’année 2025 a permis la livraison des opérations d’Alençon, Bar-le-Duc, 
 Le programme 348 a progressivement, au cours des exercices budgétaires suivants, élargi son périmètre d’intervention par la prise en charge du financement de nouveaux types d’opérations immobilières en réponse aux nouveaux objectifs édictés par la transition écologique. Depuis 2023, le périmètre du programme a été élargi aux établissements publics nationaux et opérateurs de l’État. Il est également le support budgétaire des mesures « Résilience II » pour un montant total d’opérations de 150 M€ et « Nouveaux Espaces de Travail I » pour un montant total d’opérations initialement retenues de 27 M€ :
 
 <!-- p. 17 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 17 -->
 
 - Lancée dans le cadre du plan de sobriété énergétique du Gouvernement, la mesure Résilience II était destinée à concourir à une accélération de la sortie des énergies fossiles. La direction de l’immobilier de l’État a retenu des projets de travaux à gains énergétiques rapides (via la mise en œuvre d’opérations telles que, par exemple, le remplacement d’équipements de chauffage, de travaux d’isolation, du changement de systèmes d’éclairage ou l’installation de panneaux photovoltaïques…) et a financé une prestation réalisée par une société d’État, l’agence de gestion de l’immobilier de l’État (AGILE) au profit des services demandeurs aux fins d’économies d’énergie ;
 
@@ -406,14 +397,12 @@ Pour sa mise œuvre, un nouvel appel à projets « transition écologique » a �
 ##### INDICATEUR 1.2 : Optimisation de la surface occupée
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### OBJECTIF 2 : S'assurer de l'efficience des projets financés
 
 ##### INDICATEUR 2.1 : Efficience énergétique - Coût du kwhep économisé
 
 <!-- p. 19 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 19 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -448,7 +437,6 @@ Les économies d’énergie attendues à la livraison de l’ensemble des projet
 Sur la base des remontées des porteurs de projets, les économies d’énergie prévues à l’issue de l’achèvement des projets sont estimées à 127 700 000 kilowattheures (kWh) d’énergie primaire à ce stade. Si cet indicateur présente une baisse par rapport aux années précédant l’année 2024 (qui affichaient alors un objectif d’économies d’énergie de 127 800 000 kWh d’énergie primaire) c’est en raison du retrait des projets de rénovation des cités administratives de Melun, de Brest et de Tours (2023), lesquels ne peuvent donc plus contribuer à l’objectif d’économie d’énergie. La cible 2026 reprend la donnée 2024 et la donnée 2025, le périmètre ne devant plus évoluer.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLRG – RAP – Budget général / Budget annexe -->
 
 Dans une moindre mesure, les variations de performance énergétique observables sur chacune des 36 opérations en cours, affectent les gains attendus, du fait des modifications qui peuvent leur être apportées.
 
@@ -479,7 +467,6 @@ L’indicateur ne porte, à ce stade, que sur le plan pluriannuel de rénovation
 Les évolutions de l’indicateur mettent en évidence les modifications de périmètre global entre la situation initiale et la situation à la livraison des projets. Pour 2025 et la cible 2026, le résultat de l’estimation est de 240 137 m² SUB optimisés, cette estimation n’ayant ainsi pas évolué depuis les projections faites fin 2023. A terme, le suivi des projets mis en place par la DIE vise au minimum le maintien de l’objectif défini initialement de 239 000 m² libérés sur l’ensemble de la durée du programme.
 
 <!-- p. 21 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 21 -->
 
 #### OBJECTIF 2 – S'assurer de l'efficience des projets financés
 
@@ -512,7 +499,6 @@ Cet indicateur ne se prête pas non plus à une mesure annuelle (d’où la qual
 Sur la base des remontées des porteurs de projet, l’estimation actualisée du coût du kilowattheure économisé est de 7,9 €/ kWh économisé. La variation de ce coût à la hausse (les années précédant 2024 tablant sur un coût du kWh économisé de 7,8 €/ kWh) s’explique par le retrait des projets de Melun, de Brest et de Tours. La cible 2026 reprend la donnée 2025, le périmètre ne devant plus évoluer.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits
 
@@ -559,7 +545,6 @@ Sur la base des remontées des porteurs de projet, l’estimation actualisée du
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 23 -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -621,7 +606,6 @@ Sur la base des remontées des porteurs de projet, l’estimation actualisée du
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES MOUVEMENTS DE CREDITS (HORS DECRET DE SERVICES VOTES)
 
@@ -644,7 +628,6 @@ Sur la base des remontées des porteurs de projet, l’estimation actualisée du
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 25 -->
 
 <!-- tableau id=p025-t136 pages=25 -->
 - **Titre** : DECRETS D'ANNULATION
@@ -694,7 +677,6 @@ Sur la base des remontées des porteurs de projet, l’estimation actualisée du
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -725,7 +707,6 @@ Sur la base des remontées des porteurs de projet, l’estimation actualisée du
 Les 337,8 M€ consommés en AE à partir de cette action ont été majoritairement mobilisés pour l’engagement des travaux de rénovation de la tour existante du centre administratif départemental (CAD) de Nanterre (263,9 M€) ainsi que pour l’engagement d’opérations immobilières rattachées au volet 2024 de la mesure « transition écologique ». Parmi ces dernières, deux opérations d’ampleur se distinguent particulièrement : l’acquisition de l’immeuble Newdelec situé à Marseille et destiné, à accueillir le futur centre des Finances Publiques dit « Saint-Charles » (16,3 M€) et l’opération visant à reloger les services de la direction nationale de la vérification des situations fiscales (DNVSF) sur un site domanial unique situé dans le 11e arrondissement de Paris (13,3 M€). C’est par ailleurs au niveau de cette action 12 que s’apprécie l’achèvement de la mesure « Rénovation des cités administratives et des sites multi-occupants » avec une consommation qui s’atténue progressivement d’un exercice budgétaire à l’autre et un montant total d’engagements réalisés au 31 décembre 2025 qui se situe légèrement au-deçà des 10 M€. La mise en œuvre du projet de rénovation du CAD de Nanterre transparaît également au niveau de l’action 13 « Acquisitions, construction » avec une construction réalisée au profit de cette opération qui représente un montant engagé de 36,8 M€ pour un total de 50,9 M€ consommés au niveau de cette action. Le projet de restructuration de la cité de Nanterre est en effet constitué de la rénovation et restructuration de la tour existante mais également la construction d’une nouvelle tour plus petite sur un terrain libre du site pour en optimiser l’usage. Au total, en incluant également les 33 M€ d’études également imputés sur l’action 11, 334 M€ auront été engagés en 2025 sur le P348 pour le projet de Nanterre.
 
 <!-- p. 27 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 27 -->
 
 L’action 14 « Résilience » est en revanche marquée par un niveau d’engagements plutôt modéré qui s’explique par la configuration de cette action réservée à la mise en œuvre d’opérations de moindre ampleur, telles que les opérations dites opérations « à gains énergétiques rapides » et/ou en voie d’achèvement. Ces opérations, moins coûteuses que des opérations de rénovation lourde, appartiennent aux deux mesures lancées en 2023 (« Résilience II » et « Nouveaux Espaces de Travail I ») ainsi qu’aux opérations de type « opérations à gains énergétiques rapides » et « Nouveaux espaces de travail II » prévues dans le cadre de la mesure « transition écologique ». Un montant de 380 M€ en AE apparaît non consommé au 31 décembre 2025 (« Crédits ouverts – crédits consommés »). Ce montant de 380 M€ est notamment constitué, à hauteur de 312 M€, de crédits rendus immobilisables suite aux opérations de « blocages » et de « réservations » réalisées pour un montant équivalent dans le système d’information financière Chorus.
 
@@ -754,7 +735,6 @@ La loi de finances de fin de gestion pour 2025 a donné lieu à une annulation d
 Aucun crédit typé « fonds de concours » ou « attribution de produit » n’a été ouvert sur le P348 au cours de l’année 2025.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p028-t151 pages=28 -->
 - **Titre** : RESERVE DE PRECAUTION ET FONGIBILITE
@@ -770,7 +750,6 @@ Aucun crédit typé « fonds de concours » ou « attribution de produit » n’
 La réserve disponible, avant mise en place du schéma de fin de gestion (loi de finances de fin de gestion), de 312 162 953 € en AE, fait partie des 380 002 411 € en AE apparaissant ouverts mais non consommés au 31/12/2025 (« Crédits ouverts - crédits consommés »).
 
 <!-- p. 29 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 29 -->
 
 ### Dépenses pluriannuelles
 
@@ -806,7 +785,6 @@ La réserve disponible, avant mise en place du schéma de fin de gestion (loi de
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLRG – RAP – Budget général / Budget annexe -->
 
 83 % des Crédits de Paiement ouverts au titre de l’exercice budgétaire 2025 ont été consommés.
 
@@ -825,7 +803,6 @@ A contrario les 263,9 M€ engagés à partir de l’action 12 (« Travaux et gr
 Selon les estimations, sur la totalité des CP ouverts en 2026, 183 M€ devraient être consacrés aux paiements d’engagements juridiques non couverts au 31/12/2025.
 
 <!-- p. 31 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 31 -->
 
 ### Justification par action
 
@@ -869,7 +846,6 @@ Le P348 ne contribue pas au financement du plan de relance.
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLRG – RAP – Budget général / Budget annexe -->
 
 Les 7 M€ d’engagements en crédits « Études » prévus en loi de finances initiale avaient été positionnés en titre 3 (« Dépenses de fonctionnement ») dans la mesure où ces crédits visaient essentiellement à financer des études à programmer bien amont de l’élaboration de projets immobiliers, le résultat de ces études devant orienter les responsables régionaux de la politique immobilière de l’État dans la définition de leur stratégie immobilière.
 
@@ -907,7 +883,6 @@ Les 337,8 M€ engagés ont notamment contribué au financement :
 Le P348 ne contribue pas au financement du plan de relance.
 
 <!-- p. 33 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 33 -->
 
 <!-- tableau id=p033-t157 pages=33 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -945,7 +920,6 @@ La réalité des engagements fait apparaître un montant de 50,9 M€ consommé 
 Les 36,8 M€ engagés au titre de la rénovation du CAD de Nanterre résultent de la passation des marchés de travaux pour la construction du bâtiment neuf de 8 000 m² qui doit être érigé au pied de la tour historique et qui a vocation à accueillir des services recevant du public tels qu’un accueil général ou les services départementaux des finances publiques et de l’éducation nationale. L’opération de Nanterre a été intégralement budgétée sur l’action 12 en programmation initiale, mais a été répartie ensuite entre trois actions en exécution en fonction de la typologie des différentes phases de l’opération globale.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p034-t209 pages=34 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -980,7 +954,6 @@ Les dépenses d’acquisitions ou constructions relevant des dépenses d’inves
 Un montant d’engagements de 1,1 M€ figure en titre 7 (« Dépenses d’opérations financières ») : il s’agit d’un engagement réalisé par le ministère de l’enseignement supérieur, de la recherche et de l’espace au titre d’un projet appartenant au volet 2025 de la mesure « transition écologique ».
 
 <!-- p. 35 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 35 -->
 
 <!-- tableau id=p035-t167 pages=35 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 14 – Résilience
@@ -1027,12 +1000,10 @@ Le P348 ne contribue pas au financement du plan de relance.
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLRG – RAP – Budget général / Budget annexe -->
 
 Les opérations immobilières financées à partir de l’action 14 (« Résilience ») étant par nature des opérations d’investissement, l’essentiel des crédits consommés à partir de cette action ont été imputés en titre 5 (« Dépenses d’investissement »). Les 4,5 M € engagés en titre 3 (« Dépenses de fonctionnement ») ont été majoritairement engagés en tant que dépenses accessoires de type « travaux électriques », ou de « maintenance/installation chauffage ventilation climatisation » par exemple. Le retrait de 19 M€ apparaissant en titre 7 (« Dépenses d’opérations financières ») est directement lié à une opération de ré-imputation en titre budgétaire 53 (« Subvention pour charges d’investissement ») de dépenses initialement imputées en titre 72 (« Dotations en fonds propres »).
 
 <!-- p. 37 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 37 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1167,7 +1138,6 @@ Les opérations immobilières financées à partir de l’action 14 (« Résilie
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLRG – RAP – Budget général / Budget annexe -->
 
 Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025, leur réalisation 2024 est sans objet. La totalité des 23 M€ en AE de versements effectués auprès des établissements publics nationaux ou opérateurs en 2025 relève du volet 2024 et du volet 2025 de la mesure « transition écologique ».
 
@@ -1176,7 +1146,6 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025
 # PROGRAMME 349 : Transformation publique
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1211,7 +1180,6 @@ L’amélioration de la qualité de service constitue un axe structurant de l’
 L’année 2025 a été marquée par le déploiement du « Label Services Publics + » qui, à l’issue d’un audit externe, garantit la conformité au programme et reconnaît les résultats obtenus par les services publics candidats. Il a été décerné à 26 services, recouvrant 134 points de contact avec le public à date, avec une forte participation de la DGFIP, des URSAFF et des France Services.
 
 <!-- p. 43 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 43 -->
 
 Les actions conduites par la DITP visent également à améliorer l’accès aux services publics. Lancé en 2023, le plan téléphone vise un taux de décroché hors serveur vocal interactif de 85 %, la systématisation de la mesure de la satisfaction téléphonique, le développement des rendez-vous téléphoniques et du rappel des usagers. Deux ans après son lancement, le plan téléphone montre des résultats concrets, mesurés via des indicateurs harmonisés et publiés sur Services Publics+. Ainsi, entre le deuxième trimestre 2023 et le deuxième trimestre 2025, le taux de décroché global est passé de 77,6 % à 81,8 %. Le taux de satisfaction moyen a augmenté de 4 points pour atteindre 86 % en 2025.
 
@@ -1228,7 +1196,6 @@ Première ligne de France Simplification, les préfets pilotent les transformati
 Sur demande du Gouvernement, la DITP a lancé une initiative pour mieux piloter les démarches administratives. Un groupe interministériel a redéfini la procédure d’homologation, ajusté les critères d’exigence et testé la pertinence via une expérimentation avec des administrations pilotes. Les réflexions ont notamment abouti à la création du RIDA (Répertoire interministériel des démarches administratives), outil numérique pour suivre les démarches, homologuer en flux et simplifier le stock.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 4. Accélérer les projets à fort impact des administrations avec l’appui de ses équipes de consultants internes et d’experts, ainsi que du Fonds pour la transformation de l’action publique (FTAP)
 
@@ -1269,14 +1236,12 @@ La progression des effectifs de l’agence de conseil interne de l’État s’e
 ##### INDICATEUR 4.1 : Nombre annuel de visiteurs uniques du site internet et mobile Services Publics +
 
 <!-- p. 45 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 45 -->
 
 ##### OBJECTIF 5 : Proposer une offre de service de conseil interne à l’Etat adaptée aux besoins des administrations
 
 ##### INDICATEUR 5.1 : Note d’appréciation des interventions mises en œuvre par les consultants internes de la DITP auprès des autres administrations
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1314,7 +1279,6 @@ Mode de calcul : Ratio du nombre de projets pour lesquels le contrat est signé 
 Dans l’attente d’une décision en Comité interministériel de la transformation publique (CITP), aucun comité d’investissement du FTAP ne s’est tenu en 2025 pour sélectionner de nouveaux projets. Le CITP prévu en octobre 2025 ne s’est pas tenu en raison de la démission du gouvernement, le FTAP s’est consacré en 2025 au financement et à l’accompagnement des 35 projets en cours ainsi qu’à la réalisation du suivi d’impact et des bilans des projets achevés.
 
 <!-- p. 47 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 47 -->
 
 #### OBJECTIF 2 – S'assurer de l'efficacité des projets financés
 
@@ -1361,7 +1325,6 @@ En conséquence, parmi les 149 projets retenus jusqu’à la fin 2023, le taux p
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLRG – RAP – Budget général / Budget annexe -->
 
 Commentaires techniques
 
@@ -1394,7 +1357,6 @@ Certains projets ont aussi permis d’augmenter le niveau de ressources perçues
 Sur un montant de 859 M€ de crédits programmés dans les contrats de transformation, 764 M€ auront été effectivement investis (dont 33 M€ dans des projets finalement abandonnés). Cela conduit à un ratio global de 1,1 euro d’économie par euro investi (818 M€ / 764 M€) sur l’ensemble du portefeuille de projets FTAP. Ce ratio est conforme à la prescription du CITP et à l’engagement d’un euro d’économies pérennes pour un euro investi par le FTAP. Les économies ont été révisées à la baisse par rapport à ce qui était initialement annoncé, ce ratio est ainsi en léger recul par rapport aux années précédentes mais plus robuste et mieux justifié.
 
 <!-- p. 49 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 49 -->
 
 Le suivi d’impact étant prévu jusque 3 ans après la fin du contrat, la matérialisation des économies interviendra au moins jusqu’en 2029.
 
@@ -1439,7 +1401,6 @@ Commentaires techniques
 Sources des données : base de données des outils de pilotage. Le taux de complétude se calcule à partir des deux champs « Synthèse » et « Météo » à remplir par toutes les préfectures (région et département) pour les réformes prioritaires faisant l’objet d’un pilotage territorial et par les administrations centrales sur leurs chantiers prioritaires.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLRG – RAP – Budget général / Budget annexe -->
 
 Mode de calcul : nombre de champs synthèse et météo complétés par les préfectures ou les administrations centrales / nombre total de champs synthèse et météo disponible pour l’ensemble des territoires.
 
@@ -1482,7 +1443,6 @@ La cible présentée pour 2025 était de 2 500 000 VU et le constaté est supér
 - 136 600 expériences déposées depuis la mise en ligne du site en sept 2021 (en forte progression)
 
 <!-- p. 51 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 51 -->
 
 - 1.5 M réactions d’usagers ayant vécus une expérience similaire aux expériences publiées (en forte progression).
 
@@ -1515,7 +1475,6 @@ Source des données : Enquête qualitative adressée aux bénéficiaires des mis
 Mode de calcul : Moyenne de l’évaluation globale de la qualité d’intervention de la DITP sur un ensemble de 30 missions conduites par la DITP au bénéfice des administrations en 2025. Les 15 retours reçus au 1er avril 2026 concernent 14 missions entièrement internalisées et une menée avec l’appui d’un prestataire externe.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -1526,7 +1485,6 @@ Au 1er avril 2026, 30 questionnaires ont été adressées et 15 réponses ont é
 L’échantillon des réponses parvenues ne représente que la moitié des questionnaires envoyés, et cet résultat d’indicateur sera donc complété à l’occasion du PAP 2027.
 
 <!-- p. 53 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 53 -->
 
 ## Présentation des crédits
 
@@ -1569,7 +1527,6 @@ L’échantillon des réponses parvenues ne représente que la moitié des quest
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -1632,7 +1589,6 @@ L’échantillon des réponses parvenues ne représente que la moitié des quest
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 55 -->
 
 <!-- tableau id=p055-t411 pages=55 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -1656,7 +1612,6 @@ L’échantillon des réponses parvenues ne représente que la moitié des quest
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p056-t136 pages=56 -->
 - **Titre** : ARRETES DE REPORT DE FDC
@@ -1703,7 +1658,6 @@ L’échantillon des réponses parvenues ne représente que la moitié des quest
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 57 -->
 
 ## Justification au premier euro
 
@@ -1748,7 +1702,6 @@ Cette diminution fait suite à l’adoption de deux amendements :
 - amendement adopté en CMP pour 2,5 M€ AE/CP prélevés sur le FTAP au P349 afin de financer une mesure visant à faciliter l’accès au logement des agents publics à l’action 2 « Action sociale interministérielle » du programme 148 « Fonction publique ».
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### MODIFICATIONS DE MAQUETTE
 
@@ -1773,7 +1726,6 @@ Le programme 349 a bénéficié du rattachement de 0,14 M€ au fonds de concour
 Par ailleurs, le programme 349 a bénéficié de reports sur le fonds de concours 1-2-00774 dévolu au PIA pour 0,66 M€. Le responsable de programme 349 a reçu confirmation, de la part du SGPI et de la Caisse des dépôts, de l’impossibilité de redéployer ces crédits, mais trop tardivement pour les restituer en fin de gestion 2025. Ils seront donc de nouveau reportés, puis rétrocédés en 2026.
 
 <!-- p. 59 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 59 -->
 
 <!-- tableau id=p059-t151 pages=59 -->
 - **Titre** : RESERVE DE PRECAUTION ET FONGIBILITE
@@ -1789,7 +1741,6 @@ Par ailleurs, le programme 349 a bénéficié de reports sur le fonds de concour
 La réserve HT2 a été annulée en cours de gestion pour 3,8 M€ en AE et 5,6 M€ en CP par le décret n° 2025-374 du 25 avril 2025 portant annulation de crédit (ECOB2512406D). La loi de finances n° 2025-1173 du 8 décembre 2025 de finances de fin de gestion pour 2025 a annulé 24,1 M€ en AE et 28,9 M€ en CP hors titre 2, mais n’a pas eu d’impact sur le 1 M€ de titre 2 disponible non programmé au P349.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -1825,7 +1776,6 @@ La réserve HT2 a été annulée en cours de gestion pour 3,8 M€ en AE et 5,6 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 61 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 61 -->
 
 Les restes à payer (RAP) du programme 349 ont été réduits à 18,35 M€, dont 2,6 M€ de charges à payer (CAP) au 31/12/2025, contre près de 33 M€ de RAP et 6 M€ de CAP fin 2024.
 
@@ -1855,7 +1805,6 @@ Le tableau ci-dessous récapitule l’évolution des restes à payer du programm
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -1885,7 +1834,6 @@ L’exécution des projets bénéficiant de crédits sur le FTAP en 2025 se port
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 63 -->
 
 <!-- tableau id=p063-t157 pages=63 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -1922,7 +1870,6 @@ Le projet d’ « outillage pour le capacitaire renforcé » porté par le Minis
 Le projet de « simplification des démarches et amélioration de l’expérience usagers et agents des DRAC », porté par le Ministère de la Culture, s’est achevé en 2025 et a bénéficié des crédits de fonctionnement (titre 3) du FTAP pour solder un reste à payer de 80 000.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Ministères sociaux (2,85 M€ en AE et 3,10 M€ en CP)
 
@@ -1955,7 +1902,6 @@ Les dépenses de fonctionnement ont concerné la partie du projet Inserjeunes po
 Les dépenses d’investissement ont concerné uniquement le SI Décrochage scolaire pour 0,2 M€ en AE et 0,6 M€ en CP.
 
 <!-- p. 65 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 65 -->
 
 ##### Ministère de l’intérieur (-0,1 M€ en AE et 0,8 M€ en CP)
 
@@ -2003,7 +1949,6 @@ Les services du premier ministre ont bénéficié de 857 868 € AE et 882 569 �
 Rattachée aux services du Premier ministre, la Direction interministérielle du NUMérique (DINUM) a exécuté 629 485 € en AE et 1 589 106 € en CP, en titre 3, dans le cadre de son projet Accès simplifié aux agents publics (ASAP), distinct des six guichets thématiques présentés dans la section suivante.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 2 – Les guichets numériques thématiques pilotés par la DINUM
 
@@ -2044,7 +1989,6 @@ En 2025, le guichet dédié à « l’exploitation, la valorisation et la circul
 Pour l’année 2025, les dépenses des services déconcentrés sur le FTAP déconcentré s’élèvent à 0,3 M€ en AE et 0,8 M€ en CP. Les crédits de paiement ouverts en fonctionnement ont permis de solder les restes à payer sur dix projets pour un total de 0,5 M€ Les dépenses d’investissement ont bénéficié aux projets de développement et accélération des capacités du réseau local drone de l’État dans la région Grand-Est (282 k€ AE/CP) et de développement du photovoltaïque sur le terre-plein de la Gare d’Ajaccio (40 k€ en CP).
 
 <!-- p. 67 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 67 -->
 
 Hormis le dispositif du « FTAP déconcentré », la finalisation des projets précédemment retenus sur le FTAP en services déconcentrés a donné lieu à la poursuite des travaux d’apurement des reliquats antérieurs.
 
@@ -2080,7 +2024,6 @@ Les coûts de maintenance des plateformes numériques opérées par la DITP (Pil
 - accompagnement des managers publics pour réussir les réformes et les former aux nouveaux défis managériaux,
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLRG – RAP – Budget général / Budget annexe -->
 
 - déploiement du programme et de la labellisation « Services publics + »,
 
@@ -2129,7 +2072,6 @@ Les principaux postes de dépenses de fonctionnement concernent les thématiques
 1/ Sur une enveloppe prévisionnelle de 4,5 M€ consacrée à l’animation et la promotion autour des France services, seule une subvention pour charge de service public de 3 M€ a été versée à l’ANCT afin de financer la formation initiale de 1 800 conseillers France Services, la poursuite du plan triennal d’audit et l’outil « Administration + » visant à améliorer le back-office des opérateurs. Les dépenses de communication visant à augmenter la notoriété du réseau des France services n’ont pas été réalisées du fait du moratoire sur les dépenses de communication de l’État.
 
 <!-- p. 69 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 69 -->
 
 2/ Les dépense d’appui à la communication territoriale étaient provisionnées pour 1,5 M€ et ont été exécutées pour 1,1 M€ en AE et en CP presque exclusivement en dépenses de fonctionnement. Ces dépenses ont permis de valoriser la mise en œuvre des politiques prioritaires du Gouvernement (PPG) et leurs résultats, notamment au travers du baromètre de l’action publique.
 
@@ -2150,7 +2092,6 @@ Des enjeux plus locaux ont également bénéficié de ces dispositifs. On peut c
 Dans certains départements, les dépenses envisagées n’ont pu être réalisées en fin d’année du fait du moratoire sur les dépenses de communication de l’État. En Corse, cela a concerné des capsules vidéos thématiques en format court, à destination de sites institutionnels et des réseaux sociaux, et qui auraient porté sur des dispositifs d’accompagnement portés par l’État (aides aux collectivités, soutien aux entreprises, politiques de cohésion territoriale), des d’actions concrètes conduites dans les territoires (projets structurants, transition écologique, prévention des risques, sécurité), l’explication de démarches administratives simplifiées à destination du grand public ou encore la valorisation de partenariats locaux et d’initiatives cofinancées. Au cas particulier, une possible réutilisation de telles capsules lors d’événements institutionnels ou de réunions partenariales ainsi qu’une diffusion dans les ports et aéroports de l’île permet à ces dépenses de conserver tout leur intérêt pour une réalisation ultérieure. Par ailleurs, les crédits ouverts au titre de la communication autour des priorités de l’action gouvernementale ont été mobilisés en appui du financement du dispositif « La France en grand angle » pour 0,5 M €.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLRG – RAP – Budget général / Budget annexe -->
 
 L’ambition du dispositif était de mieux comprendre les attentes des Français vis-à-vis de l’État, tout en prenant en compte leurs préoccupations et les particularités locales. Il s’agit de répondre plus efficacement à leurs besoins, pour réduire les biais qui altèrent la perception de l’action publique. Suite au moratoire sur les dépenses de communication de l’État, ces dépenses ont été orientées vers la restitution des résultats du dispositif d’écoutes au travers de la production d’un MOOC, avec le concours d’experts et des préfectures, avec la production d’une vidéo par région.
 
@@ -2167,7 +2108,6 @@ Créés à titre expérimental en 2016 auprès des Préfets de région, les labo
 Les LIIT disposent d’une feuille de route stratégique définie par la DITP, destinée à permettre le changement du « logiciel » de l’action publique territoriale, afin qu’il soit recentré sur le pilotage par l’impact et les résultats et non plus seulement par les moyens et le droit, et à accompagner la mise en œuvre de la feuille de route du gouvernement dans les territoires. Ils participent à des communautés d’échanges de pratiques et d’actions au niveau national, et animent leurs propres communautés au niveau local.
 
 <!-- p. 71 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 71 -->
 
 Le Lieu de la Transformation Publique, laboratoire interministériel d’innovation national piloté par la DITP, est à la tête du réseau des LIIT et est en capacité de mobiliser ceux-ci pour réaliser des projets et expérimentations sur le terrain. Il constitue l’espace où est mis en œuvre l’offre de service de la DITP tant en matière d’accompagnement des projets de transformation que de formations, à destination des administrations centrales et du réseau des laboratoires d’innovation publique (130 membres). Il est à ce titre le Hub des communautés d’innovateurs qui sont réunis chaque trimestre par la DITP pour des partages d’expérience et des échanges de bonnes pratiques et de solutions à des fin de réplication.
 
@@ -2180,7 +2120,6 @@ Des spécificités locales peuvent être mentionnées comme le déploiement à L
 Les dépenses d’investissement correspondent aux dépenses immobilisables relatives aux plateformes Pilote et Services Publics + pour 1,6 M€ en AE et 1,9 M€ en CP. Ces dépenses concernent essentiellement les phases de développement informatique (analyse organique, de programmation, de tests et jeux d’essais et de documentation technique Les dépenses d’intervention ont représenté 0,24 M€ en AE et en CP en 2025. Elles ont été réalisées par la DITP ou des services déconcentrés pour bénéficier du concours de collectivités ou d’établissements publics dans la poursuite d’objectifs liés à l’accompagnement du changement de l’action publique. Outre les dépenses d’intervention au profit des LIIT mentionnées au point 5°, ces dépenses ont concerné en 2025 notamment des versements à des collectivités territoriales ou autres collectivités afin d’encourager aux candidatures et d’accompagner des candidatures au label « Services Publics + ». La DITP a ainsi apporté son soutien, pour 94 k€, à la labellisation « Services Publics + » de 8 France services, de la plateforme téléphonique de la DGFiP en charge de la campagne d’impôt sur le revenu et des DDFiP de la Somme et de l’Oise, de 3 Caisses de la MSA (Alpes-Vaucluse, Mayenne-Orne-Sarthe et Maine-et-Loire) et de trois URSSAF (CVAL, PACA, Languedoc-Roussillon).
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLRG – RAP – Budget général / Budget annexe -->
 
 On y retrouve également les versements annuels de la DITP à l’association « la 27e Région » pour l’animation des programmes interrégionaux et nationaux d’aide aux collectivités et acteurs publics à la transformation de leurs pratiques de gestion et à l’innovation dans leur conception et leur mise en œuvre des politiques publiques (70 k€) ainsi qu’à l’institut Paul Delouvrier pour la production et la valorisation des résultats du baromètre annuel sur l’opinion des Français et la satisfaction des usagers de services publics (40 k€).
 
@@ -2202,7 +2141,6 @@ L’action 0349-04, dévolue au Renouveau démocratique, porte les crédits néc
 Le principal déterminant de la dépense sur l’action 0349-04 est le lancement par le gouvernement de campagnes de participation citoyenne dont la complexité, la complétude, la typologie (numérique, téléphonique, réunion présentielles) et le niveau (national, régional, départemental) et la communication liée aux phases de débat, de synthèse et de résultats constituent les déterminants sous-jacents. Ainsi, il avait été provisionné au moment du PAP 2025 une enveloppe d’environ 0,7 M€ pour la réalisation d’une campagne de volumétrie moyenne, qui n’a pas été exécutée et explique la sous-exécution des crédits ouverts.
 
 <!-- p. 73 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 73 -->
 
 <!-- tableau id=p073-t157 pages=73 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -2237,7 +2175,6 @@ Environ 14 000 nouveaux utilisateurs ont rejoint Agora en quelques semaines lors
 La dépense d’intervention concerne la cotisation annuelle de 0,2 M€ versée à l’Open Government Partnership (OGP) sous forme d’une subvention.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2370,7 +2307,6 @@ La dépense d’intervention concerne la cotisation annuelle de 0,2 M€ versée
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLRG – RAP – Budget général / Budget annexe -->
 
 Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025, leur réalisation 2024 est sans objet.
 
@@ -2379,7 +2315,6 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025
 # PROGRAMME 148 : Fonction publique
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -2402,7 +2337,6 @@ Les missions confiées à la direction générale de l’administration et de la
 - appuyer les transformations : en sa qualité de DRH de l’État, elle est pleinement mobilisée pour accompagner les transformations en travaillant à l’évolution des dispositifs existants et en proposant de nouveaux outils sur le processus de recrutement, le développement de la mobilité interministérielle, la formation tout au long de la vie (notamment via le programme interministériel de formation Mentor), les dispositifs favorisant la diversité et l’égalité des chances. Elle a entrepris des travaux d’approfondissement de la déconcentration en matière de ressources humaines ;
 
 <!-- p. 79 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 79 -->
 
 - élaborer et déployer des politiques RH interministérielles : elle soutient l’innovation en matière de ressources humaines, conçue comme un véritable levier de transformation de l’administration et des services publics. Elle promeut la qualité de vie au travail et la protection de la santé et de la sécurité au travail. Elle s’assure de l’effectivité de l’égalité professionnelle entre les femmes et les hommes ;
 
@@ -2427,7 +2361,6 @@ A la suite de la publication du décret du 19 juin 2024 relatif à la mise en pl
 L’action 03 du programme, appui et innovation des ressources humaines regroupe les crédits alloués au développement du site « Choisir le Service Public », commun aux trois versants de la fonction publique et dédié au recrutement et à la mobilité, qui a enregistré plus de 15,3 millions de visiteurs en 2025 (contre 12,6 millions en 2024). Cette action comprend également deux fonds interministériels : celui de l’amélioration des conditions de travail (dont la suppression a été confirmée en loi de finances pour 2026) et celui de l’égalité professionnelle. Ces dispositifs permettent de valoriser les initiatives RH de proximité et de concourir à diffuser les principales innovations. Enfin, l’action 03 porte les crédits du Centre interministériel de services informatiques relatifs aux ressources humaines (CISIRH).
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -2456,7 +2389,6 @@ L’action 03 du programme, appui et innovation des ressources humaines regroupe
 ##### INDICATEUR 5.3 : Taux de mobilité structurelle : changement d'employeur
 
 <!-- p. 81 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 81 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2489,7 +2421,6 @@ Le processus de simplification de l’architecture statutaire, initié dans le c
 La réforme de la haute fonction publique lancée au printemps 2021 a entraîné des mises en extinction de corps ou des fusions. La création au 1er janvier 2022 du corps à vocation interministérielle des administrateurs de l’État intègre d’ores et déjà les corps des administrateurs civils et des conseillers économiques. Treize autres corps sont placés en voie d’extinction dans le cadre de cette réforme au 1er janvier 2023. Leurs membres, plus de 3 000 en tout, ont bénéficié durant l’année 2023 d’un droit d’option leur donnant la possibilité d’intégrer le corps des administrateurs de l’État ou de demeurer dans leur corps d’origine. À l’issue du droit d’option, environ 600 agents demeurent dans ces treize corps. Le pourcentage d’agents intégrés dans le corps des administrateurs de l’État atteint ainsi 80 % soit 2 378 agents et plus de 80 % pour 9 des 13 corps concernés (corps des sous-préfets, des administrateurs des finances publiques, de l’inspection générale de l’agriculture, des préfets, des administrateurs du Conseil économique, social et environnemental, du contrôle général économique et financier, de l’inspection générale de l’administration et du développement durable, des conseillers des affaires étrangères et ministres plénipotentiaires, de l’inspection générale de l’éducation, du sport et de la recherche).
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLRG – RAP – Budget général / Budget annexe -->
 
 En 2024, le nombre de corps a augmenté d’une unité, en raison de la création du corps des cadres greffiers des services judiciaires, intervenue par le décret n° 2024-1089 du 3 décembre 2024.
 
@@ -2526,7 +2457,6 @@ Le coût complet d’un élève est calculé selon le ratio suivant : montant de
 - au dénominateur, sont recensés les élèves de la formation initiale, issus des concours, et reçus en scolarité l’année du RAP déduction faite des démissions. Concrètement, sont pris en compte pour le RAP 2025, les élèves arrivés en scolarité en janvier 2025 (rémunérés de janvier à août 2025) et les élèves arrivés au mois d’octobre 2025 (rémunérés d’octobre à décembre 2025).
 
 <!-- p. 83 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 83 -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -2567,7 +2497,6 @@ Mode de calcul : le taux de satisfaction résulte du nombre de bénéficiaires d
 - 1 % de très grande insatisfaction
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLRG – RAP – Budget général / Budget annexe -->
 
 En tant qu’indicateur de mesure de la qualité du service rendu aux usagers en matière d’action sociale, ce taux témoigne d’un niveau de satisfaction élevé des bénéficiaires de la prestation CESU - garde d’enfants 0-6 ans au regard des besoins en matière de garde d’enfants.
 
@@ -2596,7 +2525,6 @@ Source des données : Les écarts de rémunération entre les femmes et les homm
 En 2025, les femmes fonctionnaires qui travaillent dans un ministère sont payées chaque mois en moyenne 410 euros bruts de moins que les hommes, soit un écart de 9,8 %. En dix ans, cet écart a baissé de 5,0 points, en partie grâce à l’augmentation du temps de travail des femmes. De plus, des métiers parmi les plus rémunérateurs se féminisent, comme les emplois fonctionnels et ceux de catégorie A hors enseignants.
 
 <!-- p. 85 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 85 -->
 
 #### OBJECTIF 5 – Transformation de la fonction publique - Politique RH
 
@@ -2639,7 +2567,6 @@ L’augmentation du nombre d’apprentis entre 2020 et 2024 met en évidence le 
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -2686,12 +2613,10 @@ Le taux pour l’année 2024 ne sera connu qu’en 2026 et celui de 2025 en 2027
 Selon le dernier rapport de la fonction publique (publié en novembre 2025), 7,5 % des agents de la fonction publique ont changé d’établissement entre le 31 décembre 2022 et le 31 décembre 2023 dans l’ensemble des trois versants, contre 7,4 % les deux années précédentes. Ce taux était de 6,9 % entre le 31 décembre 2019 et le 31 décembre 2020, et de 7,6 % entre le 31 décembre 2018 et le 31 décembre 2019. Le taux de mobilité est ainsi quasi stable depuis 2018 (hors période Covid). Il est plus important pour les agents de la FPE (11,9 % en 2023) que pour les autres versants (4,7 % pour la fonction publique hospitalière et 4,1 % pour la fonction publique territoriale). Il est aussi plus important pour les femmes (7,8 %) et pour les agents les plus jeunes (15,4 % pour les 25-29 ans). En 2023, 2,7 % des agents de la fonction publique ont changé de département, et 1,2 % des fonctionnaires ont connu un changement ascendant de catégorie hiérarchique (2,1 % parmi ceux de catégorie B). C’est nettement moins qu’en 2021 et 2022, années où plusieurs corps de métier avaient bénéficié d’un reclassement (auxiliaires de puériculture, aides-soignants, ainsi que les laborantins et préparateurs en pharmacie).
 
 <!-- p. 87 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 87 -->
 
 Pour favoriser les mobilités, plusieurs actions ont été entreprises tendant à mieux outiller la plateforme de recrutement « Choisir le Service Public », valoriser le rôle de facilitateur des PFRH au niveau des bassins d’emplois, en région, dans le déploiement de ces dispositifs RH. Par ailleurs, le déploiement progressif de la stratégie territoriale de l’État a permis de renforcer la capacité d’action de l’État dans les territoires.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits
 
@@ -2734,7 +2659,6 @@ Pour favoriser les mobilités, plusieurs actions ont été entreprises tendant �
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 89 -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -2796,7 +2720,6 @@ Pour favoriser les mobilités, plusieurs actions ont été entreprises tendant �
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p090-t407 pages=90 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -2825,7 +2748,6 @@ Pour favoriser les mobilités, plusieurs actions ont été entreprises tendant �
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 91 -->
 
 <!-- tableau id=p091-t136 pages=91 -->
 - **Titre** : ARRETES DE RATTACHEMENT DE FDC
@@ -2872,7 +2794,6 @@ Pour favoriser les mobilités, plusieurs actions ont été entreprises tendant �
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p092-t136 pages=92 -->
 - **Titre** : DECRETS D'ANNULATION
@@ -2902,7 +2823,6 @@ Pour favoriser les mobilités, plusieurs actions ont été entreprises tendant �
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 93 -->
 
 ## Justification au premier euro
 
@@ -2943,7 +2863,6 @@ Le projet de loi de finances pour 2025 prévoyait 275,1 M€ en AE et 276,8 M€
 Le second amendement « rabot », porté par le gouvernement et adopté en séance publique du Sénat en janvier 2025, réduit les crédits du programme 148 de 14,1 M€ en AE et en CP.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### MODIFICATIONS DE MAQUETTE
 
@@ -2976,7 +2895,6 @@ Le programme 148 bénéficie de fonds de concours au titre de :
 Le programme 148 a également reçu une attribution de produit au titre de la contribution au financement de projets d’assistance technique menés par la DGAFP (code attribution de produit : 2-2-00121). Ces crédits portent sur le remboursement de France Expertise au titre de la mobilisation d’experts de la DGAFP dans le cadre de projets internationaux d’appui à la réforme de la gestion des ressources humaines dans le secteur public. Le montant des crédits rattachés en 2025 s’élève à 27 k€.
 
 <!-- p. 95 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 95 -->
 
 <!-- tableau id=p095-t215 pages=95 -->
 - **Titre** : RESERVE DE PRECAUTION ET FONGIBILITE
@@ -3015,7 +2933,6 @@ En cours de gestion, il a été opéré :
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p096-t165 pages=96 -->
 - **Titre** : ÉLEMENTS SALARIAUX
@@ -3036,7 +2953,6 @@ En cours de gestion, il a été opéré :
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 97 -->
 
 ### Dépenses pluriannuelles
 
@@ -3072,7 +2988,6 @@ En cours de gestion, il a été opéré :
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 98 -->
-<!-- entete-page: 98 PLRG – RAP – Budget général / Budget annexe -->
 
 Les engagements non couverts par des paiements au 31 décembre 2025 sont évalués à 66,4 M€ et correspondent principalement à :
 
@@ -3089,7 +3004,6 @@ Les engagements non couverts par des paiements au 31 décembre 2025 sont évalu�
 Enfin, un volume de restes à payer pour un montant de 11 M€ correspond à des engagements antérieurs destinés à être clôturés car ils ne donneront pas lieu à une couverture par des paiements.
 
 <!-- p. 99 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 99 -->
 
 ### Justification par action
 
@@ -3119,7 +3033,6 @@ Par ailleurs, dans le cadre de sa mission de pilotage, la DGAFP :
 - assure, au niveau central, le suivi et la coordination des actions de formation continue des ministères, anime le réseau des responsables des politiques de formation des ministères, soutient les démarches de coopération et de mutualisation des actions entre les périmètres ministériels, porte des dispositifs interministériels, favorise le développement des pratiques pédagogiques innovantes et de la formation à distance et accompagne, plus généralement, la modernisation de l’appareil de formation de l’État.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 PLRG – RAP – Budget général / Budget annexe -->
 
 - est tête de réseau des plates-formes régionales de gestion des ressources humaines. À ce titre, elle co-anime le réseau des conseillers à la formation interministérielle. Ceux-ci mettent en place au niveau déconcentré un programme annuel de formation continue interministérielle, sur la base des orientations et des priorités du schéma directeur de la politique de formation professionnelle tout au long de la vie et dans une logique de coopération et de mutualisation entre les services de l’État en région. Les crédits de l’action 1 financent également les cinq Instituts régionaux d’administration (IRA) via une subvention pour charge de service public.
 
@@ -3157,7 +3070,6 @@ Enfin, la DGAFP contribue au financement des actions de préparation aux concour
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 101 -->
 
 ##### LES DÉPENSES DE FONCTIONNEMENT
 
@@ -3186,7 +3098,6 @@ En 2025 :
 - À l’échelon déconcentré (FID), les actions de formation, mises en œuvre dans le cadre du réseau constitué des conseillers formation des plates-formes régionales d’appui interministériel à la gestion des ressources humaines (PFRH), ont permis de poursuivre à la fois l’effort de mutualisation des actions de formation entre services de l’État en région et leur accompagnement dans la mise en œuvre de la réforme de l’administration territoriale de l’État pour 0,9 M€ en AE et CP.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### LES DÉPENSES D’INTERVENTION LES INSTITUTS RÉGIONAUX D’ADMINISTRATION
 
@@ -3211,7 +3122,6 @@ Les bourses Talents sont versées dans le cadre du Plan Talents du service publi
 Par ailleurs, les étudiants boursiers préparant les concours de la fonction publique en dehors d’une Prépa Talents bénéficient d’une bourse d’un montant de 2 000 €. En 2025, 750 bourses Talents hors Prépas Talents ont été versées. Ces bourses constituent une part importante des actions menées en faveur de la promotion de l’égalité des chances dans la fonction publique en apportant une aide aux étudiants et aux demandeurs d’emploi, sous conditions de ressources, pour la préparation des concours de catégorie A ou B de la fonction publique.
 
 <!-- p. 103 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 103 -->
 
 ##### SUBVENTIONS AUX ORGANISATIONS SYNDICALES LFI 2025 : 2,2 M€ en AE et en CP Exécution 2025 : 2,2 M€ en AE et en CP
 
@@ -3239,7 +3149,6 @@ L’action sociale interministérielle finance des prestations visant à amélio
 Les agents de l’État participent à la définition et au suivi des prestations interministérielles d’action sociale, par l’intermédiaire de leurs représentants siégeant au comité interministériel d’action sociale (CIAS) des administrations de l’État. Celui-ci propose les orientations de l’action sociale, conformément à l’article L.731-2 du Code général de la fonction publique. L’action du CIAS est relayée dans les régions par les sections régionales interministérielles d’action sociale (SRIAS). Une formation spécialisée « Commission de l’Action Sociale » au sein du CSFPE a été créée par le décret n° 2025-1040 du 31 octobre 2025. Cette commission propose des orientations stratégiques, examine les questions relatives à l’élaboration et à la mise en œuvre des prestations d’action sociale destinées aux agents de l’État et apporte son concours à la formation plénière du CSFPE dans les matières relevant de son champ de compétence
 
 <!-- p. 104 -->
-<!-- entete-page: 104 PLRG – RAP – Budget général / Budget annexe -->
 
 On distingue les prestations individuelles (chèques-vacances, CESU garde d’enfant, aide à l’installation des personnels), pilotées à l’échelon central, des prestations collectives, gérées à l’échelon régional, qui financent des équipements collectifs (logement, réservation de places en crèche, restauration inter-administrative) ou encore des actions définies localement, notamment dans le domaine des loisirs.
 
@@ -3273,7 +3182,6 @@ L’article 2 du décret 2006-21 du 6 janvier 2006 relatif à l’action sociale
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 105 -->
 
 ##### LES DÉPENSES DE FONCTIONNEMENT
 
@@ -3300,7 +3208,6 @@ La dépense 2025 au titre des chèques-vacances est inférieure à la prévision
 Afin de faciliter la conciliation entre vie professionnelle et vie familiale, l’État employeur a mis en place au bénéfice de ses agents, une prestation unique « CESU – garde d’enfant 0/6 ans ». Versée sous la forme de chèques emploi-service universels préfinancés, cette prestation est destinée à prendre en charge une partie des frais engagés par les agents pour la garde de leurs enfants de moins de six ans. La consommation 2025 au titre du dispositif « CESU – garde d’enfant 0/6 ans » s’établit à 26,6 M€ en AE et 26,7 M€ en CP. Ainsi, entre décembre 2024 et novembre 2025, 61 893 bénéficiaires ont été recensés pour un volume d’émission de titres à 24,8 M€ (contre 77 233 entre décembre 2023 et novembre 2024 en raison de la délivrance d’un CESU exceptionnel JOP, cumulable avec la prestation classique). Ce montant est accompagné de frais de gestion (instruction, affranchissement) et de frais de changement de prestataire, dans le cadre du renouvellement du marché au 1er juillet 2025.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### L’AIDE A L’INSTALLATION DES PERSONNELS DE L’ÉTAT (AIP) LFI 2025 : 13,5 M€ en AE et en CP Exécution 2025 : 12,5 M€ en AE et en CP
 
@@ -3327,7 +3234,6 @@ L’exécution 2025 témoigne du dynamisme de l’action sociale menée au nivea
 Mis en place avec l’appui de la Caisse nationale des allocations familiales (CNAF), le dispositif permet aux agents de bénéficier prioritairement de places en crèches implantées dans des aires géographiques adaptées à leurs besoins (et non exclusivement dans leur commune de résidence). La gestion des réservations, confiée aux préfets, fait l’objet d’un contrat avec les structures d’accueil dont le financement est assuré sur une base annuelle. Réactivée en 2007, la prestation connaît une réelle dynamique notamment depuis l’accord relatif à l’égalité professionnelle femmes / hommes de 2019.
 
 <!-- p. 107 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 107 -->
 
 L’exécution dynamique en AE à hauteur de 38,1 M€ repose principalement sur des renouvellements des marchés. Le parc de berceaux est stable en 2025 (5112 places, soit +52 par rapport à 2024, correspondant aux engagements de la DGAFP vis-à-vis de l’ouverture de crèches dans les cités administratives d’Amiens et de Lille).
 
@@ -3358,7 +3264,6 @@ En 2025, la mise en place d’un cautionnement locatif des agents publics de l�
 Les crédits d’investissement correspondent au financement des travaux de création, rénovation et mise aux normes du parc de 87 restaurants inter-administratifs (RIA). Les opérations de rénovation des RIA s’inscrivent dans le cadre de projets pluriannuels, dont la durée n’excède en général pas trois ans. Du fait de la nature des dépenses et de l’ampleur des travaux à réaliser, cette prestation doit de manière générale faire l’objet d’une lecture pluriannuelle en raison de glissements et/ou de retards de travaux.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 PLRG – RAP – Budget général / Budget annexe -->
 
 L’exécution 2025 s’élève à 4,1 M€ en AE et 7,2 M€ en CP. L’année 2025 a marqué l’achèvement d’une grande partie des opérations d’investissement de la rénovation des cités administratives et sites multi-occupants du GPI et du plan de relance pour les RIA d’Amiens, de Nancy, de Paris Miollis, de Toulon et d’Orléans.
 
@@ -3383,7 +3288,6 @@ Le décret n° 2024-555 du 17 juin 2024 relatif aux garanties en matière de ris
 Son application est rétroactive au 1er janvier 2024. Le niveau d’exécution 2025 de 6,6 M€ s’explique par la mise en paiement progressive des dossiers instruits par le service des retraites de l’État.
 
 <!-- p. 109 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 109 -->
 
 <!-- tableau id=p109-t167 pages=109 -->
 - **Titre** : ACTION 03 – Appui et innovation des ressources humaines
@@ -3426,7 +3330,6 @@ Son application est rétroactive au 1er janvier 2024. Le niveau d’exécution 2
 ##### LFI 2025 : 1,3 M€ en AE et en CP Exécution 2025 : 2,2 M€ en AE et 1,7 M€ en CP
 
 <!-- p. 110 -->
-<!-- entete-page: 110 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### COMMUNICATION ET ÉVÉNEMENTS/COLLOQUES ET MANIFESTATIONS/ÉTUDES ET ENQUÊTES LFI 2025 : 0,9 M€ en AE et en CP Exécution 2025 : 1,3 M€ en AE et 1 M€ en CP
 
@@ -3455,7 +3358,6 @@ Les dépenses au titre de l’appui et l’innovation des ressources humaines po
 L’amélioration des conditions de travail, de la santé et de la sécurité au travail représente un enjeu majeur des politiques de ressources humaines car elles conditionnent l’exercice même des missions des agents publics. En 2018, l’action 3 du programme 148 a été renforcée par la création d’un fonds interministériel pour l’amélioration des conditions de travail (FIACT). Ce fonds permet de cofinancer des projets soumis par les employeurs de la fonction publique d’État, visant à l’amélioration des conditions de travail et de l’organisation du travail. Le FIACT est lancé sur la base d’un appel à projets national et ses modalités de mise en œuvre sont précisées par une circulaire annuelle. En 2025, le FIACT a concentré son attention sur 5 thématiques prioritaires en cohérence avec le plan santé au travail dans la fonction publique 2022-2025 et sur des projets de plus grande ampleur, dont le seuil de financement a été relevé à 25 000 €. En 2025, 78 projets ont été déposés (contre 118 projets en 2024), par des administrations en métropole et en outre-mer. Le comité de sélection présidé par la DGAFP et composé d’experts, de représentants des périmètres ministériels et des plateformes régionales d’appui interministériel à la gestion des ressources humaines (PFRH) a retenu 24 projets pour un montant moyen de cofinancement accordé par projet qui s’élève à 30 853 € (contre 16 350 € en 2024). Cette édition a été particulièrement marquée le dialogue professionnel et l’importance d’échanger, écouter, comprendre et collaborer pour le renforcer avec près de 46 % des projets qui portent sur les dispositifs favorisant l’expression collective et le dialogue social et 25 % sur les dispositifs favorisant la mise en réseau, le partage d’expérience et la mutualisation des bonnes pratiques en faveur de la QVCT.
 
 <!-- p. 111 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 111 -->
 
 Le FIACT ne sera pas reconduit en 2026. Cette non-reconduction s’inscrit notamment dans la continuité des recommandations formulées en août 2024 par la Cour des comptes dans son rapport relatif aux fonds d’accompagnement en matière de ressources humaines. En effet, malgré une rationalisation de la procédure mise en place en 2025 suite au rapport précité, le mécanisme d’appel à projets, lourd en termes de gestion, ne permettait pas de pouvoir soutenir efficacement des actions transformantes et d’assurer un caractère réplicable à grande échelle dans la fonction publique.
 
@@ -3476,7 +3378,6 @@ Prévu par l’accord relatif à l’égalité entre les femmes et les hommes da
 En 2025, 196 projets ont été reçus et déposés (contre 190 en 2024 et 109 en 2023) par des administrations publiques en métropole et en outre-mer, ce qui témoigne de leur volonté constante de s’engager pour l’égalité entre les femmes et les hommes dans la fonction publique.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 PLRG – RAP – Budget général / Budget annexe -->
 
 Le nombre de dossiers reçus est en hausse par rapport à 2024 : 58 pour la FPE (74 en 2024, 56 en 2023), 63 pour la FPH (37 en 2024, 11 en 2023) et 75 pour la FPT (79 en 2024, 40 en 2023). Les demandes émanant de la FPE étaient majoritaires les années précédentes (39 % pour le FEP 2024). Pour l’édition 2025 du FEP, la FPT et la FPH sont désormais les plus représentées (38 % et 32 %) et vient ensuite la FPE (30 %).
 
@@ -3513,7 +3414,6 @@ Le modèle économique du programme Mentor s’appuie, d’une part, sur une con
 Les crédits consommés en 2025 ont permis de financer les dépenses de fonctionnement comme l’hébergement, la supervision, l’exploitation et le maintien en conditions opérationnelles de la plateforme. Ces crédits ont été utilisés pour assurer la montée de version du cœur de l’application, une refonte de la page d’accueil et une mise en conformité de la brique d’authentification. Par ailleurs, dans le contexte d’incertitude quant à l’obtention d’un budget 2026, une partie des crédits engagés en fin d’année 2025 ont permis de sécuriser ces prestations pour le 1er trimestre 2026 et jusqu’au 1er semestre concernant spécifiquement l’exploitation de la plateforme. La montée en charge des usages est liée à plusieurs obligations de formation à l’échelle interministérielle, dont la laïcité pour laquelle l’échéance était fixée à décembre 2025 pour que 100 % des agents publics aient été formés.
 
 <!-- p. 113 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 113 -->
 
 Dans ce cadre, une augmentation de la fréquentation de la plateforme a été constatée avec des pics à plus de 55 000 visiteurs par semaine. Fin 2025, plus de 450 000 agents disposent d’un compte utilisateur et plus de 250 000 se sont inscrits dans l’année à au moins une session de formation sur Mentor. Cette intensification des usages traduit une accélération du déploiement de Mentor dans les ministères qui montre une installation durable de ces usages dans l’appareil de formation de l’État. Au total, les crédits d’engagement sur le volet plate-forme s’élèvent à 1,7 M€.
 
@@ -3530,14 +3430,12 @@ Les dépenses de fonctionnement représentent, en 2025, 95 % des dépenses du CI
 Les dépenses d’investissement, à hauteur de 1,16 M€ en AE et 1,04 M€ en CP, ont porté sur l’acquisition et le renouvellement de matériels informatiques et de licences, dont deux plateformes de gestion des bases de données (Exadata) des environnements de production et de secours du CISIRH, des équipements de stockage de données et des équipements liés à la sécurité informatique. En 2025, l’action du CISIRH a d’abord été structurée autour d’un objectif d’unification des systèmes d’information RH de la fonction publique d’État. Cette unification progressive poursuit l’objectif de réduction des coûts de gestion, tout en renforçant la capacité de pilotage des agents publics et en favorisant une mutualisation accrue des efforts entre les différents acteurs de la chaîne RH (agents, encadrants, services RH et DGFIP). Dans le même mouvement, l’accélération du déploiement des réformes a constitué une priorité opérationnelle forte. En rationalisant les outils et les méthodes, le CISIRH s’est doté de leviers plus efficaces pour garantir une mise en œuvre rapide et homogène des nouvelles politiques RH. Ainsi, le ministère des Armées a validé le choix du SIRH RenoiRH pour ses personnels civils et militaires, tandis que le ministère de l’Éducation nationale a validé ce déploiement pour les 140 000 assistants d’élèves en situation de handicap (AESH).
 
 <!-- p. 114 -->
-<!-- entete-page: 114 PLRG – RAP – Budget général / Budget annexe -->
 
 Parallèlement, l’année 2025 a été marquée par une dynamique soutenue de simplification des processus et d’extension du service rendu aux agents, avec des résultats tangibles en matière de réduction des délais et d’allègement de la charge de gestion.
 
 Plusieurs processus RH ont fait l’objet d’une dématérialisation, contribuant ainsi à cette simplification, comme la gestion dématérialisée du dossier de l’agent (GAUdDi) et la poursuite du déploiement de l’outil d’évaluation professionnelle, Estève, au bénéfice de nouvelles entités. Cette simplification s’accompagne enfin d’un effort constant d’innovation et de sécurisation, visant à mieux valoriser et protéger les données du CISIRH tout en anticipant l’augmentation de la charge future. Le déploiement du système de management de la sécurité des systèmes d’information (SMSI), renforcé par les certifications ISO 27001 et 27701 obtenues par le CISIRH, lui permet ainsi d’atteindre un niveau de maturité cybersécurité de 61,5 %.
 
 <!-- p. 115 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 115 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -3596,7 +3494,6 @@ Plusieurs processus RH ont fait l’objet d’une dématérialisation, contribua
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 PLRG – RAP – Budget général / Budget annexe -->
 
 Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025, leur réalisation 2024 est sans objet. Les crédits alloués aux opérateurs par le programme 148 concernent à plus de 87 % en AE et en CP la subvention pour charges de service public (SCSP) des IRA (58 M€). Les autres dépenses du programme concernent essentiellement des dépenses d’intervention pour le financement des classes Prépa Talents via les appels à manifestation d’intérêt (AMI). Un complément exceptionnel de 6 M€ de SCSP non prévu en LFI a été versé aux IRA en fin de gestion.
 
@@ -3618,7 +3515,6 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 117 -->
 
 <!-- tableau id=p117-t136 pages=117 -->
 - **Titre** : SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
@@ -3639,7 +3535,6 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025
 Le schéma d’emploi 2025 de +929 ETP s’explique principalement par l’organisation de la promotion d’octobre 2025 qui a été arbitrée en cours de gestion.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -3662,7 +3557,6 @@ L’année 2025 est marquée par la formation d’une promotion exceptionnelle d
 L’année 2025 a été marquée par l’annonce de la future fusion des IRA au 1er janvier 2027 au sein d’un établissement unique, le Groupe des instituts du service public (G-ISP), et par la préparation de cette évolution majeure. Cette fusion devrait être l’aboutissement d’un long travail de rapprochement et d’harmonisation entre les IRA, à travers notamment la création d’un système d’information commun et d’une maquette de formation commune.
 
 <!-- p. 119 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 119 -->
 
 <!-- tableau id=p119-t165 pages=119 -->
 - **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
@@ -3702,7 +3596,6 @@ L’écart de 2,1 M€ avec les données mentionnées dans la partie justificati
 Les crédits d’intervention versés par le programme 148 correspondent notamment aux prépas talents pour 1,7 M€.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2025
 
@@ -3759,7 +3652,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 Le niveau de trésorerie au 31 décembre 2025 atteint 20,6 M€.
 
 <!-- p. 121 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 121 -->
 
 <!-- tableau id=p121-t144 pages=121 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -3820,7 +3712,6 @@ Le niveau de trésorerie au 31 décembre 2025 atteint 20,6 M€.
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p122-t151 pages=122 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3862,7 +3753,6 @@ Le niveau de trésorerie au 31 décembre 2025 atteint 20,6 M€.
 L’augmentation des ressources s’explique principalement par un versement exceptionnel de 6 M€ de SCSP aux IRA en fin de gestion.
 
 <!-- p. 123 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 123 -->
 
 <!-- tableau id=p123-t136 pages=123 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPERATEUR
@@ -3884,7 +3774,6 @@ L’augmentation des ressources s’explique principalement par un versement exc
 # PROGRAMME 368 : Conduite et pilotage de la transformation et de la fonction publique
 
 <!-- p. 126 -->
-<!-- entete-page: 126 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -3917,7 +3806,6 @@ La DGAFP a également élaboré son projet stratégique « DGAFP 2030 – Parten
 ##### 2/ Des étapes clés dans la transformation numérique de la fonction publique En 2025, la migration vers RenoiRH s’est poursuivie pour le ministère de l’Éducation nationale avec une deuxième vague portant sur 26 000 dossiers des personnels d’inspection, d’encadrement et emplois fonctionnels.
 
 <!-- p. 127 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 127 -->
 
 Des établissements publics importants du ministère de l’Éducation nationale (CNOUS et CROUS), du ministère de l’Agriculture, des ministères sociaux (agences régionales de santé) ou encore du ministère de l’Aménagement du territoire et de la transition écologique ont également bénéficié en 2025 du déploiement de l’application RenoiRH.
 
@@ -3940,14 +3828,12 @@ La DITP accompagne les administrations dans leurs transformations à fort impact
 En vue de concevoir des politiques publiques plus proches, plus simples et plus efficaces, la DITP, grâce au service innovation et à l’équipe du Lieu de la transformation publique, pilote et anime le réseau des 17 laboratoires interministériels d’innovation territoriale (LIIT). Au cœur des territoires, les LIIT s’appuient sur des effectifs territoriaux de responsables, de designers et de facilitateurs, portés par le programme 368, pour concevoir et tester des solutions centrées sur les besoins des usagers et des agents.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
 Les indicateurs de performance associés à ces moyens sont ceux des programmes 349 et 148 qui portent les crédits hors titre 2 des directions et services rattachés au programme 368.
 
 <!-- p. 129 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 129 -->
 
 ## Présentation des crédits
 
@@ -3990,7 +3876,6 @@ Les indicateurs de performance associés à ces moyens sont ceux des programmes 
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -4041,7 +3926,6 @@ Les indicateurs de performance associés à ces moyens sont ceux des programmes 
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 131 -->
 
 ##### RECAPITULATION DES MOUVEMENTS DE CREDITS (HORS DECRET DE SERVICES VOTES)
 
@@ -4063,7 +3947,6 @@ Les indicateurs de performance associés à ces moyens sont ceux des programmes 
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -4106,7 +3989,6 @@ Un amendement visant à lutter contre l’absentéisme a diminué les crédits p
 Il n’y a pas eu de modification de maquette ou de changement de périmètre en 2025.
 
 <!-- p. 133 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 133 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS REGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES / DE FIN DE GESTION
 
@@ -4153,7 +4035,6 @@ Les crédits de la LFI pour 2025 du programme 368 ont fait l’objet d’une mis
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 PLRG – RAP – Budget général / Budget annexe -->
 
 La LFI pour 2025 fixe le plafond d’emplois à 537 équivalents temps plein travaillés (ETPT). Au terme de la gestion, la consommation moyenne annuelle s’établit à 515 ETPT, dont 19,2 % de catégorie A+, 72,3 % de catégorie A, 7,6 % de catégorie B et 0,9 % de catégorie C. L’écart en ETPT entre la réalisation et la LFI (-22 ETPT) provient de la moindre consommation du plafond d’autorisation d’emplois (PAE) observée en 2024 (effet de socle), de l’exécution du schéma d’emplois 2025, plus particulièrement des entrées plus tardives que prévues sur les catégories A+ et de la vacance frictionnelle induite par le déroulé des procédures de recrutement, qui n’assure pas la simultanéité des départs et des arrivées sur un poste de travail. Les corrections techniques (-0,11 ETPT) recouvrent les écarts constatés en gestion et les promotions inter-catégorielles.
 
@@ -4188,7 +4069,6 @@ Pour l’année 2025, l’évolution des effectifs est retracée dans les tablea
 Les départs à la retraite sont supérieurs aux prévisions (5 ETP réalisés contre 3 ETP prévus en LFI). Les autres départs définitifs (radiations, démissions, licenciements, fins de contrat et décès) sont plus élevés qu’anticipé (53 ETP réalisés contre 37 ETP en LFI). Les autres départs (détachements, mobilités internes au ministère mais vers un autre programme, départs en congé de longue durée, en congé de formation professionnelle, en congé parental et en disponibilité) sont plus importants que prévus (53 ETP réalisés contre 46 ETP en LFI).
 
 <!-- p. 135 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 135 -->
 
 Les dates moyennes de sorties sont réalisées au mois de juin au programme, comme prévu en LFI.
 
@@ -4234,7 +4114,6 @@ Les dates moyennes d’entrées sont réalisées au mois de juin au programme, c
 La ligne « Services régionaux » porte sur les effectifs de la DITP placés auprès des préfets de région dans les laboratoires d’innovation territoriale. La ligne « Autres » porte sur les effectifs du CISIRH, service à compétence nationale rattaché au programme.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p136-t136 pages=136 -->
 - **Titre** : REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -4288,7 +4167,6 @@ L’exécution des crédits de titre 2 du programme 368 est inférieure de 2,8 M
 La masse salariale exécutée en 2025 prend en compte l’extension en année pleine de plusieurs mesures catégorielles (détaillées ci-dessous). Le montant des prestations sociales relatives aux allocations pour retour à l’emploi s’est élevé à 0,24 M€ et a concerné 21 bénéficiaires.
 
 <!-- p. 137 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 137 -->
 
 <!-- tableau id=p137-t150 pages=137 -->
 - **Titre** : ÉLEMENTS SALARIAUX
@@ -4339,7 +4217,6 @@ L’écart à la LFI s’explique par :
 - une variation à la hausse des « autres variations des dépenses de personnel » de +0,30 M€ par rapport à la LFI, incluant :
 
 <!-- p. 138 -->
-<!-- entete-page: 138 PLRG – RAP – Budget général / Budget annexe -->
 
 - des dépenses de prestations sociales en hausse de 0,02 M€ par rapport à la prévision, dont +0,06 M€ liés au remboursement des frais de transport domicile-travail, +0,02 M€ liés aux dépenses d’allocations pour le retour à l’emploi tandis que les dépenses liées à la protection sociale complémentaire (PSC) se contractent de -0,06 M€ ;
 
@@ -4378,7 +4255,6 @@ Les coûts liés aux rémunérations d’activité s’entendent hors charges pa
 L’action sociale ministérielle (aide aux familles, logement, restauration, secours, etc.) est portée par le secrétariat général du ministère de l’Économie, des Finances et de la Souveraineté industrielle, énergétique et numérique : les principaux dispositifs, montants et bénéficiaires sont présentés dans la JPE du programme 218 « Conduite et pilotage des politiques économiques et financières ».
 
 <!-- p. 140 -->
-<!-- entete-page: 140 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -4414,7 +4290,6 @@ L’action sociale ministérielle (aide aux familles, logement, restauration, se
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 141 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 141 -->
 
 ### Justification par action
 
@@ -4452,7 +4327,6 @@ L’exécution de la masse salariale de l’action 01 (33,5 M€) est inférieur
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p142-t167 pages=142 -->
 - **Titre** : ACTION 02 – Pilotage des actions de modernisation (DITP)
@@ -4488,7 +4362,6 @@ L’exécution de la masse salariale de l’action 02 (17,5 M€) est supérieur
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 143 -->
 
 <!-- tableau id=p143-t167 pages=143 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 03 – Renouveau démocratique

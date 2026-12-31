@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 1 -->
 
 ## ANALYSES DE L’EXECUTION DU BUDGET DE
 
@@ -37,7 +36,6 @@ errata: []
 #### MAI 2012
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 3 -->
 
 # Mission
 
@@ -52,7 +50,6 @@ errata: []
 ## Programme 216 – Conduite et pilotage des politiques de l’intérieur
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 5 -->
 
 ## Sommaire
 
@@ -78,7 +75,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 7 -->
 
 <!-- tableau id=p007-t215 pages=7 -->
 - **Titre** : Synthèse
@@ -110,7 +106,6 @@ La mission AGTE, plus particulièrement le programme 307-AT, a fortement contrib
 Les difficultés de pilotage de la mission AGTE amènent le secrétaire général du ministère, responsable des trois programmes, à mouvementer un montant important de crédits en cours de gestion, en 1 Hors opérateur. 2 Le conseil national des activités privées de sécurité (CNAPS), opérateur créé par la LOPPSI 2 du 14 mars 2011 et rattaché au programme 216-Conduite et pilotage des politiques de l’intérieur (CPPI), n’exerce ses missions qu’à compter du 1er janvier 2012.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 particulier en fin de gestion. Les crédits ainsi ajustés doivent être ensuite exécutées par des gestionnaires nombreux et déconcentrés.
 
@@ -135,7 +130,6 @@ Ces besoins ne paraissent pas avoir donné lieu à des demandes de crédits plus
 Sur la régularité :
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 9 -->
 
 Comme en 2010, en 2011, les motifs de certains transferts de crédits par décret n’avaient pas de caractère exceptionnel. Ils n’étaient donc pas conformes aux articles 7 et 12 de la loi organique relative aux lois de finances (LOLF).
 
@@ -156,7 +150,6 @@ Au titre de l’exercice 2011, la Cour formule cinq principales recommandations 
 - Réviser certains indicateurs de performance.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 11 -->
 
 # Introduction
 
@@ -182,7 +175,6 @@ La mission AGTE a été dotée de 2,57 Md€ d’autorisations d’engagement (A
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 <!-- tableau id=p012-t197 pages=12 -->
 - **Titre** : Aperçu général de l'exécution (CP) en M€
@@ -211,7 +203,6 @@ L’enveloppe des mesures catégorielles nouvelles a été arrêtée à 14,5 M�
 [^3]: 3 Le programme 232-VPCA finance 41 ETP : il s’agit des collaborateurs permanents de la Commission nationale des comptes de campagne et des financements politiques.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 13 -->
 
 2010, le coût des mesures catégorielles antérieures a été de 2,8 M€ (0,5 M€ pour le programme 216–CPPI et 2,3 M€ pour le programme 307–AT).
 
@@ -246,7 +237,6 @@ le dégel de la réserve de précaution (9,15 M€), par un mouvement de fongibi
 Pour les dépenses de titre 2, le caractère tardif de plusieurs mouvements de crédits a causé plusieurs incertitudes : les crédits pour les sous-préfets à la cohésion sociale ont été mobilisés le 6 décembre ; ceux pour les emplois de délégués du préfet créés dans le cadre du plan « Espoir banlieues », les 14 septembre et 14 décembre 2011.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 b) L’inscription de crédits au programme 333
 
@@ -267,7 +257,6 @@ c) Les élections cantonales
 En 2011, le programme 232–VPCA a fait l’objet d’une ouverture de 3,3 M€ de crédits par décret d’avance afin de couvrir les engagements liés aux remboursements des frais de campagne des candidats aux élections cantonales, compte tenu des estimations de la CNCCFP. Dans le rapport de motivation relatif à ce décret d’avance, le ministère expliquait la hausse des remboursements forfaitaires entre 2004 et 2011 par le fait que l’article L. 52-4 du code électoral « prévoit que la législation relative aux comptes de campagne (et donc aux remboursements des dépenses de campagne) n'est pas applicable dans les circonscriptions de moins de 9 000 habitants ». En 2004, 1 224 cantons comptaient plus de 9 000 habitants. En 2011, ce nombre est passé à 1 269. De plus, les plafonds de dépenses de campagne étaient, jusqu'en 2011, actualisés tous les trois ans en fonction de l'indice du coût de la vie. Le coefficient d'actualisation des dépenses de campagne, égal à 1,13 en 2004, a été de 1,23 en 2011.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 15 -->
 
 Le fait que cette dépense n’ait pas été prévue et intégrée dans les demandes de crédits du PLF constitue une erreur de programmation.
 
@@ -290,7 +279,6 @@ programme 124–Conduite et soutien des politiques sanitaires, sociales, du spor
 Les réformes que ces transferts traduisent étant décidées et connues au moment de la préparation du PLF et, en tout cas, nettement avant la discussion de la LFI, le recours à la procédure prévue par l’article 7 de la LOLF est à tout le moins contestable. En tout état de cause, le calendrier des décrets de transfert ne simplifie pas l’exécution budgétaire, notamment lorsque ces décrets de transfert ne sont publiés qu’en fin d’exercice pour traduire des décisions remontant aux années précédentes.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 L’emploi des crédits transférés ne correspond pas toujours à des actions du programme d’origine, contrairement aux exigences du II de l’article 12 de la LOLF. Ainsi, le programme 307–AT, comme vingt autres programmes, a fait l’objet, par le biais du décret du 19 décembre 2011, d’un transfert de crédits à destination du programme 195–Régime de retraite des mines, de la SEITA et divers de la mission Régimes sociaux et de retraites (2,53 M€ en AE et CP de titre 2). Le rapport relatif à ce décret prévoyait que ces crédits avaient vocation à être reversés au compte d’affectation spéciale (CAS) Pensions. Le décret de transfert n’était dès lors manifestement pas le moyen juridique approprié pour ce mouvement de crédits qui aurait dû faire l’objet d’un décret d’avance ou d’une disposition d’une loi de finances rectificatives (LFR).
 
@@ -301,7 +289,6 @@ L’action n° 6 « conseil juridique et traitement du contentieux », est gér�
 L’évaluation des crédits nécessaires est difficile à cause de la nature aléatoire des dépenses : elles dépendent du nombre de règlements amiables et de jugements, eux-mêmes soumis aux calendriers des audiences des juridictions. En matière de concours de la force publique, les écarts sont à rechercher dans les pratiques locales. Jusqu’en 2005, ces crédits étaient évaluatifs. Leur transformation en crédits limitatifs est prise en compte dans la « lettre-plafond » qui prévoit la possibilité de faire appel, à hauteur de 40 M€, aux crédits du programme 552-Dépenses accidentelles et imprévisibles. Cette possibilité n’a jamais été employée. En 2007, les besoins avaient été correctement appréhendés dans la préparation de la LFI. Ce n’est plus le cas année après année depuis 2008.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 17 -->
 
 <!-- tableau id=p017-t215 pages=17 -->
 - **Titre** : Évolution des crédits de contentieux
@@ -325,7 +312,6 @@ Une analyse de ces dépenses permettrait une prévision à partir d’un socle d
 Le responsable de programme procède donc chaque année à des mouvements de crédits. Ainsi, en 2011, les autres actions du programme ont contribué à hauteur de 11,68 M€ d’AE et 9,27 M€ de CP au financement des dépenses de contentieux. Cette contribution a pris la forme d’un dégel de la réserve de précaution, affecté à l’action n° 6 et d’un mouvement de 4 M€ depuis le BOP « Politiques transversales ».
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Cette sous-budgétisation paraît communément acceptée : elle n’oblige pas le responsable de programme à mettre en œuvre un schéma de couverture ; elle n’a même pas interdit de choisir, en mai 2011, ce seul programme pour appliquer un surgel afin de répondre à un besoin de 2 M€ apparu dans les programmes de la mission Sécurité. Ce choix, incohérent budgétairement, entraine en outre un surcoût, car les retards de paiement engendrent des pénalités de retard.
 
@@ -340,7 +326,6 @@ La CNI a continué d’être produite et délivrée par l’administration en 20
 Les dépenses de l’Etat depuis le 6 décembre 2011 doivent être remboursées par l’ANTS. Début 2012, aucun remboursement n’avait encore été fait.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 19 -->
 
 ### C - LES DEPENSES DE L’EXERCICE
 
@@ -379,7 +364,6 @@ Le programme 216–CPPI présente en 2011 un reliquat de 84,37 M€ d’AE et 1,
 En tout état de cause, la détermination exacte du montant d’AE non consommées à rattacher exclusivement à l’exercice 2011 reste difficile. Les données transmises par le CBCM (AE non consommées) et le responsable de programme (AE affectées non consommées) présentent ainsi des écarts importants, justifiant la poursuite de la fiabilisation de la comptabilité des engagements demandée par la direction du budget en 2010. Cet exercice n’a pas été poursuivi en 2011.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 b) Les dépenses de contentieux
 
@@ -413,7 +397,6 @@ Le montant des CP de titre 3 consommés a baissé, ce qui s’explique notamment
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 21 -->
 
 <!-- tableau id=p021-t192 pages=21 -->
 - **Titre** : Principales évolutions en CP
@@ -457,7 +440,6 @@ b) L’examen d’accès à la profession de conducteur de taxi
 Le décret du 17 août 1995 fixe les conditions d’accès à l’activité de conducteur de taxi. Il prévoit un droit de timbre lors de l’inscription à l’examen d’accès. Ce droit de timbre, d’un montant de 19 €, a procuré une recette de 341 677 € en 2011. Ces recettes, considérées comme rémunérant des prestations, on fait l’objet d’une attribution de produit en application de l’article 17 de la LOLF. A supposer que ce droit de timbre ne soit pas une imposition de toute nature, l’attribution de son produit aurait due être prévue par un décret.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 c) Le déménagement des services situés rue Nélaton
 
@@ -478,7 +460,6 @@ Le gel a porté sur 43,57 M€ d’AE et 37,58 M€ de CP. Au cours de la gestio
 -5,27 M€ en AE/CP de crédits hors titre 2 au titre du Fonds Etat exemplaire dont 4,85 M€ correspondant au gel initial de début de gestion et 0,42 M€ de « bonus » compte tenu des résultats du ministère ; - 10,46 M€ en AE et 9,15 M€ en CP de crédits hors titre 2 et 3,34 M€ en AE/CP de crédits de titre 2 au titre de la fongibilité asymétrique pour couvrir le besoin au titre de la CNI ; - 17,52 M€ en AE et 13,15 M€ en CP pour couvrir le besoin en matière de contentieux ; - 0,61 M€ en A/CP de crédits hors titre 2 et 0,95 M€ en AE/CP de crédits de titre 2 pour financer les sous-préfets à la cohésion sociale ; - 0,24 M€ en AE/CP de crédits hors titre 2 pour financer les commissaires à la ré-industrialisation ; - 3,54 M€ en AE de crédits hors titre 2 au titre des besoins en matière de dépenses électorales ; - 1,64 M€ en AE/CP de crédits de titre 2 pour couvrir les besoins en matière de rémunération en fin de gestion.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 23 -->
 
 Par ailleurs, les crédits mis en réserve ont fait l’objet d’annulation :
 
@@ -499,7 +480,6 @@ a) Les dépenses différées ou anticipées
 Les dépenses anticipées en 2010 étaient les loyers du premier trimestre 2011 (6,38 M€) ; il en de même pour la plupart des loyers du premier trimestre 2012 qui ont été payés par anticipation fin 2011 (5,59 M€). En outre, le renouvellement d’une partie du parc automobile, prévu à hauteur de 0,76 M€ pour le début de l’année 2012, a été anticipé en fin d’année 2011.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 En ce qui concerne le programme 232–VPCA, les remboursements des dépenses de campagne aux candidats ont donné lieu en 2011 à des anticipations de dépenses. Ces remboursements sont réalisés sur la base de décisions de la CNCCFP, lesquelles sont prises dans un délai de six à huit mois suivant la tenue des élections. En 2011 (élections cantonales) comme en 2010 (élections régionales), la CNCCFP a rendu l’intégralité de ses décisions quinze jours avant les dates limites de fin de gestion. Les préfectures ont été amenées à mandater en 2011 le reliquat des remboursements forfaitaires des candidats têtes de liste aux élections régionales (0,4 M€, soit 1 % du total des remboursements) et 98 % des remboursements forfaitaires des candidats aux élections cantonales (26,3 M€ sur un total de 26,8 M€).
 
@@ -524,7 +504,6 @@ a) L’usage de la globalisation
 En premier lieu, sur le programme 216–CPPI, 4 M€ ont été redéployés des actions n° 1 et 5 (BOP « politiques transversales ») vers l’action n° 6 (« conseil juridique et traitement du contentieux ») en novembre 2011 afin, selon le ministère, « [d’] alléger l’insuffisance structurelle en matière de crédits de contentieux ».
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 25 -->
 
 En deuxième lieu, le programme 232–VPCA a connu un mouvement de fongibilité concomitant à la signature, en mai 2011, du nouveau bail de la CNCCFP. Cette signature a nécessité la consommation de 7,3 M€ d’AE affectés à l’action n° 3 par le responsable de programme, AE obtenue par redéploiement de crédits au sein du BOP « organisation des élections ». Le décret d’avance du 30 novembre 2011 a ouvert 5,4 M€ d’AE, ce qui a permis de reconstituer à peu près les AE disponibles sur ce programme pour d’autres opérations.
 
@@ -545,7 +524,6 @@ c) La mutualisation des crédits
 Le recours à la globalisation des crédits a été complété par la « mutualisation de crédits » par le responsable du programme 307–AT, c’est-à-dire la rétention de crédits au niveau central pour abonder, en cours de gestion, les crédits délégués à certains BOP. Cette mutualisation a porté sur 9,55 M€ en 2011 (2,99 M€ de crédits de titre 2 et 6,56 M€ de crédits hors titre 2).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ### B - LA GESTION DES EMPLOIS
 
@@ -576,7 +554,6 @@ Le total des réductions prévues entre 2009 et 2011 sur ce programme a été re
 [^4]: 4 Cf. III de l’article 7 de la LOLF.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 27 -->
 
 #### 3 - Emplois et masse salariale : l’impact budgétaire du « 1 sur 2 »
 
@@ -602,7 +579,6 @@ a) L’évolution des emplois rémunérés sur le programme 307–AT
 La prévision de 699 suppressions d’emplois en 2011, établie avec l’hypothèse de 866 départs en retraite (prise en compte pour le budget triennal) a été dépassée : 717 emplois ont été supprimés tandis que 1 015 agents sont partis en retraite. Le taux de non-remplacement a été de 70 % (717/1 014) au lieu de 80 % prévu (699/866), au-delà de la référence de 50 %. Cela s’explique par des départs en retraite supplémentaires, par le transfert en gestion de 46 agents et par le recours à des vacataires.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 b) Les mesures catégorielles
 
@@ -646,7 +622,6 @@ fonctionnaires.
 Faute de données relatives à l’effet de la règle du « 1 sur 2 » sur les dépenses de rémunérations en 2011, on ne peut que constater, globalement, que les importantes suppressions d’emplois n’ont pas permis de réduire la masse salariale ; le montant des crédits de titre 2 du programme 307–AT consommés a augmenté en raison de l’augmentation du taux de contribution au CAS pensions (1 442 M€ en 2011 contre 1 439 M€ en 2010).
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 29 -->
 
 ### C - GESTION BUDGETAIRE ET DEMARCHE DE
 
@@ -667,7 +642,6 @@ Certains indicateurs restent partiels faute de prendre en compte les données de
 En matière de délivrance des titres, l’indicateur, retenu comme représentatif de la mission AGTE par ailleurs, repose sur deux sous-indicateurs. L’un d’eux, introduit en 2010 est un délai moyen, ce qui est rarement considéré comme un indicateur de performance pertinent car il n’informe pas sur l’importance éventuelle des stocks. Or, pour respecter la valeur cible, certaines préfectures ont été obligées de fermer les guichets ponctuellement afin de résorber les stocks. Le ministère a indiqué qu’il était envisagé à l’occasion du PLF 2013 de changer de mode de calcul.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Plusieurs indicateurs ne reposent pas sur un levier d’action identifiable, le préfet, bien que chargé de la programmation coordonnée des crédits d’État, n’étant pas en mesure de peser seul sur leurs évolutions. Ainsi, l’indicateur « Délai moyen de traitement des dossiers ICPE et loi sur l’eau » est davantage un indicateur transversal traduisant le rôle du préfet responsable de la régularité et de la bonne conduite de cette procédure qu’un indicateur de performance de l’emploi des crédits mis à sa disposition.
 
@@ -682,7 +656,6 @@ Pour autant la stratégie du programme, est peu corrélée avec les objectifs fo
 En matière de contentieux, si l’information du Parlement a été améliorée dans le PAP 2012, il n’y a aucun indicateur de performance, alors que les CP consommés pour l’action n° 6 représentent 42 % de l’ensemble des CP du programme et que la gestion de cette activité contentieuse mobilise de nombreux agents.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 31 -->
 
 Par ailleurs, le choix de l’indicateur « délai moyen de publication des textes d’application des lois » est contestable car le programme 129-Coordination du travail gouvernemental de la mission Direction de l’action du Gouvernement dispose d’un indicateur global en ce domaine (« taux d’exécution des lois ») qui est d’ailleurs un indicateur de mission.
 
@@ -705,7 +678,6 @@ La ventilation des effectifs hors plafond d’emplois est également assurée. A
 Les agents rémunérés sur le programme 307–AT, mais affectés dans les nouvelles directions départementales interministérielles (DDI), sont également ventilés entre les « fonctions » d’ANAPREF : ils travaillent physiquement dans les locaux des DDI ou de la préfecture selon le choix d’organisation retenu par le préfet. Ces agents sont pris en compte dans les calculs d’efficience.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 D’autres agents, hors plafond emploi, ne sont pas pris en compte dans les calculs d’efficience. C’est le cas des ouvriers d’Etat du ministère de la défense et du groupe industriel GIAT mis à disposition du ministère de l’intérieur. En 2011, celui-ci a remboursé au ministère de la défense 1,9 M€ pour la rémunération de 56 agents.
 
@@ -720,7 +692,6 @@ La version 4 de l’application PILOT, qui permet de saisir les données qui com
 ANAPREF, qui est le volet de comptabilité analytique de l’application BGP2, donne la répartition des effectifs par affectation et par mission ou fonction. Outre le suivi analytique des effectifs, ANAPREF permet de ventiler la masse salariale par mission ou fonction ainsi que les dépenses hors titre 2. Des travaux de rénovation menés en 2010 ont permis de recentrer les indicateurs sur les priorités en cours et d’alléger le travail des préfectures en supprimant des indicateurs très peu utiles au pilotage du programme et des BOP. Le nombre d’indicateurs Indigo nationaux a été réduit de 86 à 67 ; les ratios Concorde et les indicateurs Balise ont été supprimés.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 33 -->
 
 L’animation a été renforcée avec des réunions trimestrielles des contrôleurs de gestion régionaux, des séminaires annuels nationaux regroupant les contrôleurs de gestion départementaux, les responsables qualité et les animateurs du changement. Depuis janvier 2011, une lettre électronique « Qualité et Performance » est diffusée par le responsable de programme.
 
@@ -741,7 +712,6 @@ Par circulaire du 18 février 2011, le responsable de programme a engagé les se
 L’exercice 2011 s’écarte significativement des trajectoires fixées par les deux budgets triennaux 2009-2011 et 2011-2013, en raison d’écarts sensibles sur le programme 216–CPPI entre la prévision et l’exécution des dépenses. Ces écarts s’expliquent essentiellement par des dépenses plus élevées que prévu en matière de contentieux et d’immobilier (signature anticipée du bail de l’immeuble Lumière en août 2011 alors que le bail du site Nélaton n’expire que le 31 mai 2012).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 #### 1 - Appréciation synthétique sur l’exécution du triennal 2009-2011
 
@@ -778,7 +748,6 @@ La programmation pluriannuelle des crédits a offert une meilleure visibilité a
 L’exécution du budget triennal 2009-2011 n’a pas présenté de difficulté particulière pour le programme 232–VPCA dont les dépenses dépendent essentiellement du coût des scrutins qui peut en grande partie être estimé à partir du coût des scrutins précédents de référence.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 35 -->
 
 #### 2 - L’exercice 2011 au regard du triennal 2011-2013
 
@@ -821,7 +790,6 @@ Selon le ministère, des dépenses ont par erreur été imputées sur le titre 6
 Hormis ces erreurs, le programme 216-CPPI a supporté une dépense d’intervention de 28,2 M€, dont 27,99 M€ au titre du versement de la troisième tranche de la dotation aux communes pour les passeports et titres délivrés entre 2005 et 2008.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 L’essentiel des dépenses d’intervention de la mission AGTE est imputé sur le programme 232 VPCA, 85,49 M€ en 2011. Ces dépenses résultent de quatre dispositifs :
 
@@ -858,7 +826,6 @@ Depuis 2009, l’ANTS ne bénéficie plus de subvention. Ses ressources sont uni
 En 2011, celles-ci s’élèvent à 202,5 M€ ventilés entre les droits de timbre de délivrance de la CNI, ceux relatifs à la délivrance du passeport biométrique, la taxe de gestion du système d’immatriculation des véhicules, la redevance pour services rendus au titre de l’acheminement de certificats d’immatriculation de véhicules, les droits de timbre relatifs à la délivrance des titres de séjours biométriques aux ressortissants étrangers et le produit de la taxe pour la délivrance de titres de voyages biométriques aux réfugiés et apatrides.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 37 -->
 
 b) Les emplois de l’opérateur
 
@@ -879,7 +846,6 @@ c) La gestion du fonds de roulement de l’ANTS
 Lors du débat budgétaire en vue de l’adoption de la LFI 2012, la commission des finances du Sénat s’est émue du montant élevé du fonds de roulement de l’ANTS (évalué par l’ANTS à 79 M€ en 2010 et à 72 M€ en 2011). Ce montant s’explique par l’affectation à l’opérateur de ressources destinées à financer la mise en place de la CNI électronique. Ces ressources correspondent à une part de la redevance versée sous forme de timbres fiscaux acquittés lors de la remise des passeports biométriques. Cette mise en place qui aurait été permise par la loi relative à la protection de l’identité est désormais décalée à la suite de la censure de plusieurs dispositions de cette loi par le Conseil constitutionnel.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 #### 3 - Le rôle de l’opérateur dans la stratégie de performance
 
@@ -904,7 +870,6 @@ Cette recommandation n’a pas été pleinement suivie d’effet, comme le montr
 [^5]: 5 Devenue par arrêté du 5 avril 2012 la mission “délivrance des titres sécurisés ».
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 39 -->
 
 b) Prévoir au PLF pour 2012 les crédits permettant de couvrir le
 
@@ -935,7 +900,6 @@ b) Ajuster certains indicateurs de performance
 Trois recommandations portaient sur des indicateurs de performance :
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 − l’indicateur n° 1.1 Taux de plans de prévention des risques
 
@@ -1039,7 +1003,6 @@ b) doter le programme 216-CPPI d’un indicateur de performance spécifique aux 
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 <!-- tableau id=p044-t191 pages=44 -->
 - **Titre** : Évolutions par rapport à 2007 en AE (y compris fonds de concours)
@@ -1127,7 +1090,6 @@ b) doter le programme 216-CPPI d’un indicateur de performance spécifique aux 
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 <!-- tableau id=p046-t357 pages=46 -->
 - **Titre** : Le « 1 sur 2 » - Impact sur les effectifs du programme 307-AT

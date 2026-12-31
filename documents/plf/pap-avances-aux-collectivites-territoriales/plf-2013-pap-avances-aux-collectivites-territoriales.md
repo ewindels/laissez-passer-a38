@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2013
 
@@ -78,7 +77,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Avances aux collectivités territoriales
 
@@ -103,7 +101,6 @@ Loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006, article 46, I et I
 Avances aux collectivités territoriales rencontrant des difficultés momentanées de trésorerie ou décidant de contracter un emprunt : Ordonnance n° 2002-1450 du 12 décembre 2002, article 6, codifié à l'article L. 2574-18 du CGCT (communes de Mayotte) ; Ordonnance n° 2005-432 du 6 mai 2005, article 29, codifié à l'article L. 2581-1 du CGCT (Saint-Pierre-et-Miquelon) ; Loi n° 2007-224 du 21 février 2007, article 1er (II et IV), codifié aux articles L. 6173-7, L. 6173-8, L. 6473-8 et L. 6473-9 (collectivités de Mayotte et de Saint-Pierre-et-Miquelon).
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Avances aux collectivités territoriales Mission PLF 2013 -->
 
 ### OBJET
 
@@ -114,7 +111,6 @@ Ce compte de concours financiers est composé de deux sections :
 - la seconde section retrace les avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes ; l’ordonnateur principal en est le ministre chargé du budget.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2013 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission Avances aux collectivités territoriales 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -137,7 +133,6 @@ Ce compte de concours financiers est composé de deux sections :
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Avances aux collectivités territoriales Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2013 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR SECTION ET LIGNE
 
@@ -155,7 +150,6 @@ Ce compte de concours financiers est composé de deux sections :
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2013 RÉCAPITULATION DES CRÉDITS Mission Avances aux collectivités territoriales 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -177,7 +171,6 @@ Ce compte de concours financiers est composé de deux sections :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Avances aux collectivités territoriales Mission RÉCAPITULATION DES CRÉDITS PLF 2013 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
@@ -193,7 +186,6 @@ Ce compte de concours financiers est composé de deux sections :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 832 -->
 
 # Avances aux collectivités et établissements publics, et à la Nouvelle- Calédonie
 
@@ -210,7 +202,6 @@ Ce compte de concours financiers est composé de deux sections :
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -237,7 +228,6 @@ Le programme est structuré en :
 - cent deux BOP locaux, confiés aux préfets de départements et deux BOP confiés aux Hauts-Commissaires de la République en Polynésie française et en Nouvelle-Calédonie.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2013 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 832 15 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -278,7 +268,6 @@ Le programme est structuré en :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -317,7 +306,6 @@ Le programme est structuré en :
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2013 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 832 17 -->
 
 <!-- tableau id=p017-t237 pages=17 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -330,7 +318,6 @@ Le programme est structuré en :
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -347,7 +334,6 @@ Le programme est structuré en :
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2013 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie JUSTIFICATION AU PREMIER EURO Programme n° 832 19 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -420,7 +406,6 @@ Totaux 6 000 000 0 0 0
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -460,7 +445,6 @@ Les deux procédures d’octroi de ces avances expliquent les modalités de calc
 Les crédits sont mis à disposition des préfets de départements de la métropole et d'outre-mer, du préfet de la collectivité territoriale de Saint-Pierre-et-Miquelon, ainsi que des hauts-commissaires de la République en Polynésie française et en Nouvelle-Calédonie.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2013 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie JUSTIFICATION AU PREMIER EURO Programme n° 832 21 -->
 
 Ils permettent aux délégataires d'accorder des avances aux communes et à leurs établissements publics dans la double limite :
 
@@ -497,7 +481,6 @@ En application de l’article L. 2337-2 du CGCT, le ministre de l’économie et
 Aucun crédit n’est ouvert en 2013 au titre de cette action.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 ### ACTION n° 03 Avances de l’article 34 de la loi n° 53-1336 du 31 décembre 1953 (avances spéciales sur recettes budgétaires)
 
@@ -516,7 +499,6 @@ L'article 34 de la loi n  53-1336 du 31 décembre 1953 habilite le ministre char
 Aucun crédit n’est ouvert en 2013 au titre de cette action.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2013 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie JUSTIFICATION AU PREMIER EURO Programme n° 832 23 -->
 
 ### ACTION n° 04 Avances à la Nouvelle-Calédonie, au titre de la fiscalité du nickel
 
@@ -543,7 +525,6 @@ Depuis 1990, la Nouvelle-Calédonie reste débitrice d'une somme de 289,65 M€.
 Aucun crédit n’est ouvert en 2013 au titre de cette action.
 
 <!-- p. 25 -->
-<!-- entete-page: PROGRAMME 833 -->
 
 # Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes
 
@@ -561,7 +542,6 @@ Aucun crédit n’est ouvert en 2013 au titre de cette action.
 <!-- /sommaire -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -588,7 +568,6 @@ Ce programme, dont le Directeur général des finances publiques est responsable
 ### INDICATEUR 2.1 Taux de versement des avances aux collectivités sur la TICPE (ex Taxe Intérieure des Produits Pétroliers)
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2013 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 833 organismes 27 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -623,7 +602,6 @@ Les chiffres indiqués ci-dessus appellent quelques remarques :
 Source des données : DGFiP / Enquête déclarative.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2013 -->
 
 ### OBJECTIF n° 2 : Mettre les avances sur TICPE à disposition des départements à une date certaine
 
@@ -656,7 +634,6 @@ Les chiffres indiqués ci-dessus appellent les remarques suivantes :
 Source des données : DGFiP / Enquête déclarative.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2013 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 833 organismes 29 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -683,7 +660,6 @@ Source des données : DGFiP / Enquête déclarative.
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -708,7 +684,6 @@ Source des données : DGFiP / Enquête déclarative.
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2013 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 833 organismes 31 -->
 
 <!-- tableau id=p031-t237 pages=31 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -721,7 +696,6 @@ Source des données : DGFiP / Enquête déclarative.
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLF 2013 -->
 
 <!-- tableau id=p032-t053 pages=32 -->
 | Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers | Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers |
@@ -743,7 +717,6 @@ Source des données : DGFiP / Enquête déclarative.
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2013 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers JUSTIFICATION AU PREMIER EURO Programme n° 833 organismes 33 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -816,7 +789,6 @@ Totaux 93 400 556 354
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -848,7 +820,6 @@ L’État garantit ainsi aux collectivités territoriales, par le moyen de cette
 Une partie des recettes fiscales reversées aux collectivités est prise en charge par l’État sous forme de dégrèvements. Elle se trouve justifiée au programme du budget général intitulé : « Remboursements et dégrèvements d’impôts locaux ».
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2013 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers JUSTIFICATION AU PREMIER EURO Programme n° 833 organismes 35 -->
 
 ### ACTION n° 02 Avances aux départements sur le produit de la taxe intérieure de consommation sur les produits pétroliers
 

@@ -61,7 +61,6 @@ errata: []
 <!-- /tableau -->
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 3 -->
 
 ## Synthèse
 
@@ -82,7 +81,6 @@ Les montants des dotations budgétaires de la mission sont très hétérogènes 
 Les crédits ouverts en 2014 ont été supérieurs de 4,1 % en AE (+ 570 M€) et de 3,5 % en CP (+ 486 M€) aux dotations de la LFI, sous l’effet des ouvertures de crédits en LFR (+ 441 M€ d’AE et + 428 M€ de CP) et du solde des mouvements réglementaires (+ 129 M€ d’AE et + 57 M€ de CP).
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ##### Une exécution budgétaire en forte augmentation
 
@@ -103,7 +101,6 @@ Le coût des 30 dépenses fiscales rattachées à la mission, (13,03 Md€), lé
 Une dépense fiscale importante (1,2 Md€) a été supprimée en LFI 2014.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 5 -->
 
 <!-- tableau id=p005-t145 pages=5 -->
 |  |
@@ -119,7 +116,6 @@ Une dépense fiscale importante (1,2 Md€) a été supprimée en LFI 2014.
 Sur les quatre recommandations formulées par la Cour au titre de l’exercice 2013, une a été partiellement mise en œuvre et trois n’ont pas été suivies, dont une est devenue caduque car elle était associée à un dispositif inscrit dans le temps.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ##### Les recommandations formulées au titre de la gestion 2014
 
@@ -132,7 +128,6 @@ Au titre de l’exercice 2014, la Cour renouvelle trois de ses quatre recommanda
 3) Poursuivre les travaux d’évaluation des dépenses fiscales en vue de supprimer les dispositifs jugés les moins efficaces par le comité d’évaluation en 2011, dont le coût représente encore la moitié du montant total des dépenses fiscales rattachées à la mission (recommandation reformulée).
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 7 -->
 
 ### Sommaire
 
@@ -163,7 +158,6 @@ Au titre de l’exercice 2014, la Cour renouvelle trois de ses quatre recommanda
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ### Introduction
 
@@ -190,7 +184,6 @@ Il intervient en appui des programmes 102 - Accès et retour à l’emploi, 103 
 [^1]: 1 La mission Travail et emploi dispose d’un programme support (programme 155 - Conception, gestion et évaluation des politiques de l’emploi et du travail), à l’origine de transferts en gestion vers le programme 124 dans le cadre de la mutualisation de certaines fonctions de l’administration centrale des ministères sociaux.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 9 -->
 
 #### B - Des dotations budgétaires d’importance inégale
 
@@ -224,7 +217,6 @@ Elles sont concentrées sur un nombre restreint de dispositifs dits « de guiche
 [^2]: 2 Ainsi les programmes 104 - Intégration et accès à la nationalité française et 303 - Immigration et asile de la mission Immigration, asile et intégration.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ### I - Les dépenses de l’exercice et la gestion des
 
@@ -270,7 +262,6 @@ La situation de 2014 contraste donc nettement avec celle de 2013, année où les
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ##### 2 - Une LFI et une exécution 2014 en hausse par rapport à 2013
 
@@ -299,7 +290,6 @@ L’impact global des changements de périmètre en PLF est de 4,2 M€, concern
 [^5]: 5 La LFI 2013 a été « retraitée » à la baisse (- 31,6 M€) afin de neutraliser l’impact des principales évolutions de périmètre intervenues en LFI 2014 (Cf. infra).
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 13 -->
 
 Son périmètre a été réduit par le transfert à la Caisse nationale d’allocations familiales des dispositifs de médiation familiale (1,9 M€ d’AE et de CP en 2013) et des réseaux d’écoute, d’appui et d’accompagnement des parents (2,3 M€ en AE et CP en 2013). L’Etat n’a pas spécifiquement compensé ce transfert de mission, qui a été intégré dans l’ensemble de la renégociation de la convention d’objectifs et de gestion avec la Caisse.
 
@@ -322,7 +312,6 @@ La très forte progression du programme 304 (+ 231 M€, soit + 57,1 %) entre la
 La participation de l’Etat au RSA et à d’autres aides de fin d’année ou à l’aide personnalisée de retour à l’emploi (APRE) s’effectue par l’intermédiaire du FNSA. La progression de l’action 11 est justifiée par l’accroissement des dépenses et une baisse des recettes autres que la subvention d’équilibre de l’Etat. Ainsi, la prévision de croissance du RSA activité, principal poste de dépenses du FNSA, se fonde sur la poursuite d’une hausse annuelle de 2 % du nombre de bénéficiaire et de la revalorisation annuelle de 2 % au-delà de l’inflation annoncée dans le cadre du plan pluriannuel de lutte contre la pauvreté et pour l’inclusion sociale (2013-2017). L’augmentation des crédits de l’APRE (+ 20 M€) est justifiée par la mise en œuvre en 2014 de la réforme de la gestion de cette dernière. La baisse des recettes du prélèvement de solidarité sur les produits de placement et les revenus du patrimoine provient de l’abaissement de la fraction destinée au FNSA de 1,45 % à 1,37 %. La subvention de l’Etat, calculée pour assurer l’équilibre, n’a cependant pas pris en compte par amendement au PLF l’apurement du report de charges au titre de 2013 (143,4 M€).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 La progression de l’action 14 résulte notamment du choix de compenser par des crédits nationaux le financement, estimé à 7,8 M€, des épiceries sociales et solidaires. Celles-ci sont devenues inéligibles au nouveau Fonds européen d’aide aux plus démunis (FEAD) pour la période 2014-2020.
 
@@ -333,7 +322,6 @@ Le programme 106 progresse faiblement, sous l’effet de l’action 3 (protectio
 Le programme 137 augmente de 6,7 % (+ 1,6 M€ en AE et CP), notamment à cause du renforcement des actions de communication, de la mise en place d’un accueil téléphonique et d'orientation des femmes victimes de violence, d’une extension du dispositif d’accueil de jour de 6 Articles L.821-1 et D821-1 du code de la sécurité sociale. 7 Article L.821-2 du code de la sécurité sociale ces dernières, et de la réponse aux besoins locaux, jusqu’alors non couverts, d’accueil et d’accompagnement des personnes prostituées, conformément aux engagements du quatrième plan interministériel de lutte contre les violences faites aux femmes (2014-2016).
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 15 -->
 
 Le programme 124, hors titre 2 et hors réserves parlementaires, est le seul à baisser globalement (- 23,6 M€, - 3,0 % en CP), mais avec des grandes différences entre les actions, les économies prévues reposant principalement sur les affaires immobilières (- 19 % en CP). La diminution du nombre de sites après l’achèvement des travaux du site Duquesne explique ces dernières. Les montants par action ayant fait l’objet d’un visa du CBCM ont évolué par rapport à ceux portés dans l’annexe à la LFI publiée8, qui sont indicatifs selon le CBCM.
 
@@ -354,7 +342,6 @@ Pour le programme 157, les réserves portent sur la non prise en compte du risqu
 8http://www.performance-publique.budget.gouv.fr/sites/performance_publique/files/farandole/ressources/2014/l fi/pdf/LFI_2014_BG_solidarite.pdf les ESAT et de la dette de l’Etat envers les organismes de sécurité sociale de 25,9 M€ au titre de l’AAH en 2013.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Les réserves sur le programme 106 sont liées à une prévision d’exécution supérieure aux crédits disponibles de près de 3 M€ en ce qui concerne les mandataires individuels, soit 2 M€ au titre de la dette de 2012 et 1 M€ d’augmentation des mesures de placement auprès des mandataires individuels.
 
@@ -377,7 +364,6 @@ a) Des reports importants sur le programme 124
 Les reports de crédits de 2013 sur 2014 ont représenté 70,11 M€ d’AE et 14,60 M€ de CP sur l’ensemble des programmes. Dans le cadre de la rationalisation des implantations immobilières, un arrêté anticipé a été pris le 25 février 2014 pour reporter 61,69 M€ (en AE uniquement) sur le programme 124 (dont 53,49 M€ provenant du programme 155 –
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 17 -->
 
 Travail et emploi), afin de permettre au ministère de disposer des AE nécessaires pour la signature du bail de l’immeuble dit « Sud-Pont ».
 
@@ -398,7 +384,6 @@ Au total, pour les deux LFR, les ouvertures nettes (441,46 M€ d’AE et 428,26
 [^9]: 9 Loi n°2014-891 du 8 août. 10 Voir B - Les opérateurs, pp. 28-31. 11 Loi n°2014-1655 du 29 décembre. 12 Amendements n°549 du 1er décembre et n°77 du 16 décembre. 13 Voir 3-La persistance d’une sous-budgétisation importante au titre du FNSA, pp. 19-21. 14 Trois LFR en 2012 : ouverture nette de 93 M€ d’AE et 96 M€ en CP résultant essentiellement d’importants mouvements de sens contraire sur le
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 c) Une ouverture de crédits pour dépenses accidentelles
 
@@ -421,7 +406,6 @@ En 2014, sept décrets de transfert sont intervenus, pour un solde net de + 34,3
 programme 157  (+ 287 M€ d’AE et + 314 M€ de CP) et sur le programme 304 (- 185 M€ d’AE et – 213 M€ de CP). 15 Quatre LFR en 2011 : annulation nette de 16 M€ d’AE et 8 M€ en CP due principalement à des mouvements significatifs de sens contraire sur le programme 157 (+ 153 M€ d’AE et + 156 M€ de CP) et le programme 304 (– 165 M€ d’AE et de CP). 16 Avec une annulation de même montant sur le programme 552-Dépenses accidentelles et imprévisibles de la mission Provisions.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 19 -->
 
 - la création du Commissariat général à l’égalité des territoires (CGET) en avril 2014 : transfert de 1,65 M€ d’AE depuis le programme 124 vers le programme 112 - Impulsion et coordination de la politique d’aménagement du territoire au titre du bail des locaux du CGET et ouverture de 2,94 M€ d’AE et de CP sur le titre 2 du programme 124 pour le remboursement des rémunérations de 24 ETPT du secrétariat général des ministères sociaux ayant travaillé pour le SG-CIV, puis pour le CGET durant le début de l’année 2014 ;
 
@@ -440,7 +424,6 @@ L’ouverture des crédits par la LFR de fin d’année (386,1 M€ d’AE, 373,
 La direction du budget considère comme « suffisant » l’abondement opéré en LFR de fin d’année et explique la complexité de l’ajustement de la subvention au FNSA par le caractère « difficile à prévoir avec précision » de l’« effet ciseau » entre des dépenses du FNSA en hausse (revalorisation exceptionnelle du montant forfaitaire du RSA ; révisions successives jusqu’à fin octobre 2014 des prévisions de dépenses de la CNAF) et des recettes en baisse au titre des prélèvements de solidarité (« moins-value importante […] difficilement prévisible [qui] s’explique par la révision substantielle de la sous-assiette des dividendes », « des réalisations de plus-values mobilières moindres qu’anticipées », et « des régularisations au titre des acomptes 2013 sur les produits de placement »).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 La Cour reconnaît le caractère difficile des prévisions17, mais considère que, l’Etat ayant l’obligation législative d’assurer l’équilibre financier du FNSA18, les amendements gouvernementaux au PLFR19 n’ont pas pleinement tenu compte des informations disponibles en décembre 2014 pour rétablir l’équilibre du fonds : cette carence en LFR constitue une nouvelle atteinte au principe de sincérité20. Elle soulève également la question de la soutenabilité budgétaire sur le programme 304 en 201521, qui devra supporter le report de charges de 95,7 M€.
 
@@ -459,15 +442,12 @@ La Cour reconnaît le caractère difficile des prévisions17, mais considère qu
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 21 -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 [^17]: 17 Voir c) Les hypothèses structurantes de la LFI, pp.13-14 et b) Une mauvaise anticipation répétée du coût pour l’Etat du RSA pp.28-29. 18 « L'Etat assure l'équilibre du fonds national des solidarités actives en dépenses et en recettes » (article L.262-24 du code de l’action sociale et des familles). 19 Voir b) Des ouvertures nettes très significatives en lois de finances rectificatives, pp.17-18 20 Article 32 de la LOLF : « Les lois de finances présentent de façon sincère l’ensemble des ressources et des charges de l’Etat. Leur sincérité s’apprécie compte tenu des informations disponibles et des prévisions qui peuvent raisonnablement en découler. » 21 Voir C - La soutenabilité budgétaire, pp. 39-40.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 21 -->
 
 Report de charges 143,4 - 384 95,7 Source : Direction générale de la cohésion sociale
 
@@ -480,7 +460,6 @@ De plus, en cours de gestion, l’action 11 (RSA) a préfinancé les crédits eu
 Sur le programme 157, la dotation de la LFI 2014 au titre de l’AAH (8 401 M€) s’est avérée légèrement insuffisante par rapport aux besoins constatés (8 500 M€ hors couverture du report de charges de 38,5 M€ fin 2013). Elle a dû faire l’objet d’une ouverture de crédits en LFR de fin d’année (+ 81,8 M€, dont 38,5 M€ pour l’apurement de la dette 2013).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 L’exécution budgétaire 2014 (8 482 M€) fait donc apparaître, au titre de l’AAH, une nouvelle dette de l’Etat vis-à-vis de la Sécurité sociale (74,4 M€), dont le montant représente 0,9 % des crédits ouverts.
 
@@ -513,7 +492,6 @@ En exécution 2014, les écarts par rapport à la LFI23 (+ 0,47 Md€) se concen
 [^22]: 22 Loi n°2012-1558 du 31 décembre 2012. 23 Voir A - L’exécution des crédits de la mission en 2014, pp.10-12
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 23 -->
 
 L’analyse pluriannuelle met en évidence une forte accélération des dépassements en exécution par rapport à la programmation, l’écart constaté en 2014 étant très nettement supérieur à celui de l’exercice 2013.
 
@@ -540,7 +518,6 @@ En exécution, le plafond a été de 10 570 ETPT, soit 49 ETPT de moins, en moye
 [^24]: 24 Voir e) Sept transferts, pp. 18-19.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ##### 2 - Schéma d’emplois
 
@@ -563,7 +540,6 @@ D’une part, 29,4 M€ AE et 41,1 M€ CP ont été transférés du programme 1
 [^25]: 25 En exécution 2014, sur les quatre autres programmes de la mission, elles ne représentent au total un peu moins de 4 M€ d’AE et de CP, soit une augmentation de 50 % par rapport à l’exécution 2013.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 25 -->
 
 D’autre part, la renégociation de bail de l’immeuble « Sud-pont » sur le site de Montparnasse a créé un besoin accru de 88 M€ d’AE (60 M€ de reports et 28 M€ ouverts par décret de dépenses accidentelles), qui a abouti à une exécution de l’action 12 à hauteur de 132,76 M€ d’AE et 84,54 M€ CP, alors même que la LFI 2014 se fondait sur un différentiel entre AE et CP de 22,6 M€ au profit des CP. La mutualisation des directions support a contribué à la réduction des dépenses de fonctionnement des services et des autres dépenses personnelles. En revanche les dépenses de systèmes d’information croissent fortement, pour répondre, selon la direction des finances, des achats et des services, à des « besoins urgents et indispensables de modernisation de l’infrastructure informatique des ministères sociaux ».
 
@@ -582,7 +558,6 @@ L’ASI (247,5 M€) et les services tutélaires (200,3 M€) arrivent respectiv
 [^26]: 26 L’exécution de 2013 a été majorée de 29,4 M€ en AE et 41,1 M€ en CP pour tenir compte du transfert en provenance du programme 155 et minorée de 1 M€ en AE et CP au titre des crédits de communication virés au programme 137.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 <!-- tableau id=p026-t173 pages=26 -->
 | Prog. | Intitulé de la dépense d'intervention | 2013 2014 (source (en M€) RAP, M€) | Evolution 2013-2014 |
@@ -605,7 +580,6 @@ En 2014, l’Etat a pris en charge 348 241 mesures assurées par des services ma
 Les dépenses liées aux ESAT en 2014 (dotation globale de fonctionnement et plan de modernisation (1,45 Md€), aide aux postes (1,25Md€)) ont pu être relativement stabilisées par rapport à 2013 (+ 0,7 % et + 0,5 %) grâce à un effort de pilotage. Les nombres de places en ESAT et d’aides aux postes n’évoluent pas et les dotations globales de fonctionnement sont maîtrisées. Cette maîtrise peut être source de contentieux, comme le montre l’arrêt du Conseil d’Etat du 17 juillet 2013 annulant l’arrêté fixant les tarifs plafonds des ESAT pour l’exercice 2012. Afin de financer le rebasage des crédits de 2,67 M€ induit par cet arrêt, le plan d’investissement des ESAT a été suspendu et les crédits correspondants ont été réaffectés au versement des dotations.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 27 -->
 
 La baisse des dépenses de l’ASI (- 3%) résulte, quant à elle, de la poursuite de l’attrition naturelle du nombre de bénéficiaires due à l’amélioration relative des ressources des pensionnés d’invalidité, atténuée par le relèvement de l’âge minimum légal de départ à la retraite.
 
@@ -620,7 +594,6 @@ Les montants de l’AAH continuent de croître sous l’effet du nombre d’allo
 [^27]: 27 Taux d’invalidité compris entre 50 et 80 %. 28 Taux d’invalidité supérieur à 80 %.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 La progression se poursuit malgré l’achèvement en 2013 du plan quinquennal de revalorisation exceptionnelle (+ 5 % par an de 2008 à 2012). Le ralentissement de cette progression, qui résulte donc d’un effet mécanique, n’a pas été amplifié par un effort de pilotage. Les mesures de gestion affichées, comme la trimestrialisation de l’allocation ou la définition des critères de restriction substantielle et durable pour l’accès à l’emploi, n’ont pas eu l’impact attendu faute d’application réelle. Ainsi le renouvellement des AAH2 sur « liste » se développe et 90 % des allocataires voient leur AAH2 renouvelée. La déclinaison en plan d’actions de l’évaluation remise en juillet 2013 par le comité interministériel pour la modernisation de l'action publique n’a pas eu lieu en 2014 comme prévu initialement.
 
@@ -637,7 +610,6 @@ Les effectifs du RSA socle et activité et du RSA activité ont progressé de 9 
 [^29]: 29 Les périodes prises en compte sur le RSA sont de octobre à septembre.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 29 -->
 
 La CNAF a rehaussé ses prévisions de dépenses par rapport à la LFI (1,81 Md€) en mai 2014 (1,85 Md€) puis en octobre (1,91 Md€), la réalité étant en dessous de la dernière prévision (1,88Md€).
 
@@ -662,7 +634,6 @@ b) Les ARS, un périmètre plus vaste que celui de la mission
 Bien que la mission soit la principale contributrice au financement par l’Etat des ARS (81,6% des recettes prévisionnelles 2014), le périmètre des ARS dépasse le sien. Le total des dotations initiales 2014 de l’Etat s’élève ainsi à 715,1 M€, sur un total de 1,18 Md€ de recettes prévisionnelles.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Les budgets initiaux 2014 des ARS prévoient des ressources provenant principalement du programme 124 (583,6 M€), mais aussi de l’assurance maladie (162 M€ au titre du fonctionnement), du fonds d’intervention régional (FIR) (237,6 M€) et de la CNSA (17,9 M€).
 
@@ -683,7 +654,6 @@ A l’inverse, la mission confie une partie significative de ses crédits à des
 - le GIP Ensemble pour une solidarité thérapeutique en réseau (ESTHER), rattaché à la mission Aide publique au développement, qui a reçu une subvention pour charges de service public du programme 124 (3,10 M€).
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 31 -->
 
 ##### 2 - L’importance des ARS dans le dispositif de maîtrise de la dépense
 
@@ -708,7 +678,6 @@ b) L’analyse dans une perspective pluriannuelle
 Le tableau suivant retrace l’évolution des subventions aux opérateurs rattachés à la mission.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 <!-- tableau id=p032-t173 pages=32 -->
 | (en M€) › AFA 26 ARS | 2012 › Exéc. › 2,5 566,1 | 2013 › LFI Exéc. › 3,1 2,98 591,1 584,5 | 2014 › LFI Exéc. › 2,93 2,84 589,6 576,8 | 2015 › LFI › 2,93 599,4 |
@@ -737,7 +706,6 @@ Les 30 dépenses fiscales sont concentrées pour l’essentiel sur le programme 
 [^30]: 30 Art. 5 de la LFI 2014 (n°2013-1278 du 29 déc. 2013) 31 Une seule dépense fiscale (n°120209, exonération du revenu supplémentaire temporaire d’activité pour les salariés de l’outre-mer), d’un montant de 6 M€ (en PLF 2015), est rattachée au programme 304.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 33 -->
 
 c) Une concentration sur sept dispositifs coûteux
 
@@ -760,7 +728,6 @@ Sept dépenses fiscales ont un coût supérieur à 500 M€32, soit le même nom
 [^32]: 32 Neuf autres dépenses fiscales ont un coût compris entre 100 et 500 M€. 33 Une des sept dépenses fiscales de 2013 a été supprimée (n°120114) et le coût d’une autre (n°110102) n’a été que de 470 M€ en 2014 ; deux dépenses fiscales (n°110110 et 730219) ont vu leur coût dépasser 500 M€ en 2014. 34 Dépense fiscale sur impôts locaux, prise en charge par l’Etat.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ##### 2 - Le coût des dépenses fiscales rattachées à la mission diminue
 
@@ -792,7 +759,6 @@ b) Le coût de six dépenses fiscales baisse globalement de 1,45 Md€
 [^35]: 35 Sont également rattachées à la mission, à titre subsidiaire, 17 dépenses fiscales sur impôts d’Etat, pour un coût de 12,11 Md€ (source : PLF 2015). 36 Elle était au deuxième rang dans le PLF 2013 (13,0 Md€) après la mission Egalité des territoires, logement et ville (14,0 Md€).
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 35 -->
 
 Six dépenses fiscales ont vu leur montant baisser, passant d’un montant global de 2,45 Md€ en 2013 à 1,0 Md€ en 2014, soit une baisse de 59 % (- 1,45 Md€). Cette diminution concerne principalement deux dispositifs :
 
@@ -813,7 +779,6 @@ Le coût global des autres dépenses fiscales, considérées comme plus efficace
 [^37]: 37 n°110213 (réduction d’impôt au titre des frais de dépendance et d’hébergement pour les personnes dépendantes accueillies en établissement spécialisé), n°120202 (exonération des prestations familiales, de l’AAH ou des pensions d’orphelin et de la prestation d’accueil du jeune enfant), n°120205 (exonération de l’allocation personnalisée d’autonomie), n°120206 (exonération de la prestation de compensation servie aux personnes handicapées), n°120401 (abattement de 10 % sur le montant des pensions et des retraites), n°150117 (exonération des plus-values de cession réalisées par les titulaires de pensions de vieillesse ou de la carte d’invalidité) et n°180101 (exonération de l’aide spéciale compensatrice allouée aux commerçants et artisans âgés, de condition modeste, au moment de la cessation de leur activité). 38 Cf. PLF 2014 Evaluation des voies et moyens, tome II Dépenses fiscales (p. 21) : n°120401 et n°120202.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ##### 3 - Quelques avancées dans la maîtrise des dépenses fiscales
 
@@ -836,7 +801,6 @@ La circulaire de la direction du budget du 17 juillet 2013, contient une annexe 
 [^39]: 39 Loi n°2012-1558 du 31 décembre 2012. 40 Rapport de la commission pour l’avenir des retraites, juin 2013, p. 86. 41 Art. 35 de la loi n° 014-1653 du 29 décembre.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 37 -->
 
 Selon la DLF, l’application de cette circulaire, qui relève de la direction du budget, n’est pas, , « à ce jour, systématisée ». La présentation des dépenses dans le PAP 2014 de la mission Solidarité, insertion et égalité des chances n’a, en effet, pas connu de changements par rapport à celle du PAP 2013.
 
@@ -859,7 +823,6 @@ Les modifications portent sur le programme 137. L’intitulé et le contenu des 
 [^42]: 42 Voir 3 - La persistance d’une sous-budgétisation importante au titre du FNSA, entraînant un nouveau report de charges sur 2015, pp. 19-21.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Un second indicateur a été créé pour chacun de ces objectifs. L’indicateur 1.2 « Accompagnement des entreprises » vise à suivre la part des crédits affectés aux expérimentations qui conduisent d’autres partenaires à investir sur l’égalité professionnelle femme-homme. L’indicateur 2.2 mesure l’accompagnement offert par les centres d’information sur les droits des femmes et des familles (CIDFF).
 
@@ -880,7 +843,6 @@ Chacun des trois dispositifs les plus coûteux (RSA, tutelles et curatelles, et 
 [^43]: 43 « Part des foyers allocataires du RSA dont au moins l’un des membres reprenant une activité est une femme ».
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 39 -->
 
 ##### 2 - L’analyse globale des résultats
 
@@ -901,7 +863,6 @@ Le volume des dotations ou des dépenses budgétaires ne dépend donc pas de la 
 Pour autant, la Cour relève que les responsables de programme poursuivent les efforts de fiabilisation des données et utilisent ces indicateurs comme outils afin de rationaliser l’utilisation des moyens (programme 106) ou de piloter les dispositifs (cas du programme 157 et de l’AAH).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 #### C - La soutenabilité budgétaire
 
@@ -934,7 +895,6 @@ La LFI 2015 modifie la structure de financement du FNSA à partir de 2015. En ef
 Par ailleurs la LFI 2015 ajoute une fraction de la contribution exceptionnelle de solidarité, auparavant affectée au fonds de solidarité, à hauteur de 200 M€. L’ensemble de la contribution budgétaire et de la solidarité s’élève donc à 2,53 Md€, soit plus que l’exécution 2014. Ainsi au stade de la LFI 2015, le risque pesant sur la soutenabilité du programme 304 n’est pas avéré.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 41 -->
 
 Sur le programme 157, l’exécution 2014 de l’AAH est pratiquement égale à celle de la dotation en LFI. Cependant la dette de l’Etat vis-à-vis de la sécurité sociale constatée fin 2013 (38,5 M€) s’accroît fin 2014 (74,4 M€) et les travaux conduits par les gestionnaires pour maîtriser les dépenses n’ont pas tout l’effet escompté. La dotation au titre de l’AAH poursuit son augmentation , mais cette augmentation est plus faible : celle de la LFI 2015 (8,52 Md€) a ainsi augmenté de 124 M€ (+ 1,5 %) par rapport à celle de la LFI 2014 (8,40 Md€).
 
@@ -957,7 +917,6 @@ La participation de l’Etat au FNSA en LFI 2014 n’a pas pris en compte le rep
 Le changement des modalités de financement du FNSA en LFI 2015, où des crédits budgétaires se substituent aux recettes issues des prélèvements de solidarité, vise à résoudre les difficultés liées à la volatilité des recettes rencontrée en 2013 et 2014, mais laissera inchangée la question de la fiabilité de l’estimation des dépenses. Dans ces conditions, la recommandation doit être reconduite et reformulée.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 b) Etablir et transmettre au Parlement le rapport annuel prescrit par l’article L.262-24 du code de l’action sociale et des familles faisant état de l’équilibre du Fonds national des solidarités actives
 
@@ -978,7 +937,6 @@ La recommandation est maintenue et reformulée.
 [^44]: 44 « IV. - Le Gouvernement dépose annuellement au Parlement, avant le dépôt du projet de loi de finances afférent à l'exercice suivant, un rapport faisant état de (…) l'équilibre du fonds national des solidarités actives pour le dernier exercice clos ainsi que de ses prévisions d'équilibre pour l'exercice en cours et l'exercice suivant. (…) ». 45 Une éventuelle évolution du FNSA, dans le cadre de la mise en place de la nouvelle prime d’activité, qui remplacera le RSA activité, pourrait en atténuer la portée.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 43 -->
 
 d)  Transmettre au Parlement, dans des délais utiles, les rapports annuels prescrits par l’article 46 de la loi de 2007 portant réforme de
 
